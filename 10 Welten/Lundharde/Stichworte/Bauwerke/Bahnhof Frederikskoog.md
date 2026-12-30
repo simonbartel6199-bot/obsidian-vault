@@ -30,3 +30,4 @@ Baujahr: um 1900 · Stil: Backstein-Bahnhofsgebäude · Standort: Südwestrand, 
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-16 · Bahnhof Frederikskoog · B]]
+- [[Dorfbuch_Frederikskoog#Bahn]]

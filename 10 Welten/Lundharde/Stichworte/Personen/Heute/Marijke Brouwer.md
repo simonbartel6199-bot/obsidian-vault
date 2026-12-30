@@ -5,11 +5,11 @@ id: LU-P-00301
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00301"]
 alter: 52
-viertel: ["[[Frederikskoog]]"]
+viertel: []
 organisation: []
 rolle: "Bürgermeisterin"
 ort: ["[[Frederikskoog]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Frederikskoog"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,14 +18,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Bürgermeisterin · Frederikskoog
+52 Jahre · Bürgermeisterin
 
 ## Stichworte
-- Führt die Gemeinde und damit auch den Kleinen Hafen
-- Sie hat die Ringstraße durchgesetzt, gegen einigen Widerstand
+- führt die Gemeinde und damit auch beide Häfen
+- Sie hat die Ringstraße gegen einigen Widerstand durchgesetzt
 
 ## Verbunden mit
-- [[Frederikskoog]]
+- 
 
 ## Fundstellen
-- [[Dorfbuch_Frederikskoog#VIII · Menschen]]
+- [[Dorfbuch_Frederikskoog#Gemeinde und Polizei]]

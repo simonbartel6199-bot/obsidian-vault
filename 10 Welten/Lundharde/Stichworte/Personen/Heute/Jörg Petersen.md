@@ -21,12 +21,12 @@ tags: [lundharde, stichwort, person, entwurf]
 58 Jahre · unabhängig voneinander
 
 ## Stichworte
-- Jörg Petersen (58) —, ein Zahnarzt, eine eigene Apotheke
+- Jörg Petersen (58) an der Mennonitenstraße 18
 - Jörg Petersen (58), unabhängig voneinander, in verschiedenen Vierteln
 
 ## Verbunden mit
-- 
+- [[Mennonitenstraße]]
 
 ## Fundstellen
-- [[Dorfbuch_Frederikskoog#Gesundheit]]
+- [[Dorfbuch_Frederikskoog#Gesundheit und Pflege]]
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#5 · Arztpraxen im Kreis]]

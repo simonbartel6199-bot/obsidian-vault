@@ -27,7 +27,8 @@ Baujahr: 1687, mit dem Ort selbst · Stil: niederländisches Kaufmannshaus · St
 - Nebenan: Der Friedhof der Gemeinde, schlichte liegende Steine statt Grabmäler
 
 ## Verbunden mit
-- [[Frederikskoog]]
+- [[Frederikskoog]] · [[Prinzenstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-13 · Mennonitenhaus · A]]
+- [[Dorfbuch_Frederikskoog#Bauten am Ort]]

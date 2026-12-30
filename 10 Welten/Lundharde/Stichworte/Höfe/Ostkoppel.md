@@ -20,7 +20,7 @@ Hof 15 · Äußerster Ostrand des Kreises, unmittelbar an der Kreisgrenze — un
 - Was den Hof ausmacht: Naumann ist der Einzige, der offen über Preise spricht — er rechnet vor, dass er pro Tier weniger verdient als vor zwanzig Jahren und dass die Ställe abbezahlt sein müssen, bevor jemand über Umbau redet
 
 ## Verbunden mit
-- [[Adrian Popescu]] · [[Nesborg]]
+- [[Adrian Popescu]] · [[Ilona Naumann]] · [[Nesborg]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 15 · Ostkoppel]]

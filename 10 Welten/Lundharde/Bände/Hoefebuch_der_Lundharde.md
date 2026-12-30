@@ -136,7 +136,7 @@ Adresse: **Ostkoppel 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_
 
 **Der Betrieb.** **2.400 Mastplätze**, konventionelle Haltung nach gesetzlichem Standard — Haltungsform 2, Spaltenboden, kein Auslauf. Die Ferkel kommen aus Dänemark, gemastet wird auf 120 Kilo, geschlachtet wird auswärts. Futter wird zugekauft, angebaut wird auf zwei Schlägen nur ein Teil des Getreides. Die Gülle geht auf die Flächen der Nachbarhöfe, vertraglich geregelt.
 
-**Die Leute.** **Olaf Naumann (56)** hat 1996 umgestellt, als der Milchpreis fiel und die Molkerei die Abholung bis hier heraus infrage stellte. Seine Frau **Ilona (53)** arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb nichts zu tun. Sohn **Maik (28)** ist mit eingestiegen, die Tochter lebt in Hannover. Dazu **Adrian Popescu (35)**, Rumäne, seit sechs Jahren fest angestellt.
+**Die Leute.** **Olaf Naumann (56)** hat 1996 umgestellt, als der Milchpreis fiel und die Molkerei die Abholung bis hier heraus infrage stellte. Seine Frau, **Ilona Naumann (53)**, arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb nichts zu tun. Sohn **Maik (28)** ist mit eingestiegen, die Tochter lebt in Hannover. Dazu **Adrian Popescu (35)**, Rumäne, seit sechs Jahren fest angestellt.
 
 **Was den Hof ausmacht.** Naumann ist der Einzige, der offen über Preise spricht — er rechnet vor, dass er pro Tier weniger verdient als vor zwanzig Jahren und dass die Ställe abbezahlt sein müssen, bevor jemand über Umbau redet. Die Autobahn zweihundert Meter weiter ist der Grund, warum es den Betrieb in dieser Größe überhaupt gibt.
 

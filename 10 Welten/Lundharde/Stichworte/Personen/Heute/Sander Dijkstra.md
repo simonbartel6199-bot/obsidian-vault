@@ -10,7 +10,7 @@ organisation: []
 rolle: "Wehrführer"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Dorfbuch_Frederikskoog"]
+quelle: ["Dorfbuch_Frederikskoog", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Sander Dijkstra
@@ -21,11 +21,12 @@ tags: [lundharde, stichwort, person, entwurf]
 43 Jahre · Wehrführer
 
 ## Stichworte
+- arbeitet beim Bauhof und ist tagsüber als Erster los
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
+- [[Dorfbuch_Frederikskoog#Die Wehr]]
 - [[Buch_der_Kreiswehren#Führung]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
-- [[Dorfbuch_Frederikskoog#Die Wehr]]

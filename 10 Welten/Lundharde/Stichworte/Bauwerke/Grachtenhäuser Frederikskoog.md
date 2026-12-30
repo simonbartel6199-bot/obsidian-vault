@@ -27,3 +27,4 @@ Standort: Wester- und Ostergracht, Frederikskoog
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-18 · Grachtenhäuser Frederikskoog · E]]
+- [[Dorfbuch_Frederikskoog#Die Häuser]]

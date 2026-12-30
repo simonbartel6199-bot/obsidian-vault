@@ -7,10 +7,10 @@ aliases: ["LU-P-00865"]
 alter: 41
 viertel: []
 organisation: ["[[Polizeiposten Frederikskoog]]"]
-rolle: "Posten-Chefin"
+rolle: "Leiterin des Polizeipostens; Posten-Chefin"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
-quelle: ["Polizeibuch_der_Lundharde"]
+quelle: ["Dorfbuch_Frederikskoog", "Polizeibuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Alrun Harders
@@ -18,13 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Posten-Chefin · Polizeiposten Frederikskoog
+41 Jahre · Leiterin des Polizeipostens · Posten-Chefin · Polizeiposten Frederikskoog
 
 ## Stichworte
+- ist auch für Osterlund die nächste Ansprechpartnerin
 - Besetzung: Posten-Chefin Alrun Harders (41) und zwei weitere Beamte — dreiköpfig, tagsüber besetzt
 
 ## Verbunden mit
-- [[Polizeiposten Frederikskoog]]
+- [[Polizeiposten Frederikskoog]] · [[Osterlund]]
 
 ## Fundstellen
+- [[Dorfbuch_Frederikskoog#Gemeinde und Polizei]]
 - [[Polizeibuch_der_Lundharde#04 · Polizeiposten Frederikskoog]]

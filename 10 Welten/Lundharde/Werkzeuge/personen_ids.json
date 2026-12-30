@@ -101,7 +101,7 @@
    "geburtsjahr": 1991,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "stellvertretende Wehrführerin"
+   "rolle": "Stellvertreterin; stellvertretende Wehrführerin"
   },
   {
    "id": "LU-P-00011",
@@ -191,7 +191,7 @@
    "geburtsjahr": 1971,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Marschbauer. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman"
+   "rolle": "Marschbauer. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman; Marschbauer"
   },
   {
    "id": "LU-P-00020",
@@ -271,7 +271,7 @@
    "geburtsjahr": 1981,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bootsverleih am Anleger"
+   "rolle": "Bootsverleih am Anleger; der jede Gracht auswendig kennt"
   },
   {
    "id": "LU-P-00028",
@@ -2793,7 +2793,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bäcker"
+   "rolle": "Bäcker — beliefert beide Campingplätze und fährt montags und donnersta"
   },
   {
    "id": "LU-P-00280",
@@ -2908,7 +2908,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Brigitte Asmussen.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Schulleiterin"
   },
   {
    "id": "LU-P-00292",
@@ -2937,7 +2938,7 @@
    "geburtsjahr": 1965,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Älteste der Mennonitengemeinde"
+   "rolle": "Älteste"
   },
   {
    "id": "LU-P-00295",
@@ -2947,7 +2948,7 @@
    "geburtsjahr": 1969,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schuhmacher"
+   "rolle": "Schuhmacher — führt sie in dritter Generation"
   },
   {
    "id": "LU-P-00296",
@@ -2957,7 +2958,7 @@
    "geburtsjahr": 1998,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kaffeerösterin"
+   "rolle": "Kaffeerösterin — hat in Bremen gelernt und vor drei Jahren eröffnet"
   },
   {
    "id": "LU-P-00297",
@@ -2967,7 +2968,7 @@
    "geburtsjahr": 1987,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Seglerschneiderin"
+   "rolle": "Seglerschneiderin — kennt den halben Yachthafen und den ganzen Bootsbe"
   },
   {
    "id": "LU-P-00298",
@@ -2977,7 +2978,7 @@
    "geburtsjahr": 1990,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hafenmeisterin des Yachthafens"
+   "rolle": "Hafenmeisterin"
   },
   {
    "id": "LU-P-00299",
@@ -2987,7 +2988,7 @@
    "geburtsjahr": 1964,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hafenmeister des Kleinen Hafens; Hafenmeister"
+   "rolle": "Hafenmeister"
   },
   {
    "id": "LU-P-00300",
@@ -5525,7 +5526,7 @@
    "geburtsjahr": 2001,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Buchhändlerin mit Marktwagen"
+   "rolle": "Buchhändlerin; Buchhändlerin mit Marktwagen"
   },
   {
    "id": "LU-P-00561",
@@ -8491,7 +8492,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Posten-Chefin"
+   "rolle": "Leiterin des Polizeipostens; Posten-Chefin"
   },
   {
    "id": "LU-P-00866",
@@ -10011,7 +10012,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Geertje van Beek.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzende"
   },
   {
    "id": "LU-P-01022",
@@ -10020,7 +10022,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Bastiaan de Wit.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzender"
   },
   {
    "id": "LU-P-01023",
@@ -10029,7 +10032,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Cornelis de Jong.md",
    "geburtsjahr": 1975,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzender — die Jugend spielt gemeinsam mit Langby"
   },
   {
    "id": "LU-P-01024",
@@ -10038,7 +10042,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Dieuwke Huisman.md",
    "geburtsjahr": 1977,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzende — hält mit dem Verein die Sprache und den Kontakt in die N"
   },
   {
    "id": "LU-P-01025",
@@ -10047,7 +10052,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Jantje de Graaf.md",
    "geburtsjahr": 1970,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzende"
   },
   {
    "id": "LU-P-01026",
@@ -10056,7 +10062,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Cornelis Jonker.md",
    "geburtsjahr": 1971,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzender — war früher selbst Wehrführer"
   },
   {
    "id": "LU-P-01027",
@@ -10155,9 +10162,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Ilona Naumann.md",
    "geburtsjahr": 1973,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "Mitarbeiterin der Apotheke",
-   "verwaist_seit": "2026-12-30"
+   "status": "aktiv",
+   "rolle": "arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb n"
   }
  ],
  "stand": "2026-12-30"

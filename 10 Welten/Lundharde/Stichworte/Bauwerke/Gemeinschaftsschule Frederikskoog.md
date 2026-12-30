@@ -23,7 +23,8 @@ Baujahr: frühes 20. Jahrhundert · Stil: Treppengiebel, holländische Moppen, S
 - Bis Klasse zehn, inklusiv nur an der benachbarten Grundschule
 
 ## Verbunden mit
-- [[Frederikskoog]] · [[Brigitte Asmussen]]
+- [[Frederikskoog]] · [[Brigitte Asmussen]] · [[Freiheitsstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-35 · Gemeinschaftsschule Frederikskoog · B]]
+- [[Dorfbuch_Frederikskoog#Schule und Kindergarten]]

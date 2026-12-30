@@ -23,7 +23,8 @@ Baujahr: 19. Jahrhundert · Stil: Treppengiebel, holländische Moppen · Standor
 - Schmales Treppengiebelhaus, kleiner als die Kaufmannshäuser am Markt
 
 ## Verbunden mit
-- [[Frederikskoog]]
+- [[Frederikskoog]] · [[Freiheitsstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-34 · Grundschule Frederikskoog · C]]
+- [[Dorfbuch_Frederikskoog#Schule und Kindergarten]]

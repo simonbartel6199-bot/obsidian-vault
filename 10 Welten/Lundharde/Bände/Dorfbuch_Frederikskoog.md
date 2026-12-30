@@ -3,320 +3,320 @@ dokumentart: kanon
 ---
 # Dorfbuch Frederikskoog
 
-Der **größte Ort des Kreises nach den beiden Städten** — und der einzige, dessen Anlage von außen kam.
+## 1 · Überblick
+
+**Ein niederländischer Grachtenort von 1687, das größte Dorf des Kreises und das einzige, dessen Anlage von außen kam.**
+
+**Zweck:** der Band über Frederikskoog. Der Binnenhafen steht im [[Hafenbuch_Kleiner_Hafen|Hafenbuch Kleiner Hafen]], die Gebäude im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], die Wehr mit Personal und Beladung im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], Bahn, Bus und Fähren im [[OEPNV_der_Lundharde|ÖPNV]], die Kirchengemeinden im [[Gemeindebuch_der_Lundharde|Gemeindebuch]], die Vereine im [[Vereinsbuch_der_Lundharde|Vereinsbuch]], die Termine im [[Kreisterminkalender_der_Lundharde|Kreisterminkalender]], der Platz am See im [[Campingbuch_der_Lundharde|Campingbuch]].
 
 Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Frederikskoog.svg|Gesamtkarte, Ausschnitt Frederikskoog]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Frederikskoog_Ortsplan.svg|Frederikskoog Ortsplan]]
 
----
-
-## I · Überblick
-
-| | |
+| Feld | Angabe |
 |---|---|
-| **Einwohner** | **6.600** |
-| **Fläche** | **5,31 km²** |
-| **Lage** | am Südufer des Lundsees, wo die **Lehne** mündet |
-| **Entfernungen** | Reetum 17,5 km, 19 Minuten · Nesborg 22,6 km, 24 Minuten |
-| **Anlage** | **Grachtenort von 1687**, angelegt von niederländischen Glaubensflüchtlingen |
+| **Einwohner** | 6.600 |
+| **Fläche** | 5,31 km² |
+| **Lage** | am Südufer des Lundsees, wo die Lehne mündet |
+| **Gliederung** | keine Ortsteile · dazu der Kleine Hafen, der Yachthafen und der Campingplatz am See |
+| **Anbindung** | Endpunkt von RE 1 und RB 1 · B 1 im Süden · Regiobusse nach Reetum und Nesborg, je stündlich · Seelinien 2 und 3 |
+| **Zuständigkeiten** | eigene Gemeinde mit Bürgermeisterin · eigene Freiwillige Feuerwehr · Polizeiposten im Rathaus · RTW und First Responder am Ort, besetzt aus Reetum |
+| **Prägung** | **die Mennonitengemeinde und das Kleinhandwerk, beides seit der Gründung** |
 
-**Größer als Sandhörn und Langby zusammen.**
+**Entfernungen**
 
-### Was ihn ausmacht
-
-Er ist der **einzige Planort des Kreises neben Nesborg** — und der einzige, dessen Anlage nicht aus der Gegend stammt. Ein Grachtenort nach niederländischem Vorbild, angelegt von Menschen, die **Herzog Frederik III. von Norderholm** ins Land holte.
-
-**Die Anlage ist bis heute lesbar:**
-
-| | |
-|---|---|
-| **Zwei Grachten** | Wester- und Ostergracht, diagonal durch den Ort, mit Brücken |
-| **Zwei Sielzüge** | Wester- und Ostersielzug, schmaler, für die Entwässerung |
-| **Rechtwinkliges Raster** | schräg zu den Grachten, dicht bebaut |
-| **Marktplatz und Kirche** | östlich der Mitte |
-| **Giebelhäuser holländischer Prägung** | in langen Reihen, Schmalseite zur Straße |
-| **Ringstraße** | führt den Verkehr außen herum, damit er nicht durchs Raster muss |
-
-### Was drumherum liegt
-
-**Der Kleine Hafen** liegt 1,9 km nordöstlich — der Binnenhafen des Kreises, der der Gemeinde gehört, **rund 250.000 Tonnen Güterumschlag im Jahr** (Getreide aus der Marsch, Baustoffe, Kies, Futtermittel, Dünger). **Der Yachthafen** liegt östlich des Rasters an der Lehne, **90 Liegeplätze**; dort enden die Fährlinien des Sees *(Gebäudeführer K-42)*.
-**Der Campingplatz am See** liegt drei Kilometer nördlich auf der Landzungenspitze.
-
-### Der Grund für die Größe
-
-**Zwei Häfen im Umkreis von zwei Kilometern und die B 1.**
-
-> Frederikskoog ist kein Dorf, das gewachsen ist, sondern eines, das **gebaut wurde und dann Gründe hatte zu bleiben.**
+| Ort | Entfernung | Wofür |
+|---|---|---|
+| Kleiner Hafen | 2,4 km, 4 Minuten | Arbeit, Abendspaziergang |
+| Campingplatz am See | 3,3 km, 6 Minuten | Gäste, Brötchen von Hattendorf |
+| Reetum | 17,5 km, 19 Minuten | Oberstufe, Klinikum, Arbeit |
+| Nesborg | 22,6 km, 24 Minuten | Arbeit, Wochenmarkt |
+| Langby | 24,4 km, 22 Minuten | gemeinsame Fußballjugend |
+| Osterlund | 24,8 km, 23 Minuten | kauft hier ein |
+| Norderhavn | 27,5 km, 23 Minuten | Großeinkauf |
+| Holtum | 38,0 km, 37 Minuten | Waldbrandausstattung der beiden Wehren |
 
 ---
 
-## II · Geschichte
+## 2 · Geschichte
 
-### 1683 — der Brand von Nesborg
+### Der Brand von Nesborg
 
-Vier Jahre später braucht **Herzog Frederik III. von Norderholm** Geld für den Wiederaufbau und Leute, die die Marsch am Südufer trockenlegen können.
+1683 brannte Nesborg. Herzog Frederik III. von Norderholm brauchte Geld für den Wiederaufbau und Leute, die die Marsch am Südufer trockenlegen konnten.
 
-### 1687 — die Gründung
+### Die Gründung 1687
 
-Er holt **Mennoniten aus den Niederlanden** — dieselben Fachleute, die anderswo Sumpfgebiete urbar machten und Häfen bauten. Sie bekommen **Religionsfreiheit, Zollfreiheit, Selbstverwaltung** und das Recht, ihre Stadt selbst anzulegen.
+Er holte Mennoniten aus den Niederlanden, Fachleute für Deiche und Entwässerung. Sie bekamen Religionsfreiheit, Zollfreiheit, Selbstverwaltung und das Recht, ihre Stadt selbst anzulegen. Sie bauten, was sie kannten: ein rechtwinkliges Raster, zwei Grachten, Markt und Kirche.
 
-Sie bringen mit, was sie können: **Deichbau, Entwässerung, Grachten, Handel.** Und sie bauen den Ort so, wie sie es kennen — rechtwinklig, um zwei Grachten, mit dem Markt und der Kirche in der Mitte.
+**Was das bedeutet:** Die Gründer kamen als Handwerker und Händler, nicht als Bauern. An der Prinzenstraße sieht man das bis heute.
 
-### 18. Jahrhundert
+### Umschlagplatz
 
-Der Koog wird trockengelegt und erweitert. **Die Zollfreiheit macht den Ort zum Umschlagplatz**; Getreide aus der Marsch geht über die Lehne hinaus.
+Im 18. Jahrhundert wurde der Koog weiter trockengelegt. Die Zollfreiheit zog den Handel an, Getreide aus der Marsch ging über die Lehne hinaus.
 
-### 19. Jahrhundert
+### Bahn und Hafen
 
-Der **Binnenhafen** entsteht. Die **Bahn** kommt an der Lehne entlang, aber nicht in den Ort. Die **Zollfreiheit fällt weg**, als 1867 der Kreis entsteht und Reetum Kreisstadt wird.
+Im 19. Jahrhundert entstand der Binnenhafen. Um 1900 wurde am Südwestrand der Bahnhof gebaut. Die Zollfreiheit endete 1867, als der Kreis entstand und Reetum Kreisstadt wurde.
 
-### 20. Jahrhundert
+### Die Sturmflut von 1962
 
-**Die Sturmflut von 1962** trifft Frederikskoog weniger hart als Norderhavn und Bakenoog: **Die Deiche der Niederländer halten, was anderswo bricht.**
-
----
-
-## III · Die Mennonitengemeinde
-
-**Bis heute die größte Glaubensgemeinschaft am Ort.**
-
-| | |
-|---|---|
-| **Ordnung** | **Älteste, Prediger und Diakone werden aus eigener Mitte gewählt.** Kein Bischof, keine Landeskirche, keine Aufsicht von außen |
-| **Taufe** | **Erwachsenentaufe** — wer getauft wird, entscheidet sich selbst dafür |
-| **Wehrlosigkeit** | kein Militärdienst; nach dem Krieg gaben die Mennoniten den Anstoß zum Zivildienst |
-| **Kein Eid** | nach der Bergpredigt: *Eure Rede sei: Ja, ja; nein, nein.* Das hat im Staatsdienst über Jahrhunderte Schwierigkeiten gemacht |
-
-### Was das im Kreis erklärt
-
-**Warum Frederikskoog nicht zum Bistum Nesborg gehört**, obwohl es näher liegt als Reetum: Es hat nie dazugehört.
-
-**Und warum es hier keine Straußjugend gibt.** Die ist katholisches Kirchweihbrauchtum — in Nesborg und den Bistumsdörfern zu Hause, hier nicht.
+Norderhavn und Bakenoog traf es hart. Die Deiche von Frederikskoog hielten.
 
 ---
 
-## IV · Ortsstruktur
+## 3 · Struktur
 
-**Der Ort ist eine Einheit.** Keine Ortsteile, keine gewachsenen Viertel — er wurde in einem Zug angelegt und ist seither nur nach außen gewachsen, nie in sich zerfallen.
+**Grundfigur.** Ein dichtes Raster aus Straßen und Gassen. Zwei Grachten laufen parallel von Südwest nach Nordost hindurch, zwei schmale Sielzüge ziehen das Wasser aus dem Koog zur Lehne. Rundherum führt die Ringstraße.
 
-### Die Wasserläufe
+**Topografie.** Flacher Koog hinter dem Deich, am See und an der Lehne.
 
-| | |
-|---|---|
-| **Westergracht** und **Ostergracht** | breit, mit steinernen Brücken, diagonal durch den Ort. Auf ihnen fährt man mit dem Boot |
-| **Westersielzug** und **Ostersielzug** | schmaler, für die Entwässerung des Koogs. Sie führen das Wasser zur Lehne |
+**Erschließung.** Die B 1 führt südlich am Ort vorbei, ein Stich verbindet sie mit der Ringstraße. Wer nicht in den Ort will, muss nicht hinein. Innen liegt überall Klinker im Fischgrätverband, dieselben Steine wie in den Häusern.
 
-### Das Raster
+### Die Straßen
 
-Rechtwinklig, schräg zu den Grachten gestellt. **Hauptstraßen**, **breite Nebenstraßen**, **Wege** und **Gassen** in klarer Abstufung. Die **Prinzenstraße** ist die Hauptachse und führt am Markt vorbei.
+| Straße | Lage | Benannt nach |
+|---|---|---|
+| Prinzenstraße | Hauptachse von Nordwest nach Südost, am Marktplatz vorbei | den Prinzen |
+| Am Markt (Frederikskoog) | Hauptstraße westlich davon, bis zur Ringstraße | dem Markt |
+| Am Binnenhafen | Hauptstraße im Norden | dem Binnenhafen |
+| Marktplatz (Frederikskoog) | östlich der Ortsmitte | dem Markt |
+| Westergracht | die nördliche der beiden Grachten, mit zwei Uferstraßen | der Gracht |
+| Ostergracht | die südliche der beiden Grachten, mit zwei Uferstraßen | der Gracht |
+| Westersielzug | im Süden, vom Bahnhof her, zu beiden Seiten des Wassers | dem Sielzug |
+| Ostersielzug | im Westen, zu beiden Seiten des Wassers | dem Sielzug |
+| Kooggasse | im Raster, ganz im Westen | dem Koog |
+| Marschstraße | zweite Straße im Raster von Westen | der Marsch |
+| Webergasse | dritte Straße im Raster | der Weberei, einem Gewerbe der Flüchtlinge |
+| Mennonitenstraße | vierte Straße im Raster | den Mennoniten |
+| Flüchtlingsgasse | fünfte Straße im Raster | den Glaubensflüchtlingen |
+| Tulpenstraße | sechste Straße im Raster | den Tulpen |
+| Hollandgasse | siebte Straße im Raster | Holland |
+| Freiheitsstraße | achte Straße im Raster | der Glaubensfreiheit |
+| Fischergasse | neunte Straße im Raster | den Fischern |
+| Kanalstraße | zehnte Straße im Raster | den Kanälen |
+| Waagegasse | elfte Straße im Raster | der Alten Waage |
+| Herzogstraße | zwölfte Straße im Raster, ganz im Osten | Herzog Frederik III. |
+| Polderstraße | im Südosten, von Westen zur Ringstraße | dem Polder |
+| Moppengasse | im Südosten, von der Polderstraße nach Süden | den Ziegeln der Gründer |
+| Klinkerweg | im Südosten, zwischen Moppengasse und Ringstraße | dem Klinker |
+| Ringstraße (Frederikskoog) | außen um den Ort | der Lage |
+| Zum Kleinen Hafen | von der Ringstraße zum Binnenhafen | dem Kleinen Hafen |
+| Am Yachthafen | von der Ringstraße zu Yachthafen und Fähranleger | dem Yachthafen |
+| Landzungenweg | von der Ringstraße nach Norden zum Campingplatz am See | der Landzunge |
 
-**Die Ringstraße** läuft außen um die Bebauung und schließt die Gassen an ihren Enden an — wer nicht in den Ort will, muss nicht hinein.
-
-### Die zwölf Straßen des Rasters
-
-Die Hauptstraßen (Prinzenstraße, Am Binnenhafen, Am Markt, die beiden Grachten und Sielzüge) laufen quer durch den Ort. Dazwischen zwölf Nebenstraßen und Gassen, von West nach Ost, im Wechsel:
-
-1. **Kooggasse** — nach dem Landgewinn, der dem Ort seinen Namen gibt
-2. **Marschstraße**
-3. **Webergasse** — Weberei, ein typisches Flüchtlingsgewerbe
-4. **Mennonitenstraße** — passend zum Mennonitenhaus
-5. **Flüchtlingsgasse**
-6. **Tulpenstraße** — holländischer Bezug
-7. **Hollandgasse**
-8. **Freiheitsstraße** — die Glaubensfreiheit, die die Flüchtlinge hier fanden
-9. **Fischergasse**
-10. **Kanalstraße**
-11. **Waagegasse** — nach der Alten Waage
-12. **Herzogstraße** — nach Herzog Frederik III., der die Flüchtlinge ins Land holte
-
-Außerhalb des Rasters liegen sechs weitere Straßen:
-
-- **Polderstraße** — im Südosten, von Westen zur Ringstraße
-- **Moppengasse** — im Südosten, von der Polderstraße nach Süden
-- **Klinkerweg** — im Südosten, zwischen Moppengasse und Ringstraße
-- **Zum Kleinen Hafen** — von der Ringstraße in den Kleinen Hafen
-- **Am Yachthafen** — von der Ringstraße zu Yachthafen und Fähranleger
-- **Landzungenweg** — von der Ringstraße nach Norden zum Campingplatz am See
+Die Hausnummern zählen vom Marktplatz weg.
 
 ### Die Häuser
 
-**Schmale hohe Treppengiebelhäuser** in Backstein, Schmalseite zur Straße. Gebaut aus **Moppen** — holländischen Ziegeln, etwas kleiner als die üblichen deutschen —, die die Gründer mitbrachten. Mit ihnen kamen fertige Sandsteingiebel, Kacheln in Gelb und Grün und die Pfeiler für die Kamine.
+Schmale, hohe Treppengiebelhäuser in langen Reihen, die Schmalseite zur Straße (K-18). Sie sind aus Moppen gebaut, niederländischen Ziegeln, die kleiner sind als deutsche. Die Gründer brachten sie mit, dazu fertige Sandsteingiebel, Kacheln in Gelb und Grün und die Pfeiler für die Kamine. An den Grachten haben viele Häuser einen kleinen Steg.
 
-**Über den Haustüren der Kaufmannshäuser am Markt** sitzen Ornamente, die auf einen Berufsstand oder eine Gilde verweisen. Wer sie lesen kann, weiß, wer dort gebaut hat.
+Über den Türen der Kaufmannshäuser am Markt sitzen Zeichen von Berufen und Gilden. Wer sie lesen kann, weiß, wer dort gebaut hat.
 
 ### Der Marktplatz
 
-**Zweigeteilt:** die eine Hälfte gepflastert, die andere begrünt. Dazwischen eine Reihe **Eisenstangen aus der Zeit der Pferdemärkte**, an denen die Tiere angebunden wurden. Sie stehen noch, und niemand kommt auf die Idee, sie herauszunehmen.
+Eine Hälfte ist gepflastert, die andere Rasen. Dazwischen steht eine Reihe Eisenstangen aus der Zeit der Pferdemärkte, an denen die Tiere angebunden wurden. Niemand kommt auf die Idee, sie herauszunehmen. Auf dem Platz steht auch die Marktpumpe.
 
-Darauf die **Marktpumpe**.
+### Bauten am Ort
 
-### Die Straßenbeleuchtung
+- **Alte Waage** (K-14) — Marktplatz 1, der Kaufmannsbau aus der Gründungszeit. Unten steht die Balkenwaage im Ortsmuseum, oben sitzt der Hollandsche Kring.
+- **Mennonitenhaus** (K-13) — Prinzenstraße 28, gebaut 1687. Von außen ein Haus wie die Nachbarn, ohne Turm und ohne Kreuz.
+- **Kirche Frederikskoog** (K-15) — Marktplatz 13, evangelisch-lutherisch, neugotischer Backstein mit Dachreiter.
+- **Rathaus Frederikskoog** (K-33) — Marktplatz 20, ein Kaufmannshaus aus dem 18. Jahrhundert.
 
-**Dreiflammige Gusskandelaber**, flächendeckend und ohne Ausnahme: Leuchtenkörper sechsseitig, Gesamthöhe **3,35 m**, kannelierter Mast mit Zierringen und einer verschlossenen Klemmtür im Fuß. Aluminiumguss, schwarz seidenmatt. Die Verglasung ist **Altdeutsches Glas** — Klarglas mit Lufteinschlüssen, was dem Licht seine leichte Unruhe gibt.
+### Die Laternen
 
-**Das Pflaster** ist **Klinker im Fischgrätverband**, an Grachten und Straßen gleich — dieselben Steine wie die Häuser. **Das Licht ist warmweiß**, wie in allen Leuchten des Kreises, die älter als siebzig Jahre sind.
-
-### Die Bauten am Ort
-
-| Bau | Was er ist |
-|---|---|
-| **Alte Waage** | nördlich am Markt, der einzige erhaltene Repräsentationsbau der Gründungszeit; heute Ortsmuseum |
-| **Mennonitenhaus** | an der Prinzenstraße, schlicht, **ohne Turm und ohne Kreuz** — wie mennonitische Versammlungshäuser gebaut wurden |
-| **Kirche** | östlich am Markt, evangelisch-lutherisch |
-| **Feuerwehrhaus** | im Süden an der Ostergracht, drei Tore, mit Ausfahrt auf die Ringstraße |
+Dreiflammige Gusskandelaber, 3,35 m hoch, sechsseitig und mit kanneliertem Mast, stehen im ganzen Ort. Das Altdeutsche Glas hat Lufteinschlüsse, deshalb ist ihr warmweißes Licht leicht unruhig.
 
 ---
 
-## V · Infrastruktur und Versorgung
-
-Bei 6.600 Einwohnern mehr als ein Dorf, weniger als eine Stadt.
+## 4 · Infrastruktur und Versorgung
 
 ### Bahn
 
-**Bahnhof am Südwestrand**, wo der Abzweig hereinkommt. Die **Regionalbahn fährt ohne Umstieg nach Reetum und weiter** — Frederikskoog liegt auf der Linie, nicht an ihrem Ende. Über dieselben Gleise läuft der **Güterverkehr** aus dem Ort: Getreide aus der Marsch, Baustoffe, was die Betriebe brauchen. Ein **Ladegleis** am Bahnhof reicht dafür.
+Der Bahnhof (K-16) liegt am Südwestrand, Westersielzug 49. RE 1 und RB 1 enden beide hier und fahren von hier wieder zurück. Mit der RB 1 kommt man ohne Umstieg nach Reetum und Langby, mit dem RE 1 nach Nesborg. Am Ladegleis gehen Getreide und Baustoffe auf Güterwagen. Zum Kleinen Hafen führt kein Gleis.
 
-### Straße
+### Bus und Fähre
 
-**Die B 1** führt südlich vorbei. **Die Ringstraße** nimmt den Durchgangsverkehr auf, damit er nicht durchs Raster muss. **Busse** nach Reetum und Nesborg.
+Die Regiobusse halten an Bahnhof, Markt und Ringstraße Süd. Der Bus zum Campingplatz am See fährt über Fähranleger und Kleinen Hafen. Am Yachthafen legen die Schiffe nach Nesborg und Reetum an.
 
-### Schulen
+### Yachthafen
 
-**Grundschule** und **Gemeinschaftsschule bis Klasse zehn**, beide inklusiv geführt an der Grundschule, ohne inklusives Konzept ab der Gemeinschaftsschule. Schulleiterin: **Brigitte Asmussen (52)**. Wer Abitur will, fährt nach Reetum — mit der Regionalbahn, die dafür da ist.
+Er liegt östlich des Rasters an der Lehne (K-42) und hat 90 Liegeplätze an zwei Stegen. Gäste sind ausdrücklich willkommen. Den Bootsverleih am Anleger führt **Bastiaan Schipper (45)**, der jede Gracht auswendig kennt.
 
-### Gesundheit
+**Neeltje Prins (36), Hafenmeisterin** — vergibt Liegeplätze, nimmt die Gebühren und koordiniert die Seelinien. Von ihrem kleinen Turm am Kopf des Stegs sieht sie den halben See. Sie merkt es als Erste, wenn ein Boot nicht zurückkommt.
 
-Zwei **Hausarztpraxen** — Dr. Astrid Cornelsen (52) und Dr. Jörg Petersen (58) —, ein **Zahnarzt**, eine eigene **Apotheke**.
+### Schule und Kindergarten
 
-### Handel
+Die Grundschule (K-34) und die Gemeinschaftsschule (K-35) liegen nebeneinander an der Freiheitsstraße 2 und 6. Die Grundschule arbeitet inklusiv, danach gibt es kein eigenes Konzept mehr. Nach Klasse zehn fährt man nach Reetum, mit der Bahn oder den Zusatzfahrten der Busse. Der Kindergarten ist an der Tulpenstraße 17.
 
-**Wochenmarkt** freitags auf dem Marktplatz. Ein **Supermarkt**, die **Bäckerei Hattendorf**, ein Metzger und die Läden an der Prinzenstraße.
+**Brigitte Asmussen (52), Schulleiterin** — leitet die Gemeinschaftsschule.
 
-### Verwaltung
+### Gesundheit und Pflege
 
-**Rathaus am Markt**, dazu der **Bauhof**. Die Gemeinde führt außerdem den **Kleinen Hafen**.
+Dr. Astrid Cornelsen (52) hat ihre Praxis Am Markt 12, Dr. Jörg Petersen (58) an der Mennonitenstraße 18. Dazu kommen ein Zahnarzt und eine eigene Apotheke an der Prinzenstraße 26.
 
-### Der Widerspruch
+Das Seniorenheim Koogblick (K-32) an der Prinzenstraße 49 hat 50 Plätze. Es wird von Herbert Janssen (60) geleitet.
 
-**Gleise bis in den Ort, kein Gleis zum Hafen.** Alle paar Jahre schlägt jemand die eineinhalb Kilometer vor, und jedes Mal rechnet es sich nicht.
+### Einkauf und Geld
+
+Freitags ist Wochenmarkt auf dem Marktplatz. Der Supermarkt steht an der Ringstraße 2, Bäcker, Metzger und die meisten Läden an der Prinzenstraße. Die Kreissparkasse hat eine Filiale im Ort.
+
+**Tabea Lindqvist (25), Buchhändlerin** — verkauft auf dem Markt gebrauchte Bücher aus einem umgebauten Bäckereiwagen in Vert Jade und wohnt an der Westergracht 245 (K-46) *(Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*.
+
+### Kirchen
+
+Zur Mennonitengemeinde gehören rund 3.400 Menschen. Älteste, Prediger und Diakone wählt sie aus eigener Mitte, ohne Bischof und ohne Aufsicht von außen. Getauft werden Erwachsene, die sich selbst dafür entscheiden. Mennoniten schwören keinen Eid und leisten keinen Militärdienst. Zum Bistum Nesborg hat der Ort nie gehört.
+
+**Trijntje de Boer (61), Älteste** — trägt keine Amtstracht und keinen anderen Titel. Sie legt Wert darauf, dass die Gemeinde nichts entscheidet, was nicht alle mittragen.
+
+**Marleen Woltering (49), Pastorin** — betreut die lutherische Gemeinde am Markt mit rund 2.100 Mitgliedern.
+
+### Gemeinde und Polizei
+
+Im Rathaus sitzen die Verwaltung und der Polizeiposten. Tagsüber sind drei Beamte da, nachts und am Wochenende übernimmt die Streife aus Nesborg. Der Bauhof liegt an der Ringstraße 4.
+
+**Marijke Brouwer (52), Bürgermeisterin** — führt die Gemeinde und damit auch beide Häfen. Sie hat die Ringstraße gegen einigen Widerstand durchgesetzt.
+
+**Alrun Harders (41), Leiterin des Polizeipostens** — ist auch für Osterlund die nächste Ansprechpartnerin.
 
 ---
 
-## VI · Feuerwehr und Rettung
+## 5 · Gefahrenabwehr
 
 ### Die Wehr
 
-**44 Aktive, keine Züge.** Alle werden alarmiert; wer kommt, besetzt das nächste Fahrzeug. **Die Ersten am Haus entscheiden, was mitfährt.** Dazu eine **Jugendfeuerwehr mit achtzehn Kindern und Jugendlichen**.
+Freiwillige Feuerwehr mit 44 Aktiven, ohne Züge, dazu eine Jugendfeuerwehr mit 18 Kindern. Sie ist nach den beiden Städten die stärkste im Kreis. Wer kommt, besetzt das nächste Fahrzeug, und die Ersten am Haus entscheiden, was mitfährt. Übungsdienst ist jeden Donnerstag von 18:30 bis 22:00 Uhr.
 
-**Übungsdienst:** donnerstags, 18:30–22:00 Uhr, wöchentlich.
+**Sander Dijkstra (43), Wehrführer** — arbeitet beim Bauhof und ist tagsüber als Erster los.
 
-| Amt | Wer |
-|---|---|
-| **Wehrführer** | **Sander Dijkstra (43)**, hauptberuflich beim Bauhof der Gemeinde — tagsüber am Ort und als Erster los |
-| **Stellvertreterin** | **Femke Mulder (35)**, Maschinistin auf dem WLF, arbeitet im Kleinen Hafen |
-| **Gerätewart** | **Klaas Hoekstra (58)** — kennt die sieben Abrollbehälter und sechs Rollcontainer auswendig und weiß als Einziger, welcher Schlüssel wo hängt |
-| **Jugendwart** | **Karsten-Uwe Jansen (29)**, zugezogen |
+**Femke Mulder (35), Stellvertreterin** — ist Maschinistin auf dem Wechsellader und arbeitet im Kleinen Hafen.
 
-### Die Fahrzeuge
+**Klaas Hoekstra (58), Gerätewart** — kennt sieben Abrollbehälter und sechs Rollcontainer auswendig und weiß als Einziger, welcher Schlüssel wo hängt.
 
-**Die stärkste Wehr im Kreis nach den Städten**, mit dem **Schwerpunkt Wald und Wasser** — Lehne, Lundsee, zwei Häfen im Umkreis und die Wälder im Süden.
+**Karsten-Uwe Jansen (29), Jugendwart** — ist zugezogen.
 
-| Fahrzeug | |
-|---|---|
-| **HLF 20** | Rosenbauer AT auf MAN TGM 4×4, 2.000 l |
-| **TLF 3000/150** | Rosenbauer MT auf Unimog — Waldbrand |
-| **GW-Boot** | für das Rettungsboot |
-| **GW-L 1** | Meindl mit Pritsche, trägt **sechs Rollcontainer** |
-| **WLF 18/5900** | Meindl, 2-Achser, für **sieben Abrollbehälter** |
+### Gerätehaus
 
-### Warum beides
+Ostergracht 181, im Süden des Orts (K-17). Ein langer Backsteinbau an der Gracht mit drei Toren und Ausfahrt auf die Ringstraße.
 
-**Drei Abrollbehälter gibt es nur hier im Kreis:** **Schlauch**, **Boot** und **Waldbrand**. Dazu Bau/Unwetter, Rüst, Trinkwassernotversorgung und Pritsche.
+### Fahrzeuge
 
-**Das WLF kann immer nur einen davon fahren.** Genau deshalb gibt es den **GW-L 1**: Er verlastet **parallel** Wasserförderstelle, 500 m B-Schlauch, wasserführende Armaturen, Waldbrand, Strom/Licht und Hochwasser — **die Wasserversorgung ist damit unabhängig vom Wechsellader verfügbar.**
+| Kennung | Fahrzeug | Fahrgestell und Aufbau |
+|---|---|---|
+| 3/46-1 | HLF 20 | MAN TGM 4×4, Rosenbauer AT, 2.000 l |
+| 3/24-1 | TLF 3000/150 | Unimog U5023, Rosenbauer MT |
+| 3/57-1 | GW-Boot | Ziegler, geländegängig |
+| 3/53-1 | GW-L 1 | Scania P 280, Meindl, sechs Rollcontainer |
+| 3/65-1 | WLF 18/5900 | MAN TGS 18, Meindl, sieben Abrollbehälter |
 
-**Wenn es an der Lehne brennt**, fährt das WLF mit dem AB Waldbrand und der GW-L 1 mit Wasserförderung und Schlauch gleichzeitig hinaus.
+**Warum genau diese Ausstattung.** Der Schwerpunkt ist Wald und Wasser, denn Lehne, Lundsee, zwei Häfen und die Wälder im Süden liegen in Reichweite. Die Abrollbehälter Boot und Waldbrand gibt es nur hier, den Behälter Schlauch außerdem nur in Reetum. Das WLF trägt immer nur einen davon. Deshalb fährt der GW-L 1 Pumpe und Schlauch getrennt, und bei einem Waldbrand rücken beide gleichzeitig aus.
 
-### Wohin die Wehr fährt
+**Was das bedeutet:** Die Wehr fährt im ganzen Kreis, wenn es um Wald, Wasser oder lange Schlauchstrecken geht. Als Reserve brauchen die Städte sie nicht.
 
-**Nicht als Reserve für die Städte** — Reetum hat sechzehn Abrollbehälter, Nesborg zwölf, beide brauchen Frederikskoog nicht.
+### Rettungsdienst und Wasserrettung
 
-**Sondern als Spezialist für Wald und Wasser im ganzen Kreis:** **Waldbrand** ins Lehner Bergland und in die Wälder, **Boot** an Lehne, See und Häfen, **Schlauch** überall dort, wo lange Wegstrecken zu legen sind.
+Ein RTW und ein First Responder (BMW X3 xDrive20d) stehen im Ort, besetzt aus Reetum. Am Yachthafen 4 steht ein Container der Wasserrettung mit einem Rettungsquad, das Personal kommt bei Bedarf aus Nesborg.
 
-### Rettungsdienst
+### Hilfe von außen
 
-Ein **RTW** und ein **First Responder** (BMW X3 xDrive20d), der vor dem RTW da ist.
+| Wer kommt | Woher | Weg |
+|---|---|---|
+| **Feuerwehr Reetum** | Reetum | 17,5 km, 19 Minuten |
+| **Feuerwehr Nesborg** | Nesborg | 22,6 km, 24 Minuten |
 
 ---
 
-## VII · Wovon man lebt
+## 6 · Wovon man lebt
 
 ### Das Kleinhandwerk
 
-**Der eigentliche Charakter des Orts** — und er folgt aus der Geschichte: Die Gründer kamen als Handwerker und Händler, nicht als Bauern. Was sie mitbrachten, war Können, nicht Land.
+An der Prinzenstraße und den Grachten sitzen Werkstätten, die man sonst im Kreis kaum findet. Kundschaft bringen der Yachthafen, der Campingplatz und die Leute, die wegen der Grachten kommen. Verschickt wird mit der Bahn.
 
-Entlang der **Prinzenstraße** und an den Grachten sitzen Werkstätten, die es sonst nirgends im Kreis gibt:
+- **Schuhmanufaktur Kuiper** — Prinzenstraße 173, acht Leute, Maßschuhe für ganz Norddeutschland. **Willem Kuiper (57), Schuhmacher** — führt sie in dritter Generation. Er nimmt jedes Jahr einen Lehrling und behält selten einen.
+- **Seglerschneiderei van Dijk** — Westergracht 101, Persenninge, Segel und Reparaturen. **Fenna van Dijk (39), Seglerschneiderin** — kennt den halben Yachthafen und den ganzen Bootsbestand.
+- **Kaffeerösterei Postma** — Westergracht 45. **Lieke Postma (28), Kaffeerösterin** — hat in Bremen gelernt und vor drei Jahren eröffnet. Bei Ostwind zieht der Geruch über den halben Ort, und sie weiß, dass das ihre beste Werbung ist. Aaltje de Haan (38) aus der Wehr arbeitet bei ihr.
+- **Bäckerei Hattendorf** — Prinzenstraße 120. **Claas Hattendorf (44), Bäcker** — beliefert beide Campingplätze und fährt montags und donnerstags mit dem Brotstand nach Nesborg.
+- **Bonbonkocherei** — Prinzenstraße 60, man kann beim Ziehen zusehen.
+- **Goldschmiede** — Prinzenstraße 76.
+- **Buchbinderei** — Prinzenstraße 91.
+- **Schneiderei** — Prinzenstraße 185.
+- **Korbmacherei** — Ostergracht 66.
+- **Töpferei** — Ostergracht 143.
+- **Seifensiederei** — Westergracht 197.
 
-| Betrieb | |
-|---|---|
-| **Schuhmanufaktur** | acht Leute, Maßschuhe, Lieferung in ganz Norddeutschland |
-| **Zwei Schneidereien** | eine davon auf **Segel und Persenninge** spezialisiert — passend zum Yachthafen |
-| **Bonbonkocherei** | man kann beim Ziehen zusehen |
-| **Kaffeerösterei** | der Geruch zieht bei Ostwind über den halben Ort |
-| **Buchbinderei** | |
-| **Goldschmiede** | |
-| **Töpferei** | |
-| **Korbmacherei** | |
-| **Seifensiederei** | |
+### Der Kleine Hafen
 
-**Warum das hier funktioniert:** Der Ort hat **Laufkundschaft** — durch den Yachthafen, den Campingplatz, die Segler und die Leute, die wegen der Grachten kommen. Und er hat mit der **Regionalbahn einen Versandweg**.
+Rund fünfundzwanzig Leute arbeiten dort, alle aus dem Ort. Der Hafen gehört der Gemeinde, das Geld bleibt hier.
 
-### Die drei anderen Standbeine
+### Landwirtschaft
 
-**Der Kleine Hafen** mit rund fünfundzwanzig Beschäftigten, alle aus dem Ort — und er gehört der Gemeinde, das Geld bleibt hier.
+Der Koog wurde für den Ackerbau trockengelegt und wird so genutzt. Das Getreide geht über Bahn und Hafen hinaus.
 
-**Die Landwirtschaft** in der Marsch ringsum. Der Koog wurde zum Anbau trockengelegt und wird so genutzt; das Getreide geht über Bahn und Hafen hinaus.
+### Pendler
 
-**Pendler** nach Reetum und Nesborg — ins Klinikum, in die Verwaltung, an die Hochschule. Die Regionalbahn macht es möglich.
-
----
-
-## VIII · Menschen
-
-**Claas Hattendorf (44), Bäcker.** Fährt den Brotstand nach Nesborg und beliefert den Campingplatz an der Küste. Er ist bei der **Reetumer Wehr**, weil er dort arbeitete, als er eintrat, und nie gewechselt hat.
-
-**Trijntje de Boer (61), Älteste der Mennonitengemeinde.** Aus eigener Mitte gewählt, ohne Amtstracht und ohne Titel außer diesem. Sie legt Wert darauf, **dass die Gemeinde nichts entscheidet, was nicht alle mittragen.**
-
-**Willem Kuiper (57), Schuhmacher.** Führt die Manufaktur mit acht Leuten in dritter Generation. Maßschuhe, Lieferung bis Hamburg. Er nimmt jedes Jahr einen Lehrling und behält selten einen.
-
-**Lieke Postma (28), Kaffeerösterin.** Hat die Rösterei vor drei Jahren aufgemacht, nachdem sie in Bremen gelernt hat. **Der Geruch bei Ostwind ist ihre beste Werbung, und sie weiß es.**
-
-**Fenna van Dijk (39), Seglerschneiderin.** Persenninge, Segel, Reparaturen. Sie kennt den halben Yachthafen und den ganzen Bootsbestand.
-
-**Neeltje Prins (36), Hafenmeisterin des Yachthafens.** Vergibt Liegeplätze, nimmt die Gebühren, koordiniert die Fährlinien — und ist die Erste, die es merkt, wenn ein Boot nicht zurückkommt. Ihr kleiner Turm am Kopf des Stegs überblickt den halben See. **Sie ist die einzige Person im Kreis, die Sportboote und Linienverkehr zugleich betreut;** wenn Tide oder Wetter etwas ändern, hängt daran der Fahrplan mehrerer Orte.
-
-**Egon Westphal (62), Hafenmeister des Kleinen Hafens.** Seit dreißig Jahren dabei.
-
-**Joost Dekker (34), Kranführer und Schichtleiter** im Kleinen Hafen. Jüngster dort mit Verantwortung. **Er will Westphals Stelle, wenn der geht, und alle wissen es.**
-
-**Marijke Brouwer (52), Bürgermeisterin.** Führt die Gemeinde und damit auch den Kleinen Hafen. Sie hat die Ringstraße durchgesetzt, gegen einigen Widerstand.
-
-**Zwischen den beiden Häfen** läuft es unbürokratisch: Beide gehören der Gemeinde, werden aber getrennt geführt. Wenn im Yachthafen etwas Schweres zu bewegen ist, ruft Neeltje Prins bei Joost Dekker an.
+Viele fahren nach Reetum und Nesborg, ins Klinikum, in die Verwaltung und an die Hochschule. Die Bahn macht es möglich.
 
 ---
 
-## IX · Beziehungen zum Kreis
+## 7 · Menschen
 
-**Zu Reetum** über die **Regionalbahn**: Schüler ab Klasse elf, Pendler, Patienten ins Klinikum. Und Claas Hattendorf, der dort in der Wehr ist, obwohl er hier wohnt.
+**Pieter de Vries (52), Schuhmanufaktur** — ist seit dreißig Jahren in der Wehr und wollte nie ein Amt.
 
-**Zu Nesborg** über den Wochenmarkt — Hattendorfs Brotstand steht montags und donnerstags dort. Sonst wenig: **Die katholische Bistumsstadt und der mennonitische Grachtenort haben wenig gemeinsam.**
+**Teunis Blom (41), Bäckergeselle bei Hattendorf** — steht um vier auf und ist bei Nachtalarmen meist als Erster am Gerätehaus.
 
-**Zu Norderhavn** über die Häfen. Arbeitsteilung, keine Konkurrenz: Was über See kommt, geht dorthin; was über die Flüsse kommt, hierher.
+**Evert Vink (55), Marschbauer** — kennt jeden Feldweg im Koog und jede Zufahrt zum Wasser.
 
-**Zu Bakenoog und Fischerwerder** über den **Yachthafen**, wo die Fährlinien des Sees enden.
+**Willemke Scholten (31), Rangiererin am Ladegleis** — kuppelt Güterwagen, wenn welche kommen.
 
-**Zu den Campingplätzen:** Der **Platz am See** gehört praktisch zum Ort — Mats und Lina fahren jeden Morgen die drei Kilometer zur Schule und zum Kindergarten. Und **beide Plätze beziehen ihre Brötchen von Hattendorf.**
+**Cornelis Veenstra (61), Rentner** — war Deichvogt und erzählt gern vom alten Koog.
 
-**Zum Kreis:** Frederikskoog ist der größte Ort nach den Städten, hat aber im Kreistag kein besonderes Gewicht. **Es meldet sich selten und bekommt selten etwas.**
+**Bernd-Christian de Jong (54), Grachtenhaus am Markt** — repariert jedes Fahrrad im Ort.
 
-### Die Sonderstellung
+### Vereine
 
-Der einzige Ort, der nicht dazugehört und trotzdem der drittgrößte ist — eigene Konfession, eigene Bauweise, eigene Gründungsgeschichte.
+- **Hollandsche Kring Frederikskoog** — rund 200 Mitglieder, Alte Waage. **Dieuwke Huisman (49), Vorsitzende** — hält mit dem Verein die Sprache und den Kontakt in die Niederlande.
+- **Frederikskooger SV 1925** — 140 Mitglieder, Fußball in der siebten Liga. **Cornelis de Jong (51), Vorsitzender** — die Jugend spielt gemeinsam mit Langby.
+- **Segelverein Frederikskoog** — 90 Mitglieder, Regatten und Jugendarbeit. **Geertje van Beek (44), Vorsitzende**
+- **Yachtclub Frederikskoog** — 60 Mitglieder, Liegeplätze und Törns. **Bastiaan de Wit (58), Vorsitzender**
+- **Mennonitischer Gemeindeverein** — 85 Mitglieder, unterhält Versammlungshaus, Friedhof und die Kirchenbücher seit 1687. **Jantje de Graaf (56), Vorsitzende**
+- **Feuerwehrverein Frederikskoog** — 95 Mitglieder. **Cornelis Jonker (55), Vorsitzender** — war früher selbst Wehrführer.
+
+### Feste
+
+**Tradition:** Am 27. April ist Koningsdag, mit oranjen Fähnchen auf Markt und Grachten und einem Flohmarkt für Kinder.
+
+**Tradition:** Im Herbst hält die Mennonitengemeinde ein gemeinsames Erntemahl, zu dem alle etwas beitragen.
+
+**Tradition:** Am 5. Dezember kommt Sinterklaas mit dem Boot die Westergracht herunter, und der halbe Ort steht an den Brücken.
+
+**Tradition:** An Heiligabend spielen Bläser von oben über die Grachten. Auf dem Wasser hört man sie am besten.
+
+---
+
+## 8 · Beziehungen
+
+### Zu Reetum
+
+Schüler ab Klasse elf, Pendler und Patienten fahren mit der Bahn. Claas Hattendorf ist in Reetum bei der Feuerwehr, obwohl er hier wohnt, ebenso sein Sohn Nils.
+
+### Zu Nesborg
+
+Man trifft sich an Hattendorfs Brotstand auf dem Wochenmarkt. Sonst haben die katholische Bistumsstadt und der mennonitische Grachtenort wenig gemeinsam.
+
+### Zu Norderhavn
+
+Was über See kommt, geht dorthin. Was über den Fluss kommt, geht in den Kleinen Hafen.
+
+### Zu Langby
+
+Beide Orte stellen eine gemeinsame Fußballjugend. Die RB 1 verbindet sie ohne Umstieg.
+
+### Zu Osterlund und Holtum
+
+Osterlund kauft hier ein und geht hier zum Arzt. Mit Holtums Wehr trägt Frederikskoog die Waldbrandausstattung des Kreises.
+
+### Zu den Campingplätzen
+
+Der Platz am See gehört praktisch zum Ort. Mats und Lina, die Kinder der Betreiber, fahren mit dem Bus hierher zur Schule und in den Kindergarten. Beide Plätze bekommen ihre Brötchen von Hattendorf.
+
+### Zum Kreis
+
+Im Kreistag hat das größte Dorf kein besonderes Gewicht. Es meldet sich selten und bekommt selten etwas.

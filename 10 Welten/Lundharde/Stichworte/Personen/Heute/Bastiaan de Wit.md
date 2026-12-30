@@ -5,12 +5,12 @@ id: LU-P-01022
 welt: "[[Lundharde]]"
 aliases: ["LU-P-01022"]
 alter: 58
-viertel: []
+viertel: ["[[Frederikskoog]]"]
 organisation: []
-rolle: "Vorsitz: Bastiaan de Wit (58)"
+rolle: "Vorsitzender"
 ort: ["[[Frederikskoog]]"]
-ort_art: "Organisation"
-quelle: ["Vereinsbuch_der_Lundharde"]
+ort_art: "Viertel"
+quelle: ["Dorfbuch_Frederikskoog", "Vereinsbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Bastiaan de Wit
@@ -18,13 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre
+58 Jahre · Vorsitzender · Frederikskoog
 
 ## Stichworte
+- Bastiaan de Wit (58), Vorsitzender
 - Vorsitz: Bastiaan de Wit (58)
 
 ## Verbunden mit
-- [[Yachtclub Frederikskoog]]
+- [[Frederikskoog]] · [[Yachtclub Frederikskoog]]
 
 ## Fundstellen
+- [[Dorfbuch_Frederikskoog#Vereine]]
 - [[Vereinsbuch_der_Lundharde#Am Wasser]]
