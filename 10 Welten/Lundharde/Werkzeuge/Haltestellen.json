@@ -1317,7 +1317,7 @@
   },
   "Autofähre Norderhavn–Sandhörn": {
    "art": "Schiff",
-   "takt": "stündlich",
+   "takt": "nach der Tide",
    "km": 2.3,
    "halte": [
     "Norderhavn, Fähranleger Sandhörn",

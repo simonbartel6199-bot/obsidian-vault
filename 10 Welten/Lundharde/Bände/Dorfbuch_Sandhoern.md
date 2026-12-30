@@ -17,7 +17,7 @@ Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Sandhoern.svg|Gesamtkarte, Aussc
 | **Fläche** | 1,95 km² |
 | **Lage** | auf einer Halbinsel an der Nordostseite der Sundmündung, gegenüber von Norderhavn |
 | **Gliederung** | Hafenviertel am Wasser, Dorfteil auf der Höhe |
-| **Anbindung** | Autofähre nach Norderhavn, stündlich · RE 1 · Regiobusse nach Reetum und Nesborg, je stündlich · Landstraße L 10 nach Osten |
+| **Anbindung** | Autofähre nach Norderhavn, nach der Tide · RE 1 · Regiobusse nach Reetum und Nesborg, je stündlich · Landstraße L 10 nach Osten |
 | **Zuständigkeiten** | eigene Gemeinde mit Ortsrat · eigene Freiwillige Feuerwehr · RTW am Ort, besetzt aus Nesborg · Polizeistreife aus Nesborg |
 | **Prägung** | **die Dorfgenossenschaft, die entscheidet, wer einzieht** |
 
@@ -118,7 +118,7 @@ Der achteckige Turm (K-02) steht südlich des Orts auf der Landzunge, gelber Bac
 
 ### Fähre
 
-Die Westersund bringt Autos, Lastwagen und Fußgänger stündlich nach Norderhavn. Sie hat wenig Tiefgang und fährt bei fast jeder Tide, nur sehr starke Ebbe hält sie auf. Bei Sturm fällt sie aus, dann bleibt der Zug.
+Die Westersund bringt Autos, Lastwagen und Fußgänger nach Norderhavn. Sie fährt nach der Tide, der Fahrplan wechselt täglich. Wer die letzte Abfahrt verpasst, wartet auf das nächste Hochwasser oder nimmt den Zug. Bei Sturm fällt sie aus.
 
 ### Bahn und Bus
 
@@ -200,7 +200,7 @@ Am Ort steht ein RTW, den die Wache Nesborg besetzt. Am Yachthafen 3 steht ein C
 | Wer kommt | Woher | Weg |
 |---|---|---|
 | **Feuerwehr Nesborg** | Nesborg | 22,5 km über Land, 23 Minuten |
-| **Feuerwehr Reetum** | Reetum | 15,2 km, dazwischen die Autofähre |
+| **Feuerwehr Reetum** | Reetum | 15,2 km, nur wenn die Autofähre fährt |
 | **Seenotrettungskreuzer** | Bakendorp | 5,2 km über Wasser |
 | **Hilfeleistungslöschboot** | Reetum | über Wasser |
 | **Feuerlöschboot** | Nesborg | über Wasser |

@@ -18,7 +18,7 @@ Einwohner: 1.800 · Durchschnittsalter 47 Jahre
 - Fläche: 1,95 km²
 - Lage: auf einer Halbinsel an der Nordostseite der Sundmündung, gegenüber von Norderhavn
 - Gliederung: Hafenviertel am Wasser, Dorfteil auf der Höhe
-- Anbindung: Autofähre nach Norderhavn, stündlich · RE 1 · Regiobusse nach Reetum und Nesborg, je stündlich · Landstraße L 10 nach Osten
+- Anbindung: Autofähre nach Norderhavn, nach der Tide · RE 1 · Regiobusse nach Reetum und Nesborg, je stündlich · Landstraße L 10 nach Osten
 - Zuständigkeiten: eigene Gemeinde mit Ortsrat · eigene Freiwillige Feuerwehr · RTW am Ort, besetzt aus Nesborg · Polizeistreife aus Nesborg
 - # Dorfbuch Sandhörn
 - Überblick: Ein Fischerdorf auf einer Halbinsel am Sund, unten dicht und grün bewachsen, oben offen und voller Gärten
@@ -31,7 +31,7 @@ Einwohner: 1.800 · Durchschnittsalter 47 Jahre
 - Der Dorfteil: Größere Häuser aus Bruchstein mit Sandsteingewänden und Steinplattendach, jedes frei in seinem Garten
 - Die Laternen: Dreiflammige Gusskandelaber, 3,35 m hoch, sechsseitig und mit kanneliertem Mast, stehen im ganzen Ort
 - Der Leuchtturm: Der achteckige Turm (K-02) steht südlich des Orts auf der Landzunge, gelber Backstein mit roten Flicken und roter Laterne
-- Fähre: Die Westersund bringt Autos, Lastwagen und Fußgänger stündlich nach Norderhavn
+- Fähre: Die Westersund bringt Autos, Lastwagen und Fußgänger nach Norderhavn
 - Bahn und Bus: Der RE 1 fährt ohne Umstieg nach Reetum und nach Nesborg
 - Der Yachthafen: Ein Steg, eine kleine Hafenmeisterei und fast nur Fischerboote (K-06)
 - Gesundheit: Dr. Leetje Wittbek (49), Hausärztin — hat die Praxis an der Dorfstraße 47 und wohnt darüber

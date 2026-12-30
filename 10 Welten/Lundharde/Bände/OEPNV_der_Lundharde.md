@@ -179,9 +179,9 @@ Morgens kommen so die Kinder aus **Frederikskoog, Holtum und Osterlund nach Reet
 
 ### Autofähre Norderhavn – Sandhörn
 
-**Ein Schiff, stündlich.** Drei Kilometer über den Westersund.
+**Ein Schiff, nach der Tide.** Drei Kilometer über den Westersund. Der Fahrplan wechselt täglich.
 
-**Geringer Tiefgang** — sie ist **nur bei starker Ebbe betroffen** und fährt im Normalfall durch.
+**Um Niedrigwasser liegt sie still.** Wer dann hinüber will, nimmt den **RE 1**.
 
 ### Personenfähre Norderhavn – Bakendorp
 
@@ -263,10 +263,10 @@ Morgens kommen so die Kinder aus **Frederikskoog, Holtum und Osterlund nach Reet
 |---|---|
 | **Wendigkeit** | **wendet ohne Positionsänderung** |
 | **Stoppweg** | eineinhalb bis zwei Schiffslängen, **80 bis 120 m** |
-| **Tiefgang** | gering — **nur bei starker Ebbe betroffen** |
+| **Tiefgang** | gering, aber **um Niedrigwasser liegt sie still** |
 | **Ladung** | Autos, Lastwagen, Zweiräder, Personen |
 
-**Ein Schiff, stündlich, drei Kilometer.**
+**Ein Schiff, drei Kilometer, nach der Tide.**
 
 #### Bakenoog I — Personenfähre Norderhavn – Bakendorp
 
@@ -469,7 +469,7 @@ Wer die letzte Fähre verpasst, kommt am selben Tag nicht mehr auf die Insel zur
 
 ### Sandhörn zur Arbeit
 
-**Fähre nach Norderhavn: 3 km, stündlich.** Über Land wären es 62.
+**Fähre nach Norderhavn: 3 km, nach der Tide.** Fährt sie nicht, bleibt der RE 1. Über Land wären es 62.
 
 Mit Monats- oder Jahreskarte ist die Fahrt eingeschlossen; das machen die meisten, die drüben arbeiten.
 

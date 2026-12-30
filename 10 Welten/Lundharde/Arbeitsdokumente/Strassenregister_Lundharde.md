@@ -1173,7 +1173,7 @@ Straßen zwischen den Orten, ohne Hausnummern. L-Straßen gehen durch, K-Straße
 | Schulfahrt Heidhus–Reetum | Bus | Schulzeiten | 24,9 km | Abzweig Heidhus – Abzweig Werderkamp – Reetum, Nordertor | K 102, L 2, L 1 |
 | RE 1 | Bahn | 4–6 stündlich, 6–20 halbstündlich, 20–23 stündlich | 41,8 km | Frederikskoog, Bahnhof – Reetum, Bahnhof / ZOB – Norderhavn, Güterbahnhof – Sandhörn, Bahnhofssteg – Nesborg, Bahnhof | – |
 | RB 1 | Bahn | stündlich 5:30–22:30 | 19,7 km | Frederikskoog, Bahnhof – Reetum, Bahnhof / ZOB – Langby, Bahnhof | – |
-| Autofähre Norderhavn–Sandhörn | Schiff | stündlich | 2,3 km | Norderhavn, Fähranleger Sandhörn – Sandhörn, Fähranleger | – |
+| Autofähre Norderhavn–Sandhörn | Schiff | nach der Tide | 2,3 km | Norderhavn, Fähranleger Sandhörn – Sandhörn, Fähranleger | – |
 | Personenfähre Norderhavn–Bakendorp | Schiff | 3 x täglich nach der Tide | 4,0 km | Norderhavn, Fähranleger – Bakendorp, Fähranleger | – |
 | Seelinie 1 | Schiff | – | 13,0 km | Nesborg, Fähranleger – Reetum, Nordertor | – |
 | Seelinie 2 | Schiff | – | 14,2 km | Nesborg, Fähranleger – Frederikskoog, Fähranleger | – |
