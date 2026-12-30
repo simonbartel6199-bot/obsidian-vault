@@ -17,7 +17,7 @@ Rosenstraße
 ## Stichworte
 
 ## Verbunden mit
-- [[Sülzviertel]] · [[Nesborg]]
+- [[Sülzviertel]] · [[Nesborg]] · [[Gemeindesaal Sülzviertel (Nesborg)]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#Die Straßen des Sülzviertels]]

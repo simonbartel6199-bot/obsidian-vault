@@ -1649,7 +1649,7 @@ Kompendium: [[Dom_St_Petri|Dom St Petri]] · Grundriss:
 
 ### N-04 · Domhof · **B**
 
-*Anlage: mittelalterlich, seit 1937 beim Kreis · Stil: geistlicher Wirtschaftshof · Standort: östlich am Dom, Domhalbinsel*
+*Anlage: mittelalterlich, seit 1937 beim Kreis · Stil: geistlicher Wirtschaftshof · Standort: östlich am Dom, Domhalbinsel · Adresse: Domhof 1 (Dompropstei), 2 (Domsingschule), 3 (Bistumsverwaltung)*
 
 **Geistlicher Grund** — **er kam erst 1937 zum Kreis** und gehört bis heute dem **Stift**, nicht der Stadt.
 
@@ -1735,7 +1735,7 @@ Kompendium: [[Dom_St_Petri|Dom St Petri]] · Grundriss:
 ### N-08 · St. Marien · **A**
 
 *Baujahr: Mittelalter, als Klosterkirche, **1:1 wiederaufgebaut nach 1683** · Stil: Backsteingotik · Standort:
-Marktviertel · Adresse: Wiesenweg 12*
+Marktviertel · Adresse: Marktgasse 43*
 
 **Ehemalige Klosterkirche**, katholisch. **Das Kloster ist verschwunden**, ein Rest des Wirtschaftshofs steht noch.
 
@@ -2239,7 +2239,7 @@ Zum Wasser hin **gezielt freigehaltene Blickschneisen** durch die Baumgruppen �
 
 | | |
 |---|---|
-| **Länge** | rund **340 m** von Ufer zu Ufer |
+| **Länge** | rund **1,2 km** von See zu See |
 | **Breite** | **28 bis 34 m** |
 | **Ufer** | beidseits **gemauerte Böschungen** |
 | **Südseite** | die **Herrenstraße** |
@@ -2358,7 +2358,7 @@ Zum Wasser hin **gezielt freigehaltene Blickschneisen** durch die Baumgruppen �
 
 ### N-28 · Nesborg-Arena · **A**
 
-*Baujahr: 2016 · Stil: moderne Sportarena · Standort: an der Landstraße, neben dem Fußballplatz*
+*Baujahr: 2016 · Stil: moderne Sportarena · Standort: an der Landstraße, neben dem Fußballplatz · Adresse: Landstraße 5*
 
 **Multifunktionshalle mit 4.000 Plätzen** — **die größte Halle des Kreises**.
 
@@ -2387,7 +2387,7 @@ Zum Wasser hin **gezielt freigehaltene Blickschneisen** durch die Baumgruppen �
 
 ### N-29 · Fußballplatz · **C**
 
-*Standort: an der Landstraße, neben der Arena*
+*Standort: an der Landstraße, neben der Arena · Adresse: Landstraße 3*
 
 - **Rasenplatz** mit kleiner überdachter Tribüne
 - **Kein Stadion** — Bandenwerbung, Kassenhäuschen, Vereinsheim
@@ -2412,7 +2412,7 @@ Zum Wasser hin **gezielt freigehaltene Blickschneisen** durch die Baumgruppen �
 
 ### N-31 · Hotels im Backsteinlook · **E**
 
-*Standort: am Bahnhofsvorplatz und an der Kurparkkante*
+*Standort: am Bahnhofsvorplatz und an der Kurparkkante · Adresse: Bahnhofsgasse 1, Promenade 4 und 36*
 
 **Die einzigen Neubauten, die als Ensemble auftreten.**
 
@@ -2459,7 +2459,7 @@ Zum Wasser hin **gezielt freigehaltene Blickschneisen** durch die Baumgruppen �
 
 ### N-35 · Seniorenresidenz Domblick · **C**
 
-*Baujahr: Barockraster, Umbau zum Pflegeheim · Stil: Backstein-Giebelhaus · Standort: Landteil Nesborg, nahe der Domhalbinsel*
+*Baujahr: Barockraster, Umbau zum Pflegeheim · Stil: Backstein-Giebelhaus · Standort: Landteil Nesborg, nahe der Domhalbinsel · Adresse: Westwall 59*
 
 Ehemaliges Giebelhaus-Ensemble im Barockraster, zwei benachbarte Häuser zusammengelegt, Traufhöhe unverändert. **75 Plätze.** Leitung: Sigrid Matthiesen (54).
 
@@ -2467,7 +2467,7 @@ Ehemaliges Giebelhaus-Ensemble im Barockraster, zwei benachbarte Häuser zusamme
 
 ### N-36 · Haus am Kurpark · **C**
 
-*Baujahr: Gründerzeit als Kurpension, Umbau zum Pflegeheim · Stil: Historismus · Standort: Marktviertel, am Kurpark*
+*Baujahr: Gründerzeit als Kurpension, Umbau zum Pflegeheim · Stil: Historismus · Standort: Marktviertel, am Kurpark · Adresse: Promenade 61*
 
 Ehemaliges Kurpensionsgebäude, kirchlich übernommen. **65 Plätze.** Leitung: Frank Reich (51).
 
@@ -2508,7 +2508,7 @@ Nutzt abends auch die **Volkshochschule**, die kein eigenes Gebäude hat.
 
 ### N-39 · Polizeiwache Nesborg · **C**
 
-*Baujahr: um 1900, ehemalige Bootswerft-Werkstatt · Stil: Backstein mit Sheddach · Standort: Landstraße, nahe Busdepot und Sportanlage*
+*Baujahr: um 1900, ehemalige Bootswerft-Werkstatt · Stil: Backstein mit Sheddach · Standort: Landstraße, nahe Busdepot und Sportanlage · Adresse: Landstraße 36*
 
 - Werkhalle mit hohem Sheddach, Werkstatttor zur einstigen Bootswerft noch erkennbar
 - Wachleiter: **Reiko Ahlborn (47)**, rund 40 Beamte
@@ -2517,7 +2517,7 @@ Nutzt abends auch die **Volkshochschule**, die kein eigenes Gebäude hat.
 
 ### N-40 · Freikirche Nesborg · **B**
 
-*Baujahr: Werkstatthalle, frühes 20. Jahrhundert · Stil: Backstein mit Sheddach · Standort: Sülzviertel*
+*Baujahr: Werkstatthalle, frühes 20. Jahrhundert · Stil: Backstein mit Sheddach · Standort: Sülzviertel · Adresse: Gerberstraße 48*
 
 **Seit 1989** in der umgebauten Halle, rund 500 Mitglieder — die mit Abstand jüngste Gemeinde des Kreises.
 
@@ -2534,7 +2534,7 @@ Pastor: **Micha Roth (39)**. Ältestenrat-Vorsitz: **Tobias Grothe (44)**.
 
 ### N-41 · Ruderclub Nesborg, Bootshaus am Kanal · **C**
 
-*Baujahr: um 1900 · Stil: Backstein mit Klinkerzier, Flachdach · Standort: Kanal und Brücken*
+*Baujahr: um 1900 · Stil: Backstein mit Klinkerzier, Flachdach · Standort: Kanal und Brücken · Adresse: Herrenstraße 6*
 
 - Rundbogige Toreinfahrt zum Kanal für die Achter
 - Vereinsfarben am Türrahmen, wie beim Reetumer Pendant
@@ -2552,7 +2552,7 @@ Pastor: **Micha Roth (39)**. Ältestenrat-Vorsitz: **Tobias Grothe (44)**.
 
 ### N-43 · Gemeindesaal Sülzviertel · **C**
 
-*Baujahr: um 1900 als Giebelhaus · Stil: Backstein-Giebelhaus mit farbig abgesetztem Ziergiebel · Standort: Sülzviertel*
+*Baujahr: um 1900 als Giebelhaus · Stil: Backstein-Giebelhaus mit farbig abgesetztem Ziergiebel · Standort: Sülzviertel · Adresse: Rosenstraße 41*
 
 - Gezackter Ziergiebel in Kontrastfarbe zur Backsteinfassade
 - Mehrfach genutzt: kleine evangelische Außenstelle sonntags früh, Schachclub mittwochs
@@ -2561,7 +2561,7 @@ Pastor: **Micha Roth (39)**. Ältestenrat-Vorsitz: **Tobias Grothe (44)**.
 
 ### N-44 · Busdepot Nesborg · **C**
 
-*Baujahr: ehemalige Bootswerft-Werkhalle, frühes 20. Jahrhundert · Stil: Backstein mit Sheddach · Standort: Landstraße, nahe Polizeiwache und Sportanlage*
+*Baujahr: ehemalige Bootswerft-Werkhalle, frühes 20. Jahrhundert · Stil: Backstein mit Sheddach · Standort: Landstraße, nahe Polizeiwache und Sportanlage · Adresse: Landstraße 34*
 
 - Hohes Sheddach mit durchgehendem Oberlicht über den Stellplätzen
 - Ziegelrotes Mauerwerk mit hellem Ziergesims

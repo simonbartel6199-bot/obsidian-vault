@@ -329,6 +329,250 @@
     "Stadtlinie 5"
    ],
    "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Fähranleger",
+   "lage": "Promenade, am Fähranleger",
+   "x": 30471,
+   "y": 19622,
+   "linien": [
+    "Stadtlinie 2",
+    "Stadtlinie 3"
+   ],
+   "umstieg": [
+    "Seelinien 1 und 2"
+   ]
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Kurpark",
+   "lage": "Promenade, Ecke Wattstraße, am Wandelweg",
+   "x": 31036,
+   "y": 19510,
+   "linien": [
+    "Stadtlinie 1",
+    "Stadtlinie 2",
+    "Stadtlinie 3"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Bahnhof",
+   "lage": "Kalkbergstraße, am Bahnhofsvorplatz",
+   "x": 31440,
+   "y": 19760,
+   "linien": [
+    "Stadtlinie 1",
+    "Stadtlinie 2",
+    "Stadtlinie 4",
+    "Regiobus Nesborg–Frederikskoog",
+    "Regiobus Nesborg–Langby",
+    "Regiobus Nesborg–Sandhörn",
+    "Regiobus Nesborg–Bakendorp",
+    "Regiobus Nesborg–Holtum",
+    "Regiobus Nesborg–Osterlund"
+   ],
+   "umstieg": [
+    "RE 1"
+   ]
+  },
+  {
+   "ort": "Nesborg",
+   "name": "St. Marien",
+   "lage": "Kalkbergstraße, Ecke Marktgasse",
+   "x": 31411,
+   "y": 20215,
+   "linien": [
+    "Stadtlinie 2",
+    "Stadtlinie 4"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Markt",
+   "lage": "Deichstraße, an der Ostseite des Marktes",
+   "x": 31197,
+   "y": 20295,
+   "linien": [
+    "Stadtlinie 1",
+    "Stadtlinie 3"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Große Bäckerstraße",
+   "lage": "Große Bäckerstraße, zwischen Deich- und Kalkbergstraße",
+   "x": 31260,
+   "y": 21084,
+   "linien": [
+    "Stadtlinie 1",
+    "Stadtlinie 2",
+    "Stadtlinie 3",
+    "Stadtlinie 4"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Feldstraße",
+   "lage": "Große Bäckerstraße, Ecke Feldstraße",
+   "x": 32189,
+   "y": 20952,
+   "linien": [
+    "Stadtlinie 2"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Westwall",
+   "lage": "Westwall, südlich der Lundburgbrücke",
+   "x": 30431,
+   "y": 21050,
+   "linien": [
+    "Stadtlinie 1"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Kapitelstraße",
+   "lage": "Kapitelstraße, Ecke Stiftsgasse, Zugang zum Dom",
+   "x": 29775,
+   "y": 20886,
+   "linien": [
+    "Stadtlinie 1"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Stintmarkt",
+   "lage": "Stintmarkt, Ecke Beginenweg",
+   "x": 28934,
+   "y": 21222,
+   "linien": [
+    "Stadtlinie 1"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Pfaffenweg",
+   "lage": "Stintmarkt, Ecke Stiftsgasse, unterhalb des Pfaffenwegs",
+   "x": 29660,
+   "y": 21761,
+   "linien": [
+    "Stadtlinie 1"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Herrenbrücke",
+   "lage": "Herrenstraße, an der Feuerwache",
+   "x": 30455,
+   "y": 21645,
+   "linien": [
+    "Stadtlinie 1",
+    "Stadtlinie 4"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "St. Laurentius",
+   "lage": "Lindenweg, hinter dem Kirchhof",
+   "x": 30896,
+   "y": 21640,
+   "linien": [
+    "Stadtlinie 3"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Am Sande",
+   "lage": "Am Sande, Platzmitte",
+   "x": 30872,
+   "y": 22179,
+   "linien": [
+    "Stadtlinie 1",
+    "Stadtlinie 3",
+    "Stadtlinie 4"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Ostwall",
+   "lage": "Ecke Ostwall, Wallstraße und Am Sande",
+   "x": 31562,
+   "y": 22212,
+   "linien": [
+    "Stadtlinie 3",
+    "Stadtlinie 4"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Friedhof",
+   "lage": "Landstraße, vor dem Friedhof",
+   "x": 32331,
+   "y": 22092,
+   "linien": [
+    "Stadtlinie 3"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Arena",
+   "lage": "Landstraße, zwischen Fußballplatz und Arena",
+   "x": 32519,
+   "y": 22200,
+   "linien": [
+    "Stadtlinie 3"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "St. Katharinen",
+   "lage": "Malerstraße, vor der Kirche",
+   "x": 31151,
+   "y": 22725,
+   "linien": [
+    "Stadtlinie 4"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Wallstraße",
+   "lage": "Wallstraße, Ecke Malerstraße",
+   "x": 31110,
+   "y": 23499,
+   "linien": [
+    "Stadtlinie 4"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Nesborg",
+   "name": "Papenstraße",
+   "lage": "Wallstraße, östlich der Papenstraße",
+   "x": 31785,
+   "y": 23060,
+   "linien": [
+    "Stadtlinie 4"
+   ],
+   "umstieg": []
   }
  ],
  "linienwege": {
@@ -389,6 +633,48 @@
    "Yachthafen",
    "Uferstraße",
    "Hafenstraße Süd"
+  ],
+  "Nesborg, Stadtlinie 1": [
+   "Bahnhof",
+   "Kurpark",
+   "Markt",
+   "Große Bäckerstraße",
+   "Westwall",
+   "Kapitelstraße",
+   "Stintmarkt",
+   "Pfaffenweg",
+   "Herrenbrücke",
+   "Am Sande"
+  ],
+  "Nesborg, Stadtlinie 2": [
+   "Fähranleger",
+   "Kurpark",
+   "Bahnhof",
+   "St. Marien",
+   "Große Bäckerstraße",
+   "Feldstraße"
+  ],
+  "Nesborg, Stadtlinie 3": [
+   "Fähranleger",
+   "Kurpark",
+   "Markt",
+   "Große Bäckerstraße",
+   "St. Laurentius",
+   "Am Sande",
+   "Ostwall",
+   "Friedhof",
+   "Arena"
+  ],
+  "Nesborg, Stadtlinie 4": [
+   "Bahnhof",
+   "St. Marien",
+   "Große Bäckerstraße",
+   "Herrenbrücke",
+   "Am Sande",
+   "St. Katharinen",
+   "Wallstraße",
+   "Papenstraße",
+   "Ostwall"
   ]
  }
 }

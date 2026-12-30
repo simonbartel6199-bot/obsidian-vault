@@ -113,6 +113,15 @@ Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
 Über die Hauptstraßen, zum **Fähranleger**, durch den **Kurpark** und je eine Nebenstraße. **Die Domhalbinsel wird über die zwei Brücken erschlossen.**
 
+| Linie | Viertel | Verlauf |
+|---|---|---|
+| 1 | Domhalbinsel | Bahnhof – Kurpark – Markt – Große Bäckerstraße – Westwall – Kapitelstraße – Stintmarkt – Pfaffenweg – Herrenbrücke – Am Sande |
+| 2 | Marktviertel | Fähranleger – Kurpark – Bahnhof – St. Marien – Große Bäckerstraße – Feldstraße |
+| 3 | Sandviertel | Fähranleger – Kurpark – Markt – Große Bäckerstraße – St. Laurentius – Am Sande – Ostwall – Friedhof – Arena |
+| 4 | Sülzviertel | Bahnhof – St. Marien – Große Bäckerstraße – Herrenbrücke – Am Sande – St. Katharinen – Wallstraße – Papenstraße – Ostwall |
+
+Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
+
 **Viertelstundentakt.** Depot draußen an der **Landstraße**.
 
 ### Die Regiobusse

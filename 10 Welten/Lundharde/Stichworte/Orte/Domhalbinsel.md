@@ -21,7 +21,7 @@ Autofrei
 - Und alle anderen kommen zum Gehen
 
 ## Verbunden mit
-- [[Nesborg]] · [[Uferstraße]] · [[Stintmarkt]] · [[Domhof (Nesborg)]] · [[Domplatz (Nesborg)]] · [[Domschule (Nesborg)]] · [[Kreuzgang mit Kräutergarten (Nesborg)]] · [[Lundburggasse (Nesborg)]] · [[Seniorenresidenz Domblick (Nesborg)]] · [[Beleuchtete Häuser im Dorfteil]] · [[Lebendiger Adventskalender]] · [[Tag des offenen Denkmals (Nesborg)]] · [[Alma Petersen]] · [[Gesa Momsen]] · [[Jan-Otto Andresen]] · [[Der Schatz der Lundburg]] · [[Beginenweg]] · [[Bischofsgang]] · [[Kapitelstraße]] · [[Kreuzgangstraße]] · [[Küsterweg]] · [[Lundburggasse]] · [[Pfaffenweg]] · [[Propsteistraße]]
+- [[Nesborg]] · [[Uferstraße]] · [[Stintmarkt]] · [[Domhof (Nesborg)]] · [[Domplatz (Nesborg)]] · [[Domschule (Nesborg)]] · [[Kreuzgang mit Kräutergarten (Nesborg)]] · [[Lundburggasse (Nesborg)]] · [[Seniorenresidenz Domblick (Nesborg)]] · [[Beleuchtete Häuser im Dorfteil]] · [[Lebendiger Adventskalender]] · [[Tag des offenen Denkmals (Nesborg)]] · [[Alma Petersen]] · [[Gesa Momsen]] · [[Jan-Otto Andresen]] · [[Der Schatz der Lundburg]] · [[Beginenweg]] · [[Bischofsgang]] · [[Grüner Weg]] · [[Kapitelstraße]] · [[Küsterweg]] · [[Lundburggasse]] · [[Propsteistraße]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#Domhalbinsel]]

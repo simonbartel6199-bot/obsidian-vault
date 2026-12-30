@@ -23,7 +23,7 @@ Das Mittelstück zwischen Großer Bäckerstraße und Am Sande, das kleinste der 
 - Der Charakter in einem Satz: das Viertel, über das am wenigsten geredet wird — und in dem die meisten Leute wohnen, die bleiben wollen
 
 ## Verbunden mit
-- [[Nesborg]] · [[Am Sande (Nesborg)]] · [[Jahrmarkt]] · [[St. Laurentius (Nesborg)]] · [[Sandschule (Nesborg)]] · [[Bettina Loose]] · [[Delphine Ahlmann]] · [[Ahornweg]] · [[Gartengasse]] · [[Große Bäckerstraße]] · [[Laurentiusgasse]] · [[Lindengasse]] · [[Lindenweg]] · [[Ostwall]] · [[Westwall-Herrenstraße]]
+- [[Nesborg]] · [[Am Sande (Nesborg)]] · [[Jahrmarkt]] · [[St. Laurentius (Nesborg)]] · [[Sandschule (Nesborg)]] · [[Bettina Loose]] · [[Delphine Ahlmann]] · [[Ahornweg]] · [[Gartengasse]] · [[Große Bäckerstraße]] · [[Laurentiusgasse]] · [[Lindenweg]] · [[Ostwall]] · [[Sandgasse]] · [[Westwall-Herrenstraße]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#Sandviertel]]

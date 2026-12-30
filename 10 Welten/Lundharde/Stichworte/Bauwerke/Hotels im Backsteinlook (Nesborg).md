@@ -6,6 +6,7 @@ aliases: ["N-31", "Hotels im Backsteinlook"]
 liegt_in: "[[Nesborg]]"
 nummer: N-31
 stufe: "E"
+adresse: "Bahnhofsgasse 1, Promenade 4 und 36"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -14,7 +15,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Standort: am Bahnhofsvorplatz und an der Kurparkkante
+Standort: am Bahnhofsvorplatz und an der Kurparkkante · Adresse: Bahnhofsgasse 1, Promenade 4 und 36
 
 ## Stichworte
 - Die einzigen Neubauten, die als Ensemble auftreten

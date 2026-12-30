@@ -7,6 +7,7 @@ liegt_in: "[[Domhalbinsel]]"
 nummer: N-04
 stufe: "B"
 stil: "geistlicher Wirtschaftshof"
+adresse: "Domhof 1 (Dompropstei), 2 (Domsingschule), 3 (Bistumsverwaltung)"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -15,7 +16,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Anlage: mittelalterlich, seit 1937 beim Kreis · Stil: geistlicher Wirtschaftshof · Standort: östlich am Dom, Domhalbinsel
+Anlage: mittelalterlich, seit 1937 beim Kreis · Stil: geistlicher Wirtschaftshof · Standort: östlich am Dom, Domhalbinsel · Adresse: Domhof 1 (Dompropstei), 2 (Domsingschule), 3 (Bistumsverwaltung)
 
 ## Stichworte
 - Geistlicher Grund — er kam erst 1937 zum Kreis und gehört bis heute dem Stift, nicht der Stadt

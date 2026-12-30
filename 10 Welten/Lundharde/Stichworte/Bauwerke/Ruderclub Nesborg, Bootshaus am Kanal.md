@@ -8,6 +8,7 @@ nummer: N-41
 stufe: "C"
 zeit: "um 1900"
 stil: "Backstein mit Klinkerzier, Flachdach"
+adresse: "Herrenstraße 6"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: um 1900 · Stil: Backstein mit Klinkerzier, Flachdach · Standort: Kanal und Brücken
+Baujahr: um 1900 · Stil: Backstein mit Klinkerzier, Flachdach · Standort: Kanal und Brücken · Adresse: Herrenstraße 6
 
 ## Stichworte
 - Rundbogige Toreinfahrt zum Kanal für die Achter

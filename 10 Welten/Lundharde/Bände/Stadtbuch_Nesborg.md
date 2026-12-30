@@ -7,7 +7,7 @@ dokumentart: kanon
 
 ---
 
-**Plan:** [[10 Welten/Lundharde/Plaene/Orte/Nesborg_Stadtplan.svg|Nesborg Stadtplan]] — Domhalbinsel, Brücken, Landteil mit Barockraster und die vier Viertel. **Wappen:** [[10 Welten/Lundharde/Plaene/Wappen/Nesborg_Wappen.svg|Nesborg Wappen]].
+**Karte:** [[10 Welten/Lundharde/Plaene/Gesamtkarte_Nesborg.svg|Gesamtkarte, Ausschnitt Nesborg]] mit [[Strassenregister_Lundharde|Straßenregister]]. **Älterer Plan:** [[10 Welten/Lundharde/Plaene/Orte/Nesborg_Stadtplan.svg|Nesborg Stadtplan]] — Domhalbinsel, Brücken, Landteil mit Barockraster und die vier Viertel. **Wappen:** [[10 Welten/Lundharde/Plaene/Wappen/Nesborg_Wappen.svg|Nesborg Wappen]].
 
 ## I · Überblick
 
@@ -310,6 +310,8 @@ Sieben Querstraßen laufen von einer Ringseite zur anderen, von der Lundburgbrü
 - **Lundburggasse**, Westseite
 - **Stiftsgasse**, Ostseite
 
+Eine dritte Gasse, **Grüner Weg**, verläuft weiter östlich zwischen Kreuzgangstraße und Pfaffenweg. Am Dom liegen dazu der Domplatz und der Domhof.
+
 **Reibung:** Das exklusivste Wohnviertel der Stadt ist zugleich ihr meistbesuchter Ort.
 
 ### Marktviertel
@@ -345,6 +347,8 @@ Drei Gassen queren von West nach Ost:
 2. **Marktgasse**, die mittlere — hier liegen Markt und Rathaus
 3. **Laurentiusgasse**, südlich davon, Richtung Sandviertel und St. Laurentius
 
+**Promenade** — die Uferstraße am Kurpark, an der Nordkante des Viertels.
+
 ### Sandviertel
 
 **Das Mittelstück** zwischen Großer Bäckerstraße und Am Sande, das kleinste der vier Viertel und fast reines Wohngebiet. Dichte Zeilen schmaler Giebelhäuser, wenig Gewerbe, kaum Durchgangsverkehr — die Hauptstraßen begrenzen es, statt es zu durchschneiden.
@@ -377,6 +381,8 @@ Zwei Gassen queren dazu von Ost nach West:
 - **Lindengasse**, näher am Platz Am Sande
 - **Gartengasse**, weiter südlich
 
+Am Ostrand führt die **Sandgasse** von der Lindengasse zum Platz Am Sande.
+
 ### Sülzviertel
 
 **Das südliche Viertel**, das größte nach dem Marktviertel und das mit dem meisten Handwerk. Werkstätten in den Höfen, Betriebe zwischen den Wohnhäusern — Tischler, Schlosser, Elektriker, Bootsbauer, Malerbetriebe. Der einzige Teil der Stadt, in dem noch produziert wird.
@@ -405,6 +411,10 @@ Sechs Nebenstraßen laufen vom Sande zum Ring, von Westen nach Osten:
 4. **Malerstraße**
 5. **Bootsbauerstraße**
 6. **Papenstraße**
+
+Zwei Gassen queren das Viertel:
+- **Siedergasse**, die nördliche
+- **Pfannengasse**, die südliche
 
 
 ---

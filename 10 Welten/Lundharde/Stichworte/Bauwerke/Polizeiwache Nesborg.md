@@ -8,6 +8,7 @@ nummer: N-39
 stufe: "C"
 zeit: "um 1900, ehemalige Bootswerft-Werkstatt"
 stil: "Backstein mit Sheddach"
+adresse: "Landstraße 36"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: um 1900, ehemalige Bootswerft-Werkstatt · Stil: Backstein mit Sheddach · Standort: Landstraße, nahe Busdepot und Sportanlage
+Baujahr: um 1900, ehemalige Bootswerft-Werkstatt · Stil: Backstein mit Sheddach · Standort: Landstraße, nahe Busdepot und Sportanlage · Adresse: Landstraße 36
 
 ## Stichworte
 - Werkhalle mit hohem Sheddach, Werkstatttor zur einstigen Bootswerft noch erkennbar

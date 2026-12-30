@@ -24,7 +24,7 @@ Anlage: Wiederaufbau nach 1683 · Stil: barocke Prachtachse · Standort: Sandvie
 - Die Nutzung: Jahrmarkt, Volksfeste, Sommerkonzerte
 
 ## Verbunden mit
-- [[Sandviertel]] · [[Brand- und Feuerwehrmuseum (Nesborg)]] · [[Jahrmarkt]] · [[Kirchweih (Nesborg)]] · [[Delphine Ahlmann]] · [[Große Bäckerstraße]] · [[Lindengasse]] · [[Lindenweg]]
+- [[Sandviertel]] · [[Brand- und Feuerwehrmuseum (Nesborg)]] · [[Jahrmarkt]] · [[Kirchweih (Nesborg)]] · [[Delphine Ahlmann]] · [[Große Bäckerstraße]] · [[Lindenweg]] · [[Sandgasse]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-11 · Am Sande · A]]

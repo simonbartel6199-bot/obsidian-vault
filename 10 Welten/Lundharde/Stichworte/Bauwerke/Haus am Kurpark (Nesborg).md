@@ -8,6 +8,7 @@ nummer: N-36
 stufe: "C"
 zeit: "Gründerzeit als Kurpension, Umbau zum Pflegeheim"
 stil: "Historismus"
+adresse: "Promenade 61"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: Gründerzeit als Kurpension, Umbau zum Pflegeheim · Stil: Historismus · Standort: Marktviertel, am Kurpark
+Baujahr: Gründerzeit als Kurpension, Umbau zum Pflegeheim · Stil: Historismus · Standort: Marktviertel, am Kurpark · Adresse: Promenade 61
 
 ## Stichworte
 - Ehemaliges Kurpensionsgebäude, kirchlich übernommen
