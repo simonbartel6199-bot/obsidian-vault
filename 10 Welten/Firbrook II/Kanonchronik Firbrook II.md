@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `221d791f` Hausbuch Mohnweg 18: Steckbrief, Kapitel 1 und Lageplan (Entwurf)
+
+**Orte und Bauwerke** (1)
+
+- **neu:** Mohnweg 18 (adresse)
+
 ## 2026-12-30 · `1a50461d` Firbrook II: Terminkalender Élianne Beauchamp bestätigt, alle sechs fertig
 
 **Fahrzeuge, Teams und Feste** (1)

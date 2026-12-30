@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-30 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**29 Entwürfe, 69 offene Punkte in 16 Dateien.**
+**32 Entwürfe, 70 offene Punkte in 17 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -139,6 +139,15 @@ dokumentart: arbeit
 | Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 44 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
 | Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 51 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
 
+## Bände/Hausbuch_Mohnweg_18.md (4)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Hausbuch Mohnweg 18 | 6 | Entwurf | **Zweck:** das Buch des Holzhauses am Mohnweg 18, in dem Simon Bartel wohnt: Grundstück, Bauweise, Räume und Garten. *(Entwurf)* |
+| Steckbrief | 20 | Entwurf | *(Entwurf)* |
+| Steckbrief | 32 | offen | / **Eigentum oder Miete** / *(offen)* / |
+| 1 · Grundstück | 38 | Entwurf | *(Entwurf)* |
+
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -183,5 +192,5 @@ dokumentart: arbeit
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| Simon Bartel | 23 | offen | / **Wohnort** / Kirchacker, Straße und Hausnummer *(offen)* / |
+| Simon Bartel | 34 | offen | / **Wohnort** / Kirchacker, Straße und Hausnummer *(offen)* / |
 
