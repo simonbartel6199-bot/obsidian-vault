@@ -20,9 +20,9 @@ Gelesen: Rotationsband Themenband_Bildung ganz (keine Kanonänderung seit der le
 
 ### Fehler (3)
 
-- [ ] Fuhrpark: Angabe weicht von der Herstellerangabe ab: dokument: Fuhrparkdokument_MacPherson_Hof · fahrzeug: Farmer 308 · zeile: 85 · modell: Fendt Farmer 308, Baujahr 1996 · merkmal: drehmoment_nm (Nm) · angabe: 353 · hersteller: 337 · quelle: https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA · abgerufen: 2026-12-30 %%fp:3a7b49e23c02%%
-- [ ] Fuhrpark: Angabe weicht von der Herstellerangabe ab: dokument: Fuhrparkdokument_MacPherson_Hof · fahrzeug: Farmer 308 · zeile: 87 · modell: Fendt Farmer 308, Baujahr 1996 · merkmal: bodenfreiheit_mm (mm) · angabe: 490 · hersteller: 430 · quelle: https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA · abgerufen: 2026-12-30 %%fp:9f3b94f23faf%%
-- [ ] Fuhrpark: Angabe weicht von der Herstellerangabe ab: dokument: Fuhrparkdokument_MacPherson_Hof · fahrzeug: Farmer 308 · zeile: 87 · modell: Fendt Farmer 308, Baujahr 1996 · merkmal: leergewicht_kg (kg) · angabe: 4180 · hersteller: 4110 · quelle: https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA · abgerufen: 2026-12-30 %%fp:a5d54bf4fd93%%
+- [x] Fuhrpark: Angabe weicht von der Herstellerangabe ab: dokument: Fuhrparkdokument_MacPherson_Hof · fahrzeug: Farmer 308 · zeile: 85 · modell: Fendt Farmer 308, Baujahr 1996 · merkmal: drehmoment_nm (Nm) · angabe: 353 · hersteller: 337 · quelle: https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA · abgerufen: 2026-12-30 %%fp:3a7b49e23c02%%
+- [x] Fuhrpark: Angabe weicht von der Herstellerangabe ab: dokument: Fuhrparkdokument_MacPherson_Hof · fahrzeug: Farmer 308 · zeile: 87 · modell: Fendt Farmer 308, Baujahr 1996 · merkmal: bodenfreiheit_mm (mm) · angabe: 490 · hersteller: 430 · quelle: https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA · abgerufen: 2026-12-30 %%fp:9f3b94f23faf%%
+- [x] Fuhrpark: Angabe weicht von der Herstellerangabe ab: dokument: Fuhrparkdokument_MacPherson_Hof · fahrzeug: Farmer 308 · zeile: 87 · modell: Fendt Farmer 308, Baujahr 1996 · merkmal: leergewicht_kg (kg) · angabe: 4180 · hersteller: 4110 · quelle: https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA · abgerufen: 2026-12-30 %%fp:a5d54bf4fd93%%
 
 ## Noch offen aus früheren Berichten
 

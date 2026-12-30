@@ -27,7 +27,7 @@ dokumentart: kanon
 |---|---|---|---|---|---|---|---|
 | Farmer 5 S | Traktor, Reserve | 1971 | Fendt Farmer 5 S, Hinterradantrieb | — | 3,82 × 1,98 × 2,45 m | Eigengewicht 2.945 kg | Maschinenhalle, hinter dem Favorit |
 | „Peadar der Zweite“ | Traktor | 1987 | Mercedes-Benz MB-trac 1100, Allrad | — | 4,48 × 2,24 × 2,87 m | Eigengewicht rund 4.500 kg | Maschinenhalle, Tor 3 |
-| Farmer 308 | Traktor | 1996 | Fendt Farmer 308, Allrad | — | 4,04 × 2,14 × 2,67 m | Eigengewicht 4.180 kg | Maschinenhalle, Tor 3 |
+| Farmer 308 | Traktor | 1996 | Fendt Farmer 308, Allrad | — | 4,04 × 2,14 × 2,67 m | Eigengewicht 4.110 kg | Maschinenhalle, Tor 3 |
 | Favorit 515 C | Traktor | 1998 | Fendt Favorit 515 C, Allrad | — | 4,48 × 2,44 × 2,86 m | Eigengewicht 5.540 kg | Maschinenhalle, Tor 2 |
 | Vario | Traktor | 2025 | Fendt 826 Vario Gen5, Allrad | — | 5,27–5,66 × 2,75 × 3,33 m | Betriebsgewicht 9.900 kg, zul. Gesamtmasse 17.500 kg | Maschinenhalle, Tor 1 |
 | Thaler | Hoflader mit Teleskoparm | 2021 | Thaler 3448 T-5A | — | 4,37 × 1,66 × 2,27 m | Eigengewicht 3.440 kg | Maschinenhalle, Tor 4 |
@@ -82,9 +82,9 @@ Nach Stellplatz: erst die Maschinenhalle von Tor 1 im Westen bis Tor 4, dann der
 
 ### Farmer 308 · Fendt Farmer 308 · 1996 · Maschinenhalle, Tor 3
 
-**Fahrgestell und Motor.** Allradtraktor, Vierzylinder-Diesel mit Turbolader und 4.156 cm³, **63 kW (86 PS)**, größtes Drehmoment **353 Nm**. Getriebe mit 21 Gängen vorwärts und 21 rückwärts, Höchstgeschwindigkeit **40 km/h**. Tank 107 l.
+**Fahrgestell und Motor.** Allradtraktor, Vierzylinder-Diesel mit Turbolader und 4.156 cm³, **63 kW (86 PS)**, größtes Drehmoment **337 Nm**. Getriebe mit 21 Gängen vorwärts und 21 rückwärts, Höchstgeschwindigkeit **40 km/h**. Tank 107 l.
 
-**Maße und Massen.** 4,04 m lang, **2,14 m** breit, **2,67 m** hoch, Radstand 2,28 m, Bodenfreiheit 0,49 m. Eigengewicht **4.180 kg**.
+**Maße und Massen.** 4,04 m lang, **2,14 m** breit, **2,67 m** hoch, Radstand 2,28 m, Bodenfreiheit 0,43 m. Eigengewicht **4.110 kg**.
 
 **Kabine.** Geschlossene Kabine.
 
