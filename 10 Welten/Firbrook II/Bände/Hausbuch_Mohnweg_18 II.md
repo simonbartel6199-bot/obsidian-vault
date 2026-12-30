@@ -167,7 +167,7 @@ An der Treppenwand hängt über einem Lowboard aus Eiche der Fernseher. Er sitzt
 
 ---
 
-## 5 · Terrasse und Garten *(Entwurf)*
+## 5 · Terrasse und Garten
 
 **Terrasse.** An der Gartenseite des Hauses, 6 × 3,5 m, mit einem Boden aus geölten Holzdielen. Zwei Stufen führen von der Terrassentür hinunter. Rechts an der Hauswand steht die **Loungeecke**, ein Sofa über Eck aus altem Bauholz mit dicken dunkelgrünen Polstern und einem niedrigen Tisch. Links zum Garten hin steht der **lange Tisch**, 2,40 m, mit zwei Bänken. Acht Leute passen bequem daran, meistens sitzen dort mehr. Darüber hängen das ganze Jahr **Lichterketten**, gespannt vom Haus zu zwei Holzpfosten. Vor der Terrasse stehen auf dem Rasen zwei **Liegestühle** in der Abendsonne. Einer davon ist für Besuch gedacht, wird aber von Gojira benutzt.
 
