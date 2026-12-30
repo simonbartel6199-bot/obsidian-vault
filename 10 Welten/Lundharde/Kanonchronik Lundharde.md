@@ -6,6 +6,56 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `ddc4d7a6` Merge pull request #23 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (6)
+
+- Cathrin Lorentzen: Ort Reetum → Norderhavn; Ämter Sitz Norderhavn → Bundespolizeioberrätin; Sitz Norderhavn
+- Helge Brunner: Ort Häuser der Langen Straße (Langby) → Lotsenweg 13; Wohnort Häuser der Langen Straße (Langby) → Lotsenweg 13
+- Joachim Bach: Ort (Art) Viertel → Organisation
+- Manfred Jessen: Ort – → Norderhavn; Ort (Art) – → Organisation; Ämter Geschäftsführer: Manfred Jessen (54) → Geschäftsführer — leitet die private Reederei
+- Ralf Baumann: Ort (Art) Viertel → Organisation
+- Tina Franke: Ort (Art) Viertel → Organisation
+
+**Orte und Bauwerke** (36)
+
+- Campingplatz am See (Lundharde): gf_bis 3341 → 3340; gf_von 3332 → 3331
+- Campingplatz an der Küste (Lundharde): gf_bis 3331 → 3330; gf_von 3322 → 3321
+- **neu:** Containerstraße (straße) – liegt in Norderhavn
+- **neu:** Containerstraße 2 (adresse)
+- Der Bunker (Norderhavn): gf_bis 3231 → 3230; gf_von 3218 → 3217
+- Feuerwache Sandhörn: gf_bis 3217 → 3216; gf_von 3207 → 3206
+- **neu:** Fährstraße (straße) – liegt in Norderhavn
+- **neu:** Fährstraße 1 (adresse)
+- Gemeinschaftsschule Frederikskoog: gf_bis 3288 → 3287; gf_von 3272 → 3271
+- Gerätehaus Langby: gf_bis 3312 → 3311; gf_von 3298 → 3297
+- Grundschule Frederikskoog: gf_bis 3271 → 3270; gf_von 3263 → 3262
+- Grüne Fassaden des Hafenviertels (Sandhörn): gf_bis 3239 → 3238; gf_von 3232 → 3231
+- Haus Rickmers (Langby): gf_bis 3382 → 3381; gf_von 3375 → 3374
+- Haus Seifert-Thoms (Sandhörn): gf_bis 3374 → 3373; gf_von 3367 → 3366
+- **neu:** Heimstraße (straße) – liegt in Norderhavn
+- Kleiner Hafen (Frederikskoog): gf_bis 3366 → 3365; gf_von 3359 → 3358
+- **neu:** Lotsenweg (straße) – liegt in Norderhavn
+- **neu:** Lotsenweg 13 (adresse)
+- **neu:** Lotsenweg 17 (adresse)
+- **neu:** Löschbootkai 1 (adresse)
+- Norderhavn (K-41): gf_bis 3347 → 3346; gf_von 3342 → 3341
+- Rathaus Frederikskoog: gf_bis 3262 → 3261; gf_von 3248 → 3247
+- **neu:** Reetumer Straße (straße) – liegt in Norderhavn
+- Schifferschule Langby: gf_bis 3297 → 3296; gf_von 3289 → 3288
+- Seniorenheim Koogblick (Frederikskoog): gf_bis 3247 → 3246; gf_von 3240 → 3239
+- Silos und Schüttgutliegeplatz (Norderhavn): gf_bis 3192 → 3191
+- **neu:** Silostraße (straße) – liegt in Norderhavn
+- Sundbrücke (Norderhavn): gf_bis 3206 → 3205; gf_von 3193 → 3192
+- Sundschule Sandhörn: gf_bis 3321 → 3320; gf_von 3313 → 3312
+- **neu:** Terminalstraße (straße) – liegt in Norderhavn
+- **neu:** Terminalstraße 4 (adresse)
+- **neu:** Werftstraße (straße) – liegt in Norderhavn
+- Wohnung Lindqvist (Frederikskoog): gf_bis 3390 → 3389; gf_von 3383 → 3382
+- Yachthafen Frederikskoog: gf_bis 3358 → 3357; gf_von 3348 → 3347
+- **neu:** Zollstraße (straße) – liegt in Norderhavn
+- **neu:** Zollstraße 2 (adresse)
+
 ## 2026-12-30 · `cbb65c65` Merge pull request #21 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (22)
