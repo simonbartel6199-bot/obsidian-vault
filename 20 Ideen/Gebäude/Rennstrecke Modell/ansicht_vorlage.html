@@ -117,7 +117,7 @@ function blick(n){const [p,z]=BL[n]();frei();C.fov=45;C.updateProjectionMatrix()
 const V3=(x,y,z)=>new THREE.Vector3(x,y,z),ruhig=matchMedia('(prefers-reduced-motion:reduce)').matches;
 Wagenbau.umgebung(R);
 // Die drei NASCAR-Marken fahren mit denselben Fahrleistungen und demselben Motorklang
-const STOCK={'Ford Mustang (NASCAR)':'21','Toyota Camry XSE (NASCAR)':'11','Dodge Charger SRT (NASCAR)':'16'};
+const STOCK={'Ford Mustang (NASCAR)':'21','Toyota Camry XSE (NASCAR)':'11','Dodge Charger SRT (NASCAR)':'16','Chevrolet Camaro ZL1 (NASCAR)':'30'};
 for(const n in STOCK){F.wagen[n]=F.wagen.NASCAR;MOTOREN[n]=MOTOREN.NASCAR;for(const w in F.wege)if(F.wege[w].wagen.NASCAR)F.wege[w].wagen[n]=F.wege[w].wagen.NASCAR}
 const SITZ={IndyCar:[0,.89,.10]},OVAL=['NASCAR','IndyCar'],OVALWAGEN=[...Object.keys(STOCK),'IndyCar'];
 const autos={},probe=[];
