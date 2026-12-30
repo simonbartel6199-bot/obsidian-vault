@@ -44,7 +44,7 @@ Wer in Sandhörn wohnt und in Norderhavn arbeitet, nimmt die Fähre wie anderswo
 | Linie | Fahrzeug | Verlauf |
 |---|---|---|
 | **RE 1** | **Twindexx Vario** | **Frederikskoog – Nesborg**: verbindet **alle Orte mit Bahnanschluss**, also alle Orte am Wasser außer Langby |
-| **RB 1** | **Talent 2** | **Frederikskoog – Reetum – Langby**, durchgehend — Reetum ist Zwischenhalt, kein Endpunkt |
+| **RB 1** | **Talent 2** | **Frederikskoog – Reetum – Langby**, durchgehend, in Reetum wendet der Zug |
 
 ### Der Takt
 
@@ -62,11 +62,11 @@ Wer in Sandhörn wohnt und in Norderhavn arbeitet, nimmt die Fähre wie anderswo
 
 ### Was daraus folgt
 
-**Beide Linien enden in Frederikskoog** und fahren von dort wieder zurück. Es ist der einzige Ort, an dem beide halten.
+**Beide Linien enden in Frederikskoog** und fahren von dort wieder zurück. Unterwegs halten beide in Reetum. Der Bahnhof dort ist ein Kopfbahnhof: Der Zug fährt ein, wechselt die Richtung und fährt weiter.
 
-**Die RB 1 fährt durch.** Frederikskoog – Reetum – Langby ohne Umstieg — **wer aus Langby nach Frederikskoog will, bleibt sitzen.**
+**Die RB 1 fährt durch.** Frederikskoog – Reetum – Langby ohne Umstieg — **wer aus Langby nach Frederikskoog will, bleibt in Reetum sitzen.**
 
-**In Reetum muss nur umsteigen, wer aus Richtung Nesborg kommt.**
+**In Reetum steigt nur um, wer zwischen Langby und der Strecke nach Nesborg wechselt.**
 
 **Reetum ist trotzdem der Knoten:** Fernverkehrsende, Halt beider Linien, und der eine Umstieg, den es gibt.
 

@@ -1001,7 +1001,7 @@ Dazwischen das **gestufte Portal** unter einem **Wimperg**, darüber ein **Maßw
 
 *Baujahr: erster Bau 1867, heutiges Empfangsgebäude 1893 · Stil: Historismus mit Mittelhalle, zwei Flügeln und Ecktürmchen · Standort: vor der Mauer im Südwesten · Adresse: Bahnhofsvorplatz 1*
 
-**Kopfbahnhof mit sechs Gleisen** — Endpunkt des Fernverkehrs, Knoten für **RE 1** und **RB 1**.
+**Kopfbahnhof mit sechs Gleisen** — Endpunkt des Fernverkehrs, Knoten für **RE 1** und **RB 1**. Beide Linien wenden hier und fahren weiter.
 
 #### Das Empfangsgebäude
 
