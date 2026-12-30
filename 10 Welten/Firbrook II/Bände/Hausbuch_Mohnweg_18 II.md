@@ -9,7 +9,7 @@ dokumentart: kanon
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-**Pläne:** `Plaene/Mohnweg_18/Mohnweg_18_Lageplan.svg` (Lageplan) und `Mohnweg_18_Grundrisse.svg` (Grundrisse), mit Möbeln als Platzhalter in `Mohnweg_18_Grundrisse_moebliert.svg`, erzeugt von den Skripten daneben.
+**Pläne:** `Plaene/Mohnweg_18/Mohnweg_18_Lageplan.svg` (Lageplan) und `Mohnweg_18_Grundrisse.svg` (Grundrisse), möbliert in `Mohnweg_18_Grundrisse_moebliert.svg`, erzeugt von den Skripten daneben.
 
 **Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Terrasse und Garten.
 
@@ -110,4 +110,56 @@ Die **Treppe** beginnt in der Wohnküche gleich neben der Diele, macht unter ein
 
 **Durchgangszimmer ist die Wohnküche:** Wer von der Haustür nach oben, auf die Terrasse oder in den Wintergarten will, kommt durch sie hindurch. Proberaum und Lagerraum haben je eine eigene Tür zum Garten und sind innen nicht verbunden.
 
-**Pläne:** alle Geschosse, der Wintergarten und der Schuppen unmöbliert in `Plaene/Mohnweg_18/Mohnweg_18_Grundrisse.svg` und mit Möbeln als Platzhalter in `Plaene/Mohnweg_18/Mohnweg_18_Grundrisse_moebliert.svg`, erzeugt von `Mohnweg_18_Grundrisse.py`.
+**Pläne:** alle Geschosse, der Wintergarten und der Schuppen unmöbliert in `Plaene/Mohnweg_18/Mohnweg_18_Grundrisse.svg` und möbliert in `Plaene/Mohnweg_18/Mohnweg_18_Grundrisse_moebliert.svg`, erzeugt von `Mohnweg_18_Grundrisse.py`.
+
+---
+
+## 4 · Räume im Detail *(Entwurf)*
+
+**Für alle Räume:** Die Wände sind mit senkrechten Holzbrettern verkleidet und weiß gestrichen, nur das Schlafzimmer ist dunkel. Auf dem Boden liegen breite, geölte Dielen, in denen man jede Hundekralle sieht. Diele, Gäste-WC und Bad haben graue Fliesen, weil ein Schornsteinfeger selten sauber nach Hause kommt. Die Türen sind alte Füllungstüren mit schwarzen Klinken. In jedem Geschoss hängt mehr als ein Rauchmelder.
+
+### Erdgeschoss
+
+**Diele, 3,2 m².** Ohne Fenster, Licht kommt durch das Glasfeld der Haustür und aus der offenen Wohnküche. Wer von der Veranda hereinkommt, hat links hinter der Tür die **Garderobe** mit Regenjacke, Feuerwehrpullover und drei Hundeleinen, darunter eine Ablage für Schuhe. Dahinter geht es ins Gäste-WC. Rechts neben der Tür hängt das **Brett für Melder und Schlüssel**, der einzige Ort im Haus, an dem nie etwas anderes liegt. Der Melder steht in seiner Ladeschale, daneben hängen die Schlüssel vom Land Cruiser und vom Charger an zwei Haken. Geradeaus sieht man durch die Wohnküche bis in den Garten. **Advent:** Über dem Durchgang hängt eine **Tannengirlande mit roten Schleifen und goldenen Glöckchen**. Die Glöckchen melden jeden Besuch, und Gojira meldet ihn dann noch einmal.
+
+**Gäste-WC, 2,0 m².** Ein Fenster nach Südosten, die Tür zur Diele. Links das WC, daneben an der Außenwand ein kleines Waschbecken mit Spiegel. Neben dem WC hängt ein kleiner **Kehrbesen**, darüber ein gerahmtes Schild: „Bitte nach Benutzung kehren.“ Unterschrieben ist es mit „Ihr Schornsteinfeger“.
+
+**Wohnküche, 37,0 m².** Zum Garten zwei Fenster und die zweiflügelige Terrassentür, nach Südosten ein Fenster über der Spüle, zur Straße eines am Wohnplatz. Von der Diele kommt man in der Mitte des Raums an. Rechts beginnt die Treppe, dahinter führt eine schmale Tür in die Kammer. An der nordwestlichen Wand liegt die Tür zum Wintergarten.
+
+Links ist die Küche. Die Zeile läuft an der ganzen Südostwand entlang und ist erst wenige Jahre alt: **dunkelgrüne Fronten mit Rahmen und Messinggriffen**, eine dicke Arbeitsplatte aus geölter Eiche, Induktionsfeld, Backofen und Geschirrspüler. Zwischen Platte und Hängeregal sitzen cremeweiße Fliesen, auf dem Regal stehen Gewürze, Linsen, Nudeln und die dunkle Schokolade für den Morgen. Die Dunsthaube arbeitet mit Umluft, denn eine Abzugshaube würde dem Ofen den Rauch aus dem Schornstein ziehen. Simon erklärt das ungefragt jedem, der darunter kocht. Am Kühlschrank hängt zwischen Terminzetteln und einem Foto von Gojira am Strand die verblichene **Kopie des Lottoscheins**. Auf dem Herd steht der große **Topf aus Gusseisen**, weil sich das Wegräumen nicht lohnt. Unter der Lampe in der Mitte der Küche steht der **Küchentisch** aus Kiefer mit vier Stühlen, von denen keine zwei zusammengehören. Hier isst er mit Besuch, hier landen auch die Zettel des Tages. Die Näpfe von Gojira stehen neben der Terrassentür.
+
+Den Raum teilt der gemauerte **Schornstein**. Auf der Küchenseite steht der schwarze **Holzofen**, der im Winter das ganze Haus wärmt. Auf der Wohnseite brennt der offene **Kamin**, mit einem Gitter davor, einer Steinplatte auf dem Boden und einem Sims aus einem alten Balken. Seitlich daneben liegt das **Hundebett**, das Gojira benutzt, wenn das Sofa besetzt ist.
+
+Gegenüber vom Kamin steht an der Wand das **Ledersofa**, dunkelbraun, gebraucht gekauft und so durchgesessen, dass man nach einem langen Tag darauf einschläft, ob man will oder nicht. Auf dem niedrigen Tisch davor wächst **der Stapel**, um den Simon sich am Wochenende kümmern will. Daneben liegt die **Kamera** mit dem Teleobjektiv. Zur Straße hin folgen das hohe **Filmregal** mit seinen vier Fächern und das halbhohe **Plattenregal**, auf dem der **Plattenspieler** steht. Ganz vorne in den Platten steckt die erste Metalplatte, die seine Mutter zurückhaben will. Am Straßenfenster steht ein **Sessel** mit Leselampe und Blick auf die Ziegen. Unter dem Gartenfenster steht eine **Truhe** mit Decken.
+
+An der Treppenwand hängt über einem Lowboard aus Eiche der Fernseher. Er sitzt auf einem Schwenkarm, damit Simon ihn zum Sofa drehen kann. Auf dem Lowboard liegt die Soundbar, daneben steht der Subwoofer, und über den beiden Enden des Sofas hängen die hinteren Lautsprecher. Bei „Top Gun“ klirren in der Küche die Gläser. Die Wohnküche ist der Raum für fast alles: kochen, essen, Platten hören, mit dem Hund diskutieren und Freunde an den Tisch setzen.
+
+**Fernseher:** Panasonic W80C, 75 Zoll, 4K QLED mit Fire TV, 1,67 m breit.
+**Soundsystem:** Teufel CINEBAR PRO 2, Surround-Set 7.1.2 für Dolby Atmos, schwarz; Soundbar 1,22 m breit, dazu ein kabelloser Subwoofer und zwei kabellose Lautsprecher hinten.
+
+**Advent:** Ab dem ersten Advent gehört der Raum dem Weihnachtsfest, in Rot, Grün, Gold und Weiß. Zwischen Truhe und Terrassentür steht der **Baum vom Lindberg-Hof**, 2,20 m hoch, mit warmweißer Lichterkette, roten und goldenen **Glaskugeln aus der Glasbläserei Faber** und Holzsternen. Auf einem steht „Gojira“. Auf der Truhe daneben ist die **Krippe** aufgebaut. Die geschnitzten Figuren kommen aus der Schnitzerei Sartorius, jedes Jahr eine neue, und den Stall hat Simon aus den Brettern gebaut, die beim Umbau vom Ziegenstall übrig blieben. Deshalb steht neben Ochs und Esel auch eine Ziege. Im Straßenfenster leuchtet ein **Schwibbogen**, auf dem Kaminsims stehen **Nussknacker und Räuchermännchen**, einer davon als Schornsteinfeger, und auf dem Küchentisch dreht sich eine **Holzpyramide**. Um das Treppengeländer windet sich eine **Tannengirlande mit roten Schleifen und Lichterkette**, weitere Lichterketten rahmen die Fenster und die Terrassentür. Echte Kerzen brennen nur auf der Pyramide und nur, wenn jemand danebensitzt. Neben dem Baum steht ein Feuerlöscher mit roter Schleife.
+
+**Kammer unter der Treppe, 1,4 m².** Ohne Fenster, die schmale Tür zur Wohnküche. Staubsauger, Vorräte, der große Sack Hundefutter und elf Monate im Jahr die Kisten mit dem Weihnachtsschmuck. Es sind mehr, als man der Kammer zutraut.
+
+### Obergeschoss
+
+**Flur, 6,8 m².** Ohne Fenster, die Treppe kommt an der Straßenseite herauf und bekommt Licht durch ihr schmales Fenster. Türen ins Schlafzimmer, ins Bad und ins Kleine Zimmer. An der Wand hängen Fotos: seine Eltern vor dem Haus in der Bunten Reihe, die Mannschaft vor dem Löschfahrzeug, die 11 im Regen und das Meer im Mai. **Advent:** Eine schlichte **Lichterkette** am Geländer.
+
+**Schlafzimmer, 18,0 m².** Ein Fenster nach Nordwesten über dem Dach des Anbaus, die Tür zum Flur. Die Wände sind anthrazit gestrichen, die Dachschrägen dunkel gebeizt, und vor dem Fenster hängt ein schwerer schwarzer Vorhang. Wer hereinkommt, sieht gegenüber links vom Fenster das **Bett** aus dunklem Holz, 1,60 m breit, mit grauer Bettwäsche und einer Hundedecke am Fußende. Rechts geht der warme **Schornstein** durch den Raum, dahinter steht der Kleiderschrank und an der Straßenseite unter der Schräge die Kommode. Eine Schublade darin gehört den dreizehn **Weihnachtspullovern**, das ganze Jahr. An den Wänden hängen **Konzertplakate aus dem Lager 9**, Rahmen an Rahmen, dazwischen zwei **Bandshirts hinter Glas**, die er so lange getragen hat, dass sie keine weitere Wäsche überstehen. Eines ist von Gojira, der Band. Auf dem Nachttisch steht nur eine Lampe. Hier schläft er, wenn er es vom Sofa nach oben schafft.
+
+**Bad, 8,3 m².** Ein Fenster nach Südosten, die Tür zum Flur. Weiße Wandfliesen, auf halber Höhe ein dunkelgrüner Streifen. Links stehen Waschtisch und WC, am Fenster folgt die **Dusche**, unter der Dachschräge zum Garten die **Badewanne**, in der man liegen und den Regen auf den Ziegeln hören kann. Rechts neben der Tür steht die Waschmaschine mit zwei Körben. Auf dem einen steht „Ruß“, auf dem anderen „Rest“. Am Waschbecken liegt eine Wurzelbürste.
+
+**Kleines Zimmer, 8,3 m².** Ein Fenster nach Südosten, die Tür zum Flur. Der Raum hat zwei Hälften. Am Fenster steht der aufgeräumteste **Schreibtisch** im Haus, mit Laptop, zwei Bildschirmen und einem Ordner je Rennwochenende. Daneben hängen eine **Streckenkarte des Glenhaven Rings** mit seinen Notizen an jeder Kurve und das Headset von der Box. Hier wertet er die Daten der 11 aus. Im Rücken des Stuhls beginnt der Rest: links von der Tür ein volles Regal, unter der Schräge zur Straße die **Umzugskisten von 2019**, beschriftet mit „Kabel“, „Wichtig“ und „Sonstiges 2“. Er will sie auspacken, sobald er sicher ist, dass er bleibt.
+
+### Wintergarten und Schuppen
+
+**Wintergarten, 23,0 m², im Umbau.** Fünf Felder nach Südwesten zum Garten, das alte Stalltor nach Nordosten zur Straße. Von der Wohnküche führen drei Stufen hinunter. Der Boden besteht aus den **roten Ziegeln** des Stalls, vom Tritt der Ziegen rund geschliffen. Über dem Kopf liegen die alten Balken frei, an der Bretterwand zur Straße hängt noch die **Heuraufe**. Die beiden Felder am Haus sind verglast, unter der blauen Plane am dritten und vierten zieht es, und das fünfte hat noch seine Bretter. Werkbank, Glasleisten und Schraubzwingen wandern mit der Baustelle durch den Raum. Möbel gibt es noch keine, nur einen Haken an der Bretterwand, an dem später die Gitarre hängen soll. Bis dahin bleibt die Tür zur Wohnküche im Winter zu. **Advent:** In den beiden fertigen Feldern hängt je ein großer **Holzstern mit Licht**, den man vom Garten aus sieht.
+
+**Proberaum im Schuppen, 15,5 m².** Ohne Fenster, die breite Tür nach Nordosten zum Haus. Wände, Decke und Tür sind gedämmt und mit dunklem Stoff bespannt, auf dem Boden liegen alte Teppiche übereinander, und ein elektrischer Heizkörper nimmt im Winter die Kälte heraus. Rechts steht das **Schlagzeug** mit seinen zwei Bassdrums und füllt fast die halbe Breite. Links neben der Tür hängt die **Gitarre** über dem kleinen Verstärker an der Wand, dahinter steht der **Simulator** mit dem gebogenen Bildschirm. Neben der Tür zeigt eine große Uhr, wann es acht ist. Hier spielt er für sich oder mit Levi Keogh, und hier fährt er abends seine zehn Runden. **Advent:** Um die Kessel läuft eine **rote Lichterkette**, die bei jedem Schlag wackelt.
+
+**Schlagzeug:** Tama Starclassic Bubinga, White Pearl mit Diamond Inlay.
+**E-Gitarre:** Gibson Custom Les Paul Axcess Custom, Ebony.
+**Simulator:** Next Level Racing F-GT Pro, Black Edition, mit Simagic FX Pro und Alpha EVO Ultra.
+**Bildschirm:** AOC AGON PRO AG346UCD, 34 Zoll, gebogen.
+
+**Lagerraum im Schuppen, 5,5 m².** Ohne Fenster, die Tür nach Südwesten zum hinteren Garten. Links ein tiefes Regal für die Reifen, im Winter die Sommerreifen und im Sommer die Winterreifen, rechts ein schmales mit Farbe, Pinseln und Werkzeug. Dazwischen lehnen Schneeschaufel, Rechen und Spaten.

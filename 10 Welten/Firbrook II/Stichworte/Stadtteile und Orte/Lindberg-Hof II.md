@@ -20,11 +20,11 @@ Einzelhof im Südsüdwesten, Christbaumhof
 - Lässt jedem Gast am Abreisetag ein Glas Tannenhonig vom Lindberg-Hof auf das Bett stellen.
 - Der nächste Nachbar ist der Lindberg-Hof, knapp 3 km östlich.
 - Die Ecke zwischen dem östlichen Südfenster und der Diele bleibt frei: Dort steht im Advent der Baum vom Lindberg-Hof, mit Strohsternen, roten Kugeln und ein paar goldenen, und darunter liegt, was Nuala über das Jahr gestrickt hat.
+- Zwischen Truhe und Terrassentür steht der Baum vom Lindberg-Hof, 2,20 m hoch, mit warmweißer Lichterkette, roten und goldenen Glaskugeln aus der Glasbläserei Faber und Holzsternen.
 - An den Adventswochenenden — Christbäume selbst schlagen · Lindberg-Hof, Südsüdwesten · Lindberg-Hof · *beweglich* · für alle
-- Getreide baut nur der Munro-Hof an, Kartoffeln der Boudreau-Hof, Christbäume der Lindberg-Hof.
 
 ## Verbunden mit
-- [[Tal II|Tal]] · [[Antke Lindberg II|Antke Lindberg]] · [[Nuala II|Nuala]] · [[Munro-Hof II|Munro-Hof]] · [[Boudreau-Hof II|Boudreau-Hof]] · [[Strohsterne am größten Bergahorn II|Strohsterne am größten Bergahorn]] · [[Ailbhe Lindberg II|Ailbhe Lindberg]] · [[Daire Lindberg II|Daire Lindberg]] · [[Lindberg-Hofweg II|Lindberg-Hofweg]]
+- [[Tal II|Tal]] · [[Antke Lindberg II|Antke Lindberg]] · [[Nuala II|Nuala]] · [[Strohsterne am größten Bergahorn II|Strohsterne am größten Bergahorn]] · [[Ailbhe Lindberg II|Ailbhe Lindberg]] · [[Daire Lindberg II|Daire Lindberg]] · [[Lindberg-Hofweg II|Lindberg-Hofweg]]
 
 ## Fundstellen
 - [[Ortsnamenregister II|Ortsnamenregister]]
@@ -36,6 +36,8 @@ Einzelhof im Südsüdwesten, Christbaumhof
 - [[Hausbuch_MacPherson_Hof II|Hausbuch_MacPherson_Hof]]
   - [[Hausbuch_MacPherson_Hof II#1 · Grundstück|Hausbuch_MacPherson_Hof › 1 · Grundstück]]
   - [[Hausbuch_MacPherson_Hof II#Das Wohnhaus · Erdgeschoss|Hausbuch_MacPherson_Hof › Das Wohnhaus · Erdgeschoss]]
+- [[Hausbuch_Mohnweg_18 II|Hausbuch_Mohnweg_18]]
+  - [[Hausbuch_Mohnweg_18 II#Erdgeschoss|Hausbuch_Mohnweg_18 › Erdgeschoss]]
 - [[Oertliches_Netz_Gartenfeld II|Oertliches_Netz_Gartenfeld]]
   - [[Oertliches_Netz_Gartenfeld II#Lindberg-Hof|Oertliches_Netz_Gartenfeld › Lindberg-Hof]]
 - [[Stadtbuch II|Stadtbuch]]

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Grundrisse Mohnweg 18, Kirchacker: Erdgeschoss mit Wintergarten, Obergeschoss, Schuppen; unmöbliert und mit Möbeln als Platzhalter.
+"""Grundrisse Mohnweg 18, Kirchacker: Erdgeschoss mit Wintergarten, Obergeschoss, Schuppen; unmöbliert und möbliert.
 
 Maßstab 1 : 50, 1 m = 30 px. Achsen wie im Lageplan: Nullpunkt = Hausmitte, x nach Südosten entlang des Mohnwegs,
 y nach Südwesten in den Garten. Die Straße liegt oben (Nordosten), Norden ist um 33 Grad nach links gedreht.
 Alle Geschosse haben denselben Nullpunkt; Treppe und Schornstein liegen übereinander.
 
-Die Möbel sind Platzhalter: Sie zeigen, dass Betten, Schränke, Küche und Wege passen. Die Einrichtung folgt mit Kapitel 4.
+Die Möbel stehen wie in Kapitel 4 des Hausbuchs beschrieben, Baum und Krippe wie im Advent.
 
 Aufruf:
   python3 Mohnweg_18_Grundrisse.py             beide Blätter (SVG neben dem Skript)
@@ -16,7 +16,7 @@ Kein Zufall. Nur Python 3, keine weiteren Pakete."""
 import math, os, sys
 HIER = os.path.dirname(os.path.abspath(__file__))
 P = dict(kontur="#2a2622", schrift="#1a1a1a", schrift2="#5a584f", papier="#f4f1ea", wand="#5c5442", raum="#fbf9f4", neben="#e4ded0",
-         weg="#cbbfa2", rot="#8a1216", glas="#9fc3d9", ziegel="#c07a52")
+         weg="#cbbfa2", rot="#8a1216", glas="#9fc3d9", ziegel="#c07a52", gruen="#5f8a4a", gruen2="#8fa87a")
 AW, IW = 0.2, 0.1                      # Außenwand (Holz, gedämmt), Innenwand
 IX, IY = 3.95, 2.95                    # halbe lichte Innenmaße des Hauses (außen 8,3 x 6,3 m)
 KNIE, STEIG = 1.4, 0.78                # Obergeschoss: lichte Höhe an der Traufwand, Dachneigung 38 Grad (tan)
@@ -64,7 +64,8 @@ TUEREN = [
     ("Schuppen", (0.6, 17.5), (-1, 0), (0, -1), 1.2, AW, "Proberaum", "Garten", True),
     ("Schuppen", (1.4, 22.2), (-1, 0), (0, 1), 0.9, AW, "Lagerraum", "Garten", True),
 ]
-# Platzhalter für Möbel: Raum, Beschriftung, x, y, b, h, Höhe, Art. "flach" = begehbar, "fest" = eingebaut (Kamin), sonst "platz"
+# Möbel: Raum, Beschriftung, x, y, b, h, Höhe, Art. "flach" = begehbar, "fest" = gemauert, "wand" = hängt an der Wand, "kueche", "baum", sonst "platz"
+# Fernseher 75 Zoll 1,668 x 0,968 x 0,075 m; Soundbar 1,222 x 0,095 x 0,17 m; Subwoofer 0,341 x 0,45 x 0,38 m; hintere Lautsprecher 0,111 x 0,16 x 0,118 m
 MOEBEL = [
     ("Wohnküche", "Kamin", -1.55, -1.05, 0.15, 1.2, 1.2, "fest"),
     ("Wohnküche", "Holzofen", -0.72, -0.28, 0.5, 0.5, 1.0, "platz"),
@@ -72,16 +73,23 @@ MOEBEL = [
     ("Wohnküche", "Hundebett", -1.7, 0.3, 0.9, 0.7, 0.2, "platz"),
     ("Wohnküche", "Sofa", -3.95, -1.3, 0.9, 2.1, 0.85, "platz"),
     ("Wohnküche", "Tisch", -2.75, -0.95, 0.5, 1.0, 0.45, "platz"),
-    ("Wohnküche", "Regal", -3.95, -2.95, 0.38, 0.8, 1.9, "platz"),
-    ("Wohnküche", "Regal", -3.95, -2.12, 0.38, 0.8, 1.9, "platz"),
-    ("Wohnküche", "Fernseher", -1.2, -2.4, 0.4, 1.3, 1.1, "platz"),
+    ("Wohnküche", "Platten", -3.95, -2.95, 0.38, 0.8, 0.9, "platz"),
+    ("Wohnküche", "Filme", -3.95, -2.12, 0.38, 0.8, 1.9, "platz"),
+    ("Wohnküche", "Lowboard ", -1.2, -2.55, 0.4, 1.4, 0.45, "platz"),
+    ("Wohnküche", "Subwoofer ", -1.18, -2.93, 0.38, 0.34, 0.45, "platz"),
+    ("Wohnküche", "", -0.99, -2.51, 0.17, 1.22, 0.55, "wand"),
+    ("Wohnküche", "", -0.875, -2.74, 0.075, 1.67, 1.65, "wand"),
+    ("Wohnküche", "", -3.95, -1.2, 0.12, 0.11, 1.4, "wand"),
+    ("Wohnküche", "", -3.95, 0.6, 0.12, 0.11, 1.4, "wand"),
+    ("Wohnküche", "Truhe", -3.5, 2.55, 1.0, 0.4, 0.5, "platz"),
+    ("Wohnküche", "Baum", -2.4, 2.02, 0.9, 0.9, 2.2, "baum"),
     ("Wohnküche", "Sessel", -2.9, -2.9, 0.8, 0.8, 0.8, "platz"),
-    ("Wohnküche", "Kühl- schrank", 3.3, -1.05, 0.65, 0.6, 1.9, "platz"),
-    ("Wohnküche", "Herd", 3.3, 0.15, 0.65, 0.6, 0.9, "platz"),
-    ("Wohnküche", "", 3.3, -0.45, 0.65, 0.6, 0.9, "platz"),
-    ("Wohnküche", "Spüle", 3.3, 1.35, 0.65, 0.7, 0.9, "platz"),
-    ("Wohnküche", "", 3.3, 0.75, 0.65, 0.6, 0.9, "platz"),
-    ("Wohnküche", "Arbeits- platte", 3.3, 2.05, 0.65, 0.9, 0.9, "platz"),
+    ("Wohnküche", "Kühl- schrank", 3.3, -1.05, 0.65, 0.6, 1.9, "kueche"),
+    ("Wohnküche", "Herd", 3.3, 0.15, 0.65, 0.6, 0.9, "kueche"),
+    ("Wohnküche", "", 3.3, -0.45, 0.65, 0.6, 0.9, "kueche"),
+    ("Wohnküche", "Spüle", 3.3, 1.35, 0.65, 0.7, 0.9, "kueche"),
+    ("Wohnküche", "", 3.3, 0.75, 0.65, 0.6, 0.9, "kueche"),
+    ("Wohnküche", "Arbeits- platte", 3.3, 2.05, 0.65, 0.9, 0.9, "kueche"),
     ("Wohnküche", "Küchentisch", 0.95, 0.75, 1.5, 0.85, 0.75, "platz"),
     ("Wohnküche", "Stuhl", 1.1, 0.3, 0.45, 0.45, 0.9, "platz"), ("Wohnküche", "Stuhl", 1.85, 0.3, 0.45, 0.45, 0.9, "platz"),
     ("Wohnküche", "Stuhl", 1.1, 1.6, 0.45, 0.45, 0.9, "platz"), ("Wohnküche", "Stuhl", 1.85, 1.6, 0.45, 0.45, 0.9, "platz"),
@@ -132,7 +140,7 @@ def bogen(t):
     return [(hx + r * (dx * math.cos(a) + ox * math.sin(a)), hy + r * (dy * math.cos(a) + oy * math.sin(a)))
             for r in [w * i / 12 for i in range(1, 13)] for a in [math.pi / 2 * j / 12 for j in range(13)]]
 def hindernisse(raum):
-    h = [(m[1] or "Unterschrank", tuple(m[2:6])) for m in MOEBEL if m[0] == raum and m[7] not in ("flach",)]
+    h = [(m[1] or "Unterschrank", tuple(m[2:6])) for m in MOEBEL if m[0] == raum and m[7] not in ("flach", "wand")]
     if raum in ("Wohnküche", "Schlafzimmer"): h.append(("Schornstein", SCHORNSTEIN))
     return h
 def pruefe():
@@ -219,14 +227,17 @@ def moebel(g):
     for raum, n, x, y, b, h, ho, art in MOEBEL:
         if GESCHOSS[raum] != g: continue
         if art == "fest": o.append(re_((x, y, b, h), P["ziegel"], f"{raum}: {n}, gemauert"))
-        else: o.append(re_((x, y, b, h), P["papier"], f"Platzhalter {raum}: {raum}: {n.replace('- ', '') or 'Unterschrank mit Arbeitsplatte'}, {de(b, 2)} x {de(h, 2)} m", 0.025, 'stroke-dasharray="0.1 0.07"'))
-        if n:
+        elif art == "wand": o.append(re_((x, y, b, h), P["kontur"], f"{raum}: Fernseher, Soundbar oder Lautsprecher, {de(b, 2)} x {de(h, 2)} m", 0))
+        elif art == "baum": o.append(f'<circle cx="{x + b / 2:.2f}" cy="{y + h / 2:.2f}" r="{b / 2:.2f}" fill="{P["gruen"]}" stroke="{P["kontur"]}" stroke-width="0.025"/><!-- {raum}: Christbaum im Advent, Durchmesser {de(b, 1)} m -->')
+        else: o.append(re_((x, y, b, h), P["gruen2"] if art == "kueche" else P["papier"], f"{raum}: {n.replace('- ', '') or 'Unterschrank mit Arbeitsplatte'}, {de(b, 2)} x {de(h, 2)} m", 0.025))
+        if n and not n.endswith(" "):  # Leerzeichen am Ende: Beschriftung steht daneben
             hochkant = h > b * 1.15 and len(n) > 4; l = h if hochkant else b
             gr = min(0.2, 0.92 * l / (0.52 * len(n)))
             if "- " in n:
                 a, c = n.split("- "); gr = min(.17, .9 * b / (.52 * (max(len(a), len(c)) + 1))); o += [txt(x + b / 2, y + h / 2 - gr * .15, a + "-", gr), txt(x + b / 2, y + h / 2 + gr * .95, c, gr)]
             elif hochkant: o.append(txt(x + b / 2 + gr * .33, y + h / 2, n, gr, dreh=-90))
             else: o.append(txt(x + b / 2, y + h / 2 + gr * .33, n, gr))
+    if g == "Erdgeschoss": o += [txt(-1.32, -1.85, "Fernseher, Lowboard", .16, dreh=-90), txt(-1.26, -2.71, "Subwoofer", .13, anker="end")]
     return o
 LAGE = {  # Raumname und Fläche: unmöbliert, möbliert (x, y, Größe)
     "Wohnküche": ((1.6, 1.0, .34), (-0.05, 2.0 - .32, .24)), "Diele": ((1.52, -1.45, .24), (1.52, -1.5, .22)), "Gäste-WC": ((3.4, -2.35, .2), (3.36, -1.7, .18)),
@@ -303,15 +314,15 @@ def blatt(moebliert):
     for g, dx, dy, tx, ty, s in (("Erdgeschoss", 0, 0, -3, -6.1, "Erdgeschoss mit Wintergarten"), ("Obergeschoss", 11, 0, 0, -3.6, "Obergeschoss"), ("Schuppen", -6.7, -10.6, 0, 17.0, "Schuppen im Garten")):
         o.append(f'<g transform="translate({dx} {dy})"><!-- {s} -->'); o.append(txt(tx, ty if g != "Schuppen" else 16.1, s, .45, fett=True)); o += geschoss(g, moebliert); o.append('</g>')
     leg = [(P["wand"], "Wand"), (P["glas"], "Fenster, Glas"), (P["ziegel"], "Schornstein, Kamin"), (P["weg"], "Außentür, Stufen, Terrasse"), (P["neben"], "Nebenfläche")]
-    if moebliert: leg += [("none", "Möbel (Platzhalter)")]
+    if moebliert: leg += [(P["papier"], "Möbel"), (P["gruen2"], "Küchenzeile"), (P["gruen"], "Baum im Advent"), (P["kontur"], "Fernseher, Lautsprecher")]
     o.append(txt(1, 6.4, "Legende", .35, fett=True, anker="start"))
     for i, (c, s) in enumerate(leg):
         x, y = 1 + 5.4 * (i // 4), 6.9 + .6 * (i % 4)
-        o.append(f'<rect x="{x}" y="{y}" width="0.55" height="0.36" fill="{c}" stroke="{P["kontur"]}" stroke-width="0.03"{" stroke-dasharray=\"0.12 0.08\"" if c == "none" else ""}/>'); o.append(txt(x + .75, y + .29, s, .27, anker="start"))
+        o.append(f'<rect x="{x}" y="{y}" width="0.55" height="0.36" fill="{c}" stroke="{P["kontur"]}" stroke-width="0.03"/>'); o.append(txt(x + .75, y + .29, s, .27, anker="start"))
     o.append(txt(1, 9.9, "Gestrichelte Linie im Obergeschoss: 2 m lichte Höhe unter der Dachschräge", .25, P["schrift2"], anker="start"))
     o.append(f'<rect x="1" y="11.3" width="5" height="0.12" fill="{P["kontur"]}"/><!-- Maßstabsleiste 5 m -->'); o.append(txt(3.5, 11.15, "5 m", .27))
     o.append(f'<g transform="translate(8.5 12) rotate(-33)"><path d="M0 -.8 L.3 .4 L0 .2 L-.3 .4 Z" fill="{P["kontur"]}"/><text x="0" y="-.95" font-family="Georgia, serif" font-size=".4" text-anchor="middle" fill="{P["schrift"]}">N</text></g><!-- Nordpfeil -->')
-    o.append(txt(3, 13.9, f'Mohnweg 18 · Grundrisse ({"Möbel als Platzhalter" if moebliert else "unmöbliert"})', .55, fett=True)); o.append('</svg>')
+    o.append(txt(3, 13.9, f'Mohnweg 18 · Grundrisse ({"möbliert" if moebliert else "unmöbliert"})', .55, fett=True)); o.append('</svg>')
     return "\n".join(o)
 
 if __name__ == "__main__":

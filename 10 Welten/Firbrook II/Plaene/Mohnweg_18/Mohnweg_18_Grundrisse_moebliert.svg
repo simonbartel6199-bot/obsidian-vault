@@ -68,51 +68,61 @@
 <path d="M-3.95 2.05 L-3.05 2.05 A0.9 0.9 0 0 0 -3.95 1.15" fill="none" stroke="#2a2622" stroke-width="0.035"/><!-- Tür Wohnküche – Wintergarten mit Aufschlag -->
 <rect x="-1.55" y="-1.05" width="0.15" height="1.20" fill="#c07a52" stroke="#2a2622" stroke-width="0.03" /><!-- Wohnküche: Kamin, gemauert -->
 <text x="-1.41" y="-0.45" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -1.41 -0.45)">Kamin</text>
-<rect x="-0.72" y="-0.28" width="0.50" height="0.50" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Holzofen, 0,50 x 0,50 m -->
+<rect x="-0.72" y="-0.28" width="0.50" height="0.50" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Holzofen, 0,50 x 0,50 m -->
 <text x="-0.47" y="0.01" font-family="Georgia, serif" font-size="0.11" text-anchor="middle" fill="#1a1a1a">Holzofen</text>
-<rect x="-2.05" y="-1.05" width="0.50" height="1.20" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Steinplatte, 0,50 x 1,20 m -->
+<rect x="-2.05" y="-1.05" width="0.50" height="1.20" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Steinplatte, 0,50 x 1,20 m -->
 <text x="-1.74" y="-0.45" font-family="Georgia, serif" font-size="0.19" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -1.74 -0.45)">Steinplatte</text>
-<rect x="-1.70" y="0.30" width="0.90" height="0.70" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Hundebett, 0,90 x 0,70 m -->
+<rect x="-1.70" y="0.30" width="0.90" height="0.70" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Hundebett, 0,90 x 0,70 m -->
 <text x="-1.25" y="0.71" font-family="Georgia, serif" font-size="0.18" text-anchor="middle" fill="#1a1a1a">Hundebett</text>
-<rect x="-3.95" y="-1.30" width="0.90" height="2.10" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Sofa, 0,90 x 2,10 m -->
+<rect x="-3.95" y="-1.30" width="0.90" height="2.10" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Sofa, 0,90 x 2,10 m -->
 <text x="-3.50" y="-0.18" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Sofa</text>
-<rect x="-2.75" y="-0.95" width="0.50" height="1.00" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Tisch, 0,50 x 1,00 m -->
+<rect x="-2.75" y="-0.95" width="0.50" height="1.00" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Tisch, 0,50 x 1,00 m -->
 <text x="-2.43" y="-0.45" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -2.43 -0.45)">Tisch</text>
-<rect x="-3.95" y="-2.95" width="0.38" height="0.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Regal, 0,38 x 0,80 m -->
-<text x="-3.69" y="-2.55" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -3.69 -2.55)">Regal</text>
-<rect x="-3.95" y="-2.12" width="0.38" height="0.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Regal, 0,38 x 0,80 m -->
-<text x="-3.69" y="-1.72" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -3.69 -1.72)">Regal</text>
-<rect x="-1.20" y="-2.40" width="0.40" height="1.30" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Fernseher, 0,40 x 1,30 m -->
-<text x="-0.93" y="-1.75" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -0.93 -1.75)">Fernseher</text>
-<rect x="-2.90" y="-2.90" width="0.80" height="0.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Sessel, 0,80 x 0,80 m -->
+<rect x="-3.95" y="-2.95" width="0.38" height="0.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Platten, 0,38 x 0,80 m -->
+<text x="-3.69" y="-2.55" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -3.69 -2.55)">Platten</text>
+<rect x="-3.95" y="-2.12" width="0.38" height="0.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Filme, 0,38 x 0,80 m -->
+<text x="-3.69" y="-1.72" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -3.69 -1.72)">Filme</text>
+<rect x="-1.20" y="-2.55" width="0.40" height="1.40" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Lowboard , 0,40 x 1,40 m -->
+<rect x="-1.18" y="-2.93" width="0.38" height="0.34" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Subwoofer , 0,38 x 0,34 m -->
+<rect x="-0.99" y="-2.51" width="0.17" height="1.22" fill="#2a2622" stroke="#2a2622" stroke-width="0" /><!-- Wohnküche: Fernseher, Soundbar oder Lautsprecher, 0,17 x 1,22 m -->
+<rect x="-0.88" y="-2.74" width="0.07" height="1.67" fill="#2a2622" stroke="#2a2622" stroke-width="0" /><!-- Wohnküche: Fernseher, Soundbar oder Lautsprecher, 0,07 x 1,67 m -->
+<rect x="-3.95" y="-1.20" width="0.12" height="0.11" fill="#2a2622" stroke="#2a2622" stroke-width="0" /><!-- Wohnküche: Fernseher, Soundbar oder Lautsprecher, 0,12 x 0,11 m -->
+<rect x="-3.95" y="0.60" width="0.12" height="0.11" fill="#2a2622" stroke="#2a2622" stroke-width="0" /><!-- Wohnküche: Fernseher, Soundbar oder Lautsprecher, 0,12 x 0,11 m -->
+<rect x="-3.50" y="2.55" width="1.00" height="0.40" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Truhe, 1,00 x 0,40 m -->
+<text x="-3.00" y="2.82" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Truhe</text>
+<circle cx="-1.95" cy="2.47" r="0.45" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.025"/><!-- Wohnküche: Christbaum im Advent, Durchmesser 0,9 m -->
+<text x="-1.95" y="2.54" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Baum</text>
+<rect x="-2.90" y="-2.90" width="0.80" height="0.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Sessel, 0,80 x 0,80 m -->
 <text x="-2.50" y="-2.43" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Sessel</text>
-<rect x="3.30" y="-1.05" width="0.65" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Kühlschrank, 0,65 x 0,60 m -->
+<rect x="3.30" y="-1.05" width="0.65" height="0.60" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Kühlschrank, 0,65 x 0,60 m -->
 <text x="3.62" y="-0.77" font-family="Georgia, serif" font-size="0.14" text-anchor="middle" fill="#1a1a1a">Kühl-</text>
 <text x="3.62" y="-0.62" font-family="Georgia, serif" font-size="0.14" text-anchor="middle" fill="#1a1a1a">schrank</text>
-<rect x="3.30" y="0.15" width="0.65" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Herd, 0,65 x 0,60 m -->
+<rect x="3.30" y="0.15" width="0.65" height="0.60" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Herd, 0,65 x 0,60 m -->
 <text x="3.62" y="0.52" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Herd</text>
-<rect x="3.30" y="-0.45" width="0.65" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Unterschrank mit Arbeitsplatte, 0,65 x 0,60 m -->
-<rect x="3.30" y="1.35" width="0.65" height="0.70" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Spüle, 0,65 x 0,70 m -->
+<rect x="3.30" y="-0.45" width="0.65" height="0.60" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Unterschrank mit Arbeitsplatte, 0,65 x 0,60 m -->
+<rect x="3.30" y="1.35" width="0.65" height="0.70" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Spüle, 0,65 x 0,70 m -->
 <text x="3.62" y="1.77" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Spüle</text>
-<rect x="3.30" y="0.75" width="0.65" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Unterschrank mit Arbeitsplatte, 0,65 x 0,60 m -->
-<rect x="3.30" y="2.05" width="0.65" height="0.90" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Arbeitsplatte, 0,65 x 0,90 m -->
+<rect x="3.30" y="0.75" width="0.65" height="0.60" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Unterschrank mit Arbeitsplatte, 0,65 x 0,60 m -->
+<rect x="3.30" y="2.05" width="0.65" height="0.90" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Arbeitsplatte, 0,65 x 0,90 m -->
 <text x="3.62" y="2.48" font-family="Georgia, serif" font-size="0.14" text-anchor="middle" fill="#1a1a1a">Arbeits-</text>
 <text x="3.62" y="2.63" font-family="Georgia, serif" font-size="0.14" text-anchor="middle" fill="#1a1a1a">platte</text>
-<rect x="0.95" y="0.75" width="1.50" height="0.85" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Küchentisch, 1,50 x 0,85 m -->
+<rect x="0.95" y="0.75" width="1.50" height="0.85" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Küchentisch, 1,50 x 0,85 m -->
 <text x="1.70" y="1.24" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Küchentisch</text>
-<rect x="1.10" y="0.30" width="0.45" height="0.45" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Stuhl, 0,45 x 0,45 m -->
+<rect x="1.10" y="0.30" width="0.45" height="0.45" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Stuhl, 0,45 x 0,45 m -->
 <text x="1.33" y="0.58" font-family="Georgia, serif" font-size="0.16" text-anchor="middle" fill="#1a1a1a">Stuhl</text>
-<rect x="1.85" y="0.30" width="0.45" height="0.45" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Stuhl, 0,45 x 0,45 m -->
+<rect x="1.85" y="0.30" width="0.45" height="0.45" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Stuhl, 0,45 x 0,45 m -->
 <text x="2.08" y="0.58" font-family="Georgia, serif" font-size="0.16" text-anchor="middle" fill="#1a1a1a">Stuhl</text>
-<rect x="1.10" y="1.60" width="0.45" height="0.45" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Stuhl, 0,45 x 0,45 m -->
+<rect x="1.10" y="1.60" width="0.45" height="0.45" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Stuhl, 0,45 x 0,45 m -->
 <text x="1.33" y="1.88" font-family="Georgia, serif" font-size="0.16" text-anchor="middle" fill="#1a1a1a">Stuhl</text>
-<rect x="1.85" y="1.60" width="0.45" height="0.45" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Wohnküche: Wohnküche: Stuhl, 0,45 x 0,45 m -->
+<rect x="1.85" y="1.60" width="0.45" height="0.45" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Stuhl, 0,45 x 0,45 m -->
 <text x="2.08" y="1.88" font-family="Georgia, serif" font-size="0.16" text-anchor="middle" fill="#1a1a1a">Stuhl</text>
-<rect x="2.40" y="-2.92" width="0.35" height="0.85" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Diele: Diele: Garderobe, 0,35 x 0,85 m -->
+<rect x="2.40" y="-2.92" width="0.35" height="0.85" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Diele: Garderobe, 0,35 x 0,85 m -->
 <text x="2.63" y="-2.50" font-family="Georgia, serif" font-size="0.17" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 2.63 -2.50)">Garderobe</text>
-<rect x="3.20" y="-2.95" width="0.40" height="0.55" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Gäste-WC: Gäste-WC: WC, 0,40 x 0,55 m -->
+<rect x="3.20" y="-2.95" width="0.40" height="0.55" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Gäste-WC: WC, 0,40 x 0,55 m -->
 <text x="3.40" y="-2.61" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">WC</text>
-<rect x="3.65" y="-2.30" width="0.30" height="0.40" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Gäste-WC: Gäste-WC: Unterschrank mit Arbeitsplatte, 0,30 x 0,40 m -->
+<rect x="3.65" y="-2.30" width="0.30" height="0.40" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Gäste-WC: Unterschrank mit Arbeitsplatte, 0,30 x 0,40 m -->
+<text x="-1.32" y="-1.85" font-family="Georgia, serif" font-size="0.16" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -1.32 -1.85)">Fernseher, Lowboard</text>
+<text x="-1.26" y="-2.71" font-family="Georgia, serif" font-size="0.13" text-anchor="end" fill="#1a1a1a">Subwoofer</text>
 <rect x="-1.40" y="-0.90" width="0.60" height="0.90" fill="#c07a52" stroke="#2a2622" stroke-width="0.03" /><!-- Schornstein mit zwei Zügen, in beiden Geschossen an derselben Stelle -->
 <text x="-0.05" y="1.68" font-family="Georgia, serif" font-size="0.24" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Wohnküche</text>
 <text x="-0.05" y="1.96" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#5a584f">37,0 m²</text>
@@ -154,30 +164,30 @@
 <path d="M1.10 0.15 L1.90 0.15 A0.8 0.8 0 0 1 1.10 0.95" fill="none" stroke="#2a2622" stroke-width="0.035"/><!-- Tür Bad – Flur mit Aufschlag -->
 <rect x="1.00" y="-0.95" width="0.10" height="0.80" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Kleines Zimmer – Flur, 0,80 m -->
 <path d="M1.10 -0.15 L1.90 -0.15 A0.8 0.8 0 0 0 1.10 -0.95" fill="none" stroke="#2a2622" stroke-width="0.035"/><!-- Tür Kleines Zimmer – Flur mit Aufschlag -->
-<rect x="-3.95" y="0.60" width="2.00" height="1.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Schlafzimmer: Schlafzimmer: Bett 1,6 m, 2,00 x 1,60 m -->
+<rect x="-3.95" y="0.60" width="2.00" height="1.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Schlafzimmer: Bett 1,6 m, 2,00 x 1,60 m -->
 <text x="-2.95" y="1.47" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Bett 1,6 m</text>
-<rect x="-1.40" y="-2.10" width="0.60" height="1.20" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Schlafzimmer: Schlafzimmer: Schrank, 0,60 x 1,20 m -->
+<rect x="-1.40" y="-2.10" width="0.60" height="1.20" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Schlafzimmer: Schrank, 0,60 x 1,20 m -->
 <text x="-1.03" y="-1.50" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -1.03 -1.50)">Schrank</text>
-<rect x="-3.30" y="-2.95" width="1.20" height="0.45" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Schlafzimmer: Schlafzimmer: Kommode, 1,20 x 0,45 m -->
+<rect x="-3.30" y="-2.95" width="1.20" height="0.45" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Schlafzimmer: Kommode, 1,20 x 0,45 m -->
 <text x="-2.70" y="-2.66" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Kommode</text>
-<rect x="1.75" y="2.20" width="1.70" height="0.75" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Bad: Bad: Badewanne, 1,70 x 0,75 m -->
+<rect x="1.75" y="2.20" width="1.70" height="0.75" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Bad: Badewanne, 1,70 x 0,75 m -->
 <text x="2.60" y="2.64" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Badewanne</text>
-<rect x="3.05" y="1.30" width="0.90" height="0.85" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Bad: Bad: Dusche, 0,90 x 0,85 m -->
+<rect x="3.05" y="1.30" width="0.90" height="0.85" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Bad: Dusche, 0,90 x 0,85 m -->
 <text x="3.50" y="1.79" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Dusche</text>
-<rect x="2.05" y="0.05" width="0.80" height="0.50" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Bad: Bad: Waschtisch, 0,80 x 0,50 m -->
+<rect x="2.05" y="0.05" width="0.80" height="0.50" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Bad: Waschtisch, 0,80 x 0,50 m -->
 <text x="2.45" y="0.35" font-family="Georgia, serif" font-size="0.14" text-anchor="middle" fill="#1a1a1a">Waschtisch</text>
-<rect x="3.10" y="0.05" width="0.40" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Bad: Bad: WC, 0,40 x 0,60 m -->
+<rect x="3.10" y="0.05" width="0.40" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Bad: WC, 0,40 x 0,60 m -->
 <text x="3.30" y="0.42" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">WC</text>
-<rect x="1.10" y="1.05" width="0.60" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Bad: Bad: Waschmasch., 0,60 x 0,60 m -->
+<rect x="1.10" y="1.05" width="0.60" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Bad: Waschmasch., 0,60 x 0,60 m -->
 <text x="1.40" y="1.33" font-family="Georgia, serif" font-size="0.15" text-anchor="middle" fill="#1a1a1a">Wasch-</text>
 <text x="1.40" y="1.49" font-family="Georgia, serif" font-size="0.15" text-anchor="middle" fill="#1a1a1a">masch.</text>
-<rect x="3.20" y="-1.75" width="0.75" height="1.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Kleines Zimmer: Kleines Zimmer: Schreibtisch, 0,75 x 1,60 m -->
+<rect x="3.20" y="-1.75" width="0.75" height="1.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Kleines Zimmer: Schreibtisch, 0,75 x 1,60 m -->
 <text x="3.64" y="-0.95" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 3.64 -0.95)">Schreibtisch</text>
-<rect x="2.60" y="-1.20" width="0.55" height="0.55" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Kleines Zimmer: Kleines Zimmer: Stuhl, 0,55 x 0,55 m -->
+<rect x="2.60" y="-1.20" width="0.55" height="0.55" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Kleines Zimmer: Stuhl, 0,55 x 0,55 m -->
 <text x="2.88" y="-0.86" font-family="Georgia, serif" font-size="0.19" text-anchor="middle" fill="#1a1a1a">Stuhl</text>
-<rect x="1.10" y="-2.15" width="0.35" height="0.90" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Kleines Zimmer: Kleines Zimmer: Regal, 0,35 x 0,90 m -->
+<rect x="1.10" y="-2.15" width="0.35" height="0.90" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Kleines Zimmer: Regal, 0,35 x 0,90 m -->
 <text x="1.34" y="-1.70" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 1.34 -1.70)">Regal</text>
-<rect x="1.10" y="-2.95" width="1.90" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Kleines Zimmer: Kleines Zimmer: Abstellen, 1,90 x 0,60 m -->
+<rect x="1.10" y="-2.95" width="1.90" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Kleines Zimmer: Abstellen, 1,90 x 0,60 m -->
 <text x="2.05" y="-2.58" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Abstellen</text>
 <rect x="-1.40" y="-0.90" width="0.60" height="0.90" fill="#c07a52" stroke="#2a2622" stroke-width="0.03" /><!-- Schornstein mit zwei Zügen, in beiden Geschossen an derselben Stelle -->
 <text x="-2.55" y="-1.35" font-family="Georgia, serif" font-size="0.26" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Schlafzimmer</text>
@@ -198,15 +208,15 @@
 <path d="M0.60 17.50 L0.60 16.30 A1.2 1.2 0 0 0 -0.60 17.50" fill="none" stroke="#8a1216" stroke-width="0.035"/><!-- Tür Proberaum – Garten mit Aufschlag -->
 <rect x="0.50" y="22.00" width="0.90" height="0.20" fill="#cbbfa2" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Lagerraum – Garten, 0,90 m -->
 <path d="M1.40 22.20 L1.40 23.10 A0.9 0.9 0 0 1 0.50 22.20" fill="none" stroke="#8a1216" stroke-width="0.035"/><!-- Tür Lagerraum – Garten mit Aufschlag -->
-<rect x="-2.40" y="18.80" width="2.10" height="1.90" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Proberaum: Proberaum: Schlagzeug, 2,10 x 1,90 m -->
+<rect x="-2.40" y="18.80" width="2.10" height="1.90" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Proberaum: Schlagzeug, 2,10 x 1,90 m -->
 <text x="-1.35" y="19.82" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Schlagzeug</text>
-<rect x="1.30" y="18.90" width="1.10" height="1.75" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Proberaum: Proberaum: Simulator, 1,10 x 1,75 m -->
+<rect x="1.30" y="18.90" width="1.10" height="1.75" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Proberaum: Simulator, 1,10 x 1,75 m -->
 <text x="1.92" y="19.77" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 1.92 19.77)">Simulator</text>
-<rect x="1.55" y="17.75" width="0.75" height="0.40" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Proberaum: Proberaum: Verstärker, 0,75 x 0,40 m -->
+<rect x="1.55" y="17.75" width="0.75" height="0.40" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Proberaum: Verstärker, 0,75 x 0,40 m -->
 <text x="1.93" y="17.99" font-family="Georgia, serif" font-size="0.13" text-anchor="middle" fill="#1a1a1a">Verstärker</text>
-<rect x="-2.50" y="20.95" width="1.50" height="0.70" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Lagerraum: Lagerraum: Regal, 1,50 x 0,70 m -->
+<rect x="-2.50" y="20.95" width="1.50" height="0.70" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Lagerraum: Regal, 1,50 x 0,70 m -->
 <text x="-1.75" y="21.37" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Regal</text>
-<rect x="1.65" y="20.95" width="0.85" height="0.40" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.1 0.07"/><!-- Platzhalter Lagerraum: Lagerraum: Regal, 0,85 x 0,40 m -->
+<rect x="1.65" y="20.95" width="0.85" height="0.40" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Lagerraum: Regal, 0,85 x 0,40 m -->
 <text x="2.07" y="21.22" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Regal</text>
 <text x="0.50" y="19.90" font-family="Georgia, serif" font-size="0.24" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Proberaum</text>
 <text x="0.50" y="20.18" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#5a584f">15,5 m²</text>
@@ -224,11 +234,17 @@
 <text x="1.75" y="8.99" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Außentür, Stufen, Terrasse</text>
 <rect x="6.4" y="6.9" width="0.55" height="0.36" fill="#e4ded0" stroke="#2a2622" stroke-width="0.03"/>
 <text x="7.15" y="7.19" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Nebenfläche</text>
-<rect x="6.4" y="7.5" width="0.55" height="0.36" fill="none" stroke="#2a2622" stroke-width="0.03" stroke-dasharray="0.12 0.08"/>
-<text x="7.15" y="7.79" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Möbel (Platzhalter)</text>
+<rect x="6.4" y="7.5" width="0.55" height="0.36" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.03"/>
+<text x="7.15" y="7.79" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Möbel</text>
+<rect x="6.4" y="8.1" width="0.55" height="0.36" fill="#8fa87a" stroke="#2a2622" stroke-width="0.03"/>
+<text x="7.15" y="8.39" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Küchenzeile</text>
+<rect x="6.4" y="8.7" width="0.55" height="0.36" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.03"/>
+<text x="7.15" y="8.99" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Baum im Advent</text>
+<rect x="11.8" y="6.9" width="0.55" height="0.36" fill="#2a2622" stroke="#2a2622" stroke-width="0.03"/>
+<text x="12.55" y="7.19" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Fernseher, Lautsprecher</text>
 <text x="1.00" y="9.90" font-family="Georgia, serif" font-size="0.25" text-anchor="start" fill="#5a584f">Gestrichelte Linie im Obergeschoss: 2 m lichte Höhe unter der Dachschräge</text>
 <rect x="1" y="11.3" width="5" height="0.12" fill="#2a2622"/><!-- Maßstabsleiste 5 m -->
 <text x="3.50" y="11.15" font-family="Georgia, serif" font-size="0.27" text-anchor="middle" fill="#1a1a1a">5 m</text>
 <g transform="translate(8.5 12) rotate(-33)"><path d="M0 -.8 L.3 .4 L0 .2 L-.3 .4 Z" fill="#2a2622"/><text x="0" y="-.95" font-family="Georgia, serif" font-size=".4" text-anchor="middle" fill="#1a1a1a">N</text></g><!-- Nordpfeil -->
-<text x="3.00" y="13.90" font-family="Georgia, serif" font-size="0.55" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Mohnweg 18 · Grundrisse (Möbel als Platzhalter)</text>
+<text x="3.00" y="13.90" font-family="Georgia, serif" font-size="0.55" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Mohnweg 18 · Grundrisse (möbliert)</text>
 </svg>

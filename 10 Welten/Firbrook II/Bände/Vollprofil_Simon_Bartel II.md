@@ -239,6 +239,8 @@ dokumentart: kanon
 | **Bildschirm** | AOC AGON PRO AG346UCD | 34 Zoll, gebogen, QD-OLED, 175 Hz | am Simulator |
 | **Kamera** | Nikon Z70 mit Nikkor Z DX 16-50 mm f/2.8 VR | spritzwassergeschützt, bis zu 120 Bilder in der Sekunde; daher kommen die Rennfotos auf seinem Konto | auf dem Couchtisch neben dem Stapel, an Rennwochenenden im Rucksack |
 | **Teleobjektiv** | Nikkor Z 70-200 mm f/2.8 VR S | lichtstark und gegen Regen und Staub abgedichtet; damit holt er die 11 auch vom anderen Ende der Kurve groß ins Bild | bei der Kamera |
+| **Fernseher** | Panasonic W80C, 75 Zoll | 4K QLED mit Fire TV, auf einem Schwenkarm, damit er sich zum Sofa drehen lässt *(Entwurf)* | in der Wohnküche, an der Treppenwand |
+| **Soundsystem** | Teufel CINEBAR PRO 2, Surround-Set 7.1.2 für Dolby Atmos, schwarz | Soundbar mit kabellosem Subwoofer und zwei hinteren Lautsprechern *(Entwurf)* | unter dem Fernseher und über dem Sofa |
 | **Plattenspieler** | — | dazu ein Regal voller Metalplatten | in der Wohnküche, auf der Wohnseite |
 | **Seine erste Metalplatte** | — | stammt aus dem Regal seiner Mutter, die sie seit Jahren zurückhaben will | im Plattenregal, ganz vorne |
 | **Filmregal** | — | vier Fächer für Filme, Kriegsfilme, Serien und Dokus, die Titel stehen unter der Tabelle | in der Wohnküche, neben den Platten |
