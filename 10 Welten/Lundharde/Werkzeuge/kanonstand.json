@@ -1616,6 +1616,71 @@
 "f": {},
 "name": "Bahnhofsgasse 27"
 },
+"LU-A-00137": {
+"art": "adresse",
+"f": {},
+"name": "Dorfplatz 4"
+},
+"LU-A-00138": {
+"art": "adresse",
+"f": {},
+"name": "Dorfplatz 8"
+},
+"LU-A-00139": {
+"art": "adresse",
+"f": {},
+"name": "Dorfplatz 11"
+},
+"LU-A-00140": {
+"art": "adresse",
+"f": {},
+"name": "Dorfplatz 2"
+},
+"LU-A-00141": {
+"art": "adresse",
+"f": {},
+"name": "Dorfplatz 9"
+},
+"LU-A-00142": {
+"art": "adresse",
+"f": {},
+"name": "Dorfplatz 6"
+},
+"LU-A-00143": {
+"art": "adresse",
+"f": {},
+"name": "Dorfplatz 7"
+},
+"LU-A-00144": {
+"art": "adresse",
+"f": {},
+"name": "Dorfplatz 5"
+},
+"LU-A-00145": {
+"art": "adresse",
+"f": {},
+"name": "Dorfplatz 12"
+},
+"LU-A-00146": {
+"art": "adresse",
+"f": {},
+"name": "Dorfplatz 13"
+},
+"LU-A-00147": {
+"art": "adresse",
+"f": {},
+"name": "Dorfplatz 3"
+},
+"LU-A-00148": {
+"art": "adresse",
+"f": {},
+"name": "Dorfplatz 10"
+},
+"LU-A-00149": {
+"art": "adresse",
+"f": {},
+"name": "Dorfplatz 14"
+},
 "LU-F-00001": {
 "art": "fest",
 "f": {
@@ -3978,7 +4043,7 @@
 "ort": [
 "Osterlund"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Wehrführer"
 },
 "name": "Ulfert Grotkopp"
@@ -3990,7 +4055,7 @@
 "ort": [
 "Osterlund"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Stellvertreterin"
 },
 "name": "Janina Schnoor"
@@ -4002,8 +4067,8 @@
 "ort": [
 "Osterlund"
 ],
-"ort_art": "Viertel",
-"rolle": "Gerätewartin; Gerätewartin — ausführlich in Kapitel IV"
+"ort_art": "Organisation",
+"rolle": "Gerätewartin"
 },
 "name": "Wiebke Tewes"
 },
@@ -4015,7 +4080,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Landwirt"
+"rolle": "Landwirt; Landwirt — hält Angler Rotvieh und berät den Kreis bei Einsätzen in de"
 },
 "name": "Andreas Timmen"
 },
@@ -4027,7 +4092,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Apotheke"
+"rolle": "Mitarbeiterin der Apotheke; Apotheke"
 },
 "name": "Bettina Renken"
 },
@@ -4036,10 +4101,13 @@
 "f": {
 "alter": "44",
 "ort": [
-"Osterlund"
+"Heidhof"
 ],
-"ort_art": "Organisation",
-"rolle": "Elektriker"
+"ort_art": "Wohnung",
+"rolle": "Elektriker",
+"wohnort": [
+"Heidhof"
+]
 },
 "name": "Marc Ehlers"
 },
@@ -4051,7 +4119,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Hofnachfolgerin"
+"rolle": "Hofnachfolgerin; Hofnachfolgerin — hält Bunte Bentheimer und übernimmt von ihren Eltern"
 },
 "name": "Laura Kramp"
 },
@@ -4075,7 +4143,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Hof im Ring"
+"rolle": "Hof im Ring; Landwirt — hält Milchvieh"
 },
 "name": "Wendel Harms"
 },
@@ -4087,7 +4155,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Käserei"
+"rolle": "Käserei; Käserin — verkauft ab Hof"
 },
 "name": "Hanne-Kathrin Sievers"
 },
@@ -4099,7 +4167,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Neffe von Andreas Timmen"
+"rolle": "Neffe von Andreas Timmen; Neffe — hilft auf dem Hof mit"
 },
 "name": "Jan-Hauke Timmen"
 },
@@ -4123,7 +4191,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Bruder von Volker Meins"
+"rolle": "Bruder von Volker Meins; Schmied — ist der jüngere der beiden"
 },
 "name": "Kord Meins"
 },
@@ -4135,7 +4203,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Hofnachfolgerin"
+"rolle": "Hofnachfolgerin; Hofnachfolgerin — hält Bienenvölker"
 },
 "name": "Britta-Lene Hachmann"
 },
@@ -4146,7 +4214,7 @@
 "ort": [
 "Osterlund"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Ruheständler"
 },
 "name": "Onno Deters"
@@ -5330,7 +5398,7 @@
 "Marktviertel (Reetum)"
 ],
 "ort_art": "Viertel",
-"rolle": "Fleisch und Wurst"
+"rolle": "Lehrkraft in Teilzeit"
 },
 "name": "Gisa Brodersen"
 },
@@ -6416,7 +6484,7 @@
 "ort": [
 "Osterlund"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Schulleiter"
 },
 "name": "Rico Dabelstein"
@@ -6428,7 +6496,7 @@
 "ort": [
 "Osterlund"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Pastorin"
 },
 "name": "Bente Zeller"
@@ -6440,8 +6508,8 @@
 "ort": [
 "Osterlund"
 ],
-"ort_art": "Viertel",
-"rolle": "Hält **Angler Rotvieh und Bunte Bentheimer**"
+"ort_art": "Organisation",
+"rolle": "Landwirt — hält Angler Rotvieh und Bunte Bentheimer"
 },
 "name": "Eilert Kolbe"
 },
@@ -6450,10 +6518,13 @@
 "f": {
 "alter": "79",
 "ort": [
-"Osterlund"
+"Dorfplatz 14"
 ],
-"ort_art": "Viertel",
-"rolle": "bereits als Älteste des Ortes etabliert — übernimmt hier zusätzlich de"
+"ort_art": "Wohnung",
+"rolle": "Älteste des Orts; bereits als Älteste des Ortes etabliert — übernimmt hier zusätzlich de",
+"wohnort": [
+"Dorfplatz 14"
+]
 },
 "name": "Grietje Vollertsen"
 },
@@ -9473,7 +9544,11 @@
 "art": "person",
 "f": {
 "alter": "44",
-"rolle": "Osterlund"
+"ort": [
+"Osterlund"
+],
+"ort_art": "Viertel",
+"rolle": "Imkerin; Osterlund"
 },
 "name": "Frida Lindqvist"
 },
@@ -11153,10 +11228,10 @@
 "f": {
 "alter": "58",
 "ort": [
-"Reetum"
+"Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Maschinist"
+"rolle": "Maschinist; Landwirt — fährt beim THW den MzKW"
 },
 "name": "Klaus-Peter Ehmke"
 },
@@ -11393,10 +11468,10 @@
 "f": {
 "alter": "39",
 "ort": [
-"Reetum"
+"Osterlund"
 ],
-"ort_art": "Organisation",
-"rolle": "Maschinist"
+"ort_art": "Viertel",
+"rolle": "Landmaschinenmechaniker; Maschinist"
 },
 "name": "Wendelin Schierhorn"
 },
@@ -14767,6 +14842,18 @@
 },
 "name": "Norbert Wehde"
 },
+"LU-P-01036": {
+"art": "person",
+"f": {
+"alter": "53",
+"ort": [
+"Osterlund"
+],
+"ort_art": "Organisation",
+"rolle": "Mitarbeiterin der Apotheke"
+},
+"name": "Ilona Naumann"
+},
 "LU-S-00001": {
 "art": "straße",
 "f": {
@@ -15576,6 +15663,15 @@
 ]
 },
 "name": "Siedergasse"
+},
+"LU-S-00092": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Osterlund"
+]
+},
+"name": "Dorfplatz"
 },
 "LU-T-00001": {
 "art": "termin",
@@ -16659,7 +16755,7 @@
 "LU-T-00133": {
 "art": "termin",
 "f": {
-"ort": "beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (13,9 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.**",
+"ort": "beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (29 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.**",
 "regel": "Letzter Samstag im März"
 },
 "name": "Fackelwanderung durchs Bergland"
@@ -16691,7 +16787,7 @@
 "LU-T-00137": {
 "art": "termin",
 "f": {
-"ort": "beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (13,9 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.**",
+"ort": "beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (29 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.**",
 "regel": "Letzter Samstag im März"
 },
 "name": "Fackelwanderung durchs Bergland"
