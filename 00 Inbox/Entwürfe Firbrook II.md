@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-30 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**29 Entwürfe, 79 offene Punkte in 16 Dateien.**
+**29 Entwürfe, 69 offene Punkte in 16 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -57,25 +57,6 @@ dokumentart: arbeit
 | Theodore Blackie | 305 | Entwurf | *(Entwurf)* |
 | III · Wesen | 332 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
 
-## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (14)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 1 · Startpunkt | 20 | offen | *(offen)* |
-| 2 · Hauptfiguren | 32 | offen | / [[Vollprofil_Simon_Bartel\/Simon Bartel]] / 6. Januar 1999 / Schornsteinfegermeister in Kirchacker, Gruppenführer der Feuerwehr, Renningenieur bei Firglen Rac |
-| 2 · Hauptfiguren | 33 | offen | / [[Vollprofil_Josefine_Moulin\/Josefine Moulin]] / 10. Februar 2001 / Rösterin im Café am Platz, ehrenamtlich an der Bar im Lager 9 / *(offen)* / |
-| 2 · Hauptfiguren | 34 | offen | / [[Vollprofil_Seraphina_Hudson\/Seraphina Hudson]] / 29. Februar 1996 / Fachärztin für Anästhesie und Notärztin am Klinikum Firbrook, an Rennwochenenden Ärztin |
-| 2 · Hauptfiguren | 35 | offen | / [[Vollprofil_Levi_Keogh\/Levi Keogh]] / 1. April 2000 / Müllwerker bei den Stadtwerken, Aushilfe in der Friedhofsgärtnerei Radcliffe / *(offen)* / |
-| 2 · Hauptfiguren | 36 | offen | / [[Vollprofil_Fiora_Lozano\/Fiora Lozano]] / 24. September 2001 / Rennfahrerin bei FBM Racing in der Corvette #87, dazu Werksfahrerin im Ford #48 in der WEC /  |
-| 2 · Hauptfiguren | 37 | offen | / [[Vollprofil_Élianne_Beauchamp\/Élianne Beauchamp]] / 8. Mai 2001 / Goldschmiedin in der Goldschmiede Beaton, singt jeden zweiten Donnerstag in der Laterne /  |
-| 3 · Wohnorte | 43 | offen | / Simon Bartel / *(offen)* / Kirchacker, Holzhaus außerhalb des Aubry-Rings / *(offen)* / |
-| 3 · Wohnorte | 44 | offen | / Josefine Moulin / Haselweg 12 / Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter / *(offen)* / |
-| 3 · Wohnorte | 45 | offen | / Seraphina Hudson / Speicherufer, Hausnummer *(offen)* / Neustadt, Dachwohnung in einem alten Speicherhaus / *(offen)* / |
-| 3 · Wohnorte | 46 | offen | / Levi Keogh / Netzgasse 31 / Fischerwiek, Kammer unter dem Dach im blauen Haus von Forrest Gump / *(offen)* / |
-| 3 · Wohnorte | 47 | offen | / Fiora Lozano / Turoldgasse 9 / Neelville, altes Bauernhaus mit Stadel, zur Miete / *(offen)* / |
-| 3 · Wohnorte | 48 | offen | / Élianne Beauchamp / Ghislainestraße 23 / Gartenfeld, Dachwohnung in einem Backsteinhaus, zusammen mit ihrem Bruder Mathys / *(offen)* / |
-| 4 · Wege | 52 | offen | *(offen)* |
-
 ## Bände/Kurzprofile_Umfeld_Élianne_Beauchamp.md (10)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -105,6 +86,19 @@ dokumentart: arbeit
 | III · Wesen | 143 | offen | *(offen)* |
 | V · Herkunft und Familie | 151 | offen | *(offen)* |
 
+## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (8)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 1 · Startpunkt | 20 | offen | *(offen)* |
+| 3 · Wohnorte | 43 | offen | / Simon Bartel / *(offen)* / Kirchacker, Holzhaus außerhalb des Aubry-Rings / *(offen)* / |
+| 3 · Wohnorte | 44 | offen | / Josefine Moulin / Haselweg 12 / Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter / *(offen)* / |
+| 3 · Wohnorte | 45 | offen | / Seraphina Hudson / Speicherufer, Hausnummer *(offen)* / Neustadt, Dachwohnung in einem alten Speicherhaus / *(offen)* / |
+| 3 · Wohnorte | 46 | offen | / Levi Keogh / Netzgasse 31 / Fischerwiek, Kammer unter dem Dach im blauen Haus von Forrest Gump / *(offen)* / |
+| 3 · Wohnorte | 47 | offen | / Fiora Lozano / Turoldgasse 9 / Neelville, altes Bauernhaus mit Stadel, zur Miete / *(offen)* / |
+| 3 · Wohnorte | 48 | offen | / Élianne Beauchamp / Ghislainestraße 23 / Gartenfeld, Dachwohnung in einem Backsteinhaus, zusammen mit ihrem Bruder Mathys / *(offen)* / |
+| 4 · Wege | 52 | offen | *(offen)* |
+
 ## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (6)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -115,17 +109,6 @@ dokumentart: arbeit
 | I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
 | III · Wesen | 48 | offen | *(offen)* |
 | V · Herkunft und Familie | 56 | offen | *(offen)* |
-
-## Erzählgrundlagen/Privates_Netz_Firbrook.md (6)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Simon ↔ Josefine | 63 | offen | **Wo es reibt.** Beide deuten lieber an, als etwas auszusprechen. Verschweigt Simon, dass ein Einsatz schlimm war, erfährt Josefine es von [[Buch_der_Menschen_F |
-| Vorhanden | 84 | offen | - **Simon ↔ Fiora** — Bekannte vom Ring, seit Fiora an einem Testtag im Herbst in der Box von Firglen Racing stand und die Daten mitlas. Seitdem streiten sie üb |
-| Noch fremd | 96 | offen | - Josefine und Élianne, Seraphina und Élianne, Fiora und Élianne: *(offen)* |
-| 6 · Spitznamen und Anreden | 120 | offen | / Simon Bartel / „die Zwillinge“, zusammen mit Levi / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
-| 6 · Spitznamen und Anreden | 121 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
-| 6 · Spitznamen und Anreden | 123 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
 
 ## Bände/Kurzprofile_Umfeld_Levi_Keogh.md (5)
 
@@ -156,13 +139,13 @@ dokumentart: arbeit
 | Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 44 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
 | Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 51 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
 
-## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (3)
+## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| 3.1 · Die Hauptfiguren | 144 | offen | *(offen)* |
-| 3.4 · Die Hauptfiguren im Beruf | 172 | offen | *(offen)* |
-| 4.2 · Wer mit wem auf Augenhöhe redet | 204 | offen | *(offen)* |
+| 6 · Spitznamen und Anreden | 133 | offen | / Simon Bartel / „die Zwillinge“, zusammen mit Levi / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
+| 6 · Spitznamen und Anreden | 134 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
+| 6 · Spitznamen und Anreden | 136 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
 
 ## Bände/Vollprofil_Seraphina_Hudson.md (2)
 
@@ -170,6 +153,13 @@ dokumentart: arbeit
 |---|---|---|---|
 | I · Steckbrief | 21 | offen | / **Wohnort** / Neustadt, Speicherufer, Hausnummer *(offen)* / |
 | VI · Wohnen | 133 | offen | **Hausnummer und Grundriss** *(offen)* |
+
+## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 3.4 · Die Hauptfiguren im Beruf | 172 | offen | *(offen)* |
+| 4.2 · Wer mit wem auf Augenhöhe redet | 204 | offen | *(offen)* |
 
 ## Bände/Viertelband_Klosterbrunn.md (1)
 
