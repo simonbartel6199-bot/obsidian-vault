@@ -20,7 +20,7 @@ Das größte und belebteste Viertel — Markt, Rathaus, Bahnhof, St. Marien, dav
 - Der Rhythmus
 
 ## Verbunden mit
-- [[Nesborg]] · [[St. Marien (Nesborg)]] · [[Bahnhof Nesborg]] · [[Markt (Nesborg)]] · [[Rathaus Nesborg]] · [[Britt Andresen]] · [[Doro Schierhorn]] · [[Merve Osman]] · [[Renate Timmermann]] · [[Deichstraße]] · [[Dünenstraße]] · [[Feldstraße]] · [[Geeststraße]] · [[Große Bäckerstraße]] · [[Kalkbergstraße]] · [[Kramerstraße]] · [[Laurentiusgasse]] · [[Wattstraße]]
+- [[Nesborg]] · [[St. Marien (Nesborg)]] · [[Bahnhof Nesborg]] · [[Markt (Nesborg)]] · [[Rathaus Nesborg]] · [[Britt Andresen]] · [[Doro Schierhorn]] · [[Merve Osman]] · [[Renate Timmermann]] · [[Bahnhofsgasse (Nesborg)]] · [[Deichstraße]] · [[Dünenstraße]] · [[Feldstraße]] · [[Geeststraße]] · [[Große Bäckerstraße]] · [[Kalkbergstraße]] · [[Kramerstraße]] · [[Laurentiusgasse]] · [[Wattstraße]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#Marktviertel]]

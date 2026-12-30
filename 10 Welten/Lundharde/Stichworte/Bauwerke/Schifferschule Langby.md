@@ -8,6 +8,7 @@ nummer: K-36
 stufe: "C"
 zeit: "frühes 20. Jahrhundert"
 stil: "Backstein-Villenbau, Außendorf-Charakter"
+adresse: "Bahnhofsgasse 24"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: frühes 20. Jahrhundert · Stil: Backstein-Villenbau, Außendorf-Charakter · Standort: Außendorf, nahe Bahnhof
+Baujahr: frühes 20. Jahrhundert · Stil: Backstein-Villenbau, Außendorf-Charakter · Standort: Außendorf, nahe Bahnhof · Adresse: Bahnhofsgasse 24
 
 ## Stichworte
 - Freistehend im eigenen Garten, wie die übrigen Außendorf-Häuser

@@ -3282,7 +3282,7 @@ Schulleiterin: **Brigitte Asmussen (52)**.
 
 ### K-36 · Schifferschule Langby · **C**
 
-*Baujahr: frühes 20. Jahrhundert · Stil: Backstein-Villenbau, Außendorf-Charakter · Standort: Außendorf, nahe Bahnhof*
+*Baujahr: frühes 20. Jahrhundert · Stil: Backstein-Villenbau, Außendorf-Charakter · Standort: Außendorf, nahe Bahnhof · Adresse: Bahnhofsgasse 24*
 
 - Freistehend im eigenen Garten, wie die übrigen Außendorf-Häuser
 - Benannt nach der Schifferkirche im Innendorf, aber baulich dem jüngeren Außendorf zugehörig
@@ -3291,7 +3291,7 @@ Schulleiterin: **Brigitte Asmussen (52)**.
 
 ### K-37 · Gerätehaus Langby · **B**
 
-*Baujahr: frühes 20. Jahrhundert · Stil: Backstein-Villenbau, Außendorf-Charakter · Standort: Außendorf am Ostrand, nahe der Gasse zum Bahnhof*
+*Baujahr: frühes 20. Jahrhundert · Stil: Backstein-Villenbau, Außendorf-Charakter · Standort: Außendorf am Ostrand, nahe der Gasse zum Bahnhof · Adresse: 15. Gasse 6*
 
 Wehrführer: **Uwe-Heinz Rathje (44)**, seit 2010. Feuerwehrverein separat: 60 Mitglieder, Vorsitz **Katja Freese (43)**.
 
@@ -3360,7 +3360,7 @@ Zuhause von **Lennart Seifert** und **Elodie Thoms**.
 
 ### K-45 · Haus Rickmers · **C**
 
-*Standort: 2. Gasse, Außendorf Langby, an der Bardau*
+*Standort: 2. Gasse, Außendorf Langby, an der Bardau · Adresse: 2. Gasse 33*
 
 Zuhause von **Daniel Rickmers**, mit der Garage, in der Walls of Seven probt.
 

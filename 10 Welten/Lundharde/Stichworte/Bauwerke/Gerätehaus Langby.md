@@ -8,6 +8,7 @@ nummer: K-37
 stufe: "B"
 zeit: "frühes 20. Jahrhundert"
 stil: "Backstein-Villenbau, Außendorf-Charakter"
+adresse: "15. Gasse 6"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: frühes 20. Jahrhundert · Stil: Backstein-Villenbau, Außendorf-Charakter · Standort: Außendorf am Ostrand, nahe der Gasse zum Bahnhof
+Baujahr: frühes 20. Jahrhundert · Stil: Backstein-Villenbau, Außendorf-Charakter · Standort: Außendorf am Ostrand, nahe der Gasse zum Bahnhof · Adresse: 15. Gasse 6
 
 ## Stichworte
 - Wehrführer: Uwe-Heinz Rathje (44), seit 2010. Feuerwehrverein separat: 60 Mitglieder, Vorsitz Katja Freese (43)

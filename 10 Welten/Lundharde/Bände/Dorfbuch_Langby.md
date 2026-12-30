@@ -5,7 +5,7 @@ dokumentart: kanon
 
 **Der nächstgelegene Ort zu Reetum** — 3,9 Kilometer vor der Stadt.
 
-Plan: [[10 Welten/Lundharde/Plaene/Orte/Langby_Ortsplan.svg|Langby Ortsplan]]
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Langby.svg|Gesamtkarte, Ausschnitt Langby]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Langby_Ortsplan.svg|Langby Ortsplan]]
 
 ---
 

@@ -18,7 +18,7 @@ Lange Straße
 - 310 Mitglieder
 
 ## Verbunden mit
-- [[Langby]] · [[Barbara Hollmann]]
+- [[Langby]] · [[Barbara Hollmann]] · [[Lange Straße]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Der Dorfverein]]

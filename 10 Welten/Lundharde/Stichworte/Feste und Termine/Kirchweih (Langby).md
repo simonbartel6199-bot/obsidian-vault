@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 - Schifferkirche und Lange Straße; das Dorffest, ausgerichtet vom Dorfverein
 
 ## Verbunden mit
-- [[Langby]]
+- [[Langby]] · [[Lange Straße]]
 
 ## Fundstellen
 - [[Kreisterminkalender_der_Lundharde#02 · Langby]]

@@ -1,5 +1,7 @@
 {
 "ids": {
+"LU-A|15. gasse 6": "LU-A-00061",
+"LU-A|2. gasse 33": "LU-A-00062",
 "LU-A|am kai 7": "LU-A-00054",
 "LU-A|am sande 3": "LU-A-00051",
 "LU-A|am wall 14": "LU-A-00057",
@@ -9,6 +11,7 @@
 "LU-A|amtsgasse 2": "LU-A-00018",
 "LU-A|amtsgasse 5": "LU-A-00020",
 "LU-A|apothekergasse 3": "LU-A-00006",
+"LU-A|bahnhofsgasse 24": "LU-A-00060",
 "LU-A|bahnhofsgasse 3": "LU-A-00032",
 "LU-A|bardauer straße 2": "LU-A-00052",
 "LU-A|bootsbauerstraße 12": "LU-A-00041",
@@ -313,6 +316,8 @@
 "LU-S|Amtsgasse": "LU-S-00002",
 "LU-S|Apothekergasse": "LU-S-00003",
 "LU-S|Bahnhofsgasse": "LU-S-00004",
+"LU-S|Bahnhofsgasse (Langby)": "LU-S-00080",
+"LU-S|Bahnhofsgasse (Nesborg)": "LU-S-00081",
 "LU-S|Bardauer Straße": "LU-S-00005",
 "LU-S|Beginenweg": "LU-S-00006",
 "LU-S|Bischofsgang": "LU-S-00007",
@@ -350,6 +355,7 @@
 "LU-S|Königstraße": "LU-S-00039",
 "LU-S|Küsterweg": "LU-S-00040",
 "LU-S|Ladegasse": "LU-S-00041",
+"LU-S|Lange Straße": "LU-S-00082",
 "LU-S|Laurentiusgasse": "LU-S-00042",
 "LU-S|Laurentiusstraße": "LU-S-00043",
 "LU-S|Lindengasse": "LU-S-00044",
@@ -571,14 +577,14 @@
 },
 "stand": "2026-12-30",
 "zaehler": {
-"LU-A": 59,
+"LU-A": 62,
 "LU-E": 14,
 "LU-F": 104,
 "LU-G": 34,
 "LU-N": 36,
 "LU-O": 29,
 "LU-R": 33,
-"LU-S": 79,
+"LU-S": 82,
 "LU-T": 139,
 "LU-V": 41
 }

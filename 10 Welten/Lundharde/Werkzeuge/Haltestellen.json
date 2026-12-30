@@ -1,0 +1,52 @@
+{
+ "stand": "2026-12-30",
+ "haltestellen": [
+  {
+   "ort": "Langby",
+   "name": "Schifferkirche",
+   "lage": "Lange Straße, an der 9. Gasse",
+   "x": 13233,
+   "y": 20864,
+   "linien": [
+    "Regiobus Reetum–Langby",
+    "Regiobus Nesborg–Langby"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Langby",
+   "name": "Schifferschule",
+   "lage": "Bahnhofsgasse, vor der Schule",
+   "x": 13732,
+   "y": 20980,
+   "linien": [
+    "Regiobus Reetum–Langby",
+    "Regiobus Nesborg–Langby"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Langby",
+   "name": "Bahnhof",
+   "lage": "Bahnhofsgasse, am Bahnhof",
+   "x": 13726,
+   "y": 21081,
+   "linien": [
+    "Regiobus Reetum–Langby",
+    "Regiobus Nesborg–Langby"
+   ],
+   "umstieg": [
+    "RB 1"
+   ]
+  }
+ ],
+ "linienwege": {
+  "Regiobus nach Langby": [
+   "Landstraße",
+   "Bahnhofsgasse",
+   "Lange Straße",
+   "Bahnhofsgasse",
+   "Bahnhof"
+  ]
+ }
+}
