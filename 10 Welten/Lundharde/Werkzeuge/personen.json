@@ -15566,60 +15566,115 @@
   "name": "Egon Westphal",
   "alter": 62,
   "rolle": "Hafenmeister",
-  "text": "Seit dreißig Jahren dabei, kennt jeden Schiffsführer, der regelmäßig kommt, und dessen Frau meist auch. Sagt am Funk wenig und am Kai viel.",
+  "text": "ist seit dreißig Jahren dabei. Er kennt jeden Schiffsführer, der regelmäßig kommt, und dessen Frau meist auch. Am Funk sagt er wenig und am Kai viel.",
   "band": "Hafenbuch_Kleiner_Hafen",
-  "abschnitt": "Die Leute",
+  "abschnitt": "Hafengesellschaft",
   "kopf": [
    "Hafenbuch Kleiner Hafen",
-   "III · Betrieb und Menschen",
-   "Die Leute"
+   "4 · Infrastruktur und Versorgung",
+   "Hafengesellschaft"
   ],
-  "zeile": 72,
+  "zeile": 91,
   "art": "prosa"
  },
  {
   "name": "Kathleen Schult",
   "alter": 43,
-  "rolle": "Büro",
-  "text": "Frachtpapiere, Liegegebühren — und die Zollformalitäten, die eigentlich nach Norderhavn gehören und trotzdem hier vorbereitet werden, weil es sonst niemand macht.",
+  "rolle": "Hafenbüro",
+  "text": "macht Frachtpapiere und Liegegebühren. Die Zollformulare bereitet sie auch vor, obwohl sie nach Norderhavn gehören, weil es sonst niemand macht.",
   "band": "Hafenbuch_Kleiner_Hafen",
-  "abschnitt": "Die Leute",
+  "abschnitt": "Hafengesellschaft",
   "kopf": [
    "Hafenbuch Kleiner Hafen",
-   "III · Betrieb und Menschen",
-   "Die Leute"
+   "4 · Infrastruktur und Versorgung",
+   "Hafengesellschaft"
   ],
-  "zeile": 74,
+  "zeile": 93,
+  "art": "prosa"
+ },
+ {
+  "name": "Femke Mulder",
+  "alter": 35,
+  "rolle": "stellvertretende Wehrführerin",
+  "text": "arbeitet im Hafen und ist im Wasserrettungszug des Kreises die Fachfrau für Hafen und Wasserverkehr.",
+  "band": "Hafenbuch_Kleiner_Hafen",
+  "abschnitt": "Feuerwehr",
+  "kopf": [
+   "Hafenbuch Kleiner Hafen",
+   "5 · Gefahrenabwehr",
+   "Feuerwehr"
+  ],
+  "zeile": 111,
+  "art": "prosa"
+ },
+ {
+  "name": "Joost Dekker",
+  "alter": 34,
+  "rolle": "Kranführer und Schichtleiter",
+  "text": "ist der Jüngste mit Verantwortung. Er will Westphals Stelle, wenn der geht, und alle wissen es.",
+  "band": "Hafenbuch_Kleiner_Hafen",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Hafenbuch Kleiner Hafen",
+   "7 · Menschen"
+  ],
+  "zeile": 147,
   "art": "prosa"
  },
  {
   "name": "Lutz Ostwald",
   "alter": 41,
   "rolle": "Kranführer",
-  "text": "Fährt den Greiferkran am Schüttgutplatz und den Portalkran am Container, je nachdem, was ansteht.",
+  "text": "fährt den Greiferkran am Schüttgut und den Portalkran am Container, je nachdem, was ansteht.",
   "band": "Hafenbuch_Kleiner_Hafen",
-  "abschnitt": "Die Leute",
+  "abschnitt": "7 · Menschen",
   "kopf": [
    "Hafenbuch Kleiner Hafen",
-   "III · Betrieb und Menschen",
-   "Die Leute"
+   "7 · Menschen"
   ],
-  "zeile": 76,
+  "zeile": 149,
+  "art": "prosa"
+ },
+ {
+  "name": "Fenna Bakker",
+  "alter": 34,
+  "rolle": "Kranführerin",
+  "text": "fährt bei der Feuerwehr den Wechsellader, weil sie das Verlasten beruflich macht.",
+  "band": "Hafenbuch_Kleiner_Hafen",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Hafenbuch Kleiner Hafen",
+   "7 · Menschen"
+  ],
+  "zeile": 151,
+  "art": "prosa"
+ },
+ {
+  "name": "Gerrit Koster",
+  "alter": 47,
+  "rolle": "Silomeister",
+  "text": "kennt jede Pumpe und jeden Kompressor im Hafen. In der Wehr ist er seit 2010.",
+  "band": "Hafenbuch_Kleiner_Hafen",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Hafenbuch Kleiner Hafen",
+   "7 · Menschen"
+  ],
+  "zeile": 153,
   "art": "prosa"
  },
  {
   "name": "Alfred Riis",
   "alter": 68,
   "rolle": "Fischer",
-  "text": "Der Älteste der vier, fährt noch selbst hinaus. Er weiß, wie es war, als hier zwölf Kutter lagen; er erzählt es aber nur, wenn man fragt.",
+  "text": "ist der Älteste der vier und fährt noch selbst hinaus. Er weiß, wie es mit zwölf Kuttern war, erzählt es aber nur, wenn man fragt.",
   "band": "Hafenbuch_Kleiner_Hafen",
-  "abschnitt": "Die Leute",
+  "abschnitt": "7 · Menschen",
   "kopf": [
    "Hafenbuch Kleiner Hafen",
-   "III · Betrieb und Menschen",
-   "Die Leute"
+   "7 · Menschen"
   ],
-  "zeile": 78,
+  "zeile": 155,
   "art": "prosa"
  },
  {

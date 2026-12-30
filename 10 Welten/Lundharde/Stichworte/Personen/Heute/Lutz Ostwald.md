@@ -21,10 +21,10 @@ tags: [lundharde, stichwort, person, entwurf]
 41 Jahre · Kranführer
 
 ## Stichworte
-- Fährt den Greiferkran am Schüttgutplatz und den Portalkran am Container, je nachdem, was ansteht
+- fährt den Greiferkran am Schüttgut und den Portalkran am Container, je nachdem, was ansteht
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Hafenbuch_Kleiner_Hafen#Die Leute]]
+- [[Hafenbuch_Kleiner_Hafen#7 · Menschen]]

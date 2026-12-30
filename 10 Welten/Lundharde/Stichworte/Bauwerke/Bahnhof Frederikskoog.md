@@ -22,7 +22,7 @@ Baujahr: um 1900 · Stil: Backstein-Bahnhofsgebäude · Standort: Südwestrand, 
 ## Stichworte
 - Endpunkt beider Bahnlinien des Kreises
 - Der Bau: Kleines Empfangsgebäude, ein Geschoss, Backstein, Steilgiebel
-- Die Gleise: Zwei Bahnsteiggleise, dazu das Ladegleis zum Kleinen Hafen
+- Die Gleise: Zwei Bahnsteiggleise, dazu ein Ladegleis
 - Die Räume: Wartehalle · Fahrkartenschalter · kleines Diensträumchen
 
 ## Verbunden mit

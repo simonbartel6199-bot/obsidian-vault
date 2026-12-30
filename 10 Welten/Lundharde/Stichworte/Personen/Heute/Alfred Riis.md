@@ -21,11 +21,11 @@ tags: [lundharde, stichwort, person, entwurf]
 68 Jahre · Fischer
 
 ## Stichworte
-- Der Älteste der vier, fährt noch selbst hinaus
-- Er weiß, wie es war, als hier zwölf Kutter lagen; er erzählt es aber nur, wenn man fragt
+- ist der Älteste der vier und fährt noch selbst hinaus
+- Er weiß, wie es mit zwölf Kuttern war, erzählt es aber nur, wenn man fragt
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Hafenbuch_Kleiner_Hafen#Die Leute]]
+- [[Hafenbuch_Kleiner_Hafen#7 · Menschen]]
