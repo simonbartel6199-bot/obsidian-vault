@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - klein, rundlich, dunkles Haar im hohen Dutt; Floristin in der Altstadt, bringt zum Adventsdienst Gestecke für die Halle
 - ([[Buch_der_Menschen_Firbrook II#In den Gassen|Buch der Menschen]]) hat ihren Blumenladen in einer Gasse am Hauptplatz
 - Sie weiß als Erste, wer heiratet, und Josefine schließt mit ihr Wetten ab, wie lange es hält
-- Sienna tut jedes Mal schockiert und liegt meistens näher dran
+- Sienna gibt sich jedes Mal schockiert, liegt mit ihrer Einschätzung aber meistens näher an der tatsächlichen Dauer der Ehe
 - Sie ist wie Simon bei der Freiwilligen Feuerwehr an der Hauptwache, und wenn er verschweigt, dass ein Einsatz schlimm war, erfährt Josefine es von ihr
 - Sie sagt ihm nichts davon und wartet, bis er es von selbst erzählt
 

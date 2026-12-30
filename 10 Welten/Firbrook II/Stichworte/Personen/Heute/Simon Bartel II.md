@@ -35,7 +35,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Alles Weitere im [[Vollprofil_Simon_Bartel II|Vollprofil]]
 - ([[Vollprofil_Simon_Bartel II|Vollprofil]]) ist ihr bester Freund, und angefangen hat es mit einem toten Meerschweinchen
 - Er war an der [[Themenband_Bildung II#3 · Die Agatha-MacCorquodale-Schulen|Realschule]] eine Klasse über ihr, als sie mit zwölf für die Schülerzeitung „Der Uhrenturm“ einen Nachruf auf das Klassentier schrieb
-- Der Rand war voller Blümchen, der Text so schwarz, dass Stefania Rehm ihn erst beim zweiten Lesen bemerkte
+- Der Rand war mit Blümchen verziert, während der Text so schwarzen Humor enthielt, dass Stefania Rehm ihn erst beim zweiten Lesen bemerkte
 - Simon reichte einen Leserbrief ein, unterschrieben vom Meerschweinchen
 - Beide mussten nachsitzen, und als sie zwei Stunden später herauskamen, waren sie Freunde
 - Heute ist sie die Einzige, der er erzählt hat, wie klein er sich in neuer Umgebung manchmal fühlt, und er ist der Einzige, der weiß, dass sie gern so frei wäre wie ihre Mutter

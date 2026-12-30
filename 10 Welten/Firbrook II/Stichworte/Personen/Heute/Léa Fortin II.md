@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat bei Élodie Thibodeau Kauffrau im Einzelhandel gelernt und ist seit Sommer 2026 fest angestellt
 - Wohnt in einer kleinen Wohnung unter dem Dach an der Salzstraße und führt an den Rennwochenenden den Laden allein
 - ([[Buch_der_Menschen_Firbrook II#Untertorstraße und Salzstraße|Buch der Menschen]]) arbeitet in der Boutique Élodie
-- Kommt etwas mit Blümchen herein, liegt es unter der Theke, bevor es ins Fenster kann
+- Sobald neue Kleidung mit Blumenmustern eintrifft, legt Léa sie für Josefine zurück, noch bevor sie im Schaufenster landet
 - An den Rennwochenenden führt sie den Laden allein, dann bringt Josefine ihr Kaffee und bleibt, bis sie drei Kleider anprobiert hat
 
 ## Verbunden mit
