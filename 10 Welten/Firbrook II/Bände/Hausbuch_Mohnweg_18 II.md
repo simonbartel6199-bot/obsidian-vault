@@ -9,7 +9,7 @@ dokumentart: kanon
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-**Pläne:** `Plaene/Mohnweg_18/Mohnweg_18_Lageplan.svg` (Lageplan), erzeugt vom Skript `Mohnweg_18_Lageplan.py` daneben.
+**Pläne:** `Plaene/Mohnweg_18/Mohnweg_18_Lageplan.svg` (Lageplan) und `Mohnweg_18_Grundrisse.svg` (Grundrisse), mit Möbeln als Platzhalter in `Mohnweg_18_Grundrisse_moebliert.svg`, erzeugt von den Skripten daneben.
 
 **Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Terrasse und Garten.
 
@@ -20,9 +20,9 @@ dokumentart: kanon
 | Feld | |
 |---|---|
 | **Lage** | Mohnweg 18, Kirchacker, außerhalb des Aubry-Rings |
-| **Wohnfläche** | rund 75 m², dazu der Anbau mit rund 20 m², der gerade zum Wintergarten wird |
+| **Wohnfläche** | rund 78 m², dazu der Anbau mit 23 m², der gerade zum Wintergarten wird |
 | **Geschosse** | Erdgeschoss und ausgebautes Dachgeschoss; der Anbau hat nur ein Erdgeschoss |
-| **Zimmerzahl** | *(offen, folgt mit dem Grundriss)* |
+| **Zimmerzahl** | drei: Wohnküche, Schlafzimmer und ein kleines Zimmer; dazu Bad und Gäste-WC *(Entwurf)* |
 | **Grundstücksfläche** | 36 × 40 m, 1.440 m² |
 | **Baujahr** | 1920er-Jahre |
 | **Stil** | Holzhaus aus der Zeit des Zimmermeisters Arvid Bjarnason, weiß mit dunkelgrünen Ecken, reichem Schnitzwerk und roten Tonpfannen |
@@ -51,8 +51,6 @@ Lageplan: `Plaene/Mohnweg_18/Mohnweg_18_Lageplan.svg`.
 
 ## 2 · Architektur
 
-*(Entwurf)*
-
 **Baukörper.** Ein kleines Holzhaus mit anderthalb Geschossen, 8,3 × 6,3 m groß, mit der Längsseite zum Mohnweg. Es steht auf einem 70 cm hohen Sockel aus trocken gesetztem Kalkbruchstein. Die Traufe liegt bei rund 5 m, der First bei 7,5 m. Am nordwestlichen Giebel schließt der niedrigere Anbau an, dessen First in dieselbe Richtung läuft.
 
 **Fassade.** Liegende Profilbretter, weiß gestrichen. Die Eckbretter, das Brett über dem Sockel und die Traufen sind dunkelgrün abgesetzt. Unter der Traufe läuft auf beiden Längsseiten eine Borte aus rund ausgesägten Brettchen, an den Giebeln eine aus Zacken, und oben in den Giebeln sitzt je eine Rosette. Das meiste davon ist noch Arbeit der Zimmerleute von Arvid Bjarnason. Wo ein Stück fehlte, hat Simon es nachgesägt, und wer genau hinsieht, findet zwischen den Zacken eine in der Form eines Plektrums.
@@ -61,7 +59,7 @@ Lageplan: `Plaene/Mohnweg_18/Mohnweg_18_Lageplan.svg`.
 
 **Fenster und Türen.** Weiße Sprossenfenster mit je sechs Scheiben, über jedem eine geschnitzte Verdachung in Dunkelgrün. Zur Straße liegen im Erdgeschoss zwei, zum Garten zwei und dazwischen eine zweiflügelige Terrassentür mit zwei Stufen davor. Der südöstliche Giebel hat unten und oben je zwei Fenster, der nordwestliche nur oben eines, über dem Dach des Anbaus.
 
-**Dach.** Ein Satteldach mit 38° Neigung und roten Tonpfannen. An beiden Giebeln kreuzen sich die Windbretter über dem First und enden in zwei Ziegenköpfen mit gebogenen Hörnern, die voneinander wegschauen. Der gemauerte Schornstein sitzt im nordwestlichen Teil des Dachs nahe am First. Simon kehrt ihn jedes Jahr als letzten im Bezirk.
+**Dach.** Ein Satteldach mit 38° Neigung und roten Tonpfannen. An beiden Giebeln kreuzen sich die Windbretter über dem First und enden in zwei Ziegenköpfen mit gebogenen Hörnern, die voneinander wegschauen. Der gemauerte Schornstein sitzt im nordwestlichen Teil des Dachs nahe am First und hat zwei Züge, einen für den Holzofen und einen für den Kamin. Simon kehrt ihn jedes Jahr als letzten im Bezirk.
 
 **Anbau.** Der frühere Ziegenstall, 5,5 × 4,6 m, ein Ständerbau aus Holz auf einem niedrigen Steinsockel, First bei rund 4,5 m, weiß und dunkelgrün wie das Haus. Zur Straße hat er noch das alte zweiflügelige Stalltor, quer geteilt, sodass die obere Hälfte für sich aufgeht. Simon baut ihn gerade zu einem Wintergarten um. Ständer, Balken, Sparren und Stalltor bleiben, ebenso die Bretterwand zur Straße und die Tonpfannen darüber. Zum Garten kommen Isolierglas zwischen die alten Ständer und Glas auf die Dachfläche, gefasst in dunkelgrüne Leisten. Ende Dezember 2026 sind zwei von fünf Feldern verglast, vom Haus aus gezählt; über dem dritten und vierten hängt eine blaue Plane, und vor der Wand warten die nächsten Rahmen. Gráinne Turcotte hat dem Umbau unter einer Bedingung zugestimmt: Es kommt kein Balken weg.
 
@@ -70,3 +68,48 @@ Lageplan: `Plaene/Mohnweg_18/Mohnweg_18_Lageplan.svg`.
 **Zustand.** Das Haus ist gepflegt. Den weißen Anstrich erneuert Simon Seite für Seite, jeden Sommer eine, damit nie das ganze Haus auf einmal dran ist. Am Anbau stehen Leiter und Holzböcke.
 
 **Baugeschichte.** Haus und Stall entstanden in den 1920er-Jahren. Die Ziegen standen hier, bis die Herde zu groß wurde und an Muirnes Trift umzog. Seit 2019 war der Stall Simons Musikzimmer. 2026 zog die Musik in den Schuppen, und der Umbau zum Wintergarten begann.
+
+---
+
+## 3 · Grundriss und Flächenübersicht
+
+*(Entwurf)*
+
+**Erdgeschoss**
+
+| Raum | Fläche | Himmelsrichtung |
+|---|---|---|
+| Wohnküche | 37,0 m² | Südwesten (zwei Fenster, Terrassentür), Südosten, Nordosten |
+| Diele | 3,2 m² | Nordosten (Haustür) |
+| Gäste-WC | 2,0 m² | Südosten |
+| **Erdgeschoss** | **42,2 m²** | |
+
+**Obergeschoss**
+
+| Raum | Fläche | Himmelsrichtung |
+|---|---|---|
+| Schlafzimmer | 18,0 m² | Nordwesten |
+| Bad | 8,3 m² | Südosten |
+| Kleines Zimmer | 8,3 m² | Südosten |
+| Flur | 6,8 m² | – |
+| **Obergeschoss** | **41,4 m²** | |
+
+**Nebenflächen**
+
+| Fläche | Grundfläche | Himmelsrichtung |
+|---|---|---|
+| Wintergarten, im Umbau | 23,0 m² | Südwesten; Stalltor nach Nordosten |
+| Proberaum im Schuppen | 15,5 m² | Tür nach Nordosten |
+| Lagerraum im Schuppen | 5,5 m² | Tür nach Südwesten |
+| Kammer unter der Treppe | 1,4 m² | – |
+| **Nebenflächen** | **45,4 m²** | |
+
+**Wohnfläche rund 78 m².** Beide Geschosse zusammen haben 83,6 m² Grundfläche ohne Treppe und Schornstein. Im Obergeschoss beginnt die Dachschräge an den Längsseiten in 1,40 m Höhe. Die Streifen, in denen man nicht aufrecht stehen kann, sind je rund 77 cm breit und zählen nur zur Hälfte.
+
+**Erschließung.** Von der Veranda geht es durch die Haustür in die kleine **Diele**, an der das **Gäste-WC** liegt. Zur **Wohnküche** hin ist die Diele offen. Dieser eine Raum nimmt fast das ganze Erdgeschoss ein: Im Südosten wird gekocht und gegessen, im Nordwesten gewohnt. Dazwischen steht der gemauerte Schornstein mit zwei Feuerstellen. Zur Küche hin steht der Holzofen, auf der Wohnseite brennt der offene Kamin. Die zweiflügelige Terrassentür liegt in der Mitte der Gartenseite. Vom Wohnbereich führt eine Tür durch den nordwestlichen Giebel und drei Stufen hinunter in den **Wintergarten**, der zur Straße noch sein altes Stalltor hat.
+
+Die **Treppe** beginnt in der Wohnküche gleich neben der Diele, macht unter einem schmalen Fenster eine halbe Drehung und kommt im **Flur** des Obergeschosses an. Unter ihrem oberen Lauf ist eine **Kammer** mit einer schmalen Tür. Vom Flur gehen das **Schlafzimmer** nach Nordwesten und das **Bad** und das **Kleine Zimmer** nach Südosten ab, jedes mit eigener Tür. Der Schornstein läuft durch das Schlafzimmer nach oben und wärmt es mit.
+
+**Durchgangszimmer ist die Wohnküche:** Wer von der Haustür nach oben, auf die Terrasse oder in den Wintergarten will, kommt durch sie hindurch. Proberaum und Lagerraum haben je eine eigene Tür zum Garten und sind innen nicht verbunden.
+
+**Pläne:** alle Geschosse, der Wintergarten und der Schuppen unmöbliert in `Plaene/Mohnweg_18/Mohnweg_18_Grundrisse.svg` und mit Möbeln als Platzhalter in `Plaene/Mohnweg_18/Mohnweg_18_Grundrisse_moebliert.svg`, erzeugt von `Mohnweg_18_Grundrisse.py`.

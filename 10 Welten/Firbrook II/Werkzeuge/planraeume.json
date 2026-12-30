@@ -581,6 +581,116 @@
    "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
   },
   {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Wohnküche",
+   "flaeche": 37.0,
+   "wohnflaeche": 37.0,
+   "haus": "Mohnweg_18",
+   "band": "Hausbuch_Mohnweg_18",
+   "plan": "Mohnweg_18_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Diele",
+   "flaeche": 3.2,
+   "wohnflaeche": 3.2,
+   "haus": "Mohnweg_18",
+   "band": "Hausbuch_Mohnweg_18",
+   "plan": "Mohnweg_18_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Gäste-WC",
+   "flaeche": 2.0,
+   "wohnflaeche": 2.0,
+   "haus": "Mohnweg_18",
+   "band": "Hausbuch_Mohnweg_18",
+   "plan": "Mohnweg_18_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Kammer unter der Treppe",
+   "flaeche": 1.4,
+   "wohnflaeche": 0.0,
+   "haus": "Mohnweg_18",
+   "band": "Hausbuch_Mohnweg_18",
+   "plan": "Mohnweg_18_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Schlafzimmer",
+   "flaeche": 18.0,
+   "wohnflaeche": 15.6,
+   "haus": "Mohnweg_18",
+   "band": "Hausbuch_Mohnweg_18",
+   "plan": "Mohnweg_18_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Flur",
+   "flaeche": 6.8,
+   "wohnflaeche": 6.1,
+   "haus": "Mohnweg_18",
+   "band": "Hausbuch_Mohnweg_18",
+   "plan": "Mohnweg_18_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Bad",
+   "flaeche": 8.3,
+   "wohnflaeche": 7.2,
+   "haus": "Mohnweg_18",
+   "band": "Hausbuch_Mohnweg_18",
+   "plan": "Mohnweg_18_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Kleines Zimmer",
+   "flaeche": 8.3,
+   "wohnflaeche": 7.2,
+   "haus": "Mohnweg_18",
+   "band": "Hausbuch_Mohnweg_18",
+   "plan": "Mohnweg_18_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Anbau",
+   "raum": "Wintergarten",
+   "flaeche": 23.0,
+   "wohnflaeche": 0.0,
+   "haus": "Mohnweg_18",
+   "band": "Hausbuch_Mohnweg_18",
+   "plan": "Mohnweg_18_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Schuppen",
+   "raum": "Proberaum",
+   "flaeche": 15.5,
+   "wohnflaeche": 0.0,
+   "haus": "Mohnweg_18",
+   "band": "Hausbuch_Mohnweg_18",
+   "plan": "Mohnweg_18_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Schuppen",
+   "raum": "Lagerraum",
+   "flaeche": 5.5,
+   "wohnflaeche": 0.0,
+   "haus": "Mohnweg_18",
+   "band": "Hausbuch_Mohnweg_18",
+   "plan": "Mohnweg_18_Grundrisse.py"
+  },
+  {
    "haus": "Burg",
    "band": "Bauwerksbuch_Burg",
    "plan": "d01.py",

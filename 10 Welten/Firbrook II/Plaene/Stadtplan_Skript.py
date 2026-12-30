@@ -3424,6 +3424,11 @@ HAEUSER_O, FREIRAUM_O, GRUENLUECKEN_O, STAT_O = _bebauen("Ost", O_M, _lin_o, _sp
     halbe_bloecke=[("Wiese", _z_oi, 1, 220.0), ("Streuobstwiese", _z_oi, 1, 220.0)],
     hof_bloecke=[("Ziegenweide", _z_oa, 3, 200.0, 26.0), ("Schafweide", _z_oa, 3, 200.0, 26.0)],
     mitte_bloecke=[("Wiese", _z_oa, 2, 200.0, "holz"), ("Wäldchen", _z_oa, 1, 200.0, "holz")])
+# Mohnweg 18: Anbau 5,5 x 4,6 m am nordwestlichen Giebel (früherer Ziegenstall, wird Wintergarten; Lageplan Plaene/Mohnweg_18)
+_m18 = np.array([(13883, 12088), (13890, 12092), (13887, 12098), (13880, 12093)], float); _m18c = _m18.mean(0)
+_u18 = np.array([0.8395, 0.5434]); _v18 = np.array([-0.5434, 0.8395])               # Hausachsen: entlang des Mohnwegs nach Südosten, in den Garten nach Südwesten
+ANBAU_M18 = np.array([_m18c + _u18 * x_ + _v18 * y_ for x_, y_ in ((-9.65, -2.3), (-4.15, -2.3), (-4.15, 2.3), (-9.65, 2.3))])
+w(f'<path d="{poly_d(ANBAU_M18)}" fill="{TYPEN_O["holz"]["farbe"]}" fill-opacity="0.9" stroke="{P["kontur"]}" stroke-width="0.4"/><!-- Mohnweg 18: Anbau 5,5 x 4,6 m am nordwestlichen Giebel des Hauses -->')
 print("LUECKEN", json.dumps(dict(kita_alt=None if KITA_ALT is None else round(area(KITA_ALT[0])), kita_alt_mitte=None if KITA_ALT is None else [round(float(v)) for v in KITA_ALT[1]],
                                  wt_gelaende=round(HB_HOEHE), wt_frei_m=round(WT_FREI), wt_mitte=[round(float(v)) for v in WASSERTURM], burgweg_m=round(length(BURGWEG)), burgweg_steigung_max=round(float(np.max(np.abs(np.diff(ndimage.map_coordinates(hs, [BURGWEG[::4, 1] / G, BURGWEG[::4, 0] / G], order=1))) / 20.0)) * 100, 1), burg_zum_rand_m=round(float(np.hypot(*(np.asarray(CITY) - np.array(BURG)).T).min())),
                                  altstadt_max=round(float(np.max(hs[m_alt]))), stadt_max=round(float(np.max(hs[m_cityb]))))))
