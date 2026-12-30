@@ -8,6 +8,7 @@ nummer: K-17
 stufe: "B"
 zeit: "20. Jahrhundert"
 stil: "Zweckbau"
+adresse: "Ostergracht 181"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: 20. Jahrhundert · Stil: Zweckbau · Standort: an der Ostergracht, Frederikskoog
+Baujahr: 20. Jahrhundert · Stil: Zweckbau · Standort: an der Ostergracht, Frederikskoog · Adresse: Ostergracht 181
 
 ## Stichworte
 - Grundriss und Maße: Langgestreckter Bau parallel zur Gracht, drei Tore zum Hof, Ausfahrt auf die Ringstraße

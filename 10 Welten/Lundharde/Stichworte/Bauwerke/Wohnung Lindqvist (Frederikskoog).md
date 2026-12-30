@@ -6,6 +6,7 @@ aliases: ["K-46", "Wohnung Lindqvist"]
 liegt_in: "[[Frederikskoog]]"
 nummer: K-46
 stufe: "C"
+adresse: "Westergracht 245"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -14,7 +15,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Standort: im historischen Grachtenraster von Frederikskoog
+Standort: im historischen Grachtenraster von Frederikskoog · Adresse: Westergracht 245
 
 ## Stichworte
 - Zuhause von Tabea Lindqvist; der GAMO Back-Master als Verkaufswagen steht meist woanders

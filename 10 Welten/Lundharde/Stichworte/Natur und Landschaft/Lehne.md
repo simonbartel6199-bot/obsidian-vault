@@ -17,7 +17,7 @@ Entspringt weit außerhalb des Kreises, durchfließt das Lehner Bergland von Sü
 - Der einzige Fluss mit Einzugsgebiet jenseits der Kreisgrenze
 
 ## Verbunden mit
-- [[Lehner Bergland]] · [[Lundsee]] · [[Kleiner Hafen (Frederikskoog)]]
+- [[Lehner Bergland]] · [[Lundsee]] · [[Kleiner Hafen (Frederikskoog)]] · [[Yachthafen Frederikskoog]]
 
 ## Fundstellen
 - [[Natur_und_Wetter_der_Lundharde#Die Lehne — der Hauptstrom]]

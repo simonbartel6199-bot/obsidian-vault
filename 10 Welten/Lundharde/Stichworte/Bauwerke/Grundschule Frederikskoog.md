@@ -8,6 +8,7 @@ nummer: K-34
 stufe: "C"
 zeit: "19. Jahrhundert"
 stil: "Treppengiebel, holländische Moppen"
+adresse: "Freiheitsstraße 2"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: 19. Jahrhundert · Stil: Treppengiebel, holländische Moppen · Standort: Frederikskoog
+Baujahr: 19. Jahrhundert · Stil: Treppengiebel, holländische Moppen · Standort: Frederikskoog · Adresse: Freiheitsstraße 2
 
 ## Stichworte
 - Schmales Treppengiebelhaus, kleiner als die Kaufmannshäuser am Markt

@@ -64,7 +64,7 @@ Reihenfolge: [[Kurzanleitung_Werkzeuge_Erzaehlen_Lundharde|Kurzanleitung]].
 
 Jeder Plan in `Plaene/` hat sein Skript neben sich; `python3 <Plan>.py` schreibt die SVG neu. Die Zeichenbefehle stehen in `Plaene/planlib.py`. Geändert wird das Skript, nicht die SVG.
 
-**Gesamtkarte:** `Plaene/Gesamtkarte_Skript.py` zeichnet Langby im Maßstab 1 : 1, `Plaene/Gesamtkarte_Reetum.py` zeichnet Reetum und `Plaene/Gesamtkarte_Nesborg.py` Nesborg dazu; jedes Skript lädt die vorigen, zusammen schreiben sie `Strassenregister.json` und `Haltestellen.json`. Nach jeder Änderung `Gesamtkarte_Nesborg.py` starten, das erledigt alle drei Orte. `python3 strassenregister.py adresse X Y`, `nummer`, `strasse`, `suche`, `weg "<Adresse>" "<Adresse>"`, `pruefen`, `schreiben` (erneuert [[Strassenregister_Lundharde]]).
+**Gesamtkarte:** `Plaene/Gesamtkarte_Skript.py` zeichnet Langby im Maßstab 1 : 1, `Plaene/Gesamtkarte_Reetum.py` zeichnet Reetum, `Plaene/Gesamtkarte_Nesborg.py` Nesborg und `Plaene/Gesamtkarte_Frederikskoog.py` Frederikskoog mit Kleinem Hafen dazu; jedes Skript lädt die vorigen, zusammen schreiben sie `Strassenregister.json` und `Haltestellen.json`. Nach jeder Änderung `Gesamtkarte_Frederikskoog.py` starten, das erledigt alle vier Orte. `python3 strassenregister.py adresse X Y`, `nummer`, `strasse`, `suche`, `weg "<Adresse>" "<Adresse>"`, `pruefen`, `schreiben` (erneuert [[Strassenregister_Lundharde]]).
 
 ## Nicht übernommen
 
