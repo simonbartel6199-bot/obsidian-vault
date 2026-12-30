@@ -153,6 +153,7 @@ Alle weiteren Verbindungen führt das [[Privates_Netz_Firbrook_Umfeld II|Private
 
 ### Simon und sein Umfeld
 
+- **Jahrgang 1834.** In der Trinkhalle verkostet Simon das Quellwasser wie ein Weinkenner: schwenken, riechen, den kleinen Finger abspreizen. Sein Urteil fällt mit ernster Miene: „Leicht mineralisch. Im Abgang deutlich 1834.“
 - **Das Lied auf dem Dach.** Henrik Jacobsen pfeift bei der Arbeit, und Simon errät das Lied absichtlich falsch.
 - **Die Kreide am Tor.** Ricky Trickle schreibt nach jedem Training ans Werkstatttor, in welcher Kurve sie noch Zeit verliert. Simon malt etwas daneben, das ihr nicht weiterhilft.
 - **Die geliehene Platte.** Vanessa Bartel will seit Jahren ihre erste Metalplatte zurück. Sie steht bei Simon im Regal, ganz vorne.
