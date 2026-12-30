@@ -24,7 +24,7 @@ const Boxenlauf={
  // Darf und will der Wagen jetzt an die Box?
  boxWunsch(a){if(a.box||a.pace||this.ende!=null)return;const x=this.x(a),G=this.gelb;if(!G&&!a.stopps&&Math.floor(a.s/this.lang())+1>=a.halt)a.will=true;
   if(!a.will||a.s>(this.runden-1)*this.lang()+600||x<-800||x>(G?-600:-690)||G&&!G.offen)return;const D=this.Dvon(a);if(this.autos.some(b=>b!==a&&(b.box?b.box.ph!=='stand'&&Math.abs(this.luecke(a,b))<8.5:Math.abs(this.luecke(a,b))<9&&this.Dvon(b)>D+1)))return;this.insBox(a)},
- boxLauf(a,dt){const B=a.box,S=this.st,x=this.x(a),pl=a.platz,gelb=!!this.gelb,alle=this.pace?[...this.autos,this.pace]:this.autos;let ziel=99,Dz=BOX.rand,br=S.brems;B.u+=dt;
+ boxLauf(a,dt){const B=a.box,S=this.st,x=this.x(a),pl=a.platz,gelb=!!this.gelb,alle=this.pace?[...this.autos,this.pace]:this.autos;let ziel=99,Dz=BOX.rand,br=S.brems,steil=false;B.u+=dt;
   if(B.ph==='dreh'){const oval=a.q==null;br=13;ziel=B.u<.7?a.v:0;Dz=oval?17:B.Dz;a.gier=B.r*Math.PI*2*glatt(B.u/3.4);
    if(a.v<.6&&B.u>3.6){a.v=0;a.gier=0;B.steht=(B.steht||0)+dt;
     if(oval&&B.steht>2.5){B.ph='an';B.T+=5}
@@ -32,7 +32,8 @@ const Boxenlauf={
   else if(B.ph==='an'){const xa=x>600?x-this.N*this.w.m:x,vor=BOX.von-3-xa;ziel=gelb?Math.max(S.gelb+6,S.limit):wert(this.vp||a.vp,a.s/this.ds);if(vor>0)ziel=Math.min(ziel,Math.sqrt(S.limit*S.limit+2*S.brems*.85*vor));else ziel=S.limit;
    if(xa>BOX.ein)Dz=gasse.fahr(xa);const r=pl-xa;
    if(r<58){Dz=gasse.mitte(x);if(alle.some(b=>b!==a&&b.box&&b.box.ph!=='stand'&&Math.abs(this.luecke(a,b))<7.5&&Math.abs(b.D-Dz)<2.4&&Math.abs(b.D-a.D)>2)){Dz=gasse.fahr(x);ziel=Math.min(ziel,S.limit*.6)}}
-   if(r<22)Dz=BOX.stand;if(r<60)ziel=Math.min(ziel,Math.sqrt(2*6.5*Math.max(0,r)));br=Math.max(br,9);
+   // Steht hinter dem eigenen Platz ein Wagen, erst an ihm vorbei und dann steil einschwenken
+   if(r<22){const eng=r>4.75&&alle.some(b=>b!==a&&b.box&&b.box.ph==='stand'&&pl-b.platz>1&&pl-b.platz<21&&x-b.platz<5);Dz=BOX.stand-(eng?2.05:0);steil=!eng&&r<4.75&&BOX.stand-a.D>.5}if(r<60)ziel=Math.min(ziel,Math.sqrt(2*6.5*Math.max(0,r)));br=Math.max(br,9);
    if(r<.25){B.ph='stand';B.u=0;a.v=0;a.stopps++}}
   else if(B.ph==='stand'){a.v=0;a.weg=0;a.b=0;a.p=0;a.aus=a.q!=null&&B.u<B.T-1.2;
    if(B.u>B.T&&!alle.some(b=>{if(b===a||!b.box||b.box.ph==='stand'||b.v<.4&&B.u>B.T+3)return false;const g=this.luecke(b,a);return g>-6&&g<8+b.v*1.15&&!(b.box.ph==='an'&&b.platz<a.platz-1)}))B.ph='aus';return}
@@ -49,7 +50,7 @@ const Boxenlauf={
   // Abstand zu Wagen vor ihm in derselben Spur der Boxengasse
   for(const b of alle){if(b===a)continue;const g=this.luecke(a,b),bD=b.box?b.D:this.Dvon(b);if(g<=0||g>70)continue;if(!b.box||b.box.ph==='stand'||b.box.ph==='dreh'){if(Math.abs(bD-a.D)>(b.box&&b.box.ph==='stand'?2.1:2.35))continue;if(b.box&&b.box.ph==='stand'&&a.box.ph==='an'&&pl-x<g)continue;}else if(!(Math.min(...[b.D,b.Dz].flatMap(q=>[Math.abs(q-a.D),Math.abs(q-Dz)]))<2.35))continue;ziel=Math.min(ziel,g<7?0:Math.sqrt(b.v*b.v+2*5.5*(g-7)))}
   const F=this.D||a.d,zug=Math.min(6,F.kw*1e3/Math.max(a.v,6)/F.masse)-F.luft*a.v*a.v/F.masse,alt=a.v;a.v=ziel>a.v?Math.min(ziel,a.v+Math.max(.3,zug)*dt):Math.max(ziel,a.v-br*1.25*dt,0);a.b=(a.v-alt)/dt;a.weg=(a.v+alt)/2*dt;
-  a.Dz=Dz;const m=Math.min(.3,(B.ph==='dreh'?8:gelb&&a.v>22?3.6:5)/Math.max(a.v,1)),pz=Math.max(-m,Math.min(m,(Dz-a.D)*.17));a.p+=(pz-a.p)*Math.min(1,a.weg*.4+(a.v>30?dt*5:0));this.Dsetz(a,a.D+a.p*a.weg)},
+  a.Dz=Dz;const m=steil?.62:Math.min(.3,(B.ph==='dreh'?8:gelb&&a.v>22?3.6:5)/Math.max(a.v,1)),pz=Math.max(-m,Math.min(m,(Dz-a.D)*(steil?.75:.17)));a.p+=(pz-a.p)*Math.min(1,a.weg*(steil?2.2:.4)+(a.v>30?dt*5:0));this.Dsetz(a,a.D+a.p*a.weg)},
  // Lage und Drehung eines Wagens in der Boxengasse oder im Dreher
  boxLage(a){const k=a.s/this.ds;a.k=k;Object.assign(a,this.w.oval===false&&a.box&&a.box.ph==='dreh'?lage(this.w,k,a.D-wert(this.w.d,k)):lageBox(this.w,k,a.D));a.vor=a.vor.clone().addScaledVector(a.li,a.p||0).normalize();stelle(a.m,a);
   if(a.gier)a.m.rotateY(a.gier);if(a.hub){a.m.position.y+=a.hub;a.m.rotateZ(a.kipp)}a.m.rolle(a.weg||0)},
@@ -104,7 +105,7 @@ const Gelblauf={
 
 // ---- Sichtbares: Pace Car, Mannschaften, Reifen, Tankschlauch, Tafeln der Boxengasse, Reifenrauch
 const Boxenbau={
- pace(){const m=Wagenbau.nascar({nr:'',farben:['#f2f2ee','#c8372d','#14181c'],ziffer:'#f2f2ee',rand:'#f2f2ee'}),g=new THREE.BoxGeometry(.5,.11,.2);m.blitz=[-1,1].map(s=>{const q=new THREE.Mesh(g,new THREE.MeshBasicMaterial({color:0xffa51e}));q.position.set(s*.3,1.36,.25);m.add(q);return q});return m}};
+ pace(){const m=Wagenbau.nascar({nr:'',farben:['#f2f2ee','#c8372d','#14181c'],marke:'Toyota',muster:'zwei',titel:'PACE CAR'}),g=new THREE.BoxGeometry(.5,.11,.2);m.blitz=[-1,1].map(s=>{const q=new THREE.Mesh(g,new THREE.MeshBasicMaterial({color:0xffa51e}));q.position.set(s*.3,1.36,.25);m.add(q);return q});return m}};
 // Wege der Mannschaft beim Halt: [Sekunde, längs, quer, arbeitet]; längs vorn positiv, quer zur Mauer positiv
 const MANN={
  NASCAR:{heben:[[1.5,4.9,-1],[6.2,10,1]],leute:[
@@ -130,9 +131,9 @@ const MANN={
   [[0,-.9,3],[8.6,-.9,3],[9.9,-3.4,-1.6],[10.4,-2.1,-1.9],[13.3,-2.1,-1.9],[14.6,-3.4,.6],[15.2,-2.1,1.9],[18.5,-2.1,1.9],[20,-1,3]]],tank:[1,1.2,8.1]}};
 const REIFEN={NASCAR:[1,2,3],IndyCar:[0,1,2,3],Langstrecke:[3,4,5,6]};
 class Boxenteam{
- constructor(S,umfeld,W){this.S=S;this.W=W;const n=18*7,neu=(g,k,f=0xffffff)=>{const m=new THREE.MeshStandardMaterial({color:f,roughness:.8});umfeld.patch(m);const q=new THREE.InstancedMesh(g,m,k);q.frustumCulled=false;q.visible=false;S.add(q);return q},z=(a,b,h,y,s)=>{const g=new THREE.CylinderGeometry(a,b,h,s);g.translate(0,y,0);return g},k=new THREE.SphereGeometry(.16,8,6);k.translate(0,1.62,0);
+ constructor(S,umfeld,W){this.S=S;this.W=W;const n=36*7,neu=(g,k,f=0xffffff)=>{const m=new THREE.MeshStandardMaterial({color:f,roughness:.8});umfeld.patch(m);const q=new THREE.InstancedMesh(g,m,k);q.frustumCulled=false;q.visible=false;S.add(q);return q},z=(a,b,h,y,s)=>{const g=new THREE.CylinderGeometry(a,b,h,s);g.translate(0,y,0);return g},k=new THREE.SphereGeometry(.16,8,6);k.translate(0,1.62,0);
   const paar=(b,h,t,x,y,z,nx=0)=>{const g=[-1,1].map(s=>{const q=new THREE.BoxGeometry(b,h,t);if(nx)q.rotateX(nx);q.translate(s*x,y,z);return q.toNonIndexed()}),m=new THREE.BufferGeometry();for(const n of ['position','normal']){const a=g[0].attributes[n].array,c=new Float32Array(a.length*2);c.set(a);c.set(g[1].attributes[n].array,a.length);m.setAttribute(n,new THREE.BufferAttribute(c,3))}return m},arm=paar(.12,.13,.56,.27,1.16,.2,.5);const rad=new THREE.CylinderGeometry(.34,.34,.3,14);rad.rotateZ(Math.PI/2);const kanne=new THREE.CylinderGeometry(.14,.14,.8,8);
-  this.leib=[neu(paar(.16,.84,.2,.11,.42,0),n),neu(z(.23,.18,.62,1.13,7),n),neu(arm,n),neu(k,n)];this.rad=neu(rad,80,0x15171a);this.rohr=neu(kanne,18,0xc8261c);this.schlauch=neu(new THREE.BoxGeometry(.09,.09,1),18,0x1a1c1f);this.alle=[...this.leib,this.rad,this.rohr,this.schlauch];this.P=new THREE.Object3D();this.ort=new Map();
+  this.leib=[neu(paar(.16,.84,.2,.11,.42,0),n),neu(z(.23,.18,.62,1.13,7),n),neu(arm,n),neu(k,n)];this.rad=neu(rad,120,0x15171a);this.rohr=neu(kanne,36,0xc8261c);this.schlauch=neu(new THREE.BoxGeometry(.09,.09,1),36,0x1a1c1f);this.alle=[...this.leib,this.rad,this.rohr,this.schlauch];this.P=new THREE.Object3D();this.ort=new Map();
   // Lichttafeln an Boxenein- und -ausfahrt; die Leuchtfläche zeigt sicherheit.js
   const matt=new THREE.MeshStandardMaterial({color:0x121315,roughness:.95});umfeld.patch(matt);this.tafeln=[[BOX.ein+18,BOX.rand+5.5,2],[BOX.bis+30,BOX.stand+2.5,3]].map(([x,D,art])=>{const q=lageBox(W,x/W.m,D),z=lageBox(W,(x-50)/W.m,D-4).pos,w=Math.atan2(z.x-q.pos.x,z.z-q.pos.z),y=q.pos.y+2.7;for(const [b,h,t,yy,zz] of [[1.09,1.09,.2,y,-.08],[.12,y-.5,.12,(y-.5)/2,-.08]]){const m=new THREE.Mesh(new THREE.BoxGeometry(b,h,t),matt);m.position.set(q.pos.x+Math.sin(w)*zz,yy,q.pos.z+Math.cos(w)*zz);m.rotation.y=w;S.add(m)}
    return [q.pos.x+Math.sin(w)*.035,-(q.pos.z+Math.cos(w)*.035),y,180-w*180/Math.PI,.97,0,0,art,.24]});
