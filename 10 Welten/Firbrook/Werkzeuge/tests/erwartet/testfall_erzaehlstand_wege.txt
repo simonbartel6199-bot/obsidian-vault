@@ -3,6 +3,6 @@
 ## kapitel_pruefen --abschnitt
 F · Zeile 1: Strang 1: 7 Wörter, mindestens 300
 F · Zeile 10: Strang 2: 5 Wörter, mindestens 300
-H · Zeile 11: Strang 2: Simon laut Kalender „Simon: 15 Uhr Glühweinstand“, im Text „Simon: 14 Uhr Rollende Praxis“
+H · Zeile 11: Strang 2: Simon laut Kalender „Simon: 17 Uhr Glühweinstand“, im Text „Simon: 14 Uhr Rollende Praxis“
 
 2 Fehler, 1 Hinweise.

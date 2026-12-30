@@ -362,8 +362,7 @@ def tagesplan(d):
         was = re.split(r":\s|;|\s\(", was)[0].strip()
         return was if len(was) <= n else was[:n].rsplit(" ", 1)[0] + " …"
     def zeit(regel):
-        m = re.search(r"unter der woche ab (\d{1,2})(?::(\d{2}))? uhr", regel.lower())
-        if m and d.weekday() < 5: regel = f"ab {m[1]}{':' + m[2] if m[2] else ''} Uhr"
+        regel = szene.regel_am(regel, d)
         z = szene.zeit_von(regel)
         spanne = re.search(r"\d\s*(?:uhr)?\s*(?:bis|–)\s*\d", regel.lower())
         if z: return z[0], szene.uhr(z[0]) + (f" bis {szene.uhr(z[1])}" if spanne else "")

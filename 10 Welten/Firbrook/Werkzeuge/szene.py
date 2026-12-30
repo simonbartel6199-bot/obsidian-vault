@@ -116,8 +116,16 @@ def wetter_teil(t):
     return out
 
 
-def zeit_von(regel):
-    """(Beginn, Ende) in Minuten aus einer Terminregel, sonst None."""
+def regel_am(regel, d):
+    """Terminregel für einen bestimmten Tag: Von „…wochenenden ab 15 Uhr, unter der Woche ab 17 Uhr“ gilt Montag bis Freitag
+    nur „ab 17 Uhr“ (Simon, 30.12.2026)."""
+    m = re.search(r"unter der woche ab (\d{1,2})(?::(\d{2}))? uhr", regel.lower())
+    return f"ab {m[1]}{':' + m[2] if m[2] else ''} Uhr" if m and d.weekday() < 5 else regel
+
+
+def zeit_von(regel, d=None):
+    """(Beginn, Ende) in Minuten aus einer Terminregel, sonst None; mit Tag d zählt die Zeit dieses Wochentags (regel_am)."""
+    if d is not None: regel = regel_am(regel, d)
     r = regel.replace("–", " bis ")
     m = re.search(r"(\d{1,2})(?::(\d{2}))?\s*bis\s*(\d{1,2})(?::(\d{2}))?\s*Uhr", r)
     if m: return int(m[1]) * 60 + int(m[2] or 0), int(m[3]) * 60 + int(m[4] or 0)
@@ -138,7 +146,7 @@ def termine_teil(t, figs):
     out = ["**Öffentlich heute:** " + (" · ".join(f"{x['was']} ({x['regel']})" for x in oeff) or "nichts Besonderes")]
     jetzt = []
     for x in pers:
-        z = zeit_von(x["regel"])
+        z = zeit_von(x["regel"], d)
         if z and z[0] <= hm < z[1]: jetzt.append(x)
     out.append("**Laut Kalender gerade (prüfen, ob die Szene dazu passt):** " +
                (" · ".join(f"{x['abschnitt'].split()[0]}: {x['was']} ({x['regel']})" for x in jetzt) or "nichts"))
@@ -178,7 +186,7 @@ def ereigniszeile(t, figs):
         tag = d + dt.timedelta(days=k)
         kand = []
         for x in tg:
-            z = zeit_von(x["regel"]); beg = z[0] if z else None; gegen = False
+            z = zeit_von(x["regel"], tag); beg = z[0] if z else None; gegen = False
             if beg is None and re.search(r"\babends?\b", x["regel"].lower()):
                 # „abends“ ohne Uhrzeit: bei Einbruch der Dunkelheit, Ende der bürgerlichen Dämmerung auf die Viertelstunde
                 beg = int(round(sonne.tagesgang(tag)["_min"]["daemmerung_bis"] / 15) * 15); gegen = True
