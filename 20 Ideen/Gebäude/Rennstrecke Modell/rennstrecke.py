@@ -544,7 +544,7 @@ def svg():
         if k["nr"] in (len(INFIELD) + 1, len(INFIELD) + 4): y = YG + 24
         text(x, y - 5, str(k["nr"]), 15, "#a3231a", b)
     text(0, -368, "Rot: Infield-Kurs mit Kurvennummern, rote Balken: Videowände. Gelbe Punkte: Lichtmasten. Braun: Wohnmobile. Norden ist oben.", 14)
-    text(60, -390, "Beige: Kiesbetten. Schwarze Linien: Leitplanken. Orange: Streckenposten. Grün: Schutzwand. Gelbe Kästen: Rettungstore.", 14)
+    text(60, -390, "Beige: Kiesbetten. Schwarze Linien: Leitplanken. Orange: Marshallposten. Grüne Punkte: Lichttafeln am Fangzaun. Grün: Schutzwand. Gelbe Kästen: Rettungstore.", 14)
     o.append('<path d="M-580 384v8h100v-8" fill="none" stroke="#1d2126" stroke-width="2"/>'); text(-530, -380, "100 m", 14)
     return "\n".join(o + ["</svg>\n"])
 
@@ -700,7 +700,7 @@ def pruefen():
         ("Leitplanke steht zu dicht an der Fahrbahn", m["Leitplanke zur Fahrbahn, kleinster Abstand (m)"] >= 1.9),
         ("Leitplanke steht zu dicht am Apron", m["Leitplanke zum Apron, kleinster Abstand (m)"] >= 5),
         ("Kiesbett reicht zu nah an die Fahrbahn", m["Kiesbett zur Fahrbahn, kleinster Abstand (m)"] >= 1.9),
-        ("Streckenposten stehen zu weit auseinander", m["Streckenposten, größter Abstand am Infield-Kurs (m)"] <= 500),
+        ("Marshallposten stehen zu weit auseinander", m["Marshallposten, größter Abstand auf der Runde (m)"] <= 500), ("Marshallposten sehen einander nicht: " + str(UMFELD.sicherheit.verdeckt), not UMFELD.sicherheit.verdeckt), ("Lichttafel steht zu schief", m["Lichttafeln, größter Winkel zum Blick, 60 m davor (°)"] <= 30),
         ("Schutzwand liegt am Beton an", m["Schutzwand, Luft zwischen Stahl und Beton (m)"] >= .5),
         ("Betriebshof steht zu dicht", min(m["Betriebshof zum Apron (m)"], m["Betriebshof zum Infield-Kurs (m)"], m["Betriebshof zum Camping (m)"]) >= 5),
         ("Schikane liegt zu dicht am Apron", m["Grünstreifen Schikane zum Apron (m)"] >= 10),

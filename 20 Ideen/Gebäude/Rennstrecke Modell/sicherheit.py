@@ -1,4 +1,4 @@
-"""Baut Sicherheit und Streckendienst: Randsteine, Kiesbetten, Leitplanken, Reifenstapel, Streckenposten,
+"""Baut Sicherheit und Streckendienst: Randsteine, Kiesbetten, Leitplanken, Reifenstapel, Marshallposten, Lichttafeln,
 nachgebende Schutzwände und Rettungstore am Oval, dazu den Betriebshof.
 
 Wird von umfeld.py benutzt. Geändert wird nur der Block MASSE. Meter; u = Abstand von der Mitte des Infield-Kurses, links positiv.
@@ -15,7 +15,11 @@ PLANKE_AB = 9.0                         # Leitplanke ohne Kiesbett: Abstand von 
 PLANKE = ((.04, .35), (.38, .69), (.72, 1.03))      # drei Bänder: Unter- und Oberkante
 SCHUTZ_NAH = 40.0                       # so nahe Bauten, Wege und Plätze bekommen eine Leitplanke
 FREI_OVAL, FREI_BAU = 7.0, 2.0          # Mindestabstand der Leitplanke zum Apron und zu allem anderen
-POSTEN = ((2, 1), (3, -1), (4, -1), (5, 1), (6, 1), (7, 1), (8, 1), (9, 1), (10, -1), (14, 1))   # Kurve, Seite (1 = links)
+POSTEN = ((45.0, 1), (2, 1), (3, -1), (4, -1), (5, 1), (6, 1), (7, 1), (8, 1), (9, 1), (1560.0, 1), (10, -1), (11, 1), (14, 1))   # Kurve oder (mit Komma) Meter auf dem Kurs; Seite, 1 = links
+POSTEN_OVAL = (1405.0, 1500.0, 1580.0, 1700.0, 1840.0, 1985.0)  # Posten innen am Oval, wo der Infield-Kurs durch Kurve 3 und 4 führt, s
+POSTEN_AB = 4.6                         # deren Abstand vom Rand des Aprons
+TAFEL_OVAL, TAFEL_ZAHL = 1.5, 14        # Lichttafeln am Fangzaun: Kantenlänge und Anzahl, dazu zwei an Start/Ziel
+TAFEL_POSTEN, TAFEL_BLICK = .97, 60.0   # Lichttafel am Posten (FIA 3504-2019, Grade 1); zielt auf den Wagen so viele Meter davor
 WAND_TIEFE, WAND_HOEHE, ROHR = .76, 1.02, .20       # Schutzwand: 30 Zoll vor dem Beton, 40 Zoll hoch, Rohre 8 Zoll
 WAND_MODUL, BLOCK_ABSTAND = 8.53, 3.05  # 28 Fuß je Stück; Schaumblöcke alle 10 Fuß
 WAND_AB, WAND_T2_BIS, WAND_T3_AB = 286.0, 1096.0, 1372.0    # Wegmarken s; T4 endet spiegelbildlich zu WAND_AB
@@ -31,7 +35,7 @@ ASPHALT, BETON, DUNKEL = (.38, .39, .41), (.74, .73, .70), (.13, .14, .16)
 
 class Sicherheit:
     def __init__(self, U):
-        self.U, self.R = U, U.R; self.reifen, self.posten, self.blink = [], [], []
+        self.U, self.R = U, U.R; self.reifen, self.blink, self.tafeln, self.posten = [], [], [], {}
         P = self.R.INF; self.kum = [0.0]
         for a, b in zip(P, P[1:]): self.kum.append(self.kum[-1] + math.dist(a, b))
         self.nor = []
@@ -164,7 +168,7 @@ class Sicherheit:
                 if wunsch[i] > .4 and g > .2: self.kies[seite][i] = min(g, wunsch[i])
 
     def posten_i(self, nr):
-        a, b, _, r = self.kurve[nr]; ziel = a - 4 if r < 60 else (a + b) / 2
+        a, b, _, r = (nr, nr, 0, 99) if isinstance(nr, float) else self.kurve[nr]; ziel = a - 4 if r < 60 else (a + b) / 2
         return min(range(len(self.kum)), key=lambda i: abs(self.kum[i] - ziel))
 
     @staticmethod
@@ -218,21 +222,122 @@ class Sicherheit:
                             l = math.dist((x0, y0), (x1, y1))
                             while rest < l: self.reifen.append([round(x0 + (x1 - x0) * rest / l, 2), round(y0 + (y1 - y0) * rest / l, 2)]); rest += d
                             rest -= l
-        for nr, v in POSTEN: self.streckenposten(nr, v)
+        self.marshall()
 
-    def streckenposten(self, nr, v):
-        R, U = self.R, self.U; i = self.posten_i(nr); o = (self.planke[v][i] or PLANKE_AB) + 2.3; x, y = self.ort(i, v * o); a, b = self.nor[i]; w = math.atan2(-a * v, b * v) + math.pi   # +v zeigt zur Strecke
-        k = lambda n, f, *m: U.kasten(n, f, x, y, w, *m); n = "Streckenposten"; self.nr_ort = getattr(self, "nr_ort", {}); self.nr_ort[nr] = (x, y)
-        k(n, BETON, -1.7, 1.7, -1.3, 1.3, -.3, .5); k(n, ORANGE, -1.7, 1.7, 1.24, 1.3, .5, 1.35)
-        for s in (-1, 1):
-            k(n, ORANGE, s * 1.7 - .03, s * 1.7 + .03, -1.3, 1.3, .5, 1.35)
-            for q in (-1.2, 1.2): k(n, STAHL, s * 1.6 - .05, s * 1.6 + .05, q - .05, q + .05, .5, 3.0)
-        k(n, ORANGE, -2, 2, -1.7, 1.8, 3.0, 3.12); k(n, (.78, .20, .17), -1.4, -1.1, -1.1, -.8, .5, 1.1)
-        # Lichttafel auf einem Mast daneben, zur anfahrenden Seite gedreht
-        c, s = math.cos(w), math.sin(w); px, py = R.INF[max(0, i - 14)]; X, Y = x + 2.9 * c * (1 if (px - x) * c + (py - y) * s > 0 else -1), y + 2.9 * s * (1 if (px - x) * c + (py - y) * s > 0 else -1)
-        g = math.atan2(px - X, py - Y); U.kasten(n, STAHL, X, Y, 0, -.06, .06, -.06, .06, -.3, 2.4); U.kasten(n, DUNKEL, X, Y, -g, -.62, .62, -.12, .06, 2.3, 3.54)
-        self.posten.append([round(X + math.sin(g) * .09, 2), round(Y + math.cos(g) * .09, 2), 2.92, round(math.degrees(g), 1)])
-        for q in (-.7, .7): U.mensch(x + q * c, y + q * s, .5); U.menschen[-1][4] = 7
+    # ---- Marshallposten nach FIA, Anhang H, und Lichttafeln nach FIA-Norm 3504-2019
+    def runde(self, s):
+        """Wegmarke s des Ovals als Meter auf der Runde des Infield-Kurses; -1 = dort fährt er nicht."""
+        R = self.R; s %= R.OVAL_LAENGE; z = R.OVAL_LAENGE / 2 - R.INFIELD_ZURUECK_X
+        return s if s <= R.INFIELD_AB else R.INFIELD_AB + self.kum[-1] + s - z if s >= z else -1
+
+    def punkt(self, m):
+        """Punkt der Streckenmitte bei Meter m der Infield-Runde."""
+        R = self.R; z = R.OVAL_LAENGE / 2 - R.INFIELD_ZURUECK_X; m %= R.INFIELD_AB + self.kum[-1] + R.OVAL_LAENGE - z
+        if m < R.INFIELD_AB: return R.quer(m, 0)[:2]
+        t = m - R.INFIELD_AB
+        if t > self.kum[-1]: return R.quer(z + t - self.kum[-1], 0)[:2]
+        return R.INF[min(range(len(self.kum)), key=lambda i: abs(self.kum[i] - t))]
+
+    def nummer(self, m):
+        """Nummer nach Anhang H: Kurve, dahinter Zehntel des Weges bis zur nächsten Kurve."""
+        R = self.R; lang = R.INFIELD_AB + self.kum[-1] + R.OVAL_LAENGE / 2 + R.INFIELD_ZURUECK_X; K = sorted((a + R.INFIELD_AB, b + R.INFIELD_AB, nr) for nr, (a, b, _, _) in self.kurve.items())
+        for a, b, nr in K:
+            if a - 6 <= m <= b + 6: return str(nr)
+        i = max((j for j in range(len(K)) if K[j][1] < m), default=-1); a, nr = K[i][1], K[i][2]; b = K[(i + 1) % len(K)][0] + (lang if i == len(K) - 1 else 0)
+        z = int(10 * (m - a) / (b - a)); name = lambda z: f"{nr}.{z}" if z else str(nr)
+        while name(z) in self.posten: z += 1          # Zehntel schon vergeben: das nächste
+        return name(z)
+
+    def tafel(self, x, y, z, ziel, b, so, si, art=0, tief=.18):
+        """Mattschwarzer Kasten; die Leuchtfläche zeigt sicherheit.js. so, si = Meter auf Oval und Infield-Runde."""
+        g = math.atan2(ziel[0] - x, ziel[1] - y); h = b / 2 + .06
+        self.U.kasten("Lichttafel", SCHWARZ, x, y, -g, -h, h, -tief, .02, z - h, z + h); self.U.kasten("Lichttafel", SCHWARZ, x, y, -g, -h, h, .02, .16, z + h - .03, z + h)
+        self.tafeln.append([round(x + math.sin(g) * .035, 2), round(y + math.cos(g) * .035, 2), round(z, 2), round(math.degrees(g), 1), b, round(so, 1), round(si, 1), art, tief + .06])
+
+    def marshall(self):
+        R = self.R; W = R.INFIELD_AB
+        for nr, v in POSTEN:
+            i = self.posten_i(nr); a, b = self.nor[i]; o = PLANKE_AB + 2.3
+            # so weit hinaus, dass Podest und Mast überall mindestens 60 cm hinter der Leitplanke stehen
+            for j in range(max(0, i - 12), min(len(self.nor), i + 13)):
+                if self.planke[v][j]:
+                    p, q = self.ort(j, v * self.planke[v][j]); p -= R.INF[i][0]; q -= R.INF[i][1]
+                    if abs(p * b - q * a) < 5: o = max(o, (p * a + q * b) * v + 2.4)
+            self.marshallposten(*self.ort(i, v * o), math.atan2(-a * v, b * v) + math.pi, W + self.kum[i], -1); self.linie_gelb(i, v)
+        for s in POSTEN_OVAL:
+            x, y, _ = R.quer(s, R.innen(s) + R.APRON + POSTEN_AB); w = R.oval(s)[2] + math.pi
+            self.marshallposten(x, y, w, self.runde(s), s, True)
+        # Posten 0: der Starterstand an Start/Ziel
+        x, y, _ = R.quer(0, -R.innen(0)); z = R.aussen_hoehe(0) + 4.2; self.posten["0"] = (x, y - .5, 0, z)
+        for k, f in enumerate(self.FLAGGEN): self.flagge(f, lambda n, c, *m: self.U.kasten(n, c, x, y - .5, 0, *m), -1.9 + k * .5, -1.24, z + .25)
+        self.U.aussen.schild(x + .7, y + .32, z + .75, 0, .4, .3, "0", "#ffffff")
+        for q in (-.9, .9): self.U.mensch(x + q, y - .2, z); self.U.menschen[-1][4] = 7
+        # Lichttafeln am Fangzaun, außen hinter dem Netz an einem Pfosten
+        n = round(R.OVAL_LAENGE / self.U.masse["ZAUN_FELD"]); feld = R.OVAL_LAENGE / n
+        for j in [-1, 1] + [round(k * n / TAFEL_ZAHL) for k in range(1, TAFEL_ZAHL)]:
+            s = j * feld
+            if any(abs(s - t) < TOR_BREITE / 2 + 2 for t in TORE): s += feld * (2 if s > 1200 else -2)
+            z = R.aussen_hoehe(s) + R.MAUER_HOEHE + 2.6; x, y, _ = self.U.p(s, 1.05, 0); w = R.oval(s)[2]; self.U.kasten("Lichttafel", SCHWARZ, x, y, w, -.10, .05, .0, 1.08, z - .5, z - .4); self.U.kasten("Lichttafel", SCHWARZ, x, y, w, -.10, .05, .0, 1.08, z + .4, z + .5)
+            x -= .32 * math.cos(w); y -= .32 * math.sin(w)  # Halter liegen hinter dem Kasten, nicht in der Leuchtfläche
+            self.tafel(x, y, z, R.quer(s - 1.6 * TAFEL_BLICK, 0)[:2], TAFEL_OVAL, s % R.OVAL_LAENGE, self.runde(s), int(abs(j) == 1))
+
+    FLAGGEN = ("gelb", "gelb", "rutschig", "blau", "weiss", "gruen", "rot")
+    def flagge(self, f, k, u, v, z):
+        c = dict(gelb=(1, .82, .05), rutschig=(1, .82, .05), blau=(.08, .25, .72), weiss=WEISS, gruen=(.08, .55, .24), rot=(.82, .08, .08))[f]
+        k("Flaggen", c, u, u + .56, v - .01, v + .01, z, z + .8)
+        if f == "rutschig":
+            for q in range(3): k("Flaggen", (.82, .08, .08), u + .07 + q * .18, u + .15 + q * .18, v - .015, v + .015, z, z + .8)
+
+    def linie_gelb(self, i, v):
+        """Ab hier gilt das Signal des Postens: 10 cm breite Linie im Gras, 1 m neben der Bahn."""
+        e = self.R.INFIELD_BREITE / 2 + 1; j = min(i + 1, len(self.nor) - 1); (a, b), (c, d) = self.ort(i, v * e), self.ort(i, v * (e + 1)); (p, q) = self.R.INF[i]; (l, m) = self.R.INF[j]; h = math.dist((p, q), (l, m)) or 1; ux, uy = (l - p) / h * .1, (m - q) / h * .1
+        self.R.sammle("Postenlinie", GELB, [(a, b, .06), (c, d, .06), (c + ux, d + uy, .06), (a + ux, b + uy, .06)], [(0, 1, 2), (0, 2, 3), (0, 2, 1), (0, 3, 2)])
+
+    def marshallposten(self, x, y, w, m, so, mauer=False):
+        """Podest quer zur Strecke, +v zeigt zur Strecke. m = Meter auf der Infield-Runde."""
+        U = self.U; k = lambda n, f, *q: U.kasten(n, f, x, y, w, *q); n = "Marshallposten"; nr = self.nummer(m); self.posten[nr] = (x, y, m, .3)
+        c, s = math.cos(w), math.sin(w); welt = lambda u, v: (x + u * c - v * s, y + u * s + v * c); ziel = self.punkt(m - TAFEL_BLICK); an = 1 if (ziel[0] - x) * c + (ziel[1] - y) * s > 0 else -1   # an = Seite, von der die Wagen kommen
+        schild = lambda u, v, z, dreh, b, h, text, farbe="#ffffff": U.aussen.schild(*welt(u, v), z, math.degrees(math.atan2(-math.sin(w + dreh), math.cos(w + dreh))), b, h, text, farbe)
+        k(n, BETON, -2.3, 2.3, -1.6, 1.6, -.3, .3); k(n, BETON, -2.3, 2.3, 1.36, 1.6, .3, 1.35)
+        if mauer:                                         # am Oval gibt es keine Leitplanke: eigene Betonmauer
+            k(n, BETON, -7, 7, 1.9, 2.3, -.3, 1.1)
+            for u in range(-6, 7, 2): k(n, ORANGE, u - .5, u + .5, 2.3, 2.32, .6, .9)
+        for a in (-1, 1):
+            k(n, ORANGE, a * 2.27 - .03, a * 2.27 + .03, -1.6, 1.4, .3, 1.35)
+            for q in (-1.5, 1.45): k(n, STAHL, a * 2.2 - .05, a * 2.2 + .05, q - .05, q + .05, .3, 3.0)
+        # Netz vor den Posten; zur anfahrenden Seite bleibt es für die Flagge offen
+        a, b = sorted((-an * 2.2, an * .7)); k(n + " Netz", (.55, .58, .60, .28), a, b, 1.44, 1.46, 1.35, 3.0); k(n, STAHL, an * .7 - .03, an * .7 + .03, 1.42, 1.48, 1.35, 3.0)
+        k(n, ORANGE, -2.6, 2.6, -2.0, 2.1, 3.0, 3.1); k(n, WEISS, -2.6, 2.6, 2.1, 2.13, 2.92, 3.4); k(n, WEISS, an * 2.6 - .02, an * 2.6 + .02, -2.0, 2.1, 2.92, 3.4)
+        schild(0, 2.15, 3.16, 0, 1.5, .42, "MP " + nr); schild(an * 2.64, 0, 3.16, -an * math.pi / 2, 1.5, .42, "MP " + nr)
+        # Flaggensatz an der Rückwand, Tafeln SC und FCY, Löscher, Besen, Schaufel, Bindemittel, Funk
+        k(n, STAHL, -2.2, 2.2, -1.5, -1.46, 2.52, 2.56)
+        for i, f in enumerate(self.FLAGGEN): self.flagge(f, k, -2.1 + i * .61, -1.44, 1.7)
+        schild(-.9, -1.38, 1.05, 0, .8, .6, "SC"); schild(.1, -1.38, 1.05, 0, .8, .6, "FCY", "#ffd21e")
+        for i in range(3): k("Loescher", (.82, .08, .08), 1.0 + i * .28, 1.18 + i * .28, -1.4, -1.22, .3, .85); k("Loescher", SCHWARZ, 1.06 + i * .28, 1.12 + i * .28, -1.34, -1.28, .85, .97)
+        for i in range(3): k(n, (.72, .55, .34), -2.12, -2.08, -1.2 + i * .3, -1.16 + i * .3, .3, 1.75); k(n, DUNKEL, -2.2, -2.0, -1.3 + i * .3, -1.06 + i * .3, .3, .4)
+        k(n, GELB, -2.15, -1.85, -.2, .1, .3, .62); k(n, DUNKEL, -an * 1.9 - .3, -an * 1.9 + .3, .7, 1.2, .95, 1.0); k(n, SCHWARZ, -an * 1.9 - .12, -an * 1.9 + .12, .85, 1.05, 1.0, 1.25); k(n, STAHL, -an * 2.4 - .015, -an * 2.4 + .015, -1.7, -1.67, 3.1, 5.2)
+        # Lichttafel und Nummernschild auf einem Mast daneben, zur anfahrenden Seite gedreht
+        X, Y = welt(an * 3.5, .4); U.kasten(n, STAHL, X, Y, 0, -.06, .06, -.06, .06, -.3, 2.6); g = math.atan2(ziel[0] - X, ziel[1] - Y)
+        U.kasten(n, STAHL, X, Y, -g, -.22, .22, .06, .08, 1.78, 2.12); U.aussen.schild(X + math.sin(g) * .1, Y + math.cos(g) * .1, 1.95, math.degrees(g), .4, .3, nr, "#ffffff")
+        self.tafel(X, Y, 2.9, ziel, TAFEL_POSTEN, so, m)
+        for u, v in ((an * 1.4, .9), (-an * .5, .6), (-an * 1.5, -.2)): U.mensch(*welt(u, v), .3); U.menschen[-1][4] = 7
+
+    def sicht(self):
+        """Paare benachbarter Posten, zwischen denen im Modell etwas die Sicht verdeckt."""
+        ohne = ("Fangzaun", "Marshallposten Netz", "Lichttafel", "Flaggen", "Loescher", "Rasen", "Boden"); P = sorted(self.posten.items(), key=lambda q: q[1][2]); aus = []
+        for (na, a), (nb, b) in zip(P, P[1:] + P[:1]):
+            A, B = (a[0], a[1], a[3] + 1.8), (b[0], b[1], b[3] + 1.8); D = [q - p for p, q in zip(A, B)]; l = math.dist(A, B); box = [(min(p, q), max(p, q)) for p, q in zip(A, B)]; r0 = 4.5 / l; wer = set()
+            for n, f, p, d in self.R.TEILE:
+                if n.startswith(ohne) or n in wer: continue
+                for i, j, k in d:
+                    u, v, q = p[i], p[j], p[k]
+                    if any(max(u[c], v[c], q[c]) < box[c][0] or min(u[c], v[c], q[c]) > box[c][1] for c in (0, 1, 2)): continue
+                    e, g = [v[c] - u[c] for c in range(3)], [q[c] - u[c] for c in range(3)]; h = (D[1] * g[2] - D[2] * g[1], D[2] * g[0] - D[0] * g[2], D[0] * g[1] - D[1] * g[0]); det = sum(e[c] * h[c] for c in range(3))
+                    if abs(det) < 1e-9: continue
+                    o = [A[c] - u[c] for c in range(3)]; s = sum(o[c] * h[c] for c in range(3)) / det; w = (o[1] * e[2] - o[2] * e[1], o[2] * e[0] - o[0] * e[2], o[0] * e[1] - o[1] * e[0]); m = sum(D[c] * w[c] for c in range(3)) / det; z = sum(g[c] * w[c] for c in range(3)) / det
+                    if s >= 0 and m >= 0 and s + m <= 1 and r0 < z < 1 - r0: wer.add(n); break
+            if wer: aus.append((na, nb, sorted(wer)))
+        return aus
 
     # ---- Fahrzeuge des Streckendienstes: Längsachse v, vorn +v
     def pickup(self, x, y, w, f, art):
@@ -305,7 +410,7 @@ class Sicherheit:
             for v in (1, -1): aus[v][i] = round(self.planke[v][j], 1) or 99
         return [aus[1], aus[-1]]
 
-    def daten(self): return dict(reifen=[z for p in self.reifen for z in p], posten=self.posten, blink=self.blink)
+    def daten(self): return dict(reifen=[z for p in self.reifen for z in p], tafeln=self.tafeln, blink=self.blink)
 
     def messen(self, t, um):
         """Misst am fertigen Modell."""
@@ -314,12 +419,17 @@ class Sicherheit:
         kiste = lambda n: (min(p[0] for p in t[n]), max(p[0] for p in t[n]), min(p[1] for p in t[n]), max(p[1] for p in t[n])); hof = kiste("Betriebshof Platz")
         beton = [p for p in t["Mauer innen"][::2]]; wand = [p for p in t["Schutzwand"] if True]
         kurve = [p for p in beton if abs(p[0]) > 330]
-        S = [self.kum[self.posten_i(nr)] for nr, _ in POSTEN]
+        S = sorted(p[2] for p in self.posten.values()); rund = R.INFIELD_AB + self.kum[-1] + R.OVAL_LAENGE / 2 + R.INFIELD_ZURUECK_X; self.verdeckt = self.sicht()
+        def schief(q):                 # Winkel zwischen Tafel und Blick des Fahrers, 40 bis 120 m davor
+            x, y, _, g, _, so, si, _, _ = q; w = []
+            for d in range(40, 121, 20): p = R.quer(so - d, 0)[:2] if so >= 0 else self.punkt(si - d); w.append(abs((math.degrees(math.atan2(p[0] - x, p[1] - y)) - g + 180) % 360 - 180))
+            return w
         return {"Kiesbetten (m²)": self.kiesflaeche, "Leitplanken (m)": self.plankenlaenge, "Randsteine (m)": self.steine, "Reifenstapel": len(self.reifen),
                 "Leitplanke zur Fahrbahn, kleinster Abstand (m)": min(math.dist(p, q) for p in pl for q in INF) - halb,
                 "Leitplanke zum Apron, kleinster Abstand (m)": min(math.dist(p, q) for p in pl for q in ap),
                 "Kiesbett zur Fahrbahn, kleinster Abstand (m)": min(math.dist(p, q) for p in kies for q in INF) - halb,
-                "Streckenposten, größter Abstand am Infield-Kurs (m)": max(b - a for a, b in zip(sorted(S), sorted(S)[1:])),
+                "Marshallposten, größter Abstand auf der Runde (m)": max(b - a for a, b in zip(S, S[1:] + [S[0] + rund])), "Marshallposten": len(S), "Marshallposten ohne Sicht zum nächsten": len(self.verdeckt),
+                "Lichttafeln": len(self.tafeln), "Lichttafeln, größter Winkel zum Blick, 60 m davor (°)": max(schief(q)[1] for q in self.tafeln),
                 "Schutzwand, Länge (m)": self.wandlaenge, "Schutzwand, Luft zwischen Stahl und Beton (m)": min(min(math.dist(p[:2], w[:2]) for w in wand[::3]) for p in kurve[::9]),
                 "Betriebshof zum Apron (m)": min(spalt(p, hof) for p in ap), "Betriebshof zum Infield-Kurs (m)": min(spalt(p, hof) for p in INF) - halb,
                 "Betriebshof zum Camping (m)": min(spalt((x, y), hof) for x, y, _ in self.U.camp) - 7}
@@ -338,4 +448,4 @@ class Sicherheit:
             for i, j in self.stuecke(self.planke[v]): o.append(f'<polyline points="{f([self.ort(k, v * self.planke[v][k]) for k in range(i, j)])}" fill="none" stroke="#1d2126" stroke-width="1.3"/>')
         for a, b in ((WAND_AB, WAND_T2_BIS), (WAND_T3_AB, R.OVAL_LAENGE - WAND_AB)): o.append(f'<polyline points="{f([R.quer(s, -R.innen(s) - .5) for s in R.linie(a, b, 5)])}" fill="none" stroke="#2f8f5b" stroke-width="3"/>')
         for s in TORE: x, y, _ = R.quer(s, -R.innen(s) - 1); o.append(f'<rect x="{x - 6:.1f}" y="{-y - 4:.1f}" width="12" height="8" fill="#f0b400" stroke="#1d2126"/>')
-        return o + [f'<rect x="{x - 3.5:.1f}" y="{-y - 3.5:.1f}" width="7" height="7" fill="#ec6b1a" stroke="#1d2126" stroke-width=".8"/>' for x, y in self.nr_ort.values()]
+        return o + [f'<rect x="{x - 3.5:.1f}" y="{-y - 3.5:.1f}" width="7" height="7" fill="#ec6b1a" stroke="#1d2126" stroke-width=".8"/>' for x, y, *_ in self.posten.values()] + [f'<rect x="{x - 2:.1f}" y="{-y - 2:.1f}" width="4" height="4" fill="#2fd06a" stroke="#1d2126" stroke-width=".8"/>' for x, y, _, _, b, *_ in self.tafeln if b == TAFEL_OVAL]

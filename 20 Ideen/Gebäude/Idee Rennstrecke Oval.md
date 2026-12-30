@@ -42,6 +42,8 @@ tags: [idee]
 
 „Wir bauen alles. Wenn es dir nichts ausmacht kannst du direkt alles 5 bauen“ (Simon, 30.12.2026, zu Claudes Vorschlägen: Sicherheit am Infield-Kurs, Betriebshof, Schutzwände, Rettungstore, Verwaltung mit Fanshop und Museum)
 
+„Das passt alles. Als Nächstes brauchen wir die LED Displays für die Flaggensignale an den Fangzäunen und im infield sowie FIA genormte Marshallposten im Infield. Und die GT3 Fahrzeuge müssen mehr wie ihre echten Pardons aussehen“ (Simon, 30.12.2026)
+
 ## Stand
 Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Tribünen, Licht, weitere Videowände und das Leben im Infield sind nach dem Vorschlag gebaut und von Simon angenommen; der Infield-Kurs bleibt nachts dunkel. Auch Parkplätze, Zufahrten und Eingänge sowie Sicherheit, Betriebshof und Verwaltung mit Museum sind nach dem freigegebenen Vorschlag gebaut. Was dort über den Vorschlag hinausgeht, ist mit *(Entwurf)* markiert. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
@@ -151,9 +153,40 @@ Was gebaut wird, hat Simon freigegeben. Maße, Lage und Farben sind *(Entwurf)*.
 | Kiesbetten | außen an Kurve 2, 3, 4, 7, 8, 10, 13 und 14, zusammen rund 8.800 m², an Kurve 3 und 4 bis 26 m tief; dazwischen 2 m Gras |
 | Reifenstapel | rund 1.900 Stück in zwei Reihen, 1 m hoch, am Ende der Kiesbetten |
 | Leitplanken | rund 1,8 km mit drei Bändern, 1,03 m hoch; hinter dem Kies, an den Brücken und wo Hof, Straße, Camping oder Fanbereich nahe sind |
-| Streckenposten | 10, höchstens 441 m auseinander, mit Dach und Lichttafel; die Tafeln zeigen Grün und blinken bei Gelb |
 
 Wo der Infield-Kurs das Oval berührt, gibt es keine Randsteine und keinen Kies, damit das Oval frei bleibt.
+
+### Marshallposten
+Die Regeln stammen aus dem Anhang H der FIA. Eine feste Bauform schreibt er nicht vor, die Gestalt ist deshalb *(Entwurf)*.
+
+| Was | Hier | Vorgabe |
+|---|---|---|
+| Anzahl | 20 Posten, dazu der Starterstand als Posten 0 | |
+| Abstand | höchstens 429 m | höchstens 500 m |
+| Sicht | jeder Posten sieht den nächsten; wo Bauten oder die Brücke im Weg sind, steht ein Zwischenposten | Sichtverbindung, sonst Zusatzposten |
+| Nummer | nach Kurven, etwa MP 9.5; weißes Schild 40 × 30 cm | gleiches Maß |
+| Schutz | Podest und Brüstung aus Beton, Netz, Dach, hinter der Leitplanke | geschützter Platz |
+| Ausstattung | Flaggensatz, Schilder SC und FCY, drei Feuerlöscher, Besen, Bindemittel, Funk | |
+| Personal | drei Personen in Orange | Kleidung nicht gelb oder rot |
+| Linie | gelb, 10 cm breit, 1 m neben der Bahn | gleiches Maß |
+
+### Lichttafeln
+34 LED-Tafeln an der Strecke: 15 am Fangzaun des Ovals, 19 an den Marshallposten. Dazu je eine an Boxeneinfahrt und Boxenausfahrt. Am Zaun messen sie 1,5 × 1,5 m, an den Posten 97 × 97 cm *(Entwurf)*. Für Fangzäune am Oval ist keine Norm belegt.
+
+| Signal | Bedeutung |
+|---|---|
+| grüner Rahmen | Strecke frei |
+| Gelb blinkend | Gelbphase am Oval |
+| Doppelgelb, diagonal wechselnd | Gefahr direkt vor dem Wagen, der sich gedreht hat |
+| FCY | alle 80 km/h im Langstreckenrennen |
+| Grün blinkend | zehn Sekunden nach dem Start und jedem Neustart |
+| Blau mit Startnummer | dieser Wagen wird überrundet |
+| Weiß | letzte Runde, an Start/Ziel |
+| Schwarz-weiß kariert | Ziel |
+| Kreuz | Boxeneinfahrt geschlossen |
+| Rot, sonst Grün | Boxenausfahrt geschlossen oder offen |
+
+Rot auf der Strecke und SC sind angelegt, kommen in den Rennen aber noch nicht vor.
 
 ### Am Oval
 - **Schutzwand:** fünf Stahlrohre übereinander, 1,02 m hoch, dahinter Schaumblöcke bis zum Beton. Sie steht außen in allen vier Kurven und reicht hinter T2 bis zum Ausgang von Kurve 11. Länge rund 1,6 km.
@@ -273,7 +306,7 @@ Quellen: [Next Gen](https://en.wikipedia.org/wiki/Next_Gen_(NASCAR)), [Dallara D
 | BMW M Hybrid V8 | 5,10 × 2,0 m, 3,15 m | weiß und schwarz geteilt, leuchtende Nieren, Nr. 25 | [BMW](https://newsroom.bmwgroup.com/global/world-premiere-in-los-angeles-bmw-m-motorsport-unveils-the-bmw-m-hybrid-v8-in-its-race-livery-and-announces-2023-imsa-season-drivers) |
 | Ferrari 499P | 5,10 × 2,0 m, 3,15 m | rot mit Gelb, doppelter Heckflügel mit Leuchtband, Nr. 50 | [Made in Maranello](https://made-in-maranello.fr/en/model/ferrari-499p), [FIA WEC](https://www.fiawec.com/en/news/the-ferrari-499p/7470) |
 
-**GT3-Klasse**
+**GT3-Klasse** (Form und Lackierung je Wagen nach den Fotos: Grill, Scheinwerfer, Haube, Öffnungen, Heck und Felgen; Rückansichten von AMG, Audi, Aston Martin und Mustang sind nicht belegt *(Entwurf)*)
 
 | Wagen | Länge × Breite, Radstand | Nr. | Quelle |
 |---|---|---|---|
@@ -387,7 +420,8 @@ Kein Kanon, nur zur Orientierung.
 - **Eingänge:** Daytona hat fünf große Eingänge mit Rolltreppen und Aufzügen, daher die Zahl hier. [Daytona](https://www.daytonainternationalspeedway.com/?p=1359), [Toyota](https://pressroom.toyota.com/toyota-partner-daytona-rising-project-daytona-international-speedway/)
 - **Schutzwand:** 40 Zoll hoch aus fünf Stahlrohren zu 8 Zoll, mit Schaumblöcken; Tor mit 30 Fuß Länge. [Universität Nebraska](https://www.researchgate.net/publication/291063137_Development_and_Testing_of_the_SAFER_Barrier_-_Version_2_SAFER_Barrier_Gate_and_Alternative_Backup_Structure); 30 Zoll vor dem Beton, [Jayski](https://www.jayski.com/2018/01/31/nascar-safety-technology-lends-helping-hand-to-fort-worth-stock-show-rodeo)
 - **Kiesbetten:** eben und auf Höhe der Strecke, [FIM 2026](https://www.fim-moto.com/fileadmin/Circuits_Standards_2026-_Update_8_July.pdf?t=1798464501); **Reifenstapel** mindestens 1 m hoch, [FIA](https://www.autourheilu.fi/site/assets/files/49408/fia_safety_bulletin_41.pdf)
-- **Streckenposten:** höchstens 500 m auseinander, [FIA, Anhang H 2026](https://www.fia.com/system/files/documents/appendix_h_2026_published_23062026.pdf)
+- **Marshallposten:** Abstand, Sicht, Nummern, Schildgröße, Ausstattung und Linie nach [FIA, Anhang H 2022](https://fia.com/sites/default/files/appendix_h_2022_published_23.03.2022.pdf); die [Fassung 2026](https://www.fia.com/system/files/documents/appendix_h_2026_published_23062026.pdf) war nur in Auszügen lesbar, die sich decken
+- **Lichttafeln:** [FIA-Norm 3504-2019](https://www.fia.com/sites/default/files/fia_standard_3504-2019_light_panels_en_v2.pdf): Leuchtfläche ab 4.500 cm² (höchste Klasse), mattschwarzer Rahmen, Blinken mit 2 Hz; Kantenlänge 97 cm nach [MYLAPS](https://mylaps.com/motorsports/race-control/flag-panels/). IndyCar nutzt Tafeln mit 20 × 20 Zoll an [Straßenkursen](https://www.indycar.com/news/2022/05/05-10-empanels)
 - **Streckendienst:** Las Vegas, auch 1,5 Meilen, hat je Viertelmeile einen Rettungswagen, ein Löschfahrzeug, einen Aufräumwagen und einen Trockner, also je sechs. Danach richtet sich die Zahl der Löschwagen und Trockner. [Las Vegas Motor Speedway](https://lvmotorspeedway.wordpress.com/2015/11/19/fire-and-safety-crew-crucial-to-lvms-operation)
 - **Museum und Fanshop:** Daytona hat rund 20.000 Quadratfuß Museum (1.858 m²), [MSHF](https://www.mshf.com/museum/index); der Laden der NASCAR Hall of Fame 5.800 Quadratfuß (539 m²), [NASCAR Hall of Fame](https://www.nascarhall.com/explore/gear-shop)
 - **Parkplätze:** Texas parkt auf Asphalt, Schotter und Gras und hat Busplätze und Behindertenplätze außen an den Toren. [Track Facts](https://www.texasmotorspeedway.com/media/track-facts)
@@ -411,9 +445,9 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 | `runde.py` | Ideallinie und Tempo der Mitfahrt, wird von `rennstrecke.py` benutzt |
 | `wagen.js` | die Wagen als 3D-Modelle |
 | `rennen.js` | die drei Rennen, Kameras, Videowand und Anzeigeturm |
-| `box.js` | Boxenstopps, Gelbphasen, Pace Car, Boxenmannschaften, Signallampen |
-| `sicherheit.py` | Randsteine, Kiesbetten, Leitplanken, Streckenposten, Schutzwand, Rettungstore und Betriebshof; eigener Block `MASSE` |
-| `sicherheit.js` | Reifenstapel, Lichttafeln, Blinklichter, Wagen vor dem Museum |
+| `box.js` | Boxenstopps, Gelbphasen, Pace Car, Boxenmannschaften |
+| `sicherheit.py` | Randsteine, Kiesbetten, Leitplanken, Marshallposten, Lichttafeln, Schutzwand, Rettungstore und Betriebshof; eigener Block `MASSE` |
+| `sicherheit.js` | Reifenstapel, Signale der Lichttafeln, Blinklichter, Wagen vor dem Museum |
 | `ansicht_vorlage.html` | Vorlage für die 3D-Ansicht im Browser |
 
 - **Ändern:** Maß im Block `MASSE` ändern, `python3 rennstrecke.py` starten, dann die Werte in dieser Notiz nachziehen. Modell, Plan und die Ansicht `Rennstrecke_3D.html` entstehen neu.

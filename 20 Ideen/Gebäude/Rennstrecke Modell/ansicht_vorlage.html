@@ -95,6 +95,8 @@ const BL={
  'Kiesbett':()=>[[318,17,-22],[404,0,48]],
  'Betriebshof':()=>[[-478,30,42],[-405,1,-6]],
  'Rettungstor':()=>[[146,7,-228],[176,1.5,-262]],
+ 'Marshallposten':()=>[[4.5,2.7,-91.5],[14.5,2.1,-101.5]],
+ 'Lichttafel':()=>[[-23,3.2,249],[2,5.2,260.5]],
  'Verwaltung':()=>[[566,24,524],[518,5,416]]
 };
 const WEIT=/bersicht|oben|Gesamt/;
@@ -175,12 +177,12 @@ document.addEventListener('visibilitychange',()=>{if(!ton||!tonan)return;if(docu
 const roh=Uint8Array.from(atob(glb),c=>c.charCodeAt(0));
 new THREE.GLTFLoader().parse(roh.buffer,'',g=>{
  S.add(g.scene);
- wand=new Wand(S,g.scene,F.umfeld);umfeld=new Umfeld(S,g.scene,F,HL,L);team=new Boxenteam(S,umfeld,F.wege.Oval);sicher=new Sicherheit(umfeld,S,F.umfeld.sicher,F.umfeld.aussen.denkmal);
+ wand=new Wand(S,g.scene,F.umfeld);umfeld=new Umfeld(S,g.scene,F,HL,L);team=new Boxenteam(S,umfeld,F.wege.Oval);sicher=new Sicherheit(umfeld,S,F.umfeld.sicher,F.umfeld.aussen.denkmal,team.tafeln);
  const kn=(n,f,m,id)=>{const b=document.createElement('button');b.textContent=n;b.onclick=f;b.dataset.m=m;if(id)b.id=id;nav.append(b)};
  const wl=(id,name,gruppen,f,m,leer)=>{const l=document.createElement('label'),t=document.createElement('span'),s=document.createElement('select');t.textContent=name;s.id=id;l.dataset.m=m;if(leer){const o=new Option(leer,'');o.hidden=true;s.append(o)}for(const [g,L] of gruppen){let z=s;if(g){z=document.createElement('optgroup');z.label=g;s.append(z)}for(const n of L)z.append(new Option(n,n))}s.onchange=()=>f(s.value);l.append(t,s);nav.append(l)};
  wl('se','Rennserie',[['',['NASCAR','IndyCar','Langstrecke']]],n=>rennenStart(false,n),'frei rennen','Rennen schauen');
  wl('ka','Kamera',[['',['Regie',...Object.keys(KAM)]]],stelleKamera,'rennen');
- wl('bp','Blickpunkt',[['Überblick',['Übersicht','Gesamtes Gelände','Von oben']],['Vor den Toren',['Eingänge','Einlass','Parkplätze','Einfahrt']],['Strecke',['Start/Ziel','Steilkurve','Schikane','Boxen','Garagen','Videowand']],['Zuschauer',['Haupttribüne','Tribünenplatz','Terrasse']],['Infield',['Fanbereich','Camping','Hospitality','Rahmenserien','Tunnel']]],blick,'frei');
+ wl('bp','Blickpunkt',[['Überblick',['Übersicht','Gesamtes Gelände','Von oben']],['Vor den Toren',['Eingänge','Einlass','Parkplätze','Einfahrt','Verwaltung']],['Strecke',['Start/Ziel','Steilkurve','Schikane','Boxen','Garagen','Videowand','Lichttafel','Rettungstor']],['Zuschauer',['Haupttribüne','Tribünenplatz','Terrasse']],['Infield',['Fanbereich','Camping','Hospitality','Rahmenserien','Tunnel','Marshallposten','Kiesbett','Betriebshof']]],blick,'frei');
  for(const n in F.wege)kn(n+' fahren',()=>fahre(n),'frei fahrt','f'+n);
  wl('wa','Wagen',[['Hypercar',NAMEN.slice(0,2+Wagenbau.PROTO.length)],['GT3',Wagenbau.GT3],['Oval',OVAL]],n=>{wagen=n;if(art==='schau')schaue(wagen);else if(fahrt)fahre(fahrt.n);else zeige()},'frei fahrt schau');
  kn('Wagen ansehen',()=>schaue(wagen),'frei');kn('',()=>{aussen=!aussen;zeige()},'fahrt','au');kn('Gelbe Flagge',()=>{if(rennen.kannGelb()){rennen.wunsch={t:0};ru=0}},'rennen','gf');kn('Neues Rennen',()=>rennenStart(true),'rennen');

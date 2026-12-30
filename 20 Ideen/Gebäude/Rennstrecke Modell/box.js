@@ -1,4 +1,4 @@
-// Boxenstopps, Gelbphasen, Pace Car, Boxenmannschaften und Signallampen.
+// Boxenstopps, Gelbphasen, Pace Car und Boxenmannschaften.
 // Maße der Boxengasse kommen aus rennstrecke.py (F.box): x = Meter ab Start/Ziel auf der Mittellinie, D = Abstand von der Mittellinie, innen positiv.
 let BOX=null;
 const glatt=t=>{t=Math.max(0,Math.min(1,t));return t*t*(3-2*t)};
@@ -102,7 +102,7 @@ const Gelblauf={
   a.warte=1;a.b=Math.max(ziel===fern?-5:-11,Math.min(3.5,(ziel-a.v)*2+(sv&&gs<22?Math.min(0,(sv.b||0)*.8):0)));a.v=Math.max(4,a.v+a.b*dt);if(sv&&gs<len+.7)a.v=Math.min(a.v,sv.v-1)}
 };
 
-// ---- Sichtbares: Pace Car, Mannschaften, Reifen, Tankschlauch, Signallampen, Reifenrauch
+// ---- Sichtbares: Pace Car, Mannschaften, Reifen, Tankschlauch, Tafeln der Boxengasse, Reifenrauch
 const Boxenbau={
  pace(){const m=Wagenbau.nascar({nr:'',farben:['#f2f2ee','#c8372d','#14181c'],ziffer:'#f2f2ee',rand:'#f2f2ee'}),g=new THREE.BoxGeometry(.5,.11,.2);m.blitz=[-1,1].map(s=>{const q=new THREE.Mesh(g,new THREE.MeshBasicMaterial({color:0xffa51e}));q.position.set(s*.3,1.36,.25);m.add(q);return q});return m}};
 // Wege der Mannschaft beim Halt: [Sekunde, längs, quer, arbeitet]; längs vorn positiv, quer zur Mauer positiv
@@ -133,16 +133,13 @@ class Boxenteam{
  constructor(S,umfeld,W){this.S=S;this.W=W;const n=16*7,neu=(g,k,f=0xffffff)=>{const m=new THREE.MeshStandardMaterial({color:f,roughness:.8});umfeld.patch(m);const q=new THREE.InstancedMesh(g,m,k);q.frustumCulled=false;q.visible=false;S.add(q);return q},z=(a,b,h,y,s)=>{const g=new THREE.CylinderGeometry(a,b,h,s);g.translate(0,y,0);return g},k=new THREE.SphereGeometry(.16,8,6);k.translate(0,1.62,0);
   const paar=(b,h,t,x,y,z,nx=0)=>{const g=[-1,1].map(s=>{const q=new THREE.BoxGeometry(b,h,t);if(nx)q.rotateX(nx);q.translate(s*x,y,z);return q.toNonIndexed()}),m=new THREE.BufferGeometry();for(const n of ['position','normal']){const a=g[0].attributes[n].array,c=new Float32Array(a.length*2);c.set(a);c.set(g[1].attributes[n].array,a.length);m.setAttribute(n,new THREE.BufferAttribute(c,3))}return m},arm=paar(.12,.13,.56,.27,1.16,.2,.5);const rad=new THREE.CylinderGeometry(.34,.34,.3,14);rad.rotateZ(Math.PI/2);const kanne=new THREE.CylinderGeometry(.14,.14,.8,8);
   this.leib=[neu(paar(.16,.84,.2,.11,.42,0),n),neu(z(.23,.18,.62,1.13,7),n),neu(arm,n),neu(k,n)];this.rad=neu(rad,64,0x15171a);this.rohr=neu(kanne,16,0xc8261c);this.schlauch=neu(new THREE.BoxGeometry(.09,.09,1),16,0x1a1c1f);this.alle=[...this.leib,this.rad,this.rohr,this.schlauch];this.P=new THREE.Object3D();this.ort=new Map();
-  // Signallampen an der Außenmauer und an der Boxeneinfahrt
-  this.lampen=[];const p=[];for(let i=0;i<14;i++){const x=60+i*W.m*W.x.length/14,k=x/W.m,q=lage(W,k,0);q.pos.addScaledVector(q.li,-(wert(W.d,k)+9.3));q.pos.y=Math.max(q.pos.y,0)+wert(W.b,k)*(9+wert(W.d,k))+3.1;p.push([q.pos,Math.atan2(q.vor.x,q.vor.z)])}
-  for(const [x,D] of [[BOX.ein+18,BOX.rand+5.5],[BOX.bis+30,BOX.stand+2.5]]){const q=lageBox(W,x/W.m,D);q.pos.y+=2.6;p.push([q.pos,Math.atan2(q.vor.x,q.vor.z)])}
-  const kasten=new THREE.BoxGeometry(.9,.6,.3),mast=new THREE.MeshStandardMaterial({color:0x2a2d31,roughness:.8});umfeld.patch(mast);this.licht=p.map(([v,w],i)=>{const m=new THREE.Mesh(kasten,new THREE.MeshBasicMaterial({color:0x20342a}));m.position.copy(v);m.rotation.y=w;S.add(m);const s=new THREE.Mesh(new THREE.BoxGeometry(.12,3,.12),mast);s.position.copy(v);s.position.y-=1.75;S.add(s);return m});
-  const c=document.createElement('canvas');c.width=c.height=64;const g=c.getContext('2d'),v=g.createRadialGradient(32,32,0,32,32,32);v.addColorStop(0,'rgba(255,255,255,1)');v.addColorStop(.3,'rgba(255,255,255,.35)');v.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=v;g.fillRect(0,0,64,64);const t=new THREE.CanvasTexture(c),pg=new THREE.BufferGeometry();
-  pg.setAttribute('position',new THREE.Float32BufferAttribute(p.slice(0,14).flatMap(q=>[q[0].x,q[0].y,q[0].z]),3));this.schein=new THREE.Points(pg,new THREE.PointsMaterial({size:7,map:t,color:0xffb31a,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,fog:false}));this.schein.visible=false;this.schein.frustumCulled=false;S.add(this.schein);
+  // Lichttafeln an Boxenein- und -ausfahrt; die Leuchtfläche zeigt sicherheit.js
+  const matt=new THREE.MeshStandardMaterial({color:0x121315,roughness:.95});umfeld.patch(matt);this.tafeln=[[BOX.ein+18,BOX.rand+5.5,2],[BOX.bis+30,BOX.stand+2.5,3]].map(([x,D,art])=>{const q=lageBox(W,x/W.m,D),z=lageBox(W,(x-50)/W.m,D-4).pos,w=Math.atan2(z.x-q.pos.x,z.z-q.pos.z),y=q.pos.y+2.7;for(const [b,h,t,yy,zz] of [[1.09,1.09,.2,y,-.08],[.12,y-.5,.12,(y-.5)/2,-.08]]){const m=new THREE.Mesh(new THREE.BoxGeometry(b,h,t),matt);m.position.set(q.pos.x+Math.sin(w)*zz,yy,q.pos.z+Math.cos(w)*zz);m.rotation.y=w;S.add(m)}
+   return [q.pos.x+Math.sin(w)*.035,-(q.pos.z+Math.cos(w)*.035),y,180-w*180/Math.PI,.97,0,0,art,.24]});
+  const c=document.createElement('canvas');c.width=c.height=64;const g=c.getContext('2d'),v=g.createRadialGradient(32,32,0,32,32,32);v.addColorStop(0,'rgba(255,255,255,1)');v.addColorStop(.3,'rgba(255,255,255,.35)');v.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=v;g.fillRect(0,0,64,64);const t=new THREE.CanvasTexture(c);
   this.rauch=Array.from({length:26},()=>{const s=new THREE.Sprite(new THREE.SpriteMaterial({map:t,color:0xe8e8e8,transparent:true,opacity:0,depthWrite:false}));s.visible=false;s.alter=9;S.add(s);return s});this.ri=0;this.t=0}
  basis(w,x){const s=w.m.toFixed(3)+x.toFixed(1);let b=this.ort.get(s);if(!b){const q=lageBox(w,x/w.m,BOX.stand);b={p:q.pos,v:q.vor.clone().setY(0).normalize(),l:q.li};this.ort.set(s,b)}return b}
- lauf(dt,ren,serie){this.t+=dt;const blink=this.t%.8<.45,G=ren&&ren.gelb,frisch=ren&&ren.gruenT!=null&&ren.t-ren.gruenT<8&&ren.t>=ren.gruenT;
-  this.licht.forEach((m,i)=>{const f=i>13?(ren?i===14&&G&&!G.offen||i===15&&G&&G.ph==='sammeln'?0xff2a1a:0x25d060:0x20342a):G?(blink?0xffc01e:0x4a3608):ren?(frisch?0x34ff78:0x1f8f48):0x20342a;m.material.color.setHex(f)});this.schein.visible=!!(G&&blink);
+ lauf(dt,ren,serie){this.t+=dt;const G=ren&&ren.gelb;
   if(ren&&ren.pace){ren.pace.m.visible=true;ren.pace.m.blitz.forEach((q,i)=>q.material.color.setHex(G&&(this.t%.5<.25)===!i?0xffd34a:0x6b3d08))}
   for(const s of this.rauch)if(s.visible){s.alter+=dt;s.scale.setScalar(1.6+s.alter*3.4);s.position.y+=dt*.9;s.material.opacity=Math.max(0,.55*(1-s.alter/2.6));if(s.alter>2.6)s.visible=false}
   if(ren)for(const a of ren.autos)if(a.box&&a.box.ph==='dreh'&&a.v>4&&a.pos){a.ra=(a.ra||0)-dt;if(a.ra<=0){a.ra=.12;const s=this.rauch[this.ri++%26];s.visible=true;s.alter=0;s.position.copy(a.pos).addScaledVector(a.vor,-1);s.position.y+=.6}}
