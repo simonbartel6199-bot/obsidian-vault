@@ -881,35 +881,15 @@
 "f": {},
 "name": "Amtsgasse 1"
 },
-"LU-A-00005": {
-"art": "adresse",
-"f": {},
-"name": "Boysengasse 1"
-},
-"LU-A-00006": {
-"art": "adresse",
-"f": {},
-"name": "Apothekergasse 3"
-},
 "LU-A-00007": {
 "art": "adresse",
 "f": {},
 "name": "Böttcherstraße 1"
 },
-"LU-A-00008": {
-"art": "adresse",
-"f": {},
-"name": "Königstraße 4"
-},
 "LU-A-00009": {
 "art": "adresse",
 "f": {},
 "name": "Kaufmannsgasse 1"
-},
-"LU-A-00010": {
-"art": "adresse",
-"f": {},
-"name": "Fuhrmannstraße 1"
 },
 "LU-A-00011": {
 "art": "adresse",
@@ -960,11 +940,6 @@
 "art": "adresse",
 "f": {},
 "name": "Amtsgasse 5"
-},
-"LU-A-00021": {
-"art": "adresse",
-"f": {},
-"name": "Burgstraße 2"
 },
 "LU-A-00022": {
 "art": "adresse",
@@ -1116,11 +1091,6 @@
 "f": {},
 "name": "Am Sande 3"
 },
-"LU-A-00052": {
-"art": "adresse",
-"f": {},
-"name": "Bardauer Straße 2"
-},
 "LU-A-00053": {
 "art": "adresse",
 "f": {},
@@ -1130,11 +1100,6 @@
 "art": "adresse",
 "f": {},
 "name": "Am Kai 7"
-},
-"LU-A-00055": {
-"art": "adresse",
-"f": {},
-"name": "Große Burgstraße 2"
 },
 "LU-A-00056": {
 "art": "adresse",
@@ -1170,6 +1135,86 @@
 "art": "adresse",
 "f": {},
 "name": "2. Gasse 33"
+},
+"LU-A-00063": {
+"art": "adresse",
+"f": {},
+"name": "Hafenstraße 325"
+},
+"LU-A-00064": {
+"art": "adresse",
+"f": {},
+"name": "Hopfenstraße 83"
+},
+"LU-A-00065": {
+"art": "adresse",
+"f": {},
+"name": "Königstraße 3"
+},
+"LU-A-00066": {
+"art": "adresse",
+"f": {},
+"name": "Speicherstraße 67"
+},
+"LU-A-00067": {
+"art": "adresse",
+"f": {},
+"name": "Burgstraße 69"
+},
+"LU-A-00068": {
+"art": "adresse",
+"f": {},
+"name": "Bahnhofsvorplatz 1"
+},
+"LU-A-00069": {
+"art": "adresse",
+"f": {},
+"name": "Krämerstraße 17"
+},
+"LU-A-00070": {
+"art": "adresse",
+"f": {},
+"name": "Am Markt 1"
+},
+"LU-A-00071": {
+"art": "adresse",
+"f": {},
+"name": "Große Burgstraße 69"
+},
+"LU-A-00072": {
+"art": "adresse",
+"f": {},
+"name": "Am Hospital 2"
+},
+"LU-A-00073": {
+"art": "adresse",
+"f": {},
+"name": "Am Kai 11"
+},
+"LU-A-00074": {
+"art": "adresse",
+"f": {},
+"name": "Am Hospital 4"
+},
+"LU-A-00075": {
+"art": "adresse",
+"f": {},
+"name": "Am Kai 9"
+},
+"LU-A-00076": {
+"art": "adresse",
+"f": {},
+"name": "Am Markt 3"
+},
+"LU-A-00077": {
+"art": "adresse",
+"f": {},
+"name": "Am Wall 1"
+},
+"LU-A-00078": {
+"art": "adresse",
+"f": {},
+"name": "Am Kai 5"
 },
 "LU-F-00001": {
 "art": "fest",
@@ -15071,6 +15116,51 @@
 },
 "name": "Lange Straße"
 },
+"LU-S-00083": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Mühlenviertel"
+]
+},
+"name": "Hühnergasse"
+},
+"LU-S-00084": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Mühlenviertel"
+]
+},
+"name": "Nissengasse"
+},
+"LU-S-00085": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Mühlenviertel"
+]
+},
+"name": "Obstgasse"
+},
+"LU-S-00086": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Mühlenviertel"
+]
+},
+"name": "Weißdorngasse"
+},
+"LU-S-00087": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Mühlenviertel"
+]
+},
+"name": "Zeughausgasse"
+},
 "LU-T-00001": {
 "art": "termin",
 "f": {
@@ -17558,7 +17648,7 @@
 "R-06": {
 "art": "bauwerk",
 "f": {
-"adresse": "Boysengasse 1",
+"adresse": "Am Markt 1",
 "baujahre": "Baujahr: 15. Jahrhundert",
 "baustil": "Stil: Backsteingotik, Kaufmannshaus",
 "dach": "Treppengiebel",
@@ -17566,7 +17656,7 @@
 "gf_bis": "265",
 "gf_von": "230",
 "hat_adresse": [
-"Boysengasse 1"
+"Am Markt 1"
 ],
 "liegt_in": [
 "Marktviertel (Reetum)"
@@ -17582,13 +17672,13 @@
 "R-07": {
 "art": "bauwerk",
 "f": {
-"adresse": "Apothekergasse 3",
+"adresse": "Am Markt 3",
 "baujahre": "Baujahr: Kern 16. Jahrhundert, Apothekergarten seit dem 18.",
 "baustil": "Stil: Backsteingotik mit barocker Überformung",
 "gf_bis": "301",
 "gf_von": "266",
 "hat_adresse": [
-"Apothekergasse 3"
+"Am Markt 3"
 ],
 "liegt_in": [
 "Marktviertel (Reetum)"
@@ -17627,11 +17717,15 @@
 "R-09": {
 "art": "bauwerk",
 "f": {
+"adresse": "Am Kai 9",
 "baujahre": "Baujahr: 1881, zwei Jahre Bauzeit",
 "baustil": "Stil: Neorenaissance",
 "geschosse": "2",
 "gf_bis": "374",
 "gf_von": "331",
+"hat_adresse": [
+"Am Kai 9"
+],
 "liegt_in": [
 "Kaiviertel"
 ],
@@ -17645,11 +17739,15 @@
 "R-10": {
 "art": "bauwerk",
 "f": {
+"adresse": "Am Kai 11",
 "baujahre": "Baujahr: Speicher 19. Jahrhundert, Umbau in den 1970er Jahren",
 "baustil": "Stil: Backsteinspeicher, innen modern",
 "geschosse": "3",
 "gf_bis": "411",
 "gf_von": "375",
+"hat_adresse": [
+"Am Kai 11"
+],
 "liegt_in": [
 "Kaiviertel"
 ],
@@ -17664,6 +17762,7 @@
 "R-11": {
 "art": "bauwerk",
 "f": {
+"adresse": "Hafenstraße 325",
 "baujahre": "Baujahr: Speicher 18. Jahrhundert auf älterem Sockel",
 "baustil": "Stil: Backsteinspeicher",
 "dach": [
@@ -17672,6 +17771,9 @@
 ],
 "gf_bis": "446",
 "gf_von": "412",
+"hat_adresse": [
+"Hafenstraße 325"
+],
 "liegt_in": [
 "Kaiviertel"
 ],
@@ -17716,11 +17818,15 @@
 "R-13": {
 "art": "bauwerk",
 "f": {
+"adresse": "Am Kai 5",
 "baujahre": "Baujahr: 20. Jahrhundert",
 "baustil": "Stil: Zweckbau",
 "geschosse": "2",
 "gf_bis": "533",
 "gf_von": "498",
+"hat_adresse": [
+"Am Kai 5"
+],
 "liegt_in": [
 "Kaiviertel"
 ],
@@ -17738,11 +17844,15 @@
 "R-14": {
 "art": "bauwerk",
 "f": {
+"adresse": "Hopfenstraße 83",
 "baujahre": "Baujahr: Speicher 18. Jahrhundert",
 "baustil": "Stil: Backsteinspeicher",
 "dach": "Treppengiebel",
 "gf_bis": "563",
 "gf_von": "548",
+"hat_adresse": [
+"Hopfenstraße 83"
+],
 "liegt_in": [
 "Speicherviertel"
 ],
@@ -17760,14 +17870,14 @@
 "R-15": {
 "art": "bauwerk",
 "f": {
-"adresse": "Königstraße 4",
+"adresse": "Königstraße 3",
 "baujahre": "Baujahr: Speicher 17. Jahrhundert",
 "baustil": "Stil: Backsteinspeicher",
 "dach": "Treppengiebel",
 "gf_bis": "578",
 "gf_von": "564",
 "hat_adresse": [
-"Königstraße 4"
+"Königstraße 3"
 ],
 "liegt_in": [
 "Speicherviertel"
@@ -17828,14 +17938,14 @@
 "R-18": {
 "art": "bauwerk",
 "f": {
-"adresse": "Fuhrmannstraße 1",
+"adresse": "Speicherstraße 67",
 "baujahre": "Baujahr: um 1320",
 "baustil": "Stil: Backsteingotik",
 "dach": "Satteldach",
 "gf_bis": "664",
 "gf_von": "614",
 "hat_adresse": [
-"Fuhrmannstraße 1"
+"Speicherstraße 67"
 ],
 "liegt_in": [
 "Mühlenviertel"
@@ -17996,14 +18106,14 @@
 "R-25": {
 "art": "bauwerk",
 "f": {
-"adresse": "Bardauer Straße 2",
+"adresse": "Große Burgstraße 69",
 "baujahre": "Standort: ehemalige Wagenremise am Bardautor, Mühlenviertel",
-"baustil": "Adresse: Bardauer Straße 2",
+"baustil": "Adresse: Große Burgstraße 69",
 "dach": "Satteldach",
 "gf_bis": "868",
 "gf_von": "858",
 "hat_adresse": [
-"Bardauer Straße 2"
+"Große Burgstraße 69"
 ],
 "liegt_in": [
 "Mühlenviertel"
@@ -18104,11 +18214,15 @@
 "R-29": {
 "art": "bauwerk",
 "f": {
+"adresse": "Bahnhofsvorplatz 1",
 "baujahre": "Baujahr: erster Bau 1867, heutiges Empfangsgebäude 1893",
 "baustil": "Stil: Historismus mit Mittelhalle, zwei Flügeln und Ecktürmchen",
 "geschosse": "2",
 "gf_bis": "1039",
 "gf_von": "1000",
+"hat_adresse": [
+"Bahnhofsvorplatz 1"
+],
 "liegt_in": [
 "Reetum"
 ],
@@ -18141,6 +18255,7 @@
 "R-31": {
 "art": "bauwerk",
 "f": {
+"adresse": "Am Hospital 4",
 "baujahre": "Baujahr: Hospitalkern mittelalterlich, Bettenhäuser 20. Jahrhundert",
 "baustil": "Stil: mittelalterlicher Kern, Bettenhäuser in Betonskelettbauweise",
 "dach": [
@@ -18150,6 +18265,9 @@
 "geschosse": "2–5",
 "gf_bis": "1080",
 "gf_von": "1051",
+"hat_adresse": [
+"Am Hospital 4"
+],
 "liegt_in": [
 "Reetum"
 ],
@@ -18438,13 +18556,13 @@
 "R-46": {
 "art": "bauwerk",
 "f": {
-"adresse": "Große Burgstraße 2",
+"adresse": "Am Hospital 2",
 "baujahre": "Baujahr: 19. Jahrhundert als Hospital-Wirtschaftsgebäude, Umbau zum Pflegeheim",
 "baustil": "Stil: Backstein",
 "gf_bis": "1353",
 "gf_von": "1346",
 "hat_adresse": [
-"Große Burgstraße 2"
+"Am Hospital 2"
 ],
 "liegt_in": [
 "Reetum"
@@ -18460,10 +18578,14 @@
 "R-47": {
 "art": "bauwerk",
 "f": {
+"adresse": "Am Wall 1",
 "baujahre": "Baujahr: 17./18. Jahrhundert als Kaufmannshaus, Umbau zum Pflegeheim",
 "baustil": "Stil: Barock",
 "gf_bis": "1361",
 "gf_von": "1354",
+"hat_adresse": [
+"Am Wall 1"
+],
 "liegt_in": [
 "Reetum"
 ],
@@ -18595,7 +18717,7 @@
 "R-53": {
 "art": "bauwerk",
 "f": {
-"adresse": "Krämerstraße 15",
+"adresse": "Krämerstraße 17",
 "baujahre": "Baujahr: 16. Jahrhundert als Kaufmannshaus",
 "baustil": "Stil: lübisch-wismarische Backsteingotik, Treppengiebel, glasierte Formsteine",
 "dach": "Treppengiebel",
@@ -18603,7 +18725,7 @@
 "gf_bis": "1435",
 "gf_von": "1419",
 "hat_adresse": [
-"Krämerstraße 15"
+"Krämerstraße 17"
 ],
 "liegt_in": [
 "Reetum"

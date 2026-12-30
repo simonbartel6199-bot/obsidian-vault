@@ -6,6 +6,55 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `badcd913` Gesamtkarte der Lundharde: Reetum 1:1 mit Hausnummern, Registern und Stadtbus (#3)
+
+**Orte und Bauwerke** (43)
+
+> [!note]- Alle Änderungen
+> - **neu:** Am Hospital 2 (adresse)
+> - **neu:** Am Hospital 4 (adresse)
+> - **neu:** Am Kai 11 (adresse)
+> - **neu:** Am Kai 5 (adresse)
+> - **neu:** Am Kai 9 (adresse)
+> - **neu:** Am Markt 1 (adresse)
+> - **neu:** Am Markt 3 (adresse)
+> - **neu:** Am Wall 1 (adresse)
+> - **entfallen:** Apothekergasse 3 (adresse)
+> - Bahnhof Reetum: adresse – → Bahnhofsvorplatz 1; Adresse – → Bahnhofsvorplatz 1
+> - **neu:** Bahnhofsvorplatz 1 (adresse)
+> - **entfallen:** Bardauer Straße 2 (adresse)
+> - **entfallen:** Boysengasse 1 (adresse)
+> - Boysenhaus (Reetum): adresse Boysengasse 1 → Am Markt 1; Adresse Boysengasse 1 → Am Markt 1
+> - **entfallen:** Burgstraße 2 (adresse)
+> - **neu:** Burgstraße 69 (adresse)
+> - Fahrradverleih der Stadt (Reetum): adresse Bardauer Straße 2 → Große Burgstraße 69; Baustil Adresse: Bardauer Straße 2 → Adresse: Große Burgstraße 69; Adresse Bardauer Straße 2 → Große Burgstraße 69
+> - **entfallen:** Fuhrmannstraße 1 (adresse)
+> - **entfallen:** Große Burgstraße 2 (adresse)
+> - **neu:** Große Burgstraße 69 (adresse)
+> - **neu:** Hafenstraße 325 (adresse)
+> - Haus St. Jürgen (Reetum): adresse Große Burgstraße 2 → Am Hospital 2; Adresse Große Burgstraße 2 → Am Hospital 2
+> - Hochschule für Ozeanografie (Reetum): adresse – → Am Kai 11; Adresse – → Am Kai 11
+> - **neu:** Hopfenstraße 83 (adresse)
+> - **neu:** Hühnergasse (straße) – liegt in Mühlenviertel
+> - Klinikum Reetum: adresse – → Am Hospital 4; Adresse – → Am Hospital 4
+> - **neu:** Krämerstraße 17 (adresse)
+> - **neu:** Königstraße 3 (adresse)
+> - **entfallen:** Königstraße 4 (adresse)
+> - **neu:** Nissengasse (straße) – liegt in Mühlenviertel
+> - **neu:** Obstgasse (straße) – liegt in Mühlenviertel
+> - Ozeanografisches Museum (Reetum): adresse – → Am Kai 9; Adresse – → Am Kai 9
+> - Ratsapotheke (Reetum): adresse Apothekergasse 3 → Am Markt 3; Adresse Apothekergasse 3 → Am Markt 3
+> - Seniorenzentrum Am Wall (Reetum): adresse – → Am Wall 1; Adresse – → Am Wall 1
+> - Speicher auf dem Mauerrest (Reetum): adresse – → Hafenstraße 325; Adresse – → Hafenstraße 325
+> - **neu:** Speicherstraße 67 (adresse)
+> - St. Jürgen (Reetum): adresse Fuhrmannstraße 1 → Speicherstraße 67; Adresse Fuhrmannstraße 1 → Speicherstraße 67
+> - Stadtbibliothek (Reetum): adresse – → Hopfenstraße 83; Adresse – → Hopfenstraße 83
+> - Stadtmuseum (Reetum): adresse Königstraße 4 → Königstraße 3; Adresse Königstraße 4 → Königstraße 3
+> - **neu:** Weißdorngasse (straße) – liegt in Mühlenviertel
+> - Welle Lundharde, Studio (Reetum): adresse Krämerstraße 15 → Krämerstraße 17; Adresse Krämerstraße 15 → Krämerstraße 17
+> - WSA-Dienststelle (Reetum): adresse – → Am Kai 5; Adresse – → Am Kai 5
+> - **neu:** Zeughausgasse (straße) – liegt in Mühlenviertel
+
 ## 2026-12-30 · `815cb47e` Gesamtkarte der Lundharde: Langby 1:1 mit Hausnummern, Straßenregister und Haltestellen (#1)
 
 **Orte und Bauwerke** (10)
