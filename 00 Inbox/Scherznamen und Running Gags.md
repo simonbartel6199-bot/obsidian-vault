@@ -7,7 +7,7 @@ dokumentart: arbeit
 
 | Welt | Gags für die Leserschaft | Späße zwischen Figuren | Scherznamen | davon vergeben |
 |---|---|---|---|---|
-| Firbrook II | 17 | 34 | 58 | 46 |
+| Firbrook II | 18 | 35 | 58 | 46 |
 | Firbrook | 36 | 38 | 55 | 43 |
 
 ## Running Gags für die Leserschaft
@@ -22,14 +22,21 @@ dokumentart: arbeit
 
 **Wo.** Überall, wo Levi redet. Von seiner Großmutter Myfanwy hat er sie gelernt, und er ist überzeugt, dass er sie wörtlich zitiert.
 
-> [!note]- Vorrat (5)
+> [!note]- Vorrat (12)
 > | Sprichwort | Erzählt in |
 > |---|---|
-> | „Man soll den Tag nicht vor dem Abend auf die Goldwaage legen.“ | |
-> | „Wer im Glashaus sitzt, fällt selbst hinein.“ | |
-> | „Auch andere Mütter haben viele Fische im Meer.“ | |
-> | „Gut Ding will getrunken sein.“ | |
-> | „Eile hat Gold im Mund, aber nicht bei mir.“ | |
+> | „Man soll den Tag nich über den grünen Klee loben.“ | |
+> | „Wer im Glashaus sitzt, soll nich mit Kanonen auf Spatzen werfen.“ | |
+> | „Gut Ding hat Gold im Glas.“ | |
+> | „Kopf hoch. Rom ist auch nich über Nacht vom Himmel gefallen.“ | |
+> | „Wer zu spät kommt, mahlt zuerst.“ | |
+> | „Wo gehobelt wird, fallen die Äpfel nich weit vom Stamm.“ | |
+> | „Man soll den Mund nich voller nehmen, als man kauen kann.“ | |
+> | „Gut Ding kommt zu denen, die morgens Gold im Mund haben.“ | |
+> | „Ende gut, alles hat zwei Seiten.“ | |
+> | „Es gibt kein schlechtes Wetter, nur schlechte Nachrichten.“ | |
+> | „Probieren geht über den eigenen Schatten.“ | |
+> | „Auch ein blindes Huhn findet mal den Nagel auf den Kopf.“ | |
 
 #### Wallace und Gromit
 
@@ -181,6 +188,14 @@ dokumentart: arbeit
 **Formel.** Eine zweite Frau in der Altstadt stellt ihre Tonne persönlich heraus, frühmorgens, bei jedem Wetter und in Dessous. Levi fragt sie, ob ihr nicht kalt sei.
 
 **Wo.** Altstadt, auf der Tour.
+
+#### Ente mit Reis
+
+*Firbrook II · [[Running_Gags_Firbrook II#18 · Ente mit Reis|Quelle]]*
+
+**Formel.** Levi erklärt gern und ausführlich, dass auf seinem rechten Schlüsselbein eine alte chinesische Weisheit über Geduld steht. Tatsächlich heißt der tätowierte Schriftzug „Ente mit Reis“. Levi ist Vegetarier. Wer den Schriftzug lesen konnte, hat es bisher nicht übers Herz gebracht, ihm die Wahrheit zu sagen.
+
+**Wo.** Wann immer sein Tattoo zur Sprache kommt; [[Vollprofil_Levi_Keogh II#XV · Eigenheiten auf einen Blick|Vollprofil Levi, Kapitel XV]].
 
 ### Firbrook · Leserschaft
 
@@ -621,6 +636,7 @@ dokumentart: arbeit
 
 #### Simon und sein Umfeld
 
+- **Jahrgang 1834.** In der Trinkhalle verkostet Simon das Quellwasser wie ein Weinkenner: schwenken, riechen, den kleinen Finger abspreizen. Sein Urteil fällt mit ernster Miene: „Leicht mineralisch. Im Abgang deutlich 1834.“ *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
 - **Das Lied auf dem Dach.** Henrik Jacobsen pfeift bei der Arbeit, und Simon errät das Lied absichtlich falsch. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
 - **Die Kreide am Tor.** Ricky Trickle schreibt nach jedem Training ans Werkstatttor, in welcher Kurve sie noch Zeit verliert. Simon malt etwas daneben, das ihr nicht weiterhilft. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
 - **Die geliehene Platte.** Vanessa Bartel will seit Jahren ihre erste Metalplatte zurück. Sie steht bei Simon im Regal, ganz vorne. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
