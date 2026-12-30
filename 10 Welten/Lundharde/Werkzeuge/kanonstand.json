@@ -1596,6 +1596,21 @@
 "f": {},
 "name": "Landzungenweg 1, Wohnhaus Landzungenweg 3"
 },
+"LU-A-00133": {
+"art": "adresse",
+"f": {},
+"name": "Bargenhof 1"
+},
+"LU-A-00134": {
+"art": "adresse",
+"f": {},
+"name": "Heidhof 1"
+},
+"LU-A-00135": {
+"art": "adresse",
+"f": {},
+"name": "Bekhof 1"
+},
 "LU-F-00001": {
 "art": "fest",
 "f": {

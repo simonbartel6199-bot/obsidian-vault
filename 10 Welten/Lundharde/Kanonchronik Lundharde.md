@@ -6,6 +6,14 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `f5d81e58` Gesamtkarte der Lundharde: die zwanzig Höfe 1:1 (#13)
+
+**Orte und Bauwerke** (3)
+
+- **neu:** Bargenhof 1 (adresse)
+- **neu:** Bekhof 1 (adresse)
+- **neu:** Heidhof 1 (adresse)
+
 ## 2026-12-30 · `c052d453` Gesamtkarte der Lundharde: Campingplätze an der Küste und am See 1:1 (#12)
 
 **Orte und Bauwerke** (12)
