@@ -22,7 +22,6 @@ tags: [lundharde, stichwort, organisation, entwurf]
 - Album B — Rise and Fall of Jericho: Konzept: Werteverfall, Verrohung der Gesellschaft und Blindheit vor den Zeichen der Zeit — angelehnt an die Offenbarung des Johannes, als ernstgemeinte Bestandsaufnahme statt Blasphemie
 - Bandgeschichte: Die Anfänge
 - Auftritte: Der Bunker, Norderhavn
-- Fertig: Das Bandbuch für Walls of Seven ist komplett — Überblick, Sound & Einflüsse, Visuelle Identität, beide Alben, Bandgeschichte und Auftritte
 
 ## Verbunden mit
 - [[Lundharde]] · [[Der Bunker (Norderhavn)]] · [[Norderhavn]] · [[Haus Rickmers (Langby)]]

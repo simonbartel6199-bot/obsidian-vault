@@ -5,11 +5,11 @@ id: LU-P-00307
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00307"]
 alter: 58
-viertel: ["[[Langby]]"]
+viertel: []
 organisation: []
-rolle: "Bürgermeister"
+rolle: "Bürgermeister — führt sie seit vierzehn Jahren und arbeitet hauptberuf"
 ort: ["[[Langby]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Langby"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Bürgermeister · Langby
+58 Jahre · Bürgermeister — führt sie seit vierzehn Jahren und arbeitet hauptberuf
 
 ## Stichworte
-- Führt die Gemeinde seit vierzehn Jahren, hauptberuflich in Reetum — **wie fast alle hier.**
+- Rikko Wrage (58), Bürgermeister — führt sie seit vierzehn Jahren und arbeitet hauptberuflich in Reetum
 
 ## Verbunden mit
-- [[Langby]] · [[Reetum]]
+- [[Reetum]]
 
 ## Fundstellen
-- [[Dorfbuch_Langby#Die Gemeinde]]
+- [[Dorfbuch_Langby#Verwaltung]]

@@ -240,9 +240,3 @@ Nach Häufigkeit geordnet, damit auf einen Blick sichtbar ist, was wann läuft.
 |---|---|
 | Kurmagazin Nesborg | vierteljährlich |
 | Hafenmagazin Reetum | halbjährlich |
-
----
-
-## Fertig
-
-Die Lokalmedien der Lundharde sind vollständig — Zeitung, Radio, Fernsehen, Zeitschriften, Klatsch, dänische Minderheit und die kreisweite Formatübersicht.

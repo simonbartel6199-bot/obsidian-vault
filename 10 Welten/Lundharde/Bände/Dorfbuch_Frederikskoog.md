@@ -277,8 +277,6 @@ Entlang der **Prinzenstraße** und an den Grachten sitzen Werkstätten, die es s
 
 **Pendler** nach Reetum und Nesborg — ins Klinikum, in die Verwaltung, an die Hochschule. Die Regionalbahn macht es möglich.
 
-### Was den Ort ausmacht
-
 ---
 
 ## VIII · Menschen

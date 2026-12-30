@@ -991,7 +991,7 @@ Dazwischen das **gestufte Portal** unter einem **Wimperg**, darüber ein **Maßw
 | **Süd** | Verwaltung, Lehrerzimmer, Bibliothek, **Mensa** |
 | **frei stehend** | **Sporthalle** mit Dreifachfeld, **Sportplatz** dahinter |
 
-**Morgens kommen die Busse** aus Langby, Frederikskoog, Holtum und den Höfen, dazu die Bahn aus Sandhörn und Nesborg.
+**Morgens kommen die Busse** aus Frederikskoog, Holtum und den Höfen, dazu die Bahn aus Langby, Sandhörn und Nesborg.
 
 ---
 
@@ -3388,9 +3388,9 @@ Zuhause von **Tabea Lindqvist**; der GAMO Back-Master als Verkaufswagen steht me
 
 ---
 
-## Teil C abgeschlossen — vorläufig
+## Teil C abgeschlossen
 
-**46 Bauwerke.** Weitere kommen hinzu, sobald neue Dörfer oder Kreisthemen geschrieben werden.
+**46 Bauwerke.**
 
 ---
 

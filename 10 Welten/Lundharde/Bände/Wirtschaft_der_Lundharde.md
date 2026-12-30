@@ -121,9 +121,3 @@ dokumentart: kanon
 
 - **Geschäftsführerin: Marion Callsen (51)**
 - **Mitten in der bestehenden Spannung:** Bürgermeister Bernsteins Ziel, mehr bezahlbaren Wohnraum zu schaffen, trifft regelmäßig auf Denkmalschutz und den Kleingartenverein Am Wall. Die Gesellschaft selbst hat mehrfach Flächen am Wallgrünzug vorgeschlagen — bisher erfolglos.
-
----
-
-## Fertig
-
-Die Wirtschaft der Lundharde ist vollständig — Überblick, die größten Arbeitgeber, die Handwerkskammer, das Wirtschaftsnetz, die Kreissparkasse und die Wohnungsbaugesellschaft.

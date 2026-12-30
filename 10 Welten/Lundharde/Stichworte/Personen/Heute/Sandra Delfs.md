@@ -5,11 +5,11 @@ id: LU-P-00030
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00030"]
 alter: 36
-viertel: ["[[Langby]]"]
+viertel: []
 organisation: []
 rolle: "Stellvertreterin"
 ort: ["[[Langby]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Langby", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,10 +18,10 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-36 Jahre · Stellvertreterin · Langby
+36 Jahre · Stellvertreterin
 
 ## Stichworte
-- Arbeitet im Reetumer Klinikum — daher meist erst zur zweiten Welle da
+- arbeitet im Reetumer Klinikum und ist deshalb meist erst zur zweiten Welle da
 - Stellvertreterin Langby, arbeitet im Reetumer Klinikum
 
 ## Verbunden mit
@@ -30,4 +30,5 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Dorfbuch_Langby#Die Wehr]]
 - [[Buch_der_Kreiswehren#Führung]]
+- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
 - [[Buch_der_Kreiswehren#Die Fachberater]]

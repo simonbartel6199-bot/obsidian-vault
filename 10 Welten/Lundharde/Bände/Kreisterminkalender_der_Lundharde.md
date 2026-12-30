@@ -106,7 +106,3 @@ Sammelt die wiederkehrenden Termine der sechs Dörfer — im Format der Jahrbuch
 **Adventssingen an der Linde** · ersetzt den Weihnachtsmarkt, den 180 Einwohner nicht tragen — ohne Stände.
 
 **4. Samstag im April — Jahreshauptversammlung der Feuerwehr** · Gerätehaus im Hallenhaus.
-
----
-
-## Alle sechs Dörfer abgeschlossen

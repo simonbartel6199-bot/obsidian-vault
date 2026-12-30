@@ -199,8 +199,6 @@ Im Ort gibt es keinen.
 
 Nach Frederikskoog und Reetum, **aber weniger als anderswo**: 14,5 und 17,9 Kilometer über Sandweg und Landstraße schrecken ab.
 
-### Was den Ort ausmacht
-
 ---
 
 ## VI · Menschen

@@ -3,270 +3,246 @@ dokumentart: kanon
 ---
 # Dorfbuch Langby
 
-**Der nächstgelegene Ort zu Reetum** — 3,9 Kilometer vor der Stadt.
+## 1 · Überblick
 
-Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Langby.svg|Gesamtkarte, Ausschnitt Langby]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Langby_Ortsplan.svg|Langby Ortsplan]]
+**Das Dorf vor den Toren Reetums, das abends wieder voll ist.**
+
+**Zweck:** der Band über Langby. Gebäude stehen im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], die Wehr mit Personal und Beladung im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], Vereine im [[Vereinsbuch_der_Lundharde|Vereinsbuch]], die Kirchengemeinde im [[Gemeindebuch_der_Lundharde|Gemeindebuch]], die Termine im [[Kreisterminkalender_der_Lundharde|Kreisterminkalender]], Hausnummern im [[Strassenregister_Lundharde|Straßenregister]].
+
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Langby.svg|Gesamtkarte, Ausschnitt Langby]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Langby_Ortsplan.svg|Langby Ortsplan]]
+
+| Feld | Angabe |
+|---|---|
+| **Einwohner** | 2.200 |
+| **Fläche** | 2,79 km² |
+| **Lage** | im offenen Flachland an der Bardau, an der Landstraße von Reetum nach Westen |
+| **Erste Erwähnung** | 1322, als Kapellensiedlung mit Fährverbindung nach Reetum |
+| **Gliederung** | Innendorf an der Langen Straße, ringsum das Außendorf mit 18 Gassen |
+| **Anbindung** | Bahn RB 1 stündlich von 5:30 bis 22:30 Uhr nach Reetum und Frederikskoog · Regiobusse nach Reetum und Nesborg, je stündlich · Landstraße L 4 |
+| **Zuständigkeiten** | eigene Gemeinde mit Bürgermeister · eigene Freiwillige Feuerwehr · Rettungsdienst von der Wache Reetum · Polizeistreife meist aus Reetum |
+| **Prägung** | **die Nähe zu Reetum** |
+
+**Entfernungen**
+
+| Ort | Entfernung | Wofür |
+|---|---|---|
+| Reetum | 3,9 km | Arbeit, Schule ab Klasse fünf, Klinikum, Apotheke, Einkauf |
+| Norderhavn | 8,8 km | Supermarkt am Hafen, selten |
+| Bakendorp | 9,4 km | – |
+| Sandhörn | 11,2 km | gemeinsame Pastorin |
+| Nesborg | 17,8 km | Berufsschule |
 
 ---
 
-## I · Überblick
+## 2 · Geschichte
 
-| | |
-|---|---|
-| **Einwohner** | **2.200** |
-| **Fläche** | **2,79 km²** |
-| **Erste Erwähnung** | **1322**, als Kapellensiedlung mit Fährverbindung nach Reetum |
-| **Lage** | im offenen Flachland an der **Bardau**, an der Landstraße von Reetum nach Westen |
-| **Entfernungen** | **Reetum 3,9 km** · Norderhavn 8,8 · Bakendorp 9,4 · Sandhörn 11,2 · Nesborg 17,8 |
+### Der Fluss als Weg
 
-**Die Nähe zu Reetum ist die entscheidende Tatsache über diesen Ort.**
+Langby lebte von der Flussschifffahrt, als die Bardau noch der Weg ins Hinterland war. Die Schiffer fuhren von hier zum Lundsee und weiter hinaus. 1322 wird der Ort zum ersten Mal genannt, als Kapellensiedlung mit einer Fähre nach Reetum. Im selben Jahrhundert entsteht die Schifferkirche (K-07).
 
-### Die Lage
+**Was das bedeutet:** Ein Dorf vier Kilometer landeinwärts hat eine Schifferkirche, und in ihr hängen Votivschiffe. Sie ist das, was von der Flussschifffahrt übrig ist.
 
-Die **Bardau** fließt südlich vorbei zum Westrand. Reetums **Bardautor** liegt am Ende der Großen Burgstraße **zur Furt und nach Langby** — **die Straße ist so alt wie die Stadt.**
+### Das Außendorf
 
-### Die Gliederung
+Als der Ort größer wurde, wuchsen um das alte Innendorf die Gassen mit Backsteinhäusern in Gärten. Schifferschule und Gerätehaus stammen aus dem frühen 20. Jahrhundert.
 
-**Ein dichtes Innendorf** um die **Lange Straße**, mit der **Schifferkirche** in der Mitte. Ringsum das **Außendorf** mit Häusern in Gärten an parallelen Gassen.
-
-### Die Anbindung
-
-| | |
-|---|---|
-| **Bahn** | eigener Bahnhof; die Regionalbahn **zweigt am Reetumer Bahnhof ab**. Es fahren Talent 2 und Twindexx Vario |
-| **Museumsfahrten** | der Eisenbahnverein Reetum fährt von Ostern bis Oktober **hierher und zurück**, dreimal am Tag |
-| **Straße** | Landstraße nach Reetum, dazu Busse |
-
-### Was daraus folgt
-
-Bahn und Landstraße machen Langby zum Pendlerort — und zugleich nicht zur Schlafstadt. Wer hier wohnt, arbeitet meist in Reetum und kommt abends zurück; das Innendorf hat sein eigenes Leben behalten, weil dieselben Leute abends dort sind. **Die Nähe zur Stadt nimmt dem Ort die Arbeit, nicht die Bewohner.**
+**Was das bedeutet:** Das Innendorf wird weitergegeben, im Außendorf wird gebaut.
 
 ---
 
-## II · Das Innendorf
+## 3 · Struktur
 
-### Die Lange Straße
+**Grundfigur.** Eine einzige Hauptstraße, die Lange Straße, durchquert den Ort auf rund 2,2 km von West nach Ost. In ihrer Mitte liegt das dichte Innendorf mit der Schifferkirche. Von ihr gehen 18 parallele Gassen nach Norden und Süden ab.
 
-**Die einzige richtige Straße des Orts**, sie durchquert ihn über die volle Breite. Im Innendorf stehen die Häuser **dicht gereiht beidseits**, Giebel an Giebel.
+**Topografie.** Offenes Flachland. Die Bardau fließt südlich am Ort vorbei zum Westrand des Kreises.
 
-### Die Straßenbeleuchtung
-
-**Normale Laternen** — nichts Modernes, aber auch nichts besonders Altes. Sie stehen an der Langen Straße und an den Einmündungen der Gassen, dazwischen nicht.
-
-**Die Lange Straße ist gepflastert**, die zwanzig Gassen des Außendorfs nicht — dort liegt Sand, an den Rändern Gras.
-
-### Die Bauweise
-
-**Fachwerkhäuser mit Utluchten** — ebenerdigen vorgebauten Standerkern, die einen Einblick in die Straße ermöglichen. **Wer drin sitzt, sieht, wer vorbeigeht, und das ist der Zweck.**
-
-### Was dazugehört
-
-| | |
-|---|---|
-| **Kopflinden** | säumen die Lange Straße, regelmäßig geschnitten, seit Generationen |
-| **Klönbänke** | vor den Häusern, seit einigen Jahren wieder aufgestellt |
-| **Stockrosen** | an den Hauswänden |
-
-**Dieselbe Gewohnheit wie die grünen Fassaden in Sandhörn, nur andersherum:** Dort wächst, was kommt — hier steht, was gepflanzt wurde.
-
-### Die Schifferkirche
-
-**Das älteste Gebäude des Orts**, in der Mitte des Innendorfs. Im Inneren hängen **Votivschiffe**, von Schiffern gestiftet als Dank für die Errettung aus Seenot.
-
-### Warum eine Schifferkirche
-
-**Langby liegt vier Kilometer landeinwärts an einem Fluss** — und hat trotzdem eine Schifferkirche. **Das ist die Gründungsgeschichte:**
-
-Die Schiffer fuhren auf der **Bardau** hinunter zum Lundsee und von dort hinaus. Der Ort lebte von der Flussschifffahrt, als die Bardau noch der Weg ins Hinterland war. **Die Kirche ist das, was davon übrig ist.**
-
----
-
-## III · Das Außendorf
-
-### Die Anlage
-
-**Es umschließt das Innendorf vollständig** und ist deutlich größer. Erschlossen durch **rund zwanzig parallele Gassen**, die von der Langen Straße nach Norden und Süden abgehen.
-
-### Die Häuser
-
-**Einzeln in Gärten**, größer und jünger als die im Innendorf. **Kein Fachwerk mehr, sondern Backstein** — das Außendorf ist gewachsen, als der Ort größer wurde.
-
-**Im Innendorf wohnt man an der Straße, im Außendorf an einer Gasse.**
-
-### Wer hier wohnt
-
-**Die Pendler.** Wer in Reetum arbeitet und im Grünen wohnen will, baut hier — vier Kilometer bis zur Stadt, mit Bahn oder Auto zehn Minuten.
-
-**Das Innendorf dagegen ist alt und wird weitergegeben.**
-
-### Am Ostrand
-
-**Feuerwache** und die **Bahnhofsgasse**, die zum Bahnhof führt.
+**Erschließung.** Die Lange Straße ist gepflastert. In den Gassen liegt Sand, an den Rändern wächst Gras. Laternen stehen an der Langen Straße und an den Einmündungen der Gassen, dazwischen nicht.
 
 ### Die Straßen
 
-**Lange Straße** — Ost-West, die Hauptstraße durchs Innendorf.
+| Straße | Lage | Benannt nach |
+|---|---|---|
+| Lange Straße | Hauptstraße von West nach Ost, 2,2 km | – |
+| 1. bis 12. Gasse | westlicher und mittlerer Teil, nach Norden und Süden | gezählt von West nach Ost |
+| Bahnhofsgasse | die 13. in der Zählung | dem Bahnhof |
+| 14. bis 18. Gasse | östlicher Teil | gezählt von West nach Ost |
 
-**18 Gassen**, Nord-Süd, von der Langen Straße abgehend, von West nach Ost durchnummeriert: **1. Gasse** bis **18. Gasse**. Einzige Ausnahme ist die **13. Gasse**, die als **Bahnhofsgasse** zum Bahnhof führt.
+### Das Innendorf
+
+Fachwerkhäuser stehen dicht gereiht zu beiden Seiten der Langen Straße, Giebel an Giebel (K-08). Sie haben Utluchten, ebenerdige vorgebaute Standerker mit Blick die Straße entlang. Wer darin sitzt, sieht, wer vorbeigeht. Kopflinden säumen die Straße und werden seit Generationen geschnitten. An den Hauswänden blühen Stockrosen, vor den Häusern stehen seit einigen Jahren wieder Klönbänke. In Sandhörn wächst an den Fassaden, was kommt; hier steht, was gepflanzt wurde.
+
+In der Mitte steht die Schifferkirche, das älteste Gebäude des Orts: Feldstein, verputzt, mit einem 22 m hohen Westturm und als einzige Kirche des Kreises mit Reet gedeckt.
+
+**Wer hier wohnt:** Familien, die ihr Haus über Generationen weitergeben.
+
+### Das Außendorf
+
+Es umschließt das Innendorf vollständig und ist deutlich größer. Die Häuser sind aus Backstein, größer und jünger als die im Innendorf, und jedes steht in seinem Garten. Am Ostrand liegen Gerätehaus und Bahnhofsgasse mit Schule und Bahnhof.
+
+**Wer hier wohnt:** die Pendler, die in Reetum arbeiten und im Grünen wohnen wollen.
+
+### Die beiden Teile im Vergleich
+
+| | Innendorf | Außendorf |
+|---|---|---|
+| **Bauweise** | Fachwerk, Giebel an Giebel | Backstein, einzeln im Garten |
+| **Adresse** | an der Straße | an einer Gasse |
+| **Boden** | Pflaster | Sand mit Grasrand |
+| **Bewohner** | alteingesessen | Pendler |
 
 ---
 
-## IV · Infrastruktur und Versorgung
+## 4 · Infrastruktur und Versorgung
 
-### Bahn
+### Bahn und Bus
 
-**Bahnhof am Südrand**, Endpunkt des Abzweigs von Reetum. **Zehn Minuten in die Stadt** — deshalb pendelt, wer hier wohnt.
+Der Bahnhof liegt an der Bahnhofsgasse 27 und ist Endpunkt des Abzweigs von Reetum. Er hat zwei Gleise und einen Bahnsteig. Nach Reetum dauert die Fahrt zehn Minuten, nach Frederikskoog fährt die RB 1 ohne Umstieg durch. Die Regiobusse halten an der Schifferkirche, an der Schifferschule und am Bahnhof.
+
+**Jorik Klindt (49), Bahnhofsvorsteher** — verkauft Fahrkarten, kehrt den Bahnsteig und hat noch nie einen verspäteten Zug melden müssen, den er nicht vorher gewusst hätte. Die Stelle gibt es seit hundert Jahren.
+
+**Tradition:** Von Ostern bis Oktober kommt sonntags dreimal der Museumszug des Eisenbahnvereins Reetum.
 
 ### Schule
 
-**Schifferschule, Grundschule bis Klasse vier.** Benannt nach der Schifferkirche im Ort. Schulleiterin: **Ursel Volkertsen (49)**. Alles darüber in Reetum, mit der Bahn — **Langbys Kinder sitzen morgens in derselben Bahn wie die Pendler.**
+Die Schifferschule, Bahnhofsgasse 24, ist Grundschule bis Klasse vier (K-36). Danach fahren die Kinder nach Reetum, morgens in derselben Bahn wie die Pendler.
+
+**Ursel Volkertsen (49), Schulleiterin** — winkt morgens vom Schulhof den vorbeifahrenden Vätern zu.
 
 ### Gesundheit
 
-Eine **Hausarztpraxis** — Dr. Doris Wilkens (55). Für alles Weitere Reetum mit dem **Klinikum**, vier Kilometer.
+Die Hausarztpraxis liegt an der Langen Straße 124. Klinikum und Apotheke sind in Reetum.
 
-### Handel
+**Dr. Doris Wilkens (55), Hausärztin** — führt die einzige Praxis im Ort.
 
-**Bäcker, Kaufmann**, das Übliche an der Langen Straße. Größere Einkäufe macht man in **Reetum, nicht in Norderhavn** — die Stadt ist näher als der Supermarkt am Hafen.
+### Kirche
+
+Die Schifferkirche, Lange Straße 12, feiert sonntags um 10 Uhr Gottesdienst.
+
+**Metje Frahm (47), Pastorin** — betreut Langby und Sandhörn zusammen und fährt jeden zweiten Sonntag hinüber.
 
 ### Verwaltung
 
-**Eigene Gemeinde mit Bürgermeister.**
+Langby ist eine eigene Gemeinde. **Rikko Wrage (58), Bürgermeister** — führt sie seit vierzehn Jahren und arbeitet hauptberuflich in Reetum.
 
-### Was das bedeutet
-
-**Der Ort braucht wenig eigene Infrastruktur, weil Reetum vier Kilometer entfernt ist.** Das ist bequem — und macht ihn zugleich abhängig:
-
-**Was in Reetum entschieden wird, betrifft Langby, ohne dass Langby mitentscheidet.**
+**Was das bedeutet:** Der Ort braucht wenig eigene Infrastruktur, weil Reetum so nah ist. Was dort entschieden wird, betrifft Langby, ohne dass Langby mitentscheidet.
 
 ---
 
-## V · Feuerwehr und Rettung
+## 5 · Gefahrenabwehr
 
 ### Die Wehr
 
-**38 Aktive, keine Züge** — wer kommt, besetzt das nächste Fahrzeug. Dazu eine **Jugendfeuerwehr mit vierzehn Kindern**.
+Freiwillige Feuerwehr mit 38 Aktiven, ohne Züge: Wer kommt, besetzt das nächste Fahrzeug. Dazu eine Jugendfeuerwehr mit 14 Kindern. Viele Aktive arbeiten in Reetum. Tagsüber trägt deshalb ein harter Kern von sieben Leuten, die am Ort arbeiten oder zu Hause sind. Übungsdienst ist mittwochs von 18:30 bis 22:00 Uhr.
 
-**Übungsdienst:** mittwochs, 18:30–22:00 Uhr, wöchentlich.
+**Uwe-Heinz Rathje (44), Wehrführer** — seit 2010, Landmaschinenmechaniker mit Werkstatt gleich neben dem Gerätehaus.
 
-| Amt | Wer |
-|---|---|
-| **Wehrführer** | **Uwe-Heinz Rathje (44)**, Landmaschinenmechaniker im Außendorf |
-| **Stellvertreterin** | **Sandra Delfs (36)**, arbeitet im Reetumer Klinikum — daher meist erst zur zweiten Welle da |
-| **Gerätewart** | **Harro Iwersen (55)** |
+**Sandra Delfs (36), Stellvertreterin** — arbeitet im Reetumer Klinikum und ist deshalb meist erst zur zweiten Welle da.
 
-### Die Fahrzeuge
+**Harro Iwersen (55), Gerätewart** — seit 2006 dabei, länger als Wehrführer und Stellvertreterin.
 
-| Fahrzeug | |
-|---|---|
-| **MLF** | Ziegler mit Z-Cab, Iveco 72 C 18 |
-| **HLF 20** | Schmitz, L 8,60 m |
-| **V-LKW** | MAN TGM 13.290, Doppelkabine — trägt **sechs Rollcontainer** |
+### Gerätehaus
 
-### Die sechs Rollcontainer
+15. Gasse 6 im Außendorf, nahe der Bahnhofsgasse (K-37). Ein Backsteinbau aus dem frühen 20. Jahrhundert, frei im Garten wie die Nachbarhäuser, aber mit drei breiten Toren zur Straße. Im Erdgeschoss liegen drei Fahrzeughallen, im Anbau Umkleide und Schulungsraum.
 
-**PFPN mit stehender Saugleitung** · **500 m B-Schlauch** · **Verkehrsabsicherung** · **Strom/Licht** · **Einsatzstellenhygiene** · **Gitterbox**
+### Fahrzeuge
 
-**Warum genau diese.** Der Ort liegt **am Fluss im offenen Flachland an der Landstraße**, ohne eigene Wasserrettung und ohne Wechsellader:
+| Kennung | Fahrzeug | Fahrgestell und Aufbau |
+|---|---|---|
+| 4/46-1 | HLF 20 | MAN TGM 13.290 4×4, Schmitz |
+| 4/47-1 | MLF | Iveco 72 C 18, Ziegler mit Z-Cab |
+| 4/53-1 | V-LKW | MAN TGM 13.290 mit Doppelkabine, trägt sechs Rollcontainer |
 
-- die **PFPN** mit dem **B-Schlauch** sichert die Löschwasserförderung **aus der Bardau**
-- die **Verkehrsabsicherung** deckt die Landstraßeneinsätze ab
-- **Strom/Licht** die Ausleuchtung, **Einsatzstellenhygiene** die Nachsorge
-- die **Gitterbox** den allgemeinen Transport
+**Rollcontainer:** PFPN mit stehender Saugleitung · 500 m B-Schlauch · Verkehrsabsicherung · Strom/Licht · Einsatzstellenhygiene · Gitterbox
+
+**Warum genau diese Ausstattung.** Langby liegt am Fluss, im offenen Flachland und an der Landstraße, ohne Wasserrettung und ohne Wechsellader. PFPN und B-Schlauch bringen Löschwasser aus der Bardau, die Verkehrsabsicherung deckt Einsätze auf der Landstraße ab. Strom/Licht leuchtet aus, die Einsatzstellenhygiene dient der Nachsorge, die Gitterbox dem Transport.
 
 ### Rettungsdienst
 
-Ein **RTW** (TIGIS N20 mit Wechselkoffer-System) und ein **First Responder** (BMW X3 xDrive20d).
+Am Ort stehen ein RTW und ein First Responder. Beide werden von der Rettungswache Reetum besetzt.
 
-### Was der Standort bedeutet
+### Hilfe von außen
 
-**Vier Kilometer von Reetum:** Die hauptamtliche Wache ist schnell da — **Langby muss nicht alles selbst können.**
+Die hauptamtliche Wache in Reetum ist der nächste Nachbar.
 
-Und umgekehrt: **Für Reetum ist Langby der nächste Zug nach draußen.**
+**Was das bedeutet:** Langby muss nicht alles selbst können. Umgekehrt ist es für Reetum die nächste Wehr nach draußen.
 
 ---
 
-## VI · Wovon man lebt
+## 6 · Wovon man lebt
 
 ### Pendeln
 
-**Der größte Anteil, mit Abstand.** Vier Kilometer nach Reetum, zehn Minuten mit der Bahn — Klinikum, Verwaltung, Hochschule, Handel.
+Mit Abstand der größte Anteil. Man arbeitet in Reetum, im Klinikum, in der Verwaltung, an der Hochschule und im Handel.
+
+### Handwerk
+
+- **Landmaschinen Rathje** — 15. Gasse 4. Werkstatt des Wehrführers; dort arbeitet auch **Rainer Voigt (44), Landmaschinenmechaniker** — zwanzig Meter vom Gerätehaus entfernt.
+- **Kfz-Werkstatt Bruhn** — Lange Straße 100. **Wiard Bruhn (49), Kfz-Meister** — repariert alles, was der V-LKW an Anbauten hat.
+- **Tischlerei Petersen-Nommensen** — im Innendorf. **Hans-Jürgen Petersen-Nommensen (56), Tischler** — baut jeden Sarg selbst.
+- **Elektrobetrieb Oldenburg** — seit 1998. **Frank Oldenburg (54), Elektromeister** — führt den THW-Kreisverband und moderiert dort jede Versammlung selbst.
+
+Dazu kommen Baubetriebe im Außendorf.
+
+### Läden an der Langen Straße
+
+- **Laden Matzen** — Nr. 15, gegenüber der Kirche. **Thala Matzen (52), Kauffrau** — weiß vor dem Bürgermeister, was im Ort ansteht.
+- **Laden Jarchow** — Nr. 14, neben der Kirche. **Fabian Jarchow (33), Kaufmann** — gehört zum harten Kern der Wehr.
+- **Kaufmannsladen Cordes** — **Marie-Luise Cordes (44), Kauffrau** — kennt jeden Kredit im Kopf.
+- **Bäckerei Rine** — Nr. 116. **Marga Rine (36), Bäckerin** — kann bei Alarm sofort schließen.
+- **Kreissparkasse** — Nr. 113, Filiale des Reetumer Hauses.
+
+Die Gastronomie ist klein und liegt ebenfalls an der Langen Straße.
 
 ### Landwirtschaft
 
-Im **offenen Flachland ringsum**. Kein Hof aus dem Höfebuch liegt unmittelbar hier, aber die Flächen werden bewirtschaftet.
+Die Flächen ringsum werden bewirtschaftet. **Peter-Ove Dircks (49), Landwirt im Außendorf** — bringt zum Einsatz seinen Trecker mit.
 
-### Handwerk und kleine Betriebe
-
-Im Außendorf: **Landmaschinen, Bau, Kfz** — das, was ein Ort mit zweitausend Einwohnern und Umland braucht.
-
-### Handel und Gastronomie
-
-An der Langen Straße, klein.
-
-### Was auffällt
-
-**Langby hat kein eigenes wirtschaftliches Standbein.**
-
-| Ort | Wovon er lebt |
-|---|---|
-| Sandhörn | Fischerei |
-| Frederikskoog | Kleinhandwerk |
-| Norderhavn | der Hafen |
-| **Langby** | **die Nähe zu Reetum** |
+**Was das bedeutet:** Langby hat kein eigenes wirtschaftliches Standbein. Sandhörn hat die Fischerei, Frederikskoog das Kleinhandwerk, Norderhavn den Hafen. Langby hat die Nähe zu Reetum.
 
 ---
 
-## VII · Menschen
+## 7 · Menschen
 
-### Die Wehr
+### Ortsweit
 
-**Uwe-Heinz Rathje (44), Wehrführer.** Landmaschinenmechaniker im Außendorf.
+**Barbara Hollmann (52), Vorsitzende des Dorfvereins** — mit 310 Mitgliedern trägt ihr Verein Kirchweih, Erntefest, Sommerfest und Adventsmarkt, dazu Kopflinden und Klönbänke.
 
-**Sandra Delfs (36), Stellvertreterin.** Arbeitet im Reetumer Klinikum — daher meist erst zur zweiten Welle da.
+**Matthias Carstens (47), Vorsitzender des Langbyer SV 1932** — eine Herrenmannschaft in der siebten Liga, die Jugend spielt gemeinsam mit Frederikskoog.
 
-**Harro Iwersen (55), Gerätewart.**
+**Katja Freese (43), Vorsitzende des Feuerwehrvereins** — kam über ihre zwei Kinder in der Jugendfeuerwehr dazu und blieb.
 
-### Die Gemeinde
+### Im Innendorf
 
-**Rikko Wrage (58), Bürgermeister.** Führt die Gemeinde seit vierzehn Jahren, hauptberuflich in Reetum — **wie fast alle hier.**
-
-**Pastorin Metje Frahm (47).** Schifferkirche, dazu die Gemeinde in Sandhörn — beide sind zu klein für eine eigene Stelle. **Sie fährt jeden zweiten Sonntag.**
-
-### An der Langen Straße
-
-**Ulfert Gosch (71), Innendorf.** Sein Haus ist **seit fünf Generationen in der Familie**, mit Utlucht und Klönbank davor. Er sitzt dort, wenn das Wetter es zulässt.
-
-**Thala Matzen (52), Kauffrau.** Laden gegenüber der Kirche. **Sie weiß vor dem Bürgermeister, was im Ort ansteht.**
-
-### Am Bahnhof
-
-**Jorik Klindt (49), Bahnhofsvorsteher.** Ein Zug stündlich, zwei Gleise, ein Bahnsteig — **und trotzdem ein Vorsteher, weil es die Stelle seit hundert Jahren gibt.** Er verkauft Fahrkarten, kehrt den Bahnsteig und hat noch nie einen verspäteten Zug melden müssen, den er nicht vorher gewusst hätte.
+**Ulfert Gosch (71), Anwohner der Langen Straße 5** — sein Haus ist seit fünf Generationen in der Familie; er sitzt auf der Klönbank davor, wenn das Wetter es zulässt.
 
 ### Im Außendorf
 
-**Britta Callsen (34), Pendlerin.** Arbeitet in Reetums Verwaltung, nimmt jeden Morgen den Sieben-Uhr-Zug — **und kennt alle, die mitfahren.**
+**Britta Callsen (34), Pendlerin** — arbeitet in Reetums Verwaltung, nimmt jeden Morgen den Sieben-Uhr-Zug und kennt alle, die mitfahren.
+
+**Daniel Rickmers (28), IT-Spezialist** — 2. Gasse 33 an der Bardau. In seiner Garage probt Walls of Seven.
+
+**Running Gag:** Der Nachbar beschwert sich bei jeder Probe über den Lärm. Zwanzig Minuten später dröhnen aus seinem Haus Seemannslieder, lauter als die Band.
 
 ---
 
-## VIII · Beziehungen zum Kreis
+## 8 · Beziehungen
 
-### Zu Reetum — alles
+### Zu Reetum
 
-**Arbeit, Schule ab Klasse fünf, Klinikum, Einkauf, Bahn.** Vier Kilometer, zehn Minuten.
+Arbeit, Schule, Klinikum, Einkauf und Bahn hängen an der Stadt. Die Straße dorthin führt über die Furt zum Bardautor und ist so alt wie die Stadt. Man fährt zum Arbeiten hin und kommt zum Leben zurück.
 
-**Und die Kehrseite:** Der Eisenbahnverein fährt hierher, die Busse kommen von hier, die Pendler fahren dorthin — aber **im Reetumer Stadtbuch kommt Langby nur als Ziel vor, nie als Akteur.**
+### Zu Frederikskoog
 
-### Zu Sandhörn — über die Pastorin
+Beide Orte stellen eine gemeinsame Fußballjugend und trainieren an denselben Abenden. Die RB 1 verbindet sie ohne Umstieg.
 
-**Metje Frahm betreut beide Gemeinden.** Das ist die einzige feste Verbindung zwischen zwei Orten, die sonst elf Kilometer trennen.
+### Zu Sandhörn
 
-### Zu Norderhavn — wenig
+Metje Frahm betreut beide Kirchengemeinden.
 
-Der einzige Supermarkt des Kreises liegt dort, **aber Reetum ist näher.**
+### Zu Norderhavn
+
+Wenig. Zum Einkaufen ist Reetum näher.
 
 ### Zum Kreis
 
-Langby stellt mit dem **V-LKW und sechs Rollcontainern mehr Logistik als jeder andere Ort außer Frederikskoog** — und das ausgerechnet der Ort, der Reetum am nächsten liegt und es am wenigsten bräuchte.
-
-**Der Grund steht im Kanon:** Fluss, Flachland, Landstraße. **Die Ausstattung folgt der Lage, nicht der Entfernung zur Stadt.**
+Mit V-LKW und sechs Rollcontainern stellt Langby mehr Logistik als jeder andere Ort außer Frederikskoog, obwohl es Reetum am nächsten liegt. Die Ausstattung folgt der Lage, nicht der Entfernung zur Stadt.

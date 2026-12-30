@@ -5,7 +5,7 @@ dokumentart: kanon
 
 Ausgelagertes Buch zum *Stadtbuch Reetum*.
 
-> **Abgrenzung nach dem Leitfaden für Menschen:** Hier steht kein Institutionen-Personal — wer eine Amtsbezeichnung, ein Aktenzeichen oder einen
+> **Abgrenzung:** Hier steht kein Institutionen-Personal — wer eine Amtsbezeichnung, ein Aktenzeichen oder einen
 > Vorstandstitel bräuchte, gehört ins Stadtbuch oder ins Vereinsbuch. Hier zählt nur der Alltag. Jede Person ist an einem bereits beschriebenen Ort verankert,
 > das Alter folgt dem Median des jeweiligen Viertels.
 >

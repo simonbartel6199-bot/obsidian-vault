@@ -153,9 +153,3 @@ Chöre, Ensembles, Bands, Veranstaltungsorte und das jährliche Musikfest — di
 **Wie gut es funktioniert:** Unterschiedlich. Manche Jahre bleibt das ältere Publikum bis zum Abend, manche Jahre leert sich die Halle nach dem Nachmittagsprogramm fast komplett, bevor die Bands anfangen. Der Shantychor war noch nie dabei — Sandhörn liegt vielen zu weit für einen Tagesausflug, der schon am Nachmittag beginnt.
 
 **Warum es trotzdem jedes Jahr wieder stattfindet:** Weil es der einzige Tag ist, an dem überhaupt der Versuch unternommen wird, den Kreis musikalisch als Ganzes zu zeigen — auch wenn er dieses Ziel nie ganz erreicht.
-
----
-
-## Fertig
-
-Die Musikszene der Lundharde ist vollständig — Überblick, die vier etablierten Ensembles, die neu formalisierte Blaskapelle, drei Bands und eine kleine Metal-Szene mit eigenem Auftrittsort, alle Veranstaltungsorte kreisweit gesammelt, und das jährliche Musikfest Lundharde Live als gemeinsamer Höhepunkt.

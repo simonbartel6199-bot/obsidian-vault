@@ -5,11 +5,11 @@ id: LU-P-00308
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00308"]
 alter: 47
-viertel: ["[[Langby]]"]
+viertel: []
 organisation: []
 rolle: "Pastorin"
 ort: ["[[Langby]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Langby", "Gemeindebuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,11 +18,10 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Pastorin · Langby
+47 Jahre · Pastorin
 
 ## Stichworte
-- Schifferkirche, dazu die Gemeinde in Sandhörn — beide sind zu klein für eine eigene Stelle
-- **Sie fährt jeden zweiten Sonntag.**
+- betreut Langby und Sandhörn zusammen und fährt jeden zweiten Sonntag hinüber
 - sie betreut Langby und Sandhörn gemeinsam, beide Gemeinden sind zu klein für eine eigene Stelle
 - Kirchenvorstand-Vorsitz: **Silke-Maria Piening (52)**. Älteste: **Wibke Sohrmann (66)**. Küster und Organist in Personalunion: **Tord Hemme (44)**
 - dieselbe Stelle wie in Langby, sie fährt jeden zweiten Sonntag hierher
@@ -32,6 +31,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Langby]] · [[Sandhörn]] · [[Silke-Maria Piening]] · [[Wibke Sohrmann]] · [[Tord Hemme]] · [[Folke Edzards]] · [[Marret Gerkens]] · [[Siebke Cornelißen]]
 
 ## Fundstellen
-- [[Dorfbuch_Langby#Die Gemeinde]]
+- [[Dorfbuch_Langby#Kirche]]
 - [[Gemeindebuch_der_Lundharde#09 · Langby]]
 - [[Gemeindebuch_der_Lundharde#10 · Sandhörn]]

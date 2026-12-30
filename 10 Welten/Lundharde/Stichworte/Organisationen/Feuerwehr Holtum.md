@@ -19,7 +19,7 @@ Die ungewöhnlichste Wehr des Kreises
 - Besonderheiten: Einsatzkleidung hängt zu Hause, nicht im Gerätehaus — bei vier Kilometern Sandweg wäre der Umweg verlorene Zeit
 - Stärke: Zehn bis zwölf sind tagsüber verfügbar, abends fast alle
 - Harter Kern: Bernhard Warnke (57), Forstwirt
-- Erweiterter Kern: Ziel: 15 benannte Personen der Wehr — fünf neu
+- Erweiterter Kern: Lisa-Elke Petersen-Asmussen (46), Hof am Waldrand, hält Bienen nebenbei · Karsten Ohl (39), Selbstständiger Schreiner, Werkstatt am Haus · Anke-Marie Rohde (52), Reitstall im Süden, kennt jeden Sandweg zu Pferd · Frerk Duncker (31), Forstarbeiter …
 - Warum ein ELW hierher gehört: Bei einer Streusiedlung ohne geschlossene Ortslage ist Koordination das eigentliche Problem
 - Rettungsdienst am Ort: Keiner
 

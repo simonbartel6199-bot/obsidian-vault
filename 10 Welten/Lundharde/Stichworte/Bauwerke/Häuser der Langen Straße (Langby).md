@@ -27,3 +27,4 @@ Standort: Innendorf Langby, entlang der Langen Straße
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-08 · Häuser der Langen Straße · E]]
+- [[Dorfbuch_Langby#Das Innendorf]]

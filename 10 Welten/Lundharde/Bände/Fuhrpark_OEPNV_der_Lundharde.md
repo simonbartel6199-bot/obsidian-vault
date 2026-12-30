@@ -61,9 +61,3 @@ Solaris Urbino 18 electric · Solaris Urbino 10,5 electric · MAN Lion's City E
 - Dänemark: **Kattegat**, **Skagerrak**
 - Schweden: **Öresund**, **Nordwind**
 - Norwegen: **Fjordkönigin**
-
----
-
-## Fertig
-
-Der Fuhrpark ÖPNV der Lundharde ist vollständig — 63 Busse, zwei Zuglinien, 18 Schiffe, alle nach Typ und Einsatzort sortiert.

@@ -141,9 +141,3 @@ dokumentart: kanon
 **Angegliederte Beratungsstelle**, öffentlich erreichbar, in Reetum: Beratung bei häuslicher Gewalt, Trennung und wirtschaftlicher Notlage, unabhängig davon, ob ein Platz im Frauenhaus gebraucht wird. **Leiterin: Cornelia Voss (52), Sozialarbeiterin.**
 
 **Zusammenarbeit:** Polizei (Erstkontakt bei Einsätzen), Klinikum (medizinische Erstversorgung), Jugendamt (wenn Kinder betroffen sind).
-
----
-
-## Fertig
-
-Das Gesundheits- und Sozialwesen der Lundharde ist vollständig — zehn Abschnitte von Klinikum und MVZ über Rollende Praxis, Arztpraxen und Apotheken im Kreis bis zu Pflegeheimen, Bestattungsinstitut, Tierarztpraxis und Frauenhaus.

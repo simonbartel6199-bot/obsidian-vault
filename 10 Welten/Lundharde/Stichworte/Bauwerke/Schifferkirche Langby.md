@@ -33,3 +33,4 @@ Baujahr: 14. Jahrhundert · Stil: einschiffige Feldsteinkirche · Standort: in d
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-07 · Schifferkirche Langby · A]]
+- [[Dorfbuch_Langby#Der Fluss als Weg]]

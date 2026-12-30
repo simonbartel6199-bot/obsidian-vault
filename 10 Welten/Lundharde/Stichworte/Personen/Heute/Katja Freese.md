@@ -5,12 +5,12 @@ id: LU-P-00598
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00598"]
 alter: 43
-viertel: []
+viertel: ["[[Langby]]"]
 organisation: []
-rolle: "Vorsitz"
+rolle: "Vorsitzende des Feuerwehrvereins; Vorsitz"
 ort: ["[[Langby]]"]
-ort_art: "Organisation"
-quelle: ["Gebaeudefuehrer_der_Lundharde", "Vereinsbuch_der_Lundharde"]
+ort_art: "Viertel"
+quelle: ["Dorfbuch_Langby", "Gebaeudefuehrer_der_Lundharde", "Vereinsbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Katja Freese
@@ -18,16 +18,18 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-43 Jahre · Vorsitz
+43 Jahre · Vorsitzende des Feuerwehrvereins · Vorsitz · Langby
 
 ## Stichworte
+- kam über ihre zwei Kinder in der Jugendfeuerwehr dazu und blieb
 - Feuerwehrverein separat: 60 Mitglieder, Vorsitz Katja Freese (43)
 - 60 Mitglieder
 - Vorsitz: Katja Freese (43) — zwei Kinder in der Jugendfeuerwehr
 
 ## Verbunden mit
-- [[Gerätehaus Langby]] · [[Feuerwehrverein Langby]]
+- [[Langby]] · [[Gerätehaus Langby]] · [[Feuerwehrverein Langby]]
 
 ## Fundstellen
+- [[Dorfbuch_Langby#Ortsweit]]
 - [[Gebaeudefuehrer_der_Lundharde#K-37 · Gerätehaus Langby · B]]
 - [[Vereinsbuch_der_Lundharde#Feuerwehrverein]]

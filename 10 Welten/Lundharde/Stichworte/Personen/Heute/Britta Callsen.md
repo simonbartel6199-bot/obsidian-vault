@@ -21,7 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 34 Jahre · Pendlerin · Langby
 
 ## Stichworte
-- Arbeitet in Reetums Verwaltung, nimmt jeden Morgen den Sieben-Uhr-Zug — **und kennt alle, die mitfahren.**
+- arbeitet in Reetums Verwaltung, nimmt jeden Morgen den Sieben-Uhr-Zug und kennt alle, die mitfahren
 
 ## Verbunden mit
 - [[Langby]]

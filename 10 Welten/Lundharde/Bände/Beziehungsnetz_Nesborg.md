@@ -5,7 +5,7 @@ dokumentart: kanon
 
 Ausgelagertes Buch zum *Stadtbuch Nesborg*. Führt zusammen, was in den Abschnitten des *Buchs der Menschen* als leise Verbindung steht, und ergänzt die Linien zwischen den Vierteln.
 
-> **Nach dem Leitfaden für Beziehungsnetzwerke:** Keine dramatischen Konflikte, sondern der Alltag — wer kauft bei wem, wer grüßt wen, wer weiß etwas über wen.
+> **Zuschnitt:** Keine dramatischen Konflikte, sondern der Alltag — wer kauft bei wem, wer grüßt wen, wer weiß etwas über wen.
 > Verbindungen ohne Erzählwert werden weggelassen.
 
 ---

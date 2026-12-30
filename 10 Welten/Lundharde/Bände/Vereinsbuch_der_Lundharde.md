@@ -327,7 +327,7 @@ Vorsitz: **Jantje de Graaf (56)**.
 
 **Dorfverein Langby**, Lange Straße. **310 Mitglieder.** Vorsitz: **Barbara Hollmann (52)**.
 
-**Er trägt das ganze Jahr:** Kirchweih, Erntefest, Sommerfest auf dem Anger, Adventsmarkt an der Langen Straße. Dazu die **Kopflinden**, die **Klönbänke** und der Kranz an der Schifferkirche.
+**Er trägt das ganze Jahr:** Kirchweih, Erntefest, Sommerfest und Adventsmarkt auf der Langen Straße. Dazu die **Kopflinden**, die **Klönbänke** und der Kranz an der Schifferkirche.
 
 **Viele Bewohner sind engagiert, jung wie alt.** Wer im Innendorf wohnt, ist meist ohnehin dabei; die Pendlerfamilien aus dem Außendorf kommen dazu, weil die Kinder mitmachen.
 

@@ -27,3 +27,4 @@ Baujahr: frühes 20. Jahrhundert · Stil: Backstein-Villenbau, Außendorf-Charak
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-36 · Schifferschule Langby · C]]
+- [[Dorfbuch_Langby#Schule]]

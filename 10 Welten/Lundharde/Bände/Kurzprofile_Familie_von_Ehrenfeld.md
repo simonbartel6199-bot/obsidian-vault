@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Kurzprofile · Familie von Ehrenfeld
 
-Nach Leitfaden für Kurzprofile. Sieben der acht Bewohner von Wasserschloss Schloßwerder; **Eliana, Freiin von Ehrenfeld (25)** steht im [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]].
+Sieben der acht Bewohner von Wasserschloss Schloßwerder; **Eliana, Freiin von Ehrenfeld (25)** steht im [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]].
 
 ## Übersichtstabelle
 
@@ -129,11 +129,7 @@ Konstantin wuchs als einziger Sohn und designierter Erbe auf Schloßwerder auf, 
 | Perlenschmuck immer | Trägt ihn bei praktisch jedem Anlass |
 | Heimliche Freude an der Freundesrunde | Genießt den Trubel der Freundesrunde sichtlich, sagt es aber nie offen |
 
----
-
-## Konstantin & Isabelle — Fertig
-
-Beide Kurzprofile sind komplett — alle sieben Kapitel nach Leitfaden für Kurzprofile. Eigene Wohnräume (Salon, Arbeitszimmer, Schlafzimmer, Ankleide, Bad, Nordflügel 2. OG): [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].
+**Räume:** Eigene Wohnräume (Salon, Arbeitszimmer, Schlafzimmer, Ankleide, Bad, Nordflügel 2. OG): [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].
 
 ---
 
@@ -182,11 +178,7 @@ Als älteste der vier Geschwister wuchs sie zunächst mit dem stillschweigenden 
 | Direkte Ansagen | Sagt in Familienrunden am ehesten unverblümt, was sie denkt |
 | Farbenfroher als der Rest | Einziges Familienmitglied, das auf dem Anwesen aus dem gedeckten Farbschema ausschert |
 
----
-
-## Antonia — Fertig
-
-Kurzprofil komplett — alle sieben Kapitel nach Leitfaden für Kurzprofile. Eigenes Zimmer (Südwestflügel 2. OG): [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].
+**Räume:** Eigenes Zimmer (Südwestflügel 2. OG): [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].
 
 ---
 
@@ -239,11 +231,7 @@ Als zweitältestes Kind wuchs er im Schatten der beiden Erwartungsdebatten auf �
 | Unambitioniert-zufrieden | Einziger in der Familie ohne erkennbaren Ehrgeiz, stört sich selbst nicht daran |
 | Technischer Nothelfer | Erste Anlaufstelle für kleine IT-Probleme im Museumsbetrieb, bevor Daniel gefragt wird |
 
----
-
-## Ferdinand — Fertig
-
-Kurzprofil komplett — alle sieben Kapitel nach Leitfaden für Kurzprofile. Eigenes Zimmer (Südwestflügel 2. OG): [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].
+**Räume:** Eigenes Zimmer (Südwestflügel 2. OG): [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].
 
 ---
 
@@ -290,11 +278,7 @@ Als Nachzügler mit deutlichem Abstand zu den drei älteren Geschwistern geboren
 | Stilles Wissen | Weiß genau, was die Band wirklich spielt, sagt es aber nie den Eltern |
 | Vergisst Haarschnitte | Läuft oft wochenlang mit zu langem Haar herum, ohne es zu bemerken |
 
----
-
-## Leopold — Fertig
-
-Kurzprofil komplett — alle sieben Kapitel nach Leitfaden für Kurzprofile. Eigenes Zimmer (Südwestflügel 2. OG): [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].
+**Räume:** Eigenes Zimmer (Südwestflügel 2. OG): [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].
 
 ---
 
@@ -335,11 +319,7 @@ Verbringt einen Großteil seiner Tage am Burggraben, die Schwäne beobachtend, d
 | Stock als Zeigestock | Nutzt ihn genauso oft zum Gestikulieren wie zum Gehen |
 | Museum-Stolz | Erwähnt die eigene Idee zur Öffnung des Ostflügels bei jeder Gelegenheit |
 
----
-
-## Wilhelm — Fertig
-
-Kurzprofil komplett — alle Kapitel nach Leitfaden für Kurzprofile, mittlere Tiefenstufe. Gemeinsame Wohnräume mit Elisabeth (Salon, Schlafzimmer, Ankleide, Bad, Westflügel 2. OG): [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].
+**Räume:** Gemeinsame Wohnräume mit Elisabeth (Salon, Schlafzimmer, Ankleide, Bad, Westflügel 2. OG): [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].
 
 ---
 
@@ -382,14 +362,4 @@ Kam als junge Frau aus einer bürgerlichen Familie in die Adelsfamilie hinein, �
 | Mehlfleckige Schürze | Trägt sie fast durchgehend, auch ohne akuten Backanlass |
 | Verlegte Brille | Schiebt sie auf die Stirn, sucht sie dann überall außer dort |
 
----
-
-## Elisabeth — Fertig
-
-Kurzprofil komplett — alle Kapitel nach Leitfaden für Kurzprofile, mittlere Tiefenstufe. Gemeinsame Wohnräume mit Wilhelm (Salon, Schlafzimmer, Ankleide, Bad, Westflügel 2. OG): [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].
-
----
-
-## Dokument komplett
-
-Alle sieben Bewohner von Schloßwerder sind fertig — Konstantin, Isabelle, Antonia, Ferdinand, Leopold, Wilhelm, Elisabeth.
+**Räume:** Gemeinsame Wohnräume mit Wilhelm (Salon, Schlafzimmer, Ankleide, Bad, Westflügel 2. OG): [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].
