@@ -7,8 +7,10 @@ aliases: ["LU-P-00877"]
 alter: 52
 viertel: []
 organisation: ["[[DRK-Wasserrettung Lundharde]]"]
-rolle: "Bakendorp"
-quelle: ["Rettungsdienst_der_Lundharde"]
+rolle: "Wasserretter; Bakendorp"
+ort: ["[[Bakendorp]]"]
+ort_art: "Organisation"
+quelle: ["Inselbuch_Bakenoog", "Rettungsdienst_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Robert Wolf
@@ -16,9 +18,10 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Bakendorp · DRK-Wasserrettung Lundharde
+52 Jahre · Wasserretter · Bakendorp · DRK-Wasserrettung Lundharde
 
 ## Stichworte
+- war Fischer und kennt die Strömungen um die Insel besser als jede Seekarte
 - Schwer, grauer Vollbart, humpelt leicht seit einem alten Bootsunfall
 - Verwitwet
 - War Fischer, kennt die Strömungen um die Insel besser als jeder Seekartenherausgeber
@@ -27,4 +30,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[DRK-Wasserrettung Lundharde]] · [[Bakendorp]]
 
 ## Fundstellen
+- [[Inselbuch_Bakenoog#Rettungsdienst]]
 - [[Rettungsdienst_der_Lundharde#Personal]]

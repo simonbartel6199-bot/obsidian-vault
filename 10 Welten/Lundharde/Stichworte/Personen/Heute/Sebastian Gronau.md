@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Bakendorp]]"]
 rolle: "Strandverwaltung"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde", "Buch_der_Kreiswehren"]
+quelle: ["Inselbuch_Bakenoog", "Katastrophenschutzbuch_der_Lundharde", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Sebastian Gronau
@@ -21,6 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 35 Jahre · Strandverwaltung · Feuerwehr Bakendorp
 
 ## Stichworte
+- ist im Sommer draußen und im Winter im Bauhof
 - Bakendorp, Strandverwaltung — organisiert den Einsatz als mobile Führungsstelle, wenn es nötig wird
 - Sebastian Gronau (35), Strandverwaltung
 
@@ -28,6 +29,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Bakendorp]] · [[Bakendorp]]
 
 ## Fundstellen
+- [[Inselbuch_Bakenoog#Inselverwaltung]]
 - [[Katastrophenschutzbuch_der_Lundharde#Die Betreuung]]
 - [[Buch_der_Kreiswehren#Harter Kern]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

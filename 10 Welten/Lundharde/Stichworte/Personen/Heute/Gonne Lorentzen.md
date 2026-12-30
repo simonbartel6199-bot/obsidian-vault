@@ -5,11 +5,11 @@ id: LU-P-00714
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00714"]
 alter: 58
-viertel: ["[[Bakendorp]]"]
+viertel: []
 organisation: []
 rolle: "Fährmann"
 ort: ["[[Bakendorp]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Inselbuch_Bakenoog"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,15 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Fährmann · Bakendorp
+58 Jahre · Fährmann
 
 ## Stichworte
-- Fährt die Linie nach Norderhavn
-- **Wie oft, hängt nicht von ihm ab, sondern von der Tide** — der Fahrplan wechselt täglich
-- Er sagt, er sei der Einzige im Dorf, dem niemand die Schuld gibt, wenn es nicht klappt
+- sagt, er sei der Einzige im Dorf, dem niemand die Schuld gibt, wenn es nicht klappt
 
 ## Verbunden mit
-- [[Bakendorp]] · [[Norderhavn]]
+- 
 
 ## Fundstellen
-- [[Inselbuch_Bakenoog#VI · Menschen]]
+- [[Inselbuch_Bakenoog#Die Fähre]]

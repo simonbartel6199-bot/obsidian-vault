@@ -22,7 +22,7 @@ Lage und Grenzen
 - Wer dort wohnt
 
 ## Verbunden mit
-- [[Reetum]] · [[Hafenstraße]] · [[Galerie am Kai (Reetum)]] · [[Handwerkskammer Lundharde (Reetum)]] · [[Leuchtfeuermast am Yachthafen (Reetum)]] · [[Nikolaikirche (Reetum)]] · [[Ozeanografisches Museum (Reetum)]] · [[Ruderverein Reetum, Bootshaus]] · [[Segelclub Reetum, Bootsschuppen]] · [[WSA-Dienststelle (Reetum)]] · [[Beginn des Sommersemesters]] · [[Frauke Ohlsen]] · [[Jara Dirks]] · [[Milena Sass]] · [[Theo Martens]] · [[Kaischauergasse]] · [[Ladegasse]] · [[Salzstraße (Lundharde)]] · [[Schifferstraße]] · [[Fischereiverein Reetum]]
+- [[Reetum]] · [[Hafenstraße]] · [[Galerie am Kai (Reetum)]] · [[Handwerkskammer Lundharde (Reetum)]] · [[Leuchtfeuermast am Yachthafen (Reetum)]] · [[Nikolaikirche (Reetum)]] · [[Ozeanografisches Museum (Reetum)]] · [[Ruderverein Reetum, Bootshaus]] · [[Segelclub Reetum, Bootsschuppen]] · [[WSA-Dienststelle (Reetum)]] · [[Beginn des Sommersemesters]] · [[Jara Dirks]] · [[Milena Sass]] · [[Theo Martens]] · [[Kaischauergasse]] · [[Ladegasse]] · [[Salzstraße (Lundharde)]] · [[Schifferstraße]] · [[Fischereiverein Reetum]]
 
 ## Fundstellen
 - [[Stadtbuch_Reetum#Kaiviertel]]

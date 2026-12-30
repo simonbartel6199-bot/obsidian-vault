@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Kirchenvorstand-Vorsitz: Erk Detken (58)
 
 ## Verbunden mit
-- [[Talke Junge]]
+- 
 
 ## Fundstellen
 - [[Gemeindebuch_der_Lundharde#11 · Bakendorp]]

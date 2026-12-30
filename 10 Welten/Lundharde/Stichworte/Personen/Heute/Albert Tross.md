@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Bakendorp]]"]
 rolle: "Fischer"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+quelle: ["Inselbuch_Bakenoog", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Albert Tross
@@ -21,6 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 29 Jahre · Fischer · Feuerwehr Bakendorp
 
 ## Stichworte
+- fährt mit seinem Vater und ist bei Ostwind an Land
 - Albert Tross (29), Fischer
 - Albert Tross (29) aus Bakendorp, Fischer, bleibt als Fachkraft im Zug — auf dem Wasser zu Hause, seit er geboren ist
 
@@ -28,6 +29,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Bakendorp]] · [[Bakendorp]]
 
 ## Fundstellen
+- [[Inselbuch_Bakenoog#Fischerei]]
 - [[Buch_der_Kreiswehren#Harter Kern]]
 - [[Buch_der_Kreiswehren#Wasserrettungszug]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

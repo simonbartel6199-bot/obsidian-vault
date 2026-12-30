@@ -653,7 +653,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Gerätewart. Seit 2002 dabei, 24 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman"
+   "rolle": "Gerätewart. Seit 2002 dabei, 24 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman; Gerätewart"
   },
   {
    "id": "LU-P-00066",
@@ -683,7 +683,7 @@
    "geburtsjahr": 1975,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kaufmannsladen. Seit 2008 dabei, 18 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman"
+   "rolle": "Kaufmannsladen. Seit 2008 dabei, 18 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman; Kaufmannsladen "
   },
   {
    "id": "LU-P-00069",
@@ -713,7 +713,7 @@
    "geburtsjahr": 1967,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fährbetrieb. Seit 2005 dabei, 21 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman"
+   "rolle": "Fährbetrieb. Seit 2005 dabei, 21 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman; Fährbetrieb"
   },
   {
    "id": "LU-P-00072",
@@ -743,7 +743,7 @@
    "geburtsjahr": 1997,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kellnerin im Fährcafé"
+   "rolle": "Kellnerin im Fährcafé; Kellnerin — lacht viel"
   },
   {
    "id": "LU-P-00075",
@@ -6378,7 +6378,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Ärztin; eine Apotheke — Filiale der Ratsapotheke in Reetum"
+   "rolle": "Ärztin; Ärztin — hat die einzige Praxis der Insel"
   },
   {
    "id": "LU-P-00650",
@@ -6963,7 +6963,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pensionswirtin"
+   "rolle": "Pensionswirtin — renoviert im Winter"
   },
   {
    "id": "LU-P-00713",
@@ -7223,7 +7223,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Helfer"
+   "rolle": "Gonne Nissen (52); Helfer"
   },
   {
    "id": "LU-P-00739",
@@ -7353,7 +7353,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Truppführer"
+   "rolle": "Truppführer; Fischer — gehören alle drei zum THW"
   },
   {
    "id": "LU-P-00752",
@@ -8600,7 +8600,7 @@
    "geburtsjahr": 1991,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bakendorp"
+   "rolle": "Wasserretterin; Bakendorp"
   },
   {
    "id": "LU-P-00877",
@@ -8610,7 +8610,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bakendorp"
+   "rolle": "Wasserretter; Bakendorp"
   },
   {
    "id": "LU-P-00878",
@@ -10111,7 +10111,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Gabriele Bruhns.md",
    "geburtsjahr": 1969,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzende — sammelt mit dem Verein für die Station"
   },
   {
    "id": "LU-P-01033",
@@ -10120,7 +10121,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Joachim Schacht.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzender — betreut mit ihnen Salzwiesen"
   },
   {
    "id": "LU-P-01034",
@@ -10130,7 +10132,7 @@
    "geburtsjahr": 1987,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pensionswirtin — sie organisiert den Grünkohlabend im Januar"
+   "rolle": "Pensionswirtin — leitet den Feuerwehrverein; Pensionswirtin — sie organisiert den Grünkohlabend im Januar"
   },
   {
    "id": "LU-P-01035",

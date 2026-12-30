@@ -16265,131 +16265,451 @@
   "art": "text"
  },
  {
-  "name": "Dr. Christiane Momsen",
-  "alter": 46,
-  "rolle": "eine Apotheke — Filiale der Ratsapotheke in Reetum",
-  "text": "Christiane Momsen (46), eine Apotheke — Filiale der Ratsapotheke in Reetum, weil sich eine eigenständige bei 700 Einwohnern nicht trüge, mit den Gästen im Sommer aber schon.",
-  "band": "Inselbuch_Bakenoog",
-  "abschnitt": "Was es gibt",
-  "kopf": [
-   "Inselbuch Bakenoog",
-   "II · Bakendorp",
-   "Was es gibt"
-  ],
-  "zeile": 90,
-  "art": "text"
- },
- {
-  "name": "Dr. Christiane Momsen",
-  "alter": 46,
-  "rolle": "Ärztin",
-  "text": "Die einzige auf der Insel. Sie kennt jede Krankengeschichte im Dorf und entscheidet allein, wann der Hubschrauber gerufen wird — eine Entscheidung, die sie im Winter häufiger trifft als ihr lieb ist, weil er dann früher nicht mehr fliegt.",
-  "band": "Inselbuch_Bakenoog",
-  "abschnitt": "VI · Menschen",
-  "kopf": [
-   "Inselbuch Bakenoog",
-   "VI · Menschen"
-  ],
-  "zeile": 202,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Christiane Momsen",
-  "alter": 46,
-  "rolle": "Ärztin",
-  "text": "Christiane Momsen (46), Ärztin. Die einzige auf der Insel.",
-  "band": "Inselbuch_Bakenoog",
-  "abschnitt": "VI · Menschen",
-  "kopf": [
-   "Inselbuch Bakenoog",
-   "VI · Menschen"
-  ],
-  "zeile": 202,
-  "art": "text"
- },
- {
-  "name": "Jes Wollesen",
-  "alter": 49,
-  "rolle": "Vormann",
-  "text": "Einer von zweien, Insulaner in dritter Generation. Während der Wache an Bord, danach zu Hause im Dorf, zweihundert Meter weiter. Sein Vater fuhr auf dem Vorgängerboot.",
-  "band": "Inselbuch_Bakenoog",
-  "abschnitt": "VI · Menschen",
-  "kopf": [
-   "Inselbuch Bakenoog",
-   "VI · Menschen"
-  ],
-  "zeile": 204,
-  "art": "prosa"
- },
- {
-  "name": "Neele Jepsen",
-  "alter": 46,
-  "rolle": "Pensionswirtin",
-  "text": "Zwölf Betten, von Ostern bis Oktober voll, im Winter leer. Sie renoviert dann, macht die Bücher und arbeitet zwei Monate in Norderhavn.",
-  "band": "Inselbuch_Bakenoog",
-  "abschnitt": "VI · Menschen",
-  "kopf": [
-   "Inselbuch Bakenoog",
-   "VI · Menschen"
-  ],
-  "zeile": 206,
-  "art": "prosa"
- },
- {
-  "name": "Ede Sievertsen",
-  "alter": 52,
-  "rolle": "Wehrführer",
-  "text": "Hauptberuflich beim Bauhof — auf einer Insel macht jeder mehrere Dinge. Er kennt das TLF 16/25 seit seiner Jugend und weiß, wo es leckt.",
-  "band": "Inselbuch_Bakenoog",
-  "abschnitt": "VI · Menschen",
-  "kopf": [
-   "Inselbuch Bakenoog",
-   "VI · Menschen"
-  ],
-  "zeile": 208,
-  "art": "prosa"
- },
- {
-  "name": "Pay Bruun",
-  "alter": 63,
-  "rolle": "Fischer",
-  "text": "Einer von zwölf, fährt noch selbst hinaus. Sein Kutter liegt am Hafen, seine Buden gehören ihm noch, sind aber verpachtet.",
-  "band": "Inselbuch_Bakenoog",
-  "abschnitt": "VI · Menschen",
-  "kopf": [
-   "Inselbuch Bakenoog",
-   "VI · Menschen"
-  ],
-  "zeile": 210,
-  "art": "prosa"
- },
- {
   "name": "Gonne Lorentzen",
   "alter": 58,
   "rolle": "Fährmann",
-  "text": "Fährt die Linie nach Norderhavn. **Wie oft, hängt nicht von ihm ab, sondern von der Tide** — der Fahrplan wechselt täglich. Er sagt, er sei der Einzige im Dorf, dem niemand die Schuld gibt, wenn es nicht klappt.",
+  "text": "sagt, er sei der Einzige im Dorf, dem niemand die Schuld gibt, wenn es nicht klappt.",
   "band": "Inselbuch_Bakenoog",
-  "abschnitt": "VI · Menschen",
+  "abschnitt": "Die Fähre",
   "kopf": [
    "Inselbuch Bakenoog",
-   "VI · Menschen"
+   "4 · Infrastruktur und Versorgung",
+   "Die Fähre"
   ],
-  "zeile": 212,
+  "zeile": 113,
+  "art": "prosa"
+ },
+ {
+  "name": "Dr. Christiane Momsen",
+  "alter": 46,
+  "rolle": "Ärztin",
+  "text": "hat die einzige Praxis der Insel, Deichweg 39, und kennt jede Krankengeschichte im Dorf. Sie entscheidet allein, wann der Hubschrauber gerufen wird, im Winter öfter, als ihr lieb ist.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Gesundheit",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "4 · Infrastruktur und Versorgung",
+   "Gesundheit"
+  ],
+  "zeile": 117,
+  "art": "prosa"
+ },
+ {
+  "name": "Dr. Christiane Momsen",
+  "alter": 46,
+  "rolle": "Ärztin — hat die einzige Praxis der Insel",
+  "text": "Christiane Momsen (46), Ärztin — hat die einzige Praxis der Insel, Deichweg 39, und kennt jede Krankengeschichte im Dorf.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Gesundheit",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "4 · Infrastruktur und Versorgung",
+   "Gesundheit"
+  ],
+  "zeile": 117,
+  "art": "text"
+ },
+ {
+  "name": "Verena Dallmann",
+  "alter": 40,
+  "rolle": "Apothekenfiliale",
+  "text": "arbeitet am Deichweg 43. Die Filiale gehört zur Ratsapotheke in Reetum und trägt sich durch die Sommergäste. Im harten Kern der Wehr ist sie die Einzige mit medizinischer Ausbildung.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Gesundheit",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "4 · Infrastruktur und Versorgung",
+   "Gesundheit"
+  ],
+  "zeile": 119,
   "art": "prosa"
  },
  {
   "name": "Tilda Mortensen",
   "alter": 41,
   "rolle": "Schulleiterin",
-  "text": "Zwei kombinierte Klassen, dreißig Kinder, zwei Lehrkräfte unter ihr. Sie unterrichtet selbst mit, weil es sonst nicht aufgeht.",
+  "text": "hat zwei Lehrkräfte und unterrichtet selbst mit, weil es sonst nicht aufgeht.",
   "band": "Inselbuch_Bakenoog",
-  "abschnitt": "VI · Menschen",
+  "abschnitt": "Schule",
   "kopf": [
    "Inselbuch Bakenoog",
-   "VI · Menschen"
+   "4 · Infrastruktur und Versorgung",
+   "Schule"
   ],
-  "zeile": 214,
+  "zeile": 125,
   "art": "prosa"
+ },
+ {
+  "name": "Talke Junge",
+  "alter": 52,
+  "rolle": "Pastorin",
+  "text": "hält sonntags um 9:30 Uhr Gottesdienst in der Kirchgasse 1. Zur Gemeinde gehören rund 550 der 700 Einwohner.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Kirche",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "4 · Infrastruktur und Versorgung",
+   "Kirche"
+  ],
+  "zeile": 135,
+  "art": "prosa"
+ },
+ {
+  "name": "Ede Sievertsen",
+  "alter": 52,
+  "rolle": "Wehrführer",
+  "text": "arbeitet beim Bauhof. Er kennt das TLF 16/25 seit seiner Jugend und weiß, wo es leckt.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 145,
+  "art": "prosa"
+ },
+ {
+  "name": "Carina Rickert",
+  "alter": 37,
+  "rolle": "Stellvertreterin",
+  "text": "führt eine Pension und hat im Winter frei.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 147,
+  "art": "prosa"
+ },
+ {
+  "name": "Christian Boldt",
+  "alter": 48,
+  "rolle": "Gruppenführer",
+  "text": "arbeitet beim Bauhof und kennt die Wege.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 149,
+  "art": "prosa"
+ },
+ {
+  "name": "Georg Ipsen",
+  "alter": 54,
+  "rolle": "Gerätewart",
+  "text": "betreut das TLF 16/25, seit er dreißig ist. Er sagt, es sei besser als sein Ruf.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 151,
+  "art": "prosa"
+ },
+ {
+  "name": "Michaela Klein",
+  "alter": 35,
+  "rolle": "Wasserretterin",
+  "text": "ist mit einem der Seenotretter verheiratet. Die beiden haben nie gleichzeitig Dienst.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Rettungsdienst",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "5 · Gefahrenabwehr",
+   "Rettungsdienst"
+  ],
+  "zeile": 175,
+  "art": "prosa"
+ },
+ {
+  "name": "Robert Wolf",
+  "alter": 52,
+  "rolle": "Wasserretter",
+  "text": "war Fischer und kennt die Strömungen um die Insel besser als jede Seekarte.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Rettungsdienst",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "5 · Gefahrenabwehr",
+   "Rettungsdienst"
+  ],
+  "zeile": 177,
+  "art": "prosa"
+ },
+ {
+  "name": "Jes Wollesen",
+  "alter": 49,
+  "rolle": "Vormann",
+  "text": "ist Insulaner in dritter Generation und wohnt zweihundert Meter vom Kai, Muschelweg 32. Sein Vater fuhr auf dem Vorgängerboot.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Die Seenotretter",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "5 · Gefahrenabwehr",
+   "Die Seenotretter"
+  ],
+  "zeile": 185,
+  "art": "prosa"
+ },
+ {
+  "name": "Markus Kelting",
+  "alter": 44,
+  "rolle": "Vormann",
+  "text": "führt die andere Wache und kam vor zwanzig Jahren von der Handelsschifffahrt zurück. Er und Wollesen sprechen wenig miteinander und verstehen sich trotzdem.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Die Seenotretter",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "5 · Gefahrenabwehr",
+   "Die Seenotretter"
+  ],
+  "zeile": 187,
+  "art": "prosa"
+ },
+ {
+  "name": "Neele Jepsen",
+  "alter": 46,
+  "rolle": "Pensionswirtin — renoviert im Winter",
+  "text": "Neele Jepsen (46), Pensionswirtin — renoviert im Winter, macht die Bücher und arbeitet zwei Monate in Norderhavn.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Tourismus",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "6 · Wovon man lebt",
+   "Tourismus"
+  ],
+  "zeile": 201,
+  "art": "text"
+ },
+ {
+  "name": "Nicole Duwe",
+  "alter": 39,
+  "rolle": "Pensionswirtin — leitet den Feuerwehrverein",
+  "text": "Nicole Duwe (39), Pensionswirtin — leitet den Feuerwehrverein.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Tourismus",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "6 · Wovon man lebt",
+   "Tourismus"
+  ],
+  "zeile": 203,
+  "art": "text"
+ },
+ {
+  "name": "Eva-Kathrin Brandt-Sörensen",
+  "alter": 29,
+  "rolle": "Kellnerin — lacht viel",
+  "text": "Eva-Kathrin Brandt-Sörensen (29), Kellnerin — lacht viel.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Tourismus",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "6 · Wovon man lebt",
+   "Tourismus"
+  ],
+  "zeile": 205,
+  "art": "text"
+ },
+ {
+  "name": "Monika Fock",
+  "alter": 51,
+  "rolle": "Kaufmannsladen — hat das Feuerwehrhaus gegenüber und ist im harten Ker",
+  "text": "Monika Fock (51), Kaufmannsladen — hat das Feuerwehrhaus gegenüber und ist im harten Kern der Wehr.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Handel",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "6 · Wovon man lebt",
+   "Handel"
+  ],
+  "zeile": 212,
+  "art": "text"
+ },
+ {
+  "name": "Pay Bruun",
+  "alter": 63,
+  "rolle": "Fischer",
+  "text": "einer von zwölf, fährt noch selbst hinaus. Seine Buden am Kai hat er verpachtet.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Fischerei",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "6 · Wovon man lebt",
+   "Fischerei"
+  ],
+  "zeile": 219,
+  "art": "prosa"
+ },
+ {
+  "name": "Albert Tross",
+  "alter": 29,
+  "rolle": "Fischer",
+  "text": "fährt mit seinem Vater und ist bei Ostwind an Land.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Fischerei",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "6 · Wovon man lebt",
+   "Fischerei"
+  ],
+  "zeile": 220,
+  "art": "prosa"
+ },
+ {
+  "name": "Peter Clausen",
+  "alter": 41,
+  "rolle": "Gonne Nissen (52)",
+  "text": "und **Sievert Zöllner (44), Fischer** — gehören alle drei zum THW.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Fischerei",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "6 · Wovon man lebt",
+   "Fischerei"
+  ],
+  "zeile": 221,
+  "art": "prosa"
+ },
+ {
+  "name": "Gonne Nissen",
+  "alter": 52,
+  "rolle": "",
+  "text": "Peter Clausen (41), Gonne Nissen (52) und Sievert Zöllner (44), Fischer — gehören alle drei zum THW.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Fischerei",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "6 · Wovon man lebt",
+   "Fischerei"
+  ],
+  "zeile": 221,
+  "art": "text"
+ },
+ {
+  "name": "Sievert Zöllner",
+  "alter": 44,
+  "rolle": "Fischer — gehören alle drei zum THW",
+  "text": "Peter Clausen (41), Gonne Nissen (52) und Sievert Zöllner (44), Fischer — gehören alle drei zum THW.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Fischerei",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "6 · Wovon man lebt",
+   "Fischerei"
+  ],
+  "zeile": 221,
+  "art": "text"
+ },
+ {
+  "name": "Beate Lembke",
+  "alter": 43,
+  "rolle": "Küstenpflege",
+  "text": "kennt jeden Zugang zum Strand.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Inselverwaltung",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "6 · Wovon man lebt",
+   "Inselverwaltung"
+  ],
+  "zeile": 234,
+  "art": "prosa"
+ },
+ {
+  "name": "Sebastian Gronau",
+  "alter": 35,
+  "rolle": "Strandverwaltung",
+  "text": "ist im Sommer draußen und im Winter im Bauhof.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Inselverwaltung",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "6 · Wovon man lebt",
+   "Inselverwaltung"
+  ],
+  "zeile": 236,
+  "art": "prosa"
+ },
+ {
+  "name": "Hartmut Cordts",
+  "alter": 59,
+  "rolle": "Fährbetrieb",
+  "text": "macht die Leinen am Anleger fest und ist deshalb immer am Hafen.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "7 · Menschen"
+  ],
+  "zeile": 244,
+  "art": "prosa"
+ },
+ {
+  "name": "Karl-Peter Lorenzen-Carstensen",
+  "alter": 52,
+  "rolle": "Zimmermann",
+  "text": "hat die neue Bootsbrücke mitgebaut.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "7 · Menschen"
+  ],
+  "zeile": 246,
+  "art": "prosa"
+ },
+ {
+  "name": "Marie-Ann Reimers-Clausen",
+  "alter": 33,
+  "rolle": "Krankenschwester",
+  "text": "pendelt mit der Fähre zum Festland.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "7 · Menschen"
+  ],
+  "zeile": 248,
+  "art": "prosa"
+ },
+ {
+  "name": "Gabriele Bruhns",
+  "alter": 57,
+  "rolle": "Vorsitzende — sammelt mit dem Verein für die Station",
+  "text": "Gabriele Bruhns (57), Vorsitzende — sammelt mit dem Verein für die Station, mit Sammelschiffchen in Läden und Gasthäusern.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "7 · Menschen",
+   "Vereine"
+  ],
+  "zeile": 252,
+  "art": "text"
+ },
+ {
+  "name": "Joachim Schacht",
+  "alter": 52,
+  "rolle": "Vorsitzender — betreut mit ihnen Salzwiesen",
+  "text": "Joachim Schacht (52), Vorsitzender — betreut mit ihnen Salzwiesen, Dünen und Bakenplate und zählt im Frühjahr und Herbst die Vögel.",
+  "band": "Inselbuch_Bakenoog",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Inselbuch Bakenoog",
+   "7 · Menschen",
+   "Vereine"
+  ],
+  "zeile": 254,
+  "art": "text"
  },
  {
   "name": "Frank Oldenburg",

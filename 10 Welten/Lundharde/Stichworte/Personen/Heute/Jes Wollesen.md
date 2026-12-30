@@ -5,11 +5,12 @@ id: LU-P-00079
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00079"]
 alter: 49
-viertel: ["[[Bakendorp]]"]
+viertel: []
 organisation: []
 rolle: "Vormann"
-ort: ["[[Bakendorp]]"]
-ort_art: "Viertel"
+ort: ["Muschelweg 32"]
+ort_art: "Wohnung"
+wohnort: ["Muschelweg 32"]
 quelle: ["Inselbuch_Bakenoog", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,16 +19,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Vormann · Bakendorp
+49 Jahre · Vormann
 
 ## Stichworte
-- Einer von zweien, Insulaner in dritter Generation
-- Während der Wache an Bord, danach zu Hause im Dorf, zweihundert Meter weiter
+- ist Insulaner in dritter Generation und wohnt zweihundert Meter vom Kai, Muschelweg 32
 - Sein Vater fuhr auf dem Vorgängerboot
 
 ## Verbunden mit
-- [[Bakendorp]]
+- [[Muschelweg]]
 
 ## Fundstellen
-- [[Inselbuch_Bakenoog#VI · Menschen]]
+- [[Inselbuch_Bakenoog#Die Seenotretter]]
 - [[Buch_der_Kreiswehren#Die Besatzung]]

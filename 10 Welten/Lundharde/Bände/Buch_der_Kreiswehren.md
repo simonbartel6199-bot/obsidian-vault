@@ -480,7 +480,7 @@ Kirsten-Christa Petersen-Ahlfsen (44), arbeitet in der Pension, kennt jeden Gast
 
 ### Rettungsdienst am Ort
 
-**KTW und NEF** — kein RTW, kein Krankenhaus. Der KTW ist ein **WAS 500 E-RTW VSAV**, elektrisch, Iveco eDaily — auf der Insel reicht die Reichweite, und Diesel muss nicht mit der Fähre kommen. Transport aufs Festland per Luftrettung oder, wenn der Hubschrauber nicht fliegt, **per Boot**.
+**KTW und NEF** — kein RTW, kein Krankenhaus. Der KTW ist ein **WAS 500 E-KTW VSAV**, elektrisch, Iveco eDaily — auf der Insel reicht die Reichweite, und Diesel muss nicht mit der Fähre kommen. Transport aufs Festland per Luftrettung oder, wenn der Hubschrauber nicht fliegt, **per Boot**.
 
 ---
 

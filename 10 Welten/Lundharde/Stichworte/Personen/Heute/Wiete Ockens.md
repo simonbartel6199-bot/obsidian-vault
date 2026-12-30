@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Küsterin: Wiete Ockens (44)
 
 ## Verbunden mit
-- [[Talke Junge]]
+- 
 
 ## Fundstellen
 - [[Gemeindebuch_der_Lundharde#11 · Bakendorp]]

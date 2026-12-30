@@ -25,7 +25,8 @@ Baujahr: um 1770 · Stil: turmlose spätbarocke Backsteinsaalkirche mit Reetdach
 - Der Innenraum: Der Kanzelaltar aus der Bauzeit: Altartisch, darüber die fünfseitige Kanzel, darüber der Schalldeckel mit geschnitzter Volutenkrone, beidseitig zwei gedrehte Säulen
 
 ## Verbunden mit
-- [[Bakendorp]] · [[Leuchtturm Bakenplate (Lundharde)]]
+- [[Bakendorp]] · [[Leuchtturm Bakenplate (Lundharde)]] · [[Kirchgasse]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-27 · Kirche Bakendorp · A]]
+- [[Inselbuch_Bakenoog#Das Dorf]]

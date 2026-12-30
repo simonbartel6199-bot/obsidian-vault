@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Älteste: Sietske Harbers (66)
 
 ## Verbunden mit
-- [[Talke Junge]]
+- 
 
 ## Fundstellen
 - [[Gemeindebuch_der_Lundharde#11 · Bakendorp]]

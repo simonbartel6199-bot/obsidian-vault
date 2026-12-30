@@ -5,11 +5,11 @@ id: LU-P-00596
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00596"]
 alter: 41
-viertel: ["[[Bakendorp]]"]
+viertel: []
 organisation: []
 rolle: "Schulleiterin"
 ort: ["[[Bakendorp]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Inselbuch_Bakenoog", "Gebaeudefuehrer_der_Lundharde", "Schulsystem_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,18 +18,17 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Schulleiterin · Bakendorp
+41 Jahre · Schulleiterin
 
 ## Stichworte
-- Zwei kombinierte Klassen, dreißig Kinder, zwei Lehrkräfte unter ihr
-- Sie unterrichtet selbst mit, weil es sonst nicht aufgeht
+- hat zwei Lehrkräfte und unterrichtet selbst mit, weil es sonst nicht aufgeht
 - Schulleiterin: Tilda Mortensen (41)
 - Zwei kombinierte Klassen (1+2, 3+4), 30 Kinder
 
 ## Verbunden mit
-- [[Bakendorp]] · [[Grundschule Bakendorp]]
+- [[Grundschule Bakendorp]]
 
 ## Fundstellen
-- [[Inselbuch_Bakenoog#VI · Menschen]]
+- [[Inselbuch_Bakenoog#Schule]]
 - [[Gebaeudefuehrer_der_Lundharde#K-28 · Grundschule Bakendorp · C]]
 - [[Schulsystem_der_Lundharde#2 · Die acht Grundschulen]]

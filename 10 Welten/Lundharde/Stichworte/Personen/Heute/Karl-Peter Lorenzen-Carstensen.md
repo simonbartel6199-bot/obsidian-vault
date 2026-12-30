@@ -5,12 +5,12 @@ id: LU-P-00075
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00075"]
 alter: 52
-viertel: []
+viertel: ["[[Bakendorp]]"]
 organisation: ["[[Feuerwehr Bakendorp]]"]
 rolle: "Zimmermann"
 ort: ["[[Bakendorp]]"]
-ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+ort_art: "Viertel"
+quelle: ["Inselbuch_Bakenoog", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Karl-Peter Lorenzen-Carstensen
@@ -18,14 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Zimmermann · Feuerwehr Bakendorp
+52 Jahre · Zimmermann · Bakendorp · Feuerwehr Bakendorp
 
 ## Stichworte
+- hat die neue Bootsbrücke mitgebaut
 - Karl-Peter Lorenzen-Carstensen (52), Zimmermann, baute die neue Bootsbrücke mit
 
 ## Verbunden mit
-- [[Feuerwehr Bakendorp]]
+- [[Bakendorp]] · [[Feuerwehr Bakendorp]]
 
 ## Fundstellen
+- [[Inselbuch_Bakenoog#7 · Menschen]]
 - [[Buch_der_Kreiswehren#Erweiterter Kern]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

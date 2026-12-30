@@ -23,7 +23,9 @@ Baujahr: nach 1962 · Stil: Backstein, dem Dorf angepasst · Standort: Hafengass
 - Eigenes Stationsgebäude mit Liegeplatz für den Kreuzer, direkt am Kai
 
 ## Verbunden mit
-- [[Bakendorp]]
+- [[Bakendorp]] · [[Hafengasse]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-26 · DGzRS-Station Bakendorp · B]]
+- [[Inselbuch_Bakenoog#Der Inselhafen]]
+- [[Inselbuch_Bakenoog#Die Seenotretter]]
