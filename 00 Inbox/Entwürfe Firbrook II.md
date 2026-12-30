@@ -144,7 +144,7 @@ dokumentart: arbeit
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| 4 · Räume im Detail | 134 | Entwurf | *(Entwurf)* |
+| 5 · Hof und Garten | 190 | Entwurf | *(Entwurf)* |
 
 ## Bände/Viertelband_Klosterbrunn.md (1)
 
