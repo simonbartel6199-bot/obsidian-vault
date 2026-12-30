@@ -9,23 +9,26 @@
 <rect x="-0.70" y="-11.50" width="1.40" height="8.35" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.12" /><!-- Weg von der Gartenpforte zur Haustür, 1,4 m -->
 <rect x="-5.10" y="-3.15" width="10.20" height="6.30" fill="#5c5442" stroke="#2a2622" stroke-width="0.3" fill-opacity="0.75"/><!-- Wohnhaus 10,2 x 6,3 m, Steinhaus um 1680 -->
 <path d="M-5.1 0 L5.1 0" stroke="#2a2622" stroke-width="0.1"/><!-- First -->
+<rect x="-3.40" y="-3.75" width="1.80" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.12" /><!-- Erker 1,8 x 0,6 m, Holz -->
+<rect x="-0.70" y="-3.95" width="1.40" height="0.80" fill="#5c5442" stroke="#2a2622" stroke-width="0.12" /><!-- steinernes Vordach über der Haustür 1,4 x 0,8 m -->
 <rect x="-3.10" y="14.70" width="7.10" height="4.10" fill="#5c5442" stroke="#2a2622" stroke-width="0.3" fill-opacity="0.75"/><!-- Scheune 7,1 x 4,1 m, Stein -->
-<rect x="4.00" y="14.90" width="1.00" height="3.70" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.12" /><!-- steinerne Außentreppe zur Scheunenwohnung -->
-<path d="M4 15.21 L5 15.21" stroke="#2a2622" stroke-width="0.05"/>
-<path d="M4 15.52 L5 15.52" stroke="#2a2622" stroke-width="0.05"/>
-<path d="M4 15.83 L5 15.83" stroke="#2a2622" stroke-width="0.05"/>
-<path d="M4 16.13 L5 16.13" stroke="#2a2622" stroke-width="0.05"/>
-<path d="M4 16.44 L5 16.44" stroke="#2a2622" stroke-width="0.05"/>
-<path d="M4 16.75 L5 16.75" stroke="#2a2622" stroke-width="0.05"/>
-<path d="M4 17.06 L5 17.06" stroke="#2a2622" stroke-width="0.05"/>
-<path d="M4 17.37 L5 17.37" stroke="#2a2622" stroke-width="0.05"/>
-<path d="M4 17.68 L5 17.68" stroke="#2a2622" stroke-width="0.05"/>
-<path d="M4 17.98 L5 17.98" stroke="#2a2622" stroke-width="0.05"/>
-<path d="M4 18.29 L5 18.29" stroke="#2a2622" stroke-width="0.05"/>
+<rect x="4.00" y="14.90" width="1.00" height="3.70" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.12" /><!-- steinerne Außentreppe zur Scheunenwohnung, 13 Stufen, oben Podest -->
+<path d="M4 15.14 L5 15.14" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 15.38 L5 15.38" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 15.62 L5 15.62" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 15.87 L5 15.87" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 16.11 L5 16.11" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 16.35 L5 16.35" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 16.59 L5 16.59" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 16.83 L5 16.83" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 17.07 L5 17.07" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 17.32 L5 17.32" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 17.56 L5 17.56" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 17.80 L5 17.80" stroke="#2a2622" stroke-width="0.05"/>
 <rect x="-1.00" y="14.60" width="2.60" height="0.20" fill="#8a1216" stroke="#2a2622" stroke-width="0.05" /><!-- Scheunentor nach Westen zum Hof -->
 <rect x="8.60" y="5.50" width="2.08" height="5.68" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.12" /><!-- Campervan 5,68 x 2,08 m -->
-<path d="M-4 11.5 L-10.5 11.5 L-10.5 15" fill="none" stroke="#cbbfa2" stroke-width="1.0"/><!-- Weg vom Hof zur Sauna -->
-<rect x="-12.00" y="15.00" width="3.00" height="2.40" fill="#5c5442" stroke="#2a2622" stroke-width="0.25" fill-opacity="0.75"/><!-- Sauna 3,0 x 2,4 m, Holz -->
+<path d="M-4 11.5 L-8 11.5 L-8 16.1 L-9 16.1" fill="none" stroke="#cbbfa2" stroke-width="1.0"/><!-- Weg vom Hof zur Sauna -->
+<rect x="-12.00" y="15.00" width="3.00" height="2.20" fill="#5c5442" stroke="#2a2622" stroke-width="0.25" fill-opacity="0.75"/><!-- Saunafass 3,0 x 2,2 m, Holz, Tür nach Norden -->
 <path d="M7.5 14.7 L7.5 28.5" stroke="#cbbfa2" stroke-width="1.2"/><!-- Weg zum Holzgatter der Weide -->
 <rect x="13.50" y="15.00" width="6.00" height="6.00" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.45" stroke-dasharray="0.4 0.2"/><!-- Auslauf der Hühner 6 x 6 m -->
 <rect x="17.20" y="15.40" width="1.90" height="1.50" fill="#5c5442" stroke="#2a2622" stroke-width="0.2" fill-opacity="0.75"/><!-- Hühnerstall 1,9 x 1,5 m, Holz -->

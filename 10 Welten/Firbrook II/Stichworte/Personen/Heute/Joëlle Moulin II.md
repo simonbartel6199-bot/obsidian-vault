@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mutter von Josefine Moulin ([[Vollprofil_Josefine_Moulin II#V · Herkunft und Familie|Vollprofil, Kapitel V]])
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Gavin Hartley II|Gavin Hartley]] · [[Josefine Moulin II|Josefine Moulin]]
+- [[Unterstadt II|Unterstadt]] · [[Gavin Hartley II|Gavin Hartley]] · [[Josefine Moulin II|Josefine Moulin]] · [[Seumas Urquhart II|Seumas Urquhart]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Steinhäuser im Wohngebiet|Buch_der_Menschen_Firbrook › Steinhäuser im Wohngebiet]]

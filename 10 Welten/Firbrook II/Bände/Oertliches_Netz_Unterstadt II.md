@@ -63,6 +63,7 @@ dokumentart: kanon
 | Clodagh Brunel → Gavin Hartley | bringt ihre Klassen zu ihm ins Hallenbad |
 | Imke Rowlands → Gavin Hartley | bringt die Kinder der Kita im Osten zu ihm ins Bad |
 | Josefine Moulin ↔ Joëlle Moulin | Tochter und Mutter; wohnen zusammen im Haselweg 12 |
+| Joëlle Moulin ↔ Seumas Urquhart | ein paar seiner Schafe stehen den Sommer über auf ihrer Weide am Haselweg 12 |
 | Joëlle Moulin ↔ Gavin Hartley | arbeiten beide im Hallenbad, sie in der Sauna, er am Becken |
 
 ### 2.4 · Gehöfte und Hofblöcke

@@ -1259,7 +1259,7 @@ Ketelsen schmiedet, Volkmann näht das Leder dazu, Steiner bringt beiden samstag
 
 *die Gehöfte hinter Trockenmauern mit Weiden, Schafweiden, Streuobst und Hofläden am Rand des Viertels*
 
-**Seumas Urquhart (77), Schäfer** — hält die älteste Herde der Unterstadt und ist ein Nachfahre von Gregor Urquhart, dem Säumer, der 1848 vor dem Burgtor starb. Treibt die Schafe im Herbst durch die Wohnstraßen auf die Winterweide und hält dabei den Verkehr auf, so lange er will.
+**Seumas Urquhart (77), Schäfer** — hält die älteste Herde der Unterstadt und ist ein Nachfahre von Gregor Urquhart, dem Säumer, der 1848 vor dem Burgtor starb. Treibt die Schafe im Herbst durch die Wohnstraßen auf die Winterweide und hält dabei den Verkehr auf, so lange er will. Ein paar Tiere stehen den Sommer über auf der Weide von Josefine und Joëlle Moulin im Haselweg.
 
 **Morag Hamilton (63), Hofladen Hamilton** — hält Schafe auf den Weiden hinter dem Haus und verkauft Lammfleisch, Wolle, Strickzeug und Eier in einer Scheune mit einer Kasse des Vertrauens. Hat noch nie einen Fehlbetrag gezählt, sagt sie, und zählt deshalb nicht mehr. Im Advent mit einem Stand auf dem Weihnachtsmarkt und auf dem Adventsmarkt auf der Festwiese.
 

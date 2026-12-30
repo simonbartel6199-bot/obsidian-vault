@@ -23,11 +23,12 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hält die älteste Herde der Unterstadt und ist ein Nachfahre von Gregor Urquhart, dem Säumer, der 1848 vor dem Burgtor starb
 - Treibt die Schafe im Herbst durch die Wohnstraßen auf die Winterweide und hält dabei den Verkehr auf, so lange er will
+- Ein paar Tiere stehen den Sommer über auf der Weide von Josefine und Joëlle Moulin im Haselweg
 - Unterstadt
 - die älteste Schafherde der Stadt
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Finlay Hamilton II|Finlay Hamilton]] · [[Gregor Urquhart II|Gregor Urquhart]]
+- [[Unterstadt II|Unterstadt]] · [[Finlay Hamilton II|Finlay Hamilton]] · [[Joëlle Moulin II|Joëlle Moulin]] · [[Gregor Urquhart II|Gregor Urquhart]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gehöfte und Hofblöcke|Buch_der_Menschen_Firbrook › Gehöfte und Hofblöcke]]

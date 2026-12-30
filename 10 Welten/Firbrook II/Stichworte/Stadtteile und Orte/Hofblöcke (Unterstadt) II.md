@@ -44,3 +44,5 @@ Am Rand die Hofblöcke mit Weiden, Schafweiden und Streuobst.
 - [[Viertelband_Kirchacker II|Viertelband_Kirchacker]]
   - [[Viertelband_Kirchacker II#Die Bebauung|Viertelband_Kirchacker › Die Bebauung]]
   - [[Viertelband_Kirchacker II#Wer hier arbeitet|Viertelband_Kirchacker › Wer hier arbeitet]]
+- [[Vollprofil_Josefine_Moulin II|Vollprofil_Josefine_Moulin]]
+  - [[Vollprofil_Josefine_Moulin II#VI · Wohnen|Vollprofil_Josefine_Moulin › VI · Wohnen]]
