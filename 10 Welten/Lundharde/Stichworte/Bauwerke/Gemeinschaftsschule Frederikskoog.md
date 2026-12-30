@@ -8,6 +8,7 @@ nummer: K-35
 stufe: "B"
 zeit: "frühes 20. Jahrhundert"
 stil: "Treppengiebel, holländische Moppen, Sandsteingiebel"
+adresse: "Freiheitsstraße 6"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: frühes 20. Jahrhundert · Stil: Treppengiebel, holländische Moppen, Sandsteingiebel · Standort: Frederikskoog
+Baujahr: frühes 20. Jahrhundert · Stil: Treppengiebel, holländische Moppen, Sandsteingiebel · Standort: Frederikskoog · Adresse: Freiheitsstraße 6
 
 ## Stichworte
 - Bis Klasse zehn, inklusiv nur an der benachbarten Grundschule

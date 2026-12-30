@@ -8,6 +8,7 @@ nummer: K-33
 stufe: "B"
 zeit: "18. Jahrhundert als Kaufmannshaus"
 stil: "Treppengiebel, holländische Moppen, Sandsteingiebel"
+adresse: "Marktplatz 20"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: 18. Jahrhundert als Kaufmannshaus · Stil: Treppengiebel, holländische Moppen, Sandsteingiebel · Standort: Markt, Frederikskoog
+Baujahr: 18. Jahrhundert als Kaufmannshaus · Stil: Treppengiebel, holländische Moppen, Sandsteingiebel · Standort: Markt, Frederikskoog · Adresse: Marktplatz 20
 
 ## Stichworte
 - Beherbergt neben der Gemeindeverwaltung auch den Polizeiposten, geteilt genutzt

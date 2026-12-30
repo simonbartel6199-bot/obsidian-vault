@@ -7,6 +7,7 @@ liegt_in: "[[Frederikskoog]]"
 nummer: K-32
 stufe: "C"
 zeit: "Giebelhaus holländischer Prägung, Umbau zum Pflegeheim"
+adresse: "Prinzenstraße 49"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -15,7 +16,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: Giebelhaus holländischer Prägung, Umbau zum Pflegeheim · Standort: Frederikskoog, Innendorf, Prinzenstraße
+Baujahr: Giebelhaus holländischer Prägung, Umbau zum Pflegeheim · Standort: Frederikskoog, Innendorf, Prinzenstraße · Adresse: Prinzenstraße 49
 
 ## Stichworte
 - Ehemaliges Giebelhaus, Schmalseite zur Straße wie alle Nachbarhäuser

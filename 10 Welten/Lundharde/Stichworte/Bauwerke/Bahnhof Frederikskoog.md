@@ -8,6 +8,7 @@ nummer: K-16
 stufe: "B"
 zeit: "um 1900"
 stil: "Backstein-Bahnhofsgebäude"
+adresse: "Westersielzug 49"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: um 1900 · Stil: Backstein-Bahnhofsgebäude · Standort: Südwestrand, Frederikskoog
+Baujahr: um 1900 · Stil: Backstein-Bahnhofsgebäude · Standort: Südwestrand, Frederikskoog · Adresse: Westersielzug 49
 
 ## Stichworte
 - Endpunkt beider Bahnlinien des Kreises

@@ -8,6 +8,7 @@ nummer: K-13
 stufe: "A"
 zeit: "1687, mit dem Ort selbst"
 stil: "niederländisches Kaufmannshaus"
+adresse: "Prinzenstraße 28"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: 1687, mit dem Ort selbst · Stil: niederländisches Kaufmannshaus · Standort: Prinzenstraße, Frederikskoog
+Baujahr: 1687, mit dem Ort selbst · Stil: niederländisches Kaufmannshaus · Standort: Prinzenstraße, Frederikskoog · Adresse: Prinzenstraße 28
 
 ## Stichworte
 - Er folgt derselben Bauweise wie die Nachbarhäuser — von außen ein Kaufmannshaus wie jedes andere am Ort, absichtlich, weil die Mennoniten sich nicht durch ein auffälliges Gotteshaus hervortun wollten

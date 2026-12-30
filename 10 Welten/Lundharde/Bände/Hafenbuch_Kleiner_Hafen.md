@@ -5,7 +5,7 @@ dokumentart: kanon
 
 Der **Binnenhafen des Kreises**, nordöstlich von Frederikskoog. Kein eigener Ort, sondern eine Anlage der Gemeinde.
 
-Plan: [[10 Welten/Lundharde/Plaene/Orte/KleinerHafen_Plan.svg|KleinerHafen Plan]]
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Frederikskoog.svg|Gesamtkarte, Ausschnitt Frederikskoog]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/KleinerHafen_Plan.svg|KleinerHafen Plan]]
 
 ---
 

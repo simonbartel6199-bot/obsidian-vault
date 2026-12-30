@@ -2981,7 +2981,7 @@ Ein **Saal**, kein Seitenschiff, **Empore im Westen**, kleiner Turm mit Glocke.
 
 ### K-13 · Mennonitenhaus · **A**
 
-*Baujahr: 1687, mit dem Ort selbst · Stil: niederländisches Kaufmannshaus · Standort: Prinzenstraße, Frederikskoog*
+*Baujahr: 1687, mit dem Ort selbst · Stil: niederländisches Kaufmannshaus · Standort: Prinzenstraße, Frederikskoog · Adresse: Prinzenstraße 28*
 
 **Er folgt derselben Bauweise wie die Nachbarhäuser** — von außen ein Kaufmannshaus wie jedes andere am Ort, **absichtlich**, weil die Mennoniten sich nicht durch ein auffälliges Gotteshaus hervortun wollten.
 
@@ -3009,7 +3009,7 @@ Dahinter das **Gemeindearchiv mit den Kirchenbüchern seit 1687** — lückenlos
 
 ### K-14 · Alte Waage · **B**
 
-*Baujahr: 17. Jahrhundert, solange Frederikskoog Zollfreiheit hatte · Stil: Backstein-Kaufmannsbau · Standort: am Markt, Frederikskoog*
+*Baujahr: 17. Jahrhundert, solange Frederikskoog Zollfreiheit hatte · Stil: Backstein-Kaufmannsbau · Standort: am Markt, Frederikskoog · Adresse: Marktplatz 1*
 
 #### Grundriss und Maße
 
@@ -3034,7 +3034,7 @@ Dahinter das **Gemeindearchiv mit den Kirchenbüchern seit 1687** — lückenlos
 
 ### K-15 · Kirche Frederikskoog · **B**
 
-*Baujahr: Ende 19. Jahrhundert (Neugotik) · Stil: schlichte Backsteingotik · Standort: am Markt, Frederikskoog*
+*Baujahr: Ende 19. Jahrhundert (Neugotik) · Stil: schlichte Backsteingotik · Standort: am Markt, Frederikskoog · Adresse: Marktplatz 13*
 
 **Lutherisch** — die kleinere Gemeinde neben den Mennoniten.
 
@@ -3058,7 +3058,7 @@ Saal mit flacher Decke · **Westempore mit Orgel** · Sakristei am Chor.
 
 ### K-16 · Bahnhof Frederikskoog · **B**
 
-*Baujahr: um 1900 · Stil: Backstein-Bahnhofsgebäude · Standort: Südwestrand, Frederikskoog*
+*Baujahr: um 1900 · Stil: Backstein-Bahnhofsgebäude · Standort: Südwestrand, Frederikskoog · Adresse: Westersielzug 49*
 
 **Endpunkt beider Bahnlinien des Kreises.**
 
@@ -3080,7 +3080,7 @@ Wartehalle · Fahrkartenschalter · kleines Diensträumchen.
 
 ### K-17 · Feuerwache Frederikskoog · **B**
 
-*Baujahr: 20. Jahrhundert · Stil: Zweckbau · Standort: an der Ostergracht, Frederikskoog*
+*Baujahr: 20. Jahrhundert · Stil: Zweckbau · Standort: an der Ostergracht, Frederikskoog · Adresse: Ostergracht 181*
 
 #### Grundriss und Maße
 
@@ -3233,7 +3233,7 @@ Reihen kleiner Feldstein- und Backsteinhäuser mit Schieferdächern, giebelstän
 
 ### K-32 · Seniorenheim Koogblick · **C**
 
-*Baujahr: Giebelhaus holländischer Prägung, Umbau zum Pflegeheim · Standort: Frederikskoog, Innendorf, Prinzenstraße*
+*Baujahr: Giebelhaus holländischer Prägung, Umbau zum Pflegeheim · Standort: Frederikskoog, Innendorf, Prinzenstraße · Adresse: Prinzenstraße 49*
 
 Ehemaliges Giebelhaus, Schmalseite zur Straße wie alle Nachbarhäuser. **50 Plätze.**
 
@@ -3241,7 +3241,7 @@ Ehemaliges Giebelhaus, Schmalseite zur Straße wie alle Nachbarhäuser. **50 Pl�
 
 ### K-33 · Rathaus Frederikskoog · **B**
 
-*Baujahr: 18. Jahrhundert als Kaufmannshaus · Stil: Treppengiebel, holländische Moppen, Sandsteingiebel · Standort: Markt, Frederikskoog*
+*Baujahr: 18. Jahrhundert als Kaufmannshaus · Stil: Treppengiebel, holländische Moppen, Sandsteingiebel · Standort: Markt, Frederikskoog · Adresse: Marktplatz 20*
 
 Beherbergt neben der Gemeindeverwaltung auch den **Polizeiposten**, geteilt genutzt.
 
@@ -3256,7 +3256,7 @@ Schmales, hohes Treppengiebelhaus aus holländischen Moppen, der fertige Sandste
 
 ### K-34 · Grundschule Frederikskoog · **C**
 
-*Baujahr: 19. Jahrhundert · Stil: Treppengiebel, holländische Moppen · Standort: Frederikskoog*
+*Baujahr: 19. Jahrhundert · Stil: Treppengiebel, holländische Moppen · Standort: Frederikskoog · Adresse: Freiheitsstraße 2*
 
 - Schmales Treppengiebelhaus, kleiner als die Kaufmannshäuser am Markt
 - Sandsteingewände um die Fenster, wie ortsüblich
@@ -3265,7 +3265,7 @@ Schmales, hohes Treppengiebelhaus aus holländischen Moppen, der fertige Sandste
 
 ### K-35 · Gemeinschaftsschule Frederikskoog · **B**
 
-*Baujahr: frühes 20. Jahrhundert · Stil: Treppengiebel, holländische Moppen, Sandsteingiebel · Standort: Frederikskoog*
+*Baujahr: frühes 20. Jahrhundert · Stil: Treppengiebel, holländische Moppen, Sandsteingiebel · Standort: Frederikskoog · Adresse: Freiheitsstraße 6*
 
 Bis Klasse zehn, inklusiv nur an der benachbarten Grundschule.
 
@@ -3333,7 +3333,7 @@ Eigenes Hafenbuch: [[Hafenbuch_Norderhavn|Hafenbuch Norderhavn]].
 
 ### K-42 · Yachthafen Frederikskoog · **C**
 
-*Standort: nordwestlich des Ortsrasters am Seeufer, am Ende der Fährlinie*
+*Standort: östlich des Ortsrasters an der Lehne, am Ende der Fährlinie · Adresse: Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)*
 
 - **Zwei Stege** für Sportboote, Liegeplätze für Segelverein und Yachtclub
 - **Ausgebaut für Gastlieger**, anders als in Sandhörn
@@ -3344,7 +3344,7 @@ Eigenes Hafenbuch: [[Hafenbuch_Norderhavn|Hafenbuch Norderhavn]].
 
 ### K-43 · Kleiner Hafen · **—**
 
-*Standort: an der Lehne, nordöstlich von Frederikskoog*
+*Standort: an der Lehne, nordöstlich von Frederikskoog · Adresse: Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)*
 
 Eigenes Hafenbuch: [[Hafenbuch_Kleiner_Hafen|Hafenbuch Kleiner Hafen]].
 
@@ -3368,7 +3368,7 @@ Zuhause von **Daniel Rickmers**, mit der Garage, in der Walls of Seven probt.
 
 ### K-46 · Wohnung Lindqvist · **C**
 
-*Standort: im historischen Grachtenraster von Frederikskoog*
+*Standort: im historischen Grachtenraster von Frederikskoog · Adresse: Westergracht 245*
 
 Zuhause von **Tabea Lindqvist**; der GAMO Back-Master als Verkaufswagen steht meist woanders.
 

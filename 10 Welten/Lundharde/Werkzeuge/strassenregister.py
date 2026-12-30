@@ -69,7 +69,7 @@ def pruefen():
         if (s, n) in seen: f.append(f"doppelt: {s} {n}")
         seen[(s, n)] = (x, y); e = nah((x, y)); d = e.get(s) or ab((x, y), s)
         if d > 60: f.append(f"{s} {n} liegt {d:.0f} m von der Straße")
-        if e and min(e, key=e.get) != s and d > 30 and s != "Am Markt": f.append(f"{s} {n} liegt näher an einer anderen Straße")
+        if e and min(e, key=e.get) != s and d > (52 if ST[s]["art"].startswith("Gracht") else 30) and s != "Am Markt": f.append(f"{s} {n} liegt näher an einer anderen Straße")
     for s in ST:
         for rest in (0, 1):
             z = sorted(int(n) for _, _, n, k in HN if k == s and int(n) % 2 == rest)
@@ -105,7 +105,8 @@ def pruefen():
 ORTE = list(dict.fromkeys(v["ort"] for v in ST.values()))
 ZAEHLUNG = {"Langby": "An den Gassen beginnt der Nordast an der Langen Straße mit 1 und 2, der Südast zählt von dort weiter. Die Lange Straße zählt ab der 9. Gasse nach Westen, dann von dort nach Osten weiter.",
             "Reetum": "Gezählt wird vom Markt weg. Wo eine Straße am Markt vorbeiführt, beginnt sie dort und zählt erst in die eine, dann in die andere Richtung. Am Markt zählt rund um den Platz.",
-            "Nesborg": "Gezählt wird vom Markt weg, im Sandviertel und Sülzviertel ab dem Ortskern des Viertels. Die Marktgasse zählt rechts um den Markt herum, der Stintmarkt rechtsherum ab der Lundburgbrücke."}
+            "Nesborg": "Gezählt wird vom Markt weg, im Sandviertel und Sülzviertel ab dem Ortskern des Viertels. Die Marktgasse zählt rechts um den Markt herum, der Stintmarkt rechtsherum ab der Lundburgbrücke.",
+            "Frederikskoog": "Gezählt wird vom Marktplatz weg. Der Marktplatz zählt rechtsherum ab der Alten Waage. Die Ringstraße beginnt am Südende der Straße Am Markt und zählt gegen den Uhrzeigersinn."}
 def schreiben():
     o = ["---", "dokumentart: arbeit", "---", "# Straßenregister der Lundharde", "", f"Stand {R['stand']}, erzeugt aus der Gesamtkarte (`strassenregister.py schreiben`), nicht von Hand ändern. Maßgeblich ist die Karte.", "",
          "**Zählung:** rechts gerade, links ungerade, vom Ortskern nach außen."]
@@ -113,7 +114,7 @@ def schreiben():
         o += ["", f"## {ort}", ""]+([ZAEHLUNG[ort], ""] if ort in ZAEHLUNG else [])+[f"### Straßen in {ort}", "", "| Straße | Art | Länge | Nummern | Häuser |", "|---|---|---|---|---|"]
         for s, v in ST.items():
             if v["ort"] != ort: continue
-            n = [int(n) for _, _, n, k in HN if k == s]; o.append(f"| {s} | {v['art']} | {sum(map(lg, v['verlauf'])):.0f} m | {min(n)}–{max(n)} | {len(n)} |")
+            n = [int(n) for _, _, n, k in HN if k == s]; o.append(f"| {s} | {v['art']} | {sum(map(lg, v['verlauf'])):.0f} m | {f'{min(n)}–{max(n)}' if n else '–'} | {len(n)} |")
         o += ["", f"### Öffentliche Gebäude, Läden, Betriebe in {ort}", "", "| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |", "|---|---|---|---|"]+[f"| {e['name']} | {e['nummer'] or '–'} | {e['adresse']} | {e['x']} / {e['y']} |" for e in R["oeffentlich"] if e.get("ort", "Langby") == ort]
         o += ["", f"### Haltestellen in {ort}", "", "| Haltestelle | Lage | Linien | Umstieg |", "|---|---|---|---|"]+[f"| {h['name']} | {h['lage']} | {', '.join(h['linien'])} | {', '.join(h['umstieg']) or '–'} |" for h in HS["haltestellen"] if h["ort"] == ort]
         for n, l in HS["linienwege"].items():

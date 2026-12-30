@@ -374,3 +374,97 @@ Gezählt wird vom Markt weg, im Sandviertel und Sülzviertel ab dem Ortskern des
 **Nesborg, Stadtlinie 3:** Fähranleger – Kurpark – Markt – Große Bäckerstraße – St. Laurentius – Am Sande – Ostwall – Friedhof – Arena
 
 **Nesborg, Stadtlinie 4:** Bahnhof – St. Marien – Große Bäckerstraße – Herrenbrücke – Am Sande – St. Katharinen – Wallstraße – Papenstraße – Ostwall
+
+## Frederikskoog
+
+Gezählt wird vom Marktplatz weg. Der Marktplatz zählt rechtsherum ab der Alten Waage. Die Ringstraße beginnt am Südende der Straße Am Markt und zählt gegen den Uhrzeigersinn.
+
+### Straßen in Frederikskoog
+
+| Straße | Art | Länge | Nummern | Häuser |
+|---|---|---|---|---|
+| Am Markt (Frederikskoog) | Hauptstraße, Klinker im Fischgrät | 2878 m | 1–255 | 224 |
+| Prinzenstraße | Hauptstraße, Klinker im Fischgrät | 2474 m | 1–220 | 213 |
+| Westersielzug | Straße am Sielzug, zwei Fahrbahnen, Klinker im Fischgrät | 2286 m | 1–74 | 67 |
+| Ostersielzug | Straße am Sielzug, zwei Fahrbahnen, Klinker im Fischgrät | 1160 m | 1–94 | 93 |
+| Am Binnenhafen | Hauptstraße, Klinker im Fischgrät | 1991 m | 1–138 | 106 |
+| Westergracht | Gracht mit zwei Uferstraßen, Klinker im Fischgrät | 2501 m | 1–339 | 328 |
+| Ostergracht | Gracht mit zwei Uferstraßen, Klinker im Fischgrät | 2175 m | 1–283 | 237 |
+| Kooggasse | Gasse, Klinker im Fischgrät | 1344 m | 1–40 | 29 |
+| Marschstraße | Nebenstraße, Klinker im Fischgrät | 1504 m | 2–14 | 7 |
+| Webergasse | Gasse, Klinker im Fischgrät | 1640 m | 1–34 | 22 |
+| Mennonitenstraße | Nebenstraße, Klinker im Fischgrät | 1832 m | 1–37 | 28 |
+| Flüchtlingsgasse | Gasse, Klinker im Fischgrät | 2051 m | 1–94 | 86 |
+| Tulpenstraße | Nebenstraße, Klinker im Fischgrät | 2399 m | 1–139 | 127 |
+| Hollandgasse | Gasse, Klinker im Fischgrät | 2711 m | 1–153 | 128 |
+| Freiheitsstraße | Nebenstraße, Klinker im Fischgrät | 2970 m | 1–177 | 150 |
+| Fischergasse | Gasse, Klinker im Fischgrät | 2257 m | 1–110 | 94 |
+| Kanalstraße | Nebenstraße, Klinker im Fischgrät | 1960 m | 1–119 | 86 |
+| Waagegasse | Gasse, Klinker im Fischgrät | 1429 m | 1–53 | 34 |
+| Herzogstraße | Nebenstraße, Klinker im Fischgrät | 786 m | 1–13 | 7 |
+| Polderstraße | Nebenstraße, Klinker im Fischgrät | 560 m | 1–34 | 30 |
+| Moppengasse | Gasse, Klinker im Fischgrät | 462 m | 1–18 | 14 |
+| Klinkerweg | Gasse, Klinker im Fischgrät | 438 m | 1–14 | 14 |
+| Ringstraße | Ringstraße, asphaltiert | 9229 m | 2–6 | 3 |
+| Zum Kleinen Hafen | Zufahrtstraße, asphaltiert | 718 m | 2–10 | 5 |
+| Am Yachthafen | Zufahrtstraße, asphaltiert | 428 m | 1–4 | 4 |
+| Landzungenweg | Zufahrtstraße, asphaltiert | 1681 m | – | 0 |
+| Marktplatz | Platz, zur Hälfte Klinker, zur Hälfte Rasen | 413 m | 1–25 | 25 |
+
+### Öffentliche Gebäude, Läden, Betriebe in Frederikskoog
+
+| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |
+|---|---|---|---|
+| Alte Waage | K-14 | Marktplatz 1 | 24269 / 32254 |
+| Kirche Frederikskoog | K-15 | Marktplatz 13 | 24423 / 32246 |
+| Rathaus Frederikskoog | K-33 | Marktplatz 20 | 24365 / 32338 |
+| Bahnhof Frederikskoog | K-16 | Westersielzug 49 | 23421 / 32944 |
+| Mennonitenhaus | K-13 | Prinzenstraße 28 | 24322 / 32459 |
+| Seniorenheim Koogblick | K-32 | Prinzenstraße 49 | 24431 / 32572 |
+| Feuerwache Frederikskoog | K-17 | Ostergracht 181 | 24205 / 33048 |
+| Grundschule Frederikskoog | K-34 | Freiheitsstraße 2 | 24649 / 32210 |
+| Gemeinschaftsschule Frederikskoog | K-35 | Freiheitsstraße 6 | 24660 / 32242 |
+| Kindergarten | – | Tulpenstraße 17 | 23993 / 32732 |
+| Supermarkt | – | Ringstraße 2 | 25001 / 33725 |
+| Bauhof Frederikskoog | – | Ringstraße 4 | 23032 / 33122 |
+| Sportplatz, Vereinsheim SV Frederikskoog | – | Ringstraße 6 | 23483 / 33514 |
+| Hafenmeisterei des Yachthafens | K-42 | Am Yachthafen 1 | 25404 / 31925 |
+| Sanitärgebäude | K-42 | Am Yachthafen 2 | 25374 / 32000 |
+| Bootsverleih | – | Am Yachthafen 3 | 25466 / 32195 |
+| Rettungsquad, Container | – | Am Yachthafen 4 | 25412 / 32160 |
+| Fischhalle mit Eismaschine | K-43 | Zum Kleinen Hafen 2 | 25289 / 31223 |
+| Lagerhalle Stückgut 2 | K-43 | Zum Kleinen Hafen 4 | 25329 / 31118 |
+| Lagerhalle Stückgut 1 | K-43 | Zum Kleinen Hafen 6 | 25329 / 31008 |
+| Fahrzeugwaage | K-43 | Zum Kleinen Hafen 8 | 25149 / 30953 |
+| Hafenbüro | K-43 | Zum Kleinen Hafen 10 | 25173 / 30783 |
+| Kaffeerösterei Postma | – | Westergracht 45 | 24328 / 31794 |
+| Seglerschneiderei van Dijk | – | Westergracht 101 | 24686 / 31629 |
+| Seifensiederei | – | Westergracht 197 | 23853 / 32081 |
+| Wohnung Lindqvist | K-46 | Westergracht 245 | 23506 / 32242 |
+| Korbmacherei | – | Ostergracht 66 | 24899 / 32725 |
+| Töpferei | – | Ostergracht 143 | 24552 / 32886 |
+| Hausarztpraxis Cornelsen | – | Am Markt (Frederikskoog) 12 | 24181 / 32405 |
+| Zahnarztpraxis | – | Am Markt (Frederikskoog) 179 | 24022 / 32057 |
+| Apotheke | – | Prinzenstraße 26 | 24319 / 32445 |
+| Bonbonkocherei | – | Prinzenstraße 60 | 24444 / 32694 |
+| Goldschmiede | – | Prinzenstraße 76 | 24481 / 32758 |
+| Buchbinderei | – | Prinzenstraße 91 | 24587 / 32888 |
+| Bäckerei Hattendorf | – | Prinzenstraße 120 | 24245 / 32199 |
+| Metzgerei | – | Prinzenstraße 138 | 24164 / 32012 |
+| Schuhmanufaktur Kuiper | – | Prinzenstraße 173 | 24057 / 31848 |
+| Schneiderei | – | Prinzenstraße 185 | 24019 / 31764 |
+| Hausarztpraxis Petersen | – | Mennonitenstraße 18 | 23593 / 32744 |
+
+### Haltestellen in Frederikskoog
+
+| Haltestelle | Lage | Linien | Umstieg |
+|---|---|---|---|
+| Bahnhof | Westersielzug, am Bahnhofsvorplatz | Regiobus Reetum–Frederikskoog, Regiobus Nesborg–Frederikskoog, Bus zum Campingplatz am See | RE 1, RB 1 |
+| Markt | Am Markt, auf Höhe des Marktplatzes | Regiobus Reetum–Frederikskoog, Regiobus Nesborg–Frederikskoog, Bus zum Campingplatz am See | – |
+| Ringstraße Süd | Ringstraße, am Supermarkt | Regiobus Reetum–Frederikskoog, Regiobus Nesborg–Frederikskoog | – |
+| Fähranleger | Am Yachthafen, vor dem Fähranleger | Bus zum Campingplatz am See | Seelinien 2 und 3 |
+| Kleiner Hafen | Ringstraße, Ecke Zum Kleinen Hafen | Bus zum Campingplatz am See | – |
+
+**Frederikskoog, Regiobusse:** Bahnhof – Markt – Ringstraße Süd
+
+**Frederikskoog, Bus zum Campingplatz am See:** Bahnhof – Markt – Fähranleger – Kleiner Hafen

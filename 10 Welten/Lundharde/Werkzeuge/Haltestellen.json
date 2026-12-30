@@ -573,6 +573,71 @@
     "Stadtlinie 4"
    ],
    "umstieg": []
+  },
+  {
+   "ort": "Frederikskoog",
+   "name": "Bahnhof",
+   "lage": "Westersielzug, am Bahnhofsvorplatz",
+   "x": 23405,
+   "y": 32824,
+   "linien": [
+    "Regiobus Reetum–Frederikskoog",
+    "Regiobus Nesborg–Frederikskoog",
+    "Bus zum Campingplatz am See"
+   ],
+   "umstieg": [
+    "RE 1",
+    "RB 1"
+   ]
+  },
+  {
+   "ort": "Frederikskoog",
+   "name": "Markt",
+   "lage": "Am Markt, auf Höhe des Marktplatzes",
+   "x": 24175,
+   "y": 32352,
+   "linien": [
+    "Regiobus Reetum–Frederikskoog",
+    "Regiobus Nesborg–Frederikskoog",
+    "Bus zum Campingplatz am See"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Frederikskoog",
+   "name": "Ringstraße Süd",
+   "lage": "Ringstraße, am Supermarkt",
+   "x": 24966,
+   "y": 33676,
+   "linien": [
+    "Regiobus Reetum–Frederikskoog",
+    "Regiobus Nesborg–Frederikskoog"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Frederikskoog",
+   "name": "Fähranleger",
+   "lage": "Am Yachthafen, vor dem Fähranleger",
+   "x": 25425,
+   "y": 32130,
+   "linien": [
+    "Bus zum Campingplatz am See"
+   ],
+   "umstieg": [
+    "Seelinien 2 und 3"
+   ]
+  },
+  {
+   "ort": "Frederikskoog",
+   "name": "Kleiner Hafen",
+   "lage": "Ringstraße, Ecke Zum Kleinen Hafen",
+   "x": 24900,
+   "y": 31354,
+   "linien": [
+    "Bus zum Campingplatz am See"
+   ],
+   "umstieg": []
   }
  ],
  "linienwege": {
@@ -675,6 +740,17 @@
    "Wallstraße",
    "Papenstraße",
    "Ostwall"
+  ],
+  "Frederikskoog, Regiobusse": [
+   "Bahnhof",
+   "Markt",
+   "Ringstraße Süd"
+  ],
+  "Frederikskoog, Bus zum Campingplatz am See": [
+   "Bahnhof",
+   "Markt",
+   "Fähranleger",
+   "Kleiner Hafen"
   ]
  }
 }

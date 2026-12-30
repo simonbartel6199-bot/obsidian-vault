@@ -8,6 +8,7 @@ nummer: K-15
 stufe: "B"
 zeit: "Ende 19. Jahrhundert (Neugotik)"
 stil: "schlichte Backsteingotik"
+adresse: "Marktplatz 13"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: Ende 19. Jahrhundert (Neugotik) · Stil: schlichte Backsteingotik · Standort: am Markt, Frederikskoog
+Baujahr: Ende 19. Jahrhundert (Neugotik) · Stil: schlichte Backsteingotik · Standort: am Markt, Frederikskoog · Adresse: Marktplatz 13
 
 ## Stichworte
 - Lutherisch — die kleinere Gemeinde neben den Mennoniten

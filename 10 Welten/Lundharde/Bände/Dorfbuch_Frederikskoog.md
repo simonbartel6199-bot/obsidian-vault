@@ -5,7 +5,7 @@ dokumentart: kanon
 
 Der **größte Ort des Kreises nach den beiden Städten** — und der einzige, dessen Anlage von außen kam.
 
-Plan: [[10 Welten/Lundharde/Plaene/Orte/Frederikskoog_Ortsplan.svg|Frederikskoog Ortsplan]]
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Frederikskoog.svg|Gesamtkarte, Ausschnitt Frederikskoog]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Frederikskoog_Ortsplan.svg|Frederikskoog Ortsplan]]
 
 ---
 
@@ -38,7 +38,7 @@ Er ist der **einzige Planort des Kreises neben Nesborg** — und der einzige, de
 
 ### Was drumherum liegt
 
-**Der Kleine Hafen** liegt 1,9 km nordöstlich — der Binnenhafen des Kreises, der der Gemeinde gehört, **rund 250.000 Tonnen Güterumschlag im Jahr** (Getreide aus der Marsch, Baustoffe, Kies, Futtermittel, Dünger). **Der Yachthafen** liegt nordwestlich des Rasters am Seeufer, **90 Liegeplätze**; dort enden die Fährlinien des Sees *(Gebäudeführer K-42)*.
+**Der Kleine Hafen** liegt 1,9 km nordöstlich — der Binnenhafen des Kreises, der der Gemeinde gehört, **rund 250.000 Tonnen Güterumschlag im Jahr** (Getreide aus der Marsch, Baustoffe, Kies, Futtermittel, Dünger). **Der Yachthafen** liegt östlich des Rasters an der Lehne, **90 Liegeplätze**; dort enden die Fährlinien des Sees *(Gebäudeführer K-42)*.
 **Der Campingplatz am See** liegt drei Kilometer nördlich auf der Landzungenspitze.
 
 ### Der Grund für die Größe
@@ -127,6 +127,15 @@ Die Hauptstraßen (Prinzenstraße, Am Binnenhafen, Am Markt, die beiden Grachten
 10. **Kanalstraße**
 11. **Waagegasse** — nach der Alten Waage
 12. **Herzogstraße** — nach Herzog Frederik III., der die Flüchtlinge ins Land holte
+
+Außerhalb des Rasters liegen sechs weitere Straßen:
+
+- **Polderstraße** — im Südosten, von Westen zur Ringstraße
+- **Moppengasse** — im Südosten, von der Polderstraße nach Süden
+- **Klinkerweg** — im Südosten, zwischen Moppengasse und Ringstraße
+- **Zum Kleinen Hafen** — von der Ringstraße in den Kleinen Hafen
+- **Am Yachthafen** — von der Ringstraße zu Yachthafen und Fähranleger
+- **Landzungenweg** — von der Ringstraße nach Norden zum Campingplatz am See
 
 ### Die Häuser
 
