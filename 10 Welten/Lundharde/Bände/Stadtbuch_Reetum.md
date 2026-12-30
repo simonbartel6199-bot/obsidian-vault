@@ -165,7 +165,7 @@ Alle drei Durchlässe wurden im 19. und 20. Jahrhundert durch die Mauer gebroche
 
 ### Bahn
 
-Die Strecke aus dem Süden entlang der Lehne und die nach Nesborg sind eine durchgehende Trasse, die westlich an der Stadt vorbeiläuft. Die Regionalbahn nach Langby zweigt am Bahnhof ab. Es fahren Talent 2 und Twindexx Vario.
+Die Strecke aus dem Süden entlang der Lehne und die nach Nesborg sind eine durchgehende Trasse, die westlich an der Stadt vorbeiläuft. Die Strecke nach Langby zweigt am Bahnhof ab. Personenzüge fahren in den Kopfbahnhof ein und wenden dort. Es fahren Talent 2 und Twindexx Vario.
 
 ### Verkehrsordnung
 
@@ -459,7 +459,7 @@ Die Gemeindefläche umfasst 38 km² und reicht weit über die Ortslage hinaus in
 
 ### Der Bahnhof
 
-**Kopfbahnhof mit sechs Gleisen** unter einer gusseisernen Bahnsteighalle. Alle Personenzüge enden hier: die Strecke aus dem Süden entlang der Lehne, die nach Nesborg und die Regionalbahn nach Langby. Die durchgehende Trasse westlich der Stadt bleibt als **Umgehungsgleis** für den Güterverkehr bestehen; der Personenverkehr zweigt davon ab.
+**Kopfbahnhof mit sechs Gleisen** unter einer gusseisernen Bahnsteighalle. Der Fernverkehr endet hier. RE 1 (Frederikskoog–Nesborg) und RB 1 (Frederikskoog–Langby) halten, wechseln die Richtung und fahren weiter. Die durchgehende Trasse westlich der Stadt bleibt als **Umgehungsgleis** für den Güterverkehr bestehen; der Personenverkehr zweigt davon ab.
 
 Ein erster, schlichter Bau entstand **1867** mit der Kreisbildung. Das heutige **Empfangsgebäude von 1893** liegt quer vor den Gleisen: roter Backstein mit Sandsteingliederung, der Stadtgröße entsprechend zurückhaltend dimensioniert — Mittelhalle mit großem Rundbogenfenster über dem Portal, zwei niedrigere Flügel, an den Ecken schlanke Türmchen mit Kupferhauben, über dem Portal das Stadtwappen in Sandstein.
 
