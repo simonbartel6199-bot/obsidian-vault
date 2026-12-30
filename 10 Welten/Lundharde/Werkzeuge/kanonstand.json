@@ -844,8 +844,13 @@
 "K-39": {
 "art": "bauwerk",
 "f": {
-"gf_bis": "3327",
+"adresse": "Zum Campingplatz 1",
+"baujahre": "Adresse: Zum Campingplatz 1",
+"gf_bis": "3331",
 "gf_von": "3322",
+"hat_adresse": [
+"Zum Campingplatz 1"
+],
 "liegt_in": "[[Lundharde]]",
 "nummer": "K-39",
 "stufe": "—"
@@ -855,8 +860,13 @@
 "K-40": {
 "art": "bauwerk",
 "f": {
-"gf_bis": "3333",
-"gf_von": "3328",
+"adresse": "Landzungenweg 1, Wohnhaus Landzungenweg 3",
+"baujahre": "Adresse: Landzungenweg 1, Wohnhaus Landzungenweg 3",
+"gf_bis": "3341",
+"gf_von": "3332",
+"hat_adresse": [
+"Landzungenweg 1, Wohnhaus Landzungenweg 3"
+],
 "liegt_in": "[[Lundharde]]",
 "nummer": "K-40",
 "stufe": "—"
@@ -866,8 +876,8 @@
 "K-41": {
 "art": "bauwerk",
 "f": {
-"gf_bis": "3339",
-"gf_von": "3334",
+"gf_bis": "3347",
+"gf_von": "3342",
 "liegt_in": [
 "Norderhavn"
 ],
@@ -882,8 +892,8 @@
 "adresse": "Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)",
 "baujahre": "Standort: östlich des Ortsrasters an der Lehne, am Ende der Fährlinie",
 "baustil": "Adresse: Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)",
-"gf_bis": "3350",
-"gf_von": "3340",
+"gf_bis": "3358",
+"gf_von": "3348",
 "hat_adresse": [
 "Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)"
 ],
@@ -901,8 +911,8 @@
 "adresse": "Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)",
 "baujahre": "Standort: an der Lehne, nordöstlich von Frederikskoog",
 "baustil": "Adresse: Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)",
-"gf_bis": "3358",
-"gf_von": "3351",
+"gf_bis": "3366",
+"gf_von": "3359",
 "hat_adresse": [
 "Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)"
 ],
@@ -920,8 +930,8 @@
 "adresse": "Hinterweg 23",
 "baujahre": "Standort: oberer Dorfteil von Sandhörn",
 "baustil": "Adresse: Hinterweg 23",
-"gf_bis": "3366",
-"gf_von": "3359",
+"gf_bis": "3374",
+"gf_von": "3367",
 "hat_adresse": [
 "Hinterweg 23"
 ],
@@ -939,8 +949,8 @@
 "adresse": "2. Gasse 33",
 "baujahre": "Standort: 2. Gasse, Außendorf Langby, an der Bardau",
 "baustil": "Adresse: 2. Gasse 33",
-"gf_bis": "3374",
-"gf_von": "3367",
+"gf_bis": "3382",
+"gf_von": "3375",
 "hat_adresse": [
 "2. Gasse 33"
 ],
@@ -958,8 +968,8 @@
 "adresse": "Westergracht 245",
 "baujahre": "Standort: im historischen Grachtenraster von Frederikskoog",
 "baustil": "Adresse: Westergracht 245",
-"gf_bis": "3382",
-"gf_von": "3375",
+"gf_bis": "3390",
+"gf_von": "3383",
 "hat_adresse": [
 "Westergracht 245"
 ],
@@ -1565,6 +1575,26 @@
 "art": "adresse",
 "f": {},
 "name": "Schloßwerder 1"
+},
+"LU-A-00129": {
+"art": "adresse",
+"f": {},
+"name": "Zum Campingplatz 1"
+},
+"LU-A-00130": {
+"art": "adresse",
+"f": {},
+"name": "Landzungenweg 1"
+},
+"LU-A-00131": {
+"art": "adresse",
+"f": {},
+"name": "Landzungenweg 3"
+},
+"LU-A-00132": {
+"art": "adresse",
+"f": {},
+"name": "Landzungenweg 1, Wohnhaus Landzungenweg 3"
 },
 "LU-F-00001": {
 "art": "fest",

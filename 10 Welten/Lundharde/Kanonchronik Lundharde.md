@@ -6,6 +6,23 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `c052d453` Gesamtkarte der Lundharde: Campingplätze an der Küste und am See 1:1 (#12)
+
+**Orte und Bauwerke** (12)
+
+- Campingplatz am See (Lundharde): adresse – → Landzungenweg 1, Wohnhaus Landzungenweg 3; Baujahre – → Adresse: Landzungenweg 1, Wohnhaus Landzungenweg 3; gf_bis 3333 → 3341; gf_von 3328 → 3332; Adresse – → Landzungenweg 1, Wohnhaus Landzungenweg 3
+- Campingplatz an der Küste (Lundharde): adresse – → Zum Campingplatz 1; Baujahre – → Adresse: Zum Campingplatz 1; gf_bis 3327 → 3331; Adresse – → Zum Campingplatz 1
+- Haus Rickmers (Langby): gf_bis 3374 → 3382; gf_von 3367 → 3375
+- Haus Seifert-Thoms (Sandhörn): gf_bis 3366 → 3374; gf_von 3359 → 3367
+- Kleiner Hafen (Frederikskoog): gf_bis 3358 → 3366; gf_von 3351 → 3359
+- **neu:** Landzungenweg 1 (adresse)
+- **neu:** Landzungenweg 1, Wohnhaus Landzungenweg 3 (adresse)
+- **neu:** Landzungenweg 3 (adresse)
+- Norderhavn (K-41): gf_bis 3339 → 3347; gf_von 3334 → 3342
+- Wohnung Lindqvist (Frederikskoog): gf_bis 3382 → 3390; gf_von 3375 → 3383
+- Yachthafen Frederikskoog: gf_bis 3350 → 3358; gf_von 3340 → 3348
+- **neu:** Zum Campingplatz 1 (adresse)
+
 ## 2026-12-30 · `465f2a5f` Gesamtkarte der Lundharde: Schloßwerder und Fischerwerder 1:1, Reetum-Karte repariert (#11)
 
 **Orte und Bauwerke** (115)
