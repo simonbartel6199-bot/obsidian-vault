@@ -18,7 +18,7 @@ Mennonitenhaus an der Prinzenstraße
 - 85 Mitglieder
 
 ## Verbunden mit
-- [[Frederikskoog]]
+- [[Frederikskoog]] · [[Prinzenstraße]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Die Gemeinde]]

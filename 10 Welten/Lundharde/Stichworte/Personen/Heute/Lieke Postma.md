@@ -5,11 +5,11 @@ id: LU-P-00296
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00296"]
 alter: 28
-viertel: ["[[Frederikskoog]]"]
+viertel: []
 organisation: []
-rolle: "Kaffeerösterin"
+rolle: "Kaffeerösterin — hat in Bremen gelernt und vor drei Jahren eröffnet"
 ort: ["[[Frederikskoog]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Frederikskoog"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,14 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · Kaffeerösterin · Frederikskoog
+28 Jahre · Kaffeerösterin — hat in Bremen gelernt und vor drei Jahren eröffnet
 
 ## Stichworte
-- Hat die Rösterei vor drei Jahren aufgemacht, nachdem sie in Bremen gelernt hat
-- **Der Geruch bei Ostwind ist ihre beste Werbung, und sie weiß es.**
+- Lieke Postma (28), Kaffeerösterin — hat in Bremen gelernt und vor drei Jahren eröffnet
 
 ## Verbunden mit
-- [[Frederikskoog]]
+- 
 
 ## Fundstellen
-- [[Dorfbuch_Frederikskoog#VIII · Menschen]]
+- [[Dorfbuch_Frederikskoog#Das Kleinhandwerk]]

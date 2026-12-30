@@ -21,7 +21,7 @@ Adresse: Zum Campingplatz 1
 - Eigenes Campingbuch: [[Campingbuch_der_Lundharde|Campingbuch der Lundharde]]
 
 ## Verbunden mit
-- [[Lundharde]] · [[Claas Hattendorf]]
+- [[Lundharde]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-39 · Campingplatz an der Küste · —]]

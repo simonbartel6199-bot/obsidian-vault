@@ -5,11 +5,11 @@ id: LU-P-00298
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00298"]
 alter: 36
-viertel: ["[[Frederikskoog]]"]
+viertel: []
 organisation: []
-rolle: "Hafenmeisterin des Yachthafens"
+rolle: "Hafenmeisterin"
 ort: ["[[Frederikskoog]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Frederikskoog"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,15 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-36 Jahre · Hafenmeisterin des Yachthafens · Frederikskoog
+36 Jahre · Hafenmeisterin
 
 ## Stichworte
-- Vergibt Liegeplätze, nimmt die Gebühren, koordiniert die Fährlinien — und ist die Erste, die es merkt, wenn ein Boot nicht zurückkommt
-- Ihr kleiner Turm am Kopf des Stegs überblickt den halben See
-- **Sie ist die einzige Person im Kreis, die Sportboote und Linienverkehr zugleich betreut;** wenn Tide oder Wetter etwas ändern, hängt daran der Fahrplan mehrerer Orte
+- vergibt Liegeplätze, nimmt die Gebühren und koordiniert die Seelinien
+- Von ihrem kleinen Turm am Kopf des Stegs sieht sie den halben See
+- Sie merkt es als Erste, wenn ein Boot nicht zurückkommt
 
 ## Verbunden mit
-- [[Frederikskoog]]
+- 
 
 ## Fundstellen
-- [[Dorfbuch_Frederikskoog#VIII · Menschen]]
+- [[Dorfbuch_Frederikskoog#Yachthafen]]

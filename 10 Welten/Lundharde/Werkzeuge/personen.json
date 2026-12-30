@@ -6026,235 +6026,478 @@
   "art": "zelle"
  },
  {
-  "name": "Brigitte Asmussen",
-  "alter": 52,
-  "rolle": "",
-  "text": "Schulleiterin: Brigitte Asmussen (52).",
+  "name": "Bastiaan Schipper",
+  "alter": 45,
+  "rolle": "der jede Gracht auswendig kennt",
+  "text": "Den Bootsverleih am Anleger führt Bastiaan Schipper (45), der jede Gracht auswendig kennt.",
   "band": "Dorfbuch_Frederikskoog",
-  "abschnitt": "Schulen",
+  "abschnitt": "Yachthafen",
   "kopf": [
    "Dorfbuch Frederikskoog",
-   "V · Infrastruktur und Versorgung",
-   "Schulen"
+   "4 · Infrastruktur und Versorgung",
+   "Yachthafen"
   ],
-  "zeile": 183,
+  "zeile": 142,
   "art": "text"
+ },
+ {
+  "name": "Neeltje Prins",
+  "alter": 36,
+  "rolle": "Hafenmeisterin",
+  "text": "vergibt Liegeplätze, nimmt die Gebühren und koordiniert die Seelinien. Von ihrem kleinen Turm am Kopf des Stegs sieht sie den halben See. Sie merkt es als Erste, wenn ein Boot nicht zurückkommt.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Yachthafen",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "4 · Infrastruktur und Versorgung",
+   "Yachthafen"
+  ],
+  "zeile": 144,
+  "art": "prosa"
+ },
+ {
+  "name": "Brigitte Asmussen",
+  "alter": 52,
+  "rolle": "Schulleiterin",
+  "text": "leitet die Gemeinschaftsschule.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Schule und Kindergarten",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "4 · Infrastruktur und Versorgung",
+   "Schule und Kindergarten"
+  ],
+  "zeile": 150,
+  "art": "prosa"
  },
  {
   "name": "Astrid Cornelsen",
   "alter": 52,
   "rolle": "",
-  "text": "Astrid Cornelsen (52) und Dr.",
+  "text": "Astrid Cornelsen (52) hat ihre Praxis Am Markt 12, Dr.",
   "band": "Dorfbuch_Frederikskoog",
-  "abschnitt": "Gesundheit",
+  "abschnitt": "Gesundheit und Pflege",
   "kopf": [
    "Dorfbuch Frederikskoog",
-   "V · Infrastruktur und Versorgung",
-   "Gesundheit"
+   "4 · Infrastruktur und Versorgung",
+   "Gesundheit und Pflege"
   ],
-  "zeile": 187,
+  "zeile": 154,
   "art": "text"
  },
  {
   "name": "Jörg Petersen",
   "alter": 58,
   "rolle": "",
-  "text": "Jörg Petersen (58) —, ein Zahnarzt, eine eigene Apotheke.",
+  "text": "Jörg Petersen (58) an der Mennonitenstraße 18.",
   "band": "Dorfbuch_Frederikskoog",
-  "abschnitt": "Gesundheit",
+  "abschnitt": "Gesundheit und Pflege",
   "kopf": [
    "Dorfbuch Frederikskoog",
-   "V · Infrastruktur und Versorgung",
-   "Gesundheit"
+   "4 · Infrastruktur und Versorgung",
+   "Gesundheit und Pflege"
   ],
-  "zeile": 187,
+  "zeile": 154,
   "art": "text"
  },
  {
-  "name": "Sander Dijkstra",
-  "alter": 43,
-  "rolle": "Wehrführer",
-  "text": "",
+  "name": "Herbert Janssen",
+  "alter": 60,
+  "rolle": "",
+  "text": "Es wird von Herbert Janssen (60) geleitet.",
   "band": "Dorfbuch_Frederikskoog",
-  "abschnitt": "Die Wehr",
+  "abschnitt": "Gesundheit und Pflege",
   "kopf": [
    "Dorfbuch Frederikskoog",
-   "VI · Feuerwehr und Rettung",
-   "Die Wehr"
+   "4 · Infrastruktur und Versorgung",
+   "Gesundheit und Pflege"
   ],
-  "zeile": 213,
-  "art": "zelle"
+  "zeile": 156,
+  "art": "text"
  },
  {
-  "name": "Femke Mulder",
-  "alter": 35,
-  "rolle": "Stellvertreterin",
-  "text": "",
+  "name": "Tabea Lindqvist",
+  "alter": 25,
+  "rolle": "Buchhändlerin",
+  "text": "verkauft auf dem Markt gebrauchte Bücher aus einem umgebauten Bäckereiwagen in Vert Jade und wohnt an der Westergracht 245 (K-46) *(Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*.",
   "band": "Dorfbuch_Frederikskoog",
-  "abschnitt": "Die Wehr",
+  "abschnitt": "Einkauf und Geld",
   "kopf": [
    "Dorfbuch Frederikskoog",
-   "VI · Feuerwehr und Rettung",
-   "Die Wehr"
+   "4 · Infrastruktur und Versorgung",
+   "Einkauf und Geld"
   ],
-  "zeile": 214,
-  "art": "zelle"
- },
- {
-  "name": "Klaas Hoekstra",
-  "alter": 58,
-  "rolle": "Gerätewart",
-  "text": "",
-  "band": "Dorfbuch_Frederikskoog",
-  "abschnitt": "Die Wehr",
-  "kopf": [
-   "Dorfbuch Frederikskoog",
-   "VI · Feuerwehr und Rettung",
-   "Die Wehr"
-  ],
-  "zeile": 215,
-  "art": "zelle"
- },
- {
-  "name": "Karsten-Uwe Jansen",
-  "alter": 29,
-  "rolle": "Jugendwart",
-  "text": "",
-  "band": "Dorfbuch_Frederikskoog",
-  "abschnitt": "Die Wehr",
-  "kopf": [
-   "Dorfbuch Frederikskoog",
-   "VI · Feuerwehr und Rettung",
-   "Die Wehr"
-  ],
-  "zeile": 216,
-  "art": "zelle"
- },
- {
-  "name": "Claas Hattendorf",
-  "alter": 44,
-  "rolle": "Bäcker",
-  "text": "Fährt den Brotstand nach Nesborg und beliefert den Campingplatz an der Küste. Er ist bei der **Reetumer Wehr**, weil er dort arbeitete, als er eintrat, und nie gewechselt hat.",
-  "band": "Dorfbuch_Frederikskoog",
-  "abschnitt": "VIII · Menschen",
-  "kopf": [
-   "Dorfbuch Frederikskoog",
-   "VIII · Menschen"
-  ],
-  "zeile": 284,
+  "zeile": 162,
   "art": "prosa"
  },
  {
   "name": "Trijntje de Boer",
   "alter": 61,
-  "rolle": "Älteste der Mennonitengemeinde",
-  "text": "Aus eigener Mitte gewählt, ohne Amtstracht und ohne Titel außer diesem. Sie legt Wert darauf, **dass die Gemeinde nichts entscheidet, was nicht alle mittragen.**",
+  "rolle": "Älteste",
+  "text": "trägt keine Amtstracht und keinen anderen Titel. Sie legt Wert darauf, dass die Gemeinde nichts entscheidet, was nicht alle mittragen.",
   "band": "Dorfbuch_Frederikskoog",
-  "abschnitt": "VIII · Menschen",
+  "abschnitt": "Kirchen",
   "kopf": [
    "Dorfbuch Frederikskoog",
-   "VIII · Menschen"
+   "4 · Infrastruktur und Versorgung",
+   "Kirchen"
   ],
-  "zeile": 286,
+  "zeile": 168,
   "art": "prosa"
  },
  {
-  "name": "Willem Kuiper",
-  "alter": 57,
-  "rolle": "Schuhmacher",
-  "text": "Führt die Manufaktur mit acht Leuten in dritter Generation. Maßschuhe, Lieferung bis Hamburg. Er nimmt jedes Jahr einen Lehrling und behält selten einen.",
+  "name": "Marleen Woltering",
+  "alter": 49,
+  "rolle": "Pastorin",
+  "text": "betreut die lutherische Gemeinde am Markt mit rund 2.100 Mitgliedern.",
   "band": "Dorfbuch_Frederikskoog",
-  "abschnitt": "VIII · Menschen",
+  "abschnitt": "Kirchen",
   "kopf": [
    "Dorfbuch Frederikskoog",
-   "VIII · Menschen"
+   "4 · Infrastruktur und Versorgung",
+   "Kirchen"
   ],
-  "zeile": 288,
-  "art": "prosa"
- },
- {
-  "name": "Lieke Postma",
-  "alter": 28,
-  "rolle": "Kaffeerösterin",
-  "text": "Hat die Rösterei vor drei Jahren aufgemacht, nachdem sie in Bremen gelernt hat. **Der Geruch bei Ostwind ist ihre beste Werbung, und sie weiß es.**",
-  "band": "Dorfbuch_Frederikskoog",
-  "abschnitt": "VIII · Menschen",
-  "kopf": [
-   "Dorfbuch Frederikskoog",
-   "VIII · Menschen"
-  ],
-  "zeile": 290,
-  "art": "prosa"
- },
- {
-  "name": "Fenna van Dijk",
-  "alter": 39,
-  "rolle": "Seglerschneiderin",
-  "text": "Persenninge, Segel, Reparaturen. Sie kennt den halben Yachthafen und den ganzen Bootsbestand.",
-  "band": "Dorfbuch_Frederikskoog",
-  "abschnitt": "VIII · Menschen",
-  "kopf": [
-   "Dorfbuch Frederikskoog",
-   "VIII · Menschen"
-  ],
-  "zeile": 292,
-  "art": "prosa"
- },
- {
-  "name": "Neeltje Prins",
-  "alter": 36,
-  "rolle": "Hafenmeisterin des Yachthafens",
-  "text": "Vergibt Liegeplätze, nimmt die Gebühren, koordiniert die Fährlinien — und ist die Erste, die es merkt, wenn ein Boot nicht zurückkommt. Ihr kleiner Turm am Kopf des Stegs überblickt den halben See. **Sie ist die einzige Person im Kreis, die Sportboote und Linienverkehr zugleich betreut;** wenn Tide oder Wetter etwas ändern, hängt daran der Fahrplan mehrerer Orte.",
-  "band": "Dorfbuch_Frederikskoog",
-  "abschnitt": "VIII · Menschen",
-  "kopf": [
-   "Dorfbuch Frederikskoog",
-   "VIII · Menschen"
-  ],
-  "zeile": 294,
-  "art": "prosa"
- },
- {
-  "name": "Egon Westphal",
-  "alter": 62,
-  "rolle": "Hafenmeister des Kleinen Hafens",
-  "text": "Seit dreißig Jahren dabei.",
-  "band": "Dorfbuch_Frederikskoog",
-  "abschnitt": "VIII · Menschen",
-  "kopf": [
-   "Dorfbuch Frederikskoog",
-   "VIII · Menschen"
-  ],
-  "zeile": 296,
-  "art": "prosa"
- },
- {
-  "name": "Joost Dekker",
-  "alter": 34,
-  "rolle": "Kranführer und Schichtleiter",
-  "text": "im Kleinen Hafen. Jüngster dort mit Verantwortung. **Er will Westphals Stelle, wenn der geht, und alle wissen es.**",
-  "band": "Dorfbuch_Frederikskoog",
-  "abschnitt": "VIII · Menschen",
-  "kopf": [
-   "Dorfbuch Frederikskoog",
-   "VIII · Menschen"
-  ],
-  "zeile": 298,
+  "zeile": 170,
   "art": "prosa"
  },
  {
   "name": "Marijke Brouwer",
   "alter": 52,
   "rolle": "Bürgermeisterin",
-  "text": "Führt die Gemeinde und damit auch den Kleinen Hafen. Sie hat die Ringstraße durchgesetzt, gegen einigen Widerstand.",
+  "text": "führt die Gemeinde und damit auch beide Häfen. Sie hat die Ringstraße gegen einigen Widerstand durchgesetzt.",
   "band": "Dorfbuch_Frederikskoog",
-  "abschnitt": "VIII · Menschen",
+  "abschnitt": "Gemeinde und Polizei",
   "kopf": [
    "Dorfbuch Frederikskoog",
-   "VIII · Menschen"
+   "4 · Infrastruktur und Versorgung",
+   "Gemeinde und Polizei"
   ],
-  "zeile": 300,
+  "zeile": 176,
   "art": "prosa"
+ },
+ {
+  "name": "Alrun Harders",
+  "alter": 41,
+  "rolle": "Leiterin des Polizeipostens",
+  "text": "ist auch für Osterlund die nächste Ansprechpartnerin.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Gemeinde und Polizei",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "4 · Infrastruktur und Versorgung",
+   "Gemeinde und Polizei"
+  ],
+  "zeile": 178,
+  "art": "prosa"
+ },
+ {
+  "name": "Sander Dijkstra",
+  "alter": 43,
+  "rolle": "Wehrführer",
+  "text": "arbeitet beim Bauhof und ist tagsüber als Erster los.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 188,
+  "art": "prosa"
+ },
+ {
+  "name": "Femke Mulder",
+  "alter": 35,
+  "rolle": "Stellvertreterin",
+  "text": "ist Maschinistin auf dem Wechsellader und arbeitet im Kleinen Hafen.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 190,
+  "art": "prosa"
+ },
+ {
+  "name": "Klaas Hoekstra",
+  "alter": 58,
+  "rolle": "Gerätewart",
+  "text": "kennt sieben Abrollbehälter und sechs Rollcontainer auswendig und weiß als Einziger, welcher Schlüssel wo hängt.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 192,
+  "art": "prosa"
+ },
+ {
+  "name": "Karsten-Uwe Jansen",
+  "alter": 29,
+  "rolle": "Jugendwart",
+  "text": "ist zugezogen.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 194,
+  "art": "prosa"
+ },
+ {
+  "name": "Willem Kuiper",
+  "alter": 57,
+  "rolle": "Schuhmacher — führt sie in dritter Generation",
+  "text": "Willem Kuiper (57), Schuhmacher — führt sie in dritter Generation.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Das Kleinhandwerk",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "6 · Wovon man lebt",
+   "Das Kleinhandwerk"
+  ],
+  "zeile": 233,
+  "art": "text"
+ },
+ {
+  "name": "Fenna van Dijk",
+  "alter": 39,
+  "rolle": "Seglerschneiderin — kennt den halben Yachthafen und den ganzen Bootsbe",
+  "text": "Fenna van Dijk (39), Seglerschneiderin — kennt den halben Yachthafen und den ganzen Bootsbestand.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Das Kleinhandwerk",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "6 · Wovon man lebt",
+   "Das Kleinhandwerk"
+  ],
+  "zeile": 234,
+  "art": "text"
+ },
+ {
+  "name": "Lieke Postma",
+  "alter": 28,
+  "rolle": "Kaffeerösterin — hat in Bremen gelernt und vor drei Jahren eröffnet",
+  "text": "Lieke Postma (28), Kaffeerösterin — hat in Bremen gelernt und vor drei Jahren eröffnet.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Das Kleinhandwerk",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "6 · Wovon man lebt",
+   "Das Kleinhandwerk"
+  ],
+  "zeile": 235,
+  "art": "text"
+ },
+ {
+  "name": "Aaltje de Haan",
+  "alter": 38,
+  "rolle": "",
+  "text": "Aaltje de Haan (38) aus der Wehr arbeitet bei ihr.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Das Kleinhandwerk",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "6 · Wovon man lebt",
+   "Das Kleinhandwerk"
+  ],
+  "zeile": 235,
+  "art": "text"
+ },
+ {
+  "name": "Claas Hattendorf",
+  "alter": 44,
+  "rolle": "Bäcker — beliefert beide Campingplätze und fährt montags und donnersta",
+  "text": "Claas Hattendorf (44), Bäcker — beliefert beide Campingplätze und fährt montags und donnerstags mit dem Brotstand nach Nesborg.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Das Kleinhandwerk",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "6 · Wovon man lebt",
+   "Das Kleinhandwerk"
+  ],
+  "zeile": 236,
+  "art": "text"
+ },
+ {
+  "name": "Pieter de Vries",
+  "alter": 52,
+  "rolle": "Schuhmanufaktur",
+  "text": "ist seit dreißig Jahren in der Wehr und wollte nie ein Amt.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "7 · Menschen"
+  ],
+  "zeile": 261,
+  "art": "prosa"
+ },
+ {
+  "name": "Teunis Blom",
+  "alter": 41,
+  "rolle": "Bäckergeselle bei Hattendorf",
+  "text": "steht um vier auf und ist bei Nachtalarmen meist als Erster am Gerätehaus.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "7 · Menschen"
+  ],
+  "zeile": 263,
+  "art": "prosa"
+ },
+ {
+  "name": "Evert Vink",
+  "alter": 55,
+  "rolle": "Marschbauer",
+  "text": "kennt jeden Feldweg im Koog und jede Zufahrt zum Wasser.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "7 · Menschen"
+  ],
+  "zeile": 265,
+  "art": "prosa"
+ },
+ {
+  "name": "Willemke Scholten",
+  "alter": 31,
+  "rolle": "Rangiererin am Ladegleis",
+  "text": "kuppelt Güterwagen, wenn welche kommen.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "7 · Menschen"
+  ],
+  "zeile": 267,
+  "art": "prosa"
+ },
+ {
+  "name": "Cornelis Veenstra",
+  "alter": 61,
+  "rolle": "Rentner",
+  "text": "war Deichvogt und erzählt gern vom alten Koog.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "7 · Menschen"
+  ],
+  "zeile": 269,
+  "art": "prosa"
+ },
+ {
+  "name": "Bernd-Christian de Jong",
+  "alter": 54,
+  "rolle": "Grachtenhaus am Markt",
+  "text": "repariert jedes Fahrrad im Ort.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "7 · Menschen"
+  ],
+  "zeile": 271,
+  "art": "prosa"
+ },
+ {
+  "name": "Dieuwke Huisman",
+  "alter": 49,
+  "rolle": "Vorsitzende — hält mit dem Verein die Sprache und den Kontakt in die N",
+  "text": "Dieuwke Huisman (49), Vorsitzende — hält mit dem Verein die Sprache und den Kontakt in die Niederlande.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "7 · Menschen",
+   "Vereine"
+  ],
+  "zeile": 275,
+  "art": "text"
+ },
+ {
+  "name": "Cornelis de Jong",
+  "alter": 51,
+  "rolle": "Vorsitzender — die Jugend spielt gemeinsam mit Langby",
+  "text": "Cornelis de Jong (51), Vorsitzender — die Jugend spielt gemeinsam mit Langby.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "7 · Menschen",
+   "Vereine"
+  ],
+  "zeile": 276,
+  "art": "text"
+ },
+ {
+  "name": "Geertje van Beek",
+  "alter": 44,
+  "rolle": "Vorsitzende",
+  "text": "Geertje van Beek (44), Vorsitzende",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "7 · Menschen",
+   "Vereine"
+  ],
+  "zeile": 277,
+  "art": "text"
+ },
+ {
+  "name": "Bastiaan de Wit",
+  "alter": 58,
+  "rolle": "Vorsitzender",
+  "text": "Bastiaan de Wit (58), Vorsitzender",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "7 · Menschen",
+   "Vereine"
+  ],
+  "zeile": 278,
+  "art": "text"
+ },
+ {
+  "name": "Jantje de Graaf",
+  "alter": 56,
+  "rolle": "Vorsitzende",
+  "text": "Jantje de Graaf (56), Vorsitzende",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "7 · Menschen",
+   "Vereine"
+  ],
+  "zeile": 279,
+  "art": "text"
+ },
+ {
+  "name": "Cornelis Jonker",
+  "alter": 55,
+  "rolle": "Vorsitzender — war früher selbst Wehrführer",
+  "text": "Cornelis Jonker (55), Vorsitzender — war früher selbst Wehrführer.",
+  "band": "Dorfbuch_Frederikskoog",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Dorfbuch Frederikskoog",
+   "7 · Menschen",
+   "Vereine"
+  ],
+  "zeile": 280,
+  "art": "text"
  },
  {
   "name": "Sibbert Dethlefs",
@@ -16069,6 +16312,21 @@
   "alter": 56,
   "rolle": "",
   "text": "Die Leute. Olaf Naumann (56) hat 1996 umgestellt, als der Milchpreis fiel und die Molkerei die Abholung bis hier heraus infrage stellte.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 15 · Ostkoppel",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "Östliche Geest",
+   "Hof 15 · Ostkoppel"
+  ],
+  "zeile": 139,
+  "art": "text"
+ },
+ {
+  "name": "Ilona Naumann",
+  "alter": 53,
+  "rolle": "arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb n",
+  "text": "Seine Frau, Ilona Naumann (53), arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb nichts zu tun.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 15 · Ostkoppel",
   "kopf": [

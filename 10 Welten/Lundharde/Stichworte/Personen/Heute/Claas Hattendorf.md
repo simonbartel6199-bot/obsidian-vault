@@ -5,11 +5,11 @@ id: LU-P-00279
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00279"]
 alter: 44
-viertel: ["[[Frederikskoog]]"]
+viertel: []
 organisation: ["[[Feuerwehr Reetum]]"]
-rolle: "Bäcker"
+rolle: "Bäcker — beliefert beide Campingplätze und fährt montags und donnersta"
 ort: ["[[Frederikskoog]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Frederikskoog", "Feuerwehrbuch_Reetum", "Buch_vom_Leben_in_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,17 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Bäcker · Frederikskoog · Feuerwehr Reetum
+44 Jahre · Bäcker — beliefert beide Campingplätze und fährt montags und donnersta · Feuerwehr Reetum
 
 ## Stichworte
-- Fährt den Brotstand nach Nesborg und beliefert den Campingplatz an der Küste
-- Er ist bei der **Reetumer Wehr**, weil er dort arbeitete, als er eintrat, und nie gewechselt hat
+- Claas Hattendorf (44), Bäcker — beliefert beide Campingplätze und fährt montags und donnerstags mit dem Brotstand nach Nesborg
 - Claas Hattendorf (44)
 
 ## Verbunden mit
-- [[Frederikskoog]] · [[Feuerwehr Reetum]] · [[Nesborg]] · [[Campingplatz an der Küste (Lundharde)]]
+- [[Feuerwehr Reetum]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Dorfbuch_Frederikskoog#VIII · Menschen]]
+- [[Dorfbuch_Frederikskoog#Das Kleinhandwerk]]
 - [[Feuerwehrbuch_Reetum#Zug 4]]
 - [[Buch_vom_Leben_in_Nesborg#Die Marktstände]]

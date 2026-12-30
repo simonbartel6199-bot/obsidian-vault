@@ -21,11 +21,12 @@ tags: [lundharde, stichwort, person, entwurf]
 52 Jahre
 
 ## Stichworte
+- Astrid Cornelsen (52) hat ihre Praxis Am Markt 12, Dr
 - Astrid Cornelsen (52) und Dr
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Dorfbuch_Frederikskoog#Gesundheit]]
+- [[Dorfbuch_Frederikskoog#Gesundheit und Pflege]]
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#5 · Arztpraxen im Kreis]]

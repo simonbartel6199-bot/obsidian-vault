@@ -31,3 +31,4 @@ Baujahr: Ende 19. Jahrhundert (Neugotik) · Stil: schlichte Backsteingotik · St
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-15 · Kirche Frederikskoog · B]]
+- [[Dorfbuch_Frederikskoog#Bauten am Ort]]

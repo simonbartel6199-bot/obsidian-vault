@@ -5,11 +5,11 @@ id: LU-P-00297
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00297"]
 alter: 39
-viertel: ["[[Frederikskoog]]"]
+viertel: []
 organisation: []
-rolle: "Seglerschneiderin"
+rolle: "Seglerschneiderin — kennt den halben Yachthafen und den ganzen Bootsbe"
 ort: ["[[Frederikskoog]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Frederikskoog"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,14 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-39 Jahre · Seglerschneiderin · Frederikskoog
+39 Jahre · Seglerschneiderin — kennt den halben Yachthafen und den ganzen Bootsbe
 
 ## Stichworte
-- Persenninge, Segel, Reparaturen
-- Sie kennt den halben Yachthafen und den ganzen Bootsbestand
+- Fenna van Dijk (39), Seglerschneiderin — kennt den halben Yachthafen und den ganzen Bootsbestand
 
 ## Verbunden mit
-- [[Frederikskoog]]
+- 
 
 ## Fundstellen
-- [[Dorfbuch_Frederikskoog#VIII · Menschen]]
+- [[Dorfbuch_Frederikskoog#Das Kleinhandwerk]]

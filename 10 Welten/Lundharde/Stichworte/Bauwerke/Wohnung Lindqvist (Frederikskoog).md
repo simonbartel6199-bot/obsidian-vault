@@ -25,3 +25,4 @@ Standort: im historischen Grachtenraster von Frederikskoog · Adresse: Westergra
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-46 · Wohnung Lindqvist · C]]
+- [[Dorfbuch_Frederikskoog#Einkauf und Geld]]

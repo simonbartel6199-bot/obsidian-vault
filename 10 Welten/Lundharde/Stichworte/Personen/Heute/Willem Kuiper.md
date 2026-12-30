@@ -5,11 +5,11 @@ id: LU-P-00295
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00295"]
 alter: 57
-viertel: ["[[Frederikskoog]]"]
+viertel: []
 organisation: []
-rolle: "Schuhmacher"
+rolle: "Schuhmacher — führt sie in dritter Generation"
 ort: ["[[Frederikskoog]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Frederikskoog"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,15 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-57 Jahre · Schuhmacher · Frederikskoog
+57 Jahre · Schuhmacher — führt sie in dritter Generation
 
 ## Stichworte
-- Führt die Manufaktur mit acht Leuten in dritter Generation
-- Maßschuhe, Lieferung bis Hamburg
-- Er nimmt jedes Jahr einen Lehrling und behält selten einen
+- Willem Kuiper (57), Schuhmacher — führt sie in dritter Generation
 
 ## Verbunden mit
-- [[Frederikskoog]]
+- 
 
 ## Fundstellen
-- [[Dorfbuch_Frederikskoog#VIII · Menschen]]
+- [[Dorfbuch_Frederikskoog#Das Kleinhandwerk]]

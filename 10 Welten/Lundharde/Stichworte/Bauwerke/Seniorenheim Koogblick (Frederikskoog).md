@@ -22,7 +22,8 @@ Baujahr: Giebelhaus holländischer Prägung, Umbau zum Pflegeheim · Standort: F
 - Ehemaliges Giebelhaus, Schmalseite zur Straße wie alle Nachbarhäuser
 
 ## Verbunden mit
-- [[Frederikskoog]]
+- [[Frederikskoog]] · [[Prinzenstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-32 · Seniorenheim Koogblick · C]]
+- [[Dorfbuch_Frederikskoog#Gesundheit und Pflege]]

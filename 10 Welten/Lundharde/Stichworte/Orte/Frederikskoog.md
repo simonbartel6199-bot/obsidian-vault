@@ -17,34 +17,34 @@ Einwohner: 6.600
 ## Stichworte
 - Fläche: 5,31 km²
 - Lage: am Südufer des Lundsees, wo die Lehne mündet
-- Entfernungen: Reetum 17,5 km, 19 Minuten · Nesborg 22,6 km, 24 Minuten
-- Anlage: Grachtenort von 1687, angelegt von niederländischen Glaubensflüchtlingen
-- Zwei Grachten: Wester- und Ostergracht, diagonal durch den Ort, mit Brücken
+- Gliederung: keine Ortsteile · dazu der Kleine Hafen, der Yachthafen und der Campingplatz am See
+- Anbindung: Endpunkt von RE 1 und RB 1 · B 1 im Süden · Regiobusse nach Reetum und Nesborg, je stündlich · Seelinien 2 und 3
+- Zuständigkeiten: eigene Gemeinde mit Bürgermeisterin · eigene Freiwillige Feuerwehr · Polizeiposten im Rathaus · RTW und First Responder am Ort, besetzt aus Reetum
 - # Dorfbuch Frederikskoog
-- Überblick: Größer als Sandhörn und Langby zusammen
-- Was ihn ausmacht: Er ist der einzige Planort des Kreises neben Nesborg — und der einzige, dessen Anlage nicht aus der Gegend stammt
-- Was drumherum liegt: Der Kleine Hafen liegt 1,9 km nordöstlich — der Binnenhafen des Kreises, der der Gemeinde gehört, rund 250.000 Tonnen Güterumschlag im Jahr (Getreide aus der Marsch, Baustoffe, Kies, Futtermittel, Dünger)
-- Der Grund für die Größe: Zwei Häfen im Umkreis von zwei Kilometern und die B 1
-- 1683 — der Brand von Nesborg: Vier Jahre später braucht Herzog Frederik III. von Norderholm Geld für den Wiederaufbau und Leute, die die Marsch am Südufer trockenlegen können
-- 1687 — die Gründung: Er holt Mennoniten aus den Niederlanden — dieselben Fachleute, die anderswo Sumpfgebiete urbar machten und Häfen bauten
-- 18. Jahrhundert: Der Koog wird trockengelegt und erweitert
-- 19. Jahrhundert: Der Binnenhafen entsteht
-- 20. Jahrhundert: Die Sturmflut von 1962 trifft Frederikskoog weniger hart als Norderhavn und Bakenoog: Die Deiche der Niederländer halten, was anderswo bricht
-- Die Mennonitengemeinde: Bis heute die größte Glaubensgemeinschaft am Ort
-- Was das im Kreis erklärt: Warum Frederikskoog nicht zum Bistum Nesborg gehört, obwohl es näher liegt als Reetum: Es hat nie dazugehört
-- Ortsstruktur: Der Ort ist eine Einheit
-- Das Raster: Rechtwinklig, schräg zu den Grachten gestellt
-- Die zwölf Straßen des Rasters: Die Hauptstraßen (Prinzenstraße, Am Binnenhafen, Am Markt, die beiden Grachten und Sielzüge) laufen quer durch den Ort
-- Die Häuser: Schmale hohe Treppengiebelhäuser in Backstein, Schmalseite zur Straße
-- Der Marktplatz: Zweigeteilt: die eine Hälfte gepflastert, die andere begrünt
-- Die Straßenbeleuchtung: Dreiflammige Gusskandelaber, flächendeckend und ohne Ausnahme: Leuchtenkörper sechsseitig, Gesamthöhe 3,35 m, kannelierter Mast mit Zierringen und einer verschlossenen Klemmtür im Fuß
-- Infrastruktur und Versorgung: Bei 6.600 Einwohnern mehr als ein Dorf, weniger als eine Stadt
-- Bahn: Bahnhof am Südwestrand, wo der Abzweig hereinkommt
-- Straße: Die B 1 führt südlich vorbei
-- Schulen: Grundschule und Gemeinschaftsschule bis Klasse zehn, beide inklusiv geführt an der Grundschule, ohne inklusives Konzept ab der Gemeinschaftsschule
+- Überblick: Ein niederländischer Grachtenort von 1687, das größte Dorf des Kreises und das einzige, dessen Anlage von außen kam
+- Der Brand von Nesborg: 1683 brannte Nesborg
+- Die Gründung 1687: Er holte Mennoniten aus den Niederlanden, Fachleute für Deiche und Entwässerung
+- Umschlagplatz: Im 18. Jahrhundert wurde der Koog weiter trockengelegt
+- Bahn und Hafen: Im 19. Jahrhundert entstand der Binnenhafen
+- Die Sturmflut von 1962: Norderhavn und Bakenoog traf es hart
+- Struktur: Grundfigur
+- Die Straßen: Die Hausnummern zählen vom Marktplatz weg
+- Die Häuser: Schmale, hohe Treppengiebelhäuser in langen Reihen, die Schmalseite zur Straße (K-18)
+- Der Marktplatz: Eine Hälfte ist gepflastert, die andere Rasen
+- Bauten am Ort: Alte Waage (K-14) — Marktplatz 1, der Kaufmannsbau aus der Gründungszeit
+- Die Laternen: Dreiflammige Gusskandelaber, 3,35 m hoch, sechsseitig und mit kanneliertem Mast, stehen im ganzen Ort
+- Bahn: Der Bahnhof (K-16) liegt am Südwestrand, Westersielzug 49. RE 1 und RB 1 enden beide hier und fahren von hier wieder zurück
+- Bus und Fähre: Die Regiobusse halten an Bahnhof, Markt und Ringstraße Süd
+- Yachthafen: Er liegt östlich des Rasters an der Lehne (K-42) und hat 90 Liegeplätze an zwei Stegen
+- Schule und Kindergarten: Die Grundschule (K-34) und die Gemeinschaftsschule (K-35) liegen nebeneinander an der Freiheitsstraße 2 und 6. Die Grundschule arbeitet inklusiv, danach gibt es kein eigenes Konzept mehr
+- Gesundheit und Pflege: Dr. Astrid Cornelsen (52) hat ihre Praxis Am Markt 12, Dr. Jörg Petersen (58) an der Mennonitenstraße 18. Dazu kommen ein Zahnarzt und eine eigene Apotheke an der Prinzenstraße 26
+- Einkauf und Geld: Freitags ist Wochenmarkt auf dem Marktplatz
+- Kirchen: Zur Mennonitengemeinde gehören rund 3.400 Menschen
+- Gemeinde und Polizei: Im Rathaus sitzen die Verwaltung und der Polizeiposten
+- Die Wehr: Freiwillige Feuerwehr mit 44 Aktiven, ohne Züge, dazu eine Jugendfeuerwehr mit 18 Kindern
 
 ## Verbunden mit
-- [[Feuerwehr Frederikskoog]] · [[Lehne]] · [[Reetum]] · [[Nesborg]] · [[Sandhörn]] · [[Langby]] · [[Marsch]] · [[Norderhavn]] · [[Bakenoog]] · [[Bistum Nesborg]] · [[Bahnhof Frederikskoog]] · [[Feuerwache Frederikskoog]] · [[Gemeinschaftsschule Frederikskoog]] · [[Grachtenhäuser Frederikskoog]] · [[Grundschule Frederikskoog]] · [[Kirche Frederikskoog]] · [[Kleiner Hafen (Frederikskoog)]] · [[Mennonitenhaus (Frederikskoog)]] · [[Rathaus Frederikskoog]] · [[Seniorenheim Koogblick (Frederikskoog)]] · [[Wohnung Lindqvist (Frederikskoog)]] · [[Yachthafen Frederikskoog]] · [[Gründung Frederikskoogs (1687)]] · [[Höfefest (Frederikskoog)]] · [[Koningsdag]] · [[Sinterklaas]] · [[Claas Hattendorf]] · [[Egon Westphal]] · [[Femke Mulder]] · [[Fenna van Dijk]] · [[Ilka Hamkens]] · [[Joost Dekker]] · [[Lieke Postma]] · [[Marijke Brouwer]] · [[Neeltje Prins]] · [[Nis Onnen]] · [[Trijntje de Boer]] · [[Willem Kuiper]] · [[Feuerwehrverein Frederikskoog]] · [[Frederikskooger SV 1925]] · [[Hollandsche Kring Frederikskoog]] · [[Mennonitischer Gemeindeverein]] · [[Segelverein Frederikskoog]] · [[Yachtclub Frederikskoog]]
+- [[Feuerwehr Frederikskoog]] · [[Lehne]] · [[Campingplatz am See (Lundharde)]] · [[Reetum]] · [[Nesborg]] · [[Norderhavn]] · [[Bakenoog]] · [[Alte Waage (Frederikskoog)]] · [[Freiheitsstraße]] · [[Astrid Cornelsen]] · [[Jörg Petersen]] · [[Mennonitenstraße]] · [[Prinzenstraße]] · [[Bahnhof Frederikskoog]] · [[Feuerwache Frederikskoog]] · [[Gemeinschaftsschule Frederikskoog]] · [[Grachtenhäuser Frederikskoog]] · [[Grundschule Frederikskoog]] · [[Kirche Frederikskoog]] · [[Kleiner Hafen (Frederikskoog)]] · [[Mennonitenhaus (Frederikskoog)]] · [[Rathaus Frederikskoog]] · [[Seniorenheim Koogblick (Frederikskoog)]] · [[Wohnung Lindqvist (Frederikskoog)]] · [[Yachthafen Frederikskoog]] · [[Gründung Frederikskoogs (1687)]] · [[Höfefest (Frederikskoog)]] · [[Koningsdag]] · [[Sinterklaas]] · [[Dieuwke Huisman]] · [[Femke Mulder]] · [[Ilka Hamkens]] · [[Jantje de Graaf]] · [[Nis Onnen]] · [[Fischergasse]] · [[Flüchtlingsgasse]] · [[Herzogstraße]] · [[Hollandgasse]] · [[Kanalstraße]] · [[Klinkerweg]] · [[Kooggasse]] · [[Marschstraße]] · [[Tulpenstraße]] · [[Waagegasse]] · [[Webergasse]] · [[Feuerwehrverein Frederikskoog]] · [[Frederikskooger SV 1925]] · [[Hollandsche Kring Frederikskoog]] · [[Mennonitischer Gemeindeverein]] · [[Segelverein Frederikskoog]] · [[Yachtclub Frederikskoog]]
 
 ## Fundstellen
 - [[Dorfbuch_Frederikskoog]]

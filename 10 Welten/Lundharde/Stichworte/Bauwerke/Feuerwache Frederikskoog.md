@@ -29,3 +29,4 @@ Baujahr: 20. Jahrhundert · Stil: Zweckbau · Standort: an der Ostergracht, Fred
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-17 · Feuerwache Frederikskoog · B]]
+- [[Dorfbuch_Frederikskoog#Gerätehaus]]

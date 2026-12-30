@@ -27,3 +27,4 @@ Baujahr: 18. Jahrhundert als Kaufmannshaus · Stil: Treppengiebel, holländische
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-33 · Rathaus Frederikskoog · B]]
+- [[Dorfbuch_Frederikskoog#Bauten am Ort]]
