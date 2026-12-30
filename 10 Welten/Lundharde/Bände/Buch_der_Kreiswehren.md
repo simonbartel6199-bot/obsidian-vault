@@ -486,7 +486,7 @@ Kirsten-Christa Petersen-Ahlfsen (44), arbeitet in der Pension, kennt jeden Gast
 
 ## 05 · Holtum — Kennung 7
 
-**Die ungewöhnlichste Wehr des Kreises.** Streusiedlung über 16,5 km², keine Ortslage, vier Kilometer Sandweg zwischen Nord und Süd.
+**Die ungewöhnlichste Wehr des Kreises.** Streusiedlung über 16,5 km², keine Ortslage, sechs Kilometer Sandweg zwischen Nord und Süd.
 
 ### Standort
 
@@ -502,7 +502,7 @@ Kirsten-Christa Petersen-Ahlfsen (44), arbeitet in der Pension, kennt jeden Gast
 
 ### Besonderheiten
 
-- **Einsatzkleidung hängt zu Hause**, nicht im Gerätehaus — bei vier Kilometern Sandweg wäre der Umweg verlorene Zeit
+- **Einsatzkleidung hängt zu Hause**, nicht im Gerätehaus — bei sechs Kilometern Sandweg wäre der Umweg verlorene Zeit
 - **Alarmierung über Sirene** — Funkmelder haben im Wald nicht überall Empfang
 - **Jeder ist Mitglied, ohne einzutreten.** Die aktive Wehr sind die, die kommen
 

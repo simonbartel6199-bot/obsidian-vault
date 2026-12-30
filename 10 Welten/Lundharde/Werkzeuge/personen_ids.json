@@ -903,7 +903,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "der Hof in der Mitte"
+   "rolle": "Landwirt"
   },
   {
    "id": "LU-P-00091",
@@ -913,7 +913,7 @@
    "geburtsjahr": 1987,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Gerätewart; Gerätewart — ausführlich in Kapitel IV"
+   "rolle": "Gerätewart"
   },
   {
    "id": "LU-P-00092",
@@ -923,7 +923,7 @@
    "geburtsjahr": 1969,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Forstwirt. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman; Holtum"
+   "rolle": "Forstwirt. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman; Forstwirt; Holtum"
   },
   {
    "id": "LU-P-00093",
@@ -933,7 +933,7 @@
    "geburtsjahr": 1992,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Sägewerk"
+   "rolle": "Sägewerk; Sägewerkerin — bedient die Bandsäge und fährt den Gabelstapler"
   },
   {
    "id": "LU-P-00094",
@@ -953,7 +953,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "kleiner Hof"
+   "rolle": "kleiner Hof; Landwirtin — hält Weidevieh auf einer Lichtung im Süden"
   },
   {
    "id": "LU-P-00096",
@@ -963,7 +963,7 @@
    "geburtsjahr": 1998,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Homeoffice"
+   "rolle": "Homeoffice; Softwaretester — ist der Jüngste im harten Kern der Wehr und tagsüber"
   },
   {
    "id": "LU-P-00097",
@@ -973,7 +973,7 @@
    "geburtsjahr": 1960,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Ruheständler. Seit 1998 dabei, 28 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman"
+   "rolle": "Ruheständler. Seit 1998 dabei, 28 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman; Ruheständler"
   },
   {
    "id": "LU-P-00098",
@@ -983,7 +983,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hof am Waldrand"
+   "rolle": "Hof am Waldrand; Landwirtin — hält nebenbei Bienen am Waldrand"
   },
   {
    "id": "LU-P-00099",
@@ -993,7 +993,7 @@
    "geburtsjahr": 1987,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Selbstständiger Schreiner"
+   "rolle": "Selbstständiger Schreiner; Schreiner — hat die Werkstatt am Haus"
   },
   {
    "id": "LU-P-00100",
@@ -1003,7 +1003,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Reitstall im Süden"
+   "rolle": "Reitstall im Süden; Reitstallbetreiberin — kennt jeden Sandweg zu Pferd"
   },
   {
    "id": "LU-P-00101",
@@ -1013,7 +1013,7 @@
    "geburtsjahr": 1995,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Forstarbeiter bei Warnke"
+   "rolle": "Forstarbeiter bei Warnke; Forstarbeiter"
   },
   {
    "id": "LU-P-00102",
@@ -3016,7 +3016,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Rixte Rohwer.md",
    "geburtsjahr": 1970,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Hofbesitzerin"
   },
   {
    "id": "LU-P-00303",
@@ -3035,7 +3036,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Metke Quedens.md",
    "geburtsjahr": 1939,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Älteste des Orts"
   },
   {
    "id": "LU-P-00305",
@@ -5583,7 +5585,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Holtum"
+   "rolle": "Sammler; Holtum"
   },
   {
    "id": "LU-P-00567",
@@ -7051,7 +7053,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Maschinist"
+   "rolle": "Maschinist; Landwirt — fährt beim THW den GKW I"
   },
   {
    "id": "LU-P-00722",
@@ -7311,7 +7313,7 @@
    "geburtsjahr": 1978,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Helferin"
+   "rolle": "Helferin; Bauunternehmerin — fährt beim THW lieber den kleinen Radlader als den"
   },
   {
    "id": "LU-P-00748",
@@ -7361,7 +7363,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Maschinist"
+   "rolle": "Landmaschinenmechaniker; Maschinist"
   },
   {
    "id": "LU-P-00753",
@@ -10138,7 +10140,7 @@
    "geburtsjahr": 1967,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Waldarbeiter im Ruhestand"
+   "rolle": "Vorsitzender; Waldarbeiter im Ruhestand"
   },
   {
    "id": "LU-P-01036",

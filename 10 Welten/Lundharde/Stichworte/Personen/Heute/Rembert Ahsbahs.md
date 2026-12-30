@@ -5,11 +5,11 @@ id: LU-P-00089
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00089"]
 alter: 47
-viertel: ["[[Holtum]]"]
+viertel: []
 organisation: []
 rolle: "Stellvertreter"
 ort: ["[[Holtum]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Holtum", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,17 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Stellvertreter · Holtum
+47 Jahre · Stellvertreter
 
 ## Stichworte
-- Bei ihm steht der **ELW 1**. Er führt den Holzbetrieb, den einzigen Arbeitgeber am Ort
-- Rembert Ahsbahs (47), Stellvertreter
+- führt den Holzbetrieb, bei ihm steht der ELW 1
 
 ## Verbunden mit
-- [[Holtum]]
+- 
 
 ## Fundstellen
-- [[Dorfbuch_Holtum#Die Leute]]
 - [[Dorfbuch_Holtum#Die Wehr]]
 - [[Buch_der_Kreiswehren#Führung]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

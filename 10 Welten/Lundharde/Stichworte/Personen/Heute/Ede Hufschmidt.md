@@ -7,10 +7,10 @@ aliases: ["LU-P-00752"]
 alter: 41
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Maschinist"
-ort: ["[[Reetum]]"]
+rolle: "Landmaschinenmechaniker; Maschinist"
+ort: ["[[Holtum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Dorfbuch_Holtum", "Katastrophenschutzbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ede Hufschmidt
@@ -18,9 +18,10 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Maschinist · THW-Kreisverband Lundharde
+41 Jahre · Landmaschinenmechaniker · Maschinist · THW-Kreisverband Lundharde
 
 ## Stichworte
+- fährt beim THW den Unimog, als wäre er damit aufgewachsen
 - Landmaschinenmechaniker in Holtum
 - Groß, sonnengegerbtes Gesicht, kräftige Hände
 - Fährt den Unimog, als wäre er damit aufgewachsen
@@ -29,4 +30,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[THW-Kreisverband Lundharde]] · [[Holtum]]
 
 ## Fundstellen
+- [[Dorfbuch_Holtum#Werkstatt am Haus]]
 - [[Katastrophenschutzbuch_der_Lundharde#Örtliche Gefahrenabwehr]]

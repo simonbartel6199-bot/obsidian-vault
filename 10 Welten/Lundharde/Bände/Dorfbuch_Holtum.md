@@ -3,248 +3,255 @@ dokumentart: kanon
 ---
 # Dorfbuch Holtum
 
-**Die größte Fläche und die geringste Einwohnerzahl im Kreis** — eine Streusiedlung ohne Ortslage.
+## 1 · Überblick
+
+**Fünfhundert Menschen auf der größten Ortsfläche des Kreises, verstreut im Großen Buchenwald.**
+
+**Zweck:** der Band über Holtum. Gebäude stehen im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], die Wehr mit Personal und Beladung im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], die Kirchengemeinde im [[Gemeindebuch_der_Lundharde|Gemeindebuch]], der Wanderverein im [[Vereinsbuch_der_Lundharde|Vereinsbuch]], die Termine im [[Kreisterminkalender_der_Lundharde|Kreisterminkalender]].
 
 Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Holtum.svg|Gesamtkarte, Ausschnitt Holtum]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Holtum_Ortsplan.svg|Holtum Ortsplan]]
 
+| Feld | Angabe |
+|---|---|
+| **Einwohner** | 500 in rund zweihundert Haushalten |
+| **Fläche** | 16,5 km², die größte Ortsfläche des Kreises, rund 30 Menschen je km² |
+| **Lage** | im Lehner Bergland, im Großen Buchenwald |
+| **Gliederung** | drei Häusergruppen ohne eigene Namen, Nord, Mitte und Süd, dazu ein westlicher Ausläufer |
+| **Anbindung** | Regiobusse nach Reetum und Nesborg, je stündlich · Landstraße L 1 |
+| **Zuständigkeiten** | eigene Gemeinde, Verwaltung gemeinsam mit Osterlund · eigene Freiwillige Feuerwehr · kein Rettungsdienst am Ort · Polizeistreife meist aus Reetum |
+| **Prägung** | **eine Streusiedlung ohne Zentrum und ohne Platz** |
+
+**Entfernungen**
+
+| Ort | Entfernung | Wofür |
+|---|---|---|
+| Reetum | 26,2 km, 30 Minuten | Einkauf, Ärzte, Apotheke, Klinikum, Schule ab Klasse fünf |
+| Frederikskoog | 38,0 km, 37 Minuten | Besuche, seltener |
+| Osterlund | 57,9 km, 52 Minuten | gemeinsame Verwaltung, Kirche |
+
 ---
 
-## I · Überblick
+## 2 · Geschichte
 
-| | |
-|---|---|
-| **Einwohner** | **500** |
-| **Fläche** | **16,5 km²** — die größte Ortsfläche des Kreises |
-| **Dichte** | **rund 30 Menschen je km²** (Reetum: über tausend) |
-| **Lage** | im **Lehner Bergland**, im **Großen Buchenwald**, am losen Ende des Landstraßennetzes |
+### Rodung im Wald
 
-### Keine Ortslage
+Wo jemand rodete und baute, führte irgendwann ein Weg hin. So ist das Wegenetz über Jahrhunderte gewachsen.
 
-**Höfe und Häusergruppen liegen an Sandwegen, dazwischen steht der Wald.** Kein Zentrum, kein Platz, keine geschlossene Bebauung.
+**Was das bedeutet:** Die Wege folgen den Häusern, und eine Mitte ist dabei nie entstanden.
 
-**Die Ortsgrenze ist gestrichelt gezeichnet — es gibt keine, die man ziehen könnte.**
+### Gemeinde seit 1937
 
-### Die Straßenbeleuchtung
+1937 wurde Holtum eine eigenständige Gemeinde, im selben Jahr wie Osterlund. Beide waren Restflächen im Bergland.
 
-**Normale Laternen** — nichts Modernes, aber auch nichts besonders Altes. In einer Streusiedlung stehen sie nur an den Kreuzungen der Wege.
+### Strom und Zufahrt
 
-**Gepflastert ist nichts** — die Wege sind asphaltiert, bei den Abständen zwischen den Höfen lohnt Pflaster nicht.
+1961 kam der Strom an das Ende des westlichen Ausläufers, 1978 wurde die Zufahrt dorthin befestigt. Die Ältesten kennen den Ort noch ohne beides.
 
-### Die Bauweise
+---
 
-**Reetgedeckte Wohnhäuser**, **Hofstellen** mit Scheunen und Stallungen, **große Gärten**. Alles einzeln, alles vom Wald umstanden.
+## 3 · Struktur
 
-### Die Erschließung
+**Grundfigur.** Höfe und Häusergruppen liegen einzeln an den Wegen, dazwischen steht der Wald. Die Ortsgrenze ist auf der Karte gestrichelt.
 
-**Sandwege**, keine befestigten Straßen im Ort. Wer nach Holtum will, muss dorthin wollen.
+**Topografie.** Bergland, geschlossen mit Rotbuchen bewaldet, dazwischen Lichtungen.
 
-Sieben Wege tragen Namen und Hausnummern:
+**Erschließung.** Der Sandweg führt durch den ganzen Ort. Er ist einspurig asphaltiert und hat Ausweichen. Die übrigen Wege sind Sandwege, nur der Westerweg ist befestigt. Normale Laternen stehen an den Kreuzungen.
 
-- **Sandweg** — durch den ganzen Ort von Nord nach Süd; an seinem Südende steht das Gerätehaus
-- **Norderweg** — vom Sandweg nach Nordwesten zur Landstraße
-- **Mittelweg** — vom Sandweg nach Westen
-- **Koppelweg** — vom Sandweg am Reitstall vorbei zum Süderweg
-- **Köhlerweg** — im Bogen nördlich des Süderwegs
-- **Süderweg** — vom Südende des Sandwegs nach Westen
-- **Westerweg** — vom Ende des Süderwegs zum westlichen Ausläufer
+### Die Straßen
+
+| Straße | Lage | Benannt nach |
+|---|---|---|
+| Sandweg | Hauptweg von Nord nach Süd, am Südende das Gerätehaus | dem Boden |
+| Norderweg | vom Sandweg nach Nordwesten zur Landstraße | der Himmelsrichtung |
+| Mittelweg | vom Sandweg nach Westen | der Lage |
+| Koppelweg | vom Sandweg am Reitstall vorbei zum Süderweg | den Koppeln |
+| Köhlerweg | im Bogen nördlich des Süderwegs | den Köhlern |
+| Süderweg | vom Südende des Sandwegs nach Westen | der Himmelsrichtung |
+| Westerweg | vom Ende des Süderwegs zum westlichen Ausläufer | der Himmelsrichtung |
 
 Gezählt wird am Sandweg ab der Einmündung des Mittelwegs, erst nach Norden, dann nach Süden weiter. Köhlerweg und Westerweg zählen vom Süderweg aus, alle übrigen vom Sandweg.
 
----
+### Nord, Mitte und Süd
 
-## II · Die Siedlungsstruktur
-
-### Die Häuser folgen den Wegen
-
-**Nicht umgekehrt.** Das Wegenetz ist über Jahrhunderte gewachsen: **Wo jemand rodete und baute, führte irgendwann ein Weg hin.**
-
-### Drei Gruppen
-
-Sie tragen keine Namen, aber man unterscheidet sie:
-
-| | |
+| Gruppe | Lage |
 |---|---|
 | **Nord** | an dem Weg, der aus dem Wald kommt |
 | **Mitte** | wo sich zwei Wege kreuzen |
 | **Süd** | die dichteste, mit rund einem Dutzend Anwesen |
 
+Vom nördlichsten zum südlichsten Anwesen sind es rund sechs Kilometer.
+
+**Was das bedeutet:** Kinder werden gefahren, Post wird gebracht, und wer keinen Wagen hat, ist auf Nachbarn angewiesen.
+
 ### Der westliche Ausläufer
 
-**Fast leer.** Dort steht ein einzelnes Anwesen, sonst nur Wald. Er gehört zur Gemeinde, **weil die Fläche jemandem gehören muss.**
+Am Ende des Westerwegs steht ein einzelnes Anwesen, sonst nur Wald. Er gehört zur Gemeinde, weil die Fläche jemandem gehören muss.
 
-### Was das für den Alltag heißt
+### Die Waldhäuser
 
-**Die Entfernungen sind groß.** Vom nördlichsten zum südlichsten Anwesen sind es gut **vier Kilometer, überwiegend Sandweg**.
-
-Kinder werden gefahren, Post wird gebracht, **und wer keinen Wagen hat, ist auf Nachbarn angewiesen.**
-
-### Der Punkt, der alles bestimmt
-
-**Es gibt keinen Ort, an dem man sich zufällig trifft. Wer jemanden sehen will, fährt hin.**
+Reetgedeckte Wohnhäuser aus Backstein oder Fachwerk, eingeschossig mit ausgebautem Dach (K-10). Auf den Hofstellen stehen Scheunen und Ställe im rechten Winkel dazu. Die Gärten sind groß, und mancher Baum darin ist älter als der Forst ringsum.
 
 ---
 
-## III · Infrastruktur und Versorgung
+## 4 · Infrastruktur und Versorgung
 
-### Es gibt fast nichts
+Schule, Laden, Arzt, Apotheke, Kirche und Gastwirtschaft gibt es nicht. Bei 500 Einwohnern auf 16,5 km² trägt sich nichts davon.
 
-**Keine Schule, kein Laden, kein Arzt, keine Kirche, keine Gastwirtschaft.** Bei 500 Einwohnern auf 16,5 km² trägt sich nichts davon.
+**Was das bedeutet:** Es gibt keinen Ort, an dem man sich zufällig trifft. Wer jemanden sehen will, fährt hin.
 
-### Wohin man fährt
+### Bus
 
-| Ziel | Entfernung | Wofür |
-|---|---|---|
-| **Reetum** | **26,2 km, 30 Minuten** — der nächste Ort | Einkauf, Ärzte, Apotheke, Klinikum, weiterführende Schule |
-| **Frederikskoog** | 38,0 km, 37 Minuten | seltener, für Besuche |
+Die Regiobusse halten an Holtum Nord, Holtum Mitte und Holtum Süd, alle am Sandweg. Nach Reetum dauert die Fahrt rund fünfunddreißig Minuten.
 
-**Die Kinder** fahren mit dem Bus nach Reetum zur Gesamtschule.
+### Schule
 
-### Die Verwaltung
+Ab Klasse fünf fahren die Kinder mit dem Bus nach Reetum zur Gesamtschule.
 
-**Holtum bildet mit Osterlund eine gemeinsame Verwaltung** — obwohl die beiden **57,9 Kilometer auseinanderliegen**, quer durch den Kreis.
+### Post und Glasfaser
 
-**Der Grund ist die Größe:** 500 und 180 Einwohner tragen jeweils keine eigene. Beide sind **Restflächen im Bergland**, die erst 1937 eigenständige Gemeinden wurden.
+**Sibbert Dethlefs (63), Zusteller** — fährt seit dreiundzwanzig Jahren die Post über die Sandwege, zwei Stunden für rund zweihundert Haushalte. Er kennt jeden Weg, jeden Hund und jeden Briefkasten. Hat jemand drei Tage nicht abgeholt, klopft er an.
 
-### Was es gibt
+**Konstantin Lienau (41), Softwareentwickler** — kam vor sechs Jahren aus Hamburg, wegen des Waldes und des Preises, und wohnt am Mittelweg 43. Er hat als Erster Glasfaser verlangt, und seitdem haben die anderen sie auch.
 
-**Das Feuerwehrhaus.** Die einzige öffentliche Einrichtung des Orts — und damit zwangsläufig der Treffpunkt.
+### Gesundheit
 
----
+Die Rollende Praxis des Klinikums Reetum ist die Außensprechstunde für Holtum und Osterlund. Sie parkt bei der Osterlunder Apotheke.
 
-## IV · Feuerwehr
+### Einkauf und Geld
 
-### Jeder ist Mitglied, 22 rücken aus
+Eingekauft wird in Reetum, Bankgeschäfte gehen über Automat oder Online-Banking. Der Lundharder Bote kommt mit der Post und ist mittags da.
 
-In einem Ort mit fünfhundert Einwohnern **gehört man dazu, ohne einzutreten**. Die aktive Wehr sind die, die kommen.
+### Kirche
 
-**Übungsdienst:** mittwochs, 18:30–22:00 Uhr, alle zwei Wochen, ungerade Kalenderwochen.
+Holtum teilt sich die Pfarrstelle mit Osterlund. Zum Gottesdienst fährt man dorthin, jeden dritten Sonntag.
 
-### Wer tagsüber da ist
+### Verwaltung
 
-**Land- und Forstwirte** auf ihren Höfen, ein **Holzbetrieb**, Selbständige mit Werkstatt am Haus, Ruheständler, Leute im Homeoffice.
-
-**Zehn bis zwölf am Tag, abends fast alle.** Das reicht für zwei Fahrzeuge, nicht für drei.
-
-**Bei einer Streusiedlung im Wald ist das plausibler als anderswo:** Wer hier wohnt, hat oft Wald oder Land, das bewirtschaftet werden muss.
-
-### Das Gerätehaus ist ein Schuppen
-
-**Und zu klein.** Es steht dort, wo Platz war, nicht wo es sinnvoll wäre.
-
-### Wo die Fahrzeuge stehen
-
-| Fahrzeug | Wo |
-|---|---|
-| **LHF 16/16** | **auf einem Hof in der Mitte** — dort wohnen **vier Mitglieder auf demselben Anwesen** |
-| **TLF-W** | am Gerätehaus |
-| **ELW 1** | auswärts bei einer Führungskraft, wie der KdoW des Kreises |
-
-**Wer schnell da ist, springt auf.** Bis die anderen kommen, ist das Fahrzeug schon unterwegs.
-
-### Einsatzkleidung hängt zu Hause
-
-**Nicht im Gerätehaus.** Bei vier Kilometern Sandweg zwischen Nord und Süd wäre der Umweg über das Haus verlorene Zeit.
-
-### Alarmierung über Sirene
-
-**Funkmelder haben im Wald nicht überall Empfang.**
-
-### Die Fahrzeuge
-
-| Fahrzeug | |
-|---|---|
-| **LHF 16/16** | MAN 12.232 FA, Aufbau Ziegler, **Baujahr 1996**, seit Indienststellung im Dienst; Pumpe 1.600 l/min bei 8 bar, 1.600 l Wasser |
-| **TLF-W** | VARUS 4×4 auf Unimog U 5023 mit Doppelkabine (Schlingmann); Waldbrand-TLF nach AGBF-Fachempfehlung, **3.000 l** im T-förmigen STT-Tank, zwei Dachluken mit Hohlstrahlrohren und Werfer, **während der Fahrt einsetzbar**, Sprühdüsen vor allen vier Rädern und am Astabweiser, zwei Sicherheitstanks à 230 l |
-| **ELW 1** | Ziegler Z-X Xplore auf Iveco Daily 70 C 21H A8, 152 kW, 1+3, Ladebordwand bis 1.000 kg |
-
-**Warum der ELW hierher gehört:** Bei einer Streusiedlung ohne geschlossene Ortslage ist **Koordination das eigentliche Problem** — wer im Wald sucht, braucht eine Führungsstelle vor Ort.
-
-**Drei Fahrzeuge für 500 Einwohner** — mehr als Sandhörn mit 1.800 hat. Der Grund ist die Lage: **Hilfe von außen braucht mindestens zwanzig Minuten.**
-
-### Die Leute
-
-**Ihno Fedders (51), Wehrführer.** Forstwirt, arbeitet im eigenen Wald — **und ist deshalb fast immer erreichbar.**
-
-**Rembert Ahsbahs (47), Stellvertreter.** Bei ihm steht der **ELW 1**. Er führt den Holzbetrieb, den einzigen Arbeitgeber am Ort.
-
-**Wilke Emcke (58), der Hof in der Mitte.** Auf seinem Anwesen steht das **LHF 16/16** — außer ihm sind **seine Frau, sein Sohn und eine Schwiegertochter** in der Wehr. **Die vier auf demselben Hof.**
-
-**Dirk Brodthagen (39), Gerätewart.** Kfz-Mechaniker mit Werkstatt am Haus; dass er die Fahrzeuge betreut, ergibt sich von selbst — zwei davon stehen ohnehin nicht am Gerätehaus.
-
-### Kein Rettungsdienst
-
-Im Ort gibt es keinen.
+Die Verwaltung teilt sich Holtum mit Osterlund, 57,9 km quer durch den Kreis. Beide Gemeinden sind zu klein für eine eigene.
 
 ---
 
-## V · Wovon man lebt
-
-### Forstwirtschaft
-
-**Der Kern.** Der **Große Buchenwald** ist die Fläche, und wer hier wohnt, hat meist Wald. **Ihno Fedders** arbeitet im eigenen.
-
-### Der Holzbetrieb
-
-**Rembert Ahsbahs' Sägewerk und Holzhandel** — der **einzige Arbeitgeber am Ort**, ein Dutzend Beschäftigte.
-
-### Landwirtschaft auf den Lichtungen
-
-**Kleine Höfe, Weidevieh, nichts Großes.** Kein Hof aus dem *Höfebuch* liegt hier — die zwanzig liegen alle in Geest und Marsch.
-
-### Werkstatt am Haus und Homeoffice
-
-**Selbständige wie Dirk Brodthagen**, dazu Leute im Homeoffice — **die Gruppe, die es ohne Internet nicht gäbe.**
-
-### Pendler
-
-Nach Reetum, **aber weniger als anderswo**: 26 Kilometer über Sandweg und Landstraße schrecken ab.
-
----
-
-## VI · Menschen
+## 5 · Gefahrenabwehr
 
 ### Die Wehr
 
-**Ihno Fedders (51), Wehrführer** · **Rembert Ahsbahs (47), Stellvertreter** · **Wilke Emcke (58), der Hof in der Mitte** · **Dirk Brodthagen (39), Gerätewart** — ausführlich in Kapitel IV.
+Freiwillige Feuerwehr mit 22 Aktiven, ohne Züge, dazu eine Jugendfeuerwehr mit 11 Kindern. Zur Wehr gehört man in Holtum, ohne einzutreten. Aktiv sind die, die kommen. Tagsüber sind das zehn bis zwölf: Land- und Forstwirte, Leute aus dem Holzbetrieb, Selbständige mit Werkstatt am Haus, Ruheständler und Leute im Homeoffice. Abends kommen fast alle. Übungsdienst ist in ungeraden Kalenderwochen mittwochs von 18:30 bis 22:00 Uhr.
 
-### Auf den Wegen
+**Ihno Fedders (51), Wehrführer** — Forstwirt im eigenen Wald und fast immer erreichbar. Er berät den Kreis bei Forst und Waldbrand.
 
-**Sibbert Dethlefs (63), Zusteller.** Fährt seit dreiundzwanzig Jahren die Post über die Sandwege — **16,5 km², zwei Stunden Fahrt für rund zweihundert Haushalte.** Er kennt jeden Weg, jeden Hund und jeden Briefkasten. **Wenn jemand drei Tage nicht abgeholt hat, klopft er an.**
+**Rembert Ahsbahs (47), Stellvertreter** — führt den Holzbetrieb, bei ihm steht der ELW 1.
 
-### Am Ende des westlichen Ausläufers
+**Wilke Emcke (58), Landwirt** — auf seinem Hof steht das LHF 16/16. Außer ihm sind seine Frau, sein Sohn und eine Schwiegertochter in der Wehr.
 
-**Rixte Rohwer (56).** Wohnt allein, **vier Kilometer vom nächsten Nachbarn**. Sie hat den Hof von ihren Eltern und ist nie weggegangen.
+**Dirk Brodthagen (39), Gerätewart** — Kfz-Mechaniker mit Werkstatt am Haus, Sandweg 95.
 
-**Strom kam 1961, die Zufahrt wurde 1978 befestigt** — beides weiß sie auf den Tag.
+**Bernhard Warnke (57), Forstwirt** — führt den Waldbrandzug des Kreises und arbeitet allein im eigenen Wald am Nordrand. Über Funk ist er dort kaum erreichbar, die Sirene hört er überall.
 
-### Die neue Gruppe
+### Gerätehaus
 
-**Konstantin Lienau (41), Softwareentwickler.** Zugezogen vor sechs Jahren aus Hamburg, hat das Haus wegen des Waldes und des Preises gekauft. **Er war der Erste, der Glasfaser verlangt hat — ohne ihn hätten die anderen es nicht bekommen.**
+Sandweg 101, ein Holzschuppen auf Feldsteinsockel mit einem Tor (K-09). Er steht, wo Platz war, und ist zu klein. Aufenthaltsraum und Umkleide fehlen, die Einsatzkleidung hängt bei den Mitgliedern zu Hause.
 
-### Die Älteste
+### Fahrzeuge
 
-**Metke Quedens (87).** Im Ort geboren, im selben Haus. Sie erinnert sich an die Zeit **ohne Strom und ohne feste Zufahrt** — und daran, wie beides kam.
+| Kennung | Fahrzeug | Fahrgestell und Aufbau | Standort |
+|---|---|---|---|
+| 7/45-1 | LHF 16/16 | MAN 12.232 FA, Ziegler, Baujahr 1996 | Hof Emcke, Sandweg 79 |
+| 7/24-1 | TLF-W | Unimog U 5023 4×4 mit Doppelkabine, Schlingmann VARUS 4×4 | Gerätehaus |
+| 7/12-1 | ELW 1 | Iveco Daily 70 C 21H A8, Ziegler Z-X Xplore | Haus Ahsbahs, Sandweg 18 |
+
+Der KdoW 0/10-3 des Fachberaters Forst und Waldbrand steht bei Ihno Fedders am Sandweg 29.
+
+**Warum genau diese Ausstattung.** Hilfe von außen braucht rund dreißig Minuten, deshalb stehen hier drei Fahrzeuge. Das LHF steht in der Mitte des Orts auf einem Hof mit vier Aktiven. Der TLF-W löscht während der Fahrt und fährt bei Waldbränden im ganzen Bergland. Der ELW 1 ist die Führungsstelle, wenn im Wald gesucht wird.
+
+### Alarmierung
+
+Alarmiert wird über Sirene, weil Funkmelder im Wald nicht überall Empfang haben. Wer schnell da ist, springt auf, die anderen kommen nach.
+
+### Hilfe von außen
+
+Der Rettungswagen kommt aus Reetum, die Polizeistreife meist auch. Bei Schnee werden die Sandwege zum Problem.
 
 ---
 
-## VII · Beziehungen zum Kreis
+## 6 · Wovon man lebt
 
-### Reetum — 26,2 km
+### Forstwirtschaft
 
-**Einkauf, Ärzte, Apotheke, Klinikum, Schule ab Klasse fünf**, der Bus morgens. Der nächste Ort — **aber immer noch eine Fahrt.**
+Wer hier wohnt, hat meist Wald.
 
-### Frederikskoog — 38,0 km
+- **Ihno Fedders** und **Bernhard Warnke** bewirtschaften ihren eigenen. Bei Warnke arbeitet **Frerk Duncker (31), Forstarbeiter**.
 
-Seltener, für Besuche.
+### Holzbetrieb
 
-### Osterlund — 57,9 km
+- **Sägewerk und Holzhandel Ahsbahs** — Sandweg 20, der größte Arbeitgeber am Ort mit einem Dutzend Beschäftigten. **Maike Gerdes (34), Sägewerkerin** — bedient die Bandsäge und fährt den Gabelstapler.
 
-Über die **gemeinsame Verwaltung**, quer durch den Kreis. Außer dem Amt verbindet die beiden fast nichts — **die einzige Ausnahme ist die Fackelwanderung am letzten Märzsamstag**, für die beide Wehren auf halbem Weg in den Großen Buchenwald fahren.
+### Landwirtschaft auf den Lichtungen
 
-### Zum Kreis über die Feuerwehr
+Kleine Höfe mit Weidevieh.
 
-Der **TLF-W** ist einer von zwei Waldbrandtankwagen im Kreis, der **ELW 1** der einzige außerhalb der Städte. **Bei Waldbränden im Bergland rückt Holtum weit hinaus.**
+- **Hof Emcke** — Sandweg 79, in der Mitte des Orts.
+- **Hof Lohmann** — Sandweg 91. **Jutta Lohmann (46), Landwirtin** — hält Weidevieh auf einer Lichtung im Süden.
+- **Hof Michelsen** — Mittelweg 9. **Enno Michelsen (52), Landwirt** — fährt beim THW den GKW I.
+- **Hof Petersen-Asmussen** — Sandweg 52. **Lisa-Elke Petersen-Asmussen (46), Landwirtin** — hält nebenbei Bienen am Waldrand.
+- **Reitstall Rohde** — Koppelweg 2. **Anke-Marie Rohde (52), Reitstallbetreiberin** — kennt jeden Sandweg zu Pferd.
 
-### Die Sonderstellung
+### Werkstatt am Haus
 
-**Die größte Fläche, die wenigsten Einwohner.**
+- **Kfz-Werkstatt Brodthagen** — Sandweg 95.
+- **Schreinerei Ohl** — Norderweg 7. **Karsten Ohl (39), Schreiner** — hat die Werkstatt am Haus.
+- **Bauunternehmen Wiechmann** — Sandweg 11. **Gudrun Wiechmann (48), Bauunternehmerin** — fährt beim THW lieber den kleinen Radlader als den großen.
+- **Ede Hufschmidt (41), Landmaschinenmechaniker** — fährt beim THW den Unimog, als wäre er damit aufgewachsen.
+
+### Homeoffice und Pendler
+
+Seit es Glasfaser gibt, arbeiten einige zu Hause. **Kevin Bendixen (28), Softwaretester** — ist der Jüngste im harten Kern der Wehr und tagsüber immer da.
+
+Nach Reetum pendeln weniger als anderswo. 26 Kilometer schrecken ab.
+
+---
+
+## 7 · Menschen
+
+**Metke Quedens (87), Älteste des Orts** — wohnt am Mittelweg 38, in dem Haus, in dem sie geboren ist. Sie erinnert sich an die Zeit ohne Strom und ohne feste Zufahrt.
+
+**Rixte Rohwer (56), Hofbesitzerin** — lebt allein am Ende des westlichen Ausläufers, Westerweg 9, rund drei Kilometer vom nächsten Nachbarn. Sie hat den Hof von ihren Eltern und ist nie weggegangen. Wann der Strom kam und wann die Zufahrt befestigt wurde, weiß sie auf den Tag.
+
+**Beke Timmermann (58), Ruheständlerin** — war Hebamme für die ganze Streusiedlung.
+
+**Rudolf Steen (66), Ruheständler** — war Waldarbeiter und ist im Sommer trotzdem täglich im Bestand unterwegs.
+
+**Bjørn Lindqvist (54), Sammler** — sammelt Kataloge für Landmaschinen und hat keine der Maschinen je gebraucht.
+
+### Wanderverein Holtum
+
+Der einzige Verein, 45 Mitglieder.
+
+**Norbert Wehde (59), Vorsitzender** — Waldarbeiter im Ruhestand, markiert die Wege selbst und führt die Sonntagswanderungen, im Sommer jeden zweiten Sonntag, im Winter einmal im Monat.
+
+### Feste
+
+**Tradition:** Am letzten Augustwochenende ist Dorffest auf Wilke Emckes Hof, neben dem Löschfahrzeug.
+
+**Tradition:** Am zweiten Adventswochenende grillt der Wanderverein am Gerätehaus. Einen Weihnachtsmarkt gibt es nicht.
+
+---
+
+## 8 · Beziehungen
+
+### Zu Reetum
+
+Der nächste Ort, für Einkauf, Ärzte, Klinikum und Schule. Morgens fährt der Bus mit den Kindern.
+
+### Zu Osterlund
+
+Verwaltung und Pfarrstelle sind gemeinsam.
+
+**Tradition:** Am letzten Samstag im März fahren beide Wehren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern, und gehen eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf.
+
+### Zu Frederikskoog
+
+Man fährt selten hin, meist auf Besuch. Mit der dortigen Wehr trägt Holtum die Waldbrandausstattung des Kreises.
+
+### Zum Kreis
+
+Bei Waldbränden im Bergland rückt Holtum weit hinaus. Der ELW 1 ist der einzige außerhalb der Städte.
