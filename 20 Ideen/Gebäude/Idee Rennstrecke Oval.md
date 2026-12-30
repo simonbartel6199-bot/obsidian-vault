@@ -62,6 +62,8 @@ tags: [idee]
 
 „Hier ist das Heck vom Ford und der Dodge“ (Simon, 31.12.2026, mit neun Fotos)
 
+„Jap klar.“ (Simon, 31.12.2026, mit sieben Bildern, auf die Frage, ob Chevrolet als vierte Marke dazukommt)
+
 ## Stand
 Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Tribünen, Licht, weitere Videowände und das Leben im Infield sind nach dem Vorschlag gebaut und von Simon angenommen; der Infield-Kurs bleibt nachts dunkel. Auch Parkplätze, Zufahrten und Eingänge sowie Sicherheit, Betriebshof und Verwaltung mit Museum sind nach dem freigegebenen Vorschlag gebaut. Dazu gekommen sind Fernsehen, Versorgung der Zuschauer, Sicherheitszentrale, Strom und Wasser sowie Camping vor den Toren. Auf eine zweite Strecke (Kurzoval oder Dragstrip) verzichtet Simon. Was dort über den Vorschlag hinausgeht, ist mit *(Entwurf)* markiert. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
@@ -329,7 +331,7 @@ Alle Wände zeigen dasselbe laufende Bild.
 Zum Infield-Kurs bleiben überall mindestens 14 m frei, zum Apron 10 m.
 
 ## Wagen
-22 Wagenmodelle fahren in der 3D-Ansicht, geformt nach Simons Fotos. Fehlende Ansichten sind recherchiert. Die Lackierungen sind vereinfacht, statt der Sponsoren stehen Platzhalter darauf *(Entwurf)*. Alle haben Felgen mit Bremsscheiben, Auspuffrohre, Lüftungsschlitze, Abschleppösen, Antennen und Fugen; Hypercars, LMP2 und GT3 auch Scheibenwischer, Regenlicht und beim harten Bremsen glühende Scheiben. Mit ≈ markierte Maße sind geschätzt.
+23 Wagenmodelle fahren in der 3D-Ansicht, geformt nach Simons Fotos. Fehlende Ansichten sind recherchiert. Die Lackierungen sind vereinfacht, statt der Sponsoren stehen Platzhalter darauf *(Entwurf)*. Alle haben Felgen mit Bremsscheiben, Auspuffrohre, Lüftungsschlitze, Abschleppösen, Antennen und Fugen; Hypercars, LMP2 und GT3 auch Scheibenwischer, Regenlicht und beim harten Bremsen glühende Scheiben. Mit ≈ markierte Maße sind geschätzt.
 
 **Oval**
 
@@ -338,9 +340,10 @@ Zum Infield-Kurs bleiben überall mindestens 14 m frei, zum Apron 10 m.
 | Ford Mustang (NASCAR, 2027) | 4,91 × 2,0 m, 2,79 m | schmaler Wabengrill, je drei Leuchtelemente, sechseckige Fenster unten, drei rote Balken je Heckleuchte; königsblau mit schwarzer Haubenmitte und Blockmuster, Nr. 21 |
 | Toyota Camry XSE (NASCAR) | wie Ford | weiße C-Linie in den Scheinwerfern, großer Wabengrill mit seitlichen Schuppen, C-förmige Heckleuchten mit schwarzem Band; grau, Nr. 11 |
 | Dodge Charger SRT (NASCAR, 2027) | wie Ford | schmales Leuchtenband, große Öffnung unter einem umgedrehten U, umlaufende rote Heckleuchte, längste Dachlinie; rot und schwarz, Nr. 16 |
+| Chevrolet Camaro ZL1 (NASCAR, 2026) | wie Ford | schmales Wabenband zwischen schrägen Scheinwerfern mit weißer Unterkante, großer Wabengrill, senkrechte Lichtleisten in den Seiteneinlässen, erhabene Haubenkuppel, je zwei rot umrandete Heckleuchten; blau, Nr. 30 |
 | IndyCar | 5,1 × 1,94 m, 3,02 m | orange und schwarz, Kopfschutz aus Scheibe und Rahmen, Nr. 7 |
 
-Die drei NASCAR-Marken teilen Fahrwerk, Zelle und Räder, wie in echt. Eigen sind Front, Leuchten, Heck und Dachauslauf. Gemeinsam sind auch Splitter, Auspuff und Schlitze in beiden Schwellern, Haubenentlüftung, Tankstutzen links hinten, Fensternetz auf der Fahrerseite, Streben in der Heckscheibe, Spoiler mit klarem Aufsatz und Diffusor mit sechs Finnen. Markenzeichen und Sponsoren sind durch neutrale Flächen und Rennwörter ersetzt; der Camry auf den Fotos trägt keine Nummer, die 11 ist ausgedacht *(Entwurf)*.
+Die vier NASCAR-Marken teilen Fahrwerk, Zelle und Räder, wie in echt. Eigen sind Front, Leuchten, Heck und Dachauslauf. Gemeinsam sind auch Splitter, Auspuff und Schlitze in beiden Schwellern, Haubenentlüftung, Tankstutzen links hinten, Fensternetz auf der Fahrerseite, Streben in der Heckscheibe, Spoiler mit klarem Aufsatz und Diffusor mit sechs Finnen. Markenzeichen und Sponsoren sind durch neutrale Flächen und Rennwörter ersetzt; der Camry auf den Fotos trägt keine Nummer, die 11 ist ausgedacht, ebenso die 30 des Camaro *(Entwurf)*. Der Camaro folgt in der Form den grauen Bildern, in der Farbe dem blauen Wagen auf der Strecke.
 
 Quellen: [Next Gen](https://en.wikipedia.org/wiki/Next_Gen_(NASCAR)), [Mustang 2027](https://www.motor1.com/news/815218/), [Charger 2027](https://www.motor1.com/news/817869/), [Dallara DW12](https://wikiwand.com/en/Dallara_DW12).
 
@@ -386,15 +389,16 @@ Die Rennserie lässt sich jederzeit wechseln: Training, Langstrecke, NASCAR oder
 Die Standardansicht zeigt ein freies Training auf dem Infield-Kurs: 7 Hypercars, 3 LMP2 und 8 GT3 fahren jeder für sich. Zu Beginn stehen vier Wagen an der Box, die anderen sind auf der Strecke. Nach zwei bis sechs Runden kommt jeder wieder herein, tankt, wechselt Reifen und fährt weiter. Videowand und Rangliste reihen nach der besten Runde. Ein Ende gibt es nicht *(Entwurf)*. Der Knopf „Gelbe Flagge“ löst dort Full Course Yellow aus: Alle fahren 80 km/h, nach einer Minute kommt Grün, mit „Gelb beenden“ auch früher *(Dauer: Entwurf)*. NASCAR und IndyCar fahren nur noch in ihren eigenen Rennen.
 
 ### NASCAR-Rennen
-NASCAR-Rennen auf dem Oval über 15 Runden mit 36 Wagen, Dauer rund siebeneinhalb Minuten, mit Gelbphase rund zehn. Das Tempo kommt aus der Rundenrechnung unten; dazu kommen Windschatten, Spurwechsel und Überholen. Jedes Rennen läuft anders aus.
+NASCAR-Rennen auf dem Oval über 15 Runden mit 36 Wagen, Dauer rund acht Minuten, mit Gelbphase rund zehn. Das Tempo kommt aus der Rundenrechnung unten; dazu kommen Windschatten, Spurwechsel und Überholen. Jedes Rennen läuft anders aus.
 
-Jeder Wagen hat seine eigene Lackierung. 21 und 16 folgen den Vorstellungswagen, 11 dem grauen Camry, 2 und 12 behalten das Neongelb und Blau der ersten Fotos. Alle übrigen Farben, Nummern und Schriftzüge sind erfunden *(Entwurf)*.
+Jeder Wagen hat seine eigene Lackierung. 21 und 16 folgen den Vorstellungswagen, 11 dem grauen Camry, 30 dem blauen Camaro, 2 und 12 behalten das Neongelb und Blau der ersten Fotos. Alle übrigen Farben, Nummern und Schriftzüge sind erfunden *(Entwurf)*.
 
 | Marke | Startnummern |
 |---|---|
-| Ford | 2, 4, 5, 6, 10, 12, 17, 21, 22, 38, 41, 60 |
-| Toyota | 9, 11, 19, 20, 23, 35, 42, 43, 45, 54, 67, 84 |
-| Dodge | 1, 8, 16, 24, 31, 33, 47, 48, 51, 77, 88, 99 |
+| Ford | 2, 6, 12, 17, 21, 22, 38, 41, 60 |
+| Toyota | 11, 19, 20, 23, 35, 42, 43, 54, 67 |
+| Dodge | 1, 8, 16, 24, 31, 47, 48, 51, 99 |
+| Chevrolet | 5, 9, 10, 30, 33, 45, 77, 84, 88 |
 
 ### IndyCar-Rennen
 IndyCar-Rennen auf dem Oval über 20 Runden mit 16 Wagen, Dauer rund neun Minuten, mit Gelbphase rund zehneinhalb, Spitze im Windschatten rund 365 km/h. Nummer 7 folgt den Fotos, die Farben der übrigen 15 sind erfunden *(Entwurf)*.
