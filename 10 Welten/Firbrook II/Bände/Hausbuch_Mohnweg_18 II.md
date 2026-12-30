@@ -22,7 +22,7 @@ dokumentart: kanon
 | **Lage** | Mohnweg 18, Kirchacker, außerhalb des Aubry-Rings |
 | **Wohnfläche** | rund 78 m², dazu der Anbau mit 23 m², der gerade zum Wintergarten wird |
 | **Geschosse** | Erdgeschoss und ausgebautes Dachgeschoss; der Anbau hat nur ein Erdgeschoss |
-| **Zimmerzahl** | drei: Wohnküche, Schlafzimmer und ein kleines Zimmer; dazu Bad und Gäste-WC *(Entwurf)* |
+| **Zimmerzahl** | drei: Wohnküche, Schlafzimmer und ein kleines Zimmer; dazu Bad und Gäste-WC |
 | **Grundstücksfläche** | 36 × 40 m, 1.440 m² |
 | **Baujahr** | 1920er-Jahre |
 | **Stil** | Holzhaus aus der Zeit des Zimmermeisters Arvid Bjarnason, weiß mit dunkelgrünen Ecken, reichem Schnitzwerk und roten Tonpfannen |
@@ -72,8 +72,6 @@ Lageplan: `Plaene/Mohnweg_18/Mohnweg_18_Lageplan.svg`.
 ---
 
 ## 3 · Grundriss und Flächenübersicht
-
-*(Entwurf)*
 
 **Erdgeschoss**
 

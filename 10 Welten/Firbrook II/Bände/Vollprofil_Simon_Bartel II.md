@@ -119,7 +119,7 @@ dokumentart: kanon
 
 **Was es ihm bedeutet.** Nach einem Tag voller Leute macht er die Tür zu, legt eine Platte auf und redet mit dem Hund. Eigentlich sollte das Haus eine Zwischenlösung sein. Nach sieben Jahren sagt er das immer noch, und keiner glaubt es ihm.
 
-**Grundriss** ([[Hausbuch_Mohnweg_18 II#3 · Grundriss und Flächenübersicht|Hausbuch, Kap. 3]])**.** Unten eine offene Wohnküche, oben Schlafzimmer, Bad und ein kleines Zimmer, in dem er die Renndaten auswertet und alles abstellt, was seit dem Einzug keinen Platz gefunden hat. *(Entwurf)*
+**Grundriss** ([[Hausbuch_Mohnweg_18 II#3 · Grundriss und Flächenübersicht|Hausbuch, Kap. 3]])**.** Unten eine offene Wohnküche, oben Schlafzimmer, Bad und ein kleines Zimmer, in dem er die Renndaten auswertet und alles abstellt, was seit dem Einzug keinen Platz gefunden hat.
 
 ---
 
