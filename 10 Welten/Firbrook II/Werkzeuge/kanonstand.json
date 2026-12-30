@@ -29550,7 +29550,7 @@
 "art": "termin",
 "f": {
 "ort": "Hauptplatz, Gewölbekeller im Café am Platz",
-"regel": "Dienstag bis Donnerstag, 7 bis 15:30 Uhr"
+"regel": "Dienstag bis Donnerstag, 7 bis 15:30 Uhr, außer am 24. und 25.12."
 },
 "name": "Rösten"
 },
@@ -29558,7 +29558,7 @@
 "art": "termin",
 "f": {
 "ort": "Hauptplatz, Café am Platz",
-"regel": "Samstag, 7 bis 15:30 Uhr"
+"regel": "Samstag, 7 bis 15:30 Uhr, außer am 24. und 25.12."
 },
 "name": "Thekendienst am Samstag"
 },
@@ -29566,7 +29566,7 @@
 "art": "termin",
 "f": {
 "ort": "Hauptplatz, Café am Platz",
-"regel": "Sonntag, 7 bis 10 Uhr"
+"regel": "Sonntag, 7 bis 10 Uhr, außer an Feiertagen am Montag und Freitag und am 24. und 25.12."
 },
 "name": "Thekendienst am Sonntag"
 },
@@ -29606,7 +29606,7 @@
 "art": "termin",
 "f": {
 "ort": "weiße Kirche, Steinarplatz (ST-28)",
-"regel": "Sonntag 10:30 Uhr, außer alle vier Wochen ab dem 04.01.2027"
+"regel": "Sonntag 10:30 Uhr, außer alle vier Wochen ab dem 04.01.2027 und an den Rennwochenenden der Tourenwagen"
 },
 "name": "Gottesdienst"
 },
@@ -29614,7 +29614,7 @@
 "art": "termin",
 "f": {
 "ort": "weiße Kirche, Steinarplatz (ST-28)",
-"regel": "Letzter Sonntag im Monat, nach dem Gottesdienst, außer alle vier Wochen ab dem 04.01.2027"
+"regel": "Letzter Sonntag im Monat, nach dem Gottesdienst, außer alle vier Wochen ab dem 04.01.2027 und an den Rennwochenenden der Tourenwagen"
 },
 "name": "der lange Tisch, das gemeinsame Essen der Gemeinde"
 },
@@ -29985,6 +29985,14 @@
 "regel": "Eine Woche im Mai"
 },
 "name": "Camping mit Joëlle"
+},
+"F2-T-00439": {
+"art": "termin",
+"f": {
+"ort": "in der Hafenstadt, aus der sie kommt",
+"regel": "Einmal im Jahr, ein paar Tage"
+},
+"name": "Besuch bei Vater und Bruder am Meer"
 },
 "F2-TM-00001": {
 "art": "team",

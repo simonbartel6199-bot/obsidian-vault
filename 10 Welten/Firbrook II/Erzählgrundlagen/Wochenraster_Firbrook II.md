@@ -35,7 +35,7 @@ dokumentart: arbeit
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
 |---|---|---|---|---|---|---|
 | **Simon** |  | Gottesdienst (10:30–12:30) | … |  |  | zu Hause |
-| **Josefine** | Thekendienst am Sonntag (07:00–10:00) | … |  |  |  | zu Hause |
+| **Josefine** |  |  |  |  |  | zu Hause |
 | **Seraphina** |  | Gottesdienst (10:30–12:30) | … |  |  | zu Hause |
 | **Levi** |  | Messe (10:00–12:00) | Essen bei den Großeltern (12:00–15:00) | … |  | zu Hause |
 | **Fiora** |  |  |  |  |  | zu Hause |

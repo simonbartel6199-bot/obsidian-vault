@@ -6,6 +6,17 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `d184509f` Firbrook II: Seraphinas Besuch am Meer ohne falschen Rückverweis auf den historischen Graham
+
+**Fahrzeuge, Teams und Feste** (6)
+
+- **neu:** Besuch bei Vater und Bruder am Meer (termin) – Ort in der Hafenstadt, aus der sie kommt; Regel Einmal im Jahr, ein paar Tage
+- der lange Tisch, das gemeinsame Essen der Gemeinde: Regel Letzter Sonntag im Monat, nach dem Gottesdienst, außer alle vier Wochen ab dem 04.01.2027 → Letzter Sonntag im Monat, nach dem Gottesdienst, außer alle vier Wochen ab dem 04.01.2027 und an den Rennwochenenden der Tourenwagen
+- Gottesdienst: Regel Sonntag 10:30 Uhr, außer alle vier Wochen ab dem 04.01.2027 → Sonntag 10:30 Uhr, außer alle vier Wochen ab dem 04.01.2027 und an den Rennwochenenden der Tourenwagen
+- Rösten: Regel Dienstag bis Donnerstag, 7 bis 15:30 Uhr → Dienstag bis Donnerstag, 7 bis 15:30 Uhr, außer am 24. und 25.12.
+- Thekendienst am Samstag: Regel Samstag, 7 bis 15:30 Uhr → Samstag, 7 bis 15:30 Uhr, außer am 24. und 25.12.
+- Thekendienst am Sonntag: Regel Sonntag, 7 bis 10 Uhr → Sonntag, 7 bis 10 Uhr, außer an Feiertagen am Montag und Freitag und am 24. und 25.12.
+
 ## 2026-12-30 · `b04547ff` Firbrook II: Terminkalender Simon Bartel bestätigt, Josefines Campingwoche, Freitag vor den Rennen in termine.py
 
 **Fahrzeuge, Teams und Feste** (5)
