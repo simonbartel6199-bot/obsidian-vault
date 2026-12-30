@@ -26,6 +26,8 @@ tags: [idee]
 
 „Kannst du die Videowand animieren und ein WEC Hypercar, ein NASCAR und ein IndyCar ebenfalls. Dazu eine nascar Perspektive mit der man sozusagen Rennen gucken kann?“ (Simon, 30.12.2026, mit sechs Fotos als Vorlage für die Wagen)
 
+„Nein. Wir merken uns das und gehen erstmal zurück zum baulichen. Wir brauchen noch Tribünen, Lichtmasten, weitere Videowände, und leben im infield. Bevor du was baust, recherchiere mal und mach mir Vorschläge dafür“ (Simon, 30.12.2026; „das“ meint Boxenstopps, Gelbphasen und Ton im Rennen)
+
 ## Stand
 Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
@@ -192,4 +194,6 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 - Name der Strecke
 - Zufahrt zum Infield: Tunnel, und wo?
 - Farben: Rot, Weiß und Blau sind nur Platzhalter
-- Tribünen, Rennleitung und Flutlicht: noch nichts angelegt
+- Tribünen, Lichtmasten, weitere Videowände und Leben im Infield: von Simon gewünscht, Vorschläge liegen ihm vor
+- Rennleitung: noch nichts angelegt
+- Für später gemerkt: Boxenstopps, Gelbphasen und Ton im Rennen
