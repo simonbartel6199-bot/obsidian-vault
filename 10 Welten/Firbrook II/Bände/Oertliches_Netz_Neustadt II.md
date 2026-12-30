@@ -141,6 +141,7 @@ dokumentart: kanon
 | Seraphina Hudson ↔ Mildred Redfern | mietet in ihrer Scheune den Platz mit Wallbox für den Peugeot (Klosterbrunn) |
 | Seraphina Hudson → Tjark Eriksson | holt sich freitags oder samstags eine Forelle in seiner Räucherei (Fischerwiek) |
 | Seraphina Hudson ↔ Fiora Lozano | treffen sich immer wieder zufällig in der Säumerstube (Neelville) |
+| Seraphina Hudson ↔ Élianne Beauchamp | kennen sich vom Sehen, weil beide im Lager 9 weit vorn stehen (Gartenfeld) |
 | Clémence Fournier ↔ Fiora Lozano | macht in ihrem Atelier die Fotografien, die Lozano veröffentlicht (Neelville) |
 | Katell Beaton ↔ Élianne Beauchamp | hat sie ausgebildet und behalten; weiß als Einzige, wie es um ihren Kontostand steht (Gartenfeld) |
 | Rania LeBlanc → Élianne Beauchamp | ruft ihr jeden Mittag nach, dass sie zu dünn angezogen ist (Gartenfeld) |

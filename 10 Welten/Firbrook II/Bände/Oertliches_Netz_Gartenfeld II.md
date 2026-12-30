@@ -146,6 +146,8 @@ dokumentart: kanon
 | Élianne Beauchamp → Róisín Doyle | isst nach der Arbeit in ihrem Gasthaus an der Salzbrücke (Neustadt) |
 | Élianne Beauchamp ↔ Simon Bartel | kennen sich nur vom Sehen aus dem Lager 9; einmal trugen sie das gleiche Shirt und hoben die Gläser (Kirchacker) |
 | Élianne Beauchamp ↔ Levi Keogh | kennen sich nur vom Sehen aus dem Lager 9; einmal trugen sie das gleiche Shirt und hoben die Gläser (Fischerwiek) |
+| Élianne Beauchamp ↔ Josefine Moulin | kennen sich beim Vornamen von der Bar im Lager 9 (Unterstadt) |
+| Élianne Beauchamp ↔ Seraphina Hudson | kennen sich vom Sehen, weil beide im Lager 9 weit vorn stehen (Neustadt) |
 
 ### MacPherson-Hof
 

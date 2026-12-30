@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Privates Netz Firbrook
 
-**Kennzeichnung:** für Unbestätigtes, *(offen)* für Ungeklärtes.
+**Kennzeichnung:** *(offen)* für Ungeklärtes, *(wird durch die Story entwickelt)* für das, was erst beim Erzählen entschieden wird.
 
 *Die einzelnen Figuren: [[Vollprofile II|Vollprofile]] · alle weiteren Verbindungen: [[Privates_Netz_Firbrook_Umfeld II|Privates Netz Firbrook · Umfeld]]*
 
@@ -22,7 +22,7 @@ dokumentart: kanon
 | [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] (30) | die Beobachterin: weiß mehr, als sie sagt | Notärztin am Klinikum, dazu im Medical Car am Glenhaven Ring; Witze mit unbewegter Miene und Wetten um Kaffee; Metalriffs mit Kopfhörern, Rennrad |
 | [[Vollprofil_Levi_Keogh II\|Levi Keogh]] (26) | der Ernsthafte: nimmt jeden beim Wort | Müllwerker, mittags am Friedhof; gibt jedem Zeit und verdreht jedes Sprichwort; Deathcore und Gitarre; unter Druck verliert er den Faden |
 | [[Vollprofil_Fiora_Lozano II\|Fiora Lozano]] (25) | die Herausforderin: verteilt Strafen und wartet auf den Einspruch | Rennfahrerin in der Corvette #87 und im Ford #48; frech, solange alles gut ist, und höflich, wenn es ernst wird; verteilt Zeitstrafen; Shelby, Dessous und zwei Katzen |
-| [[Vollprofil_Élianne_Beauchamp II\|Élianne Beauchamp]] (25) | die Offene: kennt im Lager 9 fast jeden, nur diese beiden nicht | Goldschmiedin in der Zunftgasse, singt in der Laterne; Bandshirts und Petticoats; redet über alles, nur nicht über ihren Kontostand; unter Druck fahrig und auf der Suche nach dem Klo |
+| [[Vollprofil_Élianne_Beauchamp II\|Élianne Beauchamp]] (25) | die Offene: kennt im Lager 9 die halbe Halle beim Vornamen, nur Simon und Levi nicht | Goldschmiedin in der Zunftgasse, singt in der Laterne; Bandshirts und Petticoats; redet über alles, nur nicht über ihren Kontostand; unter Druck fahrig und auf der Suche nach dem Klo |
 
 ## 2 · Notation
 
@@ -43,7 +43,7 @@ Die sechs haben losen Kontakt und laufen sich oft über den Weg. Simon ist mit j
 | [[Viertelband_Neustadt II#Salzstraße\|Säumerstube]] | Seraphina, Fiora | abends, jedes Mal zufällig |
 | Simons Anbau in Kirchacker | Simon, Levi | zum Musikmachen, wenn beide Zeit haben |
 
-An einem Freitag können fünf der sechs in derselben Halle stehen, und nur drei von ihnen wissen voneinander. Ohne Simon bliebe davon nur ein Paar übrig: Seraphina und Fiora träfen sich weiter in der Säumerstube.
+An einem Freitag können fünf der sechs in derselben Halle stehen, und keiner von ihnen kennt alle anderen. Ohne Simon blieben die zufälligen Abende von Seraphina und Fiora in der Säumerstube und ein paar Worte zwischen Josefine und Élianne an der Bar.
 
 ## 4 · Die Paare
 
@@ -60,7 +60,7 @@ An einem Freitag können fünf der sechs in derselben Halle stehen, und nur drei
 
 **Was sie voneinander wollen.** In Gruppen spielt Simon eine überspitzte Version seiner selbst, bei Josefine kann er damit aufhören. Sie ist die Einzige, der er erzählt hat, wie klein er sich in neuer Umgebung manchmal fühlt. Josefine sucht bei ihm jemanden, für den kein Witz zu schwarz ist. Er weiß als Einziger, dass sie gern so frei wäre wie ihre Mutter.
 
-**Wo es reibt.** Beide deuten lieber an, als etwas auszusprechen. Verschweigt Simon, dass ein Einsatz schlimm war, erfährt Josefine es von [[Buch_der_Menschen_Firbrook II#In den Gassen|Sienna Moretti]]. Was sie dann tut, ist *(offen)*. Im Hellcat fährt er ihr zu schnell, im Lager 9 ist es ihr zu laut, und dass sie den schwärzeren Humor hat, gibt er ungern zu.
+**Wo es reibt.** Beide deuten lieber an, als etwas auszusprechen. Verschweigt Simon, dass ein Einsatz schlimm war, erfährt Josefine es von [[Buch_der_Menschen_Firbrook II#In den Gassen|Sienna Moretti]]. Sie sagt ihm nichts davon und wartet, bis er es von selbst erzählt. Im Hellcat fährt er ihr zu schnell, im Lager 9 ist es ihr zu laut, und dass sie den schwärzeren Humor hat, gibt er ungern zu.
 
 **Was sich verändert hat.** Aus dem Leserbrief sind Sticker und Memes geworden. Seit 2024 gehört auf beiden Seiten jemand Neues dazu, bei ihr [[Buch_der_Menschen_Firbrook II#Am Hauptplatz|Fanny Bouquet]], bei ihm Levi. Gleich geblieben ist, dass einer von beiden vor der Tür steht, sobald ein Meme mit Uhrzeit kommt.
 
@@ -81,7 +81,7 @@ An einem Freitag können fünf der sechs in derselben Halle stehen, und nur drei
 ### Vorhanden
 
 - **Simon ↔ Seraphina** — Bekannte aus der weißen Kirche und von der Rennstrecke. Sie reden über das Wetter, die Strecke und die Predigt, beide mit unbewegter Miene, und keiner ist sicher, wann der andere scherzt. Seraphina kennt alle Bands auf seinen Shirts und hat es nie gesagt. Dass beide zu Hause dieselbe Musik hören und bei denselben Konzerten im Lager 9 stehen, weiß keiner von beiden.
-- **Simon ↔ Fiora** — Bekannte vom Ring, seit Fiora an einem Testtag im Herbst in der Box von Firglen Racing stand und die Daten mitlas. Seitdem streiten sie über die Boxenmauer hinweg. Sie gab ihm fünf Sekunden, er legte schriftlich Einspruch ein. Der Zettel klebt abgelehnt an ihrem Kühlschrank; ob Simon das weiß, ist *(offen)*.
+- **Simon ↔ Fiora** — Bekannte vom Ring, seit Fiora an einem Testtag im Herbst in der Box von Firglen Racing stand und die Daten mitlas. Seitdem streiten sie über die Boxenmauer hinweg. Sie gab ihm fünf Sekunden, er legte schriftlich Einspruch ein. Der Zettel klebt abgelehnt an ihrem Kühlschrank, und Simon weiß nichts davon.
 - **Seraphina ↔ Fiora** — treffen sich regelmäßig und immer zufällig in der Säumerstube. Fiora redet, Seraphina hört mit ernstem Gesicht zu und sagt dann einen Satz, über den Fiora noch in der Regionalbahn lacht. Beim dritten Mal kam heraus, dass die eine Rennen fährt und die andere im Medical Car sitzt. Sie stießen darauf an, sich dort nie beruflich zu begegnen. Verabredet haben sie sich noch nie, und keine schlägt es vor.
 
 ### Lose
@@ -90,10 +90,12 @@ An einem Freitag können fünf der sechs in derselben Halle stehen, und nur drei
 - **Simon ↔ Élianne** — kennen sich nur vom Sehen aus dem Lager 9; einmal trugen sie das gleiche Shirt und hoben die Gläser, den Namen des anderen kennt keiner.
 - **Levi ↔ Élianne** — kennen sich nur vom Sehen, vom selben Abend; er wüsste gern, woher sie ihr Shirt hat, und dass sie guttural singen kann, weiß weder er noch Simon.
 
+- **Josefine ↔ Élianne** — kennen sich beim Vornamen von der Bar im Lager 9; Josefine könnte ihr sagen, wer „die Zwillinge“ sind, nur hat Élianne nie gefragt.
+- **Seraphina ↔ Élianne** — kennen sich vom Sehen, weil beide im Lager 9 weit vorn stehen; die Namen kennen sie nicht.
+
 ### Noch fremd
 
-- Josefine und Seraphina, Josefine und Fiora, Seraphina und Levi, Levi und Fiora kennen sich noch nicht.
-- Josefine und Élianne, Seraphina und Élianne, Fiora und Élianne: *(offen)*
+- Josefine und Seraphina, Josefine und Fiora, Seraphina und Levi, Levi und Fiora sowie Fiora und Élianne kennen sich noch nicht.
 
 ## 5 · Konstellationen
 
@@ -112,6 +114,18 @@ An einem Konzertabend trugen alle drei dasselbe Bandshirt. Élianne sah an sich 
 Den Anfang machte Élianne, wie überall. Simon ließ es bei der Geste. Levi hätte gern gefragt, woher sie ihr Shirt hat, und wäre damit der Einzige gewesen, der etwas gesagt hätte. Für Élianne gehören die beiden zusammen, denn sie sieht sie erstaunlich oft im gleichen Shirt. Bei ihrer besten Freundin Azenor heißen sie „die Zwillinge“.
 
 Fehlt einer der beiden, sind es keine Zwillinge mehr, und Élianne hat keinen Anlass, das Glas zu heben. Fehlt Élianne, bemerkt außer Simon und Levi niemand, dass sie schon wieder das Gleiche tragen.
+
+### Die Band *(wird durch die Story entwickelt)*
+
+Bisher machen Simon und Levi zu zweit Musik. Die Band, die sie gründen wollen, soll so brutalen Deathcore spielen, wie er Ende der 2000er klang: roh und von Hand, ohne Samples und ohne künstliche Effekte, mit zwei bis drei Breakdowns in jedem Song. Die Titel sind absurd, die Texte wütend. Der erste Titel steht fest: „Necrotic Bingo Night at Grandma's Nursing Home“. Alles Weitere beschreibt [[Bandprojekt_Sound_und_Stil II|Sound und Stil]]. Vorgesehen sind fünf Leute, und einen Namen hat die Band noch nicht.
+
+| Mögliches Mitglied | Mögliche Rolle | Was dafür spricht |
+|---|---|---|
+| [[Vollprofil_Simon_Bartel II\|Simon Bartel]] | Schlagzeug | spielt zwei Bassdrums mit Groove und Tempo; geprobt wird in seinem Anbau |
+| [[Vollprofil_Levi_Keogh II\|Levi Keogh]] | erste Gitarre, reiner Rhythmus | mag die ganz langsamen, schweren Stellen am liebsten und verspielt sich so gut wie nie |
+| [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] | zweite Gitarre, Rhythmus und Melodien | spielt richtig gut und hatte vor dem Tal schon eine Band; im Tal weiß das niemand |
+| [[Vollprofil_Élianne_Beauchamp II\|Élianne Beauchamp]] | Gesang | singt guttural, bisher nur für sich |
+| [[Buch_der_Menschen_Firbrook II#Herluinstraße und Bahnhofsviertel\|Mathys Beauchamp]] (19) | Bass | Éliannes jüngerer Bruder; spielt Bass und klopft den Takt an die Wand, wenn sie nebenan guttural singt |
 
 ## 6 · Spitznamen und Anreden
 

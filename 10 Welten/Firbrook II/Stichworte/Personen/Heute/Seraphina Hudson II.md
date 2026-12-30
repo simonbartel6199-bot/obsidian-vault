@@ -32,7 +32,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Es läuft ja
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Blair Lindsay II|Blair Lindsay]] · [[Fiora Lozano II|Fiora Lozano]] · [[Gilbert Bouchard II|Gilbert Bouchard]] · [[Innes Lindsay II|Innes Lindsay]] · [[Maïka Robin II|Maïka Robin]] · [[Mildred Redfern II|Mildred Redfern]] · [[Priscilla McCulloch II|Priscilla McCulloch]] · [[Simon Bartel II|Simon Bartel]] · [[Tjark Eriksson II|Tjark Eriksson]] · [[Speicherufer II|Speicherufer]]
+- [[Neustadt II|Neustadt]] · [[Blair Lindsay II|Blair Lindsay]] · [[Fiora Lozano II|Fiora Lozano]] · [[Gilbert Bouchard II|Gilbert Bouchard]] · [[Innes Lindsay II|Innes Lindsay]] · [[Maïka Robin II|Maïka Robin]] · [[Mildred Redfern II|Mildred Redfern]] · [[Priscilla McCulloch II|Priscilla McCulloch]] · [[Simon Bartel II|Simon Bartel]] · [[Tjark Eriksson II|Tjark Eriksson]] · [[Élianne Beauchamp II|Élianne Beauchamp]] · [[Speicherufer II|Speicherufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Speicherufer|Buch_der_Menschen_Firbrook › Am Speicherufer]]

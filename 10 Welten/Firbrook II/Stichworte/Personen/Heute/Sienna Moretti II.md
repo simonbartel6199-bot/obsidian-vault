@@ -30,6 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sie weiß als Erste, wer heiratet, und Josefine schließt mit ihr Wetten ab, wie lange es hält
 - Sienna tut jedes Mal schockiert und liegt meistens näher dran
 - Sie ist wie Simon bei der Freiwilligen Feuerwehr an der Hauptwache, und wenn er verschweigt, dass ein Einsatz schlimm war, erfährt Josefine es von ihr
+- Sie sagt ihm nichts davon und wartet, bis er es von selbst erzählt
 
 ## Verbunden mit
 - [[Neustadt II|Neustadt]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Josefine Moulin II|Josefine Moulin]] · [[Silvia Claes II|Silvia Claes]] · [[Soren Kjeldsen II|Soren Kjeldsen]] · [[Hauptplatz II|Hauptplatz]]

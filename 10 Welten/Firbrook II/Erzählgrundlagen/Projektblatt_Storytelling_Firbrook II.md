@@ -29,12 +29,12 @@ dokumentart: leitfaden
 
 | Figur | Geburtsdatum | Rolle im Tal | Rolle in der Gruppe |
 |---|---|---|---|
-| [[Vollprofil_Simon_Bartel II\|Simon Bartel]] | 6. Januar 1999 | Schornsteinfegermeister in Kirchacker, Gruppenführer der Feuerwehr, Renningenieur bei Firglen Racing | *(offen)* |
-| [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] | 10. Februar 2001 | Rösterin im Café am Platz, ehrenamtlich an der Bar im Lager 9 | *(offen)* |
-| [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] | 29. Februar 1996 | Fachärztin für Anästhesie und Notärztin am Klinikum Firbrook, an Rennwochenenden Ärztin im Medical Car | *(offen)* |
-| [[Vollprofil_Levi_Keogh II\|Levi Keogh]] | 1. April 2000 | Müllwerker bei den Stadtwerken, Aushilfe in der Friedhofsgärtnerei Radcliffe | *(offen)* |
-| [[Vollprofil_Fiora_Lozano II\|Fiora Lozano]] | 24. September 2001 | Rennfahrerin bei FBM Racing in der Corvette #87, dazu Werksfahrerin im Ford #48 in der WEC | *(offen)* |
-| [[Vollprofil_Élianne_Beauchamp II\|Élianne Beauchamp]] | 8. Mai 2001 | Goldschmiedin in der Goldschmiede Beaton, singt jeden zweiten Donnerstag in der Laterne | *(offen)* |
+| [[Vollprofil_Simon_Bartel II\|Simon Bartel]] | 6. Januar 1999 | Schornsteinfegermeister in Kirchacker, Gruppenführer der Feuerwehr, Renningenieur bei Firglen Racing | das Bindeglied: hat als Einziger zu allen fünf eine Verbindung |
+| [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] | 10. Februar 2001 | Rösterin im Café am Platz, ehrenamtlich an der Bar im Lager 9 | die Vertraute: merkt, was Simon überspielt, und macht einen Witz daraus |
+| [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] | 29. Februar 1996 | Fachärztin für Anästhesie und Notärztin am Klinikum Firbrook, an Rennwochenenden Ärztin im Medical Car | die Beobachterin: weiß mehr, als sie sagt |
+| [[Vollprofil_Levi_Keogh II\|Levi Keogh]] | 1. April 2000 | Müllwerker bei den Stadtwerken, Aushilfe in der Friedhofsgärtnerei Radcliffe | der Ernsthafte: nimmt jeden beim Wort |
+| [[Vollprofil_Fiora_Lozano II\|Fiora Lozano]] | 24. September 2001 | Rennfahrerin bei FBM Racing in der Corvette #87, dazu Werksfahrerin im Ford #48 in der WEC | die Herausforderin: verteilt Strafen und wartet auf den Einspruch |
+| [[Vollprofil_Élianne_Beauchamp II\|Élianne Beauchamp]] | 8. Mai 2001 | Goldschmiedin in der Goldschmiede Beaton, singt jeden zweiten Donnerstag in der Laterne | die Offene: kennt im Lager 9 die halbe Halle beim Vornamen, nur Simon und Levi nicht |
 
 ## 3 · Wohnorte
 

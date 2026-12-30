@@ -141,7 +141,7 @@ Jede Hauptfigur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen.
 
 ### 3.1 · Die Hauptfiguren
 
-*(offen)*
+Wer sich kennt, duzt sich und nennt den anderen beim Vornamen. Levi redet Josefine ohne Namen an. Wer wen kennt: [[Privates_Netz_Firbrook II#4 · Die Paare|Privates Netz, Abschnitt 4]].
 
 ### 3.2 · In den Organisationen
 

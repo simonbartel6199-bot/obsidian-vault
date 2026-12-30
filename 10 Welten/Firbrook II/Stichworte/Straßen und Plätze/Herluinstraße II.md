@@ -51,6 +51,8 @@ die Südachse vom Südtor bis an den Bahnhofsplatz, die Prachtstraße des Vierte
   - [[Oertliches_Netz_Gartenfeld II#2.2 · Herluinstraße und Bahnhofsviertel|Oertliches_Netz_Gartenfeld › 2.2 · Herluinstraße und Bahnhofsviertel]]
 - [[Organisationsband_Stadtwerke II|Organisationsband_Stadtwerke]]
   - [[Organisationsband_Stadtwerke II#4 · Standorte|Organisationsband_Stadtwerke › 4 · Standorte]]
+- [[Privates_Netz_Firbrook II|Privates_Netz_Firbrook]]
+  - [[Privates_Netz_Firbrook II#Die Band (wird durch die Story entwickelt)|Privates_Netz_Firbrook › Die Band (wird durch die Story entwickelt)]]
 - [[Stadtbuch II|Stadtbuch]]
   - [[Stadtbuch II#Verkehr und Versorgung|Stadtbuch › Verkehr und Versorgung]]
   - [[Stadtbuch II#Ver- und Entsorgung|Stadtbuch › Ver- und Entsorgung]]
