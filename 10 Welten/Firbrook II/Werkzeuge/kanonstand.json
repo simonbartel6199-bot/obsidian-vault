@@ -27188,7 +27188,7 @@
 "art": "termin",
 "f": {
 "ort": "Kathedrale",
-"regel": "Sonntags, 10 Uhr"
+"regel": "Sonntags und an den katholischen Feiertagen, 10 Uhr"
 },
 "name": "Hochamt mit Chor und Orgel, Hauptgeläut ohne Nikolausglocke; währenddessen keine Führungen"
 },
@@ -27284,7 +27284,7 @@
 "art": "termin",
 "f": {
 "ort": "Klosterkirche, Langhaus vor dem Lettner",
-"regel": "Sonntags, 10 Uhr"
+"regel": "Sonntags und an den katholischen Feiertagen, 10 Uhr"
 },
 "name": "Hochamt der Pfarrei Klosterbrunn"
 },
@@ -27292,7 +27292,7 @@
 "art": "termin",
 "f": {
 "ort": "Kirche der Unterstadt (ST-38)",
-"regel": "Sonntags, 10 Uhr"
+"regel": "Sonntags und an den katholischen Feiertagen, 10 Uhr"
 },
 "name": "Messe, danach ins Wirtshaus am Dónalsplatz"
 },
@@ -27300,7 +27300,7 @@
 "art": "termin",
 "f": {
 "ort": "Gärtnerkirche, Proinsiasplatz 1 (ST-24)",
-"regel": "Sonntags, 10 Uhr"
+"regel": "Sonntags und an den evangelischen Feiertagen, 10 Uhr"
 },
 "name": "Gottesdienst mit Kindergottesdienst; danach das Sonntagsbrot bei Fontaine"
 },
@@ -27312,8 +27312,8 @@
 "weiße Kirche, Steinarplatz (ST-28)"
 ],
 "regel": [
-"Sonntags, 10 Uhr",
-"Sonntags, 10:30 Uhr"
+"Sonntags sowie an Ostern und Weihnachten, 10:30 Uhr",
+"Sonntags und an den evangelischen Feiertagen, 10 Uhr"
 ]
 },
 "name": "Gottesdienst"
@@ -27330,7 +27330,7 @@
 "art": "termin",
 "f": {
 "ort": "Kathedrale",
-"regel": "Sonntags, 18 Uhr"
+"regel": "Sonntags und an den katholischen Feiertagen, 18 Uhr"
 },
 "name": "Abendmesse"
 },
@@ -29126,7 +29126,7 @@
 "art": "termin",
 "f": {
 "ort": "Blockkirche, Blandovikastraße 9 (GF DK-02)",
-"regel": "Sonntags, 10 Uhr"
+"regel": "Sonntags und an den katholischen Feiertagen, 10 Uhr"
 },
 "name": "Messe; Pfarrer Lessard läutet die alte Glocke von vor 1491 selbst"
 },
@@ -29206,7 +29206,7 @@
 "art": "termin",
 "f": {
 "ort": "Kirche am Anger, Matugenaplatz 12 (GF DV-02)",
-"regel": "Sonntags, 10 Uhr"
+"regel": "Sonntags und an den evangelischen Feiertagen, 10 Uhr"
 },
 "name": "Gottesdienst"
 },
@@ -29350,7 +29350,7 @@
 "art": "termin",
 "f": {
 "ort": "Holzkirche, Cathal Street 5 (GF BS-03)",
-"regel": "Sonntags, 11 Uhr"
+"regel": "Sonntags und an den evangelischen Feiertagen, 11 Uhr"
 },
 "name": "Gottesdienst, danach Kirchenkaffee mit dem, was die Kinder bei Anwen Prydderch gebacken haben"
 },
@@ -29518,17 +29518,9 @@
 "art": "termin",
 "f": {
 "ort": "weiße Kirche, Steinarplatz (ST-28)",
-"regel": "Sonntag 10:30 Uhr"
+"regel": "Sonntag sowie an Ostern und Weihnachten, 10:30 Uhr, außer an den Rennwochenenden der Tourenwagen"
 },
 "name": "Gottesdienst"
-},
-"F2-T-00380": {
-"art": "termin",
-"f": {
-"ort": "weiße Kirche, Steinarplatz (ST-28)",
-"regel": "Letzter Sonntag im Monat, nach dem Gottesdienst"
-},
-"name": "der lange Tisch, das gemeinsame Essen der Gemeinde"
 },
 "F2-T-00382": {
 "art": "termin",
@@ -29606,17 +29598,9 @@
 "art": "termin",
 "f": {
 "ort": "weiße Kirche, Steinarplatz (ST-28)",
-"regel": "Sonntag 10:30 Uhr, außer alle vier Wochen ab dem 04.01.2027 und an den Rennwochenenden der Tourenwagen"
+"regel": "Sonntag sowie an Ostern und Weihnachten, 10:30 Uhr, außer alle vier Wochen ab dem 04.01.2027 und an den Rennwochenenden der Tourenwagen"
 },
 "name": "Gottesdienst"
-},
-"F2-T-00392": {
-"art": "termin",
-"f": {
-"ort": "weiße Kirche, Steinarplatz (ST-28)",
-"regel": "Letzter Sonntag im Monat, nach dem Gottesdienst, außer alle vier Wochen ab dem 04.01.2027 und an den Rennwochenenden der Tourenwagen"
-},
-"name": "der lange Tisch, das gemeinsame Essen der Gemeinde"
 },
 "F2-T-00393": {
 "art": "termin",
@@ -29646,7 +29630,7 @@
 "art": "termin",
 "f": {
 "ort": "Blockkirche in Glenhaven (DK-02)",
-"regel": "Sonntag 10 Uhr"
+"regel": "Sonntag und an den katholischen Feiertagen, 10 Uhr"
 },
 "name": "Messe"
 },
@@ -29993,6 +29977,14 @@
 "regel": "Einmal im Jahr, ein paar Tage"
 },
 "name": "Besuch bei Vater und Bruder am Meer"
+},
+"F2-T-00440": {
+"art": "termin",
+"f": {
+"ort": "weiße Kirche, Steinarplatz (ST-28)",
+"regel": "24. Dezember, 16 Uhr"
+},
+"name": "Christvesper"
 },
 "F2-TM-00001": {
 "art": "team",

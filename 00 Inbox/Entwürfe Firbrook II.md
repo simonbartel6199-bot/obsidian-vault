@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-30 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**31 Entwürfe, 69 offene Punkte in 17 Dateien.**
+**29 Entwürfe, 69 offene Punkte in 16 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -139,14 +139,6 @@ dokumentart: arbeit
 | Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 44 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
 | Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 51 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
 
-## Bände/Vollprofil_Seraphina_Hudson.md (3)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| I · Steckbrief | 21 | offen | / **Wohnort** / Neustadt, Speicherufer, Hausnummer *(offen)* / |
-| VI · Wohnen | 133 | offen | **Hausnummer und Grundriss** *(offen)* |
-| XIV · Typischer Alltag | 269 | Entwurf | - einmal im Jahr ein paar Tage zu Hause am Meer, bei Vater und Bruder *(Entwurf)* |
-
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -154,6 +146,13 @@ dokumentart: arbeit
 | 6 · Spitznamen und Anreden | 137 | offen | / Simon Bartel / „die Zwillinge“, zusammen mit Levi / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 138 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 140 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
+
+## Bände/Vollprofil_Seraphina_Hudson.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| I · Steckbrief | 21 | offen | / **Wohnort** / Neustadt, Speicherufer, Hausnummer *(offen)* / |
+| VI · Wohnen | 133 | offen | **Hausnummer und Grundriss** *(offen)* |
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (2)
 
@@ -179,12 +178,6 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | VI · Wohnen | 144 | offen | **Adresse.** Netzgasse 31. **Grundriss** *(offen)* |
-
-## Erzählgrundlagen/Persoenliche_Terminkalender.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Jahreslauf | 126 | Entwurf | **Einmal im Jahr, ein paar Tage — Besuch bei Vater und Bruder am Meer** *(Entwurf)* · in der Hafenstadt, aus der sie kommt · *lose*, jedes Jahr neu gelegt · [[V |
 
 ## Erzählgrundlagen/Stimmenbuch_Firbrook.md (1)
 

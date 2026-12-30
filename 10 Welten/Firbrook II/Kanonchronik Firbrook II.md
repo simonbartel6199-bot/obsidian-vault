@@ -6,6 +6,26 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `e4da4978` Firbrook II: Terminkalender Seraphina Hudson bestätigt, Gottesdienste an kirchlichen Feiertagen, langer Tisch kein fester Termin mehr
+
+**Fahrzeuge, Teams und Feste** (15)
+
+- Abendmesse: Regel Sonntags, 18 Uhr → Sonntags und an den katholischen Feiertagen, 18 Uhr
+- **neu:** Christvesper (termin) – Ort weiße Kirche, Steinarplatz (ST-28); Regel 24. Dezember, 16 Uhr
+- **entfallen:** der lange Tisch, das gemeinsame Essen der Gemeinde (termin)
+- **entfallen:** der lange Tisch, das gemeinsame Essen der Gemeinde (termin)
+- Gottesdienst: Regel Sonntags, 10 Uhr, Sonntags, 10:30 Uhr → Sonntags sowie an Ostern und Weihnachten, 10:30 Uhr, Sonntags und an den evangelischen Feiertagen, 10 Uhr
+- Gottesdienst: Regel Sonntags, 10 Uhr → Sonntags und an den evangelischen Feiertagen, 10 Uhr
+- Gottesdienst: Regel Sonntag 10:30 Uhr → Sonntag sowie an Ostern und Weihnachten, 10:30 Uhr, außer an den Rennwochenenden der Tourenwagen
+- Gottesdienst: Regel Sonntag 10:30 Uhr, außer alle vier Wochen ab dem 04.01.2027 und an den Rennwochenenden der Tourenwagen → Sonntag sowie an Ostern und Weihnachten, 10:30 Uhr, außer alle vier Wochen ab dem 04.01.2027 und an den Rennwochenenden der Tourenwagen
+- Gottesdienst mit Kindergottesdienst; danach das Sonntagsbrot bei Fontaine: Regel Sonntags, 10 Uhr → Sonntags und an den evangelischen Feiertagen, 10 Uhr
+- Gottesdienst, danach Kirchenkaffee mit dem, was die Kinder bei Anwen Prydderch gebacken haben: Regel Sonntags, 11 Uhr → Sonntags und an den evangelischen Feiertagen, 11 Uhr
+- Hochamt der Pfarrei Klosterbrunn: Regel Sonntags, 10 Uhr → Sonntags und an den katholischen Feiertagen, 10 Uhr
+- Hochamt mit Chor und Orgel, Hauptgeläut ohne Nikolausglocke; währenddessen keine Führungen: Regel Sonntags, 10 Uhr → Sonntags und an den katholischen Feiertagen, 10 Uhr
+- Messe: Regel Sonntag 10 Uhr → Sonntag und an den katholischen Feiertagen, 10 Uhr
+- Messe, danach ins Wirtshaus am Dónalsplatz: Regel Sonntags, 10 Uhr → Sonntags und an den katholischen Feiertagen, 10 Uhr
+- Messe; Pfarrer Lessard läutet die alte Glocke von vor 1491 selbst: Regel Sonntags, 10 Uhr → Sonntags und an den katholischen Feiertagen, 10 Uhr
+
 ## 2026-12-30 · `d184509f` Firbrook II: Seraphinas Besuch am Meer ohne falschen Rückverweis auf den historischen Graham
 
 **Fahrzeuge, Teams und Feste** (6)
