@@ -6,6 +6,55 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `c1bde9ec` Merge pull request #17 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (22)
+
+- Andreas Timmen: Ämter Landwirt → Landwirt; Landwirt — hält Angler Rotvieh und berät den Kreis bei Einsätzen in de
+- Bente Zeller: Ort (Art) Viertel → Organisation
+- Bettina Renken: Ämter Apotheke → Mitarbeiterin der Apotheke; Apotheke
+- Britta-Lene Hachmann: Ämter Hofnachfolgerin → Hofnachfolgerin; Hofnachfolgerin — hält Bienenvölker
+- Eilert Kolbe: Ort (Art) Viertel → Organisation; Ämter Hält **Angler Rotvieh und Bunte Bentheimer** → Landwirt — hält Angler Rotvieh und Bunte Bentheimer
+- Frida Lindqvist: Ort – → Osterlund; Ort (Art) – → Viertel; Ämter Osterlund → Imkerin; Osterlund
+- Gisa Brodersen: Ämter Fleisch und Wurst → Lehrkraft in Teilzeit
+- Grietje Vollertsen: Ort Osterlund → Dorfplatz 14; Ort (Art) Viertel → Wohnung; Ämter bereits als Älteste des Ortes etabliert — übernimmt hier zusätzlich de → Älteste des Orts; bereits als Älteste des Ortes etabliert — übernimmt hier zusätzlich de; Wohnort – → Dorfplatz 14
+- Hanne-Kathrin Sievers: Ämter Käserei → Käserei; Käserin — verkauft ab Hof
+- **neu:** Ilona Naumann (person) – Alter 53; Ämter Mitarbeiterin der Apotheke; Ort Osterlund
+- Jan-Hauke Timmen: Ämter Neffe von Andreas Timmen → Neffe von Andreas Timmen; Neffe — hilft auf dem Hof mit
+- Janina Schnoor: Ort (Art) Viertel → Organisation
+- Klaus-Peter Ehmke: Ort Reetum → Osterlund; Ämter Maschinist → Maschinist; Landwirt — fährt beim THW den MzKW
+- Kord Meins: Ämter Bruder von Volker Meins → Bruder von Volker Meins; Schmied — ist der jüngere der beiden
+- Laura Kramp: Ämter Hofnachfolgerin → Hofnachfolgerin; Hofnachfolgerin — hält Bunte Bentheimer und übernimmt von ihren Eltern
+- Marc Ehlers: Ort Osterlund → Heidhof; Ort (Art) Organisation → Wohnung; Wohnort – → Heidhof
+- Onno Deters: Ort (Art) Organisation → Viertel
+- Rico Dabelstein: Ort (Art) Viertel → Organisation
+- Ulfert Grotkopp: Ort (Art) Viertel → Organisation
+- Wendel Harms: Ämter Hof im Ring → Hof im Ring; Landwirt — hält Milchvieh
+- Wendelin Schierhorn: Ort Reetum → Osterlund; Ort (Art) Organisation → Viertel; Ämter Maschinist → Landmaschinenmechaniker; Maschinist
+- Wiebke Tewes: Ort (Art) Viertel → Organisation; Ämter Gerätewartin; Gerätewartin — ausführlich in Kapitel IV → Gerätewartin
+
+**Orte und Bauwerke** (14)
+
+- **neu:** Dorfplatz (straße) – liegt in Osterlund
+- **neu:** Dorfplatz 10 (adresse)
+- **neu:** Dorfplatz 11 (adresse)
+- **neu:** Dorfplatz 12 (adresse)
+- **neu:** Dorfplatz 13 (adresse)
+- **neu:** Dorfplatz 14 (adresse)
+- **neu:** Dorfplatz 2 (adresse)
+- **neu:** Dorfplatz 3 (adresse)
+- **neu:** Dorfplatz 4 (adresse)
+- **neu:** Dorfplatz 5 (adresse)
+- **neu:** Dorfplatz 6 (adresse)
+- **neu:** Dorfplatz 7 (adresse)
+- **neu:** Dorfplatz 8 (adresse)
+- **neu:** Dorfplatz 9 (adresse)
+
+**Fahrzeuge, Teams und Feste** (2)
+
+- Fackelwanderung durchs Bergland: Ort beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (13,9 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.** → beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (29 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.**
+- Fackelwanderung durchs Bergland: Ort beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (13,9 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.** → beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (29 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.**
+
 ## 2026-12-30 · `a34eca9f` Merge pull request #16 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (23)
