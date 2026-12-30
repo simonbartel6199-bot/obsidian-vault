@@ -4,35 +4,47 @@ dokumentart: arbeit
 abarbeiten: true
 tags: [bericht, nachtpruefung]
 ---
-# Nachtprüfung Firbrook 2026-12-29
+# Nachtprüfung Firbrook 2026-12-30
 
-*Ganzer Kanon der Welt Firbrook, automatisch in der Nacht geprüft. 1 Befunde offen, **1 neu**, 2 seit der letzten Nacht erledigt; 61 weitere sind durch das Ausnahmenregister gedeckt. Geändert wird nichts – Korrekturen nur nach deinem OK.*
+*Ganzer Kanon der Welt Firbrook, automatisch in der Nacht geprüft. 4 Befunde offen, **3 neu**, 0 seit der letzten Nacht erledigt; 61 weitere sind durch das Ausnahmenregister gedeckt. Geändert wird nichts – Korrekturen nur nach deinem OK.*
 
 *Erledigte Punkte abhaken. Sind alle abgehakt, verschwindet der Bericht von selbst; bleibt etwas offen, kommt es in den nächsten Bericht.*
 
 ## Inhaltlich (Claude)
 
-- [ ] **Fehler (Werkzeug)** · [[Wochenraster_Firbrook]] ↔ [[Tagesblatt_Firbrook]]: Das Wochenraster sagt in Z. 9 „sieben Tage ab der Zeit der Geschichte“, zeigt aber Mo 28.12.2026 bis So 03.01.2027 (Z. 11–100); das Tagesblatt nennt in Z. 13 als Zeit der Geschichte Di 22.12.2026, 15:20 Uhr. Ursache: `werwo.py raster` startet mit `weltdb.welttag()` („mindestens heute“, weltdb.py Z. 2844), das Tagesblatt mit dem Erzählstand. Für die laufende Geschichte fehlen so der 22. bis 27.12. mit Heiligabend und Weihnachten – soll das Raster wie das Tagesblatt beim Erzählstand anfangen?
-- [ ] **Fehler (Werkzeug)** · [[Persoenliche_Terminkalender]] ↔ `Werkzeuge/kapitel_pruefen.py`: Für Simon am Di 22.12.2026 meldet die Kapitelprüfung „laut Kalender … 15 Uhr Glühweinstand“ (Hinweise zu Kapitel 001 Z. 34, 115, 224, 293, 589). Der Terminkalender (Z. 81) und das Tagesblatt sagen „an den vier Adventswochenenden ab 15 Uhr, unter der Woche ab 17 Uhr“; an einem Dienstag gilt 17 Uhr. Die Kapitelköpfe („Simon: 17 Uhr Glühweinstand“) stimmen, das Werkzeug nimmt die erste Uhrzeit ohne den Wochentag. Die erwartete Ausgabe `tests/erwartet/testfall_kapitel_001.txt` enthält denselben Fehler.
+- [ ] **Rückfrage** · [[Themenband_Bildung#2 · Grundschulen und Dorfschule]] ↔ [[Viertelband_Unterstadt]]: Der Themenband sagt in Z. 82 „Die Schule an der Nualastraße trägt den Namen der Heilerin, die 1349 die Pestkranken pflegte“; die Schule heißt aber überall „Grundschule Unterstadt“ (Themenband Bildung Z. 19, 47; Viertelband Unterstadt Z. 330, 437), den Namen der Heilerin trägt laut Viertelband Unterstadt Z. 144 die Nualastraße. Ist die Straße gemeint (dann „Die Schule liegt an der Straße, die den Namen der Heilerin trägt“) oder hat die Schule einen Beinamen? (Kanon)
 
-*Gelesen: Ausnahmenregister ganz; Diffs seit der letzten Nacht von Kapitel 001 „Advent im Tal“ (Céline im roten Koller, neuer Strang 9 Rosenstraße 14:46–15:24), Chronik, Nachrichtenprotokoll, Regeln Storytelling (Einsatzkleidung), Sportchronik, Tagesblatt, Wochenraster und Namensregister (Stand-Datum); gegengeprüft mit Kapitel 001 (Stränge 1–5), Persoenliche_Terminkalender, Stichwortnotiz Glühweinstand der Feuerwehr, Organisationsband Feuerwehr (Koller, Kapitel 12) und `einsatzkleidung.py` (Céline Marchand, Zugführerin: roter Koller passt). Strang 9 stimmt mit Chronik 14:46/15:00/15:20 überein (drei Rollen, zwei mit Rentieren, eine mit Sternen; Stern vom Vater gerettet; leere Schachtel von Justine im Charger).*
+Gelesen: Rotationsband Themenband_Bildung ganz (keine Kanonänderung seit der letzten Nacht), dazu Ausnahmenregister; gegengeprüft gegen Gebäudeführer (ST-18, ST-19, ST-27), Bauwerksbuch Kloster (Kap. 9), Viertelbände Gartenfeld, Fischerwiek und Unterstadt, Buch der Menschen Firbrook und Dörfer, Organisationsbände Stadtwerke, Rettungsdienst und Feuerwehr, Personenband Feuerwehr, Themenbände Gesundheitsversorgung, Nahverkehr, Kultur und Medien, Buch der kleinen Vereine, Terminregister, Stadtbuch, Gesellschaftsstruktur und die Stichwortnotizen; Alter aller 56 benannten Personen, Klassen- und Beschäftigtensummen, Schulplätze (1.700 + 950 + 240 = 2.890), Gelände 320 × 230 m ≈ 7,4 ha und Pflegeschule 3 × 25 = 75 stimmen. Erledigt ohne Befund: „Volkshochschule und Musikschule in der Altstadt“ ist richtig, die Neustadt liegt in der Altstadt (Stadtbuch Z. 30); „Stadtwerke nehmen jedes Jahr fünf Auszubildende“ passt zu 15 bis 17 Auszubildenden bei drei bis dreieinhalb Jahren (Organisationsband Stadtwerke Z. 256).
 
 ## Neu seit der letzten Nacht
 
-### Fehler (1)
+### Fehler (3)
 
+- [ ] Fuhrpark: Angabe weicht von der Herstellerangabe ab: dokument: Fuhrparkdokument_MacPherson_Hof · fahrzeug: Farmer 308 · zeile: 85 · modell: Fendt Farmer 308, Baujahr 1996 · merkmal: drehmoment_nm (Nm) · angabe: 353 · hersteller: 337 · quelle: https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA · abgerufen: 2026-12-30 %%fp:3a7b49e23c02%%
+- [ ] Fuhrpark: Angabe weicht von der Herstellerangabe ab: dokument: Fuhrparkdokument_MacPherson_Hof · fahrzeug: Farmer 308 · zeile: 87 · modell: Fendt Farmer 308, Baujahr 1996 · merkmal: bodenfreiheit_mm (mm) · angabe: 490 · hersteller: 430 · quelle: https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA · abgerufen: 2026-12-30 %%fp:9f3b94f23faf%%
+- [ ] Fuhrpark: Angabe weicht von der Herstellerangabe ab: dokument: Fuhrparkdokument_MacPherson_Hof · fahrzeug: Farmer 308 · zeile: 87 · modell: Fendt Farmer 308, Baujahr 1996 · merkmal: leergewicht_kg (kg) · angabe: 4180 · hersteller: 4110 · quelle: https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA · abgerufen: 2026-12-30 %%fp:a5d54bf4fd93%%
+
+## Noch offen aus früheren Berichten
+
+### Aus dem Bericht vom 2026-12-29
+
+- [ ] **Fehler (Werkzeug)** · [[Wochenraster_Firbrook]] ↔ [[Tagesblatt_Firbrook]]: Das Wochenraster sagt in Z. 9 „sieben Tage ab der Zeit der Geschichte“, zeigt aber Mo 28.12.2026 bis So 03.01.2027 (Z. 11–100); das Tagesblatt nennt in Z. 13 als Zeit der Geschichte Di 22.12.2026, 15:20 Uhr. Ursache: `werwo.py raster` startet mit `weltdb.welttag()` („mindestens heute“, weltdb.py Z. 2844), das Tagesblatt mit dem Erzählstand. Für die laufende Geschichte fehlen so der 22. bis 27.12. mit Heiligabend und Weihnachten – soll das Raster wie das Tagesblatt beim Erzählstand anfangen?
+- [ ] **Fehler (Werkzeug)** · [[Persoenliche_Terminkalender]] ↔ `Werkzeuge/kapitel_pruefen.py`: Für Simon am Di 22.12.2026 meldet die Kapitelprüfung „laut Kalender … 15 Uhr Glühweinstand“ (Hinweise zu Kapitel 001 Z. 34, 115, 224, 293, 589). Der Terminkalender (Z. 81) und das Tagesblatt sagen „an den vier Adventswochenenden ab 15 Uhr, unter der Woche ab 17 Uhr“; an einem Dienstag gilt 17 Uhr. Die Kapitelköpfe („Simon: 17 Uhr Glühweinstand“) stimmen, das Werkzeug nimmt die erste Uhrzeit ohne den Wochentag. Die erwartete Ausgabe `tests/erwartet/testfall_kapitel_001.txt` enthält denselben Fehler.
 - [ ] Fuhrpark: Angabe weicht von der Herstellerangabe ab: dokument: Fuhrparkdokument_Feuerwehr · fahrzeug: 1/10-2 · zeile: 378 · modell: Ford Explorer EV, Baujahr 2025 · merkmal: zul_gesamtmasse_kg (kg) · angabe: 2675 · hersteller: 2740 · quelle: https://ford.de/content/dam/guxeu/de/documents/brochures/cars/explorer/Technische_Daten_des_neuen_Ford_Explorer.pdf · abgerufen: 2026-12-29 %%fp:9439613a008f%%
 
 ## Gesamtstand
 
 | Welt | Prüfung | Art | Anzahl |
 |---|---|---|---|
-| Firbrook | Fuhrpark: Angabe weicht von der Herstellerangabe ab | Fehler | 1 |
+| Firbrook | Fuhrpark: Angabe weicht von der Herstellerangabe ab | Fehler | 4 |
 
 ## Alle Befunde
 
-> [!note]- Firbrook · Fuhrpark: Angabe weicht von der Herstellerangabe ab (1)
+> [!note]- Firbrook · Fuhrpark: Angabe weicht von der Herstellerangabe ab (4)
 > - dokument: Fuhrparkdokument_Feuerwehr · fahrzeug: 1/10-2 · zeile: 378 · modell: Ford Explorer EV, Baujahr 2025 · merkmal: zul_gesamtmasse_kg (kg) · angabe: 2675 · hersteller: 2740 · quelle: https://ford.de/content/dam/guxeu/de/documents/brochures/cars/explorer/Technische_Daten_des_neuen_Ford_Explorer.pdf · abgerufen: 2026-12-29
+> - dokument: Fuhrparkdokument_MacPherson_Hof · fahrzeug: Farmer 308 · zeile: 85 · modell: Fendt Farmer 308, Baujahr 1996 · merkmal: drehmoment_nm (Nm) · angabe: 353 · hersteller: 337 · quelle: https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA · abgerufen: 2026-12-30
+> - dokument: Fuhrparkdokument_MacPherson_Hof · fahrzeug: Farmer 308 · zeile: 87 · modell: Fendt Farmer 308, Baujahr 1996 · merkmal: bodenfreiheit_mm (mm) · angabe: 490 · hersteller: 430 · quelle: https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA · abgerufen: 2026-12-30
+> - dokument: Fuhrparkdokument_MacPherson_Hof · fahrzeug: Farmer 308 · zeile: 87 · modell: Fendt Farmer 308, Baujahr 1996 · merkmal: leergewicht_kg (kg) · angabe: 4180 · hersteller: 4110 · quelle: https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA · abgerufen: 2026-12-30
 
 ## Durch das Ausnahmenregister gedeckt (61)
 
@@ -116,16 +128,6 @@ So viele Stellen wurden angesehen. Steht dort 0, wurde nichts geprüft; das hei�
 | Firbrook | Quelle der Stichwortnotiz gibt es nicht | 3896 |
 | Firbrook | Zahl der Stichwortnotiz steht in keiner Quelle | 706 |
 | Firbrook | Wohnort und Hausbuch passen nicht zusammen | 8 |
-| Firbrook | Fuhrpark: Angabe weicht von der Herstellerangabe ab | 98 |
-| Firbrook | Fuhrpark: Angabe noch ohne recherchierte Herstellerangabe | 575 |
+| Firbrook | Fuhrpark: Angabe weicht von der Herstellerangabe ab | 175 |
+| Firbrook | Fuhrpark: Angabe noch ohne recherchierte Herstellerangabe | 462 |
 
-## Seit der letzten Nacht geändert
-
-- 10 Welten/Firbrook/Bände/Namensregister_neutral.md (+1 / −1)
-- 10 Welten/Firbrook/Erzählgrundlagen/Chronik_Firbrook.md (+6 / −3)
-- 10 Welten/Firbrook/Erzählgrundlagen/Nachrichtenprotokoll_Firbrook.md (+6 / −6)
-- 10 Welten/Firbrook/Erzählgrundlagen/Regeln_Storytelling_Firbrook.md (+1 / −0)
-- 10 Welten/Firbrook/Erzählgrundlagen/Sportchronik_Firbrook.md (+1 / −1)
-- 10 Welten/Firbrook/Erzählgrundlagen/Tagesblatt_Firbrook.md (+1 / −1)
-- 10 Welten/Firbrook/Erzählgrundlagen/Wochenraster_Firbrook.md (+13 / −13)
-- 10 Welten/Firbrook/Geschichten/Advent im Tal/Kapitel 001.md (+66 / −1)

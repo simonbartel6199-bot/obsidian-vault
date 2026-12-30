@@ -1,7 +1,353 @@
 {
  "zweck": "Recherchierte Herstellerangaben für die Fahrzeuge der Fuhrparkdokumente (hersteller.py). Werte in Normeinheit, jeder mit https-Quelle und Abrufdatum; Farben werden nicht geprüft. Einträge nur über „hersteller.py eintragen“.",
- "stand": "2026-12-29",
+ "stand": "2026-12-30",
  "modelle": {
+  "Fendt 826 Vario Gen5|2025": {
+   "bezeichnung": "Fendt 826 Vario Gen5",
+   "baujahr": "2025",
+   "werte": {
+    "leistung_kw": {
+     "wert": 191,
+     "quelle": "https://api.fendt.com/techdata/GB/en/1519888",
+     "abgerufen": "2026-12-30"
+    },
+    "leistung_ps": {
+     "wert": 260,
+     "quelle": "https://api.fendt.com/techdata/GB/en/1519888",
+     "abgerufen": "2026-12-30"
+    },
+    "leistung_kw_zusatz": {
+     "wert": 208,
+     "quelle": "https://api.fendt.com/techdata/GB/en/1519888",
+     "abgerufen": "2026-12-30"
+    },
+    "leistung_ps_zusatz": {
+     "wert": 283,
+     "quelle": "https://api.fendt.com/techdata/GB/en/1519888",
+     "abgerufen": "2026-12-30"
+    },
+    "drehmoment_nm": {
+     "wert": 1450,
+     "quelle": "https://api.fendt.com/techdata/GB/en/1519888",
+     "abgerufen": "2026-12-30"
+    },
+    "hubraum_l": {
+     "wert": 7.926,
+     "quelle": "https://api.fendt.com/techdata/GB/en/1519888",
+     "abgerufen": "2026-12-30"
+    },
+    "zylinder": {
+     "wert": 6,
+     "quelle": "https://www.koneviesti.fi/en/konedata/traktorit/fendt/fendt-826-832-vario-gen5",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Fendt-Datenblatt nennt die Zylinderzahl nicht; Fachzeitschrift Koneviesti: AGCO Power Core80, 6TI"
+    },
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "4x4"
+     ],
+     "quelle": "https://api.fendt.com/techdata/GB/en/1519888",
+     "abgerufen": "2026-12-30"
+    },
+    "tank_l": {
+     "wert": 535,
+     "quelle": "https://api.fendt.com/techdata/GB/en/1519888",
+     "abgerufen": "2026-12-30"
+    },
+    "vmax_kmh": {
+     "wert": 60,
+     "quelle": "https://api.fendt.com/techdata/GB/en/1519888",
+     "abgerufen": "2026-12-30"
+    },
+    "laenge_mm": {
+     "von": 5267,
+     "bis": 5663,
+     "quelle": "https://api.fendt.com/techdata/GB/en/1519888",
+     "abgerufen": "2026-12-30"
+    },
+    "breite_mm": {
+     "wert": 2751,
+     "quelle": "https://api.fendt.com/techdata/GB/en/1519888",
+     "abgerufen": "2026-12-30"
+    },
+    "hoehe_mm": {
+     "wert": 3330,
+     "quelle": "https://api.fendt.com/techdata/GB/en/1519888",
+     "abgerufen": "2026-12-30",
+     "hinweis": "ohne Fendt Guide; mit 3.350 mm"
+    },
+    "radstand_mm": {
+     "wert": 3020,
+     "quelle": "https://api.fendt.com/techdata/GB/en/1519888",
+     "abgerufen": "2026-12-30"
+    },
+    "bodenfreiheit_mm": {
+     "wert": 650,
+     "quelle": "https://api.fendt.com/techdata/GB/en/1519888",
+     "abgerufen": "2026-12-30"
+    },
+    "leergewicht_kg": {
+     "wert": 9900,
+     "quelle": "https://api.fendt.com/techdata/GB/en/1519888",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Fendt nennt Betriebsgewicht (mit üblichem Zubehör, ±5 %)"
+    },
+    "zul_gesamtmasse_kg": {
+     "wert": 17500,
+     "quelle": "https://api.fendt.com/techdata/GB/en/1519888",
+     "abgerufen": "2026-12-30",
+     "hinweis": "bis 40 km/h; bis 60 km/h 16.000 kg"
+    }
+   }
+  },
+  "Fendt Farmer 308|1996": {
+   "bezeichnung": "Fendt Farmer 308",
+   "baujahr": "1996",
+   "werte": {
+    "leistung_kw": {
+     "wert": 63,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+    },
+    "leistung_ps": {
+     "wert": 86,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+    },
+    "drehmoment_nm": {
+     "wert": 337,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998 (ab 1991: 337 Nm bei 1.550/min)"
+    },
+    "hubraum_l": {
+     "wert": 4.154,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+    },
+    "zylinder": {
+     "wert": 4,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+    },
+    "antrieb": {
+     "wert": [
+      "allrad"
+     ],
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+    },
+    "tank_l": {
+     "wert": 108,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+    },
+    "laenge_mm": {
+     "wert": 4000,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+    },
+    "breite_mm": {
+     "wert": 2125,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+    },
+    "hoehe_mm": {
+     "wert": 2650,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998; mit Niedrigkabine 2.580 mm"
+    },
+    "radstand_mm": {
+     "wert": 2280,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+    },
+    "bodenfreiheit_mm": {
+     "wert": 430,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+    },
+    "leergewicht_kg": {
+     "wert": 4110,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+    }
+   }
+  },
+  "Fendt Farmer 5 S|1971": {
+   "bezeichnung": "Fendt Farmer 5 S",
+   "baujahr": "1971",
+   "werte": {
+    "leistung_kw": {
+     "wert": 47.6,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_5_S/SA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Angaben laut Seite aus dem Original-Datenblatt Fendt Farmer 5 S von 1971"
+    },
+    "leistung_ps": {
+     "wert": 65,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_5_S/SA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Angaben laut Seite aus dem Original-Datenblatt Fendt Farmer 5 S von 1971"
+    },
+    "hubraum_l": {
+     "wert": 3.402,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_5_S/SA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Angaben laut Seite aus dem Original-Datenblatt Fendt Farmer 5 S von 1971"
+    },
+    "zylinder": {
+     "wert": 4,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_5_S/SA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Angaben laut Seite aus dem Original-Datenblatt Fendt Farmer 5 S von 1971"
+    },
+    "antrieb": {
+     "wert": [
+      "hinterrad"
+     ],
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_5_S/SA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Angaben laut Seite aus dem Original-Datenblatt Fendt Farmer 5 S von 1971; Hinterradausführung (5 SA = Allrad)"
+    },
+    "laenge_mm": {
+     "wert": 3820,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_5_S/SA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Angaben laut Seite aus dem Original-Datenblatt Fendt Farmer 5 S von 1971"
+    },
+    "breite_mm": {
+     "wert": 1980,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_5_S/SA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Angaben laut Seite aus dem Original-Datenblatt Fendt Farmer 5 S von 1971"
+    },
+    "hoehe_mm": {
+     "wert": 2450,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_5_S/SA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Angaben laut Seite aus dem Original-Datenblatt Fendt Farmer 5 S von 1971"
+    },
+    "radstand_mm": {
+     "wert": 2246,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_5_S/SA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Angaben laut Seite aus dem Original-Datenblatt Fendt Farmer 5 S von 1971"
+    },
+    "bodenfreiheit_mm": {
+     "wert": 410,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_5_S/SA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Angaben laut Seite aus dem Original-Datenblatt Fendt Farmer 5 S von 1971"
+    },
+    "leergewicht_kg": {
+     "wert": 2945,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_5_S/SA",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Angaben laut Seite aus dem Original-Datenblatt Fendt Farmer 5 S von 1971"
+    }
+   }
+  },
+  "Fendt Favorit 515 C|1998": {
+   "bezeichnung": "Fendt Favorit 515 C",
+   "baujahr": "1998",
+   "werte": {
+    "leistung_kw": {
+     "wert": 110,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Favorit_515_C",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern"
+    },
+    "leistung_ps": {
+     "wert": 150,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Favorit_515_C",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern"
+    },
+    "drehmoment_nm": {
+     "wert": 574,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Favorit_515_C",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern"
+    },
+    "zylinder": {
+     "wert": 6,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Favorit_515_C",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern"
+    },
+    "antrieb": {
+     "wert": [
+      "allrad"
+     ],
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Favorit_515_C",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern"
+    },
+    "tank_l": {
+     "wert": 210,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Favorit_515_C",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern"
+    },
+    "vmax_kmh": {
+     "von": 40,
+     "bis": 50,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Favorit_515_C",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; 40- oder 50-km/h-Ausführung"
+    },
+    "laenge_mm": {
+     "wert": 4480,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Favorit_515_C",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern"
+    },
+    "breite_mm": {
+     "wert": 2440,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Favorit_515_C",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern"
+    },
+    "hoehe_mm": {
+     "wert": 2855,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Favorit_515_C",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern"
+    },
+    "radstand_mm": {
+     "wert": 2609,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Favorit_515_C",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern"
+    },
+    "bodenfreiheit_mm": {
+     "wert": 576,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Favorit_515_C",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern"
+    },
+    "leergewicht_kg": {
+     "wert": 5540,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Favorit_515_C",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern"
+    }
+   }
+  },
   "Ford Explorer EV|2025": {
    "bezeichnung": "Ford Explorer EV",
    "baujahr": "2025",
@@ -221,6 +567,54 @@
    },
    "hinweis": "zul. Gesamtmasse aus IVECO-Eurocargo-Prospekt (Typ 160E = 16.000 kg); 'niedrige Bauart' nicht gesondert geprüft."
   },
+  "Iveco Eurocargo FF 140 E 30 WS|2009": {
+   "bezeichnung": "Iveco Eurocargo FF 140 E 30 WS",
+   "baujahr": "2009",
+   "werte": {
+    "leistung_kw": {
+     "wert": 220,
+     "quelle": "https://www.iveco.com/en-us/press-room/kit/Pages/Eurocargo_range_wider_than_ever.aspx",
+     "abgerufen": "2026-12-30"
+    },
+    "leistung_ps": {
+     "wert": 299,
+     "quelle": "https://www.iveco.com/en-us/press-room/kit/Pages/Eurocargo_range_wider_than_ever.aspx",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Iveco: 220 kW / 299 hp"
+    },
+    "hubraum_l": {
+     "wert": 5.9,
+     "quelle": "https://www.iveco.com/en-us/press-room/kit/Pages/Eurocargo_range_wider_than_ever.aspx",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Iveco: Tector 6-Zylinder 5,9 Liter"
+    },
+    "zylinder": {
+     "wert": 6,
+     "quelle": "https://www.iveco.com/en-us/press-room/kit/Pages/Eurocargo_range_wider_than_ever.aspx",
+     "abgerufen": "2026-12-30"
+    },
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "4x4"
+     ],
+     "quelle": "https://www.iveco.com/en-us/press-room/kit/Pages/Eurocargo_range_wider_than_ever.aspx",
+     "abgerufen": "2026-12-30"
+    },
+    "laenge_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "zul_gesamtmasse_kg": {
+     "nicht_pruefbar": "FF-Bezeichnung (Feuerwehrfahrgestell) nicht im Iveco-Modellprogramm; Iveco nennt für Eurocargo 4×4 (MY2008) nur 11,5 t und 15,0 t, die Zulassung hängt von Aufbau und Ablastung ab"
+    }
+   }
+  },
   "Iveco Eurocargo|2022": {
    "bezeichnung": "Iveco Eurocargo",
    "baujahr": "2022",
@@ -339,6 +733,56 @@
    },
    "hinweis": "MAN-Feuerwehrprospekt (Ausgabe 2026): TGM 13.250–320 4x4 BL, Radstände 3.650/3.950/4.250 mm, techn. zul. Gesamtgewicht 16.000 kg, Fußnote 2: 'Auch in Lastvarianten von 10 000-16 000 kg erhältlich'. Ausgabe 2017 nannte 13.000 kg."
   },
+  "MAN TGM 18.320 4×4 BL|2026": {
+   "bezeichnung": "MAN TGM 18.320 4×4 BL",
+   "baujahr": "2026",
+   "werte": {
+    "leistung_kw": {
+     "wert": 235,
+     "quelle": "https://www.man.eu/bg/en/truck/models/man-tgm-and-man-tgl/specifications/tgm_l-specifications.html",
+     "abgerufen": "2026-12-30"
+    },
+    "leistung_ps": {
+     "wert": 320,
+     "quelle": "https://www.man.eu/bg/en/truck/models/man-tgm-and-man-tgl/specifications/tgm_l-specifications.html",
+     "abgerufen": "2026-12-30"
+    },
+    "hubraum_l": {
+     "wert": 6.9,
+     "quelle": "https://www.man.eu/bg/en/truck/models/man-tgm-and-man-tgl/specifications/tgm_l-specifications.html",
+     "abgerufen": "2026-12-30",
+     "hinweis": "MAN nennt 6,9 l (D0836)"
+    },
+    "zylinder": {
+     "wert": 6,
+     "quelle": "https://www.man.eu/bg/en/truck/models/man-tgm-and-man-tgl/specifications/tgm_l-specifications.html",
+     "abgerufen": "2026-12-30"
+    },
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "4x4"
+     ],
+     "quelle": "https://www.man.eu/ntg_media/media/content_medien/doc/bw_germany_1/man-lkw-branchen-feuerwehrfahrzeuge-DE-2024.pdf",
+     "abgerufen": "2026-12-30"
+    },
+    "laenge_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "zul_gesamtmasse_kg": {
+     "wert": 18000,
+     "quelle": "https://www.man.eu/ntg_media/media/content_medien/doc/bw_germany_1/man-lkw-branchen-feuerwehrfahrzeuge-DE-2024.pdf",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Broschüre führt TGM 18.250–320 4×4 mit 18.000 kg (dort als BB)"
+    }
+   }
+  },
   "MAN TGS 26.430|2023": {
    "bezeichnung": "MAN TGS 26.430",
    "baujahr": "2023",
@@ -417,6 +861,36 @@
    },
    "hinweis": "Keine Typbezeichnung. 316 kW (430 PS) ist eine D2676-Stufe der TGS-Generation bis 2024 (MAN Australia, MAN-Feuerwehrprospekt 2021); der Prospekt 2026 nennt stattdessen 324 kW (440 PS). zul. Gesamtmasse 8x4: MAN-Feuerwehrprospekt 2026 TGS 35.330–520 8x4 BB/BL 37.000 kg technisch; MAN-Pressemitteilung RETTmobil 2024 nennt für TGS 35.520 8x4H 32.000 kg technisch. TGS-41-t-Typen (41.000 kg technisch) erscheinen nur in Händler-Datenblättern, daher nicht in der Spanne."
   },
+  "Mercedes-Benz 1625 (Baureihe NG 80)|1984": {
+   "bezeichnung": "Mercedes-Benz 1625 (Baureihe NG 80)",
+   "baujahr": "1984",
+   "werte": {
+    "laenge_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    }
+   }
+  },
+  "Mercedes-Benz Actros|2012": {
+   "bezeichnung": "Mercedes-Benz Actros",
+   "baujahr": "2012",
+   "werte": {
+    "laenge_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    }
+   }
+  },
   "Mercedes-Benz Atego 1530 F|2026": {
    "bezeichnung": "Mercedes-Benz Atego 1530 F",
    "baujahr": "2026",
@@ -482,6 +956,96 @@
     }
    },
    "hinweis": "Typzusatz 'F' bei Mercedes-Benz nicht gefunden; geprüft gegen Atego 1530 (15 t, OM 936 220 kW). Hubraum 7.698 cm³ aus Mercedes-Benz-Special-Trucks-Datenblatt (Unimog, gleicher Motor OM 936 220 kW); Atego-Unterlagen nennen 7,7 l. Radstandliste aus Mercedes-Prospekt 'Der Atego. Der Antos.' (2016), Liste 15 t: 3560/4160/4760/5360 mm. zul. Gesamtmasse: Typenübersicht 15 t, Mercedes nennt für Atego 1530 eine 16-t-Gewichtsvariante (bauma 2025)."
+  },
+  "Mercedes-Benz LAF 1113 B/42|1983": {
+   "bezeichnung": "Mercedes-Benz LAF 1113 B/42",
+   "baujahr": "1983",
+   "werte": {
+    "laenge_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    }
+   }
+  },
+  "Mercedes-Benz MB-trac 1100|1987": {
+   "bezeichnung": "Mercedes-Benz MB-trac 1100",
+   "baujahr": "1987",
+   "werte": {
+    "leistung_kw": {
+     "wert": 81,
+     "quelle": "https://en.wikipedia.org/wiki/MB-trac",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Mercedes-Benz veröffentlicht keine Daten mehr; Wikipedia (Baumuster 441.163, 1987–1991)"
+    },
+    "leistung_ps": {
+     "wert": 110,
+     "quelle": "https://en.wikipedia.org/wiki/MB-trac",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Mercedes-Benz veröffentlicht keine Daten mehr; Wikipedia (Baumuster 441.163, 1987–1991)"
+    },
+    "drehmoment_nm": {
+     "wert": 375,
+     "quelle": "https://en.wikipedia.org/wiki/MB-trac",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Mercedes-Benz veröffentlicht keine Daten mehr; Wikipedia (Baumuster 441.163, 1987–1991)"
+    },
+    "hubraum_l": {
+     "wert": 5.958,
+     "quelle": "https://en.wikipedia.org/wiki/MB-trac",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Mercedes-Benz veröffentlicht keine Daten mehr; Wikipedia (Baumuster 441.163, 1987–1991)"
+    },
+    "zylinder": {
+     "wert": 6,
+     "quelle": "https://en.wikipedia.org/wiki/MB-trac",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Mercedes-Benz veröffentlicht keine Daten mehr; Wikipedia (Baumuster 441.163, 1987–1991)"
+    },
+    "antrieb": {
+     "wert": [
+      "allrad"
+     ],
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Mercedes-Benz_MB_trac_1100",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Mercedes-Benz veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), MB-trac 1100: Antriebstyp Allrad"
+    },
+    "vmax_kmh": {
+     "von": 30,
+     "bis": 40,
+     "quelle": "https://www.koneviesti.fi/en/konedata/traktorit/mb-trac-unimog/mb-trac-700-1100",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Mercedes-Benz veröffentlicht keine Daten mehr; Fachzeitschrift Koneviesti (Konedata MB-trac 700–1100, 1987–91)"
+    },
+    "laenge_mm": {
+     "wert": 4450,
+     "quelle": "https://www.koneviesti.fi/en/konedata/traktorit/mb-trac-unimog/mb-trac-700-1100",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Mercedes-Benz veröffentlicht keine Daten mehr; Fachzeitschrift Koneviesti (Konedata MB-trac 700–1100, 1987–91)"
+    },
+    "hoehe_mm": {
+     "wert": 2870,
+     "quelle": "https://www.koneviesti.fi/en/konedata/traktorit/mb-trac-unimog/mb-trac-700-1100",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Mercedes-Benz veröffentlicht keine Daten mehr; Fachzeitschrift Koneviesti (Konedata MB-trac 700–1100, 1987–91); Höhe mit Kabine"
+    },
+    "radstand_mm": {
+     "wert": 2600,
+     "quelle": "https://www.koneviesti.fi/en/konedata/traktorit/mb-trac-unimog/mb-trac-700-1100",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Mercedes-Benz veröffentlicht keine Daten mehr; Fachzeitschrift Koneviesti (Konedata MB-trac 700–1100, 1987–91)"
+    },
+    "leergewicht_kg": {
+     "wert": 4500,
+     "quelle": "https://www.koneviesti.fi/en/konedata/traktorit/mb-trac-unimog/mb-trac-700-1100",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Mercedes-Benz veröffentlicht keine Daten mehr; Fachzeitschrift Koneviesti (Konedata MB-trac 700–1100, 1987–91); Allrad"
+    }
+   }
   },
   "Mercedes-Benz Unimog U 5023|2023": {
    "bezeichnung": "Mercedes-Benz Unimog U 5023",
