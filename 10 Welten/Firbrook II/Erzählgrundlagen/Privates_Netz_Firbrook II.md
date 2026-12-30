@@ -56,7 +56,7 @@ An einem Freitag können fünf der sechs in derselben Halle stehen, und keiner v
 
 #### Simon ↔ Josefine
 
-**Ursprung.** Mit zwölf schrieb Josefine für die Schülerzeitung „Der Uhrenturm“ einen Nachruf auf das Klassenmeerschweinchen. Simon, zwei Klassen über ihr, antwortete mit einem Leserbrief im Namen des Verstorbenen. Beide mussten nachsitzen, und als sie zwei Stunden später herauskamen, waren sie Freunde.
+**Ursprung.** Mit zwölf schrieb Josefine für die Schülerzeitung „Der Uhrenturm“ einen Nachruf auf das Klassenmeerschweinchen. Simon, eine Klasse über ihr, antwortete mit einem Leserbrief im Namen des Verstorbenen. Beide mussten nachsitzen, und als sie zwei Stunden später herauskamen, waren sie Freunde.
 
 **Was sie voneinander wollen.** In Gruppen spielt Simon eine überspitzte Version seiner selbst, bei Josefine kann er damit aufhören. Sie ist die Einzige, der er erzählt hat, wie klein er sich in neuer Umgebung manchmal fühlt. Josefine sucht bei ihm jemanden, für den kein Witz zu schwarz ist. Er weiß als Einziger, dass sie gern so frei wäre wie ihre Mutter.
 
