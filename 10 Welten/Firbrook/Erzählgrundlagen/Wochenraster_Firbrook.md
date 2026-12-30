@@ -8,32 +8,6 @@ dokumentart: arbeit
 
 *Wo die acht laut [[Persoenliche_Terminkalender|persönlichem Terminkalender]] sein müssten, sieben Tage ab der Zeit der Geschichte; daneben das [[Tagesblatt_Firbrook|Tagesblatt]]. Vorschlag: Was erzählt wird, gilt. „kann“ = Fest oder Stand aus dem Jahreslauf, man ist dabei, wird aber nicht gebraucht. Leer = kein Termin; nachts zu Hause. Erzeugt von `Werkzeuge/werwo.py`.*
 
-## Mo 28.12.2026
-
-| | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
-|---|---|---|---|---|---|---|
-| **Simon** |  |  |  |  |  | zu Hause |
-| **Esme** |  |  |  |  | Training der zweiten Mannschaft (19:30–21:30) | zu Hause |
-| **Justine** |  |  |  |  |  | zu Hause |
-| **Maëlle** |  | Boutique (09:30–18:30) | … | … | … | zu Hause |
-| **Tristan** |  | Arbeit im Homeoffice (09:00–15:00) | … | … |  | zu Hause |
-| **Rhiannon** |  |  |  |  |  | zu Hause |
-| **Cilian** |  |  |  |  |  | zu Hause |
-| **Senara** |  |  |  |  |  | zu Hause |
-
-## Di 29.12.2026
-
-| | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
-|---|---|---|---|---|---|---|
-| **Simon** | Fahrercoach für Formelserie und Cuprennen (08:00–17:00) | … | … | … | Übungsabend (19:30–21:30) | zu Hause |
-| **Esme** | Laden (06:00–18:00) | … | … | … |  | zu Hause |
-| **Justine** | Backstube ab 5 Uhr (05:00–18:00) | … | … | … |  | zu Hause |
-| **Maëlle** |  | Boutique (09:30–18:30) | … | … | … | zu Hause |
-| **Tristan** |  | Arbeit im Homeoffice (09:00–15:00) | … | … |  | zu Hause |
-| **Rhiannon** |  |  |  |  |  | zu Hause |
-| **Cilian** |  |  |  |  |  | zu Hause |
-| **Senara** |  | Einarbeitung in die Firmenführung bei ihrem Vater (09:00–12:00) |  |  |  | zu Hause |
-
 ## Mi 30.12.2026
 
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
@@ -98,3 +72,29 @@ dokumentart: arbeit
 | **Rhiannon** |  |  |  |  |  | zu Hause |
 | **Cilian** |  |  |  |  |  | zu Hause |
 | **Senara** |  |  |  |  |  | zu Hause |
+
+## Mo 04.01.2027
+
+| | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
+|---|---|---|---|---|---|---|
+| **Simon** |  |  |  |  |  | zu Hause |
+| **Esme** |  |  |  |  | Training der zweiten Mannschaft (19:30–21:30) | zu Hause |
+| **Justine** |  |  |  |  |  | zu Hause |
+| **Maëlle** |  | Boutique (09:30–18:30) | … | … | … | zu Hause |
+| **Tristan** |  | Arbeit im Homeoffice (09:00–15:00) | … | … |  | zu Hause |
+| **Rhiannon** |  |  |  |  |  | zu Hause |
+| **Cilian** |  |  |  |  |  | zu Hause |
+| **Senara** |  |  |  |  |  | zu Hause |
+
+## Di 05.01.2027
+
+| | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
+|---|---|---|---|---|---|---|
+| **Simon** | Fahrercoach für Formelserie und Cuprennen (08:00–17:00) | … | … | … | Übungsabend (19:30–21:30) | zu Hause |
+| **Esme** | Laden (06:00–18:00) | … | … | … |  | zu Hause |
+| **Justine** | Backstube ab 5 Uhr (05:00–18:00) | … | … | … |  | zu Hause |
+| **Maëlle** |  | Boutique (09:30–18:30) | … | … | … | zu Hause |
+| **Tristan** |  | Arbeit im Homeoffice (09:00–15:00) | … | … |  | zu Hause |
+| **Rhiannon** |  |  |  |  |  | zu Hause |
+| **Cilian** |  |  |  |  |  | zu Hause |
+| **Senara** |  | Einarbeitung in die Firmenführung bei ihrem Vater (09:00–12:00) |  |  |  | zu Hause |

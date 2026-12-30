@@ -3,17 +3,13 @@ dokumentart: arbeit
 ---
 # Datenbank Firbrook
 
-*Stand 2026-12-28. Erzeugt von `Werkzeuge/pflege.py` nach dem letzten Push. Arbeitsliste, kein Kanon. Verschwindet von selbst, wenn nichts mehr anzusehen ist.*
+*Stand 2026-12-30. Erzeugt von `Werkzeuge/pflege.py` nach dem letzten Push. Arbeitsliste, kein Kanon. Verschwindet von selbst, wenn nichts mehr anzusehen ist.*
 
-**Selbstprüfung:** 0 Fehler, 0 Hinweise · **Prüfung des Kanons:** 0 Befunde · **Tests:** 26 Fälle, 1 abweichend · **Entwürfe:** [[Entwürfe Firbrook]]
-
-## Bitte ansehen
-
-- Testfall testfall_kapitel_001 weicht ab (Werkzeuge/tests/tests.py zeigt die Zeilen; gewollt → --neu)
+**Selbstprüfung:** 0 Fehler, 0 Hinweise · **Prüfung des Kanons:** 0 Befunde · **Tests:** 26 Fälle, 0 abweichend · **Entwürfe:** [[Entwürfe Firbrook]]
 
 ## Geburtstage bald
 
-*Erzählstand 28.12.2026, nächste 42 Tage:*
+*Erzählstand 30.12.2026, nächste 42 Tage:*
 
 - 05.01.2027 Di · Nuala MacPherson wird 85 · kommt in der Geschichte vor
 - 06.01.2027 Mi · Simon Bartel wird 28 · kommt in der Geschichte vor
