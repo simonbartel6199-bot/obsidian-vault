@@ -3,6 +3,7 @@
 
 Maßstab 1 : 50, 1 m = 30 px. Achsen wie im Lageplan: Nullpunkt = Hausmitte, x nach Norden entlang des Haselwegs,
 y nach Osten in den Hof. Die Straße liegt oben (Westen), Norden ist rechts, um 78 Grad gedreht wie im Lageplan.
+Die Möbel stehen wie in Kapitel 4 des Hausbuchs beschrieben, der Baum wie im Advent.
 Alle Geschosse haben denselben Nullpunkt; Treppen und Schornsteine liegen übereinander.
 
 Aufruf:
@@ -70,14 +71,15 @@ TUEREN = [
     ("Scheune unten", (1.6, 14.7), (-1, 0), (0, -1), 1.3, SW, "Scheune", "Hof, rechter Flügel", True),
     ("Scheune oben", (3.5, 17.75), (0, -1), (-1, 0), 0.75, SW, "Scheunenwohnung", "Außentreppe", True),
 ]
-# Möbel: Raum, Beschriftung, x, y, b, h, Höhe, Art ("kueche", "bank", "auto", sonst "platz"); Platzhalter, bis Kapitel 4 die Räume beschreibt
+# Möbel: Raum, Beschriftung, x, y, b, h, Höhe, Art ("kueche", "bank", "auto", "baum", sonst "platz"), wie in Kapitel 4 des Hausbuchs beschrieben
 MOEBEL = [
     ("Stube", "Bank im Erker", -3.3, -3.65, 1.6, 0.6, 0.45, "bank"),
     ("Stube", "Ofen", -4.1, -0.3, 0.55, 0.6, 1.2, "platz"),
     ("Stube", "Sofa", -3.7, 1.65, 2.0, 0.9, 0.85, "platz"),
     ("Stube", "Tisch", -3.2, 0.75, 1.0, 0.5, 0.45, "platz"),
-    ("Stube", "Sessel", -4.45, -2.0, 0.8, 0.8, 0.9, "platz"),
-    ("Stube", "Regal", -1.3, 0.3, 0.35, 1.6, 1.9, "platz"),
+    ("Stube", "Sessel", -1.75, -2.55, 0.75, 0.8, 1.1, "platz"),
+    ("Stube", "Baum", -4.5, -2.55, 1.0, 1.0, 2.2, "baum"),
+    ("Stube", "Romane", -1.3, 0.3, 0.35, 1.6, 1.9, "platz"),
     ("Wohnküche", "Herd", 3.5, -0.45, 0.65, 0.9, 0.9, "kueche"),
     ("Wohnküche", "Kühl- schrank", 3.95, -1.25, 0.6, 0.6, 1.8, "kueche"),
     ("Wohnküche", "Platte", 3.95, -2.6, 0.6, 1.35, 0.9, "kueche"),
@@ -87,19 +89,23 @@ MOEBEL = [
     ("Wohnküche", "Bank", 1.45, -2.6, 1.9, 0.45, 0.45, "platz"),
     ("Wohnküche", "Küchentisch", 1.5, -2.1, 1.8, 0.8, 0.75, "platz"),
     ("Wohnküche", "Stuhl", 1.85, -1.25, 0.42, 0.42, 0.9, "platz"), ("Wohnküche", "Stuhl", 2.65, -1.25, 0.42, 0.42, 0.9, "platz"),
+    ("Diele", "Garderobe", 0.5, -2.5, 0.3, 1.3, 1.8, "platz"),
     ("Wohnküche", "Buffet", 0.9, 0.15, 0.42, 1.3, 1.9, "platz"),
     ("Josefines Zimmer", "Bett 1,6 m", -3.6, -2.6, 1.6, 2.0, 0.5, "platz"),
     ("Josefines Zimmer", "Kommode", -4.55, 0.75, 0.5, 1.3, 0.95, "platz"),
     ("Josefines Zimmer", "Kleiderstange", -1.45, 0.7, 0.5, 1.85, 1.7, "platz"),
-    ("Josefines Zimmer", "Tisch", -3.25, 2.1, 1.1, 0.5, 0.75, "platz"),
+    ("Josefines Zimmer", "Bücher", -4.55, -2.55, 0.3, 1.2, 1.2, "platz"),
+    ("Josefines Zimmer", "Schminktisch", -3.25, 2.1, 1.1, 0.5, 0.75, "platz"),
     ("Joëlles Zimmer", "Bett 1,8 m", 2.0, -2.6, 1.8, 2.0, 0.5, "platz"),
-    ("Joëlles Zimmer", "Schrank", 0.9, 0.7, 0.6, 1.8, 2.0, "platz"),
+    ("Joëlles Zimmer", "Spiegelschrank", 0.9, 0.7, 0.6, 1.8, 2.0, "platz"),
+    ("Joëlles Zimmer", "", 3.85, -2.6, 0.4, 0.4, 0.5, "platz"),
     ("Joëlles Zimmer", "Kommode", 2.6, 2.1, 1.2, 0.5, 0.85, "platz"),
     ("Joëlles Zimmer", "Sessel", 3.7, 0.8, 0.8, 0.8, 0.85, "platz"),
-    ("Bad", "Badewanne", -0.35, -2.6, 1.65, 0.7, 0.6, "platz"),
+    ("Bad", "Badewanne", -0.3, -2.5, 1.5, 0.7, 0.6, "platz"),
     ("Bad", "Wasch- tisch", -0.85, -1.85, 0.42, 0.6, 0.85, "platz"),
     ("Bad", "WC", 0.75, -1.25, 0.55, 0.4, 0.8, "platz"),
     ("Schlafplatz", "Bett 1,4 m", -4.1, -1.65, 2.0, 1.4, 0.5, "platz"),
+    ("Schlafplatz", "Hocker", -2.05, -1.6, 0.45, 0.45, 0.5, "platz"),
     ("Schlafplatz", "Truhe", -3.6, 1.15, 1.1, 0.45, 0.5, "platz"),
     ("Speicher", "Truhe", 1.3, -1.6, 1.1, 0.55, 0.6, "platz"), ("Speicher", "Truhe", 2.6, -1.6, 1.1, 0.55, 0.6, "platz"),
     ("Speicher", "Kisten", 1.4, 1.0, 1.6, 0.6, 0.9, "platz"),
@@ -107,8 +113,10 @@ MOEBEL = [
     ("Scheune", "Werkbank", -2.6, 15.6, 0.6, 1.8, 0.9, "platz"),
     ("Scheune", "Futter", 2.7, 17.5, 0.8, 0.7, 1.0, "platz"),
     ("Scheunenwohnung", "Nähtisch", -0.25, 15.25, 1.1, 0.5, 0.75, "platz"),
-    ("Scheunenwohnung", "Camping", -2.55, 17.6, 1.8, 0.65, 0.9, "platz"),
-    ("Scheunenwohnung", "Tisch", -1.9, 16.2, 0.9, 0.9, 0.75, "platz"),
+    ("Scheunenwohnung", "Campingregal", -2.55, 17.75, 1.8, 0.5, 1.3, "platz"),
+    ("Scheunenwohnung", "Liege", -2.55, 15.25, 1.8, 0.8, 0.45, "platz"),
+    ("Scheunenwohnung", "Stoffe", 1.1, 15.25, 1.2, 0.4, 1.2, "platz"),
+    ("Scheunenwohnung", "Tisch", -1.3, 16.6, 0.8, 0.8, 0.75, "platz"),
 ]
 ANTRITT = {"Diele": [(0.4, 0.3, "Treppe")], "Flur": [(-0.45, 0.3, "Treppe von unten"), (0.4, 0.3, "Treppe zum Dachgeschoss")], "Speicher": [(-0.45, 0.3, "Treppe")]}
 BETT = {"Josefines Zimmer": [(-1.6, -1.2, "Bettseite zur Tür")], "Joëlles Zimmer": [(1.8, 0.0, "Fußende Bett")], "Schlafplatz": [(-3.0, 0.25, "Bettseite")]}
@@ -219,6 +227,7 @@ def moebel(g):
     o = []
     for raum, n, x, y, b, h, ho, art in MOEBEL:
         if GESCHOSS[raum] != g: continue
+        if art == "baum": o += [f'<circle cx="{x + b / 2:.2f}" cy="{y + h / 2:.2f}" r="{b / 2:.2f}" fill="{P["gruen"]}" stroke="{P["kontur"]}" stroke-width="0.025"/><!-- {raum}: Christbaum im Advent, Durchmesser {de(b, 1)} m -->', txt(x + b / 2, y + h / 2 + .07, n, .2, "#fff")]; continue
         o.append(re_((x, y, b, h), P["gruen2"] if art == "kueche" else P["papier"], f"{raum}: {n.replace('- ', '') or 'Unterschrank'}, {de(b, 2)} x {de(h, 2)} m", 0.025))
         if not n: continue
         hochkant = h > b * 1.15 and len(n) > 3; l = h if hochkant else b
@@ -232,7 +241,7 @@ LAGE = {  # Raumname und Fläche: unmöbliert, möbliert (x, y, Größe)
     "Stube": ((-2.7, 0.1, .36), (-2.6, -0.9, .28)), "Wohnküche": ((2.6, -0.95, .34), (2.4, 0.75, .28)), "Diele": ((0, -0.95, .28), (0, -1.0, .24)),
     "Josefines Zimmer": ((-2.7, -0.9, .32), (-2.95, 0.5, .25)), "Joëlles Zimmer": ((2.9, -1.1, .32), (2.45, 0.95, .24)), "Bad": ((.25, -1.55, .3), (.2, -1.4, .2)),
     "Flur": ((-.02, -.02, .24), (-.02, -.02, .22)), "Schlafplatz": ((-2.7, 0.0, .3), (-2.6, 0.27, .25)), "Speicher": ((2.4, 0.0, .3), (2.4, 0.1, .26)),
-    "Scheune": ((.4, 16.8, .32), (2.5, 16.6, .26)), "Scheunenwohnung": ((.4, 16.8, .32), (1.2, 16.6, .26))}
+    "Scheune": ((.4, 16.8, .32), (2.5, 16.6, .26)), "Scheunenwohnung": ((.4, 16.8, .32), (1.3, 16.7, .26))}
 def namen(g, moebliert):
     o = []
     for r in RAEUME:
@@ -297,7 +306,7 @@ def blatt(moebliert):
                                  ("Scheune unten", 10.9, -7.4, .45, 13.0, "Scheune, unten"), ("Scheune oben", 10.9, -.6, .45, 13.8, "Scheune, oben")):
         o.append(f'<g transform="translate({dx} {dy})"><!-- {s} -->'); o.append(txt(tx, ty, s, .45, fett=True)); o += geschoss(g, moebliert); o.append('</g>')
     leg = [(P["wand"], "Wand"), (P["glas"], "Fenster"), (P["ziegel"], "Schornstein"), (P["weg"], "Außentür, Vordach, Außentreppe"), (P["neben"], "Nebenfläche")]
-    if moebliert: leg += [(P["papier"], "Möbel"), (P["gruen2"], "Küchenzeile")]
+    if moebliert: leg += [(P["papier"], "Möbel"), (P["gruen2"], "Küchenzeile"), (P["gruen"], "Baum im Advent")]
     o.append(txt(-5.1, 14.3, "Legende", .35, fett=True, anker="start"))
     for i, (c, s) in enumerate(leg):
         x, y = -5.1 + 5.6 * (i // 4), 14.7 + .6 * (i % 4)

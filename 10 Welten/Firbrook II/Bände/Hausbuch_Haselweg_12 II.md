@@ -11,7 +11,7 @@ dokumentart: kanon
 
 **Pläne:** `Plaene/Haselweg_12/Haselweg_12_Lageplan.svg` (Lageplan), `Haselweg_12_Grundrisse.svg` (Grundrisse unmöbliert) und `Haselweg_12_Grundrisse_moebliert.svg` (möbliert), erzeugt von den Skripten daneben.
 
-**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss.
+**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss · 4 Räume.
 
 ---
 
@@ -77,8 +77,6 @@ Lageplan: `Plaene/Haselweg_12/Haselweg_12_Lageplan.svg`.
 
 ## 3 · Grundriss und Flächenübersicht
 
-*(Entwurf)*
-
 **Erdgeschoss**
 
 | Raum | Fläche | Himmelsrichtung |
@@ -128,3 +126,61 @@ Eine zweite Treppe über der ersten führt ins Dachgeschoss. Sie endet im **Spei
 **Die Scheune** ist unten ein einziger Raum hinter dem Tor. Der Opel Rocks steht hinter dem rechten Torflügel, am linken vorbei kommt man zu Fuß hinein. Die **Scheunenwohnung** darüber erreicht man nur über die Außentreppe, von unten führt nichts hinauf. Auch sie hat nur diesen einen Raum, unter der Dachschräge und mit der Luke als einzigem Fenster. Gekocht, gegessen und gebadet wurde immer drüben im Haus. Als Kind lief Josefine deshalb jeden Abend im Schlafanzug über den Hof, bei Schnee in Gummistiefeln.
 
 **Pläne:** alle Geschosse und die Scheune unmöbliert in `Plaene/Haselweg_12/Haselweg_12_Grundrisse.svg` und möbliert in `Plaene/Haselweg_12/Haselweg_12_Grundrisse_moebliert.svg`, erzeugt von `Haselweg_12_Grundrisse.py`.
+
+---
+
+## 4 · Räume im Detail
+
+*(Entwurf)*
+
+**Für alle Räume:** Die Mauern sind gut einen halben Meter dick, und deshalb hat jedes Fenster eine tiefe Bank, auf der etwas steht oder jemand sitzt. Auf den Böden liegen breite, alte Dielen, nur in der Diele, der Küche und der Kammer sind es große Platten aus hellem Kalkstein und im Bad kleine weiße Fliesen. Unter den Decken im Erdgeschoss laufen dunkle Eichenbalken von einer Hausseite zur anderen. Geheizt wird mit Fernwärme, und wenn es gemütlich werden soll, mit dem Ofen. Die Zimmertüren sind schwer, aus altem Holz und offen.
+
+### Erdgeschoss
+
+**Diele, 5,4 m².** Licht kommt durch die offenen Türen links und rechts. Gleich links hinter der Haustür hängt die **Garderobe**. An den Haken von Josefine ordnen sich Mäntel und Tücher von hell nach dunkel, daneben hängt Joëlles **Bademantel**, der meistens unbenutzt ist. Darunter stehen Plateau-Sneaker in einer Reihe und ein einzelnes Paar Gummistiefel für die Hühner. Rechts geht es in die Stube, links in die Wohnküche und geradeaus die Treppe hinauf. **Advent:** Um das Treppengeländer windet sich eine **Tannengirlande mit Schleifen in Altrosa**, jede selbst genäht.
+
+**Stube, 19,9 m².** Der Erker nach Westen, ein Fenster nach Süden zum Rosengarten und eines nach Osten zum Hof. Diesen Raum hat Josefine eingerichtet, und man sieht es von der Tür aus. Die Wände tragen eine **Blumentapete**, blasse Rosen auf cremefarbenem Grund. Gegenüber der Tür steht am Giebel ein cremeweißer **Kachelofen**, der noch von den Urgroßeltern ist und nach einer Stunde das halbe Haus wärmt.
+
+Links unter dem Hoffenster steht das **Samtsofa in Altrosa** mit mehr Kissen, als Menschen darauf passen. Davor hat ein niedriger Tisch mit geschwungenen Beinen seinen Platz, darauf **Bernadettes Teekanne** und eine Vase mit dem, was der Garten gerade hergibt. An der Wand neben der Tür reicht das **Bücherregal** bis fast unter die Balken. Es enthält Liebesromane, sortiert nach der Farbe der Rücken, und dazwischen ein Fach mit wahren Kriminalfällen. Josefine findet, beides handle von derselben Sache, nur mit anderem Ausgang.
+
+Rechts öffnet sich der **Erker**. Seine Sitzbank hat ein Polster mit Streublümchen, und unter dem Sitz ist eine Klappe für Decken. Hier liest Josefine, die Füße gegen den Rahmen gestemmt, und sieht dabei jeden, der durch den Haselweg kommt. Neben dem Erker steht Hervés alter **Ohrensessel**. Josefine hat ihn mit geblümtem Stoff neu bezogen. Joëlle findet, er sehe jetzt aus wie Hervé in einem Kleid, und meint das als Lob. Sie benutzt ihn, um beim Erzählen nicht zu stehen. Die Stube ist für Romane, Tee und Besuch da, und nach neun auch für alles, was Joëlle vom Tag noch loswerden will.
+
+**Advent:** Links vom Erker steht der **Baum vom Lindberg-Hof**, 2,20 m hoch, geschmückt in **Rosa, Creme und Gold**: Kugeln aus der Glasbläserei Faber, kleine Samtschleifen und warmweiße Lichter. Josefine braucht dafür einen ganzen Montag und eine Leiter. Im Erker leuchten Sterne aus cremefarbenem Papier, und über dem Ofen hängen zwei gestrickte Strümpfe. In Joëlles steckt seit dem ersten Advent ein Wunschzettel, vorgelesen hat sie ihn trotzdem.
+
+**Wohnküche, 18,5 m².** Ein Fenster nach Westen zur Straße, eines nach Osten zum Hof und daneben die rote Tür nach draußen. Hier regiert Joëlle. Gegenüber der Tür steht vor dem Schornstein der **Holzherd**, cremeweiß emailliert, mit Messingstange und einem Backofen, der seine eigenen Vorstellungen von 180 Grad hat. Im Sommer kocht sie auf zwei elektrischen Platten daneben. Links und rechts vom Herd laufen Unterschränke in Taubenblau mit einer Platte aus hellem Stein. Am Hoffenster sind die tiefe **Spüle** aus Steingut und die Waschmaschine, auf der anderen Seite der Kühlschrank und der Platz zum Schneiden.
+
+Gleich rechts neben der Tür steht **Bernadettes Buffet** aus dunklem Kirschholz mit Glastüren. Dahinter stapelt sich **Joëlles Geschirr**: Teller mit Hähnen, Tupfen, Goldrand und Fischen, von jeder Sorte höchstens zwei. Sie hat es auf Flohmärkten zusammengetragen und kennt zu jedem Stück den Verkäufer, zu manchen etwas zu gut. Im unteren Fach steht das gute Service von Bernadette, vollständig, für Beerdigungen und Weihnachten.
+
+Links unter dem Straßenfenster steht der **Küchentisch** aus Eiche mit einer Bank und zwei Stühlen. In der Platte sind Kerben von vier Generationen, und eine davon ist ein Herz mit dem Buchstaben J. Welche der beiden es geschnitzt hat, bleibt umstritten. Hier wird gegessen, erzählt und Teig ausgerollt, und auf der Bank liegt ein **Handtuch** zum Draufsetzen, Joëlles einziges Zugeständnis an Besuch. In der Fensterbank steht der Korb mit den Eiern vom Tag. Josefines Reich ist genau ein Brett über der Spüle: der achteckige **Espressokocher**, eine Handmühle und eine Dose mit Bohnen, die sie selbst geröstet hat. **Advent:** In der Küche schmückt Joëlle, und zwar mit allem. Über dem Herd blinkt eine **bunte Lichterkette**, an den Balken hängen Sterne aus Stroh neben Glasgurken und einem Rentier in Badehose, und auf dem Buffet duftet eine Schale mit Orangen und Nelken. Josefine macht vor dem Hineingehen kurz die Augen zu.
+
+**Kammer unter der Treppe, 1,4 m².** Ohne Fenster, die schmale Tür zur Diele. Staubsauger, Joëlles Einmachgläser und die Kisten mit dem Weihnachtsschmuck. Auf Josefines steht der Inhalt mit Anzahl, auf Joëlles steht „Glitzer“.
+
+### Obergeschoss
+
+**Flur, 1,7 m².** Licht fällt durch das Fenster an der Treppe herein. Drei Türen, nach Süden zu Josefine, nach Norden zu Joëlle und nach Westen ins Bad. An der Treppenwand hängen Familienfotos: Hervé und Bernadette vor der Scheune, Joëlle mit Bauch und Eistüte im Winter 2000, Josefine mit fünf in einem Kleid mit Schleife und jedes Jahr im Mai die beiden vor einem Zelt.
+
+**Josefines Zimmer, 18,2 m².** Je ein Fenster nach Westen, nach Süden über dem Rosengarten und nach Osten zum Hof, die Tür zum Flur. Es war das Schlafzimmer der Großeltern und ist der ordentlichste Raum im Haus. Die Wände sind cremeweiß, die Vorhänge zartrosa und selbst genäht. Rechts steht unter dem Straßenfenster das weiße **Bett**, 1,60 m breit, mit **Blümchen auf der Bettwäsche** und der **Lichterkette** am Fensterrahmen darüber. Daneben, in der Ecke, steht das schmale Regal mit den Lieblingsromanen, und zwischen ihnen das **Album** mit den Rosen auf dem Einband. Wer nach einem Roman greift und das Album erwischt, lernt Josefine von einer neuen Seite kennen.
+
+Am Giebel steht unter dem Südfenster **Bernadettes Kommode**, schwer und dunkel und das einzige Möbel im Raum, das nicht hell ist. Obenauf hat der **Plattenspieler** seinen Platz, daneben lehnen die Chansons. Ganz unten in der Schublade mit den Strumpfhosen liegt die Liste, die Joëlle ihr zum achtzehnten Geburtstag geschrieben hat. Unter dem Hoffenster steht der **Schminktisch** mit rundem Spiegel und Schälchen für den Schmuck. Von dort sieht sie den Campervan, und das hilft an langen Wochen.
+
+Gleich links neben der Tür läuft die **Kleiderstange** die ganze Wand entlang, 1,85 m, von Creme über Rosa bis zu den dunklen Bodys am Ende. Die Tür lässt sich schließen, was Joëlle aber nur als Hinweis versteht. **Advent:** Auf der Fensterbank zum Garten steht ein kleiner **Lichterbogen in Weiß und Gold**, und an der Kleiderstange hängt zwischen Rosa und Rot ein Zweig mit Mistel.
+
+**Joëlles Zimmer, 17,4 m².** Je ein Fenster nach Westen, nach Norden und nach Osten zum Hof, die Tür zum Flur. Die Wände sind in warmem **Terrakotta** gestrichen, die Vorhänge dunkelrot und nie zugezogen. Links steht das große **Bett**, 1,80 m breit, aus dunklem Holz, mit Decken in Rot, Rost und Safran und so vielen **Kissen**, dass es immer aussieht, als läge schon jemand darin. Gelegentlich stimmt das. Auf dem Nachttisch steht eine Flasche Lavendelöl aus der Sauna, daneben eine Kerze im Messinghalter.
+
+Rechts neben der Tür steht der **Spiegelschrank**, zwei Meter hoch und auf ganzer Breite verspiegelt. Er war teuer und ist halb leer. Unter dem Hoffenster folgt eine Kommode mit Stapeln frischer Handtücher, nach Größe gefaltet, denn darin ist sie Fachfrau. Am Nordfenster steht ein **Sessel aus rostrotem Samt**. Dort sitzt sie morgens mit dem Kaffee, sieht zu Nummer 14 hinüber und winkt. Nummer 14 hat inzwischen Vorhänge. **Advent:** Rote Glaskugeln am Fenster und ein Rentiergeweih mit Glöckchen am Bettpfosten.
+
+**Bad, 4,6 m².** Ein Fenster nach Westen mit einer Scheibe aus geriffeltem Glas, die Tür zum Flur. Geradeaus steht unter dem Fenster die **Badewanne auf vier Löwenfüßen**, frei im Raum, mit einer Handbrause aus Messing und einem runden Vorhang. Die Wände sind bis Schulterhöhe **geblümt gefliest**, kleine blaue und rosa Blüten auf Weiß, noch von Bernadette ausgesucht. Links hängt das Waschbecken unter einem Spiegelschrank, der zur Hälfte in Schächtelchen geordnet ist und zur anderen Hälfte nicht. Rechts steht das WC, von der offenen Tür aus gut zu sehen und vor allem gut zu unterhalten. Neben dem Türrahmen sitzt ein kleiner **Messinghaken für den Schlüssel**. Josefine hat ein Schildchen darüber geklebt: „Hier fehlt etwas.“ Joëlle hat daruntergeschrieben: „Mir nicht.“ **Advent:** Ein Kranz mit rosa Schleife am Fenster, und die Seife riecht nach Zimt.
+
+### Dachgeschoss
+
+**Speicher, 15,8 m².** Ein kleines Fenster nach Norden, die Treppe hinunter und die Tür zum Schlafplatz. Unter der Schräge zur Straße stehen die beiden **Truhen der Großeltern**. In Hervés liegen Zollstöcke, Mützen und das Modell der Scheune aus Streichhölzern, in Bernadettes Kleider und Stoffe. Aus denen stammt vermutlich jede dritte Schleife, die Josefine trägt. Auf der anderen Seite stapeln sich Kisten mit Schulheften und altem Spielzeug. Es riecht nach Holz und ein wenig nach Lavendel.
+
+**Schlafplatz, 11,4 m².** Ein kleines Fenster nach Süden über den Rosen, die Tür zum Speicher. Rechts steht unter der Schräge ein **Bett**, 1,40 m breit, mit einer **Flickendecke von Bernadette**, daneben ein Hocker mit Lampe. Auf dem Hocker steht ein Döschen mit **Ohrstöpseln**, eine Aufmerksamkeit des Hauses. Links wartet eine Truhe mit Bettwäsche. Hier schläft, wer nach dem dritten Glas lieber bleibt. **Advent:** Eine Lichterkette am Dachbalken.
+
+### Scheune
+
+**Scheune, 18,9 m².** Das zweiflügelige Tor nach Westen zum Hof. In der Mitte steht der **Opel Rocks** an seiner Steckdose, das Kabel reicht genau. Am südlichen Ende ist **Hervés Werkbank** mit Schraubstock und Werkzeugwand. Jedes Werkzeug hat seinen aufgemalten Umriss, und Joëlle hängt sie nach Gefühl zurück. In der nordöstlichen Ecke steht die Kiste mit dem Hühnerfutter. **Advent:** Am Tor hängt ein großer **Kranz mit cremefarbener Schleife**, und um den Rückspiegel des Opel eine sehr kleine Lichterkette.
+
+**Scheunenwohnung, 18,9 m².** Die Luke nach Westen, die Tür im Norden zur Außentreppe. Gleich rechts liegen im niedrigen Regal die **Stoffe**, nach Farben gefaltet. Daneben steht vor der Luke **Bernadettes Nähmaschine** auf ihrem Tisch, schwarz mit goldenen Ranken, das Fußpedal blank getreten. In der Ecke dahinter steht noch die schmale **Liege**, auf der Josefine als Kind geschlafen hat, heute mit geblümter Decke. Links unter der Schräge lagern im Regal **Zelt, Schlafsäcke und Campingkocher**, jede Tasche beschriftet. In der Mitte steht der alte Esstisch, auf dem sie Stoffe zuschneidet.
+
+Am Türrahmen sind Bleistiftstriche mit Jahreszahlen, von 2002 an. Der letzte ist von 2017 und steht bei 1,60 m, und Josefine sagt, da habe jemand aufgehört zu messen. Hierher kommt sie zum Nähen, zum Zuhören bei wahren Kriminalfällen und um allein zu sein. An der roten Tür klopft Joëlle. Sie wartet sogar die Antwort ab, manchmal. **Advent:** Ein einzelner **Stern aus gefaltetem Papier** in der Luke, der abends über den ganzen Hof leuchtet.

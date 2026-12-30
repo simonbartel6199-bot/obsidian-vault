@@ -51,10 +51,12 @@
 <text x="-2.70" y="2.17" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Sofa</text>
 <rect x="-3.20" y="0.75" width="1.00" height="0.50" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Stube: Tisch, 1,00 x 0,50 m -->
 <text x="-2.70" y="1.07" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Tisch</text>
-<rect x="-4.45" y="-2.00" width="0.80" height="0.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Stube: Sessel, 0,80 x 0,80 m -->
-<text x="-4.05" y="-1.53" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Sessel</text>
-<rect x="-1.30" y="0.30" width="0.35" height="1.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Stube: Regal, 0,35 x 1,60 m -->
-<text x="-1.06" y="1.10" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -1.06 1.10)">Regal</text>
+<rect x="-1.75" y="-2.55" width="0.75" height="0.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Stube: Sessel, 0,75 x 0,80 m -->
+<text x="-1.38" y="-2.08" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Sessel</text>
+<circle cx="-4.00" cy="-2.05" r="0.50" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.025"/><!-- Stube: Christbaum im Advent, Durchmesser 1,0 m -->
+<text x="-4.00" y="-1.98" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#fff">Baum</text>
+<rect x="-1.30" y="0.30" width="0.35" height="1.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Stube: Romane, 0,35 x 1,60 m -->
+<text x="-1.06" y="1.10" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -1.06 1.10)">Romane</text>
 <rect x="3.50" y="-0.45" width="0.65" height="0.90" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Herd, 0,65 x 0,90 m -->
 <text x="3.89" y="0.00" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 3.89 0.00)">Herd</text>
 <rect x="3.95" y="-1.25" width="0.60" height="0.60" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Kühlschrank, 0,60 x 0,60 m -->
@@ -76,6 +78,8 @@
 <text x="2.06" y="-0.99" font-family="Georgia, serif" font-size="0.15" text-anchor="middle" fill="#1a1a1a">Stuhl</text>
 <rect x="2.65" y="-1.25" width="0.42" height="0.42" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Stuhl, 0,42 x 0,42 m -->
 <text x="2.86" y="-0.99" font-family="Georgia, serif" font-size="0.15" text-anchor="middle" fill="#1a1a1a">Stuhl</text>
+<rect x="0.50" y="-2.50" width="0.30" height="1.30" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Diele: Garderobe, 0,30 x 1,30 m -->
+<text x="0.72" y="-1.85" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 0.72 -1.85)">Garderobe</text>
 <rect x="0.90" y="0.15" width="0.42" height="1.30" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Buffet, 0,42 x 1,30 m -->
 <text x="1.18" y="0.80" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 1.18 0.80)">Buffet</text>
 <rect x="-4.55" y="-0.60" width="0.40" height="1.20" fill="#c07a52" stroke="#2a2622" stroke-width="0.03" /><!-- Schornstein am Giebel, in allen Geschossen an derselben Stelle -->
@@ -130,18 +134,21 @@
 <text x="-4.23" y="1.40" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -4.23 1.40)">Kommode</text>
 <rect x="-1.45" y="0.70" width="0.50" height="1.85" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Josefines Zimmer: Kleiderstange, 0,50 x 1,85 m -->
 <text x="-1.13" y="1.62" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -1.13 1.62)">Kleiderstange</text>
-<rect x="-3.25" y="2.10" width="1.10" height="0.50" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Josefines Zimmer: Tisch, 1,10 x 0,50 m -->
-<text x="-2.70" y="2.42" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Tisch</text>
+<rect x="-4.55" y="-2.55" width="0.30" height="1.20" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Josefines Zimmer: Bücher, 0,30 x 1,20 m -->
+<text x="-4.33" y="-1.95" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -4.33 -1.95)">Bücher</text>
+<rect x="-3.25" y="2.10" width="1.10" height="0.50" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Josefines Zimmer: Schminktisch, 1,10 x 0,50 m -->
+<text x="-2.70" y="2.40" font-family="Georgia, serif" font-size="0.16" text-anchor="middle" fill="#1a1a1a">Schminktisch</text>
 <rect x="2.00" y="-2.60" width="1.80" height="2.00" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Joëlles Zimmer: Bett 1,8 m, 1,80 x 2,00 m -->
 <text x="2.90" y="-1.53" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Bett 1,8 m</text>
-<rect x="0.90" y="0.70" width="0.60" height="1.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Joëlles Zimmer: Schrank, 0,60 x 1,80 m -->
-<text x="1.27" y="1.60" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 1.27 1.60)">Schrank</text>
+<rect x="0.90" y="0.70" width="0.60" height="1.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Joëlles Zimmer: Spiegelschrank, 0,60 x 1,80 m -->
+<text x="1.27" y="1.60" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 1.27 1.60)">Spiegelschrank</text>
+<rect x="3.85" y="-2.60" width="0.40" height="0.40" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Joëlles Zimmer: Unterschrank, 0,40 x 0,40 m -->
 <rect x="2.60" y="2.10" width="1.20" height="0.50" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Joëlles Zimmer: Kommode, 1,20 x 0,50 m -->
 <text x="3.20" y="2.42" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Kommode</text>
 <rect x="3.70" y="0.80" width="0.80" height="0.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Joëlles Zimmer: Sessel, 0,80 x 0,80 m -->
 <text x="4.10" y="1.27" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Sessel</text>
-<rect x="-0.35" y="-2.60" width="1.65" height="0.70" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Bad: Badewanne, 1,65 x 0,70 m -->
-<text x="0.47" y="-2.18" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Badewanne</text>
+<rect x="-0.30" y="-2.50" width="1.50" height="0.70" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Bad: Badewanne, 1,50 x 0,70 m -->
+<text x="0.45" y="-2.08" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Badewanne</text>
 <rect x="-0.85" y="-1.85" width="0.42" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Bad: Waschtisch, 0,42 x 0,60 m -->
 <text x="-0.64" y="-1.57" font-family="Georgia, serif" font-size="0.12" text-anchor="middle" fill="#1a1a1a">Wasch-</text>
 <text x="-0.64" y="-1.43" font-family="Georgia, serif" font-size="0.12" text-anchor="middle" fill="#1a1a1a">tisch</text>
@@ -186,6 +193,8 @@
 <path d="M-0.95 0.30 L-1.70 0.30 A0.75 0.75 0 0 1 -0.95 -0.45" fill="none" stroke="#2a2622" stroke-width="0.035"/><!-- Tür Schlafplatz – Speicher mit Aufschlag -->
 <rect x="-4.10" y="-1.65" width="2.00" height="1.40" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Schlafplatz: Bett 1,4 m, 2,00 x 1,40 m -->
 <text x="-3.10" y="-0.88" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Bett 1,4 m</text>
+<rect x="-2.05" y="-1.60" width="0.45" height="0.45" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Schlafplatz: Hocker, 0,45 x 0,45 m -->
+<text x="-1.82" y="-1.33" font-family="Georgia, serif" font-size="0.13" text-anchor="middle" fill="#1a1a1a">Hocker</text>
 <rect x="-3.60" y="1.15" width="1.10" height="0.45" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Schlafplatz: Truhe, 1,10 x 0,45 m -->
 <text x="-3.05" y="1.44" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Truhe</text>
 <rect x="1.30" y="-1.60" width="1.10" height="0.55" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Speicher: Truhe, 1,10 x 0,55 m -->
@@ -255,12 +264,16 @@
 <path d="M3.50 17.75 L2.75 17.75 A0.75 0.75 0 0 1 3.50 17.00" fill="none" stroke="#8a1216" stroke-width="0.035"/><!-- Tür Scheunenwohnung – Außentreppe mit Aufschlag -->
 <rect x="-0.25" y="15.25" width="1.10" height="0.50" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Scheunenwohnung: Nähtisch, 1,10 x 0,50 m -->
 <text x="0.30" y="15.57" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Nähtisch</text>
-<rect x="-2.55" y="17.60" width="1.80" height="0.65" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Scheunenwohnung: Camping, 1,80 x 0,65 m -->
-<text x="-1.65" y="17.99" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Camping</text>
-<rect x="-1.90" y="16.20" width="0.90" height="0.90" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Scheunenwohnung: Tisch, 0,90 x 0,90 m -->
-<text x="-1.45" y="16.72" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Tisch</text>
-<text x="1.20" y="16.60" font-family="Georgia, serif" font-size="0.26" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Scheunenwohnung</text>
-<text x="1.20" y="16.89" font-family="Georgia, serif" font-size="0.22" text-anchor="middle" fill="#5a584f">18,9 m²</text>
+<rect x="-2.55" y="17.75" width="1.80" height="0.50" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Scheunenwohnung: Campingregal, 1,80 x 0,50 m -->
+<text x="-1.65" y="18.07" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Campingregal</text>
+<rect x="-2.55" y="15.25" width="1.80" height="0.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Scheunenwohnung: Liege, 1,80 x 0,80 m -->
+<text x="-1.65" y="15.72" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Liege</text>
+<rect x="1.10" y="15.25" width="1.20" height="0.40" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Scheunenwohnung: Stoffe, 1,20 x 0,40 m -->
+<text x="1.70" y="15.52" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Stoffe</text>
+<rect x="-1.30" y="16.60" width="0.80" height="0.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Scheunenwohnung: Tisch, 0,80 x 0,80 m -->
+<text x="-0.90" y="17.07" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Tisch</text>
+<text x="1.30" y="16.70" font-family="Georgia, serif" font-size="0.26" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Scheunenwohnung</text>
+<text x="1.30" y="16.99" font-family="Georgia, serif" font-size="0.22" text-anchor="middle" fill="#5a584f">18,9 m²</text>
 </g>
 <text x="-5.10" y="14.30" font-family="Georgia, serif" font-size="0.35" text-anchor="start" fill="#1a1a1a" font-weight="bold">Legende</text>
 <rect x="-5.1" y="14.70" width="0.55" height="0.36" fill="#5c5442" stroke="#2a2622" stroke-width="0.03"/>
@@ -277,6 +290,8 @@
 <text x="1.25" y="15.59" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Möbel</text>
 <rect x="0.5" y="15.90" width="0.55" height="0.36" fill="#8fa87a" stroke="#2a2622" stroke-width="0.03"/>
 <text x="1.25" y="16.19" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Küchenzeile</text>
+<rect x="0.5" y="16.50" width="0.55" height="0.36" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.03"/>
+<text x="1.25" y="16.79" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Baum im Advent</text>
 <text x="-5.10" y="17.40" font-family="Georgia, serif" font-size="0.25" text-anchor="start" fill="#5a584f">Gestrichelt: 2 m lichte Höhe unter der Dachschräge</text>
 <rect x="-5.1" y="18.3" width="5" height="0.12" fill="#2a2622"/><!-- Maßstabsleiste 5 m -->
 <text x="-2.60" y="18.15" font-family="Georgia, serif" font-size="0.27" text-anchor="middle" fill="#1a1a1a">5 m</text>
