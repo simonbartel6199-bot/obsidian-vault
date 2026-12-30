@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `1a50461d` Firbrook II: Terminkalender Élianne Beauchamp bestätigt, alle sechs fertig
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- **neu:** Arbeit an Heiligabend (termin) – Ort Zunftgasse 22; Regel 24. Dezember, 10 bis 14 Uhr, außer am Sonntag und Montag
+
 ## 2026-12-30 · `5500a831` Vollprofil Élianne II: freigegebenes Lektorat, Humor und Charme ohne neue Tanzeigenheit
 
 **Fahrzeuge, Teams und Feste** (7)

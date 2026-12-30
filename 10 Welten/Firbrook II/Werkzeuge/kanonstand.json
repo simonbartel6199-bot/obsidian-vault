@@ -30122,6 +30122,14 @@
 },
 "name": "WEC, 8 Stunden am Glenhaven Ring, Rennen am 24."
 },
+"F2-T-00459": {
+"art": "termin",
+"f": {
+"ort": "Zunftgasse 22",
+"regel": "24. Dezember, 10 bis 14 Uhr, außer am Sonntag und Montag"
+},
+"name": "Arbeit an Heiligabend"
+},
 "F2-TM-00001": {
 "art": "team",
 "f": {
