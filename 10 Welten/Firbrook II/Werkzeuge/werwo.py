@@ -82,6 +82,16 @@ def erzaehlt(name, zeit):
     return None
 
 
+def reise(c, pid, d):
+    """Mehrtägige Reise ohne Uhrzeit („8. bis 12. April 2027 — WEC, 6 Stunden von Imola“): [(was, ort)] an diesem Tag."""
+    out = []
+    for i, was in c.execute("""select t.id, d.name from termin_tag t join beziehung b on b.von=t.id and b.art='termin_von' and b.zu=?
+                               join ding d on d.id=t.id where t.datum=? order by t.id""", (pid, d.isoformat())):
+        e = {k: v for k, v in c.execute("select schluessel, wert from eigenschaft where id=? and schluessel in ('regel','ort','text')", (i,))}
+        if re.match(r"\d{1,2}\. bis \d{1,2}\. \S+ \d{4}$", e.get("regel", "")): out.append((e.get("text", was), e.get("ort", "")))
+    return out
+
+
 def wo(c, name, zeit, jl=None):
     jl = IP._jahreslauf() if jl is None else jl
     pid = weltdb.finde(name)[0]
@@ -92,6 +102,8 @@ def wo(c, name, zeit, jl=None):
     for von, bis, was, ort, kann in ts:
         zeilen.append(f"{'kann: ' if kann else ''}{was} · {ort} ({von:%H:%M}–{bis:%H:%M})")
     if not ts and not e:
+        r = reise(c, pid, zeit.date())
+        if r: return [f"unterwegs: {was} · {ort}" for was, ort in r]
         h = zeit.hour
         zu = _zuhause(c, pid)
         zeilen.append(f"zu Hause{', ' + zu if zu else ''} (kein Termin)" if h >= 22 or h < 6 else "frei (kein Termin)")
@@ -113,7 +125,7 @@ def raster(c):
         for name in weltdb.SIEBEN:
             ids = weltdb.finde(name)
             if not ids: continue
-            ts = termine(c, ids[0], tag, jl)
+            ts = termine(c, ids[0], tag, jl); weg = reise(c, ids[0], tag)
             zellen = []
             for n, a, b in ZEITEN:
                 s0 = dt.datetime.combine(tag, dt.time(0)) + dt.timedelta(hours=a); s1 = dt.datetime.combine(tag, dt.time(0)) + dt.timedelta(hours=b)
@@ -123,7 +135,7 @@ def raster(c):
                     if len(w) > 60: w = w[:60].rsplit(" ", 1)[0] + " …"
                     if s0 <= t[0] < s1 or (t[0] < s0 and a == ZEITEN[0][1]): return f"{'*kann:* ' if t[4] else ''}{w} ({t[0]:%H:%M}–{t[1]:%H:%M})"
                     return "…"
-                zellen.append("<br>".join(kurz(t) for t in drin) or ("zu Hause" if n == "Nacht" else ""))
+                zellen.append("<br>".join(kurz(t) for t in drin) or (f"unterwegs: {weg[0][1]}" if weg else "zu Hause" if n == "Nacht" else ""))
             z.append(f"| **{name.split()[0]}** | " + " | ".join(x.replace("|", "/") for x in zellen) + " |")
         z.append("")
     return "\n".join(z)

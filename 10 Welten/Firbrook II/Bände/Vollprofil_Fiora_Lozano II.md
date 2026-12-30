@@ -310,8 +310,8 @@ Die andere ist **Tabea Cordier (29)**, Mechanikerin am Ford mit der Startnummer 
 - Sonntag, 13. Juni, 16 Uhr: Zieldurchfahrt
 
 **Firestone GT Series 2027, in der Corvette #87**
-- Samstag, 19. Juni, 15:45 bis 17:45 Uhr: Glenhaven Ring
-- Samstag, 21. August, 14 bis 16 Uhr: Glenhaven Ring
+- 1. Lauf, Glenhaven Ring: Donnerstag, 17. Juni, 10 bis 11 Uhr und 16:45 bis 17:45 Uhr Freies Training; Freitag, 18. Juni, 17 bis 17:30 Uhr Qualifying; Samstag, 19. Juni, 15:45 bis 17:45 Uhr Rennen
+- 3. Lauf, Glenhaven Ring: Donnerstag, 19. August, 10 bis 11 Uhr und 15 bis 16 Uhr Freies Training; Freitag, 20. August, 12 bis 12:30 Uhr Qualifying; Samstag, 21. August, 14 bis 16 Uhr Rennen
 
 Alles andere kann sein und muss nicht.
 

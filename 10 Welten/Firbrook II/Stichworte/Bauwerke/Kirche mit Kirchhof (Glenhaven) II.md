@@ -40,6 +40,7 @@ Baujahr 1852 · Blockkirche mit Anklängen an die Neugotik, Rundholz auf Feldste
   - [[Ortsband_Glenhaven II#Adressen|Ortsband_Glenhaven › Adressen]]
 - [[Persoenliche_Terminkalender II|Persoenliche_Terminkalender]]
   - [[Persoenliche_Terminkalender II#Laufende Termine|Persoenliche_Terminkalender › Laufende Termine]]
+  - [[Persoenliche_Terminkalender II#Jahreslauf|Persoenliche_Terminkalender › Jahreslauf]]
 - [[Terminkalender II|Terminkalender]]
   - [[Terminkalender II#Laufend|Terminkalender › Laufend]]
   - [[Terminkalender II#Im Jahr|Terminkalender › Im Jahr]]

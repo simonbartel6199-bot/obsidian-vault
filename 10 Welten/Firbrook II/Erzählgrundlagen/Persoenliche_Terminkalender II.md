@@ -135,7 +135,7 @@ Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und
 
 **Sonntag und an den katholischen Feiertagen, 10 Uhr — Messe** · Blockkirche in Glenhaven (DK-02) · Pfarrei Glenhaven · *formelbasiert* · [[Terminkalender II#1 · Laufende Termine|Terminkalender, Kap. 1]]
 
-**Sonntag 12 bis 15 Uhr — Essen bei den Großeltern** · Candlewick, am Hang · Wallace und Myfanwy Keogh · *formelbasiert* · [[Vollprofil_Levi_Keogh II#XIV · Typischer Alltag|Vollprofil Levi, Kap. XIV]]
+**Sonntag sowie an Weihnachten, 12 bis 15 Uhr — Essen bei den Großeltern** · Candlewick, am Hang · Wallace und Myfanwy Keogh · *formelbasiert* · [[Vollprofil_Levi_Keogh II#XIV · Typischer Alltag|Vollprofil Levi, Kap. XIV]]
 
 ### Jahreslauf
 
@@ -143,13 +143,15 @@ Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und
 
 **24. Dezember, 5 bis 13:15 Uhr — Die letzte Tour vor dem Fest** · Altstadt · Stadtwerke · *fest* · mit Abel Carpentier · [[Organisationsband_Stadtwerke II|Organisationsband Stadtwerke]]
 
+**24. Dezember, 16 Uhr — Gottesdienst an Heiligabend** · Blockkirche in Glenhaven (DK-02) · Pfarrei Glenhaven · *fest* · [[Terminkalender II#Heiligabend und Weihnachten|Terminkalender, Kap. 2]]
+
 ---
 
 ## 5 · Fiora Lozano
 
 ### Laufende Termine
 
-**Dienstag 10 Uhr — Datenbesprechung** · Halle Am Sägewerk 13 · FBM Racing · *formelbasiert* · mit Clayton Leblanc, wenn sie im Tal ist · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+**Dienstag 10 Uhr, außer während der WEC-Reisen — Datenbesprechung** · Halle Am Sägewerk 13 · FBM Racing · *formelbasiert* · mit Clayton Leblanc · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
 
 ### Jahreslauf
 
@@ -209,9 +211,37 @@ Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und
 
 **Sonntag, 13. Juni 2027, 16 Uhr — Zieldurchfahrt in Le Mans** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
 
+#### WEC am Glenhaven Ring
+
+**Donnerstag, 22. Juli 2027, 11 bis 12:30 Uhr — Erstes Freies Training der WEC am Ring** · Glenhaven Ring · Ford Racing · *fest* · [[Rennkalender II#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
+
+**Donnerstag, 22. Juli 2027, 16 bis 17:30 Uhr — Zweites Freies Training der WEC am Ring** · Glenhaven Ring · Ford Racing · *fest* · [[Rennkalender II#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
+
+**Freitag, 23. Juli 2027, 10 bis 11 Uhr — Drittes Freies Training der WEC am Ring** · Glenhaven Ring · Ford Racing · *fest* · [[Rennkalender II#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
+
+**Freitag, 23. Juli 2027, 15:20 bis 15:32 Uhr — Qualifying der Hypercars am Ring** · Glenhaven Ring · Ford Racing · *fest* · [[Rennkalender II#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
+
+**Freitag, 23. Juli 2027, 16:05 bis 16:15 Uhr — Hyperpole der Hypercars am Ring** · Glenhaven Ring · Ford Racing · *fest* · [[Rennkalender II#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
+
+**Samstag, 24. Juli 2027, 11 bis 11:15 Uhr — Warm-up der WEC am Ring** · Glenhaven Ring · Ford Racing · *fest* · [[Rennkalender II#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
+
+**Samstag, 24. Juli 2027, 16 bis 24 Uhr — Rennen der WEC am Ring, 8 Stunden** · Glenhaven Ring · Ford Racing · *fest* · [[Rennkalender II#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
+
 #### Firestone GT Series 2027 in der Corvette #87
 
+**Donnerstag, 17. Juni 2027, 10 bis 11 Uhr — Erstes Freies Training zum 1. Lauf der Firestone GT Series** · Glenhaven Ring · FBM Racing · *fest* · mit Clayton Leblanc · [[Rennkalender II#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
+
+**Donnerstag, 17. Juni 2027, 16:45 bis 17:45 Uhr — Zweites Freies Training zum 1. Lauf der Firestone GT Series** · Glenhaven Ring · FBM Racing · *fest* · mit Clayton Leblanc · [[Rennkalender II#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
+
+**Freitag, 18. Juni 2027, 17 bis 17:30 Uhr — Qualifying zum 1. Lauf der Firestone GT Series** · Glenhaven Ring · FBM Racing · *fest* · mit Clayton Leblanc · [[Rennkalender II#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
+
 **Samstag, 19. Juni 2027, 15:45 bis 17:45 Uhr — Firestone GT Series, 1. Lauf** · Glenhaven Ring · FBM Racing · *fest* · mit Clayton Leblanc · [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]]
+
+**Donnerstag, 19. August 2027, 10 bis 11 Uhr — Erstes Freies Training zum 3. Lauf der Firestone GT Series** · Glenhaven Ring · FBM Racing · *fest* · mit Clayton Leblanc · [[Rennkalender II#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
+
+**Donnerstag, 19. August 2027, 15 bis 16 Uhr — Zweites Freies Training zum 3. Lauf der Firestone GT Series** · Glenhaven Ring · FBM Racing · *fest* · mit Clayton Leblanc · [[Rennkalender II#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
+
+**Freitag, 20. August 2027, 12 bis 12:30 Uhr — Qualifying zum 3. Lauf der Firestone GT Series** · Glenhaven Ring · FBM Racing · *fest* · mit Clayton Leblanc · [[Rennkalender II#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
 
 **Samstag, 21. August 2027, 14 bis 16 Uhr — Firestone GT Series, 3. Lauf** · Glenhaven Ring · FBM Racing · *fest* · mit Clayton Leblanc · [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]]
 

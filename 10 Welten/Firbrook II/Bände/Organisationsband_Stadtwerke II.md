@@ -92,7 +92,7 @@ Unter der Geschäftsführung stehen der **kaufmännische Bereich** und fünf **t
 ### Dienstformen
 
 - **Tagdienst** Montag bis Freitag in allen Bereichen.
-- **Müllabfuhr** Montag bis Freitag von 5 bis 13:15 Uhr, ab Betriebshof.
+- **Müllabfuhr** Montag bis Freitag von 5 bis 13:15 Uhr, ab Betriebshof; an Feiertagen fährt sie nicht, die nächsten Touren nehmen mit, was liegen blieb.
 - **Schichtbetrieb** rund um die Uhr in der Netzleitstelle im Heizkraftwerk.
 - **Bereitschaft** rund um die Uhr in Netze, Erzeugung, Abwasser und Bauhof, je Bereich eine Person, bei den Netzen zwei, Netzmonteur und Rohrnetzmonteur, die von zu Hause ausrücken.
 - **Winterdienst im Schichtdienst** von November bis März: Der Bauhof räumt und streut in zwei Schichten; bei Neuschnee rücken die ersten Fahrzeuge um vier Uhr aus.

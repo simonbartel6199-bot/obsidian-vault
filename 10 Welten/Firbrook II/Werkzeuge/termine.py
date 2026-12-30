@@ -105,6 +105,22 @@ KIRCHE = {"katholischen": _WEIH | {"Neujahr", "Ostermontag", "Christi Himmelfahr
           "frei": _WEIH | {"Karfreitag", "Ostermontag"}}
 
 
+_WEC = None
+
+
+def _wec_reisen():
+    """Alle Tage der Einträge „18. bis 29. März 2027 — WEC, …“ in den persönlichen Terminkalendern."""
+    global _WEC
+    if _WEC is None:
+        _WEC = set()
+        for _, r, was, _x in lesen("Persoenliche_Terminkalender.md"):
+            m = re.match(r"(\d{1,2})\. bis (\d{1,2})\. (\S+) (\d{4})$", r)
+            if m and was.startswith("WEC,"):
+                a = dt.date(int(m[4]), MON[m[3].lower()], int(m[1]))
+                _WEC |= {a + dt.timedelta(days=k) for k in range(int(m[2]) - int(m[1]) + 1)}
+    return _WEC
+
+
 def _wt(d):
     """Wochentag für Wochentagsregeln: an Feiertagen gilt der Sonntag (Themenband Wirtschaft und Handel)."""
     return 6 if feiertag(d) else d.weekday()
@@ -129,10 +145,14 @@ def passt(regel, d):
             r = re.sub(r",?\s*außer an feiertagen", "", r)
     # Kirchen: „Sonntags und an den katholischen Feiertagen“, „… evangelischen Feiertagen“, „Sonntag sowie an Ostern und Weihnachten“
     # (Freie evangelische Gemeinde). Nur echte Sonntage und diese Tage, der 1. Mai zählt nicht mit. (Simon, 30.12.2026)
-    m = re.match(r"\s*sonntags? (?:und an den (katholischen|evangelischen) feiertagen|sowie an ostern und weihnachten)", r)
+    m = re.match(r"\s*sonntags? (?:und an den (katholischen|evangelischen) feiertagen|sowie an (?:(ostern) und )?weihnachten)", r)
     if m:
-        if d.weekday() != 6 and feiertag(d) not in KIRCHE[m[1] or "frei"]: return False
+        if d.weekday() != 6 and feiertag(d) not in (KIRCHE[m[1] or "frei"] if m[1] or m[2] else _WEIH): return False
         r = "täglich" + r[m.end():]
+    # „Dienstag 10 Uhr, außer während der WEC-Reisen“: nicht an den Tagen der eigenen WEC-Einträge (Fiora Lozano, 30.12.2026)
+    if "außer während der wec-reisen" in r:
+        if d in _wec_reisen(): return False
+        r = re.sub(r",?\s*außer während der wec-reisen", "", r)
     # Monatsspannen
     m = re.search(r"(mitte )?(" + "|".join(MON) + r")\s+(?:bis|und)\s+(mitte )?(" + "|".join(MON) + r")", r)
     if m:
