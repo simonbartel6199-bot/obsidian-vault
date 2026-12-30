@@ -5,12 +5,10 @@ dokumentart: arbeit
 
 Wird beim Schreiben fortlaufend ergänzt.
 
-> **Aufnahmekriterium.** In den Gebäudeführer kommt, was **architektonisch etwas
-> hergibt**: historische Substanz, eigenständige Bauform oder Bedeutung im Stadtbild.
+> **Aufnahmekriterium.** In den Gebäudeführer kommt, was **architektonisch etwas hergibt**: historische Substanz, eigenständige Bauform oder Bedeutung im Stadtbild.
 > Reine Nutzbauten ohne Beschreibungswert bleiben draußen und stehen nur im Stadtbuch.
 >
-> **Zu den Vorbildern:** Die genannten realen Bauten sind **Werkzeug, nicht Kanon**.
-> Sie stehen hier, damit beim Ausarbeiten des Gebäudeführers nichts verlorengeht —
+> **Zu den Vorbildern:** Die genannten realen Bauten sind **Werkzeug, nicht Kanon**. Sie stehen hier, damit beim Ausarbeiten des Gebäudeführers nichts verlorengeht —
 > in den Büchern selbst werden sie nicht genannt.
 
 ---

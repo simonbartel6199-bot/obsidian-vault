@@ -1,0 +1,31 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: LU-P-00021
+welt: "[[Lundharde]]"
+aliases: ["LU-P-00021"]
+alter: 54
+viertel: []
+organisation: ["[[Feuerwehr Frederikskoog]]"]
+rolle: "Grachtenhaus am Markt"
+ort: ["[[Frederikskoog]]"]
+ort_art: "Organisation"
+quelle: ["Buch_der_Kreiswehren"]
+tags: [lundharde, stichwort, person, entwurf]
+---
+# Bernd-Christian de Jong
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+54 Jahre · Grachtenhaus am Markt · Feuerwehr Frederikskoog
+
+## Stichworte
+- Bernd-Christian de Jong (54), Grachtenhaus am Markt, repariert jedes Fahrrad im Ort
+
+## Verbunden mit
+- [[Feuerwehr Frederikskoog]]
+
+## Fundstellen
+- [[Buch_der_Kreiswehren#Erweiterter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

@@ -3,8 +3,7 @@ dokumentart: register
 ---
 # Zahlenregister der Lundharde
 
-Alle Kennzahlen des Kreises an einer Stelle, mit Kurzverweis auf die Quelle.
-Reines Nachschlagewerk — wer Details will, folgt dem Verweis.
+Alle Kennzahlen des Kreises an einer Stelle, mit Kurzverweis auf die Quelle. Reines Nachschlagewerk — wer Details will, folgt dem Verweis.
 
 ---
 
@@ -23,13 +22,10 @@ Reines Nachschlagewerk — wer Details will, folgt dem Verweis.
 | Holtum | 500 |
 | Osterlund | 180 |
 
-**Die Summe im Einzelnen:** Beide Städte und die sechs Gemeinden ergeben **81.980**,
-dazu **Norderhavn mit 2.500** ohne Gemeindestatus und **120** auf den zwanzig Höfen in
-Marsch und Geest — zusammen **84.600**.
+**Die Summe im Einzelnen:** Beide Städte und die sechs Gemeinden ergeben **81.980**, dazu **Norderhavn mit 2.500** ohne Gemeindestatus und **120** auf den zwanzig Höfen in Marsch und Geest — zusammen **84.600**.
 
 **Weitere Werte:**
-- Reetum: Altersmedian 39 Jahre, Dichte 5.300 Einw./km² (Ortslage), 1.050
-  (Gemeindegebiet)
+- Reetum: Altersmedian 39 Jahre, Dichte 5.300 Einw./km² (Ortslage), 1.050 (Gemeindegebiet)
 - Nesborg: Altersmedian 42 Jahre, Dichte 4.000 Einw./km² (Ortslage)
 
 *Verweis: Kreisbuch der Lundharde, Stadtbuch Reetum/Nesborg, Dorfbücher*
@@ -65,8 +61,7 @@ Marsch und Geest — zusammen **84.600**.
 | Holtum ↔ Reetum | 17,9 km |
 | Holtum ↔ Osterlund | 27,8 km |
 
-*Verweis: Kreisbuch der Lundharde, Stadtbücher, Dorfbücher, Natur und Wetter,
-Landschaftskarte*
+*Verweis: Kreisbuch der Lundharde, Stadtbücher, Dorfbücher, Natur und Wetter, Landschaftskarte*
 
 ---
 
@@ -88,8 +83,7 @@ Landschaftskarte*
 | Rettungsdienst Nesborg | rund 60 Beschäftigte |
 | THW-Kreisverband | überschlägig 90–110 Helferinnen und Helfer |
 
-*Verweis: Politisches Netz der Lundharde, Kreisbuch, Polizeibuch, Feuerwehrbücher,
-Rettungsdienst, Katastrophenschutzbuch*
+*Verweis: Politisches Netz der Lundharde, Kreisbuch, Polizeibuch, Feuerwehrbücher, Rettungsdienst, Katastrophenschutzbuch*
 
 ---
 
@@ -115,8 +109,7 @@ Rettungsdienst, Katastrophenschutzbuch*
 | Kreissparkasse Lundharde, Beschäftigte | rund 180 |
 | Wohnungsbaugesellschaft Lundharde, Bestand | rund 1.100 Wohnungen |
 
-*Verweis: Stadtbuch Reetum/Nesborg, Dorfbuch Frederikskoog, Gebäudeführer
-(Norderhavn), Höfebuch, Wirtschaft der Lundharde*
+*Verweis: Stadtbuch Reetum/Nesborg, Dorfbuch Frederikskoog, Gebäudeführer (Norderhavn), Höfebuch, Wirtschaft der Lundharde*
 
 ---
 
@@ -145,10 +138,7 @@ Rettungsdienst, Katastrophenschutzbuch*
 | Einsatzfahrzeuge und Boote gesamt | 185 — Feuerwehr, Rettungsdienst, THW, Kreis- und Bundespolizei |
 | Abrollbehälter Feuerwache Reetum | 16 — 1/AB-01 bis 1/AB-16, nicht in den 185 enthalten (kein eigenes Fahrgestell) |
 
-*Straßenkilometer aus der Landschaftskarte berechnet (Maßstab 21,17
-Einheiten = 1 km). Verweis: ÖPNV-Buch der Lundharde, Fuhrpark ÖPNV der
-Lundharde, Stadtbücher, Dorfbücher,
-Gebäudeführer*
+*Straßenkilometer aus der Landschaftskarte berechnet (Maßstab 21,17 Einheiten = 1 km). Verweis: ÖPNV-Buch der Lundharde, Fuhrpark ÖPNV der Lundharde, Stadtbücher, Dorfbücher, Gebäudeführer*
 
 ---
 
@@ -163,13 +153,9 @@ Gebäudeführer*
 | Größter Verein | Nesborger HV, 600 Mitglieder |
 | Kleinster Verein | Schachclub Nesborg, 22 Mitglieder |
 
-**Einige Vereine zählen in anderen Einheiten statt „Mitglieder"** und fließen nicht
-in die Summe ein: Kleingartenverein Am Wall (80 Parzellen), Eisenbahnverein
-Reetum (15–20), Shantychor Sandhörn (rund 25 Sänger).
+**Einige Vereine zählen in anderen Einheiten statt „Mitglieder"** und fließen nicht in die Summe ein: Kleingartenverein Am Wall (80 Parzellen), Eisenbahnverein Reetum (15–20), Shantychor Sandhörn (rund 25 Sänger).
 
-**Nicht beziffert:** Museumsbestände (keine Exponatzahlen im Kanon),
-Veranstaltungszahlen pro Jahr (Termine stehen im Kreisterminkalender, aber nicht
-als Gesamtzahl).
+**Nicht beziffert:** Museumsbestände (keine Exponatzahlen im Kanon), Veranstaltungszahlen pro Jahr (Termine stehen im Kreisterminkalender, aber nicht als Gesamtzahl).
 
 *Verweis: Vereinsbuch der Lundharde*
 

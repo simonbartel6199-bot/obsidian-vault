@@ -24,8 +24,7 @@ Klima, Naturräume, Gewässer und was daraus für den Alltag folgt.
 
 ### Herbst und Winter
 
-**Von Oktober bis März dreht der Kreis auf Nordsee.** Die Tiefs ziehen in dichter Folge
-durch:
+**Von Oktober bis März dreht der Kreis auf Nordsee.** Die Tiefs ziehen in dichter Folge durch:
 
 - **westliche bis nordwestliche Winde**, Sturm mehrfach im Monat
 - Regen an **zwölf bis vierzehn Tagen im Monat**
@@ -33,12 +32,9 @@ durch:
 
 ### Die Sturmflutsaison
 
-**Bei anhaltendem Nordwest wird das Wasser in den Westersund gedrückt und staut sich im
-Lundsee.**
+**Bei anhaltendem Nordwest wird das Wasser in den Westersund gedrückt und staut sich im Lundsee.**
 
-Daraus folgt alles Übrige: **die Deiche**, Reetums **Sturmflutschutzübungen**, das
-**Sturmflutgedenken im Februar** — und der Satz Bohlen, der in Sandhörns Hafenviertel
-in jedem Haus bereitsteht.
+Daraus folgt alles Übrige: **die Deiche**, Reetums **Sturmflutschutzübungen**, das **Sturmflutgedenken im Februar** — und der Satz Bohlen, der in Sandhörns Hafenviertel in jedem Haus bereitsteht.
 
 ### Sommer
 
@@ -46,11 +42,9 @@ in jedem Haus bereitsteht.
 
 ### Das Bergland
 
-**Steigungsregen an den Nordhängen:** 900 bis 1.000 mm. Kühler, schneereicher, kürzere
-Vegetationsperiode.
+**Steigungsregen an den Nordhängen:** 900 bis 1.000 mm. Kühler, schneereicher, kürzere Vegetationsperiode.
 
-**Der Kreis ist klimatisch zweigeteilt:** Küste und Bergland liegen dreißig Kilometer
-auseinander und haben verschiedenes Wetter.
+**Der Kreis ist klimatisch zweigeteilt:** Küste und Bergland liegen dreißig Kilometer auseinander und haben verschiedenes Wetter.
 
 ---
 
@@ -58,51 +52,41 @@ auseinander und haben verschiedenes Wetter.
 
 ### Januar und Februar
 
-**Sturmsaison auf dem Höhepunkt.** Auf dem Bergland liegt Schnee, an der Küste selten.
-Das **Sturmflutgedenken** liegt am Jahrestag der letzten schweren Flut.
+**Sturmsaison auf dem Höhepunkt.** Auf dem Bergland liegt Schnee, an der Küste selten. Das **Sturmflutgedenken** liegt am Jahrestag der letzten schweren Flut.
 
 **Reetschnitt** auf dem Rohrkamp — gefroren trägt der Boden.
 
 ### März und April
 
-**Die Stürme lassen nach.** Der **Vogelzug in die Brutgebiete** setzt ein und dauert bis
-Mai; **Nonnen- und Ringelgänse** rasten auf den Salzwiesen.
+**Die Stürme lassen nach.** Der **Vogelzug in die Brutgebiete** setzt ein und dauert bis Mai; **Nonnen- und Ringelgänse** rasten auf den Salzwiesen.
 
-**Ab April blüht das Wollgras** in den vier Hochmooren — Swartmoor, Kranmoor,
-Dodenmoor, Rothmoor.
+**Ab April blüht das Wollgras** in den vier Hochmooren — Swartmoor, Kranmoor, Dodenmoor, Rothmoor.
 
-**Zu Ostern beginnt alles gleichzeitig:** Museumsfahrten, Ansegeln, Kursaison,
-Campingplätze.
+**Zu Ostern beginnt alles gleichzeitig:** Museumsfahrten, Ansegeln, Kursaison, Campingplätze.
 
 ### Mai und Juni
 
-**Die beste Zeit.** Kurkonzerte fangen an. Die **größten Rastbestände** des Frühjahrs
-sind im Mai.
+**Die beste Zeit.** Kurkonzerte fangen an. Die **größten Rastbestände** des Frühjahrs sind im Mai.
 
-**Die Bienen von der Heidkate wandern** zu Bergmanns Äpfeln am Sünnenhang und
-Christiansens Raps am Grenzkamp.
+**Die Bienen von der Heidkate wandern** zu Bergmanns Äpfeln am Sünnenhang und Christiansens Raps am Grenzkamp.
 
 ### Juli und August
 
 **Hochsaison überall**, Gewitter über dem Bergland.
 
-**Die Glockenheide blüht ab Juli** auf den feuchten Stellen, **die Besenheide ab
-August** — Faustregel: **8. August bis 9. September**, je nach Wetterlage. Fünf
-Heideflächen liegen auf der Geest.
+**Die Glockenheide blüht ab Juli** auf den feuchten Stellen, **die Besenheide ab August** — Faustregel: **8. August bis 9. September**, je nach Wetterlage. Fünf Heideflächen liegen auf der Geest.
 
 ### September und Oktober
 
 **Erntedank, Kirchweih, Absegeln.** Kursaison und Museumsfahrten enden.
 
-**Der Herbstzug ist am intensivsten** — die größten Rastbestände des Jahres liegen
-zwischen August und Oktober.
+**Der Herbstzug ist am intensivsten** — die größten Rastbestände des Jahres liegen zwischen August und Oktober.
 
 **Ende Oktober beginnt die Sturmflutsaison.**
 
 ### November und Dezember
 
-**Dunkel und nass.** Weihnachtsmärkte — und **die Wehren fahren die meisten
-Einsätze**.
+**Dunkel und nass.** Weihnachtsmärkte — und **die Wehren fahren die meisten Einsätze**.
 
 **Ab Dezember wieder Reetschnitt.**
 
@@ -126,11 +110,9 @@ Einsätze**.
 
 ### Küste und Westersund
 
-**Sandstrand, Dünen, offene See.** Die Dünen sind niedrig und wandern; dahinter
-Graudünen mit Strandhafer, Sanddorn und Kartoffelrose.
+**Sandstrand, Dünen, offene See.** Die Dünen sind niedrig und wandern; dahinter Graudünen mit Strandhafer, Sanddorn und Kartoffelrose.
 
-**Der Westersund** verbindet Lundsee und offene Küste — **flach, mit starker
-Strömung**, weil zweimal am Tag das Wasser eines 150-km²-Sees hindurchmuss.
+**Der Westersund** verbindet Lundsee und offene Küste — **flach, mit starker Strömung**, weil zweimal am Tag das Wasser eines 150-km²-Sees hindurchmuss.
 
 ### Der Lundsee
 
@@ -140,16 +122,13 @@ Strömung**, weil zweimal am Tag das Wasser eines 150-km²-Sees hindurchmuss.
 | **Wasser** | **Salzwasser mit Tide**, über den Westersund mit dem Meer verbunden |
 | **Eis** | **friert nicht zu** — Salzgehalt, Strömung und Wassermenge verhindern es; in strengen Wintern bilden sich Eisränder in geschützten Buchten |
 
-**Der Wasseraustausch** läuft über den Sund und ist begrenzt: Der See ist brackiger als
-die offene See und salziger als seine Zuflüsse.
+**Der Wasseraustausch** läuft über den Sund und ist begrenzt: Der See ist brackiger als die offene See und salziger als seine Zuflüsse.
 
 ### Die Marsch
 
-**Grünlandgürtel entlang aller Gewässer.** **Kleiboden** — schwer, fruchtbar, bei
-Nässe unbefahrbar.
+**Grünlandgürtel entlang aller Gewässer.** **Kleiboden** — schwer, fruchtbar, bei Nässe unbefahrbar.
 
-**Grüppen** durchziehen das Grünland: flache offene Gräben, die das Wasser sammeln und
-zu den Sielen führen. **Ohne ständige Unterhaltung fällt die Marsch zurück.**
+**Grüppen** durchziehen das Grünland: flache offene Gräben, die das Wasser sammeln und zu den Sielen führen. **Ohne ständige Unterhaltung fällt die Marsch zurück.**
 
 ### Die Geest
 
@@ -160,13 +139,11 @@ zu den Sielen führen. **Ohne ständige Unterhaltung fällt die Marsch zurück.*
 | **Vier Hochmoore** | Swartmoor · Kranmoor · Dodenmoor · Rothmoor — regenwassergespeist, sauer, torfbildend |
 | **Fünf Heideflächen** | Wulfsheide · Immenheide · Steenheide · Kroonheide · Lünheide |
 
-**Die Heide ist keine Natur, sondern ein Zustand:** Ohne Beweidung oder Pflege wird sie
-in wenigen Jahrzehnten wieder Wald.
+**Die Heide ist keine Natur, sondern ein Zustand:** Ohne Beweidung oder Pflege wird sie in wenigen Jahrzehnten wieder Wald.
 
 ### Das Lehner Bergland
 
-**Geschlossen bewaldet vom Großen Buchenwald** — Rotbuche auf ganzer Fläche, in den
-feuchten Senken Erle und Esche.
+**Geschlossen bewaldet vom Großen Buchenwald** — Rotbuche auf ganzer Fläche, in den feuchten Senken Erle und Esche.
 
 | Berg | Höhe |
 |---|---|
@@ -179,11 +156,9 @@ feuchten Senken Erle und Esche.
 
 ### Bakenoog
 
-**Dünen und Salzwiesen.** Der **Deich umschließt nur das Dorf** — der übrige Teil der
-Insel liegt ungeschützt und wird bei schweren Fluten überspült.
+**Dünen und Salzwiesen.** Der **Deich umschließt nur das Dorf** — der übrige Teil der Insel liegt ungeschützt und wird bei schweren Fluten überspült.
 
-**Die Salzwiesen** stehen regelmäßig unter Wasser; hier wächst, was Salz verträgt —
-Queller, Strandaster, Andel.
+**Die Salzwiesen** stehen regelmäßig unter Wasser; hier wächst, was Salz verträgt — Queller, Strandaster, Andel.
 
 **Vorgelagert die Bakenplate**, eine Sandbank, die **bei jeder Flut untergeht**.
 
@@ -202,22 +177,15 @@ Queller, Strandaster, Andel.
 | **Nordau** | **2 m**, schmal — nur für kleine Boote |
 | **Steenbek, Krumme Au, Erlenbek** | Bäche, keinen Meter tief |
 
-**Warum das zählt:** Ein **flacher See von 150 km² reagiert schnell**. Wenig Volumen bei
-großer Fläche heißt, dass ein Meter Aufstau eine gewaltige Menge ist — **und dass der
-Wind ihn in Stunden erzeugt, nicht in Tagen.**
+**Warum das zählt:** Ein **flacher See von 150 km² reagiert schnell**. Wenig Volumen bei großer Fläche heißt, dass ein Meter Aufstau eine gewaltige Menge ist — **und dass der Wind ihn in Stunden erzeugt, nicht in Tagen.**
 
 ### Zwei Zuflüsse, drei Abflüsse
 
-**Der Lundsee liegt auf Meeresniveau.** Ein Zufluss muss also von höher kommen — und
-Höhe gibt es nur im Süden. **Deshalb kommen beide Zuflüsse aus dem Bergland:** die
-**Lehne** als langer Hauptstrom von jenseits der Kreisgrenze und die **Krumme Au** als
-kurzer Unterlauf der Steenbek. Hinaus geht es über **Bardau**, **Osterau** und die
-Meerverbindungen **Westersund** und **Nordau**.
+**Der Lundsee liegt auf Meeresniveau.** Ein Zufluss muss also von höher kommen — und Höhe gibt es nur im Süden. **Deshalb kommen beide Zuflüsse aus dem Bergland:** die **Lehne** als langer Hauptstrom von jenseits der Kreisgrenze und die **Krumme Au** als kurzer Unterlauf der Steenbek. Hinaus geht es über **Bardau**, **Osterau** und die Meerverbindungen **Westersund** und **Nordau**.
 
 ### Die Lehne — der Hauptstrom
 
-**Entspringt weit außerhalb des Kreises**, durchfließt das Lehner Bergland von Süden
-nach Norden und **mündet in den Lundsee**.
+**Entspringt weit außerhalb des Kreises**, durchfließt das Lehner Bergland von Süden nach Norden und **mündet in den Lundsee**.
 
 **Der einzige Fluss mit Einzugsgebiet jenseits der Kreisgrenze.**
 
@@ -229,13 +197,11 @@ nach Norden und **mündet in den Lundsee**.
 
 ### Bardau und Osterau — die langen Abflüsse
 
-**Sie führen das Wasser des Sees hinaus**, die Bardau nach Westen, die Osterau nach
-Osten — und **erreichen das Meer erst weit außerhalb des Kreises**.
+**Sie führen das Wasser des Sees hinaus**, die Bardau nach Westen, die Osterau nach Osten — und **erreichen das Meer erst weit außerhalb des Kreises**.
 
 **Auch sie sind lange Flüsse, nur in der anderen Richtung.**
 
-**Weil beide lang und flach sind, wirkt die Tide weit in sie hinein.** Sie sind auf
-ganzer Länge **brackig**.
+**Weil beide lang und flach sind, wirkt die Tide weit in sie hinein.** Sie sind auf ganzer Länge **brackig**.
 
 ### Die kurzen Kreisflüsse
 
@@ -247,13 +213,11 @@ ganzer Länge **brackig**.
 
 ### Die Nordau
 
-**Zweite Verbindung zwischen See und offener Küste** im Nordosten. **Tidebeeinflusst,
-brackig** — wie der Westersund, nur schmaler.
+**Zweite Verbindung zwischen See und offener Küste** im Nordosten. **Tidebeeinflusst, brackig** — wie der Westersund, nur schmaler.
 
 ### Das künstliche Netz
 
-**Grüppen** sammeln das Wasser der Marsch, **Sielzüge** führen es zu den **Sielen**, die
-es bei Ebbe hinauslassen und bei Flut schließen.
+**Grüppen** sammeln das Wasser der Marsch, **Sielzüge** führen es zu den **Sielen**, die es bei Ebbe hinauslassen und bei Flut schließen.
 
 **Ohne dieses Netz wäre die halbe Marsch nass.**
 
@@ -261,8 +225,7 @@ es bei Ebbe hinauslassen und bei Flut schließen.
 
 **Die Zuflüsse aus dem Bergland bringen Süßwasser, Sund und Nordau bringen Salz.**
 
-In den Mündungsbereichen mischt es sich — **dort ist die Artenzusammensetzung eine
-andere als weiter oben.**
+In den Mündungsbereichen mischt es sich — **dort ist die Artenzusammensetzung eine andere als weiter oben.**
 
 ---
 
@@ -272,32 +235,23 @@ andere als weiter oben.**
 
 **Auf den Dünen** Strandhafer, Sanddorn, Kartoffelrose.
 
-**In den Salzwiesen** wächst, was Salz verträgt: **Andel, Strand-Aster, Strandflieder,
-Queller, Strandsimse** und Schilf.
+**In den Salzwiesen** wächst, was Salz verträgt: **Andel, Strand-Aster, Strandflieder, Queller, Strandsimse** und Schilf.
 
-**Als Brutvögel** Kiebitz, Rotschenkel, Uferschnepfe und Brandseeschwalbe, dazu
-Schafstelze und Wiesenpieper. **Gänse und Pfeifenten weiden ganzjährig** auf den
-Flächen. Am Strand Austernfischer, Kampfläufer und Säbelschnäbler.
+**Als Brutvögel** Kiebitz, Rotschenkel, Uferschnepfe und Brandseeschwalbe, dazu Schafstelze und Wiesenpieper. **Gänse und Pfeifenten weiden ganzjährig** auf den Flächen. Am Strand Austernfischer, Kampfläufer und Säbelschnäbler.
 
 ### Seehunde
 
-**An den Stränden ohne Menschen** — Bakenoogs Westteil, die Bakenplate bei Ebbe —
-liegen **Seehunde, verlässlich und in Zahl**.
+**An den Stränden ohne Menschen** — Bakenoogs Westteil, die Bakenplate bei Ebbe — liegen **Seehunde, verlässlich und in Zahl**.
 
 ### Der brackige See
 
-**Der Salzgehalt entscheidet, wer wo lebt:** Meeresfische im Westen nahe dem Sund,
-Süßwasserfische in den Mündungen.
+**Der Salzgehalt entscheidet, wer wo lebt:** Meeresfische im Westen nahe dem Sund, Süßwasserfische in den Mündungen.
 
-Dazwischen **Aal, Hecht, Barsch, Zander** und Plattfische. Am Grund **Seegraswiesen**,
-die außer von Ringelgänsen und Pfeifenten kaum jemand frisst. Im Weichboden
-Wattschnecken und Wattwürmer.
+Dazwischen **Aal, Hecht, Barsch, Zander** und Plattfische. Am Grund **Seegraswiesen**, die außer von Ringelgänsen und Pfeifenten kaum jemand frisst. Im Weichboden Wattschnecken und Wattwürmer.
 
-**Schweinswale sind da** — eine Gruppe steht im Sommer regelmäßig im westlichen See,
-und **man sieht sie von der Fähre aus**. Auf den Sandbänken liegen **Kegelrobben**.
+**Schweinswale sind da** — eine Gruppe steht im Sommer regelmäßig im westlichen See, und **man sieht sie von der Fähre aus**. Auf den Sandbänken liegen **Kegelrobben**.
 
-**Im Winter** überwintern Meeresenten über den Flachwasserzonen: **Eisenten,
-Eiderenten, Trauerenten**, die nach Muscheln tauchen.
+**Im Winter** überwintern Meeresenten über den Flachwasserzonen: **Eisenten, Eiderenten, Trauerenten**, die nach Muscheln tauchen.
 
 ### Marsch und Grüppen
 
@@ -309,35 +263,27 @@ Eiderenten, Trauerenten**, die nach Muscheln tauchen.
 
 **Moorfrosch, Kreuzotter, Heidelerche**, dazu das **Birkhuhn** auf den Moorrändern.
 
-**Der Kranich brütet hier** — und im Frühjahr und Herbst rasten die Zehntausenden, die
-durchziehen.
+**Der Kranich brütet hier** — und im Frühjahr und Herbst rasten die Zehntausenden, die durchziehen.
 
 ### Der Buchenwald
 
-**Rotbuche in Reinbestand.** Im Frühjahr **Buschwindröschen und Waldmeister**, bevor
-das Laub schließt.
+**Rotbuche in Reinbestand.** Im Frühjahr **Buschwindröschen und Waldmeister**, bevor das Laub schließt.
 
-**Das Wild:** **Rotwild** — der Große Buchenwald ist geschlossen genug für ein Rudel —,
-**Rehwild** überall, **Schwarzwild** in den Buchenmastjahren stark. Dazu **Wildkatze,
-Dachs, Fuchs, Baummarder**.
+**Das Wild:** **Rotwild** — der Große Buchenwald ist geschlossen genug für ein Rudel —, **Rehwild** überall, **Schwarzwild** in den Buchenmastjahren stark. Dazu **Wildkatze, Dachs, Fuchs, Baummarder**.
 
-**Als Vögel** Schwarzspecht, Hohltaube, Waldkauz, **Schwarzstorch** an den stillen
-Waldbächen und der **Uhu** in den Felsen des Heiligenbergs.
+**Als Vögel** Schwarzspecht, Hohltaube, Waldkauz, **Schwarzstorch** an den stillen Waldbächen und der **Uhu** in den Felsen des Heiligenbergs.
 
 ### Der Luchs
 
 > **Jeder kennt ihn, niemand hat ihn gesehen.**
 
-Es gibt **Spuren im Schnee**, **zwei gerissene Rehe**, die gefunden wurden — und
-**Aufnahmen von Wildkameras, auf denen man nicht erkennt, ob es ein Luchs ist oder
-etwas Größeres.**
+Es gibt **Spuren im Schnee**, **zwei gerissene Rehe**, die gefunden wurden — und **Aufnahmen von Wildkameras, auf denen man nicht erkennt, ob es ein Luchs ist oder etwas Größeres.**
 
 **Im Kreis wird darüber gestritten, und niemand kann es entscheiden.**
 
 ### Der Wolf
 
-**Es gibt Gerüchte.** Er ist da — aber **es gibt keinen Beweis, und offiziell ist
-nichts bestätigt.**
+**Es gibt Gerüchte.** Er ist da — aber **es gibt keinen Beweis, und offiziell ist nichts bestätigt.**
 
 ### Die Fließgewässer
 
@@ -348,8 +294,7 @@ nichts bestätigt.**
 | **Unterlauf und brackige Abflüsse** — Bardau, Osterau | **Aal, Hecht, Barsch, Zander**, dazu **Flunder**, die weit flussauf wandert. **Meerforelle und Neunauge** ziehen zum Laichen hinauf |
 | **Die Lehne** | **Der Lachs zieht hinauf** — bis in die Kiesstrecken des Berglands, wo er laicht. Und im Mündungsbereich steht der **Stör** |
 
-**Am Wasser:** **Eisvogel** an den klaren Bächen, **Graureiher** überall, **Fischotter**
-an den ruhigen Läufen, **Biber** an Bardau und Osterau. Über allem der **Seeadler**.
+**Am Wasser:** **Eisvogel** an den klaren Bächen, **Graureiher** überall, **Fischotter** an den ruhigen Läufen, **Biber** an Bardau und Osterau. Über allem der **Seeadler**.
 
 ---
 
@@ -357,8 +302,7 @@ an den ruhigen Läufen, **Biber** an Bardau und Osterau. Über allem der **Seead
 
 ### Zuständig ist der Kreis
 
-**Die untere Naturschutzbehörde sitzt beim Landratsamt** — und verwaltet damit fast die
-halbe Kreisfläche.
+**Die untere Naturschutzbehörde sitzt beim Landratsamt** — und verwaltet damit fast die halbe Kreisfläche.
 
 ### Was unter Schutz steht
 
@@ -381,25 +325,19 @@ halbe Kreisfläche.
 
 ### Deshalb die Höfe
 
-**Aus den Betrieben, die diese Flächen bewirtschaften, sind Betriebe geworden, die
-genau das leisten:**
+**Aus den Betrieben, die diese Flächen bewirtschaften, sind Betriebe geworden, die genau das leisten:**
 
-Detlefsens **Heidschnucken** auf der Höhenkate · Onnens **Heidhus** mit 180 Hektar
-Landschaftspflege · Wessels' **Reetgewinnung** am Rohrkamp.
+Detlefsens **Heidschnucken** auf der Höhenkate · Onnens **Heidhus** mit 180 Hektar Landschaftspflege · Wessels' **Reetgewinnung** am Rohrkamp.
 
 ### Und es gelingt
 
-**Die Bestände sind stabil oder wachsen.** Die Heideflächen sind so groß wie vor
-hundert Jahren, die Moore wachsen wieder auf, die Salzwiesen sind vollständig.
+**Die Bestände sind stabil oder wachsen.** Die Heideflächen sind so groß wie vor hundert Jahren, die Moore wachsen wieder auf, die Salzwiesen sind vollständig.
 
-**Was anderswo verloren ging, ist hier geblieben** — nicht durch Glück, sondern weil
-der Kreis fast die halbe Fläche unter Schutz gestellt und die Nutzung darauf
-eingerichtet hat.
+**Was anderswo verloren ging, ist hier geblieben** — nicht durch Glück, sondern weil der Kreis fast die halbe Fläche unter Schutz gestellt und die Nutzung darauf eingerichtet hat.
 
 ### Die Deiche
 
-**Nicht Naturschutz, sondern Küstenschutz** — zuständig ist der **Deichverband**,
-näher im *Kreisbuch* unter Verwaltung.
+**Nicht Naturschutz, sondern Küstenschutz** — zuständig ist der **Deichverband**, näher im *Kreisbuch* unter Verwaltung.
 
 ---
 
@@ -407,32 +345,23 @@ näher im *Kreisbuch* unter Verwaltung.
 
 ### Sturmfluten
 
-**Wie sie entstehen:** Bei anhaltendem Nordwest drückt der Wind das Wasser durch den
-Westersund in den Lundsee. **Weil der Sund flach und eng ist, läuft es schneller hinein
-als hinaus.**
+**Wie sie entstehen:** Bei anhaltendem Nordwest drückt der Wind das Wasser durch den Westersund in den Lundsee. **Weil der Sund flach und eng ist, läuft es schneller hinein als hinaus.**
 
 Dauert der Wind mehrere Tage, staut sich der See — **und dann kommt die Tide obendrauf.**
 
-**Der flache See macht es schlimmer:** 150 km² bei 6 bis 8 Metern mittlerer Tiefe
-reagieren in Stunden, nicht in Tagen.
+**Der flache See macht es schlimmer:** 150 km² bei 6 bis 8 Metern mittlerer Tiefe reagieren in Stunden, nicht in Tagen.
 
-**Die Saison** läuft von **Oktober bis März**. Mehrfach im Jahr erreicht das Wasser
-Warnstufen, in denen Deichtore geschlossen und Keller geräumt werden. **Das ist
-Routine.**
+**Die Saison** läuft von **Oktober bis März**. Mehrfach im Jahr erreicht das Wasser Warnstufen, in denen Deichtore geschlossen und Keller geräumt werden. **Das ist Routine.**
 
 ### 1962
 
 **Da war es keine Routine. Der Deich brach.**
 
-Das Datum ist im ganzen Kreis der Bezugspunkt: In **Bakendorp** wird danach gerechnet.
-**Frederikskoogs Deiche hielten** und bestätigten die Bauweise der Gründer nach 275
-Jahren. **Norderhavn und Bakenoog** traf es hart.
+Das Datum ist im ganzen Kreis der Bezugspunkt: In **Bakendorp** wird danach gerechnet. **Frederikskoogs Deiche hielten** und bestätigten die Bauweise der Gründer nach 275 Jahren. **Norderhavn und Bakenoog** traf es hart.
 
 ### Was daraus folgt
 
-Reetums **Sturmflutschutzübungen** · das **Sturmflutgedenken im Februar** · der **Satz
-Bohlen**, der in Sandhörns Hafenviertel in jedem Haus bereitsteht · die
-**Deichunterhaltung** als Daueraufgabe des Deichverbands.
+Reetums **Sturmflutschutzübungen** · das **Sturmflutgedenken im Februar** · der **Satz Bohlen**, der in Sandhörns Hafenviertel in jedem Haus bereitsteht · die **Deichunterhaltung** als Daueraufgabe des Deichverbands.
 
 ### Und das Bergland
 
@@ -442,106 +371,79 @@ Bohlen**, der in Sandhörns Hafenviertel in jedem Haus bereitsteht · die
 
 ### Stürme ohne Flut
 
-**Sie kommen häufiger als die Fluten** — mehrfach im Monat von Oktober bis März, aus
-West bis Nordwest. Meist bleibt es bei **abgedeckten Dächern, umgestürzten Bäumen und
-Stromausfällen**.
+**Sie kommen häufiger als die Fluten** — mehrfach im Monat von Oktober bis März, aus West bis Nordwest. Meist bleibt es bei **abgedeckten Dächern, umgestürzten Bäumen und Stromausfällen**.
 
 ### Windwurf im Buchenwald
 
-**Dort richten sie den größten Schaden an.** Rotbuchen wurzeln flach; **bei nassem
-Boden und Sturm kippen sie mit dem Wurzelteller.**
+**Dort richten sie den größten Schaden an.** Rotbuchen wurzeln flach; **bei nassem Boden und Sturm kippen sie mit dem Wurzelteller.**
 
 **Windwurf ist im Bergland die häufigste Großschadenslage — nicht Feuer.**
 
 ### Was das für die Wehren heißt
 
-**Die meisten Einsätze im Winterhalbjahr sind Sturmschäden:** Bäume auf Straßen, lose
-Dachteile, Verkehrsabsicherung.
+**Die meisten Einsätze im Winterhalbjahr sind Sturmschäden:** Bäume auf Straßen, lose Dachteile, Verkehrsabsicherung.
 
-Deshalb führt Langby einen **Rollcontainer Verkehrsabsicherung** und Frederikskoog
-einen **AB Bau/Unwetter/Sturm**.
+Deshalb führt Langby einen **Rollcontainer Verkehrsabsicherung** und Frederikskoog einen **AB Bau/Unwetter/Sturm**.
 
 ### Auf dem Wasser
 
-**Bei Sturm läuft keine Fähre.** Der Fahrplan nach Bakenoog und Sandhörn fällt aus —
-**wer drüben ist, bleibt drüben.**
+**Bei Sturm läuft keine Fähre.** Der Fahrplan nach Bakenoog und Sandhörn fällt aus — **wer drüben ist, bleibt drüben.**
 
-**Die Kutter bleiben im Hafen.** In einem Fischerdorf wie Sandhörn heißt das: **eine
-Sturmwoche fällt aus.**
+**Die Kutter bleiben im Hafen.** In einem Fischerdorf wie Sandhörn heißt das: **eine Sturmwoche fällt aus.**
 
 ---
 
 ### Hochwasser der Lehne
 
-**Der einzige Fluss, dessen Pegel von außerhalb bestimmt wird.** Sein Einzugsgebiet
-liegt jenseits der Kreisgrenze — **bei Dauerregen oder Schneeschmelze im Oberlauf
-steigt er hier, ohne dass es hier geregnet hätte.**
+**Der einzige Fluss, dessen Pegel von außerhalb bestimmt wird.** Sein Einzugsgebiet liegt jenseits der Kreisgrenze — **bei Dauerregen oder Schneeschmelze im Oberlauf steigt er hier, ohne dass es hier geregnet hätte.**
 
-**Die Vorwarnzeit ist der Vorteil:** Weil die Lehne lang ist, dauert es **ein bis zwei
-Tage**, bis das Wasser ankommt.
+**Die Vorwarnzeit ist der Vorteil:** Weil die Lehne lang ist, dauert es **ein bis zwei Tage**, bis das Wasser ankommt.
 
-**Man weiß, was kommt, bevor es da ist** — anders als bei der Sturmflut, die in Stunden
-aufläuft.
+**Man weiß, was kommt, bevor es da ist** — anders als bei der Sturmflut, die in Stunden aufläuft.
 
-**Betroffen ist der Unterlauf:** die Marsch entlang der Lehne, der **Kleine Hafen**, wo
-die Kaimauer überströmt werden kann, und die tief liegenden Wege. Frederikskoog selbst
-liegt hinter dem Deich.
+**Betroffen ist der Unterlauf:** die Marsch entlang der Lehne, der **Kleine Hafen**, wo die Kaimauer überströmt werden kann, und die tief liegenden Wege. Frederikskoog selbst liegt hinter dem Deich.
 
-**Im Bergland richtet sie anderen Schaden an:** Dort ist sie **schnell und reißend**,
-unterspült Ufer und nimmt Brücken mit.
+**Im Bergland richtet sie anderen Schaden an:** Dort ist sie **schnell und reißend**, unterspült Ufer und nimmt Brücken mit.
 
 ### Die Lehne hebt den See
 
-**Bei anhaltendem Hochwasser drückt sie mehr Wasser hinein, als über Westersund,
-Nordau, Bardau und Osterau abfließen kann.**
+**Bei anhaltendem Hochwasser drückt sie mehr Wasser hinein, als über Westersund, Nordau, Bardau und Osterau abfließen kann.**
 
-**Der Seespiegel steigt** — nicht dramatisch, aber messbar: **wenige Dezimeter über
-Tage.**
+**Der Seespiegel steigt** — nicht dramatisch, aber messbar: **wenige Dezimeter über Tage.**
 
-**Was das bedeutet:** Die Uferzonen ringsum stehen höher als sonst. Niedrige Anleger
-sind unbrauchbar, **die Marsch entwässert schlechter**, weil die Siele gegen einen
-höheren Außenpegel arbeiten.
+**Was das bedeutet:** Die Uferzonen ringsum stehen höher als sonst. Niedrige Anleger sind unbrauchbar, **die Marsch entwässert schlechter**, weil die Siele gegen einen höheren Außenpegel arbeiten.
 
-**Und es trifft Orte, die mit der Lehne nichts zu tun haben:** Reetums Yachthafen,
-den Kleinen Hafen bei Frederikskoog, die Stege in Sandhörn — **sie liegen alle am
-selben See.**
+**Und es trifft Orte, die mit der Lehne nichts zu tun haben:** Reetums Yachthafen, den Kleinen Hafen bei Frederikskoog, die Stege in Sandhörn — **sie liegen alle am selben See.**
 
 ### Der schlimmste Fall
 
 **Hochwasser drückt von oben, Sturmflut von unten.**
 
-Dann kann die Lehne nicht ablaufen, **der See steigt von beiden Seiten**, und das
-Wasser steht tagelang.
+Dann kann die Lehne nicht ablaufen, **der See steigt von beiden Seiten**, und das Wasser steht tagelang.
 
 ---
 
 ### Trockenheit
 
-**Sie kommt vor.** Bei stabilen Hochdrucklagen im Sommer bleibt der Regen wochenlang
-aus.
+**Sie kommt vor.** Bei stabilen Hochdrucklagen im Sommer bleibt der Regen wochenlang aus.
 
-**Das trifft nicht alle gleich:** Die **Marsch** mit ihrem Kleiboden hält Wasser, **die
-Geest** mit ihren Sandböden nicht.
+**Das trifft nicht alle gleich:** Die **Marsch** mit ihrem Kleiboden hält Wasser, **die Geest** mit ihren Sandböden nicht.
 
 ### Die Moore leiden am meisten
 
-**Sie leben vom Regenwasser.** Fällt der Wasserstand, **zersetzt sich der Torf**, und
-die Fläche geht verloren — **dauerhaft, nicht nur für eine Saison.**
+**Sie leben vom Regenwasser.** Fällt der Wasserstand, **zersetzt sich der Torf**, und die Fläche geht verloren — **dauerhaft, nicht nur für eine Saison.**
 
 ### Waldbrand
 
 **Ein Buchenwald brennt schlecht:** Laubwald bleibt feucht und hat wenig Bodenauflage.
 
-**Gefährlich sind die Ränder:** Heideflächen, junge Aufforstungen, Wegränder. **Heide
-brennt sehr gut.**
+**Gefährlich sind die Ränder:** Heideflächen, junge Aufforstungen, Wegränder. **Heide brennt sehr gut.**
 
 ### Deshalb die Fahrzeuge
 
 **Frederikskoog:** TLF 3000/150 auf Unimog, dazu der **AB Waldbrand**.
 
-**Holtum:** TLF-W auf Unimog U 5023 — **Sprühdüsen vor allen vier Rädern und am
-Astabweiser**, zwei Dachluken mit Hohlstrahlrohren und Werfer, **während der Fahrt
-einsetzbar**.
+**Holtum:** TLF-W auf Unimog U 5023 — **Sprühdüsen vor allen vier Rädern und am Astabweiser**, zwei Dachluken mit Hohlstrahlrohren und Werfer, **während der Fahrt einsetzbar**.
 
 **Beide sind für Gelände gebaut, nicht für Straßen.**
 
@@ -555,9 +457,7 @@ einsetzbar**.
 
 ### Eis
 
-**Der Lundsee friert nicht zu.** Drei Gründe: **Salzgehalt, Strömung durch den Sund und
-Wassermenge.** In strengen Wintern bilden sich Eisränder in geschützten Buchten, mehr
-nicht.
+**Der Lundsee friert nicht zu.** Drei Gründe: **Salzgehalt, Strömung durch den Sund und Wassermenge.** In strengen Wintern bilden sich Eisränder in geschützten Buchten, mehr nicht.
 
 **Die Fähren fahren durch.**
 
@@ -565,20 +465,16 @@ nicht.
 
 **Steenbek, Krumme Au und Erlenbek** sind flach und süß und können durchfrieren.
 
-**Bardau und Osterau** bekommen Randeis, bleiben aber offen — **brackig und
-tidebewegt**.
+**Bardau und Osterau** bekommen Randeis, bleiben aber offen — **brackig und tidebewegt**.
 
 ### Schnee im Bergland
 
 **Regelmäßig, mehrere Wochen im Jahr**, in den Höhenlagen länger.
 
-**An der Küste ist Schnee eine Seltenheit, dreißig Kilometer südlich eine
-Jahreszeit.**
+**An der Küste ist Schnee eine Seltenheit, dreißig Kilometer südlich eine Jahreszeit.**
 
 ### Was daraus folgt
 
-**Holtums Sandwege** werden bei Schnee zum Problem, **Osterlund kann eingeschneit
-sein.**
+**Holtums Sandwege** werden bei Schnee zum Problem, **Osterlund kann eingeschneit sein.**
 
-**Und der Reetschnitt am Röhricht braucht gefrorenen Boden** — dort ist Frost keine
-Störung, sondern **Voraussetzung**.
+**Und der Reetschnitt am Röhricht braucht gefrorenen Boden** — dort ist Frost keine Störung, sondern **Voraussetzung**.

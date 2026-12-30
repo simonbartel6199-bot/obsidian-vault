@@ -715,29 +715,30 @@
 <text x="544.0" y="607.9" font-size="18" text-anchor="middle" fill="#5a6b3e" font-weight="bold">Holtum</text>
 <text x="722.8" y="721.3" font-size="11" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.4" font-weight="bold">Sandweg</text>
 <text x="722.8" y="721.3" font-size="11" text-anchor="middle" fill="#3b3325" font-weight="bold">Sandweg</text>
-<text fill="#2a2622" x="60" y="58" font-size="30" font-weight="bold">Holtum</text>
+<text x="60" y="58" fill="#2a2622" font-size="30" font-weight="bold">Holtum</text>
 <text x="60" y="84" font-size="15" fill="#555">Ortsplan – 500 Einwohner auf 16,5 km² · Waldstreusiedlung im Großen Buchenwald</text>
 <rect x="60" y="882" width="372" height="146" fill="#ffffff" fill-opacity="0.92" stroke="#000" stroke-width="1"/>
 <rect x="76" y="896" width="26" height="13" fill="#c9a86a" stroke="#4a3320" stroke-width="1"/>
-<text fill="#2a2622" x="112" y="906" font-size="11">Reetgedeckte Wohnhäuser</text>
+<text x="112" y="906" fill="#2a2622" font-size="11">Reetgedeckte Wohnhäuser</text>
 <rect x="76" y="918" width="26" height="13" fill="#a8946e" stroke="#4a3320" stroke-width="1"/>
-<text fill="#2a2622" x="112" y="928" font-size="11">Scheunen und Stallungen</text>
+<text x="112" y="928" fill="#2a2622" font-size="11">Scheunen und Stallungen</text>
 <rect x="76" y="940" width="26" height="13" fill="#e6dfc8" stroke="#a89a78" stroke-width="1"/>
-<text fill="#2a2622" x="112" y="950" font-size="11">Hofstellen</text>
+<text x="112" y="950" fill="#2a2622" font-size="11">Hofstellen</text>
 <rect x="76" y="962" width="26" height="13" fill="#e2e8c6" stroke="#8a9470" stroke-width="1"/>
-<text fill="#2a2622" x="112" y="972" font-size="11">Große Gärten</text>
+<text x="112" y="972" fill="#2a2622" font-size="11">Große Gärten</text>
 <rect x="76" y="984" width="26" height="13" fill="#cfdcb8" stroke="#5f8a4a" stroke-width="1"/>
-<text fill="#2a2622" x="112" y="994" font-size="11">Wald zwischen Häusern und Wegen</text>
+<text x="112" y="994" fill="#2a2622" font-size="11">Wald zwischen Häusern und Wegen</text>
 <text x="76" y="1018" font-size="10" fill="#666">Gebäudesymbole vergrößert dargestellt</text>
 <rect x="60.0" y="1050.0" width="61.1" height="12" fill="#000" stroke="#000" stroke-width="0.8"/>
 <rect x="121.1" y="1050.0" width="61.1" height="12" fill="#fff" stroke="#000" stroke-width="0.8"/>
 <rect x="182.1" y="1050.0" width="61.1" height="12" fill="#000" stroke="#000" stroke-width="0.8"/>
 <rect x="243.2" y="1050.0" width="61.1" height="12" fill="#fff" stroke="#000" stroke-width="0.8"/>
-<text fill="#2a2622" x="60.0" y="1042.0" font-size="11" text-anchor="middle">0</text>
-<text fill="#2a2622" x="121.1" y="1042.0" font-size="11" text-anchor="middle">0.5</text>
-<text fill="#2a2622" x="182.1" y="1042.0" font-size="11" text-anchor="middle">1</text>
-<text fill="#2a2622" x="243.2" y="1042.0" font-size="11" text-anchor="middle">1.5</text>
-<text fill="#2a2622" x="304.3" y="1042.0" font-size="11" text-anchor="middle">2</text>
-<text fill="#2a2622" x="316.3" y="1042.0" font-size="11">km</text>
-<path d="M930.0,60.0 L940.0,86.0 L920.0,86.0 Z" fill="#000"/><text fill="#2a2622" x="930.0" y="104.0" font-size="14" font-weight="bold" text-anchor="middle">N</text>
+<text x="60.0" y="1042.0" fill="#2a2622" font-size="11" text-anchor="middle">0</text>
+<text x="121.1" y="1042.0" fill="#2a2622" font-size="11" text-anchor="middle">0.5</text>
+<text x="182.1" y="1042.0" fill="#2a2622" font-size="11" text-anchor="middle">1</text>
+<text x="243.2" y="1042.0" fill="#2a2622" font-size="11" text-anchor="middle">1.5</text>
+<text x="304.3" y="1042.0" fill="#2a2622" font-size="11" text-anchor="middle">2</text>
+<text x="316.3" y="1042.0" fill="#2a2622" font-size="11">km</text>
+<path d="M930.0,60.0 L940.0,86.0 L920.0,86.0 Z" fill="#000"/>
+<text x="930.0" y="104.0" fill="#2a2622" font-size="14" font-weight="bold" text-anchor="middle">N</text>
 </svg>

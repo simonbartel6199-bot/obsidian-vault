@@ -188,7 +188,7 @@
 <path d="M345.0,455.4 L385.6,455.4 L385.6,475.7 L345.0,475.7 Z" fill="#8a6a4a" stroke="#5a4530" stroke-width="1.6"/>
 <path d="M351.2,480.4 L368.4,480.4 L368.4,492.8 L351.2,492.8 Z" fill="#a8322a" stroke="#8a2620" stroke-width="1.4"/>
 <text x="-110" y="52" font-family="Helvetica,Arial,sans-serif" font-size="27" font-weight="bold" fill="#f4f1ea">Fischerwerder</text>
-<text x="-110" y="78" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#cfe0ee">Inselplan &#183; 590 &#215; 916 m &#183; sechzehn einzelstehende Rorbu-H&#228;user am Ufer</text>
+<text x="-110" y="78" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#cfe0ee">Inselplan · 590 × 916 m · sechzehn einzelstehende Rorbu-Häuser am Ufer</text>
 <path d="M165.6,455.4 L135.6,455.4" stroke="#f4f1ea" stroke-width="3.5" fill="none"/>
 <path d="M165.6,455.4 L135.6,455.4" stroke="#3a352c" stroke-width="1.4" fill="none"/>
 <text x="129.6" y="439.4" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="none" stroke="#f4f1ea" stroke-width="4">Rorbu-Häuser</text>
@@ -222,23 +222,26 @@
 <text x="708.0" y="418.0" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="none" stroke="#f4f1ea" stroke-width="4">Kiefernbestand und Wiese</text>
 <text x="708.0" y="418.0" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#2a2622">Kiefernbestand und Wiese</text>
 <g transform="translate(880,600)" font-family="Helvetica,Arial,sans-serif" font-size="12.5" fill="#2a2622">
-<rect x="-16" y="-32" width="286" height="112" rx="6" fill="#f4f1ea" fill-opacity="0.93" stroke="#a89a78"/>
-<text x="0" y="-14" font-size="12" font-weight="bold" fill="#6a625a" letter-spacing="1.2">NUTZUNG DER RORBUS</text>
-<rect x="0" y="0" width="22" height="14" fill="#a8322a" stroke="#8a2620"/><text x="32" y="12">Ferienwohnung</text>
-<rect x="0" y="22" width="22" height="14" fill="#8a4a2a" stroke="#8a2620"/><text x="32" y="34">dauerhaft bewohnt</text>
-<rect x="0" y="44" width="22" height="14" fill="#6f5638" stroke="#8a2620"/><text x="32" y="56">Fischerh&#252;tte</text>
+  <rect x="-16" y="-32" width="286" height="112" rx="6" fill="#f4f1ea" fill-opacity="0.93" stroke="#a89a78"/>
+  <text x="0" y="-14" font-size="12" font-weight="bold" fill="#6a625a" letter-spacing="1.2">NUTZUNG DER RORBUS</text>
+  <rect x="0" y="0" width="22" height="14" fill="#a8322a" stroke="#8a2620"/>
+  <text x="32" y="12">Ferienwohnung</text>
+  <rect x="0" y="22" width="22" height="14" fill="#8a4a2a" stroke="#8a2620"/>
+  <text x="32" y="34">dauerhaft bewohnt</text>
+  <rect x="0" y="44" width="22" height="14" fill="#6f5638" stroke="#8a2620"/>
+  <text x="32" y="56">Fischerhütte</text>
 </g>
 <g transform="translate(830,830)">
-<rect x="-20" y="-32" width="262" height="80" rx="6" fill="#f4f1ea" fill-opacity="0.93" stroke="#a89a78"/>
-<text x="0" y="-14" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#6a625a" letter-spacing="1.2">MASSSTAB</text>
-<rect x="0" y="0" width="78.0" height="9" fill="#2a2622"/>
-<rect x="78.0" y="0" width="78.0" height="9" fill="#f4f1ea" stroke="#2a2622"/>
-<text x="0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">0</text>
-<text x="68.0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">100</text>
-<text x="134.0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">200 m</text>
+  <rect x="-20" y="-32" width="262" height="80" rx="6" fill="#f4f1ea" fill-opacity="0.93" stroke="#a89a78"/>
+  <text x="0" y="-14" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#6a625a" letter-spacing="1.2">MASSSTAB</text>
+  <rect x="0" y="0" width="78.0" height="9" fill="#2a2622"/>
+  <rect x="78.0" y="0" width="78.0" height="9" fill="#f4f1ea" stroke="#2a2622"/>
+  <text x="0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">0</text>
+  <text x="68.0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">100</text>
+  <text x="134.0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">200 m</text>
 </g>
 <g transform="translate(1050,140)">
-<path d="M0,-34 L11,10 L0,2 L-11,10 Z" fill="#f4f1ea" stroke="#2a2622" stroke-width="1.5"/>
-<text x="0" y="32" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#f4f1ea">N</text>
+  <path d="M0,-34 L11,10 L0,2 L-11,10 Z" fill="#f4f1ea" stroke="#2a2622" stroke-width="1.5"/>
+  <text x="0" y="32" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#f4f1ea">N</text>
 </g>
 </svg>

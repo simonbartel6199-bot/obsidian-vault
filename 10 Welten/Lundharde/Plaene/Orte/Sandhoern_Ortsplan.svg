@@ -113,7 +113,6 @@
 <path d="M256.2,446.1 L253.0,458.6 L251.7,471.6 L251.3,484.6 L250.9,497.7 L250.5,510.7 L250.2,523.7 L250.0,536.7 L249.7,549.6 L249.5,562.4 L249.2,575.2" fill="none" stroke="#d8d2c0" stroke-width="5" stroke-linecap="round"/>
 <rect x="476.0" y="563.0" width="22.0" height="14.0" fill="#6f6a5c" stroke="#33302a" stroke-width="1.2"/>
 <path d="M487.0,554.0 L487.0,562.0 M484.0,557.0 L490.0,557.0" stroke="#33302a" stroke-width="1.6"/>
-
 <circle cx="412.7" cy="908.0" r="7" fill="#c8a24a" stroke="#5a4a1c" stroke-width="2"/>
 <text x="412.7" y="930.0" font-size="10" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2" font-weight="bold">Leuchtturm</text>
 <text x="412.7" y="930.0" font-size="10" text-anchor="middle" fill="#3b3325" font-weight="bold">Leuchtturm</text>
@@ -156,26 +155,27 @@
 <path d="M563.0,454.0 L569.6,444.1 L578.8,450.2 L572.1,460.1 Z" fill="#e8e2cf" stroke="#5c1f18" stroke-width="0.9"/>
 <rect x="60" y="870" width="330" height="96" fill="#ffffff" fill-opacity="0.9" stroke="#000" stroke-width="1"/>
 <rect x="74" y="883" width="26" height="13" fill="#8ea582" stroke="#4c5155" stroke-width="1"/>
-<text fill="#2a2622" x="112" y="894" font-size="11">Fischerhäuser am Hafen</text>
+<text x="112" y="894" fill="#2a2622" font-size="11">Fischerhäuser am Hafen</text>
 <rect x="74" y="909" width="26" height="13" fill="#b9ab8f" stroke="#5c5442" stroke-width="1"/>
-<text fill="#2a2622" x="112" y="920" font-size="11">Steinhäuser mit Garten</text>
+<text x="112" y="920" fill="#2a2622" font-size="11">Steinhäuser mit Garten</text>
 <rect x="74" y="935" width="26" height="13" fill="#cfd9b8" stroke="#8a9470" stroke-width="1"/>
-<text fill="#2a2622" x="112" y="946" font-size="11">Anger</text>
-<text fill="#2a2622" x="60" y="58" font-size="30" font-weight="bold">Sandhörn</text>
+<text x="112" y="946" fill="#2a2622" font-size="11">Anger</text>
+<text x="60" y="58" fill="#2a2622" font-size="30" font-weight="bold">Sandhörn</text>
 <text x="60" y="84" font-size="15" fill="#555">Ortsplan – 1.800 Einwohner auf 1,95 km² · Hafenviertel und Dorfteil</text>
 <rect x="60.0" y="1050.0" width="67.5" height="12" fill="#000" stroke="#000" stroke-width="0.8"/>
 <rect x="127.5" y="1050.0" width="67.5" height="12" fill="#fff" stroke="#000" stroke-width="0.8"/>
 <rect x="194.9" y="1050.0" width="67.5" height="12" fill="#000" stroke="#000" stroke-width="0.8"/>
 <rect x="262.4" y="1050.0" width="67.5" height="12" fill="#fff" stroke="#000" stroke-width="0.8"/>
-<text fill="#2a2622" x="60.0" y="1042.0" font-size="11" text-anchor="middle">0</text>
-<text fill="#2a2622" x="127.5" y="1042.0" font-size="11" text-anchor="middle">0.25</text>
-<text fill="#2a2622" x="194.9" y="1042.0" font-size="11" text-anchor="middle">0.5</text>
-<text fill="#2a2622" x="262.4" y="1042.0" font-size="11" text-anchor="middle">0.75</text>
-<text fill="#2a2622" x="329.9" y="1042.0" font-size="11" text-anchor="middle">1</text>
-<text fill="#2a2622" x="341.9" y="1042.0" font-size="11">km</text>
-<path d="M930.0,60.0 L940.0,86.0 L920.0,86.0 Z" fill="#000"/><text fill="#2a2622" x="930.0" y="104.0" font-size="14" font-weight="bold" text-anchor="middle">N</text>
+<text x="60.0" y="1042.0" fill="#2a2622" font-size="11" text-anchor="middle">0</text>
+<text x="127.5" y="1042.0" fill="#2a2622" font-size="11" text-anchor="middle">0.25</text>
+<text x="194.9" y="1042.0" fill="#2a2622" font-size="11" text-anchor="middle">0.5</text>
+<text x="262.4" y="1042.0" fill="#2a2622" font-size="11" text-anchor="middle">0.75</text>
+<text x="329.9" y="1042.0" fill="#2a2622" font-size="11" text-anchor="middle">1</text>
+<text x="341.9" y="1042.0" fill="#2a2622" font-size="11">km</text>
+<path d="M930.0,60.0 L940.0,86.0 L920.0,86.0 Z" fill="#000"/>
+<text x="930.0" y="104.0" fill="#2a2622" font-size="14" font-weight="bold" text-anchor="middle">N</text>
 <rect x="810" y="150" width="150" height="240" fill="#ffffff" fill-opacity="0.92" stroke="#000" stroke-width="1"/>
-<text fill="#2a2622" x="822" y="170" font-size="11" font-weight="bold">Leuchtturm (Aufriss)</text>
+<text x="822" y="170" fill="#2a2622" font-size="11" font-weight="bold">Leuchtturm (Aufriss)</text>
 <text x="822" y="184" font-size="9" fill="#555">Leuchtturm Sandhörn</text>
 <rect x="862.0" y="357.0" width="46" height="8" fill="#cfc7b4" stroke="#4a4438" stroke-width="1"/>
 <path d="M869.0,357.0 L901.0,357.0 L895.0,242.0 L875.0,242.0 Z" fill="#c8a24a" stroke="#5a4a1c" stroke-width="1.4"/>

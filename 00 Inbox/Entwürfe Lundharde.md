@@ -1,0 +1,171 @@
+---
+dokumentart: arbeit
+---
+# Entwürfe Lundharde
+
+*Erzeugt am 2026-12-30 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
+
+**20 Entwürfe, 47 offene Punkte in 19 Dateien.**
+
+## Erzählgrundlagen/Projektblatt_Dialog_Lundharde.md (11)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Projektblatt Dialog Lundharde *(Entwurf)* | 5 | Entwurf | # Projektblatt Dialog Lundharde *(Entwurf)* |
+| 1 · Sprachvarianten der Welt | 19 | offen | / *(offen)* / *(offen)* / *(offen)* / phonetisch, als Wortersatz / |
+| 2 · Referenzsatz und Varianten | 27 | offen | / *(offen)* / *(offen)* / *(offen)* / |
+| 3 · Anredetabelle | 35 | offen | / **Feuerwehr** / *(offen)* / *(offen)* / / |
+| 3 · Anredetabelle | 36 | offen | / **Rettungsdienst** / *(offen)* / *(offen)* / / |
+| 3 · Anredetabelle | 37 | offen | / **Polizei** / *(offen)* / *(offen)* / / |
+| 3 · Anredetabelle | 38 | offen | / **Verwaltung** / *(offen)* / *(offen)* / / |
+| 3 · Anredetabelle | 39 | offen | / **Schulen** / *(offen)* / *(offen)* / / |
+| 3 · Anredetabelle | 40 | offen | / **Kirchen** / *(offen)* / *(offen)* / / |
+| 3 · Anredetabelle | 41 | offen | / **im Alltag, Stadt und Dorf** / *(offen)* / *(offen)* / / |
+| 4 · Fachdomänen | 49 | offen | / *(offen)* / *(offen)* / *(offen)* / *(offen)* / |
+
+## Erzählgrundlagen/Privates_Netz_Lundharde.md (10)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Privates Netz Lundharde *(Entwurf)* | 5 | Entwurf | # Privates Netz Lundharde *(Entwurf)* |
+| 1 · Kerngruppe | 11 | offen | *(offen)* |
+| 2 · Notation | 15 | offen | *(offen)* |
+| 3 · Was die Gruppe zusammenhält | 19 | offen | *(offen)* |
+| 4 · Die Paare | 23 | offen | *(offen)* |
+| 5 · Konstellationen | 27 | offen | *(offen)* |
+| 6 · Spitznamen und Anreden | 31 | offen | *(offen)* |
+| 7 · Umfeld der Gruppe | 35 | offen | *(offen)* |
+| 8 · Laufende Späße und Rituale | 39 | offen | *(offen)* |
+| 9 · Wo und wie man sich austauscht | 43 | offen | *(offen)* |
+
+## Erzählgrundlagen/Projektblatt_Storytelling_Lundharde.md (9)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Projektblatt Storytelling Lundharde *(Entwurf)* | 5 | Entwurf | # Projektblatt Storytelling Lundharde *(Entwurf)* |
+| 1 · Startpunkt | 19 | offen | / **Figur** / *(offen)* / |
+| 1 · Startpunkt | 20 | offen | / **Ort** / *(offen)* / |
+| 1 · Startpunkt | 21 | offen | / **Tag davor** / *(offen)* / |
+| 1 · Startpunkt | 22 | offen | / **Was als Nächstes ansteht** / *(offen)* / |
+| 2 · Hauptfiguren | 28 | offen | / *(offen)* / *(offen)* / *(offen)* / *(offen)* / |
+| 3 · Wohnorte | 34 | offen | / *(offen)* / *(offen)* / *(offen)* / *(offen)* / |
+| 4 · Wege | 42 | offen | / *(offen)* / *(offen)* / *(offen)* / *(offen)* / *(offen)* / |
+| 5 · Sonnenzeiten | 46 | Entwurf | *Gerechnet mit `Werkzeuge/sonne.py` für 54,4° N und 10,3° O, einen angenommenen Punkt an der Ostsee *(Entwurf)*; die [[Rahmenfestlegung_Lundharde/Rahmenfestlegu |
+
+## Garderobe/Kleiderschrank_Hauptfigur_1_Lundharde.md (8)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Kleiderschrank Hauptfigur 1 *(Entwurf)* | 5 | Entwurf | # Kleiderschrank Hauptfigur 1 *(Entwurf)* |
+| 2 · Stilbeschreibung | 11 | offen | *(offen)* |
+| 3 · Farbpalette | 15 | offen | *(offen)* |
+| 4 · Schuhe | 19 | offen | *(offen)* |
+| 5 · Accessoires | 23 | offen | *(offen)* |
+| 6 · Frisuren | 27 | offen | *(offen)* |
+| 7 · Tattoos | 31 | offen | *(offen)* |
+| 8 · Inventar im Detail | 35 | offen | *(offen)* |
+
+## Erzählgrundlagen/Stimmenbuch_Lundharde.md (5)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Stimmenbuch Lundharde *(Entwurf)* | 5 | Entwurf | # Stimmenbuch Lundharde *(Entwurf)* |
+| Hauptfigur 1 | 13 | offen | / **Sprachmuster** / *(offen)* / |
+| Hauptfigur 1 | 14 | offen | / **Referenzsatz** / *(offen)* / |
+| Hauptfigur 1 | 15 | offen | / **Beispielsätze** / *(offen)* / |
+| Hauptfigur 1 | 16 | offen | / **Schriftliche Nachrichten** / *(offen)* / |
+
+## Erzählgrundlagen/Persoenliche_Terminkalender_Lundharde.md (3)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Persönliche Terminkalender Lundharde *(Entwurf)* | 5 | Entwurf | # Persönliche Terminkalender Lundharde *(Entwurf)* |
+| Hauptfigur 1 | 13 | offen | *(offen)* |
+| Geburtstage | 17 | offen | *(offen)* |
+
+## Erzählgrundlagen/Privates_Netz_Lundharde_Umfeld.md (3)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Privates Netz Umfeld Lundharde *(Entwurf)* | 5 | Entwurf | # Privates Netz Umfeld Lundharde *(Entwurf)* |
+| 2 · Hauptfigur 1 | 26 | offen | / *(offen)* / *(offen)* / |
+| 3 · Querverbindungen | 30 | offen | *(offen)* |
+
+## Bände/Freundeskreis_um_Walls_of_Seven.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Freundeskreis um Walls of Seven *(Entwurf)* | 5 | Entwurf | # Freundeskreis um Walls of Seven *(Entwurf)* |
+| 2 · Familien und Umfeld | 39 | offen | / **Jesper Lindberg** / *(offen)* / *(offen)* / Rhythmusgitarre der Band / steht auch dann im Proberaum, wenn er nicht spielt / |
+
+## Bände/Rahmenfestlegung_Lundharde.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Rahmenfestlegung Lundharde *(Entwurf)* | 5 | Entwurf | # Rahmenfestlegung Lundharde *(Entwurf)* |
+| Rahmenfestlegung Lundharde *(Entwurf)* | 14 | offen | / **Hauptfiguren** / *(offen)*; Entwürfe unter `Hauptfiguren/` / |
+
+## Erzählgrundlagen/Running_Gags_Lundharde.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Running Gags Lundharde *(Entwurf)* | 5 | Entwurf | # Running Gags Lundharde *(Entwurf)* |
+| 2 · Gags | 23 | offen | *(offen)* |
+
+## Erzählgrundlagen/Tagesblatt_Lundharde.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Tagesblatt Lundharde *(Entwurf)* | 5 | Entwurf | # Tagesblatt Lundharde *(Entwurf)* |
+| Tagesblatt Lundharde *(Entwurf)* | 9 | offen | *(offen)* |
+
+## Erzählgrundlagen/Vollprofile_Lundharde.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Vollprofile Lundharde *(Entwurf)* | 5 | Entwurf | # Vollprofile Lundharde *(Entwurf)* |
+| Vollprofile Lundharde *(Entwurf)* | 9 | offen | - [[Vollprofil_Hauptfigur_1_Lundharde/Hauptfigur 1]] *(offen)* |
+
+## Erzählgrundlagen/Wochenraster_Lundharde.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Wochenraster Lundharde *(Entwurf)* | 5 | Entwurf | # Wochenraster Lundharde *(Entwurf)* |
+| Wochenraster Lundharde *(Entwurf)* | 9 | offen | *(offen)* |
+
+## Bände/Ausnahmenregister_Lundharde.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Ausnahmenregister Lundharde *(Entwurf)* | 5 | Entwurf | # Ausnahmenregister Lundharde *(Entwurf)* |
+
+## Erzählgrundlagen/Chronik_Lundharde.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Chronik Lundharde *(Entwurf)* | 5 | Entwurf | # Chronik Lundharde *(Entwurf)* |
+
+## Erzählgrundlagen/Einsatzchronik_Lundharde.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Einsatzchronik Lundharde *(Entwurf)* | 5 | Entwurf | # Einsatzchronik Lundharde *(Entwurf)* |
+
+## Erzählgrundlagen/Nachrichtenprotokoll_Lundharde.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Nachrichtenprotokoll Lundharde *(Entwurf)* | 5 | Entwurf | # Nachrichtenprotokoll Lundharde *(Entwurf)* |
+
+## Erzählgrundlagen/Sportchronik_Lundharde.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Sportchronik Lundharde *(Entwurf)* | 5 | Entwurf | # Sportchronik Lundharde *(Entwurf)* |
+
+## Erzählgrundlagen/Wetterchronik_Lundharde.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Wetterchronik Lundharde *(Entwurf)* | 5 | Entwurf | # Wetterchronik Lundharde *(Entwurf)* |
+

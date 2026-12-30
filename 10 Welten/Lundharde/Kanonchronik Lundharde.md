@@ -1,0 +1,341 @@
+---
+dokumentart: abgeleitet
+tags: [lundharde, kanonchronik]
+---
+# Kanonchronik Lundharde
+
+*Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
+
+## 2026-12-30 · `5500a831` Vollprofil Élianne II: freigegebenes Lektorat, Humor und Charme ohne neue Tanzeigenheit
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- **neu:** Titel (termin) – Ort Ort`, zum Beispiel „Donnerstag, 18 Uhr“ als Regel. Die Überschrift ist der volle Name der Figur.; Regel Schreibweise**, damit die Werkzeuge sie rechnen: `**Regel
+
+## 2026-12-30 · `5500a831` Vollprofil Élianne II: freigegebenes Lektorat, Humor und Charme ohne neue Tanzeigenheit
+
+**Orte und Bauwerke** (2)
+
+- **entfallen:** Medizinisches Versorgungszentrum (bauwerk)
+- **entfallen:** Praxis Dr. Côté (betrieb)
+
+## 2026-12-30 · `5500a831` Vollprofil Élianne II: freigegebenes Lektorat, Humor und Charme ohne neue Tanzeigenheit
+
+**Personen** (7)
+
+- Hannah Prieß: Ort Nordhörn → Wohnung Lindqvist (Frederikskoog); Ort (Art) Viertel → Wohnung; Wohnort – → Wohnung Lindqvist (Frederikskoog)
+- Hartmut Meyn: Ort – → Reetumer Ratskeller; Ort (Art) – → Organisation
+- Hartmut Pfennig: Ort – → Lundharde TV, Studio (Reetum); Ort (Art) – → Organisation
+- Helge Brunner: Ort Norderhavn → Häuser der Langen Straße (Langby); Ort (Art) Viertel → Wohnung; Wohnort – → Häuser der Langen Straße (Langby)
+- Marion Callsen: Ort – → Lundharde TV, Studio (Reetum); Ort (Art) – → Organisation
+- Sabine Groth: Ort – → Klinikum Reetum; Ort (Art) – → Organisation
+- Vanessa Gerken: Ort – → Lundharder Bote, Redaktion (Reetum); Ort (Art) – → Organisation
+
+**Orte und Bauwerke** (301)
+
+> [!note]- Alle Änderungen
+> - Alte Waage (Frederikskoog): Baujahre – → Baujahr: 17. Jahrhundert, solange Frederikskoog Zollfreiheit hatte; Baustil – → Stil: Backstein-Kaufmannsbau; dach – → Treppengiebel; geschosse – → 2; gf_bis – → 3034; gf_von – → 3010; liegt in – → Frederikskoog; material – → Backstein, Reet; nummer – → K-14; stil – → Backstein-Kaufmannsbau; stufe – → B; Zeit – → 17. Jahrhundert, solange Frederikskoog Zollfreiheit hatte
+> - **entfallen:** Altes E-Werk am Kanal (Nesborg) (bauwerk)
+> - Altes E-Werk am Kanal (Nesborg): adresse – → Herrenstraße 4; Baujahre – → Baujahr: spätes 19. Jahrhundert; Baustil – → Stil: Backsteinbau der Industriezeit; dach – → Satteldach; gf_bis – → 2296; gf_von – → 2281; Adresse – → Herrenstraße 4; liegt in – → Nesborg; material – → Backstein; nummer – → N-25; stil – → Backsteinbau der Industriezeit; stufe – → B; Zeit – → spätes 19. Jahrhundert
+> - **entfallen:** Am Sande (Nesborg) (bauwerk)
+> - Am Sande (Nesborg): Baujahre – → Anlage: Wiederaufbau nach 1683; Baustil – → Stil: barocke Prachtachse; gf_bis – → 1861; gf_von – → 1835; liegt in – → Sandviertel; material – → Reet; nummer – → N-11; stil – → barocke Prachtachse; stufe – → A
+> - **entfallen:** Amtsgericht (Reetum) (bauwerk)
+> - Amtsgericht (Reetum): adresse – → Amtsgasse 2; Baujahre – → Baujahr: 1902; Baustil – → Stil: Historismus, Backstein mit Sandsteingliederung; geschosse – → 2; gf_bis – → 1298; gf_von – → 1287; Adresse – → Amtsgasse 2; liegt in – → Reetum; material – → Backstein, Sandstein; nummer – → R-43; stil – → Historismus, Backstein mit Sandsteingliederung; stufe – → B; Zeit – → 1902
+> - **entfallen:** Anglerverein Nordau, Bootsschuppen (Nesborg) (bauwerk)
+> - Anglerverein Nordau, Bootsschuppen (Nesborg): Baujahre – → Baujahr: frühes 20. Jahrhundert; Baustil – → Stil: Holzbau, kräftig gestrichen; gf_bis – → 2552; gf_von – → 2544; liegt in – → Nesborg; nummer – → N-42; stil – → Holzbau, kräftig gestrichen; stufe – → C; Zeit – → frühes 20. Jahrhundert
+> - Bahnhof Frederikskoog: Baujahre – → Baujahr: um 1900; Baustil – → Stil: Backstein-Bahnhofsgebäude; gf_bis – → 3080; gf_von – → 3059; liegt in – → Frederikskoog; material – → Backstein; nummer – → K-16; stil – → Backstein-Bahnhofsgebäude; stufe – → B; Zeit – → um 1900
+> - **entfallen:** Bahnhof Frederikskoog (bauwerk)
+> - **entfallen:** Bahnhof Nesborg (bauwerk)
+> - Bahnhof Nesborg: adresse – → Bahnhofsgasse 3; Baujahre – → Baujahr: 19. Jahrhundert; Baustil – → Stil: Historismus; gf_bis – → 1810; gf_von – → 1780; Adresse – → Bahnhofsgasse 3; liegt in – → Marktviertel (Nesborg); material – → Reet; nummer – → N-09; stil – → Historismus; stufe – → A; Zeit – → 19. Jahrhundert
+> - **entfallen:** Bahnhof Reetum (bauwerk)
+> - Bahnhof Reetum: Baujahre – → Baujahr: erster Bau 1867, heutiges Empfangsgebäude 1893; Baustil – → Stil: Historismus mit Mittelhalle, zwei Flügeln und Ecktürmchen; geschosse – → 2; gf_bis – → 1039; gf_von – → 1000; liegt in – → Reetum; material – → Backstein, Reet; nummer – → R-29; stil – → Historismus mit Mittelhalle, zwei Flügeln und Ecktürmchen; stufe – → A; Zeit – → erster Bau 1867, heutiges Empfangsgebäude 1893
+> - Bahnhof Sandhörn: Baujahre – → Baujahr: um 1900; Baustil – → Stil: Backstein-Bahnhofsgebäude; gf_bis – → 2835; gf_von – → 2822; liegt in – → Sandhörn; material – → Backstein, Bruchstein; nummer – → K-05; stil – → Backstein-Bahnhofsgebäude; stufe – → B; Zeit – → um 1900
+> - **entfallen:** Bahnhof Sandhörn (bauwerk)
+> - **entfallen:** Bahnhofsvorplatz (Reetum) (bauwerk)
+> - Bahnhofsvorplatz (Reetum): Baujahre – → Standort: vor dem Bahnhof, außerhalb der Mauer; gf_bis – → 1050; gf_von – → 1040; liegt in – → Reetum; material – → Backstein; nummer – → R-30; stufe – → C
+> - **entfallen:** Bardautor (Reetum) (bauwerk)
+> - Bardautor (Reetum): adresse – → Große Burgstraße 30; Baujahre – → Baujahr: 14. Jahrhundert; Baustil – → Stil: Backsteingotik; dach – → Satteldach; gf_bis – → 711; gf_von – → 665; Adresse – → Große Burgstraße 30; liegt in – → Mühlenviertel; material – → Backstein; nummer – → R-19; stil – → Backsteingotik; stufe – → A; Zeit – → 14. Jahrhundert
+> - **entfallen:** Barocke Backsteinzeilen (Nesborg) (bauwerk)
+> - Barocke Backsteinzeilen (Nesborg): Baujahre – → Standort: diagonal zur Landzunge, Sülzviertel; geschosse – → 2; gf_bis – → 2104; gf_von – → 2089; liegt in – → Sülzviertel; material – → Backstein; nummer – → N-17; stufe – → E
+> - **entfallen:** Berufsbildende Schule Lundharde (Nesborg) (bauwerk)
+> - Berufsbildende Schule Lundharde (Nesborg): adresse – → Malerstraße 8; Baujahre – → Baujahr: frühes 20. Jahrhundert, ehemalige Werft-Werkstätten; Baustil – → Stil: Backstein mit Sheddach; gf_bis – → 2508; gf_von – → 2494; Adresse – → Malerstraße 8; liegt in – → Nesborg; material – → Backstein; nummer – → N-38; stil – → Backstein mit Sheddach; stufe – → B; Zeit – → frühes 20. Jahrhundert, ehemalige Werft-Werkstätten
+> - **entfallen:** Bestattungsinstitut Friedhof (Reetum) (bauwerk)
+> - Bestattungsinstitut Friedhof (Reetum): adresse – → Sackstraße 3; Baujahre – → Baujahr: Mühlenviertel-Haus, 19. Jahrhundert; Baustil – → Stil: schlicht, mit Wirtschaftsgebäude; gf_bis – → 1369; gf_von – → 1362; Adresse – → Sackstraße 3; liegt in – → Reetum; nummer – → R-48; stil – → schlicht, mit Wirtschaftsgebäude; stufe – → C; Zeit – → Mühlenviertel-Haus, 19. Jahrhundert
+> - **entfallen:** Boysenhaus (Reetum) (bauwerk)
+> - Boysenhaus (Reetum): adresse – → Boysengasse 1; Baujahre – → Baujahr: 15. Jahrhundert; Baustil – → Stil: Backsteingotik, Kaufmannshaus; dach – → Treppengiebel; geschosse – → 2; gf_bis – → 265; gf_von – → 230; Adresse – → Boysengasse 1; liegt in – → Marktviertel (Reetum); material – → Backstein; nummer – → R-06; stil – → Backsteingotik, Kaufmannshaus; stufe – → A; Zeit – → 15. Jahrhundert
+> - **entfallen:** Brand- und Feuerwehrmuseum (Nesborg) (bauwerk)
+> - Brand- und Feuerwehrmuseum (Nesborg): adresse – → Am Sande 3; Baujahre – → Baujahr: im Wiederaufbau nach 1683; Baustil – → Stil: barockes Giebelhaus; gf_bis – → 2022; gf_von – → 1950; Adresse – → Am Sande 3; liegt in – → Sandviertel; material – → Backstein, Fachwerk, Reet, Sandstein; nummer – → N-14; stil – → barockes Giebelhaus; stufe – → A; Zeit – → im Wiederaufbau nach 1683
+> - **entfallen:** Brunnenhaus (Nesborg) (bauwerk)
+> - Brunnenhaus (Nesborg): Baujahre – → Baujahr: über den um **1200** entdeckten Solequellen; Baustil – → Stil: kleiner Kurbau, achteckiger Zentralbau; dach – → Zeltdach; gf_bis – → 2171; gf_von – → 2149; liegt in – → Kurpark und Landzunge; nummer – → N-19; stil – → kleiner Kurbau, achteckiger Zentralbau; stufe – → B; Zeit – → über den um **1200** entdeckten Solequellen
+> - **entfallen:** Busdepot Nesborg (bauwerk)
+> - Busdepot Nesborg: Baujahre – → Baujahr: ehemalige Bootswerft-Werkhalle, frühes 20. Jahrhundert; Baustil – → Stil: Backstein mit Sheddach; gf_bis – → 2570; gf_von – → 2562; liegt in – → Nesborg; material – → Backstein; nummer – → N-44; stil – → Backstein mit Sheddach; stufe – → C; Zeit – → ehemalige Bootswerft-Werkhalle, frühes 20. Jahrhundert
+> - **entfallen:** Busdepot Reetum-Norderhavn (bauwerk)
+> - Busdepot Reetum-Norderhavn: Baujahre – → Baujahr: umgebaute Scheune, 19. Jahrhundert; Baustil – → Stil: Backstein, Satteldach; dach – → Satteldach; gf_bis – → 1503; gf_von – → 1495; liegt in – → Reetum; material – → Backstein, Reet; nummer – → R-60; stil – → Backstein, Satteldach; stufe – → C; Zeit – → umgebaute Scheune, 19. Jahrhundert
+> - **entfallen:** Bürgerhaus am Markt (Reetum) (bauwerk)
+> - Bürgerhaus am Markt (Reetum): adresse – → Krämerstraße 8; Baujahre – → Baujahr: um 1480; Baustil – → Stil: Spätgotik, Backstein; dach – → Treppengiebel; gf_bis – → 328; gf_von – → 302; Adresse – → Krämerstraße 8; liegt in – → Marktviertel (Reetum); material – → Backstein; nummer – → R-08; stil – → Spätgotik, Backstein; stufe – → B; Zeit – → um 1480
+> - Campingplatz am See (Lundharde): gf_bis – → 3327; gf_von – → 3322; liegt in – → [[Lundharde]]; nummer – → K-40; stufe – → —
+> - **entfallen:** Campingplatz am See (Lundharde) (bauwerk)
+> - Campingplatz an der Küste (Lundharde): gf_bis – → 3321; gf_von – → 3316; liegt in – → [[Lundharde]]; nummer – → K-39; stufe – → —
+> - **entfallen:** Campingplatz an der Küste (Lundharde) (bauwerk)
+> - **entfallen:** Das Rathaus (Reetum) (bauwerk)
+> - Das Rathaus (Reetum): adresse – → Krämerstraße 15; Baujahre – → Baujahr: Kern um 1290, Schauwand um 1350, Renaissance-Laube 1578, Südflügel 1712; Baustil – → Stil: vier Bauphasen von Gotik bis Barock; dach – → Haube, Satteldach, Walmdach; gf_bis – → 107; gf_von – → 61; Adresse – → Krämerstraße 15; liegt in – → Marktviertel (Reetum); material – → Backstein, Sandstein; nummer – → R-02; stil – → vier Bauphasen von Gotik bis Barock; stufe – → A; Zeit – → Kern um 1290, Schauwand um 1350, Renaissance-Laube 1578, Südflügel 1712
+> - Der Bunker (Norderhavn): Baujahre – → Baujahr: Lagerhalle, frühes 20. Jahrhundert; Baustil – → Stil: Backstein-Industriebau; gf_bis – → 3225; gf_von – → 3212; liegt in – → Norderhavn; material – → Backstein, Beton; nummer – → K-30; stil – → Backstein-Industriebau; stufe – → B; Zeit – → Lagerhalle, frühes 20. Jahrhundert
+> - **entfallen:** Der Bunker (Norderhavn) (bauwerk)
+> - **entfallen:** Der Kanal (Nesborg) (bauwerk)
+> - Der Kanal (Nesborg): Baujahre – → Entstehung: als Wehrgraben der Siedler, seither nie trockengelegt; Baustil – → Standort: quer durch den Hals der Landzunge; gf_bis – → 2250; gf_von – → 2232; liegt in – → Nesborg; nummer – → N-22; stufe – → A
+> - **entfallen:** Der Markt (Reetum) (bauwerk)
+> - Der Markt (Reetum): Baujahre – → Baujahr: Anlage im 13. Jahrhundert; Baustil – → Stil: gewachsener Platzraum; geschosse – → 4; gf_bis – → 60; gf_von – → 28; liegt in – → Marktviertel (Reetum); material – → Feldstein, Granit, Reet; nummer – → R-01; stil – → gewachsener Platzraum; stufe – → A; Zeit – → Anlage im 13. Jahrhundert
+> - DGzRS-Station Bakendorp: adresse – → Hafengasse 3; Baujahre – → Baujahr: nach 1962; Baustil – → Stil: Backstein, dem Dorf angepasst; gf_bis – → 2749; gf_von – → 2738; Adresse – → Hafengasse 3; liegt in – → Bakendorp; material – → Backstein; nummer – → K-26; stil – → Backstein, dem Dorf angepasst; stufe – → B; Zeit – → nach 1962
+> - **entfallen:** DGzRS-Station Bakendorp (bauwerk)
+> - Die vierzehn Hallenhäuser (Lundharde): Baujahre – → Standort: im Ring um den Dorfplatz; gf_bis – → 2969; gf_von – → 2952; liegt in – → [[Lundharde]]; material – → Backstein, Reet; nummer – → K-11; stufe – → E
+> - **entfallen:** Die vierzehn Hallenhäuser (Lundharde) (bauwerk)
+> - **entfallen:** Dom St. Petri (Nesborg) (bauwerk)
+> - Dom St. Petri (Nesborg): adresse – → Domplatz 1; Baujahre – → Baujahr: ab 1170, Ausbau bis ins 16. Jahrhundert; Baustil – → Stil: Gotik mit Renaissance-Überformung; dach – → Kuppel; geschosse – → 3; gf_bis – → 1607; gf_von – → 1526; Adresse – → Domplatz 1; liegt in – → Domhalbinsel; material – → Backstein, Feldstein, Kalkstein, Klinker, Kupfer, Marmor, Schiefer; nummer – → N-01; stil – → Gotik mit Renaissance-Überformung; stufe – → —; Zeit – → ab 1170, Ausbau bis ins 16. Jahrhundert
+> - **entfallen:** Domhof (Nesborg) (bauwerk)
+> - Domhof (Nesborg): Baujahre – → Anlage: mittelalterlich, seit 1937 beim Kreis; Baustil – → Stil: geistlicher Wirtschaftshof; gf_bis – → 1663; gf_von – → 1650; liegt in – → Domhalbinsel; nummer – → N-04; stil – → geistlicher Wirtschaftshof; stufe – → B
+> - **entfallen:** Domplatz (Nesborg) (bauwerk)
+> - Domplatz (Nesborg): Baujahre – → Anlage: mit dem Dom, 12./13. Jahrhundert; Baustil – → Stil: gewachsener Platzraum; gf_bis – → 1631; gf_von – → 1608; liegt in – → Domhalbinsel; nummer – → N-02; stil – → gewachsener Platzraum; stufe – → A
+> - **entfallen:** Domschule (Nesborg) (bauwerk)
+> - Domschule (Nesborg): adresse – → Stiftsgasse 4; Baujahre – → Stil: ehemaliges Stiftsgebäude; Baustil – → Standort: Domhalbinsel; gf_bis – → 2448; gf_von – → 2439; Adresse – → Stiftsgasse 4; liegt in – → Nesborg; nummer – → N-33; stil – → ehemaliges Stiftsgebäude; stufe – → C
+> - Dorflinde Osterlund: Baujahre – → Standort: Mitte des Dorfplatzes; gf_bis – → 2981; gf_von – → 2970; liegt in – → Osterlund; nummer – → K-12; stufe – → C
+> - **entfallen:** Dorflinde Osterlund (bauwerk)
+> - **entfallen:** Fahrradverleih der Stadt (Reetum) (bauwerk)
+> - Fahrradverleih der Stadt (Reetum): adresse – → Bardauer Straße 2; Baujahre – → Standort: ehemalige Wagenremise am Bardautor, Mühlenviertel; Baustil – → Adresse: Bardauer Straße 2; dach – → Satteldach; gf_bis – → 868; gf_von – → 858; Adresse – → Bardauer Straße 2; liegt in – → Mühlenviertel; material – → Backstein, Reet; nummer – → R-25; stufe – → C
+> - **entfallen:** Feuerwache am Wall (Reetum) (bauwerk)
+> - Feuerwache am Wall (Reetum): adresse – → Am Wall 3; Baujahre – → Baujahr: Zeughaus 17. Jahrhundert, Umbau zur Wache im 20.; Baustil – → Stil: barocker Zweckbau; dach – → Walmdach; gf_bis – → 755; gf_von – → 712; Adresse – → Am Wall 3; liegt in – → Mühlenviertel; material – → Backstein, Feldstein, Reet; nummer – → R-20; stil – → barocker Zweckbau; stufe – → A; Zeit – → Zeughaus 17. Jahrhundert, Umbau zur Wache im 20.
+> - Feuerwache Frederikskoog: Baujahre – → Baujahr: 20. Jahrhundert; Baustil – → Stil: Zweckbau; dach – → Satteldach; gf_bis – → 3110; gf_von – → 3081; liegt in – → Frederikskoog; material – → Backstein; nummer – → K-17; stil – → Zweckbau; stufe – → B; Zeit – → 20. Jahrhundert
+> - **entfallen:** Feuerwache Frederikskoog (bauwerk)
+> - **entfallen:** Feuerwache Nesborg (bauwerk)
+> - Feuerwache Nesborg: adresse – → Herrenstraße 2; Baujahre – → Baujahr: 1911; Baustil – → Stil: Wilhelminischer Backsteinbau, dem barocken Straßenraster angepasst; dach – → Satteldach; geschosse – → 1–2; gf_bis – → 1949; gf_von – → 1896; Adresse – → Herrenstraße 2; liegt in – → Sandviertel; material – → Backstein; nummer – → N-13; stil – → Wilhelminischer Backsteinbau, dem barocken Straßenraster angepasst; stufe – → A; Zeit – → 1911
+> - Feuerwache Sandhörn: adresse – → Dorfstraße 2; Baujahre – → Baujahr: passend zum Dorfteil, 19./20. Jahrhundert; Baustil – → Stil: Steinbau wie die übrigen Dorfteil-Häuser; gf_bis – → 3211; gf_von – → 3201; Adresse – → Dorfstraße 2; liegt in – → Sandhörn; material – → Backstein; nummer – → K-24; stil – → Steinbau wie die übrigen Dorfteil-Häuser; stufe – → B; Zeit – → passend zum Dorfteil, 19./20. Jahrhundert
+> - **entfallen:** Feuerwache Sandhörn (bauwerk)
+> - Feuerwehrhaus Bakendorp: adresse – → Deichweg 3; Baujahre – → Baujahr: frühes 20. Jahrhundert; Baustil – → Stil: Backstein mit Reetdach, wie die Wohnhäuser des Dorfs; gf_bis – → 2805; gf_von – → 2796; Adresse – → Deichweg 3; liegt in – → Bakendorp; material – → Backstein, Reet; nummer – → K-29; stil – → Backstein mit Reetdach, wie die Wohnhäuser des Dorfs; stufe – → B; Zeit – → frühes 20. Jahrhundert
+> - **entfallen:** Feuerwehrhaus Bakendorp (bauwerk)
+> - **entfallen:** Fischerwerder — Rorbu-Siedlung (Reetum) (bauwerk)
+> - Fischerwerder — Rorbu-Siedlung (Reetum): Baujahre – → Standort: Insel im Südteil des Lundsees, **590 × 916 m; geschosse – → 1; gf_bis – → 1225; gf_von – → 1185; liegt in – → Reetum; nummer – → R-38; stufe – → E
+> - **entfallen:** Freikirche Nesborg (bauwerk)
+> - Freikirche Nesborg: Baujahre – → Baujahr: Werkstatthalle, frühes 20. Jahrhundert; Baustil – → Stil: Backstein mit Sheddach; gf_bis – → 2534; gf_von – → 2518; liegt in – → Nesborg; material – → Backstein; nummer – → N-40; stil – → Backstein mit Sheddach; stufe – → B; Zeit – → Werkstatthalle, frühes 20. Jahrhundert
+> - **entfallen:** Friedhof (Reetum) (bauwerk)
+> - Friedhof (Reetum): Baujahre – → Baujahr: 1834; Baustil – → Stil: Parkfriedhof mit Lindenalleen; gf_bis – → 1172; gf_von – → 1159; liegt in – → Reetum; nummer – → R-36; stil – → Parkfriedhof mit Lindenalleen; stufe – → B; Zeit – → 1834
+> - **entfallen:** Friedhof Nesborg (bauwerk)
+> - Friedhof Nesborg: adresse – → Landstraße 1; Baujahre – → Anlage: 19. Jahrhundert; Baustil – → Stil: städtischer Friedhof; gf_bis – → 2412; gf_von – → 2399; Adresse – → Landstraße 1; liegt in – → Nesborg; material – → Backstein; nummer – → N-30; stil – → städtischer Friedhof; stufe – → B
+> - **entfallen:** Fußballplatz (Nesborg) (bauwerk)
+> - Fußballplatz (Nesborg): Baujahre – → Standort: an der Landstraße, neben der Arena; gf_bis – → 2398; gf_von – → 2388; liegt in – → Nesborg; nummer – → N-29; stufe – → C
+> - Fähranleger Skandinavien (Norderhavn): Baujahre – → Baujahr: 20. Jahrhundert, mehrfach erweitert; Baustil – → Stil: Zweckbau; geschosse – → 2; gf_bis – → 3154; gf_von – → 3133; liegt in – → Norderhavn; nummer – → K-19; stil – → Zweckbau; stufe – → A; Zeit – → 20. Jahrhundert, mehrfach erweitert
+> - **entfallen:** Fähranleger Skandinavien (Norderhavn) (bauwerk)
+> - **entfallen:** Galerie am Kai (Reetum) (bauwerk)
+> - Galerie am Kai (Reetum): adresse – → Am Kai 7; Baujahre – → Baujahr: Schifferhaus, 18./19. Jahrhundert; Baustil – → Stil: niedriger Backsteinbau, hafentypisch; gf_bis – → 1494; gf_von – → 1485; Adresse – → Am Kai 7; liegt in – → Reetum; material – → Backstein; nummer – → R-59; stil – → niedriger Backsteinbau, hafentypisch; stufe – → B; Zeit – → Schifferhaus, 18./19. Jahrhundert
+> - **entfallen:** Galerie Speicherlicht (Reetum) (bauwerk)
+> - Galerie Speicherlicht (Reetum): adresse – → Kaufmannsgasse 4; Baujahre – → Baujahr: Speicher 18. Jahrhundert; Baustil – → Stil: Backsteinspeicher mit Blendnischen und Rundbogenfriesen; gf_bis – → 1484; gf_von – → 1475; Adresse – → Kaufmannsgasse 4; liegt in – → Reetum; material – → Backstein; nummer – → R-58; stil – → Backsteinspeicher mit Blendnischen und Rundbogenfriesen; stufe – → B; Zeit – → Speicher 18. Jahrhundert
+> - **entfallen:** Gemeindesaal Sülzviertel (Nesborg) (bauwerk)
+> - Gemeindesaal Sülzviertel (Nesborg): Baujahre – → Baujahr: um 1900 als Giebelhaus; Baustil – → Stil: Backstein-Giebelhaus mit farbig abgesetztem Ziergiebel; gf_bis – → 2561; gf_von – → 2553; liegt in – → Nesborg; material – → Backstein; nummer – → N-43; stil – → Backstein-Giebelhaus mit farbig abgesetztem Ziergiebel; stufe – → C; Zeit – → um 1900 als Giebelhaus
+> - Gemeinschaftsschule Frederikskoog: Baujahre – → Baujahr: frühes 20. Jahrhundert; Baustil – → Stil: Treppengiebel, holländische Moppen, Sandsteingiebel; dach – → Treppengiebel; gf_bis – → 3282; gf_von – → 3266; liegt in – → Frederikskoog; material – → Backstein, Sandstein; nummer – → K-35; stil – → Treppengiebel, holländische Moppen, Sandsteingiebel; stufe – → B; Zeit – → frühes 20. Jahrhundert
+> - **entfallen:** Gemeinschaftsschule Frederikskoog (bauwerk)
+> - **entfallen:** Gemeinschaftsschule Nesborg (bauwerk)
+> - Gemeinschaftsschule Nesborg: adresse – → Bootsbauerstraße 12; Baujahre – → Baujahr: um 1900 als Handelsschule; Baustil – → Stil: Backstein-Giebelhaus, Sülzviertel; gf_bis – → 2493; gf_von – → 2476; Adresse – → Bootsbauerstraße 12; liegt in – → Nesborg; material – → Backstein; nummer – → N-37; stil – → Backstein-Giebelhaus, Sülzviertel; stufe – → B; Zeit – → um 1900 als Handelsschule
+> - **entfallen:** Gertrudenschule (Reetum) (bauwerk)
+> - Gertrudenschule (Reetum): adresse – → Schulstraße 5; Baujahre – → Baujahr: 1908; Baustil – → Stil: Backsteinbau der Kaiserzeit; dach – → Satteldach; geschosse – → 2; gf_bis – → 972; gf_von – → 929; Adresse – → Schulstraße 5; liegt in – → Nordhörn; material – → Backstein, Granit; nummer – → R-27; stil – → Backsteinbau der Kaiserzeit; stufe – → A; Zeit – → 1908
+> - Gerätehaus Holtum: Baujahre – → Standort: im Ort, aber ohne zentrale Lage; gf_bis – → 2931; gf_von – → 2921; liegt in – → Holtum; material – → Feldstein; nummer – → K-09; stufe – → C
+> - **entfallen:** Gerätehaus Holtum (bauwerk)
+> - Gerätehaus Langby: Baujahre – → Baujahr: frühes 20. Jahrhundert; Baustil – → Stil: Backstein-Villenbau, Außendorf-Charakter; gf_bis – → 3306; gf_von – → 3292; liegt in – → Langby; material – → Backstein; nummer – → K-37; stil – → Backstein-Villenbau, Außendorf-Charakter; stufe – → B; Zeit – → frühes 20. Jahrhundert
+> - **entfallen:** Gerätehaus Langby (bauwerk)
+> - **entfallen:** Gesamtschule Reetum (bauwerk)
+> - Gesamtschule Reetum: adresse – → Schulstraße 20; Baujahre – → Baujahr: 1970er Jahre; Baustil – → Stil: Klinkerbau der Nachkriegsmoderne; dach – → Flachdach; geschosse – → 2; gf_bis – → 997; gf_von – → 973; Adresse – → Schulstraße 20; liegt in – → Nordhörn; material – → Klinker, Reet; nummer – → R-28; stil – → Klinkerbau der Nachkriegsmoderne; stufe – → B; Zeit – → 1970er Jahre
+> - **entfallen:** Giebelhäuser im Barockraster (Nesborg) (bauwerk)
+> - Giebelhäuser im Barockraster (Nesborg): Baujahre – → Standort: Marktviertel und angrenzende Straßen; gf_bis – → 1832; gf_von – → 1811; liegt in – → Marktviertel (Nesborg); material – → Backstein, Reet; nummer – → N-10; stufe – → E
+> - Grachtenhäuser Frederikskoog: Baujahre – → Standort: Wester- und Ostergracht, Frederikskoog; dach – → Treppengiebel; gf_bis – → 3132; gf_von – → 3111; liegt in – → Frederikskoog; material – → Sandstein; nummer – → K-18; stufe – → E
+> - **entfallen:** Grachtenhäuser Frederikskoog (bauwerk)
+> - **entfallen:** Gradierbau (Nesborg) (bauwerk)
+> - Gradierbau (Nesborg): Baujahre – → Baujahr: um 1600; Baustil – → Stil: Gradierwerk, Holzkonstruktion mit Reisigwänden; gf_bis – → 2340; gf_von – → 2297; liegt in – → Nesborg; nummer – → N-26; stil – → Gradierwerk, Holzkonstruktion mit Reisigwänden; stufe – → A; Zeit – → um 1600
+> - Grundschule Bakendorp: adresse – → Deichweg 8; Baujahre – → Baujahr: um 1900; Baustil – → Stil: Backstein mit Reetdach, wie die Wohnhäuser des Dorfs; gf_bis – → 2795; gf_von – → 2788; Adresse – → Deichweg 8; liegt in – → Bakendorp; material – → Backstein, Reet; nummer – → K-28; stil – → Backstein mit Reetdach, wie die Wohnhäuser des Dorfs; stufe – → C; Zeit – → um 1900
+> - **entfallen:** Grundschule Bakendorp (bauwerk)
+> - Grundschule Frederikskoog: Baujahre – → Baujahr: 19. Jahrhundert; Baustil – → Stil: Treppengiebel, holländische Moppen; dach – → Treppengiebel; gf_bis – → 3265; gf_von – → 3257; liegt in – → Frederikskoog; material – → Sandstein; nummer – → K-34; stil – → Treppengiebel, holländische Moppen; stufe – → C; Zeit – → 19. Jahrhundert
+> - **entfallen:** Grundschule Frederikskoog (bauwerk)
+> - Grüne Fassaden des Hafenviertels (Sandhörn): Baujahre – → Standort: Sandhörn, Hafenviertel; Baustil – → Ensemble, keine Einzeladresse; gf_bis – → 3233; gf_von – → 3226; liegt in – → Sandhörn; material – → Backstein, Feldstein, Schiefer; nummer – → K-31; stufe – → E
+> - **entfallen:** Grüne Fassaden des Hafenviertels (Sandhörn) (bauwerk)
+> - **entfallen:** Güterschuppen (Reetum) (bauwerk)
+> - Güterschuppen (Reetum): Baujahre – → Baujahr: 1867; Baustil – → Stil: Backstein-Zweckbau der Gründerzeit; dach – → Satteldach; geschosse – → 1; gf_bis – → 1265; gf_von – → 1250; liegt in – → Reetum; material – → Backstein; nummer – → R-41; stil – → Backstein-Zweckbau der Gründerzeit; stufe – → B; Zeit – → 1867
+> - **entfallen:** Handelsmuseum (Reetum) (bauwerk)
+> - Handelsmuseum (Reetum): adresse – → Kaufmannsgasse 1; Baujahre – → Baujahr: Speicher 18. Jahrhundert; Baustil – → Stil: Backsteinspeicher; gf_bis – → 595; gf_von – → 579; Adresse – → Kaufmannsgasse 1; liegt in – → Speicherviertel; material – → Backstein; nummer – → R-16; stil – → Backsteinspeicher; stufe – → B; Zeit – → Speicher 18. Jahrhundert
+> - **entfallen:** Handwerkskammer Lundharde (Reetum) (bauwerk)
+> - Handwerkskammer Lundharde (Reetum): adresse – → Böttcherstraße 6; Baujahre – → Baujahr: Speicher 17. Jahrhundert; Baustil – → Stil: Backsteinspeicher, glasierte Formsteine, Treppengiebel; dach – → Treppengiebel; gf_bis – → 1418; gf_von – → 1403; Adresse – → Böttcherstraße 6; liegt in – → Reetum; material – → Backstein, Reet; nummer – → R-52; stil – → Backsteinspeicher, glasierte Formsteine, Treppengiebel; stufe – → B; Zeit – → Speicher 17. Jahrhundert
+> - **entfallen:** Haus am Kurpark (Nesborg) (bauwerk)
+> - Haus am Kurpark (Nesborg): Baujahre – → Baujahr: Gründerzeit als Kurpension, Umbau zum Pflegeheim; Baustil – → Stil: Historismus; gf_bis – → 2475; gf_von – → 2468; liegt in – → Nesborg; nummer – → N-36; stil – → Historismus; stufe – → C; Zeit – → Gründerzeit als Kurpension, Umbau zum Pflegeheim
+> - Haus Rickmers (Langby): Baujahre – → Standort: 2. Gasse, Außendorf Langby, an der Bardau; gf_bis – → 3368; gf_von – → 3361; liegt in – → Langby; nummer – → K-45; stufe – → C
+> - **entfallen:** Haus Rickmers (Langby) (bauwerk)
+> - Haus Seifert-Thoms (Sandhörn): Baujahre – → Standort: oberer Dorfteil von Sandhörn; gf_bis – → 3360; gf_von – → 3353; liegt in – → Sandhörn; nummer – → K-44; stufe – → C
+> - **entfallen:** Haus Seifert-Thoms (Sandhörn) (bauwerk)
+> - **entfallen:** Haus St. Jürgen (Reetum) (bauwerk)
+> - Haus St. Jürgen (Reetum): adresse – → Große Burgstraße 2; Baujahre – → Baujahr: 19. Jahrhundert als Hospital-Wirtschaftsgebäude, Umbau zum Pflegeheim; Baustil – → Stil: Backstein; gf_bis – → 1353; gf_von – → 1346; Adresse – → Große Burgstraße 2; liegt in – → Reetum; material – → Backstein; nummer – → R-46; stil – → Backstein; stufe – → C; Zeit – → 19. Jahrhundert als Hospital-Wirtschaftsgebäude, Umbau zum Pflegeheim
+> - **entfallen:** Herrenbrücke (Nesborg) (bauwerk)
+> - Herrenbrücke (Nesborg): Baujahre – → Baujahr: 1684–1700; Baustil – → Stil: Barock; gf_bis – → 2280; gf_von – → 2267; liegt in – → Nesborg; nummer – → N-24; stil – → Barock; stufe – → B; Zeit – → 1684–1700
+> - **entfallen:** Hochschule für Ozeanografie (Reetum) (bauwerk)
+> - Hochschule für Ozeanografie (Reetum): Baujahre – → Baujahr: Speicher 19. Jahrhundert, Umbau in den 1970er Jahren; Baustil – → Stil: Backsteinspeicher, innen modern; geschosse – → 3; gf_bis – → 411; gf_von – → 375; liegt in – → Kaiviertel; material – → Backstein; nummer – → R-10; stil – → Backsteinspeicher, innen modern; stufe – → B; Zeit – → Speicher 19. Jahrhundert, Umbau in den 1970er Jahren
+> - **entfallen:** Hotels im Backsteinlook (Nesborg) (bauwerk)
+> - Hotels im Backsteinlook (Nesborg): Baujahre – → Standort: am Bahnhofsvorplatz und an der Kurparkkante; geschosse – → 5; gf_bis – → 2427; gf_von – → 2413; liegt in – → Nesborg; material – → Backstein; nummer – → N-31; stufe – → E
+> - Hummerbuden Bakendorp: adresse – → Hafengasse 1; Baujahre – → Baujahr: spätes 19. Jahrhundert; Baustil – → Stil: bunte Holzbuden, eigenständig; gf_bis – → 2737; gf_von – → 2720; Adresse – → Hafengasse 1; liegt in – → Bakendorp; nummer – → K-25; stil – → bunte Holzbuden, eigenständig; stufe – → B; Zeit – → spätes 19. Jahrhundert
+> - **entfallen:** Hummerbuden Bakendorp (bauwerk)
+> - Häuser der Langen Straße (Langby): Baujahre – → Standort: Innendorf Langby, entlang der Langen Straße; gf_bis – → 2920; gf_von – → 2895; liegt in – → Langby; material – → Fachwerk; nummer – → K-08; stufe – → E
+> - **entfallen:** Häuser der Langen Straße (Langby) (bauwerk)
+> - **entfallen:** Hühnerhof (Reetum) (bauwerk)
+> - Hühnerhof (Reetum): adresse – → Sackstraße 5; Baujahre – → Baujahr: 18./19. Jahrhundert; Baustil – → Stil: städtischer Wirtschaftshof; geschosse – → 2; gf_bis – → 857; gf_von – → 836; Adresse – → Sackstraße 5; liegt in – → Mühlenviertel; nummer – → R-24; stil – → städtischer Wirtschaftshof; stufe – → B; Zeit – → 18./19. Jahrhundert
+> - Inselhafen Bakendorp: Baujahre – → Baujahr: Wiederaufbau nach der Sturmflut 1962; Baustil – → Stil: Zweckbau, Hafenanlage; gf_bis – → 2719; gf_von – → 2704; liegt in – → Bakendorp; material – → Backstein; nummer – → K-03; stil – → Zweckbau, Hafenanlage; stufe – → B; Zeit – → Wiederaufbau nach der Sturmflut 1962
+> - **entfallen:** Inselhafen Bakendorp (bauwerk)
+> - **entfallen:** Jürgensmühle (Reetum) (bauwerk)
+> - Jürgensmühle (Reetum): adresse – → Müllerstraße 12; Baujahre – → Baujahr: 18./19. Jahrhundert; Baustil – → Stil: hölzerner Galerieholländer; gf_bis – → 819; gf_von – → 787; Adresse – → Müllerstraße 12; liegt in – → Mühlenviertel; material – → Reet; nummer – → R-22; stil – → hölzerner Galerieholländer; stufe – → A; Zeit – → 18./19. Jahrhundert
+> - Kirche Bakendorp: adresse – → Kirchgasse 1; Baujahre – → Baujahr: um 1770; Baustil – → Stil: turmlose spätbarocke Backsteinsaalkirche mit Reetdach und Dachreiter; gf_bis – → 2787; gf_von – → 2750; Adresse – → Kirchgasse 1; liegt in – → Bakendorp; material – → Backstein, Kupfer, Reet; nummer – → K-27; stil – → turmlose spätbarocke Backsteinsaalkirche mit Reetdach und Dachreiter; stufe – → A; Zeit – → um 1770
+> - **entfallen:** Kirche Bakendorp (bauwerk)
+> - Kirche Frederikskoog: Baujahre – → Baujahr: Ende 19. Jahrhundert (Neugotik); Baustil – → Stil: schlichte Backsteingotik; dach – → Satteldach; gf_bis – → 3058; gf_von – → 3035; liegt in – → Frederikskoog; material – → Backstein; nummer – → K-15; stil – → schlichte Backsteingotik; stufe – → B; Zeit – → Ende 19. Jahrhundert (Neugotik)
+> - **entfallen:** Kirche Frederikskoog (bauwerk)
+> - Kirche Sandhörn: adresse – → Dorfstraße 8; Baujahre – → Baujahr: 14./15. Jahrhundert; Baustil – → Stil: schlichte Dorfkirche; gf_bis – → 2821; gf_von – → 2806; Adresse – → Dorfstraße 8; liegt in – → Sandhörn; material – → Backstein, Bruchstein; nummer – → K-04; stil – → schlichte Dorfkirche; stufe – → B; Zeit – → 14./15. Jahrhundert
+> - **entfallen:** Kirche Sandhörn (bauwerk)
+> - Kleiner Hafen (Frederikskoog): Baujahre – → Standort: an der Lehne, nordöstlich von Frederikskoog; gf_bis – → 3352; gf_von – → 3345; liegt in – → Frederikskoog; nummer – → K-43; stufe – → —
+> - **entfallen:** Kleiner Hafen (Frederikskoog) (bauwerk)
+> - **entfallen:** Kleingartenanlage Am Wall (Reetum) (bauwerk)
+> - Kleingartenanlage Am Wall (Reetum): Baujahre – → Anlage: frühes 20. Jahrhundert; Baustil – → Stil: Kleingartenanlage; gf_bis – → 1158; gf_von – → 1143; liegt in – → Reetum; nummer – → R-35; stil – → Kleingartenanlage; stufe – → B
+> - **entfallen:** Klinikum Reetum (bauwerk)
+> - Klinikum Reetum: Baujahre – → Baujahr: Hospitalkern mittelalterlich, Bettenhäuser 20. Jahrhundert; Baustil – → Stil: mittelalterlicher Kern, Bettenhäuser in Betonskelettbauweise; dach – → Krüppelwalmdach, Walmdach; geschosse – → 2–5; gf_bis – → 1080; gf_von – → 1051; liegt in – → Reetum; material – → Backstein, Beton, Klinker, Reet; nummer – → R-31; stil – → mittelalterlicher Kern, Bettenhäuser in Betonskelettbauweise; stufe – → A; Zeit – → Hospitalkern mittelalterlich, Bettenhäuser 20. Jahrhundert
+> - **entfallen:** Kreissparkasse Lundharde (Reetum) (bauwerk)
+> - Kreissparkasse Lundharde (Reetum): adresse – → Krämerstraße 22; Baujahre – → Baujahr: Kern 1680 als Kaufmannshaus, Bankumbau 1897; Baustil – → Stil: Barockkern mit gründerzeitlicher Schalterhalle; dach – → Treppengiebel; geschosse – → 2–4; gf_bis – → 1337; gf_von – → 1299; Adresse – → Krämerstraße 22; liegt in – → Reetum; material – → Backstein, Marmor, Sandstein; nummer – → R-44; stil – → Barockkern mit gründerzeitlicher Schalterhalle; stufe – → A; Zeit – → Kern 1680 als Kaufmannshaus, Bankumbau 1897
+> - Kreuzfahrtkai (Norderhavn): Baujahre – → Baujahr: späteres 20. Jahrhundert; Baustil – → Stil: Hafen-Zweckbau, Terminal; gf_bis – → 3164; gf_von – → 3155; liegt in – → Norderhavn; material – → Reet; nummer – → K-20; stil – → Hafen-Zweckbau, Terminal; stufe – → B; Zeit – → späteres 20. Jahrhundert
+> - **entfallen:** Kreuzfahrtkai (Norderhavn) (bauwerk)
+> - **entfallen:** Kreuzgang mit Kräutergarten (Nesborg) (bauwerk)
+> - Kreuzgang mit Kräutergarten (Nesborg): Baujahre – → Baujahr: mit dem Dom, 13. Jahrhundert; Baustil – → Stil: Gotik; gf_bis – → 1649; gf_von – → 1632; liegt in – → Domhalbinsel; nummer – → N-03; stil – → Gotik; stufe – → B; Zeit – → mit dem Dom, 13. Jahrhundert
+> - **entfallen:** Kurhaus (Nesborg) (bauwerk)
+> - Kurhaus (Nesborg): Baujahre – → Baujahr: nach 1867; Baustil – → Stil: Historismus; geschosse – → 2; gf_bis – → 2229; gf_von – → 2193; liegt in – → Kurpark und Landzunge; material – → Reet; nummer – → N-21; stil – → Historismus; stufe – → A; Zeit – → nach 1867
+> - **entfallen:** Kurpark (Nesborg) (bauwerk)
+> - Kurpark (Nesborg): Baujahre – → Anlage: 19./20. Jahrhundert; Baustil – → Stil: Landschaftspark; gf_bis – → 2148; gf_von – → 2109; liegt in – → Kurpark und Landzunge; material – → Kupfer; nummer – → N-18; stil – → Landschaftspark; stufe – → A
+> - **entfallen:** Landratsamt (Reetum) (bauwerk)
+> - Landratsamt (Reetum): adresse – → Amtsgasse 1; Baujahre – → Baujahr: 1867; Baustil – → Stil: Gründerzeit, Neorenaissance; dach – → Walmdach; geschosse – → 3; gf_bis – → 229; gf_von – → 185; Adresse – → Amtsgasse 1; liegt in – → Marktviertel (Reetum); material – → Backstein, Reet; nummer – → R-05; stil – → Gründerzeit, Neorenaissance; stufe – → A; Zeit – → 1867
+> - **entfallen:** Leuchtfeuermast am Yachthafen (Reetum) (bauwerk)
+> - Leuchtfeuermast am Yachthafen (Reetum): Baujahre – → Standort: Yachthafen, Kaiviertel; gf_bis – → 1249; gf_von – → 1239; liegt in – → Reetum; nummer – → R-40; stufe – → C
+> - Leuchtturm Bakenplate (Lundharde): Baujahre – → Baujahr: spätes 19. Jahrhundert, im selben Zug wie Bahnbau und Ausbau Norderhavns; Baustil – → Stil: Stahlturm auf Senkkasten-Fundament; dach – → Kuppel; geschosse – → 5; gf_bis – → 2642; gf_von – → 2591; liegt in – → [[Lundharde]]; material – → Backstein, Beton, Kupfer, Reet; nummer – → K-01; stil – → Stahlturm auf Senkkasten-Fundament; stufe – → A; Zeit – → spätes 19. Jahrhundert, im selben Zug wie Bahnbau und Ausbau Norderhavns
+> - **entfallen:** Leuchtturm Bakenplate (Lundharde) (bauwerk)
+> - Leuchtturm Sandhörn: Baujahre – → Baujahr: um 1900; Baustil – → Stil: Backsteinturm ·; geschosse – → 1; gf_bis – → 2703; gf_von – → 2643; liegt in – → Sandhörn; material – → Backstein, Reet; nummer – → K-02; stufe – → A
+> - **entfallen:** Leuchtturm Sandhörn (bauwerk)
+> - **entfallen:** Lokschuppen (Reetum) (bauwerk)
+> - Lokschuppen (Reetum): Baujahre – → Baujahr: 19. Jahrhundert; Baustil – → Stil: Rundschuppen, Backstein; gf_bis – → 1286; gf_von – → 1266; liegt in – → Reetum; material – → Backstein, Reet; nummer – → R-42; stil – → Rundschuppen, Backstein; stufe – → B; Zeit – → 19. Jahrhundert
+> - **entfallen:** Lundburgbrücke (Nesborg) (bauwerk)
+> - Lundburgbrücke (Nesborg): Baujahre – → Baujahr: vor 1683 (mittelalterlich), Nachfolgerin einer Zugbrücke; Baustil – → Stil: Backsteingotik; gf_bis – → 2266; gf_von – → 2251; liegt in – → Nesborg; material – → Backstein; nummer – → N-23; stil – → Backsteingotik; stufe – → B; Zeit – → vor 1683 (mittelalterlich), Nachfolgerin einer Zugbrücke
+> - **entfallen:** Lundburggasse (Nesborg) (bauwerk)
+> - Lundburggasse (Nesborg): Baujahre – → Standort: am Domblock entlang; gf_bis – → 1676; gf_von – → 1664; liegt in – → Domhalbinsel; material – → Backstein, Feldstein; nummer – → N-05; stufe – → E
+> - **entfallen:** Lundharde TV, Studio (Reetum) (bauwerk)
+> - Lundharde TV, Studio (Reetum): adresse – → Königstraße 9; Baujahre – → Baujahr: Speicher 18. Jahrhundert; Baustil – → Stil: Backsteinspeicher mit Blendnischen und Rundbogenfriesen; gf_bis – → 1447; gf_von – → 1436; Adresse – → Königstraße 9; liegt in – → Reetum; material – → Backstein, Reet; nummer – → R-54; stil – → Backsteinspeicher mit Blendnischen und Rundbogenfriesen; stufe – → B; Zeit – → Speicher 18. Jahrhundert
+> - **entfallen:** Lundharder Bote, Redaktion (Reetum) (bauwerk)
+> - Lundharder Bote, Redaktion (Reetum): adresse – → Krämerstraße 11; Baujahre – → Baujahr: Kaufmannshaus, Marktviertel; Baustil – → Stil: Backstein mit Treppengiebel; dach – → Treppengiebel; gf_bis – → 1385; gf_von – → 1378; Adresse – → Krämerstraße 11; liegt in – → Reetum; material – → Backstein; nummer – → R-50; stil – → Backstein mit Treppengiebel; stufe – → C; Zeit – → Kaufmannshaus, Marktviertel
+> - **entfallen:** Marienkirche (Reetum) (bauwerk)
+> - Marienkirche (Reetum): adresse – → Marienstraße 1; Baujahre – → Baujahr: 13. bis 15. Jahrhundert; Baustil – → Stil: Backsteingotik; dach – → Satteldach; gf_bis – → 184; gf_von – → 134; Adresse – → Marienstraße 1; liegt in – → Marktviertel (Reetum); material – → Backstein; nummer – → R-04; stil – → Backsteingotik; stufe – → A; Zeit – → 13. bis 15. Jahrhundert
+> - **entfallen:** Markt (Nesborg) (bauwerk)
+> - Markt (Nesborg): Baujahre – → Anlage: Wiederaufbau nach 1683; Baustil – → Stil: barocker Reißbrettplatz; gf_bis – → 1734; gf_von – → 1713; liegt in – → Marktviertel (Nesborg); material – → Granit, Klinker, Reet; nummer – → N-07; stil – → barocker Reißbrettplatz; stufe – → A
+> - Medizinisches Versorgungszentrum: umbenannt von „Alte Waage (Frederikskoog)“; liegt in Frederikskoog → –; nummer K-14 → –; stil Backstein-Kaufmannsbau → –; stufe B → –; Zeit 17. Jahrhundert, solange Frederikskoog Zollfreiheit hatte → –
+> - **entfallen:** Medizinisches Versorgungszentrum (bauwerk)
+> - Mennonitenhaus (Frederikskoog): Baujahre – → Baujahr: 1687, mit dem Ort selbst; Baustil – → Stil: niederländisches Kaufmannshaus; dach – → Satteldach, Treppengiebel; gf_bis – → 3009; gf_von – → 2982; liegt in – → Frederikskoog; material – → Backstein; nummer – → K-13; stil – → niederländisches Kaufmannshaus; stufe – → A; Zeit – → 1687, mit dem Ort selbst
+> - **entfallen:** Mennonitenhaus (Frederikskoog) (bauwerk)
+> - **entfallen:** Museum 1683 (Reetum) (bauwerk)
+> - Museum 1683 (Reetum): adresse – → Nesborger Gang 1; Baujahre – → Baujahr: Speicher 17. Jahrhundert; Baustil – → Stil: Backsteinspeicher; dach – → Treppengiebel; gf_bis – → 611; gf_von – → 596; Adresse – → Nesborger Gang 1; liegt in – → Speicherviertel; material – → Backstein; nummer – → R-17; stil – → Backsteinspeicher; stufe – → B; Zeit – → Speicher 17. Jahrhundert
+> - **entfallen:** MVZ Nesborg (bauwerk)
+> - MVZ Nesborg: adresse – → Wiesenweg 6; Baujahre – → Stil: drei zusammengelegte Giebelhäuser im Barockraster, wie die Nachbarhäuser; Baustil – → Standort: Marktviertel; gf_bis – → 2459; gf_von – → 2449; Adresse – → Wiesenweg 6; liegt in – → Nesborg; material – → Backstein; nummer – → N-34; stil – → drei zusammengelegte Giebelhäuser im Barockraster, wie die Nachbarhäuser; stufe – → C
+> - **entfallen:** Mühlenmuseum (Reetum) (bauwerk)
+> - Mühlenmuseum (Reetum): adresse – → Müllerstraße 10; Baujahre – → Baujahr: Wirtschaftsgebäude der Mühle, 19. Jahrhundert; Baustil – → Stil: schlichter Backstein-Wirtschaftsbau; geschosse – → 1; gf_bis – → 835; gf_von – → 820; Adresse – → Müllerstraße 10; liegt in – → Mühlenviertel; material – → Backstein; nummer – → R-23; stil – → schlichter Backstein-Wirtschaftsbau; stufe – → B; Zeit – → Wirtschaftsgebäude der Mühle, 19. Jahrhundert
+> - **entfallen:** Nesborg-Arena (bauwerk)
+> - Nesborg-Arena: Baujahre – → Baujahr: 2016; Baustil – → Stil: moderne Sportarena; gf_bis – → 2387; gf_von – → 2359; liegt in – → Nesborg; nummer – → N-28; stil – → moderne Sportarena; stufe – → A; Zeit – → 2016
+> - **entfallen:** Nikolaikirche (Reetum) (bauwerk)
+> - Nikolaikirche (Reetum): adresse – → Böttcherstraße 1; Baujahre – → Baujahr: 14. Jahrhundert; Baustil – → Stil: Backsteingotik; dach – → Satteldach; gf_bis – → 497; gf_von – → 447; Adresse – → Böttcherstraße 1; liegt in – → Kaiviertel; material – → Backstein, Kupfer, Reet; nummer – → R-12; stil – → Backsteingotik; stufe – → A; Zeit – → 14. Jahrhundert
+> - Norderhavn (K-41): gf_bis – → 3333; gf_von – → 3328; liegt in – → Norderhavn; nummer – → K-41; stufe – → —
+> - **entfallen:** Norderhavn (K-41) (bauwerk)
+> - **entfallen:** Ozeanografisches Museum (Reetum) (bauwerk)
+> - Ozeanografisches Museum (Reetum): Baujahre – → Baujahr: 1881, zwei Jahre Bauzeit; Baustil – → Stil: Neorenaissance; geschosse – → 2; gf_bis – → 374; gf_von – → 331; liegt in – → Kaiviertel; nummer – → R-09; stil – → Neorenaissance; stufe – → A; Zeit – → 1881, zwei Jahre Bauzeit
+> - **entfallen:** Polizeidirektion Reetum (bauwerk)
+> - Polizeidirektion Reetum: adresse – → Am Wall 14; Baujahre – → Baujahr: 17. Jahrhundert als Kaufmannshaus; Baustil – → Stil: lübisch-wismarische Backsteingotik, Treppengiebel; dach – → Treppengiebel; gf_bis – → 1402; gf_von – → 1386; Adresse – → Am Wall 14; liegt in – → Reetum; material – → Backstein, Reet; nummer – → R-51; stil – → lübisch-wismarische Backsteingotik, Treppengiebel; stufe – → B; Zeit – → 17. Jahrhundert als Kaufmannshaus
+> - **entfallen:** Polizeiwache Nesborg (bauwerk)
+> - Polizeiwache Nesborg: Baujahre – → Baujahr: um 1900, ehemalige Bootswerft-Werkstatt; Baustil – → Stil: Backstein mit Sheddach; gf_bis – → 2517; gf_von – → 2509; liegt in – → Nesborg; material – → Backstein; nummer – → N-39; stil – → Backstein mit Sheddach; stufe – → C; Zeit – → um 1900, ehemalige Bootswerft-Werkstatt
+> - Rathaus Frederikskoog: Baujahre – → Baujahr: 18. Jahrhundert als Kaufmannshaus; Baustil – → Stil: Treppengiebel, holländische Moppen, Sandsteingiebel; dach – → Treppengiebel; gf_bis – → 3256; gf_von – → 3242; liegt in – → Frederikskoog; material – → Sandstein; nummer – → K-33; stil – → Treppengiebel, holländische Moppen, Sandsteingiebel; stufe – → B; Zeit – → 18. Jahrhundert als Kaufmannshaus
+> - **entfallen:** Rathaus Frederikskoog (bauwerk)
+> - **entfallen:** Rathaus Nesborg (bauwerk)
+> - Rathaus Nesborg: adresse – → Marktgasse 18; Baujahre – → Baujahr: 1691; Baustil – → Stil: Barock; dach – → Haube, Mansarddach; gf_bis – → 1712; gf_von – → 1679; Adresse – → Marktgasse 18; liegt in – → Marktviertel (Nesborg); material – → Reet, Sandstein; nummer – → N-06; stil – → Barock; stufe – → A; Zeit – → 1691
+> - **entfallen:** Ratsapotheke (Reetum) (bauwerk)
+> - Ratsapotheke (Reetum): adresse – → Apothekergasse 3; Baujahre – → Baujahr: Kern 16. Jahrhundert, Apothekergarten seit dem 18.; Baustil – → Stil: Backsteingotik mit barocker Überformung; gf_bis – → 301; gf_von – → 266; Adresse – → Apothekergasse 3; liegt in – → Marktviertel (Reetum); material – → Backstein; nummer – → R-07; stil – → Backsteingotik mit barocker Überformung; stufe – → B; Zeit – → Kern 16. Jahrhundert, Apothekergarten seit dem 18.
+> - Reetgedeckte Waldhäuser (Lundharde): Baujahre – → Standort: verstreut über die Streusiedlung; geschosse – → 1; gf_bis – → 2951; gf_von – → 2932; liegt in – → [[Lundharde]]; material – → Backstein, Fachwerk, Reet; nummer – → K-10; stufe – → E
+> - **entfallen:** Reetgedeckte Waldhäuser (Lundharde) (bauwerk)
+> - **entfallen:** Reetumer Ratskeller (bauwerk)
+> - Reetumer Ratskeller: adresse – → Krämerstraße 15; Baujahre – → Baujahr: mit dem Rathauskern um 1290; Baustil – → Stil: Gotik; gf_bis – → 133; gf_von – → 108; Adresse – → Krämerstraße 15; liegt in – → Marktviertel (Reetum); material – → Reet; nummer – → R-03; stil – → Gotik; stufe – → B; Zeit – → mit dem Rathauskern um 1290
+> - **entfallen:** Ruderclub Nesborg, Bootshaus am Kanal (bauwerk)
+> - Ruderclub Nesborg, Bootshaus am Kanal: Baujahre – → Baujahr: um 1900; Baustil – → Stil: Backstein mit Klinkerzier, Flachdach; dach – → Flachdach; gf_bis – → 2543; gf_von – → 2535; liegt in – → Nesborg; material – → Backstein, Klinker, Reet; nummer – → N-41; stil – → Backstein mit Klinkerzier, Flachdach; stufe – → C; Zeit – → um 1900
+> - **entfallen:** Ruderverein Reetum, Bootshaus (bauwerk)
+> - Ruderverein Reetum, Bootshaus: adresse – → Hafenstraße 3; Baujahre – → Baujahr: um 1900; Baustil – → Stil: Backstein mit Klinkerzier, Flachdach; dach – → Flachdach; gf_bis – → 1474; gf_von – → 1466; Adresse – → Hafenstraße 3; liegt in – → Reetum; material – → Backstein, Klinker, Reet; nummer – → R-57; stil – → Backstein mit Klinkerzier, Flachdach; stufe – → C; Zeit – → um 1900
+> - **entfallen:** Sandschule (Nesborg) (bauwerk)
+> - Sandschule (Nesborg): adresse – → Laurentiusstraße 20; Baujahre – → Baujahr: 1889; Baustil – → Stil: Backstein, hohe Fenster; geschosse – → 2; gf_bis – → 2438; gf_von – → 2428; Adresse – → Laurentiusstraße 20; liegt in – → Nesborg; material – → Backstein, Reet; nummer – → N-32; stil – → Backstein, hohe Fenster; stufe – → C; Zeit – → 1889
+> - Schifferkirche Langby: adresse – → Lange Straße 12; Baujahre – → Baujahr: 14. Jahrhundert; Baustil – → Stil: einschiffige Feldsteinkirche; dach – → Satteldach; gf_bis – → 2894; gf_von – → 2849; Adresse – → Lange Straße 12; liegt in – → Langby; material – → Backstein, Feldstein, Reet; nummer – → K-07; stil – → einschiffige Feldsteinkirche; stufe – → A; Zeit – → 14. Jahrhundert
+> - **entfallen:** Schifferkirche Langby (bauwerk)
+> - Schifferschule Langby: Baujahre – → Baujahr: frühes 20. Jahrhundert; Baustil – → Stil: Backstein-Villenbau, Außendorf-Charakter; gf_bis – → 3291; gf_von – → 3283; liegt in – → Langby; material – → Backstein; nummer – → K-36; stil – → Backstein-Villenbau, Außendorf-Charakter; stufe – → C; Zeit – → frühes 20. Jahrhundert
+> - **entfallen:** Schifferschule Langby (bauwerk)
+> - **entfallen:** Segelclub Reetum, Bootsschuppen (bauwerk)
+> - Segelclub Reetum, Bootsschuppen: Baujahre – → Baujahr: frühes 20. Jahrhundert; Baustil – → Stil: Holzbau auf Pfählen, hafenüblich gestrichen; gf_bis – → 1465; gf_von – → 1457; liegt in – → Reetum; material – → Reet; nummer – → R-56; stil – → Holzbau auf Pfählen, hafenüblich gestrichen; stufe – → C; Zeit – → frühes 20. Jahrhundert
+> - Seniorenheim Koogblick (Frederikskoog): Baujahre – → Baujahr: Giebelhaus holländischer Prägung, Umbau zum Pflegeheim; Baustil – → Standort: Frederikskoog, Innendorf, Prinzenstraße; gf_bis – → 3241; gf_von – → 3234; liegt in – → Frederikskoog; nummer – → K-32; stufe – → C; Zeit – → Giebelhaus holländischer Prägung, Umbau zum Pflegeheim
+> - **entfallen:** Seniorenheim Koogblick (Frederikskoog) (bauwerk)
+> - **entfallen:** Seniorenresidenz Domblick (Nesborg) (bauwerk)
+> - Seniorenresidenz Domblick (Nesborg): Baujahre – → Baujahr: Barockraster, Umbau zum Pflegeheim; Baustil – → Stil: Backstein-Giebelhaus; gf_bis – → 2467; gf_von – → 2460; liegt in – → Nesborg; material – → Backstein; nummer – → N-35; stil – → Backstein-Giebelhaus; stufe – → C; Zeit – → Barockraster, Umbau zum Pflegeheim
+> - **entfallen:** Seniorenzentrum Am Wall (Reetum) (bauwerk)
+> - Seniorenzentrum Am Wall (Reetum): Baujahre – → Baujahr: 17./18. Jahrhundert als Kaufmannshaus, Umbau zum Pflegeheim; Baustil – → Stil: Barock; gf_bis – → 1361; gf_von – → 1354; liegt in – → Reetum; nummer – → R-47; stil – → Barock; stufe – → C; Zeit – → 17./18. Jahrhundert als Kaufmannshaus, Umbau zum Pflegeheim
+> - Silos und Schüttgutliegeplatz (Norderhavn): Baujahre – → Standort: neben Nord- und Südbecken, Norderhavn; gf_bis – → 3186; gf_von – → 3177; liegt in – → Norderhavn; nummer – → K-22; stufe – → C
+> - **entfallen:** Silos und Schüttgutliegeplatz (Norderhavn) (bauwerk)
+> - **entfallen:** Speicher auf dem Mauerrest (Reetum) (bauwerk)
+> - Speicher auf dem Mauerrest (Reetum): Baujahre – → Baujahr: Speicher 18. Jahrhundert auf älterem Sockel; Baustil – → Stil: Backsteinspeicher; dach – → Satteldach, Treppengiebel; gf_bis – → 446; gf_von – → 412; liegt in – → Kaiviertel; material – → Backstein, Feldstein; nummer – → R-11; stil – → Backsteinspeicher; stufe – → B; Zeit – → Speicher 18. Jahrhundert auf älterem Sockel
+> - **entfallen:** St. Gertrud (Reetum) (bauwerk)
+> - St. Gertrud (Reetum): adresse – → Torgasse 1; Baujahre – → Baujahr: 1898–1903; Baustil – → Stil: Neugotik; dach – → Satteldach, Walmdach; geschosse – → 5; gf_bis – → 928; gf_von – → 877; Adresse – → Torgasse 1; liegt in – → Nordhörn; material – → Backstein, Schiefer; nummer – → R-26; stil – → Neugotik; stufe – → A; Zeit – → 1898–1903
+> - **entfallen:** St. Jürgen (Reetum) (bauwerk)
+> - St. Jürgen (Reetum): adresse – → Fuhrmannstraße 1; Baujahre – → Baujahr: um 1320; Baustil – → Stil: Backsteingotik; dach – → Satteldach; gf_bis – → 664; gf_von – → 614; Adresse – → Fuhrmannstraße 1; liegt in – → Mühlenviertel; material – → Backstein, Reet; nummer – → R-18; stil – → Backsteingotik; stufe – → A; Zeit – → um 1320
+> - **entfallen:** St. Katharinen (Nesborg) (bauwerk)
+> - St. Katharinen (Nesborg): adresse – → Malerstraße 9; Baujahre – → Baujahr: Mittelalter, Wiederaufbau nach 1683; Baustil – → Stil: Backsteingotik, nüchtern erneuert; dach – → Satteldach; gf_bis – → 2072; gf_von – → 2027; Adresse – → Malerstraße 9; liegt in – → Sülzviertel; material – → Backstein; nummer – → N-15; stil – → Backsteingotik, nüchtern erneuert; stufe – → A; Zeit – → Mittelalter, Wiederaufbau nach 1683
+> - **entfallen:** St. Laurentius (Nesborg) (bauwerk)
+> - St. Laurentius (Nesborg): adresse – → Laurentiusstraße 14; Baujahre – → Baujahr: Mittelalter, Wiederaufbau nach 1683; Baustil – → Stil: Backsteingotik mit barocker Ergänzung; dach – → Haube; gf_bis – → 1895; gf_von – → 1862; Adresse – → Laurentiusstraße 14; liegt in – → Sandviertel; material – → Backstein; nummer – → N-12; stil – → Backsteingotik mit barocker Ergänzung; stufe – → A; Zeit – → Mittelalter, Wiederaufbau nach 1683
+> - **entfallen:** St. Marien (Nesborg) (bauwerk)
+> - St. Marien (Nesborg): Baujahre – → Baujahr: Mittelalter, als Klosterkirche, **1:1 wiederaufgebaut nach 1683; Baustil – → Stil: Backsteingotik; gf_bis – → 1779; gf_von – → 1735; liegt in – → Marktviertel (Nesborg); material – → Backstein; nummer – → N-08; stufe – → A
+> - **entfallen:** Stadtbibliothek (Reetum) (bauwerk)
+> - Stadtbibliothek (Reetum): Baujahre – → Baujahr: Speicher 18. Jahrhundert; Baustil – → Stil: Backsteinspeicher; dach – → Treppengiebel; gf_bis – → 563; gf_von – → 548; liegt in – → Speicherviertel; material – → Backstein, Reet; nummer – → R-14; stil – → Backsteinspeicher; stufe – → B; Zeit – → Speicher 18. Jahrhundert
+> - **entfallen:** Stadtmauer (Reetum) (bauwerk)
+> - Stadtmauer (Reetum): Baujahre – → Baujahr: 13./14. Jahrhundert; Baustil – → Stil: mittelalterliche Wehrmauer; gf_bis – → 1127; gf_von – → 1105; liegt in – → Reetum; material – → Backstein, Feldstein; nummer – → R-33; stil – → mittelalterliche Wehrmauer; stufe – → B; Zeit – → 13./14. Jahrhundert
+> - **entfallen:** Stadtmuseum (Reetum) (bauwerk)
+> - Stadtmuseum (Reetum): adresse – → Königstraße 4; Baujahre – → Baujahr: Speicher 17. Jahrhundert; Baustil – → Stil: Backsteinspeicher; dach – → Treppengiebel; gf_bis – → 578; gf_von – → 564; Adresse – → Königstraße 4; liegt in – → Speicherviertel; material – → Backstein; nummer – → R-15; stil – → Backsteinspeicher; stufe – → B; Zeit – → Speicher 17. Jahrhundert
+> - **entfallen:** Stintmarkt (Nesborg) (bauwerk)
+> - Stintmarkt (Nesborg): Baujahre – → Standort: Uferstraße am Wasser, Sülzviertel; geschosse – → 2; gf_bis – → 2088; gf_von – → 2073; liegt in – → Sülzviertel; nummer – → N-16; stufe – → E
+> - Sundbrücke (Norderhavn): Baujahre – → Baujahr: mit der Bahnstrecke, spätes 19. Jahrhundert; Baustil – → Stil: Stahlfachwerk-Drehbrücke; gf_bis – → 3200; gf_von – → 3187; liegt in – → Norderhavn; material – → Fachwerk; nummer – → K-23; stil – → Stahlfachwerk-Drehbrücke; stufe – → B; Zeit – → mit der Bahnstrecke, spätes 19. Jahrhundert
+> - **entfallen:** Sundbrücke (Norderhavn) (bauwerk)
+> - Sundschule Sandhörn: Baujahre – → Baujahr: 19. Jahrhundert; Baustil – → Stil: Bruchstein mit Sandsteingewänden, Steinplattendach; gf_bis – → 3315; gf_von – → 3307; liegt in – → Sandhörn; material – → Bruchstein, Sandstein; nummer – → K-38; stil – → Bruchstein mit Sandsteingewänden, Steinplattendach; stufe – → C; Zeit – → 19. Jahrhundert
+> - **entfallen:** Sundschule Sandhörn (bauwerk)
+> - **entfallen:** Thermalbad (Nesborg) (bauwerk)
+> - Thermalbad (Nesborg): Baujahre – → Baujahr: Kurbetrieb ab etwa **1550; Baustil – → Stil: Kurbau, langgestreckte Badehalle; gf_bis – → 2192; gf_von – → 2172; liegt in – → Kurpark und Landzunge; nummer – → N-20; stil – → Kurbau, langgestreckte Badehalle; stufe – → B; Zeit – → Kurbetrieb ab etwa **1550**
+> - **entfallen:** Tierarztpraxis Conda (Reetum) (bauwerk)
+> - Tierarztpraxis Conda (Reetum): adresse – → Radmacherstraße 4; Baujahre – → Baujahr: Mühlenviertel-Wohnhaus, 19. Jahrhundert; Baustil – → Stil: Backstein mit Garten; gf_bis – → 1377; gf_von – → 1370; Adresse – → Radmacherstraße 4; liegt in – → Reetum; material – → Backstein; nummer – → R-49; stil – → Backstein mit Garten; stufe – → C; Zeit – → Mühlenviertel-Wohnhaus, 19. Jahrhundert
+> - **entfallen:** Turnerschaft Reetum, Halle (bauwerk)
+> - Turnerschaft Reetum, Halle: Baujahre – → Baujahr: 1930er Jahre; Baustil – → Stil: Reformarchitektur, Backstein mit Klinkerornamentik; dach – → Satteldach; gf_bis – → 1456; gf_von – → 1448; liegt in – → Reetum; material – → Backstein, Klinker, Reet; nummer – → R-55; stil – → Reformarchitektur, Backstein mit Klinkerornamentik; stufe – → C; Zeit – → 1930er Jahre
+> - **entfallen:** Wallgrünzug (Reetum) (bauwerk)
+> - Wallgrünzug (Reetum): Baujahre – → Anlage: nach Schleifung der Wallbefestigung, 19. Jahrhundert; Baustil – → Stil: Grünanlage; gf_bis – → 1142; gf_von – → 1128; liegt in – → Reetum; nummer – → R-34; stil – → Grünanlage; stufe – → B
+> - **entfallen:** Wallstadion (Reetum) (bauwerk)
+> - Wallstadion (Reetum): Baujahre – → Anlage: 1930er Jahre; Baustil – → Stil: Zweckbau, Stadionanlage; gf_bis – → 1104; gf_von – → 1081; liegt in – → Reetum; nummer – → R-32; stil – → Zweckbau, Stadionanlage; stufe – → A
+> - **entfallen:** Wasser-, Klär- und Umspannwerk (Reetum) (bauwerk)
+> - Wasser-, Klär- und Umspannwerk (Reetum): Baujahre – → Standort: an der **B 540** zwischen Reetum und Norderhavn; gf_bis – → 1184; gf_von – → 1173; liegt in – → Reetum; material – → Beton, Klinker, Reet; nummer – → R-37; stufe – → C
+> - **entfallen:** Wasserschloss Schloßwerder (Reetum) (bauwerk)
+> - Wasserschloss Schloßwerder (Reetum): Baujahre – → Baujahr: 1553–1571, barocker Umbau 1706; Baustil – → Stil: Renaissance mit barocker Überformung; gf_bis – → 1238; gf_von – → 1226; liegt in – → Reetum; material – → Reet; nummer – → R-39; stil – → Renaissance mit barocker Überformung; stufe – → —; Zeit – → 1553–1571, barocker Umbau 1706
+> - **entfallen:** Wasserturm (Reetum) (bauwerk)
+> - Wasserturm (Reetum): adresse – → Am Wall 5; Baujahre – → Baujahr: 1896; Baustil – → Stil: Historismus, an mittelalterliche Wehrtürme angelehnt; gf_bis – → 786; gf_von – → 756; Adresse – → Am Wall 5; liegt in – → Mühlenviertel; material – → Backstein, Feldstein; nummer – → R-21; stil – → Historismus, an mittelalterliche Wehrtürme angelehnt; stufe – → A; Zeit – → 1896
+> - **entfallen:** Welle Lundharde, Studio (Reetum) (bauwerk)
+> - Welle Lundharde, Studio (Reetum): adresse – → Krämerstraße 15; Baujahre – → Baujahr: 16. Jahrhundert als Kaufmannshaus; Baustil – → Stil: lübisch-wismarische Backsteingotik, Treppengiebel, glasierte Formsteine; dach – → Treppengiebel; geschosse – → 2; gf_bis – → 1435; gf_von – → 1419; Adresse – → Krämerstraße 15; liegt in – → Reetum; material – → Backstein; nummer – → R-53; stil – → lübisch-wismarische Backsteingotik, Treppengiebel, glasierte Formsteine; stufe – → B; Zeit – → 16. Jahrhundert als Kaufmannshaus
+> - Werft Norderhavn: Baujahre – → Baujahr: 20. Jahrhundert; Baustil – → Stil: Werftanlage, Zweckbau; gf_bis – → 3176; gf_von – → 3165; liegt in – → Norderhavn; nummer – → K-21; stil – → Werftanlage, Zweckbau; stufe – → B; Zeit – → 20. Jahrhundert
+> - **entfallen:** Werft Norderhavn (bauwerk)
+> - Wohnung Lindqvist (Frederikskoog): Baujahre – → Standort: im historischen Grachtenraster von Frederikskoog; gf_bis – → 3376; gf_von – → 3369; liegt in – → Frederikskoog; nummer – → K-46; stufe – → C
+> - **entfallen:** Wohnung Lindqvist (Frederikskoog) (bauwerk)
+> - **entfallen:** Wohnungsbaugesellschaft Lundharde (Reetum) (bauwerk)
+> - Wohnungsbaugesellschaft Lundharde (Reetum): adresse – → Amtsgasse 5; Baujahre – → Baujahr: 17. Jahrhundert als Kaufmannshaus; Baustil – → Stil: Barock, Diele zu Büroflächen umgebaut; dach – → Treppengiebel; gf_bis – → 1345; gf_von – → 1338; Adresse – → Amtsgasse 5; liegt in – → Reetum; nummer – → R-45; stil – → Barock, Diele zu Büroflächen umgebaut; stufe – → C; Zeit – → 17. Jahrhundert als Kaufmannshaus
+> - **entfallen:** WSA-Dienststelle (Reetum) (bauwerk)
+> - WSA-Dienststelle (Reetum): Baujahre – → Baujahr: 20. Jahrhundert; Baustil – → Stil: Zweckbau; geschosse – → 2; gf_bis – → 533; gf_von – → 498; liegt in – → Kaiviertel; material – → Beton, Klinker; nummer – → R-13; stil – → Zweckbau; stufe – → A; Zeit – → 20. Jahrhundert
+> - Yachthafen Frederikskoog: Baujahre – → Standort: nordwestlich des Ortsrasters am Seeufer, am Ende der Fährlinie; gf_bis – → 3344; gf_von – → 3334; liegt in – → Frederikskoog; nummer – → K-42; stufe – → C
+> - **entfallen:** Yachthafen Frederikskoog (bauwerk)
+> - **entfallen:** Yachthafen Nesborg (bauwerk)
+> - Yachthafen Nesborg: Baujahre – → Baujahr: 20. Jahrhundert; Baustil – → Stil: Zweckbau, Hafenanlage; gf_bis – → 2358; gf_von – → 2341; liegt in – → Nesborg; material – → Reet; nummer – → N-27; stil – → Zweckbau, Hafenanlage; stufe – → B; Zeit – → 20. Jahrhundert
+> - Yachthafen Sandhörn: Baujahre – → Standort: Hafenviertel; gf_bis – → 2848; gf_von – → 2836; liegt in – → Sandhörn; material – → Reet; nummer – → K-06; stufe – → C
+> - **entfallen:** Yachthafen Sandhörn (bauwerk)
+
+## 2026-12-30 · Ausgangsstand
+
+Ab hier führt die Chronik. Im Kanon stehen 1035 Personen, 545 Orte und Bauwerke, 242 Fahrzeuge, Teams und Feste.

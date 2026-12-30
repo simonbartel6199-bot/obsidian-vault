@@ -1,0 +1,14 @@
+filters:
+  and:
+    - file.inFolder("10 Welten/Lundharde/Stichworte/Bauwerke")
+views:
+  - type: table
+    name: Bauwerke Lundharde
+    order:
+      - file.name
+      - nummer
+      - stufe
+      - liegt_in
+      - zeit
+      - stil
+      - adresse

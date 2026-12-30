@@ -198,7 +198,7 @@
 <circle cx="363.3" cy="287.6" r="5.4" fill="#5f8442" stroke="#3f5c2c" stroke-width="0.8"/>
 <circle cx="355.6" cy="520.4" r="5.6" fill="#5f8442" stroke="#3f5c2c" stroke-width="0.8"/>
 <text x="-360" y="-110" font-family="Helvetica,Arial,sans-serif" font-size="28" font-weight="bold" fill="#f4f1ea">Campingplatz am See</text>
-<text x="-360" y="-82" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#cfe0ee">650 &#215; 1.100 m &#183; auf der Landzungenspitze n&#246;rdlich von Frederikskoog &#8212; Wasser auf drei Seiten</text>
+<text x="-360" y="-82" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#cfe0ee">650 × 1.100 m · auf der Landzungenspitze nördlich von Frederikskoog — Wasser auf drei Seiten</text>
 <text x="-10.0" y="330.0" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="none" stroke="#f4f1ea" stroke-width="4">Lundsee</text>
 <text x="-10.0" y="330.0" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#cfe0ee">Lundsee</text>
 <text x="2.0" y="222.0" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="none" stroke="#f4f1ea" stroke-width="4">nach Fischerwerder</text>
@@ -270,16 +270,16 @@
 <text x="704.0" y="390.0" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="none" stroke="#f4f1ea" stroke-width="4">Nebenwege zu den Feldern</text>
 <text x="704.0" y="390.0" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#2a2622">Nebenwege zu den Feldern</text>
 <g transform="translate(760,1220)">
-<rect x="-20" y="-32" width="252" height="80" rx="6" fill="#f4f1ea" fill-opacity="0.93" stroke="#a89a78"/>
-<text x="0" y="-14" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#6a625a" letter-spacing="1.2">MASSSTAB</text>
-<rect x="0" y="0" width="120.0" height="9" fill="#2a2622"/>
-<rect x="120.0" y="0" width="120.0" height="9" fill="#f4f1ea" stroke="#2a2622"/>
-<text x="0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">0</text>
-<text x="108.0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">200</text>
-<text x="216.0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">400 m</text>
+  <rect x="-20" y="-32" width="252" height="80" rx="6" fill="#f4f1ea" fill-opacity="0.93" stroke="#a89a78"/>
+  <text x="0" y="-14" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#6a625a" letter-spacing="1.2">MASSSTAB</text>
+  <rect x="0" y="0" width="120.0" height="9" fill="#2a2622"/>
+  <rect x="120.0" y="0" width="120.0" height="9" fill="#f4f1ea" stroke="#2a2622"/>
+  <text x="0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">0</text>
+  <text x="108.0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">200</text>
+  <text x="216.0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">400 m</text>
 </g>
 <g transform="translate(1020,-60)">
-<path d="M0,-34 L11,10 L0,2 L-11,10 Z" fill="#f4f1ea" stroke="#2a2622" stroke-width="1.5"/>
-<text x="0" y="32" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#f4f1ea">N</text>
+  <path d="M0,-34 L11,10 L0,2 L-11,10 Z" fill="#f4f1ea" stroke="#2a2622" stroke-width="1.5"/>
+  <text x="0" y="32" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#f4f1ea">N</text>
 </g>
 </svg>

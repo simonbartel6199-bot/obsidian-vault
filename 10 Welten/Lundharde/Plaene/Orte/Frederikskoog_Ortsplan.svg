@@ -467,71 +467,70 @@
 <rect x="543.1" y="546.7" width="60.0" height="44.0" rx="2" fill="#f8f3e3" stroke="#8a7f68" stroke-width="2"/>
 <rect x="611.1" y="554.7" width="22.0" height="14.0" fill="#6f6a5c" stroke="#33302a" stroke-width="1.2"/>
 <path d="M622.1,545.7 L622.1,553.7 M619.1,548.7 L625.1,548.7" stroke="#33302a" stroke-width="1.6"/>
-
-
 <g transform="rotate(65.1 528.6 595.0)">
-<text x="528.6" y="595.0" font-size="11" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2" font-weight="bold">Am Markt</text>
-<text x="528.6" y="595.0" font-size="11" text-anchor="middle" fill="#3b3325" font-weight="bold">Am Markt</text>
+  <text x="528.6" y="595.0" font-size="11" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2" font-weight="bold">Am Markt</text>
+  <text x="528.6" y="595.0" font-size="11" text-anchor="middle" fill="#3b3325" font-weight="bold">Am Markt</text>
 </g>
 <g transform="rotate(66.2 525.7 519.3)">
-<text x="525.7" y="519.3" font-size="9.5" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2">Prinzenstraße</text>
-<text x="525.7" y="519.3" font-size="9.5" text-anchor="middle" fill="#3b3325">Prinzenstraße</text>
+  <text x="525.7" y="519.3" font-size="9.5" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2">Prinzenstraße</text>
+  <text x="525.7" y="519.3" font-size="9.5" text-anchor="middle" fill="#3b3325">Prinzenstraße</text>
 </g>
 <g transform="rotate(14.5 452.1 756.7)">
-<text x="452.1" y="756.7" font-size="9.5" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2">Westersielzug</text>
-<text x="452.1" y="756.7" font-size="9.5" text-anchor="middle" fill="#3b3325">Westersielzug</text>
+  <text x="452.1" y="756.7" font-size="9.5" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2">Westersielzug</text>
+  <text x="452.1" y="756.7" font-size="9.5" text-anchor="middle" fill="#3b3325">Westersielzug</text>
 </g>
 <g transform="rotate(-39.3 422.2 588.7)">
-<text x="422.2" y="588.7" font-size="9.5" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2">Ostersielzug</text>
-<text x="422.2" y="588.7" font-size="9.5" text-anchor="middle" fill="#3b3325">Ostersielzug</text>
+  <text x="422.2" y="588.7" font-size="9.5" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2">Ostersielzug</text>
+  <text x="422.2" y="588.7" font-size="9.5" text-anchor="middle" fill="#3b3325">Ostersielzug</text>
 </g>
 <g transform="rotate(69.8 489.2 314.6)">
-<text x="489.2" y="314.6" font-size="9.5" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2">Am Binnenhafen</text>
-<text x="489.2" y="314.6" font-size="9.5" text-anchor="middle" fill="#3b3325">Am Binnenhafen</text>
+  <text x="489.2" y="314.6" font-size="9.5" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2">Am Binnenhafen</text>
+  <text x="489.2" y="314.6" font-size="9.5" text-anchor="middle" fill="#3b3325">Am Binnenhafen</text>
 </g>
 <g transform="rotate(-24.9 456.4 496.3)">
-<text x="456.4" y="496.3" font-size="9.5" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2" font-weight="bold">Westergracht</text>
-<text x="456.4" y="496.3" font-size="9.5" text-anchor="middle" fill="#ffffff" font-weight="bold">Westergracht</text>
+  <text x="456.4" y="496.3" font-size="9.5" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2" font-weight="bold">Westergracht</text>
+  <text x="456.4" y="496.3" font-size="9.5" text-anchor="middle" fill="#ffffff" font-weight="bold">Westergracht</text>
 </g>
 <g transform="rotate(-24.9 578.3 730.7)">
-<text x="578.3" y="730.7" font-size="9.5" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2" font-weight="bold">Ostergracht</text>
-<text x="578.3" y="730.7" font-size="9.5" text-anchor="middle" fill="#ffffff" font-weight="bold">Ostergracht</text>
+  <text x="578.3" y="730.7" font-size="9.5" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2" font-weight="bold">Ostergracht</text>
+  <text x="578.3" y="730.7" font-size="9.5" text-anchor="middle" fill="#ffffff" font-weight="bold">Ostergracht</text>
 </g>
 <text x="573.1" y="572.7" font-size="11" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2" font-weight="bold">Marktplatz</text>
 <text x="573.1" y="572.7" font-size="11" text-anchor="middle" fill="#3a3226" font-weight="bold">Marktplatz</text>
 <text x="622.1" y="579.7" font-size="9" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.2" font-weight="bold">Kirche</text>
 <text x="622.1" y="579.7" font-size="9" text-anchor="middle" fill="#3d3a33" font-weight="bold">Kirche</text>
-<text fill="#2a2622" x="60" y="58" font-size="30" font-weight="bold">Frederikskoog</text>
+<text x="60" y="58" fill="#2a2622" font-size="30" font-weight="bold">Frederikskoog</text>
 <text x="60" y="84" font-size="15" fill="#555">Ortsplan – Grachtenort von 1687, angelegt von niederländischen Glaubensflüchtlingen · 6.600 Einwohner auf 5,31 km²</text>
 <rect x="60" y="104" width="318" height="142" fill="#ffffff" fill-opacity="0.9" stroke="#000" stroke-width="1"/>
 <line x1="74" y1="126" x2="114" y2="126" stroke="#5c5346" stroke-width="15" stroke-linecap="butt"/>
 <line x1="74" y1="126" x2="114" y2="126" stroke="#ffffff" stroke-width="10.5" stroke-linecap="round"/>
-<text fill="#2a2622" x="124" y="130" font-size="11">Hauptstraße</text>
+<text x="124" y="130" fill="#2a2622" font-size="11">Hauptstraße</text>
 <line x1="74" y1="150" x2="114" y2="150" stroke="#6f6555" stroke-width="13" stroke-linecap="butt"/>
 <line x1="74" y1="150" x2="114" y2="150" stroke="#ffffff" stroke-width="9.1" stroke-linecap="round"/>
 <line x1="74" y1="150" x2="114" y2="150" stroke="#d20000" stroke-width="1.2"/>
-<text fill="#2a2622" x="124" y="154" font-size="11">Breite Nebenstraße</text>
+<text x="124" y="154" fill="#2a2622" font-size="11">Breite Nebenstraße</text>
 <line x1="74" y1="174" x2="114" y2="174" stroke="#8d8271" stroke-width="8" stroke-linecap="butt"/>
 <line x1="74" y1="174" x2="114" y2="174" stroke="#ffffff" stroke-width="5.6" stroke-linecap="round"/>
-<text fill="#2a2622" x="124" y="178" font-size="11">Weg</text>
+<text x="124" y="178" fill="#2a2622" font-size="11">Weg</text>
 <line x1="74" y1="198" x2="114" y2="198" stroke="#8d8271" stroke-width="5" stroke-linecap="butt"/>
 <line x1="74" y1="198" x2="114" y2="198" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
-<text fill="#2a2622" x="124" y="202" font-size="11">Gasse</text>
+<text x="124" y="202" fill="#2a2622" font-size="11">Gasse</text>
 <line x1="74" y1="222" x2="114" y2="222" stroke="#14509b" stroke-width="11" stroke-linecap="butt"/>
-<text fill="#2a2622" x="124" y="226" font-size="11">Gracht mit Brücken</text>
+<text x="124" y="226" fill="#2a2622" font-size="11">Gracht mit Brücken</text>
 <rect x="74" y="237" width="26" height="13" fill="#c07a52" stroke="#5a3521" stroke-width="1"/>
-<text fill="#2a2622" x="112" y="248" font-size="11">Giebelhäuser hollaendischer Prägung</text>
+<text x="112" y="248" fill="#2a2622" font-size="11">Giebelhäuser hollaendischer Prägung</text>
 <rect x="60.0" y="1050.0" width="64.5" height="12" fill="#000" stroke="#000" stroke-width="0.8"/>
 <rect x="124.5" y="1050.0" width="64.5" height="12" fill="#fff" stroke="#000" stroke-width="0.8"/>
 <rect x="188.9" y="1050.0" width="64.5" height="12" fill="#000" stroke="#000" stroke-width="0.8"/>
 <rect x="253.4" y="1050.0" width="64.5" height="12" fill="#fff" stroke="#000" stroke-width="0.8"/>
-<text fill="#2a2622" x="60.0" y="1042.0" font-size="11" text-anchor="middle">0</text>
-<text fill="#2a2622" x="124.5" y="1042.0" font-size="11" text-anchor="middle">0.25</text>
-<text fill="#2a2622" x="188.9" y="1042.0" font-size="11" text-anchor="middle">0.5</text>
-<text fill="#2a2622" x="253.4" y="1042.0" font-size="11" text-anchor="middle">0.75</text>
-<text fill="#2a2622" x="317.8" y="1042.0" font-size="11" text-anchor="middle">1</text>
-<text fill="#2a2622" x="329.8" y="1042.0" font-size="11">km</text>
-<path d="M930.0,60.0 L940.0,86.0 L920.0,86.0 Z" fill="#000"/><text fill="#2a2622" x="930.0" y="104.0" font-size="14" font-weight="bold" text-anchor="middle">N</text>
+<text x="60.0" y="1042.0" fill="#2a2622" font-size="11" text-anchor="middle">0</text>
+<text x="124.5" y="1042.0" fill="#2a2622" font-size="11" text-anchor="middle">0.25</text>
+<text x="188.9" y="1042.0" fill="#2a2622" font-size="11" text-anchor="middle">0.5</text>
+<text x="253.4" y="1042.0" fill="#2a2622" font-size="11" text-anchor="middle">0.75</text>
+<text x="317.8" y="1042.0" fill="#2a2622" font-size="11" text-anchor="middle">1</text>
+<text x="329.8" y="1042.0" fill="#2a2622" font-size="11">km</text>
+<path d="M930.0,60.0 L940.0,86.0 L920.0,86.0 Z" fill="#000"/>
+<text x="930.0" y="104.0" fill="#2a2622" font-size="14" font-weight="bold" text-anchor="middle">N</text>
 <path d="M441.2,178.1 L399.5,209.2 L347.1,301.8 L313.6,480.4 L269.1,514.7 L174.0,530.4 L143.0,571.1 L152.1,638.3 L219.8,726.1 L253.8,809.3 L325.1,866.2 L398.3,882.8 L468.6,923.0 L615.9,941.7 L764.7,912.7 L826.5,855.9 L856.1,787.1 L842.0,543.6 L790.1,380.8 L782.0,368.6 L739.3,323.8 L594.2,311.4 L585.0,301.3 L511.3,184.0 Z" fill="none" stroke="#6f6555" stroke-width="12" stroke-linejoin="round"/>
 <path d="M441.2,178.1 L399.5,209.2 L347.1,301.8 L313.6,480.4 L269.1,514.7 L174.0,530.4 L143.0,571.1 L152.1,638.3 L219.8,726.1 L253.8,809.3 L325.1,866.2 L398.3,882.8 L468.6,923.0 L615.9,941.7 L764.7,912.7 L826.5,855.9 L856.1,787.1 L842.0,543.6 L790.1,380.8 L782.0,368.6 L739.3,323.8 L594.2,311.4 L585.0,301.3 L511.3,184.0 Z" fill="none" stroke="#f2ede0" stroke-width="8.5" stroke-linejoin="round"/>
 <path d="M516.0,760.0 L562.0,760.0 L562.0,786.0 L516.0,786.0 Z" fill="#9c3126" stroke="#5c1f18" stroke-width="1.4"/>

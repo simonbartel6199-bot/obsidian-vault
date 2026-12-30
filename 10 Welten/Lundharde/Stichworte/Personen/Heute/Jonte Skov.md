@@ -1,0 +1,32 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: LU-P-00187
+welt: "[[Lundharde]]"
+aliases: ["LU-P-00187"]
+alter: 26
+viertel: ["[[Kurpark und Landzunge]]"]
+organisation: []
+rolle: "Fährmatrose"
+ort: ["[[Kurpark und Landzunge]]"]
+ort_art: "Viertel"
+quelle: ["Buch_der_Menschen_Nesborg"]
+tags: [lundharde, stichwort, person, entwurf]
+---
+# Jonte Skov
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+26 Jahre · Fährmatrose · Kurpark und Landzunge
+
+## Stichworte
+- Macht die Leinen fest, weist Autos ein, kassiert
+- Vier Fahrten am Tag, im Sommer sechs
+- Wohnt im Marktviertel und geht zu Fuß zur Arbeit
+
+## Verbunden mit
+- [[Kurpark und Landzunge]] · [[Mads Dalgaard]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Nesborg#Kurpark und Landzunge]]

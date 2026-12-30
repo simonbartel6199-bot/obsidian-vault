@@ -3,8 +3,7 @@ dokumentart: kanon
 ---
 # Katastrophenschutzbuch der Lundharde
 
-**Teil A · THW Kreisverband Lundharde** — eine eigenständige Organisation, kreisweit
-aufgestellt wie die DGzRS.
+**Teil A · THW Kreisverband Lundharde** — eine eigenständige Organisation, kreisweit aufgestellt wie die DGzRS.
 **Teil B · Zivilschutz** — vor allem Fuhrpark, dezentral bei den Ehrenamtlichen betreut.
 
 ---
@@ -15,8 +14,7 @@ aufgestellt wie die DGzRS.
 
 ### Der Name
 
-**THW Kreisverband Lundharde** — er trägt den Namen des Kreises, nicht einer Stadt.
-**Zuständig für den ganzen Kreis.**
+**THW Kreisverband Lundharde** — er trägt den Namen des Kreises, nicht einer Stadt. **Zuständig für den ganzen Kreis.**
 
 ### Die Trägerschaft
 
@@ -24,16 +22,11 @@ aufgestellt wie die DGzRS.
 
 ### Die Zusammenarbeit
 
-**Der Kreisverband arbeitet eng mit den Wehren des Kreises zusammen** — abgestimmt
-über die Integrierte Leitstelle und den Kreisbrandmeister. **Bei größeren Lagen ziehen
-beide zusammen an:** die Wehren vor Ort, das THW mit seiner Fachgruppenausstattung
-dazu.
+**Der Kreisverband arbeitet eng mit den Wehren des Kreises zusammen** — abgestimmt über die Integrierte Leitstelle und den Kreisbrandmeister. **Bei größeren Lagen ziehen beide zusammen an:** die Wehren vor Ort, das THW mit seiner Fachgruppenausstattung dazu.
 
 ### Warum ein Kreisverband dieser Breite
 
-**See, Meer, Wald und Bergland auf engem Raum** — das begründet die volle
-Fachgruppenbreite von sieben Gruppen, die ein Ortsverband dieser Größe sonst selten
-alle vorhält.
+**See, Meer, Wald und Bergland auf engem Raum** — das begründet die volle Fachgruppenbreite von sieben Gruppen, die ein Ortsverband dieser Größe sonst selten alle vorhält.
 
 ---
 
@@ -43,8 +36,7 @@ alle vorhält.
 
 ### Der OV-Stab
 
-**Führt den Kreisverband** — Ortsbeauftragter, Stellvertreter, Verwaltung, Ausbildung,
-Öffentlichkeitsarbeit.
+**Führt den Kreisverband** — Ortsbeauftragter, Stellvertreter, Verwaltung, Ausbildung, Öffentlichkeitsarbeit.
 
 ### Die sieben Fachgruppen
 
@@ -60,21 +52,17 @@ alle vorhält.
 
 ### Wie sich die Helfer verteilen
 
-**Sie kommen aus dem ganzen Kreis**, nicht nur aus Reetum — die Wohnortnähe ist keine
-Voraussetzung.
+**Sie kommen aus dem ganzen Kreis**, nicht nur aus Reetum — die Wohnortnähe ist keine Voraussetzung.
 
 ### Die Größe
 
-**Bei sieben Fachgruppen und den üblichen Gruppenstärken: überschlägig 90 bis 110
-Helferinnen und Helfer insgesamt.**
+**Bei sieben Fachgruppen und den üblichen Gruppenstärken: überschlägig 90 bis 110 Helferinnen und Helfer insgesamt.**
 
 ### Der Übungsrhythmus
 
-**Mittwochs, alle zwei Wochen** — der reguläre Dienstabend, fachgruppenweise oder
-gemischt, je nach Ausbildungsstand.
+**Mittwochs, alle zwei Wochen** — der reguläre Dienstabend, fachgruppenweise oder gemischt, je nach Ausbildungsstand.
 
-**Einmal im Monat, samstags** — die Großübung, mehrere Fachgruppen gemeinsam, oft mit
-realistischem Szenario.
+**Einmal im Monat, samstags** — die Großübung, mehrere Fachgruppen gemeinsam, oft mit realistischem Szenario.
 
 **Standort:** die Unterkunft südlich von Reetum.
 
@@ -86,34 +74,25 @@ realistischem Szenario.
 
 ### Der Standort
 
-**Südlich von Reetum, an der Straße zum Bergland**, auf einer der letzten Erhebungen
-vor der Ebene — **Geestrücken, kein Marschboden**.
+**Südlich von Reetum, an der Straße zum Bergland**, auf einer der letzten Erhebungen vor der Ebene — **Geestrücken, kein Marschboden**.
 
 ### Warum genau dort
 
-**Der einzige Punkt unter allen Kreiseinrichtungen, der bewusst nicht am Wasser
-liegt** — Feuerwache, Landratsamt und Klinikum sitzen alle stadtnah und wassernah, das
-THW wählt den einzigen trockenen, erhöhten Punkt in Reichweite.
+**Der einzige Punkt unter allen Kreiseinrichtungen, der bewusst nicht am Wasser liegt** — Feuerwache, Landratsamt und Klinikum sitzen alle stadtnah und wassernah, das THW wählt den einzigen trockenen, erhöhten Punkt in Reichweite.
 
-**Ein Kreisverband, der bei Hochwasser und Sturm selbst einsatzfähig bleiben muss,
-darf nicht als Erstes selbst absaufen.**
+**Ein Kreisverband, der bei Hochwasser und Sturm selbst einsatzfähig bleiben muss, darf nicht als Erstes selbst absaufen.**
 
 ### Die Lage im Straßennetz
 
-**Kurze Wege in beide Richtungen** — zur Küste über die **B 540**, ins Bergland über
-die Landstraße, die dem Flusslauf der Lehne folgt.
+**Kurze Wege in beide Richtungen** — zur Küste über die **B 540**, ins Bergland über die Landstraße, die dem Flusslauf der Lehne folgt.
 
 ### Der Bau
 
-**Zweckbau** mit großer Fahrzeughalle für die zwanzig Fahrzeuge und Anhänger,
-Werkstatt, Lager für die Fachgruppenausstattung, Schulungsräume, Stabsraum. Als
-Bundesanstalt hat das THW außerhalb der Stadt für die eigenen Zwecke gebaut —
-einer der wenigen bewusst modernen Bauten des Kreises.
+**Zweckbau** mit großer Fahrzeughalle für die zwanzig Fahrzeuge und Anhänger, Werkstatt, Lager für die Fachgruppenausstattung, Schulungsräume, Stabsraum. Als Bundesanstalt hat das THW außerhalb der Stadt für die eigenen Zwecke gebaut — einer der wenigen bewusst modernen Bauten des Kreises.
 
 ### Das Gelände
 
-**Genug Platz für Übungsflächen** — Trümmerfeld, Wasserbecken zum Üben mit dem
-MzAB, eine kleine Rampe.
+**Genug Platz für Übungsflächen** — Trümmerfeld, Wasserbecken zum Üben mit dem MzAB, eine kleine Rampe.
 
 ---
 
@@ -171,20 +150,17 @@ MzAB, eine kleine Rampe.
 
 **Multifunktionaler Einsatzanzug**, Hersteller **GSG**, in **THW-Blau**.
 
-Material **Nomex und Kevlar** mit Klimamembran, schwer entflammbar, dauerhaft
-antistatisch.
+Material **Nomex und Kevlar** mit Klimamembran, schwer entflammbar, dauerhaft antistatisch.
 
 **Gilt nicht als Warnkleidung** — im Straßenverkehr kommt eine Warnweste darüber.
 
 ### Der Helm
 
-**Dräger HPS 4300**, nachleuchtend, mit **Nomex-Nackenschutz** und Klarsichtvisier,
-nach **DIN EN 443**.
+**Dräger HPS 4300**, nachleuchtend, mit **Nomex-Nackenschutz** und Klarsichtvisier, nach **DIN EN 443**.
 
 ### Die Handschuhe
 
-**Seiz „Operator“**, Nomex und Kevlar mit Lederinnenhand, **THW-Logo auf dem
-Handrücken**.
+**Seiz „Operator“**, Nomex und Kevlar mit Lederinnenhand, **THW-Logo auf dem Handrücken**.
 
 ### Die Stiefel
 
@@ -206,8 +182,7 @@ Handrücken**.
 
 ### Sonder-PSA
 
-**Rettungswesten** für die FGr Wassergefahren · **Trockentauchanzüge** für die FGr
-Bergungstaucher.
+**Rettungswesten** für die FGr Wassergefahren · **Trockentauchanzüge** für die FGr Bergungstaucher.
 
 ---
 
@@ -215,189 +190,109 @@ Bergungstaucher.
 
 ## 06 · Die Menschen
 
-**Drei Stufen wie bei den Wehren — harter Kern, erweiterter Kern, loser Kern.** Bei
-sieben Fachgruppen und Helfern aus dem ganzen Kreis fällt der harte Kern größer aus
-als bei einer einzelnen Dorfwehr.
+**Drei Stufen wie bei den Wehren — harter Kern, erweiterter Kern, loser Kern.** Bei sieben Fachgruppen und Helfern aus dem ganzen Kreis fällt der harte Kern größer aus als bei einer einzelnen Dorfwehr.
 
 ### OV-Stab
 
-**Frank Oldenburg (54), Ortsbeauftragter.** Elektromeister in Langby, eigener Betrieb
-seit 1998. Breite Schultern, kurzes graumeliertes Haar, ruhiges Gesicht. Führt den
-Kreisverband seit neun Jahren und moderiert jede Versammlung selbst, auch die
-unbequemen.
+**Frank Oldenburg (54), Ortsbeauftragter.** Elektromeister in Langby, eigener Betrieb seit 1998. Breite Schultern, kurzes graumeliertes Haar, ruhiges Gesicht. Führt den Kreisverband seit neun Jahren und moderiert jede Versammlung selbst, auch die unbequemen.
 
-**Christiane Redlich (46), Stellvertretende Ortsbeauftragte.** Betriebsleiterin einer
-Tischlerei in Nesborg. Schlank, kurzes dunkles Haar, scharfe Augenbrauen. Organisiert
-die Ausbildungspläne aller sieben Fachgruppen und behält dabei jede Terminüberschneidung
-im Kopf.
+**Christiane Redlich (46), Stellvertretende Ortsbeauftragte.** Betriebsleiterin einer Tischlerei in Nesborg. Schlank, kurzes dunkles Haar, scharfe Augenbrauen. Organisiert die Ausbildungspläne aller sieben Fachgruppen und behält dabei jede Terminüberschneidung im Kopf.
 
-**Bodo Junker (61), Verwaltung.** Bis zur Rente Sachbearbeiter beim Katasteramt. Klein,
-rundlich, randlose Brille. War beim Sturmflutgedenken vor Jahren als Zuschauer dabei,
-sprach danach mit einem Helfer und trat noch in derselben Woche ein.
+**Bodo Junker (61), Verwaltung.** Bis zur Rente Sachbearbeiter beim Katasteramt. Klein, rundlich, randlose Brille. War beim Sturmflutgedenken vor Jahren als Zuschauer dabei, sprach danach mit einem Helfer und trat noch in derselben Woche ein.
 
-**Antje Claussen (38), Ausbildung und Öffentlichkeitsarbeit.** Lehrerin an der
-Gesamtschule Reetum. Mittelgroß, lockiges rotblondes Haar, immer in Bewegung. Bringt
-jedes Jahr eine neue Schulklasse zur Besichtigung mit.
+**Antje Claussen (38), Ausbildung und Öffentlichkeitsarbeit.** Lehrerin an der Gesamtschule Reetum. Mittelgroß, lockiges rotblondes Haar, immer in Bewegung. Bringt jedes Jahr eine neue Schulklasse zur Besichtigung mit.
 
 ### Bergungsgruppe
 
-**Matthias Hagemann (47), Gruppenführer.** Maurermeister in Reetum. Kräftig,
-kahlrasiert, breites Kinn. Führt die Gruppe seit sechs Jahren.
+**Matthias Hagemann (47), Gruppenführer.** Maurermeister in Reetum. Kräftig, kahlrasiert, breites Kinn. Führt die Gruppe seit sechs Jahren.
 
-**Petra Ihnen (35), Truppführerin.** Statikerin in Nesborg. Schmal, blasser Teint,
-hellblondes Haar zum Zopf gebunden. Rechnet Lastfälle im Kopf nach, während andere
-noch die Tabelle suchen.
+**Petra Ihnen (35), Truppführerin.** Statikerin in Nesborg. Schmal, blasser Teint, hellblondes Haar zum Zopf gebunden. Rechnet Lastfälle im Kopf nach, während andere noch die Tabelle suchen.
 
-**Enno Michelsen (52), Maschinist.** Landwirt in Holtum. Groß, sehnig,
-wettergegerbtes Gesicht. Fährt den GKW I, seit er den Führerschein dafür hat.
+**Enno Michelsen (52), Maschinist.** Landwirt in Holtum. Groß, sehnig, wettergegerbtes Gesicht. Fährt den GKW I, seit er den Führerschein dafür hat.
 
-**Grit Voigt (29), Helferin.** Zimmerin. Drahtig, kurzes dunkles Haar, kantiges
-Gesicht. Klettert lieber, als dass sie zusieht.
+**Grit Voigt (29), Helferin.** Zimmerin. Drahtig, kurzes dunkles Haar, kantiges Gesicht. Klettert lieber, als dass sie zusieht.
 
-**Torben Wichmann (44), Helfer.** Schlosser in Sandhörn. Untersetzt, graue
-Stoppelfrisur, ruhige Augen. Schärft jedes Werkzeug der Gruppe, bevor es jemand
-vermisst.
+**Torben Wichmann (44), Helfer.** Schlosser in Sandhörn. Untersetzt, graue Stoppelfrisur, ruhige Augen. Schärft jedes Werkzeug der Gruppe, bevor es jemand vermisst.
 
 ### FGr Notversorgung/Notinstandsetzung
 
-**Gerold Bergemann (49), Gruppenführer.** Elektroinstallateur in Reetum. Groß,
-kräftig, kurzgeschorenes graues Haar. Führt die Gruppe seit vier Jahren.
+**Gerold Bergemann (49), Gruppenführer.** Elektroinstallateur in Reetum. Groß, kräftig, kurzgeschorenes graues Haar. Führt die Gruppe seit vier Jahren.
 
-**Franka Dunkel (36), Truppführerin.** Elektrotechnikerin bei den Stadtwerken Nesborg.
-Schlank, dunkler Kurzhaarschnitt, wache Augen. Kennt jedes Notstromaggregat des Kreises
-von innen.
+**Franka Dunkel (36), Truppführerin.** Elektrotechnikerin bei den Stadtwerken Nesborg. Schlank, dunkler Kurzhaarschnitt, wache Augen. Kennt jedes Notstromaggregat des Kreises von innen.
 
-**Klaus-Peter Ehmke (58), Maschinist.** Landwirt in Osterlund. Untersetzt, weißes
-Haar, wettergegerbtes Gesicht. Fährt den MzKW, seit er ihn abgeholt hat.
+**Klaus-Peter Ehmke (58), Maschinist.** Landwirt in Osterlund. Untersetzt, weißes Haar, wettergegerbtes Gesicht. Fährt den MzKW, seit er ihn abgeholt hat.
 
-**Vera Karstens (31), Helferin.** Elektrikerin, arbeitet auf Bakenoog. Mittelgroß,
-rotes Haar zum Zopf, Sommersprossen. Kam über einen Stromausfall auf der Insel zum THW,
-bei dem sie selbst nicht weiterwusste, und meldete sich zwei Wochen später an.
+**Vera Karstens (31), Helferin.** Elektrikerin, arbeitet auf Bakenoog. Mittelgroß, rotes Haar zum Zopf, Sommersprossen. Kam über einen Stromausfall auf der Insel zum THW, bei dem sie selbst nicht weiterwusste, und meldete sich zwei Wochen später an.
 
-**Reiner Harders (44), Helfer.** Schreiner in Sandhörn. Breite Schultern, kurzer
-brauner Bart. Baut jeden Lichtmast auf, als wäre es sein eigener Werkstatttisch.
+**Reiner Harders (44), Helfer.** Schreiner in Sandhörn. Breite Schultern, kurzer brauner Bart. Baut jeden Lichtmast auf, als wäre es sein eigener Werkstatttisch.
 
 ### FGr Wasserschaden/Pumpen
 
-**Manfred Piepgras (56), Gruppenführer.** Klempnermeister in Nesborg. Hochgewachsen,
-schütteres graues Haar, tiefe Falten um die Augen. Führt die Gruppe seit acht Jahren.
+**Manfred Piepgras (56), Gruppenführer.** Klempnermeister in Nesborg. Hochgewachsen, schütteres graues Haar, tiefe Falten um die Augen. Führt die Gruppe seit acht Jahren.
 
-**Corinna Sönksen (41), Truppführerin.** Gärtnerin in Frederikskoog. Kräftig, kurzes
-braunes Haar, sommersprossiges Gesicht. Kennt jede Pumpe im Bestand am Geräusch.
+**Corinna Sönksen (41), Truppführerin.** Gärtnerin in Frederikskoog. Kräftig, kurzes braunes Haar, sommersprossiges Gesicht. Kennt jede Pumpe im Bestand am Geräusch.
 
-**Udo Quandt (49), Maschinist.** Hausmeister an der Gesamtschule Reetum. Mittelgroß,
-Halbglatze, ruhiges Auftreten. Fährt den MLW 4 und den LKW LBW gleich sicher.
+**Udo Quandt (49), Maschinist.** Hausmeister an der Gesamtschule Reetum. Mittelgroß, Halbglatze, ruhiges Auftreten. Fährt den MLW 4 und den LKW LBW gleich sicher.
 
-**Heidrun Tadsen (33), Helferin.** Physiotherapeutin in Sandhörn. Schlank, dunkler
-Pferdeschwanz, energischer Blick. War beim Hochwasser vor einigen Jahren als Anwohnerin
-betroffen und trat danach ein.
+**Heidrun Tadsen (33), Helferin.** Physiotherapeutin in Sandhörn. Schlank, dunkler Pferdeschwanz, energischer Blick. War beim Hochwasser vor einigen Jahren als Anwohnerin betroffen und trat danach ein.
 
-**Viktor Berndsen (27), Helfer.** Rohrleger, Geselle in einem Betrieb in Langby.
-Drahtig, blondes Haar kurz geschoren, unauffälliges Gesicht. Ist bei jeder Übung als
-Erster im Wasser.
+**Viktor Berndsen (27), Helfer.** Rohrleger, Geselle in einem Betrieb in Langby. Drahtig, blondes Haar kurz geschoren, unauffälliges Gesicht. Ist bei jeder Übung als Erster im Wasser.
 
 ### FGr Wassergefahren
 
-**Dietmar Freytag (52), Gruppenführer.** Bootsbauer in Sandhörn, eigene Werkstatt.
-Groß, sehnig, braungebranntes Gesicht. Führt die Gruppe seit sieben Jahren und kennt
-jede Untiefe im Westersund aus dem Kopf.
+**Dietmar Freytag (52), Gruppenführer.** Bootsbauer in Sandhörn, eigene Werkstatt. Groß, sehnig, braungebranntes Gesicht. Führt die Gruppe seit sieben Jahren und kennt jede Untiefe im Westersund aus dem Kopf.
 
-**Corinna Gronwald (38), Truppführerin.** Berufsschifferin, fährt für ein
-Speditionsunternehmen auf dem Lundsee. Kräftig, kurzes dunkelblondes Haar, ruhige
-Stimme. Steuert den LKW-Ladekran so präzise wie ihr eigenes Schiff.
+**Corinna Gronwald (38), Truppführerin.** Berufsschifferin, fährt für ein Speditionsunternehmen auf dem Lundsee. Kräftig, kurzes dunkelblondes Haar, ruhige Stimme. Steuert den LKW-Ladekran so präzise wie ihr eigenes Schiff.
 
-**Guido Krohn (45), Maschinist.** Motorenschlosser in Nesborg. Untersetzt, Glatze,
-kräftige Unterarme. Wartet die Außenborder des MzAB in seiner Freizeit, obwohl das
-niemand von ihm verlangt.
+**Guido Krohn (45), Maschinist.** Motorenschlosser in Nesborg. Untersetzt, Glatze, kräftige Unterarme. Wartet die Außenborder des MzAB in seiner Freizeit, obwohl das niemand von ihm verlangt.
 
-**Edda Neumann (29), Helferin.** Studiert Wasserbau, pendelt zur Hochschule für
-Ozeanografie. Schlank, hellbraunes Haar zum Zopf, aufmerksamer Blick. War beim ersten
-Übungstag sofort Feuer und Flamme.
+**Edda Neumann (29), Helferin.** Studiert Wasserbau, pendelt zur Hochschule für Ozeanografie. Schlank, hellbraunes Haar zum Zopf, aufmerksamer Blick. War beim ersten Übungstag sofort Feuer und Flamme.
 
-**Peter Clausen (41), Helfer.** Fischer in Bakendorp. Kräftig, wettergegerbtes
-Gesicht, graue Bartstoppeln. Kennt jede Strömung um die Insel.
+**Peter Clausen (41), Helfer.** Fischer in Bakendorp. Kräftig, wettergegerbtes Gesicht, graue Bartstoppeln. Kennt jede Strömung um die Insel.
 
-**Ursula Dircks (34), Helferin.** Rettungsschwimmerin, arbeitet im Thermalbad Nesborg.
-Drahtig, dunkles kurzes Haar, konzentrierter Blick. Ist bei jeder Wasserübung als Erste
-im Anzug.
+**Ursula Dircks (34), Helferin.** Rettungsschwimmerin, arbeitet im Thermalbad Nesborg. Drahtig, dunkles kurzes Haar, konzentrierter Blick. Ist bei jeder Wasserübung als Erste im Anzug.
 
 ### FGr Bergungstaucher
 
-**Karl-Heinz Jessen (58), Gruppenführer.** Berufstaucher, arbeitet für die Werft in
-Norderhavn. Breit, kahl, ruhige Hände. Führt die Gruppe seit zwölf Jahren und war
-schon tauchen, bevor es beim THW eine eigene Fachgruppe dafür gab.
+**Karl-Heinz Jessen (58), Gruppenführer.** Berufstaucher, arbeitet für die Werft in Norderhavn. Breit, kahl, ruhige Hände. Führt die Gruppe seit zwölf Jahren und war schon tauchen, bevor es beim THW eine eigene Fachgruppe dafür gab.
 
-**Britt-Marie Ockens (36), Truppführerin.** Bootsführerin bei der WSA-Dienststelle.
-Mittelgroß, kurzes dunkles Haar, wettergegerbte Haut. Kennt den Grund des
-Westersunds besser als die meisten die Oberfläche.
+**Britt-Marie Ockens (36), Truppführerin.** Bootsführerin bei der WSA-Dienststelle. Mittelgroß, kurzes dunkles Haar, wettergegerbte Haut. Kennt den Grund des Westersunds besser als die meisten die Oberfläche.
 
-**Volkmar Wilkens (44), Maschinist.** Schlosser in Sandhörn. Kräftig, graue
-Koteletten, ruhiger Blick. Wartet den Kompressor des TKW selbst, obwohl er dafür keine
-Ausbildung hat — nur Geduld.
+**Volkmar Wilkens (44), Maschinist.** Schlosser in Sandhörn. Kräftig, graue Koteletten, ruhiger Blick. Wartet den Kompressor des TKW selbst, obwohl er dafür keine Ausbildung hat — nur Geduld.
 
-**Franka Reimers-Ohlsen (31), Helferin.** Meeresbiologin an der Hochschule für
-Ozeanografie. Schlank, blonde kurze Locken, konzentriertes Gesicht. Verbindet Forschung
-und Fachgruppe, ohne dass eins das andere stört.
+**Franka Reimers-Ohlsen (31), Helferin.** Meeresbiologin an der Hochschule für Ozeanografie. Schlank, blonde kurze Locken, konzentriertes Gesicht. Verbindet Forschung und Fachgruppe, ohne dass eins das andere stört.
 
-**Gonne Nissen (52), Helfer.** Fischer in Bakendorp. Untersetzt, sonnengegerbtes
-Gesicht, wortkarg. Taucht seit Jahrzehnten unter seinem eigenen Kutter, bevor er es
-beim THW gelernt hat.
+**Gonne Nissen (52), Helfer.** Fischer in Bakendorp. Untersetzt, sonnengegerbtes Gesicht, wortkarg. Taucht seit Jahrzehnten unter seinem eigenen Kutter, bevor er es beim THW gelernt hat.
 
 ### FGr Räumen
 
-**Siegfried Böttger (55), Gruppenführer.** Baumaschinenführer, arbeitet für ein
-Tiefbauunternehmen in Reetum. Breite Schultern, kurzgeschorenes graues Haar, ruhige
-Bewegungen. Führt die Gruppe seit fünf Jahren und fährt den Radlader so, als wäre er
-ein Teil davon. **Zugleich THW-Fachberater Bau und Statik** — eine Funktion des
-Kreisverbands, keiner einzelnen Fachgruppe fest zugeordnet. In dieser Rolle wird er
-kreisweit hinzugezogen, sobald es um die Statik eines Gebäudes nach einem
-Schadensereignis geht, etwa ob ein Haus nach einem Brand noch einsturzgefährdet ist.
+**Siegfried Böttger (55), Gruppenführer.** Baumaschinenführer, arbeitet für ein Tiefbauunternehmen in Reetum. Breite Schultern, kurzgeschorenes graues Haar, ruhige Bewegungen. Führt die Gruppe seit fünf Jahren und fährt den Radlader so, als wäre er ein Teil davon. **Zugleich THW-Fachberater Bau und Statik** — eine Funktion des Kreisverbands, keiner einzelnen Fachgruppe fest zugeordnet. In dieser Rolle wird er kreisweit hinzugezogen, sobald es um die Statik eines Gebäudes nach einem Schadensereignis geht, etwa ob ein Haus nach einem Brand noch einsturzgefährdet ist.
 
-**Marion Steenbock (43), Truppführerin.** Bauingenieurin bei der Kreisverwaltung.
-Mittelgroß, dunkles Haar zum Knoten, konzentrierte Miene. Beurteilt
-einsturzgefährdete Gebäude, bevor jemand anders überhaupt hinschaut.
+**Marion Steenbock (43), Truppführerin.** Bauingenieurin bei der Kreisverwaltung. Mittelgroß, dunkles Haar zum Knoten, konzentrierte Miene. Beurteilt einsturzgefährdete Gebäude, bevor jemand anders überhaupt hinschaut.
 
-**Wendelin Schierhorn (39), Maschinist.** Landmaschinenmechaniker in Osterlund.
-Kräftig, sonnengegerbtes Gesicht, ruhige Hände. Wartet Radlader und Gabelstapler
-gleichermaßen genau.
+**Wendelin Schierhorn (39), Maschinist.** Landmaschinenmechaniker in Osterlund. Kräftig, sonnengegerbtes Gesicht, ruhige Hände. Wartet Radlader und Gabelstapler gleichermaßen genau.
 
-**Gudrun Wiechmann (48), Helferin.** Bauunternehmerin, eigener Kleinbetrieb in Holtum.
-Drahtig, kurzes graumeliertes Haar, energischer Blick. Ist die Einzige der Gruppe, die
-den kleinen Radlader lieber fährt als den großen.
+**Gudrun Wiechmann (48), Helferin.** Bauunternehmerin, eigener Kleinbetrieb in Holtum. Drahtig, kurzes graumeliertes Haar, energischer Blick. Ist die Einzige der Gruppe, die den kleinen Radlader lieber fährt als den großen.
 
-**Ferdi Volquardsen (34), Helfer.** Zimmerer in Langby. Groß, dunkler Vollbart,
-ruhiges Auftreten. Stützt jede Wand, als wäre es sein eigenes Haus.
+**Ferdi Volquardsen (34), Helfer.** Zimmerer in Langby. Groß, dunkler Vollbart, ruhiges Auftreten. Stützt jede Wand, als wäre es sein eigenes Haus.
 
 ---
 
 ### Örtliche Gefahrenabwehr
 
-**Pay Krögel (50), Gruppenführer.** Baggerfahrer, selbstständig mit eigenem Fuhrpark
-in Sandhörn. Kräftig, kurzer grauer Bart, ruhige Stimme. Führt die Gruppe seit sieben
-Jahren und fährt den Kipper mit Ladekran, als wäre es sein eigenes Gerät.
+**Pay Krögel (50), Gruppenführer.** Baggerfahrer, selbstständig mit eigenem Fuhrpark in Sandhörn. Kräftig, kurzer grauer Bart, ruhige Stimme. Führt die Gruppe seit sieben Jahren und fährt den Kipper mit Ladekran, als wäre es sein eigenes Gerät.
 
-**Gönke Speckmann (37), Truppführerin.** Elektrikerin, arbeitet für die Stadtwerke
-Reetum. Schlank, dunkelblondes Haar zum Zopf, konzentrierter Blick. Verantwortet das
-Beleuchtungsfahrzeug und kennt jeden Handgriff am Lichtmast im Dunkeln.
+**Gönke Speckmann (37), Truppführerin.** Elektrikerin, arbeitet für die Stadtwerke Reetum. Schlank, dunkelblondes Haar zum Zopf, konzentrierter Blick. Verantwortet das Beleuchtungsfahrzeug und kennt jeden Handgriff am Lichtmast im Dunkeln.
 
-**Sievert Zöllner (44), Truppführer.** Fischer in Bakendorp, fährt nebenbei Aushilfen auf
-fremden Kuttern. Untersetzt, wettergegerbtes Gesicht, ruhige Hände. Verantwortet
-Schaluppe und Schlauchboot gleichermaßen.
+**Sievert Zöllner (44), Truppführer.** Fischer in Bakendorp, fährt nebenbei Aushilfen auf fremden Kuttern. Untersetzt, wettergegerbtes Gesicht, ruhige Hände. Verantwortet Schaluppe und Schlauchboot gleichermaßen.
 
-**Ede Hufschmidt (41), Maschinist.** Landmaschinenmechaniker in Holtum. Groß,
-sonnengegerbtes Gesicht, kräftige Hände. Fährt den Unimog, als wäre er damit
-aufgewachsen.
+**Ede Hufschmidt (41), Maschinist.** Landmaschinenmechaniker in Holtum. Groß, sonnengegerbtes Gesicht, kräftige Hände. Fährt den Unimog, als wäre er damit aufgewachsen.
 
-**Marga Kalkmann (46), Helferin.** Straßenbauerin, arbeitet für den Kreis. Kräftig,
-kurzes graues Haar, energischer Gang. Kennt das THV-Kombi besser als mancher sein
-eigenes Auto.
+**Marga Kalkmann (46), Helferin.** Straßenbauerin, arbeitet für den Kreis. Kräftig, kurzes graues Haar, energischer Gang. Kennt das THV-Kombi besser als mancher sein eigenes Auto.
 
-**Wendelin Schotte (28), Helfer.** Zimmerer-Geselle in Frederikskoog. Drahtig, dunkler
-Bart, ruhiges Auftreten. Ist bei jeder Übung als Erster startklar.
+**Wendelin Schotte (28), Helfer.** Zimmerer-Geselle in Frederikskoog. Drahtig, dunkler Bart, ruhiges Auftreten. Ist bei jeder Übung als Erster startklar.
 
-**Volkmar Küper (55), Helfer.** Ruheständler, war bis zur Rente Kranführer im Hafen von
-Norderhavn. Untersetzt, grauer Schnauzer, bedächtige Bewegungen. Bringt vierzig Jahre
-Erfahrung mit schwerem Gerät mit, ohne es je zu betonen.
+**Volkmar Küper (55), Helfer.** Ruheständler, war bis zur Rente Kranführer im Hafen von Norderhavn. Untersetzt, grauer Schnauzer, bedächtige Bewegungen. Bringt vierzig Jahre Erfahrung mit schwerem Gerät mit, ohne es je zu betonen.
 
 ---
 
@@ -409,79 +304,51 @@ Erfahrung mit schwerem Gerät mit, ohne es je zu betonen.
 
 ### OV-Stab
 
-Holger Ockens (44), Reetum, plant jede Übung bis ins Detail durch · Kirstin Momsen
-(36), Frederikskoog, beantwortet jede Mail noch am selben Tag · Detlef Volkertsen (58),
-Nesborg, kennt die Geschichte jedes Fahrzeugs im Bestand
+Holger Ockens (44), Reetum, plant jede Übung bis ins Detail durch · Kirstin Momsen (36), Frederikskoog, beantwortet jede Mail noch am selben Tag · Detlef Volkertsen (58), Nesborg, kennt die Geschichte jedes Fahrzeugs im Bestand
 
 ### Bergungsgruppe
 
-Jörg Feddersen (39), Langby, hebt lieber selbst mit an, statt zuzuschauen · Sina
-Ahrens (31), Sandhörn, findet in jeder Übung eine Verbesserung · Rico Boysen (46),
-Osterlund, redet wenig, packt viel · Marlies Detlefsen (52), Holtum, merkt sich jeden
-Namen beim ersten Mal · Kai Everts (28), Bakendorp, ist bei jeder Nachtübung dabei
+Jörg Feddersen (39), Langby, hebt lieber selbst mit an, statt zuzuschauen · Sina Ahrens (31), Sandhörn, findet in jeder Übung eine Verbesserung · Rico Boysen (46), Osterlund, redet wenig, packt viel · Marlies Detlefsen (52), Holtum, merkt sich jeden Namen beim ersten Mal · Kai Everts (28), Bakendorp, ist bei jeder Nachtübung dabei
 
 ---
 
 ### FGr Notversorgung/Notinstandsetzung
 
-Bendix Onnen (33), Sandhörn, prüft jedes Kabel doppelt · Insa Krause (47), Reetum, hat
-für jeden Stecker den passenden Adapter dabei · Torge Behrens (26), Langby, lernt jede
-neue Anlage in einem Tag · Marlene Focken (55), Osterlund, bleibt auch bei Ausfällen
-um Mitternacht ruhig
+Bendix Onnen (33), Sandhörn, prüft jedes Kabel doppelt · Insa Krause (47), Reetum, hat für jeden Stecker den passenden Adapter dabei · Torge Behrens (26), Langby, lernt jede neue Anlage in einem Tag · Marlene Focken (55), Osterlund, bleibt auch bei Ausfällen um Mitternacht ruhig
 
 ### FGr Wasserschaden/Pumpen
 
-Hinnerk Sanders (41), Holtum, riecht eine undichte Leitung förmlich · Jytte Grothmann
-(34), Bakendorp, packt am schnellsten von allen die Schläuche · Claas Wille (49),
-Frederikskoog, kennt jede Kellerüberschwemmung im Kreis seit Jahren · Anke Riedel (38),
-Nesborg, bringt immer Kaffee mit · Ove Schult (44), Sandhörn, ist der Erste am
-Fahrzeug
+Hinnerk Sanders (41), Holtum, riecht eine undichte Leitung förmlich · Jytte Grothmann (34), Bakendorp, packt am schnellsten von allen die Schläuche · Claas Wille (49), Frederikskoog, kennt jede Kellerüberschwemmung im Kreis seit Jahren · Anke Riedel (38), Nesborg, bringt immer Kaffee mit · Ove Schult (44), Sandhörn, ist der Erste am Fahrzeug
 
 ---
 
 ### FGr Wassergefahren
 
-Jarne Prien (29), Bakendorp, springt als Erster ins kalte Wasser · Wibke Ricklefs (45),
-Sandhörn, kennt jede Boje im Westersund · Timo Meints (37), Nesborg, fährt den Kran
-auch bei Wellengang ruhig · Ilka Hamkens (32), Frederikskoog, packt den Bootsanhänger
-schneller als jeder andere · Karl-Erik Habben (50), Langby, hat für jeden Knoten den
-richtigen Namen · Rieke Eilts (26), Holtum, fragt immer als Erste nach, was noch fehlt
+Jarne Prien (29), Bakendorp, springt als Erster ins kalte Wasser · Wibke Ricklefs (45), Sandhörn, kennt jede Boje im Westersund · Timo Meints (37), Nesborg, fährt den Kran auch bei Wellengang ruhig · Ilka Hamkens (32), Frederikskoog, packt den Bootsanhänger schneller als jeder andere · Karl-Erik Habben (50), Langby, hat für jeden Knoten den richtigen Namen · Rieke Eilts (26), Holtum, fragt immer als Erste nach, was noch fehlt
 
 ### FGr Bergungstaucher
 
-Marten Kruse (43), Sandhörn, taucht auch bei schlechter Sicht ohne zu zögern · Gesa
-Lüders (35), Bakendorp, packt die Ausrüstung so, dass nichts klappert · Jörn Ubben
-(48), Nesborg, prüft jede Flasche zweimal
+Marten Kruse (43), Sandhörn, taucht auch bei schlechter Sicht ohne zu zögern · Gesa Lüders (35), Bakendorp, packt die Ausrüstung so, dass nichts klappert · Jörn Ubben (48), Nesborg, prüft jede Flasche zweimal
 
 ---
 
 ### FGr Räumen
 
-Broder Freerks (52), Osterlund, schätzt jedes Gewicht auf Anhieb richtig · Hanne Thies
-(40), Reetum, fährt den Gabelstapler fast blind · Jes Uken (31), Bakendorp, ist bei
-jeder Übung der Ruhigste · Christel Willms (57), Sandhörn, merkt sich jede
-Ersatzteilnummer
+Broder Freerks (52), Osterlund, schätzt jedes Gewicht auf Anhieb richtig · Hanne Thies (40), Reetum, fährt den Gabelstapler fast blind · Jes Uken (31), Bakendorp, ist bei jeder Übung der Ruhigste · Christel Willms (57), Sandhörn, merkt sich jede Ersatzteilnummer
 
 ### Örtliche Gefahrenabwehr
 
-Nis Onnen (34), Frederikskoog, hat für jedes Fahrzeug einen Spitznamen · Gisa Peters
-(46), Langby, packt am Ende immer noch eine Kiste extra ein · Jörgen Tychsen (28),
-Holtum, ist als Letzter startklar, aber nie zu spät · Bärbel Wessels (51), Nesborg,
-kennt jede Ersatzlampe im Regal · Egon Freerks (61), Osterlund, war schon dabei, als es
-die Gruppe noch nicht gab · Traute Loose (39), Sandhörn, hält bei jedem Wetter durch
+Nis Onnen (34), Frederikskoog, hat für jedes Fahrzeug einen Spitznamen · Gisa Peters (46), Langby, packt am Ende immer noch eine Kiste extra ein · Jörgen Tychsen (28), Holtum, ist als Letzter startklar, aber nie zu spät · Bärbel Wessels (51), Nesborg, kennt jede Ersatzlampe im Regal · Egon Freerks (61), Osterlund, war schon dabei, als es die Gruppe noch nicht gab · Traute Loose (39), Sandhörn, hält bei jedem Wetter durch
 
 ---
 
 ## Der harte und erweiterte Kern zusammen
 
-**42 Personen im harten Kern** — OV-Stab und die sieben Fachgruppen, einzeln benannt
-und beschrieben.
+**42 Personen im harten Kern** — OV-Stab und die sieben Fachgruppen, einzeln benannt und beschrieben.
 
 **36 Personen im erweiterten Kern** — einzeln benannt über alle sieben Fachgruppen.
 
-**78 namentlich erfasste Helferinnen und Helfer.** Der lose Kern bleibt reine Zahl, wie
-bei den Dorfwehren, und füllt den Rest bis zur überschlägigen Gesamtstärke von 90 bis
-110 auf.
+**78 namentlich erfasste Helferinnen und Helfer.** Der lose Kern bleibt reine Zahl, wie bei den Dorfwehren, und füllt den Rest bis zur überschlägigen Gesamtstärke von 90 bis 110 auf.
 
 ---
 
@@ -493,36 +360,27 @@ bei den Dorfwehren, und füllt den Rest bis zur überschlägigen Gesamtstärke v
 
 ### Der Standort
 
-**Beide Fahrzeuge stehen bei der Feuerwache Reetum** — dort sitzt ohnehin die zentrale
-Infrastruktur des Kreises.
+**Beide Fahrzeuge stehen bei der Feuerwache Reetum** — dort sitzt ohnehin die zentrale Infrastruktur des Kreises.
 
 ### Die Fahrzeuge
 
-**WAS 300 KTW Typ B, Zivilschutz.** Allradgetrieben, Schlechtwegefahrwerk, zwei
-Tragenlagerungen — für Wege, auf denen ein normaler KTW nicht durchkommt.
+**WAS 300 KTW Typ B, Zivilschutz.** Allradgetrieben, Schlechtwegefahrwerk, zwei Tragenlagerungen — für Wege, auf denen ein normaler KTW nicht durchkommt.
 
-**WAS 900 MTW Dekon, Iveco Daily 5.95t.** Geländegängiger 4×4-Mannschaftstransportwagen
-für neun Personen. Mit Markise, Vorzelt und Stromerzeuger zur **autarken mobilen
-Führungsstelle** ausbaubar.
+**WAS 900 MTW Dekon, Iveco Daily 5.95t.** Geländegängiger 4×4-Mannschaftstransportwagen für neun Personen. Mit Markise, Vorzelt und Stromerzeuger zur **autarken mobilen Führungsstelle** ausbaubar.
 
 ### Die Betreuung
 
-**Dezentral bei Ehrenamtlichen aus vier verschiedenen Dorfwehren** — keiner von ihnen
-trägt eine weitere Sonderrolle. Sie bleiben Mitglied ihrer Ortswehr und übernehmen die
-Zivilschutzfahrzeuge als Zusatzaufgabe, für die sie bei Bedarf nach Reetum fahren.
+**Dezentral bei Ehrenamtlichen aus vier verschiedenen Dorfwehren** — keiner von ihnen trägt eine weitere Sonderrolle. Sie bleiben Mitglied ihrer Ortswehr und übernehmen die Zivilschutzfahrzeuge als Zusatzaufgabe, für die sie bei Bedarf nach Reetum fahren.
 
 **MTW Dekon**
 
-**Rainer Voigt (44)**, Langby, Landmaschinenmechaniker — kümmert sich um die Technik
-des Fahrzeugs, so wie er es beruflich ohnehin tut.
+**Rainer Voigt (44)**, Langby, Landmaschinenmechaniker — kümmert sich um die Technik des Fahrzeugs, so wie er es beruflich ohnehin tut.
 
-**Sebastian Gronau (35)**, Bakendorp, Strandverwaltung — organisiert den Einsatz als
-mobile Führungsstelle, wenn es nötig wird.
+**Sebastian Gronau (35)**, Bakendorp, Strandverwaltung — organisiert den Einsatz als mobile Führungsstelle, wenn es nötig wird.
 
 **KTW Typ B**
 
-**Bettina Renken (38)**, Osterlund, arbeitet in der Apotheke — der naheliegendste
-medizinische Bezug im ausgewählten Kreis.
+**Bettina Renken (38)**, Osterlund, arbeitet in der Apotheke — der naheliegendste medizinische Bezug im ausgewählten Kreis.
 
 **Nina Prahl (32)**, Sandhörn, Räucherei — übernimmt Fahrten und Wartung mit.
 
@@ -530,7 +388,4 @@ medizinische Bezug im ausgewählten Kreis.
 
 ## Die Rollende Praxis
 
-**Die Rollende Praxis** (WAS 900) ist die Außensprechstunde des Klinikums Reetum
-für Holtum und Osterlund — die einzigen beiden Orte ohne eigenen Arzt. Fester
-Wochenrhythmus, geparkt bei der Osterlunder Apotheke. Details im
-*Gesundheits- und Sozialwesen der Lundharde*, Abschnitt 4.
+**Die Rollende Praxis** (WAS 900) ist die Außensprechstunde des Klinikums Reetum für Holtum und Osterlund — die einzigen beiden Orte ohne eigenen Arzt. Fester Wochenrhythmus, geparkt bei der Osterlunder Apotheke. Details im *Gesundheits- und Sozialwesen der Lundharde*, Abschnitt 4.

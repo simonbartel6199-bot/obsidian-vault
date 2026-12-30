@@ -1,0 +1,12 @@
+filters:
+  and:
+    - file.inFolder("10 Welten/Lundharde/Stichworte/Personen")
+views:
+  - type: table
+    name: Personen Lundharde
+    order:
+      - file.name
+      - alter
+      - rolle
+      - viertel
+      - organisation

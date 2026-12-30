@@ -9,9 +9,7 @@ Fortlaufende Sammlung. Alle Namen sind festgelegt.
 
 ---
 
-**Karte:** [[10 Welten/Lundharde/Plaene/Orte/Landschaftskarte.svg|Landschaftskarte]] — die verbindliche Darstellung von Gewässern,
-Höhenzügen, Wäldern, Mooren und allen zwanzig Hofpositionen. Bei Widersprüchen
-zwischen Text und Karte gilt die Karte.
+**Karte:** [[10 Welten/Lundharde/Plaene/Orte/Landschaftskarte.svg|Landschaftskarte]] — die verbindliche Darstellung von Gewässern, Höhenzügen, Wäldern, Mooren und allen zwanzig Hofpositionen. Bei Widersprüchen zwischen Text und Karte gilt die Karte.
 
 ## 1. Der Kreis
 
@@ -27,11 +25,7 @@ zwischen Text und Karte gilt die Karte.
 | Dichte | 35 Einwohner/km² |
 
 ### Namensschicht
-Die Namen folgen dem Sprachraum zwischen Niedersachsen, Nordfriesland und dem
-dänisch geprägten nördlichen Schleswig-Holstein: friesische Endungen auf *-um*,
-*-büll* und *-oog*, dänische auf *-by*, *-borg* und *-havn*, dazu niederdeutsche
-Bildungen auf *-hörn*, *-koog* und *-dorp*. Der Kreisname greift mit *Harde* die
-historische Bezirksbezeichnung Nordfrieslands und Schleswigs auf.
+Die Namen folgen dem Sprachraum zwischen Niedersachsen, Nordfriesland und dem dänisch geprägten nördlichen Schleswig-Holstein: friesische Endungen auf *-um*, *-büll* und *-oog*, dänische auf *-by*, *-borg* und *-havn*, dazu niederdeutsche Bildungen auf *-hörn*, *-koog* und *-dorp*. Der Kreisname greift mit *Harde* die historische Bezirksbezeichnung Nordfrieslands und Schleswigs auf.
 
 ---
 
@@ -96,8 +90,7 @@ historische Bezirksbezeichnung Nordfrieslands und Schleswigs auf.
 | 20 kartierte Höfe | verteilt auf die Gemeinden | — | 120 |
 | | **Summe** | | **84.600** |
 
-*Norderhavn ist im* **Hafenbuch Norderhavn** *ausgearbeitet, die zwanzig Höfe
-einzeln im* **Höfebuch der Lundharde** *— mit Lage, Betriebsart und Familien.*
+*Norderhavn ist im* **Hafenbuch Norderhavn** *ausgearbeitet, die zwanzig Höfe einzeln im* **Höfebuch der Lundharde** *— mit Lage, Betriebsart und Familien.*
 
 ---
 
@@ -115,44 +108,27 @@ einzeln im* **Höfebuch der Lundharde** *— mit Lage, Betriebsart und Familien.
 
 ## 7. Feuerwehr
 
-Neun Standorte, Kreisverbund ohne Berufsfeuerwehr; die beiden Städte mit hauptamtlichem Tagdienst
-8–18 Uhr in zwei Abteilungen. Vollständige Fahrzeug-, Abrollbehälter- und
-Rollcontainerverteilung siehe [[Fahrzeugverteilung_der_Lundharde|Fahrzeugverteilung]].
+Neun Standorte, Kreisverbund ohne Berufsfeuerwehr; die beiden Städte mit hauptamtlichem Tagdienst 8–18 Uhr in zwei Abteilungen. Vollständige Fahrzeug-, Abrollbehälter- und Rollcontainerverteilung siehe [[Fahrzeugverteilung_der_Lundharde|Fahrzeugverteilung]].
 
-**Nesborg** hält als einziger Standort eine **Hubrettungsbühne mit 60 m Arbeitshöhe**
-vor. **Holtum** hat ein älteres Löschfahrzeug, ein Waldbrand-TLF und einen ELW 1;
-**Osterlund** ein älteres Löschfahrzeug und den CBRN-Erkundungswagen des Kreises.
-Das **Löschboot LB 40** liegt in **Norderhavn** und wird vom Hafen selbst
-betrieben, nicht von der Feuerwehr.
+**Nesborg** hält als einziger Standort eine **Hubrettungsbühne mit 60 m Arbeitshöhe** vor. **Holtum** hat ein älteres Löschfahrzeug, ein Waldbrand-TLF und einen ELW 1; **Osterlund** ein älteres Löschfahrzeug und den CBRN-Erkundungswagen des Kreises. Das **Löschboot LB 40** liegt in **Norderhavn** und wird vom Hafen selbst betrieben, nicht von der Feuerwehr.
 
 ---
 
 ### Holtum und Osterlund
 
-Beide Orte liegen im Lehner Bergland und schließen an lose Enden des
-Landstraßennetzes an. **Holtum** ist eine weiträumige **Streusiedlung** im Großen
-Buchenwald — Höfe und Häusergruppen liegen locker über 16,5 km² verteilt, die
-Ortsgrenze ist deshalb gestrichelt gezeichnet. **Osterlund** ist mit 4,75 km² ein
-geschlossenes Dorf östlich des Heiligenbergs.
+Beide Orte liegen im Lehner Bergland und schließen an lose Enden des Landstraßennetzes an. **Holtum** ist eine weiträumige **Streusiedlung** im Großen Buchenwald — Höfe und Häusergruppen liegen locker über 16,5 km² verteilt, die Ortsgrenze ist deshalb gestrichelt gezeichnet. **Osterlund** ist mit 4,75 km² ein geschlossenes Dorf östlich des Heiligenbergs.
 
 ### Anmerkung zur Einwohnerzahl
 
-Die Verteilung folgt den Ortsflächen und der jeweiligen Bauweise. **Holtum** bleibt
-mit 500 Einwohnern auf 16,5 km² dünn besiedelt, weil zwischen den Häusern der Wald
-steht; **Osterlund** bleibt bei **180**: vierzehn Höfe um den Dorfplatz, rund dreizehn
-Menschen je Anwesen. **Der Ring ist geschlossen — hier wird nicht gebaut**, wer Platz
-braucht, baut aus statt an.
+Die Verteilung folgt den Ortsflächen und der jeweiligen Bauweise. **Holtum** bleibt mit 500 Einwohnern auf 16,5 km² dünn besiedelt, weil zwischen den Häusern der Wald steht; **Osterlund** bleibt bei **180**: vierzehn Höfe um den Dorfplatz, rund dreizehn Menschen je Anwesen. **Der Ring ist geschlossen — hier wird nicht gebaut**, wer Platz braucht, baut aus statt an.
 
-Bei 35 Einwohnern je km² ist der Kreis dünn besiedelt — was zu einem Gebiet passt,
-dessen halbe Fläche aus Wald, Moor, Heide und Marsch besteht.
+Bei 35 Einwohnern je km² ist der Kreis dünn besiedelt — was zu einem Gebiet passt, dessen halbe Fläche aus Wald, Moor, Heide und Marsch besteht.
 
 ---
 
 ## 8. Rettungsdienst
 
-Zwei Rettungswachen in Reetum und Nesborg mit je 13 Fahrzeugen, Stützpunkte mit
-je einem RTW in Sandhörn, Langby und Frederikskoog, First Responder in Langby und
-Frederikskoog, auf Bakenoog ein KTW und ein NEF.
+Zwei Rettungswachen in Reetum und Nesborg mit je 13 Fahrzeugen, Stützpunkte mit je einem RTW in Sandhörn, Langby und Frederikskoog, First Responder in Langby und Frederikskoog, auf Bakenoog ein KTW und ein NEF.
 Vollständige Verteilung siehe [[Rettungsdienst_der_Lundharde|Rettungsdienst]].
 
 ---
@@ -164,8 +140,7 @@ Vollständige Verteilung siehe [[Rettungsdienst_der_Lundharde|Rettungsdienst]].
 - **Feuerwachen** in Reetum und Nesborg als vollwertige Wachen mit hauptamtlichem Tagdienst
 - **WSA** mit Tonnenleger Fassmer BL 44 im Wissenschaftshafen Reetum
 - **HLB** der Feuerwehr Reetum, Liegeplatz Wissenschaftshafen
-- **DGzRS-Station** am Hafen des Inseldorfs auf Bakenoog, hauptamtlich besetzt,
-  23,1-Meter-Seenotrettungskreuzer mit Tochterboot
+- **DGzRS-Station** am Hafen des Inseldorfs auf Bakenoog, hauptamtlich besetzt, 23,1-Meter-Seenotrettungskreuzer mit Tochterboot
 
 ---
 
@@ -173,83 +148,45 @@ Vollständige Verteilung siehe [[Rettungsdienst_der_Lundharde|Rettungsdienst]].
 
 ### Frühzeit — Warften, Kirchspiele, Wald
 
-Friesische und dänisch geprägte Siedler nehmen die Marsch am Lundsee in Besitz.
-Sie bauen auf Warften, legen die ersten Ringdeiche an und decken ihre Häuser mit
-dem Reet des Ufers. Auf der trockenen Geest entstehen die Kirchspiele, das
-Lehner Bergland bleibt Wald.
+Friesische und dänisch geprägte Siedler nehmen die Marsch am Lundsee in Besitz. Sie bauen auf Warften, legen die ersten Ringdeiche an und decken ihre Häuser mit dem Reet des Ufers. Auf der trockenen Geest entstehen die Kirchspiele, das Lehner Bergland bleibt Wald.
 
 ### 12. Jahrhundert — Das Stift auf der Halbinsel
 
-Der Landesherr sichert das Gebiet und gründet auf der Halbinsel im Lundsee ein
-**Bistum**. Der Dom entsteht als Missionsstützpunkt und Siegesmonument zugleich;
-um den Domhof herum wächst **Nesborg** als Bischofsstadt.
+Der Landesherr sichert das Gebiet und gründet auf der Halbinsel im Lundsee ein **Bistum**. Der Dom entsteht als Missionsstützpunkt und Siegesmonument zugleich; um den Domhof herum wächst **Nesborg** als Bischofsstadt.
 
 ### 13. Jahrhundert — Stadtrecht für Reetum
 
-**1252** erhält **Reetum** das Stadtrecht. Ausschlaggebend ist nicht die Größe
-des Ortes, sondern seine Lage: Wer den Ausfluss der Bardau hält, hält den Zugang
-vom Lundsee zur Ostsee. Nesborg bleibt Bischofsstadt mit eigenem Recht. Damit ist
-der Grundkonflikt gelegt — **Handelsstadt gegen Bischofsstadt**, weltliche gegen
-geistliche Herrschaft.
+**1252** erhält **Reetum** das Stadtrecht. Ausschlaggebend ist nicht die Größe des Ortes, sondern seine Lage: Wer den Ausfluss der Bardau hält, hält den Zugang vom Lundsee zur Ostsee. Nesborg bleibt Bischofsstadt mit eigenem Recht. Damit ist der Grundkonflikt gelegt — **Handelsstadt gegen Bischofsstadt**, weltliche gegen geistliche Herrschaft.
 
 ### Hansezeit — Salz, Getreide, Holz und Fisch
 
-Reetum wird Umschlagplatz: Salz aus den Solequellen bei Nesborg, Getreide aus der
-Marsch, Holz und Holzkohle aus dem Lehner Bergland, Fisch von Bakenoog.
-**Norderhavn** entsteht als Vorhafen an der Küste, weil der Westersund für die
-großen Schiffe zu flach ist.
+Reetum wird Umschlagplatz: Salz aus den Solequellen bei Nesborg, Getreide aus der Marsch, Holz und Holzkohle aus dem Lehner Bergland, Fisch von Bakenoog. **Norderhavn** entsteht als Vorhafen an der Küste, weil der Westersund für die großen Schiffe zu flach ist.
 
-Dem **Hansebund gehört keine der Städte an**. Der Handel läuft vor allem zwischen
-den Orten am Lundsee selbst, dazu mit Städten außerhalb des Gebiets — der See ist
-der Verkehrsweg, nicht der Städtebund.
+Dem **Hansebund gehört keine der Städte an**. Der Handel läuft vor allem zwischen den Orten am Lundsee selbst, dazu mit Städten außerhalb des Gebiets — der See ist der Verkehrsweg, nicht der Städtebund.
 
 ### 1683 — Der Brand von Nesborg
 
-**1679** lässt der Landesherr Nesborg zur Festung ausbauen, um die Kontrolle über
-den Lundsee und den Schiffsverkehr durch den Westersund zu sichern. Der Streitpunkt
-ist das Zollrecht auf dem See, das die Nachbarterritorien trifft. Wälle werden
-aufgeworfen und eine Kaserne gebaut — beides ging beim Brand von 1683 unter und wurde
-nie wieder aufgebaut.
+**1679** lässt der Landesherr Nesborg zur Festung ausbauen, um die Kontrolle über den Lundsee und den Schiffsverkehr durch den Westersund zu sichern. Der Streitpunkt ist das Zollrecht auf dem See, das die Nachbarterritorien trifft. Wälle werden aufgeworfen und eine Kaserne gebaut — beides ging beim Brand von 1683 unter und wurde nie wieder aufgebaut.
 
-Gebrannt hat es dann aus eigener Schuld. **1683** fällt beim Anzünden der
-Straßenlaternen ein Funke in die offene Gosse, die entlang der Häuser läuft. Nach
-einem trockenen Sommer steht darin nichts als Unrat, Stroh und Talgreste. Das Feuer
-läuft in der Rinne von Haus zu Haus, schneller als jeder gehen kann, und weil die
-Gosse direkt an den Fachwerkgiebeln entlangführt, steht binnen einer Stunde eine
-ganze Straßenzeile in Flammen.
+Gebrannt hat es dann aus eigener Schuld. **1683** fällt beim Anzünden der Straßenlaternen ein Funke in die offene Gosse, die entlang der Häuser läuft. Nach einem trockenen Sommer steht darin nichts als Unrat, Stroh und Talgreste. Das Feuer läuft in der Rinne von Haus zu Haus, schneller als jeder gehen kann, und weil die Gosse direkt an den Fachwerkgiebeln entlangführt, steht binnen einer Stunde eine ganze Straßenzeile in Flammen.
 
-Eine Wehr gibt es nicht, nur die Nachbarschaftspflicht mit Ledereimern und
-Einreißhaken. Über die Brücken springt das Feuer auf die Halbinsel über. Dort
-rettet der **Domplatz** den Dom: vollständig gepflastert, ohne Baum und ohne Haus
-darauf, eine Schneise von achtzig Metern. Alles ringsum brennt, der Dom nicht.
+Eine Wehr gibt es nicht, nur die Nachbarschaftspflicht mit Ledereimern und Einreißhaken. Über die Brücken springt das Feuer auf die Halbinsel über. Dort rettet der **Domplatz** den Dom: vollständig gepflastert, ohne Baum und ohne Haus darauf, eine Schneise von achtzig Metern. Alles ringsum brennt, der Dom nicht.
 
-Zwischen **1684 und 1700** entsteht Nesborg als barocke Planstadt neu, auf dem
-regelmäßigen Raster, das der Stadtplan bis heute zeigt. Die Festungswerke werden nie
-wieder aufgebaut. Daher stammt das doppelte Gesicht der Stadt: mittelalterlicher
-Domhof auf der Halbinsel, Barockraster auf dem Landteil.
+Zwischen **1684 und 1700** entsteht Nesborg als barocke Planstadt neu, auf dem regelmäßigen Raster, das der Stadtplan bis heute zeigt. Die Festungswerke werden nie wieder aufgebaut. Daher stammt das doppelte Gesicht der Stadt: mittelalterlicher Domhof auf der Halbinsel, Barockraster auf dem Landteil.
 
-**Die wichtigste Folge:** Noch beim Wiederaufbau wird die **erste Feuerwehr des
-Kreises** gegründet.
+**Die wichtigste Folge:** Noch beim Wiederaufbau wird die **erste Feuerwehr des Kreises** gegründet.
 
 ### 1687 — Frederikskoog
 
-Vier Jahre nach dem Brand holt **Herzog Frederik III. von Norderholm**
-niederländische Glaubensflüchtlinge ins Land. Er braucht Geld für den Wiederaufbau
-Nesborgs und Fachleute für die Entwässerung der Marsch am Südufer. Die Siedler
-erhalten Religionsfreiheit, Zollfreiheit und das Recht, ihre Stadt selbst
-anzulegen — mit Grachten, Marktplatz und rechtwinkligem Raster. Ein Herzog, ein
-Jahrzehnt, zwei Planstädte.
+Vier Jahre nach dem Brand holt **Herzog Frederik III. von Norderholm** niederländische Glaubensflüchtlinge ins Land. Er braucht Geld für den Wiederaufbau Nesborgs und Fachleute für die Entwässerung der Marsch am Südufer. Die Siedler erhalten Religionsfreiheit, Zollfreiheit und das Recht, ihre Stadt selbst anzulegen — mit Grachten, Marktplatz und rechtwinkligem Raster. Ein Herzog, ein Jahrzehnt, zwei Planstädte.
 
 ### 18. und 19. Jahrhundert — Deiche, Moor und Heide
 
-Deichbau in der Marsch, Moorkultivierung auf der Geest, Heidebauernwirtschaft.
-Später Bahnbau entlang der Lehne, Bau des Leuchtturms auf der Bakenplate, Ausbau
-Norderhavns. Bakenoog wird Seebad.
+Deichbau in der Marsch, Moorkultivierung auf der Geest, Heidebauernwirtschaft. Später Bahnbau entlang der Lehne, Bau des Leuchtturms auf der Bakenplate, Ausbau Norderhavns. Bakenoog wird Seebad.
 
 ### Vor 1867 — Kein Kreis, sondern ein loser Verbund
 
-Bis ins 19. Jahrhundert besteht keine gemeinsame Verwaltung, sondern drei
-nebeneinander bestehende Gebilde:
+Bis ins 19. Jahrhundert besteht keine gemeinsame Verwaltung, sondern drei nebeneinander bestehende Gebilde:
 
 | Gebilde | Charakter |
 |---|---|
@@ -257,35 +194,16 @@ nebeneinander bestehende Gebilde:
 | **Stift Nesborg** | geistliches Territorium mit eigener Gerichtsbarkeit |
 | **Lundharde** | bäuerliche Selbstverwaltung auf der Geest mit eigenem Hardesthing |
 
-Verbunden sind sie nur dort, wo es niemand allein schafft: im **Deichverband**,
-der Marsch und Küste gemeinsam unterhält, und in der Aufsicht über die Fähren auf
-dem Lundsee. Zweimal im Jahr treffen sich Abgesandte der drei Seiten — ohne
-gemeinsame Kasse, ohne Beschlussrecht übereinander. Der Deichverband ist damit die
-älteste durchgehende Institution des Gebiets, älter als der Kreis selbst.
+Verbunden sind sie nur dort, wo es niemand allein schafft: im **Deichverband**, der Marsch und Küste gemeinsam unterhält, und in der Aufsicht über die Fähren auf dem Lundsee. Zweimal im Jahr treffen sich Abgesandte der drei Seiten — ohne gemeinsame Kasse, ohne Beschlussrecht übereinander. Der Deichverband ist damit die älteste durchgehende Institution des Gebiets, älter als der Kreis selbst.
 
 ### 1867 — Kreisbildung
 
-Die preußische Kreisordnung fasst alles zum **Kreis Lundharde** zusammen.
-Kreisstadt wird **Reetum** — nicht Nesborg, weil Reetum Bahnanschluss und Hafen
-hat. Der Domhof bleibt zunächst außen vor und kommt erst **1937** zum Kreis; damit
-endet die territoriale Sonderstellung des Stifts. **Bistum und Stift bestehen bis
-heute fort** und verlieren nur ihre weltliche Herrschaft — die Solequellen und der
-Kurbetrieb gehen an die Stadt Nesborg, Dom und Kirchengut bleiben beim Stift. Die
-Zusammenfassung wird vielerorts als Zumutung empfunden; die Reibung zwischen
-Reetum und Nesborg reicht bis in die Gegenwart.
+Die preußische Kreisordnung fasst alles zum **Kreis Lundharde** zusammen. Kreisstadt wird **Reetum** — nicht Nesborg, weil Reetum Bahnanschluss und Hafen hat. Der Domhof bleibt zunächst außen vor und kommt erst **1937** zum Kreis; damit endet die territoriale Sonderstellung des Stifts. **Bistum und Stift bestehen bis heute fort** und verlieren nur ihre weltliche Herrschaft — die Solequellen und der Kurbetrieb gehen an die Stadt Nesborg, Dom und Kirchengut bleiben beim Stift. Die Zusammenfassung wird vielerorts als Zumutung empfunden; die Reibung zwischen Reetum und Nesborg reicht bis in die Gegenwart.
 
 ### 20. Jahrhundert
 
-Die beiden Weltkriege, **1945** die Aufnahme von Flüchtlingen und Vertriebenen.
-Die **Sturmflut von 1962** bricht die Deiche bei Norderhavn und auf Bakenoog. Der
-**Schneewinter 1978/79** schneidet das Lehner Bergland tagelang ab. In den
-siebziger Jahren Bahnstilllegungen und die Gebietsreform, die die heutigen
-Gemeindegrenzen bringt und aus **Holtum** und **Osterlund** eigenständige
-Gemeinden macht.
+Die beiden Weltkriege, **1945** die Aufnahme von Flüchtlingen und Vertriebenen. Die **Sturmflut von 1962** bricht die Deiche bei Norderhavn und auf Bakenoog. Der **Schneewinter 1978/79** schneidet das Lehner Bergland tagelang ab. In den siebziger Jahren Bahnstilllegungen und die Gebietsreform, die die heutigen Gemeindegrenzen bringt und aus **Holtum** und **Osterlund** eigenständige Gemeinden macht.
 
 ### Gegenwart
 
-Orkan **Kyrill 2007** mit schweren Schäden im Großen Buchenwald, danach
-Wiederaufforstung. Windkraft auf der Geest, Tourismus an Küste und See, die
-autofreie Insel Bakenoog, Fährverkehr nach Skandinavien ab Norderhavn und der
-Ausbau des Wissenschaftshafens in Reetum.
+Orkan **Kyrill 2007** mit schweren Schäden im Großen Buchenwald, danach Wiederaufforstung. Windkraft auf der Geest, Tourismus an Küste und See, die autofreie Insel Bakenoog, Fährverkehr nach Skandinavien ab Norderhavn und der Ausbau des Wissenschaftshafens in Reetum.

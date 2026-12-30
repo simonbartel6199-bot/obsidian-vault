@@ -1,0 +1,32 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: LU-P-00066
+welt: "[[Lundharde]]"
+aliases: ["LU-P-00066"]
+alter: 43
+viertel: []
+organisation: ["[[Feuerwehr Bakendorp]]"]
+rolle: "Küstenpflege"
+ort: ["[[Bakendorp]]"]
+ort_art: "Organisation"
+quelle: ["Buch_der_Kreiswehren"]
+tags: [lundharde, stichwort, person, entwurf]
+---
+# Beate Lembke
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+43 Jahre · Küstenpflege · Feuerwehr Bakendorp
+
+## Stichworte
+- Beate Lembke (43), Küstenpflege
+
+## Verbunden mit
+- [[Feuerwehr Bakendorp]]
+
+## Fundstellen
+- [[Buch_der_Kreiswehren#Harter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Buch_der_Kreiswehren#Die Fachberater]]

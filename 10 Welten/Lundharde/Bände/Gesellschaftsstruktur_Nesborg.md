@@ -3,8 +3,7 @@ dokumentart: kanon
 ---
 # Gesellschaftsstruktur Nesborgs
 
-Ausgelagertes Buch zum *Stadtbuch Nesborg*. Die Kapitel X und XI des Stadtbuchs
-fassen später zusammen, was hier entsteht.
+Ausgelagertes Buch zum *Stadtbuch Nesborg*. Die Kapitel X und XI des Stadtbuchs fassen später zusammen, was hier entsteht.
 
 ---
 
@@ -21,14 +20,11 @@ fassen später zusammen, was hier entsteht.
 | außerhalb | — | 700 | — | Höfe in der Geest |
 | **Summe** | | **30.000** | | |
 
-Die Flächen sind die Blockflächen aus dem Stadtplan; Straßen sind nicht enthalten.
-Die Ortslage misst insgesamt 7,50 km².
+Die Flächen sind die Blockflächen aus dem Stadtplan; Straßen sind nicht enthalten. Die Ortslage misst insgesamt 7,50 km².
 
 ### Altersaufbau
 
-Median **42 Jahre** — drei Jahre älter als Reetum. Der Grund ist strukturell: **keine
-Hochschule, keine Oberstufe.** Wer sechzehn ist, fährt zum Lernen nach Reetum, und wer
-achtzehn ist, bleibt oft gleich dort.
+Median **42 Jahre** — drei Jahre älter als Reetum. Der Grund ist strukturell: **keine Hochschule, keine Oberstufe.** Wer sechzehn ist, fährt zum Lernen nach Reetum, und wer achtzehn ist, bleibt oft gleich dort.
 
 | Altersgruppe | Anteil | Personen |
 |---|---|---|
@@ -37,8 +33,7 @@ achtzehn ist, bleibt oft gleich dort.
 | 30 bis 64 | 47 % | 14.100 |
 | 65 und älter | 27 % | 8.100 |
 
-Der Anteil der über 65-Jährigen ist der **höchste im Kreis** — verstärkt durch Zuzug
-in eine Kurstadt.
+Der Anteil der über 65-Jährigen ist der **höchste im Kreis** — verstärkt durch Zuzug in eine Kurstadt.
 
 | Viertel | Median |
 |---|---|
@@ -62,18 +57,14 @@ Rund **14.600 Haushalte**, Durchschnittsgröße **2,05 Personen**.
 
 Rund **14.000 Erwerbstätige**, aber nur **12.600 Arbeitsplätze** in der Stadt.
 
-- **3.200 Auspendler** — vor allem nach Reetum ins Klinikum und in die Verwaltung
-  sowie nach Norderhavn ins Gewerbegebiet
+- **3.200 Auspendler** — vor allem nach Reetum ins Klinikum und in die Verwaltung sowie nach Norderhavn ins Gewerbegebiet
 - **1.800 Einpendler**
 
-**Nesborg ist Auspendlerstadt** — das Gegenteil von Reetum. Das folgt daraus, dass die
-großen Arbeitgeber des Kreises in Reetum sitzen.
+**Nesborg ist Auspendlerstadt** — das Gegenteil von Reetum. Das folgt daraus, dass die großen Arbeitgeber des Kreises in Reetum sitzen.
 
 ### Der Kurbetrieb
 
-Rund **180.000 Übernachtungen im Jahr**, im Sommer bis zu **3.000 Gäste gleichzeitig**
-— ein Zehntel der Einwohnerzahl. Die Stadt versorgt damit faktisch zwei
-Bevölkerungen.
+Rund **180.000 Übernachtungen im Jahr**, im Sommer bis zu **3.000 Gäste gleichzeitig** — ein Zehntel der Einwohnerzahl. Die Stadt versorgt damit faktisch zwei Bevölkerungen.
 
 ---
 
@@ -81,64 +72,41 @@ Bevölkerungen.
 
 ### Domhalbinsel
 
-Die Häuser gehören fast alle denen, die darin wohnen. Zwei Gruppen leben nebeneinander:
-Familien, die seit Generationen hier sind, und Zugezogene, die es sich leisten konnten.
-Dazwischen gibt es wenig. Wenn ein Haus frei wird, ist es meist ein Erbfall, und der
-Preis liegt über allem anderen in der Stadt.
+Die Häuser gehören fast alle denen, die darin wohnen. Zwei Gruppen leben nebeneinander: Familien, die seit Generationen hier sind, und Zugezogene, die es sich leisten konnten. Dazwischen gibt es wenig. Wenn ein Haus frei wird, ist es meist ein Erbfall, und der Preis liegt über allem anderen in der Stadt.
 
-Median 52 Jahre, die älteste Bevölkerung Nesborgs, aber keine reine Rentnersiedlung —
-die Enkelgeneration kommt zurück, wenn ein Haus frei wird. In den Höfen stehen
-Kinderfahrräder neben Rollatoren.
+Median 52 Jahre, die älteste Bevölkerung Nesborgs, aber keine reine Rentnersiedlung — die Enkelgeneration kommt zurück, wenn ein Haus frei wird. In den Höfen stehen Kinderfahrräder neben Rollatoren.
 
-**Die Besonderheit:** Man wohnt in einem Viertel, durch das täglich Fremde gehen. An
-Sonntagen ist auf der Halbinsel mehr los als werktags. Die meisten haben sich daran
-gewöhnt; einige grüßen Fremde grundsätzlich, andere grundsätzlich nicht.
+**Die Besonderheit:** Man wohnt in einem Viertel, durch das täglich Fremde gehen. An Sonntagen ist auf der Halbinsel mehr los als werktags. Die meisten haben sich daran gewöhnt; einige grüßen Fremde grundsätzlich, andere grundsätzlich nicht.
 
 ### Marktviertel
 
-Das gemischteste Viertel. Wohnungen über Läden und Büros, viele davon klein — daher
-die niedrigste Haushaltsgröße der Stadt. Wer hier wohnt, hat es zu allem nah und zu
-nichts Ruhe.
+Das gemischteste Viertel. Wohnungen über Läden und Büros, viele davon klein — daher die niedrigste Haushaltsgröße der Stadt. Wer hier wohnt, hat es zu allem nah und zu nichts Ruhe.
 
-Rings um Bahnhof und Kurpark eine eigene Schicht: Beschäftigte des Kurbetriebs, der
-Gastronomie und der Hotels, viele in Untermiete oder Personalwohnungen. Im Sommer sind
-es mehr als im Winter.
+Rings um Bahnhof und Kurpark eine eigene Schicht: Beschäftigte des Kurbetriebs, der Gastronomie und der Hotels, viele in Untermiete oder Personalwohnungen. Im Sommer sind es mehr als im Winter.
 
-Der Rest ist Verwaltung, Handel und Handwerk mit Wohnung darüber — die klassische
-Mischung einer Innenstadt.
+Der Rest ist Verwaltung, Handel und Handwerk mit Wohnung darüber — die klassische Mischung einer Innenstadt.
 
 ### Sandviertel
 
-Das Viertel der Familien. Dichte Zeilen, wenig Gewerbe, kein Durchgangsverkehr. Wer
-hier einzieht, bleibt zehn bis zwanzig Jahre; wer auszieht, geht meist ins größere Haus
-oder aus der Stadt.
+Das Viertel der Familien. Dichte Zeilen, wenig Gewerbe, kein Durchgangsverkehr. Wer hier einzieht, bleibt zehn bis zwanzig Jahre; wer auszieht, geht meist ins größere Haus oder aus der Stadt.
 
-Die Wohnungen sind größer als im Marktviertel und günstiger als auf der Halbinsel — das
-erklärt die höchste Haushaltsgröße der Stadt bei mittlerem Altersschnitt.
+Die Wohnungen sind größer als im Marktviertel und günstiger als auf der Halbinsel — das erklärt die höchste Haushaltsgröße der Stadt bei mittlerem Altersschnitt.
 
-**Am Sande ist das Wohnzimmer des Viertels.** Wer sich trifft, trifft sich dort, weil es
-sonst keinen offenen Raum gibt.
+**Am Sande ist das Wohnzimmer des Viertels.** Wer sich trifft, trifft sich dort, weil es sonst keinen offenen Raum gibt.
 
 ### Sülzviertel
 
-Handwerkerfamilien im eigenen Betrieb, dazu Mieter — hier sind die günstigsten
-Wohnungen der Stadt und der größte Anteil an Zugezogenen. Median 37 Jahre, die jüngste
-Bevölkerung Nesborgs.
+Handwerkerfamilien im eigenen Betrieb, dazu Mieter — hier sind die günstigsten Wohnungen der Stadt und der größte Anteil an Zugezogenen. Median 37 Jahre, die jüngste Bevölkerung Nesborgs.
 
-Viele wohnen dort, wo sie arbeiten: Werkstatt im Hof, Wohnung im Vorderhaus. Das hält
-Familien über Generationen am selben Ort — und macht es schwer, den Betrieb aufzugeben,
-weil daran das Haus hängt.
+Viele wohnen dort, wo sie arbeiten: Werkstatt im Hof, Wohnung im Vorderhaus. Das hält Familien über Generationen am selben Ort — und macht es schwer, den Betrieb aufzugeben, weil daran das Haus hängt.
 
-**Reibung:** Es ist das einzige Viertel, in dem gearbeitet und gewohnt zugleich wird,
-und beides stört sich gelegentlich. Beschwerden über Lärm kommen fast immer von
-Zugezogenen, die den Betrieb nebenan beim Einzug gesehen haben.
+**Reibung:** Es ist das einzige Viertel, in dem gearbeitet und gewohnt zugleich wird, und beides stört sich gelegentlich. Beschwerden über Lärm kommen fast immer von Zugezogenen, die den Betrieb nebenan beim Einzug gesehen haben.
 
 ---
 
 ## 3 · Wovon man lebt
 
-Nesborg hat **12.600 Arbeitsplätze** — 8.700 weniger als Reetum bei nur 10.000
-Einwohnern weniger.
+Nesborg hat **12.600 Arbeitsplätze** — 8.700 weniger als Reetum bei nur 10.000 Einwohnern weniger.
 
 ### Die größten Arbeitgeber
 
@@ -153,8 +121,7 @@ Einwohnern weniger.
 | MVZ | 60 |
 | **zusammen** | **rund 1.140** |
 
-**Kein einziger privater Betrieb kommt über hundert Beschäftigte.** Die größten Hotels
-am Kurpark haben je rund vierzig.
+**Kein einziger privater Betrieb kommt über hundert Beschäftigte.** Die größten Hotels am Kurpark haben je rund vierzig.
 
 ### Die Verteilung nach Bereichen
 
@@ -171,17 +138,11 @@ am Kurpark haben je rund vierzig.
 | Landwirtschaft und Fischerei | 2 % |
 | **Industrie** | **0 %** |
 
-**Der Unterschied zu Reetum liegt in zwei Zahlen.** Gastgewerbe und Kur machen hier 18
-Prozent aus statt 11 — das ist der Kurbetrieb. Und Handwerk und Bau kommen auf 20 statt
-15 Prozent, weil das Sülzviertel der einzige Teil des Kreises ist, in dem noch
-produziert wird.
+**Der Unterschied zu Reetum liegt in zwei Zahlen.** Gastgewerbe und Kur machen hier 18 Prozent aus statt 11 — das ist der Kurbetrieb. Und Handwerk und Bau kommen auf 20 statt 15 Prozent, weil das Sülzviertel der einzige Teil des Kreises ist, in dem noch produziert wird.
 
 ### Die Saison
 
-Von **Mai bis September** arbeiten rund **700 Menschen mehr** in der Stadt als im
-Winter: Gastronomie, Hotels, Läden, Kurbetrieb. Ein Teil davon sind Studierende aus
-Reetum, ein Teil Saisonkräfte von auswärts, die in Personalwohnungen im Marktviertel
-untergebracht sind.
+Von **Mai bis September** arbeiten rund **700 Menschen mehr** in der Stadt als im Winter: Gastronomie, Hotels, Läden, Kurbetrieb. Ein Teil davon sind Studierende aus Reetum, ein Teil Saisonkräfte von auswärts, die in Personalwohnungen im Marktviertel untergebracht sind.
 
 ---
 
@@ -199,16 +160,9 @@ Nesborg ist Bischofssitz; alle vier Kirchen sind katholisch.
 | keiner Gemeinde zugehörig | 11.500 | 38 % |
 | übrige | 600 | 2 % |
 
-**Die evangelische Gemeinde ist winzig** — 400 Menschen in einer Stadt von 30.000. Der
-Grund liegt in der Geschichte: Das Stift blieb katholisch, bis 1867 wurde hier keine
-evangelische Kirche gebaut, und danach war der Bedarf zu klein. Sie hat bis heute kein
-eigenes Gebäude, sondern einen **Gemeindesaal im Sülzviertel**; der Pastor kommt aus
-Reetum und hält jeden Sonntag Gottesdienst.
+**Die evangelische Gemeinde ist winzig** — 400 Menschen in einer Stadt von 30.000. Der Grund liegt in der Geschichte: Das Stift blieb katholisch, bis 1867 wurde hier keine evangelische Kirche gebaut, und danach war der Bedarf zu klein. Sie hat bis heute kein eigenes Gebäude, sondern einen **Gemeindesaal im Sülzviertel**; der Pastor kommt aus Reetum und hält jeden Sonntag Gottesdienst.
 
-**Die Freikirche ist größer als sie** — rund 500 Mitglieder, gegründet in den
-Siebzigern, seit 1989 in einer umgebauten Werkstatthalle im Sülzviertel.
-Sonntagsgottesdienst mit Band, Jugendarbeit, Hauskreise. Sie ist der einzige Ort in
-Nesborg, an dem Kirchenleben stattfindet, das nichts mit dem Dom zu tun hat.
+**Die Freikirche ist größer als sie** — rund 500 Mitglieder, gegründet in den Siebzigern, seit 1989 in einer umgebauten Werkstatthalle im Sülzviertel. Sonntagsgottesdienst mit Band, Jugendarbeit, Hauskreise. Sie ist der einzige Ort in Nesborg, an dem Kirchenleben stattfindet, das nichts mit dem Dom zu tun hat.
 
 ### Die Herkunft
 
@@ -225,12 +179,9 @@ Weniger über die Fähren als in Reetum, weil Nesborg keinen Fernverkehr hat.
 
 ### Die Zugezogenen aus dem Bundesgebiet
 
-Eine Gruppe, die es in Reetum so nicht gibt: rund **1.800 Zugezogene aus dem übrigen
-Bundesgebiet**, ein großer Teil davon ehemalige Kurgäste, die im Ruhestand ganz
-herzogen.
+Eine Gruppe, die es in Reetum so nicht gibt: rund **1.800 Zugezogene aus dem übrigen Bundesgebiet**, ein großer Teil davon ehemalige Kurgäste, die im Ruhestand ganz herzogen.
 
-Sie sind der Hauptgrund für den hohen Altersschnitt — und sie wohnen fast alle im
-Marktviertel oder auf der Halbinsel, selten im Sülzviertel.
+Sie sind der Hauptgrund für den hohen Altersschnitt — und sie wohnen fast alle im Marktviertel oder auf der Halbinsel, selten im Sülzviertel.
 
 ---
 
@@ -238,8 +189,7 @@ Marktviertel oder auf der Halbinsel, selten im Sülzviertel.
 
 ### Was es kostet
 
-Durchschnittsmiete **9,80 € je Quadratmeter**, spürbar unter Reetums 11,20. Die
-Spanne ist dafür größer:
+Durchschnittsmiete **9,80 € je Quadratmeter**, spürbar unter Reetums 11,20. Die Spanne ist dafür größer:
 
 | Viertel | Miete je m² |
 |---|---|
@@ -248,32 +198,21 @@ Spanne ist dafür größer:
 | Sandviertel | 9,10 € |
 | Sülzviertel | 7,60 € |
 
-**Die Halbinsel ist teurer als alles in Reetum**, das Sülzviertel günstiger als jedes
-Reetumer Viertel. Zwischen beiden liegt der Faktor zwei — innerhalb einer Stadt von
-zwei Kilometern Durchmesser.
+**Die Halbinsel ist teurer als alles in Reetum**, das Sülzviertel günstiger als jedes Reetumer Viertel. Zwischen beiden liegt der Faktor zwei — innerhalb einer Stadt von zwei Kilometern Durchmesser.
 
 ### Warum gebaut werden kann
 
-Anders als Reetum hat Nesborg Platz: östlich der Stadt liegt die Marsch, und die
-Gemeindefläche reicht weit. In den letzten zwanzig Jahren sind an der **Landstraße**
-rund **vierhundert Wohnungen** entstanden — neu, unauffällig und außerhalb der
-historischen Stadt. Genau deshalb wollen viele nicht dorthin.
+Anders als Reetum hat Nesborg Platz: östlich der Stadt liegt die Marsch, und die Gemeindefläche reicht weit. In den letzten zwanzig Jahren sind an der **Landstraße** rund **vierhundert Wohnungen** entstanden — neu, unauffällig und außerhalb der historischen Stadt. Genau deshalb wollen viele nicht dorthin.
 
 ### Was den Markt eng macht
 
-Rund **900 Wohnungen sind Ferienwohnungen**, gut sechs Prozent des Bestands. **Auf der
-Halbinsel liegt der Anteil bei einem Viertel.** Wer dort ein Haus erbt und nicht selbst
-einzieht, vermietet an Gäste — das bringt in acht Sommerwochen mehr als ein Jahr
-Dauermiete.
+Rund **900 Wohnungen sind Ferienwohnungen**, gut sechs Prozent des Bestands. **Auf der Halbinsel liegt der Anteil bei einem Viertel.** Wer dort ein Haus erbt und nicht selbst einzieht, vermietet an Gäste — das bringt in acht Sommerwochen mehr als ein Jahr Dauermiete.
 
 ### Der Zielkonflikt
 
-**Die Stadt lebt vom Kurbetrieb und leidet unter ihm.** Eine Beschränkung der
-Ferienvermietung wäre rechtlich möglich, träfe aber genau die Eigentümer, die den
-Erhalt der denkmalgeschützten Häuser bezahlen.
+**Die Stadt lebt vom Kurbetrieb und leidet unter ihm.** Eine Beschränkung der Ferienvermietung wäre rechtlich möglich, träfe aber genau die Eigentümer, die den Erhalt der denkmalgeschützten Häuser bezahlen.
 
-**Dr. Susanne Brandt-Lürssen** von der Denkmalpflege und **Ole Behrmann** vom
-Kurbetrieb stehen dabei ausnahmsweise auf derselben Seite.
+**Dr. Susanne Brandt-Lürssen** von der Denkmalpflege und **Ole Behrmann** vom Kurbetrieb stehen dabei ausnahmsweise auf derselben Seite.
 
 ---
 
@@ -281,28 +220,20 @@ Kurbetrieb stehen dabei ausnahmsweise auf derselben Seite.
 
 ### Wer geht
 
-Nach der **zehnten Klasse** fahren die Schüler nach Reetum, und viele bleiben dort —
-erst für die Oberstufe, dann für Ausbildung oder Studium. **Der Wegzug beginnt hier
-zwei Jahre früher als in Reetum.**
+Nach der **zehnten Klasse** fahren die Schüler nach Reetum, und viele bleiben dort — erst für die Oberstufe, dann für Ausbildung oder Studium. **Der Wegzug beginnt hier zwei Jahre früher als in Reetum.**
 
 ### Wer kommt
 
 Zwei Gruppen, und dazwischen kaum jemand:
 
-- **Beschäftigte** im Kurbetrieb und im Handwerk, meist jung, oft für eine Saison,
-  manche bleiben
-- **Ehemalige Kurgäste im Ruhestand**, meist über sechzig — rund 1.800 Zugezogene aus
-  dem übrigen Bundesgebiet
+- **Beschäftigte** im Kurbetrieb und im Handwerk, meist jung, oft für eine Saison, manche bleiben
+- **Ehemalige Kurgäste im Ruhestand**, meist über sechzig — rund 1.800 Zugezogene aus dem übrigen Bundesgebiet
 
 ### Wer zurückkommt
 
-Wenig, und wenn, dann **wegen eines Hauses**. Auf der Halbinsel funktioniert das über
-das Erbe, im Sülzviertel über den Betrieb — wer die Werkstatt übernimmt, übernimmt
-das Haus dazu.
+Wenig, und wenn, dann **wegen eines Hauses**. Auf der Halbinsel funktioniert das über das Erbe, im Sülzviertel über den Betrieb — wer die Werkstatt übernimmt, übernimmt das Haus dazu.
 
 ### Das Ergebnis
 
-Eine Bevölkerung mit einer **Lücke zwischen sechzehn und dreißig** und einem starken
-Zuwachs **ab sechzig**. Das ist die Alterspyramide, die den Median von 42 Jahren erklärt
-— und den höchsten Anteil über 65 im ganzen Kreis.
+Eine Bevölkerung mit einer **Lücke zwischen sechzehn und dreißig** und einem starken Zuwachs **ab sechzig**. Das ist die Alterspyramide, die den Median von 42 Jahren erklärt — und den höchsten Anteil über 65 im ganzen Kreis.
 

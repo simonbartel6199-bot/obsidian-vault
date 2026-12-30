@@ -3,13 +3,9 @@ dokumentart: kanon
 ---
 # Fuhrparkdokument der Lundharde
 
-Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr,
-Rettungsdienst, THW, Kreis- und Bundespolizei. Reines Nachschlagewerk: Teil A für
-die schnelle Zahl nach Fahrzeugtyp, Teil B für den genauen Standort. Beladung und
-Sonderausstattung stehen in den Quellkapiteln, hier nicht wiederholt.
+Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettungsdienst, THW, Kreis- und Bundespolizei. Reines Nachschlagewerk: Teil A für die schnelle Zahl nach Fahrzeugtyp, Teil B für den genauen Standort. Beladung und Sonderausstattung stehen in den Quellkapiteln, hier nicht wiederholt.
 
-**Ziviler ÖPNV (Busse, Züge, Fähren) steht separat im**
-*Fuhrpark ÖPNV der Lundharde*.
+**Ziviler ÖPNV (Busse, Züge, Fähren) steht separat im** *Fuhrpark ÖPNV der Lundharde*.
 
 ---
 
@@ -35,12 +31,8 @@ Sonderausstattung stehen in den Quellkapiteln, hier nicht wiederholt.
 
 **Nicht mitgezählt:**
 
-- **Der Bundespolizei-Hubschrauber** (Eurocopter EC 155-B) — fliegt bei Bedarf ein,
-  ist nirgends im Kreis stationiert.
-- **Die sechzehn Abrollbehälter der Feuerwache Reetum** (1/AB-01 bis 1/AB-16) — sie
-  haben kein eigenes Fahrgestell und fahren nur auf einem der drei Wechsellader. In
-  der Wetterhalle im Hof abgestellt, Einzelaufzählung im
-  [[Wachbuch_Feuerwache_Reetum|Wachbuch Feuerwache Reetum]] und im [[Feuerwehrbuch_Reetum|Feuerwehrbuch Reetum]].
+- **Der Bundespolizei-Hubschrauber** (Eurocopter EC 155-B) — fliegt bei Bedarf ein, ist nirgends im Kreis stationiert.
+- **Die sechzehn Abrollbehälter der Feuerwache Reetum** (1/AB-01 bis 1/AB-16) — sie haben kein eigenes Fahrgestell und fahren nur auf einem der drei Wechsellader. In der Wetterhalle im Hof abgestellt, Einzelaufzählung im [[Wachbuch_Feuerwache_Reetum|Wachbuch Feuerwache Reetum]] und im [[Feuerwehrbuch_Reetum|Feuerwehrbuch Reetum]].
 
 ---
 
@@ -190,8 +182,7 @@ Sonderausstattung stehen in den Quellkapiteln, hier nicht wiederholt.
 
 ### THW-Kreisverband
 
-*Verweis: Katastrophenschutzbuch der Lundharde, Kapitel 04 — alle 20 Fahrzeuge an
-einem Standort, südlich Reetum*
+*Verweis: Katastrophenschutzbuch der Lundharde, Kapitel 04 — alle 20 Fahrzeuge an einem Standort, südlich Reetum*
 
 | Kennung | Typ | Baujahr |
 |---|---|---|

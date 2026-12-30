@@ -29,17 +29,44 @@ tags: [welt, lundharde]
 - **Themen:** [[Bildende_Kunst_der_Lundharde|Bildende Kunst der Lundharde]] · [[Fuhrpark_OEPNV_der_Lundharde|Fuhrpark OEPNV der Lundharde]] · [[Gemeindebuch_der_Lundharde|Gemeindebuch der Lundharde]] · [[Gesundheits_und_Sozialwesen_der_Lundharde|Gesundheits und Sozialwesen der Lundharde]] · [[Lokalmedien_der_Lundharde|Lokalmedien der Lundharde]] · [[Musikszene_der_Lundharde|Musikszene der Lundharde]] · [[OEPNV_der_Lundharde|OEPNV der Lundharde]] · [[Schulsystem_der_Lundharde|Schulsystem der Lundharde]] · [[Vereinsbuch_der_Lundharde|Vereinsbuch der Lundharde]] · [[Walls_of_Seven|Walls of Seven]] · [[Wirtschaft_der_Lundharde|Wirtschaft der Lundharde]]
 
 ## Hauptfiguren (leere Entwürfe)
-- [[Fuhrpark_Hauptfiguren_Lundharde|Fuhrpark Hauptfiguren Lundharde]] · [[Hausbuch_Hauptfigur_1_Lundharde|Hausbuch Hauptfigur 1 Lundharde]] · [[Kleiderschrank_Hauptfigur_1_Lundharde|Kleiderschrank Hauptfigur 1 Lundharde]] · [[Kurzprofile_Umfeld_Hauptfigur_1_Lundharde|Kurzprofile Umfeld Hauptfigur 1 Lundharde]] · [[Nachrichtenprotokoll_Lundharde|Nachrichtenprotokoll Lundharde]] · [[Persoenliche_Terminkalender_Lundharde|Persoenliche Terminkalender Lundharde]] · [[Privates_Netz_Lundharde|Privates Netz Lundharde]] · [[Stimmenbuch_Lundharde|Stimmenbuch Lundharde]] · [[Vollprofil_Hauptfigur_1_Lundharde|Vollprofil Hauptfigur 1 Lundharde]]
+- [[Fuhrpark_Hauptfiguren_Lundharde|Fuhrpark Hauptfiguren]] · [[Hausbuch_Hauptfigur_1_Lundharde|Hausbuch Hauptfigur 1]] · [[Kurzprofile_Umfeld_Hauptfigur_1_Lundharde|Kurzprofile Umfeld Hauptfigur 1]] · [[Vollprofil_Hauptfigur_1_Lundharde|Vollprofil Hauptfigur 1]] · [[Kleiderschrank_Hauptfigur_1_Lundharde|Kleiderschrank Hauptfigur 1]]
 
 ## Erzählgrundlagen
-- [[Leitfaden_Storytelling_der_Lundharde|Leitfaden Storytelling der Lundharde]]
+- **Regeln:** [[Regeln_Storytelling_Lundharde|Regeln Storytelling]] · [[Dialogregeln_Lundharde|Dialogregeln]] · [[Leitfaden_Storytelling_der_Lundharde|Leitfaden Storytelling]] · [[Kurzanleitung_Werkzeuge_Erzaehlen_Lundharde|Kurzanleitung Werkzeuge]]
+- **Entwürfe und Übersichten:** [[Chronik_Lundharde|Chronik]] · [[Einsatzchronik_Lundharde|Einsatzchronik]] · [[Nachrichtenprotokoll_Lundharde|Nachrichtenprotokoll]] · [[Oertliche_Netze_Lundharde|Örtliche Netze]] · [[Organisationsbaende_Lundharde|Organisationsbände]] · [[Persoenliche_Terminkalender_Lundharde|Persönliche Terminkalender]] · [[Privates_Netz_Lundharde|Privates Netz]] · [[Privates_Netz_Lundharde_Umfeld|Privates Netz Umfeld]] · [[Projektblatt_Dialog_Lundharde|Projektblatt Dialog]] · [[Projektblatt_Storytelling_Lundharde|Projektblatt Storytelling]] · [[Running_Gags_Lundharde|Running Gags]] · [[Sportchronik_Lundharde|Sportchronik]] · [[Stimmenbuch_Lundharde|Stimmenbuch]] · [[Tagesblatt_Lundharde|Tagesblatt]] · [[Terminkalender_Lundharde|Terminkalender]] · [[Vollprofile_Lundharde|Vollprofile]] · [[Wetterchronik_Lundharde|Wetterchronik]] · [[Wochenraster_Lundharde|Wochenraster]]
+
+## Werkzeuge
+- [[10 Welten/Lundharde/Werkzeuge/README.md|Werkzeuge der Lundharde]]
 
 ## Arbeitsdokumente
 - [[Leitfaden_Anpassung_Landkreis|Leitfaden Anpassung Landkreis]] · [[Offene_Punkte_Lundharde|Offene Punkte Lundharde]] · [[Sammelliste_Gebaeude_Kreis|Sammelliste Gebaeude Kreis]] · [[Sammelliste_Gebaeude_Nesborg|Sammelliste Gebaeude Nesborg]] · [[Sammelliste_Gebaeude_Reetum|Sammelliste Gebaeude Reetum]] · [[Sammelliste_Jahrbuch|Sammelliste Jahrbuch]]
 
 ## Pläne
+*Jede Zeichnung hat ihr Python-Skript neben sich.*
 - **Dom:** [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_1_Westbau.svg|Dom Detail 1 Westbau]] · [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_2_Mittelschiff.svg|Dom Detail 2 Mittelschiff]] · [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_3_Seitenschiffe.svg|Dom Detail 3 Seitenschiffe]] · [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_4_Querschiff_Vierung.svg|Dom Detail 4 Querschiff Vierung]] · [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_5_Chor.svg|Dom Detail 5 Chor]] · [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_6_Chorumgang.svg|Dom Detail 6 Chorumgang]] · [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_7_Krypta.svg|Dom Detail 7 Krypta]] · [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_8_Kreuzgang.svg|Dom Detail 8 Kreuzgang]] · [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_9_Sakristei_Domschatz.svg|Dom Detail 9 Sakristei Domschatz]] · [[10 Welten/Lundharde/Plaene/Dom/Dom_St_Petri_Grundriss.svg|Dom St Petri Grundriss]]
 - **Feuerwehr:** [[10 Welten/Lundharde/Plaene/Feuerwehr/Fahrzeugdesign_Nesborg.svg|Fahrzeugdesign Nesborg]] · [[10 Welten/Lundharde/Plaene/Feuerwehr/Fahrzeugdesign_Reetum.svg|Fahrzeugdesign Reetum]] · [[10 Welten/Lundharde/Plaene/Feuerwehr/Fahrzeugdesign_Rettungsdienst.svg|Fahrzeugdesign Rettungsdienst]] · [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Nesborg_Gruendrisse.svg|Feuerwache Nesborg Gruendrisse]] · [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Nesborg_Lageplan.svg|Feuerwache Nesborg Lageplan]] · [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Reetum_Grundrisse.svg|Feuerwache Reetum Grundrisse]] · [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Reetum_Halle2_Wetterhalle.svg|Feuerwache Reetum Halle2 Wetterhalle]] · [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Reetum_Lageplan.svg|Feuerwache Reetum Lageplan]] · [[10 Welten/Lundharde/Plaene/Feuerwehr/Kreisdesign_Dorfwehren.svg|Kreisdesign Dorfwehren]]
 - **Orte:** [[10 Welten/Lundharde/Plaene/Orte/Camping_Kueste_Plan.svg|Camping Kueste Plan]] · [[10 Welten/Lundharde/Plaene/Orte/Camping_See_Plan.svg|Camping See Plan]] · [[10 Welten/Lundharde/Plaene/Orte/Fischerwerder_Inselplan.svg|Fischerwerder Inselplan]] · [[10 Welten/Lundharde/Plaene/Orte/Frederikskoog_Ortsplan.svg|Frederikskoog Ortsplan]] · [[10 Welten/Lundharde/Plaene/Orte/Holtum_Ortsplan.svg|Holtum Ortsplan]] · [[10 Welten/Lundharde/Plaene/Orte/KleinerHafen_Plan.svg|KleinerHafen Plan]] · [[10 Welten/Lundharde/Plaene/Orte/Landschaftskarte.svg|Landschaftskarte]] · [[10 Welten/Lundharde/Plaene/Orte/Langby_Ortsplan.svg|Langby Ortsplan]] · [[10 Welten/Lundharde/Plaene/Orte/Nesborg_Stadtplan.svg|Nesborg Stadtplan]] · [[10 Welten/Lundharde/Plaene/Orte/Norderhavn_Hafenplan.svg|Norderhavn Hafenplan]] · [[10 Welten/Lundharde/Plaene/Orte/Osterlund_Ortsplan.svg|Osterlund Ortsplan]] · [[10 Welten/Lundharde/Plaene/Orte/Ostseeinsel_Inselplan.svg|Ostseeinsel Inselplan]] · [[10 Welten/Lundharde/Plaene/Orte/Reetum_Stadtplan.svg|Reetum Stadtplan]] · [[10 Welten/Lundharde/Plaene/Orte/Sandhoern_Ortsplan.svg|Sandhoern Ortsplan]]
 - **Schloss:** [[10 Welten/Lundharde/Plaene/Schloss/Schlosswerder_Inselplan.svg|Schlosswerder Inselplan]] · [[10 Welten/Lundharde/Plaene/Schloss/Schlosswerder_Stockwerke.svg|Schlosswerder Stockwerke]]
 - **Wappen:** [[10 Welten/Lundharde/Plaene/Wappen/Kreiswappen_Lundharde.svg|Kreiswappen Lundharde]] · [[10 Welten/Lundharde/Plaene/Wappen/Nesborg_Wappen.svg|Nesborg Wappen]] · [[10 Welten/Lundharde/Plaene/Wappen/Reetum_Wappen.svg|Reetum Wappen]] · [[10 Welten/Lundharde/Plaene/Wappen/Wappen_von_Ehrenfeld.svg|Wappen von Ehrenfeld]]
+
+<!-- erzeugt: hub_notiz.py -->
+## Stichwortnotizen
+
+*Aus den Bänden erzeugt (`Werkzeuge/alle_notizen.sh`). Maßgeblich sind die Bände.*
+
+| Bereich | Notizen |
+|---|---|
+| Bauwerke | 150 |
+| Ereignisse | 14 |
+| Feste und Termine | 104 |
+| Höfe | 20 |
+| Natur und Landschaft | 20 |
+| Organisationen | 29 |
+| Orte | 19 |
+| Personen | 1035 |
+| Sagen | 7 |
+| Straßen und Plätze | 79 |
+| Vereine | 41 |
+
+Tabellen: [[Personen Lundharde.base]] · [[Bauwerke Lundharde.base]] · [[Feste Lundharde.base]] · [[Vereine Lundharde.base]]
+<!-- Ende erzeugt -->

@@ -3,12 +3,9 @@ dokumentart: kanon
 ---
 # Beziehungsnetz Nesborgs
 
-Ausgelagertes Buch zum *Stadtbuch Nesborg*. Führt zusammen, was in den Abschnitten
-des *Buchs der Menschen* als leise Verbindung steht, und ergänzt die Linien zwischen
-den Vierteln.
+Ausgelagertes Buch zum *Stadtbuch Nesborg*. Führt zusammen, was in den Abschnitten des *Buchs der Menschen* als leise Verbindung steht, und ergänzt die Linien zwischen den Vierteln.
 
-> **Nach dem Leitfaden für Beziehungsnetzwerke:** Keine dramatischen Konflikte,
-> sondern der Alltag — wer kauft bei wem, wer grüßt wen, wer weiß etwas über wen.
+> **Nach dem Leitfaden für Beziehungsnetzwerke:** Keine dramatischen Konflikte, sondern der Alltag — wer kauft bei wem, wer grüßt wen, wer weiß etwas über wen.
 > Verbindungen ohne Erzählwert werden weggelassen.
 
 ---
@@ -95,26 +92,14 @@ den Vierteln.
 
 ## Sechs Konstellationen
 
-**Die Dombauhütte.** Ohlrich holt Kalnins, Kalnins arbeitet neben Vollrath, Schuback
-malt, was sie fertig haben, Steenbock baut die Fenster, Nickelsen die Beschläge.
-Sechs Menschen aus zwei Vierteln an einem Bau, die sich nie alle gleichzeitig sehen.
+**Die Dombauhütte.** Ohlrich holt Kalnins, Kalnins arbeitet neben Vollrath, Schuback malt, was sie fertig haben, Steenbock baut die Fenster, Nickelsen die Beschläge. Sechs Menschen aus zwei Vierteln an einem Bau, die sich nie alle gleichzeitig sehen.
 
-**Die zwei Bevölkerungen.** Osmans Wartezimmer, Yildiz' Café im Januar und im Juli,
-Hagens Becken, Lundgreens Frühstück — überall sitzen Gäste und Einheimische
-nebeneinander, und fast nirgends reden sie miteinander.
+**Die zwei Bevölkerungen.** Osmans Wartezimmer, Yildiz' Café im Januar und im Juli, Hagens Becken, Lundgreens Frühstück — überall sitzen Gäste und Einheimische nebeneinander, und fast nirgends reden sie miteinander.
 
-**Die Rückkehrer.** Mehrens und Tychsen von der Halbinsel, Britt Andresen aus dem
-Bootsbau in die Buchhandlung, Bjarne Focken, der noch nicht weiß, ob er bleibt. Wer
-zurückkommt, kommt wegen eines Hauses oder eines Betriebs.
+**Die Rückkehrer.** Mehrens und Tychsen von der Halbinsel, Britt Andresen aus dem Bootsbau in die Buchhandlung, Bjarne Focken, der noch nicht weiß, ob er bleibt. Wer zurückkommt, kommt wegen eines Hauses oder eines Betriebs.
 
-**Die Geblieben-Gekommenen.** Kaminski nach dem dritten Kuraufenthalt, Christel
-Timmermann seit 1979 jeden Mai, Dalgaard über die Fähre, Kramer wegen der Miete und
-der Gemeinde. Vier verschiedene Gründe, in Nesborg zu landen.
+**Die Geblieben-Gekommenen.** Kaminski nach dem dritten Kuraufenthalt, Christel Timmermann seit 1979 jeden Mai, Dalgaard über die Fähre, Kramer wegen der Miete und der Gemeinde. Vier verschiedene Gründe, in Nesborg zu landen.
 
-**Die Balten.** Kalnins in der Dombauhütte, Liis im Stift, Zarins als Elektriker,
-Vaher auf den Baustellen des Kreises. Zwei Generationen, dieselbe Herkunft, kaum
-Berührung untereinander.
+**Die Balten.** Kalnins in der Dombauhütte, Liis im Stift, Zarins als Elektriker, Vaher auf den Baustellen des Kreises. Zwei Generationen, dieselbe Herkunft, kaum Berührung untereinander.
 
-**Die Versorgungskette der Halbinsel.** Sörensen hält den Laden, den die Stadt stützt.
-Brar kauft dort, Mehrens und Tychsen auch, obwohl es teurer ist. Vogt im Sandviertel
-läuft eine Stunde zum Markt, weil sie auf der falschen Seite des Kanals wohnt.
+**Die Versorgungskette der Halbinsel.** Sörensen hält den Laden, den die Stadt stützt. Brar kauft dort, Mehrens und Tychsen auch, obwohl es teurer ist. Vogt im Sandviertel läuft eine Stunde zum Markt, weil sie auf der falschen Seite des Kanals wohnt.

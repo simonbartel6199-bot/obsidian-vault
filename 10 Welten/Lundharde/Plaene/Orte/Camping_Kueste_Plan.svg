@@ -192,8 +192,8 @@
 <circle cx="759.9" cy="570.3" r="4.0" fill="#5f8442" stroke="#3f5c2c" stroke-width="0.8"/>
 <path d="M386.0,820.0 L423.2,733.2 L454.2,671.2 L463.5,634.0" fill="none" stroke="#a89a78" stroke-width="14" stroke-linecap="round"/>
 <path d="M386.0,820.0 L423.2,733.2 L454.2,671.2 L463.5,634.0" fill="none" stroke="#d8d2c0" stroke-width="10" stroke-linecap="round"/>
-<text x="-240" y="-210" font-family="Helvetica,Arial,sans-serif" font-size="28" font-weight="bold" fill="#2a2622">Campingplatz an der K&#252;ste</text>
-<text x="-240" y="-182" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#5a5346">1.390 &#215; 810 m &#183; an der Nordk&#252;ste hinter dem Sandstrand, zwei Kilometer westlich von Norderhavn</text>
+<text x="-240" y="-210" font-family="Helvetica,Arial,sans-serif" font-size="28" font-weight="bold" fill="#2a2622">Campingplatz an der Küste</text>
+<text x="-240" y="-182" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#5a5346">1.390 × 810 m · an der Nordküste hinter dem Sandstrand, zwei Kilometer westlich von Norderhavn</text>
 <text x="634.0" y="69.8" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="none" stroke="#f4f1ea" stroke-width="4">Offene See</text>
 <text x="634.0" y="69.8" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#cfe0ee">Offene See</text>
 <text x="634.0" y="162.8" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="none" stroke="#f4f1ea" stroke-width="4">Sandstrand</text>
@@ -247,16 +247,16 @@
 <text x="324.0" y="782.8" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="none" stroke="#f4f1ea" stroke-width="4">Zufahrt von der B 1</text>
 <text x="324.0" y="782.8" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#2a2622">Zufahrt von der B 1</text>
 <g transform="translate(1100,1000)">
-<rect x="-20" y="-32" width="252" height="80" rx="6" fill="#f4f1ea" fill-opacity="0.93" stroke="#a89a78"/>
-<text x="0" y="-14" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#6a625a" letter-spacing="1.2">MASSSTAB</text>
-<rect x="0" y="0" width="124.0" height="9" fill="#2a2622"/>
-<rect x="124.0" y="0" width="124.0" height="9" fill="#f4f1ea" stroke="#2a2622"/>
-<text x="0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">0</text>
-<text x="112.0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">200</text>
-<text x="224.0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">400 m</text>
+  <rect x="-20" y="-32" width="252" height="80" rx="6" fill="#f4f1ea" fill-opacity="0.93" stroke="#a89a78"/>
+  <text x="0" y="-14" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#6a625a" letter-spacing="1.2">MASSSTAB</text>
+  <rect x="0" y="0" width="124.0" height="9" fill="#2a2622"/>
+  <rect x="124.0" y="0" width="124.0" height="9" fill="#f4f1ea" stroke="#2a2622"/>
+  <text x="0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">0</text>
+  <text x="112.0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">200</text>
+  <text x="224.0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">400 m</text>
 </g>
 <g transform="translate(1380,-160)">
-<path d="M0,-34 L11,10 L0,2 L-11,10 Z" fill="#f4f1ea" stroke="#2a2622" stroke-width="1.5"/>
-<text x="0" y="32" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#2a2622">N</text>
+  <path d="M0,-34 L11,10 L0,2 L-11,10 Z" fill="#f4f1ea" stroke="#2a2622" stroke-width="1.5"/>
+  <text x="0" y="32" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#2a2622">N</text>
 </g>
 </svg>

@@ -1,0 +1,28 @@
+---
+typ: bauwerk
+dokumentart: abgeleitet
+welt: "[[Lundharde]]"
+aliases: ["K-20", "Kreuzfahrtkai"]
+liegt_in: "[[Norderhavn]]"
+nummer: K-20
+stufe: "B"
+zeit: "späteres 20. Jahrhundert"
+stil: "Hafen-Zweckbau, Terminal"
+quelle: ["Gebaeudefuehrer_der_Lundharde"]
+tags: [lundharde, stichwort, bauwerk, entwurf]
+---
+# Kreuzfahrtkai (Norderhavn)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Baujahr: späteres 20. Jahrhundert · Stil: Hafen-Zweckbau, Terminal · Standort: Nordkante des Hafens, Norderhavn
+
+## Stichworte
+- Ein Liegeplatz mit eigenem Terminalgebäude, getrennt vom Fähranleger
+
+## Verbunden mit
+- [[Norderhavn]]
+
+## Fundstellen
+- [[Gebaeudefuehrer_der_Lundharde#K-20 · Kreuzfahrtkai · B]]

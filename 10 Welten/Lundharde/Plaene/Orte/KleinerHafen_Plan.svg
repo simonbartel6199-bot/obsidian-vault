@@ -127,8 +127,8 @@
 <path d="M697.0,230.5 L720.0,495.0 L714.2,690.5 L702.8,863.0" fill="none" stroke="#cfcabc" stroke-width="9" stroke-linecap="round"/>
 <path d="M758.7,776.8 L790.9,776.8 L787.8,863.0 L755.6,863.0 Z" fill="#8f8878" stroke="#6a6252" stroke-width="1.8"/>
 <text x="-340" y="-70" font-family="Helvetica,Arial,sans-serif" font-size="28" font-weight="bold" fill="#f4f1ea">Kleiner Hafen</text>
-<text x="-340" y="-42" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#cfe0ee">Binnenhafen an der Lehne, an der Nordostecke von Frederikskoog &#183; 450 &#215; 720 m</text>
-<text x="-340" y="-20" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#cfe0ee">Keine Hafenbecken, nur eine durchgehende Kaimauer &#183; Binnenschiffe d&#252;rfen bis hierher, nicht auf den See</text>
+<text x="-340" y="-42" font-family="Helvetica,Arial,sans-serif" font-size="14" fill="#cfe0ee">Binnenhafen an der Lehne, an der Nordostecke von Frederikskoog · 450 × 720 m</text>
+<text x="-340" y="-20" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#cfe0ee">Keine Hafenbecken, nur eine durchgehende Kaimauer · Binnenschiffe dürfen bis hierher, nicht auf den See</text>
 <text x="1134.0" y="311.0" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="none" stroke="#f4f1ea" stroke-width="4">Die Lehne</text>
 <text x="1134.0" y="311.0" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#cfe0ee">Die Lehne</text>
 <text x="-119.5" y="794.0" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="none" stroke="#f4f1ea" stroke-width="4">Frederikskoog</text>
@@ -188,16 +188,16 @@
 <text x="145.0" y="1024.0" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="none" stroke="#f4f1ea" stroke-width="4">Zufahrt aus Frederikskoog</text>
 <text x="145.0" y="1024.0" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#2a2622">Zufahrt aus Frederikskoog</text>
 <g transform="translate(880,1000)">
-<rect x="-20" y="-32" width="252" height="80" rx="6" fill="#f4f1ea" fill-opacity="0.93" stroke="#a89a78"/>
-<text x="0" y="-14" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#6a625a" letter-spacing="1.2">MASSSTAB</text>
-<rect x="0" y="0" width="115.0" height="9" fill="#2a2622"/>
-<rect x="115.0" y="0" width="115.0" height="9" fill="#f4f1ea" stroke="#2a2622"/>
-<text x="0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">0</text>
-<text x="103.0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">100</text>
-<text x="206.0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">200 m</text>
+  <rect x="-20" y="-32" width="252" height="80" rx="6" fill="#f4f1ea" fill-opacity="0.93" stroke="#a89a78"/>
+  <text x="0" y="-14" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#6a625a" letter-spacing="1.2">MASSSTAB</text>
+  <rect x="0" y="0" width="115.0" height="9" fill="#2a2622"/>
+  <rect x="115.0" y="0" width="115.0" height="9" fill="#f4f1ea" stroke="#2a2622"/>
+  <text x="0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">0</text>
+  <text x="103.0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">100</text>
+  <text x="206.0" y="30" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">200 m</text>
 </g>
 <g transform="translate(1120,-20)">
-<path d="M0,-34 L11,10 L0,2 L-11,10 Z" fill="#f4f1ea" stroke="#2a2622" stroke-width="1.5"/>
-<text x="0" y="32" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#f4f1ea">N</text>
+  <path d="M0,-34 L11,10 L0,2 L-11,10 Z" fill="#f4f1ea" stroke="#2a2622" stroke-width="1.5"/>
+  <text x="0" y="32" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#f4f1ea">N</text>
 </g>
 </svg>

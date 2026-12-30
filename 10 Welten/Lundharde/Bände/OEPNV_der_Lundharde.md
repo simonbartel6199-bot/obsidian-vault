@@ -29,8 +29,7 @@ Bahn, Bus und Schiff — und wie man tatsächlich von einem Ort zum anderen komm
 
 ### Was den Kreis eigen macht
 
-Wer in Sandhörn wohnt und in Norderhavn arbeitet, nimmt die Fähre wie anderswo den
-Bus — **das Schiff ist hier Nahverkehr, kein Ausflugsmittel.**
+Wer in Sandhörn wohnt und in Norderhavn arbeitet, nimmt die Fähre wie anderswo den Bus — **das Schiff ist hier Nahverkehr, kein Ausflugsmittel.**
 
 ---
 
@@ -61,16 +60,13 @@ Bus — **das Schiff ist hier Nahverkehr, kein Ausflugsmittel.**
 
 ### Was daraus folgt
 
-**Beide Linien enden in Frederikskoog** und fahren von dort wieder zurück. Es ist der
-einzige Ort, an dem beide halten.
+**Beide Linien enden in Frederikskoog** und fahren von dort wieder zurück. Es ist der einzige Ort, an dem beide halten.
 
-**Die RB 1 fährt durch.** Frederikskoog – Reetum – Langby ohne Umstieg — **wer aus
-Langby nach Frederikskoog will, bleibt sitzen.**
+**Die RB 1 fährt durch.** Frederikskoog – Reetum – Langby ohne Umstieg — **wer aus Langby nach Frederikskoog will, bleibt sitzen.**
 
 **In Reetum muss nur umsteigen, wer aus Richtung Nesborg kommt.**
 
-**Reetum ist trotzdem der Knoten:** Fernverkehrsende, Halt beider Linien, und der eine
-Umstieg, den es gibt.
+**Reetum ist trotzdem der Knoten:** Fernverkehrsende, Halt beider Linien, und der eine Umstieg, den es gibt.
 
 ### Das Streckennetz
 
@@ -85,8 +81,7 @@ Umstieg, den es gibt.
 
 **Reetum und Nesborg sind nicht direkt verbunden, sondern über Norderhavn.**
 
-**Das erklärt den Pendlerweg:** Wer aus Nesborg zum Landratsamt fährt, nimmt die
-einundzwanzig Kilometer über den Hafen.
+**Das erklärt den Pendlerweg:** Wer aus Nesborg zum Landratsamt fährt, nimmt die einundzwanzig Kilometer über den Hafen.
 
 ---
 
@@ -94,24 +89,19 @@ einundzwanzig Kilometer über den Hafen.
 
 ### Reetum — fünf Stadtlinien
 
-**Eine je Viertel:** Nordhörn · Mühlenviertel · Speicherviertel · Marktviertel ·
-Kaiviertel.
+**Eine je Viertel:** Nordhörn · Mühlenviertel · Speicherviertel · Marktviertel · Kaiviertel.
 
-**Jede führt über die Hauptstraßen und je eine Nebenstraße pro Viertel** — so hat jedes
-Viertel eine Erschließung, **ohne dass der Verkehr in die Wohngassen kommt.**
+**Jede führt über die Hauptstraßen und je eine Nebenstraße pro Viertel** — so hat jedes Viertel eine Erschließung, **ohne dass der Verkehr in die Wohngassen kommt.**
 
-Alle laufen über den **Markt** und hinunter zum **Hafen**; eine fährt die **Promenade**
-entlang.
+Alle laufen über den **Markt** und hinunter zum **Hafen**; eine fährt die **Promenade** entlang.
 
-**Viertelstundentakt.** Depot außerhalb an der **B 540** zwischen Reetum und Norderhavn,
-auf dem gemeinsamen Gelände mit Wasser-, Klär- und Umspannwerk.
+**Viertelstundentakt.** Depot außerhalb an der **B 540** zwischen Reetum und Norderhavn, auf dem gemeinsamen Gelände mit Wasser-, Klär- und Umspannwerk.
 
 ### Nesborg — vier Stadtlinien
 
 **Eine je Viertel:** Domhalbinsel · Marktviertel · Sandviertel · Sülzviertel.
 
-Über die Hauptstraßen, zum **Fähranleger**, durch den **Kurpark** und je eine
-Nebenstraße. **Die Domhalbinsel wird über die zwei Brücken erschlossen.**
+Über die Hauptstraßen, zum **Fähranleger**, durch den **Kurpark** und je eine Nebenstraße. **Die Domhalbinsel wird über die zwei Brücken erschlossen.**
 
 **Viertelstundentakt.** Depot draußen an der **Landstraße**.
 
@@ -136,37 +126,29 @@ Nebenstraße. **Die Domhalbinsel wird über die zwei Brücken erschlossen.**
 
 **Keine eigenen Linien, sondern zusätzliche Fahrten der Regiobusse** zu den Schulzeiten.
 
-Morgens kommen so die Kinder aus **Frederikskoog, Holtum und Osterlund nach Reetum**
-zur Gesamtschule — und die Kinder der östlichen Geest zur Grundschule nach
-**Osterlund**.
+Morgens kommen so die Kinder aus **Frederikskoog, Holtum und Osterlund nach Reetum** zur Gesamtschule — und die Kinder der östlichen Geest zur Grundschule nach **Osterlund**.
 
-**Langby und Sandhörn fahren dagegen mit der Bahn**, dieselbe, die die Pendler
-nutzen; **Bakendorp** über die Fähre nach Norderhavn und von dort weiter.
+**Langby und Sandhörn fahren dagegen mit der Bahn**, dieselbe, die die Pendler nutzen; **Bakendorp** über die Fähre nach Norderhavn und von dort weiter.
 
 ---
 
 ## IV · Schiffsverkehr
 
-**Westersund, Bakenoog I und die sechs Seelinienschiffe werden von den
-Kreisfähren Lundharde betrieben** — dem Eigenbetrieb des Kreises für alle
-Fähren in öffentlicher Hand.
+**Westersund, Bakenoog I und die sechs Seelinienschiffe werden von den Kreisfähren Lundharde betrieben** — dem Eigenbetrieb des Kreises für alle Fähren in öffentlicher Hand.
 
 ### Autofähre Norderhavn – Sandhörn
 
 **Ein Schiff, stündlich.** Drei Kilometer über den Westersund.
 
-**Geringer Tiefgang** — sie ist **nur bei starker Ebbe betroffen** und fährt im
-Normalfall durch.
+**Geringer Tiefgang** — sie ist **nur bei starker Ebbe betroffen** und fährt im Normalfall durch.
 
 ### Personenfähre Norderhavn – Bakendorp
 
 **Dreimal am Tag, nach der Tide.**
 
-**Der Plan steht für das ganze Jahr:** Die normale Tide lässt sich zuverlässig
-vorhersagen. **Je nach Wetter kann es spontan zu Änderungen kommen.**
+**Der Plan steht für das ganze Jahr:** Die normale Tide lässt sich zuverlässig vorhersagen. **Je nach Wetter kann es spontan zu Änderungen kommen.**
 
-**Nur Personen und Gepäck** — die Gepäckstücke werden in kleinen Containern mit einem
-Kran auf das Achterschiff geladen. **Die einzige regelmäßige Fracht ist die Post.**
+**Nur Personen und Gepäck** — die Gepäckstücke werden in kleinen Containern mit einem Kran auf das Achterschiff geladen. **Die einzige regelmäßige Fracht ist die Post.**
 
 ### Die Seelinien
 
@@ -178,28 +160,19 @@ Kran auf das Achterschiff geladen. **Die einzige regelmäßige Fracht ist die Po
 | **2** | Nesborg – Frederikskoog |
 | **3** | Frederikskoog – Reetum |
 
-**Auf jeder Linie fahren zwei Schiffe gegenläufig.** Sie sind so getaktet, dass **in
-jeder Stadt immer eines ankommt** — und **sie begegnen einander in der Mitte der
-Strecke**.
+**Auf jeder Linie fahren zwei Schiffe gegenläufig.** Sie sind so getaktet, dass **in jeder Stadt immer eines ankommt** — und **sie begegnen einander in der Mitte der Strecke**.
 
 ### Seerundfahrten
 
-**Sie halten in allen Städten.** Man kann **überall ein- und aussteigen** — oder die
-ganze Runde fahren.
+**Sie halten in allen Städten.** Man kann **überall ein- und aussteigen** — oder die ganze Runde fahren.
 
 **Damit sind sie beides:** Ausflugsverkehr und Nahverkehr, je nachdem, wer einsteigt.
 
 ### Skandinavienfähren
 
-**Ab Norderhavn**, zwei RoRo-Liegeplätze an der Ostseite. Betrieben von der
-**Lundlinie**, einer privaten Reederei mit Sitz in Norderhavn, eigens für
-diese drei Linien gegründet.
+**Ab Norderhavn**, zwei RoRo-Liegeplätze an der Ostseite. Betrieben von der **Lundlinie**, einer privaten Reederei mit Sitz in Norderhavn, eigens für diese drei Linien gegründet.
 
-**Geschäftsführer: Manfred Jessen (54).** Rund 280 Beschäftigte an Bord
-der fünf Schiffe (Decks-, Maschinen- und Servicepersonal), rund 20 an
-Land in Verwaltung, Buchung und Terminaldienst. Eigenständig, keine
-Konzernanbindung — der einzige größere Reeder des Kreises neben der
-Hafengesellschaft selbst.
+**Geschäftsführer: Manfred Jessen (54).** Rund 280 Beschäftigte an Bord der fünf Schiffe (Decks-, Maschinen- und Servicepersonal), rund 20 an Land in Verwaltung, Buchung und Terminaldienst. Eigenständig, keine Konzernanbindung — der einzige größere Reeder des Kreises neben der Hafengesellschaft selbst.
 
 #### Kattegat — Autofähre nach Dänemark
 
@@ -263,8 +236,7 @@ Hafengesellschaft selbst.
 | **Passagiere** | **183** |
 | **Besatzung** | **3** |
 
-**Nur Personen und Gepäck.** Die Gepäckstücke werden **in kleinen Containern mit einem
-Kran auf das Achterschiff geladen**. Einzige regelmäßige Fracht: **die Post**.
+**Nur Personen und Gepäck.** Die Gepäckstücke werden **in kleinen Containern mit einem Kran auf das Achterschiff geladen**. Einzige regelmäßige Fracht: **die Post**.
 
 **Die I im Namen** sagt, dass es Reserve gibt — für Werftzeiten und den Winter.
 
@@ -299,19 +271,15 @@ Kran auf das Achterschiff geladen**. Einzige regelmäßige Fracht: **die Post**.
 
 **Erlenbek** und **Steenbek**
 
-**Voith-Schneider-Antrieb** wie die Westersund: wenden ohne Positionsänderung, Stoppweg
-eineinhalb bis zwei Schiffslängen. **Rund 55 m lang.**
+**Voith-Schneider-Antrieb** wie die Westersund: wenden ohne Positionsänderung, Stoppweg eineinhalb bis zwei Schiffslängen. **Rund 55 m lang.**
 
-**Die Namen kommen von den Flüssen des Kreises.** Die **Krumme Au** ist bewusst
-freigeblieben — als Name für ein Ersatzschiff.
+**Die Namen kommen von den Flüssen des Kreises.** Die **Krumme Au** ist bewusst freigeblieben — als Name für ein Ersatzschiff.
 
 #### Die Rundfahrtschiffe — Weiße Flotte Lundharde
 
-**Ein eigener, privater Betreiber.** Die Fähren sind alle in öffentlicher Hand, die
-Rundfahrtschiffe nicht.
+**Ein eigener, privater Betreiber.** Die Fähren sind alle in öffentlicher Hand, die Rundfahrtschiffe nicht.
 
-**Sie halten in allen drei Städten** — man kann überall ein- und aussteigen oder die
-ganze Runde fahren.
+**Sie halten in allen drei Städten** — man kann überall ein- und aussteigen oder die ganze Runde fahren.
 
 **Raddampfer Nixe**
 
@@ -323,9 +291,7 @@ ganze Runde fahren.
 | **Leistung** | 400 kW Diesel, 15 kW Dampfmaschine |
 | **Fahrgäste** | **220** |
 
-**Die Dampfmaschine ist aus dem Salon durch verglaste Schaufenster während der Fahrt zu
-beobachten**, ebenso die **rotierenden Seitenräder**. Innen Jugendstil: schimmerndes
-Messing, tiefdunkles Holz.
+**Die Dampfmaschine ist aus dem Salon durch verglaste Schaufenster während der Fahrt zu beobachten**, ebenso die **rotierenden Seitenräder**. Innen Jugendstil: schimmerndes Messing, tiefdunkles Holz.
 
 **MS Reetum** und **MS Nesborg**
 
@@ -346,11 +312,9 @@ Messing, tiefdunkles Holz.
 | **Gäste** | **bis 1.000** |
 | **Auszeichnung** | **Green Award in Gold** |
 
-**Klare Linien, warmes helles Interieur mit Stimmungsbeleuchtung, vollständig
-barrierefrei.**
+**Klare Linien, warmes helles Interieur mit Stimmungsbeleuchtung, vollständig barrierefrei.**
 
-**Auf dem Lundsee feiert man Feste** — Hochzeiten, Firmenfeiern, Konzerte, Jubiläen.
-Die Lundstern ist dafür gebaut.
+**Auf dem Lundsee feiert man Feste** — Hochzeiten, Firmenfeiern, Konzerte, Jubiläen. Die Lundstern ist dafür gebaut.
 
 **MS Fischerwerder — das Charterschiff**
 
@@ -377,8 +341,7 @@ Die Lundstern ist dafür gebaut.
 
 #### Wie sich die Zahl ergibt
 
-**Fahrzeuge je Linie = Umlaufzeit ÷ Taktzeit**, aufgerundet. Die Umlaufzeit ist Hin- und
-Rückfahrt plus Wendezeiten.
+**Fahrzeuge je Linie = Umlaufzeit ÷ Taktzeit**, aufgerundet. Die Umlaufzeit ist Hin- und Rückfahrt plus Wendezeiten.
 
 | | Linien | Takt | Umlauf | je Linie | Summe |
 |---|---|---|---|---|---|
@@ -389,11 +352,9 @@ Rückfahrt plus Wendezeiten.
 | | | | | **Reserve 15 %** | **8** |
 | | | | | **Flotte** | **63** |
 
-**Die meisten Regiolinien kommen mit einem Bus aus.** Zwei brauchen die langen Strecken
-— Reetum–Holtum, Reetum–Osterlund, Nesborg–Langby, Nesborg–Holtum, Nesborg–Osterlund.
+**Die meisten Regiolinien kommen mit einem Bus aus.** Zwei brauchen die langen Strecken — Reetum–Holtum, Reetum–Osterlund, Nesborg–Langby, Nesborg–Holtum, Nesborg–Osterlund.
 
-**Und die beiden Frederikskoog-Linien** bekommen ebenfalls zwei: Mit einem Bus lägen sie
-bei 55 Minuten Umlauf und 60 Minuten Takt — **fünf Minuten Puffer sind zu wenig.**
+**Und die beiden Frederikskoog-Linien** bekommen ebenfalls zwei: Mit einem Bus lägen sie bei 55 Minuten Umlauf und 60 Minuten Takt — **fünf Minuten Puffer sind zu wenig.**
 
 #### Reetum — Stadtwerke Reetum
 
@@ -405,9 +366,7 @@ bei 55 Minuten Umlauf und 60 Minuten Takt — **fünf Minuten Puffer sind zu wen
 
 **16 Busse**, alle elektrisch.
 
-**Solaris Urbino 18 electric** — Gelenkbus für die stark belasteten Linien ·
-**Solaris Urbino 10,5 electric** — kurz, für die **engen Straßen der Domhalbinsel** ·
-**MAN Lion's City E**
+**Solaris Urbino 18 electric** — Gelenkbus für die stark belasteten Linien · **Solaris Urbino 10,5 electric** — kurz, für die **engen Straßen der Domhalbinsel** · **MAN Lion's City E**
 
 #### Regio — Nordbus Lundharde, privater Träger
 
@@ -435,8 +394,7 @@ bei 55 Minuten Umlauf und 60 Minuten Takt — **fünf Minuten Puffer sind zu wen
 | **Privater Träger** | **Nordbus Lundharde**, zwölf Regiobuslinien |
 | **Öffentliche Hand** | **Kreisfähren Lundharde** — Westersund, Bakenoog I, die sechs Seelinienschiffe |
 
-**Nicht im Verbund:** die **Weiße Flotte Lundharde** mit den Rundfahrtschiffen. Ein
-eigener, privater Betreiber mit eigenen Preisen.
+**Nicht im Verbund:** die **Weiße Flotte Lundharde** mit den Rundfahrtschiffen. Ein eigener, privater Betreiber mit eigenen Preisen.
 
 ### Der Tarif
 
@@ -448,9 +406,7 @@ eigener, privater Betreiber mit eigenen Preisen.
 
 **Wer eine Zeitkarte hat, fährt mit — alles andere zahlt immer.**
 
-**Das trifft genau die Richtigen:** Wer in Sandhörn wohnt und in Norderhavn arbeitet,
-nutzt die Fähre wie einen Bus — und zahlt sie über die Monatskarte mit. **Wer einmal
-im Jahr nach Bakenoog will, zahlt einzeln.**
+**Das trifft genau die Richtigen:** Wer in Sandhörn wohnt und in Norderhavn arbeitet, nutzt die Fähre wie einen Bus — und zahlt sie über die Monatskarte mit. **Wer einmal im Jahr nach Bakenoog will, zahlt einzeln.**
 
 ---
 
@@ -458,36 +414,30 @@ im Jahr nach Bakenoog will, zahlt einzeln.**
 
 ### Osterlund – Reetum
 
-**29,5 km, der weiteste Weg im Kreis.** Regiobus stündlich, rund fünfzig Minuten
-Fahrzeit über die Landstraßen des Berglands. Mercedes Intouro.
+**29,5 km, der weiteste Weg im Kreis.** Regiobus stündlich, rund fünfzig Minuten Fahrzeit über die Landstraßen des Berglands. Mercedes Intouro.
 
 ### Bakenoog – Nesborg
 
-**Fähre nach Norderhavn, dann RE 1.** Die Fähre fährt dreimal am Tag nach der Tide und
-bestimmt damit den ganzen Weg — der Zug fährt halbstündlich und wartet nicht.
+**Fähre nach Norderhavn, dann RE 1.** Die Fähre fährt dreimal am Tag nach der Tide und bestimmt damit den ganzen Weg — der Zug fährt halbstündlich und wartet nicht.
 
 Wer die letzte Fähre verpasst, kommt am selben Tag nicht mehr auf die Insel zurück.
 
 ### Holtum zum Klinikum
 
-**Regiobus nach Reetum, 24 km, rund fünfunddreißig Minuten.** Im Notfall fährt der
-Rettungsdienst — Holtum hat keinen eigenen, der nächste RTW steht in Frederikskoog.
+**Regiobus nach Reetum, 24 km, rund fünfunddreißig Minuten.** Im Notfall fährt der Rettungsdienst — Holtum hat keinen eigenen, der nächste RTW steht in Frederikskoog.
 
 ### Sandhörn zur Arbeit
 
 **Fähre nach Norderhavn: 3 km, stündlich.** Über Land wären es elf.
 
-Mit Monats- oder Jahreskarte ist die Fahrt eingeschlossen; das machen die meisten, die
-drüben arbeiten.
+Mit Monats- oder Jahreskarte ist die Fahrt eingeschlossen; das machen die meisten, die drüben arbeiten.
 
 ### Langby – Frederikskoog
 
-**RB 1 durchgehend**, Zwischenhalt Reetum, kein Umstieg. Stündlich von 5:30 bis 22:30,
-am Wochenende wie unter der Woche.
+**RB 1 durchgehend**, Zwischenhalt Reetum, kein Umstieg. Stündlich von 5:30 bis 22:30, am Wochenende wie unter der Woche.
 
 ### Holtum – Osterlund
 
 **27,8 km quer durch das Bergland, ohne Stadt dazwischen.**
 
-Mit dem Bus wären es zwei Linien über Frederikskoog. Praktisch fährt man mit dem Auto —
-auch die gemeinsame Verwaltung erledigt man so.
+Mit dem Bus wären es zwei Linien über Frederikskoog. Praktisch fährt man mit dem Auto — auch die gemeinsame Verwaltung erledigt man so.

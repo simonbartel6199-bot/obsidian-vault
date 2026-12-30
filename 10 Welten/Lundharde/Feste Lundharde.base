@@ -1,0 +1,10 @@
+filters:
+  and:
+    - file.inFolder("10 Welten/Lundharde/Stichworte/Feste und Termine")
+views:
+  - type: table
+    name: Feste Lundharde
+    order:
+      - file.name
+      - wann
+      - quelle

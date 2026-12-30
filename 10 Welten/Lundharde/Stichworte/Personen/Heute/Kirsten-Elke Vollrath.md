@@ -1,0 +1,33 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: LU-P-00146
+welt: "[[Lundharde]]"
+aliases: ["LU-P-00146"]
+alter: 36
+viertel: ["[[Domhalbinsel]]"]
+organisation: ["[[Feuerwehr Nesborg]]"]
+rolle: "Restauratorin; Zugführerin"
+ort: ["[[Domhalbinsel]]"]
+ort_art: "Viertel"
+quelle: ["Buch_der_Menschen_Nesborg", "Feuerwehrbuch_Nesborg"]
+tags: [lundharde, stichwort, person, entwurf]
+---
+# Kirsten-Elke Vollrath
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+36 Jahre · Restauratorin · Zugführerin · Domhalbinsel · Feuerwehr Nesborg
+
+## Stichworte
+- Arbeitet an den Chorfenstern, seit sechs Jahren, und hat noch fünf vor sich
+- Werkstatt im Grünen Weg, ein Fenster nach Norden, weil Nordlicht nicht täuscht
+- Kirsten-Elke Vollrath (36), Zugführerin
+
+## Verbunden mit
+- [[Domhalbinsel]] · [[Feuerwehr Nesborg]] · [[Liis Kalnins]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Nesborg#Domhalbinsel]]
+- [[Feuerwehrbuch_Nesborg#Zug 2]]

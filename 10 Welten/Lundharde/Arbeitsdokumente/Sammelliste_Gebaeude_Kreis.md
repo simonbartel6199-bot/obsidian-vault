@@ -3,15 +3,12 @@ dokumentart: arbeit
 ---
 # Sammelliste Gebäude Kreis — Vorlauf zum Gebäudeführer
 
-Bauwerke **außerhalb von Reetum und Nesborg**: in den Dörfern, an den Häfen, auf den
-Inseln und im freien Land. Wird beim Schreiben fortlaufend ergänzt.
+Bauwerke **außerhalb von Reetum und Nesborg**: in den Dörfern, an den Häfen, auf den Inseln und im freien Land. Wird beim Schreiben fortlaufend ergänzt.
 
-> **Aufnahmekriterium.** In den Gebäudeführer kommt, was **architektonisch etwas
-> hergibt**: historische Substanz, eigenständige Bauform oder Bedeutung im Landschafts-
+> **Aufnahmekriterium.** In den Gebäudeführer kommt, was **architektonisch etwas hergibt**: historische Substanz, eigenständige Bauform oder Bedeutung im Landschafts-
 > oder Ortsbild. Reine Nutzbauten ohne Beschreibungswert bleiben draußen.
 >
-> **Zu den Vorbildern:** Die genannten realen Bauten sind **Werkzeug, nicht Kanon**.
-> Sie stehen hier, damit beim Ausarbeiten des Gebäudeführers nichts verlorengeht —
+> **Zu den Vorbildern:** Die genannten realen Bauten sind **Werkzeug, nicht Kanon**. Sie stehen hier, damit beim Ausarbeiten des Gebäudeführers nichts verlorengeht —
 > in den Büchern selbst werden sie nicht genannt.
 
 **Stufen der Detailtiefe im Gebäudeführer:**
@@ -59,5 +56,4 @@ Inseln und im freien Land. Wird beim Schreiben fortlaufend ergänzt.
 
 ## Noch aufzunehmen
 
-Die Rorbu-Siedlung auf **Fischerwerder** steht als Ensemble in der Reetumer Liste (R-38).
-Aus den Dörfern sind bisher erfasst, was in den Dorfbüchern beschrieben wurde.
+Die Rorbu-Siedlung auf **Fischerwerder** steht als Ensemble in der Reetumer Liste (R-38). Aus den Dörfern sind bisher erfasst, was in den Dorfbüchern beschrieben wurde.

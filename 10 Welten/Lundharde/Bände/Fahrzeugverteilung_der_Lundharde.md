@@ -5,15 +5,11 @@ dokumentart: kanon
 
 ## Organisation
 
-Kein Standort erreicht die Schwelle zur Berufsfeuerwehr. Die Feuerwehr ist als
-**Kreisverbund** organisiert:
+Kein Standort erreicht die Schwelle zur Berufsfeuerwehr. Die Feuerwehr ist als **Kreisverbund** organisiert:
 
-- **Reetum** und **Nesborg**: Freiwillige Feuerwehr mit **hauptamtlichem Tagdienst
-  8–18 Uhr in zwei Abteilungen**, außerhalb der Tagdienstzeit rein ehrenamtlich.
-- **Sandhörn**, **Langby**, **Frederikskoog**, **Holtum**, **Osterlund**: Freiwillige
-  Feuerwehr, rein ehrenamtlich.
-- **Bakendorp**: Freiwillige Feuerwehr, rein ehrenamtlich; wasserseitig durch die
-  DGzRS-Station am Inselhafen abgedeckt, daher kein eigenes Feuerlöschboot.
+- **Reetum** und **Nesborg**: Freiwillige Feuerwehr mit **hauptamtlichem Tagdienst 8–18 Uhr in zwei Abteilungen**, außerhalb der Tagdienstzeit rein ehrenamtlich.
+- **Sandhörn**, **Langby**, **Frederikskoog**, **Holtum**, **Osterlund**: Freiwillige Feuerwehr, rein ehrenamtlich.
+- **Bakendorp**: Freiwillige Feuerwehr, rein ehrenamtlich; wasserseitig durch die DGzRS-Station am Inselhafen abgedeckt, daher kein eigenes Feuerlöschboot.
 - **PSA**: für alle Wachen einheitlich — vollständig im *Buch der Kreiswehren*, Kapitel 08.
 
 ---
@@ -42,8 +38,7 @@ Kein Standort erreicht die Schwelle zur Berufsfeuerwehr. Die Feuerwehr ist als
 
 ## Nesborg — Löschzug mit Tagdienst
 
-**Schwerpunkt Katastrophenschutz.** Mehr Löschwasser als Reetum, dazu das LF 20 KatS
-und der ELW 2. Reetum deckt schwere Unfälle, Industrie und Schiffsunglücke ab.
+**Schwerpunkt Katastrophenschutz.** Mehr Löschwasser als Reetum, dazu das LF 20 KatS und der ELW 2. Reetum deckt schwere Unfälle, Industrie und Schiffsunglücke ab.
 
 | Fahrzeug | Gerät / Datenblatt |
 |---|---|
@@ -63,9 +58,7 @@ und der ELW 2. Reetum deckt schwere Unfälle, Industrie und Schiffsunglücke ab.
 | GW-Wasserrettung | ITURRI auf MAN TGM 13.290 4×4, 213 kW, 16.000 kg, **1+5**, Baujahr 2019; dreigeteilter Aufbau, Ladebordwand 1.500 kg, Rollcontainer Tauchgeräte, Abwurfwanne, Technische Hilfe |
 | FLB | Doppelschraubenschiff, vier Flächenruder, Bugstrahlruder, Rheinwerft, Baujahr 1970. **Gasdicht verschließbar** — Gebläse erzeugen Überdruck, das Boot kann durch explosives Gas-Luft-Gemisch fahren. 3 Wasserkanonen (1 × 10.000, 2 × 3.000 l/min), Wurfweite 90–120 m; Schwerschaumkanonen (1 × 90.000, 2 × 45.000 l/min), Mittelschaumanlage mit 16 Schaumrohren |
 
-**Warum das FLB stärker ist als Reetums HLB:** Nesborg hat denselben Fähr- und
-Ausflugsverkehr, aber kein LB 40 des Hafens in Reichweite — Norderhavn liegt auf der
-anderen Seite des Sees.
+**Warum das FLB stärker ist als Reetums HLB:** Nesborg hat denselben Fähr- und Ausflugsverkehr, aber kein LB 40 des Hafens in Reichweite — Norderhavn liegt auf der anderen Seite des Sees.
 
 ## Sandhörn — flächenmäßig kleinster Ort, 1,95 km²
 
@@ -112,9 +105,7 @@ anderen Seite des Sees.
 | TLF-W | VARUS 4×4 auf Unimog U 5023 mit Doppelkabine (Schlingmann); Waldbrand-TLF nach AGBF-Fachempfehlung, 3.000 l im T-förmigen STT-Tank, zwei Dachluken mit Hohlstrahlrohren und Werfer, während der Fahrt einsetzbar, Sprühdüsen vor allen vier Rädern und am Astabweiser, zwei Sicherheitstanks à 230 l |
 | ELW 1 | Ziegler Z-X Xplore auf Iveco Daily 70 C 21H A8, 152 kW, 1+3, Ladebordwand bis 1.000 kg |
 
-**Warum der ELW hierher gehört:** Bei einer Streusiedlung ohne geschlossene Ortslage
-ist Koordination das eigentliche Problem — wer im Wald sucht, braucht eine
-Führungsstelle vor Ort.
+**Warum der ELW hierher gehört:** Bei einer Streusiedlung ohne geschlossene Ortslage ist Koordination das eigentliche Problem — wer im Wald sucht, braucht eine Führungsstelle vor Ort.
 
 ## Osterlund — Rundling im östlichen Bergland
 
@@ -123,8 +114,7 @@ Führungsstelle vor Ort.
 | LF 20 | Mercedes-Benz SK 1625, Aufbau Metz, Baujahr 1984 — **das älteste Löschfahrzeug des Kreises**. Besatzung 1/8 wie bei jedem LF und HLF im Kreis; voll besetzt fährt es nie |
 | CBRN-Erkundungswagen | WAS 900, mobile Mess-Station; Hänsch DBS 5000, Comet S, Hybrid-Frontblitzer, Warnanlage Typ 624, LED-Umfeldbeleuchtung, Rückwarnsystem Sputnik Compact |
 
-**Warum der Erkunder hierher gehört:** Er muss den ganzen Kreis schnell erreichen,
-und Osterlund liegt dafür günstiger als Holtum.
+**Warum der Erkunder hierher gehört:** Er muss den ganzen Kreis schnell erreichen, und Osterlund liegt dafür günstiger als Holtum.
 
 ## Norderhavn
 
@@ -132,9 +122,7 @@ und Osterlund liegt dafür günstiger als Holtum.
 |---|---|
 | LB 40 | Löschboot Typ LB 40, Fassmer-Werft; Lüa 43,50 m, Breite 9,80 m, Tiefgang 2,80 m, 2 × Caterpillar à 447 kW auf Schottel-Ruderpropeller, 2 elektrische Bugstrahlruder à 330 kW |
 
-**Betrieben wird das LB 40 vom Hafen selbst**, nicht von der Feuerwehr — die
-Hafengesellschaft stellt das Boot über eine Tochtergesellschaft, die Besatzung sind
-Hafenmitarbeiter mit entsprechender Ausbildung.
+**Betrieben wird das LB 40 vom Hafen selbst**, nicht von der Feuerwehr — die Hafengesellschaft stellt das Boot über eine Tochtergesellschaft, die Besatzung sind Hafenmitarbeiter mit entsprechender Ausbildung.
 
 ## Nicht ortsgebunden
 
@@ -162,8 +150,7 @@ Hafenmitarbeiter mit entsprechender Ausbildung.
 
 ## Abrollbehälter
 
-Insgesamt 35 Behälter auf drei Wechsellader. Mehrfach beschaffte Kategorien sind
-in der Tabelle mit einem Kreuz je Standort markiert.
+Insgesamt 35 Behälter auf drei Wechsellader. Mehrfach beschaffte Kategorien sind in der Tabelle mit einem Kreuz je Standort markiert.
 
 | # | Abrollbehälter | Reetum | Nesborg | Frederikskoog |
 |---|---|:--:|:--:|:--:|
@@ -193,24 +180,13 @@ in der Tabelle mit einem Kreuz je Standort markiert.
 
 ### Bestand je Standort
 
-**Reetum — Trägerfahrzeug WLF-K 32/6900, Mercedes-Benz Arocs (16 AB)**
-Atem-/Strahlenschutz · Bau/Unwetter/Sturm · Gefahrgut/Umweltschutz · Dekon ·
-Hochwasser · Hygiene · ManV/BHP 50 · Wasser/Schaum/Tank · Strom ·
-Einsatzleitung/Betreuung · Kranzubehör für den FwK · Trinkwassernotversorgung ·
-Logistik/Universal · Sonderlöschmittel · Lüfter/LUF · Pritsche
+**Reetum — Trägerfahrzeug WLF-K 32/6900, Mercedes-Benz Arocs (16 AB)** Atem-/Strahlenschutz · Bau/Unwetter/Sturm · Gefahrgut/Umweltschutz · Dekon · Hochwasser · Hygiene · ManV/BHP 50 · Wasser/Schaum/Tank · Strom · Einsatzleitung/Betreuung · Kranzubehör für den FwK · Trinkwassernotversorgung · Logistik/Universal · Sonderlöschmittel · Lüfter/LUF · Pritsche
 
-**Nesborg — Trägerfahrzeug WLF-K, MAN TGS, dazu WLF MAN TGS 26.430 (12 AB)**
-Atem-/Strahlenschutz · Bau/Unwetter/Sturm · Gefahrgut/Umweltschutz ·
-Rüst/Technische Hilfeleistung (Ersatz für den fehlenden RW) · Hochwasser ·
-Hygiene · Slide-Out-System · Trinkwassernotversorgung · Logistik/Universal ·
-Sonderlöschmittel · Pritsche · Wasser
+**Nesborg — Trägerfahrzeug WLF-K, MAN TGS, dazu WLF MAN TGS 26.430 (12 AB)** Atem-/Strahlenschutz · Bau/Unwetter/Sturm · Gefahrgut/Umweltschutz · Rüst/Technische Hilfeleistung (Ersatz für den fehlenden RW) · Hochwasser · Hygiene · Slide-Out-System · Trinkwassernotversorgung · Logistik/Universal · Sonderlöschmittel · Pritsche · Wasser
 
-**Der AB-Wasser ist nicht dasselbe wie Reetums Wasser/Schaum/Tank** — er führt
-keinen Schaum. Schaum bringt Nesborg über das TLF 4000 und den AB Sonderlöschmittel.
+**Der AB-Wasser ist nicht dasselbe wie Reetums Wasser/Schaum/Tank** — er führt keinen Schaum. Schaum bringt Nesborg über das TLF 4000 und den AB Sonderlöschmittel.
 
-**Frederikskoog — Trägerfahrzeug WLF 18/5900 (7 AB)**
-Bau/Unwetter/Sturm · Rüst/Technische Hilfeleistung · Schlauch · Boot ·
-Trinkwassernotversorgung · Pritsche · Waldbrand
+**Frederikskoog — Trägerfahrzeug WLF 18/5900 (7 AB)** Bau/Unwetter/Sturm · Rüst/Technische Hilfeleistung · Schlauch · Boot · Trinkwassernotversorgung · Pritsche · Waldbrand
 
 ---
 
@@ -219,11 +195,7 @@ Trinkwassernotversorgung · Pritsche · Waldbrand
 
 ## Rollcontainer
 
-Beide Städte halten den **vollständigen Satz aller 20 Typen** vor, Nesborg
-zusätzlich den neu geschaffenen Rollcontainer Kranzubehör. Bei den Dörfern
-bekommen nur die beiden Standorte mit Logistikfahrzeug einen Bestand; er ist
-auf das jeweilige Risiko zugeschnitten und ergänzt die dort vorhandenen
-Abrollbehälter, statt sie zu doppeln.
+Beide Städte halten den **vollständigen Satz aller 20 Typen** vor, Nesborg zusätzlich den neu geschaffenen Rollcontainer Kranzubehör. Bei den Dörfern bekommen nur die beiden Standorte mit Logistikfahrzeug einen Bestand; er ist auf das jeweilige Risiko zugeschnitten und ergänzt die dort vorhandenen Abrollbehälter, statt sie zu doppeln.
 
 | Typ | Reetum | Nesborg | Langby | Frederikskoog |
 |---|:--:|:--:|:--:|:--:|
@@ -252,34 +224,19 @@ Abrollbehälter, statt sie zu doppeln.
 
 ### Begründung der Dorfbestände
 
-**Langby — Trägerfahrzeug V-LKW MAN TGM 13.290 (6 Rollcontainer)**
-Der Ort liegt am 1. Fluss im offenen Flachland an der Landstraße, ohne eigene
-Wasserrettung und ohne Wechsellader.
-PFPN mit stehender Saugleitung und 500 m B-Schlauch sichern die
-Löschwasserförderung aus dem Fluss, Verkehrsabsicherung deckt die
-Landstraßeneinsätze ab, Strom/Licht die Ausleuchtung, Einsatzstellenhygiene die
-Nachsorge, die Gitterbox den allgemeinen Transport.
+**Langby — Trägerfahrzeug V-LKW MAN TGM 13.290 (6 Rollcontainer)** Der Ort liegt am 1. Fluss im offenen Flachland an der Landstraße, ohne eigene Wasserrettung und ohne Wechsellader.
+PFPN mit stehender Saugleitung und 500 m B-Schlauch sichern die Löschwasserförderung aus dem Fluss, Verkehrsabsicherung deckt die Landstraßeneinsätze ab, Strom/Licht die Ausleuchtung, Einsatzstellenhygiene die Nachsorge, die Gitterbox den allgemeinen Transport.
 
-**Frederikskoog — Trägerfahrzeug GW-L 1 Meindl mit Pritsche (7 Rollcontainer)**
-Wald, Hauptfluss und Seeufer bestimmen das Risiko; der Ort hat bereits die
-Abrollbehälter Waldbrand, Schlauch, Boot und Rüst, kann aber immer nur einen
-davon gleichzeitig fahren.
-Der GW-L 1 fährt deshalb parallel Wasserförderstelle, 500 m B-Schlauch,
-wasserführende Armaturen, Waldbrand, Strom/Licht und Hochwasser — die
-Wasserversorgung ist damit unabhängig vom Wechsellader verfügbar. Die Plattform
-dient als freier Transportplatz.
+**Frederikskoog — Trägerfahrzeug GW-L 1 Meindl mit Pritsche (7 Rollcontainer)** Wald, Hauptfluss und Seeufer bestimmen das Risiko; der Ort hat bereits die Abrollbehälter Waldbrand, Schlauch, Boot und Rüst, kann aber immer nur einen davon gleichzeitig fahren.
+Der GW-L 1 fährt deshalb parallel Wasserförderstelle, 500 m B-Schlauch, wasserführende Armaturen, Waldbrand, Strom/Licht und Hochwasser — die Wasserversorgung ist damit unabhängig vom Wechsellader verfügbar. Die Plattform dient als freier Transportplatz.
 
-**Sandhörn und Bakendorp** erhalten keine Rollcontainer, da sie kein Logistikfahrzeug
-haben. Bedarf wird über die Städte nachgeführt, in Bakendorp per Fähre.
+**Sandhörn und Bakendorp** erhalten keine Rollcontainer, da sie kein Logistikfahrzeug haben. Bedarf wird über die Städte nachgeführt, in Bakendorp per Fähre.
 
 ---
 
 ## Rollcontainer — Sonderfestlegung
 
-**Rollcontainer Kranzubehör (neu geschaffen), Standort Nesborg auf dem GW-L.**
-Arbeitskorb, Greifzangen, Palettengabel, Anschlagmittel und Hebetraversen für den
-Falt-Ladekran des Nesborger WLF-K. Damit bleibt der Wechsellader frei für beliebige
-Abrollbehälter, das Kranzubehör wird bei Bedarf vom GW-L nachgeführt.
+**Rollcontainer Kranzubehör (neu geschaffen), Standort Nesborg auf dem GW-L.** Arbeitskorb, Greifzangen, Palettengabel, Anschlagmittel und Hebetraversen für den Falt-Ladekran des Nesborger WLF-K. Damit bleibt der Wechsellader frei für beliebige Abrollbehälter, das Kranzubehör wird bei Bedarf vom GW-L nachgeführt.
 
 Der AB Kranzubehör in Reetum gehört dagegen zum Feuerwehrkran Tadano.
 
@@ -287,8 +244,7 @@ Der AB Kranzubehör in Reetum gehört dagegen zum Feuerwehrkran Tadano.
 
 ## Führungsfahrzeuge des Kreises
 
-**Sie gehören keiner Wehr** und tragen deshalb die **Null** — außer denen, die an der
-Reetumer Wache stehen.
+**Sie gehören keiner Wehr** und tragen deshalb die **Null** — außer denen, die an der Reetumer Wache stehen.
 
 | Kennung | Typ | Wo |
 |---|---|---|
@@ -300,5 +256,4 @@ Reetumer Wache stehen.
 | **1/10-1** | KdoW schweres Gelände (INEOS Grenadier) | Wache Reetum |
 | **1/10-2**, **1/10-3** | KdoW (VW ID.3) | Wache Reetum |
 
-*Vollständig mit Datenblättern im* **[[Buch_der_Kreiswehren|Buch der Kreiswehren]]**,
-*Kapitel 11.*
+*Vollständig mit Datenblättern im* **[[Buch_der_Kreiswehren|Buch der Kreiswehren]]**, *Kapitel 11.*

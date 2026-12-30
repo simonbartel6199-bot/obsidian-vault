@@ -1,0 +1,28 @@
+---
+typ: bauwerk
+dokumentart: abgeleitet
+welt: "[[Lundharde]]"
+aliases: ["N-27"]
+liegt_in: "[[Nesborg]]"
+nummer: N-27
+stufe: "B"
+zeit: "20. Jahrhundert"
+stil: "Zweckbau, Hafenanlage"
+quelle: ["Gebaeudefuehrer_der_Lundharde"]
+tags: [lundharde, stichwort, bauwerk, entwurf]
+---
+# Yachthafen Nesborg
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Baujahr: 20. Jahrhundert · Stil: Zweckbau, Hafenanlage · Standort: Westflanke der Landzunge
+
+## Stichworte
+- Eigenes Becken, vier Stege
+
+## Verbunden mit
+- [[Nesborg]]
+
+## Fundstellen
+- [[Gebaeudefuehrer_der_Lundharde#N-27 · Yachthafen Nesborg · B]]

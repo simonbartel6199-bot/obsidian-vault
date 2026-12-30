@@ -1,0 +1,30 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: LU-P-00261
+welt: "[[Lundharde]]"
+aliases: ["LU-P-00261"]
+alter: 24
+viertel: ["[[Nordhörn]]"]
+organisation: []
+rolle: "Studentin des Küsteningenieurwesens"
+ort: ["[[Nordhörn]]"]
+ort_art: "Viertel"
+quelle: ["Buch_der_Menschen_Reetum"]
+tags: [lundharde, stichwort, person, entwurf]
+---
+# Milena Sass
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+24 Jahre · Studentin des Küsteningenieurwesens · Nordhörn
+
+## Stichworte
+- seine Enkelin, wohnt bei ihm, weil das Zimmer da ist und die Miete im Kaiviertel nicht
+
+## Verbunden mit
+- [[Nordhörn]] · [[Kaiviertel]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Reetum#Nordhörn]]

@@ -1,0 +1,35 @@
+---
+typ: bauwerk
+dokumentart: abgeleitet
+welt: "[[Lundharde]]"
+aliases: ["N-01", "Dom St. Petri"]
+liegt_in: "[[Domhalbinsel]]"
+nummer: N-01
+stufe: "—"
+zeit: "ab 1170, Ausbau bis ins 16. Jahrhundert"
+stil: "Gotik mit Renaissance-Überformung"
+adresse: "Domplatz 1"
+quelle: ["Gebaeudefuehrer_der_Lundharde"]
+tags: [lundharde, stichwort, bauwerk, entwurf]
+---
+# Dom St. Petri (Nesborg)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Baujahr: ab 1170, Ausbau bis ins 16. Jahrhundert · Stil: Gotik mit Renaissance-Überformung · Standort: Domblock auf der Domhalbinsel · Adresse: Domplatz 1
+
+## Stichworte
+- Eigenes Häuserbuch — die exakte Architektur steht hier, Funktionen, Fenster, Ausstattung und Geschichte im Kompendium
+- Grundriss und Maße: Dreischiffige Basilika mit Querschiff, rundem Ostende und Chorumgang
+- Die Westfassade: Weißer Kalkstein aus den Brüchen bei Wittenburg — die einzige Seite, die nicht aus Backstein besteht
+- Die übrigen Fassaden: Backstein
+- Das Dach: Schiefer über allen Bauteilen, Kupfer auf der Vierungskuppel
+- Der Innenraum: Vorhalle
+- Die Nebenräume: Glockenstube
+
+## Verbunden mit
+- [[Domhalbinsel]] · [[Christmette]] · [[Domkonzert]] · [[Der Schatz der Lundburg]]
+
+## Fundstellen
+- [[Gebaeudefuehrer_der_Lundharde#N-01 · Dom St. Petri · —]]

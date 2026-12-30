@@ -3,13 +3,9 @@ dokumentart: kanon
 ---
 # Fuhrpark ÖPNV der Lundharde
 
-Alle Fahrzeuge des öffentlichen Nahverkehrs an einer Stelle — Busse, Züge,
-Fähren. Reines Nachschlagewerk: Teil A für die schnelle Zahl nach
-Fahrzeugtyp, Teil B für den genauen Einsatzort. Technische Daten und
-Ausstattung stehen im *ÖPNV-Buch der Lundharde*, hier nicht wiederholt.
+Alle Fahrzeuge des öffentlichen Nahverkehrs an einer Stelle — Busse, Züge, Fähren. Reines Nachschlagewerk: Teil A für die schnelle Zahl nach Fahrzeugtyp, Teil B für den genauen Einsatzort. Technische Daten und Ausstattung stehen im *ÖPNV-Buch der Lundharde*, hier nicht wiederholt.
 
-**Einsatzfahrzeuge (Feuerwehr, Rettungsdienst, THW, Polizei) stehen
-separat im** *Fuhrparkdokument der Lundharde*.
+**Einsatzfahrzeuge (Feuerwehr, Rettungsdienst, THW, Polizei) stehen separat im** *Fuhrparkdokument der Lundharde*.
 
 ---
 
@@ -41,21 +37,17 @@ Volvo 7900 Electric · Volvo 8900 Electric · Volvo 7800 Electric
 **Nesborg — Stadtwerke Nesborg, 16 Fahrzeuge**
 Solaris Urbino 18 electric · Solaris Urbino 10,5 electric · MAN Lion's City E
 
-**Regio — Nordbus Lundharde, 19 Fahrzeuge plus 8 Reserve**
-Solaris U15 LE electric (Seeland) · Mercedes-Benz Citaro Ü
-(Überlandlinien) · Mercedes-Benz Intouro (Bergland: Holtum, Osterlund)
+**Regio — Nordbus Lundharde, 19 Fahrzeuge plus 8 Reserve** Solaris U15 LE electric (Seeland) · Mercedes-Benz Citaro Ü (Überlandlinien) · Mercedes-Benz Intouro (Bergland: Holtum, Osterlund)
 
 ### Züge
 
-**RE 1** — Twindexx Vario, Doppelstock, Hauptlast zwischen den Städten
-**RB 1** — Talent 2, Triebzug, Nebenstrecke nach Langby
+**RE 1** — Twindexx Vario, Doppelstock, Hauptlast zwischen den Städten **RB 1** — Talent 2, Triebzug, Nebenstrecke nach Langby
 
 ### Schiffe
 
 **Betreiber der lokalen Fähren und Seelinien: Kreisfähren Lundharde.**
 
-**Autofähre Norderhavn – Sandhörn:** Westersund
-**Personenfähre Norderhavn – Bakendorp:** Bakenoog I
+**Autofähre Norderhavn – Sandhörn:** Westersund **Personenfähre Norderhavn – Bakendorp:** Bakenoog I
 
 **Seelinien, drei Linien, sechs Schiffe:**
 - Linie 1 Nesborg – Reetum: **Lehne**, **Bardau**
@@ -63,8 +55,7 @@ Solaris U15 LE electric (Seeland) · Mercedes-Benz Citaro Ü
 - Linie 3 Frederikskoog – Reetum: **Erlenbek**, **Steenbek**
 - *(Name „Krumme Au" freigehalten für ein künftiges Ersatzschiff)*
 
-**Weiße Flotte Lundharde (Rundfahrten), fünf Schiffe:**
-Raddampfer Nixe · MS Reetum · MS Nesborg · MS Lundstern · MS Fischerwerder
+**Weiße Flotte Lundharde (Rundfahrten), fünf Schiffe:** Raddampfer Nixe · MS Reetum · MS Nesborg · MS Lundstern · MS Fischerwerder
 
 **Skandinavienfähren, Lundlinie, fünf Schiffe:**
 - Dänemark: **Kattegat**, **Skagerrak**
@@ -75,5 +66,4 @@ Raddampfer Nixe · MS Reetum · MS Nesborg · MS Lundstern · MS Fischerwerder
 
 ## Fertig
 
-Der Fuhrpark ÖPNV der Lundharde ist vollständig — 63 Busse, zwei
-Zuglinien, 18 Schiffe, alle nach Typ und Einsatzort sortiert.
+Der Fuhrpark ÖPNV der Lundharde ist vollständig — 63 Busse, zwei Zuglinien, 18 Schiffe, alle nach Typ und Einsatzort sortiert.

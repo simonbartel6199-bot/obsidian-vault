@@ -5,39 +5,31 @@ dokumentart: kanon
 
 Die **sechs Wehren außerhalb der beiden Städte** — Standort, harter Kern, Fuhrpark.
 
-*Reetum und Nesborg stehen in eigenen Büchern:* [[Feuerwehrbuch_Reetum|Feuerwehrbuch Reetum]] ·
-[[Feuerwehrbuch_Nesborg|Feuerwehrbuch Nesborg]]
+*Reetum und Nesborg stehen in eigenen Büchern:* [[Feuerwehrbuch_Reetum|Feuerwehrbuch Reetum]] · [[Feuerwehrbuch_Nesborg|Feuerwehrbuch Nesborg]]
 
-*Befehls- und Handlungsketten für alle Wehren:*
-[[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden der Lundharde]], Kapitel 4 und 5
+*Befehls- und Handlungsketten für alle Wehren:* [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden der Lundharde]], Kapitel 4 und 5
 
 ---
 
-**Fahrzeugdesign:** [[10 Welten/Lundharde/Plaene/Feuerwehr/Kreisdesign_Dorfwehren.svg|Kreisdesign Dorfwehren]] — das einheitliche
-Design der sechs Dorfwehren.
+**Fahrzeugdesign:** [[10 Welten/Lundharde/Plaene/Feuerwehr/Kreisdesign_Dorfwehren.svg|Kreisdesign Dorfwehren]] — das einheitliche Design der sechs Dorfwehren.
 
 ## 00 · Die Kreisebene
 
 ### Kreisbrandmeister
 
-**Detlev Sierk (57)**, hauptamtlich beim Kreis, aus der Reetumer Wehr. Aufsicht über
-alle acht Ortswehren, Vertretung bei überörtlichen Lagen, **Beschaffungsplanung**.
+**Detlev Sierk (57)**, hauptamtlich beim Kreis, aus der Reetumer Wehr. Aufsicht über alle acht Ortswehren, Vertretung bei überörtlichen Lagen, **Beschaffungsplanung**.
 
 *Ausführlich im* **[[Kreisbuch_der_Lundharde|Kreisbuch der Lundharde]]** *— einschließlich seines Faxgeräts.*
 
 ### Integrierte Leitstelle
 
-**Sitz: Feuerwache am Wall in Reetum**, dem ehemaligen Zeughaus. Zuständig für
-**Feuerwehr und Rettungsdienst des ganzen Kreises**.
+**Sitz: Feuerwache am Wall in Reetum**, dem ehemaligen Zeughaus. Zuständig für **Feuerwehr und Rettungsdienst des ganzen Kreises**.
 
-**18 Beschäftigte:** vier Schichtgruppen à vier Disponenten, dazu Leitung und
-Technik. Rund um die Uhr sitzen **zwei bis drei** auf der Schiene — bei größeren
-Lagen wird aus der Freizeit nachgerufen.
+**18 Beschäftigte:** vier Schichtgruppen à vier Disponenten, dazu Leitung und Technik. Rund um die Uhr sitzen **zwei bis drei** auf der Schiene — bei größeren Lagen wird aus der Freizeit nachgerufen.
 
 ### Das Beschaffungssystem
 
-**Beschafft wird nach Bedarf und Verfügbarkeit, nie doppelt, wo Nachbarn sich ergänzen
-können.**
+**Beschafft wird nach Bedarf und Verfügbarkeit, nie doppelt, wo Nachbarn sich ergänzen können.**
 
 | | |
 |---|---|
@@ -62,11 +54,9 @@ können.**
 
 ### Keine Ausrückordnung
 
-**Die sechs Dorfwehren haben keine.** Alle werden alarmiert; wer kommt, besetzt das
-nächste Fahrzeug.
+**Die sechs Dorfwehren haben keine.** Alle werden alarmiert; wer kommt, besetzt das nächste Fahrzeug.
 
-**Besatzung in den Tabellen ist die Zahl der Plätze, nicht die Einsatzbesetzung.** LF
-und HLF haben nach Norm neun — **voll besetzt fährt keines.**
+**Besatzung in den Tabellen ist die Zahl der Plätze, nicht die Einsatzbesetzung.** LF und HLF haben nach Norm neun — **voll besetzt fährt keines.**
 
 ---
 
@@ -98,47 +88,27 @@ und HLF haben nach Norm neun — **voll besetzt fährt keines.**
 
 ### Harter Kern
 
-**Pieter de Vries (52), Schuhmanufaktur.** Ein Meter neunzig, schmal, mit hängenden
-Schultern von der Arbeit über dem Leisten. Dünnes graues Haar, das er sich selbst
-schneidet. Verheiratet, zwei erwachsene Kinder. **Seit dreißig Jahren in der Wehr, ohne
-je eine Funktion angestrebt zu haben. Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit
-dem Colsman.**
+**Pieter de Vries (52), Schuhmanufaktur.** Ein Meter neunzig, schmal, mit hängenden Schultern von der Arbeit über dem Leisten. Dünnes graues Haar, das er sich selbst schneidet. Verheiratet, zwei erwachsene Kinder. **Seit dreißig Jahren in der Wehr, ohne je eine Funktion angestrebt zu haben. Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.**
 
-**Fenna Bakker (34), Kranführerin im Kleinen Hafen. Seit 2018 dabei, 8 Jahre, Colsman AL·EX 015.** Kräftig gebaut, breite Schultern,
-blondes Haar zum Knoten gesteckt. Ledig. **Fährt das WLF, weil sie das Verlasten
-beruflich macht.**
+**Fenna Bakker (34), Kranführerin im Kleinen Hafen. Seit 2018 dabei, 8 Jahre, Colsman AL·EX 015.** Kräftig gebaut, breite Schultern, blondes Haar zum Knoten gesteckt. Ledig. **Fährt das WLF, weil sie das Verlasten beruflich macht.**
 
-**Teunis Blom (41), Bäckergeselle bei Hattendorf. Seit 2013 dabei, 13 Jahre, Colsman AL·EX 015.** Mittelgroß, rundlich, kahler Kopf
-und roter Bart. Verheiratet, drei Kinder. **Steht um vier auf und ist bei Nachtalarmen
-meist als Erster am Haus.**
+**Teunis Blom (41), Bäckergeselle bei Hattendorf. Seit 2013 dabei, 13 Jahre, Colsman AL·EX 015.** Mittelgroß, rundlich, kahler Kopf und roter Bart. Verheiratet, drei Kinder. **Steht um vier auf und ist bei Nachtalarmen meist als Erster am Haus.**
 
-**Maartje van Dam (29), Seglerschneiderin. Seit 2020 dabei, 6 Jahre, Colsman AL·EX 015.** Sehr klein, sehnig, dunkle Locken unter
-einer Mütze, die sie auch drinnen trägt. Ledig. Näht Persenninge bei van Dijk.
+**Maartje van Dam (29), Seglerschneiderin. Seit 2020 dabei, 6 Jahre, Colsman AL·EX 015.** Sehr klein, sehnig, dunkle Locken unter einer Mütze, die sie auch drinnen trägt. Ledig. Näht Persenninge bei van Dijk.
 
-**Gerrit Koster (47), Silomeister am Schüttgutliegeplatz. Seit 2010 dabei, 16 Jahre, Colsman AL·EX 015.** Untersetzt, kurzer Nacken,
-tiefe Falten von der Sonne. Verheiratet. **Kennt jede Pumpe und jeden Kompressor im
-Hafen.**
+**Gerrit Koster (47), Silomeister am Schüttgutliegeplatz. Seit 2010 dabei, 16 Jahre, Colsman AL·EX 015.** Untersetzt, kurzer Nacken, tiefe Falten von der Sonne. Verheiratet. **Kennt jede Pumpe und jeden Kompressor im Hafen.**
 
-**Aaltje de Haan (38), Kaffeerösterin. Seit 2016 dabei, 10 Jahre, Colsman AL·EX 015.** Groß, hager, sehr helle Haut, rotblondes Haar
-zum Zopf. Verheiratet, zwei Kinder. Hat die Rösterei nach der Ausbildung übernommen.
+**Aaltje de Haan (38), Kaffeerösterin. Seit 2016 dabei, 10 Jahre, Colsman AL·EX 015.** Groß, hager, sehr helle Haut, rotblondes Haar zum Zopf. Verheiratet, zwei Kinder. Hat die Rösterei nach der Ausbildung übernommen.
 
-**Evert Vink (55), Marschbauer. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Schwer, langsam, weißer Vollbart. Verwitwet. **Kennt
-jeden Feldweg im Koog und jede Zufahrt zum Wasser.**
+**Evert Vink (55), Marschbauer. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Schwer, langsam, weißer Vollbart. Verwitwet. **Kennt jeden Feldweg im Koog und jede Zufahrt zum Wasser.**
 
-**Willemke Scholten (31), Rangiererin am Ladegleis. Seit 2019 dabei, 7 Jahre, Colsman AL·EX 015.** Athletisch, sommersprossig,
-kurzgeschorenes dunkles Haar. Ledig. Kuppelt Güterwagen, wenn welche kommen.
+**Willemke Scholten (31), Rangiererin am Ladegleis. Seit 2019 dabei, 7 Jahre, Colsman AL·EX 015.** Athletisch, sommersprossig, kurzgeschorenes dunkles Haar. Ledig. Kuppelt Güterwagen, wenn welche kommen.
 
 ### Erweiterter Kern
 
 **Acht namentlich erfasst — der Rest bleibt Zahl.**
 
-Bernd-Christian de Jong (54), Grachtenhaus am Markt, repariert jedes Fahrrad im Ort · Grietje
-van der Meer (48), Bäckerei, kennt jeden Namen im Umkreis · Willem de Groot (37),
-Schiffszimmerer, spricht selten, arbeitet schnell · Lisa-Sara Jonker (29),
-Kindergärtnerin, singt beim Löschen mit · Cornelis Veenstra (61), Rentner, ehemals
-Deichvogt, erzählt gern vom alten Koog · Marijke van Beek (33), Käserei, bringt immer
-Käse zur Übung mit · Bastiaan Schipper (45), Bootsverleih am Anleger, kennt jede
-Gracht auswendig · Dieuwke de Graaf (52), Näherin, flickt die Uniformen selbst
+Bernd-Christian de Jong (54), Grachtenhaus am Markt, repariert jedes Fahrrad im Ort · Grietje van der Meer (48), Bäckerei, kennt jeden Namen im Umkreis · Willem de Groot (37), Schiffszimmerer, spricht selten, arbeitet schnell · Lisa-Sara Jonker (29), Kindergärtnerin, singt beim Löschen mit · Cornelis Veenstra (61), Rentner, ehemals Deichvogt, erzählt gern vom alten Koog · Marijke van Beek (33), Käserei, bringt immer Käse zur Übung mit · Bastiaan Schipper (45), Bootsverleih am Anleger, kennt jede Gracht auswendig · Dieuwke de Graaf (52), Näherin, flickt die Uniformen selbst
 
 ### Qualifikationen nach FwDV 2
 
@@ -193,8 +163,7 @@ Sieben Stück, alle für das WLF **3/65-1**. Kennung nach dem Muster **3/AB-**.
 
 ### Rollcontainer auf dem GW-L 1
 
-Sechs Stück, **parallel verlastet** — die Wasserversorgung ist damit unabhängig vom
-Wechsellader verfügbar.
+Sechs Stück, **parallel verlastet** — die Wasserversorgung ist damit unabhängig vom Wechsellader verfügbar.
 
 | Rollcontainer | Inhalt |
 |---|---|
@@ -207,8 +176,7 @@ Wechsellader verfügbar.
 
 ### Warum diese Zusammenstellung
 
-**Wenn es an der Lehne brennt**, fährt das **WLF mit dem AB Waldbrand** und der
-**GW-L 1 mit Wasserförderung und Schlauch gleichzeitig** hinaus.
+**Wenn es an der Lehne brennt**, fährt das **WLF mit dem AB Waldbrand** und der **GW-L 1 mit Wasserförderung und Schlauch gleichzeitig** hinaus.
 
 ### Rettungsdienst am Ort
 
@@ -233,8 +201,7 @@ Wechsellader verfügbar.
 | **erweiterter Kern** | 28 |
 | **Jugendfeuerwehr** | 14 |
 
-**Die Besonderheit:** Ein großer Teil der Aktiven arbeitet in **Reetum**. **Der harte
-Kern besteht deshalb aus Leuten, die am Ort arbeiten** — sonst wäre tagsüber niemand da.
+**Die Besonderheit:** Ein großer Teil der Aktiven arbeitet in **Reetum**. **Der harte Kern besteht deshalb aus Leuten, die am Ort arbeiten** — sonst wäre tagsüber niemand da.
 
 ### Führung
 
@@ -246,40 +213,25 @@ Kern besteht deshalb aus Leuten, die am Ort arbeiten** — sonst wäre tagsüber
 
 ### Harter Kern
 
-**Rainer Voigt (44), Landmaschinenmechaniker. Seit 2012 dabei, 14 Jahre, Colsman AL·EX 015.** Sehr groß, gebeugt, Hände voller alter
-Schnitte, dünnes blondes Haar. Verheiratet, zwei Kinder. Arbeitet in Rathjes Werkstatt
-und ist tagsüber **zwanzig Meter vom Gerätehaus entfernt**.
+**Rainer Voigt (44), Landmaschinenmechaniker. Seit 2012 dabei, 14 Jahre, Colsman AL·EX 015.** Sehr groß, gebeugt, Hände voller alter Schnitte, dünnes blondes Haar. Verheiratet, zwei Kinder. Arbeitet in Rathjes Werkstatt und ist tagsüber **zwanzig Meter vom Gerätehaus entfernt**.
 
-**Marga Rine (36), Bäckerin an der Langen Straße. Seit 2017 dabei, 9 Jahre, Colsman AL·EX 015.** Rundlich, dunkle Augenbrauen,
-schwarzes Haar zum Knoten. Geschieden, ein Kind. Ihr Laden liegt im Innendorf — **sie
-kann sofort schließen.**
+**Marga Rine (36), Bäckerin an der Langen Straße. Seit 2017 dabei, 9 Jahre, Colsman AL·EX 015.** Rundlich, dunkle Augenbrauen, schwarzes Haar zum Knoten. Geschieden, ein Kind. Ihr Laden liegt im Innendorf — **sie kann sofort schließen.**
 
-**Habbo Eggers (58), Fährmann im Ruhestand. Seit 2011 dabei, 15 Jahre, Colsman AL·EX 015.** Klein, breit, weißer Schnurrbart, ein Ohr
-taub. Verwitwet. Fuhr vierzig Jahre auf dem See, ist seit drei Jahren zu Hause — **und
-deshalb immer da.**
+**Habbo Eggers (58), Fährmann im Ruhestand. Seit 2011 dabei, 15 Jahre, Colsman AL·EX 015.** Klein, breit, weißer Schnurrbart, ein Ohr taub. Verwitwet. Fuhr vierzig Jahre auf dem See, ist seit drei Jahren zu Hause — **und deshalb immer da.**
 
-**Tanja Lohse (27), Gärtnerin. Seit 2021 dabei, 5 Jahre, Colsman AL·EX 015.** Groß, sehnig, blondes Haar unter einem Tuch,
-sonnenverbrannte Unterarme. Ledig. Betreut die Gärten im Außendorf.
+**Tanja Lohse (27), Gärtnerin. Seit 2021 dabei, 5 Jahre, Colsman AL·EX 015.** Groß, sehnig, blondes Haar unter einem Tuch, sonnenverbrannte Unterarme. Ledig. Betreut die Gärten im Außendorf.
 
-**Wiard Bruhn (49), Kfz-Meister. Seit 2009 dabei, 17 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Gedrungen, kahl, Brille mit dickem Rahmen.
-Verheiratet, drei Kinder. Eigene Werkstatt am Ortsrand — **er repariert alles, was der
-V-LKW an Anbauten hat.**
+**Wiard Bruhn (49), Kfz-Meister. Seit 2009 dabei, 17 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Gedrungen, kahl, Brille mit dickem Rahmen. Verheiratet, drei Kinder. Eigene Werkstatt am Ortsrand — **er repariert alles, was der V-LKW an Anbauten hat.**
 
-**Hilke Wriedt (41), Postzustellerin. Seit 2015 dabei, 11 Jahre, Colsman AL·EX 015.** Mittelgroß, kurzes graues Haar, obwohl sie noch
-jung ist. Verheiratet. Fährt vormittags die Runde und ist danach frei.
+**Hilke Wriedt (41), Postzustellerin. Seit 2015 dabei, 11 Jahre, Colsman AL·EX 015.** Mittelgroß, kurzes graues Haar, obwohl sie noch jung ist. Verheiratet. Fährt vormittags die Runde und ist danach frei.
 
-**Fabian Jarchow (33), Kaufmann. Seit 2018 dabei, 8 Jahre, Colsman AL·EX 015.** Sehr schlank, hochgewachsen, dichter dunkler Bart.
-Ledig. Führt den Laden neben der Schifferkirche.
+**Fabian Jarchow (33), Kaufmann. Seit 2018 dabei, 8 Jahre, Colsman AL·EX 015.** Sehr schlank, hochgewachsen, dichter dunkler Bart. Ledig. Führt den Laden neben der Schifferkirche.
 
 ### Erweiterter Kern
 
 **Ziel: 15 benannte Personen der Wehr — fünf neu.**
 
-Hans-Jürgen Petersen-Nommensen (56), Tischlerei im Innendorf, baut jeden Sarg selbst · Marie-Luise
-Cordes (44), Kaufmannsladen an der Langen Straße, kennt jeden Kredit im Kopf · Jan-Ole
-Struck (28), Elektriker, jüngster im erweiterten Kern · Ann-Kathrin Voss-Paulsen (37),
-Krankenpflegerin, pendelt nach Reetum · Peter-Ove Dircks (49), Landwirt im Außendorf,
-bringt seinen Trecker mit
+Hans-Jürgen Petersen-Nommensen (56), Tischlerei im Innendorf, baut jeden Sarg selbst · Marie-Luise Cordes (44), Kaufmannsladen an der Langen Straße, kennt jeden Kredit im Kopf · Jan-Ole Struck (28), Elektriker, jüngster im erweiterten Kern · Ann-Kathrin Voss-Paulsen (37), Krankenpflegerin, pendelt nach Reetum · Peter-Ove Dircks (49), Landwirt im Außendorf, bringt seinen Trecker mit
 
 ### Qualifikationen nach FwDV 2
 
@@ -322,14 +274,11 @@ bringt seinen Trecker mit
 
 ### Warum diese Zusammenstellung
 
-**Der Ort liegt am Fluss im offenen Flachland an der Landstraße** — ohne eigene
-Wasserrettung und ohne Wechsellader. Jeder Rollcontainer beantwortet eine dieser
-Lagen.
+**Der Ort liegt am Fluss im offenen Flachland an der Landstraße** — ohne eigene Wasserrettung und ohne Wechsellader. Jeder Rollcontainer beantwortet eine dieser Lagen.
 
 ### Rettungsdienst am Ort
 
-**RTW** (TIGIS N20 mit Wechselkoffer-System) und **First Responder** (BMW X3
-xDrive20d).
+**RTW** (TIGIS N20 mit Wechselkoffer-System) und **First Responder** (BMW X3 xDrive20d).
 
 ---
 
@@ -339,8 +288,7 @@ xDrive20d).
 
 ### Standort
 
-**Gerätehaus an der Dorfstraße**, zwischen zwei Gassen eingepasst, **zwei Tore zur
-Fahrbahn**.
+**Gerätehaus an der Dorfstraße**, zwischen zwei Gassen eingepasst, **zwei Tore zur Fahrbahn**.
 
 ### Stärke
 
@@ -361,43 +309,25 @@ Fahrbahn**.
 
 ### Harter Kern
 
-**Ernst Fall (56), Netzmacher. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Klein und stämmig, weißes Haar, Hände von der Arbeit
-verformt. Verheiratet. Werkstatt im Erdgeschoss am Kai — **im Winter die meiste
-Arbeit**.
+**Ernst Fall (56), Netzmacher. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Klein und stämmig, weißes Haar, Hände von der Arbeit verformt. Verheiratet. Werkstatt im Erdgeschoss am Kai — **im Winter die meiste Arbeit**.
 
-**Nina Prahl (32), Räucherei. Seit 2019 dabei, 7 Jahre, Colsman AL·EX 015.** Groß, kräftig, dunkle Locken, **riecht immer ein wenig
-nach Buchenrauch**. Ledig, ein Kind. Hinterhof im Hafenviertel.
+**Nina Prahl (32), Räucherei. Seit 2019 dabei, 7 Jahre, Colsman AL·EX 015.** Groß, kräftig, dunkle Locken, **riecht immer ein wenig nach Buchenrauch**. Ledig, ein Kind. Hinterhof im Hafenviertel.
 
-**Kai Mauer (45), Hafenarbeiter in Norderhavn. Seit 2012 dabei, 14 Jahre, Colsman AL·EX 015.** Sehr schlank, sonnengegerbt, kurzer
-Bart. Verheiratet, zwei Kinder. Fährt mit der Frühfähre — **bei Tagalarm ist er nicht
-da, abends immer.**
+**Kai Mauer (45), Hafenarbeiter in Norderhavn. Seit 2012 dabei, 14 Jahre, Colsman AL·EX 015.** Sehr schlank, sonnengegerbt, kurzer Bart. Verheiratet, zwei Kinder. Fährt mit der Frühfähre — **bei Tagalarm ist er nicht da, abends immer.**
 
-**Martina Brandt (39), Segelmacherin. Seit 2015 dabei, 11 Jahre, Colsman AL·EX 015.** Mittelgroß, blond, schmales Gesicht.
-Verheiratet. Näht am Yachthafen und **kennt jedes Boot**.
+**Martina Brandt (39), Segelmacherin. Seit 2015 dabei, 11 Jahre, Colsman AL·EX 015.** Mittelgroß, blond, schmales Gesicht. Verheiratet. Näht am Yachthafen und **kennt jedes Boot**.
 
-**Hans-Peter Baasch (61), Schlosser. Seit 2002 dabei, 24 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Untersetzt, kahl, Brille. Verwitwet. Macht Beschläge
-und Winden — und hält das HLF 10 in Schuss.
+**Hans-Peter Baasch (61), Schlosser. Seit 2002 dabei, 24 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Untersetzt, kahl, Brille. Verwitwet. Macht Beschläge und Winden — und hält das HLF 10 in Schuss.
 
-**Lena Timm (26), Strandverwaltung. Seit 2023 dabei, 3 Jahre, Dräger HPS SafeGuard.** Hochgewachsen, rothaarig, Sommersprossen. Ledig.
-Jüngste in der Wehr, im Sommer den ganzen Tag draußen.
+**Lena Timm (26), Strandverwaltung. Seit 2023 dabei, 3 Jahre, Dräger HPS SafeGuard.** Hochgewachsen, rothaarig, Sommersprossen. Ledig. Jüngste in der Wehr, im Sommer den ganzen Tag draußen.
 
-**Lennart Seifert (27), hauptberuflich Feuerwehrmann in Nesborg. Seit
-2021 dabei, 5 Jahre, Colsman AL·EX 015.** Kompakt, athletisch,
-Slick-Back-Haar, Tattoo-Sleeve am rechten Arm. Wohnt im oberen
-Dorfteil, in Beziehung mit Elodie. Übernimmt je nach Lage
-Gruppenführer-, Zugführer- oder Trupprolle — die einzige Person der
-Wehr mit hauptamtlicher Ausbildung im Rücken. *Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]].*
+**Lennart Seifert (27), hauptberuflich Feuerwehrmann in Nesborg. Seit 2021 dabei, 5 Jahre, Colsman AL·EX 015.** Kompakt, athletisch, Slick-Back-Haar, Tattoo-Sleeve am rechten Arm. Wohnt im oberen Dorfteil, in Beziehung mit Elodie. Übernimmt je nach Lage Gruppenführer-, Zugführer- oder Trupprolle — die einzige Person der Wehr mit hauptamtlicher Ausbildung im Rücken. *Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]].*
 
 ### Erweiterter Kern
 
 **Ziel: 15 benannte Personen der Wehr — sechs neu.**
 
-Hanne-Marie Petersen-Cordes (39), Fischverarbeitung im Hafenviertel, spült Netze im Schlaf
-sauber · Karsten-Otto Fock (52), Bootsbauer, flickt auch fremde Kähne · Karin-Marie Andresen (31),
-Erzieherin, bringt jedes Jahr eine Klasse zum Gerätehaus · Sven-Jürgen Matzen (46), Deichvogt,
-kennt jede schwache Stelle · Renate Hoyer (58), Rentnerin, war Krankenschwester, macht
-Erste-Hilfe-Kurse · Klaus Duncker (35), Zimmermann, baut jedes Jahr die Standbühne fürs
-Dorffest
+Hanne-Marie Petersen-Cordes (39), Fischverarbeitung im Hafenviertel, spült Netze im Schlaf sauber · Karsten-Otto Fock (52), Bootsbauer, flickt auch fremde Kähne · Karin-Marie Andresen (31), Erzieherin, bringt jedes Jahr eine Klasse zum Gerätehaus · Sven-Jürgen Matzen (46), Deichvogt, kennt jede schwache Stelle · Renate Hoyer (58), Rentnerin, war Krankenschwester, macht Erste-Hilfe-Kurse · Klaus Duncker (35), Zimmermann, baut jedes Jahr die Standbühne fürs Dorffest
 
 ### Qualifikationen nach FwDV 2
 
@@ -435,8 +365,7 @@ Dorffest
 
 ## 04 · Bakendorp — Kennung 6
 
-**Die Inselwehr.** Autofreie Insel, Fähre von Norderhavn, keine Verstärkung, die über
-Land käme.
+**Die Inselwehr.** Autofreie Insel, Fähre von Norderhavn, keine Verstärkung, die über Land käme.
 
 ### Standort
 
@@ -451,57 +380,39 @@ Land käme.
 | **erweiterter Kern** | 17 |
 | **Jugendfeuerwehr** | 9 |
 
-**Zwei der neun hauptamtlichen Seenotretter sind Mitglied**, aber **nicht im harten
-Kern**: Wer Wache hat, ist an Bord und fällt aus.
+**Zwei der neun hauptamtlichen Seenotretter sind Mitglied**, aber **nicht im harten Kern**: Wer Wache hat, ist an Bord und fällt aus.
 
-**Auf einer Insel mit 700 Einwohnern kann man auf neun ausgebildete Leute nicht
-verzichten — verlassen kann man sich auf sie aber auch nicht.**
+**Auf einer Insel mit 700 Einwohnern kann man auf neun ausgebildete Leute nicht verzichten — verlassen kann man sich auf sie aber auch nicht.**
 
 ### Führung
 
-**Ede Sievertsen (52), Wehrführer. Seit 2000 dabei, 26 Jahre, Colsman AL·EX 015.** Kräftig, wettergegerbt, ruhig. Hauptberuflich beim
-Bauhof der Inselverwaltung — kennt das TLF 16/25 seit seiner Jugend und weiß, wo es leckt.
+**Ede Sievertsen (52), Wehrführer. Seit 2000 dabei, 26 Jahre, Colsman AL·EX 015.** Kräftig, wettergegerbt, ruhig. Hauptberuflich beim Bauhof der Inselverwaltung — kennt das TLF 16/25 seit seiner Jugend und weiß, wo es leckt.
 
-**Christian Boldt (48), Gruppenführer. Seit 2011 dabei, 15 Jahre, Colsman AL·EX 015.** Mittelgroß, kräftig, kurzes graues Haar.
-Verheiratet, zwei Kinder. Bauhof der Inselverwaltung — **auf einer autofreien Insel ist
-er derjenige, der die Wege kennt.**
+**Christian Boldt (48), Gruppenführer. Seit 2011 dabei, 15 Jahre, Colsman AL·EX 015.** Mittelgroß, kräftig, kurzes graues Haar. Verheiratet, zwei Kinder. Bauhof der Inselverwaltung — **auf einer autofreien Insel ist er derjenige, der die Wege kennt.**
 
-**Carina Rickert (37), Stellvertreterin. Seit 2017 dabei, 9 Jahre, Colsman AL·EX 015.** Schlank, dunkel, kurzer Bob. Verheiratet.
-Führt eine Pension mit vierzehn Betten, **im Winter frei**.
+**Carina Rickert (37), Stellvertreterin. Seit 2017 dabei, 9 Jahre, Colsman AL·EX 015.** Schlank, dunkel, kurzer Bob. Verheiratet. Führt eine Pension mit vierzehn Betten, **im Winter frei**.
 
-**Georg Ipsen (54), Gerätewart. Seit 2002 dabei, 24 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Untersetzt, weißer Bart, langsam. Verwitwet. Betreut
-das TLF 16/25, seit er dreißig ist — **er sagt, es sei besser als sein Ruf.**
+**Georg Ipsen (54), Gerätewart. Seit 2002 dabei, 24 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Untersetzt, weißer Bart, langsam. Verwitwet. Betreut das TLF 16/25, seit er dreißig ist — **er sagt, es sei besser als sein Ruf.**
 
 ### Harter Kern
 
-**Beate Lembke (43), Küstenpflege. Seit 2013 dabei, 13 Jahre, Colsman AL·EX 015.** Groß, sehnig, wetterfest, immer eine Kappe.
-Verheiratet, ein Kind. Unterwegs auf Dünen und Salzwiesen — **kennt jeden Zugang zum
-Strand.**
+**Beate Lembke (43), Küstenpflege. Seit 2013 dabei, 13 Jahre, Colsman AL·EX 015.** Groß, sehnig, wetterfest, immer eine Kappe. Verheiratet, ein Kind. Unterwegs auf Dünen und Salzwiesen — **kennt jeden Zugang zum Strand.**
 
-**Albert Tross (29), Fischer. Seit 2020 dabei, 6 Jahre, Colsman AL·EX 015.** Sehr jung wirkend, blond, schmal. Ledig. Fährt mit seinem
-Vater, **ist bei Ostwind an Land**.
+**Albert Tross (29), Fischer. Seit 2020 dabei, 6 Jahre, Colsman AL·EX 015.** Sehr jung wirkend, blond, schmal. Ledig. Fährt mit seinem Vater, **ist bei Ostwind an Land**.
 
-**Monika Fock (51), Kaufmannsladen. Seit 2008 dabei, 18 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Klein, rund, silberne Kurzhaarfrisur. Geschieden.
-**Ihr Laden liegt gegenüber dem Feuerwehrhaus.**
+**Monika Fock (51), Kaufmannsladen. Seit 2008 dabei, 18 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Klein, rund, silberne Kurzhaarfrisur. Geschieden. **Ihr Laden liegt gegenüber dem Feuerwehrhaus.**
 
-**Sebastian Gronau (35), Strandverwaltung. Seit 2017 dabei, 9 Jahre, Colsman AL·EX 015.** Hochgewachsen, tätowierte Unterarme,
-dunkler Zopf. Ledig. Im Sommer draußen, im Winter im Bauhof.
+**Sebastian Gronau (35), Strandverwaltung. Seit 2017 dabei, 9 Jahre, Colsman AL·EX 015.** Hochgewachsen, tätowierte Unterarme, dunkler Zopf. Ledig. Im Sommer draußen, im Winter im Bauhof.
 
-**Verena Dallmann (40), Apothekenfiliale. Seit 2015 dabei, 11 Jahre, Colsman AL·EX 015.** Mittelgroß, Brille, brünett. Verheiratet,
-zwei Kinder. **Die Einzige mit medizinischer Ausbildung neben der Ärztin.**
+**Verena Dallmann (40), Apothekenfiliale. Seit 2015 dabei, 11 Jahre, Colsman AL·EX 015.** Mittelgroß, Brille, brünett. Verheiratet, zwei Kinder. **Die Einzige mit medizinischer Ausbildung neben der Ärztin.**
 
-**Hartmut Cordts (59), Fährbetrieb. Seit 2005 dabei, 21 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Breit, schwer, tiefe Stimme. Verheiratet. Macht
-die Leinen am Anleger fest — **und ist damit immer am Hafen.**
+**Hartmut Cordts (59), Fährbetrieb. Seit 2005 dabei, 21 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Breit, schwer, tiefe Stimme. Verheiratet. Macht die Leinen am Anleger fest — **und ist damit immer am Hafen.**
 
 ### Erweiterter Kern
 
 **Ziel: 15 benannte Personen der Wehr — sechs neu.**
 
-Kirsten-Christa Petersen-Ahlfsen (44), arbeitet in der Pension, kennt jeden Gast beim Namen · Jens-Ove
-Andersen (37), Fischer, fährt seit der Jugend mit · Eva-Kathrin Brandt-Sörensen (29),
-Kellnerin im Fährcafé, lacht viel · Karl-Peter Lorenzen-Carstensen (52), Zimmermann, baute die neue
-Bootsbrücke mit · Marie-Ann Reimers-Clausen (33), Krankenschwester, pendelt zum Festland · Bernd
-Struve (58), Ruheständler, war Deichgräf, kennt jede Flut
+Kirsten-Christa Petersen-Ahlfsen (44), arbeitet in der Pension, kennt jeden Gast beim Namen · Jens-Ove Andersen (37), Fischer, fährt seit der Jugend mit · Eva-Kathrin Brandt-Sörensen (29), Kellnerin im Fährcafé, lacht viel · Karl-Peter Lorenzen-Carstensen (52), Zimmermann, baute die neue Bootsbrücke mit · Marie-Ann Reimers-Clausen (33), Krankenschwester, pendelt zum Festland · Bernd Struve (58), Ruheständler, war Deichgräf, kennt jede Flut
 
 ### Qualifikationen nach FwDV 2
 
@@ -534,14 +445,9 @@ Struve (58), Ruheständler, war Deichgräf, kennt jede Flut
 
 ### Die DGzRS-Station Bakendorp
 
-**Keine Feuerwehr und kein Rettungsdienst.** Die **Deutsche Gesellschaft zur Rettung
-Schiffbrüchiger** finanziert sich ausschließlich durch Spenden und ist **keine
-staatliche Einrichtung**. Sie steht hier, weil sie die einzige Einheit des Kreises für
-Notfälle auf See ist.
+**Keine Feuerwehr und kein Rettungsdienst.** Die **Deutsche Gesellschaft zur Rettung Schiffbrüchiger** finanziert sich ausschließlich durch Spenden und ist **keine staatliche Einrichtung**. Sie steht hier, weil sie die einzige Einheit des Kreises für Notfälle auf See ist.
 
-**Warum hauptamtlich und warum diese Größe:** Bakenoog liegt am Übergang vom Lundsee
-zur offenen See — **hinter der Insel kommt nichts mehr**. Der gesamte Seeverkehr nach
-Norderhavn führt vorbei.
+**Warum hauptamtlich und warum diese Größe:** Bakenoog liegt am Übergang vom Lundsee zur offenen See — **hinter der Insel kommt nichts mehr**. Der gesamte Seeverkehr nach Norderhavn führt vorbei.
 
 #### Der Seenotrettungskreuzer
 
@@ -556,15 +462,11 @@ Norderhavn führt vorbei.
 
 #### Die Besatzung
 
-**Neun Rettungsmänner in der Stammbesatzung, jeweils vier auf Wache.** Sie **leben und
-arbeiten rund um die Uhr an Bord** — anders als bei den kleineren Booten, deren
-Besatzungen in Stationsgebäuden wohnen. Das Stationsgebäude am Hafen ist Verwaltung
-und Werkstatt.
+**Neun Rettungsmänner in der Stammbesatzung, jeweils vier auf Wache.** Sie **leben und arbeiten rund um die Uhr an Bord** — anders als bei den kleineren Booten, deren Besatzungen in Stationsgebäuden wohnen. Das Stationsgebäude am Hafen ist Verwaltung und Werkstatt.
 
 **Alle sind Insulaner.** Sie wohnen in Bakendorp und gehen nach der Wache nach Hause.
 
-**Eine Wache besteht aus vier Mann:** ein Vormann, ein Maschinist, zwei Rettungsmänner.
-**Der neunte rotiert** und gleicht Urlaub und Krankheit aus.
+**Eine Wache besteht aus vier Mann:** ein Vormann, ein Maschinist, zwei Rettungsmänner. **Der neunte rotiert** und gleicht Urlaub und Krankheit aus.
 
 | Rolle | Wer |
 |---|---|
@@ -580,28 +482,21 @@ und Werkstatt.
 
 #### Schnittstelle zum Rettungsdienst
 
-**Wenn der Hubschrauber nicht fliegen kann** — nachts, bei Nebel, bei Sturm —, bringt
-der Kreuzer Patienten von Bakenoog aufs Festland. **Ein Nebeneffekt, nicht der Zweck
-der Station.**
+**Wenn der Hubschrauber nicht fliegen kann** — nachts, bei Nebel, bei Sturm —, bringt der Kreuzer Patienten von Bakenoog aufs Festland. **Ein Nebeneffekt, nicht der Zweck der Station.**
 
 ### Rettungsdienst am Ort
 
-**KTW und NEF** — kein RTW, kein Krankenhaus. Der KTW ist ein **WAS 500 E-RTW VSAV**,
-elektrisch, Iveco eDaily — auf der Insel reicht die Reichweite, und Diesel muss nicht
-mit der Fähre kommen. Transport aufs Festland per Luftrettung oder, wenn der
-Hubschrauber nicht fliegt, **per Boot**.
+**KTW und NEF** — kein RTW, kein Krankenhaus. Der KTW ist ein **WAS 500 E-RTW VSAV**, elektrisch, Iveco eDaily — auf der Insel reicht die Reichweite, und Diesel muss nicht mit der Fähre kommen. Transport aufs Festland per Luftrettung oder, wenn der Hubschrauber nicht fliegt, **per Boot**.
 
 ---
 
 ## 05 · Holtum — Kennung 7
 
-**Die ungewöhnlichste Wehr des Kreises.** Streusiedlung über 16,5 km², keine
-Ortslage, vier Kilometer Sandweg zwischen Nord und Süd.
+**Die ungewöhnlichste Wehr des Kreises.** Streusiedlung über 16,5 km², keine Ortslage, vier Kilometer Sandweg zwischen Nord und Süd.
 
 ### Standort
 
-**Das Gerätehaus ist ein Schuppen und zu klein.** Es steht dort, wo Platz war, nicht wo
-es sinnvoll wäre.
+**Das Gerätehaus ist ein Schuppen und zu klein.** Es steht dort, wo Platz war, nicht wo es sinnvoll wäre.
 
 **Deshalb stehen zwei Fahrzeuge auswärts:**
 
@@ -613,8 +508,7 @@ es sinnvoll wäre.
 
 ### Besonderheiten
 
-- **Einsatzkleidung hängt zu Hause**, nicht im Gerätehaus — bei vier Kilometern Sandweg
-  wäre der Umweg verlorene Zeit
+- **Einsatzkleidung hängt zu Hause**, nicht im Gerätehaus — bei vier Kilometern Sandweg wäre der Umweg verlorene Zeit
 - **Alarmierung über Sirene** — Funkmelder haben im Wald nicht überall Empfang
 - **Jeder ist Mitglied, ohne einzutreten.** Die aktive Wehr sind die, die kommen
 
@@ -627,8 +521,7 @@ es sinnvoll wäre.
 | **erweiterter Kern** | 12 |
 | **Jugendfeuerwehr** | 11 |
 
-**Zehn bis zwölf sind tagsüber verfügbar, abends fast alle.** Das reicht für zwei
-Fahrzeuge, nicht für drei.
+**Zehn bis zwölf sind tagsüber verfügbar, abends fast alle.** Das reicht für zwei Fahrzeuge, nicht für drei.
 
 ### Führung
 
@@ -641,35 +534,23 @@ Fahrzeuge, nicht für drei.
 
 ### Harter Kern
 
-**Bernhard Warnke (57), Forstwirt. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Groß, schwer, wettergegerbtes Gesicht, grauer
-Dreitagebart. Verheiratet. Eigener Wald am Nordrand, arbeitet allein und ist über Funk
-kaum erreichbar — **aber die Sirene hört er überall.**
+**Bernhard Warnke (57), Forstwirt. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Groß, schwer, wettergegerbtes Gesicht, grauer Dreitagebart. Verheiratet. Eigener Wald am Nordrand, arbeitet allein und ist über Funk kaum erreichbar — **aber die Sirene hört er überall.**
 
-**Maike Gerdes (34), Sägewerk. Seit 2018 dabei, 8 Jahre, Colsman AL·EX 015.** Kräftig, kurzes blondes Haar, Gehörschutz um den Hals.
-Ledig, ein Kind. Bei Ahsbahs im Betrieb, bedient die Bandsäge und fährt den
-Gabelstapler.
+**Maike Gerdes (34), Sägewerk. Seit 2018 dabei, 8 Jahre, Colsman AL·EX 015.** Kräftig, kurzes blondes Haar, Gehörschutz um den Hals. Ledig, ein Kind. Bei Ahsbahs im Betrieb, bedient die Bandsäge und fährt den Gabelstapler.
 
-**Sibbert Dethlefs (63), Zusteller. Seit 2001 dabei, 25 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Den halben Tag auf den Sandwegen unterwegs.
-**Der Einzige, der bei einer Suche im Wald sofort sagen kann, wer wo wohnt.**
+**Sibbert Dethlefs (63), Zusteller. Seit 2001 dabei, 25 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Den halben Tag auf den Sandwegen unterwegs. **Der Einzige, der bei einer Suche im Wald sofort sagen kann, wer wo wohnt.**
 
-**Jutta Lohmann (46), kleiner Hof. Seit 2012 dabei, 14 Jahre, Colsman AL·EX 015.** Mittelgroß, sehnig, langer grauer Zopf.
-Verheiratet, drei Kinder. Weidevieh auf einer Lichtung im Süden.
+**Jutta Lohmann (46), kleiner Hof. Seit 2012 dabei, 14 Jahre, Colsman AL·EX 015.** Mittelgroß, sehnig, langer grauer Zopf. Verheiratet, drei Kinder. Weidevieh auf einer Lichtung im Süden.
 
-**Kevin Bendixen (28), Homeoffice. Seit 2022 dabei, 4 Jahre, Colsman AL·EX 015.** Schlank, blass, Brille, dunkle Locken. Ledig.
-Softwaretester — **jüngster im harten Kern und tagsüber immer verfügbar.**
+**Kevin Bendixen (28), Homeoffice. Seit 2022 dabei, 4 Jahre, Colsman AL·EX 015.** Schlank, blass, Brille, dunkle Locken. Ledig. Softwaretester — **jüngster im harten Kern und tagsüber immer verfügbar.**
 
-**Rudolf Steen (66), Ruheständler. Seit 1998 dabei, 28 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Klein, drahtig, kahl. Verwitwet. War Waldarbeiter,
-seit fünf Jahren zu Hause und im Sommer trotzdem täglich im Bestand unterwegs.
+**Rudolf Steen (66), Ruheständler. Seit 1998 dabei, 28 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Klein, drahtig, kahl. Verwitwet. War Waldarbeiter, seit fünf Jahren zu Hause und im Sommer trotzdem täglich im Bestand unterwegs.
 
 ### Erweiterter Kern
 
 **Ziel: 15 benannte Personen der Wehr — fünf neu.**
 
-Lisa-Elke Petersen-Asmussen (46), Hof am Waldrand, hält Bienen nebenbei · Karsten Ohl (39),
-Selbstständiger Schreiner, Werkstatt am Haus · Anke-Marie Rohde (52), Reitstall im
-Süden, kennt jeden Sandweg zu Pferd · Frerk Duncker (31), Forstarbeiter bei Warnke,
-jüngster im erweiterten Kern · Beke Timmermann (58), Ruheständlerin, war Dorfhebamme
-für die ganze Streusiedlung
+Lisa-Elke Petersen-Asmussen (46), Hof am Waldrand, hält Bienen nebenbei · Karsten Ohl (39), Selbstständiger Schreiner, Werkstatt am Haus · Anke-Marie Rohde (52), Reitstall im Süden, kennt jeden Sandweg zu Pferd · Frerk Duncker (31), Forstarbeiter bei Warnke, jüngster im erweiterten Kern · Beke Timmermann (58), Ruheständlerin, war Dorfhebamme für die ganze Streusiedlung
 
 ### Qualifikationen nach FwDV 2
 
@@ -701,8 +582,7 @@ für die ganze Streusiedlung
 
 ### Warum ein ELW hierher gehört
 
-**Bei einer Streusiedlung ohne geschlossene Ortslage ist Koordination das eigentliche
-Problem.**
+**Bei einer Streusiedlung ohne geschlossene Ortslage ist Koordination das eigentliche Problem.**
 
 **Wer im Wald sucht, braucht eine Führungsstelle vor Ort.**
 
@@ -718,8 +598,7 @@ Problem.**
 
 ### Standort
 
-**Das Gerätehaus sitzt in einem der vierzehn Hallenhäuser**, mit dem großen Dielentor
-zum Dorfplatz.
+**Das Gerätehaus sitzt in einem der vierzehn Hallenhäuser**, mit dem großen Dielentor zum Dorfplatz.
 
 ### Stärke
 
@@ -730,9 +609,7 @@ zum Dorfplatz.
 | **erweiterter Kern** | 12 |
 | **Jugendfeuerwehr** | 8 |
 
-**Bei 180 Einwohnern ein sehr hoher Anteil.** Die meisten sind tagsüber da, weil sie
-auf den Höfen arbeiten — **und alle wohnen am selben Platz. Wer alarmiert wird, ist in
-zwei Minuten da.**
+**Bei 180 Einwohnern ein sehr hoher Anteil.** Die meisten sind tagsüber da, weil sie auf den Höfen arbeiten — **und alle wohnen am selben Platz. Wer alarmiert wird, ist in zwei Minuten da.**
 
 ### Führung
 
@@ -744,30 +621,21 @@ zwei Minuten da.**
 
 ### Harter Kern
 
-**Andreas Timmen (49), Landwirt. Seit 2011 dabei, 15 Jahre, Colsman AL·EX 015.** Hof im Ring, hält Angler Rotvieh. Groß, hager,
-gebückter Gang. Verheiratet, drei Kinder. **Hat die CBRN-Ausbildung.**
+**Andreas Timmen (49), Landwirt. Seit 2011 dabei, 15 Jahre, Colsman AL·EX 015.** Hof im Ring, hält Angler Rotvieh. Groß, hager, gebückter Gang. Verheiratet, drei Kinder. **Hat die CBRN-Ausbildung.**
 
-**Bettina Renken (38), Apotheke. Seit 2016 dabei, 10 Jahre, Colsman AL·EX 015.** Klein, dunkel, randlose Brille. Verheiratet, zwei
-Kinder. Arbeitet mit Janina Schnoor zusammen.
+**Bettina Renken (38), Apotheke. Seit 2016 dabei, 10 Jahre, Colsman AL·EX 015.** Klein, dunkel, randlose Brille. Verheiratet, zwei Kinder. Arbeitet mit Janina Schnoor zusammen.
 
 **Marc Ehlers (44), Elektriker. Seit 2013 dabei, 13 Jahre, Colsman AL·EX 015.** Wohnt auf dem **Heidhof** und arbeitet in Osterlund.
 
-**Laura Kramp (31), Hofnachfolgerin. Seit 2020 dabei, 6 Jahre, Colsman AL·EX 015.** Kräftig, sommersprossig, roter Zopf. Ledig.
-Übernimmt den Hof ihrer Eltern, hält **Bunte Bentheimer**.
+**Laura Kramp (31), Hofnachfolgerin. Seit 2020 dabei, 6 Jahre, Colsman AL·EX 015.** Kräftig, sommersprossig, roter Zopf. Ledig. Übernimmt den Hof ihrer Eltern, hält **Bunte Bentheimer**.
 
-**Volker Meins (55), Schmied. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Untersetzt, kahl, Brandnarben an den Unterarmen.
-Verheiratet. Beschlägt Pferde und repariert Landmaschinen im Ring.
+**Volker Meins (55), Schmied. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Untersetzt, kahl, Brandnarben an den Unterarmen. Verheiratet. Beschlägt Pferde und repariert Landmaschinen im Ring.
 
 ### Erweiterter Kern
 
 **Ziel: 15 benannte Personen der Wehr — sieben neu.**
 
-Wendel Harms (49), Hof im Ring, hält Milchvieh · Hanne-Kathrin Sievers (36), Käserei, verkauft
-ab Hof · Jan-Hauke Timmen (24), Neffe von Andreas Timmen, hilft auf dem Hof mit · Sina
-Ewers (41), Dorfschule, unterrichtet die Kleinsten · Kord Meins (52), Bruder von Volker
-Meins, arbeitet mit ihm in der Schmiede · Britta-Lene Hachmann (33), Hofnachfolgerin,
-hält Bienenvölker · Onno Deters (58), Ruheständler, war Melker, kennt jede Kuh im Ring
-beim Namen
+Wendel Harms (49), Hof im Ring, hält Milchvieh · Hanne-Kathrin Sievers (36), Käserei, verkauft ab Hof · Jan-Hauke Timmen (24), Neffe von Andreas Timmen, hilft auf dem Hof mit · Sina Ewers (41), Dorfschule, unterrichtet die Kleinsten · Kord Meins (52), Bruder von Volker Meins, arbeitet mit ihm in der Schmiede · Britta-Lene Hachmann (33), Hofnachfolgerin, hält Bienenvölker · Onno Deters (58), Ruheständler, war Melker, kennt jede Kuh im Ring beim Namen
 
 ### Qualifikationen nach FwDV 2
 
@@ -800,8 +668,7 @@ beim Namen
 
 **Ein Teil der Aktiven hat die CBRN-Ausbildung**, und der Erkunder braucht davon zwei.
 
-**Beide Fahrzeuge können gleichzeitig ausrücken** — zwei auf dem Erkunder und vier bis
-sechs auf dem LF sind acht von zwanzig.
+**Beide Fahrzeuge können gleichzeitig ausrücken** — zwei auf dem Erkunder und vier bis sechs auf dem LF sind acht von zwanzig.
 
 ### Rettungsdienst am Ort
 
@@ -813,12 +680,9 @@ sechs auf dem LF sind acht von zwanzig.
 
 ### Warum es überhaupt eines gibt
 
-**Reetum und Nesborg beschaffen selbst** und leisten sich ein eigenes Design: Reetum
-RAL 3024 Leuchtrot mit neongelben Streifen und Stadtwappen, Nesborg RAL 3028 Reinrot
-mit weiß-goldenen Streifen und Domsilhouette.
+**Reetum und Nesborg beschaffen selbst** und leisten sich ein eigenes Design: Reetum RAL 3024 Leuchtrot mit neongelben Streifen und Stadtwappen, Nesborg RAL 3028 Reinrot mit weiß-goldenen Streifen und Domsilhouette.
 
-**Die sechs Dorfwehren beschaffen über den Kreis.** Sierk bestellt einmal für alle —
-**und hat das Design festgelegt, ohne jemanden zu fragen.**
+**Die sechs Dorfwehren beschaffen über den Kreis.** Sierk bestellt einmal für alle — **und hat das Design festgelegt, ohne jemanden zu fragen.**
 
 ### Das Design der Dorfwehren
 
@@ -829,20 +693,17 @@ mit weiß-goldenen Streifen und Domsilhouette.
 | **Türen** | das **Kreiswappen mit dem Kranich**, darunter der **Ortsname** |
 | **Heck** | neongelb-rote Reflektorstreifen nach Norm |
 
-**Nur der Ortsname wechselt:** Frederikskoog · Langby · Sandhörn · Bakendorp · Holtum ·
-Osterlund.
+**Nur der Ortsname wechselt:** Frederikskoog · Langby · Sandhörn · Bakendorp · Holtum · Osterlund.
 
 ### Der CBRN-Erkundungswagen
 
 **Er trägt das Design des Bundes** — vom **Zivilschutz vorgegeben**, nicht vom Kreis.
 
-**Das einzige Fahrzeug im Kreis, bei dem weder Ort noch Kreis über das Aussehen
-entscheiden.**
+**Das einzige Fahrzeug im Kreis, bei dem weder Ort noch Kreis über das Aussehen entscheiden.**
 
 ### Der KdoW des Kreisbrandmeisters
 
-**Einfach rot**, mit **gelben reflektierenden Schriftzügen** und dem **Kreislogo auf den
-Fronttüren**. Nicht ortsgebunden — er steht dort, wo Sierk ist.
+**Einfach rot**, mit **gelben reflektierenden Schriftzügen** und dem **Kreislogo auf den Fronttüren**. Nicht ortsgebunden — er steht dort, wo Sierk ist.
 
 ### Was man daran erkennt
 
@@ -852,8 +713,7 @@ Fronttüren**. Nicht ortsgebunden — er steht dort, wo Sierk ist.
 
 ## 08 · Die persönliche Schutzausrüstung
 
-**Kreisweit einheitlich.** Alle acht Wehren tragen dieselbe PSA — **auch Reetum und
-Nesborg**, die ihre Fahrzeuge selbst beschaffen und gestalten.
+**Kreisweit einheitlich.** Alle acht Wehren tragen dieselbe PSA — **auch Reetum und Nesborg**, die ihre Fahrzeuge selbst beschaffen und gestalten.
 
 **Beschafft wird über den Kreis**, damit überörtliche Hilfe ohne Bruch funktioniert.
 
@@ -906,17 +766,13 @@ Nesborg**, die ihre Fahrzeuge selbst beschaffen und gestalten.
 
 **Zwei Systeme, und der Unterschied ist die Rolle.**
 
-**Koller sitzen fest an der Einsatzjacke.** Sie kennzeichnen Funktionen, die sich im
-Einsatz nicht ändern — wer Gruppenführer ist, bleibt es.
+**Koller sitzen fest an der Einsatzjacke.** Sie kennzeichnen Funktionen, die sich im Einsatz nicht ändern — wer Gruppenführer ist, bleibt es.
 
-**Westen werden übergezogen.** Sie kennzeichnen Rollen, in die jemand erst hineinschlüpft,
-wenn die Lage es verlangt — Leute, die **organisieren statt vorn zu arbeiten**.
+**Westen werden übergezogen.** Sie kennzeichnen Rollen, in die jemand erst hineinschlüpft, wenn die Lage es verlangt — Leute, die **organisieren statt vorn zu arbeiten**.
 
 ### Der Koller
 
-**TEXPORT Kennzeichnungskoller Universell** — universelle Ergänzung zu jeder
-Einsatzjacke nach EN 469. Einlagig, Oberstoff PES/BW, One Size mit Weitenverstellung.
-Mikrolaschen an den Schultern, Namensflausch links, Flap-Befestigung, Branding-Fläche.
+**TEXPORT Kennzeichnungskoller Universell** — universelle Ergänzung zu jeder Einsatzjacke nach EN 469. Einlagig, Oberstoff PES/BW, One Size mit Weitenverstellung. Mikrolaschen an den Schultern, Namensflausch links, Flap-Befestigung, Branding-Fläche.
 
 | Farbe | Rolle |
 |---|---|
@@ -925,15 +781,11 @@ Mikrolaschen an den Schultern, Namensflausch links, Flap-Befestigung, Branding-F
 | **Orange** | **B-Dienst** |
 | **Gelb** | **A-Dienst** |
 
-**In den Dorfwehren ist Blau die häufigste Kennzeichnung** — dort gibt es weder A- noch
-B-Dienst.
+**In den Dorfwehren ist Blau die häufigste Kennzeichnung** — dort gibt es weder A- noch B-Dienst.
 
 ### Die Weste
 
-**TEXPORT Kennzeichnungsweste** — wird über der Einsatzjacke getragen. Einlagig,
-Oberstoff PES/BW, One Size mit Weitenverstellung. **Zwei höhen- und weitenverstellbare
-Funkgerätetaschen**, Namensflausch beidseitig, **Dienstgradspange**, Fixierungslasche
-für Explosimeter, Branding-Fläche.
+**TEXPORT Kennzeichnungsweste** — wird über der Einsatzjacke getragen. Einlagig, Oberstoff PES/BW, One Size mit Weitenverstellung. **Zwei höhen- und weitenverstellbare Funkgerätetaschen**, Namensflausch beidseitig, **Dienstgradspange**, Fixierungslasche für Explosimeter, Branding-Fläche.
 
 **Sie erfüllt nicht die Funktion einer Warnweste.**
 
@@ -946,13 +798,11 @@ für Explosimeter, Branding-Fläche.
 | **Grün** | **Fachberater**, mit Fachrichtung im Aufdruck |
 | **Schwarz/Weiß** | **Atemschutzüberwachung** |
 
-**Rot kommt zweimal vor** — als Koller beim Zugführer, als Weste beim OrgL. **Koller und
-Weste sind verschieden genug**, und der OrgL trägt Rettungsdienstkleidung darunter.
+**Rot kommt zweimal vor** — als Koller beim Zugführer, als Weste beim OrgL. **Koller und Weste sind verschieden genug**, und der OrgL trägt Rettungsdienstkleidung darunter.
 
 ### Wie A- und B-Dienst zu Abschnittsleitern werden
 
-**Sie behalten ihren Koller und ziehen die weiße Weste darüber**, wenn Abschnitte
-gebildet werden.
+**Sie behalten ihren Koller und ziehen die weiße Weste darüber**, wenn Abschnitte gebildet werden.
 
 **Man sieht dann beides:** wer sie sind und was sie gerade tun.
 
@@ -962,8 +812,7 @@ gebildet werden.
 
 ### Der Führungsstab des Kreises
 
-**Nach DV 100.** Er greift bei **Führungsstufe D** — mehrere Verbände an einer oder
-mehreren Einsatzstellen im Schadengebiet.
+**Nach DV 100.** Er greift bei **Führungsstufe D** — mehrere Verbände an einer oder mehreren Einsatzstellen im Schadengebiet.
 
 | Posten | Wer | Wo |
 |---|---|---|
@@ -975,8 +824,7 @@ mehreren Einsatzstellen im Schadengebiet.
 | **S 5** · Presse und Medien | **Vanessa Gerken (35)**, Reetumer Wehr, hauptberuflich beim *Lundharder Boten* | Einsatzstelle |
 | **S 6** · IuK | **Rolf Ewers (43)** | **Leitstelle** |
 
-**S 1, S 4 und S 6 sitzen in der Leitstelle** — die DV 100 erlaubt ausdrücklich, diese
-Sachgebiete auf rückwärtige Einrichtungen zu übertragen.
+**S 1, S 4 und S 6 sitzen in der Leitstelle** — die DV 100 erlaubt ausdrücklich, diese Sachgebiete auf rückwärtige Einrichtungen zu übertragen.
 
 **Die Einsatzleitung ist personell klein zu halten, aber hochwertig zu besetzen.**
 
@@ -984,41 +832,27 @@ Sachgebiete auf rückwärtige Einrichtungen zu übertragen.
 
 **Zwei OrgL im Wechsel** — einer allein trüge keine Rufbereitschaft.
 
-**Aufgaben:** Schadenlage aus Sicht des Rettungsdienstes feststellen und beurteilen, die
-**Infrastruktur an der Einsatzstelle aufbauen** — Verletztenablage, Behandlungsplätze,
-Sammelstelle, Bereitstellungsräume —, Personal planen und den Abtransport organisieren.
+**Aufgaben:** Schadenlage aus Sicht des Rettungsdienstes feststellen und beurteilen, die **Infrastruktur an der Einsatzstelle aufbauen** — Verletztenablage, Behandlungsplätze, Sammelstelle, Bereitstellungsräume —, Personal planen und den Abtransport organisieren.
 
-**Voraussetzung:** Notfallsanitäter, mehrjährige Erfahrung in Leitungsfunktionen,
-Führungsausbildung und **Bestellung durch den Träger** — hier der Kreis.
+**Voraussetzung:** Notfallsanitäter, mehrjährige Erfahrung in Leitungsfunktionen, Führungsausbildung und **Bestellung durch den Träger** — hier der Kreis.
 
-**Jutta Rathmann (46).** Notfallsanitäterin auf der Rettungswache Reetum, seit vierzehn
-Jahren im Dienst, Führungsausbildung an der Landesfeuerwehrschule. Fährt normal Schicht
-und ist im Wechsel in Rufbereitschaft.
+**Jutta Rathmann (46).** Notfallsanitäterin auf der Rettungswache Reetum, seit vierzehn Jahren im Dienst, Führungsausbildung an der Landesfeuerwehrschule. Fährt normal Schicht und ist im Wechsel in Rufbereitschaft.
 
-**Ralf Tietjen (52).** Notfallsanitäter in Nesborg und **seit dreißig Jahren in der
-dortigen Wehr** — bei ihm kommen Rettungsdienst und Feuerwehr in einer Person zusammen.
+**Ralf Tietjen (52).** Notfallsanitäter in Nesborg und **seit dreißig Jahren in der dortigen Wehr** — bei ihm kommen Rettungsdienst und Feuerwehr in einer Person zusammen.
 
 ### Leitende Notärzte
 
 **Zusammen mit dem OrgL bilden sie die medizinisch-taktische Einsatzleitung.**
 
-**Was ein LNA braucht:** Facharztanerkennung in einem Gebiet der unmittelbaren
-Patientenversorgung, **Zusatzbezeichnung Notfallmedizin** (einen Facharzt für
-Notfallmedizin gibt es nicht), mindestens sechs Monate Intensivmedizin, mindestens drei
-Jahre kontinuierliche Tätigkeit als Notarzt, den **40-stündigen LNA-Kurs** nach
-BÄK-Curriculum, den **Fachkundenachweis der Landesärztekammer** — und die **Bestellung
-durch den Rettungsdienstträger**.
+**Was ein LNA braucht:** Facharztanerkennung in einem Gebiet der unmittelbaren Patientenversorgung, **Zusatzbezeichnung Notfallmedizin** (einen Facharzt für Notfallmedizin gibt es nicht), mindestens sechs Monate Intensivmedizin, mindestens drei Jahre kontinuierliche Tätigkeit als Notarzt, den **40-stündigen LNA-Kurs** nach BÄK-Curriculum, den **Fachkundenachweis der Landesärztekammer** — und die **Bestellung durch den Rettungsdienstträger**.
 
-**Dr. med. Christiane Ziemer (52).** Fachärztin für Anästhesiologie am Reetumer
-Klinikum, Zusatzbezeichnung Notfallmedizin, seit achtzehn Jahren im Notarztdienst.
+**Dr. med. Christiane Ziemer (52).** Fachärztin für Anästhesiologie am Reetumer Klinikum, Zusatzbezeichnung Notfallmedizin, seit achtzehn Jahren im Notarztdienst.
 
-**Dr. med. Bernhard Oltmann (47).** Facharzt für Innere Medizin mit Zusatzbezeichnung
-Notfallmedizin, ebenfalls am Klinikum, fährt das NEF im Wechsel.
+**Dr. med. Bernhard Oltmann (47).** Facharzt für Innere Medizin mit Zusatzbezeichnung Notfallmedizin, ebenfalls am Klinikum, fährt das NEF im Wechsel.
 
 ### Die Fachberater
 
-**Alle sind Mitglied einer Wehr des Kreises** und bringen ihren Beruf mit — sie werden
-nicht von außen geholt.
+**Alle sind Mitglied einer Wehr des Kreises** und bringen ihren Beruf mit — sie werden nicht von außen geholt.
 
 | Fachrichtung | Wer | Woher |
 |---|---|---|
@@ -1032,10 +866,7 @@ nicht von außen geholt.
 | **Küste und Naturschutz** | **Beate Lembke (43)**, Küstenpflege | harter Kern Bakendorp |
 | **Bau und Statik** | **Siegfried Böttger (55)**, Baumaschinenführer | Gruppenführer FGr Räumen — **als THW-Fachberater** hinzugezogen, THW Kreisverband Lundharde |
 
-**Die Ausnahme ist Böttger** — er kommt nicht aus einer Feuerwehr, sondern aus dem THW.
-**Bau und Statik ist eine THW-Funktion**, keiner einzelnen Fachgruppe fest zugeordnet,
-sondern kreisweit angefordert, sobald es um die Statik eines Gebäudes nach einem
-Schadensereignis geht — etwa, ob ein Haus nach einem Brand noch einsturzgefährdet ist.
+**Die Ausnahme ist Böttger** — er kommt nicht aus einer Feuerwehr, sondern aus dem THW. **Bau und Statik ist eine THW-Funktion**, keiner einzelnen Fachgruppe fest zugeordnet, sondern kreisweit angefordert, sobald es um die Statik eines Gebäudes nach einem Schadensereignis geht — etwa, ob ein Haus nach einem Brand noch einsturzgefährdet ist.
 
 **Alle tragen die grüne Weste** mit ihrer Fachrichtung im Aufdruck.
 
@@ -1043,8 +874,7 @@ Schadensereignis geht — etwa, ob ein Haus nach einem Brand noch einsturzgefäh
 
 ## 11 · Führungsfahrzeuge des Kreises
 
-**Sie gehören keiner Wehr.** Deshalb tragen sie die **Null** — außer denen, die an der
-Reetumer Wache stehen und deren Bestand zugeordnet sind.
+**Sie gehören keiner Wehr.** Deshalb tragen sie die **Null** — außer denen, die an der Reetumer Wache stehen und deren Bestand zugeordnet sind.
 
 ### Der ELW des Kreisbrandmeisters
 
@@ -1054,8 +884,7 @@ Reetumer Wache stehen und deren Bestand zugeordnet sind.
 
 **Sierks Fahrzeug**, solange kein **ELW 2** oder **AB Einsatzleitung** im Einsatz ist.
 
-**Er steht an der Wache am Wall** — dort sitzt auch die Leitstelle. **Gefahren wird er
-von einem Leitstellendisponenten**, der die Lage kennt, bevor sie ankommen.
+**Er steht an der Wache am Wall** — dort sitzt auch die Leitstelle. **Gefahren wird er von einem Leitstellendisponenten**, der die Lage kennt, bevor sie ankommen.
 
 ### Privat stationierte KdoW
 
@@ -1068,9 +897,7 @@ von einem Leitstellendisponenten**, der die Lage kennt, bevor sie ankommen.
 | **0/10-3** | **KdoW** | **Ihno Fedders (51)**, Holtum — Fachberater Forst und Waldbrand | **Ford Ranger Tremor**, Allrad, Ausbau **Compoint**. **151 kW (205 PS) Diesel**, 10-Gang-Automatik. Hänsch DBS4000 LED-Signalbalken, Sputnik SL Frontblitzer, Sputnik Mini gelb/blau am Heck, **verdeckt verbautes Martin-Presslufthorn**, MRT und HRT mit Funkfreisprechanlage, CARLS Funknavigation, edsc CAN-Bus, DEFA-Einspeisung, Unfalldatenschreiber. **Auch für das EU-Waldbrandmodul im Ausland vorgesehen** |
 | **0/10-4** | **KdoW** | **Andreas Timmen (49)**, Osterlund — Fachberater Landwirtschaft | **Ford Ranger Wildtrak**, Allrad, Automatik, Ausbau **Compoint**. Hänsch DBS5000 Signalbalken, Martin-Presslufthorn, Hänsch Außendurchsage, Digitalfunk, RettBox-Einspeisung, **feste Lagerung der Beladung**. RAL 3000 |
 
-**Warum diese vier:** Die OrgL müssen unmittelbar an die Einsatzstelle. Fedders und
-Timmen wohnen im **Bergland**, wo kein Fahrzeug in der Nähe steht — und ihre Lagen
-sind Wald, Hochwasser, Sturm und unstete Wege.
+**Warum diese vier:** Die OrgL müssen unmittelbar an die Einsatzstelle. Fedders und Timmen wohnen im **Bergland**, wo kein Fahrzeug in der Nähe steht — und ihre Lagen sind Wald, Hochwasser, Sturm und unstete Wege.
 
 ### An der Wache Reetum
 
@@ -1080,15 +907,13 @@ sind Wald, Hochwasser, Sturm und unstete Wege.
 | **1/10-2** | **KdoW** | **VW ID.3**, vollelektrisch, Ausbau **Compoint**. Hänsch DBS5000 Signalbalken, TFA624 Sondersignal, Sputnik Flat Frontblitzer, **Original Martin-Presslufthorn**, edsc CAN-Bus, MRT und HRT. Flächenfolierung **RAL 3024**, Kontur- und Heckwarnmarkierung reflektierend |
 | **1/10-3** | **KdoW** | wie 1/10-2 |
 
-**Der Grenadier steht nicht privat**, weil ihn niemand täglich braucht — er wird geholt,
-wenn die Lage es verlangt.
+**Der Grenadier steht nicht privat**, weil ihn niemand täglich braucht — er wird geholt, wenn die Lage es verlangt.
 
 ### Die Stabsstellen
 
 **Sie brauchen kein eigenes Fahrzeug.**
 
-**Wer in der Leitstelle sitzt, nimmt bei Bedarf einen KdoW von dort.** Wer zu Hause ist,
-fährt mit dem eigenen Wagen.
+**Wer in der Leitstelle sitzt, nimmt bei Bedarf einen KdoW von dort.** Wer zu Hause ist, fährt mit dem eigenen Wagen.
 
 **Keiner von ihnen muss dringend zur Einsatzstelle.**
 
@@ -1096,32 +921,21 @@ fährt mit dem eigenen Wagen.
 
 ## 12 · Sonderzüge des Kreises
 
-**Taktische Einheiten oberhalb der Gruppe**, die im Katastrophen- und Großschadenfall
-zusammengezogen werden — **vor allem aus den Städten gebildet**, weil dort die meisten
-Abrollbehälter stehen.
+**Taktische Einheiten oberhalb der Gruppe**, die im Katastrophen- und Großschadenfall zusammengezogen werden — **vor allem aus den Städten gebildet**, weil dort die meisten Abrollbehälter stehen.
 
-**Kein Sonderzug hat eigene Fahrzeuge.** Er setzt sich aus dem zusammen, was Reetum,
-Nesborg und die Wehren im Bedarfsfall stellen — **Rendezvous-System**: die Einheiten
-fahren getrennt zur Einsatzstelle.
+**Kein Sonderzug hat eigene Fahrzeuge.** Er setzt sich aus dem zusammen, was Reetum, Nesborg und die Wehren im Bedarfsfall stellen — **Rendezvous-System**: die Einheiten fahren getrennt zur Einsatzstelle.
 
 ### Die Alarmierung durchbricht den Dienstplan
 
-**Die Sonderzug-Alarmierung gilt rund um die Uhr** — auch nachts, auch am Wochenende,
-auch wenn das Hauptamt regulär frei hat. Wer die passende Zusatzqualifikation trägt,
-wird alarmiert, unabhängig vom normalen Dienstplan.
+**Die Sonderzug-Alarmierung gilt rund um die Uhr** — auch nachts, auch am Wochenende, auch wenn das Hauptamt regulär frei hat. Wer die passende Zusatzqualifikation trägt, wird alarmiert, unabhängig vom normalen Dienstplan.
 
-**Nicht jeder kommt.** Bei über 250 qualifizierten Personen über den ganzen Kreis
-reicht ein Teil — die Leitstelle alarmiert gezielt so viele, wie die Lage verlangt,
-nicht die volle Liste.
+**Nicht jeder kommt.** Bei über 250 qualifizierten Personen über den ganzen Kreis reicht ein Teil — die Leitstelle alarmiert gezielt so viele, wie die Lage verlangt, nicht die volle Liste.
 
-**Das gilt für Hauptamt wie Freiwillige gleichermaßen** — ein Sonderzug kennt keinen
-Dienstplan, nur die Qualifikation.
+**Das gilt für Hauptamt wie Freiwillige gleichermaßen** — ein Sonderzug kennt keinen Dienstplan, nur die Qualifikation.
 
 ### Wie die Abrollbehälter zum Einsatz kommen
 
-**Ein Sonderzug braucht in der Regel höchstens zwei Abrollbehälter.** Der Kreis hat
-**drei WLF** — Reetum, Nesborg, Frederikskoog —, die jeweils ihre eigenen Behälter
-tragen.
+**Ein Sonderzug braucht in der Regel höchstens zwei Abrollbehälter.** Der Kreis hat **drei WLF** — Reetum, Nesborg, Frederikskoog —, die jeweils ihre eigenen Behälter tragen.
 
 **Drei Szenarien:**
 
@@ -1131,10 +945,7 @@ tragen.
 | **2** | Dieselbe Lage, aber die Einsatzstelle liegt so weit entfernt, dass der doppelte Pendelweg länger dauert als ein zweites WLF heranzuziehen | **Ein zweites WLF** fährt leer zum Standort mit den Behältern, lädt den zweiten, fährt direkt zur Einsatzstelle — **während das erste WLF seinen Behälter auf direktem Weg bringt** |
 | **3** | Zwei Behälter von zwei verschiedenen Standorten nötig | **Automatisch zwei WLF im Einsatz**, jedes bringt seinen eigenen Behälter direkt — kein Umweg nötig |
 
-**Der unglückliche Fall** — ein WLF müsste leer hin- und leer zurückfahren, ohne dass
-es etwas bringt — träte nur ein, wenn **alle drei WLF gleichzeitig gebunden wären und
-nur ein weit entferntes frei bliebe**. Selten genug, dass der Kreis nie ein viertes WLF
-beschafft hat.
+**Der unglückliche Fall** — ein WLF müsste leer hin- und leer zurückfahren, ohne dass es etwas bringt — träte nur ein, wenn **alle drei WLF gleichzeitig gebunden wären und nur ein weit entferntes frei bliebe**. Selten genug, dass der Kreis nie ein viertes WLF beschafft hat.
 
 ---
 
@@ -1151,11 +962,7 @@ beschafft hat.
 | **Löschgruppe** | im Wechsel Reetum oder Nesborg |
 | **Fachberater** | **Verena Dallmann**, Arzneimittel und Gefahrstoffe |
 
-**Zugführerin: Meike Dohrn (49)**, Reetum, Apothekerin in der Filiale in Nordhörn —
-Zugführerin ihrer Wehr, Stoffkunde aus dem eigenen Beruf, führt nach Checkliste.
-**Gerrit Koster (47)** aus Frederikskoog, Silomeister am Schüttgutliegeplatz, bleibt
-als Fachkraft im Zug — er hantiert beruflich mit genau den Stoffen, um die es hier
-geht.
+**Zugführerin: Meike Dohrn (49)**, Reetum, Apothekerin in der Filiale in Nordhörn — Zugführerin ihrer Wehr, Stoffkunde aus dem eigenen Beruf, führt nach Checkliste. **Gerrit Koster (47)** aus Frederikskoog, Silomeister am Schüttgutliegeplatz, bleibt als Fachkraft im Zug — er hantiert beruflich mit genau den Stoffen, um die es hier geht.
 
 ---
 
@@ -1174,17 +981,13 @@ geht.
 
 **Kein Abrollbehälter nötig** — alle Fahrzeuge sind fest ausgestattet.
 
-**Zugführer: Jörn Sanders-Volkertsen (46)**, Reetum, Kranführer bei der
-Hafenverwaltung — Zugführer seiner Wehr, arbeitet täglich am Wasser, seine Söhne
-segeln im Segelclub. **Albert Tross (29)** aus Bakendorp, Fischer, bleibt als Fachkraft
-im Zug — auf dem Wasser zu Hause, seit er geboren ist.
+**Zugführer: Jörn Sanders-Volkertsen (46)**, Reetum, Kranführer bei der Hafenverwaltung — Zugführer seiner Wehr, arbeitet täglich am Wasser, seine Söhne segeln im Segelclub. **Albert Tross (29)** aus Bakendorp, Fischer, bleibt als Fachkraft im Zug — auf dem Wasser zu Hause, seit er geboren ist.
 
 ---
 
 ### Fachzug Technische Hilfeleistung
 
-**Aufgabe:** schwere Bergung, Verkehrsunfälle mit eingeklemmten Personen,
-Gebäudeeinsturz.
+**Aufgabe:** schwere Bergung, Verkehrsunfälle mit eingeklemmten Personen, Gebäudeeinsturz.
 
 | Baustein | Woher |
 |---|---|
@@ -1195,27 +998,17 @@ Gebäudeeinsturz.
 | **FwK** | Reetum, bei besonders schweren Lagen zusätzlich |
 | **ELW 1, geländegängig (KatS)** | Reetum oder Nesborg, je nach Lage — übergeordnete Einsatzleitung |
 
-**Zugführer: Piet Wandschneider (52)**, Nesborg, Schreinermeister — Zugführer seiner
-Wehr, führt seit sechs Jahren. **Zweiter Zugführer: Lennart Seifert (27)**, hauptamtlich
-Nesborg — weil Lennart im Hauptamt-Dienst nicht immer ausrücken kann, braucht der Zug
-eine zweite Führungskraft; die beiden vertreten sich gegenseitig.
+**Zugführer: Piet Wandschneider (52)**, Nesborg, Schreinermeister — Zugführer seiner Wehr, führt seit sechs Jahren. **Zweiter Zugführer: Lennart Seifert (27)**, hauptamtlich Nesborg — weil Lennart im Hauptamt-Dienst nicht immer ausrücken kann, braucht der Zug eine zweite Führungskraft; die beiden vertreten sich gegenseitig.
 
-**Wiard Bruhn (49)** aus Langby, Kfz-Meister, bleibt als Fachkraft im Zug —
-technisches Verständnis für schweres Gerät aus dem eigenen Beruf.
+**Wiard Bruhn (49)** aus Langby, Kfz-Meister, bleibt als Fachkraft im Zug — technisches Verständnis für schweres Gerät aus dem eigenen Beruf.
 
-**Übergeordnete Einsatzleitung:** Wegen seines Studiums zum M.Sc.
-Rettungsingenieur rückt **Lennart Seifert**, hauptamtlich Nesborg, bei diesem
-Fachzug mit dem geländegängigen ELW als Einsatzleiter aus und übernimmt
-die Gesamteinsatzleitung — faktisch die Rolle von A- oder B-Dienst, auch
-wenn die Lage auf einem Dorf liegt und dort bis dahin ein Gruppenführer,
-Zugführer oder Wehrführer der Freiwilligen Feuerwehr führte. *Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]].*
+**Übergeordnete Einsatzleitung:** Wegen seines Studiums zum M.Sc. Rettungsingenieur rückt **Lennart Seifert**, hauptamtlich Nesborg, bei diesem Fachzug mit dem geländegängigen ELW als Einsatzleiter aus und übernimmt die Gesamteinsatzleitung — faktisch die Rolle von A- oder B-Dienst, auch wenn die Lage auf einem Dorf liegt und dort bis dahin ein Gruppenführer, Zugführer oder Wehrführer der Freiwilligen Feuerwehr führte. *Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]].*
 
 ---
 
 ### Waldbrandzug
 
-**Die Ausnahme** — nicht aus den Städten gebildet, sondern aus **Frederikskoog und
-Holtum**, wo die Waldbrandausstattung des Kreises konzentriert ist.
+**Die Ausnahme** — nicht aus den Städten gebildet, sondern aus **Frederikskoog und Holtum**, wo die Waldbrandausstattung des Kreises konzentriert ist.
 
 | Baustein | Woher |
 |---|---|
@@ -1227,16 +1020,13 @@ Holtum**, wo die Waldbrandausstattung des Kreises konzentriert ist.
 | **Ergänzend aus Nesborg** | AB-Wasser (2/AB-12), 10.000 l, auf dem WLF 2/65-2 — Nesborgs WLF-K bleibt dabei frei; mit Reetums Behältern **nach Szenario 3** |
 | **Fachberater** | **Ihno Fedders**, Forst und Waldbrand |
 
-**Zugführer: Bernhard Warnke (57)**, Holtum, Forstwirt mit Zugführer-Lehrgang —
-harter Kern seiner Ortswehr,
-arbeitet im selben Wald, den der Zug schützt.
+**Zugführer: Bernhard Warnke (57)**, Holtum, Forstwirt mit Zugführer-Lehrgang — harter Kern seiner Ortswehr, arbeitet im selben Wald, den der Zug schützt.
 
 ---
 
 ## 13 · Die Führungsgruppe
 
-**Leitet und koordiniert Einsätze mit viel Personal, mehreren Abschnitten und
-mehreren Organisationen.**
+**Leitet und koordiniert Einsätze mit viel Personal, mehreren Abschnitten und mehreren Organisationen.**
 
 ### Die feste Besetzung — 13 Mitglieder
 
@@ -1247,43 +1037,35 @@ mehreren Organisationen.**
 | **B-Dienst** | **Sönke Feddersen (38)**, **Wiebke Harms (41)**, Reetum · **Maren Sühlbeck (40)** und **Lennart Seifert (27)** im Wechsel, **Torsten Rademacher (44)**, Nesborg |
 | **Wehrführer** | **Sander Dijkstra** (Frederikskoog) · **Uwe-Heinz Rathje** (Langby) · **Thöre Eggersen** (Sandhörn) · **Ede Sievertsen** (Bakendorp) · **Ihno Fedders** (Holtum) · **Ulfert Grotkopp** (Osterlund) |
 
-**Bei Bedarf erweitert** um **Frank Oldenburg**, THW-Ortsbeauftragter, einen Vertreter
-des Zivilschutzes, und — ohne festen Namen — Vertreter des Landes.
+**Bei Bedarf erweitert** um **Frank Oldenburg**, THW-Ortsbeauftragter, einen Vertreter des Zivilschutzes, und — ohne festen Namen — Vertreter des Landes.
 
 ### Wer führt, und wer beteiligt ist
 
 **Alle 13 sind am Einsatz beteiligt — aber nicht alle führen ihn.**
 
-**Die Wehrführer und B-Dienste haben feste Rollen:** Sie leiten ihren eigenen Abschnitt
-oder ihre eigene Wehr. **Die eigentliche Leitung und Koordination liegt bei Sierk und
-den beiden A-Diensten.**
+**Die Wehrführer und B-Dienste haben feste Rollen:** Sie leiten ihren eigenen Abschnitt oder ihre eigene Wehr. **Die eigentliche Leitung und Koordination liegt bei Sierk und den beiden A-Diensten.**
 
 ### Drei Stufen, je nach Lage
 
 **Stufe 1 — eine einzelne Einsatzstelle.**
 
-**A- und B-Dienst führen im ELW 2** vor Ort. Kennung 2/12-1, Fahrzeug des Kreises,
-stationär in Nesborg.
+**A- und B-Dienst führen im ELW 2** vor Ort. Kennung 2/12-1, Fahrzeug des Kreises, stationär in Nesborg.
 
 **Stufe 2 — mehr von der Gruppe wird gebraucht.**
 
 Zusätzlich zum ELW 2 kommt entweder
 
-- **der AB Einsatzleitung (1/AB-10)** an dieselbe Einsatzstelle — mehr Arbeitsraum vor
-  Ort, oder
+- **der AB Einsatzleitung (1/AB-10)** an dieselbe Einsatzstelle — mehr Arbeitsraum vor Ort, oder
 - **das Lagezentrum wird aktiviert** — Unterstützung von Reetum aus,
 
 **je nachdem, was die Lage verlangt.**
 
-**Stufe 3 — eine kreisweite, dezentrale Lage** wie ein flächendeckendes Hochwasser, bei
-der es keine einzelne Einsatzstelle gibt.
+**Stufe 3 — eine kreisweite, dezentrale Lage** wie ein flächendeckendes Hochwasser, bei der es keine einzelne Einsatzstelle gibt.
 
-**Koordiniert wird vom Lagezentrum aus.** Die Wehrführer sitzen dabei **nicht im
-Lagezentrum, sondern draussen bei ihren eigenen Orten** und melden von dort.
+**Koordiniert wird vom Lagezentrum aus.** Die Wehrführer sitzen dabei **nicht im Lagezentrum, sondern draussen bei ihren eigenen Orten** und melden von dort.
 
 ### Die beiden Orte
 
 **Der ELW 2 ist mobil und ortsgebunden an eine Stelle.**
 
-**Das Lagezentrum** in der Feuerwache Reetum **ist fest** und wird genau dann wichtig,
-wenn es keine einzelne Stelle mehr gibt, sondern viele gleichzeitig.
+**Das Lagezentrum** in der Feuerwache Reetum **ist fest** und wird genau dann wichtig, wenn es keine einzelne Stelle mehr gibt, sondern viele gleichzeitig.

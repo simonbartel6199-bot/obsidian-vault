@@ -1,21 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 700" width="1220" height="700" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkZWFlODU5Ny1iZTk5LTQ3NTgtODgwOC03NTE5MDdkZDMyMTAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJ+MkGwYYF7gMxNBtJyl+m0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplMmE4YTlmMy03NDYyLTRmYzYtOTJiNi0yZWZjNTVkZDE1ZjJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoFPRf576YIzWH+AFnRuHo5QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggwqmqfviwaXXwajLoSpXI+sNACdcuJkpZUTIlxjAQWF6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPoYdC7ypfJZmz4Sfc/ZotAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRNAAAAAAAAAAAAAAAAAGRoYXNoWCDUouY9tGR8GJ961YCAUjZVxKmC+/6d0UEuO6gIZQGhtWRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBiYZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmRlYWU4NTk3LWJlOTktNDc1OC04ODA4LTc1MTkwN2RkMzIxMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM1NzZhMDEzLTY3ZDUtNDZhNS1iMjdlLWFmODU4MjBhMDQwNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDCqap++LBpdfBqMuhKlcj6w0AJ1y4mSllRMiXGMBBYXqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggmcpjQR3V+nAc3jwcIeqJv60tTBDoo9IdmuxLDIZavj2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggUHsOh9Gc3fAHIC/VmI8Mv45fMemusZbXVmz4fc+qGUh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGxWC1BEHqgluAbn6BY5ZpeSxWygDO1c1B7X7bbmK1wnqHH+OqwVNk/F5gBbLtQHyMUBQQ1PmFxTKFI/8ZcDZWk=</c2pa:manifest></metadata>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 700" width="1220" height="700">
 <defs>
-<g id="wing-outer">
-<path d="M186.0,465.1 L229.5,324.4 L338.1,227.5 L478.5,179.1 L510.8,167.9 L510.8,779.1 L402.7,767.9 L272.7,692.4 L202.1,584.2 Z" fill="#e8e0c8" stroke="#5a4c3a" stroke-width="3"/>
-</g>
-<g id="wing-inner">
-<path d="M253.2,465.2 L272.7,375.9 L340.9,294.7 L450.6,240.3 L478.5,226.9 L479.8,719.5 L390.7,701.8 L293.8,628.7 L254.2,541.7 Z" fill="#93b06a" stroke="#6d5f4c" stroke-width="1.6"/>
-</g>
-<g id="hauptturm">
-<path d="M232.6,484.4 L205.3,511.6 L166.7,511.6 L139.4,484.4 L139.4,445.8 L166.7,418.5 L205.3,418.5 L232.6,445.8 Z" fill="#bfb49a" stroke="#4a3d2e" stroke-width="3"/>
-<path d="M212.9,476.2 L197.1,492.0 L174.9,492.0 L159.1,476.2 L159.1,453.9 L174.9,438.2 L197.1,438.2 L212.9,453.9 Z" fill="none" stroke="#4a3d2e" stroke-width="1.6"/>
-</g>
-<g id="rundturm">
-<circle r="16.5" fill="#c9bfa6" stroke="#5a4c3a" stroke-width="2.5"/>
-</g>
+  <g id="wing-outer">
+    <path d="M186.0,465.1 L229.5,324.4 L338.1,227.5 L478.5,179.1 L510.8,167.9 L510.8,779.1 L402.7,767.9 L272.7,692.4 L202.1,584.2 Z" fill="#e8e0c8" stroke="#5a4c3a" stroke-width="3"/>
+  </g>
+  <g id="wing-inner">
+    <path d="M253.2,465.2 L272.7,375.9 L340.9,294.7 L450.6,240.3 L478.5,226.9 L479.8,719.5 L390.7,701.8 L293.8,628.7 L254.2,541.7 Z" fill="#93b06a" stroke="#6d5f4c" stroke-width="1.6"/>
+  </g>
+  <g id="hauptturm">
+    <path d="M232.6,484.4 L205.3,511.6 L166.7,511.6 L139.4,484.4 L139.4,445.8 L166.7,418.5 L205.3,418.5 L232.6,445.8 Z" fill="#bfb49a" stroke="#4a3d2e" stroke-width="3"/>
+    <path d="M212.9,476.2 L197.1,492.0 L174.9,492.0 L159.1,476.2 L159.1,453.9 L174.9,438.2 L197.1,438.2 L212.9,453.9 Z" fill="none" stroke="#4a3d2e" stroke-width="1.6"/>
+  </g>
+  <g id="rundturm">
+    <circle r="16.5" fill="#c9bfa6" stroke="#5a4c3a" stroke-width="2.5"/>
+  </g>
 </defs>
-
 <style>
 .panel-bg{fill:#1e4f7a}
 .wave{fill:none;stroke:#2f6b9e;stroke-width:1.2;opacity:0.28}
@@ -25,169 +23,170 @@
 .lbl-sm{font-family:Helvetica,Arial,sans-serif;font-size:9px;fill:#3a352c;text-anchor:middle}
 .offen{font-family:Helvetica,Arial,sans-serif;font-size:11px;font-style:italic;fill:#6a625a;text-anchor:middle}
 </style>
-
-<!-- ============ 4 PANELE, JE 590x340, SKALA 0.47x DES ORIGINALS ============ -->
+<!-- 4 PANELE, JE 590x340, SKALA 0.47x DES ORIGINALS -->
 <!-- Panel EG: translate(10,10) -->
 <!-- Panel 1.OG: translate(620,10) -->
 <!-- Panel 2.OG: translate(10,360) -->
 <!-- Panel DG: translate(620,360) -->
-
-<!-- ================= PANEL: ERDGESCHOSS ================= -->
+<!-- PANEL: ERDGESCHOSS -->
 <g transform="translate(10,10)">
-<rect width="590" height="340" class="panel-bg"/>
-<clipPath id="clipEG"><rect width="590" height="340"/></clipPath>
-<g clip-path="url(#clipEG)">
-<path class="wave" d="M-50,80 Q40,60 130,80 T310,80 T490,80 T670,80"/>
-<path class="wave" d="M-50,140 Q40,120 130,140 T310,140 T490,140 T670,140"/>
-<path class="wave" d="M-50,200 Q40,180 130,200 T310,200 T490,200 T670,200"/>
-<path class="wave" d="M-50,260 Q40,240 130,260 T310,260 T490,260 T670,260"/>
+  <rect width="590" height="340" class="panel-bg"/>
+  <clipPath id="clipEG">
+    <rect width="590" height="340"/>
+  </clipPath>
+  <g clip-path="url(#clipEG)">
+    <path d="M-50,80 Q40,60 130,80 T310,80 T490,80 T670,80" class="wave"/>
+    <path d="M-50,140 Q40,120 130,140 T310,140 T490,140 T670,140" class="wave"/>
+    <path d="M-50,200 Q40,180 130,200 T310,200 T490,200 T670,200" class="wave"/>
+    <path d="M-50,260 Q40,240 130,260 T310,260 T490,260 T670,260" class="wave"/>
+  </g>
+  <g transform="translate(30,-40) scale(0.47)">
+    <use href="#wing-outer"/>
+    <use href="#wing-inner" fill="#c9dbb0"/>
+    <!-- Gate water channel -->
+    <rect x="6.8" y="450.2" width="156.8" height="40.4" fill="#4a86c4" fill-opacity="0.55" stroke="#1a3a5a" stroke-width="1.5"/>
+    <rect x="258.8" y="450.2" width="33.6" height="40.4" fill="#4a86c4" fill-opacity="0.65" stroke="#1a3a5a" stroke-width="1.5"/>
+    <use href="#hauptturm"/>
+    <use href="#rundturm" x="229.5" y="324.4"/>
+    <use href="#rundturm" x="338.1" y="227.5"/>
+    <use href="#rundturm" x="478.5" y="179.1"/>
+    <use href="#rundturm" x="402.7" y="767.9"/>
+    <use href="#rundturm" x="272.7" y="692.4"/>
+    <use href="#rundturm" x="202.1" y="584.2"/>
+    <!-- Gartensaal -->
+    <rect x="383.7" y="372.4" width="95.2" height="201.6" fill="#e8dcc8" stroke="#4a3d2e" stroke-width="2.5"/>
+    <!-- Wirtschaftshof -->
+    <polygon points="257.7,549.4 290.2,621.0 341.1,598.1 309.2,526.4" fill="#c6b9a0" stroke="#5a4c3a" stroke-width="2"/>
+    <!-- Kapellenzugang -->
+    <polygon points="368.6,285.0 419.0,259.8 444.2,310.2 393.8,335.4" fill="#dcd8ea" stroke="#5a4c3a" stroke-width="2" stroke-dasharray="6,5"/>
+  </g>
+  <text x="295" y="26" class="panel-title">ERDGESCHOSS</text>
+  <text x="295" y="42" class="panel-sub">Wirtschaft, Zugänge, Durchfahrt</text>
+  <text x="112" y="192" class="lbl-sm" fill="#f4f1ea">Einfahrt mit dem Boot</text>
+  <text x="205" y="211" class="lbl-sm" fill="#f4f1ea">Becken</text>
+  <text x="150" y="147" class="lbl" fill="#f4f1ea">Hauptturm</text>
+  <text x="145" y="230" class="lbl-sm" fill="#2a2622">Pförtnerraum</text>
+  <text x="180" y="105" class="lbl-sm" fill="#2a2622">Sakristei</text>
+  <text x="230" y="55" class="lbl-sm" fill="#2a2622">Küche</text>
+  <text x="215" y="292" class="lbl-sm" fill="#f4f1ea">Wirtschaftshof</text>
+  <text x="215" y="304" class="lbl-sm" fill="#2a2622">Vorrat, Waschküche</text>
+  <text x="245" y="130" class="lbl-sm" fill="#f4f1ea">Kapellenzugang</text>
+  <text x="245" y="230" class="lbl" fill="#2a2622">Gartensaal</text>
+  <text x="245" y="244" class="lbl-sm" fill="#2a2622">offene Arkade</text>
+  <text x="245" y="258" class="lbl-sm" fill="#2a2622">Anrichte/Serviceküche</text>
 </g>
-<g transform="translate(30,-40) scale(0.47)">
-<use href="#wing-outer"/>
-<use href="#wing-inner" fill="#c9dbb0"/>
-<!-- Gate water channel -->
-<rect x="6.8" y="450.2" width="156.8" height="40.4" fill="#4a86c4" fill-opacity="0.55" stroke="#1a3a5a" stroke-width="1.5"/>
-<rect x="258.8" y="450.2" width="33.6" height="40.4" fill="#4a86c4" fill-opacity="0.65" stroke="#1a3a5a" stroke-width="1.5"/>
-<use href="#hauptturm"/>
-<use href="#rundturm" x="229.5" y="324.4"/>
-<use href="#rundturm" x="338.1" y="227.5"/>
-<use href="#rundturm" x="478.5" y="179.1"/>
-<use href="#rundturm" x="402.7" y="767.9"/>
-<use href="#rundturm" x="272.7" y="692.4"/>
-<use href="#rundturm" x="202.1" y="584.2"/>
-<!-- Gartensaal -->
-<rect x="383.7" y="372.4" width="95.2" height="201.6" fill="#e8dcc8" stroke="#4a3d2e" stroke-width="2.5"/>
-<!-- Wirtschaftshof -->
-<polygon points="257.7,549.4 290.2,621.0 341.1,598.1 309.2,526.4" fill="#c6b9a0" stroke="#5a4c3a" stroke-width="2"/>
-<!-- Kapellenzugang -->
-<polygon points="368.6,285.0 419.0,259.8 444.2,310.2 393.8,335.4" fill="#dcd8ea" stroke="#5a4c3a" stroke-width="2" stroke-dasharray="6,5"/>
-</g>
-<text x="295" y="26" class="panel-title">ERDGESCHOSS</text>
-<text x="295" y="42" class="panel-sub">Wirtschaft, Zugänge, Durchfahrt</text>
-<text x="112" y="192" class="lbl-sm" fill="#f4f1ea">Einfahrt mit dem Boot</text>
-<text x="205" y="211" class="lbl-sm" fill="#f4f1ea">Becken</text>
-<text x="150" y="147" class="lbl" fill="#f4f1ea">Hauptturm</text>
-<text x="145" y="230" class="lbl-sm" fill="#2a2622">Pförtnerraum</text>
-<text x="180" y="105" class="lbl-sm" fill="#2a2622">Sakristei</text>
-<text x="230" y="55" class="lbl-sm" fill="#2a2622">Küche</text>
-<text x="215" y="292" class="lbl-sm" fill="#f4f1ea">Wirtschaftshof</text>
-<text x="215" y="304" class="lbl-sm" fill="#2a2622">Vorrat, Waschküche</text>
-<text x="245" y="130" class="lbl-sm" fill="#f4f1ea">Kapellenzugang</text>
-<text x="245" y="230" class="lbl" fill="#2a2622">Gartensaal</text>
-<text x="245" y="244" class="lbl-sm" fill="#2a2622">offene Arkade</text>
-<text x="245" y="258" class="lbl-sm" fill="#2a2622">Anrichte/Serviceküche</text>
-</g>
-
-<!-- ================= PANEL: 1. OBERGESCHOSS ================= -->
+<!-- PANEL: 1. OBERGESCHOSS -->
 <g transform="translate(620,10)">
-<rect width="590" height="340" class="panel-bg"/>
-<clipPath id="clip1OG"><rect width="590" height="340"/></clipPath>
-<g clip-path="url(#clip1OG)">
-<path class="wave" d="M-50,80 Q40,60 130,80 T310,80 T490,80 T670,80"/>
-<path class="wave" d="M-50,140 Q40,120 130,140 T310,140 T490,140 T670,140"/>
-<path class="wave" d="M-50,200 Q40,180 130,200 T310,200 T490,200 T670,200"/>
-<path class="wave" d="M-50,260 Q40,240 130,260 T310,260 T490,260 T670,260"/>
+  <rect width="590" height="340" class="panel-bg"/>
+  <clipPath id="clip1OG">
+    <rect width="590" height="340"/>
+  </clipPath>
+  <g clip-path="url(#clip1OG)">
+    <path d="M-50,80 Q40,60 130,80 T310,80 T490,80 T670,80" class="wave"/>
+    <path d="M-50,140 Q40,120 130,140 T310,140 T490,140 T670,140" class="wave"/>
+    <path d="M-50,200 Q40,180 130,200 T310,200 T490,200 T670,200" class="wave"/>
+    <path d="M-50,260 Q40,240 130,260 T310,260 T490,260 T670,260" class="wave"/>
+  </g>
+  <g transform="translate(30,-40) scale(0.47)">
+    <use href="#wing-outer"/>
+    <use href="#wing-inner" fill="#e6e2d4"/>
+    <use href="#hauptturm"/>
+    <use href="#rundturm" x="229.5" y="324.4"/>
+    <use href="#rundturm" x="338.1" y="227.5"/>
+    <use href="#rundturm" x="478.5" y="179.1"/>
+    <use href="#rundturm" x="402.7" y="767.9"/>
+    <use href="#rundturm" x="272.7" y="692.4"/>
+    <use href="#rundturm" x="202.1" y="584.2"/>
+    <!-- Prunksaal -->
+    <rect x="383.7" y="372.4" width="95.2" height="201.6" fill="#bfae8c" stroke="#4a3d2e" stroke-width="2.5"/>
+    <!-- Kapelle Hauptraum -->
+    <polygon points="368.6,285.0 419.0,259.8 444.2,310.2 393.8,335.4" fill="#dcd8ea" stroke="#4a3d2e" stroke-width="2.5"/>
+    <!-- Wirtschaftshof Obergeschoss = Verwaltung -->
+    <polygon points="257.7,549.4 290.2,621.0 341.1,598.1 309.2,526.4" fill="#c6b9a0" stroke="#5a4c3a" stroke-width="2" stroke-dasharray="6,5"/>
+  </g>
+  <text x="295" y="26" class="panel-title">1. OBERGESCHOSS</text>
+  <text x="295" y="42" class="panel-sub">Hauptgeschoss — die repräsentativen Räume</text>
+  <text x="150" y="147" class="lbl" fill="#f4f1ea">Hauptturm</text>
+  <text x="150" y="230" class="lbl-sm" fill="#2a2622">Empfangssalon</text>
+  <text x="230" y="55" class="lbl-sm" fill="#2a2622">Ahnengalerie</text>
+  <text x="245" y="230" class="lbl" fill="#2a2622">PRUNKSAAL</text>
+  <text x="245" y="244" class="lbl-sm" fill="#2a2622">17 × 36 m</text>
+  <text x="245" y="130" class="lbl" fill="#2a2622">Schlosskapelle</text>
+  <text x="215" y="292" class="lbl-sm" fill="#f4f1ea">Verwaltung/Technik</text>
+  <text x="150" y="270" class="lbl-sm" fill="#2a2622">Speisesaal</text>
+  <text x="90" y="80" class="offen" fill="#f4f1ea">noch offen</text>
+  <text x="90" y="330" class="offen" fill="#f4f1ea">noch offen</text>
 </g>
-<g transform="translate(30,-40) scale(0.47)">
-<use href="#wing-outer"/>
-<use href="#wing-inner" fill="#e6e2d4"/>
-<use href="#hauptturm"/>
-<use href="#rundturm" x="229.5" y="324.4"/>
-<use href="#rundturm" x="338.1" y="227.5"/>
-<use href="#rundturm" x="478.5" y="179.1"/>
-<use href="#rundturm" x="402.7" y="767.9"/>
-<use href="#rundturm" x="272.7" y="692.4"/>
-<use href="#rundturm" x="202.1" y="584.2"/>
-<!-- Prunksaal -->
-<rect x="383.7" y="372.4" width="95.2" height="201.6" fill="#bfae8c" stroke="#4a3d2e" stroke-width="2.5"/>
-<!-- Kapelle Hauptraum -->
-<polygon points="368.6,285.0 419.0,259.8 444.2,310.2 393.8,335.4" fill="#dcd8ea" stroke="#4a3d2e" stroke-width="2.5"/>
-<!-- Wirtschaftshof Obergeschoss = Verwaltung -->
-<polygon points="257.7,549.4 290.2,621.0 341.1,598.1 309.2,526.4" fill="#c6b9a0" stroke="#5a4c3a" stroke-width="2" stroke-dasharray="6,5"/>
-</g>
-<text x="295" y="26" class="panel-title">1. OBERGESCHOSS</text>
-<text x="295" y="42" class="panel-sub">Hauptgeschoss — die repräsentativen Räume</text>
-<text x="150" y="147" class="lbl" fill="#f4f1ea">Hauptturm</text>
-<text x="150" y="230" class="lbl-sm" fill="#2a2622">Empfangssalon</text>
-<text x="230" y="55" class="lbl-sm" fill="#2a2622">Ahnengalerie</text>
-<text x="245" y="230" class="lbl" fill="#2a2622">PRUNKSAAL</text>
-<text x="245" y="244" class="lbl-sm" fill="#2a2622">17 × 36 m</text>
-<text x="245" y="130" class="lbl" fill="#2a2622">Schlosskapelle</text>
-<text x="215" y="292" class="lbl-sm" fill="#f4f1ea">Verwaltung/Technik</text>
-<text x="150" y="270" class="lbl-sm" fill="#2a2622">Speisesaal</text>
-<text x="90" y="80" class="offen" fill="#f4f1ea">noch offen</text>
-<text x="90" y="330" class="offen" fill="#f4f1ea">noch offen</text>
-</g>
-
-<!-- ================= PANEL: 2. OBERGESCHOSS ================= -->
+<!-- PANEL: 2. OBERGESCHOSS -->
 <g transform="translate(10,360)">
-<rect width="590" height="340" class="panel-bg"/>
-<clipPath id="clip2OG"><rect width="590" height="340"/></clipPath>
-<g clip-path="url(#clip2OG)">
-<path class="wave" d="M-50,80 Q40,60 130,80 T310,80 T490,80 T670,80"/>
-<path class="wave" d="M-50,140 Q40,120 130,140 T310,140 T490,140 T670,140"/>
-<path class="wave" d="M-50,200 Q40,180 130,200 T310,200 T490,200 T670,200"/>
-<path class="wave" d="M-50,260 Q40,240 130,260 T310,260 T490,260 T670,260"/>
+  <rect width="590" height="340" class="panel-bg"/>
+  <clipPath id="clip2OG">
+    <rect width="590" height="340"/>
+  </clipPath>
+  <g clip-path="url(#clip2OG)">
+    <path d="M-50,80 Q40,60 130,80 T310,80 T490,80 T670,80" class="wave"/>
+    <path d="M-50,140 Q40,120 130,140 T310,140 T490,140 T670,140" class="wave"/>
+    <path d="M-50,200 Q40,180 130,200 T310,200 T490,200 T670,200" class="wave"/>
+    <path d="M-50,260 Q40,240 130,260 T310,260 T490,260 T670,260" class="wave"/>
+  </g>
+  <g transform="translate(30,-40) scale(0.47)">
+    <use href="#wing-outer"/>
+    <use href="#wing-inner" fill="#dce4ec"/>
+    <use href="#hauptturm"/>
+    <use href="#rundturm" x="229.5" y="324.4"/>
+    <use href="#rundturm" x="338.1" y="227.5"/>
+    <use href="#rundturm" x="478.5" y="179.1"/>
+    <use href="#rundturm" x="402.7" y="767.9"/>
+    <use href="#rundturm" x="272.7" y="692.4"/>
+    <use href="#rundturm" x="202.1" y="584.2"/>
+    <!-- Prunksaal oberer Teil -->
+    <rect x="383.7" y="372.4" width="95.2" height="201.6" fill="#bfae8c" fill-opacity="0.6" stroke="#4a3d2e" stroke-width="2.5"/>
+    <!-- Kapellenempore -->
+    <polygon points="368.6,285.0 419.0,259.8 444.2,310.2 393.8,335.4" fill="#dcd8ea" fill-opacity="0.6" stroke="#4a3d2e" stroke-width="2.5"/>
+  </g>
+  <text x="295" y="26" class="panel-title">2. OBERGESCHOSS</text>
+  <text x="295" y="42" class="panel-sub">Wohngeschoss — sieben Bewohner</text>
+  <text x="150" y="147" class="lbl" fill="#f4f1ea">Hauptturm</text>
+  <text x="150" y="230" class="lbl-sm" fill="#2a2622">Wilhelm &amp; Elisabeth</text>
+  <text x="230" y="55" class="lbl-sm" fill="#2a2622">Konstantin &amp; Isabelle</text>
+  <text x="245" y="228" class="lbl-sm" fill="#2a2622">Prunksaal</text>
+  <text x="245" y="240" class="lbl-sm" fill="#2a2622">(oberer Teil)</text>
+  <text x="245" y="130" class="lbl-sm" fill="#2a2622">Kapellen-Empore</text>
+  <text x="150" y="270" class="lbl-sm" fill="#2a2622">Antonia, Ferdinand,</text>
+  <text x="150" y="282" class="lbl-sm" fill="#2a2622">Eliana, Leopold</text>
+  <text x="90" y="80" class="offen" fill="#f4f1ea">alle acht Bewohner untergebracht</text>
+  <text x="90" y="330" class="offen" fill="#f4f1ea"> </text>
 </g>
-<g transform="translate(30,-40) scale(0.47)">
-<use href="#wing-outer"/>
-<use href="#wing-inner" fill="#dce4ec"/>
-<use href="#hauptturm"/>
-<use href="#rundturm" x="229.5" y="324.4"/>
-<use href="#rundturm" x="338.1" y="227.5"/>
-<use href="#rundturm" x="478.5" y="179.1"/>
-<use href="#rundturm" x="402.7" y="767.9"/>
-<use href="#rundturm" x="272.7" y="692.4"/>
-<use href="#rundturm" x="202.1" y="584.2"/>
-<!-- Prunksaal oberer Teil -->
-<rect x="383.7" y="372.4" width="95.2" height="201.6" fill="#bfae8c" fill-opacity="0.6" stroke="#4a3d2e" stroke-width="2.5"/>
-<!-- Kapellenempore -->
-<polygon points="368.6,285.0 419.0,259.8 444.2,310.2 393.8,335.4" fill="#dcd8ea" fill-opacity="0.6" stroke="#4a3d2e" stroke-width="2.5"/>
-</g>
-<text x="295" y="26" class="panel-title">2. OBERGESCHOSS</text>
-<text x="295" y="42" class="panel-sub">Wohngeschoss — sieben Bewohner</text>
-<text x="150" y="147" class="lbl" fill="#f4f1ea">Hauptturm</text>
-<text x="150" y="230" class="lbl-sm" fill="#2a2622">Wilhelm &amp; Elisabeth</text>
-<text x="230" y="55" class="lbl-sm" fill="#2a2622">Konstantin &amp; Isabelle</text>
-<text x="245" y="228" class="lbl-sm" fill="#2a2622">Prunksaal</text>
-<text x="245" y="240" class="lbl-sm" fill="#2a2622">(oberer Teil)</text>
-<text x="245" y="130" class="lbl-sm" fill="#2a2622">Kapellen-Empore</text>
-<text x="150" y="270" class="lbl-sm" fill="#2a2622">Antonia, Ferdinand,</text>
-<text x="150" y="282" class="lbl-sm" fill="#2a2622">Eliana, Leopold</text>
-<text x="90" y="80" class="offen" fill="#f4f1ea">alle acht Bewohner untergebracht</text>
-<text x="90" y="330" class="offen" fill="#f4f1ea"> </text>
-</g>
-
-<!-- ================= PANEL: DACHGESCHOSS ================= -->
+<!-- PANEL: DACHGESCHOSS -->
 <g transform="translate(620,360)">
-<rect width="590" height="340" class="panel-bg"/>
-<clipPath id="clipDG"><rect width="590" height="340"/></clipPath>
-<g clip-path="url(#clipDG)">
-<path class="wave" d="M-50,80 Q40,60 130,80 T310,80 T490,80 T670,80"/>
-<path class="wave" d="M-50,140 Q40,120 130,140 T310,140 T490,140 T670,140"/>
-<path class="wave" d="M-50,200 Q40,180 130,200 T310,200 T490,200 T670,200"/>
-<path class="wave" d="M-50,260 Q40,240 130,260 T310,260 T490,260 T670,260"/>
+  <rect width="590" height="340" class="panel-bg"/>
+  <clipPath id="clipDG">
+    <rect width="590" height="340"/>
+  </clipPath>
+  <g clip-path="url(#clipDG)">
+    <path d="M-50,80 Q40,60 130,80 T310,80 T490,80 T670,80" class="wave"/>
+    <path d="M-50,140 Q40,120 130,140 T310,140 T490,140 T670,140" class="wave"/>
+    <path d="M-50,200 Q40,180 130,200 T310,200 T490,200 T670,200" class="wave"/>
+    <path d="M-50,260 Q40,240 130,260 T310,260 T490,260 T670,260" class="wave"/>
+  </g>
+  <g transform="translate(30,-40) scale(0.47)">
+    <use href="#wing-outer"/>
+    <use href="#wing-inner" fill="#d8d4c4"/>
+    <use href="#hauptturm"/>
+    <use href="#rundturm" x="229.5" y="324.4"/>
+    <use href="#rundturm" x="338.1" y="227.5"/>
+    <use href="#rundturm" x="478.5" y="179.1"/>
+    <use href="#rundturm" x="402.7" y="767.9"/>
+    <use href="#rundturm" x="272.7" y="692.4"/>
+    <use href="#rundturm" x="202.1" y="584.2"/>
+  </g>
+  <text x="295" y="26" class="panel-title">DACHGESCHOSS</text>
+  <text x="295" y="42" class="panel-sub">Speicher, durchgehend</text>
+  <text x="150" y="147" class="lbl" fill="#f4f1ea">Hauptturm</text>
+  <text x="240" y="190" class="offen" fill="#2a2622">Speicher, durchgehend</text>
 </g>
-<g transform="translate(30,-40) scale(0.47)">
-<use href="#wing-outer"/>
-<use href="#wing-inner" fill="#d8d4c4"/>
-<use href="#hauptturm"/>
-<use href="#rundturm" x="229.5" y="324.4"/>
-<use href="#rundturm" x="338.1" y="227.5"/>
-<use href="#rundturm" x="478.5" y="179.1"/>
-<use href="#rundturm" x="402.7" y="767.9"/>
-<use href="#rundturm" x="272.7" y="692.4"/>
-<use href="#rundturm" x="202.1" y="584.2"/>
-</g>
-<text x="295" y="26" class="panel-title">DACHGESCHOSS</text>
-<text x="295" y="42" class="panel-sub">Speicher, durchgehend</text>
-<text x="150" y="147" class="lbl" fill="#f4f1ea">Hauptturm</text>
-<text x="240" y="190" class="offen" fill="#2a2622">Speicher, durchgehend</text>
-</g>
-
 <!-- Fußzeile -->
 <rect x="0" y="0" width="1220" height="700" fill="none" stroke="#1a1a1a" stroke-width="2"/>
 <line x1="610" y1="0" x2="610" y2="700" stroke="#1a1a1a" stroke-width="2"/>
 <line x1="0" y1="350" x2="1220" y2="350" stroke="#1a1a1a" stroke-width="2"/>
-
 </svg>

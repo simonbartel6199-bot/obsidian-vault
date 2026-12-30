@@ -1,0 +1,32 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: LU-P-00020
+welt: "[[Lundharde]]"
+aliases: ["LU-P-00020"]
+alter: 31
+viertel: []
+organisation: ["[[Feuerwehr Frederikskoog]]"]
+rolle: "Rangiererin am Ladegleis"
+ort: ["[[Frederikskoog]]"]
+ort_art: "Organisation"
+quelle: ["Buch_der_Kreiswehren"]
+tags: [lundharde, stichwort, person, entwurf]
+---
+# Willemke Scholten
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+31 Jahre · Rangiererin am Ladegleis · Feuerwehr Frederikskoog
+
+## Stichworte
+- Willemke Scholten (31), Rangiererin am Ladegleis
+
+## Verbunden mit
+- [[Feuerwehr Frederikskoog]]
+
+## Fundstellen
+- [[Buch_der_Kreiswehren#Harter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Buch_der_Kreiswehren#Die Fachberater]]

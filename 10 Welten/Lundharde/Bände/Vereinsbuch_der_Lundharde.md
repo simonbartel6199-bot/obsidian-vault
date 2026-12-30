@@ -3,8 +3,7 @@ dokumentart: kanon
 ---
 # Vereinsbuch der Lundharde
 
-**44 Vereine in acht Orten** — was sie tun, wer sie führt, und warum es in einem Ort
-fünfzehn gibt und im anderen keinen.
+**44 Vereine in acht Orten** — was sie tun, wer sie führt, und warum es in einem Ort fünfzehn gibt und im anderen keinen.
 
 ---
 
@@ -12,20 +11,15 @@ fünfzehn gibt und im anderen keinen.
 
 ### Die Abgrenzung
 
-**Feuerwehr und Wasserrettung sind keine Vereine.** Die Freiwillige Feuerwehr ist eine
-Einrichtung der Gemeinde, die Wasserrettung übernimmt das DRK hauptamtlich. Beide
-stehen in den Feuerwehr- und Rettungsdienstbüchern.
+**Feuerwehr und Wasserrettung sind keine Vereine.** Die Freiwillige Feuerwehr ist eine Einrichtung der Gemeinde, die Wasserrettung übernimmt das DRK hauptamtlich. Beide stehen in den Feuerwehr- und Rettungsdienstbüchern.
 
-**Der Feuerwehrverein daneben ist einer** — und tut etwas anderes: Er kauft, was der
-Kreis nicht bezahlt, richtet die Feste aus und betreut die Ehemaligen.
+**Der Feuerwehrverein daneben ist einer** — und tut etwas anderes: Er kauft, was der Kreis nicht bezahlt, richtet die Feste aus und betreut die Ehemaligen.
 
 ### Stadt und Dorf
 
-**In den Städten sind Vereine spezialisiert.** Reetum hat elf, Nesborg fünfzehn, und
-jeder macht genau eine Sache: Rudern, Schach, Denkmalpflege, dänische Kultur.
+**In den Städten sind Vereine spezialisiert.** Reetum hat elf, Nesborg fünfzehn, und jeder macht genau eine Sache: Rudern, Schach, Denkmalpflege, dänische Kultur.
 
-**In den Dörfern sind sie umfassend.** Ein Dorfverein macht alles, was sonst niemand
-macht — Feste, Bänke, Bäume, Kränze.
+**In den Dörfern sind sie umfassend.** Ein Dorfverein macht alles, was sonst niemand macht — Feste, Bänke, Bäume, Kränze.
 
 **Je kleiner der Ort, desto weniger Vereine und desto mehr macht jeder einzelne.**
 
@@ -41,8 +35,7 @@ macht — Feste, Bänke, Bäume, Kränze.
 | **Holtum** | 1 |
 | **Osterlund** | **keinen** |
 
-**In Osterlund ist die Feuerwehr der Verein.** Bei 180 Einwohnern und 20 Aktiven
-braucht es keine zweite Struktur.
+**In Osterlund ist die Feuerwehr der Verein.** Bei 180 Einwohnern und 20 Aktiven braucht es keine zweite Struktur.
 
 ---
 
@@ -52,12 +45,7 @@ braucht es keine zweite Struktur.
 
 ### Sport
 
-**Reetumer SV 1904**, Wallstadion. **Gegründet 1904** — im Namen geführt. **450
-Mitglieder.** Fußball in der **Regionalliga**, unteres Tabellendrittel, dazu
-eine **Frauenmannschaft in der 3. Liga** — deutlich höherklassig als die
-Herren. Vereinsfarben **Grün und Orange** nach den Stadtfarben. **Heimspiele
-versammeln den halben Kreis:** Busse aus Nesborg, Zuschauer von den Höfen.
-**Training dienstags und donnerstags abends.** Vorsitz: **Kalle Torgau (55)**.
+**Reetumer SV 1904**, Wallstadion. **Gegründet 1904** — im Namen geführt. **450 Mitglieder.** Fußball in der **Regionalliga**, unteres Tabellendrittel, dazu eine **Frauenmannschaft in der 3. Liga** — deutlich höherklassig als die Herren. Vereinsfarben **Grün und Orange** nach den Stadtfarben. **Heimspiele versammeln den halben Kreis:** Busse aus Nesborg, Zuschauer von den Höfen. **Training dienstags und donnerstags abends.** Vorsitz: **Kalle Torgau (55)**.
 
 **Kader Herren (Regionalliga). Trainer: Andre Falk (54).**
 
@@ -83,8 +71,7 @@ versammeln den halben Kreis:** Busse aus Nesborg, Zuschauer von den Höfen.
 | Alexander Ives | 31 | Sturm |
 | Chris Zorn | 24 | Sturm |
 
-**Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin:
-Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).**
+**Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).**
 
 | Name | Alter | Position |
 |---|---|---|
@@ -108,20 +95,12 @@ Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).**
 | Kim Preuss | 20 | Sturm |
 | Rebecca Trapp | 25 | Sturm |
 
-**Turnerschaft Reetum**, eigene Halle neben der Tribüne. **Gegründet 1863.** **380
-Mitglieder.** Turnen und Leichtathletik, der
-**ältere der beiden Vereine** — sie stellt die Leichtathleten des Kreises. **Training
-montags und mittwochs abends.** Vorsitz: **Karin Reck (58)**.
+**Turnerschaft Reetum**, eigene Halle neben der Tribüne. **Gegründet 1863.** **380 Mitglieder.** Turnen und Leichtathletik, der **ältere der beiden Vereine** — sie stellt die Leichtathleten des Kreises. **Training montags und mittwochs abends.** Vorsitz: **Karin Reck (58)**.
 
-**Segelclub Reetum**, Bootsschuppen am Yachthafen. **Gegründet 1884.** **180
-Mitglieder.** Richtet die **Regatta im Juni** aus.
+**Segelclub Reetum**, Bootsschuppen am Yachthafen. **Gegründet 1884.** **180 Mitglieder.** Richtet die **Regatta im Juni** aus.
 **Training mittwochabends, Jugend samstags vormittags.** Vorsitz: **Insa Luv (46)**.
 
-**Ruderverein Reetum**, Bootshaus Hafenstraße. **Gegründet 1884.** **95 Mitglieder.**
-Die **Querfahrt** gegen den Ruderclub
-Nesborg: Achter quer über den Lundsee, rund 15 km, mit Wanderpreis. **Training
-dienstags und donnerstags abends, sonntags vormittags.** Vorsitz: **Henning
-Steert (52)**.
+**Ruderverein Reetum**, Bootshaus Hafenstraße. **Gegründet 1884.** **95 Mitglieder.** Die **Querfahrt** gegen den Ruderclub Nesborg: Achter quer über den Lundsee, rund 15 km, mit Wanderpreis. **Training dienstags und donnerstags abends, sonntags vormittags.** Vorsitz: **Henning Steert (52)**.
 
 **Der Achter für die Querfahrt. Steuermann: Enrico Reuter (46).**
 
@@ -136,75 +115,47 @@ Steert (52)**.
 | Oliver Witt | 30 |
 | Thorben Winkler | 25 |
 
-**Fischereiverein Reetum**, Kaiviertel. **Rund 30 Mitglieder.** Vorsitz: **Falk
-Bahr (58)**, selbst Fischer. Kein reiner Freizeitverein — vertritt die letzten
-Berufsfischer, die noch vom Yachthafen aus rausfahren, gegenüber Stadt und
-Kreis. Richtet den jährlichen Fischerfest-Umzug aus.
+**Fischereiverein Reetum**, Kaiviertel. **Rund 30 Mitglieder.** Vorsitz: **Falk Bahr (58)**, selbst Fischer. Kein reiner Freizeitverein — vertritt die letzten Berufsfischer, die noch vom Yachthafen aus rausfahren, gegenüber Stadt und Kreis. Richtet den jährlichen Fischerfest-Umzug aus.
 
 ### Bewahren
 
-**Denkmalschutzverein Reetum**, Mauerturm. **Rund 45 Mitglieder** — sie haben den Turm
-in den Achtzigern **selbst saniert** und öffnen ihn an Museumstagen. **Mehr Arbeit als
-Mitglieder.** Vorsitz: **Dr. Reinhard Mauer (68)**.
+**Denkmalschutzverein Reetum**, Mauerturm. **Rund 45 Mitglieder** — sie haben den Turm in den Achtzigern **selbst saniert** und öffnen ihn an Museumstagen. **Mehr Arbeit als Mitglieder.** Vorsitz: **Dr. Reinhard Mauer (68)**.
 
-**Eisenbahnverein Reetum**, Lokschuppen am Bahnhof. **15 bis 20 Leute**, die **zwei
-Dampfloks und sechs Waggons betriebsfähig halten**, dazu Museum und Modellanlage.
-Museumsfahrten nach Langby von Ostern bis Oktober. Vorsitz: **Jürgen Ostermann (63)**.
+**Eisenbahnverein Reetum**, Lokschuppen am Bahnhof. **15 bis 20 Leute**, die **zwei Dampfloks und sechs Waggons betriebsfähig halten**, dazu Museum und Modellanlage. Museumsfahrten nach Langby von Ostern bis Oktober. Vorsitz: **Jürgen Ostermann (63)**.
 
-**Heimatverein Reetum**, Stadtmuseum. **Rund 60 Mitglieder.** Vorsitz: **Dörte
-Krohn (63)**. Träger von Stadtmuseum und Handelsmuseum gemeinsam mit der Stadt,
-organisiert Führungen und Sonderausstellungen, gibt ein Jahrheft heraus —
-nach demselben Muster wie der Nesborger Heimatverein, nur mit zwei Museen statt
-einem.
+**Heimatverein Reetum**, Stadtmuseum. **Rund 60 Mitglieder.** Vorsitz: **Dörte Krohn (63)**. Träger von Stadtmuseum und Handelsmuseum gemeinsam mit der Stadt, organisiert Führungen und Sonderausstellungen, gibt ein Jahrheft heraus — nach demselben Muster wie der Nesborger Heimatverein, nur mit zwei Museen statt einem.
 
 ### Musik und Lesen
 
-**Marienkantorei**, Marienkirche. **Rund 70 Sängerinnen und Sänger**, der größte Chor
-der Stadt — Passions- und Adventskonzert. **Träger ist die evangelische
-Kirchengemeinde St. Marien**, die auch einen Kindergarten unterhält. **Probe
-donnerstagabends.** Leitung: **Kantorin Susanne Klang (44)**.
+**Marienkantorei**, Marienkirche. **Rund 70 Sängerinnen und Sänger**, der größte Chor der Stadt — Passions- und Adventskonzert. **Träger ist die evangelische Kirchengemeinde St. Marien**, die auch einen Kindergarten unterhält. **Probe donnerstagabends.** Leitung: **Kantorin Susanne Klang (44)**.
 
-**Buchclub**, Stadtbibliothek. **Neun Leute, ohne Rechtsform**, jeden zweiten Donnerstag
-in wechselnden Wohnzimmern. Vorsitz — wenn man es so nennen will: **Marlene Blatt
-(61)**.
+**Buchclub**, Stadtbibliothek. **Neun Leute, ohne Rechtsform**, jeden zweiten Donnerstag in wechselnden Wohnzimmern. Vorsitz — wenn man es so nennen will: **Marlene Blatt (61)**.
 
 ### Garten und Herkunft
 
-**Kleingartenverein Am Wall**, Wallgrünzug. **Gegründet 1919.** **80 Parzellen**,
-und die **Warteliste ist
-länger als das Angebot**. Vorsitz: **Bruno Sprott (72)**.
+**Kleingartenverein Am Wall**, Wallgrünzug. **Gegründet 1919.** **80 Parzellen**, und die **Warteliste ist länger als das Angebot**. Vorsitz: **Bruno Sprott (72)**.
 
-**Dansk Forening Reetum**, Stadtbibliothek bei der dänischen Büchersammlung. **Rund 120
-Mitglieder**, dänischer Kulturverein — **Sankt-Hans-Abend im Juni**, **Julefrokost im
-Dezember**. Vorsitz: **Mette Kjær (51)**.
+**Dansk Forening Reetum**, Stadtbibliothek bei der dänischen Büchersammlung. **Rund 120 Mitglieder**, dänischer Kulturverein — **Sankt-Hans-Abend im Juni**, **Julefrokost im Dezember**. Vorsitz: **Mette Kjær (51)**.
 
 ### Feuerwehrverein
 
-**Feuerwehrverein Reetum**, Feuerwache am Wall. **220 Mitglieder.** Feuerwehrfest im August,
-Jugendfeuerwehr, Bewirtung. Vorsitz: **Gesa Löschke (39)**.
+**Feuerwehrverein Reetum**, Feuerwache am Wall. **220 Mitglieder.** Feuerwehrfest im August, Jugendfeuerwehr, Bewirtung. Vorsitz: **Gesa Löschke (39)**.
 
 ### Die Reibung im Wallstadion
 
-**SV 1904 und Turnerschaft teilen sich Anlagen und Gelände — und brauchen sie zur
-selben Zeit.** Samstags Punktspiel, samstags Sportfest.
+**SV 1904 und Turnerschaft teilen sich Anlagen und Gelände — und brauchen sie zur selben Zeit.** Samstags Punktspiel, samstags Sportfest.
 
-**Die Absprache darüber ist ein jährlich wiederkehrendes Thema**, das immer irgendwie
-gelöst wird.
+**Die Absprache darüber ist ein jährlich wiederkehrendes Thema**, das immer irgendwie gelöst wird.
 
 ---
 
 ## 02 · Nesborg
 
-**Fünfzehn Vereine** — die meisten im Kreis. Kurstadt, Bistumsstadt, Salzstadt: **Jede
-Schicht der Stadtgeschichte hat ihren Verein hinterlassen.**
+**Fünfzehn Vereine** — die meisten im Kreis. Kurstadt, Bistumsstadt, Salzstadt: **Jede Schicht der Stadtgeschichte hat ihren Verein hinterlassen.**
 
 ### Sport
 
-**Nesborger HV**, Nesborg-Arena. **Gegründet 1949.** **600 Mitglieder.**
-**Zweitklassiger Handball** und der **einzige
-hauptamtlich geführte Verein des Kreises** — mit Geschäftsstelle und Angestellten.
-**Training dienstags und donnerstags abends.** Geschäftsführerin: **Kathrin Fiedler
-(46)**, Sportökonomin, hat die Arena-Finanzierung aufgestellt.
+**Nesborger HV**, Nesborg-Arena. **Gegründet 1949.** **600 Mitglieder.** **Zweitklassiger Handball** und der **einzige hauptamtlich geführte Verein des Kreises** — mit Geschäftsstelle und Angestellten. **Training dienstags und donnerstags abends.** Geschäftsführerin: **Kathrin Fiedler (46)**, Sportökonomin, hat die Arena-Finanzierung aufgestellt.
 
 **Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).**
 
@@ -248,9 +199,7 @@ hauptamtlich geführte Verein des Kreises** — mit Geschäftsstelle und Angeste
 | Ella Lindner | 24 | Außen |
 | Emilia Maier | 18 | Außen |
 
-**Nesborger FK 1911**, Sportanlage an der Landstraße. **320 Mitglieder.** **Landesliga**, kleines
-Fußballfeld. **Training montags und mittwochs abends.** Vorsitz: **Volker Bauer
-(58)**.
+**Nesborger FK 1911**, Sportanlage an der Landstraße. **320 Mitglieder.** **Landesliga**, kleines Fußballfeld. **Training montags und mittwochs abends.** Vorsitz: **Volker Bauer (58)**.
 
 **Kader (Landesliga). Trainer: Maik Hartmann (49).**
 
@@ -275,10 +224,7 @@ Fußballfeld. **Training montags und mittwochs abends.** Vorsitz: **Volker Bauer
 | Oskar Schmid | 26 | Sturm |
 | Paul Schneider | 22 | Sturm |
 
-**Ruderclub Nesborg**, Bootshaus am Kanal. **Gegründet 1887.** **70 Mitglieder.**
-Gegner Reetums bei der **Querfahrt**, eigene
-Regatta auf dem Kanal im Juni. **Training dienstags und donnerstags abends.** Vorsitz:
-**Eckhard Beck (61)**.
+**Ruderclub Nesborg**, Bootshaus am Kanal. **Gegründet 1887.** **70 Mitglieder.** Gegner Reetums bei der **Querfahrt**, eigene Regatta auf dem Kanal im Juni. **Training dienstags und donnerstags abends.** Vorsitz: **Eckhard Beck (61)**.
 
 **Der Achter für die Querfahrt. Steuermann: Tino Westphal (49).**
 
@@ -293,104 +239,69 @@ Regatta auf dem Kanal im Juni. **Training dienstags und donnerstags abends.** Vo
 | Philipp Grabowski | 27 |
 | Andre Kaiser | 43 |
 
-**Yachtclub Nesborg**, Yachthafen. **Gegründet 1926.** **140 Mitglieder.** Kleiner
-als der Reetumer, **weil das Becken kleiner
-ist** — dafür die bessere Ausgangslage in den offenen See. **Training mittwochabends.**
-Vorsitz: **Diana Berger (49)**.
+**Yachtclub Nesborg**, Yachthafen. **Gegründet 1926.** **140 Mitglieder.** Kleiner als der Reetumer, **weil das Becken kleiner ist** — dafür die bessere Ausgangslage in den offenen See. **Training mittwochabends.** Vorsitz: **Diana Berger (49)**.
 
-**Tennisclub Nesborg**, Plätze an der Landstraße. **210 Mitglieder.** **Vereinsabend mittwochs.** Vorsitz:
-**Christoph Busch (54)**.
+**Tennisclub Nesborg**, Plätze an der Landstraße. **210 Mitglieder.** **Vereinsabend mittwochs.** Vorsitz: **Christoph Busch (54)**.
 
 **Anglerverein Nordau**, Bootsschuppen an der Nordau. **85 Mitglieder.** Vorsitz: **Harald Engel (63)**.
 
 ### Die Stadt bewahren
 
-**Museumsverein Nesborg**, Brand- und Feuerwehrmuseum. **Rund 60 Mitglieder**, Träger
-des Museums, **personell eng mit der Wehr verflochten**; richtet den Museumstag im
-Oktober aus. Vorsitz: **Ernst Binder (59)**.
+**Museumsverein Nesborg**, Brand- und Feuerwehrmuseum. **Rund 60 Mitglieder**, Träger des Museums, **personell eng mit der Wehr verflochten**; richtet den Museumstag im Oktober aus. Vorsitz: **Ernst Binder (59)**.
 
-**Heimatverein Nesborg**, Rathaus. **Gegründet 1903.** **Rund 90 Mitglieder** —
-Stadtführungen über die
-Halbinsel, **Jahrheft**, Tag des offenen Denkmals. Vorsitz: **Gunnar Eckert (66)**.
+**Heimatverein Nesborg**, Rathaus. **Gegründet 1903.** **Rund 90 Mitglieder** — Stadtführungen über die Halbinsel, **Jahrheft**, Tag des offenen Denkmals. Vorsitz: **Gunnar Eckert (66)**.
 
 ### Kur und Sole
 
-**Kurverein Nesborg**, Kurhaus. **Gegründet 1878.** **Rund 300 Mitglieder, davon
-die Hälfte auswärtig** —
-der **einzige Verein im Kreis mit auswärtigen Mitgliedern**: Stammgäste, die seit
-Jahrzehnten kommen. Vorsitz: **Manuela Albrecht (57)**.
+**Kurverein Nesborg**, Kurhaus. **Gegründet 1878.** **Rund 300 Mitglieder, davon die Hälfte auswärtig** — der **einzige Verein im Kreis mit auswärtigen Mitgliedern**: Stammgäste, die seit Jahrzehnten kommen. Vorsitz: **Manuela Albrecht (57)**.
 
-**Soleclub Nesborg**, Brunnenhaus im Kurpark. **28 Mitglieder** — pflegt Sole, Trinkkur
-und die Geschichte des Salzhandels, führt durch das Brunnenhaus. **Klein, aber ohne ihn
-wäre die Tradition weg.** Vorsitz: **Ilona Conrad (52)**.
+**Soleclub Nesborg**, Brunnenhaus im Kurpark. **28 Mitglieder** — pflegt Sole, Trinkkur und die Geschichte des Salzhandels, führt durch das Brunnenhaus. **Klein, aber ohne ihn wäre die Tradition weg.** Vorsitz: **Ilona Conrad (52)**.
 
 ### Musik
 
-**Domchor Nesborg**, Dom St. Petri. **Rund 55 Sänger** — **der beste Chor des Kreises
-und der einzige, der auch auswärts singt**, aus der Domsingschule herausgewachsen.
-**Träger ist das Domkapitel.** **Probe donnerstagabends.** Leitung:
-**Domkapellmeisterin Christine Sengbusch (44)**.
+**Domchor Nesborg**, Dom St. Petri. **Rund 55 Sänger** — **der beste Chor des Kreises und der einzige, der auch auswärts singt**, aus der Domsingschule herausgewachsen. **Träger ist das Domkapitel.** **Probe donnerstagabends.** Leitung: **Domkapellmeisterin Christine Sengbusch (44)**.
 
-**Jazzensemble Nesborg**, Kurhaus in der Wandelhalle. **Elf Leute**, spielen bei
-Kurkonzerten und Stadtterminen. **Probe montagabends.** Leitung: **Axel Braun (55)** —
-**er pendelt aus Reetum zu den Proben**.
+**Jazzensemble Nesborg**, Kurhaus in der Wandelhalle. **Elf Leute**, spielen bei Kurkonzerten und Stadtterminen. **Probe montagabends.** Leitung: **Axel Braun (55)** — **er pendelt aus Reetum zu den Proben**.
 
 ### Denken und Feiern
 
-**Schachclub Nesborg**, Gemeindesaal im Sülzviertel. **22 Mitglieder**, richtet **seit
-1998 das offene Turnier im Juli** aus. **Vereinsabend mittwochs.** Vorsitz: **Arnold
-Frey (67)**.
+**Schachclub Nesborg**, Gemeindesaal im Sülzviertel. **22 Mitglieder**, richtet **seit 1998 das offene Turnier im Juli** aus. **Vereinsabend mittwochs.** Vorsitz: **Arnold Frey (67)**.
 
-**Straußjugend Nesborg**, Straußbude an wechselnden Orten. **Rund 40 junge Leute
-zwischen sechzehn und Mitte zwanzig** — **kein eingetragener Verein**, sondern eine
-Jahrgangsgruppe. Sie richtet die **Kirchweih** aus. Straußvater: **Jasper Fink (24)**.
+**Straußjugend Nesborg**, Straußbude an wechselnden Orten. **Rund 40 junge Leute zwischen sechzehn und Mitte zwanzig** — **kein eingetragener Verein**, sondern eine Jahrgangsgruppe. Sie richtet die **Kirchweih** aus. Straußvater: **Jasper Fink (24)**.
 
 ### Kirchliche Trägerschaft
 
-**Hospizgruppe Nesborg**, getragen von der evangelischen Kirchengemeinde (St.
-Laurentius). **Rund 20 Ehrenamtliche**, ambulante Sterbebegleitung im ganzen
-Stadtgebiet, keine eigenen Räume — die Begleitung findet dort statt, wo die
-Menschen sind. Koordinatorin: **Christa Wehner (56)**.
+**Hospizgruppe Nesborg**, getragen von der evangelischen Kirchengemeinde (St. Laurentius). **Rund 20 Ehrenamtliche**, ambulante Sterbebegleitung im ganzen Stadtgebiet, keine eigenen Räume — die Begleitung findet dort statt, wo die Menschen sind. Koordinatorin: **Christa Wehner (56)**.
 
 ### Feuerwehrverein
 
-**Feuerwehrverein Nesborg**. Jugendfeuerwehr, Feste, Bewirtung. Vorsitz: **Miriam Dietz
-(44)**.
+**Feuerwehrverein Nesborg**. Jugendfeuerwehr, Feste, Bewirtung. Vorsitz: **Miriam Dietz (44)**.
 
 ---
 
 ## 03 · Frederikskoog
 
-**Sechs Vereine** in einem Ort, der als Fremdkörper gegründet wurde — **und zwei davon
-hängen daran.**
+**Sechs Vereine** in einem Ort, der als Fremdkörper gegründet wurde — **und zwei davon hängen daran.**
 
 ### Am Wasser
 
-**Segelverein Frederikskoog**, Yachthafen. **90 Mitglieder.** Regatten auf dem Lundsee, Jugendarbeit,
-Optimisten. Vorsitz: **Geertje van Beek (44)**.
+**Segelverein Frederikskoog**, Yachthafen. **90 Mitglieder.** Regatten auf dem Lundsee, Jugendarbeit, Optimisten. Vorsitz: **Geertje van Beek (44)**.
 
-**Yachtclub Frederikskoog**, ebenfalls am Yachthafen. **60 Mitglieder.** Liegeplätze und Törns —
-**gesellschaftlicher als der Segelverein**. Vorsitz: **Bastiaan de Wit (58)**.
+**Yachtclub Frederikskoog**, ebenfalls am Yachthafen. **60 Mitglieder.** Liegeplätze und Törns — **gesellschaftlicher als der Segelverein**. Vorsitz: **Bastiaan de Wit (58)**.
 
 ### Sport
 
-**Frederikskooger SV 1925**, Sportplatz am Ortsrand. **140 Mitglieder.** Fußball in der **siebten Liga**,
-dieselbe Klasse wie Nesborgs FK und Langbys SV. **Keine Rivalität — einfach drei
-Mannschaften in derselben Liga.** **Training dienstags und donnerstags abends.**
-Vorsitz: **Cornelis de Jong (51)**.
+**Frederikskooger SV 1925**, Sportplatz am Ortsrand. **140 Mitglieder.** Fußball in der **siebten Liga**, dieselbe Klasse wie Nesborgs FK und Langbys SV. **Keine Rivalität — einfach drei Mannschaften in derselben Liga.** **Training dienstags und donnerstags abends.** Vorsitz: **Cornelis de Jong (51)**.
 
 ### Die Herkunft
 
 **Hollandsche Kring Frederikskoog**, Alte Waage am Markt. **Rund 200 Mitglieder.**
 
-**Ein Traditionsverein, kein Auslandsverein:** Nach 340 Jahren sind die Frederikskooger
-keine Niederländer mehr. Der Kring hält trotzdem die Sprache — Kurse, eine kleine
-Bibliothek — und den Kontakt in die Niederlande.
+**Ein Traditionsverein, kein Auslandsverein:** Nach 340 Jahren sind die Frederikskooger keine Niederländer mehr. Der Kring hält trotzdem die Sprache — Kurse, eine kleine Bibliothek — und den Kontakt in die Niederlande.
 
 **Zwei Feste:** **Sinterklaas am 5. Dezember** und **Koningsdag am 27. April**.
 
-**Sinterklaas kommt mit dem Boot.** In einem Grachtenort heißt das: **die Westergracht
-herunter bis zum Markt** — und der halbe Ort steht an den Brücken.
+**Sinterklaas kommt mit dem Boot.** In einem Grachtenort heißt das: **die Westergracht herunter bis zum Markt** — und der halbe Ort steht an den Brücken.
 
 Vorsitz: **Dieuwke Huisman (49)**.
 
@@ -398,17 +309,13 @@ Vorsitz: **Dieuwke Huisman (49)**.
 
 **Mennonitischer Gemeindeverein**, Mennonitenhaus an der Prinzenstraße. **85 Mitglieder.**
 
-**Mennoniten haben keine Landeskirche, die Gebäude unterhält.** Der Verein trägt
-deshalb das **Versammlungshaus**, den **Friedhof** und das **Gemeindearchiv mit den
-Kirchenbüchern seit 1687** — und sammelt für das mennonitische Hilfswerk.
+**Mennoniten haben keine Landeskirche, die Gebäude unterhält.** Der Verein trägt deshalb das **Versammlungshaus**, den **Friedhof** und das **Gemeindearchiv mit den Kirchenbüchern seit 1687** — und sammelt für das mennonitische Hilfswerk.
 
 Vorsitz: **Jantje de Graaf (56)**.
 
 ### Feuerwehrverein
 
-**Feuerwehrverein Frederikskoog**, Gerätehaus an der Ostergracht. **95 Mitglieder.** Vorsitz: **Cornelis
-Jonker (55)** — **ehemaliger Wehrführer, hat das Amt abgegeben und den Verein
-übernommen.**
+**Feuerwehrverein Frederikskoog**, Gerätehaus an der Ostergracht. **95 Mitglieder.** Vorsitz: **Cornelis Jonker (55)** — **ehemaliger Wehrführer, hat das Amt abgegeben und den Verein übernommen.**
 
 ---
 
@@ -420,29 +327,19 @@ Jonker (55)** — **ehemaliger Wehrführer, hat das Amt abgegeben und den Verein
 
 **Dorfverein Langby**, Lange Straße. **310 Mitglieder.** Vorsitz: **Barbara Hollmann (52)**.
 
-**Er trägt das ganze Jahr:** Kirchweih, Erntefest, Sommerfest auf dem Anger,
-Adventsmarkt an der Langen Straße. Dazu die **Kopflinden**, die **Klönbänke** und der
-Kranz an der Schifferkirche.
+**Er trägt das ganze Jahr:** Kirchweih, Erntefest, Sommerfest auf dem Anger, Adventsmarkt an der Langen Straße. Dazu die **Kopflinden**, die **Klönbänke** und der Kranz an der Schifferkirche.
 
-**Viele Bewohner sind engagiert, jung wie alt.** Wer im Innendorf wohnt, ist meist
-ohnehin dabei; die Pendlerfamilien aus dem Außendorf kommen dazu, weil die Kinder
-mitmachen.
+**Viele Bewohner sind engagiert, jung wie alt.** Wer im Innendorf wohnt, ist meist ohnehin dabei; die Pendlerfamilien aus dem Außendorf kommen dazu, weil die Kinder mitmachen.
 
-**Und daraus folgt etwas über das Verhältnis zu Reetum:** Man fährt zum Arbeiten hin,
-aber man kommt zum Leben zurück. **Langby ist keine Schlafstadt.**
+**Und daraus folgt etwas über das Verhältnis zu Reetum:** Man fährt zum Arbeiten hin, aber man kommt zum Leben zurück. **Langby ist keine Schlafstadt.**
 
 ### Sport
 
-**Langbyer SV 1932**, Sportplatz am Ortsrand. **75 Mitglieder.** Fußball in der **siebten Liga**, eine
-Herrenmannschaft — **die Jugend gemeinsam mit Frederikskoog**, weil es sonst nicht
-reicht. **Training dienstags und donnerstags abends** — dieselben Tage wie
-Frederikskoog, damit die gemeinsame Jugend beide Trainer sehen kann. Vorsitz:
-**Matthias Carstens (47)**.
+**Langbyer SV 1932**, Sportplatz am Ortsrand. **75 Mitglieder.** Fußball in der **siebten Liga**, eine Herrenmannschaft — **die Jugend gemeinsam mit Frederikskoog**, weil es sonst nicht reicht. **Training dienstags und donnerstags abends** — dieselben Tage wie Frederikskoog, damit die gemeinsame Jugend beide Trainer sehen kann. Vorsitz: **Matthias Carstens (47)**.
 
 ### Feuerwehrverein
 
-**Feuerwehrverein Langby**, Gerätehaus im Außendorf. **60 Mitglieder.** Vorsitz: **Katja Freese (43)** —
-zwei Kinder in der Jugendfeuerwehr. **Sie kam über die Kinder dazu und blieb.**
+**Feuerwehrverein Langby**, Gerätehaus im Außendorf. **60 Mitglieder.** Vorsitz: **Katja Freese (43)** — zwei Kinder in der Jugendfeuerwehr. **Sie kam über die Kinder dazu und blieb.**
 
 ---
 
@@ -452,38 +349,29 @@ zwei Kinder in der Jugendfeuerwehr. **Sie kam über die Kinder dazu und blieb.**
 
 ### Der Leuchtturmverein
 
-**Leuchtturmverein Sandhörn**, Turm auf der Landzunge. **40 Mitglieder.** Vorsitz: **Christiane Rohde
-(48)**.
+**Leuchtturmverein Sandhörn**, Turm auf der Landzunge. **40 Mitglieder.** Vorsitz: **Christiane Rohde (48)**.
 
-Er führt den **Besuchsbetrieb** am Turm, den das WSA technisch betreibt: zahlt die
-Turmwärterin, hält den Kaffeegarten, macht die Kutterfahrten im Sommer.
+Er führt den **Besuchsbetrieb** am Turm, den das WSA technisch betreibt: zahlt die Turmwärterin, hält den Kaffeegarten, macht die Kutterfahrten im Sommer.
 
-**Und er gibt die Stelle weiter**, wenn Levke Ahlfsen einmal aufhört — weshalb im Ort
-vorsichtig darüber gesprochen wird.
+**Und er gibt die Stelle weiter**, wenn Levke Ahlfsen einmal aufhört — weshalb im Ort vorsichtig darüber gesprochen wird.
 
 ### Musik
 
-**Shantychor Sandhörn**, Gasthaus am Kai. **Rund 25 Sänger, überwiegend Männer.** Sie
-singen bei Ortsfesten, **auf der Fähre zum Saisonstart** und einmal im Jahr in Reetum.
-Vorsitz: **Wolfgang Todsen (64)**.
+**Shantychor Sandhörn**, Gasthaus am Kai. **Rund 25 Sänger, überwiegend Männer.** Sie singen bei Ortsfesten, **auf der Fähre zum Saisonstart** und einmal im Jahr in Reetum. Vorsitz: **Wolfgang Todsen (64)**.
 
 ### Der Ortsverein
 
-**Ortsverein Sandhörn**, Dorfteil. **130 Mitglieder.** Feste, **Strandsäuberung im Frühjahr**, Adventsfeuer
-am Kai, die Bänke am Anger. Vorsitz: **Heidi Lund (41)**.
+**Ortsverein Sandhörn**, Dorfteil. **130 Mitglieder.** Feste, **Strandsäuberung im Frühjahr**, Adventsfeuer am Kai, die Bänke am Anger. Vorsitz: **Heidi Lund (41)**.
 
 ### Feuerwehrverein
 
-**Feuerwehrverein Sandhörn**, Wache an der Dorfstraße. **55 Mitglieder.** Vorsitz: **Georg Prien (61)** —
-war dreißig Jahre aktiv, fährt nicht mehr mit, **macht die Kasse und das
-Feuerwehrfest**.
+**Feuerwehrverein Sandhörn**, Wache an der Dorfstraße. **55 Mitglieder.** Vorsitz: **Georg Prien (61)** — war dreißig Jahre aktiv, fährt nicht mehr mit, **macht die Kasse und das Feuerwehrfest**.
 
 ### Kein Verein, aber die wichtigste Organisation
 
 **Die Dorfgenossenschaft** unter **Silke Medelby (44)**.
 
-Ihr gehört ein Teil der Häuser im Hafenviertel, **sie entscheidet, wer einzieht** — und
-deshalb gibt es in Sandhörn **keine Ferienwohnungen. Nicht eine.**
+Ihr gehört ein Teil der Häuser im Hafenviertel, **sie entscheidet, wer einzieht** — und deshalb gibt es in Sandhörn **keine Ferienwohnungen. Nicht eine.**
 
 ---
 
@@ -493,32 +381,23 @@ deshalb gibt es in Sandhörn **keine Ferienwohnungen. Nicht eine.**
 
 ### Der Förderverein
 
-**Förderverein der Seenotretter Bakendorp**, Inselhafen. **240 Mitglieder.** Vorsitz: **Gabriele Bruhns
-(57)**.
+**Förderverein der Seenotretter Bakendorp**, Inselhafen. **240 Mitglieder.** Vorsitz: **Gabriele Bruhns (57)**.
 
-Er sammelt für die Station, **die sich ausschließlich aus Spenden trägt**:
-Sammelschiffchen in Läden und Gasthäusern, **Tag der offenen Station** im Sommer,
-Öffentlichkeitsarbeit und Nachwuchswerbung.
+Er sammelt für die Station, **die sich ausschließlich aus Spenden trägt**: Sammelschiffchen in Läden und Gasthäusern, **Tag der offenen Station** im Sommer, Öffentlichkeitsarbeit und Nachwuchswerbung.
 
-**Er sammelt für eine Einrichtung, deren Leute im Ort wohnen.** Wer spendet, kennt
-die neun persönlich — und wer auf dem Kreuzer fährt, sieht die Sammelschiffchen jeden
-Tag im Laden.
+**Er sammelt für eine Einrichtung, deren Leute im Ort wohnen.** Wer spendet, kennt die neun persönlich — und wer auf dem Kreuzer fährt, sieht die Sammelschiffchen jeden Tag im Laden.
 
 ### Die Naturfreunde
 
 **Naturfreunde Bakenoog.** **35 Mitglieder.** Vorsitz: **Joachim Schacht (52)**.
 
-Sie betreuen **Salzwiesen, Dünen und die Bakenplate**: Vogelzählungen im Frühjahr und
-Herbst, Führungen für Gäste, Zaunpflege an den Brutgebieten.
+Sie betreuen **Salzwiesen, Dünen und die Bakenplate**: Vogelzählungen im Frühjahr und Herbst, Führungen für Gäste, Zaunpflege an den Brutgebieten.
 
-**Sie arbeiten mit der Küstenpflege der Inselverwaltung zusammen** — praktisch dieselben
-Leute, nur ehrenamtlich statt bezahlt.
+**Sie arbeiten mit der Küstenpflege der Inselverwaltung zusammen** — praktisch dieselben Leute, nur ehrenamtlich statt bezahlt.
 
 ### Feuerwehrverein
 
-**Feuerwehrverein Bakendorp**, Gerätehaus im Dorf. **90 Mitglieder.** Vorsitz: **Nicole Duwe (39)**,
-Pensionswirtin — sie organisiert den **Grünkohlabend im Januar**, von dem der Verein
-lebt.
+**Feuerwehrverein Bakendorp**, Gerätehaus im Dorf. **90 Mitglieder.** Vorsitz: **Nicole Duwe (39)**, Pensionswirtin — sie organisiert den **Grünkohlabend im Januar**, von dem der Verein lebt.
 
 ---
 
@@ -528,25 +407,19 @@ lebt.
 
 **Wanderverein Holtum.** **45 Mitglieder.** Vorsitz: **Norbert Wehde (59)**, Waldarbeiter im Ruhestand.
 
-Er **markiert die Wege selbst** und führt die Sonntagswanderungen: im Sommer jeden
-zweiten Sonntag, im Winter einmal im Monat.
+Er **markiert die Wege selbst** und führt die Sonntagswanderungen: im Sommer jeden zweiten Sonntag, im Winter einmal im Monat.
 
-**Warum ausgerechnet ein Wanderverein:** In einem Ort, in dem man sich **nirgends
-zufällig trifft**, ist er die naheliegendste Form von Geselligkeit.
+**Warum ausgerechnet ein Wanderverein:** In einem Ort, in dem man sich **nirgends zufällig trifft**, ist er die naheliegendste Form von Geselligkeit.
 
-**Keinen Feuerwehrverein** — bei 22 Aktiven in einer Streusiedlung wäre er eine
-Verdopplung derselben Leute.
+**Keinen Feuerwehrverein** — bei 22 Aktiven in einer Streusiedlung wäre er eine Verdopplung derselben Leute.
 
 ### Osterlund — keinen
 
 **Hier ist die Feuerwehr der Verein.**
 
-Bei 180 Einwohnern und 20 Aktiven braucht es keine zweite Struktur. Wer sich engagieren
-will, geht dorthin. **Auch keinen Feuerwehrverein:** Er wäre dieselbe Mannschaft unter
-anderem Namen.
+Bei 180 Einwohnern und 20 Aktiven braucht es keine zweite Struktur. Wer sich engagieren will, geht dorthin. **Auch keinen Feuerwehrverein:** Er wäre dieselbe Mannschaft unter anderem Namen.
 
-**Und das passt zum Rundling:** Alle Häuser zeigen zur Mitte, man sieht sich täglich —
-**es braucht keinen Anlass, sich zu treffen.**
+**Und das passt zum Rundling:** Alle Häuser zeigen zur Mitte, man sieht sich täglich — **es braucht keinen Anlass, sich zu treffen.**
 
 ---
 
@@ -554,21 +427,17 @@ anderem Namen.
 
 ### Die Querfahrt — die einzige große Rivalität
 
-**Ruderverein Reetum gegen Ruderclub Nesborg.** Achter **quer über den Lundsee**, rund
-15 Kilometer, um einen Wanderpreis. **Am dritten Sonntag im August.**
+**Ruderverein Reetum gegen Ruderclub Nesborg.** Achter **quer über den Lundsee**, rund 15 Kilometer, um einen Wanderpreis. **Am dritten Sonntag im August.**
 
-**Sie wird groß gelebt.** Beide Städte schicken Begleitboote, an beiden Ufern stehen
-Leute, und wer gewonnen hat, behält den Preis ein Jahr im Bootshaus.
+**Sie wird groß gelebt.** Beide Städte schicken Begleitboote, an beiden Ufern stehen Leute, und wer gewonnen hat, behält den Preis ein Jahr im Bootshaus.
 
-**Es ist die einzige Rivalität im Kreis, die über das Sportliche hinausgeht** — und die
-einzige Gelegenheit, bei der Reetum und Nesborg als Ganzes gegeneinander antreten.
+**Es ist die einzige Rivalität im Kreis, die über das Sportliche hinausgeht** — und die einzige Gelegenheit, bei der Reetum und Nesborg als Ganzes gegeneinander antreten.
 
 **Wer im Winter trainiert, trainiert dafür.**
 
 ### Die Reibung im Wallstadion
 
-**SV 1904 und Turnerschaft** in derselben Stadt, auf demselben Gelände, zur selben
-Zeit. Das gemeinsame **Sportfest im Juli** ist das Ergebnis der jährlichen Absprache.
+**SV 1904 und Turnerschaft** in derselben Stadt, auf demselben Gelände, zur selben Zeit. Das gemeinsame **Sportfest im Juli** ist das Ergebnis der jährlichen Absprache.
 
 ### Die Ligen
 
@@ -579,8 +448,7 @@ Zeit. Das gemeinsame **Sportfest im Juli** ist das Ergebnis der jährlichen Absp
 | **Nesborger FK 1911** | Landesliga |
 | **Nesborger FK II**, **Frederikskooger SV 1925**, **Langbyer SV 1932** | **siebte Liga** |
 
-**Zwischen den dreien in der siebten gibt es keine Rivalität.** Sie sind Gegner im
-Spielplan, mehr nicht.
+**Zwischen den dreien in der siebten gibt es keine Rivalität.** Sie sind Gegner im Spielplan, mehr nicht.
 
 ### Gemeinsame Jugend
 
@@ -609,5 +477,4 @@ Spielplan, mehr nicht.
 
 ### Der Befund
 
-**Die Querfahrt ist die Ausnahme.** Einmal im Jahr, einen Sonntag lang, schaut der
-ganze Kreis auf denselben See.
+**Die Querfahrt ist die Ausnahme.** Einmal im Jahr, einen Sonntag lang, schaut der ganze Kreis auf denselben See.

@@ -1,0 +1,28 @@
+---
+typ: bauwerk
+dokumentart: abgeleitet
+welt: "[[Lundharde]]"
+aliases: ["R-60", "Busdepot Reetum/Norderhavn"]
+liegt_in: "[[Reetum]]"
+nummer: R-60
+stufe: "C"
+zeit: "umgebaute Scheune, 19. Jahrhundert"
+stil: "Backstein, Satteldach"
+quelle: ["Gebaeudefuehrer_der_Lundharde"]
+tags: [lundharde, stichwort, bauwerk, entwurf]
+---
+# Busdepot Reetum-Norderhavn
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Baujahr: umgebaute Scheune, 19. Jahrhundert · Stil: Backstein, Satteldach · Standort: B 540 zwischen Reetum und Norderhavn
+
+## Stichworte
+- Ehemalige Wirtschaftsscheune eines Hofs, das große Dielentor zur Einfahrt erweitert
+
+## Verbunden mit
+- [[Reetum]] · [[Norderhavn]]
+
+## Fundstellen
+- [[Gebaeudefuehrer_der_Lundharde#R-60 · Busdepot Reetum/Norderhavn · C]]

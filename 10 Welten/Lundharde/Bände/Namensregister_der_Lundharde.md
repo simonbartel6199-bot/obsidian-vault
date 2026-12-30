@@ -5,16 +5,12 @@ dokumentart: register
 
 Vorrat für die Benennung neuer Personen.
 
-> **Vor jeder neuen Person wird dieses Register gelesen** — zusammen mit dem
-> *Leitfaden Anpassung Landkreis*. Fett und in Klammern steht, **wie oft ein Name
+> **Vor jeder neuen Person wird dieses Register gelesen** — zusammen mit dem *Leitfaden Anpassung Landkreis*. Fett und in Klammern steht, **wie oft ein Name
 > bereits vergeben ist**. Namen ohne Zahl sind frei.
 >
-> **Grundsatz 1 — Mischung.** Etwa ein Drittel regional, zwei Drittel überregional.
-> **Grundsatz 2 — Jahrgang.** Der Name muss zum Alter passen.
-> **Grundsatz 3 — Kombination.** Regionaler Vorname mit allgemeinem Nachnamen und
-> umgekehrt ist der Normalfall.
-> **Grundsatz 4 — Ähnlichkeit.** Auch klanglich zu nahe Namen meiden (Boyens neben
-> Boysen), nicht nur identische.
+> **Grundsatz 1 — Mischung.** Etwa ein Drittel regional, zwei Drittel überregional. **Grundsatz 2 — Jahrgang.** Der Name muss zum Alter passen.
+> **Grundsatz 3 — Kombination.** Regionaler Vorname mit allgemeinem Nachnamen und umgekehrt ist der Normalfall.
+> **Grundsatz 4 — Ähnlichkeit.** Auch klanglich zu nahe Namen meiden (Boyens neben Boysen), nicht nur identische.
 
 ---
 
@@ -81,43 +77,33 @@ Behrmann **(1)** · Bonhoff **(1)** · Buhrmann **(1)** · Dallmann **(1)** · D
 
 ## Doppelnamen und Namenskombinationen
 
-**Sparsam einsetzen** — die Mehrheit bleibt bei einfachen Namen, wie bisher. Diese
-Listen sind Zusatzvorrat für Fälle, in denen ein Doppelname stimmig ist.
+**Sparsam einsetzen** — die Mehrheit bleibt bei einfachen Namen, wie bisher. Diese Listen sind Zusatzvorrat für Fälle, in denen ein Doppelname stimmig ist.
 
 ### Doppelte Vornamen, mit Bindestrich — weiblich
 
-Anke-Marie **(1)** · Anne-Charlotte **(1)** · Anne-Christa **(1)** · Anne-Marie · Britta-Lene **(1)** · Christa-Maria · Christa-Sophie **(1)** · Eva-Charlotte **(1)** · Eva-Kathrin **(1)** · Eva-Maria · Gesa-Sara **(1)** · Hanne-Charlotte **(1)** · Hanne-Kathrin **(1)** · Hanne-Lore · Hanne-Marie **(1)** · Ilse-Ann **(1)** · Inge-Lore · Karin-Marie **(1)** · Karin-Sophie · Kirsten-Christa **(1)** · Kirsten-Elke **(1)** · Kirsten-Sara **(1)** · Lisa-Elke **(1)** · Lisa-Maria **(1)** · Lisa-Sara **(1)** · Marie-Ann **(1)** · Marie-Sophie **(1)** · Silke-Maria **(1)**
-Anke-Marie **(1)** · Ann-Kathrin **(1)** · Anne-Charlotte **(1)** · Anne-Christa **(1)** · Britt-Marie **(1)** · Britta-Lene **(1)** · Christa-Sophie **(1)** · Eva-Charlotte **(1)** · Eva-Kathrin **(1)** · Gesa-Sara **(1)** · Hanne-Charlotte **(1)** · Hanne-Kathrin **(1)** · Hanne-Marie **(1)** · Ilse-Ann **(1)** · Karin-Marie **(1)** · Kirsten-Ann · Kirsten-Christa **(1)** · Kirsten-Elke **(1)** · Kirsten-Sara **(1)** · Lisa-Elke **(1)** · Lisa-Maria **(1)** · Lisa-Marie · Lisa-Sara **(1)** · Marie-Ann **(1)** · Marie-Luise **(1)** · Marie-Sophie **(1)** · Sara-Lena · Silke-Maria **(1)**
-Anke-Marie **(1)** · Anne-Charlotte **(1)** · Anne-Christa **(1)** · Britta-Lene **(1)** · Christa-Sophie **(1)** · Eva-Charlotte **(1)** · Eva-Kathrin **(1)** · Frauke-Sophie · Gesa-Sara **(1)** · Hanne-Charlotte **(1)** · Hanne-Kathrin **(1)** · Hanne-Marie **(1)** · Hilke-Marlene · Ilse-Ann **(1)** · Karin-Marie **(1)** · Kirsten-Christa **(1)** · Kirsten-Elke **(1)** · Kirsten-Sara **(1)** · Lisa-Elke **(1)** · Lisa-Maria **(1)** · Lisa-Sara **(1)** · Marie-Ann **(1)** · Marie-Sophie **(1)** · Silke-Maria **(1)**
+Anke-Marie **(1)** · Anne-Charlotte **(1)** · Anne-Christa **(1)** · Anne-Marie · Britta-Lene **(1)** · Christa-Maria · Christa-Sophie **(1)** · Eva-Charlotte **(1)** · Eva-Kathrin **(1)** · Eva-Maria · Gesa-Sara **(1)** · Hanne-Charlotte **(1)** · Hanne-Kathrin **(1)** · Hanne-Lore · Hanne-Marie **(1)** · Ilse-Ann **(1)** · Inge-Lore · Karin-Marie **(1)** · Karin-Sophie · Kirsten-Christa **(1)** · Kirsten-Elke **(1)** · Kirsten-Sara **(1)** · Lisa-Elke **(1)** · Lisa-Maria **(1)** · Lisa-Sara **(1)** · Marie-Ann **(1)** · Marie-Sophie **(1)** · Silke-Maria **(1)** Anke-Marie **(1)** · Ann-Kathrin **(1)** · Anne-Charlotte **(1)** · Anne-Christa **(1)** · Britt-Marie **(1)** · Britta-Lene **(1)** · Christa-Sophie **(1)** · Eva-Charlotte **(1)** · Eva-Kathrin **(1)** · Gesa-Sara **(1)** · Hanne-Charlotte **(1)** · Hanne-Kathrin **(1)** · Hanne-Marie **(1)** · Ilse-Ann **(1)** · Karin-Marie **(1)** · Kirsten-Ann · Kirsten-Christa **(1)** · Kirsten-Elke **(1)** · Kirsten-Sara **(1)** · Lisa-Elke **(1)** · Lisa-Maria **(1)** · Lisa-Marie · Lisa-Sara **(1)** · Marie-Ann **(1)** · Marie-Luise **(1)** · Marie-Sophie **(1)** · Sara-Lena · Silke-Maria **(1)** Anke-Marie **(1)** · Anne-Charlotte **(1)** · Anne-Christa **(1)** · Britta-Lene **(1)** · Christa-Sophie **(1)** · Eva-Charlotte **(1)** · Eva-Kathrin **(1)** · Frauke-Sophie · Gesa-Sara **(1)** · Hanne-Charlotte **(1)** · Hanne-Kathrin **(1)** · Hanne-Marie **(1)** · Hilke-Marlene · Ilse-Ann **(1)** · Karin-Marie **(1)** · Kirsten-Christa **(1)** · Kirsten-Elke **(1)** · Kirsten-Sara **(1)** · Lisa-Elke **(1)** · Lisa-Maria **(1)** · Lisa-Sara **(1)** · Marie-Ann **(1)** · Marie-Sophie **(1)** · Silke-Maria **(1)**
 
 ### Doppelte Vornamen, mit Bindestrich — männlich
 
-Bernd-Broder **(1)** · Bernd-Christian **(1)** · Bernd-Dieter **(1)** · Hans-Hauke **(1)** · Hans-Heinz **(1)** · Hans-Jürgen **(1)** · Hans-Peter **(1)** · Hans-Werner · Jan-Dieter **(1)** · Jan-Erik **(1)** · Jan-Hauke **(1)** · Jan-Ole **(2)** · Jan-Otto **(1)** · Jens-Ove **(1)** · Kai-Uwe **(1)** · Karl-Erik **(1)** · Karl-Heinz **(1)** · Karl-Jürgen **(1)** · Karl-Peter **(1)** · Karsten-Hauke **(1)** · Karsten-Otto **(1)** · Karsten-Uwe **(1)** · Klaus-Hauke **(1)** · Klaus-Jürgen **(1)** · Klaus-Peter **(1)** · Klaus-Werner **(1)** · Ole-Erik **(1)** · Ole-Heinz **(1)** · Peter-Broder **(1)** · Rolf-Broder **(1)** · Rolf-Erik **(1)** · Rolf-Werner **(1)** · Sven-Christian **(1)** · Sven-Jürgen **(1)** · Sven-Otto **(1)** · Uwe-Heinz **(1)**
-Bernd-Broder **(1)** · Bernd-Christian **(1)** · Bernd-Dieter **(1)** · Hans-Broder · Hans-Hauke **(1)** · Hans-Heinz **(1)** · Hans-Peter **(1)** · Jan-Dieter **(1)** · Jan-Erik **(1)** · Jan-Otto **(1)** · Jan-Uwe **(1)** · Jens-Ove **(1)** · Kai-Uwe **(1)** · Karl-Erik **(1)** · Karl-Jürgen **(1)** · Karl-Otto · Karl-Peter **(1)** · Karsten-Hauke **(1)** · Karsten-Otto **(1)** · Karsten-Uwe **(1)** · Klaus-Hauke **(1)** · Klaus-Jürgen **(1)** · Klaus-Werner **(1)** · Ole-Christian **(1)** · Ole-Erik **(1)** · Ole-Heinz **(1)** · Peter-Broder **(1)** · Peter-Ove **(1)** · Rolf-Broder **(1)** · Rolf-Dieter · Rolf-Erik **(1)** · Rolf-Werner **(1)** · Sven-Christian **(1)** · Sven-Jürgen **(1)** · Sven-Otto **(1)** · Uwe-Heinz **(1)**
-Bernd-Broder **(1)** · Bernd-Christian **(1)** · Bernd-Dieter **(1)** · Bernd-Uwe · Hans-Hauke **(1)** · Hans-Heinz **(1)** · Hans-Peter **(1)** · Jan-Dieter **(1)** · Jan-Erik **(1)** · Jan-Otto **(1)** · Jens-Ove **(1)** · Kai-Uwe **(1)** · Karl-Erik **(1)** · Karl-Jürgen **(1)** · Karl-Peter **(1)** · Karsten-Hauke **(1)** · Karsten-Otto **(1)** · Karsten-Uwe **(1)** · Klaus-Hauke **(1)** · Klaus-Jürgen **(1)** · Klaus-Werner **(1)** · Ole-Erik **(1)** · Ole-Heinz **(1)** · Peter-Broder **(1)** · Rolf-Broder **(1)** · Rolf-Erik **(1)** · Rolf-Werner **(1)** · Sven-Christian **(1)** · Sven-Jürgen **(1)** · Sven-Ole · Sven-Otto **(1)** · Uwe-Heinz **(1)**
+Bernd-Broder **(1)** · Bernd-Christian **(1)** · Bernd-Dieter **(1)** · Hans-Hauke **(1)** · Hans-Heinz **(1)** · Hans-Jürgen **(1)** · Hans-Peter **(1)** · Hans-Werner · Jan-Dieter **(1)** · Jan-Erik **(1)** · Jan-Hauke **(1)** · Jan-Ole **(2)** · Jan-Otto **(1)** · Jens-Ove **(1)** · Kai-Uwe **(1)** · Karl-Erik **(1)** · Karl-Heinz **(1)** · Karl-Jürgen **(1)** · Karl-Peter **(1)** · Karsten-Hauke **(1)** · Karsten-Otto **(1)** · Karsten-Uwe **(1)** · Klaus-Hauke **(1)** · Klaus-Jürgen **(1)** · Klaus-Peter **(1)** · Klaus-Werner **(1)** · Ole-Erik **(1)** · Ole-Heinz **(1)** · Peter-Broder **(1)** · Rolf-Broder **(1)** · Rolf-Erik **(1)** · Rolf-Werner **(1)** · Sven-Christian **(1)** · Sven-Jürgen **(1)** · Sven-Otto **(1)** · Uwe-Heinz **(1)** Bernd-Broder **(1)** · Bernd-Christian **(1)** · Bernd-Dieter **(1)** · Hans-Broder · Hans-Hauke **(1)** · Hans-Heinz **(1)** · Hans-Peter **(1)** · Jan-Dieter **(1)** · Jan-Erik **(1)** · Jan-Otto **(1)** · Jan-Uwe **(1)** · Jens-Ove **(1)** · Kai-Uwe **(1)** · Karl-Erik **(1)** · Karl-Jürgen **(1)** · Karl-Otto · Karl-Peter **(1)** · Karsten-Hauke **(1)** · Karsten-Otto **(1)** · Karsten-Uwe **(1)** · Klaus-Hauke **(1)** · Klaus-Jürgen **(1)** · Klaus-Werner **(1)** · Ole-Christian **(1)** · Ole-Erik **(1)** · Ole-Heinz **(1)** · Peter-Broder **(1)** · Peter-Ove **(1)** · Rolf-Broder **(1)** · Rolf-Dieter · Rolf-Erik **(1)** · Rolf-Werner **(1)** · Sven-Christian **(1)** · Sven-Jürgen **(1)** · Sven-Otto **(1)** · Uwe-Heinz **(1)** Bernd-Broder **(1)** · Bernd-Christian **(1)** · Bernd-Dieter **(1)** · Bernd-Uwe · Hans-Hauke **(1)** · Hans-Heinz **(1)** · Hans-Peter **(1)** · Jan-Dieter **(1)** · Jan-Erik **(1)** · Jan-Otto **(1)** · Jens-Ove **(1)** · Kai-Uwe **(1)** · Karl-Erik **(1)** · Karl-Jürgen **(1)** · Karl-Peter **(1)** · Karsten-Hauke **(1)** · Karsten-Otto **(1)** · Karsten-Uwe **(1)** · Klaus-Hauke **(1)** · Klaus-Jürgen **(1)** · Klaus-Werner **(1)** · Ole-Erik **(1)** · Ole-Heinz **(1)** · Peter-Broder **(1)** · Rolf-Broder **(1)** · Rolf-Erik **(1)** · Rolf-Werner **(1)** · Sven-Christian **(1)** · Sven-Jürgen **(1)** · Sven-Ole · Sven-Otto **(1)** · Uwe-Heinz **(1)**
 
 ### Doppelte Vornamen, ohne Bindestrich — jüngerer Trend
 
-**Meist Jahrgänge nach 1990** — beide Namen werden als ein Rufname geführt, ohne
-Bindestrich, ohne dass einer davon Zweitname im klassischen Sinn wäre.
+**Meist Jahrgänge nach 1990** — beide Namen werden als ein Rufname geführt, ohne Bindestrich, ohne dass einer davon Zweitname im klassischen Sinn wäre.
 
-*Weiblich:* Anna Sophie · Marie Charlotte · Lena Marie · Mia Sophie · Lea Marlene ·
-Frida Johanna **(1)** · Emma Luise
+*Weiblich:* Anna Sophie · Marie Charlotte · Lena Marie · Mia Sophie · Lea Marlene · Frida Johanna **(1)** · Emma Luise
 
 *Männlich:* Jan Erik · Finn Ole · Lasse Mattis · Jonas Erik · Niklas Ole · Bjarne Finn
 
 ### Doppelte Nachnamen (Ehenamen), mit Bindestrich
 
-**Entstehen meist aus Eheschließung**, wenn beide Partner ihren Namen behalten und
-verbinden — häufiger in jüngeren und mittleren Jahrgängen als in alten.
+**Entstehen meist aus Eheschließung**, wenn beide Partner ihren Namen behalten und verbinden — häufiger in jüngeren und mittleren Jahrgängen als in alten.
 
-Petersen-Cordes · Reimers-Ohlsen · Boysen-Lorenzen · Hansen-Kruse · Ketelsen-Ahrens ·
-Nissen-Griem · Feddersen-Sanders · Momsen-Willms · Hinrichsen-Voss · Dircksen-Reimers
+Petersen-Cordes · Reimers-Ohlsen · Boysen-Lorenzen · Hansen-Kruse · Ketelsen-Ahrens · Nissen-Griem · Feddersen-Sanders · Momsen-Willms · Hinrichsen-Voss · Dircksen-Reimers
 
 ### Doppelte Nachnamen, ohne Bindestrich
 
-**Seltener** — meist bei Namen mit vorangestelltem Herkunfts- oder Adelspartikel, oder
-bei aus dem Niederländischen übernommenen Doppelformen (siehe Frederikskoog-Pool).
+**Seltener** — meist bei Namen mit vorangestelltem Herkunfts- oder Adelspartikel, oder bei aus dem Niederländischen übernommenen Doppelformen (siehe Frederikskoog-Pool).
 
 van Dijk Petersen · de Boer Hansen · von Essen Cordes
 
@@ -127,14 +113,11 @@ van Dijk Petersen · de Boer Hansen · von Essen Cordes
 
 Rund acht Prozent der Einwohner haben eine Zuwanderungsgeschichte.
 
-**Dänisch** · Bendtsen **(2)** · Bruun **(1)** · Dalgaard **(1)** · Holm **(3)** · Jensen · Kjær · Lassen **(2)** · Madsen · Mortensen **(1)** · Nielsen **(1)** · Overgaard · Poulsen **(1)** · Rasmussen **(1)** · Riis **(1)** · Skov **(3)** · Sörensen **(3)** · Toft **(2)** · Vestergaard **(3)**
-*Vornamen:* Anders **(1)** · Birgitte · Bo **(3)** · Esben · Frederik · Helle · Jesper · Jytte · Kirstine · Lone **(1)** · Mads **(1)** · Mette · Niels · Rikke · Signe **(2)** · Søren · Trine **(1)**
+**Dänisch** · Bendtsen **(2)** · Bruun **(1)** · Dalgaard **(1)** · Holm **(3)** · Jensen · Kjær · Lassen **(2)** · Madsen · Mortensen **(1)** · Nielsen **(1)** · Overgaard · Poulsen **(1)** · Rasmussen **(1)** · Riis **(1)** · Skov **(3)** · Sörensen **(3)** · Toft **(2)** · Vestergaard **(3)** *Vornamen:* Anders **(1)** · Birgitte · Bo **(3)** · Esben · Frederik · Helle · Jesper · Jytte · Kirstine · Lone **(1)** · Mads **(1)** · Mette · Niels · Rikke · Signe **(2)** · Søren · Trine **(1)**
 
-**Baltisch** · Berzins · Kalnins **(1)** · Kask **(2)** · Kuusk · Liepa · Ozols **(3)** · Rand · Saar · Sepp · Tamm **(1)** · Tammsaar **(3)** · Vaher **(2)** · Veski · Zarins **(1)**
-*Vornamen:* Alina **(1)** · Anete · Eero · Jaan **(1)** · Janis · Kadri · Kristaps · Liis **(1)** · Maarja · Mart · Rasmus **(1)** · Sandis **(1)** · Tiina · Toomas
+**Baltisch** · Berzins · Kalnins **(1)** · Kask **(2)** · Kuusk · Liepa · Ozols **(3)** · Rand · Saar · Sepp · Tamm **(1)** · Tammsaar **(3)** · Vaher **(2)** · Veski · Zarins **(1)** *Vornamen:* Alina **(1)** · Anete · Eero · Jaan **(1)** · Janis · Kadri · Kristaps · Liis **(1)** · Maarja · Mart · Rasmus **(1)** · Sandis **(1)** · Tiina · Toomas
 
-**Schwedisch und norwegisch** · Aasen · Bakken · Berg **(2)** · Dahl **(1)** · Eriksson · Hagen **(1)** · Haugen · Lind · Lindqvist · Norheim · Sandvik **(3)** · Solberg **(2)** · Strand · Sundberg
-*Vornamen:* Anneli · Astrid **(2)** · Björn · Elin **(1)** · Ingrid **(2)** · Kjell **(2)** · Lars **(1)** · Linnea · Marit **(3)** · Ove **(3)** · Sigrid **(3)** · Sindre · Tove · Vidar
+**Schwedisch und norwegisch** · Aasen · Bakken · Berg **(2)** · Dahl **(1)** · Eriksson · Hagen **(1)** · Haugen · Lind · Lindqvist · Norheim · Sandvik **(3)** · Solberg **(2)** · Strand · Sundberg *Vornamen:* Anneli · Astrid **(2)** · Björn · Elin **(1)** · Ingrid **(2)** · Kjell **(2)** · Lars **(1)** · Linnea · Marit **(3)** · Ove **(3)** · Sigrid **(3)** · Sindre · Tove · Vidar
 
 **Übrige** · Duman · Ilves **(1)** · Kaya · Kowalski **(2)** · Lewandowski **(1)** · Novak · Nowak **(3)** · Osman **(3)** · Ostrowski **(1)** · Petrov **(1)** · Terzi **(3)** · Yildiz **(1)**
 
@@ -144,51 +127,32 @@ Rund acht Prozent der Einwohner haben eine Zuwanderungsgeschichte.
 
 ## Frederikskoog — niederländischer Namensbestand
 
-**Eigener Pool für den Ort.** Frederikskoog wurde **1687 von niederländischen
-Mennoniten** gegründet; nach 340 Jahren im deutschen Umfeld ist der Bestand gemischt.
-**Niederländische und niederländisch klingende Namen bilden die Mehrheit**, deutsche
-kommen vor und sollen auch vorkommen.
+**Eigener Pool für den Ort.** Frederikskoog wurde **1687 von niederländischen Mennoniten** gegründet; nach 340 Jahren im deutschen Umfeld ist der Bestand gemischt. **Niederländische und niederländisch klingende Namen bilden die Mehrheit**, deutsche kommen vor und sollen auch vorkommen.
 
-> **Hinweis:** Feste Nachnamen wurden in den Niederlanden erst **1811** gesetzlich
-> vorgeschrieben. Die Siedler von 1687 brachten dennoch Familiennamen mit, wie es für
+> **Hinweis:** Feste Nachnamen wurden in den Niederlanden erst **1811** gesetzlich vorgeschrieben. Die Siedler von 1687 brachten dennoch Familiennamen mit, wie es für
 > die mennonitischen Gemeinden belegt ist.
 
 ### Nachnamen — rein niederländisch
 
-Andela **(1)** · Bakker · Kortmann **(1)** · Mulder · Visser **(1)**
-Dijkstra · Hoekstra · Kuiper · Brouwer · de Wit · Prins · Blom · Huisman · Vink ·
-Jonker · Postma · Veenstra · van Beek · van Dam · de Haan · Schipper · Koster ·
-de Graaf · van Leeuwen · Verhoeven · van Vliet · de Ruiter · van Wijk · Scholten ·
-Bosch · de Koning · van der Wal · van den Broek · Timmermans · Kuipers · Gerritsen ·
-Willemsen · van der Linden · Schouten · Vermeulen · van Loon · Jacobs
+Andela **(1)** · Bakker · Kortmann **(1)** · Mulder · Visser **(1)** Dijkstra · Hoekstra · Kuiper · Brouwer · de Wit · Prins · Blom · Huisman · Vink · Jonker · Postma · Veenstra · van Beek · van Dam · de Haan · Schipper · Koster · de Graaf · van Leeuwen · Verhoeven · van Vliet · de Ruiter · van Wijk · Scholten · Bosch · de Koning · van der Wal · van den Broek · Timmermans · Kuipers · Gerritsen · Willemsen · van der Linden · Schouten · Vermeulen · van Loon · Jacobs
 
-**Bereits vergeben:** ~~Visser~~ (Bram Visser, Campingplatz am See) · ~~de Lange~~
-(Zofia Lange, Reetum) · ~~de Boer~~ (Trijntje de Boer) · ~~Kuiper~~ (Willem Kuiper) ·
-~~Postma~~ (Lieke Postma) · ~~van Dijk~~ (Fenna van Dijk) · ~~Prins~~ (Neeltje Prins) ·
-~~Dekker~~ (Joost Dekker) · ~~Brouwer~~ (Marijke Brouwer) · ~~Dijkstra~~ (Sander **(2)**
-Dijkstra) · ~~Hoekstra~~ (Klaas Hoekstra) · ~~Mulder~~ (Femke Mulder)
+**Bereits vergeben:** ~~Visser~~ (Bram Visser, Campingplatz am See) · ~~de Lange~~ (Zofia Lange, Reetum) · ~~de Boer~~ (Trijntje de Boer) · ~~Kuiper~~ (Willem Kuiper) · ~~Postma~~ (Lieke Postma) · ~~van Dijk~~ (Fenna van Dijk) · ~~Prins~~ (Neeltje Prins) · ~~Dekker~~ (Joost Dekker) · ~~Brouwer~~ (Marijke Brouwer) · ~~Dijkstra~~ (Sander **(2)** Dijkstra) · ~~Hoekstra~~ (Klaas Hoekstra) · ~~Mulder~~ (Femke Mulder)
 
 ### Nachnamen — eingedeutscht oder doppeldeutig
 
-Jansen · Bos · Vos · Maas · Post · Groen · Martens · Willems · Smits · Smit ·
-Meijer · Hendriks · Evers · Driessen · Wolters · Sanders
+Jansen · Bos · Vos · Maas · Post · Groen · Martens · Willems · Smits · Smit · Meijer · Hendriks · Evers · Driessen · Wolters · Sanders
 
 **Bereits vergeben:** ~~Peters~~ · ~~Kramer~~ · ~~Jansen~~ (Timo Jansen)
 
 ### Vornamen — die älteren Jahrgänge
 
-**Männlich:** Hendrik · Willem · Pieter · Klaas · Dirk · Cornelis · Jan · Gerrit ·
-Teunis **(1)** · Bastiaan **(2)** · Wolter · Evert **(1)**
+**Männlich:** Hendrik · Willem · Pieter · Klaas · Dirk · Cornelis · Jan · Gerrit · Teunis **(1)** · Bastiaan **(2)** · Wolter · Evert **(1)**
 
-**Weiblich:** Geertje · Neeltje · Maartje · Trijntje · Aaltje · Grietje · Willemke ·
-Anneke **(3)** · Dieuwke **(2)** · Jantje **(1)**
+**Weiblich:** Geertje · Neeltje · Maartje · Trijntje · Aaltje · Grietje · Willemke · Anneke **(3)** · Dieuwke **(2)** · Jantje **(1)**
 
 ### Vornamen — die jüngeren Jahrgänge
 
-**Vornamenmoden gleichen sich schneller an als Nachnamen.** Bei den unter
-Fünfzigjährigen gelten die üblichen deutschen Vornamen aus den Hauptlisten dieses
-Registers — mit einzelnen niederländischen Ausnahmen, wo Familien es bewusst pflegen:
-Bram **(1)** · Sander **(2)** · Joost **(1)** · Femke **(3)** · Fenna **(2)** · Marijke **(2)** · Sanne **(2)** · Lieke **(1)**
+**Vornamenmoden gleichen sich schneller an als Nachnamen.** Bei den unter Fünfzigjährigen gelten die üblichen deutschen Vornamen aus den Hauptlisten dieses Registers — mit einzelnen niederländischen Ausnahmen, wo Familien es bewusst pflegen: Bram **(1)** · Sander **(2)** · Joost **(1)** · Femke **(3)** · Fenna **(2)** · Marijke **(2)** · Sanne **(2)** · Lieke **(1)**
 
 ---
 

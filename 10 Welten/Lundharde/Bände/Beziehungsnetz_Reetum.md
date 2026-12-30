@@ -5,8 +5,7 @@ dokumentart: kanon
 
 Übersicht der Verbindungen zwischen allen bisher bekannten Personen Reetums.
 
-> **Kein Hauptfiguren-Dokument.** Die Hauptfiguren mit ihren Spitznamen und
-> Sprachvarianten stehen in ihren Vollprofilen und im
+> **Kein Hauptfiguren-Dokument.** Die Hauptfiguren mit ihren Spitznamen und Sprachvarianten stehen in ihren Vollprofilen und im
 > [[Privates_Netz_Lundharde|Privaten Netz]]. Hier steht nur, wer wen kennt, beliefert, versorgt oder aushält.
 
 ## Notation
@@ -102,32 +101,20 @@ dokumentart: kanon
 
 ## Konstellationen jenseits von Paaren
 
-**Die Grewes.** Vater und Tochter in derselben Offizin. Beide wollen den
-Apothekergarten behalten, beide wollen modernisieren — nur nicht in derselben
-Reihenfolge. Renate Söth kauft bei beiden und macht keinen Unterschied.
+**Die Grewes.** Vater und Tochter in derselben Offizin. Beide wollen den Apothekergarten behalten, beide wollen modernisieren — nur nicht in derselben Reihenfolge. Renate Söth kauft bei beiden und macht keinen Unterschied.
 
-**Die Domeyers.** Mutter und Sohn an derselben Mühle. Sie stellt die Flügel nach
-dem Wind, er will einen Elektroantrieb als Reserve. Der Zettel am Mehlladen, wenn
-kein Wind geht, ist das Argument beider Seiten.
+**Die Domeyers.** Mutter und Sohn an derselben Mühle. Sie stellt die Flügel nach dem Wind, er will einen Elektroantrieb als Reserve. Der Zettel am Mehlladen, wenn kein Wind geht, ist das Argument beider Seiten.
 
-**Die Bahnsens.** Großvater und Enkelin in derselben Remise, getrennt nur durch die
-Tageszeit: er vormittags, sie nachmittags. Ihre Kundschaft ist jünger als seine.
+**Die Bahnsens.** Großvater und Enkelin in derselben Remise, getrennt nur durch die Tageszeit: er vormittags, sie nachmittags. Ihre Kundschaft ist jünger als seine.
 
-**Die Sass.** Großvater und Enkelin unter einem Dach, zwei Generationen mit
-derselben Wohnungsfrage — er blieb, weil er nie wegging, sie kam, weil sie sich das
-Kaiviertel nicht leisten kann.
+**Die Sass.** Großvater und Enkelin unter einem Dach, zwei Generationen mit derselben Wohnungsfrage — er blieb, weil er nie wegging, sie kam, weil sie sich das Kaiviertel nicht leisten kann.
 
-**Die Ruhes.** Zwei Betriebe, ein Hof, eine Ehe. Auf der Baustelle streiten sie so,
-dass Kunden sich Sorgen machen; im Hof arbeiten sie schweigend nebeneinander.
+**Die Ruhes.** Zwei Betriebe, ein Hof, eine Ehe. Auf der Baustelle streiten sie so, dass Kunden sich Sorgen machen; im Hof arbeiten sie schweigend nebeneinander.
 
-**Die Winden-Kette.** Vollmer ruft Bargmann, Bargmann ruft Struve. Drei Männer, die
-zusammen dafür sorgen, dass ein hundertfünfzig Jahre altes Windenwerk läuft — keiner
-von ihnen kann es allein.
+**Die Winden-Kette.** Vollmer ruft Bargmann, Bargmann ruft Struve. Drei Männer, die zusammen dafür sorgen, dass ein hundertfünfzig Jahre altes Windenwerk läuft — keiner von ihnen kann es allein.
 
 ---
 
 ## Spitznamen in diesem Dokument
 
-Nur **ortsbezogen** — „die dänische Bank", „die Letzte" für die Jürgensmühle.
-Personenbezogene Kosenamen bleiben den Hauptfiguren vorbehalten, nicht dem Fußvolk
-und nicht dem politischen Netz.
+Nur **ortsbezogen** — „die dänische Bank", „die Letzte" für die Jürgensmühle. Personenbezogene Kosenamen bleiben den Hauptfiguren vorbehalten, nicht dem Fußvolk und nicht dem politischen Netz.

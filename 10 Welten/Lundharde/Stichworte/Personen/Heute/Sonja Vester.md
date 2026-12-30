@@ -1,0 +1,30 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: LU-P-00525
+welt: "[[Lundharde]]"
+aliases: ["LU-P-00525"]
+alter: 45
+viertel: []
+organisation: ["[[Feuerwehr Reetum]]"]
+rolle: "Frau des Hauptamtlichen"
+ort: ["[[Reetum]]"]
+ort_art: "Organisation"
+quelle: ["Feuerwehrbuch_Reetum"]
+tags: [lundharde, stichwort, person, entwurf]
+---
+# Sonja Vester
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+45 Jahre · Frau des Hauptamtlichen · Feuerwehr Reetum
+
+## Stichworte
+- Sonja Vester (45), Frau des Hauptamtlichen, kommt seltener als früher
+
+## Verbunden mit
+- [[Feuerwehr Reetum]]
+
+## Fundstellen
+- [[Feuerwehrbuch_Reetum#Zug 3]]

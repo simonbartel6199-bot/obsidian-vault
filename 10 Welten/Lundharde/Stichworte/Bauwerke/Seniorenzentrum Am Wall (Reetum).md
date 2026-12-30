@@ -1,0 +1,28 @@
+---
+typ: bauwerk
+dokumentart: abgeleitet
+welt: "[[Lundharde]]"
+aliases: ["R-47", "Seniorenzentrum Am Wall"]
+liegt_in: "[[Reetum]]"
+nummer: R-47
+stufe: "C"
+zeit: "17./18. Jahrhundert als Kaufmannshaus, Umbau zum Pflegeheim"
+stil: "Barock"
+quelle: ["Gebaeudefuehrer_der_Lundharde"]
+tags: [lundharde, stichwort, bauwerk, entwurf]
+---
+# Seniorenzentrum Am Wall (Reetum)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Baujahr: 17./18. Jahrhundert als Kaufmannshaus, Umbau zum Pflegeheim · Stil: Barock · Standort: Am Wall
+
+## Stichworte
+- Diele und Obergeschosse zu Wohnbereichen umgebaut, Garten zum ehemaligen Hof hin
+
+## Verbunden mit
+- [[Reetum]] · [[Ernst Fall]]
+
+## Fundstellen
+- [[Gebaeudefuehrer_der_Lundharde#R-47 · Seniorenzentrum Am Wall · C]]
