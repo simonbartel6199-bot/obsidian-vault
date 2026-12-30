@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-30 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**29 Entwürfe, 59 offene Punkte in 14 Dateien.**
+**32 Entwürfe, 59 offene Punkte in 15 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -119,6 +119,14 @@ dokumentart: arbeit
 | I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
 | VII · Eigenheiten | 70 | offen | *(offen)* |
 
+## Bände/Vollprofil_Simon_Bartel.md (3)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| XI · Essen und Ernährung | 216 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
+| XII · Ausstattung | 242 | Entwurf | / **Fernseher** / Panasonic W80C, 75 Zoll / 4K QLED mit Fire TV, auf einem Schwenkarm, damit er sich zum Sofa drehen lässt *(Entwurf)* / in der Wohnküche, an de |
+| XII · Ausstattung | 243 | Entwurf | / **Soundsystem** / Teufel CINEBAR PRO 2, Surround-Set 7.1.2 für Dolby Atmos, schwarz / Soundbar mit kabellosem Subwoofer und zwei hinteren Lautsprechern *(Entw |
+
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -141,6 +149,12 @@ dokumentart: arbeit
 | 3.4 · Die Hauptfiguren im Beruf | 172 | offen | *(offen)* |
 | 4.2 · Wer mit wem auf Augenhöhe redet | 204 | offen | *(offen)* |
 
+## Bände/Hausbuch_Mohnweg_18.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 4 · Räume im Detail *(Entwurf)* | 117 | Entwurf | ## 4 · Räume im Detail *(Entwurf)* |
+
 ## Bände/Viertelband_Klosterbrunn.md (1)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -158,10 +172,4 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | VI · Wohnen | 144 | offen | **Adresse.** Netzgasse 31. **Grundriss** *(offen)* |
-
-## Bände/Vollprofil_Simon_Bartel.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| XI · Essen und Ernährung | 216 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
 
