@@ -6,6 +6,14 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `6e373b34` Gesamtkarte der Lundharde: Osterlund 1:1 mit Hausnummern, Registern und Haltestellen (#10)
+
+**Orte und Bauwerke** (3)
+
+- Die vierzehn Hallenhäuser (Lundharde): adresse – → Dorfplatz 1 bis 14; Baustil – → Adresse: Dorfplatz 1 bis 14; Adresse – → Dorfplatz 1 bis 14
+- **neu:** Dorfplatz 1 (adresse)
+- **neu:** Dorfplatz 1 bis 14 (adresse)
+
 ## 2026-12-30 · `d8222167` Gesamtkarte der Lundharde: Holtum 1:1 mit Wegnamen, Hausnummern, Registern und Haltestellen (#9)
 
 **Orte und Bauwerke** (2)

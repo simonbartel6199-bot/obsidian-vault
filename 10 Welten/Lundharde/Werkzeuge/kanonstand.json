@@ -223,9 +223,14 @@
 "K-11": {
 "art": "bauwerk",
 "f": {
+"adresse": "Dorfplatz 1 bis 14",
 "baujahre": "Standort: im Ring um den Dorfplatz",
+"baustil": "Adresse: Dorfplatz 1 bis 14",
 "gf_bis": "2968",
 "gf_von": "2951",
+"hat_adresse": [
+"Dorfplatz 1 bis 14"
+],
 "liegt_in": "[[Lundharde]]",
 "material": [
 "Backstein",
@@ -1540,6 +1545,16 @@
 "art": "adresse",
 "f": {},
 "name": "Sandweg 101"
+},
+"LU-A-00125": {
+"art": "adresse",
+"f": {},
+"name": "Dorfplatz 1"
+},
+"LU-A-00126": {
+"art": "adresse",
+"f": {},
+"name": "Dorfplatz 1 bis 14"
 },
 "LU-F-00001": {
 "art": "fest",
