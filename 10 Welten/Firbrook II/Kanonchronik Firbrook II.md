@@ -6,6 +6,16 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `6fcc78d8` Firbrook II: Terminkalender Simon Bartel, Jahreslauf ergänzt (Entwurf)
+
+**Fahrzeuge, Teams und Feste** (5)
+
+- **neu:** Christvesper (termin) – Ort weiße Kirche, Steinarplatz (ST-28); Regel 24. Dezember, 16 Uhr
+- **neu:** Feuerwehrfest (termin) – Ort Marktplatz; Regel 2. Wochenende im Juli, Samstag und Sonntag ab 11 Uhr
+- **neu:** Jahreshauptversammlung (termin) – Ort Hauptwache; Regel 4. Freitag im November, 19 Uhr
+- **neu:** Jahreshauptübung (termin) – Ort wechselndes Objekt; Regel 4. Samstag im September, 14 Uhr
+- **neu:** Tag der offenen Tür (termin) – Ort Hauptwache; Regel 1. Sonntag im Oktober, 10 bis 17 Uhr
+
 ## 2026-12-30 · `8fbd463c` Firbrook II: Punkte der Nachtprüfung 2026-12-30 abgearbeitet
 
 **Personen** (5)

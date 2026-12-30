@@ -29458,6 +29458,38 @@
 },
 "name": "Gemeinsame Übung beider Wachen"
 },
+"F2-T-00323": {
+"art": "termin",
+"f": {
+"ort": "Marktplatz",
+"regel": "2. Wochenende im Juli, Samstag und Sonntag ab 11 Uhr"
+},
+"name": "Feuerwehrfest"
+},
+"F2-T-00324": {
+"art": "termin",
+"f": {
+"ort": "wechselndes Objekt",
+"regel": "4. Samstag im September, 14 Uhr"
+},
+"name": "Jahreshauptübung"
+},
+"F2-T-00325": {
+"art": "termin",
+"f": {
+"ort": "Hauptwache",
+"regel": "1. Sonntag im Oktober, 10 bis 17 Uhr"
+},
+"name": "Tag der offenen Tür"
+},
+"F2-T-00327": {
+"art": "termin",
+"f": {
+"ort": "Hauptwache",
+"regel": "4. Freitag im November, 19 Uhr"
+},
+"name": "Jahreshauptversammlung"
+},
 "F2-T-00370": {
 "art": "termin",
 "f": {
@@ -29913,6 +29945,14 @@
 "regel": "Samstags im Advent, 10 bis 20 Uhr"
 },
 "name": "Arbeit im Advent"
+},
+"F2-T-00434": {
+"art": "termin",
+"f": {
+"ort": "weiße Kirche, Steinarplatz (ST-28)",
+"regel": "24. Dezember, 16 Uhr"
+},
+"name": "Christvesper"
 },
 "F2-TM-00001": {
 "art": "team",
