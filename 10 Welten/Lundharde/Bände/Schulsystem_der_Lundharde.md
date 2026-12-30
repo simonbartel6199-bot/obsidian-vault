@@ -140,6 +140,7 @@ Bis Klasse zehn, im selben Gebäudekomplex wie die Grundschule des Orts — ein 
 | Herkunft | Ziel | Verkehrsmittel |
 |---|---|---|
 | Frederikskoog, Holtum, Osterlund | Reetum (Gesamtschule) | Zusatzfahrten der Regiobusse |
+| Holtum | Reetum (Gertrudenschule) | Zusatzfahrten der Regiobusse |
 | Östliche Geest | Osterlund (Grundschule) | Zusatzfahrten der Regiobusse |
 | Langby | Reetum | Regionalbahn — dieselbe, die die Pendler nutzen |
 | Sandhörn | Reetum | Regionalbahn |

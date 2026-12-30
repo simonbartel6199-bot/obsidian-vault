@@ -32,7 +32,7 @@ Einwohner: 500 in rund zweihundert Haushalten
 - Die Waldhäuser: Reetgedeckte Wohnhäuser aus Backstein oder Fachwerk, eingeschossig mit ausgebautem Dach (K-10)
 - Infrastruktur und Versorgung: Schule, Laden, Arzt, Apotheke, Kirche und Gastwirtschaft gibt es nicht
 - Bus: Die Regiobusse halten an Holtum Nord, Holtum Mitte und Holtum Süd, alle am Sandweg
-- Schule: Ab Klasse fünf fahren die Kinder mit dem Bus nach Reetum zur Gesamtschule
+- Schule: Die Kinder fahren mit dem Bus nach Reetum, bis Klasse vier zur Gertrudenschule, danach zur Gesamtschule
 - Post und Glasfaser: Sibbert Dethlefs (63), Zusteller — fährt seit dreiundzwanzig Jahren die Post über die Sandwege, zwei Stunden für rund zweihundert Haushalte
 - Gesundheit: Die Rollende Praxis des Klinikums Reetum ist die Außensprechstunde für Holtum und Osterlund
 - Einkauf und Geld: Eingekauft wird in Reetum, Bankgeschäfte gehen über Automat oder Online-Banking

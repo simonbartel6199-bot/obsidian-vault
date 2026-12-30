@@ -25,7 +25,7 @@ Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Holtum.svg|Gesamtkarte, Ausschni
 
 | Ort | Entfernung | Wofür |
 |---|---|---|
-| Reetum | 26,2 km, 30 Minuten | Einkauf, Ärzte, Apotheke, Klinikum, Schule ab Klasse fünf |
+| Reetum | 26,2 km, 30 Minuten | Einkauf, Ärzte, Apotheke, Klinikum, Schule |
 | Frederikskoog | 38,0 km, 37 Minuten | Besuche, seltener |
 | Osterlund | 57,9 km, 52 Minuten | gemeinsame Verwaltung, Kirche |
 
@@ -105,7 +105,7 @@ Die Regiobusse halten an Holtum Nord, Holtum Mitte und Holtum Süd, alle am Sand
 
 ### Schule
 
-Ab Klasse fünf fahren die Kinder mit dem Bus nach Reetum zur Gesamtschule.
+Die Kinder fahren mit dem Bus nach Reetum, bis Klasse vier zur Gertrudenschule, danach zur Gesamtschule.
 
 ### Post und Glasfaser
 
