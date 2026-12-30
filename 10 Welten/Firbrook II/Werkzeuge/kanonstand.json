@@ -29714,14 +29714,6 @@
 },
 "name": "WEC, 6 Stunden von São Paulo, Rennen am 11."
 },
-"F2-T-00407": {
-"art": "termin",
-"f": {
-"ort": "Glenhaven Ring",
-"regel": "22. bis 24. Juli 2027"
-},
-"name": "WEC, 8 Stunden am Glenhaven Ring, Rennen am Samstag von 16 bis 24 Uhr"
-},
 "F2-T-00408": {
 "art": "termin",
 "f": {
@@ -29902,7 +29894,7 @@
 "art": "termin",
 "f": {
 "ort": "Zunftgasse 22",
-"regel": "Dienstag bis Samstag, 10 bis 12 Uhr, außer vom 24. bis 26.12."
+"regel": "Dienstag bis Freitag, 10 bis 12 Uhr, außer vom 24. bis 26.12."
 },
 "name": "Arbeit am Vormittag"
 },
@@ -29910,7 +29902,7 @@
 "art": "termin",
 "f": {
 "ort": "Zunftgasse 22",
-"regel": "Dienstag bis Samstag, 13 bis 18 Uhr, außer vom 24. bis 26.12."
+"regel": "Dienstag bis Freitag, 13 bis 18 Uhr, außer vom 24. bis 26.12."
 },
 "name": "Arbeit am Nachmittag"
 },
@@ -30097,6 +30089,38 @@
 "regel": "Freitag, 20. August 2027, 12 bis 12:30 Uhr"
 },
 "name": "Qualifying zum 3. Lauf der Firestone GT Series"
+},
+"F2-T-00455": {
+"art": "termin",
+"f": {
+"ort": "auswärts",
+"regel": "An einzelnen Tagen im Jahr"
+},
+"name": "Testfahrten und Simulator bei Ford"
+},
+"F2-T-00456": {
+"art": "termin",
+"f": {
+"ort": "Zunftgasse 22",
+"regel": "Samstag, 10 bis 12 Uhr, außer im Advent"
+},
+"name": "Arbeit am Samstagvormittag"
+},
+"F2-T-00457": {
+"art": "termin",
+"f": {
+"ort": "Zunftgasse 22",
+"regel": "Samstag, 13 bis 18 Uhr, außer im Advent"
+},
+"name": "Arbeit am Samstagnachmittag"
+},
+"F2-T-00458": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "22. bis 24. Juli 2027"
+},
+"name": "WEC, 8 Stunden am Glenhaven Ring, Rennen am 24."
 },
 "F2-TM-00001": {
 "art": "team",

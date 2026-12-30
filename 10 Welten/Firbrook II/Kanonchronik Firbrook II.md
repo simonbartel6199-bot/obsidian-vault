@@ -6,6 +6,18 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `5500a831` Vollprofil Élianne II: freigegebenes Lektorat, Humor und Charme ohne neue Tanzeigenheit
+
+**Fahrzeuge, Teams und Feste** (7)
+
+- Arbeit am Nachmittag: Regel Dienstag bis Samstag, 13 bis 18 Uhr, außer vom 24. bis 26.12. → Dienstag bis Freitag, 13 bis 18 Uhr, außer vom 24. bis 26.12.
+- **neu:** Arbeit am Samstagnachmittag (termin) – Ort Zunftgasse 22; Regel Samstag, 13 bis 18 Uhr, außer im Advent
+- **neu:** Arbeit am Samstagvormittag (termin) – Ort Zunftgasse 22; Regel Samstag, 10 bis 12 Uhr, außer im Advent
+- Arbeit am Vormittag: Regel Dienstag bis Samstag, 10 bis 12 Uhr, außer vom 24. bis 26.12. → Dienstag bis Freitag, 10 bis 12 Uhr, außer vom 24. bis 26.12.
+- **neu:** Testfahrten und Simulator bei Ford (termin) – Ort auswärts; Regel An einzelnen Tagen im Jahr
+- **neu:** WEC, 8 Stunden am Glenhaven Ring, Rennen am 24. (termin) – Ort Glenhaven Ring; Regel 22. bis 24. Juli 2027
+- **entfallen:** WEC, 8 Stunden am Glenhaven Ring, Rennen am Samstag von 16 bis 24 Uhr (termin)
+
 ## 2026-12-30 · `0011246f` Firbrook II: Terminkalender Levi Keogh bestätigt, Fiora Lozano mit Trainings und Qualifyings, Reisen in werwo.py
 
 **Fahrzeuge, Teams und Feste** (16)
