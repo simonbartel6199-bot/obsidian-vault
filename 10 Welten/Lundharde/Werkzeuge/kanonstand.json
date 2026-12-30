@@ -100,7 +100,7 @@
 "f": {
 "adresse": "Dorfstraße 1",
 "baujahre": "Baujahr: um 1900",
-"baustil": "Stil: Backstein-Bahnhofsgebäude",
+"baustil": "Stil: Bahnhofsgebäude aus Bruchstein",
 "gf_bis": "2841",
 "gf_von": "2828",
 "hat_adresse": [
@@ -109,12 +109,9 @@
 "liegt_in": [
 "Sandhörn"
 ],
-"material": [
-"Backstein",
-"Bruchstein"
-],
+"material": "Bruchstein",
 "nummer": "K-05",
-"stil": "Backstein-Bahnhofsgebäude",
+"stil": "Bahnhofsgebäude aus Bruchstein",
 "stufe": "B",
 "zeit": "um 1900"
 },
@@ -1816,6 +1813,31 @@
 "f": {},
 "name": "Kirchgasse 26"
 },
+"LU-A-00177": {
+"art": "adresse",
+"f": {},
+"name": "Dorfstraße 47"
+},
+"LU-A-00178": {
+"art": "adresse",
+"f": {},
+"name": "Dorfstraße 17"
+},
+"LU-A-00179": {
+"art": "adresse",
+"f": {},
+"name": "Dorfstraße 27"
+},
+"LU-A-00180": {
+"art": "adresse",
+"f": {},
+"name": "Räuchergasse 27"
+},
+"LU-A-00181": {
+"art": "adresse",
+"f": {},
+"name": "Windengasse 17"
+},
 "LU-F-00001": {
 "art": "fest",
 "f": {
@@ -3487,7 +3509,7 @@
 "ort": [
 "Sandhörn"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Wehrführer"
 },
 "name": "Thöre Eggersen"
@@ -3499,7 +3521,7 @@
 "ort": [
 "Sandhörn"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Stellvertreterin"
 },
 "name": "Marie-Sophie Hinrichsen"
@@ -3511,7 +3533,7 @@
 "ort": [
 "Sandhörn"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Gerätewart"
 },
 "name": "Tomke Nielsen"
@@ -3539,7 +3561,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Räucherei"
+"rolle": "Räucherei; Räucherei — riecht immer ein wenig nach Buchenrauch"
 },
 "name": "Nina Prahl"
 },
@@ -3551,7 +3573,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Hafenarbeiter in Norderhavn"
+"rolle": "Hafenarbeiter; Hafenarbeiter in Norderhavn"
 },
 "name": "Kai Mauer"
 },
@@ -3563,7 +3585,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Segelmacherin"
+"rolle": "Segelmacherin; Segelmacherin — kennt jedes Boot"
 },
 "name": "Martina Brandt"
 },
@@ -3600,10 +3622,13 @@
 "Rebecca Seifert"
 ],
 "ort": [
-"Sandhörn"
+"Hinterweg 23"
 ],
-"ort_art": "Organisation",
-"rolle": "B-Dienst"
+"ort_art": "Wohnung",
+"rolle": "Feuerwehrmann in Nesborg; B-Dienst",
+"wohnort": [
+"Hinterweg 23"
+]
 },
 "name": "Lennart Seifert"
 },
@@ -3615,7 +3640,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Fischverarbeitung im Hafenviertel"
+"rolle": "Fischverarbeitung; Fischverarbeitung im Hafenviertel"
 },
 "name": "Hanne-Marie Petersen-Cordes"
 },
@@ -3650,7 +3675,7 @@
 "ort": [
 "Sandhörn"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Deichvogt"
 },
 "name": "Sven-Jürgen Matzen"
@@ -3662,7 +3687,7 @@
 "ort": [
 "Sandhörn"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Rentnerin"
 },
 "name": "Renate Hoyer"
@@ -3674,7 +3699,7 @@
 "ort": [
 "Sandhörn"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Zimmermann"
 },
 "name": "Klaus Duncker"
@@ -6683,7 +6708,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Sundschule"
+"rolle": "Schulleiterin"
 },
 "name": "Iris Alberts"
 },
@@ -6706,8 +6731,8 @@
 "ort": [
 "Sandhörn"
 ],
-"ort_art": "Viertel",
-"rolle": "Hausärztin"
+"ort_art": "Organisation",
+"rolle": "Hausärztin; Hausärztin — hat die Praxis an der Dorfstraße 47 und wohnt darüber"
 },
 "name": "Dr. Leetje Wittbek"
 },
@@ -6718,7 +6743,7 @@
 "ort": [
 "Sandhörn"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Vorsitzende der Dorfgenossenschaft"
 },
 "name": "Silke Medelby"
@@ -6730,7 +6755,7 @@
 "ort": [
 "Sandhörn"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Grundschullehrerin"
 },
 "name": "Hilke Norderby"
@@ -6742,7 +6767,7 @@
 "ort": [
 "Sandhörn"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Fischer"
 },
 "name": "Onno Risum"
@@ -6754,8 +6779,8 @@
 "ort": [
 "Sandhörn"
 ],
-"ort_art": "Viertel",
-"rolle": "Bootsbauer"
+"ort_art": "Organisation",
+"rolle": "Bootsbauer — arbeitet mit Holz und Kunststoff und ist der Jüngste mit"
 },
 "name": "Mattis Seeth"
 },
@@ -11475,10 +11500,10 @@
 "f": {
 "alter": "52",
 "ort": [
-"Reetum"
+"Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Gruppenführer"
+"rolle": "Gruppenführer; Bootsbauer — führt beim THW eine Gruppe und kennt jede Untiefe im West"
 },
 "name": "Dietmar Freytag"
 },
@@ -12325,8 +12350,8 @@
 "ort": [
 "Sandhörn"
 ],
-"ort_art": "Organisation",
-"rolle": "Vorsitz"
+"ort_art": "Viertel",
+"rolle": "Vorsitzender — fährt mit dem Chor einmal im Jahr nach Reetum; Vorsitz"
 },
 "name": "Wolfgang Todsen"
 },
@@ -14924,8 +14949,8 @@
 "ort": [
 "Sandhörn"
 ],
-"ort_art": "Organisation",
-"rolle": "40 Mitglieder"
+"ort_art": "Viertel",
+"rolle": "Vorsitzende — führt mit dem Verein den Besuchsbetrieb"
 },
 "name": "Christiane Rohde"
 },
@@ -14936,8 +14961,8 @@
 "ort": [
 "Sandhörn"
 ],
-"ort_art": "Organisation",
-"rolle": "Vorsitz: Heidi Lund (41)"
+"ort_art": "Viertel",
+"rolle": "Vorsitzende — kümmert sich mit dem Verein um Feste"
 },
 "name": "Heidi Lund"
 },
@@ -14948,8 +14973,8 @@
 "ort": [
 "Sandhörn"
 ],
-"ort_art": "Organisation",
-"rolle": "55 Mitglieder"
+"ort_art": "Viertel",
+"rolle": "Vorsitzender — war dreißig Jahre aktiv und macht heute die Kasse und d"
 },
 "name": "Georg Prien"
 },
@@ -15984,6 +16009,222 @@
 ]
 },
 "name": "Wattweg"
+},
+"LU-S-00110": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Dorfstraße"
+},
+"LU-S-00111": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Hangweg"
+},
+"LU-S-00112": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Hinterweg"
+},
+"LU-S-00113": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Leuchtturmweg"
+},
+"LU-S-00115": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Bohlengasse"
+},
+"LU-S-00116": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Bootsgasse"
+},
+"LU-S-00117": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Buchenweg"
+},
+"LU-S-00118": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Erlenweg"
+},
+"LU-S-00119": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Eschenweg"
+},
+"LU-S-00120": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Espenweg"
+},
+"LU-S-00121": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Feldsteingasse"
+},
+"LU-S-00122": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Fichtenweg"
+},
+"LU-S-00123": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Kastanienweg"
+},
+"LU-S-00124": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Kiefernweg"
+},
+"LU-S-00125": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Moosgasse"
+},
+"LU-S-00126": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Netzgasse (Lundharde)"
+},
+"LU-S-00127": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Pappelweg"
+},
+"LU-S-00128": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Räuchergasse"
+},
+"LU-S-00129": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Schiefergasse"
+},
+"LU-S-00130": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Segelgasse"
+},
+"LU-S-00131": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Taugasse"
+},
+"LU-S-00132": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Ulmenweg"
+},
+"LU-S-00133": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Weidenweg"
+},
+"LU-S-00134": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandhörn"
+]
+},
+"name": "Windengasse"
 },
 "LU-T-00001": {
 "art": "termin",
