@@ -682,6 +682,10 @@ def pruefen():
         ("Neue Videowände stehen zu dicht", m["Freiraum neue Videowände (m)"] >= 8),
         ("Tunnel ist zu niedrig", m["Tunnel, lichte Höhe (m)"] >= 5),
         ("Brücke ist zu niedrig", m["Brücken, lichte Höhe über dem Kurs (m)"] >= 5),
+        ("Zu wenige Parkplätze", m["Stellplätze außen"] >= m["Bedarf bei vollem Haus"]),
+        ("Einfahrt dauert zu lange", m["Einfahrt, Stunden bis alle da sind"] <= 4),
+        ("Parkplätze liegen zu dicht an der Strecke", m["Abstand Parkplätze zur Mauer (m)"] >= 60),
+        ("Eingänge stoßen an die Stände", m["Abstand Eingänge zu den Ständen (m)"] >= 4),
         ("Bauten stehen zu dicht am Crew-Streifen", m["Freiraum Bauten zum Crew-Streifen (m)"] >= 5),
         ("Schikane liegt zu dicht am Apron", m["Grünstreifen Schikane zum Apron (m)"] >= 10),
         ("Infield-Kurs liegt zu dicht an der Boxengasse", m["Freiraum Infield zur Boxengasse (m)"] >= 10)) if not ok]
@@ -698,6 +702,7 @@ def main():
         baue(); g = glb()
         (HIER / "Rennstrecke.glb").write_bytes(g)
         (HIER / "Lageplan.svg").write_text(svg(), encoding="utf-8")
+        (HIER / "Umgebungsplan.svg").write_text(UMFELD.aussen.svg(), encoding="utf-8")
         (HIER / "Boxenplan.svg").write_text(boxenplan(), encoding="utf-8")
         v = HIER / "ansicht_vorlage.html"
         if v.exists():
@@ -706,7 +711,7 @@ def main():
             wagen = {n: dict(gaenge=w["gaenge"], auge=w["auge"], masse=w["masse"], kw=w["Infield"]["kw"], luft=w["Infield"]["luft"]) for n, w in runde.WAGEN.items()}
             daten = json.dumps(dict(wagen=wagen, wege={n: {k: x for k, x in a.items() if k[0] != "_"} for n, a in f.items()}, umfeld=UMFELD.daten()), separators=(",", ":"))
             (HIER / "Rennstrecke_3D.html").write_text(v.read_text(encoding="utf-8").replace("@@GLB@@", base64.b64encode(g).decode()).replace("@@FAHRT@@", daten)
-                .replace("@@WAGEN@@", (HIER / "wagen.js").read_text(encoding="utf-8")).replace("@@RENNEN@@", (HIER / "rennen.js").read_text(encoding="utf-8")).replace("@@UMFELD@@", (HIER / "umfeld.js").read_text(encoding="utf-8")), encoding="utf-8")
+                .replace("@@WAGEN@@", (HIER / "wagen.js").read_text(encoding="utf-8")).replace("@@RENNEN@@", (HIER / "rennen.js").read_text(encoding="utf-8")).replace("@@TON@@", (HIER / "ton.js").read_text(encoding="utf-8")).replace("@@AUSSEN@@", (HIER / "aussen.js").read_text(encoding="utf-8")).replace("@@UMFELD@@", (HIER / "umfeld.js").read_text(encoding="utf-8")), encoding="utf-8")
     sys.exit(0 if pruefen() else 1)
 
 

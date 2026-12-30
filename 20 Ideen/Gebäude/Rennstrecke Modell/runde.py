@@ -16,7 +16,7 @@ WAGEN = {
                     Oval=dict(kw=400, haftung=1.62, abtrieb=1.55, luft=.405, bremse=.85),
                     Infield=dict(kw=450, haftung=1.62, abtrieb=2.75, luft=.62, bremse=.85)),
     # Mindestgewicht 1030 kg und 500 kW nach Reglement, dazu Fahrer und etwas Kraftstoff; Beiwerte geschätzt
-    "Hypercar": dict(masse=1130, gaenge=(24, 34, 45, 57, 70, 84, 120), auge=.90,
+    "Ford GT41": dict(masse=1130, gaenge=(24, 34, 45, 57, 70, 84, 120), auge=.90,
                      Oval=dict(kw=490, haftung=1.42, abtrieb=2.45, luft=.62, bremse=.85),
                      Infield=dict(kw=490, haftung=1.50, abtrieb=2.60, luft=.66, bremse=.85)),
 }

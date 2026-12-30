@@ -1,4 +1,4 @@
-// Verkehr auf der Strecke, NASCAR-Rennen, Fernsehregie, Videowand und Anzeigeturm.
+// Verkehr auf der Strecke, Ovalrennen (NASCAR und IndyCar), Langstreckenrennen, Fernsehregie, Videowand und Anzeigeturm.
 const V=(w,i)=>{const n=w.x.length;i=(i%n+n)%n;return new THREE.Vector3(w.x[i],w.z[i],-w.y[i])};
 // Punkt der Ideallinie bei Index i + f, weich durch die Nachbarpunkte
 function ort(w,k){const i=Math.floor(k),f=k-i,a=V(w,i-1),b=V(w,i),c=V(w,i+1),d=V(w,i+2),g=(p,q,r,s)=>.5*(2*q+(r-p)*f+(2*p-5*q+4*r-s)*f*f+(3*q-p-3*r+s)*f*f*f);
@@ -16,27 +16,34 @@ function stelle(m,o){const h=o.vor.clone().negate(),re=new THREE.Vector3().cross
 const FELD=[['2','#d6f21d','#2a49c4','#d8431f'],['12','#d6f21d','#2f6fd6','#d8431f'],['5','#1c4fb8','#e8322a','#f2f2ee'],['24','#e23a26','#14181c','#f2c230'],['11','#6a2fa0','#f07a1a','#f2f2ee'],['9','#f2f2ee','#1e4fa3','#e23a26'],
  ['22','#f2c81e','#c9281e','#14181c'],['45','#14181c','#c9281e','#f2f2ee'],['17','#1f7a3d','#f2f2ee','#f2c81e'],['19','#f2f2ee','#14181c','#ee7722'],['8','#7fb8e6','#14306e','#f2f2ee'],['20','#f2d21e','#14181c','#e23a26'],
  ['48','#7a3fc0','#e03a8c','#f2f2ee'],['6','#0f2f66','#e2572a','#f2f2ee'],['1','#2f8fd0','#14306e','#e23a26'],['23','#f2f2ee','#2f9d8a','#14181c']];
-const RUNDEN=15,WAGENLAENGE=4.91,SPUR=3.4;
+// IndyCar: erfundene Farben, nur die 7 folgt den Fotos
+const FELDI=[['7','#f58220','#14171a'],['3','#f2d21e','#14181c'],['10','#1f8fd6','#f2f2ee'],['28','#e8c21a','#b3202a'],['5','#ff7a14','#f2f2ee'],['12','#f2f2ee','#c9281e'],['2','#1c3f94','#e23a26'],['9','#d8431f','#14181c'],
+ ['60','#e65aa0','#14181c'],['26','#2f9d5a','#f2f2ee'],['45','#14181c','#e23a26'],['8','#c9281e','#f2f2ee'],['14','#7a1424','#f2f2ee'],['20','#8fd14f','#14181c'],['21','#6a2fa0','#f2f2ee'],['77','#5fd0d8','#14306e']];
+const SPUR=3.4;
+// Ovalserien: Länge, Masse und Luftwiderstand der Wagen, Runden, Tempo in der Einführungsrunde, Stärke des Windschattens
+const SERIEN={
+ NASCAR:{feld:FELD,runden:15,laenge:4.91,masse:1610,kw:455,luft:.62,start:31,sog:.019,streu:.011,bau:([nr,...farben],i)=>Wagenbau.nascar({nr,farben,fein:i<2,ziffer:hell(farben[0])?'#101214':'#f6f6f2',rand:hell(farben[0])?'#c9ced6':'#101214'})},
+ IndyCar:{feld:FELDI,runden:20,laenge:5.12,masse:815,kw:400,luft:.405,start:36,sog:.026,streu:.010,bau:([nr,...farben],i)=>Wagenbau.indycar({nr,farben,fein:i<2})}};
 class Rennen{
- constructor(w,v){this.w=w;this.vp=v;this.runden=RUNDEN;this.ds=schritt(w);this.N=w.x.length;this.autos=FELD.map(([nr,...farben],i)=>({nr,farbe:farben[0],m:Wagenbau.nascar({nr,farben,fein:i<2,ziffer:hell(farben[0])?'#101214':'#f6f6f2',rand:hell(farben[0])?'#c9ced6':'#101214'}),name:'Nummer '+nr}));this.neu()}
+ constructor(w,v,serie='NASCAR'){const D=this.D=SERIEN[serie];this.serie=serie;this.w=w;this.vp=v;this.runden=D.runden;const vmax=Math.max(...v);this.ds=schritt(w);this.N=w.x.length;this.autos=D.feld.map((f,i)=>({nr:f[0],farbe:f[1],m:D.bau(f,i),name:'Nummer '+f[0],motor:serie,vmax}));this.neu()}
  neu(){this.t=0;this.ende=null;this.fuehrung=0;this.wechsel=0;const los=this.autos.map(a=>[Math.random(),a]).sort((a,b)=>a[0]-b[0]).map(q=>q[1]);
-  los.forEach((a,i)=>{a.s=-(45+Math.floor(i/2)*11+(i%2)*2);a.spur=i%2?-1:0;a.seit=a.spur*SPUR;a.v=31;a.form=(Math.random()-.5)*.011-(i*.0002);a.ph=Math.random()*6;a.om=.05+Math.random()*.07;a.ziel=null;a.warte=0});
+  los.forEach((a,i)=>{a.s=-(45+Math.floor(i/2)*11+(i%2)*2);a.spur=i%2?-1:0;a.seit=a.spur*SPUR;a.v=this.D.start;a.form=(Math.random()-.5)*this.D.streu-(i*.0002);a.ph=Math.random()*6;a.om=.05+Math.random()*.07;a.ziel=null;a.warte=0});
   this.rang=los.slice()}
- get runde(){return Math.min(RUNDEN,Math.max(1,Math.floor(this.rang[0].s/(this.N*this.ds))+1))}
+ get runde(){return Math.min(this.runden,Math.max(1,Math.floor(this.rang[0].s/(this.N*this.ds))+1))}
  lang(){return this.N*this.ds}
- schritt(dt){this.t+=dt;const R=this.lang(),gruen=this.t>5,A=this.autos;
+ schritt(dt){this.t+=dt;const R=this.lang(),gruen=this.t>5,A=this.autos,D=this.D,RUNDEN=this.runden;
   for(const a of A){
    let vor=null,gv=1e9;const frei={'-1':true,0:true,1:true};
    for(const b of A){if(b===a)continue;let g=b.s-a.s;g-=Math.round(g/R)*R;const q=Math.abs(b.seit-a.seit);
     if(g>0&&g<gv&&(q<2.3||b.spur===a.spur)){gv=g;vor=b}
     if(g>-8.5&&g<9.5)for(const s of [-1,0,1])if(Math.abs(b.seit-s*SPUR)<2.7||b.spur===s)frei[s]=false}
    const k=a.s/this.ds,pr=wert(this.vp,k)*(1+a.form+.004*Math.sin(this.t*a.om+a.ph))*(1-(a.spur?.0015:0));
-   const sog=vor&&gv<45?.019*Math.min(1,(45-gv)/32):0;let ziel=a.ziel!=null?Math.min(Math.max(52,a.v-2.5*dt/.45),pr):gruen?pr*(1+sog):31;
+   const sog=vor&&gv<45?D.sog*Math.min(1,(45-gv)/32):0;let ziel=a.ziel!=null?Math.min(Math.max(52,a.v-2.5*dt/.45),pr):gruen?pr*(1+sog):D.start;
    a.warte-=dt;
    if(vor&&gv<17&&ziel>vor.v+.15&&a.warte<0&&gruen){const w=[a.spur+1,a.spur-1].filter(s=>frei[s]===true);if(w.length){a.spur=w[0];a.warte=2.2}}
    else if(a.spur&&frei[0]&&a.warte<-1.2&&(!vor||gv>14)&&gruen){let platz=true;for(const b of A){if(b===a||b.spur)continue;let g=b.s-a.s;g-=Math.round(g/R)*R;if(g>-13&&g<18)platz=false}if(platz){a.spur=0;a.warte=2.5}}
-   if(vor&&gv<16+Math.max(0,a.v-vor.v)*3){const luft=gv-WAGENLAENGE-1.8;ziel=Math.min(ziel,vor.v+luft*(luft>9?.45:.9))}
-   const zug=Math.min(6,455e3/Math.max(a.v,5)/1610)-.62*a.v*a.v/1610-.15;
+   if(vor&&gv<16+Math.max(0,a.v-vor.v)*3){const luft=gv-D.laenge-1.8;ziel=Math.min(ziel,vor.v+luft*(luft>9?.45:.9))}
+   const zug=Math.min(6,D.kw*1e3/Math.max(a.v,5)/D.masse)-D.luft*a.v*a.v/D.masse-.15;
    a.b=Math.max(-9,Math.min(ziel>a.v?Math.max(.25,zug)*(1+sog*2):0,(ziel-a.v)*2.2));if(ziel<a.v)a.b=Math.max(-9,(ziel-a.v)*2.2);
    a.v=Math.max(5,a.v+a.b*dt);const zs=a.spur*SPUR,d=zs-a.seit;a.qv=(a.qv||0)+((Math.max(-2.4,Math.min(2.4,d*1.6)))-(a.qv||0))*Math.min(1,dt*5);a.seit+=a.qv*dt}
   for(const a of A){const alt=a.s;a.s+=a.v*dt;a.weg=a.v*dt;
@@ -56,10 +63,10 @@ function hell(f){const n=parseInt(f.slice(1),16);return (n>>16)*.3+((n>>8)&255)*
 
 // ---- Langstrecke: Hypercars und GT3 zusammen auf dem Infield-Kurs, jeder Wagen mit seinem eigenen Tempo
 const KLASSE={HYP:['Hypercar','#e0352b'],GT3:['GT3','#2fa24f']};
-const LANG=[['Hypercar','Hypercar','65','#0f3fae','HYP'],['Porsche 963','Porsche','6','#e0262c','HYP'],['Cadillac V-Series.R','Cadillac','38','#b3966a','HYP'],['BMW M Hybrid V8','BMW','25','#eef2f7','HYP'],['Ferrari 499P','Ferrari','50','#d3121b','HYP'],
+const LANG=[['Ford GT41','Ford GT41','65','#0f3fae','HYP'],['Porsche 963','Porsche','6','#e0262c','HYP'],['Cadillac V-Series.R','Cadillac','38','#b3966a','HYP'],['BMW M Hybrid V8','BMW','25','#eef2f7','HYP'],['Ferrari 499P','Ferrari','50','#d3121b','HYP'],
  ['BMW M4 GT3','BMW M4','33','#1b1d21','GT3'],['Toyota GR GT3','Toyota','85','#6b707a','GT3'],['Mercedes-AMG GT3','AMG','77','#f07a10','GT3'],['Porsche 911 GT3 R','911','91','#141518','GT3'],['Ford Mustang GT3','Mustang','68','#2a2f7a','GT3'],['Audi R8 LMS GT3','Audi','15','#ea3348','GT3'],['Aston Martin Vantage GT3','Aston','007','#0b6f63','GT3']];
 class Langstrecke{
- constructor(w,daten,hol){this.w=w;this.ds=schritt(w);this.N=w.x.length;this.runden=12;this.autos=LANG.map(([name,kurz,nr,farbe,klasse])=>({name,kurz,nr,farbe,klasse,w,wegname:'Infield',vp:w.wagen[name].flug.v,d:daten[name],m:hol(name)}));this.neu()}
+ constructor(w,daten,hol){this.w=w;this.ds=schritt(w);this.N=w.x.length;this.runden=12;this.autos=LANG.map(([name,kurz,nr,farbe,klasse])=>({name,kurz,nr,farbe,klasse,w,wegname:'Infield',vp:w.wagen[name].flug.v,vmax:Math.max(...w.wagen[name].flug.v),motor:name,d:daten[name],m:hol(name)}));this.neu()}
  neu(){this.t=0;this.ende=null;this.fertig=0;this.wechsel=0;const los=k=>this.autos.filter(a=>a.klasse===k).map(a=>[Math.random(),a]).sort((a,b)=>a[0]-b[0]).map(q=>q[1]);
   this.rang=[...los('HYP'),...los('GT3')];this.rang.forEach((a,i)=>{a.s=-(30+i*9+(a.klasse==='GT3'?45:0));a.k=a.s/this.ds;a.q=i%2?-2.2:2.2;a.v=26;a.form=(Math.random()-.5)*.012;a.ph=Math.random()*6;a.om=.012+Math.random()*.03;a.ziel=null;a.neben=null;a.warte=0;a.weg=0})}
  lang(){return this.N*this.ds}
@@ -98,12 +105,14 @@ class Langstrecke{
   for(const a of this.autos){const k=a.s/this.ds,d=wert(this.w.d,k);a.k=k;Object.assign(a,lage(this.w,k,a.q-d));a.vor=a.vor.clone().addScaledVector(a.li,((a.dq||0)/.04-(wert(this.w.d,k+1)-d)/this.ds*a.v)/Math.max(15,a.v)).normalize();stelle(a.m,a);a.m.rolle(a.weg||0)}}
  // Rückstand auf den Ersten der eigenen Klasse
  abstand(i){const a=this.rang[i],b=this.rang.find(q=>q.klasse===a.klasse);if(a===b)return this.ende!=null&&a.ziel!=null?'Sieger':'Führt';if(a.ziel!=null)return'im Ziel';const g=b.s-a.s;return g>this.lang()?'+'+Math.floor(g/this.lang())+' Rd.':'+'+(g/Math.max(25,a.v)).toLocaleString('de-DE',{minimumFractionDigits:1,maximumFractionDigits:1})}
- kampf(){let m=1e9,z=this.rang[0];const R=this.lang();for(const a of this.autos)for(const b of this.autos)if(a!==b){let g=b.s-a.s;g-=Math.round(g/R)*R;if(g>0&&g+Math.random()*12<m){m=g;z=a}}return z}
+ // Erster einer Klasse und engster Zweikampf in einer Klasse
+ erster(kl){return this.rang.find(a=>a.klasse===kl)}
+ kampf(kl){let m=1e9,z=this.erster(kl)||this.rang[0];const R=this.lang(),A=kl?this.autos.filter(a=>a.klasse===kl):this.autos;for(const a of A)for(const b of A)if(a!==b){let g=b.s-a.s;g-=Math.round(g/R)*R;if(g>0&&g+Math.random()*12<m){m=g;z=a}}return z}
 }
 
 // ---- Wagen im Probelauf, jeder auf seiner Runde
 class Probe{
- constructor(name,weg,m,spur,F){Object.assign(this,{name,wegname:weg,m,spur,w:F.wege[weg],p:F.wege[weg].wagen[name],s:0,nr:''});this.t=0;this.k=0;this.oval=F.wege.Oval}
+ constructor(name,weg,m,spur,F){Object.assign(this,{name,motor:name,wegname:weg,m,spur,w:F.wege[weg],p:F.wege[weg].wagen[name],s:0,nr:''});this.t=0;this.k=0;this.oval=F.wege.Oval;this.vmax=Math.max(...this.p.flug.v)}
  lauf(dt){const u=this.p.flug.t,N=this.w.x.length;this.t+=dt;if(this.t>=u[N]){this.t-=u[N];this.letzte=u[N]}
   let a=0,b=N;while(b-a>1){const m=(a+b)>>1;u[m]<=this.t?a=m:b=m}const v0=this.p.flug.v[a],v1=this.p.flug.v[(a+1)%N],T=u[a+1]-u[a],z=(this.t-u[a])/T;
   this.wegname=this.w===this.oval?'Oval':'Infield';this.v=v0+(v1-v0)*z;this.k=a+(v0*z+(v1-v0)*z*z/2)/((v0+v1)/2);Object.assign(this,lage(this.w,this.k,this.spur==null?0:-.55*wert(this.w.d,this.k)+this.spur));stelle(this.m,this);this.m.rolle(this.v*dt)}
@@ -128,9 +137,12 @@ function blickauf(C,p,st,f){weich(st,'b',p,f);C.up.set(0,1,0);C.lookAt(st.b)}
 function zoom(C,z,st,dt,hoehe,min,max){const e=C.position.distanceTo(z.pos),f=Math.max(min,Math.min(max,2*Math.atan(hoehe/e)*57.3));st.f=st.f?st.f+(f-st.f)*Math.min(1,dt*4):f;C.fov=st.f;blickauf(C,z.pos.clone().addScaledVector(z.vor,-3),st,dt*14)}
 // Regie: wechselt von allein Kamera und Wagen
 class Regie{
- constructor(folge){this.folge=folge;this.i=-1;this.rest=0;this.st={};this.art=folge[0]}
+ constructor(folge,klasse=1){this.folge=folge;this.i=-1;this.kl=klasse;this.rest=0;this.st={};this.art=folge[0]}
  lauf(C,dt,autos,ren,W){this.rest-=dt;if(this.rest<=0||!autos.includes(this.z)){this.i=(this.i+1)%this.folge.length;this.art=this.folge[this.i];if(this.art==='Mauer'&&ren&&!ren.nahMauer(700))this.art='Tribüne';this.st={};this.rest=this.art==='Mauer'?9:7+Math.random()*4;
-   if(ren&&ren.ende!=null&&ren.t<ren.ende+14)this.z=ren.rang[0];else if(ren)this.z=ren.t<20||Math.random()<.35?ren.rang[0]:ren.kampf();else this.z=autos[this.i%autos.length];
+   if(ren&&ren.erster){
+    // Langstrecke: Jeder Schnitt wechselt die Klasse, mal zum Führenden, mal zum engsten Kampf
+    this.kl=1-this.kl;const k=Object.keys(KLASSE)[this.kl],e=ren.erster(k);this.z=ren.ende!=null&&ren.t<ren.ende+10&&ren.rang[0].ziel===1?ren.rang[0]:ren.t<16||ren.ende!=null||Math.random()<.35?e:ren.kampf(k)}
+   else if(ren&&ren.ende!=null&&ren.t<ren.ende+14)this.z=ren.rang[0];else if(ren)this.z=ren.t<20||Math.random()<.35?ren.rang[0]:ren.kampf();else this.z=autos[this.i%autos.length];
    }
   if(this.art==='Mauer'&&ren)this.z=ren.anMauer(this.z)
   KAM[this.art](C,this.z,this.st,dt,W);C.updateProjectionMatrix()}
@@ -152,7 +164,7 @@ class Wand{
   this.kugeln=this.bilder.map(q=>{q.updateWorldMatrix(true,false);const p=q.getWorldPosition(new THREE.Vector3()),n=new THREE.Vector3(0,0,1).transformDirection(q.matrixWorld);return {s:new THREE.Sphere(p,q.geometry.parameters.width/2),n,w:q.geometry.parameters.width}});
   this.n=document.createElement('canvas');this.n.width=96;this.n.height=840;this.nt=new THREE.CanvasTexture(this.n);this.nt.encoding=THREE.sRGBEncoding;
   for(let i=0;i<4;i++){const q=new THREE.Mesh(new THREE.PlaneGeometry(3.2,27),new THREE.MeshBasicMaterial({map:this.nt})),a=i*Math.PI/2;q.position.set(172+Math.sin(a)*1.74,18,186+Math.cos(a)*1.74);q.rotation.y=a;S.add(q)}
-  this.regie=new Regie(['Verfolger','Strecke','Helikopter','Strecke','Verfolger','Tribüne']);this.takt=0;this.uhr=0;this.fr=new THREE.Frustum()}
+  this.regie=new Regie(['Verfolger','Strecke','Helikopter','Strecke','Verfolger','Tribüne'],0);this.takt=0;this.uhr=0;this.fr=new THREE.Frustum()}
  lauf(R,S,C,dt,autos,ren,W){
   this.regie.lauf(this.C,dt,autos,ren,W);this.uhr-=dt;if(this.uhr<=0){this.uhr=.3;this.tafel(autos,ren)}
   this.fr.setFromProjectionMatrix(MX.multiplyMatrices(C.projectionMatrix,C.matrixWorldInverse));

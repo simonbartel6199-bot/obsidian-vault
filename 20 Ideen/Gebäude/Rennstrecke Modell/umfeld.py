@@ -4,6 +4,7 @@ Wird von rennstrecke.py benutzt. Geändert wird nur der Block MASSE.
 s = Weg auf der Mittellinie ab Start/Ziel, e = Abstand nach außen ab der Außenseite der Mauer, z = Höhe.
 """
 import math, random
+import aussen
 
 # ---------------------------------------------------------------- MASSE
 HAUPT = dict(laenge=620.0, reihen=48, e=14.0, z=3.0, tief=.84, stufe=(.34, .54))   # Haupttribüne an der Zielgeraden
@@ -39,7 +40,7 @@ class Umfeld:
         self.s_t3 = R.OVAL_LAENGE - (R.A + R.UEBERGANG + R.C * .78)
         self.strasse = self.weich([(-340, -86), (-358, -62), (-371, -20), (-373, 30), (-358, 78), (-322, 102), (-240, 96), (-120, 90), (-84, 104), (-78, 118)])
         self.apron = [R.quer(s, R.innen(s) + R.APRON)[:2] for s in R.linie(0, R.OVAL_LAENGE, 6)[:-1]]
-        self.stellplaetze()
+        self.stellplaetze(); self.aussen = aussen.Aussen(self)
 
     # ---- Werkzeuge
     def p(self, s, e, z): return self.R.quer(s, -(self.R.innen(s) + self.R.MAUER_DICKE + e), z)
@@ -128,8 +129,9 @@ class Umfeld:
             s = -a + 35 + i * (2 * a - 70) / 7
             self.bogen("Haupttribuene Bau", (.86, .86, .84), s - 6, s + 6, e + 11, e + 20, -.3, z + 4, 6); self.bogen("Haupttribuene Band", (.78, .20, .17), s - 6.1, s + 6.1, e + 11, e + 20.1, z + 1.5, z + 3, 6)
             self.bogen("Haupttribuene Glas", G, s - 2, s + 2, e + 19.9, e + 20.15, 1, z, 4)
-        for i in range(13):        # Imbiss- und Fanstände auf dem Vorplatz
-            s = -a + 20 + i * (2 * a - 40) / 12; f = FARBEN[i % 6]
+        E = self.aussen.eingang_s(); mitten = [(p + q) / 2 for p, q in zip(E, E[1:])] + [E[0] - 58, E[-1] + 58]
+        for i, s in enumerate(m + k for m in mitten for k in (-13, 13)):      # Imbiss- und Fanstände zwischen den Eingängen
+            f = FARBEN[i % 6]
             self.bogen("Vorplatz Staende", W, s - 5, s + 5, 91, 96, -.12, 3, 5); self.bogen("Vorplatz Staende", f, s - 5.6, s + 5.6, 89, 96.4, 3, 3.4, 5)
             for _ in range(7): self.mensch(*self.p(s + self.zufall.uniform(-9, 9), self.zufall.uniform(80, 88), 0)[:2], -.12)
         for i in range(19): x, y, h = self.p(-a + 15 + i * (2 * a - 30) / 18, e + 5, u + .5); self.fahnen.append([round(x, 1), round(y, 1), round(h, 1), 7, i % 6]) if abs(i - 9) > 0 else None
@@ -380,10 +382,10 @@ class Umfeld:
 
     def baue(self):
         self.haupttribuene(); self.gegentribuene(); self.zaun(); self.flutlicht(); self.terrasse()
-        self.camping(); self.fanbereich(); self.wege_bauen(); self.tunnel(); self.videowaende()
+        self.camping(); self.fanbereich(); self.wege_bauen(); self.tunnel(); self.videowaende(); self.aussen.baue()
 
     def daten(self):
-        return dict(menschen=self.menschen, fahnen=self.fahnen, lampen=self.lampen, waende=self.waende, wege=self.wege, haupt=round(self.s_haupt, 1))
+        return dict(menschen=self.menschen, fahnen=self.fahnen, lampen=self.lampen, waende=self.waende, wege=self.wege, haupt=round(self.s_haupt, 1), aussen=self.aussen.daten())
 
     def messen(self, t, inf, um):
         """Misst am fertigen Modell."""
@@ -400,7 +402,7 @@ class Umfeld:
                 "Freiraum Mauer zu den Tribünen (m)": min(math.dist(p[:2], q[:2]) for p in vorn for q in mauer),
                 "Freiraum neue Videowände (m)": min(min(spalt(a, b) for a in neu for b in um.values()), min(punkt(p, a) for p in inf for a in neu) - kante),
                 "Tunnel, lichte Höhe (m)": min(p[2] for p in t["Tunnel Decke"]) - max(p[2] for p in t["Tunnel Strasse"]),
-                "Brücken, lichte Höhe über dem Kurs (m)": min(p[2] for p in t["Bruecke Deck"])}
+                "Brücken, lichte Höhe über dem Kurs (m)": min(p[2] for p in t["Bruecke Deck"]), **self.aussen.messen(t, self.sitze())}
 
     def sitze(self):
         n = 0

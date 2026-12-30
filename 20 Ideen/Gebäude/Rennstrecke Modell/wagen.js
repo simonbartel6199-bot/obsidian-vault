@@ -55,13 +55,17 @@ class Teile{
 }
 // Rad: Reifen mit gemalter Flanke und Felge
 const radbild={};
-function radtextur(art){if(radbild[art])return radbild[art];const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d'),K=(f,r)=>{g.fillStyle=f;g.beginPath();g.arc(128,128,r,0,7);g.fill()};
- g.fillStyle='#17181a';g.fillRect(0,0,256,256);K('#17181a',128);
- const [flanke,felge,ring,speichen]={NASCAR:['#17181a','#101113','#8c9096',10],Hypercar:['#b58a5e','#0c0d0f','#1c1e21',7],IndyCar:['#17181a','#141518','#e87b18',10],'963':['#1c1e21','#0c0d0f','#2a2d31',12],GT3:['#1b1c1f','#101113','#25282c',10],GT3rot:['#1b1c1f','#d8202a','#c9ced3',10]}[art];const breit=art==='Hypercar'||art==='963';
- K(flanke,122);K('#17181a',breit?100:92);K(ring,breit?98:90);K('#060708',breit?93:84);
- g.strokeStyle=art==='NASCAR'||art==='GT3'?'#4a4e54':'#33363b';g.lineWidth=breit?12:9;for(let i=0;i<speichen;i++){const a=i/speichen*6.2832;g.beginPath();g.moveTo(128,128);g.lineTo(128+88*Math.cos(a),128+88*Math.sin(a));g.stroke()}
- K(felge,20);K('#b9a27a',9);
- if(art!=='Hypercar'){g.strokeStyle=art==='NASCAR'?'#d8c53a':'#f4f4f4';g.lineWidth=9;for(const a of [.3,3.44]){g.beginPath();g.arc(128,128,107,a,a+1.15);g.stroke()}}
+function radtextur(art){if(radbild[art])return radbild[art];const c=document.createElement('canvas');c.width=c.height=512;const g=c.getContext('2d'),K=(f,r)=>{g.fillStyle=f;g.beginPath();g.arc(256,256,r,0,7);g.fill()},B=(f,r,b,a=0,e=7)=>{g.strokeStyle=f;g.lineWidth=b;g.beginPath();g.arc(256,256,r,a,e);g.stroke()};
+ g.fillStyle='#17181a';g.fillRect(0,0,512,512);
+ const [flanke,nabe,ring,speichen,farbe]={NASCAR:['#17181a','#c9a13a','#8c9096',10,'#4a4e54'],Hypercar:['#b58a5e','#c43a2c','#24272b',7,'#383c42'],IndyCar:['#17181a','#c9ced3','#e87b18',10,'#3a3d42'],IndyGrau:['#17181a','#c9ced3','#8c9096',10,'#3a3d42'],'963':['#1c1e21','#c43a2c','#30343a',12,'#3c4046'],GT3:['#1b1c1f','#c43a2c','#2b2f34',10,'#4a4e54'],GT3rot:['#1b1c1f','#d8202a','#c9ced3',10,'#4a4e54']}[art];const breit=art==='Hypercar'||art==='963',R=breit?196:180;
+ K('#17181a',254);if(flanke!=='#17181a')B(flanke,(R+244)/2,244-R);B('#26282b',240,3);B('#26282b',R+14,2);
+ // Bremsscheibe hinter den Speichen: gelocht, mit Sattel
+ K('#08090a',R);K('#3a3b3d',R*.80);for(let i=0;i<48;i++){const a=i/48*6.2832,q=R*(.62+.12*(i%3)/2);g.fillStyle='#17181a';g.beginPath();g.arc(256+q*Math.cos(a),256+q*Math.sin(a),4,0,7);g.fill()}K('#0c0d0e',R*.46);B(art==='NASCAR'?'#a8231f':'#c9a13a',R*.68,R*.24,-.45,.45);
+ B(ring,R-6,12);B('rgba(255,255,255,.35)',R-13,2);
+ for(let i=0;i<speichen;i++){const a=i/speichen*6.2832,p=(q,w)=>[256+q*Math.cos(a+w),256+q*Math.sin(a+w)];g.fillStyle=farbe;g.beginPath();g.moveTo(...p(R*.2,-.42));g.lineTo(...p(R-10,-.09));g.lineTo(...p(R-10,.09));g.lineTo(...p(R*.2,.42));g.fill();g.strokeStyle='rgba(255,255,255,.22)';g.lineWidth=2;g.beginPath();g.moveTo(...p(R*.2,-.42));g.lineTo(...p(R-10,-.09));g.stroke()}
+ // Zentralverschluss
+ K('#1c1e21',R*.25);K(nabe,R*.17);g.fillStyle='#17181a';for(let i=0;i<6;i++){const a=i/6*6.2832;g.beginPath();g.arc(256+R*.17*Math.cos(a),256+R*.17*Math.sin(a),4,0,7);g.fill()}K('#0c0d0e',R*.07);
+ if(art!=='Hypercar'){for(const a of [.3,3.44])B(art==='NASCAR'?'#d8c53a':'#f4f4f4',(R+250)/2,16,a,a+1.15);g.fillStyle='#17181a';for(const m of [.3,3.44])for(let i=1;i<8;i++){const a=m+i*.144,q=(R+250)/2;g.save();g.translate(256+q*Math.cos(a),256+q*Math.sin(a));g.rotate(a);g.fillRect(-10,-2,20,i%3?3:6);g.restore()}}
  const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return radbild[art]=t}
 // Innenraum, nur bei der Fahrt im Cockpit sichtbar: Armaturen, Dachsäulen, Lenkrad
 function innenraum(w,b,oben,z,x,lenk,saeulen){const t=new Teile(),D=0x17191c;t.kiste(D,-b,b,.12,oben,z-.12,z+.12).kiste(0x24282c,-b,b,oben-.03,oben+.01,z-.2,z+.14);
@@ -69,7 +73,10 @@ function innenraum(w,b,oben,z,x,lenk,saeulen){const t=new Teile(),D=0x17191c;t.k
  for(const [,c] of saeulen)t.kiste(D,-c[0]-.03,c[0]+.03,c[1]-.03,c[1]+.06,c[2]-.02,c[2]+.12);
  const g=new THREE.TorusGeometry(.15,.016,6,24);g.scale(1.1,.8,1);g.rotateX(-.35);g.translate(x,lenk,z+.24);t.geo(g,0x2c3035).kiste(0x2c3035,x-.14,x+.14,lenk-.02,lenk+.02,z+.23,z+.25);
  w.innen=t.netz(kleinteil());w.innen.visible=false;w.add(w.innen);return w}
-function rad(r,b){const g=new THREE.CylinderGeometry(r,r,b,28),u=g.attributes.uv;for(let i=0;i<29*2;i++)u.setXY(i,.02,.02);g.rotateZ(Math.PI/2);return g}
+// Reifen mit runden Schultern, Felge tief eingesetzt
+function rad(r,b){const h=b/2,p=[],u=[],n=36,seite=[[0,h-.075],[.22,h-.075],[.30,h-.10],[.70,h-.07],[.735,h-.012],[.80,h],[.93,h-.004],[.975,h-.022]],lauf=[[.975,h-.022],[1,h-.05],[1,-h+.05],[.975,-h+.022]],q=(a,k)=>[a[1],a[0]*r*Math.cos(k),a[0]*r*Math.sin(k)];
+ const band=(l,v,flach)=>{for(let i=0;i<l.length-1;i++)for(let j=0;j<n;j++){const k0=j/n*6.28319,k1=(j+1)/n*6.28319,e=[[l[i],k0],[l[i+1],k0],[l[i+1],k1],[l[i],k0],[l[i+1],k1],[l[i],k1]];for(const [a,k] of v>0?e:e.reverse()){const w=q(a,k);p.push(w[0]*v,w[1],w[2]);flach?u.push(.02,.02):u.push(.5+.5*a[0]*Math.cos(k)*v,.5+.5*a[0]*Math.sin(k))}}};
+ band(seite,1);band(seite,-1);band(lauf,1,true);const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(u,2));g.computeVertexNormals();return g}
 let ENV=null,schattenbild=null;
 function umgebung(R){ // schlichter Himmel zum Spiegeln im Lack
  const s=new THREE.Scene(),k=new THREE.Mesh(new THREE.SphereGeometry(50,24,16),new THREE.ShaderMaterial({side:THREE.BackSide,vertexShader:'varying vec3 p;void main(){p=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
@@ -80,14 +87,42 @@ const stoff={};
 const kleinteil=()=>stoff.k||(stoff.k=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.55,envMap:ENV,envMapIntensity:.5,side:THREE.DoubleSide}));
 const leuchte=()=>stoff.l||(stoff.l=new THREE.MeshBasicMaterial({vertexColors:true}));
 const glas=()=>stoff.g||(stoff.g=new THREE.MeshStandardMaterial({color:linear(0x1d2a33),roughness:.05,envMap:ENV,transparent:true,opacity:.42,side:THREE.DoubleSide,depthWrite:false}));
-function fertig(art,koerper,lack,teile,licht,raeder){
+// Kleinteile, die jeder Wagen dieser Bauart hat; der Strahl von außen findet die Stelle auf der Karosserie
+function zubehoer(art,koerper,L,t,l,o){const S=0x0d0f11,R=0xd8202a,M=0x9aa0a6,m=koerper.map(g=>new THREE.Mesh(g,new THREE.MeshBasicMaterial({side:THREE.DoubleSide}))),c=new THREE.Raycaster(),X=new THREE.Vector3(),Y=new THREE.Vector3(),wirf=(p,r)=>{c.set(X.set(...p),Y.set(...r));const h=c.intersectObjects(m);return h.length?h[0].point:null};
+ const oben=(x,z)=>(wirf([x,4,z],[0,-1,0])||{y:.5}).y,seite=(s,y,z)=>(wirf([s*4,y,z],[-s,0,0])||{x:s*.95}).x,vorn=(x,y)=>(wirf([x,y,-6],[0,0,1])||{z:-2.4}).z,hinten=(x,y)=>(wirf([x,y,6],[0,0,-1])||{z:2.3}).z;
+ const rohr=(x,y,z,r,q='z',f=M)=>{const g=new THREE.CylinderGeometry(r,r,.12,12,1,true);q==='z'?g.rotateX(Math.PI/2):g.rotateZ(Math.PI/2);g.translate(x,y,z);t.geo(g,f);const i=new THREE.CylinderGeometry(r*.8,r*.8,.05,12);q==='z'?i.rotateX(Math.PI/2):i.rotateZ(Math.PI/2);i.translate(x,y,z);t.geo(i,0x050506)};
+ const knopf=(x,z,r=.022,f=M)=>{const g=new THREE.CylinderGeometry(r,r,.012,10);g.translate(x,oben(x,z)+.004,z);t.geo(g,f)},scheibe=(s,y,z,r,f)=>{const g=new THREE.CylinderGeometry(r,r,.012,12);g.rotateZ(Math.PI/2);g.translate(seite(s,y,z)+s*.003,y,z);t.geo(g,f)};
+ const auf=(f,r,p,h=.012)=>{for(let i=0;i<p.length-1;i++){const [a,b]=[p[i],p[i+1]].map(([x,z])=>[x,oben(x,z)+h,z]);t.stab(f,a,b,r)}},haken=(x,y,z,v)=>t.stab(R,[x-.035,y,z],[x-.035,y,z+v*.09],.010).stab(R,[x+.035,y,z],[x+.035,y,z+v*.09],.010).stab(R,[x-.035,y,z+v*.09],[x+.035,y,z+v*.09],.010);
+ const fuge=(a,p)=>L.strich(a,'rgba(8,9,10,.75)',.010,p);
+ if(art==='NASCAR'){for(const s of [-1,1]){rohr(s*.93,.145,.80,.045,'x');rohr(s*.93,.145,.92,.045,'x');for(const z of [-2.12,-1.18])knopf(s*.42,z,.026);knopf(s*.5,2.08,.026);scheibe(s,.19,-.95,.035,0xe8b72a);fuge('seiten',[[-.95,.86],[-.93,.24]]);fuge('seiten',[[.86,.88],[.90,.27]]);fuge('oben',[[-2.2,s*.62],[-1.05,s*.66]]);
+   for(let i=0;i<5;i++)auf(S,.008,[[s*(.22+i*.05),-1.36],[s*(.24+i*.05),-1.14]],.006);t.stab(S,[s*.30,oben(s*.30,.62),.62],[s*.30,oben(s*.30,1.0)+.012,1.0],.012)}
+   scheibe(-1,.80,1.62,.07,0x3a3d42);scheibe(-1,.80,1.62,.04,0x9aa0a6);haken(.55,.30,vorn(.55,.30),-1);haken(-.55,.42,hinten(-.55,.42),1);fuge('oben',[[-1.06,-.68],[-1.06,.68]]);fuge('oben',[[1.92,-.66],[1.92,.66]]);for(const x of [-.35,-.12,.12,.35])t.kiste(S,x-.008,x+.008,oben(x,1.35)+.0,oben(x,1.35)+.035,1.05,1.75,.16);
+   for(let i=0;i<9;i++)t.kiste(0x23282d,-.42+i*.105,-.41+i*.105,.20,.36,vorn(0,.28)-.012,vorn(0,.28));l.kiste(0xff2a20,-.12,.12,.80,.83,hinten(0,.8)-.01,hinten(0,.8)+.012)}
+ else if(art==='Hypercar'||art==='963'){for(const s of [-1,1]){rohr(s*.09,.44,hinten(s*.09,.44)+.03,.042);// Lüftungsschlitze über den Vorderrädern, Haubenverschlüsse, Fugen
+   for(let i=0;i<6;i++)auf(S,.009,[[s*.70,-1.70+i*.065],[s*.86,-1.70+i*.065]],.005);for(let i=0;i<5;i++)auf(S,.008,[[s*.72,1.48+i*.07],[s*.86,1.48+i*.07]],.005);knopf(s*.30,-1.85);knopf(s*.62,-1.25);knopf(s*.34,1.55);fuge('seiten',[[-.98,.62],[-.92,.28],[.36,.26],[.44,.66]]);fuge('oben',[[-2.2,s*.36],[-1.2,s*.46]]);fuge('seiten',[[1.02,.62],[1.05,.26]]);
+   scheibe(s,.40,.98,.050,0x2a2d31);scheibe(s,.40,.98,.028,s<0?0x9aa0a6:0xe8b72a);l.kiste(0xffffff,seite(s,.50,.16)-.006,seite(s,.50,.16)+.006,.455,.545,.10,.22);t.stab(S,[s*.985,.16,1.02],[s*.985,.16,-.98],.016);t.kiste(S,s*.80-.01,s*.80+.01,.12,.34,2.0,2.5)}
+   haken(.40,.20,vorn(.40,.20),-1);haken(-.42,.36,hinten(-.42,.36),1);auf(S,.006,[[.02,-1.06],[.03,-.86],[.04,-.64],[.05,-.46]],.02);auf(S,.004,[[.075,-1.0],[.085,-.80],[.095,-.60],[.10,-.46]],.012);for(const [x,z] of [[-.16,.10],[.2,.22],[-.10,.42]])t.stab(S,[x,oben(x,z)-.01,z],[x,oben(x,z)+(z>.4?.10:.24),z+.05],.005);
+   l.kiste(0xff2018,-.045,.045,.66,.80,2.45,2.475);t.kiste(S,-.065,.065,.56,.82,2.36,2.455);for(let i=0;i<4;i++)t.kiste(S,-.06,.06,.67+i*.036,.674+i*.036,2.474,2.48);for(let i=-3;i<4;i++)t.kiste(0x1c1f23,i*.20-.006,i*.20+.006,.14,.30,2.36,2.62)}
+ else if(art==='IndyCar'||art==='IndyGrau'){l.kiste(0xff2018,-.05,.05,.44,.56,2.235,2.25);for(const s of [-1,1]){rohr(s*.17,.46,2.12,.045);t.kiste(S,s*.30-.006,s*.30+.006,.115,.30,-2.44,-2.02);for(let i=0;i<4;i++)t.kiste(S,s*(.50+i*.07)-.005,s*(.50+i*.07)+.005,.05,.17,-.95+i*.05,-.60);for(let i=0;i<5;i++)auf(S,.008,[[s*.50,.55+i*.09],[s*.74,.60+i*.09]],.005);
+   // Bremsbelüftung, Spurstange, Dämpfer
+   t.kiste(S,s*.655-.03,s*.655+.03,.22,.50,-1.60,-1.38).kiste(S,s*.59-.03,s*.59+.03,.24,.52,1.42,1.62).stab(M,[s*.12,.52,-1.36],[s*.68,.36,-1.46],.012).stab(S,[s*.16,.22,-1.5],[s*.66,.42,-1.5],.014);t.kiste(o.farbe,s*.50-.013,s*.50-.006+.013,.70,.96,2.06,2.46)}
+   t.stab(S,[0,.68,-.80],[0,.90,-.80],.005);t.kiste(S,-.035,.035,.985,1.03,.52,.66);for(let i=0;i<4;i++)t.kiste(S,-.17,.17,.12+i*.05,.125+i*.05,2.21,2.30);const v=new THREE.TorusGeometry(.115,.014,6,16);v.rotateX(-.5);v.translate(0,.66,-.02);t.geo(v,0x2c3035);for(const s of [-1,1])t.stab(0x1d2126,[s*.17,.60,.20],[s*.10,.66,0],.035);
+   auf(M,.008,[[-.05,-2.2],[-.05,-1.7]],.004);haken(0,.72,2.24,1)}
+ else{const [s0,s1]=o.ws,e=hinten(0,.6),a=vorn(0,.55);for(const s of [-1,1]){rohr(s*.16,.36,hinten(s*.16,.36)+.02,.05);knopf(s*.45,s0-.25);knopf(s*.40,a+.38);knopf(s*.44,e-.22);scheibe(s,.70,o.Z[1]+.02,.065,0x2a2d31);scheibe(s,.70,o.Z[1]+.02,.038,0x9aa0a6);
+   for(let i=0;i<3;i+=2)t.kiste(S,Math.min(seite(s,.42+i*.10,a+.42),seite(s,.42+i*.10,a+.42)+s*.05),Math.max(seite(s,.42+i*.10,a+.42),seite(s,.42+i*.10,a+.42)+s*.05),.42+i*.10,.428+i*.10,a+.26,a+.50,.24);
+   for(let i=0;i<5;i++)auf(S,.008,[[s*.76,o.Z[0]-.14+i*.07],[s*.90,o.Z[0]-.14+i*.07]],.005);for(let i=0;i<4;i++)auf(S,.009,[[s*.18,s0-.62+i*.08],[s*.44,s0-.58+i*.08]],.005);fuge('oben',[[a+.25,s*.66],[s0-.06,s*.76]]);fuge('seiten',[[e-.62,.92],[e-.50,.70],[e-.05,.66]]);t.stab(S,[s*.95,.13,o.Z[1]-.45],[s*.95,.13,o.Z[0]+.45],.022)}
+   haken(.52,.30,vorn(.52,.30),-1);haken(-.52,.36,hinten(-.52,.36),1);fuge('oben',[[s0-.07,-.74],[s0-.07,.74]]);const w=k=>s0+.02+(s1-s0-.12)*k;auf(S,.006,[[.05,w(0)],[.03,w(.3)],[.01,w(.6)],[-.01,w(.85)]],.02);auf(S,.004,[[-.06,w(.2)],[-.05,w(.5)],[-.04,w(.85)]],.012);
+   for(const [x,z] of [[-.2,s1+.25],[.22,s1+.4]])t.stab(S,[x,oben(x,z)-.01,z],[x,oben(x,z)+.22,z+.05],.005);t.kiste(S,-.17,.17,oben(0,s1+.62)-.01,oben(0,s1+.62)+.05,s1+.50,s1+.74);l.kiste(0xff2018,-.05,.05,.46,.53,hinten(0,.5),hinten(0,.5)+.02)}}
+function fertig(art,koerper,lack,teile,licht,raeder,o={}){const extra=new Teile();zubehoer(art,koerper,lack,teile,extra,o);
  const w=new THREE.Group(),m=new THREE.MeshStandardMaterial({map:lack.textur(),roughness:.36,envMap:ENV,envMapIntensity:.55});
- for(const g of koerper)w.add(new THREE.Mesh(bemalen(g,lack),m));w.add(teile.netz(kleinteil()));if(licht)w.add(licht.netz(leuchte()));
+ for(const g of koerper)w.add(new THREE.Mesh(bemalen(g,lack),m));w.add(teile.netz(kleinteil()));if(licht)w.add(licht.netz(leuchte()));w.add(extra.netz(leuchte()));
  const rm=stoff['r'+art]||(stoff['r'+art]=new THREE.MeshStandardMaterial({map:radtextur(art),roughness:.8}));
  w.raeder=raeder.map(([x,z,r,b])=>{const k=stoff.f||(stoff.f={}),n=r+'/'+b,q=new THREE.Mesh(k[n]||(k[n]=rad(r,b)),rm);q.position.set(x,r,z);q.r=r;w.add(q);return q});
  const s=new THREE.Mesh(stoff.s||(stoff.s=new THREE.PlaneGeometry(2.7,5.9)),stoff.sm||(stoff.sm=new THREE.MeshBasicMaterial({map:schattenbild,transparent:true,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2})));
  s.rotation.x=-Math.PI/2;s.position.y=.03;w.add(s);w.rolle=weg=>{for(const q of w.raeder)q.rotation.x-=weg/q.r};w.art=art;
  if(licht){const c=new THREE.Mesh(stoff.kg||(stoff.kg=new THREE.PlaneGeometry(9,34)),stoff.km||(stoff.km=new THREE.MeshBasicMaterial({map:kegelbild(),transparent:true,blending:THREE.CustomBlending,blendEquation:THREE.MaxEquation,blendSrc:THREE.OneFactor,blendDst:THREE.OneFactor,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-3,polygonOffsetUnits:-3})));c.rotation.x=-Math.PI/2;c.position.set(0,.05,-19);c.visible=false;w.kegel=c;w.add(c)}
+ // Glühende Bremsscheiben, sichtbar beim harten Bremsen
+ if(licht){const g=new Teile();for(const [x,z,r,b] of raeder)for(const s of [Math.sign(x)]){const q=new THREE.RingGeometry(r*.36,r*.56,24);q.rotateY(s*Math.PI/2);q.translate(x+s*(b/2-.05),r,z);g.geo(q,0xff7a1c)}w.glut=g.netz(stoff.gl||(stoff.gl=new THREE.MeshBasicMaterial({vertexColors:true,transparent:true,opacity:.5,blending:THREE.AdditiveBlending,depthWrite:false,fog:false,side:THREE.DoubleSide})));w.glut.visible=false;w.add(w.glut)}
  return w}
 // Lichtkegel der Scheinwerfer auf der Fahrbahn, nur nachts
 function kegelbild(){const c=document.createElement('canvas');c.width=64;c.height=256;const g=c.getContext('2d'),d=g.createImageData(64,256);for(let y=0;y<256;y++)for(let x=0;x<64;x++){const v=(255-y)/255,u=(x-31.5)/32/(.22+.72*v),q=Math.max(0,1-u*u)*Math.min(1,v*9)*Math.pow(1-v,1.3)*.16,i=(y*64+x)*4;d.data[i]=255*q;d.data[i+1]=248*q;d.data[i+2]=228*q;d.data[i+3]=255}g.putImageData(d,0,0);return new THREE.CanvasTexture(c)}
@@ -162,7 +197,7 @@ function hypercar(o={}){const Z=[-1.52,1.60],zuf=(s=>()=>(s=s*16807%2147483647)/
  L.strich('seiten','#0f3fae',.05,[[-.52,.60],[-.36,1.0]]);
  for(const s of [-1,1])for(let i=0;i<4;i++)L.strich('oben','#0b0d0f',.03,[[-1.72+i*.09,s*.68],[-1.72+i*.09,s*.88]]);
  L.flaeche('seiten','#0b0d0f',[[-1.0,.44],[-.78,.42],[-.45,.28],[1.1,.24],[1.1,0],[-1.05,0]]);L.flaeche('seiten','#0b0d0f',[[1.95,.36],[2.65,.42],[2.65,0],[1.95,0]]);
- L.flaeche('seiten','#f4f6f8',[[.42,.335],[1.12,.355],[1.12,.255],[.46,.235]]);L.text('seiten','HYPERCAR',.78,.295,.07,'#101a30');L.text('seiten','65',.95,.52,.20,'#f4f6f8',{rand:[['#0a1a50',.03]]});
+ L.flaeche('seiten','#f4f6f8',[[.42,.335],[1.12,.355],[1.12,.255],[.46,.235]]);L.text('seiten','GT41',.78,.295,.085,'#101a30');L.text('seiten','65',.95,.52,.20,'#f4f6f8',{rand:[['#0a1a50',.03]]});
  for(const z of Z)L.kreis('seiten','#07080a',z,.35,.42);
  // Scheinwerfer: Punkte wie auf den Fotos, orange Blinker
  L.flaeche('vorn','#0b0d0f',[[-.62,.36],[.62,.36],[.72,.0],[-.72,.0]]);
@@ -385,39 +420,39 @@ function gt3(name){const o=GT[name],Z=o.Z,k={};for(const n of 'bwfdr')k[n]=kurve
  for(const s of [-1,1]){t.platte(o.platte||S,s*.95,.02,[[fz-.06,fy+.05],[fz+.40,fy+.07],[fz+.42,fy-.16],[fz+.10,fy-.20],[fz-.04,fy-.08]]);t.platte(bg,s*.42,.03,[[fz-.42,yd],[fz-.24,fy+.03],[fz-.10,fy+.10],[fz+.16,fy+.09],[fz+.16,fy+.02],[fz-.04,fy+.02],[fz-.12,fy-.04],[fz-.22,yd]]);
   if(o.rot)t.stab(0xe2231a,[s*.95,fy+.055,fz-.06],[s*.95,fy+.075,fz+.40],.012)}
  t.stab(S,[.1,k.r(.3),.3],[.1,k.r(.3)+.26,.34],.005);
- const w=fertig(o.nabe?'GT3rot':'GT3',[geo],L,t,l,[-1,1].flatMap(s=>[[s*.85,Z[0],.342,.32],[s*.855,Z[1],.355,.33]]));w.sitz=[-.36,k.r(s1)-.19,o.sitz];
+ const w=fertig(o.nabe?'GT3rot':'GT3',[geo],L,t,l,[-1,1].flatMap(s=>[[s*.85,Z[0],.342,.32],[s*.855,Z[1],.355,.33]]),{ws:o.ws,Z});w.sitz=[-.36,k.r(s1)-.19,o.sitz];
  return innenraum(w,.74,k.d(s0)-.02,s0+.36,-.36,k.d(s0)-.06,[[[.73,k.d(s0)+.02,s0+.05],[.56,k.r(s1)-.03,s1+.02]]])}
 
 // ---- IndyCar: 5,12 x 1,94 x 1,02 m, Radstand 2,98 bis 3,09 m
-function indycar(o={}){const Z=[-1.50,1.52],P='#f58220',S=0x101215;
+function indycar(o={}){const Z=[-1.50,1.52],nr=o.nr||'7',[P,K]=o.farben||['#f58220','#14171a'],PZ=parseInt(P.slice(1),16),S=0x101215,dunkel=(PZ>>16)*.3+((PZ>>8)&255)*.59+(PZ&255)*.11<120,ZF=dunkel?'#f4f6f8':'#101214';
  const b=kurve([[-2.4,.20],[-1.5,.16],[-.8,.07],[2.1,.10]]),w=kurve([[-2.42,.07],[-2.2,.11],[-1.5,.19],[-.8,.30],[-.2,.37],[.4,.36],[1,.24],[2.1,.12]]),h=kurve([[-2.42,.27],[-2.1,.34],[-1.5,.47],[-.75,.64],[-.3,.68],[.3,.70],[.42,.93],[.6,.97],[.95,.86],[1.5,.66],[2.1,.50]]),
   o2=kurve([[-2.42,.04],[-1.5,.10],[-.6,.20],[.3,.24],[.42,.13],[.6,.11],[2.1,.05]]);
  const rumpf=haut([-2.42,-2.36,...stufen(-2.25,.3,24),.36,.42,.5,...stufen(.6,2.1,14)],z=>{const B=b(z),W=w(z),T=h(z),x=o2(z),m=B+(T-B)*.5,u=Math.min(T-.05,.60);return[[0,B],[W*.8,B],[W,B+(m-B)*.5],[W,m],[Math.max(x,W*.86),Math.min(u,B+(T-B)*.78)],[x*1.05,T-.04],[x*.6,T-.008],[0,T]]});
  const kx=kurve([[-.62,.80],[-.45,.90],[.3,.92],[.9,.80],[1.7,.42]]),kh=kurve([[-.62,.42],[-.45,.50],[.3,.52],[.9,.43],[1.7,.27]]);
  const kasten=s=>haut([-.62,-.58,...stufen(-.5,1.7,16)],z=>{const X=kx(z),T=kh(z);const q=[[.2,.09],[X*.86,.09],[X*.95,.2],[X,T*.72],[X*.96,T*.93],[X*.85,T],[.25,T+.05],[.2,.3]];return s>0?q:q.map(([x,y])=>[-x,y]).reverse()},false);
- const L=new Lack(340);L.grund(P);
- L.flaeche('seiten','#14171a',[[-.2,.0],[-.1,.30],[.35,.20],[.8,.40],[1.0,.80],[1.25,1.35],[2.65,1.35],[2.65,0]]);L.flaeche('seiten',P,[[.55,1.35],[.62,.62],[1.05,.55],[2.1,.50],[2.1,1.35]]);L.flaeche('seiten','#14171a',[[-.7,.30],[.4,.14],[1.7,.14],[1.7,0],[-.7,0]]);
- L.flaeche('seiten','#14171a',[[-2.2,.24],[-1.0,.34],[-.75,.0],[-2.2,0]]);
- L.flaeche('oben','#14171a',[[1.0,-1.05],[1.35,-.3],[1.35,.3],[1.0,1.05],[2.65,1.05],[2.65,-1.05]]);L.flaeche('oben',P,[[.5,-.2],[2.1,-.12],[2.1,.12],[.5,.2]]);
+ const L=new Lack(o.fein===false?200:340);L.grund(P);
+ L.flaeche('seiten',K,[[-.2,.0],[-.1,.30],[.35,.20],[.8,.40],[1.0,.80],[1.25,1.35],[2.65,1.35],[2.65,0]]);L.flaeche('seiten',P,[[.55,1.35],[.62,.62],[1.05,.55],[2.1,.50],[2.1,1.35]]);L.flaeche('seiten',K,[[-.7,.30],[.4,.14],[1.7,.14],[1.7,0],[-.7,0]]);
+ L.flaeche('seiten',K,[[-2.2,.24],[-1.0,.34],[-.75,.0],[-2.2,0]]);
+ L.flaeche('oben',K,[[1.0,-1.05],[1.35,-.3],[1.35,.3],[1.0,1.05],[2.65,1.05],[2.65,-1.05]]);L.flaeche('oben',P,[[.5,-.2],[2.1,-.12],[2.1,.12],[.5,.2]]);
  L.flaeche('oben','#0c0e10',[[-.62,-.10],[-.5,-.2],[.32,-.22],[.32,.22],[-.5,.2],[-.62,.10]]);
- L.text('oben','7',-1.35,0,.30,'#101214',{dreh:90});L.text('seiten','SPEEDWAY',.10,.42,.13,'#101214',{schraeg:.15});L.text('seiten','7',.80,.76,.17,'#101214',{schraeg:.15});
+ L.text('oben',nr,-1.35,0,nr.length>1?.17:.30,ZF,{dreh:90});L.text('seiten','SPEEDWAY',.10,.42,.13,ZF,{schraeg:.15});L.text('seiten',nr,.80,.76,.17,ZF,{schraeg:.15});
  for(const s of [-1,1]){L.flaeche('oben','#101214',[[-.1,s*.62],[.35,s*.60],[.35,s*.80],[-.1,s*.82]]);L.flaeche('vorn','#0a0b0d',[[s*.36,.40],[s*.80,.40],[s*.80,.14],[s*.36,.14]])}
  const t=new Teile();
  t.kiste(S,-.88,.88,.04,.075,-.75,1.75).kiste(S,-.32,.32,.10,.42,1.9,2.22).kiste(0x0a0b0d,-.09,.09,.80,.90,.40,.42);
  // Frontflügel: Hauptblatt, zwei Klappen je Seite, Endplatten
  t.kiste(S,-.93,.93,.09,.115,-2.52,-2.20);
- for(const s of [-1,1]){const m=s*.60;t.kiste(0xf58220,m-.34,m+.34,.15,.17,-2.36,-2.10,.28).kiste(S,m-.34,m+.34,.21,.225,-2.20,-1.98,.42).kiste(s*0+0xf58220,s*.945-.012,s*.945+.012,.07,.27,-2.55,-1.98).stab(S,[s*.10,.13,-2.35],[s*.08,.28,-2.2],.03);
+ for(const s of [-1,1]){const m=s*.60;t.kiste(PZ,m-.34,m+.34,.15,.17,-2.36,-2.10,.28).kiste(S,m-.34,m+.34,.21,.225,-2.20,-1.98,.42).kiste(PZ,s*.945-.012,s*.945+.012,.07,.27,-2.55,-1.98).stab(S,[s*.10,.13,-2.35],[s*.08,.28,-2.2],.03);
   // Querlenker
   for(const [z,y,x] of [[-1.72,.40,.16],[-1.28,.42,.2],[-1.70,.2,.14],[-1.25,.18,.2]])t.stab(S,[s*x,y,z],[s*.72,y>.3?.43:.22,Z[0]],.016);
   for(const [z,y,x] of [[1.25,.36,.2],[1.85,.40,.12],[1.25,.16,.25],[1.85,.18,.15]])t.stab(S,[s*x,y,z],[s*.68,y>.3?.45:.22,Z[1]],.018);
   // Heckflügel mit Endplatten
   t.platte(S,s*.50,.02,[[1.98,.62],[2.02,.98],[2.5,1.0],[2.52,.60],[2.3,.52]]).kiste(S,s*.45-.012,s*.45+.012,.72,.80,-.42,-.30).kiste(S,s*.41-.05,s*.41+.05,.74,.82,-.44,-.42);}
- t.kiste(S,-.50,.50,.80,.825,2.05,2.32,-.12).kiste(0xf58220,-.50,.50,.90,.92,2.28,2.48,-.45).kiste(S,-.02,.02,.42,.8,2.08,2.24);
+ t.kiste(S,-.50,.50,.80,.825,2.05,2.32,-.12).kiste(PZ,-.50,.50,.90,.92,2.28,2.48,-.45).kiste(S,-.02,.02,.42,.8,2.08,2.24);
  // Kopfschutz: Rahmen, Scheibe, Helm
  const bg=new THREE.TorusGeometry(.30,.022,6,18,Math.PI);bg.scale(1,.75,1);bg.translate(0,.735,-.06);t.geo(bg,S);t.stab(S,[0,.63,-.60],[0,.955,-.06],.012);for(const s of [-1,1])t.stab(S,[s*.30,.73,-.06],[0,.63,-.62],.018).stab(S,[s*.30,.73,-.06],[s*.24,.74,.42],.022);
- const helm=new THREE.SphereGeometry(.135,12,10);helm.translate(0,.80,.25);t.geo(helm,0xf2f2ee);t.kiste(0x101215,-.10,.10,.785,.835,.105,.14).kiste(S,-.03,.03,.97,1.03,.5,.62);
+ const helm=new THREE.SphereGeometry(.135,12,10);helm.translate(0,.80,.25);t.geo(helm,nr==='7'?0xf2f2ee:PZ);t.kiste(0x101215,-.10,.10,.785,.835,.105,.14).kiste(S,-.03,.03,.97,1.03,.5,.62);
  const sch=kurve([[-.62,.05],[-.35,.20],[-.06,.29]]),hh=kurve([[-.62,.645],[-.35,.80],[-.06,.95]]);
  const sg=haut(stufen(-.62,-.06,6),z=>[[0,.62],[sch(z),.66],[sch(z)*.95,(hh(z)+.68)/2],[sch(z)*.6,hh(z)-.02],[0,hh(z)]]);
- const wg=fertig('IndyCar',[rumpf,kasten(1),kasten(-1)],L,t,null,[-1,1].flatMap(s=>[[s*.825,Z[0],.33,.27],[s*.79,Z[1],.35,.37]]));
+ const wg=fertig(nr==='7'?'IndyCar':'IndyGrau',[rumpf,kasten(1),kasten(-1)],L,t,null,[-1,1].flatMap(s=>[[s*.825,Z[0],.33,.27],[s*.79,Z[1],.35,.37]]),{farbe:PZ});
  wg.scheibe=new THREE.Mesh(sg,glas());wg.add(wg.scheibe);return wg}
 return {umgebung,nascar,hypercar,indycar,gt3,GT3:Object.keys(GT),proto,PROTO:Object.keys(PROTO),linear}})();
