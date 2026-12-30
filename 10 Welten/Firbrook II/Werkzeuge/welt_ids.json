@@ -242,6 +242,7 @@
 "F2-A|spargelstraße 7": "F2-A-00123",
 "F2-A|speicherplatz 1": "F2-A-00214",
 "F2-A|speicherufer 201": "F2-A-00208",
+"F2-A|speicherufer 6": "F2-A-00246",
 "F2-A|steinarplatz 1": "F2-A-00050",
 "F2-A|steinarplatz 2": "F2-A-00157",
 "F2-A|steinarplatz 3": "F2-A-00167",
@@ -3180,7 +3181,7 @@
 },
 "stand": "2026-12-30",
 "zaehler": {
-"F2-A": 245,
+"F2-A": 246,
 "F2-AC": 40,
 "F2-B": 53,
 "F2-BT": 122,

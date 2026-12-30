@@ -203,7 +203,7 @@ Gottfried Faber bemalt die Kugeln seines Sohnes. Voss legt Davies die Leseliste 
 
 **Blair Lindsay (31), Malerin** — Atelier im obersten Geschoss eines Speichers, malt die Dächer der Neustadt vom Kranbalken aus. Verkauft nur im Advent, dann aber alles, und lebt den Rest des Jahres davon. Im Advent mit einem Stand auf dem Weihnachtsmarkt. Befreundet mit Seraphina Hudson, die ein paar Häuser weiter unter dem Dach wohnt.
 
-**Seraphina Hudson (30), Notärztin am Klinikum Firbrook** — Fachärztin für Anästhesie, wohnt seit Anfang 2026 in der Dachwohnung eines alten Speichers und lacht angeblich nie; alles Weitere im [[Vollprofil_Seraphina_Hudson II|Vollprofil]].
+**Seraphina Hudson (30), Notärztin am Klinikum Firbrook** — Fachärztin für Anästhesie, wohnt seit Anfang 2026 am Speicherufer 6 in der Dachwohnung eines alten Speichers und lacht angeblich nie; alles Weitere im [[Vollprofil_Seraphina_Hudson II|Vollprofil]].
 
 **Antoine Avril (36), Galerie am Speicherufer** — hat den unteren Speicher, in dem früher Korn lag, zur Galerie gemacht, nachmittags offen. Stellt Lindsay aus und Fotografien von Griffiths und schwört, dass es manchmal noch nach Korn riecht.
 
@@ -215,7 +215,7 @@ Gottfried Faber bemalt die Kugeln seines Sohnes. Voss legt Davies die Leseliste 
 
 **Tim Buktu (27), Reiseschriftsteller** — wohnt im Dachgeschoss eines Speichers und schreibt Bücher über ferne Länder, war aber seit drei Jahren nicht mehr aus dem Tal heraus. Sagt, die Neustadt sei der weiteste Ort, an dem er je gewesen sei.
 
-**Gilbert Bouchard (68), Bewohner** — wohnt im Erdgeschoss seines Speicherhauses, an dessen Wand die Hochwassermarke von 1927 eingeschlagen ist. Misst bei jedem Hochwasser selbst nach und schreibt den Stand mit Kreide darunter; bisher lag er immer darunter, und er ist ein bisschen enttäuscht. Die Dachwohnung hat er seit Anfang 2026 an Seraphina Hudson vermietet ([[Vollprofil_Seraphina_Hudson II#VI · Wohnen|Vollprofil, Kapitel VI]]).
+**Gilbert Bouchard (68), Bewohner** — wohnt im Erdgeschoss seines Speicherhauses, Speicherufer 6, an dessen Wand die Hochwassermarke von 1927 eingeschlagen ist. Misst bei jedem Hochwasser selbst nach und schreibt den Stand mit Kreide darunter; bisher lag er immer darunter, und er ist ein bisschen enttäuscht. Die Dachwohnung hat er seit Anfang 2026 an Seraphina Hudson vermietet ([[Vollprofil_Seraphina_Hudson II#VI · Wohnen|Vollprofil, Kapitel VI]]).
 
 **Doris Sherwood (79), Bewohnerin** — Tochter des letzten Kornwiegers am Speicherufer, wohnt im Haus, in dem ihr Vater die Säcke wog. Füttert jeden Morgen die Enten am Kanal, obwohl Owen sie bittet, es zu lassen.
 

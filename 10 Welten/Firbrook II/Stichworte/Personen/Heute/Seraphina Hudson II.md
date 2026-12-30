@@ -9,9 +9,9 @@ viertel: ["[[Neustadt II|Neustadt]]"]
 organisation: []
 rolle: "Notärztin am Klinikum Firbrook; Am Speicherufer"
 geburtstag: 1996-02-29
-ort: ["[[Neustadt II|Neustadt]]"]
+ort: ["Speicherufer 6"]
 ort_art: "Wohnung"
-wohnort: ["[[Neustadt II|Neustadt]]"]
+wohnort: ["Speicherufer 6"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt", "Vollprofil_Fiora_Lozano", "Vollprofil_Seraphina_Hudson"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 30 Jahre · Notärztin am Klinikum Firbrook · Am Speicherufer · Neustadt
 
 ## Stichworte
-- Fachärztin für Anästhesie, wohnt seit Anfang 2026 in der Dachwohnung eines alten Speichers und lacht angeblich nie; alles Weitere im [[Vollprofil_Seraphina_Hudson II|Vollprofil]]
+- Fachärztin für Anästhesie, wohnt seit Anfang 2026 am Speicherufer 6 in der Dachwohnung eines alten Speichers und lacht angeblich nie; alles Weitere im [[Vollprofil_Seraphina_Hudson II|Vollprofil]]
 - ([[Vollprofil_Seraphina_Hudson II|Vollprofil]]) trifft sie regelmäßig, und immer zufällig, in der [[Viertelband_Neustadt II#Salzstraße|Säumerstube]]
 - Fiora redet, Seraphina hört mit ernstem Gesicht zu und sagt dann einen Satz, über den Fiora noch in der Regionalbahn lacht
 - Dass die eine Rennen fährt und die andere am Ring im Medical Car sitzt, kam erst beim dritten Mal heraus
