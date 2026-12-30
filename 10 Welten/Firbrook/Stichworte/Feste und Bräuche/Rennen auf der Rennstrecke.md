@@ -111,5 +111,5 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
   - [[Vollprofil_Simon_Bartel#IX · Auftreten nach außen]]
   - [[Vollprofil_Simon_Bartel#XIV · Typischer Alltag]]
 - [[Wochenraster_Firbrook]]
-  - [[Wochenraster_Firbrook#Di 29.12.2026]]
   - [[Wochenraster_Firbrook#Do 31.12.2026]]
+  - [[Wochenraster_Firbrook#Di 05.01.2027]]
