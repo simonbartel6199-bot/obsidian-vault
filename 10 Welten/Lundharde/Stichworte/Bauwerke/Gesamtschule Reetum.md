@@ -22,10 +22,10 @@ Baujahr: 1970er Jahre · Stil: Klinkerbau der Nachkriegsmoderne · Standort: Nor
 ## Stichworte
 - Die einzige weiterführende Schule zwischen Reetum und Nesborg — rund 900 Schüler aus dem ganzen Kreis
 - Der Bau: Drei Riegel um einen Pausenhof, zweigeschossig, Flachdach
-- Die Räume: Morgens kommen die Busse aus Langby, Frederikskoog, Holtum und den Höfen, dazu die Bahn aus Sandhörn und Nesborg
+- Die Räume: Morgens kommen die Busse aus Frederikskoog, Holtum und den Höfen, dazu die Bahn aus Langby, Sandhörn und Nesborg
 
 ## Verbunden mit
-- [[Nordhörn]] · [[Schulstraße]] · [[Reetum]] · [[Nesborg]] · [[Langby]] · [[Frederikskoog]] · [[Holtum]] · [[Sandhörn]]
+- [[Nordhörn]] · [[Schulstraße]] · [[Reetum]] · [[Nesborg]] · [[Frederikskoog]] · [[Holtum]] · [[Langby]] · [[Sandhörn]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-28 · Gesamtschule Reetum · B]]

@@ -247,4 +247,3 @@ Wer in Osterlund lebt, fährt selten nach Reetum. **Wer in Sandhörn wohnt, war 
 - **Im Jahr darauf** wurde abgesagt, weil **Landrätin und Nesborger Bürgermeisterin sich nicht einigen konnten, wer wen zuerst begrüßt.**
 - **Zuletzt** hat **Sierk** für die Sicherheitsplanung ein Formular verschickt, das **per Fax zurückkommen sollte**. Das war 2024. **Es ist bis heute nicht beantwortet.**
 
-### Und deshalb funktioniert er

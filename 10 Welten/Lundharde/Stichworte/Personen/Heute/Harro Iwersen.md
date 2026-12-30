@@ -5,11 +5,11 @@ id: LU-P-00031
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00031"]
 alter: 55
-viertel: ["[[Langby]]"]
+viertel: []
 organisation: []
 rolle: "Gerätewart"
 ort: ["[[Langby]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Langby", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-55 Jahre · Gerätewart · Langby
+55 Jahre · Gerätewart
 
 ## Stichworte
+- seit 2006 dabei, länger als Wehrführer und Stellvertreterin
 
 ## Verbunden mit
-- [[Langby]]
+- 
 
 ## Fundstellen
 - [[Dorfbuch_Langby#Die Wehr]]

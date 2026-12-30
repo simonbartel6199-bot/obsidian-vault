@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Lange Straße — Ost-West, die Hauptstraße durchs Innendorf
+Lange Straße — Hauptstraße von West nach Ost, 2,2 km
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Langby]] · [[Schifferkirche Langby]] · [[Adventsmarkt]] · [[Erntefest]] · [[Kirchweih (Langby)]] · [[Dorfverein Langby]]
+- [[Langby]] · [[Schifferkirche Langby]] · [[Kirchweih (Langby)]] · [[Dorfverein Langby]]
 
 ## Fundstellen
 - [[Dorfbuch_Langby#Die Straßen]]

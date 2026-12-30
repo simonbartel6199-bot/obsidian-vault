@@ -194,7 +194,3 @@ Dreizehn Fahrzeuge, verteilt über sechs Standorte.
 **Michaela Klein (35), Bakendorp.** Groß, sehnig, wettergegerbtes Gesicht. Verheiratet mit einem der Seenotretter — die beiden sehen sich trotzdem selten, weil sie nie gleichzeitig Dienst haben.
 
 **Robert Wolf (52), Bakendorp.** Schwer, grauer Vollbart, humpelt leicht seit einem alten Bootsunfall. Verwitwet. War Fischer, kennt die Strömungen um die Insel besser als jeder Seekartenherausgeber.
-
----
-
-## Kapitel abgeschlossen

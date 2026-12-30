@@ -51,7 +51,7 @@ Grundschulen, weiterführende Schulen, Berufsschule und alles drumherum — krei
 
 **Die einzige Oberstufe des Kreises.** Klinkerbau der Siebziger, Nordhörn, rund 900 Schüler. Führt von Klasse fünf bis zum Abitur — kein inklusives Konzept.
 
-**Einzugsgebiet:** ganz Reetum, dazu Busse aus Langby, Frederikskoog, Holtum und Osterlund, die Fähre aus Bakendorp. Faktisch das gemeinsame weiterführende Bildungsziel für den halben Kreis.
+**Einzugsgebiet:** ganz Reetum, dazu die Bahn aus Langby und Sandhörn, Busse aus Frederikskoog, Holtum und Osterlund, die Fähre aus Bakendorp. Faktisch das gemeinsame weiterführende Bildungsziel für den halben Kreis.
 
 **Schulleiterin:** Angela Jensen (56).
 
@@ -139,7 +139,7 @@ Bis Klasse zehn, im selben Gebäudekomplex wie die Grundschule des Orts — ein 
 
 | Herkunft | Ziel | Verkehrsmittel |
 |---|---|---|
-| Langby, Frederikskoog, Holtum | Reetum (Gesamtschule) | Zusatzfahrten der Regiobusse |
+| Frederikskoog, Holtum, Osterlund | Reetum (Gesamtschule) | Zusatzfahrten der Regiobusse |
 | Östliche Geest | Osterlund (Grundschule) | Zusatzfahrten der Regiobusse |
 | Langby | Reetum | Regionalbahn — dieselbe, die die Pendler nutzen |
 | Sandhörn | Reetum | Regionalbahn |
@@ -150,9 +150,3 @@ Bis Klasse zehn, im selben Gebäudekomplex wie die Grundschule des Orts — ein 
 **Der längste tägliche Schulweg** dürfte einem Kind aus Bakendorp gehören, das zur Gesamtschule nach Reetum will: Fähre nach Norderhavn, von dort weiter — ein Weg, der bei schlechtem Wetter oder Fährausfall den ganzen Schultag infrage stellt.
 
 **Die Domschule bleibt trotz ihrer geringen Größe bestehen**, genau wegen dieses Musters — die Alternative wäre für die Halbinselkinder ein täglicher Weg über die Brücken schon im Grundschulalter.
-
----
-
-## Fertig
-
-Das Schulsystem der Lundharde ist vollständig — Überblick, alle acht Grundschulen, die weiterführenden Schulen, die Berufsschule, Sonderpädagogik und Inklusion, Musikschule/VHS/Domsingschule und die Schulwege.

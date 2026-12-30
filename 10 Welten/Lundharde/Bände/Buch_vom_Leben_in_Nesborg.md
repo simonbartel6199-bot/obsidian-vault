@@ -5,7 +5,7 @@ dokumentart: kanon
 
 Ausgelagertes Buch zum *Stadtbuch Nesborg* — die gelbe Hälfte des Doppelkapitels. Es steht neben der *Gesellschaftsstruktur Nesborgs* und beantwortet dieselbe Frage von der anderen Seite: nicht wer wo wohnt, sondern **wohin die Leute gehen**.
 
-> **Nach dem Leitfaden für Stadtleben:** Keine Ortsbeschreibungen — die liefert der Gebäudeführer. Hier zählt die soziale Funktion: wer geht hin, warum, seit wann.
+> **Zuschnitt:** Keine Ortsbeschreibungen — die liefert der Gebäudeführer. Hier zählt die soziale Funktion: wer geht hin, warum, seit wann.
 > Drei bis sechs Treffpunkte je Viertel, gemischt aus alteingesessenen und neueren Orten. Wiederkehrende Ereignisse werden nur verwiesen, nicht dupliziert.
 
 ---

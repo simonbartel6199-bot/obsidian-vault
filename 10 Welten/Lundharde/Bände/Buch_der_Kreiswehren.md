@@ -112,7 +112,7 @@ Bernd-Christian de Jong (54), Grachtenhaus am Markt, repariert jedes Fahrrad im 
 
 ### Qualifikationen nach FwDV 2
 
-**Ziel: 20 benannte Personen der Wehr.** Sonderzug nur, wo der Beruf es hergibt.
+Sonderzug nur, wo der Beruf es hergibt.
 
 | Name | Rolle | Truppqualifikation | AGT | Maschinist | Sonstiges | Sonderzug |
 |---|---|---|---|---|---|---|
@@ -229,16 +229,14 @@ Sechs Stück, **parallel verlastet** — die Wasserversorgung ist damit unabhän
 
 ### Erweiterter Kern
 
-**Ziel: 15 benannte Personen der Wehr — fünf neu.**
-
 Hans-Jürgen Petersen-Nommensen (56), Tischlerei im Innendorf, baut jeden Sarg selbst · Marie-Luise Cordes (44), Kaufmannsladen an der Langen Straße, kennt jeden Kredit im Kopf · Jan-Ole Struck (28), Elektriker, jüngster im erweiterten Kern · Ann-Kathrin Voss-Paulsen (37), Krankenpflegerin, pendelt nach Reetum · Peter-Ove Dircks (49), Landwirt im Außendorf, bringt seinen Trecker mit
 
 ### Qualifikationen nach FwDV 2
 
 | Name | Rolle | Truppqualifikation | AGT | Maschinist | Sonstiges | Sonderzug |
 |---|---|---|---|---|---|---|
-| Sievert Rathje (44) | Wehrführer | Truppführer | ja | ja | Wehrführer | TH-Zug |
-| Swantje Delfs (36) | Stellvertreterin | Truppführer | ja | — | | |
+| Uwe-Heinz Rathje (44) | Wehrführer | Truppführer | ja | ja | Wehrführer | TH-Zug |
+| Sandra Delfs (36) | Stellvertreterin | Truppführer | ja | — | | |
 | Harro Iwersen (55) | Gerätewart | Truppführer | ja | ja | Gerätewart | |
 | Rainer Voigt (44) | | Truppführer | ja | ja | | TH-Zug |
 | Marga Rine (36) | | Truppführer | ja | — | | |
@@ -325,8 +323,6 @@ Hans-Jürgen Petersen-Nommensen (56), Tischlerei im Innendorf, baut jeden Sarg s
 
 ### Erweiterter Kern
 
-**Ziel: 15 benannte Personen der Wehr — sechs neu.**
-
 Hanne-Marie Petersen-Cordes (39), Fischverarbeitung im Hafenviertel, spült Netze im Schlaf sauber · Karsten-Otto Fock (52), Bootsbauer, flickt auch fremde Kähne · Karin-Marie Andresen (31), Erzieherin, bringt jedes Jahr eine Klasse zum Gerätehaus · Sven-Jürgen Matzen (46), Deichvogt, kennt jede schwache Stelle · Renate Hoyer (58), Rentnerin, war Krankenschwester, macht Erste-Hilfe-Kurse · Klaus Duncker (35), Zimmermann, baut jedes Jahr die Standbühne fürs Dorffest
 
 ### Qualifikationen nach FwDV 2
@@ -409,8 +405,6 @@ Hanne-Marie Petersen-Cordes (39), Fischverarbeitung im Hafenviertel, spült Netz
 **Hartmut Cordts (59), Fährbetrieb. Seit 2005 dabei, 21 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Breit, schwer, tiefe Stimme. Verheiratet. Macht die Leinen am Anleger fest — **und ist damit immer am Hafen.**
 
 ### Erweiterter Kern
-
-**Ziel: 15 benannte Personen der Wehr — sechs neu.**
 
 Kirsten-Christa Petersen-Ahlfsen (44), arbeitet in der Pension, kennt jeden Gast beim Namen · Jens-Ove Andersen (37), Fischer, fährt seit der Jugend mit · Eva-Kathrin Brandt-Sörensen (29), Kellnerin im Fährcafé, lacht viel · Karl-Peter Lorenzen-Carstensen (52), Zimmermann, baute die neue Bootsbrücke mit · Marie-Ann Reimers-Clausen (33), Krankenschwester, pendelt zum Festland · Bernd Struve (58), Ruheständler, war Deichgräf, kennt jede Flut
 
@@ -548,8 +542,6 @@ Kirsten-Christa Petersen-Ahlfsen (44), arbeitet in der Pension, kennt jeden Gast
 
 ### Erweiterter Kern
 
-**Ziel: 15 benannte Personen der Wehr — fünf neu.**
-
 Lisa-Elke Petersen-Asmussen (46), Hof am Waldrand, hält Bienen nebenbei · Karsten Ohl (39), Selbstständiger Schreiner, Werkstatt am Haus · Anke-Marie Rohde (52), Reitstall im Süden, kennt jeden Sandweg zu Pferd · Frerk Duncker (31), Forstarbeiter bei Warnke, jüngster im erweiterten Kern · Beke Timmermann (58), Ruheständlerin, war Dorfhebamme für die ganze Streusiedlung
 
 ### Qualifikationen nach FwDV 2
@@ -632,8 +624,6 @@ Lisa-Elke Petersen-Asmussen (46), Hof am Waldrand, hält Bienen nebenbei · Kars
 **Volker Meins (55), Schmied. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Untersetzt, kahl, Brandnarben an den Unterarmen. Verheiratet. Beschlägt Pferde und repariert Landmaschinen im Ring.
 
 ### Erweiterter Kern
-
-**Ziel: 15 benannte Personen der Wehr — sieben neu.**
 
 Wendel Harms (49), Hof im Ring, hält Milchvieh · Hanne-Kathrin Sievers (36), Käserei, verkauft ab Hof · Jan-Hauke Timmen (24), Neffe von Andreas Timmen, hilft auf dem Hof mit · Sina Ewers (41), Dorfschule, unterrichtet die Kleinsten · Kord Meins (52), Bruder von Volker Meins, arbeitet mit ihm in der Schmiede · Britta-Lene Hachmann (33), Hofnachfolgerin, hält Bienenvölker · Onno Deters (58), Ruheständler, war Melker, kennt jede Kuh im Ring beim Namen
 

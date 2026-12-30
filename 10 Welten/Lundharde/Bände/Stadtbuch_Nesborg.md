@@ -706,10 +706,3 @@ Ausgelagert in **[[Politisches_Netz_der_Lundharde|Politisches Netz der Lundharde
 **Moritz Bernstein (43)** und Wittrock: zwei Bürgermeister, zwei Kalender, zwei Bevölkerungen. Man sieht sich bei Kreisterminen und bei der Querfahrt — keine Feindschaft, aber auch keine Zusammenarbeit über das Nötige hinaus.
 
 *Alle Achsen mit Notation in* **[[Politisches_Netz_der_Lundharde|Politisches Netz der Lundharde]]**.
-
-
----
-
-## Merkposten
-
-*(alles hier Genannte ist inzwischen erledigt — Ruderclub Nesborg steht im Vereinsbuch, die Solequellen sind im Kurpark unter dem Brunnenhaus verortet, der Dom St. Petri ist mit voller Architektur und Ausstattung im Gebäudeführer und im eigenen Häuserbuch dokumentiert)*

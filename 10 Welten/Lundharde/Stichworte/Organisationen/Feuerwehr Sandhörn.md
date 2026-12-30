@@ -17,7 +17,7 @@ Zwei Fahrzeuge — und der Ort ohne nahen Nachbarn mit Wehr
 ## Stichworte
 - Standort: Gerätehaus an der Dorfstraße, zwischen zwei Gassen eingepasst, zwei Tore zur Fahrbahn
 - Harter Kern: Ernst Fall (56), Netzmacher
-- Erweiterter Kern: Ziel: 15 benannte Personen der Wehr — sechs neu
+- Erweiterter Kern: Hanne-Marie Petersen-Cordes (39), Fischverarbeitung im Hafenviertel, spült Netze im Schlaf sauber · Karsten-Otto Fock (52), Bootsbauer, flickt auch fremde Kähne · Karin-Marie Andresen (31), Erzieherin, bringt jedes Jahr eine Klasse zum Gerätehaus · …
 - Rettungsdienst am Ort: RTW (WAS 500 Typ C, 5 t)
 
 ## Verbunden mit

@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-18 Gassen, Nord-Süd, von der Langen Straße abgehend, von West nach Ost durchnummeriert: 1. Gasse bis 18. Gasse
+Bahnhofsgasse — die 13. in der Zählung
 
 ## Stichworte
 

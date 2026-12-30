@@ -18,7 +18,7 @@ Die stärkste Wehr des Kreises nach den Städten
 - Standort: Gerätehaus im Süden an der Ostergracht, drei Tore, Ausfahrt auf die Ringstraße
 - Harter Kern: Pieter de Vries (52), Schuhmanufaktur
 - Erweiterter Kern: Acht namentlich erfasst — der Rest bleibt Zahl
-- Qualifikationen nach FwDV 2: Ziel: 20 benannte Personen der Wehr
+- Qualifikationen nach FwDV 2: Sonderzug nur, wo der Beruf es hergibt
 - Abrollbehälter: Sieben Stück, alle für das WLF 3/65-1
 - Rollcontainer auf dem GW-L 1: Sechs Stück, parallel verlastet — die Wasserversorgung ist damit unabhängig vom Wechsellader verfügbar
 - Warum diese Zusammenstellung: Wenn es an der Lehne brennt, fährt das WLF mit dem AB Waldbrand und der GW-L 1 mit Wasserförderung und Schlauch gleichzeitig hinaus

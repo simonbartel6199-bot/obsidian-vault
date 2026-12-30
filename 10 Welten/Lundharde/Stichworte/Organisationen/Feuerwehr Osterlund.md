@@ -18,7 +18,7 @@ Der abgelegenste Ort des Kreises — und Standort des CBRN-Erkundungswagens
 - Standort: Das Gerätehaus sitzt in einem der vierzehn Hallenhäuser, mit dem großen Dielentor zum Dorfplatz
 - Stärke: Bei 180 Einwohnern ein sehr hoher Anteil
 - Harter Kern: Andreas Timmen (49), Landwirt
-- Erweiterter Kern: Ziel: 15 benannte Personen der Wehr — sieben neu
+- Erweiterter Kern: Wendel Harms (49), Hof im Ring, hält Milchvieh · Hanne-Kathrin Sievers (36), Käserei, verkauft ab Hof · Jan-Hauke Timmen (24), Neffe von Andreas Timmen, hilft auf dem Hof mit · Sina Ewers (41), Dorfschule, unterrichtet die Kleinsten · Kord Meins …
 - Zum Erkunder: Ein Teil der Aktiven hat die CBRN-Ausbildung, und der Erkunder braucht davon zwei
 - Rettungsdienst am Ort: Keiner
 

@@ -17,7 +17,7 @@ Noch dunkel über dem Becken, nur die Positionslichter der vier Kutter brennen, 
 
 Die Autofähre nach Sandhörn ist halb voll, meistens Pendler. Zwischen ihnen drei Kinder mit Ranzen, die niemand extra begleiten muss — die Überfahrt ist Routine, so viel Routine, dass die Kleinste mit dem Rücken zum Wasser sitzt und ein Buch liest. An Land wartet schon die Sundschule. Iris Alberts steht wie jeden Morgen an der Tür und zählt mit, ohne dass es wie Zählen aussieht.
 
-Zur gleichen Zeit, drei Kilometer vor Reetum, hält ein Regiobus in Langby. Die Schifferschule hat gerade erst angefangen, aber wer über Klasse vier hinaus ist, sitzt schon im Bus nach Reetum, zur Gesamtschule, zusammen mit den Pendlern, die zur Arbeit fahren. Ursel Volkertsen winkt kurz vom Schulhof aus einem hinterherfahrenden Vater zu — keine besondere Geste, nur eine Gewohnheit.
+Zur gleichen Zeit, knapp vier Kilometer vor Reetum, hält die Regionalbahn in Langby. Die Schifferschule hat gerade erst angefangen, aber wer über Klasse vier hinaus ist, sitzt schon im Zug nach Reetum, zur Gesamtschule, zusammen mit den Pendlern, die zur Arbeit fahren. Ursel Volkertsen winkt kurz vom Schulhof aus einem hinterherfahrenden Vater zu — keine besondere Geste, nur eine Gewohnheit.
 
 ## 9:30 Uhr — Kreistag, Ausschusssitzung
 

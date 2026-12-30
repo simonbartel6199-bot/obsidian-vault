@@ -5,11 +5,11 @@ id: LU-P-00310
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00310"]
 alter: 52
-viertel: ["[[Langby]]"]
+viertel: []
 organisation: []
-rolle: "Kauffrau"
+rolle: "Kauffrau — weiß vor dem Bürgermeister"
 ort: ["[[Langby]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Langby"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,14 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Kauffrau · Langby
+52 Jahre · Kauffrau — weiß vor dem Bürgermeister
 
 ## Stichworte
-- Laden gegenüber der Kirche
-- **Sie weiß vor dem Bürgermeister, was im Ort ansteht.**
+- Thala Matzen (52), Kauffrau — weiß vor dem Bürgermeister, was im Ort ansteht
 
 ## Verbunden mit
-- [[Langby]]
+- 
 
 ## Fundstellen
-- [[Dorfbuch_Langby#An der Langen Straße]]
+- [[Dorfbuch_Langby#Läden an der Langen Straße]]

@@ -19,7 +19,7 @@ Die Inselwehr
 - Stärke: Zwei der neun hauptamtlichen Seenotretter sind Mitglied, aber nicht im harten Kern: Wer Wache hat, ist an Bord und fällt aus
 - Führung: Ede Sievertsen (52), Wehrführer
 - Harter Kern: Beate Lembke (43), Küstenpflege
-- Erweiterter Kern: Ziel: 15 benannte Personen der Wehr — sechs neu
+- Erweiterter Kern: Kirsten-Christa Petersen-Ahlfsen (44), arbeitet in der Pension, kennt jeden Gast beim Namen · Jens-Ove Andersen (37), Fischer, fährt seit der Jugend mit · Eva-Kathrin Brandt-Sörensen (29), Kellnerin im Fährcafé, lacht viel · Karl-Peter …
 - Die DGzRS-Station Bakendorp: Keine Feuerwehr und kein Rettungsdienst
 - Die Besatzung: Neun Rettungsmänner in der Stammbesatzung, jeweils vier auf Wache
 - Schnittstelle zum Rettungsdienst: Wenn der Hubschrauber nicht fliegen kann — nachts, bei Nebel, bei Sturm —, bringt der Kreuzer Patienten von Bakenoog aufs Festland

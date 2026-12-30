@@ -708,11 +708,3 @@ Windrichtung fließt immer in die Festlegung der Grenzen ein. Rauchen, Essen und
 | **Führungsgruppe** | 13-köpfige Führungsgruppe ([[Buch_der_Kreiswehren\|Buch der Kreiswehren]], Kap. 13) | koordiniert mehrere Verbände / größere Lagen |
 | **Kreis** | Kreisbrandmeister Sierk mit Führungsstab S1–S6 ([[Buch_der_Kreiswehren\|Buch der Kreiswehren]], Kap. 10) | Großschadenlagen, Katastrophenfall, gesamter Kreis |
 | **Leitstelle** | Integrierte Leitstelle Reetum | alarmiert, disponiert, hält Verbindung zu allen Ebenen |
-
----
-
----
-
-## Fertig
-
-Der Feuerwehrleitfaden der Lundharde ist vollständig — der komplette Ausbildungsweg nach FwDV 2, Führungsvorgang, Führungs- und Alarmstufen, Befehlsketten mit dem kurzen Trupp-Schema und dem formalen DV-100-Schema an einer Stelle, Handlungsketten auf Trupp-Ebene, Kommunikation und Funkdisziplin (inkl. Mayday, Atemschutzüberwachung, Buchstabiertafel und Vorrangstufen) ebenfalls zusammengeführt, das reine Handwerk mit Knoten, Schläuchen, Leitern, festen Maßen und allen Rettungsgeräten aus der FwDV 1, die FwDV 7 Atemschutz vollständig von den Anforderungen an den Geräteträger bis zum Gerätenachweis, das Nötigste zum ABC-Einsatz nach FwDV 500, Begriffsglossar und die Kurzübersicht, wer im Einsatz was führt und trägt.

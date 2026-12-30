@@ -18,7 +18,7 @@ Reetums Vorort — 3,9 km vor der Stadt, an der Bardau und an der Landstraße
 - Standort: Gerätehaus im Außendorf am Ostrand, drei Tore, nahe der Gasse zum Bahnhof
 - Stärke: Die Besonderheit: Ein großer Teil der Aktiven arbeitet in Reetum
 - Harter Kern: Rainer Voigt (44), Landmaschinenmechaniker
-- Erweiterter Kern: Ziel: 15 benannte Personen der Wehr — fünf neu
+- Erweiterter Kern: Hans-Jürgen Petersen-Nommensen (56), Tischlerei im Innendorf, baut jeden Sarg selbst · Marie-Luise Cordes (44), Kaufmannsladen an der Langen Straße, kennt jeden Kredit im Kopf · Jan-Ole Struck (28), Elektriker, jüngster im erweiterten Kern · …
 - Warum diese Zusammenstellung: Der Ort liegt am Fluss im offenen Flachland an der Landstraße — ohne eigene Wasserrettung und ohne Wechsellader
 - Rettungsdienst am Ort: RTW (TIGIS N20 mit Wechselkoffer-System) und First Responder (BMW X3 xDrive20d)
 

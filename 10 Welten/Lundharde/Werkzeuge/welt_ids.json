@@ -27,6 +27,7 @@
 "LU-A|bahnhofsgasse 1": "LU-A-00083",
 "LU-A|bahnhofsgasse 1, promenade 4 und 36": "LU-A-00092",
 "LU-A|bahnhofsgasse 24": "LU-A-00060",
+"LU-A|bahnhofsgasse 27": "LU-A-00136",
 "LU-A|bahnhofsgasse 3": "LU-A-00032",
 "LU-A|bahnhofsvorplatz 1": "LU-A-00068",
 "LU-A|bardauer straße 2": "LU-A-00052",
@@ -659,7 +660,7 @@
 },
 "stand": "2026-12-30",
 "zaehler": {
-"LU-A": 135,
+"LU-A": 136,
 "LU-E": 14,
 "LU-F": 104,
 "LU-G": 34,

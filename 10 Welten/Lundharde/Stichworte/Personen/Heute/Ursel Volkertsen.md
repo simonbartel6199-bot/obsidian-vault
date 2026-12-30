@@ -7,7 +7,7 @@ aliases: ["LU-P-00305"]
 alter: 49
 viertel: []
 organisation: []
-rolle: "Schifferschule"
+rolle: "Schulleiterin"
 ort: ["[[Langby]]"]
 ort_art: "Organisation"
 quelle: ["Dorfbuch_Langby", "Schulsystem_der_Lundharde"]
@@ -18,10 +18,10 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Schifferschule
+49 Jahre · Schulleiterin
 
 ## Stichworte
-- Schulleiterin: Ursel Volkertsen (49)
+- winkt morgens vom Schulhof den vorbeifahrenden Vätern zu
 - Benannt nach der Schifferkirche
 - Bis Klasse vier, danach Bahn nach Reetum
 

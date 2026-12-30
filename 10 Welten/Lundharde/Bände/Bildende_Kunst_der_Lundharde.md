@@ -74,9 +74,3 @@ Kunstverein, Galerien, Ateliers und lokale Künstler, Kunst im öffentlichen Rau
 **Live-Malerei und offene Ateliers** ergänzen die Stände: Wer will, kann Künstlern beim Arbeiten zusehen, mehrere Ateliers im Speicherviertel öffnen für den Tag ihre Türen.
 
 **In beiden Jahrbüchern verankert.**
-
----
-
-## Fertig
-
-Die Bildende Kunst der Lundharde ist vollständig — Überblick, Kunstverein, Galerien, Ateliers und lokale Künstler, Kunst im öffentlichen Raum, und der jährliche Kunstmarkt.

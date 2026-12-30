@@ -101,6 +101,8 @@ for o, b in DOERFER.items():
     for l in T[b].split("\n"):
         if l.startswith("#"): an = l.strip() == "### Die Straßen"; continue
         if not an: continue
+        z = [c.strip() for c in l.strip().strip("|").split("|")] if l.startswith("|") else []  # Straßentabelle „Straße | Lage | Benannt nach“
+        if len(z) >= 3 and re.fullmatch(r"[A-ZÄÖÜ].{2,40}(?:straße|Straße|gasse|weg|damm|platz)", z[0]): str_.setdefault((o, z[0]), []).append((None, "Die Straßen", f"{z[0]} — {z[1]}")); continue
         for m in re.finditer(r"\*\*([A-ZÄÖÜ][^*]{3,40}(?:straße|Straße|gasse))\*\*", l): str_.setdefault((o, m[1]), []).append((None, "Die Straßen", l))
 dop = {n for n, c in collections.Counter(n for _, n in str_).items() if c > 1}
 for (s, n), st in str_.items():

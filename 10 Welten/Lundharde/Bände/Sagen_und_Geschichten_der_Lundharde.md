@@ -96,9 +96,3 @@ Fischer erzählen sich seit jeher vom **Buttkönig** — angeblich der größte 
 **Die Kinder dürfen zusätzlich raten**, wie groß der Buttkönig der alten Legende inzwischen geworden sein müsste — der Gewinner bekommt den „Buttkönig-Wanderpokal", ein schlecht lackierter, ziemlich kleiner Holzfisch, passend zum ganzen Größenwahn der Geschichte.
 
 **Wie ernst wird sie genommen:** Die Legende selbst gar nicht — das ist der Witz. Der Wettbewerb dagegen wird jedes Jahr mit vollem Ernst und großem Vergnügen ausgetragen, nicht zuletzt wegen Wykers verlässlichem Auftritt als selbsternannter Verlierer-Sieger.
-
----
-
-## Fertig
-
-Sieben Legenden, verteilt über Bergland, Wasserschloss, Lundsee, Dom, Vogelwerder und Ostseeküste — jede an ein bestehendes Kanon-Detail geknüpft, keine löst ihr eigenes Rätsel vollständig auf.

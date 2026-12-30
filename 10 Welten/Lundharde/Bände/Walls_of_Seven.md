@@ -152,9 +152,3 @@ Geprobt und aufgenommen wird seitdem in Daniels Garage in Langby. In dieser Phas
 **Frühjahrs- und Herbstkonzert auf Schloßwerder.** Eine alteingesessene Konzertreihe der Familie von Ehrenfeld, zweimal jährlich im Barockgarten des Schlosses. Über Eliana bekommt Walls of Seven dort einen Programmplatz — eigentlich nicht die Zielgruppe der Reihe, aber die Eltern wissen ohnehin nicht ganz genau, was die Band da eigentlich spielt. Ausschließlich Songs aus *Cover Your Blessings*, keine Songs aus *Rise and Fall of Jericho*. Das diesjährige Herbstkonzert (2026) wird kanonisch ihr allererster Auftritt in dieser Reihe.
 
 **Lundharde Live, Nesborg-Arena.** Einmal jährlich (4. Samstag im Juli) tritt Walls of Seven zusammen mit Sturmwacht und Kellerkind zum Abschluss des Festivals auf derselben Bühne auf.
-
----
-
-## Fertig
-
-Das Bandbuch für Walls of Seven ist komplett — Überblick, Sound & Einflüsse, Visuelle Identität, beide Alben, Bandgeschichte und Auftritte.

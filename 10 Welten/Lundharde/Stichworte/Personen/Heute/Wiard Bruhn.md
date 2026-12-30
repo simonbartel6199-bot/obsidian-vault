@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Langby]]"]
 rolle: "Kfz-Meister"
 ort: ["[[Langby]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+quelle: ["Buch_der_Kreiswehren", "Dorfbuch_Langby"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Wiard Bruhn
@@ -18,13 +18,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Kfz-Meister. Seit 2009 dabei, 17 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman · Feuerwehr Langby
+49 Jahre · Kfz-Meister. Seit 2009 dabei, 17 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman · Kfz-Meister — repariert alles · Feuerwehr Langby
 
 ## Stichworte
 - Gedrungen, kahl, Brille mit dickem Rahmen
 - Verheiratet, drei Kinder
 - Eigene Werkstatt am Ortsrand — **er repariert alles, was der V-LKW an Anbauten hat.**
 - aus Langby, Kfz-Meister, bleibt als Fachkraft im Zug — technisches Verständnis für schweres Gerät aus dem eigenen Beruf
+- Wiard Bruhn (49), Kfz-Meister — repariert alles, was der V-LKW an Anbauten hat
 
 ## Verbunden mit
 - [[Feuerwehr Langby]] · [[Langby]]
@@ -32,4 +33,5 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Kreiswehren#Harter Kern]]
 - [[Buch_der_Kreiswehren#Fachzug Technische Hilfeleistung]]
+- [[Dorfbuch_Langby#Handwerk]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

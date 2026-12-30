@@ -614,7 +614,7 @@ Am Kai des Wissenschaftshafens.
 
 **Die Gertrudenschule**, Grundschule in Nordhörn: Backsteinbau von 1908 mit Turnhalle im Hof, zwei Geschosse, hohe Fenster. Vierzügig, rund 400 Kinder, inklusiv geführt. Benannt nach der Kirche im selben Viertel, wie es bei Volksschulen üblich war. Schulleiterin: Marianne Madsen (54).
 
-**Die Gesamtschule Reetum**, ebenfalls in Nordhörn und deutlich jünger: ein Klinkerbau der Siebziger, der einzige in der Stadt, den niemand schön findet. Rund 900 Schülerinnen und Schüler aus dem gesamten Kreis — die einzige weiterführende Schule zwischen Reetum und Nesborg, ohne inklusives Konzept, anders als die Grundschulen der Stadt. Morgens kommen Busse aus Langby, Frederikskoog, Holtum und Osterlund, die Fähre von Bakenoog bringt die Inselkinder. Im Alltag heißt sie nur „die Gesamtschule“. Schulleiterin: Angela Jensen (56).
+**Die Gesamtschule Reetum**, ebenfalls in Nordhörn und deutlich jünger: ein Klinkerbau der Siebziger, der einzige in der Stadt, den niemand schön findet. Rund 900 Schülerinnen und Schüler aus dem gesamten Kreis — die einzige weiterführende Schule zwischen Reetum und Nesborg, ohne inklusives Konzept, anders als die Grundschulen der Stadt. Morgens kommen die Bahn aus Langby und Busse aus Frederikskoog, Holtum und Osterlund, die Fähre von Bakenoog bringt die Inselkinder. Im Alltag heißt sie nur „die Gesamtschule“. Schulleiterin: Angela Jensen (56).
 
 **Vier Kindergärten**: zwei städtische in Nordhörn, einer der evangelischen Gemeinde am Markt, einer der katholischen bei St. Jürgen. Der letzte ist der einzige mit Garten und deshalb der begehrteste.
 
@@ -792,9 +792,3 @@ Das Verfahren um die **Wallgärten 2019** — der Fall, an dem sich alle heutige
 5. *Feuerwehr und Rettungsdienst Reetum*
 
 Kreisweit geführt: *Höfebuch der Lundharde* (die größten und wichtigsten Höfe), *Gebäudeführer*, *Vereinsbuch*, *Jahrbuch*.
-
----
-
-## Merkposten
-
-*(erledigt — Nesborgs Wappen ist beschlossen: der rote Dom mit seinen drei Türmen über blauem Wellenschildfuß, nicht Kogge und Stadttor)*

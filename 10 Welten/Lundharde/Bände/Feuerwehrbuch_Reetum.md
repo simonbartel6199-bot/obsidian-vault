@@ -5,8 +5,8 @@ dokumentart: kanon
 
 Ergänzungsband zum *Stadtbuch Reetum*.
 
-> **Zuschnitt.** Reetum hat keine Berufsfeuerwehr, sondern eine Freiwillige Wehr mit hauptamtlichem Tagdienst. Das Buch ist entsprechend schlanker als der Leitfaden
-> vorsieht. Die **Leitungsebene des Kreises** steht im Kreisband; die Personen tauchen hier trotzdem auf, weil sie im aktiven Einsatzdienst stehen können.
+> **Zuschnitt.** Reetum hat keine Berufsfeuerwehr, sondern eine Freiwillige Wehr mit hauptamtlichem Tagdienst.
+> Die **Leitungsebene des Kreises** steht im Kreisband; die Personen tauchen hier trotzdem auf, weil sie im aktiven Einsatzdienst stehen können.
 > Die **Fahrzeugbeladung** wird im Fuhrparkdokument der Lundharde geführt. Die **Wachbau-Architektur** steht im
 > [[Wachbuch_Feuerwache_Reetum|Wachbuch Feuerwache Reetum]], Befehls- und Handlungsketten im [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden der Lundharde]], Kapitel 4 und 5.
 

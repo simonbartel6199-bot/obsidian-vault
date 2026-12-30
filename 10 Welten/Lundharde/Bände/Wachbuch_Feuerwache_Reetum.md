@@ -364,9 +364,3 @@ ELW 1/11-2)
 **Grillhütte:** ein kleiner, offener Unterstand mit festem Grill und ein paar Tischen, in der Nähe des Sitzbereichs — für das Feuerwehrfest im August und spontane Grillabende der Abteilung.
 
 **Tankstelle:** eine eigene Zapfsäule für Diesel, am Rand des Hofs, wo sie den Fahrzeugverkehr nicht stört.
-
----
-
-## Fertig
-
-Das Wachbuch Feuerwache Reetum ist vollständig — jeder Raum vom Keller bis zum 2. Obergeschoss, Halle 1, Halle 2, die Wetterhalle und der Hof, alle mit Böden bis Wanddeko durchdekliniert.

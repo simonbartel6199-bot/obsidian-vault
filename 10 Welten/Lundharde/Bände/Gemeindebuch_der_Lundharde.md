@@ -171,7 +171,7 @@ Mitglieder: **rund 1.700** — die meisten der 2.200 Einwohner.
 
 Zeiten: So 10 Uhr.
 
-Feste: **Schiffergedenktag** im Frühsommer, bei dem ein neues Votivschiff geweiht wird, falls eines gestiftet wurde — nicht jedes Jahr, aber wenn, dann hier. Dazu die **Kirchweih am Pfingstwochenende**. **Ostergottesdienst mit besonderer Predigt. Weihnachtsgottesdienst mit Krippenspiel** — die Votivschiffe im Hintergrund geben der Kulisse etwas Eigenes.
+Feste: **Schiffergedenktag** im Frühsommer, bei dem ein neues Votivschiff geweiht wird, falls eines gestiftet wurde — nicht jedes Jahr, aber wenn, dann hier. Dazu die **Kirchweih am ersten Augustwochenende**. **Ostergottesdienst mit besonderer Predigt. Weihnachtsgottesdienst mit Krippenspiel** — die Votivschiffe im Hintergrund geben der Kulisse etwas Eigenes.
 
 ---
 

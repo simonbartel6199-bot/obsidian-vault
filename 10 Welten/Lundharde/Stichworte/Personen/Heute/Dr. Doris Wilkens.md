@@ -3,25 +3,26 @@ typ: person
 dokumentart: abgeleitet
 id: LU-P-00306
 welt: "[[Lundharde]]"
-aliases: ["LU-P-00306"]
+aliases: ["Doris Wilkens", "LU-P-00306"]
 alter: 55
 viertel: []
 organisation: []
-rolle: "Hausärztin"
+rolle: "Hausärztin; Hausärztin — führt die einzige Praxis im Ort"
 ort: ["[[Langby]]"]
 ort_art: "Organisation"
 quelle: ["Dorfbuch_Langby", "Gesundheits_und_Sozialwesen_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
-# Doris Wilkens
+# Dr. Doris Wilkens
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-55 Jahre · Hausärztin
+55 Jahre · Hausärztin · Hausärztin — führt die einzige Praxis im Ort
 
 ## Stichworte
-- Doris Wilkens (55)
+- führt die einzige Praxis im Ort
+- Doris Wilkens (55), Hausärztin — führt die einzige Praxis im Ort
 - Doris Wilkens (55), Hausärztin
 
 ## Verbunden mit

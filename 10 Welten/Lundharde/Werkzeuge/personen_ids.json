@@ -321,7 +321,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Landmaschinenmechaniker"
+   "rolle": "Landmaschinenmechaniker; Landmaschinenmechaniker — zwanzig Meter vom Gerätehaus entfernt"
   },
   {
    "id": "LU-P-00033",
@@ -331,7 +331,7 @@
    "geburtsjahr": 1990,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bäckerin an der Langen Straße"
+   "rolle": "Bäckerin an der Langen Straße; Bäckerin — kann bei Alarm sofort schließen"
   },
   {
    "id": "LU-P-00034",
@@ -361,7 +361,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kfz-Meister. Seit 2009 dabei, 17 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman"
+   "rolle": "Kfz-Meister. Seit 2009 dabei, 17 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman; Kfz-Meister — repa"
   },
   {
    "id": "LU-P-00037",
@@ -381,7 +381,7 @@
    "geburtsjahr": 1993,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kaufmann"
+   "rolle": "Kaufmann; Kaufmann — gehört zum harten Kern der Wehr"
   },
   {
    "id": "LU-P-00039",
@@ -391,7 +391,7 @@
    "geburtsjahr": 1970,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Tischlerei im Innendorf"
+   "rolle": "Tischlerei im Innendorf; Tischler — baut jeden Sarg selbst"
   },
   {
    "id": "LU-P-00040",
@@ -401,7 +401,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kaufmannsladen an der Langen Straße"
+   "rolle": "Kaufmannsladen an der Langen Straße; Kauffrau — kennt jeden Kredit im Kopf"
   },
   {
    "id": "LU-P-00041",
@@ -431,7 +431,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Landwirt im Außendorf"
+   "rolle": "Landwirt im Außendorf; Landwirt im Außendorf — bringt zum Einsatz seinen Trecker mit"
   },
   {
    "id": "LU-P-00044",
@@ -440,8 +440,9 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sievert Rathje.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Wehrführer"
+   "status": "verwaist",
+   "rolle": "Wehrführer",
+   "verwaist_seit": "2026-12-30"
   },
   {
    "id": "LU-P-00045",
@@ -450,8 +451,9 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Swantje Delfs.md",
    "geburtsjahr": 1990,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Stellvertreterin"
+   "status": "verwaist",
+   "rolle": "Stellvertreterin",
+   "verwaist_seit": "2026-12-30"
   },
   {
    "id": "LU-P-00046",
@@ -3043,17 +3045,17 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schifferschule"
+   "rolle": "Schulleiterin"
   },
   {
    "id": "LU-P-00306",
    "seit": "2026-12-30",
-   "name": "Doris Wilkens",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Doris Wilkens.md",
+   "name": "Dr. Doris Wilkens",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Dr. Doris Wilkens.md",
    "geburtsjahr": 1971,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hausärztin"
+   "rolle": "Hausärztin; Hausärztin — führt die einzige Praxis im Ort"
   },
   {
    "id": "LU-P-00307",
@@ -3063,7 +3065,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bürgermeister"
+   "rolle": "Bürgermeister — führt sie seit vierzehn Jahren und arbeitet hauptberuf"
   },
   {
    "id": "LU-P-00308",
@@ -3083,7 +3085,7 @@
    "geburtsjahr": 1955,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Innendorf"
+   "rolle": "Anwohner der Langen Straße 5"
   },
   {
    "id": "LU-P-00310",
@@ -3093,7 +3095,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kauffrau"
+   "rolle": "Kauffrau — weiß vor dem Bürgermeister"
   },
   {
    "id": "LU-P-00311",
@@ -5510,7 +5512,7 @@
    "geburtsjahr": 1998,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "selbstständiger IT-Spezialist"
+   "rolle": "IT-Spezialist; selbstständiger IT-Spezialist"
   },
   {
    "id": "LU-P-00560",
@@ -5894,7 +5896,7 @@
    "geburtsjahr": 1983,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Vorsitz"
+   "rolle": "Vorsitzende des Feuerwehrvereins; Vorsitz"
   },
   {
    "id": "LU-P-00599",
@@ -6988,7 +6990,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Ortsbeauftragter"
+   "rolle": "Ortsbeauftragter; Elektromeister — führt den THW-Kreisverband und moderiert dort jede Ve"
   },
   {
    "id": "LU-P-00716",
@@ -10059,7 +10061,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Barbara Hollmann.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzende des Dorfvereins"
   },
   {
    "id": "LU-P-01028",
@@ -10068,7 +10071,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Matthias Carstens.md",
    "geburtsjahr": 1979,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzender des Langbyer SV 1932"
   },
   {
    "id": "LU-P-01029",

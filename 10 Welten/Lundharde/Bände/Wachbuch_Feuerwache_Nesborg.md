@@ -381,9 +381,3 @@ Die ehemalige Wohnung des Hauptwarts, heute umgebaut. 75 Doppelspinde nach dem R
 **Fahrzeugwäsche:** kein eigener Waschplatz — stattdessen hat jede Fahrzeughalle (Straßenflügel, Gegenüberflügel, linker Flügel) einen eigenen **langen Schlauch** zum Waschen der Fahrzeuge direkt am Stellplatz.
 
 **Schlauchpflege:** findet in den Werkstätten im rechten Flügel statt, nicht im Hof — siehe dort.
-
----
-
-## Fertig
-
-Das Wachbuch Feuerwache Nesborg ist vollständig — alle vier Flügel, beide Geschosse, jeder Raum von Böden bis Wanddeko.
