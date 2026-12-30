@@ -187,8 +187,6 @@ Am Türrahmen sind Bleistiftstriche mit Jahreszahlen, von 2002 an. Der letzte is
 
 ## 5 · Hof und Garten
 
-*(Entwurf)*
-
 **Der Hof.** Der Hof ist im Sommer das größte Zimmer des Hauses. Gleich neben der Küchentür steht auf dem Kalksteinpflaster der lange **Holztisch**, 2,60 m, den Hervé aus alten Scheunentoren gebaut hat. Um ihn herum stehen acht **Stühle**, bunt zusammengewürfelt und in acht Farben gestrichen. Josefine hat die Farben ausgesucht, Joëlle hat gestrichen, und an einem Stuhl klebt seitdem der Abdruck einer sehr zufriedenen Pobacke. Darüber hängen das ganze Jahr **Lichterketten**, gespannt vom Haus bis hinüber zur Scheune, hoch genug für jedes Schaf. Auf der anderen Seite des Hofs steht der Campervan, dazwischen bleibt der Weg für den Opel Rocks frei.
 
 **Bernadettes Garten.** Die beiden Beete, je 3 × 9 m, sind voller **Rosen** in Rosa, Creme und dunklem Rot, dazwischen Rittersporn, Frauenmantel und Katzenminze. Josefine pflegt sie genau so weiter, wie ihre Großmutter es getan hat, nach einem Heft mit Fettflecken, in dem zu jeder Rose Pflanzjahr und Charakter stehen. Bei einer steht nur „undankbar“. Sie blüht am schönsten. Zwischen den Beeten führt ein schmaler Weg auf eine **Bank** zu, auf der man rechts und links nur Rosen sieht und vom Haus nur hört, was Joëlle gerade erzählt.
