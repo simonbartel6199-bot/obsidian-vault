@@ -6,6 +6,14 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `cf7a3878` Gesamtkarte der Lundharde: Bakenoog 1:1 mit Hausnummern, Registern und Haltestelle (#8)
+
+**Orte und Bauwerke** (3)
+
+- **neu:** Hafengasse 2 (adresse)
+- **neu:** Hafengasse 2 (Eingangsgebäude) (adresse)
+- Inselhafen Bakendorp: adresse – → Hafengasse 2 (Eingangsgebäude); Adresse – → Hafengasse 2 (Eingangsgebäude)
+
 ## 2026-12-30 · `c619ff7c` Gesamtkarte der Lundharde: Norderhavn 1:1 mit Hausnummern, Registern und Haltestellen (#7)
 
 **Orte und Bauwerke** (17)

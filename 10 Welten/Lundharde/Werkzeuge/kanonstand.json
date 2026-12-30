@@ -51,10 +51,14 @@
 "K-03": {
 "art": "bauwerk",
 "f": {
+"adresse": "Hafengasse 2 (Eingangsgebäude)",
 "baujahre": "Baujahr: Wiederaufbau nach der Sturmflut 1962",
 "baustil": "Stil: Zweckbau, Hafenanlage",
 "gf_bis": "2718",
 "gf_von": "2703",
+"hat_adresse": [
+"Hafengasse 2 (Eingangsgebäude)"
+],
 "liegt_in": [
 "Bakendorp"
 ],
@@ -1516,6 +1520,16 @@
 "art": "adresse",
 "f": {},
 "name": "Werftstraße 3 (Maschinenbauhalle), 7 (Schiffbauhalle)"
+},
+"LU-A-00122": {
+"art": "adresse",
+"f": {},
+"name": "Hafengasse 2"
+},
+"LU-A-00123": {
+"art": "adresse",
+"f": {},
+"name": "Hafengasse 2 (Eingangsgebäude)"
 },
 "LU-F-00001": {
 "art": "fest",
