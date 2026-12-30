@@ -17,8 +17,12 @@ SPUREN = ((-221, 4), (221, 3))          # Einfahrten von der Landstraße: x, Spu
 SPUR = 3.6
 LANDSTRASSE_Y, WEST_X = -1090.0, -760.0
 NAH = (("Busse", -300, -172, -462, -402), ("Behindertenplätze West", -152, -44, -462, -408), ("Behindertenplätze Ost", 44, 152, -462, -408),
-       ("Taxi und Mitfahrer", 172, 300, -462, -402), ("Motorräder", -352, -312, -462, -400))
+       ("Taxi und Mitfahrer", 172, 300, -462, -402), ("Motorräder", -352, -312, -462, -400), ("Besucher", 592, 652, -462, -402))
 PERSONEN_JE_AUTO = 2.5
+VERWALTUNG = (455, 507, -431, -407, 4, 4.0)   # x von, bis, y von, bis, Geschosse, Geschosshöhe; unten der Fanshop
+RUNDBAU = (521, -419, 14.5, 13.5)       # Eingang: Mitte x, y, Radius, Höhe
+MUSEUM = (534, 582, -438, -400, 9.0)    # x von, bis, y von, bis, Höhe
+FANSHOP_BREITE = 24.0                   # Osthälfte des Erdgeschosses
 # ----------------------------------------------------------------------
 ASPHALT, SCHOTTER, GRAS, PFLASTER = (.36, .37, .39), (.60, .57, .51), (.42, .55, .29), (.66, .64, .60)
 STAHL, ROT, BLAU = (.62, .65, .68), (.78, .20, .17), (.16, .27, .47)
@@ -152,6 +156,37 @@ class Aussen:
         # Haltestellen der Traktorbahn
         for x, y in ((-206, -487), (206, -487), (-206, -845), (206, -845)): q("Haltestelle", self.R.WEISS, x - 5, x + 5, y - 2.4, y, 2.7, 2.9); q("Haltestelle", BLAU, x - 5, x + 5, y - 2.4, y - 2.3, -.3, 2.7)
 
+    def verwaltung(self):
+        """Verwaltung mit Fanshop, runder Eingang und Museum östlich der Akkreditierung, an der Südallee."""
+        U, R, q = self.U, self.R, self.R.quader; W, G = R.WEISS, R.GLAS; x0, x1, y0, y1, n, h = VERWALTUNG; r = self.zufall
+        self.platte("Museumsplatz", PFLASTER, 448, 588, -466, -396, -.22)
+        q("Verwaltung", W, x0, x1, y0, y1, -.3, n * h + 1.0); q("Verwaltung Band", ROT, x0 - .1, x1 + .1, y0 - .1, y1 + .1, n * h + .2, n * h + 1.1); q("Verwaltung Dach", R.BLECH, x0 + .3, x1 - .3, y0 + .3, y1 - .3, n * h + 1.0, n * h + 1.2); q("Verwaltung Dach", (.55, .58, .60), x0 + 12, x0 + 22, y0 + 7, y1 - 7, n * h + 1.2, n * h + 3)
+        for i in range(1, n): q("Verwaltung Glas", G, x0 - .06, x1 + .06, y0 + 1, y1 - 1, i * h + .9, i * h + 3.1); q("Verwaltung Glas", G, x0 + 1, x1 - 1, y0 - .06, y1 + .06, i * h + .9, i * h + 3.1)
+        for i in range(14): u = x0 + 1 + i * (x1 - x0 - 2.4) / 13; q("Verwaltung", W, u, u + .4, y0 - .3, y1 + .3, 0, n * h)
+        f = x1 - FANSHOP_BREITE; q("Fanshop Glas", G, f, x1 - .5, y0 - .1, y1 + .1, .2, 3.3); q("Fanshop", ROT, f - .5, x1, y0 - 2.6, y0, 3.4, 3.8); q("Verwaltung Glas", G, x0 + 1, f - 2, y0 - .07, y1 + .07, .9, 3.1)
+        self.schild((f + x1) / 2, y0 - 2.75, 4.5, 180, 16, 1.4, "FANSHOP", "#c8372d"); self.schild((x0 + f) / 2, y0 - .25, n * h + .65, 180, 20, .9, "VERWALTUNG", "#c8372d")
+        cx, cy, rad, hoch = RUNDBAU; N = 28
+        def ring(name, farbe, ra, za, zb, deckel=False):
+            p = [(cx + ra * math.cos(2 * math.pi * i / N), cy + ra * math.sin(2 * math.pi * i / N), z) for z in (za, zb) for i in range(N)] + [(cx, cy, zb)]
+            R.sammle(name, farbe, p, [t for i in range(N) for k in [(i + 1) % N] for t in ((i, k, N + k), (i, N + k, N + i))] + ([(N + i, N + (i + 1) % N, 2 * N) for i in range(N)] if deckel else []))
+        ring("Museum Glas", G, rad, 0, hoch - 1.5); ring("Museum Band", ROT, rad + .5, hoch - 1.6, hoch, True); ring("Museum Dach", R.BLECH, rad - .2, hoch, hoch + .2, True); ring("Museum", W, rad + .25, -.3, .35); ring("Museum", W, rad + .12, 4.2, 4.6)
+        for i in range(N): a = 2 * math.pi * (i + .5) / N; U.kasten("Museum", W, cx + (rad + .1) * math.cos(a), cy + (rad + .1) * math.sin(a), a, -.15, .15, -.12, .12, 0, hoch - 1.5)
+        U.kasten("Museum Tueren", R.DUNKEL, cx, cy - rad - .1, 0, -4, 4, -.2, .4, 0, 3.2); q("Museum", W, cx - 6, cx + 6, cy - rad - 4.5, cy - rad + .5, 3.8, 4.2)
+        for u in (-5.6, 5.4): q("Museum", STAHL, cx + u, cx + u + .2, cy - rad - 4.3, cy - rad - 4.1, -.2, 3.8)
+        a, b, c, d, m = MUSEUM; q("Museum", W, a, b, c, d, -.3, m); q("Museum Band", ROT, a - .1, b + .1, c - .1, d + .1, m - 1.2, m + .2); q("Museum Dach", R.BLECH, a + .3, b - .3, c + .3, d - .3, m, m + .3)
+        for i in range(5): u = a + 6.5 + i * 8.2; q("Museum Glas", G, u, u + 6.4, c - .08, c + .2, .4, 6.2)
+        q("Museum Glas", G, b - .2, b + .08, c + 4, d - 4, .4, 6.2)
+        for i in range(3): q("Museum", W, a + 6 + i * 14, a + 14 + i * 14, c + 8, d - 8, m, m + 1.4); q("Museum Glas", G, a + 6.3 + i * 14, a + 13.7 + i * 14, c + 8.3, d - 8.3, m + 1.4, m + 1.5)
+        self.schild((a + b) / 2, c - .25, m - .5, 180, 22, 1.1, "MUSEUM", "#c8372d")
+        for u in (0, 1, 2): q("Museum Sockel", (.30, .31, .33), 558 - 3.4 + u * .5, 558 + 3.4 - u * .5, -456 - 3.4 + u * .5, -456 + 3.4 - u * .5, -.25 + u * .45, .2 + u * .45)
+        self.denkmal = [558, -456, 1.55, 62]
+        for i in range(7): U.fahnen.append([500 + i * 7, -462, -.2, 9, i % 6])
+        for x in range(456, 586, 18): U.leuchte(x, -464, 5, 2, -.2)
+        for x in (452, 586): U.leuchte(x, -400, 6, 2, -.2)
+        for _ in range(46): U.mensch(r.uniform(486, 550), r.uniform(-463, -441), -.2)
+        for x, y in ((462, -444), (474, -444), (486, -444), (590, -396), (452, -398), (548, -394), (566, -394)): self.baum(x, y)
+        U.weg([(454, -466), (454, -478)], 8, ASPHALT, -.215)
+
     def baum(self, x, y): self.baeume.append([round(x + self.zufall.uniform(-1, 1), 1), round(y + self.zufall.uniform(-1, 1), 1), round(self.zufall.uniform(5.5, 9.5), 1)])
 
     def gruen(self):
@@ -165,11 +200,11 @@ class Aussen:
             if abs(cy - LANDSTRASSE_Y) < 90: continue
             for _ in range(r.randrange(7, 16)): self.baum(cx + r.gauss(0, 34), cy + r.gauss(0, 34))
 
-    def baue(self): self.eingaenge(); self.strassen(); self.parken(); self.gruen()
+    def baue(self): self.eingaenge(); self.strassen(); self.parken(); self.gruen(); self.verwaltung()
 
     def daten(self):
         return dict(felder=[[x0, x1, y0, y1, n, a] for n, x0, x1, y0, y1, a in self.felder], schilder=self.schilder, baeume=self.baeume, bahn=self.bahn,
-                    nah=[[x0, x1, y0, y1, n] for n, x0, x1, y0, y1 in NAH[1:]], platz=[*STELLPLATZ, GASSE])
+                    denkmal=self.denkmal, nah=[[x0, x1, y0, y1, n] for n, x0, x1, y0, y1 in NAH[1:]], platz=[*STELLPLATZ, GASSE])
 
     def messen(self, t, sitze):
         """Misst am fertigen Modell; die Autos zählen aus der Größe der gemessenen Felder."""
@@ -200,12 +235,12 @@ class Aussen:
         for q in self.felder:
             n, x0, x1, y0, y1, art = q; o.append(f'<rect x="{x0}" y="{-y1}" width="{x1 - x0}" height="{y1 - y0}" fill="{dict(Asphalt="#6d7178", Schotter="#c9bda3", Gras="#a9c68c")[art]}"/>'); c = "#fff" if art == "Asphalt" else "#1d2126"
             T((x0 + x1) / 2, (y0 + y1) / 2 + 2, n, 34, c); T((x0 + x1) / 2, (y0 + y1) / 2 - 26, f"{self.zahl(q)} Autos", 18, c, 400)
-        for i, (n, x0, x1, y0, y1) in enumerate(NAH): o.append(f'<rect x="{x0}" y="{-y1}" width="{x1 - x0}" height="{y1 - y0}" fill="#3c5a78"/>'); T((x0 + x1) / 2, (y0 + y1) / 2 - 7, "ABBCD"[i], 24, "#fff")
-        o.append('<rect x="318" y="436" width="30" height="16" fill="#c8372d"/>'); T(333, -474, "E", 22)
+        for i, (n, x0, x1, y0, y1) in enumerate(NAH): o.append(f'<rect x="{x0}" y="{-y1}" width="{x1 - x0}" height="{y1 - y0}" fill="#3c5a78"/>'); T((x0 + x1) / 2, (y0 + y1) / 2 - 7, "ABBCDF"[i], 24, "#fff")
+        o.append('<rect x="318" y="436" width="30" height="16" fill="#c8372d"/>'); T(333, -474, "E", 22); o.append(f'<rect x="{VERWALTUNG[0]}" y="{-VERWALTUNG[3]}" width="{VERWALTUNG[1] - VERWALTUNG[0]}" height="{VERWALTUNG[3] - VERWALTUNG[2]}" fill="#c8372d"/><circle cx="{RUNDBAU[0]}" cy="{-RUNDBAU[1]}" r="{RUNDBAU[2]}" fill="#c8372d"/><rect x="{MUSEUM[0]}" y="{-MUSEUM[3]}" width="{MUSEUM[1] - MUSEUM[0]}" height="{MUSEUM[3] - MUSEUM[2]}" fill="#c8372d"/>'); T(520, -376, "Verwaltung, Fanshop, Museum", 18)
         o += [f'<polygon points="{f([R.quer(s, -R.innen(s)) for s in S])}" fill="#55585e"/><polygon points="{f([R.quer(s, R.innen(s)) for s in S])}" fill="#cfe0bf"/>', f'<polyline points="{f(R.INF)}" fill="none" stroke="#c8372d" stroke-width="12"/>'] + U.svg(f)[:4]
         for n, s in enumerate(self.eingang_s(), 1):
             b = EINGANG["breite"] / 2; o.append(f'<polygon points="{f([U.p(s - b, 66, 0), U.p(s + b, 66, 0), U.p(s + b, 92, 0), U.p(s - b, 92, 0)])}" fill="#c8372d"/>'); x, y, _ = U.p(s, 79, 0); T(x, y - 8, str(n), 24, "#fff")
         T(-20, 10, "Oval und Infield", 30); T(0, 306, "Eingang Nord", 18); T(-420, -1080 + 26, "Einfahrt West, 4 Spuren", 20); T(420, -1080 + 26, "Einfahrt Ost, 3 Spuren", 20); T(-560, -1096, "Landstraße", 18, "#fff"); x, y = self.kontrolle; T(x + 6, y + 62, "Kontrolle Camper,", 18); T(x + 6, y + 40, "Teams, Lieferung", 18)
-        T(0, -1140, "1 bis 5: Eingänge. A Busse, B Rollstuhlplätze, C Taxi und Mitfahrer, D Motorräder, E Akkreditierung. Norden ist oben.", 22, b=400)
+        T(0, -1140, "1 bis 5: Eingänge. A Busse, B Rollstuhlplätze, C Taxi und Mitfahrer, D Motorräder, E Akkreditierung, F Besucher. Norden ist oben.", 22, b=400)
         o.append('<path d="M-800 1160v10h200v-10" fill="none" stroke="#1d2126" stroke-width="3"/>'); T(-700, -1190, "200 m", 20, b=400)
         return "\n".join(o + ["</svg>\n"])

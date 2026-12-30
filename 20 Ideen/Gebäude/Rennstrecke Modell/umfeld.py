@@ -4,7 +4,7 @@ Wird von rennstrecke.py benutzt. Geändert wird nur der Block MASSE.
 s = Weg auf der Mittellinie ab Start/Ziel, e = Abstand nach außen ab der Außenseite der Mauer, z = Höhe.
 """
 import math, random
-import aussen
+import aussen, sicherheit
 
 # ---------------------------------------------------------------- MASSE
 HAUPT = dict(laenge=620.0, reihen=48, e=14.0, z=3.0, tief=.84, stufe=(.34, .54))   # Haupttribüne an der Zielgeraden
@@ -35,7 +35,7 @@ class Umfeld:
     def __init__(self, R):
         self.R = R; self.zufall = random.Random(5)
         self.menschen, self.fahnen, self.lampen, self.masten, self.waende, self.wege = [], [], [], [], [], []
-        self.plaetze = {}
+        self.plaetze = {}; self.masse = globals(); self.sicherheit = sicherheit.Sicherheit(self)
         self.s_haupt = HAUPT["laenge"] / 2 * R.BOGENRADIUS_ZIEL / (R.BOGENRADIUS_ZIEL + R.B2 + HAUPT["e"])
         self.s_t3 = R.OVAL_LAENGE - (R.A + R.UEBERGANG + R.C * .78)
         self.strasse = self.weich([(-340, -86), (-358, -62), (-371, -20), (-373, 30), (-358, 78), (-322, 102), (-240, 96), (-120, 90), (-84, 104), (-78, 118)])
@@ -43,7 +43,7 @@ class Umfeld:
         self.stellplaetze(); self.aussen = aussen.Aussen(self)
 
     # ---- Werkzeuge
-    def p(self, s, e, z): return self.R.quer(s, -(self.R.innen(s) + self.R.MAUER_DICKE + e), z)
+    def p(self, s, e, z): return self.R.quer(s, -(self.R.innen(s) + self.R.MAUER_DICKE + self.sicherheit.rueck(s) + e), z)
 
     def bogen(self, name, farbe, s0, s1, e0, e1, z0, z1, schritt=10.0):
         """Kasten, der dem Bogen der Strecke folgt."""
@@ -336,7 +336,7 @@ class Umfeld:
     # ---- Tunnel unter Kurve 4
     def tunnel_masse(self):
         R, s = self.R, TUNNEL_S; x, y, w = R.oval(s); u = (-math.sin(w), math.cos(w))
-        innen = R.innen(s) + R.APRON + 1.5; aussen = -(R.innen(s) + R.MAUER_DICKE + 2 * R.aussen_hoehe(s) + 2)
+        innen = R.innen(s) + R.APRON + 1.5; aussen = -(R.innen(s) + R.MAUER_DICKE + self.sicherheit.rueck(s) + 2 * R.aussen_hoehe(s) + 2)
         tief = -.3 - .7 - TUNNEL_LICHT; lang = -tief / TUNNEL_NEIGUNG
         return dict(x=x, y=y, w=math.atan2(u[1], u[0]), u=u, innen=innen, aussen=aussen, tief=tief, lang=lang)
 
@@ -382,10 +382,10 @@ class Umfeld:
 
     def baue(self):
         self.haupttribuene(); self.gegentribuene(); self.zaun(); self.flutlicht(); self.terrasse()
-        self.camping(); self.fanbereich(); self.wege_bauen(); self.tunnel(); self.videowaende(); self.aussen.baue()
+        self.camping(); self.fanbereich(); self.wege_bauen(); self.tunnel(); self.videowaende(); self.aussen.baue(); self.sicherheit.baue()
 
     def daten(self):
-        return dict(menschen=self.menschen, fahnen=self.fahnen, lampen=self.lampen, waende=self.waende, wege=self.wege, haupt=round(self.s_haupt, 1), aussen=self.aussen.daten())
+        return dict(menschen=self.menschen, fahnen=self.fahnen, lampen=self.lampen, waende=self.waende, wege=self.wege, haupt=round(self.s_haupt, 1), aussen=self.aussen.daten(), sicher=self.sicherheit.daten())
 
     def messen(self, t, inf, um):
         """Misst am fertigen Modell."""
@@ -402,7 +402,7 @@ class Umfeld:
                 "Freiraum Mauer zu den Tribünen (m)": min(math.dist(p[:2], q[:2]) for p in vorn for q in mauer),
                 "Freiraum neue Videowände (m)": min(min(spalt(a, b) for a in neu for b in um.values()), min(punkt(p, a) for p in inf for a in neu) - kante),
                 "Tunnel, lichte Höhe (m)": min(p[2] for p in t["Tunnel Decke"]) - max(p[2] for p in t["Tunnel Strasse"]),
-                "Brücken, lichte Höhe über dem Kurs (m)": min(p[2] for p in t["Bruecke Deck"]), **self.aussen.messen(t, self.sitze())}
+                "Brücken, lichte Höhe über dem Kurs (m)": min(p[2] for p in t["Bruecke Deck"]), **self.aussen.messen(t, self.sitze()), **self.sicherheit.messen(t, um)}
 
     def sitze(self):
         n = 0
@@ -427,7 +427,7 @@ class Umfeld:
         o += [f'<rect x="{x - 7:.1f}" y="{-y - 4:.1f}" width="14" height="8" fill="#3c5a78"/>' for x, y in self.camp_haus]
         for _, x, y, grad in WAND_NEU: o.append(f'<rect x="{-WAND_NEU_MASS[0] / 2}" y="-1.5" width="{WAND_NEU_MASS[0]}" height="3" fill="#c8372d" transform="translate({x} {-y}) rotate({grad - 180})"/>')
         o += [f'<circle cx="{x:.1f}" cy="{-y:.1f}" r="2.6" fill="#f0b400" stroke="#1d2126" stroke-width=".6"/>' for x, y in self.masten]
-        return o
+        return o + self.sicherheit.svg_unten(f)
 
     def bruecken_svg(self):
         l = self.R.INFIELD_BREITE / 2 + 15; x = BRUECKEN_X

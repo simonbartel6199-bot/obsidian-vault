@@ -40,8 +40,10 @@ tags: [idee]
 
 „Ja. Und dann schauen wir was baulich noch fehlt“ (Simon, 30.12.2026; „Ja“ meint Claudes Vorschlag, Boxenstopps und Gelbphasen zu bauen)
 
+„Wir bauen alles. Wenn es dir nichts ausmacht kannst du direkt alles 5 bauen“ (Simon, 30.12.2026, zu Claudes Vorschlägen: Sicherheit am Infield-Kurs, Betriebshof, Schutzwände, Rettungstore, Verwaltung mit Fanshop und Museum)
+
 ## Stand
-Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Tribünen, Licht, weitere Videowände und das Leben im Infield sind nach dem Vorschlag gebaut und von Simon angenommen; der Infield-Kurs bleibt nachts dunkel. Auch Parkplätze, Zufahrten und Eingänge sind nach dem freigegebenen Vorschlag gebaut. Was dort über den Vorschlag hinausgeht, ist mit *(Entwurf)* markiert. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
+Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Tribünen, Licht, weitere Videowände und das Leben im Infield sind nach dem Vorschlag gebaut und von Simon angenommen; der Infield-Kurs bleibt nachts dunkel. Auch Parkplätze, Zufahrten und Eingänge sowie Sicherheit, Betriebshof und Verwaltung mit Museum sind nach dem freigegebenen Vorschlag gebaut. Was dort über den Vorschlag hinausgeht, ist mit *(Entwurf)* markiert. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
 ![[Lageplan.svg]]
 
@@ -62,7 +64,9 @@ Die Form ist ein D-Oval: Die Zielgerade ist ein flacher Bogen, die Gegengerade i
 | Höchste Stelle der Fahrbahn | 6,0 m an der Außenkante der Kurven | fest |
 | Apron innen | 5 m, eben | fest |
 | Außenmauer | 1,1 m hoch, 0,6 m dick | fest |
-| Ausdehnung bis zur Mauer | 959 × 519 m | fest |
+| Ausdehnung bis zur Mauer | 960 × 520 m, vorher 959 × 519 m | *(Entwurf)* |
+
+Der Beton steht in den Kurven 0,76 m weiter außen, damit die Schutzwand davor passt. Die Fahrbahn ist unverändert.
 
 ## Boxenanlage
 Wie auf amerikanischen Ovalen ist die Boxengasse offen und hat keine Boxengebäude. Zwischen Strecke und Gasse liegt ein Grünstreifen, die Boxenmauer steht auf der Infield-Seite. Die Wagen halten an der Mauer, die Crew arbeitet über sie hinweg. Garagen und alle übrigen Bauten stehen getrennt dahinter auf einem befestigten Hof. Alles in diesem Abschnitt ist *(Entwurf)*.
@@ -137,6 +141,31 @@ Der Kurs verlässt die Zielgerade 262 m nach Start/Ziel, kurz hinter der Boxenau
 
 **Busstopp-Schikane (Kurve 12 bis 15).** Sie liegt vor T3, nach rund 185 m Geradeausfahrt ab Kurve 11. Der Kurs schwenkt nach links vom Oval, läuft ein kurzes Stück parallel dazu und kommt vor der Steilkurve zurück. Der Versatz beträgt 32 m, zwischen Schikane und Apron bleiben 12 m Grün *(Entwurf)*. Auf dem Oval fährt man daran vorbei.
 
+## Sicherheit
+Was gebaut wird, hat Simon freigegeben. Maße, Lage und Farben sind *(Entwurf)*.
+
+### Am Infield-Kurs
+| Bauteil | Ausführung |
+|---|---|
+| Randsteine | rot und weiß, 1 m breit, hinten 7 cm hoch; innen in den engen Kurven, außen am Eingang und Ausgang |
+| Kiesbetten | außen an Kurve 2, 3, 4, 7, 8, 10, 13 und 14, zusammen rund 8.800 m², an Kurve 3 und 4 bis 26 m tief; dazwischen 2 m Gras |
+| Reifenstapel | rund 1.900 Stück in zwei Reihen, 1 m hoch, am Ende der Kiesbetten |
+| Leitplanken | rund 1,8 km mit drei Bändern, 1,03 m hoch; hinter dem Kies, an den Brücken und wo Hof, Straße, Camping oder Fanbereich nahe sind |
+| Streckenposten | 10, höchstens 441 m auseinander, mit Dach und Lichttafel; die Tafeln zeigen Grün und blinken bei Gelb |
+
+Wo der Infield-Kurs das Oval berührt, gibt es keine Randsteine und keinen Kies, damit das Oval frei bleibt.
+
+### Am Oval
+- **Schutzwand:** fünf Stahlrohre übereinander, 1,02 m hoch, dahinter Schaumblöcke bis zum Beton. Sie steht außen in allen vier Kurven und reicht hinter T2 bis zum Ausgang von Kurve 11. Länge rund 1,6 km.
+- **Rettungstore:** zwei Tore an den Enden der Gegengeraden, je 9,1 m breit. Flügel gelb und schwarz gestreift, dahinter Rampe und Weg zur Nordstraße.
+
+## Betriebshof
+Er liegt innen zwischen T3 und T4, nördlich des Tunnels, auf 52 × 126 m. Eine eigene Ausfahrt führt auf den Apron, eine zweite auf die Infield-Straße *(Entwurf)*.
+
+- **Halle:** 21 × 74 m mit neun Toren. Im Norden sitzt ein höherer Teil für Feuerwehr, Werkstatt und Büros.
+- **Fahrzeuge:** 6 Löschwagen, 6 Trockner mit Turbine, 3 Trockner mit Druckluft, 4 Abschleppwagen, 3 Rettungswagen, 3 Kehrmaschinen, 3 Pritschenwagen. Bei Gelb blinken ihre Lichter; ausrücken können sie noch nicht.
+- **Lager:** Tank, Ersatzteile für Schutzwand, Zaun und Reifenstapel.
+
 ## Tribünen
 Zusammen rund **61.000 Sitzplätze**, gerechnet mit 50 cm je Sitz und 12 % für Treppen und Gänge.
 
@@ -161,6 +190,14 @@ Gebaut nach dem Vorschlag, den Simon freigegeben hat. Genaue Lage, Maße der Bau
 - **Einlass** davor: Tor 1 bis 5 mit Dach und Drehkreuzen, dazwischen ein Zaun.
 - **Eingang Nord** an der Tribüne der Gegengeraden, 24 m breit.
 - **Kassen** beiderseits des Mittelwegs, **Akkreditierung** für Teams und Medien im Osten.
+
+### Verwaltung, Fanshop und Museum
+Sie stehen östlich der Akkreditierung an der Straße zwischen Toren und Parkplätzen *(Entwurf)*.
+
+- **Verwaltung:** 52 × 24 m, vier Geschosse. Im Erdgeschoss liegt der **Fanshop** mit 576 m².
+- **Rundbau:** Eingang aus Glas, 29 m Durchmesser, 13,5 m hoch, verbindet beide Häuser.
+- **Museum:** 48 × 38 m, also 1.824 m², mit Oberlichtern.
+- **Vorplatz:** Fahnen, Bäume und ein Rennwagen mit der Nr. 1 auf einem Sockel. Daneben ein Parkplatz für Besucher.
 
 ### Parkplätze
 Bei vollem Haus und 2,5 Personen je Auto braucht es rund 24.500 Stellplätze. Gebaut sind **25.416** auf 67 ha.
@@ -273,7 +310,7 @@ Jeder Wagen kommt in jedem Rennen mindestens einmal an die Box. Er verlässt die
 | Ablauf | erst die rechten, dann die linken Räder, Tanken aus der Kanne | alle vier Räder zugleich, Tanken mit Schlauch | erst tanken bei ausgeschaltetem Motor, dann Reifen |
 
 ### Gelbphasen
-Ein Wagen dreht sich ohne Berührung ins Gras und löst Gelb aus. Das passiert in etwa zwei von drei Rennen von allein. Findet sich dafür gerade kein Wagen mit genug Platz, kommt Gelb ohne Dreher. Der Knopf „Gelbe Flagge“ löst eine Gelbphase aus, bis vier Runden vor Schluss.
+Ein Wagen dreht sich ohne Berührung ins Gras und löst Gelb aus. Auf dem Infield-Kurs passiert das nur dort, wo keine Leitplanke im Weg steht. Das passiert in etwa zwei von drei Rennen von allein. Findet sich dafür gerade kein Wagen mit genug Platz, kommt Gelb ohne Dreher. Der Knopf „Gelbe Flagge“ löst eine Gelbphase aus, bis vier Runden vor Schluss.
 
 - **Oval:** Boxen geschlossen, das Pace Car nimmt den Führenden auf, dann öffnen die Boxen und viele Wagen stoppen. Überrundete vor dem Führenden dürfen am Pace Car vorbei. Danach Aufstellung und Neustart, bei NASCAR in Zweierreihen, bei IndyCar hintereinander.
 - **Langstrecke:** Full Course Yellow. Alle fahren 80 km/h, die Abstände bleiben, die Boxeneinfahrt ist geschlossen. Ein Safety Car gibt es dort nicht *(Entwurf)*.
@@ -348,6 +385,11 @@ Kein Kanon, nur zur Orientierung.
 - **Kansas Speedway:** [Terrasse für Wohnmobile](https://www.kansasspeedway.com/?p=285) und [Infield-Camping](https://www.kansasspeedway.com/?p=219) mit Plätzen von 20 × 45 Fuß und Duschen.
 - **Talladega:** [offene Halle mit 35.000 Quadratfuß und 41-Fuß-Schirm](https://www.talladegasuperspeedway.com/?p=418) im Infield, [Tunnel](https://www.constructionequipmentguide.com/transformation-brings-talladega-fans-closer-to-action/43525) mit 16 Fuß 8 Zoll (5,1 m) lichter Höhe.
 - **Eingänge:** Daytona hat fünf große Eingänge mit Rolltreppen und Aufzügen, daher die Zahl hier. [Daytona](https://www.daytonainternationalspeedway.com/?p=1359), [Toyota](https://pressroom.toyota.com/toyota-partner-daytona-rising-project-daytona-international-speedway/)
+- **Schutzwand:** 40 Zoll hoch aus fünf Stahlrohren zu 8 Zoll, mit Schaumblöcken; Tor mit 30 Fuß Länge. [Universität Nebraska](https://www.researchgate.net/publication/291063137_Development_and_Testing_of_the_SAFER_Barrier_-_Version_2_SAFER_Barrier_Gate_and_Alternative_Backup_Structure); 30 Zoll vor dem Beton, [Jayski](https://www.jayski.com/2018/01/31/nascar-safety-technology-lends-helping-hand-to-fort-worth-stock-show-rodeo)
+- **Kiesbetten:** eben und auf Höhe der Strecke, [FIM 2026](https://www.fim-moto.com/fileadmin/Circuits_Standards_2026-_Update_8_July.pdf?t=1798464501); **Reifenstapel** mindestens 1 m hoch, [FIA](https://www.autourheilu.fi/site/assets/files/49408/fia_safety_bulletin_41.pdf)
+- **Streckenposten:** höchstens 500 m auseinander, [FIA, Anhang H 2026](https://www.fia.com/system/files/documents/appendix_h_2026_published_23062026.pdf)
+- **Streckendienst:** Las Vegas, auch 1,5 Meilen, hat je Viertelmeile einen Rettungswagen, ein Löschfahrzeug, einen Aufräumwagen und einen Trockner, also je sechs. Danach richtet sich die Zahl der Löschwagen und Trockner. [Las Vegas Motor Speedway](https://lvmotorspeedway.wordpress.com/2015/11/19/fire-and-safety-crew-crucial-to-lvms-operation)
+- **Museum und Fanshop:** Daytona hat rund 20.000 Quadratfuß Museum (1.858 m²), [MSHF](https://www.mshf.com/museum/index); der Laden der NASCAR Hall of Fame 5.800 Quadratfuß (539 m²), [NASCAR Hall of Fame](https://www.nascarhall.com/explore/gear-shop)
 - **Parkplätze:** Texas parkt auf Asphalt, Schotter und Gras und hat Busplätze und Behindertenplätze außen an den Toren. [Track Facts](https://www.texasmotorspeedway.com/media/track-facts)
 - **Traktorbahnen und Busplatz:** [Kansas Speedway](https://www.kansasspeedway.com/maps/)
 - **Rechenwerte für den Verkehr:** [2,5 Personen je Auto](https://ops.fhwa.dot.gov/publications/fhwaop04010/chapter5_03.htm) und [900 Autos je Spur und Stunde](https://ops.fhwa.dot.gov/publications/fhwaop04010/chapter6_04.htm), beide von der US-Straßenbehörde.
@@ -363,13 +405,15 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 | `Lageplan.svg`, `Boxenplan.svg`, `Umgebungsplan.svg` | die Pläne oben, 1 Einheit = 1 m |
 | `umfeld.py` | Tribünen, Fangzaun, Licht, weitere Videowände und Infield; eigener Block `MASSE`, wird von `rennstrecke.py` benutzt |
 | `umfeld.js` | Publikum, Menschen, Fahnen, Elektrowagen, Himmel und Tageszeiten |
-| `aussen.py` | Eingänge, Parkplätze und Zufahrten; eigener Block `MASSE` |
+| `aussen.py` | Eingänge, Parkplätze, Zufahrten, Verwaltung und Museum; eigener Block `MASSE` |
 | `aussen.js` | parkende Autos, Schilder, Bäume, Traktorbahnen, Verkehr |
 | `ton.js` | Motorklang |
 | `runde.py` | Ideallinie und Tempo der Mitfahrt, wird von `rennstrecke.py` benutzt |
 | `wagen.js` | die Wagen als 3D-Modelle |
 | `rennen.js` | die drei Rennen, Kameras, Videowand und Anzeigeturm |
 | `box.js` | Boxenstopps, Gelbphasen, Pace Car, Boxenmannschaften, Signallampen |
+| `sicherheit.py` | Randsteine, Kiesbetten, Leitplanken, Streckenposten, Schutzwand, Rettungstore und Betriebshof; eigener Block `MASSE` |
+| `sicherheit.js` | Reifenstapel, Lichttafeln, Blinklichter, Wagen vor dem Museum |
 | `ansicht_vorlage.html` | Vorlage für die 3D-Ansicht im Browser |
 
 - **Ändern:** Maß im Block `MASSE` ändern, `python3 rennstrecke.py` starten, dann die Werte in dieser Notiz nachziehen. Modell, Plan und die Ansicht `Rennstrecke_3D.html` entstehen neu.

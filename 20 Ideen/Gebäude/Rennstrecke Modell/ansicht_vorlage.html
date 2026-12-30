@@ -54,6 +54,7 @@ const F=@@FAHRT@@;
 @@WAGEN@@
 @@RENNEN@@
 @@BOX@@
+@@SICHER@@
 BOX=F.box;
 @@AUSSEN@@
 @@UMFELD@@
@@ -90,7 +91,11 @@ const BL={
  'Hospitality':()=>[[20,42,235],[95,0,105]],
  'Rahmenserien':()=>[[-215,48,205],[-275,0,105]],
  'Schikane':()=>[[-60,28,-125],[-140,0,-225]],
- 'Steilkurve':()=>[[395,5,120],[462,4,0]]
+ 'Steilkurve':()=>[[395,5,120],[462,4,0]],
+ 'Kiesbett':()=>[[318,17,-22],[404,0,48]],
+ 'Betriebshof':()=>[[-478,30,42],[-405,1,-6]],
+ 'Rettungstor':()=>[[146,7,-228],[176,1.5,-262]],
+ 'Verwaltung':()=>[[566,24,524],[518,5,416]]
 };
 const WEIT=/bersicht|oben|Gesamt/;
 function groesse(){const w=el.clientWidth||innerWidth,h=el.clientHeight||innerHeight;R.setSize(w,h);C.aspect=w/h;C.updateProjectionMatrix()}
@@ -106,7 +111,7 @@ const autos={},probe=[];
 function hol(n){if(!autos[n]){const m=n==='NASCAR'?Wagenbau.nascar({nr:'2',farben:['#d6f21d','#2a49c4','#d8431f'],fein:true}):n==='IndyCar'?Wagenbau.indycar():n==='Ford GT41'?Wagenbau.hypercar():n==='Porsche 963'?Wagenbau.hypercar({art:'963'}):Wagenbau.PROTO.includes(n)?Wagenbau.proto(n):Wagenbau.gt3(n);
   autos[n]=m;if(m.innen)m.innen.visible=false;SITZ[n]=SITZ[n]||m.sitz||SITZ['Ford GT41'];S.add(m);if(umfeld)umfeld.anschluss()}return autos[n]}
 function probeVon(n){let p=probe.find(a=>a.name===n);if(!p){p=new Probe(n,OVAL.includes(n)?'Oval':'Infield',hol(n),n==='NASCAR'?-3.4:n==='IndyCar'?1.5:null,F);probe.push(p)}return p}
-const RENNEN={};let art='frei',rennen=null,serie='NASCAR',ton=null,tonan=false,wand=null,umfeld=null,team=null,aussen=false,kamera='Regie',folgt=null,hz=0,st={},regie=new Regie(['Tribüne','Strecke','Verfolger','Helikopter','Strecke','Mauer','Bordkamera','Strecke']);
+const RENNEN={};let art='frei',rennen=null,serie='NASCAR',ton=null,tonan=false,wand=null,umfeld=null,team=null,sicher=null,aussen=false,kamera='Regie',folgt=null,hz=0,st={},regie=new Regie(['Tribüne','Strecke','Verfolger','Helikopter','Strecke','Mauer','Bordkamera','Strecke']);
 probeVon('Ford GT41');probeVon('NASCAR').t=9;probeVon('IndyCar').t=4;const START=probe.slice();
 // art: frei = Blickpunkte, fahrt = Mitfahrt, rennen = Rennen schauen, schau = Wagen ansehen
 function zeige(){for(const b of nav.children)b.hidden=!b.dataset.m.split(' ').includes(art);if(art!==zeige.alt){nav.scrollLeft=0;zeige.alt=art}$('h').hidden=art!=='fahrt';$('r').hidden=art!=='rennen'||kamera==='Videowand';
@@ -156,7 +161,7 @@ function bild(t){const dt=Math.min(.5,(t-letzt)/1000);letzt=t;mittel+=(Math.min(
  const strahler=ren?ren.pace?[...ren.autos,ren.pace]:ren.autos:da;for(const a of strahler){if(a.m.kegel)a.m.kegel.visible=umfeld.dunkel&&art!=='fahrt';if(a.m.glut){const br=a.va!=null&&dt>0?(a.va-a.v)/dt:0;a.glut=Math.max(0,Math.min(1,(a.glut||0)+(br>9?dt*3:-dt*1.6)));a.va=a.v;a.m.glut.visible=a.glut>.35}}
  if(!ren)team.lauf(dt,null);if(ren){ren.lauf(dt);team.lauf(dt,ren,serie);rangliste(dt);if(kamera==='Regie')regie.lauf(C,dt,ren.autos,ren,O1);else{KAM[kamera](C,(kamera==='Boxengasse'?folgt&&folgt.box&&folgt:folgt)||(kamera==='Mauer'?st.z=ren.anMauer(st.z):kamera==='Boxengasse'?st.z=ren.anBox(st.z):ren.rang[0]),st,dt,O1);C.updateProjectionMatrix()}}
  else if(art==='fahrt')mitfahrt(dt);else if(art==='schau')schauBild(dt);else O.update();
- C.updateMatrixWorld();umfeld.lauf(dt,ren?serie==='Langstrecke'?folgt||regie.z||ren.rang[0]:null:da[0],C);if(ton)ton.lauf(Math.min(dt,.1),C,strahler,{frei:art==='frei',rennen:!!ren,ich:art==='fahrt'?da[0]:null,gas:fahrt?fahrt.gas:null});wand.lauf(R,S,C,dt,ren?ren.autos:da,ren,O1);R.render(S,C)}
+ C.updateMatrixWorld();sicher.lauf(dt,ren);umfeld.lauf(dt,ren?serie==='Langstrecke'?folgt||regie.z||ren.rang[0]:null:da[0],C);if(ton)ton.lauf(Math.min(dt,.1),C,strahler,{frei:art==='frei',rennen:!!ren,ich:art==='fahrt'?da[0]:null,gas:fahrt?fahrt.gas:null});wand.lauf(R,S,C,dt,ren?ren.autos:da,ren,O1);R.render(S,C)}
 // Ton beginnt erst nach einem Tipp, so verlangen es die Browser
 let spur=null;const tonLaeuft=()=>ton&&ton.x.state==='running';
 function tonZeigen(){$('to').textContent=!tonan?'Ton: aus':tonLaeuft()?'Ton: an':'Ton: antippen';$('to').setAttribute('aria-pressed',tonan)}
@@ -170,7 +175,7 @@ document.addEventListener('visibilitychange',()=>{if(!ton||!tonan)return;if(docu
 const roh=Uint8Array.from(atob(glb),c=>c.charCodeAt(0));
 new THREE.GLTFLoader().parse(roh.buffer,'',g=>{
  S.add(g.scene);
- wand=new Wand(S,g.scene,F.umfeld);umfeld=new Umfeld(S,g.scene,F,HL,L);team=new Boxenteam(S,umfeld,F.wege.Oval);
+ wand=new Wand(S,g.scene,F.umfeld);umfeld=new Umfeld(S,g.scene,F,HL,L);team=new Boxenteam(S,umfeld,F.wege.Oval);sicher=new Sicherheit(umfeld,S,F.umfeld.sicher,F.umfeld.aussen.denkmal);
  const kn=(n,f,m,id)=>{const b=document.createElement('button');b.textContent=n;b.onclick=f;b.dataset.m=m;if(id)b.id=id;nav.append(b)};
  const wl=(id,name,gruppen,f,m,leer)=>{const l=document.createElement('label'),t=document.createElement('span'),s=document.createElement('select');t.textContent=name;s.id=id;l.dataset.m=m;if(leer){const o=new Option(leer,'');o.hidden=true;s.append(o)}for(const [g,L] of gruppen){let z=s;if(g){z=document.createElement('optgroup');z.label=g;s.append(z)}for(const n of L)z.append(new Option(n,n))}s.onchange=()=>f(s.value);l.append(t,s);nav.append(l)};
  wl('se','Rennserie',[['',['NASCAR','IndyCar','Langstrecke']]],n=>rennenStart(false,n),'frei rennen','Rennen schauen');

@@ -429,14 +429,16 @@ def baue():
     UMFELD.boden((.36, .50, .27))
     band("Oval", (.27, .28, .30), [quer(s, innen(s), 0) for s in S], [quer(s, aus(s), aussen_hoehe(s)) for s in S])
     band("Apron", (.40, .41, .43), [quer(s, innen(s) + APRON, 0) for s in S], [quer(s, innen(s), 0) for s in S])
-    # Mauer: Innenseite, Krone, Rückseite, dann Böschung
-    m0 = [quer(s, aus(s), aussen_hoehe(s)) for s in S]
-    m1 = [quer(s, aus(s), aussen_hoehe(s) + MAUER_HOEHE) for s in S]
-    m2 = [quer(s, aus(s) - MAUER_DICKE, aussen_hoehe(s) + MAUER_HOEHE) for s in S]
-    m3 = [quer(s, aus(s) - MAUER_DICKE, aussen_hoehe(s)) for s in S]
-    for n, a, b in (("Mauer innen", m0, m1), ("Mauer Krone", m1, m2), ("Mauer aussen", m2, m3)):
-        band(n, (.93, .93, .91), a, b)
-    band("Boeschung", (.42, .56, .31), m3, [quer(s, aus(s) - MAUER_DICKE - 2 * aussen_hoehe(s) - 1, -.3) for s in S])
+    # Mauer: Innenseite, Krone, Rückseite, dann Böschung; hinter der Schutzwand rückt sie nach außen
+    M = UMFELD.sicherheit; ab = lambda s: aus(s) - M.rueck(s)
+    for T in M.mauerstuecke():
+        m0 = [quer(s, ab(s), aussen_hoehe(s)) for s in T]
+        m1 = [quer(s, ab(s), aussen_hoehe(s) + MAUER_HOEHE) for s in T]
+        m2 = [quer(s, ab(s) - MAUER_DICKE, aussen_hoehe(s) + MAUER_HOEHE) for s in T]
+        m3 = [quer(s, ab(s) - MAUER_DICKE, aussen_hoehe(s)) for s in T]
+        for n, a, b in (("Mauer innen", m0, m1), ("Mauer Krone", m1, m2), ("Mauer aussen", m2, m3)): M.zug(n, (.93, .93, .91), a, b)
+    band("Mauerfuss", (.55, .56, .57), [quer(s, aus(s), aussen_hoehe(s)) for s in S], [quer(s, ab(s) - MAUER_DICKE, aussen_hoehe(s)) for s in S])
+    band("Boeschung", (.42, .56, .31), [quer(s, ab(s) - MAUER_DICKE, aussen_hoehe(s)) for s in S], [quer(s, ab(s) - MAUER_DICKE - 2 * aussen_hoehe(s) - 1, -.3) for s in S])
     # Boxengasse
     P = linie(BOX_EIN, BOX_AUS)
     band("Boxengasse", (.55, .56, .58), [quer(s, box_d(s) + box_b(s) / 2, .03) for s in P], [quer(s, box_d(s) - box_b(s) / 2, .03) for s in P])
@@ -510,8 +512,8 @@ def svg():
     ring = lambda d: [quer(s, d(s)) for s in S]
     P = linie(BOX_EIN, BOX_AUS, 4)
     box = [quer(s, box_d(s) + box_b(s) / 2) for s in P] + [quer(s, box_d(s) - box_b(s) / 2) for s in reversed(P)]
-    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="-600 -345 1200 760" font-family="Helvetica,Arial,sans-serif">',
-         '<title>Lageplan Rennstrecke, 1 Einheit = 1 m</title><rect x="-600" y="-345" width="1200" height="760" fill="#e9f0e2"/>',
+    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="-600 -345 1200 768" font-family="Helvetica,Arial,sans-serif">',
+         '<title>Lageplan Rennstrecke, 1 Einheit = 1 m</title><rect x="-600" y="-345" width="1200" height="768" fill="#e9f0e2"/>',
          f'<polygon points="{f(ring(lambda s: -innen(s) - MAUER_DICKE))}" fill="#222"/>',
          f'<polygon points="{f(ring(lambda s: -innen(s)))}" fill="#55585e"/>',
          f'<polygon points="{f(ring(innen))}" fill="#9a9da3"/>',
@@ -520,7 +522,7 @@ def svg():
          *bauten_svg(f), *UMFELD.svg(f),
          f'<polyline points="{f(INF)}" fill="none" stroke="#fff" stroke-width="{INFIELD_BREITE + 1.6}"/>',
          f'<polyline points="{f(INF)}" fill="none" stroke="#c8372d" stroke-width="{INFIELD_BREITE}"/>']
-    o += UMFELD.bruecken_svg()
+    o += UMFELD.bruecken_svg() + UMFELD.sicherheit.svg_oben(f)
     a, b = quer(0, innen(0) + APRON), quer(0, -innen(0) - 8)
     o.append(f'<line x1="{a[0]:.1f}" y1="{-a[1]:.1f}" x2="{b[0]:.1f}" y2="{-b[1]:.1f}" stroke="#fff" stroke-width="3"/>')
     def text(x, y, t, g=15, farbe="#1d2126", fett=""):
@@ -532,6 +534,7 @@ def svg():
     text(0, quer(0, -30)[1] - 24, "Haupttribüne", 17, "#fff", b); text(0, quer(0, -30)[1] - 66, "Start/Ziel in der Mitte, Fahrtrichtung →", 15, fett=b)
     text(190, YG + 34, "← Gegengerade", 15, fett=b); text(0, YG + 35, "Tribüne", 13, "#fff", b); text(-20, 184, "Fanbereich", 13, fett=b)
     x, y, _ = UMFELD.p(UMFELD.s_t3, 60, 0); text(x - 25, y + 14, "Terrasse", 15, fett=b); x, y, _ = UMFELD.tunnel_achse[0]; text(x - 14, y - 22, "Tunnel", 15, fett=b)
+    text(-411, 84, "Betriebshof", 13, fett=b)
     for k in KURVEN:
         (sx, sy), (mx, my) = k["scheitel"], k["mitte"]
         r = math.dist((sx, sy), (mx, my)); q = 21 / r
@@ -541,6 +544,7 @@ def svg():
         if k["nr"] in (len(INFIELD) + 1, len(INFIELD) + 4): y = YG + 24
         text(x, y - 5, str(k["nr"]), 15, "#a3231a", b)
     text(0, -368, "Rot: Infield-Kurs mit Kurvennummern, rote Balken: Videowände. Gelbe Punkte: Lichtmasten. Braun: Wohnmobile. Norden ist oben.", 14)
+    text(60, -390, "Beige: Kiesbetten. Schwarze Linien: Leitplanken. Orange: Streckenposten. Grün: Schutzwand. Gelbe Kästen: Rettungstore.", 14)
     o.append('<path d="M-580 384v8h100v-8" fill="none" stroke="#1d2126" stroke-width="2"/>'); text(-530, -380, "100 m", 14)
     return "\n".join(o + ["</svg>\n"])
 
@@ -693,6 +697,12 @@ def pruefen():
         ("Parkplätze liegen zu dicht an der Strecke", m["Abstand Parkplätze zur Mauer (m)"] >= 60),
         ("Eingänge stoßen an die Stände", m["Abstand Eingänge zu den Ständen (m)"] >= 4),
         ("Bauten stehen zu dicht am Crew-Streifen", m["Freiraum Bauten zum Crew-Streifen (m)"] >= 5),
+        ("Leitplanke steht zu dicht an der Fahrbahn", m["Leitplanke zur Fahrbahn, kleinster Abstand (m)"] >= 1.9),
+        ("Leitplanke steht zu dicht am Apron", m["Leitplanke zum Apron, kleinster Abstand (m)"] >= 5),
+        ("Kiesbett reicht zu nah an die Fahrbahn", m["Kiesbett zur Fahrbahn, kleinster Abstand (m)"] >= 1.9),
+        ("Streckenposten stehen zu weit auseinander", m["Streckenposten, größter Abstand am Infield-Kurs (m)"] <= 500),
+        ("Schutzwand liegt am Beton an", m["Schutzwand, Luft zwischen Stahl und Beton (m)"] >= .5),
+        ("Betriebshof steht zu dicht", min(m["Betriebshof zum Apron (m)"], m["Betriebshof zum Infield-Kurs (m)"], m["Betriebshof zum Camping (m)"]) >= 5),
         ("Schikane liegt zu dicht am Apron", m["Grünstreifen Schikane zum Apron (m)"] >= 10),
         ("Infield-Kurs liegt zu dicht an der Boxengasse", m["Freiraum Infield zur Boxengasse (m)"] >= 10)) if not ok]
     print("FEHLER: " + "; ".join(fehler) if fehler else "Alle Prüfungen bestanden.")
@@ -704,8 +714,9 @@ def main():
     sys.dont_write_bytecode = True
     import umfeld
     UMFELD = umfeld.Umfeld(sys.modules[__name__])
+    baue()                          # auch zum Nachmessen nötig; gemessen wird die gespeicherte Datei
     if "--pruefen" not in sys.argv:
-        baue(); g = glb()
+        g = glb()
         (HIER / "Rennstrecke.glb").write_bytes(g)
         (HIER / "Lageplan.svg").write_text(svg(), encoding="utf-8")
         (HIER / "Umgebungsplan.svg").write_text(UMFELD.aussen.svg(), encoding="utf-8")
@@ -715,9 +726,9 @@ def main():
             import runde
             f = runde.berechne(sys.modules[__name__]); runde.bericht(f)
             wagen = {n: dict(gaenge=w["gaenge"], auge=w["auge"], masse=w["masse"], kw=w["Infield"]["kw"], luft=w["Infield"]["luft"]) for n, w in runde.WAGEN.items()}
-            daten = json.dumps(dict(wagen=wagen, wege={n: {k: x for k, x in a.items() if k[0] != "_"} for n, a in f.items()}, umfeld=UMFELD.daten(), box=box_daten()), separators=(",", ":"))
+            daten = json.dumps(dict(wagen=wagen, wege={n: {k: x for k, x in a.items() if k[0] != "_"} for n, a in f.items()}, umfeld=UMFELD.daten(), box=box_daten() | dict(sperre=UMFELD.sicherheit.sperre(f["Infield"]["m"], len(f["Infield"]["x"])))), separators=(",", ":"))
             (HIER / "Rennstrecke_3D.html").write_text(v.read_text(encoding="utf-8").replace("@@GLB@@", base64.b64encode(g).decode()).replace("@@FAHRT@@", daten)
-                .replace("@@WAGEN@@", (HIER / "wagen.js").read_text(encoding="utf-8")).replace("@@RENNEN@@", (HIER / "rennen.js").read_text(encoding="utf-8")).replace("@@BOX@@", (HIER / "box.js").read_text(encoding="utf-8")).replace("@@TON@@", (HIER / "ton.js").read_text(encoding="utf-8")).replace("@@AUSSEN@@", (HIER / "aussen.js").read_text(encoding="utf-8")).replace("@@UMFELD@@", (HIER / "umfeld.js").read_text(encoding="utf-8")), encoding="utf-8")
+                .replace("@@WAGEN@@", (HIER / "wagen.js").read_text(encoding="utf-8")).replace("@@RENNEN@@", (HIER / "rennen.js").read_text(encoding="utf-8")).replace("@@BOX@@", (HIER / "box.js").read_text(encoding="utf-8")).replace("@@TON@@", (HIER / "ton.js").read_text(encoding="utf-8")).replace("@@SICHER@@", (HIER / "sicherheit.js").read_text(encoding="utf-8")).replace("@@AUSSEN@@", (HIER / "aussen.js").read_text(encoding="utf-8")).replace("@@UMFELD@@", (HIER / "umfeld.js").read_text(encoding="utf-8")), encoding="utf-8")
     sys.exit(0 if pruefen() else 1)
 
 

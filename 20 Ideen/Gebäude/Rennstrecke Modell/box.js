@@ -53,12 +53,14 @@ const Boxenlauf={
  // Lage und Drehung eines Wagens in der Boxengasse oder im Dreher
  boxLage(a){const k=a.s/this.ds;a.k=k;Object.assign(a,this.w.oval===false&&a.box&&a.box.ph==='dreh'?lage(this.w,k,a.D-wert(this.w.d,k)):lageBox(this.w,k,a.D));a.vor=a.vor.clone().addScaledVector(a.li,a.p||0).normalize();stelle(a.m,a);
   if(a.gier)a.m.rotateY(a.gier);if(a.hub){a.m.position.y+=a.hub;a.m.rotateZ(a.kipp)}a.m.rolle(a.weg||0)},
+ // Seite des Infield-Kurses, auf der ein Dreher ohne Leitplanke Platz hat: 1 links, -1 rechts, 0 keine
+ freieSeite(a){const k=a.s/this.ds,n=this.w.x.length,frei=v=>{for(let i=-3;i<50;i++)if(BOX.sperre[v>0?0:1][((Math.round(k)+i)%n+n)%n]<13.5)return false;return true},v=a.q>0?1:-1;return frei(v)?v:frei(-v)?-v:0},
  // Unfallfreie Ursache der Gelbphase: ein Wagen dreht sich ohne Berührung ins Gras
  vorfall(dt){if(this.gelb||this.ende!=null)return;const W=this.wunsch;if(!W){if(this.planGelb!=null&&this.runde>=this.planGelb){this.planGelb=null;this.wunsch={t:0}}return}
   W.t+=dt;const oval=!!this.D,frei=this.autos.filter(a=>{if(a.box||a.will)return false;const x=this.x(a),r=this.rang.indexOf(a);if(oval?x<900||x>1260||r<(W.t>30?1:4):x<700&&x>-1100||a.klasse!=='GT3'||a.v<25||a.neben)return false;
-   if(!oval&&(x<650||Math.abs(wert(a.vp,a.s/this.ds+8)-a.v)>6))return false;
+   if(!oval&&(x<650||Math.abs(wert(a.vp,a.s/this.ds+8)-a.v)>6||!this.freieSeite(a)))return false;
    return !this.autos.some(b=>{if(b===a)return false;const g=this.luecke(b,a);if(oval){const e=b.seit-a.seit;return e>-1.6&&g>-11&&g<(e>1.6?34:W.t>20?8.5:12)}return g>-14&&g<48&&(g>0||b.q>a.q-1)})});
-  if(frei.length){const a=frei[Math.floor(Math.random()*frei.length)];this.insBox(a,'dreh');a.box.r=Math.random()<.5?-1:1;a.box.Dz=(a.q>0?1:-1)*(wert(this.w.g,a.s/this.ds)+4);this.wunsch=null;this.gelbStart(a)}
+  if(frei.length){const a=frei[Math.floor(Math.random()*frei.length)];this.insBox(a,'dreh');a.box.r=Math.random()<.5?-1:1;a.box.Dz=oval?0:this.freieSeite(a)*(wert(this.w.g,a.s/this.ds)+4);this.wunsch=null;this.gelbStart(a)}
   else if(W.t>60){this.wunsch=null;this.gelbStart(null)}},
  // Wagen für die Boxenkamera: bleibt im Bild, bis er seinen Platz 45 m hinter sich hat
  anBox(z){const da=a=>a.box&&(a.box.ph==='an'&&this.x(a)>BOX.von-60&&this.x(a)<BOX.aus||a.box.ph==='stand'||a.box.ph==='aus'&&this.x(a)<a.platz+45),neu=this.autos.filter(a=>da(a)&&(a.box.ph==='an'||a.box.ph==='stand'&&a.box.u<a.box.T-3.5)).sort((a,b)=>(a.platz-this.x(a))-(b.platz-this.x(b)));return z&&z.box&&da(z)?z:neu[0]||null},
