@@ -61,14 +61,14 @@ const Boxenlauf={
    if(!oval&&(x<650||Math.abs(wert(a.vp,a.s/this.ds+8)-a.v)>6||!this.freieSeite(a)))return false;
    return !this.autos.some(b=>{if(b===a)return false;const g=this.luecke(b,a);if(oval){const e=b.seit-a.seit;return e>-1.6&&g>-11&&g<(e>1.6?34:W.t>20?8.5:12)}return g>-14&&g<48&&(g>0||b.q>a.q-1)})});
   if(frei.length){const a=frei[Math.floor(Math.random()*frei.length)];this.insBox(a,'dreh');a.box.r=Math.random()<.5?-1:1;a.box.Dz=oval?0:this.freieSeite(a)*(wert(this.w.g,a.s/this.ds)+4);this.wunsch=null;this.gelbStart(a)}
-  else if(W.t>60){this.wunsch=null;this.gelbStart(null)}},
+  else if(W.t>(W.max||60)){this.wunsch=null;this.gelbStart(null)}},
  // Wagen für die Boxenkamera: bleibt im Bild, bis er seinen Platz 45 m hinter sich hat
  anBox(z){const da=a=>a.box&&(a.box.ph==='an'&&this.x(a)>BOX.von-60&&this.x(a)<BOX.aus||a.box.ph==='stand'||a.box.ph==='aus'&&this.x(a)<a.platz+45),neu=this.autos.filter(a=>da(a)&&(a.box.ph==='an'||a.box.ph==='stand'&&a.box.u<a.box.T-3.5)).sort((a,b)=>(a.platz-this.x(a))-(b.platz-this.x(b)));return z&&z.box&&da(z)?z:neu[0]||null},
  gelbText(){const G=this.gelb;return !G?'':({sammeln:'Boxen geschlossen',holen:'Pace Car kommt',hinter:'Boxen offen',stopps:'Boxenstopps',aufstellen:'Aufstellung',los:'Gleich Neustart',fcy:'Alle 80 km/h'})[G.ph]},
  kannGelb(){return !this.gelb&&!this.wunsch&&this.ende==null&&this.t>12&&this.runde<=this.runden-4},
  gelbStart(a){this.gelb={ph:this.D?'sammeln':'fcy',t:this.t,offen:false,weg:0,wer:a,v0:Math.max(...this.autos.map(b=>b.v)),n:this.runde}},
  // Full Course Yellow der Langstrecke: alle 80 km/h, Abstände bleiben, Boxeneinfahrt zu
- fcy(){const G=this.gelb;if(!G)return 99;if(this.t-G.t>38&&!(G.wer&&G.wer.box&&G.wer.box.ph==='dreh')){this.gelb=null;this.gruenT=this.t;return 99}return Math.max(this.st.gelb,G.v0-7*(this.t-G.t-.8))}
+ fcy(){const G=this.gelb;if(!G)return 99;if(this.t-G.t>(G.dauer??38)&&!(G.wer&&G.wer.box&&G.wer.box.ph==='dreh')){this.gelb=null;this.gruenT=this.t;return 99}return Math.max(this.st.gelb,G.v0-7*(this.t-G.t-.8))}
 };
 // Gelbphase auf dem Oval: Feld einfrieren, Pace Car, Boxenstopps, Aufstellung, Neustart
 const Gelblauf={

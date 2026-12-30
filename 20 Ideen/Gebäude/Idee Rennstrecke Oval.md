@@ -52,6 +52,10 @@ tags: [idee]
 
 „Die corvette kommt zu den GT3s“ (Simon, 30.12.2026, mit zwei Bildern)
 
+„Der Gibson V8 muss nochmal überarbeitet werden. Gleiches gilt für das Design. Beim Porsche 963 musst Du die Lampen vorne anpassen und der Audi ist noch zu kantig. Beim LMP2 ist die Front und das Heck noch verbesserungsbedürftig. Und die Standardansicht braucht eine Option für Gelbe Flaggen die ich aktivieren kann. Im Rennen müssten, sofern nicht passiert auch blaue und grüne Flaggen eingebaut werden in die LEDs und die Marschallposten“ (Simon, 30.12.2026)
+
+„Was du nicht eindeutig aus den Bildern erkennst recherchierst du bitte nach“ (Simon, 30.12.2026)
+
 ## Stand
 Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Tribünen, Licht, weitere Videowände und das Leben im Infield sind nach dem Vorschlag gebaut und von Simon angenommen; der Infield-Kurs bleibt nachts dunkel. Auch Parkplätze, Zufahrten und Eingänge sowie Sicherheit, Betriebshof und Verwaltung mit Museum sind nach dem freigegebenen Vorschlag gebaut. Was dort über den Vorschlag hinausgeht, ist mit *(Entwurf)* markiert. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
@@ -178,6 +182,8 @@ Die Regeln stammen aus dem Anhang H der FIA. Eine feste Bauform schreibt er nich
 | Personal | drei Personen in Orange | Kleidung nicht gelb oder rot |
 | Linie | gelb, 10 cm breit, 1 m neben der Bahn | gleiches Maß |
 
+**Flaggen:** An jedem Posten und im Starterstand schwenkt ein Marshal die Flagge, die zu seiner Lichttafel passt: Gelb, Doppelgelb vor einem Dreher, Grün, Blau, am Starterstand auch Weiß und Schwarz-weiß kariert. Bei Full Course Yellow zeigt jeder Posten eine gelbe Flagge, der Posten vor dem Dreher zwei. Beim NASCAR-Rennen trägt die blaue Flagge einen gelben Schrägstreifen *(Entwurf)*. Bedeutung nach [FIA, Anhang H](https://api.fia.com/system/files/documents/appendix_h_2026_published_19102026.pdf). Das Tuch misst 1,0 × 0,8 m *(Entwurf)*, vorgeschrieben sind mindestens 80 × 60 cm.
+
 ### Lichttafeln
 34 LED-Tafeln an der Strecke: 15 am Fangzaun des Ovals, 19 an den Marshallposten. Dazu je eine an Boxeneinfahrt und Boxenausfahrt. Am Zaun messen sie 1,5 × 1,5 m, an den Posten 97 × 97 cm *(Entwurf)*. Für Fangzäune am Oval ist keine Norm belegt.
 
@@ -186,9 +192,9 @@ Die Regeln stammen aus dem Anhang H der FIA. Eine feste Bauform schreibt er nich
 | grüner Rahmen | Strecke frei |
 | Gelb blinkend | Gelbphase am Oval |
 | Doppelgelb, diagonal wechselnd | Gefahr direkt vor dem Wagen, der sich gedreht hat |
-| FCY | alle 80 km/h im Langstreckenrennen |
+| FCY | alle 80 km/h, im Langstreckenrennen und im Training |
 | Grün blinkend | zehn Sekunden nach dem Start und jedem Neustart |
-| Blau mit Startnummer | dieser Wagen wird überrundet |
+| Blau mit Startnummer | dieser Wagen wird gleich überrundet; auf dem Infield-Kurs auch, wenn ein deutlich schnellerer Wagen aufläuft *(im Rennen über die FIA-Regel hinaus: Entwurf)* |
 | Weiß | letzte Runde, an Start/Ziel |
 | Schwarz-weiß kariert | Ziel |
 | Kreuz | Boxeneinfahrt geschlossen |
@@ -322,7 +328,7 @@ Die Hypercars haben einen gemeinsamen Grundaufbau mit offenen Radhäusern, Luftk
 
 | Wagen | Länge × Breite, Radstand | Aussehen | Quelle |
 |---|---|---|---|
-| Oreca 07 | 4,75 × 1,90 m, 3,01 m | Nr. 07 dunkelgrau mit Leiterbahnen, Nr. 37 schwarz und rot, Nr. 22 weinrot und gelb *(Auswahl und Nummern: Entwurf)* | [Oreca](https://www.oreca.com/en/manufacturer/prototype-oreca-07-en) |
+| Oreca 07 | 4,75 × 1,90 m, 3,01 m | Nr. 07 dunkelgrau mit Leiterbahnen, Nr. 37 schwarz und rot, Nr. 22 weinrot und gelb *(Auswahl und Nummern: Entwurf)* | [Oreca](https://www.oreca.com/en/manufacturer/prototype-oreca-07-en), [Le Mans Ultimate](https://lemansultimate.com/cars/oreca-07-gibson/) |
 
 **GT3-Klasse** (Form und Lackierung je Wagen nach den Fotos: Grill, Scheinwerfer, Haube, Öffnungen, Heck und Felgen; Rückansichten von AMG, Audi, Aston Martin und Mustang sind nicht belegt *(Entwurf)*)
 
@@ -343,7 +349,7 @@ Die Hypercars haben einen gemeinsamen Grundaufbau mit offenen Radhäusern, Luftk
 Die Rennserie lässt sich jederzeit wechseln: Training, Langstrecke, NASCAR oder IndyCar. Ein begonnenes Rennen bleibt stehen und läuft beim Zurückwechseln weiter.
 
 ### Training
-Die Standardansicht zeigt ein freies Training auf dem Infield-Kurs: 7 Hypercars, 3 LMP2 und 8 GT3 fahren jeder für sich. Zu Beginn stehen vier Wagen an der Box, die anderen sind auf der Strecke. Nach zwei bis sechs Runden kommt jeder wieder herein, tankt, wechselt Reifen und fährt weiter. Videowand und Rangliste reihen nach der besten Runde. Ein Ende gibt es nicht *(Entwurf)*. NASCAR und IndyCar fahren nur noch in ihren eigenen Rennen.
+Die Standardansicht zeigt ein freies Training auf dem Infield-Kurs: 7 Hypercars, 3 LMP2 und 8 GT3 fahren jeder für sich. Zu Beginn stehen vier Wagen an der Box, die anderen sind auf der Strecke. Nach zwei bis sechs Runden kommt jeder wieder herein, tankt, wechselt Reifen und fährt weiter. Videowand und Rangliste reihen nach der besten Runde. Ein Ende gibt es nicht *(Entwurf)*. Der Knopf „Gelbe Flagge“ löst dort Full Course Yellow aus: Alle fahren 80 km/h, nach einer Minute kommt Grün, mit „Gelb beenden“ auch früher *(Dauer: Entwurf)*. NASCAR und IndyCar fahren nur noch in ihren eigenen Rennen.
 
 ### NASCAR-Rennen
 NASCAR-Rennen auf dem Oval über 15 Runden mit 16 Wagen, Dauer rund acht Minuten, mit Gelbphase rund zehn. Das Tempo kommt aus der Rundenrechnung unten; dazu kommen Windschatten, Spurwechsel und Überholen. Jedes Rennen läuft anders aus. Die Wagen 2 und 12 tragen die Farben von den Fotos, die übrigen 14 sind erfunden *(Entwurf)*.
@@ -365,7 +371,7 @@ Jeder Wagen kommt in jedem Rennen mindestens einmal an die Box. Er verlässt die
 | Ablauf | erst die rechten, dann die linken Räder, Tanken aus der Kanne | alle vier Räder zugleich, Tanken mit Schlauch | erst tanken bei ausgeschaltetem Motor, dann Reifen |
 
 ### Gelbphasen
-Ein Wagen dreht sich ohne Berührung ins Gras und löst Gelb aus. Auf dem Infield-Kurs passiert das nur dort, wo keine Leitplanke im Weg steht. Das passiert in etwa zwei von drei Rennen von allein. Findet sich dafür gerade kein Wagen mit genug Platz, kommt Gelb ohne Dreher. Der Knopf „Gelbe Flagge“ löst eine Gelbphase aus, bis vier Runden vor Schluss.
+Ein Wagen dreht sich ohne Berührung ins Gras und löst Gelb aus. Auf dem Infield-Kurs passiert das nur dort, wo keine Leitplanke im Weg steht. Das passiert in etwa zwei von drei Rennen von allein. Findet sich dafür gerade kein Wagen mit genug Platz, kommt Gelb ohne Dreher. Der Knopf „Gelbe Flagge“ löst eine Gelbphase aus, im Rennen bis vier Runden vor Schluss, im Training jederzeit.
 
 - **Oval:** Boxen geschlossen, das Pace Car nimmt den Führenden auf, dann öffnen die Boxen und viele Wagen stoppen. Überrundete vor dem Führenden dürfen am Pace Car vorbei. Danach Aufstellung und Neustart, bei NASCAR in Zweierreihen, bei IndyCar hintereinander.
 - **Langstrecke:** Full Course Yellow. Alle fahren 80 km/h, die Abstände bleiben, die Boxeneinfahrt ist geschlossen. Ein Safety Car gibt es dort nicht *(Entwurf)*.
@@ -393,7 +399,7 @@ Der Klang ist berechnet und enthält keine fremden Aufnahmen. Abgestimmt ist er 
 | Ferrari 499P | V6 Biturbo | 8.000 ≈ | |
 | Aston Martin Valkyrie | 6,5-l-V12 ohne Turbo | 8.400 | [Aston Martin](https://www.astonmartin.com/en-us/models/valkyrie-lm/models-overlay-page---engineering?m=1) |
 | Peugeot 9X8 | 2,6-l-V6 Biturbo | 8.500 ≈ | [Wikipedia](https://en.wikipedia.org/wiki/Peugeot_9X8) |
-| Oreca 07 | 4,2-l-V8 ohne Turbo (Gibson) | 8.500 | [24h-en-piste](https://www.24h-en-piste.com) |
+| Oreca 07 | 4,2-l-V8 ohne Turbo (Gibson GK428), 603 PS | 9.000 | [Wikipedia](https://en.wikipedia.org/wiki/Gibson_GK428_engine) |
 | Corvette | 5,5-l-V8 mit flacher Kurbelwelle | 8.000 | [Wikipedia](https://en.wikipedia.org/wiki/Chevrolet_Corvette_Z06_GT3.R) |
 | Audi R8 | V10 | 8.500 | [IMSA](https://imsa.com/wp-content/uploads/sites/32/2021/07/08/TB-IWSC-21-26-Lime-Rock-BoP-Tables-07082021.pdf) |
 | Porsche 911 | 4,2-l-Boxer mit sechs Zylindern | 9.400 (Vorgänger: 9.500) | wie Audi |
@@ -403,7 +409,7 @@ Der Klang ist berechnet und enthält keine fremden Aufnahmen. Abgestimmt ist er 
 | Ford Mustang | 5,4-l-V8 | 8.000 ≈ | |
 | Toyota GR | 4,0-l-V8 Biturbo | 7.000 ≈ | |
 
-Vermessene Aufnahmen: NASCAR [1](https://www.youtube.com/watch?v=1PEkIlsa6MY), [2](https://www.youtube.com/watch?v=vKbhPThU9HE), [3](https://www.youtube.com/watch?v=ekLWAGg5j3k); IndyCar [1](https://www.youtube.com/watch?v=IyA_MPp_jho), [2](https://www.youtube.com/watch?v=MknHGiXVgaE); Ford GT41 [1](https://www.youtube.com/watch?v=puWMmkaLefQ); Porsche 963 [1](https://www.youtube.com/watch?v=hN7GhaingpQ), [2](https://www.youtube.com/watch?v=4kywZpZD5lo); Cadillac [1](https://www.youtube.com/watch?v=oF81RPy4tT8); BMW M Hybrid V8 [1](https://www.youtube.com/watch?v=IVWCh6HIqKo); Ferrari 499P [1](https://www.youtube.com/watch?v=569dPahAoN0); Audi R8 [1](https://www.youtube.com/watch?v=ZMkAzYahkQc); Porsche 911 [1](https://www.youtube.com/watch?v=mn8mERtF_wo); Aston Martin [1](https://www.youtube.com/watch?v=jOLgVECOVE8), [2](https://www.youtube.com/watch?v=3Xg0D5ykn5A); Mercedes-AMG [1](https://www.youtube.com/watch?v=mBhyimLMhPY); BMW M4 [1](https://www.youtube.com/watch?v=MxuKgndGCck); Ford Mustang [1](https://www.youtube.com/watch?v=XZ_8JwbU2YQ); Toyota GR [1](https://www.youtube.com/watch?v=xHMqc18q7wc).
+Vermessene Aufnahmen: NASCAR [1](https://www.youtube.com/watch?v=1PEkIlsa6MY), [2](https://www.youtube.com/watch?v=vKbhPThU9HE), [3](https://www.youtube.com/watch?v=ekLWAGg5j3k); IndyCar [1](https://www.youtube.com/watch?v=IyA_MPp_jho), [2](https://www.youtube.com/watch?v=MknHGiXVgaE); Ford GT41 [1](https://www.youtube.com/watch?v=puWMmkaLefQ); Porsche 963 [1](https://www.youtube.com/watch?v=hN7GhaingpQ), [2](https://www.youtube.com/watch?v=4kywZpZD5lo); Cadillac [1](https://www.youtube.com/watch?v=oF81RPy4tT8); BMW M Hybrid V8 [1](https://www.youtube.com/watch?v=IVWCh6HIqKo); Ferrari 499P [1](https://www.youtube.com/watch?v=569dPahAoN0); Gibson V8 im Oreca 07 [1](https://www.youtube.com/watch?v=HYV5ILrkt_4), [2](https://www.youtube.com/watch?v=H1L4hH6sUBw), [3](https://www.youtube.com/watch?v=N7qN9UBtaWY); Audi R8 [1](https://www.youtube.com/watch?v=ZMkAzYahkQc); Porsche 911 [1](https://www.youtube.com/watch?v=mn8mERtF_wo); Aston Martin [1](https://www.youtube.com/watch?v=jOLgVECOVE8), [2](https://www.youtube.com/watch?v=3Xg0D5ykn5A); Mercedes-AMG [1](https://www.youtube.com/watch?v=mBhyimLMhPY); BMW M4 [1](https://www.youtube.com/watch?v=MxuKgndGCck); Ford Mustang [1](https://www.youtube.com/watch?v=XZ_8JwbU2YQ); Toyota GR [1](https://www.youtube.com/watch?v=xHMqc18q7wc).
 
 ## Mitfahrt
 In der 3D-Ansicht fährt man in jedem der 20 Wagen mit, im Cockpit oder in der Außenansicht, erst aus dem Stand, dann in fliegenden Runden. Das Tempo ist berechnet: aus Haftung, Abtrieb, Luftwiderstand, Motorleistung und Überhöhung auf der Ideallinie. Reifenverschleiß, Verkehr und Schaltpausen fehlen. Die Fahrzeugwerte sind geschätzt und am Oval so eingestellt, dass sie zu echten Qualifikationsrunden passen *(Entwurf)*.

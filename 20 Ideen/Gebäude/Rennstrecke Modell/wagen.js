@@ -36,13 +36,15 @@ function haut(zs,quer,mitte=true){
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.setIndex(idx);g.computeVertexNormals();return g}
 // Jedes Dreieck holt seine Farbe aus der Ansicht, der es am meisten zugewandt ist
 // gr = [z, z]: nur davor gilt die Front-, nur dahinter die Heckansicht; Unterseiten, Radhäuser und Stufen dazwischen werden schwarz
-function bemalen(geo,L,gr){const g=geo.index?geo.toNonIndexed():geo,p=g.attributes.position,uv=[],A=new THREE.Vector3(),B=A.clone(),C=A.clone();
+function bemalen(geo,L,gr){const g=geo.index?geo.toNonIndexed():geo,p=g.attributes.position,sp=g.attributes.sp,uv=[],A=new THREE.Vector3(),B=A.clone(),C=A.clone();
  for(let i=0;i<p.count;i+=3){A.fromBufferAttribute(p,i);B.fromBufferAttribute(p,i+1);C.fromBufferAttribute(p,i+2);
   const n=B.clone().sub(A).cross(C.clone().sub(A)).normalize(),x=Math.abs(n.x),y=Math.abs(n.y),z=Math.abs(n.z);
   let a=z>x&&z>y*.9?(n.z<0?'vorn':'hinten'):x>y*.85?(n.x<0?'links':'rechts'):'oben';
-  if(gr&&gr[2]&&n.y>.12&&(A.z+B.z+C.z)/3<gr[2]&&(A.z+B.z+C.z)/3>gr[3]&&Math.max(A.y,B.y,C.y)>gr[4])a='oben';
-  if(gr&&(a==='oben'&&n.y<0||a==='vorn'&&(A.z+B.z+C.z)/3>gr[0]||a==='hinten'&&(A.z+B.z+C.z)/3<gr[1]||a==='seiten'&&Math.max(Math.abs(A.x),Math.abs(B.x),Math.abs(C.x))<.605&&(A.y+B.y+C.y)/3<.74&&A.y<.75))a='schwarz';
-  if(gr&&gr[5]&&(a==='links'||a==='rechts')&&n.x*(A.x+B.x+C.x)<0)a='oben';
+  if(gr&&gr!=='oben'&&gr[2]&&n.y>.12&&(A.z+B.z+C.z)/3<gr[2]&&(A.z+B.z+C.z)/3>gr[3]&&Math.max(A.y,B.y,C.y)>gr[4])a='oben';
+  if(gr&&gr!=='oben'&&(a==='oben'&&n.y<0||a==='vorn'&&(A.z+B.z+C.z)/3>gr[0]||a==='hinten'&&(A.z+B.z+C.z)/3<gr[1]||a==='seiten'&&Math.max(Math.abs(A.x),Math.abs(B.x),Math.abs(C.x))<.605&&(A.y+B.y+C.y)/3<.74&&A.y<.75))a='schwarz';
+  if(sp&&(a==='oben'||a==='links'||a==='rechts'))a=Math.max(sp.getX(i),sp.getX(i+1),sp.getX(i+2))>.5?'oben':n.x<0?'links':'rechts';
+  if(gr==='oben')a=n.y<-.3?'schwarz':'oben';
+  if(gr&&gr[5]&&gr!=='oben'&&(a==='links'||a==='rechts')&&n.x*(A.x+B.x+C.x)<0)a=Math.max(A.y,B.y,C.y)<.37&&A.z<gr[0]?'schwarz':'oben';
   for(const q of [A,B,C]){const [u,v]=a==='schwarz'?L.px('links',0,.02):a==='oben'?L.px(a,q.z,q.x):a==='links'||a==='rechts'?L.px(a,q.z,q.y):L.px(a,q.x,q.y);uv.push(u/L.c.width,1-v/L.c.height)}}
  g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));return g}
 const stufen=(a,b,n)=>Array.from({length:n+1},(_,i)=>a+(b-a)*i/n);
@@ -89,7 +91,7 @@ function umgebung(R){ // schlichter Himmel zum Spiegeln im Lack
  const c=document.createElement('canvas');c.width=c.height=64;const g=c.getContext('2d'),v=g.createRadialGradient(32,32,12,32,32,32);v.addColorStop(0,'rgba(0,0,0,.62)');v.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=v;g.fillRect(0,0,64,64);schattenbild=new THREE.CanvasTexture(c)}
 const stoff={};
 const kleinteil=()=>stoff.k||(stoff.k=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.55,envMap:ENV,envMapIntensity:.5,side:THREE.DoubleSide}));
-const leuchte=()=>stoff.l||(stoff.l=new THREE.MeshBasicMaterial({vertexColors:true}));
+const leuchte=()=>stoff.l||(stoff.l=new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide}));
 const glas=()=>stoff.g||(stoff.g=new THREE.MeshStandardMaterial({color:linear(0x1d2a33),roughness:.05,envMap:ENV,transparent:true,opacity:.42,side:THREE.DoubleSide,depthWrite:false}));
 // Kleinteile, die jeder Wagen dieser Bauart hat; der Strahl von außen findet die Stelle auf der Karosserie
 function zubehoer(art,koerper,L,t,l,o){const S=0x0d0f11,R=0xd8202a,M=0x9aa0a6,m=koerper.map(g=>new THREE.Mesh(g,new THREE.MeshBasicMaterial({side:THREE.DoubleSide}))),c=new THREE.Raycaster(),X=new THREE.Vector3(),Y=new THREE.Vector3(),wirf=(p,r)=>{c.set(X.set(...p),Y.set(...r));const h=c.intersectObjects(m);return h.length?h[0].point:null};
@@ -114,7 +116,7 @@ function zubehoer(art,koerper,L,t,l,o){const S=0x0d0f11,R=0xd8202a,M=0x9aa0a6,m=
    const an={BMW:[[0,.30,.30]],Toyota:[[0,.35,.08]],AMG:[[-.15,.3,.16]],Porsche:[[-.12,.32,.26]],Ford:[[0,.4,.12]],Audi:[[.1,.35,.12]],Aston:[[-.1,.2,.16],[.12,.34,.30]]}[o.rad]||[];for(const [x,z,h] of an)t.stab(S,[x,oben(x,s1+z)-.01,s1+z],[x,oben(x,s1+z)+h,s1+z+.05],.005);t.kiste(S,-.10,.10,oben(0,s1+.16)-.01,oben(0,s1+.16)+.04,s1+.10,s1+.24);l.kiste(0xff2018,-.05,.05,.46,.53,hinten(0,.5),hinten(0,.5)+.02)}}
 function fertig(art,koerper,lack,teile,licht,raeder,o={}){const extra=new Teile();zubehoer(art,koerper,lack,teile,extra,o);
  const w=new THREE.Group(),m=new THREE.MeshStandardMaterial({map:lack.textur(),roughness:o.matt||.36,envMap:ENV,envMapIntensity:.55});
- for(const g of koerper)w.add(new THREE.Mesh(bemalen(g,lack,o.grenze),m));w.add(teile.netz(kleinteil()));if(licht)w.add(licht.netz(leuchte()));w.add(extra.netz(leuchte()));
+ for(const g of koerper)w.add(new THREE.Mesh(bemalen(g,lack,g.ganz||o.grenze),m));w.add(teile.netz(kleinteil()));if(licht)w.add(licht.netz(leuchte()));w.add(extra.netz(leuchte()));
  const ra=o.rad||art,rm=stoff['r'+ra]||(stoff['r'+ra]=new THREE.MeshStandardMaterial({map:o.rad?radGT(o.rad):radtextur(art),roughness:.8}));
  w.raeder=raeder.map(([x,z,r,b])=>{const k=stoff.f||(stoff.f={}),n=r+'/'+b,q=new THREE.Mesh(k[n]||(k[n]=rad(r,b)),rm);q.position.set(x,r,z);q.r=r;w.add(q);return q});
  const s=new THREE.Mesh(stoff.s||(stoff.s=new THREE.PlaneGeometry(2.7,5.9)),stoff.sm||(stoff.sm=new THREE.MeshBasicMaterial({map:schattenbild,transparent:true,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2})));
@@ -188,25 +190,27 @@ function gtform(o){const [Z0,Z1]=o.Z,a=o.a,e=o.e,[s0,s1]=o.ws,he=o.he,f=kurve(o.
  const bug=(x,y)=>sv*Math.pow(Math.min(1.02,Math.abs(x)),2.8)+rv*(y-.32),heck=(x,y)=>-sh*Math.pow(Math.min(1.02,Math.abs(x)),2.8)-rh*(y-.45);
  const biege=(x,y,z)=>z+(z<a+lv?bug(x,y)*(1-(z-a)/lv):0)+(z>e-lh?heck(x,y)*(1-(e-z)/lh):0);
  const boden=kurve([[a,.13],[a+.25,.10],[Z1+.3,.10],[e,o.bh||.30]]);
- const ring=z=>{const v=Math.max(0,1-(z-a)/.12),h=Math.max(0,1-(e-z)/.08),ab=.055*v*v+.03*h*h,w=W(z)-.05*v*v-.03*h*h,B=boden(z);let Y=B;for(const q of o.Z){const dz=Math.abs(z-q);if(dz<RH)Y=Math.max(Y,RM+Math.sqrt(RH*RH-dz*dz))}
+ const weich=(p,ab,n)=>{let u=p.slice(0,ab),q=p.slice(ab);for(let k=0;k<n;k++){const r=[q[0]];for(let i=0;i<q.length-1;i++){const [A,B]=[q[i],q[i+1]];r.push([A[0]*.75+B[0]*.25,A[1]*.75+B[1]*.25],[A[0]*.25+B[0]*.75,A[1]*.25+B[1]*.75])}r.push(q[q.length-1]);q=r}return u.concat(q)};
+ const ring0=z=>{const v=Math.max(0,1-(z-a)/.12),h=Math.max(0,1-(e-z)/.08),ab=.055*v*v+.03*h*h,w=W(z)-.05*v*v-.03*h*h,B=boden(z);let Y=B;for(const q of o.Z){const dz=Math.abs(z-q);if(dz<RH)Y=Math.max(Y,RM+Math.sqrt(RH*RH-dz*dz))}
   const F=Math.max(f(z)-ab,Y+.07),D=d(z)-ab,k=o.kante||.80;
-  return[[0,B],[.21,B],[.41,B],[.60,B],[.60,Y],[.60+(w-.63)*.5,Y],[w-.03,Y],[w-.004,Y+.012],[w,Y+(F-Y)*.40],[w-.012,Y+(F-Y)*.70],[w-.045,F-(F-Y)*.10],[w-.11,F-.006],[w*k,F],[w*k-.09,F*.62+D*.38],[w*k-.20,D+.012],[.34,D+.006],[.17,D+.006+(o.wulst||.02)*.55],[0,D+(o.wulst||.02)]]};
+  return[[0,B],[.21,B],[.41,B],[.60,B],[.60,Y],[.60+(w-.63)*.5,Y],[w-.03,Y],[w-.004,Y+.012],[w,Y+(F-Y)*.40],...(o.rund?[[w-.022,Y+(F-Y)*.70],[w-.080,F-(F-Y)*.12],[w-.165,F-.010]]:[[w-.012,Y+(F-Y)*.70],[w-.045,F-(F-Y)*.10],[w-.11,F-.006]]),[w*k,F],[w*k-.09,F*.62+D*.38],[w*k-.20,D+.012],[.34,D+.006],[.17,D+.006+(o.wulst||.02)*.55],[0,D+(o.wulst||.02)]]},ring=z=>o.rund?weich(ring0(z),7,o.rund):ring0(z);
  const S=new Set(),add=z=>{if(z>=a&&z<=e)S.add(Math.round(z*1000)/1000)};for(const q of [0,.03,.07,.12,.19,.27])add(a+q);for(const q of [0,.03,.08])add(e-q);
  for(const q of o.Z){add(q-RH-.003);add(q+RH+.003);for(let i=0;i<=14;i++)add(q-RH*.9999*Math.cos(i/14*Math.PI))}for(const q of [zc,zc+lc,zi,zi+li])add(q);
- let zs=[...S].sort((p,q)=>p-q);zs=zs.flatMap((z,i)=>{const n=i<zs.length-1?Math.ceil((zs[i+1]-z)/.12):1;return Array.from({length:n},(_,j)=>z+(j?(zs[i+1]-z)*j/n:0))});
+ let zs=[...S].sort((p,q)=>p-q);zs=zs.flatMap((z,i)=>{const n=i<zs.length-1?Math.ceil((zs[i+1]-z)/(o.rund?.06:.12)):1;return Array.from({length:n},(_,j)=>z+(j?(zs[i+1]-z)*j/n:0))});
  const pos=[],idx=[],voll=z=>{const h=ring(z);return h.concat(h.slice(1,-1).reverse().map(([x,y])=>[-x,y]))},R=zs.map(voll),K=R[0].length;
  R.forEach((q,i)=>q.forEach(([x,y])=>pos.push(x,y,biege(x,y,zs[i]))));for(let i=0;i<zs.length-1;i++)for(let j=0;j<K;j++){const p=i*K+j,q=i*K+(j+1)%K;j<K/2?idx.push(p,q,p+K,q,q+K,p+K):idx.push(p,q,q+K,p,q+K,p+K)}
  // Bug und Heck als gewölbte Flächen aus Ringen
  for(const [i,um] of [[0,1],[zs.length-1,0]]){let vor=i*K;const q=R[i],yc=(q[0][1]+q[K>>1][1])/2;for(const s of [.90,.74,.54,.30,0]){const n=pos.length/3;for(const [x,y] of q){const X=x*s,Y=yc+(y-yc)*s;pos.push(X,Y,zs[i]+(um?bug:heck)(X,Y))}for(let j=0;j<K;j++){const A=vor+j,B=vor+(j+1)%K,C=n+j,D=n+(j+1)%K;const v=j<K/2;um?(v?idx.push(A,C,B,B,C,D):idx.push(A,C,D,A,D,B)):(v?idx.push(A,B,C,B,D,C):idx.push(A,B,D,A,D,C))}vor=n}}
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.setIndex(idx);
+ if(o.rund){const H=(K+2)/2,q=[];for(let i=0;i<pos.length/3;i++){const j=i%K,u=Math.min(j,K-j);q.push(u<7?0:(u-7)/(H-8)*10+7>11.1?1:0)}g.setAttribute('sp',new THREE.Float32BufferAttribute(q,1))}
  // Kanzel
- const gx=kurve(o.gx),rx=kurve(o.rx),kz=[s0,s0+.05,...stufen(s0+.12,s1,5),...stufen(s1+.10,he-.12,9),he-.04,he],kp=[],ki=[],quer=z=>{const T=Math.max(r(z),d(z)+.004),D=d(z)-.05,G=gx(z),X=Math.min(rx(z),G-.02),h=T-D,q=[[G+.02,D],[G,D+.05+(h-.05)*.12],[G+(X-G)*.45,D+.05+(h-.05)*.50],[X+.02,T-Math.min(.075,h*.35)],[X-.05,T-Math.min(.022,h*.12)],[X*.55,T-.004],[0,T]];return q.concat(q.slice(0,-1).reverse().map(([x,y])=>[-x,y]))},KK=13;
+ const gx=kurve(o.gx),rx=kurve(o.rx),kz=o.rund?[s0,s0+.03,...stufen(s0+.07,s1,12),...stufen(s1+.05,he-.08,24),he-.04,he]:[s0,s0+.05,...stufen(s0+.12,s1,5),...stufen(s1+.10,he-.12,9),he-.04,he],kp=[],ki=[],quer=z=>{const T=Math.max(r(z),d(z)+.004),D=d(z)-.05,G=gx(z),X=Math.min(rx(z),G-.02),h=T-D;let q=[[G+.02,D],[G,D+.05+(h-.05)*.12],[G+(X-G)*.45,D+.05+(h-.05)*.50],...(o.rund?[[X+.025,T-Math.min(.115,h*.42)],[X-.075,T-Math.min(.034,h*.14)]]:[[X+.02,T-Math.min(.075,h*.35)],[X-.05,T-Math.min(.022,h*.12)]]),[X*.55,T-.004],[0,T]];if(o.rund)q=weich(q,0,o.rund);return q.concat(q.slice(0,-1).reverse().map(([x,y])=>[-x,y]))},KK=quer((s0+s1)/2).length;
  kz.forEach(z=>quer(z).forEach(([x,y])=>{const v=Math.max(0,1-(z-s0)/(s1-s0+.1)),h=Math.max(0,1-(he-z)/.7);kp.push(x,y,z+.20*v*x*x/.5-.12*h*x*x/.5)}));for(let i=0;i<kz.length-1;i++)for(let j=0;j<KK-1;j++){const p=i*KK+j,q=p+1;ki.push(p,q,p+KK,q,q+KK,p+KK)}
- const k=new THREE.BufferGeometry();k.setAttribute('position',new THREE.Float32BufferAttribute(kp,3));k.setIndex(ki);
- const rumpf=kanten(g),P=rumpf.attributes.position,Q=rumpf.attributes.normal,nk=new THREE.Vector3();
+ const k=new THREE.BufferGeometry();k.setAttribute('position',new THREE.Float32BufferAttribute(kp,3));k.setIndex(ki);if(o.rund)k.setAttribute('sp',new THREE.Float32BufferAttribute(kz.flatMap(()=>Array.from({length:KK},(_,j)=>{const u=Math.min(j,KK-1-j);return u/((KK-1)/2)*6>3.45?1:0})),1));
+ const rumpf=kanten(g,o.rund?48:34),P=rumpf.attributes.position,Q=rumpf.attributes.normal,nk=new THREE.Vector3();
  // Bug- und Heckfläche bekommen ihre Normalen aus der Wölbung selbst, sonst blitzen einzelne Dreiecke auf
  for(let i=0;i<P.count;i+=3)for(const [h,z0,s] of [[bug,a,-1],[heck,e,1]])if([0,1,2].every(j=>Math.abs(P.getZ(i+j)-z0-h(P.getX(i+j),P.getY(i+j)))<1e-4))for(let j=0;j<3;j++){const x=P.getX(i+j),y=P.getY(i+j);nk.set(-(h(x+.01,y)-h(x-.01,y))/.02,-(h(x,y+.01)-h(x,y-.01))/.02,1).multiplyScalar(s).normalize();Q.setXYZ(i+j,nk.x,nk.y,nk.z)}
- return{rumpf,kanzel:kanten(k,40),W,f,d,r,vz:(x,y)=>a+bug(x,y),hz:(x,y)=>e+heck(x,y),zc,zi}}
+ return{rumpf,kanzel:kanten(k,o.rund?62:40),W,f,d,r,vz:(x,y)=>a+bug(x,y),hz:(x,y)=>e+heck(x,y),zc,zi}}
 // Rad je Wagen: Speichenzahl, Doppelspeichen, Farben von Felge, Nabe, Scheibe, Sattel und Reifenschrift
 const RAD={BMW:[10,0,'#33363b','#8c9096','#6d7075','#8f949a','#f0f0f0'],Toyota:[10,1,'#303338','#c4a57a','#77797d','#8f949a','#e9d04a'],AMG:[10,1,'#3a3d42','#d4b04a','#66696d','#c9a13a','#17181a'],Porsche:[10,1,'#4c4f55','#e2231a','#cfc9b8','#e2231a','#e8edf2'],Ford:[10,1,'#8b9097','#3a3d42','#5d6065','#c9a13a','#f2cf1c'],Audi:[10,1,'#34373c','#8c9096','#66696d','#c43a2c','#ea3348'],Aston:[7,1,'#303338','#8c9096','#66696d','#c43a2c','#e2e81c'],
  // Hypercars; achter Wert: Farbe der ganzen Reifenflanke
@@ -310,13 +314,13 @@ const GT={
    // Heck: drei senkrechte Leuchten je Seite
    M.p('hinten',K,[[0,.88],[.94,.88],[.92,.70],[0,.70]]);for(let i=0;i<3;i++)for(const s of [-1,1]){const x=s*(.52+i*.14);l.kiste(0xff2a20,x-.036,x+.036,.725,.86,M.H(x,.79)-.01,M.H(x,.79)+.014)}M.p('hinten',G,[[.40,.66],[.98,.66],[.98,.52],[.60,.52]]);L.text('hinten','SPEEDWAY',0,.60,.085,G);M.p('hinten',A,[[0,.46],[.72,.46],[1.0,.40],[1.0,0],[0,0]]);M.p('hinten',K,[[0,.42],[.62,.42],[.72,.30],[.66,.05],[0,.05]])},hals:'schwan',spiegel:0x212969},
  // 4,599 x 1,997 x 1,171 m, Radstand 2,70 m; Mittelmotor, Kanzel weit vorn
- 'Audi R8 LMS GT3':{nr:'15',rad:'Audi',grund:'#d3d4d9',ziffer:'#101214',Z:[-1.36,1.34],a:-2.20,e:2.12,vorn:[.30,.34],hinten:[.12,-.05],w:[.94,.995,.90,.998,.93],cut:[.46,.05],ein:[.86,.30],kante:.76,wulst:.03,
+ 'Audi R8 LMS GT3':{nr:'15',rad:'Audi',rund:2,grund:'#d3d4d9',ziffer:'#101214',Z:[-1.36,1.34],a:-2.20,e:2.12,vorn:[.40,.34],hinten:[.24,-.05],w:[.94,.995,.90,.998,.93],cut:[.44,.14],ein:[.86,.30],kante:.76,wulst:.03,
   f:[[-2.20,.55],[-2.02,.665],[-1.36,.835],[-.8,.815],[.1,.80],[.7,.875],[1.34,.925],[1.8,.90],[2.12,.86]],d:[[-2.20,.53],[-2.0,.62],[-1.36,.735],[-.98,.825],[-.1,.85],[.8,.89],[1.6,.915],[2.12,.89]],r:[[-1.0,.82],[-.88,.875],[-.18,1.14],[.10,1.172],[.45,1.155],[1.1,1.04],[1.7,.935],[1.95,.905]],ws:[-1.0,-.18],he:1.95,
   gx:[[-1.0,.72],[-.2,.775],[.45,.76],[1.95,.60]],rx:[[-1.0,.55],[-.18,.575],[.45,.56],[1.95,.44]],seite:[[-.58,.845],[-.12,1.065],[.16,1.105],[.46,1.075],[.56,.89],[.1,.845]],saeule:.40,sitz:.10,fl:[1.90,1.26],schwanz:.03,
-  mal(M){const {L,l,t}=M,R='#ea3348',G='#8d8f96',K='#15161a',H='#f2f2f5';let z=5;const q=()=>(z=z*16807%2147483647)/2147483647;
+  mal(M){const {L,l,t}=M,R='#ea3348',G='#8d8f96',K='#15161a',H='#f2f2f5';let z=5;const q=()=>(z=z*16807%2147483647)/2147483647,feld=(b,f,x0,x1,y0,y1,um)=>L.innen(b,e=>{const g=L.g,[a,c]=L.px(e,x0,y0),[d,h]=L.px(e,x1,y1),v=g.createLinearGradient(um?d:a,0,um?a:d,0);v.addColorStop(0,f);v.addColorStop(.45,f);v.addColorStop(1,f+'00');g.fillStyle=v;g.fillRect(Math.min(a,d),Math.min(c,h),Math.abs(d-a),Math.abs(h-c))});
    // Pixelmuster in Rot, Grau und Weiß
-   L.flaeche('seiten',R,[[-2.3,.62],[-1.0,.80],[-.2,.80],[.46,.74],[.46,.30],[-.95,.30],[-2.3,.30]]);L.flaeche('seiten',R,[[1.35,.92],[2.3,.92],[2.3,.52],[1.76,.66],[1.6,.78]]);for(let i=0;i<54;i++){const a=-2.1+q()*4,b=.24+q()*.58,c=.12+q()*.40,d=.04+q()*.11;L.flaeche('seiten',[R,H,R,G,K,H,'#c4c5ca','#f28a96'][q()*8|0],[[a,b+d],[a+c,b+d],[a+c,b],[a,b]])}
-   L.flaeche('oben',R,[[-2.0,.18],[-1.0,.10],[-1.0,.60],[-1.8,.62]]);L.flaeche('oben',G,[[-1.95,-.66],[-1.0,-.70],[-1.0,-.34],[-1.7,-.30]]);for(let i=0;i<26;i++){const a=-2.0+q()*1.0,b=-.72+q()*1.4,c=.16+q()*.4,d=.05+q()*.13;L.flaeche('oben',[R,G,H,'#f28a96',H][q()*5|0],[[a,b],[a+c,b],[a+c,b+d],[a,b+d]])}L.flaeche('oben',R,[[-.16,.20],[1.0,.20],[1.0,.50],[-.16,.54]]);
+   L.flaeche('seiten',R,[[-2.3,.62],[-1.0,.80],[-.2,.80],[.46,.74],[.46,.30],[-.95,.30],[-2.3,.30]]);L.flaeche('seiten',R,[[1.35,.92],[2.3,.92],[2.3,.52],[1.76,.66],[1.6,.78]]);for(let i=0;i<40;i++){const a=-2.1+q()*3.9,b=.24+q()*.56,c=.22+q()*.50,d=.06+q()*.13;feld('seiten',[R,H,R,G,'#7c1f2c',H,'#c4c5ca','#f28a96'][q()*8|0],a,a+c,b,b+d,q()<.5)}
+   L.flaeche('oben',R,[[-2.0,.18],[-1.0,.10],[-1.0,.60],[-1.8,.62]]);L.flaeche('oben',G,[[-1.95,-.66],[-1.0,-.70],[-1.0,-.34],[-1.7,-.30]]);for(let i=0;i<22;i++){const a=-2.0+q()*1.0,b=-.72+q()*1.4,c=.25+q()*.5,d=.07+q()*.15;feld('oben',[R,G,H,'#f28a96',H][q()*5|0],a,a+c,b,b+d,q()<.5)}L.flaeche('oben',R,[[-.16,.20],[1.0,.20],[1.0,.50],[-.16,.54]]);
    for(let a=-1.9;a<-1.0;a+=.16)for(let b=-.54;b<.56;b+=.18){L.strich('oben',K,.008,[[a-.035,b],[a+.035,b]]);L.strich('oben',K,.008,[[a,b-.035],[a,b+.035]])}for(let a=-.74;a<.4;a+=.15)for(const b of [.38,.52,.66]){L.strich('seiten',K,.008,[[a-.035,b],[a+.035,b]]);L.strich('seiten',K,.008,[[a,b-.035],[a,b+.035]])}
    // helle Blende (Sideblade) mit schwarzer Öffnung
    L.flaeche('seiten',H,[[.44,.86],[.72,.88],[.70,.36],[.50,.30]]);L.flaeche('seiten','#08090a',[[.52,.80],[.80,.86],[.84,.56],[.72,.40],[.60,.40],[.62,.60]]);L.strich('seiten',K,.014,[[.44,.86],[.50,.30]]);L.kreis('seiten','#9aa0a6',.72,.965,.045);L.kreis('seiten',K,.72,.965,.028);
@@ -456,16 +460,16 @@ function hyform(o){const [Z0,Z1]=o.Z,{a,e,rh:RR}=o,HM=.352,K=Object.fromEntries(
  const kg=new THREE.BufferGeometry();kg.setAttribute('position',new THREE.Float32BufferAttribute(kp,3));kg.setIndex(ki);
  return{rumpf,kanzel:kanten(kg,50),K,bug,heck}}
 // Hilfen zum Bemalen: p, s malen auf den Lack (beide Seiten); auf legt eine scharf begrenzte Fläche auf die Karosserie
-function malhilfe(X,o,L,t,l){const ab=new Abtast([X.rumpf,X.kanzel]),letzt={},an=(a,p,q,vor=0)=>{let v=ab.an(a,p,q);if(v===null)v=letzt[a]??{oben:.5,vorn:o.a+.3,hinten:o.e,links:-.9,rechts:.9}[a];letzt[a]=v;return v+vor*(a==='vorn'||a==='links'?-1:1)};
+function malhilfe(X,o,L,t,l){const ab=new Abtast([X.rumpf,X.kanzel,...(X.nase?[X.nase]:[])]),letzt={},an=(a,p,q,vor=0)=>{let v=ab.an(a,p,q);if(v===null)v=letzt[a]??{oben:.5,vorn:o.a+.3,hinten:o.e,links:-.9,rechts:.9}[a];letzt[a]=v;return v+vor*(a==='vorn'||a==='links'?-1:1)};
  const um=(b,p)=>b==='oben'?p.map(([z,x])=>[z,-x]):spiegeln(p),V=(x,y)=>an('vorn',x,y),H=(x,y)=>an('hinten',x,y),Y=(x,z)=>an('oben',x,z);
  const lage=(a,p,q,vor)=>{ab.t=null;const w=an(a,p,q),n=ab.normale(a),r=a==='oben'?[p,w,q]:a==='vorn'||a==='hinten'?[p,q,w]:[w,q,p];return r.map((c,i)=>c+n[i]*vor)};
  // Fläche mit Umriss in Ansicht a: vorn/hinten [x, y], oben [x, z], seiten [z, y]; wird fein geteilt und aufgelegt
- const auf=(a,f,p,T=t,vor=.011)=>{const R=a==='seiten'?[['links',p],['rechts',p]]:[[a,p],[a,p.map(([x,y])=>[-x,y])]];for(const [w,u] of R){const g=new THREE.ShapeGeometry(new THREE.Shape(u.map(q=>new THREE.Vector2(...q)))),q=g.attributes.position,D=[];for(let i=0;i<g.index.count;i+=3)D.push([0,1,2].map(j=>[q.getX(g.index.getX(i+j)),q.getY(g.index.getX(i+j))]));const aus=[];
-   while(D.length){const d=D.pop(),e=[0,1,2].map(j=>Math.hypot(d[j][0]-d[(j+1)%3][0],d[j][1]-d[(j+1)%3][1])),j=e.indexOf(Math.max(...e));if(e[j]>.042){const A=d[j],B=d[(j+1)%3],C=d[(j+2)%3],M=[(A[0]+B[0])/2,(A[1]+B[1])/2];D.push([A,M,C],[M,B,C])}else for(const z of d)aus.push(...lage(w,z[0],z[1],vor))}
+ const auf=(a,f,p,T=t,vor=.011,flach)=>{const R=a==='seiten'?[['links',p],['rechts',p]]:[[a,p],[a,p.map(([x,y])=>[-x,y])]];for(const [w,u] of R){const g=new THREE.ShapeGeometry(new THREE.Shape(u.map(q=>new THREE.Vector2(...q)))),q=g.attributes.position,D=[];for(let i=0;i<g.index.count;i+=3)D.push([0,1,2].map(j=>[q.getX(g.index.getX(i+j)),q.getY(g.index.getX(i+j))]));const aus=[];
+   while(D.length){const d=D.pop(),e=[0,1,2].map(j=>Math.hypot(d[j][0]-d[(j+1)%3][0],d[j][1]-d[(j+1)%3][1])),j=e.indexOf(Math.max(...e));if(e[j]>.042){const A=d[j],B=d[(j+1)%3],C=d[(j+2)%3],M=[(A[0]+B[0])/2,(A[1]+B[1])/2];D.push([A,M,C],[M,B,C])}else for(const z of d)aus.push(...(flach?[z[0],z[1],o.a+X.bug(z[0],z[1])-vor]:lage(w,z[0],z[1],vor)))}
    const h=new THREE.BufferGeometry();h.setAttribute('position',new THREE.Float32BufferAttribute(aus,3));T.geo(kanten(h,60),f)}};
  // Linie auf der Karosserie, gleiche Ansichten wie auf
  const linie=(a,f,r,p,T=t,vor=.008)=>{for(const s of [1,-1])for(let k=0;k<p.length-1;k++){const w=a==='seiten'?(s>0?'rechts':'links'):a,m=a==='seiten'?1:s,n=Math.max(1,Math.ceil(Math.hypot(p[k+1][0]-p[k][0],p[k+1][1]-p[k][1])/.10)),q=i=>lage(w,m*(p[k][0]+(p[k+1][0]-p[k][0])*i/n),p[k][1]+(p[k+1][1]-p[k][1])*i/n,vor);for(let i=0;i<n;i++)T.stab(f,q(i),q(i+1),r);if(p.every(q=>q[0]===0)&&a!=='seiten'&&s>0&&k===p.length-2)return}};
- const M={L,l,t,V,H,Y,auf,linie,seite:(s,z,y)=>an(s>0?'rechts':'links',z,y),p:(b,f,p)=>{L.flaeche(b,f,p);if(b!=='seiten')L.flaeche(b,f,um(b,p))},s:(b,f,w,p)=>{L.strich(b,f,w,p);if(b!=='seiten')L.strich(b,f,w,um(b,p))},
+ const M={L,l,t,V,H,Y,auf,linie,F:(x,y)=>o.a+X.bug(x,y),seite:(s,z,y)=>an(s>0?'rechts':'links',z,y),p:(b,f,p)=>{L.flaeche(b,f,p);if(b!=='seiten')L.flaeche(b,f,um(b,p))},s:(b,f,w,p)=>{L.strich(b,f,w,p);if(b!=='seiten')L.strich(b,f,w,um(b,p))},
   led:(p,r,f=0xf4faff)=>linie('vorn',f,r,p,l,.020),rot:(p,r)=>linie('hinten',0xff2a20,r,p,l,.010),
   punkt:(x,y,r,f=0xf4faff)=>{for(const s of [-1,1]){const g=new THREE.SphereGeometry(r,8,5);g.scale(1,1,.5);g.translate(s*x,y,V(s*x,y)-.018);l.geo(g,f)}},
   // Lamellen über einer Öffnung im Kotflügel
@@ -549,9 +553,11 @@ const HY={
    L.flaeche('seiten',K,[[-1.10,.66],[-.72,.60],[-.30,.50],[.10,.44],[.42,.26],[.95,.20],[.95,0],[-1.12,0]]);M.p('oben',K,[[-1.02,.66],[-.72,.60],[-.45,.72],[.05,.96],[-1.0,1.05]]);L.flaeche('seiten','#2b2e33',[[-.92,.52],[-.70,.50],[-.66,.22],[-.90,.22]]);
    // Kotflügel: rotes Feld mit schwarzer Öffnung und Lamellen, hinten weiß umrandet
    M.auf('oben',0xdc2430,[[.70,-1.98],[.90,-1.98],[.92,-1.66],[.68,-1.66]],t,.008);M.auf('oben',0x08090b,[[.68,-1.72],[.92,-1.72],[.92,-1.24],[.70,-1.24]]);M.kiemen(.80,.17,[-1.92,-1.86,-1.80],0x101114,.02);M.auf('oben',0xf4f4f1,[[.68,1.40],[.93,1.40],[.93,1.88],[.68,1.88]],t,.008);M.auf('oben',0x08090b,[[.70,1.54],[.91,1.54],[.91,1.86],[.70,1.86]]);M.kiemen(.80,.16,[1.44,1.49],0x101114,.02);
-   // Scheinwerfer: je zwei liegende Lichtblöcke in dunklem Glas
-   M.auf('vorn',0x0c1016,[[.52,.415],[.60,.52],[.93,.60],[.955,.46],[.80,.385]]);M.auf('vorn',0xd6e6ff,[[.585,.44],[.62,.485],[.745,.505],[.745,.45]],l,.024);M.auf('vorn',0xd6e6ff,[[.775,.455],[.775,.515],[.915,.55],[.925,.49]],l,.024);M.led([[.60,.505],[.92,.585]],.007);
-   M.p('vorn',P,[[.60,.37],[1.05,.44],[1.05,.10],[.62,.10]]);L.flaeche('seiten',P,[[-2.6,.40],[-1.94,.40],[-1.94,.10],[-2.6,.10]]);
+   // Scheinwerfer: flaches dunkles Glas, innen spitz; darin zwei Blöcke mit je zwei Lichtbalken, zusammen die vier Punkte
+   M.auf('vorn',0x0a0d12,[[.435,.392],[.52,.455],[.60,.480],[.925,.520],[.945,.500],[.905,.392],[.80,.378]]);
+   for(const [p,f,v] of [[[[.555,.392],[.60,.468],[.735,.484],[.725,.390]],0x6aa2ff,.018],[[[.755,.390],[.765,.488],[.905,.505],[.880,.396]],0x6aa2ff,.018],
+    [[[.580,.434],[.602,.464],[.732,.480],[.728,.446]],0xf2f8ff,.026],[[[.558,.393],[.574,.421],[.727,.428],[.723,.392]],0xf2f8ff,.026],[[[.763,.450],[.767,.484],[.902,.501],[.892,.462]],0xf2f8ff,.026],[[[.757,.392],[.761,.429],[.885,.439],[.877,.398]],0xf2f8ff,.026]])M.auf('vorn',f,p,l,v);
+   M.p('vorn',K,[[0,.325],[.46,.345],[.80,.372],[.80,.10],[0,.10]]);M.p('vorn',P,[[.80,.372],[1.05,.41],[1.05,.10],[.80,.10]]);L.flaeche('seiten',P,[[-2.6,.40],[-1.94,.40],[-1.94,.10],[-2.6,.10]]);
    L.text('seiten','6',1.93,.62,.17,W);L.text('seiten','SPEEDWAY',.70,.55,.075,W);L.text('oben','6',-1.72,0,.24,W,{dreh:90,rand:[[K,.03]]});M.s('oben','#101114',.0,[[0,0],[0,0]]);
    for(const s of [-1,1]){// Luftauslässe neben der Motorhaube
     t.geo(haut(stufen(1.02,1.75,6),z=>{const h=M.Y(.25,z)+.075*Math.sin(Math.min(1,(1.75-z)/.55)*1.5),b=.075*Math.min(1,(1.78-z)/.3);return[[0,.55],[b,.55],[b,h-.02],[b*.6,h],[0,h]]}).translate(s*.27,0,0),0x101114)}
@@ -644,44 +650,66 @@ const HY={
   diff:3,spiegel:[.88,.845,-1.00,0xf5c518]}
 };
 // ---- LMP2: Oreca 07, 4,745 x 1,895 x 1,045 m, Radstand 3,005 m. Einheitsklasse, daher eine Form in drei Lackierungen
-const ORECA={klasse:'P2',Z:[-1.50,1.505],a:-2.30,e:2.12,rh:.372,vorn:[.10,.30],nase:.20,hinten:[.02,0],cz:-1.04,dach:-.42,spitz:.26,hutze:[-.34,.60,.12,1.045],zf:null,lang:1,
- w:[[-2.30,.90],[-2.05,.93],[-1.5,.947],[-1.12,.945],[-1.05,.92],[-.94,.80],[-.55,.78],[-.1,.76],[.35,.84],[.75,.925],[1.1,.945],[2.12,.93]],u:[[-1.02,0],[-.85,.08],[-.2,.10],[.4,.16],[1.0,.03]],
- f:[[-2.30,.47],[-2.12,.60],[-1.88,.69],[-1.5,.725],[-1.18,.68],[-.98,.58],[-.8,.47],[-.2,.44],[.12,.50],[.42,.63],[.75,.70],[1.3,.725],[1.7,.70],[2.12,.60]],
- v:[[-2.30,.20],[-2.0,.235],[-1.5,.30],[-1.0,.38],[-.6,.40],[.2,.43],[1.0,.47],[1.6,.44],[2.12,.40]],n:[[-2.30,.27],[-2.0,.38],[-1.5,.52],[-1.04,.60],[-.4,.56],[.4,.54],[1.2,.50],[2.12,.42]],
- k:[[-2.30,.78],[-1.5,.79],[-.9,.72],[-.2,.69],[.6,.77],[1.3,.79],[2.12,.79]],i:[[-2.30,.52],[-1.5,.55],[-.95,.58],[-.2,.60],[.4,.60],[1.0,.56],[2.12,.56]],m:[[-2.30,.09],[-1.9,.20],[-1.5,.30],[-1.04,.42],[0,.46],[1.0,.32],[2.12,.12]],
- c:[[-1.04,.60],[-.92,.67],[-.45,.895],[-.12,.965],[.22,.97],[.75,.90],[1.3,.73],[1.8,.55],[2.08,.45]],g:[[-1.04,.36],[-.8,.50],[-.4,.555],[.2,.55],[.8,.40],[1.4,.22],[2.08,.08]],
- bm:[[-2.30,.14],[-1.9,.10],[1.7,.10],[2.12,.30]],bo:[[-2.30,.13],[-1.9,.10],[1.8,.13],[2.12,.24]],diff:3,
+// Maße laut Hersteller 4,745 x 1,895 x 1,045 m; Achsen und Umrisse aus Simons Seitenansicht gemessen.
+// Vorn liegt ein flaches Deck mit schmalem Nasenrücken, die Kotflügel stehen als Tropfen dahinter; hinten enden sie in offenen Kästen mit Lamellen
+const ORECA={klasse:'P2',Z:[-1.50,1.505],a:-2.17,e:2.22,rh:.372,vorn:[.17,.46],nase:0,hinten:[.03,.02],cz:-1.04,dach:-.42,spitz:.26,hutze:[-.40,.60,.115,1.035],zf:null,lang:1,dl:.05,
+ w:[[-2.17,.875],[-2.05,.915],[-1.9,.938],[-1.5,.947],[-1.12,.945],[-1.05,.92],[-.94,.80],[-.55,.78],[-.1,.76],[.35,.84],[.75,.925],[1.1,.945],[2.22,.942]],u:[[-1.02,0],[-.85,.08],[-.2,.10],[.4,.16],[1.0,.03]],
+ f:[[-2.17,.655],[-2.08,.685],[-1.88,.715],[-1.5,.728],[-1.18,.68],[-.98,.58],[-.8,.47],[-.2,.44],[.12,.50],[.42,.63],[.75,.70],[1.3,.725],[1.7,.71],[2.22,.655]],
+ v:[[-2.17,.15],[-2.0,.19],[-1.5,.30],[-1.15,.37],[-1.0,.40],[-.6,.40],[.2,.43],[1.0,.46],[1.6,.42],[2.22,.355]],n:[[-2.17,.16],[-2.0,.26],[-1.5,.46],[-1.15,.57],[-1.0,.60],[-.4,.56],[.4,.54],[1.2,.49],[2.22,.375]],
+ k:[[-2.17,.755],[-1.5,.79],[-.9,.72],[-.2,.69],[.6,.77],[1.3,.79],[2.22,.80]],i:[[-2.17,.56],[-1.5,.56],[-.95,.58],[-.2,.60],[.4,.60],[1.0,.56],[2.22,.60]],m:[[-2.17,.10],[-1.9,.18],[-1.5,.28],[-1.04,.40],[0,.46],[1.0,.32],[2.22,.10]],
+ c:[[-1.04,.60],[-.92,.67],[-.45,.895],[-.12,.965],[.22,.97],[.75,.90],[1.3,.73],[1.8,.53],[2.16,.40]],g:[[-1.04,.36],[-.8,.50],[-.4,.555],[.2,.55],[.8,.40],[1.4,.22],[2.16,.07]],
+ bm:[[-2.17,.10],[1.7,.10],[2.22,.30]],bo:[[-2.17,.15],[-1.9,.10],[1.8,.13],[2.22,.24]],diff:3,
+ // Deck und Nasenrücken als eigene Haut vor der Zelle
+ nasenform(){const D=kurve([[-2.49,.120],[-2.3,.165],[-2.0,.245],[-1.5,.335],[-1.15,.405],[-.86,.425]]),N=kurve([[-2.49,.122],[-2.465,.130],[-2.425,.205],[-2.3,.275],[-2.0,.405],[-1.5,.545],[-1.15,.612],[-.86,.585]]),M=kurve([[-2.49,.070],[-2.425,.080],[-2.3,.115],[-2.0,.185],[-1.5,.285],[-1.04,.385],[-.86,.42]]),W=kurve([[-2.49,.90],[-2.44,.935],[-2.08,.935],[-2.02,.60],[-.86,.60]]);
+  const zs=[-2.49,-2.475,-2.46,-2.445,-2.425,-2.39,-2.35,-2.30,...stufen(-2.22,-2.08,2),-2.02,...stufen(-1.94,-.86,13)];
+  const g=kanten(haut(zs,z=>{const d=D(z),h=N(z)-d,m=M(z),w=W(z),v=Math.max(0,Math.min(1,(z+2.49)/.3)),a=z<-2.03?.088:d-.03,p=[[0,.072],[.3,.072],[w,.072],[w,a],[Math.max(.60,w-.10),a+.004]];
+   // Das Deck fällt vor den Kotflügeln zum Splitter ab
+   for(const t of [.25,.5,.75,1])p.push([Math.max(.60,w-.10)+(.50-Math.max(.60,w-.10))*t,a+.004+(d-a-.004)*t*t*(3-2*t)]);
+   p.push([m+.060,d+.003*v],[m+.018,d+.010],[m-.004,d+h*.26],[m*.95,d+h*.62],[m*.85,d+h*.87],[m*.66,d+h*.975],[m*.34,d+h],[0,d+h+.003]);return p}),40);g.ganz='oben';return g},
  mal(M){const {L,l,t}=M,K='#0b0d0e',S=0x121416;this.lack(M);
-  // Leuchtengläser an der Stirnseite der Kotflügel, zwei Linsen übereinander
-  M.auf('vorn',0x1c2125,[[.65,.32],[.63,.54],[.67,.60],[.85,.60],[.885,.53],[.87,.29],[.70,.27]]);for(const y of [.505,.385]){M.auf('vorn',0x8d979f,[[.685,y-.045],[.675,y+.04],[.845,y+.045],[.845,y-.04]],t,.023);M.auf('vorn',0xf4faff,[[.72,y-.026],[.72,y+.024],[.81,y+.026],[.81,y-.022]],l,.034)}
-  M.linie('vorn',this.leiste,.011,[[.605,.36],[.605,.24],[.66,.205]],t,.014);
+  // Scheinwerfer: hohes dunkles Glas, dahinter der helle Einsatz mit vier runden Leuchten
+  M.auf('vorn',0x15191c,[[.60,.36],[.592,.47],[.60,.60],[.66,.655],[.80,.655],[.865,.60],[.885,.48],[.865,.36],[.81,.315],[.66,.315]],t,.012,1);M.auf('vorn',0x565e64,[[.655,.375],[.645,.56],[.69,.605],[.79,.605],[.825,.555],[.815,.375],[.77,.350],[.70,.350]],t,.018,1);M.auf('vorn',0x3b4247,[[.67,.475],[.668,.495],[.805,.495],[.805,.475]],t,.024,1);
+  for(const [x,y,r] of [[.695,.545,.030],[.775,.545,.026],[.70,.425,.028],[.772,.420,.030]]){for(const s of [-1,1]){const g=new THREE.TorusGeometry(r*1.22,.006,6,16);g.translate(s*x,y,M.F(s*x,y)-.028);t.geo(g,0x2a2f33)}for(const s of [-1,1]){const g=new THREE.SphereGeometry(r,14,8);g.scale(1,1,.45);g.translate(s*x,y,M.F(s*x,y)-.022);l.geo(g,0xf7fbff)}}
+  // Bremskühlung unter dem Glas mit farbiger Leiste
+  M.auf('vorn',0x050607,[[.60,.19],[.60,.275],[.72,.275],[.76,.19]],t,.010,1);{const p=[[.735,.284],[.612,.284],[.602,.272],[.600,.185]];for(const s of [-1,1])for(let i=0;i<3;i++)t.stab(this.leiste,[s*p[i][0],p[i][1],M.F(s*p[i][0],p[i][1])-.016],[s*p[i+1][0],p[i+1][1],M.F(s*p[i+1][0],p[i+1][1])-.016],.010)}
+  // Splitter: Endplatten, je zwei Leitbleche mit hochgezogener Kante, Stützen
+  for(const s of [-1,1]){t.platte(this.blech||S,s*.940,.014,[[-2.45,.066],[-2.47,.10],[-2.36,.165],[-2.02,.205],[-1.90,.20],[-1.90,.066]]);
+   for(const [y,z0,b] of [[.235,-2.235,.012],[.385,-2.145,0]]){const z=x=>M.V(s*x,y);M.brett(this.blech||S,[[s*.74,z(.74)+.03],[s*.80,z(.80)-.055],[s*.90,z0-.02],[s*.945,z0+.03],[s*.945,-1.90],[s*.86,-1.89]],y,.009);t.platte(this.blech||S,s*.942,.009,[[z0+.03,y],[z0+.09,y+.055],[-1.93,y+.075],[-1.90,y]])}
+   t.stab(0x9aa0a6,[s*.885,.088,-2.27],[s*.885,.24,-2.21],.006);t.stab(0x9aa0a6,[s*.885,.24,-2.20],[s*.885,.388,-2.13],.006)}
   // Radhausöffnungen oben auf den Kotflügeln
   M.auf('oben',0x050607,[[.60,-1.70],[.66,-1.74],[.84,-1.72],[.88,-1.66],[.88,-1.26],[.80,-1.20],[.62,-1.20]]);M.auf('oben',0x050607,[[.64,1.26],[.86,1.24],[.89,1.32],[.89,1.72],[.66,1.72]]);
   for(const s of [-1,1])for(const [a,b,z] of [[.60,.88,-1.74],[.64,.89,1.23]]){const y=M.Y(s*.74,z);t.kiste(S,Math.min(s*a,s*b),Math.max(s*a,s*b),y-.01,y+.020,z-.05,z+.03,.3)}
   // Flanke: Sockel mit drei Punkten, Einzug unter dem Seitenkasten, runder Einlass in der Zelle
   L.flaeche('seiten',K,[[-.60,.44],[-.50,.44],[-.36,.24],[.55,.20],[1.05,.20],[1.05,.10],[-.60,.10]]);for(let i=0;i<3;i++)L.kreis('seiten','#2f8fe0',-.665,.40-i*.085,.026);L.strich('seiten','#2a3033',.008,[[-1.08,.16],[-.60,.16],[-.60,.46],[-1.05,.50]]);
   for(const s of [-1,1]){const x=M.seite(s,.52,.70);const g=new THREE.TorusGeometry(.062,.012,6,18);g.rotateY(Math.PI/2);g.translate(x,.70,.52);t.geo(g,0x2a2f33);const h=new THREE.CircleGeometry(.058,16);h.rotateY(s*Math.PI/2);h.translate(x+s*.012,.70,.52);t.geo(h,0x040505)}
-  // zweites Leitblech je Seite, Stützen des Splitters
-  for(const s of [-1,1]){const z=M.V(s*.88,.40);M.brett(this.blech||S,[[s*.84,z],[s*.97,z+.07],[s*.985,-1.92],[s*.88,-1.90]],.40,.010);t.stab(0x9aa0a6,[s*.70,.08,M.V(s*.70,.2)-.06],[s*.70,.24,M.V(s*.70,.24)],.006)}
-  // Heck: Gitter unter dem Deck
-  L.flaeche('hinten',K,[[-1,.42],[1,.42],[1,0],[-1,0]])},
- hinten2(M){const {t,l}=M,S=0x121416,F=this.flosse||S,E=this.platte||S;
-  flosse(t,F,[[.28,.985],[.62,1.045],[1.96,1.045],[2.03,1.02],[2.05,.95],[1.98,.88],[2.0,.45],[1.2,.62],[.6,.80]],.026);t.kiste(S,-.05,.05,1.045,1.085,1.28,1.44);
-  for(const s of [-1,1]){t.platte(E,s*.930,.018,[[2.00,.72],[2.00,1.045],[2.30,1.045],[2.30,.74],[2.22,.60],[2.10,.60]]);t.platte(S,s*.930,.022,[[1.96,.20],[1.98,.56],[2.10,.62],[2.24,.62],[2.26,.20]]);l.stab(0xff2a20,[s*.944,.76,2.305],[s*.944,.98,2.305],.007);
-   // seitliche Lamellen und Leuchtenkästen mit Punkten
-   for(let i=0;i<4;i++)t.kiste(S,Math.min(s*.62,s*.92),Math.max(s*.62,s*.92),.29+i*.075,.300+i*.075,2.10,2.25);t.kiste(S,Math.min(s*.50,s*.945),Math.max(s*.50,s*.945),.13,.265,2.18,2.31);
-   for(let i=0;i<5;i++)for(let j=0;j<2;j++)if(i<3||j)l.kiste(0xff2a20,s*(.60+i*.055)-.014,s*(.60+i*.055)+.014,.175+j*.032,.193+j*.032,2.31,2.318);
-   t.platte(S,s*.05,.014,[[1.92,.90],[1.98,.99],[2.14,1.0],[2.14,.95],[2.02,.94],[2.0,.86]]);t.stab(0x6c7276,[s*.12,.34,2.10],[s*.46,.27,2.2],.007)}
-  fluegel(t,2.03,.90,.925,.24);t.kiste(S,-.60,.60,.36,.385,2.10,2.22).kiste(S,-.62,.62,.27,.285,2.16,2.25);for(const x of [-.40,-.2,.2,.40])t.kiste(S,x-.006,x+.006,.27,.38,2.10,2.24);t.kiste(0x0a0b0c,-.09,.09,.20,.34,2.10,2.26);
-  if(this.fluegeltext){const n=6;for(let i=0;i<n;i++)t.kiste(0xeef2f4,-.66+i*.23,-.52+i*.23,.944,.948,2.09,2.20)}},
- spiegel:[.82,.80,-.98,0x15181a]};
+  // Heck: unter der geschwungenen Deckkante alles schwarz
+  L.flaeche('hinten',K,[[-1,.70],[1,.70],[1,0],[-1,0]])},
+ hinten2(M){const {t,l}=M,S=0x121416,G=0x24282b,F=this.flosse||S,E=this.platte||S,e=2.22,W=parseInt((this.seitenteil||this.grund).slice(1),16);
+  // Finne bis zum Flügel, oben mit dem runden Durchbruch
+  const f=new THREE.Shape([[.28,.985],[.62,1.040],[1.90,1.042],[1.985,1.03],[2.02,.985],[2.035,.74],[2.06,.42],[1.9,.42],[1.2,.62],[.6,.80]].map(q=>new THREE.Vector2(...q))),h=new THREE.Path();h.absellipse(1.945,.945,.030,.048,0,7);f.holes.push(h);const g=new THREE.ExtrudeGeometry(f,{depth:.024,bevelEnabled:false});g.rotateY(-Math.PI/2);g.translate(.012,0,0);t.geo(g,F);
+  // Flügel mit schmalen, hohen Endplatten
+  for(const s of [-1,1]){t.platte(E,s*.936,.018,[[1.965,.80],[1.965,1.045],[2.255,1.045],[2.255,.78],[2.215,.66],[2.10,.64],[2.02,.70]]);l.stab(0xff2a20,[s*.948,.76,2.250],[s*.948,.96,2.258],.007);
+   // Kasten hinter dem Hinterrad: Außenwand, geschwungene Innenwand, Rahmen und drei Lamellen vor schwarzem Grund
+   t.platte(W,s*.934,.016,[[1.94,.24],[1.94,.665],[2.12,.660],[2.275,.640],[2.285,.235],[2.10,.235]]);const n=[[.925,.640],[.735,.655],[.690,.625],[.672,.52],[.645,.42],[.585,.370],[.30,.352],[0,.318]];
+   for(let i=0;i<n.length-1;i++)t.stab(i<5?S:G,[s*n[i][0],n[i][1],e+.060],[s*n[i+1][0],n[i+1][1],e+.060],.010);
+   for(let i=1;i<n.length-1;i++){const [a,b]=[n[i],n[i+1]],q=new THREE.BufferGeometry(),p=[[s*a[0],a[1],e-.06],[s*b[0],b[1],e-.06],[s*b[0],b[1],e+.06],[s*a[0],a[1],e-.06],[s*b[0],b[1],e+.06],[s*a[0],a[1],e+.06]];q.setAttribute('position',new THREE.Float32BufferAttribute(p.flat(),3));q.computeVertexNormals();t.geo(q,i<5?S:W)}
+   for(const [y,x] of [[.545,.68],[.455,.655],[.355,.60]])t.kiste(G,Math.min(s*x,s*.93),Math.max(s*x,s*.93),y,y+.008,e+.01,e+.058);t.kiste(G,s*.60-.005,s*.60+.005,.235,.368,e+.0,e+.058);t.kiste(G,s*.29-.005,s*.29+.005,.235,.345,e,e+.052);t.stab(0x9aa0a6,[s*.58,.262,e+.07],[s*.42,.292,e+.03],.005);
+   // Leuchtenkästen außen, nach unten abgeschrägt
+   const q=new THREE.Shape([[.47,.232],[.925,.232],[.947,.205],[.947,.115],[.915,.085],[.52,.055],[.47,.085]].map(([x,y])=>new THREE.Vector2(s*x,y))),k=new THREE.ExtrudeGeometry(q,{depth:.20,bevelEnabled:false});k.translate(0,0,e-.09);t.geo(k,0x191c1f);const zl=e+.112,R=(x0,x1,y0,y1,f)=>t.kiste(f,Math.min(s*x0,s*x1),Math.max(s*x0,s*x1),y0,y1,zl-.004,zl+.002);R(.50,.93,.095,.215,0x0b0c0d);R(.575,.675,.115,.195,0x2a2e31);R(.715,.865,.140,.185,0x2a2e31);
+   const p=(x,y,r,f)=>{const c=new THREE.CircleGeometry(r,10);c.translate(s*x,y,zl+.004);l.geo(c,f)};for(let i=0;i<4;i++)for(let j=0;j<3;j++)p(.590+i*.0235,.131+j*.024,.0088,0xff2a20);for(let i=0;i<5;i++)p(.735+i*.028,.1625,.0105,0xff5a2c)}
+  fluegel(t,2.00,.895,.925,.235);t.platte(S,0,.05,[[1.94,.80],[1.98,.90],[2.10,.915],[2.10,.89],[2.03,.86],[2.02,.76]]);
+  // Mitte: Querträger, Getriebe, ovale Regenleuchte, Finnen des Diffusors
+  t.kiste(0x0a0b0c,-.60,.60,.235,.318,e-.03,e+.03).kiste(S,-.60,.60,.215,.238,e-.06,e+.09);const w=new THREE.Shape([[-.14,.215],[.14,.215],[.14,.105],[0,.055],[-.14,.105]].map(q=>new THREE.Vector2(...q))),v=new THREE.ExtrudeGeometry(w,{depth:.16,bevelEnabled:false});v.translate(0,0,e-.11);t.geo(v,0x1c1f22);
+  const o=new THREE.SphereGeometry(1,16,8);o.scale(.060,.026,.022);o.translate(0,.275,e+.040);t.geo(o,0x2a2e31);l.kiste(0xff2018,-.030,.030,.267,.283,e+.060,e+.064);for(const x of [-.40,-.36,.36,.40])t.platte(S,x,.008,[[e-.10,.08],[e+.06,.09],[e+.06,.215],[e-.10,.215]]);
+  if(this.fluegeltext){const n=6;for(let i=0;i<n;i++)t.kiste(0xeef2f4,-.66+i*.23,-.52+i*.23,.938,.942,2.05,2.16)}},
+ spiegel:[.80,.80,-.98,0x15181a]};
 // Leiterbahnen: Linienzug mit Punkten an den Enden
 function bahn(M,b,f,p,w=.009){const {L}=M;M.s(b,f,w,p);for(const q of [p[0],p[p.length-1]]){L.kreis(b,f,q[0],q[1],.017);if(b!=='seiten')L.kreis(b,f,b==='oben'?q[0]:-q[0],b==='oben'?-q[1]:q[1],.017)}}
 Object.assign(HY,{
  'Oreca 07 LMP2':{...ORECA,nr:'07',rad:'Oreca',grund:'#23292b',matt:.42,leiste:0x2f8fe0,fluegeltext:1,
   lack(M){const {L}=M,C='#7fd4ea',W='#dfe6e8';
    for(let i=0;i<5;i++){const y=.03+i*.035;bahn(M,'oben',W,[[-1.08,y+.03],[-1.42,y+.03],[-1.56-i*.02,y*.75],[-1.86-i*.05,y*.75],[-1.96-i*.05,y*.4]])}for(let i=0;i<3;i++)bahn(M,'oben',W,[[-1.66,.33+i*.045],[-1.42,.33+i*.045],[-1.30,.37+i*.04]]);
-   L.text('oben','07',-1.86,-.37,.19,C,{dreh:90});L.flaeche('oben','#eef2f6',[[-1.95,.27],[-1.83,.27],[-1.83,.47],[-1.95,.47]]);L.text('oben','P2',-1.89,.37,.10,'#1f5fd0',{dreh:90});
+   L.text('oben','07',-2.20,-.40,.17,C,{dreh:90});L.flaeche('oben','#1f5fd0',[[-2.42,-.85],[-2.30,-.85],[-2.30,-.67],[-2.42,-.67]]);L.flaeche('oben','#eef2f6',[[-2.41,-.84],[-2.31,-.84],[-2.31,-.68],[-2.41,-.68]]);L.text('oben','P2',-2.36,-.76,.085,'#1f5fd0',{dreh:90});
    for(let i=0;i<5;i++)bahn(M,'seiten',W,[[.26+i*.015,.66+i*.035],[.44+i*.02,.66+i*.035],[.60+i*.02,.74+i*.035],[.95,.74+i*.035]]);for(let i=0;i<4;i++)bahn(M,'seiten',W,[[-.52,.60+i*.028],[-.24,.60+i*.028],[-.14,.66+i*.028],[.02,.66+i*.028]]);
    for(let i=0;i<5;i++)bahn(M,'seiten',W,[[.42+i*.05,.25+i*.018],[.62+i*.03,.28+i*.03],[.80+i*.02,.45+i*.03],[1.14,.52+i*.04]]);for(let i=0;i<2;i++)M.s('seiten',W,.008,[[-.56,.35-i*.05],[.10,.33-i*.05],[.36,.42-i*.05]]);
    L.text('seiten','07',.74,.555,.21,C,{schraeg:.15});L.text('seiten','LMP2',-.86,.36,.075,'#e8eef0');for(let i=0;i<4;i++)L.strich('seiten',W,.016,[[-.50+i*.012,.72+i*.035],[-.38+i*.012,.74+i*.035]])}},
@@ -706,27 +734,27 @@ Object.assign(HY,{
 function flosse(t,f,p,d){t.platte(f,0,d,p)}
 // Flügelblatt: vorn bei z, Höhe y, halbe Breite b, Tiefe c
 function fluegel(t,z,y,b,c,f=0x101214){t.platte(f,0,b*2-.03,[[0,0],[.06,.024],[.30,.036],[.64,.040],[1,.058],[1.01,.048],[.64,.016],[.30,-.004],[.08,-.010]].map(([u,h])=>[z+u*c,y+h]));t.kiste(f,-b+.02,b-.02,y+.050,y+.072,z+c-.006,z+c+.004)}
-function proto(name){const o={...HYF,...HY[name]},Z=o.Z,X=hyform(o),S=0x101214,L=new Lack(240),t=new Teile(),l=new Teile(),dach=new Teile();L.grund(o.grund);const M=malhilfe(X,o,L,t,l),{V,brett}=M,c=X.K.c,zs=o.dach,cz=o.cz;
+function proto(name){const o={...HYF,...HY[name]},Z=o.Z,X=hyform(o);if(o.nasenform)X.nase=o.nasenform();const S=0x101214,L=new Lack(240),t=new Teile(),l=new Teile(),dach=new Teile();L.grund(o.grund);const M=malhilfe(X,o,L,t,l),{V,brett}=M,c=X.K.c,zs=o.dach,cz=o.cz;
  L.flaeche('seiten','#0c0d0f',[[-2.65,.10],[2.65,.10],[2.65,0],[-2.65,0]]);o.mal(M);
  // Scheiben: vorn spitz, oben ein Blendstreifen; Seitenfenster mit Rahmen
  L.flaeche('oben','#151c21',[[cz+.03,-.05],[cz+.16,-.36],[cz+.42,-.62],[zs+.12,-.60],[zs,-.34],[zs-.02,0],[zs,.34],[zs+.12,.60],[cz+.42,.62],[cz+.16,.36],[cz+.03,.05]]);L.flaeche('oben','#0b0c0e',[[zs-.13,-.42],[zs+.06,-.42],[zs+.01,0],[zs+.06,.42],[zs-.13,.42],[zs-.16,0]]);L.text('oben','OVAL 1,5',zs-.065,0,.085,name==='Ferrari 499P'?'#f5c518':name.startsWith('Aston')?'#c9e01c':'#f2f4f6',{dreh:90});
  const h=c(zs+.3),q=c(-.75)*.92,F=[[zs-.30,.68],[zs+.02,h-.13],[zs+.30,h-.075],[zs+.72,h-.085],[zs+.92,h-.19],[zs+.78,.705]];L.flaeche('seiten','#1a2229',F);L.strich('seiten','#08090a',.016,[...F,F[0]]);L.strich('seiten','#0a0b0d',.040,[[zs+.40,.66],[zs+.44,h-.05]]);L.strich('seiten','rgba(4,5,6,.8)',.010,[[zs+.90,h-.2],[zs+.86,.56],[zs+.70,.30],[zs-.20,.32],[zs-.30,.66]]);
  if(o.zf){const [z,y]=o.zf;if(!name.startsWith('Aston')&&!name.startsWith('Ferrari')&&!name.startsWith('Porsche')&&!name.startsWith('Peugeot'))L.text('seiten',o.nr,z,y,.20,'#f4f6f8')}
  // Splitter folgt dem Bug, Endstücke, Unterboden, Schwellerkante
- const zv=Z[0]+o.rh+.03,zh=Z[1]-o.rh-.03;brett(S,[...stufen(-1,1,18).map(x=>[x*.99,o.a+X.bug(x*.95,.36)-.085+.045*x*x]),[.99,Z[0]-o.rh-.03],[-.99,Z[0]-o.rh-.03]],.060,.020);brett(0x08090a,[[-.62,-2.05],[.62,-2.05],[.62,zv],[-.62,zv]],.085,.012);
+ const zv=Z[0]+o.rh+.03,zh=Z[1]-o.rh-.03;if(!X.nase)brett(S,[...stufen(-1,1,18).map(x=>[x*.99,o.a+X.bug(x*.95,.36)-.085+.045*x*x]),[.99,Z[0]-o.rh-.03],[-.99,Z[0]-o.rh-.03]],.060,.020);brett(0x08090a,[[-.62,-2.05],[.62,-2.05],[.62,zv],[-.62,zv]],.085,.012);
  brett(S,[[-.94,zv+.02],[.94,zv+.02],[.965,-.4],[.965,zh-.04],[-.965,zh-.04],[-.965,-.4]],.066,.022);for(const s of [-1,1]){t.kiste(S,s*.955-.010,s*.955+.010,.088,.150,-.45,zh-.05);
-  const z=V(s*.93,.30);brett(S,[[s*.86,z-.03],[s*.99,z+.05],[s*1.0,Z[0]-o.rh-.05],[s*.92,Z[0]-o.rh-.05]],.30,.010);t.platte(S,s*.985,.012,[[z-.02,.07],[z+.04,.17],[Z[0]-o.rh-.03,.22],[Z[0]-o.rh-.03,.07]]);
+  const z=V(s*.93,.30);if(!X.nase)brett(S,[[s*.86,z-.03],[s*.99,z+.05],[s*1.0,Z[0]-o.rh-.05],[s*.92,Z[0]-o.rh-.05]],.30,.010);if(!X.nase)t.platte(S,s*.985,.012,[[z-.02,.07],[z+.04,.17],[Z[0]-o.rh-.03,.22],[Z[0]-o.rh-.03,.07]]);
   // Leitblech hinter dem Vorderrad
   if(!o.klasse)t.platte(S,s*.90,.014,[[zv+.02,.08],[zv+.04,.46],[zv+.18,.50],[zv+.36,.20],[zv+.44,.08]]);
   const [mx,my,mz,mf]=o.spiegel,g=new THREE.SphereGeometry(1,12,8);g.scale(.105,.050,.075);g.translate(s*mx,my,mz);t.geo(g,mf);t.kiste(0x9fb0bd,s*mx-.078,s*mx+.078,my-.030,my+.030,mz+.050,mz+.058).platte(S,s*mx*.97,.022,[[mz-.05,X.K.f(mz)*.8],[mz-.02,my],[mz+.05,my],[mz+.10,X.K.f(mz)*.8]])}
  // Diffusor mit Finnen
- brett(S,[[-.80,o.e-.45],[.80,o.e-.45],[.88,o.e+.24],[-.88,o.e+.24]],.30,.014);for(let i=-o.diff;i<=o.diff;i++){const x=i*.78/o.diff;t.platte(S,x,.012,[[o.e-.40,.08],[o.e+.27,.09],[o.e+.26,.31],[o.e-.36,.24]])}
+ const dl=o.dl??.24;brett(S,[[-.80,o.e-.45],[.80,o.e-.45],[.88,o.e+dl],[-.88,o.e+dl]],.30,.014);for(let i=-o.diff;i<=o.diff;i++){const x=i*.78/o.diff;t.platte(S,x,.012,[[o.e-.40,.08],[o.e+dl+.03,.09],[o.e+dl+.02,.31],[o.e-.36,.24]])}
  o.hinten2({...M,t:dach});
  // Dachhutze mit offenem Mund
  if(o.hutze){const [z0,z1,b,y]=o.hutze,hb=kurve([[z0,b],[z0+.25,b],[z1,b*.35]]),hh=kurve([[z0,y],[z0+.2,y+.005],[z1,c(z1)+.03]]);dach.geo(haut(stufen(z0,z1,9),z=>[[0,c(z)-.10],[hb(z)*1.12,c(z)-.10],[hb(z),hh(z)-.025],[hb(z)*.8,hh(z)],[0,hh(z)]]),S);dach.kiste(0x030404,-b*.82,b*.82,c(z0)+.004,y-.018,z0-.006,z0+.002)}
  // Bordkamera, Antenne, Regenlicht
- dach.kiste(S,-.05,.05,c(.1)+(o.hutze||name.startsWith('Peugeot')?.09:.0),c(.1)+(o.hutze||name.startsWith('Peugeot')?.15:.05),.02,.14).stab(S,[.20,c(-.1)-.05,-.1],[.20,c(-.1)+.26,-.04],.004);l.kiste(0xff2018,-.028,.028,.38,.43,o.e+.02,o.e+.03);
- const xv=X.K.w(Z[0])-.012-.145,xh=X.K.w(Z[1])-.012-.17,w=fertig('HY',[X.rumpf,X.kanzel],L,t,l,[-1,1].flatMap(s=>[[s*xv,Z[0],.352,.29],[s*xh,Z[1],.355,.34]]),{Z,rad:o.rad,matt:o.matt,dach:zs,cz,grenze:[Z[0]-o.rh,Z[1]+o.rh,zs+.02,cz+.02,X.K.n(cz)+.03,1]});w.sitz=[-.16,c(-.2)-.12,-.20];w.dach=dach.netz(kleinteil());w.add(w.dach);
+ dach.kiste(S,-.05,.05,c(.1)+(o.hutze||name.startsWith('Peugeot')?.09:.0),c(.1)+(o.hutze||name.startsWith('Peugeot')?.15:.05),.02,.14).stab(S,[.20,c(-.1)-.05,-.1],[.20,c(-.1)+.26,-.04],.004);if(!X.nase)l.kiste(0xff2018,-.028,.028,.38,.43,o.e+.02,o.e+.03);
+ const xv=X.K.w(Z[0])-.012-.145,xh=X.K.w(Z[1])-.012-.17,w=fertig('HY',[X.rumpf,X.kanzel,...(X.nase?[X.nase]:[])],L,t,l,[-1,1].flatMap(s=>[[s*xv,Z[0],.352,.29],[s*xh,Z[1],.355,.34]]),{Z,rad:o.rad,matt:o.matt,dach:zs,cz,grenze:[Z[0]-o.rh,Z[1]+o.rh,zs+.02,cz+.02,X.K.n(cz)+.03,1]});w.sitz=[-.16,c(-.2)-.12,-.20];w.dach=dach.netz(kleinteil());w.add(w.dach);
  return innenraum(w,.52,.66,cz+.34,-.16,.66,[[[.47,.66,cz+.30],[.36,c(zs)-.01,zs+.02]]],[c(zs)+.005,zs+.02])}
 
 // ---- IndyCar: 5,12 x 1,94 x 1,02 m, Radstand 2,98 bis 3,09 m

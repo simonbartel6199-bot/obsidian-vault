@@ -29,11 +29,32 @@ class Lichttafeln{
   return D.map((d,i)=>{const art=d[7],p=P[i];if(art===2)return G&&!G.offen?'kreuz':'frei';if(art===3)return G&&G.ph==='sammeln'?'rot':'gruen1';if(p<0)return'aus';
    if(ren.ende!=null)return art===1?'ziel':'frei';if(ren.t<=5)return'gelb1';if(G)return i===dopp?'doppel':lang?'FCY':'gelb';
    if(art===1&&ren.rang[0].s>=(ren.runden-1)*N)return'weiss';if(vor)return'gruen';
-   // Blau: Ein Wagen, der gleich überrundet wird, fährt auf die Tafel zu
-   for(const a of ren.autos){if(a.box||rest(p,a.s)>(lang?90:170))continue;for(const b of ren.autos)if(b!==a&&!b.box&&(ren.training?ren.w.wagen[a.name].flug.t[ren.N]-ren.w.wagen[b.name].flug.t[ren.N]>2:b.s-a.s>N*.5)&&rest(a.s,b.s)<(lang?45:70))return'#'+a.nr}
+   // Blau: Ein Wagen fährt auf die Tafel zu und wird gleich überrundet oder, auf dem Infield-Kurs, von einem deutlich schnelleren Wagen überholt
+   for(const a of ren.autos){if(a.box||rest(p,a.s)>(lang?90:170))continue;for(const b of ren.autos)if(b!==a&&!b.box&&(b.s-a.s>N*.5&&!ren.training||lang&&(ren.training||ren.t>75&&a.klasse!==b.klasse)&&ren.w.wagen[a.name].flug.t[ren.N]-ren.w.wagen[b.name].flug.t[ren.N]>2)&&rest(a.s,b.s)<(lang?45:70))return'#'+a.nr}
    return'frei'})}
  lauf(dt,ren){this.t+=dt;this.uhr-=dt;if(ren!==this.ren||this.uhr<=0){if(ren&&ren!==this.ren)this.nummern(ren.autos.map(a=>a.nr));if(ren!==this.ren)this.an.fill('');this.ren=ren;this.uhr=.12;this.soll=this.signale(ren)}
   const an=this.t%.5<.25,an3=this.t%.34<.17;this.setzen(this.soll.map(s=>s==='doppel'?(an3?'links':'rechts'):s==='ziel'?(an?'ziel':'ziel2'):s==='gelb'||s==='FCY'||s==='gruen'?(an?s:'aus'):s==='gelb1'?'gelb':s==='gruen1'?'gruen':s[0]==='#'?(an?s:'blau'):s))}
+}
+// Flaggen, die Marshals an den Posten und im Starterstand schwenken; jeder Posten zeigt dasselbe wie seine Lichttafel.
+// D: [x, y, z der Schulter, Winkel des Postens, Seite der anfahrenden Wagen, Nummer der Lichttafel (-1 = Start/Ziel)]
+const TUCH={gelb:'#ffd21e',blau:'#41b6e6',gruen:'#12a84a',weiss:'#f4f4f0',schwarz:'#15171a',arm:'#ec6b1a',stock:'#d8d0bc'};
+class Schwenker{
+ constructor(U,S,D,tafeln){this.D=D;this.L=tafeln;this.t=0;this.start=tafeln.D.findIndex(d=>d[7]===1);this.B=8;this.H=6;const n=D.length*2*(this.B*this.H+8)*6;this.f={};for(const k in TUCH)this.f[k]=Wagenbau.linear(TUCH[k]);
+  const g=this.g=new THREE.BufferGeometry();for(const k of ['position','normal','color'])g.setAttribute(k,new THREE.BufferAttribute(new Float32Array(n*3),3).setUsage(THREE.DynamicDrawUsage));g.setDrawRange(0,0);
+  const m=new THREE.MeshStandardMaterial({vertexColors:true,roughness:.8,side:THREE.DoubleSide});U.patch(m);const q=this.m=new THREE.Mesh(g,m);q.frustumCulled=false;S.add(q)}
+ // Aus dem Signal der Tafel: Farbe, Zahl der Flaggen, geschwenkt oder still gehalten
+ flagge(s){return s==='doppel'?['gelb',2,1]:s==='gelb'||s==='FCY'?['gelb',1,1]:s==='gelb1'?['gelb',1,0]:s==='gruen'?['gruen',1,1]:s==='weiss'?['weiss',1,1]:s==='ziel'?['ziel',1,1]:s[0]==='#'?['blau',1,1]:null}
+ viereck(a,b,c,d,f){const P=this.g.attributes.position.array,N=this.g.attributes.normal.array,F=this.g.attributes.color.array,u=[b[0]-a[0],b[1]-a[1],b[2]-a[2]],v=[d[0]-a[0],d[1]-a[1],d[2]-a[2]],n=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]],l=Math.hypot(...n)||1;
+  for(const p of [a,b,c,a,c,d]){const i=this.i;P[i]=p[0];P[i+1]=p[1];P[i+2]=p[2];N[i]=n[0]/l;N[i+1]=n[1]/l;N[i+2]=n[2]/l;F[i]=f.r;F[i+1]=f.g;F[i+2]=f.b;this.i+=3}}
+ lauf(dt,ren){this.t+=dt;this.i=0;const soll=this.L.soll;if(ren&&soll)this.D.forEach((d,j)=>{const f=this.flagge(soll[d[5]<0?this.start:d[5]]||'aus');if(!f)return;for(let k=0;k<f[1];k++)this.eine(d,f[0],f[2],this.t*5.2+j*1.7+k*Math.PI,k*.42,!!(ren.st&&ren.st.paar))});
+  this.g.setDrawRange(0,this.i/3);this.m.visible=this.i>0;if(this.i)for(const k of ['position','normal','color'])this.g.attributes[k].needsUpdate=true}
+ // Der Stock zeigt zur Strecke und schwingt auf und ab, das Tuch weht der Bewegung hinterher. Von vorn sehen die Fahrer die volle Fläche
+ eine([x,y,z,w,an],farbe,wedel,ph,neben,streif){const c=Math.cos(w*Math.PI/180),s=Math.sin(w*Math.PI/180),welt=(u,v,h)=>{const X=u+an*neben;return[x+X*c-v*s,z+h,-(y+X*s+v*c)]};
+  const phi=wedel?.18+.62*Math.sin(ph):.25,tempo=wedel?Math.cos(ph):0,cp=Math.cos(phi),sp=Math.sin(phi),B=this.B,H=this.H,q=(l,h,u=0)=>welt(u,l*cp-h*sp,l*sp+h*cp);
+  for(const [a,b,r,f] of [[0,.58,.045,'arm'],[.5,1.77,.013,'stock']]){const e=[[r,r],[-r,r],[-r,-r],[r,-r]];e.forEach(([h,u],i)=>{const [h2,u2]=e[(i+1)%4];const w=a?0:-an*neben;this.viereck(q(a,h,u+w),q(b,h,u),q(b,h2,u2),q(a,h2,u2+w),this.f[f])})}
+  // Tuch 100 x 80 cm: hängt ohne Bewegung, stellt sich beim Schwung quer zum Stock auf die Rückseite
+  const seite=wedel?-Math.tanh(tempo*3):-1,punkt=(i,k)=>{const l=1.75-.80*(1-k/H),t=i/B*1.0,W=.07*Math.sin(ph*2.6+i*1.1+k*.35)*(i/B),zug=1-.18*Math.abs(tempo);return q(l-.12*(1-zug)*t-.10*(1-Math.abs(seite))*t,seite*t*(.35+.65*Math.abs(seite))*zug,W+.45*t*(1-Math.abs(seite)))};
+  for(let i=0;i<B;i++)for(let k=0;k<H;k++){let f=this.f[farbe]||this.f.weiss;if(farbe==='ziel')f=this.f[(Math.floor(i/2)+Math.floor(k/2))%2?'schwarz':'weiss'];if(farbe==='blau'&&streif&&Math.abs(i/B-k/H)<.16)f=this.f.gelb;this.viereck(punkt(i,k),punkt(i+1,k),punkt(i+1,k+1),punkt(i,k+1),f)}}
 }
 class Sicherheit{
  constructor(U,S,D,wagen,boxen=[]){this.t=0;const M=new THREE.Matrix4(),n=D.reifen.length/2,g=new THREE.CylinderGeometry(.32,.32,1,9,5),p=g.attributes.position;
@@ -42,7 +63,7 @@ class Sicherheit{
   const m=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.95,flatShading:true});U.patch(m);const q=new THREE.InstancedMesh(g,m,n),f=['#d8d8d4','#b8322a','#26282b'].map(x=>Wagenbau.linear(x));
   for(let i=0;i<n;i++){q.setMatrixAt(i,M.makeTranslation(D.reifen[2*i],0,-D.reifen[2*i+1]));q.setColorAt(i,f[Math.floor(i/8)%6===1?0:Math.floor(i/8)%6===4?1:2])}q.frustumCulled=false;S.add(q);
   const c=document.createElement('canvas');c.width=c.height=64;const G=c.getContext('2d'),v=G.createRadialGradient(32,32,0,32,32,32);v.addColorStop(0,'rgba(255,255,255,1)');v.addColorStop(.3,'rgba(255,255,255,.35)');v.addColorStop(1,'rgba(255,255,255,0)');G.fillStyle=v;G.fillRect(0,0,64,64);
-  const b=new THREE.BufferGeometry();b.setAttribute('position',new THREE.Float32BufferAttribute(D.blink.flatMap(([x,y,z])=>[x,z,-y]),3));this.blitz=new THREE.Points(b,new THREE.PointsMaterial({size:4.5,map:this.punkt=new THREE.CanvasTexture(c),color:0xffa01e,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,fog:false}));this.blitz.visible=false;this.blitz.frustumCulled=false;S.add(this.blitz);this.tafeln=new Lichttafeln(S,D.tafeln,boxen,this.punkt);
+  const b=new THREE.BufferGeometry();b.setAttribute('position',new THREE.Float32BufferAttribute(D.blink.flatMap(([x,y,z])=>[x,z,-y]),3));this.blitz=new THREE.Points(b,new THREE.PointsMaterial({size:4.5,map:this.punkt=new THREE.CanvasTexture(c),color:0xffa01e,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,fog:false}));this.blitz.visible=false;this.blitz.frustumCulled=false;S.add(this.blitz);this.tafeln=new Lichttafeln(S,D.tafeln,boxen,this.punkt);this.schwenker=new Schwenker(U,S,D.schwenk,this.tafeln);
   if(wagen){const [x,y,z,w]=wagen,a=Wagenbau.nascar({nr:'1',farben:['#b8322a','#f2f2ee','#1f3550']});if(a.innen)a.innen.visible=false;a.position.set(x,z,-y);a.rotation.order='YXZ';a.rotation.y=w*Math.PI/180;a.rotation.x=-.16;S.add(a)}}
- lauf(dt,ren){this.t+=dt;const G=ren&&ren.gelb;this.blitz.visible=!!(G&&this.t%.6<.3);this.tafeln.lauf(dt,ren)}
+ lauf(dt,ren){this.t+=dt;const G=ren&&ren.gelb;this.blitz.visible=!!(G&&this.t%.6<.3);this.tafeln.lauf(dt,ren);this.schwenker.lauf(dt,ren)}
 }

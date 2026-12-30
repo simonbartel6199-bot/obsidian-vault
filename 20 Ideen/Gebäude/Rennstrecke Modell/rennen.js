@@ -125,8 +125,10 @@ class Training extends Langstrecke{
    if(i<4){a.s=a.platz/this.w.m*this.ds;a.v=0;this.insBox(a,'stand');a.box.u=i*3.5;a.box.T=24+i*2;a.stopps=1;this.Dsetz(a,BOX.stand)}
    else{const k=(.13+.80*(i-4)/(n-5))*this.N;a.s=k*this.ds;a.q=wert(this.w.d,k);a.v=wert(a.vp,k)*.9}});this.reihen()}
  reihen(){this.rang=this.autos.slice().sort((a,b)=>a.best-b.best)}
- vorfall(){}
- kannGelb(){return false}
+ // Gelb gibt es im Training nur auf Knopfdruck, es dauert bis zu einer Minute oder bis zum zweiten Druck
+ vorfall(dt){if(this.wunsch)super.vorfall(dt)}
+ gelbStart(a){super.gelbStart(a);this.gelb.dauer=60}
+ gelbEnde(){if(this.gelb)this.gelb.dauer=0}
  boxWunsch(a){if(!a.box&&a.stopps){a.stopps=0;a.halt=Math.floor(a.s/this.lang())+3+Math.floor(Math.random()*4)}super.boxWunsch(a)}
  schritt(dt){super.schritt(dt);const R=this.lang();for(const a of this.autos){const n=Math.floor(a.s/R);if(n>a.n){const t=this.t-(a.s-n*R)/Math.max(a.v,5);if(a.r0!=null&&t-a.r0<a.best)a.best=t-a.r0;a.r0=t;a.n=n}if(a.box)a.r0=null}this.reihen()}
  abstand(i){const a=this.rang[i],t=a.best,s=t%60;return a.box?'Box':Math.floor(t/60)+':'+(s<9.995?'0':'')+s.toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})}
@@ -204,7 +206,7 @@ class Wand{
  tafel(autos,ren){const g=this.c.getContext('2d'),dz=(x,n)=>x.toLocaleString('de-DE',{minimumFractionDigits:n,maximumFractionDigits:n});g.fillStyle='#0c1016';g.fillRect(0,0,384,562);g.textBaseline='middle';
   const S='Barlow,Arial,sans-serif',T=(t,x,y,f,h,al='left',c=g)=>{c.font=`700 ${h}px ${S}`;c.fillStyle=f;c.textAlign=al;c.fillText(t,x,y)};
   g.fillStyle=ren?(ren.ende!=null?'#e8ecef':ren.gelb?'#ffc414':ren.t>5?'#1f9d4d':'#e2b714'):'#c8372d';g.fillRect(0,0,384,66);
-  T(ren?(ren.ende!=null?'ZIEL':ren.training?'TRAINING':ren.gelb?`GELB ${ren.runde}/${ren.runden}`:ren.t>5?`RUNDE ${ren.runde}/${ren.runden}`:'EINFÜHRUNG'):'PROBELAUF',192,35,ren&&(ren.ende!=null||ren.gelb||ren.t<=5)?'#101214':'#fff',42,'center');
+  T(ren?(ren.ende!=null?'ZIEL':ren.gelb?ren.training?'GELB':`GELB ${ren.runde}/${ren.runden}`:ren.training?'TRAINING':ren.t>5?`RUNDE ${ren.runde}/${ren.runden}`:'EINFÜHRUNG'):'PROBELAUF',192,35,ren&&(ren.ende!=null||ren.gelb||ren.t<=5)?'#101214':'#fff',42,'center');
   if(ren)ren.rang.slice(0,10).forEach((a,i)=>{const y=90+i*48.5;if(i%2){g.fillStyle='#161c25';g.fillRect(0,y-24,384,48.5)}T(i+1,46,y+2,'#fff',32,'right');if(a.klasse){g.fillStyle=KLASSE[a.klasse][1];g.fillRect(0,y-24,8,48.5)}schild(g,a,60,y-19,70,38);T(ren.abstand(i),372,y+2,i?'#dfe5ea':'#ffd23a',30,'right')});
   else autos.slice(0,3).forEach((a,i)=>{const y=110+i*150;T(a.name,20,y,'#fff',a.name.length>14?28:40);T(Math.round(a.v*3.6)+' km/h',20,y+44,'#ffd23a',38);T('Runde '+dz(a.p.flug.t[a.w.x.length],2)+' s',20,y+84,'#aeb8c2',28)});
   this.t.needsUpdate=true;

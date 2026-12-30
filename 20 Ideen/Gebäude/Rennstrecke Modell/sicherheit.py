@@ -35,7 +35,7 @@ ASPHALT, BETON, DUNKEL = (.38, .39, .41), (.74, .73, .70), (.13, .14, .16)
 
 class Sicherheit:
     def __init__(self, U):
-        self.U, self.R = U, U.R; self.reifen, self.blink, self.tafeln, self.posten = [], [], [], {}
+        self.U, self.R = U, U.R; self.reifen, self.blink, self.tafeln, self.posten = [], [], [], {}; self.schwenk = []   # schwenk: wo ein Marshal eine Flagge schwenkt
         P = self.R.INF; self.kum = [0.0]
         for a, b in zip(P, P[1:]): self.kum.append(self.kum[-1] + math.dist(a, b))
         self.nor = []
@@ -272,6 +272,7 @@ class Sicherheit:
         for k, f in enumerate(self.FLAGGEN): self.flagge(f, lambda n, c, *m: self.U.kasten(n, c, x, y - .5, 0, *m), -1.9 + k * .5, -1.24, z + .25)
         self.U.aussen.schild(x + .7, y + .32, z + .75, 0, .4, .3, "0", "#ffffff")
         for q in (-.9, .9): self.U.mensch(x + q, y - .2, z); self.U.menschen[-1][4] = 7
+        self.schwenk.append([round(x + .9, 2), round(y - .05, 2), round(z + 1.42, 2), 0, -1, -1])   # -1: zeigt, was die Tafel an Start/Ziel zeigt
         # Lichttafeln am Fangzaun, außen hinter dem Netz an einem Pfosten
         n = round(R.OVAL_LAENGE / self.U.masse["ZAUN_FELD"]); feld = R.OVAL_LAENGE / n
         for j in [-1, 1] + [round(k * n / TAFEL_ZAHL) for k in range(1, TAFEL_ZAHL)]:
@@ -283,7 +284,7 @@ class Sicherheit:
 
     FLAGGEN = ("gelb", "gelb", "rutschig", "blau", "weiss", "gruen", "rot")
     def flagge(self, f, k, u, v, z):
-        c = dict(gelb=(1, .82, .05), rutschig=(1, .82, .05), blau=(.08, .25, .72), weiss=WEISS, gruen=(.08, .55, .24), rot=(.82, .08, .08))[f]
+        c = dict(gelb=(1, .82, .05), rutschig=(1, .82, .05), blau=(.25, .71, .90), weiss=WEISS, gruen=(.08, .55, .24), rot=(.82, .08, .08))[f]
         k("Flaggen", c, u, u + .56, v - .01, v + .01, z, z + .8)
         if f == "rutschig":
             for q in range(3): k("Flaggen", (.82, .08, .08), u + .07 + q * .18, u + .15 + q * .18, v - .015, v + .015, z, z + .8)
@@ -320,6 +321,7 @@ class Sicherheit:
         X, Y = welt(an * 3.5, .4); U.kasten(n, STAHL, X, Y, 0, -.06, .06, -.06, .06, -.3, 2.6); g = math.atan2(ziel[0] - X, ziel[1] - Y)
         U.kasten(n, STAHL, X, Y, -g, -.22, .22, .06, .08, 1.78, 2.12); U.aussen.schild(X + math.sin(g) * .1, Y + math.cos(g) * .1, 1.95, math.degrees(g), .4, .3, nr, "#ffffff")
         self.tafel(X, Y, 2.9, ziel, TAFEL_POSTEN, so, m)
+        p = welt(an * 1.4, 1.05); self.schwenk.append([round(p[0], 2), round(p[1], 2), 1.72, round(math.degrees(w), 1), an, len(self.tafeln) - 1])
         for u, v in ((an * 1.4, .9), (-an * .5, .6), (-an * 1.5, -.2)): U.mensch(*welt(u, v), .3); U.menschen[-1][4] = 7
 
     def sicht(self):
@@ -410,7 +412,7 @@ class Sicherheit:
             for v in (1, -1): aus[v][i] = round(self.planke[v][j], 1) or 99
         return [aus[1], aus[-1]]
 
-    def daten(self): return dict(reifen=[z for p in self.reifen for z in p], tafeln=self.tafeln, blink=self.blink)
+    def daten(self): return dict(reifen=[z for p in self.reifen for z in p], tafeln=self.tafeln, blink=self.blink, schwenk=self.schwenk)
 
     def messen(self, t, um):
         """Misst am fertigen Modell."""
