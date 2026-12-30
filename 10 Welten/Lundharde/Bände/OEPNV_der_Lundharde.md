@@ -165,7 +165,7 @@ Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
 **Keine eigenen Linien, sondern zusätzliche Fahrten der Regiobusse** zu den Schulzeiten.
 
-Morgens kommen so die Kinder aus **Frederikskoog, Holtum und Osterlund nach Reetum** zur Gesamtschule — und die Kinder der östlichen Geest zur Grundschule nach **Osterlund**.
+Morgens kommen so die Kinder aus **Frederikskoog, Holtum und Osterlund nach Reetum** zur Gesamtschule, aus Holtum auch die Jüngeren zur Gertrudenschule — und die Kinder der östlichen Geest zur Grundschule nach **Osterlund**.
 
 **Zwei Schulfahrten halten auch an den Höfen:** Die Fahrt der östlichen Geest nach Osterlund beginnt an **Abzweig Bargenhof** und hält an **Abzweig Sietwisch**, **Abzweig Heidhof** und **Abzweig Sünnenhang**, alle an der L 6. Die Fahrt von **Abzweig Heidhus** (K 102) nach Reetum hält auch an **Abzweig Werderkamp**.
 

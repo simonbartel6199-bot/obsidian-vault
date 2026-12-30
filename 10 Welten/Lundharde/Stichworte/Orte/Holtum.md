@@ -12,39 +12,39 @@ tags: [lundharde, stichwort, gemeinde, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Einwohner: 500
+Einwohner: 500 in rund zweihundert Haushalten
 
 ## Stichworte
-- Fläche: 16,5 km² — die größte Ortsfläche des Kreises
-- Dichte: rund 30 Menschen je km² (Reetum: über tausend)
-- Lage: im Lehner Bergland, im Großen Buchenwald, am losen Ende des Landstraßennetzes
-- Nord: an dem Weg, der aus dem Wald kommt
-- Mitte: wo sich zwei Wege kreuzen
+- Fläche: 16,5 km², die größte Ortsfläche des Kreises, rund 30 Menschen je km²
+- Lage: im Lehner Bergland, im Großen Buchenwald
+- Gliederung: drei Häusergruppen ohne eigene Namen, Nord, Mitte und Süd, dazu ein westlicher Ausläufer
+- Anbindung: Regiobusse nach Reetum und Nesborg, je stündlich · Landstraße L 1
+- Zuständigkeiten: eigene Gemeinde, Verwaltung gemeinsam mit Osterlund · eigene Freiwillige Feuerwehr · kein Rettungsdienst am Ort · Polizeistreife meist aus Reetum
 - # Dorfbuch Holtum
-- Keine Ortslage: Höfe und Häusergruppen liegen an Sandwegen, dazwischen steht der Wald
-- Die Straßenbeleuchtung: Normale Laternen — nichts Modernes, aber auch nichts besonders Altes
-- Die Bauweise: Reetgedeckte Wohnhäuser, Hofstellen mit Scheunen und Stallungen, große Gärten
-- Die Erschließung: Sandwege, keine befestigten Straßen im Ort
-- Die Häuser folgen den Wegen: Nicht umgekehrt
-- Drei Gruppen: Sie tragen keine Namen, aber man unterscheidet sie:
-- Der westliche Ausläufer: Fast leer
-- Was das für den Alltag heißt: Die Entfernungen sind groß
-- Der Punkt, der alles bestimmt: Es gibt keinen Ort, an dem man sich zufällig trifft
-- Es gibt fast nichts: Keine Schule, kein Laden, kein Arzt, keine Kirche, keine Gastwirtschaft
-- Wohin man fährt: Die Kinder fahren mit dem Bus nach Reetum zur Gesamtschule
-- Die Verwaltung: Holtum bildet mit Osterlund eine gemeinsame Verwaltung — obwohl die beiden 57,9 Kilometer auseinanderliegen, quer durch den Kreis
-- Was es gibt: Das Feuerwehrhaus
-- Jeder ist Mitglied, 22 rücken aus: In einem Ort mit fünfhundert Einwohnern gehört man dazu, ohne einzutreten
-- Wer tagsüber da ist: Land- und Forstwirte auf ihren Höfen, ein Holzbetrieb, Selbständige mit Werkstatt am Haus, Ruheständler, Leute im Homeoffice
-- Das Gerätehaus ist ein Schuppen: Und zu klein
-- Wo die Fahrzeuge stehen: Wer schnell da ist, springt auf
-- Einsatzkleidung hängt zu Hause: Nicht im Gerätehaus
-- Alarmierung über Sirene: Funkmelder haben im Wald nicht überall Empfang
-- Die Fahrzeuge: Warum der ELW hierher gehört: Bei einer Streusiedlung ohne geschlossene Ortslage ist Koordination das eigentliche Problem — wer im Wald sucht, braucht eine Führungsstelle vor Ort
-- Die Leute: Ihno Fedders (51), Wehrführer
+- Überblick: Fünfhundert Menschen auf der größten Ortsfläche des Kreises, verstreut im Großen Buchenwald
+- Rodung im Wald: Wo jemand rodete und baute, führte irgendwann ein Weg hin
+- Gemeinde seit 1937: 1937 wurde Holtum eine eigenständige Gemeinde, im selben Jahr wie Osterlund
+- Strom und Zufahrt: 1961 kam der Strom an das Ende des westlichen Ausläufers, 1978 wurde die Zufahrt dorthin befestigt
+- Struktur: Grundfigur
+- Die Straßen: Gezählt wird am Sandweg ab der Einmündung des Mittelwegs, erst nach Norden, dann nach Süden weiter
+- Nord, Mitte und Süd: Vom nördlichsten zum südlichsten Anwesen sind es rund sechs Kilometer
+- Der westliche Ausläufer: Am Ende des Westerwegs steht ein einzelnes Anwesen, sonst nur Wald
+- Die Waldhäuser: Reetgedeckte Wohnhäuser aus Backstein oder Fachwerk, eingeschossig mit ausgebautem Dach (K-10)
+- Infrastruktur und Versorgung: Schule, Laden, Arzt, Apotheke, Kirche und Gastwirtschaft gibt es nicht
+- Bus: Die Regiobusse halten an Holtum Nord, Holtum Mitte und Holtum Süd, alle am Sandweg
+- Schule: Die Kinder fahren mit dem Bus nach Reetum, bis Klasse vier zur Gertrudenschule, danach zur Gesamtschule
+- Post und Glasfaser: Sibbert Dethlefs (63), Zusteller — fährt seit dreiundzwanzig Jahren die Post über die Sandwege, zwei Stunden für rund zweihundert Haushalte
+- Gesundheit: Die Rollende Praxis des Klinikums Reetum ist die Außensprechstunde für Holtum und Osterlund
+- Einkauf und Geld: Eingekauft wird in Reetum, Bankgeschäfte gehen über Automat oder Online-Banking
+- Kirche: Holtum teilt sich die Pfarrstelle mit Osterlund
+- Verwaltung: Die Verwaltung teilt sich Holtum mit Osterlund, 57,9 km quer durch den Kreis
+- Die Wehr: Freiwillige Feuerwehr mit 22 Aktiven, ohne Züge, dazu eine Jugendfeuerwehr mit 11 Kindern
+- Gerätehaus: Sandweg 101, ein Holzschuppen auf Feldsteinsockel mit einem Tor (K-09)
+- Fahrzeuge: Der KdoW 0/10-3 des Fachberaters Forst und Waldbrand steht bei Ihno Fedders am Sandweg 29
+- Alarmierung: Alarmiert wird über Sirene, weil Funkmelder im Wald nicht überall Empfang haben
 
 ## Verbunden mit
-- [[Feuerwehr Holtum]] · [[Reetum]] · [[Lehner Bergland]] · [[Buchenwald]] · [[Osterlund]] · [[Ihno Fedders]] · [[Feuerwache Sandhörn]] · [[Gerätehaus Holtum]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Dorffest (Holtum)]] · [[Fackelwanderung durchs Bergland (Holtum)]] · [[Sonntagswanderung]] · [[Wintergrillen des Wandervereins]] · [[Seekante]] · [[Bente Zeller]] · [[Bjørn Lindqvist]] · [[Grietje Vollertsen]] · [[Jörgen Tychsen]] · [[Konstantin Lienau]] · [[Metke Quedens]] · [[Rieke Eilts]] · [[Rixte Rohwer]]
+- [[Feuerwehr Holtum]] · [[Lehner Bergland]] · [[Buchenwald]] · [[Reetum]] · [[Nesborg]] · [[Osterlund]] · [[Sandweg]] · [[Sibbert Dethlefs]] · [[Ihno Fedders]] · [[Feuerwache Sandhörn]] · [[Gerätehaus Holtum]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Dorffest (Holtum)]] · [[Fackelwanderung durchs Bergland (Holtum)]] · [[Sonntagswanderung]] · [[Wintergrillen des Wandervereins]] · [[Seekante]] · [[Bente Zeller]] · [[Bjørn Lindqvist]] · [[Grietje Vollertsen]] · [[Jörgen Tychsen]] · [[Metke Quedens]] · [[Rieke Eilts]] · [[Rixte Rohwer]] · [[Koppelweg]] · [[Köhlerweg]] · [[Norderweg]]
 
 ## Fundstellen
 - [[Dorfbuch_Holtum]]

@@ -6257,183 +6257,343 @@
   "art": "prosa"
  },
  {
-  "name": "Ihno Fedders",
-  "alter": 51,
-  "rolle": "Wehrführer",
-  "text": "Forstwirt, arbeitet im eigenen Wald — **und ist deshalb fast immer erreichbar.**",
-  "band": "Dorfbuch_Holtum",
-  "abschnitt": "Die Leute",
-  "kopf": [
-   "Dorfbuch Holtum",
-   "IV · Feuerwehr",
-   "Die Leute"
-  ],
-  "zeile": 166,
-  "art": "prosa"
- },
- {
-  "name": "Rembert Ahsbahs",
-  "alter": 47,
-  "rolle": "Stellvertreter",
-  "text": "Bei ihm steht der **ELW 1**. Er führt den Holzbetrieb, den einzigen Arbeitgeber am Ort.",
-  "band": "Dorfbuch_Holtum",
-  "abschnitt": "Die Leute",
-  "kopf": [
-   "Dorfbuch Holtum",
-   "IV · Feuerwehr",
-   "Die Leute"
-  ],
-  "zeile": 168,
-  "art": "prosa"
- },
- {
-  "name": "Wilke Emcke",
-  "alter": 58,
-  "rolle": "der Hof in der Mitte",
-  "text": "Auf seinem Anwesen steht das **LHF 16/16** — außer ihm sind **seine Frau, sein Sohn und eine Schwiegertochter** in der Wehr. **Die vier auf demselben Hof.**",
-  "band": "Dorfbuch_Holtum",
-  "abschnitt": "Die Leute",
-  "kopf": [
-   "Dorfbuch Holtum",
-   "IV · Feuerwehr",
-   "Die Leute"
-  ],
-  "zeile": 170,
-  "art": "prosa"
- },
- {
-  "name": "Dirk Brodthagen",
-  "alter": 39,
-  "rolle": "Gerätewart",
-  "text": "Kfz-Mechaniker mit Werkstatt am Haus; dass er die Fahrzeuge betreut, ergibt sich von selbst — zwei davon stehen ohnehin nicht am Gerätehaus.",
-  "band": "Dorfbuch_Holtum",
-  "abschnitt": "Die Leute",
-  "kopf": [
-   "Dorfbuch Holtum",
-   "IV · Feuerwehr",
-   "Die Leute"
-  ],
-  "zeile": 172,
-  "art": "prosa"
- },
- {
-  "name": "Ihno Fedders",
-  "alter": 51,
-  "rolle": "Wehrführer",
-  "text": "· **Rembert Ahsbahs (47), Stellvertreter** · **Wilke Emcke (58), der Hof in der Mitte** · **Dirk Brodthagen (39), Gerätewart** — ausführlich in Kapitel IV.",
-  "band": "Dorfbuch_Holtum",
-  "abschnitt": "Die Wehr",
-  "kopf": [
-   "Dorfbuch Holtum",
-   "VI · Menschen",
-   "Die Wehr"
-  ],
-  "zeile": 208,
-  "art": "prosa"
- },
- {
-  "name": "Rembert Ahsbahs",
-  "alter": 47,
-  "rolle": "Stellvertreter",
-  "text": "Rembert Ahsbahs (47), Stellvertreter",
-  "band": "Dorfbuch_Holtum",
-  "abschnitt": "Die Wehr",
-  "kopf": [
-   "Dorfbuch Holtum",
-   "VI · Menschen",
-   "Die Wehr"
-  ],
-  "zeile": 208,
-  "art": "text"
- },
- {
-  "name": "Wilke Emcke",
-  "alter": 58,
-  "rolle": "der Hof in der Mitte",
-  "text": "Wilke Emcke (58), der Hof in der Mitte",
-  "band": "Dorfbuch_Holtum",
-  "abschnitt": "Die Wehr",
-  "kopf": [
-   "Dorfbuch Holtum",
-   "VI · Menschen",
-   "Die Wehr"
-  ],
-  "zeile": 208,
-  "art": "text"
- },
- {
-  "name": "Dirk Brodthagen",
-  "alter": 39,
-  "rolle": "Gerätewart — ausführlich in Kapitel IV",
-  "text": "Dirk Brodthagen (39), Gerätewart — ausführlich in Kapitel IV.",
-  "band": "Dorfbuch_Holtum",
-  "abschnitt": "Die Wehr",
-  "kopf": [
-   "Dorfbuch Holtum",
-   "VI · Menschen",
-   "Die Wehr"
-  ],
-  "zeile": 208,
-  "art": "text"
- },
- {
   "name": "Sibbert Dethlefs",
   "alter": 63,
   "rolle": "Zusteller",
-  "text": "Fährt seit dreiundzwanzig Jahren die Post über die Sandwege — **16,5 km², zwei Stunden Fahrt für rund zweihundert Haushalte.** Er kennt jeden Weg, jeden Hund und jeden Briefkasten. **Wenn jemand drei Tage nicht abgeholt hat, klopft er an.**",
+  "text": "fährt seit dreiundzwanzig Jahren die Post über die Sandwege, zwei Stunden für rund zweihundert Haushalte. Er kennt jeden Weg, jeden Hund und jeden Briefkasten. Hat jemand drei Tage nicht abgeholt, klopft er an.",
   "band": "Dorfbuch_Holtum",
-  "abschnitt": "Auf den Wegen",
+  "abschnitt": "Post und Glasfaser",
   "kopf": [
    "Dorfbuch Holtum",
-   "VI · Menschen",
-   "Auf den Wegen"
+   "4 · Infrastruktur und Versorgung",
+   "Post und Glasfaser"
   ],
-  "zeile": 212,
-  "art": "prosa"
- },
- {
-  "name": "Rixte Rohwer",
-  "alter": 56,
-  "rolle": "",
-  "text": "Wohnt allein, **vier Kilometer vom nächsten Nachbarn**. Sie hat den Hof von ihren Eltern und ist nie weggegangen.",
-  "band": "Dorfbuch_Holtum",
-  "abschnitt": "Am Ende des westlichen Ausläufers",
-  "kopf": [
-   "Dorfbuch Holtum",
-   "VI · Menschen",
-   "Am Ende des westlichen Ausläufers"
-  ],
-  "zeile": 216,
+  "zeile": 112,
   "art": "prosa"
  },
  {
   "name": "Konstantin Lienau",
   "alter": 41,
   "rolle": "Softwareentwickler",
-  "text": "Zugezogen vor sechs Jahren aus Hamburg, hat das Haus wegen des Waldes und des Preises gekauft. **Er war der Erste, der Glasfaser verlangt hat — ohne ihn hätten die anderen es nicht bekommen.**",
+  "text": "kam vor sechs Jahren aus Hamburg, wegen des Waldes und des Preises, und wohnt am Mittelweg 43. Er hat als Erster Glasfaser verlangt, und seitdem haben die anderen sie auch.",
   "band": "Dorfbuch_Holtum",
-  "abschnitt": "Die neue Gruppe",
+  "abschnitt": "Post und Glasfaser",
   "kopf": [
    "Dorfbuch Holtum",
-   "VI · Menschen",
-   "Die neue Gruppe"
+   "4 · Infrastruktur und Versorgung",
+   "Post und Glasfaser"
   ],
-  "zeile": 222,
+  "zeile": 114,
   "art": "prosa"
+ },
+ {
+  "name": "Ihno Fedders",
+  "alter": 51,
+  "rolle": "Wehrführer",
+  "text": "Forstwirt im eigenen Wald und fast immer erreichbar. Er berät den Kreis bei Forst und Waldbrand.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 140,
+  "art": "prosa"
+ },
+ {
+  "name": "Rembert Ahsbahs",
+  "alter": 47,
+  "rolle": "Stellvertreter",
+  "text": "führt den Holzbetrieb, bei ihm steht der ELW 1.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 142,
+  "art": "prosa"
+ },
+ {
+  "name": "Wilke Emcke",
+  "alter": 58,
+  "rolle": "Landwirt",
+  "text": "auf seinem Hof steht das LHF 16/16. Außer ihm sind seine Frau, sein Sohn und eine Schwiegertochter in der Wehr.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 144,
+  "art": "prosa"
+ },
+ {
+  "name": "Dirk Brodthagen",
+  "alter": 39,
+  "rolle": "Gerätewart",
+  "text": "Kfz-Mechaniker mit Werkstatt am Haus, Sandweg 95.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 146,
+  "art": "prosa"
+ },
+ {
+  "name": "Bernhard Warnke",
+  "alter": 57,
+  "rolle": "Forstwirt",
+  "text": "führt den Waldbrandzug des Kreises und arbeitet allein im eigenen Wald am Nordrand. Über Funk ist er dort kaum erreichbar, die Sirene hört er überall.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 148,
+  "art": "prosa"
+ },
+ {
+  "name": "Frerk Duncker",
+  "alter": 31,
+  "rolle": "Forstarbeiter",
+  "text": "Bei Warnke arbeitet Frerk Duncker (31), Forstarbeiter.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "Forstwirtschaft",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "6 · Wovon man lebt",
+   "Forstwirtschaft"
+  ],
+  "zeile": 182,
+  "art": "text"
+ },
+ {
+  "name": "Maike Gerdes",
+  "alter": 34,
+  "rolle": "Sägewerkerin — bedient die Bandsäge und fährt den Gabelstapler",
+  "text": "Maike Gerdes (34), Sägewerkerin — bedient die Bandsäge und fährt den Gabelstapler.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "Holzbetrieb",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "6 · Wovon man lebt",
+   "Holzbetrieb"
+  ],
+  "zeile": 186,
+  "art": "text"
+ },
+ {
+  "name": "Jutta Lohmann",
+  "alter": 46,
+  "rolle": "Landwirtin — hält Weidevieh auf einer Lichtung im Süden",
+  "text": "Jutta Lohmann (46), Landwirtin — hält Weidevieh auf einer Lichtung im Süden.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "Landwirtschaft auf den Lichtungen",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "6 · Wovon man lebt",
+   "Landwirtschaft auf den Lichtungen"
+  ],
+  "zeile": 193,
+  "art": "text"
+ },
+ {
+  "name": "Enno Michelsen",
+  "alter": 52,
+  "rolle": "Landwirt — fährt beim THW den GKW I",
+  "text": "Enno Michelsen (52), Landwirt — fährt beim THW den GKW I.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "Landwirtschaft auf den Lichtungen",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "6 · Wovon man lebt",
+   "Landwirtschaft auf den Lichtungen"
+  ],
+  "zeile": 194,
+  "art": "text"
+ },
+ {
+  "name": "Lisa-Elke Petersen-Asmussen",
+  "alter": 46,
+  "rolle": "Landwirtin — hält nebenbei Bienen am Waldrand",
+  "text": "Lisa-Elke Petersen-Asmussen (46), Landwirtin — hält nebenbei Bienen am Waldrand.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "Landwirtschaft auf den Lichtungen",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "6 · Wovon man lebt",
+   "Landwirtschaft auf den Lichtungen"
+  ],
+  "zeile": 195,
+  "art": "text"
+ },
+ {
+  "name": "Anke-Marie Rohde",
+  "alter": 52,
+  "rolle": "Reitstallbetreiberin — kennt jeden Sandweg zu Pferd",
+  "text": "Anke-Marie Rohde (52), Reitstallbetreiberin — kennt jeden Sandweg zu Pferd.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "Landwirtschaft auf den Lichtungen",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "6 · Wovon man lebt",
+   "Landwirtschaft auf den Lichtungen"
+  ],
+  "zeile": 196,
+  "art": "text"
+ },
+ {
+  "name": "Karsten Ohl",
+  "alter": 39,
+  "rolle": "Schreiner — hat die Werkstatt am Haus",
+  "text": "Karsten Ohl (39), Schreiner — hat die Werkstatt am Haus.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "Werkstatt am Haus",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "6 · Wovon man lebt",
+   "Werkstatt am Haus"
+  ],
+  "zeile": 201,
+  "art": "text"
+ },
+ {
+  "name": "Gudrun Wiechmann",
+  "alter": 48,
+  "rolle": "Bauunternehmerin — fährt beim THW lieber den kleinen Radlader als den",
+  "text": "Gudrun Wiechmann (48), Bauunternehmerin — fährt beim THW lieber den kleinen Radlader als den großen.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "Werkstatt am Haus",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "6 · Wovon man lebt",
+   "Werkstatt am Haus"
+  ],
+  "zeile": 202,
+  "art": "text"
+ },
+ {
+  "name": "Ede Hufschmidt",
+  "alter": 41,
+  "rolle": "Landmaschinenmechaniker",
+  "text": "fährt beim THW den Unimog, als wäre er damit aufgewachsen.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "Werkstatt am Haus",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "6 · Wovon man lebt",
+   "Werkstatt am Haus"
+  ],
+  "zeile": 203,
+  "art": "prosa"
+ },
+ {
+  "name": "Kevin Bendixen",
+  "alter": 28,
+  "rolle": "Softwaretester — ist der Jüngste im harten Kern der Wehr und tagsüber",
+  "text": "Kevin Bendixen (28), Softwaretester — ist der Jüngste im harten Kern der Wehr und tagsüber immer da.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "Homeoffice und Pendler",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "6 · Wovon man lebt",
+   "Homeoffice und Pendler"
+  ],
+  "zeile": 207,
+  "art": "text"
  },
  {
   "name": "Metke Quedens",
   "alter": 87,
-  "rolle": "",
-  "text": "Im Ort geboren, im selben Haus. Sie erinnert sich an die Zeit **ohne Strom und ohne feste Zufahrt** — und daran, wie beides kam.",
+  "rolle": "Älteste des Orts",
+  "text": "wohnt am Mittelweg 38, in dem Haus, in dem sie geboren ist. Sie erinnert sich an die Zeit ohne Strom und ohne feste Zufahrt.",
   "band": "Dorfbuch_Holtum",
-  "abschnitt": "Die Älteste",
+  "abschnitt": "7 · Menschen",
   "kopf": [
    "Dorfbuch Holtum",
-   "VI · Menschen",
-   "Die Älteste"
+   "7 · Menschen"
   ],
-  "zeile": 226,
+  "zeile": 215,
+  "art": "prosa"
+ },
+ {
+  "name": "Rixte Rohwer",
+  "alter": 56,
+  "rolle": "Hofbesitzerin",
+  "text": "lebt allein am Ende des westlichen Ausläufers, Westerweg 9, rund drei Kilometer vom nächsten Nachbarn. Sie hat den Hof von ihren Eltern und ist nie weggegangen. Wann der Strom kam und wann die Zufahrt befestigt wurde, weiß sie auf den Tag.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "7 · Menschen"
+  ],
+  "zeile": 217,
+  "art": "prosa"
+ },
+ {
+  "name": "Beke Timmermann",
+  "alter": 58,
+  "rolle": "Ruheständlerin",
+  "text": "war Hebamme für die ganze Streusiedlung.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "7 · Menschen"
+  ],
+  "zeile": 219,
+  "art": "prosa"
+ },
+ {
+  "name": "Rudolf Steen",
+  "alter": 66,
+  "rolle": "Ruheständler",
+  "text": "war Waldarbeiter und ist im Sommer trotzdem täglich im Bestand unterwegs.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "7 · Menschen"
+  ],
+  "zeile": 221,
+  "art": "prosa"
+ },
+ {
+  "name": "Bjørn Lindqvist",
+  "alter": 54,
+  "rolle": "Sammler",
+  "text": "sammelt Kataloge für Landmaschinen und hat keine der Maschinen je gebraucht.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "7 · Menschen"
+  ],
+  "zeile": 223,
+  "art": "prosa"
+ },
+ {
+  "name": "Norbert Wehde",
+  "alter": 59,
+  "rolle": "Vorsitzender",
+  "text": "Waldarbeiter im Ruhestand, markiert die Wege selbst und führt die Sonntagswanderungen, im Sommer jeden zweiten Sonntag, im Winter einmal im Monat.",
+  "band": "Dorfbuch_Holtum",
+  "abschnitt": "Wanderverein Holtum",
+  "kopf": [
+   "Dorfbuch Holtum",
+   "7 · Menschen",
+   "Wanderverein Holtum"
+  ],
+  "zeile": 229,
   "art": "prosa"
  },
  {

@@ -21,7 +21,8 @@ Standort: im Ort, aber ohne zentrale Lage · Adresse: Sandweg 101
 - Ein Schuppen und zu klein — steht, wo Platz war, nicht wo es sinnvoll wäre
 
 ## Verbunden mit
-- [[Holtum]]
+- [[Holtum]] · [[Sandweg]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-09 · Gerätehaus Holtum · C]]
+- [[Dorfbuch_Holtum#Gerätehaus]]

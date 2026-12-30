@@ -7,9 +7,10 @@ aliases: ["LU-P-00304"]
 alter: 87
 viertel: ["[[Holtum]]"]
 organisation: []
-rolle: "Im Ort geboren"
-ort: ["[[Holtum]]"]
-ort_art: "Viertel"
+rolle: "Älteste des Orts"
+ort: ["Mittelweg 38"]
+ort_art: "Wohnung"
+wohnort: ["Mittelweg 38"]
 quelle: ["Dorfbuch_Holtum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,14 +19,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-87 Jahre · Holtum
+87 Jahre · Älteste des Orts · Holtum
 
 ## Stichworte
-- Im Ort geboren, im selben Haus
-- Sie erinnert sich an die Zeit **ohne Strom und ohne feste Zufahrt** — und daran, wie beides kam
+- wohnt am Mittelweg 38, in dem Haus, in dem sie geboren ist
+- Sie erinnert sich an die Zeit ohne Strom und ohne feste Zufahrt
 
 ## Verbunden mit
-- [[Holtum]]
+- [[Holtum]] · [[Mittelweg]]
 
 ## Fundstellen
-- [[Dorfbuch_Holtum#Die Älteste]]
+- [[Dorfbuch_Holtum#7 · Menschen]]

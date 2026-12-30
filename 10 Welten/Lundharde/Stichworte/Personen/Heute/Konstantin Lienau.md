@@ -5,11 +5,12 @@ id: LU-P-00303
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00303"]
 alter: 41
-viertel: ["[[Holtum]]"]
+viertel: []
 organisation: []
 rolle: "Softwareentwickler"
-ort: ["[[Holtum]]"]
-ort_art: "Viertel"
+ort: ["Mittelweg 43"]
+ort_art: "Wohnung"
+wohnort: ["Mittelweg 43"]
 quelle: ["Dorfbuch_Holtum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,14 +19,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Softwareentwickler · Holtum
+41 Jahre · Softwareentwickler
 
 ## Stichworte
-- Zugezogen vor sechs Jahren aus Hamburg, hat das Haus wegen des Waldes und des Preises gekauft
-- **Er war der Erste, der Glasfaser verlangt hat — ohne ihn hätten die anderen es nicht bekommen.**
+- kam vor sechs Jahren aus Hamburg, wegen des Waldes und des Preises, und wohnt am Mittelweg 43
+- Er hat als Erster Glasfaser verlangt, und seitdem haben die anderen sie auch
 
 ## Verbunden mit
-- [[Holtum]]
+- [[Mittelweg]]
 
 ## Fundstellen
-- [[Dorfbuch_Holtum#Die neue Gruppe]]
+- [[Dorfbuch_Holtum#Post und Glasfaser]]

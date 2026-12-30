@@ -5,11 +5,11 @@ id: LU-P-00090
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00090"]
 alter: 58
-viertel: ["[[Holtum]]"]
+viertel: []
 organisation: []
-rolle: "der Hof in der Mitte"
+rolle: "Landwirt"
 ort: ["[[Holtum]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Holtum", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,18 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · der Hof in der Mitte · Holtum
+58 Jahre · Landwirt
 
 ## Stichworte
-- Auf seinem Anwesen steht das **LHF 16/16** — außer ihm sind **seine Frau, sein Sohn und eine Schwiegertochter** in der Wehr
-- **Die vier auf demselben Hof.**
-- Wilke Emcke (58), der Hof in der Mitte
+- auf seinem Hof steht das LHF 16/16
+- Außer ihm sind seine Frau, sein Sohn und eine Schwiegertochter in der Wehr
 
 ## Verbunden mit
-- [[Holtum]]
+- 
 
 ## Fundstellen
-- [[Dorfbuch_Holtum#Die Leute]]
 - [[Dorfbuch_Holtum#Die Wehr]]
 - [[Buch_der_Kreiswehren#Führung]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

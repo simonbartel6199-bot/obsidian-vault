@@ -7,9 +7,10 @@ aliases: ["LU-P-00302"]
 alter: 56
 viertel: ["[[Holtum]]"]
 organisation: []
-rolle: "Wohnt allein"
-ort: ["[[Holtum]]"]
-ort_art: "Viertel"
+rolle: "Hofbesitzerin"
+ort: ["Westerweg 9"]
+ort_art: "Wohnung"
+wohnort: ["Westerweg 9"]
 quelle: ["Dorfbuch_Holtum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,13 +19,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-56 Jahre · Holtum
+56 Jahre · Hofbesitzerin · Holtum
 
 ## Stichworte
-- Wohnt allein, **vier Kilometer vom nächsten Nachbarn**. Sie hat den Hof von ihren Eltern und ist nie weggegangen
+- lebt allein am Ende des westlichen Ausläufers, Westerweg 9, rund drei Kilometer vom nächsten Nachbarn
+- Sie hat den Hof von ihren Eltern und ist nie weggegangen
+- Wann der Strom kam und wann die Zufahrt befestigt wurde, weiß sie auf den Tag
 
 ## Verbunden mit
-- [[Holtum]]
+- [[Holtum]] · [[Westerweg]]
 
 ## Fundstellen
-- [[Dorfbuch_Holtum#Am Ende des westlichen Ausläufers]]
+- [[Dorfbuch_Holtum#7 · Menschen]]

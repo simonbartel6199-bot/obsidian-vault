@@ -25,3 +25,4 @@ Standort: verstreut über die Streusiedlung
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-10 · Reetgedeckte Waldhäuser · E]]
+- [[Dorfbuch_Holtum#Die Waldhäuser]]
