@@ -87,7 +87,7 @@ dokumentart: register
 
 **Samstags, außer vom 24. bis 26.12. — Glosse „Was der Säumer sah“ im Firbrook Herald** · Firbrook Herald · Verlag Goldschmidt · *fest*
 
-**Sonntags, 10 Uhr — Hochamt mit Chor und Orgel, Hauptgeläut ohne Nikolausglocke; währenddessen keine Führungen** · Kathedrale · Bistum Allt a' Ghiuthais · *fest* · für alle
+**Sonntags und an den katholischen Feiertagen, 10 Uhr — Hochamt mit Chor und Orgel, Hauptgeläut ohne Nikolausglocke; währenddessen keine Führungen** · Kathedrale · Bistum Allt a' Ghiuthais · *fest* · für alle
 
 **Sonntags, 10–13 Uhr — Der Frühschoppen, Talk mit Leuten aus dem Tal** · Antenne Firwater · Antenne Firwater · *fest*
 
@@ -109,6 +109,8 @@ dokumentart: register
 
 ### Gottesdienste und Gebetszeiten
 
+**Feiertage der Kirchen.** Die katholischen Kirchen feiern Neujahr, Ostermontag, Christi Himmelfahrt, Pfingstmontag, Fronleichnam, Allerheiligen und beide Weihnachtstage wie einen Sonntag, die evangelischen Karfreitag, Ostermontag, Christi Himmelfahrt, Pfingstmontag und beide Weihnachtstage. In der Freien evangelischen Gemeinde sind es Karfreitag, Ostermontag und beide Weihnachtstage.
+
 **Täglich 5 Uhr Vigil und Laudes, 8 Uhr Konventamt, 12 Uhr Mittagshore, 18 Uhr Vesper, 20:15 Uhr Komplet — die Gebetszeiten der Mönche, die Tür im Lettner offen** · Klosterkirche · Abtei St. Johannes · *fest* · für alle, die mitbeten
 
 **Täglich 16–17 Uhr — Beichte und Gespräch mit einem Mönch** · Seitenkapellen des Querhauses, Klosterkirche · Abtei St. Johannes · *fest* · für alle
@@ -117,19 +119,19 @@ dokumentart: register
 
 **Samstags, 18:30 Uhr — Vorabendmesse** · Kathedrale · Kathedrale · *fest* · für alle
 
-**Sonntags, 10 Uhr — Hochamt der Pfarrei Klosterbrunn** · Klosterkirche, Langhaus vor dem Lettner · Abtei St. Johannes · *fest* · für alle
+**Sonntags und an den katholischen Feiertagen, 10 Uhr — Hochamt der Pfarrei Klosterbrunn** · Klosterkirche, Langhaus vor dem Lettner · Abtei St. Johannes · *fest* · für alle
 
-**Sonntags, 10 Uhr — Messe, danach ins Wirtshaus am Dónalsplatz** · Kirche der Unterstadt (ST-38) · Pfarrei der Unterstadt · *fest* · für alle
+**Sonntags und an den katholischen Feiertagen, 10 Uhr — Messe, danach ins Wirtshaus am Dónalsplatz** · Kirche der Unterstadt (ST-38) · Pfarrei der Unterstadt · *fest* · für alle
 
-**Sonntags, 10 Uhr — Gottesdienst mit Kindergottesdienst; danach das Sonntagsbrot bei Fontaine** · Gärtnerkirche, Proinsiasplatz 1 (ST-24) · evangelische Gemeinde Gartenfeld · *fest* · für alle
+**Sonntags und an den evangelischen Feiertagen, 10 Uhr — Gottesdienst mit Kindergottesdienst; danach das Sonntagsbrot bei Fontaine** · Gärtnerkirche, Proinsiasplatz 1 (ST-24) · evangelische Gemeinde Gartenfeld · *fest* · für alle
 
-**Sonntags, 10 Uhr — Gottesdienst** · Feldkirche, Eannaplatz 1 (ST-43) · evangelische Gemeinde Kirchacker · *fest* · für alle
+**Sonntags und an den evangelischen Feiertagen, 10 Uhr — Gottesdienst** · Feldkirche, Eannaplatz 1 (ST-43) · evangelische Gemeinde Kirchacker · *fest* · für alle
 
-**Sonntags, 10:30 Uhr — Gottesdienst** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *fest* · für alle
+**Sonntags sowie an Ostern und Weihnachten, 10:30 Uhr — Gottesdienst** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *fest* · für alle
 
 **Letzter Sonntag im Monat, nach dem Gottesdienst — der lange Tisch: die Gemeinde isst gemeinsam** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · für alle
 
-**Sonntags, 18 Uhr — Abendmesse** · Kathedrale · Kathedrale · *fest* · für alle
+**Sonntags und an den katholischen Feiertagen, 18 Uhr — Abendmesse** · Kathedrale · Kathedrale · *fest* · für alle
 
 ### Spielzeiten
 
@@ -633,7 +635,7 @@ Was Glenhaven im Jahr feiert, feiert es meist am Ring oder in der Stadt; die Ter
 
 **Dienstags, 9–12 Uhr, außer vom 24. bis 26.12. — Sprechstunde der Stadt** · Rathaus der Ortsgemeinde, Esunertosplatz (GF DK-03) · Stadt · *fest* · für alle
 
-**Sonntags, 10 Uhr — Messe; Pfarrer Lessard läutet die alte Glocke von vor 1491 selbst** · Blockkirche, Blandovikastraße 9 (GF DK-02) · Pfarrei Glenhaven · *fest* · für alle
+**Sonntags und an den katholischen Feiertagen, 10 Uhr — Messe; Pfarrer Lessard läutet die alte Glocke von vor 1491 selbst** · Blockkirche, Blandovikastraße 9 (GF DK-02) · Pfarrei Glenhaven · *fest* · für alle
 
 ### Im Jahr
 
@@ -663,7 +665,7 @@ Der Dampfzug, der Weihnachtszug und der Nikolauszug nach Neelville stehen in Kap
 
 **1. Mittwoch im Monat — Tausch der Bücherkisten** · Rathaus der Ortsgemeinde am Anger · Stadtbibliothek · *formelbasiert* · für alle
 
-**Sonntags, 10 Uhr — Gottesdienst** · Kirche am Anger, Matugenaplatz 12 (GF DV-02) · evangelische Gemeinde Neelville · *fest* · für alle
+**Sonntags und an den evangelischen Feiertagen, 10 Uhr — Gottesdienst** · Kirche am Anger, Matugenaplatz 12 (GF DV-02) · evangelische Gemeinde Neelville · *fest* · für alle
 
 **Bei jedem Fest auf dem Anger — Auftritt der Blaskapelle** · Anger · Blaskapelle Neelville · *lose* · für alle
 
@@ -709,7 +711,7 @@ Das einzige Dorf im Tal, das im Advent mehr Gäste hat als im Sommer.
 
 **1. Mittwoch im Monat — Tausch der Bücherkisten** · General Store · Stadtbibliothek · *formelbasiert* · für alle
 
-**Sonntags, 11 Uhr — Gottesdienst, danach Kirchenkaffee mit dem, was die Kinder bei Anwen Prydderch gebacken haben** · Holzkirche, Cathal Street 5 (GF BS-03) · evangelische Gemeinde Candlewick · *fest* · für alle
+**Sonntags und an den evangelischen Feiertagen, 11 Uhr — Gottesdienst, danach Kirchenkaffee mit dem, was die Kinder bei Anwen Prydderch gebacken haben** · Holzkirche, Cathal Street 5 (GF BS-03) · evangelische Gemeinde Candlewick · *fest* · für alle
 
 **Freitags abends — Fiddle im Saloon mit Alasdair Ross** · Hotel mit Saloon-Bar, Fenwick Square 3 (GF BS-04) · Alasdair Ross · *fest* · für alle
 

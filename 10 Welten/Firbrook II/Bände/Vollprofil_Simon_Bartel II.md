@@ -194,7 +194,7 @@ dokumentart: kanon
 
 **Das Meer.** Jedes Jahr im Mai, bevor die Rennen anfangen, leiht er sich bei einem Händler einen Campingbus und fährt eine Woche allein ans Meer, seit zwei Jahren mit Gojira. Er steht früh auf, läuft mit ihr die Küste entlang und redet tagelang kaum ein Wort. Vom Leuchtturm bis zum Campingbus trägt er diese Woche auf den Armen.
 
-**Gemeinde.** Sonntags geht er meistens in die [[Gebaeudefuehrer II#ST-28 · Kirche · **C**|weiße Kirche am Steinarplatz]]. Am letzten Sonntag im Monat bleibt er zum langen Tisch und meldet sich zum Abspülen, weil man dabei in Ruhe reden kann.
+**Gemeinde.** Sonntags geht er meistens in die [[Gebaeudefuehrer II#ST-28 · Kirche · **C**|weiße Kirche am Steinarplatz]]. Bleibt er am letzten Sonntag im Monat zum langen Tisch, meldet er sich zum Abspülen, weil man dabei in Ruhe reden kann.
 
 **Lieblingsorte.**
 - der Anbau mit Schlagzeug und Simulator (Kapitel VI)
@@ -290,7 +290,7 @@ Antrieb, Maße und Massen der beiden Autos führt das [[Fuhrparkdokument_Privatf
 - Montag bis Donnerstag, 6 bis 15 Uhr, und Freitag, 6 bis 11:30 Uhr: Arbeit bei Heathcote Schornsteinfeger
 - Dienstag, ab 19:30 Uhr: [[Organisationsband_Feuerwehr II#14 · Übungskalender|Übungsabend]] an der Hauptwache
 - zweiter Mittwoch im Monat, ab 19:30 Uhr: gemeinsame Übung beider Wachen
-- Sonntag, 10:30 Uhr: Gottesdienst in der weißen Kirche, am letzten Sonntag im Monat danach der lange Tisch
+- Sonntag sowie an Ostern und Weihnachten, 10:30 Uhr: Gottesdienst in der weißen Kirche, außer an den Rennwochenenden
 - drei Rennwochenenden im Jahr mit Firglen Racing, nach dem [[Rennkalender II|Rennkalender]]; den Freitag davor nimmt er sich frei
 - [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Feuerwehrfest, Jahreshauptübung, Tag der offenen Tür und Jahreshauptversammlung]]
 - Heiligabend, 16 Uhr: Christvesper in der weißen Kirche, mit seinen Eltern

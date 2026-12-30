@@ -39,7 +39,7 @@ Die sechs haben losen Kontakt und laufen sich oft über den Weg. Simon ist mit j
 |---|---|---|
 | [[Buch_der_kleinen_Vereine II#Lager 9\|Lager 9]] | Simon, Josefine, Levi, Seraphina, Élianne | freitags beim Konzert: Simon an der Rückwand, Levi im Pit, Seraphina und Élianne weit vorn, Josefine hinter der Bar oder mit Ohrstöpseln neben Simon |
 | [[Organisationsband_Rennstrecke II\|Glenhaven Ring]] | Simon, Seraphina, Fiora | Simon mit dem Headset an der Box, Seraphina am Medical Car, Fiora in der Corvette |
-| [[Themenband_Kirchen_und_Glaube II#6 · Die Freie evangelische Gemeinde\|weiße Kirche]] | Simon, Seraphina | sonntags, am letzten Sonntag im Monat beim langen Tisch |
+| [[Themenband_Kirchen_und_Glaube II#6 · Die Freie evangelische Gemeinde\|weiße Kirche]] | Simon, Seraphina | sonntags beim Gottesdienst, ab und zu auch beim langen Tisch |
 | [[Viertelband_Neustadt II#Salzstraße\|Säumerstube]] | Seraphina, Fiora | abends, jedes Mal zufällig |
 | Simons Anbau in Kirchacker | Simon, Levi | zum Musikmachen, wenn beide Zeit haben |
 

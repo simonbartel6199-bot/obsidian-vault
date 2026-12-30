@@ -284,7 +284,7 @@ dokumentart: kanon
 **Was feststeht.**
 - Montag bis Freitag, 5 bis 13:15 Uhr: Müllabfuhr bei den Stadtwerken
 - Montag bis Freitag, danach: eine gute Stunde in der Friedhofsgärtnerei Radcliffe, bei Beerdigungen auch länger
-- Sonntag, 10 Uhr: Messe in der [[Themenband_Kirchen_und_Glaube II#Die Blockkirche in Glenhaven|Blockkirche in Glenhaven]], danach Essen bei den Großeltern in Candlewick
+- Sonntag und an den katholischen Feiertagen, 10 Uhr: Messe in der [[Themenband_Kirchen_und_Glaube II#Die Blockkirche in Glenhaven|Blockkirche in Glenhaven]], sonntags danach Essen bei den Großeltern in Candlewick
 - Samstag vor Heiligabend: „Laute Nacht“ im Lager 9
 - Heiligabend: die letzte Tour vor dem Fest
 

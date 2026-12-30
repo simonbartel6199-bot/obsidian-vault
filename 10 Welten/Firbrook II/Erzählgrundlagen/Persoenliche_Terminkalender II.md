@@ -37,9 +37,7 @@ dokumentart: register
 
 **2. Mittwoch im Monat ab 19:30 Uhr — Gemeinsame Übung beider Wachen** · wechselnd · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]]
 
-**Sonntag 10:30 Uhr — Gottesdienst** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender II#1 · Laufende Termine|Terminkalender, Kap. 1]]
-
-**Letzter Sonntag im Monat, nach dem Gottesdienst — der lange Tisch, das gemeinsame Essen der Gemeinde** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender II#1 · Laufende Termine|Terminkalender, Kap. 1]]
+**Sonntag sowie an Ostern und Weihnachten, 10:30 Uhr, außer an den Rennwochenenden der Tourenwagen — Gottesdienst** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender II#1 · Laufende Termine|Terminkalender, Kap. 1]]
 
 ### Jahreslauf
 
@@ -105,9 +103,7 @@ Der Dienstplan läuft in vier Wochen: OP, Notarzt am Tag, Intensivstation, Notar
 
 **Montag bis Donnerstag, 19 bis 7 Uhr, alle vier Wochen ab dem 18.01.2027 — Notarztdienst in der Nacht** · Klinikum Firbrook (ST-31), Notarzteinsatzfahrzeug · Klinikum Firbrook · *formelbasiert* · [[Vollprofil_Seraphina_Hudson II#XIV · Typischer Alltag|Vollprofil Seraphina, Kap. XIV]]
 
-**Sonntag 10:30 Uhr, außer alle vier Wochen ab dem 04.01.2027 und an den Rennwochenenden der Tourenwagen — Gottesdienst** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender II#1 · Laufende Termine|Terminkalender, Kap. 1]]
-
-**Letzter Sonntag im Monat, nach dem Gottesdienst, außer alle vier Wochen ab dem 04.01.2027 und an den Rennwochenenden der Tourenwagen — der lange Tisch, das gemeinsame Essen der Gemeinde** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender II#1 · Laufende Termine|Terminkalender, Kap. 1]]
+**Sonntag sowie an Ostern und Weihnachten, 10:30 Uhr, außer alle vier Wochen ab dem 04.01.2027 und an den Rennwochenenden der Tourenwagen — Gottesdienst** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender II#1 · Laufende Termine|Terminkalender, Kap. 1]]
 
 ### Jahreslauf
 
@@ -123,7 +119,9 @@ Samstag Freies Training 8:30 Uhr, Qualifying 9:30 Uhr, Rennen 1 um 13 Uhr. Sonnt
 
 Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[Rennkalender II#Kapitel 3 · Sommer 2028|Kap. 3]].
 
-**Einmal im Jahr, ein paar Tage — Besuch bei Vater und Bruder am Meer** *(Entwurf)* · in der Hafenstadt, aus der sie kommt · *lose*, jedes Jahr neu gelegt · [[Vollprofil_Seraphina_Hudson II#V · Herkunft und Familie|Vollprofil Seraphina, Kap. V]]
+**24. Dezember, 16 Uhr — Christvesper** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *fest*, der Dienst geht vor · [[Terminkalender II#Heiligabend und Weihnachten|Terminkalender, Kap. 2]]
+
+**Einmal im Jahr, ein paar Tage — Besuch bei Vater und Bruder am Meer** · in der Hafenstadt, aus der sie kommt · *lose*, jedes Jahr neu gelegt · [[Vollprofil_Seraphina_Hudson II#V · Herkunft und Familie|Vollprofil Seraphina, Kap. V]]
 
 ---
 
@@ -135,7 +133,7 @@ Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und
 
 **Montag bis Freitag, 13:45 bis 15 Uhr, außer vom 24. bis 26.12. — Friedhofsgärtnerei** · Haworthstraße 4 und Hauptfriedhof (ST-32) · Friedhofsgärtnerei Radcliffe · *formelbasiert* · bei Beerdigungen länger · [[Vollprofil_Levi_Keogh II#XIV · Typischer Alltag|Vollprofil Levi, Kap. XIV]]
 
-**Sonntag 10 Uhr — Messe** · Blockkirche in Glenhaven (DK-02) · Pfarrei Glenhaven · *formelbasiert* · [[Terminkalender II#1 · Laufende Termine|Terminkalender, Kap. 1]]
+**Sonntag und an den katholischen Feiertagen, 10 Uhr — Messe** · Blockkirche in Glenhaven (DK-02) · Pfarrei Glenhaven · *formelbasiert* · [[Terminkalender II#1 · Laufende Termine|Terminkalender, Kap. 1]]
 
 **Sonntag 12 bis 15 Uhr — Essen bei den Großeltern** · Candlewick, am Hang · Wallace und Myfanwy Keogh · *formelbasiert* · [[Vollprofil_Levi_Keogh II#XIV · Typischer Alltag|Vollprofil Levi, Kap. XIV]]
 

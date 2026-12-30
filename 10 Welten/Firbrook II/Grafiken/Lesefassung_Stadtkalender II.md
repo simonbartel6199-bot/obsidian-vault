@@ -42,7 +42,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - Samstags und sonntags, 14 Uhr — Führung durch das Museum der frühen Stadtgeschichte · Roter Turm (ST-54)
 - Samstags und sonntags, 15 Uhr — Führung durch die Schatzkammer · Kathedrale
 - Samstags, außer vom 24. bis 26.12. — Glosse „Was der Säumer sah“ im Firbrook Herald · Firbrook Herald
-- Sonntags, 10 Uhr — Hochamt mit Chor und Orgel, Hauptgeläut ohne Nikolausglocke; währenddessen keine Führungen · Kathedrale
+- Sonntags und an den katholischen Feiertagen, 10 Uhr — Hochamt mit Chor und Orgel, Hauptgeläut ohne Nikolausglocke; währenddessen keine Führungen · Kathedrale
 - Sonntags, 10–13 Uhr — Der Frühschoppen, Talk mit Leuten aus dem Tal · Antenne Firwater
 
 ### Monatlich
@@ -59,13 +59,13 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - Täglich 16–17 Uhr — Beichte und Gespräch mit einem Mönch · Seitenkapellen des Querhauses, Klosterkirche
 - Montags bis samstags, 8 Uhr — Frühmesse · Kathedrale
 - Samstags, 18:30 Uhr — Vorabendmesse · Kathedrale
-- Sonntags, 10 Uhr — Hochamt der Pfarrei Klosterbrunn · Klosterkirche, Langhaus vor dem Lettner
-- Sonntags, 10 Uhr — Messe, danach ins Wirtshaus am Dónalsplatz · Kirche der Unterstadt (ST-38)
-- Sonntags, 10 Uhr — Gottesdienst mit Kindergottesdienst; danach das Sonntagsbrot bei Fontaine · Gärtnerkirche, Proinsiasplatz 1 (ST-24)
-- Sonntags, 10 Uhr — Gottesdienst · Feldkirche, Eannaplatz 1 (ST-43)
-- Sonntags, 10:30 Uhr — Gottesdienst · weiße Kirche, Steinarplatz (ST-28)
+- Sonntags und an den katholischen Feiertagen, 10 Uhr — Hochamt der Pfarrei Klosterbrunn · Klosterkirche, Langhaus vor dem Lettner
+- Sonntags und an den katholischen Feiertagen, 10 Uhr — Messe, danach ins Wirtshaus am Dónalsplatz · Kirche der Unterstadt (ST-38)
+- Sonntags und an den evangelischen Feiertagen, 10 Uhr — Gottesdienst mit Kindergottesdienst; danach das Sonntagsbrot bei Fontaine · Gärtnerkirche, Proinsiasplatz 1 (ST-24)
+- Sonntags und an den evangelischen Feiertagen, 10 Uhr — Gottesdienst · Feldkirche, Eannaplatz 1 (ST-43)
+- Sonntags sowie an Ostern und Weihnachten, 10:30 Uhr — Gottesdienst · weiße Kirche, Steinarplatz (ST-28)
 - Letzter Sonntag im Monat, nach dem Gottesdienst — der lange Tisch: die Gemeinde isst gemeinsam · weiße Kirche, Steinarplatz (ST-28)
-- Sonntags, 18 Uhr — Abendmesse · Kathedrale
+- Sonntags und an den katholischen Feiertagen, 18 Uhr — Abendmesse · Kathedrale
 
 ### Spielzeiten
 - Mitte August bis Mai, Spieltage Freitag bis Sonntag, Winterpause um Weihnachten — Fußball, National Football League · Stadion
@@ -329,7 +329,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 ### Laufend
 - Montags und donnerstags nachmittags, außer vom 24. bis 26.12. — Rollende Praxis · Glenhaven
 - Dienstags, 9–12 Uhr, außer vom 24. bis 26.12. — Sprechstunde der Stadt · Rathaus der Ortsgemeinde, Esunertosplatz (GF DK-03)
-- Sonntags, 10 Uhr — Messe; Pfarrer Lessard läutet die alte Glocke von vor 1491 selbst · Blockkirche, Blandovikastraße 9 (GF DK-02)
+- Sonntags und an den katholischen Feiertagen, 10 Uhr — Messe; Pfarrer Lessard läutet die alte Glocke von vor 1491 selbst · Blockkirche, Blandovikastraße 9 (GF DK-02)
 
 ### Im Jahr
 - 2. Sonntag im Februar — Spiel auf dem Miner's Lake gegen Candlewick (siehe Kapitel 5) · Candlewick, Miner's Lake
@@ -345,7 +345,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - Dienstags und freitags nachmittags, außer vom 24. bis 26.12. — Rollende Praxis · Neelville
 - Donnerstags, 9–12 Uhr, außer vom 24. bis 26.12. — Sprechstunde der Stadt · Rathaus der Ortsgemeinde am Anger (GF DV-03)
 - 1. Mittwoch im Monat — Tausch der Bücherkisten · Rathaus der Ortsgemeinde am Anger
-- Sonntags, 10 Uhr — Gottesdienst · Kirche am Anger, Matugenaplatz 12 (GF DV-02)
+- Sonntags und an den evangelischen Feiertagen, 10 Uhr — Gottesdienst · Kirche am Anger, Matugenaplatz 12 (GF DV-02)
 - Bei jedem Fest auf dem Anger — Auftritt der Blaskapelle · Anger
 
 ### Im Jahr
@@ -369,7 +369,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - Mittwochs nachmittags, außer vom 24. bis 26.12. — Rollende Praxis · Candlewick
 - 1. Mittwoch im Monat, 9–12 Uhr — Sprechstunde der Stadt · Rathaus im Obergeschoss des General Store
 - 1. Mittwoch im Monat — Tausch der Bücherkisten · General Store
-- Sonntags, 11 Uhr — Gottesdienst, danach Kirchenkaffee mit dem, was die Kinder bei Anwen Prydderch gebacken haben · Holzkirche, Cathal Street 5 (GF BS-03)
+- Sonntags und an den evangelischen Feiertagen, 11 Uhr — Gottesdienst, danach Kirchenkaffee mit dem, was die Kinder bei Anwen Prydderch gebacken haben · Holzkirche, Cathal Street 5 (GF BS-03)
 - Freitags abends — Fiddle im Saloon mit Alasdair Ross · Hotel mit Saloon-Bar, Fenwick Square 3 (GF BS-04)
 - Von Karsamstag bis 31. Oktober täglich 11, 13 und 15 Uhr; von November bis Ostern samstags und sonntags 11 und 14 Uhr, im Advent täglich — Führungen im Schaubergwerk: Stollen, Zechenhaus, Museum · Altes Bergwerk (GF BS-02)
 

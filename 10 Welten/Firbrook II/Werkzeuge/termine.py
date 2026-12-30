@@ -99,6 +99,12 @@ def feiertag(d):
     return _FT[d.year].get(d)
 
 
+_WEIH = {"erster Weihnachtstag", "zweiter Weihnachtstag"}
+KIRCHE = {"katholischen": _WEIH | {"Neujahr", "Ostermontag", "Christi Himmelfahrt", "Pfingstmontag", "Fronleichnam", "Allerheiligen"},
+          "evangelischen": _WEIH | {"Karfreitag", "Ostermontag", "Christi Himmelfahrt", "Pfingstmontag"},
+          "frei": _WEIH | {"Karfreitag", "Ostermontag"}}
+
+
 def _wt(d):
     """Wochentag für Wochentagsregeln: an Feiertagen gilt der Sonntag (Themenband Wirtschaft und Handel)."""
     return 6 if feiertag(d) else d.weekday()
@@ -121,6 +127,12 @@ def passt(regel, d):
         if takt and "außer an feiertagen" in r:
             if feiertag(d): return False
             r = re.sub(r",?\s*außer an feiertagen", "", r)
+    # Kirchen: „Sonntags und an den katholischen Feiertagen“, „… evangelischen Feiertagen“, „Sonntag sowie an Ostern und Weihnachten“
+    # (Freie evangelische Gemeinde). Nur echte Sonntage und diese Tage, der 1. Mai zählt nicht mit. (Simon, 30.12.2026)
+    m = re.match(r"\s*sonntags? (?:und an den (katholischen|evangelischen) feiertagen|sowie an ostern und weihnachten)", r)
+    if m:
+        if d.weekday() != 6 and feiertag(d) not in KIRCHE[m[1] or "frei"]: return False
+        r = "täglich" + r[m.end():]
     # Monatsspannen
     m = re.search(r"(mitte )?(" + "|".join(MON) + r")\s+(?:bis|und)\s+(mitte )?(" + "|".join(MON) + r")", r)
     if m:
