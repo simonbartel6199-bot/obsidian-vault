@@ -8,6 +8,7 @@ nummer: R-31
 stufe: "A"
 zeit: "Hospitalkern mittelalterlich, Bettenhäuser 20. Jahrhundert"
 stil: "mittelalterlicher Kern, Bettenhäuser in Betonskelettbauweise"
+adresse: "Am Hospital 4"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: Hospitalkern mittelalterlich, Bettenhäuser 20. Jahrhundert · Stil: mittelalterlicher Kern, Bettenhäuser in Betonskelettbauweise · Standort: vor dem Nissentor
+Baujahr: Hospitalkern mittelalterlich, Bettenhäuser 20. Jahrhundert · Stil: mittelalterlicher Kern, Bettenhäuser in Betonskelettbauweise · Standort: vor dem Nissentor · Adresse: Am Hospital 4
 
 ## Stichworte
 - Der historische Hospitalkern: Zweigeschossiger Backsteinbau um einen Hof, Segmentbogenfenster, Krüppelwalmdach

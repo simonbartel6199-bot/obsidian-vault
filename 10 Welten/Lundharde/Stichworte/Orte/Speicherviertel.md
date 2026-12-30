@@ -23,7 +23,7 @@ Lage und Grenzen
 - Grüne Ecken
 
 ## Verbunden mit
-- [[Reetum]] · [[Museum 1683 (Reetum)]] · [[Nesborger Gang]] · [[Galerie Speicherlicht (Reetum)]] · [[Handelsmuseum (Reetum)]] · [[Lundharde TV, Studio (Reetum)]] · [[Stadtbibliothek (Reetum)]] · [[Stadtmuseum (Reetum)]] · [[Bruno Ahrens]] · [[Frieda Kortmann]] · [[Jarne Boysen]] · [[Lotta Janssen]] · [[Sara Ihlenfeld]] · [[Ute Schuback]] · [[Vincent Kellermann]] · [[Holzstraße]] · [[Hopfenstraße]] · [[Kornstraße]]
+- [[Reetum]] · [[Museum 1683 (Reetum)]] · [[Nesborger Gang]] · [[Galerie Speicherlicht (Reetum)]] · [[Handelsmuseum (Reetum)]] · [[Lundharde TV, Studio (Reetum)]] · [[Stadtbibliothek (Reetum)]] · [[Stadtmuseum (Reetum)]] · [[Bruno Ahrens]] · [[Frieda Kortmann]] · [[Jarne Boysen]] · [[Lotta Janssen]] · [[Sara Ihlenfeld]] · [[Ute Schuback]] · [[Vincent Kellermann]] · [[Holzstraße]] · [[Kornstraße]]
 
 ## Fundstellen
 - [[Stadtbuch_Reetum#Speicherviertel]]

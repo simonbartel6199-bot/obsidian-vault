@@ -17,7 +17,7 @@ Apothekergasse — nach dem Apothekergarten
 ## Stichworte
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Reetum]] · [[Ratsapotheke (Reetum)]]
+- [[Marktviertel (Reetum)]] · [[Reetum]]
 
 ## Fundstellen
 - [[Stadtbuch_Reetum#Die Straßen des Marktviertels]]

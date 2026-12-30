@@ -17,7 +17,7 @@ Boysengasse — nach dem Boysenhaus am Markt
 ## Stichworte
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Reetum]] · [[Boysenhaus (Reetum)]]
+- [[Marktviertel (Reetum)]] · [[Reetum]]
 
 ## Fundstellen
 - [[Stadtbuch_Reetum#Die Straßen des Marktviertels]]

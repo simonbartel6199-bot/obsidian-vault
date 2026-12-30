@@ -8,6 +8,7 @@ nummer: R-10
 stufe: "B"
 zeit: "Speicher 19. Jahrhundert, Umbau in den 1970er Jahren"
 stil: "Backsteinspeicher, innen modern"
+adresse: "Am Kai 11"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: Speicher 19. Jahrhundert, Umbau in den 1970er Jahren · Stil: Backsteinspeicher, innen modern · Standort: Wissenschaftshafen, Kaiviertel
+Baujahr: Speicher 19. Jahrhundert, Umbau in den 1970er Jahren · Stil: Backsteinspeicher, innen modern · Standort: Wissenschaftshafen, Kaiviertel · Adresse: Am Kai 11
 
 ## Stichworte
 - Zwei umgebaute Speicher, durch einen gläsernen Zwischenbau verbunden

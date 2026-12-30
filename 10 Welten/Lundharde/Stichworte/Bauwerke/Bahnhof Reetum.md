@@ -8,6 +8,7 @@ nummer: R-29
 stufe: "A"
 zeit: "erster Bau 1867, heutiges Empfangsgebäude 1893"
 stil: "Historismus mit Mittelhalle, zwei Flügeln und Ecktürmchen"
+adresse: "Bahnhofsvorplatz 1"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: erster Bau 1867, heutiges Empfangsgebäude 1893 · Stil: Historismus mit Mittelhalle, zwei Flügeln und Ecktürmchen · Standort: vor der Mauer im Südwesten
+Baujahr: erster Bau 1867, heutiges Empfangsgebäude 1893 · Stil: Historismus mit Mittelhalle, zwei Flügeln und Ecktürmchen · Standort: vor der Mauer im Südwesten · Adresse: Bahnhofsvorplatz 1
 
 ## Stichworte
 - Kopfbahnhof mit sechs Gleisen — Endpunkt des Fernverkehrs, Knoten für RE 1 und RB 1

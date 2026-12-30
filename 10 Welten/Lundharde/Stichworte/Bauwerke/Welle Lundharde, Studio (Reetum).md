@@ -8,7 +8,7 @@ nummer: R-53
 stufe: "B"
 zeit: "16. Jahrhundert als Kaufmannshaus"
 stil: "lübisch-wismarische Backsteingotik, Treppengiebel, glasierte Formsteine"
-adresse: "Krämerstraße 15"
+adresse: "Krämerstraße 17"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -17,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: 16. Jahrhundert als Kaufmannshaus · Stil: lübisch-wismarische Backsteingotik, Treppengiebel, glasierte Formsteine · Standort: Marktviertel · Adresse: Krämerstraße 15
+Baujahr: 16. Jahrhundert als Kaufmannshaus · Stil: lübisch-wismarische Backsteingotik, Treppengiebel, glasierte Formsteine · Standort: Marktviertel · Adresse: Krämerstraße 17
 
 ## Stichworte
 - Der Kreissender, rund um die Uhr auf Sendung, moderiert von 6 bis 20 Uhr

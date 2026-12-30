@@ -7,7 +7,7 @@ dokumentart: kanon
 
 ---
 
-**Plan:** [[10 Welten/Lundharde/Plaene/Orte/Reetum_Stadtplan.svg|Reetum Stadtplan]] — die fünf Viertel, Mauerverlauf, Tore, Straßen und Uferfront. **Wappen:** [[10 Welten/Lundharde/Plaene/Wappen/Reetum_Wappen.svg|Reetum Wappen]].
+**Karte:** [[10 Welten/Lundharde/Plaene/Gesamtkarte_Reetum.svg|Gesamtkarte, Ausschnitt Reetum]] mit [[Strassenregister_Lundharde|Straßenregister]]. **Älterer Plan:** [[10 Welten/Lundharde/Plaene/Orte/Reetum_Stadtplan.svg|Reetum Stadtplan]] — die fünf Viertel, Mauerverlauf, Tore, Straßen und Uferfront. **Wappen:** [[10 Welten/Lundharde/Plaene/Wappen/Reetum_Wappen.svg|Reetum Wappen]].
 
 ## I · Überblick
 
@@ -399,6 +399,13 @@ Daneben das **Mühlenmuseum** in den früheren Wirtschaftsgebäuden: Mahlwerke, 
 1. **Fuhrmannstraße**
 2. **Seilerstraße**
 3. **Stallstraße**
+
+Fünf Gassen queren das Viertel:
+- **Weißdorngasse**
+- **Zeughausgasse**
+- **Hühnergasse** — am Hühnerhof
+- **Nissengasse** — zum Nissentor
+- **Obstgasse**
 
 **Was sonst dort steht.** **St. Jürgen** mit ihrem 94-Meter-Turm überragt das niedrige Viertel deutlich, dazu die **Feuerwache mit Integrierter Leitstelle** im ehemaligen Zeughaus am Wall.
 

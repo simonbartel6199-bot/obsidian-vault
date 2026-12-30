@@ -20,7 +20,7 @@ Lage und Grenzen
 - Reibung: Hier arbeitet die Stadt, gewohnt wird zunehmend anderswo
 
 ## Verbunden mit
-- [[Reetum]] · [[Boysenhaus (Reetum)]] · [[Das Rathaus (Reetum)]] · [[Der Markt (Reetum)]] · [[Landratsamt (Reetum)]] · [[Marienkirche (Reetum)]] · [[Ratsapotheke (Reetum)]] · [[Almut Sieh]] · [[Almuth Detlefsen]] · [[Bianca Eilts]] · [[Dagmar Busse]] · [[Dr. Klaus Grewe]] · [[Ekkehard Dreyer]] · [[Gisela Ackermann]] · [[Inken Thomsen]] · [[Jörg Terhoven]] · [[Kristin Thiessen]] · [[Levi Ohrt]] · [[Lisa Grewe]] · [[Marlen Otten]] · [[Marvin Bergmann]] · [[Renate Söth]] · [[Gildegasse]] · [[Kleine Burgstraße]]
+- [[Reetum]] · [[Boysenhaus (Reetum)]] · [[Das Rathaus (Reetum)]] · [[Der Markt (Reetum)]] · [[Landratsamt (Reetum)]] · [[Marienkirche (Reetum)]] · [[Ratsapotheke (Reetum)]] · [[Almut Sieh]] · [[Almuth Detlefsen]] · [[Bianca Eilts]] · [[Dagmar Busse]] · [[Dr. Klaus Grewe]] · [[Ekkehard Dreyer]] · [[Gisela Ackermann]] · [[Inken Thomsen]] · [[Jörg Terhoven]] · [[Kristin Thiessen]] · [[Levi Ohrt]] · [[Lisa Grewe]] · [[Marlen Otten]] · [[Marvin Bergmann]] · [[Renate Söth]] · [[Apothekergasse]] · [[Boysengasse]] · [[Gildegasse]] · [[Kleine Burgstraße]]
 
 ## Fundstellen
 - [[Stadtbuch_Reetum#Marktviertel]]

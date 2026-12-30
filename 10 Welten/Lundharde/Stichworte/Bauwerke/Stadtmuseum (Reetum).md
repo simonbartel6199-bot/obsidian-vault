@@ -8,7 +8,7 @@ nummer: R-15
 stufe: "B"
 zeit: "Speicher 17. Jahrhundert"
 stil: "Backsteinspeicher"
-adresse: "Königstraße 4"
+adresse: "Königstraße 3"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -17,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: Speicher 17. Jahrhundert · Stil: Backsteinspeicher · Standort: Königstraße, Speicherviertel · Adresse: Königstraße 4
+Baujahr: Speicher 17. Jahrhundert · Stil: Backsteinspeicher · Standort: Königstraße, Speicherviertel · Adresse: Königstraße 3
 
 ## Stichworte
 - Der Bau: vier Achsen, 21 m tief, vier Böden

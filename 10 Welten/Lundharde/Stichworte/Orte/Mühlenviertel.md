@@ -23,7 +23,7 @@ Lage und Grenzen
 - Der Fahrradverleih der Stadt in einer ehemaligen Wagenremise am Bardautor — praktisch gelegen, weil von dort die Landstraße und der Wallgrünzug hinausführen und Räder in Reetum überall Vorrang haben
 
 ## Verbunden mit
-- [[Reetum]] · [[Fahrradverleih der Stadt (Reetum)]] · [[Bardautor (Reetum)]] · [[Bestattungsinstitut Friedhof (Reetum)]] · [[Hühnerhof (Reetum)]] · [[Jürgensmühle (Reetum)]] · [[Mühlenmuseum (Reetum)]] · [[Tierarztpraxis Conda (Reetum)]] · [[Almut Sieh]] · [[Enno Kahl]] · [[Hanne-Charlotte Ohrt]] · [[Kurt Bahnsen]] · [[Marga Thies]] · [[Nele Bahnsen]] · [[Nina Wedel]] · [[Ruben Domeyer]] · [[Silke Ruhe]] · [[Kleine Burgstraße]] · [[Seilerstraße]] · [[Stallstraße]]
+- [[Reetum]] · [[Fahrradverleih der Stadt (Reetum)]] · [[Bardautor (Reetum)]] · [[Bestattungsinstitut Friedhof (Reetum)]] · [[Hühnerhof (Reetum)]] · [[Jürgensmühle (Reetum)]] · [[Mühlenmuseum (Reetum)]] · [[Tierarztpraxis Conda (Reetum)]] · [[Almut Sieh]] · [[Enno Kahl]] · [[Hanne-Charlotte Ohrt]] · [[Kurt Bahnsen]] · [[Marga Thies]] · [[Nele Bahnsen]] · [[Nina Wedel]] · [[Ruben Domeyer]] · [[Silke Ruhe]] · [[Bardauer Straße]] · [[Fuhrmannstraße]] · [[Hühnergasse]] · [[Kleine Burgstraße]] · [[Nissengasse]] · [[Obstgasse]] · [[Seilerstraße]] · [[Stallstraße]] · [[Weißdorngasse]] · [[Zeughausgasse]]
 
 ## Fundstellen
 - [[Stadtbuch_Reetum#Mühlenviertel]]

@@ -8,6 +8,7 @@ nummer: R-47
 stufe: "C"
 zeit: "17./18. Jahrhundert als Kaufmannshaus, Umbau zum Pflegeheim"
 stil: "Barock"
+adresse: "Am Wall 1"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: 17./18. Jahrhundert als Kaufmannshaus, Umbau zum Pflegeheim · Stil: Barock · Standort: Am Wall
+Baujahr: 17./18. Jahrhundert als Kaufmannshaus, Umbau zum Pflegeheim · Stil: Barock · Standort: Am Wall · Adresse: Am Wall 1
 
 ## Stichworte
 - Diele und Obergeschosse zu Wohnbereichen umgebaut, Garten zum ehemaligen Hof hin

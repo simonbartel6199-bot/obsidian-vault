@@ -8,6 +8,7 @@ nummer: R-13
 stufe: "A"
 zeit: "20. Jahrhundert"
 stil: "Zweckbau"
+adresse: "Am Kai 5"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: 20. Jahrhundert · Stil: Zweckbau · Standort: am Kai des Wissenschaftshafens, Kaiviertel
+Baujahr: 20. Jahrhundert · Stil: Zweckbau · Standort: am Kai des Wissenschaftshafens, Kaiviertel · Adresse: Am Kai 5
 
 ## Stichworte
 - Betriebsgebäude des Wasserstraßen- und Schifffahrtsamts
