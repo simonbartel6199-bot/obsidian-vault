@@ -44,6 +44,14 @@ tags: [idee]
 
 „Das passt alles. Als Nächstes brauchen wir die LED Displays für die Flaggensignale an den Fangzäunen und im infield sowie FIA genormte Marshallposten im Infield. Und die GT3 Fahrzeuge müssen mehr wie ihre echten Pardons aussehen“ (Simon, 30.12.2026)
 
+„Für den Aston Martin Valkyrie Hypercar brauchen wir auch das Design und den typischen charakteristischen V12 Sound. Auch die Hypercars kannst du nochmal überarbeiten und näher an die Realität bringen. Den Peugeot bauen wir auch.“ (Simon, 30.12.2026, mit zehn Fotos)
+
+„In der Standard Ansicht sollen die Hypercars und GT3s auf dem infield Kurs fahren, Boxenstopps machen. Also im Grunde als Trainingssession. Bei der Runde soll in der außenansicht das Bild drehbar sein, so dass man das Auto von allen Seiten anschauen kann“ (Simon, 30.12.2026)
+
+„Den Oreca 07 LMP2 und den charakteristischen V8 Sound bauen wir auch als eigene Klasse ein.“ (Simon, 30.12.2026, mit elf Bildern)
+
+„Die corvette kommt zu den GT3s“ (Simon, 30.12.2026, mit zwei Bildern)
+
 ## Stand
 Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Tribünen, Licht, weitere Videowände und das Leben im Infield sind nach dem Vorschlag gebaut und von Simon angenommen; der Infield-Kurs bleibt nachts dunkel. Auch Parkplätze, Zufahrten und Eingänge sowie Sicherheit, Betriebshof und Verwaltung mit Museum sind nach dem freigegebenen Vorschlag gebaut. Was dort über den Vorschlag hinausgeht, ist mit *(Entwurf)* markiert. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
@@ -285,7 +293,7 @@ Alle Wände zeigen dasselbe laufende Bild.
 Zum Infield-Kurs bleiben überall mindestens 14 m frei, zum Apron 10 m.
 
 ## Wagen
-14 Wagen fahren in der 3D-Ansicht, geformt nach Simons Fotos. Fehlende Ansichten sind recherchiert. Die Lackierungen sind vereinfacht, statt der Sponsoren stehen Platzhalter darauf *(Entwurf)*. Alle haben Felgen mit Bremsscheiben, Auspuffrohre, Lüftungsschlitze, Abschleppösen, Antennen und Fugen; Hypercars und GT3 auch Scheibenwischer, Regenlicht und beim harten Bremsen glühende Scheiben. Mit ≈ markierte Maße sind geschätzt.
+20 Wagen fahren in der 3D-Ansicht, geformt nach Simons Fotos. Fehlende Ansichten sind recherchiert. Die Lackierungen sind vereinfacht, statt der Sponsoren stehen Platzhalter darauf *(Entwurf)*. Alle haben Felgen mit Bremsscheiben, Auspuffrohre, Lüftungsschlitze, Abschleppösen, Antennen und Fugen; Hypercars, LMP2 und GT3 auch Scheibenwischer, Regenlicht und beim harten Bremsen glühende Scheiben. Mit ≈ markierte Maße sind geschätzt.
 
 **Oval**
 
@@ -300,11 +308,21 @@ Quellen: [Next Gen](https://en.wikipedia.org/wiki/Next_Gen_(NASCAR)), [Dallara D
 
 | Wagen | Länge × Breite, Radstand | Aussehen | Quelle |
 |---|---|---|---|
+| Aston Martin Valkyrie | 4,50 × 1,97 m, 3,03 m (≈, aus dem Foto gemessen) | grün gefächert mit Neongelb, runde Punktleuchten, Nr. 009 *(Entwurf)* | [Le Mans Ultimate](https://lemansultimate.com/cars/aston-martin-valkyrie/) |
+| Peugeot 9X8 | 5,00 × 2,08 m, 3,05 m | weiß, grau und neongelb, drei Krallen als Leuchten, Heckflügel, Nr. 94 | [Wikipedia](https://en.wikipedia.org/wiki/Peugeot_9X8) |
 | Ford GT41 | 5,0 × 2,0 m, 3,12 m (≈) | blaues Muster, schwarze Rückenflosse, rotes Leuchtband, Nr. 65 | [GT Report](https://www.gt-report.com/2026/11/26/ford-gt41-revealed-as-gt40-successor-for-2027-wec-hypercar-return-go-like-hell-project/), [Regelwerk](https://en.wikipedia.org/wiki/Le_Mans_Hypercar) |
 | Porsche 963 | 5,10 × 2,0 m, 3,15 m | rot, weiß und schwarz, Nr. 6 | [Wikipedia](https://en.wikipedia.org/wiki/Porsche_963) |
 | Cadillac V-Series.R | 4,99 × 2,0 m, 3,15 m | gold mit Rot und Schwarz, senkrechte Leuchten, Nr. 38 | [Wayne Taylor Racing](https://www.waynetaylorracing.com/carspecs) |
 | BMW M Hybrid V8 | 5,10 × 2,0 m, 3,15 m | weiß und schwarz geteilt, leuchtende Nieren, Nr. 25 | [BMW](https://newsroom.bmwgroup.com/global/world-premiere-in-los-angeles-bmw-m-motorsport-unveils-the-bmw-m-hybrid-v8-in-its-race-livery-and-announces-2023-imsa-season-drivers) |
 | Ferrari 499P | 5,10 × 2,0 m, 3,15 m | rot mit Gelb, doppelter Heckflügel mit Leuchtband, Nr. 50 | [Made in Maranello](https://made-in-maranello.fr/en/model/ferrari-499p), [FIA WEC](https://www.fiawec.com/en/news/the-ferrari-499p/7470) |
+
+Die Hypercars haben einen gemeinsamen Grundaufbau mit offenen Radhäusern, Luftkanälen und eigener Kanzel; Nase, Leuchten, Finne, Heck und Lackierung sind je Wagen einzeln geformt.
+
+**LMP2-Klasse** (Einheitswagen: ein Oreca 07 in drei Lackierungen)
+
+| Wagen | Länge × Breite, Radstand | Aussehen | Quelle |
+|---|---|---|---|
+| Oreca 07 | 4,75 × 1,90 m, 3,01 m | Nr. 07 dunkelgrau mit Leiterbahnen, Nr. 37 schwarz und rot, Nr. 22 weinrot und gelb *(Auswahl und Nummern: Entwurf)* | [Oreca](https://www.oreca.com/en/manufacturer/prototype-oreca-07-en) |
 
 **GT3-Klasse** (Form und Lackierung je Wagen nach den Fotos: Grill, Scheinwerfer, Haube, Öffnungen, Heck und Felgen; Rückansichten von AMG, Audi, Aston Martin und Mustang sind nicht belegt *(Entwurf)*)
 
@@ -317,11 +335,15 @@ Quellen: [Next Gen](https://en.wikipedia.org/wiki/Next_Gen_(NASCAR)), [Dallara D
 | Ford Mustang GT3 | Maße ≈ | 68 | [Multimatic](https://multimaticmotorsports.com/wp-content/uploads/2024/08/2024_08_05-Mustang-GT3-Overview.pdf) |
 | Audi R8 LMS GT3 evo II | 4,60 × 2,0 m, 2,70 m | 15 | [Land-Motorsport](https://land-motorsport.de/en/audi-r8-lms-gt3-evo-ii), [Radstand](https://s100.iracing.com/wp-content/uploads/2024/07/Audi-R8-LMS-EVO-II-GT3_Manual.pdf) |
 | Aston Martin Vantage GT3 | Maße ≈ | 007 | [GT World Challenge](https://www.gt-world-challenge-europe.com/images/News%202024/STATE-OF-THE-ART%20ASTON%20MARTIN%20VANTAGE%20GT3%20SPEARHEADS%20NEW%20ERA%20IN%20TOP-FLIGHT%20GT%20RACING_FINAL_120224.pdf) |
+| Chevrolet Corvette Z06 GT3.R | 4,63 × 2,05 m, 2,72 m | 03 | [Wikipedia](https://en.wikipedia.org/wiki/Chevrolet_Corvette_Z06_GT3.R) |
 
 **Recherchierte Ansichten:** [BMW M Hybrid V8](https://www.dailyrevs.com/cars/2022-bmw-m-hybrid-v8), [Aston Martin](https://www.dailyrevs.com/cars/2024-aston-martin-vantage-gt3), [Audi R8](https://www.netcarshow.com/audi/2019-r8_lms_gt3/) (Vorgänger-Ausbaustufe von 2019), [Mustang](https://www.caranddriver.com/news/a44132134/ford-mustang-gt3-race-car-revealed/).
 
 ## Rennen schauen
-Die Rennserie lässt sich jederzeit wechseln: NASCAR, IndyCar oder Langstrecke. Ein begonnenes Rennen bleibt stehen und läuft beim Zurückwechseln weiter.
+Die Rennserie lässt sich jederzeit wechseln: Training, Langstrecke, NASCAR oder IndyCar. Ein begonnenes Rennen bleibt stehen und läuft beim Zurückwechseln weiter.
+
+### Training
+Die Standardansicht zeigt ein freies Training auf dem Infield-Kurs: 7 Hypercars, 3 LMP2 und 8 GT3 fahren jeder für sich. Zu Beginn stehen vier Wagen an der Box, die anderen sind auf der Strecke. Nach zwei bis sechs Runden kommt jeder wieder herein, tankt, wechselt Reifen und fährt weiter. Videowand und Rangliste reihen nach der besten Runde. Ein Ende gibt es nicht *(Entwurf)*. NASCAR und IndyCar fahren nur noch in ihren eigenen Rennen.
 
 ### NASCAR-Rennen
 NASCAR-Rennen auf dem Oval über 15 Runden mit 16 Wagen, Dauer rund acht Minuten, mit Gelbphase rund zehn. Das Tempo kommt aus der Rundenrechnung unten; dazu kommen Windschatten, Spurwechsel und Überholen. Jedes Rennen läuft anders aus. Die Wagen 2 und 12 tragen die Farben von den Fotos, die übrigen 14 sind erfunden *(Entwurf)*.
@@ -330,7 +352,7 @@ NASCAR-Rennen auf dem Oval über 15 Runden mit 16 Wagen, Dauer rund acht Minuten
 IndyCar-Rennen auf dem Oval über 20 Runden mit 16 Wagen, Dauer rund neun Minuten, mit Gelbphase rund zehneinhalb, Spitze im Windschatten rund 365 km/h. Nummer 7 folgt den Fotos, die Farben der übrigen 15 sind erfunden *(Entwurf)*.
 
 ### Langstreckenrennen
-Der Ford GT41 fährt mit den elf anderen Wagen in einem gemeinsamen Rennen auf dem Infield-Kurs: 5 Hypercars und 7 GT3 über 12 Runden, rund 16 Minuten. Die schnellen Wagen überrunden dabei die GT3, gewertet wird je Klasse. Nachts fahren alle mit Scheinwerfern. Damit das Feld zusammenbleibt, sind verfolgende Wagen etwas schneller gerechnet *(Entwurf)*.
+18 Wagen fahren in einem gemeinsamen Rennen auf dem Infield-Kurs: 7 Hypercars, 3 LMP2 und 8 GT3 über 12 Runden, rund 16 Minuten. Die schnellen Wagen überrunden dabei die GT3, gewertet wird je Klasse. Nachts fahren alle mit Scheinwerfern. Damit das Feld zusammenbleibt, sind verfolgende Wagen etwas schneller gerechnet *(Entwurf)*.
 
 ### Boxenstopps
 Jeder Wagen kommt in jedem Rennen mindestens einmal an die Box. Er verlässt die Strecke in Kurve 3, bremst bis zur ersten Tempolinie auf das Tempolimit, hält an seinem Platz an der Boxenmauer und fädelt nach der Ausfahrt wieder ein. Auf dem Oval bleibt er dafür bis zur Gegengeraden auf dem Apron.
@@ -351,7 +373,7 @@ Ein Wagen dreht sich ohne Berührung ins Gras und löst Gelb aus. Auf dem Infiel
 - **Lampen:** 14 Signallampen an der Außenmauer blinken gelb, je eine Ampel steht an Boxeneinfahrt und Boxenausfahrt.
 
 ### Kameras und Rangliste
-- **Regie:** wechselt von allein zwischen den Kameras und sucht enge Zweikämpfe. Im Langstreckenrennen zeigt sie abwechselnd Hypercars und GT3.
+- **Regie:** wechselt von allein zwischen den Kameras und sucht enge Zweikämpfe. Im Langstreckenrennen zeigt sie abwechselnd Hypercars, LMP2 und GT3.
 - **Einzelne Kameras:** Tribüne, Helikopter, Verfolger, Bordkamera, Mauer, Strecke, Boxengasse, Videowand. Tribüne und Mauer gibt es nur auf dem Oval.
 - **Rangliste:** ein Tipp auf eine Startnummer folgt diesem Wagen.
 - **Anzeige:** Bei Gelb wird die Kopfzeile gelb und nennt den Stand der Gelbphase. Bei Wagen an der Box steht „Box“ statt des Abstands.
@@ -369,6 +391,10 @@ Der Klang ist berechnet und enthält keine fremden Aufnahmen. Abgestimmt ist er 
 | Cadillac V-Series.R | 5,5-l-V8 | 8.800 | [Road & Track](https://roadandtrack.com/car-culture/a44665266/cadillac-lmdh-v-8-analysis) |
 | BMW M Hybrid V8 | 4,0-l-V8 Biturbo | 8.200 | [IMSA](https://imsa.com/news/2023/02/23/gtp-manufacturers-chose-different-paths-when-deciding-on-engine-design) |
 | Ferrari 499P | V6 Biturbo | 8.000 ≈ | |
+| Aston Martin Valkyrie | 6,5-l-V12 ohne Turbo | 8.400 | [Aston Martin](https://www.astonmartin.com/en-us/models/valkyrie-lm/models-overlay-page---engineering?m=1) |
+| Peugeot 9X8 | 2,6-l-V6 Biturbo | 8.500 ≈ | [Wikipedia](https://en.wikipedia.org/wiki/Peugeot_9X8) |
+| Oreca 07 | 4,2-l-V8 ohne Turbo (Gibson) | 8.500 | [24h-en-piste](https://www.24h-en-piste.com) |
+| Corvette | 5,5-l-V8 mit flacher Kurbelwelle | 8.000 | [Wikipedia](https://en.wikipedia.org/wiki/Chevrolet_Corvette_Z06_GT3.R) |
 | Audi R8 | V10 | 8.500 | [IMSA](https://imsa.com/wp-content/uploads/sites/32/2021/07/08/TB-IWSC-21-26-Lime-Rock-BoP-Tables-07082021.pdf) |
 | Porsche 911 | 4,2-l-Boxer mit sechs Zylindern | 9.400 (Vorgänger: 9.500) | wie Audi |
 | Aston Martin | 4,0-l-V8 Biturbo | 7.200 | wie Audi |
@@ -380,7 +406,9 @@ Der Klang ist berechnet und enthält keine fremden Aufnahmen. Abgestimmt ist er 
 Vermessene Aufnahmen: NASCAR [1](https://www.youtube.com/watch?v=1PEkIlsa6MY), [2](https://www.youtube.com/watch?v=vKbhPThU9HE), [3](https://www.youtube.com/watch?v=ekLWAGg5j3k); IndyCar [1](https://www.youtube.com/watch?v=IyA_MPp_jho), [2](https://www.youtube.com/watch?v=MknHGiXVgaE); Ford GT41 [1](https://www.youtube.com/watch?v=puWMmkaLefQ); Porsche 963 [1](https://www.youtube.com/watch?v=hN7GhaingpQ), [2](https://www.youtube.com/watch?v=4kywZpZD5lo); Cadillac [1](https://www.youtube.com/watch?v=oF81RPy4tT8); BMW M Hybrid V8 [1](https://www.youtube.com/watch?v=IVWCh6HIqKo); Ferrari 499P [1](https://www.youtube.com/watch?v=569dPahAoN0); Audi R8 [1](https://www.youtube.com/watch?v=ZMkAzYahkQc); Porsche 911 [1](https://www.youtube.com/watch?v=mn8mERtF_wo); Aston Martin [1](https://www.youtube.com/watch?v=jOLgVECOVE8), [2](https://www.youtube.com/watch?v=3Xg0D5ykn5A); Mercedes-AMG [1](https://www.youtube.com/watch?v=mBhyimLMhPY); BMW M4 [1](https://www.youtube.com/watch?v=MxuKgndGCck); Ford Mustang [1](https://www.youtube.com/watch?v=XZ_8JwbU2YQ); Toyota GR [1](https://www.youtube.com/watch?v=xHMqc18q7wc).
 
 ## Mitfahrt
-In der 3D-Ansicht fährt man in jedem der 14 Wagen mit, im Cockpit oder mit Blick von hinten, erst aus dem Stand, dann in fliegenden Runden. Das Tempo ist berechnet: aus Haftung, Abtrieb, Luftwiderstand, Motorleistung und Überhöhung auf der Ideallinie. Reifenverschleiß, Verkehr und Schaltpausen fehlen. Die Fahrzeugwerte sind geschätzt und am Oval so eingestellt, dass sie zu echten Qualifikationsrunden passen *(Entwurf)*.
+In der 3D-Ansicht fährt man in jedem der 20 Wagen mit, im Cockpit oder in der Außenansicht, erst aus dem Stand, dann in fliegenden Runden. Das Tempo ist berechnet: aus Haftung, Abtrieb, Luftwiderstand, Motorleistung und Überhöhung auf der Ideallinie. Reifenverschleiß, Verkehr und Schaltpausen fehlen. Die Fahrzeugwerte sind geschätzt und am Oval so eingestellt, dass sie zu echten Qualifikationsrunden passen *(Entwurf)*.
+
+In der Außenansicht lässt sich das Bild drehen: Ziehen dreht rund um den Wagen und hebt oder senkt den Blick, zwei Finger zoomen, ein Doppeltipp setzt zurück. „Wagen ansehen“ lässt sich genauso drehen.
 
 | Kurs | Wagen | Fliegende Runde | Schnitt | Schnellste und langsamste Stelle |
 |---|---|---|---|---|
@@ -390,8 +418,9 @@ In der 3D-Ansicht fährt man in jedem der 14 Wagen mit, im Cockpit oder mit Blic
 | Infield | NASCAR | 82,2 s | 149 km/h | 288 und 66 km/h |
 | Infield | IndyCar | 66,5 s | 184 km/h | 314 und 79 km/h |
 | Infield | Ford GT41 | 71,9 s | 170 km/h | 309 und 74 km/h |
-| Infield | die vier anderen Hypercars | 71,8 bis 72,0 s | | |
-| Infield | die sieben GT3 | 80,4 bis 80,6 s | 152 km/h | rund 274 und 69 km/h |
+| Infield | die sechs anderen Hypercars | 71,8 bis 72,0 s | | |
+| Infield | Oreca 07 LMP2 | 74,6 s | | 290 km/h Spitze |
+| Infield | die acht GT3 | 80,4 bis 80,6 s | 152 km/h | rund 274 und 69 km/h |
 
 **Zum Vergleich:**
 - NASCAR in Charlotte, Oval mit 1,5 Meilen: 29,532 s, 294 km/h (Pole 2025). [NASCAR](https://www.nascar.com/news-media/2025/05/24/charlotte-coca-cola-600-practice-qualifying-recap/)
@@ -444,7 +473,7 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 | `ton.js` | Motorklang |
 | `runde.py` | Ideallinie und Tempo der Mitfahrt, wird von `rennstrecke.py` benutzt |
 | `wagen.js` | die Wagen als 3D-Modelle |
-| `rennen.js` | die drei Rennen, Kameras, Videowand und Anzeigeturm |
+| `rennen.js` | Training, die drei Rennen, Kameras, Videowand und Anzeigeturm |
 | `box.js` | Boxenstopps, Gelbphasen, Pace Car, Boxenmannschaften |
 | `sicherheit.py` | Randsteine, Kiesbetten, Leitplanken, Marshallposten, Lichttafeln, Schutzwand, Rettungstore und Betriebshof; eigener Block `MASSE` |
 | `sicherheit.js` | Reifenstapel, Signale der Lichttafeln, Blinklichter, Wagen vor dem Museum |

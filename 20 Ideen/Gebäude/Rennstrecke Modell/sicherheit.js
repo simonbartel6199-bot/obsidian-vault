@@ -30,7 +30,7 @@ class Lichttafeln{
    if(ren.ende!=null)return art===1?'ziel':'frei';if(ren.t<=5)return'gelb1';if(G)return i===dopp?'doppel':lang?'FCY':'gelb';
    if(art===1&&ren.rang[0].s>=(ren.runden-1)*N)return'weiss';if(vor)return'gruen';
    // Blau: Ein Wagen, der gleich überrundet wird, fährt auf die Tafel zu
-   for(const a of ren.autos){if(a.box||rest(p,a.s)>(lang?90:170))continue;for(const b of ren.autos)if(b!==a&&!b.box&&b.s-a.s>N*.5&&rest(a.s,b.s)<(lang?45:70))return'#'+a.nr}
+   for(const a of ren.autos){if(a.box||rest(p,a.s)>(lang?90:170))continue;for(const b of ren.autos)if(b!==a&&!b.box&&(ren.training?ren.w.wagen[a.name].flug.t[ren.N]-ren.w.wagen[b.name].flug.t[ren.N]>2:b.s-a.s>N*.5)&&rest(a.s,b.s)<(lang?45:70))return'#'+a.nr}
    return'frei'})}
  lauf(dt,ren){this.t+=dt;this.uhr-=dt;if(ren!==this.ren||this.uhr<=0){if(ren&&ren!==this.ren)this.nummern(ren.autos.map(a=>a.nr));if(ren!==this.ren)this.an.fill('');this.ren=ren;this.uhr=.12;this.soll=this.signale(ren)}
   const an=this.t%.5<.25,an3=this.t%.34<.17;this.setzen(this.soll.map(s=>s==='doppel'?(an3?'links':'rechts'):s==='ziel'?(an?'ziel':'ziel2'):s==='gelb'||s==='FCY'||s==='gruen'?(an?s:'aus'):s==='gelb1'?'gelb':s==='gruen1'?'gruen':s[0]==='#'?(an?s:'blau'):s))}

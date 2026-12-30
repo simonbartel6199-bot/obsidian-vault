@@ -37,7 +37,20 @@ def _gt3(masse, kw, haftung, abtrieb, luft):
                 Infield=dict(kw=kw, haftung=haftung, abtrieb=abtrieb, luft=luft, bremse=.82))
 
 
+def _lmp2(haftung):
+    """LMP2: 950 kg und 400 kW (536 PS) nach dem Reglement seit 2021, sechs Gänge; Beiwerte geschätzt."""
+    return dict(masse=1050, gaenge=(27, 39, 51, 63, 75, 110), auge=.88,
+                Oval=dict(kw=392, haftung=1.40, abtrieb=2.20, luft=.60, bremse=.84),
+                Infield=dict(kw=392, haftung=haftung, abtrieb=2.25, luft=.64, bremse=.84))
+
+
 WAGEN.update({
+    "Aston Martin Valkyrie": _hyper(1.50, 2.60, .66),
+    "Peugeot 9X8": _hyper(1.495, 2.58, .655),
+    "Oreca 07 LMP2": _lmp2(1.45),
+    "Oreca 07 Nr. 37": _lmp2(1.452),
+    "Oreca 07 Nr. 22": _lmp2(1.448),
+    "Corvette Z06 GT3.R": _gt3(1375, 372, 1.362, 1.75, .66),
     "Porsche 963": _hyper(1.50, 2.62, .665),
     "Cadillac V-Series.R": _hyper(1.505, 2.58, .665),
     "BMW M Hybrid V8": _hyper(1.495, 2.62, .66),

@@ -66,19 +66,20 @@ class Rennen{
 }
 function hell(f){const n=parseInt(f.slice(1),16);return (n>>16)*.3+((n>>8)&255)*.59+(n&255)*.11>125}
 
-// ---- Langstrecke: Hypercars und GT3 zusammen auf dem Infield-Kurs, jeder Wagen mit seinem eigenen Tempo
-const KLASSE={HYP:['Hypercar','#e0352b'],GT3:['GT3','#2fa24f']};
-const LANG=[['Ford GT41','Ford GT41','65','#0f3fae','HYP'],['Porsche 963','Porsche','6','#e0262c','HYP'],['Cadillac V-Series.R','Cadillac','38','#b3966a','HYP'],['BMW M Hybrid V8','BMW','25','#eef2f7','HYP'],['Ferrari 499P','Ferrari','50','#d3121b','HYP'],
- ['BMW M4 GT3','BMW M4','33','#1b1d21','GT3'],['Toyota GR GT3','Toyota','85','#6b707a','GT3'],['Mercedes-AMG GT3','AMG','77','#f07a10','GT3'],['Porsche 911 GT3 R','911','91','#141518','GT3'],['Ford Mustang GT3','Mustang','68','#2a2f7a','GT3'],['Audi R8 LMS GT3','Audi','15','#ea3348','GT3'],['Aston Martin Vantage GT3','Aston','007','#0b6f63','GT3']];
+// ---- Langstrecke: Hypercars, LMP2 und GT3 zusammen auf dem Infield-Kurs, jeder Wagen mit seinem eigenen Tempo
+const KLASSE={HYP:['Hypercar','#e0352b'],P2:['LMP2','#2f7de0'],GT3:['GT3','#2fa24f']};
+const LANG=[['Aston Martin Valkyrie','Valkyrie','009','#0c5a44','HYP'],['Peugeot 9X8','Peugeot','94','#c8e02a','HYP'],['Ford GT41','Ford GT41','65','#0f3fae','HYP'],['Porsche 963','Porsche','6','#e0262c','HYP'],['Cadillac V-Series.R','Cadillac','38','#b3966a','HYP'],['BMW M Hybrid V8','BMW','25','#eef2f7','HYP'],['Ferrari 499P','Ferrari','50','#d3121b','HYP'],
+ ['Oreca 07 LMP2','Oreca','07','#23292b','P2'],['Oreca 07 Nr. 37','Oreca','37','#c9202c','P2'],['Oreca 07 Nr. 22','Oreca','22','#7d1530','P2'],
+ ['BMW M4 GT3','BMW M4','33','#1b1d21','GT3'],['Toyota GR GT3','Toyota','85','#6b707a','GT3'],['Mercedes-AMG GT3','AMG','77','#f07a10','GT3'],['Porsche 911 GT3 R','911','91','#141518','GT3'],['Ford Mustang GT3','Mustang','68','#2a2f7a','GT3'],['Audi R8 LMS GT3','Audi','15','#ea3348','GT3'],['Aston Martin Vantage GT3','Aston','007','#0b6f63','GT3'],['Corvette Z06 GT3.R','Corvette','03','#f2c81e','GT3']];
 class Langstrecke{
  constructor(w,daten,hol){this.w=w;this.ds=schritt(w);this.N=w.x.length;this.runden=12;this.autos=LANG.map(([name,kurz,nr,farbe,klasse])=>({name,kurz,nr,farbe,klasse,w,wegname:'Infield',vp:w.wagen[name].flug.v,vmax:Math.max(...w.wagen[name].flug.v),motor:name,d:daten[name],m:hol(name)}));this.neu()}
  neu(){this.t=0;this.ende=null;this.fertig=0;this.wechsel=0;const los=k=>this.autos.filter(a=>a.klasse===k).map(a=>[Math.random(),a]).sort((a,b)=>a[0]-b[0]).map(q=>q[1]);
-  this.rang=[...los('HYP'),...los('GT3')];this.rang.forEach((a,i)=>{a.s=-(30+i*9+(a.klasse==='GT3'?45:0));a.k=a.s/this.ds;a.q=i%2?-2.2:2.2;a.v=26;a.form=(Math.random()-.5)*.012;a.ph=Math.random()*6;a.om=.012+Math.random()*.03;a.ziel=null;a.neben=null;a.warte=0;a.weg=0});this.boxNeu('Langstrecke')}
+  this.rang=[...los('HYP'),...los('P2'),...los('GT3')];this.rang.forEach((a,i)=>{a.s=-(30+i*9+({P2:25,GT3:60}[a.klasse]||0));a.k=a.s/this.ds;a.q=i%2?-2.2:2.2;a.v=26;a.form=(Math.random()-.5)*.012;a.ph=Math.random()*6;a.om=.012+Math.random()*.03;a.ziel=null;a.neben=null;a.warte=0;a.weg=0});this.boxNeu('Langstrecke')}
  lang(){return this.N*this.ds}
  get runde(){return Math.min(this.runden,Math.max(1,Math.floor(this.rang[0].s/this.lang())+1))}
  schritt(dt){this.t+=dt;const R=this.lang(),A=this.autos,gruen=this.t>5,AB=2.5;this.vorfall(dt);const deckel=this.fcy();
   // Wer hinter einem Gegner seiner Klasse liegt, fährt eine Spur schneller: hält das Feld zusammen (gewollt vereinfacht)
-  for(const a of A){let g=1e9;for(const b of A)if(b!==a&&b.klasse===a.klasse&&b.s>a.s)g=Math.min(g,b.s-a.s);a.jagd=g<1e9?Math.min(.014,.004+g*.00008):0}
+  for(const a of A){let g=1e9;for(const b of A)if(b!==a&&b.klasse===a.klasse&&b.s>a.s)g=Math.min(g,b.s-a.s);a.jagd=g<1e9&&!this.training?Math.min(.014,.004+g*.00008):0}
   for(const a of A){this.boxWunsch(a);if(a.box){this.boxLauf(a,dt);continue}
    const k=a.s/this.ds,d=wert(this.w.d,k),rand=wert(this.w.g,k)+a.raus,dv=(wert(this.w.d,k+1)-d)/this.ds*a.v;let vor=null,gv=1e9;const nah=[];
    for(const b of A){if(b===a)continue;let g=b.s-a.s;g-=Math.round(g/R)*R;if(g>-7&&g<60)nah.push([b,g]);if(g>0&&g<gv&&(Math.abs(b.q-a.q)<AB-.15||g>7&&Math.abs(b.q-(a.neben?a.q:d))<AB-.15&&g<60)){gv=g;vor=b}}
@@ -96,7 +97,7 @@ class Langstrecke{
    qz=lo>hi?(lo+hi)/2:Math.max(lo,Math.min(hi,qz));
    if(vor&&vor!==a.neben||vor&&Math.abs(a.q-vor.q)<AB-.2){const luft=gv-5.1-1.6;ziel=Math.min(ziel,luft>0?Math.sqrt(vor.v*vor.v+9*luft):vor.v+luft*1.2)}
    if(eng)ziel=Math.min(ziel,eng.v-2.5);
-   const D=a.d,zug=Math.min(a.klasse==='HYP'?8.5:7,D.kw*1e3/Math.max(a.v,6)/D.masse)-D.luft*(1-sog*13)*a.v*a.v/D.masse-.15,alt=a.v;
+   const D=a.d,zug=Math.min({HYP:8.5,P2:8,GT3:7}[a.klasse],D.kw*1e3/Math.max(a.v,6)/D.masse)-D.luft*(1-sog*13)*a.v*a.v/D.masse-.15,alt=a.v;
    a.v=Math.max(4,ziel>a.v?Math.min(ziel,a.v+Math.max(.2,zug)*(1+sog*5+a.form+a.jagd)*dt):Math.max(ziel,a.v-24*dt));a.b=(a.v-alt)/dt;
    const rate=(2.4+Math.abs(dv))*dt,z=qz-a.q;a.dq=Math.max(-rate,Math.min(rate,Math.abs(z)<.6?z*Math.min(1,dt*6)+Math.max(-Math.abs(dv)*dt,Math.min(Math.abs(dv)*dt,z)):z))}
   for(const a of A){const alt=a.s;if(!a.box){a.raus=Math.max(0,a.raus-a.v*dt*.17);a.q+=a.dq;const rand=wert(this.w.g,a.s/this.ds)+a.raus;a.q=Math.max(-rand,Math.min(rand,a.q));a.weg=a.v*dt}a.s+=a.weg;
@@ -114,6 +115,22 @@ class Langstrecke{
  // Erster einer Klasse und engster Zweikampf in einer Klasse
  erster(kl){return this.rang.find(a=>a.klasse===kl)}
  kampf(kl){let m=1e9,z=this.erster(kl)||this.rang[0];const R=this.lang(),A=kl?this.autos.filter(a=>a.klasse===kl):this.autos;for(const a of A)for(const b of A)if(a!==b){let g=b.s-a.s;g-=Math.round(g/R)*R;if(g>0&&g+Math.random()*12<m){m=g;z=a}}return z}
+}
+
+// ---- Freies Training: dieselben 18 Wagen, jeder für sich mit kurzen Fahrten und Stopps an der Box; gereiht nach der besten Runde
+class Training extends Langstrecke{
+ neu(){super.neu();this.training=true;this.runden=1e6;this.t=20;this.planGelb=null;this.st={...this.st,zeit:[19,30]};const R=this.lang(),n=this.autos.length,mix=this.autos.map(a=>[Math.random(),a]).sort((p,q)=>p[0]-q[0]).map(q=>q[1]);
+  // Vier Wagen stehen zu Beginn an der Box, die übrigen sind über die Runde verteilt unterwegs
+  mix.forEach((a,i)=>{a.n=0;a.r0=null;a.best=a.vp&&this.w.wagen[a.name].flug.t[this.N]*(1.006+Math.random()*.02);a.halt=2+Math.floor(Math.random()*5);
+   if(i<4){a.s=a.platz/this.w.m*this.ds;a.v=0;this.insBox(a,'stand');a.box.u=i*3.5;a.box.T=24+i*2;a.stopps=1;this.Dsetz(a,BOX.stand)}
+   else{const k=(.13+.80*(i-4)/(n-5))*this.N;a.s=k*this.ds;a.q=wert(this.w.d,k);a.v=wert(a.vp,k)*.9}});this.reihen()}
+ reihen(){this.rang=this.autos.slice().sort((a,b)=>a.best-b.best)}
+ vorfall(){}
+ kannGelb(){return false}
+ boxWunsch(a){if(!a.box&&a.stopps){a.stopps=0;a.halt=Math.floor(a.s/this.lang())+3+Math.floor(Math.random()*4)}super.boxWunsch(a)}
+ schritt(dt){super.schritt(dt);const R=this.lang();for(const a of this.autos){const n=Math.floor(a.s/R);if(n>a.n){const t=this.t-(a.s-n*R)/Math.max(a.v,5);if(a.r0!=null&&t-a.r0<a.best)a.best=t-a.r0;a.r0=t;a.n=n}if(a.box)a.r0=null}this.reihen()}
+ abstand(i){const a=this.rang[i],t=a.best,s=t%60;return a.box?'Box':Math.floor(t/60)+':'+(s<9.995?'0':'')+s.toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})}
+ erster(kl){return this.rang.find(a=>a.klasse===kl&&!a.box)||super.erster(kl)}
 }
 
 // ---- Wagen im Probelauf, jeder auf seiner Runde
@@ -141,6 +158,9 @@ const KAM={
   else{C.position.copy(lageBox(W,150/W.m,47).pos);C.position.y=13;C.fov=C.aspect<1?58:40;blickauf(C,lageBox(W,-30/W.m,33).pos,st,dt*3)}},
  'Videowand'(C){C.position.set(9,15,292);C.up.set(0,1,0);C.fov=C.aspect<1?40:33;C.lookAt(2,11,60)}
 };
+// Freie Kamera um den Wagen: w Winkel (0 = von hinten), h Höhenwinkel, z Abstand; bleibt über der Fahrbahn und vor Mauer und Leitplanke
+function rundum(C,z,D,st,dt){const w=z.w,k=z.k,d=wert(w.d,k),c=Math.cos(D.h)*D.z,l0=Math.sin(D.w)*c,r=Math.round(k+w.x.length)%w.x.length,oval=z.wegname==='Oval',li=oval?30:BOX.sperre[0][r]-d-.6,re=oval||wert(w.g,k)>5?d+8.4:BOX.sperre[1][r]+d-.6,ziel=Math.max(-Math.max(1.6,re),Math.min(Math.max(1.6,li),l0));
+ st.l=st.l==null?ziel:st.l+(ziel-st.l)*Math.min(1,dt*9);C.position.copy(z.pos).addScaledVector(z.vor,-Math.cos(D.w)*c).addScaledVector(z.li,st.l).addScaledVector(z.auf,.55+Math.sin(D.h)*D.z);C.up.copy(z.auf);C.fov=C.aspect<1?60:46;C.lookAt(z.pos.clone().addScaledVector(z.auf,.5))}
 function weich(st,n,p,f){st[n]=st[n]&&st[n].distanceTo(p)<120?st[n].lerp(p,Math.min(1,f)):p.clone()}
 function blickauf(C,p,st,f){weich(st,'b',p,f);C.up.set(0,1,0);C.lookAt(st.b)}
 function zoom(C,z,st,dt,hoehe,min,max){const e=C.position.distanceTo(z.pos),f=Math.max(min,Math.min(max,2*Math.atan(hoehe/e)*57.3));st.f=st.f?st.f+(f-st.f)*Math.min(1,dt*4):f;C.fov=st.f;blickauf(C,z.pos.clone().addScaledVector(z.vor,-3),st,dt*14)}
@@ -151,7 +171,7 @@ class Regie{
   else if(this.rest<=0||!autos.includes(this.z)){this.i=(this.i+1)%this.folge.length;this.art=this.folge[this.i];if(this.art==='Mauer'&&ren&&!ren.nahMauer(700))this.art='Tribüne';this.st={};this.rest=this.art==='Mauer'?9:7+Math.random()*4;
    if(ren&&ren.erster){
     // Langstrecke: Jeder Schnitt wechselt die Klasse, mal zum Führenden, mal zum engsten Kampf
-    this.kl=1-this.kl;const k=Object.keys(KLASSE)[this.kl],e=ren.erster(k);this.z=ren.ende!=null&&ren.t<ren.ende+10&&ren.rang[0].ziel===1?ren.rang[0]:ren.t<16||ren.ende!=null||Math.random()<.35?e:ren.kampf(k)}
+    this.kl=(this.kl+1)%3;const k=Object.keys(KLASSE)[this.kl],e=ren.erster(k);this.z=ren.ende!=null&&ren.t<ren.ende+10&&ren.rang[0].ziel===1?ren.rang[0]:ren.t<16&&!ren.training||ren.ende!=null||Math.random()<.35?e:ren.kampf(k)}
    else if(ren&&ren.ende!=null&&ren.t<ren.ende+14)this.z=ren.rang[0];else if(ren)this.z=ren.t<20||Math.random()<.35?ren.rang[0]:ren.kampf();else this.z=autos[this.i%autos.length];
    // Boxenstopps ins Bild holen, sobald ein Wagen kommt
    const b=ren&&ren.anBox&&!this.warBox?ren.anBox():null;if(b&&Math.random()<.8){this.art='Boxengasse';this.z=b;this.rest=11}this.warBox=!!b&&this.art==='Boxengasse'}
@@ -184,7 +204,7 @@ class Wand{
  tafel(autos,ren){const g=this.c.getContext('2d'),dz=(x,n)=>x.toLocaleString('de-DE',{minimumFractionDigits:n,maximumFractionDigits:n});g.fillStyle='#0c1016';g.fillRect(0,0,384,562);g.textBaseline='middle';
   const S='Barlow,Arial,sans-serif',T=(t,x,y,f,h,al='left',c=g)=>{c.font=`700 ${h}px ${S}`;c.fillStyle=f;c.textAlign=al;c.fillText(t,x,y)};
   g.fillStyle=ren?(ren.ende!=null?'#e8ecef':ren.gelb?'#ffc414':ren.t>5?'#1f9d4d':'#e2b714'):'#c8372d';g.fillRect(0,0,384,66);
-  T(ren?(ren.ende!=null?'ZIEL':ren.gelb?`GELB ${ren.runde}/${ren.runden}`:ren.t>5?`RUNDE ${ren.runde}/${ren.runden}`:'EINFÜHRUNG'):'PROBELAUF',192,35,ren&&(ren.ende!=null||ren.gelb||ren.t<=5)?'#101214':'#fff',42,'center');
+  T(ren?(ren.ende!=null?'ZIEL':ren.training?'TRAINING':ren.gelb?`GELB ${ren.runde}/${ren.runden}`:ren.t>5?`RUNDE ${ren.runde}/${ren.runden}`:'EINFÜHRUNG'):'PROBELAUF',192,35,ren&&(ren.ende!=null||ren.gelb||ren.t<=5)?'#101214':'#fff',42,'center');
   if(ren)ren.rang.slice(0,10).forEach((a,i)=>{const y=90+i*48.5;if(i%2){g.fillStyle='#161c25';g.fillRect(0,y-24,384,48.5)}T(i+1,46,y+2,'#fff',32,'right');if(a.klasse){g.fillStyle=KLASSE[a.klasse][1];g.fillRect(0,y-24,8,48.5)}schild(g,a,60,y-19,70,38);T(ren.abstand(i),372,y+2,i?'#dfe5ea':'#ffd23a',30,'right')});
   else autos.slice(0,3).forEach((a,i)=>{const y=110+i*150;T(a.name,20,y,'#fff',a.name.length>14?28:40);T(Math.round(a.v*3.6)+' km/h',20,y+44,'#ffd23a',38);T('Runde '+dz(a.p.flug.t[a.w.x.length],2)+' s',20,y+84,'#aeb8c2',28)});
   this.t.needsUpdate=true;
