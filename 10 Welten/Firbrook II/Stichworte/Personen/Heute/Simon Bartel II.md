@@ -45,8 +45,10 @@ tags: [firbrook, stichwort, person, entwurf]
 - Beim nächsten Konzert trugen sie wieder das gleiche
 - Beim dritten fragte Levi, ob sie sich absprechen, und meinte die Frage ernst
 - Seitdem sitzt Simon am Schlagzeug, wenn Levi Gitarre spielt
-- Simon meint fast nichts so, wie er es sagt, und Levi fast alles
-- Ein einfaches Gespräch kann deshalb dauern, und meistens merkt nur Simon, dass es gerade lustig war
+- Simon meint fast nichts so, wie er es sagt
+- Levi hingegen meint fast alles genau so, wie er es sagt
+- Dadurch unterhalten sich die beiden regelmäßig ausgesprochen lange über Missverständnisse, von denen mindestens einer nicht weiß, dass es welche sind
+- Meistens ist das Levi
 
 ## Verbunden mit
 - [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Alistair Cameron II|Alistair Cameron]] · [[Cariad Leone II|Cariad Leone]] · [[Cole Bobby II|Cole Bobby]] · [[Cédric Gagné II|Cédric Gagné]] · [[Fiora Lozano II|Fiora Lozano]] · [[Frédéric Bartel II|Frédéric Bartel]] · [[Glenn Heathcote II|Glenn Heathcote]] · [[Henrik Jacobsen II|Henrik Jacobsen]] · [[Josefine Moulin II|Josefine Moulin]] · [[Levi Keogh II|Levi Keogh]] · [[Maïka Robin II|Maïka Robin]] · [[Rangi Tamihana II|Rangi Tamihana]] · [[Rhian Llewellyn II|Rhian Llewellyn]] · [[Ricky Trickle II|Ricky Trickle]] · [[Seraphina Hudson II|Seraphina Hudson]] · [[Vanessa Bartel II|Vanessa Bartel]] · [[Élianne Beauchamp II|Élianne Beauchamp]] · [[Stefania Rehm II|Stefania Rehm]]
