@@ -6,6 +6,16 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `8fbd463c` Firbrook II: Punkte der Nachtprüfung 2026-12-30 abgearbeitet
+
+**Personen** (5)
+
+- Alison MacPherson: Eltern – → Peadar MacPherson, Nuala MacPherson
+- Ciannait Cormier: Ort – → Klosterbrunn; Ort (Art) – → Organisation; Ämter Brauerin → Brauerin in der Klosterbrauerei in Klosterbrunn
+- Nuala MacPherson: Kinder – → Alison MacPherson
+- Peadar MacPherson: Kinder – → Alison MacPherson
+- Saoirse Lavoie: Ort – → Glenhaven; Ort (Art) – → Organisation; Ämter Gesellin bei Wade Coombs → Gesellin bei Wade Coombs in Glenhaven
+
 ## 2026-12-30 · `67135252` Firbrook II: Vollprofil Élianne Beauchamp im Vault, mit Familie, Kleiderschrank, Auto, Terminen, Stimme und Netzen
 
 **Personen** (9)

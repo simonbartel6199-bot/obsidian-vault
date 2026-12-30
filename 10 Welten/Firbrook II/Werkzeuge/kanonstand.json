@@ -5784,6 +5784,10 @@
 "art": "person",
 "f": {
 "alter": "58",
+"eltern": [
+"Peadar MacPherson",
+"Nuala MacPherson"
+],
 "kinder": [
 "Rhiannon MacPherson",
 "Cilian MacPherson"
@@ -24063,6 +24067,9 @@
 "art": "person",
 "f": {
 "alter": "86",
+"kinder": [
+"Alison MacPherson"
+],
 "ort": [
 "MacPherson-Hof"
 ],
@@ -24078,6 +24085,9 @@
 "art": "person",
 "f": {
 "alter": "84",
+"kinder": [
+"Alison MacPherson"
+],
 "ort": [
 "MacPherson-Hof"
 ],
@@ -24136,7 +24146,11 @@
 "art": "person",
 "f": {
 "alter": "29",
-"rolle": "Brauerin"
+"ort": [
+"Klosterbrunn"
+],
+"ort_art": "Organisation",
+"rolle": "Brauerin in der Klosterbrauerei in Klosterbrunn"
 },
 "name": "Ciannait Cormier"
 },
@@ -24144,7 +24158,11 @@
 "art": "person",
 "f": {
 "alter": "25",
-"rolle": "Gesellin bei Wade Coombs"
+"ort": [
+"Glenhaven"
+],
+"ort_art": "Organisation",
+"rolle": "Gesellin bei Wade Coombs in Glenhaven"
 },
 "name": "Saoirse Lavoie"
 },
