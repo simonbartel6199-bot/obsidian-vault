@@ -1,0 +1,107 @@
+---
+typ: schutzgebiet
+dokumentart: abgeleitet
+welt: "[[Firbrook II|Firbrook]]"
+aliases: []
+liegt_in: ["[[Tal II|Tal]]", "[[Vorland II|Vorland]]", "[[Gebirge II|Gebirge]]"]
+quelle: ["Natur-und-Klimaband"]
+tags: [firbrook, stichwort, schutzgebiet, entwurf]
+---
+# Nationalpark
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Der Nationalpark umfasst ca. 407 km², das ganze Gebirge außerhalb der Gemeindegebiete dazu den See und die Engstelle.
+
+## Stichworte
+- Kernzone: ca. 315 km²
+- Pflegezone: ca. 65 km²
+- Erholungszone: ca. 27 km²
+
+## Verbunden mit
+- [[Tal II|Tal]] · [[Vorland II|Vorland]] · [[Gebirge II|Gebirge]]
+
+## Fundstellen
+- [[Natur-und-Klimaband II|Natur-und-Klimaband]]
+  - [[Natur-und-Klimaband II#2.3 Gebirge|Natur-und-Klimaband › 2.3 Gebirge]]
+  - [[Natur-und-Klimaband II#2.5 Schutzgebiete|Natur-und-Klimaband › 2.5 Schutzgebiete]]
+  - [[Natur-und-Klimaband II#3 · Was quer liegt|Natur-und-Klimaband › 3 · Was quer liegt]]
+  - [[Natur-und-Klimaband II#4.6 Schutzgebiete|Natur-und-Klimaband › 4.6 Schutzgebiete]]
+- [[Buch_der_Menschen_Doerfer II|Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer II#Blandovikastraße|Buch_der_Menschen_Doerfer › Blandovikastraße]]
+  - [[Buch_der_Menschen_Doerfer II#Hang|Buch_der_Menschen_Doerfer › Hang]]
+- [[Buch_der_kleinen_Vereine II|Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine II#Ruderclub Firwater|Buch_der_kleinen_Vereine › Ruderclub Firwater]]
+  - [[Buch_der_kleinen_Vereine II#Bergsteigerverein Firbrook|Buch_der_kleinen_Vereine › Bergsteigerverein Firbrook]]
+  - [[Buch_der_kleinen_Vereine II#Angelverein Firwater|Buch_der_kleinen_Vereine › Angelverein Firwater]]
+- [[Gebaeudefuehrer II|Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer II#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C|Gebaeudefuehrer › ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
+  - [[Gebaeudefuehrer II#ST-66 · Bergrettungswache · C|Gebaeudefuehrer › ST-66 · Bergrettungswache · C]]
+  - [[Gebaeudefuehrer II#ST-49 · Berggasthäuser · E|Gebaeudefuehrer › ST-49 · Berggasthäuser · E]]
+  - [[Gebaeudefuehrer II#ST-50 · Karseehütte · E|Gebaeudefuehrer › ST-50 · Karseehütte · E]]
+  - [[Gebaeudefuehrer II#ST-51 · Teehäuser · E|Gebaeudefuehrer › ST-51 · Teehäuser · E]]
+- [[Geschichtsbuch II|Geschichtsbuch]]
+  - [[Geschichtsbuch II#Zeitleiste|Geschichtsbuch › Zeitleiste]]
+  - [[Geschichtsbuch II#Der Nationalpark (1984)|Geschichtsbuch › Der Nationalpark (1984)]]
+- [[Oeffentliches_Netz II|Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz II#2.1 · Die Akteure|Oeffentliches_Netz › 2.1 · Die Akteure]]
+  - [[Oeffentliches_Netz II#2.2 · Die politischen Achsen|Oeffentliches_Netz › 2.2 · Die politischen Achsen]]
+- [[Oertliches_Netz_Candlewick II|Oertliches_Netz_Candlewick]]
+  - [[Oertliches_Netz_Candlewick II#2.2 · Hang|Oertliches_Netz_Candlewick › 2.2 · Hang]]
+- [[Organisationsband_Bergbahnen II|Organisationsband_Bergbahnen]]
+  - [[Organisationsband_Bergbahnen II#2 · Geschichte|Organisationsband_Bergbahnen › 2 · Geschichte]]
+  - [[Organisationsband_Bergbahnen II#Die Grenze (1984–1993)|Organisationsband_Bergbahnen › Die Grenze (1984–1993)]]
+  - [[Organisationsband_Bergbahnen II#Die Bergbahnen (seit 1997)|Organisationsband_Bergbahnen › Die Bergbahnen (seit 1997)]]
+  - [[Organisationsband_Bergbahnen II#13 · Verhältnis zu anderen Organisationen|Organisationsband_Bergbahnen › 13 · Verhältnis zu anderen Organisationen]]
+- [[Organisationsband_Bergwacht II|Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht II#1 · Überblick, Träger und Finanzierung|Organisationsband_Bergwacht › 1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Bergwacht II#1984 bis heute · Die Bergwacht im Nationalpark|Organisationsband_Bergwacht › 1984 bis heute · Die Bergwacht im Nationalpark]]
+  - [[Organisationsband_Bergwacht II#Benannte Personen|Organisationsband_Bergwacht › Benannte Personen]]
+  - [[Organisationsband_Bergwacht II#Weg zur Einsatzkraft|Organisationsband_Bergwacht › Weg zur Einsatzkraft]]
+  - [[Organisationsband_Bergwacht II#Jugend|Organisationsband_Bergwacht › Jugend]]
+  - [[Organisationsband_Bergwacht II#Einsätze im Jahr|Organisationsband_Bergwacht › Einsätze im Jahr]]
+  - [[Organisationsband_Bergwacht II#Was belastet|Organisationsband_Bergwacht › Was belastet]]
+  - [[Organisationsband_Bergwacht II#Zusammenarbeit|Organisationsband_Bergwacht › Zusammenarbeit]]
+- [[Organisationsband_Stadtverwaltung II|Organisationsband_Stadtverwaltung]]
+  - [[Organisationsband_Stadtverwaltung II#1 · Überblick, Träger und Finanzierung|Organisationsband_Stadtverwaltung › 1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Stadtverwaltung II#Gliederung|Organisationsband_Stadtverwaltung › Gliederung]]
+  - [[Organisationsband_Stadtverwaltung II#Führung|Organisationsband_Stadtverwaltung › Führung]]
+  - [[Organisationsband_Stadtverwaltung II#Woraus sich die Stärke ergibt|Organisationsband_Stadtverwaltung › Woraus sich die Stärke ergibt]]
+  - [[Organisationsband_Stadtverwaltung II#6 · Personal|Organisationsband_Stadtverwaltung › 6 · Personal]]
+  - [[Organisationsband_Stadtverwaltung II#7 · Qualifikationen und Ausbildungswege|Organisationsband_Stadtverwaltung › 7 · Qualifikationen und Ausbildungswege]]
+- [[Ortsband_Candlewick II|Ortsband_Candlewick]]
+  - [[Ortsband_Candlewick II#1 · Überblick|Ortsband_Candlewick › 1 · Überblick]]
+  - [[Ortsband_Candlewick II#3 · Struktur|Ortsband_Candlewick › 3 · Struktur]]
+  - [[Ortsband_Candlewick II#7 · Menschen|Ortsband_Candlewick › 7 · Menschen]]
+- [[Stadtbuch II|Stadtbuch]]
+  - [[Stadtbuch II#Steckbrief|Stadtbuch › Steckbrief]]
+  - [[Stadtbuch II#1938 bis heute · Berge, Sport und Winter|Stadtbuch › 1938 bis heute · Berge, Sport und Winter]]
+  - [[Stadtbuch II#Ränder|Stadtbuch › Ränder]]
+  - [[Stadtbuch II#Nationalpark|Stadtbuch › Nationalpark]]
+  - [[Stadtbuch II#Die Fraktionen|Stadtbuch › Die Fraktionen]]
+- [[Themenband_Behoerden II|Themenband_Behoerden]]
+  - [[Themenband_Behoerden II#6 · Land und Wald|Themenband_Behoerden › 6 · Land und Wald]]
+  - [[Themenband_Behoerden II#10 · Was quer liegt|Themenband_Behoerden › 10 · Was quer liegt]]
+- [[Themenband_Infrastruktur II|Themenband_Infrastruktur]]
+  - [[Themenband_Infrastruktur II#6 · Straßen, Brücken und Pässe|Themenband_Infrastruktur › 6 · Straßen, Brücken und Pässe]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft II|Themenband_Land_Alm_und_Forstwirtschaft]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft II#1 · Überblick|Themenband_Land_Alm_und_Forstwirtschaft › 1 · Überblick]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft II#9 · Bergwald und Schutzwald|Themenband_Land_Alm_und_Forstwirtschaft › 9 · Bergwald und Schutzwald]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft II#10 · Talwald, Holz und Jagd|Themenband_Land_Alm_und_Forstwirtschaft › 10 · Talwald, Holz und Jagd]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft II#14 · Wer trägt und bezahlt|Themenband_Land_Alm_und_Forstwirtschaft › 14 · Wer trägt und bezahlt]]
+  - [[Themenband_Land_Alm_und_Forstwirtschaft II#15 · Was quer liegt|Themenband_Land_Alm_und_Forstwirtschaft › 15 · Was quer liegt]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus II|Themenband_Sehenswuerdigkeiten_und_Tourismus]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus II#7 · Bergbahnen und Gebirge|Themenband_Sehenswuerdigkeiten_und_Tourismus › 7 · Bergbahnen und Gebirge]]
+- [[Themenband_Vereine_und_Sport II|Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport II#Der Hausberg|Themenband_Vereine_und_Sport › Der Hausberg]]
+  - [[Themenband_Vereine_und_Sport II#Bergsteigerverein Firbrook|Themenband_Vereine_und_Sport › Bergsteigerverein Firbrook]]
+  - [[Themenband_Vereine_und_Sport II#Ruderclub Firwater|Themenband_Vereine_und_Sport › Ruderclub Firwater]]
+  - [[Themenband_Vereine_und_Sport II#Angelverein Firwater|Themenband_Vereine_und_Sport › Angelverein Firwater]]
+  - [[Themenband_Vereine_und_Sport II#8 · Was quer liegt|Themenband_Vereine_und_Sport › 8 · Was quer liegt]]
+- [[Themenband_Weihnachten_und_Advent II|Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent II#Candlewick|Themenband_Weihnachten_und_Advent › Candlewick]]
+  - [[Themenband_Weihnachten_und_Advent II#12 · Heiligabend bis Dreikönig|Themenband_Weihnachten_und_Advent › 12 · Heiligabend bis Dreikönig]]
+  - [[Themenband_Weihnachten_und_Advent II#14 · Was quer liegt|Themenband_Weihnachten_und_Advent › 14 · Was quer liegt]]
+- [[Vorbildband II|Vorbildband]]
+  - [[Vorbildband II#1 · Die Stadt als Ganzes|Vorbildband › 1 · Die Stadt als Ganzes]]
