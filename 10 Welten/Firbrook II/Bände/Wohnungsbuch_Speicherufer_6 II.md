@@ -9,6 +9,8 @@ dokumentart: kanon
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
+**Pläne:** `Plaene/Speicherufer_6/Speicherufer_6_Grundrisse.svg` (Grundriss unmöbliert) und `Speicherufer_6_Grundrisse_moebliert.svg` (möbliert), erzeugt vom Skript daneben.
+
 **Gliederung:** Steckbrief · 1 Das Gebäude · 2 Lage im Haus · 3 Grundriss und Raumaufteilung · 4 Räume im Detail.
 
 ---
@@ -78,8 +80,6 @@ Nach Süden wird es mit jedem Schritt privater. Ein Bücherregal trennt den **Sc
 ---
 
 ## 4 · Räume im Detail
-
-*(Entwurf)*
 
 **Für alle Räume:** Die Wände und die Schrägen sind weiß, die Dachbalken dunkel und so alt wie das Haus. In einigen stecken noch die eisernen Haken, an denen früher die Säcke hingen. Der Boden besteht aus breiten Dielen, die in vier Jahrhunderten von Fässern und Stiefeln glatt geworden sind. Geheizt wird mit Fernwärme. Steht ein Fenster offen, hört man das Wasser und die Boote, und ein Fenster steht fast immer offen.
 
