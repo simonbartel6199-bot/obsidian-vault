@@ -5,6 +5,7 @@ in der Datenbank“). Läuft nach jedem Push als GitHub Action (.github/workflow
 
 Reihenfolge:
   0. jahreswechsel.py        – am Stichtag 1. Juli nach dem Bezugsjahr: alle ohne festes Geburtsdatum ein Jahr älter, die übrigen genau
+     Grafiken/beziehungsdynamik.py fragen – Simons Antworten auf Beziehungsfragen eintragen, neue Fragen aus Chronik und Kapiteln stellen
   1. menschen.py schreiben   – Personentabellen, Alter und Zählzeilen der Viertel- und Ortsbände nach den Büchern der Menschen
   2. alle_notizen.sh         – Stichwortnotizen (mit eigenschaften.py: Ort, Arbeit, Familie, Geburtstag), Hub, Räume der Pläne, Namensregister, Personenkennungen, Grafiken
   3. weltdb.py bauen, selbst, pruefen – Weltdatenbank neu, Selbstprüfung und Prüfung des Kanons
@@ -44,6 +45,12 @@ def main():
         wechsel.append(f"Jahreswechsel {st.year - 1} → {st.year} am {st:%d.%m.%Y}: {sum(1 for n in P if neu[n] != P[n][1])} Personen älter, "
                        f"{sum(g.values())} Zeilen in {len(g)} Dateien; von Hand ansehen: [[Jahreswechsel Firbrook]]")
         st = jahreswechsel.faellig(weltdb.welttag())
+    # Beziehungsfragen (Simon, 30.12.2026): angekreuzte Antworten ins Private Netz, neue Stellen aus Chronik und Kapiteln als Frage
+    rb, bf = lauf(py, "-I", os.path.join("Grafiken", "beziehungsdynamik.py"), "fragen")
+    bez_neu = ["Beziehung " + z[len("eingetragen: "):] for z in bf.split("\n") if z.startswith("eingetragen: ")]
+    bez_offen = [z[len("offen: "):] for z in bf.split("\n") if z.startswith("offen: ")]
+    bez_offen = ["Beziehungsfragen: " + ", ".join(bez_offen) + " → [[Beziehungsfragen]]"] if bez_offen else []
+    if rb: bez_offen.append("beziehungsdynamik.py fragen brach ab: " + bf.strip().split("\n")[-1][:300])
     _, m = lauf(py, "menschen.py", "schreiben")
     geaendert = [z[len("geändert: "):] for z in m.split("\n") if z.startswith("geändert: ")]
     offen_m = [z[len("offen: "):] for z in m.split("\n") if z.startswith("offen: ")]
@@ -84,8 +91,8 @@ def main():
     _, kc = lauf(py, "kanonchronik.py"); print(kc.strip().split("\n")[-1] if kc.strip() else "Kanonchronik: –")
     print("menschen:", len(geaendert), "Änderungen,", len(offen_m), "offen")
     print("Selbstprüfung:", summe); print("pruefen:", len(befunde_p), "Befunde"); print(e.strip()); print("Tests:", zahl)
-    ansehen = fehler_lauf + befunde_s + befunde_p + tests + offen_m + karte + inhalt
-    geaendert = wechsel + geaendert
+    ansehen = fehler_lauf + bez_offen + befunde_s + befunde_p + tests + offen_m + karte + inhalt
+    geaendert = wechsel + bez_neu + geaendert
     if not ansehen and not geaendert and not geburtstage:
         if os.path.exists(BERICHT): os.remove(BERICHT)
         return 0
