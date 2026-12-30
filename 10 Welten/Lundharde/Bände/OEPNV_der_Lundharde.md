@@ -155,7 +155,7 @@ Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
 **In Osterlund** halten beide Regiobusse am **Dorfplatz** und wenden um ihn herum.
 
-**Zwischen den Orten** halten die Regiobusse an zwei Abzweigen: Reetum–Holtum an **Abzweig Werderkamp** (L 1), Nesborg–Sandhörn und Nesborg–Bakendorp an **Abzweig Nordauwisch** (L 10, Ecke L 11). Die Linien Reetum–Sandhörn und Nesborg–Bakendorp fahren mit der Autofähre über den Westersund.
+**Zwischen den Orten** halten die Regiobusse an zwei Abzweigen: Reetum–Holtum an **Abzweig Werderkamp** (L 1), Nesborg–Sandhörn und Nesborg–Bakendorp an **Abzweig Nordauwisch** (L 10, Ecke L 11). Die Linien Reetum–Sandhörn und Nesborg–Bakendorp setzen mit der Autofähre über den Westersund, **wenn sie fährt**. Fährt sie nicht, wenden sie am Fähranleger, und wer hinüber will, nimmt den **RE 1**.
 
 **An der Schlossinsel Schloßwerder** legen die Rundfahrtschiffe der Weißen Flotte am **Besucheranleger** an.
 

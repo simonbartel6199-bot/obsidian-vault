@@ -122,7 +122,7 @@ Die Westersund bringt Autos, Lastwagen und Fußgänger nach Norderhavn. Sie fäh
 
 ### Bahn und Bus
 
-Der RE 1 fährt ohne Umstieg nach Reetum und nach Nesborg. Der Bahnhof liegt abseits der Häuser und ist zu Fuß nur über einen Steg zur Dorfstraße erreichbar, mit dem Auto fährt man außen herum. Die Regiobusse halten an Bahnhofssteg, Anger und Fähranleger.
+Der RE 1 fährt ohne Umstieg nach Reetum und nach Nesborg. Der Bahnhof liegt abseits der Häuser und ist zu Fuß nur über einen Steg zur Dorfstraße erreichbar, mit dem Auto fährt man außen herum. Die Regiobusse halten an Bahnhofssteg, Anger und Fähranleger. Der Bus aus Reetum setzt mit der Fähre über. Fährt sie nicht, wendet er in Norderhavn. Der Bus nach Nesborg fährt jede Stunde über Land.
 
 ### Der Yachthafen
 
