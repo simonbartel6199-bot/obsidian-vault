@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grundriss Speicherufer 6, Neustadt: Dachgeschosswohnung, unmöbliert und mit Platzhaltern für die Möbel.
+"""Grundriss Speicherufer 6, Neustadt: Dachgeschosswohnung, unmöbliert und möbliert.
 
 Maßstab 1 : 50, 1 m = 30 px. Nullpunkt = Hausmitte, x nach Osten, y nach Süden zum Hof. Der Kanal liegt oben (Norden),
 der Giebel ist wie im Stadtplan um 22 Grad nach Nordnordosten gedreht. Haus 6,5 x 13,5 m, Dach 52 Grad, Kniewand 1 m.
@@ -14,7 +14,7 @@ Kein Zufall. Nur Python 3, keine weiteren Pakete."""
 import math, os, sys
 HIER = os.path.dirname(os.path.abspath(__file__))
 P = dict(kontur="#2a2622", schrift="#1a1a1a", schrift2="#5a584f", papier="#f4f1ea", wand="#5c5442", raum="#fbf9f4", neben="#e4ded0",
-         weg="#cbbfa2", rot="#8a1216", glas="#9fc3d9", gruen2="#8fa87a")
+         weg="#cbbfa2", rot="#8a1216", glas="#9fc3d9", gruen="#5f8a4a", gruen2="#8fa3bd")
 AW, IW = 0.25, 0.1                     # Giebelwand Fachwerk, Innenwand
 IX, IY = 2.95, 6.5                     # halbe lichte Innenmaße zwischen den Kniewänden und den Giebeln
 NEIGUNG = math.tan(math.radians(52))
@@ -50,26 +50,38 @@ TUEREN = [
     (G, (0.05, 4.7), (1, 0), (0, 1), 0.8, IW, "Bad", "Ankleide", False),
 ]
 DURCHGANG = [((0.05, 3.2, 0.85, IW), "Durchgang ohne Tür zwischen Schlafplatz und Ankleide")]
-# Platzhalter: Raum, Beschriftung, x, y, b, h, Höhe, Art ("kueche", "wand" = hängt oder steht unter der Schräge, sonst "platz")
+# Möbel: Raum, Beschriftung, x, y, b, h, Höhe, Art ("kueche", "baum", "wand" = hängt oben oder an der Wand, sonst "platz"), wie in Kapitel 4 beschrieben
 MOEBEL = [
-    ("Wohnraum", "Küchenzeile", -2.95, -3.75, 0.6, 3.5, 0.9, "kueche"),
+    ("Wohnraum", "", -2.95, -3.75, 0.6, 1.1, 0.9, "kueche"),
+    ("Wohnraum", "Spüle", -2.95, -2.65, 0.6, 0.8, 0.9, "kueche"),
+    ("Wohnraum", "Platte", -2.95, -1.85, 0.6, 0.7, 0.9, "kueche"),
+    ("Wohnraum", "Herd", -2.95, -1.15, 0.6, 0.9, 0.9, "kueche"),
     ("Wohnraum", "Kühl- schrank", -2.3, -0.15, 0.6, 0.6, 1.8, "kueche"),
-    ("Wohnraum", "Küchentisch", 0.1, -2.7, 0.8, 1.6, 0.75, "platz"),
+    ("Wohnraum", "Küchentisch", 0.1, -2.6, 0.8, 1.6, 0.75, "platz"),
+    ("Wohnraum", "Stuhl", -0.34, -2.35, 0.42, 0.42, 0.9, "platz"), ("Wohnraum", "Stuhl", -0.34, -1.65, 0.42, 0.42, 0.9, "platz"),
+    ("Wohnraum", "Stuhl", 0.92, -2.35, 0.42, 0.42, 0.9, "platz"), ("Wohnraum", "Stuhl", 0.92, -1.65, 0.42, 0.42, 0.9, "platz"),
     ("Wohnraum", "Sofa", 1.35, -5.4, 0.9, 2.0, 0.85, "platz"),
-    ("Wohnraum", "Tisch", 0.25, -4.9, 0.5, 1.0, 0.45, "platz"),
-    ("Wohnraum", "Sessel", -2.0, -5.5, 0.8, 0.8, 0.95, "platz"),
-    ("Wohnraum", "Gitarre", 0.85, -6.45, 1.0, 0.45, 0.8, "platz"),
+    ("Wohnraum", "Koffer", 2.35, -5.1, 0.4, 1.2, 0.4, "platz"),
+    ("Wohnraum", "Kiste", 0.25, -4.9, 0.5, 1.0, 0.45, "platz"),
+    ("Wohnraum", "Sessel", -1.95, -5.5, 0.8, 0.8, 0.95, "platz"),
+    ("Wohnraum", "Gitarre", 0.65, -6.47, 0.5, 0.35, 1.1, "platz"),
+    ("Wohnraum", "Verstärker", 1.22, -6.47, 0.55, 0.3, 0.5, "platz"),
+    ("Wohnraum", "Rennrad am Balken", -0.85, -6.3, 1.45, 0.45, 2.3, "wand"),
+    ("Wohnraum", "Segeltuch für den Beamer", -2.1, -6.35, 0.06, 1.9, 2.0, "wand"),
+    ("Wohnraum", "Baum", -1.5, -3.95, 1.4, 1.4, 2.0, "baum"),
     ("Wohnraum", "Garderobe", 2.5, -1.1, 0.4, 1.2, 1.0, "platz"),
     ("Schlafplatz", "Bücherregal", -2.1, 0.5, 2.0, 0.35, 2.0, "platz"),
     ("Schlafplatz", "Bett 1,6 m", -2.85, 1.2, 2.0, 1.6, 0.5, "platz"),
+    ("Schlafplatz", "Bücher", -0.8, 0.85, 0.4, 0.3, 0.6, "platz"),
     ("Ankleide", "Kleiderstange", -2.1, 3.3, 1.9, 0.5, 1.8, "platz"),
     ("Ankleide", "Schub- laden", -2.95, 3.3, 0.5, 1.3, 0.9, "platz"),
+    ("Ankleide", "Spiegel", 0.94, 3.6, 0.06, 0.7, 1.8, "wand"),
     ("Bad", "Dusche", 0.95, 5.3, 1.2, 1.2, 2.0, "platz"),
     ("Bad", "Wasch- tisch", -1.3, 4.7, 0.8, 0.5, 0.85, "platz"),
     ("Bad", "WC", -1.45, 5.95, 0.4, 0.55, 0.8, "platz"),
     ("Bad", "Wasch- masch.", -2.95, 5.0, 0.6, 0.6, 0.85, "platz"),
 ]
-ANTRITT = {"Wohnraum": [(0.0, -6.0, "Ladeluke"), (-1.9, -2.0, "Küchenzeile"), (0.5, 0.1, "Weg zum Schlafplatz")],
+ANTRITT = {"Wohnraum": [(0.0, -6.0, "Ladeluke"), (-1.9, -2.0, "Küchenzeile"), (0.95, -5.9, "Gitarre"), (0.5, 0.1, "Weg zum Schlafplatz")],
            "Schlafplatz": [(0.5, 0.95, "Weg zum Wohnraum"), (0.47, 2.75, "Durchgang zur Ankleide")],
            "Ankleide": [(0.47, 3.75, "Durchgang zum Schlafplatz")], "Bad": [(-0.5, 6.0, "Badfenster"), (0.5, 5.8, "Dusche")]}
 BETT = {"Schlafplatz": [(-0.4, 2.0, "Fußende Bett")]}
@@ -102,6 +114,7 @@ def pruefe():
         n = n.replace("- ", "") or "Unterschrank"
         if not all(drin(px, py, RECHTE[raum]) for px in (x, x + b) for py in (y, y + h)): f.append(f"{raum}: {n} ragt aus dem Raum")
         if min(hoehe(x), hoehe(x + b)) < ho: f.append(f"{raum}: {n} ({ho} m) steht unter {min(hoehe(x), hoehe(x + b)):.2f} m Schräge")
+        if art == "wand": continue
         for g2, q, t, br in FENSTER:
             if g2 == g and ho > br + 0.1 and x < q[0] + q[2] - .02 and x + b > q[0] + .02 and (abs(y + h - q[1]) < .3 or abs(y - q[1] - q[3]) < .3): f.append(f"{raum}: {n} verstellt {t}")
             if g2 == g and ho > br + 0.1 and y < q[1] + q[3] - .02 and y + h > q[1] + .02 and (abs(x + b - q[0]) < .3 or abs(x - q[0] - q[2]) < .3): f.append(f"{raum}: {n} verstellt {t}")
@@ -177,7 +190,12 @@ def moebel(g):
     o = []
     for raum, n, x, y, b, h, ho, art in MOEBEL:
         if GESCHOSS[raum] != g: continue
-        o.append(re_((x, y, b, h), P["gruen2"] if art == "kueche" else P["papier"], f"{raum}: {n.replace('- ', '') or 'Unterschrank'}, {de(b, 2)} x {de(h, 2)} m, Platzhalter", 0.025, 'stroke-dasharray="0.1 0.06"'))
+        if art == "baum": o += [f'<circle cx="{x + b / 2:.2f}" cy="{y + h / 2:.2f}" r="{b / 2:.2f}" fill="{P["gruen"]}" stroke="{P["kontur"]}" stroke-width="0.025"/><!-- {raum}: Christbaum an Weihnachten, 3,4 m hoch, Durchmesser {de(b, 1)} m -->', txt(x + b / 2, y + h / 2 + .07, n, .24, "#fff")]; continue
+        if art == "wand":
+            o.append(re_((x, y, b, h), "none" if b > .1 else P["rot"], f"{raum}: {n}", 0.025, 'stroke-dasharray="0.1 0.06"' if b > .1 else ""))
+            if b > .1: o.append(txt(x + b / 2, y + h / 2 + .05, n, .15))
+            continue
+        o.append(re_((x, y, b, h), P["gruen2"] if art == "kueche" else P["papier"], f"{raum}: {n.replace('- ', '') or 'Unterschrank'}, {de(b, 2)} x {de(h, 2)} m", 0.025))
         if not n: continue
         hochkant = h > b * 1.15 and len(n) > 3; l = h if hochkant else b
         gr = min(0.2, 0.92 * l / (0.52 * len(n)))
@@ -186,8 +204,8 @@ def moebel(g):
         elif hochkant: o.append(txt(x + b / 2 + gr * .33, y + h / 2, n, gr, dreh=-90))
         else: o.append(txt(x + b * (.72 if n.startswith("Bett") else .5), y + h / 2 + gr * .33, n, gr))   # Schrift neben dem Dachfenster
     return o
-LAGE = {  # Raumname und Fläche: unmöbliert, mit Platzhaltern (x, y, Größe)
-    "Wohnraum": ((0, -3.0, .42), (-0.95, -3.4, .32)), "Schlafplatz": ((-0.9, 1.9, .34), (0.1, 1.75, .25)), "Ankleide": ((-1.1, 3.95, .28), (-1.3, 4.12, .22)),
+LAGE = {  # Raumname und Fläche: unmöbliert, möbliert (x, y, Größe)
+    "Wohnraum": ((0, -3.0, .42), (-0.6, -0.6, .32)), "Schlafplatz": ((-0.9, 1.9, .34), (0.1, 1.75, .25)), "Ankleide": ((-1.1, 3.95, .28), (-1.3, 4.12, .22)),
     "Bad": ((-1.2, 5.55, .34), (-0.6, 5.55, .26))}
 def namen(moebliert):
     o = []
@@ -226,13 +244,13 @@ def blatt(moebliert):
          '<!-- Grundriss Speicherufer 6, Dachgeschoss, Maßstab 1 : 50, 1 m = 30 px -->', f'<rect x="{X}" y="{Y}" width="{B}" height="{H}" fill="{P["papier"]}"/>',
          txt(-3.25, -8.8, "Speicherufer 6 · Dachgeschoss", .5, fett=True, anker="start")] + geschoss(moebliert)
     leg = [(P["wand"], "Wand"), (P["glas"], "Fenster, Dachfenster"), (P["weg"], "Treppe des Hauses"), (P["neben"], "Nebenfläche")]
-    if moebliert: leg += [(P["papier"], "Platzhalter für Möbel"), (P["gruen2"], "Platzhalter für die Küche")]
+    if moebliert: leg += [(P["papier"], "Möbel"), (P["gruen2"], "Küchenzeile"), (P["gruen"], "Baum an Weihnachten"), (P["rot"], "Segeltuch, Spiegel")]
     o.append(txt(4.1, -6.3, "Legende", .35, fett=True, anker="start"))
     for i, (c, s) in enumerate(leg):
         y = -5.9 + .6 * i
         o.append(f'<rect x="4.1" y="{y:.2f}" width="0.55" height="0.36" fill="{c}" stroke="{P["kontur"]}" stroke-width="0.03"/>'); o.append(txt(4.85, y + .29, s, .27, anker="start"))
-    o += [txt(4.1, -1.8, "Gestrichelte Linie: 2 m Höhe", .25, P["schrift2"], anker="start"), txt(4.1, -1.45, "unter der Dachschräge", .25, P["schrift2"], anker="start")]
-    o.append(f'<g transform="translate(5.0 0.6) rotate(-22)"><path d="M0 -.8 L.3 .4 L0 .2 L-.3 .4 Z" fill="{P["kontur"]}"/></g>' + txt(4.62, -0.45, "N", .4) + '<!-- Nordpfeil -->')
+    o += [txt(4.1, -0.6, "Gestrichelte Linie: 2 m Höhe", .25, P["schrift2"], anker="start"), txt(4.1, -0.25, "unter der Dachschräge", .25, P["schrift2"], anker="start")]
+    o.append(f'<g transform="translate(5.0 2.0) rotate(-22)"><path d="M0 -.8 L.3 .4 L0 .2 L-.3 .4 Z" fill="{P["kontur"]}"/></g>' + txt(4.62, 0.95, "N", .4) + '<!-- Nordpfeil -->')
     for i in range(3): o.append(f'<rect x="{4.1 + i}" y="6.3" width="1" height="0.12" fill="{P["kontur"] if i % 2 == 0 else P["papier"]}" stroke="{P["kontur"]}" stroke-width="0.02"/>')
     o += ['<!-- Maßstabsleiste 3 m -->', txt(5.6, 6.1, "3 m", .27), '</svg>']
     return "\n".join(o)

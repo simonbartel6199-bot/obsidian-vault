@@ -68,9 +68,9 @@
 <text x="4.85" y="-4.41" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Treppe des Hauses</text>
 <rect x="4.1" y="-4.10" width="0.55" height="0.36" fill="#e4ded0" stroke="#2a2622" stroke-width="0.03"/>
 <text x="4.85" y="-3.81" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Nebenfläche</text>
-<text x="4.10" y="-1.80" font-family="Georgia, serif" font-size="0.25" text-anchor="start" fill="#5a584f">Gestrichelte Linie: 2 m Höhe</text>
-<text x="4.10" y="-1.45" font-family="Georgia, serif" font-size="0.25" text-anchor="start" fill="#5a584f">unter der Dachschräge</text>
-<g transform="translate(5.0 0.6) rotate(-22)"><path d="M0 -.8 L.3 .4 L0 .2 L-.3 .4 Z" fill="#2a2622"/></g><text x="4.62" y="-0.45" font-family="Georgia, serif" font-size="0.40" text-anchor="middle" fill="#1a1a1a">N</text><!-- Nordpfeil -->
+<text x="4.10" y="-0.60" font-family="Georgia, serif" font-size="0.25" text-anchor="start" fill="#5a584f">Gestrichelte Linie: 2 m Höhe</text>
+<text x="4.10" y="-0.25" font-family="Georgia, serif" font-size="0.25" text-anchor="start" fill="#5a584f">unter der Dachschräge</text>
+<g transform="translate(5.0 2.0) rotate(-22)"><path d="M0 -.8 L.3 .4 L0 .2 L-.3 .4 Z" fill="#2a2622"/></g><text x="4.62" y="0.95" font-family="Georgia, serif" font-size="0.40" text-anchor="middle" fill="#1a1a1a">N</text><!-- Nordpfeil -->
 <rect x="4.1" y="6.3" width="1" height="0.12" fill="#2a2622" stroke="#2a2622" stroke-width="0.02"/>
 <rect x="5.1" y="6.3" width="1" height="0.12" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.02"/>
 <rect x="6.1" y="6.3" width="1" height="0.12" fill="#2a2622" stroke="#2a2622" stroke-width="0.02"/>

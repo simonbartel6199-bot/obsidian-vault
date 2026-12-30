@@ -6,6 +6,15 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `9efc6613` Merge pull request #25 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (4)
+
+- Femke Mulder: Ämter Stellvertreterin → stellvertretende Wehrführerin
+- Fenna Bakker: Ämter Kranführerin im Kleinen Hafen → Kranführerin; Kranführerin im Kleinen Hafen
+- Gerrit Koster: Ämter Silomeister am Schüttgutliegeplatz → Silomeister; Silomeister am Schüttgutliegeplatz
+- Kathleen Schult: Ämter Büro → Hafenbüro
+
 ## 2026-12-30 · `ddc4d7a6` Merge pull request #23 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (6)
