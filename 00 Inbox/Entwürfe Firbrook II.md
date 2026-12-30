@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-30 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**30 Entwürfe, 58 offene Punkte in 15 Dateien.**
+**32 Entwürfe, 57 offene Punkte in 14 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -97,17 +97,6 @@ dokumentart: arbeit
 | III · Wesen | 48 | offen | *(offen)* |
 | V · Herkunft und Familie | 56 | offen | *(offen)* |
 
-## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (6)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 1 · Startpunkt | 20 | offen | *(offen)* |
-| 3 · Wohnorte | 45 | offen | / Seraphina Hudson / Speicherufer, Hausnummer *(offen)* / Neustadt, Dachwohnung in einem alten Speicherhaus / *(offen)* / |
-| 3 · Wohnorte | 46 | offen | / Levi Keogh / Netzgasse 31 / Fischerwiek, Kammer unter dem Dach im blauen Haus von Forrest Gump / *(offen)* / |
-| 3 · Wohnorte | 47 | offen | / Fiora Lozano / Turoldgasse 9 / Neelville, altes Bauernhaus mit Stadel, zur Miete / *(offen)* / |
-| 3 · Wohnorte | 48 | offen | / Élianne Beauchamp / Ghislainestraße 23 / Gartenfeld, Dachwohnung in einem Backsteinhaus, zusammen mit ihrem Bruder Mathys / *(offen)* / |
-| 4 · Wege | 52 | offen | *(offen)* |
-
 ## Bände/Kurzprofile_Umfeld_Levi_Keogh.md (5)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -118,6 +107,26 @@ dokumentart: arbeit
 | I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
 | VII · Eigenheiten | 70 | offen | *(offen)* |
 
+## Bände/Wohnungsbuch_Speicherufer_6.md (5)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Steckbrief | 18 | Entwurf | *(Entwurf)* |
+| 1 · Das Gebäude | 35 | Entwurf | *(Entwurf)* |
+| 2 · Lage im Haus | 43 | Entwurf | *(Entwurf)* |
+| 3 · Grundriss und Raumaufteilung | 59 | offen | *(offen)* |
+| 4 · Räume im Detail | 65 | offen | *(offen)* |
+
+## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (5)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 1 · Startpunkt | 20 | offen | *(offen)* |
+| 3 · Wohnorte | 46 | offen | / Levi Keogh / Netzgasse 31 / Fischerwiek, Kammer unter dem Dach im blauen Haus von Forrest Gump / *(offen)* / |
+| 3 · Wohnorte | 47 | offen | / Fiora Lozano / Turoldgasse 9 / Neelville, altes Bauernhaus mit Stadel, zur Miete / *(offen)* / |
+| 3 · Wohnorte | 48 | offen | / Élianne Beauchamp / Ghislainestraße 23 / Gartenfeld, Dachwohnung in einem Backsteinhaus, zusammen mit ihrem Bruder Mathys / *(offen)* / |
+| 4 · Wege | 52 | offen | *(offen)* |
+
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -126,25 +135,12 @@ dokumentart: arbeit
 | 6 · Spitznamen und Anreden | 138 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 140 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
 
-## Bände/Vollprofil_Seraphina_Hudson.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| I · Steckbrief | 21 | offen | / **Wohnort** / Neustadt, Speicherufer, Hausnummer *(offen)* / |
-| VI · Wohnen | 135 | offen | **Hausnummer und Grundriss** *(offen)* |
-
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | 3.4 · Die Hauptfiguren im Beruf | 172 | offen | *(offen)* |
 | 4.2 · Wer mit wem auf Augenhöhe redet | 204 | offen | *(offen)* |
-
-## Bände/Hausbuch_Haselweg_12.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 5 · Hof und Garten | 190 | Entwurf | *(Entwurf)* |
 
 ## Bände/Viertelband_Klosterbrunn.md (1)
 
