@@ -459,6 +459,7 @@ def baue():
     for s in (0,):
         band("Ziellinie", (1, 1, 1), [quer(s - .6, innen(s), .06), quer(s + .6, innen(s), .06)],
              [quer(s - .6, aus(s), aussen_hoehe(s) + .06), quer(s + .6, aus(s), aussen_hoehe(s) + .06)])
+    UMFELD.versorgung.baue()        # zuletzt, damit alles Vorhandene als belegt gilt
 
 
 def box_start():
@@ -512,8 +513,8 @@ def svg():
     ring = lambda d: [quer(s, d(s)) for s in S]
     P = linie(BOX_EIN, BOX_AUS, 4)
     box = [quer(s, box_d(s) + box_b(s) / 2) for s in P] + [quer(s, box_d(s) - box_b(s) / 2) for s in reversed(P)]
-    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="-600 -345 1200 768" font-family="Helvetica,Arial,sans-serif">',
-         '<title>Lageplan Rennstrecke, 1 Einheit = 1 m</title><rect x="-600" y="-345" width="1200" height="768" fill="#e9f0e2"/>',
+    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="-600 -345 1200 790" font-family="Helvetica,Arial,sans-serif">',
+         '<title>Lageplan Rennstrecke, 1 Einheit = 1 m</title><rect x="-600" y="-345" width="1200" height="790" fill="#e9f0e2"/>',
          f'<polygon points="{f(ring(lambda s: -innen(s) - MAUER_DICKE))}" fill="#222"/>',
          f'<polygon points="{f(ring(lambda s: -innen(s)))}" fill="#55585e"/>',
          f'<polygon points="{f(ring(innen))}" fill="#9a9da3"/>',
@@ -522,7 +523,7 @@ def svg():
          *bauten_svg(f), *UMFELD.svg(f),
          f'<polyline points="{f(INF)}" fill="none" stroke="#fff" stroke-width="{INFIELD_BREITE + 1.6}"/>',
          f'<polyline points="{f(INF)}" fill="none" stroke="#c8372d" stroke-width="{INFIELD_BREITE}"/>']
-    o += UMFELD.bruecken_svg() + UMFELD.sicherheit.svg_oben(f)
+    o += UMFELD.bruecken_svg() + UMFELD.sicherheit.svg_oben(f) + UMFELD.versorgung.svg_lage()
     a, b = quer(0, innen(0) + APRON), quer(0, -innen(0) - 8)
     o.append(f'<line x1="{a[0]:.1f}" y1="{-a[1]:.1f}" x2="{b[0]:.1f}" y2="{-b[1]:.1f}" stroke="#fff" stroke-width="3"/>')
     def text(x, y, t, g=15, farbe="#1d2126", fett=""):
@@ -545,7 +546,8 @@ def svg():
         text(x, y - 5, str(k["nr"]), 15, "#a3231a", b)
     text(0, -368, "Rot: Infield-Kurs mit Kurvennummern, rote Balken: Videowände. Gelbe Punkte: Lichtmasten. Braun: Wohnmobile. Norden ist oben.", 14)
     text(60, -390, "Beige: Kiesbetten. Schwarze Linien: Leitplanken. Orange: Marshallposten. Grüne Punkte: Lichttafeln am Fangzaun. Grün: Schutzwand. Gelbe Kästen: Rettungstore.", 14)
-    o.append('<path d="M-580 384v8h100v-8" fill="none" stroke="#1d2126" stroke-width="2"/>'); text(-530, -380, "100 m", 14)
+    text(60, -412, "Violett: Kameratürme (Quadrate) und Kamerakräne (Dreiecke).", 14)
+    o.append('<path d="M-580 406v8h100v-8" fill="none" stroke="#1d2126" stroke-width="2"/>'); text(-530, -402, "100 m", 14)
     return "\n".join(o + ["</svg>\n"])
 
 
@@ -705,6 +707,7 @@ def pruefen():
         ("Betriebshof steht zu dicht", min(m["Betriebshof zum Apron (m)"], m["Betriebshof zum Infield-Kurs (m)"], m["Betriebshof zum Camping (m)"]) >= 5),
         ("Schikane liegt zu dicht am Apron", m["Grünstreifen Schikane zum Apron (m)"] >= 10),
         ("Infield-Kurs liegt zu dicht an der Boxengasse", m["Freiraum Infield zur Boxengasse (m)"] >= 10)) if not ok]
+    fehler += UMFELD.versorgung.fehler()
     print("FEHLER: " + "; ".join(fehler) if fehler else "Alle Prüfungen bestanden.")
     return not fehler
 
@@ -728,7 +731,7 @@ def main():
             wagen = {n: dict(gaenge=w["gaenge"], auge=w["auge"], masse=w["masse"], kw=w["Infield"]["kw"], luft=w["Infield"]["luft"]) for n, w in runde.WAGEN.items()}
             daten = json.dumps(dict(wagen=wagen, wege={n: {k: x for k, x in a.items() if k[0] != "_"} for n, a in f.items()}, umfeld=UMFELD.daten(), box=box_daten() | dict(sperre=UMFELD.sicherheit.sperre(f["Infield"]["m"], len(f["Infield"]["x"])))), separators=(",", ":"))
             (HIER / "Rennstrecke_3D.html").write_text(v.read_text(encoding="utf-8").replace("@@GLB@@", base64.b64encode(g).decode()).replace("@@FAHRT@@", daten)
-                .replace("@@WAGEN@@", (HIER / "wagen.js").read_text(encoding="utf-8")).replace("@@RENNEN@@", (HIER / "rennen.js").read_text(encoding="utf-8")).replace("@@BOX@@", (HIER / "box.js").read_text(encoding="utf-8")).replace("@@TON@@", (HIER / "ton.js").read_text(encoding="utf-8")).replace("@@SICHER@@", (HIER / "sicherheit.js").read_text(encoding="utf-8")).replace("@@AUSSEN@@", (HIER / "aussen.js").read_text(encoding="utf-8")).replace("@@UMFELD@@", (HIER / "umfeld.js").read_text(encoding="utf-8")), encoding="utf-8")
+                .replace("@@WAGEN@@", (HIER / "wagen.js").read_text(encoding="utf-8")).replace("@@RENNEN@@", (HIER / "rennen.js").read_text(encoding="utf-8")).replace("@@BOX@@", (HIER / "box.js").read_text(encoding="utf-8")).replace("@@TON@@", (HIER / "ton.js").read_text(encoding="utf-8")).replace("@@SICHER@@", (HIER / "sicherheit.js").read_text(encoding="utf-8")).replace("@@VERSORGUNG@@", (HIER / "versorgung.js").read_text(encoding="utf-8")).replace("@@AUSSEN@@", (HIER / "aussen.js").read_text(encoding="utf-8")).replace("@@UMFELD@@", (HIER / "umfeld.js").read_text(encoding="utf-8")), encoding="utf-8")
     sys.exit(0 if pruefen() else 1)
 
 

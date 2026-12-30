@@ -143,21 +143,23 @@ class Probe{
   this.wegname=this.w===this.oval?'Oval':'Infield';this.v=v0+(v1-v0)*z;this.k=a+(v0*z+(v1-v0)*z*z/2)/((v0+v1)/2);Object.assign(this,lage(this.w,this.k,this.spur==null?0:-.55*wert(this.w.d,this.k)+this.spur));stelle(this.m,this);this.m.rolle(this.v*dt)}
 }
 
+// ---- Feste Kameraplätze aus dem Modell: [Art, x, y, z]; o am Oval, i am Infield-Kurs, t auf den Rängen, b am Kran über der Boxengasse
+const TUERME={liste:[],fest(a){const [,x,y,z]=this.liste.find(t=>t[0]===a);return new THREE.Vector3(x,z,-y)}};
+function tuerme(w,oval){if(w.tuerme)return w.tuerme;const ds=schritt(w);return w.tuerme=TUERME.liste.filter(t=>t[0]==='o'||t[0]==='i'&&!oval).map(([a,x,y,z])=>{let i=0,m=1e9;w.x.forEach((X,k)=>{const d=Math.hypot(X-x,w.y[k]-y);if(d<m){m=d;i=k}});return{a,i,m,s:i*ds,p:new THREE.Vector3(x,z,-y)}}).filter(t=>t.a==='i'?t.m<40:oval||t.m<95&&w.g[t.i]>5)}
 // ---- Kameras. st merkt sich den Zustand einer Kamera; z ist der Wagen im Bild
 const KAM={
- 'Tribüne'(C,z,st,dt,W){const p=lage(W,8/schritt(W),-52).pos;C.position.set(p.x,22,p.z);zoom(C,z,st,dt,17,4,46)},
+ 'Tribüne'(C,z,st,dt){C.position.copy(TUERME.fest('t'));zoom(C,z,st,dt,17,4,46)},
  'Helikopter'(C,z,st,dt){const h=z.vor.clone();h.y=0;h.normalize();st.h=(st.h||h.clone()).lerp(h,Math.min(1,dt*.8));const p=z.pos.clone().addScaledVector(st.h,-62).addScaledVector(z.li,26);p.y+=46;weich(st,'p',p,dt*2.5);C.position.copy(st.p);C.fov=34;blickauf(C,z.pos,st,dt*6)},
  'Verfolger'(C,z,st,dt){C.position.copy(z.pos).addScaledVector(z.vor,-9.5).addScaledVector(z.auf,3.3);C.fov=52;C.up.copy(z.auf).lerp(new THREE.Vector3(0,1,0),.5).normalize();C.lookAt(z.pos.clone().addScaledVector(z.vor,9).addScaledVector(z.auf,.6))},
  'Bordkamera'(C,z){C.position.copy(z.pos).addScaledVector(z.auf,1.52).addScaledVector(z.vor,-.05);C.fov=66;C.up.copy(z.auf);C.lookAt(z.pos.clone().addScaledVector(z.vor,16).addScaledVector(z.auf,.75))},
  'Mauer'(C,z,st,dt,W){const p=lage(W,70/schritt(W),0),d=wert(W.d,70/schritt(W));C.position.copy(p.pos).addScaledVector(p.li,-(d+9.1));C.position.y+=2.2;zoom(C,z,st,dt,6,6,58)},
- // Kameratürme rund ums Oval: der Turm vor dem Wagen übernimmt, lässt ihn vorbeifahren und gibt weiter
- 'Strecke'(C,z,st,dt,W){const n=W.x.length;if(z.wegname!=='Oval'){const I=z.w,ds=schritt(I),n=I.x.length;if(st.t==null||(z.k-st.t)*ds>75||z.k<st.t-n/2){st.t=z.k+(st.t==null?70:120)/ds;st.b=null}
-   const i=st.t,d=wert(I.d,i),g=wert(I.g,i),a=lage(I,i-8,0).vor,b=lage(I,i+8,0).vor,s=a.x*b.z-a.z*b.x>0?1:-1,p=lage(I,i,0),oval=g>5;C.position.copy(p.pos).addScaledVector(p.li,oval?-(d+19):s*12.5-d);C.position.y=p.pos.y+(oval?15:6);return zoom(C,z,st,dt,9,8,58)}
-  if(st.t==null)st.t=z.k+170/schritt(W);if((z.k-st.t)*schritt(W)>190||z.k<st.t-n/2)st.t=z.k+210/schritt(W),st.b=null;
-  const i=Math.round((st.t%n+n)%n),d=wert(W.d,i),p=lage(W,i,0);C.position.copy(p.pos).addScaledVector(p.li,-(d+19));C.position.y=p.pos.y+15;zoom(C,z,st,dt,10,6,50)},
+ // Kameratürme stehen fest im Modell: der nächste Turm vor dem Wagen übernimmt, lässt ihn vorbeifahren und gibt weiter
+ 'Strecke'(C,z,st,dt,W){const w=z.wegname==='Oval'?W:z.w,T=tuerme(w,w===W),L=w.x.length*schritt(w),s=z.k*schritt(w),vor=w===W?48:26,ab=t=>Math.abs(((t.s-s-vor)%L+L*1.5)%L-L/2);
+  let b=T[0];for(const t of T)if(ab(t)<ab(b))b=t;if(!st.t||st.w!==w||ab(st.t)>ab(b)+14){st.t=b;st.w=w;st.b=null;st.f=null}
+  const q=z.pos.clone().sub(st.t.p).setY(0).normalize();C.position.copy(st.t.p).addScaledVector(q,1.1);zoom(C,z,st,dt,w===W?10:9,6,w===W?50:58)},
  // Über der Boxenmauer, schräg vor dem Standplatz; ohne Wagen in der Box ein Blick die Gasse hinunter
  'Boxengasse'(C,z,st,dt,W){if(z&&z.box){const q=lageBox(W,(z.platz+8.2)/W.m,40.5),x=lageBox(W,z.platz/W.m,BOX.stand-1).pos;q.pos.y=4.3;C.position.copy(q.pos);const e=z.pos.distanceTo(x),t=glatt((60-e)/45),b=z.pos.clone().lerp(x,t);b.y+=.7;C.fov=C.aspect<1?64:14+34*glatt((70-e)/60);blickauf(C,b,st,dt*7)}
-  else{C.position.copy(lageBox(W,150/W.m,47).pos);C.position.y=13;C.fov=C.aspect<1?58:40;blickauf(C,lageBox(W,-30/W.m,33).pos,st,dt*3)}},
+  else{const b=TUERME.fest('b'),q=lageBox(W,-30/W.m,33).pos;C.position.copy(b).addScaledVector(q.sub(b).normalize(),1.2);C.fov=C.aspect<1?58:40;blickauf(C,lageBox(W,-30/W.m,33).pos,st,dt*3)}},
  'Videowand'(C){C.position.set(9,15,292);C.up.set(0,1,0);C.fov=C.aspect<1?40:33;C.lookAt(2,11,60)}
 };
 // Freie Kamera um den Wagen: w Winkel (0 = von hinten), h Höhenwinkel, z Abstand; bleibt über der Fahrbahn und vor Mauer und Leitplanke

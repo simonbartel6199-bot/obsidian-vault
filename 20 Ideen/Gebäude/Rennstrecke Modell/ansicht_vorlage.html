@@ -57,6 +57,7 @@ const F=@@FAHRT@@;
 @@SICHER@@
 BOX=F.box;
 @@AUSSEN@@
+@@VERSORGUNG@@
 @@UMFELD@@
 @@TON@@
 const el=document.getElementById('v'),txt=document.getElementById('t'),nav=document.getElementById('n');
@@ -97,7 +98,15 @@ const BL={
  'Rettungstor':()=>[[146,7,-228],[176,1.5,-262]],
  'Marshallposten':()=>[[4.5,2.7,-91.5],[14.5,2.1,-101.5]],
  'Lichttafel':()=>[[-23,3.2,249],[2,5.2,260.5]],
- 'Verwaltung':()=>[[566,24,524],[518,5,416]]
+ 'Verwaltung':()=>[[566,24,524],[518,5,416]],
+ 'Übertragungshof':()=>[[470,30,412],[530,2,340]],
+ 'Kameraturm':()=>[[437,13,98],[470,10.5,70]],
+ 'WC und Erste Hilfe':()=>[[17,7,353],[62,1.5,363]],
+ 'Sicherheitszentrale':()=>[[-478,20,505],[-512,6,424]],
+ 'Umspannwerk':()=>[[-676,20,-22],[-728,4,-86]],
+ 'Wasserturm':()=>[[-628,14,62],[-702,24,10]],
+ 'Regenbecken':()=>[[640,52,985],[758,-2,815]],
+ 'Camping Nord':()=>[[-60,26,-470],[-10,0,-575]]
 };
 const WEIT=/bersicht|oben|Gesamt/;
 function groesse(){const w=el.clientWidth||innerWidth,h=el.clientHeight||innerHeight;R.setSize(w,h);C.aspect=w/h;C.updateProjectionMatrix()}
@@ -197,12 +206,12 @@ document.addEventListener('visibilitychange',()=>{if(!ton||!tonan)return;if(docu
 const roh=Uint8Array.from(atob(glb),c=>c.charCodeAt(0));
 new THREE.GLTFLoader().parse(roh.buffer,'',g=>{
  S.add(g.scene);
- wand=new Wand(S,g.scene,F.umfeld);umfeld=new Umfeld(S,g.scene,F,HL,L);team=new Boxenteam(S,umfeld,F.wege.Oval);sicher=new Sicherheit(umfeld,S,F.umfeld.sicher,F.umfeld.aussen.denkmal,team.tafeln);
+ TUERME.liste=F.umfeld.versorgung.kameras;wand=new Wand(S,g.scene,F.umfeld);umfeld=new Umfeld(S,g.scene,F,HL,L);team=new Boxenteam(S,umfeld,F.wege.Oval);sicher=new Sicherheit(umfeld,S,F.umfeld.sicher,F.umfeld.aussen.denkmal,team.tafeln);
  const kn=(n,f,m,id)=>{const b=document.createElement('button');b.textContent=n;b.onclick=f;b.dataset.m=m;if(id)b.id=id;nav.append(b)};
  const wl=(id,name,gruppen,f,m,leer)=>{const l=document.createElement('label'),t=document.createElement('span'),s=document.createElement('select');t.textContent=name;s.id=id;l.dataset.m=m;if(leer){const o=new Option(leer,'');o.hidden=true;s.append(o)}for(const [g,L] of gruppen){let z=s;if(g){z=document.createElement('optgroup');z.label=g;s.append(z)}for(const n of L)z.append(new Option(n,n))}s.onchange=()=>f(s.value);l.append(t,s);nav.append(l)};
  wl('se','Rennserie',[['',['Training','Langstrecke','NASCAR','IndyCar']]],n=>rennenStart(false,n),'frei rennen','Rennen schauen');
  wl('ka','Kamera',[['',['Regie',...Object.keys(KAM)]]],stelleKamera,'rennen');
- wl('bp','Blickpunkt',[['Überblick',['Übersicht','Gesamtes Gelände','Von oben']],['Vor den Toren',['Eingänge','Einlass','Parkplätze','Einfahrt','Verwaltung']],['Strecke',['Start/Ziel','Steilkurve','Schikane','Boxen','Garagen','Videowand','Lichttafel','Rettungstor']],['Zuschauer',['Haupttribüne','Tribünenplatz','Terrasse']],['Infield',['Fanbereich','Camping','Hospitality','Rahmenserien','Tunnel','Marshallposten','Kiesbett','Betriebshof']]],blick,'frei');
+ wl('bp','Blickpunkt',[['Überblick',['Übersicht','Gesamtes Gelände','Von oben']],['Vor den Toren',['Eingänge','Einlass','Parkplätze','Einfahrt','Verwaltung','Sicherheitszentrale','Übertragungshof','Camping Nord']],['Versorgung',['WC und Erste Hilfe','Kameraturm','Umspannwerk','Wasserturm','Regenbecken']],['Strecke',['Start/Ziel','Steilkurve','Schikane','Boxen','Garagen','Videowand','Lichttafel','Rettungstor']],['Zuschauer',['Haupttribüne','Tribünenplatz','Terrasse']],['Infield',['Fanbereich','Camping','Hospitality','Rahmenserien','Tunnel','Marshallposten','Kiesbett','Betriebshof']]],blick,'frei');
  kn('Gelbe Flagge',gelbDruck,'frei rennen','gf');
  for(const n in F.wege)kn(n+' fahren',()=>fahre(n),'frei fahrt','f'+n);
  wl('wa','Wagen',[['Hypercar',Wagenbau.PROTO],['LMP2',Wagenbau.LMP2],['GT3',Wagenbau.GT3],['Oval',OVAL]],n=>{wagen=n;if(art==='schau')schaue(wagen);else if(fahrt)fahre(fahrt.n);else zeige()},'frei fahrt schau');

@@ -4,7 +4,7 @@ Wird von rennstrecke.py benutzt. Geändert wird nur der Block MASSE.
 s = Weg auf der Mittellinie ab Start/Ziel, e = Abstand nach außen ab der Außenseite der Mauer, z = Höhe.
 """
 import math, random
-import aussen, sicherheit
+import aussen, sicherheit, versorgung
 
 # ---------------------------------------------------------------- MASSE
 HAUPT = dict(laenge=620.0, reihen=48, e=14.0, z=3.0, tief=.84, stufe=(.34, .54))   # Haupttribüne an der Zielgeraden
@@ -40,7 +40,7 @@ class Umfeld:
         self.s_t3 = R.OVAL_LAENGE - (R.A + R.UEBERGANG + R.C * .78)
         self.strasse = self.weich([(-340, -86), (-358, -62), (-371, -20), (-373, 30), (-358, 78), (-322, 102), (-240, 96), (-120, 90), (-84, 104), (-78, 118)])
         self.apron = [R.quer(s, R.innen(s) + R.APRON)[:2] for s in R.linie(0, R.OVAL_LAENGE, 6)[:-1]]
-        self.stellplaetze(); self.aussen = aussen.Aussen(self)
+        self.stellplaetze(); self.aussen = aussen.Aussen(self); self.versorgung = versorgung.Versorgung(self)
 
     # ---- Werkzeuge
     def p(self, s, e, z): return self.R.quer(s, -(self.R.innen(s) + self.R.MAUER_DICKE + self.sicherheit.rueck(s) + e), z)
@@ -347,7 +347,8 @@ class Umfeld:
         for i in range(5):
             for k in range(3):
                 if k == 1 and i in (1, 3): continue
-                self.R.sammle("Gelaende", farbe, [(t["x"] + ux * a - uy * c, t["y"] + uy * a + ux * c, -.3) for a, c in ((U[i], W[k]), (U[i + 1], W[k]), (U[i + 1], W[k + 1]), (U[i], W[k + 1]))], [(0, 1, 2), (0, 2, 3)])
+                for q in self.versorgung.ohne_becken([(t["x"] + ux * a - uy * c, t["y"] + uy * a + ux * c) for a, c in ((U[i], W[k]), (U[i + 1], W[k]), (U[i + 1], W[k + 1]), (U[i], W[k + 1]))]):
+                    self.R.sammle("Gelaende", farbe, [(*p, -.3) for p in q], [(0, j, j + 1) for j in range(1, len(q) - 1)])
 
     def tunnel(self):
         t = self.tunnel_masse(); (ux, uy) = t["u"]; b = TUNNEL_BREITE / 2; T = t["tief"]; R = self.R
@@ -385,7 +386,7 @@ class Umfeld:
         self.camping(); self.fanbereich(); self.wege_bauen(); self.tunnel(); self.videowaende(); self.aussen.baue(); self.sicherheit.baue()
 
     def daten(self):
-        return dict(menschen=self.menschen, fahnen=self.fahnen, lampen=self.lampen, waende=self.waende, wege=self.wege, haupt=round(self.s_haupt, 1), aussen=self.aussen.daten(), sicher=self.sicherheit.daten())
+        return dict(menschen=self.menschen, fahnen=self.fahnen, lampen=self.lampen, waende=self.waende, wege=self.wege, haupt=round(self.s_haupt, 1), aussen=self.aussen.daten(), sicher=self.sicherheit.daten(), versorgung=self.versorgung.daten())
 
     def messen(self, t, inf, um):
         """Misst am fertigen Modell."""
@@ -402,7 +403,7 @@ class Umfeld:
                 "Freiraum Mauer zu den Tribünen (m)": min(math.dist(p[:2], q[:2]) for p in vorn for q in mauer),
                 "Freiraum neue Videowände (m)": min(min(spalt(a, b) for a in neu for b in um.values()), min(punkt(p, a) for p in inf for a in neu) - kante),
                 "Tunnel, lichte Höhe (m)": min(p[2] for p in t["Tunnel Decke"]) - max(p[2] for p in t["Tunnel Strasse"]),
-                "Brücken, lichte Höhe über dem Kurs (m)": min(p[2] for p in t["Bruecke Deck"]), **self.aussen.messen(t, self.sitze()), **self.sicherheit.messen(t, um)}
+                "Brücken, lichte Höhe über dem Kurs (m)": min(p[2] for p in t["Bruecke Deck"]), **self.aussen.messen(t, self.sitze()), **self.sicherheit.messen(t, um), **self.versorgung.messen()}
 
     def sitze(self):
         n = 0

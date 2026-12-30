@@ -1,6 +1,6 @@
 // Leben und Licht rund um die Strecke: Publikum, Menschen, Fahnen, Elektrowagen, Himmel, Tag, Dämmerung und Nacht.
 // Nachts beleuchtet eine Lichtkarte von oben alles, was unter Lampen liegt; so braucht es keine hundert Lichtquellen.
-const LICHT={b:1500,h:1560,x:-50,y:-255};              // Ausschnitt in m und seine Mitte
+const LICHT={b:1500,h:1780,x:-50,y:-145};              // Ausschnitt in m und seine Mitte
 // Uhrzeiten zur Auswahl; die Sonne geht um 6 im Osten auf, steht mittags im Süden und geht um 18 Uhr im Westen unter
 const ZEITEN={'Tag':13.4,'Sonnenaufgang':6.42,'Sonnenuntergang':17.6,'Nacht':0};
 // Stützstellen nach Sonnenhöhe: [Höhe, Zenit, Horizont, Himmelslicht, Stärke, Sonne, Stärke, Lampen, Abendrot]
@@ -12,9 +12,10 @@ class Umfeld{
   modell.traverse(o=>{if(!o.isMesh)return;const n=o.name+' '+(o.parent?o.parent.name:'');o.material=o.material.clone();
    if(n.includes('Parkplatz'))o.visible=false;if(n.includes('Publikum'))this.publikum(o);else if(n.includes('Lampen'))this.lampen=o.material=new THREE.MeshBasicMaterial({color:0xc9ced2});
    else if(/Glas|Kiosk Tueren/.test(n)){(this.fenster=this.fenster||[]).push(o.material);this.patch(o.material)}else this.patch(o.material);
+   if(n.includes('becken Wasser')){o.material.roughness=.18;o.material.metalness=.25}
    if(n.includes('Netz')){o.material.depthWrite=false;o.renderOrder=2}});
   this.menschen();this.fahnen();this.wagen();this.schein();
-  this.strahl=new THREE.SpotLight(0xfff2dc,0,170,.42,.55,1.1);S.add(this.strahl,this.strahl.target);this.himmel();this.aussen=new Aussen(this,S,this.u.aussen);this.licht()}
+  this.strahl=new THREE.SpotLight(0xfff2dc,0,170,.42,.55,1.1);S.add(this.strahl,this.strahl.target);this.himmel();this.aussen=new Aussen(this,S,this.u.aussen);this.camping=new Camping(this.aussen,this.u.versorgung.camper);this.licht()}
  get dunkel(){return this.N.value>.3}
  // ---- Lichtkarte: Nord oben, 1 m = 1 Bildpunkt
  lichtkarte(F){const c=document.createElement('canvas');c.width=LICHT.b;c.height=LICHT.h;const g=c.getContext('2d'),w=F.wege.Oval,X=x=>x-LICHT.x+LICHT.b/2,Y=y=>LICHT.h/2-y+LICHT.y;g.fillStyle='#000';g.fillRect(0,0,c.width,c.height);
@@ -90,7 +91,7 @@ class Umfeld{
   for(const m of this.fenster||[]){m.emissive.set(0xffc98a);m.emissiveIntensity=.42*N}for(const m of this.spiegel||[])m.envMapIntensity=m.hell*(1-.84*N)}
  lauf(dt,z,C){this.t+=dt;if(this.raffer){this.uhr=(this.uhr+dt*(this.N.value>.99||this.sonne.position.y>300?.3:.1))%24;this.licht()}
   else if(this.uhr!==this.zieluhr){const d=((this.zieluhr-this.uhr+12)%24+24)%24-12,m=Math.max(.12,Math.abs(d)*.9)*dt;this.uhr=Math.abs(d)<=m?this.zieluhr:(this.uhr+Math.sign(d)*m+24)%24;this.licht()}
-  this.aussen.lauf(dt,C);this.zeit.value=this.t;this.runde=((this.runde||0)+1)%4;if(!ruhig){this.leutestellen(false);
+  this.aussen.lauf(dt,C);if(C)this.camping.lauf(C);this.zeit.value=this.t;this.runde=((this.runde||0)+1)%4;if(!ruhig){this.leutestellen(false);
    for(const k of this.karren){k.u+=k.v*k.r*dt;if(k.u>1||k.u<0){k.r*=-1;k.u=Math.max(0,Math.min(1,k.u))}const p=this.bahn.getPointAt(k.u),d=this.bahn.getTangentAt(k.u).multiplyScalar(k.r);k.g.position.copy(p).add(new THREE.Vector3(-d.z,0,d.x).multiplyScalar(1.4));k.g.rotation.y=Math.atan2(-d.x,-d.z)}}
   // Scheinwerfer für den Wagen im Bild: der Infield-Kurs hat kein Flutlicht
   const an=this.dunkel&&z&&z.pos&&z.wegname==='Infield';this.strahl.intensity=an?2.6:0;if(an){this.strahl.position.copy(z.pos).addScaledVector(z.vor,2.2).addScaledVector(z.auf,.75);this.strahl.target.position.copy(z.pos).addScaledVector(z.vor,40).addScaledVector(z.auf,-.6)}}

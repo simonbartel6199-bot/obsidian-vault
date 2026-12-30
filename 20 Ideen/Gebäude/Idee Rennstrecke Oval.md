@@ -56,8 +56,10 @@ tags: [idee]
 
 „Was du nicht eindeutig aus den Bildern erkennst recherchierst du bitte nach“ (Simon, 30.12.2026)
 
+„1-5 setzen wir um. Auf 6. verzichten wir“ (Simon, 30.12.2026, zu Claudes Liste, was baulich noch fehlt: 1 Fernsehen, 2 Toiletten und Erste Hilfe, 3 Sicherheitszentrale, 4 Strom und Wasser, 5 Camping vor den Toren, 6 zweite Strecke)
+
 ## Stand
-Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Tribünen, Licht, weitere Videowände und das Leben im Infield sind nach dem Vorschlag gebaut und von Simon angenommen; der Infield-Kurs bleibt nachts dunkel. Auch Parkplätze, Zufahrten und Eingänge sowie Sicherheit, Betriebshof und Verwaltung mit Museum sind nach dem freigegebenen Vorschlag gebaut. Was dort über den Vorschlag hinausgeht, ist mit *(Entwurf)* markiert. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
+Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Tribünen, Licht, weitere Videowände und das Leben im Infield sind nach dem Vorschlag gebaut und von Simon angenommen; der Infield-Kurs bleibt nachts dunkel. Auch Parkplätze, Zufahrten und Eingänge sowie Sicherheit, Betriebshof und Verwaltung mit Museum sind nach dem freigegebenen Vorschlag gebaut. Dazu gekommen sind Fernsehen, Versorgung der Zuschauer, Sicherheitszentrale, Strom und Wasser sowie Camping vor den Toren. Auf eine zweite Strecke (Kurzoval oder Dragstrip) verzichtet Simon. Was dort über den Vorschlag hinausgeht, ist mit *(Entwurf)* markiert. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
 ![[Lageplan.svg]]
 
@@ -266,6 +268,30 @@ Bei vollem Haus und 2,5 Personen je Auto braucht es rund 24.500 Stellplätze. Ge
 - **Ringstraße** hinter dem Vorplatz, 12 m breit.
 - **Eigene Kontrolle** vor dem Tunnel für Camper, Teams und Lieferungen, angebunden über eine Straße im Westen.
 
+### Sicherheitszentrale
+Haus für Polizei, Ordner und Verkehrsleitung westlich des Vorplatzes, 48 × 22 m, drei Geschosse. Auf dem Dach sitzt die Leitstelle mit Glas nach allen Seiten, daneben steht ein Funkmast von 40 m. Zum Hof gehören eine Gerätehalle, Streifenwagen, fünf Rettungswagen und Platz für den Appell der Ordner. Größe und Ausstattung sind *(Entwurf)*.
+
+### Toiletten und Erste Hilfe
+- **Toiletten:** Für 61.177 Zuschauer, je zur Hälfte Damen und Herren, ergibt die europäische Empfehlung 2.021 Toiletten und Urinale. 584 davon passen in acht Häuser auf den Vorplätzen, sechs an der Haupttribüne und zwei an der Gegengerade. Die übrigen 1.437 liegen unter den Rängen; im Modell sieht man davon nur Türen und Schilder *(Entwurf)*.
+- **Erste Hilfe:** acht Stationen, je eine neben jedem Toilettenhaus, also eine für rund 7.650 Zuschauer. Die Empfehlung ist eine für 5.000 bis 10.000.
+
+### Camping Nord
+1.408 Plätze zu je 6,1 × 12,2 m hinter den Parkplätzen im Norden, davon 124 für Zelte. Dazu vier Duschhäuser, ein Laden, ein Platzhaus und 132 mobile Toiletten. Die Wege sind geschottert, die Einfahrt liegt in der Mitte an der Verlängerung der mittleren Straße zwischen den Parkplätzen N2 und N3 *(Entwurf)*.
+
+## Fernsehen
+- **Übertragungshof:** östlich der Haupttribüne, 156 × 76 m, eingezäunt. 18 Sattelauflieger für Regie und Technik, vier Wagen mit Satellitenschüssel, zwei Generatoren, Büros und Kantinenzelt. Eine Kabelbrücke führt über die Ringstraße zur Tribüne.
+- **Kameratürme:** zehn außen am Oval, die Kamera 15 m über der Bahn, und 18 am Infield-Kurs mit 6 m. Dazu zwei Kameras auf dem Dach der Haupttribüne und eine auf den Rängen.
+- **Kamerakräne:** vier, an der Boxengasse, an Start/Ziel, an der Schikane und im Fanbereich.
+- Die Kameras „Strecke“, „Tribüne“ und der Blick in die Boxengasse stehen im Rennen jetzt auf diesen Plätzen. Lage und Zahl sind *(Entwurf)*.
+
+## Strom und Wasser
+Der Technikhof liegt im Westen an der Weststraße. Alle Größen hier sind *(Entwurf)*.
+
+- **Umspannwerk:** zwei Umspanner mit Brandwand, Schaltfeld und Schalthaus, gespeist über eine Freileitung von Westen.
+- **Notstrom:** vier Aggregate im Container mit eigenem Tank.
+- **Wasserturm:** 42 m hoch, rund 2.100 m³, auf acht Stützen, mit Pumpenhaus.
+- **Regenrückhaltebecken:** im Südosten, neben den Parkplätzen, rund 2,1 ha Wasserfläche. Es fasst 29.700 m³. Das reicht für 58 mm Regen auf die 56 ha befestigte Fläche; gerechnet ist mit einem Starkregen von 50 mm.
+
 ## Licht
 ### Tageszeiten
 In der 3D-Ansicht wählt man Tag, Sonnenaufgang, Sonnenuntergang, Nacht oder Zeitraffer. Die Sonne geht im Osten hinter T1/T2 auf und im Westen hinter T3/T4 unter. In der Dämmerung gehen die Lampen langsam an *(Entwurf)*.
@@ -461,6 +487,11 @@ Kein Kanon, nur zur Orientierung.
 - **Museum und Fanshop:** Daytona hat rund 20.000 Quadratfuß Museum (1.858 m²), [MSHF](https://www.mshf.com/museum/index); der Laden der NASCAR Hall of Fame 5.800 Quadratfuß (539 m²), [NASCAR Hall of Fame](https://www.nascarhall.com/explore/gear-shop)
 - **Parkplätze:** Texas parkt auf Asphalt, Schotter und Gras und hat Busplätze und Behindertenplätze außen an den Toren. [Track Facts](https://www.texasmotorspeedway.com/media/track-facts)
 - **Traktorbahnen und Busplatz:** [Kansas Speedway](https://www.kansasspeedway.com/maps/)
+- **Übertragungshof:** 17 bis 18 Lastwagen in Daytona 2007, [CBS](http://cbsnews.com/news/new-nascar-on-track-technology-a-hit); über 50 Kameras und 20 Meilen Kabel in Kansas, [KSHB](http://kshb.com/news/region-kansas/kck/fans-pack-kansas-speedway-for-nascar-weekend); Satellitenantennen, Büros und Kantine, [New York Times](https://nytimes.com/2011/07/10/arts/television/nascar-pumps-up-the-volume-for-tv-viewers.html)
+- **Toiletten und Erste Hilfe:** je 1.000 Zuschauer 33 Toiletten für Damen, 7 Toiletten und 26 Urinale für Herren; eine Station für 5.000 bis 10.000 Zuschauer, [CEN/TR 13200-2](https://standards.iteh.ai/catalog/standards/cen/ba6bb605-1b19-49ba-a8c9-315afcff35ed/cen-tr-13200-2-2005). Texas hat 1.656 Toiletten für Damen und 843 für Herren, [Track Facts](http://texasmotorspeedway.com/about-texas-motor-speedway/track-facts)
+- **Sicherheitszentrale:** New Hampshire hat ein eigenes Security Center und einen Wassertank mit 420.000 Gallonen (1.590 m³). [Baugeschichte](https://nhms.com/about/nhms/construction-log)
+- **Wasserturm:** Chicagoland hat einen mit 1 Million Gallonen (3.785 m³) auf mehreren Stützen, [Tnemec](https://tnemec.com/projects/joliet-speedway-water-storage-tank); der in Fontana war 125 Fuß (38 m) hoch, [Fontana Herald News](https://fontanaheraldnews.com/news/auto-club-speedway-officials-create-special-display-to-commemorate-the-legacy-of-kaiser-steel-in/article_49e2bb27-26f7-59ce-a4e4-a4c73fdf494f.html)
+- **Camping vor den Toren:** Texas hat 5.254 Plätze außen (Track Facts, siehe oben); Plätze von 20 × 40 Fuß, mobile Toiletten, Duschhaus und Laden, [Texas](https://texasmotorspeedway.com/camping/unreserved-camping)
 - **Rechenwerte für den Verkehr:** [2,5 Personen je Auto](https://ops.fhwa.dot.gov/publications/fhwaop04010/chapter5_03.htm) und [900 Autos je Spur und Stunde](https://ops.fhwa.dot.gov/publications/fhwaop04010/chapter6_04.htm), beide von der US-Straßenbehörde.
 - **FIA, Anhang O:** mindestens 12 m Breite für neue Rundkurse. [Fassung 2025](https://www.fia.com/sites/default/files/appendix_o_2025_published_15.01.2025.pdf)
 
@@ -476,6 +507,8 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 | `umfeld.js` | Publikum, Menschen, Fahnen, Elektrowagen, Himmel und Tageszeiten |
 | `aussen.py` | Eingänge, Parkplätze, Zufahrten, Verwaltung und Museum; eigener Block `MASSE` |
 | `aussen.js` | parkende Autos, Schilder, Bäume, Traktorbahnen, Verkehr |
+| `versorgung.py` | Übertragungshof, Kameratürme und Kräne, Toiletten, Erste Hilfe, Sicherheitszentrale, Technikhof, Regenbecken und Camping Nord; eigener Block `MASSE`. Prüft jeden Bau gegen alles, was schon steht |
+| `versorgung.js` | Wohnmobile und Zelte auf dem Camping Nord |
 | `ton.js` | Motorklang |
 | `runde.py` | Ideallinie und Tempo der Mitfahrt, wird von `rennstrecke.py` benutzt |
 | `wagen.js` | die Wagen als 3D-Modelle |
