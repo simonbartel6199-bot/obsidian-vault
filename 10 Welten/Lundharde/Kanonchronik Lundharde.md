@@ -6,6 +6,127 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `465f2a5f` Gesamtkarte der Lundharde: Schloßwerder und Fischerwerder 1:1, Reetum-Karte repariert (#11)
+
+**Orte und Bauwerke** (115)
+
+> [!note]- Alle Änderungen
+> - Alte Waage (Frederikskoog): gf_bis 3033 → 3040; gf_von 3009 → 3016
+> - Altes E-Werk am Kanal (Nesborg): gf_bis 2296 → 2303; gf_von 2281 → 2288
+> - Am Sande (Nesborg): gf_bis 1861 → 1868; gf_von 1835 → 1842
+> - Amtsgericht (Reetum): gf_bis 1298 → 1305; gf_von 1287 → 1294
+> - Anglerverein Nordau, Bootsschuppen (Nesborg): gf_bis 2552 → 2559; gf_von 2544 → 2551
+> - Bahnhof Frederikskoog: gf_bis 3079 → 3086; gf_von 3058 → 3065
+> - Bahnhof Nesborg: gf_bis 1810 → 1817; gf_von 1780 → 1787
+> - Bahnhof Sandhörn: gf_bis 2834 → 2841; gf_von 2821 → 2828
+> - Barocke Backsteinzeilen (Nesborg): gf_bis 2104 → 2111; gf_von 2089 → 2096
+> - Berufsbildende Schule Lundharde (Nesborg): gf_bis 2508 → 2515; gf_von 2494 → 2501
+> - Bestattungsinstitut Friedhof (Reetum): gf_bis 1369 → 1376; gf_von 1362 → 1369
+> - Brand- und Feuerwehrmuseum (Nesborg): gf_bis 2022 → 2029; gf_von 1950 → 1957
+> - Brunnenhaus (Nesborg): gf_bis 2171 → 2178; gf_von 2149 → 2156
+> - Busdepot Nesborg: gf_bis 2570 → 2577; gf_von 2562 → 2569
+> - Busdepot Reetum-Norderhavn: gf_bis 1503 → 1510; gf_von 1495 → 1502
+> - Campingplatz am See (Lundharde): gf_bis 3326 → 3333; gf_von 3321 → 3328
+> - Campingplatz an der Küste (Lundharde): gf_bis 3320 → 3327; gf_von 3315 → 3322
+> - Der Bunker (Norderhavn): gf_bis 3224 → 3231; gf_von 3211 → 3218
+> - Der Kanal (Nesborg): gf_bis 2250 → 2257; gf_von 2232 → 2239
+> - DGzRS-Station Bakendorp: gf_bis 2748 → 2755; gf_von 2737 → 2744
+> - Die vierzehn Hallenhäuser (Lundharde): gf_bis 2968 → 2975; gf_von 2951 → 2958
+> - Dom St. Petri (Nesborg): gf_bis 1607 → 1614; gf_von 1526 → 1533
+> - Domhof (Nesborg): gf_bis 1663 → 1670; gf_von 1650 → 1657
+> - Domplatz (Nesborg): gf_bis 1631 → 1638; gf_von 1608 → 1615
+> - Domschule (Nesborg): gf_bis 2448 → 2455; gf_von 2439 → 2446
+> - Dorflinde Osterlund: gf_bis 2980 → 2987; gf_von 2969 → 2976
+> - Feuerwache Frederikskoog: gf_bis 3109 → 3116; gf_von 3080 → 3087
+> - Feuerwache Nesborg: gf_bis 1949 → 1956; gf_von 1896 → 1903
+> - Feuerwache Sandhörn: gf_bis 3210 → 3217; gf_von 3200 → 3207
+> - Feuerwehrhaus Bakendorp: gf_bis 2804 → 2811; gf_von 2795 → 2802
+> - **neu:** Fischerwerder 1 bis 17 (adresse)
+> - Fischerwerder — Rorbu-Siedlung (Reetum): adresse – → Fischerwerder 1 bis 17; Baustil – → Adresse: Fischerwerder 1 bis 17; gf_bis 1225 → 1232; Adresse – → Fischerwerder 1 bis 17
+> - Freikirche Nesborg: gf_bis 2534 → 2541; gf_von 2518 → 2525
+> - Friedhof Nesborg: gf_bis 2412 → 2419; gf_von 2399 → 2406
+> - Fußballplatz (Nesborg): gf_bis 2398 → 2405; gf_von 2388 → 2395
+> - Fähranleger Skandinavien (Norderhavn): gf_bis 3153 → 3160; gf_von 3132 → 3139
+> - Galerie am Kai (Reetum): gf_bis 1494 → 1501; gf_von 1485 → 1492
+> - Galerie Speicherlicht (Reetum): gf_bis 1484 → 1491; gf_von 1475 → 1482
+> - Gemeindesaal Sülzviertel (Nesborg): gf_bis 2561 → 2568; gf_von 2553 → 2560
+> - Gemeinschaftsschule Frederikskoog: gf_bis 3281 → 3288; gf_von 3265 → 3272
+> - Gemeinschaftsschule Nesborg: gf_bis 2493 → 2500; gf_von 2476 → 2483
+> - Gerätehaus Holtum: gf_bis 2930 → 2937; gf_von 2920 → 2927
+> - Gerätehaus Langby: gf_bis 3305 → 3312; gf_von 3291 → 3298
+> - Giebelhäuser im Barockraster (Nesborg): gf_bis 1832 → 1839; gf_von 1811 → 1818
+> - Grachtenhäuser Frederikskoog: gf_bis 3131 → 3138; gf_von 3110 → 3117
+> - Gradierbau (Nesborg): gf_bis 2340 → 2347; gf_von 2297 → 2304
+> - Grundschule Bakendorp: gf_bis 2794 → 2801; gf_von 2787 → 2794
+> - Grundschule Frederikskoog: gf_bis 3264 → 3271; gf_von 3256 → 3263
+> - Grüne Fassaden des Hafenviertels (Sandhörn): gf_bis 3232 → 3239; gf_von 3225 → 3232
+> - Güterschuppen (Reetum): gf_bis 1265 → 1272; gf_von 1250 → 1257
+> - Handwerkskammer Lundharde (Reetum): gf_bis 1418 → 1425; gf_von 1403 → 1410
+> - Haus am Kurpark (Nesborg): gf_bis 2475 → 2482; gf_von 2468 → 2475
+> - Haus Rickmers (Langby): gf_bis 3367 → 3374; gf_von 3360 → 3367
+> - Haus Seifert-Thoms (Sandhörn): gf_bis 3359 → 3366; gf_von 3352 → 3359
+> - Haus St. Jürgen (Reetum): gf_bis 1353 → 1360; gf_von 1346 → 1353
+> - Herrenbrücke (Nesborg): gf_bis 2280 → 2287; gf_von 2267 → 2274
+> - Hotels im Backsteinlook (Nesborg): gf_bis 2427 → 2434; gf_von 2413 → 2420
+> - Hummerbuden Bakendorp: gf_bis 2736 → 2743; gf_von 2719 → 2726
+> - Häuser der Langen Straße (Langby): gf_bis 2919 → 2926; gf_von 2894 → 2901
+> - Inselhafen Bakendorp: gf_bis 2718 → 2725; gf_von 2703 → 2710
+> - Kirche Bakendorp: gf_bis 2786 → 2793; gf_von 2749 → 2756
+> - Kirche Frederikskoog: gf_bis 3057 → 3064; gf_von 3034 → 3041
+> - Kirche Sandhörn: gf_bis 2820 → 2827; gf_von 2805 → 2812
+> - Kleiner Hafen (Frederikskoog): gf_bis 3351 → 3358; gf_von 3344 → 3351
+> - Kreissparkasse Lundharde (Reetum): gf_bis 1337 → 1344; gf_von 1299 → 1306
+> - Kreuzfahrtkai (Norderhavn): gf_bis 3163 → 3170; gf_von 3154 → 3161
+> - Kreuzgang mit Kräutergarten (Nesborg): gf_bis 1649 → 1656; gf_von 1632 → 1639
+> - Kurhaus (Nesborg): gf_bis 2229 → 2236; gf_von 2193 → 2200
+> - Kurpark (Nesborg): gf_bis 2148 → 2155; gf_von 2109 → 2116
+> - Leuchtfeuermast am Yachthafen (Reetum): gf_bis 1249 → 1256; gf_von 1239 → 1246
+> - Leuchtturm Bakenplate (Lundharde): gf_bis 2642 → 2649; gf_von 2591 → 2598
+> - Leuchtturm Sandhörn: gf_bis 2702 → 2709; gf_von 2643 → 2650
+> - Lokschuppen (Reetum): gf_bis 1286 → 1293; gf_von 1266 → 1273
+> - Lundburgbrücke (Nesborg): gf_bis 2266 → 2273; gf_von 2251 → 2258
+> - Lundburggasse (Nesborg): gf_bis 1676 → 1683; gf_von 1664 → 1671
+> - Lundharde TV, Studio (Reetum): gf_bis 1447 → 1454; gf_von 1436 → 1443
+> - Lundharder Bote, Redaktion (Reetum): gf_bis 1385 → 1392; gf_von 1378 → 1385
+> - Markt (Nesborg): gf_bis 1734 → 1741; gf_von 1713 → 1720
+> - Mennonitenhaus (Frederikskoog): gf_bis 3008 → 3015; gf_von 2981 → 2988
+> - MVZ Nesborg: gf_bis 2459 → 2466; gf_von 2449 → 2456
+> - Nesborg-Arena: gf_bis 2387 → 2394; gf_von 2359 → 2366
+> - Norderhavn (K-41): gf_bis 3332 → 3339; gf_von 3327 → 3334
+> - Polizeidirektion Reetum: gf_bis 1402 → 1409; gf_von 1386 → 1393
+> - Polizeiwache Nesborg: gf_bis 2517 → 2524; gf_von 2509 → 2516
+> - Rathaus Frederikskoog: gf_bis 3255 → 3262; gf_von 3241 → 3248
+> - Rathaus Nesborg: gf_bis 1712 → 1719; gf_von 1679 → 1686
+> - Reetgedeckte Waldhäuser (Lundharde): gf_bis 2950 → 2957; gf_von 2931 → 2938
+> - Ruderclub Nesborg, Bootshaus am Kanal: gf_bis 2543 → 2550; gf_von 2535 → 2542
+> - Ruderverein Reetum, Bootshaus: gf_bis 1474 → 1481; gf_von 1466 → 1473
+> - Sandschule (Nesborg): gf_bis 2438 → 2445; gf_von 2428 → 2435
+> - Schifferkirche Langby: gf_bis 2893 → 2900; gf_von 2848 → 2855
+> - Schifferschule Langby: gf_bis 3290 → 3297; gf_von 3282 → 3289
+> - **neu:** Schloßwerder 1 (adresse)
+> - Segelclub Reetum, Bootsschuppen: gf_bis 1465 → 1472; gf_von 1457 → 1464
+> - Seniorenheim Koogblick (Frederikskoog): gf_bis 3240 → 3247; gf_von 3233 → 3240
+> - Seniorenresidenz Domblick (Nesborg): gf_bis 2467 → 2474; gf_von 2460 → 2467
+> - Seniorenzentrum Am Wall (Reetum): gf_bis 1361 → 1368; gf_von 1354 → 1361
+> - Silos und Schüttgutliegeplatz (Norderhavn): gf_bis 3185 → 3192; gf_von 3176 → 3183
+> - St. Katharinen (Nesborg): gf_bis 2072 → 2079; gf_von 2027 → 2034
+> - St. Laurentius (Nesborg): gf_bis 1895 → 1902; gf_von 1862 → 1869
+> - St. Marien (Nesborg): gf_bis 1779 → 1786; gf_von 1735 → 1742
+> - Stintmarkt (Nesborg): gf_bis 2088 → 2095; gf_von 2073 → 2080
+> - Sundbrücke (Norderhavn): gf_bis 3199 → 3206; gf_von 3186 → 3193
+> - Sundschule Sandhörn: gf_bis 3314 → 3321; gf_von 3306 → 3313
+> - Thermalbad (Nesborg): gf_bis 2192 → 2199; gf_von 2172 → 2179
+> - Tierarztpraxis Conda (Reetum): gf_bis 1377 → 1384; gf_von 1370 → 1377
+> - Turnerschaft Reetum, Halle: gf_bis 1456 → 1463; gf_von 1448 → 1455
+> - Wasserschloss Schloßwerder (Reetum): adresse – → Schloßwerder 1; gf_bis 1238 → 1245; gf_von 1226 → 1233; Adresse – → Schloßwerder 1
+> - Welle Lundharde, Studio (Reetum): gf_bis 1435 → 1442; gf_von 1419 → 1426
+> - Werft Norderhavn: gf_bis 3175 → 3182; gf_von 3164 → 3171
+> - Wohnung Lindqvist (Frederikskoog): gf_bis 3375 → 3382; gf_von 3368 → 3375
+> - Wohnungsbaugesellschaft Lundharde (Reetum): gf_bis 1345 → 1352; gf_von 1338 → 1345
+> - Yachthafen Frederikskoog: gf_bis 3343 → 3350; gf_von 3333 → 3340
+> - Yachthafen Nesborg: gf_bis 2358 → 2365; gf_von 2341 → 2348
+> - Yachthafen Sandhörn: gf_bis 2847 → 2854; gf_von 2835 → 2842
+
 ## 2026-12-30 · `6e373b34` Gesamtkarte der Lundharde: Osterlund 1:1 mit Hausnummern, Registern und Haltestellen (#10)
 
 **Orte und Bauwerke** (3)
