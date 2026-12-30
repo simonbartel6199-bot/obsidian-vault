@@ -13,19 +13,31 @@ const MX=new THREE.Matrix4();
 function stelle(m,o){const h=o.vor.clone().negate(),re=new THREE.Vector3().crossVectors(o.auf,h).normalize();h.crossVectors(re,o.auf);m.position.copy(o.pos);m.quaternion.setFromRotationMatrix(MX.makeBasis(re,o.auf,h))}
 
 // ---- Rennen: Feld auf dem Oval, Tempo aus der Rundenrechnung, dazu Windschatten, Spurwechsel und Überholen
-const FELD=[['2','#d6f21d','#2a49c4','#d8431f'],['12','#d6f21d','#2f6fd6','#d8431f'],['5','#1c4fb8','#e8322a','#f2f2ee'],['24','#e23a26','#14181c','#f2c230'],['11','#6a2fa0','#f07a1a','#f2f2ee'],['9','#f2f2ee','#1e4fa3','#e23a26'],
- ['22','#f2c81e','#c9281e','#14181c'],['45','#14181c','#c9281e','#f2f2ee'],['17','#1f7a3d','#f2f2ee','#f2c81e'],['19','#f2f2ee','#14181c','#ee7722'],['8','#7fb8e6','#14306e','#f2f2ee'],['20','#f2d21e','#14181c','#e23a26'],
- ['48','#7a3fc0','#e03a8c','#f2f2ee'],['6','#0f2f66','#e2572a','#f2f2ee'],['1','#2f8fd0','#14306e','#e23a26'],['23','#f2f2ee','#2f9d8a','#14181c']];
+// 36 Wagen, je zwölf Ford, Toyota und Dodge: [Nummer, drei Farben, Marke, Muster, Schriftzug]. Erfundene Farben und Worte, keine echten Fahrer oder Sponsoren;
+// 21, 11 und 16 folgen den Vorstellungswagen auf den Fotos, 2 und 12 behalten Simons erste Farben
+const FELD=[['21','#0f5fe0','#1a37c4','#0b0c0e','Ford','Ford','SPEEDWAY'], ['11','#6f7276','#4a4c50','#33363a','Toyota','Toyota','SPEEDWAY'], ['16','#e0261c','#e0261c','#0c0d0f','Dodge','Dodge','SPEEDWAY',{dachziffer:'#e6e01c',rand:'#e0261c'}],
+ ['2','#d6f21d','#2a49c4','#d8431f','Ford','keil','SPEEDWAY'], ['20','#f2d21e','#14181c','#e23a26','Toyota','zacken','LAP LEADER'], ['31','#6b2bd0','#14181c','#b8f22a','Dodge','blitz','HIGH BANKS'],
+ ['12','#d6f21d','#2f6fd6','#14181c','Ford','blitz','OVAL 1,5'], ['19','#f2f2ee','#14181c','#ee7722','Toyota','welle','TOP SPEED'], ['48','#7a3fc0','#e03a8c','#f2f2ee','Dodge','bogen','RACE WEEK'],
+ ['5','#1c4fb8','#e8322a','#f2f2ee','Ford','welle','RACING'], ['54','#6a2fa0','#f07a1a','#f2f2ee','Toyota','flammen','LATE BRAKER'], ['24','#e23a26','#14181c','#f2c230','Dodge','streifen','OVAL 1,5'],
+ ['17','#1f7a3d','#f2f2ee','#f2c81e','Ford','streifen','GREEN FLAG'], ['45','#14181c','#c9281e','#f2f2ee','Toyota','blitz','OVERTIME'], ['8','#7fb8e6','#14306e','#f2f2ee','Dodge','keil','RESTART'],
+ ['22','#f2c81e','#c9281e','#14181c','Ford','flammen','FULL THROTTLE'], ['23','#f2f2ee','#2f9d8a','#14181c','Toyota','bogen','SPEEDWAY'], ['1','#2f8fd0','#14306e','#e23a26','Dodge','splitter','FRONT ROW'],
+ ['6','#0f2f66','#e2572a','#f2f2ee','Ford','zacken','TURN 1'], ['9','#12806f','#f2f2ee','#f2c230','Toyota','keil','TURN 4'], ['33','#3fae2a','#14181c','#f2f2ee','Dodge','zacken','GREEN FLAG'],
+ ['38','#f07a1a','#14181c','#f2f2ee','Ford','karo','PIT STOP'], ['43','#6fb6ea','#d8362a','#f2f2ee','Toyota','zwei','VICTORY LANE'], ['77','#14181c','#f2a21e','#f2f2ee','Dodge','flammen','LAST LAP'],
+ ['60','#8a1f2d','#e9d9b8','#c9a13a','Ford','zwei','HERITAGE'], ['42','#e65aa0','#14181c','#f2f2ee','Toyota','splitter','SLIPSTREAM'], ['88','#f2f2ee','#c8261c','#14306e','Dodge','waben','SPEEDWAY'],
+ ['41','#14181c','#23b06a','#e8f5ec','Ford','waben','NIGHT RACE'], ['67','#1b2430','#3fc0e8','#d6f21d','Toyota','waben','RACING'], ['51','#c86a2a','#2a1a14','#f2e2c0','Dodge','verlauf','BACKSTRETCH'],
+ ['10','#f2f2ee','#1f8fd6','#e23a26','Ford','splitter','INFIELD'], ['84','#c8261c','#f2f2ee','#14306e','Toyota','streifen','ROUND ONE'], ['47','#0e4f4a','#e8b72a','#f2f2ee','Dodge','welle','WHITE FLAG'],
+ ['4','#c9ccd0','#8c1d24','#14181c','Ford','verlauf','RESTART'], ['35','#e9dfc6','#2b5d3a','#c9281e','Toyota','verlauf','CAMPGROUND'], ['99','#ffd400','#1d4fc4','#f2f2ee','Dodge','karo','PIT STOP']];
 // IndyCar: erfundene Farben, nur die 7 folgt den Fotos
 const FELDI=[['7','#f58220','#14171a'],['3','#f2d21e','#14181c'],['10','#1f8fd6','#f2f2ee'],['28','#e8c21a','#b3202a'],['5','#ff7a14','#f2f2ee'],['12','#f2f2ee','#c9281e'],['2','#1c3f94','#e23a26'],['9','#d8431f','#14181c'],
  ['60','#e65aa0','#14181c'],['26','#2f9d5a','#f2f2ee'],['45','#14181c','#e23a26'],['8','#c9281e','#f2f2ee'],['14','#7a1424','#f2f2ee'],['20','#8fd14f','#14181c'],['21','#6a2fa0','#f2f2ee'],['77','#5fd0d8','#14306e']];
 const SPUR=3.4;
+const nascarBau=([nr,a,b,c,marke,muster,titel,mehr],i,fein)=>Wagenbau.nascar({nr,farben:[a,b,c],marke,muster,titel,stil:i%4,fein:fein===true,...mehr});
 // Ovalserien: Länge, Masse und Luftwiderstand der Wagen, Runden, Tempo in der Einführungsrunde, Stärke des Windschattens
 const SERIEN={
- NASCAR:{feld:FELD,runden:15,laenge:4.91,masse:1610,kw:455,luft:.62,start:31,sog:.019,streu:.011,bau:([nr,...farben],i)=>Wagenbau.nascar({nr,farben,fein:i<2,ziffer:hell(farben[0])?'#101214':'#f6f6f2',rand:hell(farben[0])?'#c9ced6':'#101214'})},
+ NASCAR:{feld:FELD,runden:15,laenge:4.91,masse:1610,kw:455,luft:.62,start:31,sog:.019,streu:.011,bau:nascarBau},
  IndyCar:{feld:FELDI,runden:20,laenge:5.12,masse:815,kw:400,luft:.405,start:36,sog:.026,streu:.010,bau:([nr,...farben],i)=>Wagenbau.indycar({nr,farben,fein:i<2})}};
 class Rennen{
- constructor(w,v,serie='NASCAR'){const D=this.D=SERIEN[serie];this.serie=serie;this.w=w;this.vp=v;this.runden=D.runden;const vmax=Math.max(...v);this.ds=schritt(w);this.N=w.x.length;this.autos=D.feld.map((f,i)=>({nr:f[0],farbe:f[1],m:D.bau(f,i),name:'Nummer '+f[0],motor:serie,vmax}));this.neu()}
+ constructor(w,v,serie='NASCAR'){const D=this.D=SERIEN[serie];this.serie=serie;this.w=w;this.vp=v;this.runden=D.runden;const vmax=Math.max(...v);this.ds=schritt(w);this.N=w.x.length;this.autos=D.feld.map((f,i)=>({nr:f[0],farbe:f[1],m:D.bau(f,i),name:'Nummer '+f[0],kurz:serie==='NASCAR'?f[4]:undefined,motor:serie,vmax}));this.neu()}
  neu(){this.t=0;this.ende=null;this.fuehrung=0;this.wechsel=0;const los=this.autos.map(a=>[Math.random(),a]).sort((a,b)=>a[0]-b[0]).map(q=>q[1]);
   los.forEach((a,i)=>{a.s=-(45+Math.floor(i/2)*11+(i%2)*2);a.spur=i%2?-1:0;a.seit=a.spur*SPUR;a.v=this.D.start;a.form=(Math.random()-.5)*this.D.streu-(i*.0002);a.ph=Math.random()*6;a.om=.05+Math.random()*.07;a.ziel=null;a.warte=0});
   this.rang=los.slice();this.boxNeu(this.serie);this.paceNeu()}
@@ -60,7 +72,7 @@ class Rennen{
    a.vor=a.vor.clone().addScaledVector(a.li,(a.qv||0)/Math.max(20,a.v)).normalize();stelle(a.m,a);a.m.rolle(a.weg||0)}}
  abstand(i){const a=this.rang[i],b=this.rang[0];if(a.box&&a.ziel==null)return a.box.ph==='dreh'?'Dreher':'Box';if(!i)return this.ende!=null?'Sieger':'Führt';const g=b.s-a.s;return a.ziel!=null&&this.ende!=null?'im Ziel':g>this.lang()?'+'+Math.floor(g/this.lang())+' Rd.':'+'+(g/Math.max(25,a.v)).toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})}
  // Wagen, der als nächster an der Mauerkamera vorbeikommt; bleibt im Bild, bis er 45 m vorbei ist
- anMauer(z){const R=this.lang(),e=a=>((70+45-a.s)%R+R)%R;return z&&z.s!=null&&!z.box&&e(z)<260?z:this.rang.filter(a=>!a.box).concat(this.rang).slice(0,16).map(a=>[e(a),a]).sort((a,b)=>a[0]-b[0])[0][1]}
+ anMauer(z){const R=this.lang(),e=a=>((70+45-a.s)%R+R)%R;return z&&z.s!=null&&!z.box&&e(z)<260?z:this.rang.filter(a=>!a.box).concat(this.rang).slice(0,this.autos.length).map(a=>[e(a),a]).sort((a,b)=>a[0]-b[0])[0][1]}
  nahMauer(m){const R=this.lang();return this.autos.some(a=>!a.box&&((70-a.s)%R+R)%R<m)}
  kampf(){let m=1e9,z=0;for(let i=1;i<9;i++){const g=this.rang[i-1].s-this.rang[i].s+i*1.5;if(g<m){m=g;z=i}}return this.rang[z]}
 }
@@ -197,7 +209,7 @@ class Wand{
   for(const [b,h,x,y,m,z] of [[B-L,H,L/2,21.2,this.rt.texture,48.06],[L,H,-(B-L)/2,21.2,this.t,48.06],[B-L,(B-L)/16,L/2,21.2-H/2+(B-L)/32,this.kt,48.12]]){const q=new THREE.Mesh(new THREE.PlaneGeometry(b,h),new THREE.MeshBasicMaterial({map:m}));q.position.set(x,y,z);rueck.add(q);if(m!==this.t)this.bilder.push(q)}
   for(const [x,y,z,b,h,g] of umfeld.waende){const q=new THREE.Mesh(new THREE.PlaneGeometry(b,h),new THREE.MeshBasicMaterial({map:this.rt.texture}));q.position.set(x,z,-y);q.rotation.y=Math.PI-g*Math.PI/180;S.add(q);this.bilder.push(q)}
   this.kugeln=this.bilder.map(q=>{q.updateWorldMatrix(true,false);const p=q.getWorldPosition(new THREE.Vector3()),n=new THREE.Vector3(0,0,1).transformDirection(q.matrixWorld);return {s:new THREE.Sphere(p,q.geometry.parameters.width/2),n,w:q.geometry.parameters.width}});
-  this.n=document.createElement('canvas');this.n.width=96;this.n.height=840;this.nt=new THREE.CanvasTexture(this.n);this.nt.encoding=THREE.sRGBEncoding;
+  this.n=document.createElement('canvas');this.n.width=144;this.n.height=1260;this.nt=new THREE.CanvasTexture(this.n);this.nt.encoding=THREE.sRGBEncoding;
   for(let i=0;i<4;i++){const q=new THREE.Mesh(new THREE.PlaneGeometry(3.2,27),new THREE.MeshBasicMaterial({map:this.nt})),a=i*Math.PI/2;q.position.set(172+Math.sin(a)*1.74,18,186+Math.cos(a)*1.74);q.rotation.y=a;S.add(q)}
   this.regie=new Regie(['Verfolger','Strecke','Helikopter','Strecke','Verfolger','Tribüne'],0);this.takt=0;this.uhr=0;this.uhr2=0;this.fr=new THREE.Frustum()}
  lauf(R,S,C,dt,autos,ren,W){
@@ -209,10 +221,10 @@ class Wand{
   const S='Barlow,Arial,sans-serif',T=(t,x,y,f,h,al='left',c=g)=>{c.font=`700 ${h}px ${S}`;c.fillStyle=f;c.textAlign=al;c.fillText(t,x,y)};
   g.fillStyle=ren?(ren.ende!=null?'#e8ecef':ren.gelb?'#ffc414':ren.t>5?'#1f9d4d':'#e2b714'):'#c8372d';g.fillRect(0,0,384,66);
   T(ren?(ren.ende!=null?'ZIEL':ren.gelb?ren.training?'GELB':`GELB ${ren.runde}/${ren.runden}`:ren.training?'TRAINING':ren.t>5?`RUNDE ${ren.runde}/${ren.runden}`:'EINFÜHRUNG'):'PROBELAUF',192,35,ren&&(ren.ende!=null||ren.gelb||ren.t<=5)?'#101214':'#fff',42,'center');
-  if(ren)ren.rang.slice(0,10).forEach((a,i)=>{const y=90+i*48.5;if(i%2){g.fillStyle='#161c25';g.fillRect(0,y-24,384,48.5)}T(i+1,46,y+2,'#fff',32,'right');if(a.klasse){g.fillStyle=KLASSE[a.klasse][1];g.fillRect(0,y-24,8,48.5)}schild(g,a,60,y-19,70,38);T(ren.abstand(i),372,y+2,i?'#dfe5ea':'#ffd23a',30,'right')});
+  if(ren){const n=ren.rang.length,ab=n>20?10*(Math.floor(performance.now()/7000)%Math.ceil(n/10)):0;ren.rang.slice(ab,ab+10).forEach((a,j)=>{const i=ab+j,y=90+j*48.5;if(j%2){g.fillStyle='#161c25';g.fillRect(0,y-24,384,48.5)}T(i+1,46,y+2,'#fff',32,'right');if(a.klasse){g.fillStyle=KLASSE[a.klasse][1];g.fillRect(0,y-24,8,48.5)}schild(g,a,60,y-19,70,38);T(ren.abstand(i),372,y+2,i?'#dfe5ea':'#ffd23a',30,'right')})}
   else autos.slice(0,3).forEach((a,i)=>{const y=110+i*150;T(a.name,20,y,'#fff',a.name.length>14?28:40);T(Math.round(a.v*3.6)+' km/h',20,y+44,'#ffd23a',38);T('Runde '+dz(a.p.flug.t[a.w.x.length],2)+' s',20,y+84,'#aeb8c2',28)});
   this.t.needsUpdate=true;
   const k=this.k.getContext('2d'),z=this.regie.z;if(z){k.fillStyle='#0c1016';k.fillRect(0,0,1024,64);k.fillStyle='#c8372d';k.fillRect(0,0,130,64);T('LIVE',65,34,'#fff',38,'center',k);T(ren&&ren.gelb&&this.uhr2++%20>13?'Gelb: '+ren.gelbText():ren?`${z.kurz||'Nummer'} ${z.nr}, Platz ${ren.rang.indexOf(z)+1}`:z.name,154,34,'#fff',38,'left',k);T(Math.round(z.v*3.6)+' km/h',1004,34,'#ffd23a',38,'right',k);this.kt.needsUpdate=true}
-  const n=this.n.getContext('2d');n.fillStyle='#0d1014';n.fillRect(0,0,96,840);const r=ren?ren.rang:[];for(let i=0;i<20;i++)T(r[i]?r[i].nr:ren?'':'–',48,22+i*42,i?'#ffc21a':'#fff',40,'center',n);this.nt.needsUpdate=true}
+  const n=this.n.getContext('2d');n.fillStyle='#0d1014';n.fillRect(0,0,144,1260);const r=ren?ren.rang:[],zl=Math.max(20,r.length),hz=1260/zl;for(let i=0;i<zl;i++)T(r[i]?r[i].nr:ren?'':'–',72,hz*(i+.52),i?'#ffc21a':'#fff',hz*.95,'center',n);this.nt.needsUpdate=true}
 }
 function schild(g,a,x,y,b,h){g.fillStyle=a.farbe;g.fillRect(x,y,b,h);g.fillStyle=hell(a.farbe)?'#101214':'#fff';g.textAlign='center';g.font=`700 ${h*.86}px Barlow,Arial,sans-serif`;g.fillText(a.nr,x+b/2,y+h/2+2)}
