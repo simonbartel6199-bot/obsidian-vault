@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-30 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**32 Entwürfe, 59 offene Punkte in 15 Dateien.**
+**29 Entwürfe, 59 offene Punkte in 14 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -127,26 +127,12 @@ dokumentart: arbeit
 | 6 · Spitznamen und Anreden | 138 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 140 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
 
-## Bände/Hausbuch_Mohnweg_18.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Steckbrief | 25 | Entwurf | / **Zimmerzahl** / drei: Wohnküche, Schlafzimmer und ein kleines Zimmer; dazu Bad und Gäste-WC *(Entwurf)* / |
-| 3 · Grundriss und Flächenübersicht | 76 | Entwurf | *(Entwurf)* |
-
 ## Bände/Vollprofil_Seraphina_Hudson.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | I · Steckbrief | 21 | offen | / **Wohnort** / Neustadt, Speicherufer, Hausnummer *(offen)* / |
 | VI · Wohnen | 135 | offen | **Hausnummer und Grundriss** *(offen)* |
-
-## Bände/Vollprofil_Simon_Bartel.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| VI · Wohnen | 122 | Entwurf | **Grundriss** ([[Hausbuch_Mohnweg_18 II#3 · Grundriss und Flächenübersicht/Hausbuch, Kap. 3\|Hausbuch_Mohnweg_18 › 3 · Grundriss und Flächenübersicht/Hausbuch, Kap. 3]])**.** Unten eine offene Wohnküche, oben Schlafzimmer, Bad und ein kle |
-| XI · Essen und Ernährung | 216 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (2)
 
@@ -172,4 +158,10 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | VI · Wohnen | 144 | offen | **Adresse.** Netzgasse 31. **Grundriss** *(offen)* |
+
+## Bände/Vollprofil_Simon_Bartel.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| XI · Essen und Ernährung | 216 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
 
