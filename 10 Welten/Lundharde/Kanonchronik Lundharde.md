@@ -6,6 +6,66 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `cbb65c65` Merge pull request #21 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (22)
+
+- Christiane Rohde: Ort (Art) Organisation → Viertel; Ämter 40 Mitglieder → Vorsitzende — führt mit dem Verein den Besuchsbetrieb
+- Dietmar Freytag: Ort Reetum → Sandhörn; Ämter Gruppenführer → Gruppenführer; Bootsbauer — führt beim THW eine Gruppe und kennt jede Untiefe im West
+- Dr. Leetje Wittbek: Ort (Art) Viertel → Organisation; Ämter Hausärztin → Hausärztin; Hausärztin — hat die Praxis an der Dorfstraße 47 und wohnt darüber
+- Georg Prien: Ort (Art) Organisation → Viertel; Ämter 55 Mitglieder → Vorsitzender — war dreißig Jahre aktiv und macht heute die Kasse und d
+- Hanne-Marie Petersen-Cordes: Ämter Fischverarbeitung im Hafenviertel → Fischverarbeitung; Fischverarbeitung im Hafenviertel
+- Heidi Lund: Ort (Art) Organisation → Viertel; Ämter Vorsitz: Heidi Lund (41) → Vorsitzende — kümmert sich mit dem Verein um Feste
+- Hilke Norderby: Ort (Art) Viertel → Organisation
+- Iris Alberts: Ämter Sundschule → Schulleiterin
+- Kai Mauer: Ämter Hafenarbeiter in Norderhavn → Hafenarbeiter; Hafenarbeiter in Norderhavn
+- Klaus Duncker: Ort (Art) Organisation → Viertel
+- Lennart Seifert: Ort Sandhörn → Hinterweg 23; Ort (Art) Organisation → Wohnung; Ämter B-Dienst → Feuerwehrmann in Nesborg; B-Dienst; Wohnort – → Hinterweg 23
+- Marie-Sophie Hinrichsen: Ort (Art) Viertel → Organisation
+- Martina Brandt: Ämter Segelmacherin → Segelmacherin; Segelmacherin — kennt jedes Boot
+- Mattis Seeth: Ort (Art) Viertel → Organisation; Ämter Bootsbauer → Bootsbauer — arbeitet mit Holz und Kunststoff und ist der Jüngste mit
+- Nina Prahl: Ämter Räucherei → Räucherei; Räucherei — riecht immer ein wenig nach Buchenrauch
+- Onno Risum: Ort (Art) Viertel → Organisation
+- Renate Hoyer: Ort (Art) Organisation → Viertel
+- Silke Medelby: Ort (Art) Viertel → Organisation
+- Sven-Jürgen Matzen: Ort (Art) Organisation → Viertel
+- Thöre Eggersen: Ort (Art) Viertel → Organisation
+- Tomke Nielsen: Ort (Art) Viertel → Organisation
+- Wolfgang Todsen: Ort (Art) Organisation → Viertel; Ämter Vorsitz → Vorsitzender — fährt mit dem Chor einmal im Jahr nach Reetum; Vorsitz
+
+**Orte und Bauwerke** (30)
+
+- Bahnhof Sandhörn: Baustil Stil: Backstein-Bahnhofsgebäude → Stil: Bahnhofsgebäude aus Bruchstein; material Backstein, Bruchstein → Bruchstein; stil Backstein-Bahnhofsgebäude → Bahnhofsgebäude aus Bruchstein
+- **neu:** Bohlengasse (straße) – liegt in Sandhörn
+- **neu:** Bootsgasse (straße) – liegt in Sandhörn
+- **neu:** Buchenweg (straße) – liegt in Sandhörn
+- **neu:** Dorfstraße (straße) – liegt in Sandhörn
+- **neu:** Dorfstraße 17 (adresse)
+- **neu:** Dorfstraße 27 (adresse)
+- **neu:** Dorfstraße 47 (adresse)
+- **neu:** Erlenweg (straße) – liegt in Sandhörn
+- **neu:** Eschenweg (straße) – liegt in Sandhörn
+- **neu:** Espenweg (straße) – liegt in Sandhörn
+- **neu:** Feldsteingasse (straße) – liegt in Sandhörn
+- **neu:** Fichtenweg (straße) – liegt in Sandhörn
+- **neu:** Hangweg (straße) – liegt in Sandhörn
+- **neu:** Hinterweg (straße) – liegt in Sandhörn
+- **neu:** Kastanienweg (straße) – liegt in Sandhörn
+- **neu:** Kiefernweg (straße) – liegt in Sandhörn
+- **neu:** Leuchtturmweg (straße) – liegt in Sandhörn
+- **neu:** Moosgasse (straße) – liegt in Sandhörn
+- **neu:** Netzgasse (Lundharde) (straße) – liegt in Sandhörn
+- **neu:** Pappelweg (straße) – liegt in Sandhörn
+- **neu:** Räuchergasse (straße) – liegt in Sandhörn
+- **neu:** Räuchergasse 27 (adresse)
+- **neu:** Schiefergasse (straße) – liegt in Sandhörn
+- **neu:** Segelgasse (straße) – liegt in Sandhörn
+- **neu:** Taugasse (straße) – liegt in Sandhörn
+- **neu:** Ulmenweg (straße) – liegt in Sandhörn
+- **neu:** Weidenweg (straße) – liegt in Sandhörn
+- **neu:** Windengasse (straße) – liegt in Sandhörn
+- **neu:** Windengasse 17 (adresse)
+
 ## 2026-12-30 · `2e0fa708` Merge pull request #19 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (19)
