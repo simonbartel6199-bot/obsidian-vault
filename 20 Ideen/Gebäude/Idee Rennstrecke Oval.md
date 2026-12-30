@@ -267,7 +267,7 @@ Der Ford GT41 fährt mit den elf anderen Wagen in einem gemeinsamen Rennen auf d
 - **Noch nicht dabei:** Boxenstopps, Unfälle, Gelbphasen.
 
 ## Motorklang
-Der Klang ist berechnet, nicht aufgenommen: Auspuffstöße in der Zündfolge des Motors, dazu Drehzahl nach Tempo und Gang, Last, Schaltpausen, Turbolader, Getriebe, Entfernung und Dopplereffekt. Zündfolgen, Klangfarbe und alle mit ≈ markierten Werte sind geschätzt *(Entwurf)*. Aus der Übersicht hört man die Wagen wie durch ein Richtmikrofon. Auf iPhone und iPad läuft eine stille Tonspur mit, damit der Klang auch bei stummgeschaltetem Gerät zu hören sein soll.
+Der Klang ist berechnet und enthält keine fremden Aufnahmen. Abgestimmt ist er nach Messungen an echten Aufnahmen: Aus den Tonspuren hat Claude gelesen, wie laut die einzelnen Schwingungen des Motors zueinander sind, und die Motoren darauf eingestellt. Bei amerikanischen V8 sind die tiefen Schwingungen am stärksten, daher das Grollen. Dazu kommen Drehzahl nach Tempo und Gang, Last, Schaltpausen, Turbolader, Getriebe, Entfernung und Dopplereffekt. Alle mit ≈ markierten Werte sind geschätzt *(Entwurf)*. Aus der Übersicht hört man die Wagen wie durch ein Richtmikrofon. Auf iPhone und iPad läuft eine stille Tonspur mit, damit der Klang auch bei stummgeschaltetem Gerät zu hören sein soll.
 
 | Wagen | Motor | Höchstdrehzahl | Quelle |
 |---|---|---|---|
@@ -285,6 +285,8 @@ Der Klang ist berechnet, nicht aufgenommen: Auspuffstöße in der Zündfolge des
 | BMW M4 | 3,0-l-Reihensechszylinder Turbo | 7.000 ≈ | wie AMG |
 | Ford Mustang | 5,4-l-V8 | 8.000 ≈ | |
 | Toyota GR | 4,0-l-V8 Biturbo | 7.000 ≈ | |
+
+Vermessene Aufnahmen: NASCAR [1](https://www.youtube.com/watch?v=1PEkIlsa6MY), [2](https://www.youtube.com/watch?v=vKbhPThU9HE), [3](https://www.youtube.com/watch?v=ekLWAGg5j3k); IndyCar [1](https://www.youtube.com/watch?v=IyA_MPp_jho), [2](https://www.youtube.com/watch?v=MknHGiXVgaE); Ford GT41 [1](https://www.youtube.com/watch?v=puWMmkaLefQ); Porsche 963 [1](https://www.youtube.com/watch?v=hN7GhaingpQ), [2](https://www.youtube.com/watch?v=4kywZpZD5lo); Cadillac [1](https://www.youtube.com/watch?v=oF81RPy4tT8); BMW M Hybrid V8 [1](https://www.youtube.com/watch?v=IVWCh6HIqKo); Ferrari 499P [1](https://www.youtube.com/watch?v=569dPahAoN0); Audi R8 [1](https://www.youtube.com/watch?v=ZMkAzYahkQc); Porsche 911 [1](https://www.youtube.com/watch?v=mn8mERtF_wo); Aston Martin [1](https://www.youtube.com/watch?v=jOLgVECOVE8), [2](https://www.youtube.com/watch?v=3Xg0D5ykn5A); Mercedes-AMG [1](https://www.youtube.com/watch?v=mBhyimLMhPY); BMW M4 [1](https://www.youtube.com/watch?v=MxuKgndGCck); Ford Mustang [1](https://www.youtube.com/watch?v=XZ_8JwbU2YQ); Toyota GR [1](https://www.youtube.com/watch?v=xHMqc18q7wc).
 
 ## Mitfahrt
 In der 3D-Ansicht fährt man in jedem der 14 Wagen mit, im Cockpit oder mit Blick von hinten, erst aus dem Stand, dann in fliegenden Runden. Das Tempo ist berechnet: aus Haftung, Abtrieb, Luftwiderstand, Motorleistung und Überhöhung auf der Ideallinie. Reifenverschleiß, Verkehr und Schaltpausen fehlen. Die Fahrzeugwerte sind geschätzt und am Oval so eingestellt, dass sie zu echten Qualifikationsrunden passen *(Entwurf)*.
