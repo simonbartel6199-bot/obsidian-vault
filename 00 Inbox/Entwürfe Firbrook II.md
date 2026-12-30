@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-30 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**30 Entwürfe, 59 offene Punkte in 15 Dateien.**
+**29 Entwürfe, 59 offene Punkte in 14 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -140,12 +140,6 @@ dokumentart: arbeit
 |---|---|---|---|
 | 3.4 · Die Hauptfiguren im Beruf | 172 | offen | *(offen)* |
 | 4.2 · Wer mit wem auf Augenhöhe redet | 204 | offen | *(offen)* |
-
-## Bände/Hausbuch_Mohnweg_18.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 5 · Terrasse und Garten *(Entwurf)* | 170 | Entwurf | ## 5 · Terrasse und Garten *(Entwurf)* |
 
 ## Bände/Viertelband_Klosterbrunn.md (1)
 
