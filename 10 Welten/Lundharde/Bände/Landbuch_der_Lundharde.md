@@ -33,7 +33,7 @@ Die Namen folgen dem Sprachraum zwischen Niedersachsen, Nordfriesland und dem d�
 
 | Objekt | Name | Anmerkung |
 |---|---|---|
-| Großer See | **Lundsee** | 150 km², rund 13 × 15 km, namensgebend für den Kreis |
+| Großer See | **Lundsee** | 150 km², rund 15,1 × 16,0 km, namensgebend für den Kreis |
 | Meerenge Ostsee–See (West) | **Westersund** | Verbindung am Großen Hafen, Fahrwasser für Kreuzfahrt und Fähren |
 | 1. Fluss (Abfluss nach Westen) | **Bardau** | fließt an Langby vorbei zum Westrand — **langer Abfluss, erreicht das Meer erst weit außerhalb des Kreises** |
 | 2. Fluss (aus dem Bergland) | **Steenbek** | Quelle im Bergland, geht südwestlich von Reetum in die **Krumme Au** über |
@@ -49,7 +49,7 @@ Die Namen folgen dem Sprachraum zwischen Niedersachsen, Nordfriesland und dem d�
 
 | Objekt | Name | Anmerkung |
 |---|---|---|
-| Ostseeinsel | **Bakenoog** | ostfriesische Namensform; 9,3 × 4,1 km, Dünen, Salzwiesen, Deich, autofrei |
+| Ostseeinsel | **Bakenoog** | ostfriesische Namensform; 8,4 × 2,7 km, Dünen, Salzwiesen, Deich, autofrei |
 | Kleine Insel mit Leuchtturm | **Bakenplate** | bei Flut überspült, Stahlturm auf Senkkasten-Fundament, vor Bakenoog |
 | Insel mit Wasserschloss | **Schloßwerder** | im Lundsee vor Reetum |
 | Insel mit vereinzelten Häusern | **Fischerwerder** | Rorbu-Häuser nach norwegischem Vorbild |

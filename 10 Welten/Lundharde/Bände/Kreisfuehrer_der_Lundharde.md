@@ -26,7 +26,7 @@ Die Eingangstür zum ganzen Kanon. Keine Details, nur Orientierung — jede Info
 **Langby** (2.200) — Reetums nächster Nachbar, 9,3 km entfernt, erste Erwähnung
 1322. Schifferkirche, kaum eigene Infrastruktur nötig. → *Dorfbuch Langby*
 
-**Sandhörn** (1.800) — Kleinste Ortsfläche des Kreises mit 1,95 km², auf einer Halbinsel gegenüber Norderhavn, erste Erwähnung 1421. → *Dorfbuch Sandhörn*
+**Sandhörn** (1.800) — 1,95 km² Ortsfläche auf einer Halbinsel gegenüber Norderhavn, erste Erwähnung 1421. → *Dorfbuch Sandhörn*
 
 **Bakendorp** (700) — Autofreie Insel Bakenoog, Fähre von Norderhavn, eigene Seenotrettungsstation. → *Inselbuch Bakenoog*
 

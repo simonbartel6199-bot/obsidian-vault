@@ -7,8 +7,10 @@ aliases: ["LU-P-00876"]
 alter: 35
 viertel: []
 organisation: ["[[DRK-Wasserrettung Lundharde]]"]
-rolle: "Bakendorp"
-quelle: ["Rettungsdienst_der_Lundharde"]
+rolle: "Wasserretterin; Bakendorp"
+ort: ["[[Bakendorp]]"]
+ort_art: "Organisation"
+quelle: ["Inselbuch_Bakenoog", "Rettungsdienst_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Michaela Klein
@@ -16,9 +18,11 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Bakendorp · DRK-Wasserrettung Lundharde
+35 Jahre · Wasserretterin · Bakendorp · DRK-Wasserrettung Lundharde
 
 ## Stichworte
+- ist mit einem der Seenotretter verheiratet
+- Die beiden haben nie gleichzeitig Dienst
 - Groß, sehnig, wettergegerbtes Gesicht
 - Verheiratet mit einem der Seenotretter — die beiden sehen sich trotzdem selten, weil sie nie gleichzeitig Dienst haben
 
@@ -26,4 +30,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[DRK-Wasserrettung Lundharde]] · [[Bakendorp]]
 
 ## Fundstellen
+- [[Inselbuch_Bakenoog#Rettungsdienst]]
 - [[Rettungsdienst_der_Lundharde#Personal]]

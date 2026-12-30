@@ -19,7 +19,7 @@ Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Norderhavn.svg|Gesamtkarte, Auss
 | **Menschen mit Wohnsitz** | 2.500 |
 | **Lage** | am Ausgang des Westersunds, auf einer flachen Landzunge; **Wasser im Norden und Osten**, Marschland im Süden und Westen |
 | **Gelände** | rund **1.390 × 1.760 m** |
-| **Entfernungen** | Reetum 12,5 km · Bakendorp 2,5 km (Fähre) · Sandhörn 3,0 km (Fähre und Bahnbrücke) · Frederikskoog 27,5 km |
+| **Entfernungen** | Reetum 12,5 km · Bakendorp 4,0 km (Fähre) · Sandhörn 3,0 km (Fähre und Bahnbrücke) · Frederikskoog 27,5 km |
 | **Anbindung** | Die **B 1** aus Reetum **endet am Fähranleger**. Die **Bahnstrecke läuft durch** und endet erst in **Sandhörn**, auf der anderen Seite des Sunds; ein **Hafengleis** zweigt ab und endet am Güterbahnhof |
 | **Entstanden** | als **Vorhafen**, weil der Westersund für die großen Schiffe zu flach wurde |
 | **Betrieb** | **Hafengesellschaft — 75 % privat, 25 % Stadt Reetum**; Gelände umzäunt und bewacht |

@@ -18,7 +18,7 @@ Art: Fähr-, Kreuzfahrt- und Umschlaghafen; kein Gemeindeort
 - Menschen mit Wohnsitz: 2.500
 - Lage: am Ausgang des Westersunds, auf einer flachen Landzunge; Wasser im Norden und Osten, Marschland im Süden und Westen
 - Gelände: rund 1.390 × 1.760 m
-- Entfernungen: Reetum 12,5 km · Bakendorp 2,5 km (Fähre) · Sandhörn 3,0 km (Fähre und Bahnbrücke) · Frederikskoog 27,5 km
+- Entfernungen: Reetum 12,5 km · Bakendorp 4,0 km (Fähre) · Sandhörn 3,0 km (Fähre und Bahnbrücke) · Frederikskoog 27,5 km
 - Anbindung: Die B 1 aus Reetum endet am Fähranleger. Die Bahnstrecke läuft durch und endet erst in Sandhörn, auf der anderen Seite des Sunds; ein Hafengleis zweigt ab und endet am Güterbahnhof
 - # Hafenbuch Norderhavn
 - Überblick: Warum es ihn gibt
@@ -32,7 +32,7 @@ Art: Fähr-, Kreuzfahrt- und Umschlaghafen; kein Gemeindeort
 - Beziehungen zum übrigen Kreis: Zu Reetum ist die Bindung eng und einseitig
 
 ## Verbunden mit
-- [[Reetum]] · [[Bakendorp]] · [[Sandhörn]] · [[Frederikskoog]] · [[Busdepot Reetum-Norderhavn]] · [[Kreuzfahrtkai (Norderhavn)]] · [[Norderhavn (K-41)]] · [[Silos und Schüttgutliegeplatz (Norderhavn)]] · [[Sundbrücke (Norderhavn)]] · [[Wasser-, Klär- und Umspannwerk (Reetum)]] · [[Werft Norderhavn]] · [[Tannenkoppel]] · [[Werderkamp]] · [[Ana Petrov]] · [[Christina Toft]] · [[Gonne Lorentzen]] · [[Helge Brunner]] · [[Joachim Bach]] · [[Kathleen Schult]] · [[Marek Lewandowski]] · [[Neele Jepsen]] · [[Tina Franke]] · [[Das Sturmlicht]]
+- [[Reetum]] · [[Bakendorp]] · [[Sandhörn]] · [[Frederikskoog]] · [[Busdepot Reetum-Norderhavn]] · [[Kreuzfahrtkai (Norderhavn)]] · [[Norderhavn (K-41)]] · [[Silos und Schüttgutliegeplatz (Norderhavn)]] · [[Sundbrücke (Norderhavn)]] · [[Wasser-, Klär- und Umspannwerk (Reetum)]] · [[Werft Norderhavn]] · [[Tannenkoppel]] · [[Werderkamp]] · [[Ana Petrov]] · [[Christina Toft]] · [[Helge Brunner]] · [[Joachim Bach]] · [[Kathleen Schult]] · [[Marek Lewandowski]] · [[Neele Jepsen]] · [[Tina Franke]] · [[Das Sturmlicht]]
 
 ## Fundstellen
 - [[Hafenbuch_Norderhavn]]

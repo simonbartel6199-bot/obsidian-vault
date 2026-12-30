@@ -25,7 +25,8 @@ Baujahr: Wiederaufbau nach der Sturmflut 1962 · Stil: Zweckbau, Hafenanlage · 
 - Die Kutterliegeplätze: Ein gutes Dutzend, längs am Kai, mit eigenen Klampen und Slipanlage für kleinere Boote
 
 ## Verbunden mit
-- [[Bakendorp]] · [[Bakenoog]]
+- [[Bakendorp]] · [[Bakenoog]] · [[Hafengasse]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-03 · Inselhafen Bakendorp · B]]
+- [[Inselbuch_Bakenoog#Der Inselhafen]]

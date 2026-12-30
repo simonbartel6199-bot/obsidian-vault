@@ -5,11 +5,11 @@ id: LU-P-00649
 welt: "[[Lundharde]]"
 aliases: ["Christiane Momsen", "LU-P-00649"]
 alter: 46
-viertel: ["[[Bakendorp]]"]
+viertel: []
 organisation: []
-rolle: "Ärztin; eine Apotheke — Filiale der Ratsapotheke in Reetum"
+rolle: "Ärztin; Ärztin — hat die einzige Praxis der Insel"
 ort: ["[[Bakendorp]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Inselbuch_Bakenoog", "Gesundheits_und_Sozialwesen_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,18 +18,17 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-46 Jahre · Ärztin · eine Apotheke — Filiale der Ratsapotheke in Reetum · Bakendorp
+46 Jahre · Ärztin · Ärztin — hat die einzige Praxis der Insel
 
 ## Stichworte
-- Die einzige auf der Insel
-- Sie kennt jede Krankengeschichte im Dorf und entscheidet allein, wann der Hubschrauber gerufen wird — eine Entscheidung, die sie im Winter häufiger trifft als ihr lieb ist, weil er dann früher nicht mehr fliegt
+- hat die einzige Praxis der Insel, Deichweg 39, und kennt jede Krankengeschichte im Dorf
+- Sie entscheidet allein, wann der Hubschrauber gerufen wird, im Winter öfter, als ihr lieb ist
 - Christiane Momsen (46), Ärztin
-- Christiane Momsen (46), eine Apotheke — Filiale der Ratsapotheke in Reetum, weil sich eine eigenständige bei 700 Einwohnern nicht trüge, mit den Gästen im Sommer aber schon
+- Christiane Momsen (46), Ärztin — hat die einzige Praxis der Insel, Deichweg 39, und kennt jede Krankengeschichte im Dorf
 
 ## Verbunden mit
-- [[Bakendorp]] · [[Reetum]]
+- [[Deichweg]]
 
 ## Fundstellen
-- [[Inselbuch_Bakenoog#VI · Menschen]]
+- [[Inselbuch_Bakenoog#Gesundheit]]
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#5 · Arztpraxen im Kreis]]
-- [[Inselbuch_Bakenoog#Was es gibt]]

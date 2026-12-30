@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Bakendorp]]"]
 rolle: "Stellvertreterin"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+quelle: ["Inselbuch_Bakenoog", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Carina Rickert
@@ -21,11 +21,13 @@ tags: [lundharde, stichwort, person, entwurf]
 37 Jahre · Stellvertreterin · Feuerwehr Bakendorp
 
 ## Stichworte
+- führt eine Pension und hat im Winter frei
 - Carina Rickert (37), Stellvertreterin
 
 ## Verbunden mit
 - [[Feuerwehr Bakendorp]]
 
 ## Fundstellen
+- [[Inselbuch_Bakenoog#Die Wehr]]
 - [[Buch_der_Kreiswehren#Führung]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

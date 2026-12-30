@@ -5,12 +5,12 @@ id: LU-P-00076
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00076"]
 alter: 33
-viertel: []
+viertel: ["[[Bakendorp]]"]
 organisation: ["[[Feuerwehr Bakendorp]]"]
 rolle: "Krankenschwester"
 ort: ["[[Bakendorp]]"]
-ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+ort_art: "Viertel"
+quelle: ["Inselbuch_Bakenoog", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Marie-Ann Reimers-Clausen
@@ -18,14 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-33 Jahre · Krankenschwester · Feuerwehr Bakendorp
+33 Jahre · Krankenschwester · Bakendorp · Feuerwehr Bakendorp
 
 ## Stichworte
+- pendelt mit der Fähre zum Festland
 - Marie-Ann Reimers-Clausen (33), Krankenschwester, pendelt zum Festland
 
 ## Verbunden mit
-- [[Feuerwehr Bakendorp]]
+- [[Bakendorp]] · [[Feuerwehr Bakendorp]]
 
 ## Fundstellen
+- [[Inselbuch_Bakenoog#7 · Menschen]]
 - [[Buch_der_Kreiswehren#Erweiterter Kern]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

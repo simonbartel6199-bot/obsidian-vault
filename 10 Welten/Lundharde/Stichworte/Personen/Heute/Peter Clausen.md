@@ -7,10 +7,10 @@ aliases: ["LU-P-00738"]
 alter: 41
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Helfer"
-ort: ["[[Reetum]]"]
+rolle: "Gonne Nissen (52); Helfer"
+ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Inselbuch_Bakenoog", "Katastrophenschutzbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Peter Clausen
@@ -18,15 +18,17 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Helfer · THW-Kreisverband Lundharde
+41 Jahre · Gonne Nissen (52) · Helfer · THW-Kreisverband Lundharde
 
 ## Stichworte
+- und **Sievert Zöllner (44), Fischer** — gehören alle drei zum THW
 - Fischer in Bakendorp
 - Kräftig, wettergegerbtes Gesicht, graue Bartstoppeln
 - Kennt jede Strömung um die Insel
 
 ## Verbunden mit
-- [[THW-Kreisverband Lundharde]] · [[Bakendorp]]
+- [[THW-Kreisverband Lundharde]] · [[Gonne Nissen]] · [[Sievert Zöllner]] · [[Bakendorp]]
 
 ## Fundstellen
+- [[Inselbuch_Bakenoog#Fischerei]]
 - [[Katastrophenschutzbuch_der_Lundharde#FGr Wassergefahren]]

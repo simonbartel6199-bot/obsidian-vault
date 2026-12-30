@@ -60,7 +60,7 @@ Kein Standort erreicht die Schwelle zur Berufsfeuerwehr. Die Feuerwehr ist als *
 
 **Warum das FLB stärker ist als Reetums HLB:** Nesborg hat denselben Fähr- und Ausflugsverkehr, aber kein LB 40 des Hafens in Reichweite — Norderhavn liegt auf der anderen Seite des Sees.
 
-## Sandhörn — flächenmäßig kleinster Ort, 1,95 km²
+## Sandhörn — flächenmäßig kleinster Ort nach Bakendorp, 1,95 km²
 
 | Fahrzeug | Gerät / Datenblatt |
 |---|---|
@@ -143,7 +143,7 @@ Kein Standort erreicht die Schwelle zur Berufsfeuerwehr. Die Feuerwehr ist als *
 | Sandhörn | 1,95 km² |
 | Holtum | 16,5 km² Streusiedlung |
 | Osterlund | 4,75 km² |
-| Bakendorp | 2,2 km² |
+| Bakendorp | 1,9 km² |
 
 
 ---

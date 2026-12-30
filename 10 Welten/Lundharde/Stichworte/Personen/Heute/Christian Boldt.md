@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Bakendorp]]"]
 rolle: "Gruppenführer"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+quelle: ["Inselbuch_Bakenoog", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Christian Boldt
@@ -21,11 +21,13 @@ tags: [lundharde, stichwort, person, entwurf]
 48 Jahre · Gruppenführer · Feuerwehr Bakendorp
 
 ## Stichworte
+- arbeitet beim Bauhof und kennt die Wege
 - Christian Boldt (48), Gruppenführer
 
 ## Verbunden mit
 - [[Feuerwehr Bakendorp]]
 
 ## Fundstellen
+- [[Inselbuch_Bakenoog#Die Wehr]]
 - [[Buch_der_Kreiswehren#Führung]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

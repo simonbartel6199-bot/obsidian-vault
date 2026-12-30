@@ -12,39 +12,39 @@ tags: [lundharde, stichwort, gemeinde, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Insel: 9,3 × 4,1 km, der größte Teil unbewohnt
+Einwohner: 700, alle in Bakendorp · Durchschnittsalter 45 Jahre
 
 ## Stichworte
-- Einwohner: 700, alle in Bakendorp am Ostende
-- Durchschnittsalter: 45 Jahre
-- Verkehr: autofrei — zu Fuß, per Rad, mit Pferdefuhrwerk; keine Straße, nur Wege
-- Verbindung: allein die Fähre von Norderhavn, 2,5 km. Kein Damm, keine Brücke
-- Vorgelagert: die Bakenplate, eine bei Flut überspülte Sandbank mit dem Leuchtturm
+- Fläche: Insel 8,4 × 2,7 km, davon Bakendorp 1,9 km²
+- Lage: nördlich vor Norderhavn, am Übergang vom Lundsee zur offenen See
+- Gliederung: im Westen Dünen und Salzwiesen ohne Bebauung, im Osten Bakendorp hinter dem Deich, davor die Bakenplate
+- Anbindung: allein die Personenfähre nach Norderhavn, dreimal am Tag nach der Tide
+- Zuständigkeiten: eigene Gemeinde mit Inselverwaltung · eigene Freiwillige Feuerwehr · KTW und NEF am Ort · Station der Seenotretter · Fußstreife der Polizei aus Nesborg an festen Tagen
 - # Inselbuch Bakenoog
-- Überblick: Die Gliederung von West nach Ost
-- Bakendorp: 700 Einwohner auf engem Raum am Ostende, vollständig vom Deich umschlossen
-- Der Grundriss: Der Grundriss ist ein regelmäßiges Rasternetz — ungewöhnlich für ein Inseldorf und ein Hinweis darauf, dass Bakendorp nach der Flut von 1962 in Teilen neu aufgebaut wurde
-- Die Architektur: Niedrige Backsteinhäuser mit tief heruntergezogenen Reetdächern — friesische Bauweise, dem Wind angepasst: kaum Giebelfläche, kleine, tief sitzende Fenster mit Sprossen
-- Die Straßenbeleuchtung: Laternen der 1970er Jahre, aus dem Wiederaufbau nach der Flut — die jüngste Ausstattung im Dorf, älter ist fast alles andere
-- Die Wege: Keine Straßen, nur Wege und Gassen — passend zum autofreien Charakter der ganzen Insel
-- Der Hafen: An der Südostspitze liegen drei Dinge nebeneinander:
-- Was es gibt: Eine Kirche, eine Grundschule mit zwei kombinierten Klassen — Jahrgang 1 und 2 zusammen, 3 und 4 zusammen —, geführt von einer Schulleiterin und zwei Lehrkräften; rund dreißig Kinder, eine Arztpraxis mit Dr. Christiane Momsen (46), eine Apotheke — …
-- Was es nicht gibt: Weiterführende Schule, Bank, Supermarkt
-- Der Rhythmus: Den Rhythmus bestimmt die Tide, die Fähre führt ihn nur aus
-- Der Leuchtturm auf der Bakenplate: Die Bakenplate ist eine Sandbank nordöstlich vor der Insel, die bei jeder Flut überspült wird
-- Wovon man lebt: Vier Standbeine, und nur eines davon trägt das ganze Jahr
-- Inseltourismus: Der größte Zweig: Pensionen, Ferienwohnungen, zwei Gasthäuser, die Kutterrundfahrten zur Bakenplate, Strandkörbe
-- Lokaler Handel: Kaufmann, Apothekenfiliale, Frauke Ohlsens Laden, dazu die Hummerbuden mit Imbissen und Souvenirs
-- Fischerei: Der älteste Zweig — und er trägt weiter
-- Inselverwaltung: Der stabilste Arbeitgeber, weil er nicht saisonal ist:
-- Was das bedeutet: Wer im Winter Arbeit hat, hat sie meist bei der Gemeinde
-- Die Inselwehr: Übungsdienst: montags, 18:30–22:00 Uhr, alle zwei Wochen, gerade Kalenderwochen
-- Rettungsdienst: KTW und NEF — kein RTW, kein Krankenhaus
-- Die DGzRS-Station: Am Inselhafen, hauptamtlich besetzt, mit dem 23-Meter-Seenotrettungskreuzer und Tochterboot
-- Menschen: Dr. Christiane Momsen (46), Ärztin
+- Überblick: Eine autofreie Insel am Übergang vom Lundsee zur offenen See, mit siebenhundert Menschen in einem einzigen Dorf
+- Bake und Oog: Der Name ist ostfriesisch
+- Fischer und Schiffer: Der Fisch von Bakenoog ging früher nach Reetum
+- Seebad und Leuchtturm: Im 19. Jahrhundert wurde die Insel Seebad
+- Die Sturmflut von 1962: Die Flut brach den Deich und traf den Hafen zuerst
+- Struktur: Grundfigur
+- Die Straßen: Gezählt wird in der Hafengasse vom Kai aus, in der Kirchgasse von der Kirche, im Deichweg vom Muschelweg und in den Querwegen vom Deichweg aus
+- Das Dorf: Niedrige Backsteinhäuser mit tief heruntergezogenen Reetdächern, wenig Giebelfläche und kleinen Sprossenfenstern
+- Der Inselhafen: Der Hafen (K-03) liegt an der Südostspitze, der Deich dahinter
+- Der Westteil: Dünen, Salzwiesen und der Strandweg, sonst nichts
+- Die Bakenplate: Die Sandbank nordöstlich der Insel wird bei jeder Flut überspült und liegt bei Ebbe ein paar Stunden trocken
+- Die Fähre: Die Bakenoog I fährt dreimal am Tag nach Norderhavn, nur mit Personen, Gepäck und Post
+- Gesundheit: Dr. Christiane Momsen (46), Ärztin — hat die einzige Praxis der Insel, Deichweg 39, und kennt jede Krankengeschichte im Dorf
+- Schule: Die Grundschule am Deichweg 8 hat rund dreißig Kinder in zwei kombinierten Klassen, die Jahrgänge 1 und 2 und die Jahrgänge 3 und 4. Ab Klasse fünf fahren die Kinder mit der Fähre und von Norderhavn weiter zur Gesamtschule nach Reetum
+- Einkauf und Geld: Der Kaufmannsladen steht am Deichweg 4, der Laden von Frauke Ohlsen am Deichweg 1. Es ist ihr dritter, die beiden anderen sind in Reetum und Nesborg
+- Kirche: Talke Junge (52), Pastorin — hält sonntags um 9:30 Uhr Gottesdienst in der Kirchgasse 1. Zur Gemeinde gehören rund 550 der 700 Einwohner
+- Die Wehr: Freiwillige Feuerwehr mit 26 Aktiven, ohne Züge, dazu eine Jugendfeuerwehr mit 9 Kindern
+- Gerätehaus: Deichweg 3, Backstein mit Reetdach wie die Wohnhäuser, aus dem frühen 20. Jahrhundert (K-29)
+- Fahrzeuge: Warum genau diese Ausstattung
+- Rettungsdienst: KTW und NEF stehen in der Kirchgasse 28, einen RTW und ein Krankenhaus gibt es nicht
+- Die Seenotretter: Die Station der Deutschen Gesellschaft zur Rettung Schiffbrüchiger (K-26) ist hauptamtlich besetzt
 
 ## Verbunden mit
-- [[Feuerwehr Bakendorp]] · [[Norderhavn]] · [[Bakenoog]] · [[Dr. Christiane Momsen]] · [[Feuerwehrhaus Bakendorp]] · [[Grundschule Bakendorp]] · [[Hummerbuden Bakendorp]] · [[Inselhafen Bakendorp]] · [[Kirche Bakendorp]] · [[Sundbrücke (Norderhavn)]] · [[Sturmflut (1962)]] · [[Dorffest (Bakendorp)]] · [[Tag der Seenotretter]] · [[Weihnachtsmarkt am Hafen]] · [[Heidhus]] · [[Tannenkoppel]] · [[Werderkamp]] · [[Frauke Ohlsen]] · [[Gesa Lüders]] · [[Gonne Lorentzen]] · [[Jes Uken]] · [[Jes Wollesen]] · [[Neele Jepsen]] · [[Pay Bruun]] · [[Feuerwehrverein Bakendorp]] · [[Förderverein der Seenotretter Bakendorp]]
+- [[Feuerwehr Bakendorp]] · [[Norderhavn]] · [[Lundsee]] · [[Nesborg]] · [[Bakenoog]] · [[Reetum]] · [[Hafengasse]] · [[Kirchgasse]] · [[Deichweg]] · [[Muschelweg]] · [[Strandweg]] · [[Dr. Christiane Momsen]] · [[Frauke Ohlsen]] · [[Talke Junge]] · [[Feuerwehrhaus Bakendorp]] · [[Grundschule Bakendorp]] · [[Hummerbuden Bakendorp]] · [[Inselhafen Bakendorp]] · [[Kirche Bakendorp]] · [[Sundbrücke (Norderhavn)]] · [[Sturmflut (1962)]] · [[Dorffest (Bakendorp)]] · [[Tag der Seenotretter]] · [[Weihnachtsmarkt am Hafen]] · [[Heidhus]] · [[Tannenkoppel]] · [[Werderkamp]] · [[Gesa Lüders]] · [[Jes Uken]] · [[Bernsteinweg]] · [[Krabbenweg]] · [[Möwenweg]] · [[Salzwiesenweg]] · [[Wattweg]] · [[Feuerwehrverein Bakendorp]] · [[Förderverein der Seenotretter Bakendorp]]
 
 ## Fundstellen
 - [[Inselbuch_Bakenoog]]

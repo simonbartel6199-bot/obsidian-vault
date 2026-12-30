@@ -2747,7 +2747,7 @@ Ursprünglich Gerätelager der Fischer. Giebel zum Wasser.
 
 **Eigenes Stationsgebäude mit Liegeplatz für den Kreuzer**, direkt am Kai.
 
-Verwaltung und Werkstatt im Erdgeschoss, darüber die Unterkünfte der Wachbesatzung.
+Verwaltung und Werkstatt. Die Wachbesatzung lebt an Bord des Kreuzers.
 
 *Kreuzer, Besatzung und Aufgaben vollständig im* **[[Buch_der_Kreiswehren|Buch der Kreiswehren]]**, *Kapitel 04.*
 

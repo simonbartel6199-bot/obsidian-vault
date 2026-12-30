@@ -23,7 +23,9 @@ Baujahr: frühes 20. Jahrhundert · Stil: Backstein mit Reetdach, wie die Wohnh�
 - Drei Fahrzeuge: MLF, KLEF, TLF 16/25 — letzteres das älteste Fahrzeug der Insel, das nur deshalb noch fährt, weil Ersatz eine Fährfahrt bedeuten würde
 
 ## Verbunden mit
-- [[Bakendorp]]
+- [[Bakendorp]] · [[Deichweg]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-29 · Feuerwehrhaus Bakendorp · B]]
+- [[Inselbuch_Bakenoog#Das Dorf]]
+- [[Inselbuch_Bakenoog#Gerätehaus]]

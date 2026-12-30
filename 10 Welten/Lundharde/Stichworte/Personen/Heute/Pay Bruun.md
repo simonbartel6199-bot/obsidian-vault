@@ -5,11 +5,11 @@ id: LU-P-00713
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00713"]
 alter: 63
-viertel: ["[[Bakendorp]]"]
+viertel: []
 organisation: []
 rolle: "Fischer"
 ort: ["[[Bakendorp]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Inselbuch_Bakenoog"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,14 +18,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-63 Jahre · Fischer · Bakendorp
+63 Jahre · Fischer
 
 ## Stichworte
-- Einer von zwölf, fährt noch selbst hinaus
-- Sein Kutter liegt am Hafen, seine Buden gehören ihm noch, sind aber verpachtet
+- einer von zwölf, fährt noch selbst hinaus
+- Seine Buden am Kai hat er verpachtet
 
 ## Verbunden mit
-- [[Bakendorp]]
+- 
 
 ## Fundstellen
-- [[Inselbuch_Bakenoog#VI · Menschen]]
+- [[Inselbuch_Bakenoog#Fischerei]]

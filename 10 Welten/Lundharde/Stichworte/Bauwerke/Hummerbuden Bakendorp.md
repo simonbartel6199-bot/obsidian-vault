@@ -23,7 +23,8 @@ Baujahr: spätes 19. Jahrhundert · Stil: bunte Holzbuden, eigenständig · Stan
 - Fünf eigenständige Holzbuden am Kai, jede in eigener kräftiger Farbe
 
 ## Verbunden mit
-- [[Bakendorp]]
+- [[Bakendorp]] · [[Hafengasse]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-25 · Hummerbuden Bakendorp · B]]
+- [[Inselbuch_Bakenoog#Das Dorf]]

@@ -8,9 +8,9 @@ alter: 52
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
 rolle: "Helfer"
-ort: ["[[Reetum]]"]
+ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Katastrophenschutzbuch_der_Lundharde", "Inselbuch_Bakenoog"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Gonne Nissen
@@ -24,9 +24,11 @@ tags: [lundharde, stichwort, person, entwurf]
 - Fischer in Bakendorp
 - Untersetzt, sonnengegerbtes Gesicht, wortkarg
 - Taucht seit Jahrzehnten unter seinem eigenen Kutter, bevor er es beim THW gelernt hat
+- Peter Clausen (41), Gonne Nissen (52) und Sievert Zöllner (44), Fischer — gehören alle drei zum THW
 
 ## Verbunden mit
-- [[THW-Kreisverband Lundharde]] · [[Bakendorp]]
+- [[THW-Kreisverband Lundharde]] · [[Bakendorp]] · [[Peter Clausen]] · [[Sievert Zöllner]]
 
 ## Fundstellen
 - [[Katastrophenschutzbuch_der_Lundharde#FGr Bergungstaucher]]
+- [[Inselbuch_Bakenoog#Fischerei]]

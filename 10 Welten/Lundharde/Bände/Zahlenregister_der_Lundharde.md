@@ -44,8 +44,8 @@ Alle Kennzahlen des Kreises an einer Stelle, mit Kurzverweis auf die Quelle. Rei
 | Nesborg, Gemeindefläche | rund 31 km² |
 | Frederikskoog | 5,31 km² |
 | Langby | 2,79 km² |
-| Sandhörn | 1,95 km² — kleinster kartierter Ort |
-| Bakendorp | 2,2 km² (aus der Landschaftskarte berechnet) |
+| Sandhörn | 1,95 km² |
+| Bakendorp | 1,9 km² — kleinste Ortsfläche des Kreises |
 | Holtum | 16,5 km² — größte Ortsfläche des Kreises |
 | Osterlund | 4,75 km² |
 

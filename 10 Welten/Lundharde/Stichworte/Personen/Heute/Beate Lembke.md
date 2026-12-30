@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Bakendorp]]"]
 rolle: "Küstenpflege"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+quelle: ["Inselbuch_Bakenoog", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Beate Lembke
@@ -21,12 +21,14 @@ tags: [lundharde, stichwort, person, entwurf]
 43 Jahre · Küstenpflege · Feuerwehr Bakendorp
 
 ## Stichworte
+- kennt jeden Zugang zum Strand
 - Beate Lembke (43), Küstenpflege
 
 ## Verbunden mit
 - [[Feuerwehr Bakendorp]]
 
 ## Fundstellen
+- [[Inselbuch_Bakenoog#Inselverwaltung]]
 - [[Buch_der_Kreiswehren#Harter Kern]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
 - [[Buch_der_Kreiswehren#Die Fachberater]]

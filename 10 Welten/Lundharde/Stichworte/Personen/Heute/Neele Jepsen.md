@@ -5,11 +5,11 @@ id: LU-P-00712
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00712"]
 alter: 46
-viertel: ["[[Bakendorp]]"]
+viertel: []
 organisation: []
-rolle: "Pensionswirtin"
+rolle: "Pensionswirtin — renoviert im Winter"
 ort: ["[[Bakendorp]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Inselbuch_Bakenoog"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,14 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-46 Jahre · Pensionswirtin · Bakendorp
+46 Jahre · Pensionswirtin — renoviert im Winter
 
 ## Stichworte
-- Zwölf Betten, von Ostern bis Oktober voll, im Winter leer
-- Sie renoviert dann, macht die Bücher und arbeitet zwei Monate in Norderhavn
+- Neele Jepsen (46), Pensionswirtin — renoviert im Winter, macht die Bücher und arbeitet zwei Monate in Norderhavn
 
 ## Verbunden mit
-- [[Bakendorp]] · [[Norderhavn]]
+- [[Norderhavn]]
 
 ## Fundstellen
-- [[Inselbuch_Bakenoog#VI · Menschen]]
+- [[Inselbuch_Bakenoog#Tourismus]]

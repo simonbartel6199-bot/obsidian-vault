@@ -30,3 +30,4 @@ Baujahr: spätes 19. Jahrhundert, im selben Zug wie Bahnbau und Ausbau Norderhav
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-01 · Leuchtturm Bakenplate · A]]
+- [[Inselbuch_Bakenoog#Die Bakenplate]]

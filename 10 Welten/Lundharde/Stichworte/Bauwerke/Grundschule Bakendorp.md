@@ -23,7 +23,8 @@ Baujahr: um 1900 · Stil: Backstein mit Reetdach, wie die Wohnhäuser des Dorfs 
 - Zwei kombinierte Klassen — Jahrgang 1 und 2 zusammen, 3 und 4 zusammen —, rund dreißig Kinder
 
 ## Verbunden mit
-- [[Bakendorp]] · [[Tilda Mortensen]]
+- [[Bakendorp]] · [[Tilda Mortensen]] · [[Deichweg]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-28 · Grundschule Bakendorp · C]]
+- [[Inselbuch_Bakenoog#Das Dorf]]
