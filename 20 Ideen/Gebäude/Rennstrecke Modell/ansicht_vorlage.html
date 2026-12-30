@@ -154,11 +154,17 @@ function bild(t){const dt=Math.min(.5,(t-letzt)/1000);letzt=t;mittel+=(Math.min(
  const strahler=ren?ren.autos:da;for(const a of strahler){if(a.m.kegel)a.m.kegel.visible=umfeld.dunkel&&art!=='fahrt';if(a.m.glut){const br=a.va!=null&&dt>0?(a.va-a.v)/dt:0;a.glut=Math.max(0,Math.min(1,(a.glut||0)+(br>9?dt*3:-dt*1.6)));a.va=a.v;a.m.glut.visible=a.glut>.35}}
  if(ren){ren.lauf(dt);rangliste(dt);if(kamera==='Regie')regie.lauf(C,dt,ren.autos,ren,O1);else{KAM[kamera](C,folgt||(kamera==='Mauer'?st.z=ren.anMauer(st.z):ren.rang[0]),st,dt,O1);C.updateProjectionMatrix()}}
  else if(art==='fahrt')mitfahrt(dt);else if(art==='schau')schauBild(dt);else O.update();
- C.updateMatrixWorld();umfeld.lauf(dt,ren?serie==='Langstrecke'?folgt||regie.z||ren.rang[0]:null:da[0],C);if(ton)ton.lauf(Math.min(dt,.1),C,strahler,{rennen:!!ren,ich:art==='fahrt'?da[0]:null,gas:fahrt?fahrt.gas:null});wand.lauf(R,S,C,dt,strahler,ren,O1);R.render(S,C)}
+ C.updateMatrixWorld();umfeld.lauf(dt,ren?serie==='Langstrecke'?folgt||regie.z||ren.rang[0]:null:da[0],C);if(ton)ton.lauf(Math.min(dt,.1),C,strahler,{frei:art==='frei',rennen:!!ren,ich:art==='fahrt'?da[0]:null,gas:fahrt?fahrt.gas:null});wand.lauf(R,S,C,dt,strahler,ren,O1);R.render(S,C)}
 // Ton beginnt erst nach einem Tipp, so verlangen es die Browser
-function tonSchalten(){try{if(!ton){if(navigator.audioSession)navigator.audioSession.type='playback';ton=new Ton(F.wagen,new (window.AudioContext||window.webkitAudioContext)())}tonan=!tonan;if(tonan)ton.x.resume();ton.schalte(tonan)}catch(e){console.error(e);txt.textContent='Der Ton lässt sich in diesem Browser nicht starten.'}
- $('to').textContent=tonan?'Ton: an':'Ton: aus';$('to').setAttribute('aria-pressed',tonan)}
-document.addEventListener('visibilitychange',()=>{if(ton&&tonan)document.hidden?ton.x.suspend():ton.x.resume()});
+let spur=null;const tonLaeuft=()=>ton&&ton.x.state==='running';
+function tonZeigen(){$('to').textContent=!tonan?'Ton: aus':tonLaeuft()?'Ton: an':'Ton: antippen';$('to').setAttribute('aria-pressed',tonan)}
+// Beides muss im selben Tipp starten: erst die stille Spur, dann der berechnete Ton
+function tonWecken(){spur.play().catch(e=>console.warn('Stille Spur: '+e.message));return ton.x.resume().catch(e=>console.warn('Ton: '+e.message))}
+function tonSchalten(){try{if(!ton){spur=stilleSpur();try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}ton=new Ton(F.wagen,new (window.AudioContext||window.webkitAudioContext)());ton.x.onstatechange=tonZeigen}
+ // Hat das Gerät den Ton angehalten, weckt ein Tipp ihn wieder, statt ihn auszuschalten
+ if(tonan&&!tonLaeuft()){tonWecken();return}
+ tonan=!tonan;if(tonan)tonWecken();else spur.pause();ton.schalte(tonan)}catch(e){console.error(e);txt.textContent='Der Ton lässt sich in diesem Browser nicht starten.'}tonZeigen()}
+document.addEventListener('visibilitychange',()=>{if(!ton||!tonan)return;if(document.hidden){spur.pause();ton.x.suspend()}else tonWecken()});
 const roh=Uint8Array.from(atob(glb),c=>c.charCodeAt(0));
 new THREE.GLTFLoader().parse(roh.buffer,'',g=>{
  S.add(g.scene);

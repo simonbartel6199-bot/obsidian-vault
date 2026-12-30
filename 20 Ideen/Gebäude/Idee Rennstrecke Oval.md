@@ -267,7 +267,7 @@ Der Ford GT41 fährt mit den elf anderen Wagen in einem gemeinsamen Rennen auf d
 - **Noch nicht dabei:** Boxenstopps, Unfälle, Gelbphasen.
 
 ## Motorklang
-Der Klang ist berechnet, nicht aufgenommen: Auspuffstöße in der Zündfolge des Motors, dazu Drehzahl nach Tempo und Gang, Last, Schaltpausen, Turbolader, Getriebe, Entfernung und Dopplereffekt. Zündfolgen, Klangfarbe und alle mit ≈ markierten Werte sind geschätzt *(Entwurf)*.
+Der Klang ist berechnet, nicht aufgenommen: Auspuffstöße in der Zündfolge des Motors, dazu Drehzahl nach Tempo und Gang, Last, Schaltpausen, Turbolader, Getriebe, Entfernung und Dopplereffekt. Zündfolgen, Klangfarbe und alle mit ≈ markierten Werte sind geschätzt *(Entwurf)*. Aus der Übersicht hört man die Wagen wie durch ein Richtmikrofon. Auf iPhone und iPad läuft eine stille Tonspur mit, damit der Klang auch bei stummgeschaltetem Gerät zu hören sein soll.
 
 | Wagen | Motor | Höchstdrehzahl | Quelle |
 |---|---|---|---|

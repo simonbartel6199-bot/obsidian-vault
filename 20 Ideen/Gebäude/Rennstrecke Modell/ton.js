@@ -18,9 +18,15 @@ const MOTOREN={
  'Ford Mustang GT3':{max:8000,zuend:reihe(8),bank:KREUZ,breit:38,turbo:0,ton:[[125,8,1.0],[400,6,1.3],[1500,4,1.2]],hart:2.8,hell:5000,getriebe:.6,laut:1.12,knall:.8},
  'Audi R8 LMS GT3':{max:8500,zuend:[0,90,144,234,288,378,432,522,576,666],bank:wechsel(10),breit:35,turbo:0,ton:[[280,5,1.2],[1100,7,1.6],[2700,6,1.4]],hart:2.2,hell:7600,getriebe:.8,laut:1.05,knall:.5},
  'Aston Martin Vantage GT3':{max:7200,zuend:reihe(8),bank:KREUZ,breit:65,turbo:.4,ton:[[135,8,1.0],[380,6,1.3],[1350,3,1.2]],hart:2.3,hell:4100,getriebe:.6,laut:1,knall:.8}};
+// iPhone und iPad: Berechneter Ton schweigt bei stummgeschaltetem Gerät, ein laufendes Audio-Element hebt das auf.
+// navigator.audioSession allein reicht nicht, in eingebetteten Seiten ohne Mikrofonrecht wirkt es nicht.
+function stilleSpur(){const n=16000,b=new DataView(new ArrayBuffer(44+n*2)),w=(o,t)=>[...t].forEach((c,i)=>b.setUint8(o+i,c.charCodeAt(0)));w(0,'RIFF');b.setUint32(4,36+n*2,true);w(8,'WAVEfmt ');b.setUint32(16,16,true);b.setUint16(20,1,true);b.setUint16(22,1,true);b.setUint32(24,8000,true);b.setUint32(28,16000,true);b.setUint16(32,2,true);b.setUint16(34,16,true);w(36,'data');b.setUint32(40,n*2,true);for(let i=0;i<n;i++)b.setInt16(44+i*2,i%2,true);
+ let s='';for(const v of new Uint8Array(b.buffer))s+=String.fromCharCode(v);const a=document.createElement('audio');a.src='data:audio/wav;base64,'+btoa(s);a.loop=true;a.preload='auto';a.setAttribute('playsinline','');a.setAttribute('x-webkit-airplay','deny');return a}
 class Ton{
  constructor(daten,ctx){this.F=daten;this.x=ctx;this.an=false;this.stimmen=new Map();this.puffer={};
-  const x=ctx,k=this.aus=x.createGain();k.gain.value=0;const c=x.createDynamicsCompressor();c.threshold.value=-14;c.ratio.value=6;c.attack.value=.004;c.release.value=.18;k.connect(c);const e=x.createGain();e.gain.value=.52;c.connect(e);e.connect(x.destination);
+  const x=ctx,k=this.aus=x.createGain();k.gain.value=0;const c=x.createDynamicsCompressor();c.threshold.value=-14;c.ratio.value=6;c.attack.value=.004;c.release.value=.18;k.connect(c);const e=x.createGain();e.gain.value=1.25;c.connect(e);
+  // Begrenzer: hebt leise Szenen an, ohne dass laute übersteuern
+  const l=x.createDynamicsCompressor(),z=x.createGain();l.threshold.value=-9;l.knee.value=4;l.ratio.value=20;l.attack.value=.002;l.release.value=.12;z.gain.value=.8;e.connect(l);l.connect(z);z.connect(x.destination);
   // Rauschen als Grundstoff für Ansaugen, Wind und Publikum
   const n=x.sampleRate*3,b=this.rauschen=x.createBuffer(1,n,x.sampleRate),d=b.getChannelData(0);let q=0;for(let i=0;i<n;i++){const w=Math.random()*2-1;q=.97*q+.03*w;d[i]=w*.35+q*2.2}
   const band=(f,g)=>{const s=this.schleife(b),p=x.createBiquadFilter(),h=x.createGain();p.type='bandpass';p.frequency.value=f;p.Q.value=g;h.gain.value=0;s.connect(p);p.connect(h);h.connect(k);s.start(0,Math.random()*2);return{p,h}};
@@ -57,7 +63,8 @@ class Ton{
   S(s.fern.frequency,o.innen?6500:Math.max(700,15000/(1+o.d/75)));S(s.laut.gain,M.laut*o.nah,.05);S(s.pan,o.pan,.05)}
  // Alle Wagen im Umkreis; die fünf lautesten bekommen eine Stimme
  lauf(dt,C,autos,lage={}){if(!this.an||this.x.state!=='running'||!(dt>0))return;const re=new THREE.Vector3(1,0,0).applyQuaternion(C.quaternion),sprung=!this.ohr||this.ohr.distanceTo(C.position)>Math.max(12,140*dt);this.ohr=(this.ohr||new THREE.Vector3()).copy(C.position);
-  const L=autos.filter(a=>a.pos&&MOTOREN[a.motor]).map(a=>[a.pos.distanceTo(C.position),a]).sort((p,q)=>p[0]-q[0]).filter(q=>q[0]<620).slice(0,5),da=new Set(L.map(q=>q[1]));
+  // Aus der Übersicht hört man wie durch ein Richtmikrofon, sonst wäre dort alles still
+  const nah=lage.frei?d=>d<40?d:40+(d-40)*.05:d=>d,L=autos.filter(a=>a.pos&&MOTOREN[a.motor]).map(a=>[nah(a.pos.distanceTo(C.position)),a]).sort((p,q)=>p[0]-q[0]).filter(q=>q[0]<620).slice(0,5),da=new Set(L.map(q=>q[1]));
   for(const [a,s] of this.stimmen)if(!da.has(a)||s.name!==a.motor){this.weg(s);this.stimmen.delete(a)}
   for(const [d,a] of L){let s=this.stimmen.get(a);if(!s){s=this.stimme(a.motor);s.v=a.v;this.stimmen.set(a,s)}const F=this.F[a.motor],b=Math.max(-30,Math.min(30,(a.v-s.v)/dt));s.v=a.v;s.b=(s.b??0)+(b-(s.b??0))*Math.min(1,dt*9);
    // Gas aus der Fahrphysik: Leistung für Beschleunigung und Luftwiderstand, gemessen an der Motorleistung
@@ -65,6 +72,6 @@ class Ton{
    let vr=sprung||s.d==null?0:(s.d-d)/dt;s.d=d;s.vr=(s.vr||0)+(Math.max(-110,Math.min(110,vr))-(s.vr||0))*(sprung?1:Math.min(1,dt*14));
    const p=a.pos.clone().sub(C.position).normalize();this.setze(s,{dt,v:a.v,F,vmax:a.vmax||90,gas,innen,d,dop:343/(343-Math.min(200,s.vr)),nah:innen?.80:Math.min(1,Math.pow(11/(11+d),.95)*1.25),pan:innen?0:Math.max(-.85,Math.min(.85,p.dot(re)))})}
   const t=this.x.currentTime,vorn=L[0]&&L[0][0]<2.6?L[0][1].v:0;this.phase+=dt;this.wind.p.frequency.setTargetAtTime(300+vorn*9,t,.2);this.wind.h.gain.setTargetAtTime(vorn?vorn*vorn*2.2e-5:.012,t,.2);
-  const e=Math.hypot(Math.max(0,Math.abs(C.position.x)-300),C.position.y-14,C.position.z-300);this.volk.h.gain.setTargetAtTime((lage.rennen?.16:.07)/(1+e/60)*(1+.35*Math.sin(this.phase*.7)*Math.sin(this.phase*.23)),t,.3)}
+  const e=Math.hypot(Math.max(0,Math.abs(C.position.x)-300),C.position.y-14,C.position.z-300);this.volk.h.gain.setTargetAtTime((lage.rennen?.16:.07)/(1+(lage.frei?Math.min(e,120):e)/60)*(1+.35*Math.sin(this.phase*.7)*Math.sin(this.phase*.23)),t,.3)}
  schalte(an){this.an=an;const t=this.x.currentTime;this.aus.gain.cancelScheduledValues(t);this.aus.gain.setTargetAtTime(an?1:0,t,.08);if(!an){for(const s of this.stimmen.values())this.weg(s);this.stimmen.clear()}}
 }
