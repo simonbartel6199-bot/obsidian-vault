@@ -6,6 +6,7 @@ aliases: ["K-40", "Campingplatz am See"]
 liegt_in: "[[Lundharde]]"
 nummer: K-40
 stufe: "—"
+adresse: "Landzungenweg 1, Wohnhaus Landzungenweg 3"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -14,7 +15,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Campingplatz am See
+Adresse: Landzungenweg 1, Wohnhaus Landzungenweg 3
 
 ## Stichworte
 - Eigenes Campingbuch: [[Campingbuch_der_Lundharde|Campingbuch der Lundharde]]
