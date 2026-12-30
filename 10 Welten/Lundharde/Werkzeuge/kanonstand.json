@@ -229,6 +229,7 @@
 "K-13": {
 "art": "bauwerk",
 "f": {
+"adresse": "Prinzenstraße 28",
 "baujahre": "Baujahr: 1687, mit dem Ort selbst",
 "baustil": "Stil: niederländisches Kaufmannshaus",
 "dach": [
@@ -237,6 +238,9 @@
 ],
 "gf_bis": "3009",
 "gf_von": "2982",
+"hat_adresse": [
+"Prinzenstraße 28"
+],
 "liegt_in": [
 "Frederikskoog"
 ],
@@ -251,12 +255,16 @@
 "K-14": {
 "art": "bauwerk",
 "f": {
+"adresse": "Marktplatz 1",
 "baujahre": "Baujahr: 17. Jahrhundert, solange Frederikskoog Zollfreiheit hatte",
 "baustil": "Stil: Backstein-Kaufmannsbau",
 "dach": "Treppengiebel",
 "geschosse": "2",
 "gf_bis": "3034",
 "gf_von": "3010",
+"hat_adresse": [
+"Marktplatz 1"
+],
 "liegt_in": [
 "Frederikskoog"
 ],
@@ -274,11 +282,15 @@
 "K-15": {
 "art": "bauwerk",
 "f": {
+"adresse": "Marktplatz 13",
 "baujahre": "Baujahr: Ende 19. Jahrhundert (Neugotik)",
 "baustil": "Stil: schlichte Backsteingotik",
 "dach": "Satteldach",
 "gf_bis": "3058",
 "gf_von": "3035",
+"hat_adresse": [
+"Marktplatz 13"
+],
 "liegt_in": [
 "Frederikskoog"
 ],
@@ -293,10 +305,14 @@
 "K-16": {
 "art": "bauwerk",
 "f": {
+"adresse": "Westersielzug 49",
 "baujahre": "Baujahr: um 1900",
 "baustil": "Stil: Backstein-Bahnhofsgebäude",
 "gf_bis": "3080",
 "gf_von": "3059",
+"hat_adresse": [
+"Westersielzug 49"
+],
 "liegt_in": [
 "Frederikskoog"
 ],
@@ -311,11 +327,15 @@
 "K-17": {
 "art": "bauwerk",
 "f": {
+"adresse": "Ostergracht 181",
 "baujahre": "Baujahr: 20. Jahrhundert",
 "baustil": "Stil: Zweckbau",
 "dach": "Satteldach",
 "gf_bis": "3110",
 "gf_von": "3081",
+"hat_adresse": [
+"Ostergracht 181"
+],
 "liegt_in": [
 "Frederikskoog"
 ],
@@ -613,10 +633,14 @@
 "K-32": {
 "art": "bauwerk",
 "f": {
+"adresse": "Prinzenstraße 49",
 "baujahre": "Baujahr: Giebelhaus holländischer Prägung, Umbau zum Pflegeheim",
 "baustil": "Standort: Frederikskoog, Innendorf, Prinzenstraße",
 "gf_bis": "3241",
 "gf_von": "3234",
+"hat_adresse": [
+"Prinzenstraße 49"
+],
 "liegt_in": [
 "Frederikskoog"
 ],
@@ -629,11 +653,15 @@
 "K-33": {
 "art": "bauwerk",
 "f": {
+"adresse": "Marktplatz 20",
 "baujahre": "Baujahr: 18. Jahrhundert als Kaufmannshaus",
 "baustil": "Stil: Treppengiebel, holländische Moppen, Sandsteingiebel",
 "dach": "Treppengiebel",
 "gf_bis": "3256",
 "gf_von": "3242",
+"hat_adresse": [
+"Marktplatz 20"
+],
 "liegt_in": [
 "Frederikskoog"
 ],
@@ -648,11 +676,15 @@
 "K-34": {
 "art": "bauwerk",
 "f": {
+"adresse": "Freiheitsstraße 2",
 "baujahre": "Baujahr: 19. Jahrhundert",
 "baustil": "Stil: Treppengiebel, holländische Moppen",
 "dach": "Treppengiebel",
 "gf_bis": "3265",
 "gf_von": "3257",
+"hat_adresse": [
+"Freiheitsstraße 2"
+],
 "liegt_in": [
 "Frederikskoog"
 ],
@@ -667,11 +699,15 @@
 "K-35": {
 "art": "bauwerk",
 "f": {
+"adresse": "Freiheitsstraße 6",
 "baujahre": "Baujahr: frühes 20. Jahrhundert",
 "baustil": "Stil: Treppengiebel, holländische Moppen, Sandsteingiebel",
 "dach": "Treppengiebel",
 "gf_bis": "3282",
 "gf_von": "3266",
+"hat_adresse": [
+"Freiheitsstraße 6"
+],
 "liegt_in": [
 "Frederikskoog"
 ],
@@ -789,9 +825,14 @@
 "K-42": {
 "art": "bauwerk",
 "f": {
-"baujahre": "Standort: nordwestlich des Ortsrasters am Seeufer, am Ende der Fährlinie",
+"adresse": "Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)",
+"baujahre": "Standort: östlich des Ortsrasters an der Lehne, am Ende der Fährlinie",
+"baustil": "Adresse: Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)",
 "gf_bis": "3344",
 "gf_von": "3334",
+"hat_adresse": [
+"Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)"
+],
 "liegt_in": [
 "Frederikskoog"
 ],
@@ -803,9 +844,14 @@
 "K-43": {
 "art": "bauwerk",
 "f": {
+"adresse": "Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)",
 "baujahre": "Standort: an der Lehne, nordöstlich von Frederikskoog",
+"baustil": "Adresse: Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)",
 "gf_bis": "3352",
 "gf_von": "3345",
+"hat_adresse": [
+"Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)"
+],
 "liegt_in": [
 "Frederikskoog"
 ],
@@ -850,9 +896,14 @@
 "K-46": {
 "art": "bauwerk",
 "f": {
+"adresse": "Westergracht 245",
 "baujahre": "Standort: im historischen Grachtenraster von Frederikskoog",
+"baustil": "Adresse: Westergracht 245",
 "gf_bis": "3376",
 "gf_von": "3369",
+"hat_adresse": [
+"Westergracht 245"
+],
 "liegt_in": [
 "Frederikskoog"
 ],
@@ -1280,6 +1331,66 @@
 "art": "adresse",
 "f": {},
 "name": "Bahnhofsgasse 1, Promenade 4 und 36"
+},
+"LU-A-00093": {
+"art": "adresse",
+"f": {},
+"name": "Prinzenstraße 28"
+},
+"LU-A-00094": {
+"art": "adresse",
+"f": {},
+"name": "Marktplatz 1"
+},
+"LU-A-00095": {
+"art": "adresse",
+"f": {},
+"name": "Marktplatz 13"
+},
+"LU-A-00096": {
+"art": "adresse",
+"f": {},
+"name": "Prinzenstraße 49"
+},
+"LU-A-00097": {
+"art": "adresse",
+"f": {},
+"name": "Marktplatz 20"
+},
+"LU-A-00098": {
+"art": "adresse",
+"f": {},
+"name": "Freiheitsstraße 2"
+},
+"LU-A-00099": {
+"art": "adresse",
+"f": {},
+"name": "Freiheitsstraße 6"
+},
+"LU-A-00100": {
+"art": "adresse",
+"f": {},
+"name": "Westersielzug 49"
+},
+"LU-A-00101": {
+"art": "adresse",
+"f": {},
+"name": "Ostergracht 181"
+},
+"LU-A-00102": {
+"art": "adresse",
+"f": {},
+"name": "Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)"
+},
+"LU-A-00103": {
+"art": "adresse",
+"f": {},
+"name": "Westergracht 245"
+},
+"LU-A-00104": {
+"art": "adresse",
+"f": {},
+"name": "Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)"
 },
 "LU-F-00001": {
 "art": "fest",

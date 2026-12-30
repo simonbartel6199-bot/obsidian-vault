@@ -6,6 +6,35 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `98065df6` Gesamtkarte der Lundharde: Frederikskoog 1:1 mit Hausnummern, Registern und Haltestellen (#5)
+
+**Orte und Bauwerke** (24)
+
+- Alte Waage (Frederikskoog): adresse – → Marktplatz 1; Adresse – → Marktplatz 1
+- **neu:** Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude) (adresse)
+- Bahnhof Frederikskoog: adresse – → Westersielzug 49; Adresse – → Westersielzug 49
+- Feuerwache Frederikskoog: adresse – → Ostergracht 181; Adresse – → Ostergracht 181
+- **neu:** Freiheitsstraße 2 (adresse)
+- **neu:** Freiheitsstraße 6 (adresse)
+- Gemeinschaftsschule Frederikskoog: adresse – → Freiheitsstraße 6; Adresse – → Freiheitsstraße 6
+- Grundschule Frederikskoog: adresse – → Freiheitsstraße 2; Adresse – → Freiheitsstraße 2
+- Kirche Frederikskoog: adresse – → Marktplatz 13; Adresse – → Marktplatz 13
+- Kleiner Hafen (Frederikskoog): adresse – → Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro); Baustil – → Adresse: Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro); Adresse – → Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)
+- **neu:** Marktplatz 1 (adresse)
+- **neu:** Marktplatz 13 (adresse)
+- **neu:** Marktplatz 20 (adresse)
+- Mennonitenhaus (Frederikskoog): adresse – → Prinzenstraße 28; Adresse – → Prinzenstraße 28
+- **neu:** Ostergracht 181 (adresse)
+- **neu:** Prinzenstraße 28 (adresse)
+- **neu:** Prinzenstraße 49 (adresse)
+- Rathaus Frederikskoog: adresse – → Marktplatz 20; Adresse – → Marktplatz 20
+- Seniorenheim Koogblick (Frederikskoog): adresse – → Prinzenstraße 49; Adresse – → Prinzenstraße 49
+- **neu:** Westergracht 245 (adresse)
+- **neu:** Westersielzug 49 (adresse)
+- Wohnung Lindqvist (Frederikskoog): adresse – → Westergracht 245; Baustil – → Adresse: Westergracht 245; Adresse – → Westergracht 245
+- Yachthafen Frederikskoog: adresse – → Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude); Baujahre Standort: nordwestlich des Ortsrasters am Seeufer, am Ende der Fährlinie → Standort: östlich des Ortsrasters an der Lehne, am Ende der Fährlinie; Baustil – → Adresse: Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude); Adresse – → Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)
+- **neu:** Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro) (adresse)
+
 ## 2026-12-30 · `a18b364c` Gesamtkarte der Lundharde: Nesborg 1:1 mit Hausnummern, Registern und Stadtbus (#4)
 
 **Orte und Bauwerke** (30)
