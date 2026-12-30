@@ -48,7 +48,9 @@ BAUTEN = [
     ("Sanitärhaus Ost", 12, -84, 14, 7, 3.5),
     ("Sanitärhaus West", -212, -146, 7, 14, 3.5),
     ("Anzeigeturm", 172, -186, 3.2, 3.2, 32.0),
+    ("Videowand", 0, -46, 61.0, 4.0, 9.0),   # Mitte auf der verlängerten Start-Ziel-Linie (x = 0); Höhe = Unterkante
 ]
+VIDEOWAND_BILD = 24.4         # Höhe der Bildfläche
 GARAGEN_TORE = 20              # je Längsseite, also 40 Plätze je Halle
 TRUCKS = 40                    # Stellplätze der Transporter nördlich der Garagen
 # Fahrerlager der Rahmenserien: Reihen aus Transporter mit Zelt (erstes x, y der Mitte, Anzahl)
@@ -302,6 +304,16 @@ def stellflaechen():
     for i in range(n): zelt("Hospitality-Zelte", WEISS, x + 24 * i - 10, x + 24 * i + 10, y - 7.5, y + 7.5, 3.6, 2.6, GLAS)
 
 
+def bild_oval(name, cx, y, mitte, k):
+    """Standbild auf der Videowand: das Oval mit dem Infield-Kurs."""
+    def zug(p, dicke, farbe, y):
+        li, re = raender(p, dicke)
+        f = lambda q: (cx + q[0] * k, y, mitte + q[1] * k * .82)
+        band(name, farbe, [f(q) for q in li], [f(q) for q in re])
+    zug([oval(s)[:2] for s in linie(0, OVAL_LAENGE, 12)], 26, WEISS, y)
+    zug(INF[::4], 16, ROT, y - .05)
+
+
 def boxenanlage():
     s0 = box_start(); s1 = s0 + BOX_PLAETZE * PLATZ_S; W = linie(s0, s1)
     d1 = mauer_d(); d0 = d1 - STAND_TIEFE; d2 = d1 + BOXENMAUER_DICKE; d3 = d2 + CREW_STREIFEN
@@ -359,6 +371,16 @@ def boxenanlage():
             quader(name, BETON, x0, x1, y0, y1, 0, .08)
             for a in ((cx - 4, cx - 2.8, cy - 5, cy + 5), (cx + 2.8, cx + 4, cy - 5, cy + 5), (cx - 2.8, cx + 2.8, cy - .6, cy + .6)):
                 quader(name, ROT, *a, .08, .12)
+        elif name == "Videowand":
+            ob = hoch + VIDEOWAND_BILD
+            for i in range(6):
+                px = x0 + 3 + i * (l - 6) / 5
+                quader(name, BLECH, px - .6, px + .6, y0 + .6, y0 + 1.8, 0, hoch); quader(name, BLECH, px - .4, px + .4, y1 - .8, y1, 0, ob - 3)
+            quader(name, DUNKEL, x0, x1, y0 + .3, y0 + 2.4, hoch, ob)
+            quader(name + " Rahmen", WEISS, x0 - .8, x1 + .8, y0 + .1, y0 + 2.6, hoch - 1.2, hoch)
+            quader(name + " Rahmen", ROT, x0 - .8, x1 + .8, y0 + .1, y0 + 2.6, ob, ob + 1.6)
+            quader(name + " Bild", (.10, .22, .40), x0 + .6, x1 - .6, y0 + .2, y0 + .3, hoch + .5, ob - .5)
+            bild_oval(name + " Bild", cx, y0 + .12, hoch + VIDEOWAND_BILD / 2, 46 / (max(q[0] for q in _halb) * 2))
         elif name == "Anzeigeturm":
             quader(name, DUNKEL, x0, x1, y0, y1, 0, hoch)
             quader(name, ROT, x0 - .3, x1 + .3, y0 - .3, y1 + .3, hoch, hoch + 1.6)
@@ -432,8 +454,8 @@ def baue():
         def q(s, k): return quer(s, innen(s) * k, (1 - k) / 2 * aussen_hoehe(s) + .05)
         band("Randlinie Oval", (.95, .95, .95) if d < 0 else (1, .82, .1), [q(s, d) for s in S], [q(s, d - .02) for s in S])
     for s in (0,):
-        band("Ziellinie", (1, 1, 1), [quer(s, innen(s), .06), quer(s + 1.2, innen(s), .06)],
-             [quer(s, aus(s), aussen_hoehe(s) + .06), quer(s + 1.2, aus(s), aussen_hoehe(s) + .06)])
+        band("Ziellinie", (1, 1, 1), [quer(s - .6, innen(s), .06), quer(s + .6, innen(s), .06)],
+             [quer(s - .6, aus(s), aussen_hoehe(s) + .06), quer(s + .6, aus(s), aussen_hoehe(s) + .06)])
 
 
 def box_start():
@@ -537,7 +559,7 @@ def bauten_svg(f):
     x, y, n = HOSPITALITY_ZELTE
     o += [f'<path d="M{x + 24 * i - 10} {-y - 7.5}h20v15h-20z" fill="#e2a93b"/>' for i in range(n)]
     for name, cx, cy, l, b, _ in BAUTEN:
-        farbe = "#c8372d" if name in ("Victory Lane", "Anzeigeturm") else "#f3f1ea" if name.startswith("Hub") else "#3c5a78"
+        farbe = "#c8372d" if name in ("Victory Lane", "Anzeigeturm", "Videowand") else "#f3f1ea" if name.startswith("Hub") else "#3c5a78"
         o.append(f'<rect x="{cx - l / 2:.1f}" y="{-cy - b / 2:.1f}" width="{l}" height="{b}" fill="{farbe}"/>')
     return o
 
@@ -553,6 +575,7 @@ def boxenplan():
         o.append(f'<text x="{x:.1f}" y="{-y:.1f}" font-size="{g}" fill="{farbe}" {mehr}>{t}</text>')
     for i, (name, cx, cy, l, b, _) in enumerate(BAUTEN, 1):
         if name == "Anzeigeturm": text(cx + 7, cy - 2.5, str(i), 8, mehr='text-anchor="middle" font-weight="700"')
+        elif name == "Videowand": text(cx - l / 2 - 8, cy - 3, str(i), 8, mehr='text-anchor="middle" font-weight="700"')
         elif name.startswith("Sanit"): text(cx, cy - 2, str(i), 5.5, "#fff", 'text-anchor="middle" font-weight="700"')
         else: text(cx, cy - 3, str(i), 9, "#1d2126" if name.startswith("Hub") else "#fff", 'text-anchor="middle" font-weight="700"')
     text(-210 + TRUCKS * 2.2, -82, "Transporter", 7)
@@ -564,6 +587,7 @@ def boxenplan():
         a, b, _ = quer(-150, d)
         o.append(f'<text transform="translate({a:.1f} {-b:.1f}) rotate({g:.1f})" font-size="7" fill="{farbe}" text-anchor="middle">{t}</text>')
     a = quer(0, -20); text(0, a[1], "Start/Ziel", 7)
+    o.append(f'<path d="M0 {-quer(0, innen(0) + APRON)[1]:.1f}V46" stroke="#c8372d" stroke-width=".7" stroke-dasharray="4 3" fill="none"/>')
     o.append(f'<rect x="-345" y="272" width="570" height="42" fill="#fff"/>')
     for i, b in enumerate(BAUTEN):
         text(-337 + (i % 5) * 113, -(283 + i // 5 * 12), f"<tspan font-weight='700'>{i + 1}</tspan> {b[0]}", 7, mehr="")
@@ -611,6 +635,8 @@ def messen():
     punkt = lambda p, w: spalt((p[0], p[0], p[1], p[1]), w)
     kurs = min(punkt(p, w) for p in inf for w in u + [(HOF_WEST, HOF_OST, -150, HOF_NORD), HOF_ZUSATZ]) - INFIELD_BREITE / 2
     crew = min(punkt(p, w) for p in t["Crew-Streifen"][::2] for w in u)
+    vw = t["Videowand"]; zl = t["Ziellinie"]; sf = min(q[0] for q in zl), max(q[0] for q in zl)
+    vx = (min(q[0] for q in vw) + max(q[0] for q in vw)) / 2
     lager = min(math.dist(p[:2], q[:2]) for p in t["Rahmenserien"][::3] + t["Anzeigeturm"] for q in t["Boxengasse"][::2])
     return {
         "Oval, Mittellinie (m)": L, "Oval, Mittellinie (Meilen)": L / MEILE,
@@ -626,6 +652,7 @@ def messen():
         "Standplätze, Länge der Reihe (m)": laenge(t["Standplaetze"][::2]),
         "Freiraum zwischen Bauten (m)": bau, "Freiraum Bauten zum Infield-Kurs (m)": kurs, "Freiraum Bauten zum Crew-Streifen (m)": crew,
         "Freiraum Rahmenserien/Turm zur Boxengasse (m)": lager,
+        "Videowand, Mitte neben der Start-Ziel-Achse (m)": vx - sum(sf) / 2,
     }
 
 
@@ -643,6 +670,7 @@ def pruefen():
         ("Bauten stehen zu dicht", m["Freiraum zwischen Bauten (m)"] >= 8),
         ("Bauten oder Hof liegen zu dicht am Infield-Kurs", m["Freiraum Bauten zum Infield-Kurs (m)"] >= 10),
         ("Rahmenserien oder Turm stehen zu dicht an der Boxengasse", m["Freiraum Rahmenserien/Turm zur Boxengasse (m)"] >= 6),
+        ("Videowand steht nicht mittig auf Start/Ziel", abs(m["Videowand, Mitte neben der Start-Ziel-Achse (m)"]) < .01),
         ("Bauten stehen zu dicht am Crew-Streifen", m["Freiraum Bauten zum Crew-Streifen (m)"] >= 5),
         ("Schikane liegt zu dicht am Apron", m["Grünstreifen Schikane zum Apron (m)"] >= 10),
         ("Infield-Kurs liegt zu dicht an der Boxengasse", m["Freiraum Infield zur Boxengasse (m)"] >= 10)) if not ok]

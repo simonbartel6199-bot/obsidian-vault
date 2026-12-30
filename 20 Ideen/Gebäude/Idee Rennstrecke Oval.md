@@ -22,8 +22,10 @@ tags: [idee]
 
 „Den Anzeigeturm machen wir an die boxenausfahrt, dann brauchen wir noch Hospitality und so im Boxen Gelände. Dazu natürlich auch Stellfläche und Platz für Zelte für Rahmenserien“ (Simon, 30.12.2026)
 
+„Zentral, sodass die Mittellinie der Videowand genau parallel zur Start-Ziellinie ist, hinter die Boxen, zwischen Boxen und infield“ (Simon, 30.12.2026)
+
 ## Stand
-Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
+Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
 ![[Lageplan.svg]]
 
@@ -77,6 +79,9 @@ Wie auf amerikanischen Ovalen ist die Boxengasse offen und hat keine Boxengebäu
 | 11 | Hubschrauberlandeplatz | 26 × 26 m | | beim Care Center |
 | 12, 13 | Sanitärhaus Ost und West | je 14 × 7 m | 3,5 m | West beim Fahrerlager der Rahmenserien |
 | 14 | Anzeigeturm | 3,2 × 3,2 m | 33,6 m | an der Boxenausfahrt, dunkel mit gelben Anzeigen |
+| 15 | Videowand | 61 × 4 m | Bild von 9 bis 33,4 m | Bild 61 × 24,4 m zur Zielgeraden, auf Stützen |
+
+**Lage der Videowand.** Ihre Mitte liegt genau auf der verlängerten Start-Ziel-Linie (im Boxenplan gestrichelt), das Bild steht im rechten Winkel dazu. Sie steht im Grünstreifen zwischen dem Hof hinter den Boxen und dem Infield-Kurs, zur Fahrbahn bleiben rund 12 m.
 
 ### Flächen
 | Fläche | Platz für | Lage |
@@ -136,6 +141,7 @@ Kein Kanon, nur zur Orientierung.
 - **Texas Motor Speedway:** Kurvenradius 750 Fuß, Breite 58 Fuß, 20° in T1/T2 und 5° auf den Geraden sind von dort übernommen. Gegengerade dort 1.330 Fuß (405 m). [Track Facts](https://www.texasmotorspeedway.com/media/track-facts)
 - **Texas, Boxenanlage:** zwei Garagen mit je 22.272 Quadratfuß (2.069 m²), daher die Größe von Garage A und B; 45 Standplätze für NASCAR, 35 für IndyCar; eigene Bauten für Medien, Reifen und Care Center (gleiche Quelle).
 - **Nashville Superspeedway:** Garage mit 60 Plätzen, Medienzentrum mit rund 7.500 Quadratfuß (697 m²), daher die Größe hier. [Facility Overview](https://www.nashvillesuperspeedway.com/documents/nashville-superspeedway-facility-overview---9-10-25.pdf)
+- **Videowand in Charlotte:** 200 × 80 Fuß (61 × 24,4 m), daher die Größe hier; dort steht sie an der Gegengeraden. [Yahoo Sports](https://sports.yahoo.com/blogs/nascar-from-the-marbles/charlotte-motor-speedway-install-worlds-largest-hd-tv--nascar.html)
 - **Ablauf an der Boxenmauer:** [Motorsport.com](https://www.motorsport.com/nascar-cup/news/how-do-nascar-pit-stops-work/10810575/)
 - **Charlotte Motor Speedway:** Vergleich für ein Oval mit 1,5 Meilen und Infield-Kurs. Dort 24° in den Kurven, der „Roval“ hat 2,28 Meilen und 17 Kurven. [Track Facts](https://charlottemotorspeedway.com/fans/track-facts)
 - **FIA, Anhang O:** mindestens 12 m Breite für neue Rundkurse. [Fassung 2025](https://www.fia.com/sites/default/files/appendix_o_2025_published_15.01.2025.pdf)
