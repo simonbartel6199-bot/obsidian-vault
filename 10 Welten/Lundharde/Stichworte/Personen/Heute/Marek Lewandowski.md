@@ -21,11 +21,12 @@ tags: [lundharde, stichwort, person, entwurf]
 39 Jahre · Kranführer · Norderhavn
 
 ## Stichworte
-- Seit elf Jahren da, Frau und zwei Kinder in einer der Zeilen, die Kinder gehen in Reetum zur Schule und sprechen besser Deutsch als er
-- Der Einzige aus seinem Wohnheimjahrgang, der geblieben ist
+- ist seit elf Jahren da und wohnt mit Frau und zwei Kindern in einer der Zeilen
+- Die Kinder sprechen besser Deutsch als er
+- Aus seinem Wohnheimjahrgang ist er als Einziger geblieben
 
 ## Verbunden mit
-- [[Norderhavn]] · [[Reetum]]
+- [[Norderhavn]]
 
 ## Fundstellen
-- [[Hafenbuch_Norderhavn#VI · Menschen]]
+- [[Hafenbuch_Norderhavn#7 · Menschen]]

@@ -5,11 +5,11 @@ id: LU-P-00661
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00661"]
 alter: 61
-viertel: ["[[Norderhavn]]"]
+viertel: []
 organisation: []
 rolle: "Zöllner"
 ort: ["[[Norderhavn]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Hafenbuch_Norderhavn"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,14 +18,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-61 Jahre · Zöllner · Norderhavn
+61 Jahre · Zöllner
 
 ## Stichworte
-- Der Dienstälteste, kurz vor der Pensionierung
+- ist der Dienstälteste, kurz vor der Pensionierung
 - Er hat gesehen, wie aus dem Umschlaghafen ein Kreuzfahrthafen wurde, und findet das nicht besser
 
 ## Verbunden mit
-- [[Norderhavn]]
+- 
 
 ## Fundstellen
-- [[Hafenbuch_Norderhavn#VI · Menschen]]
+- [[Hafenbuch_Norderhavn#Bundespolizei und Zoll]]

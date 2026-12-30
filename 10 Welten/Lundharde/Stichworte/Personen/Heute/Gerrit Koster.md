@@ -25,7 +25,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Gerrit Koster (47) aus Frederikskoog, Silomeister am Schüttgutliegeplatz, bleibt als Fachkraft im Zug — er hantiert beruflich mit genau den Stoffen, um die es hier geht
 
 ## Verbunden mit
-- [[Feuerwehr Frederikskoog]] · [[Frederikskoog]] · [[Silos und Schüttgutliegeplatz (Norderhavn)]]
+- [[Feuerwehr Frederikskoog]] · [[Frederikskoog]]
 
 ## Fundstellen
 - [[Buch_der_Kreiswehren#Harter Kern]]

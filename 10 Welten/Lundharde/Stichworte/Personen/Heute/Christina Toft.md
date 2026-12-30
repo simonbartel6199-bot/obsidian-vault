@@ -21,12 +21,12 @@ tags: [lundharde, stichwort, person, entwurf]
 44 Jahre · Lotsin · Norderhavn
 
 ## Stichworte
-- Eine von zwölf, die einzige Frau darunter
-- Bringt die großen Schiffe durch die Sundmündung herein
-- Ist aus Reetum hergezogen, weil die Wache jederzeit kommen kann und zwanzig Minuten Fahrt zwanzig Minuten zu viel sind
+- ist eine von zwölf und die einzige Frau darunter
+- Sie bringt die großen Schiffe durch die Sundmündung herein
+- Aus Reetum ist sie an den Lotsenweg 17 gezogen, weil die Wache jederzeit kommen kann
 
 ## Verbunden mit
-- [[Norderhavn]] · [[Reetum]]
+- [[Norderhavn]] · [[Reetum]] · [[Lotsenweg]]
 
 ## Fundstellen
-- [[Hafenbuch_Norderhavn#VI · Menschen]]
+- [[Hafenbuch_Norderhavn#7 · Menschen]]

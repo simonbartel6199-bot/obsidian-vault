@@ -8040,7 +8040,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Manfred Jessen.md",
    "geburtsjahr": 1972,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Geschäftsführer — leitet die private Reederei"
   },
   {
    "id": "LU-P-00821",
@@ -8500,7 +8501,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Sitz Norderhavn"
+   "rolle": "Bundespolizeioberrätin; Sitz Norderhavn"
   },
   {
    "id": "LU-P-00867",

@@ -5,11 +5,11 @@ id: LU-P-00597
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00597"]
 alter: 52
-viertel: ["[[Norderhavn]]"]
+viertel: []
 organisation: []
 rolle: "Werftleiter"
 ort: ["[[Norderhavn]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Hafenbuch_Norderhavn", "Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,15 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Werftleiter · Norderhavn
+52 Jahre · Werftleiter
 
 ## Stichworte
-- Reparatur und Wartung, kein Neubau — das sagt er jedem, der fragt, und meistens klingt es bitter
+- sagt jedem, der fragt, dass er repariert und wartet und nichts Neues baut
+- Meistens klingt es bitter
 - Reparatur und Wartung, kein Neubau — das sagt der Werftleiter Ralf Baumann (52) selbst so
 
 ## Verbunden mit
-- [[Norderhavn]] · [[Werft Norderhavn]]
+- [[Werft Norderhavn]]
 
 ## Fundstellen
-- [[Hafenbuch_Norderhavn#VI · Menschen]]
+- [[Hafenbuch_Norderhavn#Werft]]
 - [[Gebaeudefuehrer_der_Lundharde#K-21 · Werft Norderhavn · B]]

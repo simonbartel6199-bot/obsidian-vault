@@ -3,155 +3,248 @@ dokumentart: kanon
 ---
 # Hafenbuch Norderhavn
 
-**Norderhavn ist kein Ort, sondern der Hafen.** Der Name bezeichnet die Anlage, nicht eine Siedlung — es gibt keinen Ortskern, keine Kirche, kein Rathaus. Wer hier wohnt, wohnt auf einem Betriebsgelände.
+## 1 · Überblick
 
-Nach der Skalenentscheidung ein **Hauptbuch mit Kapiteln**, ohne ausgelagerte Bände.
+**Ein Hafen, auf dessen Betriebsgelände 2.500 Menschen wohnen und keiner eine Gemeinde hat.**
+
+**Zweck:** der Band über den Hafen. Anleger, Werft und Brücke stehen im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], Fähren und Schiffe im [[OEPNV_der_Lundharde|ÖPNV]], die Bundespolizei im [[Polizeibuch_der_Lundharde|Polizeibuch]], das Löschboot in der [[Fahrzeugverteilung_der_Lundharde|Fahrzeugverteilung]], die Betriebe in der [[Wirtschaft_der_Lundharde|Wirtschaft]].
 
 Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Norderhavn.svg|Gesamtkarte, Ausschnitt Norderhavn]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Norderhavn_Hafenplan.svg|Norderhavn Hafenplan]]
 
----
-
-## I · Überblick
-
-| | |
+| Feld | Angabe |
 |---|---|
-| **Art** | Fähr-, Kreuzfahrt- und Umschlaghafen; kein Gemeindeort |
-| **Menschen mit Wohnsitz** | 2.500 |
-| **Lage** | am Ausgang des Westersunds, auf einer flachen Landzunge; **Wasser im Norden und Osten**, Marschland im Süden und Westen |
-| **Gelände** | rund **1.390 × 1.760 m** |
-| **Entfernungen** | Reetum 12,5 km · Bakendorp 4,0 km (Fähre) · Sandhörn 3,0 km (Fähre und Bahnbrücke) · Frederikskoog 27,5 km |
-| **Anbindung** | Die **B 1** aus Reetum **endet am Fähranleger**. Die **Bahnstrecke läuft durch** und endet erst in **Sandhörn**, auf der anderen Seite des Sunds; ein **Hafengleis** zweigt ab und endet am Güterbahnhof |
-| **Entstanden** | als **Vorhafen**, weil der Westersund für die großen Schiffe zu flach wurde |
-| **Betrieb** | **Hafengesellschaft — 75 % privat, 25 % Stadt Reetum**; Gelände umzäunt und bewacht |
-| **Feuerwehr und Rettung** | **keine eigene** — beides kommt aus **Reetum**; der Hafen stellt lediglich das Löschboot **LB 40** |
+| **Einwohner** | 2.500 mit Wohnsitz auf dem Gelände · Median rund 34 Jahre |
+| **Fläche** | Gelände rund 1.390 × 1.760 m |
+| **Lage** | am Ausgang des Westersunds, auf einer flachen Landzunge, Wasser im Norden und Osten, Marschland im Süden und Westen |
+| **Gliederung** | Hafen innerhalb des Tors, Gewerbegebiet und Versorgungsanlagen davor |
+| **Anbindung** | B 1 aus Reetum bis zum Fähranleger · RE 1 · Regiobusse aus Reetum und Nesborg, je stündlich · Fähren nach Skandinavien, Bakendorp und Sandhörn |
+| **Zuständigkeiten** | keine Gemeinde, Betrieb durch die Hafengesellschaft · Feuerwehr und Rettungsdienst aus Reetum · Hauptdienststelle der Bundespolizei |
+| **Prägung** | **die Fluktuation, ein Drittel der Gemeldeten wechselt jedes Jahr** |
 
-**Warum es ihn gibt.** Reetum ist die alte Hafenstadt, aber der Westersund lässt keine großen Schiffe mehr durch. Alles, was Tiefgang hat, hält vor der Einfahrt — und genau dort ist Norderhavn gebaut worden.
+**Entfernungen**
 
-**Die Sturmflut von 1962** brach hier die Deiche. Seither liegt das gesamte Gelände auf aufgeschüttetem Grund, gut zwei Meter über dem alten Niveau.
+| Ort | Entfernung | Wofür |
+|---|---|---|
+| Reetum | 12,5 km, 12 Minuten | Schule, Arzt, Feuerwehr, Rettungsdienst |
+| Sandhörn | 3,0 km über den Sund, mit Fähre oder Bahn | Pendler |
+| Bakendorp | 4,0 km mit der Fähre | Gäste und Einkauf von der Insel |
+| Frederikskoog | 27,5 km, 23 Minuten | Großeinkauf von dort |
+| Nesborg | 45,1 km, 39 Minuten | Kreuzfahrtgäste, Pendler ins Gewerbegebiet |
 
 ---
 
-## II · Was zum Hafen gehört
+## 2 · Geschichte
 
-Ein durchgehend betriebliches Gelände, in Bereiche gegliedert statt in Viertel.
+### Der Vorhafen
+
+Reetum ist die alte Hafenstadt, aber der Westersund ist für große Schiffe zu flach. Was Tiefgang hatte, hielt vor der Einfahrt, und dort entstand Norderhavn. Von hier ging auch das Nesborger Salz hinaus.
+
+### Bahn und Ausbau
+
+Im späten 19. Jahrhundert kam die Bahn mit der Sundbrücke, und der Hafen wurde ausgebaut.
+
+### Die Sturmflut von 1962
+
+Die Flut brach die Deiche. Danach wurde das ganze Gelände aufgeschüttet und liegt seither gut zwei Meter höher.
+
+**Was das bedeutet:** Alt ist hier fast nichts. Die Wohnheime und Zeilenbauten stammen aus den sechziger und siebziger Jahren.
+
+### Vom Umschlag zur Kreuzfahrt
+
+Im späteren 20. Jahrhundert kam der Kreuzfahrtkai dazu. In den letzten zehn Jahren ist die Werft gewachsen, mit Reparaturaufträgen aus dem ganzen nördlichen Ostseeraum.
+
+---
+
+## 3 · Struktur
+
+**Grundfigur.** Ein umzäuntes Gelände mit einem Tor. An der Ostkante liegen die Fähren, an der Nordkante die Kreuzfahrtschiffe, dazwischen die Becken. Ein Ortskern fehlt.
+
+**Topografie.** Flacher, aufgeschütteter Grund.
+
+**Erschließung.** Die B 1 führt als Fährstraße durch das Tor und endet am Fähranleger Sandhörn. Die Bahn läuft durch und quert auf der Sundbrücke (K-23), einer Drehbrücke, den Sund. Ein Hafengleis zweigt zum Güterbahnhof ab. Gefahren wird auf Betonplatten und Asphalt, auf den Umschlagflächen liegt Schwerlastpflaster.
+
+### Die Straßen
+
+| Straße | Lage | Benannt nach |
+|---|---|---|
+| Fährstraße | die B 1 im Hafen, vom Tor zum Fähranleger Sandhörn | den Fähren |
+| Lotsenweg | am Westrand, vom Tor nach Norden | den Lotsen |
+| Zollstraße | in der Mitte, von der Hafenmeisterei zur Terminalstraße | dem Zoll |
+| Werftstraße | zur Werft im Nordwesten | der Werft |
+| Am Kreuzfahrtkai | um das Kreuzfahrtterminal | dem Kai |
+| Containerstraße | zum Nordbecken | dem Containerumschlag |
+| Terminalstraße | zum Terminal Skandinavien | dem Terminal |
+| Inselkai | zum Fähranleger Bakendorp | der Insel |
+| Silostraße | nördlich des Südbeckens | den Silos |
+| Löschbootkai | südlich des Südbeckens | dem Löschboot |
+| Heimstraße | an den Wohnheimen und möblierten Wohnungen | den Wohnheimen |
+| Zeilenring | um die Zeilenbauten | den Zeilenbauten |
+| Reetumer Straße | die B 1 vor dem Tor | Reetum |
+| Gewerbering | im Gewerbegebiet | dem Gewerbe |
+| Am Wasserwerk | an den Versorgungsanlagen | dem Wasserwerk |
+
+Alle Straßen zählen vom Tor aus.
 
 ### Innerhalb des Tors
 
 | Bereich | Was dort steht |
 |---|---|
-| **Fähranleger Skandinavien** | Ostkante, **zwei RoRo-Liegeplätze** mit Klappenrampen für die Linien nach **Dänemark, Schweden und Norwegen**; dazu Terminalgebäude und große Vorstaufläche für Lastzüge und Pkw. Das eigentliche Geschäft des Hafens |
-| **Fähranleger Bakendorp** | Ostkante; die Inselfähre nach Bakenoog |
-| **Fähranleger Sandhörn** | Ostkante, daneben — **hier endet die B 1**. Die Autofähre setzt über den Sund zum **Yachthafen von Sandhörn** über; eine Straßenbrücke gibt es nicht |
-| **Kreuzfahrtkai** | Nordkante, ein Liegeplatz mit Terminalgebäude; die Gäste werden mit Bussen nach Reetum und Nesborg gefahren |
-| **Nordbecken** | Containerumschlag — Kräne, Halle, Stapelfläche |
-| **Südbecken** | Fracht — Kräne, Lagerhalle, Kühlhaus; an seiner Kante der **Liegeplatz des LB 40** |
-| **Güterbahnhof** | am Hafengleis; drei Gleise und **ein Bahnsteiggleis für die Regionalbahn** — die einzige Fahrgastanlage des Hafens |
-| **Werft** | am Nordwestrand mit eigenem Becken; Reparatur und Wartung, kein Neubau |
-| **Hafenmeisterei, Zoll, Werkstätten** | in der Mitte des Geländes |
-| **Unterkünfte** | drei Wohnheime, Zeilenbauten der Sechziger und Siebziger, möblierte Wohnungen, ein paar Häuser für Lotsen und Betriebsleitung — **alles auf Hafengrund, alles vom Hafen vermietet** |
+| **Fähranleger Skandinavien** (K-19) | Ostkante, zwei RoRo-Liegeplätze, Terminal, Vorstaufläche für 1.200 Fahrzeuge |
+| **Fähranleger Bakendorp** | Ostkante, Wartehalle am Inselkai |
+| **Fähranleger Sandhörn** | Ostkante, am Ende der B 1 |
+| **Kreuzfahrtkai** (K-20) | Nordkante, ein Liegeplatz mit Terminal |
+| **Nordbecken** | Containerumschlag mit Kränen, Halle und Stapelfläche |
+| **Südbecken** | Fracht, Lagerhalle, Kühlhaus, Liegeplatz des Löschboots |
+| **Silos** (K-22) | eigener Liegeplatz für Schüttgut neben den Becken |
+| **Güterbahnhof** | drei Gleise und ein Bahnsteiggleis für die Regionalbahn |
+| **Werft** (K-21) | Nordwestrand, eigenes Becken |
+| **Mitte** | Hafenmeisterei, Zoll, Werkstätten, Betriebshof |
+| **Unterkünfte** | drei Wohnheime, Zeilenbauten, möblierte Wohnungen und ein paar Häuser am Westrand, alles vom Hafen vermietet |
 
-### Außerhalb des Tors
+### Vor dem Tor
 
-**Das Gewerbegebiet an der B 1** mit Speditionen, Werkstätten, einem Baustoffhandel — und dem **einzigen Supermarkt des Kreises**. Er ist der einzige Teil Norderhavns, den jeder betreten kann, und deshalb der Ort, an dem der halbe Kreis regelmäßig auftaucht.
-
-**Reetums Versorgungsanlagen** liegen ebenfalls hier draußen: Wasserwerk, Klärwerk und Umspannwerk. Sie gehören der Stadt Reetum, nicht dem Hafen.
-
-Die Straßen zählen vom Tor aus:
-
-- **Fährstraße** — die B 1 im Hafen, vom Tor zum Fähranleger Sandhörn
-- **Lotsenweg** — am Westrand, vom Tor nach Norden zu den Häusern der Lotsen
-- **Zollstraße** — in der Mitte, von der Hafenmeisterei zur Terminalstraße
-- **Werftstraße** und **Am Kreuzfahrtkai** — zur Werft und um das Kreuzfahrtterminal
-- **Containerstraße** und **Terminalstraße** — zum Nordbecken und zum Terminal Skandinavien
-- **Inselkai** — zum Fähranleger Bakendorp
-- **Silostraße** und **Löschbootkai** — nördlich und südlich des Südbeckens
-- **Heimstraße** und **Zeilenring** — Wohnheime, möblierte Wohnungen und Zeilenbauten
-- **Reetumer Straße** — die B 1 vor dem Tor; an ihr liegen **Gewerbering** und **Am Wasserwerk**
-
----
+An der B 1 liegt das Gewerbegebiet mit Speditionen, Werkstätten, Baustoffhandel und Supermarkt. Es ist der Teil Norderhavns, den jeder betreten kann. Weiter draußen stehen Wasserwerk, Klärwerk, Umspannwerk und Fernwärme (R-37) und das Busdepot (R-60). Die Versorgungsanlagen gehören der Stadt Reetum.
 
 ### Die Beleuchtung
 
-**Eigene Hafenbeleuchtung, auf Taghelligkeit ausgelegt** — Mastaufsatzstrahler auf Stahlmasten über den Fahrwegen, Flutlichtmasten über den Umschlagflächen, Arbeitsplatzleuchten an den Kranbahnen. **Nichts davon ist historisch, nichts davon soll gemütlich wirken:** Wer hier nachts arbeitet, muss sehen, wohin er tritt.
+Strahler auf Stahlmasten machen die Fahrwege taghell, über den Umschlagflächen steht Flutlicht. Wer nachts arbeitet, muss sehen, wohin er tritt.
 
-**Der Boden** ist Betonplatte und Asphalt, auf den Umschlagflächen Schwerlastpflaster.
+---
 
-## III · Wer hier wohnt
+## 4 · Infrastruktur und Versorgung
 
-**2.500 Menschen mit Wohnsitz** — keine Einwohner im üblichen Sinn, sondern Menschen, die auf einem Betriebsgelände gemeldet sind.
+Kirche, Kneipe, Arzt und Schule gibt es nicht. Dafür fährt man nach Reetum.
+
+### Hafengesellschaft
+
+Sie gehört zu 75 Prozent privaten Anteilseignern und zu 25 Prozent der Stadt Reetum. Reetum sitzt im Aufsichtsrat und kann nichts allein entscheiden.
+
+**Helge Brunner (57), Hafenmeister** — führt den Betrieb seit vierzehn Jahren und wohnt am Lotsenweg 13. Er spricht Deutsch, Dänisch und ein Englisch, das für alles reicht. Er kennt jeden Kranführer beim Vornamen und keinen der Kreuzfahrtleute.
+
+### Fähren
+
+Nach Dänemark, Schweden und Norwegen fahren fünf Schiffe der Lundlinie, mehrmals am Tag. Nach Bakendorp fährt dreimal am Tag die Personenfähre, nach Sandhörn die Autofähre, beide nach der Tide.
+
+### Bahn und Bus
+
+Der RE 1 hält am Güterbahnhof. Morgens und abends ist der Bahnsteig voll, sonst leer. Die Regiobusse halten an Gewerbegebiet, Güterbahnhof, Wohnheime, Fähranleger und Fähranleger Sandhörn.
+
+### Schule
+
+Die Kinder fahren mit dem Bus nach Reetum.
+
+### Einkauf
+
+Der Supermarkt an der Reetumer Straße 2 liegt vor dem Tor. Dort trifft sich der halbe Kreis, auch aus Bakendorp und Frederikskoog kommt man zum Großeinkauf.
+
+### Kantine
+
+Warme Küche rund um die Uhr, Zollstraße 2. Hier kommen Hafenarbeiter, Werftleute, Lotsen und Zöllner zusammen. An den Wänden hängen Trikots und Wimpel von überall her.
+
+**Tina Franke (48), Kantinenwirtin** — kocht seit 2009 für dreihundert Leute am Tag. An der Wand hängt ihr Aushang mit dem Wort für „Schwein“ in elf Sprachen.
+
+### Seemannsmission
+
+Zwei Räume neben dem Kreuzfahrtterminal, mit Telefon, WLAN, Sofas und Büchern in neun Sprachen. Ein Verband trägt sie, nicht der Hafen.
+
+---
+
+## 5 · Gefahrenabwehr
+
+### Feuerwehr und Rettungsdienst
+
+Beides kommt aus Reetum, zwölf Kilometer über die B 1. Das geht gut, weil die Strecke frei ist.
+
+### Das Löschboot
+
+| Fahrzeug | Maße | Standort |
+|---|---|---|
+| LB 40 | Fassmer, 43,50 × 9,80 m, Tiefgang 2,80 m | Löschbootkai 1, am Südbecken |
+
+Die Hafengesellschaft stellt das Boot über eine Tochtergesellschaft. Die Besatzung sind Hafenmitarbeiter mit entsprechender Ausbildung, keine Feuerwehrleute.
+
+**Warum genau diese Ausstattung.** Brennt es an Bord oder am Kai, zählt die Zeit, bis Wasser da ist. Das LB 40 fährt sofort, die Wehr aus Reetum kommt nach. An Land ist es umgekehrt.
+
+### Bundespolizei und Zoll
+
+Die Hauptdienststelle der Bundespolizei steht an der Containerstraße 2 und hat rund 60 Beschäftigte. Das Einsatzschiff BP 85 „Itzehoe“ liegt ständig hier.
+
+**Cathrin Lorentzen (46), Bundespolizeioberrätin** — leitet die Dienststellen Norderhavn und Reetum.
+
+**Joachim Bach (61), Zöllner** — ist der Dienstälteste, kurz vor der Pensionierung. Er hat gesehen, wie aus dem Umschlaghafen ein Kreuzfahrthafen wurde, und findet das nicht besser.
+
+---
+
+## 6 · Wovon man lebt
+
+### Hafen und Fähren
+
+- **Hafengesellschaft Norderhavn** — rund 750 Beschäftigte, Fährstraße 1.
+- **Lundlinie** — Terminalstraße 4, rund 280 Leute an Bord und 20 an Land. **Manfred Jessen (54), Geschäftsführer** — leitet die private Reederei, die eigens für die drei Skandinavienlinien gegründet wurde.
+- **Silos** — Silostraße 1. Hier wird Schüttgut umgeschlagen, das nicht in Container passt.
+
+Der Güterumschlag liegt bei rund 850.000 Tonnen im Jahr, das meiste rollt auf die Fähren.
+
+### Werft
+
+Rund 650 Beschäftigte.
+
+**Ralf Baumann (52), Werftleiter** — sagt jedem, der fragt, dass er repariert und wartet und nichts Neues baut. Meistens klingt es bitter.
+
+### Kreuzfahrt
+
+Rund dreißig Schiffe legen von Mai bis September an. Die Gäste fahren mit Bussen nach Reetum und Nesborg.
+
+### Gewerbegebiet
+
+Speditionen, Lkw- und Kfz-Werkstätten, ein Schiffsausrüster, Elektro- und Metallbau, eine Schreinerei für Schiffsausbau und ein Baustoffhandel. Viele Pendler aus Reetum und Nesborg arbeiten hier.
+
+---
+
+## 7 · Menschen
 
 | Gruppe | Zahl | Wie sie wohnen |
 |---|---|---|
-| **Hafen- und Werftarbeiter** | rund 1.400 | überwiegend aus Polen, Rumänien, den Philippinen und der Ukraine; die meisten in den Wohnheimen, ein Teil mit Familie in den Zeilenbauten |
-| **Kreuzfahrtpersonal** | rund 300 | in möblierten Wohnungen zwischen zwei Verträgen oder im Landurlaub; selten länger als drei Monate am Stück |
-| **Lotsen und nautisches Personal** | rund 120 | in den Häusern am Westrand; wollen nicht pendeln, weil die Wache jederzeit kommen kann |
+| **Hafen- und Werftarbeiter** | rund 1.400 | die meisten in Wohnheimen, ein Teil mit Familie in den Zeilen; überwiegend aus Polen, Rumänien, den Philippinen und der Ukraine |
+| **Kreuzfahrtpersonal** | rund 300 | möblierte Wohnungen zwischen zwei Verträgen, selten länger als drei Monate |
+| **Lotsen und nautisches Personal** | rund 120 | Häuser am Westrand |
 | **Verwaltung, Zoll, Handel, Gastronomie** | rund 400 | gemischt |
-| **Dauerhaft ansässige Familien** | rund 280 | in den Zeilenbauten; die Kinder fahren mit dem Bus nach Reetum zur Schule |
+| **Ansässige Familien** | rund 280 | Zeilenbauten |
 
-**Was daraus folgt:** Median rund **34 Jahre**, etwa **zwei Drittel männlich**, und ein Ausländeranteil über sechzig Prozent. **Kein anderer Ort im Kreis sieht so aus.**
+Etwa zwei Drittel sind Männer, über sechzig Prozent haben keinen deutschen Pass.
 
-Die Fluktuation ist die höchste im Kreis: Ein Drittel der Gemeldeten wechselt im Lauf eines Jahres.
+**Christina Toft (44), Lotsin** — ist eine von zwölf und die einzige Frau darunter. Sie bringt die großen Schiffe durch die Sundmündung herein. Aus Reetum ist sie an den Lotsenweg 17 gezogen, weil die Wache jederzeit kommen kann.
 
----
+**Marek Lewandowski (39), Kranführer** — ist seit elf Jahren da und wohnt mit Frau und zwei Kindern in einer der Zeilen. Die Kinder sprechen besser Deutsch als er. Aus seinem Wohnheimjahrgang ist er als Einziger geblieben.
 
-## IV · Betrieb, Feuerwehr und Rettung
+**Ana Petrov (31), Schiffskellnerin** — wohnt drei Monate in einer möblierten Wohnung und ist dann sechs auf See. Sie sagt, sie wohne nicht hier, sie warte hier.
 
-**Die Hafengesellschaft** gehört zu **75 Prozent privaten Anteilseignern** und zu **25 Prozent der Stadt Reetum**. Das erklärt einiges: Reetum sitzt im Aufsichtsrat, kann aber nichts allein entscheiden, und der Hafen zahlt keine Gewerbesteuer an eine Gemeinde, in der niemand wählt.
+### Wo man sich trifft
 
-**Es gibt keine eigene Feuerwehr und keine eigene Rettungswache.** Beides kommt aus **Reetum**, zwölf Kilometer über die B 1 — für einen Hafen dieser Größe eine bemerkenswerte Lücke, die nur funktioniert, weil die Strecke frei ist.
-
-**Was der Hafen selbst stellt**, ist das **Löschboot LB 40** am Südbecken, betrieben von der Hafengesellschaft — wie in Hamburg, wo die Hafenbehörde über eine Tochtergesellschaft das Boot stellt. Die Besatzung sind Hafenmitarbeiter mit entsprechender Ausbildung, keine Feuerwehrleute.
-
-**Bei einem Brand an Bord oder am Kai** fährt das LB 40 sofort, die Wehr aus Reetum kommt nach. Bei einer Lage an Land ist es umgekehrt.
+- **Bolzplatz** — hinter den Wohnheimen, asphaltiert, mit Toren aus Rohr. Abends spielen feste Mannschaften nach Herkunft. Beschlossen hat das niemand.
+- **Kai am Südbecken** — abends steht man dort und sieht aufs Wasser. Das ist geduldet, nicht erlaubt.
+- **Der Bunker** (K-30) — Werftstraße 1, eine alte Lagerhalle für rund fünfzig Leute. Sturmwacht, Kellerkind und Walls of Seven spielen dort.
 
 ---
 
-## V · Alltag und Treffpunkte
+## 8 · Beziehungen
 
-Es gibt wenig, und das Wenige ist deshalb dicht.
+### Zu Reetum
 
-| Ort | Was dort geschieht |
-|---|---|
-| **Die Kantine** am Betriebshof | einziger Ort, an dem alle zusammenkommen: Hafenarbeiter, Werftleute, Lotsen, Zöllner. Warme Küche rund um die Uhr, weil rund um die Uhr gearbeitet wird. An den Wänden Trikots und Wimpel von überall her |
-| **Der Supermarkt** außerhalb des Tors | der einzige öffentlich zugängliche Teil Norderhavns — und der Ort, an dem der halbe Kreis regelmäßig auftaucht. Wer aus Bakendorp oder Frederikskoog Großeinkauf macht, kommt hierher |
-| **Die Seemannsmission** | zwei Räume neben dem Kreuzfahrtterminal: Telefon, WLAN, Sofas, ein Regal mit Büchern in neun Sprachen. Getragen von einem Verband, nicht vom Hafen |
-| **Der Bolzplatz** hinter den Wohnheimen | asphaltiert, mit Toren aus Rohr. Abends spielen dort feste Mannschaften nach Herkunft — was niemand so beschlossen hat, sich aber so eingespielt hat |
-| **Der Bahnsteig** am Güterbahnhof | morgens und abends voll, sonst leer. Wer nach Reetum pendelt, steht hier |
-| **Der Kai am Südbecken** | kein Treffpunkt, sondern der Ort, an dem man abends steht und aufs Wasser sieht. Geduldet, nicht erlaubt |
+Die Stadt hält ein Viertel der Hafengesellschaft, schickt Feuerwehr und Notarzt und liefert Wasser und Strom. Der Hafen bringt ihr Kreuzfahrtgäste, die in vier Stunden mehr Geld lassen als mancher Wochenendgast.
 
-**Was es nicht gibt:** keine Kneipe, keine Kirche, keinen Arzt, keine Schule. Für alles davon fährt man nach Reetum.
+### Zu Bakenoog
 
----
+Die Insel hat keinen anderen Weg als die Fähre hierher.
 
-## VI · Menschen
+### Zu Sandhörn
 
-Weniger als anderswo, weil die meisten nicht bleiben.
+Von dort kommen Hafenarbeiter mit Fähre und Bahn.
 
-**Helge Brunner (57), Hafenmeister.** Führt den Betrieb seit vierzehn Jahren, wohnt in einem der Häuser am Westrand. Spricht Deutsch, Dänisch und ein Englisch, das für alles reicht. Kennt jeden Kranführer beim Vornamen und keinen der Kreuzfahrtleute.
+### Zu Nesborg
 
-**Christina Toft (44), Lotsin.** Eine von zwölf, die einzige Frau darunter. Bringt die großen Schiffe durch die Sundmündung herein. Ist aus Reetum hergezogen, weil die Wache jederzeit kommen kann und zwanzig Minuten Fahrt zwanzig Minuten zu viel sind.
+Kreuzfahrtgäste fahren hin, Pendler kommen her. Ratsmitglied Torben Riewe kümmert sich dort um Häfen und Fähren.
 
-**Ralf Baumann (52), Werftleiter.** Reparatur und Wartung, kein Neubau — das sagt er jedem, der fragt, und meistens klingt es bitter.
+### Zum Kreis
 
-**Marek Lewandowski (39), Kranführer.** Seit elf Jahren da, Frau und zwei Kinder in einer der Zeilen, die Kinder gehen in Reetum zur Schule und sprechen besser Deutsch als er. Der Einzige aus seinem Wohnheimjahrgang, der geblieben ist.
-
-**Tina Franke (48), Kantinenwirtin.** Kocht seit 2009 für dreihundert Leute am Tag und kennt die Essgewohnheiten von vier Kontinenten. Hat einen Aushang mit dem Wort für „Schwein" in elf Sprachen.
-
-**Ana Petrov (31), Schiffskellnerin.** Wohnt zwischen zwei Verträgen in einer möblierten Wohnung, drei Monate, dann wieder sechs auf See. Sie sagt, sie wohne nicht hier, sie warte hier.
-
-**Joachim Bach (61), Zöllner.** Der Dienstälteste, kurz vor der Pensionierung. Er hat gesehen, wie aus dem Umschlaghafen ein Kreuzfahrthafen wurde, und findet das nicht besser.
-
----
-
-## VII · Beziehungen zum übrigen Kreis
-
-**Zu Reetum** ist die Bindung eng und einseitig. Die Stadt hält 25 Prozent der Hafengesellschaft, stellt Feuerwehr und Rettungsdienst, versorgt den Hafen mit Wasser und Strom aus den Anlagen vor dem Tor — und schickt jeden Notarzt zwölf Kilometer weit. Umgekehrt bringt der Hafen Reetum Kreuzfahrtgäste, die mit Bussen in die Altstadt gefahren werden und dort in vier Stunden mehr Geld lassen als mancher Wochenendgast.
-
-**Zu Bakenoog** über die Fähre: Die Insel hängt daran, weil es keinen anderen Weg gibt.
-
-**Zu Sandhörn** über Fähre und Bahnbrücke. Der Ort profitiert von der Bahn, die dort endet, und lebt zugleich mit dem Verkehr, der durchmuss.
-
-**Zum Kreis** ist die Beziehung dünn. Norderhavn wählt keinen Ortsbeirat, hat keinen Ratssitz und taucht in der Kreispolitik nur auf, wenn es um Zufahrten oder Lärm geht. Kerstin Michels war zweimal dort, beide Male zu Terminen der Hafengesellschaft.
-
-**Und ein Widerspruch, der bleibt:** 2.500 Menschen wohnen hier, und keiner von ihnen hat eine Gemeinde, in der er wählen könnte.
-
+Norderhavn hat keinen Ortsbeirat und keinen Ratssitz. In der Kreispolitik taucht es auf, wenn es um Zufahrten oder Lärm geht. Landrätin Kerstin Michels war zweimal da, beide Male bei der Hafengesellschaft. Gewerbesteuer zahlt der Hafen an keine Gemeinde, und wählen kann hier niemand eine.
