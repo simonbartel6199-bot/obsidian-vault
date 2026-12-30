@@ -144,7 +144,7 @@ dokumentart: arbeit
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| 3 · Grundriss und Flächenübersicht | 80 | Entwurf | *(Entwurf)* |
+| 4 · Räume im Detail | 134 | Entwurf | *(Entwurf)* |
 
 ## Bände/Viertelband_Klosterbrunn.md (1)
 
