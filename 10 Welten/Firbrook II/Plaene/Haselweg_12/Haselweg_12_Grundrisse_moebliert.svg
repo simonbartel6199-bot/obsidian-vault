@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6.2 23.4 26.4" width="702" height="792">
+<!-- Grundrisse Haselweg 12, Maßstab 1 : 50, 1 m = 30 px -->
+<rect x="-6" y="-6.2" width="23.4" height="26.4" fill="#f4f1ea"/>
+<g transform="translate(0 0)"><!-- Erdgeschoss -->
+<text x="0.00" y="-4.90" font-family="Georgia, serif" font-size="0.45" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Erdgeschoss</text>
+<rect x="-0.70" y="-3.95" width="1.40" height="0.80" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- steinernes Vordach über der Haustür -->
+<text x="0.00" y="-4.10" font-family="Georgia, serif" font-size="0.22" text-anchor="middle" fill="#5a584f">Haustür</text>
+<rect x="-3.40" y="-3.75" width="1.80" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.03" /><!-- Erker 1,8 x 0,6 m, Holz -->
+<text x="-2.50" y="-3.95" font-family="Georgia, serif" font-size="0.22" text-anchor="middle" fill="#5a584f">Erker</text>
+<rect x="0.90" y="3.15" width="1.45" height="0.35" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- Schwelle zum Hof -->
+<text x="1.62" y="3.80" font-family="Georgia, serif" font-size="0.22" text-anchor="middle" fill="#5a584f">zum Hof</text>
+<rect x="-5.10" y="-3.15" width="10.20" height="6.30" fill="#5c5442" stroke="#2a2622" stroke-width="0" /><!-- Wohnhaus 10,2 x 6,3 m, Bruchstein 0,55 m -->
+<rect x="-4.55" y="-2.60" width="3.60" height="5.20" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Stube, 19,9 m² -->
+<rect x="-3.30" y="-3.65" width="1.60" height="1.05" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Stube, 19,9 m² -->
+<rect x="0.90" y="-2.60" width="3.65" height="5.20" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Wohnküche, 18,5 m² -->
+<rect x="-0.85" y="-2.60" width="1.65" height="3.30" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Diele, 5,4 m² -->
+<rect x="-0.85" y="0.80" width="0.80" height="1.80" fill="#e4ded0" stroke="#2a2622" stroke-width="0" /><!-- Kammer unter der Treppe, 1,4 m² -->
+<rect x="-0.85" y="0.70" width="1.65" height="1.90" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.03" /><!-- Treppe, halbgewendelt, 15 Steigungen -->
+<path d="M-0.85 1.70 H-0.06 M0.00 1.70 H0.7999999999999999" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M-0.85 1.45 H-0.06 M0.00 1.45 H0.7999999999999999" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M-0.85 1.20 H-0.06 M0.00 1.20 H0.7999999999999999" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M-0.85 0.95 H-0.06 M0.00 0.95 H0.7999999999999999" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M-0.85 0.70 H-0.06 M0.00 0.70 H0.7999999999999999" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M-0.03 1.70 L0.80 2.18" stroke="#2a2622" stroke-width="0.02"/><!-- Wendelstufe -->
+<path d="M-0.03 1.70 L0.49 2.60" stroke="#2a2622" stroke-width="0.02"/><!-- Wendelstufe -->
+<path d="M-0.03 1.70 L-0.02 2.60" stroke="#2a2622" stroke-width="0.02"/><!-- Wendelstufe -->
+<path d="M-0.03 1.70 L-0.54 2.60" stroke="#2a2622" stroke-width="0.02"/><!-- Wendelstufe -->
+<path d="M-0.03 1.70 L-0.85 2.18" stroke="#2a2622" stroke-width="0.02"/><!-- Wendelstufe -->
+<path d="M0.38 0.70 V1.70 A.41 .41 0 0 1 -0.43 1.70 V0.82 m-.09 .14 l.09 -.16 l.09 .16" fill="none" stroke="#8a1216" stroke-width="0.035"/><!-- Lauflinie aufwärts -->
+<path d="M-.85 .75 H-.05 V2.6" fill="none" stroke="#5c5442" stroke-width="0.1"/><!-- Wand der Kammer -->
+<rect x="-3.30" y="-3.75" width="1.60" height="0.10" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- Erkerfenster der Stube, Westen -->
+<rect x="2.00" y="-3.15" width="1.20" height="0.55" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- Straßenfenster der Wohnküche, Westen -->
+<rect x="-5.10" y="1.10" width="0.55" height="0.90" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- Giebelfenster der Stube, Süden -->
+<rect x="-3.30" y="2.60" width="1.20" height="0.55" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- Hoffenster der Stube, Osten -->
+<rect x="2.70" y="2.60" width="1.20" height="0.55" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- Hoffenster der Wohnküche, Osten -->
+<rect x="-0.50" y="-3.15" width="1.00" height="0.55" fill="#cbbfa2" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Diele – Vorgarten, 1,00 m -->
+<path d="M-0.50 -2.60 L-0.50 -1.60 A1.0 1.0 0 0 0 0.50 -2.60" fill="none" stroke="#8a1216" stroke-width="0.035"/><!-- Tür Diele – Vorgarten mit Aufschlag -->
+<rect x="1.15" y="2.60" width="0.95" height="0.55" fill="#cbbfa2" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Wohnküche – Hof, 0,95 m -->
+<path d="M1.15 2.60 L1.15 1.65 A0.95 0.95 0 0 1 2.10 2.60" fill="none" stroke="#8a1216" stroke-width="0.035"/><!-- Tür Wohnküche – Hof mit Aufschlag -->
+<rect x="-0.95" y="-0.90" width="0.10" height="0.80" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Stube – Diele, 0,80 m -->
+<path d="M-0.95 -0.10 L-1.75 -0.10 A0.8 0.8 0 0 1 -0.95 -0.90" fill="none" stroke="#2a2622" stroke-width="0.035"/><!-- Tür Stube – Diele mit Aufschlag -->
+<rect x="0.80" y="-0.90" width="0.10" height="0.80" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Wohnküche – Diele, 0,80 m -->
+<path d="M0.90 -0.10 L1.70 -0.10 A0.8 0.8 0 0 0 0.90 -0.90" fill="none" stroke="#2a2622" stroke-width="0.035"/><!-- Tür Wohnküche – Diele mit Aufschlag -->
+<rect x="-0.80" y="0.70" width="0.65" height="0.10" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Kammer unter der Treppe – Diele, 0,65 m -->
+<path d="M-0.80 0.70 L-0.80 0.05 A0.65 0.65 0 0 1 -0.15 0.70" fill="none" stroke="#2a2622" stroke-width="0.035"/><!-- Tür Kammer unter der Treppe – Diele mit Aufschlag -->
+<rect x="-3.30" y="-3.65" width="1.60" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Stube: Bank im Erker, 1,60 x 0,60 m -->
+<text x="-2.50" y="-3.28" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Bank im Erker</text>
+<rect x="-4.10" y="-0.30" width="0.55" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Stube: Ofen, 0,55 x 0,60 m -->
+<text x="-3.82" y="0.07" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Ofen</text>
+<rect x="-3.70" y="1.65" width="2.00" height="0.90" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Stube: Sofa, 2,00 x 0,90 m -->
+<text x="-2.70" y="2.17" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Sofa</text>
+<rect x="-3.20" y="0.75" width="1.00" height="0.50" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Stube: Tisch, 1,00 x 0,50 m -->
+<text x="-2.70" y="1.07" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Tisch</text>
+<rect x="-4.45" y="-2.00" width="0.80" height="0.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Stube: Sessel, 0,80 x 0,80 m -->
+<text x="-4.05" y="-1.53" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Sessel</text>
+<rect x="-1.30" y="0.30" width="0.35" height="1.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Stube: Regal, 0,35 x 1,60 m -->
+<text x="-1.06" y="1.10" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -1.06 1.10)">Regal</text>
+<rect x="3.50" y="-0.45" width="0.65" height="0.90" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Herd, 0,65 x 0,90 m -->
+<text x="3.89" y="0.00" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 3.89 0.00)">Herd</text>
+<rect x="3.95" y="-1.25" width="0.60" height="0.60" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Kühlschrank, 0,60 x 0,60 m -->
+<text x="4.25" y="-0.97" font-family="Georgia, serif" font-size="0.13" text-anchor="middle" fill="#1a1a1a">Kühl-</text>
+<text x="4.25" y="-0.83" font-family="Georgia, serif" font-size="0.13" text-anchor="middle" fill="#1a1a1a">schrank</text>
+<rect x="3.95" y="-2.60" width="0.60" height="1.35" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Platte, 0,60 x 1,35 m -->
+<text x="4.32" y="-1.93" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 4.32 -1.93)">Platte</text>
+<rect x="3.95" y="0.65" width="0.60" height="0.90" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Spüle, 0,60 x 0,90 m -->
+<text x="4.32" y="1.10" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 4.32 1.10)">Spüle</text>
+<rect x="3.95" y="1.55" width="0.60" height="0.60" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Waschmasch., 0,60 x 0,60 m -->
+<text x="4.25" y="1.83" font-family="Georgia, serif" font-size="0.15" text-anchor="middle" fill="#1a1a1a">Wasch-</text>
+<text x="4.25" y="1.99" font-family="Georgia, serif" font-size="0.15" text-anchor="middle" fill="#1a1a1a">masch.</text>
+<rect x="3.95" y="2.15" width="0.60" height="0.45" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Unterschrank, 0,60 x 0,45 m -->
+<rect x="1.45" y="-2.60" width="1.90" height="0.45" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Bank, 1,90 x 0,45 m -->
+<text x="2.40" y="-2.31" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Bank</text>
+<rect x="1.50" y="-2.10" width="1.80" height="0.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Küchentisch, 1,80 x 0,80 m -->
+<text x="2.40" y="-1.63" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Küchentisch</text>
+<rect x="1.85" y="-1.25" width="0.42" height="0.42" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Stuhl, 0,42 x 0,42 m -->
+<text x="2.06" y="-0.99" font-family="Georgia, serif" font-size="0.15" text-anchor="middle" fill="#1a1a1a">Stuhl</text>
+<rect x="2.65" y="-1.25" width="0.42" height="0.42" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Stuhl, 0,42 x 0,42 m -->
+<text x="2.86" y="-0.99" font-family="Georgia, serif" font-size="0.15" text-anchor="middle" fill="#1a1a1a">Stuhl</text>
+<rect x="0.90" y="0.15" width="0.42" height="1.30" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Buffet, 0,42 x 1,30 m -->
+<text x="1.18" y="0.80" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 1.18 0.80)">Buffet</text>
+<rect x="-4.55" y="-0.60" width="0.40" height="1.20" fill="#c07a52" stroke="#2a2622" stroke-width="0.03" /><!-- Schornstein am Giebel, in allen Geschossen an derselben Stelle -->
+<rect x="4.15" y="-0.60" width="0.40" height="1.20" fill="#c07a52" stroke="#2a2622" stroke-width="0.03" /><!-- Schornstein am Giebel, in allen Geschossen an derselben Stelle -->
+<text x="-2.60" y="-0.90" font-family="Georgia, serif" font-size="0.28" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Stube</text>
+<text x="-2.60" y="-0.59" font-family="Georgia, serif" font-size="0.24" text-anchor="middle" fill="#5a584f">19,9 m²</text>
+<text x="2.40" y="0.75" font-family="Georgia, serif" font-size="0.28" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Wohnküche</text>
+<text x="2.40" y="1.06" font-family="Georgia, serif" font-size="0.24" text-anchor="middle" fill="#5a584f">18,5 m²</text>
+<text x="0.00" y="-1.00" font-family="Georgia, serif" font-size="0.24" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Diele</text>
+<text x="0.00" y="-0.74" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#5a584f">5,4 m²</text>
+<text x="-1.00" y="4.00" font-family="Georgia, serif" font-size="0.22" text-anchor="middle" fill="#1a1a1a">Kammer unter der Treppe</text>
+<text x="-1.00" y="4.27" font-family="Georgia, serif" font-size="0.19" text-anchor="middle" fill="#5a584f">1,4 m²</text>
+<path d="M-.5 3.78 V2.0" stroke="#8a1216" stroke-width="0.02"/><!-- Hinweislinie zur Kammer -->
+</g>
+<g transform="translate(11.4 0)"><!-- Obergeschoss -->
+<text x="0.00" y="-3.60" font-family="Georgia, serif" font-size="0.45" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Obergeschoss</text>
+<rect x="-5.10" y="-3.15" width="10.20" height="6.30" fill="#5c5442" stroke="#2a2622" stroke-width="0" /><!-- Wohnhaus 10,2 x 6,3 m, Bruchstein 0,55 m -->
+<rect x="-4.55" y="-2.60" width="3.60" height="5.20" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Josefines Zimmer, 18,2 m² -->
+<rect x="1.40" y="-2.60" width="3.15" height="2.25" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Joëlles Zimmer, 17,4 m² -->
+<rect x="0.90" y="-0.35" width="3.65" height="2.95" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Joëlles Zimmer, 17,4 m² -->
+<rect x="-0.85" y="-2.60" width="2.15" height="2.15" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Bad, 4,6 m² -->
+<rect x="-0.85" y="-0.35" width="1.65" height="1.05" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Flur, 1,7 m² -->
+<rect x="-0.85" y="0.70" width="1.65" height="1.90" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.03" /><!-- Treppe, halbgewendelt, 15 Steigungen -->
+<path d="M-0.85 1.70 H-0.06 M0.00 1.70 H0.7999999999999999" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M-0.85 1.45 H-0.06 M0.00 1.45 H0.7999999999999999" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M-0.85 1.20 H-0.06 M0.00 1.20 H0.7999999999999999" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M-0.85 0.95 H-0.06 M0.00 0.95 H0.7999999999999999" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M-0.85 0.70 H-0.06 M0.00 0.70 H0.7999999999999999" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M-0.03 1.70 L0.80 2.18" stroke="#2a2622" stroke-width="0.02"/><!-- Wendelstufe -->
+<path d="M-0.03 1.70 L0.49 2.60" stroke="#2a2622" stroke-width="0.02"/><!-- Wendelstufe -->
+<path d="M-0.03 1.70 L-0.02 2.60" stroke="#2a2622" stroke-width="0.02"/><!-- Wendelstufe -->
+<path d="M-0.03 1.70 L-0.54 2.60" stroke="#2a2622" stroke-width="0.02"/><!-- Wendelstufe -->
+<path d="M-0.03 1.70 L-0.85 2.18" stroke="#2a2622" stroke-width="0.02"/><!-- Wendelstufe -->
+<path d="M0.38 0.70 V1.70 A.41 .41 0 0 1 -0.43 1.70 V0.82 m-.09 .14 l.09 -.16 l.09 .16" fill="none" stroke="#8a1216" stroke-width="0.035"/><!-- Lauflinie aufwärts -->
+<rect x="-3.30" y="-3.15" width="1.20" height="0.55" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- Straßenfenster Josefines Zimmer, Westen -->
+<rect x="-0.40" y="-3.15" width="1.00" height="0.55" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- Badfenster, Westen -->
+<rect x="2.20" y="-3.15" width="1.20" height="0.55" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- Straßenfenster Joëlles Zimmer, Westen -->
+<rect x="-5.10" y="1.10" width="0.55" height="0.90" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- Giebelfenster Josefines Zimmer zum Rosengarten, Süden -->
+<rect x="4.55" y="1.10" width="0.55" height="0.90" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- Giebelfenster Joëlles Zimmer, Norden -->
+<rect x="-3.30" y="2.60" width="1.20" height="0.55" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- Hoffenster Josefines Zimmer, Osten -->
+<rect x="-0.60" y="2.60" width="1.10" height="0.55" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- Hoffenster an der Treppe, Osten -->
+<rect x="2.60" y="2.60" width="1.20" height="0.55" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- Hoffenster Joëlles Zimmer, Osten -->
+<rect x="-0.95" y="-0.25" width="0.10" height="0.80" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Josefines Zimmer – Flur, 0,80 m -->
+<path d="M-0.95 0.55 L-1.75 0.55 A0.8 0.8 0 0 1 -0.95 -0.25" fill="none" stroke="#2a2622" stroke-width="0.035"/><!-- Tür Josefines Zimmer – Flur mit Aufschlag -->
+<rect x="0.80" y="-0.25" width="0.10" height="0.80" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Joëlles Zimmer – Flur, 0,80 m -->
+<path d="M0.90 0.55 L1.70 0.55 A0.8 0.8 0 0 0 0.90 -0.25" fill="none" stroke="#2a2622" stroke-width="0.035"/><!-- Tür Joëlles Zimmer – Flur mit Aufschlag -->
+<rect x="-0.40" y="-0.45" width="0.75" height="0.10" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Bad – Flur, 0,75 m -->
+<path d="M-0.40 -0.45 L-0.40 -1.20 A0.75 0.75 0 0 1 0.35 -0.45" fill="none" stroke="#2a2622" stroke-width="0.035"/><!-- Tür Bad – Flur mit Aufschlag -->
+<rect x="-3.60" y="-2.60" width="1.60" height="2.00" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Josefines Zimmer: Bett 1,6 m, 1,60 x 2,00 m -->
+<text x="-2.73" y="-1.60" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -2.73 -1.60)">Bett 1,6 m</text>
+<rect x="-4.55" y="0.75" width="0.50" height="1.30" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Josefines Zimmer: Kommode, 0,50 x 1,30 m -->
+<text x="-4.23" y="1.40" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -4.23 1.40)">Kommode</text>
+<rect x="-1.45" y="0.70" width="0.50" height="1.85" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Josefines Zimmer: Kleiderstange, 0,50 x 1,85 m -->
+<text x="-1.13" y="1.62" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -1.13 1.62)">Kleiderstange</text>
+<rect x="-3.25" y="2.10" width="1.10" height="0.50" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Josefines Zimmer: Tisch, 1,10 x 0,50 m -->
+<text x="-2.70" y="2.42" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Tisch</text>
+<rect x="2.00" y="-2.60" width="1.80" height="2.00" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Joëlles Zimmer: Bett 1,8 m, 1,80 x 2,00 m -->
+<text x="2.90" y="-1.53" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Bett 1,8 m</text>
+<rect x="0.90" y="0.70" width="0.60" height="1.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Joëlles Zimmer: Schrank, 0,60 x 1,80 m -->
+<text x="1.27" y="1.60" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 1.27 1.60)">Schrank</text>
+<rect x="2.60" y="2.10" width="1.20" height="0.50" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Joëlles Zimmer: Kommode, 1,20 x 0,50 m -->
+<text x="3.20" y="2.42" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Kommode</text>
+<rect x="3.70" y="0.80" width="0.80" height="0.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Joëlles Zimmer: Sessel, 0,80 x 0,80 m -->
+<text x="4.10" y="1.27" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Sessel</text>
+<rect x="-0.35" y="-2.60" width="1.65" height="0.70" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Bad: Badewanne, 1,65 x 0,70 m -->
+<text x="0.47" y="-2.18" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Badewanne</text>
+<rect x="-0.85" y="-1.85" width="0.42" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Bad: Waschtisch, 0,42 x 0,60 m -->
+<text x="-0.64" y="-1.57" font-family="Georgia, serif" font-size="0.12" text-anchor="middle" fill="#1a1a1a">Wasch-</text>
+<text x="-0.64" y="-1.43" font-family="Georgia, serif" font-size="0.12" text-anchor="middle" fill="#1a1a1a">tisch</text>
+<rect x="0.75" y="-1.25" width="0.55" height="0.40" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Bad: WC, 0,55 x 0,40 m -->
+<text x="1.02" y="-0.98" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">WC</text>
+<rect x="-4.55" y="-0.60" width="0.40" height="1.20" fill="#c07a52" stroke="#2a2622" stroke-width="0.03" /><!-- Schornstein am Giebel, in allen Geschossen an derselben Stelle -->
+<rect x="4.15" y="-0.60" width="0.40" height="1.20" fill="#c07a52" stroke="#2a2622" stroke-width="0.03" /><!-- Schornstein am Giebel, in allen Geschossen an derselben Stelle -->
+<text x="-2.95" y="0.50" font-family="Georgia, serif" font-size="0.25" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Josefines Zimmer</text>
+<text x="-2.95" y="0.78" font-family="Georgia, serif" font-size="0.21" text-anchor="middle" fill="#5a584f">18,2 m²</text>
+<text x="2.45" y="0.95" font-family="Georgia, serif" font-size="0.24" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Joëlles Zimmer</text>
+<text x="2.45" y="1.21" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#5a584f">17,4 m²</text>
+<text x="0.20" y="-1.40" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Bad</text>
+<text x="0.20" y="-1.18" font-family="Georgia, serif" font-size="0.17" text-anchor="middle" fill="#5a584f">4,6 m²</text>
+<text x="-0.02" y="-0.02" font-family="Georgia, serif" font-size="0.22" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Flur</text>
+<text x="-0.02" y="0.22" font-family="Georgia, serif" font-size="0.19" text-anchor="middle" fill="#5a584f">1,7 m²</text>
+</g>
+<g transform="translate(0 9.4)"><!-- Dachgeschoss -->
+<text x="0.00" y="-3.60" font-family="Georgia, serif" font-size="0.45" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Dachgeschoss</text>
+<rect x="-5.10" y="-3.15" width="10.20" height="6.30" fill="#5c5442" stroke="#2a2622" stroke-width="0" /><!-- Wohnhaus 10,2 x 6,3 m, Bruchstein 0,55 m -->
+<rect x="-4.55" y="-2.60" width="9.10" height="5.20" fill="#e4ded0" stroke="#2a2622" stroke-width="0" /><!-- niedrige Abseiten hinter den Kniewänden -->
+<rect x="-4.55" y="-1.65" width="3.60" height="3.30" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Schlafplatz, 11,4 m² -->
+<rect x="-0.85" y="-1.65" width="5.40" height="3.30" fill="#e4ded0" stroke="#2a2622" stroke-width="0" /><!-- Speicher, 15,8 m² -->
+<path d="M-4.55 -1.7 H4.55" stroke="#5c5442" stroke-width="0.1"/><!-- Kniewand, 1 m hoch -->
+<path d="M-4.55 1.7 H4.55" stroke="#5c5442" stroke-width="0.1"/><!-- Kniewand, 1 m hoch -->
+<rect x="-0.95" y="-1.70" width="0.10" height="3.40" fill="#5c5442" stroke="#2a2622" stroke-width="0" /><!-- Holzwand zwischen Schlafplatz und Speicher -->
+<rect x="-0.85" y="0.70" width="1.65" height="1.90" fill="#e4ded0" stroke="#2a2622" stroke-width="0.03" /><!-- Treppenloch -->
+<path d="M-0.85 1.70 H-0.06 M0.00 1.70 H0.7999999999999999" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M-0.85 1.45 H-0.06 M0.00 1.45 H0.7999999999999999" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M-0.85 1.20 H-0.06 M0.00 1.20 H0.7999999999999999" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M-0.85 0.95 H-0.06 M0.00 0.95 H0.7999999999999999" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M-0.85 0.70 H-0.06 M0.00 0.70 H0.7999999999999999" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M-0.03 1.70 L0.80 2.18" stroke="#2a2622" stroke-width="0.02"/><!-- Wendelstufe -->
+<path d="M-0.03 1.70 L0.49 2.60" stroke="#2a2622" stroke-width="0.02"/><!-- Wendelstufe -->
+<path d="M-0.03 1.70 L-0.02 2.60" stroke="#2a2622" stroke-width="0.02"/><!-- Wendelstufe -->
+<path d="M-0.03 1.70 L-0.54 2.60" stroke="#2a2622" stroke-width="0.02"/><!-- Wendelstufe -->
+<path d="M-0.03 1.70 L-0.85 2.18" stroke="#2a2622" stroke-width="0.02"/><!-- Wendelstufe -->
+<path d="M-4.55 -0.65 H4.55" stroke="#5a584f" stroke-width="0.03" stroke-dasharray="0.18 0.12"/><!-- 2,0 m lichte Höhe -->
+<path d="M-4.55 0.65 H-0.95" stroke="#5a584f" stroke-width="0.03" stroke-dasharray="0.18 0.12"/><!-- 2,0 m lichte Höhe -->
+<rect x="-5.10" y="0.70" width="0.55" height="0.50" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- kleines Giebelfenster des Schlafplatzes, Süden -->
+<rect x="4.55" y="0.70" width="0.55" height="0.50" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- kleines Giebelfenster des Speichers, Norden -->
+<rect x="-0.95" y="-0.45" width="0.10" height="0.75" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Schlafplatz – Speicher, 0,75 m -->
+<path d="M-0.95 0.30 L-1.70 0.30 A0.75 0.75 0 0 1 -0.95 -0.45" fill="none" stroke="#2a2622" stroke-width="0.035"/><!-- Tür Schlafplatz – Speicher mit Aufschlag -->
+<rect x="-4.10" y="-1.65" width="2.00" height="1.40" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Schlafplatz: Bett 1,4 m, 2,00 x 1,40 m -->
+<text x="-3.10" y="-0.88" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Bett 1,4 m</text>
+<rect x="-3.60" y="1.15" width="1.10" height="0.45" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Schlafplatz: Truhe, 1,10 x 0,45 m -->
+<text x="-3.05" y="1.44" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Truhe</text>
+<rect x="1.30" y="-1.60" width="1.10" height="0.55" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Speicher: Truhe, 1,10 x 0,55 m -->
+<text x="1.85" y="-1.26" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Truhe</text>
+<rect x="2.60" y="-1.60" width="1.10" height="0.55" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Speicher: Truhe, 1,10 x 0,55 m -->
+<text x="3.15" y="-1.26" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Truhe</text>
+<rect x="1.40" y="1.00" width="1.60" height="0.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Speicher: Kisten, 1,60 x 0,60 m -->
+<text x="2.20" y="1.37" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Kisten</text>
+<rect x="-4.55" y="-0.60" width="0.40" height="1.20" fill="#c07a52" stroke="#2a2622" stroke-width="0.03" /><!-- Schornstein am Giebel, in allen Geschossen an derselben Stelle -->
+<rect x="4.15" y="-0.60" width="0.40" height="1.20" fill="#c07a52" stroke="#2a2622" stroke-width="0.03" /><!-- Schornstein am Giebel, in allen Geschossen an derselben Stelle -->
+<text x="-2.60" y="0.27" font-family="Georgia, serif" font-size="0.25" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Schlafplatz</text>
+<text x="-2.60" y="0.55" font-family="Georgia, serif" font-size="0.21" text-anchor="middle" fill="#5a584f">11,4 m²</text>
+<text x="2.40" y="0.10" font-family="Georgia, serif" font-size="0.26" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Speicher</text>
+<text x="2.40" y="0.39" font-family="Georgia, serif" font-size="0.22" text-anchor="middle" fill="#5a584f">15,8 m²</text>
+</g>
+<g transform="translate(10.9 -7.4)"><!-- Scheune, unten -->
+<text x="0.45" y="13.00" font-family="Georgia, serif" font-size="0.45" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Scheune, unten</text>
+<rect x="-3.10" y="14.70" width="7.10" height="4.10" fill="#5c5442" stroke="#2a2622" stroke-width="0" /><!-- Scheune 7,1 x 4,1 m, Bruchstein 0,5 m -->
+<rect x="4.00" y="14.20" width="1.00" height="3.80" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- steinerne Außentreppe, 13 Stufen, oben Podest -->
+<path d="M4 14.43 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 14.67 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 14.90 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 15.13 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 15.37 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 15.60 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 15.83 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 16.07 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 16.30 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 16.53 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 16.77 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 17.00 H5" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="-2.60" y="15.20" width="6.10" height="3.10" fill="#e4ded0" stroke="#2a2622" stroke-width="0" /><!-- Scheune, 18,9 m² -->
+<rect x="-1.00" y="14.70" width="1.30" height="0.50" fill="#cbbfa2" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Scheune – Hof, linker Flügel, 1,30 m -->
+<path d="M-1.00 14.70 L-1.00 13.40 A1.3 1.3 0 0 1 0.30 14.70" fill="none" stroke="#8a1216" stroke-width="0.035"/><!-- Tür Scheune – Hof, linker Flügel mit Aufschlag -->
+<rect x="0.30" y="14.70" width="1.30" height="0.50" fill="#cbbfa2" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Scheune – Hof, rechter Flügel, 1,30 m -->
+<path d="M1.60 14.70 L1.60 13.40 A1.3 1.3 0 0 0 0.30 14.70" fill="none" stroke="#8a1216" stroke-width="0.035"/><!-- Tür Scheune – Hof, rechter Flügel mit Aufschlag -->
+<rect x="0.10" y="15.55" width="1.39" height="2.41" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Scheune: Opel Rocks, 1,39 x 2,41 m -->
+<text x="0.86" y="16.76" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 0.86 16.76)">Opel Rocks</text>
+<rect x="-2.60" y="15.60" width="0.60" height="1.80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Scheune: Werkbank, 0,60 x 1,80 m -->
+<text x="-2.23" y="16.50" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 -2.23 16.50)">Werkbank</text>
+<rect x="2.70" y="17.50" width="0.80" height="0.70" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Scheune: Futter, 0,80 x 0,70 m -->
+<text x="3.10" y="17.92" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Futter</text>
+<text x="2.50" y="16.60" font-family="Georgia, serif" font-size="0.26" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Scheune</text>
+<text x="2.50" y="16.89" font-family="Georgia, serif" font-size="0.22" text-anchor="middle" fill="#5a584f">18,9 m²</text>
+</g>
+<g transform="translate(10.9 -0.6)"><!-- Scheune, oben -->
+<text x="0.45" y="13.80" font-family="Georgia, serif" font-size="0.45" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Scheune, oben</text>
+<rect x="-3.10" y="14.70" width="7.10" height="4.10" fill="#5c5442" stroke="#2a2622" stroke-width="0" /><!-- Scheune 7,1 x 4,1 m, Bruchstein 0,5 m -->
+<rect x="4.00" y="14.20" width="1.00" height="3.80" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- steinerne Außentreppe, 13 Stufen, oben Podest -->
+<path d="M4 14.43 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 14.67 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 14.90 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 15.13 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 15.37 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 15.60 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 15.83 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 16.07 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 16.30 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 16.53 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 16.77 H5" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M4 17.00 H5" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="-2.60" y="15.20" width="6.10" height="3.10" fill="#e4ded0" stroke="#2a2622" stroke-width="0" /><!-- Scheunenwohnung, 18,9 m² -->
+<path d="M-2.6 15.8 H3.5" stroke="#5a584f" stroke-width="0.03" stroke-dasharray="0.18 0.12"/><!-- 2,0 m lichte Höhe -->
+<path d="M-2.6 17.7 H3.5" stroke="#5a584f" stroke-width="0.03" stroke-dasharray="0.18 0.12"/><!-- 2,0 m lichte Höhe -->
+<rect x="-0.30" y="14.70" width="1.20" height="0.50" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- alte Heuluke, heute Fenster, Westen -->
+<rect x="3.50" y="17.00" width="0.50" height="0.75" fill="#cbbfa2" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Scheunenwohnung – Außentreppe, 0,75 m -->
+<path d="M3.50 17.75 L2.75 17.75 A0.75 0.75 0 0 1 3.50 17.00" fill="none" stroke="#8a1216" stroke-width="0.035"/><!-- Tür Scheunenwohnung – Außentreppe mit Aufschlag -->
+<rect x="-0.25" y="15.25" width="1.10" height="0.50" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Scheunenwohnung: Nähtisch, 1,10 x 0,50 m -->
+<text x="0.30" y="15.57" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Nähtisch</text>
+<rect x="-2.55" y="17.60" width="1.80" height="0.65" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Scheunenwohnung: Camping, 1,80 x 0,65 m -->
+<text x="-1.65" y="17.99" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Camping</text>
+<rect x="-1.90" y="16.20" width="0.90" height="0.90" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Scheunenwohnung: Tisch, 0,90 x 0,90 m -->
+<text x="-1.45" y="16.72" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Tisch</text>
+<text x="1.20" y="16.60" font-family="Georgia, serif" font-size="0.26" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Scheunenwohnung</text>
+<text x="1.20" y="16.89" font-family="Georgia, serif" font-size="0.22" text-anchor="middle" fill="#5a584f">18,9 m²</text>
+</g>
+<text x="-5.10" y="14.30" font-family="Georgia, serif" font-size="0.35" text-anchor="start" fill="#1a1a1a" font-weight="bold">Legende</text>
+<rect x="-5.1" y="14.70" width="0.55" height="0.36" fill="#5c5442" stroke="#2a2622" stroke-width="0.03"/>
+<text x="-4.35" y="14.99" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Wand</text>
+<rect x="-5.1" y="15.30" width="0.55" height="0.36" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03"/>
+<text x="-4.35" y="15.59" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Fenster</text>
+<rect x="-5.1" y="15.90" width="0.55" height="0.36" fill="#c07a52" stroke="#2a2622" stroke-width="0.03"/>
+<text x="-4.35" y="16.19" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Schornstein</text>
+<rect x="-5.1" y="16.50" width="0.55" height="0.36" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03"/>
+<text x="-4.35" y="16.79" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Außentür, Vordach, Außentreppe</text>
+<rect x="0.5" y="14.70" width="0.55" height="0.36" fill="#e4ded0" stroke="#2a2622" stroke-width="0.03"/>
+<text x="1.25" y="14.99" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Nebenfläche</text>
+<rect x="0.5" y="15.30" width="0.55" height="0.36" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.03"/>
+<text x="1.25" y="15.59" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Möbel</text>
+<rect x="0.5" y="15.90" width="0.55" height="0.36" fill="#8fa87a" stroke="#2a2622" stroke-width="0.03"/>
+<text x="1.25" y="16.19" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Küchenzeile</text>
+<text x="-5.10" y="17.40" font-family="Georgia, serif" font-size="0.25" text-anchor="start" fill="#5a584f">Gestrichelt: 2 m lichte Höhe unter der Dachschräge</text>
+<rect x="-5.1" y="18.3" width="5" height="0.12" fill="#2a2622"/><!-- Maßstabsleiste 5 m -->
+<text x="-2.60" y="18.15" font-family="Georgia, serif" font-size="0.27" text-anchor="middle" fill="#1a1a1a">5 m</text>
+<g transform="translate(2.6 18.2) rotate(78)"><path d="M0 -.8 L.3 .4 L0 .2 L-.3 .4 Z" fill="#2a2622"/></g><text x="3.75" y="18.10" font-family="Georgia, serif" font-size="0.40" text-anchor="middle" fill="#1a1a1a">N</text><!-- Nordpfeil -->
+<text x="5.70" y="19.70" font-family="Georgia, serif" font-size="0.55" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Haselweg 12 · Grundrisse (möbliert)</text>
+</svg>

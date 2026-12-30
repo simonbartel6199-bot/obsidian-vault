@@ -9,9 +9,9 @@ dokumentart: kanon
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-**Pläne:** `Plaene/Haselweg_12/Haselweg_12_Lageplan.svg` (Lageplan), erzeugt vom Skript daneben.
+**Pläne:** `Plaene/Haselweg_12/Haselweg_12_Lageplan.svg` (Lageplan), `Haselweg_12_Grundrisse.svg` (Grundrisse unmöbliert) und `Haselweg_12_Grundrisse_moebliert.svg` (möbliert), erzeugt von den Skripten daneben.
 
-**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur.
+**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss.
 
 ---
 
@@ -20,9 +20,9 @@ dokumentart: kanon
 | Feld | |
 |---|---|
 | **Lage** | Haselweg 12, Unterstadt, im Osten des Viertels nahe am Ambigatosring |
-| **Wohnfläche** | rund 85 m², dazu die alte Wohnung in der Scheune mit knapp 20 m² *(offen, genau mit dem Grundriss)* |
+| **Wohnfläche** | rund 94 m², dazu die alte Wohnung in der Scheune mit knapp 19 m² |
 | **Geschosse** | Erdgeschoss und Obergeschoss, darüber das Dachgeschoss |
-| **Zimmerzahl** | *(offen, folgt mit dem Grundriss)* |
+| **Zimmerzahl** | vier Zimmer, dazu Wohnküche und Bad |
 | **Grundstücksfläche** | 38 × 55 m, 2.090 m², davon 570 m² Schafweide |
 | **Baujahr** | um 1680 |
 | **Stil** | Steinhaus der Unterstadt aus grauem Kalkbruchstein, mit Fensterrahmen aus warmbraunem Sandstein und einem Dach aus schweren Kalksteinplatten |
@@ -53,8 +53,6 @@ Lageplan: `Plaene/Haselweg_12/Haselweg_12_Lageplan.svg`.
 
 ## 2 · Architektur
 
-*(Entwurf)*
-
 **Baukörper.** Ein kräftiges Steinhaus mit zwei Geschossen und Dachgeschoss, 10,2 × 6,3 m groß, mit der Längsseite zum Haselweg. Die Mauern sind gut einen halben Meter dick. Die Traufe liegt bei rund 5,4 m, der First bei 8,5 m.
 
 **Fassade.** Grauer Kalkbruchstein, in Lagen gesetzt und ohne Putz. Die Ecken sind aus großen, warmbraunen Sandsteinquadern gemauert, und aus demselben Sandstein ist jedes Fenster eingefasst. So hat das graue Haus lauter braune Rahmen. Am südlichen Giebel klettern Bernadettes Rosen bis unter die Fenster des Obergeschosses, am nördlichen wächst Efeu.
@@ -65,7 +63,7 @@ Lageplan: `Plaene/Haselweg_12/Haselweg_12_Lageplan.svg`.
 
 **Dach.** Ein Satteldach mit 45° Neigung, gedeckt mit schweren Kalksteinplatten, die nach oben hin kleiner werden. Moos und Flechten wachsen darauf in Grün und Gelb. An beiden Enden sind die Giebelmauern ein Stück über das Dach hinausgezogen und mit Steinplatten abgedeckt. Auf jeder Giebelspitze steht ein Schornstein aus Sandstein mit zwei Tonaufsätzen.
 
-**Scheune.** Aus demselben grauen Stein mit Steinplattendach, First bei rund 6 m. Zum Hof öffnet sich ein zweiflügeliges **Holztor in Ochsenblutrot**, 2,60 m breit, wie die Haustür gestrichen. Darüber sitzt die alte **Luke**, durch die früher das Heu hinaufkam. Heute ist sie ein Fenster, und dahinter steht Bernadettes Nähmaschine. An der nördlichen Schmalseite führen dreizehn ausgetretene Steinstufen vom Hof zur Tür der kleinen Wohnung hinauf. Auch diese Tür ist rot, und als einzige auf dem Grundstück hat sie einen Türklopfer.
+**Scheune.** Aus demselben grauen Stein mit Steinplattendach, First bei rund 6 m. Zum Hof öffnet sich ein zweiflügeliges **Holztor in Ochsenblutrot**, 2,60 m breit, wie die Haustür gestrichen. Darüber sitzt die alte **Luke**, durch die früher das Heu hinaufkam, unter einem eigenen kleinen Giebel. Heute ist sie ein Fenster, und dahinter steht Bernadettes Nähmaschine. An der nördlichen Schmalseite führen dreizehn ausgetretene Steinstufen vom Hof zur Tür der kleinen Wohnung hinauf. Auch diese Tür ist rot, und als einzige auf dem Grundstück hat sie einen Türklopfer.
 
 **Sauna.** Ein liegendes **Saunafass** aus dunklem Holz, 3 m lang und 2,20 m im Durchmesser, von schwarzen Stahlbändern zusammengehalten, mit Schindeln auf dem Rücken und einem kurzen Ofenrohr. Die Tür liegt zur Scheune hin, am anderen Ende schaut man durch ein großes rundes Fenster in den Garten. Umgekehrt schaut der Garten auch hinein, aber das hat Joëlle noch nie gestört.
 
@@ -74,3 +72,59 @@ Lageplan: `Plaene/Haselweg_12/Haselweg_12_Lageplan.svg`.
 **Zustand.** Haus und Scheune sind gepflegt. Der Stein ist sauber verfugt, die Fenster sind frisch gestrichen, und innen vor den alten Scheiben sitzt eine zweite Verglasung, damit es im Winter warm bleibt. An der Türschwelle sieht man, dass hier seit fast 350 Jahren Leute hineingehen.
 
 **Baugeschichte.** Haus und Scheune entstanden um 1680 und blieben von außen fast unverändert. Im Winter 2000, als Joëlle schwanger war, baute Hervé den Heuboden der Scheune zu einer Wohnung aus. Fertig wurde sie zwei Wochen vor Josefines Geburt. Seit dem Umzug ins Haus 2019 steht sie als Wohnung leer. Das Saunafass kam 2020 dazu, auf einem Anhänger, und der halbe Haselweg half beim Rollen.
+
+---
+
+## 3 · Grundriss und Flächenübersicht
+
+*(Entwurf)*
+
+**Erdgeschoss**
+
+| Raum | Fläche | Himmelsrichtung |
+|---|---|---|
+| Stube | 19,9 m² | Westen (Erker), Süden, Osten |
+| Wohnküche | 18,5 m² | Westen, Osten (Fenster und Hoftür) |
+| Diele | 5,4 m² | Westen (Haustür) |
+| **Erdgeschoss** | **43,8 m²** | |
+
+**Obergeschoss**
+
+| Raum | Fläche | Himmelsrichtung |
+|---|---|---|
+| Josefines Zimmer | 18,2 m² | Westen, Süden, Osten |
+| Joëlles Zimmer | 17,4 m² | Westen, Norden, Osten |
+| Bad | 4,6 m² | Westen |
+| Flur | 1,7 m² | Osten (Fenster an der Treppe) |
+| **Obergeschoss** | **41,9 m²** | |
+
+**Dachgeschoss**
+
+| Raum | Fläche | Himmelsrichtung |
+|---|---|---|
+| Schlafplatz | 11,4 m² | Süden |
+| **Dachgeschoss** | **11,4 m²** | |
+
+**Nebenflächen**
+
+| Fläche | Grundfläche | Himmelsrichtung |
+|---|---|---|
+| Speicher | 15,8 m² | Norden |
+| Kammer unter der Treppe | 1,4 m² | – |
+| Scheune | 18,9 m² | Westen (Tor) |
+| Scheunenwohnung | 18,9 m² | Westen (Luke), Norden (Tür) |
+| **Nebenflächen** | **55,0 m²** | |
+
+**Wohnfläche rund 94 m².** Unter dem Dach beginnt der Raum an Kniewänden von einem Meter Höhe, und die Streifen unter 2 m Höhe zählen nur zur Hälfte. Vom Schlafplatz bleiben so knapp 8 m². In der Mitte ist er 2,65 m hoch.
+
+**Erschließung.** Durch die Haustür kommt man in die **Diele**. Links geht es in die Wohnküche, rechts in die **Stube**, die von vorn bis hinten durch das ganze Haus reicht und den Erker hat. Beide Türen liegen einander genau gegenüber. Stehen sie offen, und das tun sie immer, sieht man vom Herd bis zum Sofa. Die **Wohnküche** reicht ebenfalls von der Straße bis zum Hof und hat ihre eigene rote Tür nach draußen. Unter der Treppe ist eine schmale **Kammer**.
+
+Die **Treppe** beginnt am Ende der Diele, macht eine halbe Drehung und kommt im **Flur** des Obergeschosses an. Er misst 1,7 m² und hat drei Türen: nach Süden die zu **Josefines Zimmer** mit dem Fenster zum Rosengarten, nach Norden die zu **Joëlles Zimmer** und dazwischen, zur Straße hin, die zum **Bad**. Es ist das einzige im Haus. Wer in der Mitte steht, erreicht alle drei Klinken, ohne einen Schritt zu machen. Für ein Gespräch von Bett zu Bett durch zwei offene Türen ist der Grundriss ideal, für ein Geheimnis eher nicht.
+
+Eine zweite Treppe über der ersten führt ins Dachgeschoss. Sie endet im **Speicher**, in dem die Truhen der Großeltern stehen. Durch ihn hindurch geht es nach Süden in den **Schlafplatz** für Besuch.
+
+**Durchgangsräume sind Wohnküche und Speicher.** Wer vom Hof kommt, also eigentlich alle, geht durch die Küche. Und wer oben unter dem Dach übernachtet, muss am Morgen erst an den Truhen und dann an zwei offenen Schlafzimmern vorbei.
+
+**Die Scheune** ist unten ein einziger Raum hinter dem Tor. Der Opel Rocks steht hinter dem rechten Torflügel, am linken vorbei kommt man zu Fuß hinein. Die **Scheunenwohnung** darüber erreicht man nur über die Außentreppe, von unten führt nichts hinauf. Auch sie hat nur diesen einen Raum, unter der Dachschräge und mit der Luke als einzigem Fenster. Gekocht, gegessen und gebadet wurde immer drüben im Haus. Als Kind lief Josefine deshalb jeden Abend im Schlafanzug über den Hof, bei Schnee in Gummistiefeln.
+
+**Pläne:** alle Geschosse und die Scheune unmöbliert in `Plaene/Haselweg_12/Haselweg_12_Grundrisse.svg` und möbliert in `Plaene/Haselweg_12/Haselweg_12_Grundrisse_moebliert.svg`, erzeugt von `Haselweg_12_Grundrisse.py`.

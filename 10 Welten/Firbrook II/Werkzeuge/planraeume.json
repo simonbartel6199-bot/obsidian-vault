@@ -1,6 +1,116 @@
 {
  "raeume": [
   {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Stube",
+   "flaeche": 19.9,
+   "wohnflaeche": 19.9,
+   "haus": "Haselweg_12",
+   "band": "Hausbuch_Haselweg_12",
+   "plan": "Haselweg_12_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Wohnküche",
+   "flaeche": 18.5,
+   "wohnflaeche": 18.5,
+   "haus": "Haselweg_12",
+   "band": "Hausbuch_Haselweg_12",
+   "plan": "Haselweg_12_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Diele",
+   "flaeche": 5.4,
+   "wohnflaeche": 5.4,
+   "haus": "Haselweg_12",
+   "band": "Hausbuch_Haselweg_12",
+   "plan": "Haselweg_12_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Kammer unter der Treppe",
+   "flaeche": 1.4,
+   "wohnflaeche": 0.0,
+   "haus": "Haselweg_12",
+   "band": "Hausbuch_Haselweg_12",
+   "plan": "Haselweg_12_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Josefines Zimmer",
+   "flaeche": 18.2,
+   "wohnflaeche": 18.2,
+   "haus": "Haselweg_12",
+   "band": "Hausbuch_Haselweg_12",
+   "plan": "Haselweg_12_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Joëlles Zimmer",
+   "flaeche": 17.4,
+   "wohnflaeche": 17.4,
+   "haus": "Haselweg_12",
+   "band": "Hausbuch_Haselweg_12",
+   "plan": "Haselweg_12_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Bad",
+   "flaeche": 4.6,
+   "wohnflaeche": 4.6,
+   "haus": "Haselweg_12",
+   "band": "Hausbuch_Haselweg_12",
+   "plan": "Haselweg_12_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Flur",
+   "flaeche": 1.7,
+   "wohnflaeche": 1.7,
+   "haus": "Haselweg_12",
+   "band": "Hausbuch_Haselweg_12",
+   "plan": "Haselweg_12_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Schlafplatz",
+   "flaeche": 11.4,
+   "wohnflaeche": 7.8,
+   "haus": "Haselweg_12",
+   "band": "Hausbuch_Haselweg_12",
+   "plan": "Haselweg_12_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Speicher",
+   "flaeche": 15.8,
+   "wohnflaeche": 0.0,
+   "haus": "Haselweg_12",
+   "band": "Hausbuch_Haselweg_12",
+   "plan": "Haselweg_12_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Scheune oben",
+   "raum": "Scheunenwohnung",
+   "flaeche": 18.9,
+   "wohnflaeche": 0.0,
+   "haus": "Haselweg_12",
+   "band": "Hausbuch_Haselweg_12",
+   "plan": "Haselweg_12_Grundrisse.py"
+  },
+  {
    "gebaeude": "Wohnhaus",
    "geschoss": "Erdgeschoss",
    "raum": "Diele mit Treppe",
