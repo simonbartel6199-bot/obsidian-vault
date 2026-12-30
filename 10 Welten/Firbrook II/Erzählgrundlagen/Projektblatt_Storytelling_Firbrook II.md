@@ -43,7 +43,7 @@ dokumentart: leitfaden
 | Simon Bartel | Mohnweg 18 | Kirchacker, Holzhaus außerhalb des Aubry-Rings | [[Hausbuch_Mohnweg_18 II\|Hausbuch Mohnweg 18]] |
 | Josefine Moulin | Haselweg 12 | Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter | [[Hausbuch_Haselweg_12 II\|Hausbuch Haselweg 12]] |
 | Seraphina Hudson | Speicherufer 6 | Neustadt, Dachwohnung in einem alten Speicherhaus | [[Wohnungsbuch_Speicherufer_6 II\|Wohnungsbuch Speicherufer 6]] |
-| Levi Keogh | Netzgasse 31 | Fischerwiek, Kammer unter dem Dach im blauen Haus von Forrest Gump | *(offen)* |
+| Levi Keogh | Netzgasse 31 | Fischerwiek, Kammer unter dem Dach im blauen Haus von Forrest Gump | [[Hausbuch_Netzgasse_31 II\|Hausbuch Netzgasse 31]] |
 | Fiora Lozano | Turoldgasse 9 | Neelville, altes Bauernhaus mit Stadel, zur Miete | *(offen)* |
 | Élianne Beauchamp | Ghislainestraße 23 | Gartenfeld, Dachwohnung in einem Backsteinhaus, zusammen mit ihrem Bruder Mathys | *(offen)* |
 

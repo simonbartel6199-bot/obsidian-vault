@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-19 -35 38 63" width="380" height="630">
+<!-- Lageplan Netzgasse 31, Maßstab 1 : 200, 1 m = 10 px -->
+<rect x="-19.00" y="-35.00" width="38.00" height="63.00" fill="#8fa87a" stroke="#2a2622" stroke-width="0" /><!-- Nachbargärten und gegenüber die Grünfläche -->
+<rect x="-19.00" y="8.70" width="38.00" height="7.00" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.12" /><!-- Netzgasse, 7 m, Katzenkopfpflaster mit Rinne in der Mitte -->
+<path d="M-19 12.2 L19 12.2" stroke="#cbbfa2" stroke-width="0.3"/><!-- Rinne -->
+<rect x="-14.00" y="-29.30" width="27.00" height="38.00" fill="#5f8a4a" stroke="#2a2622" stroke-width="0" fill-opacity="0.35"/><!-- Grundstück 27 x 38 m, 1.026 m² -->
+<rect x="7.20" y="1.50" width="3.00" height="7.20" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.12" /><!-- Stellplatz 3 x 7,2 m, Kies -->
+<rect x="7.80" y="3.20" width="1.77" height="3.92" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.12" /><!-- Renault 5, 3,92 x 1,77 m, Schnauze zum Garten -->
+<path d="M-0.8 8.7 L-0.8 4.1" fill="none" stroke="#cbbfa2" stroke-width="1.4"/><!-- Weg vom Gartentor zur Haustür, 1,4 m -->
+<path d="M-0.8 6.2 L7.2 6.2" fill="none" stroke="#cbbfa2" stroke-width="1.0"/><!-- Weg vom Stellplatz zur Haustür -->
+<path d="M8.7 1.5 L8.7 -5.6 L2.5 -5.6" fill="none" stroke="#cbbfa2" stroke-width="1.0"/><!-- Weg am östlichen Giebel vorbei in den Garten -->
+<path d="M-0.8 6.2 L-7.9 6.2 L-7.9 -5.6 L2.5 -5.6" fill="none" stroke="#cbbfa2" stroke-width="1.0"/><!-- Weg an den Tonnen vorbei am westlichen Giebel in den Garten -->
+<path d="M1.5 -4.1 L1.5 -5.6 M2.5 -5.6 L2.5 -12.2" fill="none" stroke="#cbbfa2" stroke-width="1.0"/><!-- Weg von der Gartentür zum Netzschuppen -->
+<path d="M-3.8 -14.0 L-3.8 -5.6" fill="none" stroke="#cbbfa2" stroke-width="0.6"/><!-- Weg an den Beeten -->
+<rect x="-6.50" y="-4.10" width="13.00" height="8.20" fill="#c07a52" stroke="#2a2622" stroke-width="0.3" /><!-- Wohnhaus 13 x 8,2 m, Fischerhaus -->
+<path d="M-6.5 0 L6.5 0" stroke="#2a2622" stroke-width="0.1"/><!-- First -->
+<rect x="-3.90" y="4.15" width="1.80" height="0.50" fill="#5c5442" stroke="#2a2622" stroke-width="0.06" /><!-- Bank vor dem Haus, 1,8 m -->
+<rect x="-7.15" y="-1.60" width="0.60" height="0.60" fill="#5c5442" stroke="#2a2622" stroke-width="0.06" /><!-- Mülltonne am westlichen Giebel -->
+<rect x="-7.15" y="-0.90" width="0.60" height="0.60" fill="#5c5442" stroke="#2a2622" stroke-width="0.06" /><!-- Mülltonne am westlichen Giebel -->
+<rect x="-7.15" y="-0.20" width="0.60" height="0.60" fill="#5c5442" stroke="#2a2622" stroke-width="0.06" /><!-- Mülltonne am westlichen Giebel -->
+<rect x="-7.15" y="0.50" width="0.60" height="0.60" fill="#5c5442" stroke="#2a2622" stroke-width="0.06" /><!-- Mülltonne am westlichen Giebel -->
+<rect x="-0.30" y="-17.30" width="5.50" height="3.50" fill="#8a1216" stroke="#2a2622" stroke-width="0.25" fill-opacity="0.8"/><!-- Netzschuppen 5,5 x 3,5 m, Holz, schwedischrot -->
+<rect x="-0.30" y="-13.80" width="5.50" height="1.60" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.12" /><!-- Vordach des Netzschuppens, 5,5 x 1,6 m -->
+<rect x="-12.50" y="-14.00" width="8.00" height="1.20" fill="#5c5442" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.45"/><!-- Gemüsebeet 8 x 1,2 m -->
+<rect x="-12.50" y="-12.20" width="8.00" height="1.20" fill="#5c5442" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.45"/><!-- Gemüsebeet 8 x 1,2 m -->
+<rect x="-12.50" y="-10.40" width="8.00" height="1.20" fill="#5c5442" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.45"/><!-- Gemüsebeet 8 x 1,2 m -->
+<rect x="-12.50" y="-8.60" width="8.00" height="1.20" fill="#5c5442" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.45"/><!-- Gemüsebeet 8 x 1,2 m -->
+<rect x="6.60" y="-11.50" width="2.50" height="2.00" fill="#5c5442" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.3"/><!-- Beet mit Glockenblumen 2,5 x 2 m -->
+<rect x="0.20" y="-19.20" width="4.50" height="1.50" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.1" /><!-- Moosbeet im Schatten des Schuppens 4,5 x 1,5 m -->
+<circle cx="-8" cy="-22.5" r="3.0" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.1"/><!-- Apfelbaum, Krone Ø 6 m -->
+<circle cx="-8" cy="-22.5" r="0.2" fill="#5c5442"/>
+<circle cx="-1" cy="-25.3" r="2.6" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.1"/><!-- Birnbaum, Krone Ø 5,2 m -->
+<circle cx="-1" cy="-25.3" r="0.2" fill="#5c5442"/>
+<circle cx="8" cy="-22" r="3.2" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.1"/><!-- Kirschbaum, Krone Ø 6,4 m -->
+<circle cx="8" cy="-22" r="0.2" fill="#5c5442"/>
+<path d="M-14.0 8.7 L-1.6 8.7 M0 8.7 L7.2 8.7 M10.2 8.7 L13.0 8.7 L13.0 -29.3 L-14.0 -29.3 L-14.0 8.7" fill="none" stroke="#5c5442" stroke-width="0.25" stroke-dasharray="0.5 0.25"/><!-- niedriger Lattenzaun, offen am Gartentor und am Stellplatz -->
+<text x="-10" y="14.299999999999999" font-family="Georgia, serif" font-size="1.3" fill="#1a1a1a" text-anchor="middle" font-style="italic">Netzgasse</text>
+<text x="0" y="17.7" font-family="Georgia, serif" font-size="0.95" fill="#5a584f" text-anchor="middle" font-style="italic">gegenüber die Grünfläche</text>
+<text x="0" y="-1.1" font-family="Georgia, serif" font-size="0.95" fill="#1a1a1a" text-anchor="middle" >Wohnhaus</text>
+<text x="0" y="1.7" font-family="Georgia, serif" font-size="0.8" fill="#1a1a1a" text-anchor="middle" >13 × 8,2 m</text>
+<text x="-3" y="5.55" font-family="Georgia, serif" font-size="0.75" fill="#1a1a1a" text-anchor="middle" >Bank</text>
+<text x="-9.3" y="0" font-family="Georgia, serif" font-size="0.75" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90 -9.3 0)">Tonnen</text>
+<text x="8.95" y="5.2" font-family="Georgia, serif" font-size="0.75" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90 8.95 5.2)">Renault</text>
+<text x="11.6" y="5.2" font-family="Georgia, serif" font-size="0.75" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90 11.6 5.2)">Stellplatz</text>
+<text x="2.45" y="-15.2" font-family="Georgia, serif" font-size="0.7" fill="#f4f1ea" text-anchor="middle" >Netzschuppen</text>
+<text x="4.7" y="-11.2" font-family="Georgia, serif" font-size="0.7" fill="#1a1a1a" text-anchor="middle" >Vordach</text>
+<text x="-8.5" y="-14.6" font-family="Georgia, serif" font-size="0.9" fill="#1a1a1a" text-anchor="middle" >Gemüse</text>
+<text x="7.85" y="-8.6" font-family="Georgia, serif" font-size="0.75" fill="#1a1a1a" text-anchor="middle" >Glockenblumen</text>
+<text x="2.45" y="-19.6" font-family="Georgia, serif" font-size="0.75" fill="#1a1a1a" text-anchor="middle" >Moos</text>
+<text x="-8" y="-18.6" font-family="Georgia, serif" font-size="0.85" fill="#1a1a1a" text-anchor="middle" >Apfel</text>
+<text x="-1" y="-21.9" font-family="Georgia, serif" font-size="0.85" fill="#1a1a1a" text-anchor="middle" >Birne</text>
+<text x="8" y="-17.9" font-family="Georgia, serif" font-size="0.85" fill="#1a1a1a" text-anchor="middle" >Kirsche</text>
+<text x="5" y="-27.6" font-family="Georgia, serif" font-size="0.95" fill="#5a584f" text-anchor="middle" font-style="italic">Wiese</text>
+<text x="-0.5" y="-30.1" font-family="Georgia, serif" font-size="0.85" fill="#5a584f" text-anchor="middle" >27 m</text>
+<text x="-14.6" y="-10" font-family="Georgia, serif" font-size="0.85" fill="#5a584f" text-anchor="middle" transform="rotate(-90 -14.6 -10)">38 m</text>
+<g transform="translate(16.2 -30)"><path d="M0 -1.9 L0.7 1 L0 0.5 L-0.7 1 Z" fill="#2a2622"/><text x="0" y="-2.2" font-family="Georgia, serif" font-size="1.1" text-anchor="middle" fill="#1a1a1a">N</text></g><!-- Nordpfeil -->
+<rect x="-14.0" y="24" width="10" height="0.35" fill="#2a2622"/><!-- Maßstabsleiste 10 m -->
+<text x="-9.0" y="23.6" font-family="Georgia, serif" font-size="0.85" fill="#1a1a1a" text-anchor="middle" >10 m</text>
+<text x="-0.5" y="27" font-family="Georgia, serif" font-size="1.4" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Netzgasse 31 · Lageplan</text>
+</svg>
