@@ -89,7 +89,6 @@ An einem Freitag können fünf der sechs in derselben Halle stehen, und keiner v
 - **Josefine ↔ Levi** — grüßen sich seit Monaten im Lager 9, wenn Simon dabei ist; Levi hat ihren Namen nicht verstanden und traut sich nicht, noch einmal zu fragen.
 - **Simon ↔ Élianne** — kennen sich nur vom Sehen aus dem Lager 9; einmal trugen sie das gleiche Shirt und hoben die Gläser, den Namen des anderen kennt keiner.
 - **Levi ↔ Élianne** — kennen sich nur vom Sehen, vom selben Abend; er wüsste gern, woher sie ihr Shirt hat, und dass sie guttural singen kann, weiß weder er noch Simon.
-
 - **Josefine ↔ Élianne** — kennen sich beim Vornamen von der Bar im Lager 9; Josefine könnte ihr sagen, wer „die Zwillinge“ sind, nur hat Élianne nie gefragt.
 - **Seraphina ↔ Élianne** — kennen sich vom Sehen, weil beide im Lager 9 weit vorn stehen; die Namen kennen sie nicht.
 
