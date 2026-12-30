@@ -6,6 +6,63 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `91797845` Gesamtkarte der Lundharde: Sandhörn 1:1 mit Hausnummern, Registern und Haltestellen (#6)
+
+**Orte und Bauwerke** (51)
+
+> [!note]- Alle Änderungen
+> - Alte Waage (Frederikskoog): gf_bis 3034 → 3033; gf_von 3010 → 3009
+> - **neu:** Am Yachthafen 1 (Hafenmeisterei) (adresse)
+> - Bahnhof Frederikskoog: gf_bis 3080 → 3079; gf_von 3059 → 3058
+> - Bahnhof Sandhörn: adresse – → Dorfstraße 1; gf_bis 2835 → 2834; gf_von 2822 → 2821; Adresse – → Dorfstraße 1
+> - Campingplatz am See (Lundharde): gf_bis 3327 → 3326; gf_von 3322 → 3321
+> - Campingplatz an der Küste (Lundharde): gf_bis 3321 → 3320; gf_von 3316 → 3315
+> - Der Bunker (Norderhavn): gf_bis 3225 → 3224; gf_von 3212 → 3211
+> - DGzRS-Station Bakendorp: gf_bis 2749 → 2748; gf_von 2738 → 2737
+> - Die vierzehn Hallenhäuser (Lundharde): gf_bis 2969 → 2968; gf_von 2952 → 2951
+> - Dorflinde Osterlund: gf_bis 2981 → 2980; gf_von 2970 → 2969
+> - **neu:** Dorfstraße 1 (adresse)
+> - **neu:** Dorfstraße 6 (adresse)
+> - Feuerwache Frederikskoog: gf_bis 3110 → 3109; gf_von 3081 → 3080
+> - Feuerwache Sandhörn: gf_bis 3211 → 3210; gf_von 3201 → 3200
+> - Feuerwehrhaus Bakendorp: gf_bis 2805 → 2804; gf_von 2796 → 2795
+> - Fähranleger Skandinavien (Norderhavn): gf_bis 3154 → 3153; gf_von 3133 → 3132
+> - Gemeinschaftsschule Frederikskoog: gf_bis 3282 → 3281; gf_von 3266 → 3265
+> - Gerätehaus Holtum: gf_bis 2931 → 2930; gf_von 2921 → 2920
+> - Gerätehaus Langby: gf_bis 3306 → 3305; gf_von 3292 → 3291
+> - Grachtenhäuser Frederikskoog: gf_bis 3132 → 3131; gf_von 3111 → 3110
+> - Grundschule Bakendorp: gf_bis 2795 → 2794; gf_von 2788 → 2787
+> - Grundschule Frederikskoog: gf_bis 3265 → 3264; gf_von 3257 → 3256
+> - Grüne Fassaden des Hafenviertels (Sandhörn): gf_bis 3233 → 3232; gf_von 3226 → 3225
+> - Haus Rickmers (Langby): gf_bis 3368 → 3367; gf_von 3361 → 3360
+> - Haus Seifert-Thoms (Sandhörn): adresse – → Hinterweg 23; Baustil – → Adresse: Hinterweg 23; gf_bis 3360 → 3359; gf_von 3353 → 3352; Adresse – → Hinterweg 23
+> - **neu:** Hinterweg 23 (adresse)
+> - Hummerbuden Bakendorp: gf_bis 2737 → 2736; gf_von 2720 → 2719
+> - Häuser der Langen Straße (Langby): gf_bis 2920 → 2919; gf_von 2895 → 2894
+> - Inselhafen Bakendorp: gf_bis 2719 → 2718; gf_von 2704 → 2703
+> - Kirche Bakendorp: gf_bis 2787 → 2786; gf_von 2750 → 2749
+> - Kirche Frederikskoog: gf_bis 3058 → 3057; gf_von 3035 → 3034
+> - Kirche Sandhörn: gf_bis 2821 → 2820; gf_von 2806 → 2805
+> - Kleiner Hafen (Frederikskoog): gf_bis 3352 → 3351; gf_von 3345 → 3344
+> - Kreuzfahrtkai (Norderhavn): gf_bis 3164 → 3163; gf_von 3155 → 3154
+> - Leuchtturm Sandhörn: adresse – → Leuchtturmweg 1 (Turm), 2 (Nebenhaus); Baustil Stil: Backsteinturm · → Stil: Backsteinturm; gf_bis 2703 → 2702; Adresse – → Leuchtturmweg 1 (Turm), 2 (Nebenhaus); stil – → Backsteinturm; Zeit – → um 1900
+> - **neu:** Leuchtturmweg 1 (adresse)
+> - **neu:** Leuchtturmweg 1 (Turm), 2 (Nebenhaus) (adresse)
+> - Mennonitenhaus (Frederikskoog): gf_bis 3009 → 3008; gf_von 2982 → 2981
+> - Norderhavn (K-41): gf_bis 3333 → 3332; gf_von 3328 → 3327
+> - Rathaus Frederikskoog: gf_bis 3256 → 3255; gf_von 3242 → 3241
+> - Reetgedeckte Waldhäuser (Lundharde): gf_bis 2951 → 2950; gf_von 2932 → 2931
+> - Schifferkirche Langby: gf_bis 2894 → 2893; gf_von 2849 → 2848
+> - Schifferschule Langby: gf_bis 3291 → 3290; gf_von 3283 → 3282
+> - Seniorenheim Koogblick (Frederikskoog): gf_bis 3241 → 3240; gf_von 3234 → 3233
+> - Silos und Schüttgutliegeplatz (Norderhavn): gf_bis 3186 → 3185; gf_von 3177 → 3176
+> - Sundbrücke (Norderhavn): gf_bis 3200 → 3199; gf_von 3187 → 3186
+> - Sundschule Sandhörn: adresse – → Dorfstraße 6; gf_bis 3315 → 3314; gf_von 3307 → 3306; Adresse – → Dorfstraße 6
+> - Werft Norderhavn: gf_bis 3176 → 3175; gf_von 3165 → 3164
+> - Wohnung Lindqvist (Frederikskoog): gf_bis 3376 → 3375; gf_von 3369 → 3368
+> - Yachthafen Frederikskoog: gf_bis 3344 → 3343; gf_von 3334 → 3333
+> - Yachthafen Sandhörn: adresse – → Am Yachthafen 1 (Hafenmeisterei); Baustil – → Adresse: Am Yachthafen 1 (Hafenmeisterei); gf_bis 2848 → 2847; gf_von 2836 → 2835; Adresse – → Am Yachthafen 1 (Hafenmeisterei)
+
 ## 2026-12-30 · `98065df6` Gesamtkarte der Lundharde: Frederikskoog 1:1 mit Hausnummern, Registern und Haltestellen (#5)
 
 **Orte und Bauwerke** (24)

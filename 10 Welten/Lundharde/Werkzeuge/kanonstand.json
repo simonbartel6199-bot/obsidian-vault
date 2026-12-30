@@ -25,11 +25,15 @@
 "K-02": {
 "art": "bauwerk",
 "f": {
+"adresse": "Leuchtturmweg 1 (Turm), 2 (Nebenhaus)",
 "baujahre": "Baujahr: um 1900",
-"baustil": "Stil: Backsteinturm ·",
+"baustil": "Stil: Backsteinturm",
 "geschosse": "1",
-"gf_bis": "2703",
+"gf_bis": "2702",
 "gf_von": "2643",
+"hat_adresse": [
+"Leuchtturmweg 1 (Turm), 2 (Nebenhaus)"
+],
 "liegt_in": [
 "Sandhörn"
 ],
@@ -38,7 +42,9 @@
 "Reet"
 ],
 "nummer": "K-02",
-"stufe": "A"
+"stil": "Backsteinturm",
+"stufe": "A",
+"zeit": "um 1900"
 },
 "name": "Leuchtturm Sandhörn"
 },
@@ -47,8 +53,8 @@
 "f": {
 "baujahre": "Baujahr: Wiederaufbau nach der Sturmflut 1962",
 "baustil": "Stil: Zweckbau, Hafenanlage",
-"gf_bis": "2719",
-"gf_von": "2704",
+"gf_bis": "2718",
+"gf_von": "2703",
 "liegt_in": [
 "Bakendorp"
 ],
@@ -66,8 +72,8 @@
 "adresse": "Dorfstraße 8",
 "baujahre": "Baujahr: 14./15. Jahrhundert",
 "baustil": "Stil: schlichte Dorfkirche",
-"gf_bis": "2821",
-"gf_von": "2806",
+"gf_bis": "2820",
+"gf_von": "2805",
 "hat_adresse": [
 "Dorfstraße 8"
 ],
@@ -88,10 +94,14 @@
 "K-05": {
 "art": "bauwerk",
 "f": {
+"adresse": "Dorfstraße 1",
 "baujahre": "Baujahr: um 1900",
 "baustil": "Stil: Backstein-Bahnhofsgebäude",
-"gf_bis": "2835",
-"gf_von": "2822",
+"gf_bis": "2834",
+"gf_von": "2821",
+"hat_adresse": [
+"Dorfstraße 1"
+],
 "liegt_in": [
 "Sandhörn"
 ],
@@ -109,9 +119,14 @@
 "K-06": {
 "art": "bauwerk",
 "f": {
+"adresse": "Am Yachthafen 1 (Hafenmeisterei)",
 "baujahre": "Standort: Hafenviertel",
-"gf_bis": "2848",
-"gf_von": "2836",
+"baustil": "Adresse: Am Yachthafen 1 (Hafenmeisterei)",
+"gf_bis": "2847",
+"gf_von": "2835",
+"hat_adresse": [
+"Am Yachthafen 1 (Hafenmeisterei)"
+],
 "liegt_in": [
 "Sandhörn"
 ],
@@ -128,8 +143,8 @@
 "baujahre": "Baujahr: 14. Jahrhundert",
 "baustil": "Stil: einschiffige Feldsteinkirche",
 "dach": "Satteldach",
-"gf_bis": "2894",
-"gf_von": "2849",
+"gf_bis": "2893",
+"gf_von": "2848",
 "hat_adresse": [
 "Lange Straße 12"
 ],
@@ -152,8 +167,8 @@
 "art": "bauwerk",
 "f": {
 "baujahre": "Standort: Innendorf Langby, entlang der Langen Straße",
-"gf_bis": "2920",
-"gf_von": "2895",
+"gf_bis": "2919",
+"gf_von": "2894",
 "liegt_in": [
 "Langby"
 ],
@@ -167,8 +182,8 @@
 "art": "bauwerk",
 "f": {
 "baujahre": "Standort: im Ort, aber ohne zentrale Lage",
-"gf_bis": "2931",
-"gf_von": "2921",
+"gf_bis": "2930",
+"gf_von": "2920",
 "liegt_in": [
 "Holtum"
 ],
@@ -183,8 +198,8 @@
 "f": {
 "baujahre": "Standort: verstreut über die Streusiedlung",
 "geschosse": "1",
-"gf_bis": "2951",
-"gf_von": "2932",
+"gf_bis": "2950",
+"gf_von": "2931",
 "liegt_in": "[[Lundharde]]",
 "material": [
 "Backstein",
@@ -200,8 +215,8 @@
 "art": "bauwerk",
 "f": {
 "baujahre": "Standort: im Ring um den Dorfplatz",
-"gf_bis": "2969",
-"gf_von": "2952",
+"gf_bis": "2968",
+"gf_von": "2951",
 "liegt_in": "[[Lundharde]]",
 "material": [
 "Backstein",
@@ -216,8 +231,8 @@
 "art": "bauwerk",
 "f": {
 "baujahre": "Standort: Mitte des Dorfplatzes",
-"gf_bis": "2981",
-"gf_von": "2970",
+"gf_bis": "2980",
+"gf_von": "2969",
 "liegt_in": [
 "Osterlund"
 ],
@@ -236,8 +251,8 @@
 "Satteldach",
 "Treppengiebel"
 ],
-"gf_bis": "3009",
-"gf_von": "2982",
+"gf_bis": "3008",
+"gf_von": "2981",
 "hat_adresse": [
 "Prinzenstraße 28"
 ],
@@ -260,8 +275,8 @@
 "baustil": "Stil: Backstein-Kaufmannsbau",
 "dach": "Treppengiebel",
 "geschosse": "2",
-"gf_bis": "3034",
-"gf_von": "3010",
+"gf_bis": "3033",
+"gf_von": "3009",
 "hat_adresse": [
 "Marktplatz 1"
 ],
@@ -286,8 +301,8 @@
 "baujahre": "Baujahr: Ende 19. Jahrhundert (Neugotik)",
 "baustil": "Stil: schlichte Backsteingotik",
 "dach": "Satteldach",
-"gf_bis": "3058",
-"gf_von": "3035",
+"gf_bis": "3057",
+"gf_von": "3034",
 "hat_adresse": [
 "Marktplatz 13"
 ],
@@ -308,8 +323,8 @@
 "adresse": "Westersielzug 49",
 "baujahre": "Baujahr: um 1900",
 "baustil": "Stil: Backstein-Bahnhofsgebäude",
-"gf_bis": "3080",
-"gf_von": "3059",
+"gf_bis": "3079",
+"gf_von": "3058",
 "hat_adresse": [
 "Westersielzug 49"
 ],
@@ -331,8 +346,8 @@
 "baujahre": "Baujahr: 20. Jahrhundert",
 "baustil": "Stil: Zweckbau",
 "dach": "Satteldach",
-"gf_bis": "3110",
-"gf_von": "3081",
+"gf_bis": "3109",
+"gf_von": "3080",
 "hat_adresse": [
 "Ostergracht 181"
 ],
@@ -352,8 +367,8 @@
 "f": {
 "baujahre": "Standort: Wester- und Ostergracht, Frederikskoog",
 "dach": "Treppengiebel",
-"gf_bis": "3132",
-"gf_von": "3111",
+"gf_bis": "3131",
+"gf_von": "3110",
 "liegt_in": [
 "Frederikskoog"
 ],
@@ -369,8 +384,8 @@
 "baujahre": "Baujahr: 20. Jahrhundert, mehrfach erweitert",
 "baustil": "Stil: Zweckbau",
 "geschosse": "2",
-"gf_bis": "3154",
-"gf_von": "3133",
+"gf_bis": "3153",
+"gf_von": "3132",
 "liegt_in": [
 "Norderhavn"
 ],
@@ -386,8 +401,8 @@
 "f": {
 "baujahre": "Baujahr: späteres 20. Jahrhundert",
 "baustil": "Stil: Hafen-Zweckbau, Terminal",
-"gf_bis": "3164",
-"gf_von": "3155",
+"gf_bis": "3163",
+"gf_von": "3154",
 "liegt_in": [
 "Norderhavn"
 ],
@@ -404,8 +419,8 @@
 "f": {
 "baujahre": "Baujahr: 20. Jahrhundert",
 "baustil": "Stil: Werftanlage, Zweckbau",
-"gf_bis": "3176",
-"gf_von": "3165",
+"gf_bis": "3175",
+"gf_von": "3164",
 "liegt_in": [
 "Norderhavn"
 ],
@@ -420,8 +435,8 @@
 "art": "bauwerk",
 "f": {
 "baujahre": "Standort: neben Nord- und Südbecken, Norderhavn",
-"gf_bis": "3186",
-"gf_von": "3177",
+"gf_bis": "3185",
+"gf_von": "3176",
 "liegt_in": [
 "Norderhavn"
 ],
@@ -435,8 +450,8 @@
 "f": {
 "baujahre": "Baujahr: mit der Bahnstrecke, spätes 19. Jahrhundert",
 "baustil": "Stil: Stahlfachwerk-Drehbrücke",
-"gf_bis": "3200",
-"gf_von": "3187",
+"gf_bis": "3199",
+"gf_von": "3186",
 "liegt_in": [
 "Norderhavn"
 ],
@@ -454,8 +469,8 @@
 "adresse": "Dorfstraße 2",
 "baujahre": "Baujahr: passend zum Dorfteil, 19./20. Jahrhundert",
 "baustil": "Stil: Steinbau wie die übrigen Dorfteil-Häuser",
-"gf_bis": "3211",
-"gf_von": "3201",
+"gf_bis": "3210",
+"gf_von": "3200",
 "hat_adresse": [
 "Dorfstraße 2"
 ],
@@ -476,8 +491,8 @@
 "adresse": "Hafengasse 1",
 "baujahre": "Baujahr: spätes 19. Jahrhundert",
 "baustil": "Stil: bunte Holzbuden, eigenständig",
-"gf_bis": "2737",
-"gf_von": "2720",
+"gf_bis": "2736",
+"gf_von": "2719",
 "hat_adresse": [
 "Hafengasse 1"
 ],
@@ -497,8 +512,8 @@
 "adresse": "Hafengasse 3",
 "baujahre": "Baujahr: nach 1962",
 "baustil": "Stil: Backstein, dem Dorf angepasst",
-"gf_bis": "2749",
-"gf_von": "2738",
+"gf_bis": "2748",
+"gf_von": "2737",
 "hat_adresse": [
 "Hafengasse 3"
 ],
@@ -519,8 +534,8 @@
 "adresse": "Kirchgasse 1",
 "baujahre": "Baujahr: um 1770",
 "baustil": "Stil: turmlose spätbarocke Backsteinsaalkirche mit Reetdach und Dachreiter",
-"gf_bis": "2787",
-"gf_von": "2750",
+"gf_bis": "2786",
+"gf_von": "2749",
 "hat_adresse": [
 "Kirchgasse 1"
 ],
@@ -545,8 +560,8 @@
 "adresse": "Deichweg 8",
 "baujahre": "Baujahr: um 1900",
 "baustil": "Stil: Backstein mit Reetdach, wie die Wohnhäuser des Dorfs",
-"gf_bis": "2795",
-"gf_von": "2788",
+"gf_bis": "2794",
+"gf_von": "2787",
 "hat_adresse": [
 "Deichweg 8"
 ],
@@ -570,8 +585,8 @@
 "adresse": "Deichweg 3",
 "baujahre": "Baujahr: frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein mit Reetdach, wie die Wohnhäuser des Dorfs",
-"gf_bis": "2805",
-"gf_von": "2796",
+"gf_bis": "2804",
+"gf_von": "2795",
 "hat_adresse": [
 "Deichweg 3"
 ],
@@ -594,8 +609,8 @@
 "f": {
 "baujahre": "Baujahr: Lagerhalle, frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein-Industriebau",
-"gf_bis": "3225",
-"gf_von": "3212",
+"gf_bis": "3224",
+"gf_von": "3211",
 "liegt_in": [
 "Norderhavn"
 ],
@@ -615,8 +630,8 @@
 "f": {
 "baujahre": "Standort: Sandhörn, Hafenviertel",
 "baustil": "Ensemble, keine Einzeladresse",
-"gf_bis": "3233",
-"gf_von": "3226",
+"gf_bis": "3232",
+"gf_von": "3225",
 "liegt_in": [
 "Sandhörn"
 ],
@@ -636,8 +651,8 @@
 "adresse": "Prinzenstraße 49",
 "baujahre": "Baujahr: Giebelhaus holländischer Prägung, Umbau zum Pflegeheim",
 "baustil": "Standort: Frederikskoog, Innendorf, Prinzenstraße",
-"gf_bis": "3241",
-"gf_von": "3234",
+"gf_bis": "3240",
+"gf_von": "3233",
 "hat_adresse": [
 "Prinzenstraße 49"
 ],
@@ -657,8 +672,8 @@
 "baujahre": "Baujahr: 18. Jahrhundert als Kaufmannshaus",
 "baustil": "Stil: Treppengiebel, holländische Moppen, Sandsteingiebel",
 "dach": "Treppengiebel",
-"gf_bis": "3256",
-"gf_von": "3242",
+"gf_bis": "3255",
+"gf_von": "3241",
 "hat_adresse": [
 "Marktplatz 20"
 ],
@@ -680,8 +695,8 @@
 "baujahre": "Baujahr: 19. Jahrhundert",
 "baustil": "Stil: Treppengiebel, holländische Moppen",
 "dach": "Treppengiebel",
-"gf_bis": "3265",
-"gf_von": "3257",
+"gf_bis": "3264",
+"gf_von": "3256",
 "hat_adresse": [
 "Freiheitsstraße 2"
 ],
@@ -703,8 +718,8 @@
 "baujahre": "Baujahr: frühes 20. Jahrhundert",
 "baustil": "Stil: Treppengiebel, holländische Moppen, Sandsteingiebel",
 "dach": "Treppengiebel",
-"gf_bis": "3282",
-"gf_von": "3266",
+"gf_bis": "3281",
+"gf_von": "3265",
 "hat_adresse": [
 "Freiheitsstraße 6"
 ],
@@ -728,8 +743,8 @@
 "adresse": "Bahnhofsgasse 24",
 "baujahre": "Baujahr: frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein-Villenbau, Außendorf-Charakter",
-"gf_bis": "3291",
-"gf_von": "3283",
+"gf_bis": "3290",
+"gf_von": "3282",
 "hat_adresse": [
 "Bahnhofsgasse 24"
 ],
@@ -750,8 +765,8 @@
 "adresse": "15. Gasse 6",
 "baujahre": "Baujahr: frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein-Villenbau, Außendorf-Charakter",
-"gf_bis": "3306",
-"gf_von": "3292",
+"gf_bis": "3305",
+"gf_von": "3291",
 "hat_adresse": [
 "15. Gasse 6"
 ],
@@ -769,10 +784,14 @@
 "K-38": {
 "art": "bauwerk",
 "f": {
+"adresse": "Dorfstraße 6",
 "baujahre": "Baujahr: 19. Jahrhundert",
 "baustil": "Stil: Bruchstein mit Sandsteingewänden, Steinplattendach",
-"gf_bis": "3315",
-"gf_von": "3307",
+"gf_bis": "3314",
+"gf_von": "3306",
+"hat_adresse": [
+"Dorfstraße 6"
+],
 "liegt_in": [
 "Sandhörn"
 ],
@@ -790,8 +809,8 @@
 "K-39": {
 "art": "bauwerk",
 "f": {
-"gf_bis": "3321",
-"gf_von": "3316",
+"gf_bis": "3320",
+"gf_von": "3315",
 "liegt_in": "[[Lundharde]]",
 "nummer": "K-39",
 "stufe": "—"
@@ -801,8 +820,8 @@
 "K-40": {
 "art": "bauwerk",
 "f": {
-"gf_bis": "3327",
-"gf_von": "3322",
+"gf_bis": "3326",
+"gf_von": "3321",
 "liegt_in": "[[Lundharde]]",
 "nummer": "K-40",
 "stufe": "—"
@@ -812,8 +831,8 @@
 "K-41": {
 "art": "bauwerk",
 "f": {
-"gf_bis": "3333",
-"gf_von": "3328",
+"gf_bis": "3332",
+"gf_von": "3327",
 "liegt_in": [
 "Norderhavn"
 ],
@@ -828,8 +847,8 @@
 "adresse": "Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)",
 "baujahre": "Standort: östlich des Ortsrasters an der Lehne, am Ende der Fährlinie",
 "baustil": "Adresse: Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)",
-"gf_bis": "3344",
-"gf_von": "3334",
+"gf_bis": "3343",
+"gf_von": "3333",
 "hat_adresse": [
 "Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)"
 ],
@@ -847,8 +866,8 @@
 "adresse": "Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)",
 "baujahre": "Standort: an der Lehne, nordöstlich von Frederikskoog",
 "baustil": "Adresse: Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)",
-"gf_bis": "3352",
-"gf_von": "3345",
+"gf_bis": "3351",
+"gf_von": "3344",
 "hat_adresse": [
 "Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)"
 ],
@@ -863,9 +882,14 @@
 "K-44": {
 "art": "bauwerk",
 "f": {
+"adresse": "Hinterweg 23",
 "baujahre": "Standort: oberer Dorfteil von Sandhörn",
-"gf_bis": "3360",
-"gf_von": "3353",
+"baustil": "Adresse: Hinterweg 23",
+"gf_bis": "3359",
+"gf_von": "3352",
+"hat_adresse": [
+"Hinterweg 23"
+],
 "liegt_in": [
 "Sandhörn"
 ],
@@ -880,8 +904,8 @@
 "adresse": "2. Gasse 33",
 "baujahre": "Standort: 2. Gasse, Außendorf Langby, an der Bardau",
 "baustil": "Adresse: 2. Gasse 33",
-"gf_bis": "3368",
-"gf_von": "3361",
+"gf_bis": "3367",
+"gf_von": "3360",
 "hat_adresse": [
 "2. Gasse 33"
 ],
@@ -899,8 +923,8 @@
 "adresse": "Westergracht 245",
 "baujahre": "Standort: im historischen Grachtenraster von Frederikskoog",
 "baustil": "Adresse: Westergracht 245",
-"gf_bis": "3376",
-"gf_von": "3369",
+"gf_bis": "3375",
+"gf_von": "3368",
 "hat_adresse": [
 "Westergracht 245"
 ],
@@ -1391,6 +1415,36 @@
 "art": "adresse",
 "f": {},
 "name": "Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)"
+},
+"LU-A-00105": {
+"art": "adresse",
+"f": {},
+"name": "Leuchtturmweg 1"
+},
+"LU-A-00106": {
+"art": "adresse",
+"f": {},
+"name": "Dorfstraße 1"
+},
+"LU-A-00107": {
+"art": "adresse",
+"f": {},
+"name": "Dorfstraße 6"
+},
+"LU-A-00108": {
+"art": "adresse",
+"f": {},
+"name": "Hinterweg 23"
+},
+"LU-A-00109": {
+"art": "adresse",
+"f": {},
+"name": "Am Yachthafen 1 (Hafenmeisterei)"
+},
+"LU-A-00110": {
+"art": "adresse",
+"f": {},
+"name": "Leuchtturmweg 1 (Turm), 2 (Nebenhaus)"
 },
 "LU-F-00001": {
 "art": "fest",
