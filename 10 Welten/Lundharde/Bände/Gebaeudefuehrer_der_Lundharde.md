@@ -2919,7 +2919,7 @@ Ein **Saal**, kein Seitenschiff, **Empore im Westen**, kleiner Turm mit Glocke.
 
 ### K-09 · Gerätehaus Holtum · **C**
 
-*Standort: im Ort, aber ohne zentrale Lage*
+*Standort: im Ort, aber ohne zentrale Lage · Adresse: Sandweg 101*
 
 - **Ein Schuppen und zu klein** — steht, wo Platz war, nicht wo es sinnvoll wäre
 - **Holzbau auf Feldsteinsockel**, ein Tor, Wellblechdach

@@ -105,6 +105,7 @@
 "LU-A|rosenstraße 41": "LU-A-00088",
 "LU-A|sackstraße 3": "LU-A-00022",
 "LU-A|sackstraße 5": "LU-A-00014",
+"LU-A|sandweg 101": "LU-A-00124",
 "LU-A|schulstraße 20": "LU-A-00017",
 "LU-A|schulstraße 5": "LU-A-00016",
 "LU-A|silostraße 1": "LU-A-00114",
@@ -647,7 +648,7 @@
 },
 "stand": "2026-12-30",
 "zaehler": {
-"LU-A": 123,
+"LU-A": 124,
 "LU-E": 14,
 "LU-F": 104,
 "LU-G": 34,

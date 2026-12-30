@@ -756,6 +756,42 @@
     "Personenfähre Norderhavn–Bakendorp"
    ],
    "umstieg": []
+  },
+  {
+   "ort": "Holtum",
+   "name": "Holtum Nord",
+   "lage": "Sandweg, an der Einmündung des Norderwegs",
+   "x": 13300,
+   "y": 40006,
+   "linien": [
+    "Regiobus Reetum–Holtum",
+    "Regiobus Nesborg–Holtum"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Holtum",
+   "name": "Holtum Mitte",
+   "lage": "Sandweg, an der Einmündung des Mittelwegs",
+   "x": 13445,
+   "y": 43638,
+   "linien": [
+    "Regiobus Reetum–Holtum",
+    "Regiobus Nesborg–Holtum"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Holtum",
+   "name": "Holtum Süd",
+   "lage": "Sandweg, Wendeplatz am Süderweg",
+   "x": 13230,
+   "y": 44873,
+   "linien": [
+    "Regiobus Reetum–Holtum",
+    "Regiobus Nesborg–Holtum"
+   ],
+   "umstieg": []
   }
  ],
  "linienwege": {

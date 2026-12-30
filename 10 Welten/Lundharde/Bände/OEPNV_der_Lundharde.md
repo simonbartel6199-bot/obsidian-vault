@@ -147,6 +147,8 @@ Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
 **Auf Bakenoog** gibt es nur den Halt **Fähranleger** der Personenfähre; ein Bus fährt auf der Insel nicht.
 
+**In Holtum** halten beide Regiobusse an **Holtum Nord**, **Holtum Mitte** und **Holtum Süd**; am Süderweg liegt der Wendeplatz.
+
 **Holtum und Osterlund haben keine andere Anbindung** — für sie ist der Regiobus alles.
 
 ### Schulbusse

@@ -6,6 +6,7 @@ aliases: ["K-09"]
 liegt_in: "[[Holtum]]"
 nummer: K-09
 stufe: "C"
+adresse: "Sandweg 101"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -14,7 +15,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Standort: im Ort, aber ohne zentrale Lage
+Standort: im Ort, aber ohne zentrale Lage · Adresse: Sandweg 101
 
 ## Stichworte
 - Ein Schuppen und zu klein — steht, wo Platz war, nicht wo es sinnvoll wäre
