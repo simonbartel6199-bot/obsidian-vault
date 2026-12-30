@@ -11,7 +11,7 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 8 · 2,3 km von Norderhavn, 2,5 von Bakendorp und 5,1 von Reetum — der stadtnächste Hof des Kreises
+Hof 8 · Fünf Kilometer von Reetum, der stadtnächste Hof des Kreises
 
 ## Stichworte
 - Der Hof: Wohnhaus von 1874 mit angebautem Stallteil, ein Ochsenstall, ein offener Wagenschuppen mit den alten Maschinen und ein Schuppen für die Sämereien
@@ -19,7 +19,7 @@ Hof 8 · 2,3 km von Norderhavn, 2,5 von Bakendorp und 5,1 von Reetum — der sta
 - Was den Hof ausmacht: Beide Teile stützen sich gegenseitig — die Baumschule zahlt, die Äcker begründen
 
 ## Verbunden mit
-- [[Mirko Bödeker]] · [[Reetum]] · [[Bakendorp]] · [[Norderhavn]]
+- [[Mirko Bödeker]] · [[Reetum]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 8 · Werderkamp]]

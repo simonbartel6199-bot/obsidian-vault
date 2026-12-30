@@ -82,7 +82,7 @@ dokumentart: kanon
 
 **Apotheke Nesborg** — im Marktviertel, eine von vielen kleinteiligen Geschäften der Einkaufslage.
 
-**Osterlunder Apotheke** — versorgt die ganze östliche Geest, nicht nur Osterlund selbst. Sitzt in einem der vierzehn Hallenhäuser, auch Standort der Rollenden Praxis.
+**Osterlunder Apotheke** — versorgt die Geest südlich der Osterau, nicht nur Osterlund selbst. Sitzt in einem der vierzehn Hallenhäuser, auch Standort der Rollenden Praxis.
 
 **Frederikskoog** hat eine eigene Apotheke.
 

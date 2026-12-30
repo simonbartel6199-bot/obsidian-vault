@@ -27,7 +27,7 @@ Die **zwei Campingplätze** des Kreises in einem Buch: einer an der **Küste** w
 
 Adresse: **Zum Campingplatz 1**
 
-**Die Nähe zu Norderhavn ist zwiespältig:** kurze Wege zum einzigen Supermarkt des Kreises und zur Fähre — aber auch Blick auf Kräne und Fährverkehr.
+**Die Nähe zu Norderhavn ist zwiespältig:** kurze Wege zum Supermarkt und zur Fähre — aber auch Blick auf Kräne und Fährverkehr.
 
 ### Das Wegenetz
 

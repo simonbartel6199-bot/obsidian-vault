@@ -8,7 +8,7 @@ alter: 46
 viertel: []
 organisation: []
 rolle: "Die Leute"
-ort: ["[[Norderhavn]]"]
+ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Hoefebuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]

@@ -20,7 +20,7 @@ Hof 3 · Unmittelbar an der Kreisgrenze, mit Flächen auf beiden Seiten — 40 d
 - Was den Hof ausmacht: Die Grenzlage ist Alltag: zwei Kreisverwaltungen, zwei Landwirtschaftskammern, zwei Sätze Formulare
 
 ## Verbunden mit
-- [[Frau Bettina]] · [[Höhenkate]]
+- [[Frau Bettina]] · [[Höhenkate]] · [[Rohrkamp]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 3 · Grenzkamp]]

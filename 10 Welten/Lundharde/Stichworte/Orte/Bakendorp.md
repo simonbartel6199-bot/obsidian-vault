@@ -44,7 +44,7 @@ Einwohner: 700, alle in Bakendorp · Durchschnittsalter 45 Jahre
 - Die Seenotretter: Die Station der Deutschen Gesellschaft zur Rettung Schiffbrüchiger (K-26) ist hauptamtlich besetzt
 
 ## Verbunden mit
-- [[Feuerwehr Bakendorp]] · [[Norderhavn]] · [[Lundsee]] · [[Nesborg]] · [[Bakenoog]] · [[Reetum]] · [[Hafengasse]] · [[Kirchgasse]] · [[Deichweg]] · [[Muschelweg]] · [[Strandweg]] · [[Dr. Christiane Momsen]] · [[Frauke Ohlsen]] · [[Talke Junge]] · [[Feuerwehrhaus Bakendorp]] · [[Grundschule Bakendorp]] · [[Hummerbuden Bakendorp]] · [[Inselhafen Bakendorp]] · [[Kirche Bakendorp]] · [[Sundbrücke (Norderhavn)]] · [[Sturmflut (1962)]] · [[Dorffest (Bakendorp)]] · [[Tag der Seenotretter]] · [[Weihnachtsmarkt am Hafen]] · [[Heidhus]] · [[Tannenkoppel]] · [[Werderkamp]] · [[Gesa Lüders]] · [[Jes Uken]] · [[Bernsteinweg]] · [[Krabbenweg]] · [[Möwenweg]] · [[Salzwiesenweg]] · [[Wattweg]] · [[Feuerwehrverein Bakendorp]] · [[Förderverein der Seenotretter Bakendorp]]
+- [[Feuerwehr Bakendorp]] · [[Norderhavn]] · [[Lundsee]] · [[Nesborg]] · [[Bakenoog]] · [[Reetum]] · [[Hafengasse]] · [[Kirchgasse]] · [[Deichweg]] · [[Muschelweg]] · [[Strandweg]] · [[Dr. Christiane Momsen]] · [[Frauke Ohlsen]] · [[Talke Junge]] · [[Feuerwehrhaus Bakendorp]] · [[Grundschule Bakendorp]] · [[Hummerbuden Bakendorp]] · [[Inselhafen Bakendorp]] · [[Kirche Bakendorp]] · [[Sundbrücke (Norderhavn)]] · [[Sturmflut (1962)]] · [[Dorffest (Bakendorp)]] · [[Tag der Seenotretter]] · [[Weihnachtsmarkt am Hafen]] · [[Gesa Lüders]] · [[Jes Uken]] · [[Bernsteinweg]] · [[Krabbenweg]] · [[Möwenweg]] · [[Salzwiesenweg]] · [[Wattweg]] · [[Feuerwehrverein Bakendorp]] · [[Förderverein der Seenotretter Bakendorp]]
 
 ## Fundstellen
 - [[Inselbuch_Bakenoog]]

@@ -22,7 +22,8 @@ tags: [lundharde, stichwort, person, entwurf]
 44 Jahre · Elektriker · Feuerwehr Osterlund
 
 ## Stichworte
-- wohnt auf dem Heidhof und hat seine Kunden im Ort und auf der Geest
+- wohnt auf dem Heidhof, fährt morgens 27 km hierher und hat seine Kunden im Ort und auf der Geest
+- In der Wehr gehört er zu denen, die tagsüber da sind
 - Marc Ehlers (44), Elektriker
 
 ## Verbunden mit

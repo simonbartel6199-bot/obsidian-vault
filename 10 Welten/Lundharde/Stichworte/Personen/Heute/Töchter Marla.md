@@ -8,7 +8,7 @@ alter: 16
 viertel: []
 organisation: []
 rolle: "Die Töchter Marla (16) und Ela (12) helfen mit"
-ort: ["[[Norderhavn]]"]
+ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Hoefebuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]

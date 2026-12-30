@@ -8,7 +8,7 @@ alter: 20
 viertel: []
 organisation: []
 rolle: "Sohn Niklas (20) macht eine Ausbildung zum Landwirt"
-ort: ["[[Sandhörn]]"]
+ort: ["[[Langby]]"]
 ort_art: "Organisation"
 quelle: ["Hoefebuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]

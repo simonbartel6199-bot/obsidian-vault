@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="1889 1889 47237 53852" font-family="Georgia, 'Times New Roman', serif">
 <title>Gesamtkarte der Lundharde – ganzer Kreis mit allen Orten</title>
-<!-- Gesamtkarte der Lundharde, 1 Einheit = 1 m, ein Blatt für alles. Erzeugt von Gesamtkarte_Lundharde.py aus den Einzelblättern, nicht von Hand ändern. Quellen e11962ad8433 -->
+<!-- Gesamtkarte der Lundharde, 1 Einheit = 1 m, ein Blatt für alles. Erzeugt von Gesamtkarte_Lundharde.py aus den Einzelblättern, nicht von Hand ändern. Quellen f2dbdb56a858 -->
 <!-- Palette: Land #f4eedb, Bergland #d6e0bf, Marsch #e6ebcf, Wasser #3d7fb0, Strand #ecd9a0, Inseln #dfe6c8, Schrift #2a2622, Papier #f4f1ea; Orte wie auf ihren Blättern -->
 <view id="Knoten_Abzweig_Frederikskoog" viewBox="20150 32700 1500 1500"/>
 <view id="Knoten_Nesborg_Ost" viewBox="37635 18177 1600 1040"/>

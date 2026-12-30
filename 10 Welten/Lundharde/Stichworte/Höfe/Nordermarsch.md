@@ -11,7 +11,7 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 12 · Äußerster Nordosten, dreizehn Kilometer bis Osterlund — der abgelegenste Hof des Kreises
+Hof 12 · Äußerster Nordosten, achtzehn Kilometer bis Nesborg
 
 ## Stichworte
 - Der Hof: Vierseithof aus Backstein, Wohnhaus nach Süden zur Geest, Ställe nach Norden zur Marsch
@@ -21,7 +21,7 @@ Hof 12 · Äußerster Nordosten, dreizehn Kilometer bis Osterlund — der abgele
 - Was den Hof ausmacht: Die Abgeschiedenheit ist kein Nachteil, sondern der Grund für die Betriebsform
 
 ## Verbunden mit
-- [[Fiete Carstensen]] · [[Gisa Brodersen]] · [[Nesborg]] · [[Osterlund]] · [[Geest]] · [[Marsch]] · [[Seekante]]
+- [[Fiete Carstensen]] · [[Gisa Brodersen]] · [[Nesborg]] · [[Geest]] · [[Marsch]] · [[Seekante]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 12 · Nordermarsch]]

@@ -84,7 +84,7 @@ dokumentart: kanon
 
 **Hafengesellschaft Norderhavn ↔ Werft** — räumlich und wirtschaftlich untrennbar, auch wenn es formal zwei Unternehmen sind. Wächst die Werft, wächst automatisch auch der Hafenbetrieb mit.
 
-**Das Gewerbegebiet an der B1 ↔ der ganze Kreis** — mit dem einzigen Supermarkt weit und breit ist es der unscheinbarste, aber meistbesuchte Wirtschaftsstandort überhaupt. Spediteure und Werkstätten dort beliefern faktisch alle anderen Akteure im Netz — die Werft, den Kurbetrieb, die Höfe —, ohne dass es dafür eine eigene Lobby oder Vertretung bräuchte. Reine Infrastruktur, die trotzdem jeder braucht.
+**Das Gewerbegebiet an der B1 ↔ der ganze Kreis** — mit dem Supermarkt für den Großeinkauf ist es der unscheinbarste, aber meistbesuchte Wirtschaftsstandort überhaupt. Spediteure und Werkstätten dort beliefern faktisch alle anderen Akteure im Netz — die Werft, den Kurbetrieb, die Höfe —, ohne dass es dafür eine eigene Lobby oder Vertretung bräuchte. Reine Infrastruktur, die trotzdem jeder braucht.
 
 **Kurbetrieb Nesborg ↔ Handwerkskammer, Spannung** — beide werben um dieselben Fachkräfte, vor allem Elektro- und Sanitärtechnik. Der Kurbetrieb zahlt oft besser, was kleinere Handwerksbetriebe zunehmend zu spüren bekommen.
 

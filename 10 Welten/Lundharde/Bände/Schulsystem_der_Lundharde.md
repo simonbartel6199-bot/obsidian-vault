@@ -141,7 +141,8 @@ Bis Klasse zehn, im selben Gebäudekomplex wie die Grundschule des Orts — ein 
 |---|---|---|
 | Frederikskoog, Holtum, Osterlund | Reetum (Gesamtschule) | Zusatzfahrten der Regiobusse |
 | Holtum | Reetum (Gertrudenschule) | Zusatzfahrten der Regiobusse |
-| Östliche Geest | Osterlund (Grundschule) | Zusatzfahrten der Regiobusse |
+| Östliche Geest nördlich der Osterau | Nesborg (Sandschule) | Zusatzfahrten der Regiobusse |
+| Östliche Geest südlich der Osterau | Osterlund (Grundschule) | Zusatzfahrten der Regiobusse |
 | Langby | Reetum | Regionalbahn — dieselbe, die die Pendler nutzen |
 | Sandhörn | Reetum | Regionalbahn |
 | Bakendorp | Reetum (Gesamtschule) | Fähre nach Norderhavn, dann weiter |

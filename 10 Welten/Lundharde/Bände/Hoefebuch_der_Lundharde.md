@@ -18,10 +18,10 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 |---|---|---|
 | **Östliche Geest** | 12 | 12, 3, 11, 5, 9, 20, 15, 18, 19, 6, 7, 4 |
 | **Nordostküste** | 1 | 1 |
-| **Westufer bei Sandhörn** | 3 | 13, 16, 17 |
+| **Westufer bei Langby** | 3 | 13, 16, 17 |
 | **Südwesten am Ufer** | 2 | 2, 10 |
 | **Nesborger Marsch** | 1 | 14 |
-| **bei Norderhavn** | 1 | 8 |
+| **bei Reetum** | 1 | 8 |
 
 ---
 
@@ -31,7 +31,7 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 
 Adresse: **Nordermarsch 1** Wohnhaus, **2** Altenteil · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Nordermarsch.svg|Gesamtkarte, Hof Nordermarsch]]
 
-**Lage.** Äußerster Nordosten, dreizehn Kilometer bis Osterlund — der abgelegenste Hof des Kreises. Vierhundert Meter nördlich die **Küste**, davor breite **Marschwiesen** mit Entwässerungsgräben. Ein Weidezuweg führt vom Hof aus in die Marsch hinein und endet dort. Im Süden beginnt die **Geest** mit Ackerschlägen. Der Hof steht auf dem letzten trockenen Streifen, mit dem Rücken zur Marsch.
+**Lage.** Äußerster Nordosten, achtzehn Kilometer bis Nesborg. Vierhundert Meter nördlich die **Küste**, davor breite **Marschwiesen** mit Entwässerungsgräben. Ein Weidezuweg führt vom Hof aus in die Marsch hinein und endet dort. Im Süden beginnt die **Geest** mit Ackerschlägen. Der Hof steht auf dem letzten trockenen Streifen, mit dem Rücken zur Marsch.
 
 **Der Hof.** Vierseithof aus Backstein, Wohnhaus nach Süden zur Geest, Ställe nach Norden zur Marsch. Gepflasterter Innenhof mit einer Linde. Wohnhaus von 1847, große Stallung von 1962.
 
@@ -39,7 +39,7 @@ Adresse: **Nordermarsch 1** Wohnhaus, **2** Altenteil · Karte: [[10 Welten/Lund
 
 **Windpark Geestrücken.** Auf dem Geestrücken stehen **Windräder der Genossenschaft**, an der der Hof beteiligt ist — die Pacht ist ein verlässlicher Nebenerlös, der nicht vom Wetter der Saison abhängt.
 
-**Die Leute.** **Thies Brodersen (58)** führt den Hof, übernommen vom Vater. Seine Frau **Gisa Brodersen (55)** arbeitet halbtags an der Osterlunder Schule und pendelt zwölf Kilometer. Tochter **Mareike (29)** ist Tierärztin in Nesborg und kommt an den Wochenenden; ob sie übernimmt, steht nicht fest. **Fiete Carstensen (34)**, angestellt, wohnt im ausgebauten Altenteil.
+**Die Leute.** **Thies Brodersen (58)** führt den Hof, übernommen vom Vater. Seine Frau **Gisa Brodersen (55)** arbeitet halbtags an der Sandschule in Nesborg und pendelt achtzehn Kilometer. Tochter **Mareike (29)** ist Tierärztin in Nesborg und kommt an den Wochenenden; ob sie übernimmt, steht nicht fest. **Fiete Carstensen (34)**, angestellt, wohnt im ausgebauten Altenteil.
 
 **Was den Hof ausmacht.** Die Abgeschiedenheit ist kein Nachteil, sondern der Grund für die Betriebsform. Mutterkühe brauchen keine Anbindung, sondern Fläche.
 
@@ -80,7 +80,7 @@ Adresse: **Höhenkate 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof
 
 Adresse: **Bargenhof 1** Wohnhaus, **2** Unterkunft der Erntehelfer · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Bargenhof.svg|Gesamtkarte, Hof Bargenhof]]
 
-**Lage.** Unmittelbar **nördlich der A 34**, keine hundert Meter von der Fahrbahn. Im Norden steigt ein **Berg** an, an dessen Südfuß der Hof steht. Rundum Ackerschläge, östlich ein Moor- und Heidefleck. **Zwölf Kilometer nach Nesborg** über die Autobahn — der am besten angebundene Hof des Kreises.
+**Lage.** Unmittelbar **nördlich der A 34**, keine hundert Meter von der Fahrbahn. Im Norden steigt ein **Berg** an, an dessen Südfuß der Hof steht. Rundum Ackerschläge, östlich ein Moor- und Heidefleck. **Elf Kilometer nach Nesborg** über die Autobahn — der am besten angebundene Hof des Kreises.
 
 **Der Hof.** Langes Wohnhaus quer zum Hang, davor drei Hallen: eine gemauerte von 1968, zwei Leichtbauhallen von 2004 und 2019. Dazu ein **Kühlhaus**, das größte Gebäude auf dem Platz. Der Hofplatz ist asphaltiert, weil hier täglich Lastwagen wenden.
 
@@ -94,7 +94,7 @@ Adresse: **Bargenhof 1** Wohnhaus, **2** Unterkunft der Erntehelfer · Karte: [[
 
 Adresse: **Heidhof 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Heidhof.svg|Gesamtkarte, Hof Heidhof]]
 
-**Lage.** Südlich der **A 34**, in einer Senke zwischen Kuppen im Norden, Osten und Süden. Westlich eine große **Heidefläche**, die bis an den Hof heranreicht. Nur **zwei Ackerschläge** im Umkreis von zwei Kilometern. Sieben Kilometer nach Osterlund, Nachbarhöfe in 3,3 und 4,3 km.
+**Lage.** Südlich der **A 34**, in einer Senke zwischen Kuppen im Norden, Osten und Süden. Westlich eine große **Heidefläche**, die bis an den Hof heranreicht. Nur **zwei Ackerschläge** im Umkreis von zwei Kilometern. Siebzehn Kilometer nach Nesborg, siebenundzwanzig nach Osterlund, Nachbarhöfe in 3,3 und 4,3 km.
 
 **Der Hof.** Früher ein Bauernhof, heute umgebaut: das Wohnhaus von 1912 ist geblieben, die alte Scheune wurde 2008 zum **Pferdestall mit achtzehn Boxen**, danach kam die **Reithalle** dazu — 20 × 40 m, der größte Bau auf dem Platz und von der Autobahn aus zu sehen. Dahinter Reitplatz mit Sandboden, Führanlage und Paddocks.
 
@@ -102,9 +102,9 @@ Adresse: **Heidhof 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_He
 
 **Windpark Geestrücken.** Auf dem Geestrücken stehen **Windräder der Genossenschaft**, an der der Hof beteiligt ist — die Pacht ist ein verlässlicher Nebenerlös, der nicht vom Wetter der Saison abhängt.
 
-**Die Leute.** **Katja Sander (44)** hat den Hof ihrer Eltern 2008 umgestellt, als klar war, dass zwanzig Hektar Acker keinen Betrieb mehr tragen. Gelernte Pferdewirtin, kam dafür extra zurück. Ihr Mann **Marc Ehlers (44)** arbeitet als Elektriker in Osterlund und macht abends die Ställe. Tochter **Frida (15)** reitet, Sohn **Mats (12)** nicht — zu Hause ein Dauerthema. **Michaela Wendt (23)**, Auszubildende.
+**Die Leute.** **Katja Sander (44)** hat den Hof ihrer Eltern 2008 umgestellt, als klar war, dass zwanzig Hektar Acker keinen Betrieb mehr tragen. Gelernte Pferdewirtin, kam dafür extra zurück. Ihr Mann **Marc Ehlers (44)** arbeitet als Elektriker in Osterlund, fährt dafür jeden Morgen siebenundzwanzig Kilometer und macht abends die Ställe. Tochter **Frida (15)** reitet, Sohn **Mats (12)** nicht — zu Hause ein Dauerthema. **Michaela Wendt (23)**, Auszubildende.
 
-**Was den Hof ausmacht.** Nachmittags ist der Hof voll: Mädchen zwischen zehn und sechzehn, die putzen, reiten und dann noch zwei Stunden bleiben; junge Frauen aus Ausbildung und Studium; dazu die älteren Einstellerinnen, die tagsüber kommen, wenn es ruhig ist. Ein paar Kinder haben kein eigenes Pferd und kommen trotzdem, weil sie helfen dürfen. **Für viele ist der Heidhof der Ort, an dem sie ihre Freizeit verbringen**, nicht nur der Ort, an dem ihr Pferd steht — für Mädchen aus Osterlund der einzige Ort außerhalb des Dorfs, an den sie mit dem Rad kommen.
+**Was den Hof ausmacht.** Nachmittags ist der Hof voll: Mädchen zwischen zehn und sechzehn, die putzen, reiten und dann noch zwei Stunden bleiben; junge Frauen aus Ausbildung und Studium; dazu die älteren Einstellerinnen, die tagsüber kommen, wenn es ruhig ist. Ein paar Kinder haben kein eigenes Pferd und kommen trotzdem, weil sie helfen dürfen. **Für viele ist der Heidhof der Ort, an dem sie ihre Freizeit verbringen**, nicht nur der Ort, an dem ihr Pferd steht — für die Kinder der Nachbarhöfe der einzige Ort, an den sie mit dem Rad kommen.
 
 ---
 ### Hof 20 · Sietwisch
@@ -113,7 +113,7 @@ Adresse: **Sietwisch 1** Wohnhaus, **2** Altenteil · Karte: [[10 Welten/Lundhar
 
 „Siet" ist plattdeutsch für niedrig, „Wisch" für Wiese — der Hof an der niedrigen Wiese.
 
-**Lage.** Südlich der **A 34**, nur **4,8 km von Osterlund** — der ortsnächste Hof des Kreises. Im Süden ein breiter Streifen **Grünland** mit Gräben, der sich nach Westen zieht. Im Osten dieselbe **Heidefläche** wie beim Heidhof, von der anderen Seite. Im Nordwesten die Hügel. **Drei Ackerschläge** in der Nähe, dichtes Wegenetz nach Osterlund.
+**Lage.** Südlich der **A 34**, **13,7 km nach Nesborg**. Im Süden ein breiter Streifen **Grünland** mit Gräben, der sich nach Westen zieht. Im Osten dieselbe **Heidefläche** wie beim Heidhof, von der anderen Seite. Im Nordwesten die Hügel. **Drei Ackerschläge** in der Nähe, dichtes Wegenetz.
 
 **Der Hof.** Langgestreckte Anlage entlang des Weges: Wohnhaus von 1936, dahinter der **Boxenlaufstall** von 1998 mit Anbau von 2015, daneben zwei Fahrsilos, ein Hochsilo und die Grübe. Der Milchtank steht in einem eigenen kleinen Anbau mit eigener Zufahrt, damit der Tankwagen nicht über den Hof muss.
 
@@ -130,13 +130,13 @@ Adresse: **Sietwisch 1** Wohnhaus, **2** Altenteil · Karte: [[10 Welten/Lundhar
 
 Adresse: **Ostkoppel 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Ostkoppel.svg|Gesamtkarte, Hof Ostkoppel]]
 
-**Lage.** Äußerster **Ostrand des Kreises**, unmittelbar an der Kreisgrenze — und **hier endet die A 34**. Direkt im Norden die Autobahn, dahinter ein Bergrücken bis an die Fahrbahn. Im Süden ein Streifen Grünland, dahinter offenes Land. **Nur zwei Ackerschläge**, ein einzelner Weg von der Autobahn herunter. Elf Kilometer nach Osterlund, Nachbarn in 4,3 und 5,8 km.
+**Lage.** Äußerster **Ostrand des Kreises**, unmittelbar an der Kreisgrenze — und **hier endet die A 34**. Direkt im Norden die Autobahn, dahinter ein Bergrücken bis an die Fahrbahn. Im Süden ein Streifen Grünland, dahinter offenes Land. **Nur zwei Ackerschläge**, ein einzelner Weg von der Autobahn herunter. Dreiundzwanzig Kilometer nach Nesborg, Nachbarn in 4,3 und 5,8 km.
 
 **Der Hof.** Vom alten Hof steht nur noch das Wohnhaus von 1954. Alles andere ist neu: **drei Maststallungen** von 1996, 2007 und 2014, lange flache Bauten mit Zwangslüftung, dazu zwei Futtersilos, eine Verladerampe und ein Güllebehälter mit Schleppschlauchtechnik. Der Hofplatz ist betoniert und breit genug für Sattelzüge.
 
 **Der Betrieb.** **2.400 Mastplätze**, konventionelle Haltung nach gesetzlichem Standard — Haltungsform 2, Spaltenboden, kein Auslauf. Die Ferkel kommen aus Dänemark, gemastet wird auf 120 Kilo, geschlachtet wird auswärts. Futter wird zugekauft, angebaut wird auf zwei Schlägen nur ein Teil des Getreides. Die Gülle geht auf die Flächen der Nachbarhöfe, vertraglich geregelt.
 
-**Die Leute.** **Olaf Naumann (56)** hat 1996 umgestellt, als der Milchpreis fiel und die Molkerei die Abholung bis hier heraus infrage stellte. Seine Frau **Ilona (53)** arbeitet in Osterlund in der Apotheke und hat mit dem Betrieb nichts zu tun. Sohn **Maik (28)** ist mit eingestiegen, die Tochter lebt in Hannover. Dazu **Adrian Popescu (35)**, Rumäne, seit sechs Jahren fest angestellt.
+**Die Leute.** **Olaf Naumann (56)** hat 1996 umgestellt, als der Milchpreis fiel und die Molkerei die Abholung bis hier heraus infrage stellte. Seine Frau **Ilona (53)** arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb nichts zu tun. Sohn **Maik (28)** ist mit eingestiegen, die Tochter lebt in Hannover. Dazu **Adrian Popescu (35)**, Rumäne, seit sechs Jahren fest angestellt.
 
 **Was den Hof ausmacht.** Naumann ist der Einzige, der offen über Preise spricht — er rechnet vor, dass er pro Tier weniger verdient als vor zwanzig Jahren und dass die Ställe abbezahlt sein müssen, bevor jemand über Umbau redet. Die Autobahn zweihundert Meter weiter ist der Grund, warum es den Betrieb in dieser Größe überhaupt gibt.
 
@@ -144,7 +144,7 @@ Adresse: **Ostkoppel 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_
 
 Adresse: **Aukoppel 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Aukoppel.svg|Gesamtkarte, Hof Aukoppel]]
 
-**Lage.** In der **Marsch an der Osterau**, der Fluss keine dreihundert Meter nördlich. Marschwiesen in alle Richtungen mit dicht gezogenen Entwässerungsgräben — nasses Grünland, so weit man sieht. **Nur ein einziger Ackerschlag** im Umkreis von zwei Kilometern, weniger als bei jedem anderen Hof. Im Süden steigt die Geest an. Acht Kilometer nach Osterlund, Nachbarn in je 3,7 km.
+**Lage.** In der **Marsch an der Osterau**, der Fluss keine dreihundert Meter nördlich. Marschwiesen in alle Richtungen mit dicht gezogenen Entwässerungsgräben — nasses Grünland, so weit man sieht. **Nur ein einziger Ackerschlag** im Umkreis von zwei Kilometern, weniger als bei jedem anderen Hof. Im Süden steigt die Geest an. 22,5 km nach Osterlund, Nachbarn in je 3,7 km.
 
 **Der Hof.** Niedriges Wohnhaus von 1889 auf einer **aufgeschütteten Warft**, weil die Au bei Hochwasser über die Wiesen tritt. Daneben zwei offene Ställe mit Stroheinstreu für die Nacht, ein Schlachtraum mit Kühlzelle, eine Scheune für Futter und Gerät. Alles ebenerdig, alles flach — hier darf nichts Wind fangen.
 
@@ -158,7 +158,7 @@ Adresse: **Aukoppel 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_A
 
 Adresse: **Rohrkamp 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Rohrkamp.svg|Gesamtkarte, Hof Rohrkamp]]
 
-**Lage.** Zwischen **Marsch und Bergland**, unmittelbar an der **Kreisgrenze** im Südosten — 11,5 km bis Osterlund, der zweitabgelegenste Hof. Im Norden der Marschstreifen der Osterau mit seinem **Röhricht**, im Süden und Südwesten die Hügel direkt hinter dem Hof. Zwei Ackerschläge im Osten, sonst offene Geest.
+**Lage.** Zwischen **Marsch und Bergland**, unmittelbar an der **Kreisgrenze** im Südosten — 24 km bis Osterlund, nach dem Grenzkamp (25 km bis Nesborg) der zweitabgelegenste Hof. Im Norden der Marschstreifen der Osterau mit seinem **Röhricht**, im Süden und Südwesten die Hügel direkt hinter dem Hof. Zwei Ackerschläge im Osten, sonst offene Geest.
 
 **Der Hof.** Ein **reetgedecktes Wohnhaus von 1811** — Werbung in eigener Sache; das Dach wird alle fünfundzwanzig Jahre erneuert und dient als Musterstück. Daneben zwei lange offene Schuppen, in denen die Bunde stehen und trocknen, ein Maschinenschuppen mit dem Schilfmäher und ein Tieflader. Der Hofplatz ist geschottert.
 
@@ -174,7 +174,7 @@ Adresse: **Rohrkamp 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_R
 
 Adresse: **Bekhof 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Bekhof.svg|Gesamtkarte, Hof Bekhof]]
 
-**Lage.** Am Ostufer der **Erlenbek**, die hier in einer breiten Marschzunge mündet. Im Westen der Bach mit Feuchtwiesen, Gräben und kleinen Inseln; im Südosten ein Hügel, an dessen Fuß der Hof steht. Drei Ackerschläge, ein Weg nach Osterlund. **Nur 5,1 km nach Osterlund**, Nachbarn in 3,3 und 4,4 km — das dichteste Umfeld der Region. **Der einzige Hof des Kreises an fließendem Wasser.**
+**Lage.** Am Ostufer der **Erlenbek**, die hier in einer breiten Marschzunge mündet. Im Westen der Bach mit Feuchtwiesen, Gräben und kleinen Inseln; im Südosten ein Hügel, an dessen Fuß der Hof steht. Drei Ackerschläge, ein Weg nach Osterlund. **22 km nach Osterlund**, Nachbarn in 3,3 und 4,4 km — das dichteste Umfeld der Region. **Der einzige Hof des Kreises an fließendem Wasser.**
 
 **Der Hof.** Wohnhaus von 1923 mit Anbau, dahinter die Betriebsgebäude in Reihe: Brutanlage, Aufzuchthalle, **Räucherei** und ein kleiner Verkaufsraum. Vor dem Hof, an den Bach angeschlossen, **elf Erdteiche in Terrassen** — das Wasser läuft von einem zum nächsten und wieder in die Bek zurück. Dazwischen Kieswege und Weiden.
 
@@ -192,7 +192,7 @@ Adresse: **Sünnenhang 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Ho
 
 „Sünn" ist plattdeutsch für Sonne — der Hof am Sonnenhang.
 
-**Lage.** Am Fuß eines großen Hügels, an einer Wegekreuzung, mit **fünf Ackerschlägen** in der Nähe — die meiste Ackerfläche der Region. Der Hügel liegt östlich, die Kreisgrenze läuft über seinen Rücken. Im Norden die Marsch der Osterau, wo Ricklefs' Gänse laufen, nur 3,7 km. Nach Osterlund 7,7 km. **Der einzige Hof mit einer nach Süden geneigten Lage.**
+**Lage.** Am Fuß eines großen Hügels, an einer Wegekreuzung, mit **fünf Ackerschlägen** in der Nähe — die meiste Ackerfläche der Region. Der Hügel liegt östlich, die Kreisgrenze läuft über seinen Rücken. Im Norden die Marsch der Osterau, wo Ricklefs' Gänse laufen, nur 3,7 km. Nach Osterlund 16,6 km. **Der einzige Hof mit einer nach Süden geneigten Lage.**
 
 **Der Hof.** Zweigeschossiges Wohnhaus von 1908, davor der gepflasterte Hof mit einer alten Kastanie. Dahinter die **Mosterei** in einer umgebauten Scheune, daneben zwei Kühlhallen und ein Verkaufsraum mit Fenstern zum Hang. Die Sortieranlage steht in einem Anbau von 2011.
 
@@ -206,7 +206,7 @@ Adresse: **Sünnenhang 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Ho
 
 Adresse: **Aumarsch 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Aumarsch.svg|Gesamtkarte, Hof Aumarsch]]
 
-**Lage.** In der **Marsch an der Nordau**, wo der Fluss in Schleifen verläuft. Im Westen breite Marschwiesen, im Osten die Geest mit **fünf Ackerschlägen**. Der Hof steht auf der Kante zwischen beidem — wie Brodersen im Nordosten, nur an einem Fluss statt am Meer. Acht Kilometer nach Osterlund, der Bekhof 3,3 km entfernt.
+**Lage.** In der **Marsch an der Nordau**, wo der Fluss in Schleifen verläuft. Im Westen breite Marschwiesen, im Osten die Geest mit **fünf Ackerschlägen**. Der Hof steht auf der Kante zwischen beidem — wie Brodersen im Nordosten, nur an einem Fluss statt am Meer. 14,4 km nach Osterlund, von allen Höfen der nächste am Dorf; der Bekhof ist 3,3 km entfernt.
 
 **Der Hof.** Ein **Hallenhaus von 1856**, nie modernisiert, sondern immer weitergenutzt. Daneben die **Käserei** in einem Anbau von 2009, der **Hofladen** im umgebauten Stallteil des Wohnhauses, ein offener Ziegenstall und eine Getreidehalle mit eigener Reinigung und Mühle. Der Hofplatz ist unbefestigt, die Ziegen laufen zwischendurch drüber.
 
@@ -249,13 +249,13 @@ Adresse: **Aumarsch 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_A
 
 Adresse: **Seekante 1** Wohnhaus, **2** Nordflügel mit den Ferienwohnungen · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Seekante.svg|Gesamtkarte, Hof Seekante]]
 
-**Lage.** An der **Nordostküste**, auf derselben Marschkante wie Nordermarsch — nur **3,5 km** von Brodersens Hof und damit sein direkter Nachbar. Im Norden die Küste mit breitem Marschstreifen, im Süden die Geest mit **vier Ackerschlägen**. Elf Kilometer bis Holtum, zwölf bis Osterlund.
+**Lage.** An der **Nordostküste**, auf derselben Marschkante wie Nordermarsch — nur **3,5 km** von Brodersens Hof und damit sein direkter Nachbar. Im Norden die Küste mit breitem Marschstreifen, im Süden die Geest mit **vier Ackerschlägen**. Siebzehn Kilometer nach Nesborg.
 
 **Der Hof.** Vierseithof von 1893, dessen Ställe alle umgebaut sind. Im Nordflügel **fünf Ferienwohnungen** für zwei bis sechs Personen, mit Fenstern zur Marsch. Im Westflügel der **Streichelzoo** mit offenem Stall, im Südflügel Aufenthaltsraum, Waschküche und Frühstücksraum. Der Innenhof ist zum Spielplatz geworden: Sandkasten, Strohballen, ein alter Trecker zum Draufsitzen. Hinter dem Hof ein Weidezuweg in die Marsch.
 
 **Der Betrieb.** Der Erwerb kommt aus der **Vermietung**; die Landwirtschaft trägt sich selbst und macht den Hof zu dem, wofür Gäste kommen. Rund **40 Schafe und 25 Ziegen** beweiden die Marschwiesen, dazu ein Esel, zwei Ponys, Hühner, Kaninchen und zwei Hausschweine. Die vier Ackerschläge liefern Winterfutter, der Rest ist verpachtet.
 
-**Die Leute.** **Marvin Reuter (41)** hat den Hof seiner Großeltern 2015 übernommen, als er leer stand, und zwei Jahre umgebaut — gelernter Zimmerer, was man an den Wohnungen sieht. Seine Frau **Daniela (39)** macht Vermietung, Frühstück und Wäsche, im Sommer sieben Tage die Woche. Die Kinder **Nora (11)** und **Jannik (8)** wachsen mit ständig fremden Kindern im Hof auf und finden das normal. In der Saison hilft eine Reinigungskraft aus Osterlund.
+**Die Leute.** **Marvin Reuter (41)** hat den Hof seiner Großeltern 2015 übernommen, als er leer stand, und zwei Jahre umgebaut — gelernter Zimmerer, was man an den Wohnungen sieht. Seine Frau **Daniela (39)** macht Vermietung, Frühstück und Wäsche, im Sommer sieben Tage die Woche. Die Kinder **Nora (11)** und **Jannik (8)** wachsen mit ständig fremden Kindern im Hof auf und finden das normal. In der Saison hilft eine Reinigungskraft aus Nesborg.
 
 **Was den Hof ausmacht.** Die Gäste kommen wegen der Ruhe und bleiben eine Woche, meist Familien mit kleinen Kindern; viele kommen wieder, manche seit Jahren. Was sie nicht wissen: **Ohne die Tiere käme niemand.** Der Streichelzoo ist die eigentliche Attraktion, und Reuter rechnet ihn als Betriebsausgabe.
 
@@ -263,13 +263,13 @@ Adresse: **Seekante 1** Wohnhaus, **2** Nordflügel mit den Ferienwohnungen · K
 
 ---
 
-## Westufer bei Sandhörn
+## Westufer bei Langby
 
 ### Hof 13 · Heidkate
 
 Adresse: **Heidkate 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Heidkate.svg|Gesamtkarte, Hof Heidkate]]
 
-**Lage.** Am **westlichen Kreisrand**, unmittelbar an einer großen **Heidefläche**, die bis an den Hof heranreicht. Im Norden und Süden je ein Marschstreifen, dazu **nur zwei Ackerschläge** und ein Wegekreuz. 8,4 km bis Sandhörn, 13,6 bis Reetum. Nachbar Hof 17 in 2,9 km, Hof 16 in 5,8 km.
+**Lage.** Am **westlichen Kreisrand**, unmittelbar an einer großen **Heidefläche**, die bis an den Hof heranreicht. Im Norden und Süden je ein Marschstreifen, dazu **nur zwei Ackerschläge** und ein Wegekreuz. 14 km bis Langby, 23 bis Reetum. Nachbar Hof 17 in 2,9 km, Hof 16 in 5,8 km.
 
 **Der Hof.** Niedriges Wohnhaus von 1901 mit angebautem Wirtschaftsteil, daneben die **Schleuderei** in einem Anbau von 1988: Schleuder, Rührwerk, Abfüllung, Lager. Dahinter eine offene Halle mit den Beuten, die nicht im Einsatz sind, und ein Anhänger mit Rampe für den Transport. Im Hofgarten stehen dreißig Beuten das ganze Jahr.
 
@@ -286,13 +286,13 @@ Adresse: **Heidkate 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_H
 
 Adresse: **Westerfeld 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Westerfeld.svg|Gesamtkarte, Hof Westerfeld]]
 
-**Lage.** Auf der **Geest zwischen Marsch und Heide**, mit **sechs Ackerschlägen** — die meiste Ackerfläche am Westufer. Im Norden der Marschstreifen und dahinter das Meer, keine zwei Kilometer entfernt; im Südwesten die Heide, an der Eilts' Bienen stehen. 5,7 km nach Sandhörn, elf nach Reetum. Nachbarn in 2,9 und 3,1 km.
+**Lage.** Auf der **Geest zwischen Marsch und Heide**, mit **sechs Ackerschlägen** — die meiste Ackerfläche am Westufer. Im Norden der Marschstreifen und dahinter das Meer, keine zwei Kilometer entfernt; im Südwesten die Heide, an der Eilts' Bienen stehen. 9,5 km nach Langby, 18 nach Reetum. Nachbarn in 2,9 und 3,1 km.
 
 **Der Hof.** Hofplatz in Reihe: Wohnhaus von 1878 mit Krüppelwalmdach, dahinter die alte Scheune, heute Werkstatt, und zwei große Maschinenhallen von 1994 und 2012. Am Rand drei **Getreidesilos mit Trocknungsanlage** — die einzigen im Kreis, die auch Nachbarn nutzen dürfen. Ställe gibt es keine.
 
 **Der Betrieb.** **210 Hektar konventioneller Ackerbau**, teils eigen, teils gepachtet: **Winterweizen, Wintergerste, Roggen und Hafer** in Fruchtfolge, dazu ein Schlag Ackerbohnen als Unterbrechung. Gedroschen wird ab Ende Juli, getrocknet und eingelagert, verkauft übers Jahr, wenn der Preis stimmt. Ein Teil des Hafers geht in Flockenqualität an eine Mühle.
 
-**Die Leute.** **Hein Klausen (57)** in vierter Generation. Seine Frau **Miriam (54)** arbeitet als Erzieherin in Sandhörn und hat mit dem Betrieb wenig zu tun. Sohn **Vincent (29)** ist Landwirt und fährt daneben für ein Lohnunternehmen, weil der eigene Betrieb ihn nicht das ganze Jahr auslastet. Die Tochter studiert in Kiel.
+**Die Leute.** **Hein Klausen (57)** in vierter Generation. Seine Frau **Miriam (54)** arbeitet als Erzieherin in Langby und hat mit dem Betrieb wenig zu tun. Sohn **Vincent (29)** ist Landwirt und fährt daneben für ein Lohnunternehmen, weil der eigene Betrieb ihn nicht das ganze Jahr auslastet. Die Tochter studiert in Kiel.
 
 **Was den Hof ausmacht.** Die **Trocknung** ist der eigentliche Wert. Klausens Großvater hat sie 1971 gebaut, als es sonst niemand hatte, und seither bringen die kleineren Höfe ihr Getreide her. Das kostet Klausen zwei Wochen Arbeit im Jahr und bringt ihm mehr Wohlwollen ein als jede Nachbarschaftshilfe.
 
@@ -300,21 +300,21 @@ Adresse: **Westerfeld 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof
 
 Adresse: **Wiesenkamp 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Wiesenkamp.svg|Gesamtkarte, Hof Wiesenkamp]]
 
-**Lage.** Direkt auf der **Kante zwischen Marsch und Geest**, das Meer knapp zwei Kilometer nördlich — und **ohne einen einzigen Ackerschlag** im Umkreis von zwei Kilometern. Im Norden breite Marschwiesen mit Gräben und mehreren Weidezuwegen. **Nur 4,3 km nach Sandhörn**, neun nach Reetum — der ortsnächste Hof der Region.
+**Lage.** Direkt auf der **Kante zwischen Marsch und Geest**, das Meer knapp zwei Kilometer nördlich — und **ohne einen einzigen Ackerschlag** im Umkreis von zwei Kilometern. Im Norden breite Marschwiesen mit Gräben und mehreren Weidezuwegen. **Nur 6,6 km nach Langby**, fünfzehn nach Reetum — der ortsnächste Hof der Region.
 
 **Der Hof.** Wohnhaus von 1934 und daneben, in einigem Abstand, die **beiden Ställe** — Warmställe mit Wintergarten und Auslaufklappen, gebaut 2011 und 2018, jeweils mit vorgelagerter Kaltscharrfläche. Am Hofplatz die **Packstelle** mit Sortiermaschine, Kühlraum und Verladerampe. Auf den Wiesen dahinter Unterstände und Bäume als Deckung.
 
-**Der Betrieb.** **6.000 Legehennen nach EU-Bio-Verordnung**, zertifiziert seit 2011. Vier Quadratmeter Auslauf je Tier, also rund 2,4 Hektar Marschwiese, in Abschnitten beweidet. Futter aus zertifiziertem Anbau, ein Teil von Aumarsch. Die Hennen bleiben etwa vierzehn Monate. **Rund 1,7 Millionen Eier im Jahr**, sortiert und gestempelt auf dem Hof; geliefert an Läden in Sandhörn, Reetum und Nesborg, dazu beide Märkte und ein Automat am Hoftor.
+**Der Betrieb.** **6.000 Legehennen nach EU-Bio-Verordnung**, zertifiziert seit 2011. Vier Quadratmeter Auslauf je Tier, also rund 2,4 Hektar Marschwiese, in Abschnitten beweidet. Futter aus zertifiziertem Anbau, ein Teil von Aumarsch. Die Hennen bleiben etwa vierzehn Monate. **Rund 1,7 Millionen Eier im Jahr**, sortiert und gestempelt auf dem Hof; geliefert an Läden in Langby, Reetum und Nesborg, dazu beide Märkte und ein Automat am Hoftor.
 
-**Die Leute.** **Ubbo Freerks (48)** hat 2011 umgestellt, nachdem der Milchbetrieb seiner Eltern zu klein geworden war. Seine Frau **Theresa (45)** führt Packstelle und Auslieferung und fährt jeden Morgen die Runde. Sohn **Niklas (20)** macht eine Ausbildung zum Landwirt, Tochter **Emilia (17)** geht in Reetum zur Schule. Dazu zwei Teilzeitkräfte aus Sandhörn.
+**Die Leute.** **Ubbo Freerks (48)** hat 2011 umgestellt, nachdem der Milchbetrieb seiner Eltern zu klein geworden war. Seine Frau **Theresa (45)** führt Packstelle und Auslieferung und fährt jeden Morgen die Runde. Sohn **Niklas (20)** macht eine Ausbildung zum Landwirt, Tochter **Emilia (17)** geht in Reetum zur Schule. Dazu zwei Teilzeitkräfte aus Langby.
 
 **Was den Hof ausmacht.** Bio heißt Auslauf, und Auslauf heißt Habicht, Fuchs und Marder. Freerks hat Hunde, Elektrozäune und Unterstände — und verliert trotzdem jedes Jahr Tiere. Er sagt, das gehöre dazu, und ärgert sich jedes Mal.
 
-**Nachbarschaft.** Das Bio-Futter kommt zu einem Teil von Riedel und Nagel auf Aumarsch — quer durch den Kreis, achtundzwanzig Kilometer, weil es näher niemanden gibt, der zertifiziert ist.
+**Nachbarschaft.** Das Bio-Futter kommt zu einem Teil von Riedel und Nagel auf Aumarsch — quer durch den Kreis, über fünfzig Kilometer, weil es näher niemanden gibt, der zertifiziert ist.
 
 ---
 
-## Übersicht: Westufer bei Sandhörn
+## Übersicht: Westufer bei Langby
 
 | Hof | Name | Betrieb | Prägende Lage |
 |---|---|---|---|
@@ -332,7 +332,7 @@ Adresse: **Tannenkoppel 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_H
 
 Der Name ist neu — bis 1998 hieß der Hof Süderkoppel, danach hat ihn niemand mehr so genannt.
 
-**Lage.** Im **Südwesten am Kreisrand**, dort wo die **A 32 endet** — mit Abstand der abgelegenste Hof: 13 km bis Reetum, 13 bis Norderhavn, und der einzige nähere Ort ist Bakendorp auf der Insel. Nördlich die Autobahn und zwei Marschstreifen, südlich die Geest mit einer **Heidefläche** knapp dahinter. Nur zwei Ackerschläge. Nachbar Hof 10 in 4,1 km, sonst nichts in zehn.
+**Lage.** Im **Südwesten am Kreisrand**, dort wo die **A 32 endet**, 20 km bis Reetum, 30 bis Norderhavn. Nördlich die Autobahn und zwei Marschstreifen, südlich die Geest mit einer **Heidefläche** knapp dahinter. Nur zwei Ackerschläge. Nachbar Hof 10 in 4,1 km, sonst nichts in zehn.
 
 **Der Hof.** Schmales Wohnhaus von 1921, daneben eine Maschinenhalle und ein offener Schuppen mit der **Netzmaschine** und den Paletten. Im November kommt ein Containerbüro dazu, im Januar verschwindet es wieder. Der Hofplatz ist geschottert und im Dezember voller Lastwagen.
 
@@ -355,7 +355,7 @@ Adresse: **Heidhus 1** Wohnhaus, **2 bis 5** Ferienhäuser · Karte: [[10 Welten
 
 Plattdeutsch für Heidehaus — so heißt der Hof, seit ihn jemand so auf ein Schild geschrieben hat.
 
-**Lage.** Im **äußersten Südwesten**, mitten in der **Heide** — der abgelegenste Punkt des Kreises: 10,6 km bis Bakendorp auf der Insel, 13,8 bis Frederikskoog, 15,5 bis Reetum. Zwei große Heideflächen nördlich und südlich, die Kreisgrenze direkt daran vorbei. **Kein einziger Ackerschlag** im Umkreis von zweieinhalb Kilometern — der einzige Hof, bei dem das gilt.
+**Lage.** Im **äußersten Südwesten**, mitten in der **Heide** — einer der abgelegensten Höfe: 23 km bis Reetum, 26 bis Holtum. Zwei große Heideflächen nördlich und südlich, die Kreisgrenze direkt daran vorbei. **Kein einziger Ackerschlag** im Umkreis von zweieinhalb Kilometern — der einzige Hof, bei dem das gilt.
 
 **Der Hof.** Ein reetgedecktes Wohnhaus von **1832**, das älteste Gebäude unter allen zwanzig Höfen. Daneben ein offener Unterstand für die Tiere, ein Geräteschuppen und ein Heulager. In einigem Abstand, verteilt in der Heide, **vier Ferienhäuser** — Holzbauten von 2014 und 2019, jedes für sich, ohne Sichtkontakt zueinander. Kein Zaun, kein Spielplatz, kein Empfang.
 
@@ -378,7 +378,7 @@ Das Einkommen kommt aus drei Quellen: **Ausgleichszahlungen** für die Pflege, d
 | Hof | Name | Betrieb | Prägende Lage |
 |---|---|---|---|
 | 2 | Tannenkoppel | Weihnachtsbäume, 32 ha Nordmanntanne | Autobahnende, magerer Geestboden |
-| 10 | Heidhus | Landschaftspflege und vier Ferienhäuser | reine Heide, abgelegenster Punkt |
+| 10 | Heidhus | Landschaftspflege und vier Ferienhäuser | reine Heide, sehr abgelegen |
 
 ---
 
@@ -389,7 +389,7 @@ Das Einkommen kommt aus drei Quellen: **Ausgleichszahlungen** für die Pflege, d
 
 Adresse: **Nordauwisch 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Nordauwisch.svg|Gesamtkarte, Hof Nordauwisch]]
 
-**Lage.** Mitten in einer **großen, geschlossenen Feuchtwiesenfläche** an der Nordau, mit dichten Entwässerungsgräben und von Wegen umschlossen. **Kein einziger Ackerschlag** in Reichweite. Die Nordau im Südwesten, ein Hügel im Nordosten. **Sechs Kilometer nach Nesborg** — der Hof, der der Bischofsstadt am nächsten liegt; Bargenhof ist 3,1 km entfernt.
+**Lage.** Mitten in einer **großen, geschlossenen Feuchtwiesenfläche** an der Nordau, mit dichten Entwässerungsgräben und von Wegen umschlossen. **Kein einziger Ackerschlag** in Reichweite. Die Nordau im Südwesten, ein Hügel im Nordosten. **Keine fünf Kilometer Luftlinie nach Nesborg**, auf der Straße vierzehn; Bargenhof ist 3,1 km entfernt.
 
 **Der Hof.** Wohnhaus von 1902 mit hohem Sockel, weil die Wiesen im Winter unter Wasser stehen. Daneben ein **offener Laufstall**, in den die Tiere selbst entscheiden, ob sie gehen, und die **Käserei** in einem Anbau von 2016 — Kessel, Reifekammer, Kühlraum. Am Weg ein kleiner Verkaufsraum, drei Nachmittage die Woche offen. Um den Hof ein Ring aus Erlen gegen den Wind.
 
@@ -403,7 +403,7 @@ Die Milch geht **vollständig in die eigene Käserei**: Mozzarella, ein Frischk�
 
 ---
 
-## Bei Norderhavn
+## Bei Reetum
 
 ### Hof 8 · Werderkamp
 
@@ -411,7 +411,7 @@ Adresse: **Werderkamp 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof
 
 Nach der Geestinsel — dem Werder — in der Marsch, auf der er steht.
 
-**Lage.** **2,3 km von Norderhavn**, 2,5 von Bakendorp und 5,1 von Reetum — der stadtnächste Hof des Kreises. Marschwiesen ringsum mit dichten Gräben, dazwischen die trockene Insel; ein **Heidefleck** unmittelbar nördlich, **vier Ackerschläge** im Südwesten. Norderhavn mit Fährterminal, Werft und Gewerbegebiet liegt in Sichtweite.
+**Lage.** **Fünf Kilometer von Reetum**, der stadtnächste Hof des Kreises. Marschwiesen ringsum mit dichten Gräben, dazwischen die trockene Insel; ein **Heidefleck** unmittelbar nördlich, **vier Ackerschläge** im Südwesten.
 
 **Der Hof.** Wohnhaus von 1874 mit angebautem Stallteil, ein **Ochsenstall**, ein offener Wagenschuppen mit den alten Maschinen und ein Schuppen für die Sämereien. Kein Silo, keine Halle, kein Beton. Der Hofplatz ist gepflastert; im Wagenschuppen stehen ein Bindemäher von 1954, ein Kartoffelroder mit Zugdeichsel und zwei **Ochsenkarren**, von denen einer täglich fährt.
 
@@ -433,7 +433,7 @@ Nach der Geestinsel — dem Werder — in der Marsch, auf der er steht.
 |---|---|---|---|
 | 1 | Seekante | Ferienhof mit Streichelzoo, Schafe und Ziegen | Nordostküste |
 | 14 | Nordauwisch | Wasserbüffel, 48 Tiere, eigene Käserei | Nesborger Marsch |
-| 8 | Werderkamp | Baumschule und Urkorn mit Ochsengespann | bei Norderhavn |
+| 8 | Werderkamp | Baumschule und Urkorn mit Ochsengespann | bei Reetum |
 
 ---
 

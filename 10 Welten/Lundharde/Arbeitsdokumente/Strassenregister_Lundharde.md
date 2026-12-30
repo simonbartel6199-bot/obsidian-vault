@@ -358,7 +358,7 @@ Gezählt wird vom Markt weg, im Sandviertel und Sülzviertel ab dem Ortskern des
 | Stintmarkt | Stintmarkt, Ecke Beginenweg | Stadtlinie 1 | – |
 | Pfaffenweg | Stintmarkt, Ecke Stiftsgasse, unterhalb des Pfaffenwegs | Stadtlinie 1 | – |
 | Herrenbrücke | Herrenstraße, an der Feuerwache | Stadtlinie 1, Stadtlinie 4 | – |
-| St. Laurentius | Lindenweg, hinter dem Kirchhof | Stadtlinie 3 | – |
+| St. Laurentius | Lindenweg, hinter dem Kirchhof | Stadtlinie 3, Schulfahrten der Regiobusse | – |
 | Am Sande | Am Sande, Platzmitte | Stadtlinie 1, Stadtlinie 3, Stadtlinie 4 | – |
 | Ostwall | Ecke Ostwall, Wallstraße und Am Sande | Stadtlinie 3, Stadtlinie 4 | – |
 | Friedhof | Landstraße, vor dem Friedhof | Stadtlinie 3 | – |
@@ -1146,10 +1146,10 @@ Straßen zwischen den Orten, ohne Hausnummern. L-Straßen gehen durch, K-Straße
 |---|---|---|
 | Abzweig Werderkamp | L 1, Zufahrt Werderkamp | Regiobus Reetum–Holtum, Schulfahrt Heidhus–Reetum |
 | Abzweig Nordauwisch | L 10, Ecke L 11 | Regiobus Nesborg–Sandhörn, Regiobus Nesborg–Bakendorp |
-| Abzweig Bargenhof | L 6, Zufahrt Bargenhof | Schulfahrt östliche Geest–Osterlund |
-| Abzweig Sietwisch | L 6, Zufahrt Sietwisch | Schulfahrt östliche Geest–Osterlund |
-| Abzweig Heidhof | L 6, Zufahrt Heidhof | Schulfahrt östliche Geest–Osterlund |
-| Abzweig Sünnenhang | L 6, Zufahrt Sünnenhang | Schulfahrt östliche Geest–Osterlund |
+| Abzweig Bargenhof | L 6, Zufahrt Bargenhof | Schulfahrt östliche Geest–Nesborg |
+| Abzweig Sietwisch | L 6, Zufahrt Sietwisch | Schulfahrt östliche Geest–Nesborg |
+| Abzweig Heidhof | L 6, Zufahrt Heidhof | Schulfahrt östliche Geest–Nesborg |
+| Abzweig Sünnenhang | L 6, Zufahrt Sünnenhang | Schulfahrt Sünnenhang–Osterlund |
 | Abzweig Heidhus | K 102, Zufahrt Heidhus | Schulfahrt Heidhus–Reetum |
 
 ### Linien im Kreis
@@ -1169,7 +1169,8 @@ Straßen zwischen den Orten, ohne Hausnummern. L-Straßen gehen durch, K-Straße
 | Regiobus Nesborg–Holtum | Bus | stündlich | 57,3 km | Nesborg, Bahnhof – Holtum Nord – Holtum Mitte – Holtum Süd | B 1, L 1 |
 | Regiobus Nesborg–Osterlund | Bus | stündlich | 36,2 km | Nesborg, Bahnhof – Osterlund, Dorfplatz | B 1, L 5, L 7, L 12 |
 | Bus zum Campingplatz am See | Bus | – | 6,5 km | Frederikskoog, Bahnhof – Frederikskoog, Markt – Frederikskoog, Fähranleger – Frederikskoog, Kleiner Hafen – Campingplatz am See | – |
-| Schulfahrt östliche Geest–Osterlund | Bus | Schulzeiten | 35,4 km | Abzweig Bargenhof – Abzweig Sietwisch – Abzweig Heidhof – Abzweig Sünnenhang – Osterlund, Dorfplatz | L 6, L 5, L 7, L 12 |
+| Schulfahrt östliche Geest–Nesborg | Bus | Schulzeiten | 15,0 km | Abzweig Heidhof – Abzweig Sietwisch – Abzweig Bargenhof – Nesborg, St. Laurentius | L 6 |
+| Schulfahrt Sünnenhang–Osterlund | Bus | Schulzeiten | 18,0 km | Abzweig Sünnenhang – Osterlund, Dorfplatz | L 6, L 5, L 7, L 12 |
 | Schulfahrt Heidhus–Reetum | Bus | Schulzeiten | 24,9 km | Abzweig Heidhus – Abzweig Werderkamp – Reetum, Nordertor | K 102, L 2, L 1 |
 | RE 1 | Bahn | 4–6 stündlich, 6–20 halbstündlich, 20–23 stündlich | 41,8 km | Frederikskoog, Bahnhof – Reetum, Bahnhof / ZOB – Norderhavn, Güterbahnhof – Sandhörn, Bahnhofssteg – Nesborg, Bahnhof | – |
 | RB 1 | Bahn | stündlich 5:30–22:30 | 19,7 km | Frederikskoog, Bahnhof – Reetum, Bahnhof / ZOB – Langby, Bahnhof | – |

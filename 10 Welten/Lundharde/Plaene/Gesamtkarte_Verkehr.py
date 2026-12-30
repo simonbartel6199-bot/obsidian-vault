@@ -188,7 +188,8 @@ BUS = {  # Linie: (Halte, gemiedene Straßen, Farbe)
  "Regiobus Nesborg–Bakendorp": (N_+H("Nordauwisch")+NO[::-1], (), "#d1495b"), "Regiobus Nesborg–Holtum": (N_+HO, ("K 118",), "#2e5fa3"),
  "Regiobus Nesborg–Osterlund": (N_+OS, (), "#b08900"),
  "Bus zum Campingplatz am See": (o_("Frederikskoog", "Bahnhof", "Markt", "Fähranleger", "Kleiner Hafen")+[("Campingplatz am See",)*2], (), "#00707a"),
- "Schulfahrt östliche Geest–Osterlund": (H("Bargenhof")+H("Sietwisch")+H("Heidhof")+H("Sünnenhang")+OS, (), "#5a584f"),
+ "Schulfahrt östliche Geest–Nesborg": (H("Heidhof")+H("Sietwisch")+H("Bargenhof")+[("Nesborg", "St. Laurentius")], (), "#5a584f"),
+ "Schulfahrt Sünnenhang–Osterlund": (H("Sünnenhang")+OS, (), "#5a584f"),
  "Schulfahrt Heidhus–Reetum": (H("Heidhus")+H("Werderkamp")+[("Reetum", "Nordertor")], (), "#5a584f")}
 WEGE = {}
 for n, (hs, zu, f) in BUS.items():
@@ -436,6 +437,7 @@ for n, s, q in NEU:
 TAKT = {"RE 1": "4–6 stündlich, 6–20 halbstündlich, 20–23 stündlich", "RB 1": "stündlich 5:30–22:30"}
 HN_ = lambda h: h[1] if h[1].startswith((h[0], "Abzweig")) else f"{h[0]}, {h[1]}"
 K.hal["linien"] = {}
+[h["linien"].append("Schulfahrten der Regiobusse") for h in K.hal["haltestellen"] if (h["ort"], h["name"]) == ("Nesborg", "St. Laurentius") and "Schulfahrten der Regiobusse" not in h["linien"]]
 for n, (h, _, _) in BUS.items(): K.hal["linien"][n] = dict(art="Bus", takt="Schulzeiten" if n[0] == "S" else "" if n[:3] == "Bus" else "stündlich", km=round(WEGE[n][0]/1000, 1), halte=[HN_(x) for x in h], strassen=list(dict.fromkeys(x for x in WEGE[n][2] if x in STR or x == AF)))
 for n, (z, h, _) in ZUG.items(): K.hal["linien"][n] = dict(art="Bahn", takt=TAKT[n], km=round(lang(z)/1000, 1), halte=[HN_(x) for x in h], strassen=[])
 for n, (z, t, h) in SCHIFF.items(): K.hal["linien"][n] = dict(art="Schiff", takt=t, km=round(lang(z)/1000, 1), halte=list(h), strassen=[])

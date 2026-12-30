@@ -8,7 +8,7 @@ alter: 22
 viertel: []
 organisation: []
 rolle: "Sohn Lennart (22) macht die Imkerlehre bei einem Betrieb in Niedersachsen"
-ort: ["[[Sandhörn]]"]
+ort: ["[[Langby]]"]
 ort_art: "Organisation"
 quelle: ["Hoefebuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]

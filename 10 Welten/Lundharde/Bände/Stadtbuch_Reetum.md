@@ -695,7 +695,7 @@ Die kleinen Dinge, die man nur kennt, wenn man hier wohnt.
 
 **Kleine Geschäfte des täglichen Bedarfs** verteilen sich über die Viertel: Nahversorger, Metzgerei und Friseur im Mühlenviertel; Bäckerei am Hafen und Kiosk im Kaiviertel; zweite Bäckerei, Drogerie, Friseur, Kiosk und eine Filiale der Ratsapotheke in Nordhörn; ein Spätkauf im Speicherviertel, der bis zwei aufhat. In jedem Viertel lässt sich das Nötigste zu Fuß erledigen.
 
-**Was es nicht gibt.** Keinen Baumarkt, kein Möbelhaus, keinen Elektronikmarkt, keine Kette — und keinen Supermarkt. Der einzige des Kreises steht in **Norderhavn** am Hafen, neben dem Gewerbegebiet. Wer größere Anschaffungen machen will, fährt dorthin oder nach Nesborg — oder bestellt.
+**Was es nicht gibt.** Keinen Baumarkt, kein Möbelhaus, keinen Elektronikmarkt, keine Kette — und keinen Supermarkt. Der nächste steht in **Norderhavn** vor dem Hafentor, im Gewerbegebiet. Wer größere Anschaffungen machen will, fährt dorthin oder nach Nesborg — oder bestellt.
 
 **Reibung:** Das ist der Preis der Altstadt und zugleich der Grund, warum die kleinen Läden überhaupt überleben. Beides hängt zusammen, und beides lässt sich nicht einzeln ändern.
 

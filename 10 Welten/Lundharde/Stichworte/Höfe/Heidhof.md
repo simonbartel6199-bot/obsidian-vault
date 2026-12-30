@@ -21,7 +21,7 @@ Hof 9 · Südlich der A 34, in einer Senke zwischen Kuppen im Norden, Osten und 
 - Was den Hof ausmacht: Nachmittags ist der Hof voll: Mädchen zwischen zehn und sechzehn, die putzen, reiten und dann noch zwei Stunden bleiben; junge Frauen aus Ausbildung und Studium; dazu die älteren Einstellerinnen, die tagsüber kommen, wenn es ruhig ist
 
 ## Verbunden mit
-- [[Marc Ehlers]] · [[Michaela Wendt]] · [[Osterlund]]
+- [[Marc Ehlers]] · [[Michaela Wendt]] · [[Nesborg]] · [[Osterlund]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 9 · Heidhof]]

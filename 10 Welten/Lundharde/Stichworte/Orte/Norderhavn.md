@@ -44,7 +44,7 @@ Einwohner: 2.500 mit Wohnsitz auf dem Gelände · Median rund 34 Jahre
 - Hafen und Fähren: Hafengesellschaft Norderhavn — rund 750 Beschäftigte, Fährstraße 1
 
 ## Verbunden mit
-- [[Reetum]] · [[Nesborg]] · [[Bakendorp]] · [[Sandhörn]] · [[Reetumer Straße]] · [[Zollstraße]] · [[Containerstraße]] · [[Fährstraße]] · [[Busdepot Reetum-Norderhavn]] · [[Kreuzfahrtkai (Norderhavn)]] · [[Norderhavn (K-41)]] · [[Silos und Schüttgutliegeplatz (Norderhavn)]] · [[Sundbrücke (Norderhavn)]] · [[Wasser-, Klär- und Umspannwerk (Reetum)]] · [[Werft Norderhavn]] · [[Tannenkoppel]] · [[Werderkamp]] · [[Ana Petrov]] · [[Christina Toft]] · [[Kathleen Schult]] · [[Marek Lewandowski]] · [[Neele Jepsen]] · [[Das Sturmlicht]] · [[Heimstraße]]
+- [[Reetum]] · [[Nesborg]] · [[Bakendorp]] · [[Sandhörn]] · [[Reetumer Straße]] · [[Zollstraße]] · [[Containerstraße]] · [[Fährstraße]] · [[Busdepot Reetum-Norderhavn]] · [[Kreuzfahrtkai (Norderhavn)]] · [[Norderhavn (K-41)]] · [[Silos und Schüttgutliegeplatz (Norderhavn)]] · [[Sundbrücke (Norderhavn)]] · [[Wasser-, Klär- und Umspannwerk (Reetum)]] · [[Werft Norderhavn]] · [[Tannenkoppel]] · [[Ana Petrov]] · [[Christina Toft]] · [[Kathleen Schult]] · [[Marek Lewandowski]] · [[Neele Jepsen]] · [[Das Sturmlicht]] · [[Heimstraße]]
 
 ## Fundstellen
 - [[Hafenbuch_Norderhavn]]

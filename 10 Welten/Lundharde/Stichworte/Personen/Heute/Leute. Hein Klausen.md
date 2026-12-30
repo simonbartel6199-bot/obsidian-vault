@@ -8,7 +8,7 @@ alter: 57
 viertel: []
 organisation: []
 rolle: "Die Leute"
-ort: ["[[Sandhörn]]"]
+ort: ["[[Langby]]"]
 ort_art: "Organisation"
 quelle: ["Hoefebuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
