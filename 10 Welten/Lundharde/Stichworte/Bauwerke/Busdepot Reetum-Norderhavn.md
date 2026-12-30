@@ -23,7 +23,8 @@ Baujahr: umgebaute Scheune, 19. Jahrhundert · Stil: Backstein, Satteldach · St
 - Ehemalige Wirtschaftsscheune eines Hofs, das große Dielentor zur Einfahrt erweitert
 
 ## Verbunden mit
-- [[Reetum]] · [[Norderhavn]]
+- [[Reetum]] · [[Norderhavn]] · [[Reetumer Straße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-60 · Busdepot Reetum/Norderhavn · C]]
+- [[Hafenbuch_Norderhavn#Vor dem Tor]]

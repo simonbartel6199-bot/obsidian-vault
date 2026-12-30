@@ -21,11 +21,11 @@ tags: [lundharde, stichwort, person, entwurf]
 31 Jahre · Schiffskellnerin · Norderhavn
 
 ## Stichworte
-- Wohnt zwischen zwei Verträgen in einer möblierten Wohnung, drei Monate, dann wieder sechs auf See
+- wohnt drei Monate in einer möblierten Wohnung und ist dann sechs auf See
 - Sie sagt, sie wohne nicht hier, sie warte hier
 
 ## Verbunden mit
 - [[Norderhavn]]
 
 ## Fundstellen
-- [[Hafenbuch_Norderhavn#VI · Menschen]]
+- [[Hafenbuch_Norderhavn#7 · Menschen]]

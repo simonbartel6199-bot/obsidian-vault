@@ -3185,7 +3185,6 @@ Wartehalle · Fahrkartenschalter · kleines Diensträumchen.
 *Standort: neben Nord- und Südbecken, Norderhavn · Adresse: Silostraße 1*
 
 - Eigener Liegeplatz neben Nord- und Südbecken
-- **Silomeister Gerrit Koster** kennt jede Pumpe und jeden Kompressor
 - Umschlag von Schüttgut, das nicht in Container passt
 
 ---

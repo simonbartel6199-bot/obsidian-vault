@@ -14465,7 +14465,7 @@
    "Teil C · Der Kreis",
    "K-35 · Gemeinschaftsschule Frederikskoog · **B**"
   ],
-  "zeile": 3285,
+  "zeile": 3284,
   "art": "text"
  },
  {
@@ -14479,7 +14479,7 @@
    "Teil C · Der Kreis",
    "K-37 · Gerätehaus Langby · **B**"
   ],
-  "zeile": 3302,
+  "zeile": 3301,
   "art": "text"
  },
  {
@@ -14493,7 +14493,7 @@
    "Teil C · Der Kreis",
    "K-37 · Gerätehaus Langby · **B**"
   ],
-  "zeile": 3302,
+  "zeile": 3301,
   "art": "text"
  },
  {
@@ -15626,98 +15626,132 @@
   "name": "Helge Brunner",
   "alter": 57,
   "rolle": "Hafenmeister",
-  "text": "Führt den Betrieb seit vierzehn Jahren, wohnt in einem der Häuser am Westrand. Spricht Deutsch, Dänisch und ein Englisch, das für alles reicht. Kennt jeden Kranführer beim Vornamen und keinen der Kreuzfahrtleute.",
+  "text": "führt den Betrieb seit vierzehn Jahren und wohnt am Lotsenweg 13. Er spricht Deutsch, Dänisch und ein Englisch, das für alles reicht. Er kennt jeden Kranführer beim Vornamen und keinen der Kreuzfahrtleute.",
   "band": "Hafenbuch_Norderhavn",
-  "abschnitt": "VI · Menschen",
+  "abschnitt": "Hafengesellschaft",
   "kopf": [
    "Hafenbuch Norderhavn",
-   "VI · Menschen"
+   "4 · Infrastruktur und Versorgung",
+   "Hafengesellschaft"
   ],
-  "zeile": 130,
-  "art": "prosa"
- },
- {
-  "name": "Christina Toft",
-  "alter": 44,
-  "rolle": "Lotsin",
-  "text": "Eine von zwölf, die einzige Frau darunter. Bringt die großen Schiffe durch die Sundmündung herein. Ist aus Reetum hergezogen, weil die Wache jederzeit kommen kann und zwanzig Minuten Fahrt zwanzig Minuten zu viel sind.",
-  "band": "Hafenbuch_Norderhavn",
-  "abschnitt": "VI · Menschen",
-  "kopf": [
-   "Hafenbuch Norderhavn",
-   "VI · Menschen"
-  ],
-  "zeile": 132,
-  "art": "prosa"
- },
- {
-  "name": "Ralf Baumann",
-  "alter": 52,
-  "rolle": "Werftleiter",
-  "text": "Reparatur und Wartung, kein Neubau — das sagt er jedem, der fragt, und meistens klingt es bitter.",
-  "band": "Hafenbuch_Norderhavn",
-  "abschnitt": "VI · Menschen",
-  "kopf": [
-   "Hafenbuch Norderhavn",
-   "VI · Menschen"
-  ],
-  "zeile": 134,
-  "art": "prosa"
- },
- {
-  "name": "Marek Lewandowski",
-  "alter": 39,
-  "rolle": "Kranführer",
-  "text": "Seit elf Jahren da, Frau und zwei Kinder in einer der Zeilen, die Kinder gehen in Reetum zur Schule und sprechen besser Deutsch als er. Der Einzige aus seinem Wohnheimjahrgang, der geblieben ist.",
-  "band": "Hafenbuch_Norderhavn",
-  "abschnitt": "VI · Menschen",
-  "kopf": [
-   "Hafenbuch Norderhavn",
-   "VI · Menschen"
-  ],
-  "zeile": 136,
+  "zeile": 122,
   "art": "prosa"
  },
  {
   "name": "Tina Franke",
   "alter": 48,
   "rolle": "Kantinenwirtin",
-  "text": "Kocht seit 2009 für dreihundert Leute am Tag und kennt die Essgewohnheiten von vier Kontinenten. Hat einen Aushang mit dem Wort für „Schwein\" in elf Sprachen.",
+  "text": "kocht seit 2009 für dreihundert Leute am Tag. An der Wand hängt ihr Aushang mit dem Wort für „Schwein“ in elf Sprachen.",
   "band": "Hafenbuch_Norderhavn",
-  "abschnitt": "VI · Menschen",
+  "abschnitt": "Kantine",
   "kopf": [
    "Hafenbuch Norderhavn",
-   "VI · Menschen"
+   "4 · Infrastruktur und Versorgung",
+   "Kantine"
   ],
-  "zeile": 138,
+  "zeile": 144,
   "art": "prosa"
  },
  {
-  "name": "Ana Petrov",
-  "alter": 31,
-  "rolle": "Schiffskellnerin",
-  "text": "Wohnt zwischen zwei Verträgen in einer möblierten Wohnung, drei Monate, dann wieder sechs auf See. Sie sagt, sie wohne nicht hier, sie warte hier.",
+  "name": "Cathrin Lorentzen",
+  "alter": 46,
+  "rolle": "Bundespolizeioberrätin",
+  "text": "leitet die Dienststellen Norderhavn und Reetum.",
   "band": "Hafenbuch_Norderhavn",
-  "abschnitt": "VI · Menschen",
+  "abschnitt": "Bundespolizei und Zoll",
   "kopf": [
    "Hafenbuch Norderhavn",
-   "VI · Menschen"
+   "5 · Gefahrenabwehr",
+   "Bundespolizei und Zoll"
   ],
-  "zeile": 140,
+  "zeile": 172,
   "art": "prosa"
  },
  {
   "name": "Joachim Bach",
   "alter": 61,
   "rolle": "Zöllner",
-  "text": "Der Dienstälteste, kurz vor der Pensionierung. Er hat gesehen, wie aus dem Umschlaghafen ein Kreuzfahrthafen wurde, und findet das nicht besser.",
+  "text": "ist der Dienstälteste, kurz vor der Pensionierung. Er hat gesehen, wie aus dem Umschlaghafen ein Kreuzfahrthafen wurde, und findet das nicht besser.",
   "band": "Hafenbuch_Norderhavn",
-  "abschnitt": "VI · Menschen",
+  "abschnitt": "Bundespolizei und Zoll",
   "kopf": [
    "Hafenbuch Norderhavn",
-   "VI · Menschen"
+   "5 · Gefahrenabwehr",
+   "Bundespolizei und Zoll"
   ],
-  "zeile": 142,
+  "zeile": 174,
+  "art": "prosa"
+ },
+ {
+  "name": "Manfred Jessen",
+  "alter": 54,
+  "rolle": "Geschäftsführer — leitet die private Reederei",
+  "text": "Manfred Jessen (54), Geschäftsführer — leitet die private Reederei, die eigens für die drei Skandinavienlinien gegründet wurde.",
+  "band": "Hafenbuch_Norderhavn",
+  "abschnitt": "Hafen und Fähren",
+  "kopf": [
+   "Hafenbuch Norderhavn",
+   "6 · Wovon man lebt",
+   "Hafen und Fähren"
+  ],
+  "zeile": 183,
+  "art": "text"
+ },
+ {
+  "name": "Ralf Baumann",
+  "alter": 52,
+  "rolle": "Werftleiter",
+  "text": "sagt jedem, der fragt, dass er repariert und wartet und nichts Neues baut. Meistens klingt es bitter.",
+  "band": "Hafenbuch_Norderhavn",
+  "abschnitt": "Werft",
+  "kopf": [
+   "Hafenbuch Norderhavn",
+   "6 · Wovon man lebt",
+   "Werft"
+  ],
+  "zeile": 192,
+  "art": "prosa"
+ },
+ {
+  "name": "Christina Toft",
+  "alter": 44,
+  "rolle": "Lotsin",
+  "text": "ist eine von zwölf und die einzige Frau darunter. Sie bringt die großen Schiffe durch die Sundmündung herein. Aus Reetum ist sie an den Lotsenweg 17 gezogen, weil die Wache jederzeit kommen kann.",
+  "band": "Hafenbuch_Norderhavn",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Hafenbuch Norderhavn",
+   "7 · Menschen"
+  ],
+  "zeile": 216,
+  "art": "prosa"
+ },
+ {
+  "name": "Marek Lewandowski",
+  "alter": 39,
+  "rolle": "Kranführer",
+  "text": "ist seit elf Jahren da und wohnt mit Frau und zwei Kindern in einer der Zeilen. Die Kinder sprechen besser Deutsch als er. Aus seinem Wohnheimjahrgang ist er als Einziger geblieben.",
+  "band": "Hafenbuch_Norderhavn",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Hafenbuch Norderhavn",
+   "7 · Menschen"
+  ],
+  "zeile": 218,
+  "art": "prosa"
+ },
+ {
+  "name": "Ana Petrov",
+  "alter": 31,
+  "rolle": "Schiffskellnerin",
+  "text": "wohnt drei Monate in einer möblierten Wohnung und ist dann sechs auf See. Sie sagt, sie wohne nicht hier, sie warte hier.",
+  "band": "Hafenbuch_Norderhavn",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Hafenbuch Norderhavn",
+   "7 · Menschen"
+  ],
+  "zeile": 220,
   "art": "prosa"
  },
  {

@@ -23,8 +23,9 @@ Baujahr: Lagerhalle, frühes 20. Jahrhundert · Stil: Backstein-Industriebau · 
 - Außen unverändert — eine schlichte Backstein-Lagerhalle mit hohen, teils vergitterten Sprossenfenstern, Blechtor an der Stirnseite, keine Beschilderung außer einem handgesprühten Schriftzug neben der Tür
 
 ## Verbunden mit
-- [[Norderhavn]]
+- [[Norderhavn]] · [[Werftstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-30 · Der Bunker · B]]
+- [[Hafenbuch_Norderhavn#Wo man sich trifft]]
 - [[Musikszene_der_Lundharde#Die Metal-Szene]]

@@ -24,7 +24,8 @@ Baujahr: 20. Jahrhundert · Stil: Werftanlage, Zweckbau · Standort: Nordwestran
 - Der Bau: Hallen am eigenen Becken, Slipanlage, Kranbahn
 
 ## Verbunden mit
-- [[Norderhavn]] · [[Ralf Baumann]]
+- [[Norderhavn]] · [[Ralf Baumann]] · [[Werftstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-21 · Werft Norderhavn · B]]
+- [[Hafenbuch_Norderhavn#Innerhalb des Tors]]

@@ -26,3 +26,4 @@ Baujahr: mit der Bahnstrecke, spätes 19. Jahrhundert · Stil: Stahlfachwerk-Dre
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-23 · Sundbrücke · B]]
+- [[Hafenbuch_Norderhavn#3 · Struktur]]

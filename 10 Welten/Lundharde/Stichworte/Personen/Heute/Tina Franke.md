@@ -5,11 +5,11 @@ id: LU-P-00659
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00659"]
 alter: 48
-viertel: ["[[Norderhavn]]"]
+viertel: []
 organisation: []
 rolle: "Kantinenwirtin"
 ort: ["[[Norderhavn]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Hafenbuch_Norderhavn"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,14 +18,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-48 Jahre · Kantinenwirtin · Norderhavn
+48 Jahre · Kantinenwirtin
 
 ## Stichworte
-- Kocht seit 2009 für dreihundert Leute am Tag und kennt die Essgewohnheiten von vier Kontinenten
-- Hat einen Aushang mit dem Wort für „Schwein" in elf Sprachen
+- kocht seit 2009 für dreihundert Leute am Tag
+- An der Wand hängt ihr Aushang mit dem Wort für „Schwein“ in elf Sprachen
 
 ## Verbunden mit
-- [[Norderhavn]]
+- 
 
 ## Fundstellen
-- [[Hafenbuch_Norderhavn#VI · Menschen]]
+- [[Hafenbuch_Norderhavn#Kantine]]
