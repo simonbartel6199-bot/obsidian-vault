@@ -1517,7 +1517,7 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 
 **Eoghan Morin (44), Betriebshelfer der Genossenschaft der Höfe** — Landwirtschaftsmeister; hat den Hof seiner Eltern verpachtet, weil er lieber auf vielen Höfen arbeitet. Kann jede Kuh im Tal mit Namen rufen und macht im Winter die Klauenpflege.
 
-**Simon Bartel (27), Schornsteinfegermeister** — kehrt die Schornsteine von Kirchacker und wohnt mit seiner Husky-Hündin Gojira in einem kleinen Holzhaus außerhalb des Aubry-Rings; alles Weitere im [[Vollprofil_Simon_Bartel II|Vollprofil]].
+**Simon Bartel (27), Schornsteinfegermeister** — kehrt die Schornsteine von Kirchacker und wohnt mit seiner Husky-Hündin Gojira in einem kleinen Holzhaus am Mohnweg 18, außerhalb des Aubry-Rings; alles Weitere im [[Vollprofil_Simon_Bartel II|Vollprofil]].
 
 #### Leise Verbindungen
 

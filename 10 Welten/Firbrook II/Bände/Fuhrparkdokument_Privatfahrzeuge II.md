@@ -23,8 +23,8 @@ dokumentart: kanon
 
 | Fahrzeug | Halterin oder Halter | Art | Baujahr | Hersteller und Typ | L × B × H | Masse | Stellplatz |
 |---|---|---|---|---|---|---|---|
-| Hellcat | Simon Bartel | Limousine | 2025 | Dodge Charger SRT Hellcat | 5,10 × 1,91 × 1,48 m | Leergewicht rund 2.075 kg | *(offen)* |
-| Land Cruiser | Heathcote Schornsteinfeger, gefahren von Simon Bartel | Geländewagen, Arbeitsauto | — | Toyota Land Cruiser, Baureihe 250 | 4,93 m lang | — | *(offen)* |
+| Hellcat | Simon Bartel | Limousine | 2025 | Dodge Charger SRT Hellcat | 5,10 × 1,91 × 1,48 m | Leergewicht rund 2.075 kg | Mohnweg 18, auf dem Kies neben dem Haus |
+| Land Cruiser | Heathcote Schornsteinfeger, gefahren von Simon Bartel | Geländewagen, Arbeitsauto | — | Toyota Land Cruiser, Baureihe 250 | 4,93 m lang | — | Mohnweg 18, neben dem Hellcat |
 | Campervan | Josefine Moulin | Campingbus | 2026 | Ahorn Camp CV 560 auf Renault Master | 5,68 × 2,08 × 2,60 m | zulässiges Gesamtgewicht 3.500 kg | Haselweg 12, auf dem Hof |
 | Opel Rocks | Josefine Moulin | Leichtkraftfahrzeug, elektrisch | — | Opel Rocks GS | — | — | Haselweg 12, unten in der Scheune |
 | Peugeot | Seraphina Hudson | Kleinwagen, elektrisch | — | Peugeot E-208 GTi | — | — | Klosterbrunn, Scheune von Mildred Redfern |
@@ -41,14 +41,14 @@ dokumentart: kanon
 
 ### Simon Bartel
 
-#### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)*
+#### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz Mohnweg 18, auf dem Kies neben dem Haus
 
 - **Antrieb:** 6,2-l-HEMI-V8 mit Kompressor, 527 kW (717 PS), 881 Nm, Achtgang-Automatik, Hinterradantrieb; Verbrauch 19,9 l auf 100 km.
 - **Maße und Massen:** 5.100 × 1.905 × 1.478 mm, Radstand 3.058 mm; Leergewicht rund 2.075 kg.
 - **Ausführung:** weiß, Innenraum rot, 20-Zoll-Räder in mattem Schwarz; im Winter auf Winterreifen, bei Schnee bleibt er stehen.
 - **Besonderheiten:** Sein absolutes Lieblingsauto, bezahlt vom Lottogewinn. Ans Steuer lässt er niemanden.
 
-#### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)*
+#### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz Mohnweg 18, neben dem Hellcat
 
 - **Antrieb:** 2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allradantrieb mit Untersetzung und sperrbarem Mitteldifferenzial.
 - **Maße und Massen:** rund 4,93 m lang, fünf Sitze.

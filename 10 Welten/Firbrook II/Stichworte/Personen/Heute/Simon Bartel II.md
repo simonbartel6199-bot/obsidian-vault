@@ -9,9 +9,9 @@ viertel: ["[[Kirchacker II|Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]]"]
 rolle: "Schornsteinfegermeister; Brandmeister; Gruppenführer"
 geburtstag: 1999-01-06
-ort: ["[[Kirchacker II|Kirchacker]]"]
+ort: ["Mohnweg 18"]
 ort_art: "Wohnung"
-wohnort: ["[[Kirchacker II|Kirchacker]]"]
+wohnort: ["Mohnweg 18"]
 arbeit: ["Heathcote Schornsteinfeger"]
 eltern: ["[[Vanessa Bartel II|Vanessa Bartel]]", "[[Frédéric Bartel II|Frédéric Bartel]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vereinsbuch_Motorsport", "Viertelband_Kirchacker", "Vollprofil_Josefine_Moulin", "Vollprofil_Levi_Keogh", "Vollprofil_Simon_Bartel"]
@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 27 Jahre · Schornsteinfegermeister · Brandmeister · Gruppenführer. Seit 2009 dabei, 17 Jahre, mit zehn in die Jugendfeuerwehr und 2016 mit 17 zu den Aktiven, Stufe 1, AL·EX 015 · Brandmeister, Maschinist, Motorkettensäge, Drehleiter, Wechsellader, Ladekran, Bootsführer · Renningenieur #11 · Renningenieur der Startnummer 11 · Holzhäuser und Höfe · Kirchacker, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
-- kehrt die Schornsteine von Kirchacker und wohnt mit seiner Husky-Hündin Gojira in einem kleinen Holzhaus außerhalb des Aubry-Rings; alles Weitere im [[Vollprofil_Simon_Bartel II|Vollprofil]]
+- kehrt die Schornsteine von Kirchacker und wohnt mit seiner Husky-Hündin Gojira in einem kleinen Holzhaus am Mohnweg 18, außerhalb des Aubry-Rings; alles Weitere im [[Vollprofil_Simon_Bartel II|Vollprofil]]
 - Gruppenführer
 - Maschinist, Motorkettensäge, Drehleiter, Wechsellader, Ladekran, Bootsführer
 - ja

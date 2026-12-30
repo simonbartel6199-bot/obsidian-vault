@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lageplan Mohnweg 18, Kirchacker (Entwurf 30.12.2026). Maßstab 1 : 200, 1 m = 10 px.
+"""Lageplan Mohnweg 18, Kirchacker. Maßstab 1 : 200, 1 m = 10 px.
 Hausachsen: Nullpunkt = Hausmitte im Stadtplan (13885 / 12093), x nach Südosten entlang des Mohnwegs, y nach Südwesten
 in den Garten. Die Straße liegt oben, Norden ist um 33 Grad nach links gedreht (Nordpfeil).
 Haus und Schuppen nach Lage und Größe wie im Stadtplan; Anbau, Stellplätze, Zäune und Grenzen neu.
@@ -59,7 +59,7 @@ txt(-12.5, 29.4, "Birke", 0.9); txt(11, 28.9, "Apfelbaum", 0.9); txt(-14, -2, "E
 txt(-1, Y1 + 1.2, "36 m", 0.85, P["schrift2"]); txt(X0 - 0.6, 12, "40 m", 0.85, P["schrift2"], f'transform="rotate(-90 {X0 - 0.6} 12)"')
 w(f'<g transform="translate(18.6 -10) rotate(-33)"><path d="M0 -1.9 L0.7 1 L0 0.5 L-0.7 1 Z" fill="{P["kontur"]}"/><text x="0" y="-2.2" font-family="Georgia, serif" font-size="1.1" text-anchor="middle" fill="{P["schrift"]}">N</text></g><!-- Nordpfeil -->')
 w(f'<rect x="{X0}" y="{Y1 + 4}" width="10" height="0.35" fill="{P["kontur"]}"/><!-- Maßstabsleiste 10 m -->'); txt(X0 + 5, Y1 + 3.6, "10 m", 0.85)
-txt(-1, Y1 + 7.5, "Mohnweg 18 · Lageplan (Entwurf)", 1.4, extra='font-weight="bold"')
+txt(-1, Y1 + 7.5, "Mohnweg 18 · Lageplan", 1.4, extra='font-weight="bold"')
 w('</svg>')
 ziel = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Mohnweg_18_Lageplan.svg")
 open(ziel, "w", encoding="utf-8").write("\n".join(o)); print(ziel)

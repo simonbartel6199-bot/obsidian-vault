@@ -18,7 +18,7 @@ dokumentart: kanon
 | **Name** | Simon Bartel |
 | **Geburtsdatum** | 6. Januar 1999 (27) |
 | **Körpergröße** | 1,73 m |
-| **Wohnort** | Kirchacker, Straße und Hausnummer *(offen)* |
+| **Wohnort** | Mohnweg 18, Kirchacker |
 | **Beruf und Arbeitgeber** | Schornsteinfegermeister bei Heathcote Schornsteinfeger, zuständig für Kirchacker; Renningenieur bei Firglen Racing, Startnummer 11 |
 | **Beziehungsstatus** | Single |
 | **Zugehörigkeiten** | Freiwillige Feuerwehr der Stadt, Hauptwache, Gruppenführer · Freie evangelische Gemeinde · Firglen Racing |
@@ -111,7 +111,7 @@ dokumentart: kanon
 
 ### VI · Wohnen
 
-**Das Haus.** Simon wohnt in [[Viertelband_Kirchacker II#Die Bebauung|Kirchacker]], in einem kleinen Holzhaus außerhalb des Aubry-Rings, zwischen Gärten und Ziegenweiden. Er mietete das Haus im Herbst 2019, kurz nach seiner Gesellenprüfung. Damals war er zwanzig Jahre alt und besaß kaum mehr als eine Matratze und ein Schlagzeug. Rund 75 Quadratmeter für etwa 850 Euro kalt, für Kirchacker ein Glücksfall. Inzwischen teilt er es sich mit seinem Husky. Vor dem Haus stehen der Hellcat und der Land Cruiser nebeneinander. Die beiden so unterschiedlichen Fahrzeuge lassen manchen Passanten vermuten, dass hier zwei Personen wohnen.
+**Das Haus.** Simon wohnt in [[Viertelband_Kirchacker II#Die Bebauung|Kirchacker]], in einem kleinen Holzhaus am Mohnweg 18, außerhalb des Aubry-Rings, zwischen Gärten und Ziegenweiden ([[Hausbuch_Mohnweg_18 II|Hausbuch Mohnweg 18]]). Er mietete das Haus im Herbst 2019, kurz nach seiner Gesellenprüfung. Damals war er zwanzig Jahre alt und besaß kaum mehr als eine Matratze und ein Schlagzeug. Rund 75 Quadratmeter für etwa 850 Euro kalt, für Kirchacker ein Glücksfall. Sollte das Haus je verkauft werden, hat er das Vorkaufsrecht. Inzwischen teilt er es sich mit seinem Husky. Vor dem Haus stehen der Hellcat und der Land Cruiser nebeneinander. Die beiden so unterschiedlichen Fahrzeuge lassen manchen Passanten vermuten, dass hier zwei Personen wohnen.
 
 **Die Lage.** Bis zur Hauptwache sind es keine zwei Minuten. Geht der Melder, sitzt Simon meistens im ersten Fahrzeug, das ausrückt. Das Haus liegt mitten in seinem Kehrbezirk, und so fragt ihn am Gartenzaun immer jemand, ob er mal kurz nach dem Ofen sehen kann. Den eigenen Schornstein kehrt er jedes Jahr als letzten.
 
@@ -119,7 +119,7 @@ dokumentart: kanon
 
 **Was es ihm bedeutet.** Nach einem Tag voller Leute macht er die Tür zu, legt eine Platte auf und redet mit dem Hund. Eigentlich sollte das Haus eine Zwischenlösung sein. Nach sieben Jahren sagt er das immer noch, und keiner glaubt es ihm.
 
-**Straße, Hausnummer und Grundriss** *(offen)*
+**Grundriss** *(offen)*
 
 ---
 
@@ -227,8 +227,8 @@ dokumentart: kanon
 
 | Gegenstand | Modell | Besonderheit | Standort |
 |---|---|---|---|
-| **Auto** | Dodge Charger SRT Hellcat, weiß | sein absolutes Lieblingsauto, vom Lottogewinn bezahlt; 6,2-l-V8 mit Kompressor, 717 PS, Achtgang-Automatik, Hinterradantrieb; 20-Zoll-Räder in mattem Schwarz, Innenraum rot | *(offen)* |
-| **Arbeitsauto** | Toyota Land Cruiser, Baureihe 250, sandfarben | gehört dem Betrieb; 2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allradantrieb mit Untersetzung und sperrbarem Mitteldifferenzial; rund 4,93 m lang, 5 Sitze; Leitern auf dem Dach, Kehrgerät im Heck | *(offen)* |
+| **Auto** | Dodge Charger SRT Hellcat, weiß | sein absolutes Lieblingsauto, vom Lottogewinn bezahlt; 6,2-l-V8 mit Kompressor, 717 PS, Achtgang-Automatik, Hinterradantrieb; 20-Zoll-Räder in mattem Schwarz, Innenraum rot | Mohnweg 18, auf dem Kies neben dem Haus |
+| **Arbeitsauto** | Toyota Land Cruiser, Baureihe 250, sandfarben | gehört dem Betrieb; 2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allradantrieb mit Untersetzung und sperrbarem Mitteldifferenzial; rund 4,93 m lang, 5 Sitze; Leitern auf dem Dach, Kehrgerät im Heck | Mohnweg 18, neben dem Hellcat |
 | **Schlagzeug** | Tama Starclassic Bubinga, White Pearl mit Diamond Inlay | zwei Bassdrums 22 × 18 Zoll, Hängetoms 12 und 13 Zoll, Standtom 16 Zoll; Hardware in Black Nickel | im Anbau |
 | **Snare** | Tama PL565 Bell Brass, 14 × 6,5 Zoll | — | am Schlagzeug |
 | **Becken** | Zildjian | Hi-Hats 15 Zoll A New Beat und 14 Zoll Z3 · Ride 21 Zoll Z Custom Mega Bell · Crashes 18 und 19 Zoll A Custom Projection · Chinas 21 Zoll Z3 Ultra Hammered und 20 Zoll A Custom · Splash 12 Zoll A Custom | am Schlagzeug |

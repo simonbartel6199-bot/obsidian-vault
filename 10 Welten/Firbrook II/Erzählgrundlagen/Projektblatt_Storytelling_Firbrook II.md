@@ -40,7 +40,7 @@ dokumentart: leitfaden
 
 | Figur | Adresse | Ort | Haus |
 |---|---|---|---|
-| Simon Bartel | *(offen)* | Kirchacker, Holzhaus außerhalb des Aubry-Rings | *(offen)* |
+| Simon Bartel | Mohnweg 18 | Kirchacker, Holzhaus außerhalb des Aubry-Rings | [[Hausbuch_Mohnweg_18 II\|Hausbuch Mohnweg 18]] |
 | Josefine Moulin | Haselweg 12 | Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter | *(offen)* |
 | Seraphina Hudson | Speicherufer, Hausnummer *(offen)* | Neustadt, Dachwohnung in einem alten Speicherhaus | *(offen)* |
 | Levi Keogh | Netzgasse 31 | Fischerwiek, Kammer unter dem Dach im blauen Haus von Forrest Gump | *(offen)* |

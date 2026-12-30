@@ -31,7 +31,7 @@ dokumentart: kanon
 | Kerndaten | |
 |---|---|
 | **Geboren** | 6. Januar 1999 |
-| **Wohnort** | Kirchacker, Straße und Hausnummer *(offen)* |
+| **Wohnort** | Kirchacker, Mohnweg 18 |
 | **Im Tal** | Schornsteinfegermeister in Kirchacker, Gruppenführer der Feuerwehr, Renningenieur bei Firglen Racing |
 | **Sprache** | Hochdeutsch, ganz selten ein „nich“ oder „dat“ aus der Fischerwiek |
 
