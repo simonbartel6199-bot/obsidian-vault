@@ -43,7 +43,7 @@ Dieses Dokument führt die Technik aller Fahrzeuge der Freiwilligen Feuerwehr de
 | Funkrufname | Typ | Baujahr | Fahrgestell | Aufbau | L × B × H | zul. Gesamtmasse | Standort |
 |---|---|---|---|---|---|---|---|
 | 1/10-1 | KdoW (B-Dienst) | 2023 | Ford Ranger Wildtrak, 4×4 | Compoint | 5,37 × 1,92 × 1,88 m | 3.280 kg | beim B-Dienst |
-| 1/10-2 | KdoW (C-Dienst) | 2025 | Ford Explorer EV | Lohr | 4,47 × 1,87 × 1,63 m | 2.740 kg | beim C-Dienst |
+| 1/10-2 | KdoW (C-Dienst) | 2025 | Ford Explorer EV | Lohr | 4,47 × 1,87 × 1,64 m | 2.740 kg | beim C-Dienst |
 | 1/10-4 | KdoW (Pool) | 2024 | Ford Ranger Tremor, 4×4 | Compoint | 5,37 × 1,92 × 1,90 m | 3.270 kg | Parkplatz Nord, Hauptwache |
 
 ### Stadtwehr, Wache Nordwest
@@ -375,7 +375,7 @@ Die Tore der Hauptwache lassen **3,5 m** Breite und **4,0 m** Höhe frei, die St
 
 **Fahrgestell und Motor.** Ford Explorer EV mit Elektroantrieb, **250 kW (340 PS)**.
 
-**Maße und Massen.** **4,47 × 1,87 × 1,63 m**, zulässige Gesamtmasse **2.740 kg**.
+**Maße und Massen.** **4,47 × 1,87 × 1,64 m**, zulässige Gesamtmasse **2.740 kg**.
 
 **Kabine.** Besatzung **1/1**.
 
