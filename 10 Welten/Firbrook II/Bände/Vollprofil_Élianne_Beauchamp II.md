@@ -276,6 +276,7 @@ Was andere peinlich finden, ist für sie ein Thema wie jedes andere, und so klin
 **Was feststeht.**
 - Dienstag bis Samstag, 10 bis 12 Uhr und 13 bis 18 Uhr: Arbeit in der [[Viertelband_Neustadt II#In den Gassen|Goldschmiede Beaton]]
 - An den Samstagen im Advent, 10 bis 20 Uhr: Arbeit, solange der Laden offen hat
+- Heiligabend, 10 bis 14 Uhr: Arbeit, außer am Sonntag und Montag
 - Donnerstag, 21 Uhr, alle zwei Wochen ab dem 7. Januar 2027: Auftritt in der [[Viertelband_Gartenfeld II#Hotels und Pensionen|Laterne]]
 
 Alles andere kann sein und muss nicht.
@@ -289,6 +290,8 @@ Alles andere kann sein und muss nicht.
 **Sonntag.** Irgendwann gegen Mittag kann sie auf dem Hof auftauchen, und ein Teller steht immer da. Kommt sie nicht, bringt Meurig ihn vorbei und fragt an der Tür, ob er störe. Meistens stört er.
 
 **Montag.** Ausgeschlafen wird bis zur Unvernunft. Der Rest des Tages gehört Kleidern, Säumen, einem zu langen Bad und Telefonaten, bei denen sie nebenbei die Küche verwüstet.
+
+**Heiligabend.** Um zwei schließt der Laden, und der Rest des Tages ist offen. Um vier kann es die Christvesper in der Gärtnerkirche werden, mit der ganzen Familie in einer Bank, und meistens wird es das auch.
 
 **Erreichbarkeit.** Immer. Sie geht beim ersten Klingeln dran, auch unter der Dusche, auch um vier Uhr früh und auch dann, wenn es für alle Beteiligten schöner wäre, sie täte es nicht. „Ich hab gerade Besuch, aber erzähl“, sagt sie dann. Sitzt sie an einem Stein, hebt Katell ab und hält ihr den Hörer ans Ohr. Sie hört zu, ohne ein Wort zu sagen, und das ist die einzige Zeit, in der man bei ihr zu Ende reden kann.
 

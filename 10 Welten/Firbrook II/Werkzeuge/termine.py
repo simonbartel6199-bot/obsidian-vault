@@ -149,6 +149,10 @@ def passt(regel, d):
     if m:
         if d.weekday() != 6 and feiertag(d) not in (KIRCHE[m[1] or "frei"] if m[1] or m[2] else _WEIH): return False
         r = "täglich" + r[m.end():]
+    # „24. Dezember, 10 bis 14 Uhr, außer am Sonntag und Montag“: Laden mit Ruhetag (Élianne Beauchamp, 30.12.2026)
+    if "außer am sonntag und montag" in r:
+        if d.weekday() in (6, 0): return False
+        r = re.sub(r",?\s*außer am sonntag und montag", "", r)
     # „Dienstag 10 Uhr, außer während der WEC-Reisen“: nicht an den Tagen der eigenen WEC-Einträge (Fiora Lozano, 30.12.2026)
     if "außer während der wec-reisen" in r:
         if d in _wec_reisen(): return False

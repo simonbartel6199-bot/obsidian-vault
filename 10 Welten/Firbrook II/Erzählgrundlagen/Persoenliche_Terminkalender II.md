@@ -267,6 +267,8 @@ Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und
 
 **Samstags im Advent, 10 bis 20 Uhr — Arbeit im Advent** · Zunftgasse 22 · Goldschmiede Beaton · *beweglich* · [[Vollprofil_Élianne_Beauchamp II#XIV · Typischer Alltag|Vollprofil Élianne, Kap. XIV]]
 
+**24. Dezember, 10 bis 14 Uhr, außer am Sonntag und Montag — Arbeit an Heiligabend** · Zunftgasse 22 · Goldschmiede Beaton · *fest* · mit Katell Beaton · [[Vollprofil_Élianne_Beauchamp II#XIV · Typischer Alltag|Vollprofil Élianne, Kap. XIV]]
+
 ---
 
 ## 7 · Geburtstage
