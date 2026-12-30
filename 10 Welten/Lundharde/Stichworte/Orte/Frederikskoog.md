@@ -17,7 +17,7 @@ Einwohner: 6.600
 ## Stichworte
 - Fläche: 5,31 km²
 - Lage: am Südufer des Lundsees, wo die Lehne mündet
-- Entfernungen: Nesborg 9,8 km · Reetum 10,6 km — beide Städte etwa gleich weit, was im Kreis ungewöhnlich ist
+- Entfernungen: Reetum 17,5 km, 19 Minuten · Nesborg 22,6 km, 24 Minuten
 - Anlage: Grachtenort von 1687, angelegt von niederländischen Glaubensflüchtlingen
 - Zwei Grachten: Wester- und Ostergracht, diagonal durch den Ort, mit Brücken
 - # Dorfbuch Frederikskoog
@@ -44,7 +44,7 @@ Einwohner: 6.600
 - Schulen: Grundschule und Gemeinschaftsschule bis Klasse zehn, beide inklusiv geführt an der Grundschule, ohne inklusives Konzept ab der Gemeinschaftsschule
 
 ## Verbunden mit
-- [[Feuerwehr Frederikskoog]] · [[Lehne]] · [[Nesborg]] · [[Reetum]] · [[Sandhörn]] · [[Langby]] · [[Marsch]] · [[Norderhavn]] · [[Bakenoog]] · [[Bistum Nesborg]] · [[Bahnhof Frederikskoog]] · [[Feuerwache Frederikskoog]] · [[Gemeinschaftsschule Frederikskoog]] · [[Grachtenhäuser Frederikskoog]] · [[Grundschule Frederikskoog]] · [[Kirche Frederikskoog]] · [[Kleiner Hafen (Frederikskoog)]] · [[Mennonitenhaus (Frederikskoog)]] · [[Rathaus Frederikskoog]] · [[Seniorenheim Koogblick (Frederikskoog)]] · [[Wohnung Lindqvist (Frederikskoog)]] · [[Yachthafen Frederikskoog]] · [[Gründung Frederikskoogs (1687)]] · [[Höfefest (Frederikskoog)]] · [[Koningsdag]] · [[Sinterklaas]] · [[Heidhus]] · [[Claas Hattendorf]] · [[Egon Westphal]] · [[Femke Mulder]] · [[Fenna van Dijk]] · [[Ilka Hamkens]] · [[Joost Dekker]] · [[Lieke Postma]] · [[Marijke Brouwer]] · [[Neeltje Prins]] · [[Nis Onnen]] · [[Trijntje de Boer]] · [[Willem Kuiper]] · [[Feuerwehrverein Frederikskoog]] · [[Frederikskooger SV 1925]] · [[Hollandsche Kring Frederikskoog]] · [[Mennonitischer Gemeindeverein]] · [[Segelverein Frederikskoog]] · [[Yachtclub Frederikskoog]]
+- [[Feuerwehr Frederikskoog]] · [[Lehne]] · [[Reetum]] · [[Nesborg]] · [[Sandhörn]] · [[Langby]] · [[Marsch]] · [[Norderhavn]] · [[Bakenoog]] · [[Bistum Nesborg]] · [[Bahnhof Frederikskoog]] · [[Feuerwache Frederikskoog]] · [[Gemeinschaftsschule Frederikskoog]] · [[Grachtenhäuser Frederikskoog]] · [[Grundschule Frederikskoog]] · [[Kirche Frederikskoog]] · [[Kleiner Hafen (Frederikskoog)]] · [[Mennonitenhaus (Frederikskoog)]] · [[Rathaus Frederikskoog]] · [[Seniorenheim Koogblick (Frederikskoog)]] · [[Wohnung Lindqvist (Frederikskoog)]] · [[Yachthafen Frederikskoog]] · [[Gründung Frederikskoogs (1687)]] · [[Höfefest (Frederikskoog)]] · [[Koningsdag]] · [[Sinterklaas]] · [[Heidhus]] · [[Claas Hattendorf]] · [[Egon Westphal]] · [[Femke Mulder]] · [[Fenna van Dijk]] · [[Ilka Hamkens]] · [[Joost Dekker]] · [[Lieke Postma]] · [[Marijke Brouwer]] · [[Neeltje Prins]] · [[Nis Onnen]] · [[Trijntje de Boer]] · [[Willem Kuiper]] · [[Feuerwehrverein Frederikskoog]] · [[Frederikskooger SV 1925]] · [[Hollandsche Kring Frederikskoog]] · [[Mennonitischer Gemeindeverein]] · [[Segelverein Frederikskoog]] · [[Yachtclub Frederikskoog]]
 
 ## Fundstellen
 - [[Dorfbuch_Frederikskoog]]

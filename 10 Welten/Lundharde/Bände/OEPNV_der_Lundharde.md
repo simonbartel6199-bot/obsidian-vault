@@ -455,7 +455,7 @@ Morgens kommen so die Kinder aus **Frederikskoog, Holtum und Osterlund nach Reet
 
 ### Osterlund – Reetum
 
-**29,5 km, der weiteste Weg im Kreis.** Regiobus stündlich, rund fünfzig Minuten Fahrzeit über die Landstraßen des Berglands. Mercedes Intouro.
+**38 km mit dem Regiobus**, stündlich, rund fünfzig Minuten Fahrzeit über die Landstraßen des Berglands. Mercedes Intouro.
 
 ### Bakenoog – Nesborg
 
@@ -465,7 +465,7 @@ Wer die letzte Fähre verpasst, kommt am selben Tag nicht mehr auf die Insel zur
 
 ### Holtum zum Klinikum
 
-**Regiobus nach Reetum, 24 km, rund fünfunddreißig Minuten.** Im Notfall fährt der Rettungsdienst — Holtum hat keinen eigenen, der nächste RTW steht in Frederikskoog.
+**Regiobus nach Reetum, 26 km, rund fünfunddreißig Minuten.** Im Notfall fährt der Rettungsdienst — Holtum hat keinen eigenen, der nächste RTW steht in Reetum.
 
 ### Sandhörn zur Arbeit
 
@@ -479,6 +479,6 @@ Mit Monats- oder Jahreskarte ist die Fahrt eingeschlossen; das machen die meiste
 
 ### Holtum – Osterlund
 
-**27,8 km quer durch das Bergland, ohne Stadt dazwischen.**
+**57,9 km quer durch das Bergland, ohne Stadt dazwischen.**
 
-Mit dem Bus wären es zwei Linien über Frederikskoog. Praktisch fährt man mit dem Auto — auch die gemeinsame Verwaltung erledigt man so.
+Mit dem Bus wären es zwei Linien über Reetum oder Nesborg. Praktisch fährt man mit dem Auto — auch die gemeinsame Verwaltung erledigt man so.

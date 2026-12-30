@@ -2892,7 +2892,7 @@ Ein **Saal**, kein Seitenschiff, **Empore im Westen**, kleiner Turm mit Glocke.
 
 #### Warum eine Schifferkirche hier
 
-**Langby liegt vier Kilometer landeinwärts an einem Fluss** — die Schiffer fuhren auf der Bardau hinunter, als sie noch der Weg ins Hinterland war. **Die Kirche ist das, was davon übrig ist.**
+**Langby liegt landeinwärts an einem Fluss** — die Schiffer fuhren auf der Bardau hinunter, als sie noch der Weg ins Hinterland war. **Die Kirche ist das, was davon übrig ist.**
 
 ---
 

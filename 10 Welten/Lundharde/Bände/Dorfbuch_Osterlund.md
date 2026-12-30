@@ -25,11 +25,11 @@ Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Osterlund.svg|Gesamtkarte, Aussc
 
 | Ort | Entfernung | Wofür |
 |---|---|---|
-| Frederikskoog | 17,5 km | Einkauf, Ärzte |
-| Nesborg | 20,8 km | MVZ, Handel |
-| Holtum | 27,8 km | gemeinsame Verwaltung |
-| Reetum | 29,5 km | Klinikum, Schule ab Klasse fünf |
-| Langby | 33,1 km | – |
+| Frederikskoog | 24,8 km, 23 Minuten | Einkauf, Ärzte |
+| Nesborg | 34,0 km, 33 Minuten | MVZ, Handel |
+| Holtum | 57,9 km, 52 Minuten | gemeinsame Verwaltung |
+| Reetum | 37,4 km, 35 Minuten | Klinikum, Schule ab Klasse fünf |
+| Langby | 44,2 km, 37 Minuten | – |
 
 ---
 
@@ -111,7 +111,7 @@ Die Grundschule, Dorfplatz 4, hat eine Klasse mit zweiundzwanzig Kindern, vier J
 
 Einen Arzt gibt es nicht. Die Rollende Praxis des Klinikums Reetum parkt im festen Wochenrhythmus bei der Apotheke, mit einem Allgemeinmediziner und Ausstattung für Untersuchung, kleine Eingriffe und Blutentnahme.
 
-Die Osterlunder Apotheke, Dorfplatz 8, versorgt die ganze östliche Geest und Holtum mit.
+Die Osterlunder Apotheke, Dorfplatz 8, versorgt die ganze östliche Geest mit.
 
 **Bettina Renken (38), Mitarbeiterin der Apotheke** — arbeitet mit Janina Schnoor zusammen, hier und in der Wehr.
 
@@ -129,7 +129,7 @@ Die Kirche, Dorfplatz 11, hat jeden dritten Sonntag um 10 Uhr Gottesdienst, dazu
 
 ### Verwaltung
 
-Die Verwaltung teilt sich Osterlund mit Holtum, 27,8 km quer durch den Kreis. Beide Gemeinden sind zu klein für eine eigene.
+Die Verwaltung teilt sich Osterlund mit Holtum, 57,9 km quer durch den Kreis. Beide Gemeinden sind zu klein für eine eigene.
 
 ---
 

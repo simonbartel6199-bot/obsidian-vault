@@ -51,15 +51,15 @@ Alle Kennzahlen des Kreises an einer Stelle, mit Kurzverweis auf die Quelle. Rei
 
 **Entfernungen:**
 
-| Strecke | Entfernung |
+| Strecke | Straße, Fahrzeit mit dem Auto |
 |---|---|
-| Reetum ↔ Nesborg | 11,9 km Luftlinie (aus der Landschaftskarte berechnet) |
-| Langby ↔ Reetum | 3,9 km |
-| Sandhörn ↔ Bakendorp | 5,2 km |
-| Sandhörn ↔ Norderhavn | 3,0 km |
-| Holtum ↔ Frederikskoog | 14,5 km |
-| Holtum ↔ Reetum | 17,9 km |
-| Holtum ↔ Osterlund | 27,8 km |
+| Reetum ↔ Nesborg | 35,1 km, 35 Minuten |
+| Langby ↔ Reetum | 9,3 km, 11 Minuten |
+| Sandhörn ↔ Bakendorp | 5,2 km über Wasser |
+| Sandhörn ↔ Norderhavn | 3,0 km über den Sund |
+| Holtum ↔ Frederikskoog | 38,0 km, 37 Minuten |
+| Holtum ↔ Reetum | 26,2 km, 30 Minuten |
+| Holtum ↔ Osterlund | 57,9 km, 52 Minuten |
 
 *Verweis: Kreisbuch der Lundharde, Stadtbücher, Dorfbücher, Natur und Wetter, Landschaftskarte*
 
@@ -117,10 +117,10 @@ Alle Kennzahlen des Kreises an einer Stelle, mit Kurzverweis auf die Quelle. Rei
 
 | Was | Wert |
 |---|---|
-| Straßennetz gesamt | 767,4 km |
+| Straßennetz gesamt | 771,5 km |
 | — davon Autobahn (A 32, A 34) | 31,3 km |
 | — davon Bundesstraße (B 540, B 1) | 39,2 km |
-| — davon Landstraßen | 573,5 km |
+| — davon Landstraßen | 577,6 km |
 | — davon Wirtschaftswege | 123,4 km |
 | ÖPNV-Linien gesamt | 31 |
 | — Bahnlinien (RE 1, RB 1) | 2 |

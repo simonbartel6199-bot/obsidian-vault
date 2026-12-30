@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letzter Samstag im März
 
 ## Stichworte
-- beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (13,9 km von jedem), und gehen von dort eine Fackelrunde
+- beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (29 km von jedem), und gehen von dort eine Fackelrunde
 
 ## Verbunden mit
 - [[Osterlund]] · [[Buchenwald]]

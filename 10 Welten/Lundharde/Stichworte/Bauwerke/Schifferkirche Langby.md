@@ -26,7 +26,7 @@ Baujahr: 14. Jahrhundert · Stil: einschiffige Feldsteinkirche · Standort: in d
 - Der Turm: Quadratischer Westturm, niedrig, rund 22 m, mit Turmuhr und spitzem Helm
 - Das Dach: Satteldach, Reet — die einzige mit Reet gedeckte Kirche des Kreises, was zur Umgebung am Fluss passt
 - Innen: Flache Holzdecke, keine Wölbung
-- Warum eine Schifferkirche hier: Langby liegt vier Kilometer landeinwärts an einem Fluss — die Schiffer fuhren auf der Bardau hinunter, als sie noch der Weg ins Hinterland war
+- Warum eine Schifferkirche hier: Langby liegt landeinwärts an einem Fluss — die Schiffer fuhren auf der Bardau hinunter, als sie noch der Weg ins Hinterland war
 
 ## Verbunden mit
 - [[Langby]] · [[Lange Straße]]

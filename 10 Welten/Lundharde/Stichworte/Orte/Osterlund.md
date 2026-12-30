@@ -34,7 +34,7 @@ Einwohner: 180, rund dreizehn je Haus
 - Gesundheit: Einen Arzt gibt es nicht
 - Einkauf und Geld: Supermarkt, Bank und Gastwirtschaft gibt es nicht
 - Kirche: Die Kirche, Dorfplatz 11, hat jeden dritten Sonntag um 10 Uhr Gottesdienst, dazu an Ostern und Weihnachten
-- Verwaltung: Die Verwaltung teilt sich Osterlund mit Holtum, 27,8 km quer durch den Kreis
+- Verwaltung: Die Verwaltung teilt sich Osterlund mit Holtum, 57,9 km quer durch den Kreis
 - Die Wehr: Freiwillige Feuerwehr mit 20 Aktiven, ohne Züge, dazu eine Jugendfeuerwehr mit 8 Kindern
 - Gerätehaus: Dorfplatz 1, eines der vierzehn Hallenhäuser
 - Fahrzeuge: Der KdoW 0/10-4 des Fachberaters Landwirtschaft steht bei Andreas Timmen auf Dorfplatz 9

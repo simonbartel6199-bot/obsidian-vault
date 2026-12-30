@@ -154,7 +154,7 @@ Dazu **Eurocopter EC 155-B**, Seeausstattung, fliegt bei Bedarf ein — kein fes
 
 ## 06 · Die Dörfer ohne eigene Polizei
 
-**Langby, Holtum, Osterlund** haben keinen eigenen Posten. Streife kommt aus Frederikskoog oder Reetum, je nach Lage — für Langby meist Reetum (vier Kilometer), für Holtum und Osterlund eher Frederikskoog.
+**Langby, Holtum, Osterlund** haben keinen eigenen Posten. Streife kommt aus Frederikskoog oder Reetum, je nach Lage — für Langby und Holtum meist Reetum (neun und 26 Kilometer), für Osterlund eher Frederikskoog.
 
 **Sandhörn** wird von Nesborg mitversorgt, mit entsprechend längerer Anfahrt.
 

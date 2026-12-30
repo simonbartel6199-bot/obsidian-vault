@@ -37,7 +37,7 @@ Kunstverein, Galerien, Ateliers und lokale Künstler, Kunst im öffentlichen Rau
 
 **Kunsthandwerksladen am Boysenhaus** (Reetum, Marktviertel) — kein reiner Galerieraum, aber fester Verkaufsort für Keramik, Holzarbeiten und kleinere Grafiken lokaler Kunsthandwerker, direkt neben der Touristeninformation.
 
-**Nesborg hat keine eigene Galerie** — die Nähe zu Reetum (9,8 km) und der kleinere Kunstmarkt tragen keine zweite Struktur.
+**Nesborg hat keine eigene Galerie** — die Galerien in Reetum (35 Minuten) und der kleinere Kunstmarkt tragen keine zweite Struktur.
 
 ---
 

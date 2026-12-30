@@ -217,7 +217,7 @@ Mitglieder: **rund 500** (aus 680 Einwohnern beider Orte zusammen).
 
 Ø Besucher: **35** — bei einem Gottesdienst nur alle drei Wochen kommen die, denen es wirklich wichtig ist. Ø Alter: **59**.
 
-Zeiten: Jeden dritten Sonntag, 10 Uhr, in der Osterlunder Kirche. **Holtum hat keinen eigenen Gottesdienstort** — wer aus Holtum kommt, fährt die 27,8 km mit.
+Zeiten: Jeden dritten Sonntag, 10 Uhr, in der Osterlunder Kirche. **Holtum hat keinen eigenen Gottesdienstort** — wer aus Holtum kommt, fährt 58 km.
 
 Feste: Erntedank, gemeinsam mit dem Hofring gefeiert, passend zum landwirtschaftlichen Charakter beider Orte. **Hier reicht der Dreiwochenrhythmus nicht** — Pastorin Zeller kommt zusätzlich zu Ostern und Weihnachten, außerhalb ihres normalen Turnus. Weihnachtsgottesdienst mit Krippenspiel der wenigen Kinder aus beiden Orten zusammen.
 
