@@ -13295,7 +13295,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-43 · Amtsgericht · **B**"
   ],
-  "zeile": 1295,
+  "zeile": 1302,
   "art": "text"
  },
  {
@@ -13311,7 +13311,7 @@
    "R-44 · Kreissparkasse Lundharde · **A**",
    "Die Raumaufteilung"
   ],
-  "zeile": 1329,
+  "zeile": 1336,
   "art": "text"
  },
  {
@@ -13326,7 +13326,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-45 · Wohnungsbaugesellschaft Lundharde · **C**"
   ],
-  "zeile": 1342,
+  "zeile": 1349,
   "art": "text"
  },
  {
@@ -13341,7 +13341,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-46 · Haus St. Jürgen · **C**"
   ],
-  "zeile": 1350,
+  "zeile": 1357,
   "art": "text"
  },
  {
@@ -13356,7 +13356,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-47 · Seniorenzentrum Am Wall · **C**"
   ],
-  "zeile": 1358,
+  "zeile": 1365,
   "art": "text"
  },
  {
@@ -13371,7 +13371,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-48 · Bestattungsinstitut Friedhof · **C**"
   ],
-  "zeile": 1366,
+  "zeile": 1373,
   "art": "text"
  },
  {
@@ -13386,7 +13386,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-49 · Tierarztpraxis Conda · **C**"
   ],
-  "zeile": 1374,
+  "zeile": 1381,
   "art": "text"
  },
  {
@@ -13401,7 +13401,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-51 · Polizeidirektion Reetum · **B**"
   ],
-  "zeile": 1397,
+  "zeile": 1404,
   "art": "zelle"
  },
  {
@@ -13416,7 +13416,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-51 · Polizeidirektion Reetum · **B**"
   ],
-  "zeile": 1398,
+  "zeile": 1405,
   "art": "zelle"
  },
  {
@@ -13431,7 +13431,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-51 · Polizeidirektion Reetum · **B**"
   ],
-  "zeile": 1398,
+  "zeile": 1405,
   "art": "zelle"
  },
  {
@@ -13446,7 +13446,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-51 · Polizeidirektion Reetum · **B**"
   ],
-  "zeile": 1399,
+  "zeile": 1406,
   "art": "zelle"
  },
  {
@@ -13461,7 +13461,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-52 · Handwerkskammer Lundharde · **B**"
   ],
-  "zeile": 1407,
+  "zeile": 1414,
   "art": "text"
  },
  {
@@ -13476,7 +13476,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-53 · Welle Lundharde, Studio · **B**"
   ],
-  "zeile": 1432,
+  "zeile": 1439,
   "art": "text"
  },
  {
@@ -13491,7 +13491,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-53 · Welle Lundharde, Studio · **B**"
   ],
-  "zeile": 1432,
+  "zeile": 1439,
   "art": "text"
  },
  {
@@ -13506,7 +13506,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-53 · Welle Lundharde, Studio · **B**"
   ],
-  "zeile": 1432,
+  "zeile": 1439,
   "art": "text"
  },
  {
@@ -13521,7 +13521,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-53 · Welle Lundharde, Studio · **B**"
   ],
-  "zeile": 1432,
+  "zeile": 1439,
   "art": "text"
  },
  {
@@ -13536,7 +13536,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-54 · Lundharde TV, Studio · **B**"
   ],
-  "zeile": 1444,
+  "zeile": 1451,
   "art": "text"
  },
  {
@@ -13551,7 +13551,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-54 · Lundharde TV, Studio · **B**"
   ],
-  "zeile": 1444,
+  "zeile": 1451,
   "art": "text"
  },
  {
@@ -13566,7 +13566,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-58 · Galerie Speicherlicht · **B**"
   ],
-  "zeile": 1479,
+  "zeile": 1486,
   "art": "text"
  },
  {
@@ -13581,7 +13581,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-59 · Galerie am Kai · **B**"
   ],
-  "zeile": 1489,
+  "zeile": 1496,
   "art": "text"
  },
  {
@@ -13596,7 +13596,7 @@
    "B 1 · Domhalbinsel",
    "N-04 · Domhof · **B**"
   ],
-  "zeile": 1658,
+  "zeile": 1665,
   "art": "zelle"
  },
  {
@@ -13611,7 +13611,7 @@
    "B 6 · Kanal und Brücken",
    "N-32 · Sandschule · **C**"
   ],
-  "zeile": 2434,
+  "zeile": 2441,
   "art": "text"
  },
  {
@@ -13626,7 +13626,7 @@
    "B 6 · Kanal und Brücken",
    "N-33 · Domschule · **C**"
   ],
-  "zeile": 2445,
+  "zeile": 2452,
   "art": "text"
  },
  {
@@ -13641,7 +13641,7 @@
    "B 6 · Kanal und Brücken",
    "N-35 · Seniorenresidenz Domblick · **C**"
   ],
-  "zeile": 2464,
+  "zeile": 2471,
   "art": "text"
  },
  {
@@ -13656,7 +13656,7 @@
    "B 6 · Kanal und Brücken",
    "N-36 · Haus am Kurpark · **C**"
   ],
-  "zeile": 2472,
+  "zeile": 2479,
   "art": "text"
  },
  {
@@ -13671,7 +13671,7 @@
    "B 6 · Kanal und Brücken",
    "N-39 · Polizeiwache Nesborg · **C**"
   ],
-  "zeile": 2514,
+  "zeile": 2521,
   "art": "text"
  },
  {
@@ -13686,7 +13686,7 @@
    "B 6 · Kanal und Brücken",
    "N-40 · Freikirche Nesborg · **B**"
   ],
-  "zeile": 2531,
+  "zeile": 2538,
   "art": "text"
  },
  {
@@ -13701,7 +13701,7 @@
    "B 6 · Kanal und Brücken",
    "N-40 · Freikirche Nesborg · **B**"
   ],
-  "zeile": 2531,
+  "zeile": 2538,
   "art": "text"
  },
  {
@@ -13716,7 +13716,7 @@
    "K-02 · Leuchtturm Sandhörn · **A**",
    "Bewohnt"
   ],
-  "zeile": 2691,
+  "zeile": 2698,
   "art": "text"
  },
  {
@@ -13730,7 +13730,7 @@
    "Teil C · Der Kreis",
    "K-28 · Grundschule Bakendorp · **C**"
   ],
-  "zeile": 2791,
+  "zeile": 2798,
   "art": "text"
  },
  {
@@ -13744,7 +13744,7 @@
    "Teil C · Der Kreis",
    "K-21 · Werft Norderhavn · **B**"
   ],
-  "zeile": 3168,
+  "zeile": 3175,
   "art": "text"
  },
  {
@@ -13758,7 +13758,7 @@
    "Teil C · Der Kreis",
    "K-35 · Gemeinschaftsschule Frederikskoog · **B**"
   ],
-  "zeile": 3278,
+  "zeile": 3285,
   "art": "text"
  },
  {
@@ -13772,7 +13772,7 @@
    "Teil C · Der Kreis",
    "K-37 · Gerätehaus Langby · **B**"
   ],
-  "zeile": 3295,
+  "zeile": 3302,
   "art": "text"
  },
  {
@@ -13786,7 +13786,7 @@
    "Teil C · Der Kreis",
    "K-37 · Gerätehaus Langby · **B**"
   ],
-  "zeile": 3295,
+  "zeile": 3302,
   "art": "text"
  },
  {
@@ -17735,7 +17735,7 @@
    "IV · Schiffsverkehr",
    "Skandinavienfähren"
   ],
-  "zeile": 206,
+  "zeile": 208,
   "art": "text"
  },
  {

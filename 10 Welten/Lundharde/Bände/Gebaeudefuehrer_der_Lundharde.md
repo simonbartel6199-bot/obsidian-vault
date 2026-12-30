@@ -1184,9 +1184,9 @@ Kabinen · **Geschäftsstelle des SV 1904** · Gerätelager · Vereinsgaststätt
 
 ### R-38 · Fischerwerder — Rorbu-Siedlung · **E**
 
-*Standort: Insel im Südteil des Lundsees, **590 × 916 m***
+*Standort: Insel im Südteil des Lundsees, **590 × 916 m** · Adresse: Fischerwerder 1 bis 17*
 
-Grundriss: [[10 Welten/Lundharde/Plaene/Orte/Fischerwerder_Inselplan.svg|Fischerwerder Inselplan]]
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Fischerwerder.svg|Gesamtkarte, Ausschnitt Fischerwerder]] mit [[Strassenregister_Lundharde|Straßenregister]] · Grundriss: [[10 Welten/Lundharde/Plaene/Orte/Fischerwerder_Inselplan.svg|Fischerwerder Inselplan]]
 
 **Ein Ensemble, kein Einzelbau** — sechzehn gleichartige Häuser, die als Gruppe wirken.
 
@@ -1204,6 +1204,13 @@ Grundriss: [[10 Welten/Lundharde/Plaene/Orte/Fischerwerder_Inselplan.svg|Fischer
 #### Die Nutzung
 
 **Neun Ferienwohnungen** · **vier dauerhaft bewohnt** · **drei Fischerhütten**.
+
+Die Häuser zählen rechtsherum, vom Fähranleger aus:
+
+- **1, 5, 10** Fischerhütten
+- **4, 8, 12, 16** dauerhaft bewohnt
+- **2, 3, 6, 7, 9, 11, 13, 14, 15** Ferienwohnungen
+- **17** Gemeinschaftshaus
 
 #### Wie man sich bewegt
 
@@ -1225,10 +1232,10 @@ Grundriss: [[10 Welten/Lundharde/Plaene/Orte/Fischerwerder_Inselplan.svg|Fischer
 
 ### R-39 · Wasserschloss Schloßwerder · **—**
 
-*Baujahr: 1553–1571, barocker Umbau 1706 · Stil: Renaissance mit barocker Überformung · Standort: Insel Schloßwerder im Lundsee vor Reetum*
+*Baujahr: 1553–1571, barocker Umbau 1706 · Stil: Renaissance mit barocker Überformung · Standort: Insel Schloßwerder im Lundsee vor Reetum · Adresse: Schloßwerder 1*
 
 **Eigenes Häuserbuch:** [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]] — vollständig, alle Stockwerke und Anbauten im Detail.
-Plan: [[10 Welten/Lundharde/Plaene/Schloss/Schlosswerder_Inselplan.svg|Schlosswerder Inselplan]]
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Schlosswerder.svg|Gesamtkarte, Ausschnitt Schloßwerder]] mit [[Strassenregister_Lundharde|Straßenregister]] · Plan: [[10 Welten/Lundharde/Plaene/Schloss/Schlosswerder_Inselplan.svg|Schlosswerder Inselplan]]
 
 **Unregelmäßige Fünfflügelanlage** auf einer Insel von **122 × 111 m**, **acht Türme**, Hauptturm achteckig mit **62 m**, **Rundbogentor zum Hineinfahren mit dem Boot**.
 

@@ -596,7 +596,7 @@ for i, (n, (col, vt, hs)) in enumerate(LINIEN.items()):
     g = 0; teile = []
     for a, b in zip(hs, hs[1:]): p, l_ = bahnweg(HALT[a][0], HALT[b][0]); g += l_; teile.append(p)
     LL[n] = g; p = np.vstack(teile); q = p[np.r_[True, np.hypot(*np.diff(p, axis=0).T) > .2]]; o = (i-2)*1.25
-    zug(q+A(o, o*.6), col, 1.1, f"Stadtbuslinie {n} {vt}, {g/1000:.1f} km", ' stroke-opacity=".9" stroke-linejoin="round"')
+    zug(q+A(o, o*.6), col, 1.1, f"Stadtbuslinie {n} {vt}, {g/1000:.1f} km", ' stroke-opacity=".9"')
 for n, (q, l_, neu) in HALT.items():
     kreis(q, 6, P["papier"], f"Haltestelle Reetum, {n}", f' stroke="{P["rot"]}" stroke-width="2"'); txt(q+A(0, 2.6), "H", 7.4, farbe=P["rot"], fett=True, halo=False)
 # --- Beschriftung ---

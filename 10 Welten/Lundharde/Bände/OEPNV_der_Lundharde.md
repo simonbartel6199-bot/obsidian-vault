@@ -151,6 +151,8 @@ Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
 **In Osterlund** halten beide Regiobusse am **Dorfplatz** und wenden um ihn herum.
 
+**An der Schlossinsel Schloßwerder** legen die Rundfahrtschiffe der Weißen Flotte am **Besucheranleger** an.
+
 **Holtum und Osterlund haben keine andere Anbindung** — für sie ist der Regiobus alles.
 
 ### Schulbusse
