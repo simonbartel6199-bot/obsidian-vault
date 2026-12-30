@@ -28,35 +28,40 @@ class Rennen{
  constructor(w,v,serie='NASCAR'){const D=this.D=SERIEN[serie];this.serie=serie;this.w=w;this.vp=v;this.runden=D.runden;const vmax=Math.max(...v);this.ds=schritt(w);this.N=w.x.length;this.autos=D.feld.map((f,i)=>({nr:f[0],farbe:f[1],m:D.bau(f,i),name:'Nummer '+f[0],motor:serie,vmax}));this.neu()}
  neu(){this.t=0;this.ende=null;this.fuehrung=0;this.wechsel=0;const los=this.autos.map(a=>[Math.random(),a]).sort((a,b)=>a[0]-b[0]).map(q=>q[1]);
   los.forEach((a,i)=>{a.s=-(45+Math.floor(i/2)*11+(i%2)*2);a.spur=i%2?-1:0;a.seit=a.spur*SPUR;a.v=this.D.start;a.form=(Math.random()-.5)*this.D.streu-(i*.0002);a.ph=Math.random()*6;a.om=.05+Math.random()*.07;a.ziel=null;a.warte=0});
-  this.rang=los.slice()}
+  this.rang=los.slice();this.boxNeu(this.serie);this.paceNeu()}
  get runde(){return Math.min(this.runden,Math.max(1,Math.floor(this.rang[0].s/(this.N*this.ds))+1))}
  lang(){return this.N*this.ds}
- schritt(dt){this.t+=dt;const R=this.lang(),gruen=this.t>5,A=this.autos,D=this.D,RUNDEN=this.runden;
+ schritt(dt){this.t+=dt;const R=this.lang(),gruen=this.t>5,A=this.autos,D=this.D,RUNDEN=this.runden;this.vorfall(dt);this.paceLauf(dt);const reihe=this.gelb?this.reihe():null;
   for(const a of A){
+   this.boxWunsch(a);if(a.box){this.boxLauf(a,dt);continue}
+   if(this.gelb)this.gelbLauf(a,reihe,dt);else{
    let vor=null,gv=1e9;const frei={'-1':true,0:true,1:true};
    for(const b of A){if(b===a)continue;let g=b.s-a.s;g-=Math.round(g/R)*R;const q=Math.abs(b.seit-a.seit);
     if(g>0&&g<gv&&(q<2.3||b.spur===a.spur)){gv=g;vor=b}
-    if(g>-8.5&&g<9.5)for(const s of [-1,0,1])if(Math.abs(b.seit-s*SPUR)<2.7||b.spur===s)frei[s]=false}
+    if(g>-8.5-Math.max(0,b.v-a.v)*1.6&&g<9.5+Math.max(0,a.v-b.v)*1.6)for(const s of [-1,0,1])if(Math.abs(b.seit-s*SPUR)<2.7||b.spur===s)frei[s]=false}
    const k=a.s/this.ds,pr=wert(this.vp,k)*(1+a.form+.004*Math.sin(this.t*a.om+a.ph))*(1-(a.spur?.0015:0));
    const sog=vor&&gv<45?D.sog*Math.min(1,(45-gv)/32):0;let ziel=a.ziel!=null?Math.min(Math.max(52,a.v-2.5*dt/.45),pr):gruen?pr*(1+sog):D.start;
    a.warte-=dt;
-   if(vor&&gv<17&&ziel>vor.v+.15&&a.warte<0&&gruen){const w=[a.spur+1,a.spur-1].filter(s=>frei[s]===true);if(w.length){a.spur=w[0];a.warte=2.2}}
+   const x=a.will?this.x(a):0;if(x>400||x<-690){if(a.spur<1&&frei[a.spur+1]&&a.warte<0){a.spur++;a.warte=1.5}if(this.runde>a.halt+1)ziel*=.95}
+   else if(vor&&gv<17&&ziel>vor.v+.15&&a.warte<0&&gruen){const w=[a.spur+1,a.spur-1].filter(s=>frei[s]===true);if(w.length){a.spur=w[0];a.warte=2.2}}
    else if(a.spur&&frei[0]&&a.warte<-1.2&&(!vor||gv>14)&&gruen){let platz=true;for(const b of A){if(b===a||b.spur)continue;let g=b.s-a.s;g-=Math.round(g/R)*R;if(g>-13&&g<18)platz=false}if(platz){a.spur=0;a.warte=2.5}}
    if(vor&&gv<16+Math.max(0,a.v-vor.v)*3){const luft=gv-D.laenge-1.8;ziel=Math.min(ziel,vor.v+luft*(luft>9?.45:.9))}
    const zug=Math.min(6,D.kw*1e3/Math.max(a.v,5)/D.masse)-D.luft*a.v*a.v/D.masse-.15;
    a.b=Math.max(-9,Math.min(ziel>a.v?Math.max(.25,zug)*(1+sog*2):0,(ziel-a.v)*2.2));if(ziel<a.v)a.b=Math.max(-9,(ziel-a.v)*2.2);
-   a.v=Math.max(5,a.v+a.b*dt);const zs=a.spur*SPUR,d=zs-a.seit;a.qv=(a.qv||0)+((Math.max(-2.4,Math.min(2.4,d*1.6)))-(a.qv||0))*Math.min(1,dt*5);a.seit+=a.qv*dt}
-  for(const a of A){const alt=a.s;a.s+=a.v*dt;a.weg=a.v*dt;
+   a.v=Math.max(5,a.v+a.b*dt);if(vor&&gv<D.laenge+.5&&Math.abs(vor.seit-a.seit)<2)a.v=Math.min(a.v,vor.v-.6)}
+   const zs=a.spur*SPUR,d=zs-a.seit;a.qv=(a.qv||0)+((Math.max(-2.4,Math.min(2.4,d*1.6)))-(a.qv||0))*Math.min(1,dt*5);a.seit+=a.qv*dt}
+  this.pace.s+=this.pace.weg;
+  for(const a of A){const alt=a.s;if(!a.box)a.weg=a.v*dt;a.s+=a.weg;
    if(a.ziel==null&&a.s>=RUNDEN*R&&alt<RUNDEN*R||a.ziel==null&&this.ende!=null&&Math.floor(a.s/R)>Math.floor(alt/R)){a.ziel=this.fertig=(this.ende==null?0:this.fertig)+1;if(this.ende==null)this.ende=this.t}}
-  const vorher=this.rang[0];this.rang=A.slice().sort((a,b)=>(a.ziel??99)-(b.ziel??99)||b.s-a.s);if(this.rang[0]!==vorher&&gruen&&this.ende==null)this.wechsel++;
+  const vorher=this.rang[0];this.rang=A.slice().sort((a,b)=>(a.ziel??99)-(b.ziel??99)||b.s-a.s);if(this.rang[0]!==vorher&&gruen&&!this.gelb&&this.ende==null)this.wechsel++;
   if(this.ende!=null&&this.t>this.ende+45)this.neu()}
  lauf(dt){for(let r=Math.min(dt,.5);r>0;r-=.04)this.schritt(Math.min(.04,r));
-  for(const a of this.autos){const k=a.s/this.ds,ab=-.55*wert(this.w.d,k)+a.seit;a.k=k;a.wegname='Oval';Object.assign(a,lage(this.w,k,ab));
+  for(const a of [...this.autos,this.pace]){if(a.box){a.wegname='Oval';this.boxLage(a);continue}const k=a.s/this.ds,ab=-.55*wert(this.w.d,k)+a.seit;a.k=k;a.wegname='Oval';Object.assign(a,lage(this.w,k,ab));
    a.vor=a.vor.clone().addScaledVector(a.li,(a.qv||0)/Math.max(20,a.v)).normalize();stelle(a.m,a);a.m.rolle(a.weg||0)}}
- abstand(i){const a=this.rang[i],b=this.rang[0];if(!i)return this.ende!=null?'Sieger':'Führt';const g=b.s-a.s;return a.ziel!=null&&this.ende!=null?'im Ziel':g>this.lang()?'+'+Math.floor(g/this.lang())+' Rd.':'+'+(g/Math.max(25,a.v)).toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})}
+ abstand(i){const a=this.rang[i],b=this.rang[0];if(a.box&&a.ziel==null)return a.box.ph==='dreh'?'Dreher':'Box';if(!i)return this.ende!=null?'Sieger':'Führt';const g=b.s-a.s;return a.ziel!=null&&this.ende!=null?'im Ziel':g>this.lang()?'+'+Math.floor(g/this.lang())+' Rd.':'+'+(g/Math.max(25,a.v)).toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})}
  // Wagen, der als nächster an der Mauerkamera vorbeikommt; bleibt im Bild, bis er 45 m vorbei ist
- anMauer(z){const R=this.lang(),e=a=>((70+45-a.s)%R+R)%R;return z&&z.s!=null&&e(z)<260?z:this.rang.map(a=>[e(a),a]).sort((a,b)=>a[0]-b[0])[0][1]}
- nahMauer(m){const R=this.lang();return this.autos.some(a=>((70-a.s)%R+R)%R<m)}
+ anMauer(z){const R=this.lang(),e=a=>((70+45-a.s)%R+R)%R;return z&&z.s!=null&&!z.box&&e(z)<260?z:this.rang.filter(a=>!a.box).concat(this.rang).slice(0,16).map(a=>[e(a),a]).sort((a,b)=>a[0]-b[0])[0][1]}
+ nahMauer(m){const R=this.lang();return this.autos.some(a=>!a.box&&((70-a.s)%R+R)%R<m)}
  kampf(){let m=1e9,z=0;for(let i=1;i<9;i++){const g=this.rang[i-1].s-this.rang[i].s+i*1.5;if(g<m){m=g;z=i}}return this.rang[z]}
 }
 function hell(f){const n=parseInt(f.slice(1),16);return (n>>16)*.3+((n>>8)&255)*.59+(n&255)*.11>125}
@@ -68,19 +73,20 @@ const LANG=[['Ford GT41','Ford GT41','65','#0f3fae','HYP'],['Porsche 963','Porsc
 class Langstrecke{
  constructor(w,daten,hol){this.w=w;this.ds=schritt(w);this.N=w.x.length;this.runden=12;this.autos=LANG.map(([name,kurz,nr,farbe,klasse])=>({name,kurz,nr,farbe,klasse,w,wegname:'Infield',vp:w.wagen[name].flug.v,vmax:Math.max(...w.wagen[name].flug.v),motor:name,d:daten[name],m:hol(name)}));this.neu()}
  neu(){this.t=0;this.ende=null;this.fertig=0;this.wechsel=0;const los=k=>this.autos.filter(a=>a.klasse===k).map(a=>[Math.random(),a]).sort((a,b)=>a[0]-b[0]).map(q=>q[1]);
-  this.rang=[...los('HYP'),...los('GT3')];this.rang.forEach((a,i)=>{a.s=-(30+i*9+(a.klasse==='GT3'?45:0));a.k=a.s/this.ds;a.q=i%2?-2.2:2.2;a.v=26;a.form=(Math.random()-.5)*.012;a.ph=Math.random()*6;a.om=.012+Math.random()*.03;a.ziel=null;a.neben=null;a.warte=0;a.weg=0})}
+  this.rang=[...los('HYP'),...los('GT3')];this.rang.forEach((a,i)=>{a.s=-(30+i*9+(a.klasse==='GT3'?45:0));a.k=a.s/this.ds;a.q=i%2?-2.2:2.2;a.v=26;a.form=(Math.random()-.5)*.012;a.ph=Math.random()*6;a.om=.012+Math.random()*.03;a.ziel=null;a.neben=null;a.warte=0;a.weg=0});this.boxNeu('Langstrecke')}
  lang(){return this.N*this.ds}
  get runde(){return Math.min(this.runden,Math.max(1,Math.floor(this.rang[0].s/this.lang())+1))}
- schritt(dt){this.t+=dt;const R=this.lang(),A=this.autos,gruen=this.t>5,AB=2.5;
+ schritt(dt){this.t+=dt;const R=this.lang(),A=this.autos,gruen=this.t>5,AB=2.5;this.vorfall(dt);const deckel=this.fcy();
   // Wer hinter einem Gegner seiner Klasse liegt, fährt eine Spur schneller: hält das Feld zusammen (gewollt vereinfacht)
   for(const a of A){let g=1e9;for(const b of A)if(b!==a&&b.klasse===a.klasse&&b.s>a.s)g=Math.min(g,b.s-a.s);a.jagd=g<1e9?Math.min(.014,.004+g*.00008):0}
-  for(const a of A){const k=a.s/this.ds,d=wert(this.w.d,k),rand=wert(this.w.g,k),dv=(wert(this.w.d,k+1)-d)/this.ds*a.v;let vor=null,gv=1e9;const nah=[];
+  for(const a of A){this.boxWunsch(a);if(a.box){this.boxLauf(a,dt);continue}
+   const k=a.s/this.ds,d=wert(this.w.d,k),rand=wert(this.w.g,k)+a.raus,dv=(wert(this.w.d,k+1)-d)/this.ds*a.v;let vor=null,gv=1e9;const nah=[];
    for(const b of A){if(b===a)continue;let g=b.s-a.s;g-=Math.round(g/R)*R;if(g>-7&&g<60)nah.push([b,g]);if(g>0&&g<gv&&(Math.abs(b.q-a.q)<AB-.15||g>7&&Math.abs(b.q-(a.neben?a.q:d))<AB-.15&&g<60)){gv=g;vor=b}}
    const eigen=wert(a.vp,k)*(1+a.form+a.jagd+.016*Math.sin(this.t*a.om+a.ph)),aus=Math.abs(a.q-d),sog=a.neben?.025:vor&&gv<40&&a.v>42?.03*Math.min(1,(40-gv)/25):0;
-   let ziel=a.ziel!=null?Math.min(45,eigen):gruen?eigen*(1+sog)*(1-Math.min(.03,.003*aus)):26;a.warte-=dt;
+   let ziel=a.ziel!=null?Math.min(45,eigen):gruen?eigen*(1+sog)*(1-Math.min(.03,.003*aus)):26;ziel=Math.min(ziel,deckel,a.raus>1?32:99);a.warte-=dt;if(this.gelb)a.neben=null;
    // Überholen: Seite mit Platz suchen, danebenfahren, vorbei, zurück auf die Ideallinie
    if(a.neben){let g=a.neben.s-a.s;g-=Math.round(g/R)*R;if(g<-7.5||g>38||a.warte<-9){a.neben=null;a.warte=1.2}}
-   else if(vor&&gruen&&gv<9+Math.max(0,a.v-vor.v)*1.6+(a.klasse!==vor.klasse?8:5)&&ziel>vor.v*1.002&&a.warte<0){
+   else if(vor&&gruen&&!this.gelb&&!a.raus&&gv<9+Math.max(0,a.v-vor.v)*1.6+(a.klasse!==vor.klasse?8:5)&&ziel>vor.v*1.002&&a.warte<0){
     const voraus=Math.min(...[0,8,16,24].map(m=>wert(this.w.g,k+m/this.ds))),frei=[1,-1].map(s=>vor.q+s*(AB+.25)).filter(q=>Math.abs(q)<voraus&&!nah.some(([b,g])=>b!==vor&&g<gv+14&&Math.abs(b.q-q)<AB)).sort((p,q)=>Math.abs(p-a.q)-Math.abs(q-a.q));if(frei.length){a.neben=vor;a.warte=0;a.seite=Math.sign(frei[0]-vor.q)}}
    let qz=d;if(a.neben)qz=a.neben.q+a.seite*(AB+.25);if(!gruen)qz=a.q-dv*dt;
    // Abstand zu jedem Wagen halten, der auf gleicher Höhe fährt
@@ -93,18 +99,18 @@ class Langstrecke{
    const D=a.d,zug=Math.min(a.klasse==='HYP'?8.5:7,D.kw*1e3/Math.max(a.v,6)/D.masse)-D.luft*(1-sog*13)*a.v*a.v/D.masse-.15,alt=a.v;
    a.v=Math.max(4,ziel>a.v?Math.min(ziel,a.v+Math.max(.2,zug)*(1+sog*5+a.form+a.jagd)*dt):Math.max(ziel,a.v-24*dt));a.b=(a.v-alt)/dt;
    const rate=(2.4+Math.abs(dv))*dt,z=qz-a.q;a.dq=Math.max(-rate,Math.min(rate,Math.abs(z)<.6?z*Math.min(1,dt*6)+Math.max(-Math.abs(dv)*dt,Math.min(Math.abs(dv)*dt,z)):z))}
-  for(const a of A){const alt=a.s;a.q+=a.dq;const rand=wert(this.w.g,a.s/this.ds);a.q=Math.max(-rand,Math.min(rand,a.q));a.weg=a.v*dt;a.s+=a.weg;
+  for(const a of A){const alt=a.s;if(!a.box){a.raus=Math.max(0,a.raus-a.v*dt*.17);a.q+=a.dq;const rand=wert(this.w.g,a.s/this.ds)+a.raus;a.q=Math.max(-rand,Math.min(rand,a.q));a.weg=a.v*dt}a.s+=a.weg;
    if(a.ziel==null&&(a.s>=this.runden*R&&alt<this.runden*R||this.ende!=null&&Math.floor(a.s/R)>Math.floor(alt/R))){a.ziel=++this.fertig;a.rd=Math.floor(a.s/R);if(this.ende==null)this.ende=this.t}}
   // Letzte Sicherung gegen Berührungen: nebeneinander seitlich auseinander, am Rand weicht nur der andere, sonst bremst der Hintere
-  for(let n=0;n<2;n++)for(const a of A)for(const b of A){if(a===b)continue;let g=b.s-a.s;g-=Math.round(g/R)*R;const e=b.q-a.q;if(g<0||g>5.8||Math.abs(e)>2.25)continue;
+  for(let n=0;n<2;n++)for(const a of A)for(const b of A){if(a===b||a.box||b.box)continue;let g=b.s-a.s;g-=Math.round(g/R)*R;const e=b.q-a.q;if(g<0||g>5.8||Math.abs(e)>2.25)continue;
    const x=(e<0?-1:1)*Math.min(.05,2.25-Math.abs(e)),ra=wert(this.w.g,a.s/this.ds),rb=wert(this.w.g,b.s/this.ds),fa=Math.abs(a.q-x)<ra,fb=Math.abs(b.q+x)<rb;
    if(fa)a.q-=fb?x/2:x;if(fb)b.q+=fa?x/2:x;if(g>3.5||!fa&&!fb)a.v=Math.min(a.v,b.v-2)}
-  const erst=this.rang[0];const stand=a=>a.ziel==null?a.s:a.rd*R;this.rang=A.slice().sort((a,b)=>stand(b)-stand(a)||(a.ziel??99)-(b.ziel??99));if(this.rang[0]!==erst&&gruen&&this.ende==null)this.wechsel++;
+  const erst=this.rang[0];const stand=a=>a.ziel==null?a.s:a.rd*R;this.rang=A.slice().sort((a,b)=>stand(b)-stand(a)||(a.ziel??99)-(b.ziel??99));if(this.rang[0]!==erst&&gruen&&!this.gelb&&this.ende==null)this.wechsel++;
   if(this.ende!=null&&this.t>this.ende+110)this.neu()}
  lauf(dt){for(let r=Math.min(dt,.5);r>0;r-=.04)this.schritt(Math.min(.04,r));
-  for(const a of this.autos){const k=a.s/this.ds,d=wert(this.w.d,k);a.k=k;Object.assign(a,lage(this.w,k,a.q-d));a.vor=a.vor.clone().addScaledVector(a.li,((a.dq||0)/.04-(wert(this.w.d,k+1)-d)/this.ds*a.v)/Math.max(15,a.v)).normalize();stelle(a.m,a);a.m.rolle(a.weg||0)}}
+  for(const a of this.autos){if(a.box){this.boxLage(a);continue}const k=a.s/this.ds,d=wert(this.w.d,k);a.k=k;Object.assign(a,a.raus?lageBox(this.w,k,a.q):lage(this.w,k,a.q-d));a.vor=a.vor.clone().addScaledVector(a.li,((a.dq||0)/.04-(wert(this.w.d,k+1)-d)/this.ds*a.v)/Math.max(15,a.v)).normalize();stelle(a.m,a);a.m.rolle(a.weg||0)}}
  // Rückstand auf den Ersten der eigenen Klasse
- abstand(i){const a=this.rang[i],b=this.rang.find(q=>q.klasse===a.klasse);if(a===b)return this.ende!=null&&a.ziel!=null?'Sieger':'Führt';if(a.ziel!=null)return'im Ziel';const g=b.s-a.s;return g>this.lang()?'+'+Math.floor(g/this.lang())+' Rd.':'+'+(g/Math.max(25,a.v)).toLocaleString('de-DE',{minimumFractionDigits:1,maximumFractionDigits:1})}
+ abstand(i){const a=this.rang[i],b=this.rang.find(q=>q.klasse===a.klasse);if(a.box&&a.ziel==null)return a.box.ph==='dreh'?'Dreher':'Box';if(a===b)return this.ende!=null&&a.ziel!=null?'Sieger':'Führt';if(a.ziel!=null)return'im Ziel';const g=b.s-a.s;return g>this.lang()?'+'+Math.floor(g/this.lang())+' Rd.':'+'+(g/Math.max(25,a.v)).toLocaleString('de-DE',{minimumFractionDigits:1,maximumFractionDigits:1})}
  // Erster einer Klasse und engster Zweikampf in einer Klasse
  erster(kl){return this.rang.find(a=>a.klasse===kl)}
  kampf(kl){let m=1e9,z=this.erster(kl)||this.rang[0];const R=this.lang(),A=kl?this.autos.filter(a=>a.klasse===kl):this.autos;for(const a of A)for(const b of A)if(a!==b){let g=b.s-a.s;g-=Math.round(g/R)*R;if(g>0&&g+Math.random()*12<m){m=g;z=a}}return z}
@@ -130,6 +136,9 @@ const KAM={
    const i=st.t,d=wert(I.d,i),g=wert(I.g,i),a=lage(I,i-8,0).vor,b=lage(I,i+8,0).vor,s=a.x*b.z-a.z*b.x>0?1:-1,p=lage(I,i,0),oval=g>5;C.position.copy(p.pos).addScaledVector(p.li,oval?-(d+19):s*12.5-d);C.position.y=p.pos.y+(oval?15:6);return zoom(C,z,st,dt,9,8,58)}
   if(st.t==null)st.t=z.k+170/schritt(W);if((z.k-st.t)*schritt(W)>190||z.k<st.t-n/2)st.t=z.k+210/schritt(W),st.b=null;
   const i=Math.round((st.t%n+n)%n),d=wert(W.d,i),p=lage(W,i,0);C.position.copy(p.pos).addScaledVector(p.li,-(d+19));C.position.y=p.pos.y+15;zoom(C,z,st,dt,10,6,50)},
+ // Über der Boxenmauer, schräg vor dem Standplatz; ohne Wagen in der Box ein Blick die Gasse hinunter
+ 'Boxengasse'(C,z,st,dt,W){if(z&&z.box){const q=lageBox(W,(z.platz+8.2)/W.m,40.5),x=lageBox(W,z.platz/W.m,BOX.stand-1).pos;q.pos.y=4.3;C.position.copy(q.pos);const e=z.pos.distanceTo(x),t=glatt((60-e)/45),b=z.pos.clone().lerp(x,t);b.y+=.7;C.fov=C.aspect<1?64:14+34*glatt((70-e)/60);blickauf(C,b,st,dt*7)}
+  else{C.position.copy(lageBox(W,150/W.m,47).pos);C.position.y=13;C.fov=C.aspect<1?58:40;blickauf(C,lageBox(W,-30/W.m,33).pos,st,dt*3)}},
  'Videowand'(C){C.position.set(9,15,292);C.up.set(0,1,0);C.fov=C.aspect<1?40:33;C.lookAt(2,11,60)}
 };
 function weich(st,n,p,f){st[n]=st[n]&&st[n].distanceTo(p)<120?st[n].lerp(p,Math.min(1,f)):p.clone()}
@@ -138,14 +147,16 @@ function zoom(C,z,st,dt,hoehe,min,max){const e=C.position.distanceTo(z.pos),f=Ma
 // Regie: wechselt von allein Kamera und Wagen
 class Regie{
  constructor(folge,klasse=1){this.folge=folge;this.i=-1;this.kl=klasse;this.rest=0;this.st={};this.art=folge[0]}
- lauf(C,dt,autos,ren,W){this.rest-=dt;if(this.rest<=0||!autos.includes(this.z)){this.i=(this.i+1)%this.folge.length;this.art=this.folge[this.i];if(this.art==='Mauer'&&ren&&!ren.nahMauer(700))this.art='Tribüne';this.st={};this.rest=this.art==='Mauer'?9:7+Math.random()*4;
+ lauf(C,dt,autos,ren,W){this.rest-=dt;const G=ren&&ren.gelb,dreh=G&&G.wer&&G!==this.G&&G.wer.box;if(dreh){this.G=G;this.rest=8;this.art='Strecke';this.st={};this.z=G.wer}
+  else if(this.rest<=0||!autos.includes(this.z)){this.i=(this.i+1)%this.folge.length;this.art=this.folge[this.i];if(this.art==='Mauer'&&ren&&!ren.nahMauer(700))this.art='Tribüne';this.st={};this.rest=this.art==='Mauer'?9:7+Math.random()*4;
    if(ren&&ren.erster){
     // Langstrecke: Jeder Schnitt wechselt die Klasse, mal zum Führenden, mal zum engsten Kampf
     this.kl=1-this.kl;const k=Object.keys(KLASSE)[this.kl],e=ren.erster(k);this.z=ren.ende!=null&&ren.t<ren.ende+10&&ren.rang[0].ziel===1?ren.rang[0]:ren.t<16||ren.ende!=null||Math.random()<.35?e:ren.kampf(k)}
    else if(ren&&ren.ende!=null&&ren.t<ren.ende+14)this.z=ren.rang[0];else if(ren)this.z=ren.t<20||Math.random()<.35?ren.rang[0]:ren.kampf();else this.z=autos[this.i%autos.length];
-   }
+   // Boxenstopps ins Bild holen, sobald ein Wagen kommt
+   const b=ren&&ren.anBox&&!this.warBox?ren.anBox():null;if(b&&Math.random()<.8){this.art='Boxengasse';this.z=b;this.rest=11}this.warBox=!!b&&this.art==='Boxengasse'}
   if(this.art==='Mauer'&&ren)this.z=ren.anMauer(this.z)
-  KAM[this.art](C,this.z,this.st,dt,W);C.updateProjectionMatrix()}
+  if(this.art==='Boxengasse'&&!this.z.box)this.rest=0;KAM[this.art](C,this.z,this.st,dt,W);C.updateProjectionMatrix()}
 }
 
 // ---- Videowand: links Rangliste, rechts Fernsehbild; dazu der Anzeigeturm
@@ -164,7 +175,7 @@ class Wand{
   this.kugeln=this.bilder.map(q=>{q.updateWorldMatrix(true,false);const p=q.getWorldPosition(new THREE.Vector3()),n=new THREE.Vector3(0,0,1).transformDirection(q.matrixWorld);return {s:new THREE.Sphere(p,q.geometry.parameters.width/2),n,w:q.geometry.parameters.width}});
   this.n=document.createElement('canvas');this.n.width=96;this.n.height=840;this.nt=new THREE.CanvasTexture(this.n);this.nt.encoding=THREE.sRGBEncoding;
   for(let i=0;i<4;i++){const q=new THREE.Mesh(new THREE.PlaneGeometry(3.2,27),new THREE.MeshBasicMaterial({map:this.nt})),a=i*Math.PI/2;q.position.set(172+Math.sin(a)*1.74,18,186+Math.cos(a)*1.74);q.rotation.y=a;S.add(q)}
-  this.regie=new Regie(['Verfolger','Strecke','Helikopter','Strecke','Verfolger','Tribüne'],0);this.takt=0;this.uhr=0;this.fr=new THREE.Frustum()}
+  this.regie=new Regie(['Verfolger','Strecke','Helikopter','Strecke','Verfolger','Tribüne'],0);this.takt=0;this.uhr=0;this.uhr2=0;this.fr=new THREE.Frustum()}
  lauf(R,S,C,dt,autos,ren,W){
   this.regie.lauf(this.C,dt,autos,ren,W);this.uhr-=dt;if(this.uhr<=0){this.uhr=.3;this.tafel(autos,ren)}
   this.fr.setFromProjectionMatrix(MX.multiplyMatrices(C.projectionMatrix,C.matrixWorldInverse));
@@ -172,12 +183,12 @@ class Wand{
   for(const q of this.bilder)q.visible=false;R.setRenderTarget(this.rt);R.render(S,this.C);R.setRenderTarget(null);for(const q of this.bilder)q.visible=true}
  tafel(autos,ren){const g=this.c.getContext('2d'),dz=(x,n)=>x.toLocaleString('de-DE',{minimumFractionDigits:n,maximumFractionDigits:n});g.fillStyle='#0c1016';g.fillRect(0,0,384,562);g.textBaseline='middle';
   const S='Barlow,Arial,sans-serif',T=(t,x,y,f,h,al='left',c=g)=>{c.font=`700 ${h}px ${S}`;c.fillStyle=f;c.textAlign=al;c.fillText(t,x,y)};
-  g.fillStyle=ren?(ren.ende!=null?'#e8ecef':ren.t>5?'#1f9d4d':'#e2b714'):'#c8372d';g.fillRect(0,0,384,66);
-  T(ren?(ren.ende!=null?'ZIEL':ren.t>5?`RUNDE ${ren.runde}/${ren.runden}`:'EINFÜHRUNG'):'PROBELAUF',192,35,ren&&(ren.ende!=null||ren.t<=5)?'#101214':'#fff',42,'center');
+  g.fillStyle=ren?(ren.ende!=null?'#e8ecef':ren.gelb?'#ffc414':ren.t>5?'#1f9d4d':'#e2b714'):'#c8372d';g.fillRect(0,0,384,66);
+  T(ren?(ren.ende!=null?'ZIEL':ren.gelb?`GELB ${ren.runde}/${ren.runden}`:ren.t>5?`RUNDE ${ren.runde}/${ren.runden}`:'EINFÜHRUNG'):'PROBELAUF',192,35,ren&&(ren.ende!=null||ren.gelb||ren.t<=5)?'#101214':'#fff',42,'center');
   if(ren)ren.rang.slice(0,10).forEach((a,i)=>{const y=90+i*48.5;if(i%2){g.fillStyle='#161c25';g.fillRect(0,y-24,384,48.5)}T(i+1,46,y+2,'#fff',32,'right');if(a.klasse){g.fillStyle=KLASSE[a.klasse][1];g.fillRect(0,y-24,8,48.5)}schild(g,a,60,y-19,70,38);T(ren.abstand(i),372,y+2,i?'#dfe5ea':'#ffd23a',30,'right')});
   else autos.slice(0,3).forEach((a,i)=>{const y=110+i*150;T(a.name,20,y,'#fff',a.name.length>14?28:40);T(Math.round(a.v*3.6)+' km/h',20,y+44,'#ffd23a',38);T('Runde '+dz(a.p.flug.t[a.w.x.length],2)+' s',20,y+84,'#aeb8c2',28)});
   this.t.needsUpdate=true;
-  const k=this.k.getContext('2d'),z=this.regie.z;if(z){k.fillStyle='#0c1016';k.fillRect(0,0,1024,64);k.fillStyle='#c8372d';k.fillRect(0,0,130,64);T('LIVE',65,34,'#fff',38,'center',k);T(ren?`${z.kurz||'Nummer'} ${z.nr}, Platz ${ren.rang.indexOf(z)+1}`:z.name,154,34,'#fff',38,'left',k);T(Math.round(z.v*3.6)+' km/h',1004,34,'#ffd23a',38,'right',k);this.kt.needsUpdate=true}
+  const k=this.k.getContext('2d'),z=this.regie.z;if(z){k.fillStyle='#0c1016';k.fillRect(0,0,1024,64);k.fillStyle='#c8372d';k.fillRect(0,0,130,64);T('LIVE',65,34,'#fff',38,'center',k);T(ren&&ren.gelb&&this.uhr2++%20>13?'Gelb: '+ren.gelbText():ren?`${z.kurz||'Nummer'} ${z.nr}, Platz ${ren.rang.indexOf(z)+1}`:z.name,154,34,'#fff',38,'left',k);T(Math.round(z.v*3.6)+' km/h',1004,34,'#ffd23a',38,'right',k);this.kt.needsUpdate=true}
   const n=this.n.getContext('2d');n.fillStyle='#0d1014';n.fillRect(0,0,96,840);const r=ren?ren.rang:[];for(let i=0;i<20;i++)T(r[i]?r[i].nr:ren?'':'–',48,22+i*42,i?'#ffc21a':'#fff',40,'center',n);this.nt.needsUpdate=true}
 }
 function schild(g,a,x,y,b,h){g.fillStyle=a.farbe;g.fillRect(x,y,b,h);g.fillStyle=hell(a.farbe)?'#101214':'#fff';g.textAlign='center';g.font=`700 ${h*.86}px Barlow,Arial,sans-serif`;g.fillText(a.nr,x+b/2,y+h/2+2)}

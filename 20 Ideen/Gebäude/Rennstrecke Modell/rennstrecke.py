@@ -463,6 +463,12 @@ def box_start():
     return (BOX_VON + BOX_BIS - BOX_PLAETZE * PLATZ_S) / 2
 
 
+def box_daten():
+    """Maße der Boxengasse für Boxenstopps und Pace Car in der Ansicht."""
+    return dict(ein=BOX_EIN, von=BOX_VON, bis=BOX_BIS, aus=BOX_AUS, mitte=BOX_ABSTAND, rand=round(B2 + APRON / 2, 3), start=round(box_start(), 3),
+                platz=round(PLATZ_S, 4), stand=round(mauer_d() - STAND_TIEFE / 2 - .1, 3), pace=BOX_BIS - 2)
+
+
 def raender(p, breite):
     li, re = [], []
     for i, (x, y) in enumerate(p):
@@ -709,9 +715,9 @@ def main():
             import runde
             f = runde.berechne(sys.modules[__name__]); runde.bericht(f)
             wagen = {n: dict(gaenge=w["gaenge"], auge=w["auge"], masse=w["masse"], kw=w["Infield"]["kw"], luft=w["Infield"]["luft"]) for n, w in runde.WAGEN.items()}
-            daten = json.dumps(dict(wagen=wagen, wege={n: {k: x for k, x in a.items() if k[0] != "_"} for n, a in f.items()}, umfeld=UMFELD.daten()), separators=(",", ":"))
+            daten = json.dumps(dict(wagen=wagen, wege={n: {k: x for k, x in a.items() if k[0] != "_"} for n, a in f.items()}, umfeld=UMFELD.daten(), box=box_daten()), separators=(",", ":"))
             (HIER / "Rennstrecke_3D.html").write_text(v.read_text(encoding="utf-8").replace("@@GLB@@", base64.b64encode(g).decode()).replace("@@FAHRT@@", daten)
-                .replace("@@WAGEN@@", (HIER / "wagen.js").read_text(encoding="utf-8")).replace("@@RENNEN@@", (HIER / "rennen.js").read_text(encoding="utf-8")).replace("@@TON@@", (HIER / "ton.js").read_text(encoding="utf-8")).replace("@@AUSSEN@@", (HIER / "aussen.js").read_text(encoding="utf-8")).replace("@@UMFELD@@", (HIER / "umfeld.js").read_text(encoding="utf-8")), encoding="utf-8")
+                .replace("@@WAGEN@@", (HIER / "wagen.js").read_text(encoding="utf-8")).replace("@@RENNEN@@", (HIER / "rennen.js").read_text(encoding="utf-8")).replace("@@BOX@@", (HIER / "box.js").read_text(encoding="utf-8")).replace("@@TON@@", (HIER / "ton.js").read_text(encoding="utf-8")).replace("@@AUSSEN@@", (HIER / "aussen.js").read_text(encoding="utf-8")).replace("@@UMFELD@@", (HIER / "umfeld.js").read_text(encoding="utf-8")), encoding="utf-8")
     sys.exit(0 if pruefen() else 1)
 
 

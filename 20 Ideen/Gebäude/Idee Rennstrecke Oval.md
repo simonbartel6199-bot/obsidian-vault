@@ -38,6 +38,8 @@ tags: [idee]
 
 „Das passt. Optimiere das Modell auch für Querformat und iPad, baue die Fahrzeuge etwas detaillierter wenn möglich und wechsle beim Langstreckenrennen bei der Kameraführung zwischen beiden Klassen um nicht nur die Hypercars zu zeigen. Das blaue Hypercar ist der Ford GT41. Baue auch ein IndyCar Rennen. Und eine Funktion um die Rennenserien zu wechseln. Und dann Ton. Meinst du du schaffst es die typischen Sounds der Motoren hinzubekommen?“ (Simon, 30.12.2026; „Das passt“ meint Claudes Vorschläge für Parkplätze und Eingänge)
 
+„Ja. Und dann schauen wir was baulich noch fehlt“ (Simon, 30.12.2026; „Ja“ meint Claudes Vorschlag, Boxenstopps und Gelbphasen zu bauen)
+
 ## Stand
 Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Tribünen, Licht, weitere Videowände und das Leben im Infield sind nach dem Vorschlag gebaut und von Simon angenommen; der Infield-Kurs bleibt nachts dunkel. Auch Parkplätze, Zufahrten und Eingänge sind nach dem freigegebenen Vorschlag gebaut. Was dort über den Vorschlag hinausgeht, ist mit *(Entwurf)* markiert. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
@@ -252,19 +254,38 @@ Quellen: [Next Gen](https://en.wikipedia.org/wiki/Next_Gen_(NASCAR)), [Dallara D
 Die Rennserie lässt sich jederzeit wechseln: NASCAR, IndyCar oder Langstrecke. Ein begonnenes Rennen bleibt stehen und läuft beim Zurückwechseln weiter.
 
 ### NASCAR-Rennen
-NASCAR-Rennen auf dem Oval über 15 Runden mit 16 Wagen, Dauer rund siebeneinhalb Minuten. Das Tempo kommt aus der Rundenrechnung unten; dazu kommen Windschatten, Spurwechsel und Überholen. Jedes Rennen läuft anders aus. Die Wagen 2 und 12 tragen die Farben von den Fotos, die übrigen 14 sind erfunden *(Entwurf)*.
+NASCAR-Rennen auf dem Oval über 15 Runden mit 16 Wagen, Dauer rund acht Minuten, mit Gelbphase rund zehn. Das Tempo kommt aus der Rundenrechnung unten; dazu kommen Windschatten, Spurwechsel und Überholen. Jedes Rennen läuft anders aus. Die Wagen 2 und 12 tragen die Farben von den Fotos, die übrigen 14 sind erfunden *(Entwurf)*.
 
 ### IndyCar-Rennen
-IndyCar-Rennen auf dem Oval über 20 Runden mit 16 Wagen, Dauer rund acht Minuten, Spitze im Windschatten rund 365 km/h. Nummer 7 folgt den Fotos, die Farben der übrigen 15 sind erfunden *(Entwurf)*.
+IndyCar-Rennen auf dem Oval über 20 Runden mit 16 Wagen, Dauer rund neun Minuten, mit Gelbphase rund zehneinhalb, Spitze im Windschatten rund 365 km/h. Nummer 7 folgt den Fotos, die Farben der übrigen 15 sind erfunden *(Entwurf)*.
 
 ### Langstreckenrennen
-Der Ford GT41 fährt mit den elf anderen Wagen in einem gemeinsamen Rennen auf dem Infield-Kurs: 5 Hypercars und 7 GT3 über 12 Runden, rund 15 Minuten. Die schnellen Wagen überrunden dabei die GT3, gewertet wird je Klasse. Nachts fahren alle mit Scheinwerfern. Damit das Feld zusammenbleibt, sind verfolgende Wagen etwas schneller gerechnet *(Entwurf)*.
+Der Ford GT41 fährt mit den elf anderen Wagen in einem gemeinsamen Rennen auf dem Infield-Kurs: 5 Hypercars und 7 GT3 über 12 Runden, rund 16 Minuten. Die schnellen Wagen überrunden dabei die GT3, gewertet wird je Klasse. Nachts fahren alle mit Scheinwerfern. Damit das Feld zusammenbleibt, sind verfolgende Wagen etwas schneller gerechnet *(Entwurf)*.
+
+### Boxenstopps
+Jeder Wagen kommt in jedem Rennen mindestens einmal an die Box. Er verlässt die Strecke in Kurve 3, bremst bis zur ersten Tempolinie auf das Tempolimit, hält an seinem Platz an der Boxenmauer und fädelt nach der Ausfahrt wieder ein. Auf dem Oval bleibt er dafür bis zur Gegengeraden auf dem Apron.
+
+| | NASCAR | IndyCar | Langstrecke |
+|---|---|---|---|
+| Tempolimit in der Gasse | 72 km/h | 96 km/h | 60 km/h |
+| Standzeit | 9,5 bis 12,5 s | 7,2 bis 8,8 s | 19 bis 22 s *(Entwurf, gekürzt)* |
+| Mannschaft im Bild | 5 | 6 | 7 |
+| Ablauf | erst die rechten, dann die linken Räder, Tanken aus der Kanne | alle vier Räder zugleich, Tanken mit Schlauch | erst tanken bei ausgeschaltetem Motor, dann Reifen |
+
+### Gelbphasen
+Ein Wagen dreht sich ohne Berührung ins Gras und löst Gelb aus. Das passiert in etwa zwei von drei Rennen von allein. Findet sich dafür gerade kein Wagen mit genug Platz, kommt Gelb ohne Dreher. Der Knopf „Gelbe Flagge“ löst eine Gelbphase aus, bis vier Runden vor Schluss.
+
+- **Oval:** Boxen geschlossen, das Pace Car nimmt den Führenden auf, dann öffnen die Boxen und viele Wagen stoppen. Überrundete vor dem Führenden dürfen am Pace Car vorbei. Danach Aufstellung und Neustart, bei NASCAR in Zweierreihen, bei IndyCar hintereinander.
+- **Langstrecke:** Full Course Yellow. Alle fahren 80 km/h, die Abstände bleiben, die Boxeneinfahrt ist geschlossen. Ein Safety Car gibt es dort nicht *(Entwurf)*.
+- **Pace Car:** weiß mit gelbem Blinklicht. Es fährt 112 km/h bei NASCAR und 130 km/h bei IndyCar. Das ist schneller als in echt (NASCAR 89 km/h), damit eine Gelbphase nur rund vier Minuten dauert *(Entwurf)*. Es steht am Ende der Boxengasse.
+- **Lampen:** 14 Signallampen an der Außenmauer blinken gelb, je eine Ampel steht an Boxeneinfahrt und Boxenausfahrt.
 
 ### Kameras und Rangliste
 - **Regie:** wechselt von allein zwischen den Kameras und sucht enge Zweikämpfe. Im Langstreckenrennen zeigt sie abwechselnd Hypercars und GT3.
-- **Einzelne Kameras:** Tribüne, Helikopter, Verfolger, Bordkamera, Mauer, Strecke, Videowand. Tribüne und Mauer gibt es nur auf dem Oval.
+- **Einzelne Kameras:** Tribüne, Helikopter, Verfolger, Bordkamera, Mauer, Strecke, Boxengasse, Videowand. Tribüne und Mauer gibt es nur auf dem Oval.
 - **Rangliste:** ein Tipp auf eine Startnummer folgt diesem Wagen.
-- **Noch nicht dabei:** Boxenstopps, Unfälle, Gelbphasen.
+- **Anzeige:** Bei Gelb wird die Kopfzeile gelb und nennt den Stand der Gelbphase. Bei Wagen an der Box steht „Box“ statt des Abstands.
+- **Noch nicht dabei:** Unfälle mit Berührung, Strafen, Fahrerwechsel.
 
 ## Motorklang
 Der Klang ist berechnet und enthält keine fremden Aufnahmen. Abgestimmt ist er nach Messungen an echten Aufnahmen: Aus den Tonspuren hat Claude gelesen, wie laut die einzelnen Schwingungen des Motors zueinander sind, und die Motoren darauf eingestellt. Bei amerikanischen V8 sind die tiefen Schwingungen am stärksten, daher das Grollen. Dazu kommen Drehzahl nach Tempo und Gang, Last, Schaltpausen, Turbolader, Getriebe, Entfernung und Dopplereffekt. Alle mit ≈ markierten Werte sind geschätzt *(Entwurf)*. Aus der Übersicht hört man die Wagen wie durch ein Richtmikrofon. Auf iPhone und iPad läuft eine stille Tonspur mit, damit der Klang auch bei stummgeschaltetem Gerät zu hören sein soll.
@@ -316,7 +337,10 @@ Kein Kanon, nur zur Orientierung.
 - **Texas, Boxenanlage:** zwei Garagen mit je 22.272 Quadratfuß (2.069 m²), daher die Größe von Garage A und B; 45 Standplätze für NASCAR, 35 für IndyCar; eigene Bauten für Medien, Reifen und Care Center (gleiche Quelle).
 - **Nashville Superspeedway:** Garage mit 60 Plätzen, Medienzentrum mit rund 7.500 Quadratfuß (697 m²), daher die Größe hier. [Facility Overview](https://www.nashvillesuperspeedway.com/documents/nashville-superspeedway-facility-overview---9-10-25.pdf)
 - **Videowand in Charlotte:** 200 × 80 Fuß (61 × 24,4 m), daher die Größe hier; dort steht sie an der Gegengeraden. [Yahoo Sports](https://sports.yahoo.com/blogs/nascar-from-the-marbles/charlotte-motor-speedway-install-worlds-largest-hd-tv--nascar.html)
-- **Ablauf an der Boxenmauer:** [Motorsport.com](https://www.motorsport.com/nascar-cup/news/how-do-nascar-pit-stops-work/10810575/)
+- **Ablauf an der Boxenmauer:** NASCAR mit 8 bis 12 Sekunden Standzeit, [Motorsport.com](https://www.motorsport.com/nascar-cup/news/how-do-nascar-pit-stops-work/10810575/); IndyCar, [Racer](https://racer.com/2026/05/23/perfecting-an-indycar-pit-stop-the-rll-way)
+- **Tempo in der Boxengasse und hinter dem Pace Car:** NASCAR 45 und 55 Meilen pro Stunde auf Ovalen mit 1,5 Meilen, [Streckendaten 2026](https://www.jayski.com/wp-content/uploads/sites/31/2026/2/6/2026-RACETRACK-SPECIFICATIONS-NCS_REVB.pdf); IndyCar 60 Meilen pro Stunde, [IndyCar 2020](https://www.indycar.com/news/2020/02/02-07-indycar-rule-changes-2020)
+- **Neustart und Überrundete:** IndyCar hintereinander, [Regelbuch 2026](https://epaddock.indycar.com/docs/default-source/rules-regulations-and-policies/2026-indycar-rulebook.pdf?sfvrsn=56785b60_57)
+- **Langstrecke:** 60 km/h in der Gasse, höchstens vier Personen beim Reifenwechsel, Full Course Yellow mit 80 km/h, [WEC-Regeln 2026](http://motorsports.jaf.or.jp/-/media/1/3375/3379/3400/3467/3473/3502/2026_fia_wec_sport_tech_reg_en_ja_20260101.pdf)
 - **Charlotte Motor Speedway:** Vergleich für ein Oval mit 1,5 Meilen und Infield-Kurs. Dort 24° in den Kurven, der „Roval“ hat 2,28 Meilen und 17 Kurven. [Track Facts](https://charlottemotorspeedway.com/fans/track-facts)
 - **Chicagoland Speedway:** Haupttribüne 756 m lang, 250 Wohnmobilplätze im Infield, daher die Zahl hier. [Track Facts](https://www.chicagolandspeedway.com/?p=104)
 - **Licht:** Daytona hat Masten von 70 bis 110 Fuß (21 bis 34 m). [Motorsport.com](https://au.motorsport.com/nascar-cup/news/lighting-daytona-is-a-massive-undertaking/1711097/)
@@ -345,6 +369,7 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 | `runde.py` | Ideallinie und Tempo der Mitfahrt, wird von `rennstrecke.py` benutzt |
 | `wagen.js` | die Wagen als 3D-Modelle |
 | `rennen.js` | die drei Rennen, Kameras, Videowand und Anzeigeturm |
+| `box.js` | Boxenstopps, Gelbphasen, Pace Car, Boxenmannschaften, Signallampen |
 | `ansicht_vorlage.html` | Vorlage für die 3D-Ansicht im Browser |
 
 - **Ändern:** Maß im Block `MASSE` ändern, `python3 rennstrecke.py` starten, dann die Werte in dieser Notiz nachziehen. Modell, Plan und die Ansicht `Rennstrecke_3D.html` entstehen neu.
@@ -354,4 +379,3 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 - Welche Welt, oder eine eigene?
 - Name der Strecke
 - Farben: Rot, Weiß und Blau sind nur Platzhalter
-- Für später gemerkt: Boxenstopps und Gelbphasen

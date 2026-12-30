@@ -172,7 +172,8 @@ def berechne(R):
             bank = [(bank[i - 1] + 2 * bank[i] + bank[(i + 1) % M]) / 4 for i in range(M)]
             z = [(z[i - 1] + 2 * z[i] + z[(i + 1) % M]) / 4 for i in range(M)]
         v = dict(ds=[math.dist((x[i], y[i]), (x[(i + 1) % M], y[(i + 1) % M])) for i in range(M)], k=kruemmung(x, y), bank=bank)
-        aus[name] = dict(x=[round(q, 2) for q in x], y=[round(q, 2) for q in y], z=[round(q, 3) for q in z], b=[round(q, 4) for q in bank],
+        aus[name] = dict(oval=name == "Oval", m=sum(math.dist(p[i], p[(i + 1) % M]) for i in range(M)) / M,      # Schritt der Mittellinie in m
+                         x=[round(q, 2) for q in x], y=[round(q, 2) for q in y], z=[round(q, 3) for q in z], b=[round(q, 4) for q in bank],
                          d=[round(q, 2) for q in d], g=[round(q, 2) for q in hi],      # Abstand der Ideallinie von der Mittellinie, innen positiv
                          wagen={w: fahrt(c, v, name) for w, c in WAGEN.items()}, _k=v["k"], _d=d)
     return aus

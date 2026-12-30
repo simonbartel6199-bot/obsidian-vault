@@ -70,14 +70,17 @@ class Ton{
  // Alle Wagen im Umkreis; die fünf lautesten bekommen eine Stimme
  lauf(dt,C,autos,lage={}){if(!this.an||this.x.state!=='running'||!(dt>0))return;const re=new THREE.Vector3(1,0,0).applyQuaternion(C.quaternion),sprung=!this.ohr||this.ohr.distanceTo(C.position)>Math.max(12,140*dt);this.ohr=(this.ohr||new THREE.Vector3()).copy(C.position);
   // Aus der Übersicht hört man wie durch ein Richtmikrofon, sonst wäre dort alles still
-  const nah=lage.frei?d=>d<40?d:40+(d-40)*.05:d=>d,L=autos.filter(a=>a.pos&&MOTOREN[a.motor]).map(a=>[nah(a.pos.distanceTo(C.position)),a]).sort((p,q)=>p[0]-q[0]).filter(q=>q[0]<620).slice(0,5),da=new Set(L.map(q=>q[1]));
+  const nah=lage.frei?d=>d<40?d:40+(d-40)*.05:d=>d,L=autos.filter(a=>a.pos&&!a.aus&&MOTOREN[a.motor]).map(a=>[nah(a.pos.distanceTo(C.position)),a]).sort((p,q)=>p[0]-q[0]).filter(q=>q[0]<620).slice(0,5),da=new Set(L.map(q=>q[1]));
   for(const [a,s] of this.stimmen)if(!da.has(a)||s.name!==a.motor){this.weg(s);this.stimmen.delete(a)}
   for(const [d,a] of L){let s=this.stimmen.get(a);if(!s){s=this.stimme(a.motor);s.v=a.v;this.stimmen.set(a,s)}const F=this.F[a.motor],b=Math.max(-30,Math.min(30,(a.v-s.v)/dt));s.v=a.v;s.b=(s.b??0)+(b-(s.b??0))*Math.min(1,dt*9);
    // Gas aus der Fahrphysik: Leistung für Beschleunigung und Luftwiderstand, gemessen an der Motorleistung
    const gas=lage.gas!=null&&a===lage.ich?lage.gas:Math.max(0,Math.min(1,((s.b+.35)*F.masse+F.luft*a.v*a.v)*a.v/(F.kw*1e3)*1.06)),innen=d<2.6;
    let vr=sprung||s.d==null?0:(s.d-d)/dt;s.d=d;s.vr=(s.vr||0)+(Math.max(-110,Math.min(110,vr))-(s.vr||0))*(sprung?1:Math.min(1,dt*14));
    const p=a.pos.clone().sub(C.position).normalize();this.setze(s,{dt,v:a.v,F,vmax:a.vmax||90,gas,innen,d,dop:343/(343-Math.min(200,s.vr)),nah:innen?.80:Math.min(1,Math.pow(11/(11+d),.95)*1.25),pan:innen?0:Math.max(-.85,Math.min(.85,p.dot(re)))})}
-  const t=this.x.currentTime,vorn=L[0]&&L[0][0]<2.6?L[0][1].v:0;this.phase+=dt;this.wind.p.frequency.setTargetAtTime(300+vorn*9,t,.2);this.wind.h.gain.setTargetAtTime(vorn?vorn*vorn*2.2e-5:.012,t,.2);
+  this.schrauber(dt,C,autos);const t=this.x.currentTime,vorn=L[0]&&L[0][0]<2.6?L[0][1].v:0;this.phase+=dt;this.wind.p.frequency.setTargetAtTime(300+vorn*9,t,.2);this.wind.h.gain.setTargetAtTime(vorn?vorn*vorn*2.2e-5:.012,t,.2);
   const e=Math.hypot(Math.max(0,Math.abs(C.position.x)-300),C.position.y-14,C.position.z-300);this.volk.h.gain.setTargetAtTime((lage.rennen?.16:.07)/(1+(lage.frei?Math.min(e,120):e)/60)*(1+.35*Math.sin(this.phase*.7)*Math.sin(this.phase*.23)),t,.3)}
+ // Schlagschrauber beim Reifenwechsel: schnelle Schläge, nur in der Nähe der Box zu hören
+ schrauber(dt,C,autos){let e=1e9;for(const a of autos)if(a.hub>.05&&a.pos)e=Math.min(e,a.pos.distanceTo(C.position));if(!this.ss){if(e>150)return;const x=this.x,o=x.createOscillator(),f=x.createBiquadFilter(),g=x.createGain();o.type='sawtooth';o.frequency.value=38;f.type='bandpass';f.frequency.value=2100;f.Q.value=1.2;g.gain.value=0;o.connect(f);f.connect(g);g.connect(this.aus);o.start();this.ss={o,g,u:0}}
+  const s=this.ss;s.u+=dt;const an=s.u%1.25<.55;s.o.frequency.setTargetAtTime(an?41+6*Math.sin(s.u*9):24,this.x.currentTime,.05);s.g.gain.setTargetAtTime(e<150&&an?.5*Math.min(1,9/(6+e)):0,this.x.currentTime,.02)}
  schalte(an){this.an=an;const t=this.x.currentTime;this.aus.gain.cancelScheduledValues(t);this.aus.gain.setTargetAtTime(an?1:0,t,.08);if(!an){for(const s of this.stimmen.values())this.weg(s);this.stimmen.clear()}}
 }

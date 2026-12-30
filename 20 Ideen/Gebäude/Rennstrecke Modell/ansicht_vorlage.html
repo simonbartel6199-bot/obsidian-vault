@@ -15,7 +15,7 @@ nav button,nav label{font:600 16px/1 "Barlow",system-ui,sans-serif;min-height:48
 nav button{padding:0 14px}nav label{position:relative;display:block}
 nav label span{position:absolute;left:13px;top:7px;font-size:12px;font-weight:600;color:#4c5a67;pointer-events:none}
 nav select{font:inherit;height:48px;padding:18px 30px 4px 12px;border:0;border-radius:6px;color:inherit;cursor:pointer;-webkit-appearance:none;appearance:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2314202b' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 11px center}
-nav button[aria-pressed=true]{background:#c8372d;color:#fff}
+nav button:disabled{color:#6a7681;cursor:default}nav button[aria-pressed=true]{background:#c8372d;color:#fff}
 [hidden]{display:none!important}
 #h{position:fixed;right:var(--r);top:calc(var(--o) + 72px);width:190px;padding:12px 14px;border-radius:8px;background:rgba(16,22,28,.82);color:#fff;pointer-events:none;font-variant-numeric:tabular-nums}
 #h b{font-size:44px;line-height:1;font-weight:700}#h div{display:flex;justify-content:space-between;align-items:baseline}
@@ -53,6 +53,8 @@ const glb="@@GLB@@";
 const F=@@FAHRT@@;
 @@WAGEN@@
 @@RENNEN@@
+@@BOX@@
+BOX=F.box;
 @@AUSSEN@@
 @@UMFELD@@
 @@TON@@
@@ -104,11 +106,11 @@ const autos={},probe=[];
 function hol(n){if(!autos[n]){const m=n==='NASCAR'?Wagenbau.nascar({nr:'2',farben:['#d6f21d','#2a49c4','#d8431f'],fein:true}):n==='IndyCar'?Wagenbau.indycar():n==='Ford GT41'?Wagenbau.hypercar():n==='Porsche 963'?Wagenbau.hypercar({art:'963'}):Wagenbau.PROTO.includes(n)?Wagenbau.proto(n):Wagenbau.gt3(n);
   autos[n]=m;if(m.innen)m.innen.visible=false;SITZ[n]=SITZ[n]||m.sitz||SITZ['Ford GT41'];S.add(m);if(umfeld)umfeld.anschluss()}return autos[n]}
 function probeVon(n){let p=probe.find(a=>a.name===n);if(!p){p=new Probe(n,OVAL.includes(n)?'Oval':'Infield',hol(n),n==='NASCAR'?-3.4:n==='IndyCar'?1.5:null,F);probe.push(p)}return p}
-const RENNEN={};let art='frei',rennen=null,serie='NASCAR',ton=null,tonan=false,wand=null,umfeld=null,aussen=false,kamera='Regie',folgt=null,hz=0,st={},regie=new Regie(['Tribüne','Strecke','Verfolger','Helikopter','Strecke','Mauer','Bordkamera','Strecke']);
+const RENNEN={};let art='frei',rennen=null,serie='NASCAR',ton=null,tonan=false,wand=null,umfeld=null,team=null,aussen=false,kamera='Regie',folgt=null,hz=0,st={},regie=new Regie(['Tribüne','Strecke','Verfolger','Helikopter','Strecke','Mauer','Bordkamera','Strecke']);
 probeVon('Ford GT41');probeVon('NASCAR').t=9;probeVon('IndyCar').t=4;const START=probe.slice();
 // art: frei = Blickpunkte, fahrt = Mitfahrt, rennen = Rennen schauen, schau = Wagen ansehen
 function zeige(){for(const b of nav.children)b.hidden=!b.dataset.m.split(' ').includes(art);if(art!==zeige.alt){nav.scrollLeft=0;zeige.alt=art}$('h').hidden=art!=='fahrt';$('r').hidden=art!=='rennen'||kamera==='Videowand';
- const ren=art==='rennen',lang=ren&&serie==='Langstrecke';for(const k in RENNEN)for(const a of RENNEN[k].autos)a.m.visible=false;for(const a of probe)a.m.visible=false;for(const a of ren?rennen.autos:aktiv())a.m.visible=true;
+ const ren=art==='rennen',lang=ren&&serie==='Langstrecke';for(const k in RENNEN){for(const a of RENNEN[k].autos)a.m.visible=false;if(RENNEN[k].pace)RENNEN[k].pace.m.visible=false}for(const a of probe)a.m.visible=false;for(const a of ren?rennen.autos:aktiv())a.m.visible=true;
  $('r').classList.toggle('l',lang);for(const o of $('ka').options)o.hidden=o.disabled=lang&&(o.value==='Mauer'||o.value==='Tribüne');
  for(const n in autos)if(autos[n].innen)autos[n].innen.visible=false;
  $('wa').value=wagen;$('se').value=ren?serie:'';$('ka').value=kamera;$('bp').value=art==='frei'?wahl:'';$('au').textContent=aussen?'Kamera: außen':'Kamera: Cockpit';for(const k in F.wege)$('f'+k).setAttribute('aria-pressed',!!fahrt&&fahrt.n===k);document.body.dataset.art=art}
@@ -134,7 +136,7 @@ function mitfahrt(dt){const f=fahrt,w=f.w,N=w.x.length;f.t+=dt;let q=f.p[f.phase
  $('rz').textContent=dez(t)+' s';$('lz').textContent=f.last?dez(f.last)+' s':'–'}
 // Rennserie wählen oder wechseln; ein angefangenes Rennen läuft beim Zurückwechseln weiter
 function rennenStart(neu,s=serie){const lang=s==='Langstrecke',alt=rennen;serie=s;
- if(!RENNEN[s]){RENNEN[s]=lang?new Langstrecke(F.wege.Infield,F.wagen,hol):new Rennen(F.wege.Oval,F.wege.Oval.wagen[s].flug.v,s);if(!lang)for(const a of RENNEN[s].autos)S.add(a.m);umfeld.anschluss()}else if(neu)RENNEN[s].neu();
+ if(!RENNEN[s]){RENNEN[s]=lang?new Langstrecke(F.wege.Infield,F.wagen,hol):new Rennen(F.wege.Oval,F.wege.Oval.wagen[s].flug.v,s);if(!lang)for(const a of [...RENNEN[s].autos,RENNEN[s].pace])S.add(a.m);umfeld.anschluss()}else if(neu)RENNEN[s].neu();
  rennen=RENNEN[s];if(neu||art!=='rennen'||alt!==rennen){regie=new Regie(lang?['Strecke','Verfolger','Helikopter','Strecke','Bordkamera','Strecke','Verfolger']:['Tribüne','Strecke','Verfolger','Helikopter','Strecke','Mauer','Bordkamera','Strecke']);folgt=null;$('rl').replaceChildren();$('rl').scrollTop=0;ru=0}
  if(lang&&(kamera==='Mauer'||kamera==='Tribüne'))kamera='Regie';art='rennen';fahrt=null;O.enabled=false;stelleKamera(kamera);
  txt.textContent=lang?`Langstreckenrennen über ${rennen.runden} Runden: 5 Hypercars und 7 GT3-Wagen auf dem Infield-Kurs. Tippe in der Rangliste auf einen Wagen, um ihm zu folgen.`:`${s}-Rennen über ${rennen.runden} Runden mit ${rennen.autos.length} Wagen. Tippe in der Rangliste auf einen Wagen, um ihm zu folgen.`}
@@ -142,7 +144,7 @@ function stelleKamera(n){kamera=n;st={};if(n==='Regie')folgt=null;zeige()}
 let ru=0;function rangliste(dt){ru-=dt;if(ru>0)return;ru=.25;const l=$('rl');
  if(!l.children.length)for(const _ of rennen.autos){const b=document.createElement('button');b.innerHTML='<span></span><b></b>'+(serie==='Langstrecke'?'<em></em>':'')+'<i></i>';b.onclick=()=>{folgt=b.a;st={};if(kamera==='Regie'||kamera==='Videowand')stelleKamera('Verfolger')};l.append(b)}
  rennen.rang.forEach((a,i)=>{const b=l.children[i],p=b.children[0],n=b.children[1],g=b.lastChild;b.a=a;if(a.klasse){b.children[2].textContent=a.kurz;b.style.setProperty('--k',KLASSE[a.klasse][1])}p.textContent=i+1;n.textContent=a.nr;n.style.background=a.farbe;n.style.color=hell(a.farbe)?'#101214':'#fff';g.textContent=rennen.abstand(i);b.setAttribute('aria-pressed',a===folgt);b.classList.toggle('b',a===(kamera==='Regie'?regie.z:kamera==='Mauer'?st.z:folgt||rennen.rang[0]));b.setAttribute('aria-label',`Platz ${i+1}, ${a.klasse?a.name+', ':''}Nummer ${a.nr}, verfolgen`)});
- const e=rennen.ende!=null;$('rk').textContent=e?`Sieger: ${rennen.rang[0].kurz||'Nr.'}\u00a0${rennen.rang[0].nr}`:rennen.t<5?'Einführungsrunde':`Runde ${rennen.runde} von ${rennen.runden}`;if(serie==='Langstrecke'){const q=document.createElement('small');q.textContent='Rot: Hypercar, Grün: GT3';$('rk').append(q)}$('rk').className=e?'z':rennen.t<5?'g':''}
+ const e=rennen.ende!=null;$('rk').textContent=e?`Sieger: ${rennen.rang[0].kurz||'Nr.'}\u00a0${rennen.rang[0].nr}`:rennen.t<5?'Einführungsrunde':rennen.gelb?`Gelb, Runde ${rennen.runde} von ${rennen.runden}`:`Runde ${rennen.runde} von ${rennen.runden}`;$('gf').disabled=!rennen.kannGelb();$('gf').textContent=rennen.wunsch?'Gelb kommt gleich':'Gelbe Flagge';if(rennen.gelb&&!e){const q=document.createElement('small');q.textContent=rennen.gelbText();$('rk').append(q)}else if(serie==='Langstrecke'){const q=document.createElement('small');q.textContent='Rot: Hypercar, Grün: GT3';$('rk').append(q)}$('rk').className=e?'z':rennen.gelb||rennen.t<5?'g':''}
 function schaue(n){wagen=n;const a=probeVon(n);art='schau';fahrt=null;O.enabled=false;st={};zeige();
  txt.textContent=`${n} auf dem ${a.w===F.wege.Oval?'Oval':'Infield-Kurs'} in echtem Tempo. Runde: ${dez(a.p.flug.t[a.w.x.length])}\u00a0s.`}
 function schauBild(dt){const a=probeVon(wagen);if(!ruhig)hz+=dt*.3;const w=Math.PI/2+Math.cos(hz)*1.25,e=C.aspect<1?13:7.6; // Kamera schwenkt auf der Innenseite, außen steht die Mauer
@@ -151,10 +153,10 @@ function schauBild(dt){const a=probeVon(wagen);if(!ruhig)hz+=dt*.3;const w=Math.
 let mittel=16,dichte=Math.min(2,devicePixelRatio);
 function bild(t){const dt=Math.min(.5,(t-letzt)/1000);letzt=t;mittel+=(Math.min(200,dt*1000)-mittel)*.02;if(mittel>42&&dichte>1){dichte=Math.max(1,dichte-.5);R.setPixelRatio(dichte);mittel=20}const O1=F.wege.Oval,ren=art==='rennen'?rennen:null;
  const da=aktiv();if(art!=='fahrt'){for(const a of da)a.lauf(dt);autos.IndyCar.scheibe.visible=true}
- const strahler=ren?ren.autos:da;for(const a of strahler){if(a.m.kegel)a.m.kegel.visible=umfeld.dunkel&&art!=='fahrt';if(a.m.glut){const br=a.va!=null&&dt>0?(a.va-a.v)/dt:0;a.glut=Math.max(0,Math.min(1,(a.glut||0)+(br>9?dt*3:-dt*1.6)));a.va=a.v;a.m.glut.visible=a.glut>.35}}
- if(ren){ren.lauf(dt);rangliste(dt);if(kamera==='Regie')regie.lauf(C,dt,ren.autos,ren,O1);else{KAM[kamera](C,folgt||(kamera==='Mauer'?st.z=ren.anMauer(st.z):ren.rang[0]),st,dt,O1);C.updateProjectionMatrix()}}
+ const strahler=ren?ren.pace?[...ren.autos,ren.pace]:ren.autos:da;for(const a of strahler){if(a.m.kegel)a.m.kegel.visible=umfeld.dunkel&&art!=='fahrt';if(a.m.glut){const br=a.va!=null&&dt>0?(a.va-a.v)/dt:0;a.glut=Math.max(0,Math.min(1,(a.glut||0)+(br>9?dt*3:-dt*1.6)));a.va=a.v;a.m.glut.visible=a.glut>.35}}
+ if(!ren)team.lauf(dt,null);if(ren){ren.lauf(dt);team.lauf(dt,ren,serie);rangliste(dt);if(kamera==='Regie')regie.lauf(C,dt,ren.autos,ren,O1);else{KAM[kamera](C,(kamera==='Boxengasse'?folgt&&folgt.box&&folgt:folgt)||(kamera==='Mauer'?st.z=ren.anMauer(st.z):kamera==='Boxengasse'?st.z=ren.anBox(st.z):ren.rang[0]),st,dt,O1);C.updateProjectionMatrix()}}
  else if(art==='fahrt')mitfahrt(dt);else if(art==='schau')schauBild(dt);else O.update();
- C.updateMatrixWorld();umfeld.lauf(dt,ren?serie==='Langstrecke'?folgt||regie.z||ren.rang[0]:null:da[0],C);if(ton)ton.lauf(Math.min(dt,.1),C,strahler,{frei:art==='frei',rennen:!!ren,ich:art==='fahrt'?da[0]:null,gas:fahrt?fahrt.gas:null});wand.lauf(R,S,C,dt,strahler,ren,O1);R.render(S,C)}
+ C.updateMatrixWorld();umfeld.lauf(dt,ren?serie==='Langstrecke'?folgt||regie.z||ren.rang[0]:null:da[0],C);if(ton)ton.lauf(Math.min(dt,.1),C,strahler,{frei:art==='frei',rennen:!!ren,ich:art==='fahrt'?da[0]:null,gas:fahrt?fahrt.gas:null});wand.lauf(R,S,C,dt,ren?ren.autos:da,ren,O1);R.render(S,C)}
 // Ton beginnt erst nach einem Tipp, so verlangen es die Browser
 let spur=null;const tonLaeuft=()=>ton&&ton.x.state==='running';
 function tonZeigen(){$('to').textContent=!tonan?'Ton: aus':tonLaeuft()?'Ton: an':'Ton: antippen';$('to').setAttribute('aria-pressed',tonan)}
@@ -168,7 +170,7 @@ document.addEventListener('visibilitychange',()=>{if(!ton||!tonan)return;if(docu
 const roh=Uint8Array.from(atob(glb),c=>c.charCodeAt(0));
 new THREE.GLTFLoader().parse(roh.buffer,'',g=>{
  S.add(g.scene);
- wand=new Wand(S,g.scene,F.umfeld);umfeld=new Umfeld(S,g.scene,F,HL,L);
+ wand=new Wand(S,g.scene,F.umfeld);umfeld=new Umfeld(S,g.scene,F,HL,L);team=new Boxenteam(S,umfeld,F.wege.Oval);
  const kn=(n,f,m,id)=>{const b=document.createElement('button');b.textContent=n;b.onclick=f;b.dataset.m=m;if(id)b.id=id;nav.append(b)};
  const wl=(id,name,gruppen,f,m,leer)=>{const l=document.createElement('label'),t=document.createElement('span'),s=document.createElement('select');t.textContent=name;s.id=id;l.dataset.m=m;if(leer){const o=new Option(leer,'');o.hidden=true;s.append(o)}for(const [g,L] of gruppen){let z=s;if(g){z=document.createElement('optgroup');z.label=g;s.append(z)}for(const n of L)z.append(new Option(n,n))}s.onchange=()=>f(s.value);l.append(t,s);nav.append(l)};
  wl('se','Rennserie',[['',['NASCAR','IndyCar','Langstrecke']]],n=>rennenStart(false,n),'frei rennen','Rennen schauen');
@@ -176,7 +178,7 @@ new THREE.GLTFLoader().parse(roh.buffer,'',g=>{
  wl('bp','Blickpunkt',[['Überblick',['Übersicht','Gesamtes Gelände','Von oben']],['Vor den Toren',['Eingänge','Einlass','Parkplätze','Einfahrt']],['Strecke',['Start/Ziel','Steilkurve','Schikane','Boxen','Garagen','Videowand']],['Zuschauer',['Haupttribüne','Tribünenplatz','Terrasse']],['Infield',['Fanbereich','Camping','Hospitality','Rahmenserien','Tunnel']]],blick,'frei');
  for(const n in F.wege)kn(n+' fahren',()=>fahre(n),'frei fahrt','f'+n);
  wl('wa','Wagen',[['Hypercar',NAMEN.slice(0,2+Wagenbau.PROTO.length)],['GT3',Wagenbau.GT3],['Oval',OVAL]],n=>{wagen=n;if(art==='schau')schaue(wagen);else if(fahrt)fahre(fahrt.n);else zeige()},'frei fahrt schau');
- kn('Wagen ansehen',()=>schaue(wagen),'frei');kn('',()=>{aussen=!aussen;zeige()},'fahrt','au');kn('Neues Rennen',()=>rennenStart(true),'rennen');
+ kn('Wagen ansehen',()=>schaue(wagen),'frei');kn('',()=>{aussen=!aussen;zeige()},'fahrt','au');kn('Gelbe Flagge',()=>{if(rennen.kannGelb()){rennen.wunsch={t:0};ru=0}},'rennen','gf');kn('Neues Rennen',()=>rennenStart(true),'rennen');
  wl('li','Licht',[['',[...Object.keys(ZEITEN),'Zeitraffer']]],n=>umfeld.stelleZeit(n),'frei fahrt rennen schau');
  kn('Ton: aus',tonSchalten,'frei fahrt rennen schau','to');$('to').setAttribute('aria-pressed',false);
  kn('Aussteigen',()=>blick('Übersicht'),'fahrt');kn('Zurück zur Strecke',()=>blick('Übersicht'),'rennen schau');
