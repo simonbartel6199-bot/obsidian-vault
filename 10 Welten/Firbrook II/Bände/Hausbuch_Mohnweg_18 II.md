@@ -96,9 +96,9 @@ Lageplan: `Plaene/Mohnweg_18/Mohnweg_18_Lageplan.svg`.
 
 | Fläche | Grundfläche | Himmelsrichtung |
 |---|---|---|
-| Wintergarten, im Umbau | 23,0 m² | Südwesten; Stalltor nach Nordosten |
-| Proberaum im Schuppen | 15,5 m² | Tür nach Nordosten |
-| Lagerraum im Schuppen | 5,5 m² | Tür nach Südwesten |
+| Wintergarten | 23,0 m² | Südwesten; Stalltor nach Nordosten; im Umbau |
+| Proberaum (Schuppen) | 15,5 m² | Tür nach Nordosten |
+| Lagerraum (Schuppen) | 5,5 m² | Tür nach Südwesten |
 | Kammer unter der Treppe | 1,4 m² | – |
 | **Nebenflächen** | **45,4 m²** | |
 
