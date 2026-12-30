@@ -32,7 +32,7 @@ Einwohner: 500
 - Der Punkt, der alles bestimmt: Es gibt keinen Ort, an dem man sich zufällig trifft
 - Es gibt fast nichts: Keine Schule, kein Laden, kein Arzt, keine Kirche, keine Gastwirtschaft
 - Wohin man fährt: Die Kinder fahren mit dem Bus nach Reetum zur Gesamtschule
-- Die Verwaltung: Holtum bildet mit Osterlund eine gemeinsame Verwaltung — obwohl die beiden 27,8 Kilometer auseinanderliegen, quer durch den Kreis
+- Die Verwaltung: Holtum bildet mit Osterlund eine gemeinsame Verwaltung — obwohl die beiden 57,9 Kilometer auseinanderliegen, quer durch den Kreis
 - Was es gibt: Das Feuerwehrhaus
 - Jeder ist Mitglied, 22 rücken aus: In einem Ort mit fünfhundert Einwohnern gehört man dazu, ohne einzutreten
 - Wer tagsüber da ist: Land- und Forstwirte auf ihren Höfen, ein Holzbetrieb, Selbständige mit Werkstatt am Haus, Ruheständler, Leute im Homeoffice
@@ -44,7 +44,7 @@ Einwohner: 500
 - Die Leute: Ihno Fedders (51), Wehrführer
 
 ## Verbunden mit
-- [[Feuerwehr Holtum]] · [[Reetum]] · [[Lehner Bergland]] · [[Buchenwald]] · [[Osterlund]] · [[Ihno Fedders]] · [[Feuerwache Sandhörn]] · [[Gerätehaus Holtum]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Dorffest (Holtum)]] · [[Fackelwanderung durchs Bergland (Holtum)]] · [[Sonntagswanderung]] · [[Wintergrillen des Wandervereins]] · [[Seekante]] · [[Bente Zeller]] · [[Bjørn Lindqvist]] · [[Jörgen Tychsen]] · [[Konstantin Lienau]] · [[Metke Quedens]] · [[Rieke Eilts]] · [[Rixte Rohwer]]
+- [[Feuerwehr Holtum]] · [[Reetum]] · [[Lehner Bergland]] · [[Buchenwald]] · [[Osterlund]] · [[Ihno Fedders]] · [[Feuerwache Sandhörn]] · [[Gerätehaus Holtum]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Dorffest (Holtum)]] · [[Fackelwanderung durchs Bergland (Holtum)]] · [[Sonntagswanderung]] · [[Wintergrillen des Wandervereins]] · [[Seekante]] · [[Bente Zeller]] · [[Bjørn Lindqvist]] · [[Grietje Vollertsen]] · [[Jörgen Tychsen]] · [[Konstantin Lienau]] · [[Metke Quedens]] · [[Rieke Eilts]] · [[Rixte Rohwer]]
 
 ## Fundstellen
 - [[Dorfbuch_Holtum]]

@@ -83,7 +83,7 @@ Sammelt die wiederkehrenden Termine der sechs Dörfer — im Format der Jahrbuch
 
 **Winter, einmal im Monat — Sonntagswanderung** · seltener, gleicher Verein.
 
-**Letzter Samstag im März — Fackelwanderung durchs Bergland** · beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (13,9 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.**
+**Letzter Samstag im März — Fackelwanderung durchs Bergland** · beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (29 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.**
 
 **Letztes Augustwochenende — Dorffest** · auf Wilke Emckes Hof, wo das LHF steht und mehrere Wehrmitglieder wohnen — kein Dorfzentrum, also kein anderer Ort.
 
@@ -97,7 +97,7 @@ Sammelt die wiederkehrenden Termine der sechs Dörfer — im Format der Jahrbuch
 
 **Überhaupt kein Verein** — hier ist die Feuerwehr der Verein, und der Kalender bleibt entsprechend schmal.
 
-**Letzter Samstag im März — Fackelwanderung durchs Bergland** · beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (13,9 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.**
+**Letzter Samstag im März — Fackelwanderung durchs Bergland** · beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (29 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.**
 
 **Dorffest** · auf dem Dorfplatz um die Linde — der einzige Gemeinschaftsort des Rundlings.
 

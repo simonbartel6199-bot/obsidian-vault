@@ -11,13 +11,13 @@ Kein Feiertag, kein Fest, kein Sturm. Ein gewöhnlicher Dienstag im Mai — so, 
 
 Noch dunkel über dem Becken, nur die Positionslichter der vier Kutter brennen, die zwischen den Yachten liegen. Falk Bahr macht seine Leinen los, allein, wie jeden Morgen. Der Fischereiverein hat noch dreißig Mitglieder, aber nur eine Handvoll fährt selbst raus, und er ist der Erste, der es heute tut.
 
-**Fünf Kilometer nordöstlich, in Norderhavn**, rollt am Rand des Betriebsgeländes ein Güterzug auf die Sundbrücke zu. Kein Schiff kreuzt um diese Zeit, die Brücke bleibt geschlossen, der Zug rollt durch, ohne dass jemand ihn beachtet. In ein paar Stunden wird derselbe Gleisabschnitt Kinder nach Sandhörn bringen — aber noch nicht jetzt.
+**Acht Kilometer nördlich, in Norderhavn**, rollt am Rand des Betriebsgeländes ein Güterzug auf die Sundbrücke zu. Kein Schiff kreuzt um diese Zeit, die Brücke bleibt geschlossen, der Zug rollt durch, ohne dass jemand ihn beachtet. In ein paar Stunden wird derselbe Gleisabschnitt Kinder nach Sandhörn bringen — aber noch nicht jetzt.
 
 ## 7:10 Uhr — Der Sund
 
 Die Autofähre nach Sandhörn ist halb voll, meistens Pendler. Zwischen ihnen drei Kinder mit Ranzen, die niemand extra begleiten muss — die Überfahrt ist Routine, so viel Routine, dass die Kleinste mit dem Rücken zum Wasser sitzt und ein Buch liest. An Land wartet schon die Sundschule. Iris Alberts steht wie jeden Morgen an der Tür und zählt mit, ohne dass es wie Zählen aussieht.
 
-Zur gleichen Zeit, knapp vier Kilometer vor Reetum, hält die Regionalbahn in Langby. Die Schifferschule hat gerade erst angefangen, aber wer über Klasse vier hinaus ist, sitzt schon im Zug nach Reetum, zur Gesamtschule, zusammen mit den Pendlern, die zur Arbeit fahren. Ursel Volkertsen winkt kurz vom Schulhof aus einem hinterherfahrenden Vater zu — keine besondere Geste, nur eine Gewohnheit.
+Zur gleichen Zeit, zehn Bahnminuten vor Reetum, hält die Regionalbahn in Langby. Die Schifferschule hat gerade erst angefangen, aber wer über Klasse vier hinaus ist, sitzt schon im Zug nach Reetum, zur Gesamtschule, zusammen mit den Pendlern, die zur Arbeit fahren. Ursel Volkertsen winkt kurz vom Schulhof aus einem hinterherfahrenden Vater zu — keine besondere Geste, nur eine Gewohnheit.
 
 ## 9:30 Uhr — Kreistag, Ausschusssitzung
 

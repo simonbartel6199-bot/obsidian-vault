@@ -1087,12 +1087,14 @@ Straßen zwischen den Orten, ohne Hausnummern. L-Straßen gehen durch, K-Straße
 | K 518 | Landstraße (K) | 1,7 km | an K 504 |
 | K 519 | Landstraße (K) | 1,7 km | an K 503 |
 | K 214 | Landstraße (K) | 0,4 km | an L 4 |
+| K 215 | Landstraße (K) | 2,3 km | an B 1, A 32 |
+| K 216 | Landstraße (K) | 1,8 km | an B 1 |
 | Wirtschaftsweg Wolfsberg | Wirtschaftsweg | 28,0 km | Forstweg um den Wolfsberg, für den Verkehr gesperrt |
 | Wirtschaftsweg Steinberg | Wirtschaftsweg | 27,7 km | Forstweg um den Steinberg, für den Verkehr gesperrt |
 | Wirtschaftsweg Heiligenberg | Wirtschaftsweg | 40,4 km | Forstweg um den Heiligenberg, für den Verkehr gesperrt |
 | Wirtschaftsweg Buchenberg | Wirtschaftsweg | 27,3 km | Forstweg um den Buchenberg, für den Verkehr gesperrt |
 
-**Summen:** Autobahn 31,3 km, Bundesstraße 37,7 km, Landstraße 580,2 km, Wirtschaftsweg 123,4 km. Die Bundesstraße geht in Norderhavn als Reetumer Straße und Fährstraße weiter.
+**Summen:** Autobahn 31,3 km, Bundesstraße 37,7 km, Landstraße 584,4 km, Wirtschaftsweg 123,4 km. Die Bundesstraße geht in Norderhavn als Reetumer Straße und Fährstraße weiter.
 
 ### Brücken, Bahnübergänge, Anschlussstellen
 
@@ -1125,6 +1127,7 @@ Straßen zwischen den Orten, ohne Hausnummern. L-Straßen gehen durch, K-Straße
 | L 1 und Hauptstrecke Süd | Brücke | – | 15953 / 27770 |
 | K 104 und Hauptstrecke Süd | Bahnübergang | – | 20853 / 33790 |
 | K 104 und Abzweig Frederikskoog | Bahnübergang | – | 20858 / 33703 |
+| K 215 und Hauptstrecke Nordost | Bahnübergang | – | 15770 / 23830 |
 
 ### Bahnstrecken
 
@@ -1154,13 +1157,13 @@ Straßen zwischen den Orten, ohne Hausnummern. L-Straßen gehen durch, K-Straße
 | Linie | Art | Takt | Länge | Halte | Straßen zwischen den Orten |
 |---|---|---|---|---|---|
 | Regiobus Reetum–Frederikskoog | Bus | stündlich | 17,7 km | Reetum, Bahnhof / ZOB – Frederikskoog, Ringstraße Süd – Frederikskoog, Markt – Frederikskoog, Bahnhof | L 1, B 1 |
-| Regiobus Reetum–Langby | Bus | stündlich | 12,5 km | Reetum, Bahnhof / ZOB – Langby, Schifferkirche – Langby, Schifferschule – Langby, Bahnhof | B 1, L 4, K 214 |
+| Regiobus Reetum–Langby | Bus | stündlich | 9,2 km | Reetum, Bahnhof / ZOB – Langby, Schifferkirche – Langby, Schifferschule – Langby, Bahnhof | K 215, B 1, K 216 |
 | Regiobus Reetum–Sandhörn | Bus | stündlich | 19,3 km | Reetum, Bahnhof / ZOB – Norderhavn, Fähranleger Sandhörn – Sandhörn, Fähranleger – Sandhörn, Anger – Sandhörn, Bahnhofssteg | B 1, Autofähre Norderhavn–Sandhörn |
 | Regiobus Reetum–Bakendorp | Bus | stündlich | 15,0 km | Reetum, Bahnhof / ZOB – Campingplatz an der Küste – Norderhavn, Gewerbegebiet – Norderhavn, Güterbahnhof – Norderhavn, Wohnheime – Norderhavn, Fähranleger – Norderhavn, Fähranleger Sandhörn | B 1 |
 | Regiobus Reetum–Holtum | Bus | stündlich | 26,4 km | Reetum, Bahnhof / ZOB – Abzweig Werderkamp – Holtum Nord – Holtum Mitte – Holtum Süd | L 1 |
 | Regiobus Reetum–Osterlund | Bus | stündlich | 38,1 km | Reetum, Bahnhof / ZOB – Osterlund, Dorfplatz | L 1, B 1, L 5, L 7, L 12 |
 | Regiobus Nesborg–Frederikskoog | Bus | stündlich | 24,2 km | Nesborg, Bahnhof – Frederikskoog, Ringstraße Süd – Frederikskoog, Markt – Frederikskoog, Bahnhof | B 1 |
-| Regiobus Nesborg–Langby | Bus | stündlich | 45,2 km | Nesborg, Bahnhof – Langby, Schifferkirche – Langby, Schifferschule – Langby, Bahnhof | B 1, L 4, K 214 |
+| Regiobus Nesborg–Langby | Bus | stündlich | 43,1 km | Nesborg, Bahnhof – Langby, Schifferkirche – Langby, Schifferschule – Langby, Bahnhof | B 1, K 216 |
 | Regiobus Nesborg–Sandhörn | Bus | stündlich | 24,4 km | Nesborg, Bahnhof – Abzweig Nordauwisch – Sandhörn, Bahnhofssteg – Sandhörn, Anger – Sandhörn, Fähranleger | L 6, L 11, L 10 |
 | Regiobus Nesborg–Bakendorp | Bus | stündlich | 29,9 km | Nesborg, Bahnhof – Abzweig Nordauwisch – Norderhavn, Fähranleger Sandhörn – Norderhavn, Fähranleger – Norderhavn, Wohnheime – Norderhavn, Güterbahnhof – Norderhavn, Gewerbegebiet | L 6, L 11, L 10, Autofähre Norderhavn–Sandhörn |
 | Regiobus Nesborg–Holtum | Bus | stündlich | 57,3 km | Nesborg, Bahnhof – Holtum Nord – Holtum Mitte – Holtum Süd | B 1, L 1 |

@@ -8,9 +8,10 @@ alter: 44
 viertel: []
 organisation: ["[[Feuerwehr Osterlund]]"]
 rolle: "Elektriker"
-ort: ["[[Osterlund]]"]
-ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+ort: ["[[Heidhof]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Heidhof]]"]
+quelle: ["Dorfbuch_Osterlund", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Marc Ehlers
@@ -21,12 +22,14 @@ tags: [lundharde, stichwort, person, entwurf]
 44 Jahre · Elektriker · Feuerwehr Osterlund
 
 ## Stichworte
+- wohnt auf dem Heidhof und hat seine Kunden im Ort und auf der Geest
 - Marc Ehlers (44), Elektriker
 
 ## Verbunden mit
-- [[Feuerwehr Osterlund]] · [[Heidhof]]
+- [[Feuerwehr Osterlund]] · [[Heidhof]] · [[Geest]]
 
 ## Fundstellen
+- [[Dorfbuch_Osterlund#Handwerk und Verarbeitung]]
 - [[Buch_der_Kreiswehren#Harter Kern]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
 - [[Buch_der_Kreiswehren#Die Fachberater]]

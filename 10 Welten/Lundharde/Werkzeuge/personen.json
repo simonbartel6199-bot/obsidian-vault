@@ -6797,153 +6797,344 @@
   "art": "prosa"
  },
  {
-  "name": "Ulfert Grotkopp",
-  "alter": 52,
-  "rolle": "Wehrführer",
-  "text": "Landwirt auf einem der vierzehn Höfe, tagsüber auf dem Land und in Rufweite.",
-  "band": "Dorfbuch_Osterlund",
-  "abschnitt": "Die Leute",
-  "kopf": [
-   "Dorfbuch Osterlund",
-   "IV · Feuerwehr",
-   "Die Leute"
-  ],
-  "zeile": 165,
-  "art": "prosa"
- },
- {
-  "name": "Janina Schnoor",
-  "alter": 35,
-  "rolle": "Stellvertreterin",
-  "text": "Arbeitet in der Osterlunder Apotheke, also mitten im Ort — **sie ist meist die Erste im Gerätehaus.**",
-  "band": "Dorfbuch_Osterlund",
-  "abschnitt": "Die Leute",
-  "kopf": [
-   "Dorfbuch Osterlund",
-   "IV · Feuerwehr",
-   "Die Leute"
-  ],
-  "zeile": 167,
-  "art": "prosa"
- },
- {
-  "name": "Wiebke Tewes",
-  "alter": 34,
-  "rolle": "Gerätewartin",
-  "text": "Kfz-Mechatronikerin, hat das LF 20 übernommen, als der Vorgänger aufhörte. **Sie ist jünger als ihr Fahrzeug** — es lief schon zehn Jahre, als sie geboren wurde. Ersatzteile besorgt sie über Foren und Kontakte, und **sie weiß mehr über den SK 1625 als über ihr eigenes Auto.**",
-  "band": "Dorfbuch_Osterlund",
-  "abschnitt": "Die Leute",
-  "kopf": [
-   "Dorfbuch Osterlund",
-   "IV · Feuerwehr",
-   "Die Leute"
-  ],
-  "zeile": 169,
-  "art": "prosa"
- },
- {
-  "name": "Ulfert Grotkopp",
-  "alter": 52,
-  "rolle": "Wehrführer",
-  "text": "· **Janina Schnoor (35), Stellvertreterin** · **Wiebke Tewes (34), Gerätewartin** — ausführlich in Kapitel IV.",
-  "band": "Dorfbuch_Osterlund",
-  "abschnitt": "Die Wehr",
-  "kopf": [
-   "Dorfbuch Osterlund",
-   "VI · Menschen",
-   "Die Wehr"
-  ],
-  "zeile": 220,
-  "art": "prosa"
- },
- {
-  "name": "Janina Schnoor",
-  "alter": 35,
-  "rolle": "Stellvertreterin",
-  "text": "Janina Schnoor (35), Stellvertreterin",
-  "band": "Dorfbuch_Osterlund",
-  "abschnitt": "Die Wehr",
-  "kopf": [
-   "Dorfbuch Osterlund",
-   "VI · Menschen",
-   "Die Wehr"
-  ],
-  "zeile": 220,
-  "art": "text"
- },
- {
-  "name": "Wiebke Tewes",
-  "alter": 34,
-  "rolle": "Gerätewartin — ausführlich in Kapitel IV",
-  "text": "Wiebke Tewes (34), Gerätewartin — ausführlich in Kapitel IV.",
-  "band": "Dorfbuch_Osterlund",
-  "abschnitt": "Die Wehr",
-  "kopf": [
-   "Dorfbuch Osterlund",
-   "VI · Menschen",
-   "Die Wehr"
-  ],
-  "zeile": 220,
-  "art": "text"
- },
- {
   "name": "Rico Dabelstein",
   "alter": 43,
   "rolle": "Schulleiter",
-  "text": "Eine Klasse mit **zweiundzwanzig Kindern, vier Jahrgänge zusammen** — **die Hälfte kommt mit dem Bus von den Höfen**. Er unterrichtet selbst; **Gisa Brodersen** vom Hof Nordermarsch ergänzt halbtags.",
+  "text": "unterrichtet selbst, alle vier Jahrgänge in einem Raum.",
   "band": "Dorfbuch_Osterlund",
-  "abschnitt": "In der Schule",
+  "abschnitt": "Schule",
   "kopf": [
    "Dorfbuch Osterlund",
-   "VI · Menschen",
-   "In der Schule"
+   "4 · Infrastruktur und Versorgung",
+   "Schule"
   ],
-  "zeile": 224,
+  "zeile": 106,
+  "art": "prosa"
+ },
+ {
+  "name": "Gisa Brodersen",
+  "alter": 55,
+  "rolle": "Lehrkraft in Teilzeit",
+  "text": "kommt halbtags vom Hof Nordermarsch, zwölf Kilometer hin und zwölf zurück.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "Schule",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "4 · Infrastruktur und Versorgung",
+   "Schule"
+  ],
+  "zeile": 108,
+  "art": "prosa"
+ },
+ {
+  "name": "Bettina Renken",
+  "alter": 38,
+  "rolle": "Mitarbeiterin der Apotheke",
+  "text": "arbeitet mit Janina Schnoor zusammen, hier und in der Wehr.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "Gesundheit",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "4 · Infrastruktur und Versorgung",
+   "Gesundheit"
+  ],
+  "zeile": 116,
+  "art": "prosa"
+ },
+ {
+  "name": "Ilona Naumann",
+  "alter": 53,
+  "rolle": "Mitarbeiterin der Apotheke",
+  "text": "kommt vom Hof Ostkoppel und hat mit dem Betrieb dort nichts zu tun.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "Gesundheit",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "4 · Infrastruktur und Versorgung",
+   "Gesundheit"
+  ],
+  "zeile": 118,
   "art": "prosa"
  },
  {
   "name": "Bente Zeller",
   "alter": 54,
   "rolle": "Pastorin",
-  "text": "Betreut Osterlund mit, ihr Hauptsitz ist woanders — **bei 180 Einwohnern trägt der Ort keine eigene Stelle.** Sie kommt jeden dritten Sonntag und zu allem, was sonst anfällt.",
+  "text": "hat ihren Hauptsitz außerhalb des Kreises und kommt zu allem, was zwischen den Sonntagen anfällt.",
   "band": "Dorfbuch_Osterlund",
-  "abschnitt": "In der Kirche",
+  "abschnitt": "Kirche",
   "kopf": [
    "Dorfbuch Osterlund",
-   "VI · Menschen",
-   "In der Kirche"
+   "4 · Infrastruktur und Versorgung",
+   "Kirche"
   ],
-  "zeile": 228,
+  "zeile": 128,
+  "art": "prosa"
+ },
+ {
+  "name": "Ulfert Grotkopp",
+  "alter": 52,
+  "rolle": "Wehrführer",
+  "text": "Landwirt auf Dorfplatz 2, tagsüber auf dem Land und in Rufweite.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 142,
+  "art": "prosa"
+ },
+ {
+  "name": "Janina Schnoor",
+  "alter": 35,
+  "rolle": "Stellvertreterin",
+  "text": "arbeitet in der Apotheke und ist meist die Erste im Gerätehaus.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 144,
+  "art": "prosa"
+ },
+ {
+  "name": "Wiebke Tewes",
+  "alter": 34,
+  "rolle": "Gerätewartin",
+  "text": "Kfz-Mechatronikerin, acht Jahre jünger als ihr LF 20. Ersatzteile besorgt sie über Foren und Kontakte, und über den SK 1625 weiß sie mehr als über ihr eigenes Auto.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 146,
   "art": "prosa"
  },
  {
   "name": "Eilert Kolbe",
   "alter": 48,
-  "rolle": "",
-  "text": "Hält **Angler Rotvieh und Bunte Bentheimer**, baut **Emmer und Champagnerroggen** an. Er hat vor fünfzehn Jahren umgestellt, **als es noch als Spinnerei galt** — heute machen es fast alle im Ring.",
+  "rolle": "Landwirt — hält Angler Rotvieh und Bunte Bentheimer",
+  "text": "Eilert Kolbe (48), Landwirt — hält Angler Rotvieh und Bunte Bentheimer, baut Emmer und Champagnerroggen an.",
   "band": "Dorfbuch_Osterlund",
-  "abschnitt": "Auf dem Hof",
+  "abschnitt": "Landwirtschaft",
   "kopf": [
    "Dorfbuch Osterlund",
-   "VI · Menschen",
-   "Auf dem Hof"
+   "6 · Wovon man lebt",
+   "Landwirtschaft"
   ],
-  "zeile": 232,
+  "zeile": 179,
+  "art": "text"
+ },
+ {
+  "name": "Andreas Timmen",
+  "alter": 49,
+  "rolle": "Landwirt — hält Angler Rotvieh und berät den Kreis bei Einsätzen in de",
+  "text": "Andreas Timmen (49), Landwirt — hält Angler Rotvieh und berät den Kreis bei Einsätzen in der Landwirtschaft.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "Landwirtschaft",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "6 · Wovon man lebt",
+   "Landwirtschaft"
+  ],
+  "zeile": 180,
+  "art": "text"
+ },
+ {
+  "name": "Jan-Hauke Timmen",
+  "alter": 24,
+  "rolle": "Neffe — hilft auf dem Hof mit",
+  "text": "Jan-Hauke Timmen (24), Neffe — hilft auf dem Hof mit.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "Landwirtschaft",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "6 · Wovon man lebt",
+   "Landwirtschaft"
+  ],
+  "zeile": 180,
+  "art": "text"
+ },
+ {
+  "name": "Laura Kramp",
+  "alter": 31,
+  "rolle": "Hofnachfolgerin — hält Bunte Bentheimer und übernimmt von ihren Eltern",
+  "text": "Laura Kramp (31), Hofnachfolgerin — hält Bunte Bentheimer und übernimmt von ihren Eltern.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "Landwirtschaft",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "6 · Wovon man lebt",
+   "Landwirtschaft"
+  ],
+  "zeile": 181,
+  "art": "text"
+ },
+ {
+  "name": "Wendel Harms",
+  "alter": 49,
+  "rolle": "Landwirt — hält Milchvieh",
+  "text": "Wendel Harms (49), Landwirt — hält Milchvieh.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "Landwirtschaft",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "6 · Wovon man lebt",
+   "Landwirtschaft"
+  ],
+  "zeile": 182,
+  "art": "text"
+ },
+ {
+  "name": "Britta-Lene Hachmann",
+  "alter": 33,
+  "rolle": "Hofnachfolgerin — hält Bienenvölker",
+  "text": "Britta-Lene Hachmann (33), Hofnachfolgerin — hält Bienenvölker.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "Landwirtschaft",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "6 · Wovon man lebt",
+   "Landwirtschaft"
+  ],
+  "zeile": 183,
+  "art": "text"
+ },
+ {
+  "name": "Klaus-Peter Ehmke",
+  "alter": 58,
+  "rolle": "Landwirt — fährt beim THW den MzKW",
+  "text": "Klaus-Peter Ehmke (58), Landwirt — fährt beim THW den MzKW, seit er ihn abgeholt hat.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "Landwirtschaft",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "6 · Wovon man lebt",
+   "Landwirtschaft"
+  ],
+  "zeile": 184,
+  "art": "text"
+ },
+ {
+  "name": "Volker Meins",
+  "alter": 55,
+  "rolle": "Schmied — beschlägt Pferde und repariert Landmaschinen",
+  "text": "Volker Meins (55), Schmied — beschlägt Pferde und repariert Landmaschinen, zusammen mit seinem Bruder.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "Handwerk und Verarbeitung",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "6 · Wovon man lebt",
+   "Handwerk und Verarbeitung"
+  ],
+  "zeile": 188,
+  "art": "text"
+ },
+ {
+  "name": "Kord Meins",
+  "alter": 52,
+  "rolle": "Schmied — ist der jüngere der beiden",
+  "text": "Kord Meins (52), Schmied — ist der jüngere der beiden.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "Handwerk und Verarbeitung",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "6 · Wovon man lebt",
+   "Handwerk und Verarbeitung"
+  ],
+  "zeile": 188,
+  "art": "text"
+ },
+ {
+  "name": "Hanne-Kathrin Sievers",
+  "alter": 36,
+  "rolle": "Käserin — verkauft ab Hof",
+  "text": "Hanne-Kathrin Sievers (36), Käserin — verkauft ab Hof.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "Handwerk und Verarbeitung",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "6 · Wovon man lebt",
+   "Handwerk und Verarbeitung"
+  ],
+  "zeile": 189,
+  "art": "text"
+ },
+ {
+  "name": "Marc Ehlers",
+  "alter": 44,
+  "rolle": "Elektriker",
+  "text": "wohnt auf dem Heidhof und hat seine Kunden im Ort und auf der Geest.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "Handwerk und Verarbeitung",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "6 · Wovon man lebt",
+   "Handwerk und Verarbeitung"
+  ],
+  "zeile": 190,
   "art": "prosa"
  },
  {
   "name": "Grietje Vollertsen",
   "alter": 79,
-  "rolle": "",
-  "text": "Kennt den Rundling noch als reines Bauerndorf, **bevor Schule und Apotheke kamen.**",
+  "rolle": "Älteste des Orts",
+  "text": "wohnt Dorfplatz 14 und führt den Kirchenvorstand für Osterlund und Holtum. Sie sagt, das Dorf sei kleiner geworden und wichtiger zugleich.",
   "band": "Dorfbuch_Osterlund",
-  "abschnitt": "Die Älteste",
+  "abschnitt": "7 · Menschen",
   "kopf": [
    "Dorfbuch Osterlund",
-   "VI · Menschen",
-   "Die Älteste"
+   "7 · Menschen"
   ],
-  "zeile": 236,
+  "zeile": 202,
+  "art": "prosa"
+ },
+ {
+  "name": "Onno Deters",
+  "alter": 58,
+  "rolle": "Ruheständler",
+  "text": "war Melker und kennt jede Kuh im Ring beim Namen.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "7 · Menschen"
+  ],
+  "zeile": 204,
+  "art": "prosa"
+ },
+ {
+  "name": "Frida Lindqvist",
+  "alter": 44,
+  "rolle": "Imkerin",
+  "text": "trägt das ganze Jahr Gummistiefel, auch zu feinen Anlässen.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "7 · Menschen"
+  ],
+  "zeile": 206,
+  "art": "prosa"
+ },
+ {
+  "name": "Wendelin Schierhorn",
+  "alter": 39,
+  "rolle": "Landmaschinenmechaniker",
+  "text": "wartet beim THW Radlader und Gabelstapler gleichermaßen genau.",
+  "band": "Dorfbuch_Osterlund",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Osterlund",
+   "7 · Menschen"
+  ],
+  "zeile": 208,
   "art": "prosa"
  },
  {

@@ -7,10 +7,10 @@ aliases: ["LU-P-00726"]
 alter: 58
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Maschinist"
-ort: ["[[Reetum]]"]
+rolle: "Maschinist; Landwirt — fährt beim THW den MzKW"
+ort: ["[[Osterlund]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Katastrophenschutzbuch_der_Lundharde", "Dorfbuch_Osterlund"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Klaus-Peter Ehmke
@@ -18,15 +18,17 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Maschinist · THW-Kreisverband Lundharde
+58 Jahre · Maschinist · Landwirt — fährt beim THW den MzKW · THW-Kreisverband Lundharde
 
 ## Stichworte
 - Landwirt in Osterlund
 - Untersetzt, weißes Haar, wettergegerbtes Gesicht
 - Fährt den MzKW, seit er ihn abgeholt hat
+- Klaus-Peter Ehmke (58), Landwirt — fährt beim THW den MzKW, seit er ihn abgeholt hat
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Osterlund]]
 
 ## Fundstellen
 - [[Katastrophenschutzbuch_der_Lundharde#FGr Notversorgung/Notinstandsetzung]]
+- [[Dorfbuch_Osterlund#Landwirtschaft]]

@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Reetums Vorort — 3,9 km vor der Stadt, an der Bardau und an der Landstraße
+Reetums Vorort — 9,3 km vor der Stadt, an der Bardau und an der Landstraße
 
 ## Stichworte
 - Standort: Gerätehaus im Außendorf am Ostrand, drei Tore, nahe der Gasse zum Bahnhof

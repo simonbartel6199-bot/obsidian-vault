@@ -186,7 +186,7 @@ Sechs Stück, **parallel verlastet** — die Wasserversorgung ist damit unabhän
 
 ## 02 · Langby — Kennung 4
 
-**Reetums Vorort** — 3,9 km vor der Stadt, an der Bardau und an der Landstraße.
+**Reetums Vorort** — 9,3 km vor der Stadt, an der Bardau und an der Landstraße.
 
 ### Standort
 

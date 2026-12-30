@@ -1072,7 +1072,7 @@
   "Regiobus Reetum–Langby": {
    "art": "Bus",
    "takt": "stündlich",
-   "km": 12.5,
+   "km": 9.2,
    "halte": [
     "Reetum, Bahnhof / ZOB",
     "Langby, Schifferkirche",
@@ -1080,9 +1080,9 @@
     "Langby, Bahnhof"
    ],
    "strassen": [
+    "K 215",
     "B 1",
-    "L 4",
-    "K 214"
+    "K 216"
    ]
   },
   "Regiobus Reetum–Sandhörn": {
@@ -1166,7 +1166,7 @@
   "Regiobus Nesborg–Langby": {
    "art": "Bus",
    "takt": "stündlich",
-   "km": 45.2,
+   "km": 43.1,
    "halte": [
     "Nesborg, Bahnhof",
     "Langby, Schifferkirche",
@@ -1175,8 +1175,7 @@
    ],
    "strassen": [
     "B 1",
-    "L 4",
-    "K 214"
+    "K 216"
    ]
   },
   "Regiobus Nesborg–Sandhörn": {

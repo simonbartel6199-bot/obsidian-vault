@@ -16,7 +16,7 @@ Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Frederikskoog.svg|Gesamtkarte, A
 | **Einwohner** | **6.600** |
 | **Fläche** | **5,31 km²** |
 | **Lage** | am Südufer des Lundsees, wo die **Lehne** mündet |
-| **Entfernungen** | Nesborg 9,8 km · Reetum 10,6 km — **beide Städte etwa gleich weit**, was im Kreis ungewöhnlich ist |
+| **Entfernungen** | Reetum 17,5 km, 19 Minuten · Nesborg 22,6 km, 24 Minuten |
 | **Anlage** | **Grachtenort von 1687**, angelegt von niederländischen Glaubensflüchtlingen |
 
 **Größer als Sandhörn und Langby zusammen.**

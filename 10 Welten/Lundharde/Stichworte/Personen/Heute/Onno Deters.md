@@ -5,12 +5,12 @@ id: LU-P-00117
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00117"]
 alter: 58
-viertel: []
+viertel: ["[[Osterlund]]"]
 organisation: ["[[Feuerwehr Osterlund]]"]
 rolle: "Ruheständler"
 ort: ["[[Osterlund]]"]
-ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+ort_art: "Viertel"
+quelle: ["Dorfbuch_Osterlund", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Onno Deters
@@ -18,14 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Ruheständler · Feuerwehr Osterlund
+58 Jahre · Ruheständler · Osterlund · Feuerwehr Osterlund
 
 ## Stichworte
+- war Melker und kennt jede Kuh im Ring beim Namen
 - Onno Deters (58), Ruheständler, war Melker, kennt jede Kuh im Ring beim Namen
 
 ## Verbunden mit
-- [[Feuerwehr Osterlund]]
+- [[Osterlund]] · [[Feuerwehr Osterlund]]
 
 ## Fundstellen
+- [[Dorfbuch_Osterlund#7 · Menschen]]
 - [[Buch_der_Kreiswehren#Erweiterter Kern]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

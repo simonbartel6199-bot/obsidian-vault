@@ -22,7 +22,8 @@ Standort: im Ring um den Dorfplatz · Adresse: Dorfplatz 1 bis 14
 - Das Muster: Niederdeutsche Hallenhäuser, giebelständig zum Dorfplatz — Wohnen und Wirtschaften unter einem Dach, das Hallenhaus als Einheit aus Wohnteil und Stallteil
 
 ## Verbunden mit
-- [[Lundharde]]
+- [[Lundharde]] · [[Dorfplatz]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-11 · Die vierzehn Hallenhäuser · E]]
+- [[Dorfbuch_Osterlund#Die Hallenhäuser]]

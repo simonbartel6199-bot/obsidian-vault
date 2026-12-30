@@ -259,7 +259,7 @@ Durchweg niedriger als an der Küste.
 
 ### Die Gäste
 
-**Kürzer als an der Küste**, im Schnitt sieben Tage. **Mehr Familien mit kleinen Kindern** wegen des flachen Wassers an der Badestelle. Und viele kommen aus **Reetum und Nesborg selbst** — für ein Wochenende, zehn Kilometer von zu Hause.
+**Kürzer als an der Küste**, im Schnitt sieben Tage. **Mehr Familien mit kleinen Kindern** wegen des flachen Wassers an der Badestelle. Und viele kommen aus **Reetum und Nesborg selbst** — für ein Wochenende, eine halbe Stunde von zu Hause.
 
 ---
 

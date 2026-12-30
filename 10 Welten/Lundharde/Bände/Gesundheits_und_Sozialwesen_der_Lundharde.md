@@ -68,7 +68,7 @@ dokumentart: kanon
 
 **Frederikskoog:** Zwei Hausarztpraxen — Dr. Astrid Cornelsen (52) und Dr. Jörg Petersen (58), unabhängig voneinander, in verschiedenen Vierteln.
 
-**Langby:** Dr. Doris Wilkens (55), Hausärztin. Für alles Weitere Reetum mit dem Klinikum, vier Kilometer.
+**Langby:** Dr. Doris Wilkens (55), Hausärztin. Für alles Weitere Reetum mit dem Klinikum, neun Kilometer.
 
 **Bakendorp:** Dr. Christiane Momsen (46), Ärztin. Einzige Praxis der Insel.
 
@@ -88,7 +88,7 @@ dokumentart: kanon
 
 **Bakendorp** hat eine Filiale der Ratsapotheke Reetum — eine eigenständige würde sich bei 700 Einwohnern nicht tragen, mit den Sommergästen aber schon.
 
-**Sandhörn, Langby und Holtum** haben keine eigene Apotheke — Sandhörn und Langby liegen nah genug an Reetum, Holtum nutzt die Osterlunder Apotheke mit.
+**Sandhörn, Langby und Holtum** haben keine eigene Apotheke — Sandhörn und Langby liegen nah genug an Reetum, Holtum nutzt die Ratsapotheke in Reetum.
 
 ---
 

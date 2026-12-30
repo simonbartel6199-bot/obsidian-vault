@@ -5,11 +5,11 @@ id: LU-P-00104
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00104"]
 alter: 35
-viertel: ["[[Osterlund]]"]
+viertel: []
 organisation: []
 rolle: "Stellvertreterin"
 ort: ["[[Osterlund]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Osterlund", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,17 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Stellvertreterin · Osterlund
+35 Jahre · Stellvertreterin
 
 ## Stichworte
-- Arbeitet in der Osterlunder Apotheke, also mitten im Ort — **sie ist meist die Erste im Gerätehaus.**
-- Janina Schnoor (35), Stellvertreterin
+- arbeitet in der Apotheke und ist meist die Erste im Gerätehaus
 
 ## Verbunden mit
-- [[Osterlund]]
+- 
 
 ## Fundstellen
-- [[Dorfbuch_Osterlund#Die Leute]]
 - [[Dorfbuch_Osterlund#Die Wehr]]
 - [[Buch_der_Kreiswehren#Führung]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

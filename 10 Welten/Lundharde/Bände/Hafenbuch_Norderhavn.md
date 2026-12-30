@@ -19,7 +19,7 @@ Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Norderhavn.svg|Gesamtkarte, Auss
 | **Menschen mit Wohnsitz** | 2.500 |
 | **Lage** | am Ausgang des Westersunds, auf einer flachen Landzunge; **Wasser im Norden und Osten**, Marschland im Süden und Westen |
 | **Gelände** | rund **1.390 × 1.760 m** |
-| **Entfernungen** | Reetum 5 km · Bakendorp 2,5 km (Fähre) · Sandhörn 3,0 km (Fähre und Bahnbrücke) · Frederikskoog 6,5 km |
+| **Entfernungen** | Reetum 12,5 km · Bakendorp 2,5 km (Fähre) · Sandhörn 3,0 km (Fähre und Bahnbrücke) · Frederikskoog 27,5 km |
 | **Anbindung** | Die **B 1** aus Reetum **endet am Fähranleger**. Die **Bahnstrecke läuft durch** und endet erst in **Sandhörn**, auf der anderen Seite des Sunds; ein **Hafengleis** zweigt ab und endet am Güterbahnhof |
 | **Entstanden** | als **Vorhafen**, weil der Westersund für die großen Schiffe zu flach wurde |
 | **Betrieb** | **Hafengesellschaft — 75 % privat, 25 % Stadt Reetum**; Gelände umzäunt und bewacht |
@@ -98,7 +98,7 @@ Die Fluktuation ist die höchste im Kreis: Ein Drittel der Gemeldeten wechselt i
 
 **Die Hafengesellschaft** gehört zu **75 Prozent privaten Anteilseignern** und zu **25 Prozent der Stadt Reetum**. Das erklärt einiges: Reetum sitzt im Aufsichtsrat, kann aber nichts allein entscheiden, und der Hafen zahlt keine Gewerbesteuer an eine Gemeinde, in der niemand wählt.
 
-**Es gibt keine eigene Feuerwehr und keine eigene Rettungswache.** Beides kommt aus **Reetum**, fünf Kilometer über die B 1 — für einen Hafen dieser Größe eine bemerkenswerte Lücke, die nur funktioniert, weil die Strecke frei und kurz ist.
+**Es gibt keine eigene Feuerwehr und keine eigene Rettungswache.** Beides kommt aus **Reetum**, zwölf Kilometer über die B 1 — für einen Hafen dieser Größe eine bemerkenswerte Lücke, die nur funktioniert, weil die Strecke frei ist.
 
 **Was der Hafen selbst stellt**, ist das **Löschboot LB 40** am Südbecken, betrieben von der Hafengesellschaft — wie in Hamburg, wo die Hafenbehörde über eine Tochtergesellschaft das Boot stellt. Die Besatzung sind Hafenmitarbeiter mit entsprechender Ausbildung, keine Feuerwehrleute.
 
@@ -145,7 +145,7 @@ Weniger als anderswo, weil die meisten nicht bleiben.
 
 ## VII · Beziehungen zum übrigen Kreis
 
-**Zu Reetum** ist die Bindung eng und einseitig. Die Stadt hält 25 Prozent der Hafengesellschaft, stellt Feuerwehr und Rettungsdienst, versorgt den Hafen mit Wasser und Strom aus den Anlagen vor dem Tor — und schickt jeden Notarzt fünf Kilometer weit. Umgekehrt bringt der Hafen Reetum Kreuzfahrtgäste, die mit Bussen in die Altstadt gefahren werden und dort in vier Stunden mehr Geld lassen als mancher Wochenendgast.
+**Zu Reetum** ist die Bindung eng und einseitig. Die Stadt hält 25 Prozent der Hafengesellschaft, stellt Feuerwehr und Rettungsdienst, versorgt den Hafen mit Wasser und Strom aus den Anlagen vor dem Tor — und schickt jeden Notarzt zwölf Kilometer weit. Umgekehrt bringt der Hafen Reetum Kreuzfahrtgäste, die mit Bussen in die Altstadt gefahren werden und dort in vier Stunden mehr Geld lassen als mancher Wochenendgast.
 
 **Zu Bakenoog** über die Fähre: Die Insel hängt daran, weil es keinen anderen Weg gibt.
 

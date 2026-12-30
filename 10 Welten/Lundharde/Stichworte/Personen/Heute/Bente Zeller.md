@@ -5,11 +5,11 @@ id: LU-P-00314
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00314"]
 alter: 54
-viertel: ["[[Osterlund]]"]
+viertel: []
 organisation: []
 rolle: "Pastorin"
 ort: ["[[Osterlund]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Osterlund", "Gemeindebuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,10 +18,10 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Pastorin · Osterlund
+54 Jahre · Pastorin
 
 ## Stichworte
-- Betreut Osterlund mit, ihr Hauptsitz ist woanders — **bei 180 Einwohnern trägt der Ort keine eigene Stelle.** Sie kommt jeden dritten Sonntag und zu allem, was sonst anfällt
+- hat ihren Hauptsitz außerhalb des Kreises und kommt zu allem, was zwischen den Sonntagen anfällt
 - ihr eigentlicher Hauptsitz liegt außerhalb des Kreises; bei 180 Einwohnern trägt Osterlund allein keine eigene Pfarrstelle, Holtum mit 500 Einwohnern hat gar kein eigenes Kirchengebäude
 - Sie kommt jeden dritten Sonntag nach Osterlund und übernimmt alles, was sonst anfällt — Taufen, Beerdigungen, Konfirmation für beide Orte zusammen
 
@@ -29,5 +29,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Osterlund]] · [[Holtum]] · [[Konfirmation]]
 
 ## Fundstellen
-- [[Dorfbuch_Osterlund#In der Kirche]]
+- [[Dorfbuch_Osterlund#Kirche]]
 - [[Gemeindebuch_der_Lundharde#12 · Osterlund und Holtum, gemeinsame Landpfarrstelle]]

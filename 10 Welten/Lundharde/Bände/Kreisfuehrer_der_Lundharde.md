@@ -23,7 +23,7 @@ Die Eingangstür zum ganzen Kanon. Keine Details, nur Orientierung — jede Info
 
 **Norderhavn** (2.500) — Der Große Hafen, **kein Gemeindeort**: Fähr-, Kreuzfahrt- und Umschlaghafen, wo die Menschen auf dem Betriebsgelände wohnen und niemand eine Gemeinde zum Wählen hat. → *Hafenbuch Norderhavn*
 
-**Langby** (2.200) — Reetums nächster Nachbar, 3,9 km entfernt, erste Erwähnung
+**Langby** (2.200) — Reetums nächster Nachbar, 9,3 km entfernt, erste Erwähnung
 1322. Schifferkirche, kaum eigene Infrastruktur nötig. → *Dorfbuch Langby*
 
 **Sandhörn** (1.800) — Kleinste Ortsfläche des Kreises mit 1,95 km², auf einer Halbinsel gegenüber Norderhavn, erste Erwähnung 1421. → *Dorfbuch Sandhörn*
@@ -65,7 +65,7 @@ Reetum und Nesborg sind der Knoten: Bahn verbindet beide mit Frederikskoog und L
 
 ## Die wichtigsten Zahlen
 
-45 Sitze im Kreistag · 150 Gebäude im Gebäudeführer · 185 Einsatzfahrzeuge und Boote · 44 Vereine · 767 km Straßennetz · 31 ÖPNV-Linien. → *Zahlenregister der Lundharde*
+45 Sitze im Kreistag · 150 Gebäude im Gebäudeführer · 185 Einsatzfahrzeuge und Boote · 44 Vereine · 772 km Straßennetz · 31 ÖPNV-Linien. → *Zahlenregister der Lundharde*
 
 ---
 

@@ -101,6 +101,7 @@ GAS[2][1] = np.vstack([GAS[2][1], [12430.0, bardau_y(12430)-46]])     # Stichweg
 LAND = A((16060, 20690), (13935, 19934), (11653, 19022))             # Landstraße Reetum – Westen (Landschaftskarte)
 t_ = (13790-11653)/(13935-11653); ANSCHL = A(13790, 19022+(19934-19022)*t_)
 ZUF = np.array([GAS[13][0][-1], ANSCHL])                              # Anschluss an die Landstraße (Landschaftskarte: Stich in den Ort)
+OST = A((14394, 20922), (14860, 21060))                               # K 216 zur B 1 und nach Reetum
 WEST = A((12229.7, 20815.5), (12120, 20790), (11223, 20161+0))        # Straße nach Westen
 BAHN = A((13749.2, 21113.4), (13942.4, 21242.2), (14328.9, 21467.7), (14586.6, 21596.5), (14900, 21668), (15300, 21650))
 EINW = 2200
@@ -277,7 +278,7 @@ zug([ric+riu*5, STEG[0]], "#eadfbf", 1.4, "K-45 Gartenweg zum Steg")
 # Straßen
 def strasse(p, br, fuell, komm, rand=P["kontur"], r=.8): zug(p, rand, br+2*r, "", ' stroke-linecap="round"'); STRF.append((p, br, fuell, komm))
 STRF = []
-strasse(LAND, 6.5, "#ffe9a8", "Landstraße Reetum – Westen 6,5 m"); strasse(WEST, 6, "#ffe9a8", "Landstraße nach Westen 6 m"); strasse(ZUF, 5.5, "#ffe9a8", "Zufahrt von der Landstraße 5,5 m")
+strasse(LAND, 6.5, "#ffe9a8", "Landstraße Reetum – Westen 6,5 m"); strasse(WEST, 6, "#ffe9a8", "Landstraße nach Westen 6 m"); strasse(ZUF, 5.5, "#ffe9a8", "Zufahrt von der Landstraße 5,5 m"); strasse(OST, 5.5, "#ffe9a8", "Straße nach Reetum, K 216, 5,5 m")
 for i in GAS:
     for ast, p in enumerate(GAS[i]):
         zug(p, "#a9bb7c", 6.4, "", ' stroke-linecap="round"'); STRF.append((p, 4, "#eadfbf", f"Gasse 4 m, {gname(i)} {'Nordast' if ast == 0 else 'Südast'}, Sand mit Grasrand"))
@@ -348,7 +349,7 @@ for e in HAEUSER:
     if e["art"] == "fachwerk" and "name" in e: c = e["mitte"]; n_ = nn if e["mitte"][1] < bei(LS, min(np.arange(0, lang(LS), 4.), key=lambda s: abs(bei(LS, s)[0][0]-c[0])))[0][1] else -nn; txt(c+n_*9+A(1.4, 0), e["name"], 4.2, wi(n_), fett=True, anker="start" if n_[1] < 0 else "end")
 for i in GAS: txt(GAS[i][0][-1]+A(-2, -14 if i != 13 else 8), f"{i}.", 24, fett=True, farbe=P["fachwerk"])
 txt(A(12700, bardau_y(12700)+5), "Bardau", 15, wi(A(840, -129)), "#cfe0ee", kursiv=True, halo=False); txt(A(14180, bardau_y(14180)+5), "Bardau", 15, 4, "#cfe0ee", kursiv=True, halo=False)
-txt(A(13960, 19925), "nach Reetum", 12, 19.6, kursiv=True); txt(A(12098, 20762), "nach Westen", 10, 35, kursiv=True); txt(A(14470, 21555), "nach Reetum", 11, 26, kursiv=True)
+txt(A(13960, 19925), "nach Reetum", 12, 19.6, kursiv=True); txt(A(14530, 20945), "K 216 nach Reetum", 11, 16.5, kursiv=True); txt(A(12098, 20762), "nach Westen", 10, 35, kursiv=True); txt(A(14470, 21555), "nach Reetum", 11, 26, kursiv=True)
 txt(A(12330, 19990), "Langby", 92, fett=True); txt(A(12330, 20040), "2.200 Einwohner · 2,78 km²", 22)
 # Leiste: Legende, Maßstab, Nordpfeil
 y0 = VB[1]+VB[3]; w(f'<rect x="{VB[0]}" y="{y0}" width="{VB[2]}" height="170" fill="{P["papier"]}" stroke="{P["kontur"]}" stroke-width="2"/>')

@@ -23,7 +23,7 @@ Der abgelegenste Ort des Kreises — und Standort des CBRN-Erkundungswagens
 - Rettungsdienst am Ort: Keiner
 
 ## Verbunden mit
-- [[Osterlund]] · [[Andreas Timmen]] · [[Bettina Renken]] · [[Marc Ehlers]] · [[Laura Kramp]] · [[Volker Meins]] · [[Wendel Harms]] · [[Hanne-Kathrin Sievers]] · [[Jan-Hauke Timmen]] · [[Sina Ewers]] · [[Kord Meins]] · [[Britta-Lene Hachmann]] · [[Onno Deters]]
+- [[Osterlund]] · [[Andreas Timmen]] · [[Bettina Renken]] · [[Marc Ehlers]] · [[Laura Kramp]] · [[Volker Meins]] · [[Wendel Harms]] · [[Hanne-Kathrin Sievers]] · [[Jan-Hauke Timmen]] · [[Sina Ewers]] · [[Kord Meins]] · [[Britta-Lene Hachmann]] · [[Onno Deters]] · [[Dorfplatz]]
 
 ## Fundstellen
 - [[Buch_der_Kreiswehren#06 · Osterlund — Kennung 8]]

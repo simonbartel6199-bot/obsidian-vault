@@ -26,11 +26,11 @@ Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Langby.svg|Gesamtkarte, Ausschni
 
 | Ort | Entfernung | Wofür |
 |---|---|---|
-| Reetum | 3,9 km | Arbeit, Schule ab Klasse fünf, Klinikum, Apotheke, Einkauf |
-| Norderhavn | 8,8 km | Supermarkt am Hafen, selten |
-| Bakendorp | 9,4 km | – |
-| Sandhörn | 11,2 km | gemeinsame Pastorin |
-| Nesborg | 17,8 km | Berufsschule |
+| Reetum | 9,3 km, 11 Minuten | Arbeit, Schule ab Klasse fünf, Klinikum, Apotheke, Einkauf |
+| Norderhavn | 9,2 km, 8 Minuten | Supermarkt am Hafen, selten |
+| Bakendorp | 9,2 km bis Norderhavn, dann Fähre | – |
+| Sandhörn | 11,8 km mit der Autofähre, 22 Minuten ohne Wartezeit | gemeinsame Pastorin |
+| Nesborg | 42,0 km, 38 Minuten | Berufsschule |
 
 ---
 
@@ -40,7 +40,7 @@ Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Langby.svg|Gesamtkarte, Ausschni
 
 Langby lebte von der Flussschifffahrt, als die Bardau noch der Weg ins Hinterland war. Die Schiffer fuhren von hier zum Lundsee und weiter hinaus. 1322 wird der Ort zum ersten Mal genannt, als Kapellensiedlung mit einer Fähre nach Reetum. Im selben Jahrhundert entsteht die Schifferkirche (K-07).
 
-**Was das bedeutet:** Ein Dorf vier Kilometer landeinwärts hat eine Schifferkirche, und in ihr hängen Votivschiffe. Sie ist das, was von der Flussschifffahrt übrig ist.
+**Was das bedeutet:** Ein Dorf landeinwärts hat eine Schifferkirche, und in ihr hängen Votivschiffe. Sie ist das, was von der Flussschifffahrt übrig ist.
 
 ### Das Außendorf
 
@@ -241,7 +241,7 @@ Metje Frahm betreut beide Kirchengemeinden.
 
 ### Zu Norderhavn
 
-Wenig. Zum Einkaufen ist Reetum näher.
+Wenig. Zum Einkaufen fährt man nach Reetum.
 
 ### Zum Kreis
 

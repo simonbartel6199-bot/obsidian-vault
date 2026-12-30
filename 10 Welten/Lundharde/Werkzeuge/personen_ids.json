@@ -1,6 +1,6 @@
 {
  "kuerzel": "LU",
- "naechste": 1036,
+ "naechste": 1037,
  "weltjahr": 2026,
  "personen": [
   {
@@ -1053,7 +1053,7 @@
    "geburtsjahr": 1992,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Gerätewartin; Gerätewartin — ausführlich in Kapitel IV"
+   "rolle": "Gerätewartin"
   },
   {
    "id": "LU-P-00106",
@@ -1063,7 +1063,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Landwirt"
+   "rolle": "Landwirt; Landwirt — hält Angler Rotvieh und berät den Kreis bei Einsätzen in de"
   },
   {
    "id": "LU-P-00107",
@@ -1073,7 +1073,7 @@
    "geburtsjahr": 1988,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Apotheke"
+   "rolle": "Mitarbeiterin der Apotheke; Apotheke"
   },
   {
    "id": "LU-P-00108",
@@ -1093,7 +1093,7 @@
    "geburtsjahr": 1995,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hofnachfolgerin"
+   "rolle": "Hofnachfolgerin; Hofnachfolgerin — hält Bunte Bentheimer und übernimmt von ihren Eltern"
   },
   {
    "id": "LU-P-00110",
@@ -1103,7 +1103,7 @@
    "geburtsjahr": 1971,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schmied. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman"
+   "rolle": "Schmied. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman; Schmied — beschlägt Pf"
   },
   {
    "id": "LU-P-00111",
@@ -1113,7 +1113,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hof im Ring"
+   "rolle": "Hof im Ring; Landwirt — hält Milchvieh"
   },
   {
    "id": "LU-P-00112",
@@ -1123,7 +1123,7 @@
    "geburtsjahr": 1990,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Käserei"
+   "rolle": "Käserei; Käserin — verkauft ab Hof"
   },
   {
    "id": "LU-P-00113",
@@ -1133,7 +1133,7 @@
    "geburtsjahr": 2002,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Neffe von Andreas Timmen"
+   "rolle": "Neffe von Andreas Timmen; Neffe — hilft auf dem Hof mit"
   },
   {
    "id": "LU-P-00114",
@@ -1153,7 +1153,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bruder von Volker Meins"
+   "rolle": "Bruder von Volker Meins; Schmied — ist der jüngere der beiden"
   },
   {
    "id": "LU-P-00116",
@@ -1163,7 +1163,7 @@
    "geburtsjahr": 1993,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hofnachfolgerin"
+   "rolle": "Hofnachfolgerin; Hofnachfolgerin — hält Bienenvölker"
   },
   {
    "id": "LU-P-00117",
@@ -2183,7 +2183,7 @@
    "geburtsjahr": 1971,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fleisch und Wurst"
+   "rolle": "Lehrkraft in Teilzeit"
   },
   {
    "id": "LU-P-00219",
@@ -3144,7 +3144,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Eilert Kolbe.md",
    "geburtsjahr": 1978,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Landwirt — hält Angler Rotvieh und Bunte Bentheimer"
   },
   {
    "id": "LU-P-00316",
@@ -3154,7 +3155,7 @@
    "geburtsjahr": 1947,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "bereits als Älteste des Ortes etabliert — übernimmt hier zusätzlich de"
+   "rolle": "Älteste des Orts; bereits als Älteste des Ortes etabliert — übernimmt hier zusätzlich de"
   },
   {
    "id": "LU-P-00317",
@@ -5592,7 +5593,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Osterlund"
+   "rolle": "Imkerin; Osterlund"
   },
   {
    "id": "LU-P-00568",
@@ -7100,7 +7101,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Maschinist"
+   "rolle": "Maschinist; Landwirt — fährt beim THW den MzKW"
   },
   {
    "id": "LU-P-00727",
@@ -7300,7 +7301,7 @@
    "geburtsjahr": 1987,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Maschinist"
+   "rolle": "Landmaschinenmechaniker; Maschinist"
   },
   {
    "id": "LU-P-00747",
@@ -10138,6 +10139,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Waldarbeiter im Ruhestand"
+  },
+  {
+   "id": "LU-P-01036",
+   "seit": "2026-12-30",
+   "name": "Ilona Naumann",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Ilona Naumann.md",
+   "geburtsjahr": 1973,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Mitarbeiterin der Apotheke"
   }
  ],
  "stand": "2026-12-30"

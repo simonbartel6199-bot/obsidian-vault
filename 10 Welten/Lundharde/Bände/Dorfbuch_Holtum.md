@@ -94,14 +94,14 @@ Kinder werden gefahren, Post wird gebracht, **und wer keinen Wagen hat, ist auf 
 
 | Ziel | Entfernung | Wofür |
 |---|---|---|
-| **Frederikskoog** | **14,5 km** — der nächste Ort | Supermarkt, Bäcker, Ärzte, Apotheke |
-| **Reetum** | 17,9 km | Klinikum, weiterführende Schule |
+| **Reetum** | **26,2 km, 30 Minuten** — der nächste Ort | Einkauf, Ärzte, Apotheke, Klinikum, weiterführende Schule |
+| **Frederikskoog** | 38,0 km, 37 Minuten | seltener, für Besuche |
 
 **Die Kinder** fahren mit dem Bus nach Reetum zur Gesamtschule.
 
 ### Die Verwaltung
 
-**Holtum bildet mit Osterlund eine gemeinsame Verwaltung** — obwohl die beiden **27,8 Kilometer auseinanderliegen**, quer durch den Kreis.
+**Holtum bildet mit Osterlund eine gemeinsame Verwaltung** — obwohl die beiden **57,9 Kilometer auseinanderliegen**, quer durch den Kreis.
 
 **Der Grund ist die Größe:** 500 und 180 Einwohner tragen jeweils keine eigene. Beide sind **Restflächen im Bergland**, die erst 1937 eigenständige Gemeinden wurden.
 
@@ -197,7 +197,7 @@ Im Ort gibt es keinen.
 
 ### Pendler
 
-Nach Frederikskoog und Reetum, **aber weniger als anderswo**: 14,5 und 17,9 Kilometer über Sandweg und Landstraße schrecken ab.
+Nach Reetum, **aber weniger als anderswo**: 26 Kilometer über Sandweg und Landstraße schrecken ab.
 
 ---
 
@@ -229,15 +229,15 @@ Nach Frederikskoog und Reetum, **aber weniger als anderswo**: 14,5 und 17,9 Kilo
 
 ## VII · Beziehungen zum Kreis
 
-### Frederikskoog — 14,5 km
+### Reetum — 26,2 km
 
-**Einkauf, Ärzte, Apotheke.** Der nächste Ort — **aber immer noch eine Fahrt.**
+**Einkauf, Ärzte, Apotheke, Klinikum, Schule ab Klasse fünf**, der Bus morgens. Der nächste Ort — **aber immer noch eine Fahrt.**
 
-### Reetum — 17,9 km
+### Frederikskoog — 38,0 km
 
-**Klinikum, Schule ab Klasse fünf**, der Bus morgens.
+Seltener, für Besuche.
 
-### Osterlund — 27,8 km
+### Osterlund — 57,9 km
 
 Über die **gemeinsame Verwaltung**, quer durch den Kreis. Außer dem Amt verbindet die beiden fast nichts — **die einzige Ausnahme ist die Fackelwanderung am letzten Märzsamstag**, für die beide Wehren auf halbem Weg in den Großen Buchenwald fahren.
 

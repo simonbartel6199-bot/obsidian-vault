@@ -24,3 +24,4 @@ Standort: Mitte des Dorfplatzes
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-12 · Dorflinde Osterlund · C]]
+- [[Dorfbuch_Osterlund#Der Dorfplatz]]

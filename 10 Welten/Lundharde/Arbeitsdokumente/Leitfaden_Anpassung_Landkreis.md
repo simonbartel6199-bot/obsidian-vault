@@ -208,7 +208,7 @@ Das betrifft:
 
 | Ort | Warum so |
 |---|---|
-| **Langby** hat den V-LKW, **Sandhörn** nicht | Langby liegt 3,9 km von Reetum — die Rollcontainer ergänzen dort die Stadt; Sandhörn liegt abseits und hätte kein Trägerfahrzeug |
+| **Langby** hat den V-LKW, **Sandhörn** nicht | Langby liegt 9,3 km von Reetum — die Rollcontainer ergänzen dort die Stadt; Sandhörn liegt abseits und hätte kein Trägerfahrzeug |
 | **Frederikskoog** hält AB Waldbrand, Schlauch und Boot | die einzigen im Kreis, für Wald und Wasser überall |
 | **Bakendorp** fährt das älteste Fahrzeug | Ersatz bedeutet eine Fährfahrt |
 | **Norderhavn** betreibt das LB 40 selbst | der Hafen stellt es, nicht die Wehr |
