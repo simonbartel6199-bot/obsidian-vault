@@ -6,6 +6,27 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `0011246f` Firbrook II: Terminkalender Levi Keogh bestätigt, Fiora Lozano mit Trainings und Qualifyings, Reisen in werwo.py
+
+**Fahrzeuge, Teams und Feste** (16)
+
+- Datenbesprechung: Regel Dienstag 10 Uhr → Dienstag 10 Uhr, außer während der WEC-Reisen
+- **neu:** Drittes Freies Training der WEC am Ring (termin) – Ort Glenhaven Ring; Regel Freitag, 23. Juli 2027, 10 bis 11 Uhr
+- **neu:** Erstes Freies Training der WEC am Ring (termin) – Ort Glenhaven Ring; Regel Donnerstag, 22. Juli 2027, 11 bis 12:30 Uhr
+- **neu:** Erstes Freies Training zum 1. Lauf der Firestone GT Series (termin) – Ort Glenhaven Ring; Regel Donnerstag, 17. Juni 2027, 10 bis 11 Uhr
+- **neu:** Erstes Freies Training zum 3. Lauf der Firestone GT Series (termin) – Ort Glenhaven Ring; Regel Donnerstag, 19. August 2027, 10 bis 11 Uhr
+- Essen bei den Großeltern: Regel Sonntag 12 bis 15 Uhr → Sonntag sowie an Weihnachten, 12 bis 15 Uhr
+- **neu:** Gottesdienst an Heiligabend (termin) – Ort Blockkirche in Glenhaven (DK-02); Regel 24. Dezember, 16 Uhr
+- **neu:** Hyperpole der Hypercars am Ring (termin) – Ort Glenhaven Ring; Regel Freitag, 23. Juli 2027, 16:05 bis 16:15 Uhr
+- **neu:** Qualifying der Hypercars am Ring (termin) – Ort Glenhaven Ring; Regel Freitag, 23. Juli 2027, 15:20 bis 15:32 Uhr
+- **neu:** Qualifying zum 1. Lauf der Firestone GT Series (termin) – Ort Glenhaven Ring; Regel Freitag, 18. Juni 2027, 17 bis 17:30 Uhr
+- **neu:** Qualifying zum 3. Lauf der Firestone GT Series (termin) – Ort Glenhaven Ring; Regel Freitag, 20. August 2027, 12 bis 12:30 Uhr
+- **neu:** Rennen der WEC am Ring, 8 Stunden (termin) – Ort Glenhaven Ring; Regel Samstag, 24. Juli 2027, 16 bis 24 Uhr
+- **neu:** Warm-up der WEC am Ring (termin) – Ort Glenhaven Ring; Regel Samstag, 24. Juli 2027, 11 bis 11:15 Uhr
+- **neu:** Zweites Freies Training der WEC am Ring (termin) – Ort Glenhaven Ring; Regel Donnerstag, 22. Juli 2027, 16 bis 17:30 Uhr
+- **neu:** Zweites Freies Training zum 1. Lauf der Firestone GT Series (termin) – Ort Glenhaven Ring; Regel Donnerstag, 17. Juni 2027, 16:45 bis 17:45 Uhr
+- **neu:** Zweites Freies Training zum 3. Lauf der Firestone GT Series (termin) – Ort Glenhaven Ring; Regel Donnerstag, 19. August 2027, 15 bis 16 Uhr
+
 ## 2026-12-30 · `e4da4978` Firbrook II: Terminkalender Seraphina Hudson bestätigt, Gottesdienste an kirchlichen Feiertagen, langer Tisch kein fester Termin mehr
 
 **Fahrzeuge, Teams und Feste** (15)

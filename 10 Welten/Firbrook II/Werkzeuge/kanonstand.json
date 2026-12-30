@@ -29638,7 +29638,7 @@
 "art": "termin",
 "f": {
 "ort": "Candlewick, am Hang",
-"regel": "Sonntag 12 bis 15 Uhr"
+"regel": "Sonntag sowie an Weihnachten, 12 bis 15 Uhr"
 },
 "name": "Essen bei den Großeltern"
 },
@@ -29662,7 +29662,7 @@
 "art": "termin",
 "f": {
 "ort": "Halle Am Sägewerk 13",
-"regel": "Dienstag 10 Uhr"
+"regel": "Dienstag 10 Uhr, außer während der WEC-Reisen"
 },
 "name": "Datenbesprechung"
 },
@@ -29985,6 +29985,118 @@
 "regel": "24. Dezember, 16 Uhr"
 },
 "name": "Christvesper"
+},
+"F2-T-00441": {
+"art": "termin",
+"f": {
+"ort": "Blockkirche in Glenhaven (DK-02)",
+"regel": "24. Dezember, 16 Uhr"
+},
+"name": "Gottesdienst an Heiligabend"
+},
+"F2-T-00442": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Donnerstag, 22. Juli 2027, 11 bis 12:30 Uhr"
+},
+"name": "Erstes Freies Training der WEC am Ring"
+},
+"F2-T-00443": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Donnerstag, 22. Juli 2027, 16 bis 17:30 Uhr"
+},
+"name": "Zweites Freies Training der WEC am Ring"
+},
+"F2-T-00444": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Freitag, 23. Juli 2027, 10 bis 11 Uhr"
+},
+"name": "Drittes Freies Training der WEC am Ring"
+},
+"F2-T-00445": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Freitag, 23. Juli 2027, 15:20 bis 15:32 Uhr"
+},
+"name": "Qualifying der Hypercars am Ring"
+},
+"F2-T-00446": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Freitag, 23. Juli 2027, 16:05 bis 16:15 Uhr"
+},
+"name": "Hyperpole der Hypercars am Ring"
+},
+"F2-T-00447": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Samstag, 24. Juli 2027, 11 bis 11:15 Uhr"
+},
+"name": "Warm-up der WEC am Ring"
+},
+"F2-T-00448": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Samstag, 24. Juli 2027, 16 bis 24 Uhr"
+},
+"name": "Rennen der WEC am Ring, 8 Stunden"
+},
+"F2-T-00449": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Donnerstag, 17. Juni 2027, 10 bis 11 Uhr"
+},
+"name": "Erstes Freies Training zum 1. Lauf der Firestone GT Series"
+},
+"F2-T-00450": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Donnerstag, 17. Juni 2027, 16:45 bis 17:45 Uhr"
+},
+"name": "Zweites Freies Training zum 1. Lauf der Firestone GT Series"
+},
+"F2-T-00451": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Freitag, 18. Juni 2027, 17 bis 17:30 Uhr"
+},
+"name": "Qualifying zum 1. Lauf der Firestone GT Series"
+},
+"F2-T-00452": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Donnerstag, 19. August 2027, 10 bis 11 Uhr"
+},
+"name": "Erstes Freies Training zum 3. Lauf der Firestone GT Series"
+},
+"F2-T-00453": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Donnerstag, 19. August 2027, 15 bis 16 Uhr"
+},
+"name": "Zweites Freies Training zum 3. Lauf der Firestone GT Series"
+},
+"F2-T-00454": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Freitag, 20. August 2027, 12 bis 12:30 Uhr"
+},
+"name": "Qualifying zum 3. Lauf der Firestone GT Series"
 },
 "F2-TM-00001": {
 "art": "team",

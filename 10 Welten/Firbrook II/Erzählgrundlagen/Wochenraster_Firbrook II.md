@@ -37,7 +37,7 @@ dokumentart: arbeit
 | **Simon** |  |  |  |  |  | zu Hause |
 | **Josefine** |  |  |  |  |  | zu Hause |
 | **Seraphina** |  |  |  |  |  | zu Hause |
-| **Levi** |  | Messe (10:00–12:00) | Essen bei den Großeltern (12:00–15:00) | … |  | zu Hause |
+| **Levi** |  | Messe (10:00–12:00) |  |  |  | zu Hause |
 | **Fiora** |  |  |  |  |  | zu Hause |
 | **Élianne** |  |  |  |  |  | zu Hause |
 
