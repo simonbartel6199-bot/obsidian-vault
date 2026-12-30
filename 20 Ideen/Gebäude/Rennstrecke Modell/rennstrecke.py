@@ -25,8 +25,27 @@ APRON = 5.0
 MAUER_HOEHE, MAUER_DICKE = 1.1, 0.6
 BOX_BREITE = 15.0              # Boxengasse mit Standplätzen
 BOX_ABSTAND = 32.0             # Mittellinie Oval bis Mittellinie Boxengasse
-BOX_PLAETZE, BOX_PLATZ_LAENGE = 43, 9.0
+BOX_PLAETZE, BOX_PLATZ = 43, 9.0   # Länge eines Platzes, an der Boxenmauer gemessen
 BOX_EIN, BOX_VON, BOX_BIS, BOX_AUS = -430.0, -285.0, 140.0, 240.0  # Meter ab Start/Ziel
+STAND_TIEFE = 5.2              # Standplatz aus Beton an der Boxenmauer
+BOXENMAUER_HOEHE, BOXENMAUER_DICKE = 0.9, 0.5   # auf der Infield-Seite
+CREW_STREIFEN = 8.0            # Beton hinter der Mauer
+HOF_WEST, HOF_OST, HOF_NORD = -215.0, 155.0, -62.0   # befestigter Hof hinter den Boxen
+# Bauten: Name, Mitte x, Mitte y, Länge Ost-West, Breite Nord-Süd, Höhe der Wand
+BAUTEN = [
+    ("Garage A", -128, -160, 85.0, 24.4, 5.0),
+    ("Garage B", -128, -117, 85.0, 24.4, 5.0),
+    ("Technische Abnahme", -52, -118, 18, 30, 6.0),
+    ("Victory Lane", 0, -168, 26, 18, 0.0),
+    ("Medienzentrum", 58, -164, 35, 20, 7.5),
+    ("Reifenservice", 48, -118, 17, 11, 4.5),
+    ("Tankstelle", 12, -118, 20, 12, 5.0),
+    ("Infield Care Center", 112, -158, 26, 15, 4.5),
+    ("Hubschrauberlandeplatz", 122, -108, 26, 26, 0.0),
+    ("Anzeigeturm", 28, -190, 3.2, 3.2, 32.0),
+]
+GARAGEN_TORE = 20              # je Längsseite, also 40 Plätze je Halle
+TRUCKS = 40                    # Stellplätze der Transporter nördlich der Garagen
 INFIELD_BREITE = 12.0
 INFIELD_AB = 262.0             # hier verlässt der Kurs die Zielgerade
 INFIELD_ZURUECK_X = -190.0     # ab hier bleibt er auf dem Oval (nach der Schikane)
@@ -43,6 +62,8 @@ INFIELD = [
 ]
 # ----------------------------------------------------------------------
 B2 = OVAL_BREITE / 2
+# Platzlänge auf die Mittellinie des Ovals umgerechnet, weil die Mauer im Bogen innen liegt
+PLATZ_S = BOX_PLATZ * BOGENRADIUS_ZIEL / (BOGENRADIUS_ZIEL - BOX_ABSTAND - BOX_BREITE / 2)
 SCHRITT = 2.0
 
 
@@ -207,6 +228,128 @@ def box_b(s):
     return APRON + (BOX_BREITE - APRON) * t
 
 
+def sammle(name, farbe, p, d):
+    """Hängt Flächen an ein vorhandenes Teil gleichen Namens und gleicher Farbe."""
+    for n, f, q, e in TEILE:
+        if n == name and f == farbe:
+            o = len(q); q += p; e += [tuple(i + o for i in x) for x in d]; return
+    TEILE.append((name, farbe, list(p), list(d)))
+
+
+def quader(name, farbe, x0, x1, y0, y1, z0, z1):
+    p = [(x, y, z) for z in (z0, z1) for x, y in ((x0, y0), (x1, y0), (x1, y1), (x0, y1))]
+    d = [(4, 5, 6), (4, 6, 7), (0, 2, 1), (0, 3, 2)]
+    for i in range(4):
+        k = (i + 1) % 4; d += [(i, k, k + 4), (i, k + 4, i + 4)]
+    sammle(name, farbe, p, d)
+
+
+def dach(name, farbe, x0, x1, y0, y1, z, first):
+    """Flaches Satteldach, First in Ost-West-Richtung."""
+    m = (y0 + y1) / 2
+    p = [(x0, y0, z), (x1, y0, z), (x1, y1, z), (x0, y1, z), (x0, m, z + first), (x1, m, z + first)]
+    sammle(name, farbe, p, [(0, 1, 5), (0, 5, 4), (2, 3, 4), (2, 4, 5), (0, 4, 3), (1, 2, 5), (0, 2, 1), (0, 3, 2)])
+
+
+WEISS, ROT, DUNKEL, GLAS = (.93, .93, .91), (.78, .20, .17), (.13, .14, .16), (.35, .50, .60)
+BETON, HOF, BLECH, GELB = (.74, .73, .70), (.47, .48, .50), (.70, .73, .76), (1, .74, .15)
+
+
+def mauer_d(): return BOX_ABSTAND + BOX_BREITE / 2
+
+
+def hof_s():
+    """Stationen, an denen die Hinterkante des Crew-Streifens zwischen HOF_WEST und HOF_OST liegt."""
+    d = mauer_d() + BOXENMAUER_DICKE + CREW_STREIFEN
+    return [s for s in linie(-320, 260) if HOF_WEST <= quer(s, d)[0] <= HOF_OST]
+
+
+def boxenanlage():
+    s0 = box_start(); s1 = s0 + BOX_PLAETZE * PLATZ_S; W = linie(s0, s1)
+    d1 = mauer_d(); d0 = d1 - STAND_TIEFE; d2 = d1 + BOXENMAUER_DICKE; d3 = d2 + CREW_STREIFEN
+    band("Standplaetze", BETON, [quer(s, d1, .06) for s in W], [quer(s, d0, .06) for s in W])
+    for i in range(BOX_PLAETZE + 1):
+        s = s0 + i * PLATZ_S
+        band("Standplatzlinie", (1, 1, 1), [quer(s, d1, .1), quer(s + .2, d1, .1)], [quer(s, d0, .1), quer(s + .2, d0, .1)])
+    band("Standplatzlinie", (1, 1, 1), [quer(s, d0 + .1, .1) for s in W], [quer(s, d0 - .1, .1) for s in W])
+    for s in (BOX_VON, BOX_BIS):       # Beginn und Ende der Geschwindigkeitszone
+        band("Tempolinie", GELB, [quer(s, d1, .1), quer(s + .6, d1, .1)], [quer(s, d1 - BOX_BREITE, .1), quer(s + .6, d1 - BOX_BREITE, .1)])
+    h = BOXENMAUER_HOEHE
+    for a, b in (((d1, 0), (d1, h)), ((d1, h), (d2, h)), ((d2, h), (d2, 0))):
+        band("Boxenmauer", WEISS, [quer(s, *a) for s in W], [quer(s, *b) for s in W])
+    band("Crew-Streifen", BETON, [quer(s, d3, .05) for s in W], [quer(s, d2, .05) for s in W])
+    H = hof_s()
+    band("Hof", HOF, [(quer(s, d3)[0], HOF_NORD, 0) for s in H], [quer(s, d3, 0) for s in H])
+    # Kommandostände hinter der Mauer, einer je Standplatz
+    for i in range(BOX_PLAETZE):
+        x, y, w = oval(s0 + (i + .5) * PLATZ_S)
+        for farbe, z0, z1, b in ((ROT if i % 2 else (.16, .27, .47), .05, 1.9, 2.0), (WEISS, 3.7, 3.85, 2.6)):
+            e = [(x + u * math.cos(w) - v * math.sin(w), y + u * math.sin(w) + v * math.cos(w)) for u, v in
+                 ((-b, d2 + 1.2), (b, d2 + 1.2), (b, d2 + 3.6), (-b, d2 + 3.6))]
+            q = [(*c, z) for z in (z0, z1) for c in e]
+            f = [(4, 5, 6), (4, 6, 7)] + [k for j in range(4) for k in ((j, (j + 1) % 4, (j + 1) % 4 + 4), (j, (j + 1) % 4 + 4, j + 4))]
+            sammle("Kommandostaende", farbe, q, f)
+        a, b = [(x + u * math.cos(w) - (d2 + 2.4) * math.sin(w), y + u * math.sin(w) + (d2 + 2.4) * math.cos(w)) for u in (-1.8, 1.8)]
+        for px, py in (a, b): quader("Kommandostaende", DUNKEL, px - .06, px + .06, py - .06, py + .06, 1.9, 3.7)
+    for name, cx, cy, l, b, hoch in BAUTEN:
+        x0, x1, y0, y1 = cx - l / 2, cx + l / 2, cy - b / 2, cy + b / 2
+        if name.startswith("Garage"):
+            quader(name, WEISS, x0, x1, y0, y1, 0, hoch)
+            quader(name + " Band", ROT, x0 - .1, x1 + .1, y0 - .1, y1 + .1, hoch - .9, hoch - .2)
+            dach(name + " Dach", BLECH, x0 - 1.5, x1 + 1.5, y0 - 1.5, y1 + 1.5, hoch, 1.6)
+            w = l / GARAGEN_TORE
+            for i in range(GARAGEN_TORE):
+                a = x0 + (i + .5) * w - 1.75
+                quader(name + " Tore", DUNKEL, a, a + 3.5, y0 - .06, y1 + .06, .02, 3.4)
+        elif name == "Victory Lane":
+            for i in range(13):
+                for k in range(9):
+                    quader(name, WEISS if (i + k) % 2 else DUNKEL, x0 + 2 * i, x0 + 2 * i + 2, y0 + 2 * k, y0 + 2 * k + 2, 0, .12)
+            quader(name + " Buehne", ROT, x0 + 5, x1 - 5, y1 - 5, y1 - .6, .12, 1.1)
+            quader(name + " Rueckwand", WEISS, x0 + 3, x1 - 3, y1 - .6, y1, .12, 6.5)
+            quader(name + " Rueckwand", ROT, x0 + 3, x1 - 3, y1 - .75, y1 + .05, 5.0, 6.6)
+        elif name == "Tankstelle":
+            for px in (x0 + 2, cx, x1 - 2):
+                for py in (y0 + 2.5, y1 - 2.5):
+                    quader(name, BLECH, px - .2, px + .2, py - .2, py + .2, 0, hoch)
+                quader(name, ROT, px - .5, px + .5, cy - 1.5, cy + 1.5, 0, 1.8)
+            quader(name, WEISS, x0, x1, y0, y1, hoch, hoch + .7)
+        elif name == "Hubschrauberlandeplatz":
+            quader(name, BETON, x0, x1, y0, y1, 0, .08)
+            for a in ((cx - 4, cx - 2.8, cy - 5, cy + 5), (cx + 2.8, cx + 4, cy - 5, cy + 5), (cx - 2.8, cx + 2.8, cy - .6, cy + .6)):
+                quader(name, ROT, *a, .08, .12)
+        elif name == "Anzeigeturm":
+            quader(name, DUNKEL, x0, x1, y0, y1, 0, hoch)
+            quader(name, ROT, x0 - .3, x1 + .3, y0 - .3, y1 + .3, hoch, hoch + 1.6)
+            for i in range(20):
+                z = 5 + i * 1.32
+                quader(name, GELB, x0 + .5, x1 - .5, y0 - .06, y1 + .06, z, z + .75)
+                quader(name, GELB, x0 - .06, x1 + .06, y0 + .5, y1 - .5, z, z + .75)
+        else:
+            quader(name, WEISS, x0, x1, y0, y1, 0, hoch)
+            quader(name + " Dach", BLECH, x0 - .8, x1 + .8, y0 - .8, y1 + .8, hoch, hoch + .5)
+            if name == "Medienzentrum":
+                for z in (.9, 4.4): quader(name + " Glas", GLAS, x0 + 1, x1 - 1, y0 - .06, y1 + .06, z, z + 2.2)
+            elif name == "Technische Abnahme":
+                for a in (x0 + 2, cx + 1.5): quader(name + " Tore", DUNKEL, a, a + 5.5, y0 - .06, y1 + .06, .02, 4.3)
+            elif name == "Reifenservice":
+                for i in range(3): quader(name + " Tore", DUNKEL, x0 + 1 + 5.2 * i, x0 + 5.4 + 5.2 * i, y0 - .06, y0, .02, 3.3)
+            else:
+                quader(name + " Glas", GLAS, x0 + 1, x1 - 1, y0 - .06, y1 + .06, 1, 2.6)
+                quader(name + " Kreuz", ROT, cx - .4, cx + .4, y0 - .2, y0, 2.75, 4.35); quader(name + " Kreuz", ROT, cx - .8, cx + .8, y0 - .2, y0, 3.15, 3.95)
+    # Transporter in einer Reihe nördlich der Garagen
+    for i in range(TRUCKS):
+        x = -210 + i * 4.4
+        quader("Transporter", WEISS if i % 3 else (.16, .27, .47), x, x + 2.6, -90, -74, .9, 4.1)
+        quader("Transporter", ROT if i % 2 else DUNKEL, x + .1, x + 2.5, -73.4, -69, .5, 3.4)
+    # Stand des Starters über der Außenmauer an Start/Ziel
+    y = quer(0, -innen(0))[1]; z = aussen_hoehe(0)
+    quader("Starterstand", BLECH, -.3, .3, y - 1.6, y - .8, -.3, z + 4)
+    quader("Starterstand", ROT, -2, 2, y - 1.8, y + .8, z + 4, z + 4.2)
+    for a in ((-2, 2, y + .7, y + .8), (-2, 2, y - 1.8, y - 1.7), (-2, -1.9, y - 1.8, y + .8), (1.9, 2, y - 1.8, y + .8)):
+        quader("Starterstand", WEISS, *a, z + 4.2, z + 5.3)
+
+
 def baue():
     S = linie(0, OVAL_LAENGE)
     aus = lambda s: -innen(s)
@@ -225,16 +368,7 @@ def baue():
     # Boxengasse
     P = linie(BOX_EIN, BOX_AUS)
     band("Boxengasse", (.55, .56, .58), [quer(s, box_d(s) + box_b(s) / 2, .03) for s in P], [quer(s, box_d(s) - box_b(s) / 2, .03) for s in P])
-    W = linie(BOX_VON, BOX_BIS)
-    wd = BOX_ABSTAND - BOX_BREITE / 2 - .5
-    w0, w1 = [quer(s, wd, -.3) for s in W], [quer(s, wd, 1.0) for s in W]
-    w2, w3 = [quer(s, wd - .4, 1.0) for s in W], [quer(s, wd - .4, -.3) for s in W]
-    for a, b in ((w0, w1), (w1, w2), (w2, w3)): band("Boxenmauer", (.93, .93, .91), a, b)
-    ps = box_start()
-    d1 = BOX_ABSTAND + BOX_BREITE / 2; d0 = d1 - 4.5
-    for i in range(BOX_PLAETZE + 1):
-        s = ps + i * BOX_PLATZ_LAENGE
-        band("Standplatzlinie", (1, .82, .1), [quer(s, d1, .08), quer(s + .2, d1, .08)], [quer(s, d0, .08), quer(s + .2, d0, .08)])
+    boxenanlage()
     # Infield
     li, re = raender(INF, INFIELD_BREITE)
     h = lambda q, u: (q[0], q[1], hoehe(*q) + u)
@@ -253,7 +387,7 @@ def baue():
 
 
 def box_start():
-    return (BOX_VON + BOX_BIS - BOX_PLAETZE * BOX_PLATZ_LAENGE) / 2
+    return (BOX_VON + BOX_BIS - BOX_PLAETZE * PLATZ_S) / 2
 
 
 def raender(p, breite):
@@ -304,6 +438,7 @@ def svg():
          f'<polygon points="{f(ring(innen))}" fill="#9a9da3"/>',
          f'<polygon points="{f(ring(lambda s: innen(s) + APRON))}" fill="#cfe0bf"/>',
          f'<polygon points="{f(box)}" fill="#b9bcc2" stroke="#777" stroke-width=".6"/>',
+         *bauten_svg(f),
          f'<polyline points="{f(INF)}" fill="none" stroke="#fff" stroke-width="{INFIELD_BREITE + 1.6}"/>',
          f'<polyline points="{f(INF)}" fill="none" stroke="#c8372d" stroke-width="{INFIELD_BREITE}"/>']
     a, b = quer(0, innen(0) + APRON), quer(0, -innen(0) - 8)
@@ -316,7 +451,7 @@ def svg():
         x, y, _ = quer(s, -34); text(x, y - 6, f"T{n}", 20, fett=b)
     text(0, quer(0, -30)[1] - 8, "Start/Ziel, Fahrtrichtung →", 15, fett=b)
     text(0, YG + 22, "← Gegengerade", 15, fett=b)
-    x, y, _ = quer(-75, BOX_ABSTAND + 22); text(x, y, f"Boxengasse, {BOX_PLAETZE} Plätze", 14)
+    text(62, HOF_NORD - 22, "Boxenanlage", 15)
     for k in KURVEN:
         (sx, sy), (mx, my) = k["scheitel"], k["mitte"]
         r = math.dist((sx, sy), (mx, my)); q = 21 / r
@@ -327,6 +462,48 @@ def svg():
         text(x, y - 5, str(k["nr"]), 15, "#a3231a", b)
     text(0, -332, "Rot: Infield-Kurs mit Kurvennummern. Norden ist oben.", 14)
     o.append('<path d="M-540 330v8h100v-8" fill="none" stroke="#1d2126" stroke-width="2"/>'); text(-490, -326, "100 m", 14)
+    return "\n".join(o + ["</svg>\n"])
+
+
+def bauten_svg(f):
+    s0 = box_start(); W = linie(s0, s0 + BOX_PLAETZE * PLATZ_S); H = hof_s(); m = mauer_d()
+    flaeche = lambda a, b, farbe: f'<polygon points="{f(a + b[::-1])}" fill="{farbe}"/>'
+    d3 = m + BOXENMAUER_DICKE + CREW_STREIFEN
+    o = [flaeche([(quer(s, d3)[0], HOF_NORD) for s in H], [quer(s, d3) for s in H], "#d5d6d8"),
+         flaeche([quer(s, m) for s in W], [quer(s, d3) for s in W], "#e9e6dd"),
+         flaeche([quer(s, m - STAND_TIEFE) for s in W], [quer(s, m) for s in W], "#f3f1ea")]
+    for i in range(BOX_PLAETZE + 1):
+        a, b = quer(s0 + i * PLATZ_S, m - STAND_TIEFE), quer(s0 + i * PLATZ_S, m)
+        o.append(f'<path d="M{a[0]:.1f} {-a[1]:.1f}L{b[0]:.1f} {-b[1]:.1f}" stroke="#666" stroke-width=".35"/>')
+    o.append(f'<polyline points="{f([quer(s, m + BOXENMAUER_DICKE / 2) for s in W])}" fill="none" stroke="#1d2126" stroke-width="1"/>')
+    o.append(f'<rect x="-210" y="69" width="{TRUCKS * 4.4 - 1.8:.1f}" height="21" fill="#a9adb3"/>')
+    for name, cx, cy, l, b, _ in BAUTEN:
+        farbe = "#c8372d" if name in ("Victory Lane", "Anzeigeturm") else "#f3f1ea" if name.startswith("Hub") else "#3c5a78"
+        o.append(f'<rect x="{cx - l / 2:.1f}" y="{-cy - b / 2:.1f}" width="{l}" height="{b}" fill="{farbe}"/>')
+    return o
+
+
+def boxenplan():
+    """Ausschnitt der Boxenanlage mit Nummern; 1 Einheit = 1 m."""
+    voll = svg().split("\n")
+    kopf = next(i for i, z in enumerate(voll) if z.startswith("<title>"))
+    ende = next(i for i, z in enumerate(voll) if z.startswith("<text"))
+    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="-310 40 520 262" font-family="Helvetica,Arial,sans-serif">',
+         voll[kopf].replace("Lageplan Rennstrecke", "Boxenplan")] + voll[kopf + 1:ende]
+    def text(x, y, t, g=7, farbe="#1d2126", mehr='text-anchor="middle"'):
+        o.append(f'<text x="{x:.1f}" y="{-y:.1f}" font-size="{g}" fill="{farbe}" {mehr}>{t}</text>')
+    for i, (name, cx, cy, l, b, _) in enumerate(BAUTEN, 1):
+        if name == "Anzeigeturm": text(cx + 7, cy - 2.5, str(i), 8, mehr='text-anchor="middle" font-weight="700"')
+        else: text(cx, cy - 3, str(i), 9, "#1d2126" if name.startswith("Hub") else "#fff", 'text-anchor="middle" font-weight="700"')
+    text(-210 + TRUCKS * 2.2, -82, "Transporter", 7)
+    x, y, w = oval(-150); g = math.degrees(-w)
+    for d, t, farbe in ((BOX_ABSTAND - 4.5, "Boxengasse", "#1d2126"), (-2.5, "Zielgerade →", "#fff")):
+        a, b, _ = quer(-150, d)
+        o.append(f'<text transform="translate({a:.1f} {-b:.1f}) rotate({g:.1f})" font-size="7" fill="{farbe}" text-anchor="middle">{t}</text>')
+    a = quer(0, -20); text(0, a[1], "Start/Ziel", 7)
+    o.append(f'<rect x="-310" y="272" width="520" height="30" fill="#fff"/>')
+    for i, b in enumerate(BAUTEN):
+        text(-302 + (i % 5) * 103, -(283 + i // 5 * 12), f"<tspan font-weight='700'>{i + 1}</tspan> {b[0]}", 7, mehr="")
     return "\n".join(o + ["</svg>\n"])
 
 
@@ -363,6 +540,14 @@ def messen():
     apron = min(lage(*p[:2])[1] - innen(lage(*p[:2])[0]) for p in kern) - APRON - INFIELD_BREITE / 2
     bx = mitte(t["Boxengasse"])
     gasse = min(math.dist(p[:2], q[:2]) for p in kern for q in bx) - (INFIELD_BREITE + BOX_BREITE) / 2
+    # Bauten: kleinster Abstand untereinander, zum Infield-Kurs und zum Crew-Streifen
+    um = {n: (min(p[0] for p in t[n]), max(p[0] for p in t[n]), min(p[1] for p in t[n]), max(p[1] for p in t[n])) for n in [b[0] for b in BAUTEN] + ["Transporter"]}
+    spalt = lambda a, b: math.hypot(max(a[0] - b[1], b[0] - a[1], 0), max(a[2] - b[3], b[2] - a[3], 0))
+    u = list(um.values())
+    bau = min(spalt(a, b) for i, a in enumerate(u) for b in u[i + 1:])
+    punkt = lambda p, w: spalt((p[0], p[0], p[1], p[1]), w)
+    kurs = min(punkt(p, w) for p in inf for w in u + [(HOF_WEST, HOF_OST, -190, HOF_NORD)]) - INFIELD_BREITE / 2
+    crew = min(punkt(p, w) for p in t["Crew-Streifen"][::2] for w in u)
     return {
         "Oval, Mittellinie (m)": L, "Oval, Mittellinie (Meilen)": L / MEILE,
         "Lücke beim Schluss des Ovals (m)": math.dist(mo[0], mo[-1]),
@@ -374,6 +559,8 @@ def messen():
         "Zielgerade, flacher Bogen (m)": 2 * A, "Gegengerade (m)": 2 * GEGEN_HALB, "Kurve T1/T2 mit Übergängen (m)": C + 2 * UEBERGANG,
         "Freiraum Infield zu sich selbst (m)": selbst, "Freiraum Infield zum Apron (m)": apron, "Freiraum Infield zur Boxengasse (m)": gasse,
         "Grünstreifen Schikane zum Apron (m)": gruen,
+        "Standplätze, Länge der Reihe (m)": laenge(t["Standplaetze"][::2]),
+        "Freiraum zwischen Bauten (m)": bau, "Freiraum Bauten zum Infield-Kurs (m)": kurs, "Freiraum Bauten zum Crew-Streifen (m)": crew,
     }
 
 
@@ -388,6 +575,9 @@ def pruefen():
         ("Neigung stimmt nicht", abs(m["Neigung größte (Grad)"] - NEIGUNG_KURVE) < .05 and abs(m["Neigung kleinste (Grad)"] - NEIGUNG_GERADE) < .05),
         ("Infield-Kurs liegt zu dicht an sich selbst", m["Freiraum Infield zu sich selbst (m)"] >= 20),
         ("Infield-Kurs liegt zu dicht am Oval", m["Freiraum Infield zum Apron (m)"] >= 10),
+        ("Bauten stehen zu dicht", m["Freiraum zwischen Bauten (m)"] >= 8),
+        ("Bauten oder Hof liegen zu dicht am Infield-Kurs", m["Freiraum Bauten zum Infield-Kurs (m)"] >= 10),
+        ("Bauten stehen zu dicht am Crew-Streifen", m["Freiraum Bauten zum Crew-Streifen (m)"] >= 5),
         ("Schikane liegt zu dicht am Apron", m["Grünstreifen Schikane zum Apron (m)"] >= 10),
         ("Infield-Kurs liegt zu dicht an der Boxengasse", m["Freiraum Infield zur Boxengasse (m)"] >= 10)) if not ok]
     print("FEHLER: " + "; ".join(fehler) if fehler else "Alle Prüfungen bestanden.")
@@ -399,6 +589,7 @@ def main():
         baue(); g = glb()
         (HIER / "Rennstrecke.glb").write_bytes(g)
         (HIER / "Lageplan.svg").write_text(svg(), encoding="utf-8")
+        (HIER / "Boxenplan.svg").write_text(boxenplan(), encoding="utf-8")
         v = HIER / "ansicht_vorlage.html"
         if v.exists():
             (HIER / "Rennstrecke_3D.html").write_text(v.read_text(encoding="utf-8").replace("@@GLB@@", base64.b64encode(g).decode()), encoding="utf-8")

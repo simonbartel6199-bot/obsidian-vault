@@ -16,8 +16,10 @@ tags: [idee]
 
 „Das Oval passt. Der infieldkurs bekommt am Ende der gegengeraden eine Busstopp Schikane“ (Simon, 30.12.2026)
 
+„Als Nächstes kommt die Boxenanlage im typischen Layout und Design der amerikanischen ovale“ (Simon, 30.12.2026)
+
 ## Stand
-Fest stehen das Oval mit seinen Maßen und die Busstopp-Schikane am Ende der Gegengeraden. Boxengasse, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
+Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
 ![[Lageplan.svg]]
 
@@ -40,14 +42,38 @@ Die Form ist ein D-Oval: Die Zielgerade ist ein flacher Bogen, die Gegengerade i
 | Außenmauer | 1,1 m hoch, 0,6 m dick | fest |
 | Ausdehnung bis zur Mauer | 959 × 519 m | fest |
 
-## Boxengasse
-Sie liegt innen an der Zielgeraden.
+## Boxenanlage
+Wie auf amerikanischen Ovalen ist die Boxengasse offen und hat keine Boxengebäude. Zwischen Strecke und Gasse liegt ein Grünstreifen, die Boxenmauer steht auf der Infield-Seite. Die Wagen halten an der Mauer, die Crew arbeitet über sie hinweg. Garagen und alle übrigen Bauten stehen getrennt dahinter auf einem befestigten Hof. Alles in diesem Abschnitt ist *(Entwurf)*.
 
-| Maß | Wert | Stand |
-|---|---|---|
-| Standplätze | 43 zu je 9 m | *(Entwurf)* |
-| Volle Breite | 15 m auf 425 m Länge | *(Entwurf)* |
-| Einfahrt, Ausfahrt | 430 m vor und 240 m nach Start/Ziel | *(Entwurf)* |
+![[Boxenplan.svg]]
+
+### Boxengasse
+| Maß | Wert |
+|---|---|
+| Standplätze | 43 zu je 9 m, aus Beton, 5,2 m tief, mit weißen Linien |
+| Breite der Gasse | 15 m mit den Standplätzen |
+| Einfahrt, Ausfahrt | 430 m vor und 240 m nach Start/Ziel |
+| Tempolinien | gelb, 285 m vor und 140 m nach Start/Ziel |
+| Grünstreifen zur Strecke | rund 11 m |
+| Boxenmauer | 0,9 m hoch, 0,5 m dick, weiß |
+| Streifen für die Crews | 8 m Beton hinter der Mauer, mit einem Kommandostand je Platz |
+
+### Bauten
+| Nr. | Bau | Grundfläche | Höhe | Aussehen |
+|---|---|---|---|---|
+| 1, 2 | Garage A und B | je 85 × 24,4 m | 5 m, First 6,6 m | flache Halle, 20 Tore je Längsseite, also 40 Plätze je Halle |
+| 3 | Technische Abnahme | 18 × 30 m | 6 m | Halle zum Durchfahren, zwei Tore je Seite |
+| 4 | Victory Lane | 26 × 18 m | Rückwand 6,6 m | Boden im Schachbrett, rote Bühne |
+| 5 | Medienzentrum | 35 × 20 m | 7,5 m | zwei Geschosse mit Fensterbändern |
+| 6 | Reifenservice | 17 × 11 m | 4,5 m | drei Tore zur Boxengasse |
+| 7 | Tankstelle | 20 × 12 m | 5 m | offenes Dach, drei Säulen |
+| 8 | Infield Care Center | 26 × 15 m | 4,5 m | rotes Kreuz zur Strecke |
+| 9 | Hubschrauberlandeplatz | 26 × 26 m | | beim Care Center |
+| 10 | Anzeigeturm | 3,2 × 3,2 m | 33,6 m | dunkel mit gelben Anzeigen |
+
+- **Design:** weiße Hallen, flache Metalldächer, rotes Band an den Garagen.
+- **Transporter:** Reihe mit 40 Stellplätzen nördlich der Garagen.
+- **Starterstand:** über der Außenmauer an Start/Ziel.
 
 ## Infield-Kurs
 Eine Runde ist **3,45 km** (2,14 Meilen) lang. Die Fahrbahn ist abseits des Ovals 12 m breit. Mit T3 und T4 hat die Runde 17 Kurven *(Entwurf)*.
@@ -78,6 +104,9 @@ Der Kurs verlässt die Zielgerade 262 m nach Start/Ziel, kurz hinter der Boxenau
 Kein Kanon, nur zur Orientierung.
 
 - **Texas Motor Speedway:** Kurvenradius 750 Fuß, Breite 58 Fuß, 20° in T1/T2 und 5° auf den Geraden sind von dort übernommen. Gegengerade dort 1.330 Fuß (405 m). [Track Facts](https://www.texasmotorspeedway.com/media/track-facts)
+- **Texas, Boxenanlage:** zwei Garagen mit je 22.272 Quadratfuß (2.069 m²), daher die Größe von Garage A und B; 45 Standplätze für NASCAR, 35 für IndyCar; eigene Bauten für Medien, Reifen und Care Center (gleiche Quelle).
+- **Nashville Superspeedway:** Garage mit 60 Plätzen, Medienzentrum mit rund 7.500 Quadratfuß (697 m²), daher die Größe hier. [Facility Overview](https://www.nashvillesuperspeedway.com/documents/nashville-superspeedway-facility-overview---9-10-25.pdf)
+- **Ablauf an der Boxenmauer:** [Motorsport.com](https://www.motorsport.com/nascar-cup/news/how-do-nascar-pit-stops-work/10810575/)
 - **Charlotte Motor Speedway:** Vergleich für ein Oval mit 1,5 Meilen und Infield-Kurs. Dort 24° in den Kurven, der „Roval“ hat 2,28 Meilen und 17 Kurven. [Track Facts](https://charlottemotorspeedway.com/fans/track-facts)
 - **FIA, Anhang O:** mindestens 12 m Breite für neue Rundkurse. [Fassung 2025](https://www.fia.com/sites/default/files/appendix_o_2025_published_15.01.2025.pdf)
 
@@ -88,7 +117,7 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 |---|---|
 | `rennstrecke.py` | die Strecke als Skript; alle Maße stehen oben im Block `MASSE` |
 | `Rennstrecke.glb` | das 3D-Modell, 1 Einheit = 1 m |
-| `Lageplan.svg` | der Plan oben, 1 Einheit = 1 m |
+| `Lageplan.svg`, `Boxenplan.svg` | die Pläne oben, 1 Einheit = 1 m |
 | `ansicht_vorlage.html` | Vorlage für die 3D-Ansicht im Browser |
 
 - **Ändern:** Maß im Block `MASSE` ändern, `python3 rennstrecke.py` starten, dann die Werte in dieser Notiz nachziehen. Modell, Plan und die Ansicht `Rennstrecke_3D.html` entstehen neu.
@@ -97,4 +126,6 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 ## Offene Fragen
 - Welche Welt, oder eine eigene?
 - Name der Strecke
-- Tribünen, Boxengebäude, Fahrerlager, Tunnel, Flutlicht: noch nichts angelegt
+- Zufahrt zum Infield: Tunnel, und wo?
+- Farben: Rot, Weiß und Blau sind nur Platzhalter
+- Tribünen, Rennleitung und Flutlicht: noch nichts angelegt
