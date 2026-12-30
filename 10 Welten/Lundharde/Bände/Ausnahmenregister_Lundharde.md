@@ -1,0 +1,15 @@
+---
+dokumentart: entwurf
+tags: [entwurf]
+---
+# Ausnahmenregister Lundharde *(Entwurf)*
+
+**Zweck:** sammelt, was bewusst so ist, damit keine Prüfung es als Fehler meldet.
+
+| Element | Dokument | Grund |
+|---|---|---|
+| Scherznamen: Gerhard Fahr, Peter G. Sund, Marie N. Käfer, Sven-Christian Brandt, Albert Tross, Martin S. Horn, Marga Rine, Nick Olaus, Ernst Fall, Kai Mauer | verschiedene Bände | Leserscherze |
+| Der Nachbar der Garage in Langby hat keinen Namen | [[Walls_of_Seven\|Walls of Seven]] | der Scherz lebt davon |
+| Antonia von Ehrenfeld weiß nichts vom Scherz über das Bad | [[Freundeskreis_um_Walls_of_Seven\|Freundeskreis um Walls of Seven]] | der Scherz ist einseitig |
+| Schlossgeschichte 1553 und 1706, Bundesland, Nachbarkreise | [[Wasserschloss_Schlosswerder\|Wasserschloss]], [[Kreisbuch_der_Lundharde\|Kreisbuch]] | in der Welt gerahmt, brauchen keine Auflösung |
+| Lennart Seifert trägt in Nesborg den Dräger HPS SafeGuard und in Sandhörn den Colsman AL·EX 015 | [[Feuerwehrbuch_Nesborg\|Feuerwehrbuch Nesborg]], [[Buch_der_Kreiswehren\|Buch der Kreiswehren]] | zwei Wehren, zwei Rollen |
