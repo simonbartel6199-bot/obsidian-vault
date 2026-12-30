@@ -2702,7 +2702,7 @@ Ein **Senkkasten aus Stahl**, auf den Grund abgesenkt, mit **Backsteinen ausgema
 
 ### K-03 · Inselhafen Bakendorp · **B**
 
-*Baujahr: Wiederaufbau nach der Sturmflut 1962 · Stil: Zweckbau, Hafenanlage · Standort: Bakendorp auf Bakenoog*
+*Baujahr: Wiederaufbau nach der Sturmflut 1962 · Stil: Zweckbau, Hafenanlage · Standort: Bakendorp auf Bakenoog · Adresse: Hafengasse 2 (Eingangsgebäude)*
 
 **Der Hafen der autofreien Insel** — hier kommt jeder an, der nicht schwimmt.
 

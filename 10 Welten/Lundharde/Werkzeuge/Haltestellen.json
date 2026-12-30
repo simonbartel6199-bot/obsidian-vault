@@ -745,6 +745,17 @@
    "umstieg": [
     "Autofähre nach Sandhörn"
    ]
+  },
+  {
+   "ort": "Bakendorp",
+   "name": "Fähranleger",
+   "lage": "Hafengasse, auf dem Fähranleger am Eingangsgebäude",
+   "x": 19286,
+   "y": 14499,
+   "linien": [
+    "Personenfähre Norderhavn–Bakendorp"
+   ],
+   "umstieg": []
   }
  ],
  "linienwege": {

@@ -5,7 +5,7 @@ dokumentart: kanon
 
 Die einzige Insel des Kreises mit eigener Gemeinde. Insel, Dorf und Leuchtturm in einem Buch.
 
-Plan: [[10 Welten/Lundharde/Plaene/Orte/Ostseeinsel_Inselplan.svg|Ostseeinsel Inselplan]]
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Bakenoog.svg|Gesamtkarte, Ausschnitt Bakenoog]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Ostseeinsel_Inselplan.svg|Ostseeinsel Inselplan]]
 
 ---
 
@@ -67,6 +67,13 @@ Fünf Querwege von Nordwest nach Südost:
 5. Wattweg
 
 **Der Salzwiesenweg** führt um die dorfnahen Salzwiesen herum — getrennt vom Strandweg, der weiter westlich durch die unbewohnten Dünen führt.
+
+So liegen die Wege in der Karte:
+
+- Die fünf Querwege folgen in dieser Reihenfolge von Südwest nach Nordost aufeinander; der Muschelweg in der Mitte führt zum Hafen.
+- Die Hafengasse biegt am Ostende zum Kai ab und läuft dort entlang. Am Hafen liegt der Deich hinter dem Kai; Muschelweg und Hafengasse gehen durch je eine Deichscharte.
+- Der Salzwiesenweg liegt nordöstlich des Dorfs, der Strandweg umrundet den ganzen Westteil.
+- Gezählt wird in der Hafengasse vom Kai aus, in der Kirchgasse von der Kirche, im Deichweg vom Muschelweg und in den Querwegen vom Deichweg aus.
 
 ### Der Hafen
 
