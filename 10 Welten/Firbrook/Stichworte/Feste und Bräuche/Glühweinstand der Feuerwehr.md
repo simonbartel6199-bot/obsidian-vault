@@ -52,3 +52,6 @@ Am Südwestgiebel zum Vorburghof, ca. 6 × 5,6 m unter den zwei Kastanien: Kalks
   - [[Themenband_Weihnachten_und_Advent#13 · Wer trägt und bezahlt]]
 - [[Vollprofil_Senara_OHalloran]]
   - [[Vollprofil_Senara_OHalloran#VII · Freunde]]
+- [[Wochenraster_Firbrook]]
+  - [[Wochenraster_Firbrook#Di 22.12.2026]]
+  - [[Wochenraster_Firbrook#Mi 23.12.2026]]
