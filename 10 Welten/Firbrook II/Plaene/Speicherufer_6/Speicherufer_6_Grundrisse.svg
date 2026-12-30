@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4.3 -9.6 13.0 18.0" width="390" height="540">
+<!-- Grundriss Speicherufer 6, Dachgeschoss, Maßstab 1 : 50, 1 m = 30 px -->
+<rect x="-4.3" y="-9.6" width="13.0" height="18.0" fill="#f4f1ea"/>
+<text x="-3.25" y="-8.80" font-family="Georgia, serif" font-size="0.50" text-anchor="start" fill="#1a1a1a" font-weight="bold">Speicherufer 6 · Dachgeschoss</text>
+<rect x="-0.09" y="-7.75" width="0.18" height="1.00" fill="#5c5442" stroke="#2a2622" stroke-width="0.03" /><!-- Kranbalken über der Ladeluke -->
+<rect x="-3.25" y="-6.75" width="6.50" height="13.50" fill="#5c5442" stroke="#2a2622" stroke-width="0" /><!-- Haus 6,5 x 13,5 m, Dachgeschoss mit Kniewänden -->
+<rect x="-2.95" y="-6.50" width="5.90" height="7.00" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Wohnraum, 42,5 m² -->
+<rect x="1.00" y="0.50" width="1.95" height="0.60" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Wohnraum, 42,5 m² -->
+<rect x="-2.95" y="0.50" width="3.95" height="2.70" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Schlafplatz, 10,7 m² -->
+<rect x="-2.95" y="3.30" width="3.95" height="1.30" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Ankleide, 5,1 m² -->
+<rect x="-2.95" y="4.70" width="5.90" height="1.80" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Bad, 10,6 m² -->
+<rect x="2.10" y="1.20" width="0.85" height="3.40" fill="#e4ded0" stroke="#2a2622" stroke-width="0" /><!-- Abseite, 2,9 m² -->
+<rect x="1.10" y="1.20" width="0.90" height="3.30" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- Treppe des Hauses aus dem Obergeschoss, 16 Steigungen -->
+<path d="M1.1 1.42 H2.00" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M1.1 1.64 H2.00" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M1.1 1.86 H2.00" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M1.1 2.08 H2.00" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M1.1 2.30 H2.00" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M1.1 2.52 H2.00" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M1.1 2.74 H2.00" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M1.1 2.96 H2.00" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M1.1 3.18 H2.00" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M1.1 3.40 H2.00" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M1.1 3.62 H2.00" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M1.1 3.84 H2.00" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M1.1 4.06 H2.00" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M1.1 4.28 H2.00" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M1.55 4.40 V1.30 m-.12 .22 l.12 -.22 l.12 .22" fill="none" stroke="#8a1216" stroke-width="0.04"/><!-- Lauflinie aufwärts -->
+<rect x="0.05" y="3.20" width="0.85" height="0.10" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Durchgang ohne Tür zwischen Schlafplatz und Ankleide -->
+<rect x="-0.60" y="-6.75" width="1.20" height="0.25" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- Ladeluke, Fenster bis zum Boden, Norden -->
+<rect x="-1.85" y="-6.75" width="0.65" height="0.25" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- kleines Giebelfenster links der Luke, Norden -->
+<rect x="1.20" y="-6.75" width="0.65" height="0.25" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- kleines Giebelfenster rechts der Luke, Norden -->
+<rect x="-0.50" y="6.50" width="1.00" height="0.25" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- Badfenster im hinteren Giebel, Süden -->
+<rect x="1.15" y="1.10" width="0.80" height="0.10" fill="#cbbfa2" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Wohnraum – Treppe, Wohnungstür, 0,80 m -->
+<path d="M1.15 1.10 L1.15 0.30 A0.8 0.8 0 0 1 1.95 1.10" fill="none" stroke="#8a1216" stroke-width="0.035"/><!-- Tür Wohnraum – Treppe, Wohnungstür mit Aufschlag -->
+<rect x="2.15" y="1.10" width="0.60" height="0.10" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Wohnraum – Abseite, 0,60 m -->
+<path d="M2.75 1.10 L2.75 0.50 A0.6 0.6 0 0 0 2.15 1.10" fill="none" stroke="#2a2622" stroke-width="0.035"/><!-- Tür Wohnraum – Abseite mit Aufschlag -->
+<rect x="0.05" y="4.60" width="0.80" height="0.10" fill="#fbf9f4" stroke="#2a2622" stroke-width="0" /><!-- Türöffnung Bad – Ankleide, 0,80 m -->
+<path d="M0.05 4.70 L0.05 5.50 A0.8 0.8 0 0 0 0.85 4.70" fill="none" stroke="#2a2622" stroke-width="0.035"/><!-- Tür Bad – Ankleide mit Aufschlag -->
+<rect x="-2.75" y="-3.5" width="0.75" height="0.9" fill="#9fc3d9" fill-opacity="0.45" stroke="#2a2622" stroke-width="0.03" stroke-dasharray="0.12 0.08"/><!-- Dachfenster über der Küchenzeile, Westen -->
+<rect x="-2.75" y="1.55" width="0.75" height="0.9" fill="#9fc3d9" fill-opacity="0.45" stroke="#2a2622" stroke-width="0.03" stroke-dasharray="0.12 0.08"/><!-- Dachfenster über dem Bett, Westen -->
+<rect x="2.0" y="-2.35" width="0.75" height="0.9" fill="#9fc3d9" fill-opacity="0.45" stroke="#2a2622" stroke-width="0.03" stroke-dasharray="0.12 0.08"/><!-- Dachfenster am Küchentisch, Osten -->
+<path d="M-2.17 -6.5 V0.5" stroke="#5a584f" stroke-width="0.03" stroke-dasharray="0.18 0.12"/><!-- 2,0 m lichte Höhe -->
+<path d="M-2.17 0.5 V3.2" stroke="#5a584f" stroke-width="0.03" stroke-dasharray="0.18 0.12"/><!-- 2,0 m lichte Höhe -->
+<path d="M-2.17 3.3 V4.6" stroke="#5a584f" stroke-width="0.03" stroke-dasharray="0.18 0.12"/><!-- 2,0 m lichte Höhe -->
+<path d="M-2.17 4.7 V6.5" stroke="#5a584f" stroke-width="0.03" stroke-dasharray="0.18 0.12"/><!-- 2,0 m lichte Höhe -->
+<path d="M2.17 -6.5 V1.1" stroke="#5a584f" stroke-width="0.03" stroke-dasharray="0.18 0.12"/><!-- 2,0 m lichte Höhe -->
+<path d="M2.17 4.7 V6.5" stroke="#5a584f" stroke-width="0.03" stroke-dasharray="0.18 0.12"/><!-- 2,0 m lichte Höhe -->
+<path d="M-2.95 0.5 H1" stroke="#5a584f" stroke-width="0.03" stroke-dasharray="0.05 0.1"/><!-- offener Übergang zum Schlafplatz -->
+<text x="0.00" y="-8.00" font-family="Georgia, serif" font-size="0.30" text-anchor="middle" fill="#5a584f">Mühlkanal</text>
+<text x="1.75" y="-7.00" font-family="Georgia, serif" font-size="0.22" text-anchor="middle" fill="#5a584f">Ladeluke mit Kranbalken</text>
+<text x="0.00" y="7.15" font-family="Georgia, serif" font-size="0.30" text-anchor="middle" fill="#5a584f">Hof</text>
+<text x="0.00" y="-3.00" font-family="Georgia, serif" font-size="0.42" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Wohnraum</text>
+<text x="0.00" y="-2.54" font-family="Georgia, serif" font-size="0.36" text-anchor="middle" fill="#5a584f">42,5 m²</text>
+<text x="-0.90" y="1.90" font-family="Georgia, serif" font-size="0.34" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Schlafplatz</text>
+<text x="-0.90" y="2.27" font-family="Georgia, serif" font-size="0.29" text-anchor="middle" fill="#5a584f">10,7 m²</text>
+<text x="-1.10" y="3.95" font-family="Georgia, serif" font-size="0.28" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Ankleide</text>
+<text x="-1.10" y="4.26" font-family="Georgia, serif" font-size="0.24" text-anchor="middle" fill="#5a584f">5,1 m²</text>
+<text x="-1.20" y="5.55" font-family="Georgia, serif" font-size="0.34" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Bad</text>
+<text x="-1.20" y="5.92" font-family="Georgia, serif" font-size="0.29" text-anchor="middle" fill="#5a584f">10,6 m²</text>
+<text x="2.60" y="2.90" font-family="Georgia, serif" font-size="0.22" text-anchor="middle" fill="#5a584f" transform="rotate(-90 2.60 2.90)">Abseite 2,9 m²</text>
+<text x="4.10" y="-6.30" font-family="Georgia, serif" font-size="0.35" text-anchor="start" fill="#1a1a1a" font-weight="bold">Legende</text>
+<rect x="4.1" y="-5.90" width="0.55" height="0.36" fill="#5c5442" stroke="#2a2622" stroke-width="0.03"/>
+<text x="4.85" y="-5.61" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Wand</text>
+<rect x="4.1" y="-5.30" width="0.55" height="0.36" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03"/>
+<text x="4.85" y="-5.01" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Fenster, Dachfenster</text>
+<rect x="4.1" y="-4.70" width="0.55" height="0.36" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03"/>
+<text x="4.85" y="-4.41" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Treppe des Hauses</text>
+<rect x="4.1" y="-4.10" width="0.55" height="0.36" fill="#e4ded0" stroke="#2a2622" stroke-width="0.03"/>
+<text x="4.85" y="-3.81" font-family="Georgia, serif" font-size="0.27" text-anchor="start" fill="#1a1a1a">Nebenfläche</text>
+<text x="4.10" y="-1.80" font-family="Georgia, serif" font-size="0.25" text-anchor="start" fill="#5a584f">Gestrichelte Linie: 2 m Höhe</text>
+<text x="4.10" y="-1.45" font-family="Georgia, serif" font-size="0.25" text-anchor="start" fill="#5a584f">unter der Dachschräge</text>
+<g transform="translate(5.0 0.6) rotate(-22)"><path d="M0 -.8 L.3 .4 L0 .2 L-.3 .4 Z" fill="#2a2622"/></g><text x="4.62" y="-0.45" font-family="Georgia, serif" font-size="0.40" text-anchor="middle" fill="#1a1a1a">N</text><!-- Nordpfeil -->
+<rect x="4.1" y="6.3" width="1" height="0.12" fill="#2a2622" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="5.1" y="6.3" width="1" height="0.12" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="6.1" y="6.3" width="1" height="0.12" fill="#2a2622" stroke="#2a2622" stroke-width="0.02"/>
+<!-- Maßstabsleiste 3 m -->
+<text x="5.60" y="6.10" font-family="Georgia, serif" font-size="0.27" text-anchor="middle" fill="#1a1a1a">3 m</text>
+</svg>

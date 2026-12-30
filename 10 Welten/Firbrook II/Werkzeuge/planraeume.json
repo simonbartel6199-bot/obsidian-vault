@@ -801,6 +801,56 @@
    "plan": "Mohnweg_18_Grundrisse.py"
   },
   {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Wohnraum",
+   "flaeche": 42.5,
+   "wohnflaeche": 36.8,
+   "haus": "Speicherufer_6",
+   "band": "Wohnungsbuch_Speicherufer_6",
+   "plan": "Speicherufer_6_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Schlafplatz",
+   "flaeche": 10.7,
+   "wohnflaeche": 9.6,
+   "haus": "Speicherufer_6",
+   "band": "Wohnungsbuch_Speicherufer_6",
+   "plan": "Speicherufer_6_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Ankleide",
+   "flaeche": 5.1,
+   "wohnflaeche": 4.6,
+   "haus": "Speicherufer_6",
+   "band": "Wohnungsbuch_Speicherufer_6",
+   "plan": "Speicherufer_6_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Bad",
+   "flaeche": 10.6,
+   "wohnflaeche": 9.2,
+   "haus": "Speicherufer_6",
+   "band": "Wohnungsbuch_Speicherufer_6",
+   "plan": "Speicherufer_6_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Abseite",
+   "flaeche": 2.9,
+   "wohnflaeche": 0.0,
+   "haus": "Speicherufer_6",
+   "band": "Wohnungsbuch_Speicherufer_6",
+   "plan": "Speicherufer_6_Grundrisse.py"
+  },
+  {
    "haus": "Burg",
    "band": "Bauwerksbuch_Burg",
    "plan": "d01.py",
