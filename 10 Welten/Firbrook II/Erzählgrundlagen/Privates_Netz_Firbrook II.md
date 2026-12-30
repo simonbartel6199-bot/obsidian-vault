@@ -94,7 +94,11 @@ An einem Freitag können fünf der sechs in derselben Halle stehen, und keiner v
 
 ### Noch fremd
 
-- Josefine und Seraphina, Josefine und Fiora, Seraphina und Levi, Levi und Fiora sowie Fiora und Élianne kennen sich noch nicht.
+- Josefine und Seraphina kennen sich noch nicht.
+- Josefine und Fiora kennen sich noch nicht.
+- Seraphina und Levi kennen sich noch nicht.
+- Levi und Fiora kennen sich noch nicht.
+- Fiora und Élianne kennen sich noch nicht.
 
 ## 5 · Konstellationen
 
