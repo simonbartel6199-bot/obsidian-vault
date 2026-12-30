@@ -636,3 +636,53 @@ Alle Straßen zählen vom Tor aus, die Fährstraße in den Hafen hinein, die Ree
 | Fähranleger Sandhörn | Fährstraße, am Ende der B 1 | Regiobus Reetum–Bakendorp, Regiobus Nesborg–Bakendorp | Autofähre nach Sandhörn |
 
 **Norderhavn, Regiobusse:** Gewerbegebiet – Güterbahnhof – Wohnheime – Fähranleger – Fähranleger Sandhörn
+
+## Bakendorp
+
+Die Hafengasse zählt vom Kai aus, die Kirchgasse von der Kirche, der Deichweg vom Muschelweg, die Querwege vom Deichweg aus.
+
+### Straßen in Bakendorp
+
+| Straße | Art | Länge | Nummern | Häuser |
+|---|---|---|---|---|
+| Deichweg | Hauptweg, Betonstein, autofrei | 1730 m | 1–66 | 64 |
+| Kirchgasse | Gasse, sandgeschlämmt, autofrei | 1522 m | 1–72 | 63 |
+| Hafengasse | Gasse, Betonstein, autofrei | 2495 m | 1–81 | 73 |
+| Muschelweg | Gasse, Betonstein, autofrei | 708 m | 1–37 | 36 |
+| Möwenweg | Querweg, sandgeschlämmt, autofrei | 970 m | 1–42 | 39 |
+| Krabbenweg | Querweg, sandgeschlämmt, autofrei | 968 m | 1–57 | 54 |
+| Bernsteinweg | Querweg, sandgeschlämmt, autofrei | 1038 m | 1–56 | 50 |
+| Wattweg | Querweg, sandgeschlämmt, autofrei | 1038 m | 1–38 | 35 |
+| Strandweg | Naturweg, Sand | 12274 m | – | 0 |
+| Salzwiesenweg | Naturweg, Sand | 2086 m | – | 0 |
+
+### Öffentliche Gebäude, Läden, Betriebe in Bakendorp
+
+| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |
+|---|---|---|---|
+| Hummerbuden, fünf Holzbuden | K-25 | Hafengasse 1 | 19161 / 14501 |
+| DGzRS-Station Bakendorp | K-26 | Hafengasse 3 | 19232 / 14458 |
+| Eingangsgebäude am Fähranleger | K-03 | Hafengasse 2 | 19281 / 14458 |
+| Fährcafé | – | Hafengasse 5 | 19267 / 14440 |
+| Kirche Bakendorp | K-27 | Kirchgasse 1 | 18888 / 13539 |
+| Feuerwehrhaus Bakendorp | K-29 | Deichweg 3 | 18895 / 13832 |
+| Laden von Frauke Ohlsen | – | Deichweg 1 | 18859 / 13857 |
+| Kaufmannsladen | – | Deichweg 4 | 18909 / 13859 |
+| Gasthaus am Deichweg | – | Deichweg 2 | 18869 / 13878 |
+| Grundschule Bakendorp | K-28 | Deichweg 8 | 18990 / 13824 |
+| Inselverwaltung mit Bauhof | – | Kirchgasse 26 | 18627 / 13581 |
+| Rettungsdienst, KTW und NEF | – | Kirchgasse 28 | 18593 / 13597 |
+| Wasserrettung, Rettungsquad | – | Kirchgasse 30 | 18577 / 13605 |
+| Arztpraxis Dr. Momsen | – | Deichweg 39 | 18781 / 13923 |
+| Apotheke, Filiale der Ratsapotheke | – | Deichweg 43 | 18722 / 13952 |
+| Gasthaus am Muschelweg | – | Muschelweg 24 | 19000 / 14278 |
+| Haus Wollesen | – | Muschelweg 32 | 19049 / 14379 |
+| Pension Rickert | – | Krabbenweg 32 | 18777 / 14060 |
+| Pension Jepsen | – | Bernsteinweg 11 | 19012 / 13641 |
+| Pension Duwe | – | Wattweg 26 | 19309 / 13788 |
+
+### Haltestellen in Bakendorp
+
+| Haltestelle | Lage | Linien | Umstieg |
+|---|---|---|---|
+| Fähranleger | Hafengasse, auf dem Fähranleger am Eingangsgebäude | Personenfähre Norderhavn–Bakendorp | – |

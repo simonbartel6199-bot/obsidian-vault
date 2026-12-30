@@ -54,6 +54,8 @@
 "LU-A|große burgstraße 30": "LU-A-00050",
 "LU-A|große burgstraße 69": "LU-A-00071",
 "LU-A|hafengasse 1": "LU-A-00043",
+"LU-A|hafengasse 2": "LU-A-00122",
+"LU-A|hafengasse 2 (eingangsgebäude)": "LU-A-00123",
 "LU-A|hafengasse 3": "LU-A-00044",
 "LU-A|hafenstraße 3": "LU-A-00027",
 "LU-A|hafenstraße 325": "LU-A-00063",
@@ -645,7 +647,7 @@
 },
 "stand": "2026-12-30",
 "zaehler": {
-"LU-A": 121,
+"LU-A": 123,
 "LU-E": 14,
 "LU-F": 104,
 "LU-G": 34,

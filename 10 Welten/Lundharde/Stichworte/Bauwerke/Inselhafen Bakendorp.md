@@ -8,6 +8,7 @@ nummer: K-03
 stufe: "B"
 zeit: "Wiederaufbau nach der Sturmflut 1962"
 stil: "Zweckbau, Hafenanlage"
+adresse: "Hafengasse 2 (Eingangsgebäude)"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: Wiederaufbau nach der Sturmflut 1962 · Stil: Zweckbau, Hafenanlage · Standort: Bakendorp auf Bakenoog
+Baujahr: Wiederaufbau nach der Sturmflut 1962 · Stil: Zweckbau, Hafenanlage · Standort: Bakendorp auf Bakenoog · Adresse: Hafengasse 2 (Eingangsgebäude)
 
 ## Stichworte
 - Der Hafen der autofreien Insel — hier kommt jeder an, der nicht schwimmt

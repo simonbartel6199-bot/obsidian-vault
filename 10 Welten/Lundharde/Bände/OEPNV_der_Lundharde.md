@@ -145,6 +145,8 @@ Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
 **In Norderhavn** halten die beiden Regiobusse nach Bakendorp an **Gewerbegebiet**, **Güterbahnhof**, **Wohnheime**, **Fähranleger** und **Fähranleger Sandhörn**. Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
+**Auf Bakenoog** gibt es nur den Halt **Fähranleger** der Personenfähre; ein Bus fährt auf der Insel nicht.
+
 **Holtum und Osterlund haben keine andere Anbindung** — für sie ist der Regiobus alles.
 
 ### Schulbusse
