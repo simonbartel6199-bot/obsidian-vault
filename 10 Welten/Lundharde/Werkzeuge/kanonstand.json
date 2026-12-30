@@ -381,11 +381,15 @@
 "K-19": {
 "art": "bauwerk",
 "f": {
+"adresse": "Terminalstraße 2 (Terminal)",
 "baujahre": "Baujahr: 20. Jahrhundert, mehrfach erweitert",
 "baustil": "Stil: Zweckbau",
 "geschosse": "2",
 "gf_bis": "3153",
 "gf_von": "3132",
+"hat_adresse": [
+"Terminalstraße 2 (Terminal)"
+],
 "liegt_in": [
 "Norderhavn"
 ],
@@ -399,10 +403,14 @@
 "K-20": {
 "art": "bauwerk",
 "f": {
+"adresse": "Am Kreuzfahrtkai 2 (Terminal)",
 "baujahre": "Baujahr: späteres 20. Jahrhundert",
 "baustil": "Stil: Hafen-Zweckbau, Terminal",
 "gf_bis": "3163",
 "gf_von": "3154",
+"hat_adresse": [
+"Am Kreuzfahrtkai 2 (Terminal)"
+],
 "liegt_in": [
 "Norderhavn"
 ],
@@ -417,10 +425,14 @@
 "K-21": {
 "art": "bauwerk",
 "f": {
+"adresse": "Werftstraße 3 (Maschinenbauhalle), 7 (Schiffbauhalle)",
 "baujahre": "Baujahr: 20. Jahrhundert",
 "baustil": "Stil: Werftanlage, Zweckbau",
 "gf_bis": "3175",
 "gf_von": "3164",
+"hat_adresse": [
+"Werftstraße 3 (Maschinenbauhalle), 7 (Schiffbauhalle)"
+],
 "liegt_in": [
 "Norderhavn"
 ],
@@ -434,9 +446,14 @@
 "K-22": {
 "art": "bauwerk",
 "f": {
+"adresse": "Silostraße 1",
 "baujahre": "Standort: neben Nord- und Südbecken, Norderhavn",
+"baustil": "Adresse: Silostraße 1",
 "gf_bis": "3185",
 "gf_von": "3176",
+"hat_adresse": [
+"Silostraße 1"
+],
 "liegt_in": [
 "Norderhavn"
 ],
@@ -607,10 +624,14 @@
 "K-30": {
 "art": "bauwerk",
 "f": {
+"adresse": "Werftstraße 1",
 "baujahre": "Baujahr: Lagerhalle, frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein-Industriebau",
 "gf_bis": "3224",
 "gf_von": "3211",
+"hat_adresse": [
+"Werftstraße 1"
+],
 "liegt_in": [
 "Norderhavn"
 ],
@@ -1445,6 +1466,56 @@
 "art": "adresse",
 "f": {},
 "name": "Leuchtturmweg 1 (Turm), 2 (Nebenhaus)"
+},
+"LU-A-00111": {
+"art": "adresse",
+"f": {},
+"name": "Terminalstraße 2"
+},
+"LU-A-00112": {
+"art": "adresse",
+"f": {},
+"name": "Am Kreuzfahrtkai 2"
+},
+"LU-A-00113": {
+"art": "adresse",
+"f": {},
+"name": "Werftstraße 3"
+},
+"LU-A-00114": {
+"art": "adresse",
+"f": {},
+"name": "Silostraße 1"
+},
+"LU-A-00115": {
+"art": "adresse",
+"f": {},
+"name": "Werftstraße 1"
+},
+"LU-A-00116": {
+"art": "adresse",
+"f": {},
+"name": "Reetumer Straße 6"
+},
+"LU-A-00117": {
+"art": "adresse",
+"f": {},
+"name": "Terminalstraße 2 (Terminal)"
+},
+"LU-A-00118": {
+"art": "adresse",
+"f": {},
+"name": "Am Kreuzfahrtkai 2 (Terminal)"
+},
+"LU-A-00119": {
+"art": "adresse",
+"f": {},
+"name": "Am Wasserwerk 1 bis 4"
+},
+"LU-A-00121": {
+"art": "adresse",
+"f": {},
+"name": "Werftstraße 3 (Maschinenbauhalle), 7 (Schiffbauhalle)"
 },
 "LU-F-00001": {
 "art": "fest",
@@ -18685,9 +18756,14 @@
 "R-37": {
 "art": "bauwerk",
 "f": {
+"adresse": "Am Wasserwerk 1 bis 4",
 "baujahre": "Standort: an der **B 540** zwischen Reetum und Norderhavn",
+"baustil": "Adresse: Am Wasserwerk 1 bis 4",
 "gf_bis": "1184",
 "gf_von": "1173",
+"hat_adresse": [
+"Am Wasserwerk 1 bis 4"
+],
 "liegt_in": [
 "Reetum"
 ],
@@ -19190,11 +19266,15 @@
 "R-60": {
 "art": "bauwerk",
 "f": {
+"adresse": "Reetumer Straße 6",
 "baujahre": "Baujahr: umgebaute Scheune, 19. Jahrhundert",
 "baustil": "Stil: Backstein, Satteldach",
 "dach": "Satteldach",
 "gf_bis": "1503",
 "gf_von": "1495",
+"hat_adresse": [
+"Reetumer Straße 6"
+],
 "liegt_in": [
 "Reetum"
 ],

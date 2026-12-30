@@ -6,6 +6,28 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `c619ff7c` Gesamtkarte der Lundharde: Norderhavn 1:1 mit Hausnummern, Registern und Haltestellen (#7)
+
+**Orte und Bauwerke** (17)
+
+- **neu:** Am Kreuzfahrtkai 2 (adresse)
+- **neu:** Am Kreuzfahrtkai 2 (Terminal) (adresse)
+- **neu:** Am Wasserwerk 1 bis 4 (adresse)
+- Busdepot Reetum-Norderhavn: adresse – → Reetumer Straße 6; Adresse – → Reetumer Straße 6
+- Der Bunker (Norderhavn): adresse – → Werftstraße 1; Adresse – → Werftstraße 1
+- Fähranleger Skandinavien (Norderhavn): adresse – → Terminalstraße 2 (Terminal); Adresse – → Terminalstraße 2 (Terminal)
+- Kreuzfahrtkai (Norderhavn): adresse – → Am Kreuzfahrtkai 2 (Terminal); Adresse – → Am Kreuzfahrtkai 2 (Terminal)
+- **neu:** Reetumer Straße 6 (adresse)
+- Silos und Schüttgutliegeplatz (Norderhavn): adresse – → Silostraße 1; Baustil – → Adresse: Silostraße 1; Adresse – → Silostraße 1
+- **neu:** Silostraße 1 (adresse)
+- **neu:** Terminalstraße 2 (adresse)
+- **neu:** Terminalstraße 2 (Terminal) (adresse)
+- Wasser-, Klär- und Umspannwerk (Reetum): adresse – → Am Wasserwerk 1 bis 4; Baustil – → Adresse: Am Wasserwerk 1 bis 4; Adresse – → Am Wasserwerk 1 bis 4
+- Werft Norderhavn: adresse – → Werftstraße 3 (Maschinenbauhalle), 7 (Schiffbauhalle); Adresse – → Werftstraße 3 (Maschinenbauhalle), 7 (Schiffbauhalle)
+- **neu:** Werftstraße 1 (adresse)
+- **neu:** Werftstraße 3 (adresse)
+- **neu:** Werftstraße 3 (Maschinenbauhalle), 7 (Schiffbauhalle) (adresse)
+
 ## 2026-12-30 · `91797845` Gesamtkarte der Lundharde: Sandhörn 1:1 mit Hausnummern, Registern und Haltestellen (#6)
 
 **Orte und Bauwerke** (51)
