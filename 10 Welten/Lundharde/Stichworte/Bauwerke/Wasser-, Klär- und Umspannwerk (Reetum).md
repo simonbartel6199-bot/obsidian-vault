@@ -6,6 +6,7 @@ aliases: ["R-37", "Wasser-, Klär- und Umspannwerk"]
 liegt_in: "[[Reetum]]"
 nummer: R-37
 stufe: "C"
+adresse: "Am Wasserwerk 1 bis 4"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -14,7 +15,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Standort: an der **B 540** zwischen Reetum und Norderhavn
+Standort: an der **B 540** zwischen Reetum und Norderhavn · Adresse: Am Wasserwerk 1 bis 4
 
 ## Stichworte
 - Gemeinsames Gelände mit Fernwärme und der Busdepot der Stadtwerke

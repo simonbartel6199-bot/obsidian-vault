@@ -539,3 +539,100 @@ Die Dorfstraße zählt ab dem Bahnhofssteg erst nach Südwesten, dann nach Nordo
 | Fähranleger | Am Kai, vor dem Fähranleger | Regiobus Reetum–Sandhörn, Regiobus Nesborg–Sandhörn | Autofähre nach Norderhavn |
 
 **Sandhörn, Regiobusse:** Bahnhofssteg – Anger – Fähranleger
+
+## Norderhavn
+
+Alle Straßen zählen vom Tor aus, die Fährstraße in den Hafen hinein, die Reetumer Straße nach Westen.
+
+### Straßen in Norderhavn
+
+| Straße | Art | Länge | Nummern | Häuser |
+|---|---|---|---|---|
+| Fährstraße | Hauptstraße im Hafen, Asphalt | 1263 m | 1–7 | 5 |
+| Reetumer Straße | Bundesstraße, Asphalt | 3536 m | 1–8 | 5 |
+| Lotsenweg | Wohnstraße, Betonplatten | 847 m | 1–36 | 33 |
+| Zollstraße | Hafenstraße, Betonplatten | 632 m | 1–9 | 7 |
+| Werftstraße | Hafenstraße, Betonplatten | 518 m | 1–9 | 5 |
+| Am Kreuzfahrtkai | Hafenstraße, Betonplatten | 740 m | 2–4 | 2 |
+| Containerstraße | Hafenstraße, Betonplatten | 542 m | 2–8 | 4 |
+| Terminalstraße | Hafenstraße, Betonplatten | 667 m | 2–4 | 2 |
+| Inselkai | Hafenstraße, Betonplatten | 345 m | 2–2 | 1 |
+| Silostraße | Hafenstraße, Betonplatten | 361 m | 1–1 | 1 |
+| Löschbootkai | Hafenstraße, Betonplatten | 729 m | 1–1 | 1 |
+| Heimstraße | Wohnstraße, Betonplatten | 1109 m | 1–12 | 12 |
+| Zeilenring | Wohnstraße, Betonplatten | 660 m | 1–13 | 7 |
+| Gewerbering | Hafenstraße, Betonplatten | 1693 m | 1–12 | 10 |
+| Am Wasserwerk | Wohnstraße, Betonplatten | 775 m | 1–4 | 4 |
+
+### Öffentliche Gebäude, Läden, Betriebe in Norderhavn
+
+| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |
+|---|---|---|---|
+| Wache am Tor | – | Fährstraße 2 | 20336 / 18236 |
+| Kühlhaus | – | Fährstraße 5 | 21160 / 17701 |
+| Lagerhalle am Südbecken | – | Fährstraße 3 | 20964 / 17773 |
+| Verwaltung der Hafengesellschaft | – | Fährstraße 1 | 20748 / 17965 |
+| Abfertigung Fähranleger Sandhörn | – | Fährstraße 7 | 21380 / 17669 |
+| Güterbahnhof mit Fahrdienstleiter | – | Lotsenweg 2 | 20430 / 17967 |
+| Hafenmeisterei | – | Zollstraße 1 | 20536 / 17325 |
+| Zollamt | – | Zollstraße 3 | 20604 / 17325 |
+| Hafenwerkstätten, Halle 1 | – | Zollstraße 5 | 20676 / 17317 |
+| Hafenwerkstätten, Halle 2 | – | Zollstraße 7 | 20732 / 17317 |
+| Kantine | – | Zollstraße 2 | 20536 / 17391 |
+| Betriebshof, Fahrzeughalle | – | Zollstraße 4 | 20628 / 17397 |
+| Büro Containerumschlag | – | Zollstraße 9 | 20916 / 17323 |
+| Containerhalle | – | Containerstraße 8 | 20970 / 17249 |
+| Bundespolizei Norderhavn | – | Containerstraße 2 | 20830 / 17197 |
+| Bundespolizei, Fahrzeughalle 1 | – | Containerstraße 4 | 20832 / 17241 |
+| Bundespolizei, Fahrzeughalle 2 | – | Containerstraße 6 | 20832 / 17277 |
+| Terminal Skandinavien | K-19 | Terminalstraße 2 | 21228 / 17265 |
+| Reederei Lundlinie | – | Terminalstraße 4 | 21130 / 17257 |
+| Wartehalle Fähranleger Bakendorp | – | Inselkai 2 | 21264 / 17561 |
+| Kreuzfahrtterminal | K-20 | Am Kreuzfahrtkai 2 | 20904 / 16967 |
+| Seemannsmission | – | Am Kreuzfahrtkai 4 | 21020 / 16967 |
+| Werft Norderhavn, Schiffbauhalle | K-21 | Werftstraße 7 | 20670 / 16985 |
+| Werft, Maschinenbauhalle | K-21 | Werftstraße 3 | 20510 / 17061 |
+| Werft, Büros und Magazin | – | Werftstraße 9 | 20700 / 17125 |
+| Werft, Rohrschlosserei | – | Werftstraße 5 | 20580 / 17125 |
+| Der Bunker | K-30 | Werftstraße 1 | 20270 / 17253 |
+| Löschbootwache LB 40 | – | Löschbootkai 1 | 21272 / 18148 |
+| Siloanlage, Leitstand | K-22 | Silostraße 1 | 21272 / 17853 |
+| Wohnheim 1 | – | Heimstraße 1 | 20612 / 18265 |
+| Wohnheim 2 | – | Heimstraße 3 | 20764 / 18265 |
+| Wohnheim 3 | – | Heimstraße 5 | 20916 / 18265 |
+| Möblierte Wohnungen, Haus A | – | Heimstraße 7 | 21160 / 18251 |
+| Möblierte Wohnungen, Haus B | – | Heimstraße 9 | 21232 / 18239 |
+| Möblierte Wohnungen, Haus C | – | Heimstraße 11 | 21304 / 18228 |
+| Haus Toft, Lotsin | – | Lotsenweg 17 | 20431 / 17549 |
+| Haus Brunner, Hafenmeister | – | Lotsenweg 13 | 20430 / 17601 |
+| Supermarkt | – | Reetumer Straße 2 | 19996 / 18125 |
+| Baustoffhandel | – | Reetumer Straße 4 | 19764 / 18125 |
+| Tankstelle und Autohof | – | Reetumer Straße 1 | 19930 / 18267 |
+| Spedition, Lager | – | Gewerbering 1 | 20044 / 17993 |
+| Spedition, Umschlaghalle | – | Gewerbering 3 | 20044 / 17877 |
+| Lkw-Werkstatt | – | Gewerbering 2 | 19990 / 17747 |
+| Reifen- und Landmaschinenwerkstatt | – | Gewerbering 4 | 19820 / 17747 |
+| Spedition, Kühlgut | – | Gewerbering 5 | 19716 / 17877 |
+| Schiffsausrüster | – | Gewerbering 7 | 19716 / 18005 |
+| Elektrobetrieb | – | Gewerbering 12 | 19924 / 17877 |
+| Metallbau | – | Gewerbering 10 | 19924 / 17993 |
+| Kfz-Werkstatt | – | Gewerbering 11 | 19836 / 17877 |
+| Schreinerei für Schiffsausbau | – | Gewerbering 9 | 19836 / 17993 |
+| Busdepot Reetum/Norderhavn | R-60 | Reetumer Straße 6 | 19260 / 18137 |
+| Busdepot, Werkstatt | R-60 | Reetumer Straße 8 | 19184 / 18137 |
+| Wasserwerk, Filterhalle | R-37 | Am Wasserwerk 2 | 19300 / 17883 |
+| Klärwerk, Betriebsgebäude | R-37 | Am Wasserwerk 3 | 19000 / 17983 |
+| Umspannwerk | R-37 | Am Wasserwerk 4 | 19110 / 17893 |
+| Fernwärme, Heizhaus | R-37 | Am Wasserwerk 1 | 19260 / 17983 |
+
+### Haltestellen in Norderhavn
+
+| Haltestelle | Lage | Linien | Umstieg |
+|---|---|---|---|
+| Gewerbegebiet | Reetumer Straße, vor dem Supermarkt | Regiobus Reetum–Bakendorp, Regiobus Nesborg–Bakendorp | – |
+| Güterbahnhof | Fährstraße, hinter dem Tor, am Zugang zum Bahnsteig | Regiobus Reetum–Bakendorp, Regiobus Nesborg–Bakendorp | RE 1 |
+| Wohnheime | Fährstraße, am Weg zur Heimstraße | Regiobus Reetum–Bakendorp, Regiobus Nesborg–Bakendorp | – |
+| Fähranleger | Inselkai, vor dem Fähranleger Bakendorp | Regiobus Reetum–Bakendorp, Regiobus Nesborg–Bakendorp | Personenfähre nach Bakendorp, Skandinavienfähren |
+| Fähranleger Sandhörn | Fährstraße, am Ende der B 1 | Regiobus Reetum–Bakendorp, Regiobus Nesborg–Bakendorp | Autofähre nach Sandhörn |
+
+**Norderhavn, Regiobusse:** Gewerbegebiet – Güterbahnhof – Wohnheime – Fähranleger – Fähranleger Sandhörn

@@ -4,7 +4,8 @@
 Maßstab: 0,02117 Zeichnungseinheiten = 1 m (aus der Maßstabsleiste: 10 km = 211.7 Einheiten), Blatt 1490 x 1350.
 Aus der bisherigen SVG überführt (30.12.2026), Element für Element gleich. Kein Zufall: jeder Lauf erzeugt dieselbe Zeichnung.
 Bei Frederikskoog folgen Lehneufer und Straße zum Campingplatz seit dem 30.12.2026 der Gesamtkarte (../Gesamtkarte_Frederikskoog.py),
-bei Sandhörn Hauptstrecke, Abzweig und Bahnhof (../Gesamtkarte_Sandhoern.py).
+bei Sandhörn Hauptstrecke, Abzweig und Bahnhof (../Gesamtkarte_Sandhoern.py),
+bei Norderhavn Hauptstrecke, Hafengleis, B 1 und Werftbecken (../Gesamtkarte_Norderhavn.py).
 Nur Python 3; die Zeichenbefehle stehen in ../planlib.py.
 
 Aufruf:  python3 Landschaftskarte.py      schreibt Landschaftskarte.svg neben das Skript
@@ -3761,6 +3762,7 @@ with p.gruppe():
     p.rechteck(372.0, 492.0, 13, 9, fill=P["wissenschaftshafen"], stroke=P["gruen_dunkel"], stroke_width=1.2)
     p.text(388.0, 500.0, 'Wissenschaftshafen', font_size=10, fill=P["weiss"])
     p.pfad('M451.1,355.5 447.8,356.6 438.9,356.6 427.2,361.9 428.1,370.5 430.8,380.7 432.8,385.2 438.3,392.7 445.5,389.6 455.5,387.9 456.6,386.8 451.9,363.0 451.9,356.3Z M538.8,648.5 531.8,649.9 530.4,661.5 531.0,663.8 538.8,662.6 539.6,661.8 539.9,654.0Z', fill=P["wissenschaftshafen"], stroke=P["gruen_dunkel"], stroke_width=1.4)
+    p.pfad('M439.1,356.1 L438.9,357.0 L434.4,359.1 L431.4,360.4 L430.8,359.0 L433.8,357.5 L437.4,355.7 L438.5,355.3Z', fill=P["dunkelblau_see"], stroke=P["gruen_dunkel"], stroke_width=0.8)  # Werftbecken Norderhavn
     p.pfad('M505.2,652.4 501.9,655.1 497.7,662.6 495.2,677.1 491.6,679.8 483.6,681.0 481.1,684.3 481.9,689.8 487.4,696.8 490.2,703.7 495.8,708.1 501.6,709.3 507.1,712.6 519.6,714.3 531.5,712.0 536.5,707.3 538.8,701.8 537.6,682.1 533.2,668.5 529.3,664.3 517.4,663.5 511.0,652.9Z M355.7,472.0 351.8,474.5 350.4,479.0 351.5,483.1 357.3,487.3 353.7,492.8 355.1,517.0 353.5,520.6 346.5,527.5 346.5,530.8 350.7,537.8 347.1,546.1 347.1,551.4 349.0,557.8 355.7,566.6 370.9,570.8 379.5,567.5 387.9,558.0 396.4,543.1 403.7,533.9 405.3,525.3 403.4,517.5 398.9,511.7 384.0,502.3 376.5,495.3 359.3,486.7 362.6,481.7 362.9,477.3 360.1,472.9Z M258.9,437.6 257.5,445.1 259.1,450.4 263.0,454.0 269.7,455.9 296.3,457.9 301.0,453.7 305.5,443.2 304.4,436.8 301.6,433.2 291.6,426.0 284.4,423.7 277.4,424.6 265.0,430.4Z M647.3,413.2 L642.3,417.2 L641.3,431.2 L622.2,436.2 L615.2,440.2 L612.2,449.2 L614.2,455.2 L622.2,460.2 L637.3,464.2 L639.3,478.2 L649.3,487.2 L658.3,499.2 L663.3,501.2 L670.3,497.2 L674.3,488.2 L671.3,474.2 L663.3,459.2 L664.3,449.2 L668.3,444.2 L680.3,444.2 L684.3,440.2 L683.3,421.2 L666.3,413.2 Z M513.2,321.9 507.4,321.4 498.3,325.8 484.7,329.7 480.8,332.7 478.6,341.1 478.0,355.2 481.1,360.2 488.5,361.6 495.8,357.7 498.3,347.4 511.3,336.1 515.2,330.8 515.7,325.2Z M415.6,278.9 411.2,276.7 406.2,277.0 399.5,281.4 384.8,286.4 381.5,291.9 381.5,300.0 383.1,304.7 387.6,307.5 395.6,308.0 412.0,303.3 415.3,299.7 418.1,291.1 418.1,284.2Z', fill='none', stroke=P["rot_orte"], stroke_width=3, stroke_linejoin='round')
 
     # Hellrot: Grenzen der Viertel und Ortsteile
@@ -4124,17 +4126,17 @@ with p.gruppe():
                   (343.0, 592.0), (346.0, 574.0), (345.0, 562.0), (340.0, 546.0), (339.0, 528.0), (343.0, 510.0), (344.0, 494.0),
                   (344.0, 476.0)], fill='none', stroke=P["weiss"], stroke_width=3.4, stroke_dasharray='11 11', stroke_linejoin='round')
     p.linienzug([(344.0, 476.0), (350.0, 474.0), (362.0, 454.0), (370.0, 436.0), (384.0, 420.0), (404.0, 404.0), (426.0, 388.0),
-                  (444.0, 378.0), (455.2, 373.0), (472.1, 370.1), (480.6, 368.3), (486.9, 366.7), (501.7, 360.5), (518.7, 350.6), (536.0, 340.0), (568.0, 332.0), (600.0, 328.0),
+                  (434.0, 381.5), (441.6, 375.1), (445.0, 373.4), (454.7, 371.6), (461.5, 371.3), (472.1, 370.1), (480.6, 368.3), (486.9, 366.7), (501.7, 360.5), (518.7, 350.6), (536.0, 340.0), (568.0, 332.0), (600.0, 328.0),
                   (628.0, 330.0), (650.0, 340.0), (662.0, 358.0), (668.0, 378.0), (674.0, 396.0), (676.0, 412.0), (666.0, 420.0)], fill='none', stroke=P["schwarz_weiss"], stroke_width=5.6, stroke_linecap='butt', stroke_linejoin='round')
     p.linienzug([(344.0, 476.0), (350.0, 474.0), (362.0, 454.0), (370.0, 436.0), (384.0, 420.0), (404.0, 404.0), (426.0, 388.0),
-                  (444.0, 378.0), (455.2, 373.0), (472.1, 370.1), (480.6, 368.3), (486.9, 366.7), (501.7, 360.5), (518.7, 350.6), (536.0, 340.0), (568.0, 332.0), (600.0, 328.0),
+                  (434.0, 381.5), (441.6, 375.1), (445.0, 373.4), (454.7, 371.6), (461.5, 371.3), (472.1, 370.1), (480.6, 368.3), (486.9, 366.7), (501.7, 360.5), (518.7, 350.6), (536.0, 340.0), (568.0, 332.0), (600.0, 328.0),
                   (628.0, 330.0), (650.0, 340.0), (662.0, 358.0), (668.0, 378.0), (674.0, 396.0), (676.0, 412.0), (666.0, 420.0)], fill='none', stroke=P["weiss"], stroke_width=3.4, stroke_dasharray='11 11', stroke_linejoin='round')
     p.linienzug([(438.0, 716.0), (468.0, 702.0), (492.0, 692.0), (506.0, 686.0)], fill='none', stroke=P["schwarz_weiss"], stroke_width=3.4, stroke_linecap='butt', stroke_linejoin='round')
     p.linienzug([(438.0, 716.0), (468.0, 702.0), (492.0, 692.0), (506.0, 686.0)], fill='none', stroke=P["weiss"], stroke_width=1.9, stroke_dasharray='7 7', stroke_linejoin='round')
     p.linienzug([(344.0, 476.0), (336.0, 464.0), (314.0, 452.0), (292.0, 444.0), (284.0, 440.0)], fill='none', stroke=P["schwarz_weiss"], stroke_width=3.4, stroke_linecap='butt', stroke_linejoin='round')
     p.linienzug([(344.0, 476.0), (336.0, 464.0), (314.0, 452.0), (292.0, 444.0), (284.0, 440.0)], fill='none', stroke=P["weiss"], stroke_width=1.9, stroke_dasharray='7 7', stroke_linejoin='round')
-    p.linienzug([(432.0, 384.0), (438.0, 378.0), (441.0, 375.0)], fill='none', stroke=P["schwarz_weiss"], stroke_width=3.4, stroke_linecap='butt', stroke_linejoin='round')
-    p.linienzug([(432.0, 384.0), (438.0, 378.0), (441.0, 375.0)], fill='none', stroke=P["weiss"], stroke_width=1.9, stroke_dasharray='7 7', stroke_linejoin='round')
+    p.linienzug([(432.3, 382.9), (433.3, 381.0), (435.2, 377.9), (442.4, 370.3)], fill='none', stroke=P["schwarz_weiss"], stroke_width=3.4, stroke_linecap='butt', stroke_linejoin='round')
+    p.linienzug([(432.3, 382.9), (433.3, 381.0), (435.2, 377.9), (442.4, 370.3)], fill='none', stroke=P["weiss"], stroke_width=1.9, stroke_dasharray='7 7', stroke_linejoin='round')
     p.linienzug([(479.3, 368.5), (486.2, 364.8), (486.9, 361.2), (488.1, 356.5), (490.1, 347.2), (493.0, 335.8), (494.0, 331.5)], fill='none', stroke=P["schwarz_weiss"], stroke_width=3.4, stroke_linecap='butt', stroke_linejoin='round')
     p.linienzug([(479.3, 368.5), (486.2, 364.8), (486.9, 361.2), (488.1, 356.5), (490.1, 347.2), (493.0, 335.8), (494.0, 331.5)], fill='none', stroke=P["weiss"], stroke_width=1.9, stroke_dasharray='7 7', stroke_linejoin='round')
     for x, y, r in (
@@ -4512,9 +4514,9 @@ with p.gruppe():
     p.linienzug([(532.0, 722.0), (588.0, 716.0), (615.0, 698.0), (632.0, 674.0), (642.0, 650.0), (650.0, 626.0), (658.0, 602.0),
                   (664.0, 576.0), (668.0, 550.0), (670.0, 532.0), (668.0, 512.0), (664.0, 500.0)], fill='none', stroke=P["orange_schild"], stroke_width=3.8, stroke_linecap='round', stroke_linejoin='round')
     p.linienzug([(340.0, 492.0), (339.0, 476.0), (340.0, 460.0), (343.0, 444.0), (350.0, 428.0), (362.0, 412.0), (385.0, 397.0),
-                  (412.0, 385.0), (436.0, 378.0)], fill='none', stroke=P["braun_dunkel2"], stroke_width=6.4, stroke_linecap='round', stroke_linejoin='round')
+                  (412.0, 385.0), (420.8, 385.6), (429.7, 385.8), (437.8, 383.0), (444.1, 379.2), (454.1, 374.1)], fill='none', stroke=P["braun_dunkel2"], stroke_width=6.4, stroke_linecap='round', stroke_linejoin='round')
     p.linienzug([(340.0, 492.0), (339.0, 476.0), (340.0, 460.0), (343.0, 444.0), (350.0, 428.0), (362.0, 412.0), (385.0, 397.0),
-                  (412.0, 385.0), (436.0, 378.0)], fill='none', stroke=P["orange_schild"], stroke_width=3.8, stroke_linecap='round', stroke_linejoin='round')
+                  (412.0, 385.0), (420.8, 385.6), (429.7, 385.8), (437.8, 383.0), (444.1, 379.2), (454.1, 374.1)], fill='none', stroke=P["orange_schild"], stroke_width=3.8, stroke_linecap='round', stroke_linejoin='round')
     p.linienzug([(340.0, 492.0), (345.0, 489.0), (352.0, 486.0)], fill='none', stroke=P["braun_dunkel2"], stroke_width=6.4, stroke_linecap='round', stroke_linejoin='round')
     p.linienzug([(340.0, 492.0), (345.0, 489.0), (352.0, 486.0)], fill='none', stroke=P["orange_schild"], stroke_width=3.8, stroke_linecap='round', stroke_linejoin='round')
     p.rechteck(314.0, 425.0, 28, 18, rx=3, fill=P["ocker"], stroke=P["schwarz_weiss"], stroke_width=1.8)

@@ -8,6 +8,7 @@ nummer: K-19
 stufe: "A"
 zeit: "20. Jahrhundert, mehrfach erweitert"
 stil: "Zweckbau"
+adresse: "Terminalstraße 2 (Terminal)"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: 20. Jahrhundert, mehrfach erweitert · Stil: Zweckbau · Standort: Ostkante des Hafens, Norderhavn
+Baujahr: 20. Jahrhundert, mehrfach erweitert · Stil: Zweckbau · Standort: Ostkante des Hafens, Norderhavn · Adresse: Terminalstraße 2 (Terminal)
 
 ## Stichworte
 - Zwei RoRo-Liegeplätze mit Klappenrampen für die Linien nach Dänemark, Schweden und Norwegen — das eigentliche Geschäft des Hafens
