@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Rennstrecke in 3D</title>
-<meta name="claude:search" content="3D-Modell einer Rennstrecke zum Drehen und Abfahren: ein Oval von 1,5 Meilen mit Infield-Kurs, Boxengasse, Garagen und Victory Lane. Man wählt Blickwinkel oder fährt eine Runde mit.">
+<meta name="claude:search" content="3D-Modell einer Rennstrecke zum Drehen und Abfahren: ein Oval von 1,5 Meilen mit Infield-Kurs, Boxengasse, Garagen und Victory Lane. Man wählt Blickwinkel oder fährt im NASCAR oder IndyCar mit, mit Tempo, Gang, Gas und Bremse.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 *{box-sizing:border-box}html,body{height:100%}
@@ -12,10 +12,18 @@ p{margin:0;max-width:34em}
 nav{position:fixed;left:0;right:0;bottom:0;padding:12px 16px 16px;display:flex;flex-wrap:wrap;gap:8px}
 button{font:600 16px/1 "Barlow",system-ui,sans-serif;min-height:44px;padding:0 14px;border:0;border-radius:6px;background:#fff;color:#14202b;cursor:pointer}
 button[aria-pressed=true]{background:#c8372d;color:#fff}
+[hidden]{display:none!important}
+#h{position:fixed;right:16px;top:84px;width:190px;padding:12px 14px;border-radius:8px;background:rgba(16,22,28,.82);color:#fff;pointer-events:none;font-variant-numeric:tabular-nums}
+#h b{font-size:44px;line-height:1;font-weight:700}#h div{display:flex;justify-content:space-between;align-items:baseline}
+#h i{display:block;height:10px;margin:3px 0 6px;border-radius:3px;background:rgba(255,255,255,.18);overflow:hidden}
+#h u{display:block;height:100%;width:100%;transform-origin:0 0;transform:scaleX(0);background:#41b86a}#h #br{background:#e5463b}
+@media(max-width:600px){#h{top:112px;width:160px;padding:8px 12px;font-size:14px}#h b{font-size:36px}nav:not(.w){flex-wrap:nowrap;overflow-x:auto}nav button{flex:none}}
 button:focus-visible{outline:3px solid #14202b;outline-offset:2px}
 </style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap"></head><body>
 <div id="v"></div>
 <header><h1>Rennstrecke in 3D</h1><p id="t">Modell wird geladen …</p></header>
+<section id="h" hidden><div><b id="km">0</b><span>km/h</span></div><div><span>Gang</span><span id="ga">1</span></div>
+Gas<i><u id="gs"></u></i>Bremse<i><u id="br"></u></i><div><span>Runde</span><span id="rz">0,0</span></div><div><span>Letzte</span><span id="lz">–</span></div></section>
 <nav id="n"></nav>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
@@ -23,22 +31,26 @@ button:focus-visible{outline:3px solid #14202b;outline-offset:2px}
 <script>
 {
 const glb="@@GLB@@";
+const F=@@FAHRT@@;
 const el=document.getElementById('v'),txt=document.getElementById('t'),nav=document.getElementById('n');
 const HILFE='Ziehen dreht, zwei Finger zoomen und verschieben.';
 const R=new THREE.WebGLRenderer({antialias:true,logarithmicDepthBuffer:true});
 R.outputEncoding=THREE.sRGBEncoding;R.setPixelRatio(Math.min(2,devicePixelRatio));el.appendChild(R.domElement);
 const S=new THREE.Scene();S.background=new THREE.Color(0xa9cbe3);
-const C=new THREE.PerspectiveCamera(45,1,.5,6000),O=new THREE.OrbitControls(C,R.domElement);
+const C=new THREE.PerspectiveCamera(45,1,.1,6000),O=new THREE.OrbitControls(C,R.domElement);
 O.maxPolarAngle=1.54;O.maxDistance=2600;O.minDistance=15;
 S.add(new THREE.HemisphereLight(0xffffff,0x9a9a80,.75));
 const L=new THREE.DirectionalLight(0xfff4e0,.75);L.position.set(-500,500,700);S.add(L);
-const bahn={};let fahrt=null,letzt=0,wahl=null;
+const $=i=>document.getElementById(i),dez=(x,n=1)=>x.toLocaleString('de-DE',{minimumFractionDigits:n,maximumFractionDigits:n});
+let fahrt=null,letzt=0,wahl=null,wagen='NASCAR';
 const BL={
  'Übersicht':()=>[[0,620,820],[0,0,20]],
  'Von oben':()=>[[0,1250,1],[0,0,0]],
  'Start/Ziel':()=>[[-150,22,300],[60,0,225]],
  'Boxen':()=>[[25,48,318],[-45,0,150]],
  'Garagen':()=>[[-30,20,215],[-125,2,130]],
+ 'Hospitality':()=>[[20,42,235],[95,0,105]],
+ 'Rahmenserien':()=>[[-215,48,205],[-275,0,105]],
  'Schikane':()=>[[-60,28,-125],[-140,0,-225]],
  'Steilkurve':()=>[[395,5,120],[462,4,0]]
 };
@@ -46,28 +58,51 @@ function groesse(){const w=innerWidth,h=innerHeight;R.setSize(w,h);C.aspect=w/h;
 function blick(n){const [p,z]=BL[n]();fahrt=null;O.enabled=true;C.up.set(0,1,0);C.fov=45;C.updateProjectionMatrix();
  const weit=/bersicht|oben/.test(n),hoch=weit&&C.aspect<1,f=hoch?Math.max(1,.75/C.aspect):weit?Math.max(1,1.45/C.aspect):1;
  if(hoch)p.reverse();
- O.target.set(...z);C.position.set(...p).multiplyScalar(f);O.maxDistance=6000;O.update();txt.textContent=HILFE;markiere(n)}
-function markiere(n){wahl=n;for(const b of nav.children)b.setAttribute('aria-pressed',b.textContent===n)}
-function mitte(o){const a=o.geometry.attributes.position,q=[];for(let i=0;i<a.count;i+=2)q.push(new THREE.Vector3((a.getX(i)+a.getX(i+1))/2,(a.getY(i)+a.getY(i+1))/2,(a.getZ(i)+a.getZ(i+1))/2));return q}
-function weg(p){const k=[0];for(let i=1;i<p.length;i++)k.push(k[i-1]+p[i].distanceTo(p[i-1]));return{p,k,l:k[k.length-1]}}
-function ort(w,s){s=((s%w.l)+w.l)%w.l;let a=0,b=w.k.length-1;while(b-a>1){const m=(a+b)>>1;w.k[m]<=s?a=m:b=m}
- return w.p[a].clone().lerp(w.p[b],(s-w.k[a])/((w.k[b]-w.k[a])||1))}
-function fahre(n,tempo){O.enabled=false;C.fov=65;C.updateProjectionMatrix();fahrt={w:bahn[n],s:0,tempo};markiere(n);
- txt.textContent=`Mitfahrt mit ${tempo} km/h, gleichmäßig. Eine Runde: ${(bahn[n].l/1000).toLocaleString('de-DE',{maximumFractionDigits:2})} km.`}
-function bild(t){const dt=Math.min(.1,(t-letzt)/1000);letzt=t;
- if(fahrt){fahrt.s+=fahrt.tempo/3.6*dt;const a=ort(fahrt.w,fahrt.s),b=ort(fahrt.w,fahrt.s+22);C.up.set(0,1,0);C.position.copy(a);C.position.y+=2.2;C.lookAt(b.x,b.y+1.4,b.z)}
- else O.update();R.render(S,C)}
+ O.target.set(...z);C.position.set(...p).multiplyScalar(f);O.maxDistance=6000;O.update();txt.textContent=HILFE;markiere(n);zeige()}
+function markiere(n){wahl=n;for(const b of nav.children)b.setAttribute('aria-pressed',b.textContent===n);}
+// Karosserie vor der Kamera: Haube oder Nase mit Vorderrädern
+const autos={};
+function bauteil(g,geo,farbe,x,y,z,q){const m=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:new THREE.Color(farbe).convertSRGBToLinear(),roughness:.6}));m.position.set(x,y,z);if(q)m.rotation.set(...q);g.add(m)}
+{const n=autos.NASCAR=new THREE.Group(),i=autos.IndyCar=new THREE.Group();
+ bauteil(n,new THREE.BoxGeometry(1.7,.1,1.7),0xc8372d,0,.8,-1.75,[-.06,0,0]);bauteil(n,new THREE.BoxGeometry(.34,.11,1.7),0xf2f2ee,0,.803,-1.75,[-.06,0,0]);
+ bauteil(n,new THREE.BoxGeometry(2.6,.7,.5),0x15181c,0,.52,-.68);
+ for(const s of [-1,1])bauteil(n,new THREE.BoxGeometry(.07,1.1,.07),0x15181c,s*.88,1.35,-.75,[.5,0,0]);
+ bauteil(i,new THREE.BoxGeometry(.42,.2,1.9),0x294a78,0,.5,-1.7,[-.09,0,0]);bauteil(i,new THREE.BoxGeometry(1.8,.05,.35),0xf2f2ee,0,.2,-2.9);
+ for(const s of [-1,1]){const r=new THREE.CylinderGeometry(.33,.33,.3,20);r.rotateZ(Math.PI/2);bauteil(i,r,0x17191c,s*.82,.33,-2.1);bauteil(i,new THREE.BoxGeometry(.5,.04,.06),0x15181c,s*.45,.42,-2.05)}
+ for(const g of [n,i]){g.visible=false;S.add(g)}}
+const V=(w,i)=>{const n=w.x.length;i=(i%n+n)%n;return new THREE.Vector3(w.x[i],w.z[i],-w.y[i])};
+// Punkt der Ideallinie bei Index i + f, weich durch die Nachbarpunkte
+function ort(w,k){const i=Math.floor(k),f=k-i,a=V(w,i-1),b=V(w,i),c=V(w,i+1),d=V(w,i+2),g=(p,q,r,s)=>.5*(2*q+(r-p)*f+(2*p-5*q+4*r-s)*f*f+(3*q-p-3*r+s)*f*f*f);
+ return new THREE.Vector3(g(a.x,b.x,c.x,d.x),g(a.y,b.y,c.y,d.y),g(a.z,b.z,c.z,d.z))}
+function zeige(){for(const b of nav.children){const f=!!b.dataset.f;b.hidden=fahrt?!f:!!b.dataset.nur}nav.classList.toggle('w',!!fahrt);$('h').hidden=!fahrt;for(const n in autos)autos[n].visible=!!fahrt&&n===wagen;
+ const b=$('wa');b.textContent='Wagen: '+wagen}
+function fahre(n){O.enabled=false;C.fov=C.aspect<1?78:62;C.updateProjectionMatrix();const w=F.wege[n];
+ fahrt={n,w,p:w.wagen[wagen],phase:'start',t:-1.2,last:null,nick:0};markiere(n+' fahren');zeige();
+ txt.textContent=`${wagen} auf dem ${n==='Oval'?'Oval':'Infield-Kurs'}, Start aus dem Stand. Fliegende Runde: ${dez(fahrt.p.flug.t[w.x.length])} s.`}
+function mitfahrt(dt){const f=fahrt,w=f.w,N=w.x.length;f.t+=dt;let q=f.p[f.phase];
+ if(f.t>=q.t[N]){f.last=q.t[N];f.t-=q.t[N];f.phase='flug';q=f.p.flug}
+ const t=Math.max(0,f.t);let a=0,b=N;while(b-a>1){const m=(a+b)>>1;q.t[m]<=t?a=m:b=m}
+ // innerhalb eines Abschnitts gleichmäßig beschleunigt
+ const v0=q.v[a],v1=a+1<N?q.v[a+1]:f.p.flug.v[0],T=q.t[a+1]-q.t[a],z=(t-q.t[a])/T,v=v0+(v1-v0)*z,k=a+(v0*z+(v1-v0)*z*z/2)/((v0+v1)/2||1),i=Math.floor(k)%N,fr=k-Math.floor(k);
+ const ds=V(w,a).distanceTo(V(w,a+1)),pos=ort(w,k),vor=ort(w,k+3/ds).sub(ort(w,k-1/ds)).normalize(),li=new THREE.Vector3(vor.z,0,-vor.x).normalize();
+ const bank=w.b[i]+(w.b[(i+1)%N]-w.b[i])*fr,auf=li.clone().multiplyScalar(Math.sin(bank)).add(new THREE.Vector3(0,Math.cos(bank),0)).normalize();
+ const ax=t>0&&f.t>0?(v1-v0)/T:0;f.nick+=(Math.max(-1,Math.min(1,ax/14))*.022-f.nick)*Math.min(1,dt*6);
+ const car=autos[wagen],h=vor.clone().multiplyScalar(-1),re=new THREE.Vector3().crossVectors(auf,h).normalize();h.crossVectors(re,auf);
+ car.position.copy(pos);car.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(re,auf,h));car.rotateX(f.nick);
+ C.position.copy(pos).addScaledVector(auf,F.wagen[wagen].auge);C.up.copy(auf);
+ const ziel=ort(w,k+(9+v*.32)/ds).addScaledVector(auf,F.wagen[wagen].auge*.75);C.lookAt(ziel);C.rotateX(f.nick);
+ const pe=f.t<0?0:q.p[a],g=F.wagen[wagen].gaenge.findIndex(x=>v<x);
+ $('km').textContent=Math.round(v*3.6);$('ga').textContent=g<0?F.wagen[wagen].gaenge.length:g+1;$('gs').style.transform=`scaleX(${Math.max(0,pe)})`;$('br').style.transform=`scaleX(${Math.max(0,-pe)})`;
+ $('rz').textContent=dez(t)+' s';$('lz').textContent=f.last?dez(f.last)+' s':'–'}
+function bild(t){const dt=Math.min(.5,(t-letzt)/1000);letzt=t;if(fahrt)mitfahrt(dt);else O.update();R.render(S,C)}
 const roh=Uint8Array.from(atob(glb),c=>c.charCodeAt(0));
 new THREE.GLTFLoader().parse(roh.buffer,'',g=>{
- let ov,inf;
- g.scene.traverse(o=>{if(!o.isMesh)return;if(o.name==='Oval')ov=o;if(o.name==='Infield-Kurs')inf=o});
  S.add(g.scene);
- const po=mitte(ov),pi=mitte(inf);bahn['Oval fahren']=weg(po);
- const nah=q=>po.reduce((m,p,i)=>p.distanceTo(q)<po[m].distanceTo(q)?i:m,0);
- const ab=nah(pi[0]),zu=nah(pi[pi.length-1]);
- bahn['Infield fahren']=weg([...po.slice(0,ab),...pi,...po.slice(zu+1)]);
- for(const n in BL){const b=document.createElement('button');b.textContent=n;b.onclick=()=>blick(n);nav.append(b)}
- for(const [n,t] of [['Oval fahren',250],['Infield fahren',110]]){const b=document.createElement('button');b.textContent=n;b.onclick=()=>fahre(n,t);nav.append(b)}
+ const kn=(n,f,d)=>{const b=document.createElement('button');b.textContent=n;b.onclick=f;Object.assign(b.dataset,d||{});nav.append(b);return b};
+ for(const n in F.wege)kn(n+' fahren',()=>fahre(n),{f:1});
+ kn('',()=>{wagen=wagen==='NASCAR'?'IndyCar':'NASCAR';if(fahrt)fahre(fahrt.n);else zeige()},{f:1}).id='wa';
+ for(const n in BL)kn(n,()=>blick(n));
+ kn('Aussteigen',()=>blick('Übersicht'),{f:1,nur:1});
  groesse();addEventListener('resize',()=>{groesse();if(!fahrt&&/bersicht|oben/.test(wahl))blick(wahl)});blick('Übersicht');R.setAnimationLoop(bild);
 },e=>{txt.textContent='Das Modell konnte nicht geladen werden.';console.error(e)});
 }

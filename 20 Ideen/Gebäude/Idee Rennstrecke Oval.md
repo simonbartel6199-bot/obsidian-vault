@@ -18,8 +18,12 @@ tags: [idee]
 
 „Als Nächstes kommt die Boxenanlage im typischen Layout und Design der amerikanischen ovale“ (Simon, 30.12.2026)
 
+„Kannst du die Fahrt in realistischer Geschwindigkeit mit beschleunigen und bremsen und so machen?“ (Simon, 30.12.2026)
+
+„Den Anzeigeturm machen wir an die boxenausfahrt, dann brauchen wir noch Hospitality und so im Boxen Gelände. Dazu natürlich auch Stellfläche und Platz für Zelte für Rahmenserien“ (Simon, 30.12.2026)
+
 ## Stand
-Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
+Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
 ![[Lageplan.svg]]
 
@@ -64,15 +68,25 @@ Wie auf amerikanischen Ovalen ist die Boxengasse offen und hat keine Boxengebäu
 | 1, 2 | Garage A und B | je 85 × 24,4 m | 5 m, First 6,6 m | flache Halle, 20 Tore je Längsseite, also 40 Plätze je Halle |
 | 3 | Technische Abnahme | 18 × 30 m | 6 m | Halle zum Durchfahren, zwei Tore je Seite |
 | 4 | Victory Lane | 26 × 18 m | Rückwand 6,6 m | Boden im Schachbrett, rote Bühne |
-| 5 | Medienzentrum | 35 × 20 m | 7,5 m | zwei Geschosse mit Fensterbändern |
-| 6 | Reifenservice | 17 × 11 m | 4,5 m | drei Tore zur Boxengasse |
-| 7 | Tankstelle | 20 × 12 m | 5 m | offenes Dach, drei Säulen |
-| 8 | Infield Care Center | 26 × 15 m | 4,5 m | rotes Kreuz zur Strecke |
-| 9 | Hubschrauberlandeplatz | 26 × 26 m | | beim Care Center |
-| 10 | Anzeigeturm | 3,2 × 3,2 m | 33,6 m | dunkel mit gelben Anzeigen |
+| 5 | Hospitality-Haus | 56 × 18 m | 8 m | zwei Geschosse mit Glasfront, Balkon zur Boxengasse, Dachterrasse mit roten Zeltdächern |
+| 6 | Medienzentrum | 35 × 20 m | 7,5 m | zwei Geschosse mit Fensterbändern |
+| 7 | Reifenservice | 17 × 11 m | 4,5 m | drei Tore zur Boxengasse |
+| 8 | Tankstelle | 20 × 12 m | 5 m | offenes Dach, drei Säulen |
+| 9 | Kantine | 26 × 18 m | 4,5 m | ein Geschoss mit Fensterband |
+| 10 | Infield Care Center | 26 × 15 m | 4,5 m | rotes Kreuz zur Strecke |
+| 11 | Hubschrauberlandeplatz | 26 × 26 m | | beim Care Center |
+| 12, 13 | Sanitärhaus Ost und West | je 14 × 7 m | 3,5 m | West beim Fahrerlager der Rahmenserien |
+| 14 | Anzeigeturm | 3,2 × 3,2 m | 33,6 m | an der Boxenausfahrt, dunkel mit gelben Anzeigen |
+
+### Flächen
+| Fläche | Platz für | Lage |
+|---|---|---|
+| Fahrerlager der Rahmenserien | 21 Teams in drei Reihen, je 13 × 20 m mit Transporter und Zelt 8 × 14 m | westlich der Garagen, nahe der Boxeneinfahrt |
+| Hospitality-Zelte | 6 Zelte zu je 20 × 15 m | im Nordosten |
+| Wohnmobile der Fahrer | 20 Plätze | zwischen Medienzentrum und Hospitality-Zelten |
+| Transporter der Hauptserie | 40 Plätze | nördlich der Garagen |
 
 - **Design:** weiße Hallen, flache Metalldächer, rotes Band an den Garagen.
-- **Transporter:** Reihe mit 40 Stellplätzen nördlich der Garagen.
 - **Starterstand:** über der Außenmauer an Start/Ziel.
 
 ## Infield-Kurs
@@ -100,6 +114,22 @@ Der Kurs verlässt die Zielgerade 262 m nach Start/Ziel, kurz hinter der Boxenau
 
 **Busstopp-Schikane (Kurve 12 bis 15).** Sie liegt vor T3, nach rund 185 m Geradeausfahrt ab Kurve 11. Der Kurs schwenkt nach links vom Oval, läuft ein kurzes Stück parallel dazu und kommt vor der Steilkurve zurück. Der Versatz beträgt 32 m, zwischen Schikane und Apron bleiben 12 m Grün *(Entwurf)*. Auf dem Oval fährt man daran vorbei.
 
+## Mitfahrt
+In der 3D-Ansicht fährt man im NASCAR oder IndyCar mit, erst aus dem Stand, dann in fliegenden Runden. Das Tempo ist berechnet: aus Haftung, Abtrieb, Luftwiderstand, Motorleistung und Überhöhung auf der Ideallinie. Reifenverschleiß, Verkehr und Schaltpausen fehlen. Die Fahrzeugwerte sind geschätzt und am Oval so eingestellt, dass sie zu echten Qualifikationsrunden passen *(Entwurf)*.
+
+| Kurs | Wagen | Fliegende Runde | Schnitt | Schnellste und langsamste Stelle |
+|---|---|---|---|---|
+| Oval | NASCAR | 29,5 s | 291 km/h | 307 und 281 km/h |
+| Oval | IndyCar | 24,2 s | 355 km/h | durchgehend Vollgas, 355 km/h |
+| Infield | NASCAR | 82,2 s | 149 km/h | 288 und 66 km/h |
+| Infield | IndyCar | 66,5 s | 184 km/h | 314 und 79 km/h |
+
+**Zum Vergleich:**
+- NASCAR in Charlotte, Oval mit 1,5 Meilen: 29,532 s, 294 km/h (Pole 2025). [NASCAR](https://www.nascar.com/news-media/2025/05/24/charlotte-coca-cola-600-practice-qualifying-recap/)
+- IndyCar in Texas: 354 km/h (Pole 2023). [IndyCar](https://www.indycar.com/news/2023/04/04-01-texas-qualifying)
+- NASCAR auf dem Charlotte-Roval, einem anderen Kurs: 154 km/h (Pole 2025). [Motorsport.com](https://au.motorsport.com/nascar-cup/news/tyler-reddick-shane-van-gisbergen-charlotte-roval-nascar-pole/10765151/)
+- Für den IndyCar auf dem Infield-Kurs gibt es keinen Vergleichswert.
+
 ## Reale Vorbilder
 Kein Kanon, nur zur Orientierung.
 
@@ -118,6 +148,7 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 | `rennstrecke.py` | die Strecke als Skript; alle Maße stehen oben im Block `MASSE` |
 | `Rennstrecke.glb` | das 3D-Modell, 1 Einheit = 1 m |
 | `Lageplan.svg`, `Boxenplan.svg` | die Pläne oben, 1 Einheit = 1 m |
+| `runde.py` | Ideallinie und Tempo der Mitfahrt, wird von `rennstrecke.py` benutzt |
 | `ansicht_vorlage.html` | Vorlage für die 3D-Ansicht im Browser |
 
 - **Ändern:** Maß im Block `MASSE` ändern, `python3 rennstrecke.py` starten, dann die Werte in dieser Notiz nachziehen. Modell, Plan und die Ansicht `Rennstrecke_3D.html` entstehen neu.

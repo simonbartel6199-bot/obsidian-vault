@@ -30,22 +30,32 @@ BOX_EIN, BOX_VON, BOX_BIS, BOX_AUS = -430.0, -285.0, 140.0, 240.0  # Meter ab St
 STAND_TIEFE = 5.2              # Standplatz aus Beton an der Boxenmauer
 BOXENMAUER_HOEHE, BOXENMAUER_DICKE = 0.9, 0.5   # auf der Infield-Seite
 CREW_STREIFEN = 8.0            # Beton hinter der Mauer
-HOF_WEST, HOF_OST, HOF_NORD = -215.0, 155.0, -62.0   # befestigter Hof hinter den Boxen
+HOF_WEST, HOF_OST, HOF_NORD = -326.0, 206.0, -62.0   # befestigter Hof hinter den Boxen
+HOF_ZUSATZ = (60.0, 206.0, -62.0, -30.0)             # Hospitality-Dorf im Nordosten
 # Bauten: Name, Mitte x, Mitte y, Länge Ost-West, Breite Nord-Süd, Höhe der Wand
 BAUTEN = [
     ("Garage A", -128, -160, 85.0, 24.4, 5.0),
     ("Garage B", -128, -117, 85.0, 24.4, 5.0),
     ("Technische Abnahme", -52, -118, 18, 30, 6.0),
     ("Victory Lane", 0, -168, 26, 18, 0.0),
-    ("Medienzentrum", 58, -164, 35, 20, 7.5),
-    ("Reifenservice", 48, -118, 17, 11, 4.5),
+    ("Hospitality-Haus", 56, -165, 56, 18, 8.0),
+    ("Medienzentrum", 90, -118, 35, 20, 7.5),
+    ("Reifenservice", 50, -118, 17, 11, 4.5),
     ("Tankstelle", 12, -118, 20, 12, 5.0),
-    ("Infield Care Center", 112, -158, 26, 15, 4.5),
-    ("Hubschrauberlandeplatz", 122, -108, 26, 26, 0.0),
-    ("Anzeigeturm", 28, -190, 3.2, 3.2, 32.0),
+    ("Kantine", 115, -162, 26, 18, 4.5),
+    ("Infield Care Center", 168, -152, 26, 15, 4.5),
+    ("Hubschrauberlandeplatz", 172, -115, 26, 26, 0.0),
+    ("Sanitärhaus Ost", 12, -84, 14, 7, 3.5),
+    ("Sanitärhaus West", -212, -146, 7, 14, 3.5),
+    ("Anzeigeturm", 172, -186, 3.2, 3.2, 32.0),
 ]
 GARAGEN_TORE = 20              # je Längsseite, also 40 Plätze je Halle
 TRUCKS = 40                    # Stellplätze der Transporter nördlich der Garagen
+# Fahrerlager der Rahmenserien: Reihen aus Transporter mit Zelt (erstes x, y der Mitte, Anzahl)
+RAHMEN_REIHEN = [(-318, -76, 7), (-318, -106, 7), (-318, -136, 7)]
+RAHMEN_PLATZ = (13.0, 20.0)    # Breite und Tiefe je Team
+WOHNMOBILE = (44, -88, 20)     # erstes x, y der Mitte, Anzahl; je 8 m
+HOSPITALITY_ZELTE = (74, -46, 6)   # erstes x der Mitte, y, Anzahl; je 20 x 15 m
 INFIELD_BREITE = 12.0
 INFIELD_AB = 262.0             # hier verlässt der Kurs die Zielgerade
 INFIELD_ZURUECK_X = -190.0     # ab hier bleibt er auf dem Oval (nach der Schikane)
@@ -258,10 +268,38 @@ BETON, HOF, BLECH, GELB = (.74, .73, .70), (.47, .48, .50), (.70, .73, .76), (1,
 def mauer_d(): return BOX_ABSTAND + BOX_BREITE / 2
 
 
+def hof_d(s): return box_d(s) + box_b(s) / 2 + BOXENMAUER_DICKE + CREW_STREIFEN
+
+
 def hof_s():
-    """Stationen, an denen die Hinterkante des Crew-Streifens zwischen HOF_WEST und HOF_OST liegt."""
-    d = mauer_d() + BOXENMAUER_DICKE + CREW_STREIFEN
-    return [s for s in linie(-320, 260) if HOF_WEST <= quer(s, d)[0] <= HOF_OST]
+    """Stationen, an denen die Südkante des Hofs zwischen HOF_WEST und HOF_OST liegt."""
+    return [s for s in linie(-430, 300) if HOF_WEST <= quer(s, hof_d(s))[0] <= HOF_OST]
+
+
+def zelt(name, farbe, x0, x1, y0, y1, hoch, first, wand=None):
+    dach(name, farbe, x0, x1, y0, y1, hoch, first)
+    for x in (x0 + .1, x1 - .1):
+        for y in (y0 + .1, y1 - .1): quader(name, WEISS, x - .08, x + .08, y - .08, y + .08, 0, hoch)
+    if wand: quader(name, wand, x0 + .3, x1 - .3, y0 + .3, y1 - .3, 0, hoch - .4)
+
+
+def stellflaechen():
+    b, tief = RAHMEN_PLATZ
+    farben = (ROT, (.16, .27, .47), WEISS, GELB, (.20, .45, .33))
+    for r, (x, y, n) in enumerate(RAHMEN_REIHEN):
+        for i in range(n):
+            a, f = x + i * b, farben[(i + 2 * r) % 5]
+            quader("Rahmenserien", WEISS, a + .6, a + 3.2, y - 9, y + 5, .9, 4.0)
+            quader("Rahmenserien", f, a + .7, a + 3.1, y + 5.4, y + 9, .5, 3.3)
+            zelt("Rahmenserien", f, a + 3.6, a + 11.6, y - 9, y + 5, 3.0, 1.4)
+        for i in range(n + 1): quader("Rahmenserien", WEISS, x + i * b - .08, x + i * b + .08, y - tief / 2, y + tief / 2, 0, .06)
+    x, y, n = WOHNMOBILE
+    for i in range(n):
+        quader("Wohnmobile", (WEISS, BLECH, (.62, .56, .48))[i % 3], x + 8 * i + 1, x + 8 * i + 3.6, y - 6, y + 6, .5, 3.6)
+        quader("Wohnmobile", DUNKEL, x + 8 * i + .97, x + 8 * i + 3.63, y - 5.5, y + 6.03, 1.9, 2.8)
+        quader("Wohnmobile", ROT if i % 2 else (.16, .27, .47), x + 8 * i + 3.6, x + 8 * i + 6.4, y - 3, y + 3, 2.7, 2.8)
+    x, y, n = HOSPITALITY_ZELTE
+    for i in range(n): zelt("Hospitality-Zelte", WEISS, x + 24 * i - 10, x + 24 * i + 10, y - 7.5, y + 7.5, 3.6, 2.6, GLAS)
 
 
 def boxenanlage():
@@ -279,7 +317,10 @@ def boxenanlage():
         band("Boxenmauer", WEISS, [quer(s, *a) for s in W], [quer(s, *b) for s in W])
     band("Crew-Streifen", BETON, [quer(s, d3, .05) for s in W], [quer(s, d2, .05) for s in W])
     H = hof_s()
-    band("Hof", HOF, [(quer(s, d3)[0], HOF_NORD, 0) for s in H], [quer(s, d3, 0) for s in H])
+    band("Hof", HOF, [(quer(s, hof_d(s))[0], HOF_NORD, 0) for s in H], [quer(s, hof_d(s), 0) for s in H])
+    u0, u1, v0, v1 = HOF_ZUSATZ
+    TEILE.append(("Hof", HOF, [(u0, v0, 0), (u1, v0, 0), (u1, v1, 0), (u0, v1, 0)], [(0, 1, 2), (0, 2, 3)]))
+    stellflaechen()
     # Kommandostände hinter der Mauer, einer je Standplatz
     for i in range(BOX_PLAETZE):
         x, y, w = oval(s0 + (i + .5) * PLATZ_S)
@@ -332,11 +373,20 @@ def boxenanlage():
                 for z in (.9, 4.4): quader(name + " Glas", GLAS, x0 + 1, x1 - 1, y0 - .06, y1 + .06, z, z + 2.2)
             elif name == "Technische Abnahme":
                 for a in (x0 + 2, cx + 1.5): quader(name + " Tore", DUNKEL, a, a + 5.5, y0 - .06, y1 + .06, .02, 4.3)
+            elif name == "Hospitality-Haus":
+                for z in (.5, 4.3): quader(name + " Glas", GLAS, x0 + .8, x1 - .8, y0 - .06, y1 + .06, z, z + 2.9)
+                quader(name + " Balkon", BLECH, x0, x1, y0 - 2.5, y0, 3.7, 3.9)
+                quader(name + " Balkon", GLAS, x0, x1, y0 - 2.5, y0 - 2.4, 3.9, 4.9)
+                for a in ((x0, x1, y0, y0 + .12), (x0, x1, y1 - .12, y1), (x0, x0 + .12, y0, y1), (x1 - .12, x1, y0, y1)):
+                    quader(name + " Terrasse", GLAS, *a, hoch + .5, hoch + 1.6)
+                for i in range(5): zelt(name + " Terrasse", ROT, x0 + 3 + 10.5 * i, x0 + 11 + 10.5 * i, y0 + 5, y1 - 5, hoch + 3.2, 1.2)
+            elif name.startswith("Sanit"):
+                quader(name + " Tueren", DUNKEL, *((x0 + 2, x1 - 2, y0 - .05, y1 + .05) if l > b else (x0 - .05, x1 + .05, y0 + 2, y1 - 2)), .1, 2.2)
             elif name == "Reifenservice":
                 for i in range(3): quader(name + " Tore", DUNKEL, x0 + 1 + 5.2 * i, x0 + 5.4 + 5.2 * i, y0 - .06, y0, .02, 3.3)
             else:
                 quader(name + " Glas", GLAS, x0 + 1, x1 - 1, y0 - .06, y1 + .06, 1, 2.6)
-                quader(name + " Kreuz", ROT, cx - .4, cx + .4, y0 - .2, y0, 2.75, 4.35); quader(name + " Kreuz", ROT, cx - .8, cx + .8, y0 - .2, y0, 3.15, 3.95)
+                if name == "Infield Care Center": quader(name + " Kreuz", ROT, cx - .4, cx + .4, y0 - .2, y0, 2.75, 4.35); quader(name + " Kreuz", ROT, cx - .8, cx + .8, y0 - .2, y0, 3.15, 3.95)
     # Transporter in einer Reihe nördlich der Garagen
     for i in range(TRUCKS):
         x = -210 + i * 4.4
@@ -451,7 +501,6 @@ def svg():
         x, y, _ = quer(s, -34); text(x, y - 6, f"T{n}", 20, fett=b)
     text(0, quer(0, -30)[1] - 8, "Start/Ziel, Fahrtrichtung →", 15, fett=b)
     text(0, YG + 22, "← Gegengerade", 15, fett=b)
-    text(62, HOF_NORD - 22, "Boxenanlage", 15)
     for k in KURVEN:
         (sx, sy), (mx, my) = k["scheitel"], k["mitte"]
         r = math.dist((sx, sy), (mx, my)); q = 21 / r
@@ -460,7 +509,7 @@ def svg():
         if k["nr"] == len(INFIELD): x, y = sx - 26, sy - 20
         if k["nr"] in (len(INFIELD) + 1, len(INFIELD) + 4): y = YG + 24
         text(x, y - 5, str(k["nr"]), 15, "#a3231a", b)
-    text(0, -332, "Rot: Infield-Kurs mit Kurvennummern. Norden ist oben.", 14)
+    text(0, -332, "Rot: Infield-Kurs mit Kurvennummern. Unten im Infield: Boxenanlage. Norden ist oben.", 14)
     o.append('<path d="M-540 330v8h100v-8" fill="none" stroke="#1d2126" stroke-width="2"/>'); text(-490, -326, "100 m", 14)
     return "\n".join(o + ["</svg>\n"])
 
@@ -469,7 +518,9 @@ def bauten_svg(f):
     s0 = box_start(); W = linie(s0, s0 + BOX_PLAETZE * PLATZ_S); H = hof_s(); m = mauer_d()
     flaeche = lambda a, b, farbe: f'<polygon points="{f(a + b[::-1])}" fill="{farbe}"/>'
     d3 = m + BOXENMAUER_DICKE + CREW_STREIFEN
-    o = [flaeche([(quer(s, d3)[0], HOF_NORD) for s in H], [quer(s, d3) for s in H], "#d5d6d8"),
+    u0, u1, v0, v1 = HOF_ZUSATZ
+    o = [flaeche([(quer(s, hof_d(s))[0], HOF_NORD) for s in H], [quer(s, hof_d(s)) for s in H], "#d5d6d8"),
+         f'<rect x="{u0}" y="{-v1}" width="{u1 - u0}" height="{v1 - v0 + .5}" fill="#d5d6d8"/>',
          flaeche([quer(s, m) for s in W], [quer(s, d3) for s in W], "#e9e6dd"),
          flaeche([quer(s, m - STAND_TIEFE) for s in W], [quer(s, m) for s in W], "#f3f1ea")]
     for i in range(BOX_PLAETZE + 1):
@@ -477,6 +528,14 @@ def bauten_svg(f):
         o.append(f'<path d="M{a[0]:.1f} {-a[1]:.1f}L{b[0]:.1f} {-b[1]:.1f}" stroke="#666" stroke-width=".35"/>')
     o.append(f'<polyline points="{f([quer(s, m + BOXENMAUER_DICKE / 2) for s in W])}" fill="none" stroke="#1d2126" stroke-width="1"/>')
     o.append(f'<rect x="-210" y="69" width="{TRUCKS * 4.4 - 1.8:.1f}" height="21" fill="#a9adb3"/>')
+    for x, y, n in RAHMEN_REIHEN:
+        for i in range(n):
+            a = x + i * RAHMEN_PLATZ[0]
+            o.append(f'<path d="M{a + .6:.1f} {-y - 9}h2.6v18h-2.6z" fill="#a9adb3"/><path d="M{a + 3.6:.1f} {-y - 5}h8v14h-8z" fill="#e2a93b"/>')
+    x, y, n = WOHNMOBILE
+    o += [f'<path d="M{x + 8 * i + 1} {-y - 6}h2.6v12h-2.6z" fill="#8a7d6b"/>' for i in range(n)]
+    x, y, n = HOSPITALITY_ZELTE
+    o += [f'<path d="M{x + 24 * i - 10} {-y - 7.5}h20v15h-20z" fill="#e2a93b"/>' for i in range(n)]
     for name, cx, cy, l, b, _ in BAUTEN:
         farbe = "#c8372d" if name in ("Victory Lane", "Anzeigeturm") else "#f3f1ea" if name.startswith("Hub") else "#3c5a78"
         o.append(f'<rect x="{cx - l / 2:.1f}" y="{-cy - b / 2:.1f}" width="{l}" height="{b}" fill="{farbe}"/>')
@@ -488,22 +547,26 @@ def boxenplan():
     voll = svg().split("\n")
     kopf = next(i for i, z in enumerate(voll) if z.startswith("<title>"))
     ende = next(i for i, z in enumerate(voll) if z.startswith("<text"))
-    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="-310 40 520 262" font-family="Helvetica,Arial,sans-serif">',
+    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="-345 10 570 304" font-family="Helvetica,Arial,sans-serif">',
          voll[kopf].replace("Lageplan Rennstrecke", "Boxenplan")] + voll[kopf + 1:ende]
     def text(x, y, t, g=7, farbe="#1d2126", mehr='text-anchor="middle"'):
         o.append(f'<text x="{x:.1f}" y="{-y:.1f}" font-size="{g}" fill="{farbe}" {mehr}>{t}</text>')
     for i, (name, cx, cy, l, b, _) in enumerate(BAUTEN, 1):
         if name == "Anzeigeturm": text(cx + 7, cy - 2.5, str(i), 8, mehr='text-anchor="middle" font-weight="700"')
+        elif name.startswith("Sanit"): text(cx, cy - 2, str(i), 5.5, "#fff", 'text-anchor="middle" font-weight="700"')
         else: text(cx, cy - 3, str(i), 9, "#1d2126" if name.startswith("Hub") else "#fff", 'text-anchor="middle" font-weight="700"')
     text(-210 + TRUCKS * 2.2, -82, "Transporter", 7)
+    text(-272, -63.5 - 28.3, "Fahrerlager der Rahmenserien", 6)
+    text(WOHNMOBILE[0] + 80, WOHNMOBILE[1] + 9, "Wohnmobile der Fahrer", 6)
+    text(134, -60, "Hospitality-Zelte", 6)
     x, y, w = oval(-150); g = math.degrees(-w)
     for d, t, farbe in ((BOX_ABSTAND - 4.5, "Boxengasse", "#1d2126"), (-2.5, "Zielgerade →", "#fff")):
         a, b, _ = quer(-150, d)
         o.append(f'<text transform="translate({a:.1f} {-b:.1f}) rotate({g:.1f})" font-size="7" fill="{farbe}" text-anchor="middle">{t}</text>')
     a = quer(0, -20); text(0, a[1], "Start/Ziel", 7)
-    o.append(f'<rect x="-310" y="272" width="520" height="30" fill="#fff"/>')
+    o.append(f'<rect x="-345" y="272" width="570" height="42" fill="#fff"/>')
     for i, b in enumerate(BAUTEN):
-        text(-302 + (i % 5) * 103, -(283 + i // 5 * 12), f"<tspan font-weight='700'>{i + 1}</tspan> {b[0]}", 7, mehr="")
+        text(-337 + (i % 5) * 113, -(283 + i // 5 * 12), f"<tspan font-weight='700'>{i + 1}</tspan> {b[0]}", 7, mehr="")
     return "\n".join(o + ["</svg>\n"])
 
 
@@ -541,13 +604,14 @@ def messen():
     bx = mitte(t["Boxengasse"])
     gasse = min(math.dist(p[:2], q[:2]) for p in kern for q in bx) - (INFIELD_BREITE + BOX_BREITE) / 2
     # Bauten: kleinster Abstand untereinander, zum Infield-Kurs und zum Crew-Streifen
-    um = {n: (min(p[0] for p in t[n]), max(p[0] for p in t[n]), min(p[1] for p in t[n]), max(p[1] for p in t[n])) for n in [b[0] for b in BAUTEN] + ["Transporter"]}
+    um = {n: (min(p[0] for p in t[n]), max(p[0] for p in t[n]), min(p[1] for p in t[n]), max(p[1] for p in t[n])) for n in [b[0] for b in BAUTEN] + ["Transporter", "Rahmenserien", "Wohnmobile", "Hospitality-Zelte"]}
     spalt = lambda a, b: math.hypot(max(a[0] - b[1], b[0] - a[1], 0), max(a[2] - b[3], b[2] - a[3], 0))
     u = list(um.values())
     bau = min(spalt(a, b) for i, a in enumerate(u) for b in u[i + 1:])
     punkt = lambda p, w: spalt((p[0], p[0], p[1], p[1]), w)
-    kurs = min(punkt(p, w) for p in inf for w in u + [(HOF_WEST, HOF_OST, -190, HOF_NORD)]) - INFIELD_BREITE / 2
+    kurs = min(punkt(p, w) for p in inf for w in u + [(HOF_WEST, HOF_OST, -150, HOF_NORD), HOF_ZUSATZ]) - INFIELD_BREITE / 2
     crew = min(punkt(p, w) for p in t["Crew-Streifen"][::2] for w in u)
+    lager = min(math.dist(p[:2], q[:2]) for p in t["Rahmenserien"][::3] + t["Anzeigeturm"] for q in t["Boxengasse"][::2])
     return {
         "Oval, Mittellinie (m)": L, "Oval, Mittellinie (Meilen)": L / MEILE,
         "Lücke beim Schluss des Ovals (m)": math.dist(mo[0], mo[-1]),
@@ -561,6 +625,7 @@ def messen():
         "Grünstreifen Schikane zum Apron (m)": gruen,
         "Standplätze, Länge der Reihe (m)": laenge(t["Standplaetze"][::2]),
         "Freiraum zwischen Bauten (m)": bau, "Freiraum Bauten zum Infield-Kurs (m)": kurs, "Freiraum Bauten zum Crew-Streifen (m)": crew,
+        "Freiraum Rahmenserien/Turm zur Boxengasse (m)": lager,
     }
 
 
@@ -577,6 +642,7 @@ def pruefen():
         ("Infield-Kurs liegt zu dicht am Oval", m["Freiraum Infield zum Apron (m)"] >= 10),
         ("Bauten stehen zu dicht", m["Freiraum zwischen Bauten (m)"] >= 8),
         ("Bauten oder Hof liegen zu dicht am Infield-Kurs", m["Freiraum Bauten zum Infield-Kurs (m)"] >= 10),
+        ("Rahmenserien oder Turm stehen zu dicht an der Boxengasse", m["Freiraum Rahmenserien/Turm zur Boxengasse (m)"] >= 6),
         ("Bauten stehen zu dicht am Crew-Streifen", m["Freiraum Bauten zum Crew-Streifen (m)"] >= 5),
         ("Schikane liegt zu dicht am Apron", m["Grünstreifen Schikane zum Apron (m)"] >= 10),
         ("Infield-Kurs liegt zu dicht an der Boxengasse", m["Freiraum Infield zur Boxengasse (m)"] >= 10)) if not ok]
@@ -592,7 +658,12 @@ def main():
         (HIER / "Boxenplan.svg").write_text(boxenplan(), encoding="utf-8")
         v = HIER / "ansicht_vorlage.html"
         if v.exists():
-            (HIER / "Rennstrecke_3D.html").write_text(v.read_text(encoding="utf-8").replace("@@GLB@@", base64.b64encode(g).decode()), encoding="utf-8")
+            sys.dont_write_bytecode = True
+            import runde
+            f = runde.berechne(sys.modules[__name__]); runde.bericht(f)
+            wagen = {n: dict(gaenge=w["gaenge"], auge=w["auge"]) for n, w in runde.WAGEN.items()}
+            daten = json.dumps(dict(wagen=wagen, wege={n: {k: x for k, x in a.items() if k[0] != "_"} for n, a in f.items()}), separators=(",", ":"))
+            (HIER / "Rennstrecke_3D.html").write_text(v.read_text(encoding="utf-8").replace("@@GLB@@", base64.b64encode(g).decode()).replace("@@FAHRT@@", daten), encoding="utf-8")
     sys.exit(0 if pruefen() else 1)
 
 
