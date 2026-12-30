@@ -34,7 +34,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schornsteinfegermeister aus Kirchacker; betreut den Audi von Cariad Leone seit der Saison 2025 und kam über den Simulator und zwei Winter mit Kursen in Datenauswertung und Fahrwerkstechnik ins Team
 - Alles Weitere im [[Vollprofil_Simon_Bartel II|Vollprofil]]
 - ([[Vollprofil_Simon_Bartel II|Vollprofil]]) ist ihr bester Freund, und angefangen hat es mit einem toten Meerschweinchen
-- Er war an der [[Themenband_Bildung II#3 · Die Agatha-MacCorquodale-Schulen|Realschule]] zwei Klassen über ihr, als sie mit zwölf für die Schülerzeitung „Der Uhrenturm“ einen Nachruf auf das Klassentier schrieb
+- Er war an der [[Themenband_Bildung II#3 · Die Agatha-MacCorquodale-Schulen|Realschule]] eine Klasse über ihr, als sie mit zwölf für die Schülerzeitung „Der Uhrenturm“ einen Nachruf auf das Klassentier schrieb
 - Der Rand war voller Blümchen, der Text so schwarz, dass Stefania Rehm ihn erst beim zweiten Lesen bemerkte
 - Simon reichte einen Leserbrief ein, unterschrieben vom Meerschweinchen
 - Beide mussten nachsitzen, und als sie zwei Stunden später herauskamen, waren sie Freunde

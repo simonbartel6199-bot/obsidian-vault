@@ -14,7 +14,7 @@ Geprüft: die sechs Vollprofile (Simon Bartel, Josefine Moulin, Seraphina Hudson
 | Widerspruch | 0 | |
 | Unplausibel | 1 | Fuhrpark, Rückfrage 2 |
 | Lücke | 8 | alle nachgezogen (Commit aaebd3c) |
-| Rückfrage | 2 | offen |
+| Rückfrage | 2 | von Simon beantwortet |
 
 ## Widersprüche
 
@@ -33,8 +33,8 @@ Keine zwischen den sechs Profilen und den Bänden.
 
 ## Unplausibles und Rückfragen
 
-- [ ] **1 · Simon Bartel, Jahr 2015 bis 2016:** Er war an der Realschule zwei Klassen über Josefine, deren Schulzeit 2017 endete ([[Vollprofil_Josefine_Moulin II|Vollprofil Josefine Moulin]]). Danach wäre er 2015 fertig gewesen, die Lehre beginnt aber erst 2016 ([[Vollprofil_Simon_Bartel II|Vollprofil Simon Bartel]]). Vorschlag: „eine Klasse über ihr“. Alternativen: ein Jahr dazwischen beschreiben oder so lassen.
-- [ ] **2 · Ford Explorer der Feuerwehr (1/10-2):** Im [[Fuhrparkdokument_Feuerwehr II|Fuhrparkdokument Feuerwehr]] stehen 2675 kg zulässige Gesamtmasse, laut Nachtprüfung nennt der Hersteller 2740 kg. Vorschlag: angleichen.
+- [x] **1 · Simon Bartel, Jahr 2015 bis 2016:** Er war zwei Klassen über Josefine und wäre 2015 fertig gewesen, die Lehre beginnt aber erst 2016. Simon hat am 30.12.2026 entschieden: eine Klasse über ihr, Schulende also 2016.
+- [x] **2 · Ford Explorer der Feuerwehr (1/10-2):** 2675 kg im [[Fuhrparkdokument_Feuerwehr II|Fuhrparkdokument Feuerwehr]], laut Hersteller 2740 kg. Von Simon beantwortet, die Berichtigung läuft mit der Nachtprüfung.
 
 ## Geprüft und unauffällig
 
