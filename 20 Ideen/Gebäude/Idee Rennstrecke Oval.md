@@ -1,0 +1,93 @@
+---
+typ: idee
+dokumentart: arbeit
+art: Bauwerk
+stimmung: []
+passt_zu:
+buendel:
+status: offen
+verwendet_in:
+tags: [idee]
+---
+# Idee Rennstrecke Oval
+
+## Idee
+„Als erstes lass uns eine Rennstrecke bauen. Es soll ein NASCAR / IndyCar oval mit infield track werden. Die Länge des Ovals soll 1,5 Meilen sein. Wir bauen es anhand des 3D Modells und halten alles in einem markdown und die Strecke als Skript aus dem 3D Modell“ (Simon, 30.12.2026)
+
+## Stand
+Fest steht, was oben unter **Idee** steht. Alle übrigen Maße und der Verlauf des Infield-Kurses sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
+
+![[Lageplan.svg]]
+
+[3D-Modell ansehen und abfahren](https://claude.ai/artifact/RiBJmK4e5vhZr7fxyDjXii) (privat, nur mit Simons Konto)
+
+## Oval
+Die Form ist ein D-Oval: Die Zielgerade ist ein flacher Bogen, die Gegengerade ist gerade. Gefahren wird gegen den Uhrzeigersinn.
+
+| Maß | Wert | Stand |
+|---|---|---|
+| Länge, Mittellinie | **1,5 Meilen** (2.414 m) | fest |
+| Zielgerade | 580 m, Bogen mit Radius 950 m | *(Entwurf)* |
+| Gegengerade | 414 m | *(Entwurf)* |
+| Kurven T1/T2 und T3/T4 | je 710 m mit Übergängen, Radius 228,6 m (750 Fuß) | *(Entwurf)* |
+| Übergangsbögen | je 70 m; hier wächst die Überhöhung | *(Entwurf)* |
+| Überhöhung | Kurven 20°, Geraden 5° | *(Entwurf)* |
+| Fahrbahnbreite | 17,7 m (58 Fuß), auf der Schräge gemessen | *(Entwurf)* |
+| Höchste Stelle der Fahrbahn | 6,0 m an der Außenkante der Kurven | *(Entwurf)* |
+| Apron innen | 5 m, eben | *(Entwurf)* |
+| Außenmauer | 1,1 m hoch, 0,6 m dick | *(Entwurf)* |
+| Ausdehnung bis zur Mauer | 959 × 519 m | *(Entwurf)* |
+
+## Boxengasse
+Sie liegt innen an der Zielgeraden.
+
+| Maß | Wert | Stand |
+|---|---|---|
+| Standplätze | 43 zu je 9 m | *(Entwurf)* |
+| Volle Breite | 15 m auf 425 m Länge | *(Entwurf)* |
+| Einfahrt, Ausfahrt | 430 m vor und 240 m nach Start/Ziel | *(Entwurf)* |
+
+## Infield-Kurs
+Eine Runde ist **3,42 km** (2,13 Meilen) lang, davon 2,01 km im Infield-Abschnitt. Die Fahrbahn ist dort 12 m breit. Mit T3 und T4 hat die Runde 13 Kurven *(Entwurf)*.
+
+Der Kurs verlässt die Zielgerade 262 m nach Start/Ziel, kurz hinter der Boxenausfahrt. Auf die Gegengerade kommt er in Kurve 11 zurück. Danach geht es durch T3 und T4 zurück zu Start/Ziel; T1 und T2 lässt er aus.
+
+| Kurve | Richtung | Radius | Winkel |
+|---|---|---|---|
+| 1 | links | 24 m | 101° |
+| 2 | rechts | 38 m | 111° |
+| 3 | links | 32 m | 99° |
+| 4 | links | 45 m | 94° |
+| 5 | rechts | 90 m | 7° |
+| 6 | rechts | 120 m | 16° |
+| 7 | rechts | 26 m | 102° |
+| 8 | rechts | 26 m | 81° |
+| 9 | links | 110 m | 16° |
+| 10 | links | 42 m | 78° |
+| 11 | links | 42 m | 90° |
+
+## Reale Vorbilder
+Kein Kanon, nur zur Orientierung.
+
+- **Texas Motor Speedway:** Kurvenradius 750 Fuß, Breite 58 Fuß, 20° in T1/T2 und 5° auf den Geraden sind von dort übernommen. Gegengerade dort 1.330 Fuß (405 m). [Track Facts](https://www.texasmotorspeedway.com/media/track-facts)
+- **Charlotte Motor Speedway:** Vergleich für ein Oval mit 1,5 Meilen und Infield-Kurs. Dort 24° in den Kurven, der „Roval“ hat 2,28 Meilen und 17 Kurven. [Track Facts](https://charlottemotorspeedway.com/fans/track-facts)
+- **FIA, Anhang O:** mindestens 12 m Breite für neue Rundkurse. [Fassung 2025](https://www.fia.com/sites/default/files/appendix_o_2025_published_15.01.2025.pdf)
+
+## Modell und Skript
+Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
+
+| Datei | Inhalt |
+|---|---|
+| `rennstrecke.py` | die Strecke als Skript; alle Maße stehen oben im Block `MASSE` |
+| `Rennstrecke.glb` | das 3D-Modell, 1 Einheit = 1 m |
+| `Lageplan.svg` | der Plan oben, 1 Einheit = 1 m |
+| `ansicht_vorlage.html` | Vorlage für die 3D-Ansicht im Browser |
+
+- **Ändern:** Maß im Block `MASSE` ändern, `python3 rennstrecke.py` starten, dann die Werte in dieser Notiz nachziehen. Modell, Plan und die Ansicht `Rennstrecke_3D.html` entstehen neu.
+- **Nachmessen:** `python3 rennstrecke.py --pruefen` misst das fertige 3D-Modell. Bei Widerspruch gilt das Modell.
+
+## Offene Fragen
+- Welche Welt, oder eine eigene?
+- Name der Strecke
+- D-Oval oder Quad-Oval mit zwei Knicken in der Zielgeraden?
+- Tribünen, Boxengebäude, Fahrerlager, Tunnel, Flutlicht: noch nichts angelegt
