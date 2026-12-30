@@ -11,7 +11,7 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 20 · Südlich der A 34, nur 4,8 km von Osterlund — der ortsnächste Hof des Kreises
+Hof 20 · Südlich der A 34, 13,7 km nach Nesborg
 
 ## Stichworte
 - Der Hof: Langgestreckte Anlage entlang des Weges: Wohnhaus von 1936, dahinter der Boxenlaufstall von 1998 mit Anbau von 2015, daneben zwei Fahrsilos, ein Hochsilo und die Grübe
@@ -21,7 +21,7 @@ Hof 20 · Südlich der A 34, nur 4,8 km von Osterlund — der ortsnächste Hof d
 - Was den Hof ausmacht: Milch ist das einzige Erzeugnis im Kreis, das täglich weg muss — das bestimmt alles
 
 ## Verbunden mit
-- [[Wilhelm Witt]] · [[Osterlund]] · [[Frau Kathrin]]
+- [[Wilhelm Witt]] · [[Nesborg]] · [[Frau Kathrin]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 20 · Sietwisch]]

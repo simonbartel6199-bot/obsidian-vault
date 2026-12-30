@@ -5820,7 +5820,7 @@
   "name": "Mirko Bödeker",
   "alter": 46,
   "rolle": "Gehölze, Stauden und Urkorn",
-  "text": "Werderkamp bei Norderhavn",
+  "text": "Werderkamp bei Reetum",
   "band": "Buch_vom_Leben_in_Nesborg",
   "abschnitt": "Die Marktstände",
   "kopf": [
@@ -6972,21 +6972,6 @@
   "art": "prosa"
  },
  {
-  "name": "Gisa Brodersen",
-  "alter": 55,
-  "rolle": "Lehrkraft in Teilzeit",
-  "text": "kommt halbtags vom Hof Nordermarsch, zwölf Kilometer hin und zwölf zurück.",
-  "band": "Dorfbuch_Osterlund",
-  "abschnitt": "Schule",
-  "kopf": [
-   "Dorfbuch Osterlund",
-   "4 · Infrastruktur und Versorgung",
-   "Schule"
-  ],
-  "zeile": 108,
-  "art": "prosa"
- },
- {
   "name": "Bettina Renken",
   "alter": 38,
   "rolle": "Mitarbeiterin der Apotheke",
@@ -6998,22 +6983,7 @@
    "4 · Infrastruktur und Versorgung",
    "Gesundheit"
   ],
-  "zeile": 116,
-  "art": "prosa"
- },
- {
-  "name": "Ilona Naumann",
-  "alter": 53,
-  "rolle": "Mitarbeiterin der Apotheke",
-  "text": "kommt vom Hof Ostkoppel und hat mit dem Betrieb dort nichts zu tun.",
-  "band": "Dorfbuch_Osterlund",
-  "abschnitt": "Gesundheit",
-  "kopf": [
-   "Dorfbuch Osterlund",
-   "4 · Infrastruktur und Versorgung",
-   "Gesundheit"
-  ],
-  "zeile": 118,
+  "zeile": 114,
   "art": "prosa"
  },
  {
@@ -7028,7 +6998,7 @@
    "4 · Infrastruktur und Versorgung",
    "Kirche"
   ],
-  "zeile": 128,
+  "zeile": 124,
   "art": "prosa"
  },
  {
@@ -7043,7 +7013,7 @@
    "5 · Gefahrenabwehr",
    "Die Wehr"
   ],
-  "zeile": 142,
+  "zeile": 138,
   "art": "prosa"
  },
  {
@@ -7058,7 +7028,7 @@
    "5 · Gefahrenabwehr",
    "Die Wehr"
   ],
-  "zeile": 144,
+  "zeile": 140,
   "art": "prosa"
  },
  {
@@ -7073,7 +7043,7 @@
    "5 · Gefahrenabwehr",
    "Die Wehr"
   ],
-  "zeile": 146,
+  "zeile": 142,
   "art": "prosa"
  },
  {
@@ -7088,7 +7058,7 @@
    "6 · Wovon man lebt",
    "Landwirtschaft"
   ],
-  "zeile": 179,
+  "zeile": 175,
   "art": "text"
  },
  {
@@ -7103,7 +7073,7 @@
    "6 · Wovon man lebt",
    "Landwirtschaft"
   ],
-  "zeile": 180,
+  "zeile": 176,
   "art": "text"
  },
  {
@@ -7118,7 +7088,7 @@
    "6 · Wovon man lebt",
    "Landwirtschaft"
   ],
-  "zeile": 180,
+  "zeile": 176,
   "art": "text"
  },
  {
@@ -7133,7 +7103,7 @@
    "6 · Wovon man lebt",
    "Landwirtschaft"
   ],
-  "zeile": 181,
+  "zeile": 177,
   "art": "text"
  },
  {
@@ -7148,7 +7118,7 @@
    "6 · Wovon man lebt",
    "Landwirtschaft"
   ],
-  "zeile": 182,
+  "zeile": 178,
   "art": "text"
  },
  {
@@ -7163,7 +7133,7 @@
    "6 · Wovon man lebt",
    "Landwirtschaft"
   ],
-  "zeile": 183,
+  "zeile": 179,
   "art": "text"
  },
  {
@@ -7178,7 +7148,7 @@
    "6 · Wovon man lebt",
    "Landwirtschaft"
   ],
-  "zeile": 184,
+  "zeile": 180,
   "art": "text"
  },
  {
@@ -7193,7 +7163,7 @@
    "6 · Wovon man lebt",
    "Handwerk und Verarbeitung"
   ],
-  "zeile": 188,
+  "zeile": 184,
   "art": "text"
  },
  {
@@ -7208,7 +7178,7 @@
    "6 · Wovon man lebt",
    "Handwerk und Verarbeitung"
   ],
-  "zeile": 188,
+  "zeile": 184,
   "art": "text"
  },
  {
@@ -7223,14 +7193,14 @@
    "6 · Wovon man lebt",
    "Handwerk und Verarbeitung"
   ],
-  "zeile": 189,
+  "zeile": 185,
   "art": "text"
  },
  {
   "name": "Marc Ehlers",
   "alter": 44,
   "rolle": "Elektriker",
-  "text": "wohnt auf dem Heidhof und hat seine Kunden im Ort und auf der Geest.",
+  "text": "wohnt auf dem Heidhof, fährt morgens 27 km hierher und hat seine Kunden im Ort und auf der Geest. In der Wehr gehört er zu denen, die tagsüber da sind.",
   "band": "Dorfbuch_Osterlund",
   "abschnitt": "Handwerk und Verarbeitung",
   "kopf": [
@@ -7238,7 +7208,7 @@
    "6 · Wovon man lebt",
    "Handwerk und Verarbeitung"
   ],
-  "zeile": 190,
+  "zeile": 186,
   "art": "prosa"
  },
  {
@@ -7252,7 +7222,7 @@
    "Dorfbuch Osterlund",
    "7 · Menschen"
   ],
-  "zeile": 202,
+  "zeile": 198,
   "art": "prosa"
  },
  {
@@ -7266,7 +7236,7 @@
    "Dorfbuch Osterlund",
    "7 · Menschen"
   ],
-  "zeile": 204,
+  "zeile": 200,
   "art": "prosa"
  },
  {
@@ -7280,7 +7250,7 @@
    "Dorfbuch Osterlund",
    "7 · Menschen"
   ],
-  "zeile": 206,
+  "zeile": 202,
   "art": "prosa"
  },
  {
@@ -7294,7 +7264,7 @@
    "Dorfbuch Osterlund",
    "7 · Menschen"
   ],
-  "zeile": 208,
+  "zeile": 204,
   "art": "prosa"
  },
  {
@@ -16343,7 +16313,7 @@
   "abschnitt": "Hof 13 · Heidkate",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Westufer bei Sandhörn",
+   "Westufer bei Langby",
    "Hof 13 · Heidkate"
   ],
   "zeile": 280,
@@ -16358,7 +16328,7 @@
   "abschnitt": "Hof 13 · Heidkate",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Westufer bei Sandhörn",
+   "Westufer bei Langby",
    "Hof 13 · Heidkate"
   ],
   "zeile": 280,
@@ -16373,7 +16343,7 @@
   "abschnitt": "Hof 17 · Westerfeld",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Westufer bei Sandhörn",
+   "Westufer bei Langby",
    "Hof 17 · Westerfeld"
   ],
   "zeile": 295,
@@ -16388,7 +16358,7 @@
   "abschnitt": "Hof 17 · Westerfeld",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Westufer bei Sandhörn",
+   "Westufer bei Langby",
    "Hof 17 · Westerfeld"
   ],
   "zeile": 295,
@@ -16403,7 +16373,7 @@
   "abschnitt": "Hof 16 · Wiesenkamp",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Westufer bei Sandhörn",
+   "Westufer bei Langby",
    "Hof 16 · Wiesenkamp"
   ],
   "zeile": 309,
@@ -16418,7 +16388,7 @@
   "abschnitt": "Hof 16 · Wiesenkamp",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Westufer bei Sandhörn",
+   "Westufer bei Langby",
    "Hof 16 · Wiesenkamp"
   ],
   "zeile": 309,
@@ -16433,7 +16403,7 @@
   "abschnitt": "Hof 16 · Wiesenkamp",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Westufer bei Sandhörn",
+   "Westufer bei Langby",
    "Hof 16 · Wiesenkamp"
   ],
   "zeile": 309,
@@ -16538,7 +16508,7 @@
   "abschnitt": "Hof 8 · Werderkamp",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Bei Norderhavn",
+   "Bei Reetum",
    "Hof 8 · Werderkamp"
   ],
   "zeile": 424,
@@ -16553,7 +16523,7 @@
   "abschnitt": "Hof 8 · Werderkamp",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Bei Norderhavn",
+   "Bei Reetum",
    "Hof 8 · Werderkamp"
   ],
   "zeile": 424,

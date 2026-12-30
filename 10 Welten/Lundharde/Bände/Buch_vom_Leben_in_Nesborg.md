@@ -57,7 +57,7 @@ Ausgelagertes Buch zum *Stadtbuch Nesborg* — die gelbe Hälfte des Doppelkapit
 | **Eier** | Wiesenkamp am Westufer — Bio | Theresa Freerks-Rasmussen (45) |
 | **Honig** | Heidkate am Westufer | Focko Eilts (52) |
 | **Käse** | Nordauwisch — Büffelmozzarella und Schnittkäse | Carolin Uken (41) |
-| **Gehölze, Stauden und Urkorn** | Werderkamp bei Norderhavn | Mirko Bödeker (46) |
+| **Gehölze, Stauden und Urkorn** | Werderkamp bei Reetum | Mirko Bödeker (46) |
 | **Brot** | Bäckerei Hattendorf, Frederikskoog | Claas Hattendorf (44) |
 | **Gänse und Enten**, Oktober bis Dezember | Aukoppel an der Osterau | Traute Ricklefs (60) |
 | **Blumen** | Gärtnerei im Sülzviertel | Angelika Salzmann (61) — verkauft aus dem Anhänger |

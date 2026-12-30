@@ -11,7 +11,7 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 2 · Im Südwesten am Kreisrand, dort wo die A 32 endet — mit Abstand der abgelegenste Hof: 13 km bis Reetum, 13 bis Norderhavn, und der einzige nähere Ort ist Bakendorp auf der Insel
+Hof 2 · Im Südwesten am Kreisrand, dort wo die A 32 endet, 20 km bis Reetum, 30 bis Norderhavn
 
 ## Stichworte
 - Der Hof: Schmales Wohnhaus von 1921, daneben eine Maschinenhalle und ein offener Schuppen mit der Netzmaschine und den Paletten
@@ -21,7 +21,7 @@ Hof 2 · Im Südwesten am Kreisrand, dort wo die A 32 endet — mit Abstand der 
 - Was den Hof ausmacht: Der Betrieb arbeitet elf Monate für sechs Wochen
 
 ## Verbunden mit
-- [[Reetum]] · [[Nesborg]] · [[Bakendorp]] · [[Norderhavn]]
+- [[Reetum]] · [[Nesborg]] · [[Norderhavn]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 2 · Tannenkoppel]]

@@ -11,7 +11,7 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 10 · Im äußersten Südwesten, mitten in der Heide — der abgelegenste Punkt des Kreises: 10,6 km bis Bakendorp auf der Insel, 13,8 bis Frederikskoog, 15,5 bis Reetum
+Hof 10 · Im äußersten Südwesten, mitten in der Heide — einer der abgelegensten Höfe: 23 km bis Reetum, 26 bis Holtum
 
 ## Stichworte
 - Der Hof: Ein reetgedecktes Wohnhaus von 1832, das älteste Gebäude unter allen zwanzig Höfen
@@ -21,7 +21,7 @@ Hof 10 · Im äußersten Südwesten, mitten in der Heide — der abgelegenste Pu
 - Was den Hof ausmacht: Die Gäste kommen wegen der Stille und wegen dem, was es hier nicht gibt
 
 ## Verbunden mit
-- [[Reetum]] · [[Frederikskoog]] · [[Bakendorp]]
+- [[Reetum]] · [[Holtum]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 10 · Heidhus]]

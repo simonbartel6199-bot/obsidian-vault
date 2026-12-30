@@ -320,7 +320,7 @@ Eine dritte Gasse, **Grüner Weg**, verläuft weiter östlich zwischen Kreuzgang
 
 **Hier findet man alles fürs tägliche Leben** — aber keinen Supermarkt. Stattdessen der **Wochenmarkt** mit den Höfen aus dem Umland, **Fischhändler** mit dem Fang vom See, Bäcker, Metzger, Gemüsehändler, Molkereiverkauf, dazu Drogerie, Apotheke, Zeitschriften und Haushaltswaren. Alles kleinteilig, alles zu Fuß erreichbar, fast alles aus dem Kreis.
 
-**Der See liefert mit.** Fisch kommt direkt vom Wasser, nicht über den Handel; das Umland liefert Getreide, Gemüse, Milch, Fleisch und Eier. Was von weiter herkommen muss, kommt über die B 1 — oder man fährt nach Norderhavn zum einzigen Supermarkt des Kreises.
+**Der See liefert mit.** Fisch kommt direkt vom Wasser, nicht über den Handel; das Umland liefert Getreide, Gemüse, Milch, Fleisch und Eier. Was von weiter herkommen muss, kommt über die B 1 — oder man fährt nach Norderhavn zum Supermarkt.
 
 **Der Rhythmus.** Morgens und nachmittags voll, abends still. Das Viertel arbeitet und versorgt; gewohnt wird darüber und ringsum. Der Bahnhof bringt Pendler und Kurgäste, der Kurpark hält sie am Rand, dazwischen liegt die Einkaufslage.
 

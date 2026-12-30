@@ -8,8 +8,6 @@ alter: 46
 viertel: []
 organisation: []
 rolle: "Gehölze, Stauden und Urkorn"
-ort: ["[[Norderhavn (K-41)]]"]
-ort_art: "Organisation"
 quelle: ["Buch_vom_Leben_in_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---

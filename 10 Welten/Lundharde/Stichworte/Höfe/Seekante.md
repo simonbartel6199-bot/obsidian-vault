@@ -21,7 +21,7 @@ Hof 1 · An der Nordostküste, auf derselben Marschkante wie Nordermarsch — nu
 - Nachbarschaft: Brodersen auf der Nordermarsch hält die Ferienleute für eine seltsame Art zu wirtschaften — und schickt trotzdem jeden, der bei ihm nach einer Unterkunft fragt, dorthin
 
 ## Verbunden mit
-- [[Holtum]] · [[Osterlund]] · [[Nordermarsch]]
+- [[Nesborg]] · [[Nordermarsch]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 1 · Seekante]]

@@ -20,7 +20,7 @@ Hof 17 · Auf der Geest zwischen Marsch und Heide, mit sechs Ackerschlägen — 
 - Was den Hof ausmacht: Die Trocknung ist der eigentliche Wert
 
 ## Verbunden mit
-- [[Reetum]] · [[Sandhörn]] · [[Geest]] · [[Marsch]]
+- [[Reetum]] · [[Langby]] · [[Geest]] · [[Marsch]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 17 · Westerfeld]]

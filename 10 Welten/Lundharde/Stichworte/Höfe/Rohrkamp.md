@@ -11,7 +11,7 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 19 · Zwischen Marsch und Bergland, unmittelbar an der Kreisgrenze im Südosten — 11,5 km bis Osterlund, der zweitabgelegenste Hof
+Hof 19 · Zwischen Marsch und Bergland, unmittelbar an der Kreisgrenze im Südosten — 24 km bis Osterlund, nach dem Grenzkamp (25 km bis Nesborg) der zweitabgelegenste Hof
 
 ## Stichworte
 - Der Hof: Ein reetgedecktes Wohnhaus von 1811 — Werbung in eigener Sache; das Dach wird alle fünfundzwanzig Jahre erneuert und dient als Musterstück
@@ -21,7 +21,7 @@ Hof 19 · Zwischen Marsch und Bergland, unmittelbar an der Kreisgrenze im Südos
 - Nachbarschaft: Ricklefs auf der Aukoppel arbeitet von Mai bis Dezember, Wessels von Dezember bis März
 
 ## Verbunden mit
-- [[Nesborg]] · [[Osterlund]] · [[Marsch]] · [[Aukoppel]]
+- [[Nesborg]] · [[Osterlund]] · [[Marsch]] · [[Grenzkamp]] · [[Aukoppel]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 19 · Rohrkamp]]

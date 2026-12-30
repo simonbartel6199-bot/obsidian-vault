@@ -490,7 +490,8 @@
    "x": 30896,
    "y": 21640,
    "linien": [
-    "Stadtlinie 3"
+    "Stadtlinie 3",
+    "Schulfahrten der Regiobusse"
    ],
    "umstieg": []
   },
@@ -878,7 +879,7 @@
    "x": 37406,
    "y": 20302,
    "linien": [
-    "Schulfahrt östliche Geest–Osterlund"
+    "Schulfahrt östliche Geest–Nesborg"
    ],
    "umstieg": []
   },
@@ -889,7 +890,7 @@
    "x": 40723,
    "y": 19925,
    "linien": [
-    "Schulfahrt östliche Geest–Osterlund"
+    "Schulfahrt östliche Geest–Nesborg"
    ],
    "umstieg": []
   },
@@ -900,7 +901,7 @@
    "x": 43942,
    "y": 19959,
    "linien": [
-    "Schulfahrt östliche Geest–Osterlund"
+    "Schulfahrt östliche Geest–Nesborg"
    ],
    "umstieg": []
   },
@@ -911,7 +912,7 @@
    "x": 42146,
    "y": 30173,
    "linien": [
-    "Schulfahrt östliche Geest–Osterlund"
+    "Schulfahrt Sünnenhang–Osterlund"
    ],
    "umstieg": []
   },
@@ -1258,14 +1259,25 @@
    ],
    "strassen": []
   },
-  "Schulfahrt östliche Geest–Osterlund": {
+  "Schulfahrt östliche Geest–Nesborg": {
    "art": "Bus",
    "takt": "Schulzeiten",
-   "km": 35.4,
+   "km": 15.0,
    "halte": [
-    "Abzweig Bargenhof",
-    "Abzweig Sietwisch",
     "Abzweig Heidhof",
+    "Abzweig Sietwisch",
+    "Abzweig Bargenhof",
+    "Nesborg, St. Laurentius"
+   ],
+   "strassen": [
+    "L 6"
+   ]
+  },
+  "Schulfahrt Sünnenhang–Osterlund": {
+   "art": "Bus",
+   "takt": "Schulzeiten",
+   "km": 18.0,
+   "halte": [
     "Abzweig Sünnenhang",
     "Osterlund, Dorfplatz"
    ],

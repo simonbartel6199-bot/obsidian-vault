@@ -2183,7 +2183,7 @@
    "geburtsjahr": 1971,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Lehrkraft in Teilzeit"
+   "rolle": "Fleisch und Wurst"
   },
   {
    "id": "LU-P-00219",
@@ -10155,8 +10155,9 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Ilona Naumann.md",
    "geburtsjahr": 1973,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Mitarbeiterin der Apotheke"
+   "status": "verwaist",
+   "rolle": "Mitarbeiterin der Apotheke",
+   "verwaist_seit": "2026-12-30"
   }
  ],
  "stand": "2026-12-30"

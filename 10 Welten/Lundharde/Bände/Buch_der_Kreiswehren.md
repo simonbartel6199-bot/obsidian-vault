@@ -98,7 +98,7 @@ Die **sechs Wehren außerhalb der beiden Städte** — Standort, harter Kern, Fu
 
 **Gerrit Koster (47), Silomeister am Schüttgutliegeplatz. Seit 2010 dabei, 16 Jahre, Colsman AL·EX 015.** Untersetzt, kurzer Nacken, tiefe Falten von der Sonne. Verheiratet. **Kennt jede Pumpe und jeden Kompressor im Hafen.**
 
-**Aaltje de Haan (38), Kaffeerösterin. Seit 2016 dabei, 10 Jahre, Colsman AL·EX 015.** Groß, hager, sehr helle Haut, rotblondes Haar zum Zopf. Verheiratet, zwei Kinder. Hat die Rösterei nach der Ausbildung übernommen.
+**Aaltje de Haan (38), Kaffeerösterin. Seit 2016 dabei, 10 Jahre, Colsman AL·EX 015.** Groß, hager, sehr helle Haut, rotblondes Haar zum Zopf. Verheiratet, zwei Kinder. Arbeitet in der Rösterei von Lieke Postma.
 
 **Evert Vink (55), Marschbauer. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Schwer, langsam, weißer Vollbart. Verwitwet. **Kennt jeden Feldweg im Koog und jede Zufahrt zum Wasser.**
 
@@ -617,7 +617,7 @@ Lisa-Elke Petersen-Asmussen (46), Hof am Waldrand, hält Bienen nebenbei · Kars
 
 **Bettina Renken (38), Apotheke. Seit 2016 dabei, 10 Jahre, Colsman AL·EX 015.** Klein, dunkel, randlose Brille. Verheiratet, zwei Kinder. Arbeitet mit Janina Schnoor zusammen.
 
-**Marc Ehlers (44), Elektriker. Seit 2013 dabei, 13 Jahre, Colsman AL·EX 015.** Wohnt auf dem **Heidhof** und arbeitet in Osterlund.
+**Marc Ehlers (44), Elektriker. Seit 2013 dabei, 13 Jahre, Colsman AL·EX 015.** Wohnt auf dem **Heidhof** und arbeitet in Osterlund. **Tagsüber da**, nachts rückt er nicht mit aus.
 
 **Laura Kramp (31), Hofnachfolgerin. Seit 2020 dabei, 6 Jahre, Colsman AL·EX 015.** Kräftig, sommersprossig, roter Zopf. Ledig. Übernimmt den Hof ihrer Eltern, hält **Bunte Bentheimer**.
 

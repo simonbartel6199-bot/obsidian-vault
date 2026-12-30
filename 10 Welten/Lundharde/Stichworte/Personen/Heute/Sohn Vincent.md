@@ -8,7 +8,7 @@ alter: 29
 viertel: []
 organisation: []
 rolle: "Sohn Vincent (29) ist Landwirt und fährt daneben für ein Lohnunternehmen"
-ort: ["[[Sandhörn]]"]
+ort: ["[[Langby]]"]
 ort_art: "Organisation"
 quelle: ["Hoefebuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]

@@ -5,7 +5,7 @@ dokumentart: kanon
 
 ## 1 · Überblick
 
-**Vierzehn Hallenhäuser im Kreis um eine Linde, und Schule, Apotheke und Kirche für die ganze östliche Geest.**
+**Vierzehn Hallenhäuser im Kreis um eine Linde, und Schule, Apotheke und Kirche für die Geest südlich der Osterau.**
 
 **Zweck:** der Band über Osterlund. Gebäude stehen im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], die Wehr mit Personal und Beladung im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], die Kirchengemeinde im [[Gemeindebuch_der_Lundharde|Gemeindebuch]], die Höfe der Geest im [[Hoefebuch_der_Lundharde|Höfebuch]], die Termine im [[Kreisterminkalender_der_Lundharde|Kreisterminkalender]].
 
@@ -91,7 +91,7 @@ Eine Wiese mit Bänken, in der Mitte die jahrhundertealte Dorflinde (K-12). Wer 
 
 ## 4 · Infrastruktur und Versorgung
 
-180 Einwohner tragen weder Schule noch Apotheke. Die Höfe der östlichen Geest haben im Umkreis von fünf bis dreizehn Kilometern keine andere Adresse.
+180 Einwohner tragen weder Schule noch Apotheke. Die Höfe südlich der Osterau liegen vierzehn bis vierundzwanzig Kilometer entfernt und haben keine nähere Adresse.
 
 **Was das bedeutet:** Osterlund ist der Zentralort eines Umlands ohne Orte.
 
@@ -105,17 +105,13 @@ Die Grundschule, Dorfplatz 4, hat eine Klasse mit zweiundzwanzig Kindern, vier J
 
 **Rico Dabelstein (43), Schulleiter** — unterrichtet selbst, alle vier Jahrgänge in einem Raum.
 
-**Gisa Brodersen (55), Lehrkraft in Teilzeit** — kommt halbtags vom Hof Nordermarsch, zwölf Kilometer hin und zwölf zurück.
-
 ### Gesundheit
 
 Einen Arzt gibt es nicht. Die Rollende Praxis des Klinikums Reetum parkt im festen Wochenrhythmus bei der Apotheke, mit einem Allgemeinmediziner und Ausstattung für Untersuchung, kleine Eingriffe und Blutentnahme.
 
-Die Osterlunder Apotheke, Dorfplatz 8, versorgt die ganze östliche Geest mit.
+Die Osterlunder Apotheke, Dorfplatz 8, versorgt die Geest südlich der Osterau mit.
 
 **Bettina Renken (38), Mitarbeiterin der Apotheke** — arbeitet mit Janina Schnoor zusammen, hier und in der Wehr.
-
-**Ilona Naumann (53), Mitarbeiterin der Apotheke** — kommt vom Hof Ostkoppel und hat mit dem Betrieb dort nichts zu tun.
 
 ### Einkauf und Geld
 
@@ -187,7 +183,7 @@ Der Ort lebt von dem Land, das keilförmig hinter den Häusern liegt. Gewirtscha
 
 - **Schmiede Meins** — Dorfplatz 3. **Volker Meins (55), Schmied** — beschlägt Pferde und repariert Landmaschinen, zusammen mit seinem Bruder. **Kord Meins (52), Schmied** — ist der jüngere der beiden.
 - **Käserei Sievers** — Dorfplatz 10. **Hanne-Kathrin Sievers (36), Käserin** — verkauft ab Hof.
-- **Marc Ehlers (44), Elektriker** — wohnt auf dem Heidhof und hat seine Kunden im Ort und auf der Geest.
+- **Marc Ehlers (44), Elektriker** — wohnt auf dem Heidhof, fährt morgens 27 km hierher und hat seine Kunden im Ort und auf der Geest. In der Wehr gehört er zu denen, die tagsüber da sind.
 
 ### Die Einrichtungen
 
@@ -213,7 +209,7 @@ Einen Verein hat Osterlund nicht. Wer sich engagieren will, geht zur Feuerwehr.
 
 ## 8 · Beziehungen
 
-### Zur östlichen Geest
+### Zur Geest südlich der Osterau
 
 Die engste Verbindung. Von den Höfen kommen Kinder zur Schule und Kunden in die Apotheke, Aushilfen aus Osterlund arbeiten zur Schlachtsaison und im Sommer auf den Höfen.
 

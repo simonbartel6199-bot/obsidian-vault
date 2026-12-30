@@ -21,7 +21,7 @@ Hof 13 · Am westlichen Kreisrand, unmittelbar an einer großen Heidefläche, di
 - Was den Hof ausmacht: Eilts ist über die Hälfte des Jahres unterwegs und kennt dadurch mehr Höfe im Kreis als jeder andere
 
 ## Verbunden mit
-- [[Focko Eilts]] · [[Reetum]] · [[Nesborg]] · [[Sandhörn]]
+- [[Focko Eilts]] · [[Reetum]] · [[Nesborg]] · [[Langby]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 13 · Heidkate]]
