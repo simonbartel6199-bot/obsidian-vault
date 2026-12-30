@@ -17,7 +17,7 @@ Die Breite Straße als Hauptstraße und Westgrenze, die Fischergrube im Norden, 
 ## Stichworte
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Reetum]] · [[Fischergrube]] · [[Hafenstraße]] · [[Königstraße]] · [[Kaiviertel]]
+- [[Marktviertel (Reetum)]] · [[Reetum]] · [[Fischergrube]] · [[Hafenstraße]] · [[Königstraße]] · [[Kaiviertel]] · [[Bardauer Straße]]
 
 ## Fundstellen
 - [[Stadtbuch_Reetum#Die Straßen des Marktviertels]]

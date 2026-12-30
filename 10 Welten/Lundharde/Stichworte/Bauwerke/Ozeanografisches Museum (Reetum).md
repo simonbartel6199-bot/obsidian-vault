@@ -8,6 +8,7 @@ nummer: R-09
 stufe: "A"
 zeit: "1881, zwei Jahre Bauzeit"
 stil: "Neorenaissance"
+adresse: "Am Kai 9"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: 1881, zwei Jahre Bauzeit · Stil: Neorenaissance · Standort: Wissenschaftshafen, neben der Hochschule, Kaiviertel
+Baujahr: 1881, zwei Jahre Bauzeit · Stil: Neorenaissance · Standort: Wissenschaftshafen, neben der Hochschule, Kaiviertel · Adresse: Am Kai 9
 
 ## Stichworte
 - Die Fassade: Verputzt und gegliedert, elf Achsen, zweigeschossig über einem Sockel

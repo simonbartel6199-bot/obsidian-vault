@@ -8,6 +8,7 @@ nummer: R-11
 stufe: "B"
 zeit: "Speicher 18. Jahrhundert auf älterem Sockel"
 stil: "Backsteinspeicher"
+adresse: "Hafenstraße 325"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: Speicher 18. Jahrhundert auf älterem Sockel · Stil: Backsteinspeicher · Standort: Kaiviertel
+Baujahr: Speicher 18. Jahrhundert auf älterem Sockel · Stil: Backsteinspeicher · Standort: Kaiviertel · Adresse: Hafenstraße 325
 
 ## Stichworte
 - Er sitzt auf einem erhaltenen Stück Stadtmauer — der Sockel ist älter als der Bau darüber
@@ -24,7 +25,7 @@ Baujahr: Speicher 18. Jahrhundert auf älterem Sockel · Stil: Backsteinspeicher
 - Der Aufbau: Vier Speicherböden über dem Erdgeschoss, Ladeluken in der Mittelachse, Windenbalken im First
 
 ## Verbunden mit
-- [[Kaiviertel]] · [[Stadtmauer (Reetum)]]
+- [[Kaiviertel]] · [[Hafenstraße]] · [[Stadtmauer (Reetum)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-11 · Speicher auf dem Mauerrest · B]]

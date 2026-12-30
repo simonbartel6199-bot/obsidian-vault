@@ -229,7 +229,7 @@ Ein durchgehender Hauptraum unter der Halle, an den Seiten **Nischen zwischen de
 
 ### R-06 · Boysenhaus · **A**
 
-*Baujahr: 15. Jahrhundert · Stil: Backsteingotik, Kaufmannshaus · Standort: Nordseite des Marktes, Marktviertel · Adresse: Boysengasse 1*
+*Baujahr: 15. Jahrhundert · Stil: Backsteingotik, Kaufmannshaus · Standort: Nordseite des Marktes, Marktviertel · Adresse: Am Markt 1*
 
 **Seit 2011 städtisch.**
 
@@ -265,7 +265,7 @@ Die typische **breite Diele**, die vom Portal bis nach hinten durchgeht und **ü
 
 ### R-07 · Ratsapotheke · **B**
 
-*Baujahr: Kern 16. Jahrhundert, Apothekergarten seit dem 18. · Stil: Backsteingotik mit barocker Überformung · Standort: Nordseite des Marktes, Marktviertel · Adresse: Apothekergasse 3*
+*Baujahr: Kern 16. Jahrhundert, Apothekergarten seit dem 18. · Stil: Backsteingotik mit barocker Überformung · Standort: Nordseite des Marktes, Marktviertel · Adresse: Am Markt 3*
 
 #### Die Fassade
 
@@ -330,7 +330,7 @@ Im Erdgeschoss ein **großer Saal über die volle Tiefe** — der ehemalige Vers
 
 ### R-09 · Ozeanografisches Museum · **A**
 
-*Baujahr: 1881, zwei Jahre Bauzeit · Stil: Neorenaissance · Standort: Wissenschaftshafen, neben der Hochschule, Kaiviertel*
+*Baujahr: 1881, zwei Jahre Bauzeit · Stil: Neorenaissance · Standort: Wissenschaftshafen, neben der Hochschule, Kaiviertel · Adresse: Am Kai 9*
 
 #### Die Fassade
 
@@ -374,7 +374,7 @@ Herzstück ist die **hohe Halle** in der Mitte mit **zwei umlaufenden Galerien**
 
 ### R-10 · Hochschule für Ozeanografie · **B**
 
-*Baujahr: Speicher 19. Jahrhundert, Umbau in den 1970er Jahren · Stil: Backsteinspeicher, innen modern · Standort: Wissenschaftshafen, Kaiviertel*
+*Baujahr: Speicher 19. Jahrhundert, Umbau in den 1970er Jahren · Stil: Backsteinspeicher, innen modern · Standort: Wissenschaftshafen, Kaiviertel · Adresse: Am Kai 11*
 
 **Zwei umgebaute Speicher**, durch einen gläsernen Zwischenbau verbunden.
 
@@ -411,7 +411,7 @@ Studierende arbeiten mit **Peildaten des Westersunds**, Doktorarbeiten entstehen
 
 ### R-11 · Speicher auf dem Mauerrest · **B**
 
-*Baujahr: Speicher 18. Jahrhundert auf älterem Sockel · Stil: Backsteinspeicher · Standort: Kaiviertel*
+*Baujahr: Speicher 18. Jahrhundert auf älterem Sockel · Stil: Backsteinspeicher · Standort: Kaiviertel · Adresse: Hafenstraße 325*
 
 **Er sitzt auf einem erhaltenen Stück Stadtmauer** — **der Sockel ist älter als der Bau darüber.**
 
@@ -497,7 +497,7 @@ Studierende arbeiten mit **Peildaten des Westersunds**, Doktorarbeiten entstehen
 
 ### R-13 · WSA-Dienststelle · **A**
 
-*Baujahr: 20. Jahrhundert · Stil: Zweckbau · Standort: am Kai des Wissenschaftshafens, Kaiviertel*
+*Baujahr: 20. Jahrhundert · Stil: Zweckbau · Standort: am Kai des Wissenschaftshafens, Kaiviertel · Adresse: Am Kai 5*
 
 **Betriebsgebäude des Wasserstraßen- und Schifffahrtsamts.**
 
@@ -547,7 +547,7 @@ Studierende arbeiten mit **Peildaten des Westersunds**, Doktorarbeiten entstehen
 
 ### R-14 · Stadtbibliothek · **B**
 
-*Baujahr: Speicher 18. Jahrhundert · Stil: Backsteinspeicher · Standort: Speicherviertel*
+*Baujahr: Speicher 18. Jahrhundert · Stil: Backsteinspeicher · Standort: Speicherviertel · Adresse: Hopfenstraße 83*
 
 **Der Bau:** **fünf Achsen** breit, **24 m** tief, **vier Böden** über dem Erdgeschoss. Traufhöhe **13 m**, Giebel **19 m**. **Treppengiebel** zur Straße, Ladeluken in der Mittelachse, Windenbalken erhalten.
 
@@ -563,7 +563,7 @@ Studierende arbeiten mit **Peildaten des Westersunds**, Doktorarbeiten entstehen
 
 ### R-15 · Stadtmuseum · **B**
 
-*Baujahr: Speicher 17. Jahrhundert · Stil: Backsteinspeicher · Standort: Königstraße, Speicherviertel · Adresse: Königstraße 4*
+*Baujahr: Speicher 17. Jahrhundert · Stil: Backsteinspeicher · Standort: Königstraße, Speicherviertel · Adresse: Königstraße 3*
 
 **Der Bau:** **vier Achsen**, **21 m** tief, **vier Böden**. Traufhöhe **12 m**, **Treppengiebel** mit neun Stufen. **Zwei Ladelukenreihen** — der Speicher wurde verbreitert.
 
@@ -613,7 +613,7 @@ Studierende arbeiten mit **Peildaten des Westersunds**, Doktorarbeiten entstehen
 
 ### R-18 · St. Jürgen · **A**
 
-*Baujahr: um 1320 · Stil: Backsteingotik · Standort: Mühlenviertel · Adresse: Fuhrmannstraße 1*
+*Baujahr: um 1320 · Stil: Backsteingotik · Standort: Mühlenviertel · Adresse: Speicherstraße 67*
 
 **Pfarrkirche des Mühlenviertels**, **katholisch**. Kirchspiel Mühlenviertel.
 
@@ -857,7 +857,7 @@ Studierende arbeiten mit **Peildaten des Westersunds**, Doktorarbeiten entstehen
 
 ### R-25 · Fahrradverleih der Stadt · **C**
 
-*Standort: ehemalige Wagenremise am Bardautor, Mühlenviertel · Adresse: Bardauer Straße 2*
+*Standort: ehemalige Wagenremise am Bardautor, Mühlenviertel · Adresse: Große Burgstraße 69*
 
 - **Langgestreckte Remise** mit Toren zur Hofseite, Backstein, flaches Satteldach
 - Innen **eine Halle** mit Ständern, seitlich Werkstatt und Ausgabe
@@ -999,7 +999,7 @@ Dazwischen das **gestufte Portal** unter einem **Wimperg**, darüber ein **Maßw
 
 ### R-29 · Bahnhof Reetum · **A**
 
-*Baujahr: erster Bau 1867, heutiges Empfangsgebäude 1893 · Stil: Historismus mit Mittelhalle, zwei Flügeln und Ecktürmchen · Standort: vor der Mauer im Südwesten*
+*Baujahr: erster Bau 1867, heutiges Empfangsgebäude 1893 · Stil: Historismus mit Mittelhalle, zwei Flügeln und Ecktürmchen · Standort: vor der Mauer im Südwesten · Adresse: Bahnhofsvorplatz 1*
 
 **Kopfbahnhof mit sechs Gleisen** — Endpunkt des Fernverkehrs, Knoten für **RE 1** und **RB 1**.
 
@@ -1050,7 +1050,7 @@ Dazwischen das **gestufte Portal** unter einem **Wimperg**, darüber ein **Maßw
 
 ### R-31 · Klinikum Reetum · **A**
 
-*Baujahr: Hospitalkern mittelalterlich, Bettenhäuser 20. Jahrhundert · Stil: mittelalterlicher Kern, Bettenhäuser in Betonskelettbauweise · Standort: vor dem Nissentor*
+*Baujahr: Hospitalkern mittelalterlich, Bettenhäuser 20. Jahrhundert · Stil: mittelalterlicher Kern, Bettenhäuser in Betonskelettbauweise · Standort: vor dem Nissentor · Adresse: Am Hospital 4*
 
 #### Der historische Hospitalkern
 
@@ -1345,7 +1345,7 @@ Ehemaliges Kaufmannshaus, Fassade und Treppengiebel unverändert. Geschäftsfüh
 
 ### R-46 · Haus St. Jürgen · **C**
 
-*Baujahr: 19. Jahrhundert als Hospital-Wirtschaftsgebäude, Umbau zum Pflegeheim · Stil: Backstein · Standort: neben dem Klinikumsgelände · Adresse: Große Burgstraße 2*
+*Baujahr: 19. Jahrhundert als Hospital-Wirtschaftsgebäude, Umbau zum Pflegeheim · Stil: Backstein · Standort: neben dem Klinikumsgelände · Adresse: Am Hospital 2*
 
 Ehemaliges Wirtschaftsgebäude des Hospitals, passend zur Hospitalstiftung St. Jürgen, die es bis heute trägt. **80 Plätze.** Leitung: Ingrid Bahnsen (56).
 
@@ -1353,7 +1353,7 @@ Ehemaliges Wirtschaftsgebäude des Hospitals, passend zur Hospitalstiftung St. J
 
 ### R-47 · Seniorenzentrum Am Wall · **C**
 
-*Baujahr: 17./18. Jahrhundert als Kaufmannshaus, Umbau zum Pflegeheim · Stil: Barock · Standort: Am Wall*
+*Baujahr: 17./18. Jahrhundert als Kaufmannshaus, Umbau zum Pflegeheim · Stil: Barock · Standort: Am Wall · Adresse: Am Wall 1*
 
 Diele und Obergeschosse zu Wohnbereichen umgebaut, Garten zum ehemaligen Hof hin. **70 Plätze**, städtisch getragen. Leitung: Ernst Fall (58).
 
@@ -1418,7 +1418,7 @@ Redaktionsräume im Obergeschoss eines Kaufmannshauses, Druckerei ausgelagert.
 
 ### R-53 · Welle Lundharde, Studio · **B**
 
-*Baujahr: 16. Jahrhundert als Kaufmannshaus · Stil: lübisch-wismarische Backsteingotik, Treppengiebel, glasierte Formsteine · Standort: Marktviertel · Adresse: Krämerstraße 15*
+*Baujahr: 16. Jahrhundert als Kaufmannshaus · Stil: lübisch-wismarische Backsteingotik, Treppengiebel, glasierte Formsteine · Standort: Marktviertel · Adresse: Krämerstraße 17*
 
 **Der Kreissender**, rund um die Uhr auf Sendung, moderiert von 6 bis 20 Uhr. Der Sendemast sitzt nicht am eigenen Haus, sondern auf dem **Wasserturm am Wall (R-21)**.
 

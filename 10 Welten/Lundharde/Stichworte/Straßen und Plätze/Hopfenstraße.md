@@ -17,7 +17,7 @@ Hopfenstraße
 ## Stichworte
 
 ## Verbunden mit
-- [[Speicherviertel]] · [[Reetum]]
+- [[Speicherviertel]] · [[Reetum]] · [[Stadtbibliothek (Reetum)]]
 
 ## Fundstellen
 - [[Stadtbuch_Reetum#Die Straßen des Speicherviertels]]

@@ -8,7 +8,7 @@ nummer: R-06
 stufe: "A"
 zeit: "15. Jahrhundert"
 stil: "Backsteingotik, Kaufmannshaus"
-adresse: "Boysengasse 1"
+adresse: "Am Markt 1"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -17,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: 15. Jahrhundert · Stil: Backsteingotik, Kaufmannshaus · Standort: Nordseite des Marktes, Marktviertel · Adresse: Boysengasse 1
+Baujahr: 15. Jahrhundert · Stil: Backsteingotik, Kaufmannshaus · Standort: Nordseite des Marktes, Marktviertel · Adresse: Am Markt 1
 
 ## Stichworte
 - Seit 2011 städtisch
@@ -26,7 +26,7 @@ Baujahr: 15. Jahrhundert · Stil: Backsteingotik, Kaufmannshaus · Standort: Nor
 - Das Dach: Steildach hinter dem Giebel, mit Ladeluken übereinander und dem Windenbalken im First — hier wurde Ware in die Speicherböden gezogen
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Boysengasse]]
+- [[Marktviertel (Reetum)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-06 · Boysenhaus · A]]

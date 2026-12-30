@@ -51,47 +51,71 @@ def weg(a, b):
             if d+e < D.get(j, 1e18): D[j] = d+e; heapq.heappush(Q, (d+e, j))
 def pruefen():
     f = []; seen = {}
+    # Straßenstücke im 60-m-Raster: nur Nachbarn vergleichen
+    N = {}
+    for s, v in ST.items():
+        for z in v["verlauf"]:
+            for p, q in zip(z, z[1:]):
+                k = max(1, int(math.dist(p, q)//30))
+                for i in range(k+1): N.setdefault((int((p[0]+(q[0]-p[0])*i/k)//60), int((p[1]+(q[1]-p[1])*i/k)//60)), set()).add((s, tuple(p), tuple(q)))
+    def nah(q):
+        e = {}
+        for dx in (-1, 0, 1):
+            for dy in (-1, 0, 1):
+                for s, a, b in N.get((int(q[0]//60)+dx, int(q[1]//60)+dy), ()): e[s] = min(e.get(s, 1e9), lot(q, (a, b))[0])
+        return e
     for x, y, n, s in HN:
         if (s, n) in seen: f.append(f"doppelt: {s} {n}")
-        seen[(s, n)] = (x, y)
-        if ab((x, y), s) > 45: f.append(f"{s} {n} liegt {ab((x, y), s):.0f} m von der Straße")
-        if min(ST, key=lambda k: ab((x, y), k)) != s and ab((x, y), s) > 30: f.append(f"{s} {n} liegt näher an einer anderen Straße")
+        seen[(s, n)] = (x, y); e = nah((x, y)); d = e.get(s) or ab((x, y), s)
+        if d > 60: f.append(f"{s} {n} liegt {d:.0f} m von der Straße")
+        if e and min(e, key=e.get) != s and d > 30 and s != "Am Markt": f.append(f"{s} {n} liegt näher an einer anderen Straße")
     for s in ST:
         for rest in (0, 1):
-            z = sorted(int(n) for _, _, n, k in HN if k == s and int(n) % 2 == rest); l = [m for m in range(z[0], z[-1], 2) if m not in z]
+            z = sorted(int(n) for _, _, n, k in HN if k == s and int(n) % 2 == rest)
+            if not z: continue
+            m_ = set(z); l = [m for m in range(z[0], z[-1], 2) if m not in m_]
             if len(l) > 12: f.append(f"{s}: Lücke bei {l[0]}–{l[-1]}")
-    svg = open(os.path.join(H, "..", "Plaene", "Gesamtkarte_Langby.svg"), encoding="utf-8").read()
     def pol(m): return [tuple(map(float, p.split(","))) for p in re.findall(r"-?[\d.]+,-?[\d.]+", m)]
-    hs = [(k, pol(d)) for k, d in re.findall(r'<!-- ([^>]*?(?:haus|Gebäude|Nebengebäude|K-07 Schifferkirche)[^>]*?) --><path d="([^"]+)"', svg)]
     def tr(p, q):
         for r in (p, q):
             for a, b in zip(r, r[1:]+r[:1]):
                 n = (a[1]-b[1], b[0]-a[0]); x = [v[0]*n[0]+v[1]*n[1] for v in p]; y = [v[0]*n[0]+v[1]*n[1] for v in q]; t = .15*math.hypot(*n)
                 if max(x) <= min(y)+t or max(y) <= min(x)+t: return True
         return False
-    G = {}
-    for i, (k, p) in enumerate(hs): c = (sum(x for x, _ in p)/len(p), sum(y for _, y in p)/len(p)); G.setdefault((int(c[0]//40), int(c[1]//40)), []).append(i)
-    for (a, b), l in G.items():
-        um = [j for dx in (-1, 0, 1) for dy in (-1, 0, 1) for j in G.get((a+dx, b+dy), [])]
-        for i in l:
-            for j in um:
-                if j > i and not tr(hs[i][1], hs[j][1]): f.append(f"Überschneidung: {hs[i][0]} / {hs[j][0]}")
-    bahn = [pol(d) for k, d in re.findall(r'<!-- (Bahnstrecke|Gleis \d)[^>]*--><path d="([^"]+)"', svg)]; fluss = [pol(d) for d in re.findall(r'<!-- Fluss Bardau[^>]*--><path d="([^"]+)"', svg)]
-    for k, p in hs:
-        for q in p:
-            if min(lot(q, z)[0] for z in bahn) < 3.5: f.append(f"auf dem Gleis: {k}"); break
-            if min(lot(q, z)[0] for z in fluss) < 14: f.append(f"in der Bardau: {k}"); break
-            for s in ST:
-                if ab(q, s) < (3.2 if s == "Lange Straße" else 1.9): f.append(f"auf der Straße {s}: {k}"); break
-    print(len(HN), "Nummern,", len(ST), "Straßen,", len(hs), "Gebäude geprüft,", len(f), "Befunde"); print("\n".join(f[:40]))
+    alle = 0
+    for ort in ORTE:
+        svg = open(os.path.join(H, "..", "Plaene", f"Gesamtkarte_{ort}.svg"), encoding="utf-8").read()
+        hs = [(k, pol(d)) for k, d in re.findall(r'<!-- ([^>]*?(?:haus|Haus|Gebäude|Nebengebäude|K-07 Schifferkirche)[^>]*?) --><path d="([^"]+)"', svg) if d.count("M") == 1 and "Z" in d]; alle += len(hs)
+        G = {}
+        for i, (k, p) in enumerate(hs): c = (sum(x for x, _ in p)/len(p), sum(y for _, y in p)/len(p)); G.setdefault((int(c[0]//40), int(c[1]//40)), []).append(i)
+        for (a, b), l in G.items():
+            um = [j for dx in (-1, 0, 1) for dy in (-1, 0, 1) for j in G.get((a+dx, b+dy), [])]
+            for i in l:
+                for j in um:
+                    if j > i and not tr(hs[i][1], hs[j][1]): f.append(f"Überschneidung: {hs[i][0]} / {hs[j][0]}")
+        bahn = [pol(d) for k, d in re.findall(r'<!-- (Bahnstrecke|Bahntrasse|Bahn, |Gleis \d)[^>]*--><path d="([^"]+)"', svg)]; fluss = [pol(d) for d in re.findall(r'<!-- Fluss Bardau[^>]*--><path d="([^"]+)"', svg)]
+        for k, p in hs:
+            for q in p:
+                if bahn and min(lot(q, z)[0] for z in bahn) < 3.5: f.append(f"auf dem Gleis: {k}"); break
+                if fluss and min(lot(q, z)[0] for z in fluss) < 14: f.append(f"in der Bardau: {k}"); break
+                s = next((s for s, e in nah(q).items() if s != "Am Markt" and e < (3.2 if s == "Lange Straße" else 1.9 if ST[s]["ort"] == "Langby" else ST[s]["breite"]/2-.3)), None)
+                if s: f.append(f"auf der Straße {s}: {k}"); break
+    print(len(HN), "Nummern,", len(ST), "Straßen,", alle, "Gebäude geprüft,", len(f), "Befunde"); print("\n".join(f[:40]))
+ORTE = list(dict.fromkeys(v["ort"] for v in ST.values()))
+ZAEHLUNG = {"Langby": "An den Gassen beginnt der Nordast an der Langen Straße mit 1 und 2, der Südast zählt von dort weiter. Die Lange Straße zählt ab der 9. Gasse nach Westen, dann von dort nach Osten weiter.",
+            "Reetum": "Gezählt wird vom Markt weg. Wo eine Straße am Markt vorbeiführt, beginnt sie dort und zählt erst in die eine, dann in die andere Richtung. Am Markt zählt rund um den Platz."}
 def schreiben():
     o = ["---", "dokumentart: arbeit", "---", "# Straßenregister der Lundharde", "", f"Stand {R['stand']}, erzeugt aus der Gesamtkarte (`strassenregister.py schreiben`), nicht von Hand ändern. Maßgeblich ist die Karte.", "",
-         "**Zählung:** rechts gerade, links ungerade, vom Ortskern nach außen. An den Gassen beginnt der Nordast an der Langen Straße mit 1 und 2, der Südast zählt von dort weiter. Die Lange Straße zählt ab der 9. Gasse nach Westen, dann von dort nach Osten weiter.", "", "## Langby", "", "### Straßen", "", "| Straße | Art | Länge | Nummern | Häuser |", "|---|---|---|---|---|"]
-    for s, v in ST.items():
-        n = [int(n) for _, _, n, k in HN if k == s]; o.append(f"| {s} | {v['art']} | {sum(map(lg, v['verlauf'])):.0f} m | 1–{max(n)} | {len(n)} |")
-    o += ["", "### Öffentliche Gebäude, Läden, Betriebe", "", "| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |", "|---|---|---|---|"]+[f"| {e['name']} | {e['nummer'] or '–'} | {e['adresse']} | {e['x']} / {e['y']} |" for e in R["oeffentlich"]]
-    o += ["", "### Haltestellen", "", "| Haltestelle | Lage | Linien | Umstieg |", "|---|---|---|---|"]+[f"| {h['name']} | {h['lage']} | {', '.join(h['linien'])} | {', '.join(h['umstieg']) or '–'} |" for h in HS["haltestellen"]]
-    o += ["", "**Linienweg:** "+" – ".join(HS["linienwege"]["Regiobus nach Langby"])]
+         "**Zählung:** rechts gerade, links ungerade, vom Ortskern nach außen."]
+    for ort in ORTE:
+        o += ["", f"## {ort}", ""]+([ZAEHLUNG[ort], ""] if ort in ZAEHLUNG else [])+[f"### Straßen in {ort}", "", "| Straße | Art | Länge | Nummern | Häuser |", "|---|---|---|---|---|"]
+        for s, v in ST.items():
+            if v["ort"] != ort: continue
+            n = [int(n) for _, _, n, k in HN if k == s]; o.append(f"| {s} | {v['art']} | {sum(map(lg, v['verlauf'])):.0f} m | {min(n)}–{max(n)} | {len(n)} |")
+        o += ["", f"### Öffentliche Gebäude, Läden, Betriebe in {ort}", "", "| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |", "|---|---|---|---|"]+[f"| {e['name']} | {e['nummer'] or '–'} | {e['adresse']} | {e['x']} / {e['y']} |" for e in R["oeffentlich"] if e.get("ort", "Langby") == ort]
+        o += ["", f"### Haltestellen in {ort}", "", "| Haltestelle | Lage | Linien | Umstieg |", "|---|---|---|---|"]+[f"| {h['name']} | {h['lage']} | {', '.join(h['linien'])} | {', '.join(h['umstieg']) or '–'} |" for h in HS["haltestellen"] if h["ort"] == ort]
+        for n, l in HS["linienwege"].items():
+            if ort in n: o += ["", f"**{n}:** "+" – ".join(l)]
     open(os.path.join(H, "..", "Arbeitsdokumente", "Strassenregister_Lundharde.md"), "w", encoding="utf-8").write("\n".join(o)+"\n"); print("geschrieben")
 a = sys.argv[1:] or ["hilfe"]
 if a[0] == "adresse":

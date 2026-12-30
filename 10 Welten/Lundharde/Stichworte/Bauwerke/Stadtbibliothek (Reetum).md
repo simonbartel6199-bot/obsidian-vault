@@ -8,6 +8,7 @@ nummer: R-14
 stufe: "B"
 zeit: "Speicher 18. Jahrhundert"
 stil: "Backsteinspeicher"
+adresse: "Hopfenstraße 83"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,13 +17,13 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: Speicher 18. Jahrhundert · Stil: Backsteinspeicher · Standort: Speicherviertel
+Baujahr: Speicher 18. Jahrhundert · Stil: Backsteinspeicher · Standort: Speicherviertel · Adresse: Hopfenstraße 83
 
 ## Stichworte
 - Der Bau: fünf Achsen breit, 24 m tief, vier Böden über dem Erdgeschoss
 
 ## Verbunden mit
-- [[Speicherviertel]]
+- [[Speicherviertel]] · [[Hopfenstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-14 · Stadtbibliothek · B]]

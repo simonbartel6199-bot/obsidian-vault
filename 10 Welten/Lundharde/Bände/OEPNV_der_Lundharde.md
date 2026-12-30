@@ -95,6 +95,16 @@ Wer in Sandhörn wohnt und in Norderhavn arbeitet, nimmt die Fähre wie anderswo
 
 Alle laufen über den **Markt** und hinunter zum **Hafen**; eine fährt die **Promenade** entlang.
 
+| Linie | Viertel | Verlauf |
+|---|---|---|
+| 1 | Mühlenviertel | Boysentor – Markt – Am Wall – Bardautor – Nissentor – Bahnhof / ZOB |
+| 2 | Speicherviertel | Yachthafen – Markt – Speicherviertel – Bardauer Straße |
+| 3 | Kaiviertel | Nordertor – Wissenschaftshafen – Kaipforte – Yachthafen – Markt |
+| 4 | Nordhörn | Nordhörn – St. Gertrud – Schulen – Königstraße – Markt – Yachthafen |
+| 5 | Marktviertel | Bahnhof / ZOB – Bardautor – Markt – Yachthafen – Hafenstraße Süd |
+
+Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
+
 **Viertelstundentakt.** Depot außerhalb an der **B 540** zwischen Reetum und Norderhavn, auf dem gemeinsamen Gelände mit Wasser-, Klär- und Umspannwerk.
 
 ### Nesborg — vier Stadtlinien

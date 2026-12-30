@@ -38,6 +38,297 @@
    "umstieg": [
     "RB 1"
    ]
+  },
+  {
+   "ort": "Reetum",
+   "name": "Markt",
+   "lage": "Krämerstraße, Nordseite des Marktes",
+   "x": 17943,
+   "y": 25847,
+   "linien": [
+    "Stadtlinie 1",
+    "Stadtlinie 2",
+    "Stadtlinie 3",
+    "Stadtlinie 4",
+    "Stadtlinie 5"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Speicherviertel",
+   "lage": "Hopfenstraße, vor der Stadtbibliothek",
+   "x": 17804,
+   "y": 24847,
+   "linien": [
+    "Stadtlinie 2"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Wissenschaftshafen",
+   "lage": "Hafenstraße, an der Hochschule",
+   "x": 18642,
+   "y": 24126,
+   "linien": [
+    "Stadtlinie 3"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Yachthafen",
+   "lage": "Hafenstraße, Ecke Königstraße",
+   "x": 18679,
+   "y": 25569,
+   "linien": [
+    "Stadtlinie 2",
+    "Stadtlinie 3",
+    "Stadtlinie 4",
+    "Stadtlinie 5"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Kaipforte",
+   "lage": "Hafenstraße, unterhalb der Gasse An der Kaipforte",
+   "x": 19014,
+   "y": 24960,
+   "linien": [
+    "Stadtlinie 3"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Am Wall",
+   "lage": "Am Wall, vor der Feuerwache",
+   "x": 17324,
+   "y": 25090,
+   "linien": [
+    "Stadtlinie 1"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Bardautor",
+   "lage": "Große Burgstraße, vor dem Tor",
+   "x": 16600,
+   "y": 25424,
+   "linien": [
+    "Stadtlinie 1",
+    "Stadtlinie 5"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Nissentor",
+   "lage": "Müllerstraße, Ecke Nissengasse",
+   "x": 16582,
+   "y": 25997,
+   "linien": [
+    "Stadtlinie 1",
+    "Stadtlinie 5"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Boysentor",
+   "lage": "Breite Straße, am Südende",
+   "x": 17359,
+   "y": 26850,
+   "linien": [
+    "Stadtlinie 1"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Nordertor",
+   "lage": "Hafenstraße, am Nordende",
+   "x": 17700,
+   "y": 23445,
+   "linien": [
+    "Stadtlinie 3",
+    "Schulfahrten der Regiobusse"
+   ],
+   "umstieg": [
+    "Seelinien 1 und 3"
+   ]
+  },
+  {
+   "ort": "Reetum",
+   "name": "Bahnhof / ZOB",
+   "lage": "Bahnhofsvorplatz",
+   "x": 16361,
+   "y": 26516,
+   "linien": [
+    "Stadtlinie 1",
+    "Stadtlinie 5",
+    "Regiobus Reetum–Frederikskoog",
+    "Regiobus Reetum–Langby",
+    "Regiobus Reetum–Sandhörn",
+    "Regiobus Reetum–Bakendorp",
+    "Regiobus Reetum–Holtum",
+    "Regiobus Reetum–Osterlund"
+   ],
+   "umstieg": [
+    "RE 1",
+    "RB 1",
+    "Fernverkehr"
+   ]
+  },
+  {
+   "ort": "Reetum",
+   "name": "Fischergrube",
+   "lage": "Fischergrube, Ecke Krämerstraße",
+   "x": 18060,
+   "y": 25313,
+   "linien": [
+    "Stadtlinie 1",
+    "Stadtlinie 2",
+    "Stadtlinie 3",
+    "Stadtlinie 4",
+    "Stadtlinie 5"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Königstraße",
+   "lage": "Königstraße, Ecke Ladegasse",
+   "x": 18230,
+   "y": 24706,
+   "linien": [
+    "Stadtlinie 4"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Bardauer Straße",
+   "lage": "Bardauer Straße, Ecke Hopfenstraße",
+   "x": 17470,
+   "y": 24380,
+   "linien": [
+    "Stadtlinie 2"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Große Burgstraße",
+   "lage": "Große Burgstraße, Ecke Sackstraße",
+   "x": 16960,
+   "y": 25318,
+   "linien": [
+    "Stadtlinie 5"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Apothekergasse",
+   "lage": "Breite Straße, Ecke Apothekergasse",
+   "x": 17355,
+   "y": 26200,
+   "linien": [
+    "Stadtlinie 1"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Amtsgasse",
+   "lage": "Breite Straße, Ecke Amtsgasse",
+   "x": 17358,
+   "y": 25660,
+   "linien": [
+    "Stadtlinie 1"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Ladegasse",
+   "lage": "Hafenstraße, Ecke Ladegasse",
+   "x": 18971,
+   "y": 24469,
+   "linien": [
+    "Stadtlinie 3"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Neubaugasse",
+   "lage": "Hafenstraße, Ecke Neubaugasse",
+   "x": 17990,
+   "y": 23712,
+   "linien": [
+    "Stadtlinie 3"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Schulen",
+   "lage": "Reihenstraße, hinter der Gertrudenschule",
+   "x": 17786,
+   "y": 23978,
+   "linien": [
+    "Stadtlinie 4"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "St. Gertrud",
+   "lage": "Reihenstraße, an der Kirche",
+   "x": 17400,
+   "y": 23467,
+   "linien": [
+    "Stadtlinie 4"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Nordhörn",
+   "lage": "Reihenstraße, Ecke Wallgasse",
+   "x": 16810,
+   "y": 22671,
+   "linien": [
+    "Stadtlinie 4"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Uferstraße",
+   "lage": "Hafenstraße, unterhalb der Uferstraße",
+   "x": 18272,
+   "y": 26286,
+   "linien": [
+    "Stadtlinie 5"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Reetum",
+   "name": "Hafenstraße Süd",
+   "lage": "Hafenstraße, am Südende",
+   "x": 17936,
+   "y": 26681,
+   "linien": [
+    "Stadtlinie 5"
+   ],
+   "umstieg": []
   }
  ],
  "linienwege": {
@@ -47,6 +338,57 @@
    "Lange Straße",
    "Bahnhofsgasse",
    "Bahnhof"
+  ],
+  "Reetum, Stadtlinie 1": [
+   "Boysentor",
+   "Apothekergasse",
+   "Amtsgasse",
+   "Fischergrube",
+   "Markt",
+   "Fischergrube",
+   "Am Wall",
+   "Bardautor",
+   "Nissentor",
+   "Bahnhof / ZOB"
+  ],
+  "Reetum, Stadtlinie 2": [
+   "Yachthafen",
+   "Fischergrube",
+   "Markt",
+   "Speicherviertel",
+   "Bardauer Straße"
+  ],
+  "Reetum, Stadtlinie 3": [
+   "Nordertor",
+   "Neubaugasse",
+   "Wissenschaftshafen",
+   "Ladegasse",
+   "Kaipforte",
+   "Yachthafen",
+   "Fischergrube",
+   "Markt"
+  ],
+  "Reetum, Stadtlinie 4": [
+   "Nordhörn",
+   "St. Gertrud",
+   "Schulen",
+   "Königstraße",
+   "Fischergrube",
+   "Markt",
+   "Fischergrube",
+   "Yachthafen"
+  ],
+  "Reetum, Stadtlinie 5": [
+   "Bahnhof / ZOB",
+   "Nissentor",
+   "Bardautor",
+   "Große Burgstraße",
+   "Fischergrube",
+   "Markt",
+   "Fischergrube",
+   "Yachthafen",
+   "Uferstraße",
+   "Hafenstraße Süd"
   ]
  }
 }

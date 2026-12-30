@@ -8,7 +8,7 @@ nummer: R-18
 stufe: "A"
 zeit: "um 1320"
 stil: "Backsteingotik"
-adresse: "Fuhrmannstraße 1"
+adresse: "Speicherstraße 67"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -17,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: um 1320 · Stil: Backsteingotik · Standort: Mühlenviertel · Adresse: Fuhrmannstraße 1
+Baujahr: um 1320 · Stil: Backsteingotik · Standort: Mühlenviertel · Adresse: Speicherstraße 67
 
 ## Stichworte
 - Pfarrkirche des Mühlenviertels, katholisch
@@ -28,7 +28,7 @@ Baujahr: um 1320 · Stil: Backsteingotik · Standort: Mühlenviertel · Adresse:
 - Der Turm: Quadratischer Schaft, 94 Meter, mit Turmuhr
 
 ## Verbunden mit
-- [[Mühlenviertel]] · [[Fuhrmannstraße]] · [[Reetum]] · [[Haus St. Jürgen (Reetum)]] · [[Klinikum Reetum (Organisation)]]
+- [[Mühlenviertel]] · [[Speicherstraße]] · [[Reetum]] · [[Haus St. Jürgen (Reetum)]] · [[Klinikum Reetum (Organisation)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-18 · St. Jürgen · A]]
