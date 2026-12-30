@@ -1873,6 +1873,61 @@
 "f": {},
 "name": "Lotsenweg 17"
 },
+"LU-A-00189": {
+"art": "adresse",
+"f": {},
+"name": "Tulpenstraße 17"
+},
+"LU-A-00190": {
+"art": "adresse",
+"f": {},
+"name": "Mennonitenstraße 18"
+},
+"LU-A-00191": {
+"art": "adresse",
+"f": {},
+"name": "Prinzenstraße 26"
+},
+"LU-A-00192": {
+"art": "adresse",
+"f": {},
+"name": "Ringstraße 2"
+},
+"LU-A-00193": {
+"art": "adresse",
+"f": {},
+"name": "Ringstraße 4"
+},
+"LU-A-00194": {
+"art": "adresse",
+"f": {},
+"name": "Prinzenstraße 173"
+},
+"LU-A-00195": {
+"art": "adresse",
+"f": {},
+"name": "Prinzenstraße 120"
+},
+"LU-A-00196": {
+"art": "adresse",
+"f": {},
+"name": "Prinzenstraße 60"
+},
+"LU-A-00197": {
+"art": "adresse",
+"f": {},
+"name": "Prinzenstraße 76"
+},
+"LU-A-00198": {
+"art": "adresse",
+"f": {},
+"name": "Prinzenstraße 91"
+},
+"LU-A-00199": {
+"art": "adresse",
+"f": {},
+"name": "Prinzenstraße 185"
+},
 "LU-F-00001": {
 "art": "fest",
 "f": {
@@ -3137,7 +3192,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "stellvertretende Wehrführerin"
+"rolle": "Stellvertreterin; stellvertretende Wehrführerin"
 },
 "name": "Femke Mulder"
 },
@@ -3172,7 +3227,7 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Schuhmanufaktur"
 },
 "name": "Pieter de Vries"
@@ -3196,7 +3251,7 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Bäckergeselle bei Hattendorf"
 },
 "name": "Teunis Blom"
@@ -3244,7 +3299,7 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Marschbauer"
 },
 "name": "Evert Vink"
@@ -3256,7 +3311,7 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Rangiererin am Ladegleis"
 },
 "name": "Willemke Scholten"
@@ -3268,7 +3323,7 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Grachtenhaus am Markt"
 },
 "name": "Bernd-Christian de Jong"
@@ -3316,7 +3371,7 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Rentner"
 },
 "name": "Cornelis Veenstra"
@@ -3341,7 +3396,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Bootsverleih am Anleger"
+"rolle": "Bootsverleih am Anleger; der jede Gracht auswendig kennt"
 },
 "name": "Bastiaan Schipper"
 },
@@ -6290,8 +6345,8 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Viertel",
-"rolle": "Bäcker"
+"ort_art": "Organisation",
+"rolle": "Bäcker — beliefert beide Campingplätze und fährt montags und donnersta"
 },
 "name": "Claas Hattendorf"
 },
@@ -6415,7 +6470,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Schulleiterin: Brigitte Asmussen (52)"
+"rolle": "Schulleiterin"
 },
 "name": "Brigitte Asmussen"
 },
@@ -6450,8 +6505,8 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Viertel",
-"rolle": "Älteste der Mennonitengemeinde"
+"ort_art": "Organisation",
+"rolle": "Älteste"
 },
 "name": "Trijntje de Boer"
 },
@@ -6462,8 +6517,8 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Viertel",
-"rolle": "Schuhmacher"
+"ort_art": "Organisation",
+"rolle": "Schuhmacher — führt sie in dritter Generation"
 },
 "name": "Willem Kuiper"
 },
@@ -6474,8 +6529,8 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Viertel",
-"rolle": "Kaffeerösterin"
+"ort_art": "Organisation",
+"rolle": "Kaffeerösterin — hat in Bremen gelernt und vor drei Jahren eröffnet"
 },
 "name": "Lieke Postma"
 },
@@ -6486,8 +6541,8 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Viertel",
-"rolle": "Seglerschneiderin"
+"ort_art": "Organisation",
+"rolle": "Seglerschneiderin — kennt den halben Yachthafen und den ganzen Bootsbe"
 },
 "name": "Fenna van Dijk"
 },
@@ -6498,8 +6553,8 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Viertel",
-"rolle": "Hafenmeisterin des Yachthafens"
+"ort_art": "Organisation",
+"rolle": "Hafenmeisterin"
 },
 "name": "Neeltje Prins"
 },
@@ -6510,8 +6565,8 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Viertel",
-"rolle": "Hafenmeister des Kleinen Hafens; Hafenmeister"
+"ort_art": "Organisation",
+"rolle": "Hafenmeister"
 },
 "name": "Egon Westphal"
 },
@@ -6522,7 +6577,7 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Kranführer und Schichtleiter"
 },
 "name": "Joost Dekker"
@@ -6534,7 +6589,7 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Bürgermeisterin"
 },
 "name": "Marijke Brouwer"
@@ -9681,7 +9736,11 @@
 "art": "person",
 "f": {
 "alter": "25",
-"rolle": "Buchhändlerin mit Marktwagen"
+"ort": [
+"Frederikskoog"
+],
+"ort_art": "Organisation",
+"rolle": "Buchhändlerin; Buchhändlerin mit Marktwagen"
 },
 "name": "Tabea Lindqvist"
 },
@@ -10703,6 +10762,10 @@
 "art": "person",
 "f": {
 "alter": "60",
+"ort": [
+"Frederikskoog"
+],
+"ort_art": "Organisation",
 "rolle": "Leitung: Herbert Janssen (60)"
 },
 "name": "Herbert Janssen"
@@ -13038,7 +13101,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Posten-Chefin"
+"rolle": "Leiterin des Polizeipostens; Posten-Chefin"
 },
 "name": "Alrun Harders"
 },
@@ -14888,8 +14951,8 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Organisation",
-"rolle": "Vorsitz: Geertje van Beek (44)"
+"ort_art": "Viertel",
+"rolle": "Vorsitzende"
 },
 "name": "Geertje van Beek"
 },
@@ -14900,8 +14963,8 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Organisation",
-"rolle": "Vorsitz: Bastiaan de Wit (58)"
+"ort_art": "Viertel",
+"rolle": "Vorsitzender"
 },
 "name": "Bastiaan de Wit"
 },
@@ -14912,8 +14975,8 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Organisation",
-"rolle": "Keine Rivalität — einfach drei Mannschaften in derselben Liga"
+"ort_art": "Viertel",
+"rolle": "Vorsitzender — die Jugend spielt gemeinsam mit Langby"
 },
 "name": "Cornelis de Jong"
 },
@@ -14924,8 +14987,8 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Organisation",
-"rolle": "Vorsitz: Dieuwke Huisman (49)"
+"ort_art": "Viertel",
+"rolle": "Vorsitzende — hält mit dem Verein die Sprache und den Kontakt in die N"
 },
 "name": "Dieuwke Huisman"
 },
@@ -14936,8 +14999,8 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Organisation",
-"rolle": "Vorsitz: Jantje de Graaf (56)"
+"ort_art": "Viertel",
+"rolle": "Vorsitzende"
 },
 "name": "Jantje de Graaf"
 },
@@ -14948,8 +15011,8 @@
 "ort": [
 "Frederikskoog"
 ],
-"ort_art": "Organisation",
-"rolle": "95 Mitglieder"
+"ort_art": "Viertel",
+"rolle": "Vorsitzender — war früher selbst Wehrführer"
 },
 "name": "Cornelis Jonker"
 },
@@ -15060,6 +15123,14 @@
 "rolle": "Vorsitzender; Waldarbeiter im Ruhestand"
 },
 "name": "Norbert Wehde"
+},
+"LU-P-01036": {
+"art": "person",
+"f": {
+"alter": "53",
+"rolle": "arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb n"
+},
+"name": "Ilona Naumann"
 },
 "LU-S-00001": {
 "art": "straße",
@@ -16329,6 +16400,159 @@
 ]
 },
 "name": "Zollstraße"
+},
+"LU-S-00144": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Fischergasse"
+},
+"LU-S-00145": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Flüchtlingsgasse"
+},
+"LU-S-00146": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Freiheitsstraße"
+},
+"LU-S-00147": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Herzogstraße"
+},
+"LU-S-00148": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Hollandgasse"
+},
+"LU-S-00149": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Kanalstraße"
+},
+"LU-S-00150": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Klinkerweg"
+},
+"LU-S-00151": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Kooggasse"
+},
+"LU-S-00152": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Landzungenweg"
+},
+"LU-S-00154": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Marschstraße"
+},
+"LU-S-00155": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Mennonitenstraße"
+},
+"LU-S-00156": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Moppengasse"
+},
+"LU-S-00157": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Polderstraße"
+},
+"LU-S-00158": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Prinzenstraße"
+},
+"LU-S-00160": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Tulpenstraße"
+},
+"LU-S-00161": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Waagegasse"
+},
+"LU-S-00162": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Frederikskoog"
+]
+},
+"name": "Webergasse"
 },
 "LU-T-00001": {
 "art": "termin",

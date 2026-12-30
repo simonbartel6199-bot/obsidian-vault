@@ -6,6 +6,70 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `b33beab4` Merge pull request #27 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (28)
+
+- Alrun Harders: Ämter Posten-Chefin → Leiterin des Polizeipostens; Posten-Chefin
+- Bastiaan de Wit: Ort (Art) Organisation → Viertel; Ämter Vorsitz: Bastiaan de Wit (58) → Vorsitzender
+- Bastiaan Schipper: Ämter Bootsverleih am Anleger → Bootsverleih am Anleger; der jede Gracht auswendig kennt
+- Bernd-Christian de Jong: Ort (Art) Organisation → Viertel
+- Brigitte Asmussen: Ämter Schulleiterin: Brigitte Asmussen (52) → Schulleiterin
+- Claas Hattendorf: Ort (Art) Viertel → Organisation; Ämter Bäcker → Bäcker — beliefert beide Campingplätze und fährt montags und donnersta
+- Cornelis de Jong: Ort (Art) Organisation → Viertel; Ämter Keine Rivalität — einfach drei Mannschaften in derselben Liga → Vorsitzender — die Jugend spielt gemeinsam mit Langby
+- Cornelis Jonker: Ort (Art) Organisation → Viertel; Ämter 95 Mitglieder → Vorsitzender — war früher selbst Wehrführer
+- Cornelis Veenstra: Ort (Art) Organisation → Viertel
+- Dieuwke Huisman: Ort (Art) Organisation → Viertel; Ämter Vorsitz: Dieuwke Huisman (49) → Vorsitzende — hält mit dem Verein die Sprache und den Kontakt in die N
+- Egon Westphal: Ort (Art) Viertel → Organisation; Ämter Hafenmeister des Kleinen Hafens; Hafenmeister → Hafenmeister
+- Evert Vink: Ort (Art) Organisation → Viertel
+- Femke Mulder: Ämter stellvertretende Wehrführerin → Stellvertreterin; stellvertretende Wehrführerin
+- Fenna van Dijk: Ort (Art) Viertel → Organisation; Ämter Seglerschneiderin → Seglerschneiderin — kennt den halben Yachthafen und den ganzen Bootsbe
+- Geertje van Beek: Ort (Art) Organisation → Viertel; Ämter Vorsitz: Geertje van Beek (44) → Vorsitzende
+- Herbert Janssen: Ort – → Frederikskoog; Ort (Art) – → Organisation
+- **neu:** Ilona Naumann (person) – Alter 53; Ämter arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb n
+- Jantje de Graaf: Ort (Art) Organisation → Viertel; Ämter Vorsitz: Jantje de Graaf (56) → Vorsitzende
+- Joost Dekker: Ort (Art) Viertel → Organisation
+- Lieke Postma: Ort (Art) Viertel → Organisation; Ämter Kaffeerösterin → Kaffeerösterin — hat in Bremen gelernt und vor drei Jahren eröffnet
+- Marijke Brouwer: Ort (Art) Viertel → Organisation
+- Neeltje Prins: Ort (Art) Viertel → Organisation; Ämter Hafenmeisterin des Yachthafens → Hafenmeisterin
+- Pieter de Vries: Ort (Art) Organisation → Viertel
+- Tabea Lindqvist: Ort – → Frederikskoog; Ort (Art) – → Organisation; Ämter Buchhändlerin mit Marktwagen → Buchhändlerin; Buchhändlerin mit Marktwagen
+- Teunis Blom: Ort (Art) Organisation → Viertel
+- Trijntje de Boer: Ort (Art) Viertel → Organisation; Ämter Älteste der Mennonitengemeinde → Älteste
+- Willem Kuiper: Ort (Art) Viertel → Organisation; Ämter Schuhmacher → Schuhmacher — führt sie in dritter Generation
+- Willemke Scholten: Ort (Art) Organisation → Viertel
+
+**Orte und Bauwerke** (28)
+
+- **neu:** Fischergasse (straße) – liegt in Frederikskoog
+- **neu:** Flüchtlingsgasse (straße) – liegt in Frederikskoog
+- **neu:** Freiheitsstraße (straße) – liegt in Frederikskoog
+- **neu:** Herzogstraße (straße) – liegt in Frederikskoog
+- **neu:** Hollandgasse (straße) – liegt in Frederikskoog
+- **neu:** Kanalstraße (straße) – liegt in Frederikskoog
+- **neu:** Klinkerweg (straße) – liegt in Frederikskoog
+- **neu:** Kooggasse (straße) – liegt in Frederikskoog
+- **neu:** Landzungenweg (straße) – liegt in Frederikskoog
+- **neu:** Marschstraße (straße) – liegt in Frederikskoog
+- **neu:** Mennonitenstraße (straße) – liegt in Frederikskoog
+- **neu:** Mennonitenstraße 18 (adresse)
+- **neu:** Moppengasse (straße) – liegt in Frederikskoog
+- **neu:** Polderstraße (straße) – liegt in Frederikskoog
+- **neu:** Prinzenstraße (straße) – liegt in Frederikskoog
+- **neu:** Prinzenstraße 120 (adresse)
+- **neu:** Prinzenstraße 173 (adresse)
+- **neu:** Prinzenstraße 185 (adresse)
+- **neu:** Prinzenstraße 26 (adresse)
+- **neu:** Prinzenstraße 60 (adresse)
+- **neu:** Prinzenstraße 76 (adresse)
+- **neu:** Prinzenstraße 91 (adresse)
+- **neu:** Ringstraße 2 (adresse)
+- **neu:** Ringstraße 4 (adresse)
+- **neu:** Tulpenstraße (straße) – liegt in Frederikskoog
+- **neu:** Tulpenstraße 17 (adresse)
+- **neu:** Waagegasse (straße) – liegt in Frederikskoog
+- **neu:** Webergasse (straße) – liegt in Frederikskoog
+
 ## 2026-12-30 · `cf6c9b3c` Merge pull request #26 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (12)
