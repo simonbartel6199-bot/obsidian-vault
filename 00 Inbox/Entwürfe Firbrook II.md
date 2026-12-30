@@ -152,7 +152,7 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | I · Steckbrief | 21 | offen | / **Wohnort** / Neustadt, Speicherufer, Hausnummer *(offen)* / |
-| VI · Wohnen | 133 | offen | **Hausnummer und Grundriss** *(offen)* |
+| VI · Wohnen | 135 | offen | **Hausnummer und Grundriss** *(offen)* |
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (2)
 
