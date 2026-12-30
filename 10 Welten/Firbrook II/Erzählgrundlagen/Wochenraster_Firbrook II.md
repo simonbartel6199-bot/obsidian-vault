@@ -50,7 +50,7 @@ dokumentart: arbeit
 | **Seraphina** |  |  |  |  |  | zu Hause |
 | **Levi** |  |  |  |  |  | zu Hause |
 | **Fiora** |  |  |  |  |  | zu Hause |
-| **Élianne** |  | Arbeit am Vormittag (10:00–12:00) | Arbeit am Nachmittag (13:00–18:00) | … |  | zu Hause |
+| **Élianne** |  | Arbeit am Samstagvormittag (10:00–12:00) | Arbeit am Samstagnachmittag (13:00–18:00) | … |  | zu Hause |
 
 ## So 03.01.2027
 

@@ -319,6 +319,8 @@ Die andere ist **Tabea Cordier (29)**, Mechanikerin am Ford mit der Startnummer 
 - 1. Lauf, Glenhaven Ring: Donnerstag, 17. Juni, 10 bis 11 Uhr und 16:45 bis 17:45 Uhr Freies Training; Freitag, 18. Juni, 17 bis 17:30 Uhr Qualifying; Samstag, 19. Juni, 15:45 bis 17:45 Uhr Rennen
 - 3. Lauf, Glenhaven Ring: Donnerstag, 19. August, 10 bis 11 Uhr und 15 bis 16 Uhr Freies Training; Freitag, 20. August, 12 bis 12:30 Uhr Qualifying; Samstag, 21. August, 14 bis 16 Uhr Rennen
 
+**Testfahrten und Simulator bei Ford** kommen an einzelnen Tagen im Jahr dazu.
+
 Alles andere kann sein und muss nicht.
 
 **Dienstag.** Clayton erscheint zur Datenbesprechung mit seinem Notizbuch und den aufgezeichneten Fahrzeugdaten. Fiora erscheint mit ihrer eigenen, bereits vollständig ausgearbeiteten Meinung dazu. Sie gehen Kurve für Kurve durch, was war und was hätte sein können. Schluss ist, wenn einer von beiden Hunger bekommt, und das ist meistens sie. Hat sie danach noch Zeit, schraubt sie in der Halle mit, bis jemand sie höflich bittet, das nicht zu tun.

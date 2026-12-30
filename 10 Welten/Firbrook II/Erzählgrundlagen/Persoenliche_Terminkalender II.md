@@ -155,6 +155,8 @@ Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und
 
 ### Jahreslauf
 
+**An einzelnen Tagen im Jahr — Testfahrten und Simulator bei Ford** · auswärts · Ford Racing · *lose* · [[Vollprofil_Fiora_Lozano II#IV · Beruf|Vollprofil Fiora, Kap. IV]]
+
 #### WEC 2027 im Ford #48
 
 **18. bis 29. März 2027 — WEC, Katar: Prolog am 21. und 22., 1812 Kilometer am 27.** · Katar · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
@@ -169,7 +171,7 @@ Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und
 
 **8. bis 12. Juli 2027 — WEC, 6 Stunden von São Paulo, Rennen am 11.** · São Paulo · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
 
-**22. bis 24. Juli 2027 — WEC, 8 Stunden am Glenhaven Ring, Rennen am Samstag von 16 bis 24 Uhr** · Glenhaven Ring · Ford Racing · *fest* · [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]]
+**22. bis 24. Juli 2027 — WEC, 8 Stunden am Glenhaven Ring, Rennen am 24.** · Glenhaven Ring · Ford Racing · *fest* · [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]]
 
 **9. bis 13. September 2027 — WEC, Lone Star Le Mans, Rennen am 12.** · Austin · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
 
@@ -251,9 +253,13 @@ Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und
 
 ### Laufende Termine
 
-**Dienstag bis Samstag, 10 bis 12 Uhr, außer vom 24. bis 26.12. — Arbeit am Vormittag** · Zunftgasse 22 · Goldschmiede Beaton · *formelbasiert* · mit Katell Beaton · [[Vollprofil_Élianne_Beauchamp II#XIV · Typischer Alltag|Vollprofil Élianne, Kap. XIV]]
+**Dienstag bis Freitag, 10 bis 12 Uhr, außer vom 24. bis 26.12. — Arbeit am Vormittag** · Zunftgasse 22 · Goldschmiede Beaton · *formelbasiert* · mit Katell Beaton · [[Vollprofil_Élianne_Beauchamp II#XIV · Typischer Alltag|Vollprofil Élianne, Kap. XIV]]
 
-**Dienstag bis Samstag, 13 bis 18 Uhr, außer vom 24. bis 26.12. — Arbeit am Nachmittag** · Zunftgasse 22 · Goldschmiede Beaton · *formelbasiert* · mit Katell Beaton · [[Vollprofil_Élianne_Beauchamp II#XIV · Typischer Alltag|Vollprofil Élianne, Kap. XIV]]
+**Dienstag bis Freitag, 13 bis 18 Uhr, außer vom 24. bis 26.12. — Arbeit am Nachmittag** · Zunftgasse 22 · Goldschmiede Beaton · *formelbasiert* · mit Katell Beaton · [[Vollprofil_Élianne_Beauchamp II#XIV · Typischer Alltag|Vollprofil Élianne, Kap. XIV]]
+
+**Samstag, 10 bis 12 Uhr, außer im Advent — Arbeit am Samstagvormittag** · Zunftgasse 22 · Goldschmiede Beaton · *formelbasiert* · mit Katell Beaton · [[Vollprofil_Élianne_Beauchamp II#XIV · Typischer Alltag|Vollprofil Élianne, Kap. XIV]]
+
+**Samstag, 13 bis 18 Uhr, außer im Advent — Arbeit am Samstagnachmittag** · Zunftgasse 22 · Goldschmiede Beaton · *formelbasiert* · mit Katell Beaton · [[Vollprofil_Élianne_Beauchamp II#XIV · Typischer Alltag|Vollprofil Élianne, Kap. XIV]]
 
 **Donnerstag, 21 Uhr, alle zwei Wochen ab dem 07.01.2027 — Auftritt** · Die Laterne, Eckturm des Grand Hôtel de la Gare (ST-63) · Grand Hôtel de la Gare · *formelbasiert* · [[Vollprofil_Élianne_Beauchamp II#XIV · Typischer Alltag|Vollprofil Élianne, Kap. XIV]]
 
