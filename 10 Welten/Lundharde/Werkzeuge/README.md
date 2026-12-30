@@ -27,7 +27,8 @@ Notizen mit dem Tag `handgepflegt` bleiben, wie sie sind. Heißt in einer andere
 ## Nachschlagen
 
 - `python3 namen.py pruefen "<Name>"`, `vorschlag w 34`, `zaehler` – liest das [[Namensregister_der_Lundharde|Namensregister]], ändert es nicht
-- `python3 plan.py liste`, `orte <Plan>`, `messen <Plan> "<A>" "<B>"`
+- **Eine Karte für alles:** `python3 plan.py finde "<Text>"`, `messen "<A>" "<B>"` (Luftlinie, zu Fuß, mit dem Auto, auch von Ort zu Ort), `umkreis "<A>" [Meter]`, `karte "<A>" [Meter] [Datei]` (kleiner Ausschnitt, auch fürs Handy), `pruefen`; liest `Plaene/Gesamtkarte_Lundharde.svg` und die beiden Register
+- Einzelne Pläne: `python3 plan.py liste`, `orte <Plan>`, `messen <Plan> "<A>" "<B>"`
 - `python3 termine.py tag JJJJ-MM-TT`, `tagesplan JJJJ-MM-TT`, `pruefen` – rechnet die Regeln der Jahrbücher und des Kreisterminkalenders
 - `python3 sonne.py tag JJJJ-MM-TT` · `python3 wetter.py blatt --ab "JJJJ-MM-TT HH:MM"`, `pruefen` – Wetter nach dem Klima der Lundharde, verglichen mit dem Band
 
@@ -64,7 +65,7 @@ Reihenfolge: [[Kurzanleitung_Werkzeuge_Erzaehlen_Lundharde|Kurzanleitung]].
 
 Jeder Plan in `Plaene/` hat sein Skript neben sich; `python3 <Plan>.py` schreibt die SVG neu. Die Zeichenbefehle stehen in `Plaene/planlib.py`. Geändert wird das Skript, nicht die SVG.
 
-**Gesamtkarte:** `Plaene/Gesamtkarte_Skript.py` zeichnet Langby im Maßstab 1 : 1, `Plaene/Gesamtkarte_Reetum.py` zeichnet Reetum, `Plaene/Gesamtkarte_Nesborg.py` Nesborg, `Plaene/Gesamtkarte_Frederikskoog.py` Frederikskoog mit Kleinem Hafen, `Plaene/Gesamtkarte_Sandhoern.py` Sandhörn, `Plaene/Gesamtkarte_Norderhavn.py` Norderhavn, `Plaene/Gesamtkarte_Bakenoog.py` Bakenoog, `Plaene/Gesamtkarte_Holtum.py` Holtum, `Plaene/Gesamtkarte_Osterlund.py` Osterlund, `Plaene/Gesamtkarte_Lundseeinseln.py` Schloßwerder und Fischerwerder, `Plaene/Gesamtkarte_Camping.py` die beiden Campingplätze, `Plaene/Gesamtkarte_Hoefe.py` die zwanzig Höfe und `Plaene/Gesamtkarte_Verkehr.py` Straßen, Bahn, Fähren und Buslinien zwischen den Orten dazu; jedes Skript lädt die vorigen, zusammen schreiben sie `Strassenregister.json` und `Haltestellen.json`. Nach jeder Änderung `Gesamtkarte_Verkehr.py` starten, das erledigt alle 38 Blätter. `python3 strassenregister.py adresse X Y`, `nummer`, `strasse`, `suche`, `weg "<Adresse>" "<Adresse>"`, `pruefen`, `schreiben` (erneuert [[Strassenregister_Lundharde]]).
+**Gesamtkarte:** `Plaene/Gesamtkarte_Skript.py` zeichnet Langby im Maßstab 1 : 1, `Plaene/Gesamtkarte_Reetum.py` zeichnet Reetum, `Plaene/Gesamtkarte_Nesborg.py` Nesborg, `Plaene/Gesamtkarte_Frederikskoog.py` Frederikskoog mit Kleinem Hafen, `Plaene/Gesamtkarte_Sandhoern.py` Sandhörn, `Plaene/Gesamtkarte_Norderhavn.py` Norderhavn, `Plaene/Gesamtkarte_Bakenoog.py` Bakenoog, `Plaene/Gesamtkarte_Holtum.py` Holtum, `Plaene/Gesamtkarte_Osterlund.py` Osterlund, `Plaene/Gesamtkarte_Lundseeinseln.py` Schloßwerder und Fischerwerder, `Plaene/Gesamtkarte_Camping.py` die beiden Campingplätze, `Plaene/Gesamtkarte_Hoefe.py` die zwanzig Höfe und `Plaene/Gesamtkarte_Verkehr.py` Straßen, Bahn, Fähren und Buslinien zwischen den Orten dazu; jedes Skript lädt die vorigen, zusammen schreiben sie `Strassenregister.json` und `Haltestellen.json`. Nach jeder Änderung `Gesamtkarte_Verkehr.py` starten, das erledigt alle 38 Blätter. Danach `Plaene/Gesamtkarte_Lundharde.py` starten (mit `--alles` beides in einem Lauf): Es setzt die Blätter zu der einen Karte `Gesamtkarte_Lundharde.svg` zusammen und zeichnet selbst nichts Neues. `python3 strassenregister.py adresse X Y`, `nummer`, `strasse`, `suche`, `weg "<Adresse>" "<Adresse>"`, `pruefen`, `schreiben` (erneuert [[Strassenregister_Lundharde]]).
 
 ## Nicht übernommen
 
