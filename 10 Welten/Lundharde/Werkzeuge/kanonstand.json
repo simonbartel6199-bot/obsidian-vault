@@ -1681,6 +1681,76 @@
 "f": {},
 "name": "Dorfplatz 14"
 },
+"LU-A-00150": {
+"art": "adresse",
+"f": {},
+"name": "Mittelweg 43"
+},
+"LU-A-00151": {
+"art": "adresse",
+"f": {},
+"name": "Sandweg 95"
+},
+"LU-A-00152": {
+"art": "adresse",
+"f": {},
+"name": "Sandweg 79"
+},
+"LU-A-00153": {
+"art": "adresse",
+"f": {},
+"name": "Sandweg 18"
+},
+"LU-A-00154": {
+"art": "adresse",
+"f": {},
+"name": "Sandweg 29"
+},
+"LU-A-00155": {
+"art": "adresse",
+"f": {},
+"name": "Sandweg 20"
+},
+"LU-A-00156": {
+"art": "adresse",
+"f": {},
+"name": "Sandweg 91"
+},
+"LU-A-00157": {
+"art": "adresse",
+"f": {},
+"name": "Mittelweg 9"
+},
+"LU-A-00158": {
+"art": "adresse",
+"f": {},
+"name": "Sandweg 52"
+},
+"LU-A-00159": {
+"art": "adresse",
+"f": {},
+"name": "Koppelweg 2"
+},
+"LU-A-00160": {
+"art": "adresse",
+"f": {},
+"name": "Norderweg 7"
+},
+"LU-A-00161": {
+"art": "adresse",
+"f": {},
+"name": "Sandweg 11"
+},
+"LU-A-00162": {
+"art": "adresse",
+"f": {},
+"name": "Mittelweg 38"
+},
+"LU-A-00163": {
+"art": "adresse",
+"f": {},
+"name": "Westerweg 9"
+},
 "LU-F-00001": {
 "art": "fest",
 "f": {
@@ -3863,7 +3933,7 @@
 "ort": [
 "Holtum"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Wehrführer"
 },
 "name": "Ihno Fedders"
@@ -3875,7 +3945,7 @@
 "ort": [
 "Holtum"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Stellvertreter"
 },
 "name": "Rembert Ahsbahs"
@@ -3887,8 +3957,8 @@
 "ort": [
 "Holtum"
 ],
-"ort_art": "Viertel",
-"rolle": "der Hof in der Mitte"
+"ort_art": "Organisation",
+"rolle": "Landwirt"
 },
 "name": "Wilke Emcke"
 },
@@ -3899,8 +3969,8 @@
 "ort": [
 "Holtum"
 ],
-"ort_art": "Viertel",
-"rolle": "Gerätewart; Gerätewart — ausführlich in Kapitel IV"
+"ort_art": "Organisation",
+"rolle": "Gerätewart"
 },
 "name": "Dirk Brodthagen"
 },
@@ -3924,7 +3994,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Sägewerk"
+"rolle": "Sägewerk; Sägewerkerin — bedient die Bandsäge und fährt den Gabelstapler"
 },
 "name": "Maike Gerdes"
 },
@@ -3935,7 +4005,7 @@
 "ort": [
 "Holtum"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Zusteller"
 },
 "name": "Sibbert Dethlefs"
@@ -3948,7 +4018,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "kleiner Hof"
+"rolle": "kleiner Hof; Landwirtin — hält Weidevieh auf einer Lichtung im Süden"
 },
 "name": "Jutta Lohmann"
 },
@@ -3960,7 +4030,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Homeoffice"
+"rolle": "Homeoffice; Softwaretester — ist der Jüngste im harten Kern der Wehr und tagsüber"
 },
 "name": "Kevin Bendixen"
 },
@@ -3971,7 +4041,7 @@
 "ort": [
 "Holtum"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Ruheständler"
 },
 "name": "Rudolf Steen"
@@ -3984,7 +4054,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Hof am Waldrand"
+"rolle": "Hof am Waldrand; Landwirtin — hält nebenbei Bienen am Waldrand"
 },
 "name": "Lisa-Elke Petersen-Asmussen"
 },
@@ -3996,7 +4066,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Selbstständiger Schreiner"
+"rolle": "Selbstständiger Schreiner; Schreiner — hat die Werkstatt am Haus"
 },
 "name": "Karsten Ohl"
 },
@@ -4008,7 +4078,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Reitstall im Süden"
+"rolle": "Reitstall im Süden; Reitstallbetreiberin — kennt jeden Sandweg zu Pferd"
 },
 "name": "Anke-Marie Rohde"
 },
@@ -4020,7 +4090,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Forstarbeiter bei Warnke"
+"rolle": "Forstarbeiter bei Warnke; Forstarbeiter"
 },
 "name": "Frerk Duncker"
 },
@@ -4031,7 +4101,7 @@
 "ort": [
 "Holtum"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Ruheständlerin"
 },
 "name": "Beke Timmermann"
@@ -6350,10 +6420,13 @@
 "f": {
 "alter": "56",
 "ort": [
-"Holtum"
+"Westerweg 9"
 ],
-"ort_art": "Viertel",
-"rolle": "Wohnt allein"
+"ort_art": "Wohnung",
+"rolle": "Hofbesitzerin",
+"wohnort": [
+"Westerweg 9"
+]
 },
 "name": "Rixte Rohwer"
 },
@@ -6362,10 +6435,13 @@
 "f": {
 "alter": "41",
 "ort": [
-"Holtum"
+"Mittelweg 43"
 ],
-"ort_art": "Viertel",
-"rolle": "Softwareentwickler"
+"ort_art": "Wohnung",
+"rolle": "Softwareentwickler",
+"wohnort": [
+"Mittelweg 43"
+]
 },
 "name": "Konstantin Lienau"
 },
@@ -6374,10 +6450,13 @@
 "f": {
 "alter": "87",
 "ort": [
-"Holtum"
+"Mittelweg 38"
 ],
-"ort_art": "Viertel",
-"rolle": "Im Ort geboren"
+"ort_art": "Wohnung",
+"rolle": "Älteste des Orts",
+"wohnort": [
+"Mittelweg 38"
+]
 },
 "name": "Metke Quedens"
 },
@@ -9536,7 +9615,11 @@
 "art": "person",
 "f": {
 "alter": "54",
-"rolle": "Holtum"
+"ort": [
+"Holtum"
+],
+"ort_art": "Viertel",
+"rolle": "Sammler; Holtum"
 },
 "name": "Bjørn Lindqvist"
 },
@@ -11168,10 +11251,10 @@
 "f": {
 "alter": "52",
 "ort": [
-"Reetum"
+"Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Maschinist"
+"rolle": "Maschinist; Landwirt — fährt beim THW den GKW I"
 },
 "name": "Enno Michelsen"
 },
@@ -11480,10 +11563,10 @@
 "f": {
 "alter": "48",
 "ort": [
-"Reetum"
+"Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Helferin"
+"rolle": "Helferin; Bauunternehmerin — fährt beim THW lieber den kleinen Radlader als den"
 },
 "name": "Gudrun Wiechmann"
 },
@@ -11540,10 +11623,10 @@
 "f": {
 "alter": "41",
 "ort": [
-"Reetum"
+"Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Maschinist"
+"rolle": "Landmaschinenmechaniker; Maschinist"
 },
 "name": "Ede Hufschmidt"
 },
@@ -14837,8 +14920,8 @@
 "ort": [
 "Holtum"
 ],
-"ort_art": "Organisation",
-"rolle": "Waldarbeiter im Ruhestand"
+"ort_art": "Viertel",
+"rolle": "Vorsitzender; Waldarbeiter im Ruhestand"
 },
 "name": "Norbert Wehde"
 },
@@ -15672,6 +15755,69 @@
 ]
 },
 "name": "Dorfplatz"
+},
+"LU-S-00093": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Holtum"
+]
+},
+"name": "Koppelweg"
+},
+"LU-S-00094": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Holtum"
+]
+},
+"name": "Köhlerweg"
+},
+"LU-S-00095": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Holtum"
+]
+},
+"name": "Mittelweg"
+},
+"LU-S-00096": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Holtum"
+]
+},
+"name": "Norderweg"
+},
+"LU-S-00097": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Holtum"
+]
+},
+"name": "Sandweg"
+},
+"LU-S-00098": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Holtum"
+]
+},
+"name": "Süderweg"
+},
+"LU-S-00099": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Holtum"
+]
+},
+"name": "Westerweg"
 },
 "LU-T-00001": {
 "art": "termin",
