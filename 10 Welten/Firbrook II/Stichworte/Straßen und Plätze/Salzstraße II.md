@@ -53,6 +53,8 @@ vom Westtor an den Scheitel des Platzbogens, über die Salzbrücke
 - [[Oertliches_Netz_Neustadt II|Oertliches_Netz_Neustadt]]
   - [[Oertliches_Netz_Neustadt II#1 · Notation und Zuschnitt|Oertliches_Netz_Neustadt › 1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Neustadt II#2.2 · Untertorstraße und Salzstraße|Oertliches_Netz_Neustadt › 2.2 · Untertorstraße und Salzstraße]]
+- [[Privates_Netz_Firbrook II|Privates_Netz_Firbrook]]
+  - [[Privates_Netz_Firbrook II#3 · Was die Gruppe zusammenhält|Privates_Netz_Firbrook › 3 · Was die Gruppe zusammenhält]]
 - [[Stadtbuch II|Stadtbuch]]
   - [[Stadtbuch II#Wie man hinkommt|Stadtbuch › Wie man hinkommt]]
   - [[Stadtbuch II#Wem er gehört|Stadtbuch › Wem er gehört]]

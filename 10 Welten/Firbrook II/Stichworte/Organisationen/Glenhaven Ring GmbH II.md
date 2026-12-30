@@ -75,6 +75,7 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
   - [[Persoenliche_Terminkalender II#Jahreslauf|Persoenliche_Terminkalender › Jahreslauf]]
 - [[Privates_Netz_Firbrook II|Privates_Netz_Firbrook]]
   - [[Privates_Netz_Firbrook II#1 · Kerngruppe|Privates_Netz_Firbrook › 1 · Kerngruppe]]
+  - [[Privates_Netz_Firbrook II#3 · Was die Gruppe zusammenhält|Privates_Netz_Firbrook › 3 · Was die Gruppe zusammenhält]]
 - [[Projektblatt_Dialog_Firbrook II|Projektblatt_Dialog_Firbrook]]
   - [[Projektblatt_Dialog_Firbrook II#1.3 · Spitznamen und Redewendungen|Projektblatt_Dialog_Firbrook › 1.3 · Spitznamen und Redewendungen]]
 - [[Terminkalender II|Terminkalender]]

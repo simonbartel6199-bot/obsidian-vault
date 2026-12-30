@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Privates Netz Firbrook
 
-**Kennzeichnung:** *(offen)* für Ungeklärtes.
+**Kennzeichnung:** *(Entwurf)* für Unbestätigtes, *(offen)* für Ungeklärtes.
 
 *Die einzelnen Figuren: [[Vollprofile II|Vollprofile]] · alle weiteren Verbindungen: [[Privates_Netz_Firbrook_Umfeld II|Privates Netz Firbrook · Umfeld]]*
 
@@ -17,12 +17,12 @@ dokumentart: kanon
 
 | Person | Rolle in der Gruppe | Kernmerkmale |
 |---|---|---|
-| [[Vollprofil_Simon_Bartel II\|Simon Bartel]] (27) | *(offen)* | Schornsteinfeger in Kirchacker, Feuerwehr, Renningenieur; Sarkasmus und Wortwitz; Schlagzeug, Husky Gojira |
-| [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] (25) | *(offen)* | Rösterin im Café am Platz, Bar im Lager 9; Blümchen, Schleifen und tiefschwarzer Humor; Camping |
-| [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] (30) | *(offen)* | Notärztin am Klinikum, dazu im Medical Car am Glenhaven Ring; Witze mit unbewegter Miene und Wetten um Kaffee; Metalriffs mit Kopfhörern, Rennrad |
-| [[Vollprofil_Levi_Keogh II\|Levi Keogh]] (26) | *(offen)* | Müllwerker, mittags am Friedhof; gibt jedem Zeit und verdreht jedes Sprichwort; Deathcore und Gitarre; unter Druck verliert er den Faden |
-| [[Vollprofil_Fiora_Lozano II\|Fiora Lozano]] (25) | *(offen)* | Rennfahrerin in der Corvette #87 und im Ford #48; frech, solange alles gut ist, und höflich, wenn es ernst wird; verteilt Zeitstrafen; Shelby, Dessous und zwei Katzen |
-| [[Vollprofil_Élianne_Beauchamp II\|Élianne Beauchamp]] (25) | *(offen)* | Goldschmiedin in der Zunftgasse, singt in der Laterne; Bandshirts und Petticoats; redet über alles, nur nicht über ihren Kontostand; unter Druck fahrig und auf der Suche nach dem Klo |
+| [[Vollprofil_Simon_Bartel II\|Simon Bartel]] (27) | das Bindeglied: hat als Einziger zu allen fünf eine Verbindung *(Entwurf)* | Schornsteinfeger in Kirchacker, Feuerwehr, Renningenieur; Sarkasmus und Wortwitz; Schlagzeug, Husky Gojira |
+| [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] (25) | die Vertraute: merkt, was Simon überspielt, und macht einen Witz daraus *(Entwurf)* | Rösterin im Café am Platz, Bar im Lager 9; Blümchen, Schleifen und tiefschwarzer Humor; Camping |
+| [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] (30) | die Beobachterin: weiß mehr, als sie sagt *(Entwurf)* | Notärztin am Klinikum, dazu im Medical Car am Glenhaven Ring; Witze mit unbewegter Miene und Wetten um Kaffee; Metalriffs mit Kopfhörern, Rennrad |
+| [[Vollprofil_Levi_Keogh II\|Levi Keogh]] (26) | der Ernsthafte: nimmt jeden beim Wort *(Entwurf)* | Müllwerker, mittags am Friedhof; gibt jedem Zeit und verdreht jedes Sprichwort; Deathcore und Gitarre; unter Druck verliert er den Faden |
+| [[Vollprofil_Fiora_Lozano II\|Fiora Lozano]] (25) | die Herausforderin: verteilt Strafen und wartet auf den Einspruch *(Entwurf)* | Rennfahrerin in der Corvette #87 und im Ford #48; frech, solange alles gut ist, und höflich, wenn es ernst wird; verteilt Zeitstrafen; Shelby, Dessous und zwei Katzen |
+| [[Vollprofil_Élianne_Beauchamp II\|Élianne Beauchamp]] (25) | die Offene: kennt im Lager 9 fast jeden, nur diese beiden nicht *(Entwurf)* | Goldschmiedin in der Zunftgasse, singt in der Laterne; Bandshirts und Petticoats; redet über alles, nur nicht über ihren Kontostand; unter Druck fahrig und auf der Suche nach dem Klo |
 
 ## 2 · Notation
 
@@ -31,32 +31,96 @@ dokumentart: kanon
 | **A ↔ B** | beidseitig etwa gleich stark |
 | **A → B** | einseitig gerichtet |
 
-## 3 · Was die Gruppe zusammenhält
+## 3 · Was die Gruppe zusammenhält *(Entwurf)*
 
-*(offen)*
+Die sechs haben losen Kontakt und laufen sich oft über den Weg. Simon ist mit jedem der fünf anderen verbunden: mit Josefine seit der Realschule, mit Levi und Élianne durch das Lager 9, mit Seraphina durch die weiße Kirche und den Ring, mit Fiora durch die Boxenmauer. Über ihn kam auch der Gruß zwischen Josefine und Levi zustande.
 
-## 4 · Die Paare
-
-| Verbindung | Was sie verbindet | Was der andere weiß |
+| Ort | Wer | Wie |
 |---|---|---|
-| Simon ↔ Josefine | beste Freunde seit der Realschule, seit dem Nachruf auf das Klassenmeerschweinchen und dem gemeinsamen Nachsitzen; nie verliebt ineinander | Josefine weiß als Einzige, wie klein er sich in neuer Umgebung manchmal fühlt; Simon weiß als Einziger, dass sie gern so frei wäre wie ihre Mutter |
-| Simon ↔ Seraphina | Bekannte aus der weißen Kirche und von der Rennstrecke; sie reden über das Wetter, die Strecke und die Predigt, und keiner ist sicher, wann der andere scherzt | Seraphina kennt alle Bands auf seinen Shirts und hat es nie gesagt. Dass beide dieselbe Musik hören und bei denselben Konzerten im Lager 9 stehen, weiß keiner von beiden |
-| Simon ↔ Levi | Freunde aus dem Lager 9 seit dem Herbst 2024, erkannt am gleichen Shirt; proben im Anbau Pop, Weihnachtsmusik und Deathcore und wollen eine Band gründen | Simon weiß, wie ruhig Levi wird, sobald er spielt; Levi merkt meistens nicht, wann Simon scherzt |
-| Josefine ↔ Levi | grüßen sich seit Monaten im Lager 9, wenn Simon dabei ist | Levi hat bei der Lautstärke ihren Namen nicht verstanden und traut sich nicht, noch einmal zu fragen |
-| Simon ↔ Fiora | Bekannte vom Ring; Wortgefechte über die Boxenmauer, seit sie in der Box von Firglen Racing die Daten mitlas | Sein schriftlicher Einspruch klebt an ihrem Kühlschrank; ob er das weiß, ist *(offen)* |
-| Seraphina ↔ Fiora | treffen sich regelmäßig und immer zufällig in der Säumerstube; Fiora redet, Seraphina sagt einen Satz | Dass die eine Rennen fährt und die andere im Medical Car sitzt, wissen sie seit dem dritten Mal. Keine schlägt vor, sich zu verabreden |
-| Simon ↔ Élianne | kennen sich nur vom Sehen aus dem Lager 9; einmal trugen sie das gleiche Shirt und hoben die Gläser | Keiner kennt den Namen des anderen. Bei Élianne und Azenor heißen Simon und Levi „die Zwillinge“ |
-| Levi ↔ Élianne | kennen sich nur vom Sehen aus dem Lager 9, vom selben Abend mit dem gleichen Shirt | Er wüsste gern, woher sie ihr Shirt hat. Dass sie guttural singen kann, weiß weder er noch Simon |
+| [[Buch_der_kleinen_Vereine II#Lager 9\|Lager 9]] | Simon, Josefine, Levi, Seraphina, Élianne | freitags beim Konzert: Simon an der Rückwand, Levi im Pit, Seraphina und Élianne weit vorn, Josefine hinter der Bar oder mit Ohrstöpseln neben Simon |
+| [[Organisationsband_Rennstrecke II\|Glenhaven Ring]] | Simon, Seraphina, Fiora | Simon mit dem Headset an der Box, Seraphina am Medical Car, Fiora in der Corvette |
+| [[Themenband_Kirchen_und_Glaube II#6 · Die Freie evangelische Gemeinde\|weiße Kirche]] | Simon, Seraphina | sonntags, am letzten Sonntag im Monat beim langen Tisch |
+| [[Viertelband_Neustadt II#Salzstraße\|Säumerstube]] | Seraphina, Fiora | abends, jedes Mal zufällig |
+| Simons Anbau in Kirchacker | Simon, Levi | zum Musikmachen, wenn beide Zeit haben |
 
-Josefine und Seraphina kennen sich noch nicht, Levi und Seraphina auch nicht. Fiora kennt weder Josefine noch Levi. Die übrigen *(offen)*.
+An einem Freitag können fünf der sechs in derselben Halle stehen, und nur drei von ihnen wissen voneinander. Ohne Simon bliebe davon nur ein Paar übrig: Seraphina und Fiora träfen sich weiter in der Säumerstube.
 
-## 5 · Konstellationen
+## 4 · Die Paare *(Entwurf)*
 
-*(offen)*
+### Tragend
 
-## 6 · Spitznamen und Anreden
+| Verbindung | Stufe | Was sie verbindet |
+|---|---|---|
+| Simon ↔ Josefine | tragend | beste Freunde seit der Realschule, seit dem Nachruf auf das Klassenmeerschweinchen und dem gemeinsamen Nachsitzen |
+| Simon ↔ Levi | tragend | Freunde aus dem Lager 9 seit dem Herbst 2024; machen im Anbau zusammen Musik und wollen eine Band gründen |
 
-*(offen)*
+#### Simon ↔ Josefine
+
+**Ursprung.** Mit zwölf schrieb Josefine für die Schülerzeitung „Der Uhrenturm“ einen Nachruf auf das Klassenmeerschweinchen. Simon, zwei Klassen über ihr, antwortete mit einem Leserbrief im Namen des Verstorbenen. Beide mussten nachsitzen, und als sie zwei Stunden später herauskamen, waren sie Freunde.
+
+**Was sie voneinander wollen.** In Gruppen spielt Simon eine überspitzte Version seiner selbst, bei Josefine kann er damit aufhören. Sie ist die Einzige, der er erzählt hat, wie klein er sich in neuer Umgebung manchmal fühlt. Josefine sucht bei ihm jemanden, für den kein Witz zu schwarz ist. Er weiß als Einziger, dass sie gern so frei wäre wie ihre Mutter.
+
+**Wo es reibt.** Beide deuten lieber an, als etwas auszusprechen. Verschweigt Simon, dass ein Einsatz schlimm war, erfährt Josefine es von [[Buch_der_Menschen_Firbrook II#In den Gassen|Sienna Moretti]]. Was sie dann tut, ist *(offen)*. Im Hellcat fährt er ihr zu schnell, im Lager 9 ist es ihr zu laut, und dass sie den schwärzeren Humor hat, gibt er ungern zu.
+
+**Was sich verändert hat.** Aus dem Leserbrief sind Sticker und Memes geworden. Seit 2024 gehört auf beiden Seiten jemand Neues dazu, bei ihr [[Buch_der_Menschen_Firbrook II#Am Hauptplatz|Fanny Bouquet]], bei ihm Levi. Gleich geblieben ist, dass einer von beiden vor der Tür steht, sobald ein Meme mit Uhrzeit kommt.
+
+**Wer davon weiß.** Dass sie beste Freunde sind, weiß jeder. Den Verlauf auf ihren Telefonen zeigen sie keinem Dritten. Verliebt waren sie nie ineinander, und wer danach fragt, bekommt von beiden denselben entsetzten Blick.
+
+#### Simon ↔ Levi
+
+**Ursprung.** An einem Freitag im Herbst 2024 stand Levi im Lager 9 an der Rückwand, genau auf Simons Platz und im selben Shirt. Beim nächsten Konzert trugen sie wieder das gleiche. Beim dritten fragte Levi, ob sie sich absprechen, und meinte die Frage ernst.
+
+**Was sie voneinander wollen.** Levi hat seit seinem vierzehnten Lebensjahr allein gespielt und in Simon den gefunden, der am Schlagzeug sitzt. Simon hat jemanden, der es so ernst mit der Musik meint wie er und sich an seinen Sprüchen nicht stört, weil er sie meistens gar nicht bemerkt. Beide wollen die Band. Es fehlen noch Gesang, zweite Gitarre, Bass und ein Name.
+
+**Wo es reibt.** Simon meint fast nichts so, wie er es sagt, und Levi fast alles. Ein einfaches Gespräch kann deshalb dauern. Verdreht Levi ein Sprichwort, nimmt Simon es wörtlich und fragt nach, und manchmal kommen sie eine Stunde lang nicht zum Spielen. Einen festen Probentag haben sie nicht. Einer schreibt, der andere kommt, bei Levi eine halbe Stunde später als ausgemacht oder erst am Donnerstag darauf.
+
+**Was sich verändert hat.** Aus zwei gleichen Shirts sind Abende im Anbau geworden, mit Pop, Weihnachtsmusik und dem, was sie eigentlich spielen wollen. Simon hat dabei gesehen, wie ruhig Levi wird, sobald er die Gitarre umhängt. Auf dem Heimweg vom Konzert erzählt er ihm, welche Frau gerade mit ihm geflirtet hat.
+
+**Wer davon weiß.** Im Lager 9 fallen sie mit ihren Shirts auf, auch Leuten, die ihre Namen nicht kennen.
+
+### Vorhanden
+
+- **Simon ↔ Seraphina** — Bekannte aus der weißen Kirche und von der Rennstrecke. Sie reden über das Wetter, die Strecke und die Predigt, beide mit unbewegter Miene, und keiner ist sicher, wann der andere scherzt. Seraphina kennt alle Bands auf seinen Shirts und hat es nie gesagt. Dass beide zu Hause dieselbe Musik hören und bei denselben Konzerten im Lager 9 stehen, weiß keiner von beiden.
+- **Simon ↔ Fiora** — Bekannte vom Ring, seit Fiora an einem Testtag im Herbst in der Box von Firglen Racing stand und die Daten mitlas. Seitdem streiten sie über die Boxenmauer hinweg. Sie gab ihm fünf Sekunden, er legte schriftlich Einspruch ein. Der Zettel klebt abgelehnt an ihrem Kühlschrank; ob Simon das weiß, ist *(offen)*.
+- **Seraphina ↔ Fiora** — treffen sich regelmäßig und immer zufällig in der Säumerstube. Fiora redet, Seraphina hört mit ernstem Gesicht zu und sagt dann einen Satz, über den Fiora noch in der Regionalbahn lacht. Beim dritten Mal kam heraus, dass die eine Rennen fährt und die andere im Medical Car sitzt. Sie stießen darauf an, sich dort nie beruflich zu begegnen. Verabredet haben sie sich noch nie, und keine schlägt es vor.
+
+### Lose
+
+- **Josefine ↔ Levi** — grüßen sich seit Monaten im Lager 9, wenn Simon dabei ist; Levi hat ihren Namen nicht verstanden und traut sich nicht, noch einmal zu fragen.
+- **Simon ↔ Élianne** — kennen sich nur vom Sehen aus dem Lager 9; einmal trugen sie das gleiche Shirt und hoben die Gläser, den Namen des anderen kennt keiner.
+- **Levi ↔ Élianne** — kennen sich nur vom Sehen, vom selben Abend; er wüsste gern, woher sie ihr Shirt hat, und dass sie guttural singen kann, weiß weder er noch Simon.
+
+### Noch fremd
+
+- Josefine und Seraphina, Josefine und Fiora, Seraphina und Levi, Levi und Fiora kennen sich noch nicht.
+- Josefine und Élianne, Seraphina und Élianne, Fiora und Élianne: *(offen)*
+
+## 5 · Konstellationen *(Entwurf)*
+
+### Lager 9: Simon, Josefine und Levi
+
+An den Freitagen, an denen Simon Josefine zu einem Konzert überredet hat, stehen die beiden an der Rückwand, sie mit Ohrstöpseln und Blümchenkleid, er mit Levis Jacke über dem Arm. Levi ist mitten im Pit und hebt auf, wer hinfällt. Zusammen sind sie nur davor, in den Pausen und danach. Josefine redet am meisten, denn sie beschwert sich zwischen zwei Liedern. Simon hält mit unbewegter Miene dagegen. Levi nickt ihr zu und sagt wenig, weil er ihren Namen noch immer nicht kennt.
+
+Zu dritt verändert sich vor allem Simon. Josefine hört, wann er es nicht so meint, und Levi hört es nicht. Er führt also zwei Gespräche mit denselben Sätzen und ist der Einzige, der beide versteht.
+
+Fehlt Josefine, reden Simon und Levi auf dem Heimweg über das Schlagzeug und über die Frauen, deren Flirten Levi entgangen ist. Fehlt Levi, sieht Simon dem Schlagzeuger auf die Füße, und Josefine hat ihn für ihre Beschwerden allein. Fehlt Simon, steht Josefine hinter der Bar und Levi im Pit, und dazwischen liegt die ganze Halle.
+
+### Lager 9, der Abend mit dem gleichen Shirt: Simon, Levi und Élianne
+
+An einem Konzertabend trugen alle drei dasselbe Bandshirt. Élianne sah an sich hinunter, sah zu den beiden hinüber und hob ihr Glas. Simon und Levi hoben ihres. Dann begann das nächste Lied, und gesprochen hat bis heute keiner von ihnen.
+
+Den Anfang machte Élianne, wie überall. Simon ließ es bei der Geste. Levi hätte gern gefragt, woher sie ihr Shirt hat, und wäre damit der Einzige gewesen, der etwas gesagt hätte. Für Élianne gehören die beiden zusammen, denn sie sieht sie erstaunlich oft im gleichen Shirt. Bei ihrer besten Freundin Azenor heißen sie „die Zwillinge“.
+
+Fehlt einer der beiden, sind es keine Zwillinge mehr, und Élianne hat keinen Anlass, das Glas zu heben. Fehlt Élianne, bemerkt außer Simon und Levi niemand, dass sie schon wieder das Gleiche tragen.
+
+## 6 · Spitznamen und Anreden *(Entwurf)*
+
+| Person | Wie sie genannt wird | Von wem | Wer nicht |
+|---|---|---|---|
+| Simon Bartel | „die Zwillinge“, zusammen mit Levi | Azenor Gilchrist, im Gespräch mit Élianne | *(offen)* |
+| Levi Keogh | „die Zwillinge“, zusammen mit Simon | Azenor Gilchrist, im Gespräch mit Élianne | *(offen)* |
+
+Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)*
 
 ## 7 · Umfeld der Gruppe
 
@@ -122,3 +186,7 @@ Alle weiteren Verbindungen führt das [[Privates_Netz_Firbrook_Umfeld II|Private
 ## 9 · Wo und wie man sich austauscht
 
 **Simon und Josefine** schicken sich Sticker und Memes, eines schwärzer als das andere, und zeigen den Verlauf keinem Dritten. Ein Meme mit Uhrzeit genügt als Verabredung.
+
+**Simon und Levi** machen ihre Abende im Anbau kurzfristig aus: Einer schreibt, der andere kommt. Simon antwortet sofort, meistens mit einem Sticker. Levi schickt Sprachnachrichten, die kürzeste dauert vier Minuten, und das Wichtige kommt am Ende. *(Entwurf)*
+
+**Seraphina und Fiora** reden nur, wenn sie sich in der Säumerstube treffen, **Simon und Seraphina** in der Gemeinde und am Ring, **Simon und Fiora** über die Boxenmauer. *(Entwurf)*
