@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Dorfbuch Sandhörn
 
-Der **kleinste kartierte Ort des Kreises** — und der einzige mit zwei Ortsteilen von ganz verschiedenem Charakter.
+Nach Bakendorp der **Ort mit der kleinsten Fläche im Kreis** — und der einzige mit zwei Ortsteilen von ganz verschiedenem Charakter.
 
 Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Sandhoern.svg|Gesamtkarte, Ausschnitt Sandhörn]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Sandhoern_Ortsplan.svg|Sandhoern Ortsplan]]
 
@@ -15,7 +15,7 @@ Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Sandhoern.svg|Gesamtkarte, Aussc
 |---|---|
 | **Einwohner** | **1.800** |
 | **Durchschnittsalter** | **47 Jahre** |
-| **Fläche** | **1,95 km²** — kleinster kartierter Ort |
+| **Fläche** | **1,95 km²** |
 | **Erste Erwähnung** | **1421**, als kleine Fischersiedlung |
 | **Lage** | auf einer **Halbinsel** an der Nordostseite der Sundmündung, gegenüber von Norderhavn |
 | **Entfernung** | Norderhavn 3,0 km über Fähre und Bahnbrücke |

@@ -16,7 +16,7 @@ Einwohner: 1.800
 
 ## Stichworte
 - Durchschnittsalter: 47 Jahre
-- Fläche: 1,95 km² — kleinster kartierter Ort
+- Fläche: 1,95 km²
 - Erste Erwähnung: 1421, als kleine Fischersiedlung
 - Lage: auf einer Halbinsel an der Nordostseite der Sundmündung, gegenüber von Norderhavn
 - Entfernung: Norderhavn 3,0 km über Fähre und Bahnbrücke
