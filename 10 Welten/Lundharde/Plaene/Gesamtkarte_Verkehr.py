@@ -84,6 +84,8 @@ STR["K 405"]["p"][0] = lk((707.1, 812))[0]
 for n, a, b in (("K 104", 0, lk((445.8, 698.1))), ("K 310", None, None), ("K 417", -1, lk((912.8, 866)))):          # Lücken unter 1 km bis zur nächsten Straße schließen
     if a is not None: z = STR[n]["p"]; STR[n]["p"] = np.vstack([b, z]) if a == 0 else np.vstack([z, b])
 STR["K 205"]["p"] = A((11223, 20161), (12120, 20790), (12230, 20816)); STR["K 214"] = dict(art="Landstraße (K)", breite=5.5, p=A((13790, 19876), (13774, 20259)), zweck="")   # Langby: wie auf der Ortskarte
+for n, z, t in (("K 215", A((16556, 25421), (16400, 25230), (16080, 24560), (15800, 23900), (15560, 23334)), "Reetum, Bardautor – B 1"),              # alte Straße Reetum – Langby, die B 1 führt sie an der Furt über die Bardau
+                ("K 216", A((16069, 21680), (15640, 21470), (15260, 21270), (14860, 21060), (14394, 20922)), "B 1 – Langby, Lange Straße")): STR[n] = dict(art="Landstraße (K)", breite=5.5, p=z, zweck=t)
 STR["K 319"]["p"] = np.vstack([A((32500, 22290), (32470, 22500), (32342, 22999), (32700, 23110), (33200, 23240)), STR["K 319"]["p"][1:]])                                     # Nesborg: wie auf der Ortskarte
 ZUF = [A((15560, 23334), (16712, 23402)), A((15290, 26120), (16399, 26014)), A((25130, 34105), (25100, 33650))]                   # Reetum: Zufahrten von der B 1 zur Mühlenstraße und zum Hospital, Frederikskoog: Stich zur Ringstraße
 for k, n in enumerate(("Wolfsberg", "Steinberg", "Heiligenberg", "Buchenberg")): STR[f"Wirtschaftsweg {n}"] = dict(art="Wirtschaftsweg", breite=3.5, p=WIRT[k], zweck=f"Forstweg um den {n}, für den Verkehr gesperrt")
@@ -180,9 +182,9 @@ o_ = lambda ort, *n: [(ort, x) for x in n]
 FK, LA, HO, OS = o_("Frederikskoog", "Ringstraße Süd", "Markt", "Bahnhof"), o_("Langby", "Schifferkirche", "Schifferschule", "Bahnhof"), o_("Holtum", "Holtum Nord", "Holtum Mitte", "Holtum Süd"), o_("Osterlund", "Dorfplatz")
 SA, NO, CK, H = o_("Sandhörn", "Bahnhofssteg", "Anger", "Fähranleger"), o_("Norderhavn", "Gewerbegebiet", "Güterbahnhof", "Wohnheime", "Fähranleger", "Fähranleger Sandhörn"), [("Campingplatz an der Küste",)*2], lambda n: [(HP, "Abzweig "+n)]
 BUS = {  # Linie: (Halte, gemiedene Straßen, Farbe)
- "Regiobus Reetum–Frederikskoog": (R_+FK, (), "#1b7a5a"), "Regiobus Reetum–Langby": (R_+LA, (), "#b5651d"), "Regiobus Reetum–Sandhörn": (R_+NO[-1:]+SA[::-1], (), "#7a3f98"),
- "Regiobus Reetum–Bakendorp": (R_+CK+NO, (), "#d1495b"), "Regiobus Reetum–Holtum": (R_+H("Werderkamp")+HO, ("K 118",), "#2e5fa3"), "Regiobus Reetum–Osterlund": (R_+OS, (), "#b08900"),
- "Regiobus Nesborg–Frederikskoog": (N_+FK, (), "#1b7a5a"), "Regiobus Nesborg–Langby": (N_+LA, (AF,), "#b5651d"), "Regiobus Nesborg–Sandhörn": (N_+H("Nordauwisch")+SA, (), "#7a3f98"),
+ "Regiobus Reetum–Frederikskoog": (R_+FK, (), "#1b7a5a"), "Regiobus Reetum–Langby": (R_+LA, (), "#b5651d"), "Regiobus Reetum–Sandhörn": (R_+NO[-1:]+SA[::-1], ("K 215",), "#7a3f98"),
+ "Regiobus Reetum–Bakendorp": (R_+CK+NO, ("K 215",), "#d1495b"), "Regiobus Reetum–Holtum": (R_+H("Werderkamp")+HO, ("K 118",), "#2e5fa3"), "Regiobus Reetum–Osterlund": (R_+OS, (), "#b08900"),
+ "Regiobus Nesborg–Frederikskoog": (N_+FK, (), "#1b7a5a"), "Regiobus Nesborg–Langby": (N_+LA, (AF, "K 215"), "#b5651d"), "Regiobus Nesborg–Sandhörn": (N_+H("Nordauwisch")+SA, (), "#7a3f98"),
  "Regiobus Nesborg–Bakendorp": (N_+H("Nordauwisch")+NO[::-1], (), "#d1495b"), "Regiobus Nesborg–Holtum": (N_+HO, ("K 118",), "#2e5fa3"),
  "Regiobus Nesborg–Osterlund": (N_+OS, (), "#b08900"),
  "Bus zum Campingplatz am See": (o_("Frederikskoog", "Bahnhof", "Markt", "Fähranleger", "Kleiner Hafen")+[("Campingplatz am See",)*2], (), "#00707a"),
