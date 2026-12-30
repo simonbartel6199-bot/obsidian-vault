@@ -29542,7 +29542,7 @@
 "art": "termin",
 "f": {
 "ort": "Aubry-Ring 341 und Kehrbezirk Kirchacker",
-"regel": "Freitag, 6 bis 11:30 Uhr, außer vom 24. bis 26.12."
+"regel": "Freitag, 6 bis 11:30 Uhr, außer am Freitag vor den Rennwochenenden der Tourenwagen und vom 24. bis 26.12."
 },
 "name": "Arbeit am Freitag"
 },
@@ -29953,6 +29953,38 @@
 "regel": "24. Dezember, 16 Uhr"
 },
 "name": "Christvesper"
+},
+"F2-T-00435": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Freitag vor den Rennwochenenden der Tourenwagen, 10 bis 11 Uhr"
+},
+"name": "Training mit der Startnummer 11, danach ab 14 Uhr die Technische Abnahme"
+},
+"F2-T-00436": {
+"art": "termin",
+"f": {
+"ort": "an der Küste",
+"regel": "Eine Woche im Mai"
+},
+"name": "die Woche am Meer"
+},
+"F2-T-00437": {
+"art": "termin",
+"f": {
+"ort": "Hauptwache",
+"regel": "31. Dezember, 18 bis 6 Uhr"
+},
+"name": "Silvesterbereitschaft"
+},
+"F2-T-00438": {
+"art": "termin",
+"f": {
+"ort": "auf Plätzen, die Joëlle von früher kennt",
+"regel": "Eine Woche im Mai"
+},
+"name": "Camping mit Joëlle"
 },
 "F2-TM-00001": {
 "art": "team",

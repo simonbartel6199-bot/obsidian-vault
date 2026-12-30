@@ -6,6 +6,16 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `b04547ff` Firbrook II: Terminkalender Simon Bartel bestätigt, Josefines Campingwoche, Freitag vor den Rennen in termine.py
+
+**Fahrzeuge, Teams und Feste** (5)
+
+- Arbeit am Freitag: Regel Freitag, 6 bis 11:30 Uhr, außer vom 24. bis 26.12. → Freitag, 6 bis 11:30 Uhr, außer am Freitag vor den Rennwochenenden der Tourenwagen und vom 24. bis 26.12.
+- **neu:** Camping mit Joëlle (termin) – Ort auf Plätzen, die Joëlle von früher kennt; Regel Eine Woche im Mai
+- **neu:** die Woche am Meer (termin) – Ort an der Küste; Regel Eine Woche im Mai
+- **neu:** Silvesterbereitschaft (termin) – Ort Hauptwache; Regel 31. Dezember, 18 bis 6 Uhr
+- **neu:** Training mit der Startnummer 11, danach ab 14 Uhr die Technische Abnahme (termin) – Ort Glenhaven Ring; Regel Freitag vor den Rennwochenenden der Tourenwagen, 10 bis 11 Uhr
+
 ## 2026-12-30 · `6fcc78d8` Firbrook II: Terminkalender Simon Bartel, Jahreslauf ergänzt (Entwurf)
 
 **Fahrzeuge, Teams und Feste** (5)

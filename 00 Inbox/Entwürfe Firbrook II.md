@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-30 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**34 Entwürfe, 69 offene Punkte in 17 Dateien.**
+**29 Entwürfe, 69 offene Punkte in 16 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -129,16 +129,6 @@ dokumentart: arbeit
 | XI · Essen und Ernährung | 216 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
 | XII · Ausstattung | 230 | offen | / **Auto** / Dodge Charger SRT Hellcat, weiß / sein absolutes Lieblingsauto, vom Lottogewinn bezahlt; 6,2-l-V8 mit Kompressor, 717 PS, Achtgang-Automatik, Hinte |
 | XII · Ausstattung | 231 | offen | / **Arbeitsauto** / Toyota Land Cruiser, Baureihe 250, sandfarben / gehört dem Betrieb; 2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allra |
-
-## Erzählgrundlagen/Persoenliche_Terminkalender.md (5)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Jahreslauf | 58 | Entwurf | **2. Wochenende im Juli, Samstag und Sonntag ab 11 Uhr — Feuerwehrfest** · Marktplatz · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr# |
-| Jahreslauf | 60 | Entwurf | **4. Samstag im September, 14 Uhr — Jahreshauptübung** · wechselndes Objekt · Freiwillige Feuerwehr · *formelbasiert*, 2027 wegen des Saisonfinales am 2. Oktobe |
-| Jahreslauf | 62 | Entwurf | **1. Sonntag im Oktober, 10 bis 17 Uhr — Tag der offenen Tür** · Hauptwache · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr#Wiederkehr |
-| Jahreslauf | 64 | Entwurf | **4. Freitag im November, 19 Uhr — Jahreshauptversammlung** · Hauptwache · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr#Wiederkehrend |
-| Jahreslauf | 66 | Entwurf | **24. Dezember, 16 Uhr — Christvesper** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *fest* · mit Vanessa und Frédéric Bartel · [[Termin |
 
 ## Bände/Fuhrparkdokument_Privatfahrzeuge.md (4)
 

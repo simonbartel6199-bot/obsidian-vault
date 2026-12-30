@@ -23,7 +23,7 @@ dokumentart: arbeit
 
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
 |---|---|---|---|---|---|---|
-| **Simon** | Arbeit (06:00–15:00) | … | … | … |  | zu Hause |
+| **Simon** | Arbeit (06:00–15:00) | … | … | … | Silvesterbereitschaft (18:00–06:00) | … |
 | **Josefine** | Rösten (07:00–15:30) | … | … | … |  | zu Hause |
 | **Seraphina** | Dienst im OP (07:00–15:30) | … | … | … |  | zu Hause |
 | **Levi** | Müllabfuhr (05:00–13:15) | … | …<br>Friedhofsgärtnerei (13:45–15:00) | … |  | zu Hause |
