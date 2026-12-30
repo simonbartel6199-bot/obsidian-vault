@@ -1,0 +1,117 @@
+// Verkehr auf der Strecke, NASCAR-Rennen, Fernsehregie, Videowand und Anzeigeturm.
+const V=(w,i)=>{const n=w.x.length;i=(i%n+n)%n;return new THREE.Vector3(w.x[i],w.z[i],-w.y[i])};
+// Punkt der Ideallinie bei Index i + f, weich durch die Nachbarpunkte
+function ort(w,k){const i=Math.floor(k),f=k-i,a=V(w,i-1),b=V(w,i),c=V(w,i+1),d=V(w,i+2),g=(p,q,r,s)=>.5*(2*q+(r-p)*f+(2*p-5*q+4*r-s)*f*f+(3*q-p-3*r+s)*f*f*f);
+ return new THREE.Vector3(g(a.x,b.x,c.x,d.x),g(a.y,b.y,c.y,d.y),g(a.z,b.z,c.z,d.z))}
+const wert=(a,k)=>{const n=a.length,i=Math.floor(k),f=k-i,p=a[(i%n+n)%n];return p+(a[((i+1)%n+n)%n]-p)*f};
+const schritt=w=>w.ds||(w.ds=w.x.reduce((s,_,i)=>s+V(w,i).distanceTo(V(w,i+1)),0)/w.x.length);
+// Lage bei Index k, seitlich versetzt (innen positiv, entlang der überhöhten Fahrbahn)
+function lage(w,k,ab=0){const ds=schritt(w),pos=ort(w,k),vor=ort(w,k+3/ds).sub(ort(w,k-1/ds)).normalize(),li=new THREE.Vector3(vor.z,0,-vor.x).normalize(),b=wert(w.b,k),
+  auf=li.clone().multiplyScalar(Math.sin(b)).add(new THREE.Vector3(0,Math.cos(b),0)).normalize(),quer=li.clone().multiplyScalar(Math.cos(b)).add(new THREE.Vector3(0,-Math.sin(b),0));
+ return {pos:pos.addScaledVector(quer,ab),vor,auf,li}}
+const MX=new THREE.Matrix4();
+function stelle(m,o){const h=o.vor.clone().negate(),re=new THREE.Vector3().crossVectors(o.auf,h).normalize();h.crossVectors(re,o.auf);m.position.copy(o.pos);m.quaternion.setFromRotationMatrix(MX.makeBasis(re,o.auf,h))}
+
+// ---- Rennen: Feld auf dem Oval, Tempo aus der Rundenrechnung, dazu Windschatten, Spurwechsel und Überholen
+const FELD=[['2','#d6f21d','#2a49c4','#d8431f'],['12','#d6f21d','#2f6fd6','#d8431f'],['5','#1c4fb8','#e8322a','#f2f2ee'],['24','#e23a26','#14181c','#f2c230'],['11','#6a2fa0','#f07a1a','#f2f2ee'],['9','#f2f2ee','#1e4fa3','#e23a26'],
+ ['22','#f2c81e','#c9281e','#14181c'],['45','#14181c','#c9281e','#f2f2ee'],['17','#1f7a3d','#f2f2ee','#f2c81e'],['19','#f2f2ee','#14181c','#ee7722'],['8','#7fb8e6','#14306e','#f2f2ee'],['20','#f2d21e','#14181c','#e23a26'],
+ ['48','#7a3fc0','#e03a8c','#f2f2ee'],['6','#0f2f66','#e2572a','#f2f2ee'],['1','#2f8fd0','#14306e','#e23a26'],['23','#f2f2ee','#2f9d8a','#14181c']];
+const RUNDEN=15,WAGENLAENGE=4.91,SPUR=3.4;
+class Rennen{
+ constructor(w,v){this.w=w;this.vp=v;this.ds=schritt(w);this.N=w.x.length;this.autos=FELD.map(([nr,...farben],i)=>({nr,farbe:farben[0],m:Wagenbau.nascar({nr,farben,fein:i<2,ziffer:hell(farben[0])?'#101214':'#f6f6f2',rand:hell(farben[0])?'#c9ced6':'#101214'}),name:'Nummer '+nr}));this.neu()}
+ neu(){this.t=0;this.ende=null;this.fuehrung=0;this.wechsel=0;const los=this.autos.map(a=>[Math.random(),a]).sort((a,b)=>a[0]-b[0]).map(q=>q[1]);
+  los.forEach((a,i)=>{a.s=-(45+Math.floor(i/2)*11+(i%2)*2);a.spur=i%2?-1:0;a.seit=a.spur*SPUR;a.v=31;a.form=(Math.random()-.5)*.011-(i*.0002);a.ph=Math.random()*6;a.om=.05+Math.random()*.07;a.ziel=null;a.warte=0});
+  this.rang=los.slice()}
+ get runde(){return Math.min(RUNDEN,Math.max(1,Math.floor(this.rang[0].s/(this.N*this.ds))+1))}
+ lang(){return this.N*this.ds}
+ schritt(dt){this.t+=dt;const R=this.lang(),gruen=this.t>5,A=this.autos;
+  for(const a of A){
+   let vor=null,gv=1e9;const frei={'-1':true,0:true,1:true};
+   for(const b of A){if(b===a)continue;let g=b.s-a.s;g-=Math.round(g/R)*R;const q=Math.abs(b.seit-a.seit);
+    if(g>0&&g<gv&&(q<2.3||b.spur===a.spur)){gv=g;vor=b}
+    if(g>-8.5&&g<9.5)for(const s of [-1,0,1])if(Math.abs(b.seit-s*SPUR)<2.7||b.spur===s)frei[s]=false}
+   const k=a.s/this.ds,pr=wert(this.vp,k)*(1+a.form+.004*Math.sin(this.t*a.om+a.ph))*(1-(a.spur?.0015:0));
+   const sog=vor&&gv<45?.019*Math.min(1,(45-gv)/32):0;let ziel=a.ziel!=null?Math.min(Math.max(52,a.v-2.5*dt/.45),pr):gruen?pr*(1+sog):31;
+   a.warte-=dt;
+   if(vor&&gv<17&&ziel>vor.v+.15&&a.warte<0&&gruen){const w=[a.spur+1,a.spur-1].filter(s=>frei[s]===true);if(w.length){a.spur=w[0];a.warte=2.2}}
+   else if(a.spur&&frei[0]&&a.warte<-1.2&&(!vor||gv>14)&&gruen){let platz=true;for(const b of A){if(b===a||b.spur)continue;let g=b.s-a.s;g-=Math.round(g/R)*R;if(g>-13&&g<18)platz=false}if(platz){a.spur=0;a.warte=2.5}}
+   if(vor&&gv<16+Math.max(0,a.v-vor.v)*3){const luft=gv-WAGENLAENGE-1.8;ziel=Math.min(ziel,vor.v+luft*(luft>9?.45:.9))}
+   const zug=Math.min(6,455e3/Math.max(a.v,5)/1610)-.62*a.v*a.v/1610-.15;
+   a.b=Math.max(-9,Math.min(ziel>a.v?Math.max(.25,zug)*(1+sog*2):0,(ziel-a.v)*2.2));if(ziel<a.v)a.b=Math.max(-9,(ziel-a.v)*2.2);
+   a.v=Math.max(5,a.v+a.b*dt);const zs=a.spur*SPUR,d=zs-a.seit;a.qv=(a.qv||0)+((Math.max(-2.4,Math.min(2.4,d*1.6)))-(a.qv||0))*Math.min(1,dt*5);a.seit+=a.qv*dt}
+  for(const a of A){const alt=a.s;a.s+=a.v*dt;a.weg=a.v*dt;
+   if(a.ziel==null&&a.s>=RUNDEN*R&&alt<RUNDEN*R||a.ziel==null&&this.ende!=null&&Math.floor(a.s/R)>Math.floor(alt/R)){a.ziel=this.fertig=(this.ende==null?0:this.fertig)+1;if(this.ende==null)this.ende=this.t}}
+  const vorher=this.rang[0];this.rang=A.slice().sort((a,b)=>(a.ziel??99)-(b.ziel??99)||b.s-a.s);if(this.rang[0]!==vorher&&gruen&&this.ende==null)this.wechsel++;
+  if(this.ende!=null&&this.t>this.ende+45)this.neu()}
+ lauf(dt){for(let r=Math.min(dt,.5);r>0;r-=.04)this.schritt(Math.min(.04,r));
+  for(const a of this.autos){const k=a.s/this.ds,ab=-.55*wert(this.w.d,k)+a.seit;a.k=k;a.wegname='Oval';Object.assign(a,lage(this.w,k,ab));
+   a.vor=a.vor.clone().addScaledVector(a.li,(a.qv||0)/Math.max(20,a.v)).normalize();stelle(a.m,a);a.m.rolle(a.weg||0)}}
+ abstand(i){const a=this.rang[i],b=this.rang[0];if(!i)return this.ende!=null?'Sieger':'Führt';const g=b.s-a.s;return a.ziel!=null&&this.ende!=null?'im Ziel':g>this.lang()?'+'+Math.floor(g/this.lang())+' Rd.':'+'+(g/Math.max(25,a.v)).toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})}
+ // Wagen, der als nächster an der Mauerkamera vorbeikommt; bleibt im Bild, bis er 45 m vorbei ist
+ anMauer(z){const R=this.lang(),e=a=>((70+45-a.s)%R+R)%R;return z&&z.s!=null&&e(z)<260?z:this.rang.map(a=>[e(a),a]).sort((a,b)=>a[0]-b[0])[0][1]}
+ nahMauer(m){const R=this.lang();return this.autos.some(a=>((70-a.s)%R+R)%R<m)}
+ kampf(){let m=1e9,z=0;for(let i=1;i<9;i++){const g=this.rang[i-1].s-this.rang[i].s+i*1.5;if(g<m){m=g;z=i}}return this.rang[z]}
+}
+function hell(f){const n=parseInt(f.slice(1),16);return (n>>16)*.3+((n>>8)&255)*.59+(n&255)*.11>125}
+
+// ---- Drei Wagen im Probelauf, jeder auf seiner Runde
+class Probe{
+ constructor(name,weg,m,spur,F){Object.assign(this,{name,wegname:weg,m,spur,w:F.wege[weg],p:F.wege[weg].wagen[name],s:0,nr:''});this.t=0;this.k=0;this.oval=F.wege.Oval}
+ lauf(dt){const u=this.p.flug.t,N=this.w.x.length;this.t+=dt;if(this.t>=u[N]){this.t-=u[N];this.letzte=u[N]}
+  let a=0,b=N;while(b-a>1){const m=(a+b)>>1;u[m]<=this.t?a=m:b=m}const v0=this.p.flug.v[a],v1=this.p.flug.v[(a+1)%N],T=u[a+1]-u[a],z=(this.t-u[a])/T;
+  this.wegname=this.w===this.oval?'Oval':'Infield';this.v=v0+(v1-v0)*z;this.k=a+(v0*z+(v1-v0)*z*z/2)/((v0+v1)/2);Object.assign(this,lage(this.w,this.k,this.spur==null?0:-.55*wert(this.w.d,this.k)+this.spur));stelle(this.m,this);this.m.rolle(this.v*dt)}
+}
+
+// ---- Kameras. st merkt sich den Zustand einer Kamera; z ist der Wagen im Bild
+const KAM={
+ 'Tribüne'(C,z,st,dt,W){const p=lage(W,8/schritt(W),-52).pos;C.position.set(p.x,26,p.z);zoom(C,z,st,dt,17,4,46)},
+ 'Helikopter'(C,z,st,dt){const h=z.vor.clone();h.y=0;h.normalize();st.h=(st.h||h.clone()).lerp(h,Math.min(1,dt*.8));const p=z.pos.clone().addScaledVector(st.h,-62).addScaledVector(z.li,26);p.y+=46;weich(st,'p',p,dt*2.5);C.position.copy(st.p);C.fov=34;blickauf(C,z.pos,st,dt*6)},
+ 'Verfolger'(C,z,st,dt){C.position.copy(z.pos).addScaledVector(z.vor,-9.5).addScaledVector(z.auf,3.3);C.fov=52;C.up.copy(z.auf).lerp(new THREE.Vector3(0,1,0),.5).normalize();C.lookAt(z.pos.clone().addScaledVector(z.vor,9).addScaledVector(z.auf,.6))},
+ 'Bordkamera'(C,z){C.position.copy(z.pos).addScaledVector(z.auf,1.52).addScaledVector(z.vor,-.05);C.fov=66;C.up.copy(z.auf);C.lookAt(z.pos.clone().addScaledVector(z.vor,16).addScaledVector(z.auf,.75))},
+ 'Mauer'(C,z,st,dt,W){const p=lage(W,70/schritt(W),0),d=wert(W.d,70/schritt(W));C.position.copy(p.pos).addScaledVector(p.li,-(d+10.6));C.position.y+=2.2;zoom(C,z,st,dt,6,6,58)},
+ // Kameratürme rund ums Oval: der Turm vor dem Wagen übernimmt, lässt ihn vorbeifahren und gibt weiter
+ 'Strecke'(C,z,st,dt,W){const n=W.x.length;if(z.wegname!=='Oval')return KAM.Helikopter(C,z,st,dt);if(st.t==null)st.t=z.k+170/schritt(W);if((z.k-st.t)*schritt(W)>190||z.k<st.t-n/2)st.t=z.k+210/schritt(W),st.b=null;
+  const i=Math.round((st.t%n+n)%n),d=wert(W.d,i),p=lage(W,i,0);C.position.copy(p.pos).addScaledVector(p.li,-(d+19));C.position.y=Math.max(9,p.pos.y+8);zoom(C,z,st,dt,10,6,50)},
+ 'Videowand'(C){C.position.set(9,15,292);C.up.set(0,1,0);C.fov=C.aspect<1?40:33;C.lookAt(2,11,60)}
+};
+function weich(st,n,p,f){st[n]=st[n]&&st[n].distanceTo(p)<120?st[n].lerp(p,Math.min(1,f)):p.clone()}
+function blickauf(C,p,st,f){weich(st,'b',p,f);C.up.set(0,1,0);C.lookAt(st.b)}
+function zoom(C,z,st,dt,hoehe,min,max){const e=C.position.distanceTo(z.pos),f=Math.max(min,Math.min(max,2*Math.atan(hoehe/e)*57.3));st.f=st.f?st.f+(f-st.f)*Math.min(1,dt*4):f;C.fov=st.f;blickauf(C,z.pos.clone().addScaledVector(z.vor,-3),st,dt*14)}
+// Regie: wechselt von allein Kamera und Wagen
+class Regie{
+ constructor(folge){this.folge=folge;this.i=-1;this.rest=0;this.st={};this.art=folge[0]}
+ lauf(C,dt,autos,ren,W){this.rest-=dt;if(this.rest<=0||!autos.includes(this.z)){this.i=(this.i+1)%this.folge.length;this.art=this.folge[this.i];if(this.art==='Mauer'&&ren&&!ren.nahMauer(700))this.art='Tribüne';this.st={};this.rest=this.art==='Mauer'?9:7+Math.random()*4;
+   if(ren&&ren.ende!=null&&ren.t<ren.ende+14)this.z=ren.rang[0];else if(ren)this.z=ren.t<20||Math.random()<.35?ren.rang[0]:ren.kampf();else this.z=autos[this.i%autos.length];
+   }
+  if(this.art==='Mauer'&&ren)this.z=ren.anMauer(this.z)
+  KAM[this.art](C,this.z,this.st,dt,W);C.updateProjectionMatrix()}
+}
+
+// ---- Videowand: links Rangliste, rechts Fernsehbild; dazu der Anzeigeturm
+class Wand{
+ constructor(S,modell){const B=59.8,H=23.4,L=16;this.B=B;
+  modell.traverse(o=>{if(o.name.startsWith('Videowand Bild')||o.parent&&o.parent.name.startsWith('Videowand Bild'))o.visible=false});
+  this.rt=new THREE.WebGLRenderTarget(832,448,{generateMipmaps:false});this.rt.texture.encoding=THREE.sRGBEncoding;this.C=new THREE.PerspectiveCamera(40,(B-L)/H,.5,3000);
+  this.c=document.createElement('canvas');this.c.width=384;this.c.height=562;this.t=new THREE.CanvasTexture(this.c);this.t.encoding=THREE.sRGBEncoding;this.t.anisotropy=8;
+  this.k=document.createElement('canvas');this.k.width=1024;this.k.height=64;this.kt=new THREE.CanvasTexture(this.k);this.kt.encoding=THREE.sRGBEncoding;
+  const f=(b,h,x,y,m,z=48.06)=>{const q=new THREE.Mesh(new THREE.PlaneGeometry(b,h),new THREE.MeshBasicMaterial({map:m}));q.position.set(x,y,z);S.add(q);return q};
+  this.bild=f(B-L,H,L/2,21.2,this.rt.texture);f(L,H,-(B-L)/2,21.2,this.t);this.zeile=f(B-L,(B-L)/16,L/2,21.2-H/2+(B-L)/32,this.kt,48.12);
+  this.n=document.createElement('canvas');this.n.width=96;this.n.height=840;this.nt=new THREE.CanvasTexture(this.n);this.nt.encoding=THREE.sRGBEncoding;
+  for(let i=0;i<4;i++){const q=new THREE.Mesh(new THREE.PlaneGeometry(3.2,27),new THREE.MeshBasicMaterial({map:this.nt})),a=i*Math.PI/2;q.position.set(172+Math.sin(a)*1.74,18,186+Math.cos(a)*1.74);q.rotation.y=a;S.add(q)}
+  this.regie=new Regie(['Verfolger','Strecke','Helikopter','Strecke','Verfolger','Tribüne']);this.takt=0;this.uhr=0;this.kasten=new THREE.Box3(new THREE.Vector3(-30,9,47),new THREE.Vector3(30,33,49));this.fr=new THREE.Frustum()}
+ lauf(R,S,C,dt,autos,ren,W){
+  this.regie.lauf(this.C,dt,autos,ren,W);this.uhr-=dt;if(this.uhr<=0){this.uhr=.3;this.tafel(autos,ren)}
+  this.fr.setFromProjectionMatrix(MX.multiplyMatrices(C.projectionMatrix,C.matrixWorldInverse));
+  if(C.position.z<49||!this.fr.intersectsBox(this.kasten)||C.position.distanceTo(this.bild.position)>1500)return;if(this.takt++%2)return;
+  this.bild.visible=this.zeile.visible=false;R.setRenderTarget(this.rt);R.render(S,this.C);R.setRenderTarget(null);this.bild.visible=this.zeile.visible=true}
+ tafel(autos,ren){const g=this.c.getContext('2d'),dz=(x,n)=>x.toLocaleString('de-DE',{minimumFractionDigits:n,maximumFractionDigits:n});g.fillStyle='#0c1016';g.fillRect(0,0,384,562);g.textBaseline='middle';
+  const S='Barlow,Arial,sans-serif',T=(t,x,y,f,h,al='left',c=g)=>{c.font=`700 ${h}px ${S}`;c.fillStyle=f;c.textAlign=al;c.fillText(t,x,y)};
+  g.fillStyle=ren?(ren.ende!=null?'#e8ecef':ren.t>5?'#1f9d4d':'#e2b714'):'#c8372d';g.fillRect(0,0,384,66);
+  T(ren?(ren.ende!=null?'ZIEL':ren.t>5?`RUNDE ${ren.runde}/${RUNDEN}`:'EINFÜHRUNG'):'PROBELAUF',192,35,ren&&(ren.ende!=null||ren.t<=5)?'#101214':'#fff',42,'center');
+  if(ren)ren.rang.slice(0,10).forEach((a,i)=>{const y=90+i*48.5;if(i%2){g.fillStyle='#161c25';g.fillRect(0,y-24,384,48.5)}T(i+1,46,y+2,'#fff',32,'right');schild(g,a,60,y-19,70,38);T(ren.abstand(i),372,y+2,i?'#dfe5ea':'#ffd23a',30,'right')});
+  else autos.forEach((a,i)=>{const y=110+i*150;T(a.name,20,y,'#fff',40);T(Math.round(a.v*3.6)+' km/h',20,y+44,'#ffd23a',38);T('Runde '+dz(a.p.flug.t[a.w.x.length],2)+' s',20,y+84,'#aeb8c2',28)});
+  this.t.needsUpdate=true;
+  const k=this.k.getContext('2d'),z=this.regie.z;if(z){k.fillStyle='#0c1016';k.fillRect(0,0,1024,64);k.fillStyle='#c8372d';k.fillRect(0,0,130,64);T('LIVE',65,34,'#fff',38,'center',k);T(ren?`Nummer ${z.nr}, Platz ${ren.rang.indexOf(z)+1}`:z.name,154,34,'#fff',38,'left',k);T(Math.round(z.v*3.6)+' km/h',1004,34,'#ffd23a',38,'right',k);this.kt.needsUpdate=true}
+  const n=this.n.getContext('2d');n.fillStyle='#0d1014';n.fillRect(0,0,96,840);const r=ren?ren.rang:[];for(let i=0;i<20;i++)T(r[i]?r[i].nr:ren?'':'–',48,22+i*42,i?'#ffc21a':'#fff',40,'center',n);this.nt.needsUpdate=true}
+}
+function schild(g,a,x,y,b,h){g.fillStyle=a.farbe;g.fillRect(x,y,b,h);g.fillStyle=hell(a.farbe)?'#101214':'#fff';g.textAlign='center';g.font=`700 ${h*.86}px Barlow,Arial,sans-serif`;g.fillText(a.nr,x+b/2,y+h/2+2)}

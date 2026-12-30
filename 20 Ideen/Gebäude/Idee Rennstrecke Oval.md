@@ -24,12 +24,14 @@ tags: [idee]
 
 „Zentral, sodass die Mittellinie der Videowand genau parallel zur Start-Ziellinie ist, hinter die Boxen, zwischen Boxen und infield“ (Simon, 30.12.2026)
 
+„Kannst du die Videowand animieren und ein WEC Hypercar, ein NASCAR und ein IndyCar ebenfalls. Dazu eine nascar Perspektive mit der man sozusagen Rennen gucken kann?“ (Simon, 30.12.2026, mit sechs Fotos als Vorlage für die Wagen)
+
 ## Stand
 Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
 ![[Lageplan.svg]]
 
-[3D-Modell ansehen und abfahren](https://claude.ai/artifact/RiBJmK4e5vhZr7fxyDjXii) (privat, nur mit Simons Konto)
+[3D-Modell ansehen, Rennen schauen und mitfahren](https://claude.ai/artifact/RiBJmK4e5vhZr7fxyDjXii) (privat, nur mit Simons Konto)
 
 ## Oval
 Die Form ist ein D-Oval: Die Zielgerade ist ein flacher Bogen, die Gegengerade ist gerade. Gefahren wird gegen den Uhrzeigersinn.
@@ -83,6 +85,8 @@ Wie auf amerikanischen Ovalen ist die Boxengasse offen und hat keine Boxengebäu
 
 **Lage der Videowand.** Ihre Mitte liegt genau auf der verlängerten Start-Ziel-Linie (im Boxenplan gestrichelt), das Bild steht im rechten Winkel dazu. Sie steht im Grünstreifen zwischen dem Hof hinter den Boxen und dem Infield-Kurs, zur Fahrbahn bleiben rund 12 m.
 
+**Bild der Videowand.** In der 3D-Ansicht läuft sie: rechts das Fernsehbild mit Nummer, Platz und Tempo, links die Rangliste. Ohne Rennen zeigt sie die drei Wagen im Probelauf. Der Anzeigeturm zeigt im Rennen die Startnummern in der Reihenfolge des Feldes.
+
 ### Flächen
 | Fläche | Platz für | Lage |
 |---|---|---|
@@ -119,21 +123,42 @@ Der Kurs verlässt die Zielgerade 262 m nach Start/Ziel, kurz hinter der Boxenau
 
 **Busstopp-Schikane (Kurve 12 bis 15).** Sie liegt vor T3, nach rund 185 m Geradeausfahrt ab Kurve 11. Der Kurs schwenkt nach links vom Oval, läuft ein kurzes Stück parallel dazu und kommt vor der Steilkurve zurück. Der Versatz beträgt 32 m, zwischen Schikane und Apron bleiben 12 m Grün *(Entwurf)*. Auf dem Oval fährt man daran vorbei.
 
+## Wagen
+Drei Wagen fahren in der 3D-Ansicht, geformt nach Simons Fotos. Die Lackierungen sind vereinfacht, statt der Sponsoren stehen Platzhalter darauf *(Entwurf)*.
+
+| Wagen | Maße im Modell | Aussehen |
+|---|---|---|
+| WEC-Hypercar | 5,0 × 2,0 m, Radstand 3,12 m | blaues Tarnmuster, schwarze Rückenflosse, hohe Endplatten, rotes Leuchtband am Heck, Reifen mit hellbraunen Flanken |
+| NASCAR | 4,91 × 2,0 m, 1,28 m hoch, Radstand 2,79 m | neongelb mit blauer Haube und rotem Streifen, Startnummer 2 |
+| IndyCar | 5,1 × 1,94 m, Radstand 3,02 m | orange und schwarz, Kopfschutz aus Scheibe und Rahmen, Startnummer 7 |
+
+Quellen der Maße: [Next Gen](https://en.wikipedia.org/wiki/Next_Gen_(NASCAR)), [Dallara DW12](https://wikiwand.com/en/Dallara_DW12), [Le Mans Hypercar](https://en.wikipedia.org/wiki/Le_Mans_Hypercar).
+
+## Rennen schauen
+NASCAR-Rennen auf dem Oval über 15 Runden mit 16 Wagen, Dauer rund siebeneinhalb Minuten. Das Tempo kommt aus der Rundenrechnung unten; dazu kommen Windschatten, Spurwechsel und Überholen. Jedes Rennen läuft anders aus. Die Wagen 2 und 12 tragen die Farben von den Fotos, die übrigen 14 sind erfunden *(Entwurf)*.
+
+- **Regie:** wechselt von allein zwischen den Kameras und sucht enge Zweikämpfe.
+- **Einzelne Kameras:** Tribüne, Helikopter, Verfolger, Bordkamera, Mauer, Strecke, Videowand.
+- **Rangliste:** ein Tipp auf eine Startnummer folgt diesem Wagen.
+- **Noch nicht dabei:** Boxenstopps, Unfälle, Gelbphasen, Ton.
+
 ## Mitfahrt
-In der 3D-Ansicht fährt man im NASCAR oder IndyCar mit, erst aus dem Stand, dann in fliegenden Runden. Das Tempo ist berechnet: aus Haftung, Abtrieb, Luftwiderstand, Motorleistung und Überhöhung auf der Ideallinie. Reifenverschleiß, Verkehr und Schaltpausen fehlen. Die Fahrzeugwerte sind geschätzt und am Oval so eingestellt, dass sie zu echten Qualifikationsrunden passen *(Entwurf)*.
+In der 3D-Ansicht fährt man im NASCAR, IndyCar oder Hypercar mit, im Cockpit oder mit Blick von hinten, erst aus dem Stand, dann in fliegenden Runden. Das Tempo ist berechnet: aus Haftung, Abtrieb, Luftwiderstand, Motorleistung und Überhöhung auf der Ideallinie. Reifenverschleiß, Verkehr und Schaltpausen fehlen. Die Fahrzeugwerte sind geschätzt und am Oval so eingestellt, dass sie zu echten Qualifikationsrunden passen *(Entwurf)*.
 
 | Kurs | Wagen | Fliegende Runde | Schnitt | Schnellste und langsamste Stelle |
 |---|---|---|---|---|
 | Oval | NASCAR | 29,5 s | 291 km/h | 307 und 281 km/h |
 | Oval | IndyCar | 24,2 s | 355 km/h | durchgehend Vollgas, 355 km/h |
+| Oval | Hypercar | 26,1 s | 329 km/h | durchgehend Vollgas, 329 km/h |
 | Infield | NASCAR | 82,2 s | 149 km/h | 288 und 66 km/h |
 | Infield | IndyCar | 66,5 s | 184 km/h | 314 und 79 km/h |
+| Infield | Hypercar | 71,9 s | 170 km/h | 309 und 74 km/h |
 
 **Zum Vergleich:**
 - NASCAR in Charlotte, Oval mit 1,5 Meilen: 29,532 s, 294 km/h (Pole 2025). [NASCAR](https://www.nascar.com/news-media/2025/05/24/charlotte-coca-cola-600-practice-qualifying-recap/)
 - IndyCar in Texas: 354 km/h (Pole 2023). [IndyCar](https://www.indycar.com/news/2023/04/04-01-texas-qualifying)
 - NASCAR auf dem Charlotte-Roval, einem anderen Kurs: 154 km/h (Pole 2025). [Motorsport.com](https://au.motorsport.com/nascar-cup/news/tyler-reddick-shane-van-gisbergen-charlotte-roval-nascar-pole/10765151/)
-- Für den IndyCar auf dem Infield-Kurs gibt es keinen Vergleichswert.
+- Für den IndyCar auf dem Infield-Kurs und für den Hypercar gibt es keinen Vergleichswert. Beim Hypercar sind nur 1.030 kg Mindestgewicht und 500 kW Höchstleistung belegt ([FIA](https://www.fia.com/news/le-mans-hypercar-explained)), Haftung und Luftkräfte sind geschätzt.
 
 ## Reale Vorbilder
 Kein Kanon, nur zur Orientierung.
@@ -155,6 +180,8 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 | `Rennstrecke.glb` | das 3D-Modell, 1 Einheit = 1 m |
 | `Lageplan.svg`, `Boxenplan.svg` | die Pläne oben, 1 Einheit = 1 m |
 | `runde.py` | Ideallinie und Tempo der Mitfahrt, wird von `rennstrecke.py` benutzt |
+| `wagen.js` | die drei Wagen als 3D-Modelle |
+| `rennen.js` | Rennen, Kameras, Videowand und Anzeigeturm |
 | `ansicht_vorlage.html` | Vorlage für die 3D-Ansicht im Browser |
 
 - **Ändern:** Maß im Block `MASSE` ändern, `python3 rennstrecke.py` starten, dann die Werte in dieser Notiz nachziehen. Modell, Plan und die Ansicht `Rennstrecke_3D.html` entstehen neu.

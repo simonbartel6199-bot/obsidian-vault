@@ -15,6 +15,10 @@ WAGEN = {
     "IndyCar": dict(masse=815, gaenge=(27, 40, 53, 66, 80, 120), auge=.95,
                     Oval=dict(kw=400, haftung=1.62, abtrieb=1.55, luft=.405, bremse=.85),
                     Infield=dict(kw=450, haftung=1.62, abtrieb=2.75, luft=.62, bremse=.85)),
+    # Mindestgewicht 1030 kg und 500 kW nach Reglement, dazu Fahrer und etwas Kraftstoff; Beiwerte geschätzt
+    "Hypercar": dict(masse=1130, gaenge=(24, 34, 45, 57, 70, 84, 120), auge=.90,
+                     Oval=dict(kw=490, haftung=1.42, abtrieb=2.45, luft=.62, bremse=.85),
+                     Infield=dict(kw=490, haftung=1.50, abtrieb=2.60, luft=.66, bremse=.85)),
 }
 
 
@@ -139,6 +143,7 @@ def berechne(R):
             z = [(z[i - 1] + 2 * z[i] + z[(i + 1) % M]) / 4 for i in range(M)]
         v = dict(ds=[math.dist((x[i], y[i]), (x[(i + 1) % M], y[(i + 1) % M])) for i in range(M)], k=kruemmung(x, y), bank=bank)
         aus[name] = dict(x=[round(q, 2) for q in x], y=[round(q, 2) for q in y], z=[round(q, 3) for q in z], b=[round(q, 4) for q in bank],
+                         d=[round(q, 2) for q in d],      # Abstand der Ideallinie von der Mittellinie, innen positiv
                          wagen={w: fahrt(c, v, name) for w, c in WAGEN.items()}, _k=v["k"], _d=d)
     return aus
 
