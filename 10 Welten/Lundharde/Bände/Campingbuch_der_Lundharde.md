@@ -14,6 +14,7 @@ Die **zwei Campingplätze** des Kreises in einem Buch: einer an der **Küste** w
 | **Lage** | Nordküste, hinter dem Sandstrand, 2 km westlich von Norderhavn | am Lundsee bei Frederikskoog |
 | **Fläche** | **1.390 × 810 m** | 650 × 1.100 m |
 | **Plan** | [[10 Welten/Lundharde/Plaene/Orte/Camping_Kueste_Plan.svg\|Camping Kueste Plan]] | [[10 Welten/Lundharde/Plaene/Orte/Camping_See_Plan.svg\|Camping See Plan]] |
+| **Karte** | [[10 Welten/Lundharde/Plaene/Gesamtkarte_Camping_Kueste.svg\|Gesamtkarte, Ausschnitt Küste]] | [[10 Welten/Lundharde/Plaene/Gesamtkarte_Camping_See.svg\|Gesamtkarte, Ausschnitt See]] |
 | **Stellplätze** | 244 plus Zeltwiese | 149 plus drei Sonderflächen |
 
 ---
@@ -22,7 +23,9 @@ Die **zwei Campingplätze** des Kreises in einem Buch: einer an der **Küste** w
 
 ### Lage und Zuschnitt
 
-**1.390 × 810 Meter** unmittelbar hinter der Dünenkante; der Sandstrand grenzt an die Nordseite. Rundum Marschland mit Entwässerungsgräben. **Eine einzige Zufahrt** von Süden, von der B 1, die zum Hafen führt.
+**1.390 × 810 Meter** unmittelbar hinter der Dünenkante; der Sandstrand grenzt an die Nordseite. Rundum Marschland mit Entwässerungsgräben. **Eine einzige Zufahrt** von Süden, von der B 1, die zum Hafen führt. Sie heißt **Zum Campingplatz**; an der Ecke zur B 1 hält der Regiobus Reetum–Bakendorp.
+
+Adresse: **Zum Campingplatz 1**
 
 **Die Nähe zu Norderhavn ist zwiespältig:** kurze Wege zum einzigen Supermarkt des Kreises und zur Fähre — aber auch Blick auf Kräne und Fährverkehr.
 
@@ -45,6 +48,8 @@ Die **zwei Campingplätze** des Kreises in einem Buch: einer an der **Küste** w
 **Rund 90 Dauerstandplätze** in den hinteren, windgeschützten Feldern im Süden und Westen. Wohnwagen mit Vorzelt, die das ganze Jahr stehen, viele seit Jahrzehnten. Die Pacht läuft über die Saison, die **Warteliste ist lang**.
 
 **Rund 154 Touristikplätze** in den vorderen Feldern zum Strand hin, für Wohnmobile und Wohnwagen. Kürzere Aufenthalte, höhere Preise.
+
+**Die Nummern** zählen vom Eingang aus: **1 bis 90** Dauerstandplätze, **91 bis 244** Touristikplätze.
 
 **Die Zeltwiese** liegt in der Nordreihe, mit dem kürzesten Weg zum Strand: **keine Parzellen, kein Strom, keine Zufahrt**. Wer dort steht, trägt sein Zeug vom Parkplatz herüber und zahlt dafür am wenigsten.
 
@@ -169,6 +174,10 @@ Die **zwei Campingplätze** des Kreises in einem Buch: einer an der **Küste** w
 > **149 nutzbare Stellplätze**
 
 **Rund 45 Dauerstandplätze** im Süden nahe dem Eingang, **104 Touristikplätze** weiter nördlich.
+
+**Die Nummern** zählen vom Eingang aus: **1 bis 45** Dauerstandplätze, **46 bis 149** Touristikplätze.
+
+Adressen: **Landzungenweg 1** Eingangsgebäude mit Laden · **3** Wohnhaus der Familie
 
 ### Die drei Sonderflächen
 

@@ -3321,13 +3321,21 @@ Freistehend im eigenen Garten wie die übrigen jüngeren Außendorf-Häuser, abe
 
 ### K-39 · Campingplatz an der Küste · **—**
 
+*Adresse: Zum Campingplatz 1*
+
 Eigenes Campingbuch: [[Campingbuch_der_Lundharde|Campingbuch der Lundharde]].
+
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Camping_Kueste.svg|Gesamtkarte, Ausschnitt Campingplatz an der Küste]] mit [[Strassenregister_Lundharde|Straßenregister]]
 
 ---
 
 ### K-40 · Campingplatz am See · **—**
 
+*Adresse: Landzungenweg 1, Wohnhaus Landzungenweg 3*
+
 Eigenes Campingbuch: [[Campingbuch_der_Lundharde|Campingbuch der Lundharde]].
+
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Camping_See.svg|Gesamtkarte, Ausschnitt Campingplatz am See]] mit [[Strassenregister_Lundharde|Straßenregister]]
 
 ---
 

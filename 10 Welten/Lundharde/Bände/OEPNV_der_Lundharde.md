@@ -139,11 +139,13 @@ Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 | Holtum | Holtum |
 | Osterlund | Osterlund |
 
-**In Frederikskoog** halten beide Regiobusse an **Bahnhof**, **Markt** und **Ringstraße Süd**. Der Bus zum Campingplatz am See hält an **Bahnhof**, **Markt**, **Fähranleger** und **Kleiner Hafen**. Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
+**In Frederikskoog** halten beide Regiobusse an **Bahnhof**, **Markt** und **Ringstraße Süd**. Der Bus zum Campingplatz am See hält an **Bahnhof**, **Markt**, **Fähranleger**, **Kleiner Hafen** und **Campingplatz am See**, dem Endhalt. Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
 **In Sandhörn** halten beide Regiobusse an **Bahnhofssteg**, **Anger** und **Fähranleger**. Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
 **In Norderhavn** halten die beiden Regiobusse nach Bakendorp an **Gewerbegebiet**, **Güterbahnhof**, **Wohnheime**, **Fähranleger** und **Fähranleger Sandhörn**. Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
+
+**An der B 1** hält der Regiobus Reetum–Bakendorp an **Campingplatz an der Küste**, Ecke Zum Campingplatz.
 
 **Auf Bakenoog** gibt es nur den Halt **Fähranleger** der Personenfähre; ein Bus fährt auf der Insel nicht.
 

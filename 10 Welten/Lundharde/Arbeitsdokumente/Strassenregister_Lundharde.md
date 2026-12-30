@@ -408,7 +408,7 @@ Gezählt wird vom Marktplatz weg. Der Marktplatz zählt rechtsherum ab der Alten
 | Ringstraße | Ringstraße, asphaltiert | 9229 m | 2–6 | 3 |
 | Zum Kleinen Hafen | Zufahrtstraße, asphaltiert | 718 m | 2–10 | 5 |
 | Am Yachthafen | Zufahrtstraße, asphaltiert | 428 m | 1–4 | 4 |
-| Landzungenweg | Zufahrtstraße, asphaltiert | 1681 m | – | 0 |
+| Landzungenweg | Zufahrtstraße, asphaltiert | 1782 m | 1–3 | 2 |
 | Marktplatz | Platz, zur Hälfte Klinker, zur Hälfte Rasen | 413 m | 1–25 | 25 |
 
 ### Öffentliche Gebäude, Läden, Betriebe in Frederikskoog
@@ -467,7 +467,7 @@ Gezählt wird vom Marktplatz weg. Der Marktplatz zählt rechtsherum ab der Alten
 
 **Frederikskoog, Regiobusse:** Bahnhof – Markt – Ringstraße Süd
 
-**Frederikskoog, Bus zum Campingplatz am See:** Bahnhof – Markt – Fähranleger – Kleiner Hafen
+**Frederikskoog, Bus zum Campingplatz am See:** Bahnhof – Markt – Fähranleger – Kleiner Hafen – Campingplatz am See
 
 ## Sandhörn
 
@@ -817,3 +817,51 @@ Keine Straße; die Häuser zählen rechtsherum vom Fähranleger aus, 17 ist das 
 | Haltestelle | Lage | Linien | Umstieg |
 |---|---|---|---|
 | Fischerwerder | Fähranleger an der Ostseite der Insel |  | – |
+
+## Campingplatz an der Küste
+
+Die Stellplätze zählen vom Eingang aus, erst die Dauerstandplätze (1–90), dann die Touristikplätze (91–244).
+
+### Straßen in Campingplatz an der Küste
+
+| Straße | Art | Länge | Nummern | Häuser |
+|---|---|---|---|---|
+| Zum Campingplatz | Zufahrtstraße, asphaltiert | 1696 m | 1–1 | 1 |
+| Stellplatz Küste | Stellplätze an den Platzwegen | 7773 m | 1–244 | 244 |
+
+### Öffentliche Gebäude, Läden, Betriebe in Campingplatz an der Küste
+
+| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |
+|---|---|---|---|
+| Campingplatz an der Küste, Eingangsgebäude mit Laden | K-39 | Zum Campingplatz 1 | 17492 / 17495 |
+
+### Haltestellen in Campingplatz an der Küste
+
+| Haltestelle | Lage | Linien | Umstieg |
+|---|---|---|---|
+| Campingplatz an der Küste | Reetumer Straße (B 1), Ecke Zum Campingplatz | Regiobus Reetum–Bakendorp | – |
+
+## Campingplatz am See
+
+Die Stellplätze zählen vom Eingang aus, erst die Dauerstandplätze (1–45), dann die Touristikplätze (46–149). Eingang und Wohnhaus stehen am Landzungenweg.
+
+### Straßen in Campingplatz am See
+
+| Straße | Art | Länge | Nummern | Häuser |
+|---|---|---|---|---|
+| Stellplatz See | Stellplätze an den Platzwegen | 5231 m | 1–149 | 149 |
+
+### Öffentliche Gebäude, Läden, Betriebe in Campingplatz am See
+
+| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |
+|---|---|---|---|
+| Campingplatz am See, Eingangsgebäude mit Laden | K-40 | Landzungenweg 1 | 24664 / 29621 |
+| Wohnhaus am Campingplatz am See | K-40 | Landzungenweg 3 | 24631 / 29628 |
+
+### Haltestellen in Campingplatz am See
+
+| Haltestelle | Lage | Linien | Umstieg |
+|---|---|---|---|
+| Campingplatz am See | Landzungenweg, vor der Schranke | Bus zum Campingplatz am See | – |
+
+**Frederikskoog, Bus zum Campingplatz am See:** Bahnhof – Markt – Fähranleger – Kleiner Hafen – Campingplatz am See

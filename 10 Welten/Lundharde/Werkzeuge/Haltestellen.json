@@ -824,6 +824,28 @@
    "y": 27898,
    "linien": [],
    "umstieg": []
+  },
+  {
+   "ort": "Campingplatz an der Küste",
+   "name": "Campingplatz an der Küste",
+   "lage": "Reetumer Straße (B 1), Ecke Zum Campingplatz",
+   "x": 18298,
+   "y": 18730,
+   "linien": [
+    "Regiobus Reetum–Bakendorp"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Campingplatz am See",
+   "name": "Campingplatz am See",
+   "lage": "Landzungenweg, vor der Schranke",
+   "x": 24727,
+   "y": 29789,
+   "linien": [
+    "Bus zum Campingplatz am See"
+   ],
+   "umstieg": []
   }
  ],
  "linienwege": {
@@ -936,7 +958,8 @@
    "Bahnhof",
    "Markt",
    "Fähranleger",
-   "Kleiner Hafen"
+   "Kleiner Hafen",
+   "Campingplatz am See"
   ],
   "Sandhörn, Regiobusse": [
    "Bahnhofssteg",

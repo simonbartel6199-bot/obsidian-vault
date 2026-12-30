@@ -6,6 +6,7 @@ aliases: ["K-39", "Campingplatz an der Küste"]
 liegt_in: "[[Lundharde]]"
 nummer: K-39
 stufe: "—"
+adresse: "Zum Campingplatz 1"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -14,7 +15,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Campingplatz an der Küste
+Adresse: Zum Campingplatz 1
 
 ## Stichworte
 - Eigenes Campingbuch: [[Campingbuch_der_Lundharde|Campingbuch der Lundharde]]
