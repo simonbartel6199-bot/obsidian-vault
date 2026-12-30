@@ -32,7 +32,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Heute sind beide Gruppenführer an der Hauptwache
 - Rücken sie zusammen aus, sitzen sie meistens auf demselben Löschfahrzeug
 - Dann führt einer von ihnen, und der andere fährt oder geht im Trupp mit
-- Wer welchen Platz nimmt, ist zwischen ihnen schnell geklärt
+- Wer welche Aufgabe übernimmt, klären die beiden schnell untereinander
 - Weil Henrik Zimmerer ist, treffen sie sich auch tagsüber auf den Dächern von Kirchacker
 - Henrik pfeift dabei, Simon errät das Lied absichtlich falsch
 

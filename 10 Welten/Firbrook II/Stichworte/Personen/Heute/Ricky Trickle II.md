@@ -33,7 +33,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will einmal eine ganze Saison ohne Kratzer am „Tomcat“ schaffen
 - ([[Buch_der_Menschen_Doerfer II#Main Street|Buch der Menschen der Dörfer]]) fährt bei Firglen Racing die Startnummer 87
 - Nach jedem Training schreibt sie mit Kreide ans Werkstatttor, in welcher Kurve sie noch Zeit verliert, und Simon malt etwas daneben, das ihr nicht weiterhilft
-- Sie sagt ihm ohne Umweg, wenn er sich vor etwas drückt, und er nimmt es ihr nicht übel
+- Sie sagt ihm direkt, wenn er sich vor etwas drückt, und er nimmt es ihr nicht übel
 
 ## Verbunden mit
 - [[Candlewick II|Candlewick]] · [[Cole Bobby II|Cole Bobby]] · [[Morcant Griffin II|Morcant Griffin]] · [[Simon Bartel II|Simon Bartel]] · [[Main Street II|Main Street]] · [[Firglen II|Firglen]] · [[Cariad Leone II|Cariad Leone]]
