@@ -112,7 +112,7 @@ An einem Konzertabend trugen alle drei dasselbe Bandshirt. Élianne sah an sich 
 
 Den Anfang machte Élianne, wie überall. Simon ließ es bei der Geste. Levi hätte gern gefragt, woher sie ihr Shirt hat, und wäre damit der Einzige gewesen, der etwas gesagt hätte. Für Élianne gehören die beiden zusammen, denn sie sieht sie erstaunlich oft im gleichen Shirt. Bei ihrer besten Freundin Azenor heißen sie „die Zwillinge“.
 
-Fehlt einer der beiden, sind es keine Zwillinge mehr, und Élianne hat keinen Anlass, das Glas zu heben. Fehlt Élianne, bemerkt außer Simon und Levi niemand, dass sie schon wieder das Gleiche tragen.
+Fehlt einer der beiden, sind es keine Zwillinge mehr, und Élianne hat keinen Anlass, das Glas zu heben. Fehlt Élianne, hebt niemand das Glas, wenn sie schon wieder das Gleiche tragen.
 
 ### Die Band *(wird durch die Story entwickelt)*
 
