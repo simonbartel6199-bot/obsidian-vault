@@ -846,6 +846,85 @@
     "Bus zum Campingplatz am See"
    ],
    "umstieg": []
+  },
+  {
+   "ort": "Landkreis",
+   "name": "Abzweig Werderkamp",
+   "lage": "L 1, Zufahrt Werderkamp",
+   "x": 14824,
+   "y": 28389,
+   "linien": [
+    "Regiobus Reetum–Holtum",
+    "Schulfahrt Heidhus–Reetum"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Landkreis",
+   "name": "Abzweig Nordauwisch",
+   "lage": "L 10, Ecke L 11",
+   "x": 34417,
+   "y": 17893,
+   "linien": [
+    "Regiobus Nesborg–Sandhörn",
+    "Regiobus Nesborg–Bakendorp"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Landkreis",
+   "name": "Abzweig Bargenhof",
+   "lage": "L 6, Zufahrt Bargenhof",
+   "x": 37406,
+   "y": 20302,
+   "linien": [
+    "Schulfahrt östliche Geest–Osterlund"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Landkreis",
+   "name": "Abzweig Sietwisch",
+   "lage": "L 6, Zufahrt Sietwisch",
+   "x": 40723,
+   "y": 19925,
+   "linien": [
+    "Schulfahrt östliche Geest–Osterlund"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Landkreis",
+   "name": "Abzweig Heidhof",
+   "lage": "L 6, Zufahrt Heidhof",
+   "x": 43942,
+   "y": 19959,
+   "linien": [
+    "Schulfahrt östliche Geest–Osterlund"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Landkreis",
+   "name": "Abzweig Sünnenhang",
+   "lage": "L 6, Zufahrt Sünnenhang",
+   "x": 42146,
+   "y": 30173,
+   "linien": [
+    "Schulfahrt östliche Geest–Osterlund"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Landkreis",
+   "name": "Abzweig Heidhus",
+   "lage": "K 102, Zufahrt Heidhus",
+   "x": 2432,
+   "y": 30985,
+   "linien": [
+    "Schulfahrt Heidhus–Reetum"
+   ],
+   "umstieg": []
   }
  ],
  "linienwege": {
@@ -973,5 +1052,319 @@
    "Fähranleger",
    "Fähranleger Sandhörn"
   ]
+ },
+ "linien": {
+  "Regiobus Reetum–Frederikskoog": {
+   "art": "Bus",
+   "takt": "stündlich",
+   "km": 17.7,
+   "halte": [
+    "Reetum, Bahnhof / ZOB",
+    "Frederikskoog, Ringstraße Süd",
+    "Frederikskoog, Markt",
+    "Frederikskoog, Bahnhof"
+   ],
+   "strassen": [
+    "L 1",
+    "B 1"
+   ]
+  },
+  "Regiobus Reetum–Langby": {
+   "art": "Bus",
+   "takt": "stündlich",
+   "km": 12.5,
+   "halte": [
+    "Reetum, Bahnhof / ZOB",
+    "Langby, Schifferkirche",
+    "Langby, Schifferschule",
+    "Langby, Bahnhof"
+   ],
+   "strassen": [
+    "B 1",
+    "L 4",
+    "K 214"
+   ]
+  },
+  "Regiobus Reetum–Sandhörn": {
+   "art": "Bus",
+   "takt": "stündlich",
+   "km": 19.3,
+   "halte": [
+    "Reetum, Bahnhof / ZOB",
+    "Norderhavn, Fähranleger Sandhörn",
+    "Sandhörn, Fähranleger",
+    "Sandhörn, Anger",
+    "Sandhörn, Bahnhofssteg"
+   ],
+   "strassen": [
+    "B 1",
+    "Autofähre Norderhavn–Sandhörn"
+   ]
+  },
+  "Regiobus Reetum–Bakendorp": {
+   "art": "Bus",
+   "takt": "stündlich",
+   "km": 15.0,
+   "halte": [
+    "Reetum, Bahnhof / ZOB",
+    "Campingplatz an der Küste",
+    "Norderhavn, Gewerbegebiet",
+    "Norderhavn, Güterbahnhof",
+    "Norderhavn, Wohnheime",
+    "Norderhavn, Fähranleger",
+    "Norderhavn, Fähranleger Sandhörn"
+   ],
+   "strassen": [
+    "B 1"
+   ]
+  },
+  "Regiobus Reetum–Holtum": {
+   "art": "Bus",
+   "takt": "stündlich",
+   "km": 26.4,
+   "halte": [
+    "Reetum, Bahnhof / ZOB",
+    "Abzweig Werderkamp",
+    "Holtum Nord",
+    "Holtum Mitte",
+    "Holtum Süd"
+   ],
+   "strassen": [
+    "L 1"
+   ]
+  },
+  "Regiobus Reetum–Osterlund": {
+   "art": "Bus",
+   "takt": "stündlich",
+   "km": 38.1,
+   "halte": [
+    "Reetum, Bahnhof / ZOB",
+    "Osterlund, Dorfplatz"
+   ],
+   "strassen": [
+    "L 1",
+    "B 1",
+    "L 5",
+    "L 7",
+    "L 12"
+   ]
+  },
+  "Regiobus Nesborg–Frederikskoog": {
+   "art": "Bus",
+   "takt": "stündlich",
+   "km": 24.2,
+   "halte": [
+    "Nesborg, Bahnhof",
+    "Frederikskoog, Ringstraße Süd",
+    "Frederikskoog, Markt",
+    "Frederikskoog, Bahnhof"
+   ],
+   "strassen": [
+    "B 1"
+   ]
+  },
+  "Regiobus Nesborg–Langby": {
+   "art": "Bus",
+   "takt": "stündlich",
+   "km": 45.2,
+   "halte": [
+    "Nesborg, Bahnhof",
+    "Langby, Schifferkirche",
+    "Langby, Schifferschule",
+    "Langby, Bahnhof"
+   ],
+   "strassen": [
+    "B 1",
+    "L 4",
+    "K 214"
+   ]
+  },
+  "Regiobus Nesborg–Sandhörn": {
+   "art": "Bus",
+   "takt": "stündlich",
+   "km": 24.4,
+   "halte": [
+    "Nesborg, Bahnhof",
+    "Abzweig Nordauwisch",
+    "Sandhörn, Bahnhofssteg",
+    "Sandhörn, Anger",
+    "Sandhörn, Fähranleger"
+   ],
+   "strassen": [
+    "L 6",
+    "L 11",
+    "L 10"
+   ]
+  },
+  "Regiobus Nesborg–Bakendorp": {
+   "art": "Bus",
+   "takt": "stündlich",
+   "km": 29.9,
+   "halte": [
+    "Nesborg, Bahnhof",
+    "Abzweig Nordauwisch",
+    "Norderhavn, Fähranleger Sandhörn",
+    "Norderhavn, Fähranleger",
+    "Norderhavn, Wohnheime",
+    "Norderhavn, Güterbahnhof",
+    "Norderhavn, Gewerbegebiet"
+   ],
+   "strassen": [
+    "L 6",
+    "L 11",
+    "L 10",
+    "Autofähre Norderhavn–Sandhörn"
+   ]
+  },
+  "Regiobus Nesborg–Holtum": {
+   "art": "Bus",
+   "takt": "stündlich",
+   "km": 57.3,
+   "halte": [
+    "Nesborg, Bahnhof",
+    "Holtum Nord",
+    "Holtum Mitte",
+    "Holtum Süd"
+   ],
+   "strassen": [
+    "B 1",
+    "L 1"
+   ]
+  },
+  "Regiobus Nesborg–Osterlund": {
+   "art": "Bus",
+   "takt": "stündlich",
+   "km": 36.2,
+   "halte": [
+    "Nesborg, Bahnhof",
+    "Osterlund, Dorfplatz"
+   ],
+   "strassen": [
+    "B 1",
+    "L 5",
+    "L 7",
+    "L 12"
+   ]
+  },
+  "Bus zum Campingplatz am See": {
+   "art": "Bus",
+   "takt": "",
+   "km": 6.5,
+   "halte": [
+    "Frederikskoog, Bahnhof",
+    "Frederikskoog, Markt",
+    "Frederikskoog, Fähranleger",
+    "Frederikskoog, Kleiner Hafen",
+    "Campingplatz am See"
+   ],
+   "strassen": []
+  },
+  "Schulfahrt östliche Geest–Osterlund": {
+   "art": "Bus",
+   "takt": "Schulzeiten",
+   "km": 35.4,
+   "halte": [
+    "Abzweig Bargenhof",
+    "Abzweig Sietwisch",
+    "Abzweig Heidhof",
+    "Abzweig Sünnenhang",
+    "Osterlund, Dorfplatz"
+   ],
+   "strassen": [
+    "L 6",
+    "L 5",
+    "L 7",
+    "L 12"
+   ]
+  },
+  "Schulfahrt Heidhus–Reetum": {
+   "art": "Bus",
+   "takt": "Schulzeiten",
+   "km": 24.9,
+   "halte": [
+    "Abzweig Heidhus",
+    "Abzweig Werderkamp",
+    "Reetum, Nordertor"
+   ],
+   "strassen": [
+    "K 102",
+    "L 2",
+    "L 1"
+   ]
+  },
+  "RE 1": {
+   "art": "Bahn",
+   "takt": "4–6 stündlich, 6–20 halbstündlich, 20–23 stündlich",
+   "km": 41.8,
+   "halte": [
+    "Frederikskoog, Bahnhof",
+    "Reetum, Bahnhof / ZOB",
+    "Norderhavn, Güterbahnhof",
+    "Sandhörn, Bahnhofssteg",
+    "Nesborg, Bahnhof"
+   ],
+   "strassen": []
+  },
+  "RB 1": {
+   "art": "Bahn",
+   "takt": "stündlich 5:30–22:30",
+   "km": 19.7,
+   "halte": [
+    "Frederikskoog, Bahnhof",
+    "Reetum, Bahnhof / ZOB",
+    "Langby, Bahnhof"
+   ],
+   "strassen": []
+  },
+  "Autofähre Norderhavn–Sandhörn": {
+   "art": "Schiff",
+   "takt": "stündlich",
+   "km": 2.3,
+   "halte": [
+    "Norderhavn, Fähranleger Sandhörn",
+    "Sandhörn, Fähranleger"
+   ],
+   "strassen": []
+  },
+  "Personenfähre Norderhavn–Bakendorp": {
+   "art": "Schiff",
+   "takt": "3 x täglich nach der Tide",
+   "km": 4.0,
+   "halte": [
+    "Norderhavn, Fähranleger",
+    "Bakendorp, Fähranleger"
+   ],
+   "strassen": []
+  },
+  "Seelinie 1": {
+   "art": "Schiff",
+   "takt": "",
+   "km": 13.0,
+   "halte": [
+    "Nesborg, Fähranleger",
+    "Reetum, Nordertor"
+   ],
+   "strassen": []
+  },
+  "Seelinie 2": {
+   "art": "Schiff",
+   "takt": "",
+   "km": 14.2,
+   "halte": [
+    "Nesborg, Fähranleger",
+    "Frederikskoog, Fähranleger"
+   ],
+   "strassen": []
+  },
+  "Seelinie 3": {
+   "art": "Schiff",
+   "takt": "",
+   "km": 14.3,
+   "halte": [
+    "Frederikskoog, Fähranleger",
+    "Reetum, Nordertor"
+   ],
+   "strassen": []
+  }
  }
 }
