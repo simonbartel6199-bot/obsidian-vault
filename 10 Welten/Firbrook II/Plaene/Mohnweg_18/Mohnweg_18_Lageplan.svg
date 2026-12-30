@@ -8,17 +8,17 @@
 <rect x="9.45" y="-7.60" width="1.98" height="4.93" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.12" /><!-- Toyota Land Cruiser 4,93 x 1,98 m, Schnauze zur Straße -->
 <path d="M1.5 -8.4 L1.5 -5.65" stroke="#cbbfa2" stroke-width="1.4"/><!-- Weg vom Gartentor zur Veranda, 1,4 m -->
 <path d="M1.5 -6.5 L6 -6.5" stroke="#cbbfa2" stroke-width="1.2"/><!-- Weg vom Stellplatz zur Veranda -->
-<path d="M5.2 -6.5 L5.2 4.9 L3 4.9" fill="none" stroke="#cbbfa2" stroke-width="1.0"/><!-- Weg am südöstlichen Giebel entlang in den Garten, mit Gartentür -->
+<path d="M5.2 -6.5 L5.2 4.35 L3 4.35" fill="none" stroke="#cbbfa2" stroke-width="1.0"/><!-- Weg am südöstlichen Giebel entlang in den Garten, mit Gartentür -->
 <rect x="-9.65" y="-2.30" width="5.50" height="4.60" fill="#c07a52" stroke="#2a2622" stroke-width="0.25" fill-opacity="0.75"/><!-- Anbau 5,5 x 4,6 m, früherer Ziegenstall -->
 <rect x="-4.15" y="-3.15" width="8.30" height="6.30" fill="#c07a52" stroke="#2a2622" stroke-width="0.3" /><!-- Wohnhaus 8,3 x 6,3 m, Holzhaus der 1920er-Jahre -->
 <path d="M-4.15 0 L4.15 0" stroke="#2a2622" stroke-width="0.1"/><!-- First -->
 <rect x="-0.20" y="-4.75" width="3.40" height="1.60" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.12" /><!-- Veranda 3,4 x 1,6 m, überdacht -->
 <rect x="0.80" y="-5.65" width="1.40" height="0.90" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.12" /><!-- drei Stufen zur Veranda -->
 <rect x="-3.00" y="3.15" width="6.00" height="3.50" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.12" /><!-- Terrasse 6 x 3,5 m -->
-<path d="M-3 5.2 L-9.5 9" stroke="#cbbfa2" stroke-width="1.0"/><!-- Weg von der Terrasse zum Grillplatz -->
+<path d="M-3 5.4 L-9 11.4" stroke="#cbbfa2" stroke-width="1.0"/><!-- Weg von der Terrasse zum Grillplatz -->
 <rect x="-13.50" y="8.50" width="4.50" height="4.50" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.12" /><!-- Grillplatz 4,5 x 4,5 m, gepflastert -->
 <rect x="-12.20" y="12.10" width="1.90" height="0.80" fill="#5c5442" stroke="#2a2622" stroke-width="0.12" /><!-- gemauerter Grill, 1,90 m breit -->
-<circle cx="-10.2" cy="9.8" r="0.4" fill="#5c5442"/><!-- Feuerschale 80 cm -->
+<circle cx="-10.7" cy="10.1" r="0.4" fill="#5c5442"/><!-- Feuerschale 80 cm -->
 <path d="M0 6.6 L0 17.5" stroke="#cbbfa2" stroke-width="1.0"/><!-- Weg zum Schuppen -->
 <rect x="-2.70" y="17.50" width="5.40" height="4.70" fill="#5c5442" stroke="#2a2622" stroke-width="0.25" fill-opacity="0.75"/><!-- Schuppen 5,4 x 4,7 m, Holz -->
 <rect x="7.00" y="9.00" width="6.00" height="5.00" fill="#5c5442" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.35"/><!-- Beet mit Rhabarber und Johannisbeeren 6 x 5 m -->
@@ -28,6 +28,46 @@
 <circle cx="11" cy="25" r="0.2" fill="#5c5442"/>
 <circle cx="-14" cy="-5" r="2.2" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.1"/><!-- Eberesche im Vorgarten, Krone Ø 4,4 m -->
 <circle cx="-14" cy="-5" r="0.2" fill="#5c5442"/>
+<rect x="15.70" y="1.00" width="1.20" height="30.50" fill="#8fa87a" stroke="#2a2622" stroke-width="0.05" /><!-- Wildblumenstreifen mit Mohn, 1,2 x 30,5 m -->
+<circle cx="16.05" cy="1.5" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="2.3" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="3.1" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="3.9" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="4.7" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="5.5" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="6.3" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="7.1" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="7.9" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="8.7" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="9.5" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="10.3" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="11.1" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="11.9" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="12.7" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="13.5" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="14.3" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="15.1" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="15.9" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="16.7" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="17.5" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="18.3" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="19.1" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="19.9" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="20.7" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="21.5" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="22.3" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="23.1" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="23.9" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="24.7" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="25.5" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="26.3" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="27.1" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="27.9" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="28.7" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="29.5" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.05" cy="30.3" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<circle cx="16.55" cy="31.1" r="0.15" fill="#8a1216"/><!-- Mohn -->
+<ellipse cx="-10.6" cy="22.9" rx="0.8" ry="0.6" fill="#5c5442" fill-opacity="0.8"/><!-- Gojiras Kuhle unter der Birke -->
 <path d="M-19.0 -8.4 L0.6 -8.4 M2.4 -8.4 L6 -8.4 M12 -8.4 L17.0 -8.4" stroke="#5c5442" stroke-width="0.25" stroke-dasharray="0.5 0.25"/><!-- Lattenzaun zur Straße, offen am Gartentor und an den Stellplätzen -->
 <path d="M-9.65 0 L-19.0 0 L-19.0 31.6 L17.0 31.6 L17.0 0 L5.7 0 M4.7 0 L4.15 0" fill="none" stroke="#2a2622" stroke-width="0.25"/><!-- Gartenzaun 1,80 m rund um den hinteren Garten, Gartentür am südöstlichen Giebel -->
 <path d="M-19.0 0 L-19.0 -8.4 M17.0 0 L17.0 -8.4" stroke="#5c5442" stroke-width="0.25" stroke-dasharray="0.5 0.25"/><!-- Lattenzaun an den Seiten des Vorgartens -->

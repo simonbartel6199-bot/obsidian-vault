@@ -9,7 +9,7 @@ dokumentart: kanon
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-**Pläne:** `Plaene/Mohnweg_18/Mohnweg_18_Lageplan.svg` (Lageplan) und `Mohnweg_18_Grundrisse.svg` (Grundrisse), möbliert in `Mohnweg_18_Grundrisse_moebliert.svg`, erzeugt von den Skripten daneben.
+**Pläne:** `Plaene/Mohnweg_18/Mohnweg_18_Lageplan.svg` (Lageplan), `Mohnweg_18_Garten.svg` (Garten, möbliert) und `Mohnweg_18_Grundrisse.svg` (Grundrisse), möbliert in `Mohnweg_18_Grundrisse_moebliert.svg`, erzeugt von den Skripten daneben.
 
 **Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Terrasse und Garten.
 
@@ -164,3 +164,29 @@ An der Treppenwand hängt über einem Lowboard aus Eiche der Fernseher. Er sitzt
 **Bildschirm:** AOC AGON PRO AG346UCD, 34 Zoll, gebogen.
 
 **Lagerraum (Schuppen), 5,5 m².** Ohne Fenster, die Tür nach Südwesten zum hinteren Garten. Links ein tiefes Regal für die Reifen, im Winter die Sommerreifen und im Sommer die Winterreifen, rechts ein schmales mit Farbe, Pinseln und Werkzeug. Dazwischen lehnen Schneeschaufel, Rechen und Spaten.
+
+---
+
+## 5 · Terrasse und Garten *(Entwurf)*
+
+**Terrasse.** An der Gartenseite des Hauses, 6 × 3,5 m, mit einem Boden aus geölten Holzdielen. Zwei Stufen führen von der Terrassentür hinunter. Rechts an der Hauswand steht die **Loungeecke**, ein Sofa über Eck aus altem Bauholz mit dicken dunkelgrünen Polstern und einem niedrigen Tisch. Links zum Garten hin steht der **lange Tisch**, 2,40 m, mit zwei Bänken. Acht Leute passen bequem daran, meistens sitzen dort mehr. Darüber hängen das ganze Jahr **Lichterketten**, gespannt vom Haus zu zwei Holzpfosten. Vor der Terrasse stehen auf dem Rasen zwei **Liegestühle** in der Abendsonne. Einer davon ist für Besuch gedacht, wird aber von Gojira benutzt.
+
+**Grillplatz.** Ein paar Schritte in den Garten hinein, 4,5 × 4,5 m, mit Kalkstein gepflastert. An der hinteren Seite steht der **gemauerte Grill**, 1,90 m breit und mit seinem Abzug 2,52 m hoch. An seiner einen Seite schließt eine **Theke** aus einer dicken Eichenbohle an, an der geschnitten und mariniert wird, an der anderen steht ein **Stehtisch** für alle, die beim Grillen gute Ratschläge geben wollen. Vorne liegt die **Feuerschale**, und um sie herum stehen im Halbkreis drei alte Holzbänke und zwei Baumstämme als Hocker. Kommen Kollegen von der Wehr vorbei, reicht der Platz immer. Eimer mit Wasser und Löschdecke stehen griffbereit, bei so vielen Feuerwehrleuten will sich niemand blamieren.
+
+**Rasen und Bäume.** Der größte Teil des Gartens ist Rasen. Simon mäht ihn, wenn er dazu kommt, und Gojiras Rennstrecke zwischen Terrasse und Schuppen wächst ohnehin nicht mehr zu. Hinten stehen eine **Birke** und ein alter **Apfelbaum**, dessen Äpfel im Herbst an die Nachbarn, in den Kuchen und an die Ziegen von Gráinne Turcotte gehen.
+
+**Beet und Wildblumen.** Das **Beet**, 6 × 5 m, trägt Rhabarber und Johannisbeeren. Ein kniehohes Lattenzäunchen hält Gojira vom Rhabarber fern, denn der ist für Hunde giftig. Am südöstlichen Zaun entlang wächst auf ganzer Länge ein **Streifen Wildblumen**, 1,20 m breit, mit Kornblumen, Margeriten und viel rotem Mohn. Gemäht wird er nur einmal im Jahr, spät im Herbst, wenn die Bienen damit fertig sind.
+
+**Gojiras Ecke.** Unter der Birke darf sie graben. Dort liegt ihre **Kuhle**, so groß, dass sie sich im Sommer zum Abkühlen hineinlegt. Der übrige Rasen ist zum Graben verboten, und Gojira hält das für einen Vorschlag. Neben dem Schuppen steht ihre **Hütte** aus Holz mit flachem Dach. Drinnen war sie zweimal. Auf dem Dach liegt sie jeden Tag, am liebsten bei Schnee, und behält von dort den Grill im Blick.
+
+**Schuppen.** Vom Haus führt ein gerader Plattenweg zum **Schuppen** mit Proberaum und Lagerraum. An seiner Nordwestseite stapelt sich unter dem Dachüberstand das Brennholz, zwei Winter im Voraus. Ofen, Kamin und Feuerschale bekommen nur trockenes Holz, darin versteht ein Schornsteinfeger keinen Spaß.
+
+**Vorgarten.** Wiese, der Weg aus Kalksteinplatten und die **Eberesche**, um die sich im Winter die Vögel streiten. Auf der Veranda steht die Bank für die Stiefel.
+
+**Wer sich kümmert.** Simon, allein und in Schüben. Der Rasen kommt dran, wenn er muss, das Beet, wenn die Beeren reif sind, und der Weg zum Grill immer sofort.
+
+**Über das Jahr.** Im Frühjahr kommen die Polster aus dem Lagerraum, und der erste Rhabarber wird geschnitten. Im Sommer blüht der Mohn, und an freien Abenden sitzt Simon am langen Tisch oder am Feuer. Im Herbst werden die Äpfel gepflückt und das Holz gestapelt. Gegrillt wird das ganze Jahr. Liegt Schnee, schaufelt er zuerst den Weg zum Grill frei und dann den zur Haustür.
+
+**Advent.** Draußen geht es weiter wie drinnen, in Rot, Grün, Gold und Weiß. **Warmweiße Lichterketten** ziehen die Traufen, die Giebel und die Pfosten der Veranda nach, sodass das Schnitzwerk von unten leuchtet. An der Haustür hängt ein **Kranz aus Tannengrün** mit roter Schleife und goldenen Zapfen, um die Pfosten winden sich Girlanden. Den Weg vom Gartentor säumen **Laternen**. Die Eberesche ist mit Lichtern, roten und goldenen Kugeln geschmückt, und unter ihr stehen **Holzfiguren**, die Simon selbst ausgesägt und bemalt hat: ein Hirsch, ein Schneemann mit Zylinder und Kehrbesen und drei Ziegen, von denen eine den Schneemann anknabbert. Oben am First tragen auch die vier geschnitzten Ziegenköpfe je einen kleinen **Kranz mit roter Schleife**. Auf diese Idee kommt nur ein Schornsteinfeger.
+
+**Gartenzeichnung:** `Plaene/Mohnweg_18/Mohnweg_18_Garten.svg`, erzeugt von `Mohnweg_18_Lageplan.py`.
