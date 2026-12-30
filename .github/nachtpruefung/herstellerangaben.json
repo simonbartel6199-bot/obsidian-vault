@@ -2,6 +2,114 @@
  "zweck": "Recherchierte Herstellerangaben für die Fahrzeuge der Fuhrparkdokumente (hersteller.py). Werte in Normeinheit, jeder mit https-Quelle und Abrufdatum; Farben werden nicht geprüft. Einträge nur über „hersteller.py eintragen“.",
  "stand": "2026-12-30",
  "modelle": {
+  "Ahorn Camp CV 560 auf Renault Master|2026": {
+   "bezeichnung": "Ahorn Camp CV 560 auf Renault Master",
+   "baujahr": "2026",
+   "werte": {
+    "laenge_mm": {
+     "wert": 5680,
+     "quelle": "https://ahorn-camp.de/en/ahorn-motorhomes/campervan/cv560",
+     "abgerufen": "2026-12-30"
+    },
+    "breite_mm": {
+     "wert": 2080,
+     "quelle": "https://ahorn-camp.de/en/ahorn-motorhomes/campervan/cv560",
+     "abgerufen": "2026-12-30"
+    },
+    "hoehe_mm": {
+     "wert": 2600,
+     "quelle": "https://ahorn-camp.de/en/ahorn-motorhomes/campervan/cv560",
+     "abgerufen": "2026-12-30"
+    },
+    "zul_gesamtmasse_kg": {
+     "von": 3500,
+     "bis": 4000,
+     "quelle": "https://ahorn-camp.de/en/ahorn-motorhomes/campervan/cv560",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Serie 3.500 kg, auf Wunsch 4.000 kg"
+    }
+   }
+  },
+  "Dodge Charger SRT Hellcat|2025": {
+   "bezeichnung": "Dodge Charger SRT Hellcat",
+   "baujahr": "2025",
+   "werte": {
+    "leistung_kw": {
+     "wert": 527,
+     "quelle": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2019_DG_Charger_ChargerSRT_SP.pdf",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Werksdatenblatt Modelljahr 2019 (schmale Karosserie)"
+    },
+    "leistung_ps": {
+     "wert": 717,
+     "quelle": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2019_DG_Charger_ChargerSRT_SP.pdf",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Werksdatenblatt Modelljahr 2019 (schmale Karosserie); Werk nennt 707 hp (527 kW), das sind 717 PS"
+    },
+    "drehmoment_nm": {
+     "wert": 881,
+     "quelle": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2019_DG_Charger_ChargerSRT_SP.pdf",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Werksdatenblatt Modelljahr 2019 (schmale Karosserie)"
+    },
+    "hubraum_l": {
+     "wert": 6.166,
+     "quelle": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2019_DG_Charger_ChargerSRT_SP.pdf",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Werksdatenblatt Modelljahr 2019 (schmale Karosserie)"
+    },
+    "zylinder": {
+     "wert": 8,
+     "quelle": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2019_DG_Charger_ChargerSRT_SP.pdf",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Werksdatenblatt Modelljahr 2019 (schmale Karosserie)"
+    },
+    "gaenge": {
+     "wert": 8,
+     "quelle": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2019_DG_Charger_ChargerSRT_SP.pdf",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Werksdatenblatt Modelljahr 2019 (schmale Karosserie)"
+    },
+    "antrieb": {
+     "wert": [
+      "hinterrad"
+     ],
+     "quelle": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2019_DG_Charger_ChargerSRT_SP.pdf",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Werksdatenblatt Modelljahr 2019 (schmale Karosserie)"
+    },
+    "laenge_mm": {
+     "wert": 5100,
+     "quelle": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2019_DG_Charger_ChargerSRT_SP.pdf",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Werksdatenblatt Modelljahr 2019 (schmale Karosserie)"
+    },
+    "breite_mm": {
+     "wert": 1905,
+     "quelle": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2019_DG_Charger_ChargerSRT_SP.pdf",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Werksdatenblatt Modelljahr 2019 (schmale Karosserie)"
+    },
+    "hoehe_mm": {
+     "wert": 1480,
+     "quelle": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2019_DG_Charger_ChargerSRT_SP.pdf",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Werksdatenblatt Modelljahr 2019 (schmale Karosserie)"
+    },
+    "radstand_mm": {
+     "wert": 3058,
+     "quelle": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2019_DG_Charger_ChargerSRT_SP.pdf",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Werksdatenblatt Modelljahr 2019 (schmale Karosserie)"
+    },
+    "leergewicht_kg": {
+     "wert": 2057,
+     "quelle": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2019_DG_Charger_ChargerSRT_SP.pdf",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Werksdatenblatt Modelljahr 2019 (schmale Karosserie)"
+    }
+   }
+  },
   "Fendt 826 Vario Gen5|2025": {
    "bezeichnung": "Fendt 826 Vario Gen5",
    "baujahr": "2025",
@@ -1165,6 +1273,47 @@
     }
    },
    "hinweis": "Motordaten Scania Super 13-Liter 500 PS (368 kW), Hubraum laut Scania 12,74 l (Dokument 12.742 cm³ = gerundet identisch). Scania nennt Nenndrehzahl 1.800/min (Dokument: 1.900/min, kein geprüftes Merkmal)."
+  },
+  "Toyota Land Cruiser, Baureihe 250|?": {
+   "bezeichnung": "Toyota Land Cruiser, Baureihe 250",
+   "baujahr": "?",
+   "werte": {
+    "leistung_ps": {
+     "von": 204,
+     "bis": 205,
+     "quelle": "https://localform.toyota.at/pdf/pricelist/land-cruiser.pdf",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Preisliste Dezember 2026: 151 kW (205 PS); toyota.de nennt auch 150 kW (204 PS)"
+    },
+    "drehmoment_nm": {
+     "wert": 500,
+     "quelle": "https://localform.toyota.at/pdf/pricelist/land-cruiser.pdf",
+     "abgerufen": "2026-12-30"
+    },
+    "hubraum_l": {
+     "wert": 2.755,
+     "quelle": "https://localform.toyota.at/pdf/pricelist/land-cruiser.pdf",
+     "abgerufen": "2026-12-30"
+    },
+    "gaenge": {
+     "wert": 8,
+     "quelle": "https://localform.toyota.at/pdf/pricelist/land-cruiser.pdf",
+     "abgerufen": "2026-12-30"
+    },
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "4x4"
+     ],
+     "quelle": "https://localform.toyota.at/pdf/pricelist/land-cruiser.pdf",
+     "abgerufen": "2026-12-30"
+    },
+    "laenge_mm": {
+     "wert": 4925,
+     "quelle": "https://localform.toyota.at/pdf/pricelist/land-cruiser.pdf",
+     "abgerufen": "2026-12-30"
+    }
+   }
   },
   "Volkswagen Crafter 35 Kastenwagen|2021": {
    "bezeichnung": "Volkswagen Crafter 35 Kastenwagen",
