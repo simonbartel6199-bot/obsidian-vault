@@ -57,7 +57,7 @@ Ein Schamgefühl hat Joëlle nie vermisst. Sie redet über alles, und zwar in de
 
 ### IV · Beruf und Alltag
 
-Sie ist Saunameisterin im [[Gebaeudefuehrer II#ST-36 · Hallenbad · **B**|Hallenbad]] am Arenapark. Nacktheit ist für sie Arbeitskleidung, und beim Aufguss erzählt sie Geschichten. Zu Hause steht sie am Herd, denn Josefine kocht nicht. Im Garten hat sie ihre eigene Sauna und ein paar Hühner ([[Hausbuch_Haselweg_12 II|Hausbuch Haselweg 12]]).
+Sie ist Saunameisterin im [[Gebaeudefuehrer II#ST-36 · Hallenbad · **B**|Hallenbad]] am Arenapark. Nacktheit ist für sie Arbeitskleidung, und beim Aufguss erzählt sie Geschichten. Zu Hause steht sie am Herd, denn Josefine kocht nicht. Im Garten hat sie ihre eigene Sauna und fünf Hühner ([[Hausbuch_Haselweg_12 II|Hausbuch Haselweg 12]]). Nur dort sitzt auch Josefine mit ihr in der Sauna.
 
 ### V · Herkunft und Familie
 
