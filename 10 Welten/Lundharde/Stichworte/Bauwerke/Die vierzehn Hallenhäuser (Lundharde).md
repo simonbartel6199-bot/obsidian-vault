@@ -6,6 +6,7 @@ aliases: ["K-11", "Die vierzehn Hallenhäuser"]
 liegt_in: "[[Lundharde]]"
 nummer: K-11
 stufe: "E"
+adresse: "Dorfplatz 1 bis 14"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -14,7 +15,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Standort: im Ring um den Dorfplatz
+Standort: im Ring um den Dorfplatz · Adresse: Dorfplatz 1 bis 14
 
 ## Stichworte
 - Ein Ensemble, kein Einzelbau — vierzehn gleichartige Gehöfte, die zusammen den Rundling bilden

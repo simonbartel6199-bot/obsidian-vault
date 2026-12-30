@@ -731,3 +731,39 @@ Der Sandweg beginnt an der Einmündung des Mittelwegs und zählt erst nach Norde
 | Holtum Nord | Sandweg, an der Einmündung des Norderwegs | Regiobus Reetum–Holtum, Regiobus Nesborg–Holtum | – |
 | Holtum Mitte | Sandweg, an der Einmündung des Mittelwegs | Regiobus Reetum–Holtum, Regiobus Nesborg–Holtum | – |
 | Holtum Süd | Sandweg, Wendeplatz am Süderweg | Regiobus Reetum–Holtum, Regiobus Nesborg–Holtum | – |
+
+## Osterlund
+
+Alle Häuser stehen am Dorfplatz und zählen rechtsherum, von der Zufahrt aus.
+
+### Straßen in Osterlund
+
+| Straße | Art | Länge | Nummern | Häuser |
+|---|---|---|---|---|
+| Dorfplatz | Rundling, gepflastert | 476 m | 1–14 | 14 |
+| Zufahrt | Zufahrt, asphaltiert | 1302 m | – | 0 |
+
+### Öffentliche Gebäude, Läden, Betriebe in Osterlund
+
+| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |
+|---|---|---|---|
+| Feuerwehr Osterlund | K-11 | Dorfplatz 1 | 40730 / 41063 |
+| Hof Grotkopp | K-11 | Dorfplatz 2 | 40739 / 41019 |
+| Hof Meins, Schmiede | K-11 | Dorfplatz 3 | 40762 / 40980 |
+| Grundschule Osterlund | K-11 | Dorfplatz 4 | 40801 / 40957 |
+| Hof Harms | K-11 | Dorfplatz 5 | 40846 / 40950 |
+| Hof Kolbe | K-11 | Dorfplatz 6 | 40889 / 40962 |
+| Hof Kramp | K-11 | Dorfplatz 7 | 40925 / 40990 |
+| Osterlunder Apotheke | K-11 | Dorfplatz 8 | 40945 / 41031 |
+| Hof Timmen, KdoW | K-11 | Dorfplatz 9 | 40947 / 41076 |
+| Hof Sievers, Käserei | K-11 | Dorfplatz 10 | 40931 / 41118 |
+| Kirche Osterlund | K-11 | Dorfplatz 11 | 40898 / 41149 |
+| Hof Hachmann | K-11 | Dorfplatz 12 | 40856 / 41166 |
+| Hof Ehmke | K-11 | Dorfplatz 13 | 40810 / 41164 |
+| Haus Vollertsen | K-11 | Dorfplatz 14 | 40770 / 41142 |
+
+### Haltestellen in Osterlund
+
+| Haltestelle | Lage | Linien | Umstieg |
+|---|---|---|---|
+| Dorfplatz | Dorfplatz, an der Zufahrt | Regiobus Reetum–Osterlund, Regiobus Nesborg–Osterlund | – |
