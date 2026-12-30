@@ -3029,7 +3029,7 @@
 "baujahr": "2025 bei Autohaus Webb gekauft",
 "fahrzeugtyp": "Dodge Charger SRT Hellcat",
 "privat": "Hellcat",
-"stellplatz": "Stellplatz *(offen)*"
+"stellplatz": "Stellplatz Mohnweg 18, auf dem Kies neben dem Haus"
 },
 "name": "Hellcat (Dodge Charger SRT Hellcat)"
 },
@@ -3041,7 +3041,7 @@
 "baujahr": "Arbeitsauto von Heathcote Schornsteinfeger",
 "fahrzeugtyp": "Toyota Land Cruiser, Baureihe 250",
 "privat": "Land Cruiser",
-"stellplatz": "Stellplatz *(offen)*"
+"stellplatz": "Stellplatz Mohnweg 18, neben dem Hellcat"
 },
 "name": "Land Cruiser (Toyota Land Cruiser, Baureihe 250)"
 },
@@ -15188,12 +15188,12 @@
 "geburtstag": "1999-01-06",
 "nie": "Gurken",
 "ort": [
-"Kirchacker"
+"Mohnweg 18"
 ],
 "ort_art": "Wohnung",
 "rolle": "Schornsteinfegermeister; Brandmeister; Gruppenführer",
 "wohnort": [
-"Kirchacker"
+"Mohnweg 18"
 ]
 },
 "name": "Simon Bartel"

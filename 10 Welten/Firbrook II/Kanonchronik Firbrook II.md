@@ -6,6 +6,17 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `e22e7357` Terminregister: 114 Zeilen Fehlkandidaten aus dem abgebrochenen Lauf (71dfd20) zurückgenommen
+
+**Personen** (1)
+
+- Simon Bartel: Ort Kirchacker → Mohnweg 18; Wohnort Kirchacker → Mohnweg 18
+
+**Fahrzeuge, Teams und Feste** (2)
+
+- Hellcat (Dodge Charger SRT Hellcat): Stellplatz Stellplatz *(offen)* → Stellplatz Mohnweg 18, auf dem Kies neben dem Haus
+- Land Cruiser (Toyota Land Cruiser, Baureihe 250): Stellplatz Stellplatz *(offen)* → Stellplatz Mohnweg 18, neben dem Hellcat
+
 ## 2026-12-30 · `221d791f` Hausbuch Mohnweg 18: Steckbrief, Kapitel 1 und Lageplan (Entwurf)
 
 **Orte und Bauwerke** (1)
