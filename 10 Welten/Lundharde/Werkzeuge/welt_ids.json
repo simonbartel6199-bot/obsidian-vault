@@ -42,6 +42,8 @@
 "LU-A|domhof 1": "LU-A-00079",
 "LU-A|domhof 1 (dompropstei), 2 (domsingschule), 3 (bistumsverwaltung)": "LU-A-00090",
 "LU-A|domplatz 1": "LU-A-00029",
+"LU-A|dorfplatz 1": "LU-A-00125",
+"LU-A|dorfplatz 1 bis 14": "LU-A-00126",
 "LU-A|dorfstraße 1": "LU-A-00106",
 "LU-A|dorfstraße 2": "LU-A-00049",
 "LU-A|dorfstraße 6": "LU-A-00107",
@@ -648,7 +650,7 @@
 },
 "stand": "2026-12-30",
 "zaehler": {
-"LU-A": 124,
+"LU-A": 126,
 "LU-E": 14,
 "LU-F": 104,
 "LU-G": 34,

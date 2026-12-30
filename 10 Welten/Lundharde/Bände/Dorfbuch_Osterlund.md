@@ -5,7 +5,7 @@ dokumentart: kanon
 
 **Der abgelegenste Ort des Kreises** — und der einzige vollständige Rundling.
 
-Plan: [[10 Welten/Lundharde/Plaene/Orte/Osterlund_Ortsplan.svg|Osterlund Ortsplan]]
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Osterlund.svg|Gesamtkarte, Ausschnitt Osterlund]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Osterlund_Ortsplan.svg|Osterlund Ortsplan]]
 
 ---
 
@@ -55,6 +55,23 @@ Plan: [[10 Welten/Lundharde/Plaene/Orte/Osterlund_Ortsplan.svg|Osterlund Ortspla
 ### Der Dorfplatz
 
 **Gemeinschaftsfläche.** Hier wurde das Vieh gesammelt, hier stand der Brunnen, hier steht die **Dorflinde**. Heute Wiese mit Bänken.
+
+**Dorfplatz** ist zugleich die einzige Adresse im Ort. Die vierzehn Häuser zählen rechtsherum, von der Zufahrt aus:
+
+- **1** Feuerwehr
+- **2** Hof Grotkopp
+- **3** Hof Meins mit der Schmiede
+- **4** Schule
+- **5** Hof Harms
+- **6** Hof Kolbe
+- **7** Hof Kramp
+- **8** Apotheke
+- **9** Hof Timmen
+- **10** Hof Sievers mit der Käserei
+- **11** Kirche
+- **12** Hof Hachmann
+- **13** Hof Ehmke
+- **14** Haus Vollertsen
 
 ### Es gibt keine Straßenbeleuchtung
 

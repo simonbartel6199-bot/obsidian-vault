@@ -149,6 +149,8 @@ Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
 **In Holtum** halten beide Regiobusse an **Holtum Nord**, **Holtum Mitte** und **Holtum Süd**; am Süderweg liegt der Wendeplatz.
 
+**In Osterlund** halten beide Regiobusse am **Dorfplatz** und wenden um ihn herum.
+
 **Holtum und Osterlund haben keine andere Anbindung** — für sie ist der Regiobus alles.
 
 ### Schulbusse

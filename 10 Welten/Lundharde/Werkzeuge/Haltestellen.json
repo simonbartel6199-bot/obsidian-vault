@@ -792,6 +792,18 @@
     "Regiobus Nesborg–Holtum"
    ],
    "umstieg": []
+  },
+  {
+   "ort": "Osterlund",
+   "name": "Dorfplatz",
+   "lage": "Dorfplatz, an der Zufahrt",
+   "x": 40776,
+   "y": 41084,
+   "linien": [
+    "Regiobus Reetum–Osterlund",
+    "Regiobus Nesborg–Osterlund"
+   ],
+   "umstieg": []
   }
  ],
  "linienwege": {

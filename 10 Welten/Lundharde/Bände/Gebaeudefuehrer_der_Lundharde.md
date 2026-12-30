@@ -2950,7 +2950,7 @@ Ein **Saal**, kein Seitenschiff, **Empore im Westen**, kleiner Turm mit Glocke.
 
 ### K-11 · Die vierzehn Hallenhäuser · **E**
 
-*Standort: im Ring um den Dorfplatz*
+*Standort: im Ring um den Dorfplatz · Adresse: Dorfplatz 1 bis 14*
 
 **Ein Ensemble, kein Einzelbau** — vierzehn gleichartige Gehöfte, die zusammen den Rundling bilden.
 
