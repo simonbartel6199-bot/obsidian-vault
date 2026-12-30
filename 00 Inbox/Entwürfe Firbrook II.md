@@ -171,7 +171,7 @@ dokumentart: arbeit
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| VI · Wohnen | 147 | offen | **Adresse.** Turoldgasse 9. **Grundriss** *(offen)* |
+| VI · Wohnen | 151 | offen | **Adresse.** Turoldgasse 9. **Grundriss** *(offen)* |
 
 ## Bände/Vollprofil_Levi_Keogh.md (1)
 
