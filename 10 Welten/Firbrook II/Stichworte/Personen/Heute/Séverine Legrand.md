@@ -1,0 +1,27 @@
+---
+typ: person
+id: F2-P-01606
+welt: "[[Firbrook]]"
+aliases: ["F2-P-01606"]
+alter: 51
+viertel: []
+organisation: []
+quelle: ["Starterfelder"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Séverine Legrand
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+51 Jahre · 7
+
+## Stichworte
+- Aston Martin Vantage AMR GT3 Evo
+- Écurie Legrand, Port Lismore
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Starterfelder#Kapitel 8 · Firestone GT Series]]

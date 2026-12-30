@@ -1,0 +1,28 @@
+---
+typ: person
+id: F2-P-01518
+welt: "[[Firbrook]]"
+aliases: ["F2-P-01518"]
+alter: 38
+viertel: []
+organisation: []
+quelle: ["Starterfelder"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Ambroise Horsfall
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+38 Jahre · 24
+
+## Stichworte
+- Ford Sierra RS500 Cosworth (1987)
+- Tourenwagen 1966–1990
+- Privatfahrer, Stonehaven
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Starterfelder#Kapitel 5 · Historisches Rennen]]

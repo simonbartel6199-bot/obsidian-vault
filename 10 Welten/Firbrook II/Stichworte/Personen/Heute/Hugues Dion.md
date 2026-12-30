@@ -1,0 +1,34 @@
+---
+typ: person
+id: F2-P-01328
+welt: "[[Firbrook]]"
+aliases: ["F2-P-01328"]
+alter: 37
+viertel: ["[[Unterstadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Unterstadt"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Hugues Dion
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+37 Jahre · Geflügelhalter · Hof Dion · Gehöfte · Unterstadt
+
+## Stichworte
+- hält Hühner, Gänse und Enten auf der Streuobstwiese; die Bestellliste für die rund 150 Weihnachtsgänse hängt schon im Sommer
+- Restauriert in der Scheune alte Holzschlitten
+- Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
+- Unterstadt
+- Hühner, Gänse und Enten
+- → Buch der Menschen Firbrook, Unterstadt
+
+## Verbunden mit
+- [[Unterstadt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#Die Menschen]]
+- [[Viertelband_Unterstadt#13 · Menschen]]

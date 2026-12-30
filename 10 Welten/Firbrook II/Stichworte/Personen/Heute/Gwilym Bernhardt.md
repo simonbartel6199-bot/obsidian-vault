@@ -1,0 +1,27 @@
+---
+typ: person
+id: F2-P-01088
+welt: "[[Firbrook]]"
+aliases: ["F2-P-01088"]
+alter: 41
+viertel: []
+organisation: []
+quelle: ["Themenband_Bildung"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Gwilym Bernhardt
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+41 Jahre · Pflegepädagoge
+
+## Stichworte
+- unterrichtet Anatomie und Notfälle und übt mit jedem Kurs einmal im Jahr mit der Rettungswache
+- Hat das Skelett im Übungszimmer „Nuala“ getauft
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Themenband_Bildung#4 · Berufliche Bildung]]

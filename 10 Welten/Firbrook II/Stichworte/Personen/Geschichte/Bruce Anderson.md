@@ -1,0 +1,25 @@
+---
+typ: person
+id: F2-P-01188
+welt: "[[Firbrook]]"
+aliases: ["F2-P-01188"]
+zeit:
+organisation: ["[[Bergwacht]]"]
+quelle: ["Organisationsband_Bergwacht"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Bruce Anderson
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Bruce Anderson, Fernmelder bei der Post, baut auf der Bergstation einen Umsetzer, damit man vom Gletscher aus die Wache erreicht.
+
+## Stichworte
+- Bruce Anderson, Fernmelder bei der Post, baut auf der Bergstation einen Umsetzer, damit man vom Gletscher aus die Wache erreicht.
+
+## Verbunden mit
+- [[Bergwacht]]
+
+## Fundstellen
+- [[Organisationsband_Bergwacht#1951 bis 1983 · Die Gründung]]

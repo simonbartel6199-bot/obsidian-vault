@@ -1,0 +1,29 @@
+---
+typ: person
+id: F2-P-00397
+welt: "[[Firbrook]]"
+aliases: ["F2-P-00397"]
+alter: 47
+viertel: ["[[Kirchacker]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Falko Burkhardt
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+47 Jahre · Bäckerei mit Café · Eannaplatz und Feldkirche · Kirchacker
+
+## Stichworte
+- backt Roggenbrot und im Advent Stollen, den die halbe Stadt vorbestellt
+- Hält im Café den Tisch am Fenster für die Älteren aus dem Pflegeheim frei
+- Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Adventsmarkt auf der Festwiese
+
+## Verbunden mit
+- [[Kirchacker]] · [[Cédric Gagné]] · [[Jonte Kühn]] · [[Pascale Robichaud]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
+- [[Viertelband_Kirchacker#13 · Menschen]]

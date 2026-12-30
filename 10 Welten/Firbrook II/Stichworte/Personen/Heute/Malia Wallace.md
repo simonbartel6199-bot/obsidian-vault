@@ -1,0 +1,26 @@
+---
+typ: person
+id: F2-P-01206
+welt: "[[Firbrook]]"
+aliases: ["F2-P-01206"]
+alter: 48
+viertel: []
+organisation: ["[[Bergwacht]]"]
+quelle: ["Organisationsband_Bergwacht"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Malia Wallace
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+48 Jahre · Hundestaffel · Bergwacht
+
+## Stichworte
+- Försterin im Nationalpark; mit Rüde Tam
+
+## Verbunden mit
+- [[Bergwacht]]
+
+## Fundstellen
+- [[Organisationsband_Bergwacht#Benannte Personen]]

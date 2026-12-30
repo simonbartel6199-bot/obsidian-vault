@@ -1,0 +1,30 @@
+---
+typ: person
+id: F2-P-00997
+welt: "[[Firbrook]]"
+aliases: ["F2-P-00997"]
+alter: 54
+viertel: []
+organisation: []
+quelle: ["Buch_der_kleinen_Vereine", "Themenband_Bildung", "Themenband_Kultur_und_Medien"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Morag Tait
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+54 Jahre · Leitung · Musiklehrerin und Pipe Major der Firbrook Pipe Band · Firbrook Pipe Band
+
+## Stichworte
+- unterrichtet Dudelsack; sie ist die erste Frau als Pipe Major der Band (Buch der kleinen Vereine)
+- rund 25
+- Abteilung der Gälischen Gesellschaft (Kapitel 5)
+
+## Verbunden mit
+- [[Tadhg Fournel]]
+
+## Fundstellen
+- [[Buch_der_kleinen_Vereine#Firbrook Pipe Band]]
+- [[Themenband_Bildung#7 · Musikschule]]
+- [[Themenband_Kultur_und_Medien#8 · Die übrigen kleinen Vereine der Kultur]]

@@ -1,0 +1,27 @@
+---
+typ: person
+id: F2-P-00216
+welt: "[[Firbrook]]"
+aliases: ["F2-P-00216"]
+alter: 34
+viertel: []
+organisation: ["[[Rettungsdienst der Stadt]]"]
+quelle: ["Organisationsband_Rettungsdienst"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Amira Nasser
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+34 Jahre · NotSan · Rettungsdienst der Stadt
+
+## Stichworte
+- Schichtführung
+- Rettungswache
+
+## Verbunden mit
+- [[Rettungsdienst der Stadt]]
+
+## Fundstellen
+- [[Organisationsband_Rettungsdienst#Aufstellung]]

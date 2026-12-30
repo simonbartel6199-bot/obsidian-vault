@@ -1,0 +1,30 @@
+---
+typ: person
+id: F2-P-01499
+welt: "[[Firbrook]]"
+aliases: ["F2-P-01499"]
+alter: 68
+viertel: []
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook", "Starterfelder"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Artie Sabbagh
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+68 Jahre · 38
+
+## Stichworte
+- Historisches Rennen (Starterfelder)
+- Mercedes-Benz 300 SL (1955)
+- Sportwagen und GT bis 1965
+- Privatfahrer, Firbrook
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Motorsport]]
+- [[Starterfelder#Kapitel 5 · Historisches Rennen]]

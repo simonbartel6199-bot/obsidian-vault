@@ -1,0 +1,28 @@
+---
+typ: person
+id: F2-P-00485
+welt: "[[Firbrook]]"
+aliases: ["F2-P-00485"]
+alter: 15
+viertel: ["[[Klosterbrunn]]"]
+organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Harris Oldroyd
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+15 Jahre · Schüler am MacCorquodale-Gymnasium · Cottages · Klosterbrunn, Agatha-MacCorquodale-Schulen
+
+## Stichworte
+- der Sohn von Darren und Vicky Oldroyd, fährt mit der Linie 3 über den Kanal zur Schule und trainiert nachmittags im Leichtathletikstadion für den Kurpark-Lauf
+- Hat am Teich seines Vaters noch keinen Frosch gefangen
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Agatha-MacCorquodale-Schulen]] · [[Darren Oldroyd]] · [[Robyn Dawes]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Cottages]]
+- [[Viertelband_Klosterbrunn#13 · Menschen]]

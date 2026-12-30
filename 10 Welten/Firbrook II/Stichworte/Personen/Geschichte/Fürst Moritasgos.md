@@ -1,0 +1,47 @@
+---
+typ: person
+id: F2-P-00084
+welt: "[[Firbrook]]"
+aliases: ["Moritasgos", "F2-P-00084"]
+zeit: "3500 v. Chr.–2027 (Jahreszahlen in den Fundstellen)"
+organisation: ["[[Polizeiinspektion]]"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsnamenregister", "Terminkalender", "Terminregister", "Themenband_Land_Alm_und_Forstwirtschaft"]
+tags: [firbrook, stichwort, person, geschichte, entwurf]
+---
+# Fürst Moritasgos
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirten werden erschlagen, Hütten verbrannt; Fürst Moritasgos setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen
+
+## Stichworte
+- seit ca. 3500 v. Chr. · Die Almen: Die Hirten treiben im Sommer das Vieh hinauf; seit Moritasgos teilen Grenzsteine die Almen zwischen Vorland und Kessel.
+- Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirten werden erschlagen, Hütten verbrannt; Fürst Moritasgos setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen
+- Der erste Grenzbegang: Moritasgos geht mit Vindogenia (Kessel) und Carantos (Vorland) die Grenzsteine ab; seitdem alle sieben Jahre
+- Fürst Moritasgos herrscht über ein Haus, dem nur eine Halle geblieben ist.
+- Der erste Grenzbegang. Moritasgos lebt noch eine Generation.
+- Moritasgos bestimmt, dass man das alle sieben Jahre wiederholt, damit jeder Hirte die Steine wenigstens einmal mit den anderen gegangen ist, bevor er sie vergisst.
+- Daraus wird der Grenzbegang an den Grenzsteinen des Moritasgos, der bis heute alle sieben Jahre stattfindet.
+- Drei Winter lang geht er von Hof zu Hof, in den Kessel, ins Vorland, zu den Nordmännern an den Hängen und zu den Alten am Burghügel, und schreibt auf, was man ihm erzählt: von der Witwe am Wall, vom Eid an der Quelle, vom Verbannten hinter dem Pass, von Litumaras Feuer und den drei Schlüsseln, von den Grenzsteinen des Moritasgos, vom Raben und vom Verrat.
+- Esunertos und neununddreißig seiner Männer werden an den Grenzsteinen auf der Alm gehängt, die einst Moritasgos gesetzt hatte.
+- Grenzsteine des Moritasgos
+- … weitere 8 Stellen in den Fundstellen
+
+## Verbunden mit
+- [[Polizeiinspektion]] · [[Esunertos]]
+
+## Fundstellen
+- [[Gebaeudefuehrer#ST-48 · Almhütten · E]]
+- [[Geschichtsbuch#Zeitleiste]]
+- [[Geschichtsbuch#Der verschüttete Pass]]
+- [[Geschichtsbuch#Der Mönch]]
+- [[Geschichtsbuch#Der Aufstand]]
+- [[Geschichtsbuch#Anhang · Benannte Orte]]
+- [[Organisationsband_Polizei#Um 250 v. Chr. bis 1049 · Säumer, Fürsten und Wergeld]]
+- [[Ortsnamenregister#6 · Hütten]]
+- [[Ortsnamenregister#7 · Historische Orte]]
+- [[Terminkalender#August]]
+- [[Terminregister#Sommer]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]

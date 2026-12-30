@@ -1,0 +1,27 @@
+---
+typ: person
+id: F2-P-00932
+welt: "[[Firbrook]]"
+aliases: ["F2-P-00932"]
+alter: 52
+viertel: ["[[Glenhaven]]"]
+organisation: ["[[Freiwillige Feuerwehr Glenhaven]]"]
+quelle: ["Ortsband_Glenhaven", "Themenband_Land_Alm_und_Forstwirtschaft"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Wade Coombs
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+52 Jahre · Gerätewart · Landmaschinen · Glenhaven, Freiwillige Feuerwehr Glenhaven
+
+## Stichworte
+- beide zugleich Gerätewarte ihrer Wehr
+
+## Verbunden mit
+- [[Glenhaven]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Cilian MacPherson]] · [[Duncan Rideout]] · [[Saoirse Lavoie]]
+
+## Fundstellen
+- [[Ortsband_Glenhaven#Die Dorfwehr]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#13 · Ausbildung, Hilfe und Maschinen]]
