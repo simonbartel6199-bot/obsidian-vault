@@ -75,8 +75,8 @@ Alle Kennzahlen des Kreises an einer Stelle, mit Kurzverweis auf die Quelle. Rei
 | Landratsamt | 450 Beschäftigte |
 | Kreispolizei | rund 180 Beschäftigte |
 | Bundespolizei Lundharde | rund 70 Beschäftigte |
-| Feuerwehr Reetum, Hauptamt | 27 — 26 in zwei Abteilungen à 13, A-Dienst außerhalb |
-| Feuerwehr Nesborg, Hauptamt | 22 — 21 in zwei Abteilungen (elf/zehn), A-Dienst außerhalb |
+| Feuerwehr Reetum, Hauptamt | 37 — 36 in zwei Abteilungen à 18, A-Dienst außerhalb |
+| Feuerwehr Nesborg, Hauptamt | 37 — 36 in zwei Abteilungen à 18, A-Dienst außerhalb |
 | Integrierte Leitstelle | 18 — vier Schichtgruppen à vier, dazu Leitung und Technik |
 | DRK-Wasserrettung | 6 hauptamtlich, rund 40 Saisonkräfte, 8 ehrenamtlich auf Bakendorp |
 | Rettungsdienst Reetum | rund 75 Beschäftigte |

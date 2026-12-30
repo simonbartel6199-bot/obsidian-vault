@@ -9,7 +9,8 @@ dokumentart: leitfaden
 
 ## Nach Änderungen an den Bänden
 
-- `python3 pflege.py` – führt alles nach und schreibt den Bericht „00 Inbox/Datenbank Lundharde“
+- Nach jedem Push läuft `pflege.py` von selbst (GitHub Action „Weltdatenbank Lundharde“) und committet das Ergebnis auf `main`.
+- `python3 pflege.py` – dasselbe von Hand: führt alles nach und schreibt den Bericht „00 Inbox/Datenbank Lundharde“
 - `sh alle_notizen.sh` – nur die Stichwortnotizen und die Datenbank
 
 | Skript | Was es tut |

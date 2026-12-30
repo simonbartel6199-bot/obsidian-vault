@@ -1,0 +1,51 @@
+# Lundharde (Simon, 30.12.2026: „automatisiere das bitte“): wie weltdatenbank.yml für Firbrook.
+# Läuft, sobald sich etwas in der Lundharde ändert (außer den erzeugten Notizen). Führt Werkzeuge/pflege.py aus: Stichwortnotizen,
+# Kennungen, Weltdatenbank, Prüfungen, Übersicht der Entwürfe; Bericht in „00 Inbox/Datenbank Lundharde.md“. Bände ändert sie nicht.
+# Commits dieser Action lösen keine weitere Action aus (GITHUB_TOKEN).
+name: Weltdatenbank Lundharde
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '10 Welten/Lundharde/**'
+      - '!10 Welten/Lundharde/Stichworte/**'
+      - '!10 Welten/Lundharde/Lundharde.md'
+      - '!10 Welten/Lundharde/Kanonchronik Lundharde.md'
+      - '!10 Welten/Lundharde/Werkzeuge/kanonstand.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weltdatenbank-lundharde
+  cancel-in-progress: false
+
+jobs:
+  pflegen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Pflege
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python3 "10 Welten/Lundharde/Werkzeuge/pflege.py"
+      - name: Ergebnis committen
+        run: |
+          git config user.name "Weltdatenbank Lundharde"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- '10 Welten/Lundharde'
+          for f in 'Datenbank' 'Entwürfe'; do git add -A -- "00 Inbox/$f Lundharde.md" || true; done
+          if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
+          git commit -m "Weltdatenbank Lundharde: nach dem letzten Push nachgeführt"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase origin main; then git push origin HEAD:main && exit 0
+            else git rebase --abort; echo "Konflikt mit einem neueren Push – der nächste Lauf holt es nach."; exit 0; fi
+            sleep 10
+          done
+          exit 1

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Pflege nach Änderungen an der Lundharde: alles nachführen, was sich aus den Bänden ableitet. Von Hand: python3 pflege.py
+"""Pflege nach Änderungen an der Lundharde: alles nachführen, was sich aus den Bänden ableitet. Läuft nach jedem Push als GitHub
+Action (.github/workflows/weltdatenbank-lundharde.yml); von Hand: python3 pflege.py
 
   1. alle_notizen.sh        Stichwortnotizen, Kennungen, Weltdatenbank, Eigenschaften, Prüfung der Personen
   2. weltdb.py selbst, pruefen; inhalt_pruefen.py; termine.py pruefen; namen.py zaehler
@@ -33,7 +34,10 @@ def main():
     if hauptfiguren(): lauf("werwo.py", "raster", "--schreiben")
     t = ["---", "dokumentart: arbeit", "---", "# Datenbank Lundharde", "", f"*Stand {datetime.date.today().isoformat()}. Erzeugt von `Werkzeuge/pflege.py`. Arbeitsliste, kein Kanon.*", "",
          "## Bitte ansehen", ""] + ([f"- {x}" for x in sehen] or ["- nichts"]) + ["", "## Namensregister", "", f"- {n.split(chr(10))[0]} Einzeln: `python3 namen.py zaehler`"]
-    with open(BERICHT, "w", encoding="utf-8") as f: f.write("\n".join(t) + "\n")
+    neu = "\n".join(t) + "\n"; alt = open(BERICHT, encoding="utf-8").read() if os.path.exists(BERICHT) else ""
+    ohne_stand = lambda x: re.sub(r"\*Stand \S+", "", x)
+    if ohne_stand(alt) != ohne_stand(neu):   # sonst gäbe es jeden Tag einen Commit nur für das Datum
+        with open(BERICHT, "w", encoding="utf-8") as f: f.write(neu)
     print(len(sehen), "Punkte →", os.path.relpath(BERICHT, VAULT))
 
 

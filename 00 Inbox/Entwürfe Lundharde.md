@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-30 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**20 Entwürfe, 47 offene Punkte in 19 Dateien.**
+**19 Entwürfe, 47 offene Punkte in 19 Dateien.**
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Lundharde.md (11)
 
@@ -38,7 +38,7 @@ dokumentart: arbeit
 | 8 · Laufende Späße und Rituale | 39 | offen | *(offen)* |
 | 9 · Wo und wie man sich austauscht | 43 | offen | *(offen)* |
 
-## Erzählgrundlagen/Projektblatt_Storytelling_Lundharde.md (9)
+## Erzählgrundlagen/Projektblatt_Storytelling_Lundharde.md (8)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
@@ -50,7 +50,6 @@ dokumentart: arbeit
 | 2 · Hauptfiguren | 28 | offen | / *(offen)* / *(offen)* / *(offen)* / *(offen)* / |
 | 3 · Wohnorte | 34 | offen | / *(offen)* / *(offen)* / *(offen)* / *(offen)* / |
 | 4 · Wege | 42 | offen | / *(offen)* / *(offen)* / *(offen)* / *(offen)* / *(offen)* / |
-| 5 · Sonnenzeiten | 46 | Entwurf | *Gerechnet mit `Werkzeuge/sonne.py` für 54,4° N und 10,3° O, einen angenommenen Punkt an der Ostsee *(Entwurf)*; die [[Rahmenfestlegung_Lundharde/Rahmenfestlegu |
 
 ## Garderobe/Kleiderschrank_Hauptfigur_1_Lundharde.md (8)
 

@@ -43,7 +43,7 @@ tags: [entwurf]
 
 ## 5 · Sonnenzeiten
 
-*Gerechnet mit `Werkzeuge/sonne.py` für 54,4° N und 10,3° O, einen angenommenen Punkt an der Ostsee *(Entwurf)*; die [[Rahmenfestlegung_Lundharde|Rahmenfestlegung]] legt keinen fest. MEZ, vom letzten Sonntag im März bis zum letzten Sonntag im Oktober MESZ. Dämmerung ist die bürgerliche Dämmerung. In anderen Jahren als 2026 höchstens ein bis zwei Minuten verschieden.*
+*Gerechnet mit `Werkzeuge/sonne.py` für 54,4° N und 10,3° O, einen Punkt an der Ostsee (von Simon bestätigt, 30.12.2026). MEZ, vom letzten Sonntag im März bis zum letzten Sonntag im Oktober MESZ. Dämmerung ist die bürgerliche Dämmerung. In anderen Jahren als 2026 höchstens ein bis zwei Minuten verschieden.*
 
 | Datum | Zeit | Dämmerung ab | Sonnenaufgang | Sonnenuntergang | Dämmerung bis | Tageslänge |
 |---|---|---|---|---|---|---|

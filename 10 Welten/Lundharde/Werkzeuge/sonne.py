@@ -4,7 +4,7 @@
   python3 sonne.py tag 2026-12-21     Zeiten an diesem Tag
   python3 sonne.py tabelle            Tabelle für das Projektblatt Storytelling, Kapitel 5
 
-Lage: 54,4° N, 10,3° O. Das ist ein Rechenwert des Werkzeugs *(Entwurf)*, kein Kanon: Die Rahmenfestlegung sagt nur „an der Ostsee“.
+Lage: 54,4° N, 10,3° O. Rechenwert, von Simon bestätigt (30.12.2026); in den Bänden steht nur „an der Ostsee“.
 Zeiten in MEZ, im Sommer MESZ. Freier Horizont; anders als in Firbrook stehen keine Berge vor der Sonne."""
 import datetime as dt, math, sys
 
