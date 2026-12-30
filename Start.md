@@ -13,10 +13,11 @@ tags: [start]
 ## Struktur
 - **00 Inbox** für schnelle Notizen und Ideen → [[Inbox]]
 - **10 Welten** für Worldbuilding, ein Ordner pro Welt
+- **20 Ideen** für Ideen, die noch zu keiner Welt gehören → [[Ideenspeicher]]
 - **40 Projekte** für sonstige Projekte
 - **50 Wissen** für dauerhafte Notizen zu einzelnen Themen
 - **60 Tagebuch** für Tagesnotizen
-- **90 Vorlagen** für Vorlagen, darunter `Worldbuilding/` für Welt, Figur, Ort, Fraktion, Objekt, Lore, Ereignis, Plotstrang, Kapitel und Szene
+- **90 Vorlagen** für Vorlagen, darunter `Worldbuilding/` für Welt, Figur, Ort, Fraktion, Objekt, Lore, Ereignis, Plotstrang, Kapitel, Szene und Idee
 - **99 Anhänge** für Bilder und PDFs, pro Welt sortiert
 
 ## So verlinkst du fürs Storytelling
