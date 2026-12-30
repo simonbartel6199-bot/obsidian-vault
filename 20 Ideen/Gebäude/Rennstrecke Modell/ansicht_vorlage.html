@@ -116,12 +116,15 @@ function blick(n){const [p,z]=BL[n]();frei();C.fov=45;C.updateProjectionMatrix()
  O.target.set(...z);C.position.set(...p).multiplyScalar(f);O.maxDistance=5000;O.update();txt.textContent=HILFE;wahl=n;zeige()}
 const V3=(x,y,z)=>new THREE.Vector3(x,y,z),ruhig=matchMedia('(prefers-reduced-motion:reduce)').matches;
 Wagenbau.umgebung(R);
-const SITZ={NASCAR:[-.36,1.12,.05],IndyCar:[0,.89,.10]},OVAL=['NASCAR','IndyCar'];
+// Die drei NASCAR-Marken fahren mit denselben Fahrleistungen und demselben Motorklang
+const STOCK={'Ford Mustang (NASCAR)':'21','Toyota Camry XSE (NASCAR)':'11','Dodge Charger SRT (NASCAR)':'16'};
+for(const n in STOCK){F.wagen[n]=F.wagen.NASCAR;MOTOREN[n]=MOTOREN.NASCAR;for(const w in F.wege)if(F.wege[w].wagen.NASCAR)F.wege[w].wagen[n]=F.wege[w].wagen.NASCAR}
+const SITZ={IndyCar:[0,.89,.10]},OVAL=['NASCAR','IndyCar'],OVALWAGEN=[...Object.keys(STOCK),'IndyCar'];
 const autos={},probe=[];
 // Wagen entstehen erst, wenn sie gebraucht werden
-function hol(n){if(!autos[n]){const m=n==='NASCAR'?Wagenbau.nascar({nr:'2',farben:['#d6f21d','#2a49c4','#d8431f'],fein:true}):n==='IndyCar'?Wagenbau.indycar():Wagenbau.GT3.includes(n)?Wagenbau.gt3(n):Wagenbau.proto(n);
+function hol(n){if(!autos[n]){const m=STOCK[n]?nascarBau(FELD.find(f=>f[0]===STOCK[n]),0,true):n==='IndyCar'?Wagenbau.indycar():Wagenbau.GT3.includes(n)?Wagenbau.gt3(n):Wagenbau.proto(n);
   autos[n]=m;if(m.innen)m.innen.visible=false;SITZ[n]=SITZ[n]||m.sitz||[-.2,.93,-.12];S.add(m);if(umfeld)umfeld.anschluss()}return autos[n]}
-function probeVon(n){let p=probe.find(a=>a.name===n);if(!p){p=new Probe(n,OVAL.includes(n)?'Oval':'Infield',hol(n),n==='NASCAR'?-3.4:n==='IndyCar'?1.5:null,F);probe.push(p)}return p}
+function probeVon(n){let p=probe.find(a=>a.name===n);if(!p){p=new Probe(n,OVALWAGEN.includes(n)?'Oval':'Infield',hol(n),STOCK[n]?-3.4:n==='IndyCar'?1.5:null,F);probe.push(p)}return p}
 const RENNEN={};let art='frei',rennen=null,serie='NASCAR',ton=null,tonan=false,wand=null,umfeld=null,team=null,sicher=null,aussen=false,kamera='Regie',folgt=null,hz=0,st={},regie=new Regie(['Tribüne','Strecke','Verfolger','Helikopter','Strecke','Mauer','Bordkamera','Strecke']);
 // Standardansicht: freies Training. Die 18 Wagen entstehen nacheinander, damit die Ansicht sofort da ist
 const LEER=()=>{const g=new THREE.Group();g.rolle=()=>{};return g};let bau=[],takt=0;
@@ -214,7 +217,7 @@ new THREE.GLTFLoader().parse(roh.buffer,'',g=>{
  wl('bp','Blickpunkt',[['Überblick',['Übersicht','Gesamtes Gelände','Von oben']],['Vor den Toren',['Eingänge','Einlass','Parkplätze','Einfahrt','Verwaltung','Sicherheitszentrale','Übertragungshof','Camping Nord']],['Versorgung',['WC und Erste Hilfe','Kameraturm','Umspannwerk','Wasserturm','Regenbecken']],['Strecke',['Start/Ziel','Steilkurve','Schikane','Boxen','Garagen','Videowand','Lichttafel','Rettungstor']],['Zuschauer',['Haupttribüne','Tribünenplatz','Terrasse']],['Infield',['Fanbereich','Camping','Hospitality','Rahmenserien','Tunnel','Marshallposten','Kiesbett','Betriebshof']]],blick,'frei');
  kn('Gelbe Flagge',gelbDruck,'frei rennen','gf');
  for(const n in F.wege)kn(n+' fahren',()=>fahre(n),'frei fahrt','f'+n);
- wl('wa','Wagen',[['Hypercar',Wagenbau.PROTO],['LMP2',Wagenbau.LMP2],['GT3',Wagenbau.GT3],['Oval',OVAL]],n=>{wagen=n;if(art==='schau')schaue(wagen);else if(fahrt)fahre(fahrt.n);else zeige()},'frei fahrt schau');
+ wl('wa','Wagen',[['Hypercar',Wagenbau.PROTO],['LMP2',Wagenbau.LMP2],['GT3',Wagenbau.GT3],['Oval',OVALWAGEN]],n=>{wagen=n;if(art==='schau')schaue(wagen);else if(fahrt)fahre(fahrt.n);else zeige()},'frei fahrt schau');
  kn('Wagen ansehen',()=>schaue(wagen),'frei');kn('',()=>{aussen=!aussen;drehAus();zeige();txt.textContent=aussen?DREHTEXT:`${wagen}, Blick aus dem Cockpit.`},'fahrt','au');kn('Neues Rennen',()=>rennenStart(true),'rennen','nr');
  wl('li','Licht',[['',[...Object.keys(ZEITEN),'Zeitraffer']]],n=>umfeld.stelleZeit(n),'frei fahrt rennen schau');
  kn('Ton: aus',tonSchalten,'frei fahrt rennen schau','to');$('to').setAttribute('aria-pressed',false);

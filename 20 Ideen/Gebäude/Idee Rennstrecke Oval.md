@@ -58,6 +58,10 @@ tags: [idee]
 
 „1-5 setzen wir um. Auf 6. verzichten wir“ (Simon, 30.12.2026, zu Claudes Liste, was baulich noch fehlt: 1 Fernsehen, 2 Toiletten und Erste Hilfe, 3 Sicherheitszentrale, 4 Strom und Wasser, 5 Camping vor den Toren, 6 zweite Strecke)
 
+„Als Nächstes bauen wir so genau wie möglich die Nascar boliden nach. Wir fangen mit Ford und Toyota an. Baue sie so genau wie möglich nach. Anschließend kommt der neue Dodge für 2027. am Ende wollen wir ein Feld von 36 Fahrern mit verschiedenen Fahrzeugdesigns sein“ (Simon, 30.12.2026, mit zehn Fotos)
+
+„Hier ist das Heck vom Ford und der Dodge“ (Simon, 31.12.2026, mit neun Fotos)
+
 ## Stand
 Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Tribünen, Licht, weitere Videowände und das Leben im Infield sind nach dem Vorschlag gebaut und von Simon angenommen; der Infield-Kurs bleibt nachts dunkel. Auch Parkplätze, Zufahrten und Eingänge sowie Sicherheit, Betriebshof und Verwaltung mit Museum sind nach dem freigegebenen Vorschlag gebaut. Dazu gekommen sind Fernsehen, Versorgung der Zuschauer, Sicherheitszentrale, Strom und Wasser sowie Camping vor den Toren. Auf eine zweite Strecke (Kurzoval oder Dragstrip) verzichtet Simon. Was dort über den Vorschlag hinausgeht, ist mit *(Entwurf)* markiert. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
@@ -325,16 +329,20 @@ Alle Wände zeigen dasselbe laufende Bild.
 Zum Infield-Kurs bleiben überall mindestens 14 m frei, zum Apron 10 m.
 
 ## Wagen
-20 Wagen fahren in der 3D-Ansicht, geformt nach Simons Fotos. Fehlende Ansichten sind recherchiert. Die Lackierungen sind vereinfacht, statt der Sponsoren stehen Platzhalter darauf *(Entwurf)*. Alle haben Felgen mit Bremsscheiben, Auspuffrohre, Lüftungsschlitze, Abschleppösen, Antennen und Fugen; Hypercars, LMP2 und GT3 auch Scheibenwischer, Regenlicht und beim harten Bremsen glühende Scheiben. Mit ≈ markierte Maße sind geschätzt.
+22 Wagenmodelle fahren in der 3D-Ansicht, geformt nach Simons Fotos. Fehlende Ansichten sind recherchiert. Die Lackierungen sind vereinfacht, statt der Sponsoren stehen Platzhalter darauf *(Entwurf)*. Alle haben Felgen mit Bremsscheiben, Auspuffrohre, Lüftungsschlitze, Abschleppösen, Antennen und Fugen; Hypercars, LMP2 und GT3 auch Scheibenwischer, Regenlicht und beim harten Bremsen glühende Scheiben. Mit ≈ markierte Maße sind geschätzt.
 
 **Oval**
 
 | Wagen | Länge × Breite, Radstand | Aussehen |
 |---|---|---|
-| NASCAR | 4,91 × 2,0 m, 2,79 m | neongelb mit blauer Haube und rotem Streifen, Nr. 2 |
+| Ford Mustang (NASCAR, 2027) | 4,91 × 2,0 m, 2,79 m | schmaler Wabengrill, je drei Leuchtelemente, sechseckige Fenster unten, drei rote Balken je Heckleuchte; königsblau mit schwarzer Haubenmitte und Blockmuster, Nr. 21 |
+| Toyota Camry XSE (NASCAR) | wie Ford | weiße C-Linie in den Scheinwerfern, großer Wabengrill mit seitlichen Schuppen, C-förmige Heckleuchten mit schwarzem Band; grau, Nr. 11 |
+| Dodge Charger SRT (NASCAR, 2027) | wie Ford | schmales Leuchtenband, große Öffnung unter einem umgedrehten U, umlaufende rote Heckleuchte, längste Dachlinie; rot und schwarz, Nr. 16 |
 | IndyCar | 5,1 × 1,94 m, 3,02 m | orange und schwarz, Kopfschutz aus Scheibe und Rahmen, Nr. 7 |
 
-Quellen: [Next Gen](https://en.wikipedia.org/wiki/Next_Gen_(NASCAR)), [Dallara DW12](https://wikiwand.com/en/Dallara_DW12).
+Die drei NASCAR-Marken teilen Fahrwerk, Zelle und Räder, wie in echt. Eigen sind Front, Leuchten, Heck und Dachauslauf. Gemeinsam sind auch Splitter, Auspuff und Schlitze in beiden Schwellern, Haubenentlüftung, Tankstutzen links hinten, Fensternetz auf der Fahrerseite, Streben in der Heckscheibe, Spoiler mit klarem Aufsatz und Diffusor mit sechs Finnen. Markenzeichen und Sponsoren sind durch neutrale Flächen und Rennwörter ersetzt; der Camry auf den Fotos trägt keine Nummer, die 11 ist ausgedacht *(Entwurf)*.
+
+Quellen: [Next Gen](https://en.wikipedia.org/wiki/Next_Gen_(NASCAR)), [Mustang 2027](https://www.motor1.com/news/815218/), [Charger 2027](https://www.motor1.com/news/817869/), [Dallara DW12](https://wikiwand.com/en/Dallara_DW12).
 
 **Hypercar-Klasse**
 
@@ -378,7 +386,15 @@ Die Rennserie lässt sich jederzeit wechseln: Training, Langstrecke, NASCAR oder
 Die Standardansicht zeigt ein freies Training auf dem Infield-Kurs: 7 Hypercars, 3 LMP2 und 8 GT3 fahren jeder für sich. Zu Beginn stehen vier Wagen an der Box, die anderen sind auf der Strecke. Nach zwei bis sechs Runden kommt jeder wieder herein, tankt, wechselt Reifen und fährt weiter. Videowand und Rangliste reihen nach der besten Runde. Ein Ende gibt es nicht *(Entwurf)*. Der Knopf „Gelbe Flagge“ löst dort Full Course Yellow aus: Alle fahren 80 km/h, nach einer Minute kommt Grün, mit „Gelb beenden“ auch früher *(Dauer: Entwurf)*. NASCAR und IndyCar fahren nur noch in ihren eigenen Rennen.
 
 ### NASCAR-Rennen
-NASCAR-Rennen auf dem Oval über 15 Runden mit 16 Wagen, Dauer rund acht Minuten, mit Gelbphase rund zehn. Das Tempo kommt aus der Rundenrechnung unten; dazu kommen Windschatten, Spurwechsel und Überholen. Jedes Rennen läuft anders aus. Die Wagen 2 und 12 tragen die Farben von den Fotos, die übrigen 14 sind erfunden *(Entwurf)*.
+NASCAR-Rennen auf dem Oval über 15 Runden mit 36 Wagen, Dauer rund siebeneinhalb Minuten, mit Gelbphase rund zehn. Das Tempo kommt aus der Rundenrechnung unten; dazu kommen Windschatten, Spurwechsel und Überholen. Jedes Rennen läuft anders aus.
+
+Jeder Wagen hat seine eigene Lackierung. 21 und 16 folgen den Vorstellungswagen, 11 dem grauen Camry, 2 und 12 behalten das Neongelb und Blau der ersten Fotos. Alle übrigen Farben, Nummern und Schriftzüge sind erfunden *(Entwurf)*.
+
+| Marke | Startnummern |
+|---|---|
+| Ford | 2, 4, 5, 6, 10, 12, 17, 21, 22, 38, 41, 60 |
+| Toyota | 9, 11, 19, 20, 23, 35, 42, 43, 45, 54, 67, 84 |
+| Dodge | 1, 8, 16, 24, 31, 33, 47, 48, 51, 77, 88, 99 |
 
 ### IndyCar-Rennen
 IndyCar-Rennen auf dem Oval über 20 Runden mit 16 Wagen, Dauer rund neun Minuten, mit Gelbphase rund zehneinhalb, Spitze im Windschatten rund 365 km/h. Nummer 7 folgt den Fotos, die Farben der übrigen 15 sind erfunden *(Entwurf)*.
@@ -387,7 +403,7 @@ IndyCar-Rennen auf dem Oval über 20 Runden mit 16 Wagen, Dauer rund neun Minute
 18 Wagen fahren in einem gemeinsamen Rennen auf dem Infield-Kurs: 7 Hypercars, 3 LMP2 und 8 GT3 über 12 Runden, rund 16 Minuten. Die schnellen Wagen überrunden dabei die GT3, gewertet wird je Klasse. Nachts fahren alle mit Scheinwerfern. Damit das Feld zusammenbleibt, sind verfolgende Wagen etwas schneller gerechnet *(Entwurf)*.
 
 ### Boxenstopps
-Jeder Wagen kommt in jedem Rennen mindestens einmal an die Box. Er verlässt die Strecke in Kurve 3, bremst bis zur ersten Tempolinie auf das Tempolimit, hält an seinem Platz an der Boxenmauer und fädelt nach der Ausfahrt wieder ein. Auf dem Oval bleibt er dafür bis zur Gegengeraden auf dem Apron.
+Jeder Wagen kommt in jedem Rennen mindestens einmal an die Box. Er verlässt die Strecke in Kurve 3, bremst bis zur ersten Tempolinie auf das Tempolimit, hält an seinem Platz an der Boxenmauer und fädelt nach der Ausfahrt wieder ein. Bei 36 NASCAR-Wagen ist jeder Platz neben dem nächsten belegt, deshalb schwenken sie steil an ihren Nachbarn vorbei ein. Auf dem Oval bleibt er dafür bis zur Gegengeraden auf dem Apron.
 
 | | NASCAR | IndyCar | Langstrecke |
 |---|---|---|---|
@@ -407,6 +423,7 @@ Ein Wagen dreht sich ohne Berührung ins Gras und löst Gelb aus. Auf dem Infiel
 ### Kameras und Rangliste
 - **Regie:** wechselt von allein zwischen den Kameras und sucht enge Zweikämpfe. Im Langstreckenrennen zeigt sie abwechselnd Hypercars, LMP2 und GT3.
 - **Einzelne Kameras:** Tribüne, Helikopter, Verfolger, Bordkamera, Mauer, Strecke, Boxengasse, Videowand. Tribüne und Mauer gibt es nur auf dem Oval.
+- **Große Felder:** Der Anzeigeturm zeigt alle 36 Nummern, die Videowand blättert in Zehnergruppen.
 - **Rangliste:** ein Tipp auf eine Startnummer folgt diesem Wagen.
 - **Anzeige:** Bei Gelb wird die Kopfzeile gelb und nennt den Stand der Gelbphase. Bei Wagen an der Box steht „Box“ statt des Abstands.
 - **Noch nicht dabei:** Unfälle mit Berührung, Strafen, Fahrerwechsel.
