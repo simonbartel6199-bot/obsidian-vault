@@ -99,7 +99,11 @@ def wo(c, name, zeit, jl=None):
 
 
 def raster(c):
-    jl = IP._jahreslauf(); start = weltdb.welttag()
+    # Start wie das Tagesblatt (sport.py): Tag der Zeit der Geschichte aus der Chronik; ohne Chronik der Welttag
+    # (Simon, 30.12.2026: „Nur das Raster wie Tagesblatt“; welttag() ist „mindestens heute“ und bleibt für die anderen)
+    import sport_gemeinsam
+    jl = IP._jahreslauf(); zg = sport_gemeinsam.zeit_der_geschichte()
+    start = zg.date() if zg else weltdb.welttag()
     if not isinstance(start, dt.date): start = dt.date.fromisoformat(str(start)[:10])
     z = ["---", "dokumentart: arbeit", "---", "", "# Wochenraster Firbrook", "", "**Kennzeichnung:** erzeugt; nicht von Hand ändern.", "",
          "*Wo die acht laut [[Persoenliche_Terminkalender|persönlichem Terminkalender]] sein müssten, sieben Tage ab der Zeit der "
