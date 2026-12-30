@@ -40,6 +40,7 @@ Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den
   - [[Buch_der_kleinen_Vereine II#Norden-Verein Wiek|Buch_der_kleinen_Vereine › Norden-Verein Wiek]]
 - [[Persoenliche_Terminkalender II|Persoenliche_Terminkalender]]
   - [[Persoenliche_Terminkalender II#Laufende Termine|Persoenliche_Terminkalender › Laufende Termine]]
+  - [[Persoenliche_Terminkalender II#Jahreslauf|Persoenliche_Terminkalender › Jahreslauf]]
 - [[Terminkalender II|Terminkalender]]
   - [[Terminkalender II#Wöchentlich|Terminkalender › Wöchentlich]]
   - [[Terminkalender II#Monatlich|Terminkalender › Monatlich]]

@@ -3,7 +3,7 @@ dokumentart: register
 ---
 # Persönliche Terminkalender
 
-**Kennzeichnung:** *(offen)* für Ungeklärtes.
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
 *Tagesablauf und Erreichbarkeit: [[Vollprofile II|Vollprofile]], Kapitel XIV · öffentliche Termine: [[Terminkalender II|Terminkalender der Stadt Firbrook]] · Rennwochenenden: [[Rennkalender II|Rennkalender]] · Spieltage: [[Spielplaene II|Spielpläne]]*
 
@@ -54,6 +54,16 @@ Freitag Training 10 bis 11 Uhr, Technische Abnahme ab 14 Uhr. Samstag Freies Tra
 | 3. Lauf, Saisonfinale | Sa/So 25./26.09.2027 | Sa/So 30.09./01.10.2028 |
 
 Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[Rennkalender II#Kapitel 3 · Sommer 2028|Kap. 3]].
+
+**2. Wochenende im Juli, Samstag und Sonntag ab 11 Uhr — Feuerwehrfest** · Marktplatz · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]] *(Entwurf)*
+
+**4. Samstag im September, 14 Uhr — Jahreshauptübung** · wechselndes Objekt · Freiwillige Feuerwehr · *formelbasiert*, 2027 wegen des Saisonfinales am 2. Oktober · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]] *(Entwurf)*
+
+**1. Sonntag im Oktober, 10 bis 17 Uhr — Tag der offenen Tür** · Hauptwache · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]] *(Entwurf)*
+
+**4. Freitag im November, 19 Uhr — Jahreshauptversammlung** · Hauptwache · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]] *(Entwurf)*
+
+**24. Dezember, 16 Uhr — Christvesper** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *fest* · mit Vanessa und Frédéric Bartel · [[Terminkalender II#Heiligabend und Weihnachten|Terminkalender, Kap. 2]] *(Entwurf)*
 
 ---
 

@@ -47,6 +47,7 @@ der Platz vor der alten Kirche, unter den Linden des Kirchhofs
   - [[Kurzprofile_Umfeld_Simon_Bartel II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Simon_Bartel › IV · Beruf und Alltag]]
 - [[Persoenliche_Terminkalender II|Persoenliche_Terminkalender]]
   - [[Persoenliche_Terminkalender II#Laufende Termine|Persoenliche_Terminkalender › Laufende Termine]]
+  - [[Persoenliche_Terminkalender II#Jahreslauf|Persoenliche_Terminkalender › Jahreslauf]]
 - [[Terminkalender II|Terminkalender]]
   - [[Terminkalender II#Wöchentlich|Terminkalender › Wöchentlich]]
   - [[Terminkalender II#Monatlich|Terminkalender › Monatlich]]
