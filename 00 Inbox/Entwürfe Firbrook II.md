@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-30 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**29 Entwürfe, 59 offene Punkte in 14 Dateien.**
+**32 Entwürfe, 58 offene Punkte in 15 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -91,7 +91,7 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | 1 · Startpunkt | 20 | offen | *(offen)* |
-| 3 · Wohnorte | 44 | offen | / Josefine Moulin / Haselweg 12 / Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter / *(offen)* / |
+| 3 · Wohnorte | 44 | Entwurf | / Josefine Moulin / Haselweg 12 / Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter / [[Hausbuch_Haselweg_12\/Hausbuch Haselweg 12]] *(Entwurf |
 | 3 · Wohnorte | 45 | offen | / Seraphina Hudson / Speicherufer, Hausnummer *(offen)* / Neustadt, Dachwohnung in einem alten Speicherhaus / *(offen)* / |
 | 3 · Wohnorte | 46 | offen | / Levi Keogh / Netzgasse 31 / Fischerwiek, Kammer unter dem Dach im blauen Haus von Forrest Gump / *(offen)* / |
 | 3 · Wohnorte | 47 | offen | / Fiora Lozano / Turoldgasse 9 / Neelville, altes Bauernhaus mit Stadel, zur Miete / *(offen)* / |
@@ -126,6 +126,13 @@ dokumentart: arbeit
 | 6 · Spitznamen und Anreden | 137 | offen | / Simon Bartel / „die Zwillinge“, zusammen mit Levi / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 138 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 140 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
+
+## Bände/Hausbuch_Haselweg_12.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Steckbrief | 20 | Entwurf | *(Entwurf)* |
+| 1 · Grundstück | 38 | Entwurf | *(Entwurf)* |
 
 ## Bände/Vollprofil_Seraphina_Hudson.md (2)
 
