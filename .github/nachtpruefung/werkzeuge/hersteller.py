@@ -12,7 +12,7 @@ Ausstattung (Felder Ausführung, Beladung, Kabine, Sondersignal, Besonderheiten:
 geprüft wird, ob kW und PS zueinander passen.
 
   hersteller.py auszug   <vault> [--welt W] [--json out]              # alle Fahrzeuge mit ihren Angaben
-  hersteller.py offen    <vault> [--welt W] [--max N] [--json out]    # Rechercheliste: Modelle mit Angaben ohne Referenz
+  hersteller.py offen    <vault> [--welt W] [--max N] [--ohne-welt W2] [--json out]    # Rechercheliste: Modelle mit Angaben ohne Referenz; --ohne-welt lässt Modelle weg, die auch W2 hat
   hersteller.py eintragen <neu.json> [--referenz F]                   # recherchierte Werte prüfen und in die Referenz übernehmen
   hersteller.py pruefen  <vault> [--welt W] [--json out]              # Befunde und Umfang (für nacht.py)
 
@@ -375,10 +375,13 @@ def pruefen(vault, welt, ref):
     return {'befunde': befunde, 'geprueft': {'hersteller_abweichung': geprueft, 'hersteller_ohne_referenz': ohne}}
 
 
-def offen(vault, welt, ref, maximal):
+def offen(vault, welt, ref, maximal, ohne_welt=None):
     """Rechercheliste: je Modell (Schlüssel) die Merkmale ohne Referenzeintrag, mit den Angaben aus den Dokumenten."""
     modelle = {}
+    fremd = {fz['schluessel'] for fz in alle(vault, ohne_welt)} if ohne_welt else set()
     for fz in alle(vault, welt):
+        if fz['schluessel'] in fremd:
+            continue
         for a in fz['angaben']:
             if ref_wert(ref, fz['schluessel'], a['merkmal']):
                 continue
@@ -457,6 +460,7 @@ def main():
     ap.add_argument('--welt', default='Firbrook')
     ap.add_argument('--referenz', default=REFERENZ)
     ap.add_argument('--max', type=int, default=0)
+    ap.add_argument('--ohne-welt')
     ap.add_argument('--json')
     a = ap.parse_args()
     if a.befehl == 'eintragen':
@@ -467,7 +471,7 @@ def main():
     if a.befehl == 'auszug':
         ausgabe(alle(a.pfad, a.welt), a.json)
     elif a.befehl == 'offen':
-        ausgabe(offen(a.pfad, a.welt, ref, a.max), a.json)
+        ausgabe(offen(a.pfad, a.welt, ref, a.max, a.ohne_welt), a.json)
     else:
         ausgabe(pruefen(a.pfad, a.welt, ref), a.json)
 

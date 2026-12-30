@@ -26,7 +26,7 @@ fasst liegen gebliebene zusammen. Skriptbefunde früherer Berichte, die nicht me
 Liest den Vault; schreibt nur den Bericht und den Stand der Welt (.github/nachtpruefung/stand.json für Firbrook,
 sonst stand_<Welt>.json).
 """
-import argparse, collections, datetime as dt, fnmatch, hashlib, json, os, re, subprocess, sys, tempfile
+import argparse, collections, contextlib, datetime as dt, fnmatch, hashlib, json, os, re, shutil, subprocess, sys, tempfile
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HIER)
@@ -426,7 +426,32 @@ def wort_in(k, text):
 
 
 # ---------- Lauf
+@contextlib.contextmanager
+def arbeitskopie(vault, welt):
+    """Welten mit Namenszusatz (Werkzeuge/ii_namen.py, „<Name> II.md“): Die Werkzeuge erwarten die Namen ohne Zusatz.
+    Deshalb prüft der Lauf eine Wegwerfkopie, in der „ii_namen.py ent“ gelaufen ist; der Vault bleibt unberührt.
+    Alle anderen Welten werden direkt geprüft."""
+    skript = os.path.join('10 Welten', welt, 'Werkzeuge', 'ii_namen.py')
+    if not os.path.exists(os.path.join(vault, skript)):
+        yield vault
+        return
+    with tempfile.TemporaryDirectory(prefix='nacht_') as d:
+        kopie = os.path.join(d, 'vault')
+        shutil.copytree(vault, kopie, ignore=shutil.ignore_patterns('.git', '__pycache__'))
+        r = subprocess.run([sys.executable, os.path.join(kopie, skript), 'ent'], capture_output=True, text=True)
+        if r.returncode:
+            sys.exit(f'ii_namen.py ent ist in der Arbeitskopie gescheitert: {(r.stderr or r.stdout)[-300:]}')
+        yield kopie
+
+
 def lauf(vault, werkzeuge, welt):
+    with arbeitskopie(vault, welt) as kopie:
+        return pruefen(kopie, werkzeuge, welt, links_in=vault)
+
+
+def pruefen(vault, werkzeuge, welt, links_in):
+    """links_in: Vault für die Linkprüfung. Immer das Original, denn ohne Zusatz hießen gleichnamige Notizen zweier Welten
+    gleich, und Links träfen die falsche."""
     befunde, stoerungen, gedeckt, umfang = [], [], [], collections.Counter()
     regs = {}
 
@@ -456,7 +481,7 @@ def lauf(vault, werkzeuge, welt):
         for k, v in (d or {}).items():
             if isinstance(v, list):
                 for x in v: add(welt, k, x)
-        cmd = [W('verlinkung.py'), vault, rel, '--ohne', 'Werkzeuge'] + (['--kanon', 'Bände'] if hat_baende else [])
+        cmd = [W('verlinkung.py'), links_in, rel, '--ohne', 'Werkzeuge'] + (['--kanon', 'Bände'] if hat_baende else [])
         d, err = lauf_json(cmd)
         if err: stoerungen.append(f'{welt} verlinkung: {err}')
         for k in ('links_ohne_ziel', 'abschnitt_fehlt', 'mehrdeutige_namen', 'alias_kollisionen'):

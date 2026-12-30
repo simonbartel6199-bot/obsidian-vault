@@ -37,11 +37,14 @@ Jede Welt hat ihre eigene geplante Aufgabe. Sie nennt nur die Welt, der Ablauf s
   - Danach die offenen Skriptbefunde aus `/tmp/nacht_befunde.json` (nur `befunde`, nie `gedeckt`), 🆕 hinter jedem, dessen `fp` nicht in `/tmp/stand_alt.json` steht: 3 · Fahrzeuge (`fuhrpark`, `masse_bilanz`, `hersteller_kw_ps`, `hersteller_abweichung` mit Herstellerwert, Quelle und Abrufdatum). 4 · Doppelte Nummern, Namen, Aliase und Verweise, mit der Frage „zusammenlegen, neu vergeben oder gewollt (dann Ausnahmenregister)?“. 5 · Gleiche Sätze in mehreren Bänden (`satz_doppelt`) nach Bandpaar. 6 · Namensregister (`ohne_registereintrag`, `zaehler_abweichend`). 7 · Seltene typ-Werte und Sonstiges. Leere Abschnitte weglassen.
   - Wo eine Ausnahme vorgeschlagen wird, so formulieren, dass das Skript sie erkennt: Kennzeichen (Funkrufname, Nummer, Name mit (vor)/(nach), Alias, Satzanfang) oder Prüfungstitel in die Spalte Element, betroffene Bände in Backticks in die Spalte Dokument.
 
-## Firbrook II (zurzeit ausgeschaltet)
+## Firbrook II
 
-Kopie von Firbrook ohne die Hauptfiguren (Simon, 27.12.2026); eingeschaltet wird sie, wenn Simon die Welt mit Leben füllt.
+Kopie von Firbrook vom 27.12.2026 mit eigenen Hauptfiguren; eingeschaltet am 30.12.2026 (Simon).
 
-- **Lesen:** wie bei Firbrook, mit den Dateien dieser Welt: zuerst `Bände/Ausnahmenregister II.md` ganz; was dort steht, ist nie ein Befund. Alle Notizen heißen „<Name> II.md“, Links „[[<Name> II|<Name>]]“ (Werkzeuge/ii_namen.py); das ist kein Befund. *(offen)* bei Stellen ohne Person, leere Erzählgrundlagen und fehlende Hauptfiguren sind gewollt.
+- **Vorher:** `pip install matplotlib`, sonst melden die Werkzeugtests Fehler, die keine sind.
+- **Namen mit „II“:** Alle Notizen heißen „<Name> II.md“, Links „[[<Name> II|<Name>]]“ (Werkzeuge/ii_namen.py); das ist kein Befund. `nacht.py lauf` prüft selbst eine Wegwerfkopie ohne den Zusatz, der Vault bleibt, wie er ist. Wer beim Gegenprüfen `weltdb.py` braucht, macht es ebenso: Repo nach `/tmp` kopieren, dort `python3 ii_namen.py ent`, abfragen. Im Repo selbst nie `ent` laufen lassen.
+- **Lesen:** wie bei Firbrook, mit den Dateien dieser Welt: zuerst `Bände/Ausnahmenregister II.md` ganz; was dort steht, ist nie ein Befund. *(offen)*, *(Entwurf)*, leere Erzählgrundlagen und alles aus `Offene_Punkte.md` im Projekt (`/mnt/project-files/claude/`, falls erreichbar) sind bekannt und kein Befund, ebenso: Praxis Dr. Côté ohne Öffnungszeit, Ciannait Cormier und Saoirse Lavoie ohne Ort, MacPherson Grundsatz 5.
+- **Herstellerangaben:** In Schritt 2 `hersteller.py offen` mit `--ohne-welt Firbrook --max 3` aufrufen. Was es auch in Firbrook gibt, recherchiert die Prüfung dort, die Referenz ist gemeinsam.
 - **Nichts geändert**, **Viele große Änderungen**, **Festlegungen von Simon** und **Melden** wie bei Firbrook.
 
 ## Klonkriege
