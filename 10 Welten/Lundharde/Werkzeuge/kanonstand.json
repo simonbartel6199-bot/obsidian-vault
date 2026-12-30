@@ -460,7 +460,7 @@
 "adresse": "Silostraße 1",
 "baujahre": "Standort: neben Nord- und Südbecken, Norderhavn",
 "baustil": "Adresse: Silostraße 1",
-"gf_bis": "3192",
+"gf_bis": "3191",
 "gf_von": "3183",
 "hat_adresse": [
 "Silostraße 1"
@@ -478,8 +478,8 @@
 "f": {
 "baujahre": "Baujahr: mit der Bahnstrecke, spätes 19. Jahrhundert",
 "baustil": "Stil: Stahlfachwerk-Drehbrücke",
-"gf_bis": "3206",
-"gf_von": "3193",
+"gf_bis": "3205",
+"gf_von": "3192",
 "liegt_in": [
 "Norderhavn"
 ],
@@ -497,8 +497,8 @@
 "adresse": "Dorfstraße 2",
 "baujahre": "Baujahr: passend zum Dorfteil, 19./20. Jahrhundert",
 "baustil": "Stil: Steinbau wie die übrigen Dorfteil-Häuser",
-"gf_bis": "3217",
-"gf_von": "3207",
+"gf_bis": "3216",
+"gf_von": "3206",
 "hat_adresse": [
 "Dorfstraße 2"
 ],
@@ -638,8 +638,8 @@
 "adresse": "Werftstraße 1",
 "baujahre": "Baujahr: Lagerhalle, frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein-Industriebau",
-"gf_bis": "3231",
-"gf_von": "3218",
+"gf_bis": "3230",
+"gf_von": "3217",
 "hat_adresse": [
 "Werftstraße 1"
 ],
@@ -662,8 +662,8 @@
 "f": {
 "baujahre": "Standort: Sandhörn, Hafenviertel",
 "baustil": "Ensemble, keine Einzeladresse",
-"gf_bis": "3239",
-"gf_von": "3232",
+"gf_bis": "3238",
+"gf_von": "3231",
 "liegt_in": [
 "Sandhörn"
 ],
@@ -683,8 +683,8 @@
 "adresse": "Prinzenstraße 49",
 "baujahre": "Baujahr: Giebelhaus holländischer Prägung, Umbau zum Pflegeheim",
 "baustil": "Standort: Frederikskoog, Innendorf, Prinzenstraße",
-"gf_bis": "3247",
-"gf_von": "3240",
+"gf_bis": "3246",
+"gf_von": "3239",
 "hat_adresse": [
 "Prinzenstraße 49"
 ],
@@ -704,8 +704,8 @@
 "baujahre": "Baujahr: 18. Jahrhundert als Kaufmannshaus",
 "baustil": "Stil: Treppengiebel, holländische Moppen, Sandsteingiebel",
 "dach": "Treppengiebel",
-"gf_bis": "3262",
-"gf_von": "3248",
+"gf_bis": "3261",
+"gf_von": "3247",
 "hat_adresse": [
 "Marktplatz 20"
 ],
@@ -727,8 +727,8 @@
 "baujahre": "Baujahr: 19. Jahrhundert",
 "baustil": "Stil: Treppengiebel, holländische Moppen",
 "dach": "Treppengiebel",
-"gf_bis": "3271",
-"gf_von": "3263",
+"gf_bis": "3270",
+"gf_von": "3262",
 "hat_adresse": [
 "Freiheitsstraße 2"
 ],
@@ -750,8 +750,8 @@
 "baujahre": "Baujahr: frühes 20. Jahrhundert",
 "baustil": "Stil: Treppengiebel, holländische Moppen, Sandsteingiebel",
 "dach": "Treppengiebel",
-"gf_bis": "3288",
-"gf_von": "3272",
+"gf_bis": "3287",
+"gf_von": "3271",
 "hat_adresse": [
 "Freiheitsstraße 6"
 ],
@@ -775,8 +775,8 @@
 "adresse": "Bahnhofsgasse 24",
 "baujahre": "Baujahr: frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein-Villenbau, Außendorf-Charakter",
-"gf_bis": "3297",
-"gf_von": "3289",
+"gf_bis": "3296",
+"gf_von": "3288",
 "hat_adresse": [
 "Bahnhofsgasse 24"
 ],
@@ -797,8 +797,8 @@
 "adresse": "15. Gasse 6",
 "baujahre": "Baujahr: frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein-Villenbau, Außendorf-Charakter",
-"gf_bis": "3312",
-"gf_von": "3298",
+"gf_bis": "3311",
+"gf_von": "3297",
 "hat_adresse": [
 "15. Gasse 6"
 ],
@@ -819,8 +819,8 @@
 "adresse": "Dorfstraße 6",
 "baujahre": "Baujahr: 19. Jahrhundert",
 "baustil": "Stil: Bruchstein mit Sandsteingewänden, Steinplattendach",
-"gf_bis": "3321",
-"gf_von": "3313",
+"gf_bis": "3320",
+"gf_von": "3312",
 "hat_adresse": [
 "Dorfstraße 6"
 ],
@@ -843,8 +843,8 @@
 "f": {
 "adresse": "Zum Campingplatz 1",
 "baujahre": "Adresse: Zum Campingplatz 1",
-"gf_bis": "3331",
-"gf_von": "3322",
+"gf_bis": "3330",
+"gf_von": "3321",
 "hat_adresse": [
 "Zum Campingplatz 1"
 ],
@@ -859,8 +859,8 @@
 "f": {
 "adresse": "Landzungenweg 1, Wohnhaus Landzungenweg 3",
 "baujahre": "Adresse: Landzungenweg 1, Wohnhaus Landzungenweg 3",
-"gf_bis": "3341",
-"gf_von": "3332",
+"gf_bis": "3340",
+"gf_von": "3331",
 "hat_adresse": [
 "Landzungenweg 1, Wohnhaus Landzungenweg 3"
 ],
@@ -873,8 +873,8 @@
 "K-41": {
 "art": "bauwerk",
 "f": {
-"gf_bis": "3347",
-"gf_von": "3342",
+"gf_bis": "3346",
+"gf_von": "3341",
 "liegt_in": [
 "Norderhavn"
 ],
@@ -889,8 +889,8 @@
 "adresse": "Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)",
 "baujahre": "Standort: östlich des Ortsrasters an der Lehne, am Ende der Fährlinie",
 "baustil": "Adresse: Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)",
-"gf_bis": "3358",
-"gf_von": "3348",
+"gf_bis": "3357",
+"gf_von": "3347",
 "hat_adresse": [
 "Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)"
 ],
@@ -908,8 +908,8 @@
 "adresse": "Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)",
 "baujahre": "Standort: an der Lehne, nordöstlich von Frederikskoog",
 "baustil": "Adresse: Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)",
-"gf_bis": "3366",
-"gf_von": "3359",
+"gf_bis": "3365",
+"gf_von": "3358",
 "hat_adresse": [
 "Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)"
 ],
@@ -927,8 +927,8 @@
 "adresse": "Hinterweg 23",
 "baujahre": "Standort: oberer Dorfteil von Sandhörn",
 "baustil": "Adresse: Hinterweg 23",
-"gf_bis": "3374",
-"gf_von": "3367",
+"gf_bis": "3373",
+"gf_von": "3366",
 "hat_adresse": [
 "Hinterweg 23"
 ],
@@ -946,8 +946,8 @@
 "adresse": "2. Gasse 33",
 "baujahre": "Standort: 2. Gasse, Außendorf Langby, an der Bardau",
 "baustil": "Adresse: 2. Gasse 33",
-"gf_bis": "3382",
-"gf_von": "3375",
+"gf_bis": "3381",
+"gf_von": "3374",
 "hat_adresse": [
 "2. Gasse 33"
 ],
@@ -965,8 +965,8 @@
 "adresse": "Westergracht 245",
 "baujahre": "Standort: im historischen Grachtenraster von Frederikskoog",
 "baustil": "Adresse: Westergracht 245",
-"gf_bis": "3390",
-"gf_von": "3383",
+"gf_bis": "3389",
+"gf_von": "3382",
 "hat_adresse": [
 "Westergracht 245"
 ],
@@ -1837,6 +1837,41 @@
 "art": "adresse",
 "f": {},
 "name": "Windengasse 17"
+},
+"LU-A-00182": {
+"art": "adresse",
+"f": {},
+"name": "Lotsenweg 13"
+},
+"LU-A-00183": {
+"art": "adresse",
+"f": {},
+"name": "Zollstraße 2"
+},
+"LU-A-00184": {
+"art": "adresse",
+"f": {},
+"name": "Löschbootkai 1"
+},
+"LU-A-00185": {
+"art": "adresse",
+"f": {},
+"name": "Containerstraße 2"
+},
+"LU-A-00186": {
+"art": "adresse",
+"f": {},
+"name": "Fährstraße 1"
+},
+"LU-A-00187": {
+"art": "adresse",
+"f": {},
+"name": "Terminalstraße 4"
+},
+"LU-A-00188": {
+"art": "adresse",
+"f": {},
+"name": "Lotsenweg 17"
 },
 "LU-F-00001": {
 "art": "fest",
@@ -10031,7 +10066,7 @@
 "ort": [
 "Norderhavn"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Werftleiter"
 },
 "name": "Ralf Baumann"
@@ -10725,12 +10760,12 @@
 "f": {
 "alter": "57",
 "ort": [
-"Häuser der Langen Straße (Langby)"
+"Lotsenweg 13"
 ],
 "ort_art": "Wohnung",
 "rolle": "Hafenmeister",
 "wohnort": [
-"Häuser der Langen Straße (Langby)"
+"Lotsenweg 13"
 ]
 },
 "name": "Helge Brunner"
@@ -10766,7 +10801,7 @@
 "ort": [
 "Norderhavn"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Kantinenwirtin"
 },
 "name": "Tina Franke"
@@ -10790,7 +10825,7 @@
 "ort": [
 "Norderhavn"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Zöllner"
 },
 "name": "Joachim Bach"
@@ -12475,7 +12510,11 @@
 "art": "person",
 "f": {
 "alter": "54",
-"rolle": "Geschäftsführer: Manfred Jessen (54)"
+"ort": [
+"Norderhavn"
+],
+"ort_art": "Organisation",
+"rolle": "Geschäftsführer — leitet die private Reederei"
 },
 "name": "Manfred Jessen"
 },
@@ -13012,10 +13051,10 @@
 "f": {
 "alter": "46",
 "ort": [
-"Reetum"
+"Norderhavn"
 ],
 "ort_art": "Organisation",
-"rolle": "Sitz Norderhavn"
+"rolle": "Bundespolizeioberrätin; Sitz Norderhavn"
 },
 "name": "Cathrin Lorentzen"
 },
@@ -16225,6 +16264,87 @@
 ]
 },
 "name": "Windengasse"
+},
+"LU-S-00135": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Norderhavn"
+]
+},
+"name": "Containerstraße"
+},
+"LU-S-00136": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Norderhavn"
+]
+},
+"name": "Fährstraße"
+},
+"LU-S-00137": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Norderhavn"
+]
+},
+"name": "Heimstraße"
+},
+"LU-S-00138": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Norderhavn"
+]
+},
+"name": "Lotsenweg"
+},
+"LU-S-00139": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Norderhavn"
+]
+},
+"name": "Reetumer Straße"
+},
+"LU-S-00140": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Norderhavn"
+]
+},
+"name": "Silostraße"
+},
+"LU-S-00141": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Norderhavn"
+]
+},
+"name": "Terminalstraße"
+},
+"LU-S-00142": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Norderhavn"
+]
+},
+"name": "Werftstraße"
+},
+"LU-S-00143": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Norderhavn"
+]
+},
+"name": "Zollstraße"
 },
 "LU-T-00001": {
 "art": "termin",
