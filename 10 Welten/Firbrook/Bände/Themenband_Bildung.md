@@ -79,7 +79,7 @@ Die Grundschule Fischerwiek zählt beim Schulzentrum mit (Kapitel 3).
 
 **Klosterbrunn.** Die Schule steht in einem kleinen Stadtwald von rund 1,3 ha aus Bergahorn, Buche und Eberesche, mit einem Klassenzimmer im Freien. Morgens gehen die Kinder durch den Wald zum Unterricht. Im Advent singen sie auf den Stationen des Krankenhauses. Bethany Crowther zeigt jeder dritten Klasse die Hochwassermarke von 1927 an ihrer Hauswand.
 
-**Unterstadt.** Die Schule an der Nualastraße trägt den Namen der Heilerin, die 1349 die Pestkranken pflegte. Clodagh Brunel geht mit jeder dritten und vierten Klasse den Weg der Sieben vom Dónalsplatz zum Burgweg.
+**Unterstadt.** Die Schule liegt an der Nualastraße, die den Namen der Heilerin trägt, die 1349 die Pestkranken pflegte. Clodagh Brunel geht mit jeder dritten und vierten Klasse den Weg der Sieben vom Dónalsplatz zum Burgweg.
 
 **Kirchacker.** Die Schule liegt im Fachwerkviertel. Ilka Vaughan geht mit jeder Klasse einmal zur Hauptwache und einmal zu den Pestgräbern; Hausmeister ist Ilan Cohen, Gerätewart der Freiwilligen Feuerwehr.
 
