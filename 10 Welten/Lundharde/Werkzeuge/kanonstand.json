@@ -5596,7 +5596,7 @@
 "Marktviertel (Reetum)"
 ],
 "ort_art": "Viertel",
-"rolle": "Lehrkraft in Teilzeit"
+"rolle": "Fleisch und Wurst"
 },
 "name": "Gisa Brodersen"
 },
@@ -6279,10 +6279,6 @@
 "art": "person",
 "f": {
 "alter": "46",
-"ort": [
-"Norderhavn (K-41)"
-],
-"ort_art": "Organisation",
 "rolle": "Gehölze, Stauden und Urkorn"
 },
 "name": "Mirko Bödeker"
@@ -11115,7 +11111,7 @@
 "f": {
 "alter": "52",
 "ort": [
-"Sandhörn"
+"Langby"
 ],
 "ort_art": "Organisation",
 "rolle": "Die Leute"
@@ -11127,7 +11123,7 @@
 "f": {
 "alter": "22",
 "ort": [
-"Sandhörn"
+"Langby"
 ],
 "ort_art": "Organisation",
 "rolle": "Sohn Lennart (22) macht die Imkerlehre bei einem Betrieb in Niedersachsen"
@@ -11139,7 +11135,7 @@
 "f": {
 "alter": "57",
 "ort": [
-"Sandhörn"
+"Langby"
 ],
 "ort_art": "Organisation",
 "rolle": "Die Leute"
@@ -11151,7 +11147,7 @@
 "f": {
 "alter": "29",
 "ort": [
-"Sandhörn"
+"Langby"
 ],
 "ort_art": "Organisation",
 "rolle": "Sohn Vincent (29) ist Landwirt und fährt daneben für ein Lohnunternehmen"
@@ -11163,7 +11159,7 @@
 "f": {
 "alter": "48",
 "ort": [
-"Sandhörn"
+"Langby"
 ],
 "ort_art": "Organisation",
 "rolle": "Die Leute"
@@ -11175,7 +11171,7 @@
 "f": {
 "alter": "20",
 "ort": [
-"Sandhörn"
+"Langby"
 ],
 "ort_art": "Organisation",
 "rolle": "Sohn Niklas (20) macht eine Ausbildung zum Landwirt"
@@ -11187,7 +11183,7 @@
 "f": {
 "alter": "17",
 "ort": [
-"Sandhörn"
+"Langby"
 ],
 "ort_art": "Organisation",
 "rolle": "Sohn Niklas (20) macht eine Ausbildung zum Landwirt"
@@ -11247,7 +11243,7 @@
 "f": {
 "alter": "46",
 "ort": [
-"Norderhavn"
+"Reetum"
 ],
 "ort_art": "Organisation",
 "rolle": "Die Leute"
@@ -11259,7 +11255,7 @@
 "f": {
 "alter": "16",
 "ort": [
-"Norderhavn"
+"Reetum"
 ],
 "ort_art": "Organisation",
 "rolle": "Die Töchter Marla (16) und Ela (12) helfen mit"
@@ -15064,18 +15060,6 @@
 "rolle": "Vorsitzender; Waldarbeiter im Ruhestand"
 },
 "name": "Norbert Wehde"
-},
-"LU-P-01036": {
-"art": "person",
-"f": {
-"alter": "53",
-"ort": [
-"Osterlund"
-],
-"ort_art": "Organisation",
-"rolle": "Mitarbeiterin der Apotheke"
-},
-"name": "Ilona Naumann"
 },
 "LU-S-00001": {
 "art": "straße",

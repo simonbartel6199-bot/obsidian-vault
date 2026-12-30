@@ -6,6 +6,23 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `cf6c9b3c` Merge pull request #26 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (12)
+
+- Gisa Brodersen: Ämter Lehrkraft in Teilzeit → Fleisch und Wurst
+- **entfallen:** Ilona Naumann (person)
+- Leute. Focko Eilts: Ort Sandhörn → Langby
+- Leute. Hein Klausen: Ort Sandhörn → Langby
+- Leute. Mirko Bödeker: Ort Norderhavn → Reetum
+- Leute. Ubbo Freerks: Ort Sandhörn → Langby
+- Mirko Bödeker: Ort Norderhavn (K-41) → –; Ort (Art) Organisation → –
+- Sohn Lennart: Ort Sandhörn → Langby
+- Sohn Niklas: Ort Sandhörn → Langby
+- Sohn Vincent: Ort Sandhörn → Langby
+- Tochter Emilia: Ort Sandhörn → Langby
+- Töchter Marla: Ort Norderhavn → Reetum
+
 ## 2026-12-30 · `9efc6613` Merge pull request #25 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (4)

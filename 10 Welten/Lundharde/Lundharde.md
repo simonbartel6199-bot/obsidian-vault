@@ -64,7 +64,7 @@ tags: [welt, lundharde]
 | Natur und Landschaft | 20 |
 | Organisationen | 29 |
 | Orte | 19 |
-| Personen | 1034 |
+| Personen | 1033 |
 | Sagen | 7 |
 | Straßen und Plätze | 141 |
 | Vereine | 41 |
