@@ -19,6 +19,7 @@ Die Kirchen sind in der Stadt mehr als Konfession: Advent, Weihnachten, Martinsf
 - November ab 17 Uhr — Martinsfeuer und Martinsumzug · jährlich im Wechsel Stadtplatz und Burg · Stadt, abgesichert von der Feuerwehr · *fest* · für alle
 - Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört; in den Dörfern ist die Kirche neben Rathaus, Laden und Café einer der wenigen gemeinsamen Räume.
 - Zwei Kitas tragen Gemeinden; die übrigen gehen zu den Festen des Kirchenjahrs, zum Martinsumzug, zum Krippenspiel und zur Burgkrippe (Themenband Kirchen und Glaube).
+- Martinsfeuer und Glühweinstand.
 
 ## Verbunden mit
 - [[Burg (Unterstadt) II|Burg (Unterstadt)]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Orgelreihe II|Orgelreihe]]
@@ -41,3 +42,5 @@ Die Kirchen sind in der Stadt mehr als Konfession: Advent, Weihnachten, Martinsf
 - [[Themenband_Kitas II|Themenband_Kitas]]
   - [[Themenband_Kitas II#6 · Alltag und Jahreslauf|Themenband_Kitas › 6 · Alltag und Jahreslauf]]
   - [[Themenband_Kitas II#7 · Was quer liegt|Themenband_Kitas › 7 · Was quer liegt]]
+- [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel II#XIV · Typischer Alltag|Vollprofil_Simon_Bartel › XIV · Typischer Alltag]]

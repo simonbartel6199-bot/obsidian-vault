@@ -20,6 +20,8 @@ Am Südwestgiebel zum Vorburghof, ca. 6 × 5,6 m unter den zwei Kastanien: Kalks
 - Im Advent — die Burg mit verlängerter Öffnung und ohne Ruhetag; Sonderausstellung, jährlich wechselnd, abwechselnd im Festsaal und in der Führerstube; Kapellenglocken am Abend; Glühweinstand unter den Kastanien im Vorburghof · Burg · Stiftung der Burgherren, Burgschenke · *beweglich* · für alle
 - An den vier Adventswochenenden ab 15 Uhr — Glühweinstand der Feuerwehr · Weihnachtsmarkt · Feuerwehr · *beweglich* · für alle
 - Den Erlös ihres Glühweinstands teilt die Feuerwehr zwischen der Jugendfeuerwehr und ihrer eigenen Kasse; die Landfrauen geben ihren für einen guten Zweck, die Christbaumsammlung bringt der Jugendfeuerwehr Spenden, und der Speicherbrauch verteilt, was gesammelt wird, ohne Namen.
+- Martinsfeuer und Glühweinstand.
+- Wer von der Wehr wann am Glühweinstand Dienst hat: *(wird durch die Story entwickelt)*
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]]
@@ -40,3 +42,5 @@ Am Südwestgiebel zum Vorburghof, ca. 6 × 5,6 m unter den zwei Kastanien: Kalks
   - [[Terminkalender II#Dezember|Terminkalender › Dezember]]
 - [[Themenband_Weihnachten_und_Advent II|Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent II#13 · Wer trägt und bezahlt|Themenband_Weihnachten_und_Advent › 13 · Wer trägt und bezahlt]]
+- [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel II#XIV · Typischer Alltag|Vollprofil_Simon_Bartel › XIV · Typischer Alltag]]

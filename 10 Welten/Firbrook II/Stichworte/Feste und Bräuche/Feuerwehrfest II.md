@@ -19,6 +19,7 @@ Hier wird nach Übungen und Diensten gegrillt, und hier feiert die Wehr ihre eig
 - Das Feuerwehrfest auf dem Marktplatz bringt Schauübungen, Essen und Trinken, eine Hüpfburg, Fahrten mit Drehleiter und Löschfahrzeugen, und die Jugendfeuerwehr zeigt ihr Können.
 - Wochenende im Juli, Samstag und Sonntag ab 11 Uhr — Feuerwehrfest · Marktplatz · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]]
 - Samstag im Juli und der Sonntag danach, ab 11 Uhr — Feuerwehrfest · Marktplatz · Feuerwehr · *formelbasiert* · für alle
+- [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Feuerwehrfest, Jahreshauptübung, Tag der offenen Tür und Jahreshauptversammlung]]
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Feuerwache (Kirchacker) II|Feuerwache (Kirchacker)]] · [[Tag der offenen Tür der Feuerwehr II|Tag der offenen Tür der Feuerwehr]]
@@ -35,3 +36,5 @@ Hier wird nach Übungen und Diensten gegrillt, und hier feiert die Wehr ihre eig
   - [[Persoenliche_Terminkalender II#Jahreslauf|Persoenliche_Terminkalender › Jahreslauf]]
 - [[Terminkalender II|Terminkalender]]
   - [[Terminkalender II#Juli|Terminkalender › Juli]]
+- [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel II#XIV · Typischer Alltag|Vollprofil_Simon_Bartel › XIV · Typischer Alltag]]

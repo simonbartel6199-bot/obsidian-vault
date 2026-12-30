@@ -22,6 +22,7 @@ Zum Tag der offenen Tür und zu Festen wird die Anreise mit der Straßenbahn emp
 - Sonntag im Oktober, 10–17 Uhr — Tag der offenen Tür der Feuerwehr · Hauptwache der Feuerwehr · Feuerwehr · *formelbasiert* · für alle
 - Einmal im Jahr, am Tag der offenen Tür, darf jeder auf den Uhrenturm.
 - Im Oktober 2005, am [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Tag der offenen Tür]], war Simon sechs und der Kleinste in der Schlange, und auf einmal stand er höher als alle anderen.
+- [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Feuerwehrfest, Jahreshauptübung, Tag der offenen Tür und Jahreshauptversammlung]]
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Feuerwehrfest II|Feuerwehrfest]]
@@ -47,3 +48,4 @@ Zum Tag der offenen Tür und zu Festen wird die Anreise mit der Straßenbahn emp
   - [[Viertelband_Kirchacker II#Die Treffpunkte|Viertelband_Kirchacker › Die Treffpunkte]]
 - [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
   - [[Vollprofil_Simon_Bartel II#IV · Beruf|Vollprofil_Simon_Bartel › IV · Beruf]]
+  - [[Vollprofil_Simon_Bartel II#XIV · Typischer Alltag|Vollprofil_Simon_Bartel › XIV · Typischer Alltag]]

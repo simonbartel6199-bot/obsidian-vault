@@ -291,13 +291,18 @@ Antrieb, Maße und Massen der beiden Autos führt das [[Fuhrparkdokument_Privatf
 - Dienstag, ab 19:30 Uhr: [[Organisationsband_Feuerwehr II#14 · Übungskalender|Übungsabend]] an der Hauptwache
 - zweiter Mittwoch im Monat, ab 19:30 Uhr: gemeinsame Übung beider Wachen
 - Sonntag, 10:30 Uhr: Gottesdienst in der weißen Kirche, am letzten Sonntag im Monat danach der lange Tisch
-- drei Rennwochenenden im Jahr mit Firglen Racing, nach dem [[Rennkalender II|Rennkalender]]
+- drei Rennwochenenden im Jahr mit Firglen Racing, nach dem [[Rennkalender II|Rennkalender]]; den Freitag davor nimmt er sich frei
+- [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Feuerwehrfest, Jahreshauptübung, Tag der offenen Tür und Jahreshauptversammlung]]
+- Heiligabend, 16 Uhr: Christvesper in der weißen Kirche, mit seinen Eltern
+- Silvester, 18 Uhr, bis Neujahr, 6 Uhr: Bereitschaft an der Hauptwache
 
 Alles andere kann sein und muss nicht. Die Daten führt der [[Persoenliche_Terminkalender II#1 · Simon Bartel|persönliche Terminkalender]].
 
 **Arbeitstag.** Morgens geht es mit Gojira auf die Kehrrunde, danach gehört der Tag ihm. Der Hund will hinaus, und was dann kommt, entscheidet sich unterwegs: Schlagzeug, Simulator, Grill, Besuch oder das Sofa. Den Stapel auf dem Tisch abzuarbeiten, wäre auch eine Möglichkeit.
 
 **Nach dem Übungsabend.** Im [[Viertelband_Kirchacker II#Am Eannaplatz|Wirtshaus am Eannaplatz]] ist dann der große Tisch für die Feuerwehr frei. Simon sitzt fast immer mit dabei, trinkt Spezi und bleibt länger, als er vorhatte.
+
+**Martinsfeuer und Glühweinstand.** Beides ist für ihn freiwillig, und meistens ist er trotzdem dabei. Wer von der Wehr wann am Glühweinstand Dienst hat: *(wird durch die Story entwickelt)*
 
 **Freies Wochenende.** Einen Plan gibt es nicht. Vielleicht landet er im Stadion, vielleicht bei seinen Eltern am Küchentisch, vielleicht kommt er mit Gojira erst im Dunkeln nach Hause. Es kann auch sein, dass gar nichts passiert, und das sind nicht die schlechtesten.
 

@@ -31,7 +31,7 @@ dokumentart: register
 
 **Montag bis Donnerstag, 6 bis 15 Uhr, außer vom 24. bis 26.12. — Arbeit** · Aubry-Ring 341 und Kehrbezirk Kirchacker · Heathcote Schornsteinfeger · *formelbasiert* · [[Vollprofil_Simon_Bartel II#IV · Beruf|Vollprofil Simon, Kap. IV]]
 
-**Freitag, 6 bis 11:30 Uhr, außer vom 24. bis 26.12. — Arbeit am Freitag** · Aubry-Ring 341 und Kehrbezirk Kirchacker · Heathcote Schornsteinfeger · *formelbasiert* · [[Vollprofil_Simon_Bartel II#IV · Beruf|Vollprofil Simon, Kap. IV]]
+**Freitag, 6 bis 11:30 Uhr, außer am Freitag vor den Rennwochenenden der Tourenwagen und vom 24. bis 26.12. — Arbeit am Freitag** · Aubry-Ring 341 und Kehrbezirk Kirchacker · Heathcote Schornsteinfeger · *formelbasiert* · [[Vollprofil_Simon_Bartel II#IV · Beruf|Vollprofil Simon, Kap. IV]]
 
 **Dienstag ab 19:30 Uhr — Übungsabend** · Hauptwache · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]]
 
@@ -43,9 +43,11 @@ dokumentart: register
 
 ### Jahreslauf
 
+**Freitag vor den Rennwochenenden der Tourenwagen, 10 bis 11 Uhr — Training mit der Startnummer 11, danach ab 14 Uhr die Technische Abnahme** · Glenhaven Ring · Automobilclub Salzpass, Firglen Racing · *fest* (je Sommer gesetzt) · mit Cariad Leone; dafür nimmt er sich den Tag frei · [[Rennkalender II#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
+
 **Samstag und Sonntag der Rennwochenenden der Tourenwagen — Renningenieur der Startnummer 11** · Glenhaven Ring · Automobilclub Salzpass, Firglen Racing · *fest* (je Sommer gesetzt) · mit Cariad Leone · [[Rennkalender II#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
 
-Freitag Training 10 bis 11 Uhr, Technische Abnahme ab 14 Uhr. Samstag Freies Training 8:30 Uhr, Qualifying 9:30 Uhr, Rennen 1 um 13 Uhr. Sonntag Rennen 2 um 11 Uhr.
+Samstag Freies Training 8:30 Uhr, Qualifying 9:30 Uhr, Rennen 1 um 13 Uhr. Sonntag Rennen 2 um 11 Uhr.
 
 | Lauf | Sommer 2027 | Sommer 2028 |
 |---|---|---|
@@ -55,15 +57,19 @@ Freitag Training 10 bis 11 Uhr, Technische Abnahme ab 14 Uhr. Samstag Freies Tra
 
 Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[Rennkalender II#Kapitel 3 · Sommer 2028|Kap. 3]].
 
-**2. Wochenende im Juli, Samstag und Sonntag ab 11 Uhr — Feuerwehrfest** · Marktplatz · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]] *(Entwurf)*
+**Eine Woche im Mai — die Woche am Meer** · an der Küste · *lose*, jedes Jahr neu gelegt · mit Gojira; bei der Feuerwehr abgemeldet · [[Vollprofil_Simon_Bartel II#XIV · Typischer Alltag|Vollprofil Simon, Kap. XIV]]
 
-**4. Samstag im September, 14 Uhr — Jahreshauptübung** · wechselndes Objekt · Freiwillige Feuerwehr · *formelbasiert*, 2027 wegen des Saisonfinales am 2. Oktober · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]] *(Entwurf)*
+**2. Wochenende im Juli, Samstag und Sonntag ab 11 Uhr — Feuerwehrfest** · Marktplatz · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]]
 
-**1. Sonntag im Oktober, 10 bis 17 Uhr — Tag der offenen Tür** · Hauptwache · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]] *(Entwurf)*
+**4. Samstag im September, 14 Uhr — Jahreshauptübung** · wechselndes Objekt · Freiwillige Feuerwehr · *formelbasiert*, 2027 wegen des Saisonfinales am 2. Oktober · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]]
 
-**4. Freitag im November, 19 Uhr — Jahreshauptversammlung** · Hauptwache · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]] *(Entwurf)*
+**1. Sonntag im Oktober, 10 bis 17 Uhr — Tag der offenen Tür** · Hauptwache · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]]
 
-**24. Dezember, 16 Uhr — Christvesper** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *fest* · mit Vanessa und Frédéric Bartel · [[Terminkalender II#Heiligabend und Weihnachten|Terminkalender, Kap. 2]] *(Entwurf)*
+**4. Freitag im November, 19 Uhr — Jahreshauptversammlung** · Hauptwache · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]]
+
+**24. Dezember, 16 Uhr — Christvesper** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *fest* · mit Vanessa und Frédéric Bartel · [[Terminkalender II#Heiligabend und Weihnachten|Terminkalender, Kap. 2]]
+
+**31. Dezember, 18 bis 6 Uhr — Silvesterbereitschaft** · Hauptwache · Freiwillige Feuerwehr · *fest* · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]]
 
 ---
 
@@ -76,6 +82,10 @@ Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und
 **Samstag, 7 bis 15:30 Uhr — Thekendienst am Samstag** · Hauptplatz, Café am Platz · Café am Platz · *formelbasiert* · mit Melitta Mann · [[Vollprofil_Josefine_Moulin II#IV · Beruf|Vollprofil Josefine, Kap. IV]]
 
 **Sonntag, 7 bis 10 Uhr — Thekendienst am Sonntag** · Hauptplatz, Café am Platz · Café am Platz · *formelbasiert* · mit Melitta Mann · [[Vollprofil_Josefine_Moulin II#IV · Beruf|Vollprofil Josefine, Kap. IV]]
+
+### Jahreslauf
+
+**Eine Woche im Mai — Camping mit Joëlle** · auf Plätzen, die Joëlle von früher kennt · *lose*, jedes Jahr neu gelegt · mit Joëlle Moulin · [[Vollprofil_Josefine_Moulin II#XIV · Typischer Alltag|Vollprofil Josefine, Kap. XIV]]
 
 ---
 

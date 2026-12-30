@@ -124,7 +124,7 @@ def _spanne(regel, d):
     return von, von + dt.timedelta(hours=2), offen
 
 
-EIGEN = re.compile(r"(?i)Rennen|Training|Qualifying|geöffnet|Betriebsferien|Spielzeit")   # eigene Rennen, eigener Betrieb, eigene Spiele bleiben Pflicht
+EIGEN = re.compile(r"(?i)Rennen|Training|Qualifying|geöffnet|Betriebsferien|Spielzeit|Renningenieur|Medical Car|WEC|Silvesterbereitschaft|letzte Tour")   # eigene Rennen und Dienste, eigener Betrieb, eigene Spiele bleiben Pflicht
 
 
 def _jahreslauf():
