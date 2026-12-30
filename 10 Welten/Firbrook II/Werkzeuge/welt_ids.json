@@ -201,6 +201,7 @@
 "F2-A|matugenaplatz 5": "F2-A-00076",
 "F2-A|matugenaplatz 8": "F2-A-00078",
 "F2-A|metzgergasse 17": "F2-A-00036",
+"F2-A|mohnweg 18": "F2-A-00245",
 "F2-A|möhrenstraße 144": "F2-A-00121",
 "F2-A|mönchsufer 14": "F2-A-00198",
 "F2-A|mönchsufer 54": "F2-A-00001",
@@ -3130,7 +3131,7 @@
 },
 "stand": "2026-12-30",
 "zaehler": {
-"F2-A": 244,
+"F2-A": 245,
 "F2-AC": 40,
 "F2-B": 53,
 "F2-BT": 122,
