@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-30 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**41 Entwürfe, 79 offene Punkte in 16 Dateien.**
+**29 Entwürfe, 79 offene Punkte in 16 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -56,29 +56,6 @@ dokumentart: arbeit
 | VII · Eigenheiten | 299 | offen | *(offen)* |
 | Theodore Blackie | 305 | Entwurf | *(Entwurf)* |
 | III · Wesen | 332 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
-
-## Erzählgrundlagen/Privates_Netz_Firbrook.md (18)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 1 · Kerngruppe | 20 | Entwurf | / [[Vollprofil_Simon_Bartel\/Simon Bartel]] (27) / das Bindeglied: hat als Einziger zu allen fünf eine Verbindung *(Entwurf)* / Schornsteinfeger in Kirchacker,  |
-| 1 · Kerngruppe | 21 | Entwurf | / [[Vollprofil_Josefine_Moulin\/Josefine Moulin]] (25) / die Vertraute: merkt, was Simon überspielt, und macht einen Witz daraus *(Entwurf)* / Rösterin im Café  |
-| 1 · Kerngruppe | 22 | Entwurf | / [[Vollprofil_Seraphina_Hudson\/Seraphina Hudson]] (30) / die Beobachterin: weiß mehr, als sie sagt *(Entwurf)* / Notärztin am Klinikum, dazu im Medical Car am |
-| 1 · Kerngruppe | 23 | Entwurf | / [[Vollprofil_Levi_Keogh\/Levi Keogh]] (26) / der Ernsthafte: nimmt jeden beim Wort *(Entwurf)* / Müllwerker, mittags am Friedhof; gibt jedem Zeit und verdreht |
-| 1 · Kerngruppe | 24 | Entwurf | / [[Vollprofil_Fiora_Lozano\/Fiora Lozano]] (25) / die Herausforderin: verteilt Strafen und wartet auf den Einspruch *(Entwurf)* / Rennfahrerin in der Corvette  |
-| 1 · Kerngruppe | 25 | Entwurf | / [[Vollprofil_Élianne_Beauchamp\/Élianne Beauchamp]] (25) / die Offene: kennt im Lager 9 fast jeden, nur diese beiden nicht *(Entwurf)* / Goldschmiedin in der  |
-| 3 · Was die Gruppe zusammenhält *(Entwurf)* | 34 | Entwurf | ## 3 · Was die Gruppe zusammenhält *(Entwurf)* |
-| 4 · Die Paare *(Entwurf)* | 48 | Entwurf | ## 4 · Die Paare *(Entwurf)* |
-| Simon ↔ Josefine | 63 | offen | **Wo es reibt.** Beide deuten lieber an, als etwas auszusprechen. Verschweigt Simon, dass ein Einsatz schlimm war, erfährt Josefine es von [[Buch_der_Menschen_F |
-| Vorhanden | 84 | offen | - **Simon ↔ Fiora** — Bekannte vom Ring, seit Fiora an einem Testtag im Herbst in der Box von Firglen Racing stand und die Daten mitlas. Seitdem streiten sie üb |
-| Noch fremd | 96 | offen | - Josefine und Élianne, Seraphina und Élianne, Fiora und Élianne: *(offen)* |
-| 5 · Konstellationen *(Entwurf)* | 98 | Entwurf | ## 5 · Konstellationen *(Entwurf)* |
-| 6 · Spitznamen und Anreden *(Entwurf)* | 116 | Entwurf | ## 6 · Spitznamen und Anreden *(Entwurf)* |
-| 6 · Spitznamen und Anreden *(Entwurf)* | 120 | offen | / Simon Bartel / „die Zwillinge“, zusammen mit Levi / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
-| 6 · Spitznamen und Anreden *(Entwurf)* | 121 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
-| 6 · Spitznamen und Anreden *(Entwurf)* | 123 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
-| 9 · Wo und wie man sich austauscht | 190 | Entwurf | **Simon und Levi** machen ihre Abende im Anbau kurzfristig aus: Einer schreibt, der andere kommt. Simon antwortet sofort, meistens mit einem Sticker. Levi schic |
-| 9 · Wo und wie man sich austauscht | 192 | Entwurf | **Seraphina und Fiora** reden nur, wenn sie sich in der Säumerstube treffen, **Simon und Seraphina** in der Gemeinde und am Ring, **Simon und Fiora** über die B |
 
 ## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (14)
 
@@ -138,6 +115,17 @@ dokumentart: arbeit
 | I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
 | III · Wesen | 48 | offen | *(offen)* |
 | V · Herkunft und Familie | 56 | offen | *(offen)* |
+
+## Erzählgrundlagen/Privates_Netz_Firbrook.md (6)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Simon ↔ Josefine | 63 | offen | **Wo es reibt.** Beide deuten lieber an, als etwas auszusprechen. Verschweigt Simon, dass ein Einsatz schlimm war, erfährt Josefine es von [[Buch_der_Menschen_F |
+| Vorhanden | 84 | offen | - **Simon ↔ Fiora** — Bekannte vom Ring, seit Fiora an einem Testtag im Herbst in der Box von Firglen Racing stand und die Daten mitlas. Seitdem streiten sie üb |
+| Noch fremd | 96 | offen | - Josefine und Élianne, Seraphina und Élianne, Fiora und Élianne: *(offen)* |
+| 6 · Spitznamen und Anreden | 120 | offen | / Simon Bartel / „die Zwillinge“, zusammen mit Levi / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
+| 6 · Spitznamen und Anreden | 121 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
+| 6 · Spitznamen und Anreden | 123 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
 
 ## Bände/Kurzprofile_Umfeld_Levi_Keogh.md (5)
 
