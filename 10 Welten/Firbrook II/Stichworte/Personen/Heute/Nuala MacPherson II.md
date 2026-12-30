@@ -11,6 +11,7 @@ rolle: "Altbäuerin"
 ort: ["[[MacPherson-Hof II|MacPherson-Hof]]"]
 ort_art: "Wohnung"
 wohnort: ["[[MacPherson-Hof II|MacPherson-Hof]]"]
+kinder: ["[[Alison MacPherson II|Alison MacPherson]]"]
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -22,10 +23,10 @@ tags: [firbrook, stichwort, person, entwurf]
 84 Jahre · Altbäuerin · MacPherson-Hof
 
 ## Stichworte
-- Alisons Mutter; spinnt die Wolle der Schafe und ist in der Käserei immer noch die Schnellste
+- Mutter von Alison MacPherson; spinnt die Wolle der Schafe und ist in der Käserei immer noch die Schnellste
 
 ## Verbunden mit
-- [[MacPherson-Hof II|MacPherson-Hof]] · [[Peadar MacPherson II|Peadar MacPherson]]
+- [[MacPherson-Hof II|MacPherson-Hof]] · [[Peadar MacPherson II|Peadar MacPherson]] · [[Alison MacPherson II|Alison MacPherson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Einzelhöfe|Buch_der_Menschen_Firbrook › Einzelhöfe]]

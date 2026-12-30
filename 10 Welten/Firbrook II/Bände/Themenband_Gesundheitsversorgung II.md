@@ -134,7 +134,7 @@ dokumentart: kanon
 
 **Wer dort arbeitet.**
 
-**Dr. Valérie Côté (48), Hausärztin** — die erste Praxis links im Versorgungszentrum, ihre eigene; die Räume mietet sie vom Versorgungszentrum; macht donnerstags die Visite im Haus am Eannaplatz, hat vormittags Sprechstunde und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 7).
+**Dr. Valérie Côté (48), Hausärztin** — die erste Praxis links im Versorgungszentrum, ihre eigene; die Räume mietet sie vom Versorgungszentrum; hat werktags von 8 bis 12 Uhr Sprechstunde, macht donnerstags danach die Visite im Haus am Eannaplatz und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 7).
 
 Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspielzeug; Dr. Meera Nair (35), Zahnärztin im Obergeschoss; Armin Gips (53), Unfallchirurg, der richtet, was beim Schlittenfahren bricht; Kayleigh O'Brien (29) am Empfang; Isabelle Bertrand (50) in der Apotheke im Erdgeschoss, die die Praxen, das Pflegeheim und die halbe Stadt versorgt (Buch der Menschen, Kirchacker).
 

@@ -861,9 +861,9 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, und Levi Keogh aus der Alt
 
 **Dónal MacPherson (60), Landwirt** — geboren als Dónal Ouellet, Sohn von Hamish Ouellet; hat in den Hof eingeheiratet und Alisons Namen angenommen; führt den Hof mit ihr. Wenn eine Maschine streikt, holt man meistens ihn.
 
-**Peadar MacPherson (86), Altbauer** — Alisons Vater; lebt mit Nuala in Wohnhaus 2 auf der Hofstelle, steht fast jeden Tag am Weidezaun und weiß zu jedem Tier, von welcher Kuh es abstammt.
+**Peadar MacPherson (86), Altbauer** — Vater von Alison MacPherson; lebt mit Nuala in Wohnhaus 2 auf der Hofstelle, steht fast jeden Tag am Weidezaun und weiß zu jedem Tier, von welcher Kuh es abstammt.
 
-**Nuala MacPherson (84), Altbäuerin** — Alisons Mutter; spinnt die Wolle der Schafe und ist in der Käserei immer noch die Schnellste.
+**Nuala MacPherson (84), Altbäuerin** — Mutter von Alison MacPherson; spinnt die Wolle der Schafe und ist in der Käserei immer noch die Schnellste.
 
 **Cilian MacPherson (26), Landwirt** — Sohn von Alison und Dónal MacPherson, arbeitet auf dem Hof der Eltern und wohnt im Wohnhaus auf der Hofstelle. Mittwochs und samstags mit dem Hof auf dem Wochenmarkt am Hauptplatz; spielt Bass in einer Blues- und Countryband und ist mit Éléonore Lecomte aus dem Hofladen zusammen.
 
@@ -871,9 +871,9 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, und Levi Keogh aus der Alt
 
 **Éléonore Lecomte (26), Hofladen des MacPherson-Hofs** — Cilians Freundin; wohnt bei ihren Eltern in Candlewick.
 
-**Ciannait Cormier (29), Brauerin** — spielt Schlagzeug in Cilian MacPhersons Band; mit ihm eng befreundet.
+**Ciannait Cormier (29), Brauerin in der Klosterbrauerei in Klosterbrunn** — übernimmt die Kessel, wenn Bruder Dominic Führungen hat; spielt Schlagzeug in Cilian MacPhersons Band; mit ihm eng befreundet.
 
-**Saoirse Lavoie (25), Gesellin bei Wade Coombs** — hat mit Cilian MacPherson in der Landmaschinenwerkstatt in Glenhaven gelernt; die beiden helfen sich bei jeder Maschine.
+**Saoirse Lavoie (25), Gesellin bei Wade Coombs in Glenhaven** — hat mit Cilian MacPherson in der Landmaschinenwerkstatt in Glenhaven gelernt; die beiden helfen sich bei jeder Maschine.
 
 **Allan Munro (64), Bauer und Müller** — führt den Munro-Hof mit Margaux; baut Roggen, Hafer, Dinkel und Braugerste an, mahlt in der Steinmühle das Mehl für die Bäckereien der Stadt und steht mit Mehl, Haferflocken und Brot auf dem Wochenmarkt.
 
@@ -1419,7 +1419,7 @@ Kearney läutet, Pfarrerin Reinhardt predigt, und nach dem Gottesdienst gehen al
 
 **Isabelle Bertrand (50), Apotheke im Versorgungszentrum** — versorgt die Praxen, das Pflegeheim und die halbe Stadt. Kennt die Rezepte ihrer Stammkunden besser als die Ärzte und ruft an, wenn etwas nicht zusammenpasst.
 
-**Dr. Valérie Côté (48), Hausärztin** — die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Pflegeheim. Hat vormittags ihre Praxis im Versorgungszentrum offen und fährt an jedem Werktag nachmittags mit ihrer eigenen Rollenden Praxis in eines der Dörfer. Hat die meisten Älteren von Kirchacker schon lange als Patienten und redet mit ihnen mehr über ihre Enkel als über ihre Werte.
+**Dr. Valérie Côté (48), Hausärztin** — die erste Praxis links im Versorgungszentrum. Hat ihre Praxis werktags von 8 bis 12 Uhr offen, macht donnerstags danach die Visite im Pflegeheim und fährt an jedem Werktag nachmittags mit ihrer eigenen Rollenden Praxis in eines der Dörfer. Hat die meisten Älteren von Kirchacker schon lange als Patienten und redet mit ihnen mehr über ihre Enkel als über ihre Werte.
 
 **Dr. Marcus Ehrhardt (44), Kinderarzt** — hat ein Wartezimmer voller Holzspielzeug, das die Zimmerleute aus den Ställen gebaut haben. Im Winter kommen die Kinder mit Schnupfen, im Sommer mit Knien von der Festwiese.
 

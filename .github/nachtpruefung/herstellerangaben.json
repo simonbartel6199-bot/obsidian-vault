@@ -215,83 +215,83 @@
    "werte": {
     "leistung_kw": {
      "wert": 63,
-     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308",
      "abgerufen": "2026-12-30",
-     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Mößmer und Kremer; Farmer 308 (Typ T 308.210, 21/21-Getriebe), Baujahre 1993–2001, nicht die ältere Ausführung 308 LSA"
     },
     "leistung_ps": {
      "wert": 86,
-     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308",
      "abgerufen": "2026-12-30",
-     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Mößmer und Kremer; Farmer 308 (Typ T 308.210, 21/21-Getriebe), Baujahre 1993–2001, nicht die ältere Ausführung 308 LSA"
     },
     "drehmoment_nm": {
-     "wert": 337,
-     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "wert": 353,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308",
      "abgerufen": "2026-12-30",
-     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998 (ab 1991: 337 Nm bei 1.550/min)"
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Mößmer und Kremer; Farmer 308 (Typ T 308.210, 21/21-Getriebe), Baujahre 1993–2001, nicht die ältere Ausführung 308 LSA"
     },
     "hubraum_l": {
-     "wert": 4.154,
-     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "wert": 4.156,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308",
      "abgerufen": "2026-12-30",
-     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Mößmer und Kremer; Farmer 308 (Typ T 308.210, 21/21-Getriebe), Baujahre 1993–2001, nicht die ältere Ausführung 308 LSA"
     },
     "zylinder": {
      "wert": 4,
-     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308",
      "abgerufen": "2026-12-30",
-     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Mößmer und Kremer; Farmer 308 (Typ T 308.210, 21/21-Getriebe), Baujahre 1993–2001, nicht die ältere Ausführung 308 LSA"
     },
     "antrieb": {
      "wert": [
       "allrad"
      ],
-     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308",
      "abgerufen": "2026-12-30",
-     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Mößmer und Kremer; Farmer 308 (Typ T 308.210, 21/21-Getriebe), Baujahre 1993–2001, nicht die ältere Ausführung 308 LSA"
     },
     "tank_l": {
-     "wert": 108,
-     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "wert": 107,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308",
      "abgerufen": "2026-12-30",
-     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Mößmer und Kremer; Farmer 308 (Typ T 308.210, 21/21-Getriebe), Baujahre 1993–2001, nicht die ältere Ausführung 308 LSA"
     },
     "laenge_mm": {
-     "wert": 4000,
-     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "wert": 4040,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308",
      "abgerufen": "2026-12-30",
-     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Mößmer und Kremer; Farmer 308 (Typ T 308.210, 21/21-Getriebe), Baujahre 1993–2001, nicht die ältere Ausführung 308 LSA"
     },
     "breite_mm": {
-     "wert": 2125,
-     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "wert": 2140,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308",
      "abgerufen": "2026-12-30",
-     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Mößmer und Kremer; Farmer 308 (Typ T 308.210, 21/21-Getriebe), Baujahre 1993–2001, nicht die ältere Ausführung 308 LSA"
     },
     "hoehe_mm": {
-     "wert": 2650,
-     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "wert": 2670,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308",
      "abgerufen": "2026-12-30",
-     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998; mit Niedrigkabine 2.580 mm"
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Mößmer und Kremer; Farmer 308 (Typ T 308.210, 21/21-Getriebe), Baujahre 1993–2001, nicht die ältere Ausführung 308 LSA"
     },
     "radstand_mm": {
      "wert": 2280,
-     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308",
      "abgerufen": "2026-12-30",
-     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Mößmer und Kremer; Farmer 308 (Typ T 308.210, 21/21-Getriebe), Baujahre 1993–2001, nicht die ältere Ausführung 308 LSA"
     },
     "bodenfreiheit_mm": {
-     "wert": 430,
-     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "wert": 490,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308",
      "abgerufen": "2026-12-30",
-     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Mößmer und Kremer; Farmer 308 (Typ T 308.210, 21/21-Getriebe), Baujahre 1993–2001, nicht die ältere Ausführung 308 LSA"
     },
     "leergewicht_kg": {
-     "wert": 4110,
-     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308_LSA",
+     "wert": 4180,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Fendt_Farmer_308",
      "abgerufen": "2026-12-30",
-     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Fendt-Datenblättern und Typenbüchern; Allradausführung LSA, Baujahre 1993–1998"
+     "hinweis": "Hersteller veröffentlicht keine Daten mehr; Traktorenlexikon (Wikibooks), nach eigener Angabe aus Mößmer und Kremer; Farmer 308 (Typ T 308.210, 21/21-Getriebe), Baujahre 1993–2001, nicht die ältere Ausführung 308 LSA"
     }
    }
   },

@@ -11,6 +11,7 @@ rolle: "Altbauer"
 ort: ["[[MacPherson-Hof II|MacPherson-Hof]]"]
 ort_art: "Wohnung"
 wohnort: ["[[MacPherson-Hof II|MacPherson-Hof]]"]
+kinder: ["[[Alison MacPherson II|Alison MacPherson]]"]
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -22,10 +23,10 @@ tags: [firbrook, stichwort, person, entwurf]
 86 Jahre · Altbauer · MacPherson-Hof
 
 ## Stichworte
-- Alisons Vater; lebt mit Nuala in Wohnhaus 2 auf der Hofstelle, steht fast jeden Tag am Weidezaun und weiß zu jedem Tier, von welcher Kuh es abstammt
+- Vater von Alison MacPherson; lebt mit Nuala in Wohnhaus 2 auf der Hofstelle, steht fast jeden Tag am Weidezaun und weiß zu jedem Tier, von welcher Kuh es abstammt
 
 ## Verbunden mit
-- [[MacPherson-Hof II|MacPherson-Hof]] · [[Nuala MacPherson II|Nuala MacPherson]] · [[Nuala II|Nuala]]
+- [[MacPherson-Hof II|MacPherson-Hof]] · [[Nuala MacPherson II|Nuala MacPherson]] · [[Alison MacPherson II|Alison MacPherson]] · [[Nuala II|Nuala]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Einzelhöfe|Buch_der_Menschen_Firbrook › Einzelhöfe]]

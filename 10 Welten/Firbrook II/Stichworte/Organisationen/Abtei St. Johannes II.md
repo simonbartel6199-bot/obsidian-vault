@@ -27,7 +27,8 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
 ## Verbunden mit
 - [[Kloster (Klosterbrunn) II|Kloster (Klosterbrunn)]] · [[Klosterbrunn II|Klosterbrunn]] · [[Isla-Hochschule II|Isla-Hochschule]] · [[Orden des heiligen Johannes II|Orden des heiligen Johannes]] · [[Abt Ciarán II|Abt Ciarán]] · [[Abt Ilbert II|Abt Ilbert]] · [[Abt Étienne II|Abt Étienne]] · [[Mühlkanal II|Mühlkanal]] · [[Heilige Nacht II|Heilige Nacht]]
 
-## Personen (8)
+## Personen (9)
+- [[Ciannait Cormier II|Ciannait Cormier]] (29) · Brauerin in der Klosterbrauerei in Klosterbrunn
 - [[Fintan Desrosiers II|Fintan Desrosiers]] (58) · Hirte auf der Klosteralm
 - [[Bruder Dominic II|Bruder Dominic]] (48) · Braumeister
 - [[Bruder Gregory II|Bruder Gregory]] (62) · Klosterladen

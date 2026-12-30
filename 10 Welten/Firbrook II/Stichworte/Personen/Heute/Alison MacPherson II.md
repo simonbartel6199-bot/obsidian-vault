@@ -11,6 +11,7 @@ rolle: "Käse und Weidefleisch; Bäuerin; Wochenmarkt"
 ort: ["[[MacPherson-Hof II|MacPherson-Hof]]"]
 ort_art: "Wohnung"
 wohnort: ["[[MacPherson-Hof II|MacPherson-Hof]]"]
+eltern: ["[[Peadar MacPherson II|Peadar MacPherson]]", "[[Nuala MacPherson II|Nuala MacPherson]]"]
 kinder: ["[[Rhiannon MacPherson II|Rhiannon MacPherson]]", "[[Cilian MacPherson II|Cilian MacPherson]]"]
 partner: ["[[Dónal MacPherson II|Dónal MacPherson]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Neustadt"]

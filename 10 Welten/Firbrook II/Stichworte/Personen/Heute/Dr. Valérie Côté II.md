@@ -23,10 +23,10 @@ tags: [firbrook, stichwort, person, entwurf]
 48 Jahre · Hausärztin · Versorgungszentrum und Pflegeheim · Kirchacker
 
 ## Stichworte
-- die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Pflegeheim
-- Hat vormittags ihre Praxis im Versorgungszentrum offen und fährt an jedem Werktag nachmittags mit ihrer eigenen Rollenden Praxis in eines der Dörfer
+- die erste Praxis links im Versorgungszentrum
+- Hat ihre Praxis werktags von 8 bis 12 Uhr offen, macht donnerstags danach die Visite im Pflegeheim und fährt an jedem Werktag nachmittags mit ihrer eigenen Rollenden Praxis in eines der Dörfer
 - Hat die meisten Älteren von Kirchacker schon lange als Patienten und redet mit ihnen mehr über ihre Enkel als über ihre Werte
-- die erste Praxis links im Versorgungszentrum, ihre eigene; die Räume mietet sie vom Versorgungszentrum; macht donnerstags die Visite im Haus am Eannaplatz, hat vormittags Sprechstunde und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 7)
+- die erste Praxis links im Versorgungszentrum, ihre eigene; die Räume mietet sie vom Versorgungszentrum; hat werktags von 8 bis 12 Uhr Sprechstunde, macht donnerstags danach die Visite im Haus am Eannaplatz und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 7)
 
 ## Verbunden mit
 - [[Kirchacker II|Kirchacker]] · [[Catalina Madden II|Catalina Madden]] · [[Isabelle Bertrand II|Isabelle Bertrand]] · [[Josephine Laurent II|Josephine Laurent]] · [[Kayleigh O'Brien II|Kayleigh O'Brien]] · [[Eannaplatz II|Eannaplatz]]

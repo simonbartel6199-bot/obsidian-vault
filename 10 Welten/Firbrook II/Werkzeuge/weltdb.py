@@ -1897,7 +1897,7 @@ NACHTRAG = [
     ("MVZ", "bauwerk", "Medizinisches Versorgungszentrum", ["Versorgungszentrum", "MVZ"], "Kirchacker", "Aubry-Ring",
      "Viertelband_Kirchacker"),
     ("Praxis Côté", "betrieb", "Praxis Dr. Côté", ["Hausarztpraxis Dr. Valérie Côté", "Praxis von Dr. Côté"],
-     "Medizinisches Versorgungszentrum", None, "Kurzprofile_Praxis_Dr_Cote"),
+     "Medizinisches Versorgungszentrum", None, "Themenband_Gesundheitsversorgung"),
 ]
 
 
