@@ -865,3 +865,78 @@ Die Stellplätze zählen vom Eingang aus, erst die Dauerstandplätze (1–45), d
 | Campingplatz am See | Landzungenweg, vor der Schranke | Bus zum Campingplatz am See | – |
 
 **Frederikskoog, Bus zum Campingplatz am See:** Bahnhof – Markt – Fähranleger – Kleiner Hafen – Campingplatz am See
+
+## Höfe
+
+Der Hofname ist die Adresse. Das Wohnhaus trägt die 1, weitere Nummern haben nur Gebäude, in denen jemand wohnt oder übernachtet. Lage und Zufahrt je Hof auf dem Blatt `Gesamtkarte_Hof_<Name>.svg`.
+
+### Straßen der Höfe
+
+| Straße | Art | Länge | Nummern | Häuser |
+|---|---|---|---|---|
+| Seekante | Hof 1, Hofzufahrt | 228 m | 1–2 | 2 |
+| Tannenkoppel | Hof 2, Hofzufahrt | 261 m | 1–1 | 1 |
+| Grenzkamp | Hof 3, Hofzufahrt | 423 m | 1–1 | 1 |
+| Aumarsch | Hof 4, Hofzufahrt | 262 m | 1–1 | 1 |
+| Bargenhof | Hof 5, Hofzufahrt | 363 m | 1–2 | 2 |
+| Bekhof | Hof 6, Hofzufahrt | 245 m | 1–1 | 1 |
+| Sünnenhang | Hof 7, Hofzufahrt | 384 m | 1–1 | 1 |
+| Werderkamp | Hof 8, Hofzufahrt | 322 m | 1–1 | 1 |
+| Heidhof | Hof 9, Hofzufahrt | 82 m | 1–1 | 1 |
+| Heidhus | Hof 10, Hofzufahrt | 2113 m | 1–5 | 5 |
+| Höhenkate | Hof 11, Hofzufahrt | 384 m | 1–1 | 1 |
+| Nordermarsch | Hof 12, Hofzufahrt | 356 m | 1–2 | 2 |
+| Heidkate | Hof 13, Hofzufahrt | 114 m | 1–1 | 1 |
+| Nordauwisch | Hof 14, Hofzufahrt | 340 m | 1–1 | 1 |
+| Ostkoppel | Hof 15, Hofzufahrt | 339 m | 1–1 | 1 |
+| Wiesenkamp | Hof 16, Hofzufahrt | 376 m | 1–1 | 1 |
+| Westerfeld | Hof 17, Hofzufahrt | 220 m | 1–1 | 1 |
+| Aukoppel | Hof 18, Hofzufahrt | 350 m | 1–1 | 1 |
+| Rohrkamp | Hof 19, Hofzufahrt | 363 m | 1–1 | 1 |
+| Sietwisch | Hof 20, Hofzufahrt | 111 m | 1–2 | 2 |
+
+### Öffentliche Gebäude, Läden, Betriebe der Höfe
+
+| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |
+|---|---|---|---|
+| Ferienhof Seekante, fünf Ferienwohnungen | – | Seekante 2 | 39646 / 11986 |
+| Hof Seekante, Wohnhaus | – | Seekante 1 | 39676 / 12003 |
+| Hof Tannenkoppel, Wohnhaus | – | Tannenkoppel 1 | 3422 / 27005 |
+| Hof Grenzkamp, Wohnhaus | – | Grenzkamp 1 | 46487 / 14789 |
+| Hof Aumarsch, Wohnhaus | – | Aumarsch 1 | 36673 / 32027 |
+| Hofladen Aumarsch | – | Aumarsch 1 | 36691 / 32031 |
+| Käserei Aumarsch | – | Aumarsch 1 | 36709 / 32035 |
+| Hof Bargenhof, Wohnhaus | – | Bargenhof 1 | 37360 / 19971 |
+| Kühlhaus Bargenhof | – | Bargenhof 1 | 37436 / 20005 |
+| Unterkunft der Erntehelfer, Bargenhof | – | Bargenhof 2 | 37408 / 19964 |
+| Hof Bekhof, Wohnhaus | – | Bekhof 1 | 38288 / 29087 |
+| Räucherei Bekhof | – | Bekhof 1 | 38318 / 29123 |
+| Verkaufsraum Bekhof | – | Bekhof 1 | 38318 / 29139 |
+| Hof Sünnenhang, Wohnhaus | – | Sünnenhang 1 | 42508 / 30236 |
+| Mosterei Sünnenhang | – | Sünnenhang 1 | 42507 / 30208 |
+| Verkaufsraum Sünnenhang | – | Sünnenhang 1 | 42551 / 30250 |
+| Hof Werderkamp, Wohnhaus | – | Werderkamp 1 | 14645 / 28116 |
+| Hof Heidhof, Wohnhaus | – | Heidhof 1 | 44014 / 19916 |
+| Pferdestall Heidhof | – | Heidhof 1 | 44020 / 19956 |
+| Reithalle Heidhof | – | Heidhof 1 | 44064 / 19929 |
+| Hof Heidhus, Wohnhaus | – | Heidhus 1 | 2746 / 31000 |
+| Ferienhaus 1, Heidhus | – | Heidhus 2 | 3254 / 30620 |
+| Ferienhaus 2, Heidhus | – | Heidhus 3 | 3474 / 30790 |
+| Ferienhaus 3, Heidhus | – | Heidhus 4 | 3604 / 30500 |
+| Ferienhaus 4, Heidhus | – | Heidhus 5 | 3694 / 30945 |
+| Hof Höhenkate, Wohnhaus mit Verkaufstisch | – | Höhenkate 1 | 42686 / 14984 |
+| Hof Nordermarsch, Wohnhaus | – | Nordermarsch 1 | 43133 / 11841 |
+| Altenteil Nordermarsch | – | Nordermarsch 2 | 43156 / 11814 |
+| Hof Heidkate, Wohnhaus | – | Heidkate 1 | 3417 / 18307 |
+| Schleuderei Heidkate | – | Heidkate 1 | 3450 / 18304 |
+| Hof Nordauwisch, Wohnhaus | – | Nordauwisch 1 | 35418 / 17524 |
+| Käserei Nordauwisch | – | Nordauwisch 1 | 35439 / 17524 |
+| Verkaufsraum Nordauwisch | – | Nordauwisch 1 | 35291 / 17435 |
+| Hof Ostkoppel, Wohnhaus | – | Ostkoppel 1 | 48242 / 20296 |
+| Hof Wiesenkamp, Wohnhaus | – | Wiesenkamp 1 | 9103 / 17714 |
+| Packstelle Wiesenkamp | – | Wiesenkamp 1 | 9173 / 17750 |
+| Hof Westerfeld, Wohnhaus | – | Westerfeld 1 | 6139 / 17211 |
+| Hof Aukoppel, Wohnhaus | – | Aukoppel 1 | 44928 / 27452 |
+| Hof Rohrkamp, Wohnhaus | – | Rohrkamp 1 | 48406 / 28594 |
+| Hof Sietwisch, Wohnhaus | – | Sietwisch 1 | 40707 / 20138 |
+| Altenteil Sietwisch | – | Sietwisch 2 | 40737 / 20136 |
