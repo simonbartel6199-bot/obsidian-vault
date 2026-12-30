@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Sandhörn]]"]
 rolle: "Netzmacher"
 ort: ["[[Sandhörn]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Gebaeudefuehrer_der_Lundharde"]
+quelle: ["Buch_der_Kreiswehren", "Dorfbuch_Sandhoern", "Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ernst Fall
@@ -18,15 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 > [!warning] Verschiedenes Alter *(offen)*
-> In den Bänden stehen verschiedene Alter: 56 im Buch_der_Kreiswehren, 58 im Gebaeudefuehrer_der_Lundharde, 56 im Buch_der_Kreiswehren.
+> In den Bänden stehen verschiedene Alter: 56 im Buch_der_Kreiswehren, 56 im Dorfbuch_Sandhoern, 58 im Gebaeudefuehrer_der_Lundharde, 56 im Buch_der_Kreiswehren.
 
 ## Kurz
-56/58 Jahre · Netzmacher. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman · Feuerwehr Sandhörn
+56/58 Jahre · Netzmacher. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman · Netzmacher — hat im Winter die meiste Arbeit · Feuerwehr Sandhörn
 
 ## Stichworte
 - Klein und stämmig, weißes Haar, Hände von der Arbeit verformt
 - Verheiratet
 - Werkstatt im Erdgeschoss am Kai — **im Winter die meiste Arbeit**
+- Ernst Fall (56), Netzmacher — hat im Winter die meiste Arbeit
 - Leitung: Ernst Fall (58)
 
 ## Verbunden mit
@@ -34,5 +35,6 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Kreiswehren#Harter Kern]]
+- [[Dorfbuch_Sandhoern#Werkstätten im Erdgeschoss]]
 - [[Gebaeudefuehrer_der_Lundharde#R-47 · Seniorenzentrum Am Wall · C]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

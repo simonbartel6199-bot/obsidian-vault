@@ -5,11 +5,11 @@ id: LU-P-00322
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00322"]
 alter: 66
-viertel: ["[[Sandhörn]]"]
+viertel: []
 organisation: []
 rolle: "Fischer"
 ort: ["[[Sandhörn]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Sandhoern"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,14 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-66 Jahre · Fischer · Sandhörn
+66 Jahre · Fischer
 
 ## Stichworte
-- Fährt noch selbst hinaus, im Hafenviertel geboren, im selben Haus wie sein Vater
-- Er hat den Wandel gesehen und findet ihn erträglich, **solange keine Ferienwohnung dazwischenkommt**
+- ist im Hafenviertel geboren, lebt im selben Haus wie sein Vater und fährt noch selbst hinaus
 
 ## Verbunden mit
-- [[Sandhörn]]
+- 
 
 ## Fundstellen
-- [[Dorfbuch_Sandhoern#Im Hafenviertel]]
+- [[Dorfbuch_Sandhoern#Fischerei]]

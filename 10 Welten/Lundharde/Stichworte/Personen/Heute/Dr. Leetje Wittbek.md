@@ -5,11 +5,11 @@ id: LU-P-00319
 welt: "[[Lundharde]]"
 aliases: ["Leetje Wittbek", "LU-P-00319"]
 alter: 49
-viertel: ["[[Sandhörn]]"]
+viertel: []
 organisation: []
-rolle: "Hausärztin"
+rolle: "Hausärztin; Hausärztin — hat die Praxis an der Dorfstraße 47 und wohnt darüber"
 ort: ["[[Sandhörn]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Sandhoern", "Gesundheits_und_Sozialwesen_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,16 +18,18 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Hausärztin · Sandhörn
+49 Jahre · Hausärztin · Hausärztin — hat die Praxis an der Dorfstraße 47 und wohnt darüber
 
 ## Stichworte
-- Praxis im Dorfteil, Wohnung darüber
-- Rund um die Uhr ansprechbar — **was sie nie als Dienst bezeichnet, sondern als das, was man macht, wenn man die Einzige ist.**
+- hat die Praxis an der Dorfstraße 47 und wohnt darüber
+- Man kann sie auch nachts anrufen
+- Sie nennt das nie Dienst, sondern das, was man macht, wenn man die Einzige ist
+- Leetje Wittbek (49), Hausärztin — hat die Praxis an der Dorfstraße 47 und wohnt darüber
 - Leetje Wittbek (49), Hausärztin
 
 ## Verbunden mit
-- [[Sandhörn]]
+- [[Dorfstraße]]
 
 ## Fundstellen
-- [[Dorfbuch_Sandhoern#Im Dorfteil]]
+- [[Dorfbuch_Sandhoern#Gesundheit]]
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#5 · Arztpraxen im Kreis]]

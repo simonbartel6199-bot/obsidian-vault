@@ -5,11 +5,11 @@ id: LU-P-00321
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00321"]
 alter: 41
-viertel: ["[[Sandhörn]]"]
+viertel: []
 organisation: []
 rolle: "Grundschullehrerin"
 ort: ["[[Sandhörn]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Sandhoern"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,14 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Grundschullehrerin · Sandhörn
+41 Jahre · Grundschullehrerin
 
 ## Stichworte
-- Eine Klasse, alle vier Jahrgänge zusammen, rund zwanzig Kinder
-- Sie kennt jedes Kind im Ort und dessen Eltern von früher
+- kennt jedes Kind im Ort und dessen Eltern von früher
 
 ## Verbunden mit
-- [[Sandhörn]]
+- 
 
 ## Fundstellen
-- [[Dorfbuch_Sandhoern#Im Dorfteil]]
+- [[Dorfbuch_Sandhoern#Schule]]

@@ -204,7 +204,7 @@ S_, O_ = "Hauptstrecke Süd", "Hauptstrecke Nordost"
 ZUG = {"RE 1": (np.vstack([bahnweg(("Abzweig Frederikskoog", BF, JF), (S_, JF, BR), (O_, BR, JS), ("Abzweig Sandhörn", JS, BS), ("Abzweig Sandhörn", BS, JS), (O_, JS, BN))]), o_("Frederikskoog", "Bahnhof")+R_+o_("Norderhavn", "Güterbahnhof")+SA[:1]+N_, "#8a1216"),
        "RB 1": (np.vstack([bahnweg(("Abzweig Frederikskoog", BF, JF), (S_, JF, BR), (O_, BR, JL), ("Abzweig Langby", JL, BL))]), o_("Frederikskoog", "Bahnhof")+R_+o_("Langby", "Bahnhof"), "#d9743b")}
 SCHIFF = {  # Fährlinien: Verlauf an den Anlegern nach den Ortskarten, dazwischen nach der Landschaftskarte
- AF: (A((21410, 17690), (21700, 17300), (22150, 16300), (22610, 15690)), "stündlich", ("Norderhavn, Fähranleger Sandhörn", "Sandhörn, Fähranleger")),
+ AF: (A((21410, 17690), (21700, 17300), (22150, 16300), (22610, 15690)), "nach der Tide", ("Norderhavn, Fähranleger Sandhörn", "Sandhörn, Fähranleger")),
  "Personenfähre Norderhavn–Bakendorp": (np.vstack([A((21320, 17540)), lk((452, 352), (448, 336), (435, 322), (420, 312)), A((19286, 14499))]), "3 x täglich nach der Tide", ("Norderhavn, Fähranleger", "Bakendorp, Fähranleger")),
  "Seelinie 1": (np.vstack([A((17900, 23340), (18300, 22985)), lk((420, 482), (480, 472), (540, 452)), A((28100, 20300), (29500, 19640), (30150, 19560))]), "", ("Nesborg, Fähranleger", "Reetum, Nordertor")),
  "Seelinie 2": (np.vstack([A((25650, 32230), (25830, 32150), (25980, 31500), (26060, 30700)), lk((568, 605), (600, 562), (618, 511.7)), A((29000, 22200), (28800, 21600), (28840, 20900), (29080, 20480), (29700, 20150), (30150, 19590))]), "", ("Nesborg, Fähranleger", "Frederikskoog, Fähranleger")),

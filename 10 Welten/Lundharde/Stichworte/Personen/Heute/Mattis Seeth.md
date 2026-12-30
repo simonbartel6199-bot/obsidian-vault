@@ -5,11 +5,11 @@ id: LU-P-00323
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00323"]
 alter: 35
-viertel: ["[[Sandhörn]]"]
+viertel: []
 organisation: []
-rolle: "Bootsbauer"
+rolle: "Bootsbauer — arbeitet mit Holz und Kunststoff und ist der Jüngste mit"
 ort: ["[[Sandhörn]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Sandhoern"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,14 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Bootsbauer · Sandhörn
+35 Jahre · Bootsbauer — arbeitet mit Holz und Kunststoff und ist der Jüngste mit
 
 ## Stichworte
-- Werkstatt im Erdgeschoss am Kai, Holz und Kunststoff
-- **Der Jüngste mit eigenem Betrieb im Ort.**
+- Mattis Seeth (35), Bootsbauer — arbeitet mit Holz und Kunststoff und ist der Jüngste mit eigenem Betrieb im Ort
 
 ## Verbunden mit
-- [[Sandhörn]]
+- 
 
 ## Fundstellen
-- [[Dorfbuch_Sandhoern#Im Hafenviertel]]
+- [[Dorfbuch_Sandhoern#Werkstätten im Erdgeschoss]]

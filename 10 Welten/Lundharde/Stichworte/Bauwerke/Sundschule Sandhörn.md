@@ -23,7 +23,8 @@ Baujahr: 19. Jahrhundert · Stil: Bruchstein mit Sandsteingewänden, Steinplatte
 - Bruchstein wie die Kirche gleich nebenan, freistehend mit Garten
 
 ## Verbunden mit
-- [[Sandhörn]]
+- [[Sandhörn]] · [[Dorfstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-38 · Sundschule Sandhörn · C]]
+- [[Dorfbuch_Sandhoern#Der Dorfteil]]

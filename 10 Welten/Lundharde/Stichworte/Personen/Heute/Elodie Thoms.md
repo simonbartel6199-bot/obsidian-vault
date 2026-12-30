@@ -25,12 +25,12 @@ tags: [lundharde, stichwort, person, entwurf]
 - Offen von der ersten Sekunde an, lacht laut und über sich selbst zuerst
 - Holt jeden zurück, der am Rand steht, und sagt selten, wenn sie selbst jemanden bräuchte
 - Aufgewachsen in Langby, macht den Merch der Band
-- Im Winter hilft Elodie Thoms (23) stundenweise aus, wenn der Campingplatz an der Küste geschlossen hat *(Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*
+- Den Kaufmannsladen an der Dorfstraße 17 führt Marie-Sophie Hinrichsen, im Winter hilft Elodie Thoms (23) stundenweise aus, wenn der Campingplatz an der Küste geschlossen ist *(Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*
 
 ## Verbunden mit
-- [[Campingplatz an der Küste (Lundharde)]] · [[Marie Tammsen]] · [[Sandhörn]] · [[Langby]] · [[Haus Seifert-Thoms (Sandhörn)]]
+- [[Campingplatz an der Küste (Lundharde)]] · [[Marie Tammsen]] · [[Sandhörn]] · [[Langby]] · [[Dorfstraße]] · [[Marie-Sophie Hinrichsen]] · [[Haus Seifert-Thoms (Sandhörn)]]
 
 ## Fundstellen
 - [[Freundeskreis_um_Walls_of_Seven#1 · Die sechs]]
-- [[Dorfbuch_Sandhoern#Handel]]
+- [[Dorfbuch_Sandhoern#Einkauf und Geld]]
 - [[Campingbuch_der_Lundharde#Das Personal]]

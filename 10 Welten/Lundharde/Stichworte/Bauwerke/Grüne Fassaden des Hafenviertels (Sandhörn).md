@@ -24,3 +24,4 @@ Standort: Sandhörn, Hafenviertel · Ensemble, keine Einzeladresse
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-31 · Grüne Fassaden des Hafenviertels · E]]
+- [[Dorfbuch_Sandhoern#Das Hafenviertel]]

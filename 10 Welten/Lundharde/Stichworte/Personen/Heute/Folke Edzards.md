@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Kirchenvorstand-Vorsitz: Folke Edzards (61)
 
 ## Verbunden mit
-- [[Metje Frahm]]
+- 
 
 ## Fundstellen
 - [[Gemeindebuch_der_Lundharde#10 · Sandhörn]]

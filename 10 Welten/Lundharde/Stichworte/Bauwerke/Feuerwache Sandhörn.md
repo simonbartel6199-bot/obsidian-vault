@@ -23,7 +23,9 @@ Baujahr: passend zum Dorfteil, 19./20. Jahrhundert · Stil: Steinbau wie die üb
 - Zwei Fahrzeugboxen für MLF und HLF 10 — ein echtes Zwei-Fahrzeug-Haus, kein Einzelschuppen wie in Holtum
 
 ## Verbunden mit
-- [[Sandhörn]] · [[Holtum]]
+- [[Sandhörn]] · [[Dorfstraße]] · [[Holtum]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-24 · Feuerwache Sandhörn · B]]
+- [[Dorfbuch_Sandhoern#Der Dorfteil]]
+- [[Dorfbuch_Sandhoern#Gerätehaus]]

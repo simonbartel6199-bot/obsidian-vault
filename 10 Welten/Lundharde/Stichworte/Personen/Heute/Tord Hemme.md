@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Küster und Organist in Personalunion: Tord Hemme (44)
 
 ## Verbunden mit
-- [[Metje Frahm]]
+- 
 
 ## Fundstellen
 - [[Gemeindebuch_der_Lundharde#09 · Langby]]
