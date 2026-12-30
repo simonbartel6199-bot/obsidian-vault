@@ -85,7 +85,7 @@ def pruefen():
         return False
     alle = 0
     for ort in ORTE:
-        svg = open(os.path.join(H, "..", "Plaene", f"Gesamtkarte_{ort}.svg"), encoding="utf-8").read()
+        svg = open(os.path.join(H, "..", "Plaene", f'Gesamtkarte_{ort.replace("ö", "oe")}.svg'), encoding="utf-8").read()
         hs = [(k, pol(d)) for k, d in re.findall(r'<!-- ([^>]*?(?:haus|Haus|Gebäude|Nebengebäude|K-07 Schifferkirche)[^>]*?) --><path d="([^"]+)"', svg) if d.count("M") == 1 and "Z" in d]; alle += len(hs)
         G = {}
         for i, (k, p) in enumerate(hs): c = (sum(x for x, _ in p)/len(p), sum(y for _, y in p)/len(p)); G.setdefault((int(c[0]//40), int(c[1]//40)), []).append(i)
@@ -106,7 +106,8 @@ ORTE = list(dict.fromkeys(v["ort"] for v in ST.values()))
 ZAEHLUNG = {"Langby": "An den Gassen beginnt der Nordast an der Langen Straße mit 1 und 2, der Südast zählt von dort weiter. Die Lange Straße zählt ab der 9. Gasse nach Westen, dann von dort nach Osten weiter.",
             "Reetum": "Gezählt wird vom Markt weg. Wo eine Straße am Markt vorbeiführt, beginnt sie dort und zählt erst in die eine, dann in die andere Richtung. Am Markt zählt rund um den Platz.",
             "Nesborg": "Gezählt wird vom Markt weg, im Sandviertel und Sülzviertel ab dem Ortskern des Viertels. Die Marktgasse zählt rechts um den Markt herum, der Stintmarkt rechtsherum ab der Lundburgbrücke.",
-            "Frederikskoog": "Gezählt wird vom Marktplatz weg. Der Marktplatz zählt rechtsherum ab der Alten Waage. Die Ringstraße beginnt am Südende der Straße Am Markt und zählt gegen den Uhrzeigersinn."}
+            "Frederikskoog": "Gezählt wird vom Marktplatz weg. Der Marktplatz zählt rechtsherum ab der Alten Waage. Die Ringstraße beginnt am Südende der Straße Am Markt und zählt gegen den Uhrzeigersinn.",
+            "Sandhörn": "Die Dorfstraße zählt ab dem Bahnhofssteg erst nach Südwesten, dann nach Nordosten. Nach Südwesten liegen die geraden Nummern links, weil Feuerwache (2) und Kirche (8) dort stehen. Die Gassen zählen vom Kai weg, die Querwege von der Dorfstraße weg."}
 def schreiben():
     o = ["---", "dokumentart: arbeit", "---", "# Straßenregister der Lundharde", "", f"Stand {R['stand']}, erzeugt aus der Gesamtkarte (`strassenregister.py schreiben`), nicht von Hand ändern. Maßgeblich ist die Karte.", "",
          "**Zählung:** rechts gerade, links ungerade, vom Ortskern nach außen."]

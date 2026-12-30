@@ -141,6 +141,8 @@ Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
 **In Frederikskoog** halten beide Regiobusse an **Bahnhof**, **Markt** und **Ringstraße Süd**. Der Bus zum Campingplatz am See hält an **Bahnhof**, **Markt**, **Fähranleger** und **Kleiner Hafen**. Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
+**In Sandhörn** halten beide Regiobusse an **Bahnhofssteg**, **Anger** und **Fähranleger**. Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
+
 **Holtum und Osterlund haben keine andere Anbindung** — für sie ist der Regiobus alles.
 
 ### Schulbusse

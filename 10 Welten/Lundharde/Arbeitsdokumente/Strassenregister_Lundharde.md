@@ -468,3 +468,74 @@ Gezählt wird vom Marktplatz weg. Der Marktplatz zählt rechtsherum ab der Alten
 **Frederikskoog, Regiobusse:** Bahnhof – Markt – Ringstraße Süd
 
 **Frederikskoog, Bus zum Campingplatz am See:** Bahnhof – Markt – Fähranleger – Kleiner Hafen
+
+## Sandhörn
+
+Die Dorfstraße zählt ab dem Bahnhofssteg erst nach Südwesten, dann nach Nordosten. Nach Südwesten liegen die geraden Nummern links, weil Feuerwache (2) und Kirche (8) dort stehen. Die Gassen zählen vom Kai weg, die Querwege von der Dorfstraße weg.
+
+### Straßen in Sandhörn
+
+| Straße | Art | Länge | Nummern | Häuser |
+|---|---|---|---|---|
+| Dorfstraße | Dorfstraße, Kopfsteinpflaster | 2149 m | 1–131 | 107 |
+| Hinterweg | Nebenstraße, Kopfsteinpflaster | 845 m | 1–42 | 41 |
+| Hangweg | Nebenstraße, Kopfsteinpflaster | 1467 m | 1–80 | 79 |
+| Espenweg | Querstraße, Kopfsteinpflaster | 196 m | 2–10 | 5 |
+| Erlenweg | Querstraße, Kopfsteinpflaster | 157 m | 1–7 | 7 |
+| Weidenweg | Querstraße, Kopfsteinpflaster | 250 m | 1–12 | 9 |
+| Buchenweg | Querstraße, Kopfsteinpflaster | 213 m | 1–8 | 8 |
+| Ulmenweg | Querstraße, Kopfsteinpflaster | 287 m | 1–18 | 14 |
+| Eschenweg | Querstraße, Kopfsteinpflaster | 343 m | 1–18 | 16 |
+| Pappelweg | Querstraße, Kopfsteinpflaster | 371 m | 1–16 | 13 |
+| Kastanienweg | Querstraße, Kopfsteinpflaster | 371 m | 1–18 | 15 |
+| Kiefernweg | Querstraße, Kopfsteinpflaster | 369 m | 1–18 | 16 |
+| Fichtenweg | Querstraße, Kopfsteinpflaster | 315 m | 1–18 | 16 |
+| Kaitreppe | steile Straße, Feldsteinpflaster | 735 m | 1–59 | 51 |
+| Am Kai (Sandhörn) | Kaistraße, Feldsteinpflaster | 1378 m | 2–179 | 90 |
+| Netzgasse | Gasse, Feldsteinpflaster, ohne Autoverkehr | 415 m | 1–58 | 57 |
+| Schiefergasse | Gasse, Feldsteinpflaster, ohne Autoverkehr | 184 m | 1–26 | 25 |
+| Bohlengasse | Gasse, Feldsteinpflaster, ohne Autoverkehr | 214 m | 1–38 | 34 |
+| Räuchergasse | Gasse, Feldsteinpflaster, ohne Autoverkehr | 345 m | 1–57 | 51 |
+| Moosgasse | Gasse, Feldsteinpflaster, ohne Autoverkehr | 312 m | 1–47 | 41 |
+| Feldsteingasse | Gasse, Feldsteinpflaster, ohne Autoverkehr | 244 m | 1–43 | 41 |
+| Windengasse | Gasse, festgetretener Sand, ohne Autoverkehr | 177 m | 1–29 | 26 |
+| Segelgasse | Gasse, Feldsteinpflaster, ohne Autoverkehr | 278 m | 1–46 | 41 |
+| Bootsgasse | Gasse, festgetretener Sand, ohne Autoverkehr | 210 m | 1–33 | 32 |
+| Taugasse | Gasse, festgetretener Sand, ohne Autoverkehr | 248 m | 1–30 | 30 |
+| Am Yachthafen (Sandhörn) | Kaistraße, Feldsteinpflaster | 616 m | 1–3 | 3 |
+| Leuchtturmweg | Weg, wassergebundene Decke | 708 m | 1–2 | 2 |
+
+### Öffentliche Gebäude, Läden, Betriebe in Sandhörn
+
+| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |
+|---|---|---|---|
+| Bahnhof Sandhörn | K-05 | Dorfstraße 1 | 23352 / 15716 |
+| Feuerwache Sandhörn | K-24 | Dorfstraße 2 | 23699 / 16088 |
+| Sundschule Sandhörn | K-38 | Dorfstraße 6 | 23457 / 16454 |
+| Kirche Sandhörn | K-04 | Dorfstraße 8 | 23435 / 16504 |
+| Nebenhaus des Leuchtturms | K-02 | Leuchtturmweg 2 | 23122 / 17749 |
+| Leuchtturm Sandhörn | K-02 | Leuchtturmweg 1 | 23148 / 17763 |
+| Hafenmeisterei des Yachthafens | K-06 | Am Yachthafen (Sandhörn) 1 | 23003 / 15443 |
+| Segelmacherei Brandt | – | Am Yachthafen (Sandhörn) 2 | 22890 / 15508 |
+| Rettungsquad, Container | – | Am Yachthafen (Sandhörn) 3 | 23084 / 15437 |
+| Gasthaus am Kai | – | Am Kai (Sandhörn) 2 | 22664 / 16291 |
+| Bootsbauerei Seeth | – | Am Kai (Sandhörn) 119 | 22653 / 16454 |
+| Bootsbauerei Freytag | – | Am Kai (Sandhörn) 163 | 22685 / 16821 |
+| Netzmacherei Fall | – | Am Kai (Sandhörn) 48 | 22701 / 16011 |
+| Räucherei Prahl | – | Räuchergasse 27 | 22837 / 16106 |
+| Schlosserei Baasch | – | Windengasse 17 | 22747 / 16475 |
+| Dorfgenossenschaft | – | Kaitreppe 9 | 23152 / 16658 |
+| Kaufmannsladen Hinrichsen | – | Dorfstraße 17 | 23559 / 16237 |
+| Kreissparkasse, Filiale | – | Dorfstraße 27 | 23487 / 16343 |
+| Hausarztpraxis Wittbek | – | Dorfstraße 47 | 23322 / 16593 |
+| Haus Seifert-Thoms | K-44 | Hinterweg 23 | 24136 / 15646 |
+
+### Haltestellen in Sandhörn
+
+| Haltestelle | Lage | Linien | Umstieg |
+|---|---|---|---|
+| Bahnhofssteg | Dorfstraße, am Fußsteg zum Bahnhof und an der Feuerwache | Regiobus Reetum–Sandhörn, Regiobus Nesborg–Sandhörn | RE 1 |
+| Anger | Dorfstraße, am Anger | Regiobus Reetum–Sandhörn, Regiobus Nesborg–Sandhörn | – |
+| Fähranleger | Am Kai, vor dem Fähranleger | Regiobus Reetum–Sandhörn, Regiobus Nesborg–Sandhörn | Autofähre nach Norderhavn |
+
+**Sandhörn, Regiobusse:** Bahnhofssteg – Anger – Fähranleger
