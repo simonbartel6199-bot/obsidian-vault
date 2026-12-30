@@ -875,19 +875,34 @@
      "abgerufen": "2026-12-30"
     },
     "laenge_mm": {
-     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+     "wert": 8000,
+     "quelle": "https://www.schmitz-feuerwehr.de/en/emergency-vehicles/tankers/tlf-4000/",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Datenblatt des Aufbauherstellers Schmitz zum TLF 4000 auf MAN TGM 18.XXX BL 4x4 (Euro 6e)"
     },
     "breite_mm": {
-     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+     "wert": 2500,
+     "quelle": "https://www.schmitz-feuerwehr.de/en/emergency-vehicles/tankers/tlf-4000/",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Datenblatt des Aufbauherstellers Schmitz zum TLF 4000 auf MAN TGM 18.XXX BL 4x4 (Euro 6e)"
     },
     "hoehe_mm": {
-     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+     "wert": 3300,
+     "quelle": "https://www.schmitz-feuerwehr.de/en/emergency-vehicles/tankers/tlf-4000/",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Datenblatt des Aufbauherstellers Schmitz zum TLF 4000 auf MAN TGM 18.XXX BL 4x4 (Euro 6e)"
     },
     "zul_gesamtmasse_kg": {
      "wert": 18000,
-     "quelle": "https://www.man.eu/ntg_media/media/content_medien/doc/bw_germany_1/man-lkw-branchen-feuerwehrfahrzeuge-DE-2024.pdf",
+     "quelle": "https://www.schmitz-feuerwehr.de/en/emergency-vehicles/tankers/tlf-4000/",
      "abgerufen": "2026-12-30",
-     "hinweis": "Broschüre führt TGM 18.250–320 4×4 mit 18.000 kg (dort als BB)"
+     "hinweis": "Datenblatt des Aufbauherstellers Schmitz zum TLF 4000 auf MAN TGM 18.XXX BL 4x4 (Euro 6e)"
+    },
+    "radstand_mm": {
+     "wert": 4250,
+     "quelle": "https://www.schmitz-feuerwehr.de/en/emergency-vehicles/tankers/tlf-4000/",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Datenblatt des Aufbauherstellers Schmitz zum TLF 4000 auf MAN TGM 18.XXX BL 4x4 (Euro 6e); die MAN-Feuerwehrbroschüre 2026 führt 18 t mit 4x4 nur als BB, Schmitz liefert BL mit 4.250 mm"
     }
    }
   },
@@ -1070,13 +1085,85 @@
    "baujahr": "1983",
    "werte": {
     "laenge_mm": {
-     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+     "wert": 7700,
+     "quelle": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Ergaenzende-Ausstattung/III5_Fahrzeuge_Ausstg/III6_Typenblatt/III6_Typenblatt_LF_1038_85.pdf?__blob=publicationFile&v=2",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Amtliches Typenblatt LF 16-TS des Bundesamts für Zivilschutz (LAF 1113 B/42, BA-Nr. 1003/82 bis 1038/85, 602 Stück); Mercedes-Benz veröffentlicht keine Daten mehr"
     },
     "breite_mm": {
-     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+     "wert": 2480,
+     "quelle": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Ergaenzende-Ausstattung/III5_Fahrzeuge_Ausstg/III6_Typenblatt/III6_Typenblatt_LF_1038_85.pdf?__blob=publicationFile&v=2",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Amtliches Typenblatt LF 16-TS des Bundesamts für Zivilschutz (LAF 1113 B/42, BA-Nr. 1003/82 bis 1038/85, 602 Stück); Mercedes-Benz veröffentlicht keine Daten mehr"
     },
     "hoehe_mm": {
-     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+     "wert": 3000,
+     "quelle": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Ergaenzende-Ausstattung/III5_Fahrzeuge_Ausstg/III6_Typenblatt/III6_Typenblatt_LF_1038_85.pdf?__blob=publicationFile&v=2",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Amtliches Typenblatt LF 16-TS des Bundesamts für Zivilschutz (LAF 1113 B/42, BA-Nr. 1003/82 bis 1038/85, 602 Stück); Mercedes-Benz veröffentlicht keine Daten mehr"
+    },
+    "leistung_kw": {
+     "wert": 124,
+     "quelle": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Ergaenzende-Ausstattung/III5_Fahrzeuge_Ausstg/III6_Typenblatt/III6_Typenblatt_LF_1038_85.pdf?__blob=publicationFile&v=2",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Amtliches Typenblatt LF 16-TS des Bundesamts für Zivilschutz (LAF 1113 B/42, BA-Nr. 1003/82 bis 1038/85, 602 Stück); Mercedes-Benz veröffentlicht keine Daten mehr"
+    },
+    "leistung_ps": {
+     "wert": 168,
+     "quelle": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Ergaenzende-Ausstattung/III5_Fahrzeuge_Ausstg/III6_Typenblatt/III6_Typenblatt_LF_1038_85.pdf?__blob=publicationFile&v=2",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Amtliches Typenblatt LF 16-TS des Bundesamts für Zivilschutz (LAF 1113 B/42, BA-Nr. 1003/82 bis 1038/85, 602 Stück); Mercedes-Benz veröffentlicht keine Daten mehr"
+    },
+    "hubraum_l": {
+     "wert": 5.638,
+     "quelle": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Ergaenzende-Ausstattung/III5_Fahrzeuge_Ausstg/III6_Typenblatt/III6_Typenblatt_LF_1038_85.pdf?__blob=publicationFile&v=2",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Amtliches Typenblatt LF 16-TS des Bundesamts für Zivilschutz (LAF 1113 B/42, BA-Nr. 1003/82 bis 1038/85, 602 Stück); Mercedes-Benz veröffentlicht keine Daten mehr"
+    },
+    "zylinder": {
+     "wert": 6,
+     "quelle": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Ergaenzende-Ausstattung/III5_Fahrzeuge_Ausstg/III6_Typenblatt/III6_Typenblatt_LF_1038_85.pdf?__blob=publicationFile&v=2",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Amtliches Typenblatt LF 16-TS des Bundesamts für Zivilschutz (LAF 1113 B/42, BA-Nr. 1003/82 bis 1038/85, 602 Stück); Mercedes-Benz veröffentlicht keine Daten mehr"
+    },
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "4x4"
+     ],
+     "quelle": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Ergaenzende-Ausstattung/III5_Fahrzeuge_Ausstg/III6_Typenblatt/III6_Typenblatt_LF_1038_85.pdf?__blob=publicationFile&v=2",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Amtliches Typenblatt LF 16-TS des Bundesamts für Zivilschutz (LAF 1113 B/42, BA-Nr. 1003/82 bis 1038/85, 602 Stück); Mercedes-Benz veröffentlicht keine Daten mehr"
+    },
+    "vmax_kmh": {
+     "wert": 89,
+     "quelle": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Ergaenzende-Ausstattung/III5_Fahrzeuge_Ausstg/III6_Typenblatt/III6_Typenblatt_LF_1038_85.pdf?__blob=publicationFile&v=2",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Amtliches Typenblatt LF 16-TS des Bundesamts für Zivilschutz (LAF 1113 B/42, BA-Nr. 1003/82 bis 1038/85, 602 Stück); Mercedes-Benz veröffentlicht keine Daten mehr"
+    },
+    "radstand_mm": {
+     "wert": 4200,
+     "quelle": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Ergaenzende-Ausstattung/III5_Fahrzeuge_Ausstg/III6_Typenblatt/III6_Typenblatt_LF_1038_85.pdf?__blob=publicationFile&v=2",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Amtliches Typenblatt LF 16-TS des Bundesamts für Zivilschutz (LAF 1113 B/42, BA-Nr. 1003/82 bis 1038/85, 602 Stück); Mercedes-Benz veröffentlicht keine Daten mehr"
+    },
+    "leergewicht_kg": {
+     "wert": 6220,
+     "quelle": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Ergaenzende-Ausstattung/III5_Fahrzeuge_Ausstg/III6_Typenblatt/III6_Typenblatt_LF_1038_85.pdf?__blob=publicationFile&v=2",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Amtliches Typenblatt LF 16-TS des Bundesamts für Zivilschutz (LAF 1113 B/42, BA-Nr. 1003/82 bis 1038/85, 602 Stück); Mercedes-Benz veröffentlicht keine Daten mehr"
+    },
+    "zul_gesamtmasse_kg": {
+     "wert": 8990,
+     "quelle": "https://www.bbk.bund.de/SharedDocs/Downloads/DE/Ergaenzende-Ausstattung/III5_Fahrzeuge_Ausstg/III6_Typenblatt/III6_Typenblatt_LF_1038_85.pdf?__blob=publicationFile&v=2",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Amtliches Typenblatt LF 16-TS des Bundesamts für Zivilschutz (LAF 1113 B/42, BA-Nr. 1003/82 bis 1038/85, 602 Stück); Mercedes-Benz veröffentlicht keine Daten mehr"
+    },
+    "gaenge": {
+     "wert": 5,
+     "quelle": "https://bos-fahrzeuge.info/einsatzfahrzeuge/90015/Florian_Duesseldorf_1245-01_aD/photo/173972",
+     "abgerufen": "2026-12-30",
+     "hinweis": "Typenblatt nennt die Gangzahl nicht; BOS-Fahrzeuge zu einem LF 16-TS (Bund) auf LAF 1113 B/42, Lentner, 1984"
     }
    }
   },
