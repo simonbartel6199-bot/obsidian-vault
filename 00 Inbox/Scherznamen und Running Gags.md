@@ -7,7 +7,7 @@ dokumentart: arbeit
 
 | Welt | Gags für die Leserschaft | Späße zwischen Figuren | Scherznamen | davon vergeben |
 |---|---|---|---|---|
-| Firbrook II | 17 | 29 | 58 | 46 |
+| Firbrook II | 17 | 34 | 58 | 46 |
 | Firbrook | 36 | 38 | 55 | 43 |
 
 ## Running Gags für die Leserschaft
@@ -651,6 +651,14 @@ dokumentart: arbeit
 
 - **Kommentarlos zurück.** Simon schreibt die verdrehten Sprichwörter aus Levis Videos heraus und schickt sie ihm ohne ein Wort. Levi bedankt sich. *(Firbrook II · [[Privates_Netz_Firbrook II#Levi und sein Umfeld|Quelle]])*
 - **Welches Lied.** Cedrik Laflamme pfeift auf der Tour, und Levi muss raten, was es ist. Er liegt fast immer richtig und freut sich jedes Mal. *(Firbrook II · [[Privates_Netz_Firbrook II#Levi und sein Umfeld|Quelle]])*
+
+#### Élianne und ihr Umfeld
+
+- **Zehn Sekunden.** Für Élianne und Azenor ist das eine Maßeinheit, auch an Bushaltestellen und in Warteschlangen. *(Firbrook II · [[Privates_Netz_Firbrook II#Élianne und ihr Umfeld|Quelle]])*
+- **Ja oder ja?** Mit dieser Frage kommen Éliannes Fotos aus der Umkleidekabine. *(Firbrook II · [[Privates_Netz_Firbrook II#Élianne und ihr Umfeld|Quelle]])*
+- **Die Zwillinge.** So heißen Simon und Levi bei Azenor, obwohl sie nur die Shirts gemeinsam haben. *(Firbrook II · [[Privates_Netz_Firbrook II#Élianne und ihr Umfeld|Quelle]])*
+- **Élianne, wir essen.** Der Satz, mit dem Sioned jede Geschichte aufhalten will. Es ist ihr noch nie gelungen. *(Firbrook II · [[Privates_Netz_Firbrook II#Élianne und ihr Umfeld|Quelle]])*
+- **Die dritte Tasse.** Kommt morgens jemand Fremdes aus Éliannes Zimmer, stellt Mathys ihm wortlos eine Tasse hin. *(Firbrook II · [[Privates_Netz_Firbrook II#Élianne und ihr Umfeld|Quelle]])*
 
 #### Fiora und ihr Umfeld
 
