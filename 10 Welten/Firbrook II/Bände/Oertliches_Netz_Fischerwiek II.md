@@ -132,6 +132,7 @@ dokumentart: kanon
 | Frédéric Bartel ↔ Simon Bartel | Vater und Sohn (Kirchacker) |
 | Maïka Robin ↔ Simon Bartel | Freunde seit der Kindheit in der weißen Kirche; er spielt in ihrem Kindergottesdienst mit (Kirchacker) |
 | Maïka Robin ↔ Seraphina Hudson | aus der weißen Kirche, seit dem ersten langen Tisch; gehen ab und zu am Kanal spazieren (Neustadt) |
+| Seraphina Hudson → Tjark Eriksson | holt sich freitags oder samstags eine Forelle in seiner Räucherei (Neustadt) |
 | Levi Keogh ↔ Simon Bartel | Freunde aus dem Lager 9; machen zusammen Musik und wollen eine Band gründen (Kirchacker) |
 | Levi Keogh ↔ Steffan Marechal | Freunde vom Hauptfriedhof; Marechal gibt ihm bei Beerdigungen genau eine Aufgabe (Klosterbrunn) |
 | Levi Keogh → Neil Radcliffe | hilft mittags und bei Beerdigungen in seiner Friedhofsgärtnerei (Klosterbrunn) |
@@ -142,6 +143,8 @@ dokumentart: kanon
 | Levi Keogh → Conor Lessard | sein Pfarrer in Glenhaven; hat drei Jahre lang seine Fragen beantwortet (Glenhaven) |
 | Levi Keogh → Eileen Cloutier | hat ihm mit fünfzehn in der Blockkirche die Streichhölzer für die Kerzen in die Hand gedrückt (Glenhaven) |
 | Levi Keogh ↔ Charlène Keogh | Bruder und ältere Schwester; telefonieren, wenn er im Auto sitzt (Verkehrsbetriebe) |
+| Levi Keogh ↔ Wallace Keogh, Myfanwy Keogh | Enkel und Großeltern, bei denen er aufgewachsen ist; sonntags sitzt er nach der Messe bei ihnen am Tisch (Candlewick) |
+| Levi Keogh ↔ Josefine Moulin | grüßen sich seit Monaten im Lager 9, wenn Simon Bartel dabei ist; er hat ihren Namen nicht verstanden und traut sich nicht, noch einmal zu fragen (Unterstadt) |
 | Levi Keogh ↔ Élianne Beauchamp | kennen sich nur vom Sehen aus dem Lager 9; einmal trugen sie das gleiche Shirt und hoben die Gläser (Gartenfeld) |
 
 ### Almen im Westen

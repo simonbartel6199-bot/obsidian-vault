@@ -168,6 +168,7 @@ dokumentart: kanon
 | Josefine Moulin ↔ Léa Fortin | befreundet; Fortin legt ihr in der Boutique Élodie alles mit Blümchen zurück (Neustadt) |
 | Josefine Moulin ↔ Sienna Moretti | befreundet; wetten darauf, wie lange die Ehen halten, für die Moretti den Strauß bindet (Neustadt) |
 | Josefine Moulin ↔ Theodore Blackie | stehen im Lager 9 zusammen hinter der Theke (Gartenfeld) |
+| Josefine Moulin ↔ Levi Keogh | grüßen sich seit Monaten im Lager 9, wenn Simon Bartel dabei ist; er hat ihren Namen nicht verstanden und traut sich nicht, noch einmal zu fragen (Fischerwiek) |
 | Josefine Moulin → Jules Vincent | isst vor der Schicht im Lager 9 seinen Cheeseburger (Gartenfeld) |
 | Josefine Moulin → Cristina Costa | sitzt das ganze Jahr in ihrer Eisdiele, im Winter bei den Waffeln (Gartenfeld) |
 | Josefine Moulin → Bríd Daly | führt ihre Freundin auf die Ringbrücke, wenn Daly dort Fiddle spielt (Gartenfeld) |

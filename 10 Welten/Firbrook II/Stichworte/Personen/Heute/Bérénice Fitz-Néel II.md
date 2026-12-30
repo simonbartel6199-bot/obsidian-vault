@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Über das Haus des Néel auch eine Nachfahrin des Hauses Richier
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Amber Prescott II|Amber Prescott]] · [[Néel II|Néel]] · [[Sadie Redmond II|Sadie Redmond]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Amber Prescott II|Amber Prescott]] · [[Néel II|Néel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Kurviertel|Buch_der_Menschen_Firbrook › Kurviertel]]

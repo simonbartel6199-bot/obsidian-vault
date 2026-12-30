@@ -38,7 +38,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Alles Weitere steht im [[Vollprofil_Fiora_Lozano II|Vollprofil]]
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Clayton Leblanc II|Clayton Leblanc]] · [[Clémence Fournier II|Clémence Fournier]] · [[Enrico Marchetti II|Enrico Marchetti]] · [[Florent Masson II|Florent Masson]] · [[Marit Ek II|Marit Ek]] · [[Marthe Lefebvre II|Marthe Lefebvre]] · [[Mireille Vidal II|Mireille Vidal]] · [[Seraphina Hudson II|Seraphina Hudson]] · [[Simon Bartel II|Simon Bartel]] · [[Siwan Le Corre II|Siwan Le Corre]] · [[Tjorben Wiese II|Tjorben Wiese]] · [[Turoldgasse II|Turoldgasse]]
+- [[Neelville II|Neelville]] · [[Clayton Leblanc II|Clayton Leblanc]] · [[Clémence Fournier II|Clémence Fournier]] · [[Enrico Marchetti II|Enrico Marchetti]] · [[Florent Masson II|Florent Masson]] · [[Marit Ek II|Marit Ek]] · [[Marthe Lefebvre II|Marthe Lefebvre]] · [[Mireille Vidal II|Mireille Vidal]] · [[Sadie Redmond II|Sadie Redmond]] · [[Seraphina Hudson II|Seraphina Hudson]] · [[Simon Bartel II|Simon Bartel]] · [[Siwan Le Corre II|Siwan Le Corre]] · [[Tjorben Wiese II|Tjorben Wiese]] · [[Turoldgasse II|Turoldgasse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Gassen|Buch_der_Menschen_Doerfer › Gassen]]

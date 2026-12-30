@@ -117,6 +117,7 @@ dokumentart: kanon
 | Aideen Lambert ↔ Aoife Sheehan | Tierärztinnen für Großvieh im Tal (Unterstadt) |
 | Fiora Lozano ↔ Clayton Leblanc | ihr Renningenieur bei FBM Racing; dienstags gehen sie die Daten durch, und vor jeder Ausfahrt hält er ihr die Handschuhe hin |
 | Fiora Lozano ↔ Siwan Le Corre | ihre Teamchefin bei FBM Racing; fährt die 87 selbst, wenn Lozano in der WEC startet |
+| Fiora Lozano ↔ Sadie Redmond | fahren bei FBM Racing die beiden Corvettes, Lozano die 87 und Redmond die 48 |
 | Fiora Lozano ↔ Clémence Fournier | arbeiten an Fotografien, für ein einziges Bild einen ganzen Nachmittag (Neustadt) |
 | Fiora Lozano ↔ Simon Bartel | Bekannte vom Ring; Wortgefechte über die Boxenmauer, sein Einspruch klebt an ihrem Kühlschrank (Kirchacker) |
 | Fiora Lozano ↔ Seraphina Hudson | treffen sich immer wieder zufällig in der Säumerstube (Neustadt) |

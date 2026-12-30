@@ -138,6 +138,9 @@ dokumentart: kanon
 | Svea Dahl → Pauline Fortin | rudert im Ruderclub Firwater, den Fortin leitet |
 | Frédérique MacRae ↔ Josefine Moulin | befreundet; hat alle ihre Tattoos gestochen (Unterstadt) |
 | Theodore Blackie ↔ Josefine Moulin | stehen im Lager 9 zusammen hinter der Theke (Unterstadt) |
+| Josefine Moulin → Jules Vincent | isst vor der Schicht im Lager 9 seinen Cheeseburger (Unterstadt) |
+| Josefine Moulin → Cristina Costa | sitzt das ganze Jahr in ihrer Eisdiele, im Winter bei den Waffeln (Unterstadt) |
+| Josefine Moulin → Bríd Daly | führt ihre Freundin auf die Ringbrücke, wenn Daly dort Fiddle spielt (Unterstadt) |
 | Élianne Beauchamp ↔ Katell Beaton | Gesellin in ihrer Goldschmiede; hat bei ihr gelernt und ist geblieben (Neustadt) |
 | Élianne Beauchamp → Rania LeBlanc | holt sich bei ihr mittags etwas mit viel Käse (Neustadt) |
 | Élianne Beauchamp → Róisín Doyle | isst nach der Arbeit in ihrem Gasthaus an der Salzbrücke (Neustadt) |

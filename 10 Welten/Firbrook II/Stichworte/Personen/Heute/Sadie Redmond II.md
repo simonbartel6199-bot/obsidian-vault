@@ -32,7 +32,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gerade sucht sie sich ein neues Ehrenamt
 
 ## Verbunden mit
-- [[Bérénice Fitz-Néel II|Bérénice Fitz-Néel]]
+- [[Fiora Lozano II|Fiora Lozano]] · [[Bérénice Fitz-Néel II|Bérénice Fitz-Néel]]
 
 ## Fundstellen
 - [[Starterfelder II#Kapitel 8 · Firestone GT Series|Starterfelder › Kapitel 8 · Firestone GT Series]]

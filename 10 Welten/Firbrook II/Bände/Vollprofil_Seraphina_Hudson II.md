@@ -5,7 +5,7 @@ dokumentart: kanon
 
 **Zweck:** das Vollprofil von Seraphina Hudson in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Seraphina Hudson II|Kleiderschrank]]), die Fahrzeuge im Einzelnen ([[Fuhrparkdokument_Privatfahrzeuge II|Fuhrparkdokument Privatfahrzeuge]] · [[Fuhrparkdokument_Rettungsdienst II|Fuhrparkdokument Rettungsdienst]]), das Viertel ([[Viertelband_Neustadt II|Viertelband Neustadt]]) und die Verbindungen der Bewohner untereinander ([[Oertliches_Netz_Neustadt II|Örtliches Netz Neustadt]]).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Seraphina Hudson II|Kleiderschrank]]), die Fahrzeuge im Einzelnen ([[Fuhrparkdokument_Privatfahrzeuge II|Fuhrparkdokument Privatfahrzeuge]] · [[Fuhrparkdokument_Rettungsdienst II|Fuhrparkdokument Rettungsdienst]]), das Viertel ([[Viertelband_Neustadt II|Viertelband Neustadt]]), das Kurzprofil ihrer engsten Freundin ([[Kurzprofile_Umfeld_Seraphina_Hudson II|Kurzprofile Umfeld Seraphina Hudson]]) und die Verbindungen der Bewohner untereinander ([[Oertliches_Netz_Neustadt II|Örtliches Netz Neustadt]]).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 
