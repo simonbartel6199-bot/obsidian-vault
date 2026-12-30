@@ -14,8 +14,10 @@ tags: [idee]
 ## Idee
 „Als erstes lass uns eine Rennstrecke bauen. Es soll ein NASCAR / IndyCar oval mit infield track werden. Die Länge des Ovals soll 1,5 Meilen sein. Wir bauen es anhand des 3D Modells und halten alles in einem markdown und die Strecke als Skript aus dem 3D Modell“ (Simon, 30.12.2026)
 
+„Das Oval passt. Der infieldkurs bekommt am Ende der gegengeraden eine Busstopp Schikane“ (Simon, 30.12.2026)
+
 ## Stand
-Fest steht, was oben unter **Idee** steht. Alle übrigen Maße und der Verlauf des Infield-Kurses sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
+Fest stehen das Oval mit seinen Maßen und die Busstopp-Schikane am Ende der Gegengeraden. Boxengasse, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
 ![[Lageplan.svg]]
 
@@ -27,16 +29,16 @@ Die Form ist ein D-Oval: Die Zielgerade ist ein flacher Bogen, die Gegengerade i
 | Maß | Wert | Stand |
 |---|---|---|
 | Länge, Mittellinie | **1,5 Meilen** (2.414 m) | fest |
-| Zielgerade | 580 m, Bogen mit Radius 950 m | *(Entwurf)* |
-| Gegengerade | 414 m | *(Entwurf)* |
-| Kurven T1/T2 und T3/T4 | je 710 m mit Übergängen, Radius 228,6 m (750 Fuß) | *(Entwurf)* |
-| Übergangsbögen | je 70 m; hier wächst die Überhöhung | *(Entwurf)* |
-| Überhöhung | Kurven 20°, Geraden 5° | *(Entwurf)* |
-| Fahrbahnbreite | 17,7 m (58 Fuß), auf der Schräge gemessen | *(Entwurf)* |
-| Höchste Stelle der Fahrbahn | 6,0 m an der Außenkante der Kurven | *(Entwurf)* |
-| Apron innen | 5 m, eben | *(Entwurf)* |
-| Außenmauer | 1,1 m hoch, 0,6 m dick | *(Entwurf)* |
-| Ausdehnung bis zur Mauer | 959 × 519 m | *(Entwurf)* |
+| Zielgerade | 580 m, Bogen mit Radius 950 m | fest |
+| Gegengerade | 414 m | fest |
+| Kurven T1/T2 und T3/T4 | je 710 m mit Übergängen, Radius 228,6 m (750 Fuß) | fest |
+| Übergangsbögen | je 70 m; hier wächst die Überhöhung | fest |
+| Überhöhung | Kurven 20°, Geraden 5° | fest |
+| Fahrbahnbreite | 17,7 m (58 Fuß), auf der Schräge gemessen | fest |
+| Höchste Stelle der Fahrbahn | 6,0 m an der Außenkante der Kurven | fest |
+| Apron innen | 5 m, eben | fest |
+| Außenmauer | 1,1 m hoch, 0,6 m dick | fest |
+| Ausdehnung bis zur Mauer | 959 × 519 m | fest |
 
 ## Boxengasse
 Sie liegt innen an der Zielgeraden.
@@ -48,9 +50,9 @@ Sie liegt innen an der Zielgeraden.
 | Einfahrt, Ausfahrt | 430 m vor und 240 m nach Start/Ziel | *(Entwurf)* |
 
 ## Infield-Kurs
-Eine Runde ist **3,42 km** (2,13 Meilen) lang, davon 2,01 km im Infield-Abschnitt. Die Fahrbahn ist dort 12 m breit. Mit T3 und T4 hat die Runde 13 Kurven *(Entwurf)*.
+Eine Runde ist **3,45 km** (2,14 Meilen) lang. Die Fahrbahn ist abseits des Ovals 12 m breit. Mit T3 und T4 hat die Runde 17 Kurven *(Entwurf)*.
 
-Der Kurs verlässt die Zielgerade 262 m nach Start/Ziel, kurz hinter der Boxenausfahrt. Auf die Gegengerade kommt er in Kurve 11 zurück. Danach geht es durch T3 und T4 zurück zu Start/Ziel; T1 und T2 lässt er aus.
+Der Kurs verlässt die Zielgerade 262 m nach Start/Ziel, kurz hinter der Boxenausfahrt. Auf die Gegengerade kommt er in Kurve 11 zurück, an ihrem Ende folgt die Busstopp-Schikane. Danach geht es durch T3 und T4 zurück zu Start/Ziel; T1 und T2 lässt er aus.
 
 | Kurve | Richtung | Radius | Winkel |
 |---|---|---|---|
@@ -65,6 +67,12 @@ Der Kurs verlässt die Zielgerade 262 m nach Start/Ziel, kurz hinter der Boxenau
 | 9 | links | 110 m | 16° |
 | 10 | links | 42 m | 78° |
 | 11 | links | 42 m | 90° |
+| 12 | links | 18 m | 65° |
+| 13 | rechts | 18 m | 65° |
+| 14 | rechts | 18 m | 65° |
+| 15 | links | 18 m | 65° |
+
+**Busstopp-Schikane (Kurve 12 bis 15).** Sie liegt vor T3, nach rund 185 m Geradeausfahrt ab Kurve 11. Der Kurs schwenkt nach links vom Oval, läuft ein kurzes Stück parallel dazu und kommt vor der Steilkurve zurück. Der Versatz beträgt 32 m, zwischen Schikane und Apron bleiben 12 m Grün *(Entwurf)*. Auf dem Oval fährt man daran vorbei.
 
 ## Reale Vorbilder
 Kein Kanon, nur zur Orientierung.
@@ -89,5 +97,4 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 ## Offene Fragen
 - Welche Welt, oder eine eigene?
 - Name der Strecke
-- D-Oval oder Quad-Oval mit zwei Knicken in der Zielgeraden?
 - Tribünen, Boxengebäude, Fahrerlager, Tunnel, Flutlicht: noch nichts angelegt

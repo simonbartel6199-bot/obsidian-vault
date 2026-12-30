@@ -29,12 +29,17 @@ BOX_PLAETZE, BOX_PLATZ_LAENGE = 43, 9.0
 BOX_EIN, BOX_VON, BOX_BIS, BOX_AUS = -430.0, -285.0, 140.0, 240.0  # Meter ab Start/Ziel
 INFIELD_BREITE = 12.0
 INFIELD_AB = 262.0             # hier verlässt der Kurs die Zielgerade
-INFIELD_ZURUECK_X = -60.0      # hier ist er zurück auf der Gegengeraden
+INFIELD_ZURUECK_X = -190.0     # ab hier bleibt er auf dem Oval (nach der Schikane)
+# Busstopp-Schikane am Ende der Gegengeraden: links, rechts, rechts, links
+BUS_X = -90.0                  # Eckpunkt der ersten Kurve
+BUS_TIEFE = 32.0               # Versatz nach innen, Mitte zu Mitte
+BUS_LAENGE = 45.0              # Abstand der beiden inneren Eckpunkte
+BUS_WINKEL, BUS_RADIUS = 65.0, 18
 # Eckpunkte des Infield-Kurses: x, y, Kurvenradius. None = wird berechnet.
 INFIELD = [
     (None, None, 24), (222, -62, 38), (392, -42, 32), (352, 98, 45),
     (110, 8, 90), (-90, -40, 120), (-345, -30, 26), (-318, 78, 26),
-    (-120, 62, 110), (150, 118, 42), (150, None, 42),
+    (-120, 62, 110), (150, 118, 42), (150, None, 42),   # Kurve 11: auf die Gegengerade
 ]
 # ----------------------------------------------------------------------
 B2 = OVAL_BREITE / 2
@@ -131,6 +136,9 @@ def infield():
     v = [list(e) for e in INFIELD]
     v[0][:2] = x0 + 38 * math.cos(w0), y0 + 38 * math.sin(w0)
     v[-1][1] = YG
+    q = BUS_TIEFE / math.tan(math.radians(BUS_WINKEL))
+    v += [(BUS_X, YG, BUS_RADIUS), (BUS_X - q, YG - BUS_TIEFE, BUS_RADIUS),
+          (BUS_X - q - BUS_LAENGE, YG - BUS_TIEFE, BUS_RADIUS), (BUS_X - 2 * q - BUS_LAENGE, YG, BUS_RADIUS)]
     ecken = [(x0, y0, 0)] + [tuple(e) for e in v] + [(INFIELD_ZURUECK_X, YG, 0)]
     pts, kurven, rest = [(x0, y0)], [], []
     ende_vorher = 0.0
@@ -314,7 +322,8 @@ def svg():
         r = math.dist((sx, sy), (mx, my)); q = 21 / r
         x, y = sx + (sx - mx) * q, sy + (sy - my) * q
         if k["nr"] == 1: x, y = sx - 23, sy + 6
-        if k["nr"] == len(KURVEN): x, y = sx - 26, sy - 20
+        if k["nr"] == len(INFIELD): x, y = sx - 26, sy - 20
+        if k["nr"] in (len(INFIELD) + 1, len(INFIELD) + 4): y = YG + 24
         text(x, y - 5, str(k["nr"]), 15, "#a3231a", b)
     text(0, -332, "Rot: Infield-Kurs mit Kurvennummern. Norden ist oben.", 14)
     o.append('<path d="M-540 330v8h100v-8" fill="none" stroke="#1d2126" stroke-width="2"/>'); text(-490, -326, "100 m", 14)
@@ -346,7 +355,11 @@ def messen():
     kum = [0.0]
     for a, b in zip(inf, inf[1:]): kum.append(kum[-1] + math.dist(a[:2], b[:2]))
     selbst = min(math.dist(inf[i][:2], inf[k][:2]) for i in range(0, len(inf), 2) for k in range(i, len(inf), 2) if kum[k] - kum[i] > 180) - INFIELD_BREITE
-    kern = [p for p, s in zip(inf, kum) if 70 < s < li - 330]
+    k10 = KURVEN[len(INFIELD) - 2]["scheitel"]
+    ende = min(range(len(inf)), key=lambda i: math.dist(inf[i][:2], k10))
+    kern = [p for p, s in zip(inf[:ende], kum) if s > 70]
+    tief = min(p[1] for p in inf[ende:] if BUS_X - 2 * BUS_LAENGE < p[0] < BUS_X)
+    gruen = YG - tief - innen(OVAL_LAENGE / 2) - APRON - INFIELD_BREITE / 2
     apron = min(lage(*p[:2])[1] - innen(lage(*p[:2])[0]) for p in kern) - APRON - INFIELD_BREITE / 2
     bx = mitte(t["Boxengasse"])
     gasse = min(math.dist(p[:2], q[:2]) for p in kern for q in bx) - (INFIELD_BREITE + BOX_BREITE) / 2
@@ -360,6 +373,7 @@ def messen():
         "Infield-Abschnitt (m)": li, "Infield-Kurs ganze Runde (m)": li + OVAL_ANTEIL, "Infield-Kurs ganze Runde (Meilen)": (li + OVAL_ANTEIL) / MEILE,
         "Zielgerade, flacher Bogen (m)": 2 * A, "Gegengerade (m)": 2 * GEGEN_HALB, "Kurve T1/T2 mit Übergängen (m)": C + 2 * UEBERGANG,
         "Freiraum Infield zu sich selbst (m)": selbst, "Freiraum Infield zum Apron (m)": apron, "Freiraum Infield zur Boxengasse (m)": gasse,
+        "Grünstreifen Schikane zum Apron (m)": gruen,
     }
 
 
@@ -374,6 +388,7 @@ def pruefen():
         ("Neigung stimmt nicht", abs(m["Neigung größte (Grad)"] - NEIGUNG_KURVE) < .05 and abs(m["Neigung kleinste (Grad)"] - NEIGUNG_GERADE) < .05),
         ("Infield-Kurs liegt zu dicht an sich selbst", m["Freiraum Infield zu sich selbst (m)"] >= 20),
         ("Infield-Kurs liegt zu dicht am Oval", m["Freiraum Infield zum Apron (m)"] >= 10),
+        ("Schikane liegt zu dicht am Apron", m["Grünstreifen Schikane zum Apron (m)"] >= 10),
         ("Infield-Kurs liegt zu dicht an der Boxengasse", m["Freiraum Infield zur Boxengasse (m)"] >= 10)) if not ok]
     print("FEHLER: " + "; ".join(fehler) if fehler else "Alle Prüfungen bestanden.")
     return not fehler
