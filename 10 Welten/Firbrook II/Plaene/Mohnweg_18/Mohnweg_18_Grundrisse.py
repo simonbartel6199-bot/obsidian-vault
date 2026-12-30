@@ -64,7 +64,7 @@ TUEREN = [
     ("Schuppen", (0.6, 17.5), (-1, 0), (0, -1), 1.2, AW, "Proberaum", "Garten", True),
     ("Schuppen", (1.4, 22.2), (-1, 0), (0, 1), 0.9, AW, "Lagerraum", "Garten", True),
 ]
-# Möbel: Raum, Beschriftung, x, y, b, h, Höhe, Art. "flach" = begehbar, "fest" = gemauert, "wand" = hängt an der Wand, "kueche", "baum", sonst "platz"
+# Möbel: Raum, Beschriftung, x, y, b, h, Höhe, Art. "flach" = begehbar, "fest" = gemauert, "wand" = hängt an der Wand, "geraet" = steht auf der Arbeitsplatte, "kueche", "baum", sonst "platz"
 # Fernseher 75 Zoll 1,668 x 0,968 x 0,075 m; Soundbar 1,222 x 0,095 x 0,17 m; Subwoofer 0,341 x 0,45 x 0,38 m; hintere Lautsprecher 0,111 x 0,16 x 0,118 m
 MOEBEL = [
     ("Wohnküche", "Kamin", -1.55, -1.05, 0.15, 1.2, 1.2, "fest"),
@@ -89,7 +89,8 @@ MOEBEL = [
     ("Wohnküche", "", 3.3, -0.45, 0.65, 0.6, 0.9, "kueche"),
     ("Wohnküche", "Spüle", 3.3, 1.35, 0.65, 0.7, 0.9, "kueche"),
     ("Wohnküche", "", 3.3, 0.75, 0.65, 0.6, 0.9, "kueche"),
-    ("Wohnküche", "Arbeits- platte", 3.3, 2.05, 0.65, 0.9, 0.9, "kueche"),
+    ("Wohnküche", "Platte", 3.3, 2.05, 0.65, 0.9, 0.9, "kueche"),
+    ("Wohnküche", "", 3.52, 2.64, 0.38, 0.29, 1.3, "geraet"),
     ("Wohnküche", "Küchentisch", 0.95, 0.75, 1.5, 0.85, 0.75, "platz"),
     ("Wohnküche", "Stuhl", 1.1, 0.3, 0.45, 0.45, 0.9, "platz"), ("Wohnküche", "Stuhl", 1.85, 0.3, 0.45, 0.45, 0.9, "platz"),
     ("Wohnküche", "Stuhl", 1.1, 1.6, 0.45, 0.45, 0.9, "platz"), ("Wohnküche", "Stuhl", 1.85, 1.6, 0.45, 0.45, 0.9, "platz"),
@@ -140,7 +141,7 @@ def bogen(t):
     return [(hx + r * (dx * math.cos(a) + ox * math.sin(a)), hy + r * (dy * math.cos(a) + oy * math.sin(a)))
             for r in [w * i / 12 for i in range(1, 13)] for a in [math.pi / 2 * j / 12 for j in range(13)]]
 def hindernisse(raum):
-    h = [(m[1] or "Unterschrank", tuple(m[2:6])) for m in MOEBEL if m[0] == raum and m[7] not in ("flach", "wand")]
+    h = [(m[1] or "Unterschrank", tuple(m[2:6])) for m in MOEBEL if m[0] == raum and m[7] not in ("flach", "wand", "geraet")]
     if raum in ("Wohnküche", "Schlafzimmer"): h.append(("Schornstein", SCHORNSTEIN))
     return h
 def pruefe():
@@ -228,6 +229,7 @@ def moebel(g):
         if GESCHOSS[raum] != g: continue
         if art == "fest": o.append(re_((x, y, b, h), P["ziegel"], f"{raum}: {n}, gemauert"))
         elif art == "wand": o.append(re_((x, y, b, h), P["kontur"], f"{raum}: Fernseher, Soundbar oder Lautsprecher, {de(b, 2)} x {de(h, 2)} m", 0))
+        elif art == "geraet": o.append(re_((x, y, b, h), P["papier"], f"{raum}: Küchenmaschine auf der Arbeitsplatte, {de(b, 2)} x {de(h, 2)} m", 0.02))
         elif art == "baum": o.append(f'<circle cx="{x + b / 2:.2f}" cy="{y + h / 2:.2f}" r="{b / 2:.2f}" fill="{P["gruen"]}" stroke="{P["kontur"]}" stroke-width="0.025"/><!-- {raum}: Christbaum im Advent, Durchmesser {de(b, 1)} m -->')
         else: o.append(re_((x, y, b, h), P["gruen2"] if art == "kueche" else P["papier"], f"{raum}: {n.replace('- ', '') or 'Unterschrank mit Arbeitsplatte'}, {de(b, 2)} x {de(h, 2)} m", 0.025))
         if n and not n.endswith(" "):  # Leerzeichen am Ende: Beschriftung steht daneben

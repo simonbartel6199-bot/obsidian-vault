@@ -103,9 +103,9 @@
 <rect x="3.30" y="1.35" width="0.65" height="0.70" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Spüle, 0,65 x 0,70 m -->
 <text x="3.62" y="1.77" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Spüle</text>
 <rect x="3.30" y="0.75" width="0.65" height="0.60" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Unterschrank mit Arbeitsplatte, 0,65 x 0,60 m -->
-<rect x="3.30" y="2.05" width="0.65" height="0.90" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Arbeitsplatte, 0,65 x 0,90 m -->
-<text x="3.62" y="2.48" font-family="Georgia, serif" font-size="0.14" text-anchor="middle" fill="#1a1a1a">Arbeits-</text>
-<text x="3.62" y="2.63" font-family="Georgia, serif" font-size="0.14" text-anchor="middle" fill="#1a1a1a">platte</text>
+<rect x="3.30" y="2.05" width="0.65" height="0.90" fill="#8fa87a" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Platte, 0,65 x 0,90 m -->
+<text x="3.69" y="2.50" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a" transform="rotate(-90 3.69 2.50)">Platte</text>
+<rect x="3.52" y="2.64" width="0.38" height="0.29" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.02" /><!-- Wohnküche: Küchenmaschine auf der Arbeitsplatte, 0,38 x 0,29 m -->
 <rect x="0.95" y="0.75" width="1.50" height="0.85" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Küchentisch, 1,50 x 0,85 m -->
 <text x="1.70" y="1.24" font-family="Georgia, serif" font-size="0.20" text-anchor="middle" fill="#1a1a1a">Küchentisch</text>
 <rect x="1.10" y="0.30" width="0.45" height="0.45" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.025" /><!-- Wohnküche: Stuhl, 0,45 x 0,45 m -->

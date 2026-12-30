@@ -114,7 +114,7 @@ Die **Treppe** beginnt in der Wohnküche gleich neben der Diele, macht unter ein
 
 ---
 
-## 4 · Räume im Detail *(Entwurf)*
+## 4 · Räume im Detail
 
 **Für alle Räume:** Die Wände sind mit senkrechten Holzbrettern verkleidet und weiß gestrichen, nur das Schlafzimmer ist dunkel. Auf dem Boden liegen breite, geölte Dielen, in denen man jede Hundekralle sieht. Diele, Gäste-WC und Bad haben graue Fliesen, weil ein Schornsteinfeger selten sauber nach Hause kommt. Die Türen sind alte Füllungstüren mit schwarzen Klinken. In jedem Geschoss hängt mehr als ein Rauchmelder.
 
@@ -126,7 +126,7 @@ Die **Treppe** beginnt in der Wohnküche gleich neben der Diele, macht unter ein
 
 **Wohnküche, 37,0 m².** Zum Garten zwei Fenster und die zweiflügelige Terrassentür, nach Südosten ein Fenster über der Spüle, zur Straße eines am Wohnplatz. Von der Diele kommt man in der Mitte des Raums an. Rechts beginnt die Treppe, dahinter führt eine schmale Tür in die Kammer. An der nordwestlichen Wand liegt die Tür zum Wintergarten.
 
-Links ist die Küche. Die Zeile läuft an der ganzen Südostwand entlang und ist erst wenige Jahre alt: **dunkelgrüne Fronten mit Rahmen und Messinggriffen**, eine dicke Arbeitsplatte aus geölter Eiche, Induktionsfeld, Backofen und Geschirrspüler. Zwischen Platte und Hängeregal sitzen cremeweiße Fliesen, auf dem Regal stehen Gewürze, Linsen, Nudeln und die dunkle Schokolade für den Morgen. Die Dunsthaube arbeitet mit Umluft, denn eine Abzugshaube würde dem Ofen den Rauch aus dem Schornstein ziehen. Simon erklärt das ungefragt jedem, der darunter kocht. Am Kühlschrank hängt zwischen Terminzetteln und einem Foto von Gojira am Strand die verblichene **Kopie des Lottoscheins**. Auf dem Herd steht der große **Topf aus Gusseisen**, weil sich das Wegräumen nicht lohnt. Unter der Lampe in der Mitte der Küche steht der **Küchentisch** aus Kiefer mit vier Stühlen, von denen keine zwei zusammengehören. Hier isst er mit Besuch, hier landen auch die Zettel des Tages. Die Näpfe von Gojira stehen neben der Terrassentür.
+Links ist die Küche. Die Zeile läuft an der ganzen Südostwand entlang und ist erst wenige Jahre alt: **dunkelgrüne Fronten mit Rahmen und Messinggriffen**, eine dicke Arbeitsplatte aus geölter Eiche, Induktionsfeld, Backofen und Geschirrspüler. Zwischen Platte und Hängeregal sitzen cremeweiße Fliesen, auf dem Regal stehen Gewürze, Linsen, Nudeln und die dunkle Schokolade für den Morgen. Die Dunsthaube arbeitet mit Umluft, denn eine Abzugshaube würde dem Ofen den Rauch aus dem Schornstein ziehen. Simon erklärt das ungefragt jedem, der darunter kocht. Am Kühlschrank hängt zwischen Terminzetteln und einem Foto von Gojira am Strand die verblichene **Kopie des Lottoscheins**. Auf dem Herd steht der große **Topf aus Gusseisen**, weil sich das Wegräumen nicht lohnt. Am Gartenende der Arbeitsplatte glänzt die silberne **Küchenmaschine**. Sie wiegt die Zutaten gleich in der Schüssel ab und hält den Hefeteig warm, und wenn Simon seine drei Gänge kocht, läuft sie bei mindestens zweien mit. Unter der Lampe in der Mitte der Küche steht der **Küchentisch** aus Kiefer mit vier Stühlen, von denen keine zwei zusammengehören. Hier isst er mit Besuch, hier landen auch die Zettel des Tages. Die Näpfe von Gojira stehen neben der Terrassentür.
 
 Den Raum teilt der gemauerte **Schornstein**. Auf der Küchenseite steht der schwarze **Holzofen**, der im Winter das ganze Haus wärmt. Auf der Wohnseite brennt der offene **Kamin**, mit einem Gitter davor, einer Steinplatte auf dem Boden und einem Sims aus einem alten Balken. Seitlich daneben liegt das **Hundebett**, das Gojira benutzt, wenn das Sofa besetzt ist.
 
@@ -134,6 +134,7 @@ Gegenüber vom Kamin steht an der Wand das **Ledersofa**, dunkelbraun, gebraucht
 
 An der Treppenwand hängt über einem Lowboard aus Eiche der Fernseher. Er sitzt auf einem Schwenkarm, damit Simon ihn zum Sofa drehen kann. Auf dem Lowboard liegt die Soundbar, daneben steht der Subwoofer, und über den beiden Enden des Sofas hängen die hinteren Lautsprecher. Bei „Top Gun“ klirren in der Küche die Gläser. Die Wohnküche ist der Raum für fast alles: kochen, essen, Platten hören, mit dem Hund diskutieren und Freunde an den Tisch setzen.
 
+**Küchenmaschine:** Kenwood Titanium Chef Patissier XL KWL90.244SI, silber, mit zwei Edelstahlschüsseln, 7 und 5 Liter, eingebauter Waage und Wärmefunktion.
 **Fernseher:** Panasonic W80C, 75 Zoll, 4K QLED mit Fire TV, 1,67 m breit.
 **Soundsystem:** Teufel CINEBAR PRO 2, Surround-Set 7.1.2 für Dolby Atmos, schwarz; Soundbar 1,22 m breit, dazu ein kabelloser Subwoofer und zwei kabellose Lautsprecher hinten.
 
