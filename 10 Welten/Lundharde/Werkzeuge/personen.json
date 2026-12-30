@@ -7298,229 +7298,435 @@
   "art": "prosa"
  },
  {
+  "name": "Dr. Leetje Wittbek",
+  "alter": 49,
+  "rolle": "Hausärztin",
+  "text": "hat die Praxis an der Dorfstraße 47 und wohnt darüber. Man kann sie auch nachts anrufen. Sie nennt das nie Dienst, sondern das, was man macht, wenn man die Einzige ist.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Gesundheit",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "4 · Infrastruktur und Versorgung",
+   "Gesundheit"
+  ],
+  "zeile": 133,
+  "art": "prosa"
+ },
+ {
+  "name": "Dr. Leetje Wittbek",
+  "alter": 49,
+  "rolle": "Hausärztin — hat die Praxis an der Dorfstraße 47 und wohnt darüber",
+  "text": "Leetje Wittbek (49), Hausärztin — hat die Praxis an der Dorfstraße 47 und wohnt darüber.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Gesundheit",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "4 · Infrastruktur und Versorgung",
+   "Gesundheit"
+  ],
+  "zeile": 133,
+  "art": "text"
+ },
+ {
   "name": "Iris Alberts",
   "alter": 46,
-  "rolle": "",
-  "text": "Schulleiterin: Iris Alberts (46).",
+  "rolle": "Schulleiterin",
+  "text": "steht morgens an der Tür und zählt mit, ohne dass es wie Zählen aussieht.",
   "band": "Dorfbuch_Sandhoern",
   "abschnitt": "Schule",
   "kopf": [
    "Dorfbuch Sandhörn",
-   "V · Infrastruktur und Versorgung",
+   "4 · Infrastruktur und Versorgung",
    "Schule"
   ],
-  "zeile": 211,
-  "art": "text"
- },
- {
-  "name": "Elodie Thoms",
-  "alter": 23,
-  "rolle": "",
-  "text": "Im Winter hilft Elodie Thoms (23) stundenweise aus, wenn der Campingplatz an der Küste geschlossen hat *(Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*.",
-  "band": "Dorfbuch_Sandhoern",
-  "abschnitt": "Handel",
-  "kopf": [
-   "Dorfbuch Sandhörn",
-   "V · Infrastruktur und Versorgung",
-   "Handel"
-  ],
-  "zeile": 215,
-  "art": "text"
- },
- {
-  "name": "Thöre Eggersen",
-  "alter": 46,
-  "rolle": "Wehrführer",
-  "text": "",
-  "band": "Dorfbuch_Sandhoern",
-  "abschnitt": "Die Wehr",
-  "kopf": [
-   "Dorfbuch Sandhörn",
-   "VI · Feuerwehr und Rettung",
-   "Die Wehr"
-  ],
-  "zeile": 229,
-  "art": "zelle"
- },
- {
-  "name": "Marie-Sophie Hinrichsen",
-  "alter": 38,
-  "rolle": "Stellvertreterin",
-  "text": "",
-  "band": "Dorfbuch_Sandhoern",
-  "abschnitt": "Die Wehr",
-  "kopf": [
-   "Dorfbuch Sandhörn",
-   "VI · Feuerwehr und Rettung",
-   "Die Wehr"
-  ],
-  "zeile": 230,
-  "art": "zelle"
- },
- {
-  "name": "Tomke Nielsen",
-  "alter": 52,
-  "rolle": "Gerätewart",
-  "text": "",
-  "band": "Dorfbuch_Sandhoern",
-  "abschnitt": "Die Wehr",
-  "kopf": [
-   "Dorfbuch Sandhörn",
-   "VI · Feuerwehr und Rettung",
-   "Die Wehr"
-  ],
-  "zeile": 231,
-  "art": "zelle"
- },
- {
-  "name": "Thöre Eggersen",
-  "alter": 46,
-  "rolle": "Wehrführer",
-  "text": "Fischer im Hafenviertel.",
-  "band": "Dorfbuch_Sandhoern",
-  "abschnitt": "Die Wehr",
-  "kopf": [
-   "Dorfbuch Sandhörn",
-   "VIII · Menschen",
-   "Die Wehr"
-  ],
-  "zeile": 312,
-  "art": "prosa"
- },
- {
-  "name": "Marie-Sophie Hinrichsen",
-  "alter": 38,
-  "rolle": "Stellvertreterin",
-  "text": "Führt den Kaufmannsladen im Dorfteil und ist tagsüber immer erreichbar — der Grund, warum sie es ist.",
-  "band": "Dorfbuch_Sandhoern",
-  "abschnitt": "Die Wehr",
-  "kopf": [
-   "Dorfbuch Sandhörn",
-   "VIII · Menschen",
-   "Die Wehr"
-  ],
-  "zeile": 314,
-  "art": "prosa"
- },
- {
-  "name": "Tomke Nielsen",
-  "alter": 52,
-  "rolle": "Gerätewart",
-  "text": "",
-  "band": "Dorfbuch_Sandhoern",
-  "abschnitt": "Die Wehr",
-  "kopf": [
-   "Dorfbuch Sandhörn",
-   "VIII · Menschen",
-   "Die Wehr"
-  ],
-  "zeile": 316,
-  "art": "prosa"
- },
- {
-  "name": "Levke Ahlfsen",
-  "alter": 57,
-  "rolle": "Turmwärterin",
-  "text": "Wohnt im Nebenhaus, führt hinauf, schließt auf und zu. **Sie hat die Stelle von ihrem Onkel übernommen, der sie von seinem Vater hatte.** Wer nach ihr kommt, ist noch nicht ausgemacht, und im Ort spricht man vorsichtig darüber.",
-  "band": "Dorfbuch_Sandhoern",
-  "abschnitt": "Am Leuchtturm",
-  "kopf": [
-   "Dorfbuch Sandhörn",
-   "VIII · Menschen",
-   "Am Leuchtturm"
-  ],
-  "zeile": 320,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Leetje Wittbek",
-  "alter": 49,
-  "rolle": "Hausärztin",
-  "text": "Praxis im Dorfteil, Wohnung darüber. Rund um die Uhr ansprechbar — **was sie nie als Dienst bezeichnet, sondern als das, was man macht, wenn man die Einzige ist.**",
-  "band": "Dorfbuch_Sandhoern",
-  "abschnitt": "Im Dorfteil",
-  "kopf": [
-   "Dorfbuch Sandhörn",
-   "VIII · Menschen",
-   "Im Dorfteil"
-  ],
-  "zeile": 324,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Leetje Wittbek",
-  "alter": 49,
-  "rolle": "Hausärztin",
-  "text": "Leetje Wittbek (49), Hausärztin. Praxis im Dorfteil, Wohnung darüber.",
-  "band": "Dorfbuch_Sandhoern",
-  "abschnitt": "Im Dorfteil",
-  "kopf": [
-   "Dorfbuch Sandhörn",
-   "VIII · Menschen",
-   "Im Dorfteil"
-  ],
-  "zeile": 324,
-  "art": "text"
- },
- {
-  "name": "Silke Medelby",
-  "alter": 44,
-  "rolle": "Vorsitzende der Dorfgenossenschaft",
-  "text": "Sie vergibt die Häuser, und das ist **die härteste Aufgabe im Ort**: Jede Vergabe ist eine Absage an jemand anderen, den sie kennt.",
-  "band": "Dorfbuch_Sandhoern",
-  "abschnitt": "Im Dorfteil",
-  "kopf": [
-   "Dorfbuch Sandhörn",
-   "VIII · Menschen",
-   "Im Dorfteil"
-  ],
-  "zeile": 326,
+  "zeile": 141,
   "art": "prosa"
  },
  {
   "name": "Hilke Norderby",
   "alter": 41,
   "rolle": "Grundschullehrerin",
-  "text": "Eine Klasse, alle vier Jahrgänge zusammen, rund zwanzig Kinder. Sie kennt jedes Kind im Ort und dessen Eltern von früher.",
+  "text": "kennt jedes Kind im Ort und dessen Eltern von früher.",
   "band": "Dorfbuch_Sandhoern",
-  "abschnitt": "Im Dorfteil",
+  "abschnitt": "Schule",
   "kopf": [
    "Dorfbuch Sandhörn",
-   "VIII · Menschen",
-   "Im Dorfteil"
+   "4 · Infrastruktur und Versorgung",
+   "Schule"
   ],
-  "zeile": 328,
+  "zeile": 143,
+  "art": "prosa"
+ },
+ {
+  "name": "Elodie Thoms",
+  "alter": 23,
+  "rolle": "",
+  "text": "Den Kaufmannsladen an der Dorfstraße 17 führt Marie-Sophie Hinrichsen, im Winter hilft Elodie Thoms (23) stundenweise aus, wenn der Campingplatz an der Küste geschlossen ist *(Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Einkauf und Geld",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "4 · Infrastruktur und Versorgung",
+   "Einkauf und Geld"
+  ],
+  "zeile": 147,
+  "art": "text"
+ },
+ {
+  "name": "Metje Frahm",
+  "alter": 47,
+  "rolle": "Pastorin",
+  "text": "betreut auch Langby und kommt jeden zweiten Sonntag herüber. Der Gottesdienst beginnt um 9 Uhr, zur Gemeinde gehören rund 1.400 der 1.800 Einwohner.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Kirche",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "4 · Infrastruktur und Versorgung",
+   "Kirche"
+  ],
+  "zeile": 151,
+  "art": "prosa"
+ },
+ {
+  "name": "Silke Medelby",
+  "alter": 44,
+  "rolle": "Vorsitzende der Dorfgenossenschaft",
+  "text": "vergibt die Häuser. Jede Vergabe ist eine Absage an jemand anderen, den sie kennt.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Ortsrat und Dorfgenossenschaft",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "4 · Infrastruktur und Versorgung",
+   "Ortsrat und Dorfgenossenschaft"
+  ],
+  "zeile": 157,
+  "art": "prosa"
+ },
+ {
+  "name": "Thöre Eggersen",
+  "alter": 46,
+  "rolle": "Wehrführer",
+  "text": "ist Fischer im Hafenviertel.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 169,
+  "art": "prosa"
+ },
+ {
+  "name": "Marie-Sophie Hinrichsen",
+  "alter": 38,
+  "rolle": "Stellvertreterin",
+  "text": "führt den Kaufmannsladen und ist deshalb tagsüber immer erreichbar.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 171,
+  "art": "prosa"
+ },
+ {
+  "name": "Tomke Nielsen",
+  "alter": 52,
+  "rolle": "Gerätewart",
+  "text": "ist seit 18 Jahren dabei.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 173,
+  "art": "prosa"
+ },
+ {
+  "name": "Kai Mauer",
+  "alter": 45,
+  "rolle": "Hafenarbeiter",
+  "text": "fährt mit der Frühfähre nach Norderhavn. Bei Tagalarm fehlt er, abends ist er immer da.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 175,
+  "art": "prosa"
+ },
+ {
+  "name": "Lena Timm",
+  "alter": 26,
+  "rolle": "Strandverwaltung",
+  "text": "ist die Jüngste in der Wehr und im Sommer den ganzen Tag draußen.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 177,
+  "art": "prosa"
+ },
+ {
+  "name": "Lennart Seifert",
+  "alter": 27,
+  "rolle": "Feuerwehrmann in Nesborg",
+  "text": "wohnt mit Elodie Thoms am Hinterweg 23 (K-44) und ist der Einzige der Wehr mit hauptamtlicher Ausbildung.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "5 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 179,
   "art": "prosa"
  },
  {
   "name": "Onno Risum",
   "alter": 66,
   "rolle": "Fischer",
-  "text": "Fährt noch selbst hinaus, im Hafenviertel geboren, im selben Haus wie sein Vater. Er hat den Wandel gesehen und findet ihn erträglich, **solange keine Ferienwohnung dazwischenkommt**.",
+  "text": "ist im Hafenviertel geboren, lebt im selben Haus wie sein Vater und fährt noch selbst hinaus.",
   "band": "Dorfbuch_Sandhoern",
-  "abschnitt": "Im Hafenviertel",
+  "abschnitt": "Fischerei",
   "kopf": [
    "Dorfbuch Sandhörn",
-   "VIII · Menschen",
-   "Im Hafenviertel"
+   "6 · Wovon man lebt",
+   "Fischerei"
   ],
-  "zeile": 332,
+  "zeile": 218,
   "art": "prosa"
+ },
+ {
+  "name": "Hanne-Marie Petersen-Cordes",
+  "alter": 39,
+  "rolle": "Fischverarbeitung",
+  "text": "spült Netze im Schlaf sauber.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Fischerei",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "6 · Wovon man lebt",
+   "Fischerei"
+  ],
+  "zeile": 219,
+  "art": "prosa"
+ },
+ {
+  "name": "Ernst Fall",
+  "alter": 56,
+  "rolle": "Netzmacher — hat im Winter die meiste Arbeit",
+  "text": "Ernst Fall (56), Netzmacher — hat im Winter die meiste Arbeit.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Werkstätten im Erdgeschoss",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "6 · Wovon man lebt",
+   "Werkstätten im Erdgeschoss"
+  ],
+  "zeile": 225,
+  "art": "text"
  },
  {
   "name": "Mattis Seeth",
   "alter": 35,
-  "rolle": "Bootsbauer",
-  "text": "Werkstatt im Erdgeschoss am Kai, Holz und Kunststoff. **Der Jüngste mit eigenem Betrieb im Ort.**",
+  "rolle": "Bootsbauer — arbeitet mit Holz und Kunststoff und ist der Jüngste mit",
+  "text": "Mattis Seeth (35), Bootsbauer — arbeitet mit Holz und Kunststoff und ist der Jüngste mit eigenem Betrieb im Ort.",
   "band": "Dorfbuch_Sandhoern",
-  "abschnitt": "Im Hafenviertel",
+  "abschnitt": "Werkstätten im Erdgeschoss",
   "kopf": [
    "Dorfbuch Sandhörn",
-   "VIII · Menschen",
-   "Im Hafenviertel"
+   "6 · Wovon man lebt",
+   "Werkstätten im Erdgeschoss"
   ],
-  "zeile": 334,
+  "zeile": 226,
+  "art": "text"
+ },
+ {
+  "name": "Dietmar Freytag",
+  "alter": 52,
+  "rolle": "Bootsbauer — führt beim THW eine Gruppe und kennt jede Untiefe im West",
+  "text": "Dietmar Freytag (52), Bootsbauer — führt beim THW eine Gruppe und kennt jede Untiefe im Westersund.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Werkstätten im Erdgeschoss",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "6 · Wovon man lebt",
+   "Werkstätten im Erdgeschoss"
+  ],
+  "zeile": 227,
+  "art": "text"
+ },
+ {
+  "name": "Nina Prahl",
+  "alter": 32,
+  "rolle": "Räucherei — riecht immer ein wenig nach Buchenrauch",
+  "text": "Nina Prahl (32), Räucherei — riecht immer ein wenig nach Buchenrauch.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Werkstätten im Erdgeschoss",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "6 · Wovon man lebt",
+   "Werkstätten im Erdgeschoss"
+  ],
+  "zeile": 228,
+  "art": "text"
+ },
+ {
+  "name": "Martina Brandt",
+  "alter": 39,
+  "rolle": "Segelmacherin — kennt jedes Boot",
+  "text": "Martina Brandt (39), Segelmacherin — kennt jedes Boot.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Werkstätten im Erdgeschoss",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "6 · Wovon man lebt",
+   "Werkstätten im Erdgeschoss"
+  ],
+  "zeile": 229,
+  "art": "text"
+ },
+ {
+  "name": "Hans-Peter Baasch",
+  "alter": 61,
+  "rolle": "Schlosser — macht Beschläge und Winden und hält das HLF 10 in Schuss",
+  "text": "Hans-Peter Baasch (61), Schlosser — macht Beschläge und Winden und hält das HLF 10 in Schuss.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Werkstätten im Erdgeschoss",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "6 · Wovon man lebt",
+   "Werkstätten im Erdgeschoss"
+  ],
+  "zeile": 230,
+  "art": "text"
+ },
+ {
+  "name": "Levke Ahlfsen",
+  "alter": 57,
+  "rolle": "Turmwärterin",
+  "text": "wohnt im Nebenhaus des Leuchtturms, schließt morgens auf, führt hinauf und schließt abends ab. Sie hat die Stelle von ihrem Onkel, der sie von seinem Vater hatte. Wer nach ihr kommt, ist offen, und im Ort spricht man vorsichtig darüber.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "7 · Menschen"
+  ],
+  "zeile": 244,
   "art": "prosa"
+ },
+ {
+  "name": "Sven-Jürgen Matzen",
+  "alter": 46,
+  "rolle": "Deichvogt",
+  "text": "kennt jede schwache Stelle im Deich.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "7 · Menschen"
+  ],
+  "zeile": 246,
+  "art": "prosa"
+ },
+ {
+  "name": "Renate Hoyer",
+  "alter": 58,
+  "rolle": "Rentnerin",
+  "text": "war Krankenschwester und gibt Erste-Hilfe-Kurse.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "7 · Menschen"
+  ],
+  "zeile": 248,
+  "art": "prosa"
+ },
+ {
+  "name": "Klaus Duncker",
+  "alter": 35,
+  "rolle": "Zimmermann",
+  "text": "baut jedes Jahr die Bühne fürs Dorffest.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "7 · Menschen"
+  ],
+  "zeile": 250,
+  "art": "prosa"
+ },
+ {
+  "name": "Christiane Rohde",
+  "alter": 48,
+  "rolle": "Vorsitzende — führt mit dem Verein den Besuchsbetrieb",
+  "text": "Christiane Rohde (48), Vorsitzende — führt mit dem Verein den Besuchsbetrieb, den Kaffeegarten und im Sommer die Kutterfahrten.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "7 · Menschen",
+   "Vereine"
+  ],
+  "zeile": 254,
+  "art": "text"
+ },
+ {
+  "name": "Wolfgang Todsen",
+  "alter": 64,
+  "rolle": "Vorsitzender — fährt mit dem Chor einmal im Jahr nach Reetum",
+  "text": "Wolfgang Todsen (64), Vorsitzender — fährt mit dem Chor einmal im Jahr nach Reetum.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "7 · Menschen",
+   "Vereine"
+  ],
+  "zeile": 255,
+  "art": "text"
+ },
+ {
+  "name": "Heidi Lund",
+  "alter": 41,
+  "rolle": "Vorsitzende — kümmert sich mit dem Verein um Feste",
+  "text": "Heidi Lund (41), Vorsitzende — kümmert sich mit dem Verein um Feste, Strandsäuberung und die Bänke am Anger.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "7 · Menschen",
+   "Vereine"
+  ],
+  "zeile": 256,
+  "art": "text"
+ },
+ {
+  "name": "Georg Prien",
+  "alter": 61,
+  "rolle": "Vorsitzender — war dreißig Jahre aktiv und macht heute die Kasse und d",
+  "text": "Georg Prien (61), Vorsitzender — war dreißig Jahre aktiv und macht heute die Kasse und das Feuerwehrfest.",
+  "band": "Dorfbuch_Sandhoern",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Dorfbuch Sandhörn",
+   "7 · Menschen",
+   "Vereine"
+  ],
+  "zeile": 257,
+  "art": "text"
  },
  {
   "name": "Kirsten Dircksen",
@@ -14209,7 +14415,7 @@
   "name": "Levke Ahlfsen",
   "alter": 57,
   "rolle": "Turmwärterin",
-  "text": "Im Nebenhaus wohnt die Turmwärterin Levke Ahlfsen (57). Die Stelle wird weitergegeben, immer an Insulaner.",
+  "text": "Im Nebenhaus wohnt die Turmwärterin Levke Ahlfsen (57). Die Stelle wird weitergegeben, immer an jemanden aus dem Ort.",
   "band": "Gebaeudefuehrer_der_Lundharde",
   "abschnitt": "Bewohnt",
   "kopf": [

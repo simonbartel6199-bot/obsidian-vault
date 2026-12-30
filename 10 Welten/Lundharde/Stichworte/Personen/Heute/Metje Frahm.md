@@ -10,7 +10,7 @@ organisation: []
 rolle: "Pastorin"
 ort: ["[[Langby]]"]
 ort_art: "Organisation"
-quelle: ["Dorfbuch_Langby", "Gemeindebuch_der_Lundharde"]
+quelle: ["Dorfbuch_Langby", "Dorfbuch_Sandhoern", "Gemeindebuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Metje Frahm
@@ -22,6 +22,8 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - betreut Langby und Sandhörn zusammen und fährt jeden zweiten Sonntag hinüber
+- betreut auch Langby und kommt jeden zweiten Sonntag herüber
+- Der Gottesdienst beginnt um 9 Uhr, zur Gemeinde gehören rund 1.400 der 1.800 Einwohner
 - sie betreut Langby und Sandhörn gemeinsam, beide Gemeinden sind zu klein für eine eigene Stelle
 - Kirchenvorstand-Vorsitz: **Silke-Maria Piening (52)**. Älteste: **Wibke Sohrmann (66)**. Küster und Organist in Personalunion: **Tord Hemme (44)**
 - dieselbe Stelle wie in Langby, sie fährt jeden zweiten Sonntag hierher
@@ -32,5 +34,6 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Dorfbuch_Langby#Kirche]]
+- [[Dorfbuch_Sandhoern#Kirche]]
 - [[Gemeindebuch_der_Lundharde#09 · Langby]]
 - [[Gemeindebuch_der_Lundharde#10 · Sandhörn]]

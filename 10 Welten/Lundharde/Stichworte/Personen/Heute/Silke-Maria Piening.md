@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Kirchenvorstand-Vorsitz: Silke-Maria Piening (52)
 
 ## Verbunden mit
-- [[Metje Frahm]]
+- 
 
 ## Fundstellen
 - [[Gemeindebuch_der_Lundharde#09 · Langby]]

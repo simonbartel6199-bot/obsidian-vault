@@ -493,7 +493,7 @@
    "geburtsjahr": null,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Netzmacher. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman"
+   "rolle": "Netzmacher. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman; Netzmacher — hat im"
   },
   {
    "id": "LU-P-00050",
@@ -503,7 +503,7 @@
    "geburtsjahr": 1994,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Räucherei"
+   "rolle": "Räucherei; Räucherei — riecht immer ein wenig nach Buchenrauch"
   },
   {
    "id": "LU-P-00051",
@@ -513,7 +513,7 @@
    "geburtsjahr": 1981,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hafenarbeiter in Norderhavn"
+   "rolle": "Hafenarbeiter; Hafenarbeiter in Norderhavn"
   },
   {
    "id": "LU-P-00052",
@@ -523,7 +523,7 @@
    "geburtsjahr": 1987,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Segelmacherin"
+   "rolle": "Segelmacherin; Segelmacherin — kennt jedes Boot"
   },
   {
    "id": "LU-P-00053",
@@ -533,7 +533,7 @@
    "geburtsjahr": 1965,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schlosser. Seit 2002 dabei, 24 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman"
+   "rolle": "Schlosser. Seit 2002 dabei, 24 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman; Schlosser — macht Be"
   },
   {
    "id": "LU-P-00054",
@@ -543,7 +543,7 @@
    "geburtsjahr": 2000,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Strandverwaltung. Seit 2023 dabei, 3 Jahre, Dräger HPS SafeGuard"
+   "rolle": "Strandverwaltung. Seit 2023 dabei, 3 Jahre, Dräger HPS SafeGuard; Strandverwaltung"
   },
   {
    "id": "LU-P-00055",
@@ -553,7 +553,7 @@
    "geburtsjahr": 1999,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "B-Dienst. Seit 2021 dabei, 5 Jahre, Dräger HPS SafeGuard; hauptamtlicher Feuerwehrmann in Nesborg, B-Dienst; hauptberufl"
+   "rolle": "Feuerwehrmann in Nesborg; B-Dienst. Seit 2021 dabei, 5 Jahre, Dräger HPS SafeGuard; hauptamtlicher Feuerwehrmann in Nesb"
   },
   {
    "id": "LU-P-00056",
@@ -563,7 +563,7 @@
    "geburtsjahr": 1987,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fischverarbeitung im Hafenviertel"
+   "rolle": "Fischverarbeitung; Fischverarbeitung im Hafenviertel"
   },
   {
    "id": "LU-P-00057",
@@ -3167,7 +3167,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Sundschule"
+   "rolle": "Schulleiterin"
   },
   {
    "id": "LU-P-00318",
@@ -3187,7 +3187,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hausärztin"
+   "rolle": "Hausärztin; Hausärztin — hat die Praxis an der Dorfstraße 47 und wohnt darüber"
   },
   {
    "id": "LU-P-00320",
@@ -3227,7 +3227,7 @@
    "geburtsjahr": 1991,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bootsbauer"
+   "rolle": "Bootsbauer — arbeitet mit Holz und Kunststoff und ist der Jüngste mit"
   },
   {
    "id": "LU-P-00324",
@@ -7183,7 +7183,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Gruppenführer"
+   "rolle": "Gruppenführer; Bootsbauer — führt beim THW eine Gruppe und kennt jede Untiefe im West"
   },
   {
    "id": "LU-P-00735",
@@ -7932,7 +7932,7 @@
    "geburtsjahr": 1962,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Vorsitz"
+   "rolle": "Vorsitzender — fährt mit dem Chor einmal im Jahr nach Reetum; Vorsitz"
   },
   {
    "id": "LU-P-00810",
@@ -10084,7 +10084,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Christiane Rohde.md",
    "geburtsjahr": 1978,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzende — führt mit dem Verein den Besuchsbetrieb"
   },
   {
    "id": "LU-P-01030",
@@ -10093,7 +10094,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Heidi Lund.md",
    "geburtsjahr": 1985,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzende — kümmert sich mit dem Verein um Feste"
   },
   {
    "id": "LU-P-01031",
@@ -10102,7 +10104,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Georg Prien.md",
    "geburtsjahr": 1965,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzender — war dreißig Jahre aktiv und macht heute die Kasse und d"
   },
   {
    "id": "LU-P-01032",

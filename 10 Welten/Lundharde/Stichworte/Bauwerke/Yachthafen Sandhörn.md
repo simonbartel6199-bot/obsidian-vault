@@ -25,3 +25,4 @@ Standort: Hafenviertel · Adresse: Am Yachthafen 1 (Hafenmeisterei)
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-06 · Yachthafen Sandhörn · C]]
+- [[Dorfbuch_Sandhoern#Der Yachthafen]]

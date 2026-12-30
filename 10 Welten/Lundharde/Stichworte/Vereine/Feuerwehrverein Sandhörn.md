@@ -18,7 +18,7 @@ Wache an der Dorfstraße
 - 55 Mitglieder
 
 ## Verbunden mit
-- [[Sandhörn]] · [[Georg Prien]]
+- [[Sandhörn]] · [[Georg Prien]] · [[Dorfstraße]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Feuerwehrverein]]

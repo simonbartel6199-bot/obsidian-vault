@@ -5,11 +5,11 @@ id: LU-P-00320
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00320"]
 alter: 44
-viertel: ["[[Sandhörn]]"]
+viertel: []
 organisation: []
 rolle: "Vorsitzende der Dorfgenossenschaft"
 ort: ["[[Sandhörn]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Sandhoern", "Vereinsbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,15 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Vorsitzende der Dorfgenossenschaft · Sandhörn
+44 Jahre · Vorsitzende der Dorfgenossenschaft
 
 ## Stichworte
-- Sie vergibt die Häuser, und das ist **die härteste Aufgabe im Ort**: Jede Vergabe ist eine Absage an jemand anderen, den sie kennt
+- vergibt die Häuser
+- Jede Vergabe ist eine Absage an jemand anderen, den sie kennt
 - Die Dorfgenossenschaft unter Silke Medelby (44)
 
 ## Verbunden mit
-- [[Sandhörn]]
+- 
 
 ## Fundstellen
-- [[Dorfbuch_Sandhoern#Im Dorfteil]]
+- [[Dorfbuch_Sandhoern#Ortsrat und Dorfgenossenschaft]]
 - [[Vereinsbuch_der_Lundharde#Kein Verein, aber die wichtigste Organisation]]

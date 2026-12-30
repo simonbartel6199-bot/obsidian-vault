@@ -21,13 +21,14 @@ tags: [lundharde, stichwort, person, entwurf]
 57 Jahre · Turmwärterin · Sandhörn
 
 ## Stichworte
-- Wohnt im Nebenhaus, führt hinauf, schließt auf und zu
-- **Sie hat die Stelle von ihrem Onkel übernommen, der sie von seinem Vater hatte.** Wer nach ihr kommt, ist noch nicht ausgemacht, und im Ort spricht man vorsichtig darüber
-- Im Nebenhaus wohnt die Turmwärterin Levke Ahlfsen (57). Die Stelle wird weitergegeben, immer an Insulaner
+- wohnt im Nebenhaus des Leuchtturms, schließt morgens auf, führt hinauf und schließt abends ab
+- Sie hat die Stelle von ihrem Onkel, der sie von seinem Vater hatte
+- Wer nach ihr kommt, ist offen, und im Ort spricht man vorsichtig darüber
+- Im Nebenhaus wohnt die Turmwärterin Levke Ahlfsen (57). Die Stelle wird weitergegeben, immer an jemanden aus dem Ort
 
 ## Verbunden mit
-- [[Sandhörn]]
+- [[Sandhörn]] · [[Leuchtturm Sandhörn]]
 
 ## Fundstellen
-- [[Dorfbuch_Sandhoern#Am Leuchtturm]]
+- [[Dorfbuch_Sandhoern#7 · Menschen]]
 - [[Gebaeudefuehrer_der_Lundharde#Bewohnt]]

@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Älteste: Wibke Sohrmann (66)
 
 ## Verbunden mit
-- [[Metje Frahm]]
+- 
 
 ## Fundstellen
 - [[Gemeindebuch_der_Lundharde#09 · Langby]]

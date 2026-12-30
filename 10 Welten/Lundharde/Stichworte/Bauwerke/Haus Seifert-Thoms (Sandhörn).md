@@ -21,7 +21,8 @@ Standort: oberer Dorfteil von Sandhörn · Adresse: Hinterweg 23
 - Zuhause von Lennart Seifert und Elodie Thoms
 
 ## Verbunden mit
-- [[Sandhörn]] · [[Elodie Thoms]] · [[Lennart Seifert]]
+- [[Sandhörn]] · [[Elodie Thoms]] · [[Lennart Seifert]] · [[Hinterweg]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-44 · Haus Seifert-Thoms · C]]
+- [[Dorfbuch_Sandhoern#Die Wehr]]

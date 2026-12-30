@@ -2695,7 +2695,7 @@ Ein **Senkkasten aus Stahl**, auf den Grund abgesenkt, mit **Backsteinen ausgema
 
 #### Bewohnt
 
-**Im Nebenhaus wohnt die Turmwärterin Levke Ahlfsen (57).** **Die Stelle wird weitergegeben**, immer an Insulaner.
+**Im Nebenhaus wohnt die Turmwärterin Levke Ahlfsen (57).** **Die Stelle wird weitergegeben**, immer an jemanden aus dem Ort.
 
 **Das Nebenhaus:** eingeschossiger Backsteinbau, giebelständig neben dem Turm, mit dem **Kaffeegarten** zur Seeseite. **Wohnräume, Küche, ein kleines Büro** für den Besucherbetrieb — Kasse, Postkarten, Führungsanmeldung.
 
@@ -2827,7 +2827,7 @@ Ein **Saal**, kein Seitenschiff, **Empore im Westen**, kleiner Turm mit Glocke.
 
 ### K-05 · Bahnhof Sandhörn · **B**
 
-*Baujahr: um 1900 · Stil: Backstein-Bahnhofsgebäude · Standort: abseits der Bebauung, wo die Strecke endet · Adresse: Dorfstraße 1*
+*Baujahr: um 1900 · Stil: Bahnhofsgebäude aus Bruchstein · Standort: abseits der Bebauung, wo die Strecke endet · Adresse: Dorfstraße 1*
 
 **Er fügt sich ein** — derselbe Stein wie die Kirche, dieselben Dächer, nur mit Bahnsteig statt Garten.
 

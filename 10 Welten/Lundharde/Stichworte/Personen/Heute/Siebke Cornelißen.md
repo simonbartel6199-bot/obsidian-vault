@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Küsterin: Siebke Cornelißen (50)
 
 ## Verbunden mit
-- [[Metje Frahm]]
+- 
 
 ## Fundstellen
 - [[Gemeindebuch_der_Lundharde#10 · Sandhörn]]

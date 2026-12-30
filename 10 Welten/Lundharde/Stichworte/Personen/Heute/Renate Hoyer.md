@@ -5,12 +5,12 @@ id: LU-P-00060
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00060"]
 alter: 58
-viertel: []
+viertel: ["[[Sandhörn]]"]
 organisation: ["[[Feuerwehr Sandhörn]]"]
 rolle: "Rentnerin"
 ort: ["[[Sandhörn]]"]
-ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+ort_art: "Viertel"
+quelle: ["Dorfbuch_Sandhoern", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Renate Hoyer
@@ -18,14 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Rentnerin · Feuerwehr Sandhörn
+58 Jahre · Rentnerin · Sandhörn · Feuerwehr Sandhörn
 
 ## Stichworte
+- war Krankenschwester und gibt Erste-Hilfe-Kurse
 - Renate Hoyer (58), Rentnerin, war Krankenschwester, macht Erste-Hilfe-Kurse
 
 ## Verbunden mit
-- [[Feuerwehr Sandhörn]]
+- [[Sandhörn]] · [[Feuerwehr Sandhörn]]
 
 ## Fundstellen
+- [[Dorfbuch_Sandhoern#7 · Menschen]]
 - [[Buch_der_Kreiswehren#Erweiterter Kern]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

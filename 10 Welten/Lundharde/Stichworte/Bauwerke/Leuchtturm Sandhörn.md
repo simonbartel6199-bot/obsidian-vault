@@ -27,7 +27,8 @@ Baujahr: um 1900 · Stil: Backsteinturm · Standort: südlich des Orts auf der L
 - Bewohnt: Im Nebenhaus wohnt die Turmwärterin Levke Ahlfsen (57)
 
 ## Verbunden mit
-- [[Sandhörn]] · [[Levke Ahlfsen]]
+- [[Sandhörn]] · [[Levke Ahlfsen]] · [[Leuchtturmweg]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-02 · Leuchtturm Sandhörn · A]]
+- [[Dorfbuch_Sandhoern#Der Leuchtturm]]

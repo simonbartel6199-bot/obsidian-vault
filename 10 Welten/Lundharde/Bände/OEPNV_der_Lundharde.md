@@ -17,7 +17,7 @@ Karte aller Linien im Kreis: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Kreis_Lini
 |---|---|
 | **Bahn** | den Norden und Westen: Norderhavn, Sandhörn, Reetum, Langby, Frederikskoog. **Elektrifiziert** |
 | **Bus** | alles Übrige, vor allem den Süden — **Holtum und Osterlund haben keine andere Anbindung** |
-| **Schiff** | was über Land Umwege bedeutet: **Bakenoog geht nur so**, Sandhörn ist über Wasser 3 km und über Land 11 |
+| **Schiff** | was über Land Umwege bedeutet: **Bakenoog geht nur so**, Sandhörn ist über Wasser 3 km und über Land 62 |
 
 ### Die Zweiteilung zeigt sich auch hier
 
@@ -469,7 +469,7 @@ Wer die letzte Fähre verpasst, kommt am selben Tag nicht mehr auf die Insel zur
 
 ### Sandhörn zur Arbeit
 
-**Fähre nach Norderhavn: 3 km, stündlich.** Über Land wären es elf.
+**Fähre nach Norderhavn: 3 km, stündlich.** Über Land wären es 62.
 
 Mit Monats- oder Jahreskarte ist die Fahrt eingeschlossen; das machen die meisten, die drüben arbeiten.
 

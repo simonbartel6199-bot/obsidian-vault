@@ -3,352 +3,289 @@ dokumentart: kanon
 ---
 # Dorfbuch Sandhörn
 
-Nach Bakendorp der **Ort mit der kleinsten Fläche im Kreis** — und der einzige mit zwei Ortsteilen von ganz verschiedenem Charakter.
+## 1 · Überblick
+
+**Ein Fischerdorf auf einer Halbinsel am Sund, unten dicht und grün bewachsen, oben offen und voller Gärten.**
+
+**Zweck:** der Band über Sandhörn. Gebäude und Leuchtturm stehen im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], die Wehr mit Personal und Beladung im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], Fähre und Bahn im [[OEPNV_der_Lundharde|ÖPNV]], die Kirchengemeinde im [[Gemeindebuch_der_Lundharde|Gemeindebuch]], die Vereine im [[Vereinsbuch_der_Lundharde|Vereinsbuch]], die Termine im [[Kreisterminkalender_der_Lundharde|Kreisterminkalender]].
 
 Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Sandhoern.svg|Gesamtkarte, Ausschnitt Sandhörn]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Sandhoern_Ortsplan.svg|Sandhoern Ortsplan]]
 
----
-
-## I · Überblick
-
-| | |
+| Feld | Angabe |
 |---|---|
-| **Einwohner** | **1.800** |
-| **Durchschnittsalter** | **47 Jahre** |
-| **Fläche** | **1,95 km²** |
-| **Erste Erwähnung** | **1421**, als kleine Fischersiedlung |
-| **Lage** | auf einer **Halbinsel** an der Nordostseite der Sundmündung, gegenüber von Norderhavn |
-| **Entfernung** | Norderhavn 3,0 km über Fähre und Bahnbrücke |
-
-### Zwei Teile
-
-**Das Hafenviertel** am Wasser: dichte Fischerhäuser an engen, verwinkelten Gassen, die zum Kai hinunterführen.
-
-**Der Dorfteil** auf der Höhe: größere Steinhäuser in Gärten, an **Dorfstraße** und **Hinterweg**, dazu **Kirche** und **Anger**.
-
-### Die Straßen des Dorfteils
-
-Zwei parallele Straßen von Südwest nach Nordost: die **Dorfstraße** am Hang (an ihr liegen Anger, Feuerwehr und Kirche) und der **Hinterweg** dahinter auf der Höhe.
-
-Zehn Querstraßen von Nordwest nach Südost, nach Bäumen benannt:
-1. Espenweg
-2. Erlenweg
-3. Weidenweg
-4. Buchenweg
-5. Ulmenweg
-6. Eschenweg
-7. Pappelweg
-8. Kastanienweg
-9. Kiefernweg
-10. Fichtenweg
-
-**Die Kaitreppe** verbindet als steile Straße den Dorfteil mit dem Hafenviertel unten am Kai.
-
-Dazu kommen vier weitere Straßen und die Gassen des Hafenviertels:
-
-- **Hangweg** — westlich der Dorfstraße, parallel zu ihr
-- **Am Kai** — entlang des Kais, vom Fähranleger nach Süden
-- **Am Yachthafen** — vom Kai zum Yachthafen; von dort führt der Fahrweg zum Bahnhof
-- **Leuchtturmweg** — vom Südende der Dorfstraße zum Leuchtturm
-- **Gassen nördlich der Kaitreppe**, von Norden: Netzgasse, Schiefergasse, Bohlengasse, Räuchergasse, Moosgasse, Feldsteingasse
-- **Gassen südlich der Kaitreppe**, von Norden: Windengasse, Segelgasse, Bootsgasse, Taugasse
-
-### Drei Verbindungen
-
-| | |
-|---|---|
-| **Bahnstrecke** | kommt aus Norderhavn über die Brücke und **endet hier** |
-| **Autofähre** | von Norderhavn zum **Yachthafen** — die B 1 endet drüben am Anleger |
-| **Landstraße** | nach Osten ins Umland |
-
-**Der Leuchtturm Sandhörn** steht südlich auf der Landzunge, außerhalb des Orts.
-
----
-
-## II · Das Hafenviertel
-
-### Die Anlage
-
-Am Wasser der Sundmündung, unterhalb des Dorfteils. **Die Häuser stehen dicht**, Giebel an Giebel, und die Gassen dazwischen sind so schmal, dass kein Auto hindurchkommt. Wer hier wohnt, parkt oben am Ortsrand.
-
-**Der Kai ist die einzige gerade Linie im Viertel.** Dort liegen die Boote, dort werden die Netze getrocknet, dort steht man abends.
-
-### Die Straßenbeleuchtung
-
-**Dreiflammige Gusskandelaber**, flächendeckend und ohne Ausnahme: Leuchtenkörper sechsseitig, Gesamthöhe **3,35 m**, kannelierter Mast mit Zierringen und einer verschlossenen Klemmtür im Fuß. Aluminiumguss, schwarz seidenmatt. Die Verglasung ist **Altdeutsches Glas** — Klarglas mit Lufteinschlüssen, was dem Licht seine leichte Unruhe gibt.
-
-**Das Pflaster** unterscheidet die beiden Hälften: im Dorfteil **Kopfsteine**, unten am Kai **Feldsteine** unregelmäßig verlegt, in einigen Gassen nur festgetretener Sand. **Das Licht ist warmweiß**, wie in allen Leuchten des Kreises, die älter als siebzig Jahre sind.
-
-### Die Bauweise
-
-Kleine Häuser aus **Feldstein und Backstein**, meist zweigeschossig, mit **Schieferdächern** gegen den Wind. **Keine Vorgärten** — die Türen gehen direkt auf die Gasse.
-
-**Bei Sturm aus Südwest schlägt die See über den Kai.** Die Türschwellen sind alle erhöht, und in jedem Haus steht ein Satz Bohlen bereit.
-
-### Die grünen Fassaden
-
-**Moos auf den Feldsteinen, Flechten auf der Wetterseite**, und zwischen den Fugen wächst, was sich hält: Mauerraute, Zimbelkraut, Hauswurz. **Manches ist gewachsen, manches gesetzt.** Wer eine Fassade abkratzt, macht sich nicht beliebt.
-
-**Zwei Folgen:**
-
-Das Hafenviertel hat im Sommer eine **andere Farbe als der Dorfteil** — unten grün und feucht, oben hell und trocken.
-
-Und niemand verputzt oder strahlt ab: **Der Bewuchs hält die Feuchtigkeit von der Wand**, solange man ihn lässt. Die Genossenschaft achtet darauf.
-
-### Die Dorfgenossenschaft
-
-**Ihr gehört ein Teil der Häuser, und sie entscheidet, wer einzieht.**
-
-**Es gibt keine Ferienwohnungen. Nicht eine.** Wer hier wohnt, wohnt hier.
-
-**Kein Bürgermeister, sondern ein Ortsrat.** Bei 1.800 Einwohnern, die einander kennen, braucht es keine Verwaltung mit Spitze, sondern Leute, die sich absprechen.
-
-**Die Folge ist eine gesunde Mischung aus Alt und Jung.** Junge Familien bekommen Häuser, weil die Genossenschaft sie vergibt und nicht der Markt.
-
-### Der Gegensatz zu Nesborg
-
-Dort ist auf der Domhalbinsel **jede vierte Wohnung eine Ferienwohnung**, und der Rat spricht seit Jahren darüber, ohne etwas zu beschließen. **Hier hat man es getan.**
-
----
-
-## III · Der Dorfteil
-
-### Die Anlage
-
-Oben auf der Höhe, an zwei parallelen Straßen — **Dorfstraße** und **Hinterweg** —, dazwischen und daneben Häuser mit Garten. **Kein Raster wie in Frederikskoog, sondern gewachsen:** Die Straßen folgen dem Rücken der Halbinsel.
-
-### Die Häuser
-
-Größer als unten, aus **Bruchstein mit Sandsteingewänden**, Dächer aus **Steinplatten**. Sie stehen frei, mit Abstand zueinander, jedes in seinem Grundstück.
-
-### Die Gärten
-
-**Das Gegenstück zum Hafenviertel.** Unten grün und feucht durch Moos und Flechten — hier oben grün und **bunt**: Stauden, Rosen, Dahlien, Obstbäume, Beerensträucher.
-
-**Wo unten wächst, was von selbst kommt, wächst hier, was gepflanzt wurde.**
-
-Und weil man einander kennt, sieht man in jeden Garten hinein.
-
-**Im Advent sind fast alle Häuser beleuchtet** — kein Kalenderprinzip wie auf der Domhalbinsel drüben, einfach ein durchgehend weihnachtlich geschmücktes Viertel, das man abends durchspaziert.
-
-### Die Kirche
-
-An der Dorfstraße, aus demselben **Bruchstein** wie die Häuser, mit Steinplattendach. **Das älteste Gebäude im Ort** — und sie sieht aus wie ein etwas größeres Haus mit Turm.
-
-### Der Anger
-
-Die freie Fläche im Süden: Wiese, ein paar Bäume. **Dort finden die Feste statt.**
-
-### Feuerwache und Bahnhof
-
-**Sie fügen sich ein** — derselbe Stein, dieselben Dächer, nur mit Toren und Bahnsteig. Niemand hat sie als Zweckbauten hingestellt.
-
-**Die Feuerwache** steht an der Dorfstraße, zwei Tore zur Fahrbahn, eingepasst zwischen zwei Gassen.
-
-**Der Bahnhof** liegt abseits der Bebauung, wo die Strecke endet. **Erreichbar ist er nur über einen Fußsteg zur Dorfstraße** — wer mit dem Auto hin will, fährt außen herum.
-
----
-
-## IV · Der Leuchtturm
-
-### Der Bau
-
-Ein **achteckiger Backsteinturm** südlich auf der Landzunge, außerhalb des Orts.
-
-| | |
-|---|---|
-| **Höhe** | rund **38 m** |
-| **Bauweise** | gelber Backstein, **rote Laterne**, umlaufende Galerie |
-| **Stufen** | **162** bis zur Galerie |
-| **Sichtweite** | gut dreißig Kilometer |
-
-### Wozu er da ist
-
-Er sichert die **Einfahrt in den Westersund von Osten her** — das Gegenstück zum Turm auf der **Bakenplate**, der die Ansteuerung von See markiert. **Zwei Türme, zwei Aufgaben.**
-
-### Der Unterschied zur Bakenplate
-
-Dieser hier steht **auf festem Land und ist zu Fuß erreichbar**. Er wird bestiegen, im Nebenhaus gibt es einen Kaffeegarten, und im Sommer kommen Leute mit der Fähre aus Norderhavn nur deswegen herüber.
-
-### Der Turmwärter
-
-**Das Feuer läuft automatisch**, gewartet vom **WSA in Reetum** — wie auf der Bakenplate. Trotzdem ist der Turm bewohnt: Im Nebenhaus lebt die Person, die die Führungen macht, **in der Tradition der Leuchtturmwärter**, obwohl es die Stelle amtlich nicht mehr gibt.
-
-Jemand schließt morgens auf, führt hinauf, erklärt und schließt abends ab.
-
-**Es ist immer jemand aus dem Ort, und die Stelle wird weitergegeben** — nicht ausgeschrieben, nicht vergeben, sondern übergeben, wenn der Vorige aufhört.
-
-**Das passt zum Ort:** Sandhörn hat eine Genossenschaft, die Häuser vergibt statt sie zu verkaufen. Dass auch der Leuchtturm jemanden hat, der dort wohnt und aufschließt, ist dieselbe Haltung.
-
-*Im Gebäudeführer:* **Stufe A**, siehe [[Sammelliste_Gebaeude_Kreis|Sammelliste Gebaeude Kreis]].
-
----
-
-## V · Infrastruktur und Versorgung
-
-### Der Ort gehört sich selbst
-
-**Eigene Gemeinde mit Ortsrat**, keine Eingemeindung, **kein Bürgermeister**. Bei 1.800 Einwohnern die **kleinste selbständige Gemeinde des Kreises**.
-
-### Bahn
-
-**Endbahnhof** der Strecke aus Norderhavn; die Regionalbahn fährt ohne Umstieg weiter nach Reetum. Zugang **nur über den Fußsteg** zur Dorfstraße.
-
-### Fähre
-
-**Autofähre nach Norderhavn, tideabhängig.** Der Fahrplan wechselt täglich. Wer die letzte verpasst, wartet auf das nächste Hochwasser — **oder nimmt den Zug.**
-
-### Der Yachthafen
-
-Er heißt so, ist aber keiner: **Dort liegen fast nur Fischerboote.** Der Name stammt aus einer Zeit, in der man sich Segler erhoffte, die nie in Zahl kamen. Ein paar liegen im Sommer da, mehr nicht.
-
-### Gesundheit
-
-**Der Hausarzt ist rund um die Uhr ansprechbar** — nicht als Notdienst, sondern weil er im Ort wohnt und man ihn auch nachts anrufen kann. **In einem Ort dieser Größe geht das.**
-
-### Schule
-
-**Sundschule, Grundschule bis Klasse vier.** Benannt nach der Lage an der Sundmündung. Schulleiterin: **Iris Alberts (46)**. Alles darüber in Reetum, mit der Bahn.
-
-### Handel
-
-**Ein Kaufmann**, keine Kette, geführt von Marie-Sophie Hinrichsen. Im Winter hilft **Elodie Thoms (23)** stundenweise aus, wenn der Campingplatz an der Küste geschlossen hat *(Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*. Für größere Einkäufe fährt man nach Norderhavn zum einzigen Supermarkt des Kreises.
-
----
-
-## VI · Feuerwehr und Rettung
-
-### Die Wehr
-
-**29 Aktive, keine Züge** — wer kommt, besetzt das nächste Fahrzeug. Dazu eine kleine Jugendfeuerwehr mit elf Kindern.
-
-**Übungsdienst:** dienstags, 18:30–22:00 Uhr, wöchentlich.
-
-| Amt | Wer |
-|---|---|
-| **Wehrführer** | **Thöre Eggersen (46)**, Fischer im Hafenviertel |
-| **Stellvertreterin** | **Marie-Sophie Hinrichsen (38)**, Kaufmann im Dorfteil — tagsüber immer erreichbar |
-| **Gerätewart** | **Tomke Nielsen (52)** |
-
-### Die Fahrzeuge
-
-**Zwei Fahrzeuge**, beide in der Wache an der Dorfstraße:
-
-| Fahrzeug | |
-|---|---|
-| **MLF** | Lentner |
-| **HLF 10** | Rosenbauer CT auf MAN TGL 12.250 |
-
-**Keine Rollcontainer** — dafür fehlt das Logistikfahrzeug. Bedarf wird über die Städte nachgeführt.
-
-### Rettungsdienst
-
-Ein **RTW**, kein First Responder.
-
-### Wasser
-
-**Sandhörn hat kein Boot und keine Wasserrettung** — und liegt an einem Sund, durch den der gesamte Seeverkehr nach Norderhavn führt.
-
-| Wer kommt | Woher | Entfernung |
+| **Einwohner** | 1.800 · Durchschnittsalter 47 Jahre |
+| **Fläche** | 1,95 km² |
+| **Lage** | auf einer Halbinsel an der Nordostseite der Sundmündung, gegenüber von Norderhavn |
+| **Gliederung** | Hafenviertel am Wasser, Dorfteil auf der Höhe |
+| **Anbindung** | Autofähre nach Norderhavn, stündlich · RE 1 · Regiobusse nach Reetum und Nesborg, je stündlich · Landstraße L 10 nach Osten |
+| **Zuständigkeiten** | eigene Gemeinde mit Ortsrat · eigene Freiwillige Feuerwehr · RTW am Ort, besetzt aus Nesborg · Polizeistreife aus Nesborg |
+| **Prägung** | **die Dorfgenossenschaft, die entscheidet, wer einzieht** |
+
+**Entfernungen**
+
+| Ort | Entfernung | Wofür |
 |---|---|---|
-| **DGzRS-Kreuzer** | Bakendorp | 5,2 km über Wasser — für Seenotfälle ohnehin zuständig |
-| **Hilfeleistungslöschboot** | Reetum | über Wasser der direkte Weg |
-| **Feuerlöschboot** | Nesborg | ebenso |
-
-### Wer sonst kommt
-
-**Der nächste Ort ist Norderhavn mit 3,0 km** — aber der Hafen hat **keine eigene Feuerwehr**; auch dort kommt die Hilfe aus Reetum. **Bakendorp** liegt 5,2 km entfernt, aber auf der Insel.
-
-**Die nächste Wehr, die über Land kommt, ist Nesborg mit 9,0 km, dann Reetum mit 10,3 km.** Für Sandhörn heißt das: **Was die eigene Wehr nicht kann, dauert.**
-
-### Warum die Ausstattung so ist
-
-**Die Ausstattung des Kreises ist ein System.** Beschafft wird **nach Bedarf und Verfügbarkeit**, und die Wehren bauen aufeinander auf.
-
-*Beispiele im Kreis:* Frederikskoog hält als Einziges die Abrollbehälter **Waldbrand, Schlauch und Boot** für Wald und Wasser · Bakendorp behält das älteste Fahrzeug, weil Ersatz eine Fährfahrt bedeutet · Norderhavn betreibt das Löschboot selbst, weil der Hafen es stellt · **Sandhörn und Bakendorp bekommen keine Rollcontainer, weil ihnen das Trägerfahrzeug fehlt.**
+| Norderhavn | 3,0 km über den Sund, mit Fähre oder Bahn | Arbeit, Supermarkt |
+| Reetum | 15,2 km mit der Autofähre, 26 Minuten ohne Wartezeit | Schule ab Klasse fünf, Fischmarkt |
+| Nesborg | 22,5 km, 23 Minuten | Arbeit, nächste Wehr über Land |
+| Bakendorp | 5,2 km über Wasser | Seenotretter |
 
 ---
 
-## VII · Wovon man lebt
+## 2 · Geschichte
 
-### Ein Fischerdorf, wie seit der Ortsgründung
+### Fischersiedlung seit 1421
 
-**Die Fischerei ist der Kern** und war es immer. Die Boote liegen im Hafen, fahren auf den Sund und die offene See hinaus; was sie fangen, geht teils an den eigenen Laden, teils nach **Reetum auf den Fischmarkt**.
+1421 wird Sandhörn zum ersten Mal erwähnt, als kleine Fischersiedlung. Die Kirche ist im 14. oder 15. Jahrhundert gebaut und das älteste Gebäude im Ort.
 
-### Die Betriebe im Erdgeschoss
+**Was das bedeutet:** Wer nicht fährt, arbeitet für die, die fahren. Netze, Boote und Beschläge werden bis heute im Ort gemacht.
 
-**Kleine handwerkliche Betriebe, die die Fischerei ergänzen** — im Erdgeschoss der Häuser, nicht in Hallen am Ortsrand:
+### Schule, Bahn und Leuchtturm
 
-| | |
-|---|---|
-| **Netzmacher** | Reparatur und Neubau, im Winter die meiste Arbeit |
-| **Bootsbauer** | Holz und Kunststoff, Wartung und Reparatur am Hafen |
-| **Räucherei** | im Hinterhof, der Rauch zieht über die Gassen |
-| **Segelmacher und Persenningenäher** | |
-| **Schlosser** | Beschläge, Winden, alles, was an Bord rostet |
+Im 19. Jahrhundert entstand die Sundschule. Mit der Bahn kamen die Sundbrücke und um 1900 der Bahnhof, zur selben Zeit der Leuchtturm.
 
-**Das ist die Ordnung seit der Ortsgründung:** Wer nicht fährt, arbeitet für die, die fahren.
+### Der Yachthafen ohne Yachten
 
-### Pendeln
+Irgendwann hoffte man auf Segler und nannte den Liegeplatz Yachthafen. In Zahl kamen sie nie.
 
-Der größte Anteil der Erwerbstätigen. **Norderhavn liegt drei Kilometer über den Sund** — Hafenarbeit, Werft, Terminal. Dazu Reetum und Nesborg mit der Bahn.
+---
+
+## 3 · Struktur
+
+**Grundfigur.** Zwei Ortsteile übereinander. Unten drängt sich das Hafenviertel an den Kai, oben folgt der Dorfteil mit zwei parallelen Straßen dem Rücken der Halbinsel.
+
+**Topografie.** Eine Halbinsel mit einem Hang zum Sund. Südlich des Orts läuft sie in eine Landzunge aus.
+
+**Erschließung.** Die Kaitreppe verbindet als steile Straße beide Teile. In die Gassen des Hafenviertels passt kein Auto, wer dort wohnt, parkt oben am Ortsrand. Eine Straßenbrücke über den Sund gibt es nicht, die Landstraße führt nach Osten und um den ganzen See.
+
+### Die Straßen
+
+| Straße | Lage | Benannt nach |
+|---|---|---|
+| Dorfstraße | am Hang, mit Feuerwache, Schule, Kirche und Anger | dem Dorf |
+| Hinterweg | parallel dahinter auf der Höhe | der Lage |
+| Hangweg | westlich der Dorfstraße, parallel zu ihr | dem Hang |
+| Espenweg | erste Querstraße im Dorfteil, von Nordwest nach Südost | den Espen |
+| Erlenweg | zweite Querstraße im Dorfteil | den Erlen |
+| Weidenweg | dritte Querstraße im Dorfteil | den Weiden |
+| Buchenweg | vierte Querstraße im Dorfteil | den Buchen |
+| Ulmenweg | fünfte Querstraße im Dorfteil | den Ulmen |
+| Eschenweg | sechste Querstraße im Dorfteil | den Eschen |
+| Pappelweg | siebte Querstraße im Dorfteil | den Pappeln |
+| Kastanienweg | achte Querstraße im Dorfteil | den Kastanien |
+| Kiefernweg | neunte Querstraße im Dorfteil | den Kiefern |
+| Fichtenweg | zehnte Querstraße im Dorfteil | den Fichten |
+| Kaitreppe | steil vom Dorfteil zum Kai | dem Kai |
+| Am Kai | am Wasser entlang, vom Fähranleger nach Süden | dem Kai |
+| Am Yachthafen | vom Kai zum Yachthafen, von dort der Fahrweg zum Bahnhof | dem Yachthafen |
+| Netzgasse | erste Gasse nördlich der Kaitreppe, von Norden | den Netzen |
+| Schiefergasse | zweite Gasse nördlich der Kaitreppe | den Schieferdächern |
+| Bohlengasse | dritte Gasse nördlich der Kaitreppe | den Bohlen |
+| Räuchergasse | vierte Gasse nördlich der Kaitreppe | den Räuchereien |
+| Moosgasse | fünfte Gasse nördlich der Kaitreppe | dem Moos |
+| Feldsteingasse | sechste Gasse nördlich der Kaitreppe | den Feldsteinen |
+| Windengasse | erste Gasse südlich der Kaitreppe, von Norden | den Winden |
+| Segelgasse | zweite Gasse südlich der Kaitreppe | den Segeln |
+| Bootsgasse | dritte Gasse südlich der Kaitreppe | den Booten |
+| Taugasse | vierte Gasse südlich der Kaitreppe | den Tauen |
+| Leuchtturmweg | vom Südende der Dorfstraße auf die Landzunge | dem Leuchtturm |
+
+Gezählt wird an der Dorfstraße ab dem Bahnhofssteg, in den Gassen vom Kai weg.
+
+### Das Hafenviertel
+
+Die Häuser stehen Giebel an Giebel, klein und meist zweigeschossig, aus Feldstein und Backstein mit Schieferdach. Vorgärten fehlen, die Türen gehen auf die Gasse. Moos, Flechten, Mauerraute, Zimbelkraut und Hauswurz wachsen auf den Wänden (K-31), manches von selbst, manches gesetzt. Der Bewuchs hält die Feuchtigkeit von der Wand, und die Genossenschaft achtet darauf, dass er bleibt. Wer eine Fassade abkratzt, macht sich nicht beliebt.
+
+Bei Sturm aus Südwest schlägt die See über den Kai. Alle Türschwellen sind erhöht, und in jedem Haus steht ein Satz Bohlen bereit.
+
+Am Kai liegen Feldsteine, in einigen Gassen ist nur Sand festgetreten. Der Kai ist die einzige gerade Linie im Viertel. Dort liegen Boote, dort trocknen Netze, und dort steht man abends.
+
+### Der Dorfteil
+
+Größere Häuser aus Bruchstein mit Sandsteingewänden und Steinplattendach, jedes frei in seinem Garten. Dort blühen Stauden, Rosen und Dahlien zwischen Obstbäumen und Beerensträuchern. Die Straßen haben Kopfsteinpflaster. Kirche (K-04), Sundschule (K-38), Feuerwache (K-24) und Bahnhof (K-05) sind aus demselben Stein. Der Anger im Süden ist eine Wiese mit ein paar Bäumen.
+
+### Die Laternen
+
+Dreiflammige Gusskandelaber, 3,35 m hoch, sechsseitig und mit kanneliertem Mast, stehen im ganzen Ort. Das Altdeutsche Glas hat Lufteinschlüsse, deshalb ist ihr warmweißes Licht leicht unruhig.
 
 ### Der Leuchtturm
 
-Bringt **Tagesgäste**, die mit der Fähre kommen. Kein Massenbetrieb, aber genug für den Kaffeegarten und den Kaufmann.
-
-### Was fehlt, und zwar absichtlich
-
-**Kein Tourismus im eigentlichen Sinne.** Keine Ferienwohnungen, keine Pension, kein Campingplatz.
-
-**Der Ort ist malerisch und lebt trotzdem nicht davon.** Das ist die Kehrseite der Genossenschaftsentscheidung — und sie ist gewollt.
+Der achteckige Turm (K-02) steht südlich des Orts auf der Landzunge, gelber Backstein mit roten Flicken und roter Laterne. Er ist rund 38 m hoch, hat 162 Stufen und sichert die Einfahrt in den Westersund von Osten. Das Feuer läuft automatisch, gewartet vom WSA Reetum. Man kann ihn besteigen, am Nebenhaus gibt es einen Kaffeegarten.
 
 ---
 
-## VIII · Menschen
+## 4 · Infrastruktur und Versorgung
+
+### Fähre
+
+Die Westersund bringt Autos, Lastwagen und Fußgänger stündlich nach Norderhavn. Sie hat wenig Tiefgang und fährt bei fast jeder Tide, nur sehr starke Ebbe hält sie auf. Bei Sturm fällt sie aus, dann bleibt der Zug.
+
+### Bahn und Bus
+
+Der RE 1 fährt ohne Umstieg nach Reetum und nach Nesborg. Der Bahnhof liegt abseits der Häuser und ist zu Fuß nur über einen Steg zur Dorfstraße erreichbar, mit dem Auto fährt man außen herum. Die Regiobusse halten an Bahnhofssteg, Anger und Fähranleger.
+
+### Der Yachthafen
+
+Ein Steg, eine kleine Hafenmeisterei und fast nur Fischerboote (K-06). Im Sommer liegen ein paar Segler da.
+
+### Gesundheit
+
+**Dr. Leetje Wittbek (49), Hausärztin** — hat die Praxis an der Dorfstraße 47 und wohnt darüber. Man kann sie auch nachts anrufen. Sie nennt das nie Dienst, sondern das, was man macht, wenn man die Einzige ist.
+
+Eine Apotheke gibt es nicht, Rezepte löst man in Reetum ein.
+
+### Schule
+
+Die Sundschule an der Dorfstraße 6 geht bis Klasse vier. Rund zwanzig Kinder lernen in einer Klasse. Danach fahren sie mit der Bahn nach Reetum.
+
+**Iris Alberts (46), Schulleiterin** — steht morgens an der Tür und zählt mit, ohne dass es wie Zählen aussieht.
+
+**Hilke Norderby (41), Grundschullehrerin** — kennt jedes Kind im Ort und dessen Eltern von früher.
+
+### Einkauf und Geld
+
+Den Kaufmannsladen an der Dorfstraße 17 führt Marie-Sophie Hinrichsen, im Winter hilft **Elodie Thoms (23)** stundenweise aus, wenn der Campingplatz an der Küste geschlossen ist *(Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*. Zum Großeinkauf fährt man nach Norderhavn. Die Kreissparkasse hat eine Filiale an der Dorfstraße 27.
+
+### Kirche
+
+**Metje Frahm (47), Pastorin** — betreut auch Langby und kommt jeden zweiten Sonntag herüber. Der Gottesdienst beginnt um 9 Uhr, zur Gemeinde gehören rund 1.400 der 1.800 Einwohner.
+
+### Ortsrat und Dorfgenossenschaft
+
+Sandhörn hat keinen Bürgermeister, sondern einen Ortsrat. Der Dorfgenossenschaft an der Kaitreppe 9 gehört ein Teil der Häuser im Hafenviertel. Sie vergibt sie, auch an junge Familien, und lässt keine Ferienwohnung zu.
+
+**Silke Medelby (44), Vorsitzende der Dorfgenossenschaft** — vergibt die Häuser. Jede Vergabe ist eine Absage an jemand anderen, den sie kennt.
+
+**Was das bedeutet:** Wer hier wohnt, wohnt hier das ganze Jahr. In Nesborg ist auf der Domhalbinsel jede vierte Wohnung eine Ferienwohnung.
+
+---
+
+## 5 · Gefahrenabwehr
 
 ### Die Wehr
 
-**Thöre Eggersen (46), Wehrführer.** Fischer im Hafenviertel.
+Freiwillige Feuerwehr mit 29 Aktiven, ohne Züge, dazu eine Jugendfeuerwehr mit 11 Kindern. Wer kommt, besetzt das nächste Fahrzeug. Übungsdienst ist jeden Dienstag von 18:30 bis 22:00 Uhr.
 
-**Marie-Sophie Hinrichsen (38), Stellvertreterin.** Führt den Kaufmannsladen im Dorfteil und ist tagsüber immer erreichbar — der Grund, warum sie es ist.
+**Thöre Eggersen (46), Wehrführer** — ist Fischer im Hafenviertel.
 
-**Tomke Nielsen (52), Gerätewart.**
+**Marie-Sophie Hinrichsen (38), Stellvertreterin** — führt den Kaufmannsladen und ist deshalb tagsüber immer erreichbar.
 
-### Am Leuchtturm
+**Tomke Nielsen (52), Gerätewart** — ist seit 18 Jahren dabei.
 
-**Levke Ahlfsen (57), Turmwärterin.** Wohnt im Nebenhaus, führt hinauf, schließt auf und zu. **Sie hat die Stelle von ihrem Onkel übernommen, der sie von seinem Vater hatte.** Wer nach ihr kommt, ist noch nicht ausgemacht, und im Ort spricht man vorsichtig darüber.
+**Kai Mauer (45), Hafenarbeiter** — fährt mit der Frühfähre nach Norderhavn. Bei Tagalarm fehlt er, abends ist er immer da.
 
-### Im Dorfteil
+**Lena Timm (26), Strandverwaltung** — ist die Jüngste in der Wehr und im Sommer den ganzen Tag draußen.
 
-**Dr. Leetje Wittbek (49), Hausärztin.** Praxis im Dorfteil, Wohnung darüber. Rund um die Uhr ansprechbar — **was sie nie als Dienst bezeichnet, sondern als das, was man macht, wenn man die Einzige ist.**
+**Lennart Seifert (27), Feuerwehrmann in Nesborg** — wohnt mit Elodie Thoms am Hinterweg 23 (K-44) und ist der Einzige der Wehr mit hauptamtlicher Ausbildung.
 
-**Silke Medelby (44), Vorsitzende der Dorfgenossenschaft.** Sie vergibt die Häuser, und das ist **die härteste Aufgabe im Ort**: Jede Vergabe ist eine Absage an jemand anderen, den sie kennt.
+### Gerätehaus
 
-**Hilke Norderby (41), Grundschullehrerin.** Eine Klasse, alle vier Jahrgänge zusammen, rund zwanzig Kinder. Sie kennt jedes Kind im Ort und dessen Eltern von früher.
+Dorfstraße 2, am nördlichen Ende beim Bahnhof (K-24). Ein Steinbau mit zwei Toren zur Fahrbahn.
 
-### Im Hafenviertel
+### Fahrzeuge
 
-**Onno Risum (66), Fischer.** Fährt noch selbst hinaus, im Hafenviertel geboren, im selben Haus wie sein Vater. Er hat den Wandel gesehen und findet ihn erträglich, **solange keine Ferienwohnung dazwischenkommt**.
+| Kennung | Fahrzeug | Fahrgestell und Aufbau |
+|---|---|---|
+| 5/46-1 | HLF 10 | MAN TGL 12.250, Rosenbauer CT |
+| 5/47-1 | MLF | Iveco Daily 70C18 4×4, Lentner |
 
-**Mattis Seeth (35), Bootsbauer.** Werkstatt im Erdgeschoss am Kai, Holz und Kunststoff. **Der Jüngste mit eigenem Betrieb im Ort.**
+**Warum genau diese Ausstattung.** Bis zur nächsten Wehr ist es weit, deshalb trägt das HLF 10 eine ganze Gruppe und Gerät für Brand und technische Hilfe. Das MLF bringt eine Staffel zum Erstangriff und hilft bei Vegetationsbränden. Rollcontainer gibt es nicht, weil das Trägerfahrzeug fehlt.
+
+### Rettungsdienst und Wasserrettung
+
+Am Ort steht ein RTW, den die Wache Nesborg besetzt. Am Yachthafen 3 steht ein Container der Wasserrettung mit einem Rettungsquad, das Personal kommt bei Bedarf aus Nesborg. Ein eigenes Boot hat Sandhörn nicht.
+
+### Hilfe von außen
+
+| Wer kommt | Woher | Weg |
+|---|---|---|
+| **Feuerwehr Nesborg** | Nesborg | 22,5 km über Land, 23 Minuten |
+| **Feuerwehr Reetum** | Reetum | 15,2 km, dazwischen die Autofähre |
+| **Seenotrettungskreuzer** | Bakendorp | 5,2 km über Wasser |
+| **Hilfeleistungslöschboot** | Reetum | über Wasser |
+| **Feuerlöschboot** | Nesborg | über Wasser |
+
+**Was das bedeutet:** Was die eigene Wehr nicht kann, dauert.
 
 ---
 
-## IX · Beziehungen zum Kreis
+## 6 · Wovon man lebt
 
-### Norderhavn — 3,0 km über den Sund, der nächste Ort überhaupt
+### Fischerei
 
-**Der wichtigste Weg nach draußen.** Arbeitsplätze im Hafen, an der Werft, am Terminal. Der **einzige Supermarkt des Kreises**. Und beide Verbindungen — **Fähre und Bahnbrücke** — führen dorthin.
+Der Kern seit der Ortsgründung. Die Boote fahren auf den Sund und die offene See. Ein Teil des Fangs geht in den eigenen Laden, ein Teil nach Reetum auf den Fischmarkt. In einer Sturmwoche verdient niemand etwas.
 
-### Reetum — 10,3 km mit der Bahn
+- **Onno Risum (66), Fischer** — ist im Hafenviertel geboren, lebt im selben Haus wie sein Vater und fährt noch selbst hinaus.
+- **Hanne-Marie Petersen-Cordes (39), Fischverarbeitung** — spült Netze im Schlaf sauber.
 
-**Schule ab Klasse fünf**, der **Fischmarkt**, an den die Boote liefern, und das **WSA**, das den Leuchtturm wartet.
+### Werkstätten im Erdgeschoss
 
-### Bakendorp — 5,2 km über Wasser
+Sie arbeiten für die Fischer und liegen in den Häusern des Hafenviertels.
 
-Über die **DGzRS**, die für den Sund zuständig ist — und über die Ähnlichkeit: **zwei kleine Küstenorte mit eigener Ordnung**, beide autofrei oder fast, beide mit einer Bevölkerung, die bleibt.
+- **Netzmacherei Fall** — Am Kai 48. **Ernst Fall (56), Netzmacher** — hat im Winter die meiste Arbeit.
+- **Bootsbauerei Seeth** — Am Kai 119. **Mattis Seeth (35), Bootsbauer** — arbeitet mit Holz und Kunststoff und ist der Jüngste mit eigenem Betrieb im Ort.
+- **Bootsbauerei Freytag** — Am Kai 163. **Dietmar Freytag (52), Bootsbauer** — führt beim THW eine Gruppe und kennt jede Untiefe im Westersund.
+- **Räucherei Prahl** — Räuchergasse 27, im Hinterhof. **Nina Prahl (32), Räucherei** — riecht immer ein wenig nach Buchenrauch.
+- **Segelmacherei Brandt** — Am Yachthafen 2, auch Persenninge. **Martina Brandt (39), Segelmacherin** — kennt jedes Boot.
+- **Schlosserei Baasch** — Windengasse 17. **Hans-Peter Baasch (61), Schlosser** — macht Beschläge und Winden und hält das HLF 10 in Schuss.
 
-### Zum Kreis
+### Pendler
 
-**Die kleinste selbständige Gemeinde**, ohne Bürgermeister, mit Ortsrat und Genossenschaft.
+Die meisten arbeiten auswärts, im Hafen, auf der Werft und am Terminal in Norderhavn, andere in Reetum und Nesborg.
+
+### Tagesgäste
+
+Zum Leuchtturm kommen im Sommer Leute mit der Fähre, genug für den Kaffeegarten und den Kaufmannsladen. Ferienwohnungen, Pensionen und einen Campingplatz gibt es nicht, und das ist gewollt.
+
+---
+
+## 7 · Menschen
+
+**Levke Ahlfsen (57), Turmwärterin** — wohnt im Nebenhaus des Leuchtturms, schließt morgens auf, führt hinauf und schließt abends ab. Sie hat die Stelle von ihrem Onkel, der sie von seinem Vater hatte. Wer nach ihr kommt, ist offen, und im Ort spricht man vorsichtig darüber.
+
+**Sven-Jürgen Matzen (46), Deichvogt** — kennt jede schwache Stelle im Deich.
+
+**Renate Hoyer (58), Rentnerin** — war Krankenschwester und gibt Erste-Hilfe-Kurse.
+
+**Klaus Duncker (35), Zimmermann** — baut jedes Jahr die Bühne fürs Dorffest.
+
+### Vereine
+
+- **Leuchtturmverein Sandhörn** — 40 Mitglieder. **Christiane Rohde (48), Vorsitzende** — führt mit dem Verein den Besuchsbetrieb, den Kaffeegarten und im Sommer die Kutterfahrten.
+- **Shantychor Sandhörn** — rund 25 Sänger, Probe dienstags im Gasthaus am Kai. **Wolfgang Todsen (64), Vorsitzender** — fährt mit dem Chor einmal im Jahr nach Reetum.
+- **Ortsverein Sandhörn** — 130 Mitglieder. **Heidi Lund (41), Vorsitzende** — kümmert sich mit dem Verein um Feste, Strandsäuberung und die Bänke am Anger.
+- **Feuerwehrverein Sandhörn** — 55 Mitglieder. **Georg Prien (61), Vorsitzender** — war dreißig Jahre aktiv und macht heute die Kasse und das Feuerwehrfest.
+
+### Feste
+
+**Tradition:** Am letzten Freitag im März spielen die Fischer im Gasthaus am Kai Skat, seit Generationen in derselben Runde.
+
+**Tradition:** Am letzten Juliwochenende ist Dorffest auf dem Anger, mit Shantychor und Feuerwehr.
+
+**Tradition:** Im Sommer ist Strandgottesdienst auf dem Anger mit Blick zur Küste. Einmal im Jahr gedenkt die Gemeinde der Seenot-Opfer.
+
+**Tradition:** Im Advent brennt am Kai das Adventsfeuer, und im Dorfteil sind fast alle Häuser beleuchtet. Man geht abends hindurch.
+
+---
+
+## 8 · Beziehungen
+
+### Zu Norderhavn
+
+Der wichtigste Weg nach draußen, mit Fähre und Bahn. Drüben liegen die Arbeitsplätze und der Supermarkt.
+
+### Zu Reetum
+
+Schule ab Klasse fünf, Fischmarkt und das WSA, das den Leuchtturm wartet.
+
+### Zu Nesborg
+
+Von dort kommen Polizei, RTW-Besatzung und die nächste Wehr über Land.
+
+### Zu Bakendorp
+
+Der Kreuzer dort ist auch für den Sund zuständig. Beide sind kleine Küstenorte mit eigener Ordnung.
+
+### Zu Langby
+
+Metje Frahm betreut beide Kirchengemeinden.
