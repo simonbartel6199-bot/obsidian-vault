@@ -804,6 +804,26 @@
     "Regiobus Nesborg–Osterlund"
    ],
    "umstieg": []
+  },
+  {
+   "ort": "Schloßwerder",
+   "name": "Schloßwerder",
+   "lage": "Besucheranleger am Ostrand der Insel",
+   "x": 20082,
+   "y": 24900,
+   "linien": [
+    "Seerundfahrten der Weißen Flotte"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Fischerwerder",
+   "name": "Fischerwerder",
+   "lage": "Fähranleger an der Ostseite der Insel",
+   "x": 23540,
+   "y": 27898,
+   "linien": [],
+   "umstieg": []
   }
  ],
  "linienwege": {

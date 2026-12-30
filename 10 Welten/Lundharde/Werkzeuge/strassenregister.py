@@ -103,7 +103,7 @@ def pruefen():
                 if s: f.append(f"auf der Straße {s}: {k}"); break
     print(len(HN), "Nummern,", len(ST), "Straßen,", alle, "Gebäude geprüft,", len(f), "Befunde"); print("\n".join(f[:400]))
 ORTE = list(dict.fromkeys(v["ort"] for v in ST.values()))
-KARTE = {"Bakendorp": "Bakenoog"}  # Ort und Kartenblatt heißen nicht immer gleich
+KARTE = {"Bakendorp": "Bakenoog", "Schloßwerder": "Schlosswerder"}  # Ort und Kartenblatt heißen nicht immer gleich
 ZAEHLUNG = {"Langby": "An den Gassen beginnt der Nordast an der Langen Straße mit 1 und 2, der Südast zählt von dort weiter. Die Lange Straße zählt ab der 9. Gasse nach Westen, dann von dort nach Osten weiter.",
             "Reetum": "Gezählt wird vom Markt weg. Wo eine Straße am Markt vorbeiführt, beginnt sie dort und zählt erst in die eine, dann in die andere Richtung. Am Markt zählt rund um den Platz.",
             "Nesborg": "Gezählt wird vom Markt weg, im Sandviertel und Sülzviertel ab dem Ortskern des Viertels. Die Marktgasse zählt rechts um den Markt herum, der Stintmarkt rechtsherum ab der Lundburgbrücke.",
@@ -112,7 +112,9 @@ ZAEHLUNG = {"Langby": "An den Gassen beginnt der Nordast an der Langen Straße m
             "Norderhavn": "Alle Straßen zählen vom Tor aus, die Fährstraße in den Hafen hinein, die Reetumer Straße nach Westen.",
             "Bakendorp": "Die Hafengasse zählt vom Kai aus, die Kirchgasse von der Kirche, der Deichweg vom Muschelweg, die Querwege vom Deichweg aus.",
             "Holtum": "Der Sandweg beginnt an der Einmündung des Mittelwegs und zählt erst nach Norden, dann nach Süden weiter. Köhlerweg und Westerweg zählen vom Süderweg aus, die übrigen Wege vom Sandweg.",
-            "Osterlund": "Alle Häuser stehen am Dorfplatz und zählen rechtsherum, von der Zufahrt aus."}
+            "Osterlund": "Alle Häuser stehen am Dorfplatz und zählen rechtsherum, von der Zufahrt aus.",
+            "Schloßwerder": "Die Insel selbst ist die Adresse; 1 ist das Schloss, danach folgen die Bauten im Garten.",
+            "Fischerwerder": "Keine Straße; die Häuser zählen rechtsherum vom Fähranleger aus, 17 ist das Gemeinschaftshaus in der Mitte."}
 def schreiben():
     o = ["---", "dokumentart: arbeit", "---", "# Straßenregister der Lundharde", "", f"Stand {R['stand']}, erzeugt aus der Gesamtkarte (`strassenregister.py schreiben`), nicht von Hand ändern. Maßgeblich ist die Karte.", "",
          "**Zählung:** rechts gerade, links ungerade, vom Ortskern nach außen."]

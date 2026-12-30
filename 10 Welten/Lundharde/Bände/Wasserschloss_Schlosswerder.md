@@ -5,7 +5,9 @@ dokumentart: kanon
 
 **Bauwerk Nr. R-39** — Reetum, Insel Schloßwerder im Lundsee
 
-Grundriss: [[10 Welten/Lundharde/Plaene/Schloss/Schlosswerder_Inselplan.svg|Schlosswerder Inselplan]]
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Schlosswerder.svg|Gesamtkarte, Ausschnitt Schloßwerder]] mit [[Strassenregister_Lundharde|Straßenregister]] · Grundriss: [[10 Welten/Lundharde/Plaene/Schloss/Schlosswerder_Inselplan.svg|Schlosswerder Inselplan]]
+
+Adressen: **Schloßwerder 1** Schloss · **2** Museum mit Café · **3** Orangerie · **4** Bootshaus
 
 *Baujahr: 1553–1571, barocker Umbau 1706 · Stil: Renaissance mit barocker Überformung · Standort: Insel Schloßwerder im Lundsee vor Reetum*
 

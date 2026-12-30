@@ -767,3 +767,53 @@ Alle Häuser stehen am Dorfplatz und zählen rechtsherum, von der Zufahrt aus.
 | Haltestelle | Lage | Linien | Umstieg |
 |---|---|---|---|
 | Dorfplatz | Dorfplatz, an der Zufahrt | Regiobus Reetum–Osterlund, Regiobus Nesborg–Osterlund | – |
+
+## Schloßwerder
+
+Die Insel selbst ist die Adresse; 1 ist das Schloss, danach folgen die Bauten im Garten.
+
+### Straßen in Schloßwerder
+
+| Straße | Art | Länge | Nummern | Häuser |
+|---|---|---|---|---|
+| Schloßwerder | Insel, Gartenwege | 151 m | 1–4 | 4 |
+
+### Öffentliche Gebäude, Läden, Betriebe in Schloßwerder
+
+| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |
+|---|---|---|---|
+| Wasserschloss Schloßwerder | R-39 | Schloßwerder 1 | 20013 / 24898 |
+| Museum mit Café | R-39 | Schloßwerder 2 | 20024 / 24860 |
+| Orangerie | R-39 | Schloßwerder 3 | 20069 / 24896 |
+| Bootshaus | R-39 | Schloßwerder 4 | 20052 / 24941 |
+
+### Haltestellen in Schloßwerder
+
+| Haltestelle | Lage | Linien | Umstieg |
+|---|---|---|---|
+| Schloßwerder | Besucheranleger am Ostrand der Insel | Seerundfahrten der Weißen Flotte | – |
+
+## Fischerwerder
+
+Keine Straße; die Häuser zählen rechtsherum vom Fähranleger aus, 17 ist das Gemeinschaftshaus in der Mitte.
+
+### Straßen in Fischerwerder
+
+| Straße | Art | Länge | Nummern | Häuser |
+|---|---|---|---|---|
+| Fischerwerder | Insel ohne Straße, Trampelpfade | 3327 m | 1–17 | 17 |
+
+### Öffentliche Gebäude, Läden, Betriebe in Fischerwerder
+
+| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |
+|---|---|---|---|
+| Fischerhütte | R-38 | Fischerwerder 1 | 23491 / 27917 |
+| Fischerhütte | R-38 | Fischerwerder 5 | 23208 / 28393 |
+| Fischerhütte | R-38 | Fischerwerder 10 | 22902 / 27734 |
+| Gemeinschaftshaus mit Sauna | R-38 | Fischerwerder 17 | 23181 / 27916 |
+
+### Haltestellen in Fischerwerder
+
+| Haltestelle | Lage | Linien | Umstieg |
+|---|---|---|---|
+| Fischerwerder | Fähranleger an der Ostseite der Insel |  | – |
