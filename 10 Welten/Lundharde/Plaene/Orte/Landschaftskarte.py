@@ -3,7 +3,8 @@
 
 Maßstab: 0,02117 Zeichnungseinheiten = 1 m (aus der Maßstabsleiste: 10 km = 211.7 Einheiten), Blatt 1490 x 1350.
 Aus der bisherigen SVG überführt (30.12.2026), Element für Element gleich. Kein Zufall: jeder Lauf erzeugt dieselbe Zeichnung.
-Bei Frederikskoog folgen Lehneufer und Straße zum Campingplatz seit dem 30.12.2026 der Gesamtkarte (../Gesamtkarte_Frederikskoog.py).
+Bei Frederikskoog folgen Lehneufer und Straße zum Campingplatz seit dem 30.12.2026 der Gesamtkarte (../Gesamtkarte_Frederikskoog.py),
+bei Sandhörn Hauptstrecke, Abzweig und Bahnhof (../Gesamtkarte_Sandhoern.py).
 Nur Python 3; die Zeichenbefehle stehen in ../planlib.py.
 
 Aufruf:  python3 Landschaftskarte.py      schreibt Landschaftskarte.svg neben das Skript
@@ -3781,8 +3782,8 @@ with p.gruppe():
                   (980.4, 678.9), (997.0, 676.3), (1013.6, 675.9), (1030.3, 677.7)], fill='none', stroke=P["grau3"], stroke_width=3, stroke_dasharray='15 10')
     p.flaeche([(419.5, 254.0), (424.5, 254.0), (423.3, 242.0), (420.7, 242.0)], fill=P["grau2"], stroke=P["grau_dunkel"], stroke_width=1)
     p.rechteck(418.0, 239.0, 9, 4, fill=P["grau2"], stroke=P["grau_dunkel"], stroke_width=1)
-    p.flaeche([(487.0, 377.0), (493.0, 377.0), (491.6, 362.0), (488.4, 362.0)], fill=P["grau2"], stroke=P["grau_dunkel"], stroke_width=1.2)
-    p.rechteck(484.5, 358.0, 11, 4.5, fill=P["grau2"], stroke=P["grau_dunkel"], stroke_width=1.2)
+    p.flaeche([(487.0, 386.0), (493.0, 386.0), (491.6, 373.5), (488.4, 373.5)], fill=P["grau2"], stroke=P["grau_dunkel"], stroke_width=1.2)
+    p.rechteck(484.5, 370.0, 11, 4.0, fill=P["grau2"], stroke=P["grau_dunkel"], stroke_width=1.2)
     p.linienzug([(84.4, 854.3), (82.7, 851.6), (81.1, 848.7), (79.5, 845.9), (77.8, 843.1), (76.1, 840.3), (74.4, 837.3),
                   (72.8, 834.3), (71.5, 831.1), (70.5, 827.7), (69.8, 824.3), (69.4, 820.8), (69.3, 817.2), (69.5, 813.7),
                   (69.9, 810.2), (70.4, 806.6), (71.3, 803.1), (72.2, 799.6), (73.2, 796.1), (74.5, 792.7), (76.2, 789.4),
@@ -4123,10 +4124,10 @@ with p.gruppe():
                   (343.0, 592.0), (346.0, 574.0), (345.0, 562.0), (340.0, 546.0), (339.0, 528.0), (343.0, 510.0), (344.0, 494.0),
                   (344.0, 476.0)], fill='none', stroke=P["weiss"], stroke_width=3.4, stroke_dasharray='11 11', stroke_linejoin='round')
     p.linienzug([(344.0, 476.0), (350.0, 474.0), (362.0, 454.0), (370.0, 436.0), (384.0, 420.0), (404.0, 404.0), (426.0, 388.0),
-                  (444.0, 378.0), (462.0, 370.0), (482.0, 362.0), (506.0, 352.0), (536.0, 340.0), (568.0, 332.0), (600.0, 328.0),
+                  (444.0, 378.0), (455.2, 373.0), (472.1, 370.1), (480.6, 368.3), (486.9, 366.7), (501.7, 360.5), (518.7, 350.6), (536.0, 340.0), (568.0, 332.0), (600.0, 328.0),
                   (628.0, 330.0), (650.0, 340.0), (662.0, 358.0), (668.0, 378.0), (674.0, 396.0), (676.0, 412.0), (666.0, 420.0)], fill='none', stroke=P["schwarz_weiss"], stroke_width=5.6, stroke_linecap='butt', stroke_linejoin='round')
     p.linienzug([(344.0, 476.0), (350.0, 474.0), (362.0, 454.0), (370.0, 436.0), (384.0, 420.0), (404.0, 404.0), (426.0, 388.0),
-                  (444.0, 378.0), (462.0, 370.0), (482.0, 362.0), (506.0, 352.0), (536.0, 340.0), (568.0, 332.0), (600.0, 328.0),
+                  (444.0, 378.0), (455.2, 373.0), (472.1, 370.1), (480.6, 368.3), (486.9, 366.7), (501.7, 360.5), (518.7, 350.6), (536.0, 340.0), (568.0, 332.0), (600.0, 328.0),
                   (628.0, 330.0), (650.0, 340.0), (662.0, 358.0), (668.0, 378.0), (674.0, 396.0), (676.0, 412.0), (666.0, 420.0)], fill='none', stroke=P["weiss"], stroke_width=3.4, stroke_dasharray='11 11', stroke_linejoin='round')
     p.linienzug([(438.0, 716.0), (468.0, 702.0), (492.0, 692.0), (506.0, 686.0)], fill='none', stroke=P["schwarz_weiss"], stroke_width=3.4, stroke_linecap='butt', stroke_linejoin='round')
     p.linienzug([(438.0, 716.0), (468.0, 702.0), (492.0, 692.0), (506.0, 686.0)], fill='none', stroke=P["weiss"], stroke_width=1.9, stroke_dasharray='7 7', stroke_linejoin='round')
@@ -4134,10 +4135,10 @@ with p.gruppe():
     p.linienzug([(344.0, 476.0), (336.0, 464.0), (314.0, 452.0), (292.0, 444.0), (284.0, 440.0)], fill='none', stroke=P["weiss"], stroke_width=1.9, stroke_dasharray='7 7', stroke_linejoin='round')
     p.linienzug([(432.0, 384.0), (438.0, 378.0), (441.0, 375.0)], fill='none', stroke=P["schwarz_weiss"], stroke_width=3.4, stroke_linecap='butt', stroke_linejoin='round')
     p.linienzug([(432.0, 384.0), (438.0, 378.0), (441.0, 375.0)], fill='none', stroke=P["weiss"], stroke_width=1.9, stroke_dasharray='7 7', stroke_linejoin='round')
-    p.linienzug([(492.0, 358.0), (496.0, 346.0), (498.0, 336.0)], fill='none', stroke=P["schwarz_weiss"], stroke_width=3.4, stroke_linecap='butt', stroke_linejoin='round')
-    p.linienzug([(492.0, 358.0), (496.0, 346.0), (498.0, 336.0)], fill='none', stroke=P["weiss"], stroke_width=1.9, stroke_dasharray='7 7', stroke_linejoin='round')
+    p.linienzug([(479.3, 368.5), (486.2, 364.8), (486.9, 361.2), (488.1, 356.5), (490.1, 347.2), (493.0, 335.8), (494.0, 331.5)], fill='none', stroke=P["schwarz_weiss"], stroke_width=3.4, stroke_linecap='butt', stroke_linejoin='round')
+    p.linienzug([(479.3, 368.5), (486.2, 364.8), (486.9, 361.2), (488.1, 356.5), (490.1, 347.2), (493.0, 335.8), (494.0, 331.5)], fill='none', stroke=P["weiss"], stroke_width=1.9, stroke_dasharray='7 7', stroke_linejoin='round')
     for x, y, r in (
-            (345.0, 562.0, 4), (666.0, 420.0, 4), (498.0, 336.0, 4),
+            (345.0, 562.0, 4), (666.0, 420.0, 4), (494.0, 331.5, 4),
     ):
         p.kreis(x, y, r, fill=P["weiss"], stroke=P["schwarz_weiss"], stroke_width=2)
     p.kreis(565.0, 255.0, 3.5, fill=P["creme7"], stroke=P["schwarz_weiss"], stroke_width=1.6)
@@ -4589,7 +4590,7 @@ with p.gruppe():
                 (900.0, 872.0), (899.0, 866.0), (893.0, 862.0), (872.0, 858.0), (862.0, 849.0), (858.0, 838.0), (854.0, 834.0)], fill=P["sand"], stroke=P["rot_orte"], stroke_width=3, stroke_linejoin='round')
     p.text(355.0, 173.0, 'Ostsee', font_size=26, text_anchor='middle', fill=P["weiss"], font_style='italic')
     p.text(446.0, 230.0, 'Leuchtturm Bakenplate', font_size=11, text_anchor='middle', fill=P["weiss"])
-    p.text(527.0, 382.0, 'Leuchtturm Sandhörn', font_size=11, text_anchor='middle', fill=P["gruen_dunkel3"])
+    p.text(527.0, 391.0, 'Leuchtturm Sandhörn', font_size=11, text_anchor='middle', fill=P["gruen_dunkel3"])
     p.text(304.0, 295.0, 'Bakenoog', font_size=13, text_anchor='middle', fill=P["weiss"])
     p.text(396.0, 292.0, 'Bakendorp', font_size=13, text_anchor='middle', fill=P["weiss"])
     p.text(495.0, 336.0, 'Sandhörn', font_size=14, text_anchor='middle', fill=P["rot"], font_weight='bold')

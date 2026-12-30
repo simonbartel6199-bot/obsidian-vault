@@ -2642,8 +2642,7 @@ Ein **Senkkasten aus Stahl**, auf den Grund abgesenkt, mit **Backsteinen ausgema
 
 ### K-02 · Leuchtturm Sandhörn · **A**
 
-*Baujahr: um 1900 · Stil: Backsteinturm ·
-Standort: südlich des Orts auf der Landzunge*
+*Baujahr: um 1900 · Stil: Backsteinturm · Standort: südlich des Orts auf der Landzunge · Adresse: Leuchtturmweg 1 (Turm), 2 (Nebenhaus)*
 
 #### Der Turm
 
@@ -2821,7 +2820,7 @@ Ein **Saal**, kein Seitenschiff, **Empore im Westen**, kleiner Turm mit Glocke.
 
 ### K-05 · Bahnhof Sandhörn · **B**
 
-*Baujahr: um 1900 · Stil: Backstein-Bahnhofsgebäude · Standort: abseits der Bebauung, wo die Strecke endet*
+*Baujahr: um 1900 · Stil: Backstein-Bahnhofsgebäude · Standort: abseits der Bebauung, wo die Strecke endet · Adresse: Dorfstraße 1*
 
 **Er fügt sich ein** — derselbe Stein wie die Kirche, dieselben Dächer, nur mit Bahnsteig statt Garten.
 
@@ -2835,7 +2834,7 @@ Ein **Saal**, kein Seitenschiff, **Empore im Westen**, kleiner Turm mit Glocke.
 
 ### K-06 · Yachthafen Sandhörn · **C**
 
-*Standort: Hafenviertel*
+*Standort: Hafenviertel · Adresse: Am Yachthafen 1 (Hafenmeisterei)*
 
 - **Fast nur Fischerboote** — kaum Gastlieger
 - Ein Steg, eine kleine Hafenmeisterei
@@ -3306,7 +3305,7 @@ Freistehend im eigenen Garten wie die übrigen jüngeren Außendorf-Häuser, abe
 
 ### K-38 · Sundschule Sandhörn · **C**
 
-*Baujahr: 19. Jahrhundert · Stil: Bruchstein mit Sandsteingewänden, Steinplattendach · Standort: Dorfteil, an der Dorfstraße*
+*Baujahr: 19. Jahrhundert · Stil: Bruchstein mit Sandsteingewänden, Steinplattendach · Standort: Dorfteil, an der Dorfstraße · Adresse: Dorfstraße 6*
 
 - Bruchstein wie die Kirche gleich nebenan, freistehend mit Garten
 - Benannt nach der Lage an der Sundmündung
@@ -3352,7 +3351,7 @@ Eigenes Hafenbuch: [[Hafenbuch_Kleiner_Hafen|Hafenbuch Kleiner Hafen]].
 
 ### K-44 · Haus Seifert-Thoms · **C**
 
-*Standort: oberer Dorfteil von Sandhörn*
+*Standort: oberer Dorfteil von Sandhörn · Adresse: Hinterweg 23*
 
 Zuhause von **Lennart Seifert** und **Elodie Thoms**.
 

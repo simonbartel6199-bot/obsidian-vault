@@ -6,6 +6,7 @@ aliases: ["K-44", "Haus Seifert-Thoms"]
 liegt_in: "[[Sandhörn]]"
 nummer: K-44
 stufe: "C"
+adresse: "Hinterweg 23"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -14,7 +15,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Standort: oberer Dorfteil von Sandhörn
+Standort: oberer Dorfteil von Sandhörn · Adresse: Hinterweg 23
 
 ## Stichworte
 - Zuhause von Lennart Seifert und Elodie Thoms

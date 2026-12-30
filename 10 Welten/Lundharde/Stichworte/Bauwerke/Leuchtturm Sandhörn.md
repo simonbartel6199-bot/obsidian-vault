@@ -6,6 +6,9 @@ aliases: ["K-02"]
 liegt_in: "[[Sandhörn]]"
 nummer: K-02
 stufe: "A"
+zeit: "um 1900"
+stil: "Backsteinturm"
+adresse: "Leuchtturmweg 1 (Turm), 2 (Nebenhaus)"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -14,10 +17,9 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Leuchtturm Sandhörn
+Baujahr: um 1900 · Stil: Backsteinturm · Standort: südlich des Orts auf der Landzunge · Adresse: Leuchtturmweg 1 (Turm), 2 (Nebenhaus)
 
 ## Stichworte
-- Baujahr: um 1900 · Stil: Backsteinturm ·
 - Der Turm: Achteckiger Backsteinturm, gelber Backstein mit roter Laterne, umlaufende Galerie
 - Das Leuchtfeuer: Er sichert die Einfahrt in den Westersund von Osten — dafür braucht es ein Sektorenfeuer
 - Der Turm ist begehbar: 162 Stufen zur Aussichtsplattform — eng, spiralförmig, gusseiserne Stufen

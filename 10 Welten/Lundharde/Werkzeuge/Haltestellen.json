@@ -638,6 +638,46 @@
     "Bus zum Campingplatz am See"
    ],
    "umstieg": []
+  },
+  {
+   "ort": "Sandhörn",
+   "name": "Bahnhofssteg",
+   "lage": "Dorfstraße, am Fußsteg zum Bahnhof und an der Feuerwache",
+   "x": 23714,
+   "y": 16033,
+   "linien": [
+    "Regiobus Reetum–Sandhörn",
+    "Regiobus Nesborg–Sandhörn"
+   ],
+   "umstieg": [
+    "RE 1"
+   ]
+  },
+  {
+   "ort": "Sandhörn",
+   "name": "Anger",
+   "lage": "Dorfstraße, am Anger",
+   "x": 23214,
+   "y": 16786,
+   "linien": [
+    "Regiobus Reetum–Sandhörn",
+    "Regiobus Nesborg–Sandhörn"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Sandhörn",
+   "name": "Fähranleger",
+   "lage": "Am Kai, vor dem Fähranleger",
+   "x": 22750,
+   "y": 15656,
+   "linien": [
+    "Regiobus Reetum–Sandhörn",
+    "Regiobus Nesborg–Sandhörn"
+   ],
+   "umstieg": [
+    "Autofähre nach Norderhavn"
+   ]
   }
  ],
  "linienwege": {
@@ -751,6 +791,11 @@
    "Markt",
    "Fähranleger",
    "Kleiner Hafen"
+  ],
+  "Sandhörn, Regiobusse": [
+   "Bahnhofssteg",
+   "Anger",
+   "Fähranleger"
   ]
  }
 }

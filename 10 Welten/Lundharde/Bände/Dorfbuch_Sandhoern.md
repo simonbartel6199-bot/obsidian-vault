@@ -5,7 +5,7 @@ dokumentart: kanon
 
 Der **kleinste kartierte Ort des Kreises** — und der einzige mit zwei Ortsteilen von ganz verschiedenem Charakter.
 
-Plan: [[10 Welten/Lundharde/Plaene/Orte/Sandhoern_Ortsplan.svg|Sandhoern Ortsplan]]
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Sandhoern.svg|Gesamtkarte, Ausschnitt Sandhörn]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Sandhoern_Ortsplan.svg|Sandhoern Ortsplan]]
 
 ---
 
@@ -43,6 +43,15 @@ Zehn Querstraßen von Nordwest nach Südost, nach Bäumen benannt:
 10. Fichtenweg
 
 **Die Kaitreppe** verbindet als steile Straße den Dorfteil mit dem Hafenviertel unten am Kai.
+
+Dazu kommen vier weitere Straßen und die Gassen des Hafenviertels:
+
+- **Hangweg** — westlich der Dorfstraße, parallel zu ihr
+- **Am Kai** — entlang des Kais, vom Fähranleger nach Süden
+- **Am Yachthafen** — vom Kai zum Yachthafen; von dort führt der Fahrweg zum Bahnhof
+- **Leuchtturmweg** — vom Südende der Dorfstraße zum Leuchtturm
+- **Gassen nördlich der Kaitreppe**, von Norden: Netzgasse, Schiefergasse, Bohlengasse, Räuchergasse, Moosgasse, Feldsteingasse
+- **Gassen südlich der Kaitreppe**, von Norden: Windengasse, Segelgasse, Bootsgasse, Taugasse
 
 ### Drei Verbindungen
 
