@@ -17,7 +17,7 @@ Gerberstraße
 ## Stichworte
 
 ## Verbunden mit
-- [[Sülzviertel]] · [[Nesborg]]
+- [[Sülzviertel]] · [[Nesborg]] · [[Freikirche Nesborg]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#Die Straßen des Sülzviertels]]

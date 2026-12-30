@@ -17,7 +17,7 @@ Kreuzgangstraße — auf Höhe des Doms, nördliche Seite
 ## Stichworte
 
 ## Verbunden mit
-- [[Domhalbinsel]] · [[Nesborg]]
+- [[Domhalbinsel]] · [[Nesborg]] · [[Grüner Weg]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#Die Straßen der Domhalbinsel]]

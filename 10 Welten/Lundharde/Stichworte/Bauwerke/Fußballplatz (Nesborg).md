@@ -6,6 +6,7 @@ aliases: ["N-29", "Fußballplatz"]
 liegt_in: "[[Nesborg]]"
 nummer: N-29
 stufe: "C"
+adresse: "Landstraße 3"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -14,7 +15,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Standort: an der Landstraße, neben der Arena
+Standort: an der Landstraße, neben der Arena · Adresse: Landstraße 3
 
 ## Stichworte
 - Rasenplatz mit kleiner überdachter Tribüne

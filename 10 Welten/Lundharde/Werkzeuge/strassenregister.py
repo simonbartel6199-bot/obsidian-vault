@@ -30,8 +30,8 @@ def weg(a, b):
     # Netz: alle Straßenpunkte auf 5 m verdichtet, nahe Punkte verschiedener Züge verbunden
     P, E = [], {}
     def kante(i, j): e = math.dist(P[i], P[j]); E.setdefault(i, []).append((j, e)); E.setdefault(j, []).append((i, e))
-    for s in ST.values():
-        for z in s["verlauf"]:
+    for zz in [s["verlauf"] for s in ST.values()]+[R.get("wege", [])]:
+        for z in zz:
             vor = None
             for p, q in zip(z, z[1:]):
                 n = max(1, int(math.dist(p, q)//5))
@@ -57,12 +57,13 @@ def pruefen():
         for z in v["verlauf"]:
             for p, q in zip(z, z[1:]):
                 k = max(1, int(math.dist(p, q)//30))
-                for i in range(k+1): N.setdefault((int((p[0]+(q[0]-p[0])*i/k)//60), int((p[1]+(q[1]-p[1])*i/k)//60)), set()).add((s, tuple(p), tuple(q)))
-    def nah(q):
+                for i in range(k+1): N.setdefault((int((p[0]+(q[0]-p[0])*i/k)//60), int((p[1]+(q[1]-p[1])*i/k)//60)), set()).add((s, tuple(p), tuple(q), z[0] == z[-1]))
+    def nah(q, platz=True):
         e = {}
         for dx in (-1, 0, 1):
             for dy in (-1, 0, 1):
-                for s, a, b in N.get((int(q[0]//60)+dx, int(q[1]//60)+dy), ()): e[s] = min(e.get(s, 1e9), lot(q, (a, b))[0])
+                for s, a, b, ring in N.get((int(q[0]//60)+dx, int(q[1]//60)+dy), ()):
+                    if platz or not ring: e[s] = min(e.get(s, 1e9), lot(q, (a, b))[0])
         return e
     for x, y, n, s in HN:
         if (s, n) in seen: f.append(f"doppelt: {s} {n}")
@@ -98,12 +99,13 @@ def pruefen():
             for q in p:
                 if bahn and min(lot(q, z)[0] for z in bahn) < 3.5: f.append(f"auf dem Gleis: {k}"); break
                 if fluss and min(lot(q, z)[0] for z in fluss) < 14: f.append(f"in der Bardau: {k}"); break
-                s = next((s for s, e in nah(q).items() if s != "Am Markt" and e < (3.2 if s == "Lange Straße" else 1.9 if ST[s]["ort"] == "Langby" else ST[s]["breite"]/2-.3)), None)
+                s = next((s for s, e in nah(q, False).items() if s != "Am Markt" and e < (3.2 if s == "Lange Straße" else 1.9 if ST[s]["ort"] == "Langby" else ST[s]["breite"]/2-.3)), None)
                 if s: f.append(f"auf der Straße {s}: {k}"); break
-    print(len(HN), "Nummern,", len(ST), "Straßen,", alle, "Gebäude geprüft,", len(f), "Befunde"); print("\n".join(f[:40]))
+    print(len(HN), "Nummern,", len(ST), "Straßen,", alle, "Gebäude geprüft,", len(f), "Befunde"); print("\n".join(f[:400]))
 ORTE = list(dict.fromkeys(v["ort"] for v in ST.values()))
 ZAEHLUNG = {"Langby": "An den Gassen beginnt der Nordast an der Langen Straße mit 1 und 2, der Südast zählt von dort weiter. Die Lange Straße zählt ab der 9. Gasse nach Westen, dann von dort nach Osten weiter.",
-            "Reetum": "Gezählt wird vom Markt weg. Wo eine Straße am Markt vorbeiführt, beginnt sie dort und zählt erst in die eine, dann in die andere Richtung. Am Markt zählt rund um den Platz."}
+            "Reetum": "Gezählt wird vom Markt weg. Wo eine Straße am Markt vorbeiführt, beginnt sie dort und zählt erst in die eine, dann in die andere Richtung. Am Markt zählt rund um den Platz.",
+            "Nesborg": "Gezählt wird vom Markt weg, im Sandviertel und Sülzviertel ab dem Ortskern des Viertels. Die Marktgasse zählt rechts um den Markt herum, der Stintmarkt rechtsherum ab der Lundburgbrücke."}
 def schreiben():
     o = ["---", "dokumentart: arbeit", "---", "# Straßenregister der Lundharde", "", f"Stand {R['stand']}, erzeugt aus der Gesamtkarte (`strassenregister.py schreiben`), nicht von Hand ändern. Maßgeblich ist die Karte.", "",
          "**Zählung:** rechts gerade, links ungerade, vom Ortskern nach außen."]

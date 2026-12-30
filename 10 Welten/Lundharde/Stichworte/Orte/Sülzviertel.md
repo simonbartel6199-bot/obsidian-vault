@@ -22,7 +22,7 @@ Das südliche Viertel, das größte nach dem Marktviertel und das mit dem meiste
 - Die Lage hilft
 
 ## Verbunden mit
-- [[Nesborg]] · [[Sülzstraße]] · [[Wallstraße]] · [[Rosenstraße]] · [[Papenstraße]] · [[Bootsbauerstraße]] · [[Malerstraße]] · [[Barocke Backsteinzeilen (Nesborg)]] · [[Berufsbildende Schule Lundharde (Nesborg)]] · [[Freikirche Nesborg]] · [[Gemeindesaal Sülzviertel (Nesborg)]] · [[Gemeinschaftsschule Nesborg]] · [[Stintmarkt (Nesborg)]] · [[Offenes Schachturnier]] · [[Sommerfest der Freikirche]] · [[Bjarne Focken]] · [[Kaja Reimers]] · [[Katrin Focken]] · [[Mareike Ubben]] · [[Waltraud Meier]] · [[Gerberstraße]] · [[Große Bäckerstraße]] · [[Schachclub Nesborg]]
+- [[Nesborg]] · [[Sülzstraße]] · [[Wallstraße]] · [[Rosenstraße]] · [[Papenstraße]] · [[Bootsbauerstraße]] · [[Malerstraße]] · [[Barocke Backsteinzeilen (Nesborg)]] · [[Berufsbildende Schule Lundharde (Nesborg)]] · [[Freikirche Nesborg]] · [[Gemeindesaal Sülzviertel (Nesborg)]] · [[Gemeinschaftsschule Nesborg]] · [[Stintmarkt (Nesborg)]] · [[Offenes Schachturnier]] · [[Sommerfest der Freikirche]] · [[Bjarne Focken]] · [[Kaja Reimers]] · [[Katrin Focken]] · [[Mareike Ubben]] · [[Waltraud Meier]] · [[Große Bäckerstraße]] · [[Pfannengasse]] · [[Siedergasse]] · [[Schachclub Nesborg]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#Sülzviertel]]

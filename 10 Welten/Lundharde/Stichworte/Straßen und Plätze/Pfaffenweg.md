@@ -17,7 +17,7 @@ Pfaffenweg — die südlichste, direkt bei der Zufahrt zur Herrenbrücke
 ## Stichworte
 
 ## Verbunden mit
-- [[Domhalbinsel]] · [[Nesborg]]
+- [[Domhalbinsel]] · [[Nesborg]] · [[Grüner Weg]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#Die Straßen der Domhalbinsel]]

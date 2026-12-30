@@ -17,7 +17,7 @@ Lindengasse, näher am Platz Am Sande
 ## Stichworte
 
 ## Verbunden mit
-- [[Sandviertel]] · [[Nesborg]] · [[Am Sande (Nesborg)]]
+- [[Sandviertel]] · [[Nesborg]] · [[Am Sande (Nesborg)]] · [[Sandgasse]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#Die Straßen des Sandviertels]]

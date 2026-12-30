@@ -8,6 +8,7 @@ nummer: N-28
 stufe: "A"
 zeit: "2016"
 stil: "moderne Sportarena"
+adresse: "Landstraße 5"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: 2016 · Stil: moderne Sportarena · Standort: an der Landstraße, neben dem Fußballplatz
+Baujahr: 2016 · Stil: moderne Sportarena · Standort: an der Landstraße, neben dem Fußballplatz · Adresse: Landstraße 5
 
 ## Stichworte
 - Multifunktionshalle mit 4.000 Plätzen — die größte Halle des Kreises

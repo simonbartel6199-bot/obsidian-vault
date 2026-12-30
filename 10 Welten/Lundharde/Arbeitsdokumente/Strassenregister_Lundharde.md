@@ -232,3 +232,145 @@ Gezählt wird vom Markt weg. Wo eine Straße am Markt vorbeiführt, beginnt sie 
 **Reetum, Stadtlinie 4:** Nordhörn – St. Gertrud – Schulen – Königstraße – Fischergrube – Markt – Fischergrube – Yachthafen
 
 **Reetum, Stadtlinie 5:** Bahnhof / ZOB – Nissentor – Bardautor – Große Burgstraße – Fischergrube – Markt – Fischergrube – Yachthafen – Uferstraße – Hafenstraße Süd
+
+## Nesborg
+
+Gezählt wird vom Markt weg, im Sandviertel und Sülzviertel ab dem Ortskern des Viertels. Die Marktgasse zählt rechts um den Markt herum, der Stintmarkt rechtsherum ab der Lundburgbrücke.
+
+### Straßen in Nesborg
+
+| Straße | Art | Länge | Nummern | Häuser |
+|---|---|---|---|---|
+| Große Bäckerstraße | Hauptstraße, asphaltiert | 1839 m | 1–387 | 384 |
+| Westwall | Hauptstraße, asphaltiert | 570 m | 1–121 | 61 |
+| Herrenstraße | Hauptstraße, asphaltiert | 988 m | 1–217 | 112 |
+| Am Sande | Hauptstraße, asphaltiert | 2781 m | 1–253 | 248 |
+| Ostwall | Verbindungsstraße auf dem Wall, asphaltiert | 1344 m | 2–270 | 135 |
+| Wallstraße | Verbindungsstraße auf dem Wall, asphaltiert | 3038 m | 2–618 | 309 |
+| Sülzstraße | Nebenstraße, Großpflaster | 2287 m | 1–503 | 497 |
+| Dünenstraße | Nebenstraße, Großpflaster | 1630 m | 1–364 | 364 |
+| Wattstraße | Nebenstraße, Großpflaster | 1618 m | 1–356 | 349 |
+| Deichstraße | Nebenstraße, Großpflaster | 1598 m | 1–353 | 340 |
+| Kalkbergstraße | Nebenstraße, Großpflaster | 1560 m | 1–347 | 333 |
+| Geeststraße | Nebenstraße, Großpflaster | 1352 m | 1–302 | 300 |
+| Wiesenweg | Nebenstraße, Großpflaster | 1331 m | 1–294 | 292 |
+| Kramerstraße | Nebenstraße, Großpflaster | 1197 m | 1–266 | 262 |
+| Feldstraße | Nebenstraße, Großpflaster | 885 m | 1–194 | 191 |
+| Bahnhofsgasse (Nesborg) | Gasse, Pflaster | 1692 m | 1–311 | 302 |
+| Marktgasse | Gasse, Pflaster | 2484 m | 1–378 | 355 |
+| Laurentiusgasse | Gasse, Pflaster | 1957 m | 1–358 | 355 |
+| Promenade | Uferstraße am Kurpark, Kleinpflaster | 1065 m | 2–159 | 80 |
+| Laurentiusstraße | Nebenstraße, Großpflaster | 1059 m | 1–226 | 207 |
+| Lindenweg | Nebenstraße, Großpflaster | 1036 m | 1–210 | 209 |
+| Ahornweg | Nebenstraße, Großpflaster | 1035 m | 1–206 | 206 |
+| Gartengasse | Gasse, Pflaster | 856 m | 1–154 | 153 |
+| Lindengasse | Gasse, Pflaster | 850 m | 1–160 | 159 |
+| Sandgasse | Gasse, Pflaster | 395 m | 1–78 | 75 |
+| Rosenstraße | Nebenstraße, Großpflaster | 789 m | 1–147 | 145 |
+| Gerberstraße | Nebenstraße, Großpflaster | 1064 m | 1–215 | 206 |
+| Malerstraße | Nebenstraße, Großpflaster | 1345 m | 1–268 | 261 |
+| Bootsbauerstraße | Nebenstraße, Großpflaster | 1426 m | 1–315 | 313 |
+| Papenstraße | Nebenstraße, Großpflaster | 1207 m | 1–272 | 258 |
+| Siedergasse | Gasse, Pflaster | 1364 m | 1–253 | 249 |
+| Pfannengasse | Gasse, Pflaster | 971 m | 1–171 | 166 |
+| Stintmarkt | Straße, Granitkleinpflaster | 4605 m | 1–340 | 171 |
+| Bischofsgang | Straße, Granitkleinpflaster | 795 m | 1–59 | 58 |
+| Kapitelstraße | Straße, Granitkleinpflaster | 1150 m | 1–85 | 85 |
+| Propsteistraße | Straße, Granitkleinpflaster | 454 m | 1–33 | 33 |
+| Kreuzgangstraße | Straße, Granitkleinpflaster | 427 m | 1–31 | 31 |
+| Beginenweg | Straße, Granitkleinpflaster | 1051 m | 1–76 | 76 |
+| Küsterweg | Straße, Granitkleinpflaster | 1311 m | 1–98 | 97 |
+| Pfaffenweg | Straße, Granitkleinpflaster | 981 m | 1–74 | 72 |
+| Lundburggasse | Gasse, Pflaster | 978 m | 1–69 | 66 |
+| Stiftsgasse | Gasse, Pflaster | 921 m | 1–58 | 55 |
+| Grüner Weg | Gasse, Pflaster | 696 m | 1–47 | 46 |
+| Landstraße | Landstraße, asphaltiert | 1259 m | 1–36 | 22 |
+| Domplatz | Platz | 352 m | 1–8 | 8 |
+| Domhof | Platz | 340 m | 1–3 | 3 |
+
+### Öffentliche Gebäude, Läden, Betriebe in Nesborg
+
+| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |
+|---|---|---|---|
+| Rathaus | N-06 | Marktgasse 18 | 31053 / 20351 |
+| Buchhandlung Andresen | – | Marktgasse 30 | 31127 / 20356 |
+| St. Marien | N-08 | Marktgasse 43 | 31307 / 20196 |
+| Bahnhof Nesborg | N-09 | Bahnhofsgasse (Nesborg) 3 | 31521 / 19729 |
+| Hotel am Bahnhofsvorplatz | N-31 | Bahnhofsgasse (Nesborg) 1 | 31474 / 19668 |
+| Hotel am Kurpark | N-31 | Promenade 4 | 31096 / 19525 |
+| Hotel an der Kurparkkante | N-31 | Promenade 36 | 31326 / 19525 |
+| Haus am Kurpark | N-36 | Promenade 61 | 30966 / 19526 |
+| MVZ Nesborg | N-34 | Wiesenweg 6 | 31812 / 20310 |
+| Feuerwache Nesborg | N-13 | Herrenstraße 2 | 30440 / 21572 |
+| Altes E-Werk | N-25 | Herrenstraße 4 | 30376 / 21670 |
+| Ruderclub Nesborg, Bootshaus | N-41 | Herrenstraße 6 | 30374 / 21763 |
+| St. Laurentius | N-12 | Laurentiusstraße 14 | 30729 / 21653 |
+| Sandschule | N-32 | Laurentiusstraße 20 | 30705 / 21586 |
+| Brand- und Feuerwehrmuseum | N-14 | Am Sande 3 | 31102 / 22044 |
+| St. Katharinen | N-15 | Malerstraße 9 | 31184 / 22726 |
+| Berufsbildende Schule Lundharde | N-38 | Malerstraße 8 | 31139 / 22715 |
+| Gemeinschaftsschule Nesborg | N-37 | Bootsbauerstraße 12 | 31377 / 22256 |
+| Freikirche Nesborg | N-40 | Gerberstraße 48 | 30923 / 22498 |
+| Gemeindesaal Sülzviertel | N-43 | Rosenstraße 41 | 30761 / 22491 |
+| Dom St. Petri | N-01 | Domplatz 1 | 29615 / 21168 |
+| Café am Domplatz | – | Domplatz 3 | 29472 / 21100 |
+| Dompropstei | N-04 | Domhof 1 | 29738 / 21085 |
+| Domsingschule | N-04 | Domhof 2 | 29784 / 21066 |
+| Bistumsverwaltung | N-04 | Domhof 3 | 29806 / 21140 |
+| Domschule | N-33 | Stiftsgasse 4 | 29721 / 21319 |
+| Bootswerft Andresen | – | Stintmarkt 1 | 30316 / 21420 |
+| Busdepot Nesborg | N-44 | Landstraße 34 | 32207 / 22103 |
+| Polizeiwache Nesborg | N-39 | Landstraße 36 | 32332 / 22058 |
+| Friedhof Nesborg | N-30 | Landstraße 1 | 32350 / 22132 |
+| Fußballplatz, Vereinsheim | N-29 | Landstraße 3 | 32558 / 22061 |
+| Nesborg-Arena | N-28 | Landstraße 5 | 32690 / 22225 |
+| Tennisclub Nesborg | – | Landstraße 7 | 32535 / 22268 |
+| Physiotherapie Osman | – | Große Bäckerstraße 23 | 31251 / 21069 |
+| Kneipe „Zum Anker“ | – | Große Bäckerstraße 262 | 31057 / 21100 |
+| Seniorenresidenz Domblick | N-35 | Westwall 59 | 30418 / 20898 |
+| Restaurant „Chez Colette“ | – | Am Sande 138 | 30903 / 22072 |
+| Kneipe Ubben | – | Wallstraße 346 | 31296 / 23582 |
+| Andenkenladen Schierhorn | – | Kalkbergstraße 325 | 31435 / 19621 |
+| Metzgerei Focken | – | Rosenstraße 27 | 30762 / 22418 |
+| Schlosserei Nickelsen | – | Gerberstraße 143 | 30944 / 22902 |
+| Malerbetrieb Schuback | – | Malerstraße 60 | 31124 / 22954 |
+| Tischlerei Steenbock | – | Bootsbauerstraße 147 | 31369 / 22845 |
+| Bäckereifiliale | – | Papenstraße 1 | 31604 / 22386 |
+| Café Yildiz | – | Marktgasse 5 | 31044 / 20217 |
+| Bäckerei Grothmann | – | Marktgasse 9 | 31060 / 20218 |
+| Laden Sörensen | – | Stiftsgasse 14 | 29711 / 21439 |
+| Gasthaus Brar | – | Grüner Weg 22 | 30153 / 21443 |
+| Werkstatt Vollrath, Chorfenster | – | Grüner Weg 33 | 30154 / 21622 |
+
+### Haltestellen in Nesborg
+
+| Haltestelle | Lage | Linien | Umstieg |
+|---|---|---|---|
+| Fähranleger | Promenade, am Fähranleger | Stadtlinie 2, Stadtlinie 3 | Seelinien 1 und 2 |
+| Kurpark | Promenade, Ecke Wattstraße, am Wandelweg | Stadtlinie 1, Stadtlinie 2, Stadtlinie 3 | – |
+| Bahnhof | Kalkbergstraße, am Bahnhofsvorplatz | Stadtlinie 1, Stadtlinie 2, Stadtlinie 4, Regiobus Nesborg–Frederikskoog, Regiobus Nesborg–Langby, Regiobus Nesborg–Sandhörn, Regiobus Nesborg–Bakendorp, Regiobus Nesborg–Holtum, Regiobus Nesborg–Osterlund | RE 1 |
+| St. Marien | Kalkbergstraße, Ecke Marktgasse | Stadtlinie 2, Stadtlinie 4 | – |
+| Markt | Deichstraße, an der Ostseite des Marktes | Stadtlinie 1, Stadtlinie 3 | – |
+| Große Bäckerstraße | Große Bäckerstraße, zwischen Deich- und Kalkbergstraße | Stadtlinie 1, Stadtlinie 2, Stadtlinie 3, Stadtlinie 4 | – |
+| Feldstraße | Große Bäckerstraße, Ecke Feldstraße | Stadtlinie 2 | – |
+| Westwall | Westwall, südlich der Lundburgbrücke | Stadtlinie 1 | – |
+| Kapitelstraße | Kapitelstraße, Ecke Stiftsgasse, Zugang zum Dom | Stadtlinie 1 | – |
+| Stintmarkt | Stintmarkt, Ecke Beginenweg | Stadtlinie 1 | – |
+| Pfaffenweg | Stintmarkt, Ecke Stiftsgasse, unterhalb des Pfaffenwegs | Stadtlinie 1 | – |
+| Herrenbrücke | Herrenstraße, an der Feuerwache | Stadtlinie 1, Stadtlinie 4 | – |
+| St. Laurentius | Lindenweg, hinter dem Kirchhof | Stadtlinie 3 | – |
+| Am Sande | Am Sande, Platzmitte | Stadtlinie 1, Stadtlinie 3, Stadtlinie 4 | – |
+| Ostwall | Ecke Ostwall, Wallstraße und Am Sande | Stadtlinie 3, Stadtlinie 4 | – |
+| Friedhof | Landstraße, vor dem Friedhof | Stadtlinie 3 | – |
+| Arena | Landstraße, zwischen Fußballplatz und Arena | Stadtlinie 3 | – |
+| St. Katharinen | Malerstraße, vor der Kirche | Stadtlinie 4 | – |
+| Wallstraße | Wallstraße, Ecke Malerstraße | Stadtlinie 4 | – |
+| Papenstraße | Wallstraße, östlich der Papenstraße | Stadtlinie 4 | – |
+
+**Nesborg, Stadtlinie 1:** Bahnhof – Kurpark – Markt – Große Bäckerstraße – Westwall – Kapitelstraße – Stintmarkt – Pfaffenweg – Herrenbrücke – Am Sande
+
+**Nesborg, Stadtlinie 2:** Fähranleger – Kurpark – Bahnhof – St. Marien – Große Bäckerstraße – Feldstraße
+
+**Nesborg, Stadtlinie 3:** Fähranleger – Kurpark – Markt – Große Bäckerstraße – St. Laurentius – Am Sande – Ostwall – Friedhof – Arena
+
+**Nesborg, Stadtlinie 4:** Bahnhof – St. Marien – Große Bäckerstraße – Herrenbrücke – Am Sande – St. Katharinen – Wallstraße – Papenstraße – Ostwall

@@ -17,7 +17,7 @@ Westwall — die Hauptstraße an der Westseite, zur Halbinsel und zum See hin
 ## Stichworte
 
 ## Verbunden mit
-- [[Marktviertel (Nesborg)]] · [[Nesborg]] · [[Westwall-Herrenstraße]]
+- [[Marktviertel (Nesborg)]] · [[Nesborg]] · [[Seniorenresidenz Domblick (Nesborg)]] · [[Westwall-Herrenstraße]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#Die Straßen des Marktviertels]]
