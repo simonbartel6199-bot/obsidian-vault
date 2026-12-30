@@ -145,7 +145,7 @@ dokumentart: kanon
 | Simon Bartel ↔ Cole Bobby | Renningenieure im selben Team; streiten über Zehntelsekunden und teilen danach den letzten Kaffee (Candlewick) |
 | Simon Bartel ↔ Josefine Moulin | beste Freunde seit der Realschule (Unterstadt) |
 | Simon Bartel ↔ Seraphina Hudson | Bekannte aus der Gemeinde und von der Rennstrecke; reden über das Wetter, die Strecke und die Predigt (Neustadt) |
-| Simon Bartel ↔ Levi Keogh | Freunde aus dem Lager 9; proben im Anbau bei Simon und wollen eine Band gründen (Fischerwiek) |
+| Simon Bartel ↔ Levi Keogh | Freunde aus dem Lager 9; proben bei Simon im Schuppen und wollen eine Band gründen (Fischerwiek) |
 | Simon Bartel ↔ Fiora Lozano | Bekannte vom Ring; Wortgefechte über die Boxenmauer, sein schriftlicher Einspruch klebt an ihrem Kühlschrank (Neelville) |
 | Simon Bartel ↔ Élianne Beauchamp | kennen sich nur vom Sehen aus dem Lager 9; einmal trugen sie das gleiche Shirt und hoben die Gläser (Gartenfeld) |
 

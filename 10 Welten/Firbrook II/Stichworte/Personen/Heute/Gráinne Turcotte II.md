@@ -23,6 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - siedet aus der Milch ihrer Ziegen Seife und verkauft sie im Hofladen von Delyth Robertson
 - War früher Chemielaborantin im Heizkraftwerk und rechnet jedes Rezept auf das Gramm genau
+- Ihr Holzhaus am Mohnweg 18 vermietet sie an Simon Bartel
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt und auf dem Adventsmarkt auf der Festwiese
 - Kirchacker, an Muirnes Trift
 - Milchziegen, Seife und Ziegenmilch
@@ -31,7 +32,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ziegen im Stall, Kakao mit Ziegenmilch
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Delyth Robertson II|Delyth Robertson]] · [[Muirnes Trift II|Muirnes Trift]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Kirchacker II|Kirchacker]] · [[Delyth Robertson II|Delyth Robertson]] · [[Simon Bartel II|Simon Bartel]] · [[Muirnes Trift II|Muirnes Trift]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Holzhäuser und Höfe|Buch_der_Menschen_Firbrook › Holzhäuser und Höfe]]

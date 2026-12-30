@@ -41,7 +41,7 @@ Die sechs haben losen Kontakt und laufen sich oft über den Weg. Simon ist mit j
 | [[Organisationsband_Rennstrecke II\|Glenhaven Ring]] | Simon, Seraphina, Fiora | Simon mit dem Headset an der Box, Seraphina am Medical Car, Fiora in der Corvette |
 | [[Themenband_Kirchen_und_Glaube II#6 · Die Freie evangelische Gemeinde\|weiße Kirche]] | Simon, Seraphina | sonntags beim Gottesdienst, ab und zu auch beim langen Tisch |
 | [[Viertelband_Neustadt II#Salzstraße\|Säumerstube]] | Seraphina, Fiora | abends, jedes Mal zufällig |
-| Simons Anbau in Kirchacker | Simon, Levi | zum Musikmachen, wenn beide Zeit haben |
+| Simons Schuppen in Kirchacker | Simon, Levi | zum Musikmachen, wenn beide Zeit haben |
 
 An einem Freitag können fünf der sechs in derselben Halle stehen, und keiner von ihnen kennt alle anderen. Ohne Simon blieben die zufälligen Abende von Seraphina und Fiora in der Säumerstube und ein paar Worte zwischen Josefine und Élianne an der Bar.
 
@@ -52,7 +52,7 @@ An einem Freitag können fünf der sechs in derselben Halle stehen, und keiner v
 | Verbindung | Stufe | Was sie verbindet |
 |---|---|---|
 | Simon ↔ Josefine | tragend | beste Freunde seit der Realschule, seit dem Nachruf auf das Klassenmeerschweinchen und dem gemeinsamen Nachsitzen |
-| Simon ↔ Levi | tragend | Freunde aus dem Lager 9 seit dem Herbst 2024; machen im Anbau zusammen Musik und wollen eine Band gründen |
+| Simon ↔ Levi | tragend | Freunde aus dem Lager 9 seit dem Herbst 2024; machen in Simons Schuppen zusammen Musik und wollen eine Band gründen |
 
 #### Simon ↔ Josefine
 
@@ -74,7 +74,7 @@ An einem Freitag können fünf der sechs in derselben Halle stehen, und keiner v
 
 **Wo es reibt.** Simon meint fast nichts so, wie er es sagt, und Levi fast alles. Ein einfaches Gespräch kann deshalb dauern. Verdreht Levi ein Sprichwort, nimmt Simon es wörtlich und fragt nach, und manchmal kommen sie eine Stunde lang nicht zum Spielen. Einen festen Probentag haben sie nicht. Einer schreibt, der andere kommt, bei Levi eine halbe Stunde später als ausgemacht oder erst am Donnerstag darauf.
 
-**Was sich verändert hat.** Aus zwei gleichen Shirts sind Abende im Anbau geworden, mit Pop, Weihnachtsmusik und dem, was sie eigentlich spielen wollen. Simon hat dabei gesehen, wie ruhig Levi wird, sobald er die Gitarre umhängt. Auf dem Heimweg vom Konzert erzählt er ihm, welche Frau gerade mit ihm geflirtet hat.
+**Was sich verändert hat.** Aus zwei gleichen Shirts sind gemeinsame Abende bei Simon geworden, mit Pop, Weihnachtsmusik und dem, was sie eigentlich spielen wollen. Simon hat dabei gesehen, wie ruhig Levi wird, sobald er die Gitarre umhängt. Auf dem Heimweg vom Konzert erzählt er ihm, welche Frau gerade mit ihm geflirtet hat.
 
 **Wer davon weiß.** Im Lager 9 fallen sie mit ihren Shirts auf, auch Leuten, die ihre Namen nicht kennen.
 
@@ -124,7 +124,7 @@ Bisher machen Simon und Levi zu zweit Musik. Die Band, die sie gründen wollen, 
 
 | Mögliches Mitglied | Mögliche Rolle | Was dafür spricht |
 |---|---|---|
-| [[Vollprofil_Simon_Bartel II\|Simon Bartel]] | Schlagzeug | spielt zwei Bassdrums mit Groove und Tempo; geprobt wird in seinem Anbau |
+| [[Vollprofil_Simon_Bartel II\|Simon Bartel]] | Schlagzeug | spielt zwei Bassdrums mit Groove und Tempo; geprobt wird in seinem Schuppen |
 | [[Vollprofil_Levi_Keogh II\|Levi Keogh]] | erste Gitarre, reiner Rhythmus | mag die ganz langsamen, schweren Stellen am liebsten und verspielt sich so gut wie nie |
 | [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] | zweite Gitarre, Rhythmus und Melodien | spielt richtig gut und hatte vor dem Tal schon eine Band; im Tal weiß das niemand |
 | [[Vollprofil_Élianne_Beauchamp II\|Élianne Beauchamp]] | Gesang | singt guttural, bisher nur für sich |
@@ -205,6 +205,6 @@ Alle weiteren Verbindungen führt das [[Privates_Netz_Firbrook_Umfeld II|Private
 
 **Simon und Josefine** schicken sich Sticker und Memes, eines schwärzer als das andere, und zeigen den Verlauf keinem Dritten. Ein Meme mit Uhrzeit genügt als Verabredung.
 
-**Simon und Levi** machen ihre Abende im Anbau kurzfristig aus: Einer schreibt, der andere kommt. Simon antwortet sofort, meistens mit einem Sticker. Levi schickt Sprachnachrichten, die kürzeste dauert vier Minuten, und das Wichtige kommt am Ende.
+**Simon und Levi** machen ihre Abende im Schuppen kurzfristig aus: Einer schreibt, der andere kommt. Simon antwortet sofort, meistens mit einem Sticker. Levi schickt Sprachnachrichten, die kürzeste dauert vier Minuten, und das Wichtige kommt am Ende.
 
 **Seraphina und Fiora** reden nur, wenn sie sich in der Säumerstube treffen, **Simon und Seraphina** in der Gemeinde und am Ring, **Simon und Fiora** über die Boxenmauer.

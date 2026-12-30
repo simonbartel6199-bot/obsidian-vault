@@ -20,7 +20,7 @@ dokumentart: kanon
 | Feld | |
 |---|---|
 | **Lage** | Mohnweg 18, Kirchacker, außerhalb des Aubry-Rings |
-| **Wohnfläche** | rund 75 m², dazu der Anbau mit rund 20 m² |
+| **Wohnfläche** | rund 75 m², dazu der Anbau mit rund 20 m², der gerade zum Wintergarten wird |
 | **Geschosse** | Erdgeschoss und ausgebautes Dachgeschoss; der Anbau hat nur ein Erdgeschoss |
 | **Zimmerzahl** | *(offen, folgt mit dem Grundriss)* |
 | **Grundstücksfläche** | 36 × 40 m, 1.440 m² |
@@ -37,12 +37,36 @@ dokumentart: kanon
 
 **Zuschnitt.** Das Grundstück ist ein ebenes Rechteck, 36 m breit und 40 m tief. Mit einer Schmalseite liegt es im Nordosten am Mohnweg, nach Südwesten zieht sich der Garten in die Tiefe und bekommt die Nachmittags- und Abendsonne. Das Haus steht im vorderen Drittel, etwa in der Mitte der Breite, mit der Längsseite zur Straße. An seinem nordwestlichen Giebel schließt der Anbau an, der frühere Stall für die Ziegen von Gráinne Turcotte. Rund um den hinteren Garten läuft ein 1,80 m hoher Zaun aus senkrechten Holzlatten, unter dem ein Gitter einen halben Meter tief in die Erde reicht. Beides gilt Gojira, die gern nachsieht, was auf der anderen Seite ist.
 
-**Vorgarten.** Zwischen Haus und Straße liegen gut 5 m Wiese. Zum Mohnweg hin steht ein hüfthoher Zaun aus schrägen Holzlatten mit einem Gartentor, von dem ein Weg aus Kalksteinplatten zur Haustür führt. Vor dem Anbau wächst eine Eberesche. An der anderen Seite des Hauses, im Osten, ist der Zaun für die beiden Stellplätze unterbrochen: eine Kiesfläche von 6 × 6,5 m, auf der der Charger und der Land Cruiser nebeneinanderstehen, beide mit der Schnauze zur Straße. Geht der Melder, sind es von der Haustür zum Land Cruiser keine zehn Meter, und rückwärts rangieren muss er auch nicht. Vom Kies führt ein kurzer Weg zur Haustür und ein zweiter durch die Gartentür am südöstlichen Giebel nach hinten.
+**Vorgarten.** Zwischen Haus und Straße liegen gut 5 m Wiese. Zum Mohnweg hin steht ein hüfthoher Zaun aus schrägen Holzlatten mit einem Gartentor, von dem ein Weg aus Kalksteinplatten zur Veranda und zur Haustür führt. Vor dem Anbau wächst eine Eberesche. An der anderen Seite des Hauses, im Osten, ist der Zaun für die beiden Stellplätze unterbrochen: eine Kiesfläche von 6 × 6,5 m, auf der der Charger und der Land Cruiser nebeneinanderstehen, beide mit der Schnauze zur Straße. Geht der Melder, sind es von der Haustür zum Land Cruiser keine zehn Meter, und rückwärts rangieren muss er auch nicht. Vom Kies führt ein kurzer Weg zur Haustür und ein zweiter durch die Gartentür am südöstlichen Giebel nach hinten.
 
-**Nebengebäude.** Hinten im Garten steht ein Schuppen aus Holz, 5,4 × 4,7 m, gut 14 m hinter dem Haus. Dort lagern das Brennholz für den Ofen und den Grill, die Winterreifen und das Gartengerät. Vom Haus führt ein gerader Plattenweg dorthin.
+**Nebengebäude.** Hinten im Garten steht ein Schuppen aus Holz, 5,4 × 4,7 m, gut 14 m hinter dem Haus. Der größere, vordere Teil ist gedämmt und Simons Proberaum mit Schlagzeug und Simulator. Dahinter ist ein schmaler Lagerraum für Winterreifen und Gartengerät abgeteilt, mit eigener Tür nach hinten. Das Brennholz für den Ofen und den Grill liegt gestapelt unter dem Dachüberstand. Vom Haus führt ein gerader Plattenweg dorthin.
 
 **Rückwärtiger Bereich.** An der Gartenseite des Hauses liegt die Terrasse, 6 × 3,5 m. Westlich davon, ein paar Schritte in den Garten hinein, ist der gepflasterte Grillplatz mit dem gemauerten Grill und der Feuerschale, 4,5 × 4,5 m. Auf der Südseite des Gartens liegt das Beet mit Rhabarber und Johannisbeeren, 6 × 5 m. Hinter dem Schuppen stehen eine Birke und ein alter Apfelbaum, alles Übrige ist Rasen.
 
-**Besonderheiten.** Durch die Lage gibt es keinen Nachbarn direkt am Zaun. Das kommt dem Schlagzeug im Anbau entgegen, auch wenn um acht Uhr abends trotzdem Schluss ist.
+**Besonderheiten.** Durch die Lage gibt es keinen Nachbarn direkt am Zaun. Das kommt dem Schlagzeug im Schuppen entgegen, auch wenn um acht Uhr abends trotzdem Schluss ist.
 
 Lageplan: `Plaene/Mohnweg_18/Mohnweg_18_Lageplan.svg`.
+
+---
+
+## 2 · Architektur
+
+*(Entwurf)*
+
+**Baukörper.** Ein kleines Holzhaus mit anderthalb Geschossen, 8,3 × 6,3 m groß, mit der Längsseite zum Mohnweg. Es steht auf einem 70 cm hohen Sockel aus trocken gesetztem Kalkbruchstein. Die Traufe liegt bei rund 5 m, der First bei 7,5 m. Am nordwestlichen Giebel schließt der niedrigere Anbau an, dessen First in dieselbe Richtung läuft.
+
+**Fassade.** Liegende Profilbretter, weiß gestrichen. Die Eckbretter, das Brett über dem Sockel und die Traufen sind dunkelgrün abgesetzt. Unter der Traufe läuft auf beiden Längsseiten eine Borte aus rund ausgesägten Brettchen, an den Giebeln eine aus Zacken, und oben in den Giebeln sitzt je eine Rosette. Das meiste davon ist noch Arbeit der Zimmerleute von Arvid Bjarnason. Wo ein Stück fehlte, hat Simon es nachgesägt, und wer genau hinsieht, findet zwischen den Zacken eine in der Form eines Plektrums.
+
+**Eingang.** Vor der Haustür auf der Straßenseite steht eine kleine Veranda, 3,4 × 1,6 m, mit eigenem Giebeldach auf vier gedrechselten Pfosten. Drei Stufen führen hinauf. Auf der Seite zu den Autos steht eine Bank, auf der Simon nach der Kehrrunde die Stiefel auszieht. Die Haustür ist dunkelgrün mit einem Glasfeld in Augenhöhe.
+
+**Fenster und Türen.** Weiße Sprossenfenster mit je sechs Scheiben, über jedem eine geschnitzte Verdachung in Dunkelgrün. Zur Straße liegen im Erdgeschoss zwei, zum Garten zwei und dazwischen eine zweiflügelige Terrassentür mit zwei Stufen davor. Der südöstliche Giebel hat unten und oben je zwei Fenster, der nordwestliche nur oben eines, über dem Dach des Anbaus.
+
+**Dach.** Ein Satteldach mit 38° Neigung und roten Tonpfannen. An beiden Giebeln kreuzen sich die Windbretter über dem First und enden in zwei Ziegenköpfen mit gebogenen Hörnern, die voneinander wegschauen. Der gemauerte Schornstein sitzt im nordwestlichen Teil des Dachs nahe am First. Simon kehrt ihn jedes Jahr als letzten im Bezirk.
+
+**Anbau.** Der frühere Ziegenstall, 5,5 × 4,6 m, ein Ständerbau aus Holz auf einem niedrigen Steinsockel, First bei rund 4,5 m, weiß und dunkelgrün wie das Haus. Zur Straße hat er noch das alte zweiflügelige Stalltor, quer geteilt, sodass die obere Hälfte für sich aufgeht. Simon baut ihn gerade zu einem Wintergarten um. Ständer, Balken, Sparren und Stalltor bleiben, ebenso die Bretterwand zur Straße und die Tonpfannen darüber. Zum Garten kommen Isolierglas zwischen die alten Ständer und Glas auf die Dachfläche, gefasst in dunkelgrüne Leisten. Ende Dezember 2026 sind zwei von fünf Feldern verglast, vom Haus aus gezählt; über dem dritten und vierten hängt eine blaue Plane, und vor der Wand warten die nächsten Rahmen. Gráinne Turcotte hat dem Umbau unter einer Bedingung zugestimmt: Es kommt kein Balken weg.
+
+**Schuppen.** Dunkelgrün gestrichen, mit weißer Tür und rotem Ziegeldach. Innen hat Simon ihn gedämmt und das Schlagzeug hineingestellt, bevor er im Anbau die erste Wand geöffnet hat.
+
+**Zustand.** Das Haus ist gepflegt. Den weißen Anstrich erneuert Simon Seite für Seite, jeden Sommer eine, damit nie das ganze Haus auf einmal dran ist. Am Anbau stehen Leiter und Holzböcke.
+
+**Baugeschichte.** Haus und Stall entstanden in den 1920er-Jahren. Die Ziegen standen hier, bis die Herde zu groß wurde und an Muirnes Trift umzog. Seit 2019 war der Stall Simons Musikzimmer. 2026 zog die Musik in den Schuppen, und der Umbau zum Wintergarten begann.

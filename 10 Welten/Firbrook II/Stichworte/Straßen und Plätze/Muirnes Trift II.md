@@ -36,6 +36,9 @@ der Weg hinaus zu den Ziegenweiden am Stadtrand
   - … und 1 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook II|Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook II#Holzhäuser und Höfe|Buch_der_Menschen_Firbrook › Holzhäuser und Höfe]]
+- [[Hausbuch_Mohnweg_18 II|Hausbuch_Mohnweg_18]]
+  - [[Hausbuch_Mohnweg_18 II#Steckbrief|Hausbuch_Mohnweg_18 › Steckbrief]]
+  - [[Hausbuch_Mohnweg_18 II#2 · Architektur|Hausbuch_Mohnweg_18 › 2 · Architektur]]
 - [[Oertliches_Netz_Kirchacker II|Oertliches_Netz_Kirchacker]]
   - [[Oertliches_Netz_Kirchacker II#Muirnes Trift|Oertliches_Netz_Kirchacker › Muirnes Trift]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft II|Themenband_Land_Alm_und_Forstwirtschaft]]

@@ -8,7 +8,7 @@ Automatisch erzeugt von `Werkzeuge/Grafiken/beziehungsnetz.py` aus dem Privaten 
 ## Tragend
 
 - Simon ↔ Josefine: beste Freunde seit der Realschule, seit dem Nachruf auf das Klassenmeerschweinchen und dem gemeinsamen Nachsitzen
-- Simon ↔ Levi: Freunde aus dem Lager 9 seit dem Herbst 2024; machen im Anbau zusammen Musik und wollen eine Band gründen
+- Simon ↔ Levi: Freunde aus dem Lager 9 seit dem Herbst 2024; machen in Simons Schuppen zusammen Musik und wollen eine Band gründen
 
 ## Vorhanden
 
