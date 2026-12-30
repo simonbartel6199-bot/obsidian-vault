@@ -5,7 +5,7 @@ dokumentart: kanon
 
 **Die größte Fläche und die geringste Einwohnerzahl im Kreis** — eine Streusiedlung ohne Ortslage.
 
-Plan: [[10 Welten/Lundharde/Plaene/Orte/Holtum_Ortsplan.svg|Holtum Ortsplan]]
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Holtum.svg|Gesamtkarte, Ausschnitt Holtum]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Holtum_Ortsplan.svg|Holtum Ortsplan]]
 
 ---
 
@@ -37,6 +37,18 @@ Plan: [[10 Welten/Lundharde/Plaene/Orte/Holtum_Ortsplan.svg|Holtum Ortsplan]]
 ### Die Erschließung
 
 **Sandwege**, keine befestigten Straßen im Ort. Wer nach Holtum will, muss dorthin wollen.
+
+Sieben Wege tragen Namen und Hausnummern:
+
+- **Sandweg** — durch den ganzen Ort von Nord nach Süd; an seinem Südende steht das Gerätehaus
+- **Norderweg** — vom Sandweg nach Nordwesten zur Landstraße
+- **Mittelweg** — vom Sandweg nach Westen
+- **Koppelweg** — vom Sandweg am Reitstall vorbei zum Süderweg
+- **Köhlerweg** — im Bogen nördlich des Süderwegs
+- **Süderweg** — vom Südende des Sandwegs nach Westen
+- **Westerweg** — vom Ende des Süderwegs zum westlichen Ausläufer
+
+Gezählt wird am Sandweg ab der Einmündung des Mittelwegs, erst nach Norden, dann nach Süden weiter. Köhlerweg und Westerweg zählen vom Süderweg aus, alle übrigen vom Sandweg.
 
 ---
 

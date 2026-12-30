@@ -686,3 +686,48 @@ Die Hafengasse zählt vom Kai aus, die Kirchgasse von der Kirche, der Deichweg v
 | Haltestelle | Lage | Linien | Umstieg |
 |---|---|---|---|
 | Fähranleger | Hafengasse, auf dem Fähranleger am Eingangsgebäude | Personenfähre Norderhavn–Bakendorp | – |
+
+## Holtum
+
+Der Sandweg beginnt an der Einmündung des Mittelwegs und zählt erst nach Norden, dann nach Süden weiter. Köhlerweg und Westerweg zählen vom Süderweg aus, die übrigen Wege vom Sandweg.
+
+### Straßen in Holtum
+
+| Straße | Art | Länge | Nummern | Häuser |
+|---|---|---|---|---|
+| Sandweg | Hauptweg, einspurig asphaltiert, mit Ausweichen | 6322 m | 1–101 | 82 |
+| Norderweg | Sandweg | 799 m | 1–10 | 10 |
+| Mittelweg | Sandweg | 2474 m | 1–47 | 44 |
+| Koppelweg | Sandweg | 1377 m | 1–15 | 11 |
+| Köhlerweg | Sandweg | 1179 m | 2–20 | 10 |
+| Süderweg | Sandweg | 2047 m | 1–19 | 15 |
+| Westerweg | Sandweg, 1978 befestigt | 3438 m | 1–9 | 6 |
+
+### Öffentliche Gebäude, Läden, Betriebe in Holtum
+
+| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |
+|---|---|---|---|
+| Haus Ahsbahs, ELW 1 | – | Sandweg 18 | 13252 / 42273 |
+| Sägewerk und Holzhandel Ahsbahs | – | Sandweg 20 | 13283 / 42168 |
+| Gerätehaus Holtum | K-09 | Sandweg 101 | 13258 / 44936 |
+| Hof Emcke, LHF 16/16 | – | Sandweg 79 | 13481 / 43767 |
+| Hof Rohwer | – | Westerweg 9 | 9744 / 42014 |
+| Hof Michelsen | – | Mittelweg 9 | 12843 / 43335 |
+| Hof Lohmann | – | Sandweg 91 | 13366 / 44510 |
+| Hof Fedders, KdoW | – | Sandweg 29 | 13203 / 40821 |
+| Hof Petersen-Asmussen | – | Sandweg 52 | 13335 / 40327 |
+| Reitstall Rohde | – | Koppelweg 2 | 12781 / 44325 |
+| Kfz-Werkstatt Brodthagen | – | Sandweg 95 | 13319 / 44733 |
+| Haus Warnke | – | Sandweg 74 | 13452 / 39366 |
+| Schreinerei Ohl | – | Norderweg 7 | 12877 / 39933 |
+| Haus Quedens | – | Mittelweg 38 | 12029 / 42943 |
+| Haus Lienau | – | Mittelweg 43 | 11686 / 43022 |
+| Bauunternehmen Wiechmann | – | Sandweg 11 | 13287 / 42585 |
+
+### Haltestellen in Holtum
+
+| Haltestelle | Lage | Linien | Umstieg |
+|---|---|---|---|
+| Holtum Nord | Sandweg, an der Einmündung des Norderwegs | Regiobus Reetum–Holtum, Regiobus Nesborg–Holtum | – |
+| Holtum Mitte | Sandweg, an der Einmündung des Mittelwegs | Regiobus Reetum–Holtum, Regiobus Nesborg–Holtum | – |
+| Holtum Süd | Sandweg, Wendeplatz am Süderweg | Regiobus Reetum–Holtum, Regiobus Nesborg–Holtum | – |
