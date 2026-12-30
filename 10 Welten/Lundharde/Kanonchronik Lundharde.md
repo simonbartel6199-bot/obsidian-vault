@@ -6,6 +6,56 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `2e0fa708` Merge pull request #19 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (19)
+
+- Dr. Christiane Momsen: Ort (Art) Viertel → Organisation; Ämter Ärztin; eine Apotheke — Filiale der Ratsapotheke in Reetum → Ärztin; Ärztin — hat die einzige Praxis der Insel
+- Ede Sievertsen: Ort (Art) Viertel → Organisation
+- Eva-Kathrin Brandt-Sörensen: Ämter Kellnerin im Fährcafé → Kellnerin im Fährcafé; Kellnerin — lacht viel
+- Gabriele Bruhns: Ort (Art) Organisation → Viertel; Ämter 240 Mitglieder → Vorsitzende — sammelt mit dem Verein für die Station
+- Gonne Lorentzen: Ort (Art) Viertel → Organisation
+- Gonne Nissen: Ort Reetum → Bakendorp
+- Hartmut Cordts: Ort (Art) Organisation → Viertel
+- Jes Wollesen: Ort Bakendorp → Muschelweg 32; Ort (Art) Viertel → Wohnung; Wohnort – → Muschelweg 32
+- Joachim Schacht: Ort (Art) Organisation → Viertel; Ämter Naturfreunde Bakenoog → Vorsitzender — betreut mit ihnen Salzwiesen
+- Karl-Peter Lorenzen-Carstensen: Ort (Art) Organisation → Viertel
+- Marie-Ann Reimers-Clausen: Ort (Art) Organisation → Viertel
+- Michaela Klein: Ort – → Bakendorp; Ort (Art) – → Organisation; Ämter Bakendorp → Wasserretterin; Bakendorp
+- Neele Jepsen: Ort (Art) Viertel → Organisation; Ämter Pensionswirtin → Pensionswirtin — renoviert im Winter
+- Nicole Duwe: Ämter Pensionswirtin — sie organisiert den Grünkohlabend im Januar → Pensionswirtin — leitet den Feuerwehrverein; Pensionswirtin — sie organisiert den Grünkohlabend im Januar
+- Pay Bruun: Ort (Art) Viertel → Organisation
+- Peter Clausen: Ort Reetum → Bakendorp; Ämter Helfer → Gonne Nissen (52); Helfer
+- Robert Wolf: Ort – → Bakendorp; Ort (Art) – → Organisation; Ämter Bakendorp → Wasserretter; Bakendorp
+- Sievert Zöllner: Ort Reetum → Bakendorp; Ämter Truppführer → Truppführer; Fischer — gehören alle drei zum THW
+- Tilda Mortensen: Ort (Art) Viertel → Organisation
+
+**Orte und Bauwerke** (23)
+
+- **neu:** Bernsteinweg (straße) – liegt in Bakendorp
+- **neu:** Bernsteinweg 11 (adresse)
+- **neu:** Deichweg (straße) – liegt in Bakendorp
+- **neu:** Deichweg 1 (adresse)
+- **neu:** Deichweg 2 (adresse)
+- **neu:** Deichweg 39 (adresse)
+- **neu:** Deichweg 4 (adresse)
+- **neu:** Deichweg 43 (adresse)
+- **neu:** Hafengasse (straße) – liegt in Bakendorp
+- **neu:** Hafengasse 5 (adresse)
+- **neu:** Kirchgasse (straße) – liegt in Bakendorp
+- **neu:** Kirchgasse 26 (adresse)
+- **neu:** Kirchgasse 28 (adresse)
+- **neu:** Krabbenweg (straße) – liegt in Bakendorp
+- **neu:** Krabbenweg 32 (adresse)
+- **neu:** Muschelweg (straße) – liegt in Bakendorp
+- **neu:** Muschelweg 24 (adresse)
+- **neu:** Muschelweg 32 (adresse)
+- **neu:** Möwenweg (straße) – liegt in Bakendorp
+- **neu:** Salzwiesenweg (straße) – liegt in Bakendorp
+- **neu:** Strandweg (straße) – liegt in Bakendorp
+- **neu:** Wattweg (straße) – liegt in Bakendorp
+- **neu:** Wattweg 26 (adresse)
+
 ## 2026-12-30 · `202bcd7f` Merge pull request #18 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (22)

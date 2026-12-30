@@ -15,14 +15,12 @@ dokumentart: kanon
 
 ## Steckbrief
 
-*(Entwurf)*
-
 | Feld | |
 |---|---|
 | **Lage** | Speicherufer 6, Neustadt, am Südufer des Mühlkanals, gut 20 m vom westlichen Wassertor |
-| **Wohnfläche** | rund 60 m² *(offen, genau mit dem Grundriss)* |
+| **Wohnfläche** | rund 60 m² |
 | **Geschoss der Wohnung** | Dachgeschoss, über Erdgeschoss und Obergeschoss |
-| **Zimmerzahl** | *(offen, folgt mit dem Grundriss)* |
+| **Zimmerzahl** | ein offener Raum, dazu Ankleide und Bad |
 | **Baujahr des Hauses** | um 1610 |
 | **Stil der Innenarchitektur** | alter Speicherboden mit sichtbaren Dachbalken, weißen Wänden und breiten Dielen |
 | **Bewohner** | Seraphina Hudson |
@@ -32,15 +30,11 @@ dokumentart: kanon
 
 ## 1 · Das Gebäude
 
-*(Entwurf)*
-
 Speicherufer 6 ist ein schmales altes Speicherhaus, um 1610 gebaut, 6,5 m breit und 13,5 m tief, mit dem Giebel zum Kanal. Sein Sockel aus hellem Kalkstein steht im Wasser. Darauf sitzen ein steinernes Erdgeschoss und ein Obergeschoss aus Eichenfachwerk, das ein Stück vorkragt und eine hölzerne Galerie über dem Kanal trägt. Die Balken sind **dunkelbraun**, die Felder dazwischen **taubenblau** gekalkt. An grauen Tagen hat das Haus ungefähr die Farbe des Wassers, an hellen die des Himmels. Darüber liegt ein steiles Dach aus roten Biberschwanzziegeln. Oben im Giebel sitzt die alte **Ladeluke**, und über ihr ragt der **Kranbalken** hinaus, an dem früher die Säcke hinaufgezogen wurden. Neben der Haustür ist die Hochwassermarke von 1927 eingeschlagen, darunter stehen Gilberts Kreidestriche. Es sind viele, und keiner reicht an die Marke heran.
 
 ---
 
 ## 2 · Lage im Haus
-
-*(Entwurf)*
 
 **Geschoss und Himmelsrichtung.** Die Wohnung nimmt das ganze Dachgeschoss ein, von einem Giebel zum anderen. Die Ladeluke schaut nach Norden über den Kanal, auf die Boote, das Pflaster am anderen Ufer und links auf die Stadtmauer. Der hintere Giebel schaut nach Süden auf Höfe und Dächer und bekommt die Sonne. Morgens um sieben ist es vorn noch blau und hinten schon hell. Nach einem Nachtdienst ist das genau verkehrt herum.
 
@@ -56,7 +50,32 @@ Speicherufer 6 ist ein schmales altes Speicherhaus, um 1610 gebaut, 6,5 m breit 
 
 ## 3 · Grundriss und Raumaufteilung
 
-*(offen)*
+*(Entwurf)*
+
+| Raum | Fläche | Himmelsrichtung |
+|---|---|---|
+| Wohnraum | 42,5 m² | Norden (Ladeluke und zwei kleine Fenster), Westen und Osten (Dachfenster) |
+| Schlafplatz | 10,7 m² | Westen (Dachfenster) |
+| Ankleide | 5,1 m² | – |
+| Bad | 10,6 m² | Süden |
+| **Dachgeschoss** | **68,9 m²** | |
+
+**Nebenflächen**
+
+| Fläche | Grundfläche | Himmelsrichtung |
+|---|---|---|
+| Abseite | 2,9 m² | – |
+| **Nebenflächen** | **2,9 m²** | |
+
+**Wohnfläche rund 60 m².** An den Längsseiten beginnt das Dach auf Kniewänden von einem Meter Höhe, und die Streifen unter 2 m Höhe zählen nur zur Hälfte. In der Mitte ist der Raum bis unter den First offen, gut 4,5 m hoch, und die Balken liegen frei.
+
+**Erschließung.** Die Treppe kommt an der Ostseite herauf und endet unmittelbar vor der Wohnungstür. Dahinter steht man schon im **Wohnraum**. Einen Flur gibt es nicht. Am anderen Ende liegt die Ladeluke, und wer hereinkommt, sieht als Erstes Himmel. Vorn am Wasser ist der Platz zum Sitzen, in der Mitte wird gekocht und gegessen, die Küchenzeile läuft an der westlichen Dachschräge entlang. Neben der Wohnungstür führt eine niedrige Tür in die **Abseite** hinter der Treppe.
+
+Nach Süden wird es mit jedem Schritt privater. Ein Bücherregal trennt den **Schlafplatz** ab, eine Tür hat er nicht. Danach kommt die **Ankleide**, ebenfalls offen, und erst am **Bad** gibt es wieder eine Tür. Es liegt am hinteren Giebel und hat ein Fenster zum Hof. Vom Bett zur Dusche sind es damit fünf Schritte, und an der Kleidung kommt man unterwegs vorbei. Für jemanden, der um sechs Uhr aufstehen muss, ist das kaum zu verbessern.
+
+**Durchgangsräume sind Schlafplatz und Ankleide.** Einen anderen Weg ins Bad gibt es nicht. Jeder Gast geht also an ihrem Bett und an ihrer Kleiderstange vorbei. Seraphina beschreibt den Weg auf Nachfrage so: „Am Bett vorbei. Nicht anhalten.“
+
+**Pläne:** unmöbliert in `Plaene/Speicherufer_6/Speicherufer_6_Grundrisse.svg` und möbliert in `Plaene/Speicherufer_6/Speicherufer_6_Grundrisse_moebliert.svg`, erzeugt von `Speicherufer_6_Grundrisse.py`.
 
 ---
 
