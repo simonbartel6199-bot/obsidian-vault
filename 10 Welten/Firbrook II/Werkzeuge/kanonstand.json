@@ -1367,6 +1367,11 @@
 "f": {},
 "name": "Turoldgasse 9"
 },
+"F2-A-00244": {
+"art": "adresse",
+"f": {},
+"name": "Ghislainestraße 23"
+},
 "F2-B-00001": {
 "art": "bauwerk",
 "f": {
@@ -3109,6 +3114,19 @@
 "stellplatz": "beim Team Ford Racing"
 },
 "name": "Ford #48 (Ford GT41)"
+},
+"F2-FZ-00064": {
+"art": "fahrzeug",
+"f": {
+"antrieb": "Elektromotor an der Hinterachse, 210 kW (286 PS), Spitze 160 km/h.",
+"art": "SUV-Coupé, elektrisch",
+"ausfuehrung": "Costa Azul Metallic, ein leuchtendes Blau, mit schwarzem Dach",
+"baujahr": "elektrisches SUV-Coupé, geleast",
+"fahrzeugtyp": "Volkswagen ID.5 Pro",
+"privat": "ID.5",
+"stellplatz": "Stellplatz Gartenfeld, auf einem Anwohnerplatz im Bahnhofsviertel"
+},
+"name": "ID.5 (Volkswagen ID.5 Pro)"
 },
 "F2-G-00004": {
 "art": "dorf",
@@ -17290,7 +17308,10 @@
 "Gartenfeld"
 ],
 "ort_art": "Organisation",
-"rolle": "Älteste, Vorsitz des Gemeinderats"
+"rolle": "Älteste, Vorsitz des Gemeinderats",
+"verwandt": [
+"Élianne Beauchamp"
+]
 },
 "name": "Françoise Beauchamp"
 },
@@ -23943,6 +23964,9 @@
 "art": "person",
 "f": {
 "alter": "24",
+"eltern": [
+"Véronique Thibodeau"
+],
 "geschwister": [
 "Élodie Thibodeau"
 ],
@@ -23977,6 +24001,7 @@
 "f": {
 "alter": "54",
 "kinder": [
+"Maxime Thibodeau",
 "Élodie Thibodeau"
 ],
 "ort": [
@@ -25545,6 +25570,114 @@
 ]
 },
 "name": "Fiora Lozano"
+},
+"F2-P-01656": {
+"art": "person",
+"f": {
+"alter": "25",
+"arbeit": [
+"Goldschmiede Beaton"
+],
+"eltern": [
+"Thierry Beauchamp",
+"Sioned Beauchamp"
+],
+"geburtstag": "2001-05-08",
+"geschwister": [
+"Annabelle Beauchamp",
+"Mathys Beauchamp",
+"Meurig Beauchamp"
+],
+"nie": "Rüben",
+"ort": [
+"Ghislainestraße 23"
+],
+"ort_art": "Wohnung",
+"rolle": "Goldschmiedin; Herluinstraße und Bahnhofsviertel",
+"verwandt": [
+"Françoise Beauchamp"
+],
+"wohnort": [
+"Ghislainestraße 23"
+]
+},
+"name": "Élianne Beauchamp"
+},
+"F2-P-01657": {
+"art": "person",
+"f": {
+"alter": "19",
+"geschwister": [
+"Élianne Beauchamp"
+],
+"ort": [
+"Gartenfeld"
+],
+"ort_art": "Viertel",
+"rolle": "Bäckerlehrling bei Fontaine; Herluinstraße und Bahnhofsviertel"
+},
+"name": "Mathys Beauchamp"
+},
+"F2-P-01658": {
+"art": "person",
+"f": {
+"alter": "58",
+"kinder": [
+"Élianne Beauchamp"
+],
+"ort": [
+"Gartenfeld"
+],
+"ort_art": "Viertel",
+"rolle": "Gärtnerhof Beauchamp; Im Wohngebiet am Rand"
+},
+"name": "Thierry Beauchamp"
+},
+"F2-P-01659": {
+"art": "person",
+"f": {
+"alter": "55",
+"geburtsname": "Gillespie",
+"kinder": [
+"Élianne Beauchamp"
+],
+"ort": [
+"Gartenfeld"
+],
+"ort_art": "Viertel",
+"rolle": "Buchhalterin; Im Wohngebiet am Rand"
+},
+"name": "Sioned Beauchamp"
+},
+"F2-P-01660": {
+"art": "person",
+"f": {
+"alter": "30",
+"geschwister": [
+"Élianne Beauchamp"
+],
+"ort": [
+"Gartenfeld"
+],
+"ort_art": "Viertel",
+"rolle": "Gärtner auf dem Gärtnerhof Beauchamp; Im Wohngebiet am Rand"
+},
+"name": "Meurig Beauchamp"
+},
+"F2-P-01661": {
+"art": "person",
+"f": {
+"alter": "28",
+"geschwister": [
+"Élianne Beauchamp"
+],
+"ort": [
+"Gartenfeld"
+],
+"ort_art": "Viertel",
+"rolle": "Zimmerin bei Moreau; Gewerbe an der Bahn und Güterbahnhof"
+},
+"name": "Annabelle Beauchamp"
 },
 "F2-S-00001": {
 "art": "straße",
@@ -29722,6 +29855,46 @@
 "regel": "Samstag, 21. August 2027, 14 bis 16 Uhr"
 },
 "name": "Firestone GT Series, 3. Lauf"
+},
+"F2-T-00429": {
+"art": "termin",
+"f": {
+"ort": "Die Laterne, Eckturm des Grand Hôtel de la Gare (ST-63)",
+"regel": "Donnerstag, 21 Uhr, alle zwei Wochen ab dem 07.01.2027"
+},
+"name": "Élianne Beauchamp singt Swing, Jazz und Blues"
+},
+"F2-T-00430": {
+"art": "termin",
+"f": {
+"ort": "Zunftgasse 22",
+"regel": "Dienstag bis Samstag, 10 bis 12 Uhr, außer vom 24. bis 26.12."
+},
+"name": "Arbeit am Vormittag"
+},
+"F2-T-00431": {
+"art": "termin",
+"f": {
+"ort": "Zunftgasse 22",
+"regel": "Dienstag bis Samstag, 13 bis 18 Uhr, außer vom 24. bis 26.12."
+},
+"name": "Arbeit am Nachmittag"
+},
+"F2-T-00432": {
+"art": "termin",
+"f": {
+"ort": "Die Laterne, Eckturm des Grand Hôtel de la Gare (ST-63)",
+"regel": "Donnerstag, 21 Uhr, alle zwei Wochen ab dem 07.01.2027"
+},
+"name": "Auftritt"
+},
+"F2-T-00433": {
+"art": "termin",
+"f": {
+"ort": "Zunftgasse 22",
+"regel": "Samstags im Advent, 10 bis 20 Uhr"
+},
+"name": "Arbeit im Advent"
 },
 "F2-TM-00001": {
 "art": "team",

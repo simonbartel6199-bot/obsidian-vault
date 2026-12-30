@@ -6,6 +6,33 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `67135252` Firbrook II: Vollprofil Élianne Beauchamp im Vault, mit Familie, Kleiderschrank, Auto, Terminen, Stimme und Netzen
+
+**Personen** (9)
+
+- **neu:** Annabelle Beauchamp (person) – Alter 28; Ämter Zimmerin bei Moreau; Gewerbe an der Bahn und Güterbahnhof; Ort Gartenfeld
+- Françoise Beauchamp: verwandt – → Élianne Beauchamp
+- **neu:** Mathys Beauchamp (person) – Alter 19; Ämter Bäckerlehrling bei Fontaine; Herluinstraße und Bahnhofsviertel; Ort Gartenfeld
+- Maxime Thibodeau: Eltern – → Véronique Thibodeau
+- **neu:** Meurig Beauchamp (person) – Alter 30; Ämter Gärtner auf dem Gärtnerhof Beauchamp; Im Wohngebiet am Rand; Ort Gartenfeld
+- **neu:** Sioned Beauchamp (person) – Alter 55; Ämter Buchhalterin; Im Wohngebiet am Rand; Ort Gartenfeld
+- **neu:** Thierry Beauchamp (person) – Alter 58; Ämter Gärtnerhof Beauchamp; Im Wohngebiet am Rand; Ort Gartenfeld
+- Véronique Thibodeau: Kinder Élodie Thibodeau → Maxime Thibodeau, Élodie Thibodeau
+- **neu:** Élianne Beauchamp (person) – Alter 25; Ämter Goldschmiedin; Herluinstraße und Bahnhofsviertel; Ort Ghislainestraße 23
+
+**Orte und Bauwerke** (1)
+
+- **neu:** Ghislainestraße 23 (adresse)
+
+**Fahrzeuge, Teams und Feste** (6)
+
+- **neu:** Arbeit am Nachmittag (termin) – Ort Zunftgasse 22; Regel Dienstag bis Samstag, 13 bis 18 Uhr, außer vom 24. bis 26.12.
+- **neu:** Arbeit am Vormittag (termin) – Ort Zunftgasse 22; Regel Dienstag bis Samstag, 10 bis 12 Uhr, außer vom 24. bis 26.12.
+- **neu:** Arbeit im Advent (termin) – Ort Zunftgasse 22; Regel Samstags im Advent, 10 bis 20 Uhr
+- **neu:** Auftritt (termin) – Ort Die Laterne, Eckturm des Grand Hôtel de la Gare (ST-63); Regel Donnerstag, 21 Uhr, alle zwei Wochen ab dem 07.01.2027
+- **neu:** ID.5 (Volkswagen ID.5 Pro) (fahrzeug) – Typ Volkswagen ID.5 Pro
+- **neu:** Élianne Beauchamp singt Swing, Jazz und Blues (termin) – Ort Die Laterne, Eckturm des Grand Hôtel de la Gare (ST-63); Regel Donnerstag, 21 Uhr, alle zwei Wochen ab dem 07.01.2027
+
 ## 2026-12-29 · `8960d111` Firbrook II: Vollprofil Fiora Lozano im Vault, alle zugehörigen Bände nachgezogen
 
 **Personen** (1)
