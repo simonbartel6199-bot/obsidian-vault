@@ -99,7 +99,7 @@ Frédéric merkt, wer Hilfe braucht. Von ihm hat Simon das frühe Aufstehen, das
 
 ### IV · Beruf und Alltag
 
-Er ist [[Themenband_Infrastruktur II#8 · Telefon, Internet und Post|Briefträger]] und bringt die Post mit dem Rad durch die Fischerwiek, von Gartentor zu Gartentor. Früh um sechs sortiert er schon, und mittags wäre er längst fertig, wenn er nicht an jedem zweiten Gartentor stehen bliebe. Manchmal trägt er auch die Einkäufe mit hinein.
+Er ist [[Themenband_Infrastruktur II#8 · Telefon, Internet und Post|Briefträger]] und bringt die Post mit dem Rad durch die Fischerwiek, von Gartentor zu Gartentor. Um sechs steht er beim Sortieren, und seine Runde könnte mittags vorbei sein, nur bleibt er an jedem zweiten Tor stehen. Manchmal trägt er auch die Einkäufe mit hinein.
 
 ### V · Herkunft und Familie
 

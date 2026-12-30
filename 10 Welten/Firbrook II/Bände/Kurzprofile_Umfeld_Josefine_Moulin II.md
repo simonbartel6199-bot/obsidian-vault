@@ -179,7 +179,7 @@ Im Februar 2019 lernte sie das Tätowieren noch, 2023 machte sie sich mit einer 
 
 ### VI · Rolle im Gefüge
 
-Alle Tattoos von **Josefine** sind von Frédérique. In der Woche nach ihrem achtzehnten Geburtstag, im Februar 2019, streckte Josefine ihr den Arm hin, obwohl Frédérique selbst noch lernte. Inzwischen sind es sechs. Beim Stechen reden sie über alles, weil keine von beiden dabei die andere ansehen muss. Im Winter will Frédérique sie jedes Jahr auf Ski stellen, und Josefine wartet jedes Jahr mit der Thermoskanne unten.
+Alle Tattoos von **Josefine** sind von Frédérique. In der Woche nach ihrem achtzehnten Geburtstag, im Februar 2019, streckte Josefine ihr den Arm hin, obwohl Frédérique selbst noch lernte. Inzwischen sind es sechs. Beim Stechen reden sie über alles, weil keine von beiden dabei die andere ansehen muss. Nur auf Ski bekommt sie Josefine nicht: Sie versucht es jeden Winter aufs Neue, und Josefine steht dann mit der Thermoskanne unten.
 
 **Rhiannon MacPherson** trägt ihren Blumen-Sleeve mit dem Vogel. **Stella Julien** kennt sie von den Skitouren; Stella hat sie zweimal von einem Hang zurückgerufen, der nicht hielt, und Frédérique hat beide Male gehört. Man begegnet ihr im Schaufenster an der Thibodeaustraße beim Zeichnen, an der Talstation in Klosterbrunn vor der ersten Bahn, in der orangen Jacke auf den Hängen und spät am Abend in ihrer Wohnung über dem Studio.
 
@@ -343,7 +343,7 @@ Theodore ist in Gartenfeld aufgewachsen, als ältester von drei Geschwistern; er
 
 ### VI · Rolle im Gefüge
 
-Mit **Josefine** steht er im Lager 9 hinter der Theke. Er trägt Schwarz und ist die Fröhlichkeit selbst, sie trägt Blümchen und macht die Witze, bei denen er sich verschluckt.
+Mit **Josefine** steht er im Lager 9 hinter der Theke. Er kommt in Schwarz und strahlt, sie kommt in Blümchen, und an ihren Witzen verschluckt er sich regelmäßig.
 
 Man begegnet ihm in der ersten Reihe und auf dem Kai vor dem Lager 9, mit seiner Kita-Gruppe am Feldrand und in Gartenfeld auf dem Fahrrad. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Gartenfeld II|Örtliche Netz Gartenfeld]].
 

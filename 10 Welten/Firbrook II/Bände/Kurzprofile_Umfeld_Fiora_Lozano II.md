@@ -62,7 +62,7 @@ Sie ist mit Spencer Lozano verheiratet, der bei der Hochzeit ihren Nachnamen ann
 
 ### VI · Rolle im Gefüge
 
-Von ihr hat Fiora das Lenkrad. Gianna war mit Platz achtzehn glücklich, Fiora ärgert sich über Platz zwei, und beide halten die andere für ein bisschen verrückt. Fährt Fiora, bringt Spencer keinen geraden Satz heraus, und Gianna übernimmt.
+Von ihr hat Fiora das Lenkrad. Über einen achtzehnten Platz konnte Gianna sich freuen, ihre Tochter ärgert schon der zweite, und jede findet die andere deshalb ein wenig verrückt. Fährt Fiora, bringt Spencer keinen geraden Satz heraus, und Gianna übernimmt.
 
 ### VII · Eigenheiten
 
