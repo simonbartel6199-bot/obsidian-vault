@@ -64,14 +64,14 @@ class Probe{
 
 // ---- Kameras. st merkt sich den Zustand einer Kamera; z ist der Wagen im Bild
 const KAM={
- 'Tribüne'(C,z,st,dt,W){const p=lage(W,8/schritt(W),-52).pos;C.position.set(p.x,26,p.z);zoom(C,z,st,dt,17,4,46)},
+ 'Tribüne'(C,z,st,dt,W){const p=lage(W,8/schritt(W),-52).pos;C.position.set(p.x,22,p.z);zoom(C,z,st,dt,17,4,46)},
  'Helikopter'(C,z,st,dt){const h=z.vor.clone();h.y=0;h.normalize();st.h=(st.h||h.clone()).lerp(h,Math.min(1,dt*.8));const p=z.pos.clone().addScaledVector(st.h,-62).addScaledVector(z.li,26);p.y+=46;weich(st,'p',p,dt*2.5);C.position.copy(st.p);C.fov=34;blickauf(C,z.pos,st,dt*6)},
  'Verfolger'(C,z,st,dt){C.position.copy(z.pos).addScaledVector(z.vor,-9.5).addScaledVector(z.auf,3.3);C.fov=52;C.up.copy(z.auf).lerp(new THREE.Vector3(0,1,0),.5).normalize();C.lookAt(z.pos.clone().addScaledVector(z.vor,9).addScaledVector(z.auf,.6))},
  'Bordkamera'(C,z){C.position.copy(z.pos).addScaledVector(z.auf,1.52).addScaledVector(z.vor,-.05);C.fov=66;C.up.copy(z.auf);C.lookAt(z.pos.clone().addScaledVector(z.vor,16).addScaledVector(z.auf,.75))},
- 'Mauer'(C,z,st,dt,W){const p=lage(W,70/schritt(W),0),d=wert(W.d,70/schritt(W));C.position.copy(p.pos).addScaledVector(p.li,-(d+10.6));C.position.y+=2.2;zoom(C,z,st,dt,6,6,58)},
+ 'Mauer'(C,z,st,dt,W){const p=lage(W,70/schritt(W),0),d=wert(W.d,70/schritt(W));C.position.copy(p.pos).addScaledVector(p.li,-(d+9.1));C.position.y+=2.2;zoom(C,z,st,dt,6,6,58)},
  // Kameratürme rund ums Oval: der Turm vor dem Wagen übernimmt, lässt ihn vorbeifahren und gibt weiter
  'Strecke'(C,z,st,dt,W){const n=W.x.length;if(z.wegname!=='Oval')return KAM.Helikopter(C,z,st,dt);if(st.t==null)st.t=z.k+170/schritt(W);if((z.k-st.t)*schritt(W)>190||z.k<st.t-n/2)st.t=z.k+210/schritt(W),st.b=null;
-  const i=Math.round((st.t%n+n)%n),d=wert(W.d,i),p=lage(W,i,0);C.position.copy(p.pos).addScaledVector(p.li,-(d+19));C.position.y=Math.max(9,p.pos.y+8);zoom(C,z,st,dt,10,6,50)},
+  const i=Math.round((st.t%n+n)%n),d=wert(W.d,i),p=lage(W,i,0);C.position.copy(p.pos).addScaledVector(p.li,-(d+19));C.position.y=p.pos.y+15;zoom(C,z,st,dt,10,6,50)},
  'Videowand'(C){C.position.set(9,15,292);C.up.set(0,1,0);C.fov=C.aspect<1?40:33;C.lookAt(2,11,60)}
 };
 function weich(st,n,p,f){st[n]=st[n]&&st[n].distanceTo(p)<120?st[n].lerp(p,Math.min(1,f)):p.clone()}
@@ -89,21 +89,26 @@ class Regie{
 
 // ---- Videowand: links Rangliste, rechts Fernsehbild; dazu der Anzeigeturm
 class Wand{
- constructor(S,modell){const B=59.8,H=23.4,L=16;this.B=B;
+ constructor(S,modell,umfeld){const B=59.8,H=23.4,L=16;this.B=B;
   modell.traverse(o=>{if(o.name.startsWith('Videowand Bild')||o.parent&&o.parent.name.startsWith('Videowand Bild'))o.visible=false});
   this.rt=new THREE.WebGLRenderTarget(832,448,{generateMipmaps:false});this.rt.texture.encoding=THREE.sRGBEncoding;this.C=new THREE.PerspectiveCamera(40,(B-L)/H,.5,3000);
   this.c=document.createElement('canvas');this.c.width=384;this.c.height=562;this.t=new THREE.CanvasTexture(this.c);this.t.encoding=THREE.sRGBEncoding;this.t.anisotropy=8;
   this.k=document.createElement('canvas');this.k.width=1024;this.k.height=64;this.kt=new THREE.CanvasTexture(this.k);this.kt.encoding=THREE.sRGBEncoding;
   const f=(b,h,x,y,m,z=48.06)=>{const q=new THREE.Mesh(new THREE.PlaneGeometry(b,h),new THREE.MeshBasicMaterial({map:m}));q.position.set(x,y,z);S.add(q);return q};
   this.bild=f(B-L,H,L/2,21.2,this.rt.texture);f(L,H,-(B-L)/2,21.2,this.t);this.zeile=f(B-L,(B-L)/16,L/2,21.2-H/2+(B-L)/32,this.kt,48.12);
+  // Rückseite der großen Wand zeigt dasselbe Bild nach Norden, dazu die weiteren Wände aus umfeld.py
+  this.bilder=[this.bild,this.zeile];const rueck=new THREE.Group();rueck.position.z=93.6;rueck.rotation.y=Math.PI;S.add(rueck);
+  for(const [b,h,x,y,m,z] of [[B-L,H,L/2,21.2,this.rt.texture,48.06],[L,H,-(B-L)/2,21.2,this.t,48.06],[B-L,(B-L)/16,L/2,21.2-H/2+(B-L)/32,this.kt,48.12]]){const q=new THREE.Mesh(new THREE.PlaneGeometry(b,h),new THREE.MeshBasicMaterial({map:m}));q.position.set(x,y,z);rueck.add(q);if(m!==this.t)this.bilder.push(q)}
+  for(const [x,y,z,b,h,g] of umfeld.waende){const q=new THREE.Mesh(new THREE.PlaneGeometry(b,h),new THREE.MeshBasicMaterial({map:this.rt.texture}));q.position.set(x,z,-y);q.rotation.y=Math.PI-g*Math.PI/180;S.add(q);this.bilder.push(q)}
+  this.kugeln=this.bilder.map(q=>{q.updateWorldMatrix(true,false);const p=q.getWorldPosition(new THREE.Vector3()),n=new THREE.Vector3(0,0,1).transformDirection(q.matrixWorld);return {s:new THREE.Sphere(p,q.geometry.parameters.width/2),n,w:q.geometry.parameters.width}});
   this.n=document.createElement('canvas');this.n.width=96;this.n.height=840;this.nt=new THREE.CanvasTexture(this.n);this.nt.encoding=THREE.sRGBEncoding;
   for(let i=0;i<4;i++){const q=new THREE.Mesh(new THREE.PlaneGeometry(3.2,27),new THREE.MeshBasicMaterial({map:this.nt})),a=i*Math.PI/2;q.position.set(172+Math.sin(a)*1.74,18,186+Math.cos(a)*1.74);q.rotation.y=a;S.add(q)}
-  this.regie=new Regie(['Verfolger','Strecke','Helikopter','Strecke','Verfolger','Tribüne']);this.takt=0;this.uhr=0;this.kasten=new THREE.Box3(new THREE.Vector3(-30,9,47),new THREE.Vector3(30,33,49));this.fr=new THREE.Frustum()}
+  this.regie=new Regie(['Verfolger','Strecke','Helikopter','Strecke','Verfolger','Tribüne']);this.takt=0;this.uhr=0;this.fr=new THREE.Frustum()}
  lauf(R,S,C,dt,autos,ren,W){
   this.regie.lauf(this.C,dt,autos,ren,W);this.uhr-=dt;if(this.uhr<=0){this.uhr=.3;this.tafel(autos,ren)}
   this.fr.setFromProjectionMatrix(MX.multiplyMatrices(C.projectionMatrix,C.matrixWorldInverse));
-  if(C.position.z<49||!this.fr.intersectsBox(this.kasten)||C.position.distanceTo(this.bild.position)>1500)return;if(this.takt++%2)return;
-  this.bild.visible=this.zeile.visible=false;R.setRenderTarget(this.rt);R.render(S,this.C);R.setRenderTarget(null);this.bild.visible=this.zeile.visible=true}
+  const d=new THREE.Vector3();if(!this.kugeln.some(k=>d.copy(C.position).sub(k.s.center).dot(k.n)>0&&d.length()<k.w*25&&this.fr.intersectsSphere(k.s)))return;if(this.takt++%2)return;
+  for(const q of this.bilder)q.visible=false;R.setRenderTarget(this.rt);R.render(S,this.C);R.setRenderTarget(null);for(const q of this.bilder)q.visible=true}
  tafel(autos,ren){const g=this.c.getContext('2d'),dz=(x,n)=>x.toLocaleString('de-DE',{minimumFractionDigits:n,maximumFractionDigits:n});g.fillStyle='#0c1016';g.fillRect(0,0,384,562);g.textBaseline='middle';
   const S='Barlow,Arial,sans-serif',T=(t,x,y,f,h,al='left',c=g)=>{c.font=`700 ${h}px ${S}`;c.fillStyle=f;c.textAlign=al;c.fillText(t,x,y)};
   g.fillStyle=ren?(ren.ende!=null?'#e8ecef':ren.t>5?'#1f9d4d':'#e2b714'):'#c8372d';g.fillRect(0,0,384,66);

@@ -28,12 +28,14 @@ tags: [idee]
 
 „Nein. Wir merken uns das und gehen erstmal zurück zum baulichen. Wir brauchen noch Tribünen, Lichtmasten, weitere Videowände, und leben im infield. Bevor du was baust, recherchiere mal und mach mir Vorschläge dafür“ (Simon, 30.12.2026; „das“ meint Boxenstopps, Gelbphasen und Ton im Rennen)
 
+„Ne. Das sollte erstmal passen. Den Infieldkurs würde ich nicht beleuchten, nur das Leben dadrin, durch entsprechend niedrige Masten bzw. Beleuchtung.“ (Simon, 30.12.2026, zu Claudes Vorschlägen für Tribünen, Licht, Videowände und Leben im Infield)
+
 ## Stand
-Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
+Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Tribünen, Licht, weitere Videowände und das Leben im Infield sind nach dem Vorschlag gebaut, dem Simon zugestimmt hat; der Infield-Kurs bleibt nachts dunkel. Was dort über den Vorschlag hinausgeht, ist mit *(Entwurf)* markiert. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
 ![[Lageplan.svg]]
 
-[3D-Modell ansehen, Rennen schauen und mitfahren](https://claude.ai/artifact/RiBJmK4e5vhZr7fxyDjXii) (privat, nur mit Simons Konto)
+[3D-Modell ansehen, Rennen schauen und mitfahren, bei Tag und Nacht](https://claude.ai/artifact/RiBJmK4e5vhZr7fxyDjXii) (privat, nur mit Simons Konto)
 
 ## Oval
 Die Form ist ein D-Oval: Die Zielgerade ist ein flacher Bogen, die Gegengerade ist gerade. Gefahren wird gegen den Uhrzeigersinn.
@@ -125,6 +127,47 @@ Der Kurs verlässt die Zielgerade 262 m nach Start/Ziel, kurz hinter der Boxenau
 
 **Busstopp-Schikane (Kurve 12 bis 15).** Sie liegt vor T3, nach rund 185 m Geradeausfahrt ab Kurve 11. Der Kurs schwenkt nach links vom Oval, läuft ein kurzes Stück parallel dazu und kommt vor der Steilkurve zurück. Der Versatz beträgt 32 m, zwischen Schikane und Apron bleiben 12 m Grün *(Entwurf)*. Auf dem Oval fährt man daran vorbei.
 
+## Tribünen
+Zusammen rund **61.000 Sitzplätze**, gerechnet mit 50 cm je Sitz und 12 % für Treppen und Gänge.
+
+| Bau | Lage | Maße | Plätze |
+|---|---|---|---|
+| Haupttribüne | außen an der Zielgeraden, 14 m hinter der Mauer | 620 m lang, 48 Reihen, 40 m tief, letzte Reihe auf 24 m | rund 52.400 |
+| Logen | über der Haupttribüne | zwei Etagen, Dach auf 34 m | nicht mitgezählt |
+| Rennleitung und Sprecher | Kanzel auf dem Logendach, genau über Start/Ziel | 28 m breit, bis 39 m hoch | |
+| Tribüne Gegengerade | außen, mittig | 200 m lang, 25 Reihen, ohne Dach | rund 8.800 |
+| Terrasse | außen an Kurve 3 | 130 m, zwei Ebenen auf 7,5 und 10,8 m, Rampe an der Rückseite | 48 Wohnmobile |
+
+- **Fangzaun:** rund ums ganze Oval, 6,5 m über der Mauer, oben zur Strecke geneigt, Pfosten alle 6 m.
+- **Vorplätze** mit Imbiss- und Fanständen hinter beiden Tribünen *(Entwurf)*.
+
+## Licht
+| Bereich | Beleuchtung |
+|---|---|
+| Oval | 54 Masten außen, 30 m hoch, etwa alle 34 m; hinter der Tribüne an der Gegengeraden 36 m hoch |
+| Zielgerade | Lampen auf dem Dach der Haupttribüne statt Masten |
+| Infield-Kurs | **keine**; nachts fahren die Wagen dort mit Scheinwerfern *(Entwurf)* |
+| Camping, Fanbereich, Fußweg, Straße, Terrasse | warme Leuchten, 3,5 bis 6 m hoch |
+| Boxengelände | Leuchten, 7 m hoch |
+
+## Videowände
+| Wand | Lage | Bild |
+|---|---|---|
+| Große Wand | auf der Achse von Start/Ziel | 61 × 24,4 m, jetzt auch auf der Rückseite, für Camping und Gegengerade |
+| West und Ost | im Boxengelände, zu den Enden der Haupttribüne gedreht | je 24,4 × 12,2 m, Unterkante auf 6 m |
+| Fanbereich | über der Bühne | 12,5 m Diagonale (10,9 × 6,1 m) |
+
+Alle Wände zeigen dasselbe laufende Bild.
+
+## Leben im Infield
+- **Camping:** 250 Stellplätze zu je 6,1 × 13,7 m im Nordwesten, zwischen Gegengerade, Kurve 3 und Kurve 4, dazu zwei Duschhäuser und ein Kiosk.
+- **Fanbereich:** neben dem Camping, Platz von 145 × 86 m. Offene Halle mit Dach (65 × 50 m, 3.250 m²), Bar in der Mitte, Tische, Bühne und eine Reihe Imbisswagen.
+- **Zufahrt:** Tunnel unter Kurve 4 mit zwei Fahrspuren und Gehweg, 12 m breit, 5,1 m lichte Höhe, 38 m lang, mit Rampen von je 68 m. Er kommt westlich am Hof heraus. Von dort führt eine Straße zum Camping und zum Fanbereich.
+- **Fußweg:** vom Boxengelände zum Fanbereich über zwei Brücken, weil der Weg den Infield-Kurs zweimal kreuzt. Darunter bleiben 5,2 m frei.
+- **Belebung:** Menschen, Fahnen, Vorzelte, Grills, Dachterrassen auf Wohnmobilen und kleine Elektrowagen.
+
+Zum Infield-Kurs bleiben überall mindestens 14 m frei, zum Apron 10 m.
+
 ## Wagen
 Drei Wagen fahren in der 3D-Ansicht, geformt nach Simons Fotos. Die Lackierungen sind vereinfacht, statt der Sponsoren stehen Platzhalter darauf *(Entwurf)*.
 
@@ -171,6 +214,11 @@ Kein Kanon, nur zur Orientierung.
 - **Videowand in Charlotte:** 200 × 80 Fuß (61 × 24,4 m), daher die Größe hier; dort steht sie an der Gegengeraden. [Yahoo Sports](https://sports.yahoo.com/blogs/nascar-from-the-marbles/charlotte-motor-speedway-install-worlds-largest-hd-tv--nascar.html)
 - **Ablauf an der Boxenmauer:** [Motorsport.com](https://www.motorsport.com/nascar-cup/news/how-do-nascar-pit-stops-work/10810575/)
 - **Charlotte Motor Speedway:** Vergleich für ein Oval mit 1,5 Meilen und Infield-Kurs. Dort 24° in den Kurven, der „Roval“ hat 2,28 Meilen und 17 Kurven. [Track Facts](https://charlottemotorspeedway.com/fans/track-facts)
+- **Chicagoland Speedway:** Haupttribüne 756 m lang, 250 Wohnmobilplätze im Infield, daher die Zahl hier. [Track Facts](https://www.chicagolandspeedway.com/?p=104)
+- **Licht:** Daytona hat Masten von 70 bis 110 Fuß (21 bis 34 m). [Motorsport.com](https://au.motorsport.com/nascar-cup/news/lighting-daytona-is-a-massive-undertaking/1711097/)
+- **Zusätzliche Videowände:** in Daytona 80 × 40 Fuß (24,4 × 12,2 m), daher die Größe hier. [Sports Video Group](https://www.sportsvideo.org/2016/02/16/daytona-rising-is-template-for-nascar-tracks-future/)
+- **Kansas Speedway:** [Terrasse für Wohnmobile](https://www.kansasspeedway.com/?p=285) und [Infield-Camping](https://www.kansasspeedway.com/?p=219) mit Plätzen von 20 × 45 Fuß und Duschen.
+- **Talladega:** [offene Halle mit 35.000 Quadratfuß und 41-Fuß-Schirm](https://www.talladegasuperspeedway.com/?p=418) im Infield, [Tunnel](https://www.constructionequipmentguide.com/transformation-brings-talladega-fans-closer-to-action/43525) mit 16 Fuß 8 Zoll (5,1 m) lichter Höhe.
 - **FIA, Anhang O:** mindestens 12 m Breite für neue Rundkurse. [Fassung 2025](https://www.fia.com/sites/default/files/appendix_o_2025_published_15.01.2025.pdf)
 
 ## Modell und Skript
@@ -181,6 +229,8 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 | `rennstrecke.py` | die Strecke als Skript; alle Maße stehen oben im Block `MASSE` |
 | `Rennstrecke.glb` | das 3D-Modell, 1 Einheit = 1 m |
 | `Lageplan.svg`, `Boxenplan.svg` | die Pläne oben, 1 Einheit = 1 m |
+| `umfeld.py` | Tribünen, Fangzaun, Licht, weitere Videowände und Infield; eigener Block `MASSE`, wird von `rennstrecke.py` benutzt |
+| `umfeld.js` | Publikum, Menschen, Fahnen, Elektrowagen, Tag und Nacht |
 | `runde.py` | Ideallinie und Tempo der Mitfahrt, wird von `rennstrecke.py` benutzt |
 | `wagen.js` | die drei Wagen als 3D-Modelle |
 | `rennen.js` | Rennen, Kameras, Videowand und Anzeigeturm |
@@ -192,8 +242,6 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 ## Offene Fragen
 - Welche Welt, oder eine eigene?
 - Name der Strecke
-- Zufahrt zum Infield: Tunnel, und wo?
 - Farben: Rot, Weiß und Blau sind nur Platzhalter
-- Tribünen, Lichtmasten, weitere Videowände und Leben im Infield: von Simon gewünscht, Vorschläge liegen ihm vor
-- Rennleitung: noch nichts angelegt
+- Parkplätze und Eingänge außerhalb des Ovals: noch nichts angelegt
 - Für später gemerkt: Boxenstopps, Gelbphasen und Ton im Rennen

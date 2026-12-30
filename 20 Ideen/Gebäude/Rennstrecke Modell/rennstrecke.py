@@ -201,6 +201,7 @@ def infield():
 
 
 INF, KURVEN = infield()
+UMFELD = None                   # Tribünen, Licht, Infield-Leben; gebaut in umfeld.py
 S_ZURUECK = OVAL_LAENGE / 2 - INFIELD_ZURUECK_X
 OVAL_ANTEIL = (OVAL_LAENGE - S_ZURUECK) + INFIELD_AB
 _raster = [(s, *oval(s)) for s in linie(0, OVAL_LAENGE, 1.0)[:-1]]
@@ -375,7 +376,7 @@ def boxenanlage():
             ob = hoch + VIDEOWAND_BILD
             for i in range(6):
                 px = x0 + 3 + i * (l - 6) / 5
-                quader(name, BLECH, px - .6, px + .6, y0 + .6, y0 + 1.8, 0, hoch); quader(name, BLECH, px - .4, px + .4, y1 - .8, y1, 0, ob - 3)
+                quader(name, BLECH, px - .6, px + .6, y0 + .6, y0 + 1.8, 0, hoch); quader(name, BLECH, px - .4, px + .4, y1 - 1.4, y1 - .6, 0, hoch)
             quader(name, DUNKEL, x0, x1, y0 + .3, y0 + 2.4, hoch, ob)
             quader(name + " Rahmen", WEISS, x0 - .8, x1 + .8, y0 + .1, y0 + 2.6, hoch - 1.2, hoch)
             quader(name + " Rahmen", ROT, x0 - .8, x1 + .8, y0 + .1, y0 + 2.6, ob, ob + 1.6)
@@ -425,8 +426,7 @@ def boxenanlage():
 def baue():
     S = linie(0, OVAL_LAENGE)
     aus = lambda s: -innen(s)
-    gx = gy = 3000
-    TEILE.append(("Gelaende", (.36, .50, .27), [(-gx, -gy, -.3), (gx, -gy, -.3), (gx, gy, -.3), (-gx, gy, -.3)], [(0, 1, 2), (0, 2, 3)]))
+    UMFELD.boden((.36, .50, .27))
     band("Oval", (.27, .28, .30), [quer(s, innen(s), 0) for s in S], [quer(s, aus(s), aussen_hoehe(s)) for s in S])
     band("Apron", (.40, .41, .43), [quer(s, innen(s) + APRON, 0) for s in S], [quer(s, innen(s), 0) for s in S])
     # Mauer: Innenseite, Krone, Rückseite, dann Böschung
@@ -441,6 +441,7 @@ def baue():
     P = linie(BOX_EIN, BOX_AUS)
     band("Boxengasse", (.55, .56, .58), [quer(s, box_d(s) + box_b(s) / 2, .03) for s in P], [quer(s, box_d(s) - box_b(s) / 2, .03) for s in P])
     boxenanlage()
+    UMFELD.baue()
     # Infield
     li, re = raender(INF, INFIELD_BREITE)
     h = lambda q, u: (q[0], q[1], hoehe(*q) + u)
@@ -477,7 +478,7 @@ def glb():
         if farbe not in farben:
             farben[farbe] = len(mats)
             lin = [round(c ** 2.2, 4) for c in farbe]
-            mats.append(dict(doubleSided=True, pbrMetallicRoughness=dict(baseColorFactor=lin + [1], metallicFactor=0, roughnessFactor=.95)))
+            mats.append(dict(doubleSided=True, pbrMetallicRoughness=dict(baseColorFactor=lin[:3] + [farbe[3] if len(farbe) > 3 else 1], metallicFactor=0, roughnessFactor=.95), **(dict(alphaMode="BLEND") if len(farbe) > 3 else {})))
         g = [(x, z, -y) for x, y, z in p]            # glTF: y zeigt nach oben
         o = len(bin_); bin_ += b"".join(struct.pack("<3f", *q) for q in g)
         views.append(dict(buffer=0, byteOffset=o, byteLength=len(bin_) - o, target=34962))
@@ -503,16 +504,17 @@ def svg():
     ring = lambda d: [quer(s, d(s)) for s in S]
     P = linie(BOX_EIN, BOX_AUS, 4)
     box = [quer(s, box_d(s) + box_b(s) / 2) for s in P] + [quer(s, box_d(s) - box_b(s) / 2) for s in reversed(P)]
-    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="-560 -360 1120 720" font-family="Helvetica,Arial,sans-serif">',
-         '<title>Lageplan Rennstrecke, 1 Einheit = 1 m</title><rect x="-560" y="-360" width="1120" height="720" fill="#e9f0e2"/>',
+    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="-600 -345 1200 760" font-family="Helvetica,Arial,sans-serif">',
+         '<title>Lageplan Rennstrecke, 1 Einheit = 1 m</title><rect x="-600" y="-345" width="1200" height="760" fill="#e9f0e2"/>',
          f'<polygon points="{f(ring(lambda s: -innen(s) - MAUER_DICKE))}" fill="#222"/>',
          f'<polygon points="{f(ring(lambda s: -innen(s)))}" fill="#55585e"/>',
          f'<polygon points="{f(ring(innen))}" fill="#9a9da3"/>',
          f'<polygon points="{f(ring(lambda s: innen(s) + APRON))}" fill="#cfe0bf"/>',
          f'<polygon points="{f(box)}" fill="#b9bcc2" stroke="#777" stroke-width=".6"/>',
-         *bauten_svg(f),
+         *bauten_svg(f), *UMFELD.svg(f),
          f'<polyline points="{f(INF)}" fill="none" stroke="#fff" stroke-width="{INFIELD_BREITE + 1.6}"/>',
          f'<polyline points="{f(INF)}" fill="none" stroke="#c8372d" stroke-width="{INFIELD_BREITE}"/>']
+    o += UMFELD.bruecken_svg()
     a, b = quer(0, innen(0) + APRON), quer(0, -innen(0) - 8)
     o.append(f'<line x1="{a[0]:.1f}" y1="{-a[1]:.1f}" x2="{b[0]:.1f}" y2="{-b[1]:.1f}" stroke="#fff" stroke-width="3"/>')
     def text(x, y, t, g=15, farbe="#1d2126", fett=""):
@@ -521,8 +523,9 @@ def svg():
     s1, s2 = A + UEBERGANG, A + UEBERGANG + C
     for n, s in ((1, s1 + C * .22), (2, s1 + C * .78), (3, -s1 - C * .78), (4, -s1 - C * .22)):
         x, y, _ = quer(s, -34); text(x, y - 6, f"T{n}", 20, fett=b)
-    text(0, quer(0, -30)[1] - 8, "Start/Ziel, Fahrtrichtung →", 15, fett=b)
-    text(0, YG + 22, "← Gegengerade", 15, fett=b)
+    text(0, quer(0, -30)[1] - 24, "Haupttribüne", 17, "#fff", b); text(0, quer(0, -30)[1] - 66, "Start/Ziel in der Mitte, Fahrtrichtung →", 15, fett=b)
+    text(190, YG + 34, "← Gegengerade", 15, fett=b); text(0, YG + 35, "Tribüne", 13, "#fff", b); text(-20, 184, "Fanbereich", 13, fett=b)
+    x, y, _ = UMFELD.p(UMFELD.s_t3, 60, 0); text(x - 25, y + 14, "Terrasse", 15, fett=b); x, y, _ = UMFELD.tunnel_achse[0]; text(x - 14, y - 22, "Tunnel", 15, fett=b)
     for k in KURVEN:
         (sx, sy), (mx, my) = k["scheitel"], k["mitte"]
         r = math.dist((sx, sy), (mx, my)); q = 21 / r
@@ -531,8 +534,8 @@ def svg():
         if k["nr"] == len(INFIELD): x, y = sx - 26, sy - 20
         if k["nr"] in (len(INFIELD) + 1, len(INFIELD) + 4): y = YG + 24
         text(x, y - 5, str(k["nr"]), 15, "#a3231a", b)
-    text(0, -332, "Rot: Infield-Kurs mit Kurvennummern. Unten im Infield: Boxenanlage. Norden ist oben.", 14)
-    o.append('<path d="M-540 330v8h100v-8" fill="none" stroke="#1d2126" stroke-width="2"/>'); text(-490, -326, "100 m", 14)
+    text(0, -368, "Rot: Infield-Kurs mit Kurvennummern, rote Balken: Videowände. Gelbe Punkte: Lichtmasten. Braun: Wohnmobile. Norden ist oben.", 14)
+    o.append('<path d="M-580 384v8h100v-8" fill="none" stroke="#1d2126" stroke-width="2"/>'); text(-530, -380, "100 m", 14)
     return "\n".join(o + ["</svg>\n"])
 
 
@@ -653,6 +656,7 @@ def messen():
         "Freiraum zwischen Bauten (m)": bau, "Freiraum Bauten zum Infield-Kurs (m)": kurs, "Freiraum Bauten zum Crew-Streifen (m)": crew,
         "Freiraum Rahmenserien/Turm zur Boxengasse (m)": lager,
         "Videowand, Mitte neben der Start-Ziel-Achse (m)": vx - sum(sf) / 2,
+        **UMFELD.messen(t, inf, um),
     }
 
 
@@ -671,6 +675,13 @@ def pruefen():
         ("Bauten oder Hof liegen zu dicht am Infield-Kurs", m["Freiraum Bauten zum Infield-Kurs (m)"] >= 10),
         ("Rahmenserien oder Turm stehen zu dicht an der Boxengasse", m["Freiraum Rahmenserien/Turm zur Boxengasse (m)"] >= 6),
         ("Videowand steht nicht mittig auf Start/Ziel", abs(m["Videowand, Mitte neben der Start-Ziel-Achse (m)"]) < .01),
+        ("Zu wenige Zuschauerplätze", 58000 <= m["Zuschauerplätze"] <= 64000),
+        ("Camping oder Fanbereich liegt zu dicht am Infield-Kurs", m["Freiraum Camping/Fanbereich zum Infield-Kurs (m)"] >= 10),
+        ("Camping liegt zu dicht am Apron", m["Freiraum Camping/Fanbereich zum Apron (m)"] >= 7),
+        ("Tribünen stehen zu dicht an der Mauer", m["Freiraum Mauer zu den Tribünen (m)"] >= 12),
+        ("Neue Videowände stehen zu dicht", m["Freiraum neue Videowände (m)"] >= 8),
+        ("Tunnel ist zu niedrig", m["Tunnel, lichte Höhe (m)"] >= 5),
+        ("Brücke ist zu niedrig", m["Brücken, lichte Höhe über dem Kurs (m)"] >= 5),
         ("Bauten stehen zu dicht am Crew-Streifen", m["Freiraum Bauten zum Crew-Streifen (m)"] >= 5),
         ("Schikane liegt zu dicht am Apron", m["Grünstreifen Schikane zum Apron (m)"] >= 10),
         ("Infield-Kurs liegt zu dicht an der Boxengasse", m["Freiraum Infield zur Boxengasse (m)"] >= 10)) if not ok]
@@ -679,6 +690,10 @@ def pruefen():
 
 
 def main():
+    global UMFELD
+    sys.dont_write_bytecode = True
+    import umfeld
+    UMFELD = umfeld.Umfeld(sys.modules[__name__])
     if "--pruefen" not in sys.argv:
         baue(); g = glb()
         (HIER / "Rennstrecke.glb").write_bytes(g)
@@ -686,13 +701,12 @@ def main():
         (HIER / "Boxenplan.svg").write_text(boxenplan(), encoding="utf-8")
         v = HIER / "ansicht_vorlage.html"
         if v.exists():
-            sys.dont_write_bytecode = True
             import runde
             f = runde.berechne(sys.modules[__name__]); runde.bericht(f)
             wagen = {n: dict(gaenge=w["gaenge"], auge=w["auge"]) for n, w in runde.WAGEN.items()}
-            daten = json.dumps(dict(wagen=wagen, wege={n: {k: x for k, x in a.items() if k[0] != "_"} for n, a in f.items()}), separators=(",", ":"))
+            daten = json.dumps(dict(wagen=wagen, wege={n: {k: x for k, x in a.items() if k[0] != "_"} for n, a in f.items()}, umfeld=UMFELD.daten()), separators=(",", ":"))
             (HIER / "Rennstrecke_3D.html").write_text(v.read_text(encoding="utf-8").replace("@@GLB@@", base64.b64encode(g).decode()).replace("@@FAHRT@@", daten)
-                .replace("@@WAGEN@@", (HIER / "wagen.js").read_text(encoding="utf-8")).replace("@@RENNEN@@", (HIER / "rennen.js").read_text(encoding="utf-8")), encoding="utf-8")
+                .replace("@@WAGEN@@", (HIER / "wagen.js").read_text(encoding="utf-8")).replace("@@RENNEN@@", (HIER / "rennen.js").read_text(encoding="utf-8")).replace("@@UMFELD@@", (HIER / "umfeld.js").read_text(encoding="utf-8")), encoding="utf-8")
     sys.exit(0 if pruefen() else 1)
 
 

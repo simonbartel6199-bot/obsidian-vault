@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Rennstrecke in 3D</title>
-<meta name="claude:search" content="3D-Modell einer Rennstrecke zum Drehen und Abfahren: ein Oval von 1,5 Meilen mit Infield-Kurs, Boxengasse, Garagen und Victory Lane. Man schaut ein NASCAR-Rennen mit Fernsehkameras und Rangliste, sieht drei Wagen beim Fahren zu oder fährt im NASCAR, IndyCar oder WEC-Hypercar mit. Die Videowand zeigt das Geschehen live.">
+<meta name="claude:search" content="3D-Modell einer Rennstrecke zum Drehen und Abfahren: ein Oval von 1,5 Meilen mit Infield-Kurs, Boxengasse, Tribünen, Flutlicht bei Nacht, Videowänden, Campingplatz, Fanbereich und Tunnel. Man schaut ein NASCAR-Rennen mit Fernsehkameras und Rangliste, sieht drei Wagen beim Fahren zu oder fährt im NASCAR, IndyCar oder WEC-Hypercar mit. Die Videowand zeigt das Geschehen live.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 *{box-sizing:border-box}html,body{height:100%}
@@ -8,7 +8,7 @@ body{margin:0;background:#a9cbe3;color:#14202b;color-scheme:light;font:16px/1.4 
 #v{position:fixed;inset:0;touch-action:none}
 header{position:fixed;left:16px;top:12px;right:16px;pointer-events:none}
 h1{font-size:32px;line-height:1.05;margin:0 0 4px;font-weight:700}
-p{margin:0;max-width:34em}
+p{margin:0;max-width:34em}.dunkel h1,body.dunkel[data-art=frei] #t{color:#f2f5f8}
 nav{position:fixed;left:0;right:0;bottom:0;padding:12px 16px 16px;display:flex;flex-wrap:wrap;gap:8px}
 button{font:600 16px/1 "Barlow",system-ui,sans-serif;min-height:44px;padding:0 14px;border:0;border-radius:6px;background:#fff;color:#14202b;cursor:pointer}
 button[aria-pressed=true]{background:#c8372d;color:#fff}
@@ -41,6 +41,7 @@ const glb="@@GLB@@";
 const F=@@FAHRT@@;
 @@WAGEN@@
 @@RENNEN@@
+@@UMFELD@@
 const el=document.getElementById('v'),txt=document.getElementById('t'),nav=document.getElementById('n');
 const HILFE='Ziehen dreht, zwei Finger zoomen und verschieben.';
 const R=new THREE.WebGLRenderer({antialias:true,logarithmicDepthBuffer:true});
@@ -48,16 +49,22 @@ R.outputEncoding=THREE.sRGBEncoding;R.setPixelRatio(Math.min(2,devicePixelRatio)
 const S=new THREE.Scene();S.background=new THREE.Color(0xa9cbe3);
 const C=new THREE.PerspectiveCamera(45,1,.1,6000),O=new THREE.OrbitControls(C,R.domElement);
 O.maxPolarAngle=1.54;O.maxDistance=2600;O.minDistance=15;
-S.add(new THREE.HemisphereLight(0xffffff,0x9a9a80,.75));
+const HL=new THREE.HemisphereLight(0xffffff,0x9a9a80,.75);S.add(HL);
 const L=new THREE.DirectionalLight(0xfff4e0,.75);L.position.set(-500,500,700);S.add(L);
 const $=i=>document.getElementById(i),dez=(x,n=1)=>x.toLocaleString('de-DE',{minimumFractionDigits:n,maximumFractionDigits:n});
 let fahrt=null,letzt=0,wahl=null,wagen='NASCAR';
 const BL={
  'Übersicht':()=>[[0,620,820],[0,0,20]],
  'Von oben':()=>[[0,1250,1],[0,0,0]],
- 'Start/Ziel':()=>[[-150,22,300],[60,0,225]],
+ 'Haupttribüne':()=>[[70,30,120],[-20,16,300]],
+ 'Tribünenplatz':()=>[[-60,19.5,298],[40,2,120]],
+ 'Fanbereich':()=>[[75,26,-85],[-20,3,-155]],
+ 'Camping':()=>[[-140,34,-70],[-250,0,-170]],
+ 'Terrasse':()=>[[-300,34,-130],[-385,8,-215]],
+ 'Tunnel':()=>[[-330,20,20],[-400,-3,83]],
+ 'Start/Ziel':()=>[[-150,14,262],[60,0,225]],
  'Videowand':()=>[[0,20,205],[0,18,60]],
- 'Boxen':()=>[[25,48,318],[-45,0,150]],
+ 'Boxen':()=>[[25,48,262],[-45,0,150]],
  'Garagen':()=>[[-30,20,215],[-125,2,130]],
  'Hospitality':()=>[[20,42,235],[95,0,105]],
  'Rahmenserien':()=>[[-215,48,205],[-275,0,105]],
@@ -76,7 +83,7 @@ const SITZ={NASCAR:[-.36,1.12,.05],IndyCar:[0,.89,.10],Hypercar:[-.2,.93,-.12]},
 const autos={NASCAR:Wagenbau.nascar({nr:'2',farben:['#d6f21d','#2a49c4','#d8431f'],fein:true}),IndyCar:Wagenbau.indycar(),Hypercar:Wagenbau.hypercar()};
 const probe=[new Probe('Hypercar','Infield',autos.Hypercar,null,F),new Probe('NASCAR','Oval',autos.NASCAR,-3.4,F),new Probe('IndyCar','Oval',autos.IndyCar,1.5,F)];
 probe[1].t=9;probe[2].t=4;for(const a of probe)S.add(a.m);
-let art='frei',rennen=null,wand=null,aussen=false,kamera='Regie',folgt=null,schau='Hypercar',hz=0,st={},regie=new Regie(['Tribüne','Strecke','Verfolger','Helikopter','Strecke','Mauer','Bordkamera','Strecke']);
+let art='frei',rennen=null,wand=null,umfeld=null,aussen=false,kamera='Regie',folgt=null,schau='Hypercar',hz=0,st={},regie=new Regie(['Tribüne','Strecke','Verfolger','Helikopter','Strecke','Mauer','Bordkamera','Strecke']);
 // art: frei = Blickpunkte, fahrt = Mitfahrt, rennen = Rennen schauen, schau = Wagen ansehen
 function zeige(){for(const b of nav.children)b.hidden=!b.dataset.m.split(' ').includes(art);nav.classList.toggle('w',art==='fahrt'||art==='schau');nav.scrollLeft=0;$('h').hidden=art!=='fahrt';$('r').hidden=art!=='rennen';
  const ren=art==='rennen';for(const a of probe)a.m.visible=!ren&&(art!=='fahrt'||a.name===wagen);if(rennen)for(const a of rennen.autos)a.m.visible=ren;
@@ -116,11 +123,11 @@ function bild(t){const dt=Math.min(.5,(t-letzt)/1000);letzt=t;const O1=F.wege.Ov
  for(const a of probe)if(!ren&&!(art==='fahrt'&&a.name===wagen))a.lauf(dt);if(art!=='fahrt')autos.IndyCar.scheibe.visible=true;
  if(ren){ren.lauf(dt);rangliste(dt);if(kamera==='Regie')regie.lauf(C,dt,ren.autos,ren,O1);else{KAM[kamera](C,folgt||(kamera==='Mauer'?st.z=ren.anMauer(st.z):ren.rang[0]),st,dt,O1);C.updateProjectionMatrix()}}
  else if(art==='fahrt')mitfahrt(dt);else if(art==='schau')schauBild(dt);else O.update();
- C.updateMatrixWorld();wand.lauf(R,S,C,dt,ren?ren.autos:art==='fahrt'?probe.filter(a=>a.name===wagen):probe,ren,O1);R.render(S,C)}
+ C.updateMatrixWorld();umfeld.lauf(dt,art==='fahrt'?probe.find(a=>a.name===wagen):art==='schau'?probe.find(a=>a.name===schau):probe[0]);wand.lauf(R,S,C,dt,ren?ren.autos:art==='fahrt'?probe.filter(a=>a.name===wagen):probe,ren,O1);R.render(S,C)}
 const roh=Uint8Array.from(atob(glb),c=>c.charCodeAt(0));
 new THREE.GLTFLoader().parse(roh.buffer,'',g=>{
  S.add(g.scene);
- wand=new Wand(S,g.scene);
+ wand=new Wand(S,g.scene,F.umfeld);umfeld=new Umfeld(S,g.scene,F,HL,L);
  const kn=(n,f,m,id)=>{const b=document.createElement('button');b.textContent=n;b.onclick=f;b.dataset.m=m;if(id)b.id=id;nav.append(b)};
  kn('Rennen schauen',()=>rennenStart(true),'frei');kn('Wagen ansehen',()=>schaue(schau),'frei');
  for(const n in F.wege)kn(n+' fahren',()=>fahre(n),'frei fahrt');
@@ -128,6 +135,7 @@ new THREE.GLTFLoader().parse(roh.buffer,'',g=>{
  for(const n in BL)kn(n,()=>blick(n),'frei');
  for(const n of ['Regie',...Object.keys(KAM)])kn(n,()=>stelleKamera(n),'rennen');
  kn('Neues Rennen',()=>rennenStart(true),'rennen');for(const n of ['Hypercar','NASCAR','IndyCar'])kn(n,()=>schaue(n),'schau');
+ kn('Nacht',()=>{umfeld.nacht(!umfeld.dunkel);$('na').textContent=umfeld.dunkel?'Tag':'Nacht'},'frei fahrt rennen schau','na');
  kn('Aussteigen',()=>blick('Übersicht'),'fahrt');kn('Zurück zur Strecke',()=>blick('Übersicht'),'rennen schau');
  groesse();addEventListener('resize',()=>{groesse();if(art==='frei'&&/bersicht|oben/.test(wahl))blick(wahl)});blick('Übersicht');R.setAnimationLoop(bild);
 },e=>{txt.textContent='Das Modell konnte nicht geladen werden.';console.error(e)});
