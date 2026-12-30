@@ -6,7 +6,7 @@ dokumentart: leitfaden
 ---
 # Kurzanleitung Werkzeuge beim Erzählen
 
-Für den Erzähl-Chat. Welche Befehle wann laufen. Die Regeln selbst stehen in den [[Regeln_Storytelling_Firbrook II|Regeln Storytelling]] und den [[Dialogregeln_Firbrook II|Dialogregeln]]; diese Seite ersetzt sie nicht. Alle Befehle im Ordner `10 Welten/Firbrook II/Werkzeuge`, alle lesen nur.
+Für den Erzähl-Chat. Welche Befehle wann laufen. Die Regeln selbst stehen in den [[Regeln_Storytelling_Firbrook II|Regeln Storytelling]] und den [[Dialogregeln_Firbrook II|Dialogregeln]]; diese Seite ersetzt sie nicht. Alle Befehle im Ordner `10 Welten/Firbrook II/Werkzeuge`, alle lesen nur, außer `beziehungsnetz.py`.
 
 ## Einmal je Sitzung
 
@@ -46,6 +46,7 @@ Für den Erzähl-Chat. Welche Befehle wann laufen. Die Regeln selbst stehen in d
 - [[Chronik_Firbrook II|Chronik]]: eine Zeile je Wissensstück, mit Datum, Uhrzeit, Strang, Kapitel; „Wer beteiligt war“ nur, wer es danach weiß (Kapitel 16).
 - [[Nachrichtenprotokoll_Firbrook II|Nachrichtenprotokoll]]: jede Nachricht aus dem Text.
 - Festlegungen zu Wetter und Sport in die Chroniken („Aus der Geschichte“).
+- Beziehungen: Was sich zwischen zwei Hauptfiguren verschoben hat, auch leise, vormerken: `python3 Grafiken/beziehungsnetz.py vormerken <A> <B> --am JJJJ-MM-TT --kapitel "<Titel>, Kapitel <n>" --grund "<was geschah>" [--stufe tragend|vorhanden|lose] [--stimmung "<Wort>"]`. Dann `python3 Grafiken/beziehungsnetz.py fragen`: Es sucht selbst in Chronik und Kapiteln und zeigt alle offenen Fragen. Jede als Fragekarte stellen, eine je Paar, und die Antwort eintragen mit `python3 Grafiken/beziehungsnetz.py antworten <A> <B> nein|stimmung|<Stufe>`. Danach die Texte des Paars im [[Privates_Netz_Firbrook II|Privaten Netz]] nachziehen.
 - Rückspeisungen sammeln, nur als Fragekarte fragen, nichts ohne OK eintragen.
 - Danach baut sich die Weltdatenbank beim nächsten Aufruf selbst neu.
 

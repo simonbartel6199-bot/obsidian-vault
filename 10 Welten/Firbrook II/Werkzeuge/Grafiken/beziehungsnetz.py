@@ -16,6 +16,14 @@ Kommt eine Hauptfigur dazu, ein Paar, ein Ort oder eine neue Stufe, ändert sich
         STUFE: tragend, vorhanden, lose, fremd (dieselbe Stufe nochmals, wenn sich nur Stimmung oder Richtung ändert)
         --richtung hin: von A nach B, her: von B nach A · --text ersetzt den Satz, der im Netz zum Paar steht
         Neue tragende Paare bekommen die Absätze des Leitfadens als *(offen)*. Aus tragend heraus nur von Hand (Text ginge verloren).
+
+Mitlesen (beziehungsfragen.py; Chronik und Kapitel): fragt, ob sich etwas verändert hat, und trägt die Antwort ein.
+  python3 beziehungsnetz.py fragen          angekreuzte Antworten eintragen, Chronik und Kapitel durchsuchen, offene Fragen zeigen
+                                            (Arbeitsdokumente/Beziehungsfragen; läuft nach jedem Push in pflege.py)
+  python3 beziehungsnetz.py antworten A B nein|stimmung|STUFE [--am …] [--stimmung "…"] [--richtung …] [--text "…"]
+                                            Simons Antwort aus dem Chat; Datum und Auslöser kommen aus der Frage
+  python3 beziehungsnetz.py vormerken A B --am JJJJ-MM-TT --grund "…" [--stufe STUFE] [--kapitel "Titel, Kapitel 3"] [--stimmung …] [--text …]
+                                            was beim Lesen auffällt und keines der Zeichen trifft, kommt als Frage dazu
 """
 import argparse, datetime, html, itertools, json, math, re, sys
 from pathlib import Path
@@ -28,6 +36,9 @@ MITTE = (200, 235)
 FREMD = " kennen sich noch nicht."
 
 
+class Fehler(Exception): pass
+
+
 def datei(ordner, stamm):
     """Die Notiz mit oder ohne Namenszusatz „ II“ (ii_namen.py nimmt ihn während der Läufe weg)."""
     for name in (f"{stamm} II.md", f"{stamm}.md"):
@@ -36,6 +47,7 @@ def datei(ordner, stamm):
 
 
 def netzdatei(): return datei("Erzählgrundlagen", "Privates_Netz_Firbrook")
+def chronikdatei(): return datei("Erzählgrundlagen", "Chronik_Firbrook")
 def verlaufdatei(): return datei("Arbeitsdokumente", "Beziehungsverlauf")
 
 
@@ -71,6 +83,8 @@ def abschnitt(alle, wort): return next((v for k, v in alle.items() if wort in k)
 
 
 class Netz:
+    klar = staticmethod(klar)
+
     def __init__(self):
         t = netzdatei().read_text(encoding="utf-8"); kap = teile(t, 2); self.warnung = []
         self.personen = []
@@ -281,18 +295,18 @@ def melden(n):
 
 
 # ---------------------------------------------------------------- Ändern
-def aendern(o):
+def aendern(o, zeichne=True):
     n = Netz(); p = n.paare.get(frozenset((o.a, o.b)))
-    if not p or p["text"] == "noch nicht eingetragen": sys.exit(f"{o.a} und {o.b}: kein Paar im Privaten Netz (Vornamen verwenden)")
-    if n.warnung: sys.exit("Erst klären:\n- " + "\n- ".join(n.warnung))
+    if not p or p["text"] == "noch nicht eingetragen": raise Fehler(f"{o.a} und {o.b}: kein Paar im Privaten Netz (Vornamen verwenden)")
+    if n.warnung: raise Fehler("Erst klären:\n- " + "\n- ".join(n.warnung))
     try: datetime.date.fromisoformat(o.am)
-    except ValueError: sys.exit("--am braucht ein Datum wie 2027-02-14")
-    if p["verlauf"] and o.am < p["verlauf"][-1]["am"]: sys.exit(f'Vor der letzten Veränderung vom {tagtext(p["verlauf"][-1]["am"])}: Verlauf von Hand ergänzen')
-    if p["stufe"] == "tragend" and o.stufe != "tragend": sys.exit("Aus tragend heraus nur von Hand: Der ausgeschriebene Text ginge verloren.")
-    if o.stufe == "fremd" and p["stufe"] != "fremd": sys.exit("Wer sich kennt, wird nicht wieder fremd.")
-    if any("|" in (t or "") or "\n" in (t or "") for t in (o.ausloeser, o.stimmung, o.text)): sys.exit("Kein | und kein Zeilenumbruch in den Texten.")
+    except ValueError: raise Fehler("Das Datum braucht die Form 2027-02-14")
+    if p["verlauf"] and o.am < p["verlauf"][-1]["am"]: raise Fehler(f'Vor der letzten Veränderung vom {tagtext(p["verlauf"][-1]["am"])}: Verlauf von Hand ergänzen')
+    if p["stufe"] == "tragend" and o.stufe != "tragend": raise Fehler("Aus tragend heraus nur von Hand: Der ausgeschriebene Text ginge verloren.")
+    if o.stufe == "fremd" and p["stufe"] != "fremd": raise Fehler("Wer sich kennt, wird nicht wieder fremd.")
+    if any("|" in (t or "") or "\n" in (t or "") for t in (o.ausloeser, o.stimmung, o.text)): raise Fehler("Kein | und kein Zeilenumbruch in den Texten.")
     pfeil = p["pfeil"] if not o.richtung else PFEIL[o.richtung] if o.a == p["a"] else UMKEHR[PFEIL[o.richtung]]
-    if p["stufe"] == "fremd" and o.stufe != "fremd" and not o.text: sys.exit("--text fehlt: Was verbindet die beiden jetzt?")
+    if p["stufe"] == "fremd" and o.stufe != "fremd" and not o.text: raise Fehler("--text fehlt: Was verbindet die beiden jetzt?")
     d = netzdatei(); z = d.read_text(encoding="utf-8").split("\n"); a, b = p["a"], p["b"]; paar = f"{a} {p['pfeil']} {b}"; neu = f"{b} → {a}" if pfeil == "←" else f"{a} {pfeil} {b}"
     start = next(i for i, l in enumerate(z) if l.startswith("## ") and "Die Paare" in l)
     ende = next((i for i in range(start + 1, len(z)) if z[i].startswith("## ")), len(z))
@@ -323,18 +337,40 @@ def aendern(o):
     zeile = f"| {o.am} | {a} ↔ {b} | {p['stufe']} {p['pfeil']} | {o.stufe} {pfeil} | {o.stimmung or '–'} | {o.ausloeser} |"
     vt.insert(max(i for i, l in enumerate(vt) if l.startswith("|")) + 1, zeile)
     d.write_text("\n".join(z), encoding="utf-8"); v.write_text("\n".join(vt) + "\n", encoding="utf-8")
-    print(f"{a} und {b}: {p['stufe']} {p['pfeil']} wird {o.stufe} {pfeil}"); zeichnen(o.ziel)
+    print(f"{a} und {b}: {p['stufe']} {p['pfeil']} wird {o.stufe} {pfeil}")
+    if zeichne: zeichnen(o.ziel)
 
 
 def main():
     q = argparse.ArgumentParser(description="Beziehungsnetz der Hauptfiguren"); q.add_argument("--ziel"); u = q.add_subparsers(dest="was")
-    u.add_parser("pruefen"); c = u.add_parser("aendern")
-    c.add_argument("a"); c.add_argument("b"); c.add_argument("stufe", choices=STUFEN); c.add_argument("--am", required=True)
-    c.add_argument("--ausloeser", required=True); c.add_argument("--stimmung"); c.add_argument("--richtung", choices=PFEIL); c.add_argument("--text")
+    u.add_parser("pruefen"); u.add_parser("fragen"); c = u.add_parser("aendern"); w = u.add_parser("antworten"); v = u.add_parser("vormerken")
+    for x in (c, w, v): x.add_argument("a"); x.add_argument("b")
+    c.add_argument("stufe", choices=STUFEN); w.add_argument("wahl", choices=["nein", "stimmung", *STUFEN[:3]])
+    c.add_argument("--am", required=True); w.add_argument("--am"); v.add_argument("--am", required=True)
+    c.add_argument("--ausloeser", required=True); v.add_argument("--grund", required=True); v.add_argument("--stufe", choices=STUFEN[:3]); v.add_argument("--kapitel")
+    for x in (c, w, v): x.add_argument("--stimmung"); x.add_argument("--richtung", choices=PFEIL); x.add_argument("--text")
     o = q.parse_args()
-    if o.was == "aendern": aendern(o)
-    elif o.was == "pruefen": n = Netz(); melden(n); sys.exit(bool(n.warnung))
-    else: zeichnen(o.ziel)
+    try:
+        if o.was == "aendern": aendern(o)
+        elif o.was == "pruefen": n = Netz(); melden(n); sys.exit(bool(n.warnung))
+        elif o.was in ("fragen", "antworten", "vormerken"): mitlesen(o)
+        else: zeichnen(o.ziel)
+    except Fehler as e: sys.exit(str(e))
+
+
+def mitlesen(o):
+    sys.path.insert(0, str(Path(__file__).parent)); sys.dont_write_bytecode = True
+    import beziehungsfragen as F
+    B = sys.modules[__name__]; notiz = datei("Arbeitsdokumente", "Beziehungsfragen"); getan = []
+    if o.was == "antworten": getan.append(F.antworten(B, notiz, o))
+    if o.was == "vormerken": F.vormerken(B, o)
+    mehr, offen, hinweis = F.fragen(B, notiz); getan += mehr
+    for t in getan: print("eingetragen: " + t)
+    for k, f in offen.items():
+        print(f'offen: {f["a"]} und {f["b"]} ({f["stufe"]})' + (f" – {hinweis[k]}" if k in hinweis else ""))
+        for b in f["belege"]: print("    " + b)
+    if getan: zeichnen(o.ziel)
+    elif not offen: print("Beziehungsfragen: keine offen")
 
 
 if __name__ == "__main__": main()
