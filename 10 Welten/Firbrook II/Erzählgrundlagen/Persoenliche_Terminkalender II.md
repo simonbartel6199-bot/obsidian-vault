@@ -123,7 +123,7 @@ Samstag Freies Training 8:30 Uhr, Qualifying 9:30 Uhr, Rennen 1 um 13 Uhr. Sonnt
 
 Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[Rennkalender II#Kapitel 3 · Sommer 2028|Kap. 3]].
 
-**Einmal im Jahr, ein paar Tage — Besuch bei Vater und Bruder am Meer** *(Entwurf)* · in der Hafenstadt, aus der sie kommt · *lose*, jedes Jahr neu gelegt · mit Graham und Joshua Hudson · [[Vollprofil_Seraphina_Hudson II#V · Herkunft und Familie|Vollprofil Seraphina, Kap. V]]
+**Einmal im Jahr, ein paar Tage — Besuch bei Vater und Bruder am Meer** *(Entwurf)* · in der Hafenstadt, aus der sie kommt · *lose*, jedes Jahr neu gelegt · [[Vollprofil_Seraphina_Hudson II#V · Herkunft und Familie|Vollprofil Seraphina, Kap. V]]
 
 ---
 
