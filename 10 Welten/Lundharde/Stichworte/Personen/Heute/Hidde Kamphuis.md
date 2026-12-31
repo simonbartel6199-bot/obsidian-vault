@@ -7,7 +7,7 @@ aliases: ["LU-P-00628"]
 alter: 56
 viertel: []
 organisation: []
-rolle: "Kirchenvorstand-Vorsitz: Hidde Kamphuis (56)"
+rolle: "Vorsitzender des Kirchenvorstands in Frederikskoog"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]
@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-56 Jahre
+56 Jahre · Vorsitzender des Kirchenvorstands in Frederikskoog
 
 ## Stichworte
-- Kirchenvorstand-Vorsitz: Hidde Kamphuis (56)
 
 ## Verbunden mit
-- [[Marleen Woltering]]
+- [[Frederikskoog]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#08 · Frederikskoog]]
+- [[Gemeindebuch_der_Lundharde#Frederikskoog]]

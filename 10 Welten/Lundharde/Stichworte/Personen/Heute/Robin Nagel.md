@@ -7,7 +7,10 @@ aliases: ["LU-P-00693"]
 alter: 49
 viertel: []
 organisation: []
-rolle: "Die Leute"
+rolle: "Bauer auf Aumarsch"
+ort: ["[[Aumarsch]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Aumarsch]]"]
 quelle: ["Hoefebuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -16,14 +19,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre
+49 Jahre · Bauer auf Aumarsch
 
 ## Stichworte
-- Die Leute
-- Judith Riedel (46) und Robin Nagel (49) führen den Hof gemeinsam; sie kamen 2004 aus Hessen und hatten vorher beide nichts mit Landwirtschaft zu tun — er war Lehrer, sie Bäckerin
+- war vorher Lehrer
 
 ## Verbunden mit
-- [[Judith Riedel]] · [[Leute. Judith Riedel]]
+- [[Aumarsch]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 4 · Aumarsch]]

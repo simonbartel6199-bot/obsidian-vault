@@ -11,17 +11,18 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 12 · Äußerster Nordosten, achtzehn Kilometer bis Nesborg
+Hof 12 · Mutterkühe. Der Hof liegt im äußersten Nordosten auf dem letzten trockenen Streifen, mit dem Rücken zur Marsch
 
 ## Stichworte
-- Der Hof: Vierseithof aus Backstein, Wohnhaus nach Süden zur Geest, Ställe nach Norden zur Marsch
-- Der Betrieb: Rund 90 Mutterkühe der Rasse Angus, dazu Nachzucht
-- Windpark Geestrücken: Auf dem Geestrücken stehen Windräder der Genossenschaft, an der der Hof beteiligt ist — die Pacht ist ein verlässlicher Nebenerlös, der nicht vom Wetter der Saison abhängt
-- Die Leute: Thies Brodersen (58) führt den Hof, übernommen vom Vater
-- Was den Hof ausmacht: Die Abgeschiedenheit ist kein Nachteil, sondern der Grund für die Betriebsform
+- Größe: rund 90 Angus mit Nachzucht, 60 ha Geest für Futter und Getreide
+- Verkauf: Viehhändler, ab Hof, Wochenmarkt Reetum
+- Adresse: Nordermarsch 1 (Wohnhaus), 2 (Altenteil)
+- Entfernung: 18,4 km nach Nesborg
+- Nachbarhöfe: Höhenkate 3,2 km, Seekante 3,5 km
+- Windgenossenschaft: Räder auf eigenem Land
 
 ## Verbunden mit
-- [[Fiete Carstensen]] · [[Gisa Brodersen]] · [[Mareike Brodersen]] · [[Reetum]] · [[Nesborg]] · [[Geest]] · [[Marsch]] · [[Seekante]]
+- [[Fiete Carstensen]] · [[Gisa Brodersen]] · [[Mareike Brodersen]] · [[Thies Brodersen]] · [[Reetum]] · [[Nesborg]] · [[Marsch]] · [[Geest]] · [[Höhenkate]] · [[Seekante]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 12 · Nordermarsch]]

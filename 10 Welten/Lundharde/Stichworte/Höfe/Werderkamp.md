@@ -11,15 +11,17 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 8 · Fünf Kilometer von Reetum, der stadtnächste Hof des Kreises
+Hof 8 · Baumschule und Urkorn mit Ochsengespann. Der Hof heißt nach dem Werder, der Geestinsel in der Marsch, auf der er steht
 
 ## Stichworte
-- Der Hof: Wohnhaus von 1874 mit angebautem Stallteil, ein Ochsenstall, ein offener Wagenschuppen mit den alten Maschinen und ein Schuppen für die Sämereien
-- Die Leute: Mirko Bödeker (46) ist gelernter Baumschulgärtner und hat den Hof 2011 übernommen, als er verwildert war
-- Was den Hof ausmacht: Beide Teile stützen sich gegenseitig — die Baumschule zahlt, die Äcker begründen
+- Größe: 3 ha Baumschule, vier Ackerschläge, zwei Arbeitsochsen
+- Verkauf: Kommunen, Friedhöfe und Gärten, Wochenmarkt Nesborg
+- Adresse: Werderkamp 1
+- Entfernung: 5,0 km nach Reetum, 11,8 km nach Langby
+- Nachbarhöfe: Tannenkoppel 11,3 km, Wiesenkamp 11,8 km
 
 ## Verbunden mit
-- [[Mirko Bödeker]] · [[Reetum]]
+- [[Christin Bödeker]] · [[Ela Bödeker]] · [[Marla Bödeker]] · [[Mirko Bödeker]] · [[Reetum]] · [[Nesborg]] · [[Langby]] · [[Marsch]] · [[Tannenkoppel]] · [[Wiesenkamp]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 8 · Werderkamp]]

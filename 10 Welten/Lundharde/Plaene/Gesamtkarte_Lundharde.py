@@ -120,6 +120,7 @@ def landschaft():
         if k: [dazu(a, k, attr) for a in p if g(a, "fill") == f and "stroke-opacity" not in a]
     [dazu(a, "Höhenlinien", f'fill="none" stroke="#b08a5e" stroke-width="{14 if g(a, "stroke-width") == "0.7" else 22}" stroke-opacity=".6"') for a in p if g(a, "fill") == "none" and g(a, "stroke") == "#b08a5e"]
     [dazu(a, "Ostsee, Lundsee und Flüsse", 'fill="#3d7fb0" fill-rule="evenodd" stroke="#17466c" stroke-width="6"') for a in p if g(a, "fill") == "#14509b" and g(a, "stroke") == "#0b3766"]
+    [(dazu(a, "Bach am Bekhof", 'fill="none" stroke="#3d7fb0" stroke-width="1.1" vector-effect="non-scaling-stroke"'), dazu(a, "Bach am Bekhof", 'fill="none" stroke="#3d7fb0" stroke-width="3"')) for a in p if g(a, "stroke") == "#2f6fae"]
     [dazu(a, "Sandstrand", 'fill="#ecd9a0" fill-rule="evenodd"') for a in p if g(a, "fill") == "#ffd400"]
     schloss = (423.7, 527.2)                                     # Schloßwerder ist auf der Landschaftskarte vergrößert; hier gilt das Blatt in echter Größe (Simon, 30.12.2026)
     for a in p:

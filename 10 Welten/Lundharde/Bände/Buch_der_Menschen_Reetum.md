@@ -99,7 +99,7 @@ Diese Leute stehen für die ganze Stadt. Was sie ausmacht, steht im [[Stadtbuch_
 |---|---|---|
 | **Gemüse** | Bargenhof, östliche Geest | Inken Thomsen (46) |
 | **Obst und Saft** | Sünnenhang, östliche Geest | Marvin Bergmann (27) |
-| **Räucherfisch** | Bekhof, an der Erlenbek | Kristin Thiessen (49) |
+| **Räucherfisch** | Bekhof, östlich der Erlenbek | Kristin Thiessen (49) |
 | **Käse** | Aumarsch — Ziegenkäse, Bio | Judith Riedel (46) |
 | **Fleisch und Wurst** | Nordermarsch — Angus | Gisa Brodersen (55) |
 | **Lamm** | Höhenkate — Heidschnucke | Almuth Detlefsen (58) |

@@ -7,7 +7,7 @@ aliases: ["LU-P-00626"]
 alter: 29
 viertel: []
 organisation: []
-rolle: "Keyboard — beide auch in der Jugendarbeit aktiv"
+rolle: "Keyboarderin der Freikirchenband"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · Keyboard — beide auch in der Jugendarbeit aktiv
+29 Jahre · Keyboarderin der Freikirchenband
 
 ## Stichworte
-- Die Band: Yannik Wendland (26), Gitarre und Gesang, und Svenja Achterberg (29), Keyboard — beide auch in der Jugendarbeit aktiv
+- ist ebenfalls in der Jugendarbeit aktiv
 
 ## Verbunden mit
-- [[Yannik Wendland]] · [[Sommerfest der Freikirche]]
+- [[Sommerfest der Freikirche]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#07 · Freikirche Nesborg]]
+- [[Gemeindebuch_der_Lundharde#7 · Die Freikirche Nesborg]]

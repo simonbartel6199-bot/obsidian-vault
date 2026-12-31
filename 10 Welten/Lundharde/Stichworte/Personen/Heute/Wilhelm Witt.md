@@ -7,7 +7,10 @@ aliases: ["LU-P-00680"]
 alter: 81
 viertel: []
 organisation: []
-rolle: "Der Großvater"
+rolle: "Altbauer auf Sietwisch"
+ort: ["[[Sietwisch]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Sietwisch]]"]
 quelle: ["Hoefebuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -16,10 +19,10 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-81 Jahre · Der Großvater
+81 Jahre · Altbauer auf Sietwisch
 
 ## Stichworte
-- Der Großvater Wilhelm Witt (81) lebt im Altenteil und geht jeden Morgen durch den Stall, ohne noch etwas zu tun
+- Großvater, lebt im Altenteil und geht jeden Morgen durch den Stall, ohne noch etwas zu tun
 
 ## Verbunden mit
 - [[Sietwisch]]

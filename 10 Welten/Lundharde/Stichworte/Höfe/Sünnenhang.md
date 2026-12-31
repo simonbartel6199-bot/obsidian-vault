@@ -11,16 +11,17 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 7 · Am Fuß eines großen Hügels, an einer Wegekreuzung, mit fünf Ackerschlägen in der Nähe — die meiste Ackerfläche der Region
+Hof 7 · Obstbau und Mosterei. „Sünn“ ist plattdeutsch für Sonne
 
 ## Stichworte
-- Der Hof: Zweigeschossiges Wohnhaus von 1908, davor der gepflasterte Hof mit einer alten Kastanie
-- Der Betrieb: 28 Hektar Apfelplantagen am Südhang, in Reihen quer zum Gefälle: Boskoop, Elstar, Holsteiner Cox und drei alte Sorten, die sonst niemand mehr hat
-- Die Leute: Roland Bergmann (58) hat den Hof 1994 von Ackerbau auf Obst umgestellt, nachdem er zwei Jahre am Alten Land gelernt hatte
-- Was den Hof ausmacht: Der Hang ist alles
+- Größe: 28 ha Äpfel, 4 ha Birnen und Zwetschgen, weitere Schläge verpachtet
+- Verkauf: Handel, ab Hof, Wochenmarkt Reetum
+- Adresse: Sünnenhang 1
+- Entfernung: 16,6 km nach Osterlund, 27,9 km nach Nesborg
+- Nachbarhöfe: Aukoppel 3,7 km, Bekhof 4,4 km
 
 ## Verbunden mit
-- [[Osterlund]]
+- [[Manuela Bergmann]] · [[Marvin Bergmann]] · [[Roland Bergmann]] · [[Verena Bergmann]] · [[Reetum]] · [[Nesborg]] · [[Osterlund]] · [[Aukoppel]] · [[Bekhof]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 7 · Sünnenhang]]

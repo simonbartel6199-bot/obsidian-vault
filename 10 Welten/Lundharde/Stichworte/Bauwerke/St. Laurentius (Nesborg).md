@@ -27,8 +27,9 @@ Baujahr: Mittelalter, Wiederaufbau nach 1683 · Stil: Backsteingotik mit barocke
 - Der Patron: Laurentius schützt gegen Feuersbrunst — nach 1683 keine zufällige Wahl
 
 ## Verbunden mit
-- [[Sandviertel]] · [[Laurentiusstraße]] · [[Erstkommunion]]
+- [[Sandviertel]] · [[Laurentiusstraße]] · [[Erstkommunion]] · [[Anselm Lindemann]] · [[Bertram Ostendorf]] · [[Klemens Brockhaus]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-12 · St. Laurentius · A]]
+- [[Gemeindebuch_der_Lundharde#St. Laurentius, Nesborg]]
 - [[Stadtbuch_Nesborg#Die drei Pfarrkirchen]]

@@ -11,16 +11,17 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 4 · In der Marsch an der Nordau, wo der Fluss in Schleifen verläuft
+Hof 4 · Bio-Getreide und Ziegenkäserei. Aumarsch liegt auf der Kante zwischen der Marsch der Erlenbek im Westen und der Geest im Osten
 
 ## Stichworte
-- Der Hof: Ein Hallenhaus von 1856, nie modernisiert, sondern immer weitergenutzt
-- Der Betrieb: Vollständig biologisch, seit 2006 zertifiziert
-- Die Leute: Judith Riedel (46) und Robin Nagel (49) führen den Hof gemeinsam; sie kamen 2004 aus Hessen und hatten vorher beide nichts mit Landwirtschaft zu tun — er war Lehrer, sie Bäckerin
-- Was den Hof ausmacht: Aumarsch ist der einzige Betrieb im Kreis, der nichts abgibt und alles selbst veredelt — und der einzige, dessen Betreiber zugezogen sind
+- Größe: rund 120 Weiße Deutsche Edelziegen, fünf Ackerschläge
+- Verkauf: Hofladen, Ziegenkäse auf dem Wochenmarkt Reetum, Futter an den Wiesenkamp
+- Adresse: Aumarsch 1
+- Entfernung: 14,4 km nach Osterlund, 35,2 km nach Nesborg
+- Nachbarhöfe: Bekhof 3,4 km, Sünnenhang 6,1 km
 
 ## Verbunden mit
-- [[Judith Riedel]] · [[Robin Nagel]] · [[Osterlund]] · [[Marsch]] · [[Nordau]]
+- [[Judith Riedel]] · [[Robin Nagel]] · [[Reetum]] · [[Nesborg]] · [[Osterlund]] · [[Marsch]] · [[Geest]] · [[Wiesenkamp]] · [[Bekhof]] · [[Sünnenhang]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 4 · Aumarsch]]

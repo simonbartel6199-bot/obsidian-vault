@@ -11,16 +11,17 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 18 · In der Marsch an der Osterau, der Fluss keine dreihundert Meter nördlich
+Hof 18 · Gänse und Enten in Freilandhaltung. Der Hof liegt am Rand der Marsch der Osterau, gut zweieinhalb Kilometer südlich des Flusses
 
 ## Stichworte
-- Der Hof: Niedriges Wohnhaus von 1889 auf einer aufgeschütteten Warft, weil die Au bei Hochwasser über die Wiesen tritt
-- Der Betrieb: Rund 1.200 Gänse und 600 Enten in Freilandhaltung
-- Die Leute: Sievert Ricklefs (63) hat 1998 von Rindern auf Geflügel umgestellt, weil die Marsch für Milchvieh zu nass wurde
-- Was den Hof ausmacht: Der Betrieb arbeitet ein halbes Jahr und ruht das andere
+- Größe: rund 1.200 Gänse und 600 Enten, ein Ackerschlag für Hafer
+- Verkauf: ab Hof, von Oktober bis Dezember auf dem Wochenmarkt Nesborg
+- Adresse: Aukoppel 1
+- Entfernung: 22,5 km nach Osterlund, 26,2 km nach Nesborg
+- Nachbarhöfe: Rohrkamp und Sünnenhang je 3,7 km
 
 ## Verbunden mit
-- [[Nesborg]] · [[Osterlund]] · [[Marsch]] · [[Rohrkamp]] · [[Traute Ricklefs]]
+- [[Sievert Ricklefs]] · [[Traute Ricklefs]] · [[Wilhelmine Ricklefs]] · [[Nesborg]] · [[Osterlund]] · [[Marsch]] · [[Rohrkamp]] · [[Sünnenhang]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 18 · Aukoppel]]
