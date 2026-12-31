@@ -6,6 +6,39 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `90c18c7f` Merge pull request #73 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Fahrzeuge, Teams und Feste** (28)
+
+- **neu:** BMW 3er Touring Wagen des Verkehrsdienstes (fahrzeug) – Typ Wagen des Verkehrsdienstes
+- **neu:** BMW 5er Touring Funkstreifenwagen (fahrzeug) – Typ Funkstreifenwagen
+- **neu:** BMW R 1250 RT der Bundespolizei Kraftrad (fahrzeug) – Typ Kraftrad
+- **neu:** BMW R 1250 RT Kraftrad (fahrzeug) – Typ Kraftrad
+- **neu:** BP 85 „Itzehoe“ Potsdam-Klasse (fahrzeug) – Typ Potsdam-Klasse
+- **neu:** BP-Kontrollboot Typ 66 (Prignitz-Klasse) (fahrzeug) – Typ Typ 66 (Prignitz-Klasse)
+- **neu:** Ford Transit 2.0 Halbgruppenkraftwagen (fahrzeug) – Typ Halbgruppenkraftwagen
+- **neu:** KP 1 Küstenstreifenboot, Fassmer FPB 29 (fahrzeug) – Typ Küstenstreifenboot, Fassmer FPB 29
+- **neu:** KP 11 Schweres Hafenstreifenboot (fahrzeug) – Typ Schweres Hafenstreifenboot
+- **neu:** KP 12 Leichtes Hafenstreifenboot (fahrzeug) – Typ Leichtes Hafenstreifenboot
+- **neu:** KP 2 Küstenstreifenboot, Fassmer FPB 34 (fahrzeug) – Typ Küstenstreifenboot, Fassmer FPB 34
+- **neu:** KP 21 Schlauchboot, DSB 6.5 SR (fahrzeug) – Typ Schlauchboot, DSB 6.5 SR
+- **neu:** Land Rover Discovery Geländewagen (fahrzeug) – Typ Geländewagen
+- **neu:** MAN 25.422 Mastkraftwagen (fahrzeug) – Typ Mastkraftwagen
+- **neu:** MAN TGM 15.250 Toilettenkraftwagen (fahrzeug) – Typ Toilettenkraftwagen
+- **neu:** Mercedes-Benz C-Klasse T-Modell Funkstreifenwagen (fahrzeug) – Typ Funkstreifenwagen
+- **neu:** Mercedes-Benz Sprinter 313 CDI Entschärferfahrzeug (fahrzeug) – Typ Entschärferfahrzeug
+- **neu:** Mercedes-Benz Sprinter 316 CDI Führungsfahrzeug (fahrzeug) – Typ Führungsfahrzeug
+- **neu:** Mercedes-Benz Sprinter 416 CDI Lautsprecherkraftwagen (fahrzeug) – Typ Lautsprecherkraftwagen
+- **neu:** Mercedes-Benz Sprinter Gefangenentransporter (fahrzeug) – Typ Gefangenentransporter
+- **neu:** Mercedes-Benz Vito Pressefahrzeug (fahrzeug) – Typ Pressefahrzeug
+- **neu:** VW Caddy Wagen der Diensthundeführer (fahrzeug) – Typ Wagen der Diensthundeführer
+- **neu:** VW Tiguan Funkstreifenwagen für die Dorfrouten (fahrzeug) – Typ Funkstreifenwagen für die Dorfrouten
+- **neu:** VW Touareg II Geländewagen (fahrzeug) – Typ Geländewagen
+- **neu:** VW Transporter Fahrzeug der Kriminaltechnik (fahrzeug) – Typ Fahrzeug der Kriminaltechnik
+- **neu:** WaWe 10 Wasserwerfer (fahrzeug) – Typ Wasserwerfer
+- **neu:** Škoda Octavia Combi Zivilfahrzeug der Kriminalpolizei (fahrzeug) – Typ Zivilfahrzeug der Kriminalpolizei
+- **neu:** Škoda Superb Wagen der Behördenleitung (fahrzeug) – Typ Wagen der Behördenleitung
+
 ## 2026-12-31 · `f725b0ab` Merge pull request #71 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Fahrzeuge, Teams und Feste** (22)

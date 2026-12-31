@@ -3885,6 +3885,286 @@
 },
 "name": "MTW Dekon Zivilschutz"
 },
+"LU-FZ-00131": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "Funkstreifenwagen",
+"funkrufname": "Mercedes-Benz C-Klasse T-Modell",
+"stellplatz": "zwölf in Reetum, sechs in Nesborg, drei Reserve"
+},
+"name": "Mercedes-Benz C-Klasse T-Modell Funkstreifenwagen"
+},
+"LU-FZ-00132": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "Funkstreifenwagen für die Dorfrouten",
+"funkrufname": "VW Tiguan",
+"stellplatz": "je einer in Reetum, Nesborg und Frederikskoog"
+},
+"name": "VW Tiguan Funkstreifenwagen für die Dorfrouten"
+},
+"LU-FZ-00133": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "Zivilfahrzeug der Kriminalpolizei",
+"funkrufname": "Škoda Octavia Combi",
+"stellplatz": "Reetum"
+},
+"name": "Škoda Octavia Combi Zivilfahrzeug der Kriminalpolizei"
+},
+"LU-FZ-00134": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "Wagen des Verkehrsdienstes",
+"funkrufname": "BMW 3er Touring",
+"stellplatz": "Reetum"
+},
+"name": "BMW 3er Touring Wagen des Verkehrsdienstes"
+},
+"LU-FZ-00135": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "Kraftrad",
+"funkrufname": "BMW R 1250 RT",
+"stellplatz": "Reetum"
+},
+"name": "BMW R 1250 RT Kraftrad"
+},
+"LU-FZ-00136": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2019",
+"fahrzeugtyp": "Gefangenentransporter",
+"funkrufname": "Mercedes-Benz Sprinter",
+"stellplatz": "Reetum"
+},
+"name": "Mercedes-Benz Sprinter Gefangenentransporter"
+},
+"LU-FZ-00137": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "Fahrzeug der Kriminaltechnik",
+"funkrufname": "VW Transporter",
+"stellplatz": "Reetum"
+},
+"name": "VW Transporter Fahrzeug der Kriminaltechnik"
+},
+"LU-FZ-00138": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "Wagen der Diensthundeführer",
+"funkrufname": "VW Caddy",
+"stellplatz": "Reetum"
+},
+"name": "VW Caddy Wagen der Diensthundeführer"
+},
+"LU-FZ-00139": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "Wagen der Behördenleitung",
+"funkrufname": "Škoda Superb",
+"stellplatz": "Reetum"
+},
+"name": "Škoda Superb Wagen der Behördenleitung"
+},
+"LU-FZ-00140": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "1995",
+"fahrzeugtyp": "Küstenstreifenboot, Fassmer FPB 29",
+"funkrufname": "KP 1",
+"stellplatz": "Reetum, Wissenschaftshafen"
+},
+"name": "KP 1 Küstenstreifenboot, Fassmer FPB 29"
+},
+"LU-FZ-00141": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2009",
+"fahrzeugtyp": "Küstenstreifenboot, Fassmer FPB 34",
+"funkrufname": "KP 2",
+"stellplatz": "Reetum, Wissenschaftshafen"
+},
+"name": "KP 2 Küstenstreifenboot, Fassmer FPB 34"
+},
+"LU-FZ-00142": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2006",
+"fahrzeugtyp": "Schweres Hafenstreifenboot",
+"funkrufname": "KP 11",
+"stellplatz": "Nesborg, Yachthafen"
+},
+"name": "KP 11 Schweres Hafenstreifenboot"
+},
+"LU-FZ-00143": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2003",
+"fahrzeugtyp": "Leichtes Hafenstreifenboot",
+"funkrufname": "KP 12",
+"stellplatz": "Nesborg, Yachthafen"
+},
+"name": "KP 12 Leichtes Hafenstreifenboot"
+},
+"LU-FZ-00144": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2013",
+"fahrzeugtyp": "Schlauchboot, DSB 6.5 SR",
+"funkrufname": "KP 21",
+"stellplatz": "Reetum, Wissenschaftshafen"
+},
+"name": "KP 21 Schlauchboot, DSB 6.5 SR"
+},
+"LU-FZ-00145": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2025",
+"fahrzeugtyp": "Funkstreifenwagen",
+"funkrufname": "BMW 5er Touring",
+"stellplatz": "Norderhavn und Bahnhof Reetum"
+},
+"name": "BMW 5er Touring Funkstreifenwagen"
+},
+"LU-FZ-00146": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2018",
+"fahrzeugtyp": "Geländewagen",
+"funkrufname": "Land Rover Discovery",
+"stellplatz": "Norderhavn"
+},
+"name": "Land Rover Discovery Geländewagen"
+},
+"LU-FZ-00147": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2014",
+"fahrzeugtyp": "Geländewagen",
+"funkrufname": "VW Touareg II",
+"stellplatz": "Norderhavn"
+},
+"name": "VW Touareg II Geländewagen"
+},
+"LU-FZ-00148": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "Kraftrad",
+"funkrufname": "BMW R 1250 RT der Bundespolizei",
+"stellplatz": "Norderhavn und Bahnhof Reetum"
+},
+"name": "BMW R 1250 RT der Bundespolizei Kraftrad"
+},
+"LU-FZ-00149": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2016",
+"fahrzeugtyp": "Führungsfahrzeug",
+"funkrufname": "Mercedes-Benz Sprinter 316 CDI",
+"stellplatz": "Norderhavn"
+},
+"name": "Mercedes-Benz Sprinter 316 CDI Führungsfahrzeug"
+},
+"LU-FZ-00150": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2014",
+"fahrzeugtyp": "Entschärferfahrzeug",
+"funkrufname": "Mercedes-Benz Sprinter 313 CDI",
+"stellplatz": "Norderhavn"
+},
+"name": "Mercedes-Benz Sprinter 313 CDI Entschärferfahrzeug"
+},
+"LU-FZ-00151": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2024",
+"fahrzeugtyp": "Halbgruppenkraftwagen",
+"funkrufname": "Ford Transit 2.0",
+"stellplatz": "Bahnhof Reetum"
+},
+"name": "Ford Transit 2.0 Halbgruppenkraftwagen"
+},
+"LU-FZ-00152": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "1997",
+"fahrzeugtyp": "Mastkraftwagen",
+"funkrufname": "MAN 25.422",
+"stellplatz": "Norderhavn"
+},
+"name": "MAN 25.422 Mastkraftwagen"
+},
+"LU-FZ-00153": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2006",
+"fahrzeugtyp": "Lautsprecherkraftwagen",
+"funkrufname": "Mercedes-Benz Sprinter 416 CDI",
+"stellplatz": "Norderhavn"
+},
+"name": "Mercedes-Benz Sprinter 416 CDI Lautsprecherkraftwagen"
+},
+"LU-FZ-00154": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2016",
+"fahrzeugtyp": "Toilettenkraftwagen",
+"funkrufname": "MAN TGM 15.250",
+"stellplatz": "zentral, für Großlagen"
+},
+"name": "MAN TGM 15.250 Toilettenkraftwagen"
+},
+"LU-FZ-00155": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2019",
+"fahrzeugtyp": "Pressefahrzeug",
+"funkrufname": "Mercedes-Benz Vito",
+"stellplatz": "Norderhavn"
+},
+"name": "Mercedes-Benz Vito Pressefahrzeug"
+},
+"LU-FZ-00156": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2014",
+"fahrzeugtyp": "Wasserwerfer",
+"funkrufname": "WaWe 10",
+"stellplatz": "Norderhavn"
+},
+"name": "WaWe 10 Wasserwerfer"
+},
+"LU-FZ-00157": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2026",
+"fahrzeugtyp": "Potsdam-Klasse",
+"funkrufname": "BP 85 „Itzehoe“",
+"stellplatz": "Norderhavn"
+},
+"name": "BP 85 „Itzehoe“ Potsdam-Klasse"
+},
+"LU-FZ-00158": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2008",
+"fahrzeugtyp": "Typ 66 (Prignitz-Klasse)",
+"funkrufname": "BP-Kontrollboot",
+"stellplatz": "Norderhavn"
+},
+"name": "BP-Kontrollboot Typ 66 (Prignitz-Klasse)"
+},
 "LU-G-00001": {
 "art": "viertel",
 "f": {

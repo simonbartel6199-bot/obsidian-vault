@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**19 Entwürfe, 56 offene Punkte in 25 Dateien.**
+**19 Entwürfe, 57 offene Punkte in 26 Dateien.**
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Lundharde.md (11)
 
@@ -159,6 +159,12 @@ dokumentart: arbeit
 |---|---|---|---|
 | Zivilschutz | 60 | offen | *(offen)*: Maße der Fahrzeughalle der Unterkunft, ihre Tore und Stellplätze · Länge, Breite und Höhe des GKW I, des LKW mit Ladekran, des Tauchkraftwagens, des  |
 
+## Bände/Fuhrparkdokument_Polizei.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Bundespolizei, Wasser | 81 | offen | *(offen)*: Modell und Baujahr der beiden Reservewagen für Sonderfahrzeuge · Maße des Tiguan, des Octavia, der Transporter und des Discovery · Tiefgang und Gesch |
+
 ## Bände/Katastrophenschutzbuch_der_Lundharde.md (1)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -175,7 +181,7 @@ dokumentart: arbeit
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| 11 · Kultur und Traditionen | 319 | offen | *(offen)* |
+| 11 · Kultur und Traditionen | 321 | offen | *(offen)* |
 
 ## Erzählgrundlagen/Chronik_Lundharde.md (1)
 
