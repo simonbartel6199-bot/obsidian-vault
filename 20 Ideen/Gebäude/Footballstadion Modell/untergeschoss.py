@@ -5,7 +5,7 @@ Längsseiten (Umkleiden, Presse), Ringflur, Ring C (Küche, Personal, Lager), Ri
 Winkel in Grad wie beim Stadion: 0 = Logenseite, 90 = Heimseite, 180 = Videowand, 270 = Gastseite.
 """
 import math, random
-import umlaeufe
+import form, umlaeufe
 
 PI = math.pi
 # ---------------------------------------------------------------- MASSE
@@ -46,6 +46,7 @@ D = ((("Mannschaftsbusse Heim", 34, "bus", "verkehr"),), (("Trafostation Süd", 
 
 RAEUME, OEFFNUNG, GAENGE, SAEULEN, LOECHER, PLAN = [], {}, [], [], [], {}
 ABGEFANGEN = [0]
+RING_KERN = STRASSE[1]
 
 
 def vorbereiten(S):
@@ -70,29 +71,32 @@ def r_tief(t, d):
     """Radius, bei dem die Linie in der Tiefe d die Richtung t (Grad) vom Mittelpunkt aus schneidet."""
     t = math.radians(t); a, b = t - 1.2, t + 1.2
     for _ in range(40):
-        m = (a + b) / 2; x, z = S.P(m, d); a, b = (m, b) if math.remainder(math.atan2(z, x) - t, 2 * PI) < 0 else (a, m)
-    return math.hypot(x, z)
+        m = (a + b) / 2; x, z = S.P(m, d); a, b = (m, b) if math.remainder(form.richtung(x, z) - t, 2 * PI) < 0 else (a, m)
+    return form.radius(x, z)
 
 
-grad = lambda x, z: math.degrees(math.atan2(z, x)) % 360
+grad = lambda x, z: math.degrees(form.richtung(x, z)) % 360
+breite = lambda t, r, b: math.degrees(b / 2 / form.mass(math.radians(t), r))      # halbe Breite b beim Radius r in Grad
 Y = .02
 
 
 def bauen(S_):
-    global S, v4, kiste, BOGEN; S, v4, kiste = S_, S_.viereck, umlaeufe.kiste
+    global S, v4, kiste, BOGEN, RAMPSE; S, v4, kiste = S_, S_.viereck, umlaeufe.kiste
+    if form.OVAL: z = zufahrt_grad(); RAMPSE = (z + breite(z, RING_C[1], 7.2) + .8, RAMPSE[1])
     # Bogenlänge auf der Mittellinie des Rings A
     n = 3600; BOGEN = [0.0]
     for i in range(n): BOGEN.append(BOGEN[-1] + math.dist(S.P(2 * PI * i / n, 15), S.P(2 * PI * (i + 1) / n, 15)))
     saeulen(); fluegel = {n: [w(15.0) for w in OEFFNUNG[n]] for n in OEFFNUNG}; mitte = {n: grad(*S.P((OEFFNUNG[n][0](24) + OEFFNUNG[n][1](24)) / 2, 24)) for n in OEFFNUNG}; PLAN["mitte"] = mitte
     f = fluegel; u = 2 * PI
     abschnitt_a(A["heim"], f["heim"][1], f["zufahrt"][0], glas=True); abschnitt_a(A["gast"], f["zufahrt"][1], f["gast"][0]); abschnitt_a(A["loge"], f["gast"][1], f["heim"][0] + u)
-    tH, tG = mitte["heim"], mitte["gast"]; q = lambda r, b=GANG_BREIT: math.degrees(b / 2 / r); TB = TUNNEL_BREIT
+    tH, tG = mitte["heim"], mitte["gast"]; q = lambda r, t, b=GANG_BREIT: breite(t, r, b); TB = TUNNEL_BREIT
     innen = lambda t: r_tief(t, FLUR_A)
-    zone("B", B["heim1"], tH + q(80, TB), 90 - q(80), innen, LINSE); zone("B", B["heim2"], 90 + q(80), 122, innen, LINSE); zone("B", B["gast1"], 238, 270 - q(80), innen, LINSE); zone("B", B["gast2"], 270 + q(80), tG - q(80, TB), innen, LINSE)
-    gaenge = [22, tH, 90, 122, 150, None, 238, 270, tG, 338]; PLAN["gaenge"] = [g for g in gaenge if g is not None]; r0, r1 = RING_C; p = lambda g: q(100, TB if g in (tH, tG) else GANG_BREIT); fest = lambda t: (lambda _: t)
+    zone("B", B["heim1"], tH + q(80, tH, TB), 90 - q(80, 90), innen, LINSE); zone("B", B["heim2"], 90 + q(80, 90), 122, innen, LINSE); zone("B", B["gast1"], 238, 270 - q(80, 270), innen, LINSE); zone("B", B["gast2"], 270 + q(80, 270), tG - q(80, tG, TB), innen, LINSE)
+    gaenge = [22, tH, 90, 122, 150, None, 238, 270, tG, 338]; PLAN["gaenge"] = [g for g in gaenge if g is not None]; r0, r1 = RING_C; p = lambda g: q(100, g, TB if g in (tH, tG) else GANG_BREIT); fest = lambda t: (lambda _: t)
     grenzen = [(22 + p(22), tH - p(tH)), (tH + p(tH), 90 - p(90)), (90 + p(90), 122 - p(122)), (122 + p(122), 150 - p(150)), (150 + p(150), HOF[0]), (HOF[1] - 1.5, 238 - p(238)), (238 + p(238), 270 - p(270)), (270 + p(270), tG - p(tG)), (tG + p(tG), 338 - p(338)), (338 + p(338), 382 - p(22))]
     for l, (a, b) in zip(C, grenzen): zone("C", l, a, b, fest(r0), r1)
     kerne = sorted([(5 * k, 1.75, "lift", k) for k in LIFTE if not HOF[0] < 5 * k < HOF[1]] + [(5 * k, 2.35, "treppe", k) for k in TREPPEN]); luecken = []
+    kerne = [(t, w * RING_KERN / form.mass(math.radians(t), RING_KERN), art, k) for t, w, art, k in kerne]
     for (a, wa, *_), (b, wb, *_) in zip(kerne, kerne[1:] + [(kerne[0][0] + 360, kerne[0][1])]):
         a += wa; b -= wb
         if a < HOF[0] < b: continue
@@ -524,7 +528,7 @@ def tunnel(mitte):
     for c, y in (("rampe", Y + .001), ("s_grau", h)): v4(c, *(o(u, r, y) for u, r in ((-w, 87.4), (w, 87.4), (w, RING_C[1]), (-w, RING_C[1]))))
     for u in (-w, w): v4("wand", o(u, RING_C[0], 0), o(u, RING_C[1], 0), o(u, RING_C[1], h), o(u, RING_C[0], h))
     for r in range(94, 113, 4): v4("licht", o(-w, r, h - .02), o(w, r, h - .02), o(w, r + .2, h - .02), o(-w, r + .2, h - .02))
-    umlaeufe.SCHILDER.append((*o(0, RING_C[1] + .05, 4.85), math.radians(t), 6, .6, "ZUM SPIELFELD", 1))
+    umlaeufe.SCHILDER.append((*o(0, RING_C[1] + .05, 4.85), form.phi(math.radians(t)), 6, .6, "ZUM SPIELFELD", 1))
 
 
 def zufahrt_grad(): l, r = OEFFNUNG["zufahrt"]; return grad(*S.P((l(40) + r(40)) / 2, 40))
@@ -537,7 +541,7 @@ def deckel(o, b, n0, n1, u, r0, r1, h, farbe="decke"):
 
 def kern(t, w, art, k):
     """Treppenhaus oder Aufzugsgruppe zwischen Ringstraße und unterem Umlauf."""
-    o = S.am_kreis(k); r0, r1 = STRASSE[1], RING_D; b = math.radians(w) * r0 - .1; h = HOCH["D"]
+    o = S.am_kreis(k); r0, r1 = STRASSE[1], RING_D; b = math.radians(w) * form.mass(S.feld(k), r0) - .1; h = HOCH["D"]
     v4("flur", o(-b, r0, Y), o(b, r0, Y), o(b, r1, Y), o(-b, r1, Y))
     for u in (-b, b): v4("decke", o(u, r0, 0), o(u, r1, 0), o(u, r1, h), o(u, r0, h))
     v4("decke", o(-b, r1, 0), o(b, r1, 0), o(b, r1, h), o(-b, r1, h)); v4("licht", o(-b + .5, 127, h - .02), o(b - .5, 127, h - .02), o(b - .5, 127.2, h - .02), o(-b + .5, 127.2, h - .02))
@@ -546,10 +550,10 @@ def kern(t, w, art, k):
         u, a, c = 3.95, 121.5, 125.0; deckel(o, b, r0, r1, u, a, c, h); m = S.treppenhaus(o, 124.9, 1.55, 17, 7.6, [S.GELAENDE], lambda y: (0, 1), 0.0); PLAN.setdefault("treppen", []).append((k, m)); G = S.GELAENDE
         for (p, q), (p2, q2) in (((-u, a), (u, a)), ((-u, c), (u, c)), ((-u, a), (-u, c)), ((u, a), (u, c))): v4("wand", o(p, q, h), o(p2, q2, h), o(p2, q2, G), o(p, q, G))
         LOECHER.append([[round(x, 2) for x in o(p, q, 0)[::2]] for p, q in ((-u, a), (u, a), (u, c), (-u, c))])
-        weg = lambda l: (lambda x, z: abs(-x * math.sin(S.feld(k)) + z * math.cos(S.feld(k))) < u + .5 and a - .4 < x * math.cos(S.feld(k)) + z * math.sin(S.feld(k)) < c + .6)(l[0], l[2]) and abs(l[1] - G) < 1
+        weg = lambda l: (lambda t, r: abs(math.remainder(t - S.feld(k), 2 * PI)) * form.mass(S.feld(k), 123) < u + .5 and a - .4 < r < c + .6)(*form.lage(l[0], l[2])) and abs(l[1] - G) < 1
         umlaeufe.LEUTE[:] = [l for l in umlaeufe.LEUTE if not weg(l)]
-        umlaeufe.SCHILDER.append((*o(0, r0 - .06, 4.7), S.feld(k), 5, .6, "Treppe zum Umlauf", -1))
-    if art == "lift": umlaeufe.SCHILDER.append((*o(0, r0 - .06, 4.7), S.feld(k), 5, .6, "Aufzüge und Lasten", -1))
+        umlaeufe.SCHILDER.append((*o(0, r0 - .06, 4.7), form.phi(S.feld(k)), 5, .6, "Treppe zum Umlauf", -1))
+    if art == "lift": umlaeufe.SCHILDER.append((*o(0, r0 - .06, 4.7), form.phi(S.feld(k)), 5, .6, "Aufzüge und Lasten", -1))
 
 
 def schacht(k):
@@ -574,9 +578,9 @@ def hof():
     h = 5.6; a, b = HOF; band("r_verkehr", STRASSE[1], RING_D, Y - .004, a, b); band("wand", STRASSE[1], RING_D, HOCH["strasse"], a, b)
     for t in range(int(a) + 2, int(b) - 1, 6): band("licht", 126, 126.3, HOCH["strasse"] - .03, t, t + 3)
     for t in (a, b): p = [umlaeufe.pol(math.radians(t), r, 0)[::2] for r in (STRASSE[1], RING_D)]; wandzug("wand", p, 0, HOCH["strasse"])
-    c, w, _ = RAMPE; q = math.degrees(w / 2 / RING_D)
+    c, w, _ = RAMPE; c, _, _ = rampenort(); q = breite(c, RING_D, w)
     for s, e in ((a, c - q), (c + q, b)): n = max(2, round((e - s) / 2.5)); wandzug("wand", [umlaeufe.pol(math.radians(s + (e - s) * i / n), RING_D, 0)[::2] for i in range(n + 1)], 0, HOCH["strasse"])
-    z = zufahrt_grad(); g = math.degrees(3.6 / RING_C[1])
+    z = zufahrt_grad(); g = breite(z, RING_C[1], 7.2)
     for s, e in ((a, TV[0]), (TV[1], z - g), (z + g, RAMPSE[0]), (RAMPSE[1], b)): wandzug("wand", [umlaeufe.pol(math.radians(t), RING_C[1], 0)[::2] for t in (s, (s + e) / 2, e)], 0, HOCH["strasse"])
     # Ring C vor dem Hof: links Übertragungswagen, rechts Laderampen
     for s, e, art in ((*TV, "tv"), (*RAMPSE, "dock")):
@@ -590,23 +594,30 @@ def hof():
             else:
                 if i != 2: lkw(o, 0, 97.6, 113.6, ("s_weiss", "s_orange", "s_heim", "s_weiss")[i % 4])
                 kiste("s_gelb", o, -1.7, -1.5, 97.5, 111, 0, .02); kiste("s_gelb", o, 1.5, 1.7, 97.5, 111, 0, .02); kiste("s_schwarz", o, -1.4, 1.4, 97.2, 97.5, .4, 1.2); v4("s_metall", *(o(u, 97.12, y) for u, y in ((-1.4, 1.22), (1.4, 1.22), (1.4, 4), (-1.4, 4)))) if i == 9 else None
-                umlaeufe.SCHILDER.append((*o(0, 97.0, 4.5), math.radians(t), 1.6, .8, str(i + 1), 1))
+                umlaeufe.SCHILDER.append((*o(0, 97.0, 4.5), form.phi(math.radians(t)), 1.6, .8, str(i + 1), 1))
                 for u, r in ((-1.3, 93.4), (.3, 94.2)): kiste("karton", o, u, u + 1.1, r, r + 1.1, 1.2, 2.3)
         if art == "dock": band("beton", r0 + .05, 97.2, 1.2, s, e); n = 8; wandzug("beton", [umlaeufe.pol(math.radians(s + (e - s) * i / n), 97.2, 0)[::2] for i in range(n + 1)], 0, 1.2); wandzug("wand", [umlaeufe.pol(math.radians(s + (e - s) * i / n), 97.25, 0)[::2] for i in range(n + 1)], 4.1, HOCH["strasse"])
-        m = (s + e) / 2; x, _, z = umlaeufe.pol(math.radians(m), 112.9, 0); umlaeufe.SCHILDER.append((x, 4.85, z, math.radians(m), 7, .6, "Fernsehhof" if art == "tv" else "Anlieferung", 1))
-        PLAN.setdefault("felder", []).append(("Fernsehhof" if art == "tv" else "Anlieferung", "medien" if art == "tv" else "lager", [umlaeufe.pol(math.radians(s + (e - s) * i / 8), r, 0)[::2] for r, l in ((r0, range(9)), (r1, range(8, -1, -1))) for i in l], math.radians(m), .5 * math.radians(e - s) * (r1 * r1 - r0 * r0)))
+        m = (s + e) / 2; x, _, z = umlaeufe.pol(math.radians(m), 112.9, 0); umlaeufe.SCHILDER.append((x, 4.85, z, form.phi(math.radians(m)), 7, .6, "Fernsehhof" if art == "tv" else "Anlieferung", 1))
+        PLAN.setdefault("felder", []).append(("Fernsehhof" if art == "tv" else "Anlieferung", "medien" if art == "tv" else "lager", [umlaeufe.pol(math.radians(s + (e - s) * i / 8), r, 0)[::2] for r, l in ((r0, range(9)), (r1, range(8, -1, -1))) for i in l], form.phi(math.radians(m)), .5 * math.radians(e - s) * (r1 * r1 - r0 * r0)))
+
+
+def rampenort():
+    """Die Rampe folgt der Zufahrt im Park, also der Himmelsrichtung. Im Oval trifft sie die Außenwand deshalb etwas schräg: Ort in Grad, Achsenkreuz und Versatz gegenüber dem Kreis."""
+    w = math.radians(RAMPE[0]); c, s = math.cos(w), math.sin(w); a, b = 90, 170
+    for _ in range(40): m = (a + b) / 2; a, b = (m, b) if form.radius(m * c, m * s) < RING_D else (a, m)
+    v = a - RING_D; return grad(a * c, a * s), (lambda u, n, y: (-s * u + c * (n + v), y, c * u + s * (n + v))), v
 
 
 def rampe():
     """Einfahrt für Lastwagen, Busse und Rettungswagen: unter Fassade und Vorplatz hindurch, dann offen bis zum Gelände."""
-    t, w, st = RAMPE; o = S.am_kreis(t / 5); r0 = RING_D; G = S.GELAENDE; r2 = r0 + G / st; licht = 5.0; r1 = r0 + (G - .9 - licht) / st; y = lambda r: max(0, (r - r0) * st); u = w / 2; PLAN["rampe"] = (r1, r2)
+    t, w, st = RAMPE; o = rampenort()[1]; r0 = RING_D; G = S.GELAENDE; r2 = r0 + G / st; licht = 5.0; r1 = r0 + (G - .9 - licht) / st; y = lambda r: max(0, (r - r0) * st); u = w / 2; PLAN["rampe"] = (r1, r2)
     v4("rampe", o(-u, r0, Y), o(u, r0, Y), o(u, r2, G), o(-u, r2, G)); v4("rampe", o(-u, r2, G + .01), o(u, r2, G + .01), o(u, r2 + 60, G + .01), o(-u, r2 + 60, G + .01))
     for r in range(int(r0), int(r2) + 56, 6): v4("rampenwand", *(o(a, q, min(G + .01, y(q)) + .03) for a, q in ((-.07, r + .5), (.07, r + .5), (.07, r + 3.5), (-.07, r + 3.5))))
     for s in (-u, u):
         v4("rampenwand", o(s, r0, 0), o(s, r1, y(r1)), o(s, r1, y(r1) + licht), o(s, r0, licht)); v4("rampenwand", o(s, r1, y(r1)), o(s, r2, G), o(s, r2, G + 1.1), o(s, r1, G + 1.1)); a = s + math.copysign(.35, s); v4("rampenwand", o(s, r1, G + 1.1), o(s, r2, G + 1.1), o(a, r2, G + 1.1), o(a, r1, G + 1.1)); v4("rampenwand", o(a, r1 - .4, G - .3), o(a, r2, G - .3), o(a, r2, G + 1.1), o(a, r1 - .4, G + 1.1)); v4("rampenwand", o(s, r2, G - .3), o(a, r2, G - .3), o(a, r2, G + 1.1), o(s, r2, G + 1.1))
     v4("rampenwand", o(-u, r0, licht), o(u, r0, licht), o(u, r1, y(r1) + licht), o(-u, r1, y(r1) + licht)); v4("rampenwand", o(-u, r1, y(r1) + licht), o(u, r1, y(r1) + licht), o(u, r1, G + 1.1), o(-u, r1, G + 1.1)); v4("rampenwand", o(-u, r1, G + 1.1), o(u, r1, G + 1.1), o(u, r1 - .4, G + 1.1), o(-u, r1 - .4, G + 1.1)); v4("rampenwand", o(-u, r1 - .4, G - .3), o(u, r1 - .4, G - .3), o(u, r1 - .4, G + 1.1), o(-u, r1 - .4, G + 1.1))
     for r in range(int(r0) + 3, int(r1), 7): v4("rampenlicht", *(o(a, q, y(q) + licht - .03) for a, q in ((-1.5, r), (1.5, r), (1.5, r + .3), (-1.5, r + .3))))
-    umlaeufe.SCHILDER.append((*o(0, r1 + .06, G + .1), S.feld(t / 5), 6.5, .9, "Anlieferung und Teams", 1)); PLAN["rampenloch"] = [[round(x, 2) for x in o(a, r, 0)[::2]] for a, r in ((-u, r1), (u, r1), (u, r2), (-u, r2))]
+    umlaeufe.SCHILDER.append((*o(0, r1 + .06, G + .1), math.radians(t), 6.5, .9, "Anlieferung und Teams", 1)); PLAN["rampenloch"] = [[round(x, 2) for x in o(a, r, 0)[::2]] for a, r in ((-u, r1), (u, r1), (u, r2), (-u, r2))]
 
 
 def leute():
@@ -638,7 +649,7 @@ def blicke():
     e = lambda d, f, y: [round(S.P(f, d)[0], 2), y, round(S.P(f, d)[1], 2)]; l, r = OEFFNUNG["heim"]; m = lambda d, k=.5: l(d) + (r(d) - l(d)) * k; p = lambda t, r, y: [round(x, 2) for x in umlaeufe.pol(math.radians(t), r, y)]
     g = OEFFNUNG["zufahrt"]; g_ = lambda d: (g[0](d) + g[1](d)) / 2
     return dict(tunnel=[e(20.5, m(20.5, .5), 1.75), e(0, m(0, .5), 1.9)], tunnelfeld=[e(-9, m(0, 1.6), 1.8), e(8, m(8), 2.6)], heim=in_("Umkleide Heim", -.14, 1.0, .34, .72), gast=in_("Umkleide Gast", .3, 1.2, -.3, .7), club=in_("Tunnelclub", .3, 1.4, -.5, .8, 1), halle=in_("Aufwärmhalle"), presse=in_("Pressekonferenz", -.5, 1, .2, .95, 1.4), kueche=in_("Hauptküche", -.3, 1.2, .5, .7, 1), leitstelle=in_("Einsatzzentrale", -.7, 1.1, .3, .95, 1.6), sani=in_("Sanitätszentrum"), behandlung=in_("Behandlung Heim"), feldclub=in_("Club am Feld", -.6, 1.2, .3, .9, .9),
-                strasse=[p(100, 115.4, 1.9), p(112, 116.6, 1.7)], hof=[p(207.5, 128, 2.4), p(201, 105, 1.9)], fernseh=[p(189, 128, 2.6), p(174, 106, 1.8)], technik=in_("Kältezentrale", .02, .7, .45, .7, 1.4), zufahrt=[p(zufahrt_grad(), 108, 2.0), e(0, g_(0), 1.4)], rampe=[p(RAMPE[0] + 4.5, PLAN["rampe"][1] + 22, S.GELAENDE + 12), p(RAMPE[0], PLAN["rampe"][0], S.GELAENDE - 1)])
+                strasse=[p(100, 115.4, 1.9), p(112, 116.6, 1.7)], hof=[p(207.5, 128, 2.4), p(201, 105, 1.9)], fernseh=[p(189, 128, 2.6), p(174, 106, 1.8)], technik=in_("Kältezentrale", .02, .7, .45, .7, 1.4), zufahrt=[p(zufahrt_grad(), 108, 2.0), e(0, g_(0), 1.4)], rampe=[[round(x, 2) for x in rampenort()[1](math.radians(4.5) * (PLAN["rampe"][1] + 22), PLAN["rampe"][1] + 22, S.GELAENDE + 12)], [round(x, 2) for x in rampenort()[1](0, PLAN["rampe"][0], S.GELAENDE - 1)]])
 
 
 def daten():
@@ -676,9 +687,9 @@ def pruefen(ok, z):
 
 def svg():
     """Plan des Untergeschosses, Räume nach Gruppe gefärbt und beschriftet."""
-    X = 152; hexe = lambda c: "#%02x%02x%02x" % tuple(round(v * 255) for v in FARBEN["r_" + c]); o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-X} {-X} {2 * X} {2 * X + 30}" font-family="Helvetica,Arial,sans-serif"><title>Untergeschoss, 1 Einheit = 1 m</title><rect x="{-X}" y="{-X}" width="{2 * X}" height="{2 * X + 30}" fill="#f4f1ea"/><circle r="{umlaeufe.FASSADE}" fill="#cfc4ae" stroke="#8a7648"/>']
+    X = 158 if form.OVAL else 152; hexe = lambda c: "#%02x%02x%02x" % tuple(round(v * 255) for v in FARBEN["r_" + c]); o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-X} {-X} {2 * X} {2 * X + 30}" font-family="Helvetica,Arial,sans-serif"><title>Untergeschoss, 1 Einheit = 1 m</title><rect x="{-X}" y="{-X}" width="{2 * X}" height="{2 * X + 30}" fill="#f4f1ea"/><polygon points="{" ".join(f"{x},{y}" for x, y in form.linie(umlaeufe.FASSADE))}" fill="#cfc4ae" stroke="#8a7648"/>']
     viel = lambda p, f, r="#fff", w=.3: o.append(f'<polygon points="{" ".join(f"{a:.2f},{b:.2f}" for a, b in p)}" fill="{f}" stroke="{r}" stroke-width="{w}"/>'); ring = lambda r0, r1, c: (viel([umlaeufe.pol(math.radians(t), r1, 0)[::2] for t in range(0, 360, 2)], c), viel([umlaeufe.pol(math.radians(t), r0, 0)[::2] for t in range(0, 360, 2)], "#dfe0dc"))
-    t, w, _ = RAMPE; a = S.am_kreis(t / 5); viel([a(u, r, 0)[::2] for u, r in ((-w / 2, 132), (w / 2, 132), (w / 2, 160), (-w / 2, 160))], "#8f9092"); h = [umlaeufe.pol(math.radians(HOF[0] + (HOF[1] - HOF[0]) * i / 20), r, 0)[::2] for r, l in ((118, range(21)), (RING_D, range(20, -1, -1))) for i in l]; viel(h, "#8f9092", "none"); ring(*STRASSE, "#8f9092")
+    t, w, _ = RAMPE; a = rampenort()[1]; viel([a(u, r, 0)[::2] for u, r in ((-w / 2, 132), (w / 2, 132), (w / 2, 160), (-w / 2, 160))], "#8f9092"); h = [umlaeufe.pol(math.radians(HOF[0] + (HOF[1] - HOF[0]) * i / 20), r, 0)[::2] for r, l in ((118, range(21)), (RING_D, range(20, -1, -1))) for i in l]; viel(h, "#8f9092", "none"); ring(*STRASSE, "#8f9092")
     viel([S.P(2 * PI * i / 240, RING_A[0]) for i in range(240)], "#b9b3a4", "#777"); viel([S.P(2 * PI * i / 240, 0) for i in range(240)], "#5b9a45", "#333"); o.append(f'<rect x="{-S.FX:.2f}" y="{-S.FZ:.2f}" width="{2 * S.FX:.2f}" height="{2 * S.FZ:.2f}" fill="none" stroke="#fff" stroke-width=".6"/>')
     for n, (l, r) in OEFFNUNG.items(): e = 47.4 if n == "zufahrt" else RING_A[1]; viel([S.P(f(d), d) for f, q in ((l, (0, 6, 12, 18, e)), (r, (e, 18, 12, 6, 0))) for d in q], "#8f9092" if n == "zufahrt" else "#dfe0dc", "none")
     for k in TREPPEN: a = S.am_kreis(k); viel([a(u, r, 0)[::2] for u, r in ((-3.9, 121.5), (3.9, 121.5), (3.9, 125), (-3.9, 125))], "#c4552d")
@@ -687,6 +698,6 @@ def svg():
     for _, g, p, *_ in PLAN["felder"]: viel(p, hexe(g))
     for n, x, z, f, b, tf in daten()["namen"]:
         quer = b > tf * 1.15; g = math.degrees(f) + (90 if quer else 0); g = (g + 90) % 180 - 90; platz = (b if quer else tf) - 1; gr = min(2.7, platz / (.52 * len(n)), (tf if quer else b) * .5); o.append(f'<text transform="translate({x:.1f} {z:.1f}) rotate({g:.1f})" y="{gr * .35:.2f}" font-size="{gr:.2f}" text-anchor="middle" fill="#1b2220">{n}</text>')
-    T = lambda x, y, s, g=3.4, c="#fff", r=0: o.append(f'<text transform="translate({x:.1f} {y:.1f}) rotate({r})" font-size="{g}" text-anchor="middle" fill="{c}">{s}</text>'); T(0, 2, "Spielfeld", 5); x, y = S.P((OEFFNUNG["heim"][0](0) + OEFFNUNG["heim"][1](0)) / 2, -4); T(x, y, "Tunnel Heim", 2.8); x, y = S.P((OEFFNUNG["gast"][0](0) + OEFFNUNG["gast"][1](0)) / 2, -2); T(x, y, "Tunnel Gast", 2.8); a = S.am_kreis(t / 5); x, _, y = a(0, 146, 0); T(x - 2, y + 9, "Rampe zur Straße", 3.4, "#222")
+    T = lambda x, y, s, g=3.4, c="#fff", r=0: o.append(f'<text transform="translate({x:.1f} {y:.1f}) rotate({r})" font-size="{g}" text-anchor="middle" fill="{c}">{s}</text>'); T(0, 2, "Spielfeld", 5); x, y = S.P((OEFFNUNG["heim"][0](0) + OEFFNUNG["heim"][1](0)) / 2, -4); T(x, y, "Tunnel Heim", 2.8); x, y = S.P((OEFFNUNG["gast"][0](0) + OEFFNUNG["gast"][1](0)) / 2, -2); T(x, y, "Tunnel Gast", 2.8); a = rampenort()[1]; x, _, y = a(0, 146, 0); T(x - 2, y + 9, "Rampe zur Straße", 3.4, "#222")
     for i, (g, n) in enumerate((*GRUPPEN, ("", "Treppen"), ("lift", "Aufzüge"))): x, y = -146 + 60 * (i % 5), X - 4 + 9 * (i // 5); o.append(f'<rect x="{x}" y="{y}" width="5" height="5" fill="{"#c4552d" if not g else "#4b3f8f" if g == "lift" else hexe(g)}"/><text x="{x + 7}" y="{y + 4.2}" font-size="4.4" fill="#222">{n}</text>')
     return "\n".join(o + ["</svg>"])

@@ -4,6 +4,7 @@ Gezählt wird in Feldern zu 5 Grad wie bei den Aufgängen: Feld 0 = Mitte der Lo
 """
 import math, random, sys
 import dach
+import form
 import schmuck
 
 PI = math.pi
@@ -66,7 +67,7 @@ def bauen(S):
     besucher(S)
 
 
-pol = lambda t, r, y: (r * math.cos(t), y, r * math.sin(t))
+pol = form.pol
 
 
 def ring(farbe, a, b, schritt=2.5, von=0, bis=360):
@@ -107,7 +108,7 @@ def fassade_unten():
             for u in (-2.4, 0, 2.4): viereck("metall", *(o(u + a, g + .05, y) for a, y in ((-.08, unten), (.08, unten), (.08, y0 - .4), (-.08, y0 - .4))))
             for y in (G + 5.2, G + 9.3): viereck("metall", o(-OFFEN, g + .05, y - .1), o(OFFEN, g + .05, y - .1), o(OFFEN, g + .05, y + .1), o(-OFFEN, g + .05, y + .1))
             if (n_ := tor(k)) is not None and abs(math.remainder(k - n_, 72)) < .5:
-                name = f"TOR {TORE.index(n_) + 1}"; quader("steindunkel", o, -2.3, 2.3, VORN - .55, VORN - .3, G + 5.3, G + 6.9); SCHILDER.append((*o(0, VORN - .27, G + 6.1), feld(k), 4.4, 1.5, name, 1)); SCHILDER.append((*o(0, VORN - 1.5, G + 6.1), feld(k), 4.4, 1.5, name, -1))
+                name = f"TOR {TORE.index(n_) + 1}"; quader("steindunkel", o, -2.3, 2.3, VORN - .55, VORN - .3, G + 5.3, G + 6.9); SCHILDER.append((*o(0, VORN - .27, G + 6.1), form.phi(feld(k)), 4.4, 1.5, name, 1)); SCHILDER.append((*o(0, VORN - 1.5, G + 6.1), form.phi(feld(k)), 4.4, 1.5, name, -1))
         # oberes Pfeilergeschoss
         for u in (-OFFEN + .1, OFFEN - .8): kiste("stein", o, u, u + .7, VORN - 1.1, VORN - .1, y1, halb - 1.5)
         viereck("glas", o(-HALB, VORN - .9, y1), o(HALB, VORN - .9, y1), o(HALB, VORN - .9, halb - 1.5), o(-HALB, VORN - .9, halb - 1.5)); kiste("stein", o, -HALB, HALB, VORN - .7, VORN - .15, y1, y1 + .5)
@@ -150,7 +151,7 @@ def fassade_oben():
     """Obere Hälfte ganz aus Glas, davor drei breite LED-Leisten im Zickzack rund um das Stadion."""
     y0, y1, r = (G + TOP) / 2, RAND - .5, FASSADE - .2; ring("glas", (r, y0), (r, y1))
     for i in range(288): t = math.radians(i * 1.25); viereck("metall", pol(t, r, y0), pol(t, r + .22, y0), pol(t, r + .22, y1), pol(t, r, y1))
-    for y in (40.4, 50.3, 54.6, 58.7): ring("metall", (r + .03, y - .07), (r + .03, y + .07))
+    for y in (q for q in (40.4, 50.3, 54.6, 58.7) if q < y1 - .3): ring("metall", (r + .03, y - .07), (r + .03, y + .07))
     ring("metall", (r + .02, EBENE[2] - .6), (r + .02, EBENE[2])); ring("stein", (FASSADE + .3, y1), (FASSADE + .3, RAND)); ring("stein", (FASSADE + .3, RAND), (FASSADE - 1, RAND)); ring("stein", (FASSADE + .3, y1), (r, y1))
     lo, hi = y0 + .15, y1 - .1
     for nr in range(3):
@@ -170,6 +171,7 @@ def tragwerk(S):
         if not mitte: stab("rahmen", pol(t, LADEN[0] - .3, G), pol(t, LADEN[0] - .3, TOP - .3), .7, .7)
         stab("rahmen", pol(t, S_KREIS + .5, TOP - .45), pol(t, FASSADE - .4, TOP - .45), .4, .6); stab("rahmen", pol(t, FASSADE - .6, TOP - 23), pol(t, FASSADE - .6, RAND), .35, .5)
     for y in EBENE[1:]: ring("licht", (125.9, y - .52), (126.6, y - .52), von=4 if y < 30 else 0, bis=356 if y < 30 else 360, schritt=2)
+    if not form.DACH: ring("dachglas", (S_KREIS + .4, TOP - .1), (FASSADE - .9, TOP - .1))            # ohne Dach deckt ein flaches Glasdach die Umläufe
 
 
 # ---------------------------------------------------------------- Räume
@@ -224,7 +226,7 @@ def raum(e, name, art, k0, n):
             K("metall", 1.5, 5.3, 128.6, 129.1, .75, .9); K("metall", -5.3, -1.5, 128.6, 129.1, .75, .9); becken += 11
         elif art == "dienst": K("moebel", -2.5, 2.5, 130.2, 130.9, 0, 1.0); K("polster", -4.8, -3.6, 129.2, 131.8, 0, .45); K("moebel", 3.4, 5, 131.9, 132.5, 0, 2)
     if art == "wc": verteilen(becken)
-    if name: m = k0 + (n - 1) / 2; SCHILDER.append((*am_kreis(m)(0, v - .12, y + hoch - .5), feld(m), min(10.5, .62 * len(name) + 1), .95, name, -1))
+    if name: m = k0 + (n - 1) / 2; SCHILDER.append((*am_kreis(m)(0, v - .12, y + hoch - .5), form.phi(feld(m)), min(10.5, .62 * len(name) + 1), .95, name, -1))
 
 
 def verteilen(n):
@@ -249,7 +251,7 @@ def inseln(S):
                 p = d0 + .4 + r * 2.1; p1 = p + 1.4
                 m, w = (int((u - .9) / .65), .65) if s > 0 and r > 1 else (n, .95); zahl += m        # rechts hinten Urinale, sonst Kabinen
                 for j in range(m + 1): v = s * (u - w * j); q("metall", v, p, v, p + .5 if w < .9 else p1, y + (.6 if w < .9 else .1), y + (1.4 if w < .9 else 2.1))
-        INSELRADIUS[k] = (math.hypot(*S.P(f, d0)), math.hypot(*S.P(f, d1))); verteilen(zahl); WC["inseln"].append((k, f, u)); x, h, z = o(0, d1 + .12, y + 2.7); SCHILDER.append((x, h, z, f, 5.6, .75, "Toiletten", 1)); x, h, z = o(0, d0 - .12, y + 2.7); SCHILDER.append((x, h, z, f, 5.6, .75, "Toiletten", -1))
+        INSELRADIUS[k] = (form.radius(*S.P(f, d0)), form.radius(*S.P(f, d1))); verteilen(zahl); WC["inseln"].append((k, f, u)); x, h, z = o(0, d1 + .12, y + 2.7); SCHILDER.append((x, h, z, f, 5.6, .75, "Toiletten", 1)); x, h, z = o(0, d0 - .12, y + 2.7); SCHILDER.append((x, h, z, f, 5.6, .75, "Toiletten", -1))
 
 
 def besucher(S):
@@ -267,8 +269,8 @@ def besucher(S):
 # ---------------------------------------------------------------- Zahlen, Daten, Prüfung, Plan
 def zahlen():
     felder = {g: sum(n for l in RAEUME for _, a, _, n in l if ART[a] == g) for g, _ in GRUPPEN}; anzahl = {g: sum(1 for l in RAEUME for _, a, _, n in l if ART[a] == g) for g, _ in GRUPPEN}
-    flaeche = PI * ((FASSADE - 1.3) ** 2 - (S_KREIS + .4) ** 2)
-    return dict(felder=felder, anzahl=anzahl, becken=WC["becken"], inseln=len(WC["inseln"]), ring=flaeche, durchmesser=2 * FASSADE, tiefer=FASSADE - S_KREIS - 2.6, tore=len(TORE), leistenlaenge=sum(math.hypot(math.radians(.5) * FASSADE, leisten(1, i / 2 + .5) - leisten(1, i / 2)) for i in range(720)))
+    flaeche = form.flaeche(FASSADE - 1.3) - form.flaeche(S_KREIS + .4)
+    return dict(felder=felder, anzahl=anzahl, becken=WC["becken"], inseln=len(WC["inseln"]), ring=flaeche, durchmesser=2 * FASSADE, tiefer=FASSADE - S_KREIS - 2.6, tore=len(TORE), leistenlaenge=sum(math.hypot(math.radians(.5) * FASSADE * form.MASSSTAB, leisten(1, i / 2 + .5) - leisten(1, i / 2)) for i in range(720)))
 
 
 def blicke():
@@ -289,23 +291,23 @@ def pruefen(S, ok, z):
     r1 = S.TREPPE_R; r.append(ok(LADEN[0] - .65 - r1 >= 2.4, f"Umlauf zwischen Treppen und Läden {LADEN[0] - .65 - r1:.2f} m, sonst {LADEN[0] - .65 - S_KREIS - .4:.2f} m; Umläufe insgesamt {FASSADE - S_KREIS - 2.6:.1f} m tiefer"))
     for nr, l in enumerate(RAEUME):
         f = [k % 72 for _, _, a, n in l for k in range(a, a + n)]; r.append(ok(len(f) == len(set(f)) and not (nr == 0 and any(tor(k) is not None for k in f)), f"Umlauf {nr + 1}: {len(l)} Räume auf {len(f)} von 72 Feldern, keine Überschneidung"))
-    y = (G + TOP) / 2; r.append(ok(NISCHE[0] + NISCHE[1] + .9 < y - 1.5, f"Stein bis {y - G:.1f} m, Glas darüber {RAND - y:.1f} m bis zum erhöhten Rand; Portalbogen {2 * NISCHE[0]:.1f} m breit, {NISCHE[0] + NISCHE[1] - G:.1f} m hoch"))
+    y = (G + TOP) / 2; r.append(ok(NISCHE[0] + NISCHE[1] + .9 < y - 1.5, f"Stein bis {y - G:.1f} m, Glas darüber {RAND - y:.1f} m bis zum Rand; Portalbogen {2 * NISCHE[0]:.1f} m breit, {NISCHE[0] + NISCHE[1] - G:.1f} m hoch"))
     return all(r)
 
 
 def svg():
     """Die drei Umläufe als Pläne untereinander, Räume nach Art gefärbt."""
-    R = FASSADE; H = 2 * R + 84; W = 2 * R + 96; o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-W / 2:.0f} {-R - 48:.0f} {W:.0f} {3 * H + 12:.0f}" font-family="Helvetica,Arial,sans-serif"><title>Die drei Umläufe</title><rect x="{-W / 2:.0f}" y="{-R - 48:.0f}" width="{W:.0f}" height="{3 * H + 12:.0f}" fill="#f4f1ea"/>']
+    R = FASSADE; H = 2 * R + 84; W = 2 * form.pol(0, R, 0)[0] + 96; o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-W / 2:.0f} {-R - 48:.0f} {W:.0f} {3 * H + 12:.0f}" font-family="Helvetica,Arial,sans-serif"><title>Die drei Umläufe</title><rect x="{-W / 2:.0f}" y="{-R - 48:.0f}" width="{W:.0f}" height="{3 * H + 12:.0f}" fill="#f4f1ea"/>']
     hexe = lambda c: "#%02x%02x%02x" % tuple(round(v * 255) for v in FARBEN[c])
     for nr, (l, titel) in enumerate(zip(RAEUME, ("Unterer Umlauf, ebenerdig", "Mittlerer Umlauf, 17 m höher", "Oberer Umlauf, 34 m höher"))):
-        c = nr * H; pt = lambda k, r: f"{r * math.cos(feld(k)):.1f},{c + r * math.sin(feld(k)):.1f}"; bogen = lambda a, b, r0, r1: " ".join([pt(a + (b - a) * i / 8, r1) for i in range(9)] + [pt(b - (b - a) * i / 8, r0) for i in range(9)])
-        o.append(f'<circle cy="{c:.1f}" r="{R}" fill="#e2ddd0" stroke="#555" stroke-width="1"/><circle cy="{c:.1f}" r="{S_KREIS}" fill="#cfd8d2" stroke="#888" stroke-width=".5"/><text y="{c - 6:.1f}" font-size="11" font-weight="700" text-anchor="middle" fill="#222">{titel}</text>')
+        c = nr * H; pt = lambda k, r: (lambda p: f"{p[0]:.1f},{c + p[1]:.1f}")(form.ort(feld(k), r)); bogen = lambda a, b, r0, r1: " ".join([pt(a + (b - a) * i / 8, r1) for i in range(9)] + [pt(b - (b - a) * i / 8, r0) for i in range(9)]) if b - a < 72 else " ".join(pt(i / 5, r0) for i in range(360))
+        o.append(f'<polygon points="{bogen(0, 72, R, R)}" fill="#e2ddd0" stroke="#555" stroke-width="1"/><polygon points="{bogen(0, 72, S_KREIS, S_KREIS)}" fill="#cfd8d2" stroke="#888" stroke-width=".5"/><text y="{c - 6:.1f}" font-size="11" font-weight="700" text-anchor="middle" fill="#222">{titel}</text>')
         for k in range(1, 72, 2): o.append(f'<polygon points="{bogen(k - .42, k + .42, 119.9, 124.9)}" fill="#c4552d"/>')
         for name, a, k, n in l:
             o.append(f'<polygon points="{bogen(k - .49, k + n - .51, 126.8, R)}" fill="{hexe("r_" + ART[a])}" stroke="#fff" stroke-width=".4"/>')
-            if name and a != "wc": m = k + (n - 1) / 2; g = math.degrees(feld(m)) % 360; u = 90 < g < 270; o.append(f'<text transform="translate({pt(m, R + 2.5)}) rotate({g + 180 * u:.1f})" y="1.3" font-size="4" text-anchor="{"end" if u else "start"}" fill="#222">{name}</text>')
+            if name and a != "wc": m = k + (n - 1) / 2; g = math.degrees(form.phi(feld(m))) % 360; u = 90 < g < 270; o.append(f'<text transform="translate({pt(m, R + 2.5)}) rotate({g + 180 * u:.1f})" y="1.3" font-size="4" text-anchor="{"end" if u else "start"}" fill="#222">{name}</text>')
         if nr == 0:
-            for t in TORE: o.append(f'<text x="{(R - 5) * math.cos(feld(t)):.1f}" y="{c + (R - 5) * math.sin(feld(t)) + 1.5:.1f}" font-size="4.6" font-weight="700" text-anchor="middle" fill="#222">{"Portal" if t == 0 else f"Tor {TORE.index(t) + 1}"}</text>')
+            for t in TORE: o.append(f'<text x="{form.ort(feld(t), R - 5)[0]:.1f}" y="{c + form.ort(feld(t), R - 5)[1] + 1.5:.1f}" font-size="4.6" font-weight="700" text-anchor="middle" fill="#222">{"Portal" if t == 0 else f"Tor {TORE.index(t) + 1}"}</text>')
             for k, f, u in WC["inseln"]: o.append(f'<polygon points="{bogen(k - .32, k + .32, INSELRADIUS[k][0], INSELRADIUS[k][1])}" fill="{hexe("r_wc")}"/>')
         for i, (g, n) in enumerate((*GRUPPEN, ("treppe", "Treppen"))): x, y = -72 + 82 * (i % 2), c + 6 + 9 * (i // 2); o.append(f'<rect x="{x}" y="{y:.1f}" width="5" height="5" fill="{"#c4552d" if g == "treppe" else hexe("r_" + g)}"/><text x="{x + 7}" y="{y + 4.4:.1f}" font-size="4.6" fill="#222">{n}</text>')
     return "\n".join(o + ["</svg>"])

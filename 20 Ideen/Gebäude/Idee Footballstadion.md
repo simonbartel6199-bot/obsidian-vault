@@ -50,10 +50,14 @@ tags: [idee]
 
 „Und ein unterirdisches Parkhaus am Bahnhof. Der Bahnhof bekommt die selbe Architektur wie der Rest im Park“ (Simon, 31.12.2026)
 
-## Stand
-Fest ist, was oben in Simons Worten steht. Mit 67.263 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau, Videowand, Fassade, die Umläufe mit ihren Räumen, das Dach, die Seitenlinien, das Treppenlicht, das Untergeschoss mit Spielertunneln, Umkleiden und Betriebsräumen, die Parkanlage ringsum, der Bahnhof mit Parkhaus und die Haltestelle. „Erstmal ohne Dach“ ist damit überholt. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
+„Passt alles. Jetzt erstellen wir 3 Alternativen: einmal das Runde ohne Dach, einmal mehr als oval wie am Anfang  mit Dach und ohne doch. Dabei soll die glatte Kante oben erhalten bleiben. Dementsprechend müssen die Ränge und Sitzplätze angepasst werden damit die Form der Tribüne erhalten bleiben“ (Simon, 31.12.2026)
 
-3D-Ansicht: [Footballstadion in 3D](https://claude.ai/artifact/UGogtUW82KsXkbNtv2wdSr) (privat, nur mit Simons Konto). Wer dort auf einen Platz tippt, sitzt darauf.
+## Stand
+Fest ist, was oben in Simons Worten steht. Mit 67.263 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau, Videowand, Fassade, die Umläufe mit ihren Räumen, das Dach, die Seitenlinien, das Treppenlicht, das Untergeschoss mit Spielertunneln, Umkleiden und Betriebsräumen, die Parkanlage ringsum, der Bahnhof mit Parkhaus und die Haltestelle. Dazu gibt es drei Alternativen: rund ohne Dach, oval mit Dach und oval ohne Dach. Alle Abschnitte beschreiben das runde Stadion mit Dach, was anders ist, steht unter „Alternativen“. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
+
+3D-Ansicht: [Footballstadion in 3D](https://claude.ai/artifact/UGogtUW82KsXkbNtv2wdSr) (privat, nur mit Simons Konto). Wer dort auf einen Platz tippt, sitzt darauf. Unten links wechselt man zwischen den vier Fassungen.
+
+![[Footballstadion Fassungen.jpg]]
 
 ![[Footballstadion Grundriss.svg]]
 
@@ -64,6 +68,38 @@ Fest ist, was oben in Simons Worten steht. Mit 67.263 Plätzen liegt der Entwurf
 ![[Footballstadion Untergeschoss.svg]]
 
 ![[Footballstadion Park.svg]]
+
+## Alternativen *(Entwurf)*
+| | Rund mit Dach | Rund ohne Dach | Oval mit Dach | Oval ohne Dach |
+|---|---|---|---|---|
+| Plätze | 67.263 | 67.263 | 66.387 | 66.387 |
+| Größe mit Fassade | 269 m | 269 m | 295 × 257 m | 295 × 257 m |
+| Tribüne | 240 m | 240 m | 265 × 225 m | 265 × 225 m |
+| Oberkante über dem Gelände | 55 m | 50 m | 54 m | 50 m |
+| Überdachte Plätze | 88 % | keine | 86 % | keine |
+
+**Was in allen vier gleich ist:** Der Rand der Tribüne liegt rundherum auf einer Höhe. Logenbau und Videowand füllen die Senken hinter den Endzonen. Die Reihen reichen bis dicht ans Feld, Steigung und Sicht bleiben gleich. Auch Park, Bahnhof und Untergeschoss gehören zu jeder Fassung.
+
+**Oval**
+- **Form:** 38 m länger als breit, aus vier Bögen, die glatt ineinander übergehen. Eine gerade Stelle gibt es nicht.
+- **Ränge:** An den Längsseiten bleibt es bei 88 Reihen, hinter den Endzonen bei 63. Nur so bleibt der Schwung der Tribüne gleich und die Kante oben glatt. Es fallen 876 Plätze weg, alle in den obersten Reihen an den Enden der Längsseiten.
+- **Terrasse:** Sie entfällt fast ganz, an der Mittellinie bleiben 3 m. Die obersten Reihen reichen hier bis an den Rand.
+- **Hinter den Endzonen:** Hier ist zwischen Tribüne und Fassade mehr Platz. Die Umläufe sind dort tiefer.
+- **Videowand:** 291 m lang, in der Mitte 15,5 m hoch. Der LED-Schirm bleibt 58 m breit, der Logenbau hat 66 Logen.
+- **Kommentatoren:** Der Riegel ist 21,8 m breit. Er ragt 3 m über den Umlauf und hat einen eigenen Aufzug.
+- **Dach:** folgt dem Oval, ebenso die Öffnung mit 153 × 115 m und der LED-Ring mit 138 × 100 m.
+
+**Ohne Dach**
+- **Rand:** Die Erhöhung um 4 m entfällt, sie war nur für das Dach da. Die Fassade endet damit auf der Höhe der Tribüne.
+- **Flutlicht:** Die 288 Strahler sitzen in einem schmalen Lichtband, das auf dem inneren Rand rundherum läuft und überall gleich hoch ist. Masten gibt es keine. Gerechnet mit 170.000 Lumen je Strahler sind es im Mittel rund 2.900 Lux, die dunkelste Stelle hat 75 % davon.
+- **Umläufe:** Über dem Ring zwischen Tribüne und Fassade liegt ein flaches Glasdach, damit die Läden trocken bleiben.
+- **LED-Ring:** entfällt, weil er am Dach hängt. Spielstand und Statistiken zeigen Videowand und LED-Schirm.
+
+![[Footballstadion Oval Grundriss.svg]]
+
+![[Footballstadion Oval Schnitt.svg]]
+
+![[Footballstadion ohne Dach Schnitt.svg]]
 
 ## Form *(Entwurf)*
 Von oben ist das Stadion ein genauer Kreis. Die Tribüne misst 240 m, mit Umläufen und Fassade sind es 269 m. Innen folgen die Reihen weiter dem langen Feld und reichen bis dicht heran.
@@ -271,6 +307,7 @@ Sie sitzen oben an einer Längsseite, genau an der Mittellinie. Der Riegel erset
 - **Im Boden:** Der Rasen liegt 11,2 m unter dem Gelände. So geht es ebenerdig auf den unteren Umlauf.
 
 ## Grenzen
+- **Alternativen:** Im Oval bleiben vor der Fassade an den Schmalseiten 12 m frei, bis die Bäume und Beete des Vorplatzes beginnen, im runden Stadion sind es 26 m. Ohne Dach sind Blendung durch das tief sitzende Flutlicht, Wind, Regen auf den Rängen und die Last des Glasrings nicht gerechnet. Alle weiteren Grenzen gelten auch dort.
 - **Steilheit:** In Deutschland dürfen Stufen höchstens 19 cm hoch sein (Wert aus der Notiz zum Fußballstadion übernommen). Dort ginge es nur bis rund 35°.
 - **Höhe:** Von den obersten Reihen der Längsseiten sind es 88 Reihen bis ganz nach unten. Zum oberen Umlauf führen Rolltreppen und Aufzüge.
 - **Vordere Reihen:** Die erste Reihe liegt 0,9 m über dem Rasen. Wer vor der Bankzone sitzt, schaut teilweise gegen stehende Spieler. Höher ginge es nur mit steileren Reihen oder mehr Abstand.
@@ -309,7 +346,8 @@ Die Rotunde von Ohio ist laut Quelle nach der Kuppel des Pantheons gestaltet. Di
 **Für den Bahnhof:** Der S-Bahnhof am Olympiastadion in Berlin hat neben dem normalen Bahnsteig vier weitere, die als Kopfbahnsteige nur bei Großveranstaltungen genutzt werden. Er schafft 40.000 Fahrgäste in der Stunde.
 
 ## Dateien
-- `Footballstadion Modell/stadion.py` ist die Quelle. Ohne Zusatz baut es Modell, Pläne und 3D-Ansicht, mit `--pruefen` rechnet es Plätze, Abstände und Sicht nach.
+- `Footballstadion Modell/stadion.py` ist die Quelle. Ohne Zusatz baut es Modell und Pläne des runden Stadions mit Dach, `--oval` und `--ohne-dach` bauen die Alternativen. Mit `--pruefen` rechnet es Plätze, Abstände und Sicht der gewählten Fassung nach.
+- `Footballstadion Modell/ansicht.py` baut alle vier Fassungen und die 3D-Ansicht zum Umschalten. `form.py` legt fest, ob das Stadion ein Kreis oder ein Oval ist.
 - `Footballstadion Modell/umlaeufe.py` enthält Fassade, Umläufe und Raumliste und wird von `stadion.py` aufgerufen. `schmuck.py` daneben enthält die Verzierungen, `dach.py` das Dach mit Flutlicht und LED-Ring, `seitenlinie.py` alles an den Seitenlinien, `untergeschoss.py` Tunnel, Rampe und alle Räume auf Höhe des Rasens, `park.py` die Parkanlage, `bahnhof.py` Bahnhof, Parkhaus und Haltestelle.
 - `Footballstadion Modell/Footballstadion.glb` ist das 3D-Modell ohne Sitze. Auch Bäume, Laternen, Bänke, Blumen, Zaun und die Autos im Parkhaus setzt erst die 3D-Ansicht ein.
 
