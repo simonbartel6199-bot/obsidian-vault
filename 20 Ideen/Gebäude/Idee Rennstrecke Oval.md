@@ -66,8 +66,12 @@ tags: [idee]
 
 „https://www.nascar.com/gallery/best-paint-schemes-from-the-2026-nascar-season/ gib den nascars liveris von dieser Seite. Dazu die aus dem Anhang. Versuche sie so genau wie möglich nachzumachen. Inklusive der Sponsoren Namen“ (Simon, 31.12.2026, mit sieben Bildern)
 
+„Gibt’s baulich noch was fehlendes an der Strecke?“ (Simon, 31.12.2026)
+
+„Alle“ (Simon, 31.12.2026, zu Claudes fünf Vorschlägen: Spotterstand, Rollstuhlplätze und Aufzüge, Lautsprecher, Saal für die Fahrerbesprechung, Müllhof und Tonnen)
+
 ## Stand
-Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Tribünen, Licht, weitere Videowände und das Leben im Infield sind nach dem Vorschlag gebaut und von Simon angenommen; der Infield-Kurs bleibt nachts dunkel. Auch Parkplätze, Zufahrten und Eingänge sowie Sicherheit, Betriebshof und Verwaltung mit Museum sind nach dem freigegebenen Vorschlag gebaut. Dazu gekommen sind Fernsehen, Versorgung der Zuschauer, Sicherheitszentrale, Strom und Wasser sowie Camping vor den Toren. Auf eine zweite Strecke (Kurzoval oder Dragstrip) verzichtet Simon. Was dort über den Vorschlag hinausgeht, ist mit *(Entwurf)* markiert. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
+Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Tribünen, Licht, weitere Videowände und das Leben im Infield sind nach dem Vorschlag gebaut und von Simon angenommen; der Infield-Kurs bleibt nachts dunkel. Auch Parkplätze, Zufahrten und Eingänge sowie Sicherheit, Betriebshof und Verwaltung mit Museum sind nach dem freigegebenen Vorschlag gebaut. Dazu gekommen sind Fernsehen, Versorgung der Zuschauer, Sicherheitszentrale, Strom und Wasser sowie Camping vor den Toren, danach Spotterstand, Rollstuhlplätze mit Aufzügen, Lautsprecher, Fahrersaal und Müllhof. Auf eine zweite Strecke (Kurzoval oder Dragstrip) verzichtet Simon. Was dort über den Vorschlag hinausgeht, ist mit *(Entwurf)* markiert. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
 ![[Lageplan.svg]]
 
@@ -123,7 +127,10 @@ Wie auf amerikanischen Ovalen ist die Boxengasse offen und hat keine Boxengebäu
 | 11 | Hubschrauberlandeplatz | 26 × 26 m | | beim Care Center |
 | 12, 13 | Sanitärhaus Ost und West | je 14 × 7 m | 3,5 m | West beim Fahrerlager der Rahmenserien |
 | 14 | Anzeigeturm | 3,2 × 3,2 m | 33,6 m | an der Boxenausfahrt, dunkel mit gelben Anzeigen |
-| 15 | Videowand | 61 × 4 m | Bild von 9 bis 33,4 m | Bild 61 × 24,4 m zur Zielgeraden, auf Stützen |
+| 15 | Fahrersaal | 30 × 18 m | 5 m | ein großer Raum mit Vordach, Schild „Fahrerbesprechung“ *(Entwurf)* |
+| 16 | Videowand | 61 × 4 m | Bild von 9 bis 33,4 m | Bild 61 × 24,4 m zur Zielgeraden, auf Stützen |
+
+**Fahrersaal.** Hier treffen sich Fahrer und Crewchefs vor dem Rennen mit der Rennleitung. 540 m² reichen nach dem Vorbild Las Vegas für rund 300 Personen. Er steht zwischen Garage A und Victory Lane.
 
 **Lage der Videowand.** Ihre Mitte liegt genau auf der verlängerten Start-Ziel-Linie (im Boxenplan gestrichelt), das Bild steht im rechten Winkel dazu. Sie steht im Grünstreifen zwischen dem Hof hinter den Boxen und dem Infield-Kurs, zur Fahrbahn bleiben rund 12 m.
 
@@ -224,18 +231,29 @@ Er liegt innen zwischen T3 und T4, nördlich des Tunnels, auf 52 × 126 m. Eine 
 - **Lager:** Tank, Ersatzteile für Schutzwand, Zaun und Reifenstapel.
 
 ## Tribünen
-Zusammen rund **61.000 Sitzplätze**, gerechnet mit 50 cm je Sitz und 12 % für Treppen und Gänge.
+Zusammen rund **58.500 Plätze**, gerechnet mit 50 cm je Sitz und 12 % für Treppen und Gänge. Vor dem Einbau der Rollstuhlplätze waren es rund 61.200; die Podeste und ihre Zugänge ersetzen Sitzreihen.
 
 | Bau | Lage | Maße | Plätze |
 |---|---|---|---|
-| Haupttribüne | außen an der Zielgeraden, 14 m hinter der Mauer | 620 m lang, 48 Reihen, 40 m tief, letzte Reihe auf 24 m | rund 52.400 |
+| Haupttribüne | außen an der Zielgeraden, 14 m hinter der Mauer | 620 m lang, 48 Reihen, 40 m tief, letzte Reihe auf 24 m | rund 50.200 |
 | Logen | über der Haupttribüne | zwei Etagen, Dach auf 34 m | nicht mitgezählt |
 | Rennleitung und Sprecher | Kanzel auf dem Logendach, genau über Start/Ziel | 28 m breit, bis 39 m hoch | |
-| Tribüne Gegengerade | außen, mittig | 200 m lang, 25 Reihen, ohne Dach | rund 8.800 |
+| Tribüne Gegengerade | außen, mittig | 200 m lang, 25 Reihen, ohne Dach | rund 8.300 |
 | Terrasse | außen an Kurve 3 | 130 m, zwei Ebenen auf 7,5 und 10,8 m, Rampe an der Rückseite | 48 Wohnmobile |
 
 - **Fangzaun:** rund ums ganze Oval, 6,5 m über der Mauer, oben zur Strecke geneigt, Pfosten alle 6 m.
 - **Vorplätze** mit Imbiss- und Fanständen hinter beiden Tribünen *(Entwurf)*.
+
+### Spotterstand
+Steg auf dem Logendach, 27 m lang, zwei Stufen mit zusammen 44 Plätzen, neben der Kanzel der Rennleitung. Von hier sehen die Spotter die ganze Strecke und sprechen über Funk mit ihren Fahrern. Zugang über eine Treppe vom Dach *(Entwurf)*.
+
+### Rollstuhlplätze und Aufzüge
+- **Plätze:** 328, davon 272 auf der Haupttribüne in zwei Höhen und 56 an der Gegengerade, jeder mit einem Begleitplatz daneben. Die Zahl folgt der amerikanischen Regel: 36 Plätze und einer mehr je 200 Sitze über 5.000.
+- **Sicht:** Die Podeste liegen so hoch, dass man über stehende Zuschauer davor hinweg auf die Bahn sieht. Verdeckt bleiben nur die ersten rund 21 m vor der Mauer auf der eigenen Seite.
+- **Aufzüge:** zehn Türme mit je zwei Kabinen, acht hinter der Haupttribüne und zwei an der Gegengerade. Lage und Aussehen sind *(Entwurf)*.
+
+### Lautsprecher
+370 Stück: am Logendach, auf Masten hinter der Gegentribüne, auf den Vorplätzen und an 29 Masten von 8 m im Infield. Zahl und Abstände sind *(Entwurf)*. In der 3D-Ansicht machen sie noch keinen Ton.
 
 ## Eingänge, Parkplätze und Zufahrten
 Gebaut nach dem Vorschlag, den Simon freigegeben hat. Genaue Lage, Maße der Bauten und Farben sind *(Entwurf)*.
@@ -257,7 +275,7 @@ Sie stehen östlich der Akkreditierung an der Straße zwischen Toren und Parkpl�
 - **Vorplatz:** Fahnen, Bäume und ein Rennwagen mit der Nr. 1 auf einem Sockel. Daneben ein Parkplatz für Besucher.
 
 ### Parkplätze
-Bei vollem Haus und 2,5 Personen je Auto braucht es rund 24.500 Stellplätze. Gebaut sind **25.416** auf 67 ha.
+Bei vollem Haus und 2,5 Personen je Auto braucht es rund 23.400 Stellplätze. Gebaut sind **25.416** auf 67 ha.
 
 | Feld | Lage | Belag | Autos |
 |---|---|---|---|
@@ -280,8 +298,13 @@ Bei vollem Haus und 2,5 Personen je Auto braucht es rund 24.500 Stellplätze. Ge
 Haus für Polizei, Ordner und Verkehrsleitung westlich des Vorplatzes, 48 × 22 m, drei Geschosse. Auf dem Dach sitzt die Leitstelle mit Glas nach allen Seiten, daneben steht ein Funkmast von 40 m. Zum Hof gehören eine Gerätehalle, Streifenwagen, fünf Rettungswagen und Platz für den Appell der Ordner. Größe und Ausstattung sind *(Entwurf)*.
 
 ### Toiletten und Erste Hilfe
-- **Toiletten:** Für 61.177 Zuschauer, je zur Hälfte Damen und Herren, ergibt die europäische Empfehlung 2.021 Toiletten und Urinale. 584 davon passen in acht Häuser auf den Vorplätzen, sechs an der Haupttribüne und zwei an der Gegengerade. Die übrigen 1.437 liegen unter den Rängen; im Modell sieht man davon nur Türen und Schilder *(Entwurf)*.
-- **Erste Hilfe:** acht Stationen, je eine neben jedem Toilettenhaus, also eine für rund 7.650 Zuschauer. Die Empfehlung ist eine für 5.000 bis 10.000.
+- **Toiletten:** Für 58.538 Zuschauer, je zur Hälfte Damen und Herren, ergibt die europäische Empfehlung 1.932 Toiletten und Urinale. 584 davon passen in acht Häuser auf den Vorplätzen, sechs an der Haupttribüne und zwei an der Gegengerade. Die übrigen 1.348 liegen unter den Rängen; im Modell sieht man davon nur Türen und Schilder *(Entwurf)*.
+- **Erste Hilfe:** acht Stationen, je eine neben jedem Toilettenhaus, also eine für rund 7.300 Zuschauer. Die Empfehlung ist eine für 5.000 bis 10.000.
+
+### Müllhof und Tonnen
+- **Müllhof:** 56 × 56 m im Westen an der Weststraße, südlich vom Technikhof, eingezäunt, mit Pressen, Containern und Müllwagen. Im Umgebungsplan ist er mit L bezeichnet.
+- **Menge:** An einem ausverkauften Renntag fallen rund 40 t an, geschätzt mit 1,5 Pfund (0,68 kg) je Zuschauer.
+- **Tonnen:** 1.107 auf dem Gelände, also mehr als eine je 56 Zuschauer. Dieses Verhältnis stammt vom Daytona 500. Größe und Ausstattung sind *(Entwurf)*.
 
 ### Camping Nord
 1.408 Plätze zu je 6,1 × 12,2 m hinter den Parkplätzen im Norden, davon 124 für Zelte. Dazu vier Duschhäuser, ein Laden, ein Platzhaus und 132 mobile Toiletten. Die Wege sind geschottert, die Einfahrt liegt in der Mitte an der Verlängerung der mittleren Straße zwischen den Parkplätzen N2 und N3 *(Entwurf)*.
@@ -547,6 +570,11 @@ Kein Kanon, nur zur Orientierung.
 - **Übertragungshof:** 17 bis 18 Lastwagen in Daytona 2007, [CBS](http://cbsnews.com/news/new-nascar-on-track-technology-a-hit); über 50 Kameras und 20 Meilen Kabel in Kansas, [KSHB](http://kshb.com/news/region-kansas/kck/fans-pack-kansas-speedway-for-nascar-weekend); Satellitenantennen, Büros und Kantine, [New York Times](https://nytimes.com/2011/07/10/arts/television/nascar-pumps-up-the-volume-for-tv-viewers.html)
 - **Toiletten und Erste Hilfe:** je 1.000 Zuschauer 33 Toiletten für Damen, 7 Toiletten und 26 Urinale für Herren; eine Station für 5.000 bis 10.000 Zuschauer, [CEN/TR 13200-2](https://standards.iteh.ai/catalog/standards/cen/ba6bb605-1b19-49ba-a8c9-315afcff35ed/cen-tr-13200-2-2005). Texas hat 1.656 Toiletten für Damen und 843 für Herren, [Track Facts](http://texasmotorspeedway.com/about-texas-motor-speedway/track-facts)
 - **Sicherheitszentrale:** New Hampshire hat ein eigenes Security Center und einen Wassertank mit 420.000 Gallonen (1.590 m³). [Baugeschichte](https://nhms.com/about/nhms/construction-log)
+- **Spotterstand:** in Michigan 5 × 200 Fuß (1,5 × 61 m) hoch über der Zielgeraden, rund 40 Spotter nebeneinander. [NASCAR](https://www.nascar.com/news-media/2016/10/27/nascars-spotters-drivers-eyes-in-the-sky-and-so-much-more/)
+- **Rollstuhlplätze:** Zahl nach [ADA 221.2.1](https://www.corada.com/documents/2010ADAStandards/221-2-1), Maße und Sicht nach [Abschnitt 802](https://www.corada.com/documents/aba-pg-v2/802). **Aufzüge:** Daytona hat 17 bei 101.500 Sitzen. [Daytona Rising](https://www.daytonainternationalspeedway.com/daytona-rising/)
+- **Lautsprecher:** Daytona hat 295 an der Tribüne und 2.791 in den Fanbereichen. [Sports Video Group](https://www.sportsvideo.org/2016/02/19/daytona-500s-new-home-has-robust-new-sound-system/)
+- **Fahrersaal:** Las Vegas 6.000 Quadratfuß (557 m²) für 300 Personen, daher die Größe hier, [Las Vegas](https://www.lvms.com/documents/lvms-corporate-sales-deck.pdf); Talladega 5.670 Quadratfuß, [Talladega](https://www.talladegasuperspeedway.com/facility-rentals/)
+- **Müll:** 1,5 Pfund je Zuschauer ist eine Faustregel für Stadien, [Prime Dumpster](https://www.primedumpster.com/dumpsters/how-much-trash-does-a-stadium-produce/); beim Daytona 500 standen 3.000 Tonnen bei 168.000 Sitzen, [Waste360](https://www.waste360.com/industry-insights/big-events-mean-big-trash)
 - **Wasserturm:** Chicagoland hat einen mit 1 Million Gallonen (3.785 m³) auf mehreren Stützen, [Tnemec](https://tnemec.com/projects/joliet-speedway-water-storage-tank); der in Fontana war 125 Fuß (38 m) hoch, [Fontana Herald News](https://fontanaheraldnews.com/news/auto-club-speedway-officials-create-special-display-to-commemorate-the-legacy-of-kaiser-steel-in/article_49e2bb27-26f7-59ce-a4e4-a4c73fdf494f.html)
 - **Camping vor den Toren:** Texas hat 5.254 Plätze außen (Track Facts, siehe oben); Plätze von 20 × 40 Fuß, mobile Toiletten, Duschhaus und Laden, [Texas](https://texasmotorspeedway.com/camping/unreserved-camping)
 - **Rechenwerte für den Verkehr:** [2,5 Personen je Auto](https://ops.fhwa.dot.gov/publications/fhwaop04010/chapter5_03.htm) und [900 Autos je Spur und Stunde](https://ops.fhwa.dot.gov/publications/fhwaop04010/chapter6_04.htm), beide von der US-Straßenbehörde.
@@ -565,6 +593,7 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 | `aussen.py` | Eingänge, Parkplätze, Zufahrten, Verwaltung und Museum; eigener Block `MASSE` |
 | `aussen.js` | parkende Autos, Schilder, Bäume, Traktorbahnen, Verkehr |
 | `versorgung.py` | Übertragungshof, Kameratürme und Kräne, Toiletten, Erste Hilfe, Sicherheitszentrale, Technikhof, Regenbecken und Camping Nord; eigener Block `MASSE`. Prüft jeden Bau gegen alles, was schon steht |
+| `ergaenzung.py` | Spotterstand, Rollstuhlplätze, Aufzüge, Lautsprecher, Fahrersaal, Müllhof und Tonnen; eigener Block `MASSE`. Läuft nach `versorgung.py` |
 | `versorgung.js` | Wohnmobile und Zelte auf dem Camping Nord |
 | `ton.js` | Motorklang |
 | `runde.py` | Ideallinie und Tempo der Mitfahrt, wird von `rennstrecke.py` benutzt |

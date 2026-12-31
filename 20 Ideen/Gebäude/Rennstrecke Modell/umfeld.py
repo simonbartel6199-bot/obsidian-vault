@@ -4,12 +4,14 @@ Wird von rennstrecke.py benutzt. Geändert wird nur der Block MASSE.
 s = Weg auf der Mittellinie ab Start/Ziel, e = Abstand nach außen ab der Außenseite der Mauer, z = Höhe.
 """
 import math, random
-import aussen, sicherheit, versorgung
+import aussen, sicherheit, versorgung, ergaenzung
 
 # ---------------------------------------------------------------- MASSE
-HAUPT = dict(laenge=620.0, reihen=48, e=14.0, z=3.0, tief=.84, stufe=(.34, .54))   # Haupttribüne an der Zielgeraden
-GEGEN = dict(laenge=200.0, reihen=25, e=14.0, z=3.0, tief=.84, stufe=(.36, .44))   # Tribüne an der Gegengeraden
+HAUPT = dict(laenge=620.0, reihen=48, e=14.0, z=3.0, tief=.84, stufe=(.34, .54), rolli=dict(reihen=(17, 31), zahl=8, paare=17))   # Haupttribüne an der Zielgeraden
+GEGEN = dict(laenge=200.0, reihen=25, e=14.0, z=3.0, tief=.84, stufe=(.36, .44), rolli=dict(reihen=(12,), zahl=4, paare=14))   # Tribüne an der Gegengeraden
 SITZ, GAENGE = .50, .12         # Sitzbreite; Anteil der Treppen und Gänge
+# rolli: Podeste für Rollstühle; erste der drei Reihen, die ein Podest ersetzt, Podeste je Reihe, Plätze (Rollstuhl und Begleitung) je Podest
+ROLLI_PAAR, ROLLI_TOR = 1.5, 3.0     # Breite je Rollstuhl mit Begleitplatz; Breite des Zugangs dahinter
 LOGEN_ETAGEN, LOGEN_HOEHE = 2, 3.7
 RENNLEITUNG = 28.0              # Breite der Kanzel auf dem Dach, mittig über Start/Ziel
 ZAUN_HOEHE, ZAUN_FELD = 6.5, 6.0    # über der Mauerkrone; Pfostenabstand
@@ -40,7 +42,7 @@ class Umfeld:
         self.s_t3 = R.OVAL_LAENGE - (R.A + R.UEBERGANG + R.C * .78)
         self.strasse = self.weich([(-340, -86), (-358, -62), (-371, -20), (-373, 30), (-358, 78), (-322, 102), (-240, 96), (-120, 90), (-84, 104), (-78, 118)])
         self.apron = [R.quer(s, R.innen(s) + R.APRON)[:2] for s in R.linie(0, R.OVAL_LAENGE, 6)[:-1]]
-        self.stellplaetze(); self.aussen = aussen.Aussen(self); self.versorgung = versorgung.Versorgung(self)
+        self.stellplaetze(); self.aussen = aussen.Aussen(self); self.versorgung = versorgung.Versorgung(self); self.ergaenzung = ergaenzung.Ergaenzung(self)
 
     # ---- Werkzeuge
     def p(self, s, e, z): return self.R.quer(s, -(self.R.innen(s) + self.R.MAUER_DICKE + self.sicherheit.rueck(s) + e), z)
@@ -78,19 +80,45 @@ class Umfeld:
         r = self.zufall; self.menschen.append([round(x, 1), round(y, 1), round(z, 2), round(r.random() * 6.28, 1), r.randrange(8)])
 
     # ---- Tribünen
+    def podeste(self, m):
+        """Podeste für Rollstühle: (s Mitte, halbe Länge in s, halbe Breite des Zugangs in s, Reihe, e vorn, Höhe des Bodens)."""
+        R, q = self.R, m["rolli"]; a, b = m["stufe"]; n = m["reihen"]; o = []
+        for r0 in q["reihen"]:
+            e = m["e"] + r0 * m["tief"]; z = m["z"] + sum(a + (b - a) * r / (n - 1) for r in range(r0 + 2))
+            k = (R.BOGENRADIUS_ZIEL + R.B2 + e) / R.BOGENRADIUS_ZIEL if m is HAUPT else 1; h = (q["paare"] * ROLLI_PAAR + .6) / 2 / k
+            for i in range(q["zahl"]):
+                s = (i - 3.5) * (2 * self.s_haupt - 70) / 7 if m is HAUPT else R.OVAL_LAENGE / 2 - 75 + 50 * i
+                o.append((s, h, ROLLI_TOR / 2 / k, r0, e, z))
+        return o
+
+    @staticmethod
+    def ohne(T, luecken):
+        """Schneidet Lücken aus einer Folge von s-Werten und gibt die übrigen Stücke zurück."""
+        o = [T]
+        for c, h in luecken:
+            neu = []
+            for t in o:
+                if c + h <= t[0] or c - h >= t[-1]: neu.append(t); continue
+                l, r = [s for s in t if s < c - h - .3] + [c - h], [c + h] + [s for s in t if s > c + h + .3]
+                neu += [x for x in (l, r) if len(x) > 1]
+            o = neu
+        return o
+
     def tribuene(self, name, s0, s1, m):
         R, S = self.R, self.R.linie(s0, s1, 10); n = m["reihen"]; e, z = m["e"], m["z"]; a, b = m["stufe"]
         self.streifen(name, R.BETON, S, (e, -.3), (e, z))
-        bloecke = [S[i:i + 4] for i in range(0, len(S) - 1, 3)]; anfang = z
+        bloecke = [S[i:i + 4] for i in range(0, len(S) - 1, 3)]; anfang = z; P = self.podeste(m)
         for r in range(n):
+            luecken = [(q[0], q[1] if r < q[3] + 3 else q[2]) for q in P if q[3] <= r < q[3] + 9]
             h = a + (b - a) * r / (n - 1)
             self.streifen(name, (.60, .61, .62), S, (e, z), (e + m["tief"], z)); self.streifen(name, (.52, .53, .55), S, (e + m["tief"], z), (e + m["tief"], z + h))
             for k, B in enumerate(bloecke):
                 if len(B) < 2: continue
                 f = (BLAU, (.78, .20, .17), (.80, .81, .82))[(k + (r // 9) * 2) % 3]
                 T = [B[0] + .8] + B[1:-1] + [B[-1] - .8]
-                self.streifen(name + " Sitze", f, T, (e + .38, z + .42), (e + .78, z + .46))
-                self.streifen("Publikum", (.6, .5, .45), T, (e + .50, z + .36), (e + .56, z + 1.36))
+                for T in self.ohne(T, luecken):
+                    self.streifen(name + " Sitze", f, T, (e + .38, z + .42), (e + .78, z + .46))
+                    self.streifen("Publikum", (.6, .5, .45), T, (e + .50, z + .36), (e + .56, z + 1.36))
             e += m["tief"]; z += h
         for s in (s0, s1):         # Seitenwände
             q = [self.p(s, m["e"], -.3), self.p(s, e, -.3), self.p(s, e, z), self.p(s, m["e"], anfang)]
@@ -98,7 +126,7 @@ class Umfeld:
         self.streifen(name + " Gelaender", STAHL, S, (e, z), (e, z + 1.1))
         self.streifen(name + " Gelaender", STAHL, S, (m["e"] - .1, anfang), (m["e"] - .1, anfang + 1.0))
         meter = sum(math.dist(self.p(a, m["e"], 0), self.p(b, m["e"], 0)) for a, b in zip(S, S[1:]))
-        self.plaetze[name] = int(meter * (1 - GAENGE) / SITZ * n)
+        self.plaetze[name] = int((meter * n - self.weggefallen(m)) * (1 - GAENGE) / SITZ)
         return e, z
 
     def haupttribuene(self):
@@ -403,12 +431,16 @@ class Umfeld:
                 "Freiraum Mauer zu den Tribünen (m)": min(math.dist(p[:2], q[:2]) for p in vorn for q in mauer),
                 "Freiraum neue Videowände (m)": min(min(spalt(a, b) for a in neu for b in um.values()), min(punkt(p, a) for p in inf for a in neu) - kante),
                 "Tunnel, lichte Höhe (m)": min(p[2] for p in t["Tunnel Decke"]) - max(p[2] for p in t["Tunnel Strasse"]),
-                "Brücken, lichte Höhe über dem Kurs (m)": min(p[2] for p in t["Bruecke Deck"]), **self.aussen.messen(t, self.sitze()), **self.sicherheit.messen(t, um), **self.versorgung.messen()}
+                "Brücken, lichte Höhe über dem Kurs (m)": min(p[2] for p in t["Bruecke Deck"]), **self.aussen.messen(t, self.sitze()), **self.sicherheit.messen(t, um), **self.versorgung.messen(), **self.ergaenzung.messen()}
 
     def sitze(self):
         n = 0
-        for m, k in ((HAUPT, self.R.BOGENRADIUS_ZIEL), (GEGEN, None)): n += int(m["laenge"] * (1 - GAENGE) / SITZ * m["reihen"])
+        for m, k in ((HAUPT, self.R.BOGENRADIUS_ZIEL), (GEGEN, None)): n += int((m["laenge"] * m["reihen"] - self.weggefallen(m)) * (1 - GAENGE) / SITZ) + 2 * m["rolli"]["paare"] * len(self.podeste(m))
         return n
+
+    def weggefallen(self, m):
+        """Meter Sitzreihe, die für Podeste und Zugänge entfallen."""
+        return len(self.podeste(m)) * (3 * (m["rolli"]["paare"] * ROLLI_PAAR + .6) + 6 * ROLLI_TOR)
 
     def mastzahl(self, t): return sum(1 for p in t["Lichtmasten"] if abs(p[2] + .3) < .01) / 4
 
