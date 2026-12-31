@@ -3,9 +3,9 @@ dokumentart: arbeit
 ---
 # Entwürfe Firbrook II
 
-*Erzeugt am 2026-12-30 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
+*Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**29 Entwürfe, 55 offene Punkte in 13 Dateien.**
+**32 Entwürfe, 59 offene Punkte in 14 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -86,6 +86,19 @@ dokumentart: arbeit
 | III · Wesen | 143 | offen | *(offen)* |
 | V · Herkunft und Familie | 151 | offen | *(offen)* |
 
+## Bände/Hausbuch_Netzgasse_31.md (8)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Steckbrief | 20 | Entwurf | *(Entwurf)* |
+| Steckbrief | 25 | offen | / **Wohnfläche** / *(offen)* / |
+| Steckbrief | 27 | offen | / **Zimmerzahl** / *(offen)* / |
+| 1 · Grundstück | 38 | Entwurf | *(Entwurf)* |
+| 2 · Architektur | 60 | Entwurf | *(Entwurf)* |
+| 3 · Grundriss und Flächenübersicht | 82 | offen | *(offen)* |
+| 4 · Räume im Detail | 86 | offen | *(offen)* |
+| 5 · Garten | 90 | offen | *(offen)* |
+
 ## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (6)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -107,12 +120,11 @@ dokumentart: arbeit
 | I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
 | VII · Eigenheiten | 70 | offen | *(offen)* |
 
-## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (5)
+## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (4)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | 1 · Startpunkt | 20 | offen | *(offen)* |
-| 3 · Wohnorte | 46 | offen | / Levi Keogh / Netzgasse 31 / Fischerwiek, Kammer unter dem Dach im blauen Haus von Forrest Gump / *(offen)* / |
 | 3 · Wohnorte | 47 | offen | / Fiora Lozano / Turoldgasse 9 / Neelville, altes Bauernhaus mit Stadel, zur Miete / *(offen)* / |
 | 3 · Wohnorte | 48 | offen | / Élianne Beauchamp / Ghislainestraße 23 / Gartenfeld, Dachwohnung in einem Backsteinhaus, zusammen mit ihrem Bruder Mathys / *(offen)* / |
 | 4 · Wege | 52 | offen | *(offen)* |

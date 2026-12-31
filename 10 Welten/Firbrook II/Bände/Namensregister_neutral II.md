@@ -538,4 +538,4 @@ Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1
 | Alte Familiennamen | 76 | 15 | 43 |
 | Scherznamen | 58 | 46 | 0 |
 
-**Vergeben insgesamt:** 1266 lebende Personen und 232 Personen der Geschichte in der Weltdatenbank (Stand 30.12.2026), jede Person einmal; die Fahrer der großen Serien sind echte Personen und nicht mitgezählt, ebenso wer außerhalb des Tals lebt. Gesperrte Namen (Zähler 5): Arsenault, Boudreau, Morag, Munro, Saoirse, Thibodeau, von Eporedor. Über fünf: Beauchamp (7), MacPherson (6) (nur Familien nach Grundsatz 5).
+**Vergeben insgesamt:** 1266 lebende Personen und 232 Personen der Geschichte in der Weltdatenbank (Stand 31.12.2026), jede Person einmal; die Fahrer der großen Serien sind echte Personen und nicht mitgezählt, ebenso wer außerhalb des Tals lebt. Gesperrte Namen (Zähler 5): Arsenault, Boudreau, Morag, Munro, Saoirse, Thibodeau, von Eporedor. Über fünf: Beauchamp (7), MacPherson (6) (nur Familien nach Grundsatz 5).
