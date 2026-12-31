@@ -1131,8 +1131,8 @@ Wer den Namen trägt, mit Alter und Rolle; „frei“ heißt im Vorrat, aber nic
 | Name | Wer | Steht in |
 |---|---|---|
 | Albert Tross | [[Albert Tross\|29 · Fischer in Bakendorp]] | [[Inselbuch_Bakenoog\|Inselbuch Bakenoog]] |
-| Anna Conda | [[Anna Conda\|43 · Tierärztin in Reetum (Dr.)]] | [[Gesundheits_und_Sozialwesen_der_Lundharde\|Gesundheits- und Sozialwesen der Lundharde]] |
-| Ernst Fall | [[Ernst Fall\|Netzmacher in Sandhörn]] | [[Dorfbuch_Sandhoern\|Dorfbuch Sandhörn]] |
+| Anna Conda | Tierärztin in Reetum (Dr.) | [[Gesundheits_und_Sozialwesen_der_Lundharde\|Gesundheits- und Sozialwesen der Lundharde]] |
+| Ernst Fall | [[Ernst Fall\|56 · Netzmacher in Sandhörn]] | [[Dorfbuch_Sandhoern\|Dorfbuch Sandhörn]] |
 | Frank Reich | [[Frank Reich (Lundharde)\|51 · Leiter des Hauses am Kurpark in Nesborg]] | [[Stadtbuch_Nesborg\|Stadtbuch Nesborg]] |
 | Gerhard Fahr | [[Gerhard Fahr\|49 · Leiter der hauptamtlichen Wache in Reetum]] | [[Stadtbuch_Reetum\|Stadtbuch Reetum]] |
 | Heinrich Friedhof | [[Heinrich Friedhof\|54 · Bestatter in Reetum]] | [[Gesundheits_und_Sozialwesen_der_Lundharde\|Gesundheits- und Sozialwesen der Lundharde]] |
