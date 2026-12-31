@@ -10,6 +10,7 @@ organisation: []
 rolle: "Burgerliste"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
+fuehrt: ["Burgerliste"]
 quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -21,11 +22,11 @@ tags: [lundharde, stichwort, person, entwurf]
 33 Jahre · Burgerliste
 
 ## Stichworte
-- Eine einzige Sachfrage (mehr Burger-Restaurants), keine erkennbare Position zu allem anderen
+- Mehr Burger-Restaurants in der Stadt; zu allem anderen keine erkennbare Position
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Politisches_Netz_der_Lundharde#Stadt Reetum · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#3.1 · Die Akteure]]
 - [[Stadtbuch_Reetum#Der Rat]]

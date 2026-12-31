@@ -18,7 +18,7 @@ Am Sande — Hauptstraße und Südgrenze, führt durch den Platz, benannt nach d
 - Am Sande — Hauptstraße und Nordgrenze, benannt nach dem sandigen Dünenrücken
 
 ## Verbunden mit
-- [[Sandviertel]] · [[Sülzviertel]] · [[Nesborg]] · [[Kirchweih (Nesborg)]] · [[Lindenweg]]
+- [[Sandviertel]] · [[Sülzviertel]] · [[Nesborg]] · [[Kirchweih (Nesborg)]] · [[Rudi Tiedemann]] · [[Lindenweg]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#8 · Sandviertel]]

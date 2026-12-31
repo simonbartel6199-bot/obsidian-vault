@@ -10,6 +10,7 @@ organisation: []
 rolle: "Dänische Liste"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
+fuehrt: ["Dänische Liste"]
 quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -21,11 +22,11 @@ tags: [lundharde, stichwort, person, entwurf]
 49 Jahre · Dänische Liste
 
 ## Stichworte
-- Vertritt die dänische Minderheit gezielt, sonst fallweise ohne feste Linie — Verhandlungsmacht statt Ideologie
+- Vertritt die dänische Minderheit, sonst von Fall zu Fall ohne feste Linie
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Politisches_Netz_der_Lundharde#Stadt Nesborg · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]
 - [[Stadtbuch_Nesborg#Der Rat]]

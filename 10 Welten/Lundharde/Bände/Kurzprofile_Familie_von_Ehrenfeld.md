@@ -17,7 +17,7 @@ Sieben der acht Bewohner von Wasserschloss Schloßwerder; **Eliana, Freiin von E
 | Wilhelm, Freiherr von Ehrenfeld | 85 | Großvater der vier Geschwister | mittel |
 | Elisabeth, Freifrau von Ehrenfeld | 82 | Großmutter der vier Geschwister | mittel |
 
-Alle acht leben gemeinsam auf Schloßwerder, vier Generationen unter einem Dach.
+Alle acht leben gemeinsam auf Schloßwerder, drei Generationen unter einem Dach.
 
 *Die drei Boote der Familie — „Ferdinand", „Antonia" und die Sargo-Yacht „Elodie" — mit vollständigen technischen Daten: [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].*
 
@@ -50,8 +50,9 @@ Datei: [[10 Welten/Lundharde/Plaene/Wappen/Wappen_von_Ehrenfeld.svg|Wappen von E
 | **Alter** | 58 |
 | **Wohnort** | Wasserschloss Schloßwerder |
 | **Zuordnung** | Vater der vier Geschwister |
+| **Beruf** | verwaltet das Anwesen |
 
-### II · Erscheinung & Auftreten
+### II · Erscheinung und Auftreten
 
 Groß und aufrecht, mit der Haltung eines Mannes, der sein ganzes Leben lang beobachtet wurde und sich entsprechend präsentiert. Volles, graues Haar, klassisch gescheitelt. Ein schmales, ernstes Gesicht mit tiefen, aber würdevollen Falten um Augen und Mund. Kleidet sich konsequent gedeckt und klassisch — Tweed, Cordhosen, nie Jeans, selbst im eigenen Garten.
 
@@ -59,9 +60,32 @@ Groß und aufrecht, mit der Haltung eines Mannes, der sein ganzes Leben lang beo
 
 Pflichtbewusst bis zur Selbstaufgabe — sieht sich als Verwalter einer Sache, die größer ist als er selbst, und handelt entsprechend zurückhaltend im eigenen Auftreten. Herzlich im engsten Kreis, aber diese Seite zeigt er fast nie außerhalb der Familie. Nimmt Kritik an der Familie oder dem Anwesen persönlicher, als er zugeben würde.
 
-### IV · Beruf & Alltag
+### IV · Beruf und Alltag
 
 Verwaltet das Anwesen und dessen wirtschaftliche Seite — Museumsbetrieb, Verpachtungen, die Konzertreihe, alles, was Schloßwerder trägt. Kein klassischer Beruf im Sinne einer Anstellung, aber ein Vollzeitpensum an Verantwortung. Verbringt viel Zeit im eigenen Arbeitszimmer mit Unterlagen, isst oft allein zu Mittag, während der Rest der Familie schon weiter ist.
+
+### V · Herkunft und Familie
+
+Wuchs als einziger Sohn und designierter Erbe von Wilhelm und Elisabeth auf Schloßwerder auf, mit der Erwartung, das Anwesen eines Tages zu übernehmen, seit er denken kann. In seiner Kindheit wirkte das große Haus oft leer.
+
+### VI · Rolle im Gefüge
+
+**Im Kreis.** Größter privater Landeigentümer rund um Schloßwerder. Er stimmt im Deichverband mit, ein politisches Amt hat er nicht ([[Politisches_Netz_der_Lundharde|Politisches Netz]]).
+
+**Zu Eliana.** Sieht in ihr die Tochter, die am ehesten versteht, was die Verantwortung für das Anwesen bedeutet, auch wenn sie nicht die Älteste ist. Zwischen den Geschwistern wird das nie offen thematisiert.
+
+**Zur Freundesrunde.** Bleibt bei Besuchen höflich-distanziert und lässt die Runde gewähren, ohne sich einzumischen.
+
+**Zu Daniel.** Schätzt sein technisches Interesse an der Forban 5, einer der wenigen Anknüpfungspunkte, über die er mit einem von Elianas Freunden wirklich ins Gespräch kommt.
+
+### VII · Eigenheiten
+
+| Eigenheit | Beschreibung |
+|---|---|
+| Isst oft allein | Mittagessen im Arbeitszimmer statt mit der Familie |
+| Nie in Jeans | Selbst bei Gartenarbeit klassisch gekleidet |
+| Persönliche Kritik | Nimmt Anmerkungen zum Anwesen wie einen Angriff auf sich selbst |
+| Stille Herzlichkeit | Zeigt Zuneigung fast nie in Worten, dafür in kleinen Gesten |
 
 ---
 
@@ -74,53 +98,35 @@ Verwaltet das Anwesen und dessen wirtschaftliche Seite — Museumsbetrieb, Verpa
 | **Alter** | 55 |
 | **Wohnort** | Wasserschloss Schloßwerder |
 | **Zuordnung** | Mutter der vier Geschwister |
+| **Beruf** | führt den Haushalt, ohne Anstellung |
 
-### II · Erscheinung & Auftreten
+### II · Erscheinung und Auftreten
 
 Kurvige, weiche Statur, feine Fältchen um die Augen, erste graue Strähnen im sonst dunkelbraunen, meist zum Dutt gebundenen Haar. Schmales, ovales Gesicht mit mandelförmigen Augen, ein kurzer breiter Hals. Schultern schmaler als die Hüften, weiche Oberarme, ein deutlich hervorstehender, sehr weicher Bauch, breite weiche Oberschenkel. Kleidet sich klassisch-gediegen, gerne in gedeckten Blau- und Grüntönen, immer mit Perlenschmuck.
 
 ### III · Wesen
 
-Wärmer und zugänglicher als Konstantin, aber mit einer eigenen stillen Erschöpfung — vier Generationen unter einem Dach zu koordinieren, ohne dass es je jemand bemerkt, kostet sie mehr Kraft, als sie zeigt. Vermittelt oft zwischen den Generationen, bevor ein Konflikt überhaupt sichtbar wird.
+Wärmer und zugänglicher als Konstantin, aber mit einer eigenen stillen Erschöpfung — drei Generationen unter einem Dach zu koordinieren, ohne dass es je jemand bemerkt, kostet sie mehr Kraft, als sie zeigt. Vermittelt oft zwischen den Generationen, bevor ein Konflikt überhaupt sichtbar wird.
 
-### IV · Beruf & Alltag
+### IV · Beruf und Alltag
 
-Organisiert den Haushalt und das Zusammenleben der vier Generationen — wer wann wo isst, wer welche Termine hat, wer mit wem gerade nicht spricht. Kein bezahlter Job, aber die eigentliche logistische Achse des ganzen Hauses. Findet in den seltenen ruhigen Stunden Ausgleich im Garten, unabhängig von den offiziellen Gärtnern.
+Organisiert den Haushalt und das Zusammenleben der drei Generationen — wer wann wo isst, wer welche Termine hat, wer mit wem gerade nicht spricht. Kein bezahlter Job, aber die eigentliche logistische Achse des ganzen Hauses. Findet in den seltenen ruhigen Stunden Ausgleich im Garten, unabhängig von den offiziellen Gärtnern.
 
-### V · Herkunft & Familie (Konstantin & Isabelle gemeinsam)
+### V · Herkunft und Familie
 
-Konstantin wuchs als einziger Sohn und designierter Erbe auf Schloßwerder auf, mit der Erwartung, das Anwesen eines Tages zu übernehmen, seit er denken kann. Isabelle stammt aus einer wohlhabenden, aber bürgerlichen Reetumer Kaufmannsfamilie — kein Adel, aber genug gesellschaftliches Ansehen, um in denselben Kreisen zu verkehren. Kennengelernt haben sich die beiden bei einem der ersten Frühjahrskonzerte, die Konstantins Vater noch selbst organisierte.
-
-**Kinder:** Antonia (29), Ferdinand (27), Eliana (25), Leopold (20) — vier Kinder in neun Jahren, eine bewusste Entscheidung, dem großen Haus schnell wieder Leben einzuhauchen, nachdem es in Konstantins eigener Kindheit oft nur mit den Großeltern gefühlt leer gewirkt hatte.
+Stammt aus einer wohlhabenden, aber bürgerlichen Reetumer Kaufmannsfamilie: kein Adel, aber genug gesellschaftliches Ansehen, um in denselben Kreisen zu verkehren.
 
 ### VI · Rolle im Gefüge
 
-**Zu Eliana.** Konstantin sieht in ihr die Tochter, die am ehesten versteht, was die Verantwortung für das Anwesen bedeutet, auch wenn sie nicht die Älteste ist — was zwischen den Geschwistern nie offen thematisiert wird. Isabelle steht ihr besonders nah, weil Eliana als Einzige der vier Kinder regelmäßig von sich aus den Kontakt sucht, nicht nur zu Familienterminen.
+**Zu Eliana.** Steht ihr besonders nah, weil Eliana als Einzige der vier Kinder regelmäßig von sich aus den Kontakt sucht, nicht nur zu Familienterminen.
 
-**Zur Freundesrunde allgemein.** Konstantin bleibt bei Besuchen der Runde höflich-distanziert, lässt sie gewähren, ohne sich wirklich einzumischen. Isabelle dagegen freut sich sichtlich über das Leben, das die sechs ins Haus bringen — für sie ein willkommener Kontrast zur sonstigen Steifheit des Alltags.
+**Zur Freundesrunde.** Freut sich sichtlich über das Leben, das die sechs ins Haus bringen, für sie ein willkommener Kontrast zur sonstigen Steifheit des Alltags.
 
-**Zu Lennart.** Beide Eltern behandeln ihn mit einer Mischung aus Zuneigung und stiller Erleichterung — er bringt Eliana erdend bei, ohne anspruchsvoll oder anmaßend zu sein.
+**Zu Elodie.** Mag sie besonders, weil sie bei Besuchen ganz selbstverständlich mit anpackt, ohne sich von der Größe des Hauses einschüchtern zu lassen.
 
-**Zu Elodie.** Isabelle mag sie besonders, weil sie bei Besuchen ganz selbstverständlich mit anpackt, ohne sich von der Größe des Hauses einschüchtern zu lassen.
-
-**Zu Daniel.** Konstantin schätzt sein technisches Interesse an der Forban 5 — eine der wenigen Anknüpfungspunkte, über die er mit einem von Elianas Freunden wirklich ins Gespräch kommt.
-
-**Zu Tabea.** Beide Eltern eher neutral-freundlich, kennen sie am wenigsten gut von den fünfen, da sie erst über die Band regelmäßiger zu Besuch kommt.
-
-**Zu Juli.** Isabelle hat eine spürbare Schwäche für sie — Julis schamlose Direktheit bricht regelmäßig die Etikette des Hauses auf eine Art, die Isabelle insgeheim genießt, auch wenn sie es nie zugeben würde.
+**Zu Juli.** Hat eine spürbare Schwäche für sie. Julis schamlose Direktheit bricht regelmäßig die Etikette des Hauses auf eine Art, die Isabelle insgeheim genießt, auch wenn sie es nie zugeben würde.
 
 ### VII · Eigenheiten
-
-**Konstantin:**
-
-| Eigenheit | Beschreibung |
-|---|---|
-| Isst oft allein | Mittagessen im Arbeitszimmer statt mit der Familie |
-| Nie in Jeans | Selbst bei Gartenarbeit klassisch gekleidet |
-| Persönliche Kritik | Nimmt Anmerkungen zum Anwesen wie einen Angriff auf sich selbst |
-| Stille Herzlichkeit | Zeigt Zuneigung fast nie in Worten, dafür in kleinen Gesten |
-
-**Isabelle:**
 
 | Eigenheit | Beschreibung |
 |---|---|
@@ -128,6 +134,18 @@ Konstantin wuchs als einziger Sohn und designierter Erbe auf Schloßwerder auf, 
 | Vermittlerin | Schlichtet Generationenkonflikte, bevor sie eskalieren |
 | Perlenschmuck immer | Trägt ihn bei praktisch jedem Anlass |
 | Heimliche Freude an der Freundesrunde | Genießt den Trubel der Freundesrunde sichtlich, sagt es aber nie offen |
+
+---
+
+## Gemeinsam: Konstantin und Isabelle
+
+**Kennengelernt** haben sich die beiden bei einem der ersten Frühjahrskonzerte, die Konstantins Vater noch selbst organisierte.
+
+**Kinder:** Antonia (29), Ferdinand (27), Eliana (25), Leopold (20) — vier Kinder in neun Jahren. Sie sollten dem großen Haus schnell wieder Leben einhauchen.
+
+**Zu Lennart.** Beide Eltern behandeln ihn mit einer Mischung aus Zuneigung und stiller Erleichterung, weil er Eliana erdet, ohne anspruchsvoll oder anmaßend zu sein.
+
+**Zu Tabea.** Beide sind neutral-freundlich. Sie kennen sie von den fünfen am wenigsten, weil sie erst über die Band regelmäßiger zu Besuch kommt.
 
 **Räume:** Eigene Wohnräume (Salon, Arbeitszimmer, Schlafzimmer, Ankleide, Bad, Nordflügel 2. OG): [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].
 
@@ -142,8 +160,9 @@ Konstantin wuchs als einziger Sohn und designierter Erbe auf Schloßwerder auf, 
 | **Alter** | 29 |
 | **Wohnort** | Wasserschloss Schloßwerder |
 | **Zuordnung** | älteste der vier Geschwister |
+| **Beruf** | studiert an der Hochschule für Ozeanografie |
 
-### II · Erscheinung & Auftreten
+### II · Erscheinung und Auftreten
 
 Natürlich kurvige bis kräftige Statur mit gleichmäßig verteiltem Gewebe, weder athletisch noch schlaff. Mittelgroß, deutlich weibliche Fettverteilung mit Schwerpunkt auf Hüften, Gesäß und Oberschenkeln. Helle, glatte Haut mit zahlreichen kleinen Sommersprossen über Arme, Brust, Bauch, Rücken und Beine. Ovales Gesicht mit weichen Konturen, leicht gefüllte Wangen, sanft gerundetes Kinn. Sehr großes, rundliches Brustvolumen mit deutlicher Projektion nach vorne. Taille klar erkennbar eingeschnürt, Hüften deutlich breiter, Gesäß groß und rund mit deutlicher Projektion nach hinten. Oberschenkel sehr kräftig, größtes Volumen im oberen Drittel.
 
@@ -153,11 +172,11 @@ Dunkelbraunes Haar wie die Mutter, meist offen getragen in sanften Wellen. Braun
 
 Selbstbewusst und unabhängig, hat sich früh bewusst von der Erwartung gelöst, als Älteste automatisch die Anwesens-Nachfolge zu übernehmen — genau das überließ sie stillschweigend lieber Eliana, ohne dass je offen darüber gesprochen wurde. Geht eigene Wege, auch wenn das bedeutet, gegen leise Erwartungen der Eltern zu handeln. Direkter im Auftreten als der Rest der Familie, sagt eher, was sie denkt.
 
-### IV · Beruf & Alltag
+### IV · Beruf und Alltag
 
 Studiert an der Hochschule für Ozeanografie in Reetum, mit dem Ziel, die Entwicklung des Lundsees unter dem Klimawandel zu erforschen. Fährt dafür regelmäßig auf dem Tonnenleger Heimdall mit — und damit unweigerlich auch mit Michael Rickmers, ohne dass beiden bisher aufgefallen wäre, wie nah sich ihre beiden Familien darüber stehen.
 
-### V · Herkunft & Familie
+### V · Herkunft und Familie
 
 Als älteste der vier Geschwister wuchs sie zunächst mit dem stillschweigenden Erwartungsdruck auf, eines Tages Schloßwerder zu übernehmen — ein Gedanke, den sie schon als Teenager für sich verworfen hat, ohne es je in einem großen Gespräch klarzustellen. Ging fürs Studium bewusst nicht weit weg, sondern blieb in Reetum, nah genug am Elternhaus, um trotzdem eigenständig zu leben.
 
@@ -167,7 +186,7 @@ Als älteste der vier Geschwister wuchs sie zunächst mit dem stillschweigenden 
 
 **Zur Freundesrunde.** Kennt sie nur am Rande, meist nur bei den beiden Konzerten oder größeren Familienfeiern anwesend — keine der sechs kennt Antonia wirklich gut, und umgekehrt.
 
-**Zu Michael Rickmers.** Über die gemeinsamen Fahrten auf der Heimdall inzwischen mehr als nur eine Randbekanntschaft — fachlicher Austausch über das Boot und den See, unabhängig von der Verbindung ihrer Kinder.
+**Zu Michael Rickmers.** Über die gemeinsamen Fahrten auf der Heimdall inzwischen mehr als nur eine Randbekanntschaft — fachlicher Austausch über das Boot und den See, unabhängig davon, dass sein Sohn und ihre Schwester in derselben Band spielen.
 
 ### VII · Eigenheiten
 
@@ -191,8 +210,9 @@ Als älteste der vier Geschwister wuchs sie zunächst mit dem stillschweigenden 
 | **Alter** | 27 |
 | **Wohnort** | Wasserschloss Schloßwerder |
 | **Zuordnung** | zweitältester der vier Geschwister |
+| **Beruf** | Museumsbetrieb und Café auf Schloßwerder |
 
-### II · Erscheinung & Auftreten
+### II · Erscheinung und Auftreten
 
 1,85 m groß, etwa 80 kg schwer, insgesamt athletisch proportioniert — langgliedrig und fit, ohne stark ausgeprägte Muskeldefinition oder kantige Konturen. Schultern moderat breit und weich gerundet, Taille klar erkennbar, aber nicht stark eingeschnürt. Arme und Beine für die Körpergröße lang und proportional.
 
@@ -206,11 +226,11 @@ Kleidet sich sportlich-leger, oft in Poloshirts und gut sitzenden Chinos — der
 
 Der bodenständigste der vier Geschwister, ohne dass er das je betonen würde. Während Antonia die Anwesens-Rolle ablehnte und Eliana sie aus Pflichtgefühl übernahm, hat Ferdinand einfach nie darüber nachgedacht — er interessiert sich für die praktischen, handwerklichen Seiten des Anwesens (Instandhaltung, kleine Reparaturen, der Barockgarten), ohne dabei die repräsentative Seite im Blick zu haben. Unaufgeregt, wenig ehrgeizig im klassischen Sinne, zufrieden mit dem, was er hat.
 
-### IV · Beruf & Alltag
+### IV · Beruf und Alltag
 
-Arbeitet im Museumsbetrieb und im Café im Ostflügel des Schlosses — Kasse, Aufsicht, kleine Instandhaltungsarbeiten zwischendurch, wenn mal wieder etwas klemmt. Genau die praktische, unaufgeregte Seite des Anwesens, die zu ihm passt, ohne die repräsentative Last, die Konstantin oder inzwischen Eliana tragen. Kennt jeden Handwerker, der je am Haus gearbeitet hat, beim Vornamen.
+Arbeitet im Museumsbetrieb und im Café im Garten der Insel — Kasse, Aufsicht, kleine Instandhaltungsarbeiten zwischendurch, wenn mal wieder etwas klemmt. Genau die praktische, unaufgeregte Seite des Anwesens, die zu ihm passt, ohne die repräsentative Last, die Konstantin oder inzwischen Eliana tragen. Kennt jeden Handwerker, der je am Haus gearbeitet hat, beim Vornamen.
 
-### V · Herkunft & Familie
+### V · Herkunft und Familie
 
 Als zweitältestes Kind wuchs er im Schatten der beiden Erwartungsdebatten auf — Antonias Ablehnung der Nachfolge und später Elianas stillschweigende Übernahme betrafen ihn nie direkt, was ihm eine Art unbeschwerte Position zwischen den Geschwistern verschaffte. Studierte kurz, brach ab, fand über Umwege zum Museumsjob — für die Familie ungewöhnlich unambitioniert, aber nie ernsthaft in Frage gestellt.
 
@@ -244,8 +264,9 @@ Als zweitältestes Kind wuchs er im Schatten der beiden Erwartungsdebatten auf �
 | **Alter** | 20 |
 | **Wohnort** | Wasserschloss Schloßwerder |
 | **Zuordnung** | jüngster der vier Geschwister |
+| **Beruf** | studiert Geschichte im Fernstudium |
 
-### II · Erscheinung & Auftreten
+### II · Erscheinung und Auftreten
 
 Schmal und noch nicht ganz erwachsen wirkend, mit der Statur eines jungen Mannes, der körperlich noch nachreift. Dunkelblondes Haar, meist etwas zu lang und unordentlich, weil er ans Schneidenlassen selten denkt. Blasser Teint — verbringt deutlich mehr Zeit drinnen als der Rest der Familie. Kleidet sich unauffällig, meist in denselben zwei, drei Pullovern, ohne erkennbares Interesse an Mode.
 
@@ -253,11 +274,11 @@ Schmal und noch nicht ganz erwachsen wirkend, mit der Statur eines jungen Mannes
 
 Ruhig, introvertiert, verbringt die meiste Zeit mit Modellbau — komplette Miniatur-Nachbildungen historischer Schlachten, akribisch bemalt, Regale voller kleiner Zinnfiguren. Studiert Geschichte im ersten Jahr, noch unsicher, was er später damit machen will. Hört fast ausschließlich Sabaton und Kanonenfieber — dieselbe historische Kriegsthematik wie sein Hobby, nur vertont. Freut sich sichtlich auf jedes Konzert seiner Schwester und ist der Einzige in der Familie, der genau weiß, was Walls of Seven wirklich spielt — behält das aber für sich, eine Art stiller Insiderwitz, den er mit niemandem teilt außer vielleicht Eliana selbst.
 
-### IV · Beruf & Alltag
+### IV · Beruf und Alltag
 
 Studiert Geschichte im Fernstudium, Schwerpunkt Erster Weltkrieg — passt genau zu seinen Dioramen und seinem Musikgeschmack, und erspart ihm den täglichen Weg von der Insel herunter. Lebt mitten auf dem vom Wasser umgebenen Schlossgelände, verbringt die meiste Zeit aber drinnen, meist am Schreibtisch mit Pinsel und Farbe oder über Büchern.
 
-### V · Herkunft & Familie
+### V · Herkunft und Familie
 
 Als Nachzügler mit deutlichem Abstand zu den drei älteren Geschwistern geboren, teils ungeplant. Wuchs praktisch mit drei zusätzlichen Respektspersonen auf, statt echten Gleichaltrigen unter den eigenen Geschwistern — Antonia war bereits neun, als er zur Welt kam. Verbrachte seine Kindheit dadurch auffällig viel allein oder mit den Großeltern, was seine introvertierte, in sich gekehrte Art mitgeprägt haben dürfte.
 
@@ -291,18 +312,23 @@ Als Nachzügler mit deutlichem Abstand zu den drei älteren Geschwistern geboren
 | **Alter** | 85 |
 | **Wohnort** | Wasserschloss Schloßwerder |
 | **Zuordnung** | Großvater der vier Geschwister |
+| **Beruf** | im Ruhestand |
 
-### II · Erscheinung & Auftreten
+### II · Erscheinung und Auftreten
 
 Klein und schmal geworden mit den Jahren, leicht gebeugter Gang, auf einen Stock angewiesen — den er aber genauso gern zum dramatischen Gestikulieren einsetzt wie zum Gehen. Schütteres weißes Haar, buschige weiße Augenbrauen, die er beim Erklären seiner Schwanenbeobachtungen dramatisch hochzieht. Trägt trotz seines Alters noch täglich Anzug und Krawatte, dazu ein kleines, in Leder gebundenes Notizbuch stets griffbereit in der Brusttasche — das „Schwanen-Wetterbuch".
 
-### III · Wesen & Alltag
+### III · Wesen
 
-Verbringt einen Großteil seiner Tage am Burggraben, die Schwäne beobachtend, das Wetterbuch in der Hand — eine Marotte, die niemand in der Familie mehr ernsthaft in Frage stellt, weil Widerspruch ihn nur zu längeren Vorträgen anstachelt. Besteht auf der Anrede „Hochwohlgeboren", ein selbst erfundener Titel, den ihm offiziell niemand zusteht, den die Familie aber aus reiner Zuneigung seit Jahrzehnten mitspielt. Kein klassischer Beruf mehr — sein „Amt" ist inzwischen rein selbstverliehen und besteht im Wesentlichen aus Schwanenbeobachtung und gelegentlichen, lautstark vorgetragenen Ansichten beim Mittagessen.
+Lautstark, stolz und schwer zu bremsen: Widerspruch stachelt ihn nur zu längeren Vorträgen an, deshalb stellt seine Marotten niemand in der Familie mehr ernsthaft in Frage. Besteht auf der Anrede „Hochwohlgeboren", ein selbst erfundener Titel, den ihm offiziell niemand zusteht, den die Familie aber aus reiner Zuneigung seit Jahrzehnten mitspielt.
 
-### V · Herkunft & Familie
+### IV · Beruf und Alltag
 
-Übernahm Schloßwerder von seinem eigenen Vater in den 1960er-Jahren und war derjenige, der die Idee hatte, den Ostflügel für die Öffentlichkeit als Museum zu öffnen — eine Entscheidung, auf die er bis heute sichtlich stolz ist und die er bei jeder Gelegenheit erwähnt. Verheiratet mit Elisabeth seit über fünfzig Jahren, Vater von Konstantin.
+Kein klassischer Beruf mehr. Sein „Amt" ist selbst verliehen: Er verbringt einen Großteil seiner Tage am Burggraben, beobachtet die Schwäne und hat das Wetterbuch in der Hand. Beim Mittagessen trägt er lautstark seine Ansichten vor.
+
+### V · Herkunft und Familie
+
+Übernahm Schloßwerder von seinem eigenen Vater in den 1960er-Jahren und war derjenige, der die Idee hatte, den Ostflügel für die Öffentlichkeit als Museum zu öffnen — eine Entscheidung, auf die er bis heute sichtlich stolz ist und die er bei jeder Gelegenheit erwähnt.
 
 ### VI · Rolle im Gefüge
 
@@ -319,8 +345,6 @@ Verbringt einen Großteil seiner Tage am Burggraben, die Schwäne beobachtend, d
 | Stock als Zeigestock | Nutzt ihn genauso oft zum Gestikulieren wie zum Gehen |
 | Museum-Stolz | Erwähnt die eigene Idee zur Öffnung des Ostflügels bei jeder Gelegenheit |
 
-**Räume:** Gemeinsame Wohnräume mit Elisabeth (Salon, Schlafzimmer, Ankleide, Bad, Westflügel 2. OG): [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].
-
 ---
 
 ## Elisabeth, Freifrau von Ehrenfeld
@@ -332,18 +356,23 @@ Verbringt einen Großteil seiner Tage am Burggraben, die Schwäne beobachtend, d
 | **Alter** | 82 |
 | **Wohnort** | Wasserschloss Schloßwerder |
 | **Zuordnung** | Großmutter der vier Geschwister |
+| **Beruf** | im Ruhestand |
 
-### II · Erscheinung & Auftreten
+### II · Erscheinung und Auftreten
 
 Klein und rundlich geworden mit den Jahren, weiche, faltige Züge mit einem ständig freundlichen Grundausdruck. Schütteres, schlohweißes Haar, meist zu einem lockeren Knoten gesteckt. Trägt fast immer eine mehlfleckige Kittelschürze über der eigentlichen Kleidung, selbst wenn gerade nicht gebacken wird — Gewohnheit, kein Zufall. Runde Brille, die sie ständig auf die Stirn schiebt und dann wieder sucht.
 
-### III · Wesen & Alltag
+### III · Wesen
 
-Führt ausführliche Gespräche mit den Zimmerpflanzen im ganzen Schloss — jede hat einen eigenen Namen, und sie erkundigt sich bei jedem Vorbeigehen laut nach deren Befinden. Backt fast jeden Tag etwas, meist mehr als die Familie essen kann, und führt seit Jahrzehnten ein kleines Notizbuch mit „Bewertungen" — jedes Familienmitglied und jeder Gast wird nach der Verkostung um eine Punktzahl von eins bis zehn gebeten, handschriftlich vermerkt, mit Datum. Warmherzig, nie streng, aber mit einer gewissen unerschütterlichen Beharrlichkeit, wenn es um ihre Bewertungsrunde geht — niemand kommt ungeprüft davon.
+Warmherzig und nie streng, aber unerschütterlich beharrlich, wenn es um ihre Bewertungsrunde geht: Niemand kommt ungeprüft davon.
 
-### V · Herkunft & Familie
+### IV · Beruf und Alltag
 
-Kam als junge Frau aus einer bürgerlichen Familie in die Adelsfamilie hinein, über eine Vermittlung durch gemeinsame Bekannte — für ihre Zeit nicht unüblich. Brachte das Backen von zuhause mit, eine Familientradition ihrer eigenen Mutter, die sie über Jahrzehnte zu ihrer eigenen, viel ausgeprägteren Version weiterentwickelt hat. Seit über fünfzig Jahren mit Wilhelm verheiratet, Mutter von Konstantin.
+Führt ausführliche Gespräche mit den Zimmerpflanzen im ganzen Schloss — jede hat einen eigenen Namen, und sie erkundigt sich bei jedem Vorbeigehen laut nach deren Befinden. Backt fast jeden Tag etwas, meist mehr als die Familie essen kann, und führt seit Jahrzehnten ein kleines Notizbuch mit „Bewertungen" — jedes Familienmitglied und jeder Gast wird nach der Verkostung um eine Punktzahl von eins bis zehn gebeten, handschriftlich vermerkt, mit Datum.
+
+### V · Herkunft und Familie
+
+Kam als junge Frau aus einer bürgerlichen Familie in die Adelsfamilie. Brachte das Backen von zuhause mit, eine Familientradition ihrer eigenen Mutter, die sie über Jahrzehnte zu ihrer eigenen, viel ausgeprägteren Version weiterentwickelt hat.
 
 ### VI · Rolle im Gefüge
 
@@ -362,4 +391,10 @@ Kam als junge Frau aus einer bürgerlichen Familie in die Adelsfamilie hinein, �
 | Mehlfleckige Schürze | Trägt sie fast durchgehend, auch ohne akuten Backanlass |
 | Verlegte Brille | Schiebt sie auf die Stirn, sucht sie dann überall außer dort |
 
-**Räume:** Gemeinsame Wohnräume mit Wilhelm (Salon, Schlafzimmer, Ankleide, Bad, Westflügel 2. OG): [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].
+---
+
+## Gemeinsam: Wilhelm und Elisabeth
+
+**Kennengelernt** haben sie sich über gemeinsame Bekannte, für ihre Zeit nicht unüblich. Verheiratet sind sie seit über fünfzig Jahren, Konstantin ist ihr einziger Sohn.
+
+**Räume:** Gemeinsame Wohnräume (Salon, Schlafzimmer, Ankleide, Bad, Westflügel 2. OG): [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].

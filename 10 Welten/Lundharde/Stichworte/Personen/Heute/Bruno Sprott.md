@@ -29,5 +29,5 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Garten und Herkunft]]
 - [[Buch_der_Menschen_Reetum#Die Stände des Wochenmarkts]]
-- [[Politisches_Netz_der_Lundharde#Aktive Beteiligte außerhalb der Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#3.1 · Die Akteure]]
 - [[Stadtbuch_Reetum#Vereine]]

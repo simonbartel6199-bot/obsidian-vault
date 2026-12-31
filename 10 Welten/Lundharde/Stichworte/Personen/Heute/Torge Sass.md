@@ -10,6 +10,7 @@ organisation: ["[[Feuerwehr Reetum]]"]
 rolle: "seit 2011"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
+fuehrt: ["Fischerfraktion"]
 quelle: ["Feuerwehrbuch_Reetum", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -22,11 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - Torge Sass (48), seit 2011, 15 Jahre, Colsman, Maschinist, Sohn von Reinhold Sass
-- Vertritt die tatsächlichen Fischer, setzt sich für Flottenmodernisierung und nachhaltige Fischerei ein. Fast identischer Name wie die Fischereifraktion, fast entgegengesetzte Politik
+- Vertritt die Fischer, die wirklich hinausfahren: modernere Flotte, nachhaltige Fischerei
 
 ## Verbunden mit
 - [[Feuerwehr Reetum]] · [[Reinhold Sass]]
 
 ## Fundstellen
 - [[Feuerwehrbuch_Reetum#Zug 4]]
-- [[Politisches_Netz_der_Lundharde#Kreisebene]]
+- [[Politisches_Netz_der_Lundharde#2.1 · Die Akteure]]

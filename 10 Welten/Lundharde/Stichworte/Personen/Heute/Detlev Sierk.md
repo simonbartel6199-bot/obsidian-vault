@@ -8,7 +8,7 @@ alter: 57
 viertel: []
 organisation: ["[[Landratsamt Lundharde]]"]
 rolle: "hauptamtlich beim Kreis"
-quelle: ["Buch_der_Kreiswehren", "Kreisbuch_der_Lundharde"]
+quelle: ["Buch_der_Kreiswehren", "Kreisbuch_der_Lundharde", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Detlev Sierk
@@ -32,3 +32,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Buch_der_Kreiswehren#Die Weste]]
 - [[Buch_der_Kreiswehren#Der Führungsstab des Kreises]]
 - [[Buch_der_Kreiswehren#Die feste Besetzung — 13 Mitglieder]]
+- [[Politisches_Netz_der_Lundharde#2.1 · Die Akteure]]

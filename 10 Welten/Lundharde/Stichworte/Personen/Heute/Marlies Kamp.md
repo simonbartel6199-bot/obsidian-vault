@@ -29,4 +29,4 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#Strom, Wärme und Abfall]]
-- [[Politisches_Netz_der_Lundharde#Stadt Nesborg · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]

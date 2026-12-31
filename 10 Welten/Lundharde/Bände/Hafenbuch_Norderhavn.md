@@ -243,7 +243,7 @@ Von dort kommen Hafenarbeiter mit Fähre und Bahn.
 
 ### Zu Nesborg
 
-Kreuzfahrtgäste fahren hin, Pendler kommen her. Ratsmitglied Torben Riewe kümmert sich dort um Häfen und Fähren.
+Kreuzfahrtgäste fahren hin, Pendler kommen her. Torben Riewe von der Stadtverwaltung kümmert sich dort um Häfen und Fähren.
 
 ### Zum Kreis
 

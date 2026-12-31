@@ -64,6 +64,8 @@ def lesen():
                 for x in c:
                     for mm in IRG.finditer(x.replace("**", "")):
                         andere = [y.replace("**", "") for y in c if y != x]
+                        if andere and re.fullmatch(r"(?:Mandat|Amt|Betrieb|Eigentum|Verband)(?: und (?:Mandat|Amt|Betrieb|Eigentum|Verband))?", andere[0]):
+                            andere = andere[1:] or andere   # Akteurstabelle des öffentlichen Netzes: Name, Art, Rolle im Netz
                         dazu(mm[1], mm[2], sauber(andere[0]) if andere else "", " · ".join(andere[1:]), "zelle")
                 continue
             kopf = None

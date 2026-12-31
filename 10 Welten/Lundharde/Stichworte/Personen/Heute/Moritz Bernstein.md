@@ -30,4 +30,4 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Stadtbuch_Reetum#Stadtverwaltung]]
 - [[Buch_der_Menschen_Reetum#Ortsweit]]
-- [[Politisches_Netz_der_Lundharde#Stadt Reetum · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#3.1 · Die Akteure]]

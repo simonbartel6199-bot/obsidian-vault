@@ -28,4 +28,4 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Stadtbuch_Reetum#Wasser, Strom und Wärme]]
-- [[Politisches_Netz_der_Lundharde#Stadt Reetum · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#3.1 · Die Akteure]]

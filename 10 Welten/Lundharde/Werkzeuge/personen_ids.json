@@ -7765,7 +7765,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Roswitha Schlichting.md",
    "geburtsjahr": 1971,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzende des Deichverbands"
   },
   {
    "id": "LU-P-00793",
@@ -8224,7 +8225,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Wählergemeinschaft Hafen und Marsch"
+   "rolle": "Wählergemeinschaft Hafen und Marsch; Landwirtin aus der Marsch, Doppelrolle"
   },
   {
    "id": "LU-P-00839",
@@ -8244,7 +8245,7 @@
    "geburtsjahr": 1997,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Grüne Liste"
+   "rolle": "Grüne Liste; jüngstes Ratsmitglied, Fahrradaktivist"
   },
   {
    "id": "LU-P-00841",
@@ -8264,7 +8265,7 @@
    "geburtsjahr": 1958,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Denkmalschutzverein; außerhalb der Verwaltung, innerhalb jedes Verfahrens"
+   "rolle": "Denkmalschutzverein; gehört nicht zur Verwaltung und ist an jedem Verfahren beteiligt"
   },
   {
    "id": "LU-P-00843",
@@ -8274,7 +8275,7 @@
    "geburtsjahr": 1971,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Reetumer SV 1904 und Turnerschaft; Nutzungsfragen im Wallstadion"
+   "rolle": "Reetumer SV 1904"
   },
   {
    "id": "LU-P-00844",
@@ -8284,7 +8285,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Reetumer SV 1904 und Turnerschaft; Nutzungsfragen im Wallstadion"
+   "rolle": "Turnerschaft Reetum"
   },
   {
    "id": "LU-P-00845",
@@ -8454,7 +8455,7 @@
    "geburtsjahr": 1969,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kurverein; vertritt auch die auswärtigen Mitglieder"
+   "rolle": "Kurverein; spricht auch für die auswärtigen Mitglieder"
   },
   {
    "id": "LU-P-00862",

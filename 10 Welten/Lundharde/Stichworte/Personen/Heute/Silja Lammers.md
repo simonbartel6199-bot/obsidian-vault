@@ -21,10 +21,9 @@ tags: [lundharde, stichwort, person, entwurf]
 42 Jahre · Bürgerliste Nesborg
 
 ## Stichworte
-- Vertritt die Wohnbevölkerung gegen die Verdrängung durch Tourismus — bei fast jeder Sachfrage die Bewohnerperspektive zuerst
 
 ## Verbunden mit
 - [[Nesborg]]
 
 ## Fundstellen
-- [[Politisches_Netz_der_Lundharde#Stadt Nesborg · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]

@@ -7,7 +7,7 @@ aliases: ["LU-P-00844"]
 alter: 58
 viertel: []
 organisation: []
-rolle: "Reetumer SV 1904 und Turnerschaft; Nutzungsfragen im Wallstadion"
+rolle: "Turnerschaft Reetum"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde", "Politisches_Netz_der_Lundharde", "Stadtbuch_Reetum"]
@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Reetumer SV 1904 und Turnerschaft; Nutzungsfragen im Wallstadion
+58 Jahre · Turnerschaft Reetum
 
 ## Stichworte
 - Training montags und mittwochs abends
@@ -26,9 +26,9 @@ tags: [lundharde, stichwort, person, entwurf]
 - eigene Halle am Wallstadion (R-55)
 
 ## Verbunden mit
-- [[Reetumer SV 1904]] · [[Turnerschaft Reetum]]
+- [[Turnerschaft Reetum]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Sport]]
-- [[Politisches_Netz_der_Lundharde#Aktive Beteiligte außerhalb der Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#3.1 · Die Akteure]]
 - [[Stadtbuch_Reetum#Vereine]]

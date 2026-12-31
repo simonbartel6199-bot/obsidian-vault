@@ -28,5 +28,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Die Stadt bewahren]]
-- [[Politisches_Netz_der_Lundharde#Aktive Beteiligte außerhalb der Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]
 - [[Stadtbuch_Nesborg#Vereine]]

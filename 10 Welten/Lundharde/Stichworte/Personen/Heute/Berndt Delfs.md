@@ -10,6 +10,7 @@ organisation: []
 rolle: "Bürgerliste Reetum"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
+fuehrt: ["Bürgerliste Reetum"]
 quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -21,11 +22,11 @@ tags: [lundharde, stichwort, person, entwurf]
 54 Jahre · Bürgerliste Reetum
 
 ## Stichworte
-- Verwaltungsnahe Mitte, sucht in jeder Sachfrage den Kompromiss, der am wenigsten Widerstand erzeugt — nicht den besten
+- Verwaltungsnahe Mitte; sucht den Kompromiss, der am wenigsten Widerstand erzeugt, auch wenn es nicht der beste ist
 
 ## Verbunden mit
 - [[Reetum]]
 
 ## Fundstellen
-- [[Politisches_Netz_der_Lundharde#Stadt Reetum · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#3.1 · Die Akteure]]
 - [[Stadtbuch_Reetum#Der Rat]]

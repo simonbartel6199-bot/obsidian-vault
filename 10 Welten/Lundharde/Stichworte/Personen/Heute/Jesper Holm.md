@@ -21,10 +21,9 @@ tags: [lundharde, stichwort, person, entwurf]
 34 Jahre · Dänische Liste
 
 ## Stichworte
-- Vertritt die dänische Minderheit gezielt, sonst fallweise ohne feste Linie — Verhandlungsmacht statt Ideologie
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Politisches_Netz_der_Lundharde#Stadt Nesborg · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]

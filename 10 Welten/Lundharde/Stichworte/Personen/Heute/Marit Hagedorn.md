@@ -26,5 +26,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - 
 
 ## Fundstellen
-- [[Politisches_Netz_der_Lundharde#Stadt Nesborg · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]
 - [[Stadtbuch_Nesborg#Stadtverwaltung]]

@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Wirtschaft der Lundharde
 
-Überblick, die größten Arbeitgeber, die Handwerkskammer, und das Wirtschaftsnetz — wer beliefert wen, wer hängt von wem ab. Das Wirtschaftsnetz folgt demselben Aufbau wie das *Politische Netz der Lundharde*, nur für wirtschaftliche statt politische Beziehungen.
+Überblick, die größten Arbeitgeber, die Handwerkskammer, die Kreissparkasse und die Wohnungsbaugesellschaft.
 
 ---
 
@@ -74,33 +74,7 @@ dokumentart: kanon
 
 ## 4 · Das Wirtschaftsnetz
 
-**Werft Norderhavn ↔ Handwerkskammer** — die engste Verbindung im Netz. Viele Zulieferbetriebe für Ausbau und Ausrüstung der Schiffe sind Handwerksbetriebe aus beiden Städten, organisiert über dieselbe Kammer, die auch die Ausbildung koordiniert.
-
-**Werft und Hafengesellschaft ↔ Torben Riewe (52)** — Nesborgs Ratsmitglied für Häfen, Fähre und Verkehr ist die politische Anlaufstelle für beide Betriebe. Wächst die Werft, landet das zuerst auf seinem Tisch, nicht im Rathaus allgemein.
-
-**Handwerkskammer ↔ Wenke Rickers (39)** — die Präsidentin sitzt zugleich für die Bürgerliste im Reetumer Stadtrat und spricht dort ausdrücklich für die Kammer. Handwerksanliegen erreichen die Politik ohne Umweg über Verbände oder Anhörungen.
-
-**Kurbetrieb Nesborg ↔ Christel Wandschneider (60)** — die Fraktionsvorsitzende der Wählergemeinschaft Kur und Stadt kommt selbst aus dem Kurbetrieb. Ihre Fraktion vertritt dessen wirtschaftliche Logik direkt im Rat: Tourismus finanziert den Erhalt der Stadt, das gibt ihm Vorrang vor reinen Wohnbevölkerungsinteressen — dieselbe Spannung, die den Fachkräftestreit mit dem Handwerk befeuert.
-
-**Hafengesellschaft Norderhavn ↔ Werft** — räumlich und wirtschaftlich untrennbar, auch wenn es formal zwei Unternehmen sind. Wächst die Werft, wächst automatisch auch der Hafenbetrieb mit.
-
-**Das Gewerbegebiet an der B1 ↔ der ganze Kreis** — mit dem Supermarkt für den Großeinkauf ist es der unscheinbarste, aber meistbesuchte Wirtschaftsstandort überhaupt. Spediteure und Werkstätten dort beliefern faktisch alle anderen Akteure im Netz — die Werft, den Kurbetrieb, die Höfe —, ohne dass es dafür eine eigene Lobby oder Vertretung bräuchte. Reine Infrastruktur, die trotzdem jeder braucht.
-
-**Kurbetrieb Nesborg ↔ Handwerkskammer, Spannung** — beide werben um dieselben Fachkräfte, vor allem Elektro- und Sanitärtechnik. Der Kurbetrieb zahlt oft besser, was kleinere Handwerksbetriebe zunehmend zu spüren bekommen.
-
-**Reetum ↔ Nesborg, dieselbe Spannung auf höherer Ebene** — beide Städte wachsen gleichzeitig und ziehen sich gegenseitig Fachkräfte ab, ohne dass eine Seite eindeutig verliert.
-
-**Berufsbildende Schule ↔ Handwerkskammer** — die Kammer sitzt im Prüfungsausschuss, organisiert überbetriebliche Ausbildung für Betriebe, die nicht jede Fachrichtung selbst abdecken können.
-
-**Klinikum Reetum ↔ Kurbetrieb Nesborg** — keine direkte Verbindung, aber eine wachsende Überschneidung: Immer mehr Kurgäste kommen mit echten medizinischen Anliegen statt reiner Erholung, was den Kurbetrieb näher an eine Gesundheitseinrichtung rückt, ohne dass er formal eine wäre.
-
-**Die zwanzig Höfe ↔ Markt** — direkte Belieferung, kurze Wege. Reetums und Nesborgs Wochenmärkte leben spürbar von dieser Nähe, anders als in vielen anderen Kreisen, wo Marktware oft von weiter herkommt.
-
-**Hochschule für Ozeanografie ↔ Fischerei, wechselseitig** — die Hochschule liefert Daten zu Fischbeständen, von denen die Fischer profitieren; die Fischer liefern im Gegenzug praktische Beobachtungen, die in die Forschung einfließen. Eine der wenigen Verbindungen im Netz, die beiden Seiten ausschließlich nützt.
-
-**Fischerei ↔ Tourismus** — ambivalent. Der Fischerkai im Yachthafen ist touristische Attraktion und Arbeitsplatz zugleich, was gelegentlich zu Reibung führt, wenn Kreuzfahrtgäste genau dort fotografieren wollen, wo gerade gearbeitet wird.
-
-**Familie von Ehrenfeld ↔ mehrere Institutionen im Kreis** — als alteingesessene, extrem wohlhabende Familie mit Ländereien rund um Schloßwerder tritt sie nirgends politisch in Erscheinung, wirkt aber über Landverpachtung an mehrere der zwanzig Höfe und großzügige Förderung einzelner Institutionen (etwa die DGzRS) still im Hintergrund mit.
+Wer wen beliefert, wer um dieselben Leute wirbt und wer über wen in die Politik kommt, steht im [[Politisches_Netz_der_Lundharde|Politischen Netz der Lundharde]], für den Kreis in Abschnitt 2.4, für Reetum in 3.4 und für Nesborg in 4.4.
 
 ---
 

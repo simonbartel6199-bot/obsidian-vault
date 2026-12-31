@@ -10,7 +10,8 @@ organisation: []
 rolle: "Wählergemeinschaft Kur und Stadt"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Wirtschaft_der_Lundharde", "Politisches_Netz_der_Lundharde", "Stadtbuch_Nesborg"]
+fuehrt: ["Wählergemeinschaft Kur und Stadt"]
+quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Christel Wandschneider
@@ -21,13 +22,11 @@ tags: [lundharde, stichwort, person, entwurf]
 60 Jahre · Wählergemeinschaft Kur und Stadt
 
 ## Stichworte
-- Kurbetrieb Nesborg ↔ Christel Wandschneider (60) — die Fraktionsvorsitzende der Wählergemeinschaft Kur und Stadt kommt selbst aus dem Kurbetrieb
-- Vertritt den Kurbetrieb und seine wirtschaftliche Logik — Tourismus finanziert den Erhalt der Stadt, deshalb Vorrang vor Wohnbevölkerungsinteressen
+- Tourismus bezahlt den Erhalt der Stadt und geht deshalb vor
 
 ## Verbunden mit
-- [[Nesborg]]
+- 
 
 ## Fundstellen
-- [[Wirtschaft_der_Lundharde#4 · Das Wirtschaftsnetz]]
-- [[Politisches_Netz_der_Lundharde#Stadt Nesborg · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]
 - [[Stadtbuch_Nesborg#Der Rat]]

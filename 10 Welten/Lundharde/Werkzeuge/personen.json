@@ -19447,66 +19447,61 @@
   "art": "text"
  },
  {
-  "name": "Kerstin Michels",
-  "alter": 52,
-  "rolle": "Landrätin",
-  "text": "",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Kreisebene",
-  "kopf": [
-   "Kreisebene"
-  ],
-  "zeile": 20,
-  "art": "zelle"
- },
- {
-  "name": "Jan von Störte",
-  "alter": 46,
-  "rolle": "stellvertretender Landrat",
-  "text": "",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Kreisebene",
-  "kopf": [
-   "Kreisebene"
-  ],
-  "zeile": 21,
-  "art": "zelle"
- },
- {
-  "name": "Imke Kock",
-  "alter": 58,
-  "rolle": "Naturschutzfraktion",
-  "text": "6 · Stellt Naturschutz über alles andere. Ihr bekanntester — und krachend gescheiterter — Antrag forderte, Sturmfluten, Hochwasser und Waldbrände per Kreistagsbeschluss zu verbieten. Dazu der Klassiker: „artgerechterer\" Küstenschutz bei Sturmfluten",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Kreisebene",
-  "kopf": [
-   "Kreisebene"
-  ],
-  "zeile": 33,
-  "art": "zelle"
- },
- {
   "name": "Torben Riewe",
   "alter": 52,
   "rolle": "Fortschrittsfraktion",
-  "text": "15 · Zwei Flügel unter einem Dach: „Nachhaltiger Fortschritt\" (9 Sitze) verbindet Fortschritt und Umweltschutz für eine tragfähige Zukunft; „Fortschritt zuerst\" (6 Sitze) will Fortschritt um jeden Preis, notfalls auf Kosten der Umwelt. Beide stimmen selten gleich ab, treten aber nie getrennt an",
+  "text": "15 · Zwei Flügel unter einem Dach: „Nachhaltiger Fortschritt“ (9 Sitze) verbindet Fortschritt und Umweltschutz, „Fortschritt zuerst“ (6 Sitze) will Fortschritt notfalls auf Kosten der Umwelt",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Kreisebene",
+  "abschnitt": "2.1 · Die Akteure",
   "kopf": [
-   "Kreisebene"
+   "Politisches Netz der Lundharde",
+   "2 · Der Kreis",
+   "2.1 · Die Akteure"
   ],
-  "zeile": 34,
+  "zeile": 32,
   "art": "zelle"
  },
  {
   "name": "Björn Wyker",
   "alter": 53,
   "rolle": "Heimatfraktion",
-  "text": "8 · Will möglichst wenig von außen hereinlassen, vor allem bei der Ernährung. Hält den Landkreis für den besten Deutschlands. Bekannter für Fischbrötchen-Fotos und Jever in der Hand als für Anträge — leugnet die Überfischung der Meere, um den eigenen Konsum nicht infrage stellen zu müssen. Postet im Jahr nachweislich mehr auf Social Media, als er Sitzungstage im Kreistag wahrnimmt",
+  "text": "8 · Will möglichst wenig von außen hereinlassen, vor allem bei der Ernährung, und hält den Landkreis für den besten Deutschlands",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Kreisebene",
+  "abschnitt": "2.1 · Die Akteure",
   "kopf": [
-   "Kreisebene"
+   "Politisches Netz der Lundharde",
+   "2 · Der Kreis",
+   "2.1 · Die Akteure"
+  ],
+  "zeile": 33,
+  "art": "zelle"
+ },
+ {
+  "name": "Imke Kock",
+  "alter": 58,
+  "rolle": "Naturschutzfraktion",
+  "text": "6 · Stellt Naturschutz über alles andere. Ihr bekanntester Antrag wollte Sturmfluten, Hochwasser und Waldbrände per Kreistagsbeschluss verbieten und scheiterte krachend. Ein Klassiker ist auch ihr „artgerechterer“ Küstenschutz",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "2.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "2 · Der Kreis",
+   "2.1 · Die Akteure"
+  ],
+  "zeile": 34,
+  "art": "zelle"
+ },
+ {
+  "name": "Kordula Ahrens",
+  "alter": 44,
+  "rolle": "Sozialfraktion",
+  "text": "5 · Bezahlbarer Wohnraum, faire Löhne, Gleichberechtigung",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "2.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "2 · Der Kreis",
+   "2.1 · Die Akteure"
   ],
   "zeile": 35,
   "art": "zelle"
@@ -19515,11 +19510,13 @@
   "name": "Torge Sass",
   "alter": 48,
   "rolle": "Fischerfraktion",
-  "text": "4 · Vertritt die tatsächlichen Fischer, setzt sich für Flottenmodernisierung und nachhaltige Fischerei ein. Fast identischer Name wie die Fischereifraktion, fast entgegengesetzte Politik",
+  "text": "4 · Vertritt die Fischer, die wirklich hinausfahren: modernere Flotte, nachhaltige Fischerei",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Kreisebene",
+  "abschnitt": "2.1 · Die Akteure",
   "kopf": [
-   "Kreisebene"
+   "Politisches Netz der Lundharde",
+   "2 · Der Kreis",
+   "2.1 · Die Akteure"
   ],
   "zeile": 37,
   "art": "zelle"
@@ -19528,41 +19525,300 @@
   "name": "Rune Sandvik",
   "alter": 34,
   "rolle": "Fraktion der kleinen Leute",
-  "text": "3 · Klingt nach einer Interessenvertretung des einfachen Volkes — ist es nicht. Vertritt ausschließlich Menschen unter 1,60 m Körpergröße: abgesenkte Rednerpulte, niedrigere Haltegriffe im ÖPNV, Kritik an „körpergrößenblinder\" Stadtplanung. Jede Wahlperiode fragt mindestens ein Journalist nach „Anliegen der einfachen Bürger\" — die Antwort geht höflich am Thema vorbei",
+  "text": "3 · Vertritt ausschließlich Menschen unter 1,60 Metern: abgesenkte Rednerpulte, niedrigere Haltegriffe im Bus, Kritik an „körpergrößenblinder“ Stadtplanung",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Kreisebene",
+  "abschnitt": "2.1 · Die Akteure",
   "kopf": [
-   "Kreisebene"
+   "Politisches Netz der Lundharde",
+   "2 · Der Kreis",
+   "2.1 · Die Akteure"
   ],
   "zeile": 38,
   "art": "zelle"
  },
  {
-  "name": "Kordula Ahrens",
-  "alter": 44,
-  "rolle": "Sozialfraktion",
-  "text": "5 · Setzt sich tatsächlich für die Belange des einfachen Volkes ein — bezahlbarer Wohnraum, faire Löhne, Gleichberechtigung. Wird von Journalisten regelmäßig mit der Fraktion der kleinen Leute verwechselt, was beide Seiten unterschiedlich amüsant finden",
+  "name": "Kerstin Michels",
+  "alter": 52,
+  "rolle": "Landrätin; Doppelrolle, weil Kreistag und Verwaltung bei ihr zusammenlaufen",
+  "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Kreisebene",
+  "abschnitt": "2.1 · Die Akteure",
   "kopf": [
-   "Kreisebene"
+   "Politisches Netz der Lundharde",
+   "2 · Der Kreis",
+   "2.1 · Die Akteure"
   ],
-  "zeile": 39,
+  "zeile": 45,
+  "art": "zelle"
+ },
+ {
+  "name": "Jan von Störte",
+  "alter": 46,
+  "rolle": "stellvertretender Landrat",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "2.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "2 · Der Kreis",
+   "2.1 · Die Akteure"
+  ],
+  "zeile": 46,
+  "art": "zelle"
+ },
+ {
+  "name": "Detlev Sierk",
+  "alter": 57,
+  "rolle": "Kreisbrandmeister; Aufsicht über alle acht Ortswehren und ihre Beschaffung",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "2.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "2 · Der Kreis",
+   "2.1 · Die Akteure"
+  ],
+  "zeile": 47,
+  "art": "zelle"
+ },
+ {
+  "name": "Torben Riewe",
+  "alter": 52,
+  "rolle": "führt im Kreistag die Fortschrittsfraktion und in Nesborgs Verwaltung Häfen, Fähre und Verkehr; Doppelrolle",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "2.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "2 · Der Kreis",
+   "2.1 · Die Akteure"
+  ],
+  "zeile": 48,
+  "art": "zelle"
+ },
+ {
+  "name": "Roswitha Schlichting",
+  "alter": 55,
+  "rolle": "Vorsitzende des Deichverbands",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "2.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "2 · Der Kreis",
+   "2.1 · Die Akteure"
+  ],
+  "zeile": 49,
+  "art": "zelle"
+ },
+ {
+  "name": "Wenke Rickers",
+  "alter": 39,
+  "rolle": "vertritt rund 1.100 Betriebe; Rickers sitzt zugleich für die Bürgerliste im Reetumer Rat, Doppelrolle",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "2.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "2 · Der Kreis",
+   "2.1 · Die Akteure"
+  ],
+  "zeile": 52,
+  "art": "zelle"
+ },
+ {
+  "name": "Hartmut Pfennig",
+  "alter": 58,
+  "rolle": "finanziert Werft, Handwerk und die zwanzig Höfe",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "2.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "2 · Der Kreis",
+   "2.1 · Die Akteure"
+  ],
+  "zeile": 55,
+  "art": "zelle"
+ },
+ {
+  "name": "Berndt Delfs",
+  "alter": 54,
+  "rolle": "Bürgerliste Reetum",
+  "text": "15 · Verwaltungsnahe Mitte; sucht den Kompromiss, der am wenigsten Widerstand erzeugt, auch wenn es nicht der beste ist",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "3.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
+  ],
+  "zeile": 226,
+  "art": "zelle"
+ },
+ {
+  "name": "Timm Hollmann",
+  "alter": 58,
+  "rolle": "Wählergemeinschaft Hafen und Marsch",
+  "text": "12 · Vertritt Hafen und Landwirtschaft; gespalten, wo die beiden Verschiedenes wollen",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "3.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
+  ],
+  "zeile": 227,
+  "art": "zelle"
+ },
+ {
+  "name": "Dr. Halina Meinert",
+  "alter": 47,
+  "rolle": "Grüne Liste",
+  "text": "8 · Umwelt- und Klimaschutz zuerst, wissenschaftlich begründet, bei Bauvorhaben wenig kompromissbereit",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "3.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
+  ],
+  "zeile": 228,
+  "art": "zelle"
+ },
+ {
+  "name": "Kevin Riecken",
+  "alter": 33,
+  "rolle": "Burgerliste",
+  "text": "4 · Mehr Burger-Restaurants in der Stadt; zu allem anderen keine erkennbare Position",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "3.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
+  ],
+  "zeile": 229,
+  "art": "zelle"
+ },
+ {
+  "name": "Berndt Delfs",
+  "alter": 54,
+  "rolle": "kommt aus einem Verwaltungsberuf und sucht Ausgewogenheit",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "3.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
+  ],
+  "zeile": 236,
+  "art": "zelle"
+ },
+ {
+  "name": "Wenke Rickers",
+  "alter": 39,
+  "rolle": "Bürgerliste; Präsidentin der Handwerkskammer, Doppelrolle",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "3.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
+  ],
+  "zeile": 237,
+  "art": "zelle"
+ },
+ {
+  "name": "Timm Hollmann",
+  "alter": 58,
+  "rolle": "Reeder, Doppelrolle",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "3.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
+  ],
+  "zeile": 238,
+  "art": "zelle"
+ },
+ {
+  "name": "Rieka Peper",
+  "alter": 44,
+  "rolle": "Wählergemeinschaft Hafen und Marsch; Landwirtin aus der Marsch, Doppelrolle",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "3.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
+  ],
+  "zeile": 239,
+  "art": "zelle"
+ },
+ {
+  "name": "Dr. Halina Meinert",
+  "alter": 47,
+  "rolle": "Meeresbiologin an der Hochschule",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "3.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
+  ],
+  "zeile": 240,
+  "art": "zelle"
+ },
+ {
+  "name": "Jost Klaassen",
+  "alter": 29,
+  "rolle": "Grüne Liste; jüngstes Ratsmitglied, Fahrradaktivist",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "3.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
+  ],
+  "zeile": 241,
+  "art": "zelle"
+ },
+ {
+  "name": "Kevin Riecken",
+  "alter": 33,
+  "rolle": "betreibt einen Burgerladen im Speicherviertel, Doppelrolle",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "3.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
+  ],
+  "zeile": 242,
   "art": "zelle"
  },
  {
   "name": "Moritz Bernstein",
   "alter": 43,
-  "rolle": "Bürgermeister",
+  "rolle": "Bürgermeister; Doppelrolle, weil Rat und Verwaltung bei ihm zusammenlaufen",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 109,
+  "zeile": 248,
   "art": "zelle"
  },
  {
@@ -19571,13 +19827,13 @@
   "rolle": "Erste Stadträtin, Umwelt und Stadtentwicklung",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 110,
+  "zeile": 249,
   "art": "zelle"
  },
  {
@@ -19586,13 +19842,13 @@
   "rolle": "Bauen und Denkmalpflege",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 111,
+  "zeile": 250,
   "art": "zelle"
  },
  {
@@ -19601,13 +19857,13 @@
   "rolle": "Mobilität",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 112,
+  "zeile": 251,
   "art": "zelle"
  },
  {
@@ -19616,13 +19872,13 @@
   "rolle": "Jugend, Familie und Schule",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 113,
+  "zeile": 252,
   "art": "zelle"
  },
  {
@@ -19631,13 +19887,13 @@
   "rolle": "Häfen und Wasser",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 114,
+  "zeile": 253,
   "art": "zelle"
  },
  {
@@ -19646,13 +19902,13 @@
   "rolle": "Kämmerei",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 115,
+  "zeile": 254,
   "art": "zelle"
  },
  {
@@ -19661,13 +19917,13 @@
   "rolle": "Ordnung und Bürgeramt",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 116,
+  "zeile": 255,
   "art": "zelle"
  },
  {
@@ -19676,13 +19932,13 @@
   "rolle": "Kultur und Museen",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 117,
+  "zeile": 256,
   "art": "zelle"
  },
  {
@@ -19691,13 +19947,28 @@
   "rolle": "Hafenverwaltung",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 118,
+  "zeile": 257,
+  "art": "zelle"
+ },
+ {
+  "name": "Broder Fehn",
+  "alter": 59,
+  "rolle": "Hafenmeister; entscheidet faktisch über die Liegeplatzgebühren",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "3.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
+  ],
+  "zeile": 258,
   "art": "zelle"
  },
  {
@@ -19706,133 +19977,28 @@
   "rolle": "Stadtwerke",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 119,
-  "art": "zelle"
- },
- {
-  "name": "Berndt Delfs",
-  "alter": 54,
-  "rolle": "Bürgerliste Reetum",
-  "text": "15 · Verwaltungsnahe Mitte, sucht in jeder Sachfrage den Kompromiss, der am wenigsten Widerstand erzeugt — nicht den besten",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
-  "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
-  ],
-  "zeile": 125,
-  "art": "zelle"
- },
- {
-  "name": "Wenke Rickers",
-  "alter": 39,
-  "rolle": "Bürgerliste Reetum",
-  "text": "15 · Verwaltungsnahe Mitte, sucht in jeder Sachfrage den Kompromiss, der am wenigsten Widerstand erzeugt — nicht den besten",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
-  "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
-  ],
-  "zeile": 125,
-  "art": "zelle"
- },
- {
-  "name": "Timm Hollmann",
-  "alter": 58,
-  "rolle": "Wählergemeinschaft Hafen und Marsch",
-  "text": "12 · Reine Interessenvertretung zweier Berufsgruppen (Hafen, Landwirtschaft), inhaltlich oft gespalten, wenn beide Interessen auseinanderlaufen",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
-  "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
-  ],
-  "zeile": 126,
-  "art": "zelle"
- },
- {
-  "name": "Rieka Peper",
-  "alter": 44,
-  "rolle": "Wählergemeinschaft Hafen und Marsch",
-  "text": "12 · Reine Interessenvertretung zweier Berufsgruppen (Hafen, Landwirtschaft), inhaltlich oft gespalten, wenn beide Interessen auseinanderlaufen",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
-  "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
-  ],
-  "zeile": 126,
-  "art": "zelle"
- },
- {
-  "name": "Dr. Halina Meinert",
-  "alter": 47,
-  "rolle": "Grüne Liste",
-  "text": "8 · Umwelt- und Klimaschutz zuerst, wissenschaftlich argumentiert, wenig kompromissbereit bei Bauvorhaben",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
-  "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
-  ],
-  "zeile": 127,
-  "art": "zelle"
- },
- {
-  "name": "Jost Klaassen",
-  "alter": 29,
-  "rolle": "Grüne Liste",
-  "text": "8 · Umwelt- und Klimaschutz zuerst, wissenschaftlich argumentiert, wenig kompromissbereit bei Bauvorhaben",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
-  "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
-  ],
-  "zeile": 127,
-  "art": "zelle"
- },
- {
-  "name": "Kevin Riecken",
-  "alter": 33,
-  "rolle": "Burgerliste",
-  "text": "4 · Eine einzige Sachfrage (mehr Burger-Restaurants), keine erkennbare Position zu allem anderen",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Reetum · Verwaltung",
-  "kopf": [
-   "Reetum",
-   "Akteure",
-   "Stadt Reetum · Verwaltung"
-  ],
-  "zeile": 128,
+  "zeile": 259,
   "art": "zelle"
  },
  {
   "name": "Dr. Reinhard Mauer",
   "alter": 68,
-  "rolle": "Denkmalschutzverein; außerhalb der Verwaltung, innerhalb jedes Verfahrens",
+  "rolle": "Denkmalschutzverein; gehört nicht zur Verwaltung und ist an jedem Verfahren beteiligt",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Aktive Beteiligte außerhalb der Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Aktive Beteiligte außerhalb der Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 134,
+  "zeile": 265,
   "art": "zelle"
  },
  {
@@ -19841,13 +20007,13 @@
   "rolle": "Kleingartenverein Am Wall; sitzt auf der einzigen freien Fläche",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Aktive Beteiligte außerhalb der Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Aktive Beteiligte außerhalb der Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 135,
+  "zeile": 266,
   "art": "zelle"
  },
  {
@@ -19856,13 +20022,13 @@
   "rolle": "Anwalt für Bau- und Erbrecht; vertritt Bauherren gegen die Denkmalpflege",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Aktive Beteiligte außerhalb der Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Aktive Beteiligte außerhalb der Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 136,
+  "zeile": 267,
   "art": "zelle"
  },
  {
@@ -19871,73 +20037,238 @@
   "rolle": "Hospitalstiftung St. Jürgen, Trägerin des Klinikums",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Aktive Beteiligte außerhalb der Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Aktive Beteiligte außerhalb der Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 137,
+  "zeile": 268,
   "art": "zelle"
  },
  {
   "name": "Kalle Torgau",
   "alter": 55,
-  "rolle": "Reetumer SV 1904 und Turnerschaft; Nutzungsfragen im Wallstadion",
+  "rolle": "Reetumer SV 1904",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Aktive Beteiligte außerhalb der Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Aktive Beteiligte außerhalb der Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 138,
+  "zeile": 269,
   "art": "zelle"
  },
  {
   "name": "Karin Reck",
   "alter": 58,
-  "rolle": "Reetumer SV 1904 und Turnerschaft; Nutzungsfragen im Wallstadion",
+  "rolle": "Turnerschaft Reetum",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Aktive Beteiligte außerhalb der Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Aktive Beteiligte außerhalb der Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 138,
+  "zeile": 270,
   "art": "zelle"
  },
  {
-  "name": "Broder Fehn",
-  "alter": 59,
-  "rolle": "Hafenmeister; entscheidet faktisch über Liegeplatzgebühren",
+  "name": "Marion Callsen",
+  "alter": 51,
+  "rolle": "Wohnungsbaugesellschaft Lundharde, getragen von beiden Städten, rund 1.100 Wohnungen",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Aktive Beteiligte außerhalb der Verwaltung",
+  "abschnitt": "3.1 · Die Akteure",
   "kopf": [
-   "Reetum",
-   "Akteure",
-   "Aktive Beteiligte außerhalb der Verwaltung"
+   "Politisches Netz der Lundharde",
+   "3 · Reetum",
+   "3.1 · Die Akteure"
   ],
-  "zeile": 139,
+  "zeile": 271,
+  "art": "zelle"
+ },
+ {
+  "name": "Hauke Martens",
+  "alter": 55,
+  "rolle": "Bürgerliste Nesborg",
+  "text": "12 · Vertritt die Bewohner gegen die Verdrängung durch den Tourismus",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "4.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
+  ],
+  "zeile": 398,
+  "art": "zelle"
+ },
+ {
+  "name": "Christel Wandschneider",
+  "alter": 60,
+  "rolle": "Wählergemeinschaft Kur und Stadt",
+  "text": "10 · Tourismus bezahlt den Erhalt der Stadt und geht deshalb vor",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "4.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
+  ],
+  "zeile": 399,
+  "art": "zelle"
+ },
+ {
+  "name": "Mette Lorentzen",
+  "alter": 49,
+  "rolle": "Dänische Liste",
+  "text": "7 · Vertritt die dänische Minderheit, sonst von Fall zu Fall ohne feste Linie",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "4.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
+  ],
+  "zeile": 400,
+  "art": "zelle"
+ },
+ {
+  "name": "Rudi Tiedemann",
+  "alter": 44,
+  "rolle": "Dominoliste",
+  "text": "4 · Vertritt die Dominospieler: ein jährlicher Dominotag im Kurpark, öffentliche Dominotische Am Sande; zu allem anderen keine erkennbare Position",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "4.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
+  ],
+  "zeile": 401,
+  "art": "zelle"
+ },
+ {
+  "name": "Hauke Martens",
+  "alter": 55,
+  "rolle": "bringt die Ferienwohnungen in fast jeder Ratssitzung zur Sprache",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "4.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
+  ],
+  "zeile": 408,
+  "art": "zelle"
+ },
+ {
+  "name": "Silja Lammers",
+  "alter": 42,
+  "rolle": "Bürgerliste Nesborg",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "4.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
+  ],
+  "zeile": 409,
+  "art": "zelle"
+ },
+ {
+  "name": "Christel Wandschneider",
+  "alter": 60,
+  "rolle": "kommt aus dem Kurbetrieb, Doppelrolle",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "4.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
+  ],
+  "zeile": 410,
+  "art": "zelle"
+ },
+ {
+  "name": "Norwin Ohl",
+  "alter": 37,
+  "rolle": "Wählergemeinschaft Kur und Stadt",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "4.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
+  ],
+  "zeile": 411,
+  "art": "zelle"
+ },
+ {
+  "name": "Mette Lorentzen",
+  "alter": 49,
+  "rolle": "entscheidet bei knappen Abstimmungen oft mit",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "4.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
+  ],
+  "zeile": 412,
+  "art": "zelle"
+ },
+ {
+  "name": "Jesper Holm",
+  "alter": 34,
+  "rolle": "Dänische Liste",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "4.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
+  ],
+  "zeile": 413,
+  "art": "zelle"
+ },
+ {
+  "name": "Rudi Tiedemann",
+  "alter": 44,
+  "rolle": "veranstaltet Skatrunden im Rathauskeller",
+  "text": "",
+  "band": "Politisches_Netz_der_Lundharde",
+  "abschnitt": "4.1 · Die Akteure",
+  "kopf": [
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
+  ],
+  "zeile": 414,
   "art": "zelle"
  },
  {
   "name": "Hanne Wittrock",
   "alter": 54,
-  "rolle": "Bürgermeisterin",
+  "rolle": "Bürgermeisterin; Doppelrolle, weil Rat und Verwaltung bei ihr zusammenlaufen",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 215,
+  "zeile": 420,
   "art": "zelle"
  },
  {
@@ -19946,13 +20277,13 @@
   "rolle": "Erster Stadtrat, Kämmerei",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 216,
+  "zeile": 421,
   "art": "zelle"
  },
  {
@@ -19961,13 +20292,13 @@
   "rolle": "Bauen und Denkmalpflege",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 217,
+  "zeile": 422,
   "art": "zelle"
  },
  {
@@ -19976,13 +20307,13 @@
   "rolle": "Kur und Tourismus",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 218,
+  "zeile": 423,
   "art": "zelle"
  },
  {
@@ -19991,13 +20322,13 @@
   "rolle": "Stadtentwicklung und Umwelt",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 219,
+  "zeile": 424,
   "art": "zelle"
  },
  {
@@ -20006,13 +20337,13 @@
   "rolle": "Ordnung und Bürgeramt, zugleich BvE",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 220,
+  "zeile": 425,
   "art": "zelle"
  },
  {
@@ -20021,43 +20352,28 @@
   "rolle": "Jugend, Familie und Schule",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 221,
+  "zeile": 426,
   "art": "zelle"
  },
  {
   "name": "Torben Riewe",
   "alter": 52,
-  "rolle": "Häfen, Fähre und Verkehr",
+  "rolle": "Häfen, Fähre und Verkehr; im Kreistag Vorsitz der Fortschrittsfraktion, Doppelrolle",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 222,
-  "art": "zelle"
- },
- {
-  "name": "Marlies Kamp",
-  "alter": 56,
-  "rolle": "Stadtwerke",
-  "text": "",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
-  "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
-  ],
-  "zeile": 223,
+  "zeile": 427,
   "art": "zelle"
  },
  {
@@ -20066,118 +20382,28 @@
   "rolle": "Kultur",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 224,
+  "zeile": 428,
   "art": "zelle"
  },
  {
-  "name": "Hauke Martens",
-  "alter": 55,
-  "rolle": "Bürgerliste Nesborg",
-  "text": "12 · Vertritt die Wohnbevölkerung gegen die Verdrängung durch Tourismus — bei fast jeder Sachfrage die Bewohnerperspektive zuerst",
+  "name": "Marlies Kamp",
+  "alter": 56,
+  "rolle": "Stadtwerke",
+  "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 230,
-  "art": "zelle"
- },
- {
-  "name": "Silja Lammers",
-  "alter": 42,
-  "rolle": "Bürgerliste Nesborg",
-  "text": "12 · Vertritt die Wohnbevölkerung gegen die Verdrängung durch Tourismus — bei fast jeder Sachfrage die Bewohnerperspektive zuerst",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
-  "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
-  ],
-  "zeile": 230,
-  "art": "zelle"
- },
- {
-  "name": "Christel Wandschneider",
-  "alter": 60,
-  "rolle": "Wählergemeinschaft Kur und Stadt",
-  "text": "10 · Vertritt den Kurbetrieb und seine wirtschaftliche Logik — Tourismus finanziert den Erhalt der Stadt, deshalb Vorrang vor Wohnbevölkerungsinteressen",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
-  "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
-  ],
-  "zeile": 231,
-  "art": "zelle"
- },
- {
-  "name": "Norwin Ohl",
-  "alter": 37,
-  "rolle": "Wählergemeinschaft Kur und Stadt",
-  "text": "10 · Vertritt den Kurbetrieb und seine wirtschaftliche Logik — Tourismus finanziert den Erhalt der Stadt, deshalb Vorrang vor Wohnbevölkerungsinteressen",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
-  "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
-  ],
-  "zeile": 231,
-  "art": "zelle"
- },
- {
-  "name": "Mette Lorentzen",
-  "alter": 49,
-  "rolle": "Dänische Liste",
-  "text": "7 · Vertritt die dänische Minderheit gezielt, sonst fallweise ohne feste Linie — Verhandlungsmacht statt Ideologie",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
-  "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
-  ],
-  "zeile": 232,
-  "art": "zelle"
- },
- {
-  "name": "Jesper Holm",
-  "alter": 34,
-  "rolle": "Dänische Liste",
-  "text": "7 · Vertritt die dänische Minderheit gezielt, sonst fallweise ohne feste Linie — Verhandlungsmacht statt Ideologie",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
-  "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
-  ],
-  "zeile": 232,
-  "art": "zelle"
- },
- {
-  "name": "Rudi Tiedemann",
-  "alter": 44,
-  "rolle": "Dominoliste",
-  "text": "4 · Eine einzige Sachfrage (Dominospiel-Infrastruktur), keine erkennbare Position zu allem anderen",
-  "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Stadt Nesborg · Verwaltung",
-  "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Stadt Nesborg · Verwaltung"
-  ],
-  "zeile": 233,
+  "zeile": 429,
   "art": "zelle"
  },
  {
@@ -20186,13 +20412,13 @@
   "rolle": "Bistum Nesborg",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Bistum und Stift",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Bistum und Stift"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 239,
+  "zeile": 435,
   "art": "zelle"
  },
  {
@@ -20201,13 +20427,13 @@
   "rolle": "Domkapitel",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Bistum und Stift",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Bistum und Stift"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 240,
+  "zeile": 436,
   "art": "zelle"
  },
  {
@@ -20216,43 +20442,43 @@
   "rolle": "Nesborger HV; die Arena ist gebaut, aber nicht abbezahlt",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Aktive Beteiligte außerhalb der Verwaltung",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Aktive Beteiligte außerhalb der Verwaltung"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 246,
+  "zeile": 438,
   "art": "zelle"
  },
  {
   "name": "Manuela Albrecht",
   "alter": 57,
-  "rolle": "Kurverein; vertritt auch die auswärtigen Mitglieder",
+  "rolle": "Kurverein; spricht auch für die auswärtigen Mitglieder",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Aktive Beteiligte außerhalb der Verwaltung",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Aktive Beteiligte außerhalb der Verwaltung"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 247,
+  "zeile": 439,
   "art": "zelle"
  },
  {
   "name": "Nadine Köster",
   "alter": 45,
-  "rolle": "Leitung der Rettungswache",
+  "rolle": "Leiterin der Rettungswache",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Aktive Beteiligte außerhalb der Verwaltung",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Aktive Beteiligte außerhalb der Verwaltung"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 248,
+  "zeile": 440,
   "art": "zelle"
  },
  {
@@ -20261,13 +20487,13 @@
   "rolle": "Wehrführerin",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Aktive Beteiligte außerhalb der Verwaltung",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Aktive Beteiligte außerhalb der Verwaltung"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 249,
+  "zeile": 441,
   "art": "zelle"
  },
  {
@@ -20276,13 +20502,13 @@
   "rolle": "Heimatverein; äußert sich zu jedem Bauvorhaben auf der Halbinsel",
   "text": "",
   "band": "Politisches_Netz_der_Lundharde",
-  "abschnitt": "Aktive Beteiligte außerhalb der Verwaltung",
+  "abschnitt": "4.1 · Die Akteure",
   "kopf": [
-   "Nesborg",
-   "Akteure",
-   "Aktive Beteiligte außerhalb der Verwaltung"
+   "Politisches Netz der Lundharde",
+   "4 · Nesborg",
+   "4.1 · Die Akteure"
   ],
-  "zeile": 250,
+  "zeile": 442,
   "art": "zelle"
  },
  {
@@ -26604,48 +26830,6 @@
   "art": "text"
  },
  {
-  "name": "Torben Riewe",
-  "alter": 52,
-  "rolle": "",
-  "text": "Werft und Hafengesellschaft ↔ Torben Riewe (52) — Nesborgs Ratsmitglied für Häfen, Fähre und Verkehr ist die politische Anlaufstelle für beide Betriebe.",
-  "band": "Wirtschaft_der_Lundharde",
-  "abschnitt": "4 · Das Wirtschaftsnetz",
-  "kopf": [
-   "Wirtschaft der Lundharde",
-   "4 · Das Wirtschaftsnetz"
-  ],
-  "zeile": 79,
-  "art": "text"
- },
- {
-  "name": "Wenke Rickers",
-  "alter": 39,
-  "rolle": "",
-  "text": "Handwerkskammer ↔ Wenke Rickers (39) — die Präsidentin sitzt zugleich für die Bürgerliste im Reetumer Stadtrat und spricht dort ausdrücklich für die Kammer.",
-  "band": "Wirtschaft_der_Lundharde",
-  "abschnitt": "4 · Das Wirtschaftsnetz",
-  "kopf": [
-   "Wirtschaft der Lundharde",
-   "4 · Das Wirtschaftsnetz"
-  ],
-  "zeile": 81,
-  "art": "text"
- },
- {
-  "name": "Christel Wandschneider",
-  "alter": 60,
-  "rolle": "",
-  "text": "Kurbetrieb Nesborg ↔ Christel Wandschneider (60) — die Fraktionsvorsitzende der Wählergemeinschaft Kur und Stadt kommt selbst aus dem Kurbetrieb.",
-  "band": "Wirtschaft_der_Lundharde",
-  "abschnitt": "4 · Das Wirtschaftsnetz",
-  "kopf": [
-   "Wirtschaft der Lundharde",
-   "4 · Das Wirtschaftsnetz"
-  ],
-  "zeile": 83,
-  "art": "text"
- },
- {
   "name": "Hartmut Pfennig",
   "alter": 58,
   "rolle": "",
@@ -26656,7 +26840,7 @@
    "Wirtschaft der Lundharde",
    "5 · Kreissparkasse Lundharde"
   ],
-  "zeile": 111,
+  "zeile": 85,
   "art": "text"
  },
  {
@@ -26670,7 +26854,7 @@
    "Wirtschaft der Lundharde",
    "6 · Wohnungsbaugesellschaft Lundharde"
   ],
-  "zeile": 122,
+  "zeile": 96,
   "art": "text"
  },
  {

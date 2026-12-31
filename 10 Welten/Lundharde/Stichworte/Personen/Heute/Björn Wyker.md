@@ -8,6 +8,7 @@ alter: 53
 viertel: []
 organisation: []
 rolle: "Heimatfraktion"
+fuehrt: ["Heimatfraktion"]
 quelle: ["Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -19,10 +20,10 @@ tags: [lundharde, stichwort, person, entwurf]
 53 Jahre · Heimatfraktion
 
 ## Stichworte
-- Will möglichst wenig von außen hereinlassen, vor allem bei der Ernährung. Hält den Landkreis für den besten Deutschlands. Bekannter für Fischbrötchen-Fotos und Jever in der Hand als für Anträge — leugnet die Überfischung der Meere, um den eigenen Konsum nicht infrage stellen zu müssen. Postet im Jahr nachweislich mehr auf Social Media, als er Sitzungstage im Kreistag wahrnimmt
+- Will möglichst wenig von außen hereinlassen, vor allem bei der Ernährung, und hält den Landkreis für den besten Deutschlands
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Politisches_Netz_der_Lundharde#Kreisebene]]
+- [[Politisches_Netz_der_Lundharde#2.1 · Die Akteure]]
