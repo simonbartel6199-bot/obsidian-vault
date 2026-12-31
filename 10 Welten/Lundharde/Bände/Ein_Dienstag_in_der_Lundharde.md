@@ -31,7 +31,7 @@ Kein Markttag heute — die vierzehn Stände stehen leer, nur die Ratsapotheke u
 
 ## 12:40 Uhr — Feuerwache Reetum
 
-Kein großer Einsatz. Eine Ölspur auf der B 540, gemeldet von einem Fahrer, der selbst fast draufgefahren wäre. Sönke Feddersen hat B-Dienst, teilt die Besatzung ein, ohne groß nachzudenken — Fabian Struve fährt mit, weil er sowieso an der Reihe ist. Bindemittel streuen, zwanzig Minuten, zurück zur Wache. Der Eintrag im Einsatztagebuch ist kürzer als die Zeit, die es braucht, ihn zu schreiben.
+Kein großer Einsatz. Eine Ölspur auf der B 1, gemeldet von einem Fahrer, der selbst fast draufgefahren wäre. Sönke Feddersen hat B-Dienst, teilt die Besatzung ein, ohne groß nachzudenken — Fabian Struve fährt mit, weil er sowieso an der Reihe ist. Bindemittel streuen, zwanzig Minuten, zurück zur Wache. Der Eintrag im Einsatztagebuch ist kürzer als die Zeit, die es braucht, ihn zu schreiben.
 
 ## 14:00 Uhr — Welle Lundharde
 

@@ -54,7 +54,7 @@ In der Mitte: **achteckiges Granitbecken**, **5,20 m** im Durchmesser, Beckenran
 
 **Nutzung**
 
-**Wochenmarkt dienstags und freitags** auf der Westhälfte.
+**Wochenmarkt mittwochs und samstags** auf der Westhälfte.
 
 ---
 
@@ -283,7 +283,7 @@ Vorn die **Offizin** zum Markt, dahinter **Rezeptur und Labor**, im Anbau das **
 
 **Buchsbeete in vier Feldern** · ein alter **Birnbaum** · **Spalierobst** an der Südmauer.
 
-**Er wird noch bewirtschaftet, aber nicht mehr für die Apotheke.**
+**Er wird noch bewirtschaftet, die Apotheke macht aus den Kräutern Tees.**
 
 #### Die Räume
 
@@ -1172,7 +1172,7 @@ Kabinen · **Geschäftsstelle des SV 1904** · Gerätelager · Vereinsgaststätt
 
 ### R-37 · Wasser-, Klär- und Umspannwerk · **C**
 
-*Standort: an der **B 540** zwischen Reetum und Norderhavn · Adresse: Am Wasserwerk 1 bis 4*
+*Standort: an der **B 1** zwischen Reetum und Norderhavn · Adresse: Am Wasserwerk 1 bis 4*
 
 - **Gemeinsames Gelände** mit **Fernwärme** und der **Busdepot** der Stadtwerke
 - **Wasserwerk** mit Filterhalle und Hochbehälter
@@ -1501,7 +1501,7 @@ Ehemaliges Haus eines Schiffers oder Kaischauers, niedriger als die Speicher rin
 
 ### R-60 · Busdepot Reetum/Norderhavn · **C**
 
-*Baujahr: umgebaute Scheune, 19. Jahrhundert · Stil: Backstein, Satteldach · Standort: B 540 zwischen Reetum und Norderhavn · Adresse: Reetumer Straße 6*
+*Baujahr: umgebaute Scheune, 19. Jahrhundert · Stil: Backstein, Satteldach · Standort: B 1 zwischen Reetum und Norderhavn · Adresse: Reetumer Straße 6*
 
 - Ehemalige Wirtschaftsscheune eines Hofs, das große Dielentor zur Einfahrt erweitert
 - Ziegelrotes Mauerwerk, Werkstattanbau im selben Material

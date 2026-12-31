@@ -28,7 +28,7 @@ dokumentart: kanon
 | Kreisstadt seit | 1867 |
 | Stadtviertel | Nordhörn · Mühlenviertel · Marktviertel · Kaiviertel · Speicherviertel |
 | Häfen | Yachthafen, Wissenschaftshafen |
-| Verkehr | Endpunkt der A 32, Knoten der B 540, Bahnhof an zwei Hauptstrecken |
+| Verkehr | Endpunkt der A 32, Knoten der B 1, Bahnhof an zwei Hauptstrecken |
 | Kreisweite Einrichtungen | Landratsamt, Integrierte Leitstelle, Klinikum, WSA-Dienststelle |
 | Stadtfarben | Grün und Orange |
 
@@ -157,7 +157,7 @@ Drei Zufahrten führen nach Reetum, alle jünger als die Mauer und keine an eine
 
 | Zufahrt | Lage | Mündet auf |
 |---|---|---|
-| **B 540**, dahinter Ende der **A 32** | Nordwesten | Mühlenstraße |
+| **B 1**, dahinter Ende der **A 32** | Nordwesten | Mühlenstraße |
 | **Landstraße** | Südwesten | Speicherstraße |
 | **Bahnhof** mit Zufahrtsstraße | Südwesten, vor der Mauer | äußere Nebenstraße im Mühlenviertel |
 
@@ -182,7 +182,7 @@ Elektrisch, von Solaris und MAN. Sie fahren über die Hauptstraßen, hinunter zu
 
 ### Versorgungsbetrieb und Busdepot
 
-Außerhalb an der **B 540 zwischen Reetum und Norderhavn**: Wasserwerk, Klärwerk, Umspannwerk, Fernwärme und die Busdepot auf einem gemeinsamen Gelände. In der Altstadt wäre kein Platz, und die Lage an der Bundesstraße hält den Schwerverkehr aus der Stadt.
+Außerhalb an der **B 1 zwischen Reetum und Norderhavn**: Wasserwerk, Klärwerk, Umspannwerk, Fernwärme und die Busdepot auf einem gemeinsamen Gelände. In der Altstadt wäre kein Platz, und die Lage an der Bundesstraße hält den Schwerverkehr aus der Stadt.
 
 ### Häfen
 
@@ -419,7 +419,7 @@ Fünf Gassen queren das Viertel:
 
 **Warum das so aussieht.** Der Zipfel war lange kaum bebaut: zu weit vom Markt, zu nah am Tor, zu viel Durchgangsverkehr. Erst als die Stadt Platz brauchte, wurde er in einem Zug bebaut — daher die einheitliche Höhe und das gleiche Alter aller Häuser. Nordhörn ist das jüngste Viertel Reetums, obwohl auch hier alles historisch ist.
 
-**Was dort steht.** **St. Gertrud** mit ihrem Doppelturm, das **Nordertor** und die Zufahrt der B 540. Dazu die Schulen der Stadt: eine **Grundschule** und eine **Gesamtschule** als weiterführende Schule, sowie die **Kindergärten**. Sie fanden hier Platz, weil es der einzige Ort war, an dem noch zusammenhängende Flächen frei lagen.
+**Was dort steht.** **St. Gertrud** mit ihrem Doppelturm, das **Nordertor** und die Zufahrt der B 1. Dazu die Schulen der Stadt: eine **Grundschule** und eine **Gesamtschule** als weiterführende Schule, sowie die **Kindergärten**. Sie fanden hier Platz, weil es der einzige Ort war, an dem noch zusammenhängende Flächen frei lagen.
 
 **Wer dort wohnt.** Die dichteste Bevölkerung der Stadt und die gemischteste: Familien in den Reihenhäusern, Mietwohnungen in den Zeilen, viele Zugezogene. Die Gertrudengemeinde wuchs hier nach 1945 stark an.
 
@@ -429,7 +429,7 @@ Fünf Gassen queren das Viertel:
 
 **Ränder:** Bardauer Straße im Süden, Stadtmauer im Westen und Osten, Hafenstraße als übergreifende Hauptstraße am Wasser.
 
-**Die Mühlenstraße** teilt das Viertel in zwei Teile, mit ihrem Knick zur B 540.
+**Die Mühlenstraße** teilt das Viertel in zwei Teile, mit ihrem Knick zur B 1.
 
 **Westlicher Teil**, zwei Nebenstraßen von Nord nach Süd:
 1. **Gertrudstraße**
@@ -523,7 +523,7 @@ Weil der Wallgrünzug als Spazierweg um die halbe Stadt führt, sind die Parzell
 
 ### Versorgungsbetrieb und Busdepot
 
-An der B 540 zwischen Reetum und Norderhavn: Wasserwerk, Klärwerk, Umspannwerk, Fernwärme und die Busdepot auf einem gemeinsamen Gelände. Ein Gewerbegebiet gibt es in Reetum nicht — das des Kreises liegt in Norderhavn.
+An der B 1 zwischen Reetum und Norderhavn: Wasserwerk, Klärwerk, Umspannwerk, Fernwärme und die Busdepot auf einem gemeinsamen Gelände. Ein Gewerbegebiet gibt es in Reetum nicht — das des Kreises liegt in Norderhavn.
 
 ### Die Höfe
 
@@ -604,7 +604,7 @@ Am Kai des Wissenschaftshafens.
 ### Häfen und Stadtwerke
 
 - **Jörn Kalfack (52), Leiter der Hafenverwaltung** — zuständig für beide Häfen, Gebührenordnung und Verträge; der Hafenmeister des Yachthafens sitzt am Wasser (siehe *Buch der Menschen Reetums*)
-- **Meike Volkert (47), Stadtwerke** — Versorgungsbetrieb und Busdepot an der B 540
+- **Meike Volkert (47), Stadtwerke** — Versorgungsbetrieb und Busdepot an der B 1
 
 ---
 

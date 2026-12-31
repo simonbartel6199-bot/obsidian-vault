@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Standort: an der **B 540** zwischen Reetum und Norderhavn · Adresse: Am Wasserwerk 1 bis 4
+Standort: an der **B 1** zwischen Reetum und Norderhavn · Adresse: Am Wasserwerk 1 bis 4
 
 ## Stichworte
 - Gemeinsames Gelände mit Fernwärme und der Busdepot der Stadtwerke

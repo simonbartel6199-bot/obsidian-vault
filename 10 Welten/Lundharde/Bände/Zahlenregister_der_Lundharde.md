@@ -119,7 +119,7 @@ Alle Kennzahlen des Kreises an einer Stelle, mit Kurzverweis auf die Quelle. Rei
 |---|---|
 | Straßennetz gesamt | 771,5 km |
 | — davon Autobahn (A 32, A 34) | 31,3 km |
-| — davon Bundesstraße (B 540, B 1) | 39,2 km |
+| — davon Bundesstraße (B 1) | 39,2 km |
 | — davon Landstraßen | 577,6 km |
 | — davon Wirtschaftswege | 123,4 km |
 | ÖPNV-Linien gesamt | 31 |

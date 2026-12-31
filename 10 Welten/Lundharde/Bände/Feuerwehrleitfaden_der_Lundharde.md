@@ -178,7 +178,7 @@ Bereits laufende Maßnahmen werden nur bei zwingendem Grund geändert — ein ne
 
 3. **Durchführung** — Wie soll es konkret ablaufen — wer macht was, in welcher Reihenfolge, bis wann? Beispiel: „Erst Sandsackstellung ab 14 Uhr, danach Kontrolle der Pumpen alle zwei Stunden."
 
-4. **Versorgung** — Womit werden die Einsatzkräfte selbst versorgt, damit sie durchhalten können? Beispiel: „Verpflegung durch die DRK-Küche ab 18 Uhr, Kraftstoffnachschub über die Tankstelle an der B540."
+4. **Versorgung** — Womit werden die Einsatzkräfte selbst versorgt, damit sie durchhalten können? Beispiel: „Verpflegung durch die DRK-Küche ab 18 Uhr, Kraftstoffnachschub über die Tankstelle an der B 1."
 
 5. **Führung und Verbindung** — Wie bleiben alle in Kontakt, und wo sitzt die Einsatzleitung? Beispiel: „Funkkanal 3, Meldung an die Einsatzleitung stündlich, Kreisbrandmeister Sierk sitzt in der Feuerwache Reetum."
 

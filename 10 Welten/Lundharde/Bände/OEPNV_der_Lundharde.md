@@ -107,7 +107,7 @@ Alle laufen über den **Markt** und hinunter zum **Hafen**; eine fährt die **Pr
 
 Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
-**Viertelstundentakt.** Depot außerhalb an der **B 540** zwischen Reetum und Norderhavn, auf dem gemeinsamen Gelände mit Wasser-, Klär- und Umspannwerk.
+**Viertelstundentakt.** Depot außerhalb an der **B 1** zwischen Reetum und Norderhavn, auf dem gemeinsamen Gelände mit Wasser-, Klär- und Umspannwerk.
 
 ### Nesborg — vier Stadtlinien
 

@@ -17,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: umgebaute Scheune, 19. Jahrhundert · Stil: Backstein, Satteldach · Standort: B 540 zwischen Reetum und Norderhavn · Adresse: Reetumer Straße 6
+Baujahr: umgebaute Scheune, 19. Jahrhundert · Stil: Backstein, Satteldach · Standort: B 1 zwischen Reetum und Norderhavn · Adresse: Reetumer Straße 6
 
 ## Stichworte
 - Ehemalige Wirtschaftsscheune eines Hofs, das große Dielentor zur Einfahrt erweitert

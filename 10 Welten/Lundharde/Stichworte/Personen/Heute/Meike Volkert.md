@@ -21,7 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 47 Jahre · Stadtwerke
 
 ## Stichworte
-- Versorgungsbetrieb und Busdepot an der B 540
+- Versorgungsbetrieb und Busdepot an der B 1
 
 ## Verbunden mit
 - 
