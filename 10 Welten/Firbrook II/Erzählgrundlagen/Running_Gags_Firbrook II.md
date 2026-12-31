@@ -218,3 +218,9 @@ dokumentart: leitfaden
 **Formel.** Henrik Jacobsen lebt seit Jahren mit seiner Partnerin zusammen, und noch nie hat jemand sie gesehen. Sie ist gerade gegangen, kommt gleich nach oder lässt grüßen. Was man findet, sind Spuren: eine Jacke, eine halb volle Tasse, ein leerer Kuchenteller.
 
 **Wo.** Überall, wo Henrik ist, vor allem auf der Hauptwache und bei ihm in Kirchacker; [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile · Umfeld Simon Bartel]].
+
+## 29 · Halb drei
+
+**Formel.** Bei Mathys Beauchamp ist es nachts immer halb drei. Um halb drei steht er auf, um halb drei sitzt er mit seiner Schwester zehn Minuten am Küchentisch, und um halb drei schleicht er mit den Schuhen in der Hand die Treppe hinunter.
+
+**Wo.** Ghislainestraße 23, zwischen Bett und Haustür; [[Wohnungsbuch_Ghislainestraße_23 II|Wohnungsbuch Ghislainestraße 23]] und [[Kurzprofile_Umfeld_Élianne_Beauchamp II#Mathys Beauchamp|Kurzprofile · Umfeld Élianne Beauchamp]].

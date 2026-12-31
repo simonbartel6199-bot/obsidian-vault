@@ -96,7 +96,7 @@ Wallace ist 1,69 m groß und um die Mitte herum gemütlich. Auf dem Kopf ist nic
 
 ### III · Wesen
 
-Wallace ist zuversichtlich, und zwar unabhängig vom Ergebnis. Wenn er nicht schraubt, kann er eine Stunde neben jemandem auf der Veranda sitzen, bis der von selbst anfängt.
+Wallace ist zuversichtlich, und zwar unabhängig vom Ergebnis. Bleibt der Schraubendreher in der Tasche, setzt er sich gern zu jemandem auf die Veranda und wartet. Eine Stunde hält er das aus, und meistens redet der andere vorher.
 
 Vor Myfanwys Augen führt er seine Apparate mit großer Geste vor. Den Hauptschalter hat er vorher heimlich ausgemacht. Wenn dann nichts geschieht, murmelt er etwas von einer Feder, und die Küche bleibt stehen. Myfanwy hält ihn deshalb für den vorsichtigsten Erfinder des Tals. Der richtige Test findet statt, sobald sie einkaufen ist.
 
@@ -250,7 +250,7 @@ Er hält Küche, Holzstapel und Feldbett in militärischer Ordnung und schreitet
 
 ### V · Herkunft und Familie
 
-Nach seiner Herkunft gefragt, nennt Forrest gern mehrere. Die Leute an der Netzgasse wissen nur, dass er eines Tages auf der Bank saß und schon mitten in einer Geschichte war.
+Nach seiner Herkunft gefragt, nennt Forrest gern mehrere. In der Netzgasse hat ihn niemand ankommen sehen. Eines Tages war die Bank besetzt, und die Geschichte hatte schon angefangen.
 
 ### VI · Rolle im Gefüge
 

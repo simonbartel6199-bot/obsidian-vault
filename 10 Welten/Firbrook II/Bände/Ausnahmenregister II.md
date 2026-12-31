@@ -92,6 +92,7 @@ dokumentart: register
 | Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog) | – | einheitliche typ-Werte | es gibt jeweils nur eine solche Notiz; **kein Befund** | 17.12.2026 |
 | wikilink_target Fachleitfaden_Feuerwehr und Mindestbeladung_Feuerwehrfahrzeuge: Links nach `50 Wissen/Feuerwehr` | `Fachleitfaden_Feuerwehr_Firbrook.md` | Links nur innerhalb der Welt | die Projektfassung beruht auf der neutralen Fassung und der Mindestbeladung nach Norm; beide Ziele bestehen; **kein Befund** | 19.12.2026 |
 | Stadtgespräch, Blick von außen und Jugend der Viertel: Zitate unter „Was man sich erzählt“ und „Was man sagt“ mit Gerüchten, Vorurteilen, vermischten Themen und falschen Zahlen (dreihundert Buden, zwölf Meter Baum, zwölftausend im Zug, gegrüßt in der dritten Generation …) | `Oeffentliches_Netz.md`, Kapitel 6 und 7; alle `Viertelband_*.md`, Kapitel 12 „Die Jugend“ | Kanon widerspruchsfrei | Gerede der Leute, gewollt überzeichnet; was gilt, steht jeweils unter „So ist es“ und in den Fachbänden; **kein Befund** | 20.12.2026 |
+| Satzanfänge „Gliederung: Steckbrief · 1 Grundstück“ und „Gliederung: Steckbrief · 1 Das Gebäude“: gleiche Gliederungszeile in den Haus- und Wohnungsbüchern | `Hausbuch_*.md`, `Wohnungsbuch_*.md` | ein Satz an einer Stelle | gleicher Bauplan aller Haus- und Wohnungsbücher; **kein Befund** | 31.12.2026 |
 
 ## 7 · Bewusst offen gelassen
 
@@ -108,3 +109,4 @@ dokumentart: register
 | Element | Dokument | verletzte Regel | Grund | Datum |
 |---|---|---|---|---|
 | Scherznamen: Laut Formel hört niemand im Tal den Witz, auch die Leute selbst nicht; einige Träger kennen ihn trotzdem und spielen damit (Werner G. Fahr, Frank Reich, Karsten Bier, Matt B. Rötchen, Peter Silie, Franz Ohse, Ben Zin) | `Running_Gags_Firbrook.md`, 3; `Buch_der_Menschen_Firbrook.md`, `Buch_der_Menschen_Doerfer.md` | Formel des Gags und Personeneinträge stimmen überein | gewollt (Auftraggeber); **kein Befund** | 27.12.2026 |
+| Halb drei: Mathys Beauchamp steht um halb drei auf, sitzt um halb drei zehn Minuten am Küchentisch und geht um halb drei aus dem Haus | `Running_Gags_Firbrook.md`, 29; `Kurzprofile_Umfeld_Élianne_Beauchamp.md`; `Wohnungsbuch_Ghislainestraße_23.md`; `Buch_der_Menschen_Firbrook.md` | Abläufe gehen zeitlich auf | Running Gag, gewollt (Auftraggeber); **kein Befund** | 31.12.2026 |

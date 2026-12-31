@@ -12,9 +12,9 @@ tags: [bericht, nachtpruefung]
 
 ## Inhaltlich (Claude)
 
-- [ ] **Fehler** · [[Viertelband_Fischerwiek II]] (Verteilung, Zeile 548) ↔ [[Buch_der_Menschen_Firbrook II]] (Verteilung Fischerwiek, Zeile 739): Der Viertelband nennt 61 Benannte, davon fünfzehn in der Bunten Reihe, 29 Frauen und 32 Männer; seine eigene Tabelle führt 63, davon siebzehn in der Bunten Reihe. Das Buch der Menschen nennt 63, siebzehn, 30 Frauen und 33 Männer – das Buch der Menschen gilt, der Viertelband ist nachzuziehen (Kanon)
-- [ ] **Rückfrage** · [[Kurzprofile_Umfeld_Élianne_Beauchamp II]] (Mathys, Zeile 249) und [[Buch_der_Menschen_Firbrook II]] (Zeile 371) ↔ [[Wohnungsbuch_Ghislainestraße_23 II]] (Zeilen 44, 77 und 93): Mathys steht um halb drei auf, geht um halb drei die Treppe hinunter und sitzt freitagnachts um halb drei zehn Minuten mit Élianne am Küchentisch – Vorschlag: Aufstehen um zwei, Losgehen um halb drei
-- [ ] **Rückfrage** · [[Fuhrparkdokument_Privatfahrzeuge II]] (ID.5, Zeilen 116 und 117): Zur Leistung von 210 kW gehören laut Volkswagen 180 km/h Spitze und bis zu 556 km Reichweite; die 160 km/h und 520 km im Band stammen von der älteren, schwächeren Ausführung – Vorschlag: 180 km/h und 556 km
+- [x] **Fehler** · [[Viertelband_Fischerwiek II]] (Verteilung, Zeile 548) ↔ [[Buch_der_Menschen_Firbrook II]] (Verteilung Fischerwiek, Zeile 739): Der Viertelband nennt 61 Benannte, davon fünfzehn in der Bunten Reihe, 29 Frauen und 32 Männer; seine eigene Tabelle führt 63, davon siebzehn in der Bunten Reihe. Das Buch der Menschen nennt 63, siebzehn, 30 Frauen und 33 Männer – das Buch der Menschen gilt, der Viertelband ist nachzuziehen (Kanon)
+- [x] **Rückfrage** · [[Kurzprofile_Umfeld_Élianne_Beauchamp II]] (Mathys, Zeile 249) und [[Buch_der_Menschen_Firbrook II]] (Zeile 371) ↔ [[Wohnungsbuch_Ghislainestraße_23 II]] (Zeilen 44, 77 und 93): Mathys steht um halb drei auf, geht um halb drei die Treppe hinunter und sitzt freitagnachts um halb drei zehn Minuten mit Élianne am Küchentisch – Vorschlag: Aufstehen um zwei, Losgehen um halb drei
+- [x] **Rückfrage** · [[Fuhrparkdokument_Privatfahrzeuge II]] (ID.5, Zeilen 116 und 117): Zur Leistung von 210 kW gehören laut Volkswagen 180 km/h Spitze und bis zu 556 km Reichweite; die 160 km/h und 520 km im Band stammen von der älteren, schwächeren Ausführung – Vorschlag: 180 km/h und 556 km
 
 *Gelesen: die 42 seit der letzten Prüfung geänderten Dokumente, gegen die übrigen Bände abgeglichen. Herstellerangaben: Toyota Prius stimmt, VW ID.5 weicht ab (oben), Ford GT41 nur im Motor prüfbar, weil Ford den Rest noch nicht veröffentlicht hat.*
 
@@ -22,14 +22,14 @@ tags: [bericht, nachtpruefung]
 
 ### Fehler (1)
 
-- [ ] Fuhrpark: Angabe weicht von der Herstellerangabe ab: dokument: Fuhrparkdokument_Privatfahrzeuge · fahrzeug: ID.5 · zeile: 116 · modell: Volkswagen ID.5 Pro, Baujahr ? · merkmal: vmax_kmh (km/h) · angabe: 160 · hersteller: 180 · quelle: https://www.volkswagen-newsroom.com/en/the-new-id4-and-id5-17756/download · abgerufen: 2026-12-31 %%fp:c0448130721a%%
+- [x] Fuhrpark: Angabe weicht von der Herstellerangabe ab: dokument: Fuhrparkdokument_Privatfahrzeuge · fahrzeug: ID.5 · zeile: 116 · modell: Volkswagen ID.5 Pro, Baujahr ? · merkmal: vmax_kmh (km/h) · angabe: 160 · hersteller: 180 · quelle: https://www.volkswagen-newsroom.com/en/the-new-id4-and-id5-17756/download · abgerufen: 2026-12-31 %%fp:c0448130721a%%
 
 ### Dopplung (4)
 
-- [ ] derselbe Satz in mehreren Bänden: satz: Gliederung: Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Terrasse und Garten · Eigen… · baende: Hausbuch_Mohnweg_18, Hausbuch_Turoldgasse_9 %%fp:b943bb43fd79%%
-- [ ] derselbe Satz in mehreren Bänden: satz: Die Leute an der Netzgasse wissen nur, dass er eines Tages auf der Bank saß und schon mitten in einer Geschichte war.… · baende: Hausbuch_Netzgasse_31, Kurzprofile_Umfeld_Levi_Keogh %%fp:3f4cd41330f7%%
-- [ ] derselbe Satz in mehreren Bänden: satz: Wenn er nicht schraubt, kann er eine Stunde neben jemandem auf der Veranda sitzen, bis der von selbst anfängt.… · baende: Kurzprofile_Umfeld_Levi_Keogh, Vollprofil_Levi_Keogh %%fp:a7c56bb43132%%
-- [ ] derselbe Satz in mehreren Bänden: satz: Gliederung: Steckbrief · 1 Das Gebäude · 2 Lage im Haus · 3 Grundriss und Raumaufteilung · 4 Räume im Detail · Eigenheit der Wohnung.… · baende: Wohnungsbuch_Ghislainestraße_23, Wohnungsbuch_Speicherufer_6 %%fp:0d18262d4653%%
+- [x] derselbe Satz in mehreren Bänden: satz: Gliederung: Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Terrasse und Garten · Eigen… · baende: Hausbuch_Mohnweg_18, Hausbuch_Turoldgasse_9 %%fp:b943bb43fd79%%
+- [x] derselbe Satz in mehreren Bänden: satz: Die Leute an der Netzgasse wissen nur, dass er eines Tages auf der Bank saß und schon mitten in einer Geschichte war.… · baende: Hausbuch_Netzgasse_31, Kurzprofile_Umfeld_Levi_Keogh %%fp:3f4cd41330f7%%
+- [x] derselbe Satz in mehreren Bänden: satz: Wenn er nicht schraubt, kann er eine Stunde neben jemandem auf der Veranda sitzen, bis der von selbst anfängt.… · baende: Kurzprofile_Umfeld_Levi_Keogh, Vollprofil_Levi_Keogh %%fp:a7c56bb43132%%
+- [x] derselbe Satz in mehreren Bänden: satz: Gliederung: Steckbrief · 1 Das Gebäude · 2 Lage im Haus · 3 Grundriss und Raumaufteilung · 4 Räume im Detail · Eigenheit der Wohnung.… · baende: Wohnungsbuch_Ghislainestraße_23, Wohnungsbuch_Speicherufer_6 %%fp:0d18262d4653%%
 
 ## Gesamtstand
 

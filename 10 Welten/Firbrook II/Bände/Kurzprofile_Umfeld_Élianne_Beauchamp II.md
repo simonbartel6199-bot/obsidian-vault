@@ -259,6 +259,7 @@ Freitags treffen sich die Geschwister in der Küche, wenn sie nach Hause kommt u
 ### VII · Eigenheiten
 
 - Behauptet, unter seiner Wäsche liege ein Teppich.
+- Steht um halb drei auf, sitzt um halb drei am Küchentisch und geht um halb drei aus dem Haus. Eine andere Uhrzeit hat die Nacht bei ihm nicht.
 - Klopft an jedes Brot, das ihm begegnet, auch in fremden Körben, und nickt oder nickt nicht.
 
 ---

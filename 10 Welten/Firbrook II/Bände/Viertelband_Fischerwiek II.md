@@ -545,7 +545,7 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Am Stadtrand | Liva Tadsen (8), Tochter von Jule Ehlers |
 | Am Stadtrand | Ghislain Reinhold (64), Bergführer |
 
-**Verteilung.** 61 Benannte, elf an der Sveinssonstraße, dreizehn in der Altwiek mit der Grundschullehrerin, Forrest Gump und Levi Keogh, je elf am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, fünfzehn in der Bunten Reihe mit dem Erzieher der Gemeindekita, Élodie Thibodeau und den beiden Ehepaaren Bartel; 29 Frauen und 32 Männer, Alter von 8 bis 84, Median rund 40. Scherznamen: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus, dazu in der Altwiek Forrest Gump.
+**Verteilung.** 63 Benannte, elf an der Sveinssonstraße, dreizehn in der Altwiek mit der Grundschullehrerin, Forrest Gump und Levi Keogh, je elf am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, siebzehn in der Bunten Reihe mit dem Erzieher der Gemeindekita, Élodie Thibodeau und den beiden Ehepaaren Bartel; 30 Frauen und 33 Männer, Alter von 8 bis 84, Median rund 40. Scherznamen: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus, dazu in der Altwiek Forrest Gump.
 
 ---
 
