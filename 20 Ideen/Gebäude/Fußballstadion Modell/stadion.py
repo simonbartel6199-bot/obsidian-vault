@@ -257,6 +257,8 @@ def tribuene(s):
         H, d0, T = rang["H"], rang["d"], rang["tief"]; sit = SITZE.setdefault((s, r), []); steher = STEHER.setdefault((s, r), []); rolli = ROLLIS.setdefault((s, r), [])
         vor = H[0] - ((.4 if s == "Wasser" else .95) if r else H[0])
         for a, b in abzug(A, B, ausschnitt(s, r, 0)): quader(bet, s, a, b, d0 - .18, d0, vor, H[0] + (.25 if r else .35)); platte(gl, s, a, b, d0 - .09, H[0] + (.25 if r else .35), d0 - .09, H[0] + 1.0); quader(sta, s, a, b, d0 - .12, d0 - .06, H[0] + .98, H[0] + 1.03)
+        if r:                                          # LED-Leisten an der Balustrade zwischen den Rängen
+            for y0, y1 in ((H[0] + .06, H[0] + .2),) if s == "Wasser" else ((H[0] + .06, H[0] + .2), (vor + .06, vor + .16)): quader(teil(g, "led"), s, A, B, d0 - .23, d0 - .18, y0, y1)
         for i, y in enumerate(H):
             d = d0 + i * T; ab = H[i - 1] if i else y; loch = oeffnung(s, r, i) is not None; nach = next((m for m in rang["loch"] if i == m + MUNDLOCH[1] + 1), None); stueck, k = [], A
             for a in gaenge(s):
