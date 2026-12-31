@@ -3205,6 +3205,466 @@
 },
 "name": "0/10-4 KdoW"
 },
+"LU-FZ-00054": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "NEF, elektrisch",
+"funkrufname": "6/82-1",
+"stellplatz": "Bakendorp, Kirchgasse 28"
+},
+"name": "6/82-1 NEF, elektrisch"
+},
+"LU-FZ-00059": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2024",
+"fahrzeugtyp": "KTW, elektrisch",
+"funkrufname": "6/85-1",
+"stellplatz": "Bakendorp, Kirchgasse 28"
+},
+"name": "6/85-1 KTW, elektrisch"
+},
+"LU-FZ-00061": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2019",
+"fahrzeugtyp": "ITW",
+"funkrufname": "1/86-1",
+"stellplatz": "Rettungswache am Klinikum"
+},
+"name": "1/86-1 ITW"
+},
+"LU-FZ-00062": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "KTW 4×4",
+"funkrufname": "1/87-1",
+"stellplatz": "Rettungswache am Klinikum"
+},
+"name": "1/87-1 KTW 4×4"
+},
+"LU-FZ-00064": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2018",
+"fahrzeugtyp": "GW San",
+"funkrufname": "2/89-1",
+"stellplatz": "Spur 3 hinten"
+},
+"name": "2/89-1 GW San"
+},
+"LU-FZ-00065": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2026",
+"fahrzeugtyp": "4-Tragen-KTW",
+"funkrufname": "2/87-1",
+"stellplatz": "Spur 6 hinten"
+},
+"name": "2/87-1 4-Tragen-KTW"
+},
+"LU-FZ-00068": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "WRF-B",
+"funkrufname": "9/56-1",
+"stellplatz": "Reetum, am Yachthafen"
+},
+"name": "9/56-1 WRF-B"
+},
+"LU-FZ-00070": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "Rettungsquad",
+"funkrufname": "9/18-1",
+"stellplatz": "Frederikskoog, Am Yachthafen 4"
+},
+"name": "9/18-1 Rettungsquad"
+},
+"LU-FZ-00071": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "Rettungsquad",
+"funkrufname": "9/18-2",
+"stellplatz": "Sandhörn, Am Yachthafen 3"
+},
+"name": "9/18-2 Rettungsquad"
+},
+"LU-FZ-00072": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "Rettungsquad",
+"funkrufname": "9/18-3",
+"stellplatz": "Wittsand"
+},
+"name": "9/18-3 Rettungsquad"
+},
+"LU-FZ-00073": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "Rettungsquad",
+"funkrufname": "9/18-4",
+"stellplatz": "Bakendorp, Kirchgasse 30"
+},
+"name": "9/18-4 Rettungsquad"
+},
+"LU-FZ-00074": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "NEF",
+"funkrufname": "1/82-1",
+"stellplatz": "Rettungswache am Klinikum"
+},
+"name": "1/82-1 NEF"
+},
+"LU-FZ-00075": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2025",
+"fahrzeugtyp": "RTW",
+"funkrufname": "1/83-1",
+"stellplatz": "Rettungswache am Klinikum"
+},
+"name": "1/83-1 RTW"
+},
+"LU-FZ-00076": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2025",
+"fahrzeugtyp": "RTW",
+"funkrufname": "1/83-2",
+"stellplatz": "Rettungswache am Klinikum"
+},
+"name": "1/83-2 RTW"
+},
+"LU-FZ-00077": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2026",
+"fahrzeugtyp": "RTW",
+"funkrufname": "1/83-3",
+"stellplatz": "Rettungswache am Klinikum"
+},
+"name": "1/83-3 RTW"
+},
+"LU-FZ-00078": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "RTW",
+"funkrufname": "1/83-4",
+"stellplatz": "Rettungswache am Klinikum"
+},
+"name": "1/83-4 RTW"
+},
+"LU-FZ-00079": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "RTW",
+"funkrufname": "1/83-5",
+"stellplatz": "Rettungswache am Klinikum"
+},
+"name": "1/83-5 RTW"
+},
+"LU-FZ-00080": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2025",
+"fahrzeugtyp": "KTW",
+"funkrufname": "1/85-1",
+"stellplatz": "Rettungswache am Klinikum"
+},
+"name": "1/85-1 KTW"
+},
+"LU-FZ-00081": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2025",
+"fahrzeugtyp": "KTW",
+"funkrufname": "1/85-2",
+"stellplatz": "Rettungswache am Klinikum"
+},
+"name": "1/85-2 KTW"
+},
+"LU-FZ-00082": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2025",
+"fahrzeugtyp": "KTW",
+"funkrufname": "1/85-3",
+"stellplatz": "Rettungswache am Klinikum"
+},
+"name": "1/85-3 KTW"
+},
+"LU-FZ-00083": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2025",
+"fahrzeugtyp": "KTW",
+"funkrufname": "1/85-4",
+"stellplatz": "Rettungswache am Klinikum"
+},
+"name": "1/85-4 KTW"
+},
+"LU-FZ-00084": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "NKTW",
+"funkrufname": "1/85-5",
+"stellplatz": "Rettungswache am Klinikum"
+},
+"name": "1/85-5 NKTW"
+},
+"LU-FZ-00085": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "NEF",
+"funkrufname": "2/82-1",
+"stellplatz": "Spur 7"
+},
+"name": "2/82-1 NEF"
+},
+"LU-FZ-00086": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2025",
+"fahrzeugtyp": "RTW",
+"funkrufname": "2/83-1",
+"stellplatz": "Spur 1 vorn"
+},
+"name": "2/83-1 RTW"
+},
+"LU-FZ-00087": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2025",
+"fahrzeugtyp": "RTW",
+"funkrufname": "2/83-2",
+"stellplatz": "Spur 1 hinten"
+},
+"name": "2/83-2 RTW"
+},
+"LU-FZ-00088": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2026",
+"fahrzeugtyp": "RTW",
+"funkrufname": "2/83-3",
+"stellplatz": "Spur 2 vorn"
+},
+"name": "2/83-3 RTW"
+},
+"LU-FZ-00089": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "RTW",
+"funkrufname": "2/83-4",
+"stellplatz": "Spur 2 hinten"
+},
+"name": "2/83-4 RTW"
+},
+"LU-FZ-00090": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "RTW",
+"funkrufname": "2/83-5",
+"stellplatz": "Spur 3 vorn"
+},
+"name": "2/83-5 RTW"
+},
+"LU-FZ-00091": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2025",
+"fahrzeugtyp": "KTW",
+"funkrufname": "2/85-1",
+"stellplatz": "Spur 4 vorn"
+},
+"name": "2/85-1 KTW"
+},
+"LU-FZ-00092": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2025",
+"fahrzeugtyp": "KTW",
+"funkrufname": "2/85-2",
+"stellplatz": "Spur 4 hinten"
+},
+"name": "2/85-2 KTW"
+},
+"LU-FZ-00093": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2025",
+"fahrzeugtyp": "KTW",
+"funkrufname": "2/85-3",
+"stellplatz": "Spur 5 vorn"
+},
+"name": "2/85-3 KTW"
+},
+"LU-FZ-00094": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2025",
+"fahrzeugtyp": "KTW",
+"funkrufname": "2/85-4",
+"stellplatz": "Spur 5 hinten"
+},
+"name": "2/85-4 KTW"
+},
+"LU-FZ-00095": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "NKTW",
+"funkrufname": "2/85-5",
+"stellplatz": "Spur 6 vorn"
+},
+"name": "2/85-5 NKTW"
+},
+"LU-FZ-00096": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "First Responder",
+"funkrufname": "3/10-1",
+"stellplatz": "Frederikskoog"
+},
+"name": "3/10-1 First Responder"
+},
+"LU-FZ-00097": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2026",
+"fahrzeugtyp": "RTW",
+"funkrufname": "3/83-1",
+"stellplatz": "Frederikskoog"
+},
+"name": "3/83-1 RTW"
+},
+"LU-FZ-00098": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "First Responder",
+"funkrufname": "4/10-1",
+"stellplatz": "Langby"
+},
+"name": "4/10-1 First Responder"
+},
+"LU-FZ-00099": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "RTW",
+"funkrufname": "4/83-1",
+"stellplatz": "Langby"
+},
+"name": "4/83-1 RTW"
+},
+"LU-FZ-00100": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2025",
+"fahrzeugtyp": "RTW",
+"funkrufname": "5/83-1",
+"stellplatz": "Sandhörn"
+},
+"name": "5/83-1 RTW"
+},
+"LU-FZ-00101": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "WRF-B",
+"funkrufname": "9/56-2",
+"stellplatz": "Nesborg"
+},
+"name": "9/56-2 WRF-B"
+},
+"LU-FZ-00102": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "WRF-B",
+"funkrufname": "9/56-3",
+"stellplatz": "Nesborg"
+},
+"name": "9/56-3 WRF-B"
+},
+"LU-FZ-00103": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "WRF-B",
+"funkrufname": "9/56-4",
+"stellplatz": "Nesborg"
+},
+"name": "9/56-4 WRF-B"
+},
+"LU-FZ-00104": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "WRF-B",
+"funkrufname": "9/56-5",
+"stellplatz": "Nesborg"
+},
+"name": "9/56-5 WRF-B"
+},
+"LU-FZ-00105": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2019",
+"fahrzeugtyp": "GW-W",
+"funkrufname": "9/59-1",
+"stellplatz": "Reetum, am Yachthafen"
+},
+"name": "9/59-1 GW-W"
+},
+"LU-FZ-00106": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2019",
+"fahrzeugtyp": "GW-W",
+"funkrufname": "9/59-2",
+"stellplatz": "Reetum, am Yachthafen"
+},
+"name": "9/59-2 GW-W"
+},
+"LU-FZ-00107": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "GW-W",
+"funkrufname": "9/59-3",
+"stellplatz": "Nesborg"
+},
+"name": "9/59-3 GW-W"
+},
+"LU-FZ-00108": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "GW-W",
+"funkrufname": "9/59-4",
+"stellplatz": "Nesborg"
+},
+"name": "9/59-4 GW-W"
+},
 "LU-G-00001": {
 "art": "viertel",
 "f": {

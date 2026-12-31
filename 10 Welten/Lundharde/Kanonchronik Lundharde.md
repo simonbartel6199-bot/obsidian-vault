@@ -6,6 +6,58 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `ac1cbe67` Merge pull request #69 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Fahrzeuge, Teams und Feste** (46)
+
+> [!note]- Alle Änderungen
+> - **neu:** 1/82-1 NEF (fahrzeug) – Typ NEF
+> - **neu:** 1/83-1 RTW (fahrzeug) – Typ RTW
+> - **neu:** 1/83-2 RTW (fahrzeug) – Typ RTW
+> - **neu:** 1/83-3 RTW (fahrzeug) – Typ RTW
+> - **neu:** 1/83-4 RTW (fahrzeug) – Typ RTW
+> - **neu:** 1/83-5 RTW (fahrzeug) – Typ RTW
+> - **neu:** 1/85-1 KTW (fahrzeug) – Typ KTW
+> - **neu:** 1/85-2 KTW (fahrzeug) – Typ KTW
+> - **neu:** 1/85-3 KTW (fahrzeug) – Typ KTW
+> - **neu:** 1/85-4 KTW (fahrzeug) – Typ KTW
+> - **neu:** 1/85-5 NKTW (fahrzeug) – Typ NKTW
+> - **neu:** 1/86-1 ITW (fahrzeug) – Typ ITW
+> - **neu:** 1/87-1 KTW 4×4 (fahrzeug) – Typ KTW 4×4
+> - **neu:** 2/82-1 NEF (fahrzeug) – Typ NEF
+> - **neu:** 2/83-1 RTW (fahrzeug) – Typ RTW
+> - **neu:** 2/83-2 RTW (fahrzeug) – Typ RTW
+> - **neu:** 2/83-3 RTW (fahrzeug) – Typ RTW
+> - **neu:** 2/83-4 RTW (fahrzeug) – Typ RTW
+> - **neu:** 2/83-5 RTW (fahrzeug) – Typ RTW
+> - **neu:** 2/85-1 KTW (fahrzeug) – Typ KTW
+> - **neu:** 2/85-2 KTW (fahrzeug) – Typ KTW
+> - **neu:** 2/85-3 KTW (fahrzeug) – Typ KTW
+> - **neu:** 2/85-4 KTW (fahrzeug) – Typ KTW
+> - **neu:** 2/85-5 NKTW (fahrzeug) – Typ NKTW
+> - **neu:** 2/87-1 4-Tragen-KTW (fahrzeug) – Typ 4-Tragen-KTW
+> - **neu:** 2/89-1 GW San (fahrzeug) – Typ GW San
+> - **neu:** 3/10-1 First Responder (fahrzeug) – Typ First Responder
+> - **neu:** 3/83-1 RTW (fahrzeug) – Typ RTW
+> - **neu:** 4/10-1 First Responder (fahrzeug) – Typ First Responder
+> - **neu:** 4/83-1 RTW (fahrzeug) – Typ RTW
+> - **neu:** 5/83-1 RTW (fahrzeug) – Typ RTW
+> - **neu:** 6/82-1 NEF, elektrisch (fahrzeug) – Typ NEF, elektrisch
+> - **neu:** 6/85-1 KTW, elektrisch (fahrzeug) – Typ KTW, elektrisch
+> - **neu:** 9/18-1 Rettungsquad (fahrzeug) – Typ Rettungsquad
+> - **neu:** 9/18-2 Rettungsquad (fahrzeug) – Typ Rettungsquad
+> - **neu:** 9/18-3 Rettungsquad (fahrzeug) – Typ Rettungsquad
+> - **neu:** 9/18-4 Rettungsquad (fahrzeug) – Typ Rettungsquad
+> - **neu:** 9/56-1 WRF-B (fahrzeug) – Typ WRF-B
+> - **neu:** 9/56-2 WRF-B (fahrzeug) – Typ WRF-B
+> - **neu:** 9/56-3 WRF-B (fahrzeug) – Typ WRF-B
+> - **neu:** 9/56-4 WRF-B (fahrzeug) – Typ WRF-B
+> - **neu:** 9/56-5 WRF-B (fahrzeug) – Typ WRF-B
+> - **neu:** 9/59-1 GW-W (fahrzeug) – Typ GW-W
+> - **neu:** 9/59-2 GW-W (fahrzeug) – Typ GW-W
+> - **neu:** 9/59-3 GW-W (fahrzeug) – Typ GW-W
+> - **neu:** 9/59-4 GW-W (fahrzeug) – Typ GW-W
+
 ## 2026-12-31 · `b97c80c2` Merge pull request #64 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Fahrzeuge, Teams und Feste** (52)

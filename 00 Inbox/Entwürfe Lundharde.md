@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**19 Entwürfe, 53 offene Punkte in 23 Dateien.**
+**19 Entwürfe, 55 offene Punkte in 24 Dateien.**
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Lundharde.md (11)
 
@@ -104,6 +104,13 @@ dokumentart: arbeit
 |---|---|---|---|
 | Freundeskreis um Walls of Seven *(Entwurf)* | 5 | Entwurf | # Freundeskreis um Walls of Seven *(Entwurf)* |
 | 2 · Familien und Umfeld | 39 | offen | / **Jesper Lindberg** / *(offen)* / *(offen)* / Rhythmusgitarre der Band / steht auch dann im Proberaum, wenn er nicht spielt / |
+
+## Bände/Fuhrparkdokument_Rettungsdienst.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Wasserrettung | 100 | offen | *(offen)*: Länge, Breite und Höhe der RTW WAS 500, der KTW, der NKTW, des ITW und der GW-W · Beladung des ITW, des elektrischen KTW und der beiden First Respond |
+| Prüfung gegen die Stellplätze | 108 | offen | *(offen)*: Maße der Fahrzeughalle in Reetum, Torhöhe in Nesborg, Stellplätze der Fahrzeuge in Frederikskoog, Langby und Sandhörn. |
 
 ## Bände/Rahmenfestlegung_Lundharde.md (2)
 
