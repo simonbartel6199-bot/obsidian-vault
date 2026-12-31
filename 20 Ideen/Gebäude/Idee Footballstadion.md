@@ -42,8 +42,10 @@ tags: [idee]
 
 „Als Nächstes bauen wir alles was an die Sideline eines Footballfeldes der NFL gehört. Und wir beleuchten die Treppenstufen, so dass man damit Lichtspiele machen kann.“ (Simon, 31.12.2026)
 
+„Dann legen wir das an. Dazu alle weiteren Innenräume die es benötigt und die noch fehlen“ (Simon, 31.12.2026, auf den Vorschlag eines Spielertunnels mit Umkleiden)
+
 ## Stand
-Fest ist, was oben in Simons Worten steht. Mit 67.554 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau, Videowand, Fassade, die Umläufe mit ihren Räumen, das Dach, die Seitenlinien und das Treppenlicht. „Erstmal ohne Dach“ ist damit überholt. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
+Fest ist, was oben in Simons Worten steht. Mit 67.263 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau, Videowand, Fassade, die Umläufe mit ihren Räumen, das Dach, die Seitenlinien, das Treppenlicht und das Untergeschoss mit Spielertunneln, Umkleiden und Betriebsräumen. „Erstmal ohne Dach“ ist damit überholt. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
 
 3D-Ansicht: [Footballstadion in 3D](https://claude.ai/artifact/UGogtUW82KsXkbNtv2wdSr) (privat, nur mit Simons Konto). Wer dort auf einen Platz tippt, sitzt darauf.
 
@@ -52,6 +54,8 @@ Fest ist, was oben in Simons Worten steht. Mit 67.554 Plätzen liegt der Entwurf
 ![[Footballstadion Schnitt.svg]]
 
 ![[Footballstadion Umläufe.svg]]
+
+![[Footballstadion Untergeschoss.svg]]
 
 ## Form *(Entwurf)*
 Von oben ist das Stadion ein genauer Kreis. Die Tribüne misst 240 m, mit Umläufen und Fassade sind es 269 m. Innen folgen die Reihen weiter dem langen Feld und reichen bis dicht heran.
@@ -111,7 +115,7 @@ Alle drei reichen jetzt bis zur Fassade und sind 12,4 m tiefer als vorher. Der o
 | Oberer | Panoramarestaurant über dem Hauptportal, Skybars, Cafés, Imbisse, Fanshops, Toiletten, Sitzbereiche am Glas |
 
 - **Anzahl:** 106 Räume und 29 Sitzbereiche an der Fassade, dazu 30 Toilettenblöcke unter der Tribüne.
-- **Toiletten:** 416 für Damen, 267 für Herren und 480 Urinale. Nach der bayerischen Verordnung wären für 67.554 Plätze bei gleicher Verteilung 355, 227 und 412 nötig.
+- **Toiletten:** 416 für Damen, 267 für Herren und 480 Urinale. Nach der bayerischen Verordnung wären für 67.263 Plätze bei gleicher Verteilung 354, 226 und 410 nötig.
 - **Eingänge:** 8 Tore mit zusammen 213 m Breite, nötig sind 135 m.
 - **Durchgang:** zwischen Treppen und Läden 2,85 m, sonst rund 8 m.
 
@@ -154,6 +158,32 @@ In 9.914 Stufen der Tribünentreppen steckt an der Kante eine Lichtleiste, zusam
 
 Bei den bewegten Lichtspielen dimmt nachts das Flutlicht.
 
+## Untergeschoss *(Entwurf)*
+Auf Höhe des Rasens liegt unter Tribünen und unterem Umlauf ein ganzes Geschoss: 113 Räume mit zusammen rund 27.400 m². Von innen nach außen folgen Teamräume, Flur, Umkleiden und Presse, Küche und Personal, eine Ringstraße für Fahrzeuge und die Technik.
+
+**Wege aufs Feld**
+- **Spielertunnel:** Heim und Gast haben je einen eigenen, 5,5 m breit und 3,5 m hoch, genau gegenüber auf Höhe der 10-Yard-Linie vor der Logenseite. Vorn sind sie in die ersten sieben Reihen eingeschnitten.
+- **Zufahrt:** neben dem Tor hinter der Videowand, 7,1 m breit und 4,5 m hoch, für Rettungswagen, Rasenpflege und Bühnen. Sie führt gerade bis zur Ringstraße.
+- **Kosten in Plätzen:** Die drei Öffnungen nehmen 291 Sitze weg.
+
+| Bereich | Räume |
+|---|---|
+| Heim und Team | Umkleide mit 80 Plätzen, 20 Duschen, Aufwärmhalle, Kraftraum, Trainer, Taktikraum, Videoanalyse, Ausrüstung, Wäscherei, Restaurant, Familien, Cheerleader, Maskottchen |
+| Gast | Umkleide mit 70 Plätzen, 20 Duschen, Trainer, Taktikraum, Ausrüstung, Familien |
+| Medizin | Behandlung für beide Teams, Röntgen, Wasserbecken, Gehirnerschütterung, Dopingkontrolle, Rettungswagen, Sanitätszentrum für Besucher |
+| Presse und Fernsehen | Pressezentrum mit 122 Arbeitsplätzen, Pressekonferenz, Interviews, Fotografen, Studio, Bild- und Tonregie, Hof für 7 Übertragungswagen |
+| Küche | Hauptküche, Bäckerei, Spülküche, Kühl- und Tiefkühlraum, Trocken- und Getränkelager |
+| Personal | Schiedsrichter und Schiedsrichterinnen, Videobeweis, Ballkinder, Umkleiden, Restaurant, Reinigung, Gebetsraum |
+| Sicherheit | Einsatzzentrale, Ordner, Polizei, Arrestzellen, Geldzählraum |
+| Verwaltung und Gäste | Geschäftsstelle, Sitzungssaal, Künstlergarderoben, Tunnelclub mit Glaswand zum Heimtunnel, Club am Feld |
+| Lager und Anlieferung | 5 Laderampen, Lager für Fanshops, Stühle, Bühnen und Rasengeräte, Müll und Recycling |
+| Technik | Lüftung, Kälte, Heizung, Rasenheizung, Trafos, Notstrom, Batterien, Löschwasser, Sprinkler, Regenwasser, Rechenzentrum, Werkstatt |
+| Fahrzeuge | Haltebuchten für Mannschaftsbusse, Tiefgarage für Spieler und Ehrengäste, Elektrokarren |
+
+- **Ringstraße:** 6,6 m breit, 5,2 m hoch, einmal rundherum. Lastwagen und Busse kommen über eine 140 m lange Rampe mit 8 % Steigung unter der Fassade hindurch.
+- **Verbindung nach oben:** Die 10 Aufzugsgruppen der Umläufe reichen jetzt bis hier herunter, dazu 5 Treppen zum unteren Umlauf.
+- **Maßstab für die Umkleiden:** Das Raumprogramm für das neue Stadion der Buffalo Bills nennt rund 80 Schränke für das Heimteam, 70 für den Gast und je 20 Duschen.
+
 ## Logenbau *(Entwurf)*
 Vier Geschosse, 9 m tief, über den obersten Reihen hinter der Endzone. In der Mitte steht ein LED-Schirm, 58 m breit und mit 15,7 m so hoch wie der ganze Bau. Seine Kanten liegen auf beiden Seiten genau in der Flucht einer Treppe auf der Tribüne darunter. Er teilt die Logen in zwei gleiche Hälften. Hinter ihm bleiben Räume ohne Fenster, zum Beispiel für Küchen und Lager; der Flur an der Rückseite verbindet beide Hälften.
 
@@ -164,7 +194,7 @@ Vier Geschosse, 9 m tief, über den obersten Reihen hinter der Endzone. In der M
 | 3 | nur Logen |
 | 4 (oben) | Club, je zur Hälfte links und rechts, dazu Logen |
 
-Zusammen sind es 64 Logen, mit dem Club 1.164 Plätze. Sie zählen in den 67.554 nicht mit. Von allen Plätzen sieht man die Endlinie, in der zweiten Reihe oben nur knapp.
+Zusammen sind es 64 Logen, mit dem Club 1.164 Plätze. Sie zählen in den 67.263 nicht mit. Von allen Plätzen sieht man die Endlinie, in der zweiten Reihe oben nur knapp.
 
 ## Kommentatoren *(Entwurf)*
 Sie sitzen oben an einer Längsseite, genau an der Mittellinie. Der Riegel ersetzt dort die obersten vier Reihen (85 bis 88) auf 22 m, einem Fünftel der Länge der obersten Reihe. Oben schließt er genau mit dem Rand ab.
@@ -180,16 +210,16 @@ Sie sitzen oben an einer Längsseite, genau an der Mittellinie. Der Riegel erset
 ## Plätze *(Entwurf)*
 | Teil | Reihen | Sitze |
 |---|---|---|
-| Unten, rundherum | 1 bis 20 | 12.702 |
+| Unten, rundherum | 1 bis 20 | 12.411 |
 | Mitte, rundherum | 21 bis 46 | 22.178 |
 | Oben, hinter den Endzonen bis Reihe 63 | 47 bis 72 | 24.909 |
 | Ganz oben, nur an den Längsseiten | 73 bis 88 | 7.386 |
 | Rollstuhlplätze | an den Umläufen | 379 |
-| **Zusammen** | | **67.554** |
+| **Zusammen** | | **67.263** |
 
 - **Steigung:** Unten beginnt sie mit 29° und wächst bis auf 39,2°. Im Mittel sind es an den Längsseiten 37,3° und hinter den Endzonen 36,5°, im ersten Entwurf waren es 32°. Steiler geht es nicht: Die Treppen haben Stufen von 22,8 cm Höhe und 28 cm Tiefe, das US-Baurecht erlaubt höchstens 22,9 cm, und auch das nur, wenn die Sicht es braucht.
 - **Sicht:** Der C-Wert sagt, wie weit man über den Kopf des Vordermanns hinwegsieht. Er liegt überall bei mindestens 82 mm und im Median bei 122 mm, 96 % der geprüften Stellen erreichen die empfohlenen 90 mm. Im ersten Entwurf waren es 60 mm und 80 mm.
-- **Entfernung:** im Mittel 93 m bis zur Feldmitte, vom weitesten Platz 132 m.
+- **Entfernung:** im Mittel 94 m bis zur Feldmitte, vom weitesten Platz 132 m.
 - **Zugänge:** 110 Zugänge auf drei Höhen. Zwischen zwei Treppen liegen höchstens 28 Sitze. Wo der Kreis eine Reihe abschneidet und nur an einer Seite eine Treppe liegt, sind es höchstens 14.
 - **Handläufe:** Auf den steilen Treppen steht in der Mitte ein Handlauf.
 - **Im Boden:** Der Rasen liegt 11,2 m unter dem Gelände. So geht es ebenerdig auf den unteren Umlauf.
@@ -201,7 +231,10 @@ Sie sitzen oben an einer Längsseite, genau an der Mittellinie. Der Riegel erset
 - **Gelbe Linie hinter den Bänken:** Nach dem Regelbuch soll sie, wo möglich, 1,8 m hinter den Bänken laufen. So viel Platz ist nicht, sie läuft hier rund 60 cm dahinter.
 - **Kommentatoren:** Ihr Boden liegt gut 1 m tiefer als die Terrasse dahinter. Stufen und ein stufenloser Zugang in den Riegel fehlen noch.
 - **Fluchtwege des Logenbaus:** Die 5 Treppen reichen nur nach der US-Regel für Tribünen im Freien (nötig 2,6 m, gebaut 4,75 m). Für geschlossene Räume wären 9,9 m nötig.
-- **Noch nicht gebaut:** die Umgebung mit Laternen (von Simon für später vorgesehen; Entwürfe für Standkandelaber und Laterne liegen in `schmuck.py` bereit), Spielertunnel und Zufahrt aufs Feld, Umkleiden, Küchen, Lager, Anlieferung und Haustechnik.
+- **Noch nicht gebaut:** die Umgebung mit Laternen (von Simon für später vorgesehen; Entwürfe für Standkandelaber und Laterne liegen in `schmuck.py` bereit).
+- **Untergeschoss, Stützen:** 156 von 426 Stützen stünden in Fluren, auf der Straße, im Hof oder in den Haltebuchten. Im Modell enden sie darüber, dort müssten schwere Träger sie abfangen. Gerechnet ist das nicht.
+- **Untergeschoss, Technik und Wege:** Größe von Küche, Lüftung, Kälte, Strom und Löschwasser ist geschätzt. Fluchtwege, Rauchabzug, Kurven für Sattelzüge und Grundwasser sind nicht geprüft. Die 5 Treppen sind nur 1,55 m breit.
+- **Untergeschoss, Presse:** Das Vorbild in Buffalo plant rund 200 Schreibplätze, hier sind es 122 und dazu die Presseplätze im Logenbau.
 - **Durchgang an den Treppen:** Die 2,85 m neben den Treppenhäusern sind für volle Umläufe knapp. Ausweichen lässt sich unter der Tribüne, im oberen Umlauf hinter den Endzonen aber nicht. Laufströme sind nicht gerechnet.
 - **Dach:** Tragwerk (die Träger ragen rund 56 m frei über die Stützen hinaus und sind nur 2,8 m hoch), Gefälle, Schub auf den Rand, Schnee, Regenabläufe und das Licht für den Rasen sind nicht gerechnet. Der Anteil überdachter Plätze gilt für senkrechten Regen.
 - **Seitenlinien:** Die Maße der Geräte sind angenommen. Standräder, Kicknetz, Ventilatoren, Kamerawagen, Bildschirm und die Seite der Kette sind aus dem Gedächtnis angesetzt. Zelt, Kamerawagen und stehende Spieler nehmen den vordersten Reihen Sicht, wie viel ist nicht gerechnet.
@@ -223,7 +256,7 @@ Die Rotunde von Ohio ist laut Quelle nach der Kuppel des Pantheons gestaltet. Di
 
 ## Dateien
 - `Footballstadion Modell/stadion.py` ist die Quelle. Ohne Zusatz baut es Modell, Pläne und 3D-Ansicht, mit `--pruefen` rechnet es Plätze, Abstände und Sicht nach.
-- `Footballstadion Modell/umlaeufe.py` enthält Fassade, Umläufe und Raumliste und wird von `stadion.py` aufgerufen. `schmuck.py` daneben enthält die Verzierungen, `dach.py` das Dach mit Flutlicht und LED-Ring, `seitenlinie.py` alles an den Seitenlinien.
+- `Footballstadion Modell/umlaeufe.py` enthält Fassade, Umläufe und Raumliste und wird von `stadion.py` aufgerufen. `schmuck.py` daneben enthält die Verzierungen, `dach.py` das Dach mit Flutlicht und LED-Ring, `seitenlinie.py` alles an den Seitenlinien, `untergeschoss.py` Tunnel, Rampe und alle Räume auf Höhe des Rasens.
 - `Footballstadion Modell/Footballstadion.glb` ist das 3D-Modell der Tribünen ohne Sitze.
 
 ## Quellen
@@ -242,7 +275,9 @@ Die Rotunde von Ohio ist laut Quelle nach der Kuppel des Pantheons gestaltet. Di
 - [Nationalstadion Singapur (designboom)](https://www.designboom.com/architecture/arup-singapore-national-stadium/): Kuppel mit 310 m
 - [US-Baurecht, Fassung Massachusetts, 1028.6](https://regulations.justia.com/states/massachusetts/780-cmr/chapter-10/section-1028/subsection-1028-6): 2 mm Treppenbreite je Person im Freien. Die Werte für geschlossene Räume (7,6 mm) und für Treppen außerhalb der Ränge (Stufe höchstens 17,8 cm) sind aus dem Gedächtnis angesetzt.
 - [Videowände in Jacksonville](https://www.sportsvideo.org/2014/07/22/jacksonville-jaguars-to-unveil-worlds-largest-hd-video-displays-from-daktronics/): 60 × 362 Fuß je Wand
-- [US-Norm ADA, Abschnitt 221.2.1.1](https://www.corada.com/documents/2010ADAStandards/221-2-1-1): 36 Rollstuhlplätze plus einer je 200 Plätze über 5.000, hier also 349
+- [Raumprogramm Stadion Buffalo Bills (Empire State Development)](https://esd.ny.gov/sites/default/files/media/document/AppendixBProjectProgramStatement-ECSCCodeComplianceEnforcementServicesRFP.pdf): Umkleiden, Duschen, Presse, Küchen, Betriebsräume
+- [FIFA Stadium Guidelines, Betriebsräume](https://publications.fifa.com/fr/football-stadiums-guidelines/technical-guideline/main-user-groups/offices-and-back-of-house) und [Spieler und Schiedsrichter](https://publications.fifa.com/fr/football-stadiums-guidelines/technical-guideline/main-user-groups/players-and-officials): Anlieferung neben Lager und Müll, eigene Wege für den Betrieb, Untersuchungsraum ab 25 m²
+- [US-Norm ADA, Abschnitt 221.2.1.1](https://www.corada.com/documents/2010ADAStandards/221-2-1-1): 36 Rollstuhlplätze plus einer je 200 Plätze über 5.000, hier also 348
 
 ## Offene Fragen
 - Wie heißt das Stadion, und in welcher Stadt oder Welt steht es?

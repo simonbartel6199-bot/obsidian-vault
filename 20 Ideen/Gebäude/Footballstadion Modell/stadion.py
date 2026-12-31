@@ -12,7 +12,7 @@ dort liegen deshalb mehr Reihen übereinander und der Rand steigt höher als hin
 """
 import base64, json, math, struct, sys
 from pathlib import Path
-import umlaeufe, seitenlinie
+import umlaeufe, seitenlinie, untergeschoss
 
 HIER = Path(__file__).resolve().parent
 
@@ -146,7 +146,7 @@ def lauf(d):
 
 # ---------------------------------------------------------------- Netze
 FARBEN = dict(tritt=(.72, .71, .68), stoss=(.58, .57, .55), treppe=(.86, .84, .78), beton=(.66, .65, .62), rahmen=(.76, .74, .70), wand=(.50, .49, .47), bruestung=(.82, .81, .78), handlauf=(.25, .27, .29), platz=(.63, .62, .58), rolli=(.42, .50, .58),
-              metall=(.36, .39, .42), stufen=(.16, .17, .19), glas=(.55, .72, .78), loge=(.62, .47, .33), decke=(.93, .91, .86), led=(.03, .04, .05), **umlaeufe.FARBEN, **seitenlinie.FARBEN)
+              metall=(.36, .39, .42), stufen=(.16, .17, .19), glas=(.55, .72, .78), loge=(.62, .47, .33), decke=(.93, .91, .86), led=(.03, .04, .05), rampenlicht=(1, .95, .84), **umlaeufe.FARBEN, **seitenlinie.FARBEN, **untergeschoss.FARBEN)
 TEILE = {}
 
 
@@ -205,9 +205,9 @@ def quader(farbe, o, u0, u1, n0, n1, y0, y1):
     for i in range(4): j = (i + 1) % 4; viereck(farbe, a[i], a[j], b[j], b[i])
 
 
-def treppenhaus(o, r1, breite, stufen, laenge, ziele, offen=lambda y: (1, 0)):
+def treppenhaus(o, r1, breite, stufen, laenge, ziele, offen=lambda y: (1, 0), start=None):
     """Zweiläufige Treppe vom Gelände bis zu den Zielhöhen. Hinauf nach +u außen, zurück innen; offen sagt je Zielhöhe, ob man nach innen und nach außen aussteigt."""
-    r0 = r1 - 2 * breite - .2; bahn = {1: (r1 - breite, r1), -1: (r0, r0 + breite)}; L = laenge / 2; y, s, masse = GELAENDE, 1, []
+    r0 = r1 - 2 * breite - .2; bahn = {1: (r1 - breite, r1), -1: (r0, r0 + breite)}; L = laenge / 2; y, s, masse = GELAENDE if start is None else start, 1, []
     def brust(n, a, b): viereck("bruestung", o(a[0], n, a[1] - .3), o(b[0], n, b[1] - .3), o(b[0], n, b[1] + 1), o(a[0], n, a[1] + 1))
     for nr, ziel in enumerate(ziele):
         n = math.ceil((ziel - y) / STEIG / stufen); alle = math.ceil((ziel - y) / STEIG); h = (ziel - y) / alle; rest = alle
@@ -425,7 +425,7 @@ def tribuene():
                 hinten = lambda f: min(d + REIHE, max(d, tief(f)))
                 fs = fa + MUND[0] / r if mund and i < von + MUND[1] else fa
                 platz = rolli and i >= bis - 2; yy = H[bis - 1] if platz else y
-                for p, q in ohne_kabine(bereiche(fs, fb, d + .02), i):
+                for p, q in untergeschoss.ohne_tunnel(ICH, ohne_kabine(bereiche(fs, fb, d + .02), i), i):
                     w = teilen(p, q, d)
                     if not (platz and i == bis - 1): streifen("stoss", w, (d, vor), (d, yy))
                     streifen("rolli" if platz else "tritt", w, (d, yy), lambda f: (hinten(f), yy))
@@ -443,7 +443,7 @@ def tribuene():
                         f = vorne + (fb - vorne) / 2 + (q - (n - 1) / 2) * breite / r
                         x, z = P(f - ROLLI[1] / 2 / r, d + .75); ROLLIS.append((x, yy, z, f)); x, z = P(f + ROLLI[0] / 2 / r, d + .75); sitze.append((x, yy, z, f, i))
                     continue
-                for p, q in ohne_kabine(bereiche(fs, fb, d + REIHE + .15), i):
+                for p, q in untergeschoss.ohne_tunnel(ICH, ohne_kabine(bereiche(fs, fb, d + REIHE + .15), i), i):
                     links, rechts = p <= fs + 1e-9, q >= fb - 1e-9; n = int((q - p) * r / SITZ + 1e-6)
                     if links and rechts: n = min(n, 2 * HALB); start = (p + q) / 2 - (n - 1) / 2 * SITZ / r
                     elif links: n = min(n, HALB); start = p + SITZ / 2 / r
@@ -498,8 +498,11 @@ def schuessel():
     for name, a, b in SEGMENTE: n = math.ceil((b - a) * radius((a + b) / 2, 50) / 4); w += [a + (b - a) * i / n for i in range(n)]
     w.append(w[0] + 2 * PI)
     # Brüstung vorn, massiv, und Wand bis zum Rasen
-    for d, u, o in ((-.12, 0, ERSTE + .75), (.02, ERSTE, ERSTE + .75)): streifen("bruestung", w, (d, u), (d, o))
-    streifen("bruestung", w, (-.12, ERSTE + .75), (.02, ERSTE + .75))
+    tueren = sorted((l(0), r(0)) for l, r in untergeschoss.OEFFNUNG.values()); w0 = sorted([f for f in w if not any(a <= f <= b for a, b in tueren)] + [f for q in tueren for f in q])
+    for i in range(len(tueren) + 1):                    # Lücken für die Tunnel
+        a, b = tueren[i - 1][1] if i else w0[0], tueren[i][0] if i < len(tueren) else w0[-1]; t = [f for f in w0 if a <= f <= b]
+        for d, u, o in ((-.12, 0, ERSTE + .75), (.02, ERSTE, ERSTE + .75)): streifen("bruestung", t, (d, u), (d, o))
+        streifen("bruestung", t, (-.12, ERSTE + .75), (.02, ERSTE + .75))
     # Krone auf dem Kreis
     aussen = lambda f: tief(f, KREIS + .4)
     streifen("bruestung", w, lambda f: (tief(f), oben(f) - 2.4), lambda f: (tief(f), oben(f))); streifen("bruestung", w, lambda f: (tief(f), oben(f)), lambda f: (aussen(f), oben(f)))
@@ -577,7 +580,7 @@ REIHEN = lambda f: max(s[4] for q in SITZE for s in q if abs(math.remainder(s[3]
 
 def daten():
     m = MUENDER[8]; f = (m[0] + m[1]) / 2; z = lambda f, d, y: [round(P(f, d)[0], 2), round(y, 2), round(P(f, d)[1], 2)]; q = PI / 2 + .012
-    return dict(sitze=[pack(s) for s in SITZE], rolli=pack(ROLLIS), feld=[FX, FZ], innen=rand(-.05), kreis=KREIS, grube=rand(BAND[0] * REIHE + .1), gelaende=round(GELAENDE, 3), hoehen=[round(h, 3) for h in H], tiefe=tief(PI / 2), reihe=REIHE, b=[A, B], band=BAND, bank=BANK, wand=[[round(v, 2) for v in p] for p in WANDPUNKTE], schirm=[[round(v, 2) for v in p] for p in SCHIRMPUNKTE], oben=round(TOP, 2), logen=pack(LOGENSITZE + KABINENSITZE), umlauf=umlaeufe.daten(sys.modules[__name__]), ring=umlaeufe.dach.daten(), seite=seitenlinie.daten(sys.modules[__name__]), stufen=pack(STUFENLICHT),
+    return dict(sitze=[pack(s) for s in SITZE], rolli=pack(ROLLIS), feld=[FX, FZ], innen=rand(-.05), unten=untergeschoss.daten(), kreis=KREIS, grube=rand(BAND[0] * REIHE + .1), gelaende=round(GELAENDE, 3), hoehen=[round(h, 3) for h in H], tiefe=tief(PI / 2), reihe=REIHE, b=[A, B], band=BAND, bank=BANK, wand=[[round(v, 2) for v in p] for p in WANDPUNKTE], schirm=[[round(v, 2) for v in p] for p in SCHIRMPUNKTE], oben=round(TOP, 2), logen=pack(LOGENSITZE + KABINENSITZE), umlauf=umlaeufe.daten(sys.modules[__name__]), ring=umlaeufe.dach.daten(), seite=seitenlinie.daten(sys.modules[__name__]), stufen=pack(STUFENLICHT),
         ort=dict(vorn=platz_bei(q, 0), endzone=platz_bei(.05, 0), ecke=platz_bei((F1 + F2) / 2, 45), mitte=platz_bei(q, 36), oben=platz_bei(q, None), loge=raum(2, "loge", LOGE[0] - 1.7, 2.05), kabine=z(1.5 * PI, K_D + .5, K_BODEN + 1.4), schirmblick=platz_bei(PI, 45), riegel=z(1.5 * PI, K_D, K_BODEN), wandblick=platz_bei(0, 40), stiege=z(winkel(feld(18)) + .1, 25, GELAENDE + 1.7), stiegeziel=z(winkel(feld(18)), 48, GELAENDE + 12), terrasse=z(q, tief(q) - 2.5, H[-1] + 1.7), endeoben=platz_bei(.05, None), zugang=z(f, (BAND[0] + MUND[1]) * REIHE + 2.5, EBENE[0] + 1.7), zugangziel=z(f, 0, EBENE[0] - 1.5), rolli=[ROLLIS[(n := min(range(len(ROLLIS)), key=lambda k: (ROLLIS[k][1] > EBENE[0] + .1, abs(ROLLIS[k][3] - PI / 2 - .02))))][0], ROLLIS[n][1] + 1.2, ROLLIS[n][2]]))
 
 
@@ -630,7 +633,7 @@ def zahlen():
     s = [sum(len(q) for q, (b, *_) in zip(SITZE, BLOCKLISTE) if b == k) for k in range(4)]; g = 2 * PI; n = 7200
     ab = [feldabstand(*P(g * i / n, 0)) for i in range(n)]; gew = [radius(g * i / n, 0) for i in range(n)]
     return dict(band=s, sitz=sum(s), rolli=len(ROLLIS), summe=sum(s) + len(ROLLIS), reihen=[REIHEN(PI / 2), REIHEN(0)], hoehe=[max(s[1] for q in SITZE for s in q), H[REIHEN(0) - 1]], rand=[oben(PI / 2), min(oben(g * i / n) for i in range(n))], gelaende=GELAENDE, engste=min(ab), mittel=sum(a * b for a, b in zip(ab, gew)) / sum(gew), seite=ABSTAND[1], ende=ABSTAND[0], durchmesser=2 * umlaeufe.FASSADE, schuessel=2 * KREIS + .8, bloecke=len(SITZE), zugaenge=len(MUENDER), oben=TOP, wand=wandzahlen(WANDPUNKTE), schirm=wandzahlen(SCHIRMPUNKTE), seitenlaenge=SEITENLAENGE, kabinenlaenge=(K1 - K0) * radius(1.5 * PI, K_D), wandsicht=wandsicht()[0], logenplaetze=sum(s[4] in ("loge", "club") for s in LOGENSITZE), presse=sum(s[4] == "presse" for s in LOGENSITZE), kabinen=len(KABINENSITZE),
-        raeume={a: sum(q[0] == a for l in LOGEN for q in l["raeume"]) for a in ("loge", "club", "presse")}, kabinenraeume={a: sum(q[0] == a for q in KABINEN) for a in ("tv", "radio", "trainer", "regie", "spielleitung", "technik")}, dach=umlaeufe.dach.zahlen(sys.modules[__name__], alle_plaetze()), umlauf=umlaeufe.zahlen(), stufen=len(STUFENLICHT), aufgaenge={a: sum(q[0] == a for q in AUFGAENGE) for a in ("treppe", "lift", "rolltreppe", "logenlift", "logentreppe", "terrassenlift")})
+        raeume={a: sum(q[0] == a for l in LOGEN for q in l["raeume"]) for a in ("loge", "club", "presse")}, kabinenraeume={a: sum(q[0] == a for q in KABINEN) for a in ("tv", "radio", "trainer", "regie", "spielleitung", "technik")}, dach=umlaeufe.dach.zahlen(sys.modules[__name__], alle_plaetze()), umlauf=umlaeufe.zahlen(), unten=untergeschoss.zahlen(), stufen=len(STUFENLICHT), aufgaenge={a: sum(q[0] == a for q in AUFGAENGE) for a in ("treppe", "lift", "rolltreppe", "logenlift", "logentreppe", "terrassenlift")})
 
 
 def sicht():
@@ -665,7 +668,7 @@ def pruefen():
     r.append(ok(all(math.hypot(x, zz) < KREIS for x, y, zz, *_ in alle), "alle Plätze innerhalb des Kreises")); r.append(ok(z["rand"][1] - H[REIHEN(0) - 1] > 1.1 and min(oben(k / 500) - lauf(tief(k / 500)) for k in range(785)) >= 1.1, f"Rand schwingt um {z['rand'][0] - z['rand'][1]:.1f} m, Brüstung überall mindestens 1,1 m; Terrasse bis {tief(PI / 2) - BAND[-1] * REIHE:.1f} m tief; {min(tief(k / 500) for k in range(785)) / REIHE:.1f} an der schmalsten Stelle, {tief(0) / REIHE:.1f} hinter der Endzone"))
     kopf = H[BAND[0] + MUND[1]] - .45 - EBENE[0], H[BAND[1] + MUND[1]] - .45 - EBENE[1]; r.append(ok(min(kopf) >= 2.1, f"Durchgangshöhe der Zugänge {kopf[0]:.2f} und {kopf[1]:.2f} m"))
     hoch = max(q[1] for n, (p, _) in TEILE.items() if not n.startswith("dach") for q in p if math.hypot(q[0], q[2]) < KREIS + .5); r.append(ok(hoch <= TOP + .35, f"höchster Punkt der Tribünen {hoch:.2f} m, Oberkante der Längsseiten {TOP:.2f} m (dazu 18 cm Geländer); tiefste Stelle neben den Sicheln {max(TOP - oben(winkel(math.radians(q))) for q in range(72, 109)):.2f} m darunter"))
-    weit = max(math.hypot(q[0], q[2]) for p, _ in TEILE.values() for q in p); r.append(ok(weit <= umlaeufe.FASSADE + 1.65, f"nichts ragt über das Gesims der Fassade hinaus, auch nicht die {len(umlaeufe.LAMPEN)} Wandkandelaber: {weit:.2f} m vom Mittelpunkt, Fassade {umlaeufe.FASSADE:.1f} m"))
+    weit = max(math.hypot(q[0], q[2]) for n, (p, _) in TEILE.items() if not n.startswith("rampe") for q in p); r.append(ok(weit <= umlaeufe.FASSADE + 1.65, f"nichts ragt über das Gesims der Fassade hinaus, auch nicht die {len(umlaeufe.LAMPEN)} Wandkandelaber: {weit:.2f} m vom Mittelpunkt, Fassade {umlaeufe.FASSADE:.1f} m"))
     t = [q for q in AUFGAENGE if q[0] == "treppe"]; b2, b3 = z["band"][2] + ROLLI_ZAHL(1), z["band"][3] + ROLLI_ZAHL(2); w1, w3 = len(t) * AUFGANG[0], sum(q[2] == 2 for q in t) * AUFGANG[0]
     r.append(ok(w1 >= (b2 + b3) / 600 * 1.2 and w3 >= b3 / 600 * 1.2, f"Treppen: {w1:.1f} m Breite für {b2 + b3} Plätze (nötig {(b2 + b3) / 500:.1f}), nach ganz oben {w3:.1f} m für {b3} (nötig {b3 / 500:.1f}); USA nötig {(b2 + b3) * .002032:.1f} m"))
     m = [x for q in AUFGAENGE if q[0] in ("treppe", "logentreppe") for x in q[3]]; mt = [x for q in t for x in q[3]]; r.append(ok(max(x[1] for x in m) <= .1781 and min(x[2] for x in mt) >= AUFGANG[0], f"Stufen {min(x[1] for x in m) * 100:.1f} bis {max(x[1] for x in m) * 100:.1f} cm, höchstens {max(x[0] for x in m)} je Lauf, Podeste ab {min(x[2] for x in mt):.2f} m tief"))
@@ -675,7 +678,7 @@ def pruefen():
     an, fr = wandsicht(); r.append(ok(fr > 0, f"Videowand {z['wand'][0]:.0f} m lang, bis {z['wand'][1]:.1f} m hoch, {z['wand'][2]:.0f} m²; {an[0]:.0%} der Plätze sehen sie gut, {an[1]:.0%} den Schirm ({z['schirm'][0]:.0f} × {z['schirm'][1]:.1f} m), {an[2]:.1%} mindestens eines von beiden; unter dem Logenbau bleiben {fr:.2f} m Luft bis zur Sichtlinie auf ihre Oberkante"))
     r.append(umlaeufe.pruefen(sys.modules[__name__], ok, z)); r.append(umlaeufe.dach.pruefen(sys.modules[__name__], ok, z)); kp, kt = kabinensicht(); r.append(ok(kp > 0 and kt > 0 and K_BODEN + 3 < TOP, f"Kommentatoren: {z['kabinenlaenge']:.1f} m von {z['seitenlaenge']:.1f} m der obersten Reihe, {len(KABINENSITZE)} Plätze am Glas, {TOP - .4 - K_BODEN:.2f} m Raumhöhe; nahe Seitenlinie {kp:.2f} m über stehenden Zuschauern, {kt:.2f} m über der Tischkante; Durchgang dahinter {min(tief(f) for f in (K0, K1)) - K_D - KABINE[2]:.2f} m"))
     r.append(seitenlinie.pruefen(sys.modules[__name__], ok)); n = len(STUFENLICHT); r.append(ok(n > 5000 and max(q[1] for q in STUFENLICHT) <= H[-1] + .01, f"beleuchtete Stufen: {n}, zusammen {n * GANG / 1000:.1f} km Lichtleiste"))
-    return all(r)
+    r.append(untergeschoss.pruefen(ok, z)); return all(r)
 
 
 # ---------------------------------------------------------------- Pläne
@@ -687,6 +690,10 @@ def svg_schnitt():
         L = lambda p, fl="none", c="#222", w=.15, x="": o.append(f'<polyline points="{" ".join(f"{a:.2f},{v - b:.2f}" for a, b in p)}" fill="{fl}" stroke="{c}" stroke-width="{w}" {x}/>')
         T = lambda x, y, s, g=2.6, c="#222", an="middle": o.append(f'<text x="{x:.1f}" y="{v - y:.1f}" font-size="{g}" text-anchor="{an}" fill="{c}">{s}</text>')
         k = start + BAND[0] * REIHE; L([(-X, -10), (-X, GELAENDE), (-k, GELAENDE), (-start, 0), (start, 0), (k, GELAENDE), (X, GELAENDE), (X, -10)], "#cdbd9f", "#7d6d50"); L([(-feld, .1), (feld, .1)], c="#3f8a2c", w=.9)
+        for s in (-1, 1):                               # Untergeschoss: Ring A, Ring C, Straße und Ring D
+            u = untergeschoss; ra, rc, st, hh = start + u.RING_A[0], u.RING_C, u.STRASSE, u.HOCH; L([(s * q, y) for q, y in ((ra, 0), (u.RING_D, 0), (u.RING_D, GELAENDE), (k, GELAENDE), (ra, H[10] - 1), (ra, 0))], "#e9e2d0", "#555", .2)
+            for a, b, y, c in [(ra, start + u.RING_A[1], hh["A"], "#a9cbb9"), *([(start + u.FLUR_A, u.LINSE, hh["B"], "#a9cbb9")] if start + u.FLUR_A < u.LINSE - 5 else []), (rc[0], rc[1], hh["C"], "#ebc78c"), (*st, hh["strasse"], "#8f9092"), (st[1], u.RING_D, hh["D"], "#b4bcc4")]: L([(s * a, 0), (s * b, 0), (s * b, y), (s * a, y), (s * a, 0)], c, "#555", .2)
+            T(s * (rc[0] + rc[1]) / 2, 1.4, "Untergeschoss", 2)
         for s in (-1, 1):
             p = [(s * start, 0)]
             for i in range(N): p += [(s * (start + i * REIHE), H[i]), (s * (start + (i + 1) * REIHE), H[i])]
@@ -723,6 +730,7 @@ def svg_grundriss():
             d0, d1 = (0, *BAND)[band] * REIHE, min(BAND[band] * REIHE, tief(f))
             if d1 > d0: (a, b), (c, d) = P(f, d0), P(f, d1); o.append(f'<line x1="{a:.2f}" y1="{b:.2f}" x2="{c:.2f}" y2="{d:.2f}" stroke="#f1ede0" stroke-width="1.2"/>')
     for f0, f1, y in MUENDER: d = BAND[min(range(3), key=lambda k: abs(EBENE[k] - y))] * REIHE; o.append('<polygon points="%s" fill="#222"/>' % " ".join("%.2f,%.2f" % P(f, e) for f, e in ((f0, d), (f1, d), (f1, d + 4), (f0, d + 4))))
+    for n, (l, q) in untergeschoss.OEFFNUNG.items(): e = untergeschoss.SCHNITT_REIHEN[n] * REIHE; o.append('<polygon points="%s" fill="#8f9092" stroke="#fff" stroke-width=".3"/>' % " ".join("%.2f,%.2f" % P(f(d), d) for f, d in ((l, 0), (l, e), (q, e), (q, 0))))
     for art, k, *_ in AUFGAENGE:
         if art == "rolltreppe": f = winkel(feld(k)); q = [rahmen_ort(P(f, 0), (-math.sin(f), math.cos(f)), (math.cos(f), math.sin(f)))(u, n, 0) for u, n in ((-2.6, 78), (2.6, 78), (2.6, 82), (-2.6, 82))]
         else: h, i, a = {"treppe": (4.65, KREIS + .5, KREIS + 5.5), "lift": (2.6, KREIS + .5, KREIS + 3.1), "terrassenlift": (2.6, KREIS + .4, KREIS + 2.4), "logenlift": (4, KREIS + .4, KREIS + 2.4), "logentreppe": (4.45, KREIS + .4, KREIS + 2.4)}[art]; q = [am_kreis(k)(u, n, 0) for u, n in ((-h, i), (h, i), (h, a), (-h, a))]
@@ -741,10 +749,10 @@ def svg_grundriss():
     o.append(f'<path d="M{-X + 6:.1f} {X - 6:.1f}h20" stroke="#222" stroke-width=".6"/>'); T(round(-X + 16, 1), X - 8, "20 m", 3, "#222"); o.append(f'<circle r="{umlaeufe.dach.AUGE}" fill="none" stroke="#b3261e" stroke-width=".7" stroke-dasharray="3 2"/>'); T(0, umlaeufe.dach.AUGE - 2, "Öffnung im Dach", 3.2, "#fff"); o.append(f'<circle r="{umlaeufe.dach.RING["radius"]}" fill="none" stroke="#1769c2" stroke-width=".8"/>'); T(0, umlaeufe.dach.RING["radius"] - 5, "LED-Ring", 3.2, "#fff"); return "\n".join(o + ["</svg>"])
 
 
-tribuene(); belegung(); aufgaenge(); schuessel(); logenbau(); videowand(); kabinen(); umlaeufe.bauen(sys.modules[__name__]); umlaeufe.dach.bauen(sys.modules[__name__], umlaeufe.FASSADE, umlaeufe.RAND); seitenlinie.bauen(sys.modules[__name__])
+ICH = sys.modules[__name__]; untergeschoss.vorbereiten(ICH); tribuene(); belegung(); aufgaenge(); schuessel(); logenbau(); videowand(); kabinen(); umlaeufe.bauen(sys.modules[__name__]); umlaeufe.dach.bauen(sys.modules[__name__], umlaeufe.FASSADE, umlaeufe.RAND); seitenlinie.bauen(sys.modules[__name__]); untergeschoss.bauen(ICH)
 if __name__ == "__main__":
     if "--pruefen" in sys.argv: sys.exit(0 if pruefen() else 1)
-    g = glb(); (HIER / "Footballstadion.glb").write_bytes(g); (HIER / "Footballstadion Schnitt.svg").write_text(svg_schnitt(), encoding="utf-8"); (HIER / "Footballstadion Umläufe.svg").write_text(umlaeufe.svg(), encoding="utf-8"); (HIER / "Footballstadion Grundriss.svg").write_text(svg_grundriss(), encoding="utf-8")
+    g = glb(); (HIER / "Footballstadion.glb").write_bytes(g); (HIER / "Footballstadion Schnitt.svg").write_text(svg_schnitt(), encoding="utf-8"); (HIER / "Footballstadion Umläufe.svg").write_text(umlaeufe.svg(), encoding="utf-8"); (HIER / "Footballstadion Untergeschoss.svg").write_text(untergeschoss.svg(), encoding="utf-8"); (HIER / "Footballstadion Grundriss.svg").write_text(svg_grundriss(), encoding="utf-8")
     v = HIER / "ansicht_vorlage.html"
     if v.exists(): (HIER / "Footballstadion_3D.html").write_text(v.read_text(encoding="utf-8").replace("@@GLB@@", base64.b64encode(g).decode()).replace("@@DATEN@@", json.dumps(daten(), separators=(",", ":"))).replace("@@ZAHLEN@@", json.dumps(zahlen())), encoding="utf-8")
     print("Dreiecke:", sum(len(d) for _, d in TEILE.values()), f"{len(g) / 1e6:.1f} MB", "Plätze:", zahlen()["summe"])
