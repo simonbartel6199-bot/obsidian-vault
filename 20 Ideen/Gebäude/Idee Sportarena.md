@@ -24,6 +24,8 @@ tags: [idee]
 
 „Eishockey braucht noch Ersatzbänke und strafkabinen. Und es braucht einen Weg von den umkleiden aufs Feld“ (Simon, 31.12.2026)
 
+„Für den Videowürfel orientieren wir uns hier dran, unsrer ist aber rund“ (Simon, 31.12.2026, dazu zwei Fotos vom Videowürfel im SAP Center in San José)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Das Äußere hat Simon angenommen (31.12.2026). Alle Maße, Farben und Einzelheiten darunter sind ein Vorschlag von Claude *(Entwurf)*.
 
@@ -90,7 +92,16 @@ Beide Vorbilder sind kombiniert: Außen und in der Konstruktion gilt das Allegia
 - **Programme in der 3D-Ansicht:** Spiel live mit Spielstand, Werbung, Lichtspiel, Aus.
 
 ## Videowürfel *(Entwurf)*
-18 × 10 m Grundfläche und 9 m hoch, zusammen 504 m² Bild auf vier Seiten. Die Unterkante hängt 10,5 m über dem Spielfeld, bei Konzerten fährt der Würfel nach oben.
+Aufbau nach dem Videowürfel im SAP Center, aber rund. Zusammen rund 565 m² Bild.
+
+| Teil | Maß | Inhalt |
+|---|---|---|
+| Hauptschirm | rund, 16 m Durchmesser, 7,5 m hoch, Unterkante 10,5 m über dem Spielfeld | vier Bilder nebeneinander, dazwischen Werbespalten, unten der Spielstand |
+| Schild | über dem Hauptschirm | Name der Arena, noch ein Platzhalter |
+| LED-Ring | 20 m Durchmesser, 2,4 m hoch, hängt frei darüber | oben Werbung, unten eine Zeile mit Hinweisen |
+| Kleine Schirme | vier Stück an der schwarzen Unterseite, schräg nach unten | Spiel live für die unteren Reihen |
+
+Bei einem Tor leuchten alle Teile mit. Bei Konzerten fährt der Hauptschirm nach oben in den Ring hinein. Kein Platz verliert durch den Würfel die Sicht aufs Feld (nachgerechnet mit `arena.py`, jeder siebte Platz).
 
 ## Spielflächen *(Entwurf)*
 | Belegung | Fläche | Boden |
@@ -141,7 +152,8 @@ Kein Kanon, nur zur Orientierung.
 |---|---|---|
 | Dach | Allegiant Stadium: Seilnetz als Linse mit 100 Seilen und 152 Stützen, 213 m Spannweite | [Freyssinet](https://www.freyssinet.com) |
 | Lichtträger | Little Caesars Arena: 372 Felder mit rund 1.700 LED-Leisten auf rund 4.000 m² | [Live Design](https://www.livedesignonline.com/news/little-caesars-arena-elation-custom-light-ceiling) |
-| Videowürfel | Little Caesars Arena: 474 m² | [Daktronics](https://www.daktronics.com) |
+| Videowürfel, Form | SAP Center in San José: Hauptschirm, Ring darüber, kleine Schirme darunter | Fotos von Simon |
+| Videowürfel, Größe | Little Caesars Arena: 474 m² | [Daktronics](https://www.daktronics.com) |
 | LED-Boden | ASB LumiFlex, zugelassen für Handball, Basketball und Volleyball | [ASB](https://asbglassfloor.com/asb-lumiflex-2), [Production Partner](https://www.production-partner.de/story/led-trifft-sportboden-was-kann-ein-sporttauglicher-led-boden) |
 | Umbau über Eis | Lanxess Arena Köln, April 2026 | [ASB](https://asbglassfloor.com/professional-handball-debuts-on-mobile-full-surface-led-glass-floor-at-the-lidl-final4-2026) |
 | LED im Eis | Horácká Aréna in Jihlava, Sleeman Centre in Guelph | [AV Magazine](https://www.avinteractive.com/territories-news/europe/world-first-permanent-in-ice-led-display-comes-to-hockey-24-06-2025), [Athletica](https://www.athletica.com/liveled-in-ice-display) |
@@ -168,7 +180,7 @@ Alles liegt im Ordner `Sportarena Modell` neben dieser Notiz.
 
 **Ändern.** Maß im Block `MASSE` ändern, dann `python3 arena.py` ausführen. Das baut Modell, Pläne und `Sportarena_3D.html` neu.
 
-**Nachmessen.** `python3 arena.py --pruefen` rechnet Plätze, Sichtlinien, Neigung, Treppen- und Türbreiten nach, wie viel Boden hinter den Banden verschwindet und ob alle Dachträger unter den Kissenrändern liegen.
+**Nachmessen.** `python3 arena.py --pruefen` rechnet Plätze, Sichtlinien, Neigung, Treppen- und Türbreiten nach, wie viel Boden hinter den Banden verschwindet, ob der Videowürfel die Sicht verstellt und ob alle Dachträger unter den Kissenrändern liegen.
 
 ## Offene Fragen
 - Wie heißt die Arena, und in welcher Stadt oder Welt steht sie?

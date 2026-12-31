@@ -81,10 +81,18 @@ class Arena{
     :grund+'c+=a*.9*exp(-d*d*.22);c+=b*.35*smoothstep(.25,.0,abs(d-mod(t*7.,40.)*.25-1.))*exp(-d*.35);vec2 j=abs(fract(p/vec2(2.,1.5)+.5)-.5)*vec2(2.,1.5);c*=1.-.35*step(min(j.x,j.y),.012);'+ende+'c=mix(c,l.rgb,l.a);gl_FragColor=vec4(c,1.);';
    const e=new THREE.Mesh(form(F.bodenHoehe+(eis?F.eisDicke:0)),led(code,{tx:{value:q.t},g1:{value:new THREE.Color(ART[n].g[0])},g2:{value:new THREE.Color(ART[n].g[1])}},{kopf:'uniform sampler2D tx;uniform vec2 ball;uniform vec3 g1,g2;'}));this.boden[n]=e;L.add(e)}
   // Videowürfel: zwei lange, zwei kurze Seiten
-  const [wx,wz,wh,wy]=F.wuerfel;this.bLang=bild(1024,512);this.bKurz=bild(568,512);this.wuerfel=new THREE.Group();L.add(this.wuerfel);
-  const seite=(B,br,dr,ab,crop)=>{const m=led('vec4 c=texture2D(tx,u);vec3 v=texture2D(live,vec2(.5+(u.x-.5)*crop,.08+(u.y-.2)*1.1)).rgb;vec3 q=mix(v*1.1,c.rgb,c.a);q=mix(q,mix(a,b,step(.5,fract((u.x+u.y)*3.-t*1.5)))*(1.-c.a)+c.rgb*c.a,tor);gl_FragColor=vec4(q,1.);',{tx:{value:B.t},crop:{value:crop}},{kopf:'uniform sampler2D tx,live;uniform float crop;'});const g=new THREE.PlaneGeometry(br,wh);g.setAttribute('s',new THREE.Float32BufferAttribute([0,0,0,0],1));g.translate(0,0,ab);const e=new THREE.Mesh(g,m);e.position.y=wy+wh/2;e.rotation.y=dr;this.wuerfel.add(e)};
-  seite(this.bLang,wx,0,wz/2,1);seite(this.bLang,wx,Math.PI,wz/2,1);seite(this.bKurz,wz,Math.PI/2,wx/2,.56);seite(this.bKurz,wz,-Math.PI/2,wx/2,.56);
-  this.wuerfel.add(this.gruppen['Würfel']);
+  // Runder Videowürfel: ein Schirm rundum mit vier Hauptbildern, Werbespalten dazwischen und dem Spielstand unten
+  const [wd,wh,wy]=F.wuerfel,[rd,rh,ry]=F.ring,[ro,ru,yu,ub]=F.unten;this.bLang=bild(1024,612);this.bRing=bild(2048,156);this.bName=bild(1024,146);this.wuerfel=new THREE.Group();this.ring=new THREE.Group();L.add(this.wuerfel,this.ring);
+  const rolle=(r,y0,y1,n,mat,zu)=>{const o=[];for(let i=0;i<=96;i++){const f=i/96*2*Math.PI,x=Math.sin(f)*r,z=Math.cos(f)*r;o.push([[x,y0,z],[x,y1,z],i/96*n+.5])}zu.add(netz(o,mat))};
+  for(const B of [this.bLang,this.bRing,this.bName])B.t.wrapS=THREE.RepeatWrapping;
+  rolle(wd/2,wy,wy+wh,4,led('vec4 c=texture2D(tx,u);vec2 p=vec2((fract(u.x)-.13)/.74,(u.y-.22)/.78);vec3 v=texture2D(live,vec2(.5+(p.x-.5)*.895,p.y)).rgb;vec3 q=mix(v*1.1,c.rgb,c.a);q=mix(q,mix(a,b,step(.5,fract((u.x+u.y*.6)*4.-t*1.5)))*(1.-c.a)+c.rgb*c.a,tor);gl_FragColor=vec4(q,1.);',{tx:{value:this.bLang.t}},{kopf:'uniform sampler2D tx,live;'}),this.wuerfel);
+  rolle(4.5,wy+wh+.1,wy+wh+1.1,2,led('gl_FragColor=texture2D(tx,u);',{tx:{value:this.bName.t}},{kopf:'uniform sampler2D tx;'}),this.wuerfel);
+  rolle(rd/2,ry,ry+rh,2,led('vec4 c=texture2D(tx,u);vec3 q=mix(mix(a*.25,b*.35,.5+.5*sin(u.x*20.+u.y*2.-t)),c.rgb,c.a);q=mix(q,mix(a,b,step(.5,fract(u.x*8.+u.y*.5-t*1.5)))*(1.-c.a)+c.rgb*c.a,tor);gl_FragColor=vec4(q,1.);',{tx:{value:this.bRing.t}},{kopf:'uniform sampler2D tx;'}),this.ring);
+  // kleine Schirme an der Unterseite, für alle, die nah am Feld sitzen
+  const um=led('vec3 q=texture2D(live,vec2(u.x,.5+(u.y-.5)*.84)).rgb*1.1;q=mix(q,mix(a,b,step(.5,fract((u.x+u.y)*3.-t*1.5))),tor);gl_FragColor=vec4(q,1.);',{},{kopf:'uniform sampler2D live;'});
+  for(const [c,d] of [[0,1],[1,0],[0,-1],[-1,0]]){const e=(r,q,y)=>[c*r+d*q,y,d*r-c*q];this.wuerfel.add(netz([[e(ru,-ub/2,yu),e(ro,-ub/2,wy),0],[e(ru,ub/2,yu),e(ro,ub/2,wy),1]],um))}
+  {const {x,b,h,t}=this.bName;x.fillStyle='#07090d';x.fillRect(0,0,b,h);for(const i of [0,1,2])schreib(x,'ARENA',i*b/2,h/2+5,104,'#fff');t.needsUpdate=true}
+  this.wuerfel.add(this.gruppen['Würfel']);this.ring.add(this.gruppen.Ring);
   // Konzert: LED-Wand, Bühnenboden, Lichtkegel
   const [x0,x1,bb,bh]=F.buehne;this.show=new THREE.Group();L.add(this.show);
   const wg=new THREE.PlaneGeometry(26,11.5);wg.setAttribute('s',new THREE.Float32BufferAttribute([0,0,0,0],1));wg.rotateY(Math.PI/2);wg.translate(x0-.1,bh+6.6,0);
@@ -163,12 +171,18 @@ class Arena{
 
  // ---------------------------------------------- Bilder der Tafeln
  tafeln(){const A=ART[art],uhr=this.uhr||'41:07',kon=art==='Konzert',jubel=uni.t.value-torT<4&&!kon;
-  for(const [B,k] of [[this.bLang,0],[this.bKurz,1]]){const {x,b,h}=B;x.clearRect(0,0,b,h);
-   if(jubel){schreib(x,A.tor,b/2,h*.42,k?190:280,'#fff');schreib(x,`${stand[0]} : ${stand[1]}`,b/2,h*.8,k?90:110,'#fff')}
-   else if(kon){x.fillStyle='rgba(12,4,24,.92)';x.fillRect(0,h*.8,b,h*.2);schreib(x,A.ansage,b/2,h*.905,k?70:80,'#fff')}
-   else{x.fillStyle='#0b0e13';x.fillRect(0,h*.72,b,h*.28);x.fillStyle=A.heim;x.fillRect(0,h*.72,b*.07,h*.28);x.fillStyle=A.gast;x.fillRect(b*.93,h*.72,b*.07,h*.28);
-    schreib(x,`${stand[0]} : ${stand[1]}`,b/2,h*.83,k?84:112,'#fff');schreib(x,uhr,b/2,h*.945,k?42:46,'#ffd76a');if(!k){schreib(x,'HEIM',b*.21,h*.86,72,'#fff');schreib(x,'GAST',b*.79,h*.86,72,'#fff')}else{schreib(x,'HEIM',b*.17,h*.94,44,'#fff');schreib(x,'GAST',b*.83,h*.94,44,'#fff')}}
-   B.t.needsUpdate=true}
+  const AD=[['#6d2aa0','#fff','STADTBAHN'],['#f2b705','#1a1400','BÄCKEREI AM RING'],['#151a4a','#ff6fb1','KONZERTSOMMER']],ad=AD[Math.floor(uni.t.value/7)%3];
+  {const {x,b,h,t}=this.bLang,l=b*.13,m=b*.74,u=h*.78,s=h*.22;x.clearRect(0,0,b,h);
+   if(jubel){schreib(x,A.tor,b/2,h*.4,210,'#fff');schreib(x,`${stand[0]} : ${stand[1]}`,b/2,h*.78,120,'#fff')}
+   else{for(const p of [0,b]){x.fillStyle=ad[0];x.fillRect(p-l,0,2*l,h);x.save();x.translate(p,h/2);x.rotate(-Math.PI/2);schreib(x,ad[2],0,4,72,ad[1],'center',h*.86);x.restore()}
+    x.fillStyle=kon?'#180628':'#0b0e13';x.fillRect(l,u,m,s);
+    if(kon)schreib(x,A.ansage,b/2,u+s*.54,84,'#fff');
+    else{x.fillStyle=A.heim;x.fillRect(l,u,14,s);x.fillStyle=A.gast;x.fillRect(l+m-14,u,14,s);schreib(x,'HEIM',l+m*.125,u+s*.54,60,'#fff');schreib(x,'GAST',l+m*.875,u+s*.54,60,'#fff');schreib(x,stand[0],l+m*.325,u+s*.54,90,'#fff');schreib(x,stand[1],l+m*.675,u+s*.54,90,'#fff');schreib(x,uhr,b/2,u+s*.54,48,'#ffd76a')}}
+   t.needsUpdate=true}
+  // Ring: oben Werbung auf hellem Grund, unten eine schmale Zeile mit Hinweisen
+  {const {x,b,h,t}=this.bRing;x.clearRect(0,0,b,h);if(jubel)for(let i=0;i<4;i++)schreib(x,A.tor,(i+.5)*b/4,h/2+6,130,'#fff');
+   else{x.fillStyle='#f4f6f8';x.fillRect(0,0,b,h*.64);for(let i=0;i<4;i++){const q=AD[(i+Math.floor(uni.t.value/7))%2],c=(i+.5)*b/4;x.fillStyle=q[0];x.fillRect(c-b/8+22,14,72,h*.64-28);schreib(x,q[2],c+44,h*.33,60,'#12161d','center',b/4-140);schreib(x,(kon?['EINLASS 18:30','BEGINN 20:00']:[`HEIM ${stand[0]} : ${stand[1]} GAST`,'FANSHOPS AUF ALLEN UMLÄUFEN'])[i%2],c,h*.83,40,'#fff','center',b/4-30)}}
+   t.needsUpdate=true}
   {const {x,b,h,t}=this.bBand;x.clearRect(0,0,b,h);if(jubel)for(let i=0;i<8;i++)schreib(x,A.tor,(i+.5)*b/8,h/2+2,36,'#fff');else{const w=kon?['HEUTE LIVE','WILLKOMMEN IN DER ARENA','HEUTE LIVE','LAUTER!']:[A.ansage,`HEIM ${stand[0]} : ${stand[1]} GAST`,'WILLKOMMEN IN DER ARENA','AUF GEHT’S HEIM'];w.forEach((s,i)=>{schreib(x,s,(i+.5)*b/4,h/2+2,28,'#fff');x.fillStyle=A.f[1];x.fillRect(i*b/4-3,8,6,h-16)})}t.needsUpdate=true}
   {const {x,b,h,t}=this.bBande,W=jubel?null:[[A.f[0],'#10141a',A.ansage],['#0a7d5a','#fff','STADTBAHN'],['#f2b705','#1a1400','BÄCKEREI AM RING'],['#f4f1ea','#14202b','FANSHOP UMLAUF 1'],['#151a4a','#ff6fb1','KONZERTSOMMER'],['#c8202f','#fff','BRATWURST AM BLOCK 5']];
    for(let i=0;i<6;i++){const l=i*b/6;x.fillStyle=W?W[i][0]:'#000';x.fillRect(l,0,b/6+1,h);schreib(x,W?W[i][2]:A.tor,l+b/12,h/2+3,W?44:62,W?W[i][1]:'#fff','center',b/6-28)}t.needsUpdate=true}
@@ -199,12 +213,12 @@ setz(uni.a.value,A.f[0]);setz(uni.b.value,A.f[1]);uni.art.value={Handball:0,Eish
   const z=this.ziel_;HL.intensity=z.h;HL.color.copy(z.c);HL.groundColor.copy(z.c).multiplyScalar(hell?.55:.4);SO.intensity=z.s;SP.intensity=z.sp;this.S.background.set(z.bg);if(this.S.fog)this.S.fog.color.copy(this.S.background)}
 
  bild(dt,t,C){uni.t.value=t;uni.tor.value=art!=='Konzert'&&t-torT<3.6?1:0;this.lauf(dt,t);uni.ball.value.set(this.bx,this.bz);
-  this.wuerfel.position.y+=(this.wZiel-this.wuerfel.position.y)*Math.min(1,dt*1.2);
+  this.wuerfel.position.y+=(this.wZiel-this.wuerfel.position.y)*Math.min(1,dt*1.2);this.ring.position.y=this.wuerfel.position.y*.3;
   if(art==='Konzert'){this.kegel.forEach((k,i)=>k.rotation.set(Math.sin(t*.9+i*.8)*.5,0,.55+Math.sin(t*.6+i*.5)*.45));this.handys.material.opacity=.55+.45*Math.sin(t*2)}
   const s=Math.floor(t);if(s!==this.sek){this.sek=s;const r=41*60+7+s;this.uhr=`${String(Math.floor(r/60)%60).padStart(2,'0')}:${String(r%60).padStart(2,'0')}`;this.tafeln()}
   // Livebild für Würfel und Fenster: jedes dritte Bild, ohne Publikum und Stadt
   if(this.k=(this.k||0)+1,this.k%3||schnitt)return;
-  const G=this.gruppen,aus=[G.Stadt,G['Gegenüber'],G.Fassade,G.Dach,G.Dachtragwerk,G.Dachrand,G.Umlauf,this.sitzer,this.steher,this.wuerfel,this.decke,this.front,this.streben,this.schein,this.dachlinie,this.schilder].filter(o=>o.visible);aus.forEach(o=>o.visible=false);
+  const G=this.gruppen,aus=[G.Stadt,G['Gegenüber'],G.Fassade,G.Dach,G.Dachtragwerk,G.Dachrand,G.Umlauf,this.sitzer,this.steher,this.wuerfel,this.ring,this.decke,this.front,this.streben,this.schein,this.dachlinie,this.schilder].filter(o=>o.visible);aus.forEach(o=>o.visible=false);
   const kon=art==='Konzert',z=this.tvz;z.lerp(V(kon?this.bx:Math.max(-15,Math.min(15,this.bx)),kon?3.2:1,this.bz*.6),Math.min(1,dt*6));if(kon)this.tv.position.set(4,4.6,7);else this.tv.position.set(z.x*.55,13,27);this.tv.fov=kon?34:23;this.tv.updateProjectionMatrix();this.tv.lookAt(z);
   const h=HL.intensity,f=SO.intensity,g=SP.intensity;if(!kon){HL.intensity=.7;SO.intensity=.4;SP.intensity=.6}uni.live.value=null;this.R.setRenderTarget(this.rt);this.R.render(this.S,this.tv);this.R.setRenderTarget(null);uni.live.value=this.rt.texture;HL.intensity=h;SO.intensity=f;SP.intensity=g;aus.forEach(o=>o.visible=true)}
 }
