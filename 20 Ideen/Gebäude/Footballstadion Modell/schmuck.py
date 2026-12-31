@@ -8,6 +8,8 @@ OBERE = (.50, .28)                  # oberes Geschoss: Radius der Säulen in der
 KOLOSSAL = 1.0                      # Säulen am Hauptportal: Radius
 TRIGLYPHEN = 8                      # je Feld im Fries
 BALUSTER = 14                       # je Feld in der Balustrade
+KANDELABER = (2.9, 5.6)             # Abstand vor der Fassade, Höhe
+STREIFEN = .24                      # Breite der warmweißen Lichtstreifen in den Bögen
 KRANZ = .74                         # Medaillons in den Bogenzwickeln: Radius
 S, D = "stein", "steindunkel"
 
@@ -86,6 +88,30 @@ def laterne(o, u, n, y, oben):
     kiste("metall", o, u - .03, u + .03, n - .03, n + .03, y + 1.5, oben); drehform("licht", o, u, n, [(.24, y), (.38, y + 1.1)], 6, 0, False); drehform("metall", o, u, n, [(.46, y + 1.1), (.30, y + 1.35), (.04, y + 1.6)], 6, 0, False); drehform("metall", o, u, n, [(.02, y - .25), (.27, y)], 6, 0, False)
 
 
+def lichtstreifen(o, y, r, n, seg):
+    """Leuchtstreifen in der Mitte der Bogenlaibung, vom Kämpfer bis zum Kämpfer."""
+    p = lambda i, q, s: o(q * math.cos(PI * i / seg), n + s * STREIFEN / 2, y + q * math.sin(PI * i / seg))
+    for i in range(seg):
+        viereck("lichtwarm", p(i, r - .07, -1), p(i + 1, r - .07, -1), p(i + 1, r - .07, 1), p(i, r - .07, 1))
+        for s in (-1, 1): viereck("lichtwarm", p(i, r, s), p(i + 1, r, s), p(i + 1, r - .07, s), p(i, r - .07, s))
+
+
+def kandelaber(o, n, y):
+    """Freistehender Kandelaber aus Bronze auf einem Steinsockel: vier geschwungene Arme und eine Mitte, fünf Kugeln."""
+    h = KANDELABER[1]; b = "bronze"; quader(S, o, -.55, .55, n - .55, n + .55, y, y + .22); quader(S, o, -.42, .42, n - .42, n + .42, y + .22, y + .85); quader(S, o, -.5, .5, n - .5, n + .5, y + .85, y + .97)
+    drehform(b, o, 0, n, [(.36, y + .97), (.36, y + 1.08), (.17, y + 1.3), (.25, y + 1.6), (.11, y + 1.85)], 8, 0, False); drehform(b, o, 0, n, [(.12, y + 1.85), (.08, y + h - 1.75)], 8, .2, False)
+    drehform("gold", o, 0, n, [(.10, y + 2.5), (.17, y + 2.58), (.10, y + 2.66)], 6, 0, False); drehform("gold", o, 0, n, [(.09, y + h - 1.75), (.2, y + h - 1.6), (.12, y + h - 1.4)], 6, 0, False); drehform(b, o, 0, n, [(.09, y + h - 1.4), (.05, y + h - .56)], 6, 0, False)
+    kugel(o, 0, n, y + h - .27, .27)
+    for i in range(4):
+        w = PI / 4 + PI / 2 * i; p = lambda q, z: o(q * math.cos(w), n + q * math.sin(w), y + h + z)
+        for (q0, z0), (q1, z1) in (((.08, -1.55), (.45, -1.72)), ((.45, -1.72), (.78, -1.52)), ((.78, -1.52), (.82, -1.2))): stab(b, p(q0, z0), p(q1, z1), .07, .07)
+        kugel(o, .82 * math.cos(w), n + .82 * math.sin(w), y + h - .92, .23)
+
+
+def kugel(o, u, n, y, r):
+    drehform("bronze", o, u, n, [(.04, y - 1.25 * r), (.62 * r, y - .8 * r)], 6, 0, False); drehform("lichtwarm", o, u, n, [(.6 * r, y - .8 * r), (r, y), (.7 * r, y + .7 * r), (.01, y + r)], 8, 0, False)
+
+
 def figur(o, u, n, y, s=1):
     """Footballspieler aus Stein auf einem Sockel, mit erhobenem Ball."""
     quader(S, o, u - .6, u + .6, n - .5, n + .5, y, y + .55); y += .55; p = lambda a, b, c: o(u + s * a, n + b, y + c)
@@ -107,7 +133,7 @@ def unten(U):
     for k in range(72):
         if k not in (71, 0):                            # dorische Dreiviertelsäule auf einem Sockel vor jedem Pfeiler
             a = U.am_kreis(k + .5); n = R + .12; quader(S, a, -1.12, 1.12, R - .3, R + 1.2, G, G + .35); quader(S, a, -1.03, 1.03, R - .3, R + 1.1, G + .35, G + sockel - .2); quader(S, a, -1.12, 1.12, R - .3, R + 1.2, G + sockel - .2, G + sockel); quader(D, a, -.66, .66, R + 1.0, R + 1.13, G + .6, G + sockel - .42)
-            saeule(a, 0, n, r, G + sockel, y0, "dorisch", seg)
+            saeule(a, 0, n, r, G + sockel, y0, "dorisch", seg); kandelaber(a, R + KANDELABER[0], G); U.LAMPEN.append(a(0, R + KANDELABER[0], G))
         if (k + 1) % 72 <= 2: continue
         o = U.am_kreis(k); bogen(S, o, k0, OFFEN, OFFEN + .30, VORN - .05, VORN + .14); bogen(S, o, k0, OFFEN + .30, OFFEN + .60, VORN - .05, VORN + .27)
         for q0, q1, b0, b1, t in ((-.12, .62, .34, .44, .5), (.62, 1.2, .44, .54, .62)):      # Schlussstein als Konsole
@@ -115,6 +141,7 @@ def unten(U):
             for i in range(4): j = (i + 1) % 4; viereck(S, f[i], f[j], h[j], h[i])
         rosette(D, o, 0, k0 + OFFEN + .28, VORN + .56, .24)
         for s in (-1, 1): kranz(o, s * 3.93, k0 + 5.02, VORN, KRANZ)
+        lichtstreifen(o, k0, OFFEN, VORN - .65, 14)
         if U.tor(k) is not None: laterne(o, 0, VORN - .65, k0 + 1.5, k0 + OFFEN)
 
 
@@ -187,6 +214,7 @@ def portal(U):
     for r0, r1, n in ((r + .02, r + .34, .34), (r + .34, r + .66, .46), (r + .66, r + .95, .58)): bogen(S, o, y0, r0, r1, U.VORN - .1, R + n, 28)
     for i in range(27): w = PI * (i + .5) / 27; c, d = math.cos(w), math.sin(w); q = lambda e, t, n: o((r + e) * c - t * d, n, y0 + (r + e) * d + t * c); viereck(D, q(.4, -.2, R + .48), q(.4, .2, R + .48), q(.6, .2, R + .6), q(.6, -.2, R + .6))
     quader(S, o, -.75, .75, R - .1, R + 1.0, y0 + r - .35, y0 + r + 1.5); quader(S, o, -.95, .95, R - .1, R + 1.2, y0 + r + 1.5, y0 + r + 1.8); kranz(o, 0, y0 + r + .6, R + 1.0, .62, "gold", "gold")
+    lichtstreifen(o, y0, math.sqrt(r * r - .16), R - .6, 28)
     n0 = R - .2                                         # in der Nische: Halbsäulen zwischen den Türen, Rosetten in den Kassetten
     for i in (4, 8, 12, 16):
         w = PI * i / 20; e = (r - .05) ; c = (e * math.cos(w), n0 - e * math.sin(w)); a = lambda u, n, y, c=c, w=w: o(c[0] - u * math.sin(w) - n * math.cos(w), c[1] - u * math.cos(w) + n * math.sin(w), y); saeule(a, 0, 0, .36, G + .02, y0 - .5, "korinthisch", 8)
