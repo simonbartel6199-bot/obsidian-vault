@@ -13,8 +13,6 @@ dokumentart: kanon
 
 ## Übersicht
 
-*(Entwurf)*
-
 | Person | Alter | Zuordnung | Tiefenstufe |
 |---|---|---|---|
 | Joëlle Moulin | 44 | Josefines Mutter | voll |
@@ -319,8 +317,6 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 ---
 
 ## Theodore Blackie
-
-*(Entwurf)*
 
 ### I · Steckbrief
 

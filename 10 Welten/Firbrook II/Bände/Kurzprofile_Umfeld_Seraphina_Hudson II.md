@@ -44,11 +44,15 @@ Graham ist 1,74 m groß und stämmig, mit kurzem Hals und breiten Händen. Das H
 
 ### III · Wesen
 
-Er redet ruhig und wird nie laut. Zustimmung, Stolz und Rührung drückt er mit demselben Nicken aus, und seine Kinder können es unterscheiden. Weitere Seiten: *(offen)*.
+Er redet ruhig und wird nie laut. Zustimmung, Stolz und Rührung drückt er mit demselben Nicken aus, und seine Kinder können es unterscheiden.
+
+Im Rettungsboot steht er bei Windstärke zehn wie angeschraubt. Auf der Fähre wird ihm schlecht, sogar im Hafen. Er sitzt dann draußen an der Reling, schaut geradeaus und erklärt jedem, der fragt, er prüfe die Rettungsringe.
+
+Was er nicht zeigt: Jeden Morgen schaut er nach dem Wetter auf See und gleich danach nach dem Wetter in Firbrook. Ist dort Glatteis gemeldet, schreibt er „Schuhe“ in die Gruppe. Seraphina hält das für eine seiner Wetten.
 
 ### IV · Beruf und Alltag
 
-Ging früher nachts der Alarm, hörten die Kinder die Haustür und dann den Motor im Hafen, und am Morgen saß er am Frühstückstisch und fragte nach den Hausaufgaben. Er kocht genau vier Gerichte. Freizeit: *(offen)*.
+Ging früher nachts der Alarm, hörten die Kinder die Haustür und dann den Motor im Hafen, und am Morgen saß er am Frühstückstisch und fragte nach den Hausaufgaben. Er kocht genau vier Gerichte, immer in derselben Reihenfolge.
 
 ### V · Herkunft und Familie
 
@@ -84,11 +88,15 @@ Joshua ist 1,89 m groß, schmal und besteht vor allem aus Armen. Das Haar ist du
 
 ### III · Wesen
 
-Joshua übernimmt in der Familie das Reden, für alle drei. Vater und Schwester nicken. Weitere Seiten: *(offen)*.
+Joshua übernimmt in der Familie das Reden, für alle drei. Vater und Schwester nicken.
+
+Er spielt sieben Instrumente und kann nicht singen. Die Töne trifft er knapp daneben, und zwar mit großer Überzeugung. Seine Klassen lernen neue Lieder deshalb vom Klavier, und beim Geburtstagsständchen bewegt er seit Jahren nur die Lippen. Er glaubt, das habe noch niemand bemerkt.
+
+Was er nicht zeigt: Von Seraphinas Riffs bekommt er Gänsehaut. Am Telefon schimpft er über die Lautstärke und fragt, ob das wirklich so tief gestimmt sein müsse. Die Aufnahmen hat er alle gespeichert, unter „Steuer“.
 
 ### IV · Beruf und Alltag
 
-Er ist Musiklehrer. Freizeit: *(offen)*.
+Er ist Musiklehrer und kennt von jedem seiner Schüler zuerst das Instrument und dann den Namen.
 
 ### V · Herkunft und Familie
 
@@ -105,8 +113,6 @@ Er weiß von Seraphinas Band und verrät niemandem etwas, weil sie ihn darum geb
 ---
 
 ## Blair Lindsay
-
-*(Entwurf)*
 
 ### I · Steckbrief
 

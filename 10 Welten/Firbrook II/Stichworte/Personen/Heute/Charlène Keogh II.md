@@ -8,8 +8,8 @@ alter: 31
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe II|Firbrooker Verkehrsbetriebe]]"]
 rolle: "Schichtführerin in der Leitstelle"
-ort: ["Am Betriebshof 5"]
-ort_art: "Organisation"
+ort: ["[[Candlewick II|Candlewick]]"]
+ort_art: "Viertel"
 geschwister: ["[[Levi Keogh II|Levi Keogh]]"]
 quelle: ["Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, entwurf]

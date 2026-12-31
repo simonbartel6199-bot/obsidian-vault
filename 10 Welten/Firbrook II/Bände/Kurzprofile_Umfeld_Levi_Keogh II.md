@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Kurzprofile Umfeld Levi Keogh
 
-**Zweck:** die Kurzprofile der Familie und des Freundeskreises von Levi Keogh: seine Schwester Charlène Keogh.
+**Zweck:** die Kurzprofile der Familie und des Freundeskreises von Levi Keogh: seine Schwester Charlène, die Großeltern Wallace und Myfanwy, die Eltern Gromit und Sarah Keogh, sein Vermieter Forrest Gump und sein Freund Steffan Marechal.
 
 **Es regelt nicht:** Levi Keogh selbst ([[Vollprofil_Levi_Keogh II|Vollprofil]]), die Wechselwirkung zwischen den Figuren ([[Privates_Netz_Firbrook II|Privates Netz Firbrook]], [[Privates_Netz_Firbrook_Umfeld II|Privates Netz Firbrook · Umfeld]], [[Oertliche_Netze II|Örtliche Netze]]) und die Betriebe, in denen sie arbeiten ([[Themenband_Nahverkehr II|Themenband Nahverkehr]]).
 
@@ -17,7 +17,13 @@ dokumentart: kanon
 
 | Person | Alter | Zuordnung | Tiefenstufe |
 |---|---|---|---|
-| Charlène Keogh | 31 | Levis ältere Schwester | *(offen)* |
+| Charlène Keogh | 31 | Levis ältere Schwester | mittel |
+| Wallace Keogh | 78 | Levis Großvater | mittel |
+| Myfanwy Keogh | 77 | Levis Großmutter | mittel |
+| Gromit Keogh | 54 | Levis Vater; lebt außerhalb des Tals | knapp |
+| Sarah Keogh | 52 | Levis Mutter; lebt außerhalb des Tals | knapp |
+| Forrest Gump | 84 | Levis Vermieter und bester Freund | mittel |
+| Steffan Marechal | 27 | Levis Freund vom Hauptfriedhof | knapp |
 
 ---
 
@@ -30,7 +36,7 @@ dokumentart: kanon
 | Feld | |
 |---|---|
 | **Alter** | 31 |
-| **Wohnort** | *(offen)* |
+| **Wohnort** | eigenes Haus am Hang, Candlewick; allein |
 | **Zuordnung** | Levis ältere Schwester |
 | **Beruf** | Schichtführerin in der Leitstelle der Verkehrsbetriebe |
 | **Körpergröße** | 1,60 m |
@@ -51,11 +57,15 @@ Sie wirkt sanft, elegant und verspielt und dabei selbstbewusst. Sie steht aufrec
 
 ### III · Wesen
 
-Charlène hatte schon mit vierzehn alles im Griff.
+Charlène hatte schon mit vierzehn alles im Griff, und seitdem hat sie es nicht mehr losgelassen. Fällt im Tal eine Weiche aus, hat sie in vierzig Sekunden drei Umleitungen und einen Ersatzbus. Nach Feierabend steht sie vor dem offenen Kühlschrank und weiß nicht, was sie essen will. Das kann eine halbe Stunde dauern und endet meistens mit Toast.
+
+Sie lenkt jede Bahn und jeden Bus im Tal und hat selbst keinen Führerschein. Zweimal ist sie durch die Prüfung gefallen, weil sie dem Prüfer unterwegs eine bessere Strecke vorgeschlagen hat.
+
+Was sie nicht zeigt: Sie wäre gern einmal die, um die sich jemand kümmert. Fragt sie jemand, ob sie Hilfe braucht, sagt sie Nein, bevor die Frage zu Ende ist, und ärgert sich danach den ganzen Abend.
 
 ### IV · Beruf und Alltag
 
-Sie führt eine Schicht in der Leitstelle der [[Themenband_Nahverkehr II#2 · Die Verkehrsbetriebe|Verkehrsbetriebe]]. Steht irgendwo im Tal eine Straßenbahn, hat sie die Umleitung schon durchgesagt, bevor sich die Fahrgäste ärgern.
+Sie führt eine Schicht in der Leitstelle der [[Themenband_Nahverkehr II#2 · Die Verkehrsbetriebe|Verkehrsbetriebe]]. Steht irgendwo im Tal eine Straßenbahn, hat sie die Umleitung schon durchgesagt, bevor sich die Fahrgäste ärgern. Zum Dienst fährt sie mit dem Passbus. Die Fahrer sind an diesen Tagen auffallend pünktlich.
 
 ### V · Herkunft und Familie
 
@@ -64,6 +74,230 @@ Sie ist in Candlewick bei den Großeltern Wallace und Myfanwy Keogh aufgewachsen
 ### VI · Rolle im Gefüge
 
 Levi ruft sie an, bevor er etwas vergisst. Er findet, sie mache sich zu viele Sorgen, und sie findet, einer müsse es ja tun. Dass er jeden Bus auf der Passstraße grüßt, hört sie über Funk.
+
+### VII · Eigenheiten
+
+*(offen)*
+
+---
+
+## Wallace Keogh
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 78 |
+| **Wohnort** | Holzhaus am Hang, Candlewick; mit Myfanwy |
+| **Zuordnung** | Levis Großvater, Vater von Gromit |
+| **Körpergröße** | 1,69 m |
+| **Beziehungsstatus** | verheiratet mit Myfanwy |
+
+### II · Erscheinung und Auftreten
+
+Wallace ist 1,69 m groß und um die Mitte herum gemütlich. Auf dem Kopf ist nichts mehr, was man kämmen könnte, dafür stehen die Ohren weit ab. Er hat klarblaue Augen, runde Wangen und ein so breites Lächeln, dass man auch die hinteren Zähne kennt. Die linke Augenbraue ist kürzer als die rechte, seit der Sache mit dem Toaster. Er trägt jeden Tag Hemd, rote Krawatte und eine grüne Strickweste mit Brandlöchern, und in der Brusttasche steckt ein Schraubendreher neben einem in Papier gewickelten Stück Käse.
+
+### III · Wesen
+
+Wallace ist zuversichtlich, und zwar unabhängig vom Ergebnis. Wenn er nicht schraubt, kann er eine Stunde neben jemandem auf der Veranda sitzen, bis der von selbst anfängt. Weitere Seiten: *(offen)*.
+
+### IV · Beruf und Alltag
+
+Im Schuppen baut er Apparate, die einem das Frühstück abnehmen sollen und danach meistens die Küche. Einer hält sonntags Levis Teller warm. Sein früherer Beruf: *(offen)*.
+
+### V · Herkunft und Familie
+
+Mit Myfanwy hat er den Sohn Gromit und die Enkel Charlène und Levi. Als die Eltern der beiden nacheinander fortzogen, standen am nächsten Morgen zwei Teller mehr auf dem Tisch. Geredet wurde darüber nicht.
+
+### VI · Rolle im Gefüge
+
+Von ihm hat Levi das Zuhören. Jeden Sonntag gibt Wallace ihm Käse mit. Levi kann ihn seit Jahren nicht mehr sehen und hat es ihm nie gesagt. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Candlewick II|Örtliche Netz Candlewick]].
+
+### VII · Eigenheiten
+
+- Zu allem gibt es bei ihm Käse.
+
+---
+
+## Myfanwy Keogh
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 77 |
+| **Wohnort** | Holzhaus am Hang, Candlewick; mit Wallace |
+| **Zuordnung** | Levis Großmutter, Mutter von Gromit |
+| **Körpergröße** | 1,61 m |
+| **Beziehungsstatus** | verheiratet mit Wallace |
+
+### II · Erscheinung und Auftreten
+
+Myfanwy ist 1,61 m groß, rund an Hüften und Armen und hält sich so gerade, dass die meisten sie für größer halten. Das Gesicht ist breit und weich, mit hohen Wangenknochen, tiefen Lachfalten und einer kleinen Nase, auf der die Lesebrille grundsätzlich zu weit vorn sitzt. Die Augen sind dunkelgrau und schnell. Ihr Haar war früher weizenblond, heute ist es silberweiß, und sie trägt es als dicken Zopf um den Kopf gesteckt *(veränderlich)*. Die Haut ist hell und voller Altersflecken, von denen sie behauptet, es seien Sommersprossen mit Ausdauer. Sie trägt geblümte Kittel über dicken Wollröcken und dazu Wallaces Schuhe, weil die näher an der Tür stehen.
+
+### III · Wesen
+
+Sie hat für jede Lage ein Sprichwort. Die Hälfte davon brachte ihre Familie aus Übersee mit, und beim Übersetzen ist einiges verrutscht. Weitere Seiten: *(offen)*.
+
+### IV · Beruf und Alltag
+
+Ihr früherer Beruf: *(offen)*.
+
+### V · Herkunft und Familie
+
+Mit Wallace hat sie den Sohn Gromit und zog die Enkel Charlène und Levi groß. Als Levi mit achtzehn katholisch wurde, wollte sie nur wissen, ob man dafür früher aufstehen muss.
+
+### VI · Rolle im Gefüge
+
+Von ihr hat Levi die Sprichwörter, nur nicht am Stück. Ihre Handschrift stand jahrelang unter seinen Hausaufgaben, geschrieben von Charlène. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Candlewick II|Örtliche Netz Candlewick]].
+
+### VII · Eigenheiten
+
+*(offen)*
+
+---
+
+## Gromit Keogh
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 54 |
+| **Wohnort** | außerhalb des Tals |
+| **Zuordnung** | Levis Vater, Sohn von Wallace und Myfanwy |
+| **Körpergröße** | 1,82 m |
+| **Beziehungsstatus** | getrennt von Sarah |
+
+### II · Erscheinung und Auftreten
+
+Gromit ist 1,82 m groß, lang und schmal, mit leicht hängenden Schultern. Die Ohren hat er vom Vater, nur zeigen seine nach unten. Das Haar ist aschblond, grau durchzogen und kurz *(veränderlich)*, die Augen sind klarblau. Für das Gesicht reicht ihm die Stirn: Sie ist hoch, sehr beweglich und erledigt den größten Teil seiner Unterhaltung. Er trägt Braun, vom Schuh bis zur Mütze.
+
+### III · Wesen
+
+Gromit sagt fast nichts. Am Telefon hört man nur, wie er die Stirn runzelt.
+
+### V · Herkunft und Familie
+
+Er ist in Candlewick aufgewachsen und zog am 14. September 2009 als Erster fort, erst einmal nur für den Übergang.
+
+### VI · Rolle im Gefüge
+
+Levi ruft er zu jedem Geburtstag an, meistens einen Tag zu spät. Die Wechselwirkung führt das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]].
+
+---
+
+## Sarah Keogh
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 52 |
+| **Wohnort** | außerhalb des Tals |
+| **Zuordnung** | Levis Mutter |
+| **Körpergröße** | 1,63 m |
+| **Beziehungsstatus** | getrennt von Gromit |
+
+### II · Erscheinung und Auftreten
+
+Sarah ist 1,63 m groß, mit schmalen Schultern, einer weichen Taille und etwas breiteren Hüften; Arme und Hände sind fein, die Beine kräftiger, als man erwartet. Das Gesicht ist herzförmig, mit vollen Wangen und einem kleinen, runden Kinn. Die Augen sind groß und smaragdgrün, genau wie die von Charlène, darunter liegen feine Knitterfältchen. Die Nase ist schmal und zeigt ein wenig nach oben, die Lippen sind voll, und auf der Unterlippe kaut sie, wenn sie nachdenkt. Die Haut ist hell mit Sommersprossen über Nase und Dekolleté. Das goldblonde Haar ist fein, leicht gewellt und auf Kinnlänge geschnitten *(veränderlich)*. Sie strickt alles selbst, was sie trägt, und nichts davon hat zwei gleich lange Ärmel.
+
+### III · Wesen
+
+*(offen)*
+
+### V · Herkunft und Familie
+
+Sie zog am 6. Februar 2010 fort, ein paar Monate nach Gromit und in eine andere Richtung.
+
+### VI · Rolle im Gefüge
+
+Levi schickt sie Pakete mit Pullovern, die einem Vierzehnjährigen passen würden. Er zieht sie einmal an, macht ein Foto und bedankt sich. Die Wechselwirkung führt das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]].
+
+---
+
+## Forrest Gump
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 84 |
+| **Wohnort** | Netzgasse 31, Altwiek, Fischerwiek; im eigenen Haus |
+| **Zuordnung** | Levis Vermieter und bester Freund |
+| **Körpergröße** | 1,78 m, nach eigenen Angaben früher zwei Meter |
+
+### II · Erscheinung und Auftreten
+
+Forrest ist 1,78 m groß, hager und hält sich wie vor einer Parade. Das weiße Haar trägt er als Bürstenschnitt, mit dem Lineal gezogen *(veränderlich)*, und rasiert ist er schon um sechs. Er hat graue Augen, große Ohren und eine Nase, die einmal gebrochen war. Wie das kam, hat er bisher neunmal erzählt, zuletzt mit einem Känguru. Zur gebügelten Hose trägt er die Feldjacke, auf deren Namensschild ein anderer Name steht. Er redet langsam, sieht einem dabei in die Augen und verzieht auch beim Mond keine Miene.
+
+### III · Wesen
+
+Forrest erzählt sein Leben, jeden Abend ein anderes. Er war in jedem Krieg, auch in denen, die vor seiner Geburt zu Ende waren. Passen zwei Geschichten nicht zusammen, war es eben ein langer Tag. Weitere Seiten: *(offen)*.
+
+### IV · Beruf und Alltag
+
+Er hält Küche, Holzstapel und Feldbett in militärischer Ordnung und schreitet jeden Morgen den Zaun ab. Sonntags kocht er Bohnen oder Linsen nach den Rezepten seiner Feldküche, für zweihundert Mann. Das Haus beschreibt das [[Hausbuch_Netzgasse_31 II|Hausbuch Netzgasse 31]]. Was er wirklich war: *(offen)*.
+
+### V · Herkunft und Familie
+
+*(offen)*
+
+### VI · Rolle im Gefüge
+
+Levi wohnt bei ihm zur Untermiete, und keiner von beiden fände die 58 Jahre dazwischen erwähnenswert. Hat Levi einen Termin beim Zahnarzt, ist Forrest dort zufällig auch verabredet. Montags hilft die halbe Netzgasse beim Aufessen vom Sonntag. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Fischerwiek II|Örtliche Netz Fischerwiek]].
+
+### VII · Eigenheiten
+
+- Wirft jeden Abfall in den falschen von Levis sechs Behältern.
+- Redet die Katze mit ihrem Dienstgrad an. Zurzeit ist sie Oberst.
+
+---
+
+## Steffan Marechal
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 27 |
+| **Wohnort** | Klosterbrunn |
+| **Zuordnung** | Levis Freund vom Hauptfriedhof |
+| **Beruf** | Bestatter im Familienbetrieb, Haworthstraße |
+| **Körpergröße** | 1,80 m |
+
+### II · Erscheinung und Auftreten
+
+Steffan ist 1,80 m groß und schlank, mit geraden Schultern, auf denen jeder schwarze Anzug sitzt. Das Haar ist dunkelrot und glatt und wird für jede Trauerfeier streng gescheitelt, danach hält der Scheitel noch ungefähr zehn Minuten *(veränderlich)*. Er hat grüngraue Augen, blasse Haut und ein schmales, ernstes Gesicht mit zwei tiefen Grübchen. Sie sind ihm beruflich im Weg, deshalb lacht er bei der Arbeit nach innen. Man erkennt es an den Ohren, die werden rot.
+
+### III · Wesen
+
+*(offen)*
+
+### IV · Beruf und Alltag
+
+Er arbeitet im Bestattungshaus Marechal, das seiner Familie gehört und das er einmal übernehmen soll ([[Viertelband_Klosterbrunn II|Viertelband Klosterbrunn]]). Bei den Beerdigungen steht er ganz hinten.
+
+### V · Herkunft und Familie
+
+Er stammt aus der Familie, die das Bestattungshaus führt. Ob er es übernehmen möchte, hat ihn noch keiner gefragt, außer Levi.
+
+### VI · Rolle im Gefüge
+
+Kennengelernt haben sich die beiden an dem Tag, an dem Levi einer Witwe „Bis zum nächsten Mal“ wünschte und Steffan sehr plötzlich husten musste. Seitdem bekommt Levi vor jeder Trauerfeier genau eine Aufgabe, klar und in einem Satz. Sind alle fort, essen sie auf der Bank hinter der Kapelle ihre Brote und reden über alles, nur nicht über die Arbeit. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Klosterbrunn II|Örtliche Netz Klosterbrunn]].
 
 ### VII · Eigenheiten
 

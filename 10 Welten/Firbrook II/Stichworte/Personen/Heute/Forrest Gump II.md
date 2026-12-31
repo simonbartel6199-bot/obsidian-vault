@@ -8,8 +8,9 @@ alter: 84
 viertel: ["[[Fischerwiek II|Fischerwiek]]"]
 organisation: []
 rolle: "Bewohner an der Netzgasse; Altwiek"
-ort: ["[[Fischerwiek II|Fischerwiek]]"]
-ort_art: "Viertel"
+ort: ["Netzgasse 31"]
+ort_art: "Wohnung"
+wohnort: ["Netzgasse 31"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek", "Vollprofil_Levi_Keogh"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
