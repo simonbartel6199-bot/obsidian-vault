@@ -16,7 +16,7 @@ Der Große Buchenwald bedeckt das Bergland geschlossen, Rotbuche auf ganzer Flä
 ## Stichworte
 
 ## Verbunden mit
-- [[Buchenwald]]
+- [[Buchenwald]] · [[Der Schwarze Bock]]
 
 ## Fundstellen
 - [[Natur_und_Wetter_der_Lundharde#Das Lehner Bergland]]

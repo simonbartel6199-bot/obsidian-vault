@@ -23,7 +23,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Will möglichst wenig von außen hereinlassen, vor allem bei der Ernährung, und hält den Landkreis für den besten Deutschlands
 
 ## Verbunden mit
-- 
+- [[Der Buttkönig]]
 
 ## Fundstellen
 - [[Politisches_Netz_der_Lundharde#2.1 · Die Akteure]]

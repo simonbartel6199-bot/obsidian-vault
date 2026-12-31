@@ -193,6 +193,8 @@ for j, e in re.findall(r"^\| ([\d–]+) \| (.+?) \|$", "\n".join(z), re.M):
 for l in T["Sagen_und_Geschichten_der_Lundharde"].split("\n"):
     m = re.match(r"^## (\d+ · (.+))", l)
     if m: 
-        x = sauber(m[1]); sw = stichworte(abschnitt("Sagen_und_Geschichten_der_Lundharde", x, True)[2], 8)
+        x = sauber(m[1]); z = abschnitt("Sagen_und_Geschichten_der_Lundharde", x, True)[2]; feld = dict(re.findall(r"^\| \*\*(.+?)\*\* \| (.+?) \|$", "\n".join(z), re.M))
+        if "Ort" not in feld: continue   # Überblick, Was quer liegt
+        sw = [f"{a}: {sauber(b)}" for a, b in (("Kern", feld.get("Kern", "")), ("Ort", feld["Ort"]), ("Wie ernst", feld.get("Wie ernst", "")))] + [erster_satz(l) for l in z if l and l[0] not in "|-#*"][:4]
         schreibe("Sagen", "sage", sauber(m[2]), sw[0] if sw else x, sw[1:], ["Lundharde"], [f"Sagen_und_Geschichten_der_Lundharde#{x}"])
 print(dict(zahl))

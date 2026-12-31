@@ -16,7 +16,7 @@ Er ist da, aber es gibt nur Gerüchte
 ## Stichworte
 
 ## Verbunden mit
-- [[Der Schwarze Bock]]
+- 
 
 ## Fundstellen
 - [[Natur_und_Wetter_der_Lundharde#Der Wolf]]

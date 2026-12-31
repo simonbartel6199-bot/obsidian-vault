@@ -11,15 +11,17 @@ tags: [lundharde, stichwort, sage, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Ort: Die Vogelwerder, Kleininseln im Lundsee vor Nesborg
+Kern: wer eine der Inseln betritt, verirrt sich im Schilf
 
 ## Stichworte
-- Die Vogelwerder liegen von Nesborgs Westufer aus gut sichtbar im Lundsee — und genau das macht die Geschichte glaubwürdig, die sich hält: Wer eine der Inseln betritt, verliert die Orientierung im Schilf, obwohl man das Ufer die ganze Zeit sehen kann
-- Die nüchterne Erklärung, die alle kennen und trotzdem ignorieren: Dichtes, mannshohes Schilf und ähnlich aussehende schmale Wasserrinnen zwischen den Halmen verwirren tatsächlich die Orientierung — ein reiner Naturschutzgrund, kein Rätsel
-- Wie ernst wird sie genommen: Als Kindergeschichte sehr ernst — Eltern nutzen sie gezielt, um Kinder vom heimlichen Übersetzen mit dem eigenen Kanu abzuhalten
+- Ort: die Vogelwerder, Kleininseln im Lundsee vor Nesborg
+- Wie ernst: als Kindergeschichte sehr ernst, sonst mit einem Augenzwinkern
+- Die Vogelwerder sind vom Westufer Nesborgs gut zu sehen
+- Die nüchterne Erklärung kennen alle: Das Schilf ist mannshoch, und die schmalen Wasserrinnen dazwischen sehen gleich aus
+- Eltern erzählen die Geschichte gezielt, damit Kinder nicht heimlich mit dem Kanu übersetzen
 
 ## Verbunden mit
 - [[Lundharde]] · [[Lundsee]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Sagen_und_Geschichten_der_Lundharde#5 · Vogelwerder]]
+- [[Sagen_und_Geschichten_der_Lundharde#6 · Vogelwerder]]

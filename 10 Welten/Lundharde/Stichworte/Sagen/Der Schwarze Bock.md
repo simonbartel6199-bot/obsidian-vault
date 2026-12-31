@@ -11,15 +11,16 @@ tags: [lundharde, stichwort, sage, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Ort: Das Bergland, Großer Buchenwald
+Kern: ein großes, lautloses Tier in klaren Winternächten
 
 ## Stichworte
-- Eine alte Geschichte, älter als jede Wildkamera: Schäfer und Waldarbeiter erzählen sich seit Generationen vom Schwarzen Bock, der in klaren Winternächten durchs Bergland zieht — größer als ein Luchs, lautlos, mit Augen, die im Scheinwerferlicht …
-- Warum sie gerade jetzt wieder erzählt wird: Die neuen Wildkamera-Aufnahmen — auf denen man nicht erkennt, ob es ein Luchs ist oder etwas Größeres — haben die alte Geschichte neu befeuert
-- Der Wolf im Bergland bleibt davon unberührt — eigenes Thema, keine Legende, nur eine offene Verwaltungsfrage
+- Ort: Lehner Bergland, Großer Buchenwald
+- Wie ernst: die einen sagen Luchs, die anderen Schwarzer Bock
+- Schäfer und Waldarbeiter erzählen seit Generationen vom Schwarzen Bock, der in klaren Winternächten durchs Bergland zieht
+- Die neuen Aufnahmen der Wildkameras haben die alte Geschichte wieder aufgebracht
 
 ## Verbunden mit
-- [[Lundharde]] · [[Buchenwald]] · [[Luchs]] · [[Wolf]]
+- [[Lundharde]] · [[Lehner Bergland]] · [[Buchenwald]] · [[Luchs]]
 
 ## Fundstellen
-- [[Sagen_und_Geschichten_der_Lundharde#1 · Der Schwarze Bock]]
+- [[Sagen_und_Geschichten_der_Lundharde#2 · Der Schwarze Bock]]
