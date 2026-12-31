@@ -48,6 +48,21 @@ def _beginn(regel, uhr, d):
     return von, von + dt.timedelta(hours=2), True
 
 
+def _verlaengert(regel, text, d):
+    """„Boutique geöffnet bis 20 Uhr, samstags bis 18 Uhr“ (Simon, 31.12.2026): nur ein Ende, kein Anfang – der Eintrag
+    verlängert einen anderen Termin am selben Ort. Gibt die Endzeit für den Tag d zurück, sonst None."""
+    if re.search(r"\d\s*Uhr", regel) or re.search(r"\b(?:von|ab|um)\b", text): return None
+    m = re.search(r"\b(" + "|".join(TAGE) + r") bis (\d{1,2})(?::(\d\d))? Uhr", text)
+    if m and TAGE.index(m[1]) == d.weekday(): return dt.time(int(m[2]), int(m[3] or 0))
+    m = next((x for x in re.finditer(r"(\w+ )?bis (\d{1,2})(?::(\d\d))? Uhr", text) if not (x[1] or "").strip() in TAGE), None)
+    return dt.time(int(m[2]), int(m[3] or 0)) if m else None
+
+
+def _selber_ort(a, b):
+    a, b = a.split(",")[0].strip(), b.split(",")[0].strip()
+    return bool(a) and a == b
+
+
 def _frueher(text, s, d):
     """„dienstags ab 6 Uhr, wenn die Lieferung kommt“ im Text: an diesem Wochentag beginnt der Termin früher."""
     m = re.search(r"\b(" + "|".join(TAGE) + r") ab (\d{1,2})(?::(\d\d))? Uhr", text)
@@ -59,16 +74,23 @@ def _frueher(text, s, d):
 
 def termine(c, pid, tag, jl):
     """[(von, bis, was, ort, kann)] der Person an einem Tag (auch Termine vom Vortag, die über Mitternacht gehen)."""
-    out = []
+    out, verl = [], []
     for d in (tag - dt.timedelta(days=1), tag):
         for i, was, uhr in c.execute("""select t.id, d.name, t.uhrzeit from termin_tag t join beziehung b on b.von=t.id and b.art='termin_von' and b.zu=?
                                    join ding d on d.id=t.id where t.datum=? order by t.id""", (pid, d.isoformat())):
             e = {k: v for k, v in c.execute("select schluessel, wert from eigenschaft where id=? and schluessel in ('regel','ort','text')", (i,))}
             text = e.get("text", was)
+            v = _verlaengert(e.get("regel", ""), text, d)
+            if v:
+                verl.append((d, v, e.get("ort", ""))); continue
             s = IP._spanne(e.get("regel", ""), d) or _beginn(e.get("regel", ""), uhr, d)
             if not s: continue
             s = _frueher(text, s, d)
             out.append((s[0], s[1], text, e.get("ort", ""), text in jl or was in jl))
+    # „geöffnet bis 20 Uhr“: verlängert den Termin am selben Ort, statt einen neuen um 20 Uhr anzufangen
+    for d, bis, ort in verl:
+        ende = dt.datetime.combine(d, bis)
+        out = [(t[0], max(t[1], ende)) + t[2:] if t[0].date() == d and not t[4] and _selber_ort(ort, t[3]) else t for t in out]
     # Termin nur mit Anfangszeit (genau zwei Stunden) endet spätestens, wenn der nächste am selben Tag beginnt
     out = sorted(set(out)); starts = sorted({t[0] for t in out if not t[4]})
     return [(t[0], next((x for x in starts if t[0] < x < t[1]), t[1])) + t[2:] if t[1] - t[0] == dt.timedelta(hours=2) and not t[4] else t for t in out]

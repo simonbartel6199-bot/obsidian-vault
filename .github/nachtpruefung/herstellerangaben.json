@@ -1131,10 +1131,7 @@
      "hinweis": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr (alte Spezifikationsseite landrover.com/defender/specifications.html liefert 404, kein Pressedatenblatt MY2015 auffindbar); Sekundärquelle; ohne Spiegel (mit Spiegeln 1.992 mm)"
     },
     "hoehe_mm": {
-     "wert": 2021,
-     "quelle": "https://shorelinevehicles.com/articles/land-rover-defender-dimensions",
-     "abgerufen": "2026-12-31",
-     "hinweis": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr (alte Spezifikationsseite landrover.com/defender/specifications.html liefert 404, kein Pressedatenblatt MY2015 auffindbar); Sekundärquelle; 110 Station Wagon 2.021 mm; laut LR je nach Bereifung/Fahrwerk ca. 2.000–2.182 mm; bestätigt durch 2015er autoscout24-Inserat"
+     "nicht_pruefbar": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr; Zweitquellen nennen 2.021 mm, die Höhe hängt aber von der Bereifung ab (früher laut Land Rover etwa 2.000–2.182 mm). Ohne Herstellerwert nicht prüfbar; 2,06 m bleiben (Simon, 31.12.2026)."
     },
     "radstand_mm": {
      "wert": 2794,

@@ -15,7 +15,7 @@ dokumentart: arbeit
 | **Simon** | Fahrercoach für Formelserie und Cuprennen (08:00–17:00) | … | … | …<br>*kann:* Glühweinstand (17:00–19:00) | …<br>Übungsabend (19:30–21:30) | zu Hause |
 | **Esme** | Laden (06:00–18:00) | … | … | … |  | zu Hause |
 | **Justine** | Backstube ab 5 Uhr (05:00–18:00) | … | … | … |  | zu Hause |
-| **Maëlle** |  | Boutique (09:30–18:30) | … | … | …<br>Boutique geöffnet bis 20 Uhr (20:00–22:00) | zu Hause |
+| **Maëlle** |  | Boutique (09:30–20:00) | … | … | … | zu Hause |
 | **Tristan** |  | Arbeit im Homeoffice (09:00–15:00) | … | … |  | zu Hause |
 | **Rhiannon** |  |  |  |  |  | zu Hause |
 | **Cilian** |  |  |  |  |  | zu Hause |
@@ -28,7 +28,7 @@ dokumentart: arbeit
 | **Simon** | Tagdienst auf dem RTW (07:00–19:00) | … | … | …<br>*kann:* Glühweinstand (17:00–19:00) | …<br>…<br>Probe (19:30–22:30) | … |
 | **Esme** | Laden (08:00–18:00) | … | … | … |  | zu Hause |
 | **Justine** | Backstube ab 5 Uhr (05:00–18:00) | … | … | … |  | zu Hause |
-| **Maëlle** |  | Boutique (09:30–18:30) | … | … | …<br>Boutique geöffnet bis 20 Uhr (20:00–22:00) | zu Hause |
+| **Maëlle** |  | Boutique (09:30–20:00) | … | … | … | zu Hause |
 | **Tristan** |  | Arbeit im Homeoffice (09:00–15:00) | … | … | Probe (19:30–22:30) | … |
 | **Rhiannon** | Wochenmarkt: um 5 Uhr laden (05:00–13:00) | … | … |  |  | zu Hause |
 | **Cilian** | Wochenmarkt: um 5 Uhr laden (05:00–13:00) | … | … |  |  | zu Hause |
