@@ -110,7 +110,7 @@ Vier Leute aus Reetum, die deutschsprachigen Pop spielen und bei Stadtfesten auc
 | Svea Isele | 23 | Bass |
 | Malik Klug | 25 | Schlagzeug |
 
-**Auftritte:** Stadtfest, gelegentlich Hafenfest, dazu einmal im Jahr ein eigenes kleines Konzert im Bürgerhaus am Markt.
+**Auftritte:** Stadtrechtstag, gelegentlich Hafenfest, dazu einmal im Jahr ein eigenes kleines Konzert im Bürgerhaus am Markt.
 
 **Konflikt:** Das Konzert im Bürgerhaus fällt meist auf denselben Abend wie eine Veranstaltung der Musikschule, und beide wollen den Saal.
 
