@@ -716,6 +716,43 @@
    },
    "hinweis": "250 kW (340 PS) gibt es nur als Extended Range AWD; dafür nennt Ford Höhe 1.639 mm (RWD 1.630 mm) und zul. Gesamtgewicht 2.740 kg (2.675 kg gilt für Extended Range RWD 210 kW). Breite ohne Spiegel."
   },
+  "Ford GT41|2027": {
+   "bezeichnung": "Ford GT41",
+   "baujahr": "2027",
+   "werte": {
+    "leistung_kw": {
+     "nicht_pruefbar": "Ford hat bis 31.12.2026 nur den 5,4-l-V8-Saugmotor bestätigt, weitere technische Daten sind nicht veröffentlicht"
+    },
+    "leistung_ps": {
+     "nicht_pruefbar": "Ford hat bis 31.12.2026 nur den 5,4-l-V8-Saugmotor bestätigt, weitere technische Daten sind nicht veröffentlicht"
+    },
+    "gaenge": {
+     "nicht_pruefbar": "Ford hat bis 31.12.2026 nur den 5,4-l-V8-Saugmotor bestätigt, weitere technische Daten sind nicht veröffentlicht"
+    },
+    "antrieb": {
+     "nicht_pruefbar": "Ford hat bis 31.12.2026 nur den 5,4-l-V8-Saugmotor bestätigt, weitere technische Daten sind nicht veröffentlicht"
+    },
+    "laenge_mm": {
+     "nicht_pruefbar": "Ford hat bis 31.12.2026 nur den 5,4-l-V8-Saugmotor bestätigt, weitere technische Daten sind nicht veröffentlicht"
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Ford hat bis 31.12.2026 nur den 5,4-l-V8-Saugmotor bestätigt, weitere technische Daten sind nicht veröffentlicht"
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Ford hat bis 31.12.2026 nur den 5,4-l-V8-Saugmotor bestätigt, weitere technische Daten sind nicht veröffentlicht"
+    },
+    "hubraum_l": {
+     "wert": 5.4,
+     "quelle": "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-racing-wec-hypercar-engine-roars-to-life.html",
+     "abgerufen": "2026-12-31"
+    },
+    "zylinder": {
+     "wert": 8,
+     "quelle": "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-racing-wec-hypercar-engine-roars-to-life.html",
+     "abgerufen": "2026-12-31"
+    }
+   }
+  },
   "Ford Ranger Tremor|2024": {
    "bezeichnung": "Ford Ranger Tremor",
    "baujahr": "2024",
@@ -1994,6 +2031,33 @@
     }
    }
   },
+  "Toyota Prius Plug-in Hybrid|?": {
+   "bezeichnung": "Toyota Prius Plug-in Hybrid",
+   "baujahr": "?",
+   "werte": {
+    "leistung_kw": {
+     "wert": 164,
+     "quelle": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/prius-plugin/Toyota_Prius_PluginHybrid_PL_04_24_f.pdf",
+     "abgerufen": "2026-12-31"
+    },
+    "leistung_ps": {
+     "wert": 223,
+     "quelle": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/prius-plugin/Toyota_Prius_PluginHybrid_PL_04_24_f.pdf",
+     "abgerufen": "2026-12-31"
+    },
+    "hubraum_l": {
+     "wert": 1.987,
+     "quelle": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/prius-plugin/Toyota_Prius_PluginHybrid_PL_04_24_f.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Herstellerpreisliste: 1.987 cm³"
+    },
+    "antrieb": {
+     "wert": "vorderrad",
+     "quelle": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/prius-plugin/Toyota_Prius_PluginHybrid_PL_04_24_f.pdf",
+     "abgerufen": "2026-12-31"
+    }
+   }
+  },
   "VW Crafter 4MOTION|2025": {
    "bezeichnung": "VW Crafter 4MOTION",
    "baujahr": "2025",
@@ -2120,6 +2184,33 @@
     }
    },
    "hinweis": "Motordaten aus VW-Österreich 'Technische Daten Crafter' (Stand 09/2019, MY2019; Baureihe SY bis 2023 unverändert, Variante L4H3 2,0 TDI 130 kW 4MOTION 8-Gang-Automatik dort gelistet). Maße aus VW-Nutzfahrzeuge-Österreich-Seite für 'Crafter 35 Kastenwagen L4H3 TDI 4MOTION Automatik 8 Gang' und VW-Aufbaurichtlinie 11/2023."
+  },
+  "Volkswagen ID.5 Pro|?": {
+   "bezeichnung": "Volkswagen ID.5 Pro",
+   "baujahr": "?",
+   "werte": {
+    "leistung_kw": {
+     "wert": 210,
+     "quelle": "https://www.volkswagen-newsroom.com/en/the-new-id4-and-id5-17756/download",
+     "abgerufen": "2026-12-31"
+    },
+    "leistung_ps": {
+     "wert": 286,
+     "quelle": "https://www.volkswagen-newsroom.com/en/the-new-id4-and-id5-17756/download",
+     "abgerufen": "2026-12-31"
+    },
+    "vmax_kmh": {
+     "wert": 180,
+     "quelle": "https://www.volkswagen-newsroom.com/en/the-new-id4-and-id5-17756/download",
+     "abgerufen": "2026-12-31",
+     "hinweis": "VW: 210-kW-Pro 180 km/h (zuvor 160 km/h); ebenso ADAC-Autokatalog"
+    },
+    "laenge_mm": {
+     "wert": 4599,
+     "quelle": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/id5/1generation/329958",
+     "abgerufen": "2026-12-31"
+    }
+   }
   }
  }
 }
