@@ -38,6 +38,8 @@ tags: [idee]
 
 „Bauen wir das komplette Innenleben und machen das Licht auf dem Dach so, das es wie Wellenbewegungen aussieht. Bau alles was das Innenleben benötigt.“ (Simon, 31.12.2026)
 
+„Jetzt noch die Dächer fließend an den Türmen enden lassen und das Stadion ist fertig“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Alles andere stammt von Claude und trägt *(Entwurf)*.
 
@@ -95,6 +97,7 @@ Ein gespanntes, helles Gewebe auf Stahlbindern. Es liegt nur über den Tribünen
 
 - **Wellen:** Vier Linien laufen hintereinander längs über jede Tribüne. Jede ist eine Welle von 17 bis 19 m Länge und schwingt gegen ihre Nachbarn: Neben jedem Hochpunkt liegt ein Tiefpunkt. Zwischen Hoch- und Tiefpunkt sind es hinten 3,2 m und vorn 4,2 m.
 - **Teile:** Über Straßentribüne, Eckrang und Westkurve läuft das Dach in einem Zug durch, in der runden Ecke liegen die Wellen enger. Osttribüne und Wassertribüne haben eigene Dächer.
+- **An den Türmen:** Die Wellen laufen auf den letzten rund 16 m aus. Das Dach schwingt dann im Bogen über das Ende der Tribüne hinaus und legt sich an die Seite des Turms, genau auf Höhe des LED-Bands am obersten Boden. Von beiden Seiten kommt es dort auf gleicher Höhe an. Die Front des Turms mit der Videowand bleibt frei.
 - **Höhe:** 28 bis 33,5 m über dem Rasen, am Wasser 31 bis 36,4 m, weil die Tribüne dort höher ist. Die Türme überragen es.
 - **Tragwerk:** An jedem Hoch- und Tiefpunkt sitzt ein Stahlbinder auf den hintersten Stützen. Vor den Zuschauern steht keine Stütze.
 - **LEDs im Stoff:** Leuchtpunkte im Abstand von rund 0,9 m sitzen im Gewebe und leuchten nach oben und unten. Das Licht läuft in vier geschwungenen Bändern wie Wellen durch das Dach: Ein heller Kamm wandert durch jedes Band, in benachbarten Bändern in entgegengesetzte Richtungen. Die Farbe wechselt mit den LED-Leisten am Gebäude, eine Leiste zeichnet die Vorderkante nach.
@@ -156,7 +159,7 @@ Zwei schlanke Glastürme mit gerundeten Ecken, je 16 × 24 m, rund 36 bis 39,5 m
 
 **Seite zum Spielfeld.** Vor jedem Turm schließt ein Glasdach die Ecke zwischen den Tribünen. Es fällt mit den Unterrängen bis zur ersten Reihe ab. Darüber laufen neben den LED-Anzeigen der Balustraden weiße Bänder mit LED-Leisten im Bogen in die Geschossdecken des Turms. An der Westkurve folgt das Glasdach den steileren Stufen und schwingt vor dem Turm auf die niedrigere Seite herab. Aus dem untersten Geschoss sieht man dort durch das Glas aufs Feld, die Rippen und ein LED-Band queren den Blick.
 
-**Videowand.** Je Turm eine, 14,5 × 8,1 m, auf halber Höhe in der Seite zum Spielfeld. Aus den zwei Geschossen darunter und dem direkt darüber sieht man das ganze Spielfeld (nachgerechnet an drei Standorten je Geschoss). Im obersten Geschoss verdeckt das Dach einen Teil: In der Mitte der Glasfront sieht man noch 98 % des Feldes, an den Seiten 44 bis 59 %. Die zwei Geschosse dahinter sehen nur zum Wasser.
+**Videowand.** Je Turm eine, 14,5 × 8,1 m, auf halber Höhe in der Seite zum Spielfeld. Aus den zwei Geschossen darunter und dem direkt darüber sieht man das ganze Spielfeld (nachgerechnet an drei Standorten je Geschoss). Im obersten Geschoss verdeckt das Dach einen Teil: In der Mitte der Glasfront sieht man das ganze Feld, an den Seiten 56 und 91 %. Die zwei Geschosse dahinter sehen nur zum Wasser.
 
 ## Wege *(Entwurf)*
 - **Sitzreihen:** höchstens 28 Sitze zwischen zwei Treppen und 18 in einer Sackgasse. Erlaubt sind im Freien 40 und 20.
@@ -213,7 +216,7 @@ Zwei schlanke Glastürme mit gerundeten Ecken, je 16 × 24 m, rund 36 bis 39,5 m
 | 1 | Vereinsmuseum | Kinderwelt |
 
 ## Grenzen
-- **Dach:** Statik, Schnee und Wind sind nicht gerechnet. Die Binder kragen rund 30 m aus und hängen nur an der hintersten Stützenreihe, das müsste ein Tragwerksplaner lösen. An den Tiefpunkten sammelt sich Regen, dort braucht es Abläufe.
+- **Dach:** Statik, Schnee und Wind sind nicht gerechnet. Die Binder kragen rund 30 m aus und hängen nur an der hintersten Stützenreihe, das müsste ein Tragwerksplaner lösen. An den Tiefpunkten sammelt sich Regen, dort braucht es Abläufe. An den Türmen braucht es bewegliche, dichte Anschlüsse, weil Dach und Turm sich unterschiedlich bewegen.
 - **Flutlicht:** Die Rechnung ist eine Schätzung und ersetzt keine Lichtplanung. Der dunkelste Punkt hat rund 1.100 Lux zur Kamera; ob die 1.600 im Mittel oder überall gelten, ist offen. Wie gleichmäßig das Licht sein muss, ist nicht gegen die Medienrichtlinien der DFL geprüft. In der runden Ecke stehen die Lampen mit 22° flacher über der Feldmitte als die empfohlenen 25°.
 - **Videowand am Dach:** Sie hängt vorn am auskragenden Dach und ist dort besonders schwer zu tragen.
 - **Dach und LEDs:** Für Leuchtpunkte direkt im Gewebe eines Stadiondachs ist kein gebautes Vorbild gefunden. Gebaut sind beleuchtete Membrandächer und Folienkissen mit LEDs dahinter.

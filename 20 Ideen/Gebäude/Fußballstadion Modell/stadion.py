@@ -1181,6 +1181,7 @@ def stadt():
 # ---------------------------------------------------------------- Dach
 # Wellen in Längsrichtung der Tribünen: vier Linien hintereinander, jede schwingt gegen ihre Nachbarn (Hochpunkt neben Tiefpunkt).
 DACH = dict(linien=3, rand=.4, hinten=(29.7, 1.6), vorn=(31.4, 2.1), wasser=2.9, binder=(.6, 2.6), auflager=23.0)   # Felder zwischen den Linien; Überstand vorn; Mittelhöhe und Ausschlag; Aufschlag am Wasser; Binderhöhe vorn und hinten; vordere Strebe
+DACHENDE = dict(y=TURM_BODEN[-1] + .02, welle=.9, rund=2.5, hinten=5.0, binder=1.8)     # Übergang in den Türmen: Höhe am Turm (LED-Band des obersten Bodens), Länge des Auslaufs in Wellen, Rundung der Ecke, Abstand der Turmkante von der Hinterkante, letzter Binder vor dem Ende
 DACHNETZ = (12, 24)           # Punkte je Welle und in der Tiefe
 DACHTEILE = []                # je Dachteil: Funktion (Welle, Tiefe) -> x, z; Wellen; Tiefe; Stelle im Bogen
 
@@ -1196,10 +1197,46 @@ def dachteile():
                     ("Wasser", lambda t, d: P("Wasser", -VX + t * 2 * VX / 7, d), 7, q, HINTEN_WASSER, DACH["wasser"], lambda t: 0)]
 
 
+def dachenden(T): return {"Wasser": (0, T[2]), "Ost": (0,)}.get(T[0], (T[2],))      # hier folgt ein Turm
+
+
+def dachwelle(T, ende): a, b = T[1](ende, 0), T[1](ende + (-1 if ende else 1), 0); return math.hypot(a[0] - b[0], a[1] - b[1])
+
+
+SCHENKEL = TURM[0] * math.sqrt(.5)     # um so viel liegt die Turmseite in Tiefenrichtung hinter dem Dachende
+
+
+def dachrand(T, q):
+    """Vorder- und Hinterkante des Dachs neben einem Turm; q Meter über das Tribünenende hinaus, negativ davor. Sonst None."""
+    d0, d1, r = T[3], T[4], DACHENDE["rund"]
+    if q <= 0: c = min(r, -q); return d0 + r - math.sqrt(r * r - (r - c) ** 2), d1
+    vorn = (TURM[1] + TURM_RADIUS[0] + TURM[0] / 2) * math.sqrt(.5); q0 = vorn - SCHENKEL; db = min(d1 - DACHENDE["hinten"], (TURM[2] - TURM_RADIUS[2] + TURM[0] / 2) * math.sqrt(.5)); qb = db - SCHENKEL
+    if q > qb + 1e-6: return None
+    a = d0 + r; f = a + (vorn - a) * math.sqrt(max(0, 1 - (1 - q / q0) ** 2)) if q < q0 else q + SCHENKEL
+    return f, db + (d1 - db) * math.sqrt(max(0, 1 - (q / qb) ** 2))
+
+
+def dachspalten(T):
+    """Stützpunkte längs: (Welle, Vorderkante, Hinterkante); an den Türmen läuft das Dach über das Tribünenende hinaus."""
+    N = DACHNETZ[0]; r = DACHENDE["rund"]; o = {i / N: (T[3], T[4]) for i in range(T[2] * N + 1)}
+    for e in dachenden(T):
+        k = dachwelle(T, e); s = 1 if e else -1; o = {t: v for t, v in o.items() if (e - t) * s * k > r}; db = min(T[4] - DACHENDE["hinten"], (TURM[2] - TURM_RADIUS[2] + TURM[0] / 2) * math.sqrt(.5)); qb = db - SCHENKEL; q0 = TURM_RADIUS[0] * math.sqrt(.5) + TURM[1] * math.sqrt(.5) - SCHENKEL / 2
+        for q in [-r * (1 - math.sin(math.pi / 2 * i / 6)) for i in range(7)] + [q0 * (1 - math.cos(math.pi / 2 * i / 6)) for i in range(1, 7)] + [qb * math.sin(math.pi / 2 * i / 16) for i in range(1, 17) if qb * math.sin(math.pi / 2 * i / 16) > q0 + .1]: o[e + s * q / k] = dachrand(T, q)
+    return [(t, *o[t]) for t in sorted(o)]
+
+
+def auslauf(T, t, d):
+    """0 in der Fläche, 1 an der Turmseite: So stark ist die Welle schon in die Höhe des Turmbands übergegangen."""
+    for e in dachenden(T):
+        if abs(t - e) < DACHENDE["welle"] or (t - e) * (1 if e else -1) > 0:
+            w = DACHENDE["welle"]; b = d - SCHENKEL; b = (b + math.sqrt(b * b + 4)) / 2; x = (w + (t - e) * (1 if e else -1)) / (w + b / dachwelle(T, e)); x = min(1, max(0, x)); return x * x * (3 - 2 * x)
+    return 0
+
+
 def dachmitte(teil_, t, d):
     """Mittlere Höhe und Ausschlag; im Bogen wird der Ausschlag vorn kleiner, weil die Wellen dort enger liegen."""
     _, _, _, d0, d1, auf, bogen = teil_; v = (d - d0) / (d1 - d0); (h, hs), (y, ys) = DACH["hinten"], DACH["vorn"]
-    return y + (h - y) * v + auf, (ys + (hs - ys) * v) * (1 - .6 * bogen(t) * (1 - v) ** 2)
+    e = auslauf(teil_, t, d); return (y + (h - y) * v + auf) * (1 - e) + DACHENDE["y"] * e, (ys + (hs - ys) * v) * (1 - .6 * bogen(t) * (1 - v) ** 2) * (1 - e)
 
 
 def dachhoehe(teil_, t, d):
@@ -1210,19 +1247,28 @@ def untergurt(teil_, t, d):
     m, a = dachmitte(teil_, t, d); v = (d - teil_[3]) / (teil_[4] - teil_[3]); b, c = DACH["binder"]; return m - a - (b + (c - b) * min(1, v * 1.35))
 
 
+def binderstelle(T, k):
+    """Welle des k-ten Binders; der letzte vor einem Turm steht ein Stück vor der gerundeten Ecke."""
+    t = k / 2
+    for e in (0, T[2]):
+        if t == e: return e + (-1 if e else 1) * (DACHENDE["binder"] / dachwelle(T, e) if e in dachenden(T) else .012)
+    return t
+
+
 def dach():
     dachteile(); haut, st, led = teil("Dach", "membran"), teil("Dach", "dachstahl"), teil("Dach", "dachled"); N, M = DACHNETZ
     for T in DACHTEILE:
         _, ort, w, d0, d1, _, _ = T; tief = lambda v: d0 + (d1 - d0) * v
         def p(t, d, y=0): x, z = ort(t, d); return x, dachhoehe(T, t, d) + y, z
         def g(t, d): x, z = ort(t, d); return x, untergurt(T, t, d), z
-        o, f = haut; n = len(o); o += [p(i / N, tief(j / M)) for i in range(w * N + 1) for j in range(M + 1)]
-        f += [q for i in range(w * N) for j in range(M) for a in (n + i * (M + 1) + j,) for q in ((a, a + M + 2, a + 1), (a, a + M + 1, a + M + 2))]
-        for j, s in ((0, .34), (M, .34)): [stab(st, p(i / N, tief(j / M), -.12), p((i + 1) / N, tief(j / M), -.12), s) for i in range(w * N)]
-        [stab(led, p(i / N, d0 - .16, -.1), p((i + 1) / N, d0 - .16, -.1), .16) for i in range(w * N)]
-        for k in range(1, DACH["linien"]): [stab(st, p(i / N, tief(k / DACH["linien"]), -.16), p((i + 1) / N, tief(k / DACH["linien"]), -.16), .2) for i in range(w * N)]
+        sp = dachspalten(T); K = len(sp); q = lambda i, j, y=0: p(sp[i][0], sp[i][1] + (sp[i][2] - sp[i][1]) * j / M, y); turmende = [i for i, (t, a, b) in enumerate(sp) if a > SCHENKEL + .8]
+        o, f = haut; n = len(o); o += [q(i, j) for i in range(K) for j in range(M + 1)]
+        f += [c for i in range(K - 1) for j in range(M) for a in (n + i * (M + 1) + j,) for c in ((a, a + M + 2, a + 1), (a, a + M + 1, a + M + 2))]
+        for j in (0, M): [stab(st, q(i, j, -.12), q(i + 1, j, -.12), .34) for i in range(K - 1)]
+        [stab(led, p(sp[i][0], sp[i][1] - .16, -.1), p(sp[i + 1][0], sp[i + 1][1] - .16, -.1), .16) for i in range(K - 1) if not (i in turmende and i + 1 in turmende)]
+        for k in range(1, DACH["linien"]): d = tief(k / DACH["linien"]); [stab(st, p(a[0], d, -.16), p(b[0], d, -.16), .2) for a, b in zip(sp, sp[1:]) if all(c[1] <= d <= c[2] for c in (a, b))]
         for k in range(2 * w + 1):       # Binder an jedem Hoch- und Tiefpunkt
-            t = min(max(k / 2, .012), w - .012); q = [tief(j / 12) for j in range(13)]
+            t = binderstelle(T, k); q = [tief(j / 12) for j in range(13)]
             for a, b in zip(q, q[1:]): stab(st, p(t, a, -.36), p(t, b, -.36), .26)
             u = [q[0]] + q[2::2]; s = [p(t, q[0], -.4)] + [g(t, d) for d in u[1:]]
             for a, b in zip(s, s[1:]): stab(st, a, b, .3)
@@ -1238,6 +1284,11 @@ def dach_bei(x, z):
     """Dachhöhe und Untergurt über einem Punkt, sonst None."""
     def s(T, t, d): return (dachhoehe(T, t, d), untergurt(T, t, d)) if T[3] <= d <= T[4] else None
     A, O, W = DACHTEILE
+    if abs(x) > VX and z < -VZ:          # neben den Türmen über das Tribünenende hinaus
+        for T, q, d in ((W, abs(x) - VX, -z - VZ), (O if x > 0 else A, -z - VZ, abs(x) - VX)):
+            k = dachrand(T, q)
+            if k and k[0] <= d <= k[1]: e = 0 if T is O or (T is W and x < 0) else T[2]; return s(T, e + (1 if e else -1) * q / dachwelle(T, e), d)
+        return None
     if -VX <= x <= VX and z <= -VZ + DACH["rand"]: return s(W, (x + VX) / (2 * VX) * 7, -z - VZ)
     if -LX <= x <= LX and z > 0: return s(A, (LX - x) / (2 * LX) * 6, z - VZ)
     if x < -LX and z > LZ:
@@ -1273,7 +1324,7 @@ def lampen():
     LAMPEN.clear(); mp = messpunkte(); E = [[0, 0] for _ in mp]; F = FLUTLICHT; orte = []
     for T in DACHTEILE:
         for k in range(2 * T[2] + 1):
-            t = min(max(k / 2, .012), T[2] - .012); d, y = F["wasser"] if T[0] == "Wasser" else F["seite"] if T[0] != "Ost" and t <= 6 else F["ende"]
+            t = binderstelle(T, k); d, y = F["wasser"] if T[0] == "Wasser" else F["seite"] if T[0] != "Ost" and t <= 6 else F["ende"]
             (x, z), a, b = T[1](t, d), T[1](max(0, t - .01), d), T[1](min(T[2], t + .01), d); l = math.hypot(b[0] - a[0], b[1] - a[1]); orte.append(((x, y, z), ((b[0] - a[0]) / l, (b[1] - a[1]) / l), T, t))
     ziele = [(-LX + FELD[0] * (i + .5) / 10, -LZ + FELD[1] * (j + .5) / 6) for i in range(10) for j in range(6)]; plan = []
     for o, r, T, t in orte:
@@ -1385,7 +1436,7 @@ def pack(l):
 
 
 def daten():
-    return dict(innen=innenleben.blicke(), raeume=innenleben.beschriftung(), breite=FLUSS, strasse=STRASSE, wasser=WASSER, kai=KAI, front=FRONT, umlauf=UMLAUF, stock=TURM_BODEN, sitze=[pack(v) for k, v in SITZE.items() if k[1] in (0, 1)], gast=pack(SITZE[("Ost", "gast")]), vip=pack(SITZE[("Wasser", "vip")]), presse=pack(PRESSEPLATZ), park=pack(PARKGAESTE), bande=[[round(v, 3) for v in p] for p in BANDENWEG], bandenhoehe=BANDE[2], leinwand=LEINWAND, lampen=[[round(v, 2) for v in q[0]] for q in LAMPEN], dachwand=[*DACHWAND[:3], VZ - DACHWAND[3]], dachnetz=[T[2] * DACHNETZ[0] + 1 for T in DACHTEILE], dachtiefe=[DACHNETZ[1] + 1] + [round(T[4] - T[3], 2) for T in DACHTEILE], anzeigen=ANZEIGEN, steher=[pack(v) for v in STEHER.values() if v], rolli=[pack(v) for v in ROLLIS.values() if v], menschen=pack(MENSCHEN), bild=dict(a=ecke(-TURM_BILD[2] / 2, TURM[1] - .8), b=ecke(TURM_BILD[2] / 2, TURM[1] - .8), y=BILD_Y), schilder=SCHILDER, blick=[ecke(.8, TURM[1] + 1.0), ecke(3, TURM[2] - 1.2)], steh=UMLAEUFE["West"])
+    return dict(innen=innenleben.blicke(), raeume=innenleben.beschriftung(), breite=FLUSS, strasse=STRASSE, wasser=WASSER, kai=KAI, front=FRONT, umlauf=UMLAUF, stock=TURM_BODEN, sitze=[pack(v) for k, v in SITZE.items() if k[1] in (0, 1)], gast=pack(SITZE[("Ost", "gast")]), vip=pack(SITZE[("Wasser", "vip")]), presse=pack(PRESSEPLATZ), park=pack(PARKGAESTE), bande=[[round(v, 3) for v in p] for p in BANDENWEG], bandenhoehe=BANDE[2], leinwand=LEINWAND, lampen=[[round(v, 2) for v in q[0]] for q in LAMPEN], dachwand=[*DACHWAND[:3], VZ - DACHWAND[3]], dachnetz=[[[round(v, 4) for v in (t, (a - T[3]) / (T[4] - T[3]), (b - T[3]) / (T[4] - T[3]))] for t, a, b in dachspalten(T)] for T in DACHTEILE], dachtiefe=[DACHNETZ[1] + 1] + [round(T[4] - T[3], 2) for T in DACHTEILE], anzeigen=ANZEIGEN, steher=[pack(v) for v in STEHER.values() if v], rolli=[pack(v) for v in ROLLIS.values() if v], menschen=pack(MENSCHEN), bild=dict(a=ecke(-TURM_BILD[2] / 2, TURM[1] - .8), b=ecke(TURM_BILD[2] / 2, TURM[1] - .8), y=BILD_Y), schilder=SCHILDER, blick=[ecke(.8, TURM[1] + 1.0), ecke(3, TURM[2] - 1.2)], steh=UMLAEUFE["West"])
 
 
 def zahlen():
