@@ -52,6 +52,7 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
 - [[Haltestellenregister II|Haltestellenregister]]
   - [[Haltestellenregister II#Linie 2 · Ulfsring – Hauptplatz – Glenhaven|Haltestellenregister › Linie 2 · Ulfsring – Hauptplatz – Glenhaven]]
 - [[Hausbuch_Mohnweg_18 II|Hausbuch_Mohnweg_18]]
+  - [[Hausbuch_Mohnweg_18 II#Erdgeschoss|Hausbuch_Mohnweg_18 › Erdgeschoss]]
   - [[Hausbuch_Mohnweg_18 II#Obergeschoss|Hausbuch_Mohnweg_18 › Obergeschoss]]
 - [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile_Umfeld_Simon_Bartel]]
   - [[Kurzprofile_Umfeld_Simon_Bartel II#I · Steckbrief|Kurzprofile_Umfeld_Simon_Bartel › I · Steckbrief]]
