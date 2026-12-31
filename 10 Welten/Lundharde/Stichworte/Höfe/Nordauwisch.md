@@ -11,16 +11,17 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 14 · Mitten in einer großen, geschlossenen Feuchtwiesenfläche an der Nordau, mit dichten Entwässerungsgräben und von Wegen umschlossen
+Hof 14 · Wasserbüffel und Käserei. Der Hof liegt in einer großen, geschlossenen Feuchtwiese östlich der Nordau, mit dichten Gräben und von Wegen umschlossen
 
 ## Stichworte
-- Der Hof: Wohnhaus von 1902 mit hohem Sockel, weil die Wiesen im Winter unter Wasser stehen
-- Der Betrieb: 48 Wasserbüffel, davon 26 in Milch, dazu Nachzucht und ein Bulle
-- Die Leute: Nico Uken (44) hat 2013 mit zwölf Tieren angefangen, nachdem er sie auf einer Reise in Italien gesehen hatte — die ersten Jahre galt er als der Verrückte mit den Büffeln
-- Was den Hof ausmacht: Die Büffel sind langsam, neugierig und erstaunlich zutraulich, und Leute halten am Weg an, um sie anzusehen
+- Größe: 48 Tiere, davon 26 in Milch, dazu Nachzucht und ein Bulle
+- Verkauf: Restaurants und Hotels in Nesborg, Wochenmarkt Nesborg, ab Hof
+- Adresse: Nordauwisch 1
+- Entfernung: 14,1 km nach Nesborg, in der Luftlinie keine fünf
+- Nachbarhöfe: Bargenhof 3,1 km, Sietwisch 5,9 km
 
 ## Verbunden mit
-- [[Roswitha Schlichting]] · [[Nesborg]] · [[Nordau]] · [[Erntedank]]
+- [[Carolin Uken]] · [[Nico Uken]] · [[Roswitha Schlichting]] · [[Nesborg]] · [[Nordau]] · [[Bargenhof]] · [[Sietwisch]] · [[Erntedank]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 14 · Nordauwisch]]

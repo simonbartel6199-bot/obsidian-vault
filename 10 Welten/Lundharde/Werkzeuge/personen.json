@@ -4556,7 +4556,7 @@
   "name": "Karsten Thomsen",
   "alter": 49,
   "rolle": "Gemüse",
-  "text": "Bargenhof, nördlich der A 34",
+  "text": "Bargenhof, südlich der A 34",
   "band": "Buch_vom_Leben_in_Nesborg",
   "abschnitt": "Die Marktstände",
   "kopf": [
@@ -12016,769 +12016,979 @@
   "art": "prosa"
  },
  {
-  "name": "Leute. Thies Brodersen",
+  "name": "Thies Brodersen",
   "alter": 58,
-  "rolle": "",
-  "text": "Die Leute. Thies Brodersen (58) führt den Hof, übernommen vom Vater.",
+  "rolle": "Bauer auf Nordermarsch",
+  "text": "hat den Hof vom Vater übernommen.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 12 · Nordermarsch",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 12 · Nordermarsch"
   ],
-  "zeile": 42,
-  "art": "text"
+  "zeile": 77,
+  "art": "prosa"
+ },
+ {
+  "name": "Gisa Brodersen",
+  "alter": 55,
+  "rolle": "Bäuerin auf Nordermarsch",
+  "text": "arbeitet halbtags an der Sandschule in Nesborg und steht in Reetum am Marktstand.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 12 · Nordermarsch",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "2 · Östliche Geest",
+   "Hof 12 · Nordermarsch"
+  ],
+  "zeile": 79,
+  "art": "prosa"
  },
  {
   "name": "Mareike Brodersen",
   "alter": 29,
-  "rolle": "Tochter",
-  "text": "Tochter Mareike Brodersen (29) wohnt in Nesborg, arbeitet als angestellte Tierärztin in der Praxis Conda in Reetum und kommt an den Wochenenden; ob sie übernimmt, steht nicht fest.",
+  "rolle": "Tierärztin in der Praxis Conda",
+  "text": "Tochter, wohnt in Nesborg und kommt an den Wochenenden. Ob sie den Hof übernimmt, steht nicht fest.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 12 · Nordermarsch",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 12 · Nordermarsch"
   ],
-  "zeile": 42,
-  "art": "text"
+  "zeile": 81,
+  "art": "prosa"
  },
  {
   "name": "Fiete Carstensen",
   "alter": 34,
-  "rolle": "angestellt",
-  "text": "Fiete Carstensen (34), angestellt, wohnt im ausgebauten Altenteil.",
+  "rolle": "Angestellter auf Nordermarsch",
+  "text": "wohnt im ausgebauten Altenteil.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 12 · Nordermarsch",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 12 · Nordermarsch"
   ],
-  "zeile": 42,
-  "art": "text"
+  "zeile": 83,
+  "art": "prosa"
  },
  {
-  "name": "Leute. Uwe Christiansen",
+  "name": "Uwe Christiansen",
   "alter": 54,
-  "rolle": "",
-  "text": "Die Leute. Uwe Christiansen (54) führt den Betrieb, seine Frau Bettina (51) macht die Buchhaltung und arbeitet nebenher als Steuerfachangestellte für zwei andere Höfe.",
+  "rolle": "Bauer auf Grenzkamp",
+  "text": "führt den Betrieb und hält am Verkauf an den Handel fest.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 3 · Grenzkamp",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 3 · Grenzkamp"
   ],
-  "zeile": 57,
-  "art": "text"
+  "zeile": 101,
+  "art": "prosa"
  },
  {
-  "name": "Frau Bettina",
+  "name": "Bettina Christiansen",
   "alter": 51,
-  "rolle": "",
-  "text": "Die Leute. Uwe Christiansen (54) führt den Betrieb, seine Frau Bettina (51) macht die Buchhaltung und arbeitet nebenher als Steuerfachangestellte für zwei andere Höfe.",
+  "rolle": "Steuerfachangestellte",
+  "text": "macht die Buchhaltung des Hofs und arbeitet nebenher für zwei andere Höfe.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 3 · Grenzkamp",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 3 · Grenzkamp"
   ],
-  "zeile": 57,
-  "art": "text"
+  "zeile": 103,
+  "art": "prosa"
  },
  {
-  "name": "Sohn Lars",
+  "name": "Lars Christiansen",
   "alter": 26,
-  "rolle": "",
-  "text": "Sohn Lars (26) hat Agrarwirtschaft studiert, ist seit zwei Jahren wieder da und will auf Direktvermarktung umstellen — der Vater nicht.",
+  "rolle": "Landwirt auf Grenzkamp",
+  "text": "Sohn, hat Agrarwirtschaft studiert, ist seit zwei Jahren wieder da und will auf Direktvermarktung umstellen.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 3 · Grenzkamp",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 3 · Grenzkamp"
   ],
-  "zeile": 57,
-  "art": "text"
+  "zeile": 105,
+  "art": "prosa"
  },
  {
-  "name": "Leute. Hark Detlefsen",
+  "name": "Hark Detlefsen",
   "alter": 61,
-  "rolle": "",
-  "text": "Die Leute. Hark Detlefsen (61) hütet seit vierzig Jahren, sein Vater davor — der einzige hauptberufliche Schäfer im Kreis.",
+  "rolle": "Schäfer auf der Höhenkate",
+  "text": "hütet seit vierzig Jahren wie sein Vater davor und ist der einzige hauptberufliche Schäfer im Kreis. Dass beide Söhne weg sind, einer in Kiel, einer in Hamburg, kommentiert er nicht.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 11 · Höhenkate",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 11 · Höhenkate"
   ],
-  "zeile": 73,
-  "art": "text"
+  "zeile": 127,
+  "art": "prosa"
+ },
+ {
+  "name": "Almuth Detlefsen",
+  "alter": 58,
+  "rolle": "Bäuerin auf der Höhenkate",
+  "text": "macht die Bücher und verkauft ab Hof und auf dem Markt in Reetum.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 11 · Höhenkate",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "2 · Östliche Geest",
+   "Hof 11 · Höhenkate"
+  ],
+  "zeile": 129,
+  "art": "prosa"
  },
  {
   "name": "Nis Jacobsen",
   "alter": 24,
-  "rolle": "Auszubildender",
-  "text": "Nis Jacobsen (24), Auszubildender, der zweite in Detlefsens Laufbahn.",
+  "rolle": "Auszubildender auf der Höhenkate",
+  "text": "ist der zweite Auszubildende in Detlefsens Laufbahn.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 11 · Höhenkate",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 11 · Höhenkate"
   ],
-  "zeile": 73,
-  "art": "text"
+  "zeile": 131,
+  "art": "prosa"
  },
  {
-  "name": "Leute. Karsten Thomsen",
+  "name": "Karsten Thomsen",
   "alter": 49,
-  "rolle": "",
-  "text": "Die Leute. Karsten Thomsen (49) hat den Betrieb 2003 von Ackerbau auf Gemüse umgestellt — gegen den Rat seines Vaters, der es nicht mehr erlebt hat.",
+  "rolle": "Gemüsebauer auf dem Bargenhof",
+  "text": "hat den Betrieb 2003 gegen den Rat seines Vaters von Ackerbau auf Gemüse umgestellt. Der Vater hat den Erfolg nicht mehr erlebt. Den Lärm der Autobahn hört Thomsen nach eigenen Worten nicht mehr.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 5 · Bargenhof",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 5 · Bargenhof"
   ],
-  "zeile": 89,
-  "art": "text"
+  "zeile": 151,
+  "art": "prosa"
  },
  {
-  "name": "Tochter Greta",
-  "alter": 17,
-  "rolle": "",
-  "text": "Tochter Greta (17) geht in Reetum zur Schule.",
+  "name": "Inken Thomsen",
+  "alter": 46,
+  "rolle": "Bäuerin auf dem Bargenhof",
+  "text": "organisiert Ernte, Kühlkette und Saisonkräfte, zwischen Juni und September ein Vollzeitjob, und steht auf dem Markt in Reetum.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 5 · Bargenhof",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 5 · Bargenhof"
   ],
-  "zeile": 89,
-  "art": "text"
+  "zeile": 153,
+  "art": "prosa"
+ },
+ {
+  "name": "Greta Thomsen",
+  "alter": 17,
+  "rolle": "Schülerin in Reetum",
+  "text": "Tochter.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 5 · Bargenhof",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "2 · Östliche Geest",
+   "Hof 5 · Bargenhof"
+  ],
+  "zeile": 155,
+  "art": "prosa"
  },
  {
   "name": "Matthias Lüders",
   "alter": 38,
-  "rolle": "fest angestellt",
-  "text": "Matthias Lüders (38), fest angestellt, dazu zur Saison fünfzehn bis dreißig Erntehelfer, meist aus Polen und Rumänien, untergebracht in einem umgebauten Stallgebäude.",
+  "rolle": "Angestellter auf dem Bargenhof",
+  "text": "arbeitet fest auf dem Hof.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 5 · Bargenhof",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 5 · Bargenhof"
   ],
-  "zeile": 89,
-  "art": "text"
+  "zeile": 157,
+  "art": "prosa"
  },
  {
-  "name": "Leute. Katja Sander",
+  "name": "Katja Sander",
   "alter": 44,
-  "rolle": "",
-  "text": "Die Leute. Katja Sander (44) hat den Hof ihrer Eltern 2008 umgestellt, als klar war, dass zwanzig Hektar Acker keinen Betrieb mehr tragen.",
+  "rolle": "Pferdewirtin auf dem Heidhof",
+  "text": "kam für den Hof ihrer Eltern zurück und stellte ihn 2008 um, als zwanzig Hektar Acker keinen Betrieb mehr trugen.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 9 · Heidhof",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 9 · Heidhof"
   ],
-  "zeile": 105,
-  "art": "text"
+  "zeile": 178,
+  "art": "prosa"
  },
  {
-  "name": "Tochter Frida",
-  "alter": 15,
-  "rolle": "",
-  "text": "Tochter Frida (15) reitet, Sohn Mats (12) nicht — zu Hause ein Dauerthema.",
+  "name": "Marc Ehlers",
+  "alter": 44,
+  "rolle": "Elektriker in Osterlund",
+  "text": "Katja Sanders Mann, fährt jeden Morgen siebenundzwanzig Kilometer zur Arbeit und macht abends die Ställe.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 9 · Heidhof",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 9 · Heidhof"
   ],
-  "zeile": 105,
-  "art": "text"
- },
- {
-  "name": "Sohn Mats",
-  "alter": 12,
-  "rolle": "",
-  "text": "Tochter Frida (15) reitet, Sohn Mats (12) nicht — zu Hause ein Dauerthema.",
-  "band": "Hoefebuch_der_Lundharde",
-  "abschnitt": "Hof 9 · Heidhof",
-  "kopf": [
-   "Höfebuch der Lundharde",
-   "Östliche Geest",
-   "Hof 9 · Heidhof"
-  ],
-  "zeile": 105,
-  "art": "text"
+  "zeile": 180,
+  "art": "prosa"
  },
  {
   "name": "Michaela Wendt",
   "alter": 23,
-  "rolle": "Auszubildende",
-  "text": "Michaela Wendt (23), Auszubildende.",
+  "rolle": "Auszubildende auf dem Heidhof",
+  "text": "lernt Pferdewirtin.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 9 · Heidhof",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 9 · Heidhof"
   ],
-  "zeile": 105,
-  "art": "text"
+  "zeile": 182,
+  "art": "prosa"
  },
  {
-  "name": "Leute. Heiko Witt",
+  "name": "Heiko Witt",
   "alter": 52,
-  "rolle": "",
-  "text": "Die Leute. Heiko Witt (52) in dritter Generation, seine Frau Kathrin (48) macht Buchhaltung, Kalbinnenaufzucht und den Milchautomaten.",
+  "rolle": "Milchbauer auf Sietwisch",
+  "text": "führt den Hof in dritter Generation.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 20 · Sietwisch",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 20 · Sietwisch"
   ],
-  "zeile": 124,
-  "art": "text"
+  "zeile": 205,
+  "art": "prosa"
  },
  {
-  "name": "Frau Kathrin",
+  "name": "Kathrin Witt",
   "alter": 48,
-  "rolle": "",
-  "text": "Die Leute. Heiko Witt (52) in dritter Generation, seine Frau Kathrin (48) macht Buchhaltung, Kalbinnenaufzucht und den Milchautomaten.",
+  "rolle": "Bäuerin auf Sietwisch",
+  "text": "macht Buchhaltung, Kälberaufzucht und den Milchautomaten.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 20 · Sietwisch",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 20 · Sietwisch"
   ],
-  "zeile": 124,
-  "art": "text"
+  "zeile": 207,
+  "art": "prosa"
  },
  {
-  "name": "Sohn Jannik",
+  "name": "Jannik Witt",
   "alter": 24,
-  "rolle": "",
-  "text": "Sohn Jannik (24) ist gelernter Landwirt und arbeitet mit; er will den Betrieb, aber erst wenn der Stall erneuert ist — was sein Vater für zu teuer hält.",
+  "rolle": "Landwirt auf Sietwisch",
+  "text": "Sohn, will den Betrieb übernehmen, aber erst wenn der Stall erneuert ist. Sein Vater hält das für zu teuer.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 20 · Sietwisch",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 20 · Sietwisch"
   ],
-  "zeile": 124,
-  "art": "text"
+  "zeile": 209,
+  "art": "prosa"
  },
  {
   "name": "Wilhelm Witt",
   "alter": 81,
-  "rolle": "Der Großvater",
-  "text": "Der Großvater Wilhelm Witt (81) lebt im Altenteil und geht jeden Morgen durch den Stall, ohne noch etwas zu tun.",
+  "rolle": "Altbauer auf Sietwisch",
+  "text": "Großvater, lebt im Altenteil und geht jeden Morgen durch den Stall, ohne noch etwas zu tun.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 20 · Sietwisch",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 20 · Sietwisch"
   ],
-  "zeile": 124,
-  "art": "text"
+  "zeile": 211,
+  "art": "prosa"
  },
  {
-  "name": "Leute. Olaf Naumann",
+  "name": "Olaf Naumann",
   "alter": 56,
-  "rolle": "",
-  "text": "Die Leute. Olaf Naumann (56) hat 1996 umgestellt, als der Milchpreis fiel und die Molkerei die Abholung bis hier heraus infrage stellte.",
+  "rolle": "Schweinemäster auf der Ostkoppel",
+  "text": "hat 1996 umgestellt, als der Milchpreis fiel und die Molkerei die Abholung bis hier heraus infrage stellte. Er spricht als Einziger offen über Preise und rechnet vor, dass er pro Tier weniger verdient als vor zwanzig Jahren und die Ställe abbezahlt sein müssen, bevor jemand über Umbau redet.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 15 · Ostkoppel",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 15 · Ostkoppel"
   ],
-  "zeile": 139,
-  "art": "text"
+  "zeile": 231,
+  "art": "prosa"
  },
  {
   "name": "Ilona Naumann",
   "alter": 53,
-  "rolle": "arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb n",
-  "text": "Seine Frau, Ilona Naumann (53), arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb nichts zu tun.",
+  "rolle": "Mitarbeiterin der Apotheke am Markt in Nesborg",
+  "text": "hat mit dem Betrieb nichts zu tun.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 15 · Ostkoppel",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 15 · Ostkoppel"
   ],
-  "zeile": 139,
-  "art": "text"
+  "zeile": 233,
+  "art": "prosa"
  },
  {
-  "name": "Sohn Maik",
+  "name": "Maik Naumann",
   "alter": 28,
-  "rolle": "",
-  "text": "Sohn Maik (28) ist mit eingestiegen, die Tochter lebt in Hannover.",
+  "rolle": "Landwirt auf der Ostkoppel",
+  "text": "Sohn, ist mit eingestiegen. Seine Schwester lebt in Hannover.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 15 · Ostkoppel",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 15 · Ostkoppel"
   ],
-  "zeile": 139,
-  "art": "text"
+  "zeile": 235,
+  "art": "prosa"
  },
  {
   "name": "Adrian Popescu",
   "alter": 35,
-  "rolle": "Rumäne",
-  "text": "Dazu Adrian Popescu (35), Rumäne, seit sechs Jahren fest angestellt.",
+  "rolle": "Angestellter auf der Ostkoppel",
+  "text": "kommt aus Rumänien und arbeitet seit sechs Jahren fest auf dem Hof.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 15 · Ostkoppel",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 15 · Ostkoppel"
   ],
-  "zeile": 139,
-  "art": "text"
+  "zeile": 237,
+  "art": "prosa"
  },
  {
-  "name": "Leute. Sievert Ricklefs",
+  "name": "Sievert Ricklefs",
   "alter": 63,
-  "rolle": "",
-  "text": "Die Leute. Sievert Ricklefs (63) hat 1998 von Rindern auf Geflügel umgestellt, weil die Marsch für Milchvieh zu nass wurde.",
+  "rolle": "Geflügelbauer auf der Aukoppel",
+  "text": "hat 1998 von Rindern umgestellt, weil die Marsch für Milchvieh zu nass wurde. Die Rinder hätten ihn nie schlafen lassen, sagt er, und die stillen Monate seien der Grund, warum er noch da ist.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 18 · Aukoppel",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 18 · Aukoppel"
   ],
-  "zeile": 153,
-  "art": "text"
+  "zeile": 257,
+  "art": "prosa"
  },
  {
-  "name": "Tochter Wilhelmine",
+  "name": "Traute Ricklefs",
+  "alter": 60,
+  "rolle": "Bäuerin auf der Aukoppel",
+  "text": "macht Rupferei und Verkauf und steht in Nesborg auf dem Markt. In den Wochen vor Weihnachten stehen beide um vier auf.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 18 · Aukoppel",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "2 · Östliche Geest",
+   "Hof 18 · Aukoppel"
+  ],
+  "zeile": 259,
+  "art": "prosa"
+ },
+ {
+  "name": "Wilhelmine Ricklefs",
   "alter": 34,
-  "rolle": "von allen Wilma gerufen",
-  "text": "Tochter Wilhelmine (34), von allen Wilma gerufen, ist Physiotherapeutin in Nesborg und kommt im Herbst jedes Wochenende zum Helfen.",
+  "rolle": "Physiotherapeutin in Nesborg",
+  "text": "Tochter, von allen Wilma gerufen, hilft im Herbst jedes Wochenende.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 18 · Aukoppel",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 18 · Aukoppel"
   ],
-  "zeile": 153,
-  "art": "text"
+  "zeile": 261,
+  "art": "prosa"
  },
  {
-  "name": "Leute. Frerk Wessels",
+  "name": "Frerk Wessels",
   "alter": 57,
-  "rolle": "",
-  "text": "Die Leute. Frerk Wessels (57) in dritter Generation.",
+  "rolle": "Reetbauer auf dem Rohrkamp",
+  "text": "führt den Hof in dritter Generation und seit 1994 Buch über die Frosttage. Die Reihe ist erstaunlich gleichmäßig.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 19 · Rohrkamp",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 19 · Rohrkamp"
   ],
-  "zeile": 167,
-  "art": "text"
+  "zeile": 281,
+  "art": "prosa"
  },
  {
-  "name": "Sohn Okko",
+  "name": "Gesche Wessels",
+  "alter": 55,
+  "rolle": "Bäuerin auf dem Rohrkamp",
+  "text": "führt die Auftragsbücher und fährt im Sommer die Lieferungen, weil ihr Mann das Telefon nicht mag.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 19 · Rohrkamp",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "2 · Östliche Geest",
+   "Hof 19 · Rohrkamp"
+  ],
+  "zeile": 283,
+  "art": "prosa"
+ },
+ {
+  "name": "Okko Wessels",
   "alter": 30,
-  "rolle": "",
-  "text": "Sohn Okko (30) ist Dachdecker in Nesborg — er deckt mit dem Reet seines Vaters, was beide für selbstverständlich halten und niemandem erzählen.",
+  "rolle": "Dachdecker in Nesborg",
+  "text": "Sohn, deckt mit dem Reet seines Vaters. Beide halten das für selbstverständlich und erzählen es niemandem.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 19 · Rohrkamp",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 19 · Rohrkamp"
   ],
-  "zeile": 167,
-  "art": "text"
+  "zeile": 285,
+  "art": "prosa"
  },
  {
-  "name": "Leute. Onno Thiessen",
+  "name": "Onno Thiessen",
   "alter": 51,
-  "rolle": "",
-  "text": "Die Leute. Onno Thiessen (51) hat die Anlage von seinem Vater übernommen, der sie 1971 anlegte.",
+  "rolle": "Fischwirt auf dem Bekhof",
+  "text": "hat die Anlage vom Vater übernommen, der sie 1971 anlegte, und ist der einzige gelernte Fischwirt im Kreis. Er kontrolliert dreimal täglich, auch sonntags, und misst seit dreißig Jahren jeden Morgen die Wassertemperatur.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 6 · Bekhof",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 6 · Bekhof"
   ],
-  "zeile": 183,
-  "art": "text"
+  "zeile": 305,
+  "art": "prosa"
  },
  {
-  "name": "Leute. Roland Bergmann",
+  "name": "Kristin Thiessen",
+  "alter": 49,
+  "rolle": "Leiterin der Räucherei auf dem Bekhof",
+  "text": "führt Räucherei und Verkauf und steht in Reetum auf dem Markt.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 6 · Bekhof",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "2 · Östliche Geest",
+   "Hof 6 · Bekhof"
+  ],
+  "zeile": 307,
+  "art": "prosa"
+ },
+ {
+  "name": "Jonathan Thiessen",
+  "alter": 19,
+  "rolle": "Helfer auf dem Bekhof",
+  "text": "Zwilling, will weg.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 6 · Bekhof",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "2 · Östliche Geest",
+   "Hof 6 · Bekhof"
+  ],
+  "zeile": 309,
+  "art": "prosa"
+ },
+ {
+  "name": "Tomke Thiessen",
+  "alter": 19,
+  "rolle": "Helferin auf dem Bekhof",
+  "text": "Zwilling, will ebenfalls weg.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 6 · Bekhof",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "2 · Östliche Geest",
+   "Hof 6 · Bekhof"
+  ],
+  "zeile": 311,
+  "art": "prosa"
+ },
+ {
+  "name": "Roland Bergmann",
   "alter": 58,
-  "rolle": "",
-  "text": "Die Leute. Roland Bergmann (58) hat den Hof 1994 von Ackerbau auf Obst umgestellt, nachdem er zwei Jahre am Alten Land gelernt hatte.",
+  "rolle": "Obstbauer am Sünnenhang",
+  "text": "lernte zwei Jahre am Alten Land und stellte den Hof 1994 von Ackerbau auf Obst um. Sein Vater erklärte ihn für verrückt, weil auf dieser Schräge nie ein Trecker vernünftig fahren konnte.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 7 · Sünnenhang",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 7 · Sünnenhang"
   ],
-  "zeile": 201,
-  "art": "text"
+  "zeile": 331,
+  "art": "prosa"
  },
  {
-  "name": "Tochter Verena",
+  "name": "Manuela Bergmann",
+  "alter": 55,
+  "rolle": "Leiterin der Mosterei am Sünnenhang",
+  "text": "führt Mosterei und Verkauf.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 7 · Sünnenhang",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "2 · Östliche Geest",
+   "Hof 7 · Sünnenhang"
+  ],
+  "zeile": 333,
+  "art": "prosa"
+ },
+ {
+  "name": "Verena Bergmann",
   "alter": 31,
-  "rolle": "",
-  "text": "Tochter Verena (31) ist Agraringenieurin bei der Landwirtschaftskammer — sie berät andere Obstbauern und den eigenen Vater nicht.",
+  "rolle": "Agraringenieurin bei der Landwirtschaftskammer",
+  "text": "Tochter, berät andere Obstbauern und den eigenen Vater nicht.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 7 · Sünnenhang",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 7 · Sünnenhang"
   ],
-  "zeile": 201,
-  "art": "text"
+  "zeile": 335,
+  "art": "prosa"
  },
  {
-  "name": "Sohn Marvin",
+  "name": "Marvin Bergmann",
   "alter": 27,
-  "rolle": "",
-  "text": "Sohn Marvin (27) ist im Betrieb und wird übernehmen.",
+  "rolle": "Obstbauer am Sünnenhang",
+  "text": "Sohn, wird den Betrieb übernehmen und steht in Reetum auf dem Markt.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 7 · Sünnenhang",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 7 · Sünnenhang"
   ],
-  "zeile": 201,
-  "art": "text"
+  "zeile": 337,
+  "art": "prosa"
  },
  {
-  "name": "Leute. Judith Riedel",
+  "name": "Judith Riedel",
   "alter": 46,
-  "rolle": "",
-  "text": "Die Leute. Judith Riedel (46) und Robin Nagel (49) führen den Hof gemeinsam; sie kamen 2004 aus Hessen und hatten vorher beide nichts mit Landwirtschaft zu tun — er war Lehrer, sie Bäckerin.",
+  "rolle": "Bäuerin auf Aumarsch",
+  "text": "war vorher Bäckerin, führt den Hof mit Robin Nagel und steht in Reetum auf dem Markt.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 4 · Aumarsch",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 4 · Aumarsch"
   ],
-  "zeile": 219,
-  "art": "text"
+  "zeile": 357,
+  "art": "prosa"
  },
  {
   "name": "Robin Nagel",
   "alter": 49,
-  "rolle": "",
-  "text": "Die Leute. Judith Riedel (46) und Robin Nagel (49) führen den Hof gemeinsam; sie kamen 2004 aus Hessen und hatten vorher beide nichts mit Landwirtschaft zu tun — er war Lehrer, sie Bäckerin.",
+  "rolle": "Bauer auf Aumarsch",
+  "text": "war vorher Lehrer.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 4 · Aumarsch",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Östliche Geest",
+   "2 · Östliche Geest",
    "Hof 4 · Aumarsch"
   ],
-  "zeile": 219,
-  "art": "text"
+  "zeile": 359,
+  "art": "prosa"
  },
  {
-  "name": "Kinder Lotta",
-  "alter": 19,
-  "rolle": "",
-  "text": "Die Kinder Lotta (19) und Mathis (16).",
-  "band": "Hoefebuch_der_Lundharde",
-  "abschnitt": "Hof 4 · Aumarsch",
-  "kopf": [
-   "Höfebuch der Lundharde",
-   "Östliche Geest",
-   "Hof 4 · Aumarsch"
-  ],
-  "zeile": 219,
-  "art": "text"
- },
- {
-  "name": "Leute. Marvin Reuter",
+  "name": "Marvin Reuter",
   "alter": 41,
-  "rolle": "",
-  "text": "Die Leute. Marvin Reuter (41) hat den Hof seiner Großeltern 2015 übernommen, als er leer stand, und zwei Jahre umgebaut — gelernter Zimmerer, was man an den Wohnungen sieht.",
+  "rolle": "Betreiber des Ferienhofs Seekante",
+  "text": "gelernter Zimmerer, hat den leer stehenden Hof seiner Großeltern 2015 übernommen und zwei Jahre umgebaut.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 1 · Seekante",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Nordostküste",
+   "3 · Nordostküste",
    "Hof 1 · Seekante"
   ],
-  "zeile": 258,
-  "art": "text"
+  "zeile": 389,
+  "art": "prosa"
  },
  {
-  "name": "Kinder Nora",
-  "alter": 11,
-  "rolle": "",
-  "text": "Die Kinder Nora (11) und Jannik (8) wachsen mit ständig fremden Kindern im Hof auf und finden das normal.",
+  "name": "Daniela Reuter",
+  "alter": 39,
+  "rolle": "Betreiberin des Ferienhofs Seekante",
+  "text": "macht Vermietung, Frühstück und Wäsche, im Sommer sieben Tage die Woche.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 1 · Seekante",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Nordostküste",
+   "3 · Nordostküste",
    "Hof 1 · Seekante"
   ],
-  "zeile": 258,
-  "art": "text"
+  "zeile": 391,
+  "art": "prosa"
  },
  {
-  "name": "Leute. Focko Eilts",
+  "name": "Focko Eilts",
   "alter": 52,
-  "rolle": "",
-  "text": "Die Leute. Focko Eilts (52) in zweiter Generation, gelernter Tischler und Imkermeister.",
+  "rolle": "Imkermeister auf der Heidkate",
+  "text": "führt den Betrieb in zweiter Generation, ist auch gelernter Tischler und steht in Nesborg auf dem Markt. Er ist über die Hälfte des Jahres unterwegs und kennt mehr Höfe im Kreis als jeder andere.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 13 · Heidkate",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Westufer bei Langby",
+   "4 · Westufer bei Langby",
    "Hof 13 · Heidkate"
   ],
-  "zeile": 280,
-  "art": "text"
+  "zeile": 427,
+  "art": "prosa"
  },
  {
-  "name": "Sohn Lennart",
-  "alter": 22,
-  "rolle": "",
-  "text": "Sohn Lennart (22) macht die Imkerlehre bei einem Betrieb in Niedersachsen, weil man nicht beim eigenen Vater lernen soll.",
-  "band": "Hoefebuch_der_Lundharde",
-  "abschnitt": "Hof 13 · Heidkate",
-  "kopf": [
-   "Höfebuch der Lundharde",
-   "Westufer bei Langby",
-   "Hof 13 · Heidkate"
-  ],
-  "zeile": 280,
-  "art": "text"
- },
- {
-  "name": "Leute. Hein Klausen",
-  "alter": 57,
-  "rolle": "",
-  "text": "Die Leute. Hein Klausen (57) in vierter Generation.",
-  "band": "Hoefebuch_der_Lundharde",
-  "abschnitt": "Hof 17 · Westerfeld",
-  "kopf": [
-   "Höfebuch der Lundharde",
-   "Westufer bei Langby",
-   "Hof 17 · Westerfeld"
-  ],
-  "zeile": 295,
-  "art": "text"
- },
- {
-  "name": "Sohn Vincent",
-  "alter": 29,
-  "rolle": "",
-  "text": "Sohn Vincent (29) ist Landwirt und fährt daneben für ein Lohnunternehmen, weil der eigene Betrieb ihn nicht das ganze Jahr auslastet.",
-  "band": "Hoefebuch_der_Lundharde",
-  "abschnitt": "Hof 17 · Westerfeld",
-  "kopf": [
-   "Höfebuch der Lundharde",
-   "Westufer bei Langby",
-   "Hof 17 · Westerfeld"
-  ],
-  "zeile": 295,
-  "art": "text"
- },
- {
-  "name": "Leute. Ubbo Freerks",
+  "name": "Bianca Eilts",
   "alter": 48,
-  "rolle": "",
-  "text": "Die Leute. Ubbo Freerks (48) hat 2011 umgestellt, nachdem der Milchbetrieb seiner Eltern zu klein geworden war.",
+  "rolle": "Imkerin auf der Heidkate",
+  "text": "führt Abfüllung, Etiketten und Verkauf und steht in Reetum auf dem Markt.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 13 · Heidkate",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "4 · Westufer bei Langby",
+   "Hof 13 · Heidkate"
+  ],
+  "zeile": 429,
+  "art": "prosa"
+ },
+ {
+  "name": "Lennart Eilts",
+  "alter": 22,
+  "rolle": "Imkerlehrling in Niedersachsen",
+  "text": "Sohn, lernt auswärts, weil man nicht beim eigenen Vater lernen soll.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 13 · Heidkate",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "4 · Westufer bei Langby",
+   "Hof 13 · Heidkate"
+  ],
+  "zeile": 431,
+  "art": "prosa"
+ },
+ {
+  "name": "Hein Klausen",
+  "alter": 57,
+  "rolle": "Bauer auf Westerfeld",
+  "text": "führt den Hof in vierter Generation.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 17 · Westerfeld",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "4 · Westufer bei Langby",
+   "Hof 17 · Westerfeld"
+  ],
+  "zeile": 451,
+  "art": "prosa"
+ },
+ {
+  "name": "Miriam Klausen",
+  "alter": 54,
+  "rolle": "Erzieherin in Langby",
+  "text": "hat mit dem Betrieb wenig zu tun.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 17 · Westerfeld",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "4 · Westufer bei Langby",
+   "Hof 17 · Westerfeld"
+  ],
+  "zeile": 453,
+  "art": "prosa"
+ },
+ {
+  "name": "Vincent Klausen",
+  "alter": 29,
+  "rolle": "Landwirt auf Westerfeld",
+  "text": "Sohn, fährt daneben für ein Lohnunternehmen, weil der Hof ihn nicht das ganze Jahr auslastet. Seine Schwester studiert in Kiel.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 17 · Westerfeld",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "4 · Westufer bei Langby",
+   "Hof 17 · Westerfeld"
+  ],
+  "zeile": 455,
+  "art": "prosa"
+ },
+ {
+  "name": "Ubbo Freerks",
+  "alter": 48,
+  "rolle": "Geflügelbauer auf dem Wiesenkamp",
+  "text": "hat 2011 umgestellt, weil der Milchbetrieb seiner Eltern zu klein geworden war. Die Verluste gehörten dazu, sagt er, und ärgert sich jedes Mal.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 16 · Wiesenkamp",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Westufer bei Langby",
+   "4 · Westufer bei Langby",
    "Hof 16 · Wiesenkamp"
   ],
-  "zeile": 309,
-  "art": "text"
+  "zeile": 477,
+  "art": "prosa"
  },
  {
-  "name": "Sohn Niklas",
+  "name": "Theresa Freerks-Rasmussen",
+  "alter": 45,
+  "rolle": "Leiterin der Packstelle auf dem Wiesenkamp",
+  "text": "fährt jeden Morgen die Auslieferung und steht in Nesborg auf dem Markt.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 16 · Wiesenkamp",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "4 · Westufer bei Langby",
+   "Hof 16 · Wiesenkamp"
+  ],
+  "zeile": 479,
+  "art": "prosa"
+ },
+ {
+  "name": "Niklas Freerks",
   "alter": 20,
-  "rolle": "",
-  "text": "Sohn Niklas (20) macht eine Ausbildung zum Landwirt, Tochter Emilia (17) geht in Reetum zur Schule.",
+  "rolle": "Auszubildender zum Landwirt",
+  "text": "Sohn.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 16 · Wiesenkamp",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Westufer bei Langby",
+   "4 · Westufer bei Langby",
    "Hof 16 · Wiesenkamp"
   ],
-  "zeile": 309,
-  "art": "text"
+  "zeile": 481,
+  "art": "prosa"
  },
  {
-  "name": "Tochter Emilia",
+  "name": "Emilia Freerks",
   "alter": 17,
-  "rolle": "",
-  "text": "Sohn Niklas (20) macht eine Ausbildung zum Landwirt, Tochter Emilia (17) geht in Reetum zur Schule.",
+  "rolle": "Schülerin in Reetum",
+  "text": "Tochter.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 16 · Wiesenkamp",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Westufer bei Langby",
+   "4 · Westufer bei Langby",
    "Hof 16 · Wiesenkamp"
   ],
-  "zeile": 309,
-  "art": "text"
+  "zeile": 483,
+  "art": "prosa"
  },
  {
-  "name": "Leute. Hayo Habben",
+  "name": "Hayo Habben",
   "alter": 55,
-  "rolle": "",
-  "text": "Die Leute. Hayo Habben (55) hat 1998 umgestellt, nachdem der Hof als Ackerbaubetrieb nicht mehr trug.",
+  "rolle": "Baumbauer auf der Tannenkoppel",
+  "text": "hat 1998 umgestellt, als der Ackerbau nicht mehr trug. In den ersten zehn Jahren kam kein Geld herein, das wäre fast das Ende gewesen. Er nennt es Landwirtschaft in Zeitlupe: Man pflanzt für jemanden, der man in zehn Jahren ist.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 2 · Tannenkoppel",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Südwesten am Ufer",
+   "5 · Südwesten am Ufer",
    "Hof 2 · Tannenkoppel"
   ],
-  "zeile": 347,
-  "art": "text"
+  "zeile": 512,
+  "art": "prosa"
  },
  {
-  "name": "Sohn Emil",
+  "name": "Daniela Habben",
+  "alter": 52,
+  "rolle": "Buchhalterin in Reetum",
+  "text": "pendelt in die Stadt.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 2 · Tannenkoppel",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "5 · Südwesten am Ufer",
+   "Hof 2 · Tannenkoppel"
+  ],
+  "zeile": 514,
+  "art": "prosa"
+ },
+ {
+  "name": "Emil Habben",
   "alter": 24,
-  "rolle": "",
-  "text": "Sohn Emil (24) ist Forstwirt und im Betrieb.",
+  "rolle": "Forstwirt auf der Tannenkoppel",
+  "text": "Sohn, arbeitet im Betrieb.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 2 · Tannenkoppel",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Südwesten am Ufer",
+   "5 · Südwesten am Ufer",
    "Hof 2 · Tannenkoppel"
   ],
-  "zeile": 347,
-  "art": "text"
+  "zeile": 516,
+  "art": "prosa"
  },
  {
-  "name": "Leute. Reemt Onnen",
+  "name": "Reemt Onnen",
   "alter": 49,
-  "rolle": "",
-  "text": "Die Leute. Reemt Onnen (49) hat den Hof 2009 gekauft, als er zum Verkauf stand und niemand ihn wollte.",
+  "rolle": "Landschaftspfleger auf Heidhus",
+  "text": "kaufte den Hof 2009, als ihn niemand wollte. Er war vorher bei einer Naturschutzstiftung und weiß, wie Verträge und Fördermittel funktionieren. Deshalb trägt der Betrieb.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 10 · Heidhus",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Südwesten am Ufer",
+   "5 · Südwesten am Ufer",
    "Hof 10 · Heidhus"
   ],
-  "zeile": 368,
-  "art": "text"
+  "zeile": 541,
+  "art": "prosa"
  },
  {
-  "name": "Tochter Josefine",
+  "name": "Saskia Onnen",
+  "alter": 45,
+  "rolle": "Landschaftsplanerin",
+  "text": "arbeitet für Büros in Hamburg, überwiegend von zu Hause.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 10 · Heidhus",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "5 · Südwesten am Ufer",
+   "Hof 10 · Heidhus"
+  ],
+  "zeile": 543,
+  "art": "prosa"
+ },
+ {
+  "name": "Josefine Onnen",
   "alter": 14,
-  "rolle": "",
-  "text": "Tochter Josefine (14) fährt jeden Morgen vierzig Minuten mit dem Bus zur Schule.",
+  "rolle": "Schülerin",
+  "text": "Tochter, fährt jeden Morgen vierzig Minuten mit dem Bus zur Schule.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 10 · Heidhus",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Südwesten am Ufer",
+   "5 · Südwesten am Ufer",
    "Hof 10 · Heidhus"
   ],
-  "zeile": 368,
-  "art": "text"
+  "zeile": 545,
+  "art": "prosa"
  },
  {
-  "name": "Leute. Nico Uken",
+  "name": "Nico Uken",
   "alter": 44,
-  "rolle": "",
-  "text": "Die Leute. Nico Uken (44) hat 2013 mit zwölf Tieren angefangen, nachdem er sie auf einer Reise in Italien gesehen hatte — die ersten Jahre galt er als der Verrückte mit den Büffeln.",
+  "rolle": "Büffelbauer auf Nordauwisch",
+  "text": "sah die Tiere auf einer Reise in Italien und fing 2013 mit zwölf an. In den ersten Jahren galt er als der Verrückte mit den Büffeln.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 14 · Nordauwisch",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Nesborger Marsch",
+   "6 · Nesborger Marsch",
    "Hof 14 · Nordauwisch"
   ],
-  "zeile": 400,
-  "art": "text"
+  "zeile": 573,
+  "art": "prosa"
  },
  {
-  "name": "Kinder Julius",
-  "alter": 13,
-  "rolle": "",
-  "text": "Die Kinder Julius (13) und Kim (9).",
+  "name": "Carolin Uken",
+  "alter": 41,
+  "rolle": "Molkereifachfrau auf Nordauwisch",
+  "text": "macht die Käserei und steht in Nesborg auf dem Markt. Ohne sie gäbe es den Betrieb nicht.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 14 · Nordauwisch",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Nesborger Marsch",
+   "6 · Nesborger Marsch",
    "Hof 14 · Nordauwisch"
   ],
-  "zeile": 400,
-  "art": "text"
+  "zeile": 575,
+  "art": "prosa"
  },
  {
-  "name": "Leute. Mirko Bödeker",
+  "name": "Mirko Bödeker",
   "alter": 46,
-  "rolle": "",
-  "text": "Die Leute. Mirko Bödeker (46) ist gelernter Baumschulgärtner und hat den Hof 2011 übernommen, als er verwildert war.",
+  "rolle": "Baumschulgärtner auf dem Werderkamp",
+  "text": "hat den verwilderten Hof 2011 übernommen und steht in Nesborg auf dem Markt.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 8 · Werderkamp",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Bei Reetum",
+   "7 · Bei Reetum",
    "Hof 8 · Werderkamp"
   ],
-  "zeile": 424,
-  "art": "text"
+  "zeile": 607,
+  "art": "prosa"
  },
  {
-  "name": "Töchter Marla",
-  "alter": 16,
-  "rolle": "",
-  "text": "Die Töchter Marla (16) und Ela (12) helfen mit, wann immer sie keine Schule haben; Marla will den Hof übernehmen und sagt das seit Jahren.",
+  "name": "Christin Bödeker",
+  "alter": 44,
+  "rolle": "Archäobotanikerin an der Hochschule in Reetum",
+  "text": "hat die Sorten zusammengetragen, einige stammen aus Grabungsfunden im Kreis.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 8 · Werderkamp",
   "kopf": [
    "Höfebuch der Lundharde",
-   "Bei Reetum",
+   "7 · Bei Reetum",
    "Hof 8 · Werderkamp"
   ],
-  "zeile": 424,
-  "art": "text"
+  "zeile": 609,
+  "art": "prosa"
+ },
+ {
+  "name": "Marla Bödeker",
+  "alter": 16,
+  "rolle": "Schülerin",
+  "text": "Tochter, will den Hof übernehmen und sagt das seit Jahren.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 8 · Werderkamp",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "7 · Bei Reetum",
+   "Hof 8 · Werderkamp"
+  ],
+  "zeile": 611,
+  "art": "prosa"
+ },
+ {
+  "name": "Ela Bödeker",
+  "alter": 12,
+  "rolle": "Schülerin",
+  "text": "Tochter, hilft mit, wann immer sie keine Schule hat.",
+  "band": "Hoefebuch_der_Lundharde",
+  "abschnitt": "Hof 8 · Werderkamp",
+  "kopf": [
+   "Höfebuch der Lundharde",
+   "7 · Bei Reetum",
+   "Hof 8 · Werderkamp"
+  ],
+  "zeile": 613,
+  "art": "prosa"
  },
  {
   "name": "Gonne Lorentzen",

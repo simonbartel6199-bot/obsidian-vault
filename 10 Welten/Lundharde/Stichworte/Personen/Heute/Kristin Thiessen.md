@@ -7,10 +7,10 @@ aliases: ["LU-P-00216"]
 alter: 49
 viertel: ["[[Marktviertel (Reetum)]]"]
 organisation: []
-rolle: "Räucherfisch"
+rolle: "Leiterin der Räucherei auf dem Bekhof"
 ort: ["[[Marktviertel (Reetum)]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Hoefebuch_der_Lundharde", "Buch_der_Menschen_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Kristin Thiessen
@@ -18,13 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Räucherfisch · Marktviertel (Reetum)
+49 Jahre · Leiterin der Räucherei auf dem Bekhof · Marktviertel (Reetum)
 
 ## Stichworte
+- führt Räucherei und Verkauf und steht in Reetum auf dem Markt
 - Bekhof, an der Erlenbek
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Reetum]] · [[Bekhof]]
+- [[Marktviertel (Reetum)]] · [[Bekhof]] · [[Reetum]]
 
 ## Fundstellen
+- [[Hoefebuch_der_Lundharde#Hof 6 · Bekhof]]
 - [[Buch_der_Menschen_Reetum#Die Stände des Wochenmarkts]]

@@ -11,17 +11,18 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 2 · Im Südwesten am Kreisrand, dort wo die A 32 endet, 20 km bis Reetum, 30 bis Norderhavn
+Hof 2 · Weihnachtsbäume. Bis 1998 hieß der Hof Süderkoppel, danach hat ihn niemand mehr so genannt
 
 ## Stichworte
-- Der Hof: Schmales Wohnhaus von 1921, daneben eine Maschinenhalle und ein offener Schuppen mit der Netzmaschine und den Paletten
-- Der Betrieb: 32 Hektar Nordmanntanne, dazu vier Hektar Blaufichte und ein Versuchsstück Nobilis für Schnittgrün
-- Windpark Geestrücken: Der Hof ist Mitglied der Betreibergenossenschaft, ohne dass Räder auf eigenem Land stehen — ein Anteil, der jährlich ausschüttet
-- Die Leute: Hayo Habben (55) hat 1998 umgestellt, nachdem der Hof als Ackerbaubetrieb nicht mehr trug
-- Was den Hof ausmacht: Der Betrieb arbeitet elf Monate für sechs Wochen
+- Größe: 32 ha Nordmanntanne, 4 ha Blaufichte, ein Versuchsstück Nobilis für Schnittgrün
+- Verkauf: Händler in Hamburg, Bremen und dem Ruhrgebiet, ab Hof an den vier Adventswochenenden, eigene Stände in Reetum und Nesborg
+- Adresse: Tannenkoppel 1
+- Entfernung: 19,9 km nach Reetum
+- Nachbarhöfe: Heidhus 4,1 km, Heidkate 8,7 km
+- Windgenossenschaft: Genosse ohne Anlage
 
 ## Verbunden mit
-- [[Reetum]] · [[Nesborg]] · [[Norderhavn]]
+- [[Daniela Habben]] · [[Emil Habben]] · [[Hayo Habben]] · [[Reetum]] · [[Nesborg]] · [[Heidhus]] · [[Heidkate]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 2 · Tannenkoppel]]

@@ -11,17 +11,17 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 19 · Zwischen Marsch und Bergland, unmittelbar an der Kreisgrenze im Südosten — 24 km bis Osterlund, nach dem Grenzkamp (25 km bis Nesborg) der zweitabgelegenste Hof
+Hof 19 · Reetgewinnung. Der Rohrkamp liegt im Südosten nahe der Kreisgrenze, zwischen der Marsch der Osterau mit ihrem Röhricht im Norden und den Hügeln im Süden und Südwesten
 
 ## Stichworte
-- Der Hof: Ein reetgedecktes Wohnhaus von 1811 — Werbung in eigener Sache; das Dach wird alle fünfundzwanzig Jahre erneuert und dient als Musterstück
-- Der Betrieb: Reetgewinnung auf rund vierzig Hektar Röhricht entlang der Osterau, teils eigen, teils gepachtet
-- Die Leute: Frerk Wessels (57) in dritter Generation
-- Was den Hof ausmacht: Der Betrieb steht und fällt mit dem Frost
-- Nachbarschaft: Ricklefs auf der Aukoppel arbeitet von Mai bis Dezember, Wessels von Dezember bis März
+- Größe: rund 40 ha Röhricht an der Osterau, teils eigen, teils gepachtet, zwei Ackerschläge im Nebenerwerb
+- Verkauf: Dachdecker in ganz Norddeutschland, ein Teil nach Dänemark
+- Adresse: Rohrkamp 1
+- Entfernung: 23,9 km nach Osterlund, 32,9 km nach Nesborg
+- Nachbarhöfe: Aukoppel 3,7 km, Sünnenhang 6,1 km
 
 ## Verbunden mit
-- [[Nesborg]] · [[Osterlund]] · [[Marsch]] · [[Grenzkamp]] · [[Aukoppel]]
+- [[Frerk Wessels]] · [[Gesche Wessels]] · [[Okko Wessels]] · [[Nesborg]] · [[Osterlund]] · [[Marsch]] · [[Aukoppel]] · [[Sünnenhang]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 19 · Rohrkamp]]

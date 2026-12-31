@@ -874,6 +874,11 @@ def bauen(still=False):
         wer = p_id.get(p.get("name", "").lower())
         if not wer or wer in hat_w: continue
         t = (p.get("rolle", "") + " · " + p.get("text", ""))
+        # Höfebuch: Wer unter „### Hof N · Name“ steht, wohnt dort; erwachsene Kinder nur, wenn ihre Rolle den Hof nennt
+        hm = re.match(r"^Hof \d+ · (.+)$", p.get("abschnitt") or "")
+        if hm and (not re.match(r"(Tochter|Sohn)\b", p.get("text", "")) or hm[1] in p.get("rolle", "") or re.search(r"Schülerin|Auszubildend", p.get("rolle", ""))):
+            hz = next((i for i, (_, art, n, _) in dinge.items() if art == "hof" and n == hm[1]), None)
+            if hz: bez.append((wer, "wohnt_in", hz, p.get("band", ""))); hat_w.add(wer); continue
         w = re.search(r"\b(?:wohnt|lebt|wohnen|leben)\b([^.;·]{0,60})", t)
         if not w: continue
         kl = w[1].lower(); ziel = None
