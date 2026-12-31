@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**19 Entwürfe, 58 offene Punkte in 27 Dateien.**
+**19 Entwürfe, 57 offene Punkte in 27 Dateien.**
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Lundharde.md (11)
 
@@ -119,13 +119,6 @@ dokumentart: arbeit
 | Rahmenfestlegung Lundharde *(Entwurf)* | 5 | Entwurf | # Rahmenfestlegung Lundharde *(Entwurf)* |
 | Rahmenfestlegung Lundharde *(Entwurf)* | 14 | offen | / **Hauptfiguren** / *(offen)*; Entwürfe unter `Hauptfiguren/` / |
 
-## Erzählgrundlagen/Running_Gags_Lundharde.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Running Gags Lundharde *(Entwurf)* | 5 | Entwurf | # Running Gags Lundharde *(Entwurf)* |
-| 2 · Gags | 23 | offen | *(offen)* |
-
 ## Erzählgrundlagen/Tagesblatt_Lundharde.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -206,6 +199,12 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Nachrichtenprotokoll Lundharde *(Entwurf)* | 5 | Entwurf | # Nachrichtenprotokoll Lundharde *(Entwurf)* |
+
+## Erzählgrundlagen/Running_Gags_Lundharde.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Running Gags Lundharde *(Entwurf)* | 5 | Entwurf | # Running Gags Lundharde *(Entwurf)* |
 
 ## Erzählgrundlagen/Sportchronik_Lundharde.md (1)
 
