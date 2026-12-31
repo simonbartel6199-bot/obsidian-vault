@@ -7,10 +7,10 @@ aliases: ["LU-P-00781"]
 alter: 48
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Nesborg"
+rolle: "Nesborg — prüft jede Flasche zweimal"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Jörn Ubben
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-48 Jahre · Nesborg · THW-Kreisverband Lundharde
+48 Jahre · Nesborg — prüft jede Flasche zweimal · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Jörn Ubben (48), Nesborg, prüft jede Flasche zweimal
+- Jörn Ubben (48), Nesborg — prüft jede Flasche zweimal
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#FGr Bergungstaucher]]
+- [[Personenband_THW#Erweiterter Kern]]

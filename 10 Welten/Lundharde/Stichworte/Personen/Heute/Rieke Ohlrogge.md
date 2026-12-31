@@ -6,7 +6,7 @@ welt: "[[Lundharde]]"
 aliases: ["LU-P-00508"]
 alter: 37
 viertel: []
-organisation: ["[[Rettungswache Reetum]]", "[[Rettungswache Nesborg]]", "[[Feuerwehr Reetum]]"]
+organisation: ["[[Rettungswache Reetum]]", "[[Feuerwehr Reetum]]"]
 rolle: "Notfallsanitäterin; Gruppenführerin"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
@@ -18,16 +18,21 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-37 Jahre · Notfallsanitäterin · Gruppenführerin · Rettungswache Reetum · Rettungswache Nesborg · Feuerwehr Reetum
+37 Jahre · Notfallsanitäterin · Gruppenführerin · Rettungswache Reetum · Feuerwehr Reetum
 
 ## Stichworte
-- Führt zugleich als Gruppenführerin Zug 3 der Freiwilligen Feuerwehr; einer der wenigen Menschen in Reetum, die beide Seiten von innen kennen
-- aus Reetum fährt gelegentlich hierüber, wenn Personal fehlt; umgekehrt springt Nesborger Personal in Reetum ein
+- Mittelgroß, kastanienbraunes Haar, sehr ruhige Stimme
+- Ledig
+- Zugleich Gruppenführerin im Zug 3 der Freiwilligen Feuerwehr, einer der wenigen Menschen in Reetum, die beide Seiten von innen kennen
+- Fährt gelegentlich in Nesborg mit, wenn dort Personal fehlt
+- Rettungswache Reetum
+- Gruppenführerin der Freiwilligen Feuerwehr
 - Rieke Ohlrogge (37), Gruppenführerin
 
 ## Verbunden mit
-- [[Rettungswache Reetum]] · [[Rettungswache Nesborg]] · [[Feuerwehr Reetum]] · [[Reetum]]
+- [[Rettungswache Reetum]] · [[Feuerwehr Reetum]] · [[Reetum]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Rettungsdienst_der_Lundharde#Personal]]
+- [[Rettungsdienst_der_Lundharde#Rettungswache Reetum]]
+- [[Rettungsdienst_der_Lundharde#Aufstellung]]
 - [[Feuerwehrbuch_Reetum#Zug 3]]

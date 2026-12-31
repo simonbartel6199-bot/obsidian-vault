@@ -7,10 +7,10 @@ aliases: ["LU-P-00776"]
 alter: 32
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Frederikskoog"
+rolle: "Frederikskoog — packt den Bootsanhänger schneller als jeder andere"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ilka Hamkens
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-32 Jahre · Frederikskoog · THW-Kreisverband Lundharde
+32 Jahre · Frederikskoog — packt den Bootsanhänger schneller als jeder andere · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Ilka Hamkens (32), Frederikskoog, packt den Bootsanhänger schneller als jeder andere
+- Ilka Hamkens (32), Frederikskoog — packt den Bootsanhänger schneller als jeder andere
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Frederikskoog]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#FGr Wassergefahren]]
+- [[Personenband_THW#Erweiterter Kern]]

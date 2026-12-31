@@ -20,7 +20,6 @@ Einwohner: 2.500 mit Wohnsitz auf dem Gelände · Median rund 34 Jahre
 - Gliederung: Hafen innerhalb des Tors, Gewerbegebiet und Versorgungsanlagen davor
 - Anbindung: B 1 aus Reetum bis zum Fähranleger · RE 1 · Regiobusse aus Reetum und Nesborg, je stündlich · Fähren nach Skandinavien, Bakendorp und Sandhörn
 - Zuständigkeiten: keine Gemeinde, Betrieb durch die Hafengesellschaft · Feuerwehr und Rettungsdienst aus Reetum · Hauptdienststelle der Bundespolizei
-- # Hafenbuch Norderhavn
 - Überblick: Ein Hafen, auf dessen Betriebsgelände 2.500 Menschen wohnen und keiner eine Gemeinde hat
 - Der Vorhafen: Reetum ist die alte Hafenstadt, aber der Westersund ist für große Schiffe zu flach
 - Bahn und Ausbau: Im späten 19. Jahrhundert kam die Bahn mit der Sundbrücke, und der Hafen wurde ausgebaut
@@ -42,9 +41,10 @@ Einwohner: 2.500 mit Wohnsitz auf dem Gelände · Median rund 34 Jahre
 - Das Löschboot: Die Hafengesellschaft stellt das Boot über eine Tochtergesellschaft
 - Bundespolizei und Zoll: Die Hauptdienststelle der Bundespolizei steht an der Containerstraße 2 und hat rund 60 Beschäftigte
 - Hafen und Fähren: Hafengesellschaft Norderhavn — rund 750 Beschäftigte, Fährstraße 1
+- Werft: Rund 650 Beschäftigte
 
 ## Verbunden mit
-- [[Reetum]] · [[Nesborg]] · [[Bakendorp]] · [[Sandhörn]] · [[Reetumer Straße]] · [[Zollstraße]] · [[Containerstraße]] · [[Fährstraße]] · [[Busdepot Reetum-Norderhavn]] · [[Kreuzfahrtkai (Norderhavn)]] · [[Norderhavn (K-41)]] · [[Silos und Schüttgutliegeplatz (Norderhavn)]] · [[Sundbrücke (Norderhavn)]] · [[Wasser-, Klär- und Umspannwerk (Reetum)]] · [[Werft Norderhavn]] · [[Tannenkoppel]] · [[Ana Petrov]] · [[Christina Toft]] · [[Kathleen Schult]] · [[Marek Lewandowski]] · [[Neele Jepsen]] · [[Das Sturmlicht]] · [[Heimstraße]]
+- [[Reetum]] · [[Nesborg]] · [[Bakendorp]] · [[Sandhörn]] · [[Reetumer Straße]] · [[Zollstraße]] · [[Containerstraße]] · [[Fährstraße]] · [[Busdepot Reetum-Norderhavn]] · [[Kreuzfahrtkai (Norderhavn)]] · [[Norderhavn (K-41)]] · [[Silos und Schüttgutliegeplatz (Norderhavn)]] · [[Sundbrücke (Norderhavn)]] · [[Wasser-, Klär- und Umspannwerk (Reetum)]] · [[Werft Norderhavn]] · [[Tannenkoppel]] · [[Ana Petrov]] · [[Christina Toft]] · [[Kathleen Schult]] · [[Marek Lewandowski]] · [[Neele Jepsen]] · [[Volkmar Küper]] · [[Das Sturmlicht]] · [[Heimstraße]]
 
 ## Fundstellen
 - [[Hafenbuch_Norderhavn]]

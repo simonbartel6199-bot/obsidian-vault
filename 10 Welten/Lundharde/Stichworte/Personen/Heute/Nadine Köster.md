@@ -24,14 +24,16 @@ tags: [lundharde, stichwort, person, entwurf]
 - Drahtig, sehnig, läuft Marathon und redet nicht darüber
 - Lebt mit ihrer Frau und deren Sohn im Sülzviertel
 - Warm im Umgang, misstrauisch gegenüber allem, was von oben kommt
-- Hat vor sechs Jahren durchgesetzt, dass die Wache im Feuerwehrhaus bleibt statt an den Stadtrand zu ziehen — offiziell wegen der Fahrzeit über die Herrenbrücke, tatsächlich, weil sie ihre Leute nicht von der Wehr trennen wollte
+- Hat durchgesetzt, dass die Wache im Feuerwehrhaus bleibt
 - hat durchgesetzt, dass die Wache im Feuerwehrhaus bleibt, statt an den Stadtrand zu ziehen
+- Rettungswache Nesborg
 
 ## Verbunden mit
 - [[Nesborg]] · [[Rettungswache Nesborg]] · [[Sülzviertel]]
 
 ## Fundstellen
-- [[Rettungsdienst_der_Lundharde#Personal]]
+- [[Rettungsdienst_der_Lundharde#Rettungswache Nesborg]]
 - [[Stadtbuch_Nesborg#Rettungsdienst]]
 - [[Buch_der_Menschen_Nesborg#Ortsweit]]
+- [[Rettungsdienst_der_Lundharde#Aufstellung]]
 - [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]

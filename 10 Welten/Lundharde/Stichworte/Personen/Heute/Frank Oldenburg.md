@@ -10,7 +10,7 @@ organisation: ["[[THW-Kreisverband Lundharde]]"]
 rolle: "Ortsbeauftragter; Elektromeister — führt den THW-Kreisverband und moderiert dort jede Ve"
 ort: ["[[Langby]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde", "Dorfbuch_Langby"]
+quelle: ["Katastrophenschutzbuch_der_Lundharde", "Personenband_THW", "Dorfbuch_Langby"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Frank Oldenburg
@@ -21,6 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 54 Jahre · Ortsbeauftragter · Elektromeister — führt den THW-Kreisverband und moderiert dort jede Ve · THW-Kreisverband Lundharde
 
 ## Stichworte
+- Elektromeister in Langby, führt den Kreisverband seit neun Jahren
 - Elektromeister in Langby, eigener Betrieb seit 1998
 - Breite Schultern, kurzes graumeliertes Haar, ruhiges Gesicht
 - Führt den Kreisverband seit neun Jahren und moderiert jede Versammlung selbst, auch die unbequemen
@@ -30,5 +31,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[THW-Kreisverband Lundharde]] · [[Langby]]
 
 ## Fundstellen
+- [[Katastrophenschutzbuch_der_Lundharde#1 · Überblick, Träger und Finanzierung]]
+- [[Personenband_THW#Harter Kern]]
 - [[Katastrophenschutzbuch_der_Lundharde#OV-Stab]]
 - [[Dorfbuch_Langby#Handwerk]]

@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-# Feuerwehrbuch Reetum
+Ergänzungsband zum Stadtbuch Reetum
 
 ## Stichworte
 - Der Standort: Die Feuerwache im ehemaligen Zeughaus am Wall, Mühlenviertel

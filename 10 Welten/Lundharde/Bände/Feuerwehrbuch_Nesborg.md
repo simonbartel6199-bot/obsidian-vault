@@ -552,7 +552,7 @@ Reetum setzt auf **Sichtbarkeit**, Nesborg auf **Wiedererkennung**. Die Stadtfar
 
 ## 08 · Die Rettungswache
 
-*Ausführlich im* [[Rettungsdienst_der_Lundharde|Rettungsdienst]], *Kapitel 03* — Träger, Standort, Disposition, Fuhrpark und Personal.
+*Ausführlich im* [[Rettungsdienst_der_Lundharde|Rettungsdienst]] — Träger, Standort, Disposition, Fuhrpark und Personal.
 
 **Kurz:** Der **DRK-Kreisverband Lundharde** betreibt die Rettungswache im selben Haus wie die Feuerwehr, linker Flügel neben dem GW-L. Dreizehn Fahrzeuge unter dem Rufnamen **Rotkreuz**, Kennung **2**, darunter der einzige **GW San** und der einzige **4-Tragen-KTW** des Kreises. Rund 60 Beschäftigte im Schichtbetrieb.
 

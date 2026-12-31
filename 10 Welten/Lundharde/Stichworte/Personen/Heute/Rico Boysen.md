@@ -7,10 +7,10 @@ aliases: ["LU-P-00761"]
 alter: 46
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Osterlund"
+rolle: "Osterlund — redet wenig"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Rico Boysen
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-46 Jahre · Osterlund · THW-Kreisverband Lundharde
+46 Jahre · Osterlund — redet wenig · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Rico Boysen (46), Osterlund, redet wenig, packt viel
+- Rico Boysen (46), Osterlund — redet wenig, packt viel
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Osterlund]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#Bergungsgruppe]]
+- [[Personenband_THW#Erweiterter Kern]]

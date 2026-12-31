@@ -7,10 +7,10 @@ aliases: ["LU-P-00788"]
 alter: 28
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Holtum"
+rolle: "Holtum — ist als Letzter startklar"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Jörgen Tychsen
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · Holtum · THW-Kreisverband Lundharde
+28 Jahre · Holtum — ist als Letzter startklar · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Jörgen Tychsen (28), Holtum, ist als Letzter startklar, aber nie zu spät
+- Jörgen Tychsen (28), Holtum — ist als Letzter startklar, aber nie zu spät
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Holtum]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#Örtliche Gefahrenabwehr]]
+- [[Personenband_THW#Erweiterter Kern]]

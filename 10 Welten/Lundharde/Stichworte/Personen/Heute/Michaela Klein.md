@@ -25,10 +25,12 @@ tags: [lundharde, stichwort, person, entwurf]
 - Die beiden haben nie gleichzeitig Dienst
 - Groß, sehnig, wettergegerbtes Gesicht
 - Verheiratet mit einem der Seenotretter — die beiden sehen sich trotzdem selten, weil sie nie gleichzeitig Dienst haben
+- Wasserrettung Bakendorp
 
 ## Verbunden mit
 - [[DRK-Wasserrettung Lundharde]] · [[Bakendorp]]
 
 ## Fundstellen
 - [[Inselbuch_Bakenoog#Rettungsdienst]]
-- [[Rettungsdienst_der_Lundharde#Personal]]
+- [[Rettungsdienst_der_Lundharde#DRK-Wasserrettung]]
+- [[Rettungsdienst_der_Lundharde#Aufstellung]]

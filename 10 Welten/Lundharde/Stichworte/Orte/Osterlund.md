@@ -20,7 +20,6 @@ Einwohner: 180, rund dreizehn je Haus
 - Gliederung: ein Rundling ohne Ortsteile, alle vierzehn Häuser am Dorfplatz
 - Anbindung: Regiobusse nach Reetum und Nesborg, je stündlich · Landstraße L 12
 - Zuständigkeiten: eigene Gemeinde, Verwaltung gemeinsam mit Holtum · eigene Freiwillige Feuerwehr · kein Rettungsdienst am Ort · Polizeistreife eher aus Frederikskoog
-- # Dorfbuch Osterlund
 - Überblick: Vierzehn Hallenhäuser im Kreis um eine Linde, und Schule, Apotheke und Kirche für die Geest südlich der Osterau
 - Der Ring: Osterlund wurde als Rundling angelegt
 - Vom Bauerndorf zum Zentralort: 1937 wurde Osterlund eine eigenständige Gemeinde, im selben Jahr wie Holtum
@@ -42,9 +41,10 @@ Einwohner: 180, rund dreizehn je Haus
 - Landwirtschaft: Der Ort lebt von dem Land, das keilförmig hinter den Häusern liegt
 - Handwerk und Verarbeitung: Schmiede Meins — Dorfplatz 3. Volker Meins (55), Schmied — beschlägt Pferde und repariert Landmaschinen, zusammen mit seinem Bruder
 - Die Einrichtungen: Schule, Apotheke und Kirche sind das zweite Standbein
+- Menschen: Grietje Vollertsen (79), Älteste des Orts — wohnt Dorfplatz 14 und führt den Kirchenvorstand für Osterlund und Holtum
 
 ## Verbunden mit
-- [[Feuerwehr Osterlund]] · [[Dorfplatz]] · [[Reetum]] · [[Nesborg]] · [[Holtum]] · [[Frederikskoog]] · [[Geest]] · [[Andreas Timmen]] · [[Volker Meins]] · [[Dorflinde Osterlund]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Fackelwanderung durchs Bergland (Osterlund)]] · [[Rohrkamp]] · [[Sünnenhang]] · [[Bente Zeller]] · [[Broder Freerks]] · [[Egon Freerks]] · [[Frida Lindqvist]] · [[Grietje Vollertsen]]
+- [[Feuerwehr Osterlund]] · [[Dorfplatz]] · [[Reetum]] · [[Nesborg]] · [[Holtum]] · [[Frederikskoog]] · [[Geest]] · [[Andreas Timmen]] · [[Volker Meins]] · [[Grietje Vollertsen]] · [[Dorflinde Osterlund]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Fackelwanderung durchs Bergland (Osterlund)]] · [[Rohrkamp]] · [[Sünnenhang]] · [[Bente Zeller]] · [[Broder Freerks]] · [[Egon Freerks]] · [[Frida Lindqvist]]
 
 ## Fundstellen
 - [[Dorfbuch_Osterlund]]

@@ -20,7 +20,6 @@ Einwohner: 1.800 · Durchschnittsalter 47 Jahre
 - Gliederung: Hafenviertel am Wasser, Dorfteil auf der Höhe
 - Anbindung: Autofähre nach Norderhavn, nach der Tide · RE 1 · Regiobusse nach Reetum und Nesborg, je stündlich · Landstraße L 10 nach Osten
 - Zuständigkeiten: eigene Gemeinde mit Ortsrat · eigene Freiwillige Feuerwehr · RTW am Ort, besetzt aus Nesborg · Polizeistreife aus Nesborg
-- # Dorfbuch Sandhörn
 - Überblick: Ein Fischerdorf auf einer Halbinsel am Sund, unten dicht und grün bewachsen, oben offen und voller Gärten
 - Fischersiedlung seit 1421: 1421 wird Sandhörn zum ersten Mal erwähnt, als kleine Fischersiedlung
 - Schule, Bahn und Leuchtturm: Im 19. Jahrhundert entstand die Sundschule
@@ -42,9 +41,10 @@ Einwohner: 1.800 · Durchschnittsalter 47 Jahre
 - Die Wehr: Freiwillige Feuerwehr mit 29 Aktiven, ohne Züge, dazu eine Jugendfeuerwehr mit 11 Kindern
 - Gerätehaus: Dorfstraße 2, am nördlichen Ende beim Bahnhof (K-24)
 - Fahrzeuge: Warum genau diese Ausstattung
+- Rettungsdienst und Wasserrettung: Am Ort steht ein RTW, den die Wache Nesborg besetzt
 
 ## Verbunden mit
-- [[Feuerwehr Sandhörn]] · [[Norderhavn]] · [[Reetum]] · [[Nesborg]] · [[Dorfstraße]] · [[Dr. Leetje Wittbek]] · [[Marie-Sophie Hinrichsen]] · [[Elodie Thoms]] · [[Campingplatz an der Küste (Lundharde)]] · [[Metje Frahm]] · [[Langby]] · [[Bahnhof Sandhörn]] · [[Feuerwache Sandhörn]] · [[Grüne Fassaden des Hafenviertels (Sandhörn)]] · [[Haus Seifert-Thoms (Sandhörn)]] · [[Kirche Sandhörn]] · [[Leuchtturm Sandhörn]] · [[Sundbrücke (Norderhavn)]] · [[Sundschule Sandhörn]] · [[Yachthafen Sandhörn]] · [[Erste Erwähnung Sandhörns (1421)]] · [[Beleuchtete Häuser im Dorfteil]] · [[Dorffest (Sandhörn)]] · [[Fischerskat]] · [[Probe des Shantychors]] · [[Christel Willms]] · [[Marten Kruse]] · [[Traute Loose]] · [[Wibke Ricklefs]] · [[Bohlengasse]] · [[Bootsgasse]] · [[Buchenweg]] · [[Erlenweg]] · [[Eschenweg]] · [[Espenweg]] · [[Feldsteingasse]] · [[Fichtenweg]] · [[Hangweg]] · [[Kastanienweg]] · [[Kiefernweg]] · [[Moosgasse]] · [[Netzgasse (Lundharde)]] · [[Pappelweg]] · [[Räuchergasse]] · [[Schiefergasse]] · [[Segelgasse]] · [[Taugasse]] · [[Ulmenweg]] · [[Weidenweg]] · [[Windengasse]] · [[Feuerwehrverein Sandhörn]] · [[Leuchtturmverein Sandhörn]] · [[Ortsverein Sandhörn]] · [[Shantychor Sandhörn]]
+- [[Feuerwehr Sandhörn]] · [[Norderhavn]] · [[Reetum]] · [[Nesborg]] · [[Dorfstraße]] · [[Dr. Leetje Wittbek]] · [[Marie-Sophie Hinrichsen]] · [[Elodie Thoms]] · [[Campingplatz an der Küste (Lundharde)]] · [[Metje Frahm]] · [[Langby]] · [[Bahnhof Sandhörn]] · [[Feuerwache Sandhörn]] · [[Grüne Fassaden des Hafenviertels (Sandhörn)]] · [[Haus Seifert-Thoms (Sandhörn)]] · [[Kirche Sandhörn]] · [[Leuchtturm Sandhörn]] · [[Sundbrücke (Norderhavn)]] · [[Sundschule Sandhörn]] · [[Yachthafen Sandhörn]] · [[Erste Erwähnung Sandhörns (1421)]] · [[Beleuchtete Häuser im Dorfteil]] · [[Dorffest (Sandhörn)]] · [[Fischerskat]] · [[Probe des Shantychors]] · [[Christel Willms]] · [[Pay Krögel]] · [[Traute Loose]] · [[Bohlengasse]] · [[Bootsgasse]] · [[Buchenweg]] · [[Erlenweg]] · [[Eschenweg]] · [[Espenweg]] · [[Feldsteingasse]] · [[Fichtenweg]] · [[Hangweg]] · [[Kastanienweg]] · [[Kiefernweg]] · [[Moosgasse]] · [[Netzgasse (Lundharde)]] · [[Pappelweg]] · [[Räuchergasse]] · [[Schiefergasse]] · [[Segelgasse]] · [[Taugasse]] · [[Ulmenweg]] · [[Weidenweg]] · [[Windengasse]] · [[Feuerwehrverein Sandhörn]] · [[Leuchtturmverein Sandhörn]] · [[Ortsverein Sandhörn]] · [[Shantychor Sandhörn]]
 
 ## Fundstellen
 - [[Dorfbuch_Sandhoern]]

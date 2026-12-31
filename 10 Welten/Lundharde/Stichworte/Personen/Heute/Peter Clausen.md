@@ -10,7 +10,7 @@ organisation: ["[[THW-Kreisverband Lundharde]]"]
 rolle: "Gonne Nissen (52); Helfer"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
-quelle: ["Inselbuch_Bakenoog", "Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Inselbuch_Bakenoog", "Personenband_THW", "Katastrophenschutzbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Peter Clausen
@@ -31,4 +31,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Inselbuch_Bakenoog#Fischerei]]
+- [[Personenband_THW#Harter Kern]]
 - [[Katastrophenschutzbuch_der_Lundharde#FGr Wassergefahren]]

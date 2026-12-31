@@ -25,9 +25,11 @@ tags: [lundharde, stichwort, person, entwurf]
 - Groß, schmal, sehr ruhige Stimme
 - Ledig, wohnt im Kaiviertel
 - Fährt am liebsten Nachtschicht und kennt jede Hausnummer im Speicherviertel, weil dort nachts am meisten passiert
+- Rettungswache Reetum
 
 ## Verbunden mit
 - [[Rettungswache Reetum]] · [[Kaiviertel]] · [[Speicherviertel]]
 
 ## Fundstellen
-- [[Rettungsdienst_der_Lundharde#Personal]]
+- [[Rettungsdienst_der_Lundharde#Rettungswache Reetum]]
+- [[Rettungsdienst_der_Lundharde#Aufstellung]]

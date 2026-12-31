@@ -10,7 +10,7 @@ organisation: ["[[THW-Kreisverband Lundharde]]"]
 rolle: "Landmaschinenmechaniker; Maschinist"
 ort: ["[[Holtum]]"]
 ort_art: "Organisation"
-quelle: ["Dorfbuch_Holtum", "Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Dorfbuch_Holtum", "Personenband_THW", "Katastrophenschutzbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ede Hufschmidt
@@ -31,4 +31,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Dorfbuch_Holtum#Werkstatt am Haus]]
+- [[Personenband_THW#Harter Kern]]
 - [[Katastrophenschutzbuch_der_Lundharde#Örtliche Gefahrenabwehr]]

@@ -7,7 +7,7 @@ aliases: ["LU-P-00050"]
 alter: 32
 viertel: []
 organisation: ["[[Feuerwehr Sandhörn]]"]
-rolle: "Räucherei; Räucherei — riecht immer ein wenig nach Buchenrauch"
+rolle: "Räucherei in Sandhörn; Räucherei; Räucherei — riecht immer ein wenig nach Buchenrauch"
 ort: ["[[Sandhörn]]"]
 ort_art: "Organisation"
 quelle: ["Katastrophenschutzbuch_der_Lundharde", "Buch_der_Kreiswehren", "Dorfbuch_Sandhoern"]
@@ -18,10 +18,10 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-32 Jahre · Räucherei · Räucherei — riecht immer ein wenig nach Buchenrauch · Feuerwehr Sandhörn
+32 Jahre · Räucherei in Sandhörn · Räucherei · Räucherei — riecht immer ein wenig nach Buchenrauch · Feuerwehr Sandhörn
 
 ## Stichworte
-- Sandhörn, Räucherei — übernimmt Fahrten und Wartung mit
+- übernimmt Fahrten und Wartung des KTW
 - Nina Prahl (32), Räucherei
 - Nina Prahl (32), Räucherei — riecht immer ein wenig nach Buchenrauch
 
@@ -29,7 +29,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Sandhörn]] · [[Sandhörn]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#Die Betreuung]]
+- [[Katastrophenschutzbuch_der_Lundharde#5a · Zivilschutz]]
 - [[Buch_der_Kreiswehren#Harter Kern]]
 - [[Dorfbuch_Sandhoern#Werkstätten im Erdgeschoss]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

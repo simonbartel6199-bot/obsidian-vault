@@ -1901,7 +1901,7 @@ def praxen_verknuepfen(dinge, bez):
 # ‚außerhalb des Tals‘.“ → Beziehung verortet_bei (Person → Bauwerk, Adresse, Viertel oder Dorf der Organisation), kein Wohnort.
 TAL_ORTE = ("lundharde", "reetum", "nesborg", "frederikskoog", "langby", "sandhörn", "holtum", "osterlund", "bakendorp", "norderhavn")
 VERORT_KOPF = [   # (Band oder None, Muster in den Überschriften des Eintrags, Name des Orts) – Werkzeugdaten nach den Bänden
-    ("Feuerwehrbuch_Reetum", r"", "Reetum"), ("Feuerwehrbuch_Nesborg", r"", "Nesborg"), ("Katastrophenschutzbuch_der_Lundharde", r"", "Reetum"),
+    ("Feuerwehrbuch_Reetum", r"", "Reetum"), ("Feuerwehrbuch_Nesborg", r"", "Nesborg"), ("Katastrophenschutzbuch_der_Lundharde", r"", "Reetum"), ("Personenband_THW", r"", "Reetum"),
     ("Dorfbuch_Frederikskoog", r"", "Frederikskoog"), ("Dorfbuch_Langby", r"", "Langby"), ("Dorfbuch_Sandhoern", r"", "Sandhörn"),
     ("Dorfbuch_Holtum", r"", "Holtum"), ("Dorfbuch_Osterlund", r"", "Osterlund"), ("Inselbuch_Bakenoog", r"", "Bakendorp"),
     ("Hafenbuch_Norderhavn", r"", "Norderhavn"), ("Hafenbuch_Kleiner_Hafen", r"", "Frederikskoog"), ("Stadtbuch_Reetum", r"", "Reetum"), ("Stadtbuch_Nesborg", r"", "Nesborg"),

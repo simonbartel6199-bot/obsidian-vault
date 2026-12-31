@@ -7,10 +7,10 @@ aliases: ["LU-P-00769"]
 alter: 34
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Bakendorp"
+rolle: "Bakendorp — packt am schnellsten von allen die Schläuche"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Jytte Grothmann
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Bakendorp · THW-Kreisverband Lundharde
+34 Jahre · Bakendorp — packt am schnellsten von allen die Schläuche · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Jytte Grothmann (34), Bakendorp, packt am schnellsten von allen die Schläuche
+- Jytte Grothmann (34), Bakendorp — packt am schnellsten von allen die Schläuche
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Bakendorp]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#FGr Wasserschaden/Pumpen]]
+- [[Personenband_THW#Erweiterter Kern]]

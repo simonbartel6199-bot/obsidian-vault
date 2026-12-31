@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-# Walls of Seven
+Roher Old-School-Deathcore aus der Lundharde
 
 ## Stichworte
 - Überblick: Besetzung:

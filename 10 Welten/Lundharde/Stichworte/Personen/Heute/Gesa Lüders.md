@@ -7,10 +7,10 @@ aliases: ["LU-P-00780"]
 alter: 35
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Bakendorp"
+rolle: "Bakendorp — packt die Ausrüstung so"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Gesa Lüders
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Bakendorp · THW-Kreisverband Lundharde
+35 Jahre · Bakendorp — packt die Ausrüstung so · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Gesa Lüders (35), Bakendorp, packt die Ausrüstung so, dass nichts klappert
+- Gesa Lüders (35), Bakendorp — packt die Ausrüstung so, dass nichts klappert
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Bakendorp]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#FGr Bergungstaucher]]
+- [[Personenband_THW#Erweiterter Kern]]

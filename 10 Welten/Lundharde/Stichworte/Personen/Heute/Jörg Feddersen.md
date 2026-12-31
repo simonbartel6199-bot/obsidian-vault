@@ -7,10 +7,10 @@ aliases: ["LU-P-00759"]
 alter: 39
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Langby"
+rolle: "Langby — hebt lieber selbst mit an"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Jörg Feddersen
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-39 Jahre · Langby · THW-Kreisverband Lundharde
+39 Jahre · Langby — hebt lieber selbst mit an · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Jörg Feddersen (39), Langby, hebt lieber selbst mit an, statt zuzuschauen
+- Jörg Feddersen (39), Langby — hebt lieber selbst mit an, statt zuzuschauen
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Langby]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#Bergungsgruppe]]
+- [[Personenband_THW#Erweiterter Kern]]

@@ -20,7 +20,6 @@ Einwohner: 700, alle in Bakendorp · Durchschnittsalter 45 Jahre
 - Gliederung: im Westen Dünen und Salzwiesen ohne Bebauung, im Osten Bakendorp hinter dem Deich, davor die Bakenplate
 - Anbindung: allein die Personenfähre nach Norderhavn, dreimal am Tag nach der Tide
 - Zuständigkeiten: eigene Gemeinde mit Inselverwaltung · eigene Freiwillige Feuerwehr · KTW und NEF am Ort · Station der Seenotretter · Fußstreife der Polizei aus Nesborg an festen Tagen
-- # Inselbuch Bakenoog
 - Überblick: Eine autofreie Insel am Übergang vom Lundsee zur offenen See, mit siebenhundert Menschen in einem einzigen Dorf
 - Bake und Oog: Der Name ist ostfriesisch
 - Fischer und Schiffer: Der Fisch von Bakenoog ging früher nach Reetum
@@ -42,9 +41,10 @@ Einwohner: 700, alle in Bakendorp · Durchschnittsalter 45 Jahre
 - Fahrzeuge: Warum genau diese Ausstattung
 - Rettungsdienst: KTW und NEF stehen in der Kirchgasse 28, einen RTW und ein Krankenhaus gibt es nicht
 - Die Seenotretter: Die Station der Deutschen Gesellschaft zur Rettung Schiffbrüchiger (K-26) ist hauptamtlich besetzt
+- Hilfe von außen: Die Feuerwehr kommt aus Reetum und muss über Norderhavn und das Wasser
 
 ## Verbunden mit
-- [[Feuerwehr Bakendorp]] · [[Norderhavn]] · [[Lundsee]] · [[Nesborg]] · [[Bakenoog]] · [[Reetum]] · [[Hafengasse]] · [[Kirchgasse]] · [[Deichweg]] · [[Muschelweg]] · [[Strandweg]] · [[Dr. Christiane Momsen]] · [[Frauke Ohlsen]] · [[Talke Junge]] · [[Feuerwehrhaus Bakendorp]] · [[Grundschule Bakendorp]] · [[Hummerbuden Bakendorp]] · [[Inselhafen Bakendorp]] · [[Kirche Bakendorp]] · [[Sundbrücke (Norderhavn)]] · [[Sturmflut (1962)]] · [[Dorffest (Bakendorp)]] · [[Tag der Seenotretter]] · [[Weihnachtsmarkt am Hafen]] · [[Gesa Lüders]] · [[Jes Uken]] · [[Bernsteinweg]] · [[Krabbenweg]] · [[Möwenweg]] · [[Salzwiesenweg]] · [[Wattweg]] · [[Feuerwehrverein Bakendorp]] · [[Förderverein der Seenotretter Bakendorp]]
+- [[Feuerwehr Bakendorp]] · [[Norderhavn]] · [[Lundsee]] · [[Nesborg]] · [[Bakenoog]] · [[Reetum]] · [[Hafengasse]] · [[Kirchgasse]] · [[Deichweg]] · [[Muschelweg]] · [[Strandweg]] · [[Dr. Christiane Momsen]] · [[Frauke Ohlsen]] · [[Talke Junge]] · [[Feuerwehrhaus Bakendorp]] · [[Grundschule Bakendorp]] · [[Hummerbuden Bakendorp]] · [[Inselhafen Bakendorp]] · [[Kirche Bakendorp]] · [[Sundbrücke (Norderhavn)]] · [[Sturmflut (1962)]] · [[Dorffest (Bakendorp)]] · [[Tag der Seenotretter]] · [[Weihnachtsmarkt am Hafen]] · [[Jes Uken]] · [[Bernsteinweg]] · [[Krabbenweg]] · [[Möwenweg]] · [[Salzwiesenweg]] · [[Wattweg]] · [[Feuerwehrverein Bakendorp]] · [[Förderverein der Seenotretter Bakendorp]]
 
 ## Fundstellen
 - [[Inselbuch_Bakenoog]]

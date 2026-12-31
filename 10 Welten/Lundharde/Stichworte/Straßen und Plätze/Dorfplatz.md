@@ -17,7 +17,7 @@ Dorfplatz — der Ring, einzige Adresse im Ort
 ## Stichworte
 
 ## Verbunden mit
-- [[Osterlund]] · [[Die vierzehn Hallenhäuser (Lundharde)]] · [[Grietje Vollertsen]] · [[Ulfert Grotkopp]]
+- [[Osterlund]] · [[Die vierzehn Hallenhäuser (Lundharde)]] · [[Ulfert Grotkopp]]
 
 ## Fundstellen
 - [[Dorfbuch_Osterlund#Die Straßen]]

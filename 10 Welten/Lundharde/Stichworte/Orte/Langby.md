@@ -20,7 +20,6 @@ Einwohner: 2.200
 - Erste Erwähnung: 1322, als Kapellensiedlung mit Fährverbindung nach Reetum
 - Gliederung: Innendorf an der Langen Straße, ringsum das Außendorf mit 18 Gassen
 - Anbindung: Bahn RB 1 stündlich von 5:30 bis 22:30 Uhr nach Reetum und Frederikskoog · Regiobusse nach Reetum und Nesborg, je stündlich · Landstraße L 4
-- # Dorfbuch Langby
 - Überblick: Das Dorf vor den Toren Reetums, das abends wieder voll ist
 - Der Fluss als Weg: Langby lebte von der Flussschifffahrt, als die Bardau noch der Weg ins Hinterland war
 - Das Außendorf: Als der Ort größer wurde, wuchsen um das alte Innendorf die Gassen mit Backsteinhäusern in Gärten
@@ -42,9 +41,10 @@ Einwohner: 2.200
 - Läden an der Langen Straße: Laden Matzen — Nr. 15, gegenüber der Kirche
 - Landwirtschaft: Die Flächen ringsum werden bewirtschaftet
 - Ortsweit: Barbara Hollmann (52), Vorsitzende des Dorfvereins — mit 310 Mitgliedern trägt ihr Verein Kirchweih, Erntefest, Sommerfest und Adventsmarkt, dazu Kopflinden und Klönbänke
+- Im Innendorf: Ulfert Gosch (71), Anwohner der Langen Straße 5 — sein Haus ist seit fünf Generationen in der Familie; er sitzt auf der Klönbank davor, wenn das Wetter es zulässt
 
 ## Verbunden mit
-- [[Feuerwehr Langby]] · [[Reetum]] · [[Frederikskoog]] · [[Nesborg]] · [[Lange Straße]] · [[Rainer Voigt]] · [[Barbara Hollmann]] · [[Erntefest]] · [[Adventsmarkt]] · [[Bardautor (Reetum)]] · [[Gerätehaus Langby]] · [[Haus Rickmers (Langby)]] · [[Häuser der Langen Straße (Langby)]] · [[Lokschuppen (Reetum)]] · [[Schifferkirche Langby]] · [[Schifferschule Langby]] · [[Erste Erwähnung Langbys (1322)]] · [[Kinderfasching]] · [[Kirchweih (Langby)]] · [[Kranz an der Schifferkirche]] · [[Sommerfest auf der Langen Straße]] · [[Heidkate]] · [[Westerfeld]] · [[Britta Callsen]] · [[Felicitas Thoms]] · [[Gisa Peters]] · [[Karl-Erik Habben]] · [[Onno Clausen]] · [[Sandra Delfs]] · [[Ulfert Gosch]] · [[Bahnhofsgasse (Langby)]] · [[Dorfverein Langby]] · [[Feuerwehrverein Langby]]
+- [[Feuerwehr Langby]] · [[Reetum]] · [[Frederikskoog]] · [[Nesborg]] · [[Lange Straße]] · [[Rainer Voigt]] · [[Barbara Hollmann]] · [[Erntefest]] · [[Adventsmarkt]] · [[Ulfert Gosch]] · [[Bardautor (Reetum)]] · [[Gerätehaus Langby]] · [[Haus Rickmers (Langby)]] · [[Häuser der Langen Straße (Langby)]] · [[Lokschuppen (Reetum)]] · [[Schifferkirche Langby]] · [[Schifferschule Langby]] · [[Erste Erwähnung Langbys (1322)]] · [[Kinderfasching]] · [[Kirchweih (Langby)]] · [[Kranz an der Schifferkirche]] · [[Sommerfest auf der Langen Straße]] · [[Heidkate]] · [[Westerfeld]] · [[Britta Callsen]] · [[Felicitas Thoms]] · [[Ferdi Volquardsen]] · [[Gisa Peters]] · [[Onno Clausen]] · [[Sandra Delfs]] · [[Bahnhofsgasse (Langby)]] · [[Dorfverein Langby]] · [[Feuerwehrverein Langby]]
 
 ## Fundstellen
 - [[Dorfbuch_Langby]]

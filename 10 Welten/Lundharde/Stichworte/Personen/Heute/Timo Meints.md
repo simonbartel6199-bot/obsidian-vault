@@ -7,10 +7,10 @@ aliases: ["LU-P-00775"]
 alter: 37
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Nesborg"
+rolle: "Nesborg — fährt den Kran auch bei Wellengang ruhig"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Timo Meints
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-37 Jahre · Nesborg · THW-Kreisverband Lundharde
+37 Jahre · Nesborg — fährt den Kran auch bei Wellengang ruhig · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Timo Meints (37), Nesborg, fährt den Kran auch bei Wellengang ruhig
+- Timo Meints (37), Nesborg — fährt den Kran auch bei Wellengang ruhig
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#FGr Wassergefahren]]
+- [[Personenband_THW#Erweiterter Kern]]

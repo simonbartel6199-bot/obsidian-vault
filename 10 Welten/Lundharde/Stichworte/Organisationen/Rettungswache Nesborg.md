@@ -12,16 +12,15 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Träger und Standort: Wie in Reetum: Der Kreis trägt Bedarfsplanung und Kosten, das DRK stellt Personal und Fahrzeuge
+Die Wache liegt im linken Flügel der Feuerwache, Herrenstraße 2
 
 ## Stichworte
-- Disposition: Notfälle über die Integrierte Leitstelle in Reetum
-- Wege zum Krankenhaus: Nesborg hat keines — das einzige des Kreises steht in Reetum
-- Fuhrpark: Kennungen unter dem Rufnamen Rotkreuz, Nesborg trägt wie bei der Feuerwehr die 2
-- Personal: Rund 60 Beschäftigte im Schichtbetrieb: Notfallsanitäterinnen und Notfallsanitäter, Rettungssanitäter, Rettungshelfer im Krankentransport, dazu Wachleitung und Transportzentrale
+- Sie hat ein eigenes Tor, getrennt vom Block der Feuerwehr
+- Die Fahrzeuge stehen in sieben Spuren mit höchstens zwei Fahrzeugen hintereinander, so blockieren Feuerwehr und Rettungsdienst einander nie
+- Schlafräume, Aufenthalt und Umkleide liegen im selben Flügel und sind von der Wehr getrennt
 
 ## Verbunden mit
-- [[Nesborg]] · [[Nadine Köster]] · [[Rieke Ohlrogge]] · [[Reetum]]
+- [[Nesborg]] · [[Nadine Köster]] · [[Ralf Tietjen]] · [[Herrenstraße]]
 
 ## Fundstellen
-- [[Rettungsdienst_der_Lundharde#03 · Die Rettungswache Nesborg]]
+- [[Rettungsdienst_der_Lundharde#Rettungswache Nesborg]]

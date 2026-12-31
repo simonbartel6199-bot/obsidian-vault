@@ -3,28 +3,32 @@ typ: person
 dokumentart: abgeleitet
 id: LU-P-00128
 welt: "[[Lundharde]]"
-aliases: ["LU-P-00128"]
+aliases: ["Bernhard Oltmann", "LU-P-00128"]
 alter: 47
 viertel: []
 organisation: []
-rolle: "Innere Medizin"
-quelle: ["Buch_der_Kreiswehren", "Rettungsdienst_der_Lundharde"]
+rolle: "Leitender Notarzt"
+quelle: ["Rettungsdienst_der_Lundharde", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
-# Bernhard Oltmann
+# Dr. Bernhard Oltmann
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Innere Medizin
+47 Jahre · Leitender Notarzt
 
 ## Stichworte
+- Facharzt für Innere Medizin, ebenfalls am Klinikum, fährt das NEF im Wechsel
+- Klinikum Reetum
+- Innere Medizin, Notfallmedizin
 - Bernhard Oltmann (47). Facharzt für Innere Medizin mit Zusatzbezeichnung Notfallmedizin, ebenfalls am Klinikum, fährt das NEF im Wechsel
-- Bernhard Oltmann (47), Innere Medizin
+- Bernhard Oltmann (47), Leitender Notarzt
 
 ## Verbunden mit
-- 
+- [[Klinikum Reetum]]
 
 ## Fundstellen
+- [[Rettungsdienst_der_Lundharde#Leitende Notärzte]]
+- [[Rettungsdienst_der_Lundharde#Aufstellung]]
 - [[Buch_der_Kreiswehren#Leitende Notärzte]]
-- [[Rettungsdienst_der_Lundharde#05 · Führung]]
