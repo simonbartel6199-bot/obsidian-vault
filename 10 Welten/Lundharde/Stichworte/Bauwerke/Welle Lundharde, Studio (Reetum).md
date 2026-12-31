@@ -27,5 +27,3 @@ Baujahr: 16. Jahrhundert als Kaufmannshaus · Stil: lübisch-wismarische Backste
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-53 · Welle Lundharde, Studio · B]]
-- [[Lokalmedien_der_Lundharde#1 · Überblick]]
-- [[Lokalmedien_der_Lundharde#3 · Welle Lundharde]]

@@ -7,7 +7,9 @@ aliases: ["Arne Mehlhorn", "LU-P-00805"]
 alter: 54
 viertel: []
 organisation: []
-rolle: "Redakteur des Hafenmagazins; Redakteur des Hafenmagazins — ist Wissenschaftsjournalist beim Boten u"
+rolle: "Wissenschaftsjournalist, kommt eigentlich vom Boten, macht das Heft als Nebenprojekt"
+ort: ["[[Reetum]]"]
+ort_art: "Organisation"
 quelle: ["Lokalmedien_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -16,14 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Redakteur des Hafenmagazins · Redakteur des Hafenmagazins — ist Wissenschaftsjournalist beim Boten u
+54 Jahre · Wissenschaftsjournalist, kommt eigentlich vom Boten, macht das Heft als Nebenprojekt
 
 ## Stichworte
-- ist Wissenschaftsjournalist beim Boten und macht das Heft als Nebenprojekt
-- Arne Mehlhorn (54), Redakteur des Hafenmagazins — ist Wissenschaftsjournalist beim Boten und macht das Heft als Nebenprojekt
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Lokalmedien_der_Lundharde#„Am Kai“]]
+- [[Lokalmedien_der_Lundharde#Hafenmagazin Reetum]]
