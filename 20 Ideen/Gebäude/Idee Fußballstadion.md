@@ -18,6 +18,10 @@ tags: [idee]
 
 „Die Tribüne soll in den Häusern an der Straße integriert sein, die Häuserfassade der Zugang zum Stadion sein“ (Simon, 31.12.2026)
 
+„Die Tribüne am Wasser bekommt einen Zwischenrang mit VIP-Logen, die Türme sollen an den Seiten mit der Tribüne verbunden sein. Wir fügen auf der Seite der Straße die Pressetribüne ein und auf der Osttribüne kommt ein Block als stehbereich für Gäste und obendrüber der Block als Sitzblock für die Gästefans. Ans Feld kommen schon die Ersatzbänke und der Spielertunnel an die Straßenseite“ (Simon, 31.12.2026)
+
+„Die Türme sollen harmonisch in die Glasfront am Wasser übergehen.“ Dazu: „Die Glasfront soll nicht höher sein, sondern an ihrem Ende harmonisch in die Türme übergehen. An den Seiten“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Alles andere stammt von Claude und trägt *(Entwurf)*. Dach und Flutlicht fehlen noch, die Lücken zur Straße bleiben vorerst offen.
 
@@ -30,31 +34,37 @@ Fest ist, was oben in Simons Worten steht. Alles andere stammt von Claude und tr
 ![[Fussballstadion Grundriss.svg]]
 
 ## Plätze *(Entwurf)*
-Rund 26.000 Plätzen hat Simon zugestimmt. Durch die längeren Tribünen und die Stehkurve sind es jetzt mehr.
+Rund 26.000 Plätzen hat Simon zugestimmt. Durch die längeren Tribünen und die Stehplätze sind es jetzt mehr.
 
-| Tribüne | Unterrang | Oberrang | Rollstuhlplätze |
+| Tribüne | Unterrang | Oberrang | Dazu |
 |---|---|---|---|
-| Straße | 3.572 Sitze | 3.655 Sitze | 98 |
-| Wasser | 4.256 Sitze | 4.320 Sitze | 112 |
-| Ost | 2.546 Sitze | 2.605 Sitze | 70 |
+| Straße | 3.272 Sitze | 3.115 Sitze | 98 Rollstuhlplätze |
+| Wasser | 4.256 Sitze | 3.872 Sitze | 264 Logenplätze, 112 Rollstuhlplätze |
+| Ost, Heimfans | 1.520 Sitze | 1.550 Sitze | 42 Rollstuhlplätze |
+| Ost, Gäste | 1.862 Stehplätze | 1.030 Sitze | 25 Rollstuhlplätze |
 | Westkurve | 8.040 Stehplätze in einem Rang | | |
-| **Zusammen** | | | **29.274 Plätze** |
+| **Zusammen** | | | **29.058 Plätze** |
 
-Die Rollstuhlplätze liegen in der obersten Reihe der Unterränge, ohne Stufen vom Umlauf aus.
+Die 210 Presseplätze sind nicht mitgezählt. Die Rollstuhlplätze liegen in der obersten Reihe der Unterränge, ohne Stufen vom Umlauf aus.
 
 ## Tribünen *(Entwurf)*
 | Tribüne | Länge | Neigung | Sichtlinie (C-Wert) |
 |---|---|---|---|
 | Straße | 105 m | unten bis 27°, oben 35,5° | 64 bis 108 mm |
-| Wasser | 122 m | unten bis 27°, oben 35,5° | 64 bis 108 mm |
+| Wasser | 122 m | unten bis 27°, oben 35,5° | 61 bis 95 mm, Logenbalkon 72 mm |
 | Ost | 75,5 m | unten bis 27°, oben 35,5° | 78 bis 128 mm |
+| Ost, Gäste stehend | 30 m | bis 27° | 36 bis 45 mm, stehend |
 | Westkurve | 75,5 m | 36° | 41 bis 163 mm, stehend |
 
 Der C-Wert sagt, wie weit man über den Kopf des Vordermanns hinwegsieht. Bei Sitzen gelten 60 mm als Minimum und 90 mm als gut.
 
 **Westkurve.** Ein einziger Rang mit 72 Stehstufen, so steil, wie es die Treppen erlauben. Sechs Treppen von 2,40 m Breite teilen sie, dazu kommen zwölf Zugänge auf zwei Höhen. Wellenbrecher stehen nach je vier Stufen.
 
-**Am Wasser.** Wassertribüne, Osttribüne und Westkurve reichen jetzt bis an die Türme. Zur Straße hin bleiben die Lücken mit den Höfen.
+**Zwischenrang am Wasser.** 22 VIP-Logen, je rund 5,5 × 5,5 m, liegen zwischen Unter- und Oberrang. Vor jeder ist ein eigener Balkon mit zwölf Sesseln. Dahinter liegt ein Foyer mit drei Bars, auf einer Ebene mit der Terrasse und dem zweiten Turmgeschoss. Der Oberrang ist dafür 5,5 m höher gerückt und hat 18 statt 20 Reihen.
+
+**Gästeblock.** Er liegt im Osten an der Ecke zur Straße, unten Stehplätze, direkt darüber Sitze. Glaswände trennen ihn auf beiden Rängen und auf den Umläufen ab. Er hat zwei eigene Treppenanlagen. Mit 2.917 Plätzen erfüllt er die 10 %, die Gastvereinen in der Bundesliga zustehen.
+
+**Am Wasser.** Wassertribüne, Osttribüne und Westkurve reichen bis an die Türme. Zur Straße hin bleiben die Lücken mit den Höfen.
 
 ## Straßenseite *(Entwurf)*
 Straßentribüne und Häuser sind ein Gebäude. Die Tribüne steckt in den sechs mittleren Häusern, ihre obersten Reihen liegen unter dem Hausdach.
@@ -62,9 +72,12 @@ Straßentribüne und Häuser sind ein Gebäude. Die Tribüne steckt in den sechs
 - **Zugang:** 24 Rundbögen in der Fassade sind die Eingänge.
 - **Eingangshalle:** 6,5 m tief und bis unter das Dach offen, mit Drehkreuzen und Treppen. Die beiden Umläufe schauen als Galerien hinein, die Fenster der Fassade geben ihr Licht.
 - **Fassade:** Beaux-Arts wie die Nachbarn, mit gleicher Höhe, gleichen Gesimsen und Fenstern. Daneben stehen je zwei Häuser mit einem Tor zum Hof.
+- **Pressetribüne:** in der Mitte des Oberrangs, zehn Reihen hoch und schon unter dem Hausdach. 210 Arbeitsplätze mit Pult, dahinter drei Kameras. Die Bundesliga verlangt 125 feste und bis zu 58 zusätzliche.
+- **Spielertunnel:** genau auf der Mittellinie, 5,2 m breit, mit einer Rampe von 8 % vom Rasen auf Straßenhöhe und einem Glasdach davor.
+- **Ersatzbänke:** links und rechts vom Tunnel, je 18 Plätze und fünf Zusatzplätze. Sie rücken in die ersten drei Reihen ein, damit die Zuschauer dahinter fast das ganze Feld sehen. Verdeckt sind für die vorderste Reihe nur rund 3 m neben dem Spielfeld.
 
 ## Wasserseite *(Entwurf)*
-Die Glasfront ist rund 182 m lang und läuft auch vor den Türmen durch. Sie liegt vor der Einlasskontrolle und ist deshalb auch ohne Spiel und ohne Karte offen.
+Die Glasfront ist von Turm zu Turm überall gleich hoch, zwei Geschosse mit Terrasse. An beiden Enden schwingt sie im Bogen ein und wird zur Stirnseite des Turms. Decken, Glasteilung und LED-Leisten laufen ohne Absatz durch. Sie liegt vor der Einlasskontrolle und ist deshalb auch ohne Spiel und ohne Karte offen.
 
 | Ebene | Inhalt |
 |---|---|
@@ -76,22 +89,27 @@ Die Glasfront ist rund 182 m lang und läuft auch vor den Türmen durch. Sie lie
 Darüber ist auch die Rückseite der Wassertribüne verglast. LED-Leisten laufen an allen Kanten und wechseln langsam die Farbe. Alle Namen sind Platzhalter.
 
 ## Türme *(Entwurf)*
-Zwei schlanke Glastürme mit gerundeten Ecken, je 16 × 24 m, rund 36 bis 39,5 m über der Straße. Vorher waren sie rund 36 × 45 m groß. An jeder Geschossdecke läuft eine LED-Leiste.
+Zwei schlanke Glastürme mit gerundeten Ecken, je 16 × 24 m, rund 36 bis 39,5 m über der Straße, jetzt mit sechs Obergeschossen. Vorher waren sie rund 36 × 45 m groß. An jeder Geschossdecke läuft eine LED-Leiste.
 
-**Videowand.** Je Turm eine, 14,5 × 8,1 m, auf halber Höhe in der Seite zum Spielfeld. Aus den fünf Geschossen darunter und darüber sieht man das ganze Spielfeld (nachgerechnet an drei Standorten je Geschoss). Die zwei Geschosse dahinter sehen nur zum Wasser.
+**Verbindung.** Verglaste Zwischenbauten schließen jeden Turm auf beiden Seiten an die Tribünen an. Ihre Böden liegen auf Höhe der Umläufe, an der Westkurve mit einer kleinen Rampe von 21 cm. Zur Wassertribüne sind es drei Ebenen, zur Ost- und Westtribüne zwei.
+
+**Videowand.** Je Turm eine, 14,5 × 8,1 m, auf halber Höhe in der Seite zum Spielfeld. Aus den vier Geschossen darunter und darüber sieht man das ganze Spielfeld (nachgerechnet an drei Standorten je Geschoss). Die zwei Geschosse dahinter sehen nur zum Wasser.
 
 ## Wege *(Entwurf)*
 - **Sitzreihen:** höchstens 28 Sitze zwischen zwei Treppen und 14 in einer Sackgasse. Erlaubt sind im Freien 40 und 20.
-- **Ausgänge:** nötig sind rund 59 m Breite. Vorhanden sind 63 m in den Portalen, 16 m in den Toren daneben und 32 m am Ufer.
+- **Ausgänge:** nötig sind rund 58 m Breite. Vorhanden sind 63 m in den Portalen, 16 m in den Toren daneben und 32 m am Ufer.
 
 ## Grenzen
 - **Wasser:** Der Rasen liegt nur 1 m über dem Wasserspiegel. Hochwasser und Grundwasser müsste ein Fachplaner prüfen.
-- **Westkurve:** Stehblöcke dürfen höchstens 2.500 Personen fassen. Die Zäune zwischen den Blöcken und ein Gästeblock fehlen noch. Rollstuhlplätze gibt es in der Kurve nicht.
+- **Westkurve:** Stehblöcke dürfen höchstens 2.500 Personen fassen. Die Zäune zwischen den Blöcken fehlen noch. Rollstuhlplätze gibt es in der Kurve nicht.
+- **Gäste:** Ein Sicherheitskonzept müsste klären, ob zwischen Heim- und Gästefans ein leerer Streifen nötig ist. Im Modell trennt sie nur die Glaswand. Der Weg der Gäste führt über den Eckhof, ein eigener Einlass dort fehlt noch.
+- **VIP-Foyer:** Die Treppen vom Oberrang laufen hindurch. Dort bräuchte es eine Abtrennung.
+- **Presse:** Ein eigener Zugang, der Raum für Pressekonferenzen und die Zonen für Interviews fehlen noch.
 - **Glasfront bei Spielen:** Die Treppen der Wassertribüne enden zwischen den Buden. Diese Durchgänge müssen dann frei bleiben.
 - **Eingangshalle:** Sie ist über alle Geschosse offen. Rauchabzug und Brandschutz müsste ein Fachplaner lösen, ebenso die Statik.
 - **Nachbarn:** Lärm, Licht und LED-Leisten treffen direkt auf Wohnhäuser. Das begrenzt Spiele am späten Abend.
 - **Zaun zum Feld:** Vorgesehen sind 2,20 m hohe Abschrankungen. Im Modell stehen nur niedrige Banden, das ginge nur mit einem eigenen Sicherheitskonzept.
-- **Umkleiden und Räume unter den Tribünen** fehlen noch.
+- **Umkleiden und Räume unter den Tribünen** fehlen noch. Der Spielertunnel endet vorerst an einer Tür.
 
 ## Reale Vorbilder
 Kein Kanon, nur zur Orientierung.
@@ -105,6 +123,9 @@ Kein Kanon, nur zur Orientierung.
 | Fassade | Merkmale des Beaux-Arts-Stils | [History Colorado](https://historycolorado.org/node/3616) |
 | Spielfeld | 105 × 68 m mit Rasen und Umlauf dahinter | [FIFA](https://publications.fifa.com/de/football-stadiums-guidelines/technical-guideline/stadium-guidelines/pitch-dimensions-and-surrounding-areas) |
 | Reihen, Treppen, Stehplätze | §§ 1, 7, 10, 27 und 28 VStättV Bayern | [Gesetzestext](https://www.gesetze-bayern.de/Content/Document/BayVStaettV/true?view=Print) |
+| Gästeblock | mindestens 10 % der Plätze für den Gastverein | [Spielordnung der DFL](https://media.dfl.de/sites/2/2026/03/Spielordnung-SpOL-2026-03-06-Stand.pdf) |
+| Ersatzbänke | mindestens 12 m auseinander, Technische Zone 1 m seitlich und bis 1,5 m an die Seitenlinie | [Spielordnung der DFL](https://media.dfl.de/sites/2/2026/03/Spielordnung-SpOL-2026-03-06-Stand.pdf) |
+| Pressetribüne | Zahl der Plätze, Lage auf der Seite der Mannschaften und unter Dach, Pulte 60 × 60 cm | [Medienrichtlinien der DFL](https://media.dfl.de/sites/2/2024/12/Anhang-XI-zur-LO-Medienrichtlinien-2024-12-06-Stand.pdf) |
 
 ## Modell und Skript
 Alles liegt im Ordner `Fußballstadion Modell` neben dieser Notiz.
