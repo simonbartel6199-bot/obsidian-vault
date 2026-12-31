@@ -23,7 +23,7 @@ Ganzjährig, ohne Datum.
 | **Mahltage der Jürgensmühle** | **freitags und samstags** | Mühlenviertel; Hilke Domeyer mahlt, Besucher dürfen zusehen |
 | **Flohmarkt** | **1. Samstag im Monat**, März bis Oktober | Markt und Bahnhofsvorplatz; privat, keine Händler |
 | **Museumsfahrten des Eisenbahnvereins** | sonntags von Ostern bis Ende Oktober | Bahnhof nach Langby und zurück, drei Fahrten am Tag |
-| **Buchclub** | **jeden zweiten Donnerstag** | wechselnde Wohnzimmer; ohne Rechtsform |
+| **Buchclub** | **jeden zweiten Donnerstag** | Lesesaal der Stadtbibliothek; ohne Rechtsform |
 | **Ratssitzung** | **letzter Dienstag im Monat**, außer Juli und August | Rathaus, Ratssaal; öffentlich |
 | **Bürgersprechstunde des Bürgermeisters** | **erster Donnerstag im Monat**, 16 bis 18 Uhr | Rathaus; Moritz Bernstein, ohne Anmeldung |
 | **Übungsdienste der vier Löschzüge** | **jeder Zug wöchentlich** | Feuerwache; Zug 1 montags, Zug 2 dienstags, Zug 3 mittwochs, Zug 4 donnerstags |
