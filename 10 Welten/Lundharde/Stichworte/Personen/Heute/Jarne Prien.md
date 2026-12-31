@@ -7,10 +7,10 @@ aliases: ["LU-P-00773"]
 alter: 29
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Bakendorp"
+rolle: "Bakendorp — springt als Erster ins kalte Wasser"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Jarne Prien
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · Bakendorp · THW-Kreisverband Lundharde
+29 Jahre · Bakendorp — springt als Erster ins kalte Wasser · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Jarne Prien (29), Bakendorp, springt als Erster ins kalte Wasser
+- Jarne Prien (29), Bakendorp — springt als Erster ins kalte Wasser
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Bakendorp]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#FGr Wassergefahren]]
+- [[Personenband_THW#Erweiterter Kern]]

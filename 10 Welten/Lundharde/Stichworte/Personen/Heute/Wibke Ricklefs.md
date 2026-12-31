@@ -7,10 +7,10 @@ aliases: ["LU-P-00774"]
 alter: 45
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Sandhörn"
+rolle: "Sandhörn — kennt jede Boje im Westersund"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Wibke Ricklefs
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · Sandhörn · THW-Kreisverband Lundharde
+45 Jahre · Sandhörn — kennt jede Boje im Westersund · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Wibke Ricklefs (45), Sandhörn, kennt jede Boje im Westersund
+- Wibke Ricklefs (45), Sandhörn — kennt jede Boje im Westersund
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Sandhörn]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#FGr Wassergefahren]]
+- [[Personenband_THW#Erweiterter Kern]]

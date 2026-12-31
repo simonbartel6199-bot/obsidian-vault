@@ -10,7 +10,7 @@ organisation: ["[[THW-Kreisverband Lundharde]]"]
 rolle: "Gruppenführer; Bootsbauer — führt beim THW eine Gruppe und kennt jede Untiefe im West"
 ort: ["[[Sandhörn]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde", "Dorfbuch_Sandhoern"]
+quelle: ["Personenband_THW", "Katastrophenschutzbuch_der_Lundharde", "Dorfbuch_Sandhoern"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Dietmar Freytag
@@ -30,5 +30,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[THW-Kreisverband Lundharde]] · [[Sandhörn]]
 
 ## Fundstellen
+- [[Personenband_THW#Harter Kern]]
 - [[Katastrophenschutzbuch_der_Lundharde#FGr Wassergefahren]]
 - [[Dorfbuch_Sandhoern#Werkstätten im Erdgeschoss]]

@@ -10,7 +10,7 @@ organisation: ["[[THW-Kreisverband Lundharde]]"]
 rolle: "Helferin; Bauunternehmerin — fährt beim THW lieber den kleinen Radlader als den"
 ort: ["[[Holtum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde", "Dorfbuch_Holtum"]
+quelle: ["Personenband_THW", "Katastrophenschutzbuch_der_Lundharde", "Dorfbuch_Holtum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Gudrun Wiechmann
@@ -30,5 +30,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[THW-Kreisverband Lundharde]] · [[Holtum]]
 
 ## Fundstellen
+- [[Personenband_THW#Harter Kern]]
 - [[Katastrophenschutzbuch_der_Lundharde#FGr Räumen]]
 - [[Dorfbuch_Holtum#Werkstatt am Haus]]

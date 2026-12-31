@@ -7,10 +7,10 @@ aliases: ["LU-P-00782"]
 alter: 52
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Osterlund"
+rolle: "Osterlund — schätzt jedes Gewicht auf Anhieb richtig"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Broder Freerks
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Osterlund · THW-Kreisverband Lundharde
+52 Jahre · Osterlund — schätzt jedes Gewicht auf Anhieb richtig · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Broder Freerks (52), Osterlund, schätzt jedes Gewicht auf Anhieb richtig
+- Broder Freerks (52), Osterlund — schätzt jedes Gewicht auf Anhieb richtig
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Osterlund]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#FGr Räumen]]
+- [[Personenband_THW#Erweiterter Kern]]

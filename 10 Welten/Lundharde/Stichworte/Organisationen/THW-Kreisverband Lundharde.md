@@ -12,25 +12,25 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Der Name: THW Kreisverband Lundharde — er trägt den Namen des Kreises, nicht einer Stadt
+Überblick, Träger und Finanzierung: Frank Oldenburg (54), Ortsbeauftragter — Elektromeister in Langby, führt den Kreisverband seit neun Jahren
 
 ## Stichworte
-- Die Trägerschaft: Das THW ist Bundesanstalt
-- Die Zusammenarbeit: Der Kreisverband arbeitet eng mit den Wehren des Kreises zusammen — abgestimmt über die Integrierte Leitstelle und den Kreisbrandmeister
-- Warum ein Kreisverband dieser Breite: See, Meer, Wald und Bergland auf engem Raum — das begründet die volle Fachgruppenbreite von sieben Gruppen, die ein Ortsverband dieser Größe sonst selten alle vorhält
-- Der OV-Stab: Führt den Kreisverband — Ortsbeauftragter, Stellvertreter, Verwaltung, Ausbildung, Öffentlichkeitsarbeit
-- Wie sich die Helfer verteilen: Sie kommen aus dem ganzen Kreis, nicht nur aus Reetum — die Wohnortnähe ist keine Voraussetzung
-- Die Größe: Bei sieben Fachgruppen und den üblichen Gruppenstärken: überschlägig 90 bis 110 Helferinnen und Helfer insgesamt
-- Der Übungsrhythmus: Mittwochs, alle zwei Wochen — der reguläre Dienstabend, fachgruppenweise oder gemischt, je nach Ausbildungsstand
-- Der Standort: Südlich von Reetum, an der Straße zum Bergland, auf einer der letzten Erhebungen vor der Ebene — Geestrücken, kein Marschboden
-- Warum genau dort: Der einzige Punkt unter allen Kreiseinrichtungen, der bewusst nicht am Wasser liegt — Feuerwache, Landratsamt und Klinikum sitzen alle stadtnah und wassernah, das THW wählt den einzigen trockenen, erhöhten Punkt in Reichweite
-- Die Lage im Straßennetz: Kurze Wege in beide Richtungen — zur Küste über die B 1, ins Bergland über die Landstraße, die dem Flusslauf der Lehne folgt
-- Der Bau: Zweckbau mit großer Fahrzeughalle für die zwanzig Fahrzeuge und Anhänger, Werkstatt, Lager für die Fachgruppenausstattung, Schulungsräume, Stabsraum
-- Das Gelände: Genug Platz für Übungsflächen — Trümmerfeld, Wasserbecken zum Üben mit dem MzAB, eine kleine Rampe
-- Der Fuhrpark: 20 Fahrzeuge, alle Baujahre 2011–2026
+- Geschichte: Die Fachgruppen sind nicht alle gleich alt
+- Gliederung: Der OV-Stab führt den Kreisverband
+- Dienstform: Alle tun ihren Dienst im Ehrenamt
+- Führungsdienste: Christiane Redlich vertritt Frank Oldenburg
+- Woraus sich die Stärke ergibt: Sieben Fachgruppen in üblicher Gruppenstärke und der OV-Stab ergeben überschlägig 90 bis 110 Helferinnen und Helfer. 42 gehören zum harten Kern, 36 zum erweiterten, der Rest zum losen
+- Unterkunft südlich von Reetum: Lage
+- Ausstattung: Alle 20 Fahrzeuge, Boote und Anhänger stehen an der Unterkunft
+- Zivilschutz: Zwei Fahrzeuge des Zivilschutzes stehen bei der Feuerwache Reetum, wo ohnehin die zentrale Infrastruktur des Kreises sitzt
+- Personal: 78 Helferinnen und Helfer sind mit Namen bekannt, 42 im harten und 36 im erweiterten Kern
+- OV-Stab: Erweiterter Kern: Holger Ockens, Reetum · Kirstin Momsen, Frederikskoog · Detlef Volkertsen, Nesborg
+- Bergungsgruppe: Erweiterter Kern: Jörg Feddersen, Langby · Sina Ahrens, Sandhörn · Rico Boysen, Osterlund · Marlies Detlefsen, Holtum · Kai Everts, Bakendorp
+- FGr Notversorgung/Notinstandsetzung: Erweiterter Kern: Bendix Onnen, Sandhörn · Insa Krause, Reetum · Torge Behrens, Langby · Marlene Focken, Osterlund
+- FGr Wasserschaden/Pumpen: Erweiterter Kern: Hinnerk Sanders, Holtum · Jytte Grothmann, Bakendorp · Claas Wille, Frederikskoog · Anke Riedel, Nesborg · Ove Schult, Sandhörn
 
 ## Verbunden mit
-- [[Lundharde]] · [[Frank Oldenburg]] · [[Christiane Redlich]] · [[Bodo Junker]] · [[Antje Claussen]] · [[Matthias Hagemann]] · [[Petra Ihnen]] · [[Enno Michelsen]] · [[Grit Voigt]] · [[Torben Wichmann]] · [[Gerold Bergemann]] · [[Franka Dunkel]] · [[Klaus-Peter Ehmke]] · [[Vera Karstens]] · [[Reiner Harders]] · [[Manfred Piepgras]] · [[Corinna Sönksen]] · [[Udo Quandt]] · [[Heidrun Tadsen]] · [[Viktor Berndsen]] · [[Dietmar Freytag]] · [[Corinna Gronwald]] · [[Guido Krohn]] · [[Edda Neumann]] · [[Peter Clausen]] · [[Ursula Dircks]] · [[Karl-Heinz Jessen]] · [[Britt-Marie Ockens]] · [[Volkmar Wilkens]] · [[Franka Reimers-Ohlsen]] · [[Gonne Nissen]] · [[Siegfried Böttger]] · [[Marion Steenbock]] · [[Wendelin Schierhorn]] · [[Gudrun Wiechmann]] · [[Ferdi Volquardsen]] · [[Pay Krögel]] · [[Gönke Speckmann]] · [[Sievert Zöllner]] · [[Ede Hufschmidt]] · [[Marga Kalkmann]] · [[Wendelin Schotte]] · [[Volkmar Küper]] · [[Holger Ockens]] · [[Kirstin Momsen]] · [[Detlef Volkertsen]] · [[Jörg Feddersen]] · [[Sina Ahrens]] · [[Rico Boysen]] · [[Marlies Detlefsen]] · [[Kai Everts]] · [[Bendix Onnen]] · [[Insa Krause]] · [[Torge Behrens]] · [[Marlene Focken]] · [[Hinnerk Sanders]] · [[Jytte Grothmann]] · [[Claas Wille]] · [[Anke Riedel]] · [[Ove Schult]] · [[Jarne Prien]] · [[Reetum]] · [[Lehne]] · [[Broder Freerks]] · [[Bärbel Wessels]] · [[Christel Willms]] · [[Egon Freerks]] · [[Gesa Lüders]] · [[Gisa Peters]] · [[Hanne Thies]] · [[Ilka Hamkens]] · [[Jes Uken]] · [[Jörgen Tychsen]] · [[Jörn Ubben]] · [[Karl-Erik Habben]] · [[Marten Kruse]] · [[Nis Onnen]] · [[Rieke Eilts]] · [[Timo Meints]] · [[Traute Loose]] · [[Wibke Ricklefs]]
+- [[Lundharde]] · [[Frank Oldenburg]] · [[Christiane Redlich]] · [[Bodo Junker]] · [[Antje Claussen]] · [[Holger Ockens]] · [[Kirstin Momsen]] · [[Detlef Volkertsen]] · [[Matthias Hagemann]] · [[Petra Ihnen]] · [[Enno Michelsen]] · [[Grit Voigt]] · [[Torben Wichmann]] · [[Jörg Feddersen]] · [[Sina Ahrens]] · [[Rico Boysen]] · [[Marlies Detlefsen]] · [[Kai Everts]] · [[Gerold Bergemann]] · [[Franka Dunkel]] · [[Klaus-Peter Ehmke]] · [[Vera Karstens]] · [[Reiner Harders]] · [[Bendix Onnen]] · [[Insa Krause]] · [[Torge Behrens]] · [[Marlene Focken]] · [[Manfred Piepgras]] · [[Corinna Sönksen]] · [[Udo Quandt]] · [[Heidrun Tadsen]] · [[Viktor Berndsen]] · [[Hinnerk Sanders]] · [[Jytte Grothmann]] · [[Claas Wille]] · [[Anke Riedel]] · [[Ove Schult]] · [[Dietmar Freytag]] · [[Corinna Gronwald]] · [[Guido Krohn]] · [[Edda Neumann]] · [[Peter Clausen]] · [[Ursula Dircks]] · [[Jarne Prien]] · [[Wibke Ricklefs]] · [[Timo Meints]] · [[Ilka Hamkens]] · [[Karl-Erik Habben]] · [[Rieke Eilts]] · [[Karl-Heinz Jessen]] · [[Britt-Marie Ockens]] · [[Volkmar Wilkens]] · [[Franka Reimers-Ohlsen]] · [[Gonne Nissen]] · [[Marten Kruse]] · [[Gesa Lüders]] · [[Jörn Ubben]] · [[Siegfried Böttger]] · [[Marion Steenbock]] · [[Wendelin Schierhorn]] · [[Gudrun Wiechmann]] · [[Langby]] · [[Reetum]] · [[Frederikskoog]] · [[Nesborg]] · [[Sandhörn]] · [[Osterlund]] · [[Holtum]] · [[Bakendorp]] · [[Broder Freerks]] · [[Bärbel Wessels]] · [[Christel Willms]] · [[Ede Hufschmidt]] · [[Egon Freerks]] · [[Ferdi Volquardsen]] · [[Gisa Peters]] · [[Gönke Speckmann]] · [[Hanne Thies]] · [[Jes Uken]] · [[Jörgen Tychsen]] · [[Marga Kalkmann]] · [[Nis Onnen]] · [[Pay Krögel]] · [[Traute Loose]] · [[Volkmar Küper]] · [[Wendelin Schotte]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#Teil A · THW Kreisverband Lundharde]]
+- [[Katastrophenschutzbuch_der_Lundharde]]

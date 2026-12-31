@@ -3317,7 +3317,7 @@
   "art": "prosa"
  },
  {
-  "name": "Christiane Ziemer",
+  "name": "Dr. Christiane Ziemer",
   "alter": 52,
   "rolle": "",
   "text": "Christiane Ziemer (52). Fachärztin für Anästhesiologie am Reetumer Klinikum, Zusatzbezeichnung Notfallmedizin, seit achtzehn Jahren im Notarztdienst.",
@@ -3332,7 +3332,7 @@
   "art": "text"
  },
  {
-  "name": "Bernhard Oltmann",
+  "name": "Dr. Bernhard Oltmann",
   "alter": 47,
   "rolle": "",
   "text": "Bernhard Oltmann (47). Facharzt für Innere Medizin mit Zusatzbezeichnung Notfallmedizin, ebenfalls am Klinikum, fährt das NEF im Wechsel.",
@@ -17602,1227 +17602,701 @@
   "name": "Frank Oldenburg",
   "alter": 54,
   "rolle": "Ortsbeauftragter",
-  "text": "Elektromeister in Langby, eigener Betrieb seit 1998. Breite Schultern, kurzes graumeliertes Haar, ruhiges Gesicht. Führt den Kreisverband seit neun Jahren und moderiert jede Versammlung selbst, auch die unbequemen.",
+  "text": "Elektromeister in Langby, führt den Kreisverband seit neun Jahren.",
   "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "OV-Stab",
+  "abschnitt": "1 · Überblick, Träger und Finanzierung",
   "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "OV-Stab"
+   "Katastrophenschutzbuch der Lundharde",
+   "1 · Überblick, Träger und Finanzierung"
   ],
-  "zeile": 197,
+  "zeile": 24,
   "art": "prosa"
- },
- {
-  "name": "Christiane Redlich",
-  "alter": 46,
-  "rolle": "Stellvertretende Ortsbeauftragte",
-  "text": "Betriebsleiterin einer Tischlerei in Nesborg. Schlank, kurzes dunkles Haar, scharfe Augenbrauen. Organisiert die Ausbildungspläne aller sieben Fachgruppen und behält dabei jede Terminüberschneidung im Kopf.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "OV-Stab",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "OV-Stab"
-  ],
-  "zeile": 199,
-  "art": "prosa"
- },
- {
-  "name": "Bodo Junker",
-  "alter": 61,
-  "rolle": "Verwaltung",
-  "text": "Bis zur Rente Sachbearbeiter beim Katasteramt. Klein, rundlich, randlose Brille. War beim Sturmflutgedenken vor Jahren als Zuschauer dabei, sprach danach mit einem Helfer und trat noch in derselben Woche ein.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "OV-Stab",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "OV-Stab"
-  ],
-  "zeile": 201,
-  "art": "prosa"
- },
- {
-  "name": "Antje Claussen",
-  "alter": 38,
-  "rolle": "Ausbildung und Öffentlichkeitsarbeit",
-  "text": "Lehrerin an der Gesamtschule Reetum. Mittelgroß, lockiges rotblondes Haar, immer in Bewegung. Bringt jedes Jahr eine neue Schulklasse zur Besichtigung mit.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "OV-Stab",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "OV-Stab"
-  ],
-  "zeile": 203,
-  "art": "prosa"
- },
- {
-  "name": "Matthias Hagemann",
-  "alter": 47,
-  "rolle": "Gruppenführer",
-  "text": "Maurermeister in Reetum. Kräftig, kahlrasiert, breites Kinn. Führt die Gruppe seit sechs Jahren.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Bergungsgruppe",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "Bergungsgruppe"
-  ],
-  "zeile": 207,
-  "art": "prosa"
- },
- {
-  "name": "Petra Ihnen",
-  "alter": 35,
-  "rolle": "Truppführerin",
-  "text": "Statikerin in Nesborg. Schmal, blasser Teint, hellblondes Haar zum Zopf gebunden. Rechnet Lastfälle im Kopf nach, während andere noch die Tabelle suchen.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Bergungsgruppe",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "Bergungsgruppe"
-  ],
-  "zeile": 209,
-  "art": "prosa"
- },
- {
-  "name": "Enno Michelsen",
-  "alter": 52,
-  "rolle": "Maschinist",
-  "text": "Landwirt in Holtum. Groß, sehnig, wettergegerbtes Gesicht. Fährt den GKW I, seit er den Führerschein dafür hat.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Bergungsgruppe",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "Bergungsgruppe"
-  ],
-  "zeile": 211,
-  "art": "prosa"
- },
- {
-  "name": "Grit Voigt",
-  "alter": 29,
-  "rolle": "Helferin",
-  "text": "Zimmerin. Drahtig, kurzes dunkles Haar, kantiges Gesicht. Klettert lieber, als dass sie zusieht.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Bergungsgruppe",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "Bergungsgruppe"
-  ],
-  "zeile": 213,
-  "art": "prosa"
- },
- {
-  "name": "Torben Wichmann",
-  "alter": 44,
-  "rolle": "Helfer",
-  "text": "Schlosser in Sandhörn. Untersetzt, graue Stoppelfrisur, ruhige Augen. Schärft jedes Werkzeug der Gruppe, bevor es jemand vermisst.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Bergungsgruppe",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "Bergungsgruppe"
-  ],
-  "zeile": 215,
-  "art": "prosa"
- },
- {
-  "name": "Gerold Bergemann",
-  "alter": 49,
-  "rolle": "Gruppenführer",
-  "text": "Elektroinstallateur in Reetum. Groß, kräftig, kurzgeschorenes graues Haar. Führt die Gruppe seit vier Jahren.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Notversorgung/Notinstandsetzung",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Notversorgung/Notinstandsetzung"
-  ],
-  "zeile": 219,
-  "art": "prosa"
- },
- {
-  "name": "Franka Dunkel",
-  "alter": 36,
-  "rolle": "Truppführerin",
-  "text": "Elektrotechnikerin bei den Stadtwerken Nesborg. Schlank, dunkler Kurzhaarschnitt, wache Augen. Kennt jedes Notstromaggregat des Kreises von innen.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Notversorgung/Notinstandsetzung",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Notversorgung/Notinstandsetzung"
-  ],
-  "zeile": 221,
-  "art": "prosa"
- },
- {
-  "name": "Klaus-Peter Ehmke",
-  "alter": 58,
-  "rolle": "Maschinist",
-  "text": "Landwirt in Osterlund. Untersetzt, weißes Haar, wettergegerbtes Gesicht. Fährt den MzKW, seit er ihn abgeholt hat.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Notversorgung/Notinstandsetzung",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Notversorgung/Notinstandsetzung"
-  ],
-  "zeile": 223,
-  "art": "prosa"
- },
- {
-  "name": "Vera Karstens",
-  "alter": 31,
-  "rolle": "Helferin",
-  "text": "Elektrikerin, arbeitet auf Bakenoog. Mittelgroß, rotes Haar zum Zopf, Sommersprossen. Kam über einen Stromausfall auf der Insel zum THW, bei dem sie selbst nicht weiterwusste, und meldete sich zwei Wochen später an.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Notversorgung/Notinstandsetzung",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Notversorgung/Notinstandsetzung"
-  ],
-  "zeile": 225,
-  "art": "prosa"
- },
- {
-  "name": "Reiner Harders",
-  "alter": 44,
-  "rolle": "Helfer",
-  "text": "Schreiner in Sandhörn. Breite Schultern, kurzer brauner Bart. Baut jeden Lichtmast auf, als wäre es sein eigener Werkstatttisch.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Notversorgung/Notinstandsetzung",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Notversorgung/Notinstandsetzung"
-  ],
-  "zeile": 227,
-  "art": "prosa"
- },
- {
-  "name": "Manfred Piepgras",
-  "alter": 56,
-  "rolle": "Gruppenführer",
-  "text": "Klempnermeister in Nesborg. Hochgewachsen, schütteres graues Haar, tiefe Falten um die Augen. Führt die Gruppe seit acht Jahren.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wasserschaden/Pumpen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Wasserschaden/Pumpen"
-  ],
-  "zeile": 231,
-  "art": "prosa"
- },
- {
-  "name": "Corinna Sönksen",
-  "alter": 41,
-  "rolle": "Truppführerin",
-  "text": "Gärtnerin in Frederikskoog. Kräftig, kurzes braunes Haar, sommersprossiges Gesicht. Kennt jede Pumpe im Bestand am Geräusch.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wasserschaden/Pumpen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Wasserschaden/Pumpen"
-  ],
-  "zeile": 233,
-  "art": "prosa"
- },
- {
-  "name": "Udo Quandt",
-  "alter": 49,
-  "rolle": "Maschinist",
-  "text": "Hausmeister an der Gesamtschule Reetum. Mittelgroß, Halbglatze, ruhiges Auftreten. Fährt den MLW 4 und den LKW LBW gleich sicher.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wasserschaden/Pumpen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Wasserschaden/Pumpen"
-  ],
-  "zeile": 235,
-  "art": "prosa"
- },
- {
-  "name": "Heidrun Tadsen",
-  "alter": 33,
-  "rolle": "Helferin",
-  "text": "Physiotherapeutin in Sandhörn. Schlank, dunkler Pferdeschwanz, energischer Blick. War beim Hochwasser vor einigen Jahren als Anwohnerin betroffen und trat danach ein.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wasserschaden/Pumpen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Wasserschaden/Pumpen"
-  ],
-  "zeile": 237,
-  "art": "prosa"
- },
- {
-  "name": "Viktor Berndsen",
-  "alter": 27,
-  "rolle": "Helfer",
-  "text": "Rohrleger, Geselle in einem Betrieb in Langby. Drahtig, blondes Haar kurz geschoren, unauffälliges Gesicht. Ist bei jeder Übung als Erster im Wasser.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wasserschaden/Pumpen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Wasserschaden/Pumpen"
-  ],
-  "zeile": 239,
-  "art": "prosa"
- },
- {
-  "name": "Dietmar Freytag",
-  "alter": 52,
-  "rolle": "Gruppenführer",
-  "text": "Bootsbauer in Sandhörn, eigene Werkstatt. Groß, sehnig, braungebranntes Gesicht. Führt die Gruppe seit sieben Jahren und kennt jede Untiefe im Westersund aus dem Kopf.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wassergefahren",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Wassergefahren"
-  ],
-  "zeile": 243,
-  "art": "prosa"
- },
- {
-  "name": "Corinna Gronwald",
-  "alter": 38,
-  "rolle": "Truppführerin",
-  "text": "Berufsschifferin, fährt für ein Speditionsunternehmen auf dem Lundsee. Kräftig, kurzes dunkelblondes Haar, ruhige Stimme. Steuert den LKW-Ladekran so präzise wie ihr eigenes Schiff.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wassergefahren",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Wassergefahren"
-  ],
-  "zeile": 245,
-  "art": "prosa"
- },
- {
-  "name": "Guido Krohn",
-  "alter": 45,
-  "rolle": "Maschinist",
-  "text": "Motorenschlosser in Nesborg. Untersetzt, Glatze, kräftige Unterarme. Wartet die Außenborder des MzAB in seiner Freizeit, obwohl das niemand von ihm verlangt.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wassergefahren",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Wassergefahren"
-  ],
-  "zeile": 247,
-  "art": "prosa"
- },
- {
-  "name": "Edda Neumann",
-  "alter": 29,
-  "rolle": "Helferin",
-  "text": "Studiert Wasserbau, pendelt zur Hochschule für Ozeanografie. Schlank, hellbraunes Haar zum Zopf, aufmerksamer Blick. War beim ersten Übungstag sofort Feuer und Flamme.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wassergefahren",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Wassergefahren"
-  ],
-  "zeile": 249,
-  "art": "prosa"
- },
- {
-  "name": "Peter Clausen",
-  "alter": 41,
-  "rolle": "Helfer",
-  "text": "Fischer in Bakendorp. Kräftig, wettergegerbtes Gesicht, graue Bartstoppeln. Kennt jede Strömung um die Insel.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wassergefahren",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Wassergefahren"
-  ],
-  "zeile": 251,
-  "art": "prosa"
- },
- {
-  "name": "Ursula Dircks",
-  "alter": 34,
-  "rolle": "Helferin",
-  "text": "Rettungsschwimmerin, arbeitet im Thermalbad Nesborg. Drahtig, dunkles kurzes Haar, konzentrierter Blick. Ist bei jeder Wasserübung als Erste im Anzug.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wassergefahren",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Wassergefahren"
-  ],
-  "zeile": 253,
-  "art": "prosa"
- },
- {
-  "name": "Karl-Heinz Jessen",
-  "alter": 58,
-  "rolle": "Gruppenführer",
-  "text": "Berufstaucher, arbeitet für die Werft in Norderhavn. Breit, kahl, ruhige Hände. Führt die Gruppe seit zwölf Jahren und war schon tauchen, bevor es beim THW eine eigene Fachgruppe dafür gab.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Bergungstaucher",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Bergungstaucher"
-  ],
-  "zeile": 257,
-  "art": "prosa"
- },
- {
-  "name": "Britt-Marie Ockens",
-  "alter": 36,
-  "rolle": "Truppführerin",
-  "text": "Bootsführerin bei der WSA-Dienststelle. Mittelgroß, kurzes dunkles Haar, wettergegerbte Haut. Kennt den Grund des Westersunds besser als die meisten die Oberfläche.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Bergungstaucher",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Bergungstaucher"
-  ],
-  "zeile": 259,
-  "art": "prosa"
- },
- {
-  "name": "Volkmar Wilkens",
-  "alter": 44,
-  "rolle": "Maschinist",
-  "text": "Schlosser in Sandhörn. Kräftig, graue Koteletten, ruhiger Blick. Wartet den Kompressor des TKW selbst, obwohl er dafür keine Ausbildung hat — nur Geduld.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Bergungstaucher",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Bergungstaucher"
-  ],
-  "zeile": 261,
-  "art": "prosa"
- },
- {
-  "name": "Franka Reimers-Ohlsen",
-  "alter": 31,
-  "rolle": "Helferin",
-  "text": "Meeresbiologin an der Hochschule für Ozeanografie. Schlank, blonde kurze Locken, konzentriertes Gesicht. Verbindet Forschung und Fachgruppe, ohne dass eins das andere stört.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Bergungstaucher",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Bergungstaucher"
-  ],
-  "zeile": 263,
-  "art": "prosa"
- },
- {
-  "name": "Gonne Nissen",
-  "alter": 52,
-  "rolle": "Helfer",
-  "text": "Fischer in Bakendorp. Untersetzt, sonnengegerbtes Gesicht, wortkarg. Taucht seit Jahrzehnten unter seinem eigenen Kutter, bevor er es beim THW gelernt hat.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Bergungstaucher",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Bergungstaucher"
-  ],
-  "zeile": 265,
-  "art": "prosa"
- },
- {
-  "name": "Siegfried Böttger",
-  "alter": 55,
-  "rolle": "Gruppenführer",
-  "text": "Baumaschinenführer, arbeitet für ein Tiefbauunternehmen in Reetum. Breite Schultern, kurzgeschorenes graues Haar, ruhige Bewegungen. Führt die Gruppe seit fünf Jahren und fährt den Radlader so, als wäre er ein Teil davon. **Zugleich THW-Fachberater Bau und Statik** — eine Funktion des Kreisverbands, keiner einzelnen Fachgruppe fest zugeordnet. In dieser Rolle wird er kreisweit hinzugezogen, sobald es um die Statik eines Gebäudes nach einem Schadensereignis geht, etwa ob ein Haus nach einem Brand noch einsturzgefährdet ist.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Räumen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Räumen"
-  ],
-  "zeile": 269,
-  "art": "prosa"
- },
- {
-  "name": "Marion Steenbock",
-  "alter": 43,
-  "rolle": "Truppführerin",
-  "text": "Bauingenieurin bei der Kreisverwaltung. Mittelgroß, dunkles Haar zum Knoten, konzentrierte Miene. Beurteilt einsturzgefährdete Gebäude, bevor jemand anders überhaupt hinschaut.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Räumen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Räumen"
-  ],
-  "zeile": 271,
-  "art": "prosa"
- },
- {
-  "name": "Wendelin Schierhorn",
-  "alter": 39,
-  "rolle": "Maschinist",
-  "text": "Landmaschinenmechaniker in Osterlund. Kräftig, sonnengegerbtes Gesicht, ruhige Hände. Wartet Radlader und Gabelstapler gleichermaßen genau.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Räumen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Räumen"
-  ],
-  "zeile": 273,
-  "art": "prosa"
- },
- {
-  "name": "Gudrun Wiechmann",
-  "alter": 48,
-  "rolle": "Helferin",
-  "text": "Bauunternehmerin, eigener Kleinbetrieb in Holtum. Drahtig, kurzes graumeliertes Haar, energischer Blick. Ist die Einzige der Gruppe, die den kleinen Radlader lieber fährt als den großen.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Räumen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Räumen"
-  ],
-  "zeile": 275,
-  "art": "prosa"
- },
- {
-  "name": "Ferdi Volquardsen",
-  "alter": 34,
-  "rolle": "Helfer",
-  "text": "Zimmerer in Langby. Groß, dunkler Vollbart, ruhiges Auftreten. Stützt jede Wand, als wäre es sein eigenes Haus.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Räumen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "FGr Räumen"
-  ],
-  "zeile": 277,
-  "art": "prosa"
- },
- {
-  "name": "Pay Krögel",
-  "alter": 50,
-  "rolle": "Gruppenführer",
-  "text": "Baggerfahrer, selbstständig mit eigenem Fuhrpark in Sandhörn. Kräftig, kurzer grauer Bart, ruhige Stimme. Führt die Gruppe seit sieben Jahren und fährt den Kipper mit Ladekran, als wäre es sein eigenes Gerät.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Örtliche Gefahrenabwehr",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "Örtliche Gefahrenabwehr"
-  ],
-  "zeile": 283,
-  "art": "prosa"
- },
- {
-  "name": "Gönke Speckmann",
-  "alter": 37,
-  "rolle": "Truppführerin",
-  "text": "Elektrikerin, arbeitet für die Stadtwerke Reetum. Schlank, dunkelblondes Haar zum Zopf, konzentrierter Blick. Verantwortet das Beleuchtungsfahrzeug und kennt jeden Handgriff am Lichtmast im Dunkeln.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Örtliche Gefahrenabwehr",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "Örtliche Gefahrenabwehr"
-  ],
-  "zeile": 285,
-  "art": "prosa"
- },
- {
-  "name": "Sievert Zöllner",
-  "alter": 44,
-  "rolle": "Truppführer",
-  "text": "Fischer in Bakendorp, fährt nebenbei Aushilfen auf fremden Kuttern. Untersetzt, wettergegerbtes Gesicht, ruhige Hände. Verantwortet Schaluppe und Schlauchboot gleichermaßen.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Örtliche Gefahrenabwehr",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "Örtliche Gefahrenabwehr"
-  ],
-  "zeile": 287,
-  "art": "prosa"
- },
- {
-  "name": "Ede Hufschmidt",
-  "alter": 41,
-  "rolle": "Maschinist",
-  "text": "Landmaschinenmechaniker in Holtum. Groß, sonnengegerbtes Gesicht, kräftige Hände. Fährt den Unimog, als wäre er damit aufgewachsen.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Örtliche Gefahrenabwehr",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "Örtliche Gefahrenabwehr"
-  ],
-  "zeile": 289,
-  "art": "prosa"
- },
- {
-  "name": "Marga Kalkmann",
-  "alter": 46,
-  "rolle": "Helferin",
-  "text": "Straßenbauerin, arbeitet für den Kreis. Kräftig, kurzes graues Haar, energischer Gang. Kennt das THV-Kombi besser als mancher sein eigenes Auto.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Örtliche Gefahrenabwehr",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "Örtliche Gefahrenabwehr"
-  ],
-  "zeile": 291,
-  "art": "prosa"
- },
- {
-  "name": "Wendelin Schotte",
-  "alter": 28,
-  "rolle": "Helfer",
-  "text": "Zimmerer-Geselle in Frederikskoog. Drahtig, dunkler Bart, ruhiges Auftreten. Ist bei jeder Übung als Erster startklar.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Örtliche Gefahrenabwehr",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "Örtliche Gefahrenabwehr"
-  ],
-  "zeile": 293,
-  "art": "prosa"
- },
- {
-  "name": "Volkmar Küper",
-  "alter": 55,
-  "rolle": "Helfer",
-  "text": "Ruheständler, war bis zur Rente Kranführer im Hafen von Norderhavn. Untersetzt, grauer Schnauzer, bedächtige Bewegungen. Bringt vierzig Jahre Erfahrung mit schwerem Gerät mit, ohne es je zu betonen.",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Örtliche Gefahrenabwehr",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "06 · Die Menschen",
-   "Örtliche Gefahrenabwehr"
-  ],
-  "zeile": 295,
-  "art": "prosa"
- },
- {
-  "name": "Holger Ockens",
-  "alter": 44,
-  "rolle": "Reetum",
-  "text": "Holger Ockens (44), Reetum, plant jede Übung bis ins Detail durch",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "OV-Stab",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "OV-Stab"
-  ],
-  "zeile": 307,
-  "art": "text"
- },
- {
-  "name": "Kirstin Momsen",
-  "alter": 36,
-  "rolle": "Frederikskoog",
-  "text": "Kirstin Momsen (36), Frederikskoog, beantwortet jede Mail noch am selben Tag",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "OV-Stab",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "OV-Stab"
-  ],
-  "zeile": 307,
-  "art": "text"
- },
- {
-  "name": "Detlef Volkertsen",
-  "alter": 58,
-  "rolle": "Nesborg",
-  "text": "Detlef Volkertsen (58), Nesborg, kennt die Geschichte jedes Fahrzeugs im Bestand",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "OV-Stab",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "OV-Stab"
-  ],
-  "zeile": 307,
-  "art": "text"
- },
- {
-  "name": "Jörg Feddersen",
-  "alter": 39,
-  "rolle": "Langby",
-  "text": "Jörg Feddersen (39), Langby, hebt lieber selbst mit an, statt zuzuschauen",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Bergungsgruppe",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "Bergungsgruppe"
-  ],
-  "zeile": 311,
-  "art": "text"
- },
- {
-  "name": "Sina Ahrens",
-  "alter": 31,
-  "rolle": "Sandhörn",
-  "text": "Sina Ahrens (31), Sandhörn, findet in jeder Übung eine Verbesserung",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Bergungsgruppe",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "Bergungsgruppe"
-  ],
-  "zeile": 311,
-  "art": "text"
- },
- {
-  "name": "Rico Boysen",
-  "alter": 46,
-  "rolle": "Osterlund",
-  "text": "Rico Boysen (46), Osterlund, redet wenig, packt viel",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Bergungsgruppe",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "Bergungsgruppe"
-  ],
-  "zeile": 311,
-  "art": "text"
- },
- {
-  "name": "Marlies Detlefsen",
-  "alter": 52,
-  "rolle": "Holtum",
-  "text": "Marlies Detlefsen (52), Holtum, merkt sich jeden Namen beim ersten Mal",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Bergungsgruppe",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "Bergungsgruppe"
-  ],
-  "zeile": 311,
-  "art": "text"
- },
- {
-  "name": "Kai Everts",
-  "alter": 28,
-  "rolle": "Bakendorp",
-  "text": "Kai Everts (28), Bakendorp, ist bei jeder Nachtübung dabei",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Bergungsgruppe",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "Bergungsgruppe"
-  ],
-  "zeile": 311,
-  "art": "text"
- },
- {
-  "name": "Bendix Onnen",
-  "alter": 33,
-  "rolle": "Sandhörn",
-  "text": "Bendix Onnen (33), Sandhörn, prüft jedes Kabel doppelt",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Notversorgung/Notinstandsetzung",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Notversorgung/Notinstandsetzung"
-  ],
-  "zeile": 317,
-  "art": "text"
- },
- {
-  "name": "Insa Krause",
-  "alter": 47,
-  "rolle": "Reetum",
-  "text": "Insa Krause (47), Reetum, hat für jeden Stecker den passenden Adapter dabei",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Notversorgung/Notinstandsetzung",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Notversorgung/Notinstandsetzung"
-  ],
-  "zeile": 317,
-  "art": "text"
- },
- {
-  "name": "Torge Behrens",
-  "alter": 26,
-  "rolle": "Langby",
-  "text": "Torge Behrens (26), Langby, lernt jede neue Anlage in einem Tag",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Notversorgung/Notinstandsetzung",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Notversorgung/Notinstandsetzung"
-  ],
-  "zeile": 317,
-  "art": "text"
- },
- {
-  "name": "Marlene Focken",
-  "alter": 55,
-  "rolle": "Osterlund",
-  "text": "Marlene Focken (55), Osterlund, bleibt auch bei Ausfällen um Mitternacht ruhig",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Notversorgung/Notinstandsetzung",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Notversorgung/Notinstandsetzung"
-  ],
-  "zeile": 317,
-  "art": "text"
- },
- {
-  "name": "Hinnerk Sanders",
-  "alter": 41,
-  "rolle": "Holtum",
-  "text": "Hinnerk Sanders (41), Holtum, riecht eine undichte Leitung förmlich",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wasserschaden/Pumpen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Wasserschaden/Pumpen"
-  ],
-  "zeile": 321,
-  "art": "text"
- },
- {
-  "name": "Jytte Grothmann",
-  "alter": 34,
-  "rolle": "Bakendorp",
-  "text": "Jytte Grothmann (34), Bakendorp, packt am schnellsten von allen die Schläuche",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wasserschaden/Pumpen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Wasserschaden/Pumpen"
-  ],
-  "zeile": 321,
-  "art": "text"
- },
- {
-  "name": "Claas Wille",
-  "alter": 49,
-  "rolle": "Frederikskoog",
-  "text": "Claas Wille (49), Frederikskoog, kennt jede Kellerüberschwemmung im Kreis seit Jahren",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wasserschaden/Pumpen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Wasserschaden/Pumpen"
-  ],
-  "zeile": 321,
-  "art": "text"
- },
- {
-  "name": "Anke Riedel",
-  "alter": 38,
-  "rolle": "Nesborg",
-  "text": "Anke Riedel (38), Nesborg, bringt immer Kaffee mit",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wasserschaden/Pumpen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Wasserschaden/Pumpen"
-  ],
-  "zeile": 321,
-  "art": "text"
- },
- {
-  "name": "Ove Schult",
-  "alter": 44,
-  "rolle": "Sandhörn",
-  "text": "Ove Schult (44), Sandhörn, ist der Erste am Fahrzeug",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wasserschaden/Pumpen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Wasserschaden/Pumpen"
-  ],
-  "zeile": 321,
-  "art": "text"
- },
- {
-  "name": "Jarne Prien",
-  "alter": 29,
-  "rolle": "Bakendorp",
-  "text": "Jarne Prien (29), Bakendorp, springt als Erster ins kalte Wasser",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wassergefahren",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Wassergefahren"
-  ],
-  "zeile": 327,
-  "art": "text"
- },
- {
-  "name": "Wibke Ricklefs",
-  "alter": 45,
-  "rolle": "Sandhörn",
-  "text": "Wibke Ricklefs (45), Sandhörn, kennt jede Boje im Westersund",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wassergefahren",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Wassergefahren"
-  ],
-  "zeile": 327,
-  "art": "text"
- },
- {
-  "name": "Timo Meints",
-  "alter": 37,
-  "rolle": "Nesborg",
-  "text": "Timo Meints (37), Nesborg, fährt den Kran auch bei Wellengang ruhig",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wassergefahren",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Wassergefahren"
-  ],
-  "zeile": 327,
-  "art": "text"
- },
- {
-  "name": "Ilka Hamkens",
-  "alter": 32,
-  "rolle": "Frederikskoog",
-  "text": "Ilka Hamkens (32), Frederikskoog, packt den Bootsanhänger schneller als jeder andere",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wassergefahren",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Wassergefahren"
-  ],
-  "zeile": 327,
-  "art": "text"
- },
- {
-  "name": "Karl-Erik Habben",
-  "alter": 50,
-  "rolle": "Langby",
-  "text": "Karl-Erik Habben (50), Langby, hat für jeden Knoten den richtigen Namen",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wassergefahren",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Wassergefahren"
-  ],
-  "zeile": 327,
-  "art": "text"
- },
- {
-  "name": "Rieke Eilts",
-  "alter": 26,
-  "rolle": "Holtum",
-  "text": "Rieke Eilts (26), Holtum, fragt immer als Erste nach, was noch fehlt",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Wassergefahren",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Wassergefahren"
-  ],
-  "zeile": 327,
-  "art": "text"
- },
- {
-  "name": "Marten Kruse",
-  "alter": 43,
-  "rolle": "Sandhörn",
-  "text": "Marten Kruse (43), Sandhörn, taucht auch bei schlechter Sicht ohne zu zögern",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Bergungstaucher",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Bergungstaucher"
-  ],
-  "zeile": 331,
-  "art": "text"
- },
- {
-  "name": "Gesa Lüders",
-  "alter": 35,
-  "rolle": "Bakendorp",
-  "text": "Gesa Lüders (35), Bakendorp, packt die Ausrüstung so, dass nichts klappert",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Bergungstaucher",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Bergungstaucher"
-  ],
-  "zeile": 331,
-  "art": "text"
- },
- {
-  "name": "Jörn Ubben",
-  "alter": 48,
-  "rolle": "Nesborg",
-  "text": "Jörn Ubben (48), Nesborg, prüft jede Flasche zweimal",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Bergungstaucher",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Bergungstaucher"
-  ],
-  "zeile": 331,
-  "art": "text"
- },
- {
-  "name": "Broder Freerks",
-  "alter": 52,
-  "rolle": "Osterlund",
-  "text": "Broder Freerks (52), Osterlund, schätzt jedes Gewicht auf Anhieb richtig",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Räumen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Räumen"
-  ],
-  "zeile": 337,
-  "art": "text"
- },
- {
-  "name": "Hanne Thies",
-  "alter": 40,
-  "rolle": "Reetum",
-  "text": "Hanne Thies (40), Reetum, fährt den Gabelstapler fast blind",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Räumen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Räumen"
-  ],
-  "zeile": 337,
-  "art": "text"
- },
- {
-  "name": "Jes Uken",
-  "alter": 31,
-  "rolle": "Bakendorp",
-  "text": "Jes Uken (31), Bakendorp, ist bei jeder Übung der Ruhigste",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Räumen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Räumen"
-  ],
-  "zeile": 337,
-  "art": "text"
- },
- {
-  "name": "Christel Willms",
-  "alter": 57,
-  "rolle": "Sandhörn",
-  "text": "Christel Willms (57), Sandhörn, merkt sich jede Ersatzteilnummer",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "FGr Räumen",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "FGr Räumen"
-  ],
-  "zeile": 337,
-  "art": "text"
- },
- {
-  "name": "Nis Onnen",
-  "alter": 34,
-  "rolle": "Frederikskoog",
-  "text": "Nis Onnen (34), Frederikskoog, hat für jedes Fahrzeug einen Spitznamen",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Örtliche Gefahrenabwehr",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "Örtliche Gefahrenabwehr"
-  ],
-  "zeile": 341,
-  "art": "text"
- },
- {
-  "name": "Gisa Peters",
-  "alter": 46,
-  "rolle": "Langby",
-  "text": "Gisa Peters (46), Langby, packt am Ende immer noch eine Kiste extra ein",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Örtliche Gefahrenabwehr",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "Örtliche Gefahrenabwehr"
-  ],
-  "zeile": 341,
-  "art": "text"
- },
- {
-  "name": "Jörgen Tychsen",
-  "alter": 28,
-  "rolle": "Holtum",
-  "text": "Jörgen Tychsen (28), Holtum, ist als Letzter startklar, aber nie zu spät",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Örtliche Gefahrenabwehr",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "Örtliche Gefahrenabwehr"
-  ],
-  "zeile": 341,
-  "art": "text"
- },
- {
-  "name": "Bärbel Wessels",
-  "alter": 51,
-  "rolle": "Nesborg",
-  "text": "Bärbel Wessels (51), Nesborg, kennt jede Ersatzlampe im Regal",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Örtliche Gefahrenabwehr",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "Örtliche Gefahrenabwehr"
-  ],
-  "zeile": 341,
-  "art": "text"
- },
- {
-  "name": "Egon Freerks",
-  "alter": 61,
-  "rolle": "Osterlund",
-  "text": "Egon Freerks (61), Osterlund, war schon dabei, als es die Gruppe noch nicht gab",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Örtliche Gefahrenabwehr",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "Örtliche Gefahrenabwehr"
-  ],
-  "zeile": 341,
-  "art": "text"
- },
- {
-  "name": "Traute Loose",
-  "alter": 39,
-  "rolle": "Sandhörn",
-  "text": "Traute Loose (39), Sandhörn, hält bei jedem Wetter durch",
-  "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Örtliche Gefahrenabwehr",
-  "kopf": [
-   "Teil A · THW Kreisverband Lundharde",
-   "07 · Erweiterter Kern",
-   "Örtliche Gefahrenabwehr"
-  ],
-  "zeile": 341,
-  "art": "text"
  },
  {
   "name": "Rainer Voigt",
   "alter": 44,
-  "rolle": "",
-  "text": "Langby, Landmaschinenmechaniker — kümmert sich um die Technik des Fahrzeugs, so wie er es beruflich ohnehin tut.",
+  "rolle": "Landmaschinenmechaniker in Langby",
+  "text": "kümmert sich um die Technik des MTW Dekon.",
   "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Die Betreuung",
+  "abschnitt": "5a · Zivilschutz",
   "kopf": [
-   "Teil B · Zivilschutz",
-   "Die Betreuung"
+   "Katastrophenschutzbuch der Lundharde",
+   "5a · Zivilschutz"
   ],
-  "zeile": 377,
+  "zeile": 143,
   "art": "prosa"
  },
  {
   "name": "Sebastian Gronau",
   "alter": 35,
-  "rolle": "",
-  "text": "Bakendorp, Strandverwaltung — organisiert den Einsatz als mobile Führungsstelle, wenn es nötig wird.",
+  "rolle": "Strandverwaltung in Bakendorp",
+  "text": "organisiert den Einsatz des MTW Dekon als Führungsstelle.",
   "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Die Betreuung",
+  "abschnitt": "5a · Zivilschutz",
   "kopf": [
-   "Teil B · Zivilschutz",
-   "Die Betreuung"
+   "Katastrophenschutzbuch der Lundharde",
+   "5a · Zivilschutz"
   ],
-  "zeile": 379,
+  "zeile": 145,
   "art": "prosa"
  },
  {
   "name": "Bettina Renken",
   "alter": 38,
-  "rolle": "",
-  "text": "Osterlund, arbeitet in der Apotheke — der naheliegendste medizinische Bezug im ausgewählten Kreis.",
+  "rolle": "Apotheke in Osterlund",
+  "text": "betreut den KTW, sie ist von den vieren am nächsten an der Medizin.",
   "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Die Betreuung",
+  "abschnitt": "5a · Zivilschutz",
   "kopf": [
-   "Teil B · Zivilschutz",
-   "Die Betreuung"
+   "Katastrophenschutzbuch der Lundharde",
+   "5a · Zivilschutz"
   ],
-  "zeile": 383,
+  "zeile": 147,
   "art": "prosa"
  },
  {
   "name": "Nina Prahl",
   "alter": 32,
-  "rolle": "",
-  "text": "Sandhörn, Räucherei — übernimmt Fahrten und Wartung mit.",
+  "rolle": "Räucherei in Sandhörn",
+  "text": "übernimmt Fahrten und Wartung des KTW.",
   "band": "Katastrophenschutzbuch_der_Lundharde",
-  "abschnitt": "Die Betreuung",
+  "abschnitt": "5a · Zivilschutz",
   "kopf": [
-   "Teil B · Zivilschutz",
-   "Die Betreuung"
+   "Katastrophenschutzbuch der Lundharde",
+   "5a · Zivilschutz"
   ],
-  "zeile": 385,
+  "zeile": 149,
   "art": "prosa"
+ },
+ {
+  "name": "Frank Oldenburg",
+  "alter": 54,
+  "rolle": "Ortsbeauftragter",
+  "text": "Elektromeister in Langby, eigener Betrieb seit 1998",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "OV-Stab",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "OV-Stab"
+  ],
+  "zeile": 169,
+  "art": "tabelle"
+ },
+ {
+  "name": "Christiane Redlich",
+  "alter": 46,
+  "rolle": "Stellvertretende Ortsbeauftragte",
+  "text": "Betriebsleiterin einer Tischlerei in Nesborg",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "OV-Stab",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "OV-Stab"
+  ],
+  "zeile": 170,
+  "art": "tabelle"
+ },
+ {
+  "name": "Bodo Junker",
+  "alter": 61,
+  "rolle": "Verwaltung",
+  "text": "Bis zur Rente Sachbearbeiter beim Katasteramt",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "OV-Stab",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "OV-Stab"
+  ],
+  "zeile": 171,
+  "art": "tabelle"
+ },
+ {
+  "name": "Antje Claussen",
+  "alter": 38,
+  "rolle": "Ausbildung und Öffentlichkeitsarbeit",
+  "text": "Lehrerin an der Gesamtschule Reetum",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "OV-Stab",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "OV-Stab"
+  ],
+  "zeile": 172,
+  "art": "tabelle"
+ },
+ {
+  "name": "Matthias Hagemann",
+  "alter": 47,
+  "rolle": "Gruppenführer",
+  "text": "Maurermeister in Reetum",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "Bergungsgruppe",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "Bergungsgruppe"
+  ],
+  "zeile": 180,
+  "art": "tabelle"
+ },
+ {
+  "name": "Petra Ihnen",
+  "alter": 35,
+  "rolle": "Truppführerin",
+  "text": "Statikerin in Nesborg",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "Bergungsgruppe",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "Bergungsgruppe"
+  ],
+  "zeile": 181,
+  "art": "tabelle"
+ },
+ {
+  "name": "Enno Michelsen",
+  "alter": 52,
+  "rolle": "Maschinist",
+  "text": "Landwirt in Holtum",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "Bergungsgruppe",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "Bergungsgruppe"
+  ],
+  "zeile": 182,
+  "art": "tabelle"
+ },
+ {
+  "name": "Grit Voigt",
+  "alter": 29,
+  "rolle": "Helferin",
+  "text": "Zimmerin",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "Bergungsgruppe",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "Bergungsgruppe"
+  ],
+  "zeile": 183,
+  "art": "tabelle"
+ },
+ {
+  "name": "Torben Wichmann",
+  "alter": 44,
+  "rolle": "Helfer",
+  "text": "Schlosser in Sandhörn",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "Bergungsgruppe",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "Bergungsgruppe"
+  ],
+  "zeile": 184,
+  "art": "tabelle"
+ },
+ {
+  "name": "Gerold Bergemann",
+  "alter": 49,
+  "rolle": "Gruppenführer",
+  "text": "Elektroinstallateur in Reetum",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Notversorgung/Notinstandsetzung",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Notversorgung/Notinstandsetzung"
+  ],
+  "zeile": 192,
+  "art": "tabelle"
+ },
+ {
+  "name": "Franka Dunkel",
+  "alter": 36,
+  "rolle": "Truppführerin",
+  "text": "Elektrotechnikerin bei den Stadtwerken Nesborg",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Notversorgung/Notinstandsetzung",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Notversorgung/Notinstandsetzung"
+  ],
+  "zeile": 193,
+  "art": "tabelle"
+ },
+ {
+  "name": "Klaus-Peter Ehmke",
+  "alter": 58,
+  "rolle": "Maschinist",
+  "text": "Landwirt in Osterlund",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Notversorgung/Notinstandsetzung",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Notversorgung/Notinstandsetzung"
+  ],
+  "zeile": 194,
+  "art": "tabelle"
+ },
+ {
+  "name": "Vera Karstens",
+  "alter": 31,
+  "rolle": "Helferin",
+  "text": "Elektrikerin, arbeitet auf Bakenoog",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Notversorgung/Notinstandsetzung",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Notversorgung/Notinstandsetzung"
+  ],
+  "zeile": 195,
+  "art": "tabelle"
+ },
+ {
+  "name": "Reiner Harders",
+  "alter": 44,
+  "rolle": "Helfer",
+  "text": "Schreiner in Sandhörn",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Notversorgung/Notinstandsetzung",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Notversorgung/Notinstandsetzung"
+  ],
+  "zeile": 196,
+  "art": "tabelle"
+ },
+ {
+  "name": "Manfred Piepgras",
+  "alter": 56,
+  "rolle": "Gruppenführer",
+  "text": "Klempnermeister in Nesborg",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Wasserschaden/Pumpen",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Wasserschaden/Pumpen"
+  ],
+  "zeile": 204,
+  "art": "tabelle"
+ },
+ {
+  "name": "Corinna Sönksen",
+  "alter": 41,
+  "rolle": "Truppführerin",
+  "text": "Gärtnerin in Frederikskoog",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Wasserschaden/Pumpen",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Wasserschaden/Pumpen"
+  ],
+  "zeile": 205,
+  "art": "tabelle"
+ },
+ {
+  "name": "Udo Quandt",
+  "alter": 49,
+  "rolle": "Maschinist",
+  "text": "Hausmeister an der Gesamtschule Reetum",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Wasserschaden/Pumpen",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Wasserschaden/Pumpen"
+  ],
+  "zeile": 206,
+  "art": "tabelle"
+ },
+ {
+  "name": "Heidrun Tadsen",
+  "alter": 33,
+  "rolle": "Helferin",
+  "text": "Physiotherapeutin in Sandhörn",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Wasserschaden/Pumpen",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Wasserschaden/Pumpen"
+  ],
+  "zeile": 207,
+  "art": "tabelle"
+ },
+ {
+  "name": "Viktor Berndsen",
+  "alter": 27,
+  "rolle": "Helfer",
+  "text": "Rohrleger, Geselle in einem Betrieb in Langby",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Wasserschaden/Pumpen",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Wasserschaden/Pumpen"
+  ],
+  "zeile": 208,
+  "art": "tabelle"
+ },
+ {
+  "name": "Dietmar Freytag",
+  "alter": 52,
+  "rolle": "Gruppenführer",
+  "text": "Bootsbauer in Sandhörn, eigene Werkstatt",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Wassergefahren",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Wassergefahren"
+  ],
+  "zeile": 216,
+  "art": "tabelle"
+ },
+ {
+  "name": "Corinna Gronwald",
+  "alter": 38,
+  "rolle": "Truppführerin",
+  "text": "Berufsschifferin, fährt für ein Speditionsunternehmen auf dem Lundsee",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Wassergefahren",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Wassergefahren"
+  ],
+  "zeile": 217,
+  "art": "tabelle"
+ },
+ {
+  "name": "Guido Krohn",
+  "alter": 45,
+  "rolle": "Maschinist",
+  "text": "Motorenschlosser in Nesborg",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Wassergefahren",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Wassergefahren"
+  ],
+  "zeile": 218,
+  "art": "tabelle"
+ },
+ {
+  "name": "Edda Neumann",
+  "alter": 29,
+  "rolle": "Helferin",
+  "text": "Studiert Wasserbau, pendelt zur Hochschule für Ozeanografie",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Wassergefahren",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Wassergefahren"
+  ],
+  "zeile": 219,
+  "art": "tabelle"
+ },
+ {
+  "name": "Peter Clausen",
+  "alter": 41,
+  "rolle": "Helfer",
+  "text": "Fischer in Bakendorp",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Wassergefahren",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Wassergefahren"
+  ],
+  "zeile": 220,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ursula Dircks",
+  "alter": 34,
+  "rolle": "Helferin",
+  "text": "Rettungsschwimmerin, arbeitet im Thermalbad Nesborg",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Wassergefahren",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Wassergefahren"
+  ],
+  "zeile": 221,
+  "art": "tabelle"
+ },
+ {
+  "name": "Karl-Heinz Jessen",
+  "alter": 58,
+  "rolle": "Gruppenführer",
+  "text": "Berufstaucher, arbeitet für die Werft in Norderhavn",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Bergungstaucher",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Bergungstaucher"
+  ],
+  "zeile": 229,
+  "art": "tabelle"
+ },
+ {
+  "name": "Britt-Marie Ockens",
+  "alter": 36,
+  "rolle": "Truppführerin",
+  "text": "Bootsführerin bei der WSA-Dienststelle",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Bergungstaucher",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Bergungstaucher"
+  ],
+  "zeile": 230,
+  "art": "tabelle"
+ },
+ {
+  "name": "Volkmar Wilkens",
+  "alter": 44,
+  "rolle": "Maschinist",
+  "text": "Schlosser in Sandhörn",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Bergungstaucher",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Bergungstaucher"
+  ],
+  "zeile": 231,
+  "art": "tabelle"
+ },
+ {
+  "name": "Franka Reimers-Ohlsen",
+  "alter": 31,
+  "rolle": "Helferin",
+  "text": "Meeresbiologin an der Hochschule für Ozeanografie",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Bergungstaucher",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Bergungstaucher"
+  ],
+  "zeile": 232,
+  "art": "tabelle"
+ },
+ {
+  "name": "Gonne Nissen",
+  "alter": 52,
+  "rolle": "Helfer",
+  "text": "Fischer in Bakendorp",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Bergungstaucher",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Bergungstaucher"
+  ],
+  "zeile": 233,
+  "art": "tabelle"
+ },
+ {
+  "name": "Siegfried Böttger",
+  "alter": 55,
+  "rolle": "Gruppenführer, Fachberater Bau und Statik",
+  "text": "Baumaschinenführer, arbeitet für ein Tiefbauunternehmen in Reetum",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Räumen",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Räumen"
+  ],
+  "zeile": 241,
+  "art": "tabelle"
+ },
+ {
+  "name": "Marion Steenbock",
+  "alter": 43,
+  "rolle": "Truppführerin",
+  "text": "Bauingenieurin bei der Kreisverwaltung",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Räumen",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Räumen"
+  ],
+  "zeile": 242,
+  "art": "tabelle"
+ },
+ {
+  "name": "Wendelin Schierhorn",
+  "alter": 39,
+  "rolle": "Maschinist",
+  "text": "Landmaschinenmechaniker in Osterlund",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Räumen",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Räumen"
+  ],
+  "zeile": 243,
+  "art": "tabelle"
+ },
+ {
+  "name": "Gudrun Wiechmann",
+  "alter": 48,
+  "rolle": "Helferin",
+  "text": "Bauunternehmerin, eigener Kleinbetrieb in Holtum",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Räumen",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Räumen"
+  ],
+  "zeile": 244,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ferdi Volquardsen",
+  "alter": 34,
+  "rolle": "Helfer",
+  "text": "Zimmerer in Langby",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "FGr Räumen",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "FGr Räumen"
+  ],
+  "zeile": 245,
+  "art": "tabelle"
+ },
+ {
+  "name": "Pay Krögel",
+  "alter": 50,
+  "rolle": "Gruppenführer",
+  "text": "Baggerfahrer, selbstständig mit eigenem Fuhrpark in Sandhörn",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "Örtliche Gefahrenabwehr",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "Örtliche Gefahrenabwehr"
+  ],
+  "zeile": 253,
+  "art": "tabelle"
+ },
+ {
+  "name": "Gönke Speckmann",
+  "alter": 37,
+  "rolle": "Truppführerin",
+  "text": "Elektrikerin, arbeitet für die Stadtwerke Reetum",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "Örtliche Gefahrenabwehr",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "Örtliche Gefahrenabwehr"
+  ],
+  "zeile": 254,
+  "art": "tabelle"
+ },
+ {
+  "name": "Sievert Zöllner",
+  "alter": 44,
+  "rolle": "Truppführer",
+  "text": "Fischer in Bakendorp, fährt nebenbei Aushilfen auf fremden Kuttern",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "Örtliche Gefahrenabwehr",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "Örtliche Gefahrenabwehr"
+  ],
+  "zeile": 255,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ede Hufschmidt",
+  "alter": 41,
+  "rolle": "Maschinist",
+  "text": "Landmaschinenmechaniker in Holtum",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "Örtliche Gefahrenabwehr",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "Örtliche Gefahrenabwehr"
+  ],
+  "zeile": 256,
+  "art": "tabelle"
+ },
+ {
+  "name": "Marga Kalkmann",
+  "alter": 46,
+  "rolle": "Helferin",
+  "text": "Straßenbauerin, arbeitet für den Kreis",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "Örtliche Gefahrenabwehr",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "Örtliche Gefahrenabwehr"
+  ],
+  "zeile": 257,
+  "art": "tabelle"
+ },
+ {
+  "name": "Wendelin Schotte",
+  "alter": 28,
+  "rolle": "Helfer",
+  "text": "Zimmerer-Geselle in Frederikskoog",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "Örtliche Gefahrenabwehr",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "Örtliche Gefahrenabwehr"
+  ],
+  "zeile": 258,
+  "art": "tabelle"
+ },
+ {
+  "name": "Volkmar Küper",
+  "alter": 55,
+  "rolle": "Helfer",
+  "text": "Ruheständler, war bis zur Rente Kranführer im Hafen von Norderhavn",
+  "band": "Katastrophenschutzbuch_der_Lundharde",
+  "abschnitt": "Örtliche Gefahrenabwehr",
+  "kopf": [
+   "Katastrophenschutzbuch der Lundharde",
+   "6 · Personal",
+   "Örtliche Gefahrenabwehr"
+  ],
+  "zeile": 259,
+  "art": "tabelle"
  },
  {
   "name": "Kerstin Michels",
@@ -19444,6 +18918,1176 @@
    "Skandinavienfähren"
   ],
   "zeile": 216,
+  "art": "text"
+ },
+ {
+  "name": "Frank Oldenburg",
+  "alter": 54,
+  "rolle": "Ortsbeauftragter",
+  "text": "Elektromeister in Langby, eigener Betrieb seit 1998. Breite Schultern, kurzes graumeliertes Haar, ruhiges Gesicht. Führt den Kreisverband seit neun Jahren und moderiert jede Versammlung selbst, auch die unbequemen.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "1 · OV-Stab",
+   "Harter Kern"
+  ],
+  "zeile": 30,
+  "art": "prosa"
+ },
+ {
+  "name": "Christiane Redlich",
+  "alter": 46,
+  "rolle": "Stellvertretende Ortsbeauftragte",
+  "text": "Betriebsleiterin einer Tischlerei in Nesborg. Schlank, kurzes dunkles Haar, scharfe Augenbrauen. Organisiert die Ausbildungspläne aller sieben Fachgruppen und behält dabei jede Terminüberschneidung im Kopf.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "1 · OV-Stab",
+   "Harter Kern"
+  ],
+  "zeile": 32,
+  "art": "prosa"
+ },
+ {
+  "name": "Bodo Junker",
+  "alter": 61,
+  "rolle": "Verwaltung",
+  "text": "Bis zur Rente Sachbearbeiter beim Katasteramt. Klein, rundlich, randlose Brille. War beim Sturmflutgedenken vor Jahren als Zuschauer dabei, sprach danach mit einem Helfer und trat noch in derselben Woche ein.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "1 · OV-Stab",
+   "Harter Kern"
+  ],
+  "zeile": 34,
+  "art": "prosa"
+ },
+ {
+  "name": "Antje Claussen",
+  "alter": 38,
+  "rolle": "Ausbildung und Öffentlichkeitsarbeit",
+  "text": "Lehrerin an der Gesamtschule Reetum. Mittelgroß, lockiges rotblondes Haar, immer in Bewegung. Bringt jedes Jahr eine neue Schulklasse zur Besichtigung mit.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "1 · OV-Stab",
+   "Harter Kern"
+  ],
+  "zeile": 36,
+  "art": "prosa"
+ },
+ {
+  "name": "Holger Ockens",
+  "alter": 44,
+  "rolle": "Reetum — plant jede Übung bis ins Detail durch",
+  "text": "Holger Ockens (44), Reetum — plant jede Übung bis ins Detail durch",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "1 · OV-Stab",
+   "Erweiterter Kern"
+  ],
+  "zeile": 40,
+  "art": "text"
+ },
+ {
+  "name": "Kirstin Momsen",
+  "alter": 36,
+  "rolle": "Frederikskoog — beantwortet jede Mail noch am selben Tag",
+  "text": "Kirstin Momsen (36), Frederikskoog — beantwortet jede Mail noch am selben Tag",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "1 · OV-Stab",
+   "Erweiterter Kern"
+  ],
+  "zeile": 41,
+  "art": "text"
+ },
+ {
+  "name": "Detlef Volkertsen",
+  "alter": 58,
+  "rolle": "Nesborg — kennt die Geschichte jedes Fahrzeugs im Bestand",
+  "text": "Detlef Volkertsen (58), Nesborg — kennt die Geschichte jedes Fahrzeugs im Bestand",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "1 · OV-Stab",
+   "Erweiterter Kern"
+  ],
+  "zeile": 42,
+  "art": "text"
+ },
+ {
+  "name": "Matthias Hagemann",
+  "alter": 47,
+  "rolle": "Gruppenführer",
+  "text": "Maurermeister in Reetum. Kräftig, kahlrasiert, breites Kinn. Führt die Gruppe seit sechs Jahren.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "2 · Bergungsgruppe",
+   "Harter Kern"
+  ],
+  "zeile": 50,
+  "art": "prosa"
+ },
+ {
+  "name": "Petra Ihnen",
+  "alter": 35,
+  "rolle": "Truppführerin",
+  "text": "Statikerin in Nesborg. Schmal, blasser Teint, hellblondes Haar zum Zopf gebunden. Rechnet Lastfälle im Kopf nach, während andere noch die Tabelle suchen.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "2 · Bergungsgruppe",
+   "Harter Kern"
+  ],
+  "zeile": 52,
+  "art": "prosa"
+ },
+ {
+  "name": "Enno Michelsen",
+  "alter": 52,
+  "rolle": "Maschinist",
+  "text": "Landwirt in Holtum. Groß, sehnig, wettergegerbtes Gesicht. Fährt den GKW I, seit er den Führerschein dafür hat.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "2 · Bergungsgruppe",
+   "Harter Kern"
+  ],
+  "zeile": 54,
+  "art": "prosa"
+ },
+ {
+  "name": "Grit Voigt",
+  "alter": 29,
+  "rolle": "Helferin",
+  "text": "Zimmerin. Drahtig, kurzes dunkles Haar, kantiges Gesicht. Klettert lieber, als dass sie zusieht.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "2 · Bergungsgruppe",
+   "Harter Kern"
+  ],
+  "zeile": 56,
+  "art": "prosa"
+ },
+ {
+  "name": "Torben Wichmann",
+  "alter": 44,
+  "rolle": "Helfer",
+  "text": "Schlosser in Sandhörn. Untersetzt, graue Stoppelfrisur, ruhige Augen. Schärft jedes Werkzeug der Gruppe, bevor es jemand vermisst.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "2 · Bergungsgruppe",
+   "Harter Kern"
+  ],
+  "zeile": 58,
+  "art": "prosa"
+ },
+ {
+  "name": "Jörg Feddersen",
+  "alter": 39,
+  "rolle": "Langby — hebt lieber selbst mit an",
+  "text": "Jörg Feddersen (39), Langby — hebt lieber selbst mit an, statt zuzuschauen",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "2 · Bergungsgruppe",
+   "Erweiterter Kern"
+  ],
+  "zeile": 62,
+  "art": "text"
+ },
+ {
+  "name": "Sina Ahrens",
+  "alter": 31,
+  "rolle": "Sandhörn — findet in jeder Übung eine Verbesserung",
+  "text": "Sina Ahrens (31), Sandhörn — findet in jeder Übung eine Verbesserung",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "2 · Bergungsgruppe",
+   "Erweiterter Kern"
+  ],
+  "zeile": 63,
+  "art": "text"
+ },
+ {
+  "name": "Rico Boysen",
+  "alter": 46,
+  "rolle": "Osterlund — redet wenig",
+  "text": "Rico Boysen (46), Osterlund — redet wenig, packt viel",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "2 · Bergungsgruppe",
+   "Erweiterter Kern"
+  ],
+  "zeile": 64,
+  "art": "text"
+ },
+ {
+  "name": "Marlies Detlefsen",
+  "alter": 52,
+  "rolle": "Holtum — merkt sich jeden Namen beim ersten Mal",
+  "text": "Marlies Detlefsen (52), Holtum — merkt sich jeden Namen beim ersten Mal",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "2 · Bergungsgruppe",
+   "Erweiterter Kern"
+  ],
+  "zeile": 65,
+  "art": "text"
+ },
+ {
+  "name": "Kai Everts",
+  "alter": 28,
+  "rolle": "Bakendorp — ist bei jeder Nachtübung dabei",
+  "text": "Kai Everts (28), Bakendorp — ist bei jeder Nachtübung dabei",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "2 · Bergungsgruppe",
+   "Erweiterter Kern"
+  ],
+  "zeile": 66,
+  "art": "text"
+ },
+ {
+  "name": "Gerold Bergemann",
+  "alter": 49,
+  "rolle": "Gruppenführer",
+  "text": "Elektroinstallateur in Reetum. Groß, kräftig, kurzgeschorenes graues Haar. Führt die Gruppe seit vier Jahren.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "3 · FGr Notversorgung/Notinstandsetzung",
+   "Harter Kern"
+  ],
+  "zeile": 74,
+  "art": "prosa"
+ },
+ {
+  "name": "Franka Dunkel",
+  "alter": 36,
+  "rolle": "Truppführerin",
+  "text": "Elektrotechnikerin bei den Stadtwerken Nesborg. Schlank, dunkler Kurzhaarschnitt, wache Augen. Kennt jedes Notstromaggregat des Kreises von innen.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "3 · FGr Notversorgung/Notinstandsetzung",
+   "Harter Kern"
+  ],
+  "zeile": 76,
+  "art": "prosa"
+ },
+ {
+  "name": "Klaus-Peter Ehmke",
+  "alter": 58,
+  "rolle": "Maschinist",
+  "text": "Landwirt in Osterlund. Untersetzt, weißes Haar, wettergegerbtes Gesicht. Fährt den MzKW, seit er ihn abgeholt hat.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "3 · FGr Notversorgung/Notinstandsetzung",
+   "Harter Kern"
+  ],
+  "zeile": 78,
+  "art": "prosa"
+ },
+ {
+  "name": "Vera Karstens",
+  "alter": 31,
+  "rolle": "Helferin",
+  "text": "Elektrikerin, arbeitet auf Bakenoog. Mittelgroß, rotes Haar zum Zopf, Sommersprossen. Kam über einen Stromausfall auf der Insel zum THW, bei dem sie selbst nicht weiterwusste, und meldete sich zwei Wochen später an.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "3 · FGr Notversorgung/Notinstandsetzung",
+   "Harter Kern"
+  ],
+  "zeile": 80,
+  "art": "prosa"
+ },
+ {
+  "name": "Reiner Harders",
+  "alter": 44,
+  "rolle": "Helfer",
+  "text": "Schreiner in Sandhörn. Breite Schultern, kurzer brauner Bart. Baut jeden Lichtmast auf, als wäre es sein eigener Werkstatttisch.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "3 · FGr Notversorgung/Notinstandsetzung",
+   "Harter Kern"
+  ],
+  "zeile": 82,
+  "art": "prosa"
+ },
+ {
+  "name": "Bendix Onnen",
+  "alter": 33,
+  "rolle": "Sandhörn — prüft jedes Kabel doppelt",
+  "text": "Bendix Onnen (33), Sandhörn — prüft jedes Kabel doppelt",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "3 · FGr Notversorgung/Notinstandsetzung",
+   "Erweiterter Kern"
+  ],
+  "zeile": 86,
+  "art": "text"
+ },
+ {
+  "name": "Insa Krause",
+  "alter": 47,
+  "rolle": "Reetum — hat für jeden Stecker den passenden Adapter dabei",
+  "text": "Insa Krause (47), Reetum — hat für jeden Stecker den passenden Adapter dabei",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "3 · FGr Notversorgung/Notinstandsetzung",
+   "Erweiterter Kern"
+  ],
+  "zeile": 87,
+  "art": "text"
+ },
+ {
+  "name": "Torge Behrens",
+  "alter": 26,
+  "rolle": "Langby — lernt jede neue Anlage in einem Tag",
+  "text": "Torge Behrens (26), Langby — lernt jede neue Anlage in einem Tag",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "3 · FGr Notversorgung/Notinstandsetzung",
+   "Erweiterter Kern"
+  ],
+  "zeile": 88,
+  "art": "text"
+ },
+ {
+  "name": "Marlene Focken",
+  "alter": 55,
+  "rolle": "Osterlund — bleibt auch bei Ausfällen um Mitternacht ruhig",
+  "text": "Marlene Focken (55), Osterlund — bleibt auch bei Ausfällen um Mitternacht ruhig",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "3 · FGr Notversorgung/Notinstandsetzung",
+   "Erweiterter Kern"
+  ],
+  "zeile": 89,
+  "art": "text"
+ },
+ {
+  "name": "Manfred Piepgras",
+  "alter": 56,
+  "rolle": "Gruppenführer",
+  "text": "Klempnermeister in Nesborg. Hochgewachsen, schütteres graues Haar, tiefe Falten um die Augen. Führt die Gruppe seit acht Jahren.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "4 · FGr Wasserschaden/Pumpen",
+   "Harter Kern"
+  ],
+  "zeile": 97,
+  "art": "prosa"
+ },
+ {
+  "name": "Corinna Sönksen",
+  "alter": 41,
+  "rolle": "Truppführerin",
+  "text": "Gärtnerin in Frederikskoog. Kräftig, kurzes braunes Haar, sommersprossiges Gesicht. Kennt jede Pumpe im Bestand am Geräusch.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "4 · FGr Wasserschaden/Pumpen",
+   "Harter Kern"
+  ],
+  "zeile": 99,
+  "art": "prosa"
+ },
+ {
+  "name": "Udo Quandt",
+  "alter": 49,
+  "rolle": "Maschinist",
+  "text": "Hausmeister an der Gesamtschule Reetum. Mittelgroß, Halbglatze, ruhiges Auftreten. Fährt den MLW 4 und den LKW LBW gleich sicher.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "4 · FGr Wasserschaden/Pumpen",
+   "Harter Kern"
+  ],
+  "zeile": 101,
+  "art": "prosa"
+ },
+ {
+  "name": "Heidrun Tadsen",
+  "alter": 33,
+  "rolle": "Helferin",
+  "text": "Physiotherapeutin in Sandhörn. Schlank, dunkler Pferdeschwanz, energischer Blick. War beim Hochwasser vor einigen Jahren als Anwohnerin betroffen und trat danach ein. Ansprechpartnerin im Verband nach schweren Einsätzen.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "4 · FGr Wasserschaden/Pumpen",
+   "Harter Kern"
+  ],
+  "zeile": 103,
+  "art": "prosa"
+ },
+ {
+  "name": "Viktor Berndsen",
+  "alter": 27,
+  "rolle": "Helfer",
+  "text": "Rohrleger, Geselle in einem Betrieb in Langby. Drahtig, blondes Haar kurz geschoren, unauffälliges Gesicht. Ist bei jeder Übung als Erster im Wasser.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "4 · FGr Wasserschaden/Pumpen",
+   "Harter Kern"
+  ],
+  "zeile": 105,
+  "art": "prosa"
+ },
+ {
+  "name": "Hinnerk Sanders",
+  "alter": 41,
+  "rolle": "Holtum — riecht eine undichte Leitung förmlich",
+  "text": "Hinnerk Sanders (41), Holtum — riecht eine undichte Leitung förmlich",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "4 · FGr Wasserschaden/Pumpen",
+   "Erweiterter Kern"
+  ],
+  "zeile": 109,
+  "art": "text"
+ },
+ {
+  "name": "Jytte Grothmann",
+  "alter": 34,
+  "rolle": "Bakendorp — packt am schnellsten von allen die Schläuche",
+  "text": "Jytte Grothmann (34), Bakendorp — packt am schnellsten von allen die Schläuche",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "4 · FGr Wasserschaden/Pumpen",
+   "Erweiterter Kern"
+  ],
+  "zeile": 110,
+  "art": "text"
+ },
+ {
+  "name": "Claas Wille",
+  "alter": 49,
+  "rolle": "Frederikskoog — kennt jede Kellerüberschwemmung im Kreis seit Jahren",
+  "text": "Claas Wille (49), Frederikskoog — kennt jede Kellerüberschwemmung im Kreis seit Jahren",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "4 · FGr Wasserschaden/Pumpen",
+   "Erweiterter Kern"
+  ],
+  "zeile": 111,
+  "art": "text"
+ },
+ {
+  "name": "Anke Riedel",
+  "alter": 38,
+  "rolle": "Nesborg — bringt immer Kaffee mit",
+  "text": "Anke Riedel (38), Nesborg — bringt immer Kaffee mit",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "4 · FGr Wasserschaden/Pumpen",
+   "Erweiterter Kern"
+  ],
+  "zeile": 112,
+  "art": "text"
+ },
+ {
+  "name": "Ove Schult",
+  "alter": 44,
+  "rolle": "Sandhörn — ist der Erste am Fahrzeug",
+  "text": "Ove Schult (44), Sandhörn — ist der Erste am Fahrzeug",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "4 · FGr Wasserschaden/Pumpen",
+   "Erweiterter Kern"
+  ],
+  "zeile": 113,
+  "art": "text"
+ },
+ {
+  "name": "Dietmar Freytag",
+  "alter": 52,
+  "rolle": "Gruppenführer",
+  "text": "Bootsbauer in Sandhörn, eigene Werkstatt. Groß, sehnig, braungebranntes Gesicht. Führt die Gruppe seit sieben Jahren und kennt jede Untiefe im Westersund aus dem Kopf.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "5 · FGr Wassergefahren",
+   "Harter Kern"
+  ],
+  "zeile": 121,
+  "art": "prosa"
+ },
+ {
+  "name": "Corinna Gronwald",
+  "alter": 38,
+  "rolle": "Truppführerin",
+  "text": "Berufsschifferin, fährt für ein Speditionsunternehmen auf dem Lundsee. Kräftig, kurzes dunkelblondes Haar, ruhige Stimme. Steuert den LKW-Ladekran so präzise wie ihr eigenes Schiff.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "5 · FGr Wassergefahren",
+   "Harter Kern"
+  ],
+  "zeile": 123,
+  "art": "prosa"
+ },
+ {
+  "name": "Guido Krohn",
+  "alter": 45,
+  "rolle": "Maschinist",
+  "text": "Motorenschlosser in Nesborg. Untersetzt, Glatze, kräftige Unterarme. Wartet die Außenborder des MzAB in seiner Freizeit, obwohl das niemand von ihm verlangt.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "5 · FGr Wassergefahren",
+   "Harter Kern"
+  ],
+  "zeile": 125,
+  "art": "prosa"
+ },
+ {
+  "name": "Edda Neumann",
+  "alter": 29,
+  "rolle": "Helferin",
+  "text": "Studiert Wasserbau, pendelt zur Hochschule für Ozeanografie. Schlank, hellbraunes Haar zum Zopf, aufmerksamer Blick. War beim ersten Übungstag sofort Feuer und Flamme. Leitet die Jugendgruppe.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "5 · FGr Wassergefahren",
+   "Harter Kern"
+  ],
+  "zeile": 127,
+  "art": "prosa"
+ },
+ {
+  "name": "Peter Clausen",
+  "alter": 41,
+  "rolle": "Helfer",
+  "text": "Fischer in Bakendorp. Kräftig, wettergegerbtes Gesicht, graue Bartstoppeln. Kennt jede Strömung um die Insel.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "5 · FGr Wassergefahren",
+   "Harter Kern"
+  ],
+  "zeile": 129,
+  "art": "prosa"
+ },
+ {
+  "name": "Ursula Dircks",
+  "alter": 34,
+  "rolle": "Helferin",
+  "text": "Rettungsschwimmerin, arbeitet im Thermalbad Nesborg. Drahtig, dunkles kurzes Haar, konzentrierter Blick. Ist bei jeder Wasserübung als Erste im Anzug.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "5 · FGr Wassergefahren",
+   "Harter Kern"
+  ],
+  "zeile": 131,
+  "art": "prosa"
+ },
+ {
+  "name": "Jarne Prien",
+  "alter": 29,
+  "rolle": "Bakendorp — springt als Erster ins kalte Wasser",
+  "text": "Jarne Prien (29), Bakendorp — springt als Erster ins kalte Wasser",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "5 · FGr Wassergefahren",
+   "Erweiterter Kern"
+  ],
+  "zeile": 135,
+  "art": "text"
+ },
+ {
+  "name": "Wibke Ricklefs",
+  "alter": 45,
+  "rolle": "Sandhörn — kennt jede Boje im Westersund",
+  "text": "Wibke Ricklefs (45), Sandhörn — kennt jede Boje im Westersund",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "5 · FGr Wassergefahren",
+   "Erweiterter Kern"
+  ],
+  "zeile": 136,
+  "art": "text"
+ },
+ {
+  "name": "Timo Meints",
+  "alter": 37,
+  "rolle": "Nesborg — fährt den Kran auch bei Wellengang ruhig",
+  "text": "Timo Meints (37), Nesborg — fährt den Kran auch bei Wellengang ruhig",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "5 · FGr Wassergefahren",
+   "Erweiterter Kern"
+  ],
+  "zeile": 137,
+  "art": "text"
+ },
+ {
+  "name": "Ilka Hamkens",
+  "alter": 32,
+  "rolle": "Frederikskoog — packt den Bootsanhänger schneller als jeder andere",
+  "text": "Ilka Hamkens (32), Frederikskoog — packt den Bootsanhänger schneller als jeder andere",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "5 · FGr Wassergefahren",
+   "Erweiterter Kern"
+  ],
+  "zeile": 138,
+  "art": "text"
+ },
+ {
+  "name": "Karl-Erik Habben",
+  "alter": 50,
+  "rolle": "Langby — hat für jeden Knoten den richtigen Namen",
+  "text": "Karl-Erik Habben (50), Langby — hat für jeden Knoten den richtigen Namen",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "5 · FGr Wassergefahren",
+   "Erweiterter Kern"
+  ],
+  "zeile": 139,
+  "art": "text"
+ },
+ {
+  "name": "Rieke Eilts",
+  "alter": 26,
+  "rolle": "Holtum — fragt immer als Erste nach",
+  "text": "Rieke Eilts (26), Holtum — fragt immer als Erste nach, was noch fehlt",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "5 · FGr Wassergefahren",
+   "Erweiterter Kern"
+  ],
+  "zeile": 140,
+  "art": "text"
+ },
+ {
+  "name": "Karl-Heinz Jessen",
+  "alter": 58,
+  "rolle": "Gruppenführer",
+  "text": "Berufstaucher, arbeitet für die Werft in Norderhavn. Breit, kahl, ruhige Hände. Führt die Gruppe seit zwölf Jahren und war schon tauchen, bevor es beim THW eine eigene Fachgruppe dafür gab.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "6 · FGr Bergungstaucher",
+   "Harter Kern"
+  ],
+  "zeile": 148,
+  "art": "prosa"
+ },
+ {
+  "name": "Britt-Marie Ockens",
+  "alter": 36,
+  "rolle": "Truppführerin",
+  "text": "Bootsführerin bei der WSA-Dienststelle. Mittelgroß, kurzes dunkles Haar, wettergegerbte Haut. Kennt den Grund des Westersunds besser als die meisten die Oberfläche.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "6 · FGr Bergungstaucher",
+   "Harter Kern"
+  ],
+  "zeile": 150,
+  "art": "prosa"
+ },
+ {
+  "name": "Volkmar Wilkens",
+  "alter": 44,
+  "rolle": "Maschinist",
+  "text": "Schlosser in Sandhörn. Kräftig, graue Koteletten, ruhiger Blick. Wartet den Kompressor des TKW selbst, obwohl er dafür keine Ausbildung hat — nur Geduld.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "6 · FGr Bergungstaucher",
+   "Harter Kern"
+  ],
+  "zeile": 152,
+  "art": "prosa"
+ },
+ {
+  "name": "Franka Reimers-Ohlsen",
+  "alter": 31,
+  "rolle": "Helferin",
+  "text": "Meeresbiologin an der Hochschule für Ozeanografie. Schlank, blonde kurze Locken, konzentriertes Gesicht. Verbindet Forschung und Fachgruppe, ohne dass eins das andere stört.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "6 · FGr Bergungstaucher",
+   "Harter Kern"
+  ],
+  "zeile": 154,
+  "art": "prosa"
+ },
+ {
+  "name": "Gonne Nissen",
+  "alter": 52,
+  "rolle": "Helfer",
+  "text": "Fischer in Bakendorp. Untersetzt, sonnengegerbtes Gesicht, wortkarg. Taucht seit Jahrzehnten unter seinem eigenen Kutter, bevor er es beim THW gelernt hat.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "6 · FGr Bergungstaucher",
+   "Harter Kern"
+  ],
+  "zeile": 156,
+  "art": "prosa"
+ },
+ {
+  "name": "Marten Kruse",
+  "alter": 43,
+  "rolle": "Sandhörn — taucht auch bei schlechter Sicht ohne zu zögern",
+  "text": "Marten Kruse (43), Sandhörn — taucht auch bei schlechter Sicht ohne zu zögern",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "6 · FGr Bergungstaucher",
+   "Erweiterter Kern"
+  ],
+  "zeile": 160,
+  "art": "text"
+ },
+ {
+  "name": "Gesa Lüders",
+  "alter": 35,
+  "rolle": "Bakendorp — packt die Ausrüstung so",
+  "text": "Gesa Lüders (35), Bakendorp — packt die Ausrüstung so, dass nichts klappert",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "6 · FGr Bergungstaucher",
+   "Erweiterter Kern"
+  ],
+  "zeile": 161,
+  "art": "text"
+ },
+ {
+  "name": "Jörn Ubben",
+  "alter": 48,
+  "rolle": "Nesborg — prüft jede Flasche zweimal",
+  "text": "Jörn Ubben (48), Nesborg — prüft jede Flasche zweimal",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "6 · FGr Bergungstaucher",
+   "Erweiterter Kern"
+  ],
+  "zeile": 162,
+  "art": "text"
+ },
+ {
+  "name": "Siegfried Böttger",
+  "alter": 55,
+  "rolle": "Gruppenführer",
+  "text": "Baumaschinenführer, arbeitet für ein Tiefbauunternehmen in Reetum. Breite Schultern, kurzgeschorenes graues Haar, ruhige Bewegungen. Führt die Gruppe seit fünf Jahren und fährt den Radlader so, als wäre er ein Teil davon. Zugleich THW-Fachberater Bau und Statik für den ganzen Kreis. Er wird geholt, wenn nach einem Schaden die Frage ist, ob ein Gebäude noch steht, etwa nach einem Brand.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "7 · FGr Räumen",
+   "Harter Kern"
+  ],
+  "zeile": 170,
+  "art": "prosa"
+ },
+ {
+  "name": "Marion Steenbock",
+  "alter": 43,
+  "rolle": "Truppführerin",
+  "text": "Bauingenieurin bei der Kreisverwaltung. Mittelgroß, dunkles Haar zum Knoten, konzentrierte Miene. Beurteilt einsturzgefährdete Gebäude, bevor jemand anders überhaupt hinschaut.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "7 · FGr Räumen",
+   "Harter Kern"
+  ],
+  "zeile": 172,
+  "art": "prosa"
+ },
+ {
+  "name": "Wendelin Schierhorn",
+  "alter": 39,
+  "rolle": "Maschinist",
+  "text": "Landmaschinenmechaniker in Osterlund. Kräftig, sonnengegerbtes Gesicht, ruhige Hände. Wartet Radlader und Gabelstapler gleichermaßen genau.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "7 · FGr Räumen",
+   "Harter Kern"
+  ],
+  "zeile": 174,
+  "art": "prosa"
+ },
+ {
+  "name": "Gudrun Wiechmann",
+  "alter": 48,
+  "rolle": "Helferin",
+  "text": "Bauunternehmerin, eigener Kleinbetrieb in Holtum. Drahtig, kurzes graumeliertes Haar, energischer Blick. Ist die Einzige der Gruppe, die den kleinen Radlader lieber fährt als den großen.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "7 · FGr Räumen",
+   "Harter Kern"
+  ],
+  "zeile": 176,
+  "art": "prosa"
+ },
+ {
+  "name": "Ferdi Volquardsen",
+  "alter": 34,
+  "rolle": "Helfer",
+  "text": "Zimmerer in Langby. Groß, dunkler Vollbart, ruhiges Auftreten. Stützt jede Wand, als wäre es sein eigenes Haus. Hilft in der Jugendgruppe.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "7 · FGr Räumen",
+   "Harter Kern"
+  ],
+  "zeile": 178,
+  "art": "prosa"
+ },
+ {
+  "name": "Broder Freerks",
+  "alter": 52,
+  "rolle": "Osterlund — schätzt jedes Gewicht auf Anhieb richtig",
+  "text": "Broder Freerks (52), Osterlund — schätzt jedes Gewicht auf Anhieb richtig",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "7 · FGr Räumen",
+   "Erweiterter Kern"
+  ],
+  "zeile": 182,
+  "art": "text"
+ },
+ {
+  "name": "Hanne Thies",
+  "alter": 40,
+  "rolle": "Reetum — fährt den Gabelstapler fast blind",
+  "text": "Hanne Thies (40), Reetum — fährt den Gabelstapler fast blind",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "7 · FGr Räumen",
+   "Erweiterter Kern"
+  ],
+  "zeile": 183,
+  "art": "text"
+ },
+ {
+  "name": "Jes Uken",
+  "alter": 31,
+  "rolle": "Bakendorp — ist bei jeder Übung der Ruhigste",
+  "text": "Jes Uken (31), Bakendorp — ist bei jeder Übung der Ruhigste",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "7 · FGr Räumen",
+   "Erweiterter Kern"
+  ],
+  "zeile": 184,
+  "art": "text"
+ },
+ {
+  "name": "Christel Willms",
+  "alter": 57,
+  "rolle": "Sandhörn — merkt sich jede Ersatzteilnummer",
+  "text": "Christel Willms (57), Sandhörn — merkt sich jede Ersatzteilnummer",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "7 · FGr Räumen",
+   "Erweiterter Kern"
+  ],
+  "zeile": 185,
+  "art": "text"
+ },
+ {
+  "name": "Pay Krögel",
+  "alter": 50,
+  "rolle": "Gruppenführer",
+  "text": "Baggerfahrer, selbstständig mit eigenem Fuhrpark in Sandhörn. Kräftig, kurzer grauer Bart, ruhige Stimme. Führt die Gruppe seit sieben Jahren und fährt den Kipper mit Ladekran, als wäre es sein eigenes Gerät.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "8 · Örtliche Gefahrenabwehr",
+   "Harter Kern"
+  ],
+  "zeile": 193,
+  "art": "prosa"
+ },
+ {
+  "name": "Gönke Speckmann",
+  "alter": 37,
+  "rolle": "Truppführerin",
+  "text": "Elektrikerin, arbeitet für die Stadtwerke Reetum. Schlank, dunkelblondes Haar zum Zopf, konzentrierter Blick. Verantwortet das Beleuchtungsfahrzeug und kennt jeden Handgriff am Lichtmast im Dunkeln.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "8 · Örtliche Gefahrenabwehr",
+   "Harter Kern"
+  ],
+  "zeile": 195,
+  "art": "prosa"
+ },
+ {
+  "name": "Sievert Zöllner",
+  "alter": 44,
+  "rolle": "Truppführer",
+  "text": "Fischer in Bakendorp, fährt nebenbei Aushilfen auf fremden Kuttern. Untersetzt, wettergegerbtes Gesicht, ruhige Hände. Verantwortet Schaluppe und Schlauchboot gleichermaßen.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "8 · Örtliche Gefahrenabwehr",
+   "Harter Kern"
+  ],
+  "zeile": 197,
+  "art": "prosa"
+ },
+ {
+  "name": "Ede Hufschmidt",
+  "alter": 41,
+  "rolle": "Maschinist",
+  "text": "Landmaschinenmechaniker in Holtum. Groß, sonnengegerbtes Gesicht, kräftige Hände. Fährt den Unimog, als wäre er damit aufgewachsen.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "8 · Örtliche Gefahrenabwehr",
+   "Harter Kern"
+  ],
+  "zeile": 199,
+  "art": "prosa"
+ },
+ {
+  "name": "Marga Kalkmann",
+  "alter": 46,
+  "rolle": "Helferin",
+  "text": "Straßenbauerin, arbeitet für den Kreis. Kräftig, kurzes graues Haar, energischer Gang. Kennt das THV-Kombi besser als mancher sein eigenes Auto.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "8 · Örtliche Gefahrenabwehr",
+   "Harter Kern"
+  ],
+  "zeile": 201,
+  "art": "prosa"
+ },
+ {
+  "name": "Wendelin Schotte",
+  "alter": 28,
+  "rolle": "Helfer",
+  "text": "Zimmerer-Geselle in Frederikskoog. Drahtig, dunkler Bart, ruhiges Auftreten. Ist bei jeder Übung als Erster startklar.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "8 · Örtliche Gefahrenabwehr",
+   "Harter Kern"
+  ],
+  "zeile": 203,
+  "art": "prosa"
+ },
+ {
+  "name": "Volkmar Küper",
+  "alter": 55,
+  "rolle": "Helfer",
+  "text": "Ruheständler, war bis zur Rente Kranführer im Hafen von Norderhavn. Untersetzt, grauer Schnauzer, bedächtige Bewegungen. Bringt vierzig Jahre Erfahrung mit schwerem Gerät mit, ohne es je zu betonen.",
+  "band": "Personenband_THW",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "8 · Örtliche Gefahrenabwehr",
+   "Harter Kern"
+  ],
+  "zeile": 205,
+  "art": "prosa"
+ },
+ {
+  "name": "Nis Onnen",
+  "alter": 34,
+  "rolle": "Frederikskoog — hat für jedes Fahrzeug einen Spitznamen",
+  "text": "Nis Onnen (34), Frederikskoog — hat für jedes Fahrzeug einen Spitznamen",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "8 · Örtliche Gefahrenabwehr",
+   "Erweiterter Kern"
+  ],
+  "zeile": 209,
+  "art": "text"
+ },
+ {
+  "name": "Gisa Peters",
+  "alter": 46,
+  "rolle": "Langby — packt am Ende immer noch eine Kiste extra ein",
+  "text": "Gisa Peters (46), Langby — packt am Ende immer noch eine Kiste extra ein",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "8 · Örtliche Gefahrenabwehr",
+   "Erweiterter Kern"
+  ],
+  "zeile": 210,
+  "art": "text"
+ },
+ {
+  "name": "Jörgen Tychsen",
+  "alter": 28,
+  "rolle": "Holtum — ist als Letzter startklar",
+  "text": "Jörgen Tychsen (28), Holtum — ist als Letzter startklar, aber nie zu spät",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "8 · Örtliche Gefahrenabwehr",
+   "Erweiterter Kern"
+  ],
+  "zeile": 211,
+  "art": "text"
+ },
+ {
+  "name": "Bärbel Wessels",
+  "alter": 51,
+  "rolle": "Nesborg — kennt jede Ersatzlampe im Regal",
+  "text": "Bärbel Wessels (51), Nesborg — kennt jede Ersatzlampe im Regal",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "8 · Örtliche Gefahrenabwehr",
+   "Erweiterter Kern"
+  ],
+  "zeile": 212,
+  "art": "text"
+ },
+ {
+  "name": "Egon Freerks",
+  "alter": 61,
+  "rolle": "Osterlund — war schon dabei",
+  "text": "Egon Freerks (61), Osterlund — war schon dabei, als es die Gruppe noch nicht gab",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "8 · Örtliche Gefahrenabwehr",
+   "Erweiterter Kern"
+  ],
+  "zeile": 213,
+  "art": "text"
+ },
+ {
+  "name": "Traute Loose",
+  "alter": 39,
+  "rolle": "Sandhörn — hält bei jedem Wetter durch",
+  "text": "Traute Loose (39), Sandhörn — hält bei jedem Wetter durch",
+  "band": "Personenband_THW",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband THW Kreisverband Lundharde",
+   "8 · Örtliche Gefahrenabwehr",
+   "Erweiterter Kern"
+  ],
+  "zeile": 214,
   "art": "text"
  },
  {
@@ -20627,30 +21271,285 @@
   "name": "Aike Bohnsack",
   "alter": 47,
   "rolle": "Wachleiterin",
-  "text": "Mittelgroß, kräftig, dunkelblondes Haar zum Zopf. Verheiratet, zwei Kinder. Fährt selbst noch Schichten, weil sie sonst „das Gefühl für die Lage verliert\" — ihr Satz, den inzwischen alle zitieren.",
+  "text": "Rettungswache Reetum",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "Personal",
+  "abschnitt": "Aufstellung",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "02 · Die Rettungswache Reetum",
-   "Personal"
+   "6 · Personal",
+   "Aufstellung"
   ],
-  "zeile": 49,
+  "zeile": 214,
+  "art": "tabelle"
+ },
+ {
+  "name": "Rieke Ohlrogge",
+  "alter": 37,
+  "rolle": "Notfallsanitäterin",
+  "text": "Rettungswache Reetum · Gruppenführerin der Freiwilligen Feuerwehr",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 215,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jonas Wieck",
+  "alter": 29,
+  "rolle": "Notfallsanitäter",
+  "text": "Rettungswache Reetum",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 216,
+  "art": "tabelle"
+ },
+ {
+  "name": "Sigrid Kalfack",
+  "alter": 58,
+  "rolle": "Transportzentrale",
+  "text": "Rettungswache Reetum",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 217,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jutta Rathmann",
+  "alter": 46,
+  "rolle": "Notfallsanitäterin",
+  "text": "Rettungswache Reetum · Organisatorische Leiterin",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 218,
+  "art": "tabelle"
+ },
+ {
+  "name": "Nadine Köster",
+  "alter": 45,
+  "rolle": "Wachleiterin",
+  "text": "Rettungswache Nesborg",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 219,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ralf Tietjen",
+  "alter": 52,
+  "rolle": "Notfallsanitäter",
+  "text": "Rettungswache Nesborg · Organisatorischer Leiter, Freiwillige Feuerwehr",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 220,
+  "art": "tabelle"
+ },
+ {
+  "name": "Dr. Christiane Ziemer",
+  "alter": 52,
+  "rolle": "Leitende Notärztin",
+  "text": "Klinikum Reetum · Anästhesiologie, Notfallmedizin",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 221,
+  "art": "tabelle"
+ },
+ {
+  "name": "Dr. Bernhard Oltmann",
+  "alter": 47,
+  "rolle": "Leitender Notarzt",
+  "text": "Klinikum Reetum · Innere Medizin, Notfallmedizin",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 222,
+  "art": "tabelle"
+ },
+ {
+  "name": "Andrea Schmidt",
+  "alter": 43,
+  "rolle": "Standortleiterin",
+  "text": "Wasserrettung Reetum",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 223,
+  "art": "tabelle"
+ },
+ {
+  "name": "Julia Weber",
+  "alter": 26,
+  "rolle": "Rettungsschwimmerin",
+  "text": "Wasserrettung Reetum",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 224,
+  "art": "tabelle"
+ },
+ {
+  "name": "Daniel Becker",
+  "alter": 24,
+  "rolle": "Rettungsschwimmer",
+  "text": "Wasserrettung Reetum · macht den Rettungssanitäter",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 225,
+  "art": "tabelle"
+ },
+ {
+  "name": "Markus Fischer",
+  "alter": 39,
+  "rolle": "Standortleiter",
+  "text": "Wasserrettung Nesborg · Berufstaucher",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 226,
+  "art": "tabelle"
+ },
+ {
+  "name": "Stefanie Koch",
+  "alter": 29,
+  "rolle": "Rettungsschwimmerin",
+  "text": "Wasserrettung Nesborg",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 227,
+  "art": "tabelle"
+ },
+ {
+  "name": "Oliver Richter",
+  "alter": 31,
+  "rolle": "Rettungsschwimmer",
+  "text": "Wasserrettung Nesborg",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 228,
+  "art": "tabelle"
+ },
+ {
+  "name": "Michaela Klein",
+  "alter": 35,
+  "rolle": "Wasserretterin",
+  "text": "Wasserrettung Bakendorp",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 229,
+  "art": "tabelle"
+ },
+ {
+  "name": "Robert Wolf",
+  "alter": 52,
+  "rolle": "Wasserretter",
+  "text": "Wasserrettung Bakendorp",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Aufstellung",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Aufstellung"
+  ],
+  "zeile": 230,
+  "art": "tabelle"
+ },
+ {
+  "name": "Aike Bohnsack",
+  "alter": 47,
+  "rolle": "Wachleiterin",
+  "text": "Mittelgroß, kräftig, dunkelblondes Haar zum Zopf. Verheiratet, zwei Kinder. Fährt selbst noch Schichten, weil sie sonst „das Gefühl für die Lage verliert\" — ihr Satz, den inzwischen alle zitieren.",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Rettungswache Reetum",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Rettungswache Reetum"
+  ],
+  "zeile": 234,
   "art": "prosa"
  },
  {
   "name": "Rieke Ohlrogge",
   "alter": 37,
   "rolle": "Notfallsanitäterin",
-  "text": "Führt zugleich als Gruppenführerin Zug 3 der Freiwilligen Feuerwehr; einer der wenigen Menschen in Reetum, die beide Seiten von innen kennen.",
+  "text": "Mittelgroß, kastanienbraunes Haar, sehr ruhige Stimme. Ledig. Zugleich Gruppenführerin im Zug 3 der Freiwilligen Feuerwehr, einer der wenigen Menschen in Reetum, die beide Seiten von innen kennen. Fährt gelegentlich in Nesborg mit, wenn dort Personal fehlt.",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "Personal",
+  "abschnitt": "Rettungswache Reetum",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "02 · Die Rettungswache Reetum",
-   "Personal"
+   "6 · Personal",
+   "Rettungswache Reetum"
   ],
-  "zeile": 51,
+  "zeile": 236,
   "art": "prosa"
  },
  {
@@ -20659,13 +21558,13 @@
   "rolle": "Notfallsanitäter",
   "text": "Groß, schmal, sehr ruhige Stimme. Ledig, wohnt im Kaiviertel. Fährt am liebsten Nachtschicht und kennt jede Hausnummer im Speicherviertel, weil dort nachts am meisten passiert.",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "Personal",
+  "abschnitt": "Rettungswache Reetum",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "02 · Die Rettungswache Reetum",
-   "Personal"
+   "6 · Personal",
+   "Rettungswache Reetum"
   ],
-  "zeile": 53,
+  "zeile": 238,
   "art": "prosa"
  },
  {
@@ -20674,13 +21573,28 @@
   "rolle": "Transportzentrale",
   "text": "Klein, energisch, Lesebrille im Haar. Disponiert die Krankentransporte seit zweiundzwanzig Jahren und weiß bei jedem Anrufer, welche Treppe ihn erwartet.",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "Personal",
+  "abschnitt": "Rettungswache Reetum",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "02 · Die Rettungswache Reetum",
-   "Personal"
+   "6 · Personal",
+   "Rettungswache Reetum"
   ],
-  "zeile": 55,
+  "zeile": 240,
+  "art": "prosa"
+ },
+ {
+  "name": "Jutta Rathmann",
+  "alter": 46,
+  "rolle": "Notfallsanitäterin und Organisatorische Leiterin",
+  "text": "Seit vierzehn Jahren im Dienst, Führungsausbildung an der Landesfeuerwehrschule. Fährt normal Schicht und ist im Wechsel in Rufbereitschaft. Ihr First Responder 0/10-1 steht bei ihr zu Hause.",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Rettungswache Reetum",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Rettungswache Reetum"
+  ],
+  "zeile": 242,
   "art": "prosa"
  },
  {
@@ -20689,99 +21603,103 @@
   "rolle": "",
   "text": "vom Hauptamt der Feuerwehr springt ein, wenn hier jemand fehlt.",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "Personal",
+  "abschnitt": "Rettungswache Reetum",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "02 · Die Rettungswache Reetum",
-   "Personal"
+   "6 · Personal",
+   "Rettungswache Reetum"
   ],
-  "zeile": 57,
+  "zeile": 244,
   "art": "prosa"
  },
  {
   "name": "Nadine Köster",
   "alter": 45,
   "rolle": "Wachleitung",
-  "text": "Drahtig, sehnig, läuft Marathon und redet nicht darüber. Lebt mit ihrer Frau und deren Sohn im Sülzviertel. Warm im Umgang, misstrauisch gegenüber allem, was von oben kommt. Hat vor sechs Jahren durchgesetzt, dass die Wache im Feuerwehrhaus bleibt statt an den Stadtrand zu ziehen — offiziell wegen der Fahrzeit über die Herrenbrücke, tatsächlich, weil sie ihre Leute nicht von der Wehr trennen wollte.",
+  "text": "Drahtig, sehnig, läuft Marathon und redet nicht darüber. Lebt mit ihrer Frau und deren Sohn im Sülzviertel. Warm im Umgang, misstrauisch gegenüber allem, was von oben kommt. Hat durchgesetzt, dass die Wache im Feuerwehrhaus bleibt.",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "Personal",
+  "abschnitt": "Rettungswache Nesborg",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "03 · Die Rettungswache Nesborg",
-   "Personal"
+   "6 · Personal",
+   "Rettungswache Nesborg"
   ],
-  "zeile": 100,
+  "zeile": 248,
   "art": "prosa"
- },
- {
-  "name": "Rieke Ohlrogge",
-  "alter": 37,
-  "rolle": "",
-  "text": "aus Reetum fährt gelegentlich hierüber, wenn Personal fehlt; umgekehrt springt Nesborger Personal in Reetum ein.",
-  "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "Personal",
-  "kopf": [
-   "Rettungsdienst der Lundharde",
-   "03 · Die Rettungswache Nesborg",
-   "Personal"
-  ],
-  "zeile": 102,
-  "art": "prosa"
- },
- {
-  "name": "Jutta Rathmann",
-  "alter": 46,
-  "rolle": "",
-  "text": "OrgL — Organisatorische Leitung Rettungsdienst: Jutta Rathmann (46) und Ralf Tietjen (52), im Wechsel, beide in einem BMW X3 xDrive20d (Compoint) als „First Responder/KdoW\", Kennung 0/10-1 und 0/10-2.",
-  "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "05 · Führung",
-  "kopf": [
-   "Rettungsdienst der Lundharde",
-   "05 · Führung"
-  ],
-  "zeile": 135,
-  "art": "text"
  },
  {
   "name": "Ralf Tietjen",
   "alter": 52,
-  "rolle": "im Wechsel",
-  "text": "OrgL — Organisatorische Leitung Rettungsdienst: Jutta Rathmann (46) und Ralf Tietjen (52), im Wechsel, beide in einem BMW X3 xDrive20d (Compoint) als „First Responder/KdoW\", Kennung 0/10-1 und 0/10-2.",
+  "rolle": "Notfallsanitäter und Organisatorischer Leiter",
+  "text": "Seit dreißig Jahren in der Nesborger Wehr, bei ihm kommen Rettungsdienst und Feuerwehr in einer Person zusammen. Sein First Responder 0/10-2 steht bei ihm zu Hause.",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "05 · Führung",
+  "abschnitt": "Rettungswache Nesborg",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "05 · Führung"
+   "6 · Personal",
+   "Rettungswache Nesborg"
   ],
-  "zeile": 135,
-  "art": "text"
+  "zeile": 250,
+  "art": "prosa"
  },
  {
-  "name": "Christiane Ziemer",
+  "name": "Dr. Christiane Ziemer",
   "alter": 52,
-  "rolle": "Anästhesie",
-  "text": "Christiane Ziemer (52), Anästhesie, und Dr.",
+  "rolle": "Leitende Notärztin",
+  "text": "Fachärztin für Anästhesiologie am Reetumer Klinikum, seit achtzehn Jahren im Notarztdienst.",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "05 · Führung",
+  "abschnitt": "Leitende Notärzte",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "05 · Führung"
+   "6 · Personal",
+   "Leitende Notärzte"
   ],
-  "zeile": 137,
+  "zeile": 254,
+  "art": "prosa"
+ },
+ {
+  "name": "Dr. Christiane Ziemer",
+  "alter": 52,
+  "rolle": "Leitende Notärztin",
+  "text": "Christiane Ziemer (52), Leitende Notärztin. Fachärztin für Anästhesiologie am Reetumer Klinikum, seit achtzehn Jahren im Notarztdienst.",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Leitende Notärzte",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Leitende Notärzte"
+  ],
+  "zeile": 254,
   "art": "text"
  },
  {
-  "name": "Bernhard Oltmann",
+  "name": "Dr. Bernhard Oltmann",
   "alter": 47,
-  "rolle": "Innere Medizin",
-  "text": "Bernhard Oltmann (47), Innere Medizin.",
+  "rolle": "Leitender Notarzt",
+  "text": "Facharzt für Innere Medizin, ebenfalls am Klinikum, fährt das NEF im Wechsel.",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "05 · Führung",
+  "abschnitt": "Leitende Notärzte",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "05 · Führung"
+   "6 · Personal",
+   "Leitende Notärzte"
   ],
-  "zeile": 137,
+  "zeile": 256,
+  "art": "prosa"
+ },
+ {
+  "name": "Dr. Bernhard Oltmann",
+  "alter": 47,
+  "rolle": "Leitender Notarzt",
+  "text": "Bernhard Oltmann (47), Leitender Notarzt. Facharzt für Innere Medizin, ebenfalls am Klinikum, fährt das NEF im Wechsel.",
+  "band": "Rettungsdienst_der_Lundharde",
+  "abschnitt": "Leitende Notärzte",
+  "kopf": [
+   "Rettungsdienst der Lundharde",
+   "6 · Personal",
+   "Leitende Notärzte"
+  ],
+  "zeile": 256,
   "art": "text"
  },
  {
@@ -20790,13 +21708,13 @@
   "rolle": "Standortleiterin Reetum",
   "text": "Mittelgroß, athletisch, dunkler Pferdeschwanz. Hauptamtlich beim DRK, vorher Rettungsschwimmerin im Verein. Verheiratet, ein Kind. Kennt jede Sandbank vor dem Yachthafen und weiß, wann die Strömung kippt.",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "Personal",
+  "abschnitt": "DRK-Wasserrettung",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "06 · DRK-Wasserrettung",
-   "Personal"
+   "6 · Personal",
+   "DRK-Wasserrettung"
   ],
-  "zeile": 182,
+  "zeile": 260,
   "art": "prosa"
  },
  {
@@ -20805,13 +21723,13 @@
   "rolle": "Standortleiter Nesborg",
   "text": "Breit, kahl, ruhige Stimme. Geschieden, ein Sohn im Wechselmodell. War zehn Jahre Berufstaucher auf See, bevor er an Land ging.",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "Personal",
+  "abschnitt": "DRK-Wasserrettung",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "06 · DRK-Wasserrettung",
-   "Personal"
+   "6 · Personal",
+   "DRK-Wasserrettung"
   ],
-  "zeile": 184,
+  "zeile": 262,
   "art": "prosa"
  },
  {
@@ -20820,13 +21738,13 @@
   "rolle": "Rettungsschwimmerin Reetum",
   "text": "Klein, drahtig, ständig leicht sonnenverbrannt. Ledig, Studentin der Sportwissenschaft. Schwimmt die Strecke zur Halbinsel und zurück, bevor die Badegäste überhaupt kommen.",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "Personal",
+  "abschnitt": "DRK-Wasserrettung",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "06 · DRK-Wasserrettung",
-   "Personal"
+   "6 · Personal",
+   "DRK-Wasserrettung"
   ],
-  "zeile": 186,
+  "zeile": 264,
   "art": "prosa"
  },
  {
@@ -20835,13 +21753,13 @@
   "rolle": "Rettungsschwimmer Reetum",
   "text": "Groß, schlank, Sommersprossen, nie ohne Sonnencreme. Ledig, macht nebenbei den Rettungssanitäter. Jüngster am Standort, aber der Schnellste im Wasser.",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "Personal",
+  "abschnitt": "DRK-Wasserrettung",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "06 · DRK-Wasserrettung",
-   "Personal"
+   "6 · Personal",
+   "DRK-Wasserrettung"
   ],
-  "zeile": 188,
+  "zeile": 266,
   "art": "prosa"
  },
  {
@@ -20850,13 +21768,13 @@
   "rolle": "Rettungsschwimmerin Nesborg",
   "text": "Mittelgroß, kräftige Schultern, lautes Lachen. Verheiratet, keine Kinder. Beobachtet die Kaikante lieber vom Steg als vom Turm, weil man von dort schneller im Wasser ist.",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "Personal",
+  "abschnitt": "DRK-Wasserrettung",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "06 · DRK-Wasserrettung",
-   "Personal"
+   "6 · Personal",
+   "DRK-Wasserrettung"
   ],
-  "zeile": 190,
+  "zeile": 268,
   "art": "prosa"
  },
  {
@@ -20865,13 +21783,13 @@
   "rolle": "Rettungsschwimmer Nesborg",
   "text": "Untersetzt, ruhiger Blick, tätowierte Unterarme. Ledig. Fährt den WRF-B, als wäre es sein eigenes Auto, und kennt jede Sandbank im Hafenbecken.",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "Personal",
+  "abschnitt": "DRK-Wasserrettung",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "06 · DRK-Wasserrettung",
-   "Personal"
+   "6 · Personal",
+   "DRK-Wasserrettung"
   ],
-  "zeile": 192,
+  "zeile": 270,
   "art": "prosa"
  },
  {
@@ -20880,13 +21798,13 @@
   "rolle": "Bakendorp",
   "text": "Groß, sehnig, wettergegerbtes Gesicht. Verheiratet mit einem der Seenotretter — die beiden sehen sich trotzdem selten, weil sie nie gleichzeitig Dienst haben.",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "Personal",
+  "abschnitt": "DRK-Wasserrettung",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "06 · DRK-Wasserrettung",
-   "Personal"
+   "6 · Personal",
+   "DRK-Wasserrettung"
   ],
-  "zeile": 194,
+  "zeile": 272,
   "art": "prosa"
  },
  {
@@ -20895,13 +21813,13 @@
   "rolle": "Bakendorp",
   "text": "Schwer, grauer Vollbart, humpelt leicht seit einem alten Bootsunfall. Verwitwet. War Fischer, kennt die Strömungen um die Insel besser als jeder Seekartenherausgeber.",
   "band": "Rettungsdienst_der_Lundharde",
-  "abschnitt": "Personal",
+  "abschnitt": "DRK-Wasserrettung",
   "kopf": [
    "Rettungsdienst der Lundharde",
-   "06 · DRK-Wasserrettung",
-   "Personal"
+   "6 · Personal",
+   "DRK-Wasserrettung"
   ],
-  "zeile": 196,
+  "zeile": 274,
   "art": "prosa"
  },
  {

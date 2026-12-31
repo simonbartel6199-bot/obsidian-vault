@@ -10,7 +10,7 @@ organisation: ["[[THW-Kreisverband Lundharde]]"]
 rolle: "Helferin"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW", "Katastrophenschutzbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Heidrun Tadsen
@@ -24,9 +24,11 @@ tags: [lundharde, stichwort, person, entwurf]
 - Physiotherapeutin in Sandhörn
 - Schlank, dunkler Pferdeschwanz, energischer Blick
 - War beim Hochwasser vor einigen Jahren als Anwohnerin betroffen und trat danach ein
+- Ansprechpartnerin im Verband nach schweren Einsätzen
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Sandhörn]]
 
 ## Fundstellen
+- [[Personenband_THW#Harter Kern]]
 - [[Katastrophenschutzbuch_der_Lundharde#FGr Wasserschaden/Pumpen]]

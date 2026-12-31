@@ -7,10 +7,10 @@ aliases: ["LU-P-00767"]
 alter: 55
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Osterlund"
+rolle: "Osterlund — bleibt auch bei Ausfällen um Mitternacht ruhig"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Marlene Focken
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-55 Jahre · Osterlund · THW-Kreisverband Lundharde
+55 Jahre · Osterlund — bleibt auch bei Ausfällen um Mitternacht ruhig · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Marlene Focken (55), Osterlund, bleibt auch bei Ausfällen um Mitternacht ruhig
+- Marlene Focken (55), Osterlund — bleibt auch bei Ausfällen um Mitternacht ruhig
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Osterlund]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#FGr Notversorgung/Notinstandsetzung]]
+- [[Personenband_THW#Erweiterter Kern]]

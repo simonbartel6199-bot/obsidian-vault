@@ -166,7 +166,7 @@ Deichweg 3, Backstein mit Reetdach wie die Wohnhäuser, aus dem frühen 20. Jahr
 
 ### Rettungsdienst
 
-KTW und NEF stehen in der Kirchgasse 28, einen RTW und ein Krankenhaus gibt es nicht. Der KTW ist ein elektrischer WAS 500 E-KTW VSAV auf Iveco eDaily. So muss kein Diesel mit der Fähre kommen. Er bringt Patienten zum Hafen oder zu einer freien Fläche, auf der der Hubschrauber landet.
+KTW und NEF stehen in der Kirchgasse 28, einen RTW und ein Krankenhaus gibt es nicht. Der KTW ist ein elektrischer WAS 500 E-KTW VSAV auf Iveco eDaily. So muss kein Diesel mit der Fähre kommen, auch das NEF fährt elektrisch. Sechs Beschäftigte der Inselverwaltung fahren den KTW, tagsüber im Dienst, nachts in Rufbereitschaft. Das NEF fährt Dr. Christiane Momsen. Der KTW bringt Patienten zum Hafen oder zu einer freien Fläche, auf der der Hubschrauber landet.
 
 Der Hubschrauber fliegt von Sonnenaufgang, frühestens 7 Uhr, bis Sonnenuntergang. Nachts, bei Nebel und bei Sturm bringt der Seenotrettungskreuzer die Patienten hinüber.
 

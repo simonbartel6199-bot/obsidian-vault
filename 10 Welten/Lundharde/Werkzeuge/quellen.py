@@ -38,9 +38,9 @@ ORGANISATIONEN = {
     'Feuerwehr Frederikskoog': ('Buch_der_Kreiswehren', '01 · Frederikskoog'), 'Feuerwehr Langby': ('Buch_der_Kreiswehren', '02 · Langby'),
     'Feuerwehr Sandhörn': ('Buch_der_Kreiswehren', '03 · Sandhörn'), 'Feuerwehr Bakendorp': ('Buch_der_Kreiswehren', '04 · Bakendorp'),
     'Feuerwehr Holtum': ('Buch_der_Kreiswehren', '05 · Holtum'), 'Feuerwehr Osterlund': ('Buch_der_Kreiswehren', '06 · Osterlund'),
-    'THW-Kreisverband Lundharde': ('Katastrophenschutzbuch_der_Lundharde', 'Teil A'),
-    'Rettungswache Reetum': ('Rettungsdienst_der_Lundharde', '02 ·'), 'Rettungswache Nesborg': ('Rettungsdienst_der_Lundharde', '03 ·'),
-    'DRK-Wasserrettung Lundharde': ('Rettungsdienst_der_Lundharde', '06 ·'),
+    'THW-Kreisverband Lundharde': ('Katastrophenschutzbuch_der_Lundharde', None),
+    'Rettungswache Reetum': ('Rettungsdienst_der_Lundharde', 'Rettungswache Reetum'), 'Rettungswache Nesborg': ('Rettungsdienst_der_Lundharde', 'Rettungswache Nesborg'),
+    'DRK-Wasserrettung Lundharde': ('Rettungsdienst_der_Lundharde', 'DRK-Wasserrettung'),
     'Polizeidirektion Reetum': ('Polizeibuch_der_Lundharde', '02 ·'), 'Polizeiwache Nesborg': ('Polizeibuch_der_Lundharde', '03 ·'),
     'Polizeiposten Frederikskoog': ('Polizeibuch_der_Lundharde', '04 ·'),
     'Bundespolizei Norderhavn und Reetum': ('Polizeibuch_der_Lundharde', '05 ·'),
@@ -55,11 +55,17 @@ ORGANISATIONEN = {
 }
 
 
+# Personenband einer Organisation (Leitfaden Personen, Teil P) → Organisation
+PERSONENBAENDE = {'Personenband_THW': 'THW-Kreisverband Lundharde'}
+
+
 def organisation_von(band, kopf):
     """Organisationen, zu deren führendem Abschnitt eine Stelle gehört."""
     out = []
     for o, (b, k) in ORGANISATIONEN.items():
         if b == band and (k is None or any(h and sauber(h).startswith(k) for h in kopf)): out.append(o)
+    if band in PERSONENBAENDE: out.append(PERSONENBAENDE[band])
+    if band == 'Katastrophenschutzbuch_der_Lundharde' and any(h and h.startswith('5a ·') for h in kopf): out = []   # Zivilschutz: Leute der Dorfwehren
     if band in ('Feuerwehrbuch_Nesborg',) and any(h and h.startswith('08 ·') for h in kopf): out = ['Rettungswache Nesborg']
     return out
 

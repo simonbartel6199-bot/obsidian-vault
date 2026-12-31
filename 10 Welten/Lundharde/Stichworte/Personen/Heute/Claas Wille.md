@@ -7,10 +7,10 @@ aliases: ["LU-P-00770"]
 alter: 49
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Frederikskoog"
+rolle: "Frederikskoog — kennt jede Kellerüberschwemmung im Kreis seit Jahren"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Claas Wille
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Frederikskoog · THW-Kreisverband Lundharde
+49 Jahre · Frederikskoog — kennt jede Kellerüberschwemmung im Kreis seit Jahren · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Claas Wille (49), Frederikskoog, kennt jede Kellerüberschwemmung im Kreis seit Jahren
+- Claas Wille (49), Frederikskoog — kennt jede Kellerüberschwemmung im Kreis seit Jahren
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Frederikskoog]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#FGr Wasserschaden/Pumpen]]
+- [[Personenband_THW#Erweiterter Kern]]

@@ -7,10 +7,10 @@ aliases: ["LU-P-00789"]
 alter: 51
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Nesborg"
+rolle: "Nesborg — kennt jede Ersatzlampe im Regal"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Bärbel Wessels
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-51 Jahre · Nesborg · THW-Kreisverband Lundharde
+51 Jahre · Nesborg — kennt jede Ersatzlampe im Regal · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Bärbel Wessels (51), Nesborg, kennt jede Ersatzlampe im Regal
+- Bärbel Wessels (51), Nesborg — kennt jede Ersatzlampe im Regal
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#Örtliche Gefahrenabwehr]]
+- [[Personenband_THW#Erweiterter Kern]]

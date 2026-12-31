@@ -10,7 +10,7 @@ organisation: ["[[THW-Kreisverband Lundharde]]"]
 rolle: "Helfer"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW", "Katastrophenschutzbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Wendelin Schotte
@@ -29,4 +29,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[THW-Kreisverband Lundharde]] · [[Frederikskoog]]
 
 ## Fundstellen
+- [[Personenband_THW#Harter Kern]]
 - [[Katastrophenschutzbuch_der_Lundharde#Örtliche Gefahrenabwehr]]

@@ -39,7 +39,7 @@ def stichworte(zeilen, n=14):
     for l in zeilen:
         m = re.match(r"^#{2,4} (.*)", l)
         if m: label = re.sub(r"^(?:[IVX]+|\d+[a-z]?)[.]? ?· ?", "", sauber(m[1])); continue
-        if not l.strip() or l.startswith(("|", "---", "![", ">", "```")) or re.match(r"^dokumentart|^tags", l): continue
+        if not l.strip() or l.startswith(("|", "---", "![", ">", "```", "# ")) or re.match(r"^dokumentart|^tags|^[^.]{3,30}: \[\[", l): continue
         s = erster_satz(re.sub(r"^(?:[-*] |\d+\. )", "", l))
         if len(s) < 4: continue
         if label: out.append(f"{label}: {s}"); label = None
@@ -120,6 +120,7 @@ for (s, n), st in str_.items():
 # Organisationen
 for o, (b, k) in ORGANISATIONEN.items():
     h, _, z = abschnitt(b, k); sw = stichworte(z)
+    if b == "Rettungsdienst_der_Lundharde": sw = [sauber(s).rstrip(".") for l in z if l.strip() and not l.startswith(("|", "#", "*(", "---")) for s in re.split(r"(?<=[a-zäöüß0-9]\.) (?=[A-ZÄÖÜ])", l)]
     leute = [eindeutig(p["name"]) for p in PERS if p["art"] in ("prosa", "text") and o in organisation_von(p["band"], p["kopf"])]
     ort = next((x for x in ORTE if x in o), "Lundharde")
     schreibe("Organisationen", "organisation", o, sw[0] if sw else o, sw[1:], [ort] + list(dict.fromkeys(leute))[:60], [f"{b}#{h}" if h else b], liegt_in=f"[[{ort}]]")

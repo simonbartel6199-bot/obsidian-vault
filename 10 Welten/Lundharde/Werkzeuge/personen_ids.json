@@ -321,7 +321,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Landmaschinenmechaniker; Landmaschinenmechaniker — zwanzig Meter vom Gerätehaus entfernt"
+   "rolle": "Landmaschinenmechaniker in Langby; Landmaschinenmechaniker; Landmaschinenmechaniker — zwanzig Meter vom Gerätehaus entfe"
   },
   {
    "id": "LU-P-00033",
@@ -503,7 +503,7 @@
    "geburtsjahr": 1994,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Räucherei; Räucherei — riecht immer ein wenig nach Buchenrauch"
+   "rolle": "Räucherei in Sandhörn; Räucherei; Räucherei — riecht immer ein wenig nach Buchenrauch"
   },
   {
    "id": "LU-P-00051",
@@ -693,7 +693,7 @@
    "geburtsjahr": 1991,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Strandverwaltung"
+   "rolle": "Strandverwaltung; Strandverwaltung in Bakendorp"
   },
   {
    "id": "LU-P-00070",
@@ -1073,7 +1073,7 @@
    "geburtsjahr": 1988,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Mitarbeiterin der Apotheke; Apotheke"
+   "rolle": "Mitarbeiterin der Apotheke; Apotheke in Osterlund; Apotheke"
   },
   {
    "id": "LU-P-00108",
@@ -1253,7 +1253,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "0/10-1"
+   "rolle": "Notfallsanitäterin und Organisatorische Leiterin; Notfallsanitäterin"
   },
   {
    "id": "LU-P-00126",
@@ -1263,27 +1263,27 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "im Wechsel"
+   "rolle": "Notfallsanitäter und Organisatorischer Leiter; Notfallsanitäter"
   },
   {
    "id": "LU-P-00127",
    "seit": "2026-12-30",
-   "name": "Christiane Ziemer",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Christiane Ziemer.md",
+   "name": "Dr. Christiane Ziemer",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Dr. Christiane Ziemer.md",
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Anästhesie"
+   "rolle": "Leitende Notärztin"
   },
   {
    "id": "LU-P-00128",
    "seit": "2026-12-30",
-   "name": "Bernhard Oltmann",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Bernhard Oltmann.md",
+   "name": "Dr. Bernhard Oltmann",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Dr. Bernhard Oltmann.md",
    "geburtsjahr": 1979,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Innere Medizin"
+   "rolle": "Leitender Notarzt"
   },
   {
    "id": "LU-P-00129",
@@ -1293,7 +1293,7 @@
    "geburtsjahr": 1971,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Gruppenführer"
+   "rolle": "Gruppenführer; Gruppenführer, Fachberater Bau und Statik"
   },
   {
    "id": "LU-P-00130",
@@ -7406,7 +7406,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Reetum"
+   "rolle": "Reetum — plant jede Übung bis ins Detail durch"
   },
   {
    "id": "LU-P-00757",
@@ -7416,7 +7416,7 @@
    "geburtsjahr": 1990,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Frederikskoog"
+   "rolle": "Frederikskoog — beantwortet jede Mail noch am selben Tag"
   },
   {
    "id": "LU-P-00758",
@@ -7426,7 +7426,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Nesborg"
+   "rolle": "Nesborg — kennt die Geschichte jedes Fahrzeugs im Bestand"
   },
   {
    "id": "LU-P-00759",
@@ -7436,7 +7436,7 @@
    "geburtsjahr": 1987,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Langby"
+   "rolle": "Langby — hebt lieber selbst mit an"
   },
   {
    "id": "LU-P-00760",
@@ -7446,7 +7446,7 @@
    "geburtsjahr": 1995,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Sandhörn"
+   "rolle": "Sandhörn — findet in jeder Übung eine Verbesserung"
   },
   {
    "id": "LU-P-00761",
@@ -7456,7 +7456,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Osterlund"
+   "rolle": "Osterlund — redet wenig"
   },
   {
    "id": "LU-P-00762",
@@ -7466,7 +7466,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Holtum"
+   "rolle": "Holtum — merkt sich jeden Namen beim ersten Mal"
   },
   {
    "id": "LU-P-00763",
@@ -7476,7 +7476,7 @@
    "geburtsjahr": 1998,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bakendorp"
+   "rolle": "Bakendorp — ist bei jeder Nachtübung dabei"
   },
   {
    "id": "LU-P-00764",
@@ -7486,7 +7486,7 @@
    "geburtsjahr": 1993,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Sandhörn"
+   "rolle": "Sandhörn — prüft jedes Kabel doppelt"
   },
   {
    "id": "LU-P-00765",
@@ -7496,7 +7496,7 @@
    "geburtsjahr": 1979,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Reetum"
+   "rolle": "Reetum — hat für jeden Stecker den passenden Adapter dabei"
   },
   {
    "id": "LU-P-00766",
@@ -7506,7 +7506,7 @@
    "geburtsjahr": 2000,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Langby"
+   "rolle": "Langby — lernt jede neue Anlage in einem Tag"
   },
   {
    "id": "LU-P-00767",
@@ -7516,7 +7516,7 @@
    "geburtsjahr": 1971,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Osterlund"
+   "rolle": "Osterlund — bleibt auch bei Ausfällen um Mitternacht ruhig"
   },
   {
    "id": "LU-P-00768",
@@ -7526,7 +7526,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Holtum"
+   "rolle": "Holtum — riecht eine undichte Leitung förmlich"
   },
   {
    "id": "LU-P-00769",
@@ -7536,7 +7536,7 @@
    "geburtsjahr": 1992,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bakendorp"
+   "rolle": "Bakendorp — packt am schnellsten von allen die Schläuche"
   },
   {
    "id": "LU-P-00770",
@@ -7546,7 +7546,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Frederikskoog"
+   "rolle": "Frederikskoog — kennt jede Kellerüberschwemmung im Kreis seit Jahren"
   },
   {
    "id": "LU-P-00771",
@@ -7556,7 +7556,7 @@
    "geburtsjahr": 1988,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Nesborg"
+   "rolle": "Nesborg — bringt immer Kaffee mit"
   },
   {
    "id": "LU-P-00772",
@@ -7566,7 +7566,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Sandhörn"
+   "rolle": "Sandhörn — ist der Erste am Fahrzeug"
   },
   {
    "id": "LU-P-00773",
@@ -7576,7 +7576,7 @@
    "geburtsjahr": 1997,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bakendorp"
+   "rolle": "Bakendorp — springt als Erster ins kalte Wasser"
   },
   {
    "id": "LU-P-00774",
@@ -7586,7 +7586,7 @@
    "geburtsjahr": 1981,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Sandhörn"
+   "rolle": "Sandhörn — kennt jede Boje im Westersund"
   },
   {
    "id": "LU-P-00775",
@@ -7596,7 +7596,7 @@
    "geburtsjahr": 1989,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Nesborg"
+   "rolle": "Nesborg — fährt den Kran auch bei Wellengang ruhig"
   },
   {
    "id": "LU-P-00776",
@@ -7606,7 +7606,7 @@
    "geburtsjahr": 1994,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Frederikskoog"
+   "rolle": "Frederikskoog — packt den Bootsanhänger schneller als jeder andere"
   },
   {
    "id": "LU-P-00777",
@@ -7616,7 +7616,7 @@
    "geburtsjahr": 1976,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Langby"
+   "rolle": "Langby — hat für jeden Knoten den richtigen Namen"
   },
   {
    "id": "LU-P-00778",
@@ -7626,7 +7626,7 @@
    "geburtsjahr": 2000,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Holtum"
+   "rolle": "Holtum — fragt immer als Erste nach"
   },
   {
    "id": "LU-P-00779",
@@ -7636,7 +7636,7 @@
    "geburtsjahr": 1983,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Sandhörn"
+   "rolle": "Sandhörn — taucht auch bei schlechter Sicht ohne zu zögern"
   },
   {
    "id": "LU-P-00780",
@@ -7646,7 +7646,7 @@
    "geburtsjahr": 1991,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bakendorp"
+   "rolle": "Bakendorp — packt die Ausrüstung so"
   },
   {
    "id": "LU-P-00781",
@@ -7656,7 +7656,7 @@
    "geburtsjahr": 1978,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Nesborg"
+   "rolle": "Nesborg — prüft jede Flasche zweimal"
   },
   {
    "id": "LU-P-00782",
@@ -7666,7 +7666,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Osterlund"
+   "rolle": "Osterlund — schätzt jedes Gewicht auf Anhieb richtig"
   },
   {
    "id": "LU-P-00783",
@@ -7676,7 +7676,7 @@
    "geburtsjahr": 1986,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Reetum"
+   "rolle": "Reetum — fährt den Gabelstapler fast blind"
   },
   {
    "id": "LU-P-00784",
@@ -7686,7 +7686,7 @@
    "geburtsjahr": 1995,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bakendorp"
+   "rolle": "Bakendorp — ist bei jeder Übung der Ruhigste"
   },
   {
    "id": "LU-P-00785",
@@ -7696,7 +7696,7 @@
    "geburtsjahr": 1969,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Sandhörn"
+   "rolle": "Sandhörn — merkt sich jede Ersatzteilnummer"
   },
   {
    "id": "LU-P-00786",
@@ -7706,7 +7706,7 @@
    "geburtsjahr": 1992,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Frederikskoog"
+   "rolle": "Frederikskoog — hat für jedes Fahrzeug einen Spitznamen"
   },
   {
    "id": "LU-P-00787",
@@ -7716,7 +7716,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Langby"
+   "rolle": "Langby — packt am Ende immer noch eine Kiste extra ein"
   },
   {
    "id": "LU-P-00788",
@@ -7726,7 +7726,7 @@
    "geburtsjahr": 1998,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Holtum"
+   "rolle": "Holtum — ist als Letzter startklar"
   },
   {
    "id": "LU-P-00789",
@@ -7736,7 +7736,7 @@
    "geburtsjahr": 1975,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Nesborg"
+   "rolle": "Nesborg — kennt jede Ersatzlampe im Regal"
   },
   {
    "id": "LU-P-00790",
@@ -7746,7 +7746,7 @@
    "geburtsjahr": 1965,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Osterlund"
+   "rolle": "Osterlund — war schon dabei"
   },
   {
    "id": "LU-P-00791",
@@ -7756,7 +7756,7 @@
    "geburtsjahr": 1987,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Sandhörn"
+   "rolle": "Sandhörn — hält bei jedem Wetter durch"
   },
   {
    "id": "LU-P-00792",
@@ -8545,7 +8545,7 @@
    "geburtsjahr": 1983,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Standortleiterin Reetum; Standortleiterin der Wasserrettung"
+   "rolle": "Standortleiterin Reetum; Standortleiterin der Wasserrettung; Standortleiterin"
   },
   {
    "id": "LU-P-00871",
@@ -8555,7 +8555,7 @@
    "geburtsjahr": 1987,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Standortleiter Nesborg"
+   "rolle": "Standortleiter Nesborg; Standortleiter"
   },
   {
    "id": "LU-P-00872",
@@ -8565,7 +8565,7 @@
    "geburtsjahr": 2000,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Rettungsschwimmerin Reetum"
+   "rolle": "Rettungsschwimmerin Reetum; Rettungsschwimmerin"
   },
   {
    "id": "LU-P-00873",
@@ -8575,7 +8575,7 @@
    "geburtsjahr": 2002,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Rettungsschwimmer Reetum"
+   "rolle": "Rettungsschwimmer Reetum; Rettungsschwimmer"
   },
   {
    "id": "LU-P-00874",
@@ -8585,7 +8585,7 @@
    "geburtsjahr": 1997,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Rettungsschwimmerin Nesborg"
+   "rolle": "Rettungsschwimmerin Nesborg; Rettungsschwimmerin"
   },
   {
    "id": "LU-P-00875",
@@ -8595,7 +8595,7 @@
    "geburtsjahr": 1995,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Rettungsschwimmer Nesborg"
+   "rolle": "Rettungsschwimmer Nesborg; Rettungsschwimmer"
   },
   {
    "id": "LU-P-00876",

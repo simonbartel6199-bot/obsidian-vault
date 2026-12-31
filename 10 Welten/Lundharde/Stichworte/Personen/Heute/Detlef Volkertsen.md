@@ -7,10 +7,10 @@ aliases: ["LU-P-00758"]
 alter: 58
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Nesborg"
+rolle: "Nesborg — kennt die Geschichte jedes Fahrzeugs im Bestand"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Detlef Volkertsen
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Nesborg · THW-Kreisverband Lundharde
+58 Jahre · Nesborg — kennt die Geschichte jedes Fahrzeugs im Bestand · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Detlef Volkertsen (58), Nesborg, kennt die Geschichte jedes Fahrzeugs im Bestand
+- Detlef Volkertsen (58), Nesborg — kennt die Geschichte jedes Fahrzeugs im Bestand
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#OV-Stab]]
+- [[Personenband_THW#Erweiterter Kern]]

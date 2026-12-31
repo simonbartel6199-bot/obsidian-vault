@@ -10,7 +10,7 @@ organisation: ["[[THW-Kreisverband Lundharde]]"]
 rolle: "Maschinist; Landwirt — fährt beim THW den MzKW"
 ort: ["[[Osterlund]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde", "Dorfbuch_Osterlund"]
+quelle: ["Personenband_THW", "Katastrophenschutzbuch_der_Lundharde", "Dorfbuch_Osterlund"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Klaus-Peter Ehmke
@@ -30,5 +30,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[THW-Kreisverband Lundharde]] · [[Osterlund]]
 
 ## Fundstellen
+- [[Personenband_THW#Harter Kern]]
 - [[Katastrophenschutzbuch_der_Lundharde#FGr Notversorgung/Notinstandsetzung]]
 - [[Dorfbuch_Osterlund#Landwirtschaft]]

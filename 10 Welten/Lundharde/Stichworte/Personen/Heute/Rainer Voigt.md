@@ -7,7 +7,7 @@ aliases: ["LU-P-00032"]
 alter: 44
 viertel: []
 organisation: ["[[Feuerwehr Langby]]"]
-rolle: "Landmaschinenmechaniker; Landmaschinenmechaniker — zwanzig Meter vom Gerätehaus entfernt"
+rolle: "Landmaschinenmechaniker in Langby; Landmaschinenmechaniker"
 ort: ["[[Langby]]"]
 ort_art: "Organisation"
 quelle: ["Katastrophenschutzbuch_der_Lundharde", "Buch_der_Kreiswehren", "Dorfbuch_Langby"]
@@ -18,10 +18,10 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Landmaschinenmechaniker · Landmaschinenmechaniker — zwanzig Meter vom Gerätehaus entfernt · Feuerwehr Langby
+44 Jahre · Landmaschinenmechaniker in Langby · Landmaschinenmechaniker · Landmaschinenmechaniker — zwanzig Meter vom Gerätehaus entfernt · Feuerwehr Langby
 
 ## Stichworte
-- Langby, Landmaschinenmechaniker — kümmert sich um die Technik des Fahrzeugs, so wie er es beruflich ohnehin tut
+- kümmert sich um die Technik des MTW Dekon
 - Rainer Voigt (44), Landmaschinenmechaniker
 - Werkstatt des Wehrführers; dort arbeitet auch Rainer Voigt (44), Landmaschinenmechaniker — zwanzig Meter vom Gerätehaus entfernt
 
@@ -29,7 +29,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Langby]] · [[Langby]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#Die Betreuung]]
+- [[Katastrophenschutzbuch_der_Lundharde#5a · Zivilschutz]]
 - [[Buch_der_Kreiswehren#Harter Kern]]
 - [[Dorfbuch_Langby#Handwerk]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

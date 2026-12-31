@@ -20,7 +20,6 @@ Einwohner: 6.600
 - Gliederung: keine Ortsteile · dazu der Kleine Hafen, der Yachthafen und der Campingplatz am See
 - Anbindung: Endpunkt von RE 1 und RB 1 · B 1 im Süden · Regiobusse nach Reetum und Nesborg, je stündlich · Seelinien 2 und 3
 - Zuständigkeiten: eigene Gemeinde mit Bürgermeisterin · eigene Freiwillige Feuerwehr · Polizeiposten im Rathaus · RTW und First Responder am Ort, besetzt aus Reetum
-- # Dorfbuch Frederikskoog
 - Überblick: Ein niederländischer Grachtenort von 1687, das größte Dorf des Kreises und das einzige, dessen Anlage von außen kam
 - Der Brand von Nesborg: 1683 brannte Nesborg
 - Die Gründung 1687: Er holte Mennoniten aus den Niederlanden, Fachleute für Deiche und Entwässerung
@@ -42,9 +41,10 @@ Einwohner: 6.600
 - Kirchen: Zur Mennonitengemeinde gehören rund 3.400 Menschen
 - Gemeinde und Polizei: Im Rathaus sitzen die Verwaltung und der Polizeiposten
 - Die Wehr: Freiwillige Feuerwehr mit 44 Aktiven, ohne Züge, dazu eine Jugendfeuerwehr mit 18 Kindern
+- Gerätehaus: Ostergracht 181, im Süden des Orts (K-17)
 
 ## Verbunden mit
-- [[Feuerwehr Frederikskoog]] · [[Lehne]] · [[Campingplatz am See (Lundharde)]] · [[Reetum]] · [[Nesborg]] · [[Norderhavn]] · [[Bakenoog]] · [[Alte Waage (Frederikskoog)]] · [[Freiheitsstraße]] · [[Astrid Cornelsen]] · [[Am Markt]] · [[Jörg Petersen]] · [[Mennonitenstraße]] · [[Prinzenstraße]] · [[Bahnhof Frederikskoog]] · [[Feuerwache Frederikskoog]] · [[Gemeinschaftsschule Frederikskoog]] · [[Grachtenhäuser Frederikskoog]] · [[Grundschule Frederikskoog]] · [[Kirche Frederikskoog]] · [[Kleiner Hafen (Frederikskoog)]] · [[Mennonitenhaus (Frederikskoog)]] · [[Rathaus Frederikskoog]] · [[Seniorenheim Koogblick (Frederikskoog)]] · [[Wohnung Lindqvist (Frederikskoog)]] · [[Yachthafen Frederikskoog]] · [[Gründung Frederikskoogs (1687)]] · [[Höfefest (Frederikskoog)]] · [[Koningsdag]] · [[Sinterklaas]] · [[Dieuwke Huisman]] · [[Femke Mulder]] · [[Ilka Hamkens]] · [[Jantje de Graaf]] · [[Nis Onnen]] · [[Fischergasse]] · [[Flüchtlingsgasse]] · [[Herzogstraße]] · [[Hollandgasse]] · [[Kanalstraße]] · [[Klinkerweg]] · [[Kooggasse]] · [[Marschstraße]] · [[Tulpenstraße]] · [[Waagegasse]] · [[Webergasse]] · [[Feuerwehrverein Frederikskoog]] · [[Frederikskooger SV 1925]] · [[Hollandsche Kring Frederikskoog]] · [[Mennonitischer Gemeindeverein]] · [[Segelverein Frederikskoog]] · [[Yachtclub Frederikskoog]]
+- [[Feuerwehr Frederikskoog]] · [[Lehne]] · [[Campingplatz am See (Lundharde)]] · [[Reetum]] · [[Nesborg]] · [[Norderhavn]] · [[Bakenoog]] · [[Alte Waage (Frederikskoog)]] · [[Freiheitsstraße]] · [[Astrid Cornelsen]] · [[Am Markt]] · [[Jörg Petersen]] · [[Mennonitenstraße]] · [[Prinzenstraße]] · [[Bahnhof Frederikskoog]] · [[Feuerwache Frederikskoog]] · [[Gemeinschaftsschule Frederikskoog]] · [[Grachtenhäuser Frederikskoog]] · [[Grundschule Frederikskoog]] · [[Kirche Frederikskoog]] · [[Kleiner Hafen (Frederikskoog)]] · [[Mennonitenhaus (Frederikskoog)]] · [[Rathaus Frederikskoog]] · [[Seniorenheim Koogblick (Frederikskoog)]] · [[Wohnung Lindqvist (Frederikskoog)]] · [[Yachthafen Frederikskoog]] · [[Gründung Frederikskoogs (1687)]] · [[Höfefest (Frederikskoog)]] · [[Koningsdag]] · [[Sinterklaas]] · [[Dieuwke Huisman]] · [[Femke Mulder]] · [[Jantje de Graaf]] · [[Nis Onnen]] · [[Wendelin Schotte]] · [[Fischergasse]] · [[Flüchtlingsgasse]] · [[Herzogstraße]] · [[Hollandgasse]] · [[Kanalstraße]] · [[Klinkerweg]] · [[Kooggasse]] · [[Marschstraße]] · [[Tulpenstraße]] · [[Waagegasse]] · [[Webergasse]] · [[Feuerwehrverein Frederikskoog]] · [[Frederikskooger SV 1925]] · [[Hollandsche Kring Frederikskoog]] · [[Mennonitischer Gemeindeverein]] · [[Segelverein Frederikskoog]] · [[Yachtclub Frederikskoog]]
 
 ## Fundstellen
 - [[Dorfbuch_Frederikskoog]]

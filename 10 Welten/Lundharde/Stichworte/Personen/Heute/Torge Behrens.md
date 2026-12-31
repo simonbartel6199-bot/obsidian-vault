@@ -7,10 +7,10 @@ aliases: ["LU-P-00766"]
 alter: 26
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Langby"
+rolle: "Langby — lernt jede neue Anlage in einem Tag"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Torge Behrens
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-26 Jahre · Langby · THW-Kreisverband Lundharde
+26 Jahre · Langby — lernt jede neue Anlage in einem Tag · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Torge Behrens (26), Langby, lernt jede neue Anlage in einem Tag
+- Torge Behrens (26), Langby — lernt jede neue Anlage in einem Tag
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Langby]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#FGr Notversorgung/Notinstandsetzung]]
+- [[Personenband_THW#Erweiterter Kern]]

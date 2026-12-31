@@ -7,10 +7,10 @@ aliases: ["LU-P-00756"]
 alter: 44
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Reetum"
+rolle: "Reetum — plant jede Übung bis ins Detail durch"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Holger Ockens
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Reetum · THW-Kreisverband Lundharde
+44 Jahre · Reetum — plant jede Übung bis ins Detail durch · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Holger Ockens (44), Reetum, plant jede Übung bis ins Detail durch
+- Holger Ockens (44), Reetum — plant jede Übung bis ins Detail durch
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Reetum]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#OV-Stab]]
+- [[Personenband_THW#Erweiterter Kern]]

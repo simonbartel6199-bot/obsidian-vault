@@ -10,7 +10,7 @@ organisation: ["[[THW-Kreisverband Lundharde]]"]
 rolle: "Truppführer; Fischer — gehören alle drei zum THW"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde", "Inselbuch_Bakenoog"]
+quelle: ["Personenband_THW", "Katastrophenschutzbuch_der_Lundharde", "Inselbuch_Bakenoog"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Sievert Zöllner
@@ -30,5 +30,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[THW-Kreisverband Lundharde]] · [[Bakendorp]] · [[Peter Clausen]] · [[Gonne Nissen]]
 
 ## Fundstellen
+- [[Personenband_THW#Harter Kern]]
 - [[Katastrophenschutzbuch_der_Lundharde#Örtliche Gefahrenabwehr]]
 - [[Inselbuch_Bakenoog#Fischerei]]

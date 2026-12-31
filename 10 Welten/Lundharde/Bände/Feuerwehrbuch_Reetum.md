@@ -629,7 +629,7 @@ Tagesleuchtfarben sind an Fahrzeugen genehmigungspflichtig; die Stadt hat die La
 
 ## 08 · Die Rettungswache
 
-*Ausführlich im* [[Rettungsdienst_der_Lundharde|Rettungsdienst]], *Kapitel 02* — Träger, Standort, Disposition, Fuhrpark und Personal.
+*Ausführlich im* [[Rettungsdienst_der_Lundharde|Rettungsdienst]] — Träger, Standort, Disposition, Fuhrpark und Personal.
 
 **Kurz:** Der **DRK-Kreisverband Lundharde** betreibt die Rettungswache beim Klinikum vor dem Nissentor im Auftrag des Landkreises. Dreizehn Fahrzeuge unter dem Rufnamen **Rotkreuz**, Kennung **1**. Rund 75 Beschäftigte im Schichtbetrieb.
 

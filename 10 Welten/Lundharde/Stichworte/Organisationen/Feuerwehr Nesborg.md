@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-# Feuerwehrbuch Nesborg
+Die älteste Wehr des Kreises, gegründet beim Wiederaufbau nach dem Brand von 1683
 
 ## Stichworte
 - Der Standort: Die Wache liegt an der Herrenstraße neben der Herrenbrücke, auf der Wasserseite — an der einzigen Brücke, über die schwere Fahrzeuge auf die Domhalbinsel kommen

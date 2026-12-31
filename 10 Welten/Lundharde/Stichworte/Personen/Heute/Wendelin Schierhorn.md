@@ -10,7 +10,7 @@ organisation: ["[[THW-Kreisverband Lundharde]]"]
 rolle: "Landmaschinenmechaniker; Maschinist"
 ort: ["[[Osterlund]]"]
 ort_art: "Viertel"
-quelle: ["Dorfbuch_Osterlund", "Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Dorfbuch_Osterlund", "Personenband_THW", "Katastrophenschutzbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Wendelin Schierhorn
@@ -31,4 +31,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Dorfbuch_Osterlund#7 · Menschen]]
+- [[Personenband_THW#Harter Kern]]
 - [[Katastrophenschutzbuch_der_Lundharde#FGr Räumen]]

@@ -10,7 +10,7 @@ organisation: ["[[THW-Kreisverband Lundharde]]"]
 rolle: "Helferin"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW", "Katastrophenschutzbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Edda Neumann
@@ -24,9 +24,11 @@ tags: [lundharde, stichwort, person, entwurf]
 - Studiert Wasserbau, pendelt zur Hochschule für Ozeanografie
 - Schlank, hellbraunes Haar zum Zopf, aufmerksamer Blick
 - War beim ersten Übungstag sofort Feuer und Flamme
+- Leitet die Jugendgruppe
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Hochschule für Ozeanografie (Reetum)]]
 
 ## Fundstellen
+- [[Personenband_THW#Harter Kern]]
 - [[Katastrophenschutzbuch_der_Lundharde#FGr Wassergefahren]]

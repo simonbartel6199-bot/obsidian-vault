@@ -12,15 +12,13 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Auftrag: Primär die Überwachung der Badestellen
+Die Container halten die Ausrüstung bereit, bei Bedarf fährt der Nesborger Pickup hin
 
 ## Stichworte
-- Fuhrpark: Dreizehn Fahrzeuge, verteilt über sechs Standorte
-- Standorte: Frederikskoog, Sandhörn und Wittsand werden bei Bedarf vom Nesborger Pickup angefahren — die Container halten die Ausrüstung bereit, das Personal kommt von der Stadt
-- Personal: Andrea Schmidt (43), Standortleiterin Reetum
+- Bakendorp ist davon unabhängig, weil die Fähre zu lange braucht
 
 ## Verbunden mit
-- [[Lundharde]] · [[Andrea Schmidt]] · [[Markus Fischer]] · [[Julia Weber]] · [[Daniel Becker]] · [[Stefanie Koch]] · [[Oliver Richter]] · [[Michaela Klein]] · [[Robert Wolf]] · [[Frederikskoog]] · [[Sandhörn]] · [[Reetum]]
+- [[Lundharde]] · [[Andrea Schmidt]] · [[Markus Fischer]] · [[Julia Weber]] · [[Daniel Becker]] · [[Stefanie Koch]] · [[Oliver Richter]] · [[Michaela Klein]] · [[Robert Wolf]] · [[Bakendorp]]
 
 ## Fundstellen
-- [[Rettungsdienst_der_Lundharde#06 · DRK-Wasserrettung]]
+- [[Rettungsdienst_der_Lundharde#DRK-Wasserrettung]]

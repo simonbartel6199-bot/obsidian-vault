@@ -7,10 +7,10 @@ aliases: ["LU-P-00772"]
 alter: 44
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Sandhörn"
+rolle: "Sandhörn — ist der Erste am Fahrzeug"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ove Schult
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Sandhörn · THW-Kreisverband Lundharde
+44 Jahre · Sandhörn — ist der Erste am Fahrzeug · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Ove Schult (44), Sandhörn, ist der Erste am Fahrzeug
+- Ove Schult (44), Sandhörn — ist der Erste am Fahrzeug
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Sandhörn]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#FGr Wasserschaden/Pumpen]]
+- [[Personenband_THW#Erweiterter Kern]]

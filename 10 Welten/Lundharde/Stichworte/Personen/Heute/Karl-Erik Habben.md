@@ -7,10 +7,10 @@ aliases: ["LU-P-00777"]
 alter: 50
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Langby"
+rolle: "Langby — hat für jeden Knoten den richtigen Namen"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Karl-Erik Habben
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-50 Jahre · Langby · THW-Kreisverband Lundharde
+50 Jahre · Langby — hat für jeden Knoten den richtigen Namen · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Karl-Erik Habben (50), Langby, hat für jeden Knoten den richtigen Namen
+- Karl-Erik Habben (50), Langby — hat für jeden Knoten den richtigen Namen
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Langby]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#FGr Wassergefahren]]
+- [[Personenband_THW#Erweiterter Kern]]

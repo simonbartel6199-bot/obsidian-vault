@@ -10,7 +10,7 @@ organisation: ["[[THW-Kreisverband Lundharde]]"]
 rolle: "Maschinist; Landwirt — fährt beim THW den GKW I"
 ort: ["[[Holtum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde", "Dorfbuch_Holtum"]
+quelle: ["Personenband_THW", "Katastrophenschutzbuch_der_Lundharde", "Dorfbuch_Holtum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Enno Michelsen
@@ -30,5 +30,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[THW-Kreisverband Lundharde]] · [[Holtum]]
 
 ## Fundstellen
+- [[Personenband_THW#Harter Kern]]
 - [[Katastrophenschutzbuch_der_Lundharde#Bergungsgruppe]]
 - [[Dorfbuch_Holtum#Landwirtschaft auf den Lichtungen]]

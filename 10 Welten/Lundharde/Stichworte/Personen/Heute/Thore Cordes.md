@@ -28,5 +28,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Rettungswache Reetum]] · [[Feuerwehr Reetum]]
 
 ## Fundstellen
-- [[Rettungsdienst_der_Lundharde#Personal]]
+- [[Rettungsdienst_der_Lundharde#Rettungswache Reetum]]
 - [[Feuerwehrbuch_Reetum#Abteilung 1]]

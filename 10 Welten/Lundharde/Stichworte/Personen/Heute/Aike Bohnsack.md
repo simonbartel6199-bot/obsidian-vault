@@ -25,11 +25,13 @@ tags: [lundharde, stichwort, person, entwurf]
 - Verheiratet, zwei Kinder
 - Fährt selbst noch Schichten, weil sie sonst „das Gefühl für die Lage verliert" — ihr Satz, den inzwischen alle zitieren
 - fährt selbst noch Schichten, weil sie sonst „das Gefühl für die Lage verliert“
+- Rettungswache Reetum
 
 ## Verbunden mit
 - [[Reetum]] · [[Rettungswache Reetum]]
 
 ## Fundstellen
-- [[Rettungsdienst_der_Lundharde#Personal]]
+- [[Rettungsdienst_der_Lundharde#Rettungswache Reetum]]
 - [[Stadtbuch_Reetum#Rettungsdienst und Wasserrettung]]
 - [[Buch_der_Menschen_Reetum#Ortsweit]]
+- [[Rettungsdienst_der_Lundharde#Aufstellung]]

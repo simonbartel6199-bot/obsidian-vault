@@ -41,7 +41,7 @@ Die Kreisebene: Grundlagen, Wappen, Nachbarn, Kreistag, Verwaltung.
 
 ### Flächen ohne Gemeinde
 
-**Wittsand** — ein freiliegender Sandstrandabschnitt an der Nordostküste, rund zwei Kilometer nördlich von Sandhörn, gehört zu **keiner Gemeinde**. Unbebaut, nur über einen Fußweg von der Küstenstraße erreichbar. Im Sommer von Einheimischen genutzt; die **DRK-Wasserrettung** hält dort einen Rettungsquad und ein WRF-B vor.
+**Wittsand** — ein freiliegender Sandstrandabschnitt an der Nordostküste, rund zwei Kilometer nördlich von Sandhörn, gehört zu **keiner Gemeinde**. Unbebaut, nur über einen Fußweg von der Küstenstraße erreichbar. Im Sommer von Einheimischen genutzt; die **DRK-Wasserrettung** hält dort in einem Container ein Rettungsquad vor, den Pickup mit Boot schickt sie aus Nesborg.
 
 ### Die Sonderstellung Norderhavns
 
@@ -185,7 +185,7 @@ Datei: [[10 Welten/Lundharde/Plaene/Wappen/Kreiswappen_Lundharde.svg|Kreiswappen
 
 ### Das THW
 
-**Ortsverband Reetum**, spezialisiert auf **Sturm und Hochwasser** — Bergung, Wasserschaden und Pumpen, Deichverteidigung, Gerät für geschlossene Wasserförderung.
+**THW Kreisverband Lundharde**, Unterkunft südlich von Reetum, sieben Fachgruppen. Für **Sturm und Hochwasser** bringt er Bergung, Pumpen und Taucher mit, die den Deich auch von unten sichern. Mehr steht im [[Katastrophenschutzbuch_der_Lundharde|Katastrophenschutzbuch]].
 
 **Genau die Lagen, die dieser Kreis hat.**
 

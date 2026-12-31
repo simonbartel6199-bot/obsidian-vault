@@ -163,6 +163,7 @@
 "LU-A|kirchgasse 1": "LU-A-00045",
 "LU-A|kirchgasse 26": "LU-A-00176",
 "LU-A|kirchgasse 28": "LU-A-00168",
+"LU-A|kirchgasse 30": "LU-A-00204",
 "LU-A|koppelweg 2": "LU-A-00159",
 "LU-A|krabbenweg 32": "LU-A-00171",
 "LU-A|krämerstraße 11": "LU-A-00024",
@@ -883,7 +884,7 @@
 },
 "stand": "2026-12-31",
 "zaehler": {
-"LU-A": 203,
+"LU-A": 204,
 "LU-AC": 61,
 "LU-E": 14,
 "LU-F": 104,

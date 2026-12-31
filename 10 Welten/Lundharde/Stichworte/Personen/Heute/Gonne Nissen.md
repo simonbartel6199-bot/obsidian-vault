@@ -10,7 +10,7 @@ organisation: ["[[THW-Kreisverband Lundharde]]"]
 rolle: "Helfer"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde", "Inselbuch_Bakenoog"]
+quelle: ["Personenband_THW", "Katastrophenschutzbuch_der_Lundharde", "Inselbuch_Bakenoog"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Gonne Nissen
@@ -30,5 +30,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[THW-Kreisverband Lundharde]] · [[Bakendorp]] · [[Peter Clausen]] · [[Sievert Zöllner]]
 
 ## Fundstellen
+- [[Personenband_THW#Harter Kern]]
 - [[Katastrophenschutzbuch_der_Lundharde#FGr Bergungstaucher]]
 - [[Inselbuch_Bakenoog#Fischerei]]

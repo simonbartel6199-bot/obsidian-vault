@@ -20,7 +20,6 @@ Einwohner: 500 in rund zweihundert Haushalten
 - Gliederung: drei Häusergruppen ohne eigene Namen, Nord, Mitte und Süd, dazu ein westlicher Ausläufer
 - Anbindung: Regiobusse nach Reetum und Nesborg, je stündlich · Landstraße L 1
 - Zuständigkeiten: eigene Gemeinde, Verwaltung gemeinsam mit Osterlund · eigene Freiwillige Feuerwehr · kein Rettungsdienst am Ort · Polizeistreife meist aus Reetum
-- # Dorfbuch Holtum
 - Überblick: Fünfhundert Menschen auf der größten Ortsfläche des Kreises, verstreut im Großen Buchenwald
 - Rodung im Wald: Wo jemand rodete und baute, führte irgendwann ein Weg hin
 - Gemeinde seit 1937: 1937 wurde Holtum eine eigenständige Gemeinde, im selben Jahr wie Osterlund
@@ -42,9 +41,10 @@ Einwohner: 500 in rund zweihundert Haushalten
 - Gerätehaus: Sandweg 101, ein Holzschuppen auf Feldsteinsockel mit einem Tor (K-09)
 - Fahrzeuge: Der KdoW 0/10-3 des Fachberaters Forst und Waldbrand steht bei Ihno Fedders am Sandweg 29
 - Alarmierung: Alarmiert wird über Sirene, weil Funkmelder im Wald nicht überall Empfang haben
+- Hilfe von außen: Der Rettungswagen kommt aus Reetum, die Polizeistreife meist auch
 
 ## Verbunden mit
-- [[Feuerwehr Holtum]] · [[Lehner Bergland]] · [[Buchenwald]] · [[Reetum]] · [[Nesborg]] · [[Osterlund]] · [[Sandweg]] · [[Sibbert Dethlefs]] · [[Ihno Fedders]] · [[Feuerwache Sandhörn]] · [[Gerätehaus Holtum]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Dorffest (Holtum)]] · [[Fackelwanderung durchs Bergland (Holtum)]] · [[Sonntagswanderung]] · [[Wintergrillen des Wandervereins]] · [[Heidhus]] · [[Bente Zeller]] · [[Bjørn Lindqvist]] · [[Grietje Vollertsen]] · [[Jörgen Tychsen]] · [[Marianne Madsen]] · [[Metke Quedens]] · [[Rieke Eilts]] · [[Rixte Rohwer]] · [[Koppelweg]] · [[Köhlerweg]] · [[Norderweg]]
+- [[Feuerwehr Holtum]] · [[Lehner Bergland]] · [[Buchenwald]] · [[Reetum]] · [[Nesborg]] · [[Osterlund]] · [[Sandweg]] · [[Sibbert Dethlefs]] · [[Ihno Fedders]] · [[Feuerwache Sandhörn]] · [[Gerätehaus Holtum]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Dorffest (Holtum)]] · [[Fackelwanderung durchs Bergland (Holtum)]] · [[Sonntagswanderung]] · [[Wintergrillen des Wandervereins]] · [[Heidhus]] · [[Bente Zeller]] · [[Bjørn Lindqvist]] · [[Ede Hufschmidt]] · [[Jörgen Tychsen]] · [[Marianne Madsen]] · [[Metke Quedens]] · [[Rixte Rohwer]] · [[Koppelweg]] · [[Köhlerweg]] · [[Norderweg]]
 
 ## Fundstellen
 - [[Dorfbuch_Holtum]]

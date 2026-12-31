@@ -7,10 +7,10 @@ aliases: ["LU-P-00760"]
 alter: 31
 viertel: []
 organisation: ["[[THW-Kreisverband Lundharde]]"]
-rolle: "Sandhörn"
+rolle: "Sandhörn — findet in jeder Übung eine Verbesserung"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Katastrophenschutzbuch_der_Lundharde"]
+quelle: ["Personenband_THW"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Sina Ahrens
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-31 Jahre · Sandhörn · THW-Kreisverband Lundharde
+31 Jahre · Sandhörn — findet in jeder Übung eine Verbesserung · THW-Kreisverband Lundharde
 
 ## Stichworte
-- Sina Ahrens (31), Sandhörn, findet in jeder Übung eine Verbesserung
+- Sina Ahrens (31), Sandhörn — findet in jeder Übung eine Verbesserung
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Sandhörn]]
 
 ## Fundstellen
-- [[Katastrophenschutzbuch_der_Lundharde#Bergungsgruppe]]
+- [[Personenband_THW#Erweiterter Kern]]

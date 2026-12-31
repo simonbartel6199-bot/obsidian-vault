@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Klein, energisch, Lesebrille im Haar
 - Disponiert die Krankentransporte seit zweiundzwanzig Jahren und weiß bei jedem Anrufer, welche Treppe ihn erwartet
+- Rettungswache Reetum
 
 ## Verbunden mit
 - [[Rettungswache Reetum]]
 
 ## Fundstellen
-- [[Rettungsdienst_der_Lundharde#Personal]]
+- [[Rettungsdienst_der_Lundharde#Rettungswache Reetum]]
+- [[Rettungsdienst_der_Lundharde#Aufstellung]]

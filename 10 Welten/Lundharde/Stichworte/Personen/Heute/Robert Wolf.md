@@ -25,10 +25,12 @@ tags: [lundharde, stichwort, person, entwurf]
 - Schwer, grauer Vollbart, humpelt leicht seit einem alten Bootsunfall
 - Verwitwet
 - War Fischer, kennt die Strömungen um die Insel besser als jeder Seekartenherausgeber
+- Wasserrettung Bakendorp
 
 ## Verbunden mit
 - [[DRK-Wasserrettung Lundharde]] · [[Bakendorp]]
 
 ## Fundstellen
 - [[Inselbuch_Bakenoog#Rettungsdienst]]
-- [[Rettungsdienst_der_Lundharde#Personal]]
+- [[Rettungsdienst_der_Lundharde#DRK-Wasserrettung]]
+- [[Rettungsdienst_der_Lundharde#Aufstellung]]
