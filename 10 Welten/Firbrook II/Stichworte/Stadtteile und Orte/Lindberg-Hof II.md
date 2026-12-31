@@ -58,6 +58,8 @@ Einzelhof im Südsüdwesten, Christbaumhof
   - [[Themenband_Weihnachten_und_Advent II#4 · Die Stände|Themenband_Weihnachten_und_Advent › 4 · Die Stände]]
   - [[Themenband_Weihnachten_und_Advent II#Der Weihnachtsmarkt am Ring|Themenband_Weihnachten_und_Advent › Der Weihnachtsmarkt am Ring]]
   - [[Themenband_Weihnachten_und_Advent II#8 · Lichter, Bäume und Schmuck|Themenband_Weihnachten_und_Advent › 8 · Lichter, Bäume und Schmuck]]
+- [[Wohnungsbuch_Ghislainestraße_23 II|Wohnungsbuch_Ghislainestraße_23]]
+  - [[Wohnungsbuch_Ghislainestraße_23 II#Dachgeschoss|Wohnungsbuch_Ghislainestraße_23 › Dachgeschoss]]
 - [[Wohnungsbuch_Speicherufer_6 II|Wohnungsbuch_Speicherufer_6]]
   - [[Wohnungsbuch_Speicherufer_6 II#Dachgeschoss|Wohnungsbuch_Speicherufer_6 › Dachgeschoss]]
 - [[Zahlenregister II|Zahlenregister]]

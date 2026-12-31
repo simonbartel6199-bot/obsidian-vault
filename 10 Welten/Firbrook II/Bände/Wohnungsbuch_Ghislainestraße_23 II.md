@@ -53,8 +53,6 @@ Im dritten Obergeschoss ist Schluss. Unter dem Dach hängte man damals nur die W
 
 ## 3 · Grundriss und Raumaufteilung
 
-*(Entwurf)*
-
 | Raum | Fläche | Himmelsrichtung |
 |---|---|---|
 | Flur | 7,2 m² | – |
@@ -88,4 +86,36 @@ Rechts von der Wohnungstür liegen an der Greenwoodstraße erst das **Wohnzimmer
 
 ## 4 · Räume im Detail
 
-*(offen)*
+*(Entwurf)*
+
+**Für alle Räume:** Die Böden sind honigfarbene Dielen, die Wände und die Schrägen weiß, soweit man sie sieht. Bei Élianne ist das selten der Fall. An den geraden Wänden läuft oben eine schmale Stuckleiste entlang. Geheizt wird mit Fernwärme, und die alten Rippenheizkörper unter den Fenstern knacken abends beim Abkühlen. Übernachtungsgäste halten das für Schritte. Manchmal sind es auch welche.
+
+### Dachgeschoss
+
+**Flur, 7,2 m².** Ohne Fenster, dafür mit der Wohnungstür und den Türen zu allen fünf Räumen. An der Wand zum Treppenhaus steht der **Schuhschrank**, zwanzig Zentimeter tief und seit Jahren überfüllt. Davor bilden Éliannes Pumps eine Reihe, die an jedem Morgen etwas anders verläuft. Mathys geht um halb drei im Dunkeln daran vorbei und hat den Weg inzwischen im Gefühl. Darüber sind zwei **Haken** angebracht, einer für seine Jacke und einer für alles, was seine Schwester besitzt.
+
+**Mathys' Zimmer, 10,3 m².** Eine Gaube nach Norden, die Tür zum Flur, und die ist zu. Gegenüber der Tür steht an der dünnen Wand das schmale **Bett**, an dessen Fußende der **Bass** lehnt. Die saubere Wäsche liegt links vom Bett und die andere überall sonst. Im **Schrank** ist deshalb auffallend viel Platz. Auf dem **Schreibtisch** in der Gaube teilen sich ein **Sauerteig** und eine **Spielkonsole** die wärmste Stelle des Zimmers, und wer von beiden mehr Zuwendung bekommt, hängt vom Wochentag ab. Den **Teppich** hat zuletzt im Sommer 2025 jemand gesehen.
+
+**Küche, 11,2 m².** Das große Giebelfenster nach Norden mit der Glastür zum Balkon in der Mitte, die Tür zum Flur. Nichts in dieser Küche wurde zusammen gekauft, fast alles stammt vom **Flohmarkt**. Links steht ein mintgrünes **Büfett**, daneben eine **Spüle** aus Emaille, ein cremefarbener **Herd** und am Ende ein rundlicher **Kühlschrank** in Hellblau. Er brummt auf einem tiefen Ton, zu dem Élianne längst eine zweite Stimme hat. Die Teller im Büfett sind alle Einzelstücke. Fehlt einer, weiß sie deshalb sofort, welchen sie bei Mathys suchen muss.
+
+Rechts an der Wand steht der **Küchentisch**, ein alter Ladentisch mit einer Schublade für die Kasse. Darin liegt heute das Besteck, und beim Öffnen klingelt es. Um ihn herum stehen ein **Barhocker**, ein **Bugholzstuhl**, ein weißer **Gartenstuhl** und ein **Melkschemel**, sodass sich beim Essen vier Leute auf vier verschiedenen Höhen unterhalten. Der Barhocker gehört Élianne, wegen des Petticoats. Auf dem Melkschemel reicht einem die Tischkante ungefähr bis zum Kinn. Dort sitzt, wer morgens die dritte Tasse bekommt. Es gebe kaum etwas Ehrlicheres, findet sie, als einen Mann, der aus dieser Lage nach der Butter fragt. Gekocht wird für sechs, und wer keinen Platz mehr findet, isst auf dem Balkon. **Weihnachten:** Im Giebelfenster hängt ein Kranz aus Tannengrün mit getrockneten Orangenscheiben. Auf dem Büfett steht vom ersten Advent an ein **Backblech** mit Mathys' Lebkuchen, und beide behaupten, noch keinen gegessen zu haben.
+
+**Balkon, 2,6 m².** Nach Norden, auf dem Dach des Erkers, die Glastür zur Küche. Hinter dem schmiedeeisernen Geländer stehen zwei **Klappstühle** und ein kleiner **Tisch**, darunter die beiden Frauen aus Sandstein. Sonne gibt es nur an Sommerabenden, dafür sieht man die halbe Straße, und die halbe Straße sieht zurück. Élianne winkt dann. Im Petticoat braucht sie beide Stühle. **Weihnachten:** Um das Geländer windet sich eine Lichterkette mit warmweißen Lampen, und zwischen den Stühlen kühlt der Punsch.
+
+**Éliannes Zimmer, 22,7 m².** Je eine Gaube nach Norden und nach Osten, drei hohe Fenster im Turmrund, die Tür zum Flur. Das größte Zimmer der Wohnung wirkt wie ihr kleinstes. An den Wänden hängen die Kleider auf zwei langen **Stangen**, links Punkte, rechts Schwarz, und dazwischen Konzertplakate aus dem Lager 9 in breiten **Goldrahmen**. Neben den Punkten steht der einzige **Schrank**. Er enthält das Ballkleid, und ganz oben liegt die gestreifte Hutschachtel.
+
+In der Nordgaube steht der türkise **Cocktailsessel** zwischen der **Stehlampe** mit den drei bunten Tüten und dem **Nierentisch**. Darauf haben genau zwei Gläser Platz, mehr war nie geplant. Hinter dem Sessel beginnt auf der Fensterbank die **Kerzensammlung**. Das **Bett** ist 1,60 m breit und steht zwischen Turm und Ostgaube, sodass man vom Kissen aus in den Himmel sieht, sofern man gerade dazu kommt. Auf dem **Nachttisch** stehen die Lampe und oft ein Teller, den Mathys sucht. Der **Wäscheständer** hat keinen festen Platz. Er steht grundsätzlich dort, wo man vorbeimuss, und was daran trocknet, hat schon manche Unterhaltung beschleunigt.
+
+Der **Turm** gehört der **Frisierkommode** mit dem runden Spiegel. An ihr hängt die königsblaue **Satinschleife**, daneben steht das Köfferchen mit dem Mikrofon.
+
+**Mikrofon:** Shure Super 55 Deluxe, verchromt, in Samt gebettet. Es ist der einzige Gegenstand im Zimmer, der abends immer an seinen Platz zurückkommt.
+
+Setzt sich Élianne an die Kommode, sieht sie beide Straßen hinunter. Beide Straßen sehen allerdings auch sie, und die Vorhänge zieht sie meistens erst zu, wenn es ihr wieder einfällt. **Weihnachten:** Im Turm steht der **Baum** vom Lindberg-Hof, 2,30 m hoch und von unten schon zu sehen, wenn man in die Straße einbiegt. Zur Ghislainestraße trägt er bunte **Glaskugeln** aus der Glasbläserei und so viel **Lametta**, dass er bei jedem Luftzug raschelt. Zur Greenwoodstraße hängen nur schwarze und goldene Kugeln. Élianne konnte sich nicht entscheiden und fand, das müsse sie auch nicht. An der Straßenecke bleiben seither Leute stehen und streiten, welche Seite die schönere ist. Dazu brennen im ganzen Zimmer goldene und schwarze Kerzen. Die am Baum sind elektrisch, darauf hat Annabelle bestanden.
+
+**Wohnzimmer, 10,3 m².** Eine Gaube nach Osten, die Tür zum Flur. Mehr als die Hälfte der rechten Wand nimmt das **Samtsofa** ein, kirschrot, 2,60 m lang und einen Meter tief. Es passte weder in den Aufzug noch um das Treppenhaus. Annabelle lieh sich also bei der Zimmerei Moreau den Bauaufzug und fuhr es an der Fassade hinauf, vorbei an den Frauen aus Sandstein und über den Balkon in die Küche. Von dort ging es hochkant um die Ecke im Flur, mit abgeschraubten Füßen und einer Wortwahl, die Annabelle sonst nicht verwendet. Falls Élianne einmal auszieht, bleibt das Sofa hier. Auf dem Sofa liegen vier Decken und ein Kissen, und wenn morgens Schuhe davorstehen, die niemand kennt, macht Mathys einfach mehr Kaffee.
+
+Gegenüber steht an der dicken Wand zu Éliannes Zimmer die **Plattenwand**, gut zwei Meter breit und bis über Kopfhöhe gefüllt. Sortiert ist sie danach, was man Gästen zumuten kann. Oben stehen Swing und Blues, in der Mitte wird es lauter, und für das unterste Fach muss man sich hinknien. Élianne hält das für angemessen. In Griffhöhe steht der **Plattenspieler**, daneben ein **Verstärker** für den Bass und an der Gaube der **Mikrofonständer**. Geübt wird zur Platte, denn die hält das Tempo und widerspricht nicht. Damit das Haus etwas davon hat, aber nicht alles, hängen an den Wänden schwere **Teppiche** vom Flohmarkt. Der größte zeigt einen röhrenden Hirsch, und bei Éliannes tiefsten Tönen sieht er aus, als wäre er gemeint. **Weihnachten:** Der Hirsch bekommt eine Girlande aus Tannengrün und Goldkugeln ums Geweih, und auf dem Plattenspieler wechseln sich alte Weihnachtslieder im Swing mit solchen ab, bei denen man die Melodie erst auf Nachfrage erkennt.
+
+**Bad, 6,9 m².** Ein Dachfenster nach Osten, die Tür zum Flur. Der Boden ist aus schwarzen und weißen Sechseckfliesen, die Wände sind bis auf Schulterhöhe rosa gekachelt, und Élianne hat beides zur Bedingung für den Mietvertrag erklärt, obwohl es schon da war. Rechts stehen der **Waschtisch** mit dem goldgerahmten **Spiegel** und das WC. Unter der Schräge steht am Fenster die **Sitzwanne**, und darin wohnen die **Petticoats**. Nirgends sonst können sie in Ruhe aufgehen, und zu dritt füllen sie die Wanne bis über den Rand.
+
+Geduscht wird drum herum. Man schiebt die Petticoats nach hinten, setzt sich vorn auf den Wannenrand und nimmt die **Handbrause**. Der **Duschvorhang** schützt dabei nicht den Boden, sondern den Tüll. Mathys, der jeden Tag mit Mehl in den Haaren nach Hause kommt, hat es in dieser Technik weit gebracht. Nur montags ziehen die Petticoats aufs Sofa um. Dann lässt Élianne die Wanne bis zum Rand volllaufen, legt die Knie rechts und links über die Kante und ist für mindestens eine Stunde nur telefonisch zu erreichen. Gesungen wird in beiden Fällen. **Weihnachten:** Auf dem Waschtisch stehen drei goldene Kerzen vor dem Spiegel, und es riecht nach Tanne, Seife und Haarspray, weshalb die Kerzen erst danach angezündet werden.

@@ -144,6 +144,8 @@ Was andere peinlich finden, ist für sie ein Thema wie jedes andere, und so klin
 
 **Mathys' Zimmer.** Gegenüber herrscht Chaos. Irgendwo darunter liegt ein Teppich, behauptet Mathys. Auf dem Schreibtisch gärt ein Sauerteig neben einer Spielkonsole, am Bett lehnt sein Bass, die saubere Wäsche liegt links vom Bett und die andere überall sonst. Élianne betritt das Zimmer nur, wenn sie ihre Teller zurückhaben will. Seine Tür bleibt zu, das ist die einzige feste Regel der Wohnung.
 
+**Das Wohnzimmer.** Das dritte Zimmer teilen sie sich. Darin stehen ein riesiges kirschrotes Samtsofa, auf dem fast immer jemand übernachtet, und eine Wand voller Schallplatten, zu denen die beiden üben, sie am Mikrofon und er am Bass. *(Entwurf)*
+
 **Zu zweit.** Die beiden begegnen sich hauptsächlich in der Küche, aufgrund ihrer unterschiedlichen Arbeitszeiten häufig zu ungewöhnlichen Uhrzeiten. Freitags kommt sie nach Hause, wenn er zur Arbeit aufsteht. Dann sitzen sie zehn Minuten am Küchentisch, für ihn ist es Frühstück und für sie Abendessen, und sie erzählt ihm, wie es war. Er bringt mittags Brot mit, sie bezahlt dafür den Kaffee. Kommt jemand Fremdes aus ihrem Zimmer, stellt Mathys wortlos eine dritte Tasse hin.
 
 **Was es ihr bedeutet.** Hier darf alles ausgepackt sein, die Kleider, die Kerzen und die Geschichten. Nach vier Kindern in zwei Zimmern fand sie ein eigenes am Anfang wunderbar und nach einer Woche zu still. Mit einem Bruder hinter der Wand ist es genau richtig.

@@ -50,31 +50,42 @@ TUEREN = [
     ((10.3, 7.65), (0, 1), (1, 0), 0.7, IW, "Bad", "Flur", False),
     ((5.0, 5.2), (0, 1), (-1, 0), 0.9, IW, "zweite Wohnung", "Treppenhaus", True),
 ]
-# Möbel: Raum, Beschriftung, x, y, b, h, Höhe, Art ("kueche", "platz"). Platzhalter bis zu Kapitel 4
+# Möbel: Raum, Beschriftung, x, y, b, h, Höhe, Art ("kueche", "platz", "baum"; "wand" = hängt an der Wand und verstellt keinen Weg)
 MOEBEL = [
-    ("Küche", "Küchenzeile", 6.9, 0.6, 0.6, 2.6, 0.9, "kueche"),
-    ("Küche", "Tisch", 9.4, 1.1, 0.8, 1.2, 0.75, "platz"),
-    ("Küche", "Stuhl", 8.92, 1.5, 0.42, 0.42, 0.9, "platz"), ("Küche", "Stuhl", 9.6, 0.62, 0.42, 0.42, 0.9, "platz"), ("Küche", "Stuhl", 9.6, 2.36, 0.42, 0.42, 0.9, "platz"),
-    ("Éliannes Zimmer", "Kleiderstange", 10.3, 1.25, 0.55, 1.8, 1.7, "platz"),
+    ("Flur", "Schuhe", 9.1, 6.4, 0.2, 1.2, 1.1, "platz"),
+    ("Küche", "Büfett", 6.9, 0.55, 0.55, 1.0, 1.9, "kueche"), ("Küche", "Spüle", 6.9, 1.55, 0.6, 1.0, 0.9, "kueche"), ("Küche", "Herd", 6.9, 2.55, 0.6, 0.6, 0.9, "kueche"),
+    ("Küche", "Kühl- schrank", 6.9, 3.15, 0.65, 0.65, 1.5, "kueche"),
+    ("Küche", "Küchentisch", 9.4, 1.1, 0.8, 1.3, 0.75, "platz"),
+    ("Küche", "Hocker", 8.95, 1.2, 0.4, 0.4, 0.8, "platz"), ("Küche", "Stuhl", 8.95, 1.85, 0.4, 0.4, 0.9, "platz"),
+    ("Küche", "Stuhl", 9.6, 0.62, 0.42, 0.42, 0.9, "platz"), ("Küche", "Schemel", 9.65, 2.45, 0.35, 0.35, 0.3, "platz"),
+    ("Éliannes Zimmer", "Stange, Punkte", 10.3, 1.25, 0.55, 1.8, 1.7, "platz"),
     ("Éliannes Zimmer", "Schrank", 10.3, 3.1, 0.6, 0.85, 1.9, "platz"),
-    ("Éliannes Zimmer", "Kleiderstange", 11.7, 4.35, 1.8, 0.55, 1.7, "platz"),
+    ("Éliannes Zimmer", "Stange, Schwarz", 11.7, 4.35, 1.8, 0.55, 1.7, "platz"),
     ("Éliannes Zimmer", "Bett 1,6 m", 12.5, 1.95, 2.0, 1.6, 0.5, "platz"),
-    ("Éliannes Zimmer", "Sessel", 11.15, 0.55, 0.7, 0.7, 0.8, "platz"),
-    ("Éliannes Zimmer", "Tisch", 11.95, 0.55, 0.6, 0.45, 0.5, "platz"),
-    ("Éliannes Zimmer", "Frisierkommode", 13.4, -0.15, 1.0, 0.45, 0.75, "platz"),
+    ("Éliannes Zimmer", "Nachttisch", 14.1, 3.6, 0.45, 0.4, 0.5, "platz"),
+    ("Éliannes Zimmer", "Lampe", 10.95, 0.5, 0.35, 0.35, 1.7, "platz"),
+    ("Éliannes Zimmer", "Sessel", 11.35, 0.5, 0.7, 0.7, 0.8, "platz"),
+    ("Éliannes Zimmer", "Tisch", 12.1, 0.5, 0.65, 0.4, 0.45, "platz"),
+    ("Éliannes Zimmer", "Mikrofon", 12.97, -0.08, 0.38, 0.3, 0.3, "platz"),
+    ("Éliannes Zimmer", "Frisier- kommode", 13.4, -0.15, 1.0, 0.45, 0.75, "platz"),
+    ("Éliannes Zimmer", "Baum", 14.3, 0.75, 1.0, 1.0, 2.3, "baum"),
     ("Mathys' Zimmer", "Bett 0,9 m", 4.5, 1.1, 0.9, 2.0, 0.5, "platz"),
+    ("Mathys' Zimmer", "Bass", 4.5, 3.15, 0.4, 0.3, 1.2, "platz"),
     ("Mathys' Zimmer", "Schreibtisch", 5.5, 0.45, 1.2, 0.6, 0.75, "platz"),
     ("Mathys' Zimmer", "Schrank", 6.3, 2.3, 0.5, 1.0, 1.9, "platz"),
-    ("Wohnzimmer", "Sofa", 11.9, 6.6, 2.0, 0.9, 0.85, "platz"),
-    ("Wohnzimmer", "Regal", 10.6, 5.1, 1.5, 0.35, 1.8, "platz"),
-    ("Wohnzimmer", "Musik", 13.0, 5.1, 1.4, 0.6, 0.9, "platz"),
+    ("Wohnzimmer", "Samtsofa", 11.3, 6.5, 2.6, 1.0, 0.85, "platz"),
+    ("Wohnzimmer", "Plattenwand", 10.4, 5.1, 2.2, 0.35, 2.0, "platz"),
+    ("Wohnzimmer", "Verstärker", 12.7, 5.1, 0.6, 0.35, 0.6, "platz"),
+    ("Wohnzimmer", "Mikrofon", 13.5, 5.15, 0.4, 0.4, 1.5, "platz"),
+    ("Wohnzimmer", "Teppiche", 11.3, 7.44, 2.0, 0.06, 1.6, "wand"), ("Wohnzimmer", "Teppich", 10.3, 5.5, 0.06, 0.8, 1.6, "wand"),
     ("Bad", "Waschtisch", 11.4, 8.7, 0.8, 0.5, 0.85, "platz"),
     ("Bad", "WC", 12.6, 8.65, 0.4, 0.55, 0.8, "platz"),
     ("Bad", "Sitzwanne", 13.45, 7.65, 1.05, 0.7, 0.65, "platz"),
 ]
+BALKONMOEBEL = [("Stuhl", 7.5, -0.85, 0.42, 0.42), ("Tisch", 8.05, -0.95, 0.4, 0.4), ("Stuhl", 9.15, -0.85, 0.42, 0.42)]
 # Stellen, an die man mit 0,75 m Breite kommen muss
-ANTRITT = {"Küche": [(8.5, 0.85, "Balkontür"), (7.95, 2.2, "Küchenzeile")], "Éliannes Zimmer": [(13.5, 0.95, "Turm"), (12.0, 2.8, "Bett"), (11.3, 2.2, "Kleiderstange"), (12.6, 3.95, "Kleiderstange Süd")],
-           "Mathys' Zimmer": [(5.8, 1.5, "Schreibtisch"), (5.8, 2.8, "Bett")], "Wohnzimmer": [(12.6, 6.15, "Sofa"), (13.2, 6.15, "Musik")], "Bad": [(11.8, 8.25, "Waschtisch"), (12.9, 8.1, "Wanne")]}
+ANTRITT = {"Flur": [(9.7, 7.9, "Ende des Flurs")], "Küche": [(8.5, 0.85, "Balkontür"), (7.95, 2.2, "Küchenzeile")], "Éliannes Zimmer": [(13.5, 0.95, "Turm"), (12.0, 2.8, "Bett"), (11.3, 2.2, "Kleiderstange"), (12.6, 3.95, "Kleiderstange Süd")],
+           "Mathys' Zimmer": [(5.8, 1.5, "Schreibtisch"), (5.8, 2.8, "Bett")], "Wohnzimmer": [(12.6, 6.05, "Sofa"), (13.2, 6.0, "Mikrofon")], "Bad": [(11.8, 8.25, "Waschtisch"), (12.9, 8.1, "Wanne")]}
 
 # ------------------------------------------------------------------------------------------------ Flächen
 RECHTE = dict(RAEUME)
@@ -180,13 +191,19 @@ def treppenhaus():
     return o + [txt(7.0, 5.8, "Treppenabsatz", .26)]
 def moebel():
     o = []
-    for raum, n, x, y, b, h, ho, art in MOEBEL:
-        o.append(re_((x, y, b, h), P["gruen2"] if art == "kueche" else P["papier"], f"{raum}: {n}, {de(b, 2)} x {de(h, 2)} m", 0.025))
-        hoch = h > b * 1.15 and len(n) > 3; gr = min(0.2, 0.9 * (h if hoch else b) / (0.52 * len(n)))
-        o.append(txt(x + b / 2 + gr * .33, y + h / 2, n, gr, dreh=-90) if hoch else txt(x + b / 2, y + h / 2 + gr * .33, n, gr))
+    for raum, n, x, y, b, h, ho, art in MOEBEL + [("Balkon", *m, 0.9, "platz") for m in BALKONMOEBEL]:
+        k = f"{raum}: {n.replace('- ', '')}, {de(b, 2)} x {de(h, 2)} m"
+        if art == "wand": o.append(re_((x, y, b, h), P["rot"], k + ", an der Wand", 0)); continue
+        if art == "baum": o.append(f'<circle cx="{x + b / 2:.2f}" cy="{y + h / 2:.2f}" r="{b / 2:.2f}" fill="{P["gruen"]}" fill-opacity="0.55" stroke="{P["kontur"]}" stroke-width="0.025"/><!-- {k}, im Advent -->')
+        else: o.append(re_((x, y, b, h), P["gruen2"] if art == "kueche" else P["papier"], k, 0.025))
+        zeilen = [z + ("-" if i < n.count("- ") else "") for i, z in enumerate(n.split("- "))]; lang = max(map(len, zeilen))
+        hoch = h > b * 1.15 and len(n) > 3; gr = min(0.2, 0.9 * (h if hoch else b) / (0.52 * lang))
+        for i, z in enumerate(zeilen):
+            v = (i - (len(zeilen) - 1) / 2) * gr * 1.1 + gr * .33
+            o.append(txt(x + b / 2 + v, y + h / 2, z, gr, dreh=-90) if hoch else txt(x + b / 2, y + h / 2 + v, z, gr))
     return o
-LAGE = {"Flur": ((8.35, 4.42, .28), (8.35, 4.42, .25)), "Küche": ((8.55, 2.0, .36), (8.35, 2.5, .27)), "Éliannes Zimmer": ((12.1, 2.6, .34), (11.68, 1.72, .18)),
-        "Mathys' Zimmer": ((5.65, 2.6, .23), (5.65, 3.6, .23)), "Wohnzimmer": ((12.1, 6.2, .32), (12.0, 6.05, .27)), "Bad": ((12.1, 8.35, .36), (12.3, 8.1, .26))}
+LAGE = {"Flur": ((8.35, 4.42, .28), (8.35, 4.42, .25)), "Küche": ((8.55, 2.0, .36), (8.2, 2.65, .27)), "Éliannes Zimmer": ((12.1, 2.6, .34), (11.68, 1.72, .18)),
+        "Mathys' Zimmer": ((5.65, 2.6, .23), (5.65, 3.75, .21)), "Wohnzimmer": ((12.1, 6.2, .32), (12.0, 5.95, .26)), "Bad": ((12.1, 8.35, .36), (12.3, 8.1, .26))}
 def geschoss(m):
     X, Y, RI, RA = TURM
     o = [re_((0, 0, 15, 14.5), P["wand"], "Haus 15 x 14,5 m, Dachgeschoss", 0), f'<circle cx="{X}" cy="{Y}" r="{RA}" fill="{P["wand"]}"/><!-- Eckturm, Außenwand -->',
@@ -203,7 +220,7 @@ def geschoss(m):
     if m: o += moebel()
     for q, t, g in DACH: o.append(f'<rect x="{q[0]}" y="{q[1]}" width="{q[2]}" height="{q[3]}" fill="{P["glas"]}" fill-opacity="{.15 if m else .4}" stroke="{P["kontur"]}" stroke-width="0.03" stroke-dasharray="0.12 0.08"/><!-- {t} -->')
     for d in ("M4.5 1.5 H6.8", "M10.3 1.5 H12.35", "M13.5 2.7 V4.9", "M13.5 5.1 V7.5", "M13.5 7.6 V9.2"): o.append(f'<path d="{d}" stroke="{P["schrift2"]}" stroke-width="0.03" stroke-dasharray="0.18 0.12" fill="none"/><!-- 2,0 m lichte Höhe -->')
-    o += [txt(8.55, -.62, "Balkon", .26), txt(8.55, -.3, f"{de(BALKON[2] * BALKON[3])} m²", .22, P["schrift2"]), txt(3.0, -.55, "Ghislainestraße", .34, P["schrift2"]), txt(16.0, 7.2, "Greenwoodstraße", .34, P["schrift2"], dreh=90),
+    o += [*([txt(8.55, -1.25, f"Balkon {de(BALKON[2] * BALKON[3])} m²", .24)] if m else [txt(8.55, -.62, "Balkon", .26), txt(8.55, -.3, f"{de(BALKON[2] * BALKON[3])} m²", .22, P["schrift2"])]), txt(3.0, -.55, "Ghislainestraße", .34, P["schrift2"]), txt(16.0, 7.2, "Greenwoodstraße", .34, P["schrift2"], dreh=90),
           txt(5.6, 12.1, "zweite Dachwohnung", .36, P["schrift2"]), txt(7.5, 14.95, "Nachbarhaus", .28, P["schrift2"]), txt(-.35, 7.2, "Nachbarhaus", .28, P["schrift2"], dreh=-90), txt(14.75, -1.05, "Turm", .26, P["schrift2"], anker="start")]
     for n, _ in RAEUME:
         x, y, gr = LAGE[n][m]; f = de(flaechen(n)[0]) + " m²"
@@ -213,15 +230,15 @@ def blatt(m):
     X, Y, B, H = -1.0, -3.0, 22.6, 18.4
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{X} {Y} {B} {H}" width="{B * 45:.0f}" height="{H * 45:.0f}">', '<!-- Grundriss Ghislainestraße 23, Dachgeschoss, Maßstab 1 : 50, 1 m = 45 px -->',
          f'<rect x="{X}" y="{Y}" width="{B}" height="{H}" fill="{P["papier"]}"/>', txt(0, -2.2, "Ghislainestraße 23 · Dachgeschoss", .55, fett=True, anker="start")] + geschoss(m)
-    leg = [(P["wand"], "Wand"), (P["glas"], "Fenster, Gaube"), (P["weg"], "Treppenhaus"), (P["neben"], "zweite Wohnung, Balkon")] + ([(P["papier"], "Möbel"), (P["gruen2"], "Küchenzeile")] if m else [])
+    leg = [(P["wand"], "Wand"), (P["glas"], "Fenster, Gaube"), (P["weg"], "Treppenhaus"), (P["neben"], "zweite Wohnung, Balkon")] + ([(P["papier"], "Möbel"), (P["gruen2"], "Küche"), (P["rot"], "Wandteppich"), (P["gruen"], "Baum im Advent")] if m else [])
     o.append(txt(17.0, 1.0, "Legende", .38, fett=True, anker="start"))
     for i, (c, s) in enumerate(leg):
         y = 1.4 + .6 * i
         o += [f'<rect x="17.0" y="{y:.2f}" width="0.55" height="0.36" fill="{c}" stroke="{P["kontur"]}" stroke-width="0.03"/>', txt(17.75, y + .29, s, .28, anker="start")]
-    o += [txt(17.0, 5.5, "Gestrichelte Linie: 2 m Höhe", .26, P["schrift2"], anker="start"), txt(17.0, 5.85, "unter der Dachschräge", .26, P["schrift2"], anker="start"),
-          f'<path d="M18 7.4 l.3 1.2 l-.3 -.2 l-.3 .2 Z" fill="{P["kontur"]}"/><!-- Nordpfeil -->', txt(18, 7.2, "N", .4)]
-    o += [f'<rect x="{17 + i}" y="10" width="1" height="0.12" fill="{P["kontur"] if i % 2 == 0 else P["papier"]}" stroke="{P["kontur"]}" stroke-width="0.02"/>' for i in range(3)]
-    return "\n".join(o + ['<!-- Maßstabsleiste 3 m -->', txt(18.5, 9.8, "3 m", .28), '</svg>'])
+    o += [txt(17.0, 6.7, "Gestrichelte Linie: 2 m Höhe", .26, P["schrift2"], anker="start"), txt(17.0, 7.05, "unter der Dachschräge", .26, P["schrift2"], anker="start"),
+          f'<path d="M18 8.4 l.3 1.2 l-.3 -.2 l-.3 .2 Z" fill="{P["kontur"]}"/><!-- Nordpfeil -->', txt(18, 8.2, "N", .4)]
+    o += [f'<rect x="{17 + i}" y="11" width="1" height="0.12" fill="{P["kontur"] if i % 2 == 0 else P["papier"]}" stroke="{P["kontur"]}" stroke-width="0.02"/>' for i in range(3)]
+    return "\n".join(o + ['<!-- Maßstabsleiste 3 m -->', txt(18.5, 10.8, "3 m", .28), '</svg>'])
 
 if __name__ == "__main__":
     if "--liste" in sys.argv:
