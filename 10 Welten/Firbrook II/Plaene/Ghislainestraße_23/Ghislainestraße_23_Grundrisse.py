@@ -243,6 +243,7 @@ def blatt(m):
 if __name__ == "__main__":
     if "--liste" in sys.argv:
         for n, _ in RAEUME: print(f"{G:<13} {n:<25}{flaechen(n)[0]:6.1f} m²   Wohnfläche {flaechen(n)[1]:5.1f} m²")
+        print(f"{G:<13} {'Balkon':<25}{BALKON[2] * BALKON[3]:6.1f} m²   (Nebenfläche)")
         print(f"Wohnfläche gesamt: {sum(flaechen(n)[1] for n, _ in RAEUME):.1f} m²")
     elif "--pruefen" in sys.argv:
         b = pruefe(); print("\n".join(b)); print(f"{len(b)} Befunde")

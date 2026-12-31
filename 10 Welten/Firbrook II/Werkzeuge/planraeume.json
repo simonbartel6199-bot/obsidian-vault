@@ -62,6 +62,16 @@
   },
   {
    "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Balkon",
+   "flaeche": 2.6,
+   "wohnflaeche": null,
+   "haus": "Ghislainestraße_23",
+   "band": "Wohnungsbuch_Ghislainestraße_23",
+   "plan": "Ghislainestraße_23_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
    "geschoss": "Erdgeschoss",
    "raum": "Stube",
    "flaeche": 19.9,
