@@ -158,6 +158,8 @@ Alle weiteren Verbindungen führt das [[Privates_Netz_Firbrook_Umfeld II|Private
 - **Die Kreide am Tor.** Ricky Trickle schreibt nach jedem Training ans Werkstatttor, in welcher Kurve sie noch Zeit verliert. Simon malt etwas daneben, das ihr nicht weiterhilft.
 - **Die geliehene Platte.** Vanessa Bartel will seit Jahren ihre erste Metalplatte zurück, „Arise“ von Sepultura. Sie steht bei Simon im Regal, ganz vorne.
 - **Das Gartentor.** Frédéric Bartel erzählt an jedem Gartentor, dass sein Sohn bei der Feuerwehr ist.
+- **Die vier Postkarten.** Verreisen Simons Großeltern, schreibt jeder der vier ihm eine eigene Karte, und auf jeder hat beim Kartenspielen jemand anderes gewonnen.
+- **Die Liste am Schrank.** Cole Bobby schreibt Ricky Trickles Flüche vom Boxenfunk mit. Wer neu ins Team kommt, darf die Liste einmal lesen.
 - **Der störrische Prophet.** Braucht Maïka Robin für den Kindergottesdienst einen Esel, einen Drachen oder einen Propheten, spielt Simon ihn mit unbewegter Miene.
 - **Der Ärmel.** Vor dem Dorfladen fassen die Leute Simon an die Schulter, bevor sie ihren Lottoschein abgeben. Er sagt jedes Mal, für den Jackpot müssten sie den Ärmel nehmen.
 - **Die Zwischenlösung.** Simon nennt sein Haus seit sieben Jahren eine Zwischenlösung, und keiner glaubt es ihm.

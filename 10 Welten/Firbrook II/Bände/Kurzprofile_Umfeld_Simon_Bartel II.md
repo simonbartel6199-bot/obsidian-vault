@@ -156,8 +156,6 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 ## Simons Großeltern
 
-*(Entwurf)*
-
 **Bonnie und Alvar Bartel.** Sie sind 73 und 76 Jahre alt und wohnen in der Fischerwiek. Dort hatten sie zusammen einen kleinen Laden für Farben, bis sie in Rente gingen. In einem Viertel, in dem kein Haus dieselbe Farbe haben will wie das daneben, war das ein gutes Geschäft. Alvar mischte nach Augenmaß, und Bonnie merkte sich, wer was bekommen hatte. Sie kann bis heute an jeder Gasse sagen, wie der Ton an welcher Haustür heißt. Das Hellblau am Haus von Vanessa und Frédéric ist auch von Alvar. Das Rezept hat er aufgeschrieben und den Zettel so gut weggelegt, dass ihn keiner mehr findet.
 
 **Colette und Gordie Guthrie.** Sie sind 72 und 74 Jahre alt und wohnen in [[Ortsband_Glenhaven II|Glenhaven]] in den Hintergassen. Colette war Hebamme im Tal und sagt noch heute erwachsenen Leuten im Laden, was sie bei der Geburt gewogen haben. Simons Gewicht nennt sie am liebsten, wenn er Besuch dabeihat. Gordie war Schreiner und baute vor allem Veranden. Geht er durchs Dorf, klopft er im Vorbeigehen an die Geländer, die von ihm sind, und nickt.
@@ -275,8 +273,6 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 ## Ricky Trickle
 
-*(Entwurf)*
-
 ### I · Steckbrief
 
 | Feld | |
@@ -316,7 +312,7 @@ Abends strickt sie, und zwar richtig gut, mit Zopfmuster und ohne Anleitung. Die
 
 ### V · Herkunft und Familie
 
-Ricky kommt aus Candlewick und ist im Haus ihrer Großmutter groß geworden. Ihre Eltern fuhren zusammen einen Fernlaster, kamen jedes zweite Wochenende nach Hause und brachten aus jedem Land einen Aufkleber mit. Die Großmutter fährt bis heute Traktor, auch zum Einkaufen, und stellt ihn vor dem General Store quer. Auf seinem Kotflügel saß Ricky, bevor sie laufen konnte, mit neun durfte sie ihn starten, und mit elf hatte sie ihn zum ersten Mal zerlegt. Danach lief er wieder, nur schneller. Der Name der Großmutter: *(offen)*.
+Ricky kommt aus Candlewick und ist im Haus ihrer Großmutter Winnifred Trickle groß geworden. Ihre Eltern fuhren zusammen einen Fernlaster, kamen jedes zweite Wochenende nach Hause und brachten aus jedem Land einen Aufkleber mit. Die Großmutter fährt bis heute Traktor, auch zum Einkaufen, und stellt ihn vor dem General Store quer. Auf seinem Kotflügel saß Ricky, bevor sie laufen konnte, mit neun durfte sie ihn starten, und mit elf hatte sie ihn zum ersten Mal zerlegt. Danach lief er wieder, nur schneller.
 
 ### VI · Rolle im Gefüge
 
@@ -347,19 +343,26 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 | **Wohnort** | Main Street, Candlewick |
 | **Zuordnung** | Simons Gegenüber bei Firglen Racing |
 | **Beruf** | Fahrzeugingenieur in der Werkstatt von Morcant Griffin, Candlewick |
-| **Zugehörigkeiten** | Firglen Racing, Renningenieur der Startnummer 87 |
+| **Körpergröße** | 1,77 m |
+| **Zugehörigkeiten** | Firglen Racing, Renningenieur der Startnummer 87; Firbrook Curling Club |
 
 ### II · Erscheinung und Auftreten
 
-Cole ist mittelgroß und schlank, hat dunkelblondes, kurzes Haar *(veränderlich)*, braune Augen und einen kurzen Dreitagebart *(veränderlich)*. An der Rennstrecke trägt er Teamkleidung, Headset und meistens eine Baseballkappe. Er wirkt gelassen und konzentriert und spricht ruhig und präzise.
+Cole ist 1,77 m groß und schlank, hat dunkelblondes, kurzes Haar, das am Oberkopf schon dünner wird *(veränderlich)*, braune Augen und einen kurzen Dreitagebart *(veränderlich)*. Das Gesicht ist schmal, mit spitzem Kinn und einer senkrechten Falte zwischen den Brauen, die vom Lesen kleiner Zahlen kommt. Die Schultern fallen leicht ab, die Finger sind lang, und am linken Daumen hat er eine glatte Brandnarbe vom Löten. An der Rennstrecke trägt er Teamkleidung, Headset und meistens eine Baseballkappe. Er wirkt gelassen und konzentriert und spricht ruhig und präzise.
 
 ### III · Wesen
 
 Cole ist pragmatisch, technisch versiert und hat einen trockenen Humor. Unter Druck bleibt er sachlich und arbeitet Probleme systematisch ab. Er nimmt seine Arbeit ernst, sich selbst dagegen selten. Fehler ärgern ihn länger, als er nach außen zeigt.
 
+Beim Brettspiel ist von seiner Ruhe nichts übrig. Verliert er, verlangt er eine zweite Prüfung der Würfel, und einmal hat er sie gewogen. Er kann auf den Meter genau sagen, wo Ricky bremsen muss, und fährt selbst miserabel Auto. Am Berg würgt er den Motor ab, und beim Einparken stellen die Kollegen freiwillig Reifen um die anderen Wagen. Wenn er Ricky zum Zahnarzt bringt, ist sie bei der Ankunft beinahe froh über den Behandlungsstuhl.
+
+Jede Aufnahme vom Boxenfunk hebt er auf, und im Winter hört er sie an. Er sagt, das sei wegen der Flüche. In Wahrheit ist er in Ricky verliebt, und die Einführungsrunde mit dem Liebeslied hat er dreimal gesichert. Gesagt hat er es niemandem. Simon ahnt es und schiebt ihm in Besprechungen den Stuhl neben ihr hin.
+
 ### IV · Beruf und Alltag
 
 Cole ist Fahrzeugingenieur in Morcant Griffins Werkstatt und betreut bei Firglen Racing den Audi RS 3 LMS TCR „Tomcat“ mit der Startnummer 87. An Rennwochenenden kümmert er sich um die Fahrzeugabstimmung, wertet Telemetriedaten aus und spricht über den Boxenfunk mit Ricky Trickle ([[Vereinsbuch_Motorsport II#3.2 · Firglen Racing, Candlewick|Vereinsbuch Motorsport]]).
+
+In seiner Freizeit baut er Modellflugzeuge und lässt sie über dem Miner's Lake fliegen. Er steuert sie ungefähr so, wie er Auto fährt, und zwei liegen auf dem Grund. Im Winter spielt er im [[Themenband_Vereine_und_Sport II#Firbrook Curling Club|Firbrook Curling Club]]. Dort kann er in Ruhe rechnen, und niemand verlangt, dass er selbst lenkt.
 
 ### V · Herkunft und Familie
 
@@ -377,6 +380,8 @@ Man begegnet ihm vor allem in der Boxengasse, am Kommandostand und in der Werkst
 - Nennt Ricky im Gegenzug Maverick.
 - Reagiert auf Funksprüche mit trockenem Humor.
 - Kennt die Eigenheiten des Audi mit der Startnummer 87 sehr genau.
+- Trinkt seinen Kaffee immer kalt, weil er ihn neben den Bildschirmen vergisst.
+- Hat zwei Stoppuhren um den Hals, die zweite zur Kontrolle der ersten.
 
 ---
 

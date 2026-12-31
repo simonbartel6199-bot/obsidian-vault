@@ -10,6 +10,7 @@ organisation: []
 rolle: "Straßenbahnfahrerin; Bunte Reihe"
 ort: ["[[Fischerwiek II|Fischerwiek]]"]
 ort_art: "Viertel"
+eltern: ["[[Colette Guthrie II|Colette Guthrie]]", "[[Gordie Guthrie II|Gordie Guthrie]]"]
 kinder: ["[[Simon Bartel II|Simon Bartel]]"]
 partner: ["[[Frédéric Bartel II|Frédéric Bartel]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
@@ -29,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mutter von Simon Bartel ([[Vollprofil_Simon_Bartel II#V · Herkunft und Familie|Vollprofil, Kapitel V]])
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Frédéric Bartel II|Frédéric Bartel]] · [[Simon Bartel II|Simon Bartel]] · [[Trevor Noseworthy II|Trevor Noseworthy]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]]
+- [[Fischerwiek II|Fischerwiek]] · [[Colette Guthrie II|Colette Guthrie]] · [[Frédéric Bartel II|Frédéric Bartel]] · [[Gordie Guthrie II|Gordie Guthrie]] · [[Simon Bartel II|Simon Bartel]] · [[Trevor Noseworthy II|Trevor Noseworthy]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch_der_Menschen_Firbrook › Bunte Reihe]]

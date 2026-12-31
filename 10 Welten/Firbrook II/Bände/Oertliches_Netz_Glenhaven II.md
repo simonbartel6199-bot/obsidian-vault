@@ -45,6 +45,7 @@ dokumentart: kanon
 | Verbindung | Grund |
 |---|---|
 | Ailbhe Rowe ↔ Brett Rowe | Tochter und Vater |
+| Colette Guthrie ↔ Gordie Guthrie | Ehepaar |
 | Glenys MacFie → Ailbhe Rowe | schickt ihren Sonntagskuchen mit ihr von Haus zu Haus |
 
 ### 2.3 · Höfe
@@ -107,6 +108,12 @@ dokumentart: kanon
 | Conor Lessard ↔ Levi Keogh | sein Pfarrer; sieht ihn sonntags in der Messe, meistens zum letzten Glockenschlag (Fischerwiek) |
 | Eileen Cloutier ↔ Levi Keogh | drückte ihm mit fünfzehn die Streichhölzer für die Kerzen in die Hand (Fischerwiek) |
 | Trevor Noseworthy ↔ Vanessa Bartel | fuhr die Linie 2, mit der sie zur Schule kam; heute winkt er morgens am Gartenzaun, und sie klingelt zurück (Fischerwiek) |
+| Colette Guthrie ↔ Vanessa Bartel | Mutter und Tochter (Fischerwiek) |
+| Gordie Guthrie ↔ Vanessa Bartel | Vater und Tochter (Fischerwiek) |
+| Colette Guthrie ↔ Simon Bartel | Großmutter und Enkel (Kirchacker) |
+| Gordie Guthrie ↔ Simon Bartel | Großvater und Enkel (Kirchacker) |
+| Colette Guthrie ↔ Bonnie Bartel | verreisen zu viert und streiten sich abends beim Kartenspielen (Fischerwiek) |
+| Gordie Guthrie ↔ Alvar Bartel | verreisen zu viert und streiten sich abends beim Kartenspielen (Fischerwiek) |
 
 ### Edelweißalm
 

@@ -509,6 +509,8 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Bunte Reihe | Ylvie Delmas (12), Schülerin an der MacCorquodale-Realschule |
 | Bunte Reihe | Vanessa Bartel (46), Straßenbahnfahrerin |
 | Bunte Reihe | Frédéric Bartel (48), Briefträger |
+| Bunte Reihe | Bonnie Bartel (73), Händlerin im Ruhestand |
+| Bunte Reihe | Alvar Bartel (76), Händler im Ruhestand |
 | Sveinssonstraße | Milan Larsen (28), Bewohner über der Metzgerei |
 | Sveinssonstraße | Gunnar Boysen (72), Metzgerei Boysen |
 | Sveinssonstraße | Ilona Hammond (60), Buchhandlung Hammond |
