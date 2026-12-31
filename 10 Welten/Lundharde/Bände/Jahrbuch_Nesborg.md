@@ -175,7 +175,7 @@ dokumentart: register
 
 ### Der Strauß
 
-Ein Stamm, mit Stroh und Draht umwickelt, daran über Wochen tausende Papierbänder geknüpft — in **Weiß und Gold**, den Stadtfarben. Die Dörfer nehmen jeweils eigene Farben. Gebunden wird ab Juni in der Straußbude, freitags nach der Straußsitzung.
+Ein Stamm, mit Stroh und Draht umwickelt, daran über Wochen tausende Papierbänder geknüpft — in **Weiß und Gold**, den Stadtfarben. Gebunden wird ab Juni in der Straußbude, freitags nach der Straußsitzung.
 
 ### Der Ablauf
 
