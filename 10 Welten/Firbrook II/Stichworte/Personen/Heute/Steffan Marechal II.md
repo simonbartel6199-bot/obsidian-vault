@@ -8,6 +8,7 @@ alter: 27
 viertel: ["[[Klosterbrunn II|Klosterbrunn]]"]
 organisation: []
 rolle: "Bestattungshaus Marechal; An der Ategnatastraße"
+geburtstag: 1999-11-02
 ort: ["[[Klosterbrunn II|Klosterbrunn]]"]
 ort_art: "Viertel"
 arbeit: ["Bestattungshaus Marechal"]

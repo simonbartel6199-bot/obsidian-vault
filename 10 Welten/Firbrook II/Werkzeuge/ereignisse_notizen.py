@@ -96,6 +96,8 @@ E = [
 def main():
     gb = open(os.path.join(BAND, GB + '.md'), encoding='utf-8').read()
     alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in sorted(os.listdir(d)) if f.endswith('.md')}
+    # Geburtsjahre sind keine Fundstellen eines Ereignisses („geboren 14. März 1999“, Tabelle „Geburtstage“ der Terminkalender)
+    alle = {b: re.sub(r'(?m)^(\| \d{1,2}\. \w+ \| [^(|]+)\(\d{4}\)', r'\1', re.sub(r'(geboren \d{1,2}\. \w+) \d{4}', r'\1', t)) for b, t in alle.items()}
     z = gb.split('\n')
     # Abschnitte: Überschrift -> (Kapitel, Zeilen)
     sek = {}; kap = None; cur = None

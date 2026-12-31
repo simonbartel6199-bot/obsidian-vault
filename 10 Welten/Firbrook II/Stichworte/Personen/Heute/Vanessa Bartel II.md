@@ -8,6 +8,7 @@ alter: 46
 viertel: ["[[Fischerwiek II|Fischerwiek]]"]
 organisation: []
 rolle: "Straßenbahnfahrerin; Bunte Reihe"
+geburtstag: 1980-08-21
 ort: ["[[Fischerwiek II|Fischerwiek]]"]
 ort_art: "Viertel"
 eltern: ["[[Colette Guthrie II|Colette Guthrie]]", "[[Gordie Guthrie II|Gordie Guthrie]]"]

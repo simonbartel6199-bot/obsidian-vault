@@ -8,6 +8,7 @@ alter: 84
 viertel: ["[[Fischerwiek II|Fischerwiek]]"]
 organisation: []
 rolle: "Bewohner an der Netzgasse; Altwiek"
+geburtstag: 1942-06-06
 ort: ["Netzgasse 31"]
 ort_art: "Wohnung"
 wohnort: ["Netzgasse 31"]

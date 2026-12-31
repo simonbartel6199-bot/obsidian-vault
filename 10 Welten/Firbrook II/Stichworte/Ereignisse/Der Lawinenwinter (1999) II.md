@@ -36,8 +36,6 @@ Lawinenwinter; Glenhaven ist zwei Wochen von der Stadt abgeschnitten
   - [[Ortsband_Glenhaven II#1999 und 2013 — Lawine und Mure|Ortsband_Glenhaven › 1999 und 2013 — Lawine und Mure]]
   - [[Ortsband_Glenhaven II#Wofür man in die Stadt fährt|Ortsband_Glenhaven › Wofür man in die Stadt fährt]]
   - [[Ortsband_Glenhaven II#Warum genau diese Ausstattung|Ortsband_Glenhaven › Warum genau diese Ausstattung]]
-- [[Persoenliche_Terminkalender II|Persoenliche_Terminkalender]]
-  - [[Persoenliche_Terminkalender II#7 · Geburtstage|Persoenliche_Terminkalender › 7 · Geburtstage]]
 - [[Personenband_Feuerwehr II|Personenband_Feuerwehr]]
   - [[Personenband_Feuerwehr II#4 · Hauptwache · Loser Kern|Personenband_Feuerwehr › 4 · Hauptwache · Loser Kern]]
 - [[Projektblatt_Storytelling_Firbrook II|Projektblatt_Storytelling_Firbrook]]

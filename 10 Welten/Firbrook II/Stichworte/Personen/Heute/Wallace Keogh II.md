@@ -8,6 +8,7 @@ alter: 78
 viertel: ["[[Candlewick II|Candlewick]]"]
 organisation: []
 rolle: "Uhrmacher im Ruhestand; Hang"
+geburtstag: 1948-03-28
 ort: ["[[Candlewick II|Candlewick]]"]
 ort_art: "Viertel"
 partner: ["[[Myfanwy Keogh II|Myfanwy Keogh]]"]

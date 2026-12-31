@@ -8,6 +8,7 @@ alter: 28
 viertel: ["[[Gartenfeld II|Gartenfeld]]"]
 organisation: []
 rolle: "Zimmerin bei Moreau; Gewerbe an der Bahn und Güterbahnhof"
+geburtstag: 1998-03-21
 ort: ["[[Gartenfeld II|Gartenfeld]]"]
 ort_art: "Viertel"
 geschwister: ["[[Élianne Beauchamp II|Élianne Beauchamp]]"]

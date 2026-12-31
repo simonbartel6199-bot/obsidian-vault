@@ -8,6 +8,7 @@ alter: 19
 viertel: ["[[Gartenfeld II|Gartenfeld]]"]
 organisation: []
 rolle: "Bäckerlehrling bei Fontaine; Herluinstraße und Bahnhofsviertel"
+geburtstag: 2007-05-05
 ort: ["Ghislainestraße 23"]
 ort_art: "Wohnung"
 wohnort: ["Ghislainestraße 23"]

@@ -8,6 +8,7 @@ alter: 29
 viertel: ["[[Candlewick II|Candlewick]]"]
 organisation: []
 rolle: "Kfz-Mechatronikerin; Main Street; 87; Fahrer; Fahrerin, Startnummer 87"
+geburtstag: 1997-07-08
 ort: ["[[Candlewick II|Candlewick]]"]
 ort_art: "Viertel"
 team: ["Firglen Racing"]

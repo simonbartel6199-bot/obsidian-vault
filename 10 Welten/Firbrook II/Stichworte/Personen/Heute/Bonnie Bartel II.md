@@ -8,6 +8,7 @@ alter: 73
 viertel: ["[[Fischerwiek II|Fischerwiek]]"]
 organisation: []
 rolle: "Händlerin im Ruhestand; Bunte Reihe"
+geburtstag: 1953-04-15
 ort: ["[[Fischerwiek II|Fischerwiek]]"]
 ort_art: "Viertel"
 kinder: ["[[Frédéric Bartel II|Frédéric Bartel]]"]

@@ -2843,6 +2843,12 @@ def geburtstage():
             m = re.search(r"geboren (?:am )?(\d{1,2})\. (" + "|".join(_MONATE) + r") (\d{4})", z, re.I)
             if m and wer and wer not in _GEB:
                 _GEB[wer] = dt.date(int(m[3]), _MONATE.index(m[2].lower()) + 1, int(m[1]))
+    # Wer keinen eigenen Abschnitt hat (Simons Großeltern): Tabelle „Geburtstage“ der Persönlichen Terminkalender
+    for f in glob.glob(os.path.join(WELT, "Erzählgrundlagen", "Persoenliche_Terminkalender*.md")):
+        for m in re.finditer(r"^\| (\d{1,2})\. (" + "|".join(_MONATE) + r") \| ([^(|]+?) \((\d{4})\)", _lies(f), re.M | re.I):
+            ids = [i for i in finde(m[3]) if i.startswith("F2-P")]
+            if len(ids) == 1 and ids[0] not in _GEB:
+                _GEB[ids[0]] = dt.date(int(m[4]), _MONATE.index(m[2].lower()) + 1, int(m[1]))
     return _GEB
 
 

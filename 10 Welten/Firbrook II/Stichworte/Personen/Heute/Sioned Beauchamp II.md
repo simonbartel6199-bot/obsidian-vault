@@ -8,6 +8,7 @@ alter: 55
 viertel: ["[[Gartenfeld II|Gartenfeld]]"]
 organisation: []
 rolle: "Buchhalterin; Im Wohngebiet am Rand"
+geburtstag: 1971-12-23
 ort: ["[[Gartenfeld II|Gartenfeld]]"]
 ort_art: "Viertel"
 kinder: ["[[Élianne Beauchamp II|Élianne Beauchamp]]"]

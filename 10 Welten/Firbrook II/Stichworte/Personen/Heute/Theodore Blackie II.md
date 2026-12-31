@@ -8,6 +8,7 @@ alter: 25
 viertel: ["[[Gartenfeld II|Gartenfeld]]"]
 organisation: []
 rolle: "Erzieher in der Kita am Feldrand; Im Kanalviertel"
+geburtstag: 2001-06-01
 ort: ["[[Gartenfeld II|Gartenfeld]]"]
 ort_art: "Viertel"
 arbeit: ["Kita am Feldrand"]

@@ -8,6 +8,7 @@ alter: 74
 viertel: ["[[Glenhaven II|Glenhaven]]"]
 organisation: []
 rolle: "Schreiner im Ruhestand; Hintergassen"
+geburtstag: 1952-06-10
 ort: ["[[Glenhaven II|Glenhaven]]"]
 ort_art: "Viertel"
 kinder: ["[[Vanessa Bartel II|Vanessa Bartel]]"]

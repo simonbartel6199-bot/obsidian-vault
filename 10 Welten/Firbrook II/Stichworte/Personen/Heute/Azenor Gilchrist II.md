@@ -8,6 +8,7 @@ alter: 25
 viertel: ["[[Gartenfeld II|Gartenfeld]]"]
 organisation: []
 rolle: "Lotsenstube; Im Kanalviertel"
+geburtstag: 2001-10-13
 ort: ["[[Gartenfeld II|Gartenfeld]]"]
 ort_art: "Viertel"
 arbeit: ["Lotsenstube"]

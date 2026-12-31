@@ -8,6 +8,7 @@ alter: 29
 viertel: ["[[Kirchacker II|Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]]"]
 rolle: "Löschmeister;"
+geburtstag: 1997-01-17
 ort: ["[[Kirchacker II|Kirchacker]]"]
 ort_art: "Wohnung"
 wohnort: ["[[Kirchacker II|Kirchacker]]"]

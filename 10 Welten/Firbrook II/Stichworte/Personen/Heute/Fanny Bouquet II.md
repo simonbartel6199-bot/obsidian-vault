@@ -8,6 +8,7 @@ alter: 28
 viertel: ["[[Neustadt II|Neustadt]]"]
 organisation: []
 rolle: "Bankangestellte in der Sparkasse Firglen; Am Hauptplatz"
+geburtstag: 1998-06-30
 ort: ["[[Neustadt II|Neustadt]]"]
 ort_art: "Viertel"
 partner: ["[[Josefine Moulin II|Josefine Moulin]]"]
