@@ -273,8 +273,6 @@ dokumentart: arbeit
 
 *Firbrook II · [[Running_Gags_Firbrook II#28 · Henriks Partnerin|Quelle]]*
 
-*(Entwurf)*
-
 **Formel.** Henrik Jacobsen lebt seit Jahren mit seiner Partnerin zusammen, und noch nie hat jemand sie gesehen. Sie ist gerade gegangen, kommt gleich nach oder lässt grüßen. Was man findet, sind Spuren: eine Jacke, eine halb volle Tasse, ein leerer Kuchenteller.
 
 **Wo.** Überall, wo Henrik ist, vor allem auf der Hauptwache und bei ihm in Kirchacker; [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile · Umfeld Simon Bartel]].
