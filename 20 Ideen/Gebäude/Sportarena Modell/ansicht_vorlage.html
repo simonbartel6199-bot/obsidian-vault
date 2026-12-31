@@ -55,6 +55,7 @@ const BL={
  'Rang 1, Reihe 9':e(8.5,5.4,23.6,-2,5.5,0,'Platz in Rang 1, Reihe 9, auf der Längsseite.'),
  'Rang 2, Reihe 4':e(-30,11.4,24.5,0,6,0,'Platz in Rang 2, Reihe 4, über Eck.'),
  'Rang 3, letzte Reihe':e(6,18.2,37.8,0,8,0,'Der höchste Platz: letzte Reihe in Rang 3.'),
+ 'Zwischentreppen':e(-15,10.5,3,-3,8.6,27,'Zwischen zwei Haupttreppen an den Türen liegt je eine schmale Zwischentreppe ohne eigene Tür.'),
  'Stirnseite':e(44.1,11.5,1.5,0,7,0,'Rang 2 an der Stirnseite.'),
  'Spielfeld':e(17,1.9,8.5,-8,9,-6,'Auf dem Spielfeld, mitten zwischen den Rängen.'),
  'Bande und Bänke':e(3,3.2,.5,-1.5,.8,-12,'Blick auf die LED-Banden und die Bänke der Teams.'),
@@ -62,6 +63,7 @@ const BL={
  'Strafkabinen':e(1.2,4.6,10,3.4,1.1,16.4,'Eishockey: zwei Strafkabinen, dazwischen sitzen die Zeitnehmer.'),
  'Umkleide':e(-9.3,1.75,-34.6,-2.5,1.1,-29.5,'Die Umkleide des Heimteams mit Platz für den ganzen Kader.'),
  'Spielertunnel':e(-12.25,1.75,-26,-12.2,1.6,-10,'Der Weg von der Umkleide unter Rang 1 hindurch aufs Feld.'),
+ 'Eis und Kälte':e(45.3,2.75,14.9,49.2,.9,6,'Neben der Zufahrt: Kälteanlage, zwei Eismaschinen, Schneegrube und das Lager der Banden. Die Leitungen führen unter das Glas des LED-Bodens.'),
  'Videowürfel':e(32,11,8,0,15.6,0,`Rund, mit LED-Ring darüber und kleinen Schirmen darunter: zusammen ${zahl(F.bild)} m² Bild.`,1),
  'Spielertafel':e(12.5,10.5,12.5,5.7,14.2,5.7,'Zwischen den Livebildern stehen Tafeln für Heim und Gast: Namen mit Toren, Statistik und wer am besten trifft.'),
  'Unter dem Würfel':e(8,2,14.6,0,12.5,0,'Vom Rand des Feldes: Die kleinen Schirme an der Unterseite sind für die unteren Reihen.'),
@@ -91,7 +93,7 @@ function schleife(t){const dt=Math.min(.1,Math.max(0,(t-letzt)/1000));mittel+=(M
 const roh=Uint8Array.from(atob("@@GLB@@"),c=>c.charCodeAt(0));
 new THREE.GLTFLoader().parse(roh.buffer,'',g=>{
  wl('ar','Belegung',[['',['Handball','Eishockey',['Fussball','Kleinfeldfußball'],'Konzert']]],wechsel);
- wl('bp','Blickpunkt',[['Stadt',['Straßenfront','Eingang','Gegenüber','Aus der Luft','Lieferhof']],['Umläufe',['Foyer','Fanshops','Umlauf 1','Umlauf 2','Umlauf 3']],['Ränge',['Rang 1, Reihe 9','Rang 2, Reihe 4','Rang 3, letzte Reihe','Stirnseite']],['Innenraum',['Spielfeld','Bande und Bänke','Spielerbank','Strafkabinen','Umkleide','Spielertunnel','Videowürfel','Spielertafel','Unter dem Würfel','Lichtdecke','Technikdecke']],['Überblick',['Dach von oben','Von oben','Schnitt']]],blick);
+ wl('bp','Blickpunkt',[['Stadt',['Straßenfront','Eingang','Gegenüber','Aus der Luft','Lieferhof']],['Umläufe',['Foyer','Fanshops','Umlauf 1','Umlauf 2','Umlauf 3']],['Ränge',['Rang 1, Reihe 9','Rang 2, Reihe 4','Rang 3, letzte Reihe','Zwischentreppen','Stirnseite']],['Innenraum',['Spielfeld','Bande und Bänke','Spielerbank','Strafkabinen','Umkleide','Spielertunnel','Eis und Kälte','Videowürfel','Spielertafel','Unter dem Würfel','Lichtdecke','Technikdecke']],['Überblick',['Dach von oben','Von oben','Schnitt']]],blick);
  wl('fe','Fenster zeigen',[['',['Spiel live','Werbung','Lichtspiel','Aus']]],n=>{fenster=n;A.frontBild();A.licht();zeige();if(!['Straßenfront','Eingang','Gegenüber'].includes(wahl))blick('Straßenfront')});
  wl('ze','Tageszeit',[['',['Tag','Abend']]],n=>{zeit=n;A.licht();zeige()});
  kn('','da',()=>{dachAb=!dachAb;A.licht();zeige()});kn('','pu',()=>{volk=!volk;A.fuellen();zeige()});

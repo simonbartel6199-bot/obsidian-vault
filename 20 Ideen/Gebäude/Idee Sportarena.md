@@ -30,6 +30,8 @@ tags: [idee]
 
 „Die Werbung oben darf bleiben, aber im wechsel mit Statistiken, Fun Facts zum Spiel, Ankündigung des nächsten Heim- und/oder Auswärtsspielen“ (Simon, 31.12.2026)
 
+„Für die LED unter dem Eis haben wir in der Firbrooker Arena eine Lösung die wir übernehmen könnten. Und wir können zwischen den Haupttreppen schmälere zwischen Treppen ziehen, die keine Tür haben.“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Das Äußere hat Simon angenommen (31.12.2026). Alle Maße, Farben und Einzelheiten darunter sind ein Vorschlag von Claude *(Entwurf)*.
 
@@ -42,10 +44,10 @@ Fest ist, was oben in Simons Worten steht. Das Äußere hat Simon angenommen (31
 ## Plätze *(Entwurf)*
 | Belegung | Plätze | Hinweis |
 |---|---|---|
-| Handball | 10.966 | davon 584 auf ausfahrbaren Tribünen nah am Feld |
-| Eishockey | 10.382 | |
-| Kleinfeldfußball | 10.382 | |
-| Konzert | 8.492 | 6.552 Sitze und 1.940 Stehplätze; hinter der Bühne bleibt frei |
+| Handball | 10.210 | davon 584 auf ausfahrbaren Tribünen nah am Feld |
+| Eishockey | 9.626 | |
+| Kleinfeldfußball | 9.626 | |
+| Konzert | 8.012 | 6.072 Sitze und 1.940 Stehplätze; hinter der Bühne bleibt frei |
 
 In jeder Zahl stecken 100 Rollstuhlplätze. Sie liegen in der obersten Reihe von Rang 1 und sind von Umlauf 1 ohne Stufen erreichbar.
 
@@ -77,11 +79,11 @@ Rang 2 beginnt 9,6 m und Rang 3 17,6 m hinter der ersten Reihe. An jeder Balustr
 | Umlauf 2 | 5,6 m | hinter Rang 2, vorn offen zum Foyer |
 | Umlauf 3 | 10,9 m | hinter Rang 3, vorn offen zum Foyer |
 
-**Treppen.** Jeder Rang hat 14 Treppen, je eine an einer Tür. Vorher waren es 28. Die übrigen sind dafür 1,90 statt 1,20 m breit, damit sie die Menge fassen.
+**Treppen.** Jeder Rang hat 14 Haupttreppen, je eine an einer Tür, 1,65 m breit. Dazwischen liegt je eine schmale Zwischentreppe ohne Tür, 1,20 m breit. Die Haupttreppen sind so bemessen, dass sie die Menge auch allein fassen (nötig 1,61 m). Zwischen zwei Treppen liegen höchstens 20 Sitze, neben den Spielertunneln und der Zufahrt höchstens 10. In den Ecken von Rang 2 und 3 sind die Sitze dafür bis zu 56 statt 50 cm breit. Gegenüber der Fassung ohne Zwischentreppen fallen 756 Sitze weg.
 
 **Wand mit Buden.** Auf jedem Umlauf steht zwischen Gang und Rang eine Wand. An ihr reihen sich 52 Imbissbuden ohne Lücke aneinander, unterbrochen nur von den 14 Türen. Vorn in der Mitte liegen auf jeder Ebene links und rechts der Tür zu Block 2 der Fanshop Handball und der Fanshop Eishockey. Toiletten stehen als Inseln auf Umlauf 1 und 2; Umlauf 3 ist dafür zu schmal.
 
-Die Türen nach draußen sind zusammen 91 m breit. Nach der Bemessung der bayerischen Versammlungsstättenverordnung (1,20 m je 200 Personen) wären rund 66 m nötig. Treppenhäuser und Rettungswege im Inneren sind noch nicht geplant.
+Die Türen nach draußen sind zusammen 91 m breit. Nach der Bemessung der bayerischen Versammlungsstättenverordnung (1,20 m je 200 Personen) wären rund 62 m nötig. Treppenhäuser und Rettungswege im Inneren sind noch nicht geplant.
 
 ## Dach und Licht *(Entwurf)*
 Beide Vorbilder sind kombiniert: Außen und in der Konstruktion gilt das Allegiant Stadium, für das Licht im Innenraum die Little Caesars Arena.
@@ -114,12 +116,14 @@ Bei einem Tor leuchten alle Teile mit. Bei Konzerten fährt der Hauptschirm nach
 ## Spielflächen *(Entwurf)*
 | Belegung | Fläche | Boden |
 |---|---|---|
-| Eishockey | 60 × 30 m | 4 cm klares Eis über dem LED-Boden |
+| Eishockey | 60 × 30 m | 3 cm klares Eis über dem LED-Boden, gekühlt aus dem Unterbau |
 | Handball | Feld 40 × 20 m | LED-Boden |
 | Kleinfeldfußball | Feld 46 × 28 m im Käfig | LED-Boden |
 | Konzert | Bühne 22 × 14 m mit LED-Boden | Abdeckung über dem LED-Boden für das Publikum |
 
 Der LED-Boden ist fest eingebaut und füllt die ganze Eisfläche, 1.738 m². Der einzige Hersteller ist ASB GlassFloor mit dem Boden LumiFlex, Platten von 2 × 1,5 m, 32 cm hoch. Beim Eishockey zeigt er Linien und Bilder durch das Eis hindurch.
+
+**Eis auf dem LED-Boden.** Die Lösung stammt aus der Rosalie-Bouchard-Arena in Firbrook ([[Gebaeudefuehrer]], Kanon): Das Eis ist dünn und klar, rund 3 cm. Es liegt nur beim Eishockey auf dem Glasboden. Gekühlt wird es aus dem Unterbau unter dem Glas. Dazu gehört wie dort ein Raum für Eis und Kälte mit Kälteanlage, zwei Eismaschinen, Schneegrube und Lager der Banden. Hier liegt er im Untergeschoss neben der Zufahrt, 11,8 × 12,4 m.
 
 **LED-Banden.** Alle Banden zeigen sechs Anzeigen nebeneinander und springen bei einem Tor in die Farben der Mannschaft. Die Namen darauf sind Platzhalter.
 
@@ -137,17 +141,17 @@ Der LED-Boden ist fest eingebaut und füllt die ganze Eisfläche, 1.738 m². Der
 - **Spielerbänke:** eine je Team auf der Seite der Umkleiden, 2 bis 13,75 m von der Mittellinie. Jede hat zwei Türen in der Bande, Schutzglas zu den Zuschauern und Platz für die Trainer hinter den Spielern.
 - **Strafkabinen:** gegenüber, jedes Team auf der Seite seiner Bank. Jede ist 4,2 m lang, rundum verglast und hat eine eigene Tür. Dazwischen sitzen die Zeitnehmer.
 
-**Umkleiden und Tunnel.** Unter dem Rang liegt für jedes Team eine Umkleide von rund 82 m². Daneben führt ein eigener Tunnel, 3 m breit, unter Rang 1 hindurch direkt ans Feld. Beim Eishockey endet er genau vor der äußeren Tür der Spielerbank. Der Boden ist mit Gummimatten für Schlittschuhe belegt. Für die Tunnel fallen in den untersten fünf Reihen zusammen 70 Sitze weg.
+**Umkleiden und Tunnel.** Unter dem Rang liegt für jedes Team eine Umkleide von rund 82 m². Daneben führt ein eigener Tunnel, 3 m breit, unter Rang 1 hindurch direkt ans Feld. Beim Eishockey endet er genau vor der äußeren Tür der Spielerbank. Der Boden ist mit Gummimatten für Schlittschuhe belegt. Für die Tunnel fallen in den untersten fünf Reihen Sitze weg.
 
 ## Grenzen
-- **Sackgassen in den Reihen:** Neben den Tunneln erreicht man die untersten fünf Reihen nur noch von einer Seite. Auch das müsste für eine Genehmigung geprüft werden.
+- **Zwischentreppen ohne Tür:** Sie enden oben an der Wand. Wer dort sitzt, muss durch eine Reihe zur nächsten Haupttreppe. Die Versammlungsstättenverordnung verlangt hinter den Blöcken einen freien Gang von 1,20 m. Fällt dafür in Rang 2 und 3 die oberste Reihe weg, kostet das rund 940 Plätze. In Rang 1 müssten die Rollstuhlplätze anders liegen.
 - **Hinter jeder Bande** verschwindet für die vorderen Reihen auf der nahen Seite ein Streifen Boden: beim Handball rund 1 m, beim Eishockey 2 m, beim Fußball knapp 3 m. Das ist in echten Hallen auch so.
 - **Abstand der Handballbande:** Im Europapokal darf sie nur 1 bis 1,5 m vom Feld stehen. Dafür müsste sie näher heran, und die vorderen Reihen sähen weniger von der Linie.
 - **Eis über LED** gibt es schon, aber kleiner und anders gebaut: In Jihlava (seit 2025) und in Guelph (seit September 2026) sind dünne LED-Folien als Werbeflächen in das Eis eingefroren. Eine ganze Eisfläche über einem begehbaren LED-Glasboden habe ich nirgends gefunden.
-- **Die Kühlung** ist der schwierige Punkt. Üblich liegen die Kühlrohre im Beton direkt unter dem Eis. Hier läge der LED-Boden dazwischen. Er müsste entweder selbst gekühlt werden oder eine dünne, durchsichtige Kühlschicht tragen, und Wasser darf nicht an die Elektronik kommen. Dafür bräuchte es eine Entwicklung mit dem Hersteller.
+- **Die Kühlung** folgt der Lösung aus Firbrook. In echt ist sie noch nicht gebaut: Die Kälte muss durch Glas und LED-Technik hindurch, und Wasser darf nicht an die Elektronik kommen. Das müsste der Hersteller entwickeln.
 - **Das Bild im Eis** wird blasser, denn der Puck braucht helles Eis und die Kufen machen es matt.
 - **Der Umbau** heißt jetzt Abtauen und neu Aufbauen des Eises. Das dürfte eher Tage als Stunden dauern (Schätzung). Wechselt der Spielplan oft, wäre eine Abdeckung über dem Eis mit mobilem LED-Boden schneller; so lief es im April 2026 in Köln.
-- **Lange Sitzreihen:** Zwischen zwei Treppen liegen jetzt bis zu 46 Sitze. In Hallen erlaubt die Versammlungsstättenverordnung 20, in Sportstadien 40. Bis zu 50 gehen in Versammlungsräumen nur, wenn es auf jeder Seite je vier Reihen eine Tür gibt. Für eine echte Genehmigung bräuchte es also mehr Treppen oder eine Ausnahme.
+- **Sitzreihen:** Mit höchstens 20 Sitzen zwischen zwei Treppen und 10 in einer Sackgasse passen die Reihen zu den Werten für Hallen in der Versammlungsstättenverordnung.
 - **Kleinfeldfußball** wird nach den Regeln des Verbands auf Kunstrasen gespielt. Auf dem LED-Boden ist es Hallenfußball. Kunstrasen darüber würde die LEDs verdecken.
 - **Das durchsichtige Dach** braucht für Konzerte am Tag eine Verdunkelung.
 - **Lasten:** Ein Seilnetz trägt schwere Konzerttechnik und einen so großen Würfel weniger leicht als ein Dach aus Fachwerk. Das müsste ein Tragwerksplaner berechnen.
