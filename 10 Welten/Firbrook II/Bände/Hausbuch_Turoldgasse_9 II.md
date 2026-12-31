@@ -11,7 +11,7 @@ dokumentart: kanon
 
 **Pläne:** `Plaene/Turoldgasse_9/Turoldgasse_9_Lageplan.svg` (Lageplan) und `Turoldgasse_9_Grundrisse.svg` (Grundrisse, möbliert in `Turoldgasse_9_Grundrisse_moebliert.svg`), erzeugt von `Turoldgasse_9_Lageplan.py` und `Turoldgasse_9_Grundrisse.py`.
 
-**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail *(offen)* · 5 Terrasse und Garten *(offen)*.
+**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Terrasse und Garten *(offen)*.
 
 ---
 
@@ -20,9 +20,9 @@ dokumentart: kanon
 | Feld | |
 |---|---|
 | **Lage** | Turoldgasse 9, Gassen, Neelville |
-| **Wohnfläche** | rund 136 m² *(Entwurf)* |
+| **Wohnfläche** | rund 136 m² |
 | **Geschosse** | Erdgeschoss, Obergeschoss und Dachboden |
-| **Zimmerzahl** | 4 Zimmer, dazu Küche, Bad, Gäste-WC und eine Kammer *(Entwurf)* |
+| **Zimmerzahl** | 4 Zimmer, dazu Küche, Bad, Gäste-WC und eine Kammer |
 | **Grundstücksfläche** | 22 × 40 m, 880 m² |
 | **Baujahr** | 1758 |
 | **Stil** | alpines Bauernhaus, unten weiß gemauert, oben Blockbau aus dunkler Lärche, mit roten Klappläden, Balkon und Wandmalerei |
@@ -75,7 +75,7 @@ An der linken Hausecke kommt ein **Vierspänner** um die Kurve. Die Wandmalerei 
 
 ---
 
-## 3 · Grundriss und Flächenübersicht *(Entwurf)*
+## 3 · Grundriss und Flächenübersicht
 
 **Erdgeschoss**
 
@@ -126,4 +126,72 @@ Neben dem Bad, ebenfalls zur Gasse, liegt das **Trainingszimmer**. Hier arbeitet
 
 Der **Dachboden** ist ein einziger großer Raum, in der Mitte 3,4 m hoch und an den Seiten knapp 90 cm. Auf der einen Hälfte stehen die Möbel, von denen Fiora sich nicht trennen kann. Im Stadel muss für jeden neuen Schrank ein alter gehen, aber diese Regel endet an der Stadeltür. Auf der anderen Hälfte lagert die Kartzeit: Pokale, Helme und Kisten, deren Beschriftung mit jedem Jahr schlechter lesbar wird. Dazwischen führt ein freier Weg zum kleinen Balkon, für Clyde.
 
-**Pläne:** alle Geschosse und der Stadel unmöbliert in `Plaene/Turoldgasse_9/Turoldgasse_9_Grundrisse.svg` und mit Möbeln in `Plaene/Turoldgasse_9/Turoldgasse_9_Grundrisse_moebliert.svg`, erzeugt von `Turoldgasse_9_Grundrisse.py`.
+**Pläne:** alle Geschosse und der Stadel unmöbliert in `Plaene/Turoldgasse_9/Turoldgasse_9_Grundrisse.svg` und möbliert in `Plaene/Turoldgasse_9/Turoldgasse_9_Grundrisse_moebliert.svg`, erzeugt von `Turoldgasse_9_Grundrisse.py`.
+
+---
+
+## 4 · Räume im Detail *(Entwurf)*
+
+**Für alle Räume:** Unten liegen im Flur, in der Küche und im Vorrat alte Platten aus Kalkstein, in der Stube und in allen Zimmern oben breite Dielen aus Lärche, die unter den Füßen warm sind. Die Decken tragen Balken. Den Winter über heizt der Kachelofen das Erdgeschoss und mit seiner Wassertasche die Heizkörper oben. Ist Fiora unterwegs, übernimmt eine Wärmepumpe im Garten. Fast jedes Möbelstück ist alt und von ihr selbst hergerichtet. Gäste erfahren zu jedem den Preis.
+
+### Erdgeschoss
+
+**Flur, 10,9 m².** Ein Fenster nach Südosten neben der Haustür. Links hinter der Tür steht die schmale **Garderobe**. An ihr hängen die schwarze **Kettentasche** und jede Menge Leder, darunter stehen die Laufschuhe, und griffbereit daneben liegt die pinke Sportbrille. Geradeaus beginnt die Treppe. Die siebte Stufe knarrt. Nachts steigt Fiora darüber hinweg, um die Katzen nicht zu wecken, und Bonnie und Clyde sitzen dann schon oben und warten. **Advent:** Um das Geländer windet sich Tannengrün mit roten Samtschleifen und goldenen Glöckchen.
+
+**Stube, 18,0 m².** Zwei Fenster nach Südosten zur Gasse, eines nach Nordosten. Eine Tür führt zum Flur, der breite Durchgang zur Küche. Bis auf Schulterhöhe sind die Wände mit **dunklem Holz getäfelt**, darüber sind sie weiß, und Boden und Deckenbalken aus heller Lärche halten dagegen. Links hinten steht der **Kachelofen**, dunkelgrün glasiert, mit einer Bank davor. Auf den Kacheln fahren kleine Kutschen im Kreis. Marthe sagt, als Kind habe sie gewusst, welche gewinnt.
+
+An der rechten Wand steht das **Sofa**, rot, breit und so tief, dass man beim Aufstehen Hilfe braucht oder einen Plan. Darauf liegen zu viele Decken und meistens zwei Katzen. Davor dient der **Reifen** als Couchtisch, ein abgefahrener Slick mit einer Glasplatte. Wer fragt, bekommt den Verbremser an der flachen Stelle erklärt, und wer nicht fragt, auch. Vorn am Fenster steht noch ein Ohrensessel für fünf Euro. Fiora erwähnt den Preis, bevor man sitzt.
+
+Im **Regal** links neben der Tür stapeln sich die **Gesellschaftsspiele**. Auf der Innenseite eines Deckels führt Harper eine Strichliste. Für Fiora ist auch eine Spalte vorgesehen. Darüber und rund um den Raum hängen gerahmte **Rennfotos**: müde Mechaniker, eine nasse Boxengasse, Tabeas Daumen vor der Linse. Ein Siegerbild ist nicht dabei. Gianna hat das bemerkt und eines dazugehängt, in der Größe eines Fensters. Fiora hat es hinter die Tür gehängt.
+
+**Advent:** Zwischen den Gassenfenstern steht der **Baum**, gut zwei Meter hoch, ganz in Rot und Gold, mit Samtschleifen, Glaskugeln und warmweißen Lichtern. Das Glas beginnt auf einem Meter Höhe. Darunter hängen Sterne aus Stroh und Kugeln aus Holz, denn dort liegt das Gebiet von Clyde. Die Grenze wird täglich neu verhandelt.
+
+**Küche, 23,9 m².** Zwei Fenster nach Nordwesten zum Garten, eines nach Südwesten, eines nach Nordosten, dazu die Hintertür mit der Katzenklappe. Die **Schränke** sind dunkelgrün, mit Griffen aus Messing und einer dicken Platte aus Eiche. Sie sehen aus wie aus einem Guss und stammen aus drei verschiedenen Küchen, zwei davon vom Sperrmüll. Fiora hat sie im Stadel zerlegt, passend gemacht und gestrichen. Rechts laufen sie über Eck, mit Herd und Spüle unter dem Gartenfenster. An der Stange darüber hängen Kupferpfannen und Knoblauch, und der **Schmortopf** hat auf dem Herd einen Dauerparkplatz.
+
+Auf der rechten Zeile glänzt das einzige Stück, das sie neu gekauft hat:
+
+**Espressomaschine.** Eine **Sage the Barista Express** aus gebürstetem Edelstahl, 31,8 × 35,1 × 40,4 cm groß, mit eingebautem Mahlwerk und einem runden Druckmesser in der Mitte. Fiora stoppt jeden Bezug und schreibt die Zeiten mit Kreide an die Seite des Geschirrschranks. Die Bestzeit steht seit November. Ob sie auch die beste Tasse war, ist umstritten.
+
+Links steht am Fenster der **Esstisch**, mit dem alles angefangen hat: Jemand wollte ihn verschenken, und danach konnte sie an keinem Sperrmüll mehr vorbeigehen. Dazu gehören eine Bank und zwei Stühle, von denen keiner zum anderen passt. Auf der Fensterbank nach Südwesten stehen die **Chilis** in Töpfen, von links nach rechts immer schärfer. Der letzte Topf trägt eine kleine schwarze Flagge. In der Wand zur Stube sitzt die eiserne **Ofentür** des Kachelofens, daneben liegt Holz für einen Abend. **Advent:** Über dem Durchgang hängt eine Girlande mit goldenen Kugeln und getrockneten Chilis, die von weitem wie rote Zapfen aussehen. Im Fenster stehen vier rote Kerzen in Haltern aus Messing.
+
+**Gäste-WC, 2,8 m².** Ein kleines Fenster nach Südwesten, die Tür zum Flur. Geradeaus das WC, links das Waschbecken mit einem Messinghahn. An der Innenseite der Tür hängt eine alte **Boxentafel** mit dem Wort „BOX“. Harper hat ihre Bestzeit daruntergesteckt und behauptet, Fiora sei auch hier Zweite. **Advent:** ein goldener Stern am Fenster.
+
+**Kammer, 3,8 m².** Ein Fenster nach Südwesten, die Tür zum Flur. Sonst enthält der Raum nur den Simulator:
+
+**Rennsimulator.** Ein **Simufy FR1 „Fabrecaravana F1 Edition“** mit **Playseat Formula Intelligence**. Fiora liegt darin fast, die Füße hoch, und lernt Strecken auswendig.
+
+**Lenkrad, Motor und Pedale.** **Moza FSR2** auf **Moza R21 Ultra**, dazu die **Moza CRP2**. Wo die Bremse steht, hat der Boden ein zweites Brett bekommen.
+
+**Bildschirm.** Ein **Samsung Odyssey OLED G9**, 49 Zoll, gebogen, fast von Wand zu Wand.
+
+Von außen hört man nur Pedale und Selbstgespräche. An der Tür hängt eine kleine Ampel. Bei Rot wird nicht geklopft, bei Grün darf man Kaffee bringen. **Advent:** eine Lichterkette um den Türrahmen, außen, denn drinnen spiegelt sie.
+
+**Vorrat, 6,6 m².** Kein Fenster, die Tür zum Flur. Geradeaus steht die Gefriertruhe mit Suppen, die einmal Eintopf waren, rechts der Warmwasserspeicher und links in der Ecke die Waschmaschine. Im **Regal** daneben lagern Bohnen, Linsen, Mais und Reis in großen Gläsern. Auf dem obersten Brett stehen drei Dosen **Proteinpulver**: Vanille, Schokolade und ohne Geschmack. Bonnie und Clyde meiden den Raum an Trainingstagen vorsorglich. **Advent:** Ganz hinten im Regal steht die Dose mit den Plätzchen, beschriftet mit „Schrauben, M8“.
+
+### Obergeschoss
+
+**Flur oben, 10,0 m².** Ein Fenster nach Südosten zum Balkon, Türen zum Bad, zum Schlafzimmer, zum Ankleidezimmer und zum Trainingszimmer. Hier wird das Licht wärmer. An der Blockwand hängen kleine Lampen mit Schirmen aus rotem Stoff, und auf den Dielen liegt ein langer Läufer. Vorn beginnt die Treppe zum Dachboden. **Advent:** Die Girlande vom Geländer läuft bis hier herauf, und im Fenster leuchtet ein goldener Stern über den Balkon auf die Gasse.
+
+**Schlafzimmer, 21,9 m².** Zwei Fenster nach Nordwesten zur Ruine, eines nach Nordosten, Türen zum Flur, zum Bad und zum Ankleidezimmer. Die Wände haben die Farbe von schwerem Rotwein. Rechts steht das **Bett** aus schwarzem Eisen, zwei Meter breit, mit Bettwäsche aus **Satin** und dem Fußende zur Aussicht. Darüber hängt die **Kohlezeichnung**, der Rücken einer Frau in wenigen Strichen. Auf dem Nachttisch steht eine kleine Lampe, und was in der Schublade liegt, geht niemanden etwas an. Fiora würde es trotzdem sagen, wenn man fragt.
+
+Gleich rechts neben der Tür steht eine Kommode aus dunklem Nussbaum mit dem **Plattenspieler**. Bleibt die Tür zum Bad offen, reicht die Musik bis in die Wanne. In der Ecke am Fenster steht der **Samtsessel**, über dem meistens etwas aus Spitze liegt, und neben ihm lehnt der hohe **Spiegel**. Abends brennen Kerzen in Gläsern, weil Clyde eine offene Flamme für ein Spielangebot hält. **Advent:** Rot ist der Raum ohnehin, also kommt nur Gold dazu: eine feine Lichterkette am Eisen des Betts, ein Zweig über dem Spiegel und Kerzen in goldenen Gläsern auf den Fensterbänken zur Ruine.
+
+**Bad, 13,1 m².** Ein Fenster nach Nordwesten, eines nach Südwesten, Türen zum Flur und zum Schlafzimmer. Die Fliesen sind **dunkelgrün**, handgemacht und jede ein wenig anders, die Hähne und Rohre aus **Messing**. Rechts steht die **Wanne** frei vor dem Fenster, mit einem Brett quer darüber für Kerzen, ein Glas Wasser und das Käsebrot. Von hier sieht man abends die Ruine im letzten Licht, und dort oben sieht man nur ein schwach leuchtendes Fenster. Links reihen sich WC, ein Waschtisch aus einer alten Anrichte und in der Ecke die gemauerte Dusche. Nach einem Rennwochenende bleibt Fiora in der Wanne, bis das Wasser kalt ist. Eine Uhr gibt es in diesem Raum nicht. **Advent:** ein Kranz aus Eukalyptus mit goldenem Band über dem Spiegel, und auf dem Wannenbrett eine rote Kerze mehr.
+
+**Ankleidezimmer, 15,4 m².** Ein Fenster und die Balkontür nach Südosten, ein Fenster nach Nordosten, Türen zum Flur und zum Schlafzimmer. Vom Flur aus gesehen ist die linke Seite eine kleine **Boutique**. Gleich neben der Tür steht der **Dessousschrank**, ein alter Wäscheschrank mit flachen Schubladen, vier für Rot und eine für alles andere. Daneben hängt an Messingstangen, was Fiora sonst trägt, viel Schwarz, etwas Creme, unten die Stiefel in Reihe. Kleine Strahler werfen warmes Licht, in der Mitte steht ein runder **Hocker aus rotem Samt** und neben der Balkontür ein Spiegel, in dem man sich ganz sieht. An der Wand hängt eine einzige Fotografie von [[Personenband_Feuerwehr II|Clémence Fournier]]: der Shelby im Dunkeln, helles Leder und eine Hand am Holzlenkrad.
+
+Rechts hinten beginnt die **Boxengasse**. Hier hängen die Rennanzüge, die ihren Dienst getan haben, aus der Formelzeit, aus dem GT4 und dem GT3, und darüber stehen auf einem Bord die Helme dazu. Manche haben noch Fliegen am Visier. Das Regal ist aus Metall, das Licht ist weiß, und es riecht nach Gummi. Zwischen Spitze und Startnummer liegen drei Schritte. Fiora hält das für die kürzeste Beschreibung ihrer Person. **Advent:** Über dem Spiegel hängt eine Girlande in Rot und Gold, und jeder Helm trägt eine Schleife.
+
+**Trainingszimmer, 16,3 m².** Ein Fenster nach Südosten zum Balkon, eines nach Südwesten, die Tür zum Flur. Der Raum ist hell und fast leer. In der Mitte liegt die **Matte**, hinten stehen die Gewichte und eine Bank, und an der Blockwand hängt ein Geschirr für den **Nacken**. Fiora zieht damit den Kopf gegen ein Gewicht zur Seite, so wie eine schnelle Kurve es tun würde. Bonnie legt sich dazu auf die Matte und dehnt sich, ohne Anleitung und deutlich besser. **Advent:** ein Kranz am Fenster und eine Weihnachtsmannmütze auf der schwersten Hantel.
+
+### Dachboden
+
+**Dachboden, 79,3 m².** Ein Fenster nach Nordwesten, die Balkontür nach Südosten. Oben riecht es nach warmem Holz und Möbelwachs. Links stehen die **Möbel**, von denen Fiora sich nicht trennen kann: drei Kommoden, ein Schaukelstuhl, eine Wiege und ein Sekretär mit einem Geheimfach, das sie noch nicht aufbekommen hat. An jedem hängt ein Zettel mit einem Preis. Die Preise sind so hoch, dass niemand kauft, und genau dafür sind sie gemacht.
+
+Rechts liegt die **Kartzeit**. Im Regal stehen die Pokale, blank geputzt von Gianna bei ihrem letzten Besuch, dazwischen die ersten Helme, der kleinste kaum größer als eine Melone. In den Kisten sind Handschuhe, Startnummern und Zeitenlisten. Beschriftet hat sie ihr Vater, mit Ort, Jahr und Kommentar. „Regen. Dritte. Der Reifen war schuld“, steht auf einer. In den freien Mittelgang fällt nachmittags die Sonne, und dort schläft Clyde, wenn auf seinem Balkon Schnee liegt. **Advent:** Die leeren Kartons für den Schmuck stehen neben der Treppe. In einem sitzt immer eine Katze.
+
+### Stadel
+
+**Stadel, 22,8 m².** Das zweiflügelige Tor nach Südwesten, ein Fenster nach Nordosten. In der Mitte steht der **Shelby** unter seiner Plane, und auf der Plane liegen Bonnie und Clyde. Links an der Wand ist die **Werkbank**, darunter der rote **Werkzeugkasten** mit fünf Fächern, alten Aufklebern und ohne Zehnerschlüssel. Darüber hängt eine Schiefertafel, auf der Fiora die Zeitstrafen der Katzen führt. Verbüßt wurde bisher keine.
+
+Rechts wartet das **Möbelstück**, das gerade an der Reihe ist, zurzeit ein Küchenschrank mit elf Schichten Lack. Bei der siebten kam ein Blau zum Vorschein, und seitdem überlegt sie. Auf dem Boden sind mit Kreide die Standplätze der Räder markiert, auf den Zentimeter. **Advent:** Über der Werkbank hängt eine Lichterkette in Rot und Gold, und der Shelby hat eine große rote Schleife auf der Haube. Sie liegt über der Plane, damit er sich keine Kratzer holt.

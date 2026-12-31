@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Grundrisse Turoldgasse 9, Gassen, Neelville: Erdgeschoss, Obergeschoss, Dachboden und Stadel; unmöbliert und mit Platzhaltern.
+"""Grundrisse Turoldgasse 9, Gassen, Neelville: Erdgeschoss, Obergeschoss, Dachboden und Stadel; unmöbliert und möbliert.
 
 Maßstab 1 : 50, 1 m = 30 px. Achsen wie im Lageplan: Nullpunkt = Hausmitte, x nach Nordosten entlang der Turoldgasse,
 y nach Südosten zur Gasse. Der Garten (Nordwesten) ist oben, die Gasse liegt unten, Norden zeigt nach rechts oben (53 Grad).
 Alle Geschosse haben denselben Nullpunkt; Treppen und Schornstein liegen übereinander, beide Läufe in derselben Richtung.
-Die Möbel sind Platzhalter, bis Kapitel 4 des Hausbuchs die Räume beschreibt.
+Die Möbel stehen wie in Kapitel 4 des Hausbuchs beschrieben; der Baum in der Stube steht nur im Advent.
 
 Aufruf:
   python3 Turoldgasse_9_Grundrisse.py             beide Blätter (SVG neben dem Skript)
@@ -89,20 +89,22 @@ TUEREN = [
     (ST, (-1.1, -22.1), (0, 1), (-1, 0), 1.5, HW, "Stadel", "Zufahrt, linker Torflügel", True),
     (ST, (-1.1, -19.1), (0, -1), (-1, 0), 1.5, HW, "Stadel", "Zufahrt, rechter Torflügel", True),
 ]
-# Möbel (Platzhalter): Raum, Beschriftung, x, y, b, h, Höhe, Art ("kueche", "fest", "auto", sonst "platz")
+# Möbel: Raum, Beschriftung, x, y, b, h, Höhe, Art ("kueche", "fest", "auto", "rund", "baum", "geraet" = steht auf der Arbeitsplatte, sonst "platz")
 MOEBEL = [
     ("Flur", "Garderobe", -2.0, 2.95, 0.35, 0.9, 1.9, "platz"),
     ("Stube", "Kachelofen", 0.8, -0.8, 1.3, 1.0, 1.9, "fest"),
     ("Stube", "Ofenbank", 0.8, 0.2, 1.3, 0.4, 0.45, "platz"),
     ("Stube", "Regal", 0.8, 1.0, 0.35, 1.5, 1.9, "platz"),
     ("Stube", "Sofa", 3.7, 0.4, 0.95, 2.2, 0.8, "platz"),
-    ("Stube", "Tisch", 2.55, 1.15, 0.7, 0.7, 0.4, "platz"),
-    ("Stube", "Sessel", 3.55, 2.95, 0.8, 0.8, 0.8, "platz"),
+    ("Stube", "Reifen", 2.7, 1.15, 0.68, 0.68, 0.4, "rund"),
+    ("Stube", "Sessel", 3.75, 3.0, 0.8, 0.8, 0.8, "platz"),
+    ("Stube", "Baum", 2.3, 3.0, 0.85, 0.85, 2.2, "baum"),
     ("Küche", "Ofentür", 1.35, -1.2, 0.75, 0.3, 1.2, "fest"),
     ("Küche", "Kühl- schrank", 0.3, -3.9, 0.6, 0.6, 1.8, "kueche"),
     ("Küche", "Zeile mit Herd und Spüle", 0.9, -3.9, 3.1, 0.6, 0.9, "kueche"),
     ("Küche", "Zeile", 4.0, -3.9, 0.65, 2.0, 0.9, "kueche"),
-    ("Küche", "Schrank", -0.55, -2.05, 1.2, 0.45, 1.9, "platz"),
+    ("Küche", "Sage", 4.28, -2.35, 0.351, 0.318, 1.3, "geraet"),
+    ("Küche", "Geschirr", -0.55, -2.05, 1.2, 0.45, 1.9, "platz"),
     ("Küche", "Bank", -4.65, -3.6, 0.45, 1.8, 0.45, "platz"),
     ("Küche", "Esstisch", -4.1, -3.5, 0.85, 1.6, 0.75, "platz"),
     ("Küche", "Stuhl", -3.2, -3.35, 0.42, 0.42, 0.9, "platz"), ("Küche", "Stuhl", -3.2, -2.65, 0.42, 0.42, 0.9, "platz"),
@@ -112,18 +114,22 @@ MOEBEL = [
     ("Kammer", "Bild- schirm", -4.65, -0.15, 0.42, 1.2, 0.95, "platz"),
     ("Vorrat", "Wasch- masch.", -4.65, 3.3, 0.6, 0.6, 0.85, "kueche"),
     ("Vorrat", "Regal", -3.9, 3.55, 1.7, 0.35, 2.0, "platz"),
+    ("Vorrat", "Warm- wasser", -2.65, 1.3, 0.5, 0.5, 1.6, "platz"),
     ("Vorrat", "Truhe", -4.65, 1.5, 0.6, 1.1, 0.85, "platz"),
     ("Schlafzimmer", "Bett 2 m", 2.1, -1.7, 2.0, 2.1, 0.6, "platz"),
     ("Schlafzimmer", "Nacht- tisch", 1.64, -0.05, 0.42, 0.42, 0.55, "platz"),
     ("Schlafzimmer", "Kommode", 0.8, -2.55, 0.5, 1.2, 0.9, "platz"),
-    ("Schlafzimmer", "Sessel", 4.0, -3.95, 0.8, 0.8, 0.8, "platz"),
+    ("Schlafzimmer", "Samtsessel", 4.05, -4.05, 0.8, 0.8, 0.8, "platz"),
+    ("Schlafzimmer", "Spiegel", 4.7, -3.15, 0.2, 0.65, 1.8, "platz"),
     ("Bad", "Badewanne", -4.05, -3.8, 1.7, 0.75, 0.6, "platz"),
     ("Bad", "Dusche", -4.95, -1.5, 1.0, 1.0, 2.0, "platz"),
     ("Bad", "Waschtisch", -3.75, -1.0, 1.2, 0.5, 0.85, "platz"),
     ("Bad", "WC", -2.35, -1.05, 0.4, 0.55, 0.8, "platz"),
-    ("Ankleidezimmer", "Schrank", 0.8, 0.55, 2.4, 0.6, 2.1, "platz"),
+    ("Ankleidezimmer", "Kleiderstangen", 0.8, 0.55, 2.4, 0.6, 2.1, "platz"),
     ("Ankleidezimmer", "Dessousschrank", 0.8, 1.35, 0.5, 1.2, 1.5, "platz"),
-    ("Ankleidezimmer", "Tisch", 3.2, 3.65, 1.2, 0.5, 0.8, "platz"),
+    ("Ankleidezimmer", "Hocker", 2.6, 2.35, 0.55, 0.55, 0.45, "rund"),
+    ("Ankleidezimmer", "Spiegel", 0.95, 4.02, 0.8, 0.15, 2.0, "platz"),
+    ("Ankleidezimmer", "Rennanzüge", 4.45, 2.85, 0.5, 1.3, 1.9, "platz"),
     ("Trainingszimmer", "Matte", -4.1, 2.0, 0.8, 1.9, 0.02, "platz"),
     ("Trainingszimmer", "Bank", -4.85, -0.3, 0.6, 1.3, 0.5, "platz"),
     ("Trainingszimmer", "Gewichte", -3.6, -0.35, 1.4, 0.45, 0.9, "platz"),
@@ -243,18 +249,20 @@ def moebel(g):
     for raum, n, x, y, b, h, ho, art in MOEBEL:
         if GESCHOSS[raum] != g: continue
         o.append(re_((x, y, b, h), {"kueche": P["gruen2"], "fest": P["ziegel"], "auto": P["wasser"]}.get(art, P["papier"]), f"{raum}: {n.replace('- ', '')}, {de(b, 2)} x {de(h, 2)} m", 0.025))
+        if art in ("rund", "baum"): o[-1] = f'<circle cx="{x + b / 2:.2f}" cy="{y + h / 2:.2f}" r="{b / 2:.2f}" fill="{P["gruen"] if art == "baum" else P["papier"]}" stroke="{P["kontur"]}" stroke-width="0.025"/><!-- {raum}: {"Christbaum im Advent" if art == "baum" else n}, Durchmesser {de(b, 2)} m -->'
         hochkant = h > b * 1.15 and len(n) > 3; l = h if hochkant else b
-        gr = min(0.2, 0.92 * l / (0.52 * len(n))); c1 = "#fff" if art == "auto" else None
+        gr = min(0.2, 0.92 * l / (0.52 * len(n))); c1 = "#fff" if art in ("auto", "baum") else None
         if "- " in n:
             a, c = n.split("- "); gr = min(.17, .9 * b / (.52 * (max(len(a), len(c)) + 1))); o += [txt(x + b / 2, y + h / 2 - gr * .15, a + "-", gr), txt(x + b / 2, y + h / 2 + gr * .95, c, gr)]
+        elif h < .2: o.append(txt(x + b / 2, y - .06, n, .16))
         elif hochkant: o.append(txt(x + b / 2 + gr * .33, y + h / 2, n, gr, c1, dreh=-90))
         else: o.append(txt(x + b / 2, y + h / 2 + gr * .33, n, gr, c1))
     return o
 LAGE = {  # Raumname und Fläche: unmöbliert, mit Platzhaltern (x, y, Größe)
-    "Flur": ((-1.1, -.55, .3), (-1.1, -.55, .28)), "Stube": ((2.75, 1.7, .36), (2.4, 2.4, .3)), "Küche": ((-2.6, -2.7, .36), (2.3, -2.4, .3)),
+    "Flur": ((-1.1, -.55, .3), (-1.1, -.55, .28)), "Stube": ((2.75, 1.7, .36), (1.85, 2.3, .3)), "Küche": ((-2.6, -2.7, .36), (2.3, -2.4, .3)),
     "Gäste-WC": ((-3.5, -1.0, .24), (-3.45, -1.15, .2)), "Kammer": ((-3.4, .7, .3), (-3.0, .98, .16)), "Vorrat": ((-3.5, 2.8, .3), (-3.5, 3.0, .24)),
     "Flur oben": ((-.3, 3.3, .28), (-.3, 3.3, .28)), "Schlafzimmer": ((2.9, -1.6, .36), (2.3, -2.7, .3)), "Bad": ((-3.2, -2.3, .36), (-3.3, -2.2, .3)),
-    "Ankleidezimmer": ((2.9, 2.2, .32), (2.9, 2.2, .28)), "Trainingszimmer": ((-3.2, 1.8, .32), (-2.95, 1.35, .28)), "Dachboden": ((-1.3, 2.4, .32), (-1.2, -.45, .26)), "Stadel": ((2.1, -20.6, .34), (4.2, -22.0, .26))}
+    "Ankleidezimmer": ((2.9, 2.2, .32), (2.75, 1.65, .28)), "Trainingszimmer": ((-3.2, 1.8, .32), (-2.95, 1.35, .28)), "Dachboden": ((-1.3, 2.4, .32), (-1.2, -.45, .26)), "Stadel": ((2.1, -20.6, .34), (4.2, -22.0, .26))}
 def namen(g, moebliert):
     o = []
     for r in RAEUME:
@@ -304,14 +312,14 @@ def blatt(moebliert):
     x, y, *_ = STADEL
     o.append(f'<g transform="translate({9.9 - x} {8.4 - y})"><!-- Stadel -->'); o.append(txt(x, y - .35, "Stadel hinter dem Haus", .45, fett=True, anker="start")); o += geschoss(ST, moebliert); o.append('</g>')
     leg = [(P["wand"], "Wand"), (P["glas"], "Fenster"), (P["ziegel"], "Schornstein, Kachelofen"), (P["weg"], "Außentür, Stufen, Terrasse"), (P["neben"], "Nebenfläche, Balkon")]
-    if moebliert: leg += [(P["papier"], "Möbel (Platzhalter)"), (P["gruen2"], "Küche, Waschmaschine"), (P["wasser"], "Shelby")]
+    if moebliert: leg += [(P["papier"], "Möbel"), (P["gruen2"], "Küche, Waschmaschine"), (P["wasser"], "Shelby"), (P["gruen"], "Christbaum im Advent")]
     for i, (c, s) in enumerate(leg):
-        x, y = 7.8 + 5.6 * (i // 4), 14.0 + .6 * (i % 4)
+        x, y = 7.8 + 5.6 * (i // 5), 13.6 + .6 * (i % 5)
         o.append(f'<rect x="{x:.2f}" y="{y:.2f}" width="0.55" height="0.36" fill="{c}" stroke="{P["kontur"]}" stroke-width="0.03"/>'); o.append(txt(x + .75, y + .29, s, .27, anker="start"))
     o.append(txt(7.8, 16.8, "Gestrichelt: 2 m lichte Höhe unter der Dachschräge", .25, P["schrift2"], anker="start"))
     o.append(f'<rect x="7.8" y="17.7" width="5" height="0.12" fill="{P["kontur"]}"/><!-- Maßstabsleiste 5 m -->'); o.append(txt(10.3, 17.55, "5 m", .27))
     o.append(f'<g transform="translate(17.8 17.4) rotate(53)"><path d="M0 -.8 L.3 .4 L0 .2 L-.3 .4 Z" fill="{P["kontur"]}"/></g>' + txt(18.75, 16.9, "N", .4) + '<!-- Nordpfeil, 53 Grad -->')
-    o.append(txt(6.4, 19.1, f'Turoldgasse 9 · Grundrisse ({"Möbel als Platzhalter" if moebliert else "unmöbliert"})', .55, fett=True)); o.append('</svg>')
+    o.append(txt(6.4, 19.1, f'Turoldgasse 9 · Grundrisse ({"möbliert" if moebliert else "unmöbliert"})', .55, fett=True)); o.append('</svg>')
     return "\n".join(o)
 
 if __name__ == "__main__":

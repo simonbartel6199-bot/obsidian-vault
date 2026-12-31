@@ -262,7 +262,7 @@ Die andere ist **Tabea Cordier (29)**, Mechanikerin am Ford mit der Startnummer 
 | **Sportbrille** | Scicon, leuchtend pink | große, blau verspiegelte Scheibe, zum Laufen | neben der Haustür, bei den Laufschuhen |
 | **Laufuhr** | — | führt Bestzeiten für jeden Abschnitt rund um Neelville | am Handgelenk |
 | **Massagestab** | Fun Factory Vim, schwarz, 31,5 cm | biegsamer Hals, Kopf aus Silikon, fünf Stufen und drei Rhythmen, wasserdicht, lädt über USB-C. Für sich allein, für entspannte Abendstunden und gegen den verspannten Nacken nach einem Rennen. Sie macht daraus kein Geheimnis und keine Geschichte | in der Schublade am Bett |
-| **Espressomaschine** | — | das Einzige in der Küche, das sie neu gekauft hat | auf der Arbeitsfläche |
+| **Espressomaschine** | Sage the Barista Express (SES875BSS), gebürsteter Edelstahl | Siebträger mit eingebautem Mahlwerk und Druckmesser, Wassertank 2 l; das Einzige in der Küche, das sie neu gekauft hat | auf der Arbeitsfläche |
 
 **Im Rennwagen.** Dort fährt nichts mit, was nicht ins Auto gehört. Einen Glücksbringer hat sie nicht. Es wäre kein Platz dafür, es kommt auf jedes Gramm an, und sie glaubt sowieso nicht daran.
 
