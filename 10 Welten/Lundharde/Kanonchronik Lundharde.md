@@ -6,6 +6,154 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `59e71e3c` Merge pull request #102 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Orte und Bauwerke** (142)
+
+> [!note]- Alle Änderungen
+> - Alte Waage (Frederikskoog): gf_bis 3040 → 3215; gf_von 3016 → 3191
+> - Altes E-Werk am Kanal (Nesborg): gf_bis 2303 → 2485; gf_von 2288 → 2470
+> - Am Sande (Nesborg): gf_bis 1868 → 1946; gf_von 1842 → 1920
+> - Amtsgericht (Reetum): gf_bis 1305 → 340; gf_von 1294 → 329; liegt in Reetum → Marktviertel (Reetum)
+> - Anglerverein Nordau, Bootsschuppen (Nesborg): gf_bis 2559 → 2577; gf_von 2551 → 2569
+> - Bahnhof Frederikskoog: gf_bis 3086 → 3259; gf_von 3065 → 3240
+> - Bahnhof Nesborg: gf_bis 1817 → 1853; gf_von 1787 → 1823
+> - Bahnhof Reetum: gf_bis 1039 → 1240; gf_von 1000 → 1201
+> - Bahnhof Sandhörn: gf_bis 2841 → 2837; gf_von 2828 → 2824
+> - Bahnhofsvorplatz (Reetum): gf_bis 1050 → 1251; gf_von 1040 → 1241
+> - Bardautor (Reetum): gf_bis 711 → 871; gf_von 665 → 825
+> - Barocke Backsteinzeilen (Nesborg): Baujahre Standort: diagonal zur Landzunge, Domhalbinsel → Baujahr: Barock; Baustil – → Stil: Backstein, traufständig; gf_bis 2111 → 1710; gf_von 2096 → 1695; liegt in Sülzviertel → Domhalbinsel; stil – → Backstein, traufständig; Zeit – → Barock
+> - Berufsbildende Schule Lundharde (Nesborg): gf_bis 2515 → 2203; gf_von 2501 → 2189; liegt in Nesborg → Sülzviertel
+> - Bestattungsinstitut Friedhof (Reetum): gf_bis 1376 → 1044; gf_von 1369 → 1037; liegt in Reetum → Mühlenviertel
+> - Brand- und Feuerwehrmuseum (Nesborg): gf_bis 2029 → 2107; gf_von 1957 → 2035
+> - Brunnenhaus (Nesborg): gf_bis 2178 → 2298; gf_von 2156 → 2276
+> - Busdepot Nesborg: gf_bis 2577 → 2568; gf_von 2569 → 2560
+> - Busdepot Reetum-Norderhavn: gf_bis 1510 → 1448; gf_von 1502 → 1440
+> - Campingplatz am See (Lundharde): Baujahre Adresse: Landzungenweg 1, Wohnhaus Landzungenweg 3 → Standort: Landzunge im Lundsee; Baustil – → Adresse: Landzungenweg 1, Wohnhaus Landzungenweg 3; gf_bis 3340 → 3409; gf_von 3331 → 3389; stufe — → G
+> - Campingplatz an der Küste (Lundharde): Baujahre Adresse: Zum Campingplatz 1 → Baujahr: seit den fünfziger Jahren; Baustil – → Standort: Nordküste hinter dem Sandstrand; gf_bis 3330 → 3388; gf_von 3321 → 3369; stufe — → G; Zeit – → seit den fünfziger Jahren
+> - Der Bunker (Norderhavn): gf_bis 3230 → 2997; gf_von 3217 → 2984
+> - Der Kanal (Nesborg): gf_bis 2257 → 2439; gf_von 2239 → 2421
+> - DGzRS-Station Bakendorp: gf_bis 2755 → 2693; gf_von 2744 → 2682
+> - Die vierzehn Hallenhäuser (Lundharde): gf_bis 2975 → 3150; gf_von 2958 → 3133
+> - Dom St. Petri (Nesborg): gf_bis 1614 → 1609; gf_von 1533 → 1528; stufe — → G
+> - Domhof (Nesborg): gf_bis 1670 → 1665; gf_von 1657 → 1652
+> - Domplatz (Nesborg): gf_bis 1638 → 1633; gf_von 1615 → 1610
+> - Domschule (Nesborg): gf_bis 2455 → 1720; gf_von 2446 → 1711; liegt in Nesborg → Domhalbinsel
+> - Dorflinde Osterlund: gf_bis 2987 → 3160; gf_von 2976 → 3151
+> - Fahrradverleih der Stadt (Reetum): gf_bis 868 → 1028; gf_von 858 → 1018
+> - Feuerwache am Wall (Reetum): gf_bis 755 → 915; gf_von 712 → 872; stufe A → G
+> - Feuerwache Frederikskoog: gf_bis 3116 → 3289; gf_von 3087 → 3260
+> - Feuerwache Nesborg: gf_bis 1956 → 2034; gf_von 1903 → 1981; stufe A → G
+> - Feuerwache Sandhörn: gf_bis 3216 → 2859; gf_von 3206 → 2849
+> - Feuerwehrhaus Bakendorp: gf_bis 2811 → 2747; gf_von 2802 → 2740
+> - Fischerwerder — Rorbu-Siedlung (Reetum): gf_bis 1232 → 1496; gf_von 1185 → 1449
+> - Freikirche Nesborg: gf_bis 2541 → 2220; gf_von 2525 → 2204; liegt in Nesborg → Sülzviertel
+> - Friedhof (Reetum): gf_bis 1172 → 1382; gf_von 1159 → 1369
+> - Friedhof Nesborg: gf_bis 2419 → 2550; gf_von 2406 → 2537
+> - Fußballplatz (Nesborg): gf_bis 2405 → 2536; gf_von 2395 → 2526
+> - Fähranleger Skandinavien (Norderhavn): gf_bis 3160 → 2938; gf_von 3139 → 2917
+> - Galerie am Kai (Reetum): gf_bis 1501 → 671; gf_von 1492 → 662; liegt in Reetum → Kaiviertel
+> - Galerie Speicherlicht (Reetum): gf_bis 1491 → 771; gf_von 1482 → 762; liegt in Reetum → Speicherviertel
+> - Gemeindesaal Sülzviertel (Nesborg): gf_bis 2568 → 2229; gf_von 2560 → 2221; liegt in Nesborg → Sülzviertel
+> - Gemeinschaftsschule Frederikskoog: gf_bis 3287 → 3358; gf_von 3271 → 3342
+> - Gemeinschaftsschule Nesborg: gf_bis 2500 → 2188; gf_von 2483 → 2171; liegt in Nesborg → Sülzviertel
+> - Gertrudenschule (Reetum): gf_bis 972 → 1173; gf_von 929 → 1130
+> - Gerätehaus Holtum: gf_bis 2937 → 3112; gf_von 2927 → 3102
+> - Gerätehaus Langby: gf_bis 3311 → 3091; gf_von 3297 → 3077
+> - Gesamtschule Reetum: gf_bis 997 → 1198; gf_von 973 → 1174
+> - Giebelhäuser im Barockraster (Nesborg): Baujahre Standort: Marktviertel und angrenzende Straßen → Baujahr: Wiederaufbau nach 1683; Baustil – → Stil: Barock, geplante Reihenbebauung; gf_bis 1839 → 1875; gf_von 1818 → 1854; stil – → Barock, geplante Reihenbebauung; Zeit – → Wiederaufbau nach 1683
+> - Grachtenhäuser Frederikskoog: gf_bis 3138 → 3309; gf_von 3117 → 3290
+> - Gradierbau (Nesborg): gf_bis 2347 → 2400; gf_von 2304 → 2357; liegt in Nesborg → Kurpark und Landzunge
+> - Grundschule Bakendorp: gf_bis 2801 → 2739; gf_von 2794 → 2732
+> - Grundschule Frederikskoog: gf_bis 3270 → 3341; gf_von 3262 → 3333
+> - Grüne Fassaden des Hafenviertels (Sandhörn): gf_bis 3238 → 2867; gf_von 3231 → 2860
+> - Güterschuppen (Reetum): gf_bis 1272 → 1398; gf_von 1257 → 1383
+> - Handelsmuseum (Reetum): gf_bis 595 → 733; gf_von 579 → 717
+> - Handwerkskammer Lundharde (Reetum): gf_bis 1425 → 643; gf_von 1410 → 628; liegt in Reetum → Kaiviertel
+> - Haus am Kurpark (Nesborg): gf_bis 2482 → 1917; gf_von 2475 → 1910; liegt in Nesborg → Marktviertel (Nesborg)
+> - Haus Rickmers (Langby): gf_bis 3381 → 3099; gf_von 3374 → 3092
+> - Haus Seifert-Thoms (Sandhörn): gf_bis 3373 → 2884; gf_von 3366 → 2877
+> - Haus St. Jürgen (Reetum): gf_bis 1360 → 1427; gf_von 1353 → 1420
+> - Herrenbrücke (Nesborg): gf_bis 2287 → 2469; gf_von 2274 → 2456
+> - Hochschule für Ozeanografie (Reetum): gf_bis 411 → 494; gf_von 375 → 458
+> - Hotels im Backsteinlook (Nesborg): gf_bis 2434 → 1890; gf_von 2420 → 1876; liegt in Nesborg → Marktviertel (Nesborg)
+> - Hummerbuden Bakendorp: gf_bis 2743 → 2681; gf_von 2726 → 2664
+> - Häuser der Langen Straße (Langby): gf_bis 2926 → 3067; gf_von 2901 → 3044
+> - Hühnerhof (Reetum): gf_bis 857 → 1017; gf_von 836 → 996
+> - Inselhafen Bakendorp: gf_bis 2725 → 2663; gf_von 2710 → 2648
+> - Jürgensmühle (Reetum): gf_bis 819 → 979; gf_von 787 → 947
+> - Kirche Bakendorp: gf_bis 2793 → 2731; gf_von 2756 → 2694
+> - Kirche Frederikskoog: gf_bis 3064 → 3239; gf_von 3041 → 3216
+> - Kirche Sandhörn: gf_bis 2827 → 2823; gf_von 2812 → 2808
+> - Kleiner Hafen (Frederikskoog): gf_bis 3365 → 3446; gf_von 3358 → 3421; material – → Beton; stufe — → G
+> - Kleingartenanlage Am Wall (Reetum): gf_bis 1158 → 1368; gf_von 1143 → 1353
+> - Klinikum Reetum: gf_bis 1080 → 1281; gf_von 1051 → 1252
+> - Kreissparkasse Lundharde (Reetum): gf_bis 1344 → 378; gf_von 1306 → 341; liegt in Reetum → Marktviertel (Reetum)
+> - Kreuzfahrtkai (Norderhavn): gf_bis 3170 → 2948; gf_von 3161 → 2939
+> - Kreuzgang mit Kräutergarten (Nesborg): gf_bis 1656 → 1651; gf_von 1639 → 1634
+> - Kurhaus (Nesborg): gf_bis 2236 → 2356; gf_von 2200 → 2320
+> - Kurpark (Nesborg): gf_bis 2155 → 2275; gf_von 2116 → 2236
+> - Leuchtfeuermast am Yachthafen (Reetum): gf_bis 1256 → 627; gf_von 1246 → 617; liegt in Reetum → Kaiviertel
+> - Leuchtturm Bakenplate (Lundharde): gf_bis 2649 → 2647; gf_von 2598 → 2596
+> - Leuchtturm Sandhörn: gf_bis 2709 → 2807; gf_von 2650 → 2750
+> - Lokschuppen (Reetum): gf_bis 1293 → 1419; gf_von 1273 → 1399
+> - Lundburgbrücke (Nesborg): gf_bis 2273 → 2455; gf_von 2258 → 2440
+> - Lundburggasse (Nesborg): gf_bis 1683 → 1678; gf_von 1671 → 1666
+> - Lundharde TV, Studio (Reetum): gf_bis 1454 → 761; gf_von 1443 → 750; liegt in Reetum → Speicherviertel
+> - Lundharder Bote, Redaktion (Reetum): gf_bis 1392 → 394; gf_von 1385 → 387; liegt in Reetum → Marktviertel (Reetum)
+> - Markt (Nesborg): gf_bis 1741 → 1778; gf_von 1720 → 1757
+> - Mennonitenhaus (Frederikskoog): gf_bis 3015 → 3190; gf_von 2988 → 3163
+> - Museum 1683 (Reetum): gf_bis 611 → 749; gf_von 596 → 734
+> - MVZ Nesborg: gf_bis 2466 → 1901; gf_von 2456 → 1891; liegt in Nesborg → Marktviertel (Nesborg)
+> - Mühlenmuseum (Reetum): gf_bis 835 → 995; gf_von 820 → 980
+> - Nesborg-Arena: gf_bis 2394 → 2525; gf_von 2366 → 2497
+> - Nikolaikirche (Reetum): gf_bis 497 → 580; gf_von 447 → 530
+> - Norderhavn (K-41): Baujahre – → Baujahr: Ausbau im späten 19. Jahrhundert, nach der Sturmflut 1962 aufgeschüttet; Baustil – → Stil: Hafenanlage, Zweckbauten der sechziger und siebziger Jahre; gf_bis 3346 → 2916; gf_von 3341 → 2887; material – → Beton; stil – → Hafenanlage, Zweckbauten der sechziger und siebziger Jahre; stufe — → G; Zeit – → Ausbau im späten 19. Jahrhundert, nach der Sturmflut 1962 aufgeschüttet
+> - Ozeanografisches Museum (Reetum): gf_bis 374 → 457; gf_von 331 → 414
+> - Polizeidirektion Reetum: Baustil Stil: lübisch-wismarische Backsteingotik, Treppengiebel → Stil: Backsteingotik, Treppengiebel; gf_bis 1409 → 1069; gf_von 1393 → 1053; liegt in Reetum → Mühlenviertel; stil lübisch-wismarische Backsteingotik, Treppengiebel → Backsteingotik, Treppengiebel
+> - Polizeiwache Nesborg: gf_bis 2524 → 2559; gf_von 2516 → 2551
+> - Rathaus Frederikskoog: gf_bis 3261 → 3332; gf_von 3247 → 3318
+> - Rathaus Nesborg: gf_bis 1719 → 1756; gf_von 1686 → 1723
+> - Reetgedeckte Waldhäuser (Lundharde): gf_bis 2957 → 3130; gf_von 2938 → 3113
+> - Ruderclub Nesborg, Bootshaus am Kanal: gf_bis 2550 → 2494; gf_von 2542 → 2486
+> - Ruderverein Reetum, Bootshaus: gf_bis 1481 → 661; gf_von 1473 → 653; liegt in Reetum → Kaiviertel
+> - Sandschule (Nesborg): gf_bis 2445 → 2118; gf_von 2435 → 2108; liegt in Nesborg → Sandviertel
+> - Schifferkirche Langby: gf_bis 2900 → 3043; gf_von 2855 → 3000
+> - Schifferschule Langby: gf_bis 3296 → 3076; gf_von 3288 → 3068
+> - Segelclub Reetum, Bootsschuppen: gf_bis 1472 → 652; gf_von 1464 → 644; liegt in Reetum → Kaiviertel
+> - Seniorenheim Koogblick (Frederikskoog): gf_bis 3246 → 3317; gf_von 3239 → 3310
+> - Seniorenresidenz Domblick (Nesborg): Baujahre Baujahr: Barockraster, Umbau zum Pflegeheim → Baujahr: nach 1683, Umbau zum Pflegeheim; Baustil Stil: Backstein-Giebelhaus → Stil: Backstein-Giebelhaus im Barockraster; gf_bis 2474 → 1909; gf_von 2467 → 1902; liegt in Nesborg → Marktviertel (Nesborg); stil Backstein-Giebelhaus → Backstein-Giebelhaus im Barockraster; Zeit Barockraster, Umbau zum Pflegeheim → nach 1683, Umbau zum Pflegeheim
+> - Seniorenzentrum Am Wall (Reetum): gf_bis 1368 → 1036; gf_von 1361 → 1029; liegt in Reetum → Mühlenviertel
+> - Silos und Schüttgutliegeplatz (Norderhavn): gf_bis 3191 → 2969; gf_von 3183 → 2961
+> - Speicher auf dem Mauerrest (Reetum): gf_bis 446 → 529; gf_von 412 → 495
+> - St. Gertrud (Reetum): gf_bis 928 → 1129; gf_von 877 → 1078
+> - St. Jürgen (Reetum): gf_bis 664 → 824; gf_von 614 → 774
+> - St. Katharinen (Nesborg): gf_bis 2079 → 2170; gf_von 2034 → 2125
+> - St. Laurentius (Nesborg): gf_bis 1902 → 1980; gf_von 1869 → 1947
+> - St. Marien (Nesborg): adresse – → Marktgasse 43; gf_bis 1786 → 1822; gf_von 1742 → 1779; Adresse – → Marktgasse 43; stil – → Backsteingotik; Zeit – → Mittelalter, als Klosterkirche, **1:1 wiederaufgebaut nach 1683**
+> - Stadtbibliothek (Reetum): gf_bis 563 → 701; gf_von 548 → 686
+> - Stadtmauer (Reetum): gf_bis 1127 → 1337; gf_von 1105 → 1315
+> - Stadtmuseum (Reetum): gf_bis 578 → 716; gf_von 564 → 702
+> - Stintmarkt (Nesborg): gf_bis 2095 → 1694; gf_von 2080 → 1679; liegt in Sülzviertel → Domhalbinsel
+> - Sundbrücke (Norderhavn): gf_bis 3205 → 2983; gf_von 3192 → 2970
+> - Sundschule Sandhörn: gf_bis 3320 → 2876; gf_von 3312 → 2868
+> - Thermalbad (Nesborg): gf_bis 2199 → 2319; gf_von 2179 → 2299
+> - Tierarztpraxis Conda (Reetum): gf_bis 1384 → 1052; gf_von 1377 → 1045; liegt in Reetum → Mühlenviertel
+> - Turnerschaft Reetum, Halle: gf_bis 1463 → 1314; gf_von 1455 → 1306
+> - Wallgrünzug (Reetum): gf_bis 1142 → 1352; gf_von 1128 → 1338
+> - Wallstadion (Reetum): gf_bis 1104 → 1305; gf_von 1081 → 1282
+> - Wasser-, Klär- und Umspannwerk (Reetum): gf_bis 1184 → 1439; gf_von 1173 → 1428
+> - Wasserschloss Schloßwerder (Reetum): gf_bis 1245 → 1509; gf_von 1233 → 1497; stufe — → G
+> - Wasserturm (Reetum): gf_bis 786 → 946; gf_von 756 → 916
+> - Welle Lundharde, Studio (Reetum): Baustil Stil: lübisch-wismarische Backsteingotik, Treppengiebel, glasierte Formsteine → Stil: Backsteingotik, Treppengiebel, glasierte Formsteine; gf_bis 1442 → 411; gf_von 1426 → 395; liegt in Reetum → Marktviertel (Reetum); stil lübisch-wismarische Backsteingotik, Treppengiebel, glasierte Formsteine → Backsteingotik, Treppengiebel, glasierte Formsteine
+> - Werft Norderhavn: gf_bis 3182 → 2960; gf_von 3171 → 2949
+> - Wohnung Lindqvist (Frederikskoog): gf_bis 3389 → 3366; gf_von 3382 → 3359
+> - Wohnungsbaugesellschaft Lundharde (Reetum): gf_bis 1352 → 386; gf_von 1345 → 379; liegt in Reetum → Marktviertel (Reetum)
+> - WSA-Dienststelle (Reetum): gf_bis 533 → 616; gf_von 498 → 581; material Beton, Klinker → Klinker
+> - Yachthafen Frederikskoog: gf_bis 3357 → 3420; gf_von 3347 → 3410
+> - Yachthafen Nesborg: gf_bis 2365 → 2418; gf_von 2348 → 2401; liegt in Nesborg → Kurpark und Landzunge
+> - Yachthafen Sandhörn: gf_bis 2854 → 2848; gf_von 2842 → 2838
+
 ## 2026-12-31 · `f283c3df` Merge pull request #101 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (18)
