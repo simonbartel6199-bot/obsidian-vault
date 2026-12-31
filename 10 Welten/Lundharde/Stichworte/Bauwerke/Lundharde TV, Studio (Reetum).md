@@ -27,6 +27,4 @@ Baujahr: Speicher 18. Jahrhundert · Stil: Backsteinspeicher mit Blendnischen un
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-54 · Lundharde TV, Studio · B]]
-- [[Lokalmedien_der_Lundharde#1 · Überblick]]
-- [[Lokalmedien_der_Lundharde#Lundharde TV]]
 - [[Stadtbuch_Reetum#Was dort steht]]

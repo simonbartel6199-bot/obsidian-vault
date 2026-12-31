@@ -12,15 +12,16 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Doreen Halskov (46), Moderatorin von Lundharde TV — ist die einzige feste Angestellte
+Bürgerfernsehen, betrieben von einem kleinen Verein, Studio im ehemaligen Hafenspeicher in Reetum
 
 ## Stichworte
-- Timo Reetz (24), Kamera und Schnitt bei Lundharde TV — ist Werkstudent, die Stelle wechselt alle paar Jahre
-- Technik, Ton und die Drehs in den Dörfern machen Ehrenamtliche
-- Einmal im Monat ist Björn Wyker im Interview
+- Ein wöchentliches Magazin, freitags 19 Uhr, 30 Minuten: Kreisgeschehen, ein Vereinsporträt, ein Ortsbesuch reihum durch die Dörfer, Wetter- und Tiderückblick der Woche
+- Einmal im Monat ein Interview mit Wyker — fester Programmpunkt, weil sich seine Themen mit dem älteren Publikum des Magazins genau decken
+- Zwei Publikum, zwei Gründe: Die älteren Stammzuschauer nehmen ernst, was er sagt — für sie spricht er aus, was sie ohnehin denken
+- Reichweite bescheiden, aber treu — vor allem ältere Zuschauer, die es aus Gewohnheit einschalten, und alle, die selbst mal im Bild waren
 
 ## Verbunden mit
-- [[Lundharde]] · [[Doreen Halskov]] · [[Timo Reetz]] · [[Björn Wyker]]
+- [[Lundharde]] · [[Reetum]]
 
 ## Fundstellen
 - [[Lokalmedien_der_Lundharde#Lundharde TV]]

@@ -14103,259 +14103,227 @@
  {
   "name": "Frauke Delitz",
   "alter": 52,
-  "rolle": "Chefredakteurin des Lundharder Boten",
-  "text": "ist seit elf Jahren im Amt und gilt als unbestechlich, auch bei Anzeigenkunden.",
+  "rolle": "seit elf Jahren im Amt, gilt als unbestechlich bei Anzeigenkunden",
+  "text": "",
   "band": "Lokalmedien_der_Lundharde",
-  "abschnitt": "2 · Der Lundharder Bote",
+  "abschnitt": "Die Redaktion",
   "kopf": [
    "Lokalmedien der Lundharde",
-   "2 · Der Lundharder Bote"
+   "1 · Der Lundharder Bote",
+   "Die Redaktion"
   ],
-  "zeile": 42,
-  "art": "prosa"
+  "zeile": 41,
+  "art": "zelle"
  },
  {
   "name": "Torben Hass",
   "alter": 44,
-  "rolle": "Leiter der Lokalredaktion Nesborg",
-  "text": "pendelt über die Herrenbrücke und kennt jeden Ratsbeschluss vor der Sitzung.",
+  "rolle": "pendelt über die Herrenbrücke, kennt jeden Ratsbeschluss vor der Sitzung",
+  "text": "",
   "band": "Lokalmedien_der_Lundharde",
-  "abschnitt": "2 · Der Lundharder Bote",
+  "abschnitt": "Die Redaktion",
   "kopf": [
    "Lokalmedien der Lundharde",
-   "2 · Der Lundharder Bote"
+   "1 · Der Lundharder Bote",
+   "Die Redaktion"
   ],
-  "zeile": 43,
-  "art": "prosa"
+  "zeile": 42,
+  "art": "zelle"
  },
  {
   "name": "Vanessa Gerken",
   "alter": 35,
-  "rolle": "Redakteurin für Blaulicht und Katastrophenschutz",
-  "text": "macht im Einsatz ehrenamtlich die Pressearbeit der Reetumer Wehr. Sie schreibt tagsüber über Einsätze, bei denen sie abends selbst dabei sein könnte.",
+  "rolle": "hauptberuflich hier, ehrenamtlich S5 Presse und Medien der Reetumer Wehr — schreibt tagsüber über Einsätze, bei denen sie abends selbst dabei sein könnte",
+  "text": "",
   "band": "Lokalmedien_der_Lundharde",
-  "abschnitt": "2 · Der Lundharder Bote",
+  "abschnitt": "Die Redaktion",
   "kopf": [
    "Lokalmedien der Lundharde",
-   "2 · Der Lundharder Bote"
+   "1 · Der Lundharder Bote",
+   "Die Redaktion"
   ],
-  "zeile": 44,
-  "art": "prosa"
+  "zeile": 43,
+  "art": "zelle"
  },
  {
   "name": "Kai Lorentzen",
   "alter": 39,
-  "rolle": "Sportredakteur",
-  "text": "berichtet über die Kreisliga und muss Wykers Kolumne gegenlesen, bevor sie in Druck geht.",
+  "rolle": "zuständig für die Kreisliga-Berichterstattung — und damit auch dafür, Wykers Kolumnentexte gegenzulesen, bevor sie in Druck gehen",
+  "text": "",
   "band": "Lokalmedien_der_Lundharde",
-  "abschnitt": "2 · Der Lundharder Bote",
+  "abschnitt": "Die Redaktion",
   "kopf": [
    "Lokalmedien der Lundharde",
-   "2 · Der Lundharder Bote"
+   "1 · Der Lundharder Bote",
+   "Die Redaktion"
   ],
-  "zeile": 45,
-  "art": "prosa"
+  "zeile": 44,
+  "art": "zelle"
  },
  {
   "name": "Ines Wobbe",
   "alter": 58,
-  "rolle": "Redakteurin für Familienanzeigen und Leserbriefe",
-  "text": "kennt vermutlich mehr Geburtsdaten im Kreis auswendig als das Einwohnermeldeamt.",
+  "rolle": "kennt vermutlich mehr Geburtsdaten im Kreis auswendig als das Einwohnermeldeamt",
+  "text": "",
   "band": "Lokalmedien_der_Lundharde",
-  "abschnitt": "2 · Der Lundharder Bote",
+  "abschnitt": "Die Redaktion",
   "kopf": [
    "Lokalmedien der Lundharde",
-   "2 · Der Lundharder Bote"
+   "1 · Der Lundharder Bote",
+   "Die Redaktion"
   ],
-  "zeile": 46,
-  "art": "prosa"
+  "zeile": 45,
+  "art": "zelle"
  },
  {
   "name": "Malte Ohrt",
   "alter": 41,
-  "rolle": "Moderator der Frühsendung",
-  "text": "steht angeblich um vier Uhr auf und bestreitet, dass es ihm etwas ausmacht.",
+  "rolle": "steht angeblich um vier Uhr auf, bestreitet aber, dass es ihm etwas ausmacht",
+  "text": "",
   "band": "Lokalmedien_der_Lundharde",
-  "abschnitt": "3 · Welle Lundharde",
+  "abschnitt": "Die Stimmen",
   "kopf": [
    "Lokalmedien der Lundharde",
-   "3 · Welle Lundharde"
+   "2 · Welle Lundharde",
+   "Die Stimmen"
   ],
-  "zeile": 87,
-  "art": "prosa"
+  "zeile": 76,
+  "art": "zelle"
  },
  {
   "name": "Sina Dethlefs",
   "alter": 33,
-  "rolle": "Moderatorin des Wunschkonzerts",
-  "text": "kennt viele Hörer nach Jahren beim Vornamen.",
+  "rolle": "kennt viele Hörer inzwischen beim Vornamen, nach Jahren gleicher Anrufer",
+  "text": "",
   "band": "Lokalmedien_der_Lundharde",
-  "abschnitt": "3 · Welle Lundharde",
+  "abschnitt": "Die Stimmen",
   "kopf": [
    "Lokalmedien der Lundharde",
-   "3 · Welle Lundharde"
+   "2 · Welle Lundharde",
+   "Die Stimmen"
   ],
-  "zeile": 88,
-  "art": "prosa"
+  "zeile": 77,
+  "art": "zelle"
  },
  {
   "name": "Björn Kastner",
   "alter": 48,
-  "rolle": "Sprecher der Abendnachrichten",
-  "text": "war beim NDR und kam vor zehn Jahren in den Kreis zurück.",
+  "rolle": "ehemals beim NDR, kam vor zehn Jahren zurück in den Kreis",
+  "text": "",
   "band": "Lokalmedien_der_Lundharde",
-  "abschnitt": "3 · Welle Lundharde",
+  "abschnitt": "Die Stimmen",
   "kopf": [
    "Lokalmedien der Lundharde",
-   "3 · Welle Lundharde"
+   "2 · Welle Lundharde",
+   "Die Stimmen"
   ],
-  "zeile": 89,
-  "art": "prosa"
+  "zeile": 78,
+  "art": "zelle"
  },
  {
   "name": "Nele Warnke",
   "alter": 29,
-  "rolle": "Moderatorin von „Feierabend“",
-  "text": "ist die jüngste feste Stimme und spricht mit Vereinen und Betrieben.",
+  "rolle": "jüngste feste Stimme, macht die Gespräche mit lokalen Vereinen und Betrieben",
+  "text": "",
   "band": "Lokalmedien_der_Lundharde",
-  "abschnitt": "3 · Welle Lundharde",
+  "abschnitt": "Die Stimmen",
   "kopf": [
    "Lokalmedien der Lundharde",
-   "3 · Welle Lundharde"
+   "2 · Welle Lundharde",
+   "Die Stimmen"
   ],
-  "zeile": 90,
-  "art": "prosa"
- },
- {
-  "name": "Bodil Kristensen",
-  "alter": 52,
-  "rolle": "Moderatorin von „Dansk Time“",
-  "text": "ist zweisprachig aufgewachsen und im Hauptberuf Lehrerin.",
-  "band": "Lokalmedien_der_Lundharde",
-  "abschnitt": "3 · Welle Lundharde",
-  "kopf": [
-   "Lokalmedien der Lundharde",
-   "3 · Welle Lundharde"
-  ],
-  "zeile": 91,
-  "art": "prosa"
+  "zeile": 79,
+  "art": "zelle"
  },
  {
   "name": "Doreen Halskov",
   "alter": 46,
-  "rolle": "Moderatorin von Lundharde TV",
-  "text": "ist die einzige feste Angestellte.",
+  "rolle": "einzige feste Angestellte, Rest ehrenamtlich",
+  "text": "",
   "band": "Lokalmedien_der_Lundharde",
   "abschnitt": "Lundharde TV",
   "kopf": [
    "Lokalmedien der Lundharde",
-   "4 · Fernsehen",
+   "3 · Fernsehen",
    "Lundharde TV"
   ],
-  "zeile": 123,
-  "art": "prosa"
+  "zeile": 103,
+  "art": "zelle"
  },
  {
   "name": "Timo Reetz",
   "alter": 24,
-  "rolle": "Kamera und Schnitt bei Lundharde TV",
-  "text": "ist Werkstudent, die Stelle wechselt alle paar Jahre.",
+  "rolle": "Werkstudent, wechselt alle paar Jahre",
+  "text": "",
   "band": "Lokalmedien_der_Lundharde",
   "abschnitt": "Lundharde TV",
   "kopf": [
    "Lokalmedien der Lundharde",
-   "4 · Fernsehen",
+   "3 · Fernsehen",
    "Lundharde TV"
   ],
-  "zeile": 124,
-  "art": "prosa"
+  "zeile": 104,
+  "art": "zelle"
  },
  {
   "name": "Katja Rehder",
   "alter": 38,
-  "rolle": "Redakteurin des Kurmagazins",
-  "text": "arbeitet in der Tourist-Info und macht das Heft nebenbei.",
+  "rolle": "arbeitet sonst in der Tourist-Info, macht das Heft nebenbei",
+  "text": "",
   "band": "Lokalmedien_der_Lundharde",
-  "abschnitt": "„Nesborg — Zwischen Dom und Meer“",
+  "abschnitt": "Kurmagazin Nesborg",
   "kopf": [
    "Lokalmedien der Lundharde",
-   "5 · Magazine",
-   "„Nesborg — Zwischen Dom und Meer“"
+   "4 · Zeitschriften und Hochglanz",
+   "Kurmagazin Nesborg"
   ],
-  "zeile": 142,
-  "art": "prosa"
+  "zeile": 127,
+  "art": "zelle"
  },
  {
   "name": "Dr. Arne Mehlhorn",
   "alter": 54,
-  "rolle": "Redakteur des Hafenmagazins",
-  "text": "ist Wissenschaftsjournalist beim Boten und macht das Heft als Nebenprojekt.",
+  "rolle": "Wissenschaftsjournalist, kommt eigentlich vom Boten, macht das Heft als Nebenprojekt",
+  "text": "",
   "band": "Lokalmedien_der_Lundharde",
-  "abschnitt": "„Am Kai“",
+  "abschnitt": "Hafenmagazin Reetum",
   "kopf": [
    "Lokalmedien der Lundharde",
-   "5 · Magazine",
-   "„Am Kai“"
+   "4 · Zeitschriften und Hochglanz",
+   "Hafenmagazin Reetum"
   ],
-  "zeile": 148,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Arne Mehlhorn",
-  "alter": 54,
-  "rolle": "Redakteur des Hafenmagazins — ist Wissenschaftsjournalist beim Boten u",
-  "text": "Arne Mehlhorn (54), Redakteur des Hafenmagazins — ist Wissenschaftsjournalist beim Boten und macht das Heft als Nebenprojekt.",
-  "band": "Lokalmedien_der_Lundharde",
-  "abschnitt": "„Am Kai“",
-  "kopf": [
-   "Lokalmedien der Lundharde",
-   "5 · Magazine",
-   "„Am Kai“"
-  ],
-  "zeile": 148,
-  "art": "text"
+  "zeile": 140,
+  "art": "zelle"
  },
  {
   "name": "Petra Wilms",
   "alter": 49,
-  "rolle": "Herausgeberin und Chefredakteurin von Lundharde Intern",
-  "text": "war bei einer großen Boulevardzeitung, kam „zur Ruhe“ in den Kreis und fand hier trotzdem genug Stoff.",
+  "rolle": "ehemals bei einer großen Boulevardzeitung, kam vor Jahren „zur Ruhe\" in den Kreis — und fand hier trotzdem genug Stoff",
+  "text": "",
   "band": "Lokalmedien_der_Lundharde",
-  "abschnitt": "6 · Lundharde Intern",
+  "abschnitt": "Das Klatschblatt: „Lundharde Intern\"",
   "kopf": [
    "Lokalmedien der Lundharde",
-   "6 · Lundharde Intern"
+   "5 · Klatsch und Gesellschaft",
+   "Das Klatschblatt: „Lundharde Intern\""
   ],
-  "zeile": 156,
-  "art": "prosa"
+  "zeile": 168,
+  "art": "zelle"
  },
  {
-  "name": "Ole-Heinz Lassen",
-  "alter": 71,
-  "rolle": "",
-  "text": "Jeden Morgen sitzt Ole-Heinz Lassen (71) auf der dritten Bank an der Promenade und liest die dänische Zeitung, die Ansgar Petsch (68) am Bahnhofskiosk für ihn zurücklegt.",
+  "name": "Bodil Kristensen",
+  "alter": 52,
+  "rolle": "zweisprachig aufgewachsen, macht die Sendung neben ihrem eigentlichen Beruf als Lehrerin",
+  "text": "",
   "band": "Lokalmedien_der_Lundharde",
-  "abschnitt": "8 · Ein Tag mit den Medien",
+  "abschnitt": "Radiosendung: „Dansk Time\"",
   "kopf": [
    "Lokalmedien der Lundharde",
-   "8 · Ein Tag mit den Medien"
+   "6 · Dänische Minderheit",
+   "Radiosendung: „Dansk Time\""
   ],
-  "zeile": 188,
-  "art": "text"
- },
- {
-  "name": "Ansgar Petsch",
-  "alter": 68,
-  "rolle": "",
-  "text": "Jeden Morgen sitzt Ole-Heinz Lassen (71) auf der dritten Bank an der Promenade und liest die dänische Zeitung, die Ansgar Petsch (68) am Bahnhofskiosk für ihn zurücklegt.",
-  "band": "Lokalmedien_der_Lundharde",
-  "abschnitt": "8 · Ein Tag mit den Medien",
-  "kopf": [
-   "Lokalmedien der Lundharde",
-   "8 · Ein Tag mit den Medien"
-  ],
-  "zeile": 188,
-  "art": "text"
+  "zeile": 187,
+  "art": "zelle"
  },
  {
   "name": "Susanne Klang",

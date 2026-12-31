@@ -12,13 +12,13 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Redaktion:
+Kreiszeitung, werktäglich Montag bis Samstag
 
 ## Stichworte
-- Feste Rubriken: Running Gag: Die Kolumne heißt „Aus dem Kreistag“, steht im Sportteil und handelt meistens von Wyker
+- Feste Rubriken: „Was uns bewegt" — Leserbriefe, samstags gesammelt
 
 ## Verbunden mit
-- [[Lundharde]] · [[Frauke Delitz]] · [[Torben Hass]] · [[Vanessa Gerken]] · [[Kai Lorentzen]] · [[Ines Wobbe]]
+- [[Lundharde]]
 
 ## Fundstellen
-- [[Lokalmedien_der_Lundharde#2 · Der Lundharder Bote]]
+- [[Lokalmedien_der_Lundharde#1 · Der Lundharder Bote]]

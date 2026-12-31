@@ -49,7 +49,7 @@ ORGANISATIONEN = {
     'Kreissparkasse Lundharde': ('Wirtschaft_der_Lundharde', '5 ·'), 'Handwerkskammer Lundharde': ('Wirtschaft_der_Lundharde', '3 ·'),
     'Wohnungsbaugesellschaft Lundharde': ('Wirtschaft_der_Lundharde', '6 ·'),
     'Klinikum Reetum': ('Gesundheits_und_Sozialwesen_der_Lundharde', '2 ·'), 'MVZ Nesborg': ('Gesundheits_und_Sozialwesen_der_Lundharde', '3 ·'),
-    'Lundharder Bote': ('Lokalmedien_der_Lundharde', '2 ·'), 'Welle Lundharde': ('Lokalmedien_der_Lundharde', '3 ·'),
+    'Lundharder Bote': ('Lokalmedien_der_Lundharde', '1 ·'), 'Welle Lundharde': ('Lokalmedien_der_Lundharde', '2 ·'),
     'Lundharde TV': ('Lokalmedien_der_Lundharde', 'Lundharde TV'), 'Walls of Seven': ('Walls_of_Seven', None),
     'Verkehrsverbund Lundharde': ('OEPNV_der_Lundharde', 'Der Verkehrsverbund Lundharde'),
 }

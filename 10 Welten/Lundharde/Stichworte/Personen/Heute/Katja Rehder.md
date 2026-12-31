@@ -7,7 +7,7 @@ aliases: ["LU-P-00804"]
 alter: 38
 viertel: []
 organisation: []
-rolle: "Redakteurin des Kurmagazins"
+rolle: "arbeitet sonst in der Tourist-Info, macht das Heft nebenbei"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Lokalmedien_der_Lundharde"]
@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre · Redakteurin des Kurmagazins
+38 Jahre · arbeitet sonst in der Tourist-Info, macht das Heft nebenbei
 
 ## Stichworte
-- arbeitet in der Tourist-Info und macht das Heft nebenbei
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Lokalmedien_der_Lundharde#„Nesborg — Zwischen Dom und Meer“]]
+- [[Lokalmedien_der_Lundharde#Kurmagazin Nesborg]]
