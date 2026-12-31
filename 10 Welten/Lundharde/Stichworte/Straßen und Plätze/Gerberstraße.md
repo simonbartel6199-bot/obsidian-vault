@@ -17,7 +17,7 @@ Gerberstraße — Nebenstraße östlich der Rosenstraße, benannt nach den Gerbe
 ## Stichworte
 
 ## Verbunden mit
-- [[Sülzviertel]] · [[Nesborg]] · [[Rosenstraße]] · [[Freikirche Nesborg]]
+- [[Sülzviertel]] · [[Nesborg]] · [[Rosenstraße]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#9 · Sülzviertel]]

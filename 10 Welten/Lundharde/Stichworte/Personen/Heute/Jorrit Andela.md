@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre
+52 Jahre · Prediger der Mennonitengemeinde
 
 ## Stichworte
-- Prediger: Jorrit Andela (52)
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#Mennonitengemeinde Frederikskoog]]
+- [[Gemeindebuch_der_Lundharde#6 · Die Mennonitengemeinde Frederikskoog]]

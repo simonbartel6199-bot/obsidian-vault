@@ -7,7 +7,7 @@ aliases: ["LU-P-00639"]
 alter: 52
 viertel: []
 organisation: []
-rolle: "Pastorin"
+rolle: "Pastorin in Bakendorp; Pastorin"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde", "Inselbuch_Bakenoog"]
@@ -18,16 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Pastorin
+52 Jahre · Pastorin in Bakendorp · Pastorin
 
 ## Stichworte
-- Kirchenvorstand-Vorsitz: **Erk Detken (58)**. Älteste: **Sietske Harbers (66)**. Küsterin: **Wiete Ockens (44)**
+- hat für die kleine Gemeinde viele Besucher, weil man sich auf der Insel ohnehin sieht
 - hält sonntags um 9:30 Uhr Gottesdienst in der Kirchgasse 1
 - Zur Gemeinde gehören rund 550 der 700 Einwohner
 
 ## Verbunden mit
-- [[Erk Detken]] · [[Sietske Harbers]] · [[Wiete Ockens]] · [[Kirchgasse]]
+- [[Bakendorp]] · [[Kirchgasse]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#11 · Bakendorp]]
+- [[Gemeindebuch_der_Lundharde#Bakendorp]]
 - [[Inselbuch_Bakenoog#Kirche]]

@@ -28,9 +28,10 @@ Baujahr: um 1320 · Stil: Backsteingotik · Standort: Mühlenviertel · Adresse:
 - Der Turm: Quadratischer Schaft, 94 Meter, mit Turmuhr
 
 ## Verbunden mit
-- [[Mühlenviertel]] · [[Speicherstraße]] · [[Reetum]] · [[Haus St. Jürgen (Reetum)]] · [[Theodor Pauls]]
+- [[Mühlenviertel]] · [[Speicherstraße]] · [[Reetum]] · [[Haus St. Jürgen (Reetum)]] · [[Gerhild Rehberg]] · [[Roswitha Winkelmann]] · [[Theodor Pauls]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-18 · St. Jürgen · A]]
+- [[Gemeindebuch_der_Lundharde#St. Jürgen, Reetum]]
 - [[Stadtbuch_Reetum#Die vier Kirchen]]
 - [[Stadtbuch_Reetum#Was dort steht]]

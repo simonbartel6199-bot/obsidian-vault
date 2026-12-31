@@ -711,7 +711,7 @@ Studierende arbeiten mit **Peildaten des Westersunds**, Doktorarbeiten entstehen
 
 ### R-20 · Feuerwache am Wall · **A**
 
-*Baujahr: Zeughaus 17. Jahrhundert, Umbau zur Wache im 20. · Stil: barocker Zweckbau · Standort: am Wall, Mühlenviertel · Adresse: Am Wall 3*
+*Baujahr: Zeughaus 17. Jahrhundert, Umbau zur Wache 1897 · Stil: barocker Zweckbau · Standort: am Wall, Mühlenviertel · Adresse: Am Wall 3*
 
 **Das ehemalige Zeughaus**, langgestreckter Backsteinbau.
 
@@ -1929,7 +1929,7 @@ Marktviertel · Adresse: Marktgasse 43*
 
 **Linker Flügel, seitlich zur Herrenbrücke hin:** ebenfalls zweigeschossig, aber **ohne Giebelschmuck** — schlichter Backsteinbau mit durchlaufendem Fensterband im Obergeschoss, im Erdgeschoss die getrennten Tore für Feuerwehr-Block und Rettungswache.
 
-**Gegenüberflügel:** die **einzige fensterlose Außenseite** des Baus — grenzt direkt an die rückwärtigen Sandviertel-Grundstücke, keine öffentliche Straße. Reine Nutzbacksteinwand ohne Fassadenanspruch, alle Öffnungen liegen hofseitig.
+**Gegenüberflügel:** die **einzige fensterlose Außenseite** des Baus — sie steht direkt am Kanal, nicht an einer Straße. Reine Nutzbacksteinwand ohne Fassadenanspruch, alle Öffnungen liegen hofseitig.
 
 **Rechter Flügel:** eingeschossig, schlichter Backstein wie der Gegenüberflügel, mit einfacher Fensterreihe.
 
@@ -1943,10 +1943,10 @@ Marktviertel · Adresse: Marktgasse 43*
 
 #### Die vier Flügel
 
-| Flügel | Erdgeschoss | 2. Obergeschoss |
+| Flügel | Erdgeschoss | Obergeschoss |
 |---|---|---|
 | **Straßenflügel** | ELW 1, LF 20 KatS, DLA(K) 23/12, TLF 4000, TMF 60 | Wachbüro, Aufenthalt, Lagezentrum, Sanitär, Umkleide Hauptamt |
-| **Gegenüberflügel** | zwölf Abrollbehälter, WLF-K, WLF | — |
+| **Gegenüberflügel** | zwölf Abrollbehälter, WLF-K, WLF, ELW 1 geländegängig | — |
 | **Linker Flügel** | ELW 2, GW-Wasserrettung, GW-Höhenrettung, GW-L; **Rettungswache** mit eigenem Tor | Schlafräume, Aufenthalt, Sanitär, Umkleide RD |
 | **Rechter Flügel** | Werkstätten, Schulungsräume, Büros, Umkleide Freiwillige | — |
 

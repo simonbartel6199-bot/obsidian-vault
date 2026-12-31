@@ -29,7 +29,7 @@ Einwohner: 2.200
 - Bahn und Bus: Der Bahnhof liegt an der Bahnhofsgasse 27 und ist Endpunkt des Abzweigs von Reetum
 - Schule: Die Schifferschule, Bahnhofsgasse 24, ist Grundschule bis Klasse vier (K-36)
 - Gesundheit: Die Hausarztpraxis liegt an der Langen Straße 124. Klinikum und Apotheke sind in Reetum
-- Kirche: Die Schifferkirche, Lange Straße 12, feiert sonntags um 10 Uhr Gottesdienst
+- Kirche: Die Schifferkirche, Lange Straße 12, feiert sonntags um 10 Uhr Gottesdienst, an den Sonntagen mit Gottesdienst in Sandhörn erst um 11 Uhr
 - Verwaltung: Langby ist eine eigene Gemeinde
 - Die Wehr: Freiwillige Feuerwehr mit 38 Aktiven, ohne Züge: Wer kommt, besetzt das nächste Fahrzeug
 - Gerätehaus: Gasse 6 im Außendorf, nahe der Bahnhofsgasse (K-37)
@@ -44,7 +44,7 @@ Einwohner: 2.200
 - Im Innendorf: Ulfert Gosch (71), Anwohner der Langen Straße 5 — sein Haus ist seit fünf Generationen in der Familie; er sitzt auf der Klönbank davor, wenn das Wetter es zulässt
 
 ## Verbunden mit
-- [[Feuerwehr Langby]] · [[Reetum]] · [[Frederikskoog]] · [[Nesborg]] · [[Lange Straße]] · [[Rainer Voigt]] · [[Barbara Hollmann]] · [[Erntefest]] · [[Adventsmarkt]] · [[Ulfert Gosch]] · [[Bardautor (Reetum)]] · [[Gerätehaus Langby]] · [[Haus Rickmers (Langby)]] · [[Häuser der Langen Straße (Langby)]] · [[Lokschuppen (Reetum)]] · [[Schifferkirche Langby]] · [[Schifferschule Langby]] · [[Erste Erwähnung Langbys (1322)]] · [[Kinderfasching]] · [[Kirchweih (Langby)]] · [[Sommerfest auf der Langen Straße]] · [[Britta Callsen]] · [[Dr. Doris Wilkens]] · [[Felicitas Thoms]] · [[Ferdi Volquardsen]] · [[Gisa Peters]] · [[Jorik Klindt]] · [[Onno Clausen]] · [[Bahnhofsgasse (Langby)]] · [[Dorfverein Langby]] · [[Eisenbahnverein Reetum]] · [[Feuerwehrverein Langby]]
+- [[Feuerwehr Langby]] · [[Reetum]] · [[Frederikskoog]] · [[Nesborg]] · [[Lange Straße]] · [[Sandhörn]] · [[Rainer Voigt]] · [[Barbara Hollmann]] · [[Erntefest]] · [[Adventsmarkt]] · [[Ulfert Gosch]] · [[Bardautor (Reetum)]] · [[Gerätehaus Langby]] · [[Haus Rickmers (Langby)]] · [[Häuser der Langen Straße (Langby)]] · [[Lokschuppen (Reetum)]] · [[Schifferschule Langby]] · [[Erste Erwähnung Langbys (1322)]] · [[Kinderfasching]] · [[Kirchweih (Langby)]] · [[Sommerfest auf der Langen Straße]] · [[Britta Callsen]] · [[Dr. Doris Wilkens]] · [[Felicitas Thoms]] · [[Ferdi Volquardsen]] · [[Gisa Peters]] · [[Jorik Klindt]] · [[Onno Clausen]] · [[Silke-Maria Piening]] · [[Tord Hemme]] · [[Bahnhofsgasse (Langby)]] · [[Dorfverein Langby]] · [[Eisenbahnverein Reetum]] · [[Feuerwehrverein Langby]]
 
 ## Fundstellen
 - [[Dorfbuch_Langby]]

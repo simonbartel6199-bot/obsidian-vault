@@ -116,7 +116,7 @@ Die Hausarztpraxis liegt an der Langen Straße 124. Klinikum und Apotheke sind i
 
 ### Kirche
 
-Die Schifferkirche, Lange Straße 12, feiert sonntags um 10 Uhr Gottesdienst.
+Die Schifferkirche, Lange Straße 12, feiert sonntags um 10 Uhr Gottesdienst, an den Sonntagen mit Gottesdienst in Sandhörn erst um 11 Uhr.
 
 **Metje Frahm (47), Pastorin** — betreut Langby und Sandhörn zusammen und fährt jeden zweiten Sonntag hinüber.
 

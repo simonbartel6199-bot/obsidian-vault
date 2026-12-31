@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre
+44 Jahre · Küsterin in Bakendorp
 
 ## Stichworte
-- Küsterin: Wiete Ockens (44)
 
 ## Verbunden mit
-- 
+- [[Bakendorp]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#11 · Bakendorp]]
+- [[Gemeindebuch_der_Lundharde#Bakendorp]]

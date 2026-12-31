@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-61 Jahre
+61 Jahre · Vorsitzender des Kirchenvorstands in Sandhörn
 
 ## Stichworte
-- Kirchenvorstand-Vorsitz: Folke Edzards (61)
 
 ## Verbunden mit
-- 
+- [[Sandhörn]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#10 · Sandhörn]]
+- [[Gemeindebuch_der_Lundharde#Sandhörn]]

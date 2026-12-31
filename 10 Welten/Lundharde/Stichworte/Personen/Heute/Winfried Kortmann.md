@@ -6,7 +6,7 @@ welt: "[[Lundharde]]"
 aliases: ["LU-P-00610"]
 alter: 63
 viertel: []
-organisation: ["[[Bistum Nesborg]]"]
+organisation: []
 rolle: "Küster an St"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-63 Jahre · Bistum Nesborg
+63 Jahre · Küster an St. Katharinen
 
 ## Stichworte
-- Küster: Winfried Kortmann (63)
 
 ## Verbunden mit
-- [[Bistum Nesborg]]
+- [[St. Katharinen (Nesborg)]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#St. Katharinen]]
+- [[Gemeindebuch_der_Lundharde#St. Katharinen, Nesborg]]

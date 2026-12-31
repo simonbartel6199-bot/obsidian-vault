@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre
+41 Jahre · Älteste der Freikirche
 
 ## Stichworte
-- Älteste: Larissa Kessler (41)
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#07 · Freikirche Nesborg]]
+- [[Gemeindebuch_der_Lundharde#7 · Die Freikirche Nesborg]]

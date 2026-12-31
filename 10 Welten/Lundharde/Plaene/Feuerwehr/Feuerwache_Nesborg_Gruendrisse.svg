@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1780" width="900" height="1780">
-<rect width="900" height="1200" fill="#faf8f4"/>
+<rect width="900" height="1780" fill="#faf8f4"/>
 <text x="30" y="36" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="bold" fill="#2a2622">Feuerwache Nesborg — Grundrisse der vier Flügel</text>
-<text x="30" y="58" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#6a625a">Maßstab 1:100 (10 px = 1 m) · Stellplätze eingezeichnet, noch ohne Fahrzeugzuordnung</text>
+<text x="30" y="58" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#6a625a">Maßstab 1:100 (10 px = 1 m) · Straßenflügel von der Hofseite aus gezeichnet, Hof oben</text>
 <g transform="translate(30,74)">
   <rect x="0" y="0" width="100" height="6" fill="#2a2622"/>
   <text x="0" y="-6" font-size="11" fill="#6a625a">0</text>
@@ -9,7 +9,7 @@
 </g>
 <!-- STRASSENFLUEGEL -->
 <text x="30" y="120" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="bold" fill="#2a2622">Straßenflügel (60 × 15 m)</text>
-<text x="30" y="138" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">echt durchfahrbar: Tore zu Straße (oben) UND Hof (unten), pro Spur</text>
+<text x="30" y="138" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">echt durchfahrbar: Tore zu Hof (oben) UND Straße (unten), pro Spur</text>
 <g transform="translate(30,150)">
   <rect x="0" y="0" width="600" height="150" fill="#ffffff" stroke="#2a2622" stroke-width="3"/>
   <g stroke="#c7c0b2" stroke-width="1">
@@ -45,7 +45,7 @@
     <rect x="578" y="10" width="16" height="60"/>
   </g>
   <text x="557" y="88" font-size="8" text-anchor="middle" fill="#4a443c">PSA-Spinde,</text>
-  <text x="557" y="99" font-size="8" text-anchor="middle" fill="#4a443c">20 Hauptamt +</text>
+  <text x="557" y="99" font-size="8" text-anchor="middle" fill="#4a443c">37 Hauptamt +</text>
   <text x="557" y="110" font-size="8" text-anchor="middle" fill="#4a443c">Reservegarnitur</text>
   <rect x="530" y="118" width="55" height="20" fill="#e4dfd3" stroke="#8a1216" stroke-width="1"/>
   <text x="557" y="131" font-size="7" text-anchor="middle" fill="#8a1216">Kiste, kontaminiert</text>
@@ -56,7 +56,7 @@
     <line x1="260" y1="0" x2="330" y2="0"/>
     <line x1="345" y1="0" x2="445" y2="0"/>
   </g>
-  <!-- Durchfahrt-Tor Strasse -->
+  <!-- Durchfahrt-Tor Hof, oben -->
   <line x1="465" y1="0" x2="505" y2="0" stroke="#8a1216" stroke-width="3"/>
   <g stroke="#8a1216" stroke-width="4">
     <line x1="20" y1="150" x2="55" y2="150"/>
@@ -64,13 +64,13 @@
     <line x1="155" y1="150" x2="250" y2="150"/>
     <line x1="260" y1="150" x2="330" y2="150"/>
     <line x1="345" y1="150" x2="445" y2="150"/>
-    <!-- Durchfahrt-Tor Hof -->
+    <!-- Durchfahrt-Tor Strasse, unten -->
     <line x1="465" y1="150" x2="505" y2="150" stroke="#8a1216" stroke-width="3"/>
   </g>
 </g>
 <!-- GEGENUEBERFLUEGEL -->
 <text x="30" y="360" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="bold" fill="#2a2622">Gegenüberflügel (60 × 15 m)</text>
-<text x="30" y="378" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">nur Hof-Zugang — Straßenseite grenzt ans Sandviertel, keine durchgehende Straße</text>
+<text x="30" y="378" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">nur Hof-Zugang — die Außenwand steht am Kanal</text>
 <g transform="translate(30,390)">
   <rect x="0" y="0" width="600" height="150" fill="#ffffff" stroke="#2a2622" stroke-width="3"/>
   <rect x="0" y="0" width="90" height="150" fill="#eef1f3" stroke="#2a2622" stroke-width="1.6"/>
@@ -142,7 +142,7 @@
 </g>
 <!-- LINKER FLUEGEL -->
 <text x="30" y="590" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="bold" fill="#2a2622">Linker Flügel (60 × 20 m) — der engste</text>
-<text x="30" y="608" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">Feuerwehr-Block und Rettungswache mit getrennten Toren, blockieren einander nie</text>
+<text x="30" y="608" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">Tore zum Hof (oben) · links das Ende am Straßenflügel · getrennte Tore, blockieren einander nie</text>
 <g transform="translate(30,620)">
   <rect x="0" y="0" width="600" height="200" fill="#ffffff" stroke="#2a2622" stroke-width="3"/>
   <!-- FW-Block: 4 Stellplaetze nebeneinander, eigenes Tor, ca 12m breit -->
@@ -241,9 +241,9 @@
     <path d="M533,30 A14,14 0 0,0 547,44"/>
   </g>
 </g>
-<!-- 2. OG UEBER STRASSENFLUEGEL (FW) -->
-<text x="30" y="1090" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="bold" fill="#2a2622">2. OG über dem Straßenflügel (Feuerwehr)</text>
-<text x="30" y="1108" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">60 × 15 m — Flur auf der hofabgewandten (Straßen-)Seite, Treppenhaus am Ende</text>
+<!-- 1. OG UEBER STRASSENFLUEGEL (FW) -->
+<text x="30" y="1090" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="bold" fill="#2a2622">1. OG über dem Straßenflügel (Feuerwehr)</text>
+<text x="30" y="1108" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">60 × 15 m — Flur zum Hof (oben), Räume zur Herrenstraße (unten), Treppenhaus am Ende</text>
 <g transform="translate(30,1120)">
   <rect x="0" y="0" width="600" height="150" fill="#ffffff" stroke="#2a2622" stroke-width="3"/>
   <!-- Raumtrennwaende -->
@@ -256,9 +256,9 @@
   </g>
   <!-- Flurwand -->
   <line x1="0" y1="30" x2="540" y2="30" stroke="#2a2622" stroke-width="1.6"/>
-  <!-- Fuellfarben: Flur oben (strassenseitig), Raeume unten (hofseitig) -->
+  <!-- Fuellfarben: Flur oben (hofseitig), Raeume unten (strassenseitig) -->
   <rect x="1" y="1" width="539" height="28" fill="#f0ece0"/>
-  <text x="270" y="19" font-size="9" text-anchor="middle" fill="#8a8175">Flur (Straßenseite, hofabgewandt)</text>
+  <text x="270" y="19" font-size="9" text-anchor="middle" fill="#8a8175">Flur (Hofseite)</text>
   <rect x="1" y="31" width="98" height="118" fill="#eef1f3"/>
   <rect x="101" y="31" width="138" height="118" fill="#f4f1ea"/>
   <rect x="241" y="31" width="98" height="118" fill="#f3ecdf"/>
@@ -275,7 +275,7 @@
   <text x="380" y="115" font-size="10" font-weight="bold" text-anchor="middle" fill="#2a2622">Sanitär</text>
   <text x="480" y="110" font-size="10" font-weight="bold" text-anchor="middle" fill="#2a2622">Umkleide</text>
   <text x="480" y="125" font-size="8" text-anchor="middle" fill="#4a443c">Hauptamt,</text>
-  <text x="480" y="137" font-size="8" text-anchor="middle" fill="#4a443c">20 Doppelspinde</text>
+  <text x="480" y="137" font-size="8" text-anchor="middle" fill="#4a443c">37 Einzelspinde</text>
   <text x="570" y="70" font-size="9" text-anchor="middle" fill="#2a2622">Treppen-</text>
   <text x="570" y="83" font-size="9" text-anchor="middle" fill="#2a2622">haus</text>
   <path d="M550,20 L590,20 M550,35 L590,35 M550,100 L590,100 M550,115 L590,115 M550,130 L590,130" stroke="#8a8175" stroke-width="0.8"/>
@@ -300,8 +300,8 @@
   </g>
   <path d="M538,8 A14,14 0 0,0 524,22" fill="none" stroke="#9a9186" stroke-width="1"/>
 </g>
-<!-- 2. OG UEBER LINKER FLUEGEL (RD) -->
-<text x="30" y="1310" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="bold" fill="#2a2622">2. OG über dem linken Flügel (Rettungsdienst)</text>
+<!-- 1. OG UEBER LINKER FLUEGEL (RD) -->
+<text x="30" y="1310" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="bold" fill="#2a2622">1. OG über dem linken Flügel (Rettungsdienst)</text>
 <text x="30" y="1328" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">60 × 20 m — Flur auf der hofabgewandten Seite (außen), Treppenhaus am Ende</text>
 <g transform="translate(30,1340)">
   <rect x="0" y="0" width="600" height="200" fill="#ffffff" stroke="#2a2622" stroke-width="3"/>
@@ -355,7 +355,7 @@
   <path d="M538,178 A14,14 0 0,1 524,192" fill="none" stroke="#9a9186" stroke-width="1"/>
 </g>
 <text x="30" y="1580" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">FLB liegt separat im Yachthafen, 3 km nördlich. Innenhof (60×60 m) als Übungshof,</text>
-<text x="30" y="1596" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">Waschplatz und Schlauchpflege ist im Lageplan erfasst, hier nicht separat gezeichnet.</text>
-<text x="30" y="1618" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">Rechter Flügel bleibt eingeschossig. Zwei neue Obergeschosse: Feuerwehr über dem</text>
+<text x="30" y="1596" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">ist im Lageplan erfasst, hier nicht separat gezeichnet.</text>
+<text x="30" y="1618" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">Rechter Flügel bleibt eingeschossig. Zwei Obergeschosse: Feuerwehr über dem</text>
 <text x="30" y="1634" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">Straßenflügel, Rettungsdienst vollständig eigenständig über dem linken Flügel.</text>
 </svg>

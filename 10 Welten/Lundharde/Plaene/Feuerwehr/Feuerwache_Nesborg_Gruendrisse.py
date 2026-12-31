@@ -39,9 +39,9 @@ P = {
 
 p = Plan(__file__, '0 0 900 1780', 900, 1780, massstab=MASSSTAB)
 
-p.zeichen('rect', width=900, height=1200, fill=P["grau_hell4"])
+p.zeichen('rect', width=900, height=1780, fill=P["grau_hell4"])
 p.text(30, 36, 'Feuerwache Nesborg — Grundrisse der vier Flügel', font_family='Helvetica,Arial,sans-serif', font_size=22, font_weight='bold', fill=P["grau_dunkel"])
-p.text(30, 58, 'Maßstab 1:100 (10 px = 1 m) · Stellplätze eingezeichnet, noch ohne Fahrzeugzuordnung', font_family='Helvetica,Arial,sans-serif', font_size=13, fill=P["grau3"])
+p.text(30, 58, 'Maßstab 1:100 (10 px = 1 m) · Straßenflügel von der Hofseite aus gezeichnet, Hof oben', font_family='Helvetica,Arial,sans-serif', font_size=13, fill=P["grau3"])
 with p.gruppe(transform='translate(30,74)'):
     p.rechteck(0, 0, 100, 6, fill=P["grau_dunkel"])
     p.text(0, -6, '0', font_size=11, fill=P["grau3"])
@@ -50,7 +50,7 @@ with p.gruppe(transform='translate(30,74)'):
 # STRASSENFLUEGEL
 p.ebene('STRASSENFLUEGEL')
 p.text(30, 120, 'Straßenflügel (60 × 15 m)', font_family='Helvetica,Arial,sans-serif', font_size=16, font_weight='bold', fill=P["grau_dunkel"])
-p.text(30, 138, 'echt durchfahrbar: Tore zu Straße (oben) UND Hof (unten), pro Spur', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
+p.text(30, 138, 'echt durchfahrbar: Tore zu Hof (oben) UND Straße (unten), pro Spur', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
 with p.gruppe(transform='translate(30,150)'):
     p.rechteck(0, 0, 600, 150, fill=P["weiss"], stroke=P["grau_dunkel"], stroke_width=3)
     with p.gruppe(stroke=P["sand"], stroke_width=1):
@@ -83,7 +83,7 @@ with p.gruppe(transform='translate(30,150)'):
         ):
             p.rechteck(x, y, b, h)
     for x, y, t in (
-            (557, 88, 'PSA-Spinde,'), (557, 99, '20 Hauptamt +'), (557, 110, 'Reservegarnitur'),
+            (557, 88, 'PSA-Spinde,'), (557, 99, '37 Hauptamt +'), (557, 110, 'Reservegarnitur'),
     ):
         p.text(x, y, t, font_size=8, text_anchor='middle', fill=P["braun_dunkel"])
     p.rechteck(530, 118, 55, 20, fill=P["sand3"], stroke=P["rot"], stroke_width=1)
@@ -94,8 +94,8 @@ with p.gruppe(transform='translate(30,150)'):
         ):
             p.linie(x1, y1, x2, y2)
 
-    # Durchfahrt-Tor Strasse
-    p.ebene('Durchfahrt-Tor Strasse')
+    # Durchfahrt-Tor Hof, oben
+    p.ebene('Durchfahrt-Tor Hof, oben')
     p.linie(465, 0, 505, 0, stroke=P["rot"], stroke_width=3)
     with p.gruppe(stroke=P["rot"], stroke_width=4):
         for x1, y1, x2, y2 in (
@@ -103,14 +103,14 @@ with p.gruppe(transform='translate(30,150)'):
         ):
             p.linie(x1, y1, x2, y2)
 
-        # Durchfahrt-Tor Hof
-        p.ebene('Durchfahrt-Tor Hof')
+        # Durchfahrt-Tor Strasse, unten
+        p.ebene('Durchfahrt-Tor Strasse, unten')
         p.linie(465, 150, 505, 150, stroke=P["rot"], stroke_width=3)
 
 # GEGENUEBERFLUEGEL
 p.ebene('GEGENUEBERFLUEGEL')
 p.text(30, 360, 'Gegenüberflügel (60 × 15 m)', font_family='Helvetica,Arial,sans-serif', font_size=16, font_weight='bold', fill=P["grau_dunkel"])
-p.text(30, 378, 'nur Hof-Zugang — Straßenseite grenzt ans Sandviertel, keine durchgehende Straße', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
+p.text(30, 378, 'nur Hof-Zugang — die Außenwand steht am Kanal', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
 with p.gruppe(transform='translate(30,390)'):
     p.rechteck(0, 0, 600, 150, fill=P["weiss"], stroke=P["grau_dunkel"], stroke_width=3)
     p.rechteck(0, 0, 90, 150, fill=P["grau_hell"], stroke=P["grau_dunkel"], stroke_width=1.6)
@@ -175,7 +175,7 @@ with p.gruppe(transform='translate(30,390)'):
 # LINKER FLUEGEL
 p.ebene('LINKER FLUEGEL')
 p.text(30, 590, 'Linker Flügel (60 × 20 m) — der engste', font_family='Helvetica,Arial,sans-serif', font_size=16, font_weight='bold', fill=P["grau_dunkel"])
-p.text(30, 608, 'Feuerwehr-Block und Rettungswache mit getrennten Toren, blockieren einander nie', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
+p.text(30, 608, 'Tore zum Hof (oben) · links das Ende am Straßenflügel · getrennte Tore, blockieren einander nie', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
 with p.gruppe(transform='translate(30,620)'):
     p.rechteck(0, 0, 600, 200, fill=P["weiss"], stroke=P["grau_dunkel"], stroke_width=3)
 
@@ -270,10 +270,10 @@ with p.gruppe(transform='translate(30,890)'):
         ):
             p.pfad(d)
 
-# 2. OG UEBER STRASSENFLUEGEL (FW)
-p.ebene('2. OG UEBER STRASSENFLUEGEL (FW)')
-p.text(30, 1090, '2. OG über dem Straßenflügel (Feuerwehr)', font_family='Helvetica,Arial,sans-serif', font_size=16, font_weight='bold', fill=P["grau_dunkel"])
-p.text(30, 1108, '60 × 15 m — Flur auf der hofabgewandten (Straßen-)Seite, Treppenhaus am Ende', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
+# 1. OG UEBER STRASSENFLUEGEL (FW)
+p.ebene('1. OG UEBER STRASSENFLUEGEL (FW)')
+p.text(30, 1090, '1. OG über dem Straßenflügel (Feuerwehr)', font_family='Helvetica,Arial,sans-serif', font_size=16, font_weight='bold', fill=P["grau_dunkel"])
+p.text(30, 1108, '60 × 15 m — Flur zum Hof (oben), Räume zur Herrenstraße (unten), Treppenhaus am Ende', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
 with p.gruppe(transform='translate(30,1120)'):
     p.rechteck(0, 0, 600, 150, fill=P["weiss"], stroke=P["grau_dunkel"], stroke_width=3)
 
@@ -289,10 +289,10 @@ with p.gruppe(transform='translate(30,1120)'):
     p.ebene('Flurwand')
     p.linie(0, 30, 540, 30, stroke=P["grau_dunkel"], stroke_width=1.6)
 
-    # Fuellfarben: Flur oben (strassenseitig), Raeume unten (hofseitig)
-    p.ebene('Fuellfarben: Flur oben (strassenseitig), Raeume unten (hofseitig)')
+    # Fuellfarben: Flur oben (hofseitig), Raeume unten (strassenseitig)
+    p.ebene('Fuellfarben: Flur oben (hofseitig), Raeume unten (strassenseitig)')
     p.rechteck(1, 1, 539, 28, fill=P["creme"])
-    p.text(270, 19, 'Flur (Straßenseite, hofabgewandt)', font_size=9, text_anchor='middle', fill=P["grau"])
+    p.text(270, 19, 'Flur (Hofseite)', font_size=9, text_anchor='middle', fill=P["grau"])
     p.rechteck(1, 31, 98, 118, fill=P["grau_hell"])
     p.rechteck(101, 31, 138, 118, fill=P["grau_hell2"])
     p.rechteck(241, 31, 98, 118, fill=P["sand2"])
@@ -309,7 +309,7 @@ with p.gruppe(transform='translate(30,1120)'):
     ):
         p.text(x, y, t, font_size=10, font_weight='bold', text_anchor='middle', fill=P["grau_dunkel"])
     p.text(480, 125, 'Hauptamt,', font_size=8, text_anchor='middle', fill=P["braun_dunkel"])
-    p.text(480, 137, '20 Doppelspinde', font_size=8, text_anchor='middle', fill=P["braun_dunkel"])
+    p.text(480, 137, '37 Einzelspinde', font_size=8, text_anchor='middle', fill=P["braun_dunkel"])
     p.text(570, 70, 'Treppen-', font_size=9, text_anchor='middle', fill=P["grau_dunkel"])
     p.text(570, 83, 'haus', font_size=9, text_anchor='middle', fill=P["grau_dunkel"])
     p.linienzuege([[(550, 20), (590, 20)],
@@ -338,9 +338,9 @@ with p.gruppe(transform='translate(30,1120)'):
         p.rechteck(538, 8, 4, 14)
     p.pfad('M538,8 A14,14 0 0,0 524,22', fill='none', stroke=P["grau2"], stroke_width=1)
 
-# 2. OG UEBER LINKER FLUEGEL (RD)
-p.ebene('2. OG UEBER LINKER FLUEGEL (RD)')
-p.text(30, 1310, '2. OG über dem linken Flügel (Rettungsdienst)', font_family='Helvetica,Arial,sans-serif', font_size=16, font_weight='bold', fill=P["grau_dunkel"])
+# 1. OG UEBER LINKER FLUEGEL (RD)
+p.ebene('1. OG UEBER LINKER FLUEGEL (RD)')
+p.text(30, 1310, '1. OG über dem linken Flügel (Rettungsdienst)', font_family='Helvetica,Arial,sans-serif', font_size=16, font_weight='bold', fill=P["grau_dunkel"])
 p.text(30, 1328, '60 × 20 m — Flur auf der hofabgewandten Seite (außen), Treppenhaus am Ende', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
 with p.gruppe(transform='translate(30,1340)'):
     p.rechteck(0, 0, 600, 200, fill=P["weiss"], stroke=P["grau_dunkel"], stroke_width=3)
@@ -405,8 +405,8 @@ with p.gruppe(transform='translate(30,1340)'):
     p.pfad('M538,178 A14,14 0 0,1 524,192', fill='none', stroke=P["grau2"], stroke_width=1)
 for x, y, t in (
         (30, 1580, 'FLB liegt separat im Yachthafen, 3 km nördlich. Innenhof (60×60 m) als Übungshof,'),
-        (30, 1596, 'Waschplatz und Schlauchpflege ist im Lageplan erfasst, hier nicht separat gezeichnet.'),
-        (30, 1618, 'Rechter Flügel bleibt eingeschossig. Zwei neue Obergeschosse: Feuerwehr über dem'),
+        (30, 1596, 'ist im Lageplan erfasst, hier nicht separat gezeichnet.'),
+        (30, 1618, 'Rechter Flügel bleibt eingeschossig. Zwei Obergeschosse: Feuerwehr über dem'),
         (30, 1634, 'Straßenflügel, Rettungsdienst vollständig eigenständig über dem linken Flügel.'),
 ):
     p.text(x, y, t, font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])

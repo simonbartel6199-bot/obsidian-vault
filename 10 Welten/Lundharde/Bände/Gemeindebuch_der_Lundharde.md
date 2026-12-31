@@ -3,222 +3,431 @@ dokumentart: kanon
 ---
 # Gemeindebuch der Lundharde
 
-Elf Gemeinden im Kreis — katholisch, evangelisch und mennonitisch. Wer sie führt, wie viele Mitglieder sie haben, wann und wie sie Gottesdienst feiern.
+**Zweck:** der Band über die Kirchengemeinden des Kreises: wer sie führt, wie viele Mitglieder sie haben, wann Gottesdienst ist und welche Feste sie feiern. Die Gebäude stehen im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]] und in [[Dom_St_Petri|Dom St. Petri]], die Chöre in der [[Musikszene_der_Lundharde|Musikszene der Lundharde]].
+
+**Gliederung:** 1 Überblick · 2 Bistum Nesborg und Dom · 3 Die katholischen Pfarreien · 4 Die evangelischen Gemeinden der Städte · 5 Die evangelischen Gemeinden auf dem Land · 6 Die Mennonitengemeinde Frederikskoog · 7 Die Freikirche Nesborg · 8 Den danske Menighed · 9 Das Kirchenjahr · 10 Was quer liegt
 
 ---
 
-## 01 · Überblick
+## 1 · Überblick
 
-**Zwei Konfessionen, ungleich verteilt.** Nesborg ist als Bistumsstadt überwiegend katholisch geblieben — Dom und alle drei Pfarrkirchen. Reetum wurde bei der Reformation evangelisch — **Marienkirche** und **Nikolaikirche** —, mit zwei katholischen Ausnahmen: **St. Jürgen** im Mühlenviertel und **St. Gertrud** in Nordhörn. Die Dörfer sind, bis auf Frederikskoogs Mennonitengemeinde, durchgehend evangelisch.
+| Feld | Angabe |
+|---|---|
+| **Katholisch** | Domgemeinde und fünf Pfarreien, Bistum Nesborg |
+| **Evangelisch** | acht Gemeinden der Landeskirche mit sechs Pfarrstellen, darunter die Außenstelle Nesborg |
+| **Eigenständig** | Mennonitengemeinde Frederikskoog, Freikirche Nesborg, Den danske Menighed |
+| **Größte Gemeinde** | Marienkirche Reetum, rund 12.100 Mitglieder |
+| **Jüngste Gemeinde** | Freikirche Nesborg, im Schnitt 34 Jahre |
+| **Notfallseelsorge** | Pastorin Annette Fahretoft und Pfarrer Klemens Brockhaus, für den ganzen Kreis |
 
-**Landeskirche statt Bistum.** Die evangelischen Gemeinden gehören zur Landeskirche, mit eigenem Kirchenvorstand je Gemeinde. Die katholischen Gemeinden Nesborgs und Reetums unterstehen dem **Bistum Nesborg**, das über den Dom hinaus alle fünf katholischen Kirchspiele des Kreises führt.
+Die beiden Städte sind verschieden geprägt. Nesborg ist Bistumsstadt und katholisch geblieben, mit dem Dom und drei Pfarrkirchen. Reetum wurde bei der Reformation evangelisch, mit Marienkirche und Nikolaikirche. Zwei Gemeinden blieben dort katholisch, St. Jürgen im Mühlenviertel und St. Gertrud in Nordhörn.
 
-**Fünfzehn Gemeinden insgesamt:** sechs katholische, acht evangelische (darunter die kleine Außenstelle Nesborg und die Freikirche), dazu die Mennonitengemeinde als eigene Tradition außerhalb beider Kirchen — in zwölf Kapiteln, alle abgeschlossen.
+Die Dörfer sind evangelisch. Nur in Frederikskoog ist die Mennonitengemeinde größer als die Landeskirche. Holtum und Norderhavn haben keine eigene Kirche.
 
----
-
-## 02 · Bistum Nesborg
-
-**Bischof Konrad Steinkamp (63)** steht dem Bistum seit elf Jahren vor, Sitz im Domhof. Ihm unterstehen alle fünf katholischen Pfarrgemeinden des Kreises als gemeinsamer Pfarrverband.
-
-### Dom St. Petri (Bischofskirche)
-
-**Dompropst Ansgar Kirchhoff (57)** — führt das Domkapitel, verwaltet das Kirchengut. **Domkapellmeisterin Christine Sengbusch (44)** — leitet den Domchor. **Domorganist: Fiete Havermann (29)** — jüngster Kirchenmusiker des Kreises, bringt zeitgenössische Orgelmusik in die Gottesdienste, ohne die traditionellen Choräle zu verdrängen.
-
-Mitglieder: **rund 3.200**. Ø Besucher: **380** (Sonntagshochamt), **Ø Alter 40** — spürbar jünger als die drei Pfarrkirchen, auch wegen der **Hochschule für Ozeanografie** gleich nebenan in Reetum, deren Studierende gelegentlich herüberkommen.
-
-Zeiten: So 10 Uhr Hochamt (auch **im Livestream**), Sa 18 Uhr Vorabendmesse, Mi 8 Uhr Frühmesse, **So 19 Uhr Jugendmesse mit Band statt Orgel, einmal im Monat**.
-
-Feste: Christmette 22 Uhr, Fronleichnamsprozession, Patronatsfest St. Petri (29. Juni). **Ostergottesdienst mit besonderer Predigt des Bischofs persönlich. Weihnachtsgottesdienst mit Krippenspiel der Domsingschule**, am Nachmittag vor der Christmette.
-
-### St. Marien
-
-**Pfarrer Johannes Homann (58)**. Pfarrgemeinderat-Vorsitz: **Hedwig Trentmann (61)**. Küsterin: **Ottilie Diekmann (67)**.
-
-Mitglieder: **rund 1.400**. Ø Besucher: **160**, Ø Alter **54**. Zeiten: So 9 Uhr. Feste: Mariä Himmelfahrt (15. August). **Ostergottesdienst mit besonderer Predigt von Pfarrer Homann. Weihnachtsgottesdienst mit Krippenspiel der Kinder aus der Gemeinde.**
-
-### St. Laurentius
-
-**Pfarrer Klemens Brockhaus (52)** — größte der drei Pfarrkirchen. Pfarrgemeinderat-Vorsitz: **Anselm Lindemann (59)**. Organist: **Bertram Ostendorf (44)**.
-
-Mitglieder: **rund 1.900**. Ø Besucher: **220**, Ø Alter **52**. Zeiten: So 11 Uhr, Mi 18 Uhr. Feste: Patrozinium Laurentius (10. August), anschließendes Grillfest — augenzwinkernder Bezug zum Rost des Heiligen. **Ostergottesdienst mit besonderer Predigt. Weihnachtsgottesdienst mit Krippenspiel**, im Anschluss ans Grillfest-Motiv passend gefeiert.
-
-### St. Katharinen
-
-**Pfarrer Ludger Kleefisch (60)** — schlichteste der drei. Pfarrgemeinderat-Vorsitz: **Adelheid Wilming (65)**. Küster: **Winfried Kortmann (63)**.
-
-Mitglieder: **rund 1.100**. Ø Besucher: **130**, Ø Alter **56**. Zeiten: So 9:30 Uhr. Feste: Katharina von Alexandrien (25. November). **Ostergottesdienst mit besonderer Predigt von Pfarrer Kleefisch. Weihnachtsgottesdienst mit Krippenspiel.**
+Die evangelischen Gemeinden gehören zur Landeskirche und haben je einen Kirchenvorstand. Die katholischen unterstehen dem Bistum und haben je einen Pfarrgemeinderat. Mennoniten und Freikirche wählen ihre Leitung selbst.
 
 ---
 
-## 03 · St. Jürgen (Reetum)
+## 2 · Bistum Nesborg und Dom
 
-Die kleinere der beiden katholischen Gemeinden der Stadt — eine Diaspora-Gemeinde in einer sonst evangelischen Stadt, zieht Mitglieder aus ganz Reetum, nicht nur dem Mühlenviertel.
+| Feld | Angabe |
+|---|---|
+| **Träger** | Bistum Nesborg, Domkapitel |
+| **Mitglieder** | rund 7.200 |
+| **Gottesdienstbesuch** | 380 im Sonntagshochamt, im Schnitt 40 Jahre |
+| **Liegenschaft** | Dom St. Petri (N-01), Domhof (N-04) |
+| **Gottesdienste** | So 10 Uhr Hochamt, auch im Livestream · Sa 18 Uhr Vorabendmesse · Mi 8 Uhr Frühmesse · einmal im Monat So 19 Uhr Jugendmesse mit Band statt Orgel |
 
-**Pfarrer Theodor Pauls (55)**. Pfarrgemeinderat-Vorsitz: **Gerhild Rehberg (58)**. Küsterin: **Roswitha Winkelmann (64)**.
+**Konrad Steinkamp (63), Bischof von Nesborg** — steht dem Bistum seit elf Jahren vor und führt die fünf katholischen Pfarreien des Kreises als gemeinsamen Pfarrverband.
 
-Mitglieder: **rund 650** — deutlich kleiner als jede Nesborger Pfarrei. Ø Besucher: **90**, Ø Alter **53**. Zeiten: So 9:30 Uhr, Mi 18 Uhr Abendmesse.
+**Ansgar Kirchhoff (57), Dompropst** — führt das Domkapitel und verwaltet das Kirchengut.
 
-Feste: Patrozinium **St. Georg** (23. April) — „Jürgen" ist die plattdeutsche Form von Georg. **Ostergottesdienst mit besonderer Predigt. Weihnachtsgottesdienst mit Krippenspiel** — bei nur 650 Mitgliedern spielen oft dieselben Familien Jahr für Jahr mit.
+**Christine Sengbusch (44), Domkapellmeisterin** — leitet Domchor und Domsingschule.
 
----
+**Fiete Havermann (29), Domorganist** — bringt zeitgenössische Orgelmusik in die Gottesdienste, ohne die alten Choräle zu verdrängen.
 
-## 04 · St. Gertrud (Reetum)
+Die Domgemeinde ist spürbar jünger als die drei Pfarreien der Stadt. Auch Studierende der Hochschule für Ozeanografie in Reetum kommen gelegentlich herüber.
 
-Die größere der beiden katholischen Gemeinden Reetums, Kirchspiel Nordhörn — die Gemeinde der Reisenden und Zugezogenen, die bei der Reformation am alten Glauben festhielt. **Nach 1945 stark angewachsen** durch die über See Geflüchteten, und seither die gemischteste Gemeinde der Stadt.
-
-**Pfarrer Aloys Terbeck (61)** — seit elf Jahren im Amt, kam aus dem Bistum Münster, wo Doppelturmkirchen keine Besonderheit sind. Er vergibt auch die Räume des Gemeindehauses, des am stärksten genutzten Raums im Viertel. Pfarrgemeinderat-Vorsitz: **Hedwig Sandmann (63)**. Küster und Organist in Personalunion: **Valentin Krey (39)**.
-
-Mitglieder: **rund 4.200** — größer als St. Jürgen, kleiner als die Marienkirche. Ø Besucher: **210**, Ø Alter **46**.
-
-Zeiten: So 10:30 Uhr, Sa 18 Uhr Vorabendmesse, Di 9 Uhr Frühmesse.
-
-Feste: Patrozinium **St. Gertrud von Nivelles** (17. März) — Patronin der Reisenden, passend zur Gründungsgeschichte. Dazu das **Osterfrühstück** statt Gottesdienst am Ostersonntag, kostenlos und ausdrücklich offen für Nicht-Mitglieder. **Weihnachtsgottesdienst mit Krippenspiel.**
+Zu Ostern predigt der Bischof selbst. An Heiligabend spielt die Domsingschule am Nachmittag das Krippenspiel, um 22 Uhr folgt die Christmette. Dazu kommen die Fronleichnamsprozession und das Patronatsfest am 29. Juni.
 
 ---
 
-## 05 · Marienkirche (Reetum) und die Außenstelle Nesborg
+## 3 · Die katholischen Pfarreien
 
-Die größte evangelische Gemeinde des Kreises — Rats- und Hauptkirche der Stadt, Kirchspiel Markt- und Speicherviertel.
+Drei Pfarreien liegen in Nesborg, zwei in Reetum. Zusammen bilden sie den Pfarrverband des Bistums.
 
-**Pastorin Fiona Vosshage (34)** — jüngste leitende Geistliche im Kreis, seit drei Jahren im Amt, bekannt für kurze, alltagsnahe Predigten statt langer Auslegungen. Kirchenvorstand-Vorsitz: **Jasper Buhrmann (38)**. Organist: **Finn Isernhagen (27)** — spielt sonntags auch mal ein modernes Arrangement statt nur Choräle. **Kantorin Susanne Klang (44)** leitet weiterhin die Marienkantorei.
+### St. Marien, Nesborg
 
-**Modern auf mehreren Ebenen:** Der Hauptgottesdienst läuft **im Livestream**, es gibt einen **eigenen Instagram-Kanal der Gemeinde**, und im hinteren Seitenschiff steht seit letztem Jahr ein kleiner **Gemeinde-Café-Stand**, der nach dem Gottesdienst öffnet.
+| Feld | Angabe |
+|---|---|
+| **Träger** | Bistum Nesborg |
+| **Mitglieder** | rund 3.100 |
+| **Gottesdienstbesuch** | 160, im Schnitt 54 Jahre |
+| **Liegenschaft** | Marktgasse 43 (N-08) |
+| **Gottesdienste** | So 9 Uhr |
 
-Mitglieder: **rund 8.500** — größte Gemeinde des Kreises. Ø Besucher: **340**, Ø Alter **41**.
+**Johannes Homann (58), Pfarrer an St. Marien** — predigt kurz, weil die halbe Kirche in zwei Wochen wieder abreist.
 
-Zeiten: So 10 Uhr Hauptgottesdienst, **So 18 Uhr „Kirche am Abend" — bewusst locker, mit Band statt Orgel**, Mi 7 Uhr Frühandacht für Pendler vor der Arbeit.
+| Name | Alter | Rolle |
+|---|---|---|
+| Hedwig Trentmann | 61 | Vorsitzende des Pfarrgemeinderats St. Marien |
+| Ottilie Diekmann | 67 | Küsterin an St. Marien |
 
-Feste: Passions- und Adventskonzert der Marienkantorei, Reformationstag (31. Oktober), Erntedankfest mit Marktbezug. **Ostergottesdienst mit besonderer Predigt von Pastorin Vosshage. Weihnachtsgottesdienst mit Krippenspiel**, zusätzlich zur „Kirche am Abend"-Fassung mit Band am 24. selbst.
+Hauptfest ist Mariä Himmelfahrt am 15. August.
+
+### St. Laurentius, Nesborg
+
+| Feld | Angabe |
+|---|---|
+| **Träger** | Bistum Nesborg |
+| **Mitglieder** | rund 4.200 |
+| **Gottesdienstbesuch** | 220, im Schnitt 52 Jahre |
+| **Liegenschaft** | Laurentiusstraße 14 (N-12) |
+| **Gottesdienste** | So 11 Uhr · Mi 18 Uhr |
+
+**Klemens Brockhaus (52), Pfarrer an St. Laurentius** — führt die größte der drei Nesborger Pfarreien und ist Notfallseelsorger.
+
+| Name | Alter | Rolle |
+|---|---|---|
+| Anselm Lindemann | 59 | Vorsitzender des Pfarrgemeinderats St. Laurentius |
+| Bertram Ostendorf | 44 | Organist an St. Laurentius |
+
+**Running Gag:** Der heilige Laurentius starb auf dem Rost. Nach dem Patrozinium am 10. August gibt es deshalb ein Grillfest.
+
+### St. Katharinen, Nesborg
+
+| Feld | Angabe |
+|---|---|
+| **Träger** | Bistum Nesborg |
+| **Mitglieder** | rund 2.500 |
+| **Gottesdienstbesuch** | 130, im Schnitt 56 Jahre |
+| **Liegenschaft** | Malerstraße 9 (N-15) |
+| **Gottesdienste** | So 9:30 Uhr |
+
+**Ludger Kleefisch (60), Pfarrer an St. Katharinen** — kennt jeden Handwerksbetrieb im Viertel und tauft in dritter Generation.
+
+| Name | Alter | Rolle |
+|---|---|---|
+| Adelheid Wilming | 65 | Vorsitzende des Pfarrgemeinderats St. Katharinen |
+| Winfried Kortmann | 63 | Küster an St. Katharinen |
+
+Die Kirche ist die schlichteste der drei. Das Patrozinium ist am 25. November.
+
+### St. Jürgen, Reetum
+
+| Feld | Angabe |
+|---|---|
+| **Träger** | Bistum Nesborg |
+| **Mitglieder** | rund 1.300 |
+| **Gottesdienstbesuch** | 90, im Schnitt 53 Jahre |
+| **Liegenschaft** | Speicherstraße 67 (R-18) |
+| **Gottesdienste** | So 9:30 Uhr · Mi 18 Uhr Abendmesse |
+
+**Theodor Pauls (55), Pfarrer an St. Jürgen** — betreut eine Gemeinde, deren Mitglieder aus ganz Reetum kommen und nicht nur aus dem Mühlenviertel.
+
+| Name | Alter | Rolle |
+|---|---|---|
+| Gerhild Rehberg | 58 | Vorsitzende des Pfarrgemeinderats St. Jürgen |
+| Roswitha Winkelmann | 64 | Küsterin an St. Jürgen |
+
+„Jürgen“ ist die plattdeutsche Form von Georg, gefeiert wird das Patrozinium am 23. April. Die Gemeinde ist die kleinste katholische im Kreis, und im Krippenspiel spielen oft dieselben Familien Jahr für Jahr mit.
+
+### St. Gertrud, Reetum
+
+| Feld | Angabe |
+|---|---|
+| **Träger** | Bistum Nesborg |
+| **Mitglieder** | rund 8.200 |
+| **Gottesdienstbesuch** | 210, im Schnitt 46 Jahre |
+| **Liegenschaft** | Torgasse 1 (R-26), dazu das Gemeindehaus |
+| **Gottesdienste** | So 10:30 Uhr · Sa 18 Uhr Vorabendmesse · Di 9 Uhr Frühmesse |
+
+**Aloys Terbeck (61), Pfarrer an St. Gertrud** — ist seit elf Jahren im Amt und kam aus dem Bistum Münster, wo Doppelturmkirchen nichts Besonderes sind. Er vergibt auch die Räume des Gemeindehauses, des am stärksten genutzten Raums im Viertel.
+
+| Name | Alter | Rolle |
+|---|---|---|
+| Hedwig Sandmann | 63 | Vorsitzende des Pfarrgemeinderats St. Gertrud |
+| Valentin Krey | 39 | Küster und Organist an St. Gertrud |
+
+St. Gertrud ist die Gemeinde der Reisenden und Zugezogenen, die bei der Reformation am alten Glauben festhielt. Nach 1945 wuchs sie durch die über See Geflüchteten stark und ist seither die gemischteste Gemeinde der Stadt. Das Patrozinium am 17. März gilt Gertrud von Nivelles, der Patronin der Reisenden.
+
+**Tradition:** Am Ostersonntag gibt es statt des Gottesdienstes ein großes Osterfrühstück im Gemeindehaus, kostenlos und ausdrücklich auch für alle, die nicht dazugehören.
+
+---
+
+## 4 · Die evangelischen Gemeinden der Städte
+
+### Marienkirche, Reetum
+
+| Feld | Angabe |
+|---|---|
+| **Träger** | Landeskirche |
+| **Mitglieder** | rund 12.100 |
+| **Gottesdienstbesuch** | 340, im Schnitt 41 Jahre |
+| **Liegenschaft** | Marienstraße 1 (R-04) |
+| **Gottesdienste** | So 10 Uhr Hauptgottesdienst, auch im Livestream · So 18 Uhr „Kirche am Abend“ mit Band statt Orgel · Mi 7 Uhr Frühandacht für Pendler |
+
+**Fiona Vosshage (34), Pastorin an der Marienkirche** — ist die jüngste leitende Geistliche im Kreis, seit drei Jahren im Amt und bekannt für kurze, alltagsnahe Predigten.
+
+**Susanne Klang (44), Kantorin an der Marienkirche** — leitet die Marienkantorei.
+
+**Finn Isernhagen (27), Organist an der Marienkirche** — spielt sonntags auch mal ein modernes Arrangement statt nur Choräle.
+
+| Name | Alter | Rolle |
+|---|---|---|
+| Jasper Buhrmann | 38 | Vorsitzender des Kirchenvorstands der Marienkirche |
+
+Die Marienkirche ist Rats- und Hauptkirche der Stadt und die größte Gemeinde des Kreises. Sie hat einen eigenen Instagram-Kanal. Im hinteren Seitenschiff steht seit letztem Jahr ein kleiner Café-Stand, der nach dem Gottesdienst öffnet.
+
+Zum Jahr gehören Passions- und Adventskonzert der Marienkantorei, der Reformationstag und das Erntedankfest. An Heiligabend gibt es neben dem Krippenspiel auch eine „Kirche am Abend“ mit Band.
 
 ### Die Außenstelle Nesborg
 
-**Dieselbe Pfarrstelle betreut auch die evangelische Gemeinde Nesborgs** — winzig in einer sonst katholischen Stadt, **kein eigenes Gebäude**, nur ein Gemeindesaal im Sülzviertel. **Pastorin Fiona Vosshage fährt dafür jeden Sonntag nach Nesborg hinüber**, hält dort den Gottesdienst und fährt anschließend zurück nach Reetum.
+| Feld | Angabe |
+|---|---|
+| **Träger** | Landeskirche, Pfarrstelle der Marienkirche |
+| **Mitglieder** | rund 400 |
+| **Liegenschaft** | Gemeindesaal, Rosenstraße 41 (N-43) |
+| **Gottesdienste** | So 8 Uhr |
 
-Mitglieder: **rund 400**. Zeiten: So 8 Uhr, vor dem Hauptgottesdienst in Reetum — daher die frühe Zeit.
+Die evangelische Gemeinde Nesborgs ist winzig und hat kein eigenes Gebäude, nur den Gemeindesaal im Sülzviertel. Fiona Vosshage fährt jeden Sonntag hinüber und danach zurück zum Hauptgottesdienst nach Reetum, deshalb die frühe Zeit. An Ostern und Weihnachten hat auch Nesborg einen eigenen Gottesdienst, dann fährt sie die Strecke zweimal.
 
-Feste: Eigener kleiner Ostergottesdienst und Weihnachtsgottesdienst mit Krippenspiel, ebenfalls von Pastorin Vosshage gehalten — an beiden Festtagen fährt sie zweimal.
+### Nikolaikirche, Reetum
 
----
+| Feld | Angabe |
+|---|---|
+| **Träger** | Landeskirche |
+| **Mitglieder** | rund 3.400 |
+| **Gottesdienstbesuch** | 150, im Schnitt 38 Jahre |
+| **Liegenschaft** | Böttcherstraße 1 (R-12) |
+| **Gottesdienste** | So 11 Uhr |
 
-## 06 · Nikolaikirche (Reetum)
+**Annette Fahretoft (44), Pastorin an der Nikolaikirche** — ist Notfallseelsorgerin für den Kreis.
 
-Die Kirche der Schiffer an der Hafenstraße, Kirchspiel Kaiviertel — 82 m Turm, **Votivschiffe unter der Decke**, von Seeleuten gestiftet. Die jüngste Gemeinde der Stadt, weil im Kaiviertel die Studierenden wohnen.
+| Name | Alter | Rolle |
+|---|---|---|
+| Grete Kollmar | 58 | Vorsitzende des Kirchenvorstands der Nikolaikirche |
+| Helle Drage | 52 | Älteste der Nikolaikirche |
+| Christin Elskop | 33 | Küsterin und Organistin an der Nikolaikirche |
 
-**Pastorin Annette Fahretoft (44)**. Kirchenvorstand-Vorsitz: **Grete Kollmar (58)**. Älteste: **Helle Drage (52)**. Küsterin und Organistin in Personalunion: **Christin Elskop (33)**.
+Die Nikolaikirche ist die Kirche der Schiffer im Kaiviertel, unter der Decke hängen Votivschiffe. Weil im Viertel die Studierenden wohnen, ist die Gemeinde nach der Freikirche die jüngste des Kreises. Der Gottesdienst beginnt bewusst eine Stunde nach dem der Marienkirche.
 
-Mitglieder: **rund 2.400** — von den 7.400 Einwohnern des Kaiviertels.
-
-Ø Besucher: **150**, Ø Alter **38** — nach der Freikirche die jüngste Gemeinde des Kreises.
-
-Zeiten: So 11 Uhr — bewusst eine Stunde nach der Marienkirche, damit sich die beiden evangelischen Gemeinden der Stadt nicht überschneiden.
-
-Feste: **Nikolaustag am 6. Dezember** als Patrozinium — Nikolaus ist Schutzpatron der Seefahrer, und die Kinder des Viertels kommen mit. Dazu der **Segen für die Flotte** im Frühjahr, wenn die Boote wieder ins Wasser gehen: ein kurzer Gottesdienst am Kai, nicht in der Kirche. *Nicht zu verwechseln mit Langbys* **Schiffergedenktag** *im Frühsommer, bei dem ein neues Votivschiff geweiht wird — hier geht es um die kommende Saison, dort um die Vergangenheit.*
-
-**Mitnutzung:** *Den danske Menighed* hält hier jeden zweiten Sonntag ihren dänischen Gottesdienst unter **Pastorin Bettina Vollbehr (57)**.
-
----
-
-## 07 · Freikirche Nesborg
-
-**Größer als die evangelische Landeskirche vor Ort** — rund 500 Mitglieder, gegründet in den Siebzigern, seit 1989 in einer umgebauten Werkstatthalle im Sülzviertel. Der einzige Ort in Nesborg, an dem Kirchenleben stattfindet, das nichts mit dem Dom zu tun hat.
-
-**Pastor Micha Roth (39)** — kam aus Hessen, spielt Gitarre, predigt in Turnschuhen. Vorsitz des Ältestenrats: **Tobias Grothe (44)**. Älteste: **Larissa Kessler (41)**. Jugendarbeit unter anderem von **Ines Kramer (33)**, Erzieherin im städtischen Kindergarten, die aus Bremen wegen der günstigen Miete kam und wegen der Freikirche blieb. **Die Band: Yannik Wendland (26)**, Gitarre und Gesang, und **Svenja Achterberg (29)**, Keyboard — beide auch in der Jugendarbeit aktiv.
-
-Mitglieder: **rund 500**. Ø Besucher: **310**, Ø Alter **34** — mit Abstand jüngste Gemeinde des Kreises.
-
-Zeiten: So 10 Uhr Gottesdienst mit Band, **Hauskreise unter der Woche in wechselnden Wohnungen**.
-
-Feste: Kein Kirchenjahr im klassischen Sinn — stattdessen ein **Gemeindewochenende im Frühsommer**, auswärts, mit der ganzen Gemeinde. **Ostergottesdienst mit besonderer Predigt von Pastor Roth. Weihnachtsgottesdienst mit Krippenspiel — aber jedes Jahr ein neues Stück.** Klassisch nur selten, meist eine moderne Interpretation, die dieselbe Botschaft in den heutigen Alltag verlegt: mal eine wohlhabende Familie, die an Heiligabend einen unerwarteten Gast bekommt, mal ein Weihnachtsfrieden zwischen zerstrittenen Nachbarn, mal etwas ganz anderes — immer an Weihnachten selbst, nie an der Krippe direkt. Yannik und Svenja aus der Band schreiben meist mit.
+**Tradition:** Am 6. Dezember feiert die Gemeinde Nikolaus, den Schutzpatron der Seefahrer, und die Kinder des Viertels kommen mit. Im Frühjahr, wenn die Boote wieder ins Wasser gehen, bekommt die Flotte am Kai ihren Segen.
 
 ---
 
-## 08 · Frederikskoog
+## 5 · Die evangelischen Gemeinden auf dem Land
 
-Evangelisch-lutherische Kirche östlich am Markt — die einzige Landeskirchen-Gemeinde am Ort, neben der eigenständigen Mennonitengemeinde im Mennonitenhaus.
+### Frederikskoog
 
-**Pastorin Marleen Woltering (49)**. Kirchenvorstand-Vorsitz: **Hidde Kamphuis (56)**. Älteste: **Tine Sietsma (63)**. Organist und Küster in Personalunion: **Gijs Everding (38)**.
+| Feld | Angabe |
+|---|---|
+| **Träger** | Landeskirche |
+| **Mitglieder** | rund 2.100 |
+| **Gottesdienstbesuch** | 140, im Schnitt 55 Jahre |
+| **Liegenschaft** | Marktplatz 13 (K-15) |
+| **Gottesdienste** | So 9:30 Uhr |
 
-Mitglieder: **rund 2.100** — der Rest der 6.600 Einwohner verteilt sich auf Mennoniten und Konfessionslose. Ø Besucher: **140**, Ø Alter **55**.
+**Marleen Woltering (49), Pastorin in Frederikskoog** — führt die einzige Gemeinde der Landeskirche am Ort, neben den größeren Mennoniten.
 
-Zeiten: So 9:30 Uhr.
+| Name | Alter | Rolle |
+|---|---|---|
+| Hidde Kamphuis | 56 | Vorsitzender des Kirchenvorstands in Frederikskoog |
+| Tine Sietsma | 63 | Älteste der Kirche Frederikskoog |
+| Gijs Everding | 38 | Organist und Küster in Frederikskoog |
 
-Feste: Erntedank mit Bezug zum Marktplatz, **Turmblasen am Heiligabend** — die Bläser spielen von oben über die Grachten, wo man sie auf dem Wasser am besten hört. **Ostergottesdienst mit besonderer Predigt. Weihnachtsgottesdienst mit Krippenspiel.**
+**Tradition:** An Heiligabend spielen die Bläser vom Turm über die Grachten, denn auf dem Wasser hört man sie am besten. Erntedank wird mit dem Marktplatz gefeiert.
 
-### Mennonitengemeinde Frederikskoog
+### Langby
 
-**Bis heute die größte Glaubensgemeinschaft am Ort** — Versammlungshaus an der Prinzenstraße, ohne Turm und ohne Kreuz.
+| Feld | Angabe |
+|---|---|
+| **Träger** | Landeskirche, eine Pfarrstelle mit Sandhörn |
+| **Mitglieder** | rund 1.700 |
+| **Gottesdienstbesuch** | 90, im Schnitt 58 Jahre |
+| **Liegenschaft** | Schifferkirche, Lange Straße 12 (K-07) |
+| **Gottesdienste** | So 10 Uhr, an den Sonntagen mit Gottesdienst in Sandhörn erst um 11 Uhr |
 
-**Älteste: Trijntje de Boer (61)** — aus eigener Mitte gewählt, ohne Amtstracht und ohne Titel außer diesem. Prediger: **Jorrit Andela (52)**. Diakon: **Pieter Dijkema (58)**. Kein Bischof, keine Landeskirche, keine Aufsicht von außen.
+**Metje Frahm (47), Pastorin für Langby und Sandhörn** — betreut beide Gemeinden, weil keine groß genug für eine eigene Stelle ist, und fährt jeden zweiten Sonntag nach Sandhörn.
 
-Mitglieder: **rund 3.400**. Ø Besucher: **190**, Ø Alter **48**.
+| Name | Alter | Rolle |
+|---|---|---|
+| Silke-Maria Piening | 52 | Vorsitzende des Kirchenvorstands in Langby |
+| Wibke Sohrmann | 66 | Älteste der Schifferkirche Langby |
+| Tord Hemme | 44 | Küster und Organist in Langby |
 
-Zeiten: So 10 Uhr, schlicht, ohne liturgischen Prunk.
+Die Kirche ist geblieben, was von der alten Schifffahrt auf der Bardau übrig ist. Im Innern hängen Votivschiffe, gestiftet als Dank für die Rettung aus Seenot.
 
-Feste: kein Kirchenjahr mit Heiligenfesten — stattdessen ein **gemeinsames Erntemahl im Herbst**, zu dem die ganze Gemeinde beiträgt. **Ostergottesdienst mit besonderer Predigt, Weihnachtsgottesdienst mit Krippenspiel** — beides schlicht gehalten, ohne die Ausstattung der Landeskirchen, aber genauso fest im Jahr verankert.
+**Tradition:** Am Schiffergedenktag im Frühsommer wird ein neues Votivschiff geweiht, falls jemand eines gestiftet hat. Am ersten Augustwochenende ist Kirchweih.
+
+### Sandhörn
+
+| Feld | Angabe |
+|---|---|
+| **Träger** | Landeskirche, eine Pfarrstelle mit Langby |
+| **Mitglieder** | rund 1.400 |
+| **Gottesdienstbesuch** | 75, im Schnitt 51 Jahre |
+| **Liegenschaft** | Dorfstraße 8 (K-04) |
+| **Gottesdienste** | jeden zweiten So 9 Uhr |
+
+| Name | Alter | Rolle |
+|---|---|---|
+| Folke Edzards | 61 | Vorsitzender des Kirchenvorstands in Sandhörn |
+| Marret Gerkens | 68 | Älteste der Kirche Sandhörn |
+| Siebke Cornelißen | 50 | Küsterin in Sandhörn |
+
+Die Kirche aus Bruchstein mit Steinplattendach ist das älteste Gebäude im Ort und sieht aus wie ein etwas größeres Haus mit Turm. Der Gottesdienst beginnt früh, passend zu einem Ort, der noch von der Fischerei lebt.
+
+**Tradition:** Im Sommer ist Strandgottesdienst auf dem Anger mit Blick zur Küste. Einmal im Jahr gedenkt die Gemeinde der Seenot-Opfer.
+
+### Bakendorp
+
+| Feld | Angabe |
+|---|---|
+| **Träger** | Landeskirche |
+| **Mitglieder** | rund 550 |
+| **Gottesdienstbesuch** | 65, im Schnitt 49 Jahre |
+| **Liegenschaft** | Kirchgasse 1 (K-27) |
+| **Gottesdienste** | So 9:30 Uhr |
+
+**Talke Junge (52), Pastorin in Bakendorp** — hat für die kleine Gemeinde viele Besucher, weil man sich auf der Insel ohnehin sieht.
+
+| Name | Alter | Rolle |
+|---|---|---|
+| Erk Detken | 58 | Vorsitzender des Kirchenvorstands in Bakendorp |
+| Sietske Harbers | 66 | Älteste der Kirche Bakendorp |
+| Wiete Ockens | 44 | Küsterin in Bakendorp |
+
+**Tradition:** Am letzten Sonntag im Juli ist Gedenkgottesdienst zum Tag der Seenotretter. An diesem Tag und an Weihnachten ist die Kirche wirklich voll.
+
+### Osterlund und Holtum
+
+| Feld | Angabe |
+|---|---|
+| **Träger** | Landeskirche, gemeinsame Landpfarrstelle |
+| **Mitglieder** | rund 500 |
+| **Gottesdienstbesuch** | 35, im Schnitt 59 Jahre |
+| **Liegenschaft** | Kirche Osterlund, Dorfplatz 11 (K-11) |
+| **Gottesdienste** | jeden dritten So 10 Uhr, dazu Ostern und Weihnachten |
+
+**Bente Zeller (54), Pastorin für Osterlund und Holtum** — hat ihren Hauptsitz außerhalb des Kreises und übernimmt für beide Orte auch Taufen, Beerdigungen und Konfirmation.
+
+**Grietje Vollertsen (79), Vorsitzende des Kirchenvorstands für Osterlund und Holtum** — ist zugleich die Älteste des Orts.
+
+Osterlund ist mit 180 Einwohnern zu klein für eine eigene Pfarrstelle, und Holtum mit 500 hat keine Kirche. Wer aus Holtum zum Gottesdienst will, fährt 58 km. Bei drei Wochen Abstand kommen die, denen es wirklich wichtig ist.
+
+Erntedank feiert die Gemeinde gemeinsam mit dem Hofring. An Weihnachten spielen die wenigen Kinder beider Orte zusammen das Krippenspiel.
 
 ---
 
-## 09 · Langby
+## 6 · Die Mennonitengemeinde Frederikskoog
 
-Die Schifferkirche — was von der alten Flussschifffahrt auf der Bardau übrig blieb. Im Innern hängen **Votivschiffe**, von Schiffern gestiftet als Dank für die Errettung aus Seenot.
+| Feld | Angabe |
+|---|---|
+| **Träger** | die Gemeinde selbst |
+| **Mitglieder** | rund 3.400 |
+| **Gottesdienstbesuch** | 190, im Schnitt 48 Jahre |
+| **Liegenschaft** | Mennonitenhaus, Prinzenstraße 28 (K-13) |
+| **Gottesdienste** | So 10 Uhr |
 
-**Pastorin Metje Frahm (47)** — sie betreut Langby und Sandhörn gemeinsam, beide Gemeinden sind zu klein für eine eigene Stelle. Kirchenvorstand-Vorsitz: **Silke-Maria Piening (52)**. Älteste: **Wibke Sohrmann (66)**. Küster und Organist in Personalunion: **Tord Hemme (44)**.
+**Trijntje de Boer (61), Älteste der Mennonitengemeinde** — wurde aus der Mitte der Gemeinde gewählt und trägt keine Amtstracht und keinen anderen Titel.
 
-Mitglieder: **rund 1.700** — die meisten der 2.200 Einwohner.
+| Name | Alter | Rolle |
+|---|---|---|
+| Jorrit Andela | 52 | Prediger der Mennonitengemeinde |
+| Pieter Dijkema | 58 | Diakon der Mennonitengemeinde |
 
-Ø Besucher: **90**, Ø Alter **58**.
+Die Mennoniten sind die größte Glaubensgemeinschaft am Ort. Das Versammlungshaus hat weder Turm noch Kreuz, und der Gottesdienst ist schlicht. Es gibt keinen Bischof, keine Landeskirche und keine Aufsicht von außen.
 
-Zeiten: So 10 Uhr.
-
-Feste: **Schiffergedenktag** im Frühsommer, bei dem ein neues Votivschiff geweiht wird, falls eines gestiftet wurde — nicht jedes Jahr, aber wenn, dann hier. Dazu die **Kirchweih am ersten Augustwochenende**. **Ostergottesdienst mit besonderer Predigt. Weihnachtsgottesdienst mit Krippenspiel** — die Votivschiffe im Hintergrund geben der Kulisse etwas Eigenes.
-
----
-
-## 10 · Sandhörn
-
-Die Kirche an der Dorfstraße — Bruchstein wie die Häuser ringsum, Steinplattendach, das älteste Gebäude im Ort. Sieht aus wie ein etwas größeres Haus mit Turm, kein aufwendiger Kirchenbau.
-
-**Pastorin Metje Frahm (47)** — dieselbe Stelle wie in Langby, sie fährt jeden zweiten Sonntag hierher. Kirchenvorstand-Vorsitz: **Folke Edzards (61)**. Älteste: **Marret Gerkens (68)**. Küsterin: **Siebke Cornelißen (50)**.
-
-Mitglieder: **rund 1.400** — die meisten der 1.800 Einwohner.
-
-Ø Besucher: **75**, Ø Alter **51** — leicht über dem Dorfdurchschnitt von 47.
-
-Zeiten: So 9 Uhr — früh, passend zum Rhythmus eines Orts, der noch von der Fischerei lebt.
-
-Feste: **Strandgottesdienst im Sommer** auf dem Anger mit Blick zur Küste, dazu ein jährliches **Gedenken für die Seenot-Opfer**, nahe an Bakendorps eigener Seenotrettungstradition. **Ostergottesdienst mit besonderer Predigt. Weihnachtsgottesdienst mit Krippenspiel.**
+**Tradition:** Heiligenfeste kennt die Gemeinde nicht. Im Herbst hält sie ein gemeinsames Erntemahl, zu dem alle beitragen. Ostern und Weihnachten samt Krippenspiel werden gefeiert, aber ohne großen Aufwand.
 
 ---
 
-## 11 · Bakendorp
+## 7 · Die Freikirche Nesborg
 
-Die Kirche der Insel — keine große Anlage, passend zur Größe des Orts.
+| Feld | Angabe |
+|---|---|
+| **Träger** | die Gemeinde selbst, geleitet vom Ältestenrat |
+| **Mitglieder** | rund 500 |
+| **Gottesdienstbesuch** | 310, im Schnitt 34 Jahre |
+| **Liegenschaft** | umgebaute Werkstatthalle, Gerberstraße 48 (N-40) |
+| **Gottesdienste** | So 10 Uhr mit Band · Hauskreise unter der Woche in wechselnden Wohnungen |
 
-**Pastorin Talke Junge (52)**. Kirchenvorstand-Vorsitz: **Erk Detken (58)**. Älteste: **Sietske Harbers (66)**. Küsterin: **Wiete Ockens (44)**.
+**Micha Roth (39), Pastor der Freikirche Nesborg** — kam aus Hessen, spielt Gitarre und predigt in Turnschuhen.
 
-Mitglieder: **rund 550** — die meisten der 700 Einwohner, eng verbunden mit dem Rest des Inseldorfs.
+**Ines Kramer (33), Erzieherin im städtischen Kindergarten Nesborg** — kam wegen der günstigen Miete aus Bremen, blieb wegen der Freikirche und macht dort Jugendarbeit.
 
-Ø Besucher: **65** — hoher Anteil, weil man sich auf der Insel ohnehin sieht. Ø Alter: **49** — leicht über dem Dorfdurchschnitt von 45.
+**Yannik Wendland (26), Gitarrist und Sänger der Freikirchenband** — ist auch in der Jugendarbeit aktiv.
 
-Zeiten: So 9:30 Uhr.
+**Svenja Achterberg (29), Keyboarderin der Freikirchenband** — ist ebenfalls in der Jugendarbeit aktiv.
 
-Feste: **Gedenkgottesdienst am Tag der Seenotretter** (letzter Sonntag im Juli) — die Kirche ist an diesem Tag voller als sonst im Jahr. **Ostergottesdienst mit besonderer Predigt. Weihnachtsgottesdienst mit Krippenspiel** — neben dem Seenotretter-Gedenken einer der wenigen Tage im Jahr, an denen die kleine Kirche wirklich voll ist.
+| Name | Alter | Rolle |
+|---|---|---|
+| Tobias Grothe | 44 | Vorsitzender des Ältestenrats der Freikirche |
+| Larissa Kessler | 41 | Älteste der Freikirche |
+
+Die Freikirche wurde in den Siebzigern gegründet und sitzt seit 1989 in der Halle im Sülzviertel. Sie hat mehr Mitglieder als die evangelische Außenstelle, und von ihren Mitgliedern kommt sonntags über die Hälfte.
+
+**Tradition:** Im Frühsommer fährt die ganze Gemeinde für ein Wochenende weg. An Weihnachten gibt es jedes Jahr ein neues Stück, meist in den heutigen Alltag verlegt: mal eine wohlhabende Familie, die an Heiligabend einen unerwarteten Gast bekommt, mal ein Weihnachtsfrieden zwischen zerstrittenen Nachbarn. Yannik Wendland und Svenja Achterberg schreiben meist mit.
+
+---
+
+## 8 · Den danske Menighed
+
+| Feld | Angabe |
+|---|---|
+| **Träger** | dänische Folkekirken |
+| **Liegenschaft** | zu Gast in der Nikolaikirche (R-12) |
+| **Gottesdienste** | jeden zweiten Sonntag auf Dänisch |
+
+**Bettina Vollbehr (57), Pastorin der Den danske Menighed** — wohnt in Nordhörn. Ihre Vorgänger kamen alle vierzehn Tage über den See.
+
+Den Sankt-Hans-Abend bereitet die Gemeinde zusammen mit dem dänischen Kulturverein vor.
 
 ---
 
-## 12 · Osterlund und Holtum, gemeinsame Landpfarrstelle
+## 9 · Das Kirchenjahr
 
-**Pastorin Bente Zeller (54)** — ihr eigentlicher Hauptsitz liegt außerhalb des Kreises; bei 180 Einwohnern trägt Osterlund allein keine eigene Pfarrstelle, Holtum mit 500 Einwohnern hat gar kein eigenes Kirchengebäude. Sie kommt jeden dritten Sonntag nach Osterlund und übernimmt alles, was sonst anfällt — Taufen, Beerdigungen, Konfirmation für beide Orte zusammen.
+Zu Ostern gibt es in fast allen Gemeinden einen Gottesdienst mit besonderer Predigt, an Weihnachten ein Krippenspiel. Dazu hat jede ihre eigenen Tage.
 
-Kirchenvorstand-Vorsitz (gemeinsam für beide Orte): **Grietje Vollertsen (79)**, bereits als Älteste des Ortes etabliert — übernimmt hier zusätzlich den Vorsitz.
+| Wann | Was | Gemeinde |
+|---|---|---|
+| **17. März** | Patrozinium | St. Gertrud |
+| **Frühjahr** | Segen für die Flotte am Kai | Nikolaikirche |
+| **Ostersonntag** | Osterfrühstück | St. Gertrud |
+| **23. April** | Patrozinium St. Georg | St. Jürgen |
+| **Fronleichnam** | Prozession | Dom |
+| **Frühsommer** | Schiffergedenktag · Gemeindewochenende | Langby · Freikirche |
+| **29. Juni** | Patronatsfest St. Petri | Dom |
+| **Sommer** | Strandgottesdienst auf dem Anger | Sandhörn |
+| **Letzter Sonntag im Juli** | Gedenken zum Tag der Seenotretter | Bakendorp |
+| **1. Wochenende im August** | Kirchweih | Langby |
+| **10. August** | Patrozinium mit Grillfest | St. Laurentius |
+| **15. August** | Mariä Himmelfahrt | St. Marien |
+| **Herbst** | Erntedank · Erntemahl | Marienkirche, Frederikskoog, Osterlund · Mennoniten |
+| **31. Oktober** | Reformationstag | Marienkirche |
+| **25. November** | Patrozinium | St. Katharinen |
+| **6. Dezember** | Nikolaustag | Nikolaikirche |
+| **Heiligabend** | Turmblasen · Christmette 22 Uhr | Frederikskoog · Dom |
 
-Mitglieder: **rund 500** (aus 680 Einwohnern beider Orte zusammen).
-
-Ø Besucher: **35** — bei einem Gottesdienst nur alle drei Wochen kommen die, denen es wirklich wichtig ist. Ø Alter: **59**.
-
-Zeiten: Jeden dritten Sonntag, 10 Uhr, in der Osterlunder Kirche. **Holtum hat keinen eigenen Gottesdienstort** — wer aus Holtum kommt, fährt 58 km.
-
-Feste: Erntedank, gemeinsam mit dem Hofring gefeiert, passend zum landwirtschaftlichen Charakter beider Orte. **Hier reicht der Dreiwochenrhythmus nicht** — Pastorin Zeller kommt zusätzlich zu Ostern und Weihnachten, außerhalb ihres normalen Turnus. Weihnachtsgottesdienst mit Krippenspiel der wenigen Kinder aus beiden Orten zusammen.
+Die städtischen Termine stehen im [[Jahrbuch_Reetum|Jahrbuch Reetum]] und im [[Jahrbuch_Nesborg|Jahrbuch Nesborg]].
 
 ---
+
+## 10 · Was quer liegt
+
+| Was | Wer mit wem |
+|---|---|
+| **Zwei Städte, eine Pastorin** | Marienkirche Reetum und Außenstelle Nesborg |
+| **Zwei Dörfer, eine Pastorin** | Langby und Sandhörn · Osterlund und Holtum |
+| **Eine Kirche, zwei Sprachen** | Nikolaikirche und Den danske Menighed |
+| **Klinikum** | die Hospitalstiftung St. Jürgen ist katholische Trägerin, siehe [[Gesundheits_und_Sozialwesen_der_Lundharde\|Gesundheits- und Sozialwesen]] |
+| **Kindergärten** | in Reetum einer der evangelischen Gemeinde am Markt und einer der katholischen bei St. Jürgen, siehe [[Schulsystem_der_Lundharde\|Schulsystem]] |
+| **Friedhöfe** | in Reetum (R-36) mit evangelischem, katholischem und neutralem Feld, in Nesborg an der Landstraße (N-30) |
+| **Chöre** | Domchor und Marienkantorei, siehe [[Musikszene_der_Lundharde\|Musikszene]] |
+
+**Notfallseelsorge.** Annette Fahretoft in Reetum und Klemens Brockhaus in Nesborg sind für Angehörige und Einsatzkräfte im ganzen Kreis da, über die Konfessionen hinweg.
+
+**Zweimal Votivschiffe.** Schiffe hängen in der Nikolaikirche und in Langby. Reetum segnet im Frühjahr die Boote für die kommende Saison, Langby gedenkt im Frühsommer der vergangenen.
+
+**Band statt Orgel.** Das gibt es in der Freikirche jeden Sonntag, in der Marienkirche bei der „Kirche am Abend“ und im Dom einmal im Monat bei der Jugendmesse.

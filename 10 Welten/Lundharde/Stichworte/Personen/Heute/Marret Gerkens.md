@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-68 Jahre
+68 Jahre · Älteste der Kirche Sandhörn
 
 ## Stichworte
-- Älteste: Marret Gerkens (68)
 
 ## Verbunden mit
-- 
+- [[Kirche Sandhörn]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#10 · Sandhörn]]
+- [[Gemeindebuch_der_Lundharde#Sandhörn]]
