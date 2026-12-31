@@ -364,4 +364,6 @@
 <text x="-124.4" y="132.4" font-size="3" text-anchor="middle" fill="#222">20 m</text>
 <circle r="63.5" fill="none" stroke="#b3261e" stroke-width=".7" stroke-dasharray="3 2"/>
 <text x="0" y="61.5" font-size="3.2" text-anchor="middle" fill="#fff">Öffnung im Dach</text>
+<circle r="56.0" fill="none" stroke="#1769c2" stroke-width=".8"/>
+<text x="0" y="51.0" font-size="3.2" text-anchor="middle" fill="#fff">LED-Ring</text>
 </svg>
