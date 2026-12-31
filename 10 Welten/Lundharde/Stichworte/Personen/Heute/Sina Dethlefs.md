@@ -6,9 +6,9 @@ welt: "[[Lundharde]]"
 aliases: ["LU-P-00585"]
 alter: 33
 viertel: []
-organisation: []
-rolle: "kennt viele Hörer inzwischen beim Vornamen, nach Jahren gleicher Anrufer"
-quelle: ["Gebaeudefuehrer_der_Lundharde", "Lokalmedien_der_Lundharde"]
+organisation: ["[[Welle Lundharde]]"]
+rolle: "Moderatorin des Wunschkonzerts"
+quelle: ["Lokalmedien_der_Lundharde", "Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Sina Dethlefs
@@ -16,14 +16,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-33 Jahre · kennt viele Hörer inzwischen beim Vornamen, nach Jahren gleicher Anrufer
+33 Jahre · Moderatorin des Wunschkonzerts · Welle Lundharde
 
 ## Stichworte
+- kennt viele Hörer nach Jahren beim Vornamen
 - Feste Stimmen: Malte Ohrt (41) Frühsendung, Sina Dethlefs (33) Wunschkonzert, Björn Kastner (48) Abendnachrichten, Nele Warnke (29) Feierabend-Interviews
 
 ## Verbunden mit
-- [[Malte Ohrt]] · [[Björn Kastner]] · [[Nele Warnke]] · [[Welle Lundharde, Studio (Reetum)]]
+- [[Welle Lundharde]] · [[Malte Ohrt]] · [[Björn Kastner]] · [[Nele Warnke]] · [[Welle Lundharde, Studio (Reetum)]]
 
 ## Fundstellen
+- [[Lokalmedien_der_Lundharde#3 · Welle Lundharde]]
 - [[Gebaeudefuehrer_der_Lundharde#R-53 · Welle Lundharde, Studio · B]]
-- [[Lokalmedien_der_Lundharde#Die Stimmen]]

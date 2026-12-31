@@ -12,14 +12,13 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Der Kreissender, Studio in Reetum, Sendemast auf dem Wasserturm am Wall
+Die Stimmen:
 
 ## Stichworte
-- Verkehrsfunk mit Eigenheiten: Kein normaler Stau-Funk — stattdessen Fährzeiten und Brückenöffnungen: Dazu regelmäßig die Tide und die Abfahrtszeiten der Fähre nach Bakenoog — bei Niedrigwasser oder Sturm entscheidet das direkt, ob die Insel überhaupt erreichbar ist
-- Werbekunden: Fast ausschließlich lokal: Autohäuser, die Fährgesellschaften, der Wochenmarkt, gelegentlich der Feuerwehrverein für sein Sommerfest
+- Das Programm: Der Verkehrsfunk meldet selten Staus, dafür Tide, Fährzeiten und Brückenöffnungen
 
 ## Verbunden mit
-- [[Lundharde]] · [[Reetum]] · [[Bakenoog]]
+- [[Lundharde]] · [[Malte Ohrt]] · [[Sina Dethlefs]] · [[Björn Kastner]] · [[Nele Warnke]] · [[Bodil Kristensen]]
 
 ## Fundstellen
-- [[Lokalmedien_der_Lundharde#2 · Welle Lundharde]]
+- [[Lokalmedien_der_Lundharde#3 · Welle Lundharde]]
