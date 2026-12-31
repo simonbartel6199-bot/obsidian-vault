@@ -11,7 +11,7 @@ dokumentart: kanon
 
 **Pläne:** `Plaene/Haselweg_12/Haselweg_12_Lageplan.svg` (Lageplan), `Haselweg_12_Grundrisse.svg` (Grundrisse unmöbliert) und `Haselweg_12_Grundrisse_moebliert.svg` (möbliert) und `Haselweg_12_Garten.svg` (Hof und Garten), erzeugt von den Skripten daneben.
 
-**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss · 4 Räume · 5 Hof und Garten.
+**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss · 4 Räume · 5 Hof und Garten · Eigenheit des Hauses.
 
 ---
 
@@ -210,3 +210,9 @@ Im Hallenbad geht Josefine nie in die Sauna. Hier schon, an manchen Abenden, wen
 **Advent.** Zur Straße hin schmückt Josefine: An der roten Haustür hängt ein **Kranz mit Rosenblüten aus cremefarbenem Stoff** und goldenem Band, im Erker leuchten die Papiersterne, und den Weg säumen **Laternen** zwischen dem Lavendel. Um die kahle Rose auf dem Vordach windet sich eine warmweiße Lichterkette. Hinten im Hof hört die Abstimmung auf. Zwischen den Lichterketten baumeln dort **rote und goldene Kugeln**, auf dem Saunafass liegt ein beleuchtetes **Rentier** auf dem Bauch, und der Hühnerstall hat seine eigene kleine Lichterkette, die pünktlich um acht ausgeht, damit die Damen schlafen können. Am Heckfenster des Campervans hängt ein Kranz mit rosa Schleife. An den Abenden brennt die Feuerstelle, und auf dem langen Tisch steht ein Topf mit Glühwein. Wer durch den Haselweg kommt und dem Geruch nachgeht, sitzt zehn Minuten später mit einem Becher auf einem der acht Stühle.
 
 **Gartenzeichnung:** `Plaene/Haselweg_12/Haselweg_12_Garten.svg`, erzeugt von `Haselweg_12_Lageplan.py`.
+
+---
+
+## Eigenheit des Hauses *(Entwurf)*
+
+**Der Badschlüssel.** Der Messinghaken neben der Badtür ist seit Jahren leer. Den Schlüssel gibt es trotzdem noch. Er lag schon in Bernadettes Teekanne, steckte als Lesezeichen in einem Liebesroman, zwei Seiten vor dem ersten Kuss, und hing dem Schaf mit der Vorliebe für Brotrinde um den Hals. Josefine nimmt ihn jedes Mal sofort an sich und geht auf dem kürzesten Weg nach oben. Angekommen ist er noch nie. Einmal hielt sie ihn den ganzen Weg in der Faust, und als sie sie vor der Badtür öffnete, lag darin eine Haselnuss. Joëlle schwört, sie habe damit nichts zu tun. Sie erklärt es ihr ausführlich, vom Türrahmen aus, während Josefine auf der Toilette sitzt.

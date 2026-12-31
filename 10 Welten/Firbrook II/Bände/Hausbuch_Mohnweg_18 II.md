@@ -11,7 +11,7 @@ dokumentart: kanon
 
 **Pläne:** `Plaene/Mohnweg_18/Mohnweg_18_Lageplan.svg` (Lageplan), `Mohnweg_18_Garten.svg` (Garten, möbliert) und `Mohnweg_18_Grundrisse.svg` (Grundrisse), möbliert in `Mohnweg_18_Grundrisse_moebliert.svg`, erzeugt von den Skripten daneben.
 
-**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Terrasse und Garten.
+**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Terrasse und Garten · Eigenheit des Hauses.
 
 ---
 
@@ -190,3 +190,11 @@ An der Treppenwand hängt über einem Lowboard aus Eiche der Fernseher. Er sitzt
 **Advent.** Draußen geht es weiter wie drinnen, in Rot, Grün, Gold und Weiß. **Warmweiße Lichterketten** ziehen die Traufen, die Giebel und die Pfosten der Veranda nach, sodass das Schnitzwerk von unten leuchtet. An der Haustür hängt ein **Kranz aus Tannengrün** mit roter Schleife und goldenen Zapfen, um die Pfosten winden sich Girlanden. Den Weg vom Gartentor säumen **Laternen**. Die Eberesche ist mit Lichtern, roten und goldenen Kugeln geschmückt, und unter ihr stehen **Holzfiguren**, die Simon selbst ausgesägt und bemalt hat: ein Hirsch, ein Schneemann mit Zylinder und Kehrbesen und drei Ziegen, von denen eine den Schneemann anknabbert. Oben am First tragen auch die vier geschnitzten Ziegenköpfe je einen kleinen **Kranz mit roter Schleife**. Auf diese Idee kommt nur ein Schornsteinfeger.
 
 **Gartenzeichnung:** `Plaene/Mohnweg_18/Mohnweg_18_Garten.svg`, erzeugt von `Mohnweg_18_Lageplan.py`.
+
+---
+
+## Eigenheit des Hauses *(Entwurf)*
+
+**„Sonstiges 1“.** Unter der Schräge im Kleinen Zimmer steht die Umzugskiste „Sonstiges 2“. Eine „Sonstiges 1“ gibt es nicht. Simon hat 2019 jede Kiste selbst beschriftet und kann sich die Zahl nicht erklären. Trotzdem ist alles, was er gerade dringend braucht, vermutlich dort: der Dosenöffner, die Ersatzsicherung, die Anleitung vom Backofen. „Ist in Sonstiges 1“, sagt er, und damit ist die Suche beendet. Wer ihm damals beim Umzug geholfen hat, nickt und sagt, die sei ganz schön schwer gewesen.
+
+**Die Grillzange.** Das ganze Jahr hängt sie an ihrem Haken neben dem gemauerten Grill. Brennt das Feuer und liegt das Erste auf dem Rost, ist der Haken leer. Gefunden wurde sie schon in der Bassdrum, auf dem Fahrersitz vom Land Cruiser und in Gojiras Hütte. Gewendet wird so lange mit dem, was da ist, zuletzt mit zwei Kochlöffeln und dem Rat von sechs Feuerwehrleuten. Nach dem Essen hängt die Zange wieder am Haken, und zwar sauber.

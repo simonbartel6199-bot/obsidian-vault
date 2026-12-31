@@ -11,7 +11,7 @@ dokumentart: kanon
 
 **Pläne:** `Plaene/Speicherufer_6/Speicherufer_6_Grundrisse.svg` (Grundriss unmöbliert) und `Speicherufer_6_Grundrisse_moebliert.svg` (möbliert), erzeugt vom Skript daneben.
 
-**Gliederung:** Steckbrief · 1 Das Gebäude · 2 Lage im Haus · 3 Grundriss und Raumaufteilung · 4 Räume im Detail.
+**Gliederung:** Steckbrief · 1 Das Gebäude · 2 Lage im Haus · 3 Grundriss und Raumaufteilung · 4 Räume im Detail · Eigenheit der Wohnung.
 
 ---
 
@@ -102,3 +102,9 @@ Ganz vorn ist die **Ladeluke**, heute ein Fenster bis zum Boden, mit einem breit
 **Ankleide, 5,1 m².** Ohne Fenster, offen zum Schlafplatz, die Tür zum Bad. An der **Kleiderstange** hängt links alles in Creme und Marine, Zopf neben Zopf, und rechts alles in schwarzem Leder. Dazwischen bildet das weinrote Minikleid die Grenze, und an welcher Seite sie morgens anhält, verrät ziemlich genau, wie der Tag wird. Darunter stehen die Sneaker in einer Reihe, daneben die kniehohen **Stiefel mit Kette**. Unter der Schräge sind vier breite **Schubladen**. Zwei davon gehören der Radkleidung, und die dritte wird gerade verhandelt. An der Wand zur Treppe hängt ein hoher **Spiegel**, vor dem sie probt, keine Miene zu verziehen. So behauptet es jedenfalls Blair.
 
 **Bad, 10,6 m².** Ein Fenster nach Süden zum Hof, die Tür zur Ankleide. Boden und Wände sind aus hellem **Kalkstein**, demselben Stein, auf dem das Haus im Wasser steht, und die Armaturen aus Messing. Links steht in der Ecke am Fenster die **große Dusche**, 1,20 m im Quadrat, mit Glaswand und einem Duschkopf vom Format eines Suppentellers. Nach zwölf Stunden Dienst steht sie dort, bis der Tag abgelaufen ist, und das kann dauern. Rechts neben der Tür ist der **Waschtisch**, ein tiefes Becken aus einem einzigen Stück Stein. Es ist groß genug für beide Unterarme bis zum Ellenbogen, und das war bei der Besichtigung ihre einzige Frage zum Bad. Unter dem Spiegel steht nur ein Glas mit Haarnadeln und Spangen. Das WC ist rechts neben dem Fenster und nach der zweiten Tasse am Morgen der wichtigste Ort der Wohnung. Unter der Schräge läuft die Waschmaschine, darüber trocknen auf einer Leine die Trikots. **Weihnachten:** Auf dem Fensterbrett steht eine dicke **Kerze** in einem Kranz aus Tannengrün. Es ist der einzige Raum, der dann nach Weihnachten riecht und nicht nach Kaffee.
+
+---
+
+## Eigenheit der Wohnung *(Entwurf)*
+
+**Die Pflaster.** Seraphina hat Pflaster in jeder Größe. Sie stecken in den Romanen, in der Kettentasche und im Riffbuch, und eines klebt seit dem Frühjahr unter der Espressokanne. Schneidet sich jemand in den Finger, ist in der ganzen Wohnung keines zu finden. Versorgt wird dann mit Küchenpapier und Klebeband, fachlich einwandfrei und mit unbewegter Miene. „Der Vorrat ist vorhanden“, sagt sie dabei. „Nur nicht am Patienten.“ Sobald die Blutung steht, fällt beim Aufräumen eine ganze Packung aus dem Küchenschrank. Gilbert wettet inzwischen darauf, wie lange das dauert.
