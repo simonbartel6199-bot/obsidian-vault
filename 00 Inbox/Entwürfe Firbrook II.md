@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**1 Entwürfe, 9 offene Punkte in 6 Dateien.**
+**0 Entwürfe, 9 offene Punkte in 5 Dateien.**
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 
@@ -28,12 +28,6 @@ dokumentart: arbeit
 |---|---|---|---|
 | 1 · Startpunkt | 20 | offen | *(offen)* |
 | 4 · Wege | 52 | offen | *(offen)* |
-
-## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| II · Erscheinung und Auftreten | 183 | Entwurf | *(Entwurf)* |
 
 ## Bände/Viertelband_Klosterbrunn.md (1)
 

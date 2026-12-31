@@ -38,6 +38,8 @@ tags: [idee]
 
 „Dafür wird der Rand um 4 Meter erhört, damit man unter dem Dach problemlos stehen und sehen kann“ (Simon, 31.12.2026)
 
+„Das Dach soll flach sein, die Leisten LED, die Beleuchtung kommt an die Öffnung wie du es vorschlägst und an Stahlseilen an der Öffnung hängt noch ein schmaler LED- Ring mit Statistiken, Aufstellungen, Daten, Fakten, Werbung und dem Spielstand“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Mit 67.554 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau, Videowand, Fassade, die Umläufe mit ihren Räumen und das Dach. „Erstmal ohne Dach“ ist damit überholt. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
 
@@ -85,14 +87,17 @@ Sie steht genau am Rand der früheren grauen Fläche und reicht 4 m über den Ra
 - **Obere Hälfte, Glas:** davor laufen drei LED-Leisten, je 3 m hoch, im Zickzack einmal rund um das Stadion. Sie steigen lang und fallen kurz. Grün, Weiß und Gold sind Platzhalter, bis die Vereinsfarben feststehen.
 
 ## Dach *(Entwurf)*
-Eine flache Kuppel, von oben genau so rund wie das Stadion, mit einer runden Öffnung in der Mitte. Vorbild für Öffnung und Kassetten ist das Pantheon, passend zur Fassade.
+Eine flache Scheibe, von oben genau so rund wie das Stadion, mit einer runden Öffnung in der Mitte. Sie ersetzt die flache Kuppel aus dem ersten Dachentwurf.
 
-- **Auflager:** Das Dach beginnt auf dem um 4 m erhöhten Rand der Fassade. Zusätzliche Stützen stehen auf dem Rand der Tribüne und zwischen den Läden.
-- **Öffnung:** 127 m Durchmesser. Das ganze Feld mit Endzonen und weißem Rand liegt darunter frei. Ihre Kante liegt 73 m über dem Gelände.
+- **Auflager:** Das Dach liegt auf dem um 4 m erhöhten Rand der Fassade und ist 2,8 m dick. Die Oberseite liegt 55 m über dem Gelände. Zusätzliche Stützen stehen auf dem Rand der Tribüne und zwischen den Läden.
+- **Öffnung:** 127 m Durchmesser. Das ganze Feld mit Endzonen und weißem Rand liegt darunter frei.
 - **Überdacht:** 88 % der Plätze. Offen bleiben vor allem die unteren Reihen der Längsseiten.
-- **Stehen und Sehen:** Über der Oberkante der Tribünen sind es mindestens 8,4 m bis zum Dach. Auch im Stehen reicht der Blick frei bis zum Rand gegenüber.
-- **Aufbau:** 72 Rippen aus Stahl, jede zweite als Fachwerk, dazu Ringe. Zusammen bilden sie Kassetten. Darauf liegt eine helle, lichtdurchlässige Haut, am Rand der Öffnung ein Streifen aus Glas.
-- **Größe:** 269 m Durchmesser, rund 46.000 m². Zum Vergleich: Die Kuppel des Nationalstadions in Singapur misst 310 m.
+- **Stehen und Sehen:** Die Unterseite liegt überall 4 m über der Oberkante der Tribünen. Auch im Stehen reicht der Blick frei bis zum Rand gegenüber.
+- **LED-Leisten:** 72 Fachwerkträger laufen vom Rand zur Öffnung, jeder trägt oben und unten eine warmweiße LED-Leiste. Nachts sieht man sie von innen und aus der Luft.
+- **Haut:** hell und lichtdurchlässig, am Rand der Öffnung ein Streifen aus Glas.
+- **Flutlicht:** 288 Strahler an der Kante der Öffnung, je vier zwischen zwei Trägern. Gerechnet mit 150.000 Lumen je Strahler kommen im Mittel rund 2.600 Lux auf das Feld, die dunkelste Stelle hat 64 % davon.
+- **LED-Ring:** hängt an 72 Stahlseilen in der Öffnung, 112 m Durchmesser, 3 m hoch, Unterkante 60 m über dem Rasen. Er zeigt innen und außen viermal dasselbe Bild: Spielstand und Uhr stehen fest, daneben wechseln Statistiken, Aufstellung, Fakten und Werbung. Er hängt so hoch, dass er weder Feld noch Videowand noch die Tribüne gegenüber verdeckt.
+- **Größe:** 269 m Durchmesser, rund 44.000 m². Zum Vergleich: Die Kuppel des Nationalstadions in Singapur misst 310 m.
 
 ## Umläufe *(Entwurf)*
 Alle drei reichen jetzt bis zur Fassade und sind 12,4 m tiefer als vorher. Der obere läuft damit auch hinter den Endzonen durch, dort nur in diesem Ring.
@@ -170,9 +175,10 @@ Sie sitzen oben an einer Längsseite, genau an der Mittellinie. Der Riegel erset
 - **Regelbuch:** Fließtext und Plan der NFL nennen für die Sperrlinie an den Seiten verschiedene Maße (6 und 9 Fuß hinter dem weißen Rand). Mit 4,7 m reicht der Platz auch beim größeren Maß bis zur Linie, danach bleiben aber nur rund 10 cm.
 - **Kommentatoren:** Ihr Boden liegt gut 1 m tiefer als die Terrasse dahinter. Stufen und ein stufenloser Zugang in den Riegel fehlen noch.
 - **Fluchtwege des Logenbaus:** Die 5 Treppen reichen nur nach der US-Regel für Tribünen im Freien (nötig 2,6 m, gebaut 4,75 m). Für geschlossene Räume wären 9,9 m nötig.
-- **Noch nicht gebaut:** die Umgebung mit Laternen (von Simon für später vorgesehen; Entwürfe für Standkandelaber und Laterne liegen in `schmuck.py` bereit), Mannschaftsbänke, Spielertunnel und Zufahrt aufs Feld, Flutlicht, Umkleiden, Küchen, Lager, Anlieferung und Haustechnik.
+- **Noch nicht gebaut:** die Umgebung mit Laternen (von Simon für später vorgesehen; Entwürfe für Standkandelaber und Laterne liegen in `schmuck.py` bereit), Mannschaftsbänke, Spielertunnel und Zufahrt aufs Feld, Umkleiden, Küchen, Lager, Anlieferung und Haustechnik.
 - **Durchgang an den Treppen:** Die 2,85 m neben den Treppenhäusern sind für volle Umläufe knapp. Ausweichen lässt sich unter der Tribüne, im oberen Umlauf hinter den Endzonen aber nicht. Laufströme sind nicht gerechnet.
-- **Dach:** Tragwerk, Schub auf den Rand, Schnee, Regenabläufe und das Licht für den Rasen sind nicht gerechnet. Der Anteil überdachter Plätze gilt für senkrechten Regen.
+- **Dach:** Tragwerk (die Träger ragen rund 56 m frei über die Stützen hinaus und sind nur 2,8 m hoch), Gefälle, Schub auf den Rand, Schnee, Regenabläufe und das Licht für den Rasen sind nicht gerechnet. Der Anteil überdachter Plätze gilt für senkrechten Regen.
+- **Flutlicht und LED-Ring:** Die Lichtrechnung ist überschlägig, Lichtkegel und Verluste sind angenommen. Blendung und Vorgaben fürs Fernsehen sind nicht geprüft, Gewicht und Schwingen des Rings nicht gerechnet. Spielstand, Namen und Werbung sind Platzhalter.
 - **Brandschutz und Glas:** Rauchabzug unter dem Dach, Fluchtwege aus den einzelnen Räumen und das Gewicht der Fassade sind nicht geprüft.
 - **Statik, Wind auf Videowand und Fassade und Grundwasser** sind nicht gerechnet.
 - **Farben:** Das Grün der Sitze ist ein Platzhalter.
@@ -189,7 +195,7 @@ Die Rotunde von Ohio ist laut Quelle nach der Kuppel des Pantheons gestaltet. Di
 
 ## Dateien
 - `Footballstadion Modell/stadion.py` ist die Quelle. Ohne Zusatz baut es Modell, Pläne und 3D-Ansicht, mit `--pruefen` rechnet es Plätze, Abstände und Sicht nach.
-- `Footballstadion Modell/umlaeufe.py` enthält Fassade, Umläufe und Raumliste und wird von `stadion.py` aufgerufen. `schmuck.py` daneben enthält die Verzierungen, `dach.py` das Dach.
+- `Footballstadion Modell/umlaeufe.py` enthält Fassade, Umläufe und Raumliste und wird von `stadion.py` aufgerufen. `schmuck.py` daneben enthält die Verzierungen, `dach.py` das Dach mit Flutlicht und LED-Ring.
 - `Footballstadion Modell/Footballstadion.glb` ist das 3D-Modell der Tribünen ohne Sitze.
 
 ## Quellen

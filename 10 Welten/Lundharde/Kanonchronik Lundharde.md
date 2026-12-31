@@ -6,6 +6,31 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `fb969c3f` Merge pull request #83 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (20)
+
+- Alma Petersen: Ämter Cellistin → Cellistin; Cellistin und Lehrerin an der Musikschule
+- Anja Bredstedt: Ämter Anja Bredstedt (45) → Pflegerin im ambulanten Dienst
+- Antje Claussen: Ämter Ausbildung und Öffentlichkeitsarbeit → Ausbildung und Öffentlichkeitsarbeit; Lehrerin an der Gesamtschule
+- Bernd-Broder Meints: Ämter Lehrer an der Gesamtschule Reetum → Lehrer an der Gesamtschule Reetum; Lehrer an der Gesamtschule
+- Brigitte Asmussen: Ämter Schulleiterin → Schulleiterin; Schulleiterin der Gemeinschaftsschule
+- Dr. Stefan Bracker: Ämter Kanzler; Kanzler — führt die Verwaltung der Hochschule → Kanzler der Hochschule; Kanzler; Kanzler der Hochschule — führt die Verwaltung
+- Herbert Janssen: Ämter Leitung: Herbert Janssen (60) → Leiter des Seniorenheims Koogblick
+- Ines Kramer: Ämter Erzieherin und Zugezogene; Erzieherin im städtischen Kindergarten → Erzieherin und Zugezogene; Erzieherin im städtischen Kindergarten Nesborg; Erzieherin im städtischen Kindergarten
+- Ingrid Bahnsen: Ämter Leitung: Ingrid Bahnsen (56) → Leiterin des Hauses St
+- Iris Alberts: Ämter Schulleiterin → Schulleiterin; Schulleiterin der Sundschule
+- Lisa-Maria Ahlgrimm: Ämter Erzieherin im städtischen Kindergarten → Erzieherin im städtischen Kindergarten; Erzieherin im städtischen Kindergarten Reetum
+- Ludger Brauer: Ämter Leitung: Ludger Brauer (58) → Leiter des Seniorenzentrums Am Wall in Reetum
+- Nadine Frederiksen: Ämter Nadine Frederiksen (43) → Lehrerin an der Sandschule
+- Prof. Dr. Ingrid Halland: Ämter Präsidentin; Präsidentin der Hochschule; Präsidentin — hat ihr Büro im gläsernen Zwischenbau zwischen den beide → Präsidentin der Hochschule; Präsidentin; Präsidentin der Hochschule — hat ihr Büro im gläsernen Zwischenbau zwi
+- Rico Dabelstein: Ämter Schulleiter → Schulleiter; Schulleiter der Grundschule Osterlund
+- Simone Wandschneider: Ämter Tagesmutter → Tagesmutter; Tagesmutter in Nesborg
+- Stephan Schult: Ämter Leitung: Stephan Schult (55) → Leiter der Musikschule
+- Tilda Mortensen: Ämter Schulleiterin → Schulleiterin; Schulleiterin der Grundschule Bakendorp
+- Udo Quandt: Ämter Maschinist → Maschinist; Hausmeister an der Gesamtschule
+- Ursel Volkertsen: Ämter Schulleiterin → Schulleiterin; Schulleiterin der Schifferschule
+
 ## 2026-12-31 · `a8986851` Merge pull request #77 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Fahrzeuge, Teams und Feste** (27)

@@ -31,7 +31,7 @@ dokumentart: kanon
 
 | Feld | |
 |---|---|
-| **Alter** | 55 (geboren 23. Dezember 1971) *(Entwurf)* |
+| **Alter** | 55 (geboren 23. Dezember 1971) |
 | **Wohnort** | Gärtnerhof an der [[Viertelband_Gartenfeld II#Die Gärtnerkirche|Gärtnerkirche]], Gartenfeld |
 | **Zuordnung** | Éliannes Mutter |
 | **Körpergröße** | 1,72 m |
@@ -82,7 +82,7 @@ Das Lachen hat Élianne von ihr. Beim Sonntagsessen reicht Sioned ihr die Schüs
 
 | Feld | |
 |---|---|
-| **Alter** | 58 (geboren 12. September 1968) *(Entwurf)* |
+| **Alter** | 58 (geboren 12. September 1968) |
 | **Wohnort** | Gärtnerhof an der [[Viertelband_Gartenfeld II#Die Gärtnerkirche|Gärtnerkirche]], Gartenfeld |
 | **Zuordnung** | Éliannes Vater |
 | **Beruf** | Gärtner, bewirtschaftet den Gärtnerhof |
@@ -124,7 +124,7 @@ Von ihm hat Élianne die ruhigen Hände. Für ihr Auto hat er ihr am Gewächshau
 
 | Feld | |
 |---|---|
-| **Alter** | 30 (geboren 19. Juli 1996) *(Entwurf)* |
+| **Alter** | 30 (geboren 19. Juli 1996) |
 | **Wohnort** | Gärtnerhof an der [[Viertelband_Gartenfeld II#Die Gärtnerkirche|Gärtnerkirche]], Gartenfeld |
 | **Zuordnung** | Éliannes älterer Bruder |
 | **Beruf** | Gärtner auf dem Hof der Familie |
@@ -165,7 +165,7 @@ Kommt Élianne sonntags nicht zum Essen, bringt er ihr den Teller vorbei und fra
 
 | Feld | |
 |---|---|
-| **Alter** | 28 (geboren 21. März 1998) *(Entwurf)* |
+| **Alter** | 28 (geboren 21. März 1998) |
 | **Wohnort** | Fachwerkhaus im Wohngebiet am Rand, Gartenfeld; noch Baustelle |
 | **Zuordnung** | Éliannes ältere Schwester |
 | **Körpergröße** | 1,60 m |
@@ -228,7 +228,7 @@ Sonntags nach dem Gottesdienst sitzt sie mit der ganzen Familie am langen Tisch 
 
 | Feld | |
 |---|---|
-| **Alter** | 19 (geboren 5. Mai 2007) *(Entwurf)* |
+| **Alter** | 19 (geboren 5. Mai 2007) |
 | **Wohnort** | Ghislainestraße 23, Gartenfeld; mit Élianne |
 | **Zuordnung** | Éliannes jüngerer Bruder und Mitbewohner |
 | **Beruf** | lernt Bäcker bei Fontaine am Proinsiasplatz |
@@ -269,7 +269,7 @@ Freitags treffen sich die Geschwister in der Küche, wenn sie nach Hause kommt u
 
 | Feld | |
 |---|---|
-| **Alter** | 64 (geboren 2. Januar 1962) *(Entwurf)* |
+| **Alter** | 64 (geboren 2. Januar 1962) |
 | **Wohnort** | Gartenfeld |
 | **Zuordnung** | Éliannes Tante, ältere Schwester von Thierry |
 | **Beruf** | Grundschullehrerin im Ruhestand; Älteste der [[Themenband_Kirchen_und_Glaube II#5 · Die evangelischen Gemeinden|evangelischen Gemeinde]] |
@@ -312,7 +312,7 @@ In der ersten Klasse war sie Éliannes und Azenors Lehrerin, und Élianne musste
 
 | Feld | |
 |---|---|
-| **Alter** | 25 (geboren 13. Oktober 2001) *(Entwurf)* |
+| **Alter** | 25 (geboren 13. Oktober 2001) |
 | **Wohnort** | Kanalviertel, Gartenfeld |
 | **Zuordnung** | Éliannes beste Freundin |
 | **Beruf** | führt die Pension Lotsenstube |

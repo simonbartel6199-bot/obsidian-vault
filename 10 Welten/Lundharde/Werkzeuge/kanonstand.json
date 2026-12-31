@@ -6580,7 +6580,7 @@
 "Domhalbinsel"
 ],
 "ort_art": "Viertel",
-"rolle": "Cellistin"
+"rolle": "Cellistin; Cellistin und Lehrerin an der Musikschule"
 },
 "name": "Alma Petersen"
 },
@@ -6772,7 +6772,7 @@
 "Sandviertel"
 ],
 "ort_art": "Viertel",
-"rolle": "Lehrer an der Gesamtschule Reetum"
+"rolle": "Lehrer an der Gesamtschule Reetum; Lehrer an der Gesamtschule"
 },
 "name": "Bernd-Broder Meints"
 },
@@ -6883,7 +6883,7 @@
 "Sandviertel"
 ],
 "ort_art": "Viertel",
-"rolle": "Tagesmutter"
+"rolle": "Tagesmutter; Tagesmutter in Nesborg"
 },
 "name": "Simone Wandschneider"
 },
@@ -6979,7 +6979,7 @@
 "Sülzviertel"
 ],
 "ort_art": "Viertel",
-"rolle": "Erzieherin und Zugezogene; Erzieherin im städtischen Kindergarten"
+"rolle": "Erzieherin und Zugezogene; Erzieherin im städtischen Kindergarten Nesborg; Erzieherin im städtischen Kindergarten"
 },
 "name": "Ines Kramer"
 },
@@ -7849,7 +7849,7 @@
 "Nordhörn"
 ],
 "ort_art": "Viertel",
-"rolle": "Erzieherin im städtischen Kindergarten"
+"rolle": "Erzieherin im städtischen Kindergarten; Erzieherin im städtischen Kindergarten Reetum"
 },
 "name": "Lisa-Maria Ahlgrimm"
 },
@@ -8270,7 +8270,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Schulleiterin"
+"rolle": "Schulleiterin; Schulleiterin der Gemeinschaftsschule"
 },
 "name": "Brigitte Asmussen"
 },
@@ -8447,7 +8447,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Schulleiterin"
+"rolle": "Schulleiterin; Schulleiterin der Schifferschule"
 },
 "name": "Ursel Volkertsen"
 },
@@ -8543,7 +8543,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Schulleiter"
+"rolle": "Schulleiter; Schulleiter der Grundschule Osterlund"
 },
 "name": "Rico Dabelstein"
 },
@@ -8594,7 +8594,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Schulleiterin"
+"rolle": "Schulleiterin; Schulleiterin der Sundschule"
 },
 "name": "Iris Alberts"
 },
@@ -9168,7 +9168,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Anja Bredstedt (45)"
+"rolle": "Pflegerin im ambulanten Dienst"
 },
 "name": "Anja Bredstedt"
 },
@@ -9462,7 +9462,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Nadine Frederiksen (43)"
+"rolle": "Lehrerin an der Sandschule"
 },
 "name": "Nadine Frederiksen"
 },
@@ -11660,7 +11660,7 @@
 "Reetum"
 ],
 "ort_art": "Viertel",
-"rolle": "Präsidentin; Präsidentin der Hochschule; Präsidentin — hat ihr Büro im gläsernen Zwischenbau zwischen den beide"
+"rolle": "Präsidentin der Hochschule; Präsidentin; Präsidentin der Hochschule — hat ihr Büro im gläsernen Zwischenbau zwi"
 },
 "name": "Prof. Dr. Ingrid Halland"
 },
@@ -11672,7 +11672,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Kanzler; Kanzler — führt die Verwaltung der Hochschule"
+"rolle": "Kanzler der Hochschule; Kanzler; Kanzler der Hochschule — führt die Verwaltung"
 },
 "name": "Dr. Stefan Bracker"
 },
@@ -11714,7 +11714,7 @@
 "art": "person",
 "f": {
 "alter": "56",
-"rolle": "Leitung: Ingrid Bahnsen (56)"
+"rolle": "Leiterin des Hauses St"
 },
 "name": "Ingrid Bahnsen"
 },
@@ -11924,7 +11924,7 @@
 "Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "Schulleiterin"
+"rolle": "Schulleiterin; Schulleiterin der Grundschule Bakendorp"
 },
 "name": "Tilda Mortensen"
 },
@@ -12572,7 +12572,7 @@
 "art": "person",
 "f": {
 "alter": "58",
-"rolle": "Leitung: Ludger Brauer (58)"
+"rolle": "Leiter des Seniorenzentrums Am Wall in Reetum"
 },
 "name": "Ludger Brauer"
 },
@@ -12584,7 +12584,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Leitung: Herbert Janssen (60)"
+"rolle": "Leiter des Seniorenheims Koogblick"
 },
 "name": "Herbert Janssen"
 },
@@ -13223,7 +13223,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Ausbildung und Öffentlichkeitsarbeit"
+"rolle": "Ausbildung und Öffentlichkeitsarbeit; Lehrerin an der Gesamtschule"
 },
 "name": "Antje Claussen"
 },
@@ -13379,7 +13379,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Maschinist"
+"rolle": "Maschinist; Hausmeister an der Gesamtschule"
 },
 "name": "Udo Quandt"
 },
@@ -15227,7 +15227,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Leitung: Stephan Schult (55)"
+"rolle": "Leiter der Musikschule"
 },
 "name": "Stephan Schult"
 },

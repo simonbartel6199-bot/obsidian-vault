@@ -576,7 +576,7 @@ REIHEN = lambda f: max(s[4] for q in SITZE for s in q if abs(math.remainder(s[3]
 
 def daten():
     m = MUENDER[8]; f = (m[0] + m[1]) / 2; z = lambda f, d, y: [round(P(f, d)[0], 2), round(y, 2), round(P(f, d)[1], 2)]; q = PI / 2 + .012
-    return dict(sitze=[pack(s) for s in SITZE], rolli=pack(ROLLIS), feld=[FX, FZ], innen=rand(-.05), kreis=KREIS, grube=rand(BAND[0] * REIHE + .1), gelaende=round(GELAENDE, 3), hoehen=[round(h, 3) for h in H], tiefe=tief(PI / 2), reihe=REIHE, b=[A, B], band=BAND, bank=BANK, wand=[[round(v, 2) for v in p] for p in WANDPUNKTE], schirm=[[round(v, 2) for v in p] for p in SCHIRMPUNKTE], oben=round(TOP, 2), logen=pack(LOGENSITZE + KABINENSITZE), umlauf=umlaeufe.daten(sys.modules[__name__]),
+    return dict(sitze=[pack(s) for s in SITZE], rolli=pack(ROLLIS), feld=[FX, FZ], innen=rand(-.05), kreis=KREIS, grube=rand(BAND[0] * REIHE + .1), gelaende=round(GELAENDE, 3), hoehen=[round(h, 3) for h in H], tiefe=tief(PI / 2), reihe=REIHE, b=[A, B], band=BAND, bank=BANK, wand=[[round(v, 2) for v in p] for p in WANDPUNKTE], schirm=[[round(v, 2) for v in p] for p in SCHIRMPUNKTE], oben=round(TOP, 2), logen=pack(LOGENSITZE + KABINENSITZE), umlauf=umlaeufe.daten(sys.modules[__name__]), ring=umlaeufe.dach.daten(),
         ort=dict(vorn=platz_bei(q, 0), endzone=platz_bei(.05, 0), ecke=platz_bei((F1 + F2) / 2, 45), mitte=platz_bei(q, 36), oben=platz_bei(q, None), loge=raum(2, "loge", LOGE[0] - 1.7, 2.05), kabine=z(1.5 * PI, K_D + .5, K_BODEN + 1.4), schirmblick=platz_bei(PI, 45), riegel=z(1.5 * PI, K_D, K_BODEN), wandblick=platz_bei(0, 40), stiege=z(winkel(feld(18)) + .1, 25, GELAENDE + 1.7), stiegeziel=z(winkel(feld(18)), 48, GELAENDE + 12), terrasse=z(q, tief(q) - 2.5, H[-1] + 1.7), endeoben=platz_bei(.05, None), zugang=z(f, (BAND[0] + MUND[1]) * REIHE + 2.5, EBENE[0] + 1.7), zugangziel=z(f, 0, EBENE[0] - 1.5), rolli=[ROLLIS[(n := min(range(len(ROLLIS)), key=lambda k: (ROLLIS[k][1] > EBENE[0] + .1, abs(ROLLIS[k][3] - PI / 2 - .02))))][0], ROLLIS[n][1] + 1.2, ROLLIS[n][2]]))
 
 
@@ -678,8 +678,8 @@ def pruefen():
 
 # ---------------------------------------------------------------- Pläne
 def svg_schnitt():
-    kom = lambda v, n=1: f"{v:.{n}f}".replace(".", ","); X = KREIS + 24; hoch = 102; D_ = umlaeufe.dach
-    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-X:.1f} -90 {2 * X:.1f} {2 * hoch}" font-family="Helvetica,Arial,sans-serif"><title>Querschnitt und Längsschnitt, 1 Einheit = 1 m</title><rect x="{-X:.1f}" y="-90" width="{2 * X:.1f}" height="{2 * hoch}" fill="#eef3f6"/>']
+    kom = lambda v, n=1: f"{v:.{n}f}".replace(".", ","); X = KREIS + 24; hoch = 88; D_ = umlaeufe.dach
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-X:.1f} -78 {2 * X:.1f} {2 * hoch}" font-family="Helvetica,Arial,sans-serif"><title>Querschnitt und Längsschnitt, 1 Einheit = 1 m</title><rect x="{-X:.1f}" y="-78" width="{2 * X:.1f}" height="{2 * hoch}" fill="#eef3f6"/>']
     for nr, (f, start, feld, name, wo) in enumerate(((PI / 2, B, FZ, "Quer durchs Feld: die Längsseiten", ABSTAND[1]), (0, A, FX, "Längs durchs Feld: hinter den Endzonen", ABSTAND[0]))):
         v = nr * hoch; t = tief(f); N = REIHEN(f)
         L = lambda p, fl="none", c="#222", w=.15, x="": o.append(f'<polyline points="{" ".join(f"{a:.2f},{v - b:.2f}" for a, b in p)}" fill="{fl}" stroke="{c}" stroke-width="{w}" {x}/>')
@@ -692,7 +692,7 @@ def svg_schnitt():
             o.extend(f'<circle cx="{s * (start + i * REIHE + .5):.2f}" cy="{v - H[i] - 1.1:.2f}" r=".24" fill="#2f5d50"/>' for i in range(N))
             for i in STUETZEN:
                 if i * REIHE < t - 5: L([(s * (start + i * REIHE), GELAENDE), (s * (start + i * REIHE), lauf(i * REIHE) - 1)], c="#777", w=.6)
-            L([(s * (e + 2), GELAENDE), (s * (e + .3), oben(f) - 2)], c="#777", w=.9); q, m = s * umlaeufe.FASSADE, (GELAENDE + TOP) / 2; L([(q, GELAENDE), (q, m)], c="#b39b6d", w=1.3); L([(q, m), (q, umlaeufe.RAND)], c="#4aa3bf", w=.5); w_ = [D_.AUGE + (umlaeufe.FASSADE - D_.AUGE) * i / 20 for i in range(21)]; L([(s * r, D_.hoehe(r)) for r in w_] + [(s * r, D_.unterkante(r)) for r in w_[::-1]] + [(s * w_[0], D_.hoehe(w_[0]))], "#dcd8ca", "#8a7648", .3); L([(s * (KREIS + .7), TOP), (s * (KREIS + .7), D_.unterkante(KREIS))], c="#8a7648", w=.4)
+            L([(s * (e + 2), GELAENDE), (s * (e + .3), oben(f) - 2)], c="#777", w=.9); q, m = s * umlaeufe.FASSADE, (GELAENDE + TOP) / 2; L([(q, GELAENDE), (q, m)], c="#b39b6d", w=1.3); L([(q, m), (q, umlaeufe.RAND)], c="#4aa3bf", w=.5); w_ = [D_.AUGE + (umlaeufe.FASSADE - D_.AUGE) * i / 20 for i in range(21)]; L([(s * r, D_.hoehe(r)) for r in w_] + [(s * r, D_.unterkante(r)) for r in w_[::-1]] + [(s * w_[0], D_.hoehe(w_[0]))], "#dcd8ca", "#8a7648", .3); L([(s * (KREIS + .7), TOP), (s * (KREIS + .7), D_.unterkante(KREIS))], c="#8a7648", w=.4); L([(s * D_.RING["radius"], D_.R0), (s * D_.RING["radius"], D_.R1)], c="#1769c2", w=.8); L([(s * D_.RING["radius"], D_.R1), (s * D_.AUGE, D_.RAND + 1.6)], c="#555", w=.2)
             for q, y in enumerate(EBENE):
                 g = (BAND[q] + MUND[1]) * REIHE
                 if q and t > g + 2 * REIHE: L([(s * (start + g), y - .2), (q_ := s * (umlaeufe.FASSADE - .6), y - .2), (q_, y - .2)], c="#444", w=.4)
@@ -734,7 +734,7 @@ def svg_grundriss():
     yd = 3 * FUSS; o.extend(f'<line x1="{x * yd:.2f}" y1="{-FZ:.2f}" x2="{x * yd:.2f}" y2="{FZ:.2f}" stroke="#fff" stroke-width="{.5 if abs(x) == 50 else .25}"/>' for x in range(-50, 51, 10))
     g = (0, *BAND[:3], REIHEN(PI / 2))
     for u, e in zip(g, g[1:]): m = (u + e) / 2 * REIHE; T(0, -(B + m + .6), "Reihe", 2.2); T(0, -(B + m - 2.4), f"{u + 1} bis {e}", 2.2)
-    o.append(f'<path d="M{-X + 6:.1f} {X - 6:.1f}h20" stroke="#222" stroke-width=".6"/>'); T(round(-X + 16, 1), X - 8, "20 m", 3, "#222"); o.append(f'<circle r="{umlaeufe.dach.AUGE}" fill="none" stroke="#b3261e" stroke-width=".7" stroke-dasharray="3 2"/>'); T(0, umlaeufe.dach.AUGE - 2, "Öffnung im Dach", 3.2, "#fff"); return "\n".join(o + ["</svg>"])
+    o.append(f'<path d="M{-X + 6:.1f} {X - 6:.1f}h20" stroke="#222" stroke-width=".6"/>'); T(round(-X + 16, 1), X - 8, "20 m", 3, "#222"); o.append(f'<circle r="{umlaeufe.dach.AUGE}" fill="none" stroke="#b3261e" stroke-width=".7" stroke-dasharray="3 2"/>'); T(0, umlaeufe.dach.AUGE - 2, "Öffnung im Dach", 3.2, "#fff"); o.append(f'<circle r="{umlaeufe.dach.RING["radius"]}" fill="none" stroke="#1769c2" stroke-width=".8"/>'); T(0, umlaeufe.dach.RING["radius"] - 5, "LED-Ring", 3.2, "#fff"); return "\n".join(o + ["</svg>"])
 
 
 tribuene(); belegung(); aufgaenge(); schuessel(); logenbau(); videowand(); kabinen(); umlaeufe.bauen(sys.modules[__name__]); umlaeufe.dach.bauen(sys.modules[__name__], umlaeufe.FASSADE, umlaeufe.RAND)

@@ -11,6 +11,9 @@ dokumentart: arbeit
 
 *Erzählstand 31.12.2026, nächste 42 Tage:*
 
+- 02.01.2027 Sa · Françoise Beauchamp wird 65 · kommt in der Geschichte vor
 - 06.01.2027 Mi · Simon Bartel wird 28 · kommt in der Geschichte vor
+- 17.01.2027 So · Rangi Tamihana wird 30 · kommt in der Geschichte vor
+- 23.01.2027 Sa · Blair Lindsay wird 32 · kommt in der Geschichte vor
 - 10.02.2027 Mi · Josefine Moulin wird 26 · kommt in der Geschichte vor
 

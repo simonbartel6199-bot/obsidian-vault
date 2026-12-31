@@ -5,7 +5,7 @@ dokumentart: kanon
 
 **Zweck:** das Vollprofil von Josefine Moulin in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Josefine Moulin II|Kleiderschrank]]), die Fahrzeuge im Einzelnen ([[Fuhrparkdokument_Privatfahrzeuge II|Fuhrparkdokument Privatfahrzeuge]]), das Viertel ([[Viertelband_Unterstadt II|Viertelband Unterstadt]]) und die Verbindungen der Bewohner untereinander ([[Oertliches_Netz_Unterstadt II|Örtliches Netz Unterstadt]]).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Josefine Moulin II|Kleiderschrank]]), die Fahrzeuge im Einzelnen ([[Fuhrparkdokument_Privatfahrzeuge II|Fuhrparkdokument Privatfahrzeuge]]), das Viertel ([[Viertelband_Unterstadt II|Viertelband Unterstadt]]), die Kurzprofile ihrer Familie und Freunde ([[Kurzprofile_Umfeld_Josefine_Moulin II|Kurzprofile Umfeld Josefine Moulin]]) und die Verbindungen der Bewohner untereinander ([[Oertliches_Netz_Unterstadt II|Örtliches Netz Unterstadt]]).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können.
 

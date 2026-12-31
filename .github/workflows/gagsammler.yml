@@ -1,4 +1,5 @@
-# Sammeldokument „00 Inbox/Scherznamen und Running Gags.md“ aus beiden Firbrook-Welten (Simon, 29.12.2026).
+# Sammeldokument „00 Inbox/Scherznamen und Running Gags.md“ aus beiden Firbrook-Welten (Simon, 29.12.2026)
+# und der Lundharde (Simon, 31.12.2026).
 # Läuft nach jedem Push, der eine der Quellen ändert, und nach der Pflege der Weltdatenbanken: Deren eigener Commit
 # (GITHUB_TOKEN) löst keinen Push-Lauf aus, bringt aber neue Personennotizen. Der Commit dieser Action liegt in
 # „00 Inbox“ und löst nichts aus. Die Welten werden nur gelesen. Skript: .github/gagsammler/sammeln.py
@@ -11,10 +12,12 @@ on:
       - '10 Welten/Firbrook*/Erzählgrundlagen/Running_Gags_Firbrook*.md'
       - '10 Welten/Firbrook*/Erzählgrundlagen/Privates_Netz_Firbrook*.md'
       - '10 Welten/Firbrook*/Werkzeuge/namen_vorrat.json'
+      - '10 Welten/Lundharde/Erzählgrundlagen/Running_Gags_Lundharde.md'
+      - '10 Welten/Lundharde/Bände/Freundeskreis_um_Walls_of_Seven.md'
       - '.github/gagsammler/**'
       - '.github/workflows/gagsammler.yml'
   workflow_run:
-    workflows: ['Weltdatenbank Firbrook II', 'Weltdatenbank']
+    workflows: ['Weltdatenbank Firbrook II', 'Weltdatenbank', 'Weltdatenbank Lundharde']
     types: [completed]
     branches: [main]
   workflow_dispatch:
