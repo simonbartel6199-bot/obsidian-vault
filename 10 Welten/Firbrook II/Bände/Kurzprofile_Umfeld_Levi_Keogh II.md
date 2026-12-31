@@ -273,7 +273,7 @@ Levi wohnt bei ihm zur Untermiete, und keiner von beiden fände die 58 Jahre daz
 | **Alter** | 27 (geboren 2. November 1999) |
 | **Wohnort** | Klosterbrunn |
 | **Zuordnung** | Levis Freund vom Hauptfriedhof |
-| **Beruf** | Bestatter im Familienbetrieb, Haworthstraße |
+| **Beruf** | Bestatter im Familienbetrieb, Haworthstraße 3 |
 | **Körpergröße** | 1,80 m |
 
 ### II · Erscheinung und Auftreten

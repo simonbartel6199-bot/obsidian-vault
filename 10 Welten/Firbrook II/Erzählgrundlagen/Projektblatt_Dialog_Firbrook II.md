@@ -141,7 +141,7 @@ Jede Hauptfigur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen.
 
 ### 3.1 · Die Hauptfiguren
 
-Wer sich kennt, duzt sich und nennt den anderen beim Vornamen. Levi redet Josefine ohne Namen an. Wer wen kennt: [[Privates_Netz_Firbrook II#4 · Die Paare|Privates Netz, Abschnitt 4]].
+*(Entwurf)* Die sechs duzen sich vom ersten Satz an. Das gilt auch, wenn zwei von ihnen sich zum ersten Mal begegnen, und auch über eine Ladentheke hinweg. Wer den Namen des anderen weiß, nennt ihn beim Vornamen. Levi redet Josefine ohne Namen an. Wer wen kennt: [[Privates_Netz_Firbrook II#4 · Die Paare|Privates Netz, Abschnitt 4]].
 
 ### 3.2 · In den Organisationen
 
@@ -169,7 +169,16 @@ Wer sich kennt, duzt sich und nennt den anderen beim Vornamen. Levi redet Josefi
 
 ### 3.4 · Die Hauptfiguren im Beruf
 
-*(offen)*
+*(Entwurf)* Treffen sich zwei der sechs im Dienst, bleiben sie beim Du und beim Vornamen, auch an der Einsatzstelle. Ist die Lage harmlos, siezen sie sich vor Patienten und Kundschaft manchmal todernst und nur zum Spaß. Hinter der nächsten Tür geht es mit dem Du weiter.
+
+| Figur | Sie | Du |
+|---|---|---|
+| **Simon Bartel** | Kundschaft auf der Kehrrunde, Verletzte und Anwohner im Einsatz | im Betrieb, in der Feuerwehr und bei Firglen Racing alle; ältere Stammkunden in Kirchacker duzen ihn, und er siezt sie weiter |
+| **Josefine Moulin** | Gäste im Café, bis sie das Du anbieten | Melitta Mann und das ganze Café, im Lager 9 alle vor und hinter der Bar |
+| **Seraphina Hudson** | Patienten und Angehörige | Kindern gegenüber, dazu Kollegen in Klinik und Rettungsdienst |
+| **Levi Keogh** | Trauernde auf dem Friedhof und die Dame im Morgenmantel, auch wenn er nach ihrem Knie fragt | auf dem Müllwagen und in der Friedhofsgärtnerei alle |
+| **Fiora Lozano** | Gäste und Sponsoren an der Strecke | das ganze Team in der Halle und an der Box; in der WEC wird Englisch gesprochen |
+| **Élianne Beauchamp** | Kundschaft in der Goldschmiede | Katell Beaton, in der Laterne das Personal |
 
 ## 4 · Fachdomänen
 
@@ -186,6 +195,7 @@ Wer sich kennt, duzt sich und nennt den anderen beim Vornamen. Levi redet Josefi
 | [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] | Kaffee und Rösten | Beruf: Rösterin im Café am Platz, angelernt von Melitta Mann |  |
 | | Camping | fast jede Woche mit dem eigenen Campervan unterwegs |  |
 | | Nähen | Schleifen, Kleider und Vorhänge auf der Nähmaschine ihrer Großmutter |  |
+| | Todesanzeigen *(Entwurf)* | sammelt die unfreiwillig komischen in einem Album |  |
 | [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] | Notfallmedizin und Anästhesie | Beruf: Fachärztin und Notärztin am Klinikum Firbrook, an Rennwochenenden im Medical Car |  |
 | | Gitarre | spielt richtig gut, sagt es aber niemandem |  |
 | | Rennrad | fährt Pässe gegen die eigene Zeit |  |
@@ -201,7 +211,18 @@ Wer sich kennt, duzt sich und nennt den anderen beim Vornamen. Levi redet Josefi
 
 ### 4.2 · Wer mit wem auf Augenhöhe redet
 
-*(offen)*
+*(Entwurf)*
+
+| Thema | Wer | Wie sie darüber reden |
+|---|---|---|
+| **Motorsport** | Simon und Fiora | Er hat die Daten, sie das Gefühl im Auto. Beide haben recht, und keiner muss nachgeben. |
+| **Einsatzstelle** | Simon und Seraphina | Jeder redet in seinem Fach. Er sorgt dafür, dass sie an den Patienten kommt, und sie sagt ihm, wie viel Zeit er dafür hat. |
+| **Musik** | Simon und Levi | Sie reden offen über Schlagzeug, Gitarre und Breakdowns und brauchen dafür selten ganze Sätze. |
+| **Gitarre** | Seraphina, mit jedem, der davon anfängt | Sie könnte mithalten und sagt es nicht. Entweder rutscht ihr ein viel zu genauer Satz heraus, und sie wechselt sofort das Thema, oder sie stellt mit ernster Miene absichtlich dumme Fragen. |
+| **Tod und Abschied** | Levi und Josefine | Er kennt die Gräber, sie die Todesanzeigen. Beide nehmen das Thema ernst, nur lacht sie dabei. |
+| **Kleider** | Josefine und Élianne | Josefine näht, was vorher nicht da war. Élianne kennt die Schnitte der Fünfziger und jeden Saum daran. |
+
+Alle übrigen Domänen hat nur einer der sechs. Die anderen fragen nach oder machen einen Witz darüber.
 
 ### 4.3 · Die übrigen Domänen der Welt
 

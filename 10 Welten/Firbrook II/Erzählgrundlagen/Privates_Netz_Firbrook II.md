@@ -134,10 +134,10 @@ Bisher machen Simon und Levi zu zweit Musik. Die Band, die sie gründen wollen, 
 
 | Person | Wie sie genannt wird | Von wem | Wer nicht |
 |---|---|---|---|
-| Simon Bartel | „die Zwillinge“, zusammen mit Levi | Azenor Gilchrist, im Gespräch mit Élianne | *(offen)* |
-| Levi Keogh | „die Zwillinge“, zusammen mit Simon | Azenor Gilchrist, im Gespräch mit Élianne | *(offen)* |
+| Simon Bartel | „die Zwillinge“, zusammen mit Levi | Azenor Gilchrist, im Gespräch mit Élianne | — |
+| Levi Keogh | „die Zwillinge“, zusammen mit Simon | Azenor Gilchrist, im Gespräch mit Élianne | — |
 
-Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)*
+Untereinander nennen sich die sechs beim Vornamen und duzen sich vom ersten Satz an. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(wird durch die Story entwickelt)*
 
 ## 7 · Umfeld der Gruppe
 
