@@ -23,13 +23,15 @@ SITZ, GANG = 0.50, 1.65             # Sitzbreite, Breite der Haupttreppen; sie l
 ZWISCHEN = 1.20                     # schmale Zwischentreppe ohne Tür an den übrigen Blockgrenzen
 REIHE_MAX = (20, 10)                # Sitze höchstens zwischen zwei Treppen und in einer Sackgasse; passt mehr hin, werden die Sitze etwas breiter
 TUER = 2.40                         # lichte Breite der Türen zwischen Umlauf und Rang
-BUDE = (13.4, 20.8, 24.4)           # Front der Imbissbuden je Umlauf, Abstand von der ersten Reihe
+BUDE = (14.6, 20.8, 24.7)           # Front der Imbissbuden je Umlauf, Abstand von der ersten Reihe
 # Rang: Abstand der Vorderkante von der ersten Reihe, Höhe der ersten Reihe, Stufen zur nächsten Reihe
 RAENGE = [
     (0.0, 1.20, [0.35 + 0.10 * i / 11 for i in range(12)]),   # 13 Reihen, endet auf Umlauf 1
     (9.6, 8.40, [0.54] * 6),                                  # 7 Reihen, endet auf Umlauf 2
-    (17.6, 14.10, [0.56] * 5),                                # 6 Reihen, endet auf Umlauf 3
+    (17.6, 14.10, [0.56] * 5),                                # 6 Reihen, endet auf Umlauf 3; die oberste ist freier Gang
+    (18.4, 18.10, [0.585] * 2),                               # 3 Reihen vor den Logen, steiler geht es mit Treppenstufen von 19 cm nicht
 ]
+LOGE = (20.25, 22.3, 25.3, 2.45, 0.70)   # Fußboden, Glaswand zum Balkon, Rückwand (Abstand von der ersten Reihe), lichte Höhe, halbe Breite der Durchgänge
 AUSSEN = 27.5                       # Außenwand, Abstand von der ersten Reihe
 ROLLSTUHL = 100                     # Plätze in der obersten Reihe von Rang 1, stufenlos von Umlauf 1
 LED_BAND = 0.90                     # Höhe der LED-Bänder an den Balustraden
@@ -37,9 +39,9 @@ TOR_BREITE, TOR_REIHEN = 6.0, 9     # Zufahrt für Eismaschine und Technik im Os
 DECKE = 22.8                        # Lichtdecke
 SEIL_RAND, SEIL_UNTEN, SEIL_OBEN = 26.0, 24.0, 32.0   # Linse aus Seilen: Rand, tiefster und höchster Punkt
 RING = 22.4                         # Innenkante des Druckrings
-WUERFEL = (16.0, 7.5, 10.5)         # runder Videowürfel: Durchmesser, Höhe, Unterkante
+WUERFEL = (16.0, 7.5, 10.9)         # runder Videowürfel: Durchmesser, Höhe, Unterkante
 WUERFEL_RING = (20.0, 2.4, 19.2)    # LED-Ring darüber: Durchmesser, Höhe, Unterkante
-WUERFEL_UNTEN = (5.0, 3.5, 9.0, 4.4) # kleine Schirme darunter: Abstand von der Mitte oben und unten, Unterkante, Breite
+WUERFEL_UNTEN = (5.0, 3.5, 9.4, 4.4) # kleine Schirme darunter: Abstand von der Mitte oben und unten, Unterkante, Breite
 FRONT = (45.0, 48.0, 4.5, 23.5)     # Glasfront: halbe Breite, z am Rand, Wölbung, Oberkante (y)
 STREBEN, STREBEN_TIEFE = 3.2, 56.0  # Abstand auf Straßenhöhe; Strahlenpunkt so tief unter der Straße
 MEDIEN_AB = 10.0                    # ab dieser Höhe (y) sind LEDs in den Scheiben
@@ -120,9 +122,9 @@ def hoehen(r):
 
 
 UMLAUF = [round(hoehen(r)[-1], 3) for r in range(3)]
-HINTEN = [RAENGE[r][0] + REIHE * len(hoehen(r)) for r in range(3)]
-WAND = (HINTEN[0] + .1, RAENGE[2][0] + .02, HINTEN[2] + .1)   # Wand zwischen Umlauf und Rang; bei Rang 2 unter der Vorderkante von Rang 3
-BAND_Y = (-.72, -.72, -.38)         # Unterkante der LED-Bänder gegen die erste Reihe; bei Rang 3 höher, damit die Türen darunter passen
+HINTEN = [RAENGE[r][0] + REIHE * len(hoehen(r)) for r in range(4)]
+WAND = (HINTEN[0] + 1.7, RAENGE[2][0] + .02, HINTEN[2] + .4)   # Wand zwischen Umlauf und Rang; bei Rang 2 unter der Vorderkante von Rang 3. Davor bleibt hinter jedem Rang ein freier Gang von mindestens 1,20 m
+BAND_Y = (-.72, -.72, -.38, -.20)         # Unterkante der LED-Bänder gegen die erste Reihe; bei Rang 3 höher, damit die Türen darunter passen
 
 
 def innen(x, z, d):
@@ -211,7 +213,9 @@ def feld(t, b, t0, t1, d0, y0, d1, y1):
 
 
 # ---------------------------------------------------------------- Ränge
-SITZE = [[], [], []]     # (x, y, z, Blickrichtung)
+SITZE = [[], [], [], [], []]     # Rang 1 bis 4, zuletzt die Balkone der Logen
+LOGEN = [0]
+# SITZE je Platz:    # (x, y, z, Blickrichtung)
 LAENGSTE = {}            # längste Reihe: zwischen zwei Treppen, in einer Sackgasse, größte Sitzbreite
 ROLLI = []
 
@@ -227,9 +231,44 @@ def tor_schnitt(k, i, r):
     return (0, 1)
 
 
+def logen():
+    """Rang 4: Logen mit Balkon, dazwischen je ein Durchgang mit Tür und Treppe zu den Sitzen; dahinter Umlauf 4."""
+    Y, dg, dw, H, g = LOGE; d0 = HINTEN[3]; yr = hoehen(3)[-1]; o_ = Y + H; zuf = random.Random(11); U = lambda n, f: teil("Logen", n, f)
+    bo, wa, gl, za, li, de, ho, tu, po, st = U("Boden", "holz"), U("Wände", "putz_d"), U("Glaswand", "glas"), U("Glaszaun", "gelaender"), U("Licht", "theke"), U("Decke", "beton_dunkel"), U("Möbel", "holz"), U("Türen", "tuer"), U("Polster", "schwarz_hell"), U("Treppen", "treppe")
+    streifen(teil("Umlauf", "Umlauf 4", "umlauf"), dw, Y, AUSSEN, Y); streifen(teil("Umlauf", "Decke unter Umlauf 4", "beton_dunkel"), d0 + 1.3, Y - .4, AUSSEN, Y - .4); streifen(teil("Umlauf", "Decke unter Umlauf 4", "beton_dunkel"), d0, yr - .35, d0 + 1.3, Y - .4)
+    streifen(teil("Umlauf", "Kanten", "beton"), AUSSEN, Y - .4, AUSSEN, Y, VORNE); streifen(teil("Umlauf", "Geländer", "gelaender"), AUSSEN - .1, Y, AUSSEN - .1, Y + 1.1, VORNE)
+    streifen(de, dg, o_, dw, o_)
+    for k, b in enumerate(BL):
+        o = g / laenge(b, d0)
+        for t0, t1, w in ((0, o, o), (1 - o, 1, 1 - o)):        # Durchgang: Tür hinten, Treppe hinunter zur obersten Reihe
+            feld(U("Durchgänge", "umlauf"), b, t0, t1, d0 + 1.3, Y, dw, Y)
+            for i in range(5):
+                y = yr + (Y - yr) * (i + 1) / 6; feld(st, b, t0, t1, d0 + i * .26, y - (Y - yr) / 6, d0 + i * .26, y); feld(st, b, t0, t1, d0 + i * .26, y, d0 + (i + 1) * .26, y)
+            feld(st, b, t0, t1, d0 + 1.3, Y - (Y - yr) / 6, d0 + 1.3, Y); feld(wa, b, t0, t1, dw, Y + 2.1, dw, o_); quer(tu, b, w + (.06 if t0 == 0 else -.06) / laenge(b, dw), dw, dw + .65, Y, Y + 2.05)
+            quer(wa, b, w, dg, dw, Y, o_); quer(za, b, w, d0, dg, Y - .2, Y + 1.05)
+        n = 1 if laenge(b, 0) < 8 and b[0] == "g" else 2; LOGEN[0] += n
+        for j in range(n):
+            t0, t1 = o + (1 - 2 * o) * j / n, o + (1 - 2 * o) * (j + 1) / n; m = (t0 + t1) / 2; f = lambda e, d=24: e / laenge(b, d)
+            if j: quer(wa, b, t0, dg, dw, Y, o_); quer(za, b, t0, d0, dg, Y, Y + 1.05)
+            feld(bo, b, t0, t1, d0, Y, dw, Y); feld(U("Balkonkante", "schwarz_hell"), b, t0, t1, d0, yr, d0, Y); feld(za, b, t0, t1, d0 + .03, Y, d0 + .03, Y + .95); feld(U("Handlauf", "stahl"), b, t0, t1, d0 + .02, Y + .95, d0 + .02, Y + 1.02); feld(U("Handlauf", "stahl"), b, t0, t1, d0, Y + 1.02, d0 + .06, Y + 1.02)
+            for u, v in ((t0, m - f(.9)), (m + f(.9), t1)): feld(gl, b, u, v, dg, Y, dg, o_)        # Schiebetür in der Mitte offen
+            feld(wa, b, t0, m - f(.5), dw, Y, dw, o_); feld(wa, b, m + f(.5), t1, dw, Y, dw, o_); feld(wa, b, m - f(.5), m + f(.5), dw, Y + 2.1, dw, o_); feld(ho, b, m - f(.5), m + f(.5), dw + .02, Y, dw + .02, Y + 2.1)
+            feld(li, b, t0 + f(.5), t1 - f(.5), 23.7, o_ - .04, 23.85, o_ - .04)
+            u, v = t0 + f(.25), m - f(.8); feld(ho, b, u, v, dw - .6, Y, dw - .6, Y + .95); feld(ho, b, u, v, dw - .62, Y + .95, dw - .1, Y + .95)      # Theke
+            u, v = m + f(.8), t1 - f(.25); feld(po, b, u, v, dw - .9, Y, dw - .9, Y + .42); feld(po, b, u, v, dw - .9, Y + .42, dw - .2, Y + .42); feld(po, b, u, v, dw - .2, Y + .42, dw - .1, Y + .9)      # Sofa
+            W = (t1 - t0) * laenge(b, d0 + .55); q = int((W - .4) / .6)
+            for i in range(q):
+                x, z, r = P(b, m + (i - (q - 1) / 2) * .6 / laenge(b, d0 + .55), d0 + .55); SITZE[4].append((x, Y, z, math.atan2(-r[0], -r[1])))
+            for i in range(zuf.choice((1, 2, 2, 3))):
+                x, z, r = P(b, zuf.uniform(t0 + f(.6), t1 - f(.6)), zuf.uniform(22.8, 24.1)); MENSCHEN.append((x, Y, z, zuf.uniform(-3.1, 3.1)))
+    for _ in range(40):
+        x, z, r = P(BL[zuf.randrange(28)], zuf.uniform(.1, .9), zuf.uniform(25.9, 26.9)); MENSCHEN.append((x, Y, z, zuf.uniform(-3.1, 3.1)))
+
+
 def treppe(j, r, i):
     """Treppe an der Blockgrenze j in Reihe i: von, bis in Metern längs der Reihe, gemessen ab der Grenze. None, wo Tor oder Tunnel liegen."""
     j %= 28
+    if r == 3: return -ZWISCHEN / 2, ZWISCHEN / 2             # jede Treppe hat ihre eigene Tür zwischen zwei Logen
     if j % 2 == 0: return -GANG / 2, GANG / 2
     if r == 0 and j == 9 and i < TOR_REIHEN: return None
     if r == 0 and j == 15: return .1, .1 + ZWISCHEN          # neben dem Spielertunnel
@@ -241,7 +280,7 @@ def raenge():
     offen = ROLLSTUHL
     for r, (d0, _, _) in enumerate(RAENGE):
         stufe, gang = teil("Schale", f"Rang {r + 1}", "stufe"), teil("Schale", f"Treppen Rang {r + 1}", "treppe")
-        Y = hoehen(r); vor = Y[0] - (1.2 if r == 0 else .35)
+        Y = hoehen(r); u = .2 if r == 3 else .35; vor = Y[0] - (1.2 if r == 0 else u)
         for i, y in enumerate(Y):
             d = d0 + i * REIHE
             for k, b in enumerate(BL):
@@ -254,9 +293,11 @@ def raenge():
                     if b[0] == "g": q = laenge(b, 0); x += (b[2][0] - b[1][0]) / q * m; z += (b[2][1] - b[1][1]) / q * m
                     w = math.atan2(n[1], n[0]); h = (y + Y[i - 1]) / 2
                     kasten(gang, x - .2, x + .2, Y[i - 1], h, z - B, z + B, w)
+                if r == 2 and i == len(Y) - 1: continue      # freier Gang hinter Rang 3
                 # Sitze
                 zu = (t0, t1) != (0, 1); e = treppe(k + 1, r, i)
                 lo = .5 if t0 else max(0, tr[1]) + .03 if tr else .5; hi = .5 if t1 < 1 else max(0, -e[0]) + .03 if e else .5
+                if r == 3 and i % 2: lo += SITZ / 2; hi += SITZ / 2      # auf Lücke, damit man zwischen den Köpfen hindurchsieht
                 L = laenge(b, d + .5) * (t1 - t0) - lo - hi
                 rolli = r == 0 and i == len(Y) - 1 and offen > 0 and not (k in (8, 9))
                 w = 1.5 if rolli else SITZ
@@ -277,7 +318,7 @@ def raenge():
             vor = y
         # Unterseite und Rückwand
         if r:
-            streifen(teil("Schale", "Unterseiten", "beton_dunkel"), d0, Y[0] - .35, HINTEN[r], Y[-1] - .35)
+            streifen(teil("Schale", "Unterseiten", "beton_dunkel"), d0, Y[0] - u, HINTEN[r], Y[-1] - .35)
         else:
             streifen(teil("Schale", "Unterseiten", "beton_dunkel"), HINTEN[0], 0, HINTEN[0], Y[-1] - .4, set(range(28)) - {8, 9, 14, 17})
             for k in (14, 17): feld(teil("Schale", "Unterseiten", "beton_dunkel"), BL[k], *tor_schnitt(k, 0, 0), HINTEN[0], 0, HINTEN[0], Y[-1] - .4)
@@ -293,7 +334,7 @@ def raenge():
             kasten(w, HX + i * REIHE, HX + (i + 1) * REIHE, 0, y, s * 3 - .1, s * 3 + .1)
     kasten(w, HX + TOR_REIHEN * REIHE, x1, h - .25, h, -3.1, 3.1)
     kasten(w, HX + TOR_REIHEN * REIHE, HX + TOR_REIHEN * REIHE + .2, h, hoehen(0)[TOR_REIHEN], -3.1, 3.1)
-    kabinen(); kaelte()
+    kabinen(); kaelte(); logen()
 
 
 def kaelte():
@@ -387,7 +428,7 @@ def wand_und_buden(r, y, zuf):
     if r == 0:      # bis unter die Schräge von Rang 2
         d1, Y = RAENGE[1][0], hoehen(1); oben = Y[0] - .35 + (Y[-1] - Y[0]) * (dw - d1) / (HINTEN[1] - d1)
     elif r == 1: oben = RAENGE[2][1] - .35      # Unterkante von Rang 3
-    else: oben = DECKE
+    else: oben = LOGE[0] - .4      # Unterkante von Umlauf 4
     for k, b in enumerate(BL):
         L = laenge(b, dw); o = (TUER / 2) / L; a, c = (o, 1) if k % 2 == 0 else (0, 1 - o); auf = (0, o) if k % 2 == 0 else (1 - o, 1)
         feld(wa, b, a, c, dw, y, dw, oben); feld(wa, b, *auf, dw, y + 2.08, dw, oben)
@@ -448,7 +489,7 @@ def umlaeufe():
                     schild(b, .35, .65, kd - .04, y + 2.0, y + 2.5, 14)
         # Menschen
         for _ in range((190, 110, 70)[r]):
-            b = BL[zuf.randrange(28)]; d = zuf.uniform(*[(15.6, 20.2), (21.6, 24.5), (25.4, 27.0)][r])
+            b = BL[zuf.randrange(28)]; d = zuf.uniform(*[(16.2, 20.2), (21.6, 24.5), (25.6, 27.0)][r])
             x, z, n = P(b, zuf.random(), d); MENSCHEN.append((x, y, z, zuf.uniform(-3.1, 3.1)))
     # Stützen
     st = teil("Umlauf", "Stützen", "beton")
@@ -538,7 +579,7 @@ def fassade():
     ro, gg = teil("Umlauf", "Rolltreppen", "stahl"), teil("Umlauf", "Rolltreppen Glas", "gelaender")
     z = ring_z(0, AUSSEN)
     for sx in (-1, 1):
-        for y0, y1, xa in ((UMLAUF[0], UMLAUF[1], 8.0), (UMLAUF[1], UMLAUF[2], 8.0)):
+        for y0, y1, xa in ((UMLAUF[0], UMLAUF[1], 8.0), (UMLAUF[1], UMLAUF[2], 8.0), (UMLAUF[2], LOGE[0], 8.0)):
             lauf = (y1 - y0) / math.tan(math.radians(30)); xb = xa + lauf
             for q in (.8, 2.1):
                 p = [(sx * xa, y0, z + q), (sx * xb, y1, z + q)]
@@ -1027,7 +1068,7 @@ def bildflaeche():
 
 def daten():
     rr = lambda p: [[round(a, 2), round(b, 2)] for a, b in p]; rr3 = lambda p: [[round(a, 3), round(b, 3)] for a, b in p]
-    return dict(tunnel=TUNNEL, banden={k: dict(v, linien=[rr3(l) for l in v["linien"]]) for k, v in banden().items()}, strasse=STRASSE, umlauf=UMLAUF, decke=DECKE, eis=EIS, boden=BODEN, bodenHoehe=BODEN_HOEHE, wuerfel=WUERFEL, ring=WUERFEL_RING, unten=WUERFEL_UNTEN, bild=round(bildflaeche()), buehne=BUEHNE[:3] + (BUEHNE[3] + BODEN_HOEHE,), front=FRONT, medien=MEDIEN_AB, led=LED_BAND,
+    return dict(tunnel=TUNNEL, banden={k: dict(v, linien=[rr3(l) for l in v["linien"]]) for k, v in banden().items()}, strasse=STRASSE, umlauf=UMLAUF + [LOGE[0]], decke=DECKE, eis=EIS, boden=BODEN, bodenHoehe=BODEN_HOEHE, wuerfel=WUERFEL, ring=WUERFEL_RING, unten=WUERFEL_UNTEN, bild=round(bildflaeche()), buehne=BUEHNE[:3] + (BUEHNE[3] + BODEN_HOEHE,), front=FRONT, medien=MEDIEN_AB, led=LED_BAND,
                 schilder=SCHILDER, traeger=TRAEGER, eisDicke=EIS_DICKE, feld=FELD, form=dict(cx=CX, cz=CZ, r=R0, aussen=AUSSEN, ring=RING), streben=streben(),
                 baender=[dict(p=rr(ring(d - .06)), y=round(RAENGE[i][1] + BAND_Y[i], 3)) for i, (d, _, _) in enumerate(RAENGE)], dachlinie=dict(p=rr(ring(AUSSEN + 2.24)), y=27.75),
                 sitze=[pack(s) for s in SITZE], rolli=pack(ROLLI), tele=pack(TELE), steh=pack(STEH), bank={k: [[round(q[0], 2), *q[1:]] for q in v] for k, v in BANK.items()}, menschen=pack(MENSCHEN))
@@ -1036,7 +1077,7 @@ def daten():
 def zahlen(netto):
     n = [len(s) for s in SITZE]; fest = sum(n) + len(ROLLI); offen = sum(not hinter_buehne(s) for r in SITZE for s in r) + sum(not hinter_buehne(s) for s in ROLLI)
     steh = int(netto * 2)
-    return dict(raenge=n, rolli=len(ROLLI), eishockey=fest, fussball=fest, handball=fest + len(TELE), konzert=offen + steh, konzert_sitz=offen, konzert_steh=steh, tele=len(TELE), buden=list(BUDEN), led=round(EIS[0] * EIS[1] - (4 - math.pi) * EIS[2] ** 2))
+    return dict(raenge=n[:4], logen=LOGEN[0], logen_sitze=n[4], rolli=len(ROLLI), eishockey=fest, fussball=fest, handball=fest + len(TELE), konzert=offen + steh, konzert_sitz=offen, konzert_steh=steh, tele=len(TELE), buden=list(BUDEN), led=round(EIS[0] * EIS[1] - (4 - math.pi) * EIS[2] ** 2))
 
 
 def sicht():
@@ -1067,7 +1108,7 @@ def svg_schnitt():
             p.append((s * (HZ + HINTEN[r]), Y[-1] - .4)); L(p, "#8b9299", "#333")
             o.append(f'<rect x="{s * (HZ + d0) - .15:.2f}" y="{-(Y[0] + BAND_Y[r] + LED_BAND):.2f}" width=".3" height="{LED_BAND}" fill="#e0338a"/>')
             for i, y in enumerate(Y): o.append(f'<circle cx="{s * (HZ + d0 + i * REIHE + .5):.2f}" cy="{-(y + 1.1):.2f}" r=".17" fill="#14506b"/>')
-            L([(s * (HZ + HINTEN[r]), Y[-1] - .2), (s * h1, Y[-1] - .2)], c="#5b6066", w=.4)
+            if r < 3: L([(s * (HZ + HINTEN[r]), Y[-1] - .2), (s * h1, Y[-1] - .2)], c="#5b6066", w=.4)
         L([(s * h1, -.5), (s * h1, DECKE)], c="#444", w=.18 if s > 0 else .35)
         L([(s * h1, DECKE), (s * (h1 + 2.2), 28), (s * (h1 + .6), 28.9), (s * (HZ + RING), SEIL_RAND + .3), (s * (HZ + RING), DECKE + .4)], "#1b1e22")
     zs = [-(HZ + RING) + 2 * (HZ + RING) * i / 40 for i in range(41)]
@@ -1075,14 +1116,16 @@ def svg_schnitt():
     for i in range(-4, 5): L([(i * 8, linse(0, i * 8, False)), (i * 8, linse(0, i * 8, True))], c="#777", w=.12)
     L([(-HZ - RING, DECKE), (HZ + RING, DECKE)], c="#e0338a", w=.25); L([(-HZ - RING, DECKE + .9), (HZ + RING, DECKE + .9)], c="#777", w=.12)
     for s in (-1, 1):       # Wand und Buden
+        L([(s * (HZ + HINTEN[3]), LOGE[0] - .2), (s * h1, LOGE[0] - .2)], c="#5b6066", w=.4); o.append(f'<rect x="{min(s * (HZ + LOGE[1]), s * (HZ + LOGE[2])):.2f}" y="{-(LOGE[0] + LOGE[3]):.2f}" width="{LOGE[2] - LOGE[1]:.2f}" height="{LOGE[3]}" fill="#d9a92b"/>'); o.append(f'<circle cx="{s * (HZ + HINTEN[3] + .55):.2f}" cy="{-(LOGE[0] + 1.1):.2f}" r=".17" fill="#14506b"/>')
         for r, y in enumerate(UMLAUF):
             o.append(f'<rect x="{min(s * (HZ + WAND[r]), s * (HZ + BUDE[r])):.2f}" y="{-(y + 2.3):.2f}" width="{BUDE[r] - WAND[r]:.2f}" height="2.3" fill="#d9702b"/>')
-    ro, ru, yu, _ = WUERFEL_UNTEN; L([(-ro, WUERFEL[2]), (-ru, yu), (ru, yu), (ro, WUERFEL[2])], "#e0338a", "#222"); L([(-4.4, 18), (-4.4, 19.1), (4.4, 19.1), (4.4, 18)], "#222")
+    ro, ru, yu, _ = WUERFEL_UNTEN; L([(-ro, WUERFEL[2]), (-ru, yu), (ru, yu), (ro, WUERFEL[2])], "#e0338a", "#222"); L([(-4.4, 18.4), (-4.4, 19.2), (4.4, 19.2), (4.4, 18.4)], "#222")
     for lz, h, y in (WUERFEL, WUERFEL_RING): L([(-lz / 2, y), (-lz / 2, y + h), (lz / 2, y + h), (lz / 2, y), (-lz / 2, y)], "#e0338a", "#222")
     L([(v, 6), (v, FRONT[3]), (h1, FRONT[3] + .6)], c="#2f7fa8", w=.35); L([(v + .3, MEDIEN_AB), (v + .3, FRONT[3])], c="#e0338a", w=.3)
     L([(-15, BODEN_HOEHE), (15, BODEN_HOEHE)], c="#2f7fa8", w=.5)
     T(0, 14.6, "Videowürfel", c="#fff", g=1.4); T(0, 33.0, "Seildach mit Folienkissen", g=1.4); T(0, 1.4, "LED-Boden mit Kühlung, 6 m unter der Straße", g=1.3)
-    for r, y in enumerate(UMLAUF): T(HZ + 24.4, y + (.8 if r < 2 else 3.0), f"Umlauf {r + 1}", g=1.15); T(-HZ - (4.6, 13.8, 20.2)[r], (7.0, 13.2, 18.9)[r], f"Rang {r + 1}", g=1.3)
+    for r, y in enumerate(UMLAUF): T(HZ + 24.9, y + .8, f"Umlauf {r + 1}", g=1.0); T(-HZ - (4.6, 13.0, 16.2)[r], (7.0, 13.0, 15.6)[r], f"Rang {r + 1}", g=1.2)
+    T(-HZ - 15.6, 19.6, "Rang 4", g=1.2); T(-HZ - 16.6, 21.6, "Logen", g=1.2)
     T(v + 1, 15.5, "Glasfront", "start", 1.3); T(v + 1, 13.7, "mit LEDs", "start", 1.3); T(66, 7, "Straße", g=1.3); T(-h1 - 3.4, 1, "Anlieferung", g=1.1)
     L([(-58 + 2, -9.5), (-58 + 22, -9.5)], w=.3); T(-46, -8.6, "20 m", g=1.3)
     return "\n".join(o + ["</svg>"])
@@ -1099,7 +1142,11 @@ def svg_grundriss():
     for s in (-1, 1):
         o.append(f'<rect x="{min(s * X, s * (b + .5))}" y="34" width="{b + .5 - X}" height="14.3" fill="#9a5a46"/>'); o.append(f'<rect x="{58.5 + 9.5 + .5 if s > 0 else -85}" y="32" width="16.5" height="16.3" fill="#b9ad9b"/>')
     o.append(f'<polygon points="{f(ring(AUSSEN))}" fill="#f3ece0" stroke="#222" stroke-width=".7"/>')
-    for r, c in ((2, "#8fa9b8"), (1, "#5f8aa1"), (0, "#2f6b88")):
+    o.append(f'<polygon points="{f(ring(LOGE[2]))}" fill="#d9a92b"/><polygon points="{f(ring(HINTEN[3]))}" fill="#b9ccd6"/><polygon points="{f(ring(RAENGE[3][0]))}" fill="#8fa9b8" stroke="#e0338a" stroke-width=".5"/><polygon points="{f(ring(RAENGE[2][0]))}" fill="#e9e4da" stroke="#e0338a" stroke-width=".5"/>')
+    for k, q in enumerate(BL):
+        for t in ((0,) if laenge(q, 0) < 8 and q[0] == "g" else (0, .5)):
+            a, e = P(q, t, RAENGE[3][0] if t == 0 else HINTEN[3]), P(q, t, LOGE[2]); o.append(f'<line x1="{a[0]:.2f}" y1="{a[1]:.2f}" x2="{e[0]:.2f}" y2="{e[1]:.2f}" stroke="{"#fff" if t == 0 else "#7a5c10"}" stroke-width="{1.2 if t == 0 else .25}"/>')
+    for r, c in ((1, "#5f8aa1"), (0, "#2f6b88")):
         o.append(f'<polygon points="{f(ring(HINTEN[r]))}" fill="{c}"/><polygon points="{f(ring(RAENGE[r][0]))}" fill="#e9e4da" stroke="#e0338a" stroke-width=".5"/>')
         for k, q in enumerate(BL):
             tr = treppe(k, r, 99); t = (tr[0] + tr[1]) / 2 / laenge(q, 0) if q[0] == "g" else 0
@@ -1140,5 +1187,8 @@ if __name__ == "__main__":
     print("Würfel m²:", round(bildflaeche()), " Medienfläche m²:", round(sum(math.dist((a, front_z(a)), (a + .5, front_z(a + .5))) for a in [-45 + .5 * i for i in range(180)]) * (FRONT[3] - MEDIEN_AB)), " LED-Boden m²:", z["led"])
     voll = max(z["raenge"][0] + len(ROLLI), z["raenge"][1], z["raenge"][2]) / 14
     print(f"Treppen: je Rang 14, bis {voll:.0f} Personen, nötig {voll / 200 * 1.2:.2f} m, vorhanden {GANG:.2f} m; dazu je Rang 14 Zwischentreppen von {ZWISCHEN:.2f} m; längste Reihe zwischen zwei Treppen: {LAENGSTE[False]} Sitze, in einer Sackgasse: {LAENGSTE[True]}, Sitze bis {LAENGSTE['breite']:.2f} m breit")
-    print("Sitze in den obersten Reihen von Rang 2 und 3:", [sum(abs(s[1] - UMLAUF[r]) < .01 for s in SITZE[r]) for r in (1, 2)]); print("Buden je Umlauf:", BUDEN, f" Abstand der Dachträger vom Kissenraster: {raster():.2f} m")
-    assert LAENGSTE[False] <= REIHE_MAX[0] and LAENGSTE[True] <= REIHE_MAX[1] and n == 0 and raster() < .3 and voll / 200 * 1.2 <= GANG and ist >= soll and min(q[0] for q in c) >= 60 and max(q[2] for q in c) <= 35, "Prüfung nicht bestanden"
+    print(f"Rang 4: {z['raenge'][3]} Sitze, {z['logen']} Logen mit {z['logen_sitze']} Balkonplätzen; je Treppe {z['raenge'][3] / 28:.0f} Personen; Gang hinter den Rängen in m: {[round(WAND[r] - HINTEN[r] + (REIHE if r == 2 else 0) - (.5 if r == 0 else 0), 2) for r in range(3)]}")
+    k4 = [HZ + RAENGE[3][0] + i * REIHE + .5 for i in (1, 2)]; print('Rang 4, verdeckter Streifen an der nahen Seitenlinie Handball in m, Reihe 2 und 3:', [round((hoehen(3)[i] + 1.2 - BODEN_HOEHE) / ((.585 - .06) / REIHE) - (a - 10), 1) for i, a in zip((1, 2), k4)])
+    e, h = HZ + RAENGE[2][0] + 4 * REIHE + .5, hoehen(2)[4] + 1.2; u = RAENGE[3][1] + BAND_Y[3]; print(f"Rang 3, letzte Reihe: sieht am Würfel bis {h + (u - h) / (e - HZ - RAENGE[3][0]) * (e - WUERFEL_RING[0] / 2):.1f} m")
+    print("Buden je Umlauf:", BUDEN, f" Abstand der Dachträger vom Kissenraster: {raster():.2f} m")
+    assert LAENGSTE[False] <= REIHE_MAX[0] and LAENGSTE[True] <= REIHE_MAX[1] and n == 0 and raster() < .3 and voll / 200 * 1.2 <= GANG and ist >= soll and min(q[0] for q in c[:3]) >= 60 and max(q[2] for q in c[:3]) <= 35 and c[3][2] <= 36.3, "Prüfung nicht bestanden"

@@ -39,6 +39,11 @@
 <circle cx="-37.80" cy="-17.44" r=".17" fill="#14506b"/>
 <circle cx="-38.60" cy="-18.00" r=".17" fill="#14506b"/>
 <polyline points="-38.90,-16.70 -44.00,-16.70" fill="none" stroke="#5b6066" stroke-width="0.4"/>
+<polyline points="-34.90,-17.75 -34.90,-18.10 -35.70,-18.10 -35.70,-18.69 -36.50,-18.69 -36.50,-19.27 -37.30,-19.27 -37.30,-18.87" fill="#8b9299" stroke="#333" stroke-width="0.12"/>
+<rect x="-35.05" y="-18.80" width=".3" height="0.9" fill="#e0338a"/>
+<circle cx="-35.40" cy="-19.20" r=".17" fill="#14506b"/>
+<circle cx="-36.20" cy="-19.79" r=".17" fill="#14506b"/>
+<circle cx="-37.00" cy="-20.37" r=".17" fill="#14506b"/>
 <polyline points="-44.00,0.50 -44.00,-22.80" fill="none" stroke="#444" stroke-width="0.35"/>
 <polyline points="-44.00,-22.80 -46.20,-28.00 -44.60,-28.90 -38.90,-26.30 -38.90,-23.20" fill="#1b1e22" stroke="#222" stroke-width="0.12"/>
 <polyline points="16.50,-0.00 16.50,-1.20 17.30,-1.20 17.30,-1.55 18.10,-1.55 18.10,-1.91 18.90,-1.91 18.90,-2.28 19.70,-2.28 19.70,-2.65 20.50,-2.65 20.50,-3.04 21.30,-3.04 21.30,-3.44 22.10,-3.44 22.10,-3.84 22.90,-3.84 22.90,-4.25 23.70,-4.25 23.70,-4.68 24.50,-4.68 24.50,-5.11 25.30,-5.11 25.30,-5.55 26.10,-5.55 26.10,-6.00 26.90,-6.00 26.90,-5.60" fill="#8b9299" stroke="#333" stroke-width="0.12"/>
@@ -76,6 +81,11 @@
 <circle cx="37.80" cy="-17.44" r=".17" fill="#14506b"/>
 <circle cx="38.60" cy="-18.00" r=".17" fill="#14506b"/>
 <polyline points="38.90,-16.70 44.00,-16.70" fill="none" stroke="#5b6066" stroke-width="0.4"/>
+<polyline points="34.90,-17.75 34.90,-18.10 35.70,-18.10 35.70,-18.69 36.50,-18.69 36.50,-19.27 37.30,-19.27 37.30,-18.87" fill="#8b9299" stroke="#333" stroke-width="0.12"/>
+<rect x="34.75" y="-18.80" width=".3" height="0.9" fill="#e0338a"/>
+<circle cx="35.40" cy="-19.20" r=".17" fill="#14506b"/>
+<circle cx="36.20" cy="-19.79" r=".17" fill="#14506b"/>
+<circle cx="37.00" cy="-20.37" r=".17" fill="#14506b"/>
 <polyline points="44.00,0.50 44.00,-22.80" fill="none" stroke="#444" stroke-width="0.18"/>
 <polyline points="44.00,-22.80 46.20,-28.00 44.60,-28.90 38.90,-26.30 38.90,-23.20" fill="#1b1e22" stroke="#222" stroke-width="0.12"/>
 <polyline points="-38.90,-26.00 -36.95,-26.69 -35.01,-27.34 -33.06,-27.94 -31.12,-28.49 -29.17,-28.99 -27.23,-29.45 -25.28,-29.87 -23.34,-30.24 -21.39,-30.57 -19.45,-30.86 -17.50,-31.12 -15.56,-31.33 -13.61,-31.52 -11.67,-31.67 -9.72,-31.78 -7.78,-31.87 -5.84,-31.94 -3.89,-31.98 -1.95,-32.00 0.00,-32.00 1.95,-32.00 3.89,-31.98 5.84,-31.94 7.78,-31.87 9.73,-31.78 11.67,-31.67 13.62,-31.52 15.56,-31.33 17.50,-31.12 19.45,-30.86 21.39,-30.57 23.34,-30.24 25.29,-29.87 27.23,-29.45 29.18,-28.99 31.12,-28.49 33.07,-27.94 35.01,-27.34 36.95,-26.69 38.90,-26.00" fill="none" stroke="#2f7fa8" stroke-width="0.35"/>
@@ -91,15 +101,21 @@
 <polyline points="32.00,-25.25 32.00,-28.24" fill="none" stroke="#777" stroke-width="0.12"/>
 <polyline points="-38.90,-22.80 38.90,-22.80" fill="none" stroke="#e0338a" stroke-width="0.25"/>
 <polyline points="-38.90,-23.70 38.90,-23.70" fill="none" stroke="#777" stroke-width="0.12"/>
-<rect x="-29.90" y="-8.30" width="2.90" height="2.3" fill="#d9702b"/>
+<polyline points="-37.30,-20.05 -44.00,-20.05" fill="none" stroke="#5b6066" stroke-width="0.4"/>
+<rect x="-41.80" y="-22.70" width="3.00" height="2.45" fill="#d9a92b"/>
+<circle cx="-37.85" cy="-21.35" r=".17" fill="#14506b"/>
+<rect x="-31.10" y="-8.30" width="2.50" height="2.3" fill="#d9702b"/>
 <rect x="-37.30" y="-13.94" width="3.18" height="2.3" fill="#d9702b"/>
-<rect x="-40.90" y="-19.20" width="1.90" height="2.3" fill="#d9702b"/>
-<rect x="27.00" y="-8.30" width="2.90" height="2.3" fill="#d9702b"/>
+<rect x="-41.20" y="-19.20" width="1.90" height="2.3" fill="#d9702b"/>
+<polyline points="37.30,-20.05 44.00,-20.05" fill="none" stroke="#5b6066" stroke-width="0.4"/>
+<rect x="38.80" y="-22.70" width="3.00" height="2.45" fill="#d9a92b"/>
+<circle cx="37.85" cy="-21.35" r=".17" fill="#14506b"/>
+<rect x="28.60" y="-8.30" width="2.50" height="2.3" fill="#d9702b"/>
 <rect x="34.12" y="-13.94" width="3.18" height="2.3" fill="#d9702b"/>
-<rect x="39.00" y="-19.20" width="1.90" height="2.3" fill="#d9702b"/>
-<polyline points="-5.00,-10.50 -3.50,-9.00 3.50,-9.00 5.00,-10.50" fill="#e0338a" stroke="#222" stroke-width="0.12"/>
-<polyline points="-4.40,-18.00 -4.40,-19.10 4.40,-19.10 4.40,-18.00" fill="#222" stroke="#222" stroke-width="0.12"/>
-<polyline points="-8.00,-10.50 -8.00,-18.00 8.00,-18.00 8.00,-10.50 -8.00,-10.50" fill="#e0338a" stroke="#222" stroke-width="0.12"/>
+<rect x="39.30" y="-19.20" width="1.90" height="2.3" fill="#d9702b"/>
+<polyline points="-5.00,-10.90 -3.50,-9.40 3.50,-9.40 5.00,-10.90" fill="#e0338a" stroke="#222" stroke-width="0.12"/>
+<polyline points="-4.40,-18.40 -4.40,-19.20 4.40,-19.20 4.40,-18.40" fill="#222" stroke="#222" stroke-width="0.12"/>
+<polyline points="-8.00,-10.90 -8.00,-18.40 8.00,-18.40 8.00,-10.90 -8.00,-10.90" fill="#e0338a" stroke="#222" stroke-width="0.12"/>
 <polyline points="-10.00,-19.20 -10.00,-21.60 10.00,-21.60 10.00,-19.20 -10.00,-19.20" fill="#e0338a" stroke="#222" stroke-width="0.12"/>
 <polyline points="52.50,-6.00 52.50,-23.50 44.00,-24.10" fill="none" stroke="#2f7fa8" stroke-width="0.35"/>
 <polyline points="52.80,-10.00 52.80,-23.50" fill="none" stroke="#e0338a" stroke-width="0.3"/>
@@ -107,12 +123,14 @@
 <text x="0" y="-14.6" font-size="1.4" text-anchor="middle" fill="#fff">Videowürfel</text>
 <text x="0" y="-33.0" font-size="1.4" text-anchor="middle" fill="#222">Seildach mit Folienkissen</text>
 <text x="0" y="-1.4" font-size="1.3" text-anchor="middle" fill="#222">LED-Boden mit Kühlung, 6 m unter der Straße</text>
-<text x="40.9" y="-6.8" font-size="1.15" text-anchor="middle" fill="#222">Umlauf 1</text>
-<text x="-21.1" y="-7.0" font-size="1.3" text-anchor="middle" fill="#222">Rang 1</text>
-<text x="40.9" y="-12.440000000000001" font-size="1.15" text-anchor="middle" fill="#222">Umlauf 2</text>
-<text x="-30.3" y="-13.2" font-size="1.3" text-anchor="middle" fill="#222">Rang 2</text>
-<text x="40.9" y="-19.9" font-size="1.15" text-anchor="middle" fill="#222">Umlauf 3</text>
-<text x="-36.7" y="-18.9" font-size="1.3" text-anchor="middle" fill="#222">Rang 3</text>
+<text x="41.4" y="-6.8" font-size="1.0" text-anchor="middle" fill="#222">Umlauf 1</text>
+<text x="-21.1" y="-7.0" font-size="1.2" text-anchor="middle" fill="#222">Rang 1</text>
+<text x="41.4" y="-12.440000000000001" font-size="1.0" text-anchor="middle" fill="#222">Umlauf 2</text>
+<text x="-29.5" y="-13.0" font-size="1.2" text-anchor="middle" fill="#222">Rang 2</text>
+<text x="41.4" y="-17.7" font-size="1.0" text-anchor="middle" fill="#222">Umlauf 3</text>
+<text x="-32.7" y="-15.6" font-size="1.2" text-anchor="middle" fill="#222">Rang 3</text>
+<text x="-32.1" y="-19.6" font-size="1.2" text-anchor="middle" fill="#222">Rang 4</text>
+<text x="-33.1" y="-21.6" font-size="1.2" text-anchor="middle" fill="#222">Logen</text>
 <text x="53.5" y="-15.5" font-size="1.3" text-anchor="start" fill="#222">Glasfront</text>
 <text x="53.5" y="-13.7" font-size="1.3" text-anchor="start" fill="#222">mit LEDs</text>
 <text x="66" y="-7" font-size="1.3" text-anchor="middle" fill="#222">Straße</text>
