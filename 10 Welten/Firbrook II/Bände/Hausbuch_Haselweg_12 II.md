@@ -213,6 +213,6 @@ Im Hallenbad geht Josefine nie in die Sauna. Hier schon, an manchen Abenden, wen
 
 ---
 
-## Eigenheit des Hauses *(Entwurf)*
+## Eigenheit des Hauses
 
 **Der Badschlüssel.** Der Messinghaken neben der Badtür ist seit Jahren leer. Den Schlüssel gibt es trotzdem noch. Er lag schon in Bernadettes Teekanne, steckte als Lesezeichen in einem Liebesroman, zwei Seiten vor dem ersten Kuss, und hing dem Schaf mit der Vorliebe für Brotrinde um den Hals. Josefine nimmt ihn jedes Mal sofort an sich und geht auf dem kürzesten Weg nach oben. Angekommen ist er noch nie. Einmal hielt sie ihn den ganzen Weg in der Faust, und als sie sie vor der Badtür öffnete, lag darin eine Haselnuss. Joëlle schwört, sie habe damit nichts zu tun. Sie erklärt es ihr ausführlich, vom Türrahmen aus, während Josefine auf der Toilette sitzt.

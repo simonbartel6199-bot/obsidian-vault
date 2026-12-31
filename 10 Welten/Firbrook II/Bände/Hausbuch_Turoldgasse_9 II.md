@@ -228,6 +228,6 @@ Hinten am Stadel hängt die **Startampel**, vier große Lichter aus roten Lichte
 
 ---
 
-## Eigenheit des Hauses *(Entwurf)*
+## Eigenheit des Hauses
 
 **Das Ofenrennen.** Auf den Kacheln des Ofens fahren die kleinen Kutschen im Kreis, und vorn ist, wer der Ofenbank am nächsten kommt. Abends, wenn Fiora das letzte Holz nachlegt, führt meistens die mit dem Hund auf dem Bock. Morgens liegt manchmal eine andere vorn. Fiora schreibt die Reihenfolge mit Kreide an den Geschirrschrank, gleich unter die Zeiten vom Espresso. Eine Weile verdächtigte sie Clyde, dann gab sie der führenden Kutsche fünf Sekunden wegen Frühstarts. Am nächsten Morgen war sie Letzte. Als Fiora endlich Marthe danach fragte, wollte die nur wissen, wer gerade führt. Dann nickte sie und sagte, das habe sich schon 1950 abgezeichnet.

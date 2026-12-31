@@ -193,7 +193,7 @@ An der Treppenwand hängt über einem Lowboard aus Eiche der Fernseher. Er sitzt
 
 ---
 
-## Eigenheit des Hauses *(Entwurf)*
+## Eigenheit des Hauses
 
 **„Sonstiges 1“.** Unter der Schräge im Kleinen Zimmer steht die Umzugskiste „Sonstiges 2“. Eine „Sonstiges 1“ gibt es nicht. Simon hat 2019 jede Kiste selbst beschriftet und kann sich die Zahl nicht erklären. Trotzdem ist alles, was er gerade dringend braucht, vermutlich dort: der Dosenöffner, die Ersatzsicherung, die Anleitung vom Backofen. „Ist in Sonstiges 1“, sagt er, und damit ist die Suche beendet. Wer ihm damals beim Umzug geholfen hat, nickt und sagt, die sei ganz schön schwer gewesen.
 

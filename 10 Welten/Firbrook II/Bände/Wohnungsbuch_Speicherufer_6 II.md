@@ -105,6 +105,6 @@ Ganz vorn ist die **Ladeluke**, heute ein Fenster bis zum Boden, mit einem breit
 
 ---
 
-## Eigenheit der Wohnung *(Entwurf)*
+## Eigenheit der Wohnung
 
 **Die Pflaster.** Seraphina hat Pflaster in jeder Größe. Sie stecken in den Romanen, in der Kettentasche und im Riffbuch, und eines klebt seit dem Frühjahr unter der Espressokanne. Schneidet sich jemand in den Finger, ist in der ganzen Wohnung keines zu finden. Versorgt wird dann mit Küchenpapier und Klebeband, fachlich einwandfrei und mit unbewegter Miene. „Der Vorrat ist vorhanden“, sagt sie dabei. „Nur nicht am Patienten.“ Sobald die Blutung steht, fällt beim Aufräumen eine ganze Packung aus dem Küchenschrank. Gilbert wettet inzwischen darauf, wie lange das dauert.

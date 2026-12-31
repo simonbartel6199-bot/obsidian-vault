@@ -50,6 +50,8 @@ die alte Gasse durch die Altwiek vom Steinarplatz nach Westen, zwischen den Netz
   - [[Projektblatt_Storytelling_Firbrook II#3 · Wohnorte|Projektblatt_Storytelling_Firbrook › 3 · Wohnorte]]
 - [[Running_Gags_Firbrook II|Running_Gags_Firbrook]]
   - [[Running_Gags_Firbrook II#23 · Der Deckel|Running_Gags_Firbrook › 23 · Der Deckel]]
+  - [[Running_Gags_Firbrook II#26 · Das Sprichwort an der Tafel|Running_Gags_Firbrook › 26 · Das Sprichwort an der Tafel]]
+  - [[Running_Gags_Firbrook II#27 · Die leere Kiste|Running_Gags_Firbrook › 27 · Die leere Kiste]]
 - [[Stimmenbuch_Firbrook II|Stimmenbuch_Firbrook]]
   - [[Stimmenbuch_Firbrook II#Levi Keogh|Stimmenbuch_Firbrook › Levi Keogh]]
 - [[Vollprofil_Levi_Keogh II|Vollprofil_Levi_Keogh]]

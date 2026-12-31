@@ -216,6 +216,10 @@ Am hellsten ist es am Graben. Dort steht zwischen den Seerosen auf einem Brett e
 
 ---
 
-## Eigenheit des Hauses *(Entwurf)*
+## Eigenheit des Hauses
 
 **Der Deckel.** Von Levis sechs Behältern ist einer nur für Deckel, und darin liegt einer, der auf nichts passt. Er ist blau, rund und so groß wie eine Untertasse. Levi hat ihn an jedem Glas, jedem Topf und jeder Dose im Haus probiert. Danach brachte er ihn zum Wertstoffhof, legte ihn in den richtigen Container und verabschiedete sich dreimal. Zwei Tage später lag der Deckel wieder im Behälter. Beim vierten Mal fuhr er mit der Tour davon und war vor Levi zu Hause. Forrest findet das anständig, denn man lässt niemanden zurück. Levi grüßt ihn inzwischen jeden Morgen. Irgendwo, sagt er, steht ein Topf und macht sich Sorgen.
+
+**Das Sprichwort an der Tafel.** *(Entwurf)* Neben dem Küchenbuffet hängt eine kleine Schiefertafel. Darauf schreibt Levi jeden Abend ein Sprichwort von Myfanwy für den nächsten Tag, zuletzt: „Auch ein blindes Huhn findet mal den Nagel auf den Kopf.“ Morgens um vier steht dort: „Auch ein blindes Huhn findet mal ein Korn.“ Levi schüttelt den Kopf über den Fehler und verbessert ihn, bevor er sein Butterbrot schmiert. Die Handschrift gehört niemandem im Haus. Forrest hat um die Zeit geschlafen, sagt er, und zwar bei Waterloo. Levi nimmt es dem Unbekannten nicht übel. Der lernt ja noch.
+
+**Die leere Kiste.** *(Entwurf)* In Levis Kammer wartet immer eine leere Kiste auf die nächste Begeisterung. Sobald er weiß, worum es diesmal geht, bekommt sie ein Schild und wird eingeräumt. Am nächsten Morgen steht daneben wieder eine leere, aus demselben Holz und genauso groß. Gekauft hat Levi noch keine. Forrest wundert das nicht, bei ihm habe der Nachschub auch immer funktioniert, solange keiner nachfragte. Einmal blieb Levi die ganze Nacht wach, um zuzusehen. Um halb drei ging er kurz hinunter und holte sich eine Limonade.
