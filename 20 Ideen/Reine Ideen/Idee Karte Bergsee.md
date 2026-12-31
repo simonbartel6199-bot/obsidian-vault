@@ -26,6 +26,8 @@ Der See soll am nördlichen Ende direkt am Ufer von Bergen umgeben sein, die nac
 
 „Ja. Der See soll in der Mitte relativ tief sein. Wir wollen einen sehr sauberen, klaren See haben“ (Simon, 31.12.2026, auf die Frage nach einer Tiefenkarte)
 
+„Super. Als Nächstes legen wir Felder für die landwirtschaft, Wälder (noch ohne Baumarten) an. Die Felder sollen dabei nicht rein geometrisch und rechteckig sein. Es soll eine Zone in der Form geben, sonst sollen die Felder aber frei geformt werden. Wir wollen Weiden für Kühe und Ziegen und Schafe, für Pflanzen musst du mir sagen was bei dem Boden am besten wächst.“ (Simon, 01.01.2027)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -39,13 +41,15 @@ Der See soll am nördlichen Ende direkt am Ufer von Bergen umgeben sein, die nac
 | Berge im Norden | Gipfel von rund 1.800 bis 5.000 m, der höchste gut 8 km vom Blattrand und knapp 9 km vom See |
 | Hügel im Süden | meist 850 bis 1.300 m, dazwischen das flache Tal |
 | Einzelne Hügel im Tal | 9 Stück, 75 bis 230 m über dem Talboden |
+| Felder und Weiden | 86 km² Acker, 143 km² Weide für Kühe, Schafe und Ziegen, 70 km² Mähwiesen, siehe [[Karte Bergsee Landnutzung.svg]] |
+| Wald | 1.085 km², noch ohne Baumarten |
 | Stadt, ca. 50.000 Einwohner | 23,0 km² |
 | Dorf Westufer, ca. 6.000 Einwohner | 9,0 km² |
 | Dorf Ostufer, knapp 500 Einwohner | 1,9 km² |
 | Inseldorf, ca. 2.500 Einwohner | 1,6 km², Süden der größten Insel (3,0 km²) |
 
 ## Gestein, Boden, Klima und Natur
-Steht im [[Natur- und Klimaband Karte Bergsee]] (Entwurf, von Claude vorgeschlagen). Dazu gehören sechs Karten auf demselben Blatt: [[Karte Bergsee Gestein.svg]], [[Karte Bergsee Boden.svg]], [[Karte Bergsee Lebensräume.svg]], [[Karte Bergsee Schutzgebiete.svg]], [[Karte Bergsee Tiefe.svg]] und [[Karte Bergsee Schnitt.svg]].
+Steht im [[Natur- und Klimaband Karte Bergsee]] (Entwurf, von Claude vorgeschlagen). Dazu gehören sieben Karten auf demselben Blatt: [[Karte Bergsee Gestein.svg]], [[Karte Bergsee Boden.svg]], [[Karte Bergsee Lebensräume.svg]], [[Karte Bergsee Schutzgebiete.svg]], [[Karte Bergsee Landnutzung.svg]], [[Karte Bergsee Tiefe.svg]] und [[Karte Bergsee Schnitt.svg]].
 
 ## Annahmen von Claude
 Das hat Simon nicht gesagt und kann sich jederzeit ändern:
@@ -54,6 +58,7 @@ Das hat Simon nicht gesagt und kann sich jederzeit ändern:
 - Zahl, Lage und Höhe der einzelnen Hügel im Tal.
 - Bäche und der Fluss, der aus dem See durch die Stadt nach Süden läuft. Sie folgen aus dem Gelände.
 - Genaue Tiefen des Sees, Sichttiefe und Regeln zum Sauberhalten.
+- Welche Pflanzen und Tiere auf welchem Feld stehen, Lage der rechteckigen Zone.
 - Gestein, Boden, Klima, Lebensräume und Schutzgebiete.
 
 ## Vorbilder
@@ -90,17 +95,18 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `Karte Bergsee.svg` | die Karte, 1 Einheit = 1 m |
 | `Karte Bergsee.glb` | das 3D-Modell, 1 Einheit = 1 m |
 | `Karte Bergsee 3D.html` | die 3D-Ansicht für den Browser, braucht Internet |
-| `Karte Bergsee Gestein.svg`, `Boden.svg`, `Lebensräume.svg`, `Schutzgebiete.svg`, `Tiefe.svg`, `Schnitt.svg` | Themenkarten und Längsschnitt, 1 Einheit = 1 m |
+| `Karte Bergsee Gestein.svg`, `Boden.svg`, `Lebensräume.svg`, `Schutzgebiete.svg`, `Landnutzung.svg`, `Tiefe.svg`, `Schnitt.svg` | Themenkarten und Längsschnitt, 1 Einheit = 1 m |
 | `Natur- und Klimaband Karte Bergsee.md` | der Band zu Klima, Natur, Gestein, Boden und Schutz |
 | `grundlage.npz` | das festgelegte Gelände, daraus entsteht alles andere |
 | `gelaende.py` | hat das Gelände erzeugt; wird nur gebraucht, wenn es sich ändern soll |
 | `untergrund.py` | Gestein, Boden, Lebensräume, Schutzgebiete und Längsschnitt; die Lagen stehen oben |
+| `landnutzung.py` | Felder, Weiden und Wälder; die rechteckige Zone steht oben in `RECHTECK` |
 | `seegrund.py` | Tiefe des Sees und Tiefenkarte; die Tiefen stehen oben in `SOHLE` |
 | `zahlen.json` | alle gemessenen Flächen und Höhen |
 | `karte.py` | Ortsgrenzen, Karte, Modell und Ansicht; die Orte stehen oben in `ORTE` |
 | `ansicht_vorlage.html` | Vorlage für die 3D-Ansicht |
 
-**Ändern.** Zahl oben in `untergrund.py` oder `karte.py` ändern, dann `python3 karte.py` ausführen. Das dauert rund eine halbe Minute und baut alle Karten, Modell und Ansicht aus denselben Daten neu. Das Gelände bleibt dabei, wie es ist.
+**Ändern.** Zahl oben in `untergrund.py` oder `karte.py` ändern, dann `python3 karte.py` ausführen. Das dauert rund eine Minute und baut alle Karten, Modell und Ansicht aus denselben Daten neu. Das Gelände bleibt dabei, wie es ist.
 
 ## Offene Fragen
 - Namen für See, Stadt, Dörfer, Berge und Fluss kommen ganz zum Schluss.

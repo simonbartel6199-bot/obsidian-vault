@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Karte Bergsee in 3D</title>
-<meta name="claude:search" content="3D-Landkarte eines erfundenen Bergsees zum Drehen: im Norden Hochgebirge bis 5000 Meter direkt am Ufer, nach Süden ein sanftes Tal, im See kleine und große Inseln. Eine Stadt und drei Dörfer sind als rote Ortsgrenzen eingezeichnet. Umschaltbar auf Gestein, Boden, Lebensräume und Schutzgebiete mit Legende. Man springt zwischen Blickpunkten und schaltet Grenzen, Namen und Höhenlinien ein und aus.">
+<meta name="claude:search" content="3D-Landkarte eines erfundenen Bergsees zum Drehen: im Norden Hochgebirge bis 5000 Meter direkt am Ufer, nach Süden ein sanftes Tal, im See kleine und große Inseln. Eine Stadt und drei Dörfer sind als rote Ortsgrenzen eingezeichnet. Umschaltbar auf Gestein, Boden, Lebensräume, Schutzgebiete und Landnutzung mit Feldern und Weiden mit Legende. Man springt zwischen Blickpunkten und schaltet Grenzen, Namen und Höhenlinien ein und aus.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
 *{box-sizing:border-box}html,body{height:100%}
@@ -40,7 +40,7 @@ async function hoehen(){
  const roh=Uint8Array.from(atob(F.h),c=>c.charCodeAt(0)),u=new Uint8Array(await new Response(new Blob([roh]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()),n=nx*ny,h=new Float32Array(n);
  let zeile=0;for(let j=0;j<ny;j++){let v=0;for(let i=0;i<nx;i++){const k=j*nx+i,d=(u[k]|u[n+k]<<8)<<16>>16;if(!i){zeile+=d;v=zeile}else v+=d;h[k]=v/10}}return h}
 const entpackt=async t=>new Uint8Array(await new Response(new Blob([Uint8Array.from(atob(t),c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
-Promise.all([hoehen(),...F.themen.map(t=>entpackt(t.k))]).then(([H,...KL])=>{
+Promise.all([hoehen(),entpackt(F.felder).then(u=>JSON.parse(new TextDecoder().decode(u))),...F.themen.map(t=>entpackt(t.k))]).then(([H,FE,...KL])=>{
 const hoch=(x,y)=>{x=Math.min(nx-1.001,Math.max(0,x/dx));y=Math.min(ny-1.001,Math.max(0,y/dx));const i=x|0,j=y|0,a=x-i,b=y-j,k=j*nx+i;return a+b<1?H[k]+a*(H[k+1]-H[k])+b*(H[k+nx]-H[k]):H[k+nx+1]+(1-a)*(H[k+nx]-H[k+nx+1])+(1-b)*(H[k+1]-H[k+nx+1])},oben=(x,y)=>Math.max(F.see,hoch(x,y));
 const R=new THREE.WebGLRenderer({antialias:true,logarithmicDepthBuffer:false,powerPreference:'high-performance'});R.setPixelRatio(Math.min(2,devicePixelRatio));$('v').appendChild(R.domElement);R.domElement.addEventListener('webglcontextrestored',()=>location.reload());
 const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(45,1,20,260000),O=new THREE.OrbitControls(C,R.domElement);O.enableDamping=!ruhig;O.dampingFactor=.1;O.maxDistance=110000;O.minDistance=60;O.maxPolarAngle=1.62;O.screenSpacePanning=false;
@@ -58,24 +58,35 @@ const maske=new THREE.CanvasTexture(cv);maske.flipY=false;maske.anisotropy=8;
 const tex=(d,f,z)=>{const t=new THREE.DataTexture(d,nx,ny,f);t.magFilter=t.minFilter=z;t.unpackAlignment=1;t.needsUpdate=true;return t};
 const farben=F.themen.map((t,q)=>{const p=t.kl.map(k=>[1,3,5].map(i=>parseInt(k[1].slice(i,i+2),16))),d=new Uint8Array(nx*ny*4);KL[q].forEach((c,i)=>d.set([...p[c],255],i*4));return tex(d,THREE.RGBAFormat,THREE.NearestFilter)});
 const li=F.themen.findIndex(t=>t.name=='Lebensräume'),wo=F.themen[li].kl.map(k=>({'Nadelwald':0,'Bergmischwald':0,'Buchen- und Laubwald':0,'Auwald und Auwiesen':0,'Matten und Almen':1,'Fels und Geröll':2,'Gletscher und Firn':3})[k[0]]??-1),an=new Uint8Array(nx*ny*4);KL[li].forEach((c,i)=>{if(wo[c]>=0)an[i*4+wo[c]]=255});
+// Felder: einmal in den Farben der Landschaft, einmal in den Farben der Karte Landnutzung; die zweite Leinwand hält Wald (rot) und Felder (grün)
+const fb=innerWidth<601?1800:2600,fm=fb/B,leinwand=()=>{const c=document.createElement('canvas');c.width=fb;c.height=Math.round((L-FE.y0)*fm);const x=c.getContext('2d');x.lineJoin='round';return[c,x]},[fc,fg]=leinwand(),[dc,dg]=leinwand();
+const LN=F.themen.find(t=>t.name=='Landnutzung').kl,wege=FE.felder.map(([a,t,d])=>[a,t,new Path2D(d)]),waldweg=new Path2D(FE.wald),heckenweg=new Path2D(FE.hecken);
+const malen=karte=>{fg.setTransform(1,0,0,1,0,0);fg.fillStyle=karte?LN[0][1]:'#8fa04e';fg.fillRect(0,0,fc.width,fc.height);fg.setTransform(fm,0,0,fm,0,-FE.y0*fm);
+for(const [a,t,p] of wege){fg.fillStyle=karte?LN[a][1]:FE.farben[a];fg.fill(p,'evenodd');if(!karte&&t){fg.fillStyle=t>1?'rgba(255,240,190,.13)':'rgba(20,40,0,.12)';fg.fill(p,'evenodd')}fg.strokeStyle=karte?'#f3f0d8':'#93a35a';fg.lineWidth=12;fg.stroke(p)}
+fg.strokeStyle=karte?'#3f6b3c':'#33502a';fg.lineWidth=17;fg.stroke(heckenweg)};
+dg.fillStyle='#000';dg.fillRect(0,0,dc.width,dc.height);dg.setTransform(fm,0,0,fm,0,-FE.y0*fm);dg.fillStyle=dg.strokeStyle='#0f0';dg.lineWidth=20;for(const [,,p] of wege){dg.fill(p,'evenodd');dg.stroke(p)}dg.fillStyle='#f00';dg.fill(waldweg,'evenodd');
+malen(0);const feldtex=[fc,dc].map(c=>{const t=new THREE.CanvasTexture(c);t.flipY=false;t.anisotropy=8;return t});
 // Wassertiefe, Wurzel aus Tiefe/320, damit flaches Wasser fein abgestuft bleibt
 const ti=new Uint8Array(nx*ny*4);for(let i=0;i<nx*ny;i++)ti[i*4]=Math.min(255,Math.sqrt(Math.max(0,F.see-H[i])/320)*255);
-const U={tiefe:{value:tex(ti,THREE.RGBAFormat,THREE.LinearFilter)},trocken:{value:0},thema:{value:farben[0]},anteil:{value:tex(an,THREE.RGBAFormat,THREE.LinearFilter)},themaAn:{value:0},gitter:{value:new THREE.Vector2(nx,ny)},maske:{value:maske},sonne:{value:sonne},grenzen:{value:1},linien:{value:0},see:{value:F.see},zeit:{value:0},groesse:{value:new THREE.Vector2(B,L)},dunst:{value:new THREE.Color(0xc3d8e6)}};
+const U={felder:{value:feldtex[0]},deckung:{value:feldtex[1]},feldAn:{value:1},feldY:{value:FE.y0},tiefe:{value:tex(ti,THREE.RGBAFormat,THREE.LinearFilter)},trocken:{value:0},thema:{value:farben[0]},anteil:{value:tex(an,THREE.RGBAFormat,THREE.LinearFilter)},themaAn:{value:0},gitter:{value:new THREE.Vector2(nx,ny)},maske:{value:maske},sonne:{value:sonne},grenzen:{value:1},linien:{value:0},see:{value:F.see},zeit:{value:0},groesse:{value:new THREE.Vector2(B,L)},dunst:{value:new THREE.Color(0xc3d8e6)}};
 const RAUSCH=`float w(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x*7.13);}
 float r(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(w(i),w(i+vec2(1,0)),f.x),mix(w(i+vec2(0,1)),w(i+1.),f.x),f.y);}
 float fb(vec2 p){return .5*r(p)+.27*r(p*2.1+7.)+.15*r(p*4.3+3.)+.08*r(p*8.7+11.);}
 vec3 fern(vec3 c,vec3 P){float d=length(P-cameraPosition);return mix(c,dunst,(1.-exp(-pow(d/95000.,1.35)))*mix(.8,.22,smoothstep(8000.,45000.,cameraPosition.y)));}`;
 const gelaende=new THREE.ShaderMaterial({uniforms:U,extensions:{derivatives:true},
 vertexShader:`attribute float licht;varying vec3 P,N;varying float A;void main(){P=position;N=normal;A=licht;gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}`,
-fragmentShader:`uniform sampler2D maske,thema,anteil;uniform vec2 gitter;uniform float themaAn,trocken;uniform vec3 sonne,dunst;uniform float grenzen,linien,see;uniform vec2 groesse;varying vec3 P,N;varying float A;${RAUSCH}
+fragmentShader:`uniform sampler2D maske,thema,anteil,felder,deckung;uniform float feldAn,feldY;uniform vec2 gitter;uniform float themaAn,trocken;uniform vec3 sonne,dunst;uniform float grenzen,linien,see;uniform vec2 groesse;varying vec3 P,N;varying float A;${RAUSCH}
 void main(){vec2 k=P.xz+groesse*.5;float d=length(P-cameraPosition),nah=smoothstep(30000.,3000.,d);vec3 n=normalize(N);float h=P.y,n1=fb(k/900.),n2=fb(k/170.),n3=r(k/22.);
 float eps=14.;n=normalize(n+nah*.5*vec3(fb((k+vec2(eps,0))/120.)-fb(k/120.),0.,fb((k+vec2(0,eps))/120.)-fb(k/120.))*2.);float steil=1.-n.y;
 vec3 wiese=mix(vec3(.45,.55,.24),vec3(.62,.64,.34),n1);wiese=mix(wiese,vec3(.52,.58,.30),n2*.6);
 vec3 wald=mix(vec3(.11,.21,.11),vec3(.20,.31,.15),n2*.7+n3*.3*nah);vec3 alm=mix(vec3(.42,.45,.24),vec3(.55,.50,.33),n1);vec3 fels=mix(vec3(.36,.34,.32),vec3(.56,.53,.49),n2*.7+.3*n1);vec3 firn=mix(vec3(.90,.94,.98),vec3(1.),n2);
 vec2 kk=k+vec2(fb(k/210.)-.5,fb(k/210.+40.)-.5)*230.;vec4 a4=texture2D(anteil,(kk/groesse*(gitter-1.)+.5)/gitter);a4=smoothstep(.25,.75,a4+(n2-.5)*.35);
+vec2 fu=vec2(k.x/groesse.x,(k.y-feldY)/(groesse.y-feldY));float fr=step(0.,fu.y)*smoothstep(feldY,feldY+400.,k.y);vec3 fd=vec3(0.),fw=vec3(0.);if(fr>0.){fd=texture2D(felder,fu).rgb;fw=texture2D(deckung,fu).rgb*fr;}
+a4.r=mix(a4.r,smoothstep(.3,.7,fw.r+(n2-.5)*.3),fr*(1.-smoothstep(1500.,1700.,h)));
 vec3 c=mix(wiese,mix(wald,vec3(.24,.36,.15)+(n2-.5)*.10,smoothstep(1250.,750.,h)*.75),a4.r);c=mix(c,alm,a4.g);c=mix(c,fels,a4.b);c=mix(c,firn,smoothstep(2900.,4100.,h-steil*1500.+(n1-.5)*500.)*.8*a4.b);c=mix(c,firn,a4.a);
 c=mix(c,fels,smoothstep(.36,.44,steil+(n2-.5)*.10)*smoothstep(1500.,2300.,h)*(1.-a4.a)*.7);
-if(themaAn>.5)c=pow(texture2D(thema,(floor(kk/groesse*(gitter-1.)+.5)+.5)/gitter).rgb,vec3(1.25))*.92;
+if(themaAn<.5){vec3 fl=pow(fd,vec3(1.45));fl=mix(vec3(dot(fl,vec3(.3,.55,.15))),fl,.82)*(1.12+.35*(n2-.5)+.25*(n3-.5)*nah);c=mix(c,fl,smoothstep(.35,.65,fw.g)*(1.-smoothstep(.3,.7,fw.r)));}
+if(themaAn>.5)c=pow(texture2D(thema,(floor(kk/groesse*(gitter-1.)+.5)+.5)/gitter).rgb,vec3(1.25))*.92;if(themaAn>.5&&feldAn>.5&&fr>0.){c=mix(c,pow(fd,vec3(1.25))*.92,smoothstep(.35,.65,fw.g));c=mix(c,vec3(.23,.41,.22)*.92,smoothstep(.35,.65,fw.r));}
 vec3 q=texture2D(maske,k/groesse).rgb;float imSee=smoothstep(.05,.2,q.b);if(themaAn<.5)c=mix(c,vec3(.66,.62,.48),imSee*(1.-smoothstep(1.,7.,h-see)));if(h<see&&imSee>.3){float t=see-h;c=mix(vec3(.74,.70,.54),vec3(.45,.58,.55),smoothstep(0.,30.,t));c=mix(c,vec3(.20,.36,.47),smoothstep(30.,170.,t));c=mix(c,vec3(.10,.20,.34),smoothstep(170.,300.,t));}
 if(h>see-2.||imSee<.9)c=mix(c,vec3(.16,.36,.52),smoothstep(.5,.8,q.b));
 c=mix(c,vec3(.86,.55,.42),q.g*grenzen*.34*(1.-themaAn));
@@ -129,12 +140,14 @@ const BL={'Überblick':[23500,81000,29000,18000,33000,0,`${B/1000} × ${L/1000} 
 'Dorf Westufer':[wx+6200,wy+3600,2500,wx,wy,0,`Das Dorf liegt auf dem flachen Schwemmland am Westufer. Grenze: ${k2(o.west)}, ${o.west.ew}.`],
 'Dorf Ostufer':[ox-4300,oy+2100,1500,ox+300,oy,0,`Das kleine Dorf am Ostufer. Grenze: ${k2(o.ost)}, ${o.ost.ew}.`],
 'Höchster Berg':[G1[1]-5500,G1[2]+13500,4600,G1[1],G1[2],-900,`Der höchste Berg misst ${zahl(G1[0])} m.`],
+'Felder':[21800,51200,1000,19700,46500,0,'Die Felder südlich der Stadt: eine Zone mit geraden Reihen, ringsum frei geformte Felder.'],
+'Weiden im Hügelland':[29300,55600,1100,27200,50600,0,'Weiden und Mähwiesen zwischen den Wäldern im südöstlichen Hügelland.'],
 'Tal im Süden':[18900,61500,1900,18100,52000,0,'Das Tal südlich der Stadt mit dem Abfluss des Sees und einzelnen Hügeln im flachen Boden.']};
 const wahl=$('blick');for(const n in BL)wahl.add(new Option(n));let flug=null;
 const ort=n=>{const [x,y,h,a,b,c]=BL[n],p=new THREE.Vector3(x-B/2,oben(x,y)+h,y-L/2),z=new THREE.Vector3(a-B/2,oben(a,b)+c,b-L/2);const f=Math.max(1,(n=='Von oben'?.47:n=='Überblick'?.62:0)/C.aspect);if(f>1)p.sub(z).multiplyScalar(f).add(z);return{p,z}};
 function geh(n,sofort){const q=ort(n);txt.textContent=BL[n][6];wahl.value=n;if(sofort||ruhig){C.position.copy(q.p);O.target.copy(q.z);O.update();flug=null}else flug={t:0,p0:C.position.clone(),z0:O.target.clone(),...q}}
 const th=$('thema'),leg=$('leg');for(const t of F.themen)th.add(new Option(t.name));
-const zeige=()=>{const i=F.themen.findIndex(t=>t.name==th.value),t=F.themen[i];U.themaAn.value=+!!t;leg.hidden=!t;if(!t)return;U.thema.value=farben[i];leg.querySelector('summary').textContent=t.name+' (Entwurf)';leg.querySelector('div').replaceChildren(...t.kl.map(([n,f,a])=>{const p=document.createElement('p'),s=document.createElement('i'),x=document.createElement('span'),b=document.createElement('b');s.style.background=f;x.textContent=n;b.textContent=a+' km²';p.append(s,x,b);return p}));leg.scrollTop=0};
+const zeige=()=>{const i=F.themen.findIndex(t=>t.name==th.value),t=F.themen[i];U.themaAn.value=+!!t;const fk=!!t&&t.name=='Landnutzung';U.feldAn.value=+fk;if(fk!=zeige.fk){zeige.fk=fk;malen(fk);feldtex[0].needsUpdate=true}leg.hidden=!t;if(!t)return;U.thema.value=farben[i];leg.querySelector('summary').textContent=t.name+' (Entwurf)';leg.querySelector('div').replaceChildren(...t.kl.map(([n,f,a])=>{const p=document.createElement('p'),s=document.createElement('i'),x=document.createElement('span'),b=document.createElement('b');s.style.background=f;x.textContent=n;b.textContent=a+' km²';p.append(s,x,b);return p}));leg.scrollTop=0};
 if(innerWidth<601)leg.open=false;th.onchange=zeige;
 wahl.onchange=()=>geh(wahl.value);R.domElement.addEventListener('pointerdown',()=>flug=null);R.domElement.addEventListener('wheel',()=>flug=null,{passive:true});
 const schalter=(id,f)=>$(id).onclick=()=>{const an=$(id).getAttribute('aria-pressed')!='true';$(id).setAttribute('aria-pressed',an);f(an)};schalter('grenzen',a=>{U.grenzen.value=+a;baender.visible=a});schalter('namen',()=>{});schalter('linien',a=>U.linien.value=+a);schalter('wasser',a=>{WM.visible=a;U.trocken.value=+!a});

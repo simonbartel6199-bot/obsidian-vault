@@ -177,7 +177,7 @@ Die tiefste Stelle liegt mit 267 m in der Mitte, querab vom Dorf am Ostufer. Im 
 
 **Nadelwald.** Fichte und Weißtanne, höher Fichte und Lärche, an der Waldgrenze bei rund 1.950 m Lärche und Arve. Darunter Heidelbeere und Alpenrose. Auerhuhn, Tannenhäher, Dreizehenspecht, Raufußkauz und Luchs. Der Wald hält an den steilen Hängen den Schnee fest und schützt, was darunter liegt.
 
-**Matten und Almen.** Enzian, Alpenaster, Arnika und Silberdistel, auf Kalk Edelweiß und Aurikel, auf Granit und Gneis Alpenrose und Krummsegge. Murmeltier, Gämse, Birkhuhn, Alpensalamander und Bergpieper. Weil die meisten Hänge sehr steil sind, eignen sich nur rund 34 km² gut als Weide.
+**Matten und Almen.** Enzian, Alpenaster, Arnika und Silberdistel, auf Kalk Edelweiß und Aurikel, auf Granit und Gneis Alpenrose und Krummsegge. Murmeltier, Gämse, Birkhuhn, Alpensalamander und Bergpieper. Weil die meisten Hänge sehr steil sind, werden nur rund 31 km² im Sommer beweidet, siehe 2.8.
 
 **Fels und Eis.** Gletscher-Hahnenfuß, Steinbrech, Moose und Flechten bis hoch hinauf. Steinbock, Schneehuhn, Schneemaus, Alpendohle, Mauerläufer, Steinadler und Bartgeier. Das größte zusammenhängende Eisfeld misst rund 150 km² und verbindet mehrere Gipfel; seine Zungen speisen die Bäche den ganzen Sommer.
 
@@ -269,7 +269,44 @@ Vorlagen: Böden der Schweiz auf Moräne, Molasse, Flysch, Kalk und Schwemmland 
 | **Landschaftsschutzgebiet** | 1.069,3 km² | Hügelland, Talboden und der breite Südteil des Sees |
 | **ohne Schutz** | 30,4 km² | Stadt und drei Dörfer |
 
-Im Nationalpark bleibt die Natur sich selbst überlassen; seine Kern- und Pflegezonen werden festgelegt, wenn Wege und Hütten kommen *(offen)*. Im Landschaftsschutzgebiet wird gewirtschaftet wie bisher.
+Im Nationalpark bleibt die Natur sich selbst überlassen, nur auf rund 31 km² Almen weidet im Sommer Vieh; diese gehören in die Pflegezone *(Entwurf)*. Seine Kern- und Pflegezonen werden festgelegt, wenn Wege und Hütten kommen *(offen)*. Im Landschaftsschutzgebiet wird gewirtschaftet wie bisher.
+
+### 2.8 Felder, Weiden und Wälder
+
+![[Karte Bergsee Landnutzung.svg]]
+
+„Die Felder sollen dabei nicht rein geometrisch und rechteckig sein. Es soll eine Zone in der Form geben, sonst sollen die Felder aber frei geformt werden.“ (Simon, 01.01.2027)
+
+**Die Form.** Rund 4.700 Felder, Wiesen und Weiden, meist um 6 ha groß. Sie schmiegen sich an Hang, Waldrand und Bach, und Nachbarn teilen sich dieselbe Grenze. Auf rund 620 km dieser Grenzen stehen Hecken. Nur südöstlich der Stadt liegt auf dem flachsten Boden die eine geometrische Zone: 160 rechteckige Felder in geraden Reihen, zusammen 7,3 km².
+
+**Was wo am besten wächst**
+
+| Boden | Lage | Am besten geeignet |
+|---|---|---|
+| **Parabraunerde** | flacher Talboden, um 620 m | Weizen, Kartoffeln, Raps, Gerste, Mais und Kleegras im Wechsel; nahe der Stadt Gemüse |
+| **Braunerde**, flach bis 18 % Hang | Hügelland bis 1.000 m | Dinkel, Gerste, Hafer, Roggen und Kleegras, in den flachsten Lagen Kartoffeln |
+| **Braunerde**, steiler | Hügelland | Mähwiesen und Kuhweiden |
+| **Pararendzina und Braunerde**, sonnige Hänge | bis rund 770 m, nahe Orten und See | Äpfel, Birnen, Kirschen und Zwetschgen, an den wärmsten Seehängen Wein |
+| **Rendzina und Ranker** | Almen, um 2.000 bis 2.500 m | magere Weide im Sommer, kein Acker |
+| **Pseudogley, Gley, Auenboden und Niedermoor** | nasse Stellen, Ufer, Fluss | Wiese, Wald oder Naturschutz, kein Acker |
+
+- **Warum diese Pflanzen.** Mit rund 9 °C und 1.200 mm Regen ist es im Tal warm genug für alle Ackerfrüchte, aber eher feucht. Tiefgründige Parabraunerde trägt in der Schweiz Raps, Braunerde Getreide, Mais, Raps und Kartoffeln ([Agroscope](https://www.agroscope.admin.ch/dam/de/sd-web/jvW-XQOEK3hH/faszination-boden.pdf)). Dinkel kommt mit kargem Boden zurecht und passt in Grenzlagen des Ackerbaus ([LTZ Augustenberg](https://ltz.landwirtschaft-bw.de/,Lfr/Kulturpflanzen/Dinkel)). Obst trägt bis etwa 800 m ([Obst- und Gartenbauverein Dornbirn](https://ogv.at/fileadmin/vereinsdaten/ogv-dornbirn/2021_Dokumente_zum_Download/Obstsorten_fuer_hoehere_Lagen.pdf)). Wein wächst am Thunersee zum Beispiel auf 570 bis 600 m ([Sigriswil](https://www.myswitzerland.com/de/unterkuenfte/hotelgeschichten/ein-rebberg-voller-erfahrungen/)); unsere Hänge liegen etwas höher, darum bleibt es bei rund 0,6 km².
+- **Fruchtwechsel.** Die Karte zeigt ein Jahr. Auf jedem Acker wechseln sich die Früchte ab, und das Kleegras erholt den Boden.
+- **Für den klaren See.** Die Äcker beginnen erst rund 250 m hinter dem Ufer, Mais erst nach gut 1 km (gemessen zur Feldmitte). Bis 60 m vom Ufer und 30 m von den Bächen bleibt ein Streifen frei.
+
+**Die Tiere**
+
+| Tier | Fläche | Wo |
+|---|---|---|
+| **Kühe** | 91,8 km², davon 17,4 km² Alm | sanfte Hänge bis 40 %, auf den Almen Jungvieh bis 60 % |
+| **Schafe** | 42,8 km², davon 9,2 km² Alm | einzelne Gegenden im Hügelland, auf den Almen die steileren Hänge |
+| **Ziegen** | 8,3 km², davon 4,1 km² Alm | die steilsten Stücke und verbuschte Waldränder |
+
+Die Hanggrenzen folgen der Faustregel für Schweizer Almen: Kühe bis 40 %, Rinder bis 60 %, Schafe und Ziegen bis 80 % ([AGRIDEA](https://www.sz.ch/public/upload/assets/75073/Bodenerosion_im_Soemmerungsgebiet_Erkennen_vermeiden_beheben.pdf?fp=3)). Ziegen halten steile Hänge frei von Gebüsch ([BAFU](https://www.bafu.admin.ch/dam/bafu/de/dokumente/biodiversitaet/uv-umwelt-vollzug/trockenwiesen_und-weidenweidepflegemitziegen.pdf.download.pdf/trockenwiesen_und-weidenweidepflegemitziegen.pdf)). Die Mähwiesen, 69,8 km², liefern das Heu für den Winter.
+
+**Der Wald**, 1.085 km², die Hälfte des Blatts. Er steht, wo es für Felder zu steil ist, dazu als Auwald am Fluss, auf den Talhügeln und in kleinen Gehölzen zwischen den Feldern. Baumarten werden später festgelegt; was in 2.1 bis 2.4 dazu steht, ist nur ein Vorschlag.
+
+**In den Orten** gibt es noch keine Felder. Dort wird die Fläche verteilt, wenn Straßen und Häuser kommen *(offen)*.
 
 ## 3 · Was quer liegt *(Entwurf)*
 
@@ -278,7 +315,7 @@ Im Nationalpark bleibt die Natur sich selbst überlassen; seine Kern- und Pflege
 **Gestein, Boden und Pflanzen passen zusammen.** Wo das Gestein wechselt, wechselt auch das Bild: rötlicher Granit mit Ranker und Alpenrosen, grauer Kalk mit Rendzina und Edelweiß, feuchter Flysch mit Orchideenwiesen, Nagelfluhrippen mit Buchenwald, Schotter mit Feldern.
 
 **Was in andere Sachgebiete gehört.**
-- **Landwirtschaft:** gute Äcker auf der Parabraunerde im Tal, Obst an den Sonnenhängen am See, Viehweiden im Hügelland, wenig gutes Almland.
+- **Landwirtschaft:** 86 km² Acker, 75 km² Mähwiesen, Obst und Wein, 143 km² Weide; Höfe und Betriebe fehlen noch.
 - **Forst:** rund 1.080 km² Wald, dazu Schutzwald an den Steilhängen über dem See.
 - **Wasserversorgung:** Grundwasser im Schotter, Quellen im Kalk.
 - **Verkehr:** Am Nordende des Sees ist zwischen Wand und Wasser kein flaches Ufer. Eine Straße rund um den See bräuchte dort Tunnel und Galerien, ein Schiff kommt immer durch.
@@ -289,7 +326,8 @@ Im Nationalpark bleibt die Natur sich selbst überlassen; seine Kern- und Pflege
 - Am Westufer braucht der Bach auf seinem Fächer Platz, das Dorf auch.
 - Rutschhänge im Flysch und im Mergelschiefer gegen Wege und Häuser.
 - Badegäste und Boote gegen Brutvögel auf den kleinen Inseln.
-- Wolf und Luchs gegen Weidevieh im nördlichen Hügelland.
+- Wolf und Luchs gegen Weidevieh im Hügelland und auf den Almen.
+- Dünger von Feldern und Weiden gegen den klaren See.
 
 ## 4 · Zahlen *(Entwurf)*
 
@@ -421,10 +459,58 @@ Flächen in km².
 
 Molasse ist der gemeinsame Name für Nagelfluh, Sandstein und Mergel.
 
+### 4.7 Landnutzung
+
+Flächen in km², Raster 20 m aus `landnutzung.py`. Der feinere Raster verschiebt See, Wald und Fels gegenüber 4.4 um einige Zehntel bis wenige km².
+
+| Nutzung | Tal | See, Ufer, Inseln | Hügelland | Waldstufe | Almen | Fels und Eis | zusammen |
+|---|---|---|---|---|---|---|---|
+| Raine, Hecken und Uferstreifen | 2,3 | 0,6 | 5,9 | 3,5 | — | — | **12,2** |
+| Orte, Nutzung folgt | 15,7 | 2,6 | 3,8 | 1,2 | — | — | **23,3** |
+| Weizen und Dinkel | 17,9 | — | 6,6 | — | — | — | **24,5** |
+| Gerste, Hafer und Roggen | 9,2 | — | 6,2 | — | — | — | **15,3** |
+| Kartoffeln | 7,2 | — | 0,3 | — | — | — | **7,5** |
+| Raps | 4,9 | — | 0,1 | — | — | — | **5,0** |
+| Mais | 5,0 | — | — | — | — | — | **5,0** |
+| Gemüse | 1,8 | — | — | — | — | — | **1,8** |
+| Kleegras | 15,1 | — | 12,1 | — | — | — | **27,2** |
+| Obstwiesen | 2,1 | 0,1 | 2,2 | — | — | — | **4,4** |
+| Wein | — | 0,1 | 0,5 | — | — | — | **0,6** |
+| Mähwiesen | 6,2 | 0,7 | 63,0 | — | — | — | **69,8** |
+| Kuhweiden | 7,3 | 0,2 | 67,7 | 0,1 | 16,6 | — | **91,8** |
+| Schafweiden | 0,4 | 0,1 | 33,1 | — | 9,2 | — | **42,8** |
+| Ziegenweiden | 0,1 | — | 4,1 | — | 4,1 | — | **8,3** |
+| Wald | 28,4 | 4,6 | 706,8 | 342,6 | 2,8 | — | **1.085,2** |
+| Moor, Schilf und Naturwiesen | 5,8 | 1,6 | — | 0,5 | — | — | **7,9** |
+| Matten ohne Vieh | — | — | 0,5 | 0,2 | 186,8 | 1,2 | **188,7** |
+| Fels und Geröll | — | — | — | 7,7 | 23,7 | 224,4 | **255,8** |
+| Gletscher und Firn | — | — | — | — | 0,7 | 178,1 | **178,8** |
+| See | — | 103,6 | 0,1 | 0,3 | — | — | **104,0** |
+
+| Feldart | Anzahl | Größe (Median) | Höhe (tiefstes, mittleres, höchstes Feld) | steilstes Feld |
+|---|---|---|---|---|
+| Weizen und Dinkel | 404 | 4,8 ha | 590 / 629 / 968 m | 17 % |
+| Gerste, Hafer und Roggen | 267 | 5,0 ha | 596 / 634 / 975 m | 17 % |
+| Kartoffeln | 120 | 5,1 ha | 593 / 622 / 660 m | 9 % |
+| Raps | 90 | 4,7 ha | 593 / 621 / 652 m | 6 % |
+| Mais | 91 | 4,8 ha | 597 / 617 / 655 m | 6 % |
+| Gemüse | 29 | 4,7 ha | 617 / 633 / 658 m | 7 % |
+| Kleegras | 459 | 4,8 ha | 589 / 635 / 988 m | 17 % |
+| Obstwiesen | 69 | 5,0 ha | 621 / 655 / 767 m | 36 % |
+| Wein | 9 | 4,7 ha | 636 / 670 / 714 m | 35 % |
+| Mähwiesen | 1.097 | 5,7 ha | 584 / 828 / 1.456 m | 37 % |
+| Kuhweiden | 1.329 | 6,0 ha | 595 / 871 / 2.470 m | 60 % |
+| Schafweiden | 584 | 6,8 ha | 633 / 877 / 2.440 m | 62 % |
+| Ziegenweiden | 126 | 5,8 ha | 639 / 1131 / 2.443 m | 64 % |
+
+90 % aller Felder sind zwischen 1,3 und 14,5 ha groß. Hang und Höhe sind Mittelwerte je Feld.
+
 ## Noch offen
 
 - Lage auf der Erde, also Breitengrad, Tageslängen und Zeitzone.
 - Sichttiefe, Nährstoffe und die Regeln zum Sauberhalten des Sees sind Vorschläge.
+- Baumarten der Wälder.
+- Felder innerhalb der Ortsgrenzen, sobald Straßen und Häuser kommen.
 - Lawinen- und Hochwasserzonen, sobald Straßen und Häuser kommen.
 - Zonen des Nationalparks.
 - Namen, ganz zum Schluss.

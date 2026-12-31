@@ -4,7 +4,7 @@ Aufruf: python3 karte.py (braucht numpy, scipy, matplotlib). Das Gelände steht 
   Karte Bergsee.svg      1 Einheit = 1 m, Norden oben, Nullpunkt oben links; jedes Element trägt einen Kommentar
   Karte Bergsee.glb      1 Einheit = 1 m, y ist die Höhe über dem Meer
   Karte Bergsee 3D.html  Ansicht zum Drehen aus ansicht_vorlage.html
-  Gestein, Boden, Lebensräume, Schutzgebiete und Längsschnitt kommen aus untergrund.py, der Seegrund aus seegrund.py; sie werden im selben Lauf gebaut
+  Gestein, Boden, Lebensräume, Schutzgebiete, Landnutzung und Längsschnitt kommen aus untergrund.py, der Seegrund aus seegrund.py; sie werden im selben Lauf gebaut
 
 Vermessene Vorbilder. Uferentwicklung = Uferlänge geteilt durch den Umfang eines Kreises gleicher Fläche, Inseln nicht mitgezählt:
   Thunersee 1,8 · Loch Lomond 2,8 · Lago Maggiore 3,1 · Wakatipu 3,3 · Lago di Como 3,9 · Te Anau 4,5
@@ -253,11 +253,12 @@ def packen(roh): return base64.b64encode(gzip.compress(roh, 9, mtime=0)).decode(
 
 
 def ansicht(h, see, inseln, orte, linien, fluss, spitzen, zahlen, k):
-    import untergrund as U
-    q = np.round(h * 10).astype(int); d = np.diff(q, axis=1, prepend=0); d[:, 0] = np.diff(q[:, 0], prepend=0); u = (d.astype("<i2")).view("u1").reshape(-1, 2); ganz = lambda p: np.round(p).astype(int).ravel().tolist()
+    import untergrund as U, landnutzung as N
+    a = k["nutzung"]; q = np.round(h * 10).astype(int); d = np.diff(q, axis=1, prepend=0); d[:, 0] = np.diff(q[:, 0], prepend=0); u = (d.astype("<i2")).view("u1").reshape(-1, 2); ganz = lambda p: np.round(p).astype(int).ravel().tolist()
     daten = dict(nx=h.shape[1], ny=h.shape[0], dx=DX, see=SEE, h=packen(u[:, 0].tobytes() + u[:, 1].tobytes()), ufer=ganz(see), inseln=[ganz(r) for r in inseln], baeche=[[round(a), ganz(p)] for a, p in linien], fluss=ganz(fluss),
                  orte=[dict(id=k, name=n, ew=e, km2=round(flaeche(p) / 1e6, 1), land=ganz(l), poly=ganz(p)) for k, n, e, l, p in orte], gipfel=[[round(a), b, c] for a, b, c in spitzen], zahlen=zahlen,
-                 themen=[dict(name=n, k=packen(k[q].astype("u1").tobytes()), kl=[[b, f, U.ko(a)] for (_, b, f, *_), a in zip(l, U.km2(k[q], len(l)))]) for n, q, l in (("Gestein", "gestein", U.GESTEIN), ("Boden", "boden", U.BODEN), ("Lebensräume", "leben", U.LEBEN), ("Schutzgebiete", "schutz", U.SCHUTZ))])
+                 themen=[dict(name=n, k=packen(k[q].astype("u1").tobytes()), kl=[[b, f, U.ko(a)] for (_, b, f, *_), a in zip(l, U.km2(k[q], len(l)))]) for n, q, l in (("Gestein", "gestein", U.GESTEIN), ("Boden", "boden", U.BODEN), ("Lebensräume", "leben", U.LEBEN), ("Schutzgebiete", "schutz", U.SCHUTZ))] + [dict(name="Landnutzung", k=packen(a["grob"].astype("u1").tobytes()), kl=[[b, f, U.ko(v)] for (_, b, f, _), v in zip(N.LAND, N.flaechen_km2(a))])],
+                 felder=packen(json.dumps(dict(y0=20000, farben=[q[3] for q in N.LAND], wald=N.waldpfad(a), hecken="".join(pfad(z) for z in a["hecken"]), felder=[[i, t, d] for (i, t), d in N.gruppen(a).items()])).encode()))
     return (HIER / "ansicht_vorlage.html").read_text(encoding="utf-8").replace("@@DATEN@@", json.dumps(daten, separators=(",", ":"), ensure_ascii=False))
 
 
@@ -272,7 +273,7 @@ if __name__ == "__main__":
         if 900 < q[1] < W - 900 and 700 < q[2] < H - 900 and all(np.hypot(q[1] - r[1], q[2] - r[2]) > (2300 if q[2] < 24000 else 4500) for r in wahl) and len(wahl) < 46: wahl.append(q)
     (HIER / "Karte Bergsee.svg").write_text(svg(h, see, inseln, orte, linien, f, wahl, zahlen), encoding="utf-8"); (HIER / "Karte Bergsee.glb").write_bytes(glb(hs, wasser, orte))
     import untergrund as U
-    k, _ = U.bauen(g, orte); (HIER / "Karte Bergsee 3D.html").write_text(ansicht(hs, see, inseln, orte, linien, f, wahl, zahlen, k), encoding="utf-8")
+    k, _ = U.bauen(g, orte, linien); (HIER / "Karte Bergsee 3D.html").write_text(ansicht(hs, see, inseln, orte, linien, f, wahl, zahlen, k), encoding="utf-8")
     print("Zahlen", zahlen, f"Uferentwicklung {laenge(duenn(see, 100)) / (2 * np.sqrt(np.pi * A0)):.2f}"); print("Inseln km²", [round(flaeche(r) / 1e6, 3) for r in inseln])
     for k, n, e, l, p in orte: print(n, e, f"{flaeche(p) / 1e6:.2f} km², Landgrenze {laenge(l) / 1000:.1f} km, {len(l)} Punkte")
     print(f"Gipfel im Norden: {len(nord)}, von {nord[-1][0]:.0f} bis {nord[0][0]:.0f} m")
