@@ -170,7 +170,7 @@ Der harte Kern ist immer da, der erweiterte Kern kommt, wenn Zeit ist. Führung 
 - Eva-Kathrin Brandt-Sörensen (29) — Kellnerin im Fährcafé, lacht viel
 - Karl-Peter Lorenzen-Carstensen (52) — Zimmermann, baute die neue Bootsbrücke mit
 - Marie-Ann Reimers-Clausen (33) — Krankenschwester, pendelt zum Festland
-- Bernd Struve (58) — Ruheständler, war Deichgräf, kennt jede Flut
+- Rolf-Broder Struve-Jepsen (58) — Ruheständler, war Deichgräf, kennt jede Flut
 
 ---
 
@@ -237,7 +237,7 @@ Der harte Kern ist immer da, der erweiterte Kern kommt, wenn Zeit ist. Führung 
 - Wendel Harms (49) — Hof im Ring, hält Milchvieh
 - Hanne-Kathrin Sievers (36) — Käserei, verkauft ab Hof
 - Jan-Hauke Timmen (24) — Neffe von Andreas Timmen, hilft auf dem Hof mit
-- Sina Ewers (41) — Dorfschule, unterrichtet die Kleinsten
+- Christa-Sophie Ewers (41) — Dorfschule, unterrichtet die Kleinsten
 - Kord Meins (52) — Bruder von Volker Meins, arbeitet mit ihm in der Schmiede
 - Britta-Lene Hachmann (33) — Hofnachfolgerin, hält Bienenvölker
 - Onno Deters (58) — Ruheständler, war Melker, kennt jede Kuh im Ring beim Namen

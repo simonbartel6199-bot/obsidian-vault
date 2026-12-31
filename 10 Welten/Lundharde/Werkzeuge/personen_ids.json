@@ -772,8 +772,9 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Bernd Struve.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Ruheständler"
+   "status": "verwaist",
+   "rolle": "Ruheständler",
+   "verwaist_seit": "2026-12-31"
   },
   {
    "id": "LU-P-00078",
@@ -1142,8 +1143,9 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sina Ewers.md",
    "geburtsjahr": 1985,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Dorfschule"
+   "status": "verwaist",
+   "rolle": "Dorfschule",
+   "verwaist_seit": "2026-12-31"
   },
   {
    "id": "LU-P-00115",

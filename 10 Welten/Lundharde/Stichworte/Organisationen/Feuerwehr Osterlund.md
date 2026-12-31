@@ -18,7 +18,7 @@ Der abgelegenste Ort des Kreises und Standort des CBRN-Erkundungswagens
 - Was das bedeutet: Bei 180 Einwohnern sind 20 Aktive ein sehr hoher Anteil
 
 ## Verbunden mit
-- [[Osterlund]] · [[Ulfert Grotkopp]] · [[Janina Schnoor]] · [[Wiebke Tewes]] · [[Andreas Timmen]] · [[Bettina Renken]] · [[Marc Ehlers]] · [[Laura Kramp]] · [[Volker Meins]] · [[Wendel Harms]] · [[Hanne-Kathrin Sievers]] · [[Jan-Hauke Timmen]] · [[Sina Ewers]] · [[Kord Meins]] · [[Britta-Lene Hachmann]] · [[Onno Deters]]
+- [[Osterlund]] · [[Ulfert Grotkopp]] · [[Janina Schnoor]] · [[Wiebke Tewes]] · [[Andreas Timmen]] · [[Bettina Renken]] · [[Marc Ehlers]] · [[Laura Kramp]] · [[Volker Meins]] · [[Wendel Harms]] · [[Hanne-Kathrin Sievers]] · [[Jan-Hauke Timmen]] · [[Christa-Sophie Ewers]] · [[Kord Meins]] · [[Britta-Lene Hachmann]] · [[Onno Deters]]
 
 ## Fundstellen
 - [[Buch_der_Kreiswehren#Osterlund]]

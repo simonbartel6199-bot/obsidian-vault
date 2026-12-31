@@ -18,7 +18,7 @@ Die Inselwehr
 - Zwei der neun hauptamtlichen Seenotretter sind Mitglied, aber nicht im harten Kern
 
 ## Verbunden mit
-- [[Bakendorp]] · [[Ede Sievertsen]] · [[Christian Boldt]] · [[Carina Rickert]] · [[Georg Ipsen]] · [[Beate Lembke]] · [[Albert Tross]] · [[Monika Fock]] · [[Sebastian Gronau]] · [[Verena Dallmann]] · [[Hartmut Cordts]] · [[Kirsten-Christa Petersen-Ahlfsen]] · [[Jens-Ove Andersen]] · [[Eva-Kathrin Brandt-Sörensen]] · [[Karl-Peter Lorenzen-Carstensen]] · [[Marie-Ann Reimers-Clausen]] · [[Bernd Struve]]
+- [[Bakendorp]] · [[Ede Sievertsen]] · [[Christian Boldt]] · [[Carina Rickert]] · [[Georg Ipsen]] · [[Beate Lembke]] · [[Albert Tross]] · [[Monika Fock]] · [[Sebastian Gronau]] · [[Verena Dallmann]] · [[Hartmut Cordts]] · [[Kirsten-Christa Petersen-Ahlfsen]] · [[Jens-Ove Andersen]] · [[Eva-Kathrin Brandt-Sörensen]] · [[Karl-Peter Lorenzen-Carstensen]] · [[Marie-Ann Reimers-Clausen]] · [[Rolf-Broder Struve-Jepsen]]
 
 ## Fundstellen
 - [[Buch_der_Kreiswehren#Bakendorp]]
