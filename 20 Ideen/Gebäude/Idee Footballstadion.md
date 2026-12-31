@@ -20,8 +20,10 @@ tags: [idee]
 
 „Das sieht ganz gut aus. Wir schwingen aber etwas weniger und nehmen dafür etwas weniger Zuschauer inkauf“ (Simon, 31.12.2026)
 
+„Bau einmal alle Aufgänge auf die Umläufe. Auf die eine Seite kommen die Logen, Kommentatorenkabinen etc. Sie soll exakt harmonisch in die Form eingefügt werden und darf nicht höher als die Tribünen sein. Auf die andere Seite kommt eine riesige Videowand, die harmonisch die Lücke zwischen den Tribünen schließt und so die geschwungene Tribüne gerade macht“ (Simon, 31.12.2026)
+
 ## Stand
-Fest ist, was oben in Simons Worten steht. Mit 67.766 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher nur die Tribünen und das Spielfeld.
+Fest ist, was oben in Simons Worten steht. Mit 67.766 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau und Videowand. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
 
 3D-Ansicht: [Footballstadion in 3D](https://claude.ai/artifact/UGogtUW82KsXkbNtv2wdSr) (privat, nur mit Simons Konto). Wer dort auf einen Platz tippt, sitzt darauf.
 
@@ -51,6 +53,37 @@ Von oben ist das Stadion ein genauer Kreis mit 240 m Durchmesser. Innen folgen d
 - **Untergrenze:** Nach dem Regelbuch der NFL kommen um das Feld 6 Fuß weißer Rand, 6 Fuß bis zur Sperrlinie und 3 Fuß bis zur Wand, zusammen 4,57 m.
 - **Mittellinie:** Die Mannschaftsbänke müssen mindestens 30 Fuß (9,14 m) hinter der Seitenlinie stehen. Dahinter bleiben 2,9 m bis zur Wand. Zum Vergleich: Im Coliseum waren es nach dem Umbau von 1993 bis zu 54 Fuß (16,5 m).
 
+**Gerader Rand:** Hinter der einen Endzone füllt der Logenbau die Senke, hinter der anderen die Videowand. Beide haben die Form einer Sichel: unten folgen sie dem Schwung der Tribüne, oben enden sie genau auf der Höhe der Längsseiten. Der Rand liegt damit rundherum 48 m über dem Gelände. Die Werte für die Endzonen in der Tabelle gelten für die Tribüne darunter.
+
+## Aufgänge *(Entwurf)*
+Der untere Umlauf liegt auf Höhe des Geländes. Zum mittleren sind es 16,7 m, zum oberen 34,4 m. Den oberen gibt es nur an den Längsseiten.
+
+| Weg | Anzahl | Führt auf |
+|---|---|---|
+| Treppenhäuser, Läufe 2,40 m breit | 36, davon 12 bis ganz oben | mittleren und oberen Umlauf |
+| Rolltreppen, je drei nebeneinander | 6 Bänke, je in zwei Zügen | mittleren und oberen Umlauf |
+| Aufzugsgruppen mit je zwei Kabinen | 10, davon 4 bis ganz oben | mittleren und oberen Umlauf |
+| Aufzugsgruppen mit je drei Kabinen | 2 | Logenbau |
+| Treppen, 95 cm breit | 5 | Logenbau |
+
+- **Lage:** Jedes Treppenhaus steht zwischen zwei Betonrahmen. Kein Aufgang ragt über die Kante der Umläufe hinaus, von oben bleibt der Kreis rund.
+- **Breite:** Für die 32.700 Plätze über dem mittleren und oberen Umlauf sind nach deutscher Regel 65,4 m Treppenbreite nötig, nach US-Regel 66,4 m. Gebaut sind 86,4 m, Rolltreppen nicht mitgezählt.
+
+## Logenbau *(Entwurf)*
+Vier Geschosse, 9 m tief, über den obersten Reihen hinter der Endzone. Kein Platz fällt dafür weg.
+
+| Geschoss | Räume |
+|---|---|
+| 1 (unten) | Fernsehkabine in der Achse des Felds, 6 Radiokabinen, 2 Regieräume, 4 Räume für Trainerstab und Technik, 8 Logen |
+| 2 | Pressetribüne mit 142 Plätzen, 22 Logen |
+| 3 | 36 Logen |
+| 4 (oben) | Club, 32 Logen |
+
+Zusammen sind es 98 Logen, mit dem Club 1.690 Plätze. Sie zählen in den 67.766 nicht mit. Von allen Plätzen sieht man die Endlinie, in der zweiten Reihe oben nur knapp.
+
+## Videowand *(Entwurf)*
+262 m lang, in der Mitte 15,7 m hoch, rund 2.970 m². Zum Vergleich: Die beiden Wände in Jacksonville, bei ihrer Einweihung 2014 die größten der Welt, haben je rund 2.000 m². 97 % der Plätze auf den Tribünen sehen mindestens die Hälfte der Wand unter einem brauchbaren Winkel. Die Inhalte in der 3D-Ansicht sind Platzhalter.
+
 ## Plätze *(Entwurf)*
 | Teil | Reihen | Sitze |
 |---|---|---|
@@ -70,11 +103,14 @@ Von oben ist das Stadion ein genauer Kreis mit 240 m Durchmesser. Innen folgen d
 
 ## Grenzen
 - **Steilheit:** In Deutschland dürfen Stufen höchstens 19 cm hoch sein (Wert aus der Notiz zum Fußballstadion übernommen). Dort ginge es nur bis rund 35°.
-- **Höhe:** Von den obersten Reihen der Längsseiten sind es 88 Reihen bis ganz nach unten. Aufzüge und Rolltreppen zu den oberen Umläufen fehlen noch.
+- **Höhe:** Von den obersten Reihen der Längsseiten sind es 88 Reihen bis ganz nach unten. Zum oberen Umlauf führen Rolltreppen und Aufzüge.
 - **Vordere Reihen:** Die erste Reihe liegt 0,9 m über dem Rasen. Wer vor der Bankzone sitzt, schaut teilweise gegen stehende Spieler. Höher ginge es nur mit steileren Reihen oder mehr Abstand.
 - **Regelbuch:** Fließtext und Plan der NFL nennen für die Sperrlinie an den Seiten verschiedene Maße (6 und 9 Fuß hinter dem weißen Rand). Mit 4,7 m reicht der Platz auch beim größeren Maß bis zur Linie, danach bleiben aber nur rund 10 cm.
-- **Noch nicht gebaut:** Mannschaftsbänke, Spielertunnel und Zufahrt aufs Feld, Treppen vom Gelände zu den beiden oberen Umläufen, Fassade, Flutlicht, Videowände, Kabinen und alle Räume unter den Rängen.
-- **Fluchtwege, Statik und Grundwasser** sind nicht gerechnet.
+- **Kommentatoren hinter der Endzone:** Üblich ist die Mittellinie. Von hier sieht man das Spiel der Länge nach, der Raumgewinn ist schwerer abzulesen.
+- **Unter der Videowand:** Wer in der Endzone direkt darunter sitzt, sieht die Wand nicht. Dort fehlt eine zweite Anzeige, zum Beispiel ein LED-Band am Logenbau.
+- **Fluchtwege des Logenbaus:** Die 5 Treppen reichen nur nach der US-Regel für Tribünen im Freien (nötig 3,9 m, gebaut 4,75 m). Für geschlossene Räume wären 14,5 m nötig.
+- **Noch nicht gebaut:** Mannschaftsbänke, Spielertunnel und Zufahrt aufs Feld, Fassade, Flutlicht, Umkleiden, Toiletten, Küchen und alle Räume unter den Rängen.
+- **Statik, Wind auf die Videowand, Laufwege und Grundwasser** sind nicht gerechnet.
 - **Farben:** Das Grün der Sitze ist ein Platzhalter.
 
 ## Reale Vorbilder
@@ -94,6 +130,9 @@ Nur zur Inspiration, nichts ist nachgebaut.
 - [Sightline (Wikipedia)](https://en.wikipedia.org/wiki/Sightline_(architecture)): C-Werte 60, 90 und 120 mm
 - [FIFA Stadium Guidelines, Sitz- und Stehplätze](https://publications.fifa.com/fr/football-stadiums-guidelines/technical-guideline/stadium-guidelines/seating-and-standing-areas): Sitzbreite 50 cm, Reihentiefe 80 cm, rund 28 Sitze zwischen zwei Treppen
 - [Coliseum (USC)](https://usctrojans.com/sports/2017/8/15/coliseum-overview), [Lambeau Field](https://en.wikipedia.org/wiki/Lambeau_Field), [Ohio Stadium](https://en.wikipedia.org/wiki/Ohio_Stadium), [Beaver Stadium](https://en.wikipedia.org/wiki/Beaver_Stadium)
+- [Bayerische Versammlungsstättenverordnung, § 7](https://www.gesetze-bayern.de/Content/Document/BayVStaettV-7): 1,20 m Breite je 600 Personen im Freien und in Sportstadien
+- [US-Baurecht, Fassung Massachusetts, 1028.6](https://regulations.justia.com/states/massachusetts/780-cmr/chapter-10/section-1028/subsection-1028-6): 2 mm Treppenbreite je Person im Freien. Die Werte für geschlossene Räume (7,6 mm) und für Treppen außerhalb der Ränge (Stufe höchstens 17,8 cm) sind aus dem Gedächtnis angesetzt.
+- [Videowände in Jacksonville](https://www.sportsvideo.org/2014/07/22/jacksonville-jaguars-to-unveil-worlds-largest-hd-video-displays-from-daktronics/): 60 × 362 Fuß je Wand
 - [US-Norm ADA, Abschnitt 221.2.1.1](https://www.corada.com/documents/2010ADAStandards/221-2-1-1): 36 Rollstuhlplätze plus einer je 200 Plätze über 5.000, hier also 350
 
 ## Offene Fragen
