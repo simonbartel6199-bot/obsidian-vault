@@ -7,7 +7,7 @@ dokumentart: arbeit
 
 | Welt | Gags für die Leserschaft | Späße zwischen Figuren | Scherznamen | davon vergeben |
 |---|---|---|---|---|
-| Firbrook II | 27 | 35 | 58 | 46 |
+| Firbrook II | 28 | 35 | 58 | 46 |
 | Firbrook | 36 | 38 | 55 | 43 |
 
 ## Running Gags für die Leserschaft
@@ -268,6 +268,16 @@ dokumentart: arbeit
 **Formel.** Beschriftet Levi Keogh seine leere Kiste für eine neue Begeisterung, steht am nächsten Morgen wieder eine leere daneben.
 
 **Wo.** Netzgasse 31, in Levis Kammer, am Anfang einer neuen Begeisterung; [[Hausbuch_Netzgasse_31 II|Hausbuch Netzgasse 31]].
+
+#### Henriks Partnerin
+
+*Firbrook II · [[Running_Gags_Firbrook II#28 · Henriks Partnerin|Quelle]]*
+
+*(Entwurf)*
+
+**Formel.** Henrik Jacobsen lebt seit Jahren mit seiner Partnerin zusammen, und noch nie hat jemand sie gesehen. Sie ist gerade gegangen, kommt gleich nach oder lässt grüßen. Was man findet, sind Spuren: eine Jacke, eine halb volle Tasse, ein leerer Kuchenteller.
+
+**Wo.** Überall, wo Henrik ist, vor allem auf der Hauptwache und bei ihm in Kirchacker; [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile · Umfeld Simon Bartel]].
 
 ### Firbrook · Leserschaft
 
