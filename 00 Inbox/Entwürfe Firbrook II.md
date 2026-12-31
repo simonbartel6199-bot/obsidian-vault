@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**32 Entwürfe, 59 offene Punkte in 14 Dateien.**
+**30 Entwürfe, 55 offene Punkte in 13 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -86,19 +86,6 @@ dokumentart: arbeit
 | III · Wesen | 143 | offen | *(offen)* |
 | V · Herkunft und Familie | 151 | offen | *(offen)* |
 
-## Bände/Hausbuch_Netzgasse_31.md (8)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Steckbrief | 20 | Entwurf | *(Entwurf)* |
-| Steckbrief | 25 | offen | / **Wohnfläche** / *(offen)* / |
-| Steckbrief | 27 | offen | / **Zimmerzahl** / *(offen)* / |
-| 1 · Grundstück | 38 | Entwurf | *(Entwurf)* |
-| 2 · Architektur | 60 | Entwurf | *(Entwurf)* |
-| 3 · Grundriss und Flächenübersicht | 82 | offen | *(offen)* |
-| 4 · Räume im Detail | 86 | offen | *(offen)* |
-| 5 · Garten | 90 | offen | *(offen)* |
-
 ## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (6)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -129,6 +116,14 @@ dokumentart: arbeit
 | 3 · Wohnorte | 48 | offen | / Élianne Beauchamp / Ghislainestraße 23 / Gartenfeld, Dachwohnung in einem Backsteinhaus, zusammen mit ihrem Bruder Mathys / *(offen)* / |
 | 4 · Wege | 52 | offen | *(offen)* |
 
+## Bände/Hausbuch_Netzgasse_31.md (3)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 3 · Grundriss und Flächenübersicht | 76 | Entwurf | *(Entwurf)* |
+| 4 · Räume im Detail | 128 | offen | *(offen)* |
+| 5 · Garten | 132 | offen | *(offen)* |
+
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -155,12 +150,6 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | VI · Wohnen | 151 | offen | **Adresse.** Turoldgasse 9. **Grundriss** *(offen)* |
-
-## Bände/Vollprofil_Levi_Keogh.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| VI · Wohnen | 144 | offen | **Adresse.** Netzgasse 31. **Grundriss** *(offen)* |
 
 ## Bände/Vollprofil_Simon_Bartel.md (1)
 
