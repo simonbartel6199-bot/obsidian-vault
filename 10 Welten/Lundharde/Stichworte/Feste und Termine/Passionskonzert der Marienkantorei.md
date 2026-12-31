@@ -3,7 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: []
-wann: "Passionszeit"
+wann: "Beweglich, Palmsonntag"
 quelle: ["Jahrbuch_Reetum"]
 tags: [lundharde, stichwort, fest, entwurf]
 ---
@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Passionszeit
+Beweglich, Palmsonntag
 
 ## Stichworte
 - Marienkirche · Marienkantorei · beweglich
@@ -21,4 +21,4 @@ Passionszeit
 - [[Reetum]] · [[Marienkantorei]]
 
 ## Fundstellen
-- [[Jahrbuch_Reetum#März]]
+- [[Jahrbuch_Reetum#April]]

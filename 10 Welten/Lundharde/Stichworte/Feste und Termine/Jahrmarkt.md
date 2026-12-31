@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. Wochenende im September
 
 ## Stichworte
-- Markt und Bahnhofsvorplatz · formelbasiert · vier Tage, der größte Rummel des Kreises
+- Markt und Bahnhofsvorplatz · formelbasiert · vier Tage, der größte Rummel der Stadt
 
 ## Verbunden mit
-- [[Reetum]] · [[Am Sande (Nesborg)]]
+- [[Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#September]]
