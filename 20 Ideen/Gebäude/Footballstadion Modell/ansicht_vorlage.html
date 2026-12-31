@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Footballstadion in 3D</title>
-<meta name="claude:search" content="3D-Modell eines American-Football-Stadions zum Drehen und Begehen: eine kreisrunde, steile Betonschüssel ohne Dach mit rund 68.000 grünen Sitzen bis dicht ans Spielfeld, Logenbau auf der einen und Videowand auf der anderen Schmalseite. Per Tippen setzt man sich auf einen beliebigen Platz. Dazu Publikum, Schnitt und Blickpunkte vom Feld bis zur obersten Reihe.">
+<meta name="claude:search" content="3D-Modell eines American-Football-Stadions zum Drehen und Begehen: eine kreisrunde, steile Betonschüssel ohne Dach mit rund 68.000 grünen Sitzen bis dicht ans Spielfeld, Logenbau mit LED-Schirm auf der einen und Videowand auf der anderen Schmalseite. Per Tippen setzt man sich auf einen beliebigen Platz. Dazu Publikum, Schnitt und Blickpunkte vom Feld bis zur obersten Reihe.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
 *{box-sizing:border-box}html,body{height:100%}
@@ -41,9 +41,11 @@ const sitz=(p,z,text)=>({p,z,text}),frei=(p,z,text)=>({p,z,text,frei:1});
 const BL={
  'Aus der Luft':frei([165,150,185],[0,10,0],`Außen ein genauer Kreis, innen Ränge bis dicht ans Feld: ${zahl(Z.summe)} Plätze ohne Dach. Tippe auf einen Platz, um dich dorthin zu setzen.`),
  'Videowand':sitz(O.wandblick,[-119,38,0],`Die Videowand füllt die Senke hinter der Endzone: ${zahl(Z.wand[0])}\u00a0m lang, bis ${zahl(Z.wand[1],1)}\u00a0m hoch. Oben schließt sie gerade mit den Längsseiten ab.`),
- 'Logen':frei([-5,62,42],[108,46,-4],`Der Logenbau gegenüber: ${Z.raeume.loge} Logen, unten in der Mitte Fernsehen, Radio und Regie.`),
+ 'Logen':frei([-5,62,42],[108,46,-4],`Der LED-Schirm füllt die volle Höhe des Logenbaus und teilt die ${Z.raeume.loge} Logen in zwei Hälften.`),
+ 'Unter der Videowand':sitz(O.schirmblick,[112,30,0],`Von hier sieht man die Videowand nicht, dafür gegenüber den LED-Schirm, ${zahl(Z.schirm[0])}\u00a0m breit und ${zahl(Z.schirm[1],1)}\u00a0m hoch.`),
  'In der Loge':sitz(O.loge,[20,0,0],'In einer Loge im dritten Geschoss, zweite Sitzreihe. Gegenüber die Videowand.'),
- 'Kommentatorenkabine':sitz(O.kabine,[0,0,0],'In der Fernsehkabine, genau in der Achse des Felds.'),
+ 'Kommentatoren':frei([12,66,-62],O.riegel,`Die Kommentatoren sitzen an der Längsseite, wo sonst die obersten vier Reihen wären. Oben bleibt der Rand gerade.`),
+ 'Kommentatorenkabine':sitz(O.kabine,[0,0,0],'In der Fernsehkabine, genau an der Mittellinie.'),
  'Aufgänge':frei([112,G+34,-178],[48,G+17,-100],`${Z.aufgaenge.treppe} Treppenhäuser und ${Z.aufgaenge.lift} Aufzugsgruppen führen rundherum auf die Umläufe.`),
  'Rolltreppen':sitz(O.stiege,O.stiegeziel,'Unter der Längsseite: Rolltreppen führen in zwei Zügen auf den mittleren und den oberen Umlauf.'),
  'Von oben':frei([0,1300,3],[0,0,0],`Von oben ganz rund, ${zahl(Z.durchmesser)}\u00a0m im Durchmesser. Die inneren Reihen folgen dem Feld, außen schneidet der Kreis sie ab.`),
@@ -103,18 +105,19 @@ function schnitt(){const g=new THREE.Group(),x=1.44,bild=(p,f)=>{const m=new THR
  for(const s of [-1,1]){const p=[[s*B,-.1]];const N=Math.min(HO.length,Math.floor(F.tiefe/F.reihe));HO.slice(0,N).forEach((h,i)=>p.push([s*(B+i*F.reihe),h],[s*(B+(i+1)*F.reihe),h]));p.push([s*(B+F.tiefe),HO[N-1]],[s*(B+F.tiefe),HO[N-1]-.55]);for(let i=N-1;i>0;i-=3)p.push([s*(B+(i+1)*F.reihe),HO[i]-.55]);bild(p,'#5b5e60')}
  g.visible=false;S.add(g);schnittBild=g}
 // ---------- Videowand: eine gebogene Sichel; das Bild ist über Länge und Höhe gelegt, der gebogene Rand schneidet es unten ab
-function videowand(){const W=4096,H=512,k=document.createElement('canvas');k.width=W;k.height=H;const t=new THREE.CanvasTexture(k);t.encoding=THREE.sRGBEncoding;t.anisotropy=R.capabilities.getMaxAnisotropy();
- const p=F.wand,l=[0];for(let i=1;i<p.length;i++)l.push(l[i-1]+Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]));const L=l[l.length-1],y0=Math.min(...p.map(q=>q[2])),h=F.oben-y0,po=[],uv=[],ix=[];
+function videowand(p,W,bilder){const H=512,k=document.createElement('canvas');k.width=W;k.height=H;const t=new THREE.CanvasTexture(k);t.encoding=THREE.sRGBEncoding;t.anisotropy=R.capabilities.getMaxAnisotropy();
+ const l=[0];for(let i=1;i<p.length;i++)l.push(l[i-1]+Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]));const L=l[l.length-1],y0=Math.min(...p.map(q=>q[2])),h=F.oben-y0,po=[],uv=[],ix=[];
  p.forEach(([x,z,y],i)=>{const u=l[i]/L;po.push(x,Math.min(F.oben,y+.12),z,x,F.oben-.1,z);uv.push(u,(y-y0)/h,u,1);if(i)ix.push(2*i-2,2*i-1,2*i,2*i-1,2*i+1,2*i)});
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(po,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(ix);S.add(new THREE.Mesh(g,new THREE.MeshBasicMaterial({map:t,side:THREE.DoubleSide,fog:false})));
  let seite=0;const mal=()=>{const c=k.getContext('2d');c.setTransform(1,0,0,1,0,0);const v=c.createLinearGradient(0,0,W,0);v.addColorStop(0,'#1d5a4a');v.addColorStop(.3,'#0a1c22');v.addColorStop(.7,'#0a1c22');v.addColorStop(1,'#1d5a4a');c.fillStyle=v;c.fillRect(0,0,W,H);
   c.setTransform(W/L,0,0,H/h,W/2,0);const s=(x,y,g,t,f='#fff',a='center')=>{c.fillStyle=f;c.font=`700 ${g}px Barlow,Arial,sans-serif`;c.textAlign=a;c.fillText(t,x,y)};
   c.fillStyle='#f2c230';c.fillRect(-L/2,0,L,.35);
-  if(seite===0){s(-32,3.6,2.4,'HEIM','#a9d8c8');s(-32,13,10.5,'21');s(32,3.6,2.4,'GAST','#e9b9a4');s(32,13,10.5,'17');s(0,5.4,4.6,'12:47');s(0,8.4,2.2,'3. VIERTEL','#f2c230');s(0,12.2,2.8,'2. & 7');s(0,14.8,1.8,'AN DER 34','#a9d8c8');
-   for(const [m,z] of [[-68,['PASSYARDS  214 : 188','LAUFYARDS  96 : 71','BALLBESITZ  24:10']],[68,['QUARTERBACK  18 / 25','LÄUFE  14 FÜR 63','FÄNGE  7 FÜR 102']]])z.forEach((q,i)=>s(m,3.8+i*3,2.1,q))}
-  else{s(0,11,10,'TOUCHDOWN','#f2c230');for(const x of [-62,62])s(x,8,6,'HEIM','#fff')}
-  for(const x of [-104,104])s(x,3,1.9,'WILLKOMMEN','#fff');t.needsUpdate=true;male()};
+  bilder[seite](s,c);t.needsUpdate=true;male()};
  mal();if(document.fonts)document.fonts.load('700 20px Barlow').then(mal).catch(()=>{});setInterval(()=>{if(!document.hidden){seite=1-seite;mal()}},12000)}
+const statistik=[['PASSYARDS  214 : 188','LAUFYARDS  96 : 71','BALLBESITZ  24:10'],['QUARTERBACK  18 / 25','LÄUFE  14 FÜR 63','FÄNGE  7 FÜR 102']];
+const gross=[s=>{s(-32,3.6,2.4,'HEIM','#a9d8c8');s(-32,13,10.5,'21');s(32,3.6,2.4,'GAST','#e9b9a4');s(32,13,10.5,'17');s(0,5.4,4.6,'12:47');s(0,8.4,2.2,'3. VIERTEL','#f2c230');s(0,12.2,2.8,'2. & 7');s(0,14.8,1.8,'AN DER 34','#a9d8c8');statistik.forEach((z,k)=>z.forEach((q,i)=>s(k?68:-68,3.8+i*3,2.1,q)));for(const x of [-104,104])s(x,3,1.9,'WILLKOMMEN')},
+ s=>{s(0,11,10,'TOUCHDOWN','#f2c230');for(const x of [-62,62])s(x,8,6,'HEIM');for(const x of [-104,104])s(x,3,1.9,'WILLKOMMEN')}];
+const mitte=[s=>{s(-10,3.2,2.3,'HEIM','#a9d8c8');s(-10,9.8,7.6,'21');s(10,3.2,2.3,'GAST','#e9b9a4');s(10,9.8,7.6,'17');s(0,5.6,3.1,'12:47');s(0,8.6,1.5,'3. VIERTEL','#f2c230');s(0,12.6,2.3,'2. & 7 AN DER 34','#f2c230');s(0,14.8,1.5,statistik[0][0])},s=>{s(0,7.4,4.9,'TOUCHDOWN','#f2c230');s(0,12.6,3.6,'HEIM')}];
 // ---------- Steuerung
 function groesse(){const w=el.clientWidth||innerWidth,h=el.clientHeight||innerHeight;R.setSize(w,h);C.aspect=w/h;C.updateProjectionMatrix();male()}
 function setze(b,ausrichten){const p=V(...b.p),z=V(...b.z);schnittBild.visible=wahl==='Schnitt';R.clippingPlanes=wahl==='Schnitt'?[new THREE.Plane(V(-1,0,0),1.5)]:[];
@@ -137,7 +140,7 @@ K.addEventListener('change',()=>{if(dichte<VOLL&&R.getPixelRatio()!==dichte)R.se
 for(const n in BL)$('bp').append(new Option(n,n));{const o=new Option('Dein Platz','Dein Platz');o.id='dp';o.hidden=true;o.disabled=true;$('bp').append(o)}
 $('bp').onchange=e=>blick(e.target.value);$('pu').onclick=()=>{volk=!volk;publikum();$('pu').textContent='Publikum: '+(volk?'an':'aus');$('pu').setAttribute('aria-pressed',volk);male()};
 addEventListener('resize',()=>{groesse();if(modell&&wahl==='Von oben')blick(wahl)});
-rasen();gelaende();schnitt();plaetze();videowand();groesse();
+rasen();gelaende();schnitt();plaetze();videowand(F.wand,4096,gross);videowand(F.schirm,1024,mitte);groesse();
 const roh=atob("@@GLB@@"),a=new Uint8Array(roh.length);for(let i=0;i<roh.length;i++)a[i]=roh.charCodeAt(i);
 new THREE.GLTFLoader().parse(a.buffer,'',g=>{modell=g.scene;modell.traverse(o=>{if(!o.isMesh)return;const n=o.material.name;o.name=n;o.material=new THREE.MeshPhongMaterial({color:o.material.color,flatShading:true,side:THREE.DoubleSide,shininess:4,specular:0x080808});if(n==='glas'){o.material.transparent=true;o.material.opacity=.28;o.material.depthWrite=false;o.material.shininess=60;o.material.specular.set(0x445055)}o.castShadow=!['treppe','stoss','glas'].includes(n);o.receiveShadow=true});S.add(modell);R.shadowMap.needsUpdate=true;blick(wahl);window.fertig=true},e=>{txt.textContent='Das Modell konnte nicht geladen werden.'});
 window.pruef={blick,R,C,bloecke};

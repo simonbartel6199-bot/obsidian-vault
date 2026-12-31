@@ -22,8 +22,10 @@ tags: [idee]
 
 „Bau einmal alle Aufgänge auf die Umläufe. Auf die eine Seite kommen die Logen, Kommentatorenkabinen etc. Sie soll exakt harmonisch in die Form eingefügt werden und darf nicht höher als die Tribünen sein. Auf die andere Seite kommt eine riesige Videowand, die harmonisch die Lücke zwischen den Tribünen schließt und so die geschwungene Tribüne gerade macht“ (Simon, 31.12.2026)
 
+„Ja. Genau in die Mitte des Logenbaus. Es soll die volle Höhe des Logenbaus ausfüllen und die Logen in zwei Hälften teilen. Die Kommentatoren wandern auf eine der beiden längsgeraden und nehmen da 4 vertikale Sitzreihen auf einem Fünftel der Seite ein, um den geraden Abschluss oben zu behalten“ (Simon, 31.12.2026, auf die Frage nach einem LED-Band für die Plätze unter der Videowand)
+
 ## Stand
-Fest ist, was oben in Simons Worten steht. Mit 67.766 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau und Videowand. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
+Fest ist, was oben in Simons Worten steht. Mit 67.554 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau und Videowand. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
 
 3D-Ansicht: [Footballstadion in 3D](https://claude.ai/artifact/UGogtUW82KsXkbNtv2wdSr) (privat, nur mit Simons Konto). Wer dort auf einen Platz tippt, sitzt darauf.
 
@@ -63,26 +65,35 @@ Der untere Umlauf liegt auf Höhe des Geländes. Zum mittleren sind es 16,7 m, z
 | Treppenhäuser, Läufe 2,40 m breit | 36, davon 12 bis ganz oben | mittleren und oberen Umlauf |
 | Rolltreppen, je drei nebeneinander | 6 Bänke, je in zwei Zügen | mittleren und oberen Umlauf |
 | Aufzugsgruppen mit je zwei Kabinen | 10, davon 4 bis ganz oben | mittleren und oberen Umlauf |
+| Glasaufzüge mit je zwei Kabinen | 2 | beide Terrassen, einer davon zu den Kommentatoren |
 | Aufzugsgruppen mit je drei Kabinen | 2 | Logenbau |
 | Treppen, 95 cm breit | 5 | Logenbau |
 
 - **Lage:** Jedes Treppenhaus steht zwischen zwei Betonrahmen. Kein Aufgang ragt über die Kante der Umläufe hinaus, von oben bleibt der Kreis rund.
-- **Breite:** Für die 32.700 Plätze über dem mittleren und oberen Umlauf sind nach deutscher Regel 65,4 m Treppenbreite nötig, nach US-Regel 66,4 m. Gebaut sind 86,4 m, Rolltreppen nicht mitgezählt.
+- **Breite:** Für die 32.488 Plätze über dem mittleren und oberen Umlauf sind nach deutscher Regel 65,0 m Treppenbreite nötig, nach US-Regel 66,0 m. Gebaut sind 86,4 m, Rolltreppen nicht mitgezählt.
 
 ## Logenbau *(Entwurf)*
-Vier Geschosse, 9 m tief, über den obersten Reihen hinter der Endzone. Kein Platz fällt dafür weg.
+Vier Geschosse, 9 m tief, über den obersten Reihen hinter der Endzone. In der Mitte steht ein LED-Schirm, 32 m breit und mit 15,7 m so hoch wie der ganze Bau. Er teilt die Logen in zwei gleiche Hälften. Hinter ihm bleiben Räume ohne Fenster, zum Beispiel für Küchen und Lager; der Flur an der Rückseite verbindet beide Hälften.
 
-| Geschoss | Räume |
+| Geschoss | Räume neben dem Schirm |
 |---|---|
-| 1 (unten) | Fernsehkabine in der Achse des Felds, 6 Radiokabinen, 2 Regieräume, 4 Räume für Trainerstab und Technik, 8 Logen |
-| 2 | Pressetribüne mit 142 Plätzen, 22 Logen |
-| 3 | 36 Logen |
-| 4 (oben) | Club, 32 Logen |
+| 1 (unten) | nur Logen |
+| 2 | Presse mit 140 Plätzen, je zur Hälfte links und rechts, dazu Logen |
+| 3 | nur Logen |
+| 4 (oben) | Club, je zur Hälfte links und rechts, dazu Logen |
 
-Zusammen sind es 98 Logen, mit dem Club 1.690 Plätze. Sie zählen in den 67.766 nicht mit. Von allen Plätzen sieht man die Endlinie, in der zweiten Reihe oben nur knapp.
+Zusammen sind es 86 Logen, mit dem Club 1.524 Plätze. Sie zählen in den 67.554 nicht mit. Von allen Plätzen sieht man die Endlinie, in der zweiten Reihe oben nur knapp.
+
+## Kommentatoren *(Entwurf)*
+Sie sitzen oben an einer Längsseite, genau an der Mittellinie. Der Riegel ersetzt dort die obersten vier Reihen (85 bis 88) auf 22 m, einem Fünftel der Länge der obersten Reihe. Oben schließt er genau mit dem Rand ab.
+
+- **Vorn am Glas:** eine Fernsehkabine, zwei Radiokabinen und zwei Räume für die Trainerstäbe, zusammen 20 Plätze.
+- **Dahinter:** Regie, Spielleitung und Technik.
+- **Sicht:** Über stehende Zuschauer davor sieht man bis zur nahen Seitenlinie, mit 14 cm Luft.
+- **Zugang:** Ein Glasaufzug führt vom Gelände auf die Terrasse, dahinter bleiben 2,6 m Durchgang. Die andere Terrasse hat auch einen.
 
 ## Videowand *(Entwurf)*
-262 m lang, in der Mitte 15,7 m hoch, rund 2.970 m². Zum Vergleich: Die beiden Wände in Jacksonville, bei ihrer Einweihung 2014 die größten der Welt, haben je rund 2.000 m². 97 % der Plätze auf den Tribünen sehen mindestens die Hälfte der Wand unter einem brauchbaren Winkel. Die Inhalte in der 3D-Ansicht sind Platzhalter.
+262 m lang, in der Mitte 15,7 m hoch, rund 2.970 m². Zum Vergleich: Die beiden Wände in Jacksonville, bei ihrer Einweihung 2014 die größten der Welt, haben je rund 2.000 m². 97 % der Plätze auf den Tribünen sehen mindestens die Hälfte der Wand unter einem brauchbaren Winkel. Für die übrigen, vor allem direkt darunter, gibt es den LED-Schirm gegenüber. Eines von beiden sieht jeder geprüfte Platz (jeder elfte). Die Inhalte in der 3D-Ansicht sind Platzhalter.
 
 ## Plätze *(Entwurf)*
 | Teil | Reihen | Sitze |
@@ -90,13 +101,13 @@ Zusammen sind es 98 Logen, mit dem Club 1.690 Plätze. Sie zählen in den 67.766
 | Unten, rundherum | 1 bis 20 | 12.702 |
 | Mitte, rundherum | 21 bis 46 | 22.178 |
 | Oben, hinter den Endzonen bis Reihe 63 | 47 bis 72 | 24.909 |
-| Ganz oben, nur an den Längsseiten | 73 bis 88 | 7.598 |
+| Ganz oben, nur an den Längsseiten | 73 bis 88 | 7.386 |
 | Rollstuhlplätze | an den Umläufen | 379 |
-| **Zusammen** | | **67.766** |
+| **Zusammen** | | **67.554** |
 
 - **Steigung:** Unten beginnt sie mit 29° und wächst bis auf 39,2°. Im Mittel sind es an den Längsseiten 37,3° und hinter den Endzonen 36,5°, im ersten Entwurf waren es 32°. Steiler geht es nicht: Die Treppen haben Stufen von 22,8 cm Höhe und 28 cm Tiefe, das US-Baurecht erlaubt höchstens 22,9 cm, und auch das nur, wenn die Sicht es braucht.
 - **Sicht:** Der C-Wert sagt, wie weit man über den Kopf des Vordermanns hinwegsieht. Er liegt überall bei mindestens 82 mm und im Median bei 122 mm, 96 % der geprüften Stellen erreichen die empfohlenen 90 mm. Im ersten Entwurf waren es 60 mm und 80 mm.
-- **Entfernung:** im Mittel 94 m bis zur Feldmitte, vom weitesten Platz 132 m.
+- **Entfernung:** im Mittel 93 m bis zur Feldmitte, vom weitesten Platz 132 m.
 - **Zugänge:** 110 Zugänge auf drei Höhen. Zwischen zwei Treppen liegen höchstens 28 Sitze. Wo der Kreis eine Reihe abschneidet und nur an einer Seite eine Treppe liegt, sind es höchstens 14.
 - **Handläufe:** Auf den steilen Treppen steht in der Mitte ein Handlauf.
 - **Im Boden:** Der Rasen liegt 11,2 m unter dem Gelände. So geht es ebenerdig auf den unteren Umlauf.
@@ -106,9 +117,8 @@ Zusammen sind es 98 Logen, mit dem Club 1.690 Plätze. Sie zählen in den 67.766
 - **Höhe:** Von den obersten Reihen der Längsseiten sind es 88 Reihen bis ganz nach unten. Zum oberen Umlauf führen Rolltreppen und Aufzüge.
 - **Vordere Reihen:** Die erste Reihe liegt 0,9 m über dem Rasen. Wer vor der Bankzone sitzt, schaut teilweise gegen stehende Spieler. Höher ginge es nur mit steileren Reihen oder mehr Abstand.
 - **Regelbuch:** Fließtext und Plan der NFL nennen für die Sperrlinie an den Seiten verschiedene Maße (6 und 9 Fuß hinter dem weißen Rand). Mit 4,7 m reicht der Platz auch beim größeren Maß bis zur Linie, danach bleiben aber nur rund 10 cm.
-- **Kommentatoren hinter der Endzone:** Üblich ist die Mittellinie. Von hier sieht man das Spiel der Länge nach, der Raumgewinn ist schwerer abzulesen.
-- **Unter der Videowand:** Wer in der Endzone direkt darunter sitzt, sieht die Wand nicht. Dort fehlt eine zweite Anzeige, zum Beispiel ein LED-Band am Logenbau.
-- **Fluchtwege des Logenbaus:** Die 5 Treppen reichen nur nach der US-Regel für Tribünen im Freien (nötig 3,9 m, gebaut 4,75 m). Für geschlossene Räume wären 14,5 m nötig.
+- **Kommentatoren:** Ihr Boden liegt gut 1 m tiefer als die Terrasse dahinter. Stufen und ein stufenloser Zugang in den Riegel fehlen noch.
+- **Fluchtwege des Logenbaus:** Die 5 Treppen reichen nur nach der US-Regel für Tribünen im Freien (nötig 3,4 m, gebaut 4,75 m). Für geschlossene Räume wären 12,7 m nötig.
 - **Noch nicht gebaut:** Mannschaftsbänke, Spielertunnel und Zufahrt aufs Feld, Fassade, Flutlicht, Umkleiden, Toiletten, Küchen und alle Räume unter den Rängen.
 - **Statik, Wind auf die Videowand, Laufwege und Grundwasser** sind nicht gerechnet.
 - **Farben:** Das Grün der Sitze ist ein Platzhalter.
@@ -133,7 +143,7 @@ Nur zur Inspiration, nichts ist nachgebaut.
 - [Bayerische Versammlungsstättenverordnung, § 7](https://www.gesetze-bayern.de/Content/Document/BayVStaettV-7): 1,20 m Breite je 600 Personen im Freien und in Sportstadien
 - [US-Baurecht, Fassung Massachusetts, 1028.6](https://regulations.justia.com/states/massachusetts/780-cmr/chapter-10/section-1028/subsection-1028-6): 2 mm Treppenbreite je Person im Freien. Die Werte für geschlossene Räume (7,6 mm) und für Treppen außerhalb der Ränge (Stufe höchstens 17,8 cm) sind aus dem Gedächtnis angesetzt.
 - [Videowände in Jacksonville](https://www.sportsvideo.org/2014/07/22/jacksonville-jaguars-to-unveil-worlds-largest-hd-video-displays-from-daktronics/): 60 × 362 Fuß je Wand
-- [US-Norm ADA, Abschnitt 221.2.1.1](https://www.corada.com/documents/2010ADAStandards/221-2-1-1): 36 Rollstuhlplätze plus einer je 200 Plätze über 5.000, hier also 350
+- [US-Norm ADA, Abschnitt 221.2.1.1](https://www.corada.com/documents/2010ADAStandards/221-2-1-1): 36 Rollstuhlplätze plus einer je 200 Plätze über 5.000, hier also 349
 
 ## Offene Fragen
 - Wie heißt das Stadion, und in welcher Stadt oder Welt steht es?
