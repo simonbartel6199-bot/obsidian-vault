@@ -41,6 +41,8 @@ Ein alter Bergahorn mit Bank am Ende des Bootswegs an der Firwater im Außengebi
 - [[Buch_der_kleinen_Vereine II|Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine II#Laufclub Wiek|Buch_der_kleinen_Vereine › Laufclub Wiek]]
   - [[Buch_der_kleinen_Vereine II#Angelverein Firwater|Buch_der_kleinen_Vereine › Angelverein Firwater]]
+- [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile_Umfeld_Simon_Bartel]]
+  - [[Kurzprofile_Umfeld_Simon_Bartel II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Simon_Bartel › IV · Beruf und Alltag]]
 - [[Natur-und-Klimaband II|Natur-und-Klimaband]]
   - [[Natur-und-Klimaband II#2.5 Schutzgebiete|Natur-und-Klimaband › 2.5 Schutzgebiete]]
 - [[Terminkalender II|Terminkalender]]

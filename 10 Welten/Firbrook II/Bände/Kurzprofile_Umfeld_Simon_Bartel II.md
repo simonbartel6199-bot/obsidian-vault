@@ -233,19 +233,27 @@ Im Alltag trägt sie Jeans mit hoher Taille und weitem Bein, eng anliegende Ripp
 
 Maïka ist ruhig, geduldig und so ausgeglichen, dass andere neben ihr zur Ruhe kommen; vor ihrer dritten Klasse wird sie nie laut. Ihr Widerspruch: Vor dreißig Kindern erzählt sie mit zehn Stimmen, vor drei Erwachsenen der Gemeinde bekommt sie kein Wort heraus, und die Abkündigungen überlässt sie immer anderen. Ihr Wunsch: das alte Boot aus dem Schuppen hinter ihrem Haus, eines von 1927, wieder flottzumachen und einmal damit auf die Firwater zu fahren.
 
+Wird es eng, spricht sie noch leiser und noch langsamer und fängt gleichzeitig an, Aufgaben zu verteilen. Beides zusammen macht alle um sie herum nervös. Drei Leute holen dann dasselbe, einer steht mit einer Leiter da und weiß nicht, wofür, und am Ende ist trotzdem alles fertig, meistens anders als geplant.
+
+Manchmal zweifelt sie selbst an dem, was sie sonntags erzählt. Das weiß nur Simon. Dass es ihr abends in dem kleinen Haus oft zu still ist, weiß auch er nicht. Sie sagt, sie genieße die Ruhe, und lässt in der Küche das Radio laufen.
+
 ### IV · Beruf und Alltag
 
 Maïka unterrichtet an der Grundschule Fischerwiek im Schulzentrum ([[Themenband_Bildung II|Themenband Bildung]]), eine dritte Klasse, Deutsch, Religion und Musik. Fehlt ihr für den Sonntag eine Figur, spielt Simon sie. Sonntags um halb elf hält sie den Kindergottesdienst in der weißen Kirche am Steinarplatz ([[Themenband_Kirchen_und_Glaube II#6 · Die Freie evangelische Gemeinde|Themenband Kirchen und Glaube]]). Im Dezember hilft Maïka Robin mit Caitlin Hayes beim Luciafest der Grundschule.
 
+Abends steht sie oft im Schuppen und schleift am Boot, mit einem Hörbuch im Ohr. Ist die Geschichte spannend, wird die Planke dünner, als sie sollte. Danach geht sie zum [[Wiekenahorn II|Wiekenahorn]] hinaus und schwimmt in der Firwater, auch dann noch, wenn die anderen längst Mützen tragen. Im Winter bleibt sie nur so lange drin, wie ein Weihnachtslied dauert, alle Strophen.
+
 ### V · Herkunft und Familie
 
-Maïka ist 2000 geboren, als Tochter einer Vermessungstechnikerin im Bauamt, die im Trupp von Keren Gauvin misst, und eines Dachdeckers; sie hat zwei jüngere Brüder, Zwillinge. Als Kind gehörte sie zur Nachbarschaft von Simon. Wo genau sie aufgewachsen ist und wo die Eltern heute wohnen: *(offen)*. Nach dem Abitur 2019 an den MacCorquodale-Schulen studierte Maïka Lehramt an Grundschulen außerhalb des Tals, machte 2024 den Master und danach das Referendariat an der Grundschule Fischerwiek; seit Anfang 2026 ist sie dort fest.
+Maïka ist 2000 geboren, als Tochter einer Vermessungstechnikerin im Bauamt, die im Trupp von Keren Gauvin misst, und eines Dachdeckers; sie hat zwei jüngere Brüder, Zwillinge. Aufgewachsen ist sie in der Bunten Reihe, in der Nachbarschaft von Simon. Ihre Eltern sind inzwischen nach Kirchacker gezogen. Trifft ihr Vater Simon dort auf einem Dach, ruft er ihm zu, was Maïka als Nächstes mit ihm vorhat. Nach dem Abitur 2019 an den MacCorquodale-Schulen studierte Maïka Lehramt an Grundschulen außerhalb des Tals, machte 2024 den Master und danach das Referendariat an der Grundschule Fischerwiek; seit Anfang 2026 ist sie dort fest.
 
 ### VI · Rolle im Gefüge
 
 Für Simon ist Maïka die Freundin, mit der er über Glauben reden kann, ohne dass es feierlich wird. Sie gehörte zu den Kindern, die ihn damals in die weiße Kirche mitnahmen. Heute erzählt sie dort die Geschichten, und braucht sie einen Esel, einen Drachen oder einen störrischen Propheten, spielt er ihn mit unbewegter Miene.
 
-Man begegnet ihr in ihrem Klassenzimmer, an der Netzgasse und sonntags vorn in der weißen Kirche mit der Ukulele. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Fischerwiek II|Örtliche Netz Fischerwiek]].
+Man begegnet ihr in ihrem Klassenzimmer, an der Netzgasse und sonntags vorn in der weißen Kirche mit der Ukulele. Ohne sie säße Simon sonntags auf einer Bank wie alle anderen, und kein Mensch käme auf die Idee, ihm Eselsohren aufzusetzen.
+
+Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Fischerwiek II|Örtliche Netz Fischerwiek]].
 
 ### VII · Eigenheiten
 
