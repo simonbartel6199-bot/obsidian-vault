@@ -12,18 +12,14 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Sie stellt die Leichtathleten des Kreises
+eigene Halle neben der Tribüne
 
 ## Stichworte
-- Gegründet: 1863
-- Mitglieder: 380
-- Sitz: eigene Halle neben der Tribüne des Wallstadions (R-55)
-- Training: montags und mittwochs abends
-- Karin Reck (58), Vorsitzende der Turnerschaft Reetum — war früher Leichtathletin.
-- Im Juli richtet sie das Sportfest aus
+- Gegründet 1863. 380 Mitglieder
+- Training montags und mittwochs abends
 
 ## Verbunden mit
 - [[Reetum]] · [[Karin Reck]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Turnerschaft Reetum]]
+- [[Vereinsbuch_der_Lundharde#Sport]]

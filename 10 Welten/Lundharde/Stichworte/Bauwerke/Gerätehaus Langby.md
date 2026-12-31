@@ -29,4 +29,3 @@ Baujahr: frühes 20. Jahrhundert · Stil: Backstein-Villenbau, Außendorf-Charak
 - [[Gebaeudefuehrer_der_Lundharde#K-37 · Gerätehaus Langby · B]]
 - [[Buch_der_Kreiswehren#Langby]]
 - [[Dorfbuch_Langby#Gerätehaus]]
-- [[Vereinsbuch_der_Lundharde#Feuerwehrverein Langby]]

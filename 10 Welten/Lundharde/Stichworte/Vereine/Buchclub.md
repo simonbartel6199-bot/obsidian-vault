@@ -12,15 +12,14 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Mitglieder: neun, ohne Rechtsform
+Stadtbibliothek
 
 ## Stichworte
-- Sitz: Stadtbibliothek (R-14)
-- Treffen: jeden zweiten Donnerstag in wechselnden Wohnzimmern
-- Marlene Blatt (61), Bibliothekarin — hat den Buchclub gegründet und führt ihn, wenn man es so nennen will.
+- Neun Leute, ohne Rechtsform, jeden zweiten Donnerstag in wechselnden Wohnzimmern
+- Vorsitz — wenn man es so nennen will: Marlene Blatt (61)
 
 ## Verbunden mit
 - [[Reetum]] · [[Marlene Blatt]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Buchclub]]
+- [[Vereinsbuch_der_Lundharde#Musik und Lesen]]

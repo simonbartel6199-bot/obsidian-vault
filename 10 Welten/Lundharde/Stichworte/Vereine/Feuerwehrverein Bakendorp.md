@@ -12,14 +12,13 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Mitglieder: 90
+Gerätehaus im Dorf
 
 ## Stichworte
-- Sitz: Feuerwehrhaus (K-29)
-- Nicole Duwe (39), Vorsitzende des Feuerwehrvereins Bakendorp — ist Pensionswirtin und organisiert im Januar den Grünkohlabend, von dem der Verein lebt.
+- 90 Mitglieder
 
 ## Verbunden mit
 - [[Bakendorp]] · [[Nicole Duwe]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Feuerwehrverein Bakendorp]]
+- [[Vereinsbuch_der_Lundharde#Feuerwehrverein]]

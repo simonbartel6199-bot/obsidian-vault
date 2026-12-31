@@ -18,7 +18,7 @@ Beweglich, am Tag des Sturmflutgedenkens
 - eigene, kleinere Zeremonie neben der Reetumer Hauptfeier
 
 ## Verbunden mit
-- [[Langby]] · [[Dorfverein Langby]]
+- [[Langby]]
 
 ## Fundstellen
 - [[Kreisterminkalender_der_Lundharde#02 · Langby]]

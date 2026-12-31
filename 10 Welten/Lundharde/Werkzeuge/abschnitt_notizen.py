@@ -125,20 +125,15 @@ for o, (b, k) in ORGANISATIONEN.items():
     ort = next((x for x in ORTE if x in o), "Lundharde")
     schreibe("Organisationen", "organisation", o, sw[0] if sw else o, sw[1:], [ort] + list(dict.fromkeys(leute))[:60], [f"{b}#{h}" if h else b], liegt_in=f"[[{ort}]]")
 
-# Vereine: je Verein ein Abschnitt „### Name“ mit Steckbrief (Feld | Angabe) im Vereinsbuch
-ort = None; name = None; verein = collections.OrderedDict()
+# Vereine: fett am Zeilenanfang im Vereinsbuch
+ort = None; h2 = h3 = None
 for l in T["Vereinsbuch_der_Lundharde"].split("\n"):
-    if l.startswith("## "): h2 = sauber(l[3:]); ort = next((o for o in ORTE if o in h2), "Lundharde" if "Kreisweite" in h2 else None); name = None; continue
-    if l.startswith("### "): name = sauber(l[4:]) if ort else None; continue
-    if l.startswith("#### "): name = None; continue
-    if name: verein.setdefault((name, ort), []).append(l)
-for (n, o), z in verein.items():
-    feld = dict(re.findall(r"^\| \*\*(.+?)\*\* \| (.+?) \|$", "\n".join(z), re.M))
-    if not feld: continue
-    txt = "\n".join(z)
-    sw = [erster_satz(x) for l in z if l and l[0] not in "|-#" for x in re.split(r"(?<=\.)\s+(?=\*\*|[A-ZÄÖÜ])", l) if len(x) > 3 and "[[" not in x]
-    sw = sw[:1] + [f"{a}: {sauber(b)}" for a, b in feld.items() if "(offen)" not in b] + [sauber(l[2:]) for l in z if l.startswith("- **")][:1] + sw[1:]
-    schreibe("Vereine", "verein", n, sw[0] if sw else n, sw[1:12], [o] + [eindeutig(x) for x in NAMEN if x in txt], [f"Vereinsbuch_der_Lundharde#{n}"], liegt_in=f"[[{o}]]")
+    if l.startswith("## "): h2 = h3 = sauber(l[3:]); ort = next((o for o in ORTE if o in h2), None); continue
+    if l.startswith("### "): h3 = sauber(l[4:]); continue
+    m = re.match(r"^\*\*([A-ZÄÖÜ][^*]{3,60}?)\*\*[,.]? (.+)", l)
+    if not (m and ort) or not re.search(r"Vorsitz|Mitglieder|Gegründet", l) or re.search(r"\(\d\d\)|^(Training|Kader|Der Achter|Kein|Elf|Rund|Ein |Zwei)", m[1]): continue
+    s = [erster_satz(x) for x in re.split(r"(?<=\.)\s+(?=\*\*|[A-ZÄÖÜ])", m[2]) if len(x) > 3]
+    schreibe("Vereine", "verein", m[1].strip(" .,"), sauber(m[2].split(". ")[0]).rstrip("."), s[1:12], [ort] + [eindeutig(n) for n in NAMEN if n in m[2]], [f"Vereinsbuch_der_Lundharde#{h3}"], liegt_in=f"[[{ort}]]")
 
 # Höfe
 for l in T["Hoefebuch_der_Lundharde"].split("\n"):

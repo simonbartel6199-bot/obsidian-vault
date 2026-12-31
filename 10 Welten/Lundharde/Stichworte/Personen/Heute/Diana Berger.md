@@ -7,7 +7,7 @@ aliases: ["LU-P-01013"]
 alter: 49
 viertel: []
 organisation: []
-rolle: "Vorsitzende des Yachtclubs Nesborg"
+rolle: "Yachtclub Nesborg"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde", "Stadtbuch_Nesborg"]
@@ -18,13 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Vorsitzende des Yachtclubs Nesborg
+49 Jahre · Yachtclub Nesborg
 
 ## Stichworte
+- Training mittwochabends
+- Vorsitz: Diana Berger (49)
 
 ## Verbunden mit
-- [[Nesborg]] · [[Yachtclub Nesborg]]
+- [[Yachtclub Nesborg]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Yachtclub Nesborg]]
+- [[Vereinsbuch_der_Lundharde#Sport]]
 - [[Stadtbuch_Nesborg#Vereine]]

@@ -7,10 +7,10 @@ aliases: ["LU-P-01025"]
 alter: 56
 viertel: ["[[Frederikskoog]]"]
 organisation: []
-rolle: "Vorsitzende des Mennonitischen Gemeindevereins; Vorsitzende"
+rolle: "Vorsitzende"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Viertel"
-quelle: ["Vereinsbuch_der_Lundharde", "Dorfbuch_Frederikskoog"]
+quelle: ["Dorfbuch_Frederikskoog", "Vereinsbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Jantje de Graaf
@@ -18,14 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-56 Jahre · Vorsitzende des Mennonitischen Gemeindevereins · Vorsitzende · Frederikskoog
+56 Jahre · Vorsitzende · Frederikskoog
 
 ## Stichworte
 - Jantje de Graaf (56), Vorsitzende
+- Vorsitz: Jantje de Graaf (56)
 
 ## Verbunden mit
-- [[Frederikskoog]] · [[Mennonitischer Gemeindeverein]]
+- [[Frederikskoog]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Mennonitischer Gemeindeverein]]
 - [[Dorfbuch_Frederikskoog#Vereine]]
+- [[Vereinsbuch_der_Lundharde#Die Gemeinde]]

@@ -10,7 +10,7 @@ organisation: []
 rolle: "Vorsitzende der Dorfgenossenschaft"
 ort: ["[[Sandhörn]]"]
 ort_art: "Organisation"
-quelle: ["Dorfbuch_Sandhoern"]
+quelle: ["Dorfbuch_Sandhoern", "Vereinsbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Silke Medelby
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - vergibt die Häuser
 - Jede Vergabe ist eine Absage an jemand anderen, den sie kennt
+- Die Dorfgenossenschaft unter Silke Medelby (44)
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
 - [[Dorfbuch_Sandhoern#Ortsrat und Dorfgenossenschaft]]
+- [[Vereinsbuch_der_Lundharde#Kein Verein, aber die wichtigste Organisation]]

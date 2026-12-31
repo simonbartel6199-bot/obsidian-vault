@@ -8,8 +8,6 @@ alter: 53
 viertel: []
 organisation: []
 rolle: "arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb n"
-ort: ["[[Nesborg-Arena]]"]
-ort_art: "Organisation"
 quelle: ["Hoefebuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---

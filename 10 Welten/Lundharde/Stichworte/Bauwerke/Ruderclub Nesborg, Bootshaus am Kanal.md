@@ -28,4 +28,3 @@ Baujahr: um 1900 · Stil: Backstein mit Klinkerzier, Flachdach · Standort: Kana
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-41 · Ruderclub Nesborg, Bootshaus am Kanal · C]]
 - [[Stadtbuch_Nesborg#Was dort steht]]
-- [[Vereinsbuch_der_Lundharde#Ruderclub Nesborg]]

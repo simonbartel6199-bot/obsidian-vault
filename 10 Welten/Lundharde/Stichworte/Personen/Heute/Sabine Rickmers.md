@@ -8,8 +8,6 @@ alter: 49
 viertel: []
 organisation: []
 rolle: "Reetum"
-ort: ["[[Wallstadion (Reetum)]]"]
-ort_art: "Organisation"
 quelle: ["Freundeskreis_um_Walls_of_Seven"]
 tags: [lundharde, stichwort, person, entwurf]
 ---

@@ -12,15 +12,14 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hier geht es um Liegeplätze, Törns und Geselligkeit, weniger um Regatten
+ebenfalls am Yachthafen
 
 ## Stichworte
-- Mitglieder: 60
-- Sitz: Yachthafen (K-42)
-- Bastiaan de Wit (58), Vorsitzender des Yachtclubs Frederikskoog
+- 60 Mitglieder
+- Vorsitz: Bastiaan de Wit (58)
 
 ## Verbunden mit
 - [[Frederikskoog]] · [[Bastiaan de Wit]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Yachtclub Frederikskoog]]
+- [[Vereinsbuch_der_Lundharde#Am Wasser]]

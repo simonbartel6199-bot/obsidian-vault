@@ -22,12 +22,14 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - wohnt in Reetum und pendelt zu den Proben
-- pendelt aus Reetum zu den Proben
+- Probe montagabends
+- Leitung: Axel Braun (55) — er pendelt aus Reetum zu den Proben
 
 ## Verbunden mit
-- [[Nesborg]] · [[Reetum]] · [[Jazzensemble Nesborg]]
+- [[Nesborg]] · [[Reetum]]
 
 ## Fundstellen
 - [[Musikszene_der_Lundharde#Jazzensemble Nesborg]]
-- [[Vereinsbuch_der_Lundharde#Jazzensemble Nesborg]]
+- [[Vereinsbuch_der_Lundharde#Musik]]
 - [[Stadtbuch_Nesborg#Vereine]]
+- [[Vereinsbuch_der_Lundharde#Wer über Ortsgrenzen wirkt]]

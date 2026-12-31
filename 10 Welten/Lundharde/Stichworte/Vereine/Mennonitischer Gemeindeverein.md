@@ -12,17 +12,13 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Mennoniten haben keine Landeskirche, die Gebäude unterhält
+Mennonitenhaus an der Prinzenstraße
 
 ## Stichworte
-- Mitglieder: 85
-- Sitz: Mennonitenhaus an der Prinzenstraße (K-13)
-- Jantje de Graaf (56), Vorsitzende des Mennonitischen Gemeindevereins
-- Deshalb trägt der Verein Versammlungshaus, Friedhof und das Archiv mit den Kirchenbüchern seit 1687
-- Er sammelt auch für das mennonitische Hilfswerk
+- 85 Mitglieder
 
 ## Verbunden mit
-- [[Frederikskoog]] · [[Jantje de Graaf]] · [[Prinzenstraße]]
+- [[Frederikskoog]] · [[Prinzenstraße]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Mennonitischer Gemeindeverein]]
+- [[Vereinsbuch_der_Lundharde#Die Gemeinde]]

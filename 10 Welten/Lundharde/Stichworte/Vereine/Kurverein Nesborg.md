@@ -12,17 +12,14 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Er ist der einzige Verein im Kreis mit auswärtigen Mitgliedern, Stammgästen, die seit Jahrzehnten kommen
+Kurhaus
 
 ## Stichworte
-- Gegründet: 1878
-- Mitglieder: rund 300, die Hälfte davon auswärtig
-- Sitz: Kurhaus (N-21)
-- Manuela Albrecht (57), Vorsitzende des Kurvereins Nesborg
-- Er trägt die Kurkonzerte
+- Gegründet 1878. Rund 300 Mitglieder, davon die Hälfte auswärtig — der einzige Verein im Kreis mit auswärtigen Mitgliedern: Stammgäste, die seit Jahrzehnten kommen
+- Vorsitz: Manuela Albrecht (57)
 
 ## Verbunden mit
 - [[Nesborg]] · [[Manuela Albrecht]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Kurverein Nesborg]]
+- [[Vereinsbuch_der_Lundharde#Kur und Sole]]

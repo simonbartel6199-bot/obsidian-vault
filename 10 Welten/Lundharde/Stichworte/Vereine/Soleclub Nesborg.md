@@ -12,16 +12,14 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Der Club pflegt Sole, Trinkkur und die Geschichte des Salzhandels und führt durch das Brunnenhaus
+Brunnenhaus im Kurpark
 
 ## Stichworte
-- Mitglieder: 28
-- Sitz: Brunnenhaus im Kurpark (N-19)
-- Ilona Conrad (52), Vorsitzende des Soleclubs Nesborg
-- Ohne ihn gäbe es die Tradition nicht mehr
+- 28 Mitglieder — pflegt Sole, Trinkkur und die Geschichte des Salzhandels, führt durch das Brunnenhaus
+- Klein, aber ohne ihn wäre die Tradition weg
 
 ## Verbunden mit
 - [[Nesborg]] · [[Ilona Conrad]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Soleclub Nesborg]]
+- [[Vereinsbuch_der_Lundharde#Kur und Sole]]

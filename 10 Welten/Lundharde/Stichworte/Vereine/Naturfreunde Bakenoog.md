@@ -12,15 +12,12 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Sie betreuen Salzwiesen, Dünen und die Bakenplate, zählen im Frühjahr und Herbst die Vögel, führen Gäste und halten die Zäune an den Brutgebieten in Ordnung
+35 Mitglieder. Vorsitz: Joachim Schacht (52)
 
 ## Stichworte
-- Mitglieder: 35
-- Joachim Schacht (52), Vorsitzender der Naturfreunde Bakenoog
-- In der Küstenpflege der Inselverwaltung arbeiten praktisch dieselben Leute, nur bezahlt
 
 ## Verbunden mit
 - [[Bakendorp]] · [[Joachim Schacht]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Naturfreunde Bakenoog]]
+- [[Vereinsbuch_der_Lundharde#Die Naturfreunde]]

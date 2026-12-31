@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Trainer der Herren
+54 Jahre
 
 ## Stichworte
+- Trainer: Andre Falk (54)
 
 ## Verbunden mit
-- 
+- [[Aaron Ott]] · [[Adrian Buck]] · [[Alexander Ives]] · [[Bastian Adam]] · [[Chris Zorn]] · [[Daniel Lang]] · [[Dennis Wendt]] · [[Elias Marks]] · [[Julian Gerber]] · [[Leon Thiel]] · [[Luca Cramer]] · [[Manuel Dahl]] · [[Maximilian Held]] · [[Pascal Junker]] · [[Philipp Jakob]] · [[Rico Kessler]] · [[Robin Wolter]] · [[Samuel Edler]] · [[Tim Engel]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Reetumer SV 1904]]
+- [[Vereinsbuch_der_Lundharde#Sport]]

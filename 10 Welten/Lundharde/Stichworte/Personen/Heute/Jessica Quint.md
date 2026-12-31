@@ -21,9 +21,11 @@ tags: [lundharde, stichwort, person, entwurf]
 27 Jahre · Abwehr
 
 ## Stichworte
+- Kader Frauen (3
+- Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38)
 
 ## Verbunden mit
-- 
+- [[Nathalie Schröter]] · [[Priscilla Bode]] · [[Annika Fromm]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Kader Frauen]]
+- [[Vereinsbuch_der_Lundharde#Sport]]

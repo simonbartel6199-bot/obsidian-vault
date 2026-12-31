@@ -12,21 +12,13 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Nach 340 Jahren sind die Frederikskooger keine Niederländer mehr
+Alte Waage am Markt
 
 ## Stichworte
-- Mitglieder: rund 200
-- Sitz: Alte Waage, Marktplatz 1 (K-14)
-- Treffen: Vereinsabend einmal im Monat
-- Dieuwke Huisman (49), Vorsitzende des Hollandschen Krings
-- Der Kring pflegt trotzdem die Sprache, mit Kursen und einer kleinen Bibliothek, und hält den Kontakt in die Niederlande
-- Er feiert Koningsdag am 27
-- April und Sinterklaas am 5
-- Dezember
-- Sinterklaas kommt mit dem Boot die Westergracht herunter bis zum Markt, und der halbe Ort steht an den Brücken
+- Rund 200 Mitglieder
 
 ## Verbunden mit
-- [[Frederikskoog]] · [[Dieuwke Huisman]] · [[Alte Waage (Frederikskoog)]] · [[Koningsdag]] · [[Sinterklaas]]
+- [[Frederikskoog]] · [[Alte Waage (Frederikskoog)]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Hollandsche Kring Frederikskoog]]
+- [[Vereinsbuch_der_Lundharde#Die Herkunft]]
