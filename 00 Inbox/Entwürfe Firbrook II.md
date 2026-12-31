@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**32 Entwürfe, 55 offene Punkte in 13 Dateien.**
+**33 Entwürfe, 55 offene Punkte in 14 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -158,4 +158,10 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | XI · Essen und Ernährung | 216 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
+
+## Bände/Wohnungsbuch_Speicherufer_6.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 4 · Räume im Detail | 84 | Entwurf | **Für alle Räume:** Die Wände und die Schrägen sind weiß, die Dachbalken dunkel und so alt wie das Haus. In einigen stecken noch die eisernen Haken, an denen fr |
 
