@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, organisation, entwurf]
 Die Porträts aller Feuerwehrleute stehen im [[Personenband_Feuerwehr_Reetum|Personenband Feuerwehr Reetum]] · die Stadt im [[Stadtbuch_Reetum|Stadtbuch Reetum]] · Fahrzeuge aller Organisationen im [[Fuhrparkdokument_der_Lundharde|Fuhrparkdokument]]
 
 ## Stichworte
-- Wer beschafft: Die Stadt beschafft und gestaltet ihre Fahrzeuge selbst
+- Wer bezahlt: Die Stadt bezahlt das Hauptamt, die Wache, ihre Fahrzeuge, das Löschboot und das Gerät aus dem eigenen Haushalt
 - Geschichte: 1897 · Einzug ins Zeughaus
 - Gliederung: Die beiden Abteilungen wechseln sich wochenweise ab
-- Führung und Vertretung: A- und B-Dienst sitzen zwischen den Einsätzen im Büro auf der Wache
+- Führung und Vertretung: Übernimmt ein B-Dienst für Gerhard Fahr, rückt seine eigene Vertretung auf den ELW nach
 - Grundsatz zur Besetzung: Außerhalb der Führungsgruppe gibt es keine festen Rollen und keine festen Fahrzeuge
 - Woraus sich die Stärke ergibt: Gerechnet wird mit der Mindestbesetzung, nicht mit den Sitzplätzen
 - Feuerwache am Wall: Die Wache (R-20) liegt im ehemaligen Zeughaus, Am Wall 3 im Mühlenviertel

@@ -15,12 +15,12 @@ tags: [lundharde, stichwort, organisation, entwurf]
 Die Porträts aller Feuerwehrleute stehen im [[Personenband_Feuerwehr_Nesborg|Personenband Feuerwehr Nesborg]] · die Stadt im [[Stadtbuch_Nesborg|Stadtbuch Nesborg]] · Fahrzeuge aller Organisationen im [[Fuhrparkdokument_der_Lundharde|Fuhrparkdokument]]
 
 ## Stichworte
-- Wer beschafft: Die Stadt beschafft und gestaltet ihre Fahrzeuge selbst
+- Wer bezahlt: Die Stadt bezahlt das Hauptamt, die Wache, ihre Fahrzeuge, das Löschboot und das Gerät aus dem eigenen Haushalt
 - Geschichte: Nach 1683 · Gründung
 - Gliederung: Die beiden Abteilungen wechseln sich wochenweise ab
-- Führung und Vertretung: Zwei B-Dienste in Abteilung 1. Maren Sühlbeck und Lennart Seifert wechseln sich je Dienstwoche der Abteilung ab
+- Führung und Vertretung: Übernimmt ein B-Dienst für Carsten Kaltenbach, rückt seine eigene Vertretung auf den ELW nach
 - Grundsatz zur Besetzung: Wie in Reetum teilt der Wachabteilungsführer die Rollen jede Schicht neu ein
-- Woraus sich die Stärke ergibt: Jeden Tag sind zwei der achtzehn im Bootsdienst am Yachthafen
+- Woraus sich die Stärke ergibt: Gerechnet wird mit der Mindestbesetzung, nicht mit den Sitzplätzen
 - Feuerwache an der Herrenstraße: Die Wache (N-13) steht Herrenstraße 2 im Sandviertel, auf der Wasserseite neben der Herrenbrücke
 - Liegeplatz im Yachthafen: Das FLB liegt drei Kilometer nördlich an der Landzunge
 - Ausstattung: Die Kennungen beginnen mit der 2
