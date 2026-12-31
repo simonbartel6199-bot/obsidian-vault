@@ -6,8 +6,8 @@
 "baustil": "Stil: Stahlturm auf Senkkasten-Fundament",
 "dach": "Kuppel",
 "geschosse": "5",
-"gf_bis": "2647",
-"gf_von": "2596",
+"gf_bis": "2682",
+"gf_von": "2631",
 "liegt_in": "[[Lundharde]]",
 "material": [
 "Backstein",
@@ -29,8 +29,8 @@
 "baujahre": "Baujahr: um 1900",
 "baustil": "Stil: Backsteinturm",
 "geschosse": "1",
-"gf_bis": "2807",
-"gf_von": "2750",
+"gf_bis": "2842",
+"gf_von": "2785",
 "hat_adresse": [
 "Leuchtturmweg 1 (Turm), 2 (Nebenhaus)"
 ],
@@ -54,8 +54,8 @@
 "adresse": "Hafengasse 2 (Eingangsgebäude)",
 "baujahre": "Baujahr: Wiederaufbau nach der Sturmflut 1962",
 "baustil": "Stil: Zweckbau, Hafenanlage",
-"gf_bis": "2663",
-"gf_von": "2648",
+"gf_bis": "2698",
+"gf_von": "2683",
 "hat_adresse": [
 "Hafengasse 2 (Eingangsgebäude)"
 ],
@@ -76,8 +76,8 @@
 "adresse": "Dorfstraße 8",
 "baujahre": "Baujahr: 14./15. Jahrhundert",
 "baustil": "Stil: schlichte Dorfkirche",
-"gf_bis": "2823",
-"gf_von": "2808",
+"gf_bis": "2858",
+"gf_von": "2843",
 "hat_adresse": [
 "Dorfstraße 8"
 ],
@@ -101,8 +101,8 @@
 "adresse": "Dorfstraße 1",
 "baujahre": "Baujahr: um 1900",
 "baustil": "Stil: Bahnhofsgebäude aus Bruchstein",
-"gf_bis": "2837",
-"gf_von": "2824",
+"gf_bis": "2872",
+"gf_von": "2859",
 "hat_adresse": [
 "Dorfstraße 1"
 ],
@@ -123,8 +123,8 @@
 "adresse": "Am Yachthafen 1 (Hafenmeisterei)",
 "baujahre": "Standort: Hafenviertel",
 "baustil": "Adresse: Am Yachthafen 1 (Hafenmeisterei)",
-"gf_bis": "2848",
-"gf_von": "2838",
+"gf_bis": "2883",
+"gf_von": "2873",
 "hat_adresse": [
 "Am Yachthafen 1 (Hafenmeisterei)"
 ],
@@ -144,8 +144,8 @@
 "baujahre": "Baujahr: 14. Jahrhundert",
 "baustil": "Stil: einschiffige Feldsteinkirche",
 "dach": "Satteldach",
-"gf_bis": "3043",
-"gf_von": "3000",
+"gf_bis": "3078",
+"gf_von": "3035",
 "hat_adresse": [
 "Lange Straße 12"
 ],
@@ -168,8 +168,8 @@
 "art": "bauwerk",
 "f": {
 "baujahre": "Standort: Innendorf Langby, entlang der Langen Straße",
-"gf_bis": "3067",
-"gf_von": "3044",
+"gf_bis": "3102",
+"gf_von": "3079",
 "liegt_in": [
 "Langby"
 ],
@@ -185,8 +185,8 @@
 "adresse": "Sandweg 101",
 "baujahre": "Standort: im Ort, aber ohne zentrale Lage",
 "baustil": "Adresse: Sandweg 101",
-"gf_bis": "3112",
-"gf_von": "3102",
+"gf_bis": "3147",
+"gf_von": "3137",
 "hat_adresse": [
 "Sandweg 101"
 ],
@@ -204,8 +204,8 @@
 "f": {
 "baujahre": "Standort: verstreut über die Streusiedlung",
 "geschosse": "1",
-"gf_bis": "3130",
-"gf_von": "3113",
+"gf_bis": "3165",
+"gf_von": "3148",
 "liegt_in": "[[Lundharde]]",
 "material": [
 "Backstein",
@@ -223,8 +223,8 @@
 "adresse": "Dorfplatz 1 bis 14",
 "baujahre": "Standort: im Ring um den Dorfplatz",
 "baustil": "Adresse: Dorfplatz 1 bis 14",
-"gf_bis": "3150",
-"gf_von": "3133",
+"gf_bis": "3185",
+"gf_von": "3168",
 "hat_adresse": [
 "Dorfplatz 1 bis 14"
 ],
@@ -242,8 +242,8 @@
 "art": "bauwerk",
 "f": {
 "baujahre": "Standort: Mitte des Dorfplatzes",
-"gf_bis": "3160",
-"gf_von": "3151",
+"gf_bis": "3195",
+"gf_von": "3186",
 "liegt_in": [
 "Osterlund"
 ],
@@ -262,8 +262,8 @@
 "Satteldach",
 "Treppengiebel"
 ],
-"gf_bis": "3190",
-"gf_von": "3163",
+"gf_bis": "3225",
+"gf_von": "3198",
 "hat_adresse": [
 "Prinzenstraße 28"
 ],
@@ -286,8 +286,8 @@
 "baustil": "Stil: Backstein-Kaufmannsbau",
 "dach": "Treppengiebel",
 "geschosse": "2",
-"gf_bis": "3215",
-"gf_von": "3191",
+"gf_bis": "3250",
+"gf_von": "3226",
 "hat_adresse": [
 "Marktplatz 1"
 ],
@@ -312,8 +312,8 @@
 "baujahre": "Baujahr: Ende 19. Jahrhundert (Neugotik)",
 "baustil": "Stil: schlichte Backsteingotik",
 "dach": "Satteldach",
-"gf_bis": "3239",
-"gf_von": "3216",
+"gf_bis": "3274",
+"gf_von": "3251",
 "hat_adresse": [
 "Marktplatz 13"
 ],
@@ -334,8 +334,8 @@
 "adresse": "Westersielzug 49",
 "baujahre": "Baujahr: um 1900",
 "baustil": "Stil: Backstein-Bahnhofsgebäude",
-"gf_bis": "3259",
-"gf_von": "3240",
+"gf_bis": "3294",
+"gf_von": "3275",
 "hat_adresse": [
 "Westersielzug 49"
 ],
@@ -357,8 +357,8 @@
 "baujahre": "Baujahr: 20. Jahrhundert",
 "baustil": "Stil: Zweckbau",
 "dach": "Satteldach",
-"gf_bis": "3289",
-"gf_von": "3260",
+"gf_bis": "3324",
+"gf_von": "3295",
 "hat_adresse": [
 "Ostergracht 181"
 ],
@@ -378,8 +378,8 @@
 "f": {
 "baujahre": "Standort: Wester- und Ostergracht, Frederikskoog",
 "dach": "Treppengiebel",
-"gf_bis": "3309",
-"gf_von": "3290",
+"gf_bis": "3344",
+"gf_von": "3325",
 "liegt_in": [
 "Frederikskoog"
 ],
@@ -396,8 +396,8 @@
 "baujahre": "Baujahr: 20. Jahrhundert, mehrfach erweitert",
 "baustil": "Stil: Zweckbau",
 "geschosse": "2",
-"gf_bis": "2938",
-"gf_von": "2917",
+"gf_bis": "2973",
+"gf_von": "2952",
 "hat_adresse": [
 "Terminalstraße 2 (Terminal)"
 ],
@@ -417,8 +417,8 @@
 "adresse": "Am Kreuzfahrtkai 2 (Terminal)",
 "baujahre": "Baujahr: späteres 20. Jahrhundert",
 "baustil": "Stil: Hafen-Zweckbau, Terminal",
-"gf_bis": "2948",
-"gf_von": "2939",
+"gf_bis": "2983",
+"gf_von": "2974",
 "hat_adresse": [
 "Am Kreuzfahrtkai 2 (Terminal)"
 ],
@@ -439,8 +439,8 @@
 "adresse": "Werftstraße 3 (Maschinenbauhalle), 7 (Schiffbauhalle)",
 "baujahre": "Baujahr: 20. Jahrhundert",
 "baustil": "Stil: Werftanlage, Zweckbau",
-"gf_bis": "2960",
-"gf_von": "2949",
+"gf_bis": "2995",
+"gf_von": "2984",
 "hat_adresse": [
 "Werftstraße 3 (Maschinenbauhalle), 7 (Schiffbauhalle)"
 ],
@@ -462,8 +462,8 @@
 "adresse": "Silostraße 1",
 "baujahre": "Standort: neben Nord- und Südbecken, Norderhavn",
 "baustil": "Adresse: Silostraße 1",
-"gf_bis": "2969",
-"gf_von": "2961",
+"gf_bis": "3004",
+"gf_von": "2996",
 "hat_adresse": [
 "Silostraße 1"
 ],
@@ -480,8 +480,8 @@
 "f": {
 "baujahre": "Baujahr: mit der Bahnstrecke, spätes 19. Jahrhundert",
 "baustil": "Stil: Stahlfachwerk-Drehbrücke",
-"gf_bis": "2983",
-"gf_von": "2970",
+"gf_bis": "3018",
+"gf_von": "3005",
 "liegt_in": [
 "Norderhavn"
 ],
@@ -499,8 +499,8 @@
 "adresse": "Dorfstraße 2",
 "baujahre": "Baujahr: passend zum Dorfteil, 19./20. Jahrhundert",
 "baustil": "Stil: Steinbau wie die übrigen Dorfteil-Häuser",
-"gf_bis": "2859",
-"gf_von": "2849",
+"gf_bis": "2894",
+"gf_von": "2884",
 "hat_adresse": [
 "Dorfstraße 2"
 ],
@@ -521,8 +521,8 @@
 "adresse": "Hafengasse 1",
 "baujahre": "Baujahr: spätes 19. Jahrhundert",
 "baustil": "Stil: bunte Holzbuden, eigenständig",
-"gf_bis": "2681",
-"gf_von": "2664",
+"gf_bis": "2716",
+"gf_von": "2699",
 "hat_adresse": [
 "Hafengasse 1"
 ],
@@ -542,8 +542,8 @@
 "adresse": "Hafengasse 3",
 "baujahre": "Baujahr: nach 1962",
 "baustil": "Stil: Backstein, dem Dorf angepasst",
-"gf_bis": "2693",
-"gf_von": "2682",
+"gf_bis": "2728",
+"gf_von": "2717",
 "hat_adresse": [
 "Hafengasse 3"
 ],
@@ -564,8 +564,8 @@
 "adresse": "Kirchgasse 1",
 "baujahre": "Baujahr: um 1770",
 "baustil": "Stil: turmlose spätbarocke Backsteinsaalkirche mit Reetdach und Dachreiter",
-"gf_bis": "2731",
-"gf_von": "2694",
+"gf_bis": "2766",
+"gf_von": "2729",
 "hat_adresse": [
 "Kirchgasse 1"
 ],
@@ -590,8 +590,8 @@
 "adresse": "Deichweg 8",
 "baujahre": "Baujahr: um 1900",
 "baustil": "Stil: Backstein mit Reetdach, wie die Wohnhäuser des Dorfs",
-"gf_bis": "2739",
-"gf_von": "2732",
+"gf_bis": "2774",
+"gf_von": "2767",
 "hat_adresse": [
 "Deichweg 8"
 ],
@@ -615,8 +615,8 @@
 "adresse": "Deichweg 3",
 "baujahre": "Baujahr: frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein mit Reetdach, wie die Wohnhäuser des Dorfs",
-"gf_bis": "2747",
-"gf_von": "2740",
+"gf_bis": "2782",
+"gf_von": "2775",
 "hat_adresse": [
 "Deichweg 3"
 ],
@@ -640,8 +640,8 @@
 "adresse": "Werftstraße 1",
 "baujahre": "Baujahr: Lagerhalle, frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein-Industriebau",
-"gf_bis": "2997",
-"gf_von": "2984",
+"gf_bis": "3032",
+"gf_von": "3019",
 "hat_adresse": [
 "Werftstraße 1"
 ],
@@ -664,8 +664,8 @@
 "f": {
 "baujahre": "Standort: Sandhörn, Hafenviertel",
 "baustil": "Ensemble, keine Einzeladresse",
-"gf_bis": "2867",
-"gf_von": "2860",
+"gf_bis": "2902",
+"gf_von": "2895",
 "liegt_in": [
 "Sandhörn"
 ],
@@ -685,8 +685,8 @@
 "adresse": "Prinzenstraße 49",
 "baujahre": "Baujahr: Giebelhaus holländischer Prägung, Umbau zum Pflegeheim",
 "baustil": "Standort: Frederikskoog, Innendorf, Prinzenstraße",
-"gf_bis": "3317",
-"gf_von": "3310",
+"gf_bis": "3352",
+"gf_von": "3345",
 "hat_adresse": [
 "Prinzenstraße 49"
 ],
@@ -706,8 +706,8 @@
 "baujahre": "Baujahr: 18. Jahrhundert als Kaufmannshaus",
 "baustil": "Stil: Treppengiebel, holländische Moppen, Sandsteingiebel",
 "dach": "Treppengiebel",
-"gf_bis": "3332",
-"gf_von": "3318",
+"gf_bis": "3367",
+"gf_von": "3353",
 "hat_adresse": [
 "Marktplatz 20"
 ],
@@ -729,8 +729,8 @@
 "baujahre": "Baujahr: 19. Jahrhundert",
 "baustil": "Stil: Treppengiebel, holländische Moppen",
 "dach": "Treppengiebel",
-"gf_bis": "3341",
-"gf_von": "3333",
+"gf_bis": "3376",
+"gf_von": "3368",
 "hat_adresse": [
 "Freiheitsstraße 2"
 ],
@@ -752,8 +752,8 @@
 "baujahre": "Baujahr: frühes 20. Jahrhundert",
 "baustil": "Stil: Treppengiebel, holländische Moppen, Sandsteingiebel",
 "dach": "Treppengiebel",
-"gf_bis": "3358",
-"gf_von": "3342",
+"gf_bis": "3393",
+"gf_von": "3377",
 "hat_adresse": [
 "Freiheitsstraße 6"
 ],
@@ -777,8 +777,8 @@
 "adresse": "Bahnhofsgasse 24",
 "baujahre": "Baujahr: frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein-Villenbau, Außendorf-Charakter",
-"gf_bis": "3076",
-"gf_von": "3068",
+"gf_bis": "3111",
+"gf_von": "3103",
 "hat_adresse": [
 "Bahnhofsgasse 24"
 ],
@@ -799,8 +799,8 @@
 "adresse": "15. Gasse 6",
 "baujahre": "Baujahr: frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein-Villenbau, Außendorf-Charakter",
-"gf_bis": "3091",
-"gf_von": "3077",
+"gf_bis": "3126",
+"gf_von": "3112",
 "hat_adresse": [
 "15. Gasse 6"
 ],
@@ -821,8 +821,8 @@
 "adresse": "Dorfstraße 6",
 "baujahre": "Baujahr: 19. Jahrhundert",
 "baustil": "Stil: Bruchstein mit Sandsteingewänden, Steinplattendach",
-"gf_bis": "2876",
-"gf_von": "2868",
+"gf_bis": "2911",
+"gf_von": "2903",
 "hat_adresse": [
 "Dorfstraße 6"
 ],
@@ -846,8 +846,8 @@
 "adresse": "Zum Campingplatz 1",
 "baujahre": "Baujahr: seit den fünfziger Jahren",
 "baustil": "Standort: Nordküste hinter dem Sandstrand",
-"gf_bis": "3388",
-"gf_von": "3369",
+"gf_bis": "3423",
+"gf_von": "3404",
 "hat_adresse": [
 "Zum Campingplatz 1"
 ],
@@ -864,8 +864,8 @@
 "adresse": "Landzungenweg 1, Wohnhaus Landzungenweg 3",
 "baujahre": "Standort: Landzunge im Lundsee",
 "baustil": "Adresse: Landzungenweg 1, Wohnhaus Landzungenweg 3",
-"gf_bis": "3409",
-"gf_von": "3389",
+"gf_bis": "3444",
+"gf_von": "3424",
 "hat_adresse": [
 "Landzungenweg 1, Wohnhaus Landzungenweg 3"
 ],
@@ -880,8 +880,8 @@
 "f": {
 "baujahre": "Baujahr: Ausbau im späten 19. Jahrhundert, nach der Sturmflut 1962 aufgeschüttet",
 "baustil": "Stil: Hafenanlage, Zweckbauten der sechziger und siebziger Jahre",
-"gf_bis": "2916",
-"gf_von": "2887",
+"gf_bis": "2951",
+"gf_von": "2922",
 "liegt_in": [
 "Norderhavn"
 ],
@@ -901,8 +901,8 @@
 "adresse": "Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)",
 "baujahre": "Standort: östlich des Ortsrasters an der Lehne, am Ende der Fährlinie",
 "baustil": "Adresse: Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)",
-"gf_bis": "3420",
-"gf_von": "3410",
+"gf_bis": "3455",
+"gf_von": "3445",
 "hat_adresse": [
 "Am Yachthafen 1 (Hafenmeisterei), 2 (Sanitärgebäude)"
 ],
@@ -920,8 +920,8 @@
 "adresse": "Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)",
 "baujahre": "Standort: an der Lehne, nordöstlich von Frederikskoog",
 "baustil": "Adresse: Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)",
-"gf_bis": "3446",
-"gf_von": "3421",
+"gf_bis": "3481",
+"gf_von": "3456",
 "hat_adresse": [
 "Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)"
 ],
@@ -940,8 +940,8 @@
 "adresse": "Hinterweg 23",
 "baujahre": "Standort: oberer Dorfteil von Sandhörn",
 "baustil": "Adresse: Hinterweg 23",
-"gf_bis": "2884",
-"gf_von": "2877",
+"gf_bis": "2919",
+"gf_von": "2912",
 "hat_adresse": [
 "Hinterweg 23"
 ],
@@ -959,8 +959,8 @@
 "adresse": "2. Gasse 33",
 "baujahre": "Standort: 2. Gasse, Außendorf Langby, an der Bardau",
 "baustil": "Adresse: 2. Gasse 33",
-"gf_bis": "3099",
-"gf_von": "3092",
+"gf_bis": "3134",
+"gf_von": "3127",
 "hat_adresse": [
 "2. Gasse 33"
 ],
@@ -978,8 +978,8 @@
 "adresse": "Westergracht 245",
 "baujahre": "Standort: im historischen Grachtenraster von Frederikskoog",
 "baustil": "Adresse: Westergracht 245",
-"gf_bis": "3366",
-"gf_von": "3359",
+"gf_bis": "3401",
+"gf_von": "3394",
 "hat_adresse": [
 "Westergracht 245"
 ],
@@ -20958,8 +20958,8 @@
 "baustil": "Stil: Gotik mit Renaissance-Überformung",
 "dach": "Kuppel",
 "geschosse": "3",
-"gf_bis": "1609",
-"gf_von": "1528",
+"gf_bis": "1644",
+"gf_von": "1566",
 "hat_adresse": [
 "Domplatz 1"
 ],
@@ -20987,8 +20987,8 @@
 "f": {
 "baujahre": "Anlage: mit dem Dom, 12./13. Jahrhundert",
 "baustil": "Stil: gewachsener Platzraum",
-"gf_bis": "1633",
-"gf_von": "1610",
+"gf_bis": "1668",
+"gf_von": "1645",
 "liegt_in": [
 "Domhalbinsel"
 ],
@@ -21003,8 +21003,8 @@
 "f": {
 "baujahre": "Baujahr: mit dem Dom, 13. Jahrhundert",
 "baustil": "Stil: Gotik",
-"gf_bis": "1651",
-"gf_von": "1634",
+"gf_bis": "1686",
+"gf_von": "1669",
 "liegt_in": [
 "Domhalbinsel"
 ],
@@ -21021,8 +21021,8 @@
 "adresse": "Domhof 1 (Dompropstei), 2 (Domsingschule), 3 (Bistumsverwaltung)",
 "baujahre": "Anlage: mittelalterlich, seit 1937 beim Kreis",
 "baustil": "Stil: geistlicher Wirtschaftshof",
-"gf_bis": "1665",
-"gf_von": "1652",
+"gf_bis": "1700",
+"gf_von": "1687",
 "hat_adresse": [
 "Domhof 1 (Dompropstei), 2 (Domsingschule), 3 (Bistumsverwaltung)"
 ],
@@ -21039,8 +21039,8 @@
 "art": "bauwerk",
 "f": {
 "baujahre": "Standort: am Domblock entlang",
-"gf_bis": "1678",
-"gf_von": "1666",
+"gf_bis": "1713",
+"gf_von": "1701",
 "liegt_in": [
 "Domhalbinsel"
 ],
@@ -21063,8 +21063,8 @@
 "Haube",
 "Mansarddach"
 ],
-"gf_bis": "1756",
-"gf_von": "1723",
+"gf_bis": "1791",
+"gf_von": "1758",
 "hat_adresse": [
 "Marktgasse 18"
 ],
@@ -21087,8 +21087,8 @@
 "f": {
 "baujahre": "Anlage: Wiederaufbau nach 1683",
 "baustil": "Stil: barocker Reißbrettplatz",
-"gf_bis": "1778",
-"gf_von": "1757",
+"gf_bis": "1813",
+"gf_von": "1792",
 "liegt_in": [
 "Marktviertel (Nesborg)"
 ],
@@ -21109,8 +21109,8 @@
 "adresse": "Marktgasse 43",
 "baujahre": "Baujahr: Mittelalter, als Klosterkirche, **1:1 wiederaufgebaut nach 1683",
 "baustil": "Stil: Backsteingotik",
-"gf_bis": "1822",
-"gf_von": "1779",
+"gf_bis": "1857",
+"gf_von": "1814",
 "hat_adresse": [
 "Marktgasse 43"
 ],
@@ -21131,8 +21131,8 @@
 "adresse": "Bahnhofsgasse 3",
 "baujahre": "Baujahr: 19. Jahrhundert",
 "baustil": "Stil: Historismus",
-"gf_bis": "1853",
-"gf_von": "1823",
+"gf_bis": "1888",
+"gf_von": "1858",
 "hat_adresse": [
 "Bahnhofsgasse 3"
 ],
@@ -21152,8 +21152,8 @@
 "f": {
 "baujahre": "Baujahr: Wiederaufbau nach 1683",
 "baustil": "Stil: Barock, geplante Reihenbebauung",
-"gf_bis": "1875",
-"gf_von": "1854",
+"gf_bis": "1910",
+"gf_von": "1889",
 "liegt_in": [
 "Marktviertel (Nesborg)"
 ],
@@ -21173,8 +21173,8 @@
 "f": {
 "baujahre": "Anlage: Wiederaufbau nach 1683",
 "baustil": "Stil: barocke Prachtachse",
-"gf_bis": "1946",
-"gf_von": "1920",
+"gf_bis": "1981",
+"gf_von": "1955",
 "liegt_in": [
 "Sandviertel"
 ],
@@ -21192,8 +21192,8 @@
 "baujahre": "Baujahr: Mittelalter, Wiederaufbau nach 1683",
 "baustil": "Stil: Backsteingotik mit barocker Ergänzung",
 "dach": "Haube",
-"gf_bis": "1980",
-"gf_von": "1947",
+"gf_bis": "2015",
+"gf_von": "1982",
 "hat_adresse": [
 "Laurentiusstraße 14"
 ],
@@ -21216,8 +21216,8 @@
 "baustil": "Stil: Wilhelminischer Backsteinbau, dem barocken Straßenraster angepasst",
 "dach": "Satteldach",
 "geschosse": "1–2",
-"gf_bis": "2034",
-"gf_von": "1981",
+"gf_bis": "2069",
+"gf_von": "2016",
 "hat_adresse": [
 "Herrenstraße 2"
 ],
@@ -21238,8 +21238,8 @@
 "adresse": "Am Sande 3",
 "baujahre": "Baujahr: im Wiederaufbau nach 1683",
 "baustil": "Stil: barockes Giebelhaus",
-"gf_bis": "2107",
-"gf_von": "2035",
+"gf_bis": "2142",
+"gf_von": "2070",
 "hat_adresse": [
 "Am Sande 3"
 ],
@@ -21266,8 +21266,8 @@
 "baujahre": "Baujahr: Mittelalter, Wiederaufbau nach 1683",
 "baustil": "Stil: Backsteingotik, nüchtern erneuert",
 "dach": "Satteldach",
-"gf_bis": "2170",
-"gf_von": "2125",
+"gf_bis": "2205",
+"gf_von": "2160",
 "hat_adresse": [
 "Malerstraße 9"
 ],
@@ -21287,8 +21287,8 @@
 "f": {
 "baujahre": "Standort: Uferstraße am Wasser, Domhalbinsel",
 "geschosse": "2",
-"gf_bis": "1694",
-"gf_von": "1679",
+"gf_bis": "1729",
+"gf_von": "1714",
 "liegt_in": [
 "Domhalbinsel"
 ],
@@ -21303,8 +21303,8 @@
 "baujahre": "Baujahr: Barock",
 "baustil": "Stil: Backstein, traufständig",
 "geschosse": "2",
-"gf_bis": "1710",
-"gf_von": "1695",
+"gf_bis": "1745",
+"gf_von": "1730",
 "liegt_in": [
 "Domhalbinsel"
 ],
@@ -21321,8 +21321,8 @@
 "f": {
 "baujahre": "Anlage: 19./20. Jahrhundert",
 "baustil": "Stil: Landschaftspark",
-"gf_bis": "2275",
-"gf_von": "2236",
+"gf_bis": "2310",
+"gf_von": "2271",
 "liegt_in": [
 "Kurpark und Landzunge"
 ],
@@ -21339,8 +21339,8 @@
 "baujahre": "Baujahr: über den um **1200** entdeckten Solequellen",
 "baustil": "Stil: kleiner Kurbau, achteckiger Zentralbau",
 "dach": "Zeltdach",
-"gf_bis": "2298",
-"gf_von": "2276",
+"gf_bis": "2333",
+"gf_von": "2311",
 "liegt_in": [
 "Kurpark und Landzunge"
 ],
@@ -21356,8 +21356,8 @@
 "f": {
 "baujahre": "Baujahr: Kurbetrieb ab etwa **1550",
 "baustil": "Stil: Kurbau, langgestreckte Badehalle",
-"gf_bis": "2319",
-"gf_von": "2299",
+"gf_bis": "2354",
+"gf_von": "2334",
 "liegt_in": [
 "Kurpark und Landzunge"
 ],
@@ -21374,8 +21374,8 @@
 "baujahre": "Baujahr: nach 1867",
 "baustil": "Stil: Historismus",
 "geschosse": "2",
-"gf_bis": "2356",
-"gf_von": "2320",
+"gf_bis": "2391",
+"gf_von": "2355",
 "liegt_in": [
 "Kurpark und Landzunge"
 ],
@@ -21392,8 +21392,8 @@
 "f": {
 "baujahre": "Entstehung: als Wehrgraben der Siedler, seither nie trockengelegt",
 "baustil": "Standort: quer durch den Hals der Landzunge",
-"gf_bis": "2439",
-"gf_von": "2421",
+"gf_bis": "2474",
+"gf_von": "2456",
 "liegt_in": [
 "Nesborg"
 ],
@@ -21407,8 +21407,8 @@
 "f": {
 "baujahre": "Baujahr: vor 1683 (mittelalterlich), Nachfolgerin einer Zugbrücke",
 "baustil": "Stil: Backsteingotik",
-"gf_bis": "2455",
-"gf_von": "2440",
+"gf_bis": "2490",
+"gf_von": "2475",
 "liegt_in": [
 "Nesborg"
 ],
@@ -21425,8 +21425,8 @@
 "f": {
 "baujahre": "Baujahr: 1684–1700",
 "baustil": "Stil: Barock",
-"gf_bis": "2469",
-"gf_von": "2456",
+"gf_bis": "2504",
+"gf_von": "2491",
 "liegt_in": [
 "Nesborg"
 ],
@@ -21444,8 +21444,8 @@
 "baujahre": "Baujahr: spätes 19. Jahrhundert",
 "baustil": "Stil: Backsteinbau der Industriezeit",
 "dach": "Satteldach",
-"gf_bis": "2485",
-"gf_von": "2470",
+"gf_bis": "2520",
+"gf_von": "2505",
 "hat_adresse": [
 "Herrenstraße 4"
 ],
@@ -21465,8 +21465,8 @@
 "f": {
 "baujahre": "Baujahr: um 1600",
 "baustil": "Stil: Gradierwerk, Holzkonstruktion mit Reisigwänden",
-"gf_bis": "2400",
-"gf_von": "2357",
+"gf_bis": "2435",
+"gf_von": "2392",
 "liegt_in": [
 "Kurpark und Landzunge"
 ],
@@ -21482,8 +21482,8 @@
 "f": {
 "baujahre": "Baujahr: 20. Jahrhundert",
 "baustil": "Stil: Zweckbau, Hafenanlage",
-"gf_bis": "2418",
-"gf_von": "2401",
+"gf_bis": "2453",
+"gf_von": "2436",
 "liegt_in": [
 "Kurpark und Landzunge"
 ],
@@ -21501,8 +21501,8 @@
 "adresse": "Landstraße 5",
 "baujahre": "Baujahr: 2016",
 "baustil": "Stil: moderne Sportarena",
-"gf_bis": "2525",
-"gf_von": "2497",
+"gf_bis": "2560",
+"gf_von": "2532",
 "hat_adresse": [
 "Landstraße 5"
 ],
@@ -21522,8 +21522,8 @@
 "adresse": "Landstraße 3",
 "baujahre": "Standort: an der Landstraße, neben der Arena",
 "baustil": "Adresse: Landstraße 3",
-"gf_bis": "2536",
-"gf_von": "2526",
+"gf_bis": "2571",
+"gf_von": "2561",
 "hat_adresse": [
 "Landstraße 3"
 ],
@@ -21541,8 +21541,8 @@
 "adresse": "Landstraße 1",
 "baujahre": "Anlage: 19. Jahrhundert",
 "baustil": "Stil: städtischer Friedhof",
-"gf_bis": "2550",
-"gf_von": "2537",
+"gf_bis": "2585",
+"gf_von": "2572",
 "hat_adresse": [
 "Landstraße 1"
 ],
@@ -21563,8 +21563,8 @@
 "baujahre": "Standort: am Bahnhofsvorplatz und an der Kurparkkante",
 "baustil": "Adresse: Bahnhofsgasse 1, Promenade 4 und 36",
 "geschosse": "5",
-"gf_bis": "1890",
-"gf_von": "1876",
+"gf_bis": "1925",
+"gf_von": "1911",
 "hat_adresse": [
 "Bahnhofsgasse 1, Promenade 4 und 36"
 ],
@@ -21584,8 +21584,8 @@
 "baujahre": "Baujahr: 1889",
 "baustil": "Stil: Backstein, hohe Fenster",
 "geschosse": "2",
-"gf_bis": "2118",
-"gf_von": "2108",
+"gf_bis": "2153",
+"gf_von": "2143",
 "hat_adresse": [
 "Laurentiusstraße 20"
 ],
@@ -21609,8 +21609,8 @@
 "adresse": "Stiftsgasse 4",
 "baujahre": "Stil: ehemaliges Stiftsgebäude",
 "baustil": "Standort: Domhalbinsel",
-"gf_bis": "1720",
-"gf_von": "1711",
+"gf_bis": "1755",
+"gf_von": "1746",
 "hat_adresse": [
 "Stiftsgasse 4"
 ],
@@ -21629,8 +21629,8 @@
 "adresse": "Wiesenweg 6",
 "baujahre": "Stil: drei zusammengelegte Giebelhäuser im Barockraster, wie die Nachbarhäuser",
 "baustil": "Standort: Marktviertel",
-"gf_bis": "1901",
-"gf_von": "1891",
+"gf_bis": "1936",
+"gf_von": "1926",
 "hat_adresse": [
 "Wiesenweg 6"
 ],
@@ -21650,8 +21650,8 @@
 "adresse": "Westwall 59",
 "baujahre": "Baujahr: nach 1683, Umbau zum Pflegeheim",
 "baustil": "Stil: Backstein-Giebelhaus im Barockraster",
-"gf_bis": "1909",
-"gf_von": "1902",
+"gf_bis": "1944",
+"gf_von": "1937",
 "hat_adresse": [
 "Westwall 59"
 ],
@@ -21672,8 +21672,8 @@
 "adresse": "Promenade 61",
 "baujahre": "Baujahr: Gründerzeit als Kurpension, Umbau zum Pflegeheim",
 "baustil": "Stil: Historismus",
-"gf_bis": "1917",
-"gf_von": "1910",
+"gf_bis": "1952",
+"gf_von": "1945",
 "hat_adresse": [
 "Promenade 61"
 ],
@@ -21693,8 +21693,8 @@
 "adresse": "Bootsbauerstraße 12",
 "baujahre": "Baujahr: um 1900 als Handelsschule",
 "baustil": "Stil: Backstein-Giebelhaus, Sülzviertel",
-"gf_bis": "2188",
-"gf_von": "2171",
+"gf_bis": "2223",
+"gf_von": "2206",
 "hat_adresse": [
 "Bootsbauerstraße 12"
 ],
@@ -21715,8 +21715,8 @@
 "adresse": "Malerstraße 8",
 "baujahre": "Baujahr: frühes 20. Jahrhundert, ehemalige Werft-Werkstätten",
 "baustil": "Stil: Backstein mit Sheddach",
-"gf_bis": "2203",
-"gf_von": "2189",
+"gf_bis": "2238",
+"gf_von": "2224",
 "hat_adresse": [
 "Malerstraße 8"
 ],
@@ -21737,8 +21737,8 @@
 "adresse": "Landstraße 36",
 "baujahre": "Baujahr: um 1900, ehemalige Bootswerft-Werkstatt",
 "baustil": "Stil: Backstein mit Sheddach",
-"gf_bis": "2559",
-"gf_von": "2551",
+"gf_bis": "2594",
+"gf_von": "2586",
 "hat_adresse": [
 "Landstraße 36"
 ],
@@ -21759,8 +21759,8 @@
 "adresse": "Gerberstraße 48",
 "baujahre": "Baujahr: Werkstatthalle, frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein mit Sheddach",
-"gf_bis": "2220",
-"gf_von": "2204",
+"gf_bis": "2255",
+"gf_von": "2239",
 "hat_adresse": [
 "Gerberstraße 48"
 ],
@@ -21782,8 +21782,8 @@
 "baujahre": "Baujahr: um 1900",
 "baustil": "Stil: Backstein mit Klinkerzier, Flachdach",
 "dach": "Flachdach",
-"gf_bis": "2494",
-"gf_von": "2486",
+"gf_bis": "2529",
+"gf_von": "2521",
 "hat_adresse": [
 "Herrenstraße 6"
 ],
@@ -21807,8 +21807,8 @@
 "f": {
 "baujahre": "Baujahr: frühes 20. Jahrhundert",
 "baustil": "Stil: Holzbau, kräftig gestrichen",
-"gf_bis": "2577",
-"gf_von": "2569",
+"gf_bis": "2612",
+"gf_von": "2604",
 "liegt_in": [
 "Nesborg"
 ],
@@ -21825,8 +21825,8 @@
 "adresse": "Rosenstraße 41",
 "baujahre": "Baujahr: um 1900 als Giebelhaus",
 "baustil": "Stil: Backstein-Giebelhaus mit farbig abgesetztem Ziergiebel",
-"gf_bis": "2229",
-"gf_von": "2221",
+"gf_bis": "2264",
+"gf_von": "2256",
 "hat_adresse": [
 "Rosenstraße 41"
 ],
@@ -21847,8 +21847,8 @@
 "adresse": "Landstraße 34",
 "baujahre": "Baujahr: ehemalige Bootswerft-Werkhalle, frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein mit Sheddach",
-"gf_bis": "2568",
-"gf_von": "2560",
+"gf_bis": "2603",
+"gf_von": "2595",
 "hat_adresse": [
 "Landstraße 34"
 ],
@@ -22762,7 +22762,9 @@
 "adresse": "Schloßwerder 1",
 "baujahre": "Baujahr: 1553–1571, barocker Umbau 1706",
 "baustil": "Stil: Renaissance mit barocker Überformung",
-"gf_bis": "1509",
+"dach": "Haube",
+"geschosse": "2–3",
+"gf_bis": "1547",
 "gf_von": "1497",
 "hat_adresse": [
 "Schloßwerder 1"
@@ -22770,7 +22772,12 @@
 "liegt_in": [
 "Reetum"
 ],
-"material": "Reet",
+"material": [
+"Backstein",
+"Marmor",
+"Reet",
+"Sandstein"
+],
 "nummer": "R-39",
 "stil": "Renaissance mit barocker Überformung",
 "stufe": "G",
