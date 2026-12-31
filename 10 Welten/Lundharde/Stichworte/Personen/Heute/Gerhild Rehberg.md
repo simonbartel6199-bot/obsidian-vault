@@ -7,7 +7,7 @@ aliases: ["LU-P-00612"]
 alter: 58
 viertel: []
 organisation: []
-rolle: "Pfarrgemeinderat-Vorsitz: Gerhild Rehberg (58)"
+rolle: "Vorsitzende des Pfarrgemeinderats St"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

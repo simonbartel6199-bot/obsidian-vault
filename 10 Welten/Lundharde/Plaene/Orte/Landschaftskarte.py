@@ -68,6 +68,7 @@ P = {
     "hellblau_yachthafen": "#17d9ff",  # Hellblau: Yachthafen
     "blau_dunkel2": "#0b6a86",
     "braun3": "#7d6a45",
+    "bach": "#2f6fae",  # Bach
     "hellgelb_landstrassen": "#ffe9a8",  # Hellgelb: Landstraßen
     "sand": "#efe7d2",
     "grau4": "#5a5a5a",
@@ -4590,6 +4591,12 @@ with p.gruppe():
     p.flaeche([(849.0, 834.0), (846.0, 837.0), (847.0, 855.0), (844.0, 867.0), (833.0, 879.0), (833.0, 885.0), (837.0, 888.0),
                 (856.0, 888.0), (865.0, 902.0), (873.0, 905.0), (878.0, 897.0), (878.0, 882.0), (883.0, 878.0), (896.0, 877.0),
                 (900.0, 872.0), (899.0, 866.0), (893.0, 862.0), (872.0, 858.0), (862.0, 849.0), (858.0, 838.0), (854.0, 834.0)], fill=P["sand"], stroke=P["rot_orte"], stroke_width=3, stroke_linejoin='round')
+    # Bach am Bekhof (31.12.2026), Punkte in Metern: aus den Hügeln beim Sünnenhang zu den Teichen, von dort in die Erlenbek
+    for bach in ([(41780, 30820), (41300, 31060), (40750, 31140), (40150, 31180), (39550, 31150), (39000, 31000), (38620, 30740), (38330, 30350), (38180, 29960), (38220, 29650),
+                  (38330, 29400), (38390, 29290), (38350, 29200), (38290, 29168), (38258, 29164)],
+                 [(38132, 29058), (38086, 29058), (37856, 29050), (37636, 29128), (37000, 29180), (36400, 29330), (35800, 29250), (35200, 29420), (34700, 29380), (34300, 29400)]):
+        for _ in range(2): bach = bach[:1]+[(a[0]*(1-t)+b[0]*t, a[1]*(1-t)+b[1]*t) for a, b in zip(bach, bach[1:]) for t in (.25, .75)]+bach[-1:]
+        p.pfad("M"+" ".join(f"{x*MASSSTAB:.2f},{y*MASSSTAB:.2f}" for x, y in bach), fill='none', stroke=P["bach"], stroke_width=0.5, stroke_linejoin='round', stroke_linecap='round')
     p.text(355.0, 173.0, 'Ostsee', font_size=26, text_anchor='middle', fill=P["weiss"], font_style='italic')
     p.text(446.0, 230.0, 'Leuchtturm Bakenplate', font_size=11, text_anchor='middle', fill=P["weiss"])
     p.text(527.0, 391.0, 'Leuchtturm Sandhörn', font_size=11, text_anchor='middle', fill=P["gruen_dunkel3"])
@@ -4609,7 +4616,7 @@ with p.gruppe():
     p.text(197.0, 648.0, 'Steenbek', font_size=12, text_anchor='middle', fill=P["weiss"], font_style='italic')
     p.text(568.0, 648.0, 'Kleiner Hafen', font_size=11, text_anchor='middle', fill=P["weiss"])
     for x, y, t in (
-            (372.0, 664.0, 'Krumme Au'), (689.0, 667.0, 'Nordau'), (672.0, 381.0, 'Nordau'),
+            (372.0, 664.0, 'Krumme Au'), (689.0, 667.0, 'Erlenbek'), (672.0, 381.0, 'Nordau'),
     ):
         p.text(x, y, t, font_size=12, text_anchor='middle', fill=P["weiss"], font_style='italic')
     p.text(521.0, 687.0, 'Frederikskoog', font_size=14, text_anchor='middle', fill=P["rot"], font_weight='bold')

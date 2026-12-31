@@ -7,7 +7,7 @@ aliases: ["LU-P-00624"]
 alter: 41
 viertel: []
 organisation: []
-rolle: "Älteste: Larissa Kessler (41)"
+rolle: "Älteste der Freikirche"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

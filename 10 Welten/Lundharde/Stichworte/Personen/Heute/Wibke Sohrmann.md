@@ -7,7 +7,7 @@ aliases: ["LU-P-00634"]
 alter: 66
 viertel: []
 organisation: []
-rolle: "Älteste: Wibke Sohrmann (66)"
+rolle: "Älteste der Schifferkirche Langby"
 ort: ["[[Langby]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

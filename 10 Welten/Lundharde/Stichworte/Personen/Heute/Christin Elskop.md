@@ -7,7 +7,7 @@ aliases: ["LU-P-00623"]
 alter: 33
 viertel: []
 organisation: []
-rolle: "Küsterin und Organistin in Personalunion: Christin Elskop (33)"
+rolle: "Küsterin und Organistin an der Nikolaikirche"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

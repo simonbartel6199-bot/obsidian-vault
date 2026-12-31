@@ -7,7 +7,7 @@ aliases: ["LU-P-00615"]
 alter: 39
 viertel: []
 organisation: []
-rolle: "Küster und Organist in Personalunion: Valentin Krey (39)"
+rolle: "Küster und Organist an St"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

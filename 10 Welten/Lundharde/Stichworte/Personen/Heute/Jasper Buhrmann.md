@@ -7,7 +7,7 @@ aliases: ["LU-P-00617"]
 alter: 38
 viertel: []
 organisation: []
-rolle: "Kirchenvorstand-Vorsitz: Jasper Buhrmann (38)"
+rolle: "Vorsitzender des Kirchenvorstands der Marienkirche"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

@@ -7,7 +7,7 @@ aliases: ["LU-P-00603"]
 alter: 61
 viertel: []
 organisation: ["[[Bistum Nesborg]]"]
-rolle: "Pfarrgemeinderat-Vorsitz: Hedwig Trentmann (61)"
+rolle: "Vorsitzende des Pfarrgemeinderats St"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

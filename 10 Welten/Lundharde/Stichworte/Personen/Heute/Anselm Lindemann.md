@@ -7,7 +7,7 @@ aliases: ["LU-P-00606"]
 alter: 59
 viertel: []
 organisation: ["[[Bistum Nesborg]]"]
-rolle: "Pfarrgemeinderat-Vorsitz: Anselm Lindemann (59)"
+rolle: "Vorsitzender des Pfarrgemeinderats St"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

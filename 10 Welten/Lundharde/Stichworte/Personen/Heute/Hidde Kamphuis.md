@@ -7,7 +7,7 @@ aliases: ["LU-P-00628"]
 alter: 56
 viertel: []
 organisation: []
-rolle: "Kirchenvorstand-Vorsitz: Hidde Kamphuis (56)"
+rolle: "Vorsitzender des Kirchenvorstands in Frederikskoog"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

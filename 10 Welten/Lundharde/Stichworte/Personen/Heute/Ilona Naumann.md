@@ -7,9 +7,10 @@ aliases: ["LU-P-01036"]
 alter: 53
 viertel: []
 organisation: []
-rolle: "arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb n"
-ort: ["[[Nesborg-Arena]]"]
-ort_art: "Organisation"
+rolle: "Mitarbeiterin der Apotheke am Markt in Nesborg"
+ort: ["[[Ostkoppel]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Ostkoppel]]"]
 quelle: ["Hoefebuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,10 +19,10 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-53 Jahre · arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb n
+53 Jahre · Mitarbeiterin der Apotheke am Markt in Nesborg
 
 ## Stichworte
-- Seine Frau, Ilona Naumann (53), arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb nichts zu tun
+- hat mit dem Betrieb nichts zu tun
 
 ## Verbunden mit
 - [[Nesborg]]

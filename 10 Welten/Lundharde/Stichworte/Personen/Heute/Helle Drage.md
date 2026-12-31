@@ -7,7 +7,7 @@ aliases: ["LU-P-00622"]
 alter: 52
 viertel: []
 organisation: []
-rolle: "Älteste: Helle Drage (52)"
+rolle: "Älteste der Nikolaikirche"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

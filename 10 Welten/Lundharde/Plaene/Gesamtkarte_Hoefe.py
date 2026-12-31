@@ -10,7 +10,7 @@ Eigener fester Zufallsstartwert (1782), jeder Lauf zeichnet dasselbe. Nur numpy.
 Aufruf:  python3 Gesamtkarte_Hoefe.py [Zielordner]
 schreibt Gesamtkarte_Hof_<Name>.svg (20 Blätter), ergänzt Strassenregister.json und Haltestellen.json.
 """
-import contextlib, io, json, os
+import contextlib, io, json, os, re
 import numpy as np
 with contextlib.redirect_stdout(io.StringIO()):
     import Gesamtkarte_Skript as K
@@ -234,7 +234,9 @@ h.ruf(-8, 4, "Hofplatz, Wendefläche"); h.ende(c)
 h = hof(6, "Bekhof", 38276, 29107, 0, "Forellenzucht, elf Teiche", (-110, -40))
 h.land(rk(0, -34, 32, 34), ((8, -44), (4, -80), (-20, -150)), garten=rk(-196, -64, 94, 78))
 T = [(-30-38*i, -30+34*j) for j, n in ((0, 4), (1, 4), (2, 3)) for i in range(n)]; GR = [np.array([(-30-38*i, -30), (-30-38*i, 38)]) for i in range(3)]
-for y in (-49, 57): zug(h.l((-18, y), (-190, y), (-420, y+(30 if y > 0 else -8)), (-640, y+70)), "#7fa9c4", 2.6, "Zulaufgraben" if y < 0 else "Ablaufgraben zurück zur Bek", ' stroke-linecap="round"'); h.weg.append(h.l((-18, y), (-190, y), (-420, y)))
+BACH = [np.array([tuple(map(float, q.split(","))) for q in t.split()])/.02117 for t in re.findall(r'<path d="M([^"]+)"[^>]*stroke="#2f6fae"', open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "Orte", "Landschaftskarte.svg"), encoding="utf-8").read())]
+for b, n in zip(BACH, ("Bach aus den Hügeln beim Sünnenhang", "Bach zur Erlenbek")): zug(b, "#7fa9c4", 3, n, ' stroke-linecap="round"')
+for y in (-49, 57): zug(h.l((-18, y), (-144, y)), "#7fa9c4", 2.6, "Verteilgraben zu den Teichen" if y > 0 else "Ablaufgraben der Teiche", ' stroke-linecap="round"'); h.weg.append(h.l((-18, y), (-190, y), (-420, y)))
 for a, b in [((-30-38*i, -49), (-30-38*i, 4)) for i in range(4)]+[((-30-38*i, 4), (-30-38*i, 57)) for i in range(4)]: zug(h.l(a, b), "#7fa9c4", 1.6, "Überlauf")
 for y in (-13, 21): h.weg.append(weg_(h, ((2, y), (-90, y), (-180, y)), "Kiesweg", 2.4, "#ddd2b8"))
 for i, (x, y) in enumerate(T):
@@ -242,7 +244,7 @@ for i, (x, y) in enumerate(T):
 h.flaeche(rk(0, -40, 34, 40), SCHO, "Hofplatz, Kies"); c = h.bau("Wohnhaus von 1923", 12, -20, 17, 10, WO, 90, nr="1", oef="Hof Bekhof, Wohnhaus", schr=("Wohnhaus", 0, 15)); h.bau("Anbau am Wohnhaus", 21.2, -23, 8, 8, WO)
 h.bau("Brutanlage", 42, -34, 16, 10, HO, 90, schr=("Brutanlage", 8, 2, "start")); h.bau("Aufzuchthalle", 43, -8, 28, 12, HA, 90, schr=("Aufzuchthalle", 9, 2, "start")); h.bau("Räucherei", 42, 16, 11, 9, ST_, 90, oef="Räucherei Bekhof", schr=("Räucherei", 8, 2, "start")); h.bau("Verkaufsraum", 42, 32, 9, 8, HO, 90, oef="Verkaufsraum Bekhof", schr=("Verkaufsraum", 8, 2, "start"))
 for x, y in ((-49, 4), (-125, -30), (-87, 38), (-125, 4), (-49, -30)): baum(h.l((x, y)), 3.6, ("#6f8f5a", "#86a56c", "#9dba84"))
-h.ruf(-200, -54, "Zulaufgraben", "end"); h.ruf(-200, 70, "Ablaufgraben", "end"); h.ende(c, hecke=False)
+h.ruf(-200, -54, "Bach zur Erlenbek", "end"); h.ruf(100, 128, "Bach", "end"); h.ende(c, hecke=False)
 
 # ---- Hof 7: Äpfel, Mosterei
 h = hof(7, "Sünnenhang", 42527, 30246, 6, "Apfelanbau und Mosterei, 28 ha", (-60, 30))

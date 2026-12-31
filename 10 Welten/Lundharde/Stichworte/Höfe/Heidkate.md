@@ -11,17 +11,22 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 13 · Am westlichen Kreisrand, unmittelbar an einer großen Heidefläche, die bis an den Hof heranreicht
+Hof 13 · Berufsimkerei im Wanderbetrieb. Die Heidkate liegt am westlichen Kreisrand an einer großen Heidefläche, die bis an den Hof reicht
 
 ## Stichworte
-- Der Hof: Niedriges Wohnhaus von 1901 mit angebautem Wirtschaftsteil, daneben die Schleuderei in einem Anbau von 1988: Schleuder, Rührwerk, Abfüllung, Lager
-- Der Betrieb: Rund 320 Bienenvölker im Wanderbetrieb
-- Windpark Geestrücken: Der Hof ist Mitglied der Betreibergenossenschaft, ohne dass Räder auf eigenem Land stehen — ein Anteil, der jährlich ausschüttet
-- Die Leute: Focko Eilts (52) in zweiter Generation, gelernter Tischler und Imkermeister
-- Was den Hof ausmacht: Eilts ist über die Hälfte des Jahres unterwegs und kennt dadurch mehr Höfe im Kreis als jeder andere
+- Größe: rund 320 Bienenvölker, zwei Ackerschläge in der Nähe
+- Verkauf: ab Hof, beide Wochenmärkte, Läden
+- Adresse: Heidkate 1
+- Entfernung: 14,2 km nach Langby, 23,0 km nach Reetum
+- Nachbarhöfe: Westerfeld 2,9 km, Wiesenkamp 5,7 km
+- Windgenossenschaft: Genosse ohne Anlage
+- April: Weiden und Obstblüte
+- Mai: Apfelplantagen am Sünnenhang, danach der Raps am Grenzkamp
+- Juli: Linden in Reetum und Nesborg
+- August: die eigene Heide
 
 ## Verbunden mit
-- [[Focko Eilts]] · [[Reetum]] · [[Nesborg]] · [[Langby]]
+- [[Bianca Eilts]] · [[Focko Eilts]] · [[Lennart Eilts]] · [[Reetum]] · [[Nesborg]] · [[Langby]] · [[Westerfeld]] · [[Wiesenkamp]] · [[Sünnenhang]] · [[Grenzkamp]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 13 · Heidkate]]

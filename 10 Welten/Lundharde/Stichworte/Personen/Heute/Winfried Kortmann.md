@@ -7,7 +7,7 @@ aliases: ["LU-P-00610"]
 alter: 63
 viertel: []
 organisation: ["[[Bistum Nesborg]]"]
-rolle: "Küster: Winfried Kortmann (63)"
+rolle: "Küster an St"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

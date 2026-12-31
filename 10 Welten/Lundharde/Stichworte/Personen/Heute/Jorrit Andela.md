@@ -7,7 +7,7 @@ aliases: ["LU-P-00631"]
 alter: 52
 viertel: []
 organisation: []
-rolle: "Prediger: Jorrit Andela (52)"
+rolle: "Prediger der Mennonitengemeinde"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

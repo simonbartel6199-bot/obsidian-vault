@@ -30,6 +30,7 @@ def pfade(fill, stroke=None, sw=None):                           # Linien und Fl
             r += [A(*[tuple(map(float, q)) for q in re.findall(r"(-?[\d.]+),(-?[\d.]+)", t)])/LK for t in g["d"].split("M") if t.strip()]
     return r
 WASSER, INSEL, STRAND, BERG, MARSCH, ORTE_ = pfade("#14509b"), pfade("#7fcf88"), pfade("#ffd400"), pfade("#cfdcb8"), pfade("#dfe6c4"), pfade("none", "#d20000")
+BACH = pfade("none", "#2f6fae")
 STUECK, WIRT = pfade("none", "#ffe9a8", "1.3"), pfade("none", "#7a5326")                     # 177 Landstraßenstücke, 4 Wirtschaftswege
 lk = lambda *p: A(*p)/LK
 
@@ -237,7 +238,7 @@ def kopf(name, titel):
     w(f"<title>Gesamtkarte der Lundharde – {titel}</title>"); w(f"<!-- Gesamtkarte der Lundharde, 1 Einheit = 1 m, ganzer Kreis: {titel}. Linien breiter als in Wirklichkeit, Lage maßstäblich -->")
     w(f"<!-- Palette: Land {F_['land']}, Bergland {F_['berg']}, Marsch {F_['marsch']}, Wasser {F_['wasser']}, Strand {F_['strand']}, Orte {F_['ort']}, Schrift {KON}, Papier {P['papier']} -->")
     w(f'<defs><clipPath id="blatt"><rect x="{VB[0]}" y="{VB[1]}" width="{VB[2]}" height="{VB[3]}"/></clipPath></defs><g clip-path="url(#blatt)"><!-- Land --><rect x="{VB[0]}" y="{VB[1]}" width="{VB[2]}" height="{VB[3]}" fill="{F_["land"]}"/>')
-    sam(BERG, f'fill="{F_["berg"]}"', "Bergland mit Wald"); sam(MARSCH, f'fill="{F_["marsch"]}"', "Marsch"); sam(WASSER, f'fill="{F_["wasser"]}" fill-rule="evenodd" stroke="#5f8fb0" stroke-width="30"', "Ostsee, Lundsee und Flüsse")
+    sam(BERG, f'fill="{F_["berg"]}"', "Bergland mit Wald"); sam(MARSCH, f'fill="{F_["marsch"]}"', "Marsch"); sam(WASSER, f'fill="{F_["wasser"]}" fill-rule="evenodd" stroke="#5f8fb0" stroke-width="30"', "Ostsee, Lundsee und Flüsse"); sam(BACH, 'fill="none" stroke="#5f8fb0" stroke-width="35"', "Bach am Bekhof", False)
     sam(STRAND, f'fill="{F_["strand"]}"', "Strand"); sam(INSEL, f'fill="{F_["insel"]}" stroke="#5f8fb0" stroke-width="30"', "Inseln"); sam(ORTE_, f'fill="{F_["ort"]}" fill-opacity=".8" stroke="#a86a52" stroke-width="40"', "Städte und Dörfer, Ortsgrenzen")
     sam([A((h["x"]-120, h["y"]-120), (h["x"]+120, h["y"]-120), (h["x"]+120, h["y"]+120), (h["x"]-120, h["y"]+120)) for h in K.reg["oeffentlich"] if h.get("ort") == "Höfe" and h["name"].endswith("Wohnhaus")], f'fill="{P["fachwerk"]}"', "Einzelne Höfe")
 def bahn_(b=150):

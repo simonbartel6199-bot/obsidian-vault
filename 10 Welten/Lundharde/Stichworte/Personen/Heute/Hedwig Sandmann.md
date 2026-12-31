@@ -7,7 +7,7 @@ aliases: ["LU-P-00614"]
 alter: 63
 viertel: []
 organisation: []
-rolle: "Pfarrgemeinderat-Vorsitz: Hedwig Sandmann (63)"
+rolle: "Vorsitzende des Pfarrgemeinderats St"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

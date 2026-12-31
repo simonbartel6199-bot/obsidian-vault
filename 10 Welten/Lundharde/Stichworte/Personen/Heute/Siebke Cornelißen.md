@@ -7,7 +7,7 @@ aliases: ["LU-P-00638"]
 alter: 50
 viertel: []
 organisation: []
-rolle: "Küsterin: Siebke Cornelißen (50)"
+rolle: "Küsterin in Sandhörn"
 ort: ["[[Sandhörn]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

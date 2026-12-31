@@ -7,7 +7,7 @@ aliases: ["LU-P-00601"]
 alter: 29
 viertel: []
 organisation: ["[[Bistum Nesborg]]"]
-rolle: "Domorganist: Fiete Havermann (29) — jüngster Kirchenmusiker des Kreises"
+rolle: "Domorganist"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

@@ -7,7 +7,7 @@ aliases: ["LU-P-00642"]
 alter: 44
 viertel: []
 organisation: []
-rolle: "Küsterin: Wiete Ockens (44)"
+rolle: "Küsterin in Bakendorp"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

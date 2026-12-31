@@ -7,7 +7,7 @@ aliases: ["LU-P-00629"]
 alter: 63
 viertel: []
 organisation: []
-rolle: "Älteste: Tine Sietsma (63)"
+rolle: "Älteste der Kirche Frederikskoog"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

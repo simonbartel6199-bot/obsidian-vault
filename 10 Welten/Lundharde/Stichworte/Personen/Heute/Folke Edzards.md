@@ -7,7 +7,7 @@ aliases: ["LU-P-00636"]
 alter: 61
 viertel: []
 organisation: []
-rolle: "Kirchenvorstand-Vorsitz: Folke Edzards (61)"
+rolle: "Vorsitzender des Kirchenvorstands in Sandhörn"
 ort: ["[[Sandhörn]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

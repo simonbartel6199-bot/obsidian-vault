@@ -7,7 +7,7 @@ aliases: ["LU-P-00621"]
 alter: 58
 viertel: []
 organisation: []
-rolle: "Kirchenvorstand-Vorsitz: Grete Kollmar (58)"
+rolle: "Vorsitzende des Kirchenvorstands der Nikolaikirche"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

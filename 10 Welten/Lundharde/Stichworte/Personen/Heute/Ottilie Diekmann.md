@@ -7,7 +7,7 @@ aliases: ["LU-P-00604"]
 alter: 67
 viertel: []
 organisation: ["[[Bistum Nesborg]]"]
-rolle: "Küsterin: Ottilie Diekmann (67)"
+rolle: "Küsterin an St"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

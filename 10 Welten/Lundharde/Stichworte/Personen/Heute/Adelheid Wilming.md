@@ -7,7 +7,7 @@ aliases: ["LU-P-00609"]
 alter: 65
 viertel: []
 organisation: ["[[Bistum Nesborg]]"]
-rolle: "Pfarrgemeinderat-Vorsitz: Adelheid Wilming (65)"
+rolle: "Vorsitzende des Pfarrgemeinderats St"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

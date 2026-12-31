@@ -7,7 +7,7 @@ aliases: ["LU-P-00595"]
 alter: 44
 viertel: []
 organisation: []
-rolle: "Vorsitz des Ältestenrats: Tobias Grothe (44)"
+rolle: "Vorsitzender des Ältestenrats der Freikirche"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Gebaeudefuehrer_der_Lundharde", "Gemeindebuch_der_Lundharde"]

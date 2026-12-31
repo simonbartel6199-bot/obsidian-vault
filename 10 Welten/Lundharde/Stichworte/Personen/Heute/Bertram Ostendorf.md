@@ -7,7 +7,7 @@ aliases: ["LU-P-00607"]
 alter: 44
 viertel: []
 organisation: ["[[Bistum Nesborg]]"]
-rolle: "Organist: Bertram Ostendorf (44)"
+rolle: "Organist an St"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

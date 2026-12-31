@@ -7,7 +7,7 @@ aliases: ["LU-P-00635"]
 alter: 44
 viertel: []
 organisation: []
-rolle: "Küster und Organist in Personalunion: Tord Hemme (44)"
+rolle: "Küster und Organist in Langby"
 ort: ["[[Langby]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

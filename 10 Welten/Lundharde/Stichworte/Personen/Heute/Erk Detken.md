@@ -7,7 +7,7 @@ aliases: ["LU-P-00640"]
 alter: 58
 viertel: []
 organisation: []
-rolle: "Kirchenvorstand-Vorsitz: Erk Detken (58)"
+rolle: "Vorsitzender des Kirchenvorstands in Bakendorp"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

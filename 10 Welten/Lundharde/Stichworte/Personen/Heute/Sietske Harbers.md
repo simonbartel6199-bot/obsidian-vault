@@ -7,7 +7,7 @@ aliases: ["LU-P-00641"]
 alter: 66
 viertel: []
 organisation: []
-rolle: "Älteste: Sietske Harbers (66)"
+rolle: "Älteste der Kirche Bakendorp"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

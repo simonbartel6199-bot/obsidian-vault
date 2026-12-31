@@ -7,7 +7,7 @@ aliases: ["LU-P-00633"]
 alter: 52
 viertel: []
 organisation: []
-rolle: "Kirchenvorstand-Vorsitz: Silke-Maria Piening (52)"
+rolle: "Vorsitzende des Kirchenvorstands in Langby"
 ort: ["[[Langby]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

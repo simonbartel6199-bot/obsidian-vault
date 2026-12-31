@@ -7,7 +7,7 @@ aliases: ["LU-P-00613"]
 alter: 64
 viertel: []
 organisation: []
-rolle: "Küsterin: Roswitha Winkelmann (64)"
+rolle: "Küsterin an St"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

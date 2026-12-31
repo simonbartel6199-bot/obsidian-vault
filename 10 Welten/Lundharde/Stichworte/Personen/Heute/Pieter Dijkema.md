@@ -7,7 +7,7 @@ aliases: ["LU-P-00632"]
 alter: 58
 viertel: []
 organisation: []
-rolle: "Diakon: Pieter Dijkema (58)"
+rolle: "Diakon der Mennonitengemeinde"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

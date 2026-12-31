@@ -7,7 +7,7 @@ aliases: ["LU-P-00618"]
 alter: 27
 viertel: []
 organisation: []
-rolle: "Organist: Finn Isernhagen (27) — spielt sonntags auch mal ein modernes Arrangeme"
+rolle: "Organist an der Marienkirche"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

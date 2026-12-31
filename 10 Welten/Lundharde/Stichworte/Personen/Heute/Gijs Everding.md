@@ -7,7 +7,7 @@ aliases: ["LU-P-00630"]
 alter: 38
 viertel: []
 organisation: []
-rolle: "Organist und Küster in Personalunion: Gijs Everding (38)"
+rolle: "Organist und Küster in Frederikskoog"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

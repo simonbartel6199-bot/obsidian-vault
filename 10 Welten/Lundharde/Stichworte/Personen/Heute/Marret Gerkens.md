@@ -7,7 +7,7 @@ aliases: ["LU-P-00637"]
 alter: 68
 viertel: []
 organisation: []
-rolle: "Älteste: Marret Gerkens (68)"
+rolle: "Älteste der Kirche Sandhörn"
 ort: ["[[Sandhörn]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]

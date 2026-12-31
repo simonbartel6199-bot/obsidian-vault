@@ -11,17 +11,17 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 16 · Direkt auf der Kante zwischen Marsch und Geest, das Meer knapp zwei Kilometer nördlich — und ohne einen einzigen Ackerschlag im Umkreis von zwei Kilometern
+Hof 16 · Bio-Legehennen. Der Wiesenkamp liegt auf der Kante zwischen Marsch und Geest, gut zweieinhalb Kilometer von der Küste
 
 ## Stichworte
-- Der Hof: Wohnhaus von 1934 und daneben, in einigem Abstand, die beiden Ställe — Warmställe mit Wintergarten und Auslaufklappen, gebaut 2011 und 2018, jeweils mit vorgelagerter Kaltscharrfläche
-- Der Betrieb: 6.000 Legehennen nach EU-Bio-Verordnung, zertifiziert seit 2011. Vier Quadratmeter Auslauf je Tier, also rund 2,4 Hektar Marschwiese, in Abschnitten beweidet
-- Die Leute: Ubbo Freerks (48) hat 2011 umgestellt, nachdem der Milchbetrieb seiner Eltern zu klein geworden war
-- Was den Hof ausmacht: Bio heißt Auslauf, und Auslauf heißt Habicht, Fuchs und Marder
-- Nachbarschaft: Das Bio-Futter kommt zu einem Teil von Riedel und Nagel auf Aumarsch — quer durch den Kreis, über fünfzig Kilometer, weil es näher niemanden gibt, der zertifiziert ist
+- Größe: 6.000 Hennen, rund 2,4 ha Auslauf, rund 1,7 Millionen Eier im Jahr
+- Verkauf: Läden in Langby, Reetum und Nesborg, Wochenmarkt Nesborg, Automat am Hoftor
+- Adresse: Wiesenkamp 1
+- Entfernung: 6,6 km nach Langby, 15,4 km nach Reetum
+- Nachbarhöfe: Westerfeld 3,0 km, Heidkate 5,7 km
 
 ## Verbunden mit
-- [[Reetum]] · [[Nesborg]] · [[Langby]] · [[Marsch]] · [[Geest]] · [[Aumarsch]] · [[Theresa Freerks-Rasmussen]]
+- [[Emilia Freerks]] · [[Niklas Freerks]] · [[Theresa Freerks-Rasmussen]] · [[Ubbo Freerks]] · [[Reetum]] · [[Nesborg]] · [[Langby]] · [[Marsch]] · [[Geest]] · [[Westerfeld]] · [[Heidkate]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 16 · Wiesenkamp]]
