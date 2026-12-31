@@ -97,6 +97,13 @@ for i, (a, b, c, e) in enumerate(G_, 1):
     mitte = (A(*a)+A(*c))/2
     GAS[i] = [np.array([mitte, b]), np.array([mitte, e])]
 bardau_y = lambda x: float(np.interp(x, BARDAU[:, 0], BARDAU[:, 1]))
+# Ufer der breiten Bardau (Simon, 31.12.2026: breit wie auf der Landschaftskarte): Nordufer am Haus Rickmers, Südufer nach der Landschaftskarte
+def weich(p, n=2):
+    for _ in range(n): p = np.vstack([p[:1]] + [np.array([a*.75+b*.25, a*.25+b*.75]) for a, b in zip(p[:-1], p[1:])] + [p[-1:]])
+    return p
+NORDUFER = np.vstack([weich(A((11400, 21440), (11950, 21575), (12180, 21600), (12330, bardau_y(12330)-13), (12400, bardau_y(12400)-13))), BARDAU[BARDAU[:, 0] > 12400]-A(0, 13)])
+SUEDUFER = weich(A((15300, 22446), (14535, 22338), (14218, 22230), (13590, 22220), (13222, 22140), (12844, 22163), (12357, 22362), (11507, 22102), (11400, 22104)))
+FLUSS = np.vstack([NORDUFER, SUEDUFER])
 GAS[2][1] = np.vstack([GAS[2][1], [12430.0, bardau_y(12430)-46]])     # Stichweg zur Bardau wegen K-45 Haus Rickmers
 LAND = A((16060, 20690), (13935, 19934), (11653, 19022))             # Landstraße Reetum – Westen (Landschaftskarte)
 t_ = (13790-11653)/(13935-11653); ANSCHL = A(13790, 19022+(19934-19022)*t_)
@@ -245,19 +252,19 @@ for nm, ast, seite, s in (("Laden Matzen", 0, -1, skir), ("Laden Jarchow", 0, 1,
     if e.get("bank") is None and nm == "Haus Gosch": c, u = bei(LW, e["s"]); e["bank"] = re_(c-quer(u)*(HALB+.45)+u*2.9, u, 1.5, .4)
 
 # ============================================================ Zeichnen ============================================================
-VB = (11950, 19780, 2700, 2010)
+VB = (11950, 19780, 2700, 2720)
 w(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{VB[0]} {VB[1]} {VB[2]} {VB[3]+170}" font-family="Georgia, \'Times New Roman\', serif">')
 w("<title>Gesamtkarte der Lundharde – Ausschnitt Langby</title>")
 w("<!-- Gesamtkarte der Lundharde, 1 Einheit = 1 m, Ausschnitt Langby -->")
 w(f'<rect x="{VB[0]}" y="{VB[1]}" width="{VB[2]}" height="{VB[3]+170}" fill="#dfe7c8"/>')
-rf = np.random.default_rng(1323); xs = np.arange(11700, 14900, 96.); ys = [19500, 19990, 20430, 20870, 21330, 21800, 22300]
+rf = np.random.default_rng(1323); xs = np.arange(11700, 14900, 96.); ys = [19500, 19990, 20430, 20870, 21330, 21800, 22300, 22800]
 for a, b in zip(ys[:-1], ys[1:]):                         # Flur: Marschgrünland und Äcker, durch Gräben getrennt
     for x in xs:
         f = rf.choice(["#dfe7c8", "#d3dfb6", "#dbe3bf", "#e6e0bd"], p=[.35, .3, .2, .15]); k = lambda x_, y_: (x_-(y_-20800)*.062, y_)
         fl([k(x, a), k(x+96, a), k(x+96, b), k(x, b)], f, "Feldstück 96 m breit mit Graben", "#93ab7c", 1.6)
 fl(UMRISS, "#d9dcb6", "Ortsfläche Langby 2,78 km²", "#8fa87a", 2)
 th = np.linspace(0, 2*np.pi, 73)[:-1]; fl(np.c_[KERN[0]+KA*np.cos(th), KERN[1]+KB*np.sin(th)], "#e2d6b8", "Innendorf 772 x 580 m, 0,35 km²")
-zug(BARDAU, P["hellgruen"], 38, "Uferstreifen der Bardau, Schilf"); zug(BARDAU, "#17466c", 27.5); zug(BARDAU, P["wasser"], 26, "Fluss Bardau 26 m")
+fl(FLUSS, "#3d7fb0", "Fluss Bardau, rund 550 bis 700 m breit, 2 bis 3 m tief", P["hellgruen"], 12); fl(FLUSS, "#3d7fb0", "Ufer der Bardau", "#17466c", 1.5)
 fl(KH, "#a9bb88", "Kirchhof 42 x 39 m", P["grau2"], .8); fl(ANGER, "#a4bd86", "Anger 62 x 88 m", P["gruen"], .5)
 fl(SCH, "#d8c9a4", "K-36 Schulhof 40 x 32 m", P["grau2"], .5); fl(GHV, "#c9c4b6", "K-37 Aufstellfläche vor den Toren 30 x 12,5 m"); fl(RAH, "#cdc3a8", "Betriebshof Rathje 24 x 24 m", P["grau2"], .4)
 fl(SPA, "#9db97c", "Sportplatz Langbyer SV, Anlage 112 x 76 m", P["gruen"], .8); fl(SP, "#86ab66", "Spielfeld 100 x 64 m", P["papier"], .7)
@@ -348,12 +355,12 @@ for q, s, g in ((KH.mean(0)-nn*-12, "Schifferkirche", 6.5), (ANGER.mean(0), "Ang
 for e in HAEUSER:
     if e["art"] == "fachwerk" and "name" in e: c = e["mitte"]; n_ = nn if e["mitte"][1] < bei(LS, min(np.arange(0, lang(LS), 4.), key=lambda s: abs(bei(LS, s)[0][0]-c[0])))[0][1] else -nn; txt(c+n_*9+A(1.4, 0), e["name"], 4.2, wi(n_), fett=True, anker="start" if n_[1] < 0 else "end")
 for i in GAS: txt(GAS[i][0][-1]+A(-2, -14 if i != 13 else 8), f"{i}.", 24, fett=True, farbe=P["fachwerk"])
-txt(A(12700, bardau_y(12700)+5), "Bardau", 15, wi(A(840, -129)), "#cfe0ee", kursiv=True, halo=False); txt(A(14180, bardau_y(14180)+5), "Bardau", 15, 4, "#cfe0ee", kursiv=True, halo=False)
+txt(A(13300, 21930), "Bardau", 80, 0, "#cfe0ee", kursiv=True, halo=False)
 txt(A(13960, 19925), "nach Reetum", 12, 19.6, kursiv=True); txt(A(14530, 20945), "K 216 nach Reetum", 11, 16.5, kursiv=True); txt(A(12098, 20762), "nach Westen", 10, 35, kursiv=True); txt(A(14470, 21555), "nach Reetum", 11, 26, kursiv=True)
 txt(A(12330, 19990), "Langby", 92, fett=True); txt(A(12330, 20040), "2.200 Einwohner · 2,78 km²", 22)
 # Leiste: Legende, Maßstab, Nordpfeil
 y0 = VB[1]+VB[3]; w(f'<rect x="{VB[0]}" y="{y0}" width="{VB[2]}" height="170" fill="{P["papier"]}" stroke="{P["kontur"]}" stroke-width="2"/>')
-for k, (f, t) in enumerate([(F["fachwerk"], "Fachwerkhaus, Innendorf"), (F["backstein"], "Backsteinhaus, Außendorf"), ("#7a6f5c", "Nebengebäude"), (P["papier"], "Lange Straße, gepflastert"), ("#eadfbf", "Gasse, Sand mit Grasrand"), ("#ffe9a8", "Landstraße"), (P["schwarz"], "Bahn"), (P["wasser"], "Fluss")]):
+for k, (f, t) in enumerate([(F["fachwerk"], "Fachwerkhaus, Innendorf"), (F["backstein"], "Backsteinhaus, Außendorf"), ("#7a6f5c", "Nebengebäude"), (P["papier"], "Lange Straße, gepflastert"), ("#eadfbf", "Gasse, Sand mit Grasrand"), ("#ffe9a8", "Landstraße"), (P["schwarz"], "Bahn"), ("#3d7fb0", "Fluss")]):
     x, y = VB[0]+50+(k//2)*430, y0+42+(k % 2)*58; w(f'<rect x="{x}" y="{y}" width="46" height="24" fill="{f}" stroke="{P["kontur"]}" stroke-width="1.5"/>'); txt(A(x+60, y+20), t, 24, anker="start", halo=False)
 x, y = VB[0]+1880, y0+70
 for k in range(5): w(f'<rect x="{x+k*100}" y="{y}" width="100" height="14" fill="{P["schwarz"] if k % 2 == 0 else P["papier"]}" stroke="{P["schwarz"]}" stroke-width="1.5"/>')
