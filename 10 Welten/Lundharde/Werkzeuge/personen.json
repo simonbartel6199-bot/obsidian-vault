@@ -4546,10 +4546,10 @@
   "abschnitt": "Die Marktstände",
   "kopf": [
    "Buch vom Leben in Nesborg",
-   "Marktviertel",
+   "2 · Marktviertel",
    "Die Marktstände"
   ],
-  "zeile": 55,
+  "zeile": 54,
   "art": "zelle"
  },
  {
@@ -4561,10 +4561,10 @@
   "abschnitt": "Die Marktstände",
   "kopf": [
    "Buch vom Leben in Nesborg",
-   "Marktviertel",
+   "2 · Marktviertel",
    "Die Marktstände"
   ],
-  "zeile": 56,
+  "zeile": 55,
   "art": "zelle"
  },
  {
@@ -4576,10 +4576,10 @@
   "abschnitt": "Die Marktstände",
   "kopf": [
    "Buch vom Leben in Nesborg",
-   "Marktviertel",
+   "2 · Marktviertel",
    "Die Marktstände"
   ],
-  "zeile": 57,
+  "zeile": 56,
   "art": "zelle"
  },
  {
@@ -4591,10 +4591,10 @@
   "abschnitt": "Die Marktstände",
   "kopf": [
    "Buch vom Leben in Nesborg",
-   "Marktviertel",
+   "2 · Marktviertel",
    "Die Marktstände"
   ],
-  "zeile": 58,
+  "zeile": 57,
   "art": "zelle"
  },
  {
@@ -4606,10 +4606,10 @@
   "abschnitt": "Die Marktstände",
   "kopf": [
    "Buch vom Leben in Nesborg",
-   "Marktviertel",
+   "2 · Marktviertel",
    "Die Marktstände"
   ],
-  "zeile": 59,
+  "zeile": 58,
   "art": "zelle"
  },
  {
@@ -4621,10 +4621,10 @@
   "abschnitt": "Die Marktstände",
   "kopf": [
    "Buch vom Leben in Nesborg",
-   "Marktviertel",
+   "2 · Marktviertel",
    "Die Marktstände"
   ],
-  "zeile": 60,
+  "zeile": 59,
   "art": "zelle"
  },
  {
@@ -4636,10 +4636,10 @@
   "abschnitt": "Die Marktstände",
   "kopf": [
    "Buch vom Leben in Nesborg",
-   "Marktviertel",
+   "2 · Marktviertel",
    "Die Marktstände"
   ],
-  "zeile": 61,
+  "zeile": 60,
   "art": "zelle"
  },
  {
@@ -4651,10 +4651,10 @@
   "abschnitt": "Die Marktstände",
   "kopf": [
    "Buch vom Leben in Nesborg",
-   "Marktviertel",
+   "2 · Marktviertel",
    "Die Marktstände"
   ],
-  "zeile": 62,
+  "zeile": 61,
   "art": "zelle"
  },
  {
@@ -4666,10 +4666,10 @@
   "abschnitt": "Die Marktstände",
   "kopf": [
    "Buch vom Leben in Nesborg",
-   "Marktviertel",
+   "2 · Marktviertel",
    "Die Marktstände"
   ],
-  "zeile": 63,
+  "zeile": 62,
   "art": "zelle"
  },
  {
@@ -4681,10 +4681,10 @@
   "abschnitt": "Die Marktstände",
   "kopf": [
    "Buch vom Leben in Nesborg",
-   "Marktviertel",
+   "2 · Marktviertel",
    "Die Marktstände"
   ],
-  "zeile": 64,
+  "zeile": 63,
   "art": "zelle"
  },
  {
@@ -4696,10 +4696,10 @@
   "abschnitt": "Die Marktstände",
   "kopf": [
    "Buch vom Leben in Nesborg",
-   "Marktviertel",
+   "2 · Marktviertel",
    "Die Marktstände"
   ],
-  "zeile": 65,
+  "zeile": 64,
   "art": "zelle"
  },
  {
@@ -4711,10 +4711,10 @@
   "abschnitt": "Die Marktstände",
   "kopf": [
    "Buch vom Leben in Nesborg",
-   "Marktviertel",
+   "2 · Marktviertel",
    "Die Marktstände"
   ],
-  "zeile": 66,
+  "zeile": 65,
   "art": "zelle"
  },
  {
@@ -4723,12 +4723,12 @@
   "rolle": "Geführt von",
   "text": "Geführt von Delphine Ahlmann (33).",
   "band": "Buch_vom_Leben_in_Nesborg",
-  "abschnitt": "Sandviertel",
+  "abschnitt": "3 · Sandviertel",
   "kopf": [
    "Buch vom Leben in Nesborg",
-   "Sandviertel"
+   "3 · Sandviertel"
   ],
-  "zeile": 90,
+  "zeile": 89,
   "art": "text"
  },
  {
