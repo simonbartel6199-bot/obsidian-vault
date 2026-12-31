@@ -3884,6 +3884,7 @@ _FEIERTAG_REGEL = [
     (r"Fronleichnam", lambda j: _ostern(j) + dt.timedelta(days=60)),
     (r"Weltkindertag", lambda j: dt.date(j, 9, 20)),
     (r"Tag der Deutschen Einheit(?! ?\))", lambda j: dt.date(j, 10, 3)),
+    (r"Reformationstag", lambda j: dt.date(j, 10, 31)),
     (r"Allerheiligen", lambda j: dt.date(j, 11, 1)),
     (r"erster und zweiter Weihnachtstag|1\. Weihnachtstag", lambda j: dt.date(j, 12, 25)),
     (r"erster und zweiter Weihnachtstag|2\. Weihnachtstag", lambda j: dt.date(j, 12, 26)),
@@ -3895,7 +3896,7 @@ def feiertage(jahr):
     """{Datum: Name} der Feiertage des Jahres nach der Zeile „Feiertage“ der Rahmenfestlegung. Solange es sie nicht gibt: die Feiertage, die in ganz Deutschland gelten."""
     if jahr in _FT: return _FT[jahr]
     z = next((z for z in _lies(os.path.join(B, "Rahmenfestlegung_Lundharde.md")).split("\n") if z.startswith("| **Feiertage**")), "")
-    liste = z.split(":", 1)[1] if ":" in z else "Neujahr, Karfreitag, Ostermontag, 1. Mai, Christi Himmelfahrt, Pfingstmontag, Tag der Deutschen Einheit, 1. Weihnachtstag, 2. Weihnachtstag"
+    liste = z.split(":", 1)[1].split(";")[0] if ":" in z else "Neujahr, Karfreitag, Ostermontag, 1. Mai, Christi Himmelfahrt, Pfingstmontag, Tag der Deutschen Einheit, 1. Weihnachtstag, 2. Weihnachtstag"
     out = {}
     for rx, f in _FEIERTAG_REGEL:
         m = re.search(rx, liste)
