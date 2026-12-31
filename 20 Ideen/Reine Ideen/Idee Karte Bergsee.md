@@ -20,6 +20,10 @@ Der See soll am nördlichen Ende direkt am Ufer von Bergen umgeben sein, die nac
 
 „Obwohl, lass das Tal wie es ist. Wir streuen nur vereinzelte Hügel ein“ (Simon, 31.12.2026)
 
+„Nein. Das kommt zum Schluss. Wir legen als erstes Gesteine, Böden und so weiter fest. Karte, Höhenlinien und Struktur steht ja schon fest. Darauf bauen wir auf.“ (Simon, 31.12.2026, auf den Vorschlag, Namen zu vergeben)
+
+„Lass uns dass, wenn du fertig bist, in einen Natur- und Klimaband festhalten. Den Leitfaden dafür findest du im vault.“ (Simon, 31.12.2026)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -37,13 +41,16 @@ Der See soll am nördlichen Ende direkt am Ufer von Bergen umgeben sein, die nac
 | Dorf Ostufer, knapp 500 Einwohner | 1,9 km² |
 | Inseldorf, ca. 2.500 Einwohner | 1,6 km², Süden der größten Insel (3,0 km²) |
 
+## Gestein, Boden, Klima und Natur
+Steht im [[Natur- und Klimaband Karte Bergsee]] (Entwurf, von Claude vorgeschlagen). Dazu gehören fünf Karten auf demselben Blatt: [[Karte Bergsee Gestein.svg]], [[Karte Bergsee Boden.svg]], [[Karte Bergsee Lebensräume.svg]], [[Karte Bergsee Schutzgebiete.svg]] und [[Karte Bergsee Schnitt.svg]].
+
 ## Annahmen von Claude
 Das hat Simon nicht gesagt und kann sich jederzeit ändern:
 - Größe des Blatts und des Sees, Seespiegel auf 620 m. Die Berghöhen sind Höhen über dem Meer.
 - Flächen und genauer Verlauf der vier Ortsgrenzen, Zahl und Lage der Inseln.
 - Zahl, Lage und Höhe der einzelnen Hügel im Tal.
 - Bäche und der Fluss, der aus dem See durch die Stadt nach Süden läuft. Sie folgen aus dem Gelände.
-- Wald, Wiese, Fels und Schnee in der 3D-Ansicht.
+- Gestein, Boden, Klima, Lebensräume und Schutzgebiete.
 
 ## Vorbilder
 Der See: Uferlinien aus freien Höhendaten vermessen (Mapzen/AWS Terrain Tiles). Die Uferentwicklung ist die Uferlänge geteilt durch den Umfang eines Kreises mit gleicher Fläche; 1 wäre kreisrund.
@@ -79,11 +86,17 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `Karte Bergsee.svg` | die Karte, 1 Einheit = 1 m |
 | `Karte Bergsee.glb` | das 3D-Modell, 1 Einheit = 1 m |
 | `Karte Bergsee 3D.html` | die 3D-Ansicht für den Browser, braucht Internet |
-| `gelaende.py` | See, Inseln, Berge und Tal; alle Maße stehen oben |
+| `Karte Bergsee Gestein.svg`, `Boden.svg`, `Lebensräume.svg`, `Schutzgebiete.svg`, `Schnitt.svg` | Themenkarten und Längsschnitt, 1 Einheit = 1 m |
+| `Natur- und Klimaband Karte Bergsee.md` | der Band zu Klima, Natur, Gestein, Boden und Schutz |
+| `grundlage.npz` | das festgelegte Gelände, daraus entsteht alles andere |
+| `gelaende.py` | hat das Gelände erzeugt; wird nur gebraucht, wenn es sich ändern soll |
+| `untergrund.py` | Gestein, Boden, Lebensräume, Schutzgebiete und Längsschnitt; die Lagen stehen oben |
+| `zahlen.json` | alle gemessenen Flächen und Höhen |
 | `karte.py` | Ortsgrenzen, Karte, Modell und Ansicht; die Orte stehen oben in `ORTE` |
 | `ansicht_vorlage.html` | Vorlage für die 3D-Ansicht |
 
-**Ändern.** Zahl oben in `gelaende.py` oder `karte.py` ändern, dann `python3 karte.py` ausführen. Das dauert rund eine halbe Minute und baut Karte, Modell und Ansicht aus denselben Daten neu.
+**Ändern.** Zahl oben in `untergrund.py` oder `karte.py` ändern, dann `python3 karte.py` ausführen. Das dauert rund eine halbe Minute und baut alle Karten, Modell und Ansicht aus denselben Daten neu. Das Gelände bleibt dabei, wie es ist.
 
 ## Offene Fragen
-- Wie heißen der See, die Stadt und die drei Dörfer?
+- Namen für See, Stadt, Dörfer, Berge und Fluss kommen ganz zum Schluss.
+- Was sonst noch offen ist, steht am Ende des Natur- und Klimabands.
