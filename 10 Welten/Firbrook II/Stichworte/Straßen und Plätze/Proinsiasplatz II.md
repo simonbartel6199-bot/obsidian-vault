@@ -34,6 +34,8 @@ der Kirchplatz vor der Kirche der Gärtner
   - [[Buch_der_Menschen_Firbrook II#Im Wohngebiet am Rand|Buch_der_Menschen_Firbrook › Im Wohngebiet am Rand]]
 - [[Gebaeudefuehrer II|Gebaeudefuehrer]]
   - [[Gebaeudefuehrer II#ST-24 · Kirche · C|Gebaeudefuehrer › ST-24 · Kirche · C]]
+- [[Kurzprofile_Umfeld_Élianne_Beauchamp II|Kurzprofile_Umfeld_Élianne_Beauchamp]]
+  - [[Kurzprofile_Umfeld_Élianne_Beauchamp II#I · Steckbrief|Kurzprofile_Umfeld_Élianne_Beauchamp › I · Steckbrief]]
 - [[Terminkalender II|Terminkalender]]
   - [[Terminkalender II#Gottesdienste und Gebetszeiten|Terminkalender › Gottesdienste und Gebetszeiten]]
   - [[Terminkalender II#November|Terminkalender › November]]

@@ -9,7 +9,8 @@ viertel: []
 organisation: []
 rolle: "Älteste, Vorsitz des Gemeinderats"
 ort: ["[[Gartenfeld II|Gartenfeld]]"]
-ort_art: "Organisation"
+ort_art: "Viertel"
+geschwister: ["[[Thierry Beauchamp II|Thierry Beauchamp]]"]
 verwandt: ["[[Élianne Beauchamp II|Élianne Beauchamp]]"]
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]

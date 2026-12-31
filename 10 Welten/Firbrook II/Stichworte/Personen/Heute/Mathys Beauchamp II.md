@@ -8,8 +8,9 @@ alter: 19
 viertel: ["[[Gartenfeld II|Gartenfeld]]"]
 organisation: []
 rolle: "Bäckerlehrling bei Fontaine; Herluinstraße und Bahnhofsviertel"
-ort: ["[[Gartenfeld II|Gartenfeld]]"]
-ort_art: "Viertel"
+ort: ["Ghislainestraße 23"]
+ort_art: "Wohnung"
+wohnort: ["Ghislainestraße 23"]
 geschwister: ["[[Élianne Beauchamp II|Élianne Beauchamp]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
