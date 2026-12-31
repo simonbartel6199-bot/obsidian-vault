@@ -252,6 +252,8 @@ dokumentart: kanon
 | **Stimmgabel** | aus dem Satz der Glockenwoche | für die Tonnen; er schlägt sie am Knie an und hält sie sich ans Ohr, auch mitten im Gespräch | in der Jackentasche, neben dem Butterbrot |
 | **Die Kisten** | mit Schildern | Glocken, Moos, Knoten, Sauerteig, Morsen und eine leere für das, was als Nächstes kommt | unter dem Dach |
 | **Mikroskop** | — | aus der Mooswoche, vom Besten und zweimal benutzt | in der Kiste „Moos“ |
+| **Käseuhr** | Wanduhr, von Wallace gebaut | großes Zifferblatt für die Uhrzeit, kleines für den Reifegrad vom Käse; dort steht der Zeiger seit dem ersten Tag auf kurz nach zwölf | in seiner Küche, zwischen den Türen zu Vorrat und Bad |
+| **Familienfoto** | — | die Veranda in Candlewick mit Wallace, Myfanwy und Charlène, die ihn an der Kapuze festhält; hinten steigt Rauch aus dem Schuppen | in seiner Küche, neben dem Fenster |
 | **Lederarmband-Set** | schwarz | vier Lagen aus Leder, Kordel mit Metallringen und schmaler Metallspange | am Handgelenk |
 | **Sonnenbrille** | schwarz, eckig | Gläser im Verlauf von Grau-Violett zu hell | im Renault |
 

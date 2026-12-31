@@ -84,3 +84,4 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
 - [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
   - [[Vollprofil_Simon_Bartel II#V · Herkunft und Familie|Vollprofil_Simon_Bartel › V · Herkunft und Familie]]
   - [[Vollprofil_Simon_Bartel II#X · Lieblingsorte und Hobbys|Vollprofil_Simon_Bartel › X · Lieblingsorte und Hobbys]]
+  - [[Vollprofil_Simon_Bartel II#XII · Ausstattung|Vollprofil_Simon_Bartel › XII · Ausstattung]]

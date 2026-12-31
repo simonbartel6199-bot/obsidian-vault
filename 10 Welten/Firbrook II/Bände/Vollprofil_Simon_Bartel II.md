@@ -245,6 +245,9 @@ dokumentart: kanon
 | **Seine erste Metalplatte** | — | stammt aus dem Regal seiner Mutter, die sie seit Jahren zurückhaben will | im Plattenregal, ganz vorne |
 | **Filmregal** | — | vier Fächer für Filme, Kriegsfilme, Serien und Dokus, die Titel stehen unter der Tabelle | in der Wohnküche, neben den Platten |
 | **Lottoschein** | Kopie | der Schein vom Spiel 77 mit den 77.777 Euro, inzwischen etwas verblichen | am Kühlschrank |
+| **Zettel vom Küchentisch** | gerahmt | „Milch ist alle“, darunter „Wer alle?“ und in Kinderschrift „Die Kuh.“; stammt aus der Bunten Reihe, von seinen Eltern und ihm | in der Küche, neben dem Lottoschein |
+| **Leuchtturmfoto** | groß | selbst aufgenommen, im Mai am Meer, im ersten Morgenlicht; unten ragt die Schwanzspitze von Gojira ins Bild | in der Wohnküche, über dem Ledersofa |
+| **Strandgut** | Treibholz, Muscheln und eine alte Schiffslaterne | das größte Stück Holz hat Gojira ausgesucht, und gelegentlich holt sie es sich zurück | auf dem Kaminsims, im Advent weggeräumt |
 | **Topf** | Gusseisen, groß | darin landet unter der Woche das ganze Abendessen | auf dem Herd |
 | **Küchenmaschine** | Kenwood Titanium Chef Patissier XL KWL90.244SI, silber | 1.400 Watt, zwei Edelstahlschüsseln mit 7 und 5 Litern, eingebaute Waage und Wärmefunktion | in der Küche, am Gartenende der Arbeitsplatte |
 | **Grill** | Backstein und Kunststein, selbst gemauert, 190 cm breit, mit Abzug 252 cm hoch | 90-cm-Rost, in der Höhe verstellbar, für Holz und Holzkohle, breite Ablagen; den Abzug kehrt er selbst, und für eine Zwischenlösung ist das Ganze ziemlich schwer | hinter dem Haus |

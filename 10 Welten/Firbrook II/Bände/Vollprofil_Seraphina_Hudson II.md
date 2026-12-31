@@ -231,6 +231,8 @@ dokumentart: kanon
 | **Rennradhelm** | MET, silbern | schimmert violett und grün, innen dunkelviolett | am Lenker |
 | **Radbrille** | Oakley | rahmenlose Scheibe, korallenrot verspiegelt | im Helm |
 | **Espressokanne** | für den Herd | nie mit Spülmittel gewaschen, darin ist sie streng | auf der Arbeitsfläche |
+| **Schiffsbarometer** | Messing | von ihrem Vater zum Einzug; jeden Morgen klopft sie einmal ans Glas und vergleicht mit Gilberts Wasserstand | neben der Wohnungstür |
+| **Gemälde** | von Blair Lindsay, groß | die Dächer der Neustadt am Morgen, mit einem Streifen Meer, wo die Berge stehen müssten; für geografisch nicht haltbar erklärt und trotzdem aufgehängt | am Schlafplatz, an der Wand zur Ankleide |
 | **Brotdose** | groß, mit Fächern | das Essen für zwölf Stunden | in der Diensttasche |
 | **Kettentasche** | Saint Laurent, schwarz | gestepptes Leder, silberne Kette | an der Garderobe |
 | **Kreuzkette** | Gold | Kordelkette mit schlichtem Kreuz | am Hals |
