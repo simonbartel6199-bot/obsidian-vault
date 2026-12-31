@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Kurzprofile Umfeld Élianne Beauchamp
 
-**Zweck:** die Kurzprofile der Familie und des Freundeskreises von Élianne Beauchamp: ihre Mutter Sioned Beauchamp, ihre Schwester Annabelle Beauchamp und ihre beste Freundin Azenor Gilchrist.
+**Zweck:** die Kurzprofile der Familie und des Freundeskreises von Élianne Beauchamp: ihre Eltern Sioned und Thierry Beauchamp, ihre Geschwister Meurig, Annabelle und Mathys Beauchamp, ihre Tante Françoise Beauchamp und ihre beste Freundin Azenor Gilchrist.
 
 **Es regelt nicht:** Élianne Beauchamp selbst ([[Vollprofil_Élianne_Beauchamp II|Vollprofil]]) und die Wechselwirkung zwischen den Figuren ([[Privates_Netz_Firbrook II|Privates Netz Firbrook]], [[Privates_Netz_Firbrook_Umfeld II|Privates Netz Firbrook · Umfeld]], [[Oertliche_Netze II|Örtliche Netze]]).
 
@@ -17,9 +17,13 @@ dokumentart: kanon
 
 | Person | Alter | Zuordnung | Tiefenstufe |
 |---|---|---|---|
-| Sioned Beauchamp | 55 | Éliannes Mutter | *(offen)* |
-| Annabelle Beauchamp | 28 | Éliannes ältere Schwester | *(offen)* |
-| Azenor Gilchrist | 25 | Éliannes beste Freundin | *(offen)* |
+| Sioned Beauchamp | 55 | Éliannes Mutter | mittel |
+| Thierry Beauchamp | 58 | Éliannes Vater | mittel |
+| Meurig Beauchamp | 30 | Éliannes älterer Bruder | mittel |
+| Annabelle Beauchamp | 28 | Éliannes ältere Schwester | mittel |
+| Mathys Beauchamp | 19 | Éliannes jüngerer Bruder und Mitbewohner | mittel |
+| Françoise Beauchamp | 64 | Éliannes Tante | mittel |
+| Azenor Gilchrist | 25 | Éliannes beste Freundin | mittel |
 
 ---
 
@@ -55,13 +59,15 @@ Unter der Kleidung trägt sie einen aufreizenden Balconette-BH und eine hoch ges
 
 Sioned ist warmherzig, tüchtig und in allem Körperlichen äußerst diskret. Ihr Lachen kommt nur sehr selten heraus.
 
+Früher war sie genau wie Élianne. Sie tanzte auf Tischen, erzählte jede Geschichte bis zum Ende und meistens noch ein Stück darüber hinaus. Das weiß nur Thierry, denn er saß an einem dieser Tische. Wenn ihre Tochter beim Sonntagsessen loslegt, sagt Sioned „Élianne, wir essen“. Schockiert ist sie nicht. Sie kennt nur fast immer eine bessere.
+
 ### IV · Beruf und Alltag
 
 Sie führt die Bücher des Hofs und die von einem halben Dutzend anderer Betriebe, und bei ihr stimmt jede Spalte.
 
 ### V · Herkunft und Familie
 
-Sie ist mit Thierry Beauchamp verheiratet, der den Gärtnerhof bewirtschaftet. Ihre Kinder sind Meurig, Annabelle, Élianne und Mathys.
+Sie ist eine geborene Gillespie und mit Thierry Beauchamp verheiratet, der den Gärtnerhof bewirtschaftet. Ihre Kinder sind Meurig, Annabelle, Élianne und Mathys.
 
 ### VI · Rolle im Gefüge
 
@@ -70,6 +76,94 @@ Das Lachen hat Élianne von ihr. Beim Sonntagsessen reicht Sioned ihr die Schüs
 ### VII · Eigenheiten
 
 - Der Satz, den sie in ihrem Leben am häufigsten gesagt hat: „Élianne, wir essen.“
+- Führt auch über Dinge Buch, die niemand kauft, etwa wie oft im Jahr jemand „nur noch schnell“ gesagt hat.
+
+---
+
+## Thierry Beauchamp
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 58 |
+| **Wohnort** | Gärtnerhof an der [[Viertelband_Gartenfeld II#Die Gärtnerkirche|Gärtnerkirche]], Gartenfeld |
+| **Zuordnung** | Éliannes Vater |
+| **Beruf** | Gärtner, bewirtschaftet den Gärtnerhof |
+| **Körpergröße** | 1,75 m |
+| **Beziehungsstatus** | verheiratet mit Sioned |
+
+### II · Erscheinung und Auftreten
+
+Thierry ist 1,75 m groß, hager und vom Bücken ein wenig nach vorn gebaut, als suche er ständig etwas am Boden. Das Haar ist dunkelbraun, grau gesprenkelt und unter dem Strohhut platt gedrückt *(veränderlich)*. Die hellgrauen Augen hat Élianne von ihm. Das Gesicht ist schmal und wettergegerbt, mit einer langen, geraden Nase und tiefen Falten um die Augen. Seine Hände sind groß, rissig und erstaunlich ruhig, und in der Brusttasche steckt immer eine Schnur.
+
+### III · Wesen
+
+Thierry ist sanft, geduldig und über alles gesprächig, was Wurzeln hat. Über Mehltau kann er eine Stunde lang reden. Wird es am Tisch persönlich, betrachtet er sehr gründlich seine Kartoffeln.
+
+Die Familie hält das für Verlegenheit. In Wahrheit kann er Kartoffeln nicht leiden, und zwar seit seiner Kindheit, und überlegt jeden Sonntag, wie er sie loswird. Gesagt hat er es nie. Er baut sie selbst an, die Hotels loben sie, und Sioned legt ihm aus Liebe immer die größten hin. Der Hund weiß Bescheid.
+
+### IV · Beruf und Alltag
+
+Er zieht hinter der Gärtnerkirche Gemüse wie seine Familie seit Generationen und beliefert die Hotels am Bahnhof. Kurz vor fünf geht er durch die Gewächshäuser und wünscht jeder Reihe einen guten Morgen, den Tomaten zuerst.
+
+### V · Herkunft und Familie
+
+Er ist auf dem Hof geboren und nie auf die Idee gekommen, woanders zu wohnen. Françoise ist seine ältere Schwester. Mit Sioned hat er vier Kinder: Meurig, Annabelle, Élianne und Mathys.
+
+### VI · Rolle im Gefüge
+
+Von ihm hat Élianne die ruhigen Hände. Für ihr Auto hat er ihr am Gewächshaus ein Stromkabel gelegt und kein Wort darüber verloren. Es war, nach seinen Maßstäben, eine Rede.
+
+### VII · Eigenheiten
+
+- Sagt „interessant“, wenn er nicht hinhören möchte.
+- Bekommt zu jedem Geburtstag Kartoffelgratin, weil alle glauben, es sei sein Lieblingsessen.
+
+---
+
+## Meurig Beauchamp
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 30 |
+| **Wohnort** | Gärtnerhof an der [[Viertelband_Gartenfeld II#Die Gärtnerkirche|Gärtnerkirche]], Gartenfeld |
+| **Zuordnung** | Éliannes älterer Bruder |
+| **Beruf** | Gärtner auf dem Hof der Familie |
+| **Körpergröße** | 1,87 m |
+
+### II · Erscheinung und Auftreten
+
+Meurig ist 1,87 m groß, breit und so vorsichtig, als könnte er versehentlich etwas umwerfen. Das Haar ist rotbraun und lockig *(veränderlich)*, der Bart kurz und eine Spur heller. Er hat die grünen Augen seiner Mutter, eine kräftige Nase und sehr helle Haut, die jede Regung sofort meldet. Zuerst werden die Ohren rot, dann der Hals. Er trägt Latzhose und Gummistiefel, und die Stiefel putzt er auffallend gründlich, wenn er abends noch einmal weggeht.
+
+### III · Wesen
+
+Meurig ist zuverlässig und schüchtern, jedenfalls bei Tageslicht. Wird Élianne am Tisch deutlich, läuft er rot an und fragt trotzdem nach, wie es ausging.
+
+Was keiner ahnt: Er hat selbst ein Liebesleben, und zwar ein ausgesprochen gutes. An zwei Abenden in der Woche sieht er angeblich nach der Bewässerung und kommt spät und sehr entspannt zurück. Rot wird er nicht, weil ihm Éliannes Geschichten peinlich sind. Er wird rot, weil er bei manchen denkt, dass er es anders gemacht hätte.
+
+### IV · Beruf und Alltag
+
+Er arbeitet auf dem Hof mit und soll ihn einmal übernehmen. Um die Bewässerung kümmert er sich allein. Sie läuft seit vier Jahren automatisch, und das hat er bisher für sich behalten.
+
+### V · Herkunft und Familie
+
+Er ist das älteste der vier Kinder von Thierry und Sioned.
+
+### VI · Rolle im Gefüge
+
+Kommt Élianne sonntags nicht zum Essen, bringt er ihr den Teller vorbei und fragt an der Tür, ob er störe. Meistens stört er. Ihre Bilder bekommen von ihm alle ein Herz, ohne dass er genau hinsieht, vorsichtshalber. Einmal kam er mit der Mistgabel ins Gewächshaus gerannt, weil er ein Tier in Not vermutete. Es war seine Schwester beim Singen.
+
+### VII · Eigenheiten
+
+- Riecht an Abenden mit Bewässerung nach Rasierwasser.
+- Entschuldigt sich bei Pflanzen, die er umtopft.
 
 ---
 
@@ -82,7 +176,7 @@ Das Lachen hat Élianne von ihr. Beim Sonntagsessen reicht Sioned ihr die Schüs
 | Feld | |
 |---|---|
 | **Alter** | 28 |
-| **Wohnort** | *(offen)* |
+| **Wohnort** | Fachwerkhaus im Wohngebiet am Rand, Gartenfeld; noch Baustelle |
 | **Zuordnung** | Éliannes ältere Schwester |
 | **Körpergröße** | 1,60 m |
 | **Beruf** | Zimmerin bei der [[Viertelband_Gartenfeld II#Gewerbe an der Bahn|Zimmerei Moreau]] |
@@ -111,11 +205,17 @@ Unter der Kleidung trägt sie Petrol: einen Bügel-BH aus halb durchsichtigem T�
 
 ### III · Wesen
 
-Annabelle ist die Vernünftige von den vier Geschwistern.
+Annabelle ist die Vernünftige von den vier Geschwistern. Geht es um Geld, Wetter oder Statik, fragt man sie.
+
+Zwei Dinge hat sie allerdings nicht im Griff. Das eine ist Werkzeug. Sie kauft es so, wie Élianne Kleider kauft. Sie besitzt vierzehn Stemmeisen und kann bei jedem erklären, warum es mit den anderen dreizehn nicht geht.
+
+Das andere sind Karten. Zweimal in der Woche sitzt sie in einer Pokerrunde, die reihum in Kellern und Werkstätten tagt, und an den übrigen Abenden denkt sie daran. Sie spielt gut, und genau das ist das Problem, denn nach einem Gewinn hört sie erst recht nicht auf. Sie könne jederzeit Schluss machen, sagt sie sich. Sie hat es dieses Jahr schon siebenmal getan. In der Familie weiß es niemand.
 
 ### IV · Beruf und Alltag
 
-Sie ist Zimmerin bei der Zimmerei Moreau.
+Sie ist Zimmerin bei der Zimmerei Moreau. Was sie aufstellt, steht.
+
+Nach Feierabend renoviert sie ihr eigenes Haus, seit drei Jahren. Es hat ein neues Dach, neue Böden und keine Treppe. Ins Obergeschoss führt eine Leiter. Wird sie darauf angesprochen, sagt sie, sie warte noch auf die richtige Eiche. Das Geld dafür hatte sie schon dreimal zusammen, jedes Mal bis zum nächsten Kartenabend.
 
 ### V · Herkunft und Familie
 
@@ -123,11 +223,100 @@ Sie ist die Tochter von Thierry und Sioned Beauchamp und auf dem Gärtnerhof in 
 
 ### VI · Rolle im Gefüge
 
-Sonntags nach dem Gottesdienst sitzt sie mit der ganzen Familie am langen Tisch auf dem Hof.
+Sonntags nach dem Gottesdienst sitzt sie mit der ganzen Familie am langen Tisch auf dem Hof. Unter Éliannes Fotos schreibt sie, dass es minus acht Grad sind und sie sich etwas überziehen soll. Zum Sparen rät sie ihr auch, und zwar gut.
 
 ### VII · Eigenheiten
 
-*(offen)*
+- Klopft an jeden Balken, bevor sie sich daruntersetzt.
+- Bietet bei Meinungsverschiedenheiten sofort eine Wette an.
+
+---
+
+## Mathys Beauchamp
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 19 |
+| **Wohnort** | Ghislainestraße 23, Gartenfeld; mit Élianne |
+| **Zuordnung** | Éliannes jüngerer Bruder und Mitbewohner |
+| **Beruf** | lernt Bäcker bei Fontaine am Proinsiasplatz |
+| **Körpergröße** | 1,72 m |
+
+### II · Erscheinung und Auftreten
+
+Mathys ist 1,72 m groß und drahtig, mit Unterarmen, die vom Kneten schneller gewachsen sind als der Rest. Das hellbraune Haar steht nach allen Seiten und ist bis zum Mittag weiß *(veränderlich)*. Er hat graugrüne Augen, ein rundes Gesicht mit einem Grübchen im Kinn und Augenringe, auf die er ein wenig stolz ist. An den Fingerkuppen der linken Hand sitzt Hornhaut vom Bass. Er trägt Kapuzenpullover, die einmal schwarz waren.
+
+### III · Wesen
+
+Mathys lacht leicht und lange und ist Éliannes dankbarstes Publikum. Er kann in jeder Lage essen und in den meisten schlafen. Ordnung hält er für etwas, das man im Beruf hat.
+
+Beim Backen ist er dagegen eigen. Er knetet nach Bassläufen, und jeder Teig bekommt seinen eigenen. Roggen braucht etwas Schweres und Langsames, Baguette verträgt keine Pausen, und Croissants gelingen nur mit Swing. Man schmeckt den Unterschied, und die Kundschaft auch. An dem Morgen, an dem er einen Ohrwurm hatte, war das Mischbrot nervös.
+
+### IV · Beruf und Alltag
+
+Er lernt bei Clément Fontaine gegenüber der Gärtnerkirche und steht um halb drei auf. Fontaine hielt die Sache mit den Bassläufen für Unsinn, bis Mathys eine Woche krank war. Seitdem steht in der Backstube ein kleiner Verstärker, abgedeckt mit einem Geschirrtuch.
+
+### V · Herkunft und Familie
+
+Er ist das jüngste der vier Kinder von Thierry und Sioned. Vom Hof zog er aus, weil man dort nachts nicht aus dem Haus kommt, ohne den Hund zu wecken.
+
+### VI · Rolle im Gefüge
+
+Freitags treffen sich die Geschwister in der Küche, wenn sie nach Hause kommt und er zur Arbeit aufsteht. So hört er ihre Geschichten als Erster. Er bringt das Brot mit, sie bezahlt den Kaffee. Sitzt morgens jemand Fremdes am Tisch, stellt er wortlos eine dritte Tasse hin. Singt sie nebenan guttural, klopft er den Takt an die Wand.
+
+### VII · Eigenheiten
+
+- Behauptet, unter seiner Wäsche liege ein Teppich.
+- Klopft an jedes Brot, das ihm begegnet, auch in fremden Körben, und nickt oder nickt nicht.
+
+---
+
+## Françoise Beauchamp
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 64 |
+| **Wohnort** | Gartenfeld |
+| **Zuordnung** | Éliannes Tante, ältere Schwester von Thierry |
+| **Beruf** | Grundschullehrerin im Ruhestand; Älteste der [[Themenband_Kirchen_und_Glaube II#5 · Die evangelischen Gemeinden|evangelischen Gemeinde]] |
+| **Körpergröße** | 1,56 m |
+
+### II · Erscheinung und Auftreten
+
+Françoise ist 1,56 m groß und schafft es trotzdem, auf jeden herabzusehen. Sie ist rundlich, mit weichen Schultern, voller Brust und kurzen, flinken Beinen, und hält sich so aufrecht, als stünde sie noch vor einer Klasse. Das Gesicht ist oval, mit hoher Stirn, vollen Wangen und einem kleinen, bestimmten Kinn. Die Augen sind hellgrau wie die ihres Bruders, die Lippen schmal und immer rot geschminkt. Das Haar ist silbergrau, voll und auf Kinnlänge geschnitten, so gerade wie mit dem Lineal *(veränderlich)*.
+
+Ihr wichtigstes Merkmal ist die linke Augenbraue. Sie ist dunkler geblieben als das Haar, kann einzeln nach oben und hat in vierzig Jahren mehr Kinder zur Ruhe gebracht als jede Glocke. Dazu trägt sie Strickjacke, Perlenkette und eine Stimme, die tiefer ist, als man erwartet, mit ein wenig Rauch darin. Geraucht hat sie nie.
+
+### III · Wesen
+
+Françoise ist genau, streng und gerecht. Sie duzt die halbe Gemeinde und wird von ihr gesiezt. Auf zweideutige Bemerkungen antwortet sie mit der Augenbraue.
+
+In ihren Zwanzigern sang sie zwei Winter lang in der Laterne, im Eckturm des Grand Hôtel, in einem grünen Kleid und unter einem anderen Namen. Tagsüber lernte sie, wie man Kindern das Alphabet beibringt. Heute steht ihre Nichte dort. Françoise hat ihr gesagt, sie gehe abends nicht mehr aus. An manchen Donnerstagen sitzt sie trotzdem auf der Turmtreppe vor der Tür, mit einem Glas Likör in der Hand, und singt sehr leise die zweite Stimme.
+
+### IV · Beruf und Alltag
+
+Sie unterrichtete an der Grundschule im Wohngebiet und kennt die halbe Gemeinde aus der ersten Klasse. Als Älteste sitzt sie dem Gemeinderat vor und redet die Mitglieder manchmal noch so an wie damals. Wer dazwischenruft, meldet sich beim nächsten Mal.
+
+### V · Herkunft und Familie
+
+Sie ist auf dem Gärtnerhof aufgewachsen, den heute ihr Bruder Thierry führt. Sonntags nach dem Gottesdienst sitzt sie dort mit am langen Tisch.
+
+### VI · Rolle im Gefüge
+
+In der ersten Klasse war sie Éliannes und Azenors Lehrerin, und Élianne musste sie bis mittags siezen. Élianne hält die Augenbraue für eine Bitte um mehr Einzelheiten. Danach bekommt sie von ihrer Tante die größte Portion Nachtisch, und die beiden haben noch nie darüber gesprochen, warum.
+
+### VII · Eigenheiten
+
+- Verbessert Speisekarten mit dem Rotstift und legt sie freundlich zurück.
+- Summt beim Abwaschen Lieder, die in keinem Gesangbuch stehen.
 
 ---
 
@@ -143,10 +332,11 @@ Sonntags nach dem Gottesdienst sitzt sie mit der ganzen Familie am langen Tisch 
 | **Wohnort** | Kanalviertel, Gartenfeld |
 | **Zuordnung** | Éliannes beste Freundin |
 | **Beruf** | führt die Pension Lotsenstube |
+| **Körpergröße** | 1,70 m |
 
 ### II · Erscheinung und Auftreten
 
-Azenor hat eine kräftige Sanduhrfigur: mittelbreite Schultern, schmaler Brustkorb, schmale Taille, breites Becken. Der Hals ist mittellang und schlank, seitlich zeichnen sich die Muskeln leicht ab, und die Schlüsselbeine sind gut zu sehen, mit einer kleinen Grube dazwischen. Die Schultern sind leicht gerundet, vorn mit einem Ansatz von Muskel. Der Rücken läuft in einer leichten V-Form zur Taille. Die Schulterblätter sind sichtbar, darunter zeichnen sich zu beiden Seiten der Wirbelsäule die Rückenstrecker leicht ab, dazwischen liegt eine flache Rinne, und unten schwingt der Rücken nach innen.
+Azenor ist 1,70 m groß und hat eine kräftige Sanduhrfigur: mittelbreite Schultern, schmaler Brustkorb, schmale Taille, breites Becken. Der Hals ist mittellang und schlank, seitlich zeichnen sich die Muskeln leicht ab, und die Schlüsselbeine sind gut zu sehen, mit einer kleinen Grube dazwischen. Die Schultern sind leicht gerundet, vorn mit einem Ansatz von Muskel. Der Rücken läuft in einer leichten V-Form zur Taille. Die Schulterblätter sind sichtbar, darunter zeichnen sich zu beiden Seiten der Wirbelsäule die Rückenstrecker leicht ab, dazwischen liegt eine flache Rinne, und unten schwingt der Rücken nach innen.
 
 Die Brust ist groß, rund, weich und natürlich. Sie setzt tief an, hängt deutlich, hat das meiste Volumen unten und liegt eng beieinander. Die Taille ist auch von hinten klar eingeschnitten. Der Bauch ist flach und straff, mit leicht sichtbaren geraden und seitlichen Bauchmuskeln und einer dezenten Mittellinie, der Bauchnabel schmal und länglich.
 
@@ -164,7 +354,9 @@ Unter der Kleidung trägt sie schlichte, glatte Wäsche, einen BH mit schmalen T
 
 ### III · Wesen
 
-*(offen)*
+Azenor ist ruhig, freundlich und in fast allem vernünftig. Die Ausnahme ist Wasser, denn da ist sie abergläubisch. Vor dem Rudern grüßt sie den Kanal, und er bekommt genug Zeit für eine Antwort. Im Boot wird nicht gepfiffen, gewendet wird nur linksherum, und am Dreizehnten bleibt sie an Land. Verschüttet jemand beim Frühstück ein Glas, kommt Besuch. In einer Pension stimmt das immer.
+
+Das wechselnde WLAN-Passwort halten die Gäste für eine nette Idee. Azenor möchte nur nicht, dass sich eines der Wasser übergangen fühlt.
 
 ### IV · Beruf und Alltag
 
@@ -182,3 +374,4 @@ Azenor und Élianne saßen schon in der ersten Klasse nebeneinander. Kommt Élia
 
 - Das WLAN-Passwort der Pension wechselt jede Woche: ein Wort für „Wasser“ in einer anderen Sprache, das sie den Gästen erklärt.
 - Simon Bartel und Levi Keogh aus dem Lager 9 heißen bei ihr „die Zwillinge“.
+- Trinkt nie ganz aus. Der letzte Schluck gehört dem Kanal.

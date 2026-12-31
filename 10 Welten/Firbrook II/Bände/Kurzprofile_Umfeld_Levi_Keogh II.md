@@ -246,7 +246,7 @@ Forrest erzählt sein Leben, jeden Abend ein anderes. Er war in jedem Krieg, auc
 
 Er hält Küche, Holzstapel und Feldbett in militärischer Ordnung und schreitet jeden Morgen den Zaun ab. Sonntags kocht er Bohnen oder Linsen nach den Rezepten seiner Feldküche, für zweihundert Mann. Das Haus beschreibt das [[Hausbuch_Netzgasse_31 II|Hausbuch Netzgasse 31]]. Was er früher von Beruf war, weiß keiner, auch Levi nicht. Beim Einwohneramt steht „ja“.
 
-**Was nur die Leserschaft weiß** *(Entwurf)***.** Forrest war Marathonläufer. Eines Tages lief er los, ohne besonderen Grund, und weil er schon einmal lief, lief er weiter. In der Netzgasse war er müde und setzte sich auf eine Bank. Erzählt hat er das genau einmal, in einem einzigen Satz: „Ich bin gelaufen.“ Levi fragte, ob er den Bus verpasst habe. Es ist seine einzige wahre Geschichte, und Forrest findet, dass sie nichts hergibt.
+**Was nur die Leserschaft weiß.** Forrest war Marathonläufer. Eines Tages lief er los, ohne besonderen Grund, und weil er schon einmal lief, lief er weiter. In der Netzgasse war er müde und setzte sich auf eine Bank. Erzählt hat er das genau einmal, in einem einzigen Satz: „Ich bin gelaufen.“ Levi fragte, ob er den Bus verpasst habe. Es ist seine einzige wahre Geschichte, und Forrest findet, dass sie nichts hergibt.
 
 ### V · Herkunft und Familie
 
@@ -260,7 +260,7 @@ Levi wohnt bei ihm zur Untermiete, und keiner von beiden fände die 58 Jahre daz
 
 - Wirft jeden Abfall in den falschen von Levis sechs Behältern.
 - Redet die Katze mit ihrem Dienstgrad an. Zurzeit ist sie Oberst.
-- Bindet seine Schuhe mit Doppelknoten, auch die Hausschuhe *(Entwurf)*.
+- Bindet seine Schuhe mit Doppelknoten, auch die Hausschuhe.
 
 ---
 

@@ -48,7 +48,7 @@ dokumentart: leitfaden
 | Zwei Päpste schulden ihm noch Geld. | |
 | Eine Raumfahrerin schreibt ihm zu Weihnachten, nur kommt die Karte leider nie an. | |
 
-**Was nur die Leserschaft weiß** *(Entwurf)***.** Forrest war Marathonläufer. Er lief eines Tages los, lief immer weiter und setzte sich in der Netzgasse auf die Bank, weil er müde war. Im Tal weiß das niemand, auch Levi nicht. In den Geschichten kommt es deshalb nur als Andeutung vor, und keine Figur zieht den Schluss.
+**Was nur die Leserschaft weiß.** Forrest war Marathonläufer. Er lief eines Tages los, lief immer weiter und setzte sich in der Netzgasse auf die Bank, weil er müde war. Im Tal weiß das niemand, auch Levi nicht. In den Geschichten kommt es deshalb nur als Andeutung vor, und keine Figur zieht den Schluss.
 
 | Andeutung | Erzählt in |
 |---|---|

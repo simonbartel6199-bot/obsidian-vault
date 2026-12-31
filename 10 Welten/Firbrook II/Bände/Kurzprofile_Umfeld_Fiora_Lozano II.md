@@ -13,8 +13,6 @@ dokumentart: kanon
 
 ## Übersicht
 
-*(Entwurf)*
-
 | Person | Alter | Zuordnung | Tiefenstufe |
 |---|---|---|---|
 | Gianna Lozano | 47 | Fioras Mutter | mittel |
@@ -25,8 +23,6 @@ dokumentart: kanon
 ---
 
 ## Gianna Lozano
-
-*(Entwurf)*
 
 ### I · Steckbrief
 
@@ -80,8 +76,6 @@ Von ihr hat Fiora das Lenkrad. Über einen achtzehnten Platz konnte Gianna sich 
 
 ## Spencer Lozano
 
-*(Entwurf)*
-
 ### I · Steckbrief
 
 | Feld | |
@@ -123,8 +117,6 @@ Von ihm hat Fiora das Tempo beim Reden und die Liebe zum Eishockey. Fährt sie s
 ---
 
 ## Harper Lozano
-
-*(Entwurf)*
 
 ### I · Steckbrief
 
@@ -170,8 +162,6 @@ Harper ist die Erste, die von Fiora etwas erfährt, und die Einzige, der sie nic
 ---
 
 ## Tabea Cordier
-
-*(Entwurf)*
 
 ### I · Steckbrief
 

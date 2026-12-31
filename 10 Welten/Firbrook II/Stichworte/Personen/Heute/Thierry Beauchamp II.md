@@ -11,6 +11,7 @@ rolle: "Gärtnerhof Beauchamp; Im Wohngebiet am Rand"
 ort: ["[[Gartenfeld II|Gartenfeld]]"]
 ort_art: "Viertel"
 kinder: ["[[Élianne Beauchamp II|Élianne Beauchamp]]"]
+geschwister: ["[[Françoise Beauchamp II|Françoise Beauchamp]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

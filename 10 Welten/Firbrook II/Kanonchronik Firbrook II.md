@@ -6,6 +6,14 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `4993f1f0` Kurzprofile: Fioras Umfeld und Forrests Marathon bestätigt, Éliannes Umfeld vollständig (Entwurf)
+
+**Personen** (3)
+
+- Françoise Beauchamp: Geschwister – → Thierry Beauchamp; Ort (Art) Organisation → Viertel
+- Mathys Beauchamp: Ort Gartenfeld → Ghislainestraße 23; Ort (Art) Viertel → Wohnung; Wohnort – → Ghislainestraße 23
+- Thierry Beauchamp: Geschwister – → Françoise Beauchamp
+
 ## 2026-12-31 · `d8091eab` Kurzprofile: Levis Umfeld ergänzt (Entwurf), Band Seraphina und Charlène bestätigt, Keoghs in Candlewick eingetragen
 
 **Personen** (4)
