@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - steht nachts um halb drei auf und trifft freitags in der Küche seine Schwester, die gerade nach Hause kommt; für ihn ist es Frühstück, für sie Abendessen
-- Spielt Bass und behauptet, unter seiner Wäsche liege ein Teppich
+- Spielt Bass, knetet jeden Teig nach einem eigenen Basslauf und behauptet, unter seiner Wäsche liege ein Teppich
 - Bruder von Élianne Beauchamp ([[Vollprofil_Élianne_Beauchamp II#V · Herkunft und Familie|Vollprofil, Kapitel V]])
 
 ## Verbunden mit

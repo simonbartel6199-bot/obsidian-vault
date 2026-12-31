@@ -368,7 +368,7 @@ Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitz
 
 **Élianne Beauchamp (25), Goldschmiedin** — Gesellin bei Katell Beaton in der Zunftgasse, singt jeden zweiten Donnerstag in der Laterne und wohnt mit ihrem Bruder Mathys unter dem Dach der Ghislainestraße 23; alles Weitere im [[Vollprofil_Élianne_Beauchamp II|Vollprofil]].
 
-**Mathys Beauchamp (19), Bäckerlehrling bei Fontaine** — steht nachts um halb drei auf und trifft freitags in der Küche seine Schwester, die gerade nach Hause kommt; für ihn ist es Frühstück, für sie Abendessen. Spielt Bass und behauptet, unter seiner Wäsche liege ein Teppich. Bruder von Élianne Beauchamp ([[Vollprofil_Élianne_Beauchamp II#V · Herkunft und Familie|Vollprofil, Kapitel V]]).
+**Mathys Beauchamp (19), Bäckerlehrling bei Fontaine** — steht nachts um halb drei auf und trifft freitags in der Küche seine Schwester, die gerade nach Hause kommt; für ihn ist es Frühstück, für sie Abendessen. Spielt Bass, knetet jeden Teig nach einem eigenen Basslauf und behauptet, unter seiner Wäsche liege ein Teppich. Bruder von Élianne Beauchamp ([[Vollprofil_Élianne_Beauchamp II#V · Herkunft und Familie|Vollprofil, Kapitel V]]).
 
 *Kleine Geschäfte ohne eigene Personen: Drogerie, Bank und Post an der Herluinstraße, zwei weitere Apotheken, Praxen und die Läden in jedem vierten Haus.*
 
@@ -494,7 +494,7 @@ McLaren arbeitet bei MacLean, Silie verkauft in ihrem Hofladen. Traoré bringt i
 
 **Noah Kamp (28), Zimmerergeselle bei Moreau** — kam mit sechzehn als Lehrling und ist geblieben. Baut nach Feierabend an einem Baumhaus im Wohngebiet, das inzwischen zwei Stockwerke hat.
 
-**Annabelle Beauchamp (28), Zimmerin bei Moreau** — vom Gärtnerhof hinter der Gärtnerkirche und die Vernünftige von vier Geschwistern. Schreibt unter die Fotos ihrer Schwester, dass es minus acht Grad sind und sie sich etwas überziehen soll. Schwester von Élianne Beauchamp ([[Vollprofil_Élianne_Beauchamp II#V · Herkunft und Familie|Vollprofil, Kapitel V]]).
+**Annabelle Beauchamp (28), Zimmerin bei Moreau** — vom Gärtnerhof hinter der Gärtnerkirche und die Vernünftige von vier Geschwistern. Schreibt unter die Fotos ihrer Schwester, dass es minus acht Grad sind und sie sich etwas überziehen soll. Renoviert nach Feierabend ein Fachwerkhaus im Wohngebiet am Rand; nur die Treppe fehlt noch. Schwester von Élianne Beauchamp ([[Vollprofil_Élianne_Beauchamp II#V · Herkunft und Familie|Vollprofil, Kapitel V]]).
 
 **Tamsin Polglase (40), Mechanikerin in der Wartungshalle** — wartet die Elektroloks und die Güterwagen und hilft an Fahrtagen der Dampfmannschaft am Lokschuppen. Hat ihr Werkzeug nach Farben sortiert und weiß sofort, wer sich etwas geliehen hat.
 
