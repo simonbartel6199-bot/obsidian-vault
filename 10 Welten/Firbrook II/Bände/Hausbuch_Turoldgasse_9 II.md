@@ -198,7 +198,7 @@ Rechts wartet das **Möbelstück**, das gerade an der Reihe ist, zurzeit ein Kü
 
 ---
 
-## 5 · Terrasse und Garten *(Entwurf)*
+## 5 · Terrasse und Garten
 
 **Auf einen Blick.** Vorn blüht es, wie es sich für die Turoldgasse gehört. Hinten gibt es eine Terrasse für den Abend, eine Wiese mit vier Obstbäumen und eine Rennstrecke. Die **Wärmepumpe** steht neben der Terrasse an der Hauswand, unter dem Dachüberstand und mit einer Verkleidung aus Lärche. Bonnie prüft im Winter regelmäßig, ob sie warm ist.
 
