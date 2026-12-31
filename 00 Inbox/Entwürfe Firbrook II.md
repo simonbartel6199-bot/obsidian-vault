@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**17 Entwürfe, 29 offene Punkte in 11 Dateien.**
+**16 Entwürfe, 28 offene Punkte in 11 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Élianne_Beauchamp.md (10)
 
@@ -36,27 +36,18 @@ dokumentart: arbeit
 | III · Wesen | 143 | offen | *(offen)* |
 | V · Herkunft und Familie | 151 | offen | *(offen)* |
 
-## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (6)
+## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (8)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Übersicht | 16 | Entwurf | *(Entwurf)* |
-| Frédérique MacRae | 144 | Entwurf | *(Entwurf)* |
-| Léa Fortin | 221 | Entwurf | *(Entwurf)* |
-| Sienna Moretti | 275 | Entwurf | *(Entwurf)* |
-| Theodore Blackie | 329 | Entwurf | *(Entwurf)* |
-| III · Wesen | 356 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
-
-## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (6)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Übersicht | 16 | Entwurf | *(Entwurf)* |
-| Übersicht | 20 | offen | / Blair Lindsay / 31 / Seraphinas engste Freundin / *(offen)* / |
-| Blair Lindsay | 26 | Entwurf | *(Entwurf)* |
-| I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
-| III · Wesen | 48 | offen | *(offen)* |
-| V · Herkunft und Familie | 56 | offen | *(offen)* |
+| Graham Hudson | 28 | Entwurf | *(Entwurf)* |
+| III · Wesen | 47 | offen | Er redet ruhig und wird nie laut. Zustimmung, Stolz und Rührung drückt er mit demselben Nicken aus, und seine Kinder können es unterscheiden. Weitere Seiten: *( |
+| IV · Beruf und Alltag | 51 | offen | Ging früher nachts der Alarm, hörten die Kinder die Haustür und dann den Motor im Hafen, und am Morgen saß er am Frühstückstisch und fragte nach den Hausaufgabe |
+| Joshua Hudson | 69 | Entwurf | *(Entwurf)* |
+| III · Wesen | 87 | offen | Joshua übernimmt in der Familie das Reden, für alle drei. Vater und Schwester nicken. Weitere Seiten: *(offen)*. |
+| IV · Beruf und Alltag | 91 | offen | Er ist Musiklehrer. Freizeit: *(offen)*. |
+| Blair Lindsay | 109 | Entwurf | *(Entwurf)* |
 
 ## Bände/Kurzprofile_Umfeld_Levi_Keogh.md (5)
 
@@ -75,6 +66,13 @@ dokumentart: arbeit
 | 6 · Spitznamen und Anreden | 137 | offen | / Simon Bartel / „die Zwillinge“, zusammen mit Levi / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 138 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 140 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
+
+## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Übersicht | 16 | Entwurf | *(Entwurf)* |
+| Theodore Blackie | 323 | Entwurf | *(Entwurf)* |
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (2)
 
