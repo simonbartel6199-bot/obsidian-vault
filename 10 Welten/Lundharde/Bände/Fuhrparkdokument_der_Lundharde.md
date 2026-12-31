@@ -47,41 +47,9 @@ Alle 52 Fahrzeuge und Boote der acht Wehren und des Kreises stehen im [[Fuhrpark
 
 Alle 46 Fahrzeuge stehen im [[Fuhrparkdokument_Rettungsdienst|Fuhrparkdokument Rettungsdienst]].
 
-### THW-Kreisverband
+### THW und Zivilschutz
 
-*Verweis: Katastrophenschutzbuch der Lundharde, Kapitel 5 — alle 20 Fahrzeuge an einem Standort, südlich Reetum*
-
-| Kennung | Typ | Baujahr |
-|---|---|---|
-| 86/21 | PKW OV | 2022 |
-| 86/25 | MTW OV | 2016 |
-| 22/51 | GKW I | 2024 |
-| 24/54 | MzKW | 2013 |
-| 24/56 | NEA 50 kVA mit Lichtmast | 2021 |
-| 48/34 | MLW 4 | 2019 |
-| 48/43 | LKW LBW | 2020 |
-| 54/61 | LKW-Ldk | 2015 |
-| 54/65 | MzAB Faster 650 CAT | 2020 |
-| 54/66 | Anh MzAB | 2020 |
-| 62/71 | TKW | 2013 |
-| 66/81 | Radlader | 2019 |
-| 66/83 | Gabelstapler | 2019 |
-| 66/85 | BRmG R kl | 2018 |
-| 76/63 | Kipper mit Ladekran | 2011 |
-| 79/85/2 | Schaluppe | 2013 |
-| 79/85/3 | Schlauchboot | 2015 |
-| 91/11 | Unimog | 2015 |
-| 91/13 | THV-Kombi | 2018 |
-| 50/91 | BLF | 2017 |
-
-### Zivilschutz — Feuerwache Reetum
-
-*Verweis: Katastrophenschutzbuch der Lundharde*
-
-| Fahrzeug | Typ |
-|---|---|
-| WAS 300 KTW Typ B | Zivilschutz |
-| WAS 900 MTW Dekon | Zivilschutz |
+Die 20 Fahrzeuge, Boote und Anhänger des THW und die beiden Fahrzeuge des Zivilschutzes stehen im [[Fuhrparkdokument_Katastrophenschutz|Fuhrparkdokument Katastrophenschutz]].
 
 ### Kreispolizei
 

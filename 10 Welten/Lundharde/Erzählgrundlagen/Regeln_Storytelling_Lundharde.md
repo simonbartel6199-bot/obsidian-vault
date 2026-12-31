@@ -239,7 +239,7 @@ dokumentart: leitfaden
 | neuer Termin | [[Jahrbuch_Reetum\|Jahrbuch Reetum]], [[Jahrbuch_Nesborg\|Jahrbuch Nesborg]], [[Kreisterminkalender_der_Lundharde\|Kreisterminkalender]] oder [[Persoenliche_Terminkalender_Lundharde\|Persönliche Terminkalender]] |
 | neues Du, neuer Spitzname, neuer Running Gag zwischen Figuren | [[Privates_Netz_Lundharde\|Privates Netz]] |
 | erzählter oder neuer Gag für die Leserschaft | [[Running_Gags_Lundharde\|Running Gags]] |
-| neues Fahrzeug | Feuerwehrbuch, Buch der Kreiswehren oder Fachband **und** [[Fuhrparkdokument_Feuerwehr\|Fuhrparkdokument Feuerwehr]], [[Fuhrparkdokument_Rettungsdienst\|Rettungsdienst]] oder [[Fuhrparkdokument_der_Lundharde\|Fuhrparkdokument der Lundharde]] |
+| neues Fahrzeug | Feuerwehrbuch, Buch der Kreiswehren oder Fachband **und** [[Fuhrparkdokument_Feuerwehr\|Fuhrparkdokument Feuerwehr]], [[Fuhrparkdokument_Rettungsdienst\|Rettungsdienst]], [[Fuhrparkdokument_Katastrophenschutz\|Katastrophenschutz]] oder [[Fuhrparkdokument_der_Lundharde\|Fuhrparkdokument der Lundharde]] |
 | Wetter eines Tages | „Aus der Geschichte“ in der [[Wetterchronik_Lundharde\|Wetterchronik]] |
 | Ergebnis eines Spiels | [[Sportchronik_Lundharde\|Sportchronik]] |
 | neues Weltdetail — ein Tisch, eine Terrasse, ein Hofhund | der zuständige Band |

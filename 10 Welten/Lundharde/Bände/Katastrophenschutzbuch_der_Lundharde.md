@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Katastrophenschutzbuch der Lundharde
 
-Personen: [[Personenband_THW|Personenband THW]] · Fahrzeuge aller Organisationen: [[Fuhrparkdokument_der_Lundharde|Fuhrparkdokument]] · Zahlen: [[Zahlenregister_der_Lundharde|Zahlenregister]]
+Personen: [[Personenband_THW|Personenband THW]] · Fahrzeuge: [[Fuhrparkdokument_Katastrophenschutz|Fuhrparkdokument Katastrophenschutz]] · Zahlen: [[Zahlenregister_der_Lundharde|Zahlenregister]]
 
 ---
 
@@ -100,30 +100,30 @@ Im Ehrenamt kommt nie jeder. Deshalb ist jede Stelle doppelt besetzt, das ergibt
 
 ## 5 · Ausstattung
 
-Alle 20 Fahrzeuge, Boote und Anhänger stehen an der Unterkunft.
+Alle 20 Fahrzeuge, Boote und Anhänger stehen an der Unterkunft. Maße, Motor und Aufbau stehen im [[Fuhrparkdokument_Katastrophenschutz|Fuhrparkdokument Katastrophenschutz]].
 
 | Kennung | Fahrzeug | Fahrgestell und Aufbau | Baujahr | Einheit | Wofür |
 |---|---|---|---|---|---|
-| 86/21 | PKW OV (Personenkraftwagen Ortsverband) | Ford Ranger, 125 kW, Allrad | 2022 | OV-Stab | Vorausfahrzeug und Erkundungswagen. Fährt vor allen anderen zur Einsatzstelle, damit die Führung sich vor Ort ein Bild machen kann, bevor der Rest anrückt. |
-| 86/25 | MTW OV (Mannschaftstransportwagen Ortsverband) | Ford Transit, 9 Sitzplätze, Zugmaschine für Bootstrailer | 2016 | OV-Stab | Personentransporter. Bringt die Helfer zur Einsatzstelle und zieht nebenbei die Bootsanhänger — ein einfacher Kleinbus mit Anhängerkupplung. |
-| 22/51 | GKW I (Gerätekraftwagen I) | Mercedes-Benz, 16 t, 220 kW, HPC-Seilwinde 10 t | 2024 | Bergungsgruppe | Die rollende Werkzeugkiste. Trägt Schaufeln, Sägen, Stützen, Seilwinde und Abseilgerät — alles, was man braucht, um jemanden aus Trümmern zu befreien oder ein einsturzgefährdetes Haus abzustützen. Neun Plätze in der Kabine. |
-| 24/54 | MzKW (Mehrzweckkraftwagen) | MAN TGM 18.290, 18 t, 213 kW, Rollcontainer | 2013 | FGr Notversorgung/Notinstandsetzung | Ein Lkw, dessen ganze Ladung in Rollcontainern steckt. Über eine Hebübühne werden sie herausgerollt statt einzeln ausgepackt — je nach Lage andere Container aufladen, fertig. |
-| 24/56 | NEA 50 kVA mit Lichtmast (Netzersatzanlage 50 kVA mit Lichtmast) | AVS-Anhänger, Deutz 75 PS, Lichtmast 8,7 m | 2021 | FGr Notversorgung/Notinstandsetzung | Ein Notstromaggregat auf einem Anhänger, mit ausfahrbarem Lichtmast. Versorgt eine ganze Einsatzstelle mit Strom und beleuchtet sie nachts — oder speist im Katastrophenfall sogar ein Gebäude. |
-| 48/34 | MLW 4 (Mannschaftslastwagen 4) | MAN TGM 18.290 4×4, 213 kW | 2019 | FGr Wasserschaden/Pumpen | Mannschafts- und Gerätewagen für alles, was mit zu viel Wasser zu tun hat. Transportiert Pumpen, Stromaggregate, Schläuche und Watausrüstung. |
-| 48/43 | LKW LBW (Lastkraftwagen mit Ladebordwand) | Mercedes Arocs 1830 A, 220 kW, Ladebordwand | 2020 | FGr Wasserschaden/Pumpen | Reiner Materialtransporter mit hydraulischer Hebübühne am Heck — bringt Nachschub für den MLW 4, wenn dessen Ladefläche nicht reicht. |
+| 86/21 | PKW OV (Personenkraftwagen Ortsverband) | Ford Ranger, Allrad | 2022 | OV-Stab | Vorausfahrzeug und Erkundungswagen. Fährt vor allen anderen zur Einsatzstelle, damit die Führung sich vor Ort ein Bild machen kann, bevor der Rest anrückt. |
+| 86/25 | MTW OV (Mannschaftstransportwagen Ortsverband) | Ford Transit, 9 Sitzplätze | 2016 | OV-Stab | Personentransporter. Bringt die Helfer zur Einsatzstelle und zieht nebenbei die Bootsanhänger — ein einfacher Kleinbus mit Anhängerkupplung. |
+| 22/51 | GKW I (Gerätekraftwagen I) | Mercedes-Benz mit Seilwinde | 2024 | Bergungsgruppe | Die rollende Werkzeugkiste. Trägt Schaufeln, Sägen, Stützen, Seilwinde und Abseilgerät — alles, was man braucht, um jemanden aus Trümmern zu befreien oder ein einsturzgefährdetes Haus abzustützen. Neun Plätze in der Kabine. |
+| 24/54 | MzKW (Mehrzweckkraftwagen) | MAN TGM 18.290 | 2013 | FGr Notversorgung/Notinstandsetzung | Ein Lkw, dessen ganze Ladung in Rollcontainern steckt. Über eine Hebübühne werden sie herausgerollt statt einzeln ausgepackt — je nach Lage andere Container aufladen, fertig. |
+| 24/56 | NEA 50 kVA mit Lichtmast (Netzersatzanlage 50 kVA mit Lichtmast) | Anhänger von AVS | 2021 | FGr Notversorgung/Notinstandsetzung | Ein Notstromaggregat auf einem Anhänger, mit ausfahrbarem Lichtmast. Versorgt eine ganze Einsatzstelle mit Strom und beleuchtet sie nachts — oder speist im Katastrophenfall sogar ein Gebäude. |
+| 48/34 | MLW 4 (Mannschaftslastwagen 4) | MAN TGM 18.290 4×4 | 2019 | FGr Wasserschaden/Pumpen | Mannschafts- und Gerätewagen für alles, was mit zu viel Wasser zu tun hat. Transportiert Pumpen, Stromaggregate, Schläuche und Watausrüstung. |
+| 48/43 | LKW LBW (Lastkraftwagen mit Ladebordwand) | Mercedes-Benz Arocs 1830 A | 2020 | FGr Wasserschaden/Pumpen | Reiner Materialtransporter mit hydraulischer Hebübühne am Heck — bringt Nachschub für den MLW 4, wenn dessen Ladefläche nicht reicht. |
 | 54/61 | LKW-Ldk (Lastkraftwagen mit Ladekran) | MAN TGS 26.430, Palfinger PK 27002 | 2015 | FGr Wassergefahren | Ein Lkw mit eingebautem Kran. Setzt das Boot ins Wasser oder holt es wieder heraus, hebt schwere Lasten aus dem Wasser, transportiert die restliche Ausrüstung der Fachgruppe. |
-| 54/65 | MzAB Faster 650 CAT (Mehrzweckarbeitsboot) | Alu-Katamaran, 6,5 m, 2× Außenborder, Bugklappe | 2020 | FGr Wassergefahren | Das Arbeitsboot. Eine schwimmende Ladefläche mit klappbarer Rampe vorn — darüber fährt man Material, Verletzte oder sogar ein kleines Fahrzeug an Bord. |
-| 54/66 | Anh MzAB (Transportanhänger für das Mehrzweckarbeitsboot) | Harbeck, 2 Achsen, Slipeinrichtung | 2020 | FGr Wassergefahren | Der Anhänger, auf dem das Boot zur nächsten Wasserfläche gefahren wird. Mit einer Winde, die es selbstständig ins Wasser lässt. |
-| 62/71 | TKW (Tauchkraftwagen) | Mercedes 1017 4×4, Eigenausbau, Kompressor bis 300 bar | 2013 | FGr Bergungstaucher | Die Werkstatt der Taucher auf Rädern. Trockentauchanzüge, Pressluftflaschen, ein eigener Kompressor zum Nachfüllen, Werkzeug für Arbeiten unter Wasser — Reparaturen, Bergungen, Deichsicherung von unten. |
-| 66/81 | Radlader (Bergeräumgerät Radlader) | CAT 926M, 13 t, 105 kW, vier Anbaugeräte seit 2021 | 2019 | FGr Räumen | Ein normaler Radlader, wie man ihn vom Bau kennt — schiebt Trümmer beiseite, hebt mit der Palettengabel, räumt Straßen frei. Mit wechselbaren Anbaugeräten für verschiedene Aufgaben. |
+| 54/65 | MzAB Faster 650 CAT (Mehrzweckarbeitsboot) | Katamaran aus Aluminium | 2020 | FGr Wassergefahren | Das Arbeitsboot. Eine schwimmende Ladefläche mit klappbarer Rampe vorn — darüber fährt man Material, Verletzte oder sogar ein kleines Fahrzeug an Bord. |
+| 54/66 | Anh MzAB (Transportanhänger für das Mehrzweckarbeitsboot) | Harbeck | 2020 | FGr Wassergefahren | Der Anhänger, auf dem das Boot zur nächsten Wasserfläche gefahren wird. Mit einer Winde, die es selbstständig ins Wasser lässt. |
+| 62/71 | TKW (Tauchkraftwagen) | Mercedes-Benz 1017 4×4, Eigenausbau | 2013 | FGr Bergungstaucher | Die Werkstatt der Taucher auf Rädern. Trockentauchanzüge, Pressluftflaschen, ein eigener Kompressor zum Nachfüllen, Werkzeug für Arbeiten unter Wasser — Reparaturen, Bergungen, Deichsicherung von unten. |
+| 66/81 | Radlader (Bergeräumgerät Radlader) | CAT 926M | 2019 | FGr Räumen | Ein normaler Radlader, wie man ihn vom Bau kennt — schiebt Trümmer beiseite, hebt mit der Palettengabel, räumt Straßen frei. Mit wechselbaren Anbaugeräten für verschiedene Aufgaben. |
 | 66/83 | Gabelstapler | STILL, 3 t Traglast | 2019 | FGr Räumen | Zum Be- und Entladen von Rollcontainern und Paletten — im Ortsverband selbst und an größeren Einsatzstellen. |
-| 66/85 | BRmG R kl (Bergeräumgerät Radlader klein) | Volvo L30Z, 44 kW, 0,8 m³ | 2018 | FGr Räumen | Ein kleiner, wendiger Radlader für Stellen, an die der große CAT nicht herankommt — enge Gassen, weiche Böden, kleine Räumarbeiten. |
+| 66/85 | BRmG R kl (Bergeräumgerät Radlader klein) | Volvo L30Z | 2018 | FGr Räumen | Ein kleiner, wendiger Radlader für Stellen, an die der große CAT nicht herankommt — enge Gassen, weiche Böden, kleine Räumarbeiten. |
 | 76/63 | Kipper mit Ladekran | MAN, 3-Seitenkipper, Heckladekran | 2011 | Örtliche Gefahrenabwehr | Ein Kipplaster mit eigenem Kran am Heck. Fährt Schutt, Erde oder Schotter, kann die Ladung nach drei Seiten abkippen und mit dem Kran auch Schüttgut selbst aufladen. |
-| 79/85/2 | Schaluppe (Schaluppe (Arbeitsboot)) | Stahlrumpf, Honda 37 kW, als Wasserwerfer nachrüstbar | 2013 | Örtliche Gefahrenabwehr | Ein stabiles kleines Arbeitsboot, das mit einer angeschlossenen Pumpe auch als Löschboot vom Wasser aus eingesetzt werden kann. |
-| 79/85/3 | Schlauchboot | DSB, Yamaha 18 kW | 2015 | Örtliche Gefahrenabwehr | Ein leichtes Gummiboot für Erkundung und Absicherung im Flachwasser — schnell einsatzbereit, auch von der Jugendgruppe zu fahren. |
+| 79/85/2 | Schaluppe (Schaluppe (Arbeitsboot)) | Stahlrumpf, Honda-Außenborder | 2013 | Örtliche Gefahrenabwehr | Ein stabiles kleines Arbeitsboot, das mit einer angeschlossenen Pumpe auch als Löschboot vom Wasser aus eingesetzt werden kann. |
+| 79/85/3 | Schlauchboot | DSB, Yamaha-Außenborder | 2015 | Örtliche Gefahrenabwehr | Ein leichtes Gummiboot für Erkundung und Absicherung im Flachwasser — schnell einsatzbereit, auch von der Jugendgruppe zu fahren. |
 | 91/11 | Unimog (Unimog (Universal-Motor-Gerät)) | hydraulische Anschlüsse, kippbare Ladefläche | 2015 | Örtliche Gefahrenabwehr | Das Allroundfahrzeug für alles, wofür kein Spezialgerät existiert — zieht Anhänger, betreibt hydraulisches Zusatzgerät, kommt fast überall durch. |
 | 91/13 | THV-Kombi (Technische Hilfe auf Verkehrswegen – Kombi) | Verkehrswege-Ausstattung, Hydraulikrettungssatz | 2018 | Örtliche Gefahrenabwehr | Für kleinere technische Hilfe an Straßen und Wegen — Ölbinder, Werkzeug, ein hydraulisches Rettungsgerät für Verkehrsunfälle. |
-| 50/91 | BLF (Beleuchtungsfahrzeug) | MAN 14 t, Polyma-Koffer, 85 kVA, Lichtmast 10 m | 2017 | Örtliche Gefahrenabwehr | Beleuchtet große Einsatzstellen nachts taghell — ein ausfahrbarer Mast mit starken Scheinwerfern, dazu zwanzig weitere Strahler zum einzeln Aufstellen. |
+| 50/91 | BLF (Beleuchtungsfahrzeug) | MAN, Koffer von Polyma | 2017 | Örtliche Gefahrenabwehr | Beleuchtet große Einsatzstellen nachts taghell — ein ausfahrbarer Mast mit starken Scheinwerfern, dazu zwanzig weitere Strahler zum einzeln Aufstellen. |
 
 **Warum genau diese Ausstattung.** Der Kreis hat Küste und See, Deiche und einen Fluss, der im Bergland reißend ist. Drei Boote, Kran, Pumpen und Tauchkraftwagen sind für das Wasser da, Radlader, Kipper und Unimog für Trümmer und Wege, Netzersatzanlage und Beleuchtungsfahrzeug für die Nächte, in denen der Strom ausfällt.
 
@@ -133,10 +133,10 @@ Alle 20 Fahrzeuge, Boote und Anhänger stehen an der Unterkunft.
 
 Zwei Fahrzeuge des Zivilschutzes stehen bei der **Feuerwache Reetum**, wo ohnehin die zentrale Infrastruktur des Kreises sitzt.
 
-| Fahrzeug | Typ | Wofür |
-|---|---|---|
-| **KTW Typ B** | WAS 300, Allrad, Schlechtwegefahrwerk, zwei Tragenlagerungen | Wege, auf denen ein normaler KTW nicht durchkommt |
-| **MTW Dekon** | WAS 900 auf Iveco Daily 5.95t, 4×4, neun Personen | mit Markise, Vorzelt und Stromerzeuger als autarke mobile Führungsstelle |
+| Fahrzeug | Baujahr | Typ | Wofür |
+|---|---|---|---|
+| **KTW Typ B** | 2023 | WAS 300, Allrad, Schlechtwegefahrwerk, zwei Tragenlagerungen | Wege, auf denen ein normaler KTW nicht durchkommt |
+| **MTW Dekon** | 2025 | WAS 900 auf Iveco Daily 5.95t, 4×4, neun Personen | mit Markise, Vorzelt und Stromerzeuger als autarke mobile Führungsstelle |
 
 Betreut werden sie von Ehrenamtlichen aus vier Dorfwehren. Sie bleiben Mitglied ihrer Ortswehr, haben sonst keine Sonderrolle und fahren bei Bedarf nach Reetum.
 
