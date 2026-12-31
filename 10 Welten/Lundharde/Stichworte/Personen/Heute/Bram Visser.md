@@ -7,7 +7,7 @@ aliases: ["LU-P-00289"]
 alter: 37
 viertel: []
 organisation: []
-rolle: "Gekauft haben ihn Saskia Bruhnsen (34) und Bram Visser (37) — und der Reiz liegt"
+rolle: "Betreiber des Campingplatzes am See"
 quelle: ["Campingbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -16,13 +16,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-37 Jahre
+37 Jahre · Betreiber des Campingplatzes am See
 
 ## Stichworte
-- Gekauft haben ihn Saskia Bruhnsen (34) und Bram Visser (37) — und der Reiz liegt darin, dass sie keine Erben sind, sondern Gäste waren
+- Niederländer, Landschaftsgärtner, kam über sie dazu
 
 ## Verbunden mit
-- [[Saskia Bruhnsen]]
+- 
 
 ## Fundstellen
-- [[Campingbuch_der_Lundharde#Wem er gehört]]
+- [[Campingbuch_der_Lundharde#Saskia Bruhnsen und Bram Visser]]

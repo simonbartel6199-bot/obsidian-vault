@@ -25,3 +25,5 @@ Adresse: Zum Campingplatz 1
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-39 · Campingplatz an der Küste · —]]
+- [[Campingbuch_der_Lundharde#1 · Überblick]]
+- [[Campingbuch_der_Lundharde#2 · Der Platz an der Küste]]

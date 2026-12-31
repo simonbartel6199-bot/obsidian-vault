@@ -7,7 +7,7 @@ aliases: ["LU-P-00286"]
 alter: 36
 viertel: []
 organisation: []
-rolle: "angeheiratet"
+rolle: "Betreiber und Platzwart des Campingplatzes an der Küste"
 quelle: ["Campingbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -16,16 +16,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-36 Jahre
+36 Jahre · Betreiber und Platzwart des Campingplatzes an der Küste
 
 ## Stichworte
-- angeheiratet, seit sechs Jahren da, gelernter Tischler
-- Platzwart, repariert alles selbst, hat im ersten Winter die Sanitärgebäude von innen erneuert
-- Er hat ihren Namen angenommen
-- Der Zugezogene — gemocht, weil er anpackt und nichts wegdiskutiert
+- Tischler, seit sechs Jahren da, hat bei der Heirat ihren Namen angenommen
+- Er repariert alles selbst und hat im ersten Winter die Sanitärgebäude von innen erneuert
+- Man mag ihn, weil er anpackt und nichts wegdiskutiert
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Campingbuch_der_Lundharde#Wem er gehört]]
+- [[Campingbuch_der_Lundharde#Die Familie Tammsen]]

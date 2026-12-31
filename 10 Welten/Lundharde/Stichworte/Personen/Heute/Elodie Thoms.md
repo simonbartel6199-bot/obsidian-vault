@@ -10,7 +10,7 @@ organisation: []
 rolle: "Rezeption auf dem Campingplatz an der Küste"
 ort: ["[[Sandhörn]]"]
 ort_art: "Organisation"
-quelle: ["Freundeskreis_um_Walls_of_Seven", "Dorfbuch_Sandhoern", "Campingbuch_der_Lundharde"]
+quelle: ["Campingbuch_der_Lundharde", "Freundeskreis_um_Walls_of_Seven", "Dorfbuch_Sandhoern"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Elodie Thoms
@@ -21,6 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 23 Jahre · Rezeption auf dem Campingplatz an der Küste
 
 ## Stichworte
+- aus Sandhörn, von April bis Oktober neben Marie Tammsen *(Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*
 - Von April bis Oktober neben Marie Tammsen, im Winter Aushilfe im Kaufmannsladen Sandhörn
 - Offen von der ersten Sekunde an, lacht laut und über sich selbst zuerst
 - Holt jeden zurück, der am Rand steht, und sagt selten, wenn sie selbst jemanden bräuchte
@@ -28,9 +29,9 @@ tags: [lundharde, stichwort, person, entwurf]
 - Den Kaufmannsladen an der Dorfstraße 17 führt Marie-Sophie Hinrichsen, im Winter hilft Elodie Thoms (23) stundenweise aus, wenn der Campingplatz an der Küste geschlossen ist *(Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*
 
 ## Verbunden mit
-- [[Campingplatz an der Küste (Lundharde)]] · [[Marie Tammsen]] · [[Sandhörn]] · [[Langby]] · [[Dorfstraße]] · [[Marie-Sophie Hinrichsen]] · [[Haus Seifert-Thoms (Sandhörn)]]
+- [[Campingplatz an der Küste (Lundharde)]] · [[Sandhörn]] · [[Marie Tammsen]] · [[Langby]] · [[Dorfstraße]] · [[Marie-Sophie Hinrichsen]] · [[Haus Seifert-Thoms (Sandhörn)]]
 
 ## Fundstellen
+- [[Campingbuch_der_Lundharde#Das Personal]]
 - [[Freundeskreis_um_Walls_of_Seven#1 · Die sechs]]
 - [[Dorfbuch_Sandhoern#Einkauf und Geld]]
-- [[Campingbuch_der_Lundharde#Das Personal]]

@@ -25,3 +25,5 @@ Adresse: Landzungenweg 1, Wohnhaus Landzungenweg 3
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-40 · Campingplatz am See · —]]
+- [[Campingbuch_der_Lundharde#1 · Überblick]]
+- [[Campingbuch_der_Lundharde#4 · Der Platz am See]]
