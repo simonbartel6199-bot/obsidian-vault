@@ -63,6 +63,7 @@ const BL={
  'Umkleide':e(-9.3,1.75,-34.6,-2.5,1.1,-29.5,'Die Umkleide des Heimteams mit Platz für den ganzen Kader.'),
  'Spielertunnel':e(-12.25,1.75,-26,-12.2,1.6,-10,'Der Weg von der Umkleide unter Rang 1 hindurch aufs Feld.'),
  'Videowürfel':e(32,11,8,0,15.6,0,`Rund, mit LED-Ring darüber und kleinen Schirmen darunter: zusammen ${zahl(F.bild)} m² Bild.`,1),
+ 'Spielertafel':e(12.5,10.5,12.5,5.7,14.2,5.7,'Zwischen den Livebildern stehen Tafeln für Heim und Gast: Namen mit Toren, Statistik und wer am besten trifft.'),
  'Unter dem Würfel':e(8,2,14.6,0,12.5,0,'Vom Rand des Feldes: Die kleinen Schirme an der Unterseite sind für die unteren Reihen.'),
  'Lichtdecke':e(-13,3.5,11,8,22,-7,'Lichtträger nach dem Vorbild der Little Caesars Arena, genau unter den Rändern der Folienkissen.'),
  'Technikdecke':e(-28,24.4,12,10,26.4,-6,'Zwischen Lichtträgern und Dach: das Netz aus Seilen und Luftstützen.'),
@@ -90,7 +91,7 @@ function schleife(t){const dt=Math.min(.1,Math.max(0,(t-letzt)/1000));mittel+=(M
 const roh=Uint8Array.from(atob("@@GLB@@"),c=>c.charCodeAt(0));
 new THREE.GLTFLoader().parse(roh.buffer,'',g=>{
  wl('ar','Belegung',[['',['Handball','Eishockey',['Fussball','Kleinfeldfußball'],'Konzert']]],wechsel);
- wl('bp','Blickpunkt',[['Stadt',['Straßenfront','Eingang','Gegenüber','Aus der Luft','Lieferhof']],['Umläufe',['Foyer','Fanshops','Umlauf 1','Umlauf 2','Umlauf 3']],['Ränge',['Rang 1, Reihe 9','Rang 2, Reihe 4','Rang 3, letzte Reihe','Stirnseite']],['Innenraum',['Spielfeld','Bande und Bänke','Spielerbank','Strafkabinen','Umkleide','Spielertunnel','Videowürfel','Unter dem Würfel','Lichtdecke','Technikdecke']],['Überblick',['Dach von oben','Von oben','Schnitt']]],blick);
+ wl('bp','Blickpunkt',[['Stadt',['Straßenfront','Eingang','Gegenüber','Aus der Luft','Lieferhof']],['Umläufe',['Foyer','Fanshops','Umlauf 1','Umlauf 2','Umlauf 3']],['Ränge',['Rang 1, Reihe 9','Rang 2, Reihe 4','Rang 3, letzte Reihe','Stirnseite']],['Innenraum',['Spielfeld','Bande und Bänke','Spielerbank','Strafkabinen','Umkleide','Spielertunnel','Videowürfel','Spielertafel','Unter dem Würfel','Lichtdecke','Technikdecke']],['Überblick',['Dach von oben','Von oben','Schnitt']]],blick);
  wl('fe','Fenster zeigen',[['',['Spiel live','Werbung','Lichtspiel','Aus']]],n=>{fenster=n;A.frontBild();A.licht();zeige();if(!['Straßenfront','Eingang','Gegenüber'].includes(wahl))blick('Straßenfront')});
  wl('ze','Tageszeit',[['',['Tag','Abend']]],n=>{zeit=n;A.licht();zeige()});
  kn('','da',()=>{dachAb=!dachAb;A.licht();zeige()});kn('','pu',()=>{volk=!volk;A.fuellen();zeige()});
