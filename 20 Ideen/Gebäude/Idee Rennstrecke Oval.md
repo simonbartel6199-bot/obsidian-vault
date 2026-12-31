@@ -568,7 +568,7 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 | `versorgung.js` | Wohnmobile und Zelte auf dem Camping Nord |
 | `ton.js` | Motorklang |
 | `runde.py` | Ideallinie und Tempo der Mitfahrt, wird von `rennstrecke.py` benutzt |
-| `wagen.js` | die Wagen als 3D-Modelle |
+| `wagen.js` | die Wagen als 3D-Modelle; ihre Bilder liegen nur in der Grafikkarte, weil iOS den Speicher für Zeichenflächen begrenzt (`ablegen`) |
 | `lackierungen.js` | die 47 echten NASCAR-Lackierungen, aus Flächen und Schriften gezeichnet |
 | `schriften.js` | Buchstaben als Umrisse, erzeugt mit `schriften.py` |
 | `rennen.js` | Training, die drei Rennen, Kameras, Videowand und Anzeigeturm |

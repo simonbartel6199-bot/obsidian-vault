@@ -1,4 +1,7 @@
 // Die Wagen als 3D-Modelle, nach Simons Fotos vereinfacht. Lokale Achsen: x rechts, y oben, −z vorn; Boden y = 0; Maße in m.
+// Bild gleich in die Grafikkarte laden und die Zeichenfläche leeren: iOS erlaubt allen Flächen zusammen je nach Gerät nur 224 bis 384 MB.
+// R (der Renderer) steht in der Ansicht; ohne ihn bleibt das Bild, wie es ist
+const ablegen=t=>{if(typeof R!=='undefined'&&R.initTexture){R.initTexture(t);t.image.width=t.image.height=1}return t};
 const Wagenbau=(()=>{
 const linear=f=>new THREE.Color(f).convertSRGBToLinear();
 // Weiche Kurve ohne Überschwinger durch [z, Wert]
@@ -10,7 +13,7 @@ function kurve(p){const n=p.length,h=[],d=[],m=[];
 // Lack: ein Bild mit fünf Ansichten (links, rechts, oben, vorn, hinten), gezeichnet in Metern
 const LG=5.3,HO=1.35,BR=2.1,GH=HO*3+BR;
 class Lack{
- constructor(s){this.s=s;this.c=document.createElement('canvas');this.c.width=Math.round(LG*s);this.c.height=Math.round(GH*s);this.g=this.c.getContext('2d')}
+ constructor(s){this.s=s;this.c=document.createElement('canvas');this.b=this.c.width=Math.round(LG*s);this.h=this.c.height=Math.round(GH*s);this.g=this.c.getContext('2d')}
  // Ansicht a, Ort (p, q) in m -> Bildpunkt. links/rechts: z, y; oben: z, x; vorn/hinten: x, y
  px(a,p,q){const L=LG/2,B=BR/2;const [u,v]=a==='links'?[p+L,HO-q]:a==='rechts'?[L-p,2*HO-q]:a==='oben'?[p+L,2*HO+B-q]:a==='vorn'?[B-p,GH-q]:[BR+.2+B+p,GH-q];return [u*this.s,v*this.s]}
  feld(a){const f={links:[0,0,LG,HO],rechts:[0,HO,LG,HO],oben:[0,2*HO,LG,BR],vorn:[0,GH-HO,BR,HO],hinten:[BR+.2,GH-HO,BR,HO]}[a];return f.map(x=>x*this.s)}
@@ -24,7 +27,7 @@ class Lack{
  text(a,t,p,q,h,f,o={}){this.innen(a,e=>{const g=this.g,[x,y]=this.px(e,p,q);g.translate(x,y);g.rotate((o.dreh||0)*Math.PI/180);if(o.schraeg)g.transform(1,0,-o.schraeg,1,0,0);
   g.font=`800 ${h*this.s}px "Arial Black",Arial,sans-serif`;g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';
   for(const [w,k] of o.rand||[]){g.strokeStyle=w;g.lineWidth=k*this.s;g.strokeText(t,0,0)}g.fillStyle=f;g.fillText(t,0,0)})}
- textur(){const t=new THREE.CanvasTexture(this.c);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return t}
+ textur(){const t=new THREE.CanvasTexture(this.c);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return ablegen(t)}
 }
 // Haut über Querschnitte. quer(z) liefert Punkte von unten Mitte über die rechte Seite bis oben Mitte.
 function haut(zs,quer,mitte=true){
@@ -45,7 +48,7 @@ function bemalen(geo,L,gr){const g=geo.index?geo.toNonIndexed():geo,p=g.attribut
   if(sp&&(a==='oben'||a==='links'||a==='rechts'))a=Math.max(sp.getX(i),sp.getX(i+1),sp.getX(i+2))>.5?'oben':n.x<0?'links':'rechts';
   if(gr==='oben')a=n.y<-.3?'schwarz':'oben';
   if(gr&&gr[5]&&gr!=='oben'&&(a==='links'||a==='rechts')&&n.x*(A.x+B.x+C.x)<0)a=Math.max(A.y,B.y,C.y)<.37&&A.z<gr[0]?'schwarz':'oben';
-  for(const q of [A,B,C]){const [u,v]=a==='schwarz'?L.px('links',0,.02):a==='oben'?L.px(a,q.z,q.x):a==='links'||a==='rechts'?L.px(a,q.z,q.y):L.px(a,q.x,q.y);uv.push(u/L.c.width,1-v/L.c.height)}}
+  for(const q of [A,B,C]){const [u,v]=a==='schwarz'?L.px('links',0,.02):a==='oben'?L.px(a,q.z,q.x):a==='links'||a==='rechts'?L.px(a,q.z,q.y):L.px(a,q.x,q.y);uv.push(u/L.b,1-v/L.h)}}
  g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));return g}
 const stufen=(a,b,n)=>Array.from({length:n+1},(_,i)=>a+(b-a)*i/n);
 // Schwarze und farbige Kleinteile sammeln, damit ein Wagen wenige Zeichenaufrufe braucht
@@ -72,7 +75,7 @@ function radtextur(art){if(radbild[art])return radbild[art];const c=document.cre
  // Zentralverschluss
  K('#1c1e21',R*.25);K(nabe,R*.17);g.fillStyle='#17181a';for(let i=0;i<6;i++){const a=i/6*6.2832;g.beginPath();g.arc(256+R*.17*Math.cos(a),256+R*.17*Math.sin(a),4,0,7);g.fill()}K('#0c0d0e',R*.07);
  {for(const a of [.3,3.44])B(art==='NASCAR'?'#d8c53a':'#f4f4f4',(R+250)/2,16,a,a+1.15);g.fillStyle='#17181a';for(const m of [.3,3.44])for(let i=1;i<8;i++){const a=m+i*.144,q=(R+250)/2;g.save();g.translate(256+q*Math.cos(a),256+q*Math.sin(a));g.rotate(a);g.fillRect(-10,-2,20,i%3?3:6);g.restore()}}
- const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return radbild[art]=t}
+ const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return radbild[art]=ablegen(t)}
 // Innenraum, nur bei der Fahrt im Cockpit sichtbar: Armaturen, Dachsäulen, Lenkrad
 function innenraum(w,b,oben,z,x,lenk,saeulen,blende){const t=new Teile(),D=0x17191c;t.kiste(D,-b,b,.12,oben,z-.12,z+.12).kiste(0x24282c,-b,b,oben-.03,oben+.01,z-.2,z+.14);
  for(const [a,c] of saeulen)for(const s of [-1,1])t.stab(D,[s*a[0],a[1],a[2]],[s*c[0],c[1],c[2]],.028);
@@ -223,7 +226,7 @@ function radNC(n,extra){const id='nc'+n+(extra?JSON.stringify(extra):'');if(radb
  for(let i=0;i<10;i++){const w=i/10*6.2832;st(w,w,R*.18,R*.50,9,6.5);st(w-.01,w-.17,R*.46,R-6,5,5.5);st(w+.01,w+.17,R*.46,R-6,5,5.5)}
  B(o.felge,R-7,13);B('rgba(255,255,255,.5)',R-1,2.5);B('rgba(0,0,0,.55)',R-15,2);K(o.felge,R*.24);K('#0c0d0e',R*.17);K(o.nabe,R*.13);K('#0c0d0e',R*.055);
  g.fillStyle=o.reifen;g.font='900 40px "Arial Black",Arial,sans-serif';g.textAlign='center';g.textBaseline='middle';for(const [T,m] of [['GOODYEAR',-Math.PI/2],['EAGLE',Math.PI/2]])[...T].forEach((b,i)=>{const w=m+(i-(T.length-1)/2)*.158;g.save();g.translate(...P(221,w));g.rotate(w+Math.PI/2);g.fillText(b,0,0);g.restore()});
- const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return radbild[id]=t}
+ const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return radbild[id]=ablegen(t)}
 const nbau={};
 function ncform(n){if(nbau[n])return nbau[n];const c={...NG,...NC[n]},X=gtform(c),S=0x101214,t=new Teile(),l=new Teile(),L=new Lack(100),gr=[NZ[0]-RH,NZ[1]+RH,c.ws[1],c.ws[0]+.02,X.d(c.ws[0])+.05],e=c.e;X.bug=(x,y)=>X.vz(x,y)-c.a;
  const M=malhilfe(X,c,L,t,l),drin=(p,x,y)=>{let r=false;for(let i=0,j=p.length-1;i<p.length;j=i++){const [a,b]=p[i],[u,v]=p[j];if((b>y)!==(v>y)&&x<(u-a)*(y-b)/(v-b)+a)r=!r}return r};
@@ -254,16 +257,16 @@ function ncform(n){if(nbau[n])return nbau[n];const c={...NG,...NC[n]},X=gtform(c
  // Spoiler: gebogene Leiste mit Schraubenreihe
  const sp=[],um=x=>X.hz(x,.94),y0=M.Y(0,e-.10)-.012,sq=x=>{const y=y0-.045*x*x,z=um(x)-.075;return[[x,y-.06,z],[x,y+.085,z+.040],[x,y+.085,z+.052],[x,y-.06,z+.016]]};
  for(let i=0;i<16;i++){const A=sq(-.84+i*.105),B=sq(-.735+i*.105);for(let j=0;j<4;j++){const k=(j+1)%4;sp.push(...A[j],...B[k],...B[j],...A[j],...A[k],...B[k])}}for(const x of [-.84,.84]){const E=sq(x);sp.push(...E[0],...E[1],...E[2],...E[0],...E[2],...E[3])}for(let i=0;i<8;i++){const E=sq(-.77+i*.22);t.kiste(0x0c0d0e,E[0][0]-.006,E[0][0]+.006,E[0][1]+.070,E[0][1]+.082,E[3][2]+.018,E[3][2]+.030)}
- const sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.Float32BufferAttribute(sp,3));sg.computeVertexNormals();if(n!=='Ford')t.geo(sg,S);else{const u=[];for(let i=0;i<sp.length;i+=3){const [a,b]=L.px('oben',2.30,sp[i]);u.push(a/L.c.width,1-b/L.c.height)}sg.setAttribute('uv',new THREE.Float32BufferAttribute(u,2));sg.fertig=true}
+ const sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.Float32BufferAttribute(sp,3));sg.computeVertexNormals();if(n!=='Ford')t.geo(sg,S);else{const u=[];for(let i=0;i<sp.length;i+=3){const [a,b]=L.px('oben',2.30,sp[i]);u.push(a/L.b,1-b/L.h)}sg.setAttribute('uv',new THREE.Float32BufferAttribute(u,2));sg.fertig=true}
  // Diffusor mit nach unten ragenden Finnen
  M.brett(S,[[-.80,e-.55],[.80,e-.55],...stufen(.80,-.80,8).map(x=>[x,X.hz(x,.24)+.03])],.215,.016);for(const s of [-1,1])for(const x of [.34,.52,.70])t.platte(S,s*x,.010,[[e-.42,.10],[e-.05,.075],[X.hz(x,.2)+.17,.085],[X.hz(x,.2)+.12,.225],[e-.42,.225]]);t.kiste(0x2a2d31,-.30,.30,.17,.215,e-.10,X.hz(0,.2)+.06);t.kiste(0xd8202a,-.02,.02,.15,.18,X.hz(0,.2)+.04,X.hz(0,.2)+.09);
  l.kiste(0xff2a20,-.06,.06,.225,.25,X.hz(0,.24)+.0,X.hz(0,.24)+.022);
  // durchsichtige Flosse an der linken Kante der Heckscheibe und klarer Aufsatz auf dem Spoiler
  const fl=new Teile();{const z0=.85,z1=c.he+.18,p=[];for(let i=0;i<=8;i++){const z=z0+(z1-z0)*i/8;p.push([z,M.Y(-.47,z)-.01])}for(let i=0;i<14;i++){const A=sq(-.86+i*.123),B=sq(-.737+i*.123),g=new THREE.BufferGeometry(),h=.075;g.setAttribute('position',new THREE.Float32BufferAttribute([...A[1],...B[1],B[1][0],B[1][1]+h,B[1][2]+.03,...A[1],B[1][0],B[1][1]+h,B[1][2]+.03,A[1][0],A[1][1]+h,A[1][2]+.03],3));g.computeVertexNormals();fl.geo(g,0xffffff)}fl.platte(0xffffff,-.47,.005,[...p,[z1,M.Y(-.47,z1)+.13],[z1-.45,M.Y(-.47,z1-.45)+.075]])}
- if(M.haube){const h=M.haube.netz(null).geometry,q=h.attributes.position,u=[];for(let i=0;i<q.count;i++){const [a,b]=L.px('oben',q.getZ(i),q.getX(i));u.push(a/L.c.width,1-b/L.c.height)}h.setAttribute('uv',new THREE.Float32BufferAttribute(u,2));h.fertig=true;X.haube=h}
+ if(M.haube){const h=M.haube.netz(null).geometry,q=h.attributes.position,u=[];for(let i=0;i<q.count;i++){const [a,b]=L.px('oben',q.getZ(i),q.getX(i));u.push(a/L.b,1-b/L.h)}h.setAttribute('uv',new THREE.Float32BufferAttribute(u,2));h.fertig=true;X.haube=h}
  const koerper=[X.rumpf,X.kanzel,...(n==='Ford'?[sg]:[]),...(X.haube?[X.haube]:[])].map(g=>g.fertig?g:bemalen(g,L,gr)),G=(q)=>q.netz(null).geometry,grob=gtform({...c,rund:0}),gg=[grob.rumpf,grob.kanzel].map(g=>bemalen(g,L,gr));
  const far=new Teile();far.kiste(S,-.97,.97,.07,.20,-1.0,.95).kiste(S,-.80,.80,.95,1.05,2.26,2.30,.3).kiste(S,-.96,.96,.06,.12,-2.50,-2.05);
- return nbau[n]={c,X,koerper,teile:G(t),licht:G(l),flosse:G(fl),grob:gg,fern:G(far)}}
+ L.c.width=L.c.height=1;return nbau[n]={c,X,koerper,teile:G(t),licht:G(l),flosse:G(fl),grob:gg,fern:G(far)}}
 // Lackierungen: Muster in Metern, je Wagen mit eigenen Farben. P malt auf beide Hälften von Haube, Front und Heck
 const MUSTER={
  welle(L,P,f,g){L.flaeche('seiten',f,[[-2.65,.42],[-1.9,.62],[-1.0,.58],[-.2,.40],[.8,.38],[1.7,.66],[2.65,.92],[2.65,0],[-2.65,0]]);L.strich('seiten',g,.035,[[-2.65,.45],[-1.9,.65],[-1.0,.61],[-.2,.43],[.8,.41],[1.7,.69],[2.65,.95]]);P('oben',f,[[-2.65,.55],[-2.0,.40],[-1.2,.52],[-1.0,.80],[-2.65,1.05]]);P('hinten',f,[[0,.62],[1.05,.95],[1.05,0],[0,0]])},
@@ -387,7 +390,7 @@ function radGT(n){const id='gt'+n;if(radbild[id])return radbild[id];const [sp,do
  const paare=dop?Math.round(sp/(sp>8?2:1)):sp;for(let i=0;i<paare;i++){const w=i/paare*6.2832;if(dop){const v=sp>8?.20:.13;st(w-.05,w-v,.24,.045);st(w+.05,w+v,.24,.045)}else st(w,w,.26,.055)}
  B(felge,R-7,14);B('rgba(255,255,255,.55)',R-1,2.5);B('rgba(0,0,0,.5)',R-15,2);K(felge,R*.25);K(nabe,R*.17);K('#0c0d0e',R*.08);
  for(const a of flanke?[]:[.3,3.44]){g.fillStyle=schrift;for(let i=0;i<7;i++){const w=a+i*.13,q=218;g.save();g.translate(...P(q,w));g.rotate(w+Math.PI/2);g.fillRect(-9,-11,i%3===1?7:15,22);g.fillStyle='#1d1e21';g.fillRect(-4,-4,i%2?8:3,8);g.fillStyle=schrift;g.restore()}}
- const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return radbild[id]=t}
+ const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return radbild[id]=ablegen(t)}
 const spiegeln=p=>p.map(([x,y])=>[-x,y]);
 const GT={
  // 5,02 x 2,04 m, Radstand 2,917 m
@@ -734,7 +737,7 @@ const HY={
   c:[[-1.16,.61],[-1.02,.67],[-.50,.945],[-.15,1.04],[.25,1.06],[.8,1.0],[1.4,.84],[1.9,.69],[2.12,.62]],
   mal(M){const {L,l,t}=M,K='#0c0e10';let q=77;const r=()=>(q=q*16807%2147483647)/2147483647,g=L.g;
    // Tarnmuster aus kurzen hellblauen Winkeln
-   for(let i=0;i<4600;i++){const x=r()*L.c.width,y=r()*L.c.height,a=Math.round(r()*7)*Math.PI/8,w=(.05+r()*.11)*L.s;g.save();g.translate(x,y);g.rotate(a);g.fillStyle=r()<.62?'#4a98f5':'#0b2c8a';g.fillRect(0,0,w,.020*L.s);if(r()<.6)g.fillRect(0,0,.020*L.s,w*.6);g.restore()}
+   for(let i=0;i<4600;i++){const x=r()*L.b,y=r()*L.h,a=Math.round(r()*7)*Math.PI/8,w=(.05+r()*.11)*L.s;g.save();g.translate(x,y);g.rotate(a);g.fillStyle=r()<.62?'#4a98f5':'#0b2c8a';g.fillRect(0,0,w,.020*L.s);if(r()<.6)g.fillRect(0,0,.020*L.s,w*.6);g.restore()}
    // Scheinwerfer: schwarzer Keil mit zwei Reihen Punkten, darüber orange Blinker
    M.auf('vorn',0x0b0d0f,[[.54,.44],[.60,.545],[.72,.60],[.95,.665],[.955,.52],[.76,.43]]);for(const [k,y0] of [[0,.475],[1,.53]])for(let i=0;i<4;i++)M.punkt(.625+i*.078+k*.012,y0+i*.021,.022,0xf6fbff);M.led([[.66,.592],[.90,.655]],.007,0xff8a1c);
    M.auf('oben',0x07080a,[[.68,-1.70],[.90,-1.70],[.92,-1.26],[.70,-1.26]]);M.kiemen(.80,.20,[-1.62,-1.50,-1.38],0x16181b);M.auf('oben',0x07080a,[[.72,1.44],[.92,1.44],[.92,1.86],[.72,1.86]]);

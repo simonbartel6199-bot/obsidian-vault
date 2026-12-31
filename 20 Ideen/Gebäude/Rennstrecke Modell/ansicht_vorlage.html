@@ -64,6 +64,9 @@ const el=document.getElementById('v'),txt=document.getElementById('t'),nav=docum
 const HILFE='Ziehen dreht, zwei Finger zoomen und verschieben.';
 const R=new THREE.WebGLRenderer({antialias:true,logarithmicDepthBuffer:true});
 R.outputEncoding=THREE.sRGBEncoding;R.setPixelRatio(Math.min(2,devicePixelRatio));el.appendChild(R.domElement);
+// Die Bilder liegen nur in der Grafikkarte (ablegen in wagen.js): hat das Gerät sie verworfen, die Ansicht neu laden
+R.domElement.addEventListener('webglcontextrestored',()=>location.reload());
+addEventListener('error',e=>{if(e.error)txt.textContent='Das hat nicht geklappt: '+e.message});
 const S=new THREE.Scene();S.background=new THREE.Color(0xa9cbe3);
 const C=new THREE.PerspectiveCamera(45,1,.1,6000),O=new THREE.OrbitControls(C,R.domElement);
 O.maxPolarAngle=1.54;O.minDistance=15;

@@ -31,7 +31,7 @@ class Umfeld{
   for(const [b,f] of [[46,'#201f1d'],[30,'#2a2826']])zug(teil(1107,1307,-34),b,f,'none');
   for(const [x,y,z,art] of F.umfeld.lampen){if(!art||art===3)continue;const r=art===2?32:19,v=g.createRadialGradient(X(x),Y(y),0,X(x),Y(y),r),k=art===2?[210,214,220]:[255,196,120];
    for(const [p,a] of [[0,.62],[.35,.40],[.7,.12],[1,0]])v.addColorStop(p,`rgba(${k},${a})`);g.fillStyle=v;g.fillRect(X(x)-r,Y(y)-r,2*r,2*r)}
-  const t=new THREE.CanvasTexture(c);t.minFilter=THREE.LinearFilter;t.generateMipmaps=false;return t}
+  const t=new THREE.CanvasTexture(c);t.minFilter=THREE.LinearFilter;t.generateMipmaps=false;return ablegen(t)}
  patch(m){if(this.stoffe.has(m)||!m.isMeshStandardMaterial)return;this.stoffe.add(m);const N=this.N,K=this.karte;
   m.onBeforeCompile=s=>{s.uniforms.uNacht=N;s.uniforms.uKarte=K;
    s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vWelt;').replace('#include <project_vertex>','#include <project_vertex>\nvec4 weltP=vec4(transformed,1.);\n#ifdef USE_INSTANCING\nweltP=instanceMatrix*weltP;\n#endif\nvWelt=(modelMatrix*weltP).xyz;');
@@ -43,7 +43,7 @@ class Umfeld{
   for(let i=0;i<20;i++){if(r()<.14)continue;const x=25+i*51.2+r()*8-4,k=hemd[Math.floor(r()*9)],y=6+r()*12;g.fillStyle=k;g.beginPath();g.moveTo(x-17,96);g.lineTo(x-16,y+38);g.quadraticCurveTo(x-13,y+28,x,y+27);g.quadraticCurveTo(x+13,y+28,x+16,y+38);g.lineTo(x+17,96);g.fill();
    g.fillStyle=haut[Math.floor(r()*5)];g.beginPath();g.arc(x,y+15,9.5,0,7);g.fill();if(r()<.6){g.fillStyle=hemd[Math.floor(r()*9)];g.beginPath();g.arc(x,y+12,10,Math.PI,0);g.fill()}
    if(r()<.12){g.fillStyle=k;g.fillRect(x-19,y-4,6,44);g.fillRect(x+13,y-4,6,44)}}
-  const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.wrapS=THREE.RepeatWrapping;t.anisotropy=4;
+  const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.wrapS=THREE.RepeatWrapping;t.anisotropy=4;ablegen(t);
   const p=o.geometry.attributes.position,uv=new Float32Array(p.count*2);let u=0;for(let i=0;i<p.count;i+=2){const d=i?Math.hypot(p.getX(i)-p.getX(i-2),p.getZ(i)-p.getZ(i-2)):99;u=d<14&&Math.abs(p.getY(i)-p.getY(i-2))<.01?u+d/10:Math.random();uv.set([u,0,u,1],i*2)}
   o.geometry.setAttribute('uv',new THREE.BufferAttribute(uv,2));o.material=new THREE.MeshStandardMaterial({map:t,alphaTest:.4,flatShading:true,side:THREE.DoubleSide,roughness:1});this.patch(o.material);
   // Farbe aus verkleinerten Bildstufen zurückrechnen, sonst wird das Publikum in der Ferne schwarz
