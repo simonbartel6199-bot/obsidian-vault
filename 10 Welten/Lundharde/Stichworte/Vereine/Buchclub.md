@@ -16,7 +16,7 @@ Mitglieder: neun, ohne Rechtsform
 
 ## Stichworte
 - Sitz: Stadtbibliothek (R-14)
-- Treffen: jeden zweiten Donnerstag in wechselnden Wohnzimmern
+- Treffen: jeden zweiten Donnerstag im Lesesaal der Stadtbibliothek
 - Marlene Blatt (61), Bibliothekarin — hat den Buchclub gegründet und führt ihn, wenn man es so nennen will.
 
 ## Verbunden mit

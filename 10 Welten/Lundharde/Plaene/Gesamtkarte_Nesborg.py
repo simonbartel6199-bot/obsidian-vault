@@ -501,7 +501,7 @@ zug([(29563, 21168), (29667, 21168)], P["kontur"], .5); zug([(29635, 21140), (29
 for v_ in (-1, 1): kreis(A(29561.5, 21168+v_*13), 5, ku_, "N-01 Flankenturm 116 m", f' stroke="{P["kontur"]}" stroke-width=".6"')
 kreis(A(29635, 21168), 7, "#6fa39a", "N-01 Vierungskuppel, Kupfer", f' stroke="{P["kontur"]}" stroke-width=".7"'); kreis(A(29635, 21168), 1.8, P["papier"], "N-01 Laterne")
 bau(re_(A(29654, 21190), O_, 10, 6), "#b98a6a", "N-01 Sakristei"); bau(KRG, "#b0674a", "N-03 Kreuzgang, vier Flügel"); fl(re_(A(29612, 21212), O_, 40, 38), "#a9c187", "N-03 Kräutergarten", P["kontur"], .4)
-for a in (-1, 1): [fl(re_(A(29612+a*9.5, 21212+b*9), O_, 14, 13), "#7fa35c" if (a, b) != (-1, 1) else "#cdbf95", "N-03 Beet", "#4f7a3c", .7) for b in (-1, 1)]
+for a in (-1, 1): [fl(re_(A(29612+a*9.5, 21212+b*9), O_, 14, 13), "#7fa35c" if (a, b) != (1, 1) else "#cdbf95", "N-03 Beet", "#4f7a3c", .7) for b in (-1, 1)]
 kreis(A(29612, 21212), 2, "#5b9ac4", "N-03 Brunnen", f' stroke="{P["kontur"]}" stroke-width=".4"')
 fl(aro, "#a7b0b5", "N-28 Nesborg-Arena, 4.000 Plätze", P["kontur"], 1); fl(re_(ARE, lsu, 40, 20), "#d9b98a", "N-28 Spielfeld 40 x 20 m", P["papier"], .6)
 fl(re_(fk_, lsn, 20, 11), "#a65f3e", "N-30 Friedhofskapelle", P["kontur"], .6); kreis(m(42, 118), 4.2, ku_, "N-06 Rathausturm 34 m, welsche Haube", f' stroke="{P["kontur"]}" stroke-width=".6"'); fl(re_(m(42, 108.6), eu, 12, 3), "#e4d3a4", "N-06 doppelläufige Freitreppe", P["kontur"], .4)

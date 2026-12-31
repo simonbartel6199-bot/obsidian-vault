@@ -10,7 +10,7 @@ organisation: []
 rolle: "Küsterei am Dom"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Dom_St_Petri", "Stadtbuch_Nesborg"]
+quelle: ["Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Agnes Rieckhoff
@@ -21,7 +21,6 @@ tags: [lundharde, stichwort, person, entwurf]
 74 Jahre · Küsterei am Dom
 
 ## Stichworte
-- schließt morgens auf und weiß, welche Tür klemmt
 - die letzte aus einem ganzen Konvent
 - Sie schließt morgens auf und weiß, welche Tür klemmt
 
@@ -29,5 +28,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - 
 
 ## Fundstellen
-- [[Dom_St_Petri#Wer hier arbeitet]]
 - [[Stadtbuch_Nesborg#Bistum und Stift]]

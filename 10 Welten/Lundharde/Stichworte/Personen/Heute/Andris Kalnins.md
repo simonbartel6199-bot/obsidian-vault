@@ -10,7 +10,7 @@ organisation: []
 rolle: "Steinmetz an der Dombauhütte"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Dom_St_Petri", "Stadtbuch_Nesborg"]
+quelle: ["Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Andris Kalnins
@@ -21,12 +21,10 @@ tags: [lundharde, stichwort, person, entwurf]
 47 Jahre · Steinmetz an der Dombauhütte
 
 ## Stichworte
-- arbeitet unter Bernhard Ohlrich
 - Domhalbinsel
 
 ## Verbunden mit
 - [[Bernhard Ohlrich]] · [[Kirsten-Elke Vollrath]] · [[Liis Kalnins]] · [[Domhalbinsel]]
 
 ## Fundstellen
-- [[Dom_St_Petri#Wer hier arbeitet]]
 - [[Stadtbuch_Nesborg#14 · Menschen]]
