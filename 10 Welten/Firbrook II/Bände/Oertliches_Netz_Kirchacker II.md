@@ -147,6 +147,7 @@ dokumentart: kanon
 | Simon Bartel ↔ Seraphina Hudson | Bekannte aus der Gemeinde und von der Rennstrecke; reden über das Wetter, die Strecke und die Predigt (Neustadt) |
 | Simon Bartel ↔ Levi Keogh | Freunde aus dem Lager 9; proben bei Simon im Schuppen und wollen eine Band gründen (Fischerwiek) |
 | Simon Bartel ↔ Fiora Lozano | Bekannte vom Ring; Wortgefechte über die Boxenmauer, sein schriftlicher Einspruch klebt an ihrem Kühlschrank (Neelville) |
+| Henrik Jacobsen → Leif Ohrt | der Zimmermann und Wehrführer seines Heimatdorfs brachte ihn auf sein Handwerk und auf die Feuerwehr (Neelville) |
 | Simon Bartel ↔ Élianne Beauchamp | kennen sich nur vom Sehen aus dem Lager 9; einmal trugen sie das gleiche Shirt und hoben die Gläser (Gartenfeld) |
 
 ### Bei den Stadtwerken

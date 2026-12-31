@@ -114,6 +114,7 @@ dokumentart: kanon
 | Florent Masson → Sandrine Collet | liefert jeden Samstag an ihre Burgschenke (Unterstadt) |
 | Freya Wiese ↔ Ivy Cormier | haben 2021 die Schneise gegen den Waldbrand zusammen abgesteckt (Kirchacker) |
 | Rhona Thibault ↔ Eoghan Morin | Betriebshelfer der Genossenschaft der Höfe (Kirchacker) |
+| Leif Ohrt ↔ Henrik Jacobsen | brachte ihn als Jungen auf das Zimmererhandwerk und auf die Feuerwehr (Kirchacker) |
 | Aideen Lambert ↔ Aoife Sheehan | Tierärztinnen für Großvieh im Tal (Unterstadt) |
 | Fiora Lozano ↔ Clayton Leblanc | ihr Renningenieur bei FBM Racing; dienstags gehen sie die Daten durch, und vor jeder Ausfahrt hält er ihr die Handschuhe hin |
 | Fiora Lozano ↔ Siwan Le Corre | ihre Teamchefin bei FBM Racing; fährt die 87 selbst, wenn Lozano in der WEC startet |

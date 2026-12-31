@@ -103,7 +103,9 @@ dokumentart: kanon
 
 **Vater: Frédéric Bartel (48).** Er ist [[Themenband_Infrastruktur II#8 · Telefon, Internet und Post|Briefträger]] und bringt die Post mit dem Rad durch die Fischerwiek. Früh um sechs sortiert er schon, und mittags wäre er längst fertig, wenn er nicht an jedem zweiten Gartentor stehen bliebe. Er merkt, wer Hilfe braucht, und trägt dann auch mal die Einkäufe mit hinein. Seine eigene Post lässt er tagelang ungeöffnet liegen. Von ihm hat Simon die Gewohnheit, früh aufzustehen, seine Neigung zum Aufschieben und seine Sturheit.
 
-**Was ihn geprägt hat.** Weil beide im Morgengrauen aus dem Haus mussten und ihre Dienste ständig wechselten, lief das Familienleben über Zettel auf dem Küchentisch. Wer zuletzt ging, schrieb etwas Albernes darunter. Simon schreibt bis heute lieber, als zu telefonieren. In die [[Themenband_Kirchen_und_Glaube II#6 · Die Freie evangelische Gemeinde|weiße Kirche]] nahmen ihn Kinder aus der Nachbarschaft mit, und er blieb. Seine Eltern kommen an Weihnachten dazu, seine Mutter im Bandshirt.
+**Großeltern.** Die Eltern seiner Mutter sind Colette Guthrie und Gordie Guthrie, die seines Vaters Bonnie Bartel und Alvar Bartel.
+
+**Was ihn geprägt hat.** Weil seine Eltern im Morgengrauen aus dem Haus mussten und ihre Dienste ständig wechselten, lief das Familienleben über Zettel auf dem Küchentisch. Wer zuletzt ging, schrieb etwas Albernes darunter. Simon schreibt bis heute lieber, als zu telefonieren. In die [[Themenband_Kirchen_und_Glaube II#6 · Die Freie evangelische Gemeinde|weiße Kirche]] nahmen ihn Kinder aus der Nachbarschaft mit, und er blieb. Seine Eltern kommen an Weihnachten dazu, seine Mutter im Bandshirt.
 
 **Heute.** Die Eltern wohnen noch immer im hellblauen Haus ([[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch der Menschen]]). Ab und zu kommt Simon zum Essen vorbei, und der Hund bekommt dann unter dem Tisch mehr, als er soll. Dazwischen gehen Sticker und kurze Nachrichten hin und her. Bei der Feuerwehr ist er der Erste in der Familie, und sein Vater erzählt es an jedem Gartentor.
 

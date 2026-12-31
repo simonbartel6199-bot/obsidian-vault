@@ -65,7 +65,7 @@ Hat sie frei, arbeitet sie im Garten. Im Herbst kocht sie Apfelmus vom eigenen B
 
 ### V · Herkunft und Familie
 
-Vanessa ist eine geborene Guthrie und in [[Ortsband_Glenhaven II|Glenhaven]] aufgewachsen, an der Endstation der Linie 2. Damit fuhr sie jeden Tag zum Schulzentrum, einmal quer durch die Stadt und am liebsten ganz vorne, wo man dem Fahrer auf die Hände sehen konnte. Am Steuer saß oft [[Buch_der_Menschen_Doerfer II|Trevor Noseworthy]]. Heute steht er morgens an seinem Gartenzaun und winkt, und sie klingelt zurück. Mit elf kaufte sie vom eigenen Geld ihre erste Metalplatte, „Arise“ von Sepultura. Mit achtzehn bekam sie Simon, ihr einziges Kind. Ihre Eltern: *(offen)*.
+Vanessa ist eine geborene Guthrie und in [[Ortsband_Glenhaven II|Glenhaven]] aufgewachsen, an der Endstation der Linie 2. Damit fuhr sie jeden Tag zum Schulzentrum, einmal quer durch die Stadt und am liebsten ganz vorne, wo man dem Fahrer auf die Hände sehen konnte. Am Steuer saß oft [[Buch_der_Menschen_Doerfer II|Trevor Noseworthy]]. Heute steht er morgens an seinem Gartenzaun und winkt, und sie klingelt zurück. Mit elf kaufte sie vom eigenen Geld ihre erste Metalplatte, „Arise“ von Sepultura. Mit achtzehn bekam sie Simon, ihr einziges Kind. Ihre Eltern sind Colette Guthrie und Gordie Guthrie.
 
 ### VI · Rolle im Gefüge
 
@@ -123,7 +123,7 @@ Nach Feierabend richtet er im Nebenhaus alte Fahrräder her, und dort läuft lei
 
 ### V · Herkunft und Familie
 
-Frédéric ist in der Fischerwiek aufgewachsen, nur ein paar Gassen von dem Haus entfernt, in dem er heute wohnt. Als Kind ist er über die meisten der Zäune geklettert, an denen er jetzt die Post abgibt, und ein paar der Älteren erinnern ihn gern daran. Nach der Schule ging er zur Post, und dort ist er geblieben. Mit zwanzig wurde er Vater. Simon ist sein einziges Kind. Seine Eltern: *(offen)*.
+Frédéric ist in der Fischerwiek aufgewachsen, nur ein paar Gassen von dem Haus entfernt, in dem er heute wohnt. Als Kind ist er über die meisten der Zäune geklettert, an denen er jetzt die Post abgibt, und ein paar der Älteren erinnern ihn gern daran. Nach der Schule ging er zur Post, und dort ist er geblieben. Mit zwanzig wurde er Vater. Simon ist sein einziges Kind. Seine Eltern sind Bonnie Bartel und Alvar Bartel.
 
 ### VI · Rolle im Gefüge
 
@@ -156,8 +156,6 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 ## Henrik Jacobsen
 
-*(Entwurf)*
-
 ### I · Steckbrief
 
 | Feld | |
@@ -171,7 +169,7 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 ### II · Erscheinung und Auftreten
 
-Henrik ist mittelgroß und sehnig, hat ein offenes Gesicht mit hellen Augen, blonde Locken und einen kurzen, etwas rötlichen Bart *(veränderlich)*.
+Henrik ist mittelgroß und sehnig, hat ein offenes Gesicht mit hellen Augen, blonde Locken und einen kurzen, etwas rötlichen Bart *(veränderlich)*. Weiteres: *(offen)*.
 
 ### III · Wesen
 

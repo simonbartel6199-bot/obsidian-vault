@@ -37,7 +37,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Henrik pfeift dabei, Simon errät das Lied absichtlich falsch
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Simon Bartel II|Simon Bartel]] · [[Kirchacker II|Kirchacker]]
+- [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Leif Ohrt II|Leif Ohrt]] · [[Simon Bartel II|Simon Bartel]] · [[Kirchacker II|Kirchacker]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband_Feuerwehr › Hauptwache · harter Kern]]
