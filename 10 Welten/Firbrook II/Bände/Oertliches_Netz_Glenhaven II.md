@@ -106,6 +106,7 @@ dokumentart: kanon
 | Brett Rowe ↔ Steven Mackenzie | Elektriker bei den Stadtwerken (Kirchacker) |
 | Conor Lessard ↔ Levi Keogh | sein Pfarrer; sieht ihn sonntags in der Messe, meistens zum letzten Glockenschlag (Fischerwiek) |
 | Eileen Cloutier ↔ Levi Keogh | drückte ihm mit fünfzehn die Streichhölzer für die Kerzen in die Hand (Fischerwiek) |
+| Trevor Noseworthy ↔ Vanessa Bartel | fuhr die Linie 2, mit der sie zur Schule kam; heute winkt er morgens am Gartenzaun, und sie klingelt zurück (Fischerwiek) |
 
 ### Edelweißalm
 

@@ -130,6 +130,7 @@ dokumentart: kanon
 | Yannick Morin → Allan Munro | bezieht das Mehl für die Mensa vom Munro-Hof |
 | Vanessa Bartel ↔ Simon Bartel | Mutter und Sohn (Kirchacker) |
 | Frédéric Bartel ↔ Simon Bartel | Vater und Sohn (Kirchacker) |
+| Vanessa Bartel ↔ Trevor Noseworthy | er fuhr die Linie 2, mit der sie zur Schule kam; heute winkt er morgens am Gartenzaun, und sie klingelt zurück (Glenhaven) |
 | Maïka Robin ↔ Simon Bartel | Freunde seit der Kindheit in der weißen Kirche; er spielt in ihrem Kindergottesdienst mit (Kirchacker) |
 | Maïka Robin ↔ Seraphina Hudson | aus der weißen Kirche, seit dem ersten langen Tisch; gehen ab und zu am Kanal spazieren (Neustadt) |
 | Seraphina Hudson → Tjark Eriksson | holt sich freitags oder samstags eine Forelle in seiner Räucherei (Neustadt) |

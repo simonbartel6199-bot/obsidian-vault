@@ -30,8 +30,6 @@ dokumentart: kanon
 
 ## Vanessa Bartel
 
-*(Entwurf)*
-
 ### I · Steckbrief
 
 | Feld | |
@@ -57,7 +55,7 @@ Vanessa bringt so schnell nichts aus der Ruhe, und zu fast allem fällt ihr etwa
 
 Im Dienst zählt bei ihr jede Sekunde, und keine Bahn fährt ihretwegen zu spät ab. Privat kommt sie grundsätzlich zu spät, und zwar überallhin. Frédéric nennt ihr deshalb Uhrzeiten, die eine halbe Stunde zu früh sind. Sie weiß das und rechnet es wieder ab. Und sie hört die härteste Musik in der ganzen Straße, weint aber bei jedem Tierfilm, auch bei denen, die gut ausgehen.
 
-Zwei Dinge behält sie für sich. Fährt ein Löschfahrzeug mit Blaulicht an ihrer Bahn vorbei, sieht sie nach, ob Simon darin sitzt. Sie klingelt einmal, sagt die nächste Haltestelle an und wartet bis zum Abend auf einen Sticker von ihm. Kommt er, schickt sie einen zurück und erwähnt das Ganze mit keinem Wort. Das andere sind die Pläne, die sie mit achtzehn hatte: *(offen)*. Bereut hat sie nichts, aber manchmal denkt sie noch daran.
+Zwei Dinge behält sie für sich. Fährt ein Löschfahrzeug mit Blaulicht an ihrer Bahn vorbei, sieht sie nach, ob Simon darin sitzt. Sie klingelt einmal, sagt die nächste Haltestelle an und wartet bis zum Abend auf einen Sticker von ihm. Kommt er, schickt sie einen zurück und erwähnt das Ganze mit keinem Wort. Das andere sind die Pläne, die sie mit achtzehn hatte. Sie wollte mit einer Band auf Tour gehen, als Schlagzeugerin. Als Simon mit zwölf sein erstes Set bekam und dazu ihre Platten auflegte, stand sie auf der Treppe und hörte zu, sagte aber nichts. Bereut hat sie nichts, nur manchmal denkt sie noch daran, und dann klopfen ihre Finger an der Endhaltestelle den Takt aufs Fahrpult.
 
 ### IV · Beruf und Alltag
 
@@ -113,31 +111,40 @@ Neben den schwarzen Bandshirts seiner Frau wirkt er wie ein Farbkasten. Er träg
 
 ### III · Wesen
 
-Frédéric merkt, wer Hilfe braucht. Von ihm hat Simon das frühe Aufstehen, das Aufschieben und den Sturkopf.
+Frédéric merkt, wer Hilfe braucht, meistens bevor derjenige es selbst zugibt. Er fragt dann nicht lange, sondern fasst mit an. Von ihm hat Simon das frühe Aufstehen, das Aufschieben und den Sturkopf. Wird es eng, redet er weniger, und wer ihn kennt, merkt daran, dass es ernst ist.
+
+Er weiß, wer in der Fischerwiek umzieht, wer ein Kind erwartet und wessen Katze seit Dienstag fehlt. Seine eigenen Termine vergisst er. Beim Zahnarzt war er schon zweimal am richtigen Tag, nur im falschen Monat. Er redet mit jedem, der an einem Gartentor steht, aber Telefonieren ist ihm ein Graus. Klingelt es, sieht er das Telefon an, bis es aufhört, und fährt lieber mit dem Rad vorbei.
+
+Ein Geheimnis hat er vor seiner Frau. Der Metal ist ihm zu laut, und zwar seit dem ersten Tag. Er hört lieber Blues und Jazz, am liebsten langsame Stücke, in denen lange nichts passiert. Gesagt hat er ihr das nie, denn er sieht zu gern, wie sie dazu durch die Küche tanzt.
 
 ### IV · Beruf und Alltag
 
-Er ist [[Themenband_Infrastruktur II#8 · Telefon, Internet und Post|Briefträger]] und bringt die Post mit dem Rad durch die Fischerwiek, von Gartentor zu Gartentor. Um sechs steht er beim Sortieren, und seine Runde könnte mittags vorbei sein, nur bleibt er an jedem zweiten Tor stehen. Manchmal trägt er auch die Einkäufe mit hinein.
+Er ist [[Themenband_Infrastruktur II#8 · Telefon, Internet und Post|Briefträger]] und bringt die Post mit dem Rad durch die Fischerwiek, von Gartentor zu Gartentor. Um sechs steht er beim Sortieren, und seine Runde könnte mittags vorbei sein, nur bleibt er an jedem zweiten Tor stehen. Manchmal trägt er auch die Einkäufe mit hinein. Wer etwas von ihm will, wartet am besten am Gartentor oder schreibt ihm einen Zettel.
+
+Nach Feierabend richtet er im Nebenhaus alte Fahrräder her, und dort läuft leise das Radio mit seiner Musik. Kalle Weir von der [[Kalle Weir II|Radwerkstatt]] hebt ihm dafür Teile auf, die zum Wegwerfen zu schade sind. Ist ein Rad fertig, verschenkt er es an jemanden, der eins brauchen kann, und weil er jeden kennt, muss er nie lange überlegen. An freien Tagen sitzt er mit der Angel am Mühlkanal. Er ist seit vielen Jahren im [[Buch_der_kleinen_Vereine II#Angelverein Firwater|Angelverein Firwater]] und hat noch keinen einzigen Fisch gefangen. Den Uferputz im Mai lässt er trotzdem nie aus.
 
 ### V · Herkunft und Familie
 
-Mit zwanzig wurde er Vater. Simon ist sein einziges Kind. Seine Eltern: *(offen)*.
+Frédéric ist in der Fischerwiek aufgewachsen, nur ein paar Gassen von dem Haus entfernt, in dem er heute wohnt. Als Kind ist er über die meisten der Zäune geklettert, an denen er jetzt die Post abgibt, und ein paar der Älteren erinnern ihn gern daran. Nach der Schule ging er zur Post, und dort ist er geblieben. Mit zwanzig wurde er Vater. Simon ist sein einziges Kind. Seine Eltern: *(offen)*.
 
 ### VI · Rolle im Gefüge
 
-Simon ist der Erste in der Familie bei der Feuerwehr, und Frédéric erzählt es an jedem Gartentor. An den Rennwochenenden nimmt er mit Vanessa die Hündin Gojira.
+Simon ist der Erste in der Familie bei der Feuerwehr, und Frédéric erzählt es an jedem Gartentor. Die Leute auf seiner Runde kennen Simons Einsätze deshalb oft besser als Simon selbst. An den Rennwochenenden nimmt er mit Vanessa die Hündin Gojira. Dann läuft sie morgens die halbe Runde neben dem Rad her und bekommt an einigen Toren etwas zugesteckt.
+
+Man begegnet ihm vormittags überall in der Fischerwiek, nachmittags im Nebenhaus zwischen Rahmen und Reifen und an freien Tagen am Mühlkanal. Über ihn erfährt Simon, wem in der alten Nachbarschaft etwas fehlt, und manchmal steht der Schornsteinfeger dann ohne Termin vor der Tür. Ohne ihn bekäme die Fischerwiek ihre Post früher, aber mancher hätte den ganzen Tag mit niemandem gesprochen.
 
 Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Fischerwiek II|Örtliche Netz Fischerwiek]].
 
 ### VII · Eigenheiten
 
 - Lässt seine eigene Post tagelang ungeöffnet liegen.
+- Klingelt mit der Fahrradklingel immer zweimal kurz, damit die Hunde wissen, dass er es ist.
+- Nimmt zum Angeln zwei Klappstühle mit. Auf dem zweiten sitzt früher oder später jemand.
+- Kennt von jedem verschenkten Rad noch, wer es gerade fährt.
 
 ---
 
 ## Vanessa und Frédéric · Gemeinsam
-
-*(Entwurf)*
 
 **Das Haus.** Sie wohnen noch immer in dem kleinen hellblauen Haus mit dem Apfelbaum im Vorgarten, in dem Simon aufgewachsen ist ([[Viertelband_Fischerwiek II#In der Bunten Reihe|Viertelband Fischerwiek]]).
 

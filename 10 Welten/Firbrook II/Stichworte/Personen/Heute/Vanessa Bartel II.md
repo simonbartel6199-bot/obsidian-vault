@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mutter von Simon Bartel ([[Vollprofil_Simon_Bartel II#V · Herkunft und Familie|Vollprofil, Kapitel V]])
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Frédéric Bartel II|Frédéric Bartel]] · [[Simon Bartel II|Simon Bartel]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]]
+- [[Fischerwiek II|Fischerwiek]] · [[Frédéric Bartel II|Frédéric Bartel]] · [[Simon Bartel II|Simon Bartel]] · [[Trevor Noseworthy II|Trevor Noseworthy]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch_der_Menschen_Firbrook › Bunte Reihe]]
