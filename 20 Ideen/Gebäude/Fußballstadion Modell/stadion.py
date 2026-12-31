@@ -114,7 +114,7 @@ FARBEN = {
     "eisen": (.09, .10, .11), "fenster_an": (1.0, .83, .55), "fenster_aus": (.17, .22, .27), "laden": (.98, .88, .70), "tor": (.23, .14, .09),
     "platte_a": (.72, .13, .10), "platte_b": (.84, .24, .11), "platte_c": (.90, .43, .14), "platte_d": (.55, .09, .09), "licht": (1.0, .95, .84), "boden": (.70, .62, .52), "bild": (.04, .06, .10), "moebel": (.32, .22, .15),
     "asphalt": (.24, .25, .27), "gehweg": (.67, .65, .61), "pflaster": (.60, .56, .50), "markierung": (.92, .92, .88), "stamm": (.31, .23, .17), "laub": (.27, .43, .19), "laub_b": (.34, .49, .22), "ufer": (.35, .46, .27), "fern": (.63, .67, .69), "fern_b": (.57, .62, .65),
-    "kiosk": (.24, .31, .30), "bande": (.12, .22, .35), "netz": (.95, .95, .95, .28), "boot": (.93, .92, .88), "boot_b": (.44, .20, .15), "auto_a": (.16, .20, .28), "auto_b": (.55, .57, .58), "auto_c": (.45, .12, .12), "bank": (.15, .28, .42), "led": (.95, .30, .22), "profil": (.16, .18, .21), "membran": (.94, .94, .91), "dachstahl": (.86, .88, .90), "dachled": (.95, .30, .22), "schirm": (.93, .90, .84), "ware": (.72, .20, .16), "ware_b": (.22, .36, .48),
+    "kiosk": (.24, .31, .30), "bande": (.12, .22, .35), "netz": (.95, .95, .95, .28), "boot": (.93, .92, .88), "boot_b": (.44, .20, .15), "auto_a": (.16, .20, .28), "auto_b": (.55, .57, .58), "auto_c": (.45, .12, .12), "bank": (.15, .28, .42), "led": (.95, .30, .22), "profil": (.16, .18, .21), "membran": (.94, .94, .91), "dachstahl": (.86, .88, .90), "dachled": (.95, .30, .22), "dachlicht": (.97, .98, 1.0), "dachlampe": (.20, .22, .25), "dachkasten": (.05, .055, .065), "schirm": (.93, .90, .84), "ware": (.72, .20, .16), "ware_b": (.22, .36, .48),
 }
 TEILE, MODULE, KNOTEN = {}, {}, []       # feste Teile; wiederholte Bauteile; deren Standorte
 MENSCHEN, SITZE, STEHER, ROLLIS, PRESSEPLATZ = [], {}, {}, {}, []
@@ -1239,6 +1239,117 @@ def dach_bei(x, z):
     if x > 0 and -VZ <= z <= LZ and x >= VX - 1: return s(O, (z + VZ) / (LZ + VZ) * 4, x - VX)
 
 
+# ---------------------------------------------------------------- Flutlicht und Videowand am Dach
+FLUTLICHT = dict(felder=4, seite=(7.5, 27.6), wasser=(7.5, 30.5), ende=(1.4, 29.0), lumen=189600, erhalt=.9, buendel=14, kipp=60, zone=15)   # LED-Felder je Lampe; Abstand hinter der ersten Reihe und Höhe (Längsseite, Wasser, hinter dem Tor und Ecke); Lichtstrom je Feld; Wartungsfaktor; halber Öffnungswinkel; größte Neigung gegen die Senkrechte; Winkel neben der Torlinie, aus dem niemand in den Strafraum strahlt
+LICHTZIEL = (2000, 1600)      # Lux waagerecht und zur Führungskamera
+KAMERA = (0, 20.6, VZ + 23.5)
+LAMPEN = []                   # (Ort, Richtung längs, Ziele der Felder)
+DACHWAND = (14.5, 8.15, 24.0, 1.4)      # Videowand über dem Spielertunnel: Breite, Höhe, Unterkante, Abstand vor der ersten Reihe
+
+
+def messpunkte():
+    return [(-LX + FELD[0] * i / 11, -LZ + FELD[1] * j / 7) for i in range(12) for j in range(8)]
+
+
+def beitrag(ort, ziel, mp):
+    """Lux eines LED-Felds je Messpunkt: waagerecht am Boden und senkrecht zur Kamera, 1,5 m hoch."""
+    s = math.radians(FLUTLICHT["buendel"]); I = FLUTLICHT["lumen"] * FLUTLICHT["erhalt"] / (math.pi * s * s); a = [ziel[0] - ort[0], -ort[1], ziel[1] - ort[2]]; l = math.hypot(*a); a = [q / l for q in a]; o = []
+    for x, z in mp:
+        v = (x - ort[0], 1.0 - ort[1], z - ort[2]); r = math.hypot(*v); c = min(1, (v[0] * a[0] + v[1] * a[1] + v[2] * a[2]) / r)
+        if c < .7: o.append((0, 0)); continue
+        E = I * math.exp(-(math.acos(c) / s) ** 2) / r ** 2; kx, kz = KAMERA[0] - x, KAMERA[2] - z; k = math.hypot(kx, kz); o.append((E * -v[1] / r, E * max(0, -(v[0] * kx + v[2] * kz) / k / r)))
+    return o
+
+
+def lampen():
+    """Eine Lampe an jedem Stahlbinder. Die LED-Felder bekommen ihre Ziele nacheinander dort, wo noch am meisten Licht fehlt."""
+    LAMPEN.clear(); mp = messpunkte(); E = [[0, 0] for _ in mp]; F = FLUTLICHT; orte = []
+    for T in DACHTEILE:
+        for k in range(2 * T[2] + 1):
+            t = min(max(k / 2, .012), T[2] - .012); d, y = F["wasser"] if T[0] == "Wasser" else F["seite"] if T[0] != "Ost" and t <= 6 else F["ende"]
+            (x, z), a, b = T[1](t, d), T[1](max(0, t - .01), d), T[1](min(T[2], t + .01), d); l = math.hypot(b[0] - a[0], b[1] - a[1]); orte.append(((x, y, z), ((b[0] - a[0]) / l, (b[1] - a[1]) / l), T, t))
+    ziele = [(-LX + FELD[0] * (i + .5) / 10, -LZ + FELD[1] * (j + .5) / 6) for i in range(10) for j in range(6)]; plan = []
+    for o, r, T, t in orte:
+        ecke_ = abs(math.degrees(math.atan2(abs(o[0]) - LX, max(.1, abs(o[2]) - LZ)))) < F["zone"]
+        ok = [q for q in ziele if math.hypot(q[0] - o[0], q[1] - o[2]) <= o[1] * math.tan(math.radians(F["kipp"])) and not (ecke_ and abs(q[0]) > LX - 16.5 - 4 and abs(q[1]) < 24.2)]
+        plan.append((o, [(q, beitrag(o, q, mp)) for q in ok]))
+    wahl = [[] for _ in orte]
+    for runde in range(F["felder"]):
+        for n in range(len(orte)):
+            n = n * 17 % len(orte); g = [[max(0, 1.12 - e / z) ** 2 / z for e, z in zip(p, LICHTZIEL)] for p in E]
+            q, b = max(plan[n][1], key=lambda c: sum(u * a + w * v for (u, w), (a, v) in zip(c[1], g))); wahl[n].append(q)
+            for p, c in zip(E, b): p[0] += c[0]; p[1] += c[1]
+    LAMPEN.extend((o, r, w, T, t) for (o, r, T, t), w in zip(orte, wahl)); return E
+
+
+def tafelstueck(o, r, ziel, b, h, tief):
+    """Gehäuse mit Leuchtfläche, auf ein Ziel am Boden gerichtet."""
+    f = [ziel[0] - o[0], -o[1], ziel[1] - o[2]]; l = math.hypot(*f); f = [q / l for q in f]; s = [-f[2], 0, f[0]]; l = math.hypot(*s); s = [q / l for q in s]; u = [s[1] * f[2] - s[2] * f[1], s[2] * f[0] - s[0] * f[2], s[0] * f[1] - s[1] * f[0]]
+    e = lambda i, j, k: tuple(o[q] + s[q] * i * b / 2 + u[q] * j * h / 2 + f[q] * k for q in range(3)); g = teil("Flutlicht", "dachlampe"); R_ = ((-1, -1), (1, -1), (1, 1), (-1, 1)); viereck(g, *[e(i, j, -tief) for i, j in R_])
+    for (a, c), (i, j) in zip(R_, R_[1:] + R_[:1]): viereck(g, e(a, c, 0), e(i, j, 0), e(i, j, -tief), e(a, c, -tief))
+    viereck(teil("Flutlicht", "dachlicht"), *[e(i * .9, j * .88, .005) for i, j in R_])
+
+
+def flutlicht():
+    lampen(); n = FLUTLICHT["felder"]; st = teil("Flutlicht", "dachstahl")
+    for o, r, ziele, T, t in LAMPEN:
+        p = [(o[0] + r[0] * v, o[1] + .5, o[2] + r[1] * v) for v in (-1.95, 1.95)]; stab(st, *p, .14)
+        d = FLUTLICHT["wasser" if T[0] == "Wasser" else "seite" if T[0] != "Ost" and t <= 6 else "ende"][0]; oben = max(untergurt(T, t, d), o[1] + .5) if d > 3 else dachhoehe(T, t, d) - .4
+        for v in (-.35, .35): stab(st, (o[0] + r[0] * v, o[1] + .5, o[2] + r[1] * v), (o[0], oben, o[2]), .1)
+        r_ = sorted(ziele, key=lambda q: q[0] * r[0] + q[1] * r[1])
+        for i, q in enumerate(r_): v = (i - (n - 1) / 2) * 1.0; tafelstueck((o[0] + r[0] * v, o[1], o[2] + r[1] * v), r, q, .86, .62, .26)
+
+
+def dachwand():
+    """Videowand über dem Spielertunnel, an drei Bindern der Straßentribüne aufgehängt."""
+    b, h, y, vor = DACHWAND; T = DACHTEILE[0]; z = VZ - vor; k = b / 2 + .25; st = teil("Dachwand", "dachstahl"); kasten(teil("Dachwand", "dachkasten"), -k, k, y - .25, y + h + .25, z + .03, z + .6)
+    o = {u: dachhoehe(T, 3 - u / (2 * LX / 6), 0) for u in (-LX / 6, 0, LX / 6)}
+    for q in (y + 1.2, o[LX / 6] - .55): stab(st, (-LX / 6, q, VZ - .45), (LX / 6, q, VZ - .45), .3)
+    for u, v in o.items():
+        stab(st, (u, y + 1.2, VZ - .45), (u, v - .4, VZ - .3), .26)
+        if u: stab(st, (u, y + 1.2, VZ - .45), (0, o[LX / 6] - .55, VZ - .45), .16)
+    for u in (-5, 0, 5):
+        for q in (y + 1.2, o[LX / 6] - .55): stab(st, (u, q, VZ - .45), (u, q, z + .6), .2)
+
+
+def videowaende():
+    """Die drei Videowände: zwei untere Ecken, Unter- und Oberkante, Blickrichtung."""
+    q = [(ecke(-TURM_BILD[2] / 2, TURM[1] - .8, s), ecke(TURM_BILD[2] / 2, TURM[1] - .8, s), BILD_Y, (-s * .5 ** .5, .5 ** .5)) for s in (1, -1)]
+    return q + [((-DACHWAND[0] / 2, VZ - DACHWAND[3]), (DACHWAND[0] / 2, VZ - DACHWAND[3]), (DACHWAND[2], DACHWAND[2] + DACHWAND[1]), (0, -1))]
+
+
+def videoblick(grenze=60):
+    """Zählt für jeden Platz, ob er eine Videowand ganz und höchstens 60 Grad von der Seite sieht. Hindernisse: der Rang darüber und die Wand am Dach."""
+    kante = {"Straße": [(OBEN[2], HO[0] - .9)], "Ost": [(OBEN[2], HO[0] - .9)], "Wasser": [(LOGEN[2], HL[0] - .5), (OBEN_WASSER[2], HOW[0] - .9)]}; W = videowaende(); o = {}
+    tief = lambda s, x, z: {"Straße": z - VZ, "Wasser": -z - VZ, "Ost": x - VX, "West": -x - VX}.get(s, 0)
+    def frei(s, e, w):
+        a, b, Y, N = w; x, z = e[0] - (a[0] + b[0]) / 2, e[2] - (a[1] + b[1]) / 2
+        if (x * N[0] + z * N[1]) / math.hypot(x, z) < math.cos(math.radians(grenze)): return False
+        for p in (a, b):
+            for y in Y:
+                de, dp = tief(s, e[0], e[2]), tief(s, *p)
+                for k, h in kante.get(s, ()):
+                    if de > k > dp and e[1] < h + 1:
+                        t = (de - k) / (de - dp); u = e[0] + (p[0] - e[0]) * t if s in ("Straße", "Wasser") else e[2] + (p[1] - e[2]) * t
+                        if TRIB[s][0] <= u <= TRIB[s][1] and e[1] + (y - e[1]) * t > h: return False
+                t = (e[2] - VZ + DACHWAND[3]) / (e[2] - p[1])
+                if w is not W[2] and 0 < t < 1 and abs(e[0] + (p[0] - e[0]) * t) < DACHWAND[0] / 2 + .25 and e[1] + (y - e[1]) * t > DACHWAND[2] - .25: return False
+        return True
+    for quelle, auge in ((SITZE, 1.2), (STEHER, 1.65), (ROLLIS, 1.2)):
+        for k, v in quelle.items():
+            q = o.setdefault(k[0], [0, 0, 0])
+            for e in v: g = [frei(k[0], (e[0], e[1] + auge, e[2]), w) for w in W]; q[0] += 1; q[1] += g[0] or g[1]; q[2] += any(g)
+    return o
+
+
+def lichtpruefung():
+    E = lampen(); o = []
+    for n, i in (("waagerecht", 0), ("zur Führungskamera", 1)): v = [e[i] for e in E]; o.append(f"{n} im Mittel {sum(v) / len(v):.0f} lx, kleinster Wert {min(v):.0f}, Gleichmäßigkeit Min/Max {min(v) / max(v):.2f}, Min/Mittel {min(v) * len(v) / sum(v):.2f}")
+    w = {n: round(min(math.degrees(math.atan2(q[0][1], f(*q[0]))) for q in LAMPEN if g(*q[0])), 1) for n, f, g in (("Längsseiten", lambda x, y, z: abs(z), lambda x, y, z: abs(z) > LZ and (z < 0 or x >= -LX - .1)), ("hinter den Toren", lambda x, y, z: abs(x), lambda x, y, z: abs(z) <= VZ and abs(x) > VX), ("runde Ecke", lambda x, y, z: math.hypot(x, z), lambda x, y, z: x < -LX - .1 and z > LZ + .1))}; m = max(math.degrees(math.atan2(math.hypot(z[0] - q[0][0], z[1] - q[0][2]), q[0][1])) for q in LAMPEN for z in q[2])
+    s = [q[0] for q in LAMPEN if abs(q[0][0]) <= LX and abs(q[0][2]) > LZ]; tor = [q[0] for q in LAMPEN if abs(q[0][2]) <= LZ]
+    return f"{len(LAMPEN)} Lampen mit {len(LAMPEN) * FLUTLICHT['felder']} LED-Feldern; " + "; ".join(o) + f"; kleinster Winkel über der Feldmitte {w} Grad (25 bis 45); steilste Neigung {m:.0f} Grad (60); seitlich zur Seitenlinie {min(math.degrees(math.atan2(abs(q[2]) - LZ, q[1])) for q in s):.0f} Grad (mind. 20); über der Torlinie {min(math.degrees(math.atan2(q[1], abs(q[0]) - LX)) for q in tor):.0f} Grad (mind. 60)"
+
+
 def glb():
     bin_, views, accs, meshes, nodes, mats, nr = bytearray(), [], [], [], [], [], {}
     def prim(farbe, p, d):
@@ -1267,7 +1378,7 @@ def pack(l):
 
 
 def daten():
-    return dict(breite=FLUSS, strasse=STRASSE, wasser=WASSER, kai=KAI, front=FRONT, umlauf=UMLAUF, stock=TURM_BODEN, sitze=[pack(v) for k, v in SITZE.items() if k[1] in (0, 1)], gast=pack(SITZE[("Ost", "gast")]), vip=pack(SITZE[("Wasser", "vip")]), presse=pack(PRESSEPLATZ), park=pack(PARKGAESTE), bande=[[round(v, 3) for v in p] for p in BANDENWEG], bandenhoehe=BANDE[2], leinwand=LEINWAND, dachnetz=[T[2] * DACHNETZ[0] + 1 for T in DACHTEILE], dachtiefe=[DACHNETZ[1] + 1] + [round(T[4] - T[3], 2) for T in DACHTEILE], anzeigen=ANZEIGEN, steher=[pack(v) for v in STEHER.values() if v], rolli=[pack(v) for v in ROLLIS.values() if v], menschen=pack(MENSCHEN), bild=dict(a=ecke(-TURM_BILD[2] / 2, TURM[1] - .8), b=ecke(TURM_BILD[2] / 2, TURM[1] - .8), y=BILD_Y), schilder=SCHILDER, blick=[ecke(.8, TURM[1] + 1.0), ecke(3, TURM[2] - 1.2)], steh=UMLAEUFE["West"])
+    return dict(breite=FLUSS, strasse=STRASSE, wasser=WASSER, kai=KAI, front=FRONT, umlauf=UMLAUF, stock=TURM_BODEN, sitze=[pack(v) for k, v in SITZE.items() if k[1] in (0, 1)], gast=pack(SITZE[("Ost", "gast")]), vip=pack(SITZE[("Wasser", "vip")]), presse=pack(PRESSEPLATZ), park=pack(PARKGAESTE), bande=[[round(v, 3) for v in p] for p in BANDENWEG], bandenhoehe=BANDE[2], leinwand=LEINWAND, lampen=[[round(v, 2) for v in q[0]] for q in LAMPEN], dachwand=[*DACHWAND[:3], VZ - DACHWAND[3]], dachnetz=[T[2] * DACHNETZ[0] + 1 for T in DACHTEILE], dachtiefe=[DACHNETZ[1] + 1] + [round(T[4] - T[3], 2) for T in DACHTEILE], anzeigen=ANZEIGEN, steher=[pack(v) for v in STEHER.values() if v], rolli=[pack(v) for v in ROLLIS.values() if v], menschen=pack(MENSCHEN), bild=dict(a=ecke(-TURM_BILD[2] / 2, TURM[1] - .8), b=ecke(TURM_BILD[2] / 2, TURM[1] - .8), y=BILD_Y), schilder=SCHILDER, blick=[ecke(.8, TURM[1] + 1.0), ecke(3, TURM[2] - 1.2)], steh=UMLAEUFE["West"])
 
 
 def zahlen():
@@ -1354,6 +1465,8 @@ def pruefen():
     print("Westkurve: Neigung", round(math.degrees(math.atan(WESTKURVE[2] / WESTKURVE[3])), 1), "Grad, je Block zwischen zwei Treppen höchstens", max(sum(2 * int((b - a) * 2) for a, b in [freie("West", 0, i)[k]]) for i in (0,) for k in range(GAENGE["West"] + 1)) * len(HW), "Personen"); print("Videowand", TURM_BILD[2], "x", round(BILD_Y[1] - BILD_Y[0], 1), "m, Mitte bei y =", round(sum(BILD_Y) / 2, 1), "| Turm", TURM[0], "x", TURM[2] - TURM[1], "m, Oberkante über der Straße", [round(v - STRASSE, 1) for v in TURM_DACH]); print("Blick aus dem Turm, % des Feldes je Geschoss (drei Standorte):", turmblick()); print("Von der Straße unsichtbar bis y =", strassenblick(), "| Tribüne", round(OBERKANTE + 2, 1), "| Hausfirst", STRASSE + sum(STOCKWERKE) + MANSARDE)
     print("Maße gesamt:", 2 * (VX + HINTEN), "x", FRONT - KAI, "Dachpunkte", len(DACHPUNKTE))
     for k, v in dachpruefung().items(): print("Dach,", k + ":", v)
+    print("Flutlicht:", lichtpruefung())
+    for s, (n, a, b) in videoblick().items(): print(f"Videowand, {s}: {n} Plätze, Türme allein {a} ({100 * a / n:.1f} %), mit der Wand am Dach {b} ({100 * b / n:.1f} %)")
 
 
 # ---------------------------------------------------------------- Pläne
@@ -1375,6 +1488,8 @@ def svg_schnitt():
     L([(KAI - .5, -10), (KAI - .5, S), (-VZ - 2.4, S), (-VZ - 2.4, 0), (VZ + 2.4, 0), (VZ + 2.4, S), (z1, S), (z1, -10)], "#cdbd9f", "#7d6d50"); L([(-LZ, 0), (LZ, 0)], c="#3f8a2c", w=.7)
     q = [(ecke(w, n)[1], turm_dach(n)) for w, n in turm_form()]; a, b = min(q), max(q); L([(b[0], S), b, a, (a[0], S), (b[0], S)], "#4f8fa3", "#17475a", .2, 'fill-opacity=".22" stroke-dasharray="1 .7"')
     for D_, t, s in ((DACHTEILE[0], 3, 1), (DACHTEILE[2], 3.5, -1)): dachschnitt(L, D_, t, lambda d: s * (VZ + d))
+    for x, y in ((VZ + FLUTLICHT["seite"][0], FLUTLICHT["seite"][1]), (-VZ - FLUTLICHT["wasser"][0], FLUTLICHT["wasser"][1])): L([(x - .5, y + .3), (x + .5, y - .1)], c="#c98a00", w=.6); T(x, y - 2.2, "Lampe", g=1.4, c="#8a5f00")
+    vw = VZ - DACHWAND[3]; L([(vw, DACHWAND[2]), (vw, DACHWAND[2] + DACHWAND[1])], c="#111", w=.7); T(vw - 1.2, DACHWAND[2] + 1.6, "Videowand", "end", 1.6)
     for y in TURM_BODEN: L([(a[0], y), (b[0], y)], c="#17475a", w=.1, x='stroke-dasharray="1 .7"')
     v = [ecke(w, TURM[1])[1] for w in (-7.25, 7.25)]; L([(v[0], BILD_Y[0]), (v[1], BILD_Y[0]), (v[1], BILD_Y[1]), (v[0], BILD_Y[1]), (v[0], BILD_Y[0])], "#222", "#222", .1, 'fill-opacity=".55"')
     for s in (-1, 1):
@@ -1468,12 +1583,13 @@ def svg_kurve():
     for y, m in zip(UM[1:], WESTKURVE[4]): L([(-VX - (m + 1) * WESTKURVE[3], y - .15), (-VX - HINTEN, y - .15)], c="#555", w=.3)
     L([(-VX - HINTEN + .5, S), (-VX - HINTEN + .6, DACHKOPF[0])], c="#555", w=.6); [L([(-VX - d, S), (-VX - d, y)], c="#777", w=.4) for d, y in ((9, HW[11] - .9), (17.2, UM[2] - .3), (24, HW[30] - .9))]
     dachschnitt(lambda p, f="none", c="#222", w=.12, x="": o.append(f'<polyline points="{" ".join(f"{a:.2f},{-b:.2f}" for a, b in p)}" fill="{f}" stroke="{c}" stroke-width="{w}" {x}/>'), DACHTEILE[0], 10, lambda d: -VX - d)
+    L([(-VX - FLUTLICHT["ende"][0] - .4, FLUTLICHT["ende"][1] + .2), (-VX - FLUTLICHT["ende"][0] + .4, FLUTLICHT["ende"][1] - .2)], c="#c98a00", w=.5); T(-VX + 1, FLUTLICHT["ende"][1] - 1.6, "Lampe", a="start")
     T(-VX + 3, 15, "Westkurve: ein Rang,", a="start"); T(-VX + 3, 13.2, f"{WESTKURVE[0] * 2} Stehstufen, {math.degrees(math.atan(WESTKURVE[2] / WESTKURVE[3])):.0f}° steil".replace(".", ","), a="start"); T(-LX + 6, .5, "Spielfeld", 1.1); L([(x1 - 13, -3.4), (x1 - 3, -3.4)], w=.25); T(x1 - 8, -3, "10 m", 1); return "\n".join(o + ["</svg>"])
 
 
 if __name__ == "__main__":
     for s in TRIB: tribuene(s)
-    eckrang(); logen(); gaestezaun(); pressetribuene(); tunnel(); spielfeld(); verbindungen(1); verbindungen(-1); turm(1); turm(-1); turmfuss(1); turmfuss(-1); bauteile(); stadt(); wasserfront(); dach()
+    eckrang(); logen(); gaestezaun(); pressetribuene(); tunnel(); spielfeld(); verbindungen(1); verbindungen(-1); turm(1); turm(-1); turmfuss(1); turmfuss(-1); bauteile(); stadt(); wasserfront(); dach(); flutlicht(); dachwand()
     if "--pruefen" in sys.argv: pruefen(); sys.exit()
     g = glb(); (HIER / "Fussballstadion.glb").write_bytes(g); (HIER / "Fussballstadion Schnitt.svg").write_text(svg_schnitt(), encoding="utf-8"); (HIER / "Fussballstadion Grundriss.svg").write_text(svg_grundriss(), encoding="utf-8"); (HIER / "Fussballstadion Westkurve.svg").write_text(svg_kurve(), encoding="utf-8")
     v = HIER / "ansicht_vorlage.html"

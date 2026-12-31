@@ -34,8 +34,10 @@ tags: [idee]
 
 „Jetzt widmen wir uns dem Dach. Es soll wellenförmig sein. Und zwar in Längsrichtung. Immer gegensätzlich. Also wo auf einer Linie die Welle runtergeht, geht sie auf der nächsten Linie hoch. Ungefähr verstanden was ich meine? Das Dach soll nur die Tribünen abdecken und ebenfalls beleuchtet sein mit LEDs im Stoff.“ (Simon, 31.12.2026)
 
+„An jeden Stahlträger kommt einer Lampe, über den Spielertunnel ans Dach muss eine Videowand für die Tribüne gegenüber, sodass jeder Fan auf eine Videowand schauen kann“ (Simon, 31.12.2026)
+
 ## Stand
-Fest ist, was oben in Simons Worten steht. Alles andere stammt von Claude und trägt *(Entwurf)*. Das Flutlicht fehlt noch.
+Fest ist, was oben in Simons Worten steht. Alles andere stammt von Claude und trägt *(Entwurf)*.
 
 3D-Ansicht: [Fußballstadion am Wasser in 3D](https://claude.ai/artifact/AWKDJGpbgP6mw1vS2CXtjA) (privat, nur mit Simons Konto). Dort wechselt man Blickpunkt und Tageszeit und schaltet Publikum und Dach ein und aus.
 
@@ -94,6 +96,18 @@ Ein gespanntes, helles Gewebe auf Stahlbindern. Es liegt nur über den Tribünen
 - **LEDs im Stoff:** Leuchtpunkte im Abstand von rund 0,9 m sitzen im Gewebe und leuchten nach oben und unten. Am hellsten sind sie entlang der vier Linien, und das Licht wandert in benachbarten Linien in entgegengesetzte Richtungen. Die Farbe wechselt mit den LED-Leisten am Gebäude, eine Leiste zeichnet die Vorderkante nach.
 - **Sicht:** Aus den letzten Reihen aller vier Tribünen sind beide Videowände ganz frei. Vom Gehweg gegenüber ragen nur die Wellenberge bis rund 2 m über die Hausdächer.
 
+## Flutlicht *(Entwurf)*
+An jedem der 49 Stahlträger hängt eine Lampe mit vier einzeln ausgerichteten LED-Feldern. Abends sind sie eingeschaltet.
+
+- **Licht auf dem Feld:** überschlägig im Mittel 1.680 Lux in Richtung der Führungskamera. Die Bundesliga verlangt 1.600. Waagerecht sind es rund 3.200 Lux. Gerechnet ist mit 189.600 Lumen je LED-Feld, dem Wert einer heutigen Stadionleuchte mit 1.500 Watt.
+- **Lage:** an den Längsseiten 7,5 m hinter der ersten Reihe und 27,6 m hoch, am Wasser 30,5 m. Hinter den Toren und in der runden Ecke hängen sie direkt an der Dachkante, 29 m hoch.
+- **Blendung:** Hinter den Toren kommt das Licht steil von oben, mit mindestens 71° über der Torlinie (die UEFA empfiehlt mehr als 60°). Kein LED-Feld ist mehr als 60° aus der Senkrechten geneigt. Lampen nahe der verlängerten Torlinie strahlen nicht in den Strafraum.
+
+## Videowände *(Entwurf)*
+Zu den beiden Wänden an den Türmen kommt eine dritte: Sie hängt über dem Spielertunnel an drei Trägern des Dachs und zeigt zur Wassertribüne. Sie ist mit 14,5 × 8,15 m so groß wie die anderen, ihre Unterkante liegt 24 m über dem Rasen.
+
+Nachgerechnet für jeden der 31.073 Plätze: Jeder sieht jetzt mindestens eine Videowand ganz und höchstens 60° von der Seite. Nur mit den Wänden an den Türmen fehlte das 1.185 Plätzen auf der Wassertribüne, im Unterrang wegen des Logenrangs darüber, im Oberrang wegen des schrägen Winkels.
+
 ## Straßenseite *(Entwurf)*
 Straßentribüne und Häuser sind ein Gebäude. Die Tribüne steckt in den sechs mittleren Häusern, ihre obersten Reihen liegen unter dem Hausdach.
 
@@ -146,6 +160,8 @@ Zwei schlanke Glastürme mit gerundeten Ecken, je 16 × 24 m, rund 36 bis 39,5 m
 
 ## Grenzen
 - **Dach:** Statik, Schnee und Wind sind nicht gerechnet. Die Binder kragen rund 30 m aus und hängen nur an der hintersten Stützenreihe, das müsste ein Tragwerksplaner lösen. An den Tiefpunkten sammelt sich Regen, dort braucht es Abläufe.
+- **Flutlicht:** Die Rechnung ist eine Schätzung und ersetzt keine Lichtplanung. Der dunkelste Punkt hat rund 1.100 Lux zur Kamera; ob die 1.600 im Mittel oder überall gelten, ist offen. Wie gleichmäßig das Licht sein muss, ist nicht gegen die Medienrichtlinien der DFL geprüft. In der runden Ecke stehen die Lampen mit 22° flacher über der Feldmitte als die empfohlenen 25°.
+- **Videowand am Dach:** Sie hängt vorn am auskragenden Dach und ist dort besonders schwer zu tragen.
 - **Dach und LEDs:** Für Leuchtpunkte direkt im Gewebe eines Stadiondachs ist kein gebautes Vorbild gefunden. Gebaut sind beleuchtete Membrandächer und Folienkissen mit LEDs dahinter.
 - **Wasser:** Der Rasen liegt nur 1 m über dem Wasserspiegel. Hochwasser und Grundwasser müsste ein Fachplaner prüfen.
 - **Westkurve:** Stehblöcke dürfen höchstens 2.500 Personen fassen. Die Zäune zwischen den Blöcken fehlen noch. Rollstuhlplätze gibt es in der Kurve nicht.
@@ -177,6 +193,9 @@ Kein Kanon, nur zur Orientierung.
 | Spielfeld | 105 × 68 m mit Rasen und Umlauf dahinter | [FIFA](https://publications.fifa.com/de/football-stadiums-guidelines/technical-guideline/stadium-guidelines/pitch-dimensions-and-surrounding-areas) |
 | Reihen, Treppen, Stehplätze | §§ 1, 7, 10, 27 und 28 VStättV Bayern | [Gesetzestext](https://www.gesetze-bayern.de/Content/Document/BayVStaettV/true?view=Print) |
 | Gästeblock | mindestens 10 % der Plätze für den Gastverein | [Spielordnung der DFL](https://media.dfl.de/sites/2/2026/03/Spielordnung-SpOL-2026-03-06-Stand.pdf) |
+| Flutlicht, Lux | mindestens 1.600 Lux senkrecht zur Führungskamera | [Regelwerk für Stadien der DFL](https://media.dfl.de/sites/2/2022/12/Anhang-VI-zur-LO-2022-11-18-Stand.pdf) |
+| Flutlicht, Lage der Lampen | 25 bis 45° über der Feldmitte, mehr als 60° hinter dem Tor, LED höchstens 60° geneigt | [UEFA Stadium Lighting Guide 2023](https://documents.uefa.com/r/UEFA-Stadium-Lighting-Guide-2023-2023/Pitch-illuminance-system-design-guide-diagrams-Online) |
+| Lampen | ArenaVision LED: 189.600 Lumen, 1.500 Watt | [Signify](https://signify.com/api/assets/v1/file/Signify/content/911401617410_EU.en_AA.PROF.FP/BVP428_C_LED1896_957_1500W_S6_BV_XS.pdf) |
 | Ersatzbänke | mindestens 12 m auseinander, Technische Zone 1 m seitlich und bis 1,5 m an die Seitenlinie | [Spielordnung der DFL](https://media.dfl.de/sites/2/2026/03/Spielordnung-SpOL-2026-03-06-Stand.pdf) |
 | Werbebanden | mindestens 4 m hinter der Seitenlinie und 5 m hinter der Torlinie, höchstens 1,25 m hoch, Bewegung höchstens 1,5 m/s | [Durchführungsbestimmungen der DFL](https://media.dfl.de/sites/2/2026/07/Durchfuehrungsbestimmungen-Werbebanden-Virtuelle-Werbung-2025-07-01-Stand.pdf) |
 | Pressetribüne | Zahl der Plätze, Lage auf der Seite der Mannschaften und unter Dach, Pulte 60 × 60 cm | [Medienrichtlinien der DFL](https://media.dfl.de/sites/2/2024/12/Anhang-XI-zur-LO-Medienrichtlinien-2024-12-06-Stand.pdf) |
@@ -193,7 +212,7 @@ Alles liegt im Ordner `Fußballstadion Modell` neben dieser Notiz.
 
 **Ändern.** Maß im Block `MASSE` ändern, dann `python3 stadion.py` ausführen. Das baut Modell, Pläne und `Fussballstadion_3D.html` neu.
 
-**Nachmessen.** `python3 stadion.py --pruefen` rechnet Plätze, Sichtlinien, Neigung, Treppen- und Ausgangsbreiten nach, dazu Kopfhöhe und Sicht unter dem Dach, den Blick aus den Türmen und was man von der Straße sieht.
+**Nachmessen.** `python3 stadion.py --pruefen` rechnet Plätze, Sichtlinien, Neigung, Treppen- und Ausgangsbreiten nach, dazu Flutlicht, Blick auf die Videowände, Kopfhöhe und Sicht unter dem Dach, den Blick aus den Türmen und was man von der Straße sieht.
 
 ## Offene Fragen
 - Wie heißt das Stadion, und in welcher Stadt oder Welt steht es?
