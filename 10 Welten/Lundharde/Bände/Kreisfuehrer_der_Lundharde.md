@@ -45,7 +45,7 @@ Reetum und Nesborg sind der Knoten: Bahn verbindet beide mit Frederikskoog und L
 
 ## Was den Kreis zusammenhält
 
-**Kreistag** — 45 Sitze, sieben Fraktionen. → *Politisches Netz der Lundharde* **Feuerwehr** — zwei Stadtwehren, sechs Dorfwehren, ein Kreisverband. → *Buch der Kreiswehren*, dazu der *Feuerwehrleitfaden der Lundharde* für Befehls- und Handlungsketten.
+**Kreistag** — 45 Sitze, sieben Fraktionen. → *Politisches Netz der Lundharde* **Feuerwehr** — zwei Stadtwehren, sechs Dorfwehren, ein Kreisverband. → *Buch der Kreiswehren*, dazu der *Fachleitfaden Feuerwehr* für Befehls- und Handlungsketten.
 **Rettungsdienst** — zwei Wachen, DRK-Wasserrettung, Katastrophenschutz. → *Rettungsdienst der Lundharde*
 **Polizei** — Kreispolizei mit drei Direktionen, Bundespolizei am Fährterminal. → *Polizeibuch der Lundharde*
 **THW** — ein Kreisverband, sieben Fachgruppen. → *Katastrophenschutzbuch der Lundharde*

@@ -80,7 +80,7 @@ dokumentart: leitfaden
 - Fachlich mitreden nur mit Domäne (Beruf, Ausbildung, Ehrenamt). Ohne Domäne: Begriffe aus dem Umfeld bekannt, aber nicht selbstverständlich benutzt und nicht eingeordnet. Wer keinen Dienst macht, kennt keine Kennungen.
 - Dieselbe Domäne anderswo → Augenhöhe, über die eigene Organisation. Typbezeichnungen überall gleich, Aufbauten und Abläufe im Detail nicht.
 - Hierarchie nicht starr: Erfahrene handeln oft ohne ausdrückliche Anweisung.
-- Wer welche Domäne hat, wer mit wem auf Augenhöhe: [[Projektblatt_Dialog_Lundharde#4 · Fachdomänen|Projektblatt Dialog, Kapitel 4]]. Das Fachliche: Fachband der Domäne, Feuerwehr: [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden der Lundharde]].
+- Wer welche Domäne hat, wer mit wem auf Augenhöhe: [[Projektblatt_Dialog_Lundharde#4 · Fachdomänen|Projektblatt Dialog, Kapitel 4]]. Das Fachliche: Fachband der Domäne, Feuerwehr: [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]].
 
 ## 7 · Rhythmus und Gesprächsführung
 
@@ -113,7 +113,7 @@ dokumentart: leitfaden
 > bin gleich da, 10 min
 > 👍
 
-- Funk erkennt man an der Anrede am Anfang, gleich welcher Ton; keine Erklärung nötig. Rufnamen, Ablauf, Funkdisziplin: [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden der Lundharde]].
+- Funk erkennt man an der Anrede am Anfang, gleich welcher Ton; keine Erklärung nötig. Rufnamen, Ablauf, Funkdisziplin: [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]].
 
 ## 10 · Running Gags
 

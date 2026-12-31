@@ -9,7 +9,7 @@ Die Porträts aller Feuerwehrleute stehen im [[Personenband_Feuerwehr_Reetum|Per
 
 ## 1 · Überblick, Träger und Finanzierung
 
-> **Zuschnitt.** Der Band führt die Feuerwehr Reetum mit ihrem hauptamtlichen Tagdienst und den vier Zügen der Freiwilligen Wehr. Die **Räume der Wache** stehen im [[Wachbuch_Feuerwache_Reetum|Wachbuch Feuerwache Reetum]], **Kreisbrandmeister, Leitstelle, Führungsgruppe, Sonderzüge und Schutzausrüstung** im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], **Befehls- und Handlungsketten** im [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden]], Kapitel 4 und 5, die **Rettungswache** im [[Rettungsdienst_der_Lundharde|Rettungsdienst]]. **Besonderheit:** Reetum hat keine Berufsfeuerwehr, sondern eine Freiwillige Wehr mit hauptamtlichem Tagdienst.
+> **Zuschnitt.** Der Band führt die Feuerwehr Reetum mit ihrem hauptamtlichen Tagdienst und den vier Zügen der Freiwilligen Wehr. Die **Räume der Wache** stehen im [[Wachbuch_Feuerwache_Reetum|Wachbuch Feuerwache Reetum]], **Kreisbrandmeister, Leitstelle, Führungsgruppe, Sonderzüge und Schutzausrüstung** im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], **Befehls- und Handlungsketten** im [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]], Kapitel 5 und 6, die **Rettungswache** im [[Rettungsdienst_der_Lundharde|Rettungsdienst]]. **Besonderheit:** Reetum hat keine Berufsfeuerwehr, sondern eine Freiwillige Wehr mit hauptamtlichem Tagdienst.
 
 | Feld | |
 |---|---|
@@ -281,7 +281,7 @@ Heike Tammsaar aus Zug 1 steht um vier auf und ist deshalb tagsüber fast immer 
 
 ## 7 · Qualifikationen und Ausbildungswege
 
-Die Lehrgänge und ihre Dauer nach FwDV 2 stehen im [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden]], Kapitel 1. **AGT** steht für Atemschutzgeräteträger.
+Die Lehrgänge und ihre Dauer nach FwDV 2 stehen im [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]], Kapitel 1. **AGT** steht für Atemschutzgeräteträger.
 
 ### Wo ausgebildet wird
 

@@ -40,7 +40,7 @@ dokumentart: leitfaden
   - falsch: „Sie legt einen Mastwurf, indem sie zwei Halbschläge bildet, sie überschiebt und mit einem Spierenstich sichert.“
   - richtig: „Ihre Hände sind schneller als ihr Blick — zwei, drei Handgriffe, und die Leine sitzt.“
 - Der Begriff bleibt: im Dialog zweier mit Domäne („Mastwurf reicht.“ — „Mach lieber Zimmermannsschlag, das muss halten.“) · als einzelnes Wort ohne Erklärung · wenn eine Unerfahrene fragt und ein Erfahrener knapp antwortet (dann trägt die Erklärung die Beziehung).
-- Der Begriff muss raus, sobald ihm eine Erklärung im Ton des Feuerwehrleitfadens folgt.
+- Der Begriff muss raus, sobald ihm eine Erklärung im Ton des Fachleitfadens Feuerwehr folgt.
 
 ## 4 · Orte
 
@@ -184,12 +184,12 @@ dokumentart: leitfaden
 
 - Geredet wird viel: gerätselt, was los ist und wie es passiert ist, Witze, Bemerkungen, alles, was dazugehört. Nur der Kommandoton fehlt fast ganz.
 - Bei bekannter Lage wird schon im Fahrzeug gesagt, wer was macht.
-- Der Befehlsinhalt wird immer vollständig gesagt (Einheit – Auftrag – Mittel – Ziel – Weg; [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden]]), aber in Alltagssprache, nicht als Kommandoruf: „Ihr zwei nehmt den Schnellangriff, ein Rohr auf den Mülleimer, direkt über den Platz.“ Kein steifes Wiederholen ab „Einheit“ als Normalfall.
-- Rufe, die etwas auslösen, fallen genau im Wortlaut: „Erstes C-Rohr Wasser marsch!“, „Erstes C-Rohr Wasser halt!“, „Gefahr – alle sofort zurück!“, „Zum Abmarsch fertig!“ (Feuerwehrleitfaden).
+- Der Befehlsinhalt wird immer vollständig gesagt (Einheit – Auftrag – Mittel – Ziel – Weg; [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]]), aber in Alltagssprache, nicht als Kommandoruf: „Ihr zwei nehmt den Schnellangriff, ein Rohr auf den Mülleimer, direkt über den Platz.“ Kein steifes Wiederholen ab „Einheit“ als Normalfall.
+- Rufe, die etwas auslösen, fallen genau im Wortlaut: „Erstes C-Rohr Wasser marsch!“, „Erstes C-Rohr Wasser halt!“, „Gefahr – alle sofort zurück!“, „Zum Abmarsch fertig!“ (Fachleitfaden Feuerwehr).
 
 ### Funkverkehr
 
-- Voll ausgeschrieben, im Ton der Beziehung. Rufnamen, Ablauf, Funkdisziplin: [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden der Lundharde]]; Darstellung: [[Dialogregeln_Lundharde#9 · Darstellung im Text|Dialogregeln, Kapitel 9]].
+- Voll ausgeschrieben, im Ton der Beziehung. Rufnamen, Ablauf, Funkdisziplin: [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]]; Darstellung: [[Dialogregeln_Lundharde#9 · Darstellung im Text|Dialogregeln, Kapitel 9]].
 
 | Wohin | Ton | Inhalt |
 |---|---|---|
@@ -211,7 +211,7 @@ dokumentart: leitfaden
 1. **Regelkern** — diese Regeln und die [[Dialogregeln_Lundharde|Dialogregeln]]: einmal je Sitzung ganz gelesen; neu nur, wenn sie sich geändert haben.
 2. **Szenenpaket** — je Szene oder Strang `python3 Werkzeuge/szene.py --zeit "JJJJ-MM-TT HH:MM" --ort "<Ort>" --figuren "<Namen>"` und das Ergebnis ganz lesen. Es bündelt für diesen Moment: Wochentag, Licht und Sonne am Ort, Wetter mit Vorhersage ([[Wetterchronik_Lundharde|Wetterchronik]]), Termine des Tages, laut Kalender gerade laufende und nächste Ereignisse ([[Terminkalender_Lundharde]], [[Persoenliche_Terminkalender_Lundharde|Persönliche Terminkalender]]), je Figur Stimme ([[Stimmenbuch_Lundharde|Stimmenbuch]]), Alltag des Tages (Vollprofil XIV), Wohnort, Wege und Kleidung, Paare, Konstellationen, Spitznamen und Running Gags unter den Anwesenden ([[Privates_Netz_Lundharde|Privates Netz]]), ihr Umfeld, soweit es die Szene berührt, die übrigen Verbindungen als Namen ([[Privates_Netz_Lundharde_Umfeld|Umfeld]]), Leute und Abschnitte am Ort, was die Figuren schon erlebt und geschrieben haben ([[Chronik_Lundharde|Chronik]], [[Nachrichtenprotokoll_Lundharde|Nachrichtenprotokoll]], [[Einsatzchronik_Lundharde|Einsatzchronik]]) und die Festlegungen aus der Geschichte.
 3. **Fundstellen** — was das Paket verlinkt und die Szene berührt, ganz lesen: den Abschnitt, nicht nur den Absatz. Vollprofile und Kleiderschränke (Ordner `Garderobe`) nur in den Teilen, die Szene oder Tag berühren (die Kapitelliste steht im Paket).
-4. **Bei Bedarf nachschlagen, nie aus dem Gedächtnis:** [[Projektblatt_Dialog_Lundharde|Projektblatt Dialog]] (Marker, Anrede, Domänen, Medien), [[Running_Gags_Lundharde|Running Gags]] (Gags für die Leserschaft), [[Zahlenregister_der_Lundharde]], Stadt- und Dorfbücher, Gebäudeführer und [[Organisationsbaende_Lundharde|Organisationsbände]], Feuerwehrleitfaden.
+4. **Bei Bedarf nachschlagen, nie aus dem Gedächtnis:** [[Projektblatt_Dialog_Lundharde|Projektblatt Dialog]] (Marker, Anrede, Domänen, Medien), [[Running_Gags_Lundharde|Running Gags]] (Gags für die Leserschaft), [[Zahlenregister_der_Lundharde]], Stadt- und Dorfbücher, Gebäudeführer und [[Organisationsbaende_Lundharde|Organisationsbände]], Fachleitfaden Feuerwehr.
 
 - Kann das Werkzeug nicht laufen: die Quellen, die es bündelt, für Figuren, Ort und Tag selbst lesen — vollständig in den Stellen, die für diesen Moment zählen.
 - Meldet das Paket einen Konflikt (Figur laut Kalender gerade anderswo), klären, bevor geschrieben wird: Die Vorgabe darf abweichen; Tätigkeiten richten sich nicht allein nach Kalender oder Vollprofil.

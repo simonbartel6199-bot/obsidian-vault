@@ -9,7 +9,7 @@ Bewusst ohne Hauptfiguren. Dieser Leitfaden regelt nicht WAS in der Lundharde wa
 
 ## 1 · Grundprinzip
 
-**Die Nachschlagewerke sind das Fundament, nicht der Text.** Gebäudeführer, Feuerwehrleitfaden, Namensregister und alle anderen Bücher legen fest, WAS wahr ist — nicht, wie es klingen soll, wenn jemand es tut, sieht oder erlebt.
+**Die Nachschlagewerke sind das Fundament, nicht der Text.** Gebäudeführer, Fachleitfaden Feuerwehr, Namensregister und alle anderen Bücher legen fest, WAS wahr ist — nicht, wie es klingen soll, wenn jemand es tut, sieht oder erlebt.
 
 **Die Testfrage für jeden Satz:** Würde ein Mensch, der das gerade selbst erlebt oder tut, so darüber nachdenken? Niemand denkt beim Handeln in Fachbegriffen mit Erklärung dahinter — man denkt höchstens den Fachbegriff selbst, oder gar nichts, weil die Hand es einfach tut.
 
@@ -26,7 +26,7 @@ Bewusst ohne Hauptfiguren. Dieser Leitfaden regelt nicht WAS in der Lundharde wa
 
 ## 2 · Technisches Handwerk in Bewegung
 
-**Beispiel Feuerwehr-Handgriffe.** Der Feuerwehrleitfaden legt fest: „Mastwurf — zwei Halbschläge, überschieben, festziehen, mit Spierenstich sichern." Das ist korrekt, vollständig, und genau das, was in einer Szene **nicht** stehen sollte.
+**Beispiel Feuerwehr-Handgriffe.** Der Fachleitfaden Feuerwehr legt fest: „Mastwurf — zwei Halbschläge, überschieben, festziehen, mit Spierenstich sichern." Das ist korrekt, vollständig, und genau das, was in einer Szene **nicht** stehen sollte.
 
 **So klingt es zitiert (falsch für Erzählung):**
 „Sönke legte einen Mastwurf, indem er zwei Halbschläge bildete, sie überschob und mit einem Spierenstich sicherte."
@@ -100,7 +100,7 @@ Das Alter fällt komplett weg, wenn es nichts zur Szene beiträgt. Die Funktion 
 
 **Der Erzähler selbst (auktoriale Stimme) darf mehr wissen als jede Figur** — aber auch dann gilt: Zeigen, was zu sehen ist, nicht auflisten, was im Leitfaden steht. Ein allwissender Erzähler ist kein Ersatz-Nachschlagewerk.
 
-**Faustregel bei gemischten Szenen** (Profi erklärt Laie etwas): Die ERKLÄRUNG darf fachlich korrekt sein, weil das die Handlung ist — aber sie soll wie eine echte Erklärung klingen, mit Auslassungen und Vereinfachungen, nicht wie ein Zitat aus dem Feuerwehrleitfaden. Ein Profi, der einem Laien etwas erklärt, lässt fast immer Details weg, die für die Praxis irrelevant sind, aber im Leitfaden stehen.
+**Faustregel bei gemischten Szenen** (Profi erklärt Laie etwas): Die ERKLÄRUNG darf fachlich korrekt sein, weil das die Handlung ist — aber sie soll wie eine echte Erklärung klingen, mit Auslassungen und Vereinfachungen, nicht wie ein Zitat aus dem Fachleitfaden Feuerwehr. Ein Profi, der einem Laien etwas erklärt, lässt fast immer Details weg, die für die Praxis irrelevant sind, aber im Leitfaden stehen.
 
 ---
 
@@ -127,7 +127,7 @@ Das Alter fällt komplett weg, wenn es nichts zur Szene beiträgt. Die Funktion 
 **Nach dem Schreiben, satzweise prüfen:**
 - [ ] Steht irgendwo eine Anleitung statt einer Handlung? (Erklärt ein Satz, WIE etwas geht, statt zu zeigen, DASS es geschieht?)
 - [ ] Steht ein Alter oder ein voller Name direkt bei der ersten Erwähnung, ohne dass es für die Szene wichtig ist?
-- [ ] Klingt irgendein Satz, als könnte er auch im Gebäudeführer, Feuerwehrleitfaden oder Namensregister stehen?
+- [ ] Klingt irgendein Satz, als könnte er auch im Gebäudeführer, Fachleitfaden Feuerwehr oder Namensregister stehen?
 - [ ] Erklärt eine Figur ihr eigenes Fachwissen, statt es einfach zu benutzen?
 - [ ] Denkt eine fachfremde Figur in Fachbegriffen, die sie nicht haben dürfte?
 - [ ] Enthält ein einzelner Absatz mehr als ein Fachdetail?
