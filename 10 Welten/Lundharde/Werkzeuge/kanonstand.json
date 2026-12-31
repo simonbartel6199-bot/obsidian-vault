@@ -6928,7 +6928,7 @@
 "Sülzviertel"
 ],
 "ort_art": "Viertel",
-"rolle": "Freikirche; Pastor"
+"rolle": "Freikirche; Pastor der Freikirche Nesborg"
 },
 "name": "Micha Roth"
 },
@@ -7992,8 +7992,11 @@
 "ort": [
 "Nordhörn"
 ],
-"ort_art": "Viertel",
-"rolle": "Den danske Menighed; Pastorin"
+"ort_art": "Wohnung",
+"rolle": "Den danske Menighed; Pastorin der Den danske Menighed; Pastorin",
+"wohnort": [
+"Nordhörn"
+]
 },
 "name": "Bettina Vollbehr"
 },
@@ -8333,7 +8336,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Älteste"
+"rolle": "Älteste; Älteste der Mennonitengemeinde"
 },
 "name": "Trijntje de Boer"
 },
@@ -8510,7 +8513,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Pastorin"
+"rolle": "Pastorin; Pastorin für Langby und Sandhörn"
 },
 "name": "Metje Frahm"
 },
@@ -8582,7 +8585,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Pastorin"
+"rolle": "Pastorin; Pastorin für Osterlund und Holtum"
 },
 "name": "Bente Zeller"
 },
@@ -8606,7 +8609,7 @@
 "Dorfplatz 14"
 ],
 "ort_art": "Wohnung",
-"rolle": "Älteste des Orts; bereits als Älteste des Ortes etabliert — übernimmt hier zusätzlich de",
+"rolle": "Älteste des Orts; Vorsitzende des Kirchenvorstands für Osterlund und Holtum",
 "wohnort": [
 "Dorfplatz 14"
 ]
@@ -11997,7 +12000,7 @@
 "Nesborg"
 ],
 "ort_art": "Viertel",
-"rolle": "Bischof"
+"rolle": "Bischof von Nesborg; Bischof"
 },
 "name": "Konrad Steinkamp"
 },
@@ -12033,7 +12036,7 @@
 "Nesborg"
 ],
 "ort_art": "Viertel",
-"rolle": "Pfarrer; Pfarrer an St"
+"rolle": "Pfarrer an St"
 },
 "name": "Johannes Homann"
 },
@@ -12069,7 +12072,7 @@
 "Nesborg"
 ],
 "ort_art": "Viertel",
-"rolle": "Pfarrer; Pfarrer an St"
+"rolle": "Pfarrer an St"
 },
 "name": "Klemens Brockhaus"
 },
@@ -12105,7 +12108,7 @@
 "Nesborg"
 ],
 "ort_art": "Viertel",
-"rolle": "Pfarrer; Pfarrer an St"
+"rolle": "Pfarrer an St"
 },
 "name": "Ludger Kleefisch"
 },
@@ -12141,7 +12144,7 @@
 "Reetum"
 ],
 "ort_art": "Viertel",
-"rolle": "Pfarrer; Pfarrer an St"
+"rolle": "Pfarrer an St"
 },
 "name": "Theodor Pauls"
 },
@@ -12201,7 +12204,7 @@
 "Reetum"
 ],
 "ort_art": "Viertel",
-"rolle": "Pastorin; Pastorin an der Marienkirche"
+"rolle": "Pastorin an der Marienkirche"
 },
 "name": "Fiona Vosshage"
 },
@@ -12237,7 +12240,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Kantorin"
+"rolle": "Kantorin an der Marienkirche; Kantorin"
 },
 "name": "Susanne Klang"
 },
@@ -12249,7 +12252,7 @@
 "Reetum"
 ],
 "ort_art": "Viertel",
-"rolle": "Pastorin; Pastorin an der Nikolaikirche"
+"rolle": "Pastorin an der Nikolaikirche"
 },
 "name": "Annette Fahretoft"
 },
@@ -12309,7 +12312,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Gitarre und Gesang"
+"rolle": "Gitarrist und Sänger der Freikirchenband"
 },
 "name": "Yannik Wendland"
 },
@@ -12321,7 +12324,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Keyboard — beide auch in der Jugendarbeit aktiv"
+"rolle": "Keyboarderin der Freikirchenband"
 },
 "name": "Svenja Achterberg"
 },
@@ -12333,7 +12336,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Pastorin"
+"rolle": "Pastorin; Pastorin in Frederikskoog"
 },
 "name": "Marleen Woltering"
 },
@@ -12477,7 +12480,7 @@
 "Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "Pastorin"
+"rolle": "Pastorin in Bakendorp; Pastorin"
 },
 "name": "Talke Junge"
 },
@@ -21868,7 +21871,7 @@
 "art": "bauwerk",
 "f": {
 "adresse": "Am Wall 3",
-"baujahre": "Baujahr: Zeughaus 17. Jahrhundert, Umbau zur Wache im 20.",
+"baujahre": "Baujahr: Zeughaus 17. Jahrhundert, Umbau zur Wache 1897",
 "baustil": "Stil: barocker Zweckbau",
 "dach": "Walmdach",
 "gf_bis": "755",
@@ -21887,7 +21890,7 @@
 "nummer": "R-20",
 "stil": "barocker Zweckbau",
 "stufe": "A",
-"zeit": "Zeughaus 17. Jahrhundert, Umbau zur Wache im 20."
+"zeit": "Zeughaus 17. Jahrhundert, Umbau zur Wache 1897"
 },
 "name": "Feuerwache am Wall (Reetum)"
 },
