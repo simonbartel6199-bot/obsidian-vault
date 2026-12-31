@@ -37,6 +37,8 @@ Gasse nach Nordosten
   - [[Oertliches_Netz_Neelville II#2.2 · Gassen|Oertliches_Netz_Neelville › 2.2 · Gassen]]
 - [[Projektblatt_Storytelling_Firbrook II|Projektblatt_Storytelling_Firbrook]]
   - [[Projektblatt_Storytelling_Firbrook II#3 · Wohnorte|Projektblatt_Storytelling_Firbrook › 3 · Wohnorte]]
+- [[Running_Gags_Firbrook II|Running_Gags_Firbrook]]
+  - [[Running_Gags_Firbrook II#24 · Das Ofenrennen|Running_Gags_Firbrook › 24 · Das Ofenrennen]]
 - [[Stimmenbuch_Firbrook II|Stimmenbuch_Firbrook]]
   - [[Stimmenbuch_Firbrook II#Fiora Lozano|Stimmenbuch_Firbrook › Fiora Lozano]]
 - [[Vollprofil_Fiora_Lozano II|Vollprofil_Fiora_Lozano]]

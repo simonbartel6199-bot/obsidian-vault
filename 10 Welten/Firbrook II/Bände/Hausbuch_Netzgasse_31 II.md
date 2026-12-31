@@ -11,7 +11,7 @@ dokumentart: kanon
 
 **Pläne:** `Plaene/Netzgasse_31/Netzgasse_31_Lageplan.svg` (Lageplan), `Netzgasse_31_Grundrisse.svg` (Grundrisse unmöbliert), `Netzgasse_31_Grundrisse_moebliert.svg` (möbliert) und `Netzgasse_31_Garten.svg` (Garten), erzeugt von den Skripten daneben.
 
-**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Garten.
+**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Garten · Eigenheit des Hauses.
 
 ---
 
@@ -213,3 +213,9 @@ Rechts ist **Forrests Hälfte**. In der Ecke wacht die **Rüstung des Legionärs
 Am hellsten ist es am Graben. Dort steht zwischen den Seerosen auf einem Brett ein **kleiner Tannenbaum mit Kerzen**, denn Forrest war dabei, als sie 1914 an Weihnachten aus den Gräben stiegen und zusammen Fußball spielten. Den Ball hatte er mitgebracht. An Heiligabend zünden die beiden den Baum an, setzen sich auf den Rand und sagen eine Weile nichts. Es ist die einzige Geschichte, zu der Levi nie eine Frage gestellt hat.
 
 **Gartenzeichnung:** `Plaene/Netzgasse_31/Netzgasse_31_Garten.svg`, erzeugt von `Netzgasse_31_Lageplan.py`.
+
+---
+
+## Eigenheit des Hauses *(Entwurf)*
+
+**Der Deckel.** Von Levis sechs Behältern ist einer nur für Deckel, und darin liegt einer, der auf nichts passt. Er ist blau, rund und so groß wie eine Untertasse. Levi hat ihn an jedem Glas, jedem Topf und jeder Dose im Haus probiert. Danach brachte er ihn zum Wertstoffhof, legte ihn in den richtigen Container und verabschiedete sich dreimal. Zwei Tage später lag der Deckel wieder im Behälter. Beim vierten Mal fuhr er mit der Tour davon und war vor Levi zu Hause. Forrest findet das anständig, denn man lässt niemanden zurück. Levi grüßt ihn inzwischen jeden Morgen. Irgendwo, sagt er, steht ein Topf und macht sich Sorgen.

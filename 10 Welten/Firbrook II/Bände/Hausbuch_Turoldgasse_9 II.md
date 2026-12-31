@@ -11,7 +11,7 @@ dokumentart: kanon
 
 **Pläne:** `Plaene/Turoldgasse_9/Turoldgasse_9_Lageplan.svg` (Lageplan), `Turoldgasse_9_Garten.svg` (Garten, möbliert) und `Turoldgasse_9_Grundrisse.svg` (Grundrisse, möbliert in `Turoldgasse_9_Grundrisse_moebliert.svg`), erzeugt von `Turoldgasse_9_Lageplan.py` und `Turoldgasse_9_Grundrisse.py`.
 
-**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Terrasse und Garten.
+**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Terrasse und Garten · Eigenheit des Hauses.
 
 ---
 
@@ -225,3 +225,9 @@ Vor einem Rennen geht sie die Runde barfuß, langsam und mit den Händen am Lenk
 Hinten am Stadel hängt die **Startampel**, vier große Lichter aus roten Lichterketten, über dem Tor in einer Reihe. An jedem Adventssonntag geht eines an. Am vierten stehen alle auf Rot, und an Heiligabend, wenn die Kirche am Anger läutet, springt die Ampel auf **Grün**. Fiora steht dann in Laufschuhen auf der Startlinie im Schnee, neben ihr jeder, der gerade zu Besuch ist, und gefahren wird eine Runde zu Fuß um das größte Stück Käsekuchen. Bonnie und Clyde sind auch dabei. Sie liegen in Kurve 1.
 
 **Gartenzeichnung:** `Plaene/Turoldgasse_9/Turoldgasse_9_Garten.svg`, erzeugt von `Turoldgasse_9_Lageplan.py`.
+
+---
+
+## Eigenheit des Hauses *(Entwurf)*
+
+**Das Ofenrennen.** Auf den Kacheln des Ofens fahren die kleinen Kutschen im Kreis, und vorn ist, wer der Ofenbank am nächsten kommt. Abends, wenn Fiora das letzte Holz nachlegt, führt meistens die mit dem Hund auf dem Bock. Morgens liegt manchmal eine andere vorn. Fiora schreibt die Reihenfolge mit Kreide an den Geschirrschrank, gleich unter die Zeiten vom Espresso. Eine Weile verdächtigte sie Clyde, dann gab sie der führenden Kutsche fünf Sekunden wegen Frühstarts. Am nächsten Morgen war sie Letzte. Als Fiora endlich Marthe danach fragte, wollte die nur wissen, wer gerade führt. Dann nickte sie und sagte, das habe sich schon 1950 abgezeichnet.

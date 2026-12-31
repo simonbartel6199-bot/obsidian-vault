@@ -48,6 +48,8 @@ die alte Gasse durch die Altwiek vom Steinarplatz nach Westen, zwischen den Netz
   - [[Oertliches_Netz_Fischerwiek II#2.1 · Altwiek|Oertliches_Netz_Fischerwiek › 2.1 · Altwiek]]
 - [[Projektblatt_Storytelling_Firbrook II|Projektblatt_Storytelling_Firbrook]]
   - [[Projektblatt_Storytelling_Firbrook II#3 · Wohnorte|Projektblatt_Storytelling_Firbrook › 3 · Wohnorte]]
+- [[Running_Gags_Firbrook II|Running_Gags_Firbrook]]
+  - [[Running_Gags_Firbrook II#23 · Der Deckel|Running_Gags_Firbrook › 23 · Der Deckel]]
 - [[Stimmenbuch_Firbrook II|Stimmenbuch_Firbrook]]
   - [[Stimmenbuch_Firbrook II#Levi Keogh|Stimmenbuch_Firbrook › Levi Keogh]]
 - [[Vollprofil_Levi_Keogh II|Vollprofil_Levi_Keogh]]

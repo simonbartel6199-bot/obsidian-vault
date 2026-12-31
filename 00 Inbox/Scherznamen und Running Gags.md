@@ -7,7 +7,7 @@ dokumentart: arbeit
 
 | Welt | Gags für die Leserschaft | Späße zwischen Figuren | Scherznamen | davon vergeben |
 |---|---|---|---|---|
-| Firbrook II | 18 | 35 | 58 | 46 |
+| Firbrook II | 25 | 35 | 58 | 46 |
 | Firbrook | 36 | 38 | 55 | 43 |
 
 ## Running Gags für die Leserschaft
@@ -196,6 +196,62 @@ dokumentart: arbeit
 **Formel.** Levi erklärt gern und ausführlich, dass auf seinem rechten Schlüsselbein eine alte chinesische Weisheit über Geduld steht. Tatsächlich heißt der tätowierte Schriftzug „Ente mit Reis“. Levi ist Vegetarier. Wer den Schriftzug lesen konnte, hat es bisher nicht übers Herz gebracht, ihm die Wahrheit zu sagen.
 
 **Wo.** Wann immer sein Tattoo zur Sprache kommt; [[Vollprofil_Levi_Keogh II#XV · Eigenheiten auf einen Blick|Vollprofil Levi, Kapitel XV]].
+
+#### Sonstiges 1
+
+*Firbrook II · [[Running_Gags_Firbrook II#19 · Sonstiges 1|Quelle]]*
+
+**Formel.** Alles, was Simon Bartel zu Hause gerade dringend braucht, ist in der Umzugskiste „Sonstiges 1“. Es gibt nur eine „Sonstiges 2“. *(Entwurf)*
+
+**Wo.** Mohnweg 18, Kleines Zimmer, und überall, wo Simon etwas sucht; [[Hausbuch_Mohnweg_18 II|Hausbuch Mohnweg 18]].
+
+#### Die Grillzange
+
+*Firbrook II · [[Running_Gags_Firbrook II#20 · Die Grillzange|Quelle]]*
+
+**Formel.** Sie hängt immer am Haken, bis das Feuer brennt. Dann taucht sie dort auf, wo sie nichts zu suchen hat, und nach dem Essen hängt sie wieder da. *(Entwurf)*
+
+**Wo.** Mohnweg 18, am Grill; [[Hausbuch_Mohnweg_18 II|Hausbuch Mohnweg 18]].
+
+#### Der Badschlüssel
+
+*Firbrook II · [[Running_Gags_Firbrook II#21 · Der Badschlüssel|Quelle]]*
+
+**Formel.** Der verschwundene Schlüssel taucht an den absurdesten Orten auf. Bis Josefine Moulin damit an der Badtür ist, ist er wieder weg. *(Entwurf)*
+
+**Wo.** Haselweg 12, in Haus, Hof und Garten; [[Hausbuch_Haselweg_12 II|Hausbuch Haselweg 12]].
+
+#### Die Pflaster
+
+*Firbrook II · [[Running_Gags_Firbrook II#22 · Die Pflaster|Quelle]]*
+
+**Formel.** In der Wohnung der Notärztin Seraphina Hudson sind überall Pflaster, bis sich jemand schneidet. Danach fallen sie aus dem Schrank. *(Entwurf)*
+
+**Wo.** Speicherufer 6, meistens in der Küche; [[Wohnungsbuch_Speicherufer_6 II|Wohnungsbuch Speicherufer 6]].
+
+#### Der Deckel
+
+*Firbrook II · [[Running_Gags_Firbrook II#23 · Der Deckel|Quelle]]*
+
+**Formel.** Ein blauer Deckel passt auf nichts im Haus. Levi Keogh gibt ihn ordentlich ab, und zwei Tage später liegt er wieder im Behälter. *(Entwurf)*
+
+**Wo.** Netzgasse 31, unter der Spüle in Levis Küche; [[Hausbuch_Netzgasse_31 II|Hausbuch Netzgasse 31]].
+
+#### Das Ofenrennen
+
+*Firbrook II · [[Running_Gags_Firbrook II#24 · Das Ofenrennen|Quelle]]*
+
+**Formel.** Auf dem Kachelofen fahren kleine Kutschen im Kreis, und morgens führt manchmal eine andere als am Abend. Fiora Lozano führt Buch. *(Entwurf)*
+
+**Wo.** Turoldgasse 9, in der Stube; [[Hausbuch_Turoldgasse_9 II|Hausbuch Turoldgasse 9]].
+
+#### Die Korkenzieher
+
+*Firbrook II · [[Running_Gags_Firbrook II#25 · Die Korkenzieher|Quelle]]*
+
+**Formel.** Élianne Beauchamp besitzt drei. Steht ein Mann mit einer Flasche Wein in der Küche, ist keiner da, und am nächsten Morgen liegen alle wieder in der Schublade. *(Entwurf)*
+
+**Wo.** Ghislainestraße 23, in der Küche; [[Wohnungsbuch_Ghislainestraße_23 II|Wohnungsbuch Ghislainestraße 23]].
 
 ### Firbrook · Leserschaft
 

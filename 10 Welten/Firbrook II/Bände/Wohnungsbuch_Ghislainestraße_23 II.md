@@ -11,7 +11,7 @@ dokumentart: kanon
 
 **Pläne:** `Plaene/Ghislainestraße_23/Ghislainestraße_23_Grundrisse.svg` (Grundriss unmöbliert) und `Ghislainestraße_23_Grundrisse_moebliert.svg` (möbliert), erzeugt vom Skript daneben.
 
-**Gliederung:** Steckbrief · 1 Das Gebäude · 2 Lage im Haus · 3 Grundriss und Raumaufteilung · 4 Räume im Detail.
+**Gliederung:** Steckbrief · 1 Das Gebäude · 2 Lage im Haus · 3 Grundriss und Raumaufteilung · 4 Räume im Detail · Eigenheit der Wohnung.
 
 ---
 
@@ -117,3 +117,9 @@ Gegenüber steht an der dicken Wand zu Éliannes Zimmer die **Plattenwand**, gut
 **Bad, 6,9 m².** Ein Dachfenster nach Osten, die Tür zum Flur. Der Boden ist aus schwarzen und weißen Sechseckfliesen, die Wände sind bis auf Schulterhöhe rosa gekachelt, und Élianne hat beides zur Bedingung für den Mietvertrag erklärt, obwohl es schon da war. Rechts stehen der **Waschtisch** mit dem goldgerahmten **Spiegel** und das WC. Unter der Schräge steht am Fenster die **Sitzwanne**, und darin wohnen die **Petticoats**. Nirgends sonst können sie in Ruhe aufgehen, und zu dritt füllen sie die Wanne bis über den Rand.
 
 Geduscht wird drum herum. Man schiebt die Petticoats nach hinten, setzt sich vorn auf den Wannenrand und nimmt die **Handbrause**. Der **Duschvorhang** schützt dabei nicht den Boden, sondern den Tüll. Mathys, der jeden Tag mit Mehl in den Haaren nach Hause kommt, hat es in dieser Technik weit gebracht. Nur montags ziehen die Petticoats aufs Sofa um. Dann lässt Élianne die Wanne bis zum Rand volllaufen, legt die Knie rechts und links über die Kante und ist für mindestens eine Stunde nur telefonisch zu erreichen. Gesungen wird in beiden Fällen. **Weihnachten:** Auf dem Waschtisch stehen drei goldene Kerzen vor dem Spiegel, und es riecht nach Tanne, Seife und Haarspray, weshalb die Kerzen erst danach angezündet werden.
+
+---
+
+## Eigenheit der Wohnung *(Entwurf)*
+
+**Die Korkenzieher.** Élianne besitzt drei: einen aus Messing vom Flohmarkt, einen mit einem Herz am Griff und einen, den jemand vergessen hat. Sie liegen beim Besteck in der alten Kassenschublade. Steht abends ein Mann mit einer Flasche Wein in der Küche, klingelt die Schublade, und alle drei sind weg. Wie er die Flasche dann aufbekommt, hält Élianne für aufschlussreich. Einer nahm seinen Schuh, einer fragte Mathys, und einer zog einen eigenen aus der Tasche und durfte zum Frühstück bleiben. Am nächsten Morgen liegen die Korkenzieher wieder an ihrem Platz, der Größe nach. An diesem Morgen waren es vier.
