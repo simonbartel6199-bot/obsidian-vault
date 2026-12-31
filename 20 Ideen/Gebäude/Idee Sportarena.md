@@ -37,7 +37,7 @@ tags: [idee]
 „Wir setzen alles um was wirklich fehlt. Die anderen setzen wir auch um, aber Stehplätze bekommen nur Eishockey und Handball, jeweils in den ersten beiden Rängen nur“ (Simon, 31.12.2026, als Antwort auf eine Liste von Claude: Treppenhäuser und Aufzüge, Toiletten oben, Räume im Untergeschoss, Presse und Fernsehen; dazu Heimkurve und Gästeblock, VIP-Eingang mit Lounge, Restaurant, Ruhmeshalle und Meisterbanner)
 
 ## Stand
-Fest ist, was oben in Simons Worten steht. Das Äußere hat Simon angenommen (31.12.2026). Alle Maße, Farben und Einzelheiten darunter sind ein Vorschlag von Claude *(Entwurf)*.
+Fest ist, was oben in Simons Worten steht. Das Äußere hat Simon angenommen (31.12.2026). Den ganzen Entwurf hat er danach für fertig erklärt: „von mir aus ist es fertig“ (31.12.2026). Maße, Farben und Einzelheiten darunter stammen von Claude und tragen weiter *(Entwurf)*, bis die Arena in eine Welt kommt. Offen sind nur noch die Fragen am Ende.
 
 3D-Ansicht: [Sportarena in 3D](https://claude.ai/artifact/G1v2vdyDEKiN3K5WpC5MPF) (privat, nur mit Simons Konto). Dort wechselt man Belegung, Blickpunkt, Programm der Fenster und Tageszeit, nimmt das Dach ab und schneidet das Gebäude auf.
 
