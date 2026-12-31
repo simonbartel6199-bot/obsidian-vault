@@ -13,8 +13,7 @@ dokumentart: arbeit
 
 ## 1 · Reihenfolge der Arbeit
 
-1. Dom St. Petri und Wasserschloss Schloßwerder: offene Einzelfragen klären, dann freigeben
-2. Schwere Widersprüche einzeln besprechen: Bardau in Langby, Halt der Seelinie in Fischerwerder, Höfe ohne Bus, Lücken der Gesamtkarte
+1. Schwere Widersprüche einzeln besprechen: Bardau in Langby, Halt der Seelinie in Fischerwerder, Höfe ohne Bus, Lücken der Gesamtkarte
 
 ---
 
