@@ -1751,6 +1751,84 @@
    },
    "hinweis": "Wie U 5023|2023; Abgasnorm Euro 6e nicht geprüft."
   },
+  "Opel Rocks GS|?": {
+   "bezeichnung": "Opel Rocks GS",
+   "baujahr": "?",
+   "werte": {
+    "leistung_kw": {
+     "wert": 6,
+     "quelle": "https://www.media.stellantis.com/de-de/opel/press/klar-mutig-unverwechselbar-neuer-opel-rocks-ab-sofort-bestellbar",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Opel-Pressemeldung zum neuen Rocks nennt den Wert für die Baureihe (Edition), der ADAC-Autokatalog denselben für den Rocks GS: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/rocks-electric/1generation-facelift/340296"
+    },
+    "leistung_ps": {
+     "wert": 8,
+     "quelle": "https://www.media.stellantis.com/de-de/opel/press/klar-mutig-unverwechselbar-neuer-opel-rocks-ab-sofort-bestellbar",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Opel-Pressemeldung zum neuen Rocks nennt den Wert für die Baureihe (Edition), der ADAC-Autokatalog denselben für den Rocks GS: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/rocks-electric/1generation-facelift/340296"
+    },
+    "reichweite_km": {
+     "wert": 75,
+     "quelle": "https://www.media.stellantis.com/de-de/opel/press/klar-mutig-unverwechselbar-neuer-opel-rocks-ab-sofort-bestellbar",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Opel-Pressemeldung zum neuen Rocks nennt den Wert für die Baureihe (Edition), der ADAC-Autokatalog denselben für den Rocks GS: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/rocks-electric/1generation-facelift/340296"
+    },
+    "vmax_kmh": {
+     "wert": 45,
+     "quelle": "https://www.media.stellantis.com/de-de/opel/press/klar-mutig-unverwechselbar-neuer-opel-rocks-ab-sofort-bestellbar",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Opel-Pressemeldung zum neuen Rocks nennt den Wert für die Baureihe (Edition), der ADAC-Autokatalog denselben für den Rocks GS: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/rocks-electric/1generation-facelift/340296"
+    },
+    "akku_kwh": {
+     "nicht_pruefbar": "Das Dokument nennt keine Akkugröße; die 7,2 kWh sind der Verbrauch auf 100 km (so auch Opel), das Skript liest sie als Akku."
+    }
+   }
+  },
+  "Peugeot E-208 GTi|?": {
+   "bezeichnung": "Peugeot E-208 GTi",
+   "baujahr": "?",
+   "werte": {
+    "leistung_kw": {
+     "wert": 207,
+     "quelle": "https://www.media.stellantis.com/de-de/peugeot/press/peugeot-e-208-gti-eine-neue-legende-wird-geboren",
+     "abgerufen": "2026-12-31"
+    },
+    "leistung_ps": {
+     "wert": 281,
+     "quelle": "https://www.media.stellantis.com/de-de/peugeot/press/peugeot-e-208-gti-eine-neue-legende-wird-geboren",
+     "abgerufen": "2026-12-31"
+    },
+    "drehmoment_nm": {
+     "wert": 345,
+     "quelle": "https://www.media.stellantis.com/de-de/peugeot/press/peugeot-e-208-gti-eine-neue-legende-wird-geboren",
+     "abgerufen": "2026-12-31"
+    }
+   }
+  },
+  "Renault 5 E-Tech, Ausstattung Evolution|?": {
+   "bezeichnung": "Renault 5 E-Tech, Ausstattung Evolution",
+   "baujahr": "?",
+   "werte": {
+    "leistung_kw": {
+     "wert": 110,
+     "quelle": "https://cdn.group.renault.com/ren/ch/renault-new-cars/pricelists/Renault_R5_E-Tech_Electric_PL_DE.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Renault-Preisliste Schweiz, gültig ab 26.11.2026, Version 150 Comfort Range"
+    },
+    "leistung_ps": {
+     "wert": 150,
+     "quelle": "https://cdn.group.renault.com/ren/ch/renault-new-cars/pricelists/Renault_R5_E-Tech_Electric_PL_DE.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Renault-Preisliste Schweiz, gültig ab 26.11.2026, Version 150 Comfort Range"
+    },
+    "laenge_mm": {
+     "wert": 3922,
+     "quelle": "https://cdn.group.renault.com/ren/ch/renault-new-cars/pricelists/Renault_R5_E-Tech_Electric_PL_DE.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Renault-Preisliste Schweiz, gültig ab 26.11.2026, Version 150 Comfort Range; im Dokument auf 3,92 m gerundet"
+    }
+   }
+  },
   "Scania G 500 B6x24 NB|2025": {
    "bezeichnung": "Scania G 500 B6x24 NB",
    "baujahr": "2025",
