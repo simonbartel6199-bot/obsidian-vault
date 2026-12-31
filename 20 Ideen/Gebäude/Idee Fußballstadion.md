@@ -36,6 +36,8 @@ tags: [idee]
 
 „An jeden Stahlträger kommt einer Lampe, über den Spielertunnel ans Dach muss eine Videowand für die Tribüne gegenüber, sodass jeder Fan auf eine Videowand schauen kann“ (Simon, 31.12.2026)
 
+„Bauen wir das komplette Innenleben und machen das Licht auf dem Dach so, das es wie Wellenbewegungen aussieht. Bau alles was das Innenleben benötigt.“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Alles andere stammt von Claude und trägt *(Entwurf)*.
 
@@ -46,6 +48,8 @@ Fest ist, was oben in Simons Worten steht. Alles andere stammt von Claude und tr
 ![[Fussballstadion Westkurve.svg]]
 
 ![[Fussballstadion Grundriss.svg]]
+
+Die Raumpläne stehen unter „Innenleben“.
 
 ## Plätze *(Entwurf)*
 Rund 26.000 Plätzen hat Simon zugestimmt. Durch die längeren Tribünen, die Stehplätze und den Eckrang sind es jetzt mehr.
@@ -93,7 +97,7 @@ Ein gespanntes, helles Gewebe auf Stahlbindern. Es liegt nur über den Tribünen
 - **Teile:** Über Straßentribüne, Eckrang und Westkurve läuft das Dach in einem Zug durch, in der runden Ecke liegen die Wellen enger. Osttribüne und Wassertribüne haben eigene Dächer.
 - **Höhe:** 28 bis 33,5 m über dem Rasen, am Wasser 31 bis 36,4 m, weil die Tribüne dort höher ist. Die Türme überragen es.
 - **Tragwerk:** An jedem Hoch- und Tiefpunkt sitzt ein Stahlbinder auf den hintersten Stützen. Vor den Zuschauern steht keine Stütze.
-- **LEDs im Stoff:** Leuchtpunkte im Abstand von rund 0,9 m sitzen im Gewebe und leuchten nach oben und unten. Am hellsten sind sie entlang der vier Linien, und das Licht wandert in benachbarten Linien in entgegengesetzte Richtungen. Die Farbe wechselt mit den LED-Leisten am Gebäude, eine Leiste zeichnet die Vorderkante nach.
+- **LEDs im Stoff:** Leuchtpunkte im Abstand von rund 0,9 m sitzen im Gewebe und leuchten nach oben und unten. Das Licht läuft in vier geschwungenen Bändern wie Wellen durch das Dach: Ein heller Kamm wandert durch jedes Band, in benachbarten Bändern in entgegengesetzte Richtungen. Die Farbe wechselt mit den LED-Leisten am Gebäude, eine Leiste zeichnet die Vorderkante nach.
 - **Sicht:** Aus den letzten Reihen aller vier Tribünen sind beide Videowände ganz frei. Vom Gehweg gegenüber ragen nur die Wellenberge bis rund 2 m über die Hausdächer.
 
 ## Flutlicht *(Entwurf)*
@@ -116,7 +120,7 @@ Straßentribüne und Häuser sind ein Gebäude. Die Tribüne steckt in den sechs
 - **Fassade:** Beaux-Arts wie die Nachbarn, mit gleicher Höhe, gleichen Gesimsen und Fenstern. Daneben stehen zwei Häuser mit einem Tor zum Park.
 - **Runde Ecke:** Hinter dem Eckrang läuft die Häuserzeile ohne Kante im Bogen von der Straße in die Gasse, mit denselben Fenstern, Gesimsen und Gauben. Das Nachbarhaus dort ist weggerückt, damit man die Rundung von der Straße sieht.
 - **Pressetribüne:** in der Mitte des Oberrangs, zehn Reihen hoch und schon unter dem Hausdach. 210 Arbeitsplätze mit Pult, dahinter drei Kameras. Die Bundesliga verlangt 125 feste und bis zu 58 zusätzliche.
-- **Spielertunnel:** genau auf der Mittellinie, 5,2 m breit, mit einer Rampe von 8 % vom Rasen auf Straßenhöhe und einem Glasdach davor.
+- **Spielertunnel:** genau auf der Mittellinie, 5,2 m breit, mit einer Rampe von 8,6 % vom Rasen auf Straßenhöhe und einem Glasdach davor.
 - **Ersatzbänke:** links und rechts vom Tunnel, je 18 Plätze und fünf Zusatzplätze. Sie rücken in die ersten drei Reihen ein, damit die Zuschauer dahinter fast das ganze Feld sehen. Verdeckt sind für die vorderste Reihe nur rund 3 m neben dem Spielfeld.
 
 ## Stadionpark *(Entwurf)*
@@ -158,23 +162,74 @@ Zwei schlanke Glastürme mit gerundeten Ecken, je 16 × 24 m, rund 36 bis 39,5 m
 - **Sitzreihen:** höchstens 28 Sitze zwischen zwei Treppen und 18 in einer Sackgasse. Erlaubt sind im Freien 40 und 20.
 - **Ausgänge:** nötig sind rund 62 m Breite. Vorhanden sind 84 m in den Portalen und 32 m am Ufer.
 
+## Innenleben *(Entwurf)*
+194 Räume auf zusammen rund 9.300 m², alle eingerichtet. Nachgerechnet ist, dass sich keine Räume überschneiden und dass jeder Raum von einem Gang aus erreichbar ist.
+
+![[Fussballstadion Räume Straße.svg]]
+
+![[Fussballstadion Räume oben.svg]]
+
+**Mannschaften, unter der Straßentribüne.** Der Tunnel endet am Spielergang hinter den Kabinen.
+- **Kabinen:** Heim und Gäste gleich groß, je 28 Plätze, zehn Duschen, Toiletten und Eisbecken.
+- **Daneben:** Trainerräume, Physiotherapie, Sauna, Aufwärmraum mit Kunstrasen, Zeugwart mit Wäscherei, Platzwart.
+- **Spielbetrieb:** Schiedsrichter, Spieldelegierte, Einlaufkinder, Arzt und Notfall, Dopingkontrolle mit Warteraum.
+- **Mannschaftsbus:** Er fährt durch die Fassade in das Haus neben den Eingängen. Von dort führt ein geschützter Gang zu den Kabinen.
+
+**Medien.**
+- **Am Tunnel:** acht Plätze für Interviews direkt nach dem Spiel.
+- **Am Weg zum Bus:** Mixed Zone mit 85 m² und Raum für Pressekonferenzen mit 90 Stühlen.
+- **Unter dem Eckrang:** Akkreditierung, je zwölf Arbeitsplätze für Presse und Fotografen, TV-Studio mit Regie. Ein zweites Studio mit Blick aufs Feld liegt im rechten Turm.
+
+**Fans und Sicherheit.**
+- **Westkurve:** Fanraum, Lager für Fahnen und Choreos, Fanprojekt und Bierstand. Zäune von 2,20 m Höhe teilen die Kurve in sechs Blöcke und trennen sie vom Eckrang.
+- **Gäste:** eigener Einlass in der Gasse mit Kasse und acht Drehkreuzen, dazu eigene Toiletten, Kiosk und Erste Hilfe.
+- **Osttribüne:** Polizeiwache mit zwei Verwahrräumen, Ordnungsdienst mit Brandmeldezentrale.
+- **Erste Hilfe:** in jedem Bereich eine Station.
+
+**Versorgung, hinter der Wasserfront.** Zentralküche, Spülküche, Kühlhaus, Getränkelager, Umkleiden für das Personal, Treffpunkt der Ordner, Lager des Fanshops und Müllraum liegen an einem durchgehenden Versorgungsgang. Trafo, Notstrom, Heizung und Lüftung, Server, Löschwasser und Werkstatt liegen unter der Westkurve.
+
+**Logen.** Das Foyer hat Garderobe, Toiletten, Küche und Logenservice. Glaswände trennen es von den Treppen des Oberrangs.
+
+**Aufzüge** gibt es an den Enden jeder Tribüne und in den Türmen.
+
+**Toiletten.** Gerechnet nach den Vorgaben der DFL, jeder Bereich für sich reicht aus:
+
+| | nötig | vorhanden |
+|---|---|---|
+| Damen | 252 | 286 |
+| Herren | 118 | 149 |
+| Urinale | 193 | 203 |
+| barrierefrei | 31 | 31 |
+
+**Türme.** Unten liegt je ein Empfang mit drei Aufzügen und zwei Treppenhäusern. Die Belegung ist ein Vorschlag und leicht zu ändern:
+
+| Geschoss | Linker Turm (West) | Rechter Turm (Ost) |
+|---|---|---|
+| 6 | Sitzungssaal | Skybar |
+| 5 | Einsatzzentrale: Polizei, Feuerwehr und Rettung, Regie mit Stadionsprecher | Restaurant |
+| 4 | Geschäftsstelle, Vorstand | Hotel, acht Zimmer |
+| 3 | Geschäftsstelle, Karten und Mitglieder | Hotel, acht Zimmer |
+| 2 | Ruhmeshalle mit kleinem Kino | Glasstudio und Lounge |
+| 1 | Vereinsmuseum | Kinderwelt |
+
 ## Grenzen
 - **Dach:** Statik, Schnee und Wind sind nicht gerechnet. Die Binder kragen rund 30 m aus und hängen nur an der hintersten Stützenreihe, das müsste ein Tragwerksplaner lösen. An den Tiefpunkten sammelt sich Regen, dort braucht es Abläufe.
 - **Flutlicht:** Die Rechnung ist eine Schätzung und ersetzt keine Lichtplanung. Der dunkelste Punkt hat rund 1.100 Lux zur Kamera; ob die 1.600 im Mittel oder überall gelten, ist offen. Wie gleichmäßig das Licht sein muss, ist nicht gegen die Medienrichtlinien der DFL geprüft. In der runden Ecke stehen die Lampen mit 22° flacher über der Feldmitte als die empfohlenen 25°.
 - **Videowand am Dach:** Sie hängt vorn am auskragenden Dach und ist dort besonders schwer zu tragen.
 - **Dach und LEDs:** Für Leuchtpunkte direkt im Gewebe eines Stadiondachs ist kein gebautes Vorbild gefunden. Gebaut sind beleuchtete Membrandächer und Folienkissen mit LEDs dahinter.
 - **Wasser:** Der Rasen liegt nur 1 m über dem Wasserspiegel. Hochwasser und Grundwasser müsste ein Fachplaner prüfen.
-- **Westkurve:** Stehblöcke dürfen höchstens 2.500 Personen fassen. Die Zäune zwischen den Blöcken fehlen noch. Rollstuhlplätze gibt es in der Kurve nicht.
-- **Gäste:** Ein Sicherheitskonzept müsste klären, ob zwischen Heim- und Gästefans ein leerer Streifen nötig ist. Im Modell trennt sie nur die Glaswand. Ihr Weg führt über die Gasse im Osten, ein eigener Einlass dort fehlt noch.
-- **Eckrang:** Hier sitzen Heimfans direkt neben der Stehkurve. Eine Abtrennung fehlt noch.
+- **Westkurve:** Rollstuhlplätze gibt es in der Kurve nicht. Das Sicherheitskonzept müsste klären, wie sich die Zäune zwischen den Blöcken im Notfall öffnen.
+- **Gäste:** Ein Sicherheitskonzept müsste klären, ob zwischen Heim- und Gästefans ein leerer Streifen nötig ist. Im Modell trennt sie nur die Glaswand.
 - **Park:** Ob er bei Spielen offen ist und wie viele Leute hinein dürfen, müsste das Sicherheitskonzept klären.
-- **VIP-Foyer:** Die Treppen vom Oberrang laufen hindurch. Dort bräuchte es eine Abtrennung.
-- **Presse:** Ein eigener Zugang, der Raum für Pressekonferenzen und die Zonen für Interviews fehlen noch.
+- **Übertragungswagen:** Die DFL verlangt dafür 1.200 bis 1.600 m² Stellfläche nahe am Stadion. Sie fehlt noch.
+- **Wege der Medien:** Der Gang der Medien und der Spielergang treffen an einer Tür aufeinander. Dort braucht es Ordner.
+- **Mannschaftsbus:** Im Haus ist nur Platz für einen Bus. Der zweite müsste danach vorfahren.
+- **Türme als Hochhaus:** Der oberste Boden liegt rund 31 m über der Straße. Ab 22 m gelten in Deutschland strengere Regeln für Hochhäuser, etwa bei Treppen und Brandschutz. Sie sind nicht geprüft.
+- **Technik:** Lüftung, Leitungen, Brandabschnitte und Entrauchung der Räume sind nicht geplant.
 - **Glasfront bei Spielen:** Die Treppen der Wassertribüne enden zwischen den Buden. Diese Durchgänge müssen dann frei bleiben.
 - **Eingangshalle:** Sie ist über alle Geschosse offen. Rauchabzug und Brandschutz müsste ein Fachplaner lösen, ebenso die Statik.
 - **Nachbarn:** Lärm, Licht und LED-Leisten treffen direkt auf Wohnhäuser. Das begrenzt Spiele am späten Abend.
 - **Zaun zum Feld:** Vorgesehen sind 2,20 m hohe Abschrankungen. Im Modell stehen nur niedrige Banden, das ginge nur mit einem eigenen Sicherheitskonzept.
-- **Umkleiden und Räume unter den Tribünen** fehlen noch. Der Spielertunnel endet vorerst an einer Tür.
 
 ## Reale Vorbilder
 Kein Kanon, nur zur Orientierung.
@@ -198,6 +253,8 @@ Kein Kanon, nur zur Orientierung.
 | Lampen | ArenaVision LED: 189.600 Lumen, 1.500 Watt | [Signify](https://signify.com/api/assets/v1/file/Signify/content/911401617410_EU.en_AA.PROF.FP/BVP428_C_LED1896_957_1500W_S6_BV_XS.pdf) |
 | Ersatzbänke | mindestens 12 m auseinander, Technische Zone 1 m seitlich und bis 1,5 m an die Seitenlinie | [Spielordnung der DFL](https://media.dfl.de/sites/2/2026/03/Spielordnung-SpOL-2026-03-06-Stand.pdf) |
 | Werbebanden | mindestens 4 m hinter der Seitenlinie und 5 m hinter der Torlinie, höchstens 1,25 m hoch, Bewegung höchstens 1,5 m/s | [Durchführungsbestimmungen der DFL](https://media.dfl.de/sites/2/2026/07/Durchfuehrungsbestimmungen-Werbebanden-Virtuelle-Werbung-2025-07-01-Stand.pdf) |
+| Räume im Stadion | Kabinen, Schiedsrichter, Dopingkontrolle, Sanität, Polizei, Toiletten und Kioske | [Regelwerk für Stadien der DFL](https://media.dfl.de/sites/2/2022/12/Anhang-VI-zur-LO-2022-11-18-Stand.pdf) |
+| Räume der Medien | Pressekonferenz für 80, Mixed Zone für 50, acht Interviewplätze, Studio ab 25 m², Stellfläche für Übertragungswagen | [Medienrichtlinien der DFL](https://media.dfl.de/sites/2/2024/12/Anhang-XI-zur-LO-Medienrichtlinien-2024-12-06-Stand.pdf) |
 | Pressetribüne | Zahl der Plätze, Lage auf der Seite der Mannschaften und unter Dach, Pulte 60 × 60 cm | [Medienrichtlinien der DFL](https://media.dfl.de/sites/2/2024/12/Anhang-XI-zur-LO-Medienrichtlinien-2024-12-06-Stand.pdf) |
 
 ## Modell und Skript
@@ -206,15 +263,16 @@ Alles liegt im Ordner `Fußballstadion Modell` neben dieser Notiz.
 | Datei | Inhalt |
 |---|---|
 | `stadion.py` | das Stadion als Skript; alle Maße stehen oben im Block `MASSE` |
+| `innenleben.py` | alle Räume, die Einrichtung und die Raumpläne; wird von `stadion.py` aufgerufen |
 | `Fussballstadion.glb` | das 3D-Modell, 1 Einheit = 1 m |
-| `Fussballstadion Schnitt.svg`, `Fussballstadion Westkurve.svg`, `Fussballstadion Grundriss.svg` | die Pläne oben, 1 Einheit = 1 m |
+| `Fussballstadion Schnitt.svg`, `Fussballstadion Westkurve.svg`, `Fussballstadion Grundriss.svg`, `Fussballstadion Räume Straße.svg`, `Fussballstadion Räume oben.svg` | die Pläne in dieser Notiz, 1 Einheit = 1 m |
 | `ansicht_vorlage.html` | Vorlage für die 3D-Ansicht im Browser |
 
 **Ändern.** Maß im Block `MASSE` ändern, dann `python3 stadion.py` ausführen. Das baut Modell, Pläne und `Fussballstadion_3D.html` neu.
 
-**Nachmessen.** `python3 stadion.py --pruefen` rechnet Plätze, Sichtlinien, Neigung, Treppen- und Ausgangsbreiten nach, dazu Flutlicht, Blick auf die Videowände, Kopfhöhe und Sicht unter dem Dach, den Blick aus den Türmen und was man von der Straße sieht.
+**Nachmessen.** `python3 stadion.py --pruefen` rechnet Plätze, Sichtlinien, Neigung, Treppen- und Ausgangsbreiten nach, dazu Flutlicht, Blick auf die Videowände, Kopfhöhe und Sicht unter dem Dach, den Blick aus den Türmen und was man von der Straße sieht. Für das Innenleben prüft es Toiletten, Überschneidungen und Wege.
 
 ## Offene Fragen
 - Wie heißt das Stadion, und in welcher Stadt oder Welt steht es?
 - Welcher Verein spielt dort, und welche Farben hat er? Rot ist ein Platzhalter nach dem Vorbild.
-- Was kommt in die Türme?
+- Passt die Belegung der Türme so?
