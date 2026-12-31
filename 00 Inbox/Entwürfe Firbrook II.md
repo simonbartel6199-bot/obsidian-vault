@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**32 Entwürfe, 51 offene Punkte in 14 Dateien.**
+**32 Entwürfe, 50 offene Punkte in 14 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -115,13 +115,6 @@ dokumentart: arbeit
 | 6 · Spitznamen und Anreden | 138 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 140 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
 
-## Bände/Hausbuch_Turoldgasse_9.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Hausbuch Turoldgasse 9 | 14 | offen | **Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Terrasse und Garten *(offen)*. |
-| 4 · Räume im Detail *(Entwurf)* | 133 | Entwurf | ## 4 · Räume im Detail *(Entwurf)* |
-
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -135,6 +128,12 @@ dokumentart: arbeit
 |---|---|---|---|
 | 1 · Startpunkt | 20 | offen | *(offen)* |
 | 4 · Wege | 52 | offen | *(offen)* |
+
+## Bände/Hausbuch_Turoldgasse_9.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 5 · Terrasse und Garten *(Entwurf)* | 201 | Entwurf | ## 5 · Terrasse und Garten *(Entwurf)* |
 
 ## Bände/Viertelband_Klosterbrunn.md (1)
 
