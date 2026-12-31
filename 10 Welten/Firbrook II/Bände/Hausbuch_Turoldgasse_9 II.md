@@ -9,20 +9,20 @@ dokumentart: kanon
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-**Pläne:** `Plaene/Turoldgasse_9/Turoldgasse_9_Lageplan.svg` (Lageplan), erzeugt von `Turoldgasse_9_Lageplan.py`.
+**Pläne:** `Plaene/Turoldgasse_9/Turoldgasse_9_Lageplan.svg` (Lageplan) und `Turoldgasse_9_Grundrisse.svg` (Grundrisse, möbliert in `Turoldgasse_9_Grundrisse_moebliert.svg`), erzeugt von `Turoldgasse_9_Lageplan.py` und `Turoldgasse_9_Grundrisse.py`.
 
-**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht *(offen)* · 4 Räume im Detail *(offen)* · 5 Terrasse und Garten *(offen)*.
+**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail *(offen)* · 5 Terrasse und Garten *(offen)*.
 
 ---
 
-## Steckbrief *(Entwurf)*
+## Steckbrief
 
 | Feld | |
 |---|---|
 | **Lage** | Turoldgasse 9, Gassen, Neelville |
-| **Wohnfläche** | *(offen)* |
+| **Wohnfläche** | rund 136 m² *(Entwurf)* |
 | **Geschosse** | Erdgeschoss, Obergeschoss und Dachboden |
-| **Zimmerzahl** | *(offen)* |
+| **Zimmerzahl** | 4 Zimmer, dazu Küche, Bad, Gäste-WC und eine Kammer *(Entwurf)* |
 | **Grundstücksfläche** | 22 × 40 m, 880 m² |
 | **Baujahr** | 1758 |
 | **Stil** | alpines Bauernhaus, unten weiß gemauert, oben Blockbau aus dunkler Lärche, mit roten Klappläden, Balkon und Wandmalerei |
@@ -31,7 +31,7 @@ dokumentart: kanon
 
 ---
 
-## 1 · Grundstück *(Entwurf)*
+## 1 · Grundstück
 
 **Lage.** Die Turoldgasse führt vom Anger nach Nordosten und endet nach einer letzten Biegung am Dorfrand. Die Nummer 9 ist das vorletzte Haus auf der linken Seite. Bis zum Anger sind es keine 200 m, bis zur Wiese hinter dem letzten Haus rund 50. Die Nachbarn in der Nummer 7 und der Nummer 11 wohnen 12 und 11 m entfernt, nah genug, um den Shelby zu hören, bevor man ihn sieht. Hinter dem Garten steigt der Boden an, und knapp 15 m hinter dem Zaun steht die erste Mauer von [[Ortsband_Neelville II#3 · Struktur|*Caisteal Nèill*]]. Abends liegt die Ruine im letzten Licht, und Fiora hat von der Terrasse aus den besten Platz im Dorf dafür.
 
@@ -51,7 +51,7 @@ Lageplan: `Plaene/Turoldgasse_9/Turoldgasse_9_Lageplan.svg`.
 
 ---
 
-## 2 · Architektur *(Entwurf)*
+## 2 · Architektur
 
 **Baukörper.** Ein alpines Bauernhaus, 10,3 × 8,8 m groß, mit Erdgeschoss, Obergeschoss und einem niedrigen Dachboden. Es steht mit dem Giebel zur Gasse, wie alle Häuser an den Gassen. Die Traufe liegt bei rund 7 m, der First bei 9,6 m.
 
@@ -72,3 +72,58 @@ An der linken Hausecke kommt ein **Vierspänner** um die Kurve. Die Wandmalerei 
 **Zustand.** Haus und Stadel sind gepflegt, der Putz ist weiß, das Holz geölt, und die Läden wurden vor Fioras Einzug frisch gestrichen. Im Haus knarrt genau eine Treppenstufe. Marthe hat ausdrücklich darum gebeten, sie so zu lassen.
 
 **Baugeschichte.** Beim Brand von 1755 ging auch das alte Haus an dieser Stelle verloren. Drei Jahre später stand das neue, gebaut unter Zimmermeister Eyvind für den **Wagner** des Dorfs. Im Haus wohnte die Familie, im Stadel baute sie Leiterwagen, Kutschen und Schlitten, fast zweihundert Jahre lang. Länger als sechs Meter durfte nichts werden, sonst ging das Tor nicht mehr zu. Der letzte Wagner war der Vater von **Marthe Lefebvre**. Sie kam 1942 im Obergeschoss zur Welt und wohnt heute ein paar Türen weiter, wo es keine Treppen gibt. Bei der Besichtigung wollte sie von Fiora nur wissen, was in den Stadel soll. „Ein Wagen“, sagte Fiora. Damit war die Sache entschieden.
+
+---
+
+## 3 · Grundriss und Flächenübersicht *(Entwurf)*
+
+**Erdgeschoss**
+
+| Raum | Fläche | Himmelsrichtung |
+|---|---|---|
+| Küche | 23,9 m² | Nordwesten (Fenster und Hintertür), Südwesten, Nordosten |
+| Stube | 18,0 m² | Südosten, Nordosten |
+| Flur | 10,9 m² | Südosten (Haustür) |
+| Kammer | 3,8 m² | Südwesten |
+| Gäste-WC | 2,8 m² | Südwesten |
+| **Erdgeschoss** | **59,4 m²** | |
+
+**Obergeschoss**
+
+| Raum | Fläche | Himmelsrichtung |
+|---|---|---|
+| Schlafzimmer | 21,9 m² | Nordwesten, Nordosten |
+| Trainingszimmer | 16,3 m² | Südosten, Südwesten |
+| Ankleidezimmer | 15,4 m² | Südosten (Fenster und Balkontür), Nordosten |
+| Bad | 13,1 m² | Nordwesten, Südwesten |
+| Flur oben | 10,0 m² | Südosten |
+| **Obergeschoss** | **76,7 m²** | |
+
+**Nebenflächen**
+
+| Fläche | Grundfläche | Himmelsrichtung |
+|---|---|---|
+| Dachboden | 79,3 m² | Südosten (Balkontür), Nordwesten |
+| Stadel | 22,8 m² | Südwesten (Tor), Nordosten |
+| Vorrat | 6,6 m² | – |
+| **Nebenflächen** | **108,7 m²** | |
+
+**Wohnfläche rund 136 m².** Oben ist mehr Platz als unten, denn die Mauern im Erdgeschoss sind einen halben Meter dick, die Holzwände darüber nur zwanzig Zentimeter.
+
+**Um den Ofen herum.** Der **Kachelofen** steht in der Stube und wird von der Küche aus geheizt. So hielten es schon die Wagner: Ruß und Asche blieben in der Küche, die Wärme ging in beide Räume. Neben dem Ofen verbindet ein anderthalb Meter breiter Durchgang mit zwei Türflügeln **Stube** und **Küche**. Die Flügel stehen fast immer offen, weil Bonnie und Clyde geschlossene Türen als persönliche Beleidigung auffassen.
+
+**Erschließung.** Die Haustür führt in den **Flur**. Rechts liegt die Stube, geradeaus steigt die Treppe nach oben, und links an ihr vorbei geht es in die Küche und durch die Hintertür auf die Terrasse. Auf der linken Seite reihen sich drei kleine Türen: **Vorrat**, Kammer und **Gäste-WC**.
+
+In die **Kammer** passen der Simulator, sein Bildschirm und Fiora. Ihre Tür geht nach außen auf, sonst käme niemand mehr hinein. Früher lagerten die Wagner hier ihre fertigen Speichen, und mehr Bewegungsfreiheit als eine Speiche hat Fiora darin auch heute nicht.
+
+Die **Treppe** führt in einem geraden Lauf ins Obergeschoss und kommt hinten an, zwischen Bad und Schlafzimmer. Wer weiter auf den Dachboden will, geht durch den Flur zurück nach vorn, denn die zweite Treppe liegt genau über der ersten.
+
+**Hinten die Ruhe, vorn die Gasse.** Das **Schlafzimmer** liegt zum Garten. Das Bett steht so, dass Fiora vom Kissen aus *Caisteal Nèill* sieht, und abends leuchten die Mauern im letzten Licht. Zwei weitere Türen gehen von hier ab. Die eine führt ins **Bad**, wo die Wanne frei vor dem Fenster steht, mit derselben Aussicht. Die andere führt nach vorn ins **Ankleidezimmer**. Es hat die einzige Tür zum großen Balkon. Der schönste Austritt des Hauses gehört damit den Kleidern, und Fiora findet das angemessen.
+
+Neben dem Bad, ebenfalls zur Gasse, liegt das **Trainingszimmer**. Hier arbeitet sie an Nacken und Rumpf. Die Gewichte setzt sie leise ab, seit Marthe ein paar Türen weiter wissen wollte, ob oben jemand umgefallen sei.
+
+**Besuch** schläft unten in der Stube auf dem Sofa. Das ist tief genug für einen Erwachsenen, gehört nachts aber Bonnie und Clyde. Beide lassen über ihren Platz mit sich reden, und beide liegen spätestens um drei wieder darauf.
+
+Der **Dachboden** ist ein einziger großer Raum, in der Mitte 3,4 m hoch und an den Seiten knapp 90 cm. Auf der einen Hälfte stehen die Möbel, von denen Fiora sich nicht trennen kann. Im Stadel muss für jeden neuen Schrank ein alter gehen, aber diese Regel endet an der Stadeltür. Auf der anderen Hälfte lagert die Kartzeit: Pokale, Helme und Kisten, deren Beschriftung mit jedem Jahr schlechter lesbar wird. Dazwischen führt ein freier Weg zum kleinen Balkon, für Clyde.
+
+**Pläne:** alle Geschosse und der Stadel unmöbliert in `Plaene/Turoldgasse_9/Turoldgasse_9_Grundrisse.svg` und mit Möbeln in `Plaene/Turoldgasse_9/Turoldgasse_9_Grundrisse_moebliert.svg`, erzeugt von `Turoldgasse_9_Grundrisse.py`.

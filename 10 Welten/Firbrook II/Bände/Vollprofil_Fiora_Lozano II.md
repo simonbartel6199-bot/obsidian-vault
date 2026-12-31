@@ -148,7 +148,7 @@ dokumentart: kanon
 
 **Was es ihr bedeutet.** An gut hundert Tagen im Jahr schläft sie in Betten, die alle gleich aussehen. Hier weiß sie im Dunkeln, welche Stufe knarrt. Es ist der einzige Ort, an dem sie nicht die Schnellste sein muss, und an guten Tagen fällt ihr das sogar auf.
 
-**Adresse.** Turoldgasse 9. **Grundriss** *(offen)*
+**Adresse.** Turoldgasse 9. **Grundriss:** [[Hausbuch_Turoldgasse_9 II#3 · Grundriss und Flächenübersicht|Hausbuch, Kapitel 3]]
 
 ---
 

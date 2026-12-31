@@ -961,6 +961,136 @@
    "plan": "Speicherufer_6_Grundrisse.py"
   },
   {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Flur",
+   "flaeche": 10.9,
+   "wohnflaeche": 10.9,
+   "haus": "Turoldgasse_9",
+   "band": "Hausbuch_Turoldgasse_9",
+   "plan": "Turoldgasse_9_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Stube",
+   "flaeche": 18.0,
+   "wohnflaeche": 18.0,
+   "haus": "Turoldgasse_9",
+   "band": "Hausbuch_Turoldgasse_9",
+   "plan": "Turoldgasse_9_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Küche",
+   "flaeche": 23.9,
+   "wohnflaeche": 23.9,
+   "haus": "Turoldgasse_9",
+   "band": "Hausbuch_Turoldgasse_9",
+   "plan": "Turoldgasse_9_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Gäste-WC",
+   "flaeche": 2.8,
+   "wohnflaeche": 2.8,
+   "haus": "Turoldgasse_9",
+   "band": "Hausbuch_Turoldgasse_9",
+   "plan": "Turoldgasse_9_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Kammer",
+   "flaeche": 3.8,
+   "wohnflaeche": 3.8,
+   "haus": "Turoldgasse_9",
+   "band": "Hausbuch_Turoldgasse_9",
+   "plan": "Turoldgasse_9_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Vorrat",
+   "flaeche": 6.6,
+   "wohnflaeche": 0.0,
+   "haus": "Turoldgasse_9",
+   "band": "Hausbuch_Turoldgasse_9",
+   "plan": "Turoldgasse_9_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Flur oben",
+   "flaeche": 10.0,
+   "wohnflaeche": 10.0,
+   "haus": "Turoldgasse_9",
+   "band": "Hausbuch_Turoldgasse_9",
+   "plan": "Turoldgasse_9_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Schlafzimmer",
+   "flaeche": 21.9,
+   "wohnflaeche": 21.9,
+   "haus": "Turoldgasse_9",
+   "band": "Hausbuch_Turoldgasse_9",
+   "plan": "Turoldgasse_9_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Bad",
+   "flaeche": 13.1,
+   "wohnflaeche": 13.1,
+   "haus": "Turoldgasse_9",
+   "band": "Hausbuch_Turoldgasse_9",
+   "plan": "Turoldgasse_9_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Ankleidezimmer",
+   "flaeche": 15.4,
+   "wohnflaeche": 15.4,
+   "haus": "Turoldgasse_9",
+   "band": "Hausbuch_Turoldgasse_9",
+   "plan": "Turoldgasse_9_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Trainingszimmer",
+   "flaeche": 16.3,
+   "wohnflaeche": 16.3,
+   "haus": "Turoldgasse_9",
+   "band": "Hausbuch_Turoldgasse_9",
+   "plan": "Turoldgasse_9_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachboden",
+   "raum": "Dachboden",
+   "flaeche": 79.3,
+   "wohnflaeche": 0.0,
+   "haus": "Turoldgasse_9",
+   "band": "Hausbuch_Turoldgasse_9",
+   "plan": "Turoldgasse_9_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Stadel",
+   "raum": "Stadel",
+   "flaeche": 22.8,
+   "wohnflaeche": 0.0,
+   "haus": "Turoldgasse_9",
+   "band": "Hausbuch_Turoldgasse_9",
+   "plan": "Turoldgasse_9_Grundrisse.py"
+  },
+  {
    "haus": "Burg",
    "band": "Bauwerksbuch_Burg",
    "plan": "d01.py",
