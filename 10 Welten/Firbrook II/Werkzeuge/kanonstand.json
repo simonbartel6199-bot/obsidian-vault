@@ -25533,6 +25533,9 @@
 "geschwister": [
 "Charlène Keogh"
 ],
+"grosseltern": [
+"Wallace Keogh"
+],
 "ort": [
 "Netzgasse 31"
 ],
@@ -25584,11 +25587,15 @@
 "geschwister": [
 "Levi Keogh"
 ],
+"grosseltern": [
+"Wallace Keogh",
+"Myfanwy Keogh"
+],
 "ort": [
 "Candlewick"
 ],
 "ort_art": "Viertel",
-"rolle": "Schichtführerin in der Leitstelle"
+"rolle": "Schichtführerin in der Leitstelle der Verkehrsbetriebe; Hang; Schichtführerin in der Leitstelle"
 },
 "name": "Charlène Keogh"
 },
@@ -25805,6 +25812,43 @@
 "rolle": "Händler im Ruhestand; Bunte Reihe"
 },
 "name": "Alvar Bartel"
+},
+"F2-P-01667": {
+"art": "person",
+"f": {
+"alter": "78",
+"enkel": [
+"Levi Keogh",
+"Charlène Keogh"
+],
+"ort": [
+"Candlewick"
+],
+"ort_art": "Viertel",
+"partner": [
+"Myfanwy Keogh"
+],
+"rolle": "Uhrmacher im Ruhestand; Hang"
+},
+"name": "Wallace Keogh"
+},
+"F2-P-01668": {
+"art": "person",
+"f": {
+"alter": "77",
+"enkel": [
+"Charlène Keogh"
+],
+"ort": [
+"Candlewick"
+],
+"ort_art": "Viertel",
+"partner": [
+"Wallace Keogh"
+],
+"rolle": "Schneiderin im Ruhestand; Hang"
+},
+"name": "Myfanwy Keogh"
 },
 "F2-S-00001": {
 "art": "straße",

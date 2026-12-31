@@ -5,32 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**19 Entwürfe, 33 offene Punkte in 10 Dateien.**
-
-## Bände/Kurzprofile_Umfeld_Levi_Keogh.md (20)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Übersicht | 16 | Entwurf | *(Entwurf)* |
-| Charlène Keogh | 32 | Entwurf | *(Entwurf)* |
-| VII · Eigenheiten | 80 | offen | *(offen)* |
-| Wallace Keogh | 86 | Entwurf | *(Entwurf)* |
-| III · Wesen | 104 | offen | Wallace ist zuversichtlich, und zwar unabhängig vom Ergebnis. Wenn er nicht schraubt, kann er eine Stunde neben jemandem auf der Veranda sitzen, bis der von sel |
-| IV · Beruf und Alltag | 108 | offen | Im Schuppen baut er Apparate, die einem das Frühstück abnehmen sollen und danach meistens die Küche. Einer hält sonntags Levis Teller warm. Sein früherer Beruf: |
-| Myfanwy Keogh | 126 | Entwurf | *(Entwurf)* |
-| III · Wesen | 144 | offen | Sie hat für jede Lage ein Sprichwort. Die Hälfte davon brachte ihre Familie aus Übersee mit, und beim Übersetzen ist einiges verrutscht. Weitere Seiten: *(offen |
-| IV · Beruf und Alltag | 148 | offen | Ihr früherer Beruf: *(offen)*. |
-| VII · Eigenheiten | 160 | offen | *(offen)* |
-| Gromit Keogh | 166 | Entwurf | *(Entwurf)* |
-| Sarah Keogh | 198 | Entwurf | *(Entwurf)* |
-| III · Wesen | 216 | offen | *(offen)* |
-| Forrest Gump | 230 | Entwurf | *(Entwurf)* |
-| III · Wesen | 247 | offen | Forrest erzählt sein Leben, jeden Abend ein anderes. Er war in jedem Krieg, auch in denen, die vor seiner Geburt zu Ende waren. Passen zwei Geschichten nicht zu |
-| IV · Beruf und Alltag | 251 | offen | Er hält Küche, Holzstapel und Feldbett in militärischer Ordnung und schreitet jeden Morgen den Zaun ab. Sonntags kocht er Bohnen oder Linsen nach den Rezepten s |
-| V · Herkunft und Familie | 255 | offen | *(offen)* |
-| Steffan Marechal | 270 | Entwurf | *(Entwurf)* |
-| III · Wesen | 288 | offen | *(offen)* |
-| VII · Eigenheiten | 304 | offen | *(offen)* |
+**15 Entwürfe, 21 offene Punkte in 9 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Élianne_Beauchamp.md (10)
 
@@ -61,13 +36,17 @@ dokumentart: arbeit
 | III · Wesen | 143 | offen | *(offen)* |
 | V · Herkunft und Familie | 151 | offen | *(offen)* |
 
-## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (3)
+## Bände/Kurzprofile_Umfeld_Levi_Keogh.md (7)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Übersicht | 16 | Entwurf | *(Entwurf)* |
-| Graham Hudson | 28 | Entwurf | *(Entwurf)* |
-| Joshua Hudson | 73 | Entwurf | *(Entwurf)* |
+| Wallace Keogh | 84 | Entwurf | *(Entwurf)* |
+| Myfanwy Keogh | 128 | Entwurf | *(Entwurf)* |
+| Gromit Keogh | 174 | Entwurf | *(Entwurf)* |
+| Sarah Keogh | 206 | Entwurf | *(Entwurf)* |
+| Forrest Gump | 238 | Entwurf | *(Entwurf)* |
+| Steffan Marechal | 278 | Entwurf | *(Entwurf)* |
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 

@@ -6,6 +6,15 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `d8091eab` Kurzprofile: Levis Umfeld ergänzt (Entwurf), Band Seraphina und Charlène bestätigt, Keoghs in Candlewick eingetragen
+
+**Personen** (4)
+
+- Charlène Keogh: Großeltern – → Wallace Keogh, Myfanwy Keogh; Ämter Schichtführerin in der Leitstelle → Schichtführerin in der Leitstelle der Verkehrsbetriebe; Hang; Schichtführerin in der Leitstelle
+- Levi Keogh: Großeltern – → Wallace Keogh
+- **neu:** Myfanwy Keogh (person) – Alter 77; Ämter Schneiderin im Ruhestand; Hang; Ort Candlewick
+- **neu:** Wallace Keogh (person) – Alter 78; Ämter Uhrmacher im Ruhestand; Hang; Ort Candlewick
+
 ## 2026-12-31 · `63d1901b` Kurzprofile: Band Josefine bestätigt, Graham und Joshua ergänzt, Levis Umfeld als Entwurf
 
 **Personen** (2)
