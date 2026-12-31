@@ -3,9 +3,9 @@ dokumentart: arbeit
 ---
 # Entwürfe Lundharde
 
-*Erzeugt am 2026-12-30 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
+*Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**19 Entwürfe, 47 offene Punkte in 19 Dateien.**
+**19 Entwürfe, 48 offene Punkte in 20 Dateien.**
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Lundharde.md (11)
 
@@ -137,6 +137,12 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Ausnahmenregister Lundharde *(Entwurf)* | 5 | Entwurf | # Ausnahmenregister Lundharde *(Entwurf)* |
+
+## Bände/Politisches_Netz_der_Lundharde.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 2.1 · Die Akteure | 36 | offen | / **Fischereifraktion** / 4 / *(offen)* / Reeder, Großhändler und ein Kühlhausbesitzer. Kein einziges Mitglied fischt selbst / |
 
 ## Erzählgrundlagen/Chronik_Lundharde.md (1)
 

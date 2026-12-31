@@ -146,6 +146,8 @@
 <rect x="223" y="-694.4" width="205" height="24.399999999999977" fill="#8a7d6b"/>
 <rect x="-250" y="-627.2" width="500" height="52.0" fill="#5d5346"/>
 <text x="0" y="-591" font-size="34" fill="#fff" text-anchor="middle" font-weight="700">Camping Nord, 1408 Plätze</text>
+<rect x="-746" y="74" width="56" height="56" fill="#1a7a45"/>
+<text x="-718" y="110" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">L</text>
 <polygon points="-268.3,290.0 -222.2,301.3 -227.8,326.7 -275.1,315.1" fill="#c8372d"/>
 <text x="-248" y="317" font-size="24" fill="#fff" text-anchor="middle" font-weight="700">1</text>
 <polygon points="-147.1,315.1 -99.9,320.8 -102.5,346.7 -150.8,340.8" fill="#c8372d"/>
@@ -164,7 +166,7 @@
 <text x="-625" y="181" font-size="18" fill="#1d2126" text-anchor="middle" font-weight="700">Kontrolle Camper,</text>
 <text x="-625" y="203" font-size="18" fill="#1d2126" text-anchor="middle" font-weight="700">Teams, Lieferung</text>
 <text x="0" y="1140" font-size="22" fill="#1d2126" text-anchor="middle" font-weight="400">1 bis 5: Eingänge. A Busse, B Rollstuhlplätze, C Taxi und Mitfahrer, D Motorräder, E Akkreditierung, F Besucher.</text>
-<text x="0" y="1172" font-size="22" fill="#1d2126" text-anchor="middle" font-weight="400">G Übertragungshof, H Sicherheitszentrale, I Umspannwerk, Notstrom und Wasserturm, K Regenrückhaltebecken. Norden ist oben.</text>
+<text x="0" y="1172" font-size="22" fill="#1d2126" text-anchor="middle" font-weight="400">G Übertragungshof, H Sicherheitszentrale, I Umspannwerk, Notstrom und Wasserturm, K Regenrückhaltebecken, L Müllhof. Norden ist oben.</text>
 <path d="M-800 1190v10h200v-10" fill="none" stroke="#1d2126" stroke-width="3"/>
 <text x="-560" y="1206" font-size="20" fill="#1d2126" text-anchor="middle" font-weight="400">200 m</text>
 </svg>

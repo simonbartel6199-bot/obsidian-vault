@@ -238,10 +238,10 @@ class Aussen:
         for i, (n, x0, x1, y0, y1) in enumerate(NAH): o.append(f'<rect x="{x0}" y="{-y1}" width="{x1 - x0}" height="{y1 - y0}" fill="#3c5a78"/>'); T((x0 + x1) / 2, (y0 + y1) / 2 - 7, "ABBCDF"[i], 24, "#fff")
         o.append('<rect x="318" y="436" width="30" height="16" fill="#c8372d"/>'); T(333, -474, "E", 22); o.append(f'<rect x="{VERWALTUNG[0]}" y="{-VERWALTUNG[3]}" width="{VERWALTUNG[1] - VERWALTUNG[0]}" height="{VERWALTUNG[3] - VERWALTUNG[2]}" fill="#c8372d"/><circle cx="{RUNDBAU[0]}" cy="{-RUNDBAU[1]}" r="{RUNDBAU[2]}" fill="#c8372d"/><rect x="{MUSEUM[0]}" y="{-MUSEUM[3]}" width="{MUSEUM[1] - MUSEUM[0]}" height="{MUSEUM[3] - MUSEUM[2]}" fill="#c8372d"/>'); T(503, -466, "Verwaltung, Fanshop, Museum", 18)
         o += [f'<polygon points="{f([R.quer(s, -R.innen(s)) for s in S])}" fill="#55585e"/><polygon points="{f([R.quer(s, R.innen(s)) for s in S])}" fill="#cfe0bf"/>', f'<polyline points="{f(R.INF)}" fill="none" stroke="#c8372d" stroke-width="12"/>'] + U.svg(f)[:4]
-        U.versorgung.ziel = o; U.versorgung.svg_umgebung(T, f)
+        U.versorgung.ziel = o; U.versorgung.svg_umgebung(T, f); U.ergaenzung.svg_umgebung(T, o)
         for n, s in enumerate(self.eingang_s(), 1):
             b = EINGANG["breite"] / 2; o.append(f'<polygon points="{f([U.p(s - b, 66, 0), U.p(s + b, 66, 0), U.p(s + b, 92, 0), U.p(s - b, 92, 0)])}" fill="#c8372d"/>'); x, y, _ = U.p(s, 79, 0); T(x, y - 8, str(n), 24, "#fff")
         T(-20, 10, "Oval und Infield", 30); T(0, 306, "Eingang Nord", 18); T(-420, -1080 + 26, "Einfahrt West, 4 Spuren", 20); T(420, -1080 + 26, "Einfahrt Ost, 3 Spuren", 20); T(-560, -1096, "Landstraße", 18, "#fff"); x, y = self.kontrolle; T(x + 6, y + 62, "Kontrolle Camper,", 18); T(x + 6, y + 40, "Teams, Lieferung", 18)
-        T(0, -1140, "1 bis 5: Eingänge. A Busse, B Rollstuhlplätze, C Taxi und Mitfahrer, D Motorräder, E Akkreditierung, F Besucher.", 22, b=400); T(0, -1172, "G Übertragungshof, H Sicherheitszentrale, I Umspannwerk, Notstrom und Wasserturm, K Regenrückhaltebecken. Norden ist oben.", 22, b=400)
+        T(0, -1140, "1 bis 5: Eingänge. A Busse, B Rollstuhlplätze, C Taxi und Mitfahrer, D Motorräder, E Akkreditierung, F Besucher.", 22, b=400); T(0, -1172, "G Übertragungshof, H Sicherheitszentrale, I Umspannwerk, Notstrom und Wasserturm, K Regenrückhaltebecken, L Müllhof. Norden ist oben.", 22, b=400)
         o.append('<path d="M-800 1190v10h200v-10" fill="none" stroke="#1d2126" stroke-width="3"/>'); T(-560, -1206, "200 m", 20, b=400)
         return "\n".join(o + ["</svg>\n"])

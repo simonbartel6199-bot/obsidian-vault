@@ -6,6 +6,79 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `3d6d08c6` Merge pull request #35 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (59)
+
+> [!note]- Alle Änderungen
+> - Ansgar Kirchhoff: oeffentlich_art – → Amt; oeffentlich_rolle – → Domkapitel
+> - Bente Salm: oeffentlich_art – → Amt; oeffentlich_rolle – → Kultur und Museen
+> - Bernd Kollmorgen: oeffentlich_art – → Amt; oeffentlich_rolle – → Erster Stadtrat, Kämmerei
+> - Berndt Delfs: führt – → Bürgerliste Reetum; oeffentlich_art – → Mandat; oeffentlich_rolle – → kommt aus einem Verwaltungsberuf und sucht Ausgewogenheit
+> - Bernward Lührs: oeffentlich_art – → Verband; oeffentlich_rolle – → Hospitalstiftung St. Jürgen, Trägerin des Klinikums
+> - Björn Wyker: führt – → Heimatfraktion
+> - Broder Fehn: oeffentlich_art – → Amt; oeffentlich_rolle – → Hafenmeister; entscheidet faktisch über die Liegeplatzgebühren
+> - Bruno Sprott: oeffentlich_art – → Verband; oeffentlich_rolle – → Kleingartenverein Am Wall; sitzt auf der einzigen freien Fläche
+> - Christel Wandschneider: führt – → Wählergemeinschaft Kur und Stadt; oeffentlich_art – → Mandat und Betrieb; oeffentlich_rolle – → kommt aus dem Kurbetrieb, Doppelrolle
+> - Detlev Sierk: oeffentlich_art – → Amt; oeffentlich_rolle – → Kreisbrandmeister; Aufsicht über alle acht Ortswehren und ihre Beschaffung
+> - Dr. Elke Steenkamp: oeffentlich_art – → Amt; oeffentlich_rolle – → Bauen und Denkmalpflege
+> - Dr. Halina Meinert: führt – → Grüne Liste; oeffentlich_art – → Mandat; oeffentlich_rolle – → Meeresbiologin an der Hochschule
+> - Dr. Reinhard Mauer: oeffentlich_art – → Verband; oeffentlich_rolle – → Denkmalschutzverein; gehört nicht zur Verwaltung und ist an jedem Verfahren beteiligt; Ämter Denkmalschutzverein; außerhalb der Verwaltung, innerhalb jedes Verfahrens → Denkmalschutzverein; gehört nicht zur Verwaltung und ist an jedem Verfahren beteiligt
+> - Dr. Susanne Brandt-Lürssen: oeffentlich_art – → Amt; oeffentlich_rolle – → Bauen und Denkmalpflege
+> - Frauke Jungclaus: oeffentlich_art – → Amt; oeffentlich_rolle – → Jugend, Familie und Schule
+> - Gunnar Eckert: oeffentlich_art – → Verband; oeffentlich_rolle – → Heimatverein; äußert sich zu jedem Bauvorhaben auf der Halbinsel
+> - Hanne Wittrock: oeffentlich_art – → Mandat und Amt; oeffentlich_rolle – → Bürgermeisterin; Doppelrolle, weil Rat und Verwaltung bei ihr zusammenlaufen
+> - Hauke Kassen: oeffentlich_art – → Amt; oeffentlich_rolle – → Kämmerei
+> - Hauke Martens: führt – → Bürgerliste Nesborg; oeffentlich_art – → Mandat; oeffentlich_rolle – → bringt die Ferienwohnungen in fast jeder Ratssitzung zur Sprache
+> - Imke Kock: führt – → Naturschutzfraktion
+> - Jan von Störte: oeffentlich_art – → Amt; oeffentlich_rolle – → stellvertretender Landrat
+> - Jesper Holm: oeffentlich_art – → Mandat; oeffentlich_rolle – → Dänische Liste
+> - Jonas Ahrend: oeffentlich_art – → Amt; oeffentlich_rolle – → Kultur
+> - Jost Klaassen: oeffentlich_art – → Mandat; oeffentlich_rolle – → Grüne Liste; jüngstes Ratsmitglied, Fahrradaktivist; Ämter Grüne Liste → Grüne Liste; jüngstes Ratsmitglied, Fahrradaktivist
+> - Jörg Terhoven: oeffentlich_art – → Betrieb; oeffentlich_rolle – → Anwalt für Bau- und Erbrecht; vertritt Bauherren gegen die Denkmalpflege
+> - Jörn Kalfack: oeffentlich_art – → Amt; oeffentlich_rolle – → Hafenverwaltung
+> - Kalle Torgau: oeffentlich_art – → Verband; oeffentlich_rolle – → Reetumer SV 1904; Ämter Reetumer SV 1904 und Turnerschaft; Nutzungsfragen im Wallstadion → Reetumer SV 1904
+> - Karin Reck: oeffentlich_art – → Verband; oeffentlich_rolle – → Turnerschaft Reetum; Ämter Reetumer SV 1904 und Turnerschaft; Nutzungsfragen im Wallstadion → Turnerschaft Reetum
+> - Kathrin Fiedler: oeffentlich_art – → Verband; oeffentlich_rolle – → Nesborger HV; die Arena ist gebaut, aber nicht abbezahlt
+> - Kerstin Michels: oeffentlich_art – → Mandat und Amt; oeffentlich_rolle – → Landrätin; Doppelrolle, weil Kreistag und Verwaltung bei ihr zusammenlaufen
+> - Kevin Riecken: führt – → Burgerliste; oeffentlich_art – → Mandat und Betrieb; oeffentlich_rolle – → betreibt einen Burgerladen im Speicherviertel, Doppelrolle
+> - Kirsten Dircksen: oeffentlich_art – → Amt; oeffentlich_rolle – → Wehrführerin
+> - Klaas Wiechert: oeffentlich_art – → Amt; oeffentlich_rolle – → Ordnung und Bürgeramt, zugleich BvE
+> - Konrad Steinkamp: oeffentlich_art – → Amt und Eigentum; oeffentlich_rolle – → Bistum Nesborg
+> - Kordula Ahrens: führt – → Sozialfraktion
+> - Manuela Albrecht: oeffentlich_art – → Verband; oeffentlich_rolle – → Kurverein; spricht auch für die auswärtigen Mitglieder; Ämter Kurverein; vertritt auch die auswärtigen Mitglieder → Kurverein; spricht auch für die auswärtigen Mitglieder
+> - Marion Callsen: oeffentlich_art – → Betrieb; oeffentlich_rolle – → Wohnungsbaugesellschaft Lundharde, getragen von beiden Städten, rund 1.100 Wohnungen; Ort Lundharde TV, Studio (Reetum) → Reetum
+> - Marit Hagedorn: oeffentlich_art – → Amt; oeffentlich_rolle – → Stadtentwicklung und Umwelt
+> - Marlies Kamp: oeffentlich_art – → Betrieb; oeffentlich_rolle – → Stadtwerke
+> - Meike Volkert: oeffentlich_art – → Betrieb; oeffentlich_rolle – → Stadtwerke
+> - Mette Lorentzen: führt – → Dänische Liste; oeffentlich_art – → Mandat; oeffentlich_rolle – → entscheidet bei knappen Abstimmungen oft mit
+> - Moritz Bernstein: oeffentlich_art – → Mandat und Amt; oeffentlich_rolle – → Bürgermeister; Doppelrolle, weil Rat und Verwaltung bei ihm zusammenlaufen
+> - Nadine Köster: oeffentlich_art – → Amt; oeffentlich_rolle – → Leiterin der Rettungswache
+> - Nils Radke: oeffentlich_art – → Amt; oeffentlich_rolle – → Mobilität
+> - Norwin Ohl: oeffentlich_art – → Mandat; oeffentlich_rolle – → Wählergemeinschaft Kur und Stadt
+> - Ole Behrmann: oeffentlich_art – → Amt; oeffentlich_rolle – → Kur und Tourismus
+> - Ole Priel: oeffentlich_art – → Amt; oeffentlich_rolle – → Häfen und Wasser
+> - Rieka Peper: oeffentlich_art – → Mandat und Betrieb; oeffentlich_rolle – → Wählergemeinschaft Hafen und Marsch; Landwirtin aus der Marsch, Doppelrolle; Ämter Wählergemeinschaft Hafen und Marsch → Wählergemeinschaft Hafen und Marsch; Landwirtin aus der Marsch, Doppelrolle
+> - Roswitha Schlichting: oeffentlich_art – → Verband; oeffentlich_rolle – → Vorsitzende des Deichverbands; Ämter Vorsitz: Roswitha Schlichting (55) → Vorsitzende des Deichverbands
+> - Rudi Tiedemann: führt – → Dominoliste; oeffentlich_art – → Mandat; oeffentlich_rolle – → veranstaltet Skatrunden im Rathauskeller
+> - Rune Sandvik: führt – → Fraktion der kleinen Leute
+> - Sabine Ordemann: oeffentlich_art – → Amt; oeffentlich_rolle – → Ordnung und Bürgeramt
+> - Silja Lammers: oeffentlich_art – → Mandat; oeffentlich_rolle – → Bürgerliste Nesborg
+> - Stefanie Sonnenberg: oeffentlich_art – → Amt; oeffentlich_rolle – → Jugend, Familie und Schule
+> - Timm Hollmann: führt – → Wählergemeinschaft Hafen und Marsch; oeffentlich_art – → Mandat und Betrieb; oeffentlich_rolle – → Reeder, Doppelrolle
+> - Torben Riewe: führt – → Fortschrittsfraktion; oeffentlich_art – → Mandat und Amt; oeffentlich_rolle – → Häfen, Fähre und Verkehr; im Kreistag Vorsitz der Fortschrittsfraktion, Doppelrolle, führt im Kreistag die Fortschrittsfraktion und in Nesborgs Verwaltung Häfen, Fähre und Verkehr; Doppelrolle
+> - Torge Sass: führt – → Fischerfraktion
+> - Ulrike Grönwold: oeffentlich_art – → Amt; oeffentlich_rolle – → Erste Stadträtin, Umwelt und Stadtentwicklung
+> - Wenke Rickers: oeffentlich_art – → Mandat und Verband; oeffentlich_rolle – → Bürgerliste; Präsidentin der Handwerkskammer, Doppelrolle
+
+**Orte und Bauwerke** (5)
+
+- Handwerkskammer Lundharde: oeffentlich_art – → Verband und Mandat; oeffentlich_rolle – → vertritt rund 1.100 Betriebe; Rickers sitzt zugleich für die Bürgerliste im Reetumer Rat, Doppelrolle
+- Hochschule für Ozeanografie (Reetum): oeffentlich_art – → Betrieb; oeffentlich_rolle – → rund 180 Beschäftigte; liefert Daten zu den Fischbeständen
+- Kreissparkasse Lundharde: oeffentlich_art – → Betrieb; oeffentlich_rolle – → finanziert Werft, Handwerk und die zwanzig Höfe
+- Norderhavn (K-41): oeffentlich_art – → Betrieb; oeffentlich_rolle – → rund 750 Beschäftigte; ein Viertel gehört der Stadt Reetum
+- Werft Norderhavn: oeffentlich_art – → Betrieb; oeffentlich_rolle – → rund 650 Beschäftigte; repariert und wartet Schiffe aus dem ganzen nördlichen Ostseeraum
+
 ## 2026-12-31 · `ad29d5da` Merge pull request #34 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (27)

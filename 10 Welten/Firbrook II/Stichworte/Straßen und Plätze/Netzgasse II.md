@@ -40,6 +40,7 @@ die alte Gasse durch die Altwiek vom Steinarplatz nach Westen, zwischen den Netz
   - [[Hausbuch_Netzgasse_31 II#Steckbrief|Hausbuch_Netzgasse_31 › Steckbrief]]
   - [[Hausbuch_Netzgasse_31 II#1 · Grundstück|Hausbuch_Netzgasse_31 › 1 · Grundstück]]
   - [[Hausbuch_Netzgasse_31 II#Dachgeschoss|Hausbuch_Netzgasse_31 › Dachgeschoss]]
+  - [[Hausbuch_Netzgasse_31 II#5 · Garten|Hausbuch_Netzgasse_31 › 5 · Garten]]
 - [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile_Umfeld_Simon_Bartel]]
   - [[Kurzprofile_Umfeld_Simon_Bartel II#I · Steckbrief|Kurzprofile_Umfeld_Simon_Bartel › I · Steckbrief]]
   - [[Kurzprofile_Umfeld_Simon_Bartel II#VI · Rolle im Gefüge|Kurzprofile_Umfeld_Simon_Bartel › VI · Rolle im Gefüge]]

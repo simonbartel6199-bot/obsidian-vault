@@ -448,6 +448,8 @@
 "Norderhavn"
 ],
 "nummer": "K-21",
+"oeffentlich_art": "Betrieb",
+"oeffentlich_rolle": "rund 650 Beschäftigte; repariert und wartet Schiffe aus dem ganzen nördlichen Ostseeraum",
 "stil": "Werftanlage, Zweckbau",
 "stufe": "B",
 "zeit": "20. Jahrhundert"
@@ -879,6 +881,8 @@
 "Norderhavn"
 ],
 "nummer": "K-41",
+"oeffentlich_art": "Betrieb",
+"oeffentlich_rolle": "rund 750 Beschäftigte; ein Viertel gehört der Stadt Reetum",
 "stufe": "—"
 },
 "name": "Norderhavn (K-41)"
@@ -2991,7 +2995,9 @@
 "LU-O-00012": {
 "art": "organisation",
 "f": {
-"liegt_in": "[[Lundharde]]"
+"liegt_in": "[[Lundharde]]",
+"oeffentlich_art": "Verband und Mandat",
+"oeffentlich_rolle": "vertritt rund 1.100 Betriebe; Rickers sitzt zugleich für die Bürgerliste im Reetumer Rat, Doppelrolle"
 },
 "name": "Handwerkskammer Lundharde"
 },
@@ -3007,7 +3013,9 @@
 "LU-O-00014": {
 "art": "organisation",
 "f": {
-"liegt_in": "[[Lundharde]]"
+"liegt_in": "[[Lundharde]]",
+"oeffentlich_art": "Betrieb",
+"oeffentlich_rolle": "finanziert Werft, Handwerk und die zwanzig Höfe"
 },
 "name": "Kreissparkasse Lundharde"
 },
@@ -3188,6 +3196,8 @@
 "art": "person",
 "f": {
 "alter": "57",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Kreisbrandmeister; Aufsicht über alle acht Ortswehren und ihre Beschaffung",
 "rolle": "hauptamtlich beim Kreis"
 },
 "name": "Detlev Sierk"
@@ -5346,6 +5356,8 @@
 "art": "person",
 "f": {
 "alter": "59",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Hafenmeister; entscheidet faktisch über die Liegeplatzgebühren",
 "ort": [
 "Kaiviertel"
 ],
@@ -5586,6 +5598,8 @@
 "art": "person",
 "f": {
 "alter": "52",
+"oeffentlich_art": "Betrieb",
+"oeffentlich_rolle": "Anwalt für Bau- und Erbrecht; vertritt Bauherren gegen die Denkmalpflege",
 "ort": [
 "Marktviertel (Reetum)"
 ],
@@ -5754,6 +5768,8 @@
 "art": "person",
 "f": {
 "alter": "72",
+"oeffentlich_art": "Verband",
+"oeffentlich_rolle": "Kleingartenverein Am Wall; sitzt auf der einzigen freien Fläche",
 "ort": [
 "Marktviertel (Reetum)"
 ],
@@ -6497,6 +6513,8 @@
 "art": "person",
 "f": {
 "alter": "57",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Domkapitel",
 "ort": [
 "Nesborg"
 ],
@@ -6917,6 +6935,8 @@
 "art": "person",
 "f": {
 "alter": "47",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Wehrführerin",
 "ort": [
 "Nesborg"
 ],
@@ -6929,6 +6949,8 @@
 "art": "person",
 "f": {
 "alter": "49",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Ordnung und Bürgeramt, zugleich BvE",
 "ort": [
 "Nesborg"
 ],
@@ -8828,6 +8850,9 @@
 "art": "person",
 "f": {
 "alter": "34",
+"fuehrt": [
+"Fraktion der kleinen Leute"
+],
 "ort": [
 "Reetum"
 ],
@@ -9575,6 +9600,9 @@
 "art": "person",
 "f": {
 "alter": "48",
+"fuehrt": [
+"Fischerfraktion"
+],
 "ort": [
 "Reetum"
 ],
@@ -9873,6 +9901,8 @@
 "art": "person",
 "f": {
 "alter": "52",
+"oeffentlich_art": "Mandat und Amt",
+"oeffentlich_rolle": "Landrätin; Doppelrolle, weil Kreistag und Verwaltung bei ihr zusammenlaufen",
 "ort": [
 "Reetum"
 ],
@@ -9885,6 +9915,8 @@
 "art": "person",
 "f": {
 "alter": "46",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "stellvertretender Landrat",
 "ort": [
 "Reetum"
 ],
@@ -9941,8 +9973,10 @@
 "art": "person",
 "f": {
 "alter": "51",
+"oeffentlich_art": "Betrieb",
+"oeffentlich_rolle": "Wohnungsbaugesellschaft Lundharde, getragen von beiden Städten, rund 1.100 Wohnungen",
 "ort": [
-"Lundharde TV, Studio (Reetum)"
+"Reetum"
 ],
 "ort_art": "Organisation",
 "rolle": "siehe *Wirtschaft der Lundharde*"
@@ -10025,6 +10059,8 @@
 "art": "person",
 "f": {
 "alter": "39",
+"oeffentlich_art": "Mandat und Verband",
+"oeffentlich_rolle": "Bürgerliste; Präsidentin der Handwerkskammer, Doppelrolle",
 "ort": [
 "Reetum"
 ],
@@ -10193,6 +10229,8 @@
 "art": "person",
 "f": {
 "alter": "63",
+"oeffentlich_art": "Amt und Eigentum",
+"oeffentlich_rolle": "Bistum Nesborg",
 "ort": [
 "Nesborg"
 ],
@@ -10733,6 +10771,8 @@
 "art": "person",
 "f": {
 "alter": "66",
+"oeffentlich_art": "Verband",
+"oeffentlich_rolle": "Hospitalstiftung St. Jürgen, Trägerin des Klinikums",
 "ort": [
 "Reetum"
 ],
@@ -12340,7 +12380,9 @@
 "art": "person",
 "f": {
 "alter": "55",
-"rolle": "Vorsitz: Roswitha Schlichting (55)"
+"oeffentlich_art": "Verband",
+"oeffentlich_rolle": "Vorsitzende des Deichverbands",
+"rolle": "Vorsitzende des Deichverbands"
 },
 "name": "Roswitha Schlichting"
 },
@@ -12632,6 +12674,9 @@
 "art": "person",
 "f": {
 "alter": "58",
+"fuehrt": [
+"Naturschutzfraktion"
+],
 "rolle": "Naturschutzfraktion"
 },
 "name": "Imke Kock"
@@ -12640,6 +12685,14 @@
 "art": "person",
 "f": {
 "alter": "52",
+"fuehrt": [
+"Fortschrittsfraktion"
+],
+"oeffentlich_art": "Mandat und Amt",
+"oeffentlich_rolle": [
+"Häfen, Fähre und Verkehr; im Kreistag Vorsitz der Fortschrittsfraktion, Doppelrolle",
+"führt im Kreistag die Fortschrittsfraktion und in Nesborgs Verwaltung Häfen, Fähre und Verkehr; Doppelrolle"
+],
 "ort": [
 "Nesborg"
 ],
@@ -12652,6 +12705,9 @@
 "art": "person",
 "f": {
 "alter": "53",
+"fuehrt": [
+"Heimatfraktion"
+],
 "rolle": "Heimatfraktion"
 },
 "name": "Björn Wyker"
@@ -12660,6 +12716,9 @@
 "art": "person",
 "f": {
 "alter": "44",
+"fuehrt": [
+"Sozialfraktion"
+],
 "rolle": "Sozialfraktion"
 },
 "name": "Kordula Ahrens"
@@ -12668,6 +12727,8 @@
 "art": "person",
 "f": {
 "alter": "43",
+"oeffentlich_art": "Mandat und Amt",
+"oeffentlich_rolle": "Bürgermeister; Doppelrolle, weil Rat und Verwaltung bei ihm zusammenlaufen",
 "ort": [
 "Reetum"
 ],
@@ -12680,6 +12741,8 @@
 "art": "person",
 "f": {
 "alter": "49",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Erste Stadträtin, Umwelt und Stadtentwicklung",
 "ort": [
 "Reetum"
 ],
@@ -12692,6 +12755,8 @@
 "art": "person",
 "f": {
 "alter": "56",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Bauen und Denkmalpflege",
 "ort": [
 "Reetum"
 ],
@@ -12704,6 +12769,8 @@
 "art": "person",
 "f": {
 "alter": "35",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Mobilität",
 "ort": [
 "Reetum"
 ],
@@ -12716,6 +12783,8 @@
 "art": "person",
 "f": {
 "alter": "44",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Jugend, Familie und Schule",
 "ort": [
 "Reetum"
 ],
@@ -12728,6 +12797,8 @@
 "art": "person",
 "f": {
 "alter": "51",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Häfen und Wasser",
 "ort": [
 "Reetum"
 ],
@@ -12740,6 +12811,8 @@
 "art": "person",
 "f": {
 "alter": "57",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Kämmerei",
 "ort": [
 "Reetum"
 ],
@@ -12752,6 +12825,8 @@
 "art": "person",
 "f": {
 "alter": "45",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Ordnung und Bürgeramt",
 "ort": [
 "Reetum"
 ],
@@ -12764,6 +12839,8 @@
 "art": "person",
 "f": {
 "alter": "39",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Kultur und Museen",
 "ort": [
 "Reetum"
 ],
@@ -12776,6 +12853,8 @@
 "art": "person",
 "f": {
 "alter": "52",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Hafenverwaltung",
 "ort": [
 "Reetum"
 ],
@@ -12788,6 +12867,8 @@
 "art": "person",
 "f": {
 "alter": "47",
+"oeffentlich_art": "Betrieb",
+"oeffentlich_rolle": "Stadtwerke",
 "ort": [
 "Reetum"
 ],
@@ -12800,6 +12881,11 @@
 "art": "person",
 "f": {
 "alter": "54",
+"fuehrt": [
+"Bürgerliste Reetum"
+],
+"oeffentlich_art": "Mandat",
+"oeffentlich_rolle": "kommt aus einem Verwaltungsberuf und sucht Ausgewogenheit",
 "ort": [
 "Reetum"
 ],
@@ -12812,6 +12898,11 @@
 "art": "person",
 "f": {
 "alter": "58",
+"fuehrt": [
+"Wählergemeinschaft Hafen und Marsch"
+],
+"oeffentlich_art": "Mandat und Betrieb",
+"oeffentlich_rolle": "Reeder, Doppelrolle",
 "ort": [
 "Reetum"
 ],
@@ -12824,11 +12915,13 @@
 "art": "person",
 "f": {
 "alter": "44",
+"oeffentlich_art": "Mandat und Betrieb",
+"oeffentlich_rolle": "Wählergemeinschaft Hafen und Marsch; Landwirtin aus der Marsch, Doppelrolle",
 "ort": [
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Wählergemeinschaft Hafen und Marsch"
+"rolle": "Wählergemeinschaft Hafen und Marsch; Landwirtin aus der Marsch, Doppelrolle"
 },
 "name": "Rieka Peper"
 },
@@ -12836,6 +12929,11 @@
 "art": "person",
 "f": {
 "alter": "47",
+"fuehrt": [
+"Grüne Liste"
+],
+"oeffentlich_art": "Mandat",
+"oeffentlich_rolle": "Meeresbiologin an der Hochschule",
 "ort": [
 "Reetum"
 ],
@@ -12848,11 +12946,13 @@
 "art": "person",
 "f": {
 "alter": "29",
+"oeffentlich_art": "Mandat",
+"oeffentlich_rolle": "Grüne Liste; jüngstes Ratsmitglied, Fahrradaktivist",
 "ort": [
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Grüne Liste"
+"rolle": "Grüne Liste; jüngstes Ratsmitglied, Fahrradaktivist"
 },
 "name": "Jost Klaassen"
 },
@@ -12860,6 +12960,11 @@
 "art": "person",
 "f": {
 "alter": "33",
+"fuehrt": [
+"Burgerliste"
+],
+"oeffentlich_art": "Mandat und Betrieb",
+"oeffentlich_rolle": "betreibt einen Burgerladen im Speicherviertel, Doppelrolle",
 "ort": [
 "Reetum"
 ],
@@ -12872,11 +12977,13 @@
 "art": "person",
 "f": {
 "alter": "68",
+"oeffentlich_art": "Verband",
+"oeffentlich_rolle": "Denkmalschutzverein; gehört nicht zur Verwaltung und ist an jedem Verfahren beteiligt",
 "ort": [
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Denkmalschutzverein; außerhalb der Verwaltung, innerhalb jedes Verfahrens"
+"rolle": "Denkmalschutzverein; gehört nicht zur Verwaltung und ist an jedem Verfahren beteiligt"
 },
 "name": "Dr. Reinhard Mauer"
 },
@@ -12884,11 +12991,13 @@
 "art": "person",
 "f": {
 "alter": "55",
+"oeffentlich_art": "Verband",
+"oeffentlich_rolle": "Reetumer SV 1904",
 "ort": [
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Reetumer SV 1904 und Turnerschaft; Nutzungsfragen im Wallstadion"
+"rolle": "Reetumer SV 1904"
 },
 "name": "Kalle Torgau"
 },
@@ -12896,11 +13005,13 @@
 "art": "person",
 "f": {
 "alter": "58",
+"oeffentlich_art": "Verband",
+"oeffentlich_rolle": "Turnerschaft Reetum",
 "ort": [
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Reetumer SV 1904 und Turnerschaft; Nutzungsfragen im Wallstadion"
+"rolle": "Turnerschaft Reetum"
 },
 "name": "Karin Reck"
 },
@@ -12908,6 +13019,8 @@
 "art": "person",
 "f": {
 "alter": "54",
+"oeffentlich_art": "Mandat und Amt",
+"oeffentlich_rolle": "Bürgermeisterin; Doppelrolle, weil Rat und Verwaltung bei ihr zusammenlaufen",
 "ort": [
 "Nesborg"
 ],
@@ -12920,6 +13033,8 @@
 "art": "person",
 "f": {
 "alter": "58",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Erster Stadtrat, Kämmerei",
 "ort": [
 "Nesborg"
 ],
@@ -12932,6 +13047,8 @@
 "art": "person",
 "f": {
 "alter": "51",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Bauen und Denkmalpflege",
 "ort": [
 "Nesborg"
 ],
@@ -12944,6 +13061,8 @@
 "art": "person",
 "f": {
 "alter": "46",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Kur und Tourismus",
 "ort": [
 "Nesborg"
 ],
@@ -12956,6 +13075,8 @@
 "art": "person",
 "f": {
 "alter": "39",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Stadtentwicklung und Umwelt",
 "ort": [
 "Nesborg"
 ],
@@ -12968,6 +13089,8 @@
 "art": "person",
 "f": {
 "alter": "43",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Jugend, Familie und Schule",
 "ort": [
 "Nesborg"
 ],
@@ -12980,6 +13103,8 @@
 "art": "person",
 "f": {
 "alter": "56",
+"oeffentlich_art": "Betrieb",
+"oeffentlich_rolle": "Stadtwerke",
 "ort": [
 "Nesborg"
 ],
@@ -12992,6 +13117,8 @@
 "art": "person",
 "f": {
 "alter": "35",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Kultur",
 "ort": [
 "Nesborg"
 ],
@@ -13004,6 +13131,11 @@
 "art": "person",
 "f": {
 "alter": "55",
+"fuehrt": [
+"Bürgerliste Nesborg"
+],
+"oeffentlich_art": "Mandat",
+"oeffentlich_rolle": "bringt die Ferienwohnungen in fast jeder Ratssitzung zur Sprache",
 "ort": [
 "Nesborg"
 ],
@@ -13016,6 +13148,8 @@
 "art": "person",
 "f": {
 "alter": "42",
+"oeffentlich_art": "Mandat",
+"oeffentlich_rolle": "Bürgerliste Nesborg",
 "ort": [
 "Nesborg"
 ],
@@ -13028,6 +13162,11 @@
 "art": "person",
 "f": {
 "alter": "60",
+"fuehrt": [
+"Wählergemeinschaft Kur und Stadt"
+],
+"oeffentlich_art": "Mandat und Betrieb",
+"oeffentlich_rolle": "kommt aus dem Kurbetrieb, Doppelrolle",
 "ort": [
 "Nesborg"
 ],
@@ -13040,6 +13179,8 @@
 "art": "person",
 "f": {
 "alter": "37",
+"oeffentlich_art": "Mandat",
+"oeffentlich_rolle": "Wählergemeinschaft Kur und Stadt",
 "ort": [
 "Nesborg"
 ],
@@ -13052,6 +13193,11 @@
 "art": "person",
 "f": {
 "alter": "49",
+"fuehrt": [
+"Dänische Liste"
+],
+"oeffentlich_art": "Mandat",
+"oeffentlich_rolle": "entscheidet bei knappen Abstimmungen oft mit",
 "ort": [
 "Nesborg"
 ],
@@ -13064,6 +13210,8 @@
 "art": "person",
 "f": {
 "alter": "34",
+"oeffentlich_art": "Mandat",
+"oeffentlich_rolle": "Dänische Liste",
 "ort": [
 "Nesborg"
 ],
@@ -13076,6 +13224,11 @@
 "art": "person",
 "f": {
 "alter": "44",
+"fuehrt": [
+"Dominoliste"
+],
+"oeffentlich_art": "Mandat",
+"oeffentlich_rolle": "veranstaltet Skatrunden im Rathauskeller",
 "ort": [
 "Nesborg"
 ],
@@ -13088,6 +13241,8 @@
 "art": "person",
 "f": {
 "alter": "46",
+"oeffentlich_art": "Verband",
+"oeffentlich_rolle": "Nesborger HV; die Arena ist gebaut, aber nicht abbezahlt",
 "ort": [
 "Nesborg"
 ],
@@ -13100,11 +13255,13 @@
 "art": "person",
 "f": {
 "alter": "57",
+"oeffentlich_art": "Verband",
+"oeffentlich_rolle": "Kurverein; spricht auch für die auswärtigen Mitglieder",
 "ort": [
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Kurverein; vertritt auch die auswärtigen Mitglieder"
+"rolle": "Kurverein; spricht auch für die auswärtigen Mitglieder"
 },
 "name": "Manuela Albrecht"
 },
@@ -13112,6 +13269,8 @@
 "art": "person",
 "f": {
 "alter": "45",
+"oeffentlich_art": "Amt",
+"oeffentlich_rolle": "Leiterin der Rettungswache",
 "ort": [
 "Nesborg"
 ],
@@ -13124,6 +13283,8 @@
 "art": "person",
 "f": {
 "alter": "66",
+"oeffentlich_art": "Verband",
+"oeffentlich_rolle": "Heimatverein; äußert sich zu jedem Bauvorhaben auf der Halbinsel",
 "ort": [
 "Nesborg"
 ],
@@ -19319,6 +19480,8 @@
 ],
 "material": "Backstein",
 "nummer": "R-10",
+"oeffentlich_art": "Betrieb",
+"oeffentlich_rolle": "rund 180 Beschäftigte; liefert Daten zu den Fischbeständen",
 "stil": "Backsteinspeicher, innen modern",
 "stufe": "B",
 "zeit": "Speicher 19. Jahrhundert, Umbau in den 1970er Jahren"

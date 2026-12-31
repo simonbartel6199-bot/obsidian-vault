@@ -71,10 +71,10 @@ class Versorgung:
         return zug(P) + zug(P[::-1])
 
     # ---- Belegte Flächen: 1-m-Raster aller schon gebauten Teile
-    def raster(self):
+    def raster(self, ohne=()):
         self.fest, self.flaeche, self.grund = {}, set(), 0
         for name, _, p, d in self.R.TEILE:
-            if name == "Gelaende" or "Netz" in name or "Publikum" in name: continue
+            if name == "Gelaende" or "Netz" in name or "Publikum" in name or name in ohne: continue
             versiegelt = name in VERSIEGELT
             for i, j, k in d:
                 a, b, c = p[i], p[j], p[k]; hoch = max(a[2], b[2], c[2]) > .35; flach = name in FLACH and not hoch
