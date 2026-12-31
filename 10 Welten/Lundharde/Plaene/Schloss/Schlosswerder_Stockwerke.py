@@ -2,7 +2,7 @@
 """Schlosswerder Stockwerke (Schloss).
 
 Nicht maßstäblich; Blatt 1220 x 700 Einheiten.
-Aus der bisherigen SVG überführt (30.12.2026), Element für Element gleich. Kein Zufall: jeder Lauf erzeugt dieselbe Zeichnung.
+Räume mit Nummern und Liste je Geschoss (31.12.2026). Kein Zufall: jeder Lauf erzeugt dieselbe Zeichnung.
 Nur Python 3; die Zeichenbefehle stehen in ../planlib.py.
 
 Aufruf:  python3 Schlosswerder_Stockwerke.py      schreibt Schlosswerder_Stockwerke.svg neben das Skript
@@ -47,13 +47,15 @@ with p.gruppe('defs'):
         p.flaeche([(253.2, 465.2), (272.7, 375.9), (340.9, 294.7), (450.6, 240.3), (478.5, 226.9), (479.8, 719.5), (390.7, 701.8),
                     (293.8, 628.7), (254.2, 541.7)], fill=P["gruen"], stroke=P["braun3"], stroke_width=1.6)
     with p.gruppe(id='hauptturm'):
-        p.flaeche([(232.6, 484.4), (205.3, 511.6), (166.7, 511.6), (139.4, 484.4), (139.4, 445.8), (166.7, 418.5), (205.3, 418.5),
-                    (232.6, 445.8)], fill=P["braun4"], stroke=P["braun_dunkel"], stroke_width=3)
-        p.flaeche([(212.9, 476.2), (197.1, 492.0), (174.9, 492.0), (159.1, 476.2), (159.1, 453.9), (174.9, 438.2), (197.1, 438.2),
-                    (212.9, 453.9)], fill='none', stroke=P["braun_dunkel"], stroke_width=1.6)
+        p.flaeche([(250.6, 413.4), (223.3, 440.6), (184.7, 440.6), (157.4, 413.4), (157.4, 374.8), (184.7, 347.5), (223.3, 347.5),
+                    (250.6, 374.8)], fill=P["braun4"], stroke=P["braun_dunkel"], stroke_width=3)
+        p.flaeche([(230.9, 405.2), (215.1, 421.0), (192.9, 421.0), (177.1, 405.2), (177.1, 382.9), (192.9, 367.2), (215.1, 367.2),
+                    (230.9, 382.9)], fill='none', stroke=P["braun_dunkel"], stroke_width=1.6)
+    with p.gruppe(id='torbau'):
+        p.flaeche([(163.6, 436.8), (258.8, 436.8), (258.8, 504.0), (163.6, 504.0)], fill=P["braun4"], stroke=P["braun_dunkel"], stroke_width=2.5)
     with p.gruppe(id='rundturm'):
         p.zeichen('circle', r=16.5, fill=P["braun5"], stroke=P["braun_dunkel2"], stroke_width=2.5)
-p.zeichen('style', '\n.panel-bg{fill:#1e4f7a}\n.wave{fill:none;stroke:#2f6b9e;stroke-width:1.2;opacity:0.28}\n.panel-title{font-family:Helvetica,Arial,sans-serif;font-size:19px;font-weight:bold;fill:#f4f1ea;text-anchor:middle}\n.panel-sub{font-family:Helvetica,Arial,sans-serif;font-size:11px;fill:#cfe0ee;text-anchor:middle}\n.lbl{font-family:Helvetica,Arial,sans-serif;font-size:11px;font-weight:bold;fill:#2a2622;text-anchor:middle}\n.lbl-sm{font-family:Helvetica,Arial,sans-serif;font-size:9px;fill:#3a352c;text-anchor:middle}\n.offen{font-family:Helvetica,Arial,sans-serif;font-size:11px;font-style:italic;fill:#6a625a;text-anchor:middle}\n')
+p.zeichen('style', '\n.panel-bg{fill:#1e4f7a}\n.wave{fill:none;stroke:#2f6b9e;stroke-width:1.2;opacity:0.28}\n.panel-title{font-family:Helvetica,Arial,sans-serif;font-size:19px;font-weight:bold;fill:#f4f1ea;text-anchor:middle}\n.panel-sub{font-family:Helvetica,Arial,sans-serif;font-size:11px;fill:#cfe0ee;text-anchor:middle}\n.lbl{font-family:Helvetica,Arial,sans-serif;font-size:11px;font-weight:bold;fill:#2a2622;text-anchor:middle}\n.lbl-sm{font-family:Helvetica,Arial,sans-serif;font-size:9px;fill:#3a352c;text-anchor:middle}\n.liste{font-family:Helvetica,Arial,sans-serif;font-size:13px;fill:#f4f1ea;text-anchor:start}\n.offen{font-family:Helvetica,Arial,sans-serif;font-size:11px;font-style:italic;fill:#6a625a;text-anchor:middle}\n')
 
 # 4 PANELE, JE 590x340, SKALA 0.47x DES ORIGINALS
 p.ebene('4 PANELE, JE 590x340, SKALA 0.47x DES ORIGINALS')
@@ -91,6 +93,8 @@ with p.gruppe(transform='translate(10,10)'):
         p.rechteck(6.8, 450.2, 156.8, 40.4, fill=P["blau"], fill_opacity=0.55, stroke=P["blau_dunkel"], stroke_width=1.5)
         p.rechteck(258.8, 450.2, 33.6, 40.4, fill=P["blau"], fill_opacity=0.65, stroke=P["blau_dunkel"], stroke_width=1.5)
         p.zeichen('use', href='#hauptturm')
+        p.zeichen('use', href='#torbau')
+        p.rechteck(163.6, 450.2, 95.2, 40.4, fill=P["blau"], fill_opacity=0.65)
         p.zeichen('use', href='#rundturm', x=229.5, y=324.4)
         p.zeichen('use', href='#rundturm', x=338.1, y=227.5)
         p.zeichen('use', href='#rundturm', x=478.5, y=179.1)
@@ -109,21 +113,27 @@ with p.gruppe(transform='translate(10,10)'):
         # Kapellenzugang
         p.ebene('Kapellenzugang')
         p.zeichen('polygon', points='368.6,285.0 419.0,259.8 444.2,310.2 393.8,335.4', fill=P["blau_hell"], stroke=P["braun_dunkel2"], stroke_width=2, stroke_dasharray='6,5')
-    p.text(295, 26, 'ERDGESCHOSS', class_='panel-title')
-    p.text(295, 42, 'Wirtschaft, Zugänge, Durchfahrt', class_='panel-sub')
-    p.text(112, 192, 'Einfahrt mit dem Boot', class_='lbl-sm', fill=P["grau_hell"])
-    p.text(205, 211, 'Becken', class_='lbl-sm', fill=P["grau_hell"])
-    p.text(150, 147, 'Hauptturm', class_='lbl', fill=P["grau_hell"])
-    for x, y, t in (
-            (145, 230, 'Pförtnerraum'), (180, 105, 'Sakristei'), (230, 55, 'Küche'),
+    p.text(440, 60, 'ERDGESCHOSS', class_='panel-title')
+    p.text(440, 78, 'Wirtschaft, Zugänge, Durchfahrt', class_='panel-sub')
+    for n, x, y, t in (
+            (1, 134.3, 213.8, 'Pförtnerraum'),
+            (2, 171.0, 101.0, 'Sakristei'),
+            (3, 232.1, 64.3, 'Küche'),
+            (4, 262.6, 260.8, 'Anrichte und Serviceküche'),
+            (5, 232.6, 182.3, 'Gartensaal hinter offener Arkade'),
+            (6, 185.1, 286.2, 'Vorratskammern und Waschküche'),
+            (7, 170.5, 229.8, 'Wirtschaftshof'),
+            (8, 220.8, 99.6, 'Zugang zur Schlosskapelle'),
+            (9, 157.8, 180.9, 'Rundbogentor, Durchfahrt, Becken'),
     ):
-        p.text(x, y, t, class_='lbl-sm', fill=P["grau_dunkel"])
-    p.text(215, 292, 'Wirtschaftshof', class_='lbl-sm', fill=P["grau_hell"])
-    p.text(215, 304, 'Vorrat, Waschküche', class_='lbl-sm', fill=P["grau_dunkel"])
-    p.text(245, 130, 'Kapellenzugang', class_='lbl-sm', fill=P["grau_hell"])
-    p.text(245, 230, 'Gartensaal', class_='lbl', fill=P["grau_dunkel"])
-    p.text(245, 244, 'offene Arkade', class_='lbl-sm', fill=P["grau_dunkel"])
-    p.text(245, 258, 'Anrichte/Serviceküche', class_='lbl-sm', fill=P["grau_dunkel"])
+        p.kreis(x, y, 8, fill=P["grau_hell"], stroke=P["grau_dunkel"], stroke_width=1)
+        p.text(x, y + 3.5, str(n), class_='lbl', fill=P["grau_dunkel"])
+        p.kreis(318, 96 + 22 * n, 8, fill=P["grau_hell"], stroke=P["grau_dunkel"], stroke_width=1)
+        p.text(318, 99.5 + 22 * n, str(n), class_='lbl', fill=P["grau_dunkel"])
+        p.text(334, 100 + 22 * n, t, class_='liste')
+    p.text(126, 144, 'Haupt-', class_='lbl-sm')
+    p.text(126, 154, 'turm', class_='lbl-sm')
+
 
 # PANEL: 1. OBERGESCHOSS
 p.ebene('PANEL: 1. OBERGESCHOSS')
@@ -141,6 +151,7 @@ with p.gruppe(transform='translate(620,10)'):
         p.zeichen('use', href='#wing-outer')
         p.zeichen('use', href='#wing-inner', fill=P["creme2"])
         p.zeichen('use', href='#hauptturm')
+        p.zeichen('use', href='#torbau')
         p.zeichen('use', href='#rundturm', x=229.5, y=324.4)
         p.zeichen('use', href='#rundturm', x=338.1, y=227.5)
         p.zeichen('use', href='#rundturm', x=478.5, y=179.1)
@@ -159,18 +170,24 @@ with p.gruppe(transform='translate(620,10)'):
         # Wirtschaftshof Obergeschoss = Verwaltung
         p.ebene('Wirtschaftshof Obergeschoss = Verwaltung')
         p.zeichen('polygon', points='257.7,549.4 290.2,621.0 341.1,598.1 309.2,526.4', fill=P["braun"], stroke=P["braun_dunkel2"], stroke_width=2, stroke_dasharray='6,5')
-    p.text(295, 26, '1. OBERGESCHOSS', class_='panel-title')
-    p.text(295, 42, 'Hauptgeschoss — die repräsentativen Räume', class_='panel-sub')
-    p.text(150, 147, 'Hauptturm', class_='lbl', fill=P["grau_hell"])
-    p.text(150, 230, 'Empfangssalon', class_='lbl-sm', fill=P["grau_dunkel"])
-    p.text(230, 55, 'Ahnengalerie', class_='lbl-sm', fill=P["grau_dunkel"])
-    p.text(245, 230, 'PRUNKSAAL', class_='lbl', fill=P["grau_dunkel"])
-    p.text(245, 244, '17 × 36 m', class_='lbl-sm', fill=P["grau_dunkel"])
-    p.text(245, 130, 'Schlosskapelle', class_='lbl', fill=P["grau_dunkel"])
-    p.text(215, 292, 'Verwaltung/Technik', class_='lbl-sm', fill=P["grau_hell"])
-    p.text(150, 270, 'Speisesaal', class_='lbl-sm', fill=P["grau_dunkel"])
-    p.text(90, 80, 'noch offen', class_='offen', fill=P["grau_hell"])
-    p.text(90, 330, 'noch offen', class_='offen', fill=P["grau_hell"])
+    p.text(440, 60, '1. OBERGESCHOSS', class_='panel-title')
+    p.text(440, 78, 'die repräsentativen Räume', class_='panel-sub')
+    for n, x, y, t in (
+            (1, 134.3, 213.8, 'Empfangssalon'),
+            (2, 232.1, 64.3, 'Ahnengalerie'),
+            (3, 232.6, 182.3, 'Prunksaal, 17 × 36 m'),
+            (4, 185.1, 286.2, 'Speisesaal'),
+            (5, 170.5, 229.8, 'Technik und Verwaltung des Museums'),
+            (6, 220.8, 99.6, 'Schlosskapelle'),
+    ):
+        p.kreis(x, y, 8, fill=P["grau_hell"], stroke=P["grau_dunkel"], stroke_width=1)
+        p.text(x, y + 3.5, str(n), class_='lbl', fill=P["grau_dunkel"])
+        p.kreis(318, 96 + 22 * n, 8, fill=P["grau_hell"], stroke=P["grau_dunkel"], stroke_width=1)
+        p.text(318, 99.5 + 22 * n, str(n), class_='lbl', fill=P["grau_dunkel"])
+        p.text(334, 100 + 22 * n, t, class_='liste')
+    p.text(126, 144, 'Haupt-', class_='lbl-sm')
+    p.text(126, 154, 'turm', class_='lbl-sm')
+
 
 # PANEL: 2. OBERGESCHOSS
 p.ebene('PANEL: 2. OBERGESCHOSS')
@@ -188,6 +205,7 @@ with p.gruppe(transform='translate(10,360)'):
         p.zeichen('use', href='#wing-outer')
         p.zeichen('use', href='#wing-inner', fill=P["blau_hell2"])
         p.zeichen('use', href='#hauptturm')
+        p.zeichen('use', href='#torbau')
         p.zeichen('use', href='#rundturm', x=229.5, y=324.4)
         p.zeichen('use', href='#rundturm', x=338.1, y=227.5)
         p.zeichen('use', href='#rundturm', x=478.5, y=179.1)
@@ -202,17 +220,23 @@ with p.gruppe(transform='translate(10,360)'):
         # Kapellenempore
         p.ebene('Kapellenempore')
         p.zeichen('polygon', points='368.6,285.0 419.0,259.8 444.2,310.2 393.8,335.4', fill=P["blau_hell"], fill_opacity=0.6, stroke=P["braun_dunkel"], stroke_width=2.5)
-    p.text(295, 26, '2. OBERGESCHOSS', class_='panel-title')
-    p.text(295, 42, 'Wohngeschoss — sieben Bewohner', class_='panel-sub')
-    p.text(150, 147, 'Hauptturm', class_='lbl', fill=P["grau_hell"])
-    for x, y, t in (
-            (150, 230, 'Wilhelm & Elisabeth'), (230, 55, 'Konstantin & Isabelle'), (245, 228, 'Prunksaal'),
-            (245, 240, '(oberer Teil)'), (245, 130, 'Kapellen-Empore'), (150, 270, 'Antonia, Ferdinand,'),
-            (150, 282, 'Eliana, Leopold'),
+    p.text(440, 60, '2. OBERGESCHOSS', class_='panel-title')
+    p.text(440, 78, 'Wohngeschoss, acht Bewohner', class_='panel-sub')
+    for n, x, y, t in (
+            (1, 134.3, 213.8, 'Wilhelm und Elisabeth'),
+            (2, 232.1, 64.3, 'Konstantin und Isabelle'),
+            (3, 232.6, 182.3, 'Prunksaal, oberer Teil'),
+            (4, 185.1, 286.2, 'Antonia, Ferdinand, Eliana, Leopold'),
+            (5, 220.8, 99.6, 'Empore der Schlosskapelle'),
     ):
-        p.text(x, y, t, class_='lbl-sm', fill=P["grau_dunkel"])
-    p.text(90, 80, 'alle acht Bewohner untergebracht', class_='offen', fill=P["grau_hell"])
-    p.text(90, 330, ' ', class_='offen', fill=P["grau_hell"])
+        p.kreis(x, y, 8, fill=P["grau_hell"], stroke=P["grau_dunkel"], stroke_width=1)
+        p.text(x, y + 3.5, str(n), class_='lbl', fill=P["grau_dunkel"])
+        p.kreis(318, 96 + 22 * n, 8, fill=P["grau_hell"], stroke=P["grau_dunkel"], stroke_width=1)
+        p.text(318, 99.5 + 22 * n, str(n), class_='lbl', fill=P["grau_dunkel"])
+        p.text(334, 100 + 22 * n, t, class_='liste')
+    p.text(126, 144, 'Haupt-', class_='lbl-sm')
+    p.text(126, 154, 'turm', class_='lbl-sm')
+
 
 # PANEL: DACHGESCHOSS
 p.ebene('PANEL: DACHGESCHOSS')
@@ -230,16 +254,30 @@ with p.gruppe(transform='translate(620,360)'):
         p.zeichen('use', href='#wing-outer')
         p.zeichen('use', href='#wing-inner', fill=P["creme3"])
         p.zeichen('use', href='#hauptturm')
+        p.zeichen('use', href='#torbau')
         p.zeichen('use', href='#rundturm', x=229.5, y=324.4)
         p.zeichen('use', href='#rundturm', x=338.1, y=227.5)
         p.zeichen('use', href='#rundturm', x=478.5, y=179.1)
         p.zeichen('use', href='#rundturm', x=402.7, y=767.9)
         p.zeichen('use', href='#rundturm', x=272.7, y=692.4)
         p.zeichen('use', href='#rundturm', x=202.1, y=584.2)
-    p.text(295, 26, 'DACHGESCHOSS', class_='panel-title')
-    p.text(295, 42, 'Speicher, durchgehend', class_='panel-sub')
-    p.text(150, 147, 'Hauptturm', class_='lbl', fill=P["grau_hell"])
-    p.text(240, 190, 'Speicher, durchgehend', class_='offen', fill=P["grau_dunkel"])
+    p.text(440, 60, 'DACHGESCHOSS', class_='panel-title')
+    p.text(440, 78, 'vier Speicher und das Gästezimmer', class_='panel-sub')
+    for n, x, y, t in (
+            (1, 134.3, 213.8, 'Gästezimmer'),
+            (2, 171.0, 101.0, 'Speicher, Gewänder und Möbel'),
+            (3, 232.1, 64.3, 'Speicher, Archiv des Anwesens'),
+            (4, 262.6, 260.8, 'Speicher, Stühle und Dekoration'),
+            (5, 185.1, 286.2, 'Speicher, Spielzeug und Schulhefte'),
+    ):
+        p.kreis(x, y, 8, fill=P["grau_hell"], stroke=P["grau_dunkel"], stroke_width=1)
+        p.text(x, y + 3.5, str(n), class_='lbl', fill=P["grau_dunkel"])
+        p.kreis(318, 96 + 22 * n, 8, fill=P["grau_hell"], stroke=P["grau_dunkel"], stroke_width=1)
+        p.text(318, 99.5 + 22 * n, str(n), class_='lbl', fill=P["grau_dunkel"])
+        p.text(334, 100 + 22 * n, t, class_='liste')
+    p.text(126, 144, 'Haupt-', class_='lbl-sm')
+    p.text(126, 154, 'turm', class_='lbl-sm')
+
 
 # Fußzeile
 p.ebene('Fußzeile')
