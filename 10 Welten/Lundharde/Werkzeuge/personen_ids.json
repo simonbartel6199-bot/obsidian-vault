@@ -6531,7 +6531,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Tochter Mareike.md",
    "geburtsjahr": 1997,
    "zeit": null,
-   "status": "aktiv"
+   "status": "verwaist",
+   "verwaist_seit": "2026-12-31"
   },
   {
    "id": "LU-P-00664",
@@ -10269,7 +10270,7 @@
    "geburtsjahr": 1997,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "angestellte Tierärztin in der Praxis Conda"
+   "rolle": "angestellte Tierärztin in der Praxis Conda; Tochter"
   }
  ],
  "stand": "2026-12-31"

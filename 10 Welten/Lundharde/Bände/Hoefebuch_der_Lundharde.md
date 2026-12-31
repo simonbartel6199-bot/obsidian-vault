@@ -39,7 +39,7 @@ Adresse: **Nordermarsch 1** Wohnhaus, **2** Altenteil · Karte: [[10 Welten/Lund
 
 **Windpark Geestrücken.** Auf dem Geestrücken stehen **Windräder der Genossenschaft**, an der der Hof beteiligt ist — die Pacht ist ein verlässlicher Nebenerlös, der nicht vom Wetter der Saison abhängt.
 
-**Die Leute.** **Thies Brodersen (58)** führt den Hof, übernommen vom Vater. Seine Frau **Gisa Brodersen (55)** arbeitet halbtags an der Sandschule in Nesborg und pendelt achtzehn Kilometer. Tochter **Mareike (29)** wohnt in Nesborg, arbeitet als angestellte Tierärztin in der Praxis Conda in Reetum und kommt an den Wochenenden; ob sie übernimmt, steht nicht fest. **Fiete Carstensen (34)**, angestellt, wohnt im ausgebauten Altenteil.
+**Die Leute.** **Thies Brodersen (58)** führt den Hof, übernommen vom Vater. Seine Frau **Gisa Brodersen (55)** arbeitet halbtags an der Sandschule in Nesborg und pendelt achtzehn Kilometer. Tochter **Mareike Brodersen (29)** wohnt in Nesborg, arbeitet als angestellte Tierärztin in der Praxis Conda in Reetum und kommt an den Wochenenden; ob sie übernimmt, steht nicht fest. **Fiete Carstensen (34)**, angestellt, wohnt im ausgebauten Altenteil.
 
 **Was den Hof ausmacht.** Die Abgeschiedenheit ist kein Nachteil, sondern der Grund für die Betriebsform. Mutterkühe brauchen keine Anbindung, sondern Fläche.
 

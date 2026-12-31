@@ -12031,10 +12031,10 @@
   "art": "text"
  },
  {
-  "name": "Tochter Mareike",
+  "name": "Mareike Brodersen",
   "alter": 29,
-  "rolle": "",
-  "text": "Tochter Mareike (29) wohnt in Nesborg, arbeitet als angestellte Tierärztin in der Praxis Conda in Reetum und kommt an den Wochenenden; ob sie übernimmt, steht nicht fest.",
+  "rolle": "Tochter",
+  "text": "Tochter Mareike Brodersen (29) wohnt in Nesborg, arbeitet als angestellte Tierärztin in der Praxis Conda in Reetum und kommt an den Wochenenden; ob sie übernimmt, steht nicht fest.",
   "band": "Hoefebuch_der_Lundharde",
   "abschnitt": "Hof 12 · Nordermarsch",
   "kopf": [
