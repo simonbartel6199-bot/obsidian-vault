@@ -36,6 +36,7 @@ dokumentart: kanon
 | Sinéad Farrell ↔ Tabea Reinhardt | Allerseelen an den Pestgräbern: Farrell verkauft die Lichter und stellt das erste an Eannas Grab, Reinhardt hält die Andacht |
 | Jonte Kühn → Falko Burkhardt | Lehrling in seiner Bäckerei; rollt im Advent die Stollen |
 | Rhian Llewellyn ↔ Laurie Atkinson | wissen beide, was im Viertel los ist; Atkinson verrät weniger |
+| Jean-Claude Riordan → Falko Burkhardt | holt bei ihm jeden Morgen als Erstes das Brot vom Vortag für seinen Pferdeanhänger ab |
 | Nick Olaus → Rhian Llewellyn | war Postbote, bis ihr Dorfladen die Post übernahm |
 
 ### 2.2 · Am Aubry-Ring
@@ -88,6 +89,7 @@ dokumentart: kanon
 
 | Verbindung | Grund |
 |---|---|
+| Simon Bartel → Jean-Claude Riordan | kauft auf der Kehrrunde jeden Tag bei ihm Brot von gestern |
 | Cédric Gagné → Stuart Paterson | kauft seine Lämmer bei ihm |
 | Cédric Gagné → Delyth Robertson | kauft seine Zicklein bei ihr |
 | Falko Burkhardt → Pascale Robichaud | hält im Café den Tisch am Fenster für die Älteren aus ihrem Pflegeheim frei |
@@ -204,7 +206,7 @@ dokumentart: kanon
 
 ### Der Eannaplatz
 
-Éamonn Kearney, Tabea Reinhardt, Alistair Cameron, Falko Burkhardt, Jonte Kühn, Rhian Llewellyn und Laurie Atkinson. Kearney läutet die kleine Glocke im Rautenturm, Reinhardt predigt in der kleinsten Kirche der Stadt, und nach dem Gottesdienst gehen alle zu Cameron. Burkhardt backt Roggenbrot, Kühn steht um vier mit ihm in der Backstube. Llewellyn führt den Laden mit Post, Zeitung und Lotto und bestellt, was fehlt, bis zum nächsten Tag; Atkinson weiß fast so viel wie sie und verrät weniger.
+Éamonn Kearney, Tabea Reinhardt, Alistair Cameron, Falko Burkhardt, Jonte Kühn, Jean-Claude Riordan, Rhian Llewellyn und Laurie Atkinson. Kearney läutet die kleine Glocke im Rautenturm, Reinhardt predigt in der kleinsten Kirche der Stadt, und nach dem Gottesdienst gehen alle zu Cameron. Burkhardt backt Roggenbrot, Kühn steht um vier mit ihm in der Backstube, und Riordan holt ab, was am Vortag übrig blieb. Llewellyn führt den Laden mit Post, Zeitung und Lotto und bestellt, was fehlt, bis zum nächsten Tag; Atkinson weiß fast so viel wie sie und verrät weniger.
 
 ### Allerseelen
 

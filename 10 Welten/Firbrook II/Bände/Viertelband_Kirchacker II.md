@@ -380,7 +380,7 @@ Der **Rettungsdienst** kommt aus Klosterbrunn, der **Katastrophenschutz** mit de
 - **Metzgerei** gegenüber; **Cédric Gagné**, 45, verkauft Fleisch und Wurst von den Höfen am Rand, an Spieltagen die Bratwürste für die Stände vor dem Stadion.
 - **Dorfladen**; **Rhian Llewellyn**, 52, führt den Laden mit dem breiten Sortiment, Post, Zeitung und Lotto, und bestellt, was fehlt, bis zum nächsten Tag.
 - **Wirtshaus**; **Alistair Cameron**, 58, zapft das Bier der Klosterbrauerei, kocht Zicklein und Lamm von den Weiden des Viertels; am Stammtisch sitzen die Feuerwehrleute nach der Übung. Ab 11 Uhr, montags Ruhetag.
-- **Brot von gestern** *(Entwurf)*, ein alter Pferdeanhänger am Rand des Platzes; verkauft zum halben Preis, was in den Bäckereien der Stadt am Vortag liegen geblieben ist. Montags bis samstags ab 7 Uhr, bis der Anhänger leer ist.
+- **Brot von gestern**, ein alter Pferdeanhänger am Rand des Platzes; **Jean-Claude Riordan**, 66, verkauft zum halben Preis, was in den Bäckereien der Stadt am Vortag liegen geblieben ist. Montags bis samstags ab 7 Uhr, bis der Anhänger leer ist.
 - **Friseur**; **Laurie Atkinson**, 33, schneidet im Erdgeschoss eines Fachwerkhauses und geht einmal in der Woche ins Pflegeheim.
 
 ### Am Kirchhof
@@ -556,6 +556,7 @@ Die Menschen von Kirchacker stehen im **Buch der Menschen Firbrooks**, Abschnitt
 
 | Wo | Person, Rolle |
 |---|---|
+| Eannaplatz und Feldkirche | Jean-Claude Riordan (66), Brot von gestern |
 | Eannaplatz und Feldkirche | Éamonn Kearney (64), Küster der Feldkirche |
 | Eannaplatz und Feldkirche | Nick Olaus (61), Rentner |
 | Eannaplatz und Feldkirche | Alistair Cameron (58), Wirtshaus am Eannaplatz |

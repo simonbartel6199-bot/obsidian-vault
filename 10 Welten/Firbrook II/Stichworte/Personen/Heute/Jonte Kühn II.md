@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt in der Jugend des Fußballvereins und schläft vor Spieltagen schlecht
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Cédric Gagné II|Cédric Gagné]] · [[Falko Burkhardt II|Falko Burkhardt]] · [[Eannaplatz II|Eannaplatz]]
+- [[Kirchacker II|Kirchacker]] · [[Cédric Gagné II|Cédric Gagné]] · [[Falko Burkhardt II|Falko Burkhardt]] · [[Jean-Claude Riordan II|Jean-Claude Riordan]] · [[Eannaplatz II|Eannaplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Eannaplatz und Feldkirche|Buch_der_Menschen_Firbrook › Eannaplatz und Feldkirche]]

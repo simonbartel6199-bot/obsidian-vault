@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit Ständen auf dem Weihnachtsmarkt der Stadt und auf dem Adventsmarkt auf der Festwiese
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Cédric Gagné II|Cédric Gagné]] · [[Jonte Kühn II|Jonte Kühn]] · [[Pascale Robichaud II|Pascale Robichaud]] · [[Eannaplatz II|Eannaplatz]] · [[Weihnachtsmarkt der Stadt II|Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Kirchacker II|Kirchacker]] · [[Cédric Gagné II|Cédric Gagné]] · [[Jean-Claude Riordan II|Jean-Claude Riordan]] · [[Jonte Kühn II|Jonte Kühn]] · [[Pascale Robichaud II|Pascale Robichaud]] · [[Eannaplatz II|Eannaplatz]] · [[Weihnachtsmarkt der Stadt II|Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Eannaplatz und Feldkirche|Buch_der_Menschen_Firbrook › Eannaplatz und Feldkirche]]
