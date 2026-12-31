@@ -2127,13 +2127,6 @@
 },
 "name": "Erntefest der Kleingärtner"
 },
-"LU-F-00024": {
-"art": "fest",
-"f": {
-"wann": "Letztes Augustwochenende"
-},
-"name": "Erntefest"
-},
 "LU-F-00025": {
 "art": "fest",
 "f": {
@@ -2368,7 +2361,7 @@
 "LU-F-00058": {
 "art": "fest",
 "f": {
-"wann": "Parallel"
+"wann": "Adventswochenenden"
 },
 "name": "Kunsthandwerkermarkt"
 },
@@ -2585,7 +2578,7 @@
 "LU-F-00089": {
 "art": "fest",
 "f": {
-"wann": "Beweglich"
+"wann": "Beweglich, am Jahrestag der letzten schweren Flut"
 },
 "name": "Sturmflutgedenken"
 },
@@ -2693,6 +2686,216 @@
 "wann": "2. Wochenende im Mai"
 },
 "name": "Übung mit den Fachgruppen des THW (Reetum)"
+},
+"LU-F-00105": {
+"art": "fest",
+"f": {
+"wann": "Vor Weihnachten"
+},
+"name": "Adventsfeuer am Kai"
+},
+"LU-F-00106": {
+"art": "fest",
+"f": {
+"wann": "Vor Weihnachten"
+},
+"name": "Adventssingen an der Linde"
+},
+"LU-F-00107": {
+"art": "fest",
+"f": {
+"wann": "Einmal im Jahr"
+},
+"name": "Dorffest (Osterlund)"
+},
+"LU-F-00108": {
+"art": "fest",
+"f": {
+"wann": "Letztes Augustwochenende"
+},
+"name": "Erntefest (Langby)"
+},
+"LU-F-00109": {
+"art": "fest",
+"f": {
+"wann": "Spätsommer"
+},
+"name": "Erntefest (Osterlund)"
+},
+"LU-F-00110": {
+"art": "fest",
+"f": {
+"wann": "Herbst"
+},
+"name": "Erntemahl der Mennoniten"
+},
+"LU-F-00111": {
+"art": "fest",
+"f": {
+"wann": "Einmal im Jahr"
+},
+"name": "Feuerwehrfest (Lundharde)"
+},
+"LU-F-00112": {
+"art": "fest",
+"f": {
+"wann": "Einmal im Jahr"
+},
+"name": "Fischerfest mit Umzug"
+},
+"LU-F-00113": {
+"art": "fest",
+"f": {
+"wann": "Fronleichnam"
+},
+"name": "Fronleichnamsprozession"
+},
+"LU-F-00114": {
+"art": "fest",
+"f": {
+"wann": "Frühsommer"
+},
+"name": "Gemeindewochenende der Freikirche"
+},
+"LU-F-00115": {
+"art": "fest",
+"f": {
+"wann": "Im Januar"
+},
+"name": "Grünkohlabend"
+},
+"LU-F-00116": {
+"art": "fest",
+"f": {
+"wann": "Einmal im Jahr"
+},
+"name": "Konzert von Leuchtfeuer"
+},
+"LU-F-00117": {
+"art": "fest",
+"f": {
+"wann": "24. Dezember, nachmittags"
+},
+"name": "Krippenspiel der Domsingschule"
+},
+"LU-F-00118": {
+"art": "fest",
+"f": {
+"wann": "15. August"
+},
+"name": "Mariä Himmelfahrt"
+},
+"LU-F-00119": {
+"art": "fest",
+"f": {
+"wann": "6. Dezember"
+},
+"name": "Nikolaustag (Lundharde)"
+},
+"LU-F-00120": {
+"art": "fest",
+"f": {
+"wann": "Passionszeit"
+},
+"name": "Passionskonzert der Marienkantorei"
+},
+"LU-F-00121": {
+"art": "fest",
+"f": {
+"wann": "29. Juni"
+},
+"name": "Patronatsfest St. Petri"
+},
+"LU-F-00122": {
+"art": "fest",
+"f": {
+"wann": "23. April"
+},
+"name": "Patrozinium St. Georg"
+},
+"LU-F-00123": {
+"art": "fest",
+"f": {
+"wann": "17. März"
+},
+"name": "Patrozinium St. Gertrud"
+},
+"LU-F-00124": {
+"art": "fest",
+"f": {
+"wann": "25. November"
+},
+"name": "Patrozinium St. Katharinen"
+},
+"LU-F-00125": {
+"art": "fest",
+"f": {
+"wann": "10. August"
+},
+"name": "Patrozinium St. Laurentius"
+},
+"LU-F-00126": {
+"art": "fest",
+"f": {
+"wann": "31. Oktober"
+},
+"name": "Reformationstag"
+},
+"LU-F-00127": {
+"art": "fest",
+"f": {
+"wann": "Frühsommer"
+},
+"name": "Schiffergedenktag"
+},
+"LU-F-00128": {
+"art": "fest",
+"f": {
+"wann": "Einmal im Jahr"
+},
+"name": "Schülerausstellung des Kunstvereins"
+},
+"LU-F-00129": {
+"art": "fest",
+"f": {
+"wann": "Frühjahr"
+},
+"name": "Segen für die Flotte"
+},
+"LU-F-00130": {
+"art": "fest",
+"f": {
+"wann": "Sommer"
+},
+"name": "Strandgottesdienst"
+},
+"LU-F-00131": {
+"art": "fest",
+"f": {
+"wann": "Frühjahr"
+},
+"name": "Strandsäuberung"
+},
+"LU-F-00132": {
+"art": "fest",
+"f": {
+"wann": "24. Dezember"
+},
+"name": "Turmblasen an Heiligabend"
+},
+"LU-F-00133": {
+"art": "fest",
+"f": {
+"wann": "Einmal im Monat"
+},
+"name": "Vereinsabend des Hollandschen Krings"
+},
+"LU-F-00134": {
+"art": "fest",
+"f": {
+"wann": "Frühjahr und Herbst"
+},
+"name": "Vogelzählungen"
 },
 "LU-FZ-00001": {
 "art": "fahrzeug",
@@ -18949,31 +19152,31 @@
 "LU-T-00001": {
 "art": "termin",
 "f": {
-"ort": "Markt; Höfe aus dem Umland, Gärtnereien, Imker",
-"regel": "mittwochs und samstags, 7 bis 13 Uhr"
+"ort": "Markt",
+"regel": "Mittwochs und samstags, 7 bis 13 Uhr"
 },
 "name": "Wochenmarkt"
 },
 "LU-T-00002": {
 "art": "termin",
 "f": {
-"ort": "Hafenstraße am Kai; direkt von den Booten",
-"regel": "täglich, solange die Boote draußen waren"
+"ort": "Hafenstraße am Kai",
+"regel": "Täglich, solange die Boote draußen waren"
 },
 "name": "Fischmarkt"
 },
 "LU-T-00003": {
 "art": "termin",
 "f": {
-"ort": "Mühlenviertel; Hilke Domeyer mahlt, Besucher dürfen zusehen",
-"regel": "freitags und samstags"
+"ort": "Mühlenviertel",
+"regel": "Freitags und samstags"
 },
 "name": "Mahltage der Jürgensmühle"
 },
 "LU-T-00004": {
 "art": "termin",
 "f": {
-"ort": "Markt und Bahnhofsvorplatz; privat, keine Händler",
+"ort": "Markt und Bahnhofsvorplatz",
 "regel": "1. Samstag im Monat, März bis Oktober"
 },
 "name": "Flohmarkt"
@@ -18981,47 +19184,47 @@
 "LU-T-00005": {
 "art": "termin",
 "f": {
-"ort": "Bahnhof nach Langby und zurück, drei Fahrten am Tag",
-"regel": "sonntags von Ostern bis Ende Oktober"
+"ort": "Bahnhof",
+"regel": "Sonntags von Ostern bis Ende Oktober"
 },
 "name": "Museumsfahrten des Eisenbahnvereins"
 },
 "LU-T-00006": {
 "art": "termin",
 "f": {
-"ort": "wechselnde Wohnzimmer; ohne Rechtsform",
-"regel": "jeden zweiten Donnerstag"
+"ort": "wechselnde Wohnzimmer",
+"regel": "Jeden zweiten Donnerstag"
 },
 "name": "Buchclub"
 },
 "LU-T-00007": {
 "art": "termin",
 "f": {
-"ort": "Rathaus, Ratssaal; öffentlich",
-"regel": "letzter Dienstag im Monat, außer Juli und August"
+"ort": "Rathaus, Ratssaal",
+"regel": "Letzter Dienstag im Monat, außer Juli und August"
 },
 "name": "Ratssitzung"
 },
 "LU-T-00008": {
 "art": "termin",
 "f": {
-"ort": "Rathaus; Moritz Bernstein, ohne Anmeldung",
-"regel": "erster Donnerstag im Monat, 16 bis 18 Uhr"
+"ort": "Rathaus",
+"regel": "Erster Donnerstag im Monat, 16 bis 18 Uhr"
 },
 "name": "Bürgersprechstunde des Bürgermeisters"
 },
 "LU-T-00009": {
 "art": "termin",
 "f": {
-"ort": "Feuerwache; Zug 1 montags, Zug 2 dienstags, Zug 3 mittwochs, Zug 4 donnerstags",
-"regel": "jeder Zug wöchentlich"
+"ort": "Feuerwache",
+"regel": "Jeder Zug wöchentlich"
 },
 "name": "Übungsdienste der vier Löschzüge"
 },
 "LU-T-00010": {
 "art": "termin",
 "f": {
-"ort": "Reetum und Umgebung; 1. Samstag Gefahrstoffzug und Wasserrettungszug, 2. Samstag TH-Zug und Waldbrandzug — getrennt, damit kein AB oder Fahrzeug doppelt gebraucht wird. Für ergänzende Löschgruppen steht der ganze Kreis zur Verfügung",
+"ort": "Reetum und Umgebung",
 "regel": "1. und 2. Samstag im Monat"
 },
 "name": "Sonderzug-Übungen"
@@ -19030,832 +19233,126 @@
 "art": "termin",
 "f": {
 "ort": "Unterkunft südlich von Reetum",
-"regel": "mittwochs, alle zwei Wochen in den ungeraden Kalenderwochen ab 19:30 Uhr; 2. Samstag im Monat ab 9 Uhr die Großübung"
+"regel": "Mittwochs, alle zwei Wochen in den ungeraden Kalenderwochen ab 19:30 Uhr"
 },
 "name": "Übungsdienste des THW Kreisverbands"
 },
 "LU-T-00012": {
 "art": "termin",
 "f": {
-"ort": "Wissenschaftshafen; Studierende und Forschende",
-"regel": "unregelmäßig, März bis November"
+"ort": "Wissenschaftshafen",
+"regel": "März bis November, unregelmäßig"
 },
 "name": "Ausfahrten der Hochschulschiffe"
 },
 "LU-T-00013": {
 "art": "termin",
 "f": {
-"ort": "keine Veranstaltung, sondern ein Zustand — die Wehr fährt in dieser Zeit die meisten Einsätze",
+"ort": "Küste und Seeufer",
 "regel": "Oktober bis März"
 },
 "name": "Sturmflutsaison"
 },
-"LU-T-00014": {
-"art": "termin",
-"f": {
-"ort": "Rathaus, Großer Saal; Bürgermeister Moritz Bernstein spricht, danach steht man mit einem Glas herum. Geladen sind Rat, Vereine, Wirtschaft und die Wehrführung.",
-"regel": "1. Sonntag im Januar"
-},
-"name": "Neujahrsempfang der Stadt"
-},
-"LU-T-00015": {
-"art": "termin",
-"f": {
-"ort": "Marienkirche; kurzer Gottesdienst für die Toten des Wiederaufbauwinters nach dem Nesborger Brand. Zwölf Leute kommen, aber es hört nie auf. **Die Namen liegen drüben** — im Brand- und Feuerwehrmuseum Nesborg hängt die Liste.",
-"regel": "Letzter Sonntag im Januar"
-},
-"name": "Gedenken an den Winter 1683/84"
-},
-"LU-T-00016": {
-"art": "termin",
-"f": {
-"ort": [
-"Feuerwache und wechselndes Gelände.",
-"Feuerwache und wechselndes Gelände; die letzte der vier Übungen, bewusst kurz vor Beginn der Sturmflutsaison.",
-"Feuerwache und wechselndes Gelände; gemeinsame Übung von Hauptamt und Freiwilliger Wehr, eine von vieren im Jahr."
-],
-"regel": [
-"2. Wochenende im April",
-"2. Wochenende im Januar",
-"2. Wochenende im Juli",
-"2. Wochenende im Oktober"
-]
-},
-"name": "Hauptamt-Ehrenamt-Übung"
-},
-"LU-T-00017": {
-"art": "termin",
-"f": {
-"ort": "Am Deich vor dem Bardautor, am Jahrestag der letzten schweren Flut. Kranzniederlegung, die Wehr stellt eine Abordnung, danach Erbsensuppe im Gerätehaus.",
-"regel": "Beweglich"
-},
-"name": "Sturmflutgedenken"
-},
-"LU-T-00018": {
-"art": "termin",
-"f": {
-"ort": "Wallgrünzug; mehrere Vereine treten gegeneinander an, danach Grünkohl im Vereinsheim.",
-"regel": "Letzter Samstag im Februar"
-},
-"name": "Boßelturnier der Vereine"
-},
-"LU-T-00019": {
-"art": "termin",
-"f": {
-"ort": "Feuerwache, Schulungsraum; Beförderungen, Ehrungen für 25 und 40 Jahre, Bericht des Wehrführers. Danach bleibt niemand nüchtern.",
-"regel": "2. Samstag im März"
-},
-"name": "Jahreshauptversammlung der Freiwilligen Feuerwehr"
-},
-"LU-T-00020": {
-"art": "termin",
-"f": {
-"ort": "Hochschule für Ozeanografie; die Stadt füllt sich wieder, die Cafés im Kaiviertel merken es zuerst.",
-"regel": "1. Montag im April"
-},
-"name": "Beginn des Sommersemesters"
-},
-"LU-T-00021": {
-"art": "termin",
-"f": {
-"ort": "Bahnhof; beide Dampfloks unter Feuer, die Saison ist eröffnet. Kinder fahren umsonst.",
-"regel": "Beweglich, Ostersonntag"
-},
-"name": "Erste Fahrt des Eisenbahnvereins"
-},
-"LU-T-00022": {
-"art": "termin",
-"f": {
-"ort": "Gemeindehaus St. Gertrud, Nordhörn; statt Gottesdienst ein großes, kostenloses Frühstück für alle, mit kurzer Andacht und Livemusik. Pfarrer Aloys Terbeck lädt ausdrücklich auch Nicht-Mitglieder ein.",
-"regel": "Beweglich, Ostersonntag"
-},
-"name": "Osterfrühstück St. Gertrud"
-},
-"LU-T-00023": {
-"art": "termin",
-"f": {
-"ort": "Marienkirche und Nikolaikirche, in getrennten Gottesdiensten.",
-"regel": "Beweglich, Sonntag nach Ostern"
-},
-"name": "Konfirmationen"
-},
-"LU-T-00024": {
-"art": "termin",
-"f": {
-"ort": "Yachthafen; die Boote kommen ins Wasser, danach Grillen am Steg.",
-"regel": "3. Samstag im April"
-},
-"name": "Ansegeln des Segelclubs"
-},
-"LU-T-00025": {
-"art": "termin",
-"f": {
-"ort": "Markt und Rathaus; Reetum feiert die Verleihung des Stadtrechts. Umzug der Vereine, Ansprache von der Rathaustreppe, Marktstände bis in den Abend.",
-"regel": "Letztes Aprilwochenende"
-},
-"name": "Stadtrechtstag"
-},
-"LU-T-00026": {
-"art": "termin",
-"f": {
-"ort": "Marienkirche und Kirchplatz; ältestes Fest der Stadt, drei Tage, mit Karussell für die Kinder und Bierzelt auf dem Markt.",
-"regel": "Beweglich, Pfingstwochenende"
-},
-"name": "Kirchweih"
-},
-"LU-T-00027": {
-"art": "termin",
-"f": {
-"ort": "Wallstadion; letztes Heimspiel, danach wird der Rasen bis August in Ruhe gelassen.",
-"regel": "Letzter Sonntag im Mai"
-},
-"name": "Saisonende des Reetumer SV 1904"
-},
-"LU-T-00028": {
-"art": "termin",
-"f": {
-"ort": "Feuerwache und Übungsgelände; einmal im Jahr trainieren Feuerwehr und THW-Kreisverband gemeinsam.",
-"regel": "2. Wochenende im Mai"
-},
-"name": "Übung mit den Fachgruppen des THW"
-},
-"LU-T-00029": {
-"art": "termin",
-"f": {
-"ort": "Barockgarten; Konzertreihe der Familie von Ehrenfeld, offen für alle, Tickets erforderlich.",
-"regel": "3. Sonntag im Mai"
-},
-"name": "Frühjahrskonzert auf Schloßwerder"
-},
-"LU-T-00030": {
-"art": "termin",
-"f": {
-"ort": "Strand unterhalb der Promenade; die *Dansk Forening Reetum* zündet das Feuer, gesungen wird auf Dänisch. Kommen darf jeder, und es kommen mehr Deutsche als Dänen.",
-"regel": "23. Juni"
-},
-"name": "Sankt-Hans-Abend"
-},
-"LU-T-00031": {
-"art": "termin",
-"f": {
-"ort": "Lundsee vor dem Yachthafen; offene Klassen, Startschuss um zehn.",
-"regel": "2. Sonntag im Juni"
-},
-"name": "Regatta des Segelclubs"
-},
-"LU-T-00032": {
-"art": "termin",
-"f": {
-"ort": "Feuerwache und wechselndes Szenario; komplexe Lage über beide Städte, einmal im Jahr. Alle Löschzüge, Hauptamt und die Sonderzüge sind beteiligt.",
-"regel": "4. Wochenende im Juni"
-},
-"name": "Jahreshauptübung"
-},
-"LU-T-00033": {
-"art": "termin",
-"f": {
-"ort": "Wallstadion und Turnhalle; Wettkämpfe für alle Altersklassen, abends Tanz in der Halle.",
-"regel": "1. Wochenende im Juli"
-},
-"name": "Sportfest der Turnerschaft"
-},
-"LU-T-00034": {
-"art": "termin",
-"f": {
-"ort": "Hochschule, großer Hörsaal im Speicher; Zeugnisübergabe, danach Empfang am Kai. Die Familien reisen dafür aus dem ganzen Bundesgebiet an, und die Hotels der Stadt sind an diesem Wochenende voll.",
-"regel": "Letzter Freitag im Juli"
-},
-"name": "Absolventenfeier"
-},
-"LU-T-00035": {
-"art": "termin",
-"f": {
-"ort": "alle Museen der Stadt bis Mitternacht geöffnet; der Denkmalschutzverein öffnet den Turm, der sonst zu ist.",
-"regel": "3. Samstag im Juli"
-},
-"name": "Nacht der Museen"
-},
-"LU-T-00036": {
-"art": "termin",
-"f": {
-"ort": "Nesborg-Arena; das einzige kreisweite Musikfest, Reetumer Bands (Leuchtfeuer) und die Marienkantorei sind regelmäßig dabei.",
-"regel": "4. Samstag im Juli"
-},
-"name": "Lundharde Live"
-},
-"LU-T-00037": {
-"art": "termin",
-"f": {
-"ort": "Wallstadion.",
-"regel": "1. Samstag im August"
-},
-"name": "Saisonstart des Reetumer SV 1904"
-},
-"LU-T-00038": {
-"art": "termin",
-"f": {
-"ort": "Feuerwache und Hof; Fahrzeugschau, Vorführungen, Kinderlöschen, Bewirtung durch den Feuerwehrverein. Das größte Fest der Wehr und die einzige Gelegenheit, die Fahrzeuge von innen zu sehen.",
-"regel": "2. Wochenende im August"
-},
-"name": "Feuerwehrfest und Tag der offenen Wache"
-},
-"LU-T-00039": {
-"art": "termin",
-"f": {
-"ort": "Lundsee zwischen Reetum und Nesborg; Achter quer über den See gegen den Ruderclub Nesborg. Start und Ziel wechseln jährlich.",
-"regel": "3. Sonntag im August"
-},
-"name": "Querfahrt"
-},
-"LU-T-00040": {
-"art": "termin",
-"f": {
-"ort": "Kai und Hafenstraße; Schiffe zum Anschauen, Fischbuden, abends Musik. Das WSA öffnet seine Dienststelle.",
-"regel": "Letztes Augustwochenende"
-},
-"name": "Hafenfest"
-},
-"LU-T-00041": {
-"art": "termin",
-"f": {
-"ort": "Kleingartenanlage Am Wall; kleines Fest hinter den Hecken, zu dem man eingeladen werden muss.",
-"regel": "Letzter Sonntag im August"
-},
-"name": "Erntefest der Kleingärtner"
-},
-"LU-T-00042": {
-"art": "termin",
-"f": {
-"ort": "Markt und Bahnhofsvorplatz; vier Tage, Fahrgeschäfte, der größte Rummel des Kreises.",
-"regel": "1. Wochenende im September"
-},
-"name": "Jahrmarkt"
-},
-"LU-T-00043": {
-"art": "termin",
-"f": {
-"ort": "Denkmalschutzverein führt durch den Turm und die Stadtmauerreste, dazu durch die **Kreissparkasse** in der Krämerstraße, wo die Archivkisten für den Tag am Flaschenzug aus der Ladeluke heruntergelassen werden.",
-"regel": "2. Sonntag im September"
-},
-"name": "Tag des offenen Denkmals"
-},
-"LU-T-00044": {
-"art": "termin",
-"f": {
-"ort": "Marktplatz; rund vierzig Stände, Kunstverein, Galerien, Ateliers und Kunsthandwerker aus dem ganzen Kreis.",
-"regel": "3. Sonntag im September"
-},
-"name": "Kunstmarkt der Lundharde"
-},
-"LU-T-00045": {
-"art": "termin",
-"f": {
-"ort": "Bahnhof und Lokschuppen; beide Maschinen stehen unter Dampf, aber es wird nicht gefahren — man darf auf den Führerstand, in die Grube schauen und Kohle schaufeln.",
-"regel": "3. Samstag im September"
-},
-"name": "Tag der dampfenden Loks"
-},
-"LU-T-00046": {
-"art": "termin",
-"f": {
-"ort": "Hochschule; Begrüßung der Erstsemester durch Präsidentin Prof. Dr. Ingrid Halland, danach Hafenrundfahrt mit dem Forschungskutter. Am Montag darauf beginnt das Wintersemester.",
-"regel": "Letzter Freitag im September"
-},
-"name": "Immatrikulationsfeier"
-},
-"LU-T-00047": {
-"art": "termin",
-"f": {
-"ort": "wechselnder Hof im Umland; die Höfe des Kreises richten es reihum aus, mit Hofführung, Verkauf und Verpflegung.",
-"regel": "Letztes Septemberwochenende"
-},
-"name": "Höfefest"
-},
-"LU-T-00048": {
-"art": "termin",
-"f": {
-"ort": "Hochschule für Ozeanografie.",
-"regel": "1. Montag im Oktober"
-},
-"name": "Beginn des Wintersemesters"
-},
-"LU-T-00049": {
-"art": "termin",
-"f": {
-"ort": "Marienkirche und Jürgensmühle; nach dem Gottesdienst zieht man zur Mühle, wo Hilke Domeyer das letzte Korn des Jahres mahlt.",
-"regel": "Beweglich, Erntedanksonntag"
-},
-"name": "Erntedank und Mahlfest"
-},
-"LU-T-00050": {
-"art": "termin",
-"f": {
-"ort": "Yachthafen; die Boote kommen raus, danach Grünkohl.",
-"regel": "3. Samstag im Oktober"
-},
-"name": "Absegeln des Segelclubs"
-},
-"LU-T-00051": {
-"art": "termin",
-"f": {
-"ort": "Barockgarten, bei Regen Prunksaal; Konzertreihe der Familie von Ehrenfeld, offen für alle, Tickets erforderlich.",
-"regel": "3. Sonntag im Oktober"
-},
-"name": "Herbstkonzert auf Schloßwerder"
-},
-"LU-T-00052": {
-"art": "termin",
-"f": {
-"ort": "Bahnhof; letzte Fahrt des Jahres, danach steht alles bis Ostern im Lokschuppen.",
-"regel": "Letzter Sonntag im Oktober"
-},
-"name": "Saisonende der Museumsfahrten"
-},
-"LU-T-00053": {
-"art": "termin",
-"f": {
-"ort": "Friedhof; Stadt, Wehr und Vereine.",
-"regel": "Volkstrauertag"
-},
-"name": "Kranzniederlegung"
-},
-"LU-T-00054": {
-"art": "termin",
-"f": {
-"ort": "Hochschule für Ozeanografie und Wissenschaftshafen; Labore und Schiffe offen, Vorträge für alle, Mitmachstationen für Kinder. Der einzige Tag, an dem die Stadt sieht, woran ihre Hochschule arbeitet.",
-"regel": "2. Samstag im November"
-},
-"name": "Tag der Forschung"
-},
-"LU-T-00055": {
-"art": "termin",
-"f": {
-"ort": "Rathaus; die einzige Ratssitzung des Jahres, zu der Publikum kommt.",
-"regel": "3. Dienstag im November"
-},
-"name": "Haushaltsberatung des Rates"
-},
-"LU-T-00056": {
-"art": "termin",
-"f": {
-"ort": "alle Grundschulen; die Wehr geht durch die dritten Klassen, jedes Jahr dieselben zwei Wochen.",
-"regel": "Ganzer Monat"
-},
-"name": "Brandschutzerziehung"
-},
-"LU-T-00057": {
-"art": "termin",
-"f": {
-"ort": "Markt; Buden rings um den Reetbrunnen, täglich ab sechzehn Uhr. Läuft über die Feiertage durch bis zum zweiten Weihnachtstag.",
-"regel": "1. Advent bis 26. Dezember"
-},
-"name": "Weihnachtsmarkt"
-},
-"LU-T-00058": {
-"art": "termin",
-"f": {
-"ort": "Bürgerhaus am Markt; nur Handgemachtes, keine Importware, an den vier Adventswochenenden.",
-"regel": "Parallel"
-},
-"name": "Kunsthandwerkermarkt"
-},
-"LU-T-00059": {
-"art": "termin",
-"f": {
-"ort": "eigener Stand in der Stadt, bewusst nicht auf dem Weihnachtsmarkt.",
-"regel": "Ganzer Advent"
-},
-"name": "Weihnachtsbaumverkauf der Tannenkoppel"
-},
-"LU-T-00060": {
-"art": "termin",
-"f": {
-"ort": "von der Uferpromenade aus sichtbar; Lichterketten rahmen sämtliche Fenster und ziehen sich an den Giebeln entlang, dazu Girlanden an Türen und Geländern im gesamten Anwesen. Im Garten ein riesiger Weihnachtsbaum.",
-"regel": "Ganzer Advent"
-},
-"name": "Weihnachtsschmuck auf Schloßwerder"
-},
-"LU-T-00061": {
-"art": "termin",
-"f": {
-"ort": "Marienkirche; ausverkauft, seit Jahren.",
-"regel": "2. Advent"
-},
-"name": "Adventskonzert der Marienkantorei"
-},
-"LU-T-00062": {
-"art": "termin",
-"f": {
-"ort": "Bahnhof; die einzige Winterfahrt des Eisenbahnvereins, mit Nikolaus im Zug und Kinderpunsch.",
-"regel": "Beweglich, Nikolaus"
-},
-"name": "Nikolausfahrt"
-},
-"LU-T-00063": {
-"art": "termin",
-"f": {
-"ort": "Vereinsheim der *Dansk Forening*; dänisches Weihnachtsessen, Anmeldung nötig, Plätze knapp.",
-"regel": "Samstag vor Weihnachten"
-},
-"name": "Julefrokost"
-},
 "LU-T-00064": {
 "art": "termin",
 "f": {
-"ort": "Markt; Höfe aus dem Umland, Fisch vom See. Renate Timmermann steht seit dreiundzwanzig Jahren an derselben Stelle",
-"regel": "montags und donnerstags, 7 bis 13 Uhr"
+"ort": "Markt",
+"regel": "Montags und donnerstags, 7 bis 13 Uhr"
 },
 "name": "Wochenmarkt"
 },
 "LU-T-00065": {
 "art": "termin",
 "f": {
-"ort": "Brunnenhaus im Kurpark; Ilse Grabowski schenkt aus, zwanzig Leute nehmen es noch in Anspruch",
-"regel": "täglich 7 bis 10 Uhr"
+"ort": "Brunnenhaus im Kurpark",
+"regel": "Täglich 7 bis 10 Uhr"
 },
 "name": "Trinkkur"
 },
 "LU-T-00066": {
 "art": "termin",
 "f": {
-"ort": "Kurpark; immer in derselben Richtung — wer gegen den Strom läuft, fällt auf",
-"regel": "zweimal täglich, morgens und vor dem Abendessen"
+"ort": "Kurpark",
+"regel": "Täglich, morgens und vor dem Abendessen"
 },
 "name": "Wandelweg"
 },
 "LU-T-00067": {
 "art": "termin",
 "f": {
-"ort": "Dom und Kreuzgang; Silvia Kraaz erzählt jede Führung anders",
-"regel": "sechsmal die Woche — dreimal deutsch, zweimal dänisch, einmal englisch"
+"ort": "Dom und Kreuzgang",
+"regel": "Sechsmal die Woche"
 },
 "name": "Domführungen"
 },
 "LU-T-00068": {
 "art": "termin",
 "f": {
-"ort": "Dom; achtzig Kinder und Jugendliche unter Christine Sengbusch",
-"regel": "dienstags und freitags"
+"ort": "Dom",
+"regel": "Dienstags und freitags"
 },
 "name": "Probe der Domsingschule"
 },
 "LU-T-00069": {
 "art": "termin",
 "f": {
-"ort": "Verkaufsraum am Weg; Büffelmozzarella und Käse von Nico und Carolin Uken",
-"regel": "donnerstags und samstags, nachmittags"
+"ort": "Verkaufsraum am Weg",
+"regel": "Donnerstags und samstags, nachmittags"
 },
 "name": "Hofverkauf Nordauwisch"
 },
 "LU-T-00070": {
 "art": "termin",
 "f": {
-"ort": "Terrasse des Kurhauses, bei Regen in der Wandelhalle; getragen vom Kurverein",
-"regel": "sonntags 16 Uhr, Mai bis September"
+"ort": "Terrasse des Kurhauses, bei Regen Wandelhalle",
+"regel": "Sonntags 16 Uhr, Mai bis September"
 },
 "name": "Kurkonzerte"
 },
 "LU-T-00071": {
 "art": "termin",
 "f": {
-"ort": "Nesborg-Arena; 4.000 Plätze, zweite Liga",
-"regel": "samstags 19 Uhr, September bis Mai"
+"ort": "Nesborg-Arena",
+"regel": "Samstags 19 Uhr, September bis Mai"
 },
 "name": "Heimspiele des Nesborger HV"
 },
 "LU-T-00072": {
 "art": "termin",
 "f": {
-"ort": "Rathaus; 33 Mitglieder, öffentlich",
-"regel": "letzter Mittwoch im Monat, außer Juli und August"
+"ort": "Rathaus",
+"regel": "Letzter Mittwoch im Monat, außer Juli und August"
 },
 "name": "Ratssitzung"
 },
 "LU-T-00073": {
 "art": "termin",
 "f": {
-"ort": "Rathaus; Hanne Wittrock, ohne Anmeldung",
-"regel": "erster Dienstag im Monat, 16 bis 18 Uhr"
+"ort": "Rathaus",
+"regel": "Erster Dienstag im Monat, 16 bis 18 Uhr"
 },
 "name": "Bürgersprechstunde der Bürgermeisterin"
 },
 "LU-T-00074": {
 "art": "termin",
 "f": {
-"ort": "Feuerwache an der Herrenstraße; Zug 1 montags, Zug 2 mittwochs, Zug 3 freitags",
-"regel": "jeder Zug wöchentlich"
+"ort": "Feuerwache an der Herrenstraße",
+"regel": "Jeder Zug wöchentlich"
 },
 "name": "Übungsdienste der drei Löschzüge"
-},
-"LU-T-00075": {
-"art": "termin",
-"f": {
-"ort": "Nesborger Mitglieder der Sonderzüge fahren mit hinüber — *siehe Jahrbuch Reetum*",
-"regel": "1. und 2. Samstag im Monat, in Reetum"
-},
-"name": "Sonderzug-Übungen"
 },
 "LU-T-00076": {
 "art": "termin",
 "f": {
-"ort": "Straußbude; Vorbereitung der Kirchweih unter Straußvater Jasper Fink",
-"regel": "wöchentlich ab Juni, freitags"
+"ort": "Straußbude",
+"regel": "Wöchentlich ab Juni, freitags"
 },
 "name": "Straußsitzungen"
-},
-"LU-T-00077": {
-"art": "termin",
-"f": {
-"ort": "Rathaus; Bürgermeisterin Hanne Wittrock spricht, geladen sind Rat, Vereine, Bistum, Kurbetrieb und die Wehrführung.",
-"regel": "1. Sonntag im Januar"
-},
-"name": "Neujahrsempfang der Stadt"
-},
-"LU-T-00078": {
-"art": "termin",
-"f": {
-"ort": "neben dem Handball Konzerte und Messen; die Halle trägt sich nur, weil sie nicht nur Sport spielt.",
-"regel": "Ab Januar"
-},
-"name": "Hallensaison in der Arena"
-},
-"LU-T-00079": {
-"art": "termin",
-"f": {
-"ort": [
-"Feuerwache und wechselndes Gelände.",
-"Feuerwache und wechselndes Gelände; die letzte der vier Übungen, bewusst kurz vor Beginn der Sturmflutsaison.",
-"Feuerwache und wechselndes Gelände; gemeinsame Übung von Hauptamt und Freiwilliger Wehr, eine von vieren im Jahr."
-],
-"regel": [
-"2. Wochenende im April",
-"2. Wochenende im Januar",
-"2. Wochenende im Juli",
-"2. Wochenende im Oktober"
-]
-},
-"name": "Hauptamt-Ehrenamt-Übung"
-},
-"LU-T-00080": {
-"art": "termin",
-"f": {
-"ort": "Schulungsraum der Wache; Beförderungen und Ehrungen, Bericht von Wehrführerin Kirsten Dircksen.",
-"regel": "2. Samstag im Februar"
-},
-"name": "Jahreshauptversammlung der Freiwilligen Feuerwehr"
-},
-"LU-T-00081": {
-"art": "termin",
-"f": {
-"ort": "maskiert, mit Livemusik; passt zum etwas gehobeneren Kurbetrieb-Charakter der Stadt.",
-"regel": "Letzter Samstag im Februar"
-},
-"name": "Karnevalsball im Kurhaus"
-},
-"LU-T-00082": {
-"art": "termin",
-"f": {
-"ort": "Yachthafen; später als in Reetum, weil das Becken kleiner ist und länger flach bleibt. Diana Berger macht die Ansprache kurz.",
-"regel": "Letztes Märzwochenende"
-},
-"name": "Ansegeln des Yachtclubs"
-},
-"LU-T-00083": {
-"art": "termin",
-"f": {
-"ort": "Kurhaus, Thermalbad und Brunnenhaus fahren hoch; die ersten Gäste kommen, die Personalwohnungen im Marktviertel füllen sich.",
-"regel": "1. April"
-},
-"name": "Beginn der Kursaison"
-},
-"LU-T-00084": {
-"art": "termin",
-"f": {
-"ort": "St. Marien, St. Laurentius und St. Katharinen, in getrennten Gottesdiensten.",
-"regel": "Beweglich, Weißer Sonntag"
-},
-"name": "Erstkommunion"
-},
-"LU-T-00085": {
-"art": "termin",
-"f": {
-"ort": "Gemeindesaal der evangelischen Gemeinde im Sülzviertel; vierhundert Mitglieder, ein Jahrgang von sechs bis zehn Jugendlichen.",
-"regel": "Beweglich, Sonntag nach Ostern"
-},
-"name": "Konfirmation"
-},
-"LU-T-00086": {
-"art": "termin",
-"f": {
-"ort": "Dom St. Petri; Domchor und Domsingschule gemeinsam, das größte Konzert des Jahres. Christine Sengbusch dirigiert.",
-"regel": "Beweglich, Pfingstsonntag"
-},
-"name": "Domkonzert"
-},
-"LU-T-00087": {
-"art": "termin",
-"f": {
-"ort": "Kurhausterrasse.",
-"regel": "1. Sonntag im Mai"
-},
-"name": "erstes Kurkonzert der Saison"
-},
-"LU-T-00088": {
-"art": "termin",
-"f": {
-"ort": "Feuerwache und Übungsgelände; einmal im Jahr trainieren Feuerwehr und THW-Kreisverband gemeinsam.",
-"regel": "2. Wochenende im Mai"
-},
-"name": "Übung mit den Fachgruppen des THW"
-},
-"LU-T-00089": {
-"art": "termin",
-"f": {
-"ort": "Kurpark zwischen Brunnenhaus und Kurhaus; der einzige Verein mit auswärtigen Mitgliedern, und an diesem Tag sieht man es. Manuela Albrecht begrüßt auf Deutsch und auf Plattdeutsch.",
-"regel": "2. Samstag im Juni"
-},
-"name": "Sommerfest des Kurvereins"
-},
-"LU-T-00090": {
-"art": "termin",
-"f": {
-"ort": "Kanal zwischen Lundburgbrücke und Herrenbrücke; kurze Strecke, viele Zuschauer auf beiden Brücken. Ausrichter ist der Ruderclub unter Eckhard Beck.",
-"regel": "3. Sonntag im Juni"
-},
-"name": "Ruderregatta"
-},
-"LU-T-00091": {
-"art": "termin",
-"f": {
-"ort": "Feuerwache und wechselndes Szenario; komplexe Lage über beide Städte, einmal im Jahr. Alle Löschzüge, Hauptamt und die Sonderzüge sind beteiligt.",
-"regel": "4. Wochenende im Juni"
-},
-"name": "Jahreshauptübung"
-},
-"LU-T-00092": {
-"art": "termin",
-"f": {
-"ort": "Sportanlage an der Landstraße; Turniere für alle Jugendmannschaften, abends Bierzelt.",
-"regel": "1. Wochenende im Juli"
-},
-"name": "Sportfest des Nesborger FK 1911"
-},
-"LU-T-00093": {
-"art": "termin",
-"f": {
-"ort": "Gemeindesaal im Sülzviertel; Arnold Frey richtet es seit 1998 aus, gespielt wird über zwei Tage.",
-"regel": "3. Wochenende im Juli"
-},
-"name": "Offenes Schachturnier"
-},
-"LU-T-00094": {
-"art": "termin",
-"f": {
-"ort": "Nesborg-Arena; das einzige kreisweite Musikfest, von Blaskapelle und Chören nachmittags bis zu Bands und einem Metal-Gastauftritt abends.",
-"regel": "4. Samstag im Juli"
-},
-"name": "Lundharde Live"
-},
-"LU-T-00095": {
-"art": "termin",
-"f": {
-"ort": "vor der Werkstatthalle im Sülzviertel; Grillen, Livemusik von Yannik Wendland und Svenja Achterberg, offen für alle, nicht nur Mitglieder.",
-"regel": "1. Samstag im August"
-},
-"name": "Sommerfest der Freikirche"
-},
-"LU-T-00096": {
-"art": "termin",
-"f": {
-"ort": "Lundsee zwischen Nesborg und Reetum; Achter quer über den See gegen den Ruderverein Reetum. Start und Ziel wechseln jährlich.",
-"regel": "3. Sonntag im August"
-},
-"name": "Querfahrt"
-},
-"LU-T-00097": {
-"art": "termin",
-"f": {
-"ort": "Domplatz, Halbinsel und Am Sande; das größte Fest der Stadt, ausgerichtet von der Straußjugend. **Ablauf siehe Abschnitt III.**",
-"regel": "1. Wochenende im September"
-},
-"name": "Kirchweih"
-},
-"LU-T-00098": {
-"art": "termin",
-"f": {
-"ort": "alle vier Kirchen; die Höfe des Umlands stellen die Gaben, Nordauwisch und Bargenhof liefern.",
-"regel": "Beweglich, Erntedanksonntag"
-},
-"name": "Erntedank"
-},
-"LU-T-00099": {
-"art": "termin",
-"f": {
-"ort": "Heimatverein unter Gunnar Eckert führt über die Domhalbinsel, in Häuser, die sonst zu sind.",
-"regel": "2. Sonntag im September"
-},
-"name": "Tag des offenen Denkmals"
-},
-"LU-T-00100": {
-"art": "termin",
-"f": {
-"ort": "Marktplatz Reetum; kreisweites Event, siehe Jahrbuch Reetum.",
-"regel": "3. Sonntag im September"
-},
-"name": "Kunstmarkt der Lundharde"
-},
-"LU-T-00101": {
-"art": "termin",
-"f": {
-"ort": "Brand- und Feuerwehrmuseum am Sande; alle historischen Fahrzeuge stehen auf dem Platz, die Handdruckspritze wird vorgeführt. Ernst Binder und die Wehr machen das gemeinsam.",
-"regel": "1. Samstag im Oktober"
-},
-"name": "Museumstag"
-},
-"LU-T-00102": {
-"art": "termin",
-"f": {
-"ort": "Yachthafen.",
-"regel": "3. Samstag im Oktober"
-},
-"name": "Absegeln des Yachtclubs"
-},
-"LU-T-00103": {
-"art": "termin",
-"f": {
-"ort": "danach schließt das Kurhaus bis April. Ein Teil der Läden im Marktviertel macht mit zu.",
-"regel": "Letzter Sonntag im Oktober"
-},
-"name": "Ende der Kursaison"
-},
-"LU-T-00104": {
-"art": "termin",
-"f": {
-"ort": "Domplatz; Laternenumzug der Kinder aus allen Kindergärten und Grundschulen, St. Martin zu Pferd, danach Feuer und Brezeln unter den Linden. Der älteste Kindertermin der Stadt.",
-"regel": "11. November"
-},
-"name": "Martinsfest"
-},
-"LU-T-00105": {
-"art": "termin",
-"f": {
-"ort": "Friedhof an der Landstraße; Stadt, Wehr und Vereine.",
-"regel": "Volkstrauertag"
-},
-"name": "Kranzniederlegung"
-},
-"LU-T-00106": {
-"art": "termin",
-"f": {
-"ort": "Rathaus; die einzige Ratssitzung, zu der Publikum kommt.",
-"regel": "3. Mittwoch im November"
-},
-"name": "Haushaltsberatung des Rates"
-},
-"LU-T-00107": {
-"art": "termin",
-"f": {
-"ort": "Domplatz; Buden unter den Linden, der Dom als Kulisse. Läuft durch bis zum zweiten Feiertag, auch über die Feiertage selbst — das unterscheidet ihn von den meisten.",
-"regel": "1. Advent bis 26. Dezember"
-},
-"name": "Weihnachtsmarkt"
-},
-"LU-T-00108": {
-"art": "termin",
-"f": {
-"ort": "eigener Stand in der Stadt, bewusst nicht auf dem Weihnachtsmarkt. Hayo Habben will Kundschaft, die Bäume kauft.",
-"regel": "Ganzer Advent"
-},
-"name": "Weihnachtsbaumstand der Tannenkoppel"
-},
-"LU-T-00109": {
-"art": "termin",
-"f": {
-"ort": "Dom; der beste Chor des Kreises, und der einzige, der auch auswärts singt.",
-"regel": "2. Advent"
-},
-"name": "Adventskonzert des Domchors"
-},
-"LU-T-00110": {
-"art": "termin",
-"f": {
-"ort": "Domhalbinsel; jeden Abend schmückt ein anderes Fenster eines der Häuser entlang der sieben Straßen, mit kleiner Andacht oder Punsch davor. 24 Familien, eine pro Tag, organisiert über die Domgemeinde.",
-"regel": "1. bis 24. Dezember"
-},
-"name": "Lebendiger Adventskalender"
-},
-"LU-T-00111": {
-"art": "termin",
-"f": {
-"ort": "Dom St. Petri, 22 Uhr; Bischof Konrad Steinkamp zelebriert, die Domsingschule singt. Der ganze Innenraum weihnachtlich geschmückt, Fassade und Türme außen beleuchtet: der einzige Abend im Jahr, an dem der Dom voll ist, und die Türme sieht man schon von der Stadt aus.",
-"regel": "Heiligabend"
-},
-"name": "Christmette"
 },
 "LU-T-00112": {
 "art": "termin",
 "f": {
-"ort": "Markt und Grachten; oranje Fähnchen, Flohmarkt für Kinder, der Hollandsche Kring richtet es aus.",
+"ort": "Markt und Grachten",
 "regel": "27. April"
 },
 "name": "Koningsdag"
@@ -19863,7 +19360,7 @@
 "LU-T-00113": {
 "art": "termin",
 "f": {
-"ort": "kommt mit dem Boot die Westergracht herunter bis zum Markt, der halbe Ort steht an den Brücken.",
+"ort": "mit dem Boot die Westergracht herunter bis zum Markt",
 "regel": "5. Dezember"
 },
 "name": "Sinterklaas"
@@ -19871,7 +19368,7 @@
 "LU-T-00114": {
 "art": "termin",
 "f": {
-"ort": "Gerätehaus; Beförderungen, Bericht des Wehrführers.",
+"ort": "Gerätehaus",
 "regel": "2. Samstag im März"
 },
 "name": "Jahreshauptversammlung der Feuerwehr"
@@ -19879,7 +19376,7 @@
 "LU-T-00115": {
 "art": "termin",
 "f": {
-"ort": "wechselnder Hof im Umland, rotierend mit den anderen Dörfern, *siehe Jahrbuch Reetum*.",
+"ort": "wechselnder Hof im Umland",
 "regel": "Letztes Septemberwochenende, wenn an der Reihe"
 },
 "name": "Höfefest"
@@ -19887,7 +19384,7 @@
 "LU-T-00116": {
 "art": "termin",
 "f": {
-"ort": "Schifferkirche und Lange Straße; das Dorffest, ausgerichtet vom Dorfverein.",
+"ort": "Schifferkirche und Lange Straße",
 "regel": "1. Wochenende im August"
 },
 "name": "Kirchweih"
@@ -19895,7 +19392,7 @@
 "LU-T-00117": {
 "art": "termin",
 "f": {
-"ort": "Lange Straße.",
+"ort": "Lange Straße",
 "regel": "Letztes Augustwochenende"
 },
 "name": "Erntefest"
@@ -19903,6 +19400,7 @@
 "LU-T-00118": {
 "art": "termin",
 "f": {
+"ort": "Lange Straße",
 "regel": "3. Samstag im Juni"
 },
 "name": "Sommerfest auf der Langen Straße"
@@ -19910,7 +19408,7 @@
 "LU-T-00119": {
 "art": "termin",
 "f": {
-"ort": "Lange Straße, mit den Kopflinden geschmückt — der Weihnachtsmarkt des Dorfes.",
+"ort": "Lange Straße",
 "regel": "2. Adventswochenende"
 },
 "name": "Adventsmarkt"
@@ -19918,7 +19416,7 @@
 "LU-T-00120": {
 "art": "termin",
 "f": {
-"ort": "eigene, kleinere Zeremonie neben der Reetumer Hauptfeier.",
+"ort": "Schifferkirche",
 "regel": "Beweglich, am Tag des Sturmflutgedenkens"
 },
 "name": "Kranz an der Schifferkirche"
@@ -19926,7 +19424,7 @@
 "LU-T-00121": {
 "art": "termin",
 "f": {
-"ort": "Gemeindehaus; kleiner, familiärer Umzug fürs Innendorf.",
+"ort": "Gemeindehaus",
 "regel": "Letzter Samstag im Februar"
 },
 "name": "Kinderfasching"
@@ -19934,7 +19432,7 @@
 "LU-T-00122": {
 "art": "termin",
 "f": {
-"ort": "Gerätehaus.",
+"ort": "Gerätehaus",
 "regel": "2. Samstag im April"
 },
 "name": "Jahreshauptversammlung der Feuerwehr"
@@ -19942,7 +19440,7 @@
 "LU-T-00123": {
 "art": "termin",
 "f": {
-"ort": "Gasthaus am Kai.",
+"ort": "Gasthaus am Kai",
 "regel": "Dienstags"
 },
 "name": "Probe des Shantychors"
@@ -19950,7 +19448,7 @@
 "LU-T-00124": {
 "art": "termin",
 "f": {
-"ort": "fast alle Häuser weihnachtlich geschmückt, kein Kalenderprinzip wie auf der Domhalbinsel drüben, einfach ein durchgehend beleuchtetes Viertel.",
+"ort": "Dorfteil",
 "regel": "Ganzer Advent"
 },
 "name": "Beleuchtete Häuser im Dorfteil"
@@ -19958,7 +19456,7 @@
 "LU-T-00125": {
 "art": "termin",
 "f": {
-"ort": "Gasthaus am Kai; Kartenturnier unter den Fischern, informell, seit Generationen dieselbe Runde.",
+"ort": "Gasthaus am Kai",
 "regel": "Letzter Freitag im März"
 },
 "name": "Fischerskat"
@@ -19966,7 +19464,7 @@
 "LU-T-00126": {
 "art": "termin",
 "f": {
-"ort": "Anger; Shantychor und Feuerwehr sind dabei.",
+"ort": "Anger",
 "regel": "Letztes Juliwochenende"
 },
 "name": "Dorffest"
@@ -19974,7 +19472,7 @@
 "LU-T-00127": {
 "art": "termin",
 "f": {
-"ort": "Gerätehaus.",
+"ort": "Gerätehaus",
 "regel": "2. Samstag im Mai"
 },
 "name": "Jahreshauptversammlung der Feuerwehr"
@@ -19982,7 +19480,7 @@
 "LU-T-00128": {
 "art": "termin",
 "f": {
-"ort": "Inselhafen, DGzRS-Station; bundesweiter Aktionstag, Vorführungen, Besichtigung des Kreuzers, Förderverein sammelt.",
+"ort": "Inselhafen, DGzRS-Station",
 "regel": "Letzter Sonntag im Juli"
 },
 "name": "Tag der Seenotretter"
@@ -19990,7 +19488,7 @@
 "LU-T-00129": {
 "art": "termin",
 "f": {
-"ort": "Hafen, alle drei Vereine gemeinsam.",
+"ort": "Hafen",
 "regel": "Letztes Augustwochenende"
 },
 "name": "Dorffest"
@@ -19998,7 +19496,7 @@
 "LU-T-00130": {
 "art": "termin",
 "f": {
-"ort": "kleiner als in den Städten, aber ein ganzes Wochenende statt nur eines Nachmittags.",
+"ort": "Hafen",
 "regel": "Ein Adventswochenende"
 },
 "name": "Weihnachtsmarkt am Hafen"
@@ -20006,7 +19504,7 @@
 "LU-T-00131": {
 "art": "termin",
 "f": {
-"ort": "Gerätehaus.",
+"ort": "Gerätehaus",
 "regel": "2. Samstag im Juni"
 },
 "name": "Jahreshauptversammlung der Feuerwehr"
@@ -20014,10 +19512,7 @@
 "LU-T-00132": {
 "art": "termin",
 "f": {
-"ort": [
-"Wanderverein, wechselnde Strecke.",
-"seltener, gleicher Verein."
-],
+"ort": "wechselnde Strecke",
 "regel": [
 "Sommer, jeden zweiten Sonntag",
 "Winter, einmal im Monat"
@@ -20028,7 +19523,7 @@
 "LU-T-00133": {
 "art": "termin",
 "f": {
-"ort": "beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (29 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.**",
+"ort": "Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern, je 29 km",
 "regel": "Letzter Samstag im März"
 },
 "name": "Fackelwanderung durchs Bergland"
@@ -20036,7 +19531,7 @@
 "LU-T-00134": {
 "art": "termin",
 "f": {
-"ort": "auf Wilke Emckes Hof, wo das LHF steht und mehrere Wehrmitglieder wohnen — kein Dorfzentrum, also kein anderer Ort.",
+"ort": "Wilke Emckes Hof, neben dem Löschfahrzeug",
 "regel": "Letztes Augustwochenende"
 },
 "name": "Dorffest"
@@ -20044,7 +19539,7 @@
 "LU-T-00135": {
 "art": "termin",
 "f": {
-"ort": "Gerätehaus; ersetzt den Weihnachtsmarkt, den die Streusiedlung nicht hergibt.",
+"ort": "Gerätehaus",
 "regel": "2. Adventswochenende"
 },
 "name": "Wintergrillen des Wandervereins"
@@ -20052,7 +19547,7 @@
 "LU-T-00136": {
 "art": "termin",
 "f": {
-"ort": "Gerätehaus.",
+"ort": "Gerätehaus",
 "regel": "3. Samstag im April"
 },
 "name": "Jahreshauptversammlung der Feuerwehr"
@@ -20060,7 +19555,7 @@
 "LU-T-00137": {
 "art": "termin",
 "f": {
-"ort": "beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (29 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.**",
+"ort": "Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern, je 29 km",
 "regel": "Letzter Samstag im März"
 },
 "name": "Fackelwanderung durchs Bergland"
@@ -20068,7 +19563,7 @@
 "LU-T-00138": {
 "art": "termin",
 "f": {
-"ort": "Gerätehaus im Hallenhaus.",
+"ort": "Gerätehaus im Hallenhaus",
 "regel": "4. Samstag im April"
 },
 "name": "Jahreshauptversammlung der Feuerwehr"
@@ -20080,6 +19575,952 @@
 "regel": "Schreibweise**, damit die Werkzeuge sie rechnen: `**Regel"
 },
 "name": "Titel"
+},
+"LU-T-00140": {
+"art": "termin",
+"f": {
+"ort": "Vereinsgalerie im Speicherviertel",
+"regel": "1. Freitag im Monat"
+},
+"name": "Ausstellungseröffnung des Kunstvereins"
+},
+"LU-T-00141": {
+"art": "termin",
+"f": {
+"ort": "Feuerwache am Wall",
+"regel": "1. Samstag im Monat"
+},
+"name": "Führung durch die Feuerwache"
+},
+"LU-T-00142": {
+"art": "termin",
+"f": {
+"ort": "Rathaus, Großer Saal",
+"regel": "1. Sonntag im Januar"
+},
+"name": "Neujahrsempfang der Stadt"
+},
+"LU-T-00143": {
+"art": "termin",
+"f": {
+"ort": "Feuerwache und wechselndes Gelände",
+"regel": [
+"2. Wochenende im April",
+"2. Wochenende im Januar",
+"2. Wochenende im Juli",
+"2. Wochenende im Oktober"
+]
+},
+"name": "Hauptamt-Ehrenamt-Übung"
+},
+"LU-T-00144": {
+"art": "termin",
+"f": {
+"ort": "Marienkirche",
+"regel": "Letzter Sonntag im Januar"
+},
+"name": "Gedenken an den Winter 1683/84"
+},
+"LU-T-00145": {
+"art": "termin",
+"f": {
+"ort": "Am Deich vor dem Bardautor",
+"regel": "Beweglich, am Jahrestag der letzten schweren Flut"
+},
+"name": "Sturmflutgedenken"
+},
+"LU-T-00146": {
+"art": "termin",
+"f": {
+"ort": "Wallgrünzug",
+"regel": "Letzter Samstag im Februar"
+},
+"name": "Boßelturnier der Vereine"
+},
+"LU-T-00147": {
+"art": "termin",
+"f": {
+"ort": "Marienkirche",
+"regel": "Passionszeit"
+},
+"name": "Passionskonzert der Marienkantorei"
+},
+"LU-T-00148": {
+"art": "termin",
+"f": {
+"ort": "Feuerwache, Schulungsraum",
+"regel": "2. Samstag im März"
+},
+"name": "Jahreshauptversammlung der Freiwilligen Feuerwehr"
+},
+"LU-T-00149": {
+"art": "termin",
+"f": {
+"ort": "St. Gertrud, Nordhörn",
+"regel": "17. März"
+},
+"name": "Patrozinium St. Gertrud"
+},
+"LU-T-00150": {
+"art": "termin",
+"f": {
+"ort": "am Kai",
+"regel": "Frühjahr"
+},
+"name": "Segen für die Flotte"
+},
+"LU-T-00151": {
+"art": "termin",
+"f": {
+"ort": "Gemeindehaus St. Gertrud, Nordhörn",
+"regel": "Beweglich, Ostersonntag"
+},
+"name": "Osterfrühstück St. Gertrud"
+},
+"LU-T-00152": {
+"art": "termin",
+"f": {
+"ort": "Bahnhof",
+"regel": "Beweglich, Ostersonntag"
+},
+"name": "Erste Fahrt des Eisenbahnvereins"
+},
+"LU-T-00153": {
+"art": "termin",
+"f": {
+"ort": "Marienkirche und Nikolaikirche",
+"regel": "Beweglich, Sonntag nach Ostern"
+},
+"name": "Konfirmationen"
+},
+"LU-T-00154": {
+"art": "termin",
+"f": {
+"ort": "Hochschule für Ozeanografie",
+"regel": "1. Montag im April"
+},
+"name": "Beginn des Sommersemesters"
+},
+"LU-T-00155": {
+"art": "termin",
+"f": {
+"ort": "Yachthafen",
+"regel": "3. Samstag im April"
+},
+"name": "Ansegeln des Segelclubs"
+},
+"LU-T-00156": {
+"art": "termin",
+"f": {
+"ort": "St. Jürgen",
+"regel": "23. April"
+},
+"name": "Patrozinium St. Georg"
+},
+"LU-T-00157": {
+"art": "termin",
+"f": {
+"ort": "Markt und Rathaus",
+"regel": "Letztes Aprilwochenende"
+},
+"name": "Stadtrechtstag"
+},
+"LU-T-00158": {
+"art": "termin",
+"f": {
+"ort": "Feuerwache und Übungsgelände",
+"regel": "2. Wochenende im Mai"
+},
+"name": "Übung mit den Fachgruppen des THW"
+},
+"LU-T-00159": {
+"art": "termin",
+"f": {
+"ort": "Barockgarten",
+"regel": "3. Sonntag im Mai"
+},
+"name": "Frühjahrskonzert auf Schloßwerder"
+},
+"LU-T-00160": {
+"art": "termin",
+"f": {
+"ort": "Marienkirche und Kirchplatz",
+"regel": "Beweglich, Pfingstwochenende"
+},
+"name": "Kirchweih"
+},
+"LU-T-00161": {
+"art": "termin",
+"f": {
+"ort": "Wallstadion",
+"regel": "Letzter Sonntag im Mai"
+},
+"name": "Saisonende des Reetumer SV 1904"
+},
+"LU-T-00162": {
+"art": "termin",
+"f": {
+"ort": "Lundsee vor dem Yachthafen",
+"regel": "2. Sonntag im Juni"
+},
+"name": "Regatta des Segelclubs"
+},
+"LU-T-00163": {
+"art": "termin",
+"f": {
+"ort": "Strand unterhalb der Promenade",
+"regel": "23. Juni"
+},
+"name": "Sankt-Hans-Abend"
+},
+"LU-T-00164": {
+"art": "termin",
+"f": {
+"ort": "Feuerwache und wechselndes Szenario",
+"regel": "4. Wochenende im Juni"
+},
+"name": "Jahreshauptübung"
+},
+"LU-T-00165": {
+"art": "termin",
+"f": {
+"ort": "Wallstadion und Turnhalle",
+"regel": "1. Wochenende im Juli"
+},
+"name": "Sportfest der Turnerschaft"
+},
+"LU-T-00166": {
+"art": "termin",
+"f": {
+"ort": "alle Museen der Stadt",
+"regel": "3. Samstag im Juli"
+},
+"name": "Nacht der Museen"
+},
+"LU-T-00167": {
+"art": "termin",
+"f": {
+"ort": "Nesborg-Arena",
+"regel": "4. Samstag im Juli"
+},
+"name": "Lundharde Live"
+},
+"LU-T-00168": {
+"art": "termin",
+"f": {
+"ort": "Hochschule, großer Hörsaal im Speicher",
+"regel": "Letzter Freitag im Juli"
+},
+"name": "Absolventenfeier"
+},
+"LU-T-00169": {
+"art": "termin",
+"f": {
+"ort": "Wallstadion",
+"regel": "1. Samstag im August"
+},
+"name": "Saisonstart des Reetumer SV 1904"
+},
+"LU-T-00170": {
+"art": "termin",
+"f": {
+"ort": "Feuerwache und Hof",
+"regel": "2. Wochenende im August"
+},
+"name": "Feuerwehrfest und Tag der offenen Wache"
+},
+"LU-T-00171": {
+"art": "termin",
+"f": {
+"ort": "Lundsee zwischen Reetum und Nesborg",
+"regel": "3. Sonntag im August"
+},
+"name": "Querfahrt"
+},
+"LU-T-00172": {
+"art": "termin",
+"f": {
+"ort": "Kai und Hafenstraße",
+"regel": "Letztes Augustwochenende"
+},
+"name": "Hafenfest"
+},
+"LU-T-00173": {
+"art": "termin",
+"f": {
+"ort": "Kleingartenanlage Am Wall",
+"regel": "Letzter Sonntag im August"
+},
+"name": "Erntefest der Kleingärtner"
+},
+"LU-T-00174": {
+"art": "termin",
+"f": {
+"ort": "Markt und Bahnhofsvorplatz",
+"regel": "1. Wochenende im September"
+},
+"name": "Jahrmarkt"
+},
+"LU-T-00175": {
+"art": "termin",
+"f": {
+"ort": "Mauerturm, Stadtmauer und Kreissparkasse in der Krämerstraße",
+"regel": "2. Sonntag im September"
+},
+"name": "Tag des offenen Denkmals"
+},
+"LU-T-00176": {
+"art": "termin",
+"f": {
+"ort": "Bahnhof und Lokschuppen",
+"regel": "3. Samstag im September"
+},
+"name": "Tag der dampfenden Loks"
+},
+"LU-T-00177": {
+"art": "termin",
+"f": {
+"ort": "Marktplatz",
+"regel": "3. Sonntag im September"
+},
+"name": "Kunstmarkt der Lundharde"
+},
+"LU-T-00178": {
+"art": "termin",
+"f": {
+"ort": "wechselnder Hof im Umland",
+"regel": "Letztes Septemberwochenende"
+},
+"name": "Höfefest"
+},
+"LU-T-00179": {
+"art": "termin",
+"f": {
+"ort": "Hochschule",
+"regel": "Letzter Freitag im September"
+},
+"name": "Immatrikulationsfeier"
+},
+"LU-T-00180": {
+"art": "termin",
+"f": {
+"ort": "Hochschule für Ozeanografie",
+"regel": "1. Montag im Oktober"
+},
+"name": "Beginn des Wintersemesters"
+},
+"LU-T-00181": {
+"art": "termin",
+"f": {
+"ort": "Marienkirche und Jürgensmühle",
+"regel": "Beweglich, Erntedanksonntag"
+},
+"name": "Erntedank und Mahlfest"
+},
+"LU-T-00182": {
+"art": "termin",
+"f": {
+"ort": "Yachthafen",
+"regel": "3. Samstag im Oktober"
+},
+"name": "Absegeln des Segelclubs"
+},
+"LU-T-00183": {
+"art": "termin",
+"f": {
+"ort": "Barockgarten, bei Regen Prunksaal",
+"regel": "3. Sonntag im Oktober"
+},
+"name": "Herbstkonzert auf Schloßwerder"
+},
+"LU-T-00184": {
+"art": "termin",
+"f": {
+"ort": "Bahnhof",
+"regel": "Letzter Sonntag im Oktober"
+},
+"name": "Saisonende der Museumsfahrten"
+},
+"LU-T-00185": {
+"art": "termin",
+"f": {
+"ort": "Marienkirche",
+"regel": "31. Oktober"
+},
+"name": "Reformationstag"
+},
+"LU-T-00186": {
+"art": "termin",
+"f": {
+"ort": "alle Grundschulen",
+"regel": "Ganzer Monat"
+},
+"name": "Brandschutzerziehung"
+},
+"LU-T-00187": {
+"art": "termin",
+"f": {
+"ort": "Hochschule für Ozeanografie und Wissenschaftshafen",
+"regel": "2. Samstag im November"
+},
+"name": "Tag der Forschung"
+},
+"LU-T-00188": {
+"art": "termin",
+"f": {
+"ort": "Friedhof",
+"regel": "Volkstrauertag"
+},
+"name": "Kranzniederlegung"
+},
+"LU-T-00189": {
+"art": "termin",
+"f": {
+"ort": "Rathaus",
+"regel": "3. Dienstag im November"
+},
+"name": "Haushaltsberatung des Rates"
+},
+"LU-T-00190": {
+"art": "termin",
+"f": {
+"ort": "eigener Stand in der Stadt, nicht auf dem Weihnachtsmarkt",
+"regel": "Ganzer Advent"
+},
+"name": "Weihnachtsbaumverkauf der Tannenkoppel"
+},
+"LU-T-00191": {
+"art": "termin",
+"f": {
+"ort": "von der Uferpromenade aus zu sehen",
+"regel": "Ganzer Advent"
+},
+"name": "Weihnachtsschmuck auf Schloßwerder"
+},
+"LU-T-00192": {
+"art": "termin",
+"f": {
+"ort": "Markt, rings um den Reetbrunnen",
+"regel": "1. Advent bis 26. Dezember"
+},
+"name": "Weihnachtsmarkt"
+},
+"LU-T-00193": {
+"art": "termin",
+"f": {
+"ort": "Bürgerhaus am Markt",
+"regel": "Adventswochenenden"
+},
+"name": "Kunsthandwerkermarkt"
+},
+"LU-T-00194": {
+"art": "termin",
+"f": {
+"ort": "Marienkirche",
+"regel": "2. Advent"
+},
+"name": "Adventskonzert der Marienkantorei"
+},
+"LU-T-00195": {
+"art": "termin",
+"f": {
+"ort": "Nikolaikirche",
+"regel": "6. Dezember"
+},
+"name": "Nikolaustag"
+},
+"LU-T-00196": {
+"art": "termin",
+"f": {
+"ort": "Bahnhof",
+"regel": "Beweglich, Nikolaus"
+},
+"name": "Nikolausfahrt"
+},
+"LU-T-00197": {
+"art": "termin",
+"f": {
+"ort": "Dansk Forening Reetum",
+"regel": "Samstag vor Weihnachten"
+},
+"name": "Julefrokost"
+},
+"LU-T-00198": {
+"art": "termin",
+"f": {
+"ort": "Foyer des Rathauses",
+"regel": "Einmal im Jahr"
+},
+"name": "Schülerausstellung des Kunstvereins"
+},
+"LU-T-00199": {
+"art": "termin",
+"f": {
+"ort": "Bürgerhaus am Markt",
+"regel": "Einmal im Jahr"
+},
+"name": "Konzert von Leuchtfeuer"
+},
+"LU-T-00200": {
+"art": "termin",
+"f": {
+"ort": "Kaiviertel",
+"regel": "Einmal im Jahr"
+},
+"name": "Fischerfest mit Umzug"
+},
+"LU-T-00201": {
+"art": "termin",
+"f": {
+"ort": "Reetum und Umgebung",
+"regel": "1. und 2. Samstag im Monat"
+},
+"name": "Sonderzug-Übungen in Reetum"
+},
+"LU-T-00202": {
+"art": "termin",
+"f": {
+"ort": "Nesborg-Arena",
+"regel": "Ab Januar"
+},
+"name": "Hallensaison in der Arena"
+},
+"LU-T-00203": {
+"art": "termin",
+"f": {
+"ort": "Rathaus",
+"regel": "1. Sonntag im Januar"
+},
+"name": "Neujahrsempfang der Stadt"
+},
+"LU-T-00204": {
+"art": "termin",
+"f": {
+"ort": "Feuerwache und wechselndes Gelände",
+"regel": [
+"2. Wochenende im April",
+"2. Wochenende im Januar",
+"2. Wochenende im Juli",
+"2. Wochenende im Oktober"
+]
+},
+"name": "Hauptamt-Ehrenamt-Übung"
+},
+"LU-T-00205": {
+"art": "termin",
+"f": {
+"ort": "Schulungsraum der Wache",
+"regel": "2. Samstag im Februar"
+},
+"name": "Jahreshauptversammlung der Freiwilligen Feuerwehr"
+},
+"LU-T-00206": {
+"art": "termin",
+"f": {
+"ort": "Kurhaus",
+"regel": "Letzter Samstag im Februar"
+},
+"name": "Karnevalsball im Kurhaus"
+},
+"LU-T-00207": {
+"art": "termin",
+"f": {
+"ort": "Yachthafen",
+"regel": "Letztes Märzwochenende"
+},
+"name": "Ansegeln des Yachtclubs"
+},
+"LU-T-00208": {
+"art": "termin",
+"f": {
+"ort": "Kurhaus, Thermalbad und Brunnenhaus",
+"regel": "1. April"
+},
+"name": "Beginn der Kursaison"
+},
+"LU-T-00209": {
+"art": "termin",
+"f": {
+"ort": "St. Marien, St. Laurentius und St. Katharinen",
+"regel": "Beweglich, Weißer Sonntag"
+},
+"name": "Erstkommunion"
+},
+"LU-T-00210": {
+"art": "termin",
+"f": {
+"ort": "Gemeindesaal im Sülzviertel",
+"regel": "Beweglich, Sonntag nach Ostern"
+},
+"name": "Konfirmation"
+},
+"LU-T-00211": {
+"art": "termin",
+"f": {
+"ort": "Kurhausterrasse",
+"regel": "1. Sonntag im Mai"
+},
+"name": "erstes Kurkonzert der Saison"
+},
+"LU-T-00212": {
+"art": "termin",
+"f": {
+"ort": "Feuerwache und Übungsgelände",
+"regel": "2. Wochenende im Mai"
+},
+"name": "Übung mit den Fachgruppen des THW"
+},
+"LU-T-00213": {
+"art": "termin",
+"f": {
+"ort": "Dom St. Petri",
+"regel": "Beweglich, Pfingstsonntag"
+},
+"name": "Domkonzert"
+},
+"LU-T-00214": {
+"art": "termin",
+"f": {
+"ort": "Freikirche",
+"regel": "Frühsommer"
+},
+"name": "Gemeindewochenende der Freikirche"
+},
+"LU-T-00215": {
+"art": "termin",
+"f": {
+"ort": "Dom St. Petri",
+"regel": "Fronleichnam"
+},
+"name": "Fronleichnamsprozession"
+},
+"LU-T-00216": {
+"art": "termin",
+"f": {
+"ort": "Kurpark zwischen Brunnenhaus und Kurhaus",
+"regel": "2. Samstag im Juni"
+},
+"name": "Sommerfest des Kurvereins"
+},
+"LU-T-00217": {
+"art": "termin",
+"f": {
+"ort": "Kanal zwischen Lundburgbrücke und Herrenbrücke",
+"regel": "3. Sonntag im Juni"
+},
+"name": "Ruderregatta"
+},
+"LU-T-00218": {
+"art": "termin",
+"f": {
+"ort": "Feuerwache und wechselndes Szenario",
+"regel": "4. Wochenende im Juni"
+},
+"name": "Jahreshauptübung"
+},
+"LU-T-00219": {
+"art": "termin",
+"f": {
+"ort": "Dom St. Petri",
+"regel": "29. Juni"
+},
+"name": "Patronatsfest St. Petri"
+},
+"LU-T-00220": {
+"art": "termin",
+"f": {
+"ort": "Sportanlage an der Landstraße",
+"regel": "1. Wochenende im Juli"
+},
+"name": "Sportfest des Nesborger FK 1911"
+},
+"LU-T-00221": {
+"art": "termin",
+"f": {
+"ort": "Gemeindesaal im Sülzviertel",
+"regel": "3. Wochenende im Juli"
+},
+"name": "Offenes Schachturnier"
+},
+"LU-T-00222": {
+"art": "termin",
+"f": {
+"ort": "Nesborg-Arena",
+"regel": "4. Samstag im Juli"
+},
+"name": "Lundharde Live"
+},
+"LU-T-00223": {
+"art": "termin",
+"f": {
+"ort": "vor der Werkstatthalle im Sülzviertel",
+"regel": "1. Samstag im August"
+},
+"name": "Sommerfest der Freikirche"
+},
+"LU-T-00224": {
+"art": "termin",
+"f": {
+"ort": "St. Laurentius",
+"regel": "10. August"
+},
+"name": "Patrozinium St. Laurentius"
+},
+"LU-T-00225": {
+"art": "termin",
+"f": {
+"ort": "St. Marien",
+"regel": "15. August"
+},
+"name": "Mariä Himmelfahrt"
+},
+"LU-T-00226": {
+"art": "termin",
+"f": {
+"ort": "Lundsee zwischen Nesborg und Reetum",
+"regel": "3. Sonntag im August"
+},
+"name": "Querfahrt"
+},
+"LU-T-00227": {
+"art": "termin",
+"f": {
+"ort": "Domplatz, Halbinsel und Am Sande",
+"regel": "1. Wochenende im September"
+},
+"name": "Kirchweih"
+},
+"LU-T-00228": {
+"art": "termin",
+"f": {
+"ort": "Domhalbinsel",
+"regel": "2. Sonntag im September"
+},
+"name": "Tag des offenen Denkmals"
+},
+"LU-T-00229": {
+"art": "termin",
+"f": {
+"ort": "Marktplatz Reetum",
+"regel": "3. Sonntag im September"
+},
+"name": "Kunstmarkt der Lundharde"
+},
+"LU-T-00230": {
+"art": "termin",
+"f": {
+"ort": "Brand- und Feuerwehrmuseum am Sande",
+"regel": "1. Samstag im Oktober"
+},
+"name": "Museumstag"
+},
+"LU-T-00231": {
+"art": "termin",
+"f": {
+"ort": "alle vier Kirchen",
+"regel": "Beweglich, Erntedanksonntag"
+},
+"name": "Erntedank"
+},
+"LU-T-00232": {
+"art": "termin",
+"f": {
+"ort": "Yachthafen",
+"regel": "3. Samstag im Oktober"
+},
+"name": "Absegeln des Yachtclubs"
+},
+"LU-T-00233": {
+"art": "termin",
+"f": {
+"ort": "Kurhaus",
+"regel": "Letzter Sonntag im Oktober"
+},
+"name": "Ende der Kursaison"
+},
+"LU-T-00234": {
+"art": "termin",
+"f": {
+"ort": "Domplatz",
+"regel": "11. November"
+},
+"name": "Martinsfest"
+},
+"LU-T-00235": {
+"art": "termin",
+"f": {
+"ort": "Friedhof an der Landstraße",
+"regel": "Volkstrauertag"
+},
+"name": "Kranzniederlegung"
+},
+"LU-T-00236": {
+"art": "termin",
+"f": {
+"ort": "Rathaus",
+"regel": "3. Mittwoch im November"
+},
+"name": "Haushaltsberatung des Rates"
+},
+"LU-T-00237": {
+"art": "termin",
+"f": {
+"ort": "St. Katharinen",
+"regel": "25. November"
+},
+"name": "Patrozinium St. Katharinen"
+},
+"LU-T-00238": {
+"art": "termin",
+"f": {
+"ort": "eigener Stand in der Stadt, nicht auf dem Weihnachtsmarkt",
+"regel": "Ganzer Advent"
+},
+"name": "Weihnachtsbaumstand der Tannenkoppel"
+},
+"LU-T-00239": {
+"art": "termin",
+"f": {
+"ort": "Domplatz",
+"regel": "1. Advent bis 26. Dezember"
+},
+"name": "Weihnachtsmarkt"
+},
+"LU-T-00240": {
+"art": "termin",
+"f": {
+"ort": "Domhalbinsel",
+"regel": "1. bis 24. Dezember"
+},
+"name": "Lebendiger Adventskalender"
+},
+"LU-T-00241": {
+"art": "termin",
+"f": {
+"ort": "Dom St. Petri",
+"regel": "2. Advent"
+},
+"name": "Adventskonzert des Domchors"
+},
+"LU-T-00242": {
+"art": "termin",
+"f": {
+"ort": "Dom St. Petri",
+"regel": "24. Dezember, nachmittags"
+},
+"name": "Krippenspiel der Domsingschule"
+},
+"LU-T-00243": {
+"art": "termin",
+"f": {
+"ort": "Dom St. Petri, 22 Uhr",
+"regel": "Heiligabend"
+},
+"name": "Christmette"
+},
+"LU-T-00244": {
+"art": "termin",
+"f": {
+"ort": "Alte Waage",
+"regel": "Einmal im Monat"
+},
+"name": "Vereinsabend des Hollandschen Krings"
+},
+"LU-T-00245": {
+"art": "termin",
+"f": {
+"ort": "Mennonitische Gemeinde",
+"regel": "Herbst"
+},
+"name": "Erntemahl der Mennoniten"
+},
+"LU-T-00246": {
+"art": "termin",
+"f": {
+"ort": "Kirche",
+"regel": "24. Dezember"
+},
+"name": "Turmblasen an Heiligabend"
+},
+"LU-T-00247": {
+"art": "termin",
+"f": {
+"ort": "Schifferkirche",
+"regel": "Frühsommer"
+},
+"name": "Schiffergedenktag"
+},
+"LU-T-00248": {
+"art": "termin",
+"f": {
+"ort": "Strand",
+"regel": "Frühjahr"
+},
+"name": "Strandsäuberung"
+},
+"LU-T-00249": {
+"art": "termin",
+"f": {
+"ort": "Anger",
+"regel": "Sommer"
+},
+"name": "Strandgottesdienst"
+},
+"LU-T-00250": {
+"art": "termin",
+"f": {
+"ort": "Kai",
+"regel": "Vor Weihnachten"
+},
+"name": "Adventsfeuer am Kai"
+},
+"LU-T-00251": {
+"art": "termin",
+"f": {
+"ort": "Gerätehaus",
+"regel": "Einmal im Jahr"
+},
+"name": "Feuerwehrfest"
+},
+"LU-T-00252": {
+"art": "termin",
+"f": {
+"ort": "Gerätehaus",
+"regel": "Im Januar"
+},
+"name": "Grünkohlabend"
+},
+"LU-T-00253": {
+"art": "termin",
+"f": {
+"ort": "Salzwiesen und Bakenplate",
+"regel": "Frühjahr und Herbst"
+},
+"name": "Vogelzählungen"
+},
+"LU-T-00254": {
+"art": "termin",
+"f": {
+"ort": "Dorfplatz, an der Linde",
+"regel": "Einmal im Jahr"
+},
+"name": "Dorffest"
+},
+"LU-T-00255": {
+"art": "termin",
+"f": {
+"ort": "Dorfplatz",
+"regel": "Spätsommer"
+},
+"name": "Erntefest"
+},
+"LU-T-00256": {
+"art": "termin",
+"f": {
+"ort": "Dorfplatz",
+"regel": "Vor Weihnachten"
+},
+"name": "Adventssingen an der Linde"
 },
 "LU-V-00001": {
 "art": "verein",
