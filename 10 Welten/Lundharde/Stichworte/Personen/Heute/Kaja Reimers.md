@@ -19,10 +19,10 @@ tags: [lundharde, stichwort, person, entwurf]
 39 Jahre · Keramikerin
 
 ## Stichworte
-- Kleine Werkstatt im Sülzviertel von Nesborg, verkauft auch über den Kunsthandwerksladen am Boysenhaus
+- hat eine kleine Werkstatt im Sülzviertel von Nesborg und verkauft auch im Kunsthandwerksladen am Boysenhaus
 
 ## Verbunden mit
 - [[Sülzviertel]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Bildende_Kunst_der_Lundharde#4 · Ateliers und lokale Künstler]]
+- [[Bildende_Kunst_der_Lundharde#4 · Künstler und Ateliers]]

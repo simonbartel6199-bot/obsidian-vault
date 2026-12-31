@@ -19,10 +19,10 @@ tags: [lundharde, stichwort, person, entwurf]
 44 Jahre · Drucker und Grafiker
 
 ## Stichworte
-- Radierungen und Linolschnitte, Atelier im Speicherviertel, Tür an Tür mit Kortmann
+- macht Radierungen und Linolschnitte, Tür an Tür mit Frieda Kortmann
 
 ## Verbunden mit
-- [[Speicherviertel]]
+- [[Frieda Kortmann]]
 
 ## Fundstellen
-- [[Bildende_Kunst_der_Lundharde#4 · Ateliers und lokale Künstler]]
+- [[Bildende_Kunst_der_Lundharde#4 · Künstler und Ateliers]]

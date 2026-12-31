@@ -7,7 +7,7 @@ aliases: ["LU-P-00002"]
 alter: 52
 viertel: []
 organisation: []
-rolle: "Inhaber; Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie"
+rolle: "Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie"
 quelle: ["Bildende_Kunst_der_Lundharde", "Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -16,15 +16,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Inhaber · Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie
+52 Jahre · Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie
 
 ## Stichworte
-- Inhaber Malik Wessels (52)
+- Inhaber ist Malik Wessels (52)
 - Inhaber Malik Wessels (52), Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie
 
 ## Verbunden mit
 - [[Galerie Speicherlicht (Reetum)]]
 
 ## Fundstellen
-- [[Bildende_Kunst_der_Lundharde#3 · Galerien]]
+- [[Bildende_Kunst_der_Lundharde#3 · Galerien und Läden]]
 - [[Gebaeudefuehrer_der_Lundharde#R-58 · Galerie Speicherlicht · B]]

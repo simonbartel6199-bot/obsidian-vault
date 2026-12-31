@@ -30,4 +30,5 @@ Baujahr: 15. Jahrhundert · Stil: Backsteingotik, Kaufmannshaus · Standort: Nor
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-06 · Boysenhaus · A]]
+- [[Bildende_Kunst_der_Lundharde#3 · Galerien und Läden]]
 - [[Stadtbuch_Reetum#Rund um den Platz]]

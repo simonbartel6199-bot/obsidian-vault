@@ -7,7 +7,9 @@ aliases: ["LU-P-00001"]
 alter: 58
 viertel: []
 organisation: []
-rolle: "selbst Malerin"
+rolle: "Vorsitzende des Kunstvereins Lundharde"
+ort: ["[[Lundharde TV, Studio (Reetum)]]"]
+ort_art: "Organisation"
 quelle: ["Bildende_Kunst_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -16,10 +18,10 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · selbst Malerin
+58 Jahre · Vorsitzende des Kunstvereins Lundharde
 
 ## Stichworte
-- Vorsitzende: Gabriele Toft (58), selbst Malerin, seit zwölf Jahren im Amt
+- ist selbst Malerin und seit zwölf Jahren im Amt
 
 ## Verbunden mit
 - 

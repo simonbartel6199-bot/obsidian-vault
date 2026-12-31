@@ -19,11 +19,11 @@ tags: [lundharde, stichwort, person, entwurf]
 48 Jahre · Bildhauer
 
 ## Stichworte
-- Werkstatt in einer ehemaligen Scheune bei Langby — Holz und Stein, oft mit maritimen Motiven
-- Zwei seiner Arbeiten stehen im öffentlichen Raum (siehe Abschnitt 5)
+- arbeitet in einer ehemaligen Scheune bei Langby in Holz und Stein, oft mit Motiven von der See
+- Zwei seiner Arbeiten stehen im öffentlichen Raum
 
 ## Verbunden mit
 - [[Langby]]
 
 ## Fundstellen
-- [[Bildende_Kunst_der_Lundharde#4 · Ateliers und lokale Künstler]]
+- [[Bildende_Kunst_der_Lundharde#4 · Künstler und Ateliers]]

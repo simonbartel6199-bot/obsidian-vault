@@ -28,4 +28,5 @@ Baujahr: Lagerhalle, frühes 20. Jahrhundert · Stil: Backstein-Industriebau · 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-30 · Der Bunker · B]]
 - [[Hafenbuch_Norderhavn#Wo man sich trifft]]
-- [[Musikszene_der_Lundharde#Die Metal-Szene]]
+- [[Musikszene_der_Lundharde#5 · Metal und Hardcore]]
+- [[Musikszene_der_Lundharde#6 · Wo gespielt wird]]

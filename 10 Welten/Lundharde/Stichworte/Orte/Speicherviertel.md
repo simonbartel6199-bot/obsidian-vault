@@ -18,7 +18,7 @@ Das Ausgehviertel, in dem die Speicher bis zum Markt stehen
 - Was dort steht: Stadtmuseum (R-15) — Königstraße 3, von der Warftsiedlung bis heute, mit der Urkunde von 1252 und einem Modell der Stadt vor dem Mauerabbruch
 
 ## Verbunden mit
-- [[Reetum]] · [[Königstraße]] · [[Galerie Speicherlicht (Reetum)]] · [[Handelsmuseum (Reetum)]] · [[Lundharde TV, Studio (Reetum)]] · [[Stadtbibliothek (Reetum)]] · [[Stadtmuseum (Reetum)]] · [[Bruno Ahrens]] · [[Doris Kuhlmann]] · [[Frieda Kortmann]] · [[Jarne Boysen]] · [[Sara Ihlenfeld]] · [[Ute Schuback]] · [[Holzstraße]] · [[Kornstraße]]
+- [[Reetum]] · [[Königstraße]] · [[Galerie Speicherlicht (Reetum)]] · [[Handelsmuseum (Reetum)]] · [[Lundharde TV, Studio (Reetum)]] · [[Stadtbibliothek (Reetum)]] · [[Stadtmuseum (Reetum)]] · [[Bruno Ahrens]] · [[Doris Kuhlmann]] · [[Sara Ihlenfeld]] · [[Ute Schuback]] · [[Holzstraße]] · [[Kornstraße]]
 
 ## Fundstellen
 - [[Stadtbuch_Reetum#8 · Speicherviertel]]

@@ -7,7 +7,9 @@ aliases: ["LU-P-00810"]
 alter: 58
 viertel: []
 organisation: []
-rolle: "Leitung: Heiko Fink (58) — selbst früher Feuerwehrmann"
+rolle: "Leiter der Blaskapelle Lundharde"
+ort: ["[[Lundharde TV, Studio (Reetum)]]"]
+ort_art: "Organisation"
 quelle: ["Musikszene_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -16,10 +18,10 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre
+58 Jahre · Leiter der Blaskapelle Lundharde
 
 ## Stichworte
-- Leitung: Heiko Fink (58) — selbst früher Feuerwehrmann, heute im Ruhestand, hat die Formalisierung des Orchesters vor drei Jahren angestoßen
+- war Feuerwehrmann, ist im Ruhestand und hat aus dem losen Orchester einen Verein gemacht
 
 ## Verbunden mit
 - 

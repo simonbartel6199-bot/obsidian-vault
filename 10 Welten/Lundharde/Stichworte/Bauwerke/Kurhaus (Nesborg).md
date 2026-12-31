@@ -29,4 +29,6 @@ Baujahr: nach 1867 · Stil: Historismus · Standort: Kurpark
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-21 · Kurhaus · A]]
+- [[Musikszene_der_Lundharde#Jazzensemble Nesborg]]
+- [[Musikszene_der_Lundharde#6 · Wo gespielt wird]]
 - [[Stadtbuch_Nesborg#Kurpark und Landzunge]]

@@ -7,7 +7,7 @@ aliases: ["LU-P-00808"]
 alter: 55
 viertel: []
 organisation: []
-rolle: "der eigens aus Reetum zu den Proben pendelt"
+rolle: "Leiter des Jazzensembles Nesborg"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Musikszene_der_Lundharde", "Vereinsbuch_der_Lundharde", "Stadtbuch_Nesborg"]
@@ -18,15 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-55 Jahre · der eigens aus Reetum zu den Proben pendelt
+55 Jahre · Leiter des Jazzensembles Nesborg
 
 ## Stichworte
-- Leitung Axel Braun (55), der eigens aus Reetum zu den Proben pendelt
+- wohnt in Reetum und pendelt zu den Proben
 - Probe montagabends
 - Leitung: Axel Braun (55) — er pendelt aus Reetum zu den Proben
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Nesborg]] · [[Reetum]]
 
 ## Fundstellen
 - [[Musikszene_der_Lundharde#Jazzensemble Nesborg]]

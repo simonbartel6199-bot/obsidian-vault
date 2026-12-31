@@ -19,12 +19,11 @@ tags: [lundharde, stichwort, person, entwurf]
 61 Jahre · Malerin
 
 ## Stichworte
-- Atelier im Speicherviertel, seit über zwanzig Jahren am selben Fleck
-- Großformatige Ölbilder, meist Wattenmeer und Küstenlicht
-- Mitglied im Kunstverein, regelmäßig auf der Vereinsausstellung
+- hat ihr Atelier seit über zwanzig Jahren am selben Fleck im Speicherviertel
+- Sie malt große Ölbilder, meist Wattenmeer und Küstenlicht, und stellt regelmäßig im Kunstverein aus
 
 ## Verbunden mit
-- [[Speicherviertel]]
+- [[Speicherviertel]] · [[Jarne Boysen]]
 
 ## Fundstellen
-- [[Bildende_Kunst_der_Lundharde#4 · Ateliers und lokale Künstler]]
+- [[Bildende_Kunst_der_Lundharde#4 · Künstler und Ateliers]]
