@@ -118,7 +118,7 @@ def passt(regel, d):
     if "volkstrauertag" in r: return d == advent(j) - T(14)
     if "erntedanksonntag" in r: return d == nter(j, 10, 6, 1)
     if r.startswith("beweglich"):
-        for wort, tag in (("sonntag nach ostern", o + T(7)), ("weißer sonntag", o + T(7)), ("ostersonntag", o), ("pfingstsonntag", o + T(49)), ("nikolaus", dt.date(j, 12, 6))):
+        for wort, tag in (("palmsonntag", o - T(7)), ("sonntag nach ostern", o + T(7)), ("weißer sonntag", o + T(7)), ("ostersonntag", o), ("pfingstsonntag", o + T(49)), ("nikolaus", dt.date(j, 12, 6))):
             if wort in r: return d == tag
         if "pfingstwochenende" in r: return o + T(48) <= d <= o + T(50)
         return None   # Sturmflutgedenken: das Datum legt der Band nicht fest

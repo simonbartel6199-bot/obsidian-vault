@@ -88,7 +88,7 @@ dokumentart: kanon
 
 Geführt von **Delphine Ahlmann (33)**. Man geht hin, wenn etwas zu feiern ist. Reservierung nötig, auch an einem Dienstag im November.
 
-**Wiederkehrend:** Jahrmarkt, Volksfeste und Sommerkonzerte auf Am Sande.
+**Wiederkehrend:** das Volksfest der Kirchweih auf Am Sande.
 
 ---
 

@@ -24,11 +24,11 @@ Der Kreis steht ungewöhnlich gut da. Küste, Hafen, Fischerei, Werft und Touris
 
 | Bereich | Anteil der Erwerbstätigen | Wichtigste Träger |
 |---|---|---|
-| Dienstleistung, Handel, Verwaltung | rund 37 % | Kreisverwaltung, Einzelhandel, Amtsgericht |
+| Dienstleistung, Handel, Verwaltung | rund 31 % | Kreisverwaltung, Einzelhandel, Amtsgericht |
 | Häfen, Schifffahrt, Werft | rund 18 % | Norderhavn |
 | Tourismus und Kur | rund 15 % | Kurbetrieb Nesborg, Hotels, Gastronomie, Camping |
 | Gesundheitswesen | rund 10 % | Klinikum Reetum, Pflege ([[Gesundheits_und_Sozialwesen_der_Lundharde\|Gesundheits- und Sozialwesen]]) |
-| Handwerk | rund 9 % | rund 1.100 Betriebe der Handwerkskammer |
+| Handwerk und Bau | rund 15 % | rund 1.100 Betriebe der Handwerkskammer |
 | Landwirtschaft und Fischerei | rund 6 % | die zwanzig Höfe, die Fischer der Küste und des Sees |
 | Bildung und Wissenschaft | rund 5 % | Schulen, Hochschule für Ozeanografie ([[Schulsystem_der_Lundharde\|Schulsystem]]) |
 

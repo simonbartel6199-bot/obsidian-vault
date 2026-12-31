@@ -52,7 +52,7 @@ Wird beim Schreiben fortlaufend ergänzt.
 | Gebäude | Stufe | Was feststeht | Vorbilder |
 |---|---|---|---|
 | **St. Laurentius** | **A** | katholisch, **größte der drei Pfarrkirchen**: dreischiffige Backsteinbasilika, **zwei ungleiche Westtürme** — einer mit spitzem Helm, einer nach dem Brand mit barocker Zwiebelhaube. Chorumgang mit Kapellenkranz, innen reich ausgemalt. Patron gegen Feuersbrunst — nach 1683 keine zufällige Wahl | St.-Nikolai-Kirche Stralsund |
-| **Am Sande** | **A** | **590 × 190 m**, größte Freifläche der Stadt und Prachtachse des Wiederaufbaus — kein Platz neben einer Straße, sondern ein Platz, durch den eine Straße führt. Vier Reihen Linden, Rasenbahnen und Kieswege dazwischen, an den Rändern geschlossene Giebelhausfronten. Name vom sandigen Dünenrücken, auf dem schlecht zu bauen war. Jahrmarkt, Volksfeste, Sommerkonzerte; an der Nordkante das Feuerwehrmuseum. Zugleich Viertelgrenze im Süden | Lüneburg |
+| **Am Sande** | **A** | **590 × 190 m**, größte Freifläche der Stadt und Prachtachse des Wiederaufbaus — kein Platz neben einer Straße, sondern ein Platz, durch den eine Straße führt. Vier Reihen Linden, Rasenbahnen und Kieswege dazwischen, an den Rändern geschlossene Giebelhausfronten. Name vom sandigen Dünenrücken, auf dem schlecht zu bauen war. Das Volksfest der Kirchweih; an der Nordkante das Feuerwehrmuseum. Zugleich Viertelgrenze im Süden | Lüneburg |
 | **Feuerwache** | **A** | an der Herrenstraße neben der Herrenbrücke, Wasserseite; quadratischer Bau um großen Innenhof, Tore zum Hof und zur Straße; Fahrzeugflügel, Abrollbehälterflügel, Flügel mit ELW 2/GW-Wasserrettung/GW-L, Flügel mit Werkstätten, Schulungsräumen und Büros | — |
 
 ## Sülzviertel
