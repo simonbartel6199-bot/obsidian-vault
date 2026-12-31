@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Malte Sievers (44), Gruppenführer mit Zugführerqualifikation
 
 ## Verbunden mit
-- [[Feuerwehr Reetum]]
+- [[Feuerwehr Reetum]] · [[Marion Sievers]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr_Reetum#2 · Hauptamt, Abteilung 1]]

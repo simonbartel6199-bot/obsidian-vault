@@ -31,7 +31,7 @@ Der Wehrführer kommt dazu.
 
 **Sönke Feddersen (38), B-Dienst. Seit 2011 dabei, 15 Jahre, Colsman AL·EX 015, nie ersetzt.** Hochgewachsen und langgliedrig, die Statur eines Ruderers, dazu ein Gesicht, das immer etwas müde wirkt. Verheiratet mit einem Lehrer der Gesamtschule, zwei Pflegekinder — eins davon seit drei Monaten, und man merkt ihm an, dass zu Hause gerade viel ist. Pedantisch bei Papieren, großzügig bei allem anderen. Schreibt jeden Einsatz noch am selben Abend nach, weil er sonst nicht schläft.
 
-**Malte Sievers (44), Gruppenführer mit Zugführerqualifikation · Kran. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Kompakt und massiv, kurze Beine, breiter Rücken, war lange Ringer. Geschieden, Tochter sechzehn, jedes zweite Wochenende — und er richtet seinen Dienstplan danach aus, was alle wissen und niemand kommentiert. Wortkarg, aber nie unfreundlich. Der, den man holt, wenn eine Entscheidung schwer ist.
+**Malte Sievers (44), Gruppenführer mit Zugführerqualifikation · Kran. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Kompakt und massiv, kurze Beine, breiter Rücken, war lange Ringer. Geschieden von Marion Sievers aus der Freiwilligen Wehr, Tochter sechzehn, jedes zweite Wochenende — und er richtet seinen Dienstplan danach aus, was alle wissen und niemand kommentiert. Wortkarg, aber nie unfreundlich. Der, den man holt, wenn eine Entscheidung schwer ist.
 
 **Imke Rahn (35), Gruppenführerin. Seit 2013 dabei, 13 Jahre, Colsman AL·EX 015, nie ersetzt.** Sehnig, kaum Masse, läuft im Winter Halbmarathon und im Sommer gar nichts. Ihre Partnerin ist Anästhesistin am Klinikum; die beiden haben sich gegen Kinder entschieden und werden regelmäßig gefragt, warum. Fahrig im Alltag, hochkonzentriert im Einsatz — zwei Menschen in einem. Steht zwanzig Minuten vor Dienstbeginn in der Halle, weil sie es nicht anders aushält.
 
@@ -73,7 +73,7 @@ Der Wehrführer kommt dazu.
 
 **Wiebke Harms (41), B-Dienst. Seit 2010 dabei, 16 Jahre, Colsman AL·EX 015, nie ersetzt.** Kräftig gebaut, breites Kreuz, war Kugelstoßerin und sieht es noch. Alleinerziehend, Sohn zwölf, der oft in der Wachküche Hausaufgaben macht — was offiziell nicht geht und niemanden stört. Laut, schnell, ungeduldig mit sich selbst. Trifft Entscheidungen sofort und revidiert sie ohne Umstände, wenn sie falsch waren. Duzt alle, auch Fahr.
 
-**Anton Vester (48), Gruppenführer mit Zugführerqualifikation · Kran. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Schmal, drahtig, Halbglatze, Lesebrille an einer Schnur um den Hals. Verheiratet mit Birte Ohlsen, die Zug 4 der Freiwilligen führt — der einzige Fall, in dem beide Seiten unter einem Dach schlafen. Drei erwachsene Söhne, alle weg. Höflich, geduldig, unerbittlich in Formfragen. Die Wache schickt ihn, wenn etwas mit der Verwaltung zu klären ist.
+**Anton Vester (48), Gruppenführer mit Zugführerqualifikation · Kran. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Schmal, drahtig, Halbglatze, Lesebrille an einer Schnur um den Hals. Verheiratet mit Birte Ohlsen, die Zug 4 der Freiwilligen führt — der einzige Fall, in dem beide Seiten unter einem Dach schlafen. Zwei Kinder mit ihr, dazu drei erwachsene Söhne aus der ersten Ehe mit Sonja Vester, alle weg. Höflich, geduldig, unerbittlich in Formfragen. Die Wache schickt ihn, wenn etwas mit der Verwaltung zu klären ist.
 
 **Rieke Delft (33), Gruppenführerin. Seit 2016 dabei, 10 Jahre, Colsman AL·EX 015.** Groß, langgliedrig, ein Tattoo einer Seekarte über den ganzen linken Unterarm. Ihr Partner ist Fischer im Kaiviertel; die beiden sehen sich morgens für zwanzig Minuten. Spricht wenig und leise, gestikuliert dafür viel — ihre Trupps verstehen sie trotzdem, Fremde nicht.
 
@@ -189,7 +189,7 @@ Thomas Ketelsen (52), immer beleidigt, wenn er nicht gefragt wird · Ida Berg (2
 
 **Holger Bahnsen (48), Gruppenführer. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Untersetzt, Vollbart, Ölflecken an den Händen, die nie ganz weggehen. Sohn des Fahrradverleihers, Kfz-Meister, verheiratet, zwei Kinder. Repariert alles, auch was er nicht reparieren dürfte.
 
-**Marion Sievers (52). Seit 2009 dabei, 17 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Mittelgroß, graublondes Haar zur Schulter, sehr klare Aussprache. Frau des Hauptamtlichen, Verwaltungsangestellte im Landratsamt, drei Kinder. Weiß, wie ein Antrag durchkommt, und schreibt sie für die halbe Wehr.
+**Marion Sievers (52). Seit 2009 dabei, 17 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Mittelgroß, graublondes Haar zur Schulter, sehr klare Aussprache. Geschieden von Malte Sievers aus dem Hauptamt, Verwaltungsangestellte im Landratsamt. Drei Kinder, die Jüngste ist die gemeinsame Tochter, die beiden Älteren sind aus einer früheren Beziehung. Weiß, wie ein Antrag durchkommt, und schreibt sie für die halbe Wehr.
 
 **Sören Petsch (34). Seit 2017 dabei, 9 Jahre, Colsman AL·EX 015.** Groß, schmal, Nickelbrille, immer ein Kabel in der Tasche. Sohn des Kioskbetreibers, IT-Administrator bei den Stadtwerken, ledig. Betreut Funktechnik und Digitalisierung des Zuges.
 
@@ -209,7 +209,7 @@ Jens Rullkötter (39), seit 2013, 13 Jahre, Colsman, Atemschutz, kommt immer als
 
 ### Loser Kern
 
-Rainer Sahling (50), meldet sich nur bei Großlagen · Merle Ohlsen (26), immer in Eile · Kai Bendtsen (33), spricht dänisch und deutsch durcheinander · Sonja Vester (45), Frau des Hauptamtlichen, kommt seltener als früher · Hinnerk Kroll (58), zuverlässig bei Übungen, selten im Einsatz · Nele Wittmaack (22), jüngste Aktive der Wehr.
+Rainer Sahling (50), meldet sich nur bei Großlagen · Merle Ohlsen (26), immer in Eile · Kai Bendtsen (33), spricht dänisch und deutsch durcheinander · Sonja Vester (45), geschiedene erste Frau des Hauptamtlichen, kommt seltener als früher · Hinnerk Kroll (58), zuverlässig bei Übungen, selten im Einsatz · Nele Wittmaack (22), jüngste Aktive der Wehr.
 
 ---
 
