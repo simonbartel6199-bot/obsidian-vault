@@ -11,6 +11,7 @@ rolle: "Kfz-Mechatronikerin; Main Street; 87; Fahrer; Fahrerin, Startnummer 87"
 ort: ["[[Candlewick II|Candlewick]]"]
 ort_art: "Viertel"
 team: ["Firglen Racing"]
+grosseltern: ["[[Winnifred Trickle II|Winnifred Trickle]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick", "Starterfelder", "Vereinsbuch_Motorsport", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -36,7 +37,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sie sagt ihm direkt, wenn er sich vor etwas drückt, und er nimmt es ihr nicht übel
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Cole Bobby II|Cole Bobby]] · [[Morcant Griffin II|Morcant Griffin]] · [[Simon Bartel II|Simon Bartel]] · [[Main Street II|Main Street]] · [[Firglen II|Firglen]] · [[Cariad Leone II|Cariad Leone]]
+- [[Candlewick II|Candlewick]] · [[Cole Bobby II|Cole Bobby]] · [[Morcant Griffin II|Morcant Griffin]] · [[Simon Bartel II|Simon Bartel]] · [[Winnifred Trickle II|Winnifred Trickle]] · [[Main Street II|Main Street]] · [[Firglen II|Firglen]] · [[Cariad Leone II|Cariad Leone]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Leise Verbindungen|Buch_der_Menschen_Doerfer › Leise Verbindungen]]

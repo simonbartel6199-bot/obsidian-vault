@@ -1,6 +1,6 @@
 {
  "kuerzel": "F2",
- "naechste": 1662,
+ "naechste": 1667,
  "personen": [
   {
    "id": "F2-P-00001",
@@ -16657,6 +16657,56 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Zimmerin bei Moreau; Gewerbe an der Bahn und Güterbahnhof"
+  },
+  {
+   "id": "F2-P-01662",
+   "seit": "2026-12-31",
+   "name": "Colette Guthrie",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Colette Guthrie.md",
+   "geburtsjahr": 1954,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Hebamme im Ruhestand; Hintergassen"
+  },
+  {
+   "id": "F2-P-01663",
+   "seit": "2026-12-31",
+   "name": "Gordie Guthrie",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Gordie Guthrie.md",
+   "geburtsjahr": 1952,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schreiner im Ruhestand; Hintergassen"
+  },
+  {
+   "id": "F2-P-01664",
+   "seit": "2026-12-31",
+   "name": "Winnifred Trickle",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Winnifred Trickle.md",
+   "geburtsjahr": 1950,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bewohnerin am Hang; Hang"
+  },
+  {
+   "id": "F2-P-01665",
+   "seit": "2026-12-31",
+   "name": "Bonnie Bartel",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Bonnie Bartel.md",
+   "geburtsjahr": 1953,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Händlerin im Ruhestand; Bunte Reihe"
+  },
+  {
+   "id": "F2-P-01666",
+   "seit": "2026-12-31",
+   "name": "Alvar Bartel",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Alvar Bartel.md",
+   "geburtsjahr": 1950,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Händler im Ruhestand; Bunte Reihe"
   }
  ],
  "weltjahr": 2026,

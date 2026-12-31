@@ -54,6 +54,9 @@ dokumentart: kanon
 | Nele Vasseur → Annette Coates | bringt die Kita-Kinder einmal im Jahr an ihren Webstuhl |
 | Ylvie Delmas → Kalle Weir | lässt bei ihm ihr Rad reparieren und zahlt in Zimtschnecken |
 | Frédéric Bartel ↔ Kalle Weir | Weir hebt ihm Teile für die alten Räder auf, die er herrichtet und verschenkt |
+| Bonnie Bartel ↔ Alvar Bartel | Ehepaar; hatten zusammen einen kleinen Laden für Farben |
+| Bonnie Bartel ↔ Frédéric Bartel | Mutter und Sohn |
+| Alvar Bartel ↔ Frédéric Bartel | Vater und Sohn; das Hellblau an dessen Haus hat er gemischt |
 | Vanessa Bartel ↔ Frédéric Bartel | Ehepaar; ihre Dienste wechseln ständig, deshalb schreiben sie sich Zettel auf dem Küchentisch |
 
 ### 2.3 · Sveinssonstraße
@@ -131,6 +134,12 @@ dokumentart: kanon
 | Yannick Morin → Allan Munro | bezieht das Mehl für die Mensa vom Munro-Hof |
 | Vanessa Bartel ↔ Simon Bartel | Mutter und Sohn (Kirchacker) |
 | Frédéric Bartel ↔ Simon Bartel | Vater und Sohn (Kirchacker) |
+| Vanessa Bartel ↔ Colette Guthrie | Tochter und Mutter (Glenhaven) |
+| Vanessa Bartel ↔ Gordie Guthrie | Tochter und Vater (Glenhaven) |
+| Bonnie Bartel ↔ Simon Bartel | Großmutter und Enkel (Kirchacker) |
+| Alvar Bartel ↔ Simon Bartel | Großvater und Enkel (Kirchacker) |
+| Bonnie Bartel ↔ Colette Guthrie | verreisen zu viert und streiten sich abends beim Kartenspielen (Glenhaven) |
+| Alvar Bartel ↔ Gordie Guthrie | verreisen zu viert und streiten sich abends beim Kartenspielen (Glenhaven) |
 | Frédéric Bartel → Sidonie Metcalfe | Mitglied im Angelverein Firwater, dessen Vorsitzende sie ist |
 | Vanessa Bartel ↔ Trevor Noseworthy | er fuhr die Linie 2, mit der sie zur Schule kam; heute winkt er morgens am Gartenzaun, und sie klingelt zurück (Glenhaven) |
 | Maïka Robin ↔ Simon Bartel | Freunde seit der Kindheit in der weißen Kirche; er spielt in ihrem Kindergottesdienst mit (Kirchacker) |

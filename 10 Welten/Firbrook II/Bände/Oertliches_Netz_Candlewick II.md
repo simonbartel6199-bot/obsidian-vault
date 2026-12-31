@@ -67,6 +67,7 @@ dokumentart: kanon
 
 | Verbindung | Grund |
 |---|---|
+| Winnifred Trickle ↔ Ricky Trickle | Großmutter und Enkelin; Ricky ist bei ihr groß geworden |
 | Alasdair Ross → Kirsty Rankin | spielt freitags in ihrem Saloon Fiddle, die Lieder, die seine Familie aus Übersee mitgebracht hat |
 | Lachlan Weir → Ruth MacEachern | hilft im Sommer im Schaubergwerk ihres Vereins und kann die Führung schon auswendig |
 | Fraser Menzies → Ruth MacEachern | hält die Lichter am Förderturm und die Pumpe im Stollen in Gang |

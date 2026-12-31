@@ -31,6 +31,8 @@ dokumentart: kanon
 | **Familie** | |
 | Simon ↔ Vanessa Bartel (46) | Mutter, Straßenbahnfahrerin; von ihr hat er Humor und Gelassenheit, und sie will seit Jahren ihre erste Metalplatte zurück |
 | Simon ↔ Frédéric Bartel (48) | Vater, Briefträger in der Fischerwiek; erzählt an jedem Gartentor, dass sein Sohn bei der Feuerwehr ist |
+| Simon ↔ Bonnie (73) und Alvar Bartel (76) | Großeltern in der Fischerwiek, früher mit einem Laden für Farben |
+| Simon ↔ Colette (72) und Gordie Guthrie (74) | Großeltern in Glenhaven; Colette sagt jedem Besuch, was Simon bei der Geburt gewogen hat |
 | **Frühere Beziehung** | |
 | Simon → seine letzte Freundin | vier Jahre zusammen, bis 2024; sie wollte mit ihm zusammenziehen, er schob die Antwort ein Jahr vor sich her, bis sie ging. Er hätte Ja gesagt und hat es ihr nie gesagt |
 | **Freunde** | |

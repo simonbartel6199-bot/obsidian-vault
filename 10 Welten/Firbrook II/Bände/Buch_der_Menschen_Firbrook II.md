@@ -618,6 +618,10 @@ Ingwersen bringt Eriksson die Saiblinge und sitzt abends bei Tierney unter dem R
 
 **Frédéric Bartel (48), Briefträger** — bringt die Post mit dem Rad durch die Fischerwiek und wäre mittags längst fertig, wenn er nicht an jedem zweiten Gartentor stehen bliebe. Er merkt, wer Hilfe braucht, und trägt auch mal die Einkäufe mit hinein; seine eigene Post lässt er tagelang ungeöffnet liegen. Vater von Simon Bartel ([[Vollprofil_Simon_Bartel II#V · Herkunft und Familie|Vollprofil, Kapitel V]]), und dass der Sohn bei der Feuerwehr ist, erzählt er der ganzen Straße.
 
+**Bonnie Bartel (73), Händlerin im Ruhestand** — hatte mit ihrem Mann Alvar einen kleinen Laden für Farben und kann an jeder Gasse sagen, wie der Ton an welcher Haustür heißt. Rechnet beim Kartenspielen jeden Punkt nach. Mutter von Frédéric Bartel.
+
+**Alvar Bartel (76), Händler im Ruhestand** — mischte im Laden die Farben nach Augenmaß, auch das Hellblau am Haus seines Sohnes. Das Rezept dafür hat er so gut weggelegt, dass es keiner mehr findet. Vater von Frédéric Bartel.
+
 *Kleine Geschäfte ohne eigene Personen: Werkstätten und Ateliers in den Nebenhäusern, die Spielplätze und die beiden Kitas.*
 
 #### Leise Verbindungen
@@ -732,7 +736,7 @@ Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne.
 
 ---
 
-**Verteilung Fischerwiek.** Elf Benannte an der Sveinssonstraße, dreizehn in der Altwiek mit der Grundschullehrerin, Forrest Gump und Levi Keogh, je elf am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, fünfzehn in der Bunten Reihe mit dem Erzieher der Gemeindekita, Élodie Thibodeau und dem Ehepaar Bartel: 61; 29 Frauen und 32 Männer. Alter von 8 bis 84, Median rund 40. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus, dazu in der Altwiek Forrest Gump.
+**Verteilung Fischerwiek.** Elf Benannte an der Sveinssonstraße, dreizehn in der Altwiek mit der Grundschullehrerin, Forrest Gump und Levi Keogh, je elf am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, siebzehn in der Bunten Reihe mit dem Erzieher der Gemeindekita, Élodie Thibodeau und den beiden Ehepaaren Bartel: 63; 30 Frauen und 33 Männer. Alter von 8 bis 84, Median rund 40. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus, dazu in der Altwiek Forrest Gump.
 
 ## Im Wald an der Passstraße West
 

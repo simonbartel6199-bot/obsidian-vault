@@ -139,6 +139,10 @@ dokumentart: kanon
 | Simon Bartel → Glenn Heathcote | Schornsteinfeger in seinem Betrieb am Aubry-Ring; Heathcote ist auch Fachberater der Feuerwehr (Klosterbrunn) |
 | Simon Bartel ↔ Vanessa Bartel | Sohn und Mutter (Fischerwiek) |
 | Simon Bartel ↔ Frédéric Bartel | Sohn und Vater (Fischerwiek) |
+| Simon Bartel ↔ Bonnie Bartel | Enkel und Großmutter (Fischerwiek) |
+| Simon Bartel ↔ Alvar Bartel | Enkel und Großvater (Fischerwiek) |
+| Simon Bartel ↔ Colette Guthrie | Enkel und Großmutter (Glenhaven) |
+| Simon Bartel ↔ Gordie Guthrie | Enkel und Großvater (Glenhaven) |
 | Simon Bartel ↔ Maïka Robin | Freunde seit der Kindheit in der weißen Kirche; er spielt im Kindergottesdienst Esel, Drachen und störrische Propheten (Fischerwiek) |
 | Simon Bartel ↔ Cariad Leone | ihr Renningenieur bei Firglen Racing (Candlewick) |
 | Simon Bartel ↔ Ricky Trickle | Freunde aus dem Rennteam; er malt ihr etwas neben die Kreideschrift am Werkstatttor (Candlewick) |

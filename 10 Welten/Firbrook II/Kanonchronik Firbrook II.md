@@ -6,6 +6,19 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `5cb19202` Kurzprofile Umfeld Simon Bartel: Großeltern und Winnifred Trickle eingetragen, Cole als Entwurf
+
+**Personen** (8)
+
+- **neu:** Alvar Bartel (person) – Alter 76; Ämter Händler im Ruhestand; Bunte Reihe; Ort Fischerwiek
+- **neu:** Bonnie Bartel (person) – Alter 73; Ämter Händlerin im Ruhestand; Bunte Reihe; Ort Fischerwiek
+- **neu:** Colette Guthrie (person) – Alter 72; Ämter Hebamme im Ruhestand; Hintergassen; Ort Glenhaven
+- Frédéric Bartel: Eltern – → Bonnie Bartel, Alvar Bartel
+- **neu:** Gordie Guthrie (person) – Alter 74; Ämter Schreiner im Ruhestand; Hintergassen; Ort Glenhaven
+- Ricky Trickle: Großeltern – → Winnifred Trickle
+- Vanessa Bartel: Eltern – → Colette Guthrie, Gordie Guthrie
+- **neu:** Winnifred Trickle (person) – Alter 76; Ämter Bewohnerin am Hang; Hang; Ort Candlewick
+
 ## 2026-12-30 · `2c95912f` Firbrook II: Wohnungsbuch Speicherufer 6, Steckbrief und Kapitel 1 und 2 als Entwurf
 
 **Personen** (2)

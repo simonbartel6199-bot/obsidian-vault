@@ -50,6 +50,8 @@ Karsee, ca. 7,3 ha · Osten, mit Candlewick am Nordufer
   - [[Geschichtsbuch II#Das Schaubergwerk (späte 1980er)|Geschichtsbuch › Das Schaubergwerk (späte 1980er)]]
 - [[Gesellschaftsstruktur II|Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur II#Die Rückkehrer|Gesellschaftsstruktur › Die Rückkehrer]]
+- [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile_Umfeld_Simon_Bartel]]
+  - [[Kurzprofile_Umfeld_Simon_Bartel II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Simon_Bartel › IV · Beruf und Alltag]]
 - [[Oeffentliches_Netz II|Oeffentliches_Netz]]
   - [[Oeffentliches_Netz II#3.3 · Candlewick|Oeffentliches_Netz › 3.3 · Candlewick]]
 - [[Oertliches_Netz_Candlewick II|Oertliches_Netz_Candlewick]]

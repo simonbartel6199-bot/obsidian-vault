@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**27 Entwürfe, 46 offene Punkte in 12 Dateien.**
+**23 Entwürfe, 43 offene Punkte in 11 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (18)
 
@@ -29,26 +29,6 @@ dokumentart: arbeit
 | VII · Eigenheiten | 299 | offen | *(offen)* |
 | Theodore Blackie | 305 | Entwurf | *(Entwurf)* |
 | III · Wesen | 332 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
-
-## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (15)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Übersicht | 16 | Entwurf | *(Entwurf)* |
-| V · Herkunft und Familie | 68 | offen | Vanessa ist eine geborene Guthrie und in [[Ortsband_Glenhaven/Glenhaven II\|Glenhaven]] aufgewachsen, an der Endstation der Linie 2. Damit fuhr sie jeden Tag zum Schulzentrum |
-| V · Herkunft und Familie | 126 | offen | Frédéric ist in der Fischerwiek aufgewachsen, nur ein paar Gassen von dem Haus entfernt, in dem er heute wohnt. Als Kind ist er über die meisten der Zäune gekle |
-| Henrik Jacobsen | 159 | Entwurf | *(Entwurf)* |
-| Maïka Robin | 215 | Entwurf | *(Entwurf)* |
-| V · Herkunft und Familie | 244 | offen | Maïka ist 2000 geboren, als Tochter einer Vermessungstechnikerin im Bauamt, die im Trupp von Keren Gauvin misst, und eines Dachdeckers; sie hat zwei jüngere Brü |
-| Ricky Trickle | 262 | Entwurf | *(Entwurf)* |
-| V · Herkunft und Familie | 295 | offen | Ricky kommt aus Candlewick. Ihre Familie: *(offen)*. |
-| Cole Bobby | 311 | Entwurf | *(Entwurf)* |
-| Cariad Leone | 356 | Entwurf | *(Entwurf)* |
-| II · Erscheinung und Auftreten | 374 | offen | Das Gesicht ist oval mit einem zarten herzförmigen Einschlag, das Kinn klein und abgerundet, die Kieferlinie sehr weich. Die Augen sind bernsteinfarben, groß, o |
-| VII · Eigenheiten | 403 | offen | - Der Name, den sie ihrem Audi mit der Startnummer 11 gegeben hat: *(offen)* |
-| Rangi Tamihana | 409 | Entwurf | *(Entwurf)* |
-| III · Wesen | 428 | offen | *(offen)* |
-| V · Herkunft und Familie | 436 | offen | Er ist verheiratet und hat ein Kind. Seine Herkunft: *(offen)*. |
 
 ## Bände/Kurzprofile_Umfeld_Élianne_Beauchamp.md (10)
 
@@ -78,6 +58,20 @@ dokumentart: arbeit
 | Tabea Cordier | 118 | Entwurf | *(Entwurf)* |
 | III · Wesen | 143 | offen | *(offen)* |
 | V · Herkunft und Familie | 151 | offen | *(offen)* |
+
+## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (9)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Übersicht | 16 | Entwurf | *(Entwurf)* |
+| II · Erscheinung und Auftreten | 182 | offen | Henrik ist mittelgroß und sehnig, hat ein offenes Gesicht mit hellen Augen, blonde Locken und einen kurzen, etwas rötlichen Bart *(veränderlich)*. Weiteres: *(o |
+| Cole Bobby | 336 | Entwurf | *(Entwurf)* |
+| Cariad Leone | 390 | Entwurf | *(Entwurf)* |
+| II · Erscheinung und Auftreten | 408 | offen | Das Gesicht ist oval mit einem zarten herzförmigen Einschlag, das Kinn klein und abgerundet, die Kieferlinie sehr weich. Die Augen sind bernsteinfarben, groß, o |
+| VII · Eigenheiten | 437 | offen | - Der Name, den sie ihrem Audi mit der Startnummer 11 gegeben hat: *(offen)* |
+| Rangi Tamihana | 443 | Entwurf | *(Entwurf)* |
+| III · Wesen | 462 | offen | *(offen)* |
+| V · Herkunft und Familie | 470 | offen | Er ist verheiratet und hat ein Kind. Seine Herkunft: *(offen)*. |
 
 ## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (6)
 
@@ -132,11 +126,5 @@ dokumentart: arbeit
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| XI · Essen und Ernährung | 216 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
-
-## Erzählgrundlagen/Running_Gags_Firbrook.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 28 · Henriks Partnerin | 209 | Entwurf | *(Entwurf)* |
+| XI · Essen und Ernährung | 218 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
 

@@ -10,6 +10,7 @@ organisation: []
 rolle: "Briefträger; Bunte Reihe"
 ort: ["[[Fischerwiek II|Fischerwiek]]"]
 ort_art: "Viertel"
+eltern: ["[[Bonnie Bartel II|Bonnie Bartel]]", "[[Alvar Bartel II|Alvar Bartel]]"]
 kinder: ["[[Simon Bartel II|Simon Bartel]]"]
 partner: ["[[Vanessa Bartel II|Vanessa Bartel]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
@@ -28,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Vater von Simon Bartel ([[Vollprofil_Simon_Bartel II#V · Herkunft und Familie|Vollprofil, Kapitel V]]), und dass der Sohn bei der Feuerwehr ist, erzählt er der ganzen Straße
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Kalle Weir II|Kalle Weir]] · [[Sidonie Metcalfe II|Sidonie Metcalfe]] · [[Simon Bartel II|Simon Bartel]] · [[Vanessa Bartel II|Vanessa Bartel]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]]
+- [[Fischerwiek II|Fischerwiek]] · [[Alvar Bartel II|Alvar Bartel]] · [[Bonnie Bartel II|Bonnie Bartel]] · [[Kalle Weir II|Kalle Weir]] · [[Sidonie Metcalfe II|Sidonie Metcalfe]] · [[Simon Bartel II|Simon Bartel]] · [[Vanessa Bartel II|Vanessa Bartel]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch_der_Menschen_Firbrook › Bunte Reihe]]

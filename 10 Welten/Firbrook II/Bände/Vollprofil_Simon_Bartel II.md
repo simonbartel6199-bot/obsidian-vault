@@ -103,7 +103,7 @@ dokumentart: kanon
 
 **Vater: Frédéric Bartel (48).** Er ist [[Themenband_Infrastruktur II#8 · Telefon, Internet und Post|Briefträger]] und bringt die Post mit dem Rad durch die Fischerwiek. Früh um sechs sortiert er schon, und mittags wäre er längst fertig, wenn er nicht an jedem zweiten Gartentor stehen bliebe. Er merkt, wer Hilfe braucht, und trägt dann auch mal die Einkäufe mit hinein. Seine eigene Post lässt er tagelang ungeöffnet liegen. Von ihm hat Simon die Gewohnheit, früh aufzustehen, seine Neigung zum Aufschieben und seine Sturheit.
 
-**Großeltern.** Die Eltern seiner Mutter sind Colette Guthrie und Gordie Guthrie, die seines Vaters Bonnie Bartel und Alvar Bartel.
+**Großeltern.** Die Eltern seiner Mutter sind Colette Guthrie (72), früher Hebamme, und Gordie Guthrie (74), Schreiner im Ruhestand, beide in Glenhaven. Die Eltern seines Vaters sind Bonnie Bartel (73) und Alvar Bartel (76), die in der Fischerwiek einen Laden für Farben hatten. Die vier verreisen ständig zusammen und streiten sich abends beim Kartenspielen. Simon bekommt dann vier Postkarten, und auf jeder hat jemand anderes gewonnen ([[Kurzprofile_Umfeld_Simon_Bartel II#Simons Großeltern|Kurzprofile Umfeld Simon Bartel]]).
 
 **Was ihn geprägt hat.** Weil seine Eltern im Morgengrauen aus dem Haus mussten und ihre Dienste ständig wechselten, lief das Familienleben über Zettel auf dem Küchentisch. Wer zuletzt ging, schrieb etwas Albernes darunter. Simon schreibt bis heute lieber, als zu telefonieren. In die [[Themenband_Kirchen_und_Glaube II#6 · Die Freie evangelische Gemeinde|weiße Kirche]] nahmen ihn Kinder aus der Nachbarschaft mit, und er blieb. Seine Eltern kommen an Weihnachten dazu, seine Mutter im Bandshirt.
 

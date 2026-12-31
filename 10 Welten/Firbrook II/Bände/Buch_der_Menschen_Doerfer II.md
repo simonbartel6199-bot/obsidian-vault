@@ -86,6 +86,10 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 **Síomha Wells (29), Präparatorin am Naturkundemuseum** — läuft morgens am Hang und geht im Winter vor der Arbeit auf Tourenski hinauf; hat ein Fernglas in jeder Jacke.
 
+**Colette Guthrie (72), Hebamme im Ruhestand** — hat das halbe Tal auf die Welt geholt und sagt erwachsenen Leuten im Laden, was sie bei der Geburt gewogen haben. Mutter von Vanessa Bartel.
+
+**Gordie Guthrie (74), Schreiner im Ruhestand** — hat viele Veranden im Dorf gebaut und klopft im Vorbeigehen an die Geländer, die von ihm sind. Schreibt beim Kartenspielen die Punkte auf. Vater von Vanessa Bartel.
+
 #### Leise Verbindungen
 
 Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hilft bei ihrer Cousine Holly Brennan in der Kita. Noseworthy winkt morgens der Bahn, in der Pittman, Rowe, Olsen und Ailbhe sitzen. Cullen kocht bei Doucet. MacFie schickt ihren Kuchen mit Ailbhe Rowe herum.
@@ -147,7 +151,7 @@ Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gor
 
 ---
 
-**Verteilung Glenhaven.** Achtzehn Benannte an der Blandovikastraße mit Keith Ulfsson aus dem Geschichtsbuch und Aude Charbonneau, siebzehn in den Hintergassen, fünfzehn an den Höfen: 50, darunter Deirdre Ó Laoghaire aus dem Geschichtsbuch und Rurik Olsen aus dem Buch der Menschen Firbrook; 28 Frauen und 22 Männer. Alter von 8 bis 91, Median rund 40. **Scherznamen:** Paul Lahner an der Blandovikastraße, Christian Steifen in den Hintergassen, Franz Ohse und Konstantin Opel an den Höfen. **Verwandtschaft:** Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Odette und Roxanne Leduc, Fearghal und Ysaline Cyr; Franz Ohse ist, ohne es zu wissen, Zwillingsbruder von Frank Reich (Buch der Menschen Firbrook); Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4); Aude Charbonneau ist Tochter von Odile und Didier Charbonneau (Buch der Menschen Firbrook).
+**Verteilung Glenhaven.** Achtzehn Benannte an der Blandovikastraße mit Keith Ulfsson aus dem Geschichtsbuch und Aude Charbonneau, neunzehn in den Hintergassen, fünfzehn an den Höfen: 52, darunter Deirdre Ó Laoghaire aus dem Geschichtsbuch und Rurik Olsen aus dem Buch der Menschen Firbrook; 29 Frauen und 23 Männer. Alter von 8 bis 91, Median rund 40. **Scherznamen:** Paul Lahner an der Blandovikastraße, Christian Steifen in den Hintergassen, Franz Ohse und Konstantin Opel an den Höfen. **Verwandtschaft:** Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Colette und Gordie Guthrie; Mylène und Rowan Paradis; Odette und Roxanne Leduc, Fearghal und Ysaline Cyr; Franz Ohse ist, ohne es zu wissen, Zwillingsbruder von Frank Reich (Buch der Menschen Firbrook); Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4); Aude Charbonneau ist Tochter von Odile und Didier Charbonneau (Buch der Menschen Firbrook).
 
 ## Neelville
 
@@ -357,6 +361,8 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 
 **Émile Bergeron (25), Pflegefachmann beim Pflegedienst Arsenault** — fährt die Pass-Tour und ist im Winter manchmal der Einzige, der durchkommt; spielt abends Eishockey auf dem Miner's Lake (Themenband Gesundheitsversorgung, Kapitel 6).
 
+**Winnifred Trickle (76), Bewohnerin am Hang** — fährt mit dem Traktor zum Einkaufen und stellt ihn vor dem General Store quer. Bei ihr ist ihre Enkelin Ricky Trickle groß geworden, die den Traktor mit elf zerlegt und wieder zusammengebaut hat.
+
 #### Leise Verbindungen
 
 In einem der Holzhäuser am Hang haben Wallace und Myfanwy Keogh ihre Enkel Charlène und Levi aufgezogen; Levi sitzt bis heute jeden Sonntag bei ihnen am Tisch ([[Vollprofil_Levi_Keogh II#V · Herkunft und Familie|Vollprofil, Kapitel V]]). Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr das Holz. Zufall und Ross arbeiten beide im Bergwald. Menzies hält die Lichter am Bergwerk an. Weir und Rees fahren zusammen im Passbus, Kearney sitzt morgens schon darin. Jenkins fragt die Alten aus, Coates und Cameron zuerst.
@@ -388,7 +394,7 @@ MacEachern führt den Verein, Galbraith hat mit ihr den Stollen geöffnet, Kinca
 
 ---
 
-**Verteilung Candlewick.** Vierzehn Benannte an der Main Street, vierzehn am Hang, drei am Bergwerk: 31, darunter Ruth MacEachern aus dem Geschichtsbuch und die Inhaberinnen Tegan Hynes und Megan Sutherland aus Kapitel 4; 15 Frauen und 16 Männer. Alter von 8 bis 82, Median 44. **Scherznamen** an der Main Street und am Hang: Chris T. Stollen, Rainer Zufall. **Verwandtschaft:** keine festgehalten.
+**Verteilung Candlewick.** Vierzehn Benannte an der Main Street, fünfzehn am Hang, drei am Bergwerk: 32, darunter Ruth MacEachern aus dem Geschichtsbuch und die Inhaberinnen Tegan Hynes und Megan Sutherland aus Kapitel 4; 16 Frauen und 16 Männer. Alter von 8 bis 82, Median 44. **Scherznamen** an der Main Street und am Hang: Chris T. Stollen, Rainer Zufall. **Verwandtschaft:** Winnifred und Ricky Trickle.
 
 ## Motorsport
 

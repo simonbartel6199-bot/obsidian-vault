@@ -7,7 +7,7 @@ dokumentart: arbeit
 
 | Welt | Gags für die Leserschaft | Späße zwischen Figuren | Scherznamen | davon vergeben |
 |---|---|---|---|---|
-| Firbrook II | 28 | 35 | 58 | 46 |
+| Firbrook II | 28 | 37 | 58 | 46 |
 | Firbrook | 36 | 38 | 55 | 43 |
 
 ## Running Gags für die Leserschaft
@@ -721,6 +721,8 @@ dokumentart: arbeit
 - **Die Kreide am Tor.** Ricky Trickle schreibt nach jedem Training ans Werkstatttor, in welcher Kurve sie noch Zeit verliert. Simon malt etwas daneben, das ihr nicht weiterhilft. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
 - **Die geliehene Platte.** Vanessa Bartel will seit Jahren ihre erste Metalplatte zurück, „Arise“ von Sepultura. Sie steht bei Simon im Regal, ganz vorne. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
 - **Das Gartentor.** Frédéric Bartel erzählt an jedem Gartentor, dass sein Sohn bei der Feuerwehr ist. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
+- **Die vier Postkarten.** Verreisen Simons Großeltern, schreibt jeder der vier ihm eine eigene Karte, und auf jeder hat beim Kartenspielen jemand anderes gewonnen. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
+- **Die Liste am Schrank.** Cole Bobby schreibt Ricky Trickles Flüche vom Boxenfunk mit. Wer neu ins Team kommt, darf die Liste einmal lesen. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
 - **Der störrische Prophet.** Braucht Maïka Robin für den Kindergottesdienst einen Esel, einen Drachen oder einen Propheten, spielt Simon ihn mit unbewegter Miene. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
 - **Der Ärmel.** Vor dem Dorfladen fassen die Leute Simon an die Schulter, bevor sie ihren Lottoschein abgeben. Er sagt jedes Mal, für den Jackpot müssten sie den Ärmel nehmen. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
 - **Die Zwischenlösung.** Simon nennt sein Haus seit sieben Jahren eine Zwischenlösung, und keiner glaubt es ihm. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
