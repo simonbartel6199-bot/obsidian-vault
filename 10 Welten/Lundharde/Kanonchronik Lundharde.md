@@ -6,6 +6,16 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `dcc85266` Merge pull request #29 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Orte und Bauwerke** (1)
+
+- Wasser-, Klär- und Umspannwerk (Reetum): Baujahre Standort: an der **B 540** zwischen Reetum und Norderhavn → Standort: an der **B 1** zwischen Reetum und Norderhavn
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- Übungsdienste der vier Löschzüge: Ort Feuerwache; Zug 1 montags, Zug 2 dienstags, Zug 3 donnerstags, Zug 4 freitags → Feuerwache; Zug 1 montags, Zug 2 dienstags, Zug 3 mittwochs, Zug 4 donnerstags
+
 ## 2026-12-30 · `b33beab4` Merge pull request #27 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (28)

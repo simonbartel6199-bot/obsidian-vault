@@ -146,7 +146,7 @@ class Boxenteam{
   if(ren)for(const a of ren.autos)if(a.box&&a.box.ph==='dreh'&&a.v>4&&a.pos){a.ra=(a.ra||0)-dt;if(a.ra<=0){a.ra=.12;const s=this.rauch[this.ri++%26];s.visible=true;s.alter=0;s.position.copy(a.pos).addScaledVector(a.vor,-1);s.position.y+=.6}}
   for(const q of this.alle)q.visible=!!ren;if(!ren)return;
   const M=MANN[serie],H=REIFEN[serie],O=this.P,ref=ren.st.ref,far=new THREE.Color();let n=0,r=0,ka=0,sl=0;const setz=(m,i)=>{O.updateMatrix();m.setMatrixAt(i,O.matrix)};
-  if(this.serie!==serie){this.serie=serie;let i=0;for(const a of ren.autos)for(const _ of M.leute){for(const [t,m] of this.leib.entries())m.setColorAt(i,t===0?far.setHex(0x23262b):t===3?far.setHex(0xe9ebee):Wagenbau.linear(a.farbe));i++}for(const m of this.leib)m.instanceColor.needsUpdate=true}
+  if(this.serie!==serie||this.bunt!==ren.lauf0){this.serie=serie;this.bunt=ren.lauf0;let i=0;for(const a of ren.autos)for(const _ of M.leute){for(const [t,m] of this.leib.entries())m.setColorAt(i,t===0?far.setHex(0x23262b):t===3?far.setHex(0xe9ebee):Wagenbau.linear(a.farbe));i++}for(const m of this.leib)m.instanceColor.needsUpdate=true}
   for(const a of ren.autos){const b=this.basis(ren.w,a.platz),B=a.box,x=B?a.platz-ren.x(a):99,nah=B&&B.ph==='an'&&x<45,steht=B&&B.ph==='stand',u=steht?Math.min(ref,B.u/B.T*ref):null;a.hub=0;a.kipp=0;
    if(steht)for(const [v,e,s] of M.heben){const h=glatt((u-v)/.35)*glatt((e-u)/.35);a.hub+=h*(s?.09:.13);a.kipp+=h*s*.075}
    M.leute.forEach((W,j)=>{let f,l,w=0,geh=0,y=0;const f0=(j-(M.leute.length-1)/2)*1.05,s=W[0];

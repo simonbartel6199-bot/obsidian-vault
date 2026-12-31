@@ -16621,7 +16621,7 @@
 "LU-T-00009": {
 "art": "termin",
 "f": {
-"ort": "Feuerwache; Zug 1 montags, Zug 2 dienstags, Zug 3 donnerstags, Zug 4 freitags",
+"ort": "Feuerwache; Zug 1 montags, Zug 2 dienstags, Zug 3 mittwochs, Zug 4 donnerstags",
 "regel": "jeder Zug wöchentlich"
 },
 "name": "Übungsdienste der vier Löschzüge"
@@ -19813,7 +19813,7 @@
 "art": "bauwerk",
 "f": {
 "adresse": "Am Wasserwerk 1 bis 4",
-"baujahre": "Standort: an der **B 540** zwischen Reetum und Norderhavn",
+"baujahre": "Standort: an der **B 1** zwischen Reetum und Norderhavn",
 "baustil": "Adresse: Am Wasserwerk 1 bis 4",
 "gf_bis": "1184",
 "gf_von": "1173",
