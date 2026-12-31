@@ -112,7 +112,7 @@ dokumentart: kanon
 | Lucía Navarro ↔ Ilka Vaughan | Lehrerinnen an der Grundschule Kirchacker; Navarro macht dort die Brandschutzerziehung |
 | Aoife Murphy → Meera Nair | Zahnmedizinische Fachangestellte in der Zahnarztpraxis im Versorgungszentrum |
 | Simon Bartel ↔ Henrik Jacobsen | Freunde seit der Jugendfeuerwehr und beide Gruppenführer an der Hauptwache; tagsüber treffen sich Schornsteinfeger und Zimmerer auf den Dächern des Viertels |
-| Simon Bartel ↔ Rangi Tamihana | kennen sich aus der Wehr; Tamihana fährt wie Simons Mutter Straßenbahn |
+| Simon Bartel ↔ Rangi Tamihana | kennen sich aus der Wehr; Tamihana fährt wie Simons Mutter Straßenbahn und bringt zum Dienstabend Brot aus seinem Erdofen mit |
 | Simon Bartel → Gráinne Turcotte | wohnt in ihrem Holzhaus am Mohnweg 18 zur Miete; der Anbau war früher der Stall ihrer Ziegen |
 | Simon Bartel → Cédric Gagné | kauft bei ihm das Lamm für den Grill |
 | Simon Bartel → Rhian Llewellyn | gab in ihrem Dorfladen den Lottoschein ab, der ihm 77.777 Euro brachte |

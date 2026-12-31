@@ -137,6 +137,7 @@ Alle vier gehören den Teams; Fahrerinnen und Fahrer zahlen ihren Anteil. Klasse
 #### Audi #11 · Audi RS 3 LMS TCR · aktuelle Generation · Werkstatt Griffin, Candlewick
 
 - **Team und Fahrerin:** Firglen Racing, Cariad Leone, Startnummer 11; Design „Menards Audi #11“.
+- **Name:** Hornet.
 - **Ausführung:** neongelb mit königsblauer Motorhaube, blauem Heck und blauem Streifen über den Schwellern; geschwungene Streifen in Rot und Orange auf Haube, Kotflügeln und Türen, Anbauteile schwarz mit roten Kanten, der Schriftzug „Menards“ weiß mit schwarzem Rand auf Haube und Seiten.
 - **Sponsoren:** Menards, Goodyear, Axalta.
 - **Renningenieur:** [[Vollprofil_Simon_Bartel II|Simon Bartel]], seit der Saison 2025.

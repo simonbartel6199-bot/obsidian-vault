@@ -19,6 +19,8 @@ dokumentart: kanon
 |---|---|---|---|
 | Vanessa Bartel, geb. Guthrie | 46 | Simons Mutter | mittel |
 | Frédéric Bartel | 48 | Simons Vater | mittel |
+| Bonnie und Alvar Bartel | 73 und 76 | Simons Großeltern, Eltern des Vaters | knapp |
+| Colette und Gordie Guthrie | 72 und 74 | Simons Großeltern, Eltern der Mutter | knapp |
 | Henrik Jacobsen | 27 | Freund aus der Jugendfeuerwehr; Gruppenführer an der Hauptwache | mittel |
 | Maïka Robin | 26 | Freundin seit der Kindheit; Freie evangelische Gemeinde | mittel |
 | Ricky Trickle | 29 | Freundin aus dem Rennteam; Fahrerin der Startnummer 87 | mittel |
@@ -333,8 +335,6 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 ## Cole Bobby
 
-*(Entwurf)*
-
 ### I · Steckbrief
 
 | Feld | |
@@ -405,7 +405,7 @@ Man begegnet ihm vor allem in der Boxengasse, am Kommandostand und in der Werkst
 
 Cariad ist 1,65 m groß und wiegt etwa 64 kg, eine leichte Sanduhrfigur, die von vorn und von hinten schmal wirkt und im Profil deutliche Kurven zeigt. Die Brust ist voll, rundlich bis leicht tropfenförmig, mit der meisten Fülle in der Mitte und unten; sie setzt breit am Brustkorb an, ragt deutlich nach vorn und lädt zu den Seiten aus. Unten und außen ist sie gleichmäßig gerundet: Die Unterseite schließt in einem vollen, weichen Bogen an den Brustkorb an, und die Außenseite wölbt sich von vorn gesehen ein Stück über ihn hinaus. Innen liegen die Ansätze weit auseinander, und das Dekolleté steigt weich und gefüllt an. Der Bauch ist sehr flach, dabei weich und entspannt, der Nabel sitzt ein wenig nach rechts und nach oben versetzt. Der Po ist klassisch pfirsichförmig, voll und rund nach hinten gewölbt und ganz weich, Muskeln und Knochen zeichnen sich kaum ab. Er setzt sehr hoch am unteren Rücken an, verläuft in einer senkrecht geschwungenen Linie nach unten und geht fließend in die Oberschenkel über; die Spalte ist sehr tief und so breit, dass sich die Ränder nicht berühren. Zwischen den Oberschenkeln bleibt eine ausgeprägte Lücke. Arme und Beine sind etwas voller und passen zum übrigen Körper, Hände, Finger, Füße und Zehen sind wohlproportioniert.
 
-Das Gesicht ist oval mit einem zarten herzförmigen Einschlag, das Kinn klein und abgerundet, die Kieferlinie sehr weich. Die Augen sind bernsteinfarben, groß, offen und mandelförmig, mit leicht aufschwingenden Winkeln und einem warmen, freundlichen Blick, die Wimpern normal lang und dicht, die Brauen schmal, in sanftem Bogen und klar gezeichnet. Die Nase ist klassisch geformt mit einer leichten Tendenz zur Stupsnase, die Lippen sind voll und sanft geschwungen, und weil die Mundwinkel ein wenig nach oben zeigen, scheint sie immer leicht zu lächeln. Die Haut ist olivfarben und dunkel gebräunt, mit einem auffälligen Muttermal; wo es sitzt: *(offen)*. Das Haar ist bernsteinfarben mit sehr dunklem Ansatz, brustlang, normal dicht, sanft gestuft und leicht gewellt, mit Seitenscheitel *(veränderlich)*; unter dem Helm trägt sie es zu einem tiefen Zopf.
+Das Gesicht ist oval mit einem zarten herzförmigen Einschlag, das Kinn klein und abgerundet, die Kieferlinie sehr weich. Die Augen sind bernsteinfarben, groß, offen und mandelförmig, mit leicht aufschwingenden Winkeln und einem warmen, freundlichen Blick, die Wimpern normal lang und dicht, die Brauen schmal, in sanftem Bogen und klar gezeichnet. Die Nase ist klassisch geformt mit einer leichten Tendenz zur Stupsnase, die Lippen sind voll und sanft geschwungen, und weil die Mundwinkel ein wenig nach oben zeigen, scheint sie immer leicht zu lächeln. Die Haut ist olivfarben und dunkel gebräunt, mit einem auffälligen Muttermal am linken Schlüsselbein. Das Haar ist bernsteinfarben mit sehr dunklem Ansatz, brustlang, normal dicht, sanft gestuft und leicht gewellt, mit Seitenscheitel *(veränderlich)*; unter dem Helm trägt sie es zu einem tiefen Zopf.
 
 Unter der Kleidung trägt sie feine Spitzenlingerie, einen Balconette-BH und einen Stringtanga mit Blütenspitze.
 
@@ -434,7 +434,7 @@ Für Simon ist Cariad die Fahrerin, deren Auto er betreut. Als sie zur Saison 20
 - Wärmt sich vor dem Start die Hände an Simons Thermosbecher mit der heißen Schokolade und gibt ihn halb leer zurück.
 - Fährt im Alltag so vorsichtig, dass ihre Mutter sie auslacht.
 - Fährt beim Erzählen jede Kurve mit der Hand nach, auch beim Abendessen.
-- Der Name, den sie ihrem Audi mit der Startnummer 11 gegeben hat: *(offen)*
+- Nennt ihren neongelben Audi mit der Startnummer 11 „Hornet“. Sie hat nachgelesen, dass auf den Flugzeugträgern die Hornet die Tomcat abgelöst hat, und erwähnt es vor jedem Rennen einmal in Rickys Hörweite.
 
 ---
 
@@ -450,28 +450,35 @@ Für Simon ist Cariad die Fahrerin, deren Auto er betreut. Als sie zur Saison 20
 | **Wohnort** | Kirchacker; mit Frau und Kind |
 | **Zuordnung** | Simons Bekannter aus der Wehr |
 | **Beruf** | Straßenbahnfahrer bei den Verkehrsbetrieben |
+| **Körpergröße** | 1,76 m |
 | **Beziehungsstatus** | verheiratet |
 | **Zugehörigkeiten** | Freiwillige Feuerwehr der Stadt, Hauptwache, Truppführer |
 
 ### II · Erscheinung und Auftreten
 
-Rangi ist mittelgroß und kräftig, mit einem breiten Gesicht, dunklen Augen und schwarzen Locken bis zum Kinn, die er im Dienst zusammenbindet *(veränderlich)*.
+Rangi ist 1,76 m groß und kräftig, mit einem breiten Gesicht, dunklen Augen und schwarzen Locken bis zum Kinn, die er im Dienst zusammenbindet *(veränderlich)*. Die Nase ist flach und breit, zwischen den oberen Schneidezähnen sitzt eine kleine Lücke, und wenn er lacht, verschwinden die Augen fast ganz. Seine Haut ist braun, die Unterarme sind schwer, und an den Händen hängt am Wochenende oft noch Mehl. Man hört ihn, bevor man ihn sieht. In der Bahn trägt er die Dienstjacke der Verkehrsbetriebe, zu Hause kurze Hosen, bis der erste Schnee liegen bleibt.
 
 ### III · Wesen
 
-*(offen)*
+Rangi ist laut, herzlich und weiß alles besser. Leider hat er fast immer recht. Er verbessert Wegbeschreibungen, Kochrezepte und Fahrgäste, die sich mit ihrem Anschluss sicher waren, und danach drückt er ihnen etwas zu essen in die Hand. Wer mit ihm streitet, geht mit einem Unrecht und einer vollen Brotdose nach Hause. In der Wehr lassen sie ihn ausreden, weil es schneller geht als nachzuschlagen.
+
+Er hat Heimweh nach Orten, an denen er noch nie war. In einer Schublade liegen Fahrpläne fremder Städte, und nach einer Spätschicht sucht er sich darin eine Verbindung heraus, mit Umstieg und Ankunftszeit. Gefahren ist er noch keine. Fragt ihn jemand, ob er Neuseeland vermisst, sagt er, da sei er ja schon gewesen.
 
 ### IV · Beruf und Alltag
 
 Er fährt im Schichtdienst Straßenbahn ([[Themenband_Nahverkehr II#2 · Die Verkehrsbetriebe|Themenband Nahverkehr]]). Bei der Wehr ist er seit 2015, heute als Löschmeister und Truppführer, Maschinist und Bootsführer, und führt die Motorkettensäge ([[Personenband_Feuerwehr II|Personenband Feuerwehr]]).
 
+An freien Tagen baut er mit seinem Kind eine Holzeisenbahn durch die ganze Wohnung. Sie fährt nach Fahrplan, und wer im Flur über die Gleise steigt, wird als Betriebsstörung durchgesagt. Im Garten backt er Brot im Erdofen, für viel mehr Leute, als kommen. Vom Rasen ist noch ein Streifen am Zaun übrig, und den hat seine Frau abgesteckt.
+
 ### V · Herkunft und Familie
 
-Er ist verheiratet und hat ein Kind. Seine Herkunft: *(offen)*.
+Rangi ist in Neuseeland geboren und kam mit vierzehn mit seinen Eltern nach Firbrook. In den ersten Wochen kannte er niemanden und fuhr nach der Schule Straßenbahn, jede Linie bis zur Endhaltestelle und zurück. Danach konnte er den Fahrplan auswendig und kannte die halbe Stadt. Von seinem Vater hat er den Erdofen, von seiner Mutter das Rechthaben. Er ist verheiratet und hat ein Kind.
 
 ### VI · Rolle im Gefüge
 
-Simon kennt ihn aus der Wehr. Weil Rangi wie Vanessa Bartel Straßenbahn fährt, weiß jeder der beiden ständig etwas über Simon, das er lieber für sich behalten hätte.
+Simon kennt ihn aus der Wehr. Weil Rangi wie Vanessa Bartel Straßenbahn fährt, weiß jeder der beiden ständig etwas über Simon, das er lieber für sich behalten hätte. Als über Rangis Garten zum ersten Mal Rauch stand, kam Simon als Schornsteinfeger nachsehen und blieb bis zum Abend, weil das Brot noch nicht fertig war. Seitdem bringt Rangi zu jedem Dienstabend einen Laib mit und erklärt allen, wie man ihn richtig schneidet.
+
+Man begegnet ihm im Führerstand, an der Hauptwache und an seinem Gartenzaun. Ohne ihn wüsste in der Wehr niemand, wann die letzte Bahn fährt.
 
 Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Kirchacker II|Örtliche Netz Kirchacker]].
 
