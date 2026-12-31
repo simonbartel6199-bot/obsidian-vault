@@ -27,4 +27,6 @@ Baujahr: Kaufmannshaus, Marktviertel · Stil: Backstein mit Treppengiebel · Sta
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-50 · Lundharder Bote, Redaktion · C]]
+- [[Lokalmedien_der_Lundharde#1 · Überblick]]
+- [[Lokalmedien_der_Lundharde#2 · Der Lundharder Bote]]
 - [[Stadtbuch_Reetum#Was dort steht]]

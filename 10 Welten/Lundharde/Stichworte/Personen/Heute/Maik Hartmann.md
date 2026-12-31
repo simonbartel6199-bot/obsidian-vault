@@ -7,7 +7,7 @@ aliases: ["LU-P-00984"]
 alter: 49
 viertel: []
 organisation: []
-rolle: "Trainer: Maik Hartmann (49)"
+rolle: "Trainer der ersten Mannschaft"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde"]

@@ -7,7 +7,7 @@ aliases: ["LU-P-01010"]
 alter: 58
 viertel: []
 organisation: []
-rolle: "Der Achter für die Querfahrt"
+rolle: "Ruderer"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde"]

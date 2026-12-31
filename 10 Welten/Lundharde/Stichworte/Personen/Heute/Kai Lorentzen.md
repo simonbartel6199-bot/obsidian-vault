@@ -6,8 +6,8 @@ welt: "[[Lundharde]]"
 aliases: ["LU-P-00802"]
 alter: 39
 viertel: []
-organisation: []
-rolle: "zuständig für die Kreisliga-Berichterstattung — und damit auch dafür, Wykers Kolumnentexte gegenzulesen …"
+organisation: ["[[Lundharder Bote]]"]
+rolle: "Sportredakteur"
 quelle: ["Lokalmedien_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -16,12 +16,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-39 Jahre · zuständig für die Kreisliga-Berichterstattung — und damit auch dafür, Wykers Kolumnentexte gegenzulesen, bevor sie in Druck gehen
+39 Jahre · Sportredakteur · Lundharder Bote
 
 ## Stichworte
+- berichtet über die Kreisliga und muss Wykers Kolumne gegenlesen, bevor sie in Druck geht
 
 ## Verbunden mit
-- 
+- [[Lundharder Bote]]
 
 ## Fundstellen
-- [[Lokalmedien_der_Lundharde#Die Redaktion]]
+- [[Lokalmedien_der_Lundharde#2 · Der Lundharder Bote]]

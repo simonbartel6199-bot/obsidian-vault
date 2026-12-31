@@ -7,7 +7,7 @@ aliases: ["LU-P-00937"]
 alter: 46
 viertel: []
 organisation: []
-rolle: "Steuermann: Enrico Reuter (46)"
+rolle: "Steuermann des Reetumer Achters"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde"]

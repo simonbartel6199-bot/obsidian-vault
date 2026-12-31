@@ -7,7 +7,7 @@ aliases: ["LU-P-00895"]
 alter: 54
 viertel: []
 organisation: []
-rolle: "Trainer: Andre Falk (54)"
+rolle: "Trainer der Herren"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde"]

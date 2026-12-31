@@ -10,7 +10,7 @@ organisation: []
 rolle: "Kioskbetreiber am Bahnhofsvorplatz"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum", "Lokalmedien_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ansgar Petsch
@@ -23,10 +23,12 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - verkauft Zeitungen, Tabak und Fahrkarten und hält dänische Blätter vorrätig, weil Ole-Heinz Lassen sie sonst nirgends bekäme
 - vor der Mauer
+- Jeden Morgen sitzt Ole-Heinz Lassen (71) auf der dritten Bank an der Promenade und liest die dänische Zeitung, die Ansgar Petsch (68) am Bahnhofskiosk für ihn zurücklegt
 
 ## Verbunden mit
-- [[Reetum]] · [[Ole-Heinz Lassen]]
+- [[Reetum]] · [[Ole-Heinz Lassen]] · [[Promenade]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Vor der Mauer]]
 - [[Stadtbuch_Reetum#15 · Menschen]]
+- [[Lokalmedien_der_Lundharde#8 · Ein Tag mit den Medien]]

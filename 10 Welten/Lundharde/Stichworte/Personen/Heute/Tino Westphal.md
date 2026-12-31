@@ -7,7 +7,7 @@ aliases: ["LU-P-01004"]
 alter: 49
 viertel: []
 organisation: []
-rolle: "Steuermann: Tino Westphal (49)"
+rolle: "Steuermann des Nesborger Achters"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde"]

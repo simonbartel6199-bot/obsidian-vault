@@ -7,7 +7,7 @@ aliases: ["LU-P-00917"]
 alter: 38
 viertel: []
 organisation: []
-rolle: "Trainerin: Nathalie Schröter (45)"
+rolle: "Torwarttrainerin der Frauen"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde"]

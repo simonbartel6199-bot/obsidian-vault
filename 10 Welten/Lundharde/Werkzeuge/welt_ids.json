@@ -1026,9 +1026,11 @@
 "LU-T|Kreisterminkalender_der_Lundharde.md|Sandhörn|Probe des Shantychors": "LU-T-00123",
 "LU-T|Persoenliche_Terminkalender_Lundharde.md||Titel": "LU-T-00139",
 "LU-V|Anglerverein Nordau": "LU-V-00001",
+"LU-V|Blaskapelle Lundharde": "LU-V-00042",
 "LU-V|Buchclub": "LU-V-00002",
 "LU-V|Dansk Forening Reetum": "LU-V-00003",
 "LU-V|Denkmalschutzverein Reetum": "LU-V-00004",
+"LU-V|Domchor Nesborg": "LU-V-00043",
 "LU-V|Dorfverein Langby": "LU-V-00005",
 "LU-V|Eisenbahnverein Reetum": "LU-V-00006",
 "LU-V|Feuerwehrverein Bakendorp": "LU-V-00007",
@@ -1043,10 +1045,14 @@
 "LU-V|Heimatverein Nesborg": "LU-V-00016",
 "LU-V|Heimatverein Reetum": "LU-V-00017",
 "LU-V|Hollandsche Kring Frederikskoog": "LU-V-00018",
+"LU-V|Hospizgruppe Nesborg": "LU-V-00044",
+"LU-V|Jazzensemble Nesborg": "LU-V-00045",
 "LU-V|Kleingartenverein Am Wall": "LU-V-00019",
+"LU-V|Kunstverein Lundharde": "LU-V-00046",
 "LU-V|Kurverein Nesborg": "LU-V-00020",
 "LU-V|Langbyer SV 1932": "LU-V-00021",
 "LU-V|Leuchtturmverein Sandhörn": "LU-V-00022",
+"LU-V|Marienkantorei": "LU-V-00047",
 "LU-V|Mennonitischer Gemeindeverein": "LU-V-00023",
 "LU-V|Museumsverein Nesborg": "LU-V-00024",
 "LU-V|Naturfreunde Bakenoog": "LU-V-00025",
@@ -1061,6 +1067,7 @@
 "LU-V|Segelverein Frederikskoog": "LU-V-00034",
 "LU-V|Shantychor Sandhörn": "LU-V-00035",
 "LU-V|Soleclub Nesborg": "LU-V-00036",
+"LU-V|Straußjugend Nesborg": "LU-V-00048",
 "LU-V|Tennisclub Nesborg": "LU-V-00037",
 "LU-V|Turnerschaft Reetum": "LU-V-00038",
 "LU-V|Wanderverein Holtum": "LU-V-00039",
@@ -1081,6 +1088,6 @@
 "LU-R": 33,
 "LU-S": 171,
 "LU-T": 139,
-"LU-V": 41
+"LU-V": 48
 }
 }

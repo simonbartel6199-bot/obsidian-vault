@@ -1235,7 +1235,7 @@
    "geburtsjahr": 1991,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "S 5 · Presse und Medien"
+   "rolle": "Redakteurin für Blaulicht und Katastrophenschutz"
   },
   {
    "id": "LU-P-00124",
@@ -5775,7 +5775,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "steht angeblich um vier Uhr auf, bestreitet aber, dass es ihm etwas ausmacht"
+   "rolle": "Moderator der Frühsendung"
   },
   {
    "id": "LU-P-00585",
@@ -5785,7 +5785,7 @@
    "geburtsjahr": 1993,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "kennt viele Hörer inzwischen beim Vornamen, nach Jahren gleicher Anrufer"
+   "rolle": "Moderatorin des Wunschkonzerts"
   },
   {
    "id": "LU-P-00586",
@@ -5795,7 +5795,7 @@
    "geburtsjahr": 1978,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "ehemals beim NDR, kam vor zehn Jahren zurück in den Kreis"
+   "rolle": "Sprecher der Abendnachrichten"
   },
   {
    "id": "LU-P-00587",
@@ -5805,7 +5805,7 @@
    "geburtsjahr": 1997,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "jüngste feste Stimme, macht die Gespräche mit lokalen Vereinen und Betrieben"
+   "rolle": "Moderatorin von „Feierabend“"
   },
   {
    "id": "LU-P-00588",
@@ -5815,7 +5815,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Moderation"
+   "rolle": "Moderatorin von Lundharde TV; Moderation"
   },
   {
    "id": "LU-P-00589",
@@ -5825,7 +5825,7 @@
    "geburtsjahr": 2002,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kamera und Schnitt"
+   "rolle": "Kamera und Schnitt bei Lundharde TV; Kamera und Schnitt"
   },
   {
    "id": "LU-P-00590",
@@ -7861,7 +7861,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "seit elf Jahren im Amt, gilt als unbestechlich bei Anzeigenkunden"
+   "rolle": "Chefredakteurin des Lundharder Boten"
   },
   {
    "id": "LU-P-00801",
@@ -7871,7 +7871,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "pendelt über die Herrenbrücke, kennt jeden Ratsbeschluss vor der Sitzung"
+   "rolle": "Leiter der Lokalredaktion Nesborg"
   },
   {
    "id": "LU-P-00802",
@@ -7881,7 +7881,7 @@
    "geburtsjahr": 1987,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "zuständig für die Kreisliga-Berichterstattung — und damit auch dafür, Wykers Kolumnentexte gegenzulesen, bevor sie in Dr"
+   "rolle": "Sportredakteur"
   },
   {
    "id": "LU-P-00803",
@@ -7891,7 +7891,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "kennt vermutlich mehr Geburtsdaten im Kreis auswendig als das Einwohnermeldeamt"
+   "rolle": "Redakteurin für Familienanzeigen und Leserbriefe"
   },
   {
    "id": "LU-P-00804",
@@ -7901,7 +7901,7 @@
    "geburtsjahr": 1988,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "arbeitet sonst in der Tourist-Info, macht das Heft nebenbei"
+   "rolle": "Redakteurin des Kurmagazins"
   },
   {
    "id": "LU-P-00805",
@@ -7911,7 +7911,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Wissenschaftsjournalist, kommt eigentlich vom Boten, macht das Heft als Nebenprojekt"
+   "rolle": "Redakteur des Hafenmagazins; Redakteur des Hafenmagazins — ist Wissenschaftsjournalist beim Boten u"
   },
   {
    "id": "LU-P-00806",
@@ -7921,7 +7921,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "ehemals bei einer großen Boulevardzeitung, kam vor Jahren „zur Ruhe\" in den Kreis — und fand hier trotzdem genug Stoff"
+   "rolle": "Herausgeberin und Chefredakteurin von Lundharde Intern"
   },
   {
    "id": "LU-P-00807",
@@ -7931,7 +7931,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "zweisprachig aufgewachsen, macht die Sendung neben ihrem eigentlichen Beruf als Lehrerin"
+   "rolle": "Moderatorin von „Dansk Time“"
   },
   {
    "id": "LU-P-00808",
@@ -8813,7 +8813,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Andre Falk.md",
    "geburtsjahr": 1972,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Trainer der Herren"
   },
   {
    "id": "LU-P-00896",
@@ -9032,7 +9033,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Annika Fromm.md",
    "geburtsjahr": 1988,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Torwarttrainerin der Frauen"
   },
   {
    "id": "LU-P-00918",
@@ -9231,7 +9233,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Enrico Reuter.md",
    "geburtsjahr": 1980,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Steuermann des Reetumer Achters"
   },
   {
    "id": "LU-P-00938",
@@ -9240,7 +9243,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Marcus Meier.md",
    "geburtsjahr": 1998,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderer"
   },
   {
    "id": "LU-P-00939",
@@ -9249,7 +9253,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Mario Naumann.md",
    "geburtsjahr": 1995,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderer"
   },
   {
    "id": "LU-P-00940",
@@ -9258,7 +9263,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/René Roth.md",
    "geburtsjahr": 2000,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderer"
   },
   {
    "id": "LU-P-00941",
@@ -9267,7 +9273,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Robert Sander.md",
    "geburtsjahr": 1997,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderer"
   },
   {
    "id": "LU-P-00942",
@@ -9276,7 +9283,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Ronny Vogt.md",
    "geburtsjahr": 1993,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderer"
   },
   {
    "id": "LU-P-00943",
@@ -9285,7 +9293,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sascha Voigt.md",
    "geburtsjahr": 1999,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderer"
   },
   {
    "id": "LU-P-00944",
@@ -9294,7 +9303,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Oliver Witt.md",
    "geburtsjahr": 1996,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderer"
   },
   {
    "id": "LU-P-00945",
@@ -9303,7 +9313,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Thorben Winkler.md",
    "geburtsjahr": 2001,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderer"
   },
   {
    "id": "LU-P-00946",
@@ -9342,7 +9353,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Peter Vogel.md",
    "geburtsjahr": 1970,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Trainer der Herren"
   },
   {
    "id": "LU-P-00950",
@@ -9511,7 +9523,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Daniela Arnold.md",
    "geburtsjahr": 1983,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Trainerin der Frauen"
   },
   {
    "id": "LU-P-00967",
@@ -9690,7 +9703,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Maik Hartmann.md",
    "geburtsjahr": 1977,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Trainer der ersten Mannschaft"
   },
   {
    "id": "LU-P-00985",
@@ -9889,7 +9903,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Tino Westphal.md",
    "geburtsjahr": 1977,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Steuermann des Nesborger Achters"
   },
   {
    "id": "LU-P-01005",
@@ -9898,7 +9913,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Björn Ackermann.md",
    "geburtsjahr": 1996,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderer"
   },
   {
    "id": "LU-P-01006",
@@ -9907,7 +9923,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Eckhart Bach.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderer"
   },
   {
    "id": "LU-P-01007",
@@ -9916,7 +9933,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Reiner Brunner.md",
    "geburtsjahr": 1979,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderer"
   },
   {
    "id": "LU-P-01008",
@@ -9925,7 +9943,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Stephan Busse.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderer"
   },
   {
    "id": "LU-P-01009",
@@ -9934,7 +9953,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Ulrich Böhm.md",
    "geburtsjahr": 1971,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderer"
   },
   {
    "id": "LU-P-01010",
@@ -9943,7 +9963,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Wilfried Dietz.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderer"
   },
   {
    "id": "LU-P-01011",
@@ -9952,7 +9973,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Philipp Grabowski.md",
    "geburtsjahr": 1999,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderer"
   },
   {
    "id": "LU-P-01012",
@@ -9961,7 +9983,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Andre Kaiser.md",
    "geburtsjahr": 1983,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderer"
   },
   {
    "id": "LU-P-01013",

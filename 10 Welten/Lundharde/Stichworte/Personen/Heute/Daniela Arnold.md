@@ -7,7 +7,7 @@ aliases: ["LU-P-00966"]
 alter: 43
 viertel: []
 organisation: []
-rolle: "Trainerin: Daniela Arnold (43)"
+rolle: "Trainerin der Frauen"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde"]

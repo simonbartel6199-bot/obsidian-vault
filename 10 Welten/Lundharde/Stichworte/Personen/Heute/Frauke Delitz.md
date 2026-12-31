@@ -6,8 +6,10 @@ welt: "[[Lundharde]]"
 aliases: ["LU-P-00800"]
 alter: 52
 viertel: []
-organisation: []
-rolle: "seit elf Jahren im Amt, gilt als unbestechlich bei Anzeigenkunden"
+organisation: ["[[Lundharder Bote]]"]
+rolle: "Chefredakteurin des Lundharder Boten"
+ort: ["[[Lundharder Bote, Redaktion (Reetum)]]"]
+ort_art: "Organisation"
 quelle: ["Lokalmedien_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -16,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · seit elf Jahren im Amt, gilt als unbestechlich bei Anzeigenkunden
+52 Jahre · Chefredakteurin des Lundharder Boten · Lundharder Bote
 
 ## Stichworte
+- ist seit elf Jahren im Amt und gilt als unbestechlich, auch bei Anzeigenkunden
 
 ## Verbunden mit
-- 
+- [[Lundharder Bote]]
 
 ## Fundstellen
-- [[Lokalmedien_der_Lundharde#Die Redaktion]]
+- [[Lokalmedien_der_Lundharde#2 · Der Lundharder Bote]]

@@ -7,7 +7,7 @@ aliases: ["LU-P-00949"]
 alter: 56
 viertel: []
 organisation: []
-rolle: "Trainer: Peter Vogel (56)"
+rolle: "Trainer der Herren"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde"]

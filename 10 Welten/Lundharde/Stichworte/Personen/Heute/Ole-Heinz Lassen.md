@@ -10,7 +10,7 @@ organisation: []
 rolle: "pensionierter Fährkapitän"
 ort: ["[[Kaiviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum", "Lokalmedien_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ole-Heinz Lassen
@@ -24,6 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Däne, sitzt jeden Morgen auf derselben Bank an der Promenade und liest Zeitung
 - Wer sich dazusetzt, bekommt Geschichten, die alle wahr sein könnten
 - Kaiviertel
+- Jeden Morgen sitzt Ole-Heinz Lassen (71) auf der dritten Bank an der Promenade und liest die dänische Zeitung, die Ansgar Petsch (68) am Bahnhofskiosk für ihn zurücklegt
 
 ## Verbunden mit
 - [[Kaiviertel]] · [[Ansgar Petsch]] · [[Klaus-Hauke Lorenzen]] · [[Promenade]]
@@ -31,3 +32,4 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Kaiviertel]]
 - [[Stadtbuch_Reetum#15 · Menschen]]
+- [[Lokalmedien_der_Lundharde#8 · Ein Tag mit den Medien]]
