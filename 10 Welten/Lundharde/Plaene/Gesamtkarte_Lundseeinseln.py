@@ -182,7 +182,7 @@ ACHS = [((541.7, 117.1), (549.6, 98.4)), ((417.8, 131.1), (420.2, 110.9)), ((293
 PFAD = [((539.3, 122.9), (532.7, 138.7), (531.5, 168.5), (524.3, 180.6)), ((417, 137.3), (415, 154.3), (420.2, 158), (386.6, 191.8), (374.4, 455.4)), ((294.9, 151.5), (298.3, 168.3), (298.6, 195.7), (325.7, 216.7)), ((203.1, 222.2), (211.5, 237.2), (217.5, 264.7), (244.4, 268.2)), ((152.3, 327.4), (165.1, 338.8), (196.6, 357), (248.6, 392.3), (345, 470)), ((152.9, 444.7), (169, 450.5), (193.3, 462.6), (206.2, 479.8)),
         ((153.1, 561.4), (170, 558.4), (206.8, 543), (248.7, 527.6)), ((179.3, 676), (192.8, 665.4), (203.5, 649.5), (223.7, 643.6), (350, 482.5)), ((262.4, 795.1), (268.8, 779.2), (265.4, 728), (322.5, 699.4)), ((385.7, 831.7), (384.9, 814.5), (386, 770.5), (359.5, 738.7)), ((498.2, 790.9), (490.8, 775.4), (474.6, 726.4), (433.8, 685.6)), ((574, 695.4), (560.9, 684.3), (516.5, 666.7), (485.3, 613.9), (372, 480)),
         ((598.3, 582.8), (581.7, 578.5), (572.5, 590.9), (530.6, 570.9)), ((601.1, 467.4), (584.4, 471.5), (542.7, 459.6), (498.6, 488)), ((604.4, 351.5), (590.6, 361.8), (563.4, 369.3), (551.9, 382.8), (385.6, 460)), ((607.7, 235.1), (596.8, 248.4), (587.4, 267.9), (550.4, 311.6))]
-REIH = [13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 15, 14]   # rechtsherum ab dem Fähranleger
+REIH = [13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 15, 14]   # rechtsherum ab dem Anleger
 ART = {"F": ("Ferienwohnung", "#a8322a"), "D": ("dauerhaft bewohnt", "#8a4a2a"), "H": ("Fischerhütte", "#6f5638")}
 RORBU = []
 for nr, i in enumerate(REIH, 1):
@@ -222,8 +222,8 @@ for r in FELS:                                                    # Felsrippen: 
     a, u, v = r[0], r[1]-r[0], r[3]-r[0]; o_ = np.array([a+u*x+v*(y+z) for x, y, z in [(t, 0, rng.uniform(-.12, .22)) for t in np.linspace(0, 1, 9)]+[(t, 1, rng.uniform(-.22, .12)) for t in np.linspace(1, 0, 9)]])
     fl(o_, "#b9b3a2", "Felsrippe am Ufer", "#6a625a", .8); sam([[a+u*t+v*.1, a+u*(t+.05)+v*.85] for t in (.14, .3, .47, .63, .82)], 'fill="none" stroke="#8f8877" stroke-width=".9"', "Klüfte", False)
 for h in RORBU: zug(h["pfad"], "#8f7f58", 1.7, ""); zug(h["pfad"], "#e0d3a8", 1.2, "Trampelpfad")
-zug(FWEG, "#8f7f58", 2.4, ""); zug(FWEG, "#e0d3a8", 1.8, "Trampelpfad vom Fähranleger zum Gemeinschaftshaus")
-fl(FANL, "#b9a27a", "Fähranleger an der Ostseite, 44 x 10 m", KON, .7); sam([[FANL[1]+(FANL[0]-FANL[1])*t, FANL[2]+(FANL[3]-FANL[2])*t] for t in np.linspace(.04, .96, 22)], 'fill="none" stroke="#7d6a48" stroke-width=".35"', "Bohlen", False)
+zug(FWEG, "#8f7f58", 2.4, ""); zug(FWEG, "#e0d3a8", 1.8, "Trampelpfad vom Anleger zum Gemeinschaftshaus")
+fl(FANL, "#b9a27a", "Anleger an der Ostseite, 44 x 10 m", KON, .7); sam([[FANL[1]+(FANL[0]-FANL[1])*t, FANL[2]+(FANL[3]-FANL[2])*t] for t in np.linspace(.04, .96, 22)], 'fill="none" stroke="#7d6a48" stroke-width=".35"', "Bohlen", False)
 def rorbu(h, l, b, fa, komm, sw=.35):
     c, u = h.mean(0), ein(h[0]-h[1]); fl(h, fa, komm, P["papier"], 1.1); fl(re_(c, u, l+1.1, b+1.1), "none", "", KON, sw); n = quer(u); sam([[c+n*b/2*s+u*l*t, c+u*l*t] for s in (1, -1) for t in np.linspace(-.42, .42, 9)], 'fill="none" stroke="#5a1a16" stroke-opacity=".45" stroke-width=".25"', "Dachbretter", False); zug(np.array([c-u*l/2, c+u*l/2]), P["papier"], .5, "First")
 for h in RORBU:
@@ -238,7 +238,7 @@ txt(GEM.mean(0)+A(0, -20), "Gemeinschaftshaus mit Sauna", 15, fett=True)
 for r, dx, dy in zip(FELS, (0, 0, 0, 0), (28, -20, 26, 30)): txt(r.mean(0)+A(dx, dy), "Felsrippe", 11, kursiv=True)
 for (m, _), s in zip(WIESE[1:4], ("Wiese",)*3): txt(m, s, 14, kursiv=True)
 txt(f1(320, 260), "Kiefernbestand", 17, kursiv=True); txt(f1(460, 640), "Kiefernbestand", 17, kursiv=True); txt(bei(FWEG, 150)[0]+A(0, -6), "Trampelpfad", 11, -3, kursiv=True)
-HF = f1(645, 451.5); kreis(HF, 9, P["papier"], "Haltestelle Fischerwerder", f' stroke="{P["rot"]}" stroke-width="3"'); txt(HF+A(0, 4.3), "H", 12, farbe=P["rot"], fett=True, halo=False); txt(HF+A(14, 5), "Fischerwerder", 15, farbe=P["rot"], fett=True, anker="start"); txt(HF+A(14, 20), "Fähranleger", 12, farbe=P["rot"], anker="start")
+HF = f1(645, 451.5); txt(HF+A(14, 5), "Anleger", 15, fett=True, anker="start")   # keine Haltestelle: auf die Insel kommt man nur mit dem eigenen Boot (Simon, 31.12.2026)
 txt(A(22668, 27302), "Fischerwerder", 46, fett=True, anker="start"); txt(A(22670, 27326), "Insel im Süden des Lundsees, 590 × 916 m · sechzehn Rorbu-Häuser", 16, anker="start"); q_, u_ = bei(SL3, lage_ := 4150) if False else (A(23690, 27545), ein(A(330, 290))); txt(q_+A(12, -12), "Seelinie 3", 16, 45, "#24506e", kursiv=True, halo=False); txt(A(22745, 28440), "Lundsee", 44, 0, "#24506e", kursiv=True, halo=False)
 w("</g>"); leiste(VF, LF, (("#a8322a", "Ferienwohnung"), ("#8a4a2a", "dauerhaft bewohnt"), ("#6f5638", "Fischerhütte"), ("#8a6a4a", "Gemeinschaftshaus"), ("#b9a27a", "Steg, Anleger"), ("#e0d3a8", "Trampelpfad"), ("#5f8a4a", "Kiefern"), ("#b3cf8d", "Wiese"), ("#b9b3a2", "Fels")), 3, 235, 50, "200 m", ""); SVG_F = "\n".join(out)
 
@@ -252,8 +252,7 @@ GEB = [(n, "Schloßwerder", na, "R-39", SWP[n]) for n, na, *_ in SWH]+[(h["nr"],
 K.reg["hausnummern"] += [[round(float(c[0])), round(float(c[1])), n, s] for n, s, _, _, c in GEB]
 K.reg["oeffentlich"] += [dict(name=na, nummer=kn, adresse=f"{s} {n}", x=round(float(c[0])), y=round(float(c[1])), ort=s) for n, s, na, kn, c in GEB if na]
 K.reg["beschriftungen"] += [[round(float(c[0])), round(float(c[1])), na] for n, s, na, kn, c in GEB if na]
-K.hal["haltestellen"] += [dict(ort="Schloßwerder", name="Schloßwerder", lage="Besucheranleger am Ostrand der Insel", x=round(float(KAI.mean(0)[0])), y=round(float(KAI.mean(0)[1])), linien=["Seerundfahrten der Weißen Flotte"], umstieg=[]),
-                          dict(ort="Fischerwerder", name="Fischerwerder", lage="Fähranleger an der Ostseite der Insel", x=round(float(HF[0])), y=round(float(HF[1])), linien=[], umstieg=[])]
+K.hal["haltestellen"] += [dict(ort="Schloßwerder", name="Schloßwerder", lage="Besucheranleger am Ostrand der Insel", x=round(float(KAI.mean(0)[0])), y=round(float(KAI.mean(0)[1])), linien=["Seerundfahrten der Weißen Flotte"], umstieg=[])]
 for n_, x in (("Gesamtkarte_Schlosswerder.svg", SVG_S), ("Gesamtkarte_Fischerwerder.svg", SVG_F), ("Strassenregister.json", json.dumps(K.reg, ensure_ascii=False)), ("Haltestellen.json", json.dumps(K.hal, ensure_ascii=False, indent=1))):
     open(os.path.join(K.ZIEL if n_.endswith(".svg") else K.WERK, n_), "w", encoding="utf-8").write(x+"\n")
 if __name__ == "__main__":

@@ -114,7 +114,7 @@ ZAEHLUNG = {"Langby": "An den Gassen beginnt der Nordast an der Langen Straße m
             "Holtum": "Der Sandweg beginnt an der Einmündung des Mittelwegs und zählt erst nach Norden, dann nach Süden weiter. Köhlerweg und Westerweg zählen vom Süderweg aus, die übrigen Wege vom Sandweg.",
             "Osterlund": "Alle Häuser stehen am Dorfplatz und zählen rechtsherum, von der Zufahrt aus.",
             "Schloßwerder": "Die Insel selbst ist die Adresse; 1 ist das Schloss, danach folgen die Bauten im Garten.",
-            "Fischerwerder": "Keine Straße; die Häuser zählen rechtsherum vom Fähranleger aus, 17 ist das Gemeinschaftshaus in der Mitte.",
+            "Fischerwerder": "Keine Straße; die Häuser zählen rechtsherum vom Anleger aus, 17 ist das Gemeinschaftshaus in der Mitte.",
             "Campingplatz an der Küste": "Die Stellplätze zählen vom Eingang aus, erst die Dauerstandplätze (1–90), dann die Touristikplätze (91–244).",
             "Campingplatz am See": "Die Stellplätze zählen vom Eingang aus, erst die Dauerstandplätze (1–45), dann die Touristikplätze (46–149). Eingang und Wohnhaus stehen am Landzungenweg.",
             "Höfe": "Der Hofname ist die Adresse. Das Wohnhaus trägt die 1, weitere Nummern haben nur Gebäude, in denen jemand wohnt oder übernachtet. Lage und Zufahrt je Hof auf dem Blatt `Gesamtkarte_Hof_<Name>.svg`.",
@@ -139,7 +139,7 @@ def schreiben():
             if v["ort"] != ort: continue
             n = [int(n) for _, _, n, k in HN if k == s]; o.append(f"| {s} | {v['art']} | {sum(map(lg, v['verlauf'])):.0f} m | {f'{min(n)}–{max(n)}' if n else '–'} | {len(n)} |")
         o += ["", f"### Öffentliche Gebäude, Läden, Betriebe {IN(ort)}", "", "| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |", "|---|---|---|---|"]+[f"| {e['name']} | {e['nummer'] or '–'} | {e['adresse']} | {e['x']} / {e['y']} |" for e in R["oeffentlich"] if e.get("ort", "Langby") == ort]
-        if ort == "Höfe": continue
+        if ort == "Höfe" or not any(h["ort"] == ort for h in HS["haltestellen"]): continue   # Fischerwerder hat keine Haltestelle
         o += ["", f"### Haltestellen in {ort}", "", "| Haltestelle | Lage | Linien | Umstieg |", "|---|---|---|---|"]+[f"| {h['name']} | {h['lage']} | {', '.join(h['linien'])} | {', '.join(h['umstieg']) or '–'} |" for h in HS["haltestellen"] if h["ort"] == ort]
         for n, l in HS["linienwege"].items():
             if ort in n: o += ["", f"**{n}:** "+" – ".join(l)]

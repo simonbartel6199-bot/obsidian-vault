@@ -1469,7 +1469,7 @@ Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Fischerwerder.svg|Gesamtkarte, A
 
 **Neun Ferienwohnungen** · **vier dauerhaft bewohnt** · **drei Fischerhütten**.
 
-Die Häuser zählen rechtsherum, vom Fähranleger aus:
+Die Häuser zählen rechtsherum, vom Anleger aus:
 
 - **1, 5, 10** Fischerhütten
 - **4, 8, 12, 16** dauerhaft bewohnt
@@ -1478,9 +1478,9 @@ Die Häuser zählen rechtsherum, vom Fähranleger aus:
 
 #### Wie man sich bewegt
 
-**Kein Rundweg und keine Straße.** Man kommt **per Boot** und läuft durch den Wald — von jedem Haus führt ein **Trampelpfad** hinein.
+**Kein Rundweg und keine Straße.** Man kommt **nur mit dem eigenen Boot** und läuft durch den Wald — von jedem Haus führt ein **Trampelpfad** hinein.
 
-**Fähranleger** an der Ostseite.
+**Anleger** an der Ostseite. Eine Fähre oder ein Rundfahrtschiff hält hier nicht.
 
 #### Das Gemeinschaftshaus
 
