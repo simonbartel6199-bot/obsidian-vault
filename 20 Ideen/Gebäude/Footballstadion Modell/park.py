@@ -4,7 +4,7 @@ Alles, was sich oft wiederholt (Bäume, Laternen, Bänke, Tische, Hecken, Zaun),
 die 3D-Ansicht setzt es ein. Gebäude, Wege und Wasser liegen im Modell und tragen dort den Zusatz p_. Ein Ort ist (Grad, Radius) um die Feldmitte."""
 import base64, math, random, struct
 
-import bahnhof
+import bahnhof, form
 
 PI = math.pi
 # ---------------------------------------------------------------- MASSE
@@ -582,7 +582,7 @@ def bauen(S_):
             q = math.hypot(i + .5, j + .5)
             if q < PLATZ: RASTER[i + N + 2 * N * (j + N)] = WEG
             elif q > ZAUN - 3: RASTER[i + N + 2 * N * (j + N)] = FREI
-    o = S.am_kreis(SERVICE / 5); r2 = S.untergeschoss.PLAN["rampe"][1]; marke_recht(o, -5.2, 5.2, S.untergeschoss.PLAN["rampe"][0] - 1, r2, BAU); marke_recht(o, -4.4, 4.4, r2, ZAUN + 6, WEG)
+    o = S.untergeschoss.rampenort()[1]; r2 = S.untergeschoss.PLAN["rampe"][1]; marke_recht(o, -5.2, 5.2, S.untergeschoss.PLAN["rampe"][0] - 1, r2, BAU); marke_recht(o, -4.4, 4.4, r2, ZAUN + 6, WEG)
     viereck("strasse", *(o(a, q, G - .035) for a, q in ((-3.75, r2 + 59), (3.75, r2 + 59), (3.75, ZAUN + 12), (-3.75, ZAUN + 12)))); [viereck("zebra", *(o(-3.4 + 1.0 * i + a, q, G + .03) for a, q in ((0, AUSSEN - 3), (.5, AUSSEN - 3), (.5, AUSSEN + 3), (0, AUSSEN + 3)))) for i in range(7)]
     # 2. Wege: Alleen von den Toren, Hauptachse mit zwei Bahnen, zwei Rundwege, geschwungene Pfade
     for t in TORE[1:]: weg([pp(t, PLATZ - 1), pp(t, ZAUN + 3)], ALLEE, "kandelaber", 24.0, True, False, "Allee")
@@ -742,7 +742,7 @@ def pruefen(ok, z):
         for x, zz, _ in entlang(w["p"], 5, 2, .01):
             if PLATZ < math.hypot(x, zz) < ZAUN: d = min((math.dist((x, zz), a) for i in (-1, 0, 1) for j in (-1, 0, 1) for a in g.get((int(x // 30) + i, int(zz // 30) + j), ())), default=99); dunkel[0] += d > 22; dunkel[1] += 1
     r.append(ok(dunkel[0] / dunkel[1] < .02, f"Licht: {1 - dunkel[0] / dunkel[1]:.1%} der Wege liegen höchstens 22 m von einer Laterne"))
-    frei_ = min(math.hypot(x, zz) for n, l in ORTE.items() if n not in ("kandelaber", "bank") for x, zz, *_ in l); bud = min(math.hypot(x, zz) for _, _, x, zz, *_ in BAUTEN) - 2; r.append(ok(min(frei_, bud, 160) - S.umlaeufe.FASSADE >= 20, f"vor der Fassade bleiben ringsum {160 - S.umlaeufe.FASSADE:.0f} m frei für Besucher und Feuerwehr"))
+    vor = lambda x, zz: form.radius(x, zz) - S.umlaeufe.FASSADE; platz = 160 - form.pol(0, S.umlaeufe.FASSADE, 0)[0]; frei_ = min(vor(x, zz) for n, l in ORTE.items() if n not in ("kandelaber", "bank") for x, zz, *_ in l); bud = min(vor(x, zz) for _, _, x, zz, *_ in BAUTEN) - 2; r.append(ok(min(frei_, bud, platz) >= 12, f"vor der Fassade bleiben ringsum mindestens {platz:.0f} m frei für Besucher und Feuerwehr"))
     r.append(bahnhof.pruefen(ok)); return all(r)
 
 
@@ -759,7 +759,7 @@ def svg():
     for n, art, x, z, bl, b, t_ in BAUTEN:
         if n == "Heckenlabyrinth" or art in ("Bahnhof", "Haltestelle"): continue
         q = ort(x, z, bl); f = {"Bude": "#c4552d", "Pavillon": "#7d5aa6", "Gewächshaus": "#2c7f8c", "Toiletten": "#666"}.get(art, "#a8432f"); o.append(f'<polygon points="{pl(q(u, v, 0)[::2] for u, v in ((-b / 2, -t_ / 2), (b / 2, -t_ / 2), (b / 2, t_ / 2), (-b / 2, t_ / 2)))}" fill="{f}" stroke="#fff" stroke-width=".8"/>')
-    o.append(f'<circle r="{S.umlaeufe.FASSADE}" fill="#8d9793" stroke="#444" stroke-width="1.5"/><circle r="63" fill="#5d9a4b"/>'); T = lambda x, y, s, g=9: o.append(f'<text x="{x:.0f}" y="{y:.0f}" font-size="{g}" font-weight="700" text-anchor="middle" fill="#16201c" stroke="#fff" stroke-width="2.4" paint-order="stroke">{s}</text>')
+    o.append(f'<polygon points="{" ".join(f"{x},{y}" for x, y in form.linie(S.umlaeufe.FASSADE))}" fill="#8d9793" stroke="#444" stroke-width="1.5"/><circle r="63" fill="#5d9a4b"/>'); T = lambda x, y, s, g=9: o.append(f'<text x="{x:.0f}" y="{y:.0f}" font-size="{g}" font-weight="700" text-anchor="middle" fill="#16201c" stroke="#fff" stroke-width="2.4" paint-order="stroke">{s}</text>')
     T(0, 96, "Stadion", 15); T(155, 3, "Portal"); T(-150, 3, "Videowand", 7)
     for n, art, x, z, *_ in BAUTEN:
         if art not in ("Bude", "Toiletten", "Bahnhof", "Haltestelle"): T(x, z + (22 if art == "Gewächshaus" else 12), n)

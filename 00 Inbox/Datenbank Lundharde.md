@@ -12,9 +12,8 @@ dokumentart: arbeit
 - Zahl weicht ab: Bakendorp (LU-N-00001), baujahr: 2024 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]] · 2023 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]]
 - Zahl weicht ab: Frederikskoog (LU-N-00002), baujahr: 2026 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]] · 2020 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]]
 - Zahl weicht ab: Langby (LU-N-00004), baujahr: 2021 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]] · 2020 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]]
-- Zahl weicht ab: Lundharde TV, Studio (Reetum) (R-54), Einwohner: 120 in [[Hoefebuch_der_Lundharde#Höfebuch der Lundharde]] · 84.600 in [[Rahmenfestlegung_Lundharde#Rahmenfestlegung Lundharde *(Entwurf)*]]
-- 44 Personen ohne Ort (weder Wohnung noch Viertel noch Organisation); einzeln: `python3 weltdb.py selbst`
+- 35 Personen ohne Ort (weder Wohnung noch Viertel noch Organisation); einzeln: `python3 weltdb.py selbst`
 
 ## Namensregister
 
-- 107 Abweichungen (Register / Personen mit Alter in den Bänden). Wer im Kanon ohne Alter steht, fehlt in der zweiten Zahl. Einzeln: `python3 namen.py zaehler`
+- 121 Abweichungen (Register / Personen mit Alter in den Bänden). Wer im Kanon ohne Alter steht, fehlt in der zweiten Zahl. Einzeln: `python3 namen.py zaehler`

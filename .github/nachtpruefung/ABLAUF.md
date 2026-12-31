@@ -48,6 +48,20 @@ Kopie von Firbrook vom 27.12.2026 mit eigenen Hauptfiguren; eingeschaltet am 30.
 - **Herstellerangaben:** In Schritt 2 `hersteller.py offen` mit `--ohne-welt Firbrook --max 3` aufrufen. Was es auch in Firbrook gibt, recherchiert die Prüfung dort, die Referenz ist gemeinsam.
 - **Nichts geändert**, **Viele große Änderungen**, **Festlegungen von Simon** und **Melden** wie bei Firbrook.
 
+## Lundharde
+
+Eingeschaltet am 31.12.2026 (Simon). Geprüft wird nur `10 Welten/Lundharde`. Das ältere Claude-Projekt „Landkreis Ostsee“ ist eine andere Fassung und nie Quelle.
+
+- **Lesen:** zuerst `Bände/Ausnahmenregister_Lundharde.md` ganz; was dort steht, ist nie ein Befund. Dann die Rahmenfestlegung und `Arbeitsdokumente/Offene_Punkte_Lundharde.md`. Kanon-Reihenfolge: Rahmenfestlegung, Ausnahmenregister, Fachband, Überblicksband, Stichwortnotizen; bei Lagen und Entfernungen gilt die Gesamtkarte vor dem Text. *(offen)*, *(Entwurf)* und die Offenen Punkte sind bekannt und kein Befund. Höchstens 25 Befunde.
+- **Gegenprüfen** mit den Werkzeugen der Welt (`Werkzeuge/README.md`): `weltdb.py`, `plan.py messen` (Entfernungen), `sonne.py tag <Datum>` (Licht), `namen.py pruefen`, `termine.py pruefen`. Sie lesen nur; nie Werkzeuge laufen lassen, die Karten oder Register neu schreiben.
+- **Parallele Arbeit:** Die Bände werden zurzeit an die Leitfäden angepasst. Ist das Projektgedächtnis erreichbar (`/channel_private/`), die neueste Notiz `leitfaeden_…` lesen: Was dort als offene Frage oder entschieden steht, nicht als neu melden.
+- **Nichts geändert:** einen Band der Rotation ganz lesen, wie bei Firbrook. In den ersten Wochen zuerst Bände, die noch in keinem Bericht als gelesen stehen.
+- **Viele große Änderungen:** wie bei Firbrook. Beim bloßen Umstellen eines Bandes (neue Kapitel, gleicher Inhalt) reicht der Abgleich der Fakten.
+- **Festlegungen von Simon, nie melden:** (a) St. Gertrud in Reetum ist neugotisch (1898–1903) und die Gemeinde seit der Reformation katholisch, das ist gewollt. (b) Neuer Kanon nur, wo wirklich etwas fehlt: Ein leeres Leitfaden-Kapitel oder eine fehlende Geschichte ist kein Befund. (c) Bei der Polizei gibt es bewusst keine Funkrufnamen, beim ÖPNV auch nicht; die beiden Störungen „teilweise ausgewertet“ sind keine. (d) Farben von Fahrzeugen nie. (e) `weltdb.py selbst` meldet 24 Fehler, weil Tabellen der Lundharde leer sind; nur berichten, wenn die Zahl steigt.
+- **Namensregister:** Simon führt es selbst. Der Lauf meldet nur Zahlen, die kleiner sind als die Personen der Bände, und Namen, die ganz fehlen.
+- **Herstellerangaben:** In Schritt 2 `hersteller.py offen` mit `--ohne-welt Firbrook --max 3` aufrufen.
+- **Melden:** jede Nacht eine kurze Nachricht: neue inhaltliche Befunde, neue Skriptbefunde, heute erledigte und noch offene Punkte, die 3 bis 5 wichtigsten in je einem Satz, der gelesene Band. Ohne neue Befunde und ohne erledigte Punkte keine Nachricht. In einem Projekt-Thread mit dem Nachrichtenwerkzeug des Projekts, sonst mit SendUserMessage; keine Entscheidungsdatei.
+
 ## Klonkriege
 
 - **Lesen:** zuerst die Startseite `Klonkriege.md`, vor allem „Hinweise“ mit den Kanon-Regeln; ein Verstoß dagegen ist ein Befund. Zum Gegenprüfen die Weltdatenbank nutzen (`Werkzeuge/README.md`): `python3 weltdb.py ding`, `verbindung`, `zeitleiste`, `mitglieder`, `suche`. Bei mehr als 30 geänderten Notizen die mit den größten Änderungen zuerst. Höchstens 15 Befunde.
