@@ -118,7 +118,7 @@ const BL={'Überblick':[23500,81000,29000,18000,33000,0,`${B/1000} × ${L/1000} 
 'Dorf Westufer':[wx+6200,wy+3600,2500,wx,wy,0,`Das Dorf liegt auf dem flachen Schwemmland am Westufer. Grenze: ${k2(o.west)}, ${o.west.ew}.`],
 'Dorf Ostufer':[ox-4300,oy+2100,1500,ox+300,oy,0,`Das kleine Dorf am Ostufer. Grenze: ${k2(o.ost)}, ${o.ost.ew}.`],
 'Höchster Berg':[G1[1]-5500,G1[2]+13500,4600,G1[1],G1[2],-900,`Der höchste Berg misst ${zahl(G1[0])} m.`],
-'Tal im Süden':[17500,59500,2200,18500,42000,200,'Das Tal südlich der Stadt mit dem Abfluss des Sees, die Hügel bleiben niedrig.']};
+'Tal im Süden':[18900,61500,1900,18100,52000,0,'Das Tal südlich der Stadt mit dem Abfluss des Sees und einzelnen Hügeln im flachen Boden.']};
 const wahl=$('blick');for(const n in BL)wahl.add(new Option(n));let flug=null;
 const ort=n=>{const [x,y,h,a,b,c]=BL[n],p=new THREE.Vector3(x-B/2,oben(x,y)+h,y-L/2),z=new THREE.Vector3(a-B/2,oben(a,b)+c,b-L/2);const f=Math.max(1,(n=='Von oben'?.47:n=='Überblick'?.62:0)/C.aspect);if(f>1)p.sub(z).multiplyScalar(f).add(z);return{p,z}};
 function geh(n,sofort){const q=ort(n);txt.textContent=BL[n][6];wahl.value=n;if(sofort||ruhig){C.position.copy(q.p);O.target.copy(q.z);O.update();flug=null}else flug={t:0,p0:C.position.clone(),z0:O.target.clone(),...q}}
