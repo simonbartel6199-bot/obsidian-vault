@@ -28,4 +28,5 @@ Baujahr: umgebaute Scheune, 19. Jahrhundert · Stil: Backstein, Satteldach · St
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-60 · Busdepot Reetum/Norderhavn · C]]
 - [[Hafenbuch_Norderhavn#Vor dem Tor]]
+- [[OEPNV_der_Lundharde#Reetum]]
 - [[Stadtbuch_Reetum#Wasser, Strom und Wärme]]
