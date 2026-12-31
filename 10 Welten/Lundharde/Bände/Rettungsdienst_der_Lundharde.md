@@ -148,27 +148,27 @@ Maße, Motor, Aufbau und Warnanlagen stehen im [[Fuhrparkdokument_Rettungsdienst
 
 | Kennung | Fahrzeug | Baujahr | Typ | Typische Beladung |
 |---|---|---|---|---|
-| 1/82-1 | NEF | 2022 | RDF-tec · Mercedes-Benz Vito 4MATIC | DIN 75079: Notfallrucksäcke, Monitor mit Defibrillator, Beatmung, Medikamente |
-| 1/83-1, 1/83-2 | RTW | 2025 | WAS 500, Typ C · Mercedes-Benz Sprinter 519 CDI, 4×2 | DIN EN 1789 Typ C: Fahrtragensystem, Notfallkoffer und -rucksack, Sauerstoff, Medikamente, Berge- und Immobilisierungsmaterial, Tragestuhl |
-| 1/83-3 | RTW | 2026 | WAS 500, Typ C · Mercedes-Benz Sprinter 519 CDI, 4×2 | DIN EN 1789 Typ C: Fahrtragensystem, Notfallkoffer und -rucksack, Sauerstoff, Medikamente, Berge- und Immobilisierungsmaterial, Tragestuhl |
-| 1/83-4, 1/83-5 | RTW | 2021 | Ambulanz Mobile, Wechselkoffer TIGIS N20 · Mercedes-Benz Sprinter, 4×2 | DIN EN 1789 Typ C: Fahrtragensystem, Notfallkoffer und -rucksack, Sauerstoff, Medikamente, Berge- und Immobilisierungsmaterial, Tragestuhl |
-| 1/85-1 bis 1/85-4 | KTW | 2025 | System Strobel, Kastenbau · Ford Transit V710 / VW | DIN EN 1789 Typ A2: Trage, Tragestuhl, Vakuummatratze, Decken, Sauerstoff |
-| 1/85-5 | NKTW | 2022 | System Strobel, Kastenbau · Mercedes-Benz Sprinter, Hochdach | DIN EN 1789 Typ B: Tragetisch, Vakuummatratze, Schaufeltrage, Tragestuhl, Sauerstoff |
-| 1/86-1 | ITW | 2019 | WAS 500 S-RTW · Mercedes-Benz Atego 1024 L | Intensivtrage und Schwerlasttrage, Medizingeräte, Sauerstoff für lange Verlegungen |
-| 1/87-1 | KTW 4×4 | 2023 | WAS 500 4×4, Typ B · Iveco Daily 4×4 70S18 | DIN EN 1789 Typ B: zwei Tragenlagerungen, zweite Trage, zwei 11-l-Sauerstoffflaschen, Bergewerkzeug |
+| 1/82-1 | NEF | 2022 | RDF-tec · Mercedes-Benz Vito 4MATIC | nach DIN 75079 |
+| 1/83-1, 1/83-2 | RTW | 2025 | WAS 500, Typ C · Mercedes-Benz Sprinter 519 CDI, 4×2 | nach DIN EN 1789 Typ C, Tragestuhl |
+| 1/83-3 | RTW | 2026 | WAS 500, Typ C · Mercedes-Benz Sprinter 519 CDI, 4×2 | nach DIN EN 1789 Typ C, Tragestuhl |
+| 1/83-4, 1/83-5 | RTW | 2021 | Ambulanz Mobile, Wechselkoffer TIGIS N20 · Mercedes-Benz Sprinter, 4×2 | nach DIN EN 1789 Typ C, Tragestuhl |
+| 1/85-1 bis 1/85-4 | KTW | 2025 | System Strobel, Kastenbau · Ford Transit V710 / VW | Tragestuhl, Vakuummatratze, Decken |
+| 1/85-5 | NKTW | 2022 | System Strobel, Kastenbau · Mercedes-Benz Sprinter, Hochdach | nach DIN EN 1789 Typ B, Vakuummatratze, Schaufeltrage |
+| 1/86-1 | ITW | 2019 | WAS 500 S-RTW · Mercedes-Benz Atego 1024 L | – |
+| 1/87-1 | KTW 4×4 | 2023 | WAS 500 4×4, Typ B · Iveco Daily 4×4 70S18 | nach DIN EN 1789 Typ B, zweite Trage, zwei 11-l-Sauerstoffflaschen, Bergewerkzeug |
 
 ### Fahrzeuge in Nesborg
 
 | Kennung | Fahrzeug | Baujahr | Typ | Typische Beladung |
 |---|---|---|---|---|
-| 2/82-1 | NEF | 2022 | RDF-tec · Mercedes-Benz Vito 4MATIC | DIN 75079: Notfallrucksäcke, Monitor mit Defibrillator, Beatmung, Medikamente |
-| 2/83-1, 2/83-2 | RTW | 2025 | WAS 500, Typ C · Mercedes-Benz Sprinter 519 CDI, 4×2 | DIN EN 1789 Typ C: Fahrtragensystem, Notfallkoffer und -rucksack, Sauerstoff, Medikamente, Berge- und Immobilisierungsmaterial, Tragestuhl |
-| 2/83-3 | RTW | 2026 | WAS 500, Typ C · Mercedes-Benz Sprinter 519 CDI, 4×2 | DIN EN 1789 Typ C: Fahrtragensystem, Notfallkoffer und -rucksack, Sauerstoff, Medikamente, Berge- und Immobilisierungsmaterial, Tragestuhl |
-| 2/83-4, 2/83-5 | RTW | 2021 | Ambulanz Mobile, Wechselkoffer TIGIS N20 · Mercedes-Benz Sprinter, 4×2 | DIN EN 1789 Typ C: Fahrtragensystem, Notfallkoffer und -rucksack, Sauerstoff, Medikamente, Berge- und Immobilisierungsmaterial, Tragestuhl |
-| 2/85-1 bis 2/85-4 | KTW | 2025 | System Strobel, Kastenbau · Ford Transit V710 / VW | DIN EN 1789 Typ A2: Trage, Tragestuhl, Vakuummatratze, Decken, Sauerstoff |
-| 2/85-5 | NKTW | 2022 | System Strobel, Kastenbau · Mercedes-Benz Sprinter, Hochdach | DIN EN 1789 Typ B: Tragetisch, Vakuummatratze, Schaufeltrage, Tragestuhl, Sauerstoff |
-| 2/89-1 | GW San | 2018 | WAS 900 · MAN TGL 10.220, 4×2 | Ausstattung für einen Massenanfall von Verletzten: Zelt, Tragen, Notfallrucksäcke, Verbandmaterial, Sauerstoff |
-| 2/87-1 | 4-Tragen-KTW | 2026 | WAS 500 4×4 KatS · Mercedes-Benz Unimog U 5023, 4×4 | vier Tragen, Notfallrucksäcke, Sauerstoff, Vakuummatratze, Bergematerial |
+| 2/82-1 | NEF | 2022 | RDF-tec · Mercedes-Benz Vito 4MATIC | nach DIN 75079 |
+| 2/83-1, 2/83-2 | RTW | 2025 | WAS 500, Typ C · Mercedes-Benz Sprinter 519 CDI, 4×2 | nach DIN EN 1789 Typ C, Tragestuhl |
+| 2/83-3 | RTW | 2026 | WAS 500, Typ C · Mercedes-Benz Sprinter 519 CDI, 4×2 | nach DIN EN 1789 Typ C, Tragestuhl |
+| 2/83-4, 2/83-5 | RTW | 2021 | Ambulanz Mobile, Wechselkoffer TIGIS N20 · Mercedes-Benz Sprinter, 4×2 | nach DIN EN 1789 Typ C, Tragestuhl |
+| 2/85-1 bis 2/85-4 | KTW | 2025 | System Strobel, Kastenbau · Ford Transit V710 / VW | Tragestuhl, Vakuummatratze, Decken |
+| 2/85-5 | NKTW | 2022 | System Strobel, Kastenbau · Mercedes-Benz Sprinter, Hochdach | nach DIN EN 1789 Typ B, Vakuummatratze, Schaufeltrage |
+| 2/89-1 | GW San | 2018 | WAS 900 · MAN TGL 10.220, 4×2 | Material für die gesamte Verletztenversorgung |
+| 2/87-1 | 4-Tragen-KTW | 2026 | WAS 500 4×4 KatS · Mercedes-Benz Unimog U 5023, 4×4 | vier Tragenplätze |
 
 ### Fahrzeuge in den Dörfern
 
