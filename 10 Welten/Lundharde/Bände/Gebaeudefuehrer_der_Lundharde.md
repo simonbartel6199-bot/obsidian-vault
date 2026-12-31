@@ -1940,7 +1940,7 @@ Ehemaliges Kurpensionsgebäude, kirchlich übernommen. **65 Plätze.** Leitung: 
 
 #### Die Nutzung
 
-**Jahrmarkt, Volksfeste, Sommerkonzerte.** An der Nordkante das **Feuerwehrmuseum** (N-14).
+**Das Volksfest der Kirchweih.** An der Nordkante das **Feuerwehrmuseum** (N-14).
 
 ---
 

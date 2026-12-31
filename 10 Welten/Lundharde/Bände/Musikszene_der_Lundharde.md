@@ -89,7 +89,7 @@ Der Chor singt bei Ortsfesten und zum Saisonstart auf der Fähre.
 | **Träger** | eigener Verein seit drei Jahren, vorher ein loses Blasorchester |
 | **Größe** | rund 30 Mitglieder aus dem ganzen Kreis |
 | **Probe** | mittwochabends, abwechselnd in Reetum und in Nesborg |
-| **Auftritte** | im Sommer sonntagnachmittags am Musikpavillon im Kurpark, Nesborg |
+| **Auftritte** | im Sommer sonntagnachmittags am Musikpavillon im Kurpark, Nesborg, vor dem Kurkonzert um 16 Uhr |
 
 - **Heiko Fink (58), Leiter der Blaskapelle Lundharde** — war Feuerwehrmann, ist im Ruhestand und hat aus dem losen Orchester einen Verein gemacht.
 
@@ -110,7 +110,7 @@ Vier Leute aus Reetum, die deutschsprachigen Pop spielen und bei Stadtfesten auc
 | Svea Isele | 23 | Bass |
 | Malik Klug | 25 | Schlagzeug |
 
-**Auftritte:** Stadtfest, gelegentlich Hafenfest, dazu einmal im Jahr ein eigenes kleines Konzert im Bürgerhaus am Markt.
+**Auftritte:** Stadtrechtstag, gelegentlich Hafenfest, dazu einmal im Jahr ein eigenes kleines Konzert im Bürgerhaus am Markt.
 
 **Konflikt:** Das Konzert im Bürgerhaus fällt meist auf denselben Abend wie eine Veranstaltung der Musikschule, und beide wollen den Saal.
 
