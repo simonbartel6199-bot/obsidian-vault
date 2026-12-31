@@ -7,7 +7,7 @@ dokumentart: arbeit
 
 | Welt | Gags für die Leserschaft | Späße zwischen Figuren | Scherznamen | davon vergeben |
 |---|---|---|---|---|
-| Firbrook II | 28 | 37 | 58 | 46 |
+| Firbrook II | 28 | 38 | 58 | 46 |
 | Firbrook | 36 | 38 | 55 | 43 |
 
 ## Running Gags für die Leserschaft
@@ -733,6 +733,7 @@ dokumentart: arbeit
 - **Die Ehewetten.** Josefine wettet mit Sienna Moretti, wie lange eine Ehe hält. Sienna tut jedes Mal schockiert und liegt meistens näher dran. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld|Quelle]])*
 - **Die Thermoskanne.** Jeden Winter will Frédérique MacRae Josefine auf Ski stellen, und jeden Winter wartet Josefine mit der Thermoskanne unten. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld|Quelle]])*
 - **Mama, bitte.** Joëlle Moulin erzählt beim Zeltaufbau, mit wem sie früher hier war und wie es ging. Josefine zieht sich die Sonnenbrille ins Gesicht, sagt „Mama, bitte“ und geht nicht weg. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld|Quelle]])*
+- **Die Hennen.** Josefine hat die fünf Hennen im Haselweg nach Romanheldinnen benannt, Joëlle ruft sie nach früheren Liebhabern. Die Hennen kommen zu Joëlle. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld|Quelle]])*
 - **Der Verstorbene.** So nennt Josefine ihren letzten Freund, obwohl es ihm gut geht. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld|Quelle]])*
 - **Verschluckt.** Josefine macht hinter der Theke im Lager 9 die Witze, bei denen Theodore Blackie sich verschluckt. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld|Quelle]])*
 - **Nur ganz kurz.** Mit diesen Worten kommt Josefine zur Tür herein, behält die Schuhe an und bleibt zwei Stunden. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld|Quelle]])*
