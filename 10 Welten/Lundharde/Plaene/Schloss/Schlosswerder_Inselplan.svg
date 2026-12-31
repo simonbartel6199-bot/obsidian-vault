@@ -65,8 +65,8 @@
 <path d="M430.7,767.9 L430.4,772.3 L429.3,776.6 L427.7,780.6 L425.4,784.4 L422.5,787.7 L419.2,790.6 L415.4,792.9 L411.4,794.6 L407.1,795.6 L402.7,795.9 L398.3,795.6 L394.1,794.6 L390.0,792.9 L386.3,790.6 L382.9,787.7 L380.1,784.4 L377.8,780.6 L376.1,776.6 L375.1,772.3 L374.7,767.9 L375.1,763.5 L376.1,759.3 L377.8,755.2 L380.1,751.5 L382.9,748.1 L386.3,745.3 L390.0,743.0 L394.1,741.3 L398.3,740.3 L402.7,739.9 L407.1,740.3 L411.4,741.3 L415.4,743.0 L419.2,745.3 L422.5,748.1 L425.4,751.5 L427.7,755.2 L429.3,759.3 L430.4,763.5 Z" fill="#c9bfa6" stroke="#5a4c3a" stroke-width="2.5"/>
 <path d="M300.7,692.4 L300.3,696.8 L299.3,701.1 L297.6,705.2 L295.3,708.9 L292.5,712.2 L289.1,715.1 L285.4,717.4 L281.3,719.1 L277.1,720.1 L272.7,720.4 L268.3,720.1 L264.0,719.1 L260.0,717.4 L256.2,715.1 L252.9,712.2 L250.0,708.9 L247.7,705.2 L246.1,701.1 L245.0,696.8 L244.7,692.4 L245.0,688.1 L246.1,683.8 L247.7,679.7 L250.0,676.0 L252.9,672.6 L256.2,669.8 L260.0,667.5 L264.0,665.8 L268.3,664.8 L272.7,664.4 L277.1,664.8 L281.3,665.8 L285.4,667.5 L289.1,669.8 L292.5,672.6 L295.3,676.0 L297.6,679.7 L299.3,683.8 L300.3,688.1 Z" fill="#c9bfa6" stroke="#5a4c3a" stroke-width="2.5"/>
 <path d="M230.1,584.2 L229.8,588.6 L228.8,592.9 L227.1,597.0 L224.8,600.7 L221.9,604.0 L218.6,606.9 L214.8,609.2 L210.8,610.9 L206.5,611.9 L202.1,612.2 L197.7,611.9 L193.5,610.9 L189.4,609.2 L185.7,606.9 L182.3,604.0 L179.5,600.7 L177.2,597.0 L175.5,592.9 L174.5,588.6 L174.1,584.2 L174.5,579.9 L175.5,575.6 L177.2,571.5 L179.5,567.8 L182.3,564.4 L185.7,561.6 L189.4,559.3 L193.5,557.6 L197.7,556.6 L202.1,556.2 L206.5,556.6 L210.8,557.6 L214.8,559.3 L218.6,561.6 L221.9,564.4 L224.8,567.8 L227.1,571.5 L228.8,575.6 L229.8,579.9 Z" fill="#c9bfa6" stroke="#5a4c3a" stroke-width="2.5"/>
-<path d="M232.6,484.4 L205.3,511.6 L166.7,511.6 L139.4,484.4 L139.4,445.8 L166.7,418.5 L205.3,418.5 L232.6,445.8 Z" fill="#bfb49a" stroke="#4a3d2e" stroke-width="3"/>
-<path d="M212.9,476.2 L197.1,492.0 L174.9,492.0 L159.1,476.2 L159.1,453.9 L174.9,438.2 L197.1,438.2 L212.9,453.9 Z" fill="none" stroke="#4a3d2e" stroke-width="1.6"/>
+<path d="M250.6,413.4 L223.3,440.6 L184.7,440.6 L157.4,413.4 L157.4,374.8 L184.7,347.5 L223.3,347.5 L250.6,374.8 Z" fill="#bfb49a" stroke="#4a3d2e" stroke-width="3"/>
+<path d="M230.9,405.2 L215.1,421.0 L192.9,421.0 L177.1,405.2 L177.1,382.9 L192.9,367.2 L215.1,367.2 L230.9,382.9 Z" fill="none" stroke="#4a3d2e" stroke-width="1.6"/>
 <path d="M163.6,436.8 L258.8,436.8 L258.8,504.0 L163.6,504.0 Z" fill="#a2947a" stroke="#5a4c3a" stroke-width="2.5"/>
 <path d="M6.8,450.2 L163.6,450.2 L163.6,490.6 L6.8,490.6 Z" fill="#2f6b9e"/>
 <path d="M258.8,450.2 L292.4,450.2 L292.4,490.6 L258.8,490.6 Z" fill="#2f6b9e"/>
@@ -121,10 +121,10 @@
 <text x="-49.2" y="474.4" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#2a2622">Rundbogentor zur Stadt</text>
 <text x="-49.2" y="490.4" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="none" stroke="#f4f1ea" stroke-width="4">Einfahrt mit dem Boot</text>
 <text x="-49.2" y="490.4" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#5a5346">Einfahrt mit dem Boot</text>
-<path d="M173.0,452.1 L146.0,425.1" stroke="#f4f1ea" stroke-width="3.5" fill="none"/>
-<path d="M173.0,452.1 L146.0,425.1" stroke="#3a352c" stroke-width="1.4" fill="none"/>
-<text x="140.0" y="425.1" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="none" stroke="#f4f1ea" stroke-width="4">Hauptturm, achteckig, 62 m</text>
-<text x="140.0" y="425.1" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#2a2622">Hauptturm, achteckig, 62 m</text>
+<path d="M172.0,384.0 L146.0,368.0" stroke="#f4f1ea" stroke-width="3.5" fill="none"/>
+<path d="M172.0,384.0 L146.0,368.0" stroke="#3a352c" stroke-width="1.4" fill="none"/>
+<text x="140.0" y="368.0" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="none" stroke="#f4f1ea" stroke-width="4">Hauptturm, achteckig, 62 m</text>
+<text x="140.0" y="368.0" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#2a2622">Hauptturm, achteckig, 62 m</text>
 <path d="M299.1,574.0 L253.1,608.0" stroke="#f4f1ea" stroke-width="3.5" fill="none"/>
 <path d="M299.1,574.0 L253.1,608.0" stroke="#3a352c" stroke-width="1.4" fill="none"/>
 <text x="247.1" y="612.0" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" text-anchor="end" fill="none" stroke="#f4f1ea" stroke-width="4">Wirtschaftshof</text>

@@ -63,7 +63,7 @@ FLA = q((186.0, 465.1), (229.5, 324.4), (338.1, 227.5), (478.5, 179.1), (510.8, 
 HOF = q((253.2, 465.2), (272.7, 375.9), (340.9, 294.7), (450.6, 240.3), (478.5, 226.9), (479.8, 719.5), (390.7, 701.8), (293.8, 628.7), (254.2, 541.7))          # Innenkante
 GAR = q((510.8, 184.8), (622.8, 179.2), (796.0, 266.0), (839.0, 345.0), (858.0, 476.0), (813.2, 621.6), (701.2, 733.6), (555.6, 789.6), (510.8, 767.2))
 RT = [q1(*c) for c in ((229.5, 324.4), (338.1, 227.5), (478.5, 179.1), (402.7, 767.9), (272.7, 692.4), (202.1, 584.2))]
-TOR, HT = q((163.6, 436.8), (258.8, 436.8), (258.8, 504.0), (163.6, 504.0)), q1(186, 465.1)
+TOR, HT = q((163.6, 436.8), (258.8, 436.8), (258.8, 504.0), (163.6, 504.0)), q1(204, 394.1)
 BECK = q((286.8, 431.2), (320.4, 397.6), (365.2, 397.6), (365.2, 543.2), (320.4, 543.2), (286.8, 509.6))
 PRU, KAP, WIR = q((383.7, 372.4), (478.9, 372.4), (478.9, 574.0), (383.7, 574.0)), q((368.6, 285.0), (419.0, 259.8), (444.2, 310.2), (393.8, 335.4)), q((257.7, 549.4), (290.2, 621.0), (341.1, 598.1), (309.2, 526.4))
 MUS, TER = q((528, 198), (644, 198), (644, 257.6), (528, 257.6)), q((528, 257.6), (644, 257.6), (644, 272), (528, 272))
@@ -163,7 +163,7 @@ w("<!-- Hausnummern -->")
 for n, _, c, _ in SWH: c = {"1": q1(495, 660), "2": MUS.mean(0), "3": q1(810.4, 380), "4": BOOT.mean(0)}[n]; kreis(c, 1.75, P["papier"], "", f' stroke="{KON}" stroke-width=".15"'); txt(c+A(0, .9), n, 2.5, fett=True, halo=False)
 T = lambda x, y, s, g=2.6, **k: txt(q1(x, y), s, g, **k)
 T(431, 520, "Prunksaal", 2.6, fett=True); T(406, 317, "Kapelle", 2.4, fett=True); T(300, 580, "Wirtschafts-", 2, fett=True); T(300, 592, "hof", 2, fett=True); T(326, 476, "Becken", 2, kursiv=True); T(428, 652, "Schlosshof", 2.6, kursiv=True)
-T(150, 424, "Hauptturm, 62 m", 3, fett=True, anker="end"); T(150, 524, "Torbau mit Rundbogentor", 3, fett=True, anker="end"); T(586, 213, "Museum mit Café", 2.4, fett=True); T(667.6, 401, "Springbrunnen", 2.2, kursiv=True)
+T(150, 382, "Hauptturm, 62 m", 3, fett=True, anker="end"); T(150, 524, "Torbau mit Rundbogentor", 3, fett=True, anker="end"); T(586, 213, "Museum mit Café", 2.4, fett=True); T(667.6, 401, "Springbrunnen", 2.2, kursiv=True)
 T(724, 240, "Barockgarten", 3.2, kursiv=True); T(848, 372, "Orangerie", 2.8, fett=True, anker="start"); T(752, 742, "Bootshaus", 2.8, fett=True, anker="start"); T(699, 805, "„Antonia“", 2, kursiv=True, anker="start"); T(644, 810, "„Elisabeth“", 2, kursiv=True, anker="end"); T(668, 856, "Bootsanleger der Familie", 2.6); T(598, 668, "Lindenreihe", 2.2, kursiv=True)
 for a, s, wi in ((q1(252, 262), "Nordwestflügel", -41), (q1(400, 184), "Nordflügel", -19), (q1(206, 650), "Südwestflügel", 57), (q1(330, 755), "Südwestflügel", 30)):
     if s != "Südwestflügel" or wi == 30: txt(a, s, 2.4, wi, kursiv=True)

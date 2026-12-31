@@ -282,12 +282,12 @@
 <circle cx="19949.5" cy="24896.6" r="1.0" fill="#7f9f5c"/>
 <circle cx="19949.5" cy="24903.6" r="1.0" fill="#7f9f5c"/>
 <circle cx="19949.5" cy="24904.6" r="1.0" fill="#7f9f5c"/>
-<!-- Hauptturm, achteckig, 62 m hoch --><path d="M19965.8,24904.0 L19960.9,24908.9 L19954.1,24908.9 L19949.2,24904.0 L19949.2,24897.1 L19954.1,24892.2 L19960.9,24892.2 L19965.8,24897.1 Z" fill="#c9bfa6" stroke="#2a2622" stroke-width="0.5"/>
-<path d="M19964.5,24903.5 L19960.4,24907.6 L19954.6,24907.6 L19950.5,24903.5 L19950.5,24897.6 L19954.6,24893.5 L19960.4,24893.5 L19964.5,24897.6 Z" fill="#6f8f86" stroke="#4d665f" stroke-width="0.2"/>
-<!-- Grate --><path d="M19957.50,24900.55 L19964.52,24903.46M19957.50,24900.55 L19960.41,24907.58M19957.50,24900.55 L19954.59,24907.58M19957.50,24900.55 L19950.48,24903.46M19957.50,24900.55 L19950.48,24897.65M19957.50,24900.55 L19954.59,24893.53M19957.50,24900.55 L19960.41,24893.53M19957.50,24900.55 L19964.52,24897.65" fill="none" stroke="#4d665f" stroke-width=".25"/>
-<path d="M19960.6,24901.9 L19958.8,24903.7 L19956.2,24903.7 L19954.4,24901.9 L19954.4,24899.3 L19956.2,24897.4 L19958.8,24897.4 L19960.6,24899.3 Z" fill="#86a69c" stroke="#4d665f" stroke-width="0.2"/>
-<!-- verglaste Laterne --><path d="M19959.0,24901.2 L19958.1,24902.0 L19956.9,24902.0 L19956.0,24901.2 L19956.0,24899.9 L19956.9,24899.1 L19958.1,24899.1 L19959.0,24899.9 Z" fill="#dbe8ee" stroke="#4d665f" stroke-width="0.2"/>
-<circle cx="19957.5" cy="24900.6" r="0.3" fill="#c9a24a"/>
+<!-- Hauptturm, achteckig, 62 m hoch --><path d="M19969.0,24891.3 L19964.2,24896.2 L19957.3,24896.2 L19952.4,24891.3 L19952.4,24884.4 L19957.3,24879.6 L19964.2,24879.6 L19969.0,24884.4 Z" fill="#c9bfa6" stroke="#2a2622" stroke-width="0.5"/>
+<path d="M19967.7,24890.8 L19963.6,24894.9 L19957.8,24894.9 L19953.7,24890.8 L19953.7,24885.0 L19957.8,24880.9 L19963.6,24880.9 L19967.7,24885.0 Z" fill="#6f8f86" stroke="#4d665f" stroke-width="0.2"/>
+<!-- Grate --><path d="M19960.71,24887.88 L19967.74,24890.78M19960.71,24887.88 L19963.62,24894.90M19960.71,24887.88 L19957.81,24894.90M19960.71,24887.88 L19953.69,24890.78M19960.71,24887.88 L19953.69,24884.97M19960.71,24887.88 L19957.81,24880.85M19960.71,24887.88 L19963.62,24880.85M19960.71,24887.88 L19967.74,24884.97" fill="none" stroke="#4d665f" stroke-width=".25"/>
+<path d="M19963.9,24889.2 L19962.0,24891.0 L19959.4,24891.0 L19957.6,24889.2 L19957.6,24886.6 L19959.4,24884.7 L19962.0,24884.7 L19963.9,24886.6 Z" fill="#86a69c" stroke="#4d665f" stroke-width="0.2"/>
+<!-- verglaste Laterne --><path d="M19962.2,24888.5 L19961.3,24889.4 L19960.1,24889.4 L19959.2,24888.5 L19959.2,24887.3 L19960.1,24886.4 L19961.3,24886.4 L19962.2,24887.3 Z" fill="#dbe8ee" stroke="#4d665f" stroke-width="0.2"/>
+<circle cx="19960.7" cy="24887.9" r="0.3" fill="#c9a24a"/>
 <!-- Besucheranleger, Kaimauer aus Sandstein, 12 x 12 m --><path d="M20075.5,24893.5 L20087.5,24893.5 L20087.5,24905.5 L20075.5,24905.5 Z" fill="#cfc7b4" stroke="#2a2622" stroke-width="0.3"/>
 <!-- Freitreppe --><path d="M20073.6,24895.5 L20076.1,24895.5 L20076.1,24901.4 L20073.6,24901.4 Z" fill="#e6dfca" stroke="#2a2622" stroke-width="0.15"/>
 <!-- Stufen --><path d="M20074.11,24895.54 L20074.11,24901.43M20074.61,24895.54 L20074.61,24901.43M20075.11,24895.54 L20075.11,24901.43M20075.61,24895.54 L20075.61,24901.43" fill="none" stroke="#8f8877" stroke-width=".15"/>
@@ -324,7 +324,7 @@
 <text x="19977.9" y="24923.2" font-size="2" text-anchor="middle" fill="#2a2622" stroke="#f4f1ea" stroke-width="0.44" paint-order="stroke" stroke-linejoin="round" font-weight="bold">hof</text>
 <text x="19982.5" y="24902.5" font-size="2" text-anchor="middle" fill="#2a2622" stroke="#f4f1ea" stroke-width="0.44" paint-order="stroke" stroke-linejoin="round" font-style="italic">Becken</text>
 <text x="20000.7" y="24933.9" font-size="2.6" text-anchor="middle" fill="#2a2622" stroke="#f4f1ea" stroke-width="0.57" paint-order="stroke" stroke-linejoin="round" font-style="italic">Schlosshof</text>
-<text x="19951.1" y="24893.2" font-size="3" text-anchor="end" fill="#2a2622" stroke="#f4f1ea" stroke-width="0.66" paint-order="stroke" stroke-linejoin="round" font-weight="bold">Hauptturm, 62 m</text>
+<text x="19951.1" y="24885.7" font-size="3" text-anchor="end" fill="#2a2622" stroke="#f4f1ea" stroke-width="0.66" paint-order="stroke" stroke-linejoin="round" font-weight="bold">Hauptturm, 62 m</text>
 <text x="19951.1" y="24911.1" font-size="3" text-anchor="end" fill="#2a2622" stroke="#f4f1ea" stroke-width="0.66" paint-order="stroke" stroke-linejoin="round" font-weight="bold">Torbau mit Rundbogentor</text>
 <text x="20028.9" y="24855.5" font-size="2.4" text-anchor="middle" fill="#2a2622" stroke="#f4f1ea" stroke-width="0.53" paint-order="stroke" stroke-linejoin="round" font-weight="bold">Museum mit Café</text>
 <text x="20043.5" y="24889.1" font-size="2.2" text-anchor="middle" fill="#2a2622" stroke="#f4f1ea" stroke-width="0.48" paint-order="stroke" stroke-linejoin="round" font-style="italic">Springbrunnen</text>

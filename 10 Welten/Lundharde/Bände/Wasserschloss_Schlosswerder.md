@@ -97,9 +97,9 @@ Von Osten sieht man ein anderes Bauwerk. Dort steht eine lange, gerade Front, un
 
 ### Der Hauptturm
 
-Der Hauptturm ist achteckig und **62 m** hoch. Er steht am westlichsten Punkt der Anlage am Rundbogentor und enthält die Haupttreppe, die einzige breite Treppe des Hauses.
+Der Hauptturm ist achteckig und **62 m** hoch. Er steht nördlich direkt neben dem Rundbogentor und enthält die Haupttreppe, die einzige breite Treppe des Hauses.
 
-Boden im Erdgeschoss-Foyer aus demselben honigfarbenen Sandstein wie der angrenzende Pförtnerraum, ab dem ersten Treppenabsatz in helles, poliertes Marmor übergehend. Die Treppe selbst läuft entlang der acht Innenwände des Oktagons nach oben, breit genug für zwei Personen nebeneinander, mit einem offenen, achteckigen Luftraum in der Mitte, durch den man von unten bis zur Turmspitze hochsehen kann. Das Geländer aus vergoldetem Schmiedeeisen mit floralem Rankenmuster, der Handlauf aus poliertem Nussbaumholz.
+Boden im Erdgeschoss-Foyer aus demselben honigfarbenen Sandstein wie der Pförtnerraum auf der anderen Seite der Durchfahrt, ab dem ersten Treppenabsatz in helles, poliertes Marmor übergehend. Die Treppe selbst läuft entlang der acht Innenwände des Oktagons nach oben, breit genug für zwei Personen nebeneinander, mit einem offenen, achteckigen Luftraum in der Mitte, durch den man von unten bis zur Turmspitze hochsehen kann. Das Geländer aus vergoldetem Schmiedeeisen mit floralem Rankenmuster, der Handlauf aus poliertem Nussbaumholz.
 
 Auf jeder der acht Wandflächen zwischen den Treppenläufen ein großformatiges Gemälde: historische Ansichten der Insel zu verschiedenen Bauphasen, Seeschlachten und Segelszenen auf dem Lundsee, dazwischen zwei besonders große Darstellungen des Familienwappens in vergoldetem Rahmen, eines direkt über dem Eingangsportal im Erdgeschoss, ein zweites auf halber Höhe, dort wo die Treppe die Richtung wechselt. Die Wände selbst mit dichtem, vergoldetem Stuck überzogen — Rankenwerk und kleine Wappenschilde in den Zwischenräumen, keine Fläche bleibt ungeschmückt. An jeder der vier Zwischenetagen ein breites Podest mit hohem Fenster zur Außenseite, dahinter jeweils ein gepolsterter Fenstersitz mit vergoldetem Rahmen.
 
@@ -158,7 +158,7 @@ Wer mit dem Boot ankommt, steigt am Becken aus und geht über den Hof. Der Rundg
 
 ### Pförtnerraum · Westflügel
 
-Direkt neben Hauptturm und Rundbogentor, mit Blick auf die Einfahrt — historisch der Ort, an dem jede Ankunft zuerst registriert wurde, und das ist bis heute so geblieben.
+Direkt neben dem Rundbogentor, gegenüber dem Hauptturm, mit Blick auf die Einfahrt — historisch der Ort, an dem jede Ankunft zuerst registriert wurde, und das ist bis heute so geblieben.
 
 Boden aus großformatigen, honigfarbenen Sandsteinplatten im Schachbrettmuster, von Jahrhunderten an Schritten sanft ausgetreten. Die Wände in sauber gefügtem Sichtmauerwerk, im oberen Drittel ein umlaufender, gemalter Fries mit dem sich wiederholenden Wappen der Familie von Ehrenfeld. Die Decke ein Kreuzrippengewölbe mit einem geschnitzten, vergoldeten Schlussstein in der Mitte.
 

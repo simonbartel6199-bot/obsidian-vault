@@ -482,10 +482,10 @@ for punkte in (
          (221.9, 564.4), (224.8, 567.8), (227.1, 571.5), (228.8, 575.6), (229.8, 579.9)],
 ):
     p.flaeche(punkte, fill=P["braun"], stroke=P["braun_dunkel2"], stroke_width=2.5)
-p.flaeche([(232.6, 484.4), (205.3, 511.6), (166.7, 511.6), (139.4, 484.4), (139.4, 445.8), (166.7, 418.5), (205.3, 418.5),
-            (232.6, 445.8)], fill=P["braun9"], stroke=P["braun_dunkel3"], stroke_width=3)
-p.flaeche([(212.9, 476.2), (197.1, 492.0), (174.9, 492.0), (159.1, 476.2), (159.1, 453.9), (174.9, 438.2), (197.1, 438.2),
-            (212.9, 453.9)], fill='none', stroke=P["braun_dunkel3"], stroke_width=1.6)
+p.flaeche([(250.6, 413.4), (223.3, 440.6), (184.7, 440.6), (157.4, 413.4), (157.4, 374.8), (184.7, 347.5), (223.3, 347.5),
+            (250.6, 374.8)], fill=P["braun9"], stroke=P["braun_dunkel3"], stroke_width=3)
+p.flaeche([(230.9, 405.2), (215.1, 421.0), (192.9, 421.0), (177.1, 405.2), (177.1, 382.9), (192.9, 367.2), (215.1, 367.2),
+            (230.9, 382.9)], fill='none', stroke=P["braun_dunkel3"], stroke_width=1.6)
 p.flaeche([(163.6, 436.8), (258.8, 436.8), (258.8, 504.0), (163.6, 504.0)], fill=P["braun10"], stroke=P["braun_dunkel2"], stroke_width=2.5)
 for punkte in (
         [(6.8, 450.2), (163.6, 450.2), (163.6, 490.6), (6.8, 490.6)],
@@ -597,10 +597,10 @@ p.text(-49.2, 474.4, 'Rundbogentor zur Stadt', font_family='Helvetica,Arial,sans
 p.text(-49.2, 474.4, 'Rundbogentor zur Stadt', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='end', fill=P["grau_dunkel"])
 p.text(-49.2, 490.4, 'Einfahrt mit dem Boot', font_family='Helvetica,Arial,sans-serif', font_size=11, font_weight='normal', text_anchor='end', fill='none', stroke=P["grau_hell"], stroke_width=4)
 p.text(-49.2, 490.4, 'Einfahrt mit dem Boot', font_family='Helvetica,Arial,sans-serif', font_size=11, font_weight='normal', text_anchor='end', fill=P["braun5"])
-p.linienzug([(173.0, 452.1), (146.0, 425.1)], stroke=P["grau_hell"], stroke_width=3.5, fill='none')
-p.linienzug([(173.0, 452.1), (146.0, 425.1)], stroke=P["braun_dunkel"], stroke_width=1.4, fill='none')
-p.text(140.0, 425.1, 'Hauptturm, achteckig, 62 m', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='end', fill='none', stroke=P["grau_hell"], stroke_width=4)
-p.text(140.0, 425.1, 'Hauptturm, achteckig, 62 m', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='end', fill=P["grau_dunkel"])
+p.linienzug([(172.0, 384.0), (146.0, 368.0)], stroke=P["grau_hell"], stroke_width=3.5, fill='none')
+p.linienzug([(172.0, 384.0), (146.0, 368.0)], stroke=P["braun_dunkel"], stroke_width=1.4, fill='none')
+p.text(140.0, 368.0, 'Hauptturm, achteckig, 62 m', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='end', fill='none', stroke=P["grau_hell"], stroke_width=4)
+p.text(140.0, 368.0, 'Hauptturm, achteckig, 62 m', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='end', fill=P["grau_dunkel"])
 p.linienzug([(299.1, 574.0), (253.1, 608.0)], stroke=P["grau_hell"], stroke_width=3.5, fill='none')
 p.linienzug([(299.1, 574.0), (253.1, 608.0)], stroke=P["braun_dunkel"], stroke_width=1.4, fill='none')
 p.text(247.1, 612.0, 'Wirtschaftshof', font_family='Helvetica,Arial,sans-serif', font_size=12, font_weight='bold', text_anchor='end', fill='none', stroke=P["grau_hell"], stroke_width=4)

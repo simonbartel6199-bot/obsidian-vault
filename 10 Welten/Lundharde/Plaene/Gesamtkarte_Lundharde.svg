@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="1889 1889 47237 53852" font-family="Georgia, 'Times New Roman', serif">
 <title>Gesamtkarte der Lundharde – ganzer Kreis mit allen Orten</title>
-<!-- Gesamtkarte der Lundharde, 1 Einheit = 1 m, ein Blatt für alles. Erzeugt von Gesamtkarte_Lundharde.py aus den Einzelblättern, nicht von Hand ändern. Quellen c245f9b58b45 -->
+<!-- Gesamtkarte der Lundharde, 1 Einheit = 1 m, ein Blatt für alles. Erzeugt von Gesamtkarte_Lundharde.py aus den Einzelblättern, nicht von Hand ändern. Quellen a3bb22f564b0 -->
 <!-- Palette: Land #f4eedb, Bergland #d6e0bf, Marsch #e6ebcf, Wasser #3d7fb0, Strand #ecd9a0, Inseln #dfe6c8, Schrift #2a2622, Papier #f4f1ea; Orte wie auf ihren Blättern -->
 <view id="Knoten_Abzweig_Frederikskoog" viewBox="20150 32700 1500 1500"/>
 <view id="Knoten_Nesborg_Ost" viewBox="37635 18177 1600 1040"/>
@@ -92189,12 +92189,12 @@
 <circle cx="19949.5" cy="24896.6" r="1" class="c53"/>
 <circle cx="19949.5" cy="24903.6" r="1" class="c53"/>
 <circle cx="19949.5" cy="24904.6" r="1" class="c53"/>
-<!-- Hauptturm, achteckig, 62 m hoch --><path d="M19965.8 24904l-4.9 4.9-6.8 0-4.9-4.9 0-6.9 4.9-4.9 6.8 0 4.9 4.9z" class="d53"/>
-<path d="M19964.5 24903.5l-4.1 4.1-5.8 0-4.1-4.1 0-5.9 4.1-4.1 5.8 0 4.1 4.1z" class="e53"/>
-<!-- Grate --><path d="M19957.5 24900.55l7.02 2.91M19957.5 24900.55l2.91 7.03M19957.5 24900.55l-2.91 7.03M19957.5 24900.55l-7.02 2.91M19957.5 24900.55l-7.02-2.9M19957.5 24900.55l-2.91-7.02M19957.5 24900.55l2.91-7.02M19957.5 24900.55l7.02-2.9" class="f53"/>
-<path d="M19960.6 24901.9l-1.8 1.8-2.6 0-1.8-1.8 0-2.6 1.8-1.9 2.6 0 1.8 1.9z" class="g53"/>
-<!-- verglaste Laterne --><path d="M19959 24901.2l-.9 .8-1.2 0-.9-.8 0-1.3 .9-.8 1.2 0 .9 .8z" class="h53"/>
-<circle cx="19957.5" cy="24900.6" r=".3" class="y9"/>
+<!-- Hauptturm, achteckig, 62 m hoch --><path d="M19969 24891.3l-4.8 4.9-6.9 0-4.9-4.9 0-6.9 4.9-4.8 6.9 0 4.8 4.8z" class="d53"/>
+<path d="M19967.7 24890.8l-4.1 4.1-5.8 0-4.1-4.1 0-5.8 4.1-4.1 5.8 0 4.1 4.1z" class="e53"/>
+<!-- Grate --><path d="M19960.71 24887.88l7.03 2.9M19960.71 24887.88l2.91 7.02M19960.71 24887.88l-2.9 7.02M19960.71 24887.88l-7.02 2.9M19960.71 24887.88l-7.02-2.91M19960.71 24887.88l-2.9-7.03M19960.71 24887.88l2.91-7.03M19960.71 24887.88l7.03-2.91" class="f53"/>
+<path d="M19963.9 24889.2l-1.9 1.8-2.6 0-1.8-1.8 0-2.6 1.8-1.9 2.6 0 1.9 1.9z" class="g53"/>
+<!-- verglaste Laterne --><path d="M19962.2 24888.5l-.9 .9-1.2 0-.9-.9 0-1.2 .9-.9 1.2 0 .9 .9z" class="h53"/>
+<circle cx="19960.7" cy="24887.9" r=".3" class="y9"/>
 <!-- Besucheranleger, Kaimauer aus Sandstein, 12 x 12 m --><path d="M20075.5 24893.5l12 0 0 12-12 0z" class="i53"/>
 <!-- Freitreppe --><path d="M20073.6 24895.5l2.5 0 0 5.9-2.5 0z" class="j53"/>
 <!-- Stufen --><path d="M20074.11 24895.54l0 5.89M20074.61 24895.54l0 5.89M20075.11 24895.54l0 5.89M20075.61 24895.54l0 5.89" class="k53"/>
@@ -92231,7 +92231,7 @@
 <text x="19977.9" y="24923.2" class="b54">hof</text>
 <text x="19982.5" y="24902.5" class="c54">Becken</text>
 <text x="20000.7" y="24933.9" class="d54">Schlosshof</text>
-<text x="19951.1" y="24893.2" class="e54">Hauptturm, 62 m</text>
+<text x="19951.1" y="24885.7" class="e54">Hauptturm, 62 m</text>
 <text x="19951.1" y="24911.1" class="e54">Torbau mit Rundbogentor</text>
 <text x="20028.9" y="24855.5" class="l50">Museum mit Café</text>
 <text x="20043.5" y="24889.1" class="f54">Springbrunnen</text>
