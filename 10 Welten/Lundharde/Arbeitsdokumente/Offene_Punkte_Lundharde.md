@@ -21,7 +21,6 @@ dokumentart: arbeit
 
 | Gegenstand | Was offen ist | Wo |
 |---|---|---|
-| Feiertage | welche Feiertage in der Lundharde gelten | [[Rahmenfestlegung_Lundharde\|Rahmenfestlegung]] |
 | Bunker (K-30) | innen nackter Betonboden, die Rahmenfestlegung schließt Sichtbeton aus | [[Gebaeudefuehrer_der_Lundharde\|Gebäudeführer]] |
 | Jesper Lindberg | Alter und Wohnort | [[Freundeskreis_um_Walls_of_Seven\|Freundeskreis um Walls of Seven]] |
 | Sturmflutgedenken | das Datum | [[Jahrbuch_Reetum\|Jahrbuch Reetum]], [[Kreisterminkalender_der_Lundharde\|Kreisterminkalender]] |
