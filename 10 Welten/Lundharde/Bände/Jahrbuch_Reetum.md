@@ -23,7 +23,7 @@ Ganzjährig, ohne Datum.
 | **Mahltage der Jürgensmühle** | **freitags und samstags** | Mühlenviertel; Hilke Domeyer mahlt, Besucher dürfen zusehen |
 | **Flohmarkt** | **1. Samstag im Monat**, März bis Oktober | Markt und Bahnhofsvorplatz; privat, keine Händler |
 | **Museumsfahrten des Eisenbahnvereins** | sonntags von Ostern bis Ende Oktober | Bahnhof nach Langby und zurück, drei Fahrten am Tag |
-| **Buchclub** | **jeden zweiten Donnerstag** | Lesesaal der Stadtbibliothek; ohne Rechtsform |
+| **Buchclub** | **jeden zweiten Donnerstag** | wechselnde Wohnzimmer; ohne Rechtsform |
 | **Ratssitzung** | **letzter Dienstag im Monat**, außer Juli und August | Rathaus, Ratssaal; öffentlich |
 | **Bürgersprechstunde des Bürgermeisters** | **erster Donnerstag im Monat**, 16 bis 18 Uhr | Rathaus; Moritz Bernstein, ohne Anmeldung |
 | **Übungsdienste der vier Löschzüge** | **jeder Zug wöchentlich** | Feuerwache; Zug 1 montags, Zug 2 dienstags, Zug 3 mittwochs, Zug 4 donnerstags |
@@ -57,8 +57,6 @@ Ganzjährig, ohne Datum.
 ### April
 
 **1. Montag im April — Beginn des Sommersemesters** · Hochschule für Ozeanografie; die Stadt füllt sich wieder, die Cafés im Kaiviertel merken es zuerst.
-
-**Beweglich, Palmsonntag — Passionskonzert der Marienkantorei** · Marienkirche.
 
 **Beweglich, Ostersonntag — Erste Fahrt des Eisenbahnvereins** · Bahnhof; beide Dampfloks unter Feuer, die Saison ist eröffnet. Kinder fahren umsonst.
 
@@ -116,7 +114,7 @@ Ganzjährig, ohne Datum.
 
 ### September
 
-**1. Wochenende im September — Jahrmarkt** · Markt und Bahnhofsvorplatz; vier Tage, Fahrgeschäfte, der größte Rummel der Stadt.
+**1. Wochenende im September — Jahrmarkt** · Markt und Bahnhofsvorplatz; vier Tage, Fahrgeschäfte, der größte Rummel des Kreises.
 
 **2. Sonntag im September — Tag des offenen Denkmals** · Denkmalschutzverein führt durch den Turm und die Stadtmauerreste, dazu durch die **Kreissparkasse** in der Krämerstraße, wo die Archivkisten für den Tag am Flaschenzug aus der Ladeluke heruntergelassen werden.
 
