@@ -27,3 +27,4 @@ Baujahr: Giebelhaus holländischer Prägung, Umbau zum Pflegeheim · Standort: F
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-32 · Seniorenheim Koogblick · C]]
 - [[Dorfbuch_Frederikskoog#Gesundheit und Pflege]]
+- [[Gesundheits_und_Sozialwesen_der_Lundharde#7 · Pflege und Sterbebegleitung]]

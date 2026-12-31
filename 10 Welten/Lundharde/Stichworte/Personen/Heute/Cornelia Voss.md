@@ -7,7 +7,7 @@ aliases: ["LU-P-00652"]
 alter: 52
 viertel: []
 organisation: []
-rolle: "Sozialarbeiterin"
+rolle: "Leiterin der Beratungsstelle in Reetum"
 quelle: ["Gesundheits_und_Sozialwesen_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -16,13 +16,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Sozialarbeiterin
+52 Jahre · Leiterin der Beratungsstelle in Reetum
 
 ## Stichworte
-- Leiterin: Cornelia Voss (52), Sozialarbeiterin
+- Sozialarbeiterin
 
 ## Verbunden mit
-- 
+- [[Reetum]]
 
 ## Fundstellen
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#10 · Frauenhaus und Beratungsstelle]]

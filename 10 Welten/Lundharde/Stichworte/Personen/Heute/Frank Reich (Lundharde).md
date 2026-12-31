@@ -10,7 +10,7 @@ organisation: []
 rolle: "Leiter des Hauses am Kurpark"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Stadtbuch_Nesborg", "Gebaeudefuehrer_der_Lundharde", "Gesundheits_und_Sozialwesen_der_Lundharde"]
+quelle: ["Gesundheits_und_Sozialwesen_der_Lundharde", "Stadtbuch_Nesborg", "Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Frank Reich
@@ -21,6 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 51 Jahre · Leiter des Hauses am Kurpark
 
 ## Stichworte
+- seine Bewohner nutzen die Wege im Kurpark mit
 - 65 Plätze in kirchlicher Trägerschaft, in einer alten Kurpension
 - 65 Plätze
 - Leitung: Frank Reich (51)
@@ -29,6 +30,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Haus am Kurpark (Nesborg)]]
 
 ## Fundstellen
+- [[Gesundheits_und_Sozialwesen_der_Lundharde#7 · Pflege und Sterbebegleitung]]
 - [[Stadtbuch_Nesborg#Gesundheit und Pflege]]
 - [[Gebaeudefuehrer_der_Lundharde#N-36 · Haus am Kurpark · C]]
-- [[Gesundheits_und_Sozialwesen_der_Lundharde#7 · Pflegeheime]]

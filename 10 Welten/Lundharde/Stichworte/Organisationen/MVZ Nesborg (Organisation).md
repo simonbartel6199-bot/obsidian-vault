@@ -12,15 +12,13 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Ein einzelnes Gebäude im Marktviertel, mehrere Fachrichtungen unter einem Dach
+Leitung:
 
 ## Stichworte
-- Fachrichtungen: Allgemeinmedizin, Innere Medizin, Orthopädie, Gynäkologie, Radiologie und ein kleines Labor
-- Bauliche Lage: Drei zusammengelegte Giebelhäuser in der Wiesenweg-Reihe — von außen kaum zu erkennen, dieselbe Traufhöhe, dieselben schmalen Backsteingiebel wie die Nachbarhäuser
-- Leitung:
-- Dr. Katrin Feddersen (51), Ärztliche Leitung, Allgemeinmedizin
-- Dr. Boris Lachmann (47), Orthopädie
-- Petra Öhlmann (44), Praxismanagement
+- Dr. Katrin Feddersen (51), Ärztliche Leitung des MVZ — Allgemeinmedizinerin
+- Dr. Boris Lachmann (47), Orthopäde im MVZ
+- Petra Öhlmann (44), Praxismanagement des MVZ
+- Von außen ist es kaum zu erkennen
 
 ## Verbunden mit
 - [[Nesborg]] · [[Dr. Katrin Feddersen]] · [[Dr. Boris Lachmann]] · [[Petra Öhlmann]]

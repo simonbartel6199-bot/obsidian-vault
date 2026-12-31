@@ -10,7 +10,7 @@ organisation: []
 rolle: "Leiter des Seniorenheims Koogblick"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
-quelle: ["Dorfbuch_Frederikskoog", "Gesundheits_und_Sozialwesen_der_Lundharde"]
+quelle: ["Gesundheits_und_Sozialwesen_der_Lundharde", "Dorfbuch_Frederikskoog"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Herbert Janssen
@@ -18,15 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-60 Jahre
+60 Jahre · Leiter des Seniorenheims Koogblick
 
 ## Stichworte
+- führt das kleinste der fünf Häuser
 - Es wird von Herbert Janssen (60) geleitet
-- Leitung: Herbert Janssen (60)
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
+- [[Gesundheits_und_Sozialwesen_der_Lundharde#7 · Pflege und Sterbebegleitung]]
 - [[Dorfbuch_Frederikskoog#Gesundheit und Pflege]]
-- [[Gesundheits_und_Sozialwesen_der_Lundharde#7 · Pflegeheime]]

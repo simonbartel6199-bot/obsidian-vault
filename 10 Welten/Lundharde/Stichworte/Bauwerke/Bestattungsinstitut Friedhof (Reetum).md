@@ -27,3 +27,4 @@ Baujahr: Mühlenviertel-Haus, 19. Jahrhundert · Stil: schlicht, mit Wirtschafts
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-48 · Bestattungsinstitut Friedhof · C]]
+- [[Gesundheits_und_Sozialwesen_der_Lundharde#8 · Bestattungsinstitut]]
