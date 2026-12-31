@@ -117,7 +117,7 @@ FARBEN = {
     "eisen": (.09, .10, .11), "fenster_an": (1.0, .83, .55), "fenster_aus": (.17, .22, .27), "laden": (.98, .88, .70), "tor": (.23, .14, .09),
     "platte_a": (.72, .13, .10), "platte_b": (.84, .24, .11), "platte_c": (.90, .43, .14), "platte_d": (.55, .09, .09), "licht": (1.0, .95, .84), "boden": (.70, .62, .52), "bild": (.04, .06, .10), "moebel": (.32, .22, .15),
     "asphalt": (.24, .25, .27), "gehweg": (.67, .65, .61), "pflaster": (.60, .56, .50), "markierung": (.92, .92, .88), "stamm": (.31, .23, .17), "laub": (.27, .43, .19), "laub_b": (.34, .49, .22), "ufer": (.35, .46, .27), "fern": (.63, .67, .69), "fern_b": (.57, .62, .65),
-    "kiosk": (.24, .31, .30), "bande": (.12, .22, .35), "netz": (.95, .95, .95, .28), "boot": (.93, .92, .88), "boot_b": (.44, .20, .15), "auto_a": (.16, .20, .28), "auto_b": (.55, .57, .58), "auto_c": (.45, .12, .12), "bank": (.15, .28, .42), "led": (.95, .30, .22), "profil": (.16, .18, .21), "membran": (.94, .94, .91), "dachstahl": (.86, .88, .90), "dachled": (.95, .30, .22), "dachlicht": (.97, .98, 1.0), "dachlampe": (.20, .22, .25), "dachkasten": (.05, .055, .065), "schirm": (.93, .90, .84), "ware": (.72, .20, .16), "ware_b": (.22, .36, .48),
+    "kiosk": (.24, .31, .30), "bande": (.12, .22, .35), "netz": (.95, .95, .95, .28), "boot": (.93, .92, .88), "boot_b": (.44, .20, .15), "auto_a": (.16, .20, .28), "auto_b": (.55, .57, .58), "auto_c": (.45, .12, .12), "bank": (.15, .28, .42), "led": (.95, .30, .22), "profil": (.16, .18, .21), "membran": (.94, .94, .91), "dachstahl": (.86, .88, .90), "dachled": (.95, .30, .22), "lamelle": (.96, .92, .84), "lamelle_b": (.77, .68, .54), "schleier": (.92, .85, .72, .66), "dachlicht": (.97, .98, 1.0), "dachlampe": (.20, .22, .25), "dachkasten": (.05, .055, .065), "schirm": (.93, .90, .84), "ware": (.72, .20, .16), "ware_b": (.22, .36, .48),
 }
 TEILE, MODULE, KNOTEN = {}, {}, []       # feste Teile; wiederholte Bauteile; deren Standorte
 MENSCHEN, SITZE, STEHER, ROLLIS, PRESSEPLATZ = [], {}, {}, {}, []
@@ -1297,6 +1297,50 @@ def dach_bei(x, z):
     if x > 0 and -VZ <= z <= LZ and x >= VX - 1: return s(O, (z + VZ) / (LZ + VZ) * 4, x - VX)
 
 
+# ---------------------------------------------------------------- Verkleidung der Ost- und Westtribüne
+KLEID = dict(abstand=.7, unten=6.75, tief=(.30, .85), linien=(10.4, 16.6, 22.8), welle=1.5, auslauf=9.0, stirn=11.6)     # Abstand der Lamellen; Unterkante über dem Bogengang; Tiefe schmal und zusätzlich an den Lichtlinien; mittlere Höhe der Lichtlinien; Ausschlag; Länge, auf der sie aus den Bändern der Türme kommen; bis zu dieser Tiefe reicht die Stirnseite am Park
+
+
+def verkleidung(s):
+    """Senkrechte Lamellen vor der Rückseite: Ihre Außenkante schwingt wie das Dach, drei Lichtlinien laufen aus den LED-Bändern der Türme heraus. Im Osten läuft das Kleid um die Ecke zum Park."""
+    g = "Verkleidung " + s; lam, led, sch = teil(g, "lamelle"), teil(g, "led"), teil(g, "schleier"); K = KLEID; HI = hin(s); A, B = TRIB[s]; T = next(t for t in DACHTEILE if t[0] == ("Ost" if s == "Ost" else "Straße, runde Ecke und Westkurve"))
+    welle = lambda u: (u - A) / (B - A) * 4; dach = lambda u: dachhoehe(T, welle(u) if s == "Ost" else 12 - welle(u), HINTEN) - .4; weich = lambda x: (lambda q: q * q * (3 - 2 * q))(min(1, max(0, x)))
+    def rang_y(d):
+        q = [r["H"][min(len(r["H"]) - 1, int((d - r["d"]) / r["tief"]))] for r in RAENGE[s] if d >= r["d"]]; return q[-1] + 1.05
+    weg = []                                           # u, d, Richtung nach außen (du, dd), Weglänge, Oberkante der Lamelle und des Gewebes, Tiefe
+    n = round((B - A - .7) / K["abstand"])
+    for i in range(n + 1): u = A + .5 + (B - A - .7) * i / n; weg.append((u, HI + .2, 0, 1, u - A, dach(u), RAENGE[s][-1]["H"][-1] + 1.15, (.25 + .75 * weich((u - A) / 5)) * (.25 + .75 * weich((B - u) / 4) if s == "West" else 1)))
+    if s == "Ost":
+        oben = RAENGE[s][-1]["H"][-1] + 1.15
+        for i in range(1, 6): w = math.pi / 2 * i / 6; weg.append((B + .2 + .25 * math.sin(w), HI - .05 + .25 * math.cos(w), math.sin(w), math.cos(w), B - A + .5 * i / 6, dach(B), oben, 1))
+        m = round((HI - K["stirn"]) / K["abstand"])
+        for i in range(m + 1): d = HI - .1 - (HI - .1 - K["stirn"]) * i / m; y = rang_y(d); k = 1 - weich((HI - d) / 6); weg.append((B + .45, d, 1, 0, B - A + .5 + HI - d, y + (dach(B) - y) * k, y, .35 + .65 * weich((d - K["stirn"]) / 5)))
+    baender = [UMLAUF[1] - .17, UMLAUF[2] - .17, UMLAEUFE["Wasser"][3] - .17]
+    def linie(k, l): f = weich(l / K["auslauf"]); return baender[k] * (1 - f) + (K["linien"][k] + K["welle"] * (-1) ** k * math.cos(2 * math.pi * l / (B - A) * 4)) * f
+    def tiefe(y, l, oben, f):
+        q = [(K["unten"], -.5)] + [(linie(k, l), k) for k in range(3)] + [(max(oben, linie(2, l) + 2), 2.5)]; c = 2.5
+        for (a, i), (b, j) in zip(q, q[1:]):
+            if y <= b: c = i + (j - i) * (y - a) / (b - a); break
+        return f * (K["tief"][0] + K["tief"][1] * (.5 + .5 * math.cos(2 * math.pi * c)))
+    ort = lambda q, a, y, quer=0: (lambda p: (p[0], y, p[1]))(P(s, q[0] + q[2] * a - q[3] * quer, q[1] + q[3] * a + q[2] * quer))
+    for q in weg:
+        M = max(3, round((q[5] - K["unten"]) / 1.5)); ys = [K["unten"] + (q[5] - K["unten"]) * i / M for i in range(M + 1)]; ts = [tiefe(y, q[4], q[5], q[7]) for y in ys]
+        for (y0, t0), (y1, t1) in zip(zip(ys, ts), zip(ys[1:], ts[1:])):
+            for e in (-.05, .05): viereck(teil(g, "lamelle_b"), ort(q, 0, y0, e), ort(q, t0, y0, e), ort(q, t1, y1, e), ort(q, 0, y1, e))
+            viereck(lam, ort(q, t0, y0, -.05), ort(q, t0, y0, .05), ort(q, t1, y1, .05), ort(q, t1, y1, -.05))
+    for k in range(3): (x, z), a = P(s, A, HI + .33), weg[0]; stab(led, (x, baender[k], z), ort(a, tiefe(linie(k, a[4]), a[4], a[5], a[7]) + .03, linie(k, a[4])), .13)      # Anschluss an die Bänder des Turms
+    for a, b in zip(weg, weg[1:]):
+        viereck(sch, ort(a, .02, K["unten"]), ort(b, .02, K["unten"]), ort(b, .02, b[6]), ort(a, .02, a[6]))
+        for k in range(3):
+            ya, yb = linie(k, a[4]), linie(k, b[4])
+            if ya < a[5] - .2 and yb < b[5] - .2: stab(led, ort(a, tiefe(ya, a[4], a[5], a[7]) + .03, ya), ort(b, tiefe(yb, b[4], b[5], b[7]) + .03, yb), .13)
+        stab(teil(g, "weiss"), ort(a, .1, K["unten"]), ort(b, .1, K["unten"]), .28); stab(teil(g, "weiss"), ort(a, .06, a[5]), ort(b, .06, b[5]), .16)
+    if s == "Ost":                                     # Bogengang auch an der Stirnseite zum Park
+        d0 = 8.8; n = 7; a = (HI - d0) / n
+        for i in range(n): x, z = P(s, B + .25, d0 + (i + .5) * a); setze("EG Tor", x, STRASSE, z, 0, a / 3); setze("Gurt", x, STRASSE + STOCKWERKE[0], z, 0, a / 3)
+        quader(teil(g, "stein_b"), s, B - .15, B + .25, d0, HI, STRASSE + STOCKWERKE[0], STRASSE + STOCKWERKE[0] + .15)
+
+
 # ---------------------------------------------------------------- Flutlicht und Videowand am Dach
 FLUTLICHT = dict(felder=4, seite=(7.5, 27.6), wasser=(7.5, 30.5), ende=(1.4, 29.0), lumen=189600, erhalt=.9, buendel=14, kipp=60, zone=15)   # LED-Felder je Lampe; Abstand hinter der ersten Reihe und Höhe (Längsseite, Wasser, hinter dem Tor und Ecke); Lichtstrom je Feld; Wartungsfaktor; halber Öffnungswinkel; größte Neigung gegen die Senkrechte; Winkel neben der Torlinie, aus dem niemand in den Strafraum strahlt
 LICHTZIEL = (2000, 1600)      # Lux waagerecht und zur Führungskamera
@@ -1648,7 +1692,7 @@ def svg_kurve():
 
 if __name__ == "__main__":
     for s in TRIB: tribuene(s)
-    eckrang(); logen(); gaestezaun(); pressetribuene(); tunnel(); spielfeld(); verbindungen(1); verbindungen(-1); turm(1); turm(-1); turmfuss(1); turmfuss(-1); bauteile(); stadt(); wasserfront(); dach(); flutlicht(); dachwand(); innenleben.bauen(sys.modules[__name__])
+    eckrang(); logen(); gaestezaun(); pressetribuene(); tunnel(); spielfeld(); verbindungen(1); verbindungen(-1); turm(1); turm(-1); turmfuss(1); turmfuss(-1); bauteile(); stadt(); wasserfront(); dach(); verkleidung("Ost"); verkleidung("West"); flutlicht(); dachwand(); innenleben.bauen(sys.modules[__name__])
     if "--pruefen" in sys.argv: pruefen(); sys.exit()
     g = glb(); (HIER / "Fussballstadion.glb").write_bytes(g); (HIER / "Fussballstadion Schnitt.svg").write_text(svg_schnitt(), encoding="utf-8"); (HIER / "Fussballstadion Grundriss.svg").write_text(svg_grundriss(), encoding="utf-8"); (HIER / "Fussballstadion Westkurve.svg").write_text(svg_kurve(), encoding="utf-8")
     for name, blatt in innenleben.plaene().items(): (HIER / name).write_text(blatt, encoding="utf-8")

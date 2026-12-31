@@ -40,6 +40,8 @@ tags: [idee]
 
 „Jetzt noch die Dächer fließend an den Türmen enden lassen und das Stadion ist fertig“ (Simon, 31.12.2026)
 
+„Die West- und Osttribüne braucht noch eine schöne Verkleidung außen, damit sie nicht nach Rohbau aussieht“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Alles andere stammt von Claude und trägt *(Entwurf)*.
 
@@ -125,6 +127,14 @@ Straßentribüne und Häuser sind ein Gebäude. Die Tribüne steckt in den sechs
 - **Pressetribüne:** in der Mitte des Oberrangs, zehn Reihen hoch und schon unter dem Hausdach. 210 Arbeitsplätze mit Pult, dahinter drei Kameras. Die Bundesliga verlangt 125 feste und bis zu 58 zusätzliche.
 - **Spielertunnel:** genau auf der Mittellinie, 5,2 m breit, mit einer Rampe von 8,6 % vom Rasen auf Straßenhöhe und einem Glasdach davor.
 - **Ersatzbänke:** links und rechts vom Tunnel, je 18 Plätze und fünf Zusatzplätze. Sie rücken in die ersten drei Reihen ein, damit die Zuschauer dahinter fast das ganze Feld sehen. Verdeckt sind für die vorderste Reihe nur rund 3 m neben dem Spielfeld.
+
+## Verkleidung West und Ost *(Entwurf)*
+- **Lamellen.** Senkrechte Lamellen aus hellem, steinfarbenem Metall verkleiden die Rückseiten der West- und der Osttribüne, eine alle 0,7 m. Sie reichen vom Bogengang bis knapp unter das Dach, ihre Oberkante folgt der Dachwelle.
+- **Schwung.** Die Lamellen stehen 0,3 bis 1,15 m vor. Ihre Außenkanten schwingen gegenläufig, wie die Wellen des Daches.
+- **Licht.** Drei LED-Linien laufen aus den Lichtbändern der Türme heraus und in Wellen über die ganze Länge.
+- **Gewebe.** Hinter den Lamellen liegt ein helles, halb durchsichtiges Metallgewebe. Es verdeckt Stützen und Stufen, Luft und Tageslicht sollen durchkommen.
+- **Unten.** Der Bogengang im Stil der Häuser bleibt offen. Die Verkleidung beginnt 5,25 m über der Gasse, Eingänge, Gästeeinlass und Wege bleiben frei.
+- **Enden.** Im Osten läuft die Verkleidung um die Ecke bis zum Park und fällt dort mit den Rängen ab, darunter stehen dieselben Bögen. Im Westen wird sie zur runden Ecke der Häuser hin flacher.
 
 ## Stadionpark *(Entwurf)*
 Der Park liegt in der linken Ecke, zwischen Straßentribüne und Osttribüne, rund 38 × 24 m groß.
@@ -233,6 +243,7 @@ Zwei schlanke Glastürme mit gerundeten Ecken, je 16 × 24 m, rund 36 bis 39,5 m
 - **Eingangshalle:** Sie ist über alle Geschosse offen. Rauchabzug und Brandschutz müsste ein Fachplaner lösen, ebenso die Statik.
 - **Nachbarn:** Lärm, Licht und LED-Leisten treffen direkt auf Wohnhäuser. Das begrenzt Spiele am späten Abend.
 - **Zaun zum Feld:** Vorgesehen sind 2,20 m hohe Abschrankungen. Im Modell stehen nur niedrige Banden, das ginge nur mit einem eigenen Sicherheitskonzept.
+- **Verkleidung.** Befestigung, Windlast, Reinigung und Brandschutz sind nicht geplant. Wie offen das Gewebe sein muss, damit die Umläufe genug Luft bekommen und Rauch abzieht, ist nicht gerechnet.
 
 ## Reale Vorbilder
 Kein Kanon, nur zur Orientierung.
@@ -248,6 +259,8 @@ Kein Kanon, nur zur Orientierung.
 | Wellendach und Regen | Stadion in Leshan: 42 Membranfelder in Wellenform, die Fugen leiten den Regen ab | [SkyTensile](https://skytensile.com/leshan-olympic-center) |
 | LEDs im Dach | Allianz Arena in München: LEDs hinter den Folienkissen der Hülle | [Architektur-Lexikon](https://architektur-lexikon.de/cms/lexikon/34-lexikon-a/6126-allianz-arena-muenchen.html) |
 | Fassade | Merkmale des Beaux-Arts-Stils | [History Colorado](https://historycolorado.org/node/3616) |
+| Verkleidung, Lamellen | Santiago Bernabéu in Madrid: geschwungene Edelstahl-Lamellen vor dem alten Bau, durch die Lücken kommt Luft | [gmp](https://gmp.de/en/projects/652/estadio-santiago-bernabeu), [Dezeen](https://dezeen.com/2024/08/07/santiago-bernabeu-real-madrid-stadium-gmp-architekten) |
+| Verkleidung, Tiefe und Licht | San Mamés in Bilbao: über 2.700 gleiche Lamellen, durchlässig für Blick und Luft; Bukit Jalil in Kuala Lumpur: verdrehte Lamellen mit LEDs | [Iaso](https://iasoglobal.com/en/landmark-projects/san-mames-stadium), [Archello](https://archello.com/pt/project/kl-sports-city) |
 | Spielfeld | 105 × 68 m mit Rasen und Umlauf dahinter | [FIFA](https://publications.fifa.com/de/football-stadiums-guidelines/technical-guideline/stadium-guidelines/pitch-dimensions-and-surrounding-areas) |
 | Reihen, Treppen, Stehplätze | §§ 1, 7, 10, 27 und 28 VStättV Bayern | [Gesetzestext](https://www.gesetze-bayern.de/Content/Document/BayVStaettV/true?view=Print) |
 | Gästeblock | mindestens 10 % der Plätze für den Gastverein | [Spielordnung der DFL](https://media.dfl.de/sites/2/2026/03/Spielordnung-SpOL-2026-03-06-Stand.pdf) |
