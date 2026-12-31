@@ -49,7 +49,7 @@ dokumentart: kanon
 | Véronique Thibodeau ↔ Maxime Thibodeau | Mutter und Sohn |
 | Clémence Brion ↔ Élodie Thibodeau | zusammen in den Gassen groß geworden, Freundinnen seit der Schule |
 | Véronique Thibodeau ↔ Clémence Brion | fahren morgens mit derselben Regionalbahn in die Stadt; Clémence hört ihr die Rollen ab |
-| Fiora Lozano ↔ Marthe Lefebvre | Lefebvre füttert die beiden Katzen, wenn Lozano auf Reisen ist, und gibt ihnen mehr, als abgemacht war; im Notfall klopft sie bei ihr an |
+| Fiora Lozano ↔ Marthe Lefebvre | Lefebvre vermietet ihr das Haus an der Turoldgasse 9, in dem sie geboren ist, füttert die beiden Katzen, wenn Lozano auf Reisen ist, und gibt ihnen mehr, als abgemacht war; im Notfall klopft sie bei ihr an |
 
 ### 2.3 · Höfe
 

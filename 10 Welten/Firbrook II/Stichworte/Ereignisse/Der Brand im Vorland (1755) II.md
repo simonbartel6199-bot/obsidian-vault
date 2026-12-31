@@ -33,6 +33,8 @@ Großbrand in Neelville, ausgelöst durch einen Blitz in eine Scheune
   - [[Gebaeudefuehrer II#DV-01 · Das Bauerndorf mit seinen Bauernhöfen und Hofläden · E|Gebaeudefuehrer › DV-01 · Das Bauerndorf mit seinen Bauernhöfen und Hofläden · E]]
   - [[Gebaeudefuehrer II#DV-02 · Kirche mit Kirchhof · C|Gebaeudefuehrer › DV-02 · Kirche mit Kirchhof · C]]
   - [[Gebaeudefuehrer II#DV-04 · Feuerwehrhaus · C|Gebaeudefuehrer › DV-04 · Feuerwehrhaus · C]]
+- [[Hausbuch_Turoldgasse_9 II|Hausbuch_Turoldgasse_9]]
+  - [[Hausbuch_Turoldgasse_9 II#2 · Architektur|Hausbuch_Turoldgasse_9 › 2 · Architektur]]
 - [[Oeffentliches_Netz II|Oeffentliches_Netz]]
   - [[Oeffentliches_Netz II#4 · Zwischen den Ebenen|Oeffentliches_Netz › 4 · Zwischen den Ebenen]]
 - [[Ortsband_Glenhaven II|Ortsband_Glenhaven]]

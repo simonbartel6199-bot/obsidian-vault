@@ -38,6 +38,8 @@ Das Haus des Néel führt das Vorland durch die Fehden bis zum Landfrieden 1290;
   - [[Buch_der_Menschen_Doerfer II#Gassen|Buch_der_Menschen_Doerfer › Gassen]]
 - [[Geschichtsbuch II|Geschichtsbuch]]
   - [[Geschichtsbuch II#Der Landfrieden (1290)|Geschichtsbuch › Der Landfrieden (1290)]]
+- [[Hausbuch_Turoldgasse_9 II|Hausbuch_Turoldgasse_9]]
+  - [[Hausbuch_Turoldgasse_9 II#1 · Grundstück|Hausbuch_Turoldgasse_9 › 1 · Grundstück]]
 - [[Oeffentliches_Netz II|Oeffentliches_Netz]]
   - [[Oeffentliches_Netz II#3.2 · Neelville|Oeffentliches_Netz › 3.2 · Neelville]]
   - [[Oeffentliches_Netz II#5 · Bewusst offen gelassen|Oeffentliches_Netz › 5 · Bewusst offen gelassen]]
