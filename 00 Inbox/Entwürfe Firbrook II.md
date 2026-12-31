@@ -5,7 +5,32 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**17 Entwürfe, 29 offene Punkte in 11 Dateien.**
+**19 Entwürfe, 33 offene Punkte in 10 Dateien.**
+
+## Bände/Kurzprofile_Umfeld_Levi_Keogh.md (20)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Übersicht | 16 | Entwurf | *(Entwurf)* |
+| Charlène Keogh | 32 | Entwurf | *(Entwurf)* |
+| VII · Eigenheiten | 80 | offen | *(offen)* |
+| Wallace Keogh | 86 | Entwurf | *(Entwurf)* |
+| III · Wesen | 104 | offen | Wallace ist zuversichtlich, und zwar unabhängig vom Ergebnis. Wenn er nicht schraubt, kann er eine Stunde neben jemandem auf der Veranda sitzen, bis der von sel |
+| IV · Beruf und Alltag | 108 | offen | Im Schuppen baut er Apparate, die einem das Frühstück abnehmen sollen und danach meistens die Küche. Einer hält sonntags Levis Teller warm. Sein früherer Beruf: |
+| Myfanwy Keogh | 126 | Entwurf | *(Entwurf)* |
+| III · Wesen | 144 | offen | Sie hat für jede Lage ein Sprichwort. Die Hälfte davon brachte ihre Familie aus Übersee mit, und beim Übersetzen ist einiges verrutscht. Weitere Seiten: *(offen |
+| IV · Beruf und Alltag | 148 | offen | Ihr früherer Beruf: *(offen)*. |
+| VII · Eigenheiten | 160 | offen | *(offen)* |
+| Gromit Keogh | 166 | Entwurf | *(Entwurf)* |
+| Sarah Keogh | 198 | Entwurf | *(Entwurf)* |
+| III · Wesen | 216 | offen | *(offen)* |
+| Forrest Gump | 230 | Entwurf | *(Entwurf)* |
+| III · Wesen | 247 | offen | Forrest erzählt sein Leben, jeden Abend ein anderes. Er war in jedem Krieg, auch in denen, die vor seiner Geburt zu Ende waren. Passen zwei Geschichten nicht zu |
+| IV · Beruf und Alltag | 251 | offen | Er hält Küche, Holzstapel und Feldbett in militärischer Ordnung und schreitet jeden Morgen den Zaun ab. Sonntags kocht er Bohnen oder Linsen nach den Rezepten s |
+| V · Herkunft und Familie | 255 | offen | *(offen)* |
+| Steffan Marechal | 270 | Entwurf | *(Entwurf)* |
+| III · Wesen | 288 | offen | *(offen)* |
+| VII · Eigenheiten | 304 | offen | *(offen)* |
 
 ## Bände/Kurzprofile_Umfeld_Élianne_Beauchamp.md (10)
 
@@ -36,37 +61,13 @@ dokumentart: arbeit
 | III · Wesen | 143 | offen | *(offen)* |
 | V · Herkunft und Familie | 151 | offen | *(offen)* |
 
-## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (6)
+## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Übersicht | 16 | Entwurf | *(Entwurf)* |
-| Frédérique MacRae | 144 | Entwurf | *(Entwurf)* |
-| Léa Fortin | 221 | Entwurf | *(Entwurf)* |
-| Sienna Moretti | 275 | Entwurf | *(Entwurf)* |
-| Theodore Blackie | 329 | Entwurf | *(Entwurf)* |
-| III · Wesen | 356 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
-
-## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (6)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Übersicht | 16 | Entwurf | *(Entwurf)* |
-| Übersicht | 20 | offen | / Blair Lindsay / 31 / Seraphinas engste Freundin / *(offen)* / |
-| Blair Lindsay | 26 | Entwurf | *(Entwurf)* |
-| I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
-| III · Wesen | 48 | offen | *(offen)* |
-| V · Herkunft und Familie | 56 | offen | *(offen)* |
-
-## Bände/Kurzprofile_Umfeld_Levi_Keogh.md (5)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Übersicht | 16 | Entwurf | *(Entwurf)* |
-| Übersicht | 20 | offen | / Charlène Keogh / 31 / Levis ältere Schwester / *(offen)* / |
-| Charlène Keogh | 26 | Entwurf | *(Entwurf)* |
-| I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
-| VII · Eigenheiten | 70 | offen | *(offen)* |
+| Graham Hudson | 28 | Entwurf | *(Entwurf)* |
+| Joshua Hudson | 73 | Entwurf | *(Entwurf)* |
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 
