@@ -1114,10 +1114,10 @@ p.text(703.2, 680.0, 'Gasse', font_size=9, text_anchor='middle', fill='none', st
 p.text(703.2, 680.0, 'Gasse', font_size=9, text_anchor='middle', fill=P["braun_dunkel2"])
 p.text(60, 58, 'Langby', fill=P["grau_dunkel"], font_size=30, font_weight='bold')
 p.text(60, 84, 'Ortsplan – 2.200 Einwohner auf 2,79 km² · Innendorf und Außendorf', font_size=15, fill=P["grau2"])
-p.linienzug([(-80.0, 880.0), (160.0, 846.0), (420.0, 806.0), (700.0, 818.0), (980.0, 838.0), (1120.0, 832.0)], fill='none', stroke=P["blau_dunkel"], stroke_width=12, stroke_linecap='round', stroke_linejoin='round')
-p.linienzug([(-80.0, 880.0), (160.0, 846.0), (420.0, 806.0), (700.0, 818.0), (980.0, 838.0), (1120.0, 832.0)], fill='none', stroke=P["blau"], stroke_width=8, stroke_linecap='round', stroke_linejoin='round')
-p.text(300.0, 884.0, 'Bardau', font_size=12, text_anchor='middle', fill='none', stroke=P["weiss"], stroke_width=3.6, font_weight='bold')
-p.text(300.0, 884.0, 'Bardau', font_size=12, text_anchor='middle', fill=P["blau_hell"], font_weight='bold')
+# Bardau, rund 550 bis 700 m breit; Ufer wie auf der Gesamtkarte, Blatt Langby
+p.flaeche([(0.0, 777.0), (81.0, 793.0), (153.0, 801.0), (199.0, 831.0), (221.0, 834.0), (420.0, 804.0), (700.0, 814.0), (1000.0, 833.0), (1000.0, 1024.0), (884.0, 1024.0), (786.0, 997.0), (591.0, 994.0),
+           (476.0, 969.0), (359.0, 976.0), (248.0, 1024.0), (208.0, 1024.0), (0.0, 957.0)], fill=P["blau"], stroke=P["blau_dunkel"], stroke_width=2)
+p.text(620.0, 912.0, 'Bardau', font_size=24, text_anchor='middle', fill=P["blau_hell"], font_weight='bold')
 p.linienzug([(900.0, 800.0), (820.0, 760.0), (700.0, 690.0), (640.0, 650.0)], fill='none', stroke=P["grau_hell"], stroke_width=7, stroke_linejoin='round')
 p.linienzug([(900.0, 800.0), (820.0, 760.0), (700.0, 690.0), (640.0, 650.0)], fill='none', stroke=P["grau_dunkel"], stroke_width=2.8, stroke_dasharray='9 6', stroke_linejoin='round')
 p.flaeche([(596.0, 626.0), (654.0, 626.0), (654.0, 652.0), (596.0, 652.0)], fill=P["braun4"], stroke=P["braun_dunkel2"], stroke_width=1.6)

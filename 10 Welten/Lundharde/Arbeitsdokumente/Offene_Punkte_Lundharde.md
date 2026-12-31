@@ -13,7 +13,7 @@ dokumentart: arbeit
 
 ## 1 · Reihenfolge der Arbeit
 
-1. Schwere Widersprüche einzeln besprechen: Bardau in Langby, Halt der Seelinie in Fischerwerder, Höfe ohne Bus, Lücken der Gesamtkarte
+1. Schwere Widersprüche einzeln besprechen: Halt der Seelinie in Fischerwerder, Höfe ohne Bus, Lücken der Gesamtkarte
 
 ---
 

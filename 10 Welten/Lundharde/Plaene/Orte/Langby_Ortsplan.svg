@@ -354,10 +354,8 @@
 <text x="703.2" y="680.0" font-size="9" text-anchor="middle" fill="#3b3325">Gasse</text>
 <text x="60" y="58" fill="#2a2622" font-size="30" font-weight="bold">Langby</text>
 <text x="60" y="84" font-size="15" fill="#555">Ortsplan – 2.200 Einwohner auf 2,79 km² · Innendorf und Außendorf</text>
-<path d="M-80.0,880.0 L160.0,846.0 L420.0,806.0 L700.0,818.0 L980.0,838.0 L1120.0,832.0" fill="none" stroke="#17466c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M-80.0,880.0 L160.0,846.0 L420.0,806.0 L700.0,818.0 L980.0,838.0 L1120.0,832.0" fill="none" stroke="#2f6b9e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="300.0" y="884.0" font-size="12" text-anchor="middle" fill="none" stroke="#ffffff" stroke-width="3.6" font-weight="bold">Bardau</text>
-<text x="300.0" y="884.0" font-size="12" text-anchor="middle" fill="#cfe0ee" font-weight="bold">Bardau</text>
+<path d="M0.0,777.0 L81.0,793.0 L153.0,801.0 L199.0,831.0 L221.0,834.0 L420.0,804.0 L700.0,814.0 L1000.0,833.0 L1000.0,1024.0 L884.0,1024.0 L786.0,997.0 L591.0,994.0 L476.0,969.0 L359.0,976.0 L248.0,1024.0 L208.0,1024.0 L0.0,957.0 Z" fill="#2f6b9e" stroke="#17466c" stroke-width="2"/>
+<text x="620.0" y="912.0" font-size="24" text-anchor="middle" fill="#cfe0ee" font-weight="bold">Bardau</text>
 <path d="M900.0,800.0 L820.0,760.0 L700.0,690.0 L640.0,650.0" fill="none" stroke="#f4f1ea" stroke-width="7" stroke-linejoin="round"/>
 <path d="M900.0,800.0 L820.0,760.0 L700.0,690.0 L640.0,650.0" fill="none" stroke="#2a2622" stroke-width="2.8" stroke-dasharray="9 6" stroke-linejoin="round"/>
 <path d="M596.0,626.0 L654.0,626.0 L654.0,652.0 L596.0,652.0 Z" fill="#b7a98c" stroke="#3b3325" stroke-width="1.6"/>
