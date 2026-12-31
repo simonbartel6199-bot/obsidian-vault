@@ -3750,7 +3750,7 @@
 "Hinterweg 23"
 ],
 "ort_art": "Wohnung",
-"rolle": "Feuerwehrmann in Nesborg; B-Dienst",
+"rolle": "Feuerwehrmann in Nesborg; hauptamtlicher Feuerwehrmann in Nesborg, B-Dienst; B-Dienst",
 "wohnort": [
 "Hinterweg 23"
 ]
@@ -4647,7 +4647,7 @@
 "Reetum"
 ],
 "ort_art": "Viertel",
-"rolle": "Leiter der hauptamtlichen Wache"
+"rolle": "A-Dienst, Leiter der hauptamtlichen Wache; Leiter der hauptamtlichen Wache"
 },
 "name": "Gerhard Fahr"
 },
@@ -6944,7 +6944,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Amtsleiter Ordnung und Bürgeramt; Amtsleiter Ordnung und Bürgeramt und damit im Stadtrat"
+"rolle": "Amtsleiter Ordnung und Bürgeramt"
 },
 "name": "Klaas Wiechert"
 },
@@ -7406,7 +7406,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Eike Ozols (34)"
 },
 "name": "Eike Ozols"
 },
@@ -7418,7 +7418,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · ja ·  ·"
+"rolle": "Anja Bredstedt (45)"
 },
 "name": "Anja Bredstedt"
 },
@@ -7430,7 +7430,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  · TH-Zug"
+"rolle": "Thies Nickelsen (29)"
 },
 "name": "Thies Nickelsen"
 },
@@ -7466,7 +7466,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Jugendwartin"
 },
 "name": "Lene Bargum"
 },
@@ -7661,7 +7661,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Wiebke Ahlmann (30)"
 },
 "name": "Wiebke Ahlmann"
 },
@@ -7685,7 +7685,7 @@
 "Sülzviertel"
 ],
 "ort_art": "Wohnung",
-"rolle": "Truppführer · ja · — ·  ·",
+"rolle": "Melina Nowak (27)",
 "wohnort": [
 "Sülzviertel"
 ]
@@ -7700,7 +7700,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · ja ·  ·"
+"rolle": "Uwe Holmer (46)"
 },
 "name": "Uwe Holmer"
 },
@@ -7712,7 +7712,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Nadine Frederiksen (43)"
 },
 "name": "Nadine Frederiksen"
 },
@@ -7724,7 +7724,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  · Wasserrettungszug"
+"rolle": "Nils Tammen (24)"
 },
 "name": "Nils Tammen"
 },
@@ -7916,7 +7916,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Doro Wilkens (48)"
 },
 "name": "Doro Wilkens"
 },
@@ -7940,7 +7940,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Jana Momsen (32)"
 },
 "name": "Jana Momsen"
 },
@@ -7952,7 +7952,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  · TH-Zug"
+"rolle": "Tomasz Kowalski (44)"
 },
 "name": "Tomasz Kowalski"
 },
@@ -7964,7 +7964,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Franziska Bötticher (29)"
 },
 "name": "Franziska Bötticher"
 },
@@ -7976,7 +7976,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · ja ·  · TH-Zug"
+"rolle": "Ove Sandtoft (26)"
 },
 "name": "Ove Sandtoft"
 },
@@ -8240,7 +8240,7 @@
 "Reetum"
 ],
 "ort_art": "Viertel",
-"rolle": "Wehrführer; Wehrführer der Freiwilligen Feuerwehr"
+"rolle": "Wehrführer der Freiwilligen Feuerwehr"
 },
 "name": "Sven-Christian Brandt"
 },
@@ -8681,7 +8681,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Heike Tammsaar (44)"
 },
 "name": "Heike Tammsaar"
 },
@@ -8693,7 +8693,7 @@
 "Kaiviertel"
 ],
 "ort_art": "Wohnung",
-"rolle": "Truppführer · ja · — · ABC-Erkundung ·",
+"rolle": "Hendrik Baum (29)",
 "wohnort": [
 "Kaiviertel"
 ]
@@ -8708,7 +8708,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Anneke Feddersen (33)"
 },
 "name": "Anneke Feddersen"
 },
@@ -8720,7 +8720,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · ja ·  · TH-Zug"
+"rolle": "Stämmig"
 },
 "name": "Torge Reimers"
 },
@@ -8732,7 +8732,7 @@
 "Speicherviertel"
 ],
 "ort_art": "Wohnung",
-"rolle": "Truppführer · ja · — ·  ·",
+"rolle": "Milan Kroll (26)",
 "wohnort": [
 "Speicherviertel"
 ]
@@ -8747,7 +8747,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Andrea Ahlgrimm (51)"
 },
 "name": "Andrea Ahlgrimm"
 },
@@ -8759,7 +8759,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · ja ·  · TH-Zug"
+"rolle": "Fabian Struve (35)"
 },
 "name": "Fabian Struve"
 },
@@ -8966,7 +8966,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · ja ·  ·"
+"rolle": "Jule Radke (31)"
 },
 "name": "Jule Radke"
 },
@@ -8978,7 +8978,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Bendix Sass (39)"
 },
 "name": "Bendix Sass"
 },
@@ -8990,7 +8990,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Marlene Ohrt (27)"
 },
 "name": "Marlene Ohrt"
 },
@@ -9014,7 +9014,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Anneke Fehn (33)"
 },
 "name": "Anneke Fehn"
 },
@@ -9026,7 +9026,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · ja ·  ·"
+"rolle": "Dirk Wiegand (45)"
 },
 "name": "Dirk Wiegand"
 },
@@ -9206,7 +9206,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — · Gerätewart Funktechnik ·"
+"rolle": "Sören Petsch (34)"
 },
 "name": "Sören Petsch"
 },
@@ -9218,7 +9218,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Tanja Struve (43)"
 },
 "name": "Tanja Struve"
 },
@@ -9242,7 +9242,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Jugendwartin"
 },
 "name": "Lea Kalfack"
 },
@@ -9254,7 +9254,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — · ABC-Einsatz ·"
+"rolle": "Torsten Grewe (46)"
 },
 "name": "Torsten Grewe"
 },
@@ -9266,7 +9266,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Femke Wallmann (32)"
 },
 "name": "Femke Wallmann"
 },
@@ -9281,18 +9281,6 @@
 "rolle": "seit 2013"
 },
 "name": "Jens Rullkötter"
-},
-"LU-P-00518": {
-"art": "person",
-"f": {
-"alter": "48",
-"ort": [
-"Reetum"
-],
-"ort_art": "Organisation",
-"rolle": "seit 2009"
-},
-"name": "Silke Domeyer"
 },
 "LU-P-00519": {
 "art": "person",
@@ -9374,7 +9362,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Frau des Hauptamtlichen"
+"rolle": "geschiedene erste Frau des Hauptamtlichen"
 },
 "name": "Sonja Vester"
 },
@@ -9449,7 +9437,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · ja ·  · TH-Zug"
+"rolle": "Ingo Kellner (47)"
 },
 "name": "Ingo Kellner"
 },
@@ -9461,7 +9449,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Marta Boysen (39)"
 },
 "name": "Marta Boysen"
 },
@@ -9497,7 +9485,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  · Wasserrettungszug"
+"rolle": "Jarne Ihlenfeld (26)"
 },
 "name": "Jarne Ihlenfeld"
 },
@@ -9728,7 +9716,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "erw"
+"rolle": "seit 2009"
 },
 "name": "Anne-Christa Domeyer-Johannsen"
 },

@@ -6,6 +6,53 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `00ac36db` Merge pull request #60 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (41)
+
+> [!note]- Alle Änderungen
+> - Andrea Ahlgrimm: Ämter Truppführer · ja · — ·  · → Andrea Ahlgrimm (51)
+> - Anja Bredstedt: Ämter Truppführer · ja · ja ·  · → Anja Bredstedt (45)
+> - Anne-Christa Domeyer-Johannsen: Ämter erw → seit 2009
+> - Anneke Feddersen: Ämter Truppführer · ja · — ·  · → Anneke Feddersen (33)
+> - Anneke Fehn: Ämter Truppführer · ja · — ·  · → Anneke Fehn (33)
+> - Bendix Sass: Ämter Truppführer · ja · — ·  · → Bendix Sass (39)
+> - Dirk Wiegand: Ämter Truppführer · ja · ja ·  · → Dirk Wiegand (45)
+> - Doro Wilkens: Ämter Truppführer · ja · — ·  · → Doro Wilkens (48)
+> - Eike Ozols: Ämter Truppführer · ja · — ·  · → Eike Ozols (34)
+> - Fabian Struve: Ämter Truppführer · ja · ja ·  · TH-Zug → Fabian Struve (35)
+> - Femke Wallmann: Ämter Truppführer · ja · — ·  · → Femke Wallmann (32)
+> - Franziska Bötticher: Ämter Truppführer · ja · — ·  · → Franziska Bötticher (29)
+> - Gerhard Fahr: Ämter Leiter der hauptamtlichen Wache → A-Dienst, Leiter der hauptamtlichen Wache; Leiter der hauptamtlichen Wache
+> - Heike Tammsaar: Ämter Truppführer · ja · — ·  · → Heike Tammsaar (44)
+> - Hendrik Baum: Ämter Truppführer · ja · — · ABC-Erkundung · → Hendrik Baum (29)
+> - Ingo Kellner: Ämter Truppführer · ja · ja ·  · TH-Zug → Ingo Kellner (47)
+> - Jana Momsen: Ämter Truppführer · ja · — ·  · → Jana Momsen (32)
+> - Jarne Ihlenfeld: Ämter Truppführer · ja · — ·  · Wasserrettungszug → Jarne Ihlenfeld (26)
+> - Jule Radke: Ämter Truppführer · ja · ja ·  · → Jule Radke (31)
+> - Klaas Wiechert: Ämter Amtsleiter Ordnung und Bürgeramt; Amtsleiter Ordnung und Bürgeramt und damit im Stadtrat → Amtsleiter Ordnung und Bürgeramt
+> - Lea Kalfack: Ämter Truppführer · ja · — ·  · → Jugendwartin
+> - Lene Bargum: Ämter Truppführer · ja · — ·  · → Jugendwartin
+> - Lennart Seifert: Ämter Feuerwehrmann in Nesborg; B-Dienst → Feuerwehrmann in Nesborg; hauptamtlicher Feuerwehrmann in Nesborg, B-Dienst; B-Dienst
+> - Marlene Ohrt: Ämter Truppführer · ja · — ·  · → Marlene Ohrt (27)
+> - Marta Boysen: Ämter Truppführer · ja · — ·  · → Marta Boysen (39)
+> - Melina Nowak: Ämter Truppführer · ja · — ·  · → Melina Nowak (27)
+> - Milan Kroll: Ämter Truppführer · ja · — ·  · → Milan Kroll (26)
+> - Nadine Frederiksen: Ämter Truppführer · ja · — ·  · → Nadine Frederiksen (43)
+> - Nils Tammen: Ämter Truppführer · ja · — ·  · Wasserrettungszug → Nils Tammen (24)
+> - Ove Sandtoft: Ämter Truppführer · ja · ja ·  · TH-Zug → Ove Sandtoft (26)
+> - **entfallen:** Silke Domeyer (person)
+> - Sonja Vester: Ämter Frau des Hauptamtlichen → geschiedene erste Frau des Hauptamtlichen
+> - Sven-Christian Brandt: Ämter Wehrführer; Wehrführer der Freiwilligen Feuerwehr → Wehrführer der Freiwilligen Feuerwehr
+> - Sören Petsch: Ämter Truppführer · ja · — · Gerätewart Funktechnik · → Sören Petsch (34)
+> - Tanja Struve: Ämter Truppführer · ja · — ·  · → Tanja Struve (43)
+> - Thies Nickelsen: Ämter Truppführer · ja · — ·  · TH-Zug → Thies Nickelsen (29)
+> - Tomasz Kowalski: Ämter Truppführer · ja · — ·  · TH-Zug → Tomasz Kowalski (44)
+> - Torge Reimers: Ämter Truppführer · ja · ja ·  · TH-Zug → Stämmig
+> - Torsten Grewe: Ämter Truppführer · ja · — · ABC-Einsatz · → Torsten Grewe (46)
+> - Uwe Holmer: Ämter Truppführer · ja · ja ·  · → Uwe Holmer (46)
+> - Wiebke Ahlmann: Ämter Truppführer · ja · — ·  · → Wiebke Ahlmann (30)
+
 ## 2026-12-31 · `dcfb08c6` Merge pull request #54 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (52)
