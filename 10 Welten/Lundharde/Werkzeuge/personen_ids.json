@@ -703,7 +703,7 @@
    "geburtsjahr": 1986,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Apothekenfiliale in Bakendorp; Apothekenfiliale"
+   "rolle": "Apothekenfiliale"
   },
   {
    "id": "LU-P-00071",
@@ -1044,7 +1044,7 @@
    "geburtsjahr": 1991,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Stellvertreterin; Mitarbeiterin der Osterlunder Apotheke"
+   "rolle": "Stellvertreterin"
   },
   {
    "id": "LU-P-00105",
@@ -1074,7 +1074,7 @@
    "geburtsjahr": 1988,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Mitarbeiterin der Apotheke; Mitarbeiterin der Osterlunder Apotheke; Apotheke in Osterlund; Apotheke"
+   "rolle": "Mitarbeiterin der Apotheke; Apotheke in Osterlund; Apotheke"
   },
   {
    "id": "LU-P-00108",
@@ -1275,7 +1275,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Anästhesistin; Leitende Notärztin; Anästhesistin — ist Leitende Notärztin und seit achtzehn Jahren im Not"
+   "rolle": "Leitende Notärztin"
   },
   {
    "id": "LU-P-00128",
@@ -1285,7 +1285,7 @@
    "geburtsjahr": 1979,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Internist; Leitender Notarzt; Internist — ist Leitender Notarzt und fährt das NEF im Wechsel"
+   "rolle": "Leitender Notarzt"
   },
   {
    "id": "LU-P-00129",
@@ -1305,7 +1305,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Apothekerin in der Filiale in Nordhörn; Reetum; Zugführerin"
+   "rolle": "Reetum; Zugführerin"
   },
   {
    "id": "LU-P-00131",
@@ -1605,7 +1605,7 @@
    "geburtsjahr": 1995,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Physiotherapeutin; Physiotherapeutin in Nesborg"
+   "rolle": "Physiotherapeutin"
   },
   {
    "id": "LU-P-00161",
@@ -1685,7 +1685,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hebammenpraxis; Hebamme in Nesborg"
+   "rolle": "Hebammenpraxis"
   },
   {
    "id": "LU-P-00169",
@@ -2055,7 +2055,7 @@
    "geburtsjahr": 1965,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Ratsapotheke; Ratsapotheke — vierte Generation im selben Haus; Ratsapotheke — führt sie in vierter Generation im selben "
+   "rolle": "Ratsapotheke; Ratsapotheke — vierte Generation im selben Haus"
   },
   {
    "id": "LU-P-00206",
@@ -2105,7 +2105,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hausärztin am Markt; Hausärztin am Markt in Reetum; Hausärztin am Markt — Praxis im Erdgeschoss; Hausärztin am Markt in "
+   "rolle": "Hausärztin am Markt; Hausärztin am Markt — Praxis im Erdgeschoss"
   },
   {
    "id": "LU-P-00211",
@@ -2585,7 +2585,7 @@
    "geburtsjahr": 1997,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Krankenschwester im Klinikum; Krankenschwester"
+   "rolle": "Krankenschwester im Klinikum"
   },
   {
    "id": "LU-P-00259",
@@ -2705,7 +2705,7 @@
    "geburtsjahr": 1979,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pflegekraft im Klinikum; Pflegekraft in der Aufnahme"
+   "rolle": "Pflegekraft im Klinikum"
   },
   {
    "id": "LU-P-00271",
@@ -2920,8 +2920,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Astrid Cornelsen.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "verwaist",
-   "verwaist_seit": "2026-12-31"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00293",
@@ -2930,9 +2929,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Jörg Petersen.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "verwaist",
-   "rolle": "unabhängig voneinander",
-   "verwaist_seit": "2026-12-31"
+   "status": "aktiv",
+   "rolle": "unabhängig voneinander"
   },
   {
    "id": "LU-P-00294",
@@ -3062,7 +3060,7 @@
    "geburtsjahr": 1971,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hausärztin; Hausärztin in Langby; Hausärztin — führt die einzige Praxis im Ort; Hausärztin in Langby — führt die einzige"
+   "rolle": "Hausärztin; Hausärztin — führt die einzige Praxis im Ort"
   },
   {
    "id": "LU-P-00307",
@@ -3192,7 +3190,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hausärztin; Hausärztin in Sandhörn; Hausärztin — hat die Praxis an der Dorfstraße 47 und wohnt darüber; Hausärztin in Sa"
+   "rolle": "Hausärztin; Hausärztin — hat die Praxis an der Dorfstraße 47 und wohnt darüber"
   },
   {
    "id": "LU-P-00320",
@@ -3802,7 +3800,7 @@
    "geburtsjahr": 1987,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Zahnärztin am Markt in Nesborg; Gruppenführerin"
+   "rolle": "Gruppenführerin"
   },
   {
    "id": "LU-P-00383",
@@ -5219,7 +5217,7 @@
    "geburtsjahr": 1984,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Hebamme am Klinikum; Zugführerin"
+   "rolle": "Zugführerin"
   },
   {
    "id": "LU-P-00529",
@@ -5705,7 +5703,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Inhaber; in dritter Generation"
+   "rolle": "in dritter Generation"
   },
   {
    "id": "LU-P-00578",
@@ -5714,8 +5712,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Anna Conda.md",
    "geburtsjahr": 1983,
    "zeit": null,
-   "status": "verwaist",
-   "verwaist_seit": "2026-12-31"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00579",
@@ -6353,7 +6350,7 @@
    "geburtsjahr": 1955,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Seelsorge"
+   "rolle": "Seelsorge; Seelsorge — die letzte Ordensschwester im Haus"
   },
   {
    "id": "LU-P-00646",
@@ -6363,7 +6360,7 @@
    "geburtsjahr": 1975,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Ärztliche Leitung des MVZ; Ärztliche Leitung des MVZ — Allgemeinmedizinerin"
+   "rolle": "Ärztliche Leitung des MVZ; Ärztliche Leitung; Ärztliche Leitung des MVZ — Allgemeinmedizinerin"
   },
   {
    "id": "LU-P-00647",
@@ -6373,7 +6370,7 @@
    "geburtsjahr": 1979,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Orthopäde im MVZ"
+   "rolle": "Orthopäde im MVZ; Orthopädie"
   },
   {
    "id": "LU-P-00648",
@@ -6383,7 +6380,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Praxismanagement des MVZ"
+   "rolle": "Praxismanagement des MVZ; Praxismanagement"
   },
   {
    "id": "LU-P-00649",
@@ -6393,7 +6390,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Ärztin in Bakendorp; Ärztin; Ärztin in Bakendorp — kennt jede Krankengeschichte im Dorf und fährt d; Ärztin — hat die ei"
+   "rolle": "Ärztin; Ärztin — hat die einzige Praxis der Insel"
   },
   {
    "id": "LU-P-00650",
@@ -6423,7 +6420,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leiterin der Beratungsstelle in Reetum"
+   "rolle": "Sozialarbeiterin"
   },
   {
    "id": "LU-P-00653",
@@ -10029,7 +10026,7 @@
    "geburtsjahr": 1970,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Koordinatorin der Hospizgruppe"
+   "rolle": "Hospizgruppe Nesborg"
   },
   {
    "id": "LU-P-01020",
@@ -10238,8 +10235,9 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Dr. Astrid Cornelsen.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Hausärztin in Frederikskoog"
+   "status": "verwaist",
+   "rolle": "Hausärztin in Frederikskoog",
+   "verwaist_seit": "2026-12-31"
   },
   {
    "id": "LU-P-01041",
@@ -10248,8 +10246,9 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Dr. Jörg Petersen.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Hausarzt in Frederikskoog"
+   "status": "verwaist",
+   "rolle": "Hausarzt in Frederikskoog",
+   "verwaist_seit": "2026-12-31"
   },
   {
    "id": "LU-P-01042",
@@ -10258,8 +10257,9 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Dr. Anna Conda.md",
    "geburtsjahr": 1983,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Tierärztin; Tierärztin — fährt für die zwanzig Höfe selbst hinaus"
+   "status": "verwaist",
+   "rolle": "Tierärztin; Tierärztin — fährt für die zwanzig Höfe selbst hinaus",
+   "verwaist_seit": "2026-12-31"
   }
  ],
  "stand": "2026-12-31"

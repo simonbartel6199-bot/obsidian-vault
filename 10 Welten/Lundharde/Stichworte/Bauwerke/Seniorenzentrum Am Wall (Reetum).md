@@ -27,5 +27,4 @@ Baujahr: 17./18. Jahrhundert als Kaufmannshaus, Umbau zum Pflegeheim · Stil: Ba
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-47 · Seniorenzentrum Am Wall · C]]
-- [[Gesundheits_und_Sozialwesen_der_Lundharde#7 · Pflege und Sterbebegleitung]]
 - [[Stadtbuch_Reetum#Was dort steht]]

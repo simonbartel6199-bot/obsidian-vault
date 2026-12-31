@@ -27,5 +27,4 @@ Baujahr: Gründerzeit als Kurpension, Umbau zum Pflegeheim · Stil: Historismus 
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-36 · Haus am Kurpark · C]]
-- [[Gesundheits_und_Sozialwesen_der_Lundharde#7 · Pflege und Sterbebegleitung]]
 - [[Stadtbuch_Nesborg#Was dort steht]]

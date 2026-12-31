@@ -1,32 +1,32 @@
 ---
 typ: person
 dokumentart: abgeleitet
-id: LU-P-01040
+id: LU-P-00292
 welt: "[[Lundharde]]"
-aliases: ["Astrid Cornelsen", "LU-P-01040"]
+aliases: ["LU-P-00292"]
 alter: 52
 viertel: []
 organisation: []
-rolle: "Hausärztin in Frederikskoog"
+rolle: "Astrid Cornelsen (52) und Dr"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
-quelle: ["Gesundheits_und_Sozialwesen_der_Lundharde", "Dorfbuch_Frederikskoog"]
+quelle: ["Dorfbuch_Frederikskoog", "Gesundheits_und_Sozialwesen_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
-# Dr. Astrid Cornelsen
+# Astrid Cornelsen
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Hausärztin in Frederikskoog
+52 Jahre
 
 ## Stichworte
 - Astrid Cornelsen (52) hat ihre Praxis Am Markt 12, Dr
-- Astrid Cornelsen (52), Hausärztin in Frederikskoog
+- Astrid Cornelsen (52) und Dr
 
 ## Verbunden mit
-- [[Frederikskoog]] · [[Am Markt]]
+- [[Am Markt]]
 
 ## Fundstellen
-- [[Gesundheits_und_Sozialwesen_der_Lundharde#5 · Praxen und Hebammen]]
 - [[Dorfbuch_Frederikskoog#Gesundheit und Pflege]]
+- [[Gesundheits_und_Sozialwesen_der_Lundharde#5 · Arztpraxen im Kreis]]

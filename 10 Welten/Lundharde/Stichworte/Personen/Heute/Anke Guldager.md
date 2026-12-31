@@ -10,7 +10,7 @@ organisation: ["[[Klinikum Reetum]]"]
 rolle: "kaufmännische Leitung"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Gesundheits_und_Sozialwesen_der_Lundharde", "Stadtbuch_Reetum"]
+quelle: ["Stadtbuch_Reetum", "Gesundheits_und_Sozialwesen_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Anke Guldager
@@ -21,10 +21,11 @@ tags: [lundharde, stichwort, person, entwurf]
 53 Jahre · kaufmännische Leitung · Klinikum Reetum
 
 ## Stichworte
+- Anke Guldager (53), kaufmännische Leitung
 
 ## Verbunden mit
 - [[Klinikum Reetum]] · [[Klinikum Reetum (Organisation)]]
 
 ## Fundstellen
-- [[Gesundheits_und_Sozialwesen_der_Lundharde#2 · Klinikum Reetum]]
 - [[Stadtbuch_Reetum#Klinikum]]
+- [[Gesundheits_und_Sozialwesen_der_Lundharde#2 · Klinikum Reetum]]

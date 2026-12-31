@@ -12,24 +12,21 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Leitung:
+Trägerin: die Hospitalstiftung St. Jürgen
 
 ## Stichworte
+- Abteilungen: Innere Medizin, Chirurgie, Orthopädie, Gynäkologie und Geburtshilfe, Pädiatrie, Anästhesie und Intensivmedizin, Radiologie
+- Bauliche Lage: mittelalterlicher Hospitalkern, Bettenhäuser aus dem
+- Jahrhundert in Betonskelettbauweise (Gebäudeführer R-31)
+- Leitung:
 - Peter G
 - Marie N
 - Anke Guldager (53), kaufmännische Leitung
 - Propst Bernward Lührs (66), Stiftungsvorstand
-- Im Haus:
-- Schwester Agnes Tholen (71), Seelsorge — ist die letzte Ordensschwester im Haus
-- Dr. Christiane Ziemer (52), Anästhesistin — ist Leitende Notärztin und seit achtzehn Jahren im Notarztdienst
-- Dr. Bernhard Oltmann (47), Internist — ist Leitender Notarzt und fährt das NEF im Wechsel
-- Sabine Groth (47), Pflegekraft in der Aufnahme — arbeitet im Erdgeschoss des Alten Hospitals unter den Kreuzgewölben
-- Hannah Prieß (29), Krankenschwester — arbeitet im Schichtdienst und wohnt in Nordhörn
-- Im Alten Hospital sitzen Verwaltung und Aufnahme, dazu Kapelle und Cafeteria
-- Konflikt: Die Stiftung ist katholisch, der Kreis ist es nicht
+- Schwester Agnes Tholen (71), Seelsorge — die letzte Ordensschwester im Haus
 
 ## Verbunden mit
-- [[Reetum]] · [[Peter G. Sund]] · [[Marie N. Käfer]] · [[Anke Guldager]] · [[Bernward Lührs]] · [[Agnes Tholen]] · [[Dr. Christiane Ziemer]] · [[Dr. Bernhard Oltmann]] · [[Sabine Groth]] · [[Hannah Prieß]] · [[Nordhörn]]
+- [[Reetum]] · [[Anke Guldager]] · [[Bernward Lührs]] · [[Agnes Tholen]] · [[St. Jürgen (Reetum)]]
 
 ## Fundstellen
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#2 · Klinikum Reetum]]

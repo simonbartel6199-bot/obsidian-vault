@@ -4867,7 +4867,7 @@
   "art": "prosa"
  },
  {
-  "name": "Dr. Astrid Cornelsen",
+  "name": "Astrid Cornelsen",
   "alter": 52,
   "rolle": "",
   "text": "Astrid Cornelsen (52) hat ihre Praxis Am Markt 12, Dr.",
@@ -4882,7 +4882,7 @@
   "art": "text"
  },
  {
-  "name": "Dr. Jörg Petersen",
+  "name": "Jörg Petersen",
   "alter": 58,
   "rolle": "",
   "text": "Jörg Petersen (58) an der Mennonitenstraße 18.",
@@ -9826,7 +9826,7 @@
   "art": "text"
  },
  {
-  "name": "Dr. Anna Conda",
+  "name": "Anna Conda",
   "alter": 43,
   "rolle": "",
   "text": "Anna Conda (43).",
@@ -11041,718 +11041,270 @@
   "art": "text"
  },
  {
-  "name": "Peter G. Sund",
-  "alter": 57,
-  "rolle": "Ärztliche Leitung",
-  "text": "",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "2 · Klinikum Reetum",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "2 · Klinikum Reetum"
-  ],
-  "zeile": 52,
-  "art": "prosa"
- },
- {
-  "name": "Marie N. Käfer",
-  "alter": 48,
-  "rolle": "Pflegedirektion",
-  "text": "",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "2 · Klinikum Reetum",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "2 · Klinikum Reetum"
-  ],
-  "zeile": 53,
-  "art": "prosa"
- },
- {
   "name": "Anke Guldager",
   "alter": 53,
   "rolle": "kaufmännische Leitung",
-  "text": "",
+  "text": "Anke Guldager (53), kaufmännische Leitung",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
   "abschnitt": "2 · Klinikum Reetum",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
    "2 · Klinikum Reetum"
   ],
-  "zeile": 54,
-  "art": "prosa"
+  "zeile": 32,
+  "art": "text"
  },
  {
   "name": "Bernward Lührs",
   "alter": 66,
   "rolle": "Stiftungsvorstand",
-  "text": "",
+  "text": "Propst Bernward Lührs (66), Stiftungsvorstand",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
   "abschnitt": "2 · Klinikum Reetum",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
    "2 · Klinikum Reetum"
   ],
-  "zeile": 55,
-  "art": "prosa"
+  "zeile": 33,
+  "art": "text"
  },
  {
   "name": "Agnes Tholen",
   "alter": 71,
-  "rolle": "Seelsorge",
-  "text": "ist die letzte Ordensschwester im Haus.",
+  "rolle": "Seelsorge — die letzte Ordensschwester im Haus",
+  "text": "Schwester Agnes Tholen (71), Seelsorge — die letzte Ordensschwester im Haus",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
   "abschnitt": "2 · Klinikum Reetum",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
    "2 · Klinikum Reetum"
   ],
-  "zeile": 58,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Christiane Ziemer",
-  "alter": 52,
-  "rolle": "Anästhesistin",
-  "text": "ist Leitende Notärztin und seit achtzehn Jahren im Notarztdienst.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "2 · Klinikum Reetum",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "2 · Klinikum Reetum"
-  ],
-  "zeile": 59,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Christiane Ziemer",
-  "alter": 52,
-  "rolle": "Anästhesistin — ist Leitende Notärztin und seit achtzehn Jahren im Not",
-  "text": "Christiane Ziemer (52), Anästhesistin — ist Leitende Notärztin und seit achtzehn Jahren im Notarztdienst.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "2 · Klinikum Reetum",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "2 · Klinikum Reetum"
-  ],
-  "zeile": 59,
+  "zeile": 34,
   "art": "text"
- },
- {
-  "name": "Dr. Bernhard Oltmann",
-  "alter": 47,
-  "rolle": "Internist",
-  "text": "ist Leitender Notarzt und fährt das NEF im Wechsel.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "2 · Klinikum Reetum",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "2 · Klinikum Reetum"
-  ],
-  "zeile": 60,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Bernhard Oltmann",
-  "alter": 47,
-  "rolle": "Internist — ist Leitender Notarzt und fährt das NEF im Wechsel",
-  "text": "Bernhard Oltmann (47), Internist — ist Leitender Notarzt und fährt das NEF im Wechsel.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "2 · Klinikum Reetum",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "2 · Klinikum Reetum"
-  ],
-  "zeile": 60,
-  "art": "text"
- },
- {
-  "name": "Sabine Groth",
-  "alter": 47,
-  "rolle": "Pflegekraft in der Aufnahme",
-  "text": "arbeitet im Erdgeschoss des Alten Hospitals unter den Kreuzgewölben. Sie ist meistens die Erste, die ein neuer Patient sieht.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "2 · Klinikum Reetum",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "2 · Klinikum Reetum"
-  ],
-  "zeile": 61,
-  "art": "prosa"
- },
- {
-  "name": "Hannah Prieß",
-  "alter": 29,
-  "rolle": "Krankenschwester",
-  "text": "arbeitet im Schichtdienst und wohnt in Nordhörn.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "2 · Klinikum Reetum",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "2 · Klinikum Reetum"
-  ],
-  "zeile": 62,
-  "art": "prosa"
  },
  {
   "name": "Dr. Katrin Feddersen",
   "alter": 51,
-  "rolle": "Ärztliche Leitung des MVZ",
-  "text": "Allgemeinmedizinerin.",
+  "rolle": "Ärztliche Leitung",
+  "text": "Katrin Feddersen (51), Ärztliche Leitung, Allgemeinmedizin",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
   "abschnitt": "3 · MVZ Nesborg",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
    "3 · MVZ Nesborg"
   ],
-  "zeile": 80,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Katrin Feddersen",
-  "alter": 51,
-  "rolle": "Ärztliche Leitung des MVZ — Allgemeinmedizinerin",
-  "text": "Katrin Feddersen (51), Ärztliche Leitung des MVZ — Allgemeinmedizinerin.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "3 · MVZ Nesborg",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "3 · MVZ Nesborg"
-  ],
-  "zeile": 80,
+  "zeile": 47,
   "art": "text"
  },
  {
   "name": "Dr. Boris Lachmann",
   "alter": 47,
-  "rolle": "Orthopäde im MVZ",
-  "text": "",
+  "rolle": "Orthopädie",
+  "text": "Boris Lachmann (47), Orthopädie",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
   "abschnitt": "3 · MVZ Nesborg",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
    "3 · MVZ Nesborg"
   ],
-  "zeile": 81,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Boris Lachmann",
-  "alter": 47,
-  "rolle": "Orthopäde im MVZ",
-  "text": "Boris Lachmann (47), Orthopäde im MVZ",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "3 · MVZ Nesborg",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "3 · MVZ Nesborg"
-  ],
-  "zeile": 81,
+  "zeile": 48,
   "art": "text"
  },
  {
   "name": "Petra Öhlmann",
   "alter": 44,
-  "rolle": "Praxismanagement des MVZ",
-  "text": "",
+  "rolle": "Praxismanagement",
+  "text": "Petra Öhlmann (44), Praxismanagement",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
   "abschnitt": "3 · MVZ Nesborg",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
    "3 · MVZ Nesborg"
   ],
-  "zeile": 82,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Insa Brand",
-  "alter": 49,
-  "rolle": "Hausärztin am Markt in Reetum",
-  "text": "hat die Praxis im Erdgeschoss und wohnt darüber. Sie macht als eine der Letzten noch Hausbesuche im Mühlenviertel, weil viele ihrer Patienten dort nicht mehr wegkommen.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "5 · Praxen und Hebammen",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "5 · Praxen und Hebammen"
-  ],
-  "zeile": 109,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Insa Brand",
-  "alter": 49,
-  "rolle": "Hausärztin am Markt in Reetum — hat die Praxis im Erdgeschoss und wohn",
-  "text": "Insa Brand (49), Hausärztin am Markt in Reetum — hat die Praxis im Erdgeschoss und wohnt darüber.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "5 · Praxen und Hebammen",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "5 · Praxen und Hebammen"
-  ],
-  "zeile": 109,
-  "art": "text"
- },
- {
-  "name": "Dr. Astrid Cornelsen",
-  "alter": 52,
-  "rolle": "Hausärztin in Frederikskoog",
-  "text": "",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "5 · Praxen und Hebammen",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "5 · Praxen und Hebammen"
-  ],
-  "zeile": 110,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Astrid Cornelsen",
-  "alter": 52,
-  "rolle": "Hausärztin in Frederikskoog",
-  "text": "Astrid Cornelsen (52), Hausärztin in Frederikskoog",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "5 · Praxen und Hebammen",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "5 · Praxen und Hebammen"
-  ],
-  "zeile": 110,
-  "art": "text"
- },
- {
-  "name": "Dr. Jörg Petersen",
-  "alter": 58,
-  "rolle": "Hausarzt in Frederikskoog",
-  "text": "",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "5 · Praxen und Hebammen",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "5 · Praxen und Hebammen"
-  ],
-  "zeile": 111,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Jörg Petersen",
-  "alter": 58,
-  "rolle": "Hausarzt in Frederikskoog",
-  "text": "Jörg Petersen (58), Hausarzt in Frederikskoog",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "5 · Praxen und Hebammen",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "5 · Praxen und Hebammen"
-  ],
-  "zeile": 111,
-  "art": "text"
- },
- {
-  "name": "Dr. Doris Wilkens",
-  "alter": 55,
-  "rolle": "Hausärztin in Langby",
-  "text": "führt die einzige Praxis im Ort.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "5 · Praxen und Hebammen",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "5 · Praxen und Hebammen"
-  ],
-  "zeile": 112,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Doris Wilkens",
-  "alter": 55,
-  "rolle": "Hausärztin in Langby — führt die einzige Praxis im Ort",
-  "text": "Doris Wilkens (55), Hausärztin in Langby — führt die einzige Praxis im Ort.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "5 · Praxen und Hebammen",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "5 · Praxen und Hebammen"
-  ],
-  "zeile": 112,
+  "zeile": 49,
   "art": "text"
  },
  {
   "name": "Dr. Leetje Wittbek",
   "alter": 49,
-  "rolle": "Hausärztin in Sandhörn",
-  "text": "wohnt über der Praxis, und man kann sie auch nachts anrufen. Sie nennt das nie Dienst, sondern das, was man macht, wenn man die Einzige ist.",
+  "rolle": "Hausärztin",
+  "text": "Leetje Wittbek (49), Hausärztin.",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "5 · Praxen und Hebammen",
+  "abschnitt": "5 · Arztpraxen im Kreis",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
-   "5 · Praxen und Hebammen"
+   "5 · Arztpraxen im Kreis"
   ],
-  "zeile": 113,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Leetje Wittbek",
-  "alter": 49,
-  "rolle": "Hausärztin in Sandhörn — wohnt über der Praxis",
-  "text": "Leetje Wittbek (49), Hausärztin in Sandhörn — wohnt über der Praxis, und man kann sie auch nachts anrufen.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "5 · Praxen und Hebammen",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "5 · Praxen und Hebammen"
-  ],
-  "zeile": 113,
+  "zeile": 67,
   "art": "text"
  },
  {
-  "name": "Dr. Christiane Momsen",
-  "alter": 46,
-  "rolle": "Ärztin in Bakendorp",
-  "text": "kennt jede Krankengeschichte im Dorf und fährt das NEF selbst. Sie entscheidet allein, wann der Hubschrauber gerufen wird. Fehlt sie einmal, schickt das Klinikum eine Vertretung auf die Insel.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "5 · Praxen und Hebammen",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "5 · Praxen und Hebammen"
-  ],
-  "zeile": 114,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Christiane Momsen",
-  "alter": 46,
-  "rolle": "Ärztin in Bakendorp — kennt jede Krankengeschichte im Dorf und fährt d",
-  "text": "Christiane Momsen (46), Ärztin in Bakendorp — kennt jede Krankengeschichte im Dorf und fährt das NEF selbst.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "5 · Praxen und Hebammen",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "5 · Praxen und Hebammen"
-  ],
-  "zeile": 114,
-  "art": "text"
- },
- {
-  "name": "Trine Poulsen",
-  "alter": 39,
-  "rolle": "Zahnärztin am Markt in Nesborg",
-  "text": "ist Gruppenführerin bei der Freiwilligen Feuerwehr.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "5 · Praxen und Hebammen",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "5 · Praxen und Hebammen"
-  ],
-  "zeile": 115,
-  "art": "prosa"
- },
- {
-  "name": "Bettina Loose",
+  "name": "Astrid Cornelsen",
   "alter": 52,
-  "rolle": "Hebamme in Nesborg",
-  "text": "hat eine eigene Praxis und betreut alles, was vor und nach der Geburt kommt. Entbunden wird in Reetum, den Weg kennt sie auswendig.",
+  "rolle": "",
+  "text": "Astrid Cornelsen (52) und Dr.",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "5 · Praxen und Hebammen",
+  "abschnitt": "5 · Arztpraxen im Kreis",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
-   "5 · Praxen und Hebammen"
+   "5 · Arztpraxen im Kreis"
   ],
-  "zeile": 118,
-  "art": "prosa"
- },
- {
-  "name": "Birte Ohlsen",
-  "alter": 42,
-  "rolle": "Hebamme am Klinikum",
-  "text": "ist Zugführerin bei der Freiwilligen Feuerwehr Reetum.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "5 · Praxen und Hebammen",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "5 · Praxen und Hebammen"
-  ],
-  "zeile": 119,
-  "art": "prosa"
- },
- {
-  "name": "Merve Osman",
-  "alter": 31,
-  "rolle": "Physiotherapeutin in Nesborg",
-  "text": "hat ihre Praxis in der Großen Bäckerstraße. Sie arbeitet zur Hälfte für den Kurbetrieb und zur Hälfte für Einheimische, und die beiden Gruppen reden im Wartezimmer nicht miteinander.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "5 · Praxen und Hebammen",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "5 · Praxen und Hebammen"
-  ],
-  "zeile": 120,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Klaus Grewe",
-  "alter": 61,
-  "rolle": "Ratsapotheke",
-  "text": "führt sie in vierter Generation im selben Haus und trocknet die Kräuter aus dem Apothekergarten noch selbst auf dem Dachboden.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "6 · Apotheken",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "6 · Apotheken"
-  ],
-  "zeile": 136,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Klaus Grewe",
-  "alter": 61,
-  "rolle": "Ratsapotheke — führt sie in vierter Generation im selben Haus und troc",
-  "text": "Klaus Grewe (61), Ratsapotheke — führt sie in vierter Generation im selben Haus und trocknet die Kräuter aus dem Apothekergarten noch selbst auf dem Dachboden.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "6 · Apotheken",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "6 · Apotheken"
-  ],
-  "zeile": 136,
+  "zeile": 69,
   "art": "text"
  },
  {
-  "name": "Lisa Grewe",
-  "alter": 28,
-  "rolle": "Apothekerin",
-  "text": "ist seine Tochter und will die Offizin modernisieren, den Garten aber behalten.",
+  "name": "Jörg Petersen",
+  "alter": 58,
+  "rolle": "unabhängig voneinander",
+  "text": "Jörg Petersen (58), unabhängig voneinander, in verschiedenen Vierteln.",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "6 · Apotheken",
+  "abschnitt": "5 · Arztpraxen im Kreis",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
-   "6 · Apotheken"
+   "5 · Arztpraxen im Kreis"
   ],
-  "zeile": 137,
-  "art": "prosa"
+  "zeile": 69,
+  "art": "text"
  },
  {
-  "name": "Meike Dohrn",
-  "alter": 49,
-  "rolle": "Apothekerin in der Filiale in Nordhörn",
-  "text": "führt bei der Feuerwehr den Gefahrstoffzug.",
+  "name": "Dr. Doris Wilkens",
+  "alter": 55,
+  "rolle": "Hausärztin",
+  "text": "Doris Wilkens (55), Hausärztin.",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "6 · Apotheken",
+  "abschnitt": "5 · Arztpraxen im Kreis",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
-   "6 · Apotheken"
+   "5 · Arztpraxen im Kreis"
   ],
-  "zeile": 138,
-  "art": "prosa"
+  "zeile": 71,
+  "art": "text"
  },
  {
-  "name": "Verena Dallmann",
-  "alter": 40,
-  "rolle": "Apothekenfiliale in Bakendorp",
-  "text": "ist im harten Kern der Inselwehr die Einzige mit medizinischer Ausbildung.",
+  "name": "Dr. Christiane Momsen",
+  "alter": 46,
+  "rolle": "Ärztin",
+  "text": "Christiane Momsen (46), Ärztin.",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "6 · Apotheken",
+  "abschnitt": "5 · Arztpraxen im Kreis",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
-   "6 · Apotheken"
+   "5 · Arztpraxen im Kreis"
   ],
-  "zeile": 139,
-  "art": "prosa"
- },
- {
-  "name": "Janina Schnoor",
-  "alter": 35,
-  "rolle": "Mitarbeiterin der Osterlunder Apotheke",
-  "text": "ist stellvertretende Wehrführerin und meist die Erste im Gerätehaus.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "6 · Apotheken",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "6 · Apotheken"
-  ],
-  "zeile": 140,
-  "art": "prosa"
- },
- {
-  "name": "Bettina Renken",
-  "alter": 38,
-  "rolle": "Mitarbeiterin der Osterlunder Apotheke",
-  "text": "betreut beim THW den KTW.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "6 · Apotheken",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "6 · Apotheken"
-  ],
-  "zeile": 141,
-  "art": "prosa"
+  "zeile": 73,
+  "art": "text"
  },
  {
   "name": "Ingrid Bahnsen",
   "alter": 56,
-  "rolle": "Leiterin des Hauses St. Jürgen",
-  "text": "hat das Klinikum nebenan, die Wege bei einer Verlegung sind kurz.",
+  "rolle": "",
+  "text": "Leitung: Ingrid Bahnsen (56).",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "7 · Pflege und Sterbebegleitung",
+  "abschnitt": "7 · Pflegeheime",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
-   "7 · Pflege und Sterbebegleitung"
+   "7 · Pflegeheime"
   ],
-  "zeile": 160,
-  "art": "prosa"
- },
- {
-  "name": "Sigrid Matthiesen",
-  "alter": 54,
-  "rolle": "Leiterin der Seniorenresidenz Domblick",
-  "text": "viele ihrer Bewohner kennen den Dom seit Kindertagen.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "7 · Pflege und Sterbebegleitung",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "7 · Pflege und Sterbebegleitung"
-  ],
-  "zeile": 161,
-  "art": "prosa"
+  "zeile": 99,
+  "art": "text"
  },
  {
   "name": "Ludger Brauer",
   "alter": 58,
-  "rolle": "Leiter des Seniorenzentrums Am Wall in Reetum",
-  "text": "",
+  "rolle": "",
+  "text": "Leitung: Ludger Brauer (58).",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "7 · Pflege und Sterbebegleitung",
+  "abschnitt": "7 · Pflegeheime",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
-   "7 · Pflege und Sterbebegleitung"
+   "7 · Pflegeheime"
   ],
-  "zeile": 162,
-  "art": "prosa"
+  "zeile": 101,
+  "art": "text"
+ },
+ {
+  "name": "Sigrid Matthiesen",
+  "alter": 54,
+  "rolle": "",
+  "text": "Leitung: Sigrid Matthiesen (54).",
+  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
+  "abschnitt": "7 · Pflegeheime",
+  "kopf": [
+   "Gesundheits- und Sozialwesen der Lundharde",
+   "7 · Pflegeheime"
+  ],
+  "zeile": 105,
+  "art": "text"
  },
  {
   "name": "Frank Reich",
   "alter": 51,
-  "rolle": "Leiter des Hauses am Kurpark",
-  "text": "seine Bewohner nutzen die Wege im Kurpark mit.",
+  "rolle": "",
+  "text": "Leitung: Frank Reich (51).",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "7 · Pflege und Sterbebegleitung",
+  "abschnitt": "7 · Pflegeheime",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
-   "7 · Pflege und Sterbebegleitung"
+   "7 · Pflegeheime"
   ],
-  "zeile": 163,
-  "art": "prosa"
+  "zeile": 107,
+  "art": "text"
  },
  {
   "name": "Herbert Janssen",
   "alter": 60,
-  "rolle": "Leiter des Seniorenheims Koogblick",
-  "text": "führt das kleinste der fünf Häuser.",
+  "rolle": "",
+  "text": "Leitung: Herbert Janssen (60).",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "7 · Pflege und Sterbebegleitung",
+  "abschnitt": "7 · Pflegeheime",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
-   "7 · Pflege und Sterbebegleitung"
+   "7 · Pflegeheime"
   ],
-  "zeile": 164,
-  "art": "prosa"
- },
- {
-  "name": "Anja Bredstedt",
-  "alter": 45,
-  "rolle": "Pflegerin im ambulanten Dienst",
-  "text": "fährt den ganzen Tag durch die Stadt und ist bei der Freiwilligen Feuerwehr.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "7 · Pflege und Sterbebegleitung",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "7 · Pflege und Sterbebegleitung"
-  ],
-  "zeile": 167,
-  "art": "prosa"
- },
- {
-  "name": "Fynn Krause",
-  "alter": 19,
-  "rolle": "Bundesfreiwilliger beim Pflegedienst",
-  "text": "fährt den ganzen Tag Fahrrad und kennt im Sandviertel jede Haustür.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "7 · Pflege und Sterbebegleitung",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "7 · Pflege und Sterbebegleitung"
-  ],
-  "zeile": 168,
-  "art": "prosa"
- },
- {
-  "name": "Christa Wehner",
-  "alter": 56,
-  "rolle": "Koordinatorin der Hospizgruppe",
-  "text": "Christa Wehner (56), Koordinatorin der Hospizgruppe",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "7 · Pflege und Sterbebegleitung",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "7 · Pflege und Sterbebegleitung"
-  ],
-  "zeile": 170,
+  "zeile": 111,
   "art": "text"
  },
  {
   "name": "Heinrich Friedhof",
   "alter": 54,
-  "rolle": "Inhaber",
-  "text": "führt das Institut in dritter Generation.",
+  "rolle": "in dritter Generation",
+  "text": "Inhaber: Heinrich Friedhof (54), in dritter Generation.",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
   "abschnitt": "8 · Bestattungsinstitut",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
    "8 · Bestattungsinstitut"
   ],
-  "zeile": 183,
-  "art": "prosa"
+  "zeile": 117,
+  "art": "text"
  },
  {
-  "name": "Dr. Anna Conda",
+  "name": "Anna Conda",
   "alter": 43,
-  "rolle": "Tierärztin",
-  "text": "fährt für die zwanzig Höfe selbst hinaus. Hunde und Katzen kommen zu ihr in die Praxis.",
+  "rolle": "",
+  "text": "Anna Conda (43).",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
   "abschnitt": "9 · Tierarztpraxis",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
    "9 · Tierarztpraxis"
   ],
-  "zeile": 197,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Anna Conda",
-  "alter": 43,
-  "rolle": "Tierärztin — fährt für die zwanzig Höfe selbst hinaus",
-  "text": "Anna Conda (43), Tierärztin — fährt für die zwanzig Höfe selbst hinaus.",
-  "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
-  "abschnitt": "9 · Tierarztpraxis",
-  "kopf": [
-   "Gesundheits- und Sozialwesen der Lundharde",
-   "9 · Tierarztpraxis"
-  ],
-  "zeile": 197,
+  "zeile": 127,
   "art": "text"
  },
  {
   "name": "Cornelia Voss",
   "alter": 52,
-  "rolle": "Leiterin der Beratungsstelle in Reetum",
-  "text": "Sozialarbeiterin.",
+  "rolle": "Sozialarbeiterin",
+  "text": "Leiterin: Cornelia Voss (52), Sozialarbeiterin.",
   "band": "Gesundheits_und_Sozialwesen_der_Lundharde",
   "abschnitt": "10 · Frauenhaus und Beratungsstelle",
   "kopf": [
    "Gesundheits- und Sozialwesen der Lundharde",
    "10 · Frauenhaus und Beratungsstelle"
   ],
-  "zeile": 207,
-  "art": "prosa"
+  "zeile": 141,
+  "art": "text"
  },
  {
   "name": "Egon Westphal",

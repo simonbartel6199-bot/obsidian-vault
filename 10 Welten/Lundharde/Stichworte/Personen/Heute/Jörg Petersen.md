@@ -1,32 +1,32 @@
 ---
 typ: person
 dokumentart: abgeleitet
-id: LU-P-01041
+id: LU-P-00293
 welt: "[[Lundharde]]"
-aliases: ["Jörg Petersen", "LU-P-01041"]
+aliases: ["LU-P-00293"]
 alter: 58
 viertel: []
 organisation: []
-rolle: "Hausarzt in Frederikskoog"
+rolle: "unabhängig voneinander"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
-quelle: ["Gesundheits_und_Sozialwesen_der_Lundharde", "Dorfbuch_Frederikskoog"]
+quelle: ["Dorfbuch_Frederikskoog", "Gesundheits_und_Sozialwesen_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
-# Dr. Jörg Petersen
+# Jörg Petersen
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Hausarzt in Frederikskoog
+58 Jahre · unabhängig voneinander
 
 ## Stichworte
 - Jörg Petersen (58) an der Mennonitenstraße 18
-- Jörg Petersen (58), Hausarzt in Frederikskoog
+- Jörg Petersen (58), unabhängig voneinander, in verschiedenen Vierteln
 
 ## Verbunden mit
-- [[Frederikskoog]] · [[Mennonitenstraße]]
+- [[Mennonitenstraße]]
 
 ## Fundstellen
-- [[Gesundheits_und_Sozialwesen_der_Lundharde#5 · Praxen und Hebammen]]
 - [[Dorfbuch_Frederikskoog#Gesundheit und Pflege]]
+- [[Gesundheits_und_Sozialwesen_der_Lundharde#5 · Arztpraxen im Kreis]]

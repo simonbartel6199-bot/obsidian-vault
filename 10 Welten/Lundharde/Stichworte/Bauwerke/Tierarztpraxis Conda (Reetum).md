@@ -23,8 +23,7 @@ Baujahr: Mühlenviertel-Wohnhaus, 19. Jahrhundert · Stil: Backstein mit Garten 
 - Ehemaliges Wohnhaus mit Garten, Praxisräume im Erdgeschoss, der alte Schuppen dahinter zum Großtier-Behandlungsraum umgebaut
 
 ## Verbunden mit
-- [[Reetum]] · [[Dr. Anna Conda]] · [[Mühlenviertel]] · [[Radmacherstraße]]
+- [[Reetum]] · [[Anna Conda]] · [[Mühlenviertel]] · [[Radmacherstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-49 · Tierarztpraxis Conda · C]]
-- [[Gesundheits_und_Sozialwesen_der_Lundharde#9 · Tierarztpraxis]]

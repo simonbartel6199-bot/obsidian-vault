@@ -16,12 +16,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Leiter des Seniorenzentrums Am Wall in Reetum
+58 Jahre
 
 ## Stichworte
+- Leitung: Ludger Brauer (58)
 
 ## Verbunden mit
-- [[Am Wall]] · [[Reetum]]
+- 
 
 ## Fundstellen
-- [[Gesundheits_und_Sozialwesen_der_Lundharde#7 · Pflege und Sterbebegleitung]]
+- [[Gesundheits_und_Sozialwesen_der_Lundharde#7 · Pflegeheime]]
