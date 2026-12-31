@@ -1,17 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-108.8 -46 220.6 56" font-family="Helvetica,Arial,sans-serif">
-<title>Querschnitt durch das Stadion, 1 Einheit = 1 m</title><rect x="-108.8" y="-46" width="220.6" height="56" fill="#eef3f6"/>
-<polyline points="-108.80,1.00 -87.30,1.00 -87.30,10.00 -108.80,10.00" fill="#8fbdd0" stroke="none" stroke-width="0.15" />
-<polyline points="-87.30,10.00 -87.30,-1.50 -43.90,-1.50 -43.90,0.00 43.90,0.00 43.90,-1.50 111.80,-1.50 111.80,10.00" fill="#cdbd9f" stroke="#7d6d50" stroke-width="0.15" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-115.4 -46 227.2 56" font-family="Helvetica,Arial,sans-serif">
+<title>Querschnitt durch das Stadion, 1 Einheit = 1 m</title><rect x="-115.4" y="-46" width="227.2" height="56" fill="#eef3f6"/>
+<polyline points="-115.40,1.00 -93.90,1.00 -93.90,10.00 -115.40,10.00" fill="#8fbdd0" stroke="none" stroke-width="0.15" />
+<polyline points="-93.90,10.00 -93.90,-1.50 -43.90,-1.50 -43.90,0.00 43.90,0.00 43.90,-1.50 111.80,-1.50 111.80,10.00" fill="#cdbd9f" stroke="#7d6d50" stroke-width="0.15" />
 <polyline points="-34.00,0.00 34.00,0.00" fill="none" stroke="#3f8a2c" stroke-width="0.7" />
-<polyline points="-44.29,-1.50 -44.29,-37.71 -69.38,-40.68 -69.38,-1.50 -44.29,-1.50" fill="#4f8fa3" stroke="#17475a" stroke-width="0.2" fill-opacity=".22" stroke-dasharray="1 .7"/>
-<polyline points="-69.38,-7.95 -44.29,-7.95" fill="none" stroke="#17475a" stroke-width="0.1" stroke-dasharray="1 .7"/>
-<polyline points="-69.38,-12.15 -44.29,-12.15" fill="none" stroke="#17475a" stroke-width="0.1" stroke-dasharray="1 .7"/>
-<polyline points="-69.38,-16.35 -44.29,-16.35" fill="none" stroke="#17475a" stroke-width="0.1" stroke-dasharray="1 .7"/>
-<polyline points="-69.38,-20.55 -44.29,-20.55" fill="none" stroke="#17475a" stroke-width="0.1" stroke-dasharray="1 .7"/>
-<polyline points="-69.38,-24.75 -44.29,-24.75" fill="none" stroke="#17475a" stroke-width="0.1" stroke-dasharray="1 .7"/>
-<polyline points="-69.38,-28.95 -44.29,-28.95" fill="none" stroke="#17475a" stroke-width="0.1" stroke-dasharray="1 .7"/>
-<polyline points="-69.38,-33.15 -44.29,-33.15" fill="none" stroke="#17475a" stroke-width="0.1" stroke-dasharray="1 .7"/>
-<polyline points="-54.40,-16.45 -44.15,-16.45 -44.15,-24.60 -54.40,-24.60 -54.40,-16.45" fill="#222" stroke="#222" stroke-width="0.1" fill-opacity=".55"/>
+<polyline points="-44.29,-1.50 -44.29,-37.71 -71.73,-40.97 -71.73,-1.50 -44.29,-1.50" fill="#4f8fa3" stroke="#17475a" stroke-width="0.2" fill-opacity=".22" stroke-dasharray="1 .7"/>
+<polyline points="-71.73,-7.95 -44.29,-7.95" fill="none" stroke="#17475a" stroke-width="0.1" stroke-dasharray="1 .7"/>
+<polyline points="-71.73,-12.88 -44.29,-12.88" fill="none" stroke="#17475a" stroke-width="0.1" stroke-dasharray="1 .7"/>
+<polyline points="-71.73,-17.81 -44.29,-17.81" fill="none" stroke="#17475a" stroke-width="0.1" stroke-dasharray="1 .7"/>
+<polyline points="-71.73,-22.74 -44.29,-22.74" fill="none" stroke="#17475a" stroke-width="0.1" stroke-dasharray="1 .7"/>
+<polyline points="-71.73,-27.67 -44.29,-27.67" fill="none" stroke="#17475a" stroke-width="0.1" stroke-dasharray="1 .7"/>
+<polyline points="-71.73,-32.60 -44.29,-32.60" fill="none" stroke="#17475a" stroke-width="0.1" stroke-dasharray="1 .7"/>
+<polyline points="-54.40,-18.67 -44.15,-18.67 -44.15,-26.82 -54.40,-26.82 -54.40,-18.67" fill="#222" stroke="#222" stroke-width="0.1" fill-opacity=".55"/>
 <polyline points="-41.50,-0.00 -41.50,-0.90 -42.30,-0.90 -42.30,-1.22 -43.10,-1.22 -43.10,-1.54 -43.90,-1.54 -43.90,-1.88 -44.70,-1.88 -44.70,-2.21 -45.50,-2.21 -45.50,-2.56 -46.30,-2.56 -46.30,-2.91 -47.10,-2.91 -47.10,-3.27 -47.90,-3.27 -47.90,-3.64 -48.70,-3.64 -48.70,-4.01 -49.50,-4.01 -49.50,-4.38 -50.30,-4.38 -50.30,-4.76 -51.10,-4.76 -51.10,-5.15 -51.90,-5.15 -51.90,-5.54 -52.70,-5.54 -52.70,-5.93 -53.50,-5.93 -53.50,-6.33 -54.30,-6.33 -54.30,-6.73 -55.10,-6.73 -55.10,-7.13 -55.90,-7.13 -55.90,-7.54 -56.70,-7.54 -56.70,-7.95 -57.50,-7.95 -57.50,-7.25 -43.00,-0.00" fill="#8d9298" stroke="#333" stroke-width="0.15" />
 <circle cx="-41.95" cy="-2.00" r=".2" fill="#8d2a26"/>
 <circle cx="-42.75" cy="-2.32" r=".2" fill="#8d2a26"/>
@@ -33,34 +32,33 @@
 <circle cx="-55.55" cy="-8.23" r=".2" fill="#8d2a26"/>
 <circle cx="-56.35" cy="-8.64" r=".2" fill="#8d2a26"/>
 <circle cx="-57.15" cy="-9.05" r=".2" fill="#8d2a26"/>
-<polyline points="-54.30,-9.70 -54.30,-10.60 -55.10,-10.60 -55.10,-11.17 -55.90,-11.17 -55.90,-11.74 -56.70,-11.74 -56.70,-12.31 -57.50,-12.31 -57.50,-12.88 -58.30,-12.88 -58.30,-13.45 -59.10,-13.45 -59.10,-14.02 -59.90,-14.02 -59.90,-14.59 -60.70,-14.59 -60.70,-15.16 -61.50,-15.16 -61.50,-15.73 -62.30,-15.73 -62.30,-16.30 -63.10,-16.30 -63.10,-16.87 -63.90,-16.87 -63.90,-17.44 -64.70,-17.44 -64.70,-18.01 -65.50,-18.01 -65.50,-18.58 -66.30,-18.58 -66.30,-19.15 -67.10,-19.15 -67.10,-19.72 -67.90,-19.72 -67.90,-20.29 -68.70,-20.29 -68.70,-20.86 -69.50,-20.86 -69.50,-21.43 -70.30,-21.43 -70.30,-20.73 -55.80,-9.70" fill="#8d9298" stroke="#333" stroke-width="0.15" />
-<circle cx="-54.75" cy="-11.70" r=".2" fill="#8d2a26"/>
-<circle cx="-55.55" cy="-12.27" r=".2" fill="#8d2a26"/>
-<circle cx="-56.35" cy="-12.84" r=".2" fill="#8d2a26"/>
-<circle cx="-57.15" cy="-13.41" r=".2" fill="#8d2a26"/>
-<circle cx="-57.95" cy="-13.98" r=".2" fill="#8d2a26"/>
-<circle cx="-58.75" cy="-14.55" r=".2" fill="#8d2a26"/>
-<circle cx="-59.55" cy="-15.12" r=".2" fill="#8d2a26"/>
-<circle cx="-60.35" cy="-15.69" r=".2" fill="#8d2a26"/>
-<circle cx="-61.15" cy="-16.26" r=".2" fill="#8d2a26"/>
-<circle cx="-61.95" cy="-16.83" r=".2" fill="#8d2a26"/>
-<circle cx="-62.75" cy="-17.40" r=".2" fill="#8d2a26"/>
-<circle cx="-63.55" cy="-17.97" r=".2" fill="#8d2a26"/>
-<circle cx="-64.35" cy="-18.54" r=".2" fill="#8d2a26"/>
-<circle cx="-65.15" cy="-19.11" r=".2" fill="#8d2a26"/>
-<circle cx="-65.95" cy="-19.68" r=".2" fill="#8d2a26"/>
-<circle cx="-66.75" cy="-20.25" r=".2" fill="#8d2a26"/>
-<circle cx="-67.55" cy="-20.82" r=".2" fill="#8d2a26"/>
-<circle cx="-68.35" cy="-21.39" r=".2" fill="#8d2a26"/>
-<circle cx="-69.15" cy="-21.96" r=".2" fill="#8d2a26"/>
-<circle cx="-69.95" cy="-22.53" r=".2" fill="#8d2a26"/>
-<polyline points="-57.50,-7.80 -71.30,-7.80" fill="none" stroke="#555" stroke-width="0.35" />
-<polyline points="-62.30,-12.73 -71.30,-12.73" fill="none" stroke="#555" stroke-width="0.35" />
+<polyline points="-62.50,-15.20 -62.50,-16.10 -63.30,-16.10 -63.30,-16.67 -64.10,-16.67 -64.10,-17.24 -64.90,-17.24 -64.90,-17.81 -65.70,-17.81 -65.70,-18.38 -66.50,-18.38 -66.50,-18.95 -67.30,-18.95 -67.30,-19.52 -68.10,-19.52 -68.10,-20.09 -68.90,-20.09 -68.90,-20.66 -69.70,-20.66 -69.70,-21.23 -70.50,-21.23 -70.50,-21.80 -71.30,-21.80 -71.30,-22.37 -72.10,-22.37 -72.10,-22.94 -72.90,-22.94 -72.90,-23.51 -73.70,-23.51 -73.70,-24.08 -74.50,-24.08 -74.50,-24.65 -75.30,-24.65 -75.30,-25.22 -76.10,-25.22 -76.10,-25.79 -76.90,-25.79 -76.90,-25.09 -64.00,-15.20" fill="#8d9298" stroke="#333" stroke-width="0.15" />
+<circle cx="-62.95" cy="-17.20" r=".2" fill="#8d2a26"/>
+<circle cx="-63.75" cy="-17.77" r=".2" fill="#8d2a26"/>
+<circle cx="-64.55" cy="-18.34" r=".2" fill="#8d2a26"/>
+<circle cx="-65.35" cy="-18.91" r=".2" fill="#8d2a26"/>
+<circle cx="-66.15" cy="-19.48" r=".2" fill="#8d2a26"/>
+<circle cx="-66.95" cy="-20.05" r=".2" fill="#8d2a26"/>
+<circle cx="-67.75" cy="-20.62" r=".2" fill="#8d2a26"/>
+<circle cx="-68.55" cy="-21.19" r=".2" fill="#8d2a26"/>
+<circle cx="-69.35" cy="-21.76" r=".2" fill="#8d2a26"/>
+<circle cx="-70.15" cy="-22.33" r=".2" fill="#8d2a26"/>
+<circle cx="-70.95" cy="-22.90" r=".2" fill="#8d2a26"/>
+<circle cx="-71.75" cy="-23.47" r=".2" fill="#8d2a26"/>
+<circle cx="-72.55" cy="-24.04" r=".2" fill="#8d2a26"/>
+<circle cx="-73.35" cy="-24.61" r=".2" fill="#8d2a26"/>
+<circle cx="-74.15" cy="-25.18" r=".2" fill="#8d2a26"/>
+<circle cx="-74.95" cy="-25.75" r=".2" fill="#8d2a26"/>
+<circle cx="-75.75" cy="-26.32" r=".2" fill="#8d2a26"/>
+<circle cx="-76.55" cy="-26.89" r=".2" fill="#8d2a26"/>
+<polyline points="-57.50,-7.80 -77.90,-7.80" fill="none" stroke="#555" stroke-width="0.35" />
+<polyline points="-57.60,-12.73 -77.90,-12.73" fill="none" stroke="#555" stroke-width="0.35" />
+<polyline points="-69.70,-17.66 -77.90,-17.66" fill="none" stroke="#555" stroke-width="0.35" />
 <polyline points="-50.50,-1.50 -50.50,-4.36" fill="none" stroke="#777" stroke-width="0.4" />
-<polyline points="-58.70,-1.50 -58.70,-12.48" fill="none" stroke="#777" stroke-width="0.4" />
-<polyline points="-65.50,-1.50 -65.50,-17.61" fill="none" stroke="#777" stroke-width="0.4" />
-<polyline points="-70.80,-1.50 -70.80,-23.43" fill="none" stroke="#555" stroke-width="0.6" />
-<circle cx="-70.8" cy="-23.83" r=".55" fill="none" stroke="#222" stroke-width=".2"/>
+<polyline points="-57.85,-1.50 -57.85,-12.48" fill="none" stroke="#777" stroke-width="0.4" />
+<polyline points="-68.70,-1.50 -68.70,-19.69" fill="none" stroke="#777" stroke-width="0.4" />
+<polyline points="-77.40,-1.50 -77.40,-27.79" fill="none" stroke="#555" stroke-width="0.6" />
+<circle cx="-77.4" cy="-28.189999999999998" r=".55" fill="none" stroke="#222" stroke-width=".2"/>
 <polyline points="41.50,-0.00 41.50,-0.90 42.30,-0.90 42.30,-1.22 43.10,-1.22 43.10,-1.54 43.90,-1.54 43.90,-1.88 44.70,-1.88 44.70,-2.21 45.50,-2.21 45.50,-2.56 46.30,-2.56 46.30,-2.91 47.10,-2.91 47.10,-3.27 47.90,-3.27 47.90,-3.64 48.70,-3.64 48.70,-4.01 49.50,-4.01 49.50,-4.38 50.30,-4.38 50.30,-4.76 51.10,-4.76 51.10,-5.15 51.90,-5.15 51.90,-5.54 52.70,-5.54 52.70,-5.93 53.50,-5.93 53.50,-6.33 54.30,-6.33 54.30,-6.73 55.10,-6.73 55.10,-7.13 55.90,-7.13 55.90,-7.54 56.70,-7.54 56.70,-7.95 57.50,-7.95 57.50,-7.25 43.00,-0.00" fill="#8d9298" stroke="#333" stroke-width="0.15" />
 <circle cx="41.95" cy="-2.00" r=".2" fill="#8d2a26"/>
 <circle cx="42.75" cy="-2.32" r=".2" fill="#8d2a26"/>
@@ -110,12 +108,22 @@
 <polyline points="65.50,-1.50 65.50,-17.61" fill="none" stroke="#777" stroke-width="0.4" />
 <polyline points="70.80,-1.50 70.80,-25.90" fill="none" stroke="#555" stroke-width="0.6" />
 <circle cx="70.8" cy="-26.299999999999997" r=".55" fill="none" stroke="#222" stroke-width=".2"/>
-<polyline points="-77.80,-1.50 -71.30,-1.50 -71.30,-7.95 -77.80,-7.95 -77.80,-1.50" fill="#bfe3ee" stroke="#17475a" stroke-width="0.18" />
-<polyline points="-77.80,-7.95 -71.30,-7.95 -71.30,-12.88 -77.80,-12.88 -77.80,-7.95" fill="#bfe3ee" stroke="#17475a" stroke-width="0.18" />
-<polyline points="-71.30,-1.50 -60.10,-1.50 -60.10,-7.55 -71.30,-7.55" fill="#bfe3ee" stroke="#17475a" stroke-width="0.18" fill-opacity=".6"/>
-<polyline points="-71.40,-12.88 -71.40,-22.53" fill="none" stroke="#17475a" stroke-width="0.3" />
-<polyline points="-78.10,-7.75 -77.50,-7.75" fill="none" stroke="#e0402c" stroke-width="0.5" />
-<polyline points="-78.10,-12.68 -77.50,-12.68" fill="none" stroke="#e0402c" stroke-width="0.5" />
+<polyline points="-55.90,-11.24 -55.90,-11.74 -56.75,-11.74 -56.75,-12.31 -57.60,-12.31 -57.60,-12.88 -57.60,-12.38 -55.90,-11.24" fill="#8d9298" stroke="#333" stroke-width="0.15" />
+<polyline points="-57.60,-12.88 -57.60,-15.75 -63.10,-15.75 -63.10,-12.88 -57.60,-12.88" fill="#f3dfa8" stroke="#6b4c10" stroke-width="0.2" />
+<circle cx="-56.40" cy="-12.84" r=".2" fill="#222"/>
+<circle cx="-57.25" cy="-13.41" r=".2" fill="#222"/>
+<polyline points="62.52,-17.57 63.12,-17.57" fill="none" stroke="#1c5f86" stroke-width="0.25" />
+<polyline points="64.12,-18.71 64.72,-18.71" fill="none" stroke="#1c5f86" stroke-width="0.25" />
+<polyline points="65.72,-19.85 66.32,-19.85" fill="none" stroke="#1c5f86" stroke-width="0.25" />
+<polyline points="67.32,-20.99 67.92,-20.99" fill="none" stroke="#1c5f86" stroke-width="0.25" />
+<polyline points="68.92,-22.13 69.52,-22.13" fill="none" stroke="#1c5f86" stroke-width="0.25" />
+<polyline points="38.90,-2.70 47.90,-2.75 63.50,-4.25 63.50,-1.50 45.50,0.00 38.90,0.00" fill="#a3271d" stroke="#5b120c" stroke-width="0.15" fill-opacity=".55"/>
+<polyline points="-84.40,-1.50 -77.90,-1.50 -77.90,-7.95 -84.40,-7.95 -84.40,-1.50" fill="#bfe3ee" stroke="#17475a" stroke-width="0.18" />
+<polyline points="-84.40,-7.95 -77.90,-7.95 -77.90,-12.88 -84.40,-12.88 -84.40,-7.95" fill="#bfe3ee" stroke="#17475a" stroke-width="0.18" />
+<polyline points="-77.90,-1.50 -60.10,-1.50 -60.10,-7.55 -77.90,-7.55" fill="#bfe3ee" stroke="#17475a" stroke-width="0.18" fill-opacity=".6"/>
+<polyline points="-78.00,-12.88 -78.00,-26.89" fill="none" stroke="#17475a" stroke-width="0.3" />
+<polyline points="-84.70,-7.75 -84.10,-7.75" fill="none" stroke="#e0402c" stroke-width="0.5" />
+<polyline points="-84.70,-12.68 -84.10,-12.68" fill="none" stroke="#e0402c" stroke-width="0.5" />
 <polyline points="77.80,-1.50 77.80,-20.90 78.70,-20.90 78.10,-21.10 75.90,-24.90 71.80,-25.90 65.20,-24.90 65.20,-24.50 75.60,-24.50 77.30,-20.90 77.30,-1.50 77.80,-1.50" fill="#dccbaa" stroke="#6b5a3a" stroke-width="0.15" />
 <polyline points="71.30,-7.80 75.00,-7.80" fill="none" stroke="#555" stroke-width="0.35" />
 <polyline points="71.30,-12.73 75.00,-12.73" fill="none" stroke="#555" stroke-width="0.35" />
@@ -131,15 +139,19 @@
 <text x="0.0" y="-1.2" font-size="2" text-anchor="middle" fill="#222">Spielfeld, 1,5 m unter der Straße</text>
 <text x="74.6" y="-4.0" font-size="1.6" text-anchor="middle" fill="#222">Halle</text>
 <text x="88.8" y="-3.0" font-size="2" text-anchor="middle" fill="#222">Straße</text>
-<text x="-98.8" y="4.5" font-size="2" text-anchor="middle" fill="#17475a">Wasser</text>
-<text x="-34.0" y="-38.0" font-size="2" text-anchor="middle" fill="#17475a">Turm mit Videowand (dahinter)</text>
-<text x="-82.3" y="-3.4" font-size="1.6" text-anchor="middle" fill="#222">Ufer</text>
-<text x="-66.0" y="-3.6" font-size="1.4" text-anchor="middle" fill="#17475a">Bar, Shop</text>
-<text x="-74.6" y="-9.6" font-size="1.3" text-anchor="middle" fill="#17475a">Restau-</text>
-<text x="-74.6" y="-8.3" font-size="1.3" text-anchor="middle" fill="#17475a">rant</text>
-<text x="-72.3" y="-14.2" font-size="1.4" text-anchor="end" fill="#17475a">Terrasse</text>
-<text x="-46.0" y="-13.6" font-size="2" text-anchor="start" fill="#222">Wassertribüne</text>
-<text x="46.0" y="-13.6" font-size="2" text-anchor="end" fill="#222">Straßentribüne</text>
-<polyline points="-105.80,8.40 -85.80,8.40" fill="none" stroke="#222" stroke-width="0.3" />
-<text x="-95.8" y="7.6" font-size="1.6" text-anchor="middle" fill="#222">20 m</text>
+<text x="-105.4" y="4.5" font-size="2" text-anchor="middle" fill="#17475a">Wasser</text>
+<text x="-38.0" y="-42.4" font-size="2" text-anchor="middle" fill="#17475a">Turm mit Videowand (dahinter)</text>
+<text x="-88.9" y="-3.4" font-size="1.6" text-anchor="middle" fill="#222">Ufer</text>
+<text x="-68.5" y="-3.6" font-size="1.4" text-anchor="middle" fill="#17475a">Bar, Shop</text>
+<text x="-81.2" y="-9.6" font-size="1.3" text-anchor="middle" fill="#17475a">Restau-</text>
+<text x="-81.2" y="-8.3" font-size="1.3" text-anchor="middle" fill="#17475a">rant</text>
+<text x="-78.9" y="-14.2" font-size="1.4" text-anchor="end" fill="#17475a">Terrasse</text>
+<text x="-38.0" y="-13.4" font-size="2" text-anchor="start" fill="#6b4c10">VIP-Logen</text>
+<polyline points="-38.40,-14.00 -45.50,-14.20" fill="none" stroke="#6b4c10" stroke-width="0.12" />
+<text x="-38.0" y="-9.0" font-size="2" text-anchor="start" fill="#222">Wassertribüne</text>
+<text x="38.0" y="-9.0" font-size="2" text-anchor="end" fill="#222">Straßentribüne</text>
+<text x="54.5" y="-21.2" font-size="2" text-anchor="end" fill="#1c5f86">Presse</text>
+<text x="38.0" y="-3.4" font-size="1.7" text-anchor="end" fill="#a3271d">Spielertunnel</text>
+<polyline points="-112.40,8.40 -92.40,8.40" fill="none" stroke="#222" stroke-width="0.3" />
+<text x="-102.4" y="7.6" font-size="1.6" text-anchor="middle" fill="#222">20 m</text>
 </svg>
