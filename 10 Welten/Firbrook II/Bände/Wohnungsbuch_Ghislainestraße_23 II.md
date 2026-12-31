@@ -86,8 +86,6 @@ Rechts von der Wohnungstür liegen an der Greenwoodstraße erst das **Wohnzimmer
 
 ## 4 · Räume im Detail
 
-*(Entwurf)*
-
 **Für alle Räume:** Die Böden sind honigfarbene Dielen, die Wände und die Schrägen weiß, soweit man sie sieht. Bei Élianne ist das selten der Fall. An den geraden Wänden läuft oben eine schmale Stuckleiste entlang. Geheizt wird mit Fernwärme, und die alten Rippenheizkörper unter den Fenstern knacken abends beim Abkühlen. Übernachtungsgäste halten das für Schritte. Manchmal sind es auch welche.
 
 ### Dachgeschoss
