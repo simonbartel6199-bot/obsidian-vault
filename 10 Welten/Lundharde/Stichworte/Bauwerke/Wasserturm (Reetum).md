@@ -29,4 +29,5 @@ Baujahr: 1896 · Stil: Historismus, an mittelalterliche Wehrtürme angelehnt · 
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-21 · Wasserturm · A]]
+- [[Lokalmedien_der_Lundharde#3 · Welle Lundharde]]
 - [[Stadtbuch_Reetum#Wasser, Strom und Wärme]]

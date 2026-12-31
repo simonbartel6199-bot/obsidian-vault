@@ -3,240 +3,190 @@ dokumentart: kanon
 ---
 # Lokalmedien der Lundharde
 
-Zeitung, Radio, Fernsehen, Zeitschriften, Klatsch und alle wiederkehrenden Formate des Kreises — an einem Ort gesammelt.
+**Zweck:** der Band über Zeitung, Radio, Fernsehen und Hefte im Kreis. Er regelt, was es gibt, wer es macht, wann es erscheint und wer es liest. Die Häuser stehen im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], Björn Wykers Rolle in der Politik im [[Politisches_Netz_der_Lundharde|Politischen Netz]].
+
+**Gliederung:** 1 Überblick · 2 Der Lundharder Bote · 3 Welle Lundharde · 4 Fernsehen · 5 Magazine · 6 Lundharde Intern · 7 Was quer liegt · 8 Ein Tag mit den Medien
 
 ---
 
-## 1 · Der Lundharder Bote
+## 1 · Überblick
 
-**Kreiszeitung, werktäglich Montag bis Samstag.** Redaktion und Hauptsitz in Reetum, Lokalredaktion in Nesborg, Korrespondenten in Frederikskoog. Auflage rund **14.000**, Einzelpreis **2,20 €**, die meisten Haushalte im Abonnement.
+| Medium | Art | Wann | Sitz |
+|---|---|---|---|
+| **Der Lundharder Bote** | Kreiszeitung, Auflage rund 14.000 | Montag bis Samstag, morgens | Krämerstraße 11, Reetum (R-50) |
+| **Welle Lundharde** | Kreissender, UKW und Stream | rund um die Uhr | Krämerstraße 17, Reetum (R-53) |
+| **Lundharde TV** | Bürgerfernsehen, Kabel und Stream | freitags 19 Uhr | Königstraße 9, Reetum (R-54) |
+| **Regionalfenster** | drei Minuten im Landesprogramm | montagnachmittags | |
+| **Nesborg — Zwischen Dom und Meer** | Kurmagazin | viermal im Jahr | |
+| **Am Kai** | Hafenmagazin | zweimal im Jahr | |
+| **Lundharde Intern** | Klatschblatt | alle zwei Wochen | |
+
+**Wer was trägt.** Der Bote und die Welle gehören demselben kleinen Verlag in Reetum. Lundharde Intern gibt Petra Wilms selbst heraus. Lundharde TV betreibt ein kleiner Verein. Das Kurmagazin gibt der Kurbetrieb Nesborg heraus, das Hafenmagazin die Hafengesellschaft gemeinsam mit dem Ozeanografischen Museum. Das Regionalfenster dreht ein freies Team, das auch für die Nachbarkreise arbeitet.
+
+**Zeitung, Radio und Fernsehen sitzen in Reetum.** Der Bote hat außerdem in Nesborg eine eigene Lokalredaktion und in Frederikskoog Korrespondenten. Ein eigenes Vollprogramm im Fernsehen gibt es nicht, dafür ist der Kreis zu klein.
+
+**Was das bedeutet:** Der Bote ist das Einzige, was in allen Orten gelesen wird. Sogar Holtum und Osterlund, wo er erst mittags ankommt, lesen ihn.
+
+---
+
+## 2 · Der Lundharder Bote
+
+| Feld | Angabe |
+|---|---|
+| **Erscheint** | Montag bis Samstag |
+| **Auflage** | rund 14.000, das meiste im Abonnement |
+| **Preis** | 2,20 € am Kiosk |
+| **Liegenschaft** | Krämerstraße 11, Reetum, im Obergeschoss eines Kaufmannshauses, die Druckerei ist ausgelagert (R-50) |
+
+**Redaktion:**
+- **Frauke Delitz (52), Chefredakteurin des Lundharder Boten** — ist seit elf Jahren im Amt und gilt als unbestechlich, auch bei Anzeigenkunden.
+- **Torben Hass (44), Leiter der Lokalredaktion Nesborg** — pendelt über die Herrenbrücke und kennt jeden Ratsbeschluss vor der Sitzung.
+- **Vanessa Gerken (35), Redakteurin für Blaulicht und Katastrophenschutz** — macht im Einsatz ehrenamtlich die Pressearbeit der Reetumer Wehr. Sie schreibt tagsüber über Einsätze, bei denen sie abends selbst dabei sein könnte.
+- **Kai Lorentzen (39), Sportredakteur** — berichtet über die Kreisliga und muss Wykers Kolumne gegenlesen, bevor sie in Druck geht.
+- **Ines Wobbe (58), Redakteurin für Familienanzeigen und Leserbriefe** — kennt vermutlich mehr Geburtsdaten im Kreis auswendig als das Einwohnermeldeamt.
 
 ### Die Ressorts
 
 | Ressort | Was drinsteht |
 |---|---|
-| **Kreis** | Kreistag, Landratsamt, Katastrophenschutz, alles Kreisweite |
+| **Kreis** | Kreistag, Landratsamt, Katastrophenschutz |
 | **Reetum** | Stadtrat, Hafen, Wirtschaft, Alltag |
-| **Nesborg** | eigene Seite, von der Lokalredaktion verantwortet |
+| **Nesborg** | eigene Seite der Lokalredaktion |
 | **Die Dörfer** | wechselnd, oft von den Korrespondenten aus Frederikskoog mitversorgt |
 | **Wirtschaft und Häfen** | Fischerei, Werft, Kreuzfahrt, Landwirtschaft |
-| **Sport** | Kreisliga, Handball, Segeln — und Wykers Kolumne |
+| **Sport** | Kreisliga, Handball, Segeln und Wykers Kolumne |
 | **Familie** | Geburtstage, Hochzeiten, Todesanzeigen |
 | **Meinung** | Leitartikel, Leserbriefe |
 
 ### Feste Rubriken
 
-- **„Was uns bewegt"** — Leserbriefe, samstags gesammelt
-- **Geburtstagsspalte** — runde Geburtstage ab 70, mit Foto ab 90
-- **Todesanzeigen**
-- **„Vor 25 Jahren"** — historischer Rückblick aus dem eigenen Archiv, dienstags
-- **Fischereibericht** — Fangmengen, Marktpreise, Wetterlage für die Kutter, freitags
-- **Wetterrückblick** — Monatsende, mit den Zahlen aus *Natur und Wetter*
-- **„Aus dem Kreistag" (Wykers Kolumne)** — offiziell Kreispolitik, inoffiziell „die Wyker-Ecke", siehe *Politisches Netz der Lundharde*
+| Rubrik | Wann | Inhalt |
+|---|---|---|
+| **Geburtstagsspalte, Todesanzeigen** | im Familienteil | runde Geburtstage ab 70, mit Foto ab 90 |
+| **„Vor 25 Jahren“** | dienstags | aus dem eigenen Archiv |
+| **Fischereibericht** | freitags | Fangmengen, Marktpreise, Wetter für die Kutter |
+| **„Was uns bewegt“** | samstags | Leserbriefe |
+| **„Leute im Kreis“** | samstags | eine halbe Seite Hochzeiten, Jubiläen und Vereinsfeste, wohlwollend und nie bösartig |
+| **„Aus dem Kreistag“** | wöchentlich, im Sportteil | Kolumne von Björn Wyker, überall nur „die Wyker-Ecke“ |
+| **Wetterrückblick** | am Monatsende | die Zahlen des Monats |
 
-### Die Redaktion
+**Running Gag:** Die Kolumne heißt „Aus dem Kreistag“, steht im Sportteil und handelt meistens von Wyker. Die Redaktion überlegt regelmäßig, sie einzustellen, und lässt es, weil sie mehr Leser hat als jeder andere Bericht aus dem Kreistag.
 
-| Person | Rolle |
+---
+
+## 3 · Welle Lundharde
+
+| Feld | Angabe |
 |---|---|
-| **Frauke Delitz (52)**, Chefredakteurin | seit elf Jahren im Amt, gilt als unbestechlich bei Anzeigenkunden |
-| **Torben Hass (44)**, Leiter Lokalredaktion Nesborg | pendelt über die Herrenbrücke, kennt jeden Ratsbeschluss vor der Sitzung |
-| **Vanessa Gerken (35)**, Blaulicht und Katastrophenschutz | hauptberuflich hier, ehrenamtlich S5 Presse und Medien der Reetumer Wehr — schreibt tagsüber über Einsätze, bei denen sie abends selbst dabei sein könnte |
-| **Kai Lorentzen (39)**, Sportredakteur | zuständig für die Kreisliga-Berichterstattung — und damit auch dafür, Wykers Kolumnentexte gegenzulesen, bevor sie in Druck gehen |
-| **Ines Wobbe (58)**, Familienanzeigen und Leserbriefe | kennt vermutlich mehr Geburtsdaten im Kreis auswendig als das Einwohnermeldeamt |
+| **Empfang** | UKW im ganzen Kreis, dazu Livestream |
+| **Programm** | rund um die Uhr, moderiert von 6 bis 20 Uhr |
+| **Liegenschaft** | Krämerstraße 17, Reetum, Studio unter dem Dach (R-53); der Sendemast steht auf dem Wasserturm am Wall (R-21) |
+| **Werbung** | fast nur aus dem Kreis: Autohäuser, Fährgesellschaften, Wochenmarkt, ab und zu der Feuerwehrverein für sein Sommerfest |
 
----
+**Die Stimmen:**
+- **Malte Ohrt (41), Moderator der Frühsendung** — steht angeblich um vier Uhr auf und bestreitet, dass es ihm etwas ausmacht.
+- **Sina Dethlefs (33), Moderatorin des Wunschkonzerts** — kennt viele Hörer nach Jahren beim Vornamen.
+- **Björn Kastner (48), Sprecher der Abendnachrichten** — war beim NDR und kam vor zehn Jahren in den Kreis zurück.
+- **Nele Warnke (29), Moderatorin von „Feierabend“** — ist die jüngste feste Stimme und spricht mit Vereinen und Betrieben.
+- **Bodil Kristensen (52), Moderatorin von „Dansk Time“** — ist zweisprachig aufgewachsen und im Hauptberuf Lehrerin.
 
----
-
-## 2 · Welle Lundharde
-
-**Der Kreissender**, Studio in Reetum, Sendemast auf dem Wasserturm am Wall. Empfangbar im ganzen Kreis über UKW, dazu Livestream. Sendet **rund um die Uhr**, moderiert von 6 bis 20 Uhr, danach automatisiertes Musikprogramm.
-
-### Das Sendeschema
+### Das Programm
 
 | Zeit | Sendung |
 |---|---|
-| **6:00–9:00** | „Guten Morgen Lundharde" — Frühsendung mit Nachrichten, Wetter, Fährzeiten |
-| **9:00–12:00** | Vormittagsprogramm, Musik und Verkehrsdurchsagen im Halbstundentakt |
+| **6:00–9:00** | „Guten Morgen Lundharde“, mit Nachrichten, Wetter und Fährzeiten |
+| **9:00–12:00** | Musik, jede halbe Stunde Verkehr |
 | **12:00–12:15** | Mittagsnachrichten |
-| **12:15–15:00** | „Wunschkonzert" — Hörerwünsche, Geburtstagsgrüße |
-| **15:00–18:00** | Nachmittagsprogramm, ab Schulschluss auch für Kinder |
-| **18:00–18:30** | „Lundharde Aktuell" — Abendnachrichten, Kreispolitik, Sport |
-| **18:30–20:00** | „Feierabend" — ruhigeres Programm, Interviews |
-| **20:00–6:00** | automatisiertes Nachtprogramm |
+| **12:15–15:00** | „Wunschkonzert“, mit Grüßen zum Geburtstag |
+| **15:00–18:00** | Nachmittagsprogramm, nach Schulschluss auch für Kinder |
+| **18:00–18:30** | „Lundharde Aktuell“, mit Kreispolitik und Sport |
+| **18:30–20:00** | „Feierabend“, ruhiger, mit Interviews |
+| **20:00–6:00** | Musik ohne Moderation |
+| **sonntags 10:00–11:00** | „Dansk Time“, eine Stunde auf Dänisch: Nachrichten aus Dänemark, Musik, ein Gast aus der Gemeinde |
 
-### Verkehrsfunk mit Eigenheiten
+**Der Verkehrsfunk** meldet selten Staus, dafür Tide, Fährzeiten und Brückenöffnungen. Bei Niedrigwasser oder Sturm hört man hier, ob Bakenoog überhaupt zu erreichen ist. Dreht die Sundbrücke für ein Schiff, steht die Bahn nach Sandhörn. Das ist dann die wichtigste Meldung der Stunde.
 
-Kein normaler Stau-Funk — stattdessen **Fährzeiten und Brückenöffnungen**: Dazu regelmäßig die **Tide** und die **Abfahrtszeiten der Fähre nach Bakenoog** — bei Niedrigwasser oder Sturm entscheidet das direkt, ob die Insel überhaupt erreichbar ist. Und wenn die **Sundbrücke bei Norderhavn** für ein Schiff mit zu hohem Aufbau dreht, blockiert das kurz die Bahnstrecke nach Sandhörn — das ist die wichtigste Meldung der Stunde, wichtiger als jede Straßensperrung.
-
-### Die Stimmen
-
-| Person | Rolle |
-|---|---|
-| **Malte Ohrt (41)**, Frühsendung | steht angeblich um vier Uhr auf, bestreitet aber, dass es ihm etwas ausmacht |
-| **Sina Dethlefs (33)**, Wunschkonzert | kennt viele Hörer inzwischen beim Vornamen, nach Jahren gleicher Anrufer |
-| **Björn Kastner (48)**, Abendnachrichten | ehemals beim NDR, kam vor zehn Jahren zurück in den Kreis |
-| **Nele Warnke (29)**, Feierabend-Interviews | jüngste feste Stimme, macht die Gespräche mit lokalen Vereinen und Betrieben |
-
-### Werbekunden
-
-Fast ausschließlich lokal: Autohäuser, die Fährgesellschaften, der Wochenmarkt, gelegentlich der Feuerwehrverein für sein Sommerfest.
+**„Dansk Time“** hören nicht nur die Dänen im Kreis, auch Zugezogene, die Dänisch lernen, und Pendler von der Fähre.
 
 ---
 
-## 3 · Fernsehen
-
-Kein eigener Vollsender — dafür ist der Kreis zu klein. Stattdessen zwei Formate.
+## 4 · Fernsehen
 
 ### Lundharde TV
 
-**Bürgerfernsehen**, betrieben von einem kleinen Verein, Studio im ehemaligen Hafenspeicher in Reetum. Läuft über Kabelkanal und Stream, nicht terrestrisch.
-
-**Ein wöchentliches Magazin, freitags 19 Uhr, 30 Minuten:** Kreisgeschehen, ein Vereinsporträt, ein Ortsbesuch reihum durch die Dörfer, Wetter- und Tiderückblick der Woche. Wiederholung übers Wochenende.
-
-**Einmal im Monat ein Interview mit Wyker** — fester Programmpunkt, weil sich seine Themen mit dem älteren Publikum des Magazins genau decken. Läuft unten ein **Laufband-Transparent**: „Dies ist die persönliche Meinung des Interviewten, nicht die Position der Redaktion" — dieselbe Formel, die auch die Heimatfraktion selbst benutzt, wenn er wieder eigenmächtig etwas verkündet hat.
-
-**Zwei Publikum, zwei Gründe:** Die **älteren Stammzuschauer nehmen ernst, was er sagt** — für sie spricht er aus, was sie ohnehin denken. Die **wenigen jüngeren Zuschauer schalten dagegen genau deswegen ein**, aus derselben Erheiterung, die auch seine Kolumne trägt. Beide Gruppen sorgen dafür, dass die Einschaltquote an Wyker-Tagen spürbar steigt — aus entgegengesetzten Gründen.
-
-| Person | Rolle |
+| Feld | Angabe |
 |---|---|
-| **Doreen Halskov (46)**, Moderation | einzige feste Angestellte, Rest ehrenamtlich |
-| **Timo Reetz (24)**, Kamera und Schnitt | Werkstudent, wechselt alle paar Jahre |
-| **wechselnde Ehrenamtliche** | Technik, Ton, Beitragsdrehs in den Dörfern |
+| **Träger** | ein kleiner Verein |
+| **Sendung** | wöchentliches Magazin, freitags 19 Uhr, dreißig Minuten, am Wochenende wiederholt |
+| **Liegenschaft** | Königstraße 9, Reetum, Studio in einem früheren Hafenspeicher (R-54) |
 
-**Reichweite bescheiden**, aber treu — vor allem ältere Zuschauer, die es aus Gewohnheit einschalten, und alle, die selbst mal im Bild waren.
+- **Doreen Halskov (46), Moderatorin von Lundharde TV** — ist die einzige feste Angestellte.
+- **Timo Reetz (24), Kamera und Schnitt bei Lundharde TV** — ist Werkstudent, die Stelle wechselt alle paar Jahre.
+
+Technik, Ton und die Drehs in den Dörfern machen Ehrenamtliche. Das Magazin bringt Neues aus dem Kreis, ein Vereinsporträt, einen Ortsbesuch reihum durch die Dörfer und den Rückblick auf Wetter und Tide. Zuschauer sind vor allem Ältere und alle, die selbst einmal im Bild waren.
+
+**Einmal im Monat** ist Björn Wyker im Interview. Unten läuft ein Band: „Dies ist die persönliche Meinung des Interviewten, nicht die Position der Redaktion.“ Die Älteren nehmen ernst, was er sagt. Die wenigen Jüngeren schalten ein, weil sie lachen wollen. An diesen Abenden steigt die Quote spürbar.
 
 ### Das Regionalfenster
 
-**Drei Minuten im Landesprogramm**, montags im Nachmittagsmagazin — ein kurzer Beitrag aus dem Kreis, produziert von einem freien Team, das auch für Nachbarkreise arbeitet. Meist ein Ereignis der Vorwoche: ein Fest, eine Havarie, ein Rekord, selten Kreispolitik im Detail.
-
-**Der einzige Moment**, in dem der Kreis landesweit auf dem Bildschirm auftaucht — entsprechend aufgeregt ist die Redaktion des Lundharder Boten jedes Mal, wenn es passiert.
+Montags zeigt das Nachmittagsmagazin im Landesprogramm drei Minuten aus dem Kreis, meist ein Ereignis der Vorwoche: ein Fest, eine Havarie, einen Rekord. Es ist der einzige Moment, in dem die Lundharde landesweit im Fernsehen ist, und beim Boten ist man jedes Mal entsprechend aufgeregt.
 
 ---
 
-## 4 · Zeitschriften und Hochglanz
+## 5 · Magazine
 
-### Kurmagazin Nesborg
+### „Nesborg — Zwischen Dom und Meer“
 
-**„Nesborg — Zwischen Dom und Meer"**, viermal im Jahr, herausgegeben vom Kurbetrieb selbst. Liegt in Hotels, Kurhaus und Ferienwohnungen aus, kostenlos für Gäste.
+Das Kurmagazin des Kurbetriebs erscheint viermal im Jahr und liegt kostenlos in Hotels, Kurhaus und Ferienwohnungen. Darin stehen die Termine der Saison, ein Rundgang durch den Kurpark, Geschichten über Sole und Gradierwerk, Tipps für Restaurants und Cafés und ein Beitrag der Domgemeinde. Es ist für die Gäste gemacht und klingt auch so. Die Fotos kommen meist von Nesborgern, die das als Hobby machen.
 
-**Inhalt:** Veranstaltungskalender der Saison, ein Kurpark-Rundgang, Reportagen zu Sole und Gradierwerk, Restaurant- und Café-Empfehlungen, ein Gastbeitrag der Domgemeinde zu Konzerten und Führungen.
+**Katja Rehder (38), Redakteurin des Kurmagazins** — arbeitet in der Tourist-Info und macht das Heft nebenbei.
 
-| Person | Rolle |
-|---|---|
-| **Katja Rehder (38)**, Redaktion | arbeitet sonst in der Tourist-Info, macht das Heft nebenbei |
-| **freie Fotografen** | wechselnd, meist Nesborger mit Kamera-Hobby |
+### „Am Kai“
 
-**Zielgruppe eindeutig die Gäste**, nicht die Einheimischen — entsprechend glatt und werblich im Ton, ganz anders als der Bote.
+Das Hafenmagazin aus Reetum erscheint zweimal im Jahr. In jeder Ausgabe stehen das Porträt eines Fischers oder einer Reederei, Neues aus der Hochschule, ein Rückblick aus dem Museum und Nachrichten von der Werft in Norderhavn. Die Fachbeiträge schreiben die Wissenschaftler der Hochschule reihum. Die Auflage ist klein, aber wer sich für Fischerei interessiert, sammelt das Heft auch außerhalb des Kreises.
 
-### Hafenmagazin Reetum
-
-**„Am Kai"**, zweimal im Jahr, herausgegeben von der Hafengesellschaft gemeinsam mit dem Ozeanografischen Museum. Schwerpunkt Fischerei, Schifffahrt, Meeresforschung.
-
-**Inhalt:** Porträt eines Fischers oder einer Reederei je Ausgabe, Neuigkeiten aus der Forschung der Hochschule für Ozeanografie, ein historischer Rückblick (oft aus dem Museum), Werftnachrichten aus Norderhavn.
-
-| Person | Rolle |
-|---|---|
-| **Dr. Arne Mehlhorn (54)**, Redaktion | Wissenschaftsjournalist, kommt eigentlich vom Boten, macht das Heft als Nebenprojekt |
-| **Wissenschaftler der Hochschule** | liefern reihum Fachbeiträge |
-
-**Deutlich sachlicher als das Nesborger Pendant** — weniger Hochglanz, mehr Substanz, kleinere Auflage, dafür mit echtem Sammlerwert unter Fischerei-Interessierten im ganzen Land.
+**Dr. Arne Mehlhorn (54), Redakteur des Hafenmagazins** — ist Wissenschaftsjournalist beim Boten und macht das Heft als Nebenprojekt.
 
 ---
 
-## 5 · Klatsch und Gesellschaft
+## 6 · Lundharde Intern
 
-### Die Gesellschaftsspalte im Boten
+Das Klatschblatt liegt alle zwei Wochen im Zeitschriftenladen und am Kiosk. Es lebt von den kleinen Skandalen, die der Bote samstags in „Leute im Kreis“ auslässt. Die Zuträger bleiben anonym, sie heißen „aus dem Rathaus“ oder „aus der Fraktion“.
 
-**„Leute im Kreis"**, samstags eine halbe Seite: Hochzeiten, runde Jubiläen, Vereinsfeste, kleine Auszeichnungen — wohlwollend, nie bösartig, jeder kennt jeden.
+**Petra Wilms (49), Herausgeberin und Chefredakteurin von Lundharde Intern** — war bei einer großen Boulevardzeitung, kam „zur Ruhe“ in den Kreis und fand hier trotzdem genug Stoff.
 
-### Das Klatschblatt: „Lundharde Intern"
+**Auf fast jedem Titel steht Björn Wyker,** und hier bestimmt er nicht mit:
 
-**Vierzehntäglich, im Zeitschriftenladen und am Kiosk**, unabhängig vom Boten, deutlich reißerischer im Ton. Lebt von genau den kleinen Skandälchen, die die Gesellschaftsspalte bewusst ausspart.
+- „**Wyker wieder daneben:** Kreispolitiker blamiert sich bei Trinkwasser-Pressekonferenz“
+- „**Fischbrötchen-Skandal:** Isst Wyker auf Kreiskosten?“
+- „**Kabinen-Eklat:** Spieler genervt von Politiker-Besuchen“
+- „**Alleingang Nummer 47:** Fraktion dementiert schon wieder“
 
-**Wyker auf dem Titelbild — fast jede Ausgabe, ohne dass er die geringste Kontrolle darüber hätte.** Anders als bei seiner eigenen Kolumne oder seinen selbstinszenierten Pressekonferenzen ist er hier reines Objekt, nicht Urheber:
+**Running Gag:** Wyker beschwert sich öffentlich über jede Ausgabe und kauft sie selbst. Die Kioskbesitzerin am Markt kann das bezeugen.
 
-- „**Wyker wieder daneben:** Kreispolitiker blamiert sich bei Trinkwasser-Pressekonferenz"
-- „**Fischbrötchen-Skandal:** Isst Wyker auf Kreiskosten?"
-- „**Kabinen-Eklat:** Spieler genervt von Politiker-Besuchen"
-- „**Alleingang Nummer 47:** Fraktion dementiert schon wieder"
-
-**Die Redaktion und Wyker selbst** stehen dazu in einem eigenartigen Verhältnis: Er beschwert sich öffentlich über jede Ausgabe, kauft sie aber nachweislich selbst — die Kioskbesitzerin am Markt kann das bezeugen.
-
-| Person | Rolle |
-|---|---|
-| **Petra Wilms (49)**, Chefredakteurin | ehemals bei einer großen Boulevardzeitung, kam vor Jahren „zur Ruhe" in den Kreis — und fand hier trotzdem genug Stoff |
-| **anonyme Zuträger** | „aus dem Rathaus", „aus der Fraktion" — nie namentlich genannt |
-
-**Auflage klein, aber Wirkung groß** — im Kreis liest es kaum jemand offen zu, aber jeder kennt die aktuelle Titelgeschichte.
+Offen liest das Heft kaum jemand, aber jeder kennt die aktuelle Titelgeschichte.
 
 ---
 
-## 6 · Dänische Minderheit
+## 7 · Was quer liegt
 
-### Zeitungen
+**Björn Wyker ist überall.** Er schreibt jede Woche im Boten, sitzt jeden Monat bei Lundharde TV und steht auf den Titeln von Lundharde Intern. Seine Fraktion sagt dazu denselben Satz, der im Fernsehen durchs Bild läuft ([[Politisches_Netz_der_Lundharde|Politisches Netz]]).
 
-**Dänische Tageszeitungen liegen aus** — im Zeitschriftenladen am Bahnhof in Reetum und an mehreren Kiosken in Nesborg, meist einen Tag verspätet mit der Fähre oder per Post. Kein eigenes Blatt vor Ort, aber verlässliche Nachfrage genug, um sie dauerhaft zu führen.
+**Wer sich was teilt.**
+- **Leute:** Dr. Arne Mehlhorn arbeitet für den Boten und für „Am Kai“. Vanessa Gerken gehört zum Boten und zur Reetumer Wehr.
+- **Der Wasserturm:** Er trägt den Sendemast und ist weiter als Wasserturm in Betrieb.
+- **Themen:** Hochschule und Museum liefern dem Hafenmagazin die Beiträge, die Vereine sind Stammgäste bei Lundharde TV und in „Feierabend“.
 
-### Radiosendung: „Dansk Time"
-
-**Welle Lundharde, sonntags 10–11 Uhr.** Eine Stunde auf Dänisch — Nachrichten aus Dänemark, Musik, ein Gespräch mit einem Gast aus der Gemeinde. Läuft in derselben Sendezeit wie sonst das Vormittagsprogramm, mit eigener kurzer Ankündigung davor.
-
-| Person | Rolle |
-|---|---|
-| **Bodil Kristensen (52)**, Moderation | zweisprachig aufgewachsen, macht die Sendung neben ihrem eigentlichen Beruf als Lehrerin |
-
-**Zielgruppe nicht nur die dänische Minderheit** — auch Zugezogene, die Dänisch lernen wollen, und Fährpendler, die die Nachrichten aus erster Hand hören wollen.
-
-### Im Boten
-
-**Keine eigene dänische Seite**, aber die Dänische Liste (Mette Lorentzen) hat wie jede Fraktion Zugang zu Leserbriefen und wird bei Kreistagsthemen zitiert — sprachlich unauffällig eingebunden, kein gesondertes Format.
+**Die dänische Minderheit** hat kein eigenes Blatt. Sie hat „Dansk Time“, und dänische Tageszeitungen gibt es am Bahnhof in Reetum und an mehreren Kiosken in Nesborg, meist einen Tag alt. Im Boten hat sie keine eigene Seite, die Dänische Liste kommt dort zu Wort wie jede andere Fraktion.
 
 ---
 
-## 7 · Wiederkehrende Formate — die Gesamtübersicht
+## 8 · Ein Tag mit den Medien
 
-Nach Häufigkeit geordnet, damit auf einen Blick sichtbar ist, was wann läuft.
+**Morgens** läuft „Guten Morgen Lundharde“, und wer auf eine Fähre muss, wartet auf die Zeiten. Der Bote ist dann schon da. Nur nach Holtum und Osterlund bringt ihn die Post, dort kommt er erst mittags an.
 
-**Täglich**
+**Jeden Morgen** sitzt Ole-Heinz Lassen (71) auf der dritten Bank an der Promenade und liest die dänische Zeitung, die Ansgar Petsch (68) am Bahnhofskiosk für ihn zurücklegt.
 
-| Format | Medium | Zeit/Ausgabe |
-|---|---|---|
-| Der Lundharder Bote | Zeitung | Mo–Sa, Erscheinung morgens |
-| „Guten Morgen Lundharde" | Welle Lundharde | 6:00–9:00 |
-| „Wunschkonzert" | Welle Lundharde | 12:15–15:00 |
-| „Lundharde Aktuell" | Welle Lundharde | 18:00–18:30 |
-| „Feierabend" | Welle Lundharde | 18:30–20:00 |
+**Am frühen Nachmittag** rufen beim „Wunschkonzert“ dieselben Leute an wie in der Woche davor. Sina Dethlefs legt das Lied trotzdem auf, mit derselben Herzlichkeit wie beim ersten Mal.
 
-**Wöchentlich**
-
-| Format | Medium | Tag |
-|---|---|---|
-| „Aus dem Kreistag" (Wyker-Kolumne) | Der Lundharder Bote | im Sportressort |
-| „Was uns bewegt" (Leserbriefe) | Der Lundharder Bote | samstags |
-| „Leute im Kreis" (Gesellschaftsspalte) | Der Lundharder Bote | samstags |
-| „Vor 25 Jahren" | Der Lundharder Bote | dienstags |
-| Fischereibericht | Der Lundharder Bote | freitags |
-| Lundharde-TV-Wochenmagazin | Lundharde TV | freitags 19 Uhr |
-| „Dansk Time" | Welle Lundharde | sonntags 10–11 Uhr |
-| Regionalfenster | Landesprogramm | montags |
-
-**Monatlich**
-
-| Format | Medium |
-|---|---|
-| Wetterrückblick | Der Lundharder Bote |
-| Wyker-Interview | Lundharde TV |
-
-**Vierzehntäglich**
-
-| Format | Medium |
-|---|---|
-| „Lundharde Intern" (Klatschblatt) | eigenständiges Heft |
-
-**Saisonal / Jährlich**
-
-| Format | Medium |
-|---|---|
-| Kurmagazin Nesborg | vierteljährlich |
-| Hafenmagazin Reetum | halbjährlich |
+**Freitags** steht der Fischereibericht im Boten, abends läuft das Magazin von Lundharde TV. **Samstags** gibt es die Leserbriefe und „Leute im Kreis“, und wer etwas Schärferes will, geht zum Kiosk.
