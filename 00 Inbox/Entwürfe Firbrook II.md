@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**23 Entwürfe, 43 offene Punkte in 11 Dateien.**
+**22 Entwürfe, 39 offene Punkte in 11 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (18)
 
@@ -59,20 +59,6 @@ dokumentart: arbeit
 | III · Wesen | 143 | offen | *(offen)* |
 | V · Herkunft und Familie | 151 | offen | *(offen)* |
 
-## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (9)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Übersicht | 16 | Entwurf | *(Entwurf)* |
-| II · Erscheinung und Auftreten | 182 | offen | Henrik ist mittelgroß und sehnig, hat ein offenes Gesicht mit hellen Augen, blonde Locken und einen kurzen, etwas rötlichen Bart *(veränderlich)*. Weiteres: *(o |
-| Cole Bobby | 336 | Entwurf | *(Entwurf)* |
-| Cariad Leone | 390 | Entwurf | *(Entwurf)* |
-| II · Erscheinung und Auftreten | 408 | offen | Das Gesicht ist oval mit einem zarten herzförmigen Einschlag, das Kinn klein und abgerundet, die Kieferlinie sehr weich. Die Augen sind bernsteinfarben, groß, o |
-| VII · Eigenheiten | 437 | offen | - Der Name, den sie ihrem Audi mit der Startnummer 11 gegeben hat: *(offen)* |
-| Rangi Tamihana | 443 | Entwurf | *(Entwurf)* |
-| III · Wesen | 462 | offen | *(offen)* |
-| V · Herkunft und Familie | 470 | offen | Er ist verheiratet und hat ein Kind. Seine Herkunft: *(offen)*. |
-
 ## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (6)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -93,6 +79,15 @@ dokumentart: arbeit
 | Charlène Keogh | 26 | Entwurf | *(Entwurf)* |
 | I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
 | VII · Eigenheiten | 70 | offen | *(offen)* |
+
+## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (4)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Übersicht | 16 | Entwurf | *(Entwurf)* |
+| II · Erscheinung und Auftreten | 184 | offen | Henrik ist mittelgroß und sehnig, hat ein offenes Gesicht mit hellen Augen, blonde Locken und einen kurzen, etwas rötlichen Bart *(veränderlich)*. Weiteres: *(o |
+| Cariad Leone | 390 | Entwurf | *(Entwurf)* |
+| Rangi Tamihana | 443 | Entwurf | *(Entwurf)* |
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 

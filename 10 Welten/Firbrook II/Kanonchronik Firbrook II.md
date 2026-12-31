@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `c5adfee5` Kurzprofile Umfeld Simon Bartel: Cole bestätigt, Cariad ergänzt, Rangi als Entwurf
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- Audi #11 (Audi RS 3 LMS TCR): spitzname – → Hornet
+
 ## 2026-12-31 · `5cb19202` Kurzprofile Umfeld Simon Bartel: Großeltern und Winnifred Trickle eingetragen, Cole als Entwurf
 
 **Personen** (8)
