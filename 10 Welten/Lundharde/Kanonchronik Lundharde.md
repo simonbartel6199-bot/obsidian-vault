@@ -6,6 +6,33 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `f283c3df` Merge pull request #101 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (18)
+
+- Annette Fahretoft: Ämter Pastorin; Pastorin an der Nikolaikirche → Pastorin an der Nikolaikirche
+- Bente Zeller: Ämter Pastorin → Pastorin; Pastorin für Osterlund und Holtum
+- Bettina Vollbehr: Ort (Art) Viertel → Wohnung; Ämter Den danske Menighed; Pastorin → Den danske Menighed; Pastorin der Den danske Menighed; Pastorin; Wohnort – → Nordhörn
+- Fiona Vosshage: Ämter Pastorin; Pastorin an der Marienkirche → Pastorin an der Marienkirche
+- Grietje Vollertsen: Ämter Älteste des Orts; bereits als Älteste des Ortes etabliert — übernimmt hier zusätzlich de → Älteste des Orts; Vorsitzende des Kirchenvorstands für Osterlund und Holtum
+- Johannes Homann: Ämter Pfarrer; Pfarrer an St → Pfarrer an St
+- Klemens Brockhaus: Ämter Pfarrer; Pfarrer an St → Pfarrer an St
+- Konrad Steinkamp: Ämter Bischof → Bischof von Nesborg; Bischof
+- Ludger Kleefisch: Ämter Pfarrer; Pfarrer an St → Pfarrer an St
+- Marleen Woltering: Ämter Pastorin → Pastorin; Pastorin in Frederikskoog
+- Metje Frahm: Ämter Pastorin → Pastorin; Pastorin für Langby und Sandhörn
+- Micha Roth: Ämter Freikirche; Pastor → Freikirche; Pastor der Freikirche Nesborg
+- Susanne Klang: Ämter Kantorin → Kantorin an der Marienkirche; Kantorin
+- Svenja Achterberg: Ämter Keyboard — beide auch in der Jugendarbeit aktiv → Keyboarderin der Freikirchenband
+- Talke Junge: Ämter Pastorin → Pastorin in Bakendorp; Pastorin
+- Theodor Pauls: Ämter Pfarrer; Pfarrer an St → Pfarrer an St
+- Trijntje de Boer: Ämter Älteste → Älteste; Älteste der Mennonitengemeinde
+- Yannik Wendland: Ämter Gitarre und Gesang → Gitarrist und Sänger der Freikirchenband
+
+**Orte und Bauwerke** (1)
+
+- Feuerwache am Wall (Reetum): Baujahre Baujahr: Zeughaus 17. Jahrhundert, Umbau zur Wache im 20. → Baujahr: Zeughaus 17. Jahrhundert, Umbau zur Wache 1897; Zeit Zeughaus 17. Jahrhundert, Umbau zur Wache im 20. → Zeughaus 17. Jahrhundert, Umbau zur Wache 1897
+
 ## 2026-12-31 · `0c123598` Merge pull request #98 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (113)
