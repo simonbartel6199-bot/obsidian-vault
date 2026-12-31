@@ -4,7 +4,7 @@ const $=i=>document.getElementById(i),V=(x,y,z)=>new THREE.Vector3(x,y,z),lin=h=
 const ruhig=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const ART={
  Handball:{f:['#ff7a1a','#ffd23c'],g:['#0c3f9e','#0a7aa8'],heim:'#ff7a1a',gast:'#1f6fe0',ansage:'HANDBALL',tor:'TOR!',stand:[21,19]},
- Eishockey:{f:['#19b8ff','#dff6ff'],heim:'#0f5fd6',gast:'#d61f2c',ansage:'EISHOCKEY',tor:'TOR!',stand:[2,1]},
+ Eishockey:{f:['#19b8ff','#dff6ff'],g:['#1274d8','#3fb4ee'],heim:'#0f5fd6',gast:'#d61f2c',ansage:'EISHOCKEY',tor:'TOR!',stand:[2,1]},
  Fussball:{f:['#28d764','#e6ff3a'],g:['#0b7a3a','#0f9a52'],heim:'#18a84a',gast:'#f0f0f0',ansage:'KLEINFELDFUSSBALL',tor:'TOR!',stand:[3,3]},
  Konzert:{f:['#ff2e93','#6a35ff'],ansage:'HEUTE LIVE'}};
 let art='Handball',zeit='Abend',fenster='Spiel live',volk=true,dachAb=false,schnitt=false,innen=false,torT=-9,stand=[21,19];
@@ -52,16 +52,26 @@ class Arena{
   this.mFront=led('vec2 n=vec2(900.,135.),p=(floor(u*n)+.5)/n;vec4 c=texture2D(tx,p);vec2 lv=vec2((p.x-.275)/.45,.5+(p.y-.5)*.62);vec3 q=vec3(0.);if(prog==0){q=c.rgb*c.a;if(lv.x>0.&&lv.x<1.){vec3 v=texture2D(live,lv).rgb;q=mix(pow(v,vec3(.85))*1.15,c.rgb,c.a);}}else if(prog==1)q=mix(vec3(0.),c.rgb,c.a);else if(prog==2){float w1=sin(p.x*22.+t*.9+sin(p.y*5.+t))*.5+.5,w2=sin(p.x*9.-t*.6+p.y*4.)*.5+.5;q=mix(a,b,w1)*(.15+.95*pow(w2,2.));}if(prog<3)q=mix(q,mix(a,b,step(.5,fract(p.x*8.-t*1.5)))*(1.-c.a)+c.rgb*c.a,tor*(prog==0?.0:.6));vec2 d=fract(u*n)-.5;float fern=clamp(length(fwidth(u*n))*1.2,0.,1.);float pt=mix(smoothstep(.5,.28,length(d))*1.6,1.,fern);if(prog==3)discard;if(!gl_FrontFacing){gl_FragColor=vec4(q*.05,.02);return;}float h=max(q.r,max(q.g,q.b));gl_FragColor=vec4(q*pt,mix(.35,.9,tag)*h*pt+.08);',
    {tx:{value:this.bFront.t},prog:{value:0}},{kopf:'uniform sampler2D tx,live;uniform int prog;',durch:'glas'});this.mFront.extensions={derivatives:true};
   L.add(this.front=netz(fp,this.mFront));this.front.renderOrder=5;
-  // Lichtdecke: Leuchten am Seilnetz, Felder von 1,5 m, dazwischen offen
-  const g=ebene(108,78,F.decke);this.mDecke=led('float ax=max(abs(w.x)-cx,0.),az=max(abs(w.z)-cz,0.);if(length(vec2(ax,az))>r)discard;vec2 k=floor(w.xz/1.5),f=fract(w.xz/1.5);float weiss=0.;vec3 c;float karo=mod(floor(k.x/2.)+floor(k.y/2.),2.);float mitte=smoothstep(19.,14.,abs(w.z))*smoothstep(35.,28.,abs(w.x));if(art==3){float q=sin(k.x*.32+t*1.6)*cos(k.y*.4-t*1.1);c=mix(a,b,q*.5+.5)*(.25+.95*smoothstep(.1,.9,sin(length(k)*.5-t*3.)));}else{float q=.5+.5*sin(k.x*.22+k.y*.16-t*.6);c=mix(mix(a,b,karo*.6)*(.45+.45*q),vec3(1.,.99,.96),mitte*(.55+.45*karo));}c=mix(c,mix(a,vec3(1.),step(.5,fract(length(k)*.12-t*2.))),tor);vec2 e=abs(f-.5);float kante=smoothstep(.5,.42,max(e.x,e.y));float glow=.55+.6*smoothstep(.5,.0,length(f-.5));float i=kante*glow;float dach=gl_FrontFacing?.12:1.;gl_FragColor=vec4(c*i*dach,(.72*i*clamp(length(c),0.,1.)+.10)*dach);',
-   {cx:{value:F.form.cx},cz:{value:F.form.cz},r:{value:F.form.r+F.form.ring-1}},{kopf:'uniform float cx,cz,r;',durch:'glas'});L.add(this.decke=new THREE.Mesh(g,this.mDecke));
+  // Lichtträger unter den Kissenrändern: LED-Leisten, Lichtschein und angestrahlte Kissen, alles nur von unten zu sehen
+  const lt=(b,y)=>{const o=[];F.traeger.forEach(([x0,z0,x1,z1],k)=>{const q=z0===z1,dx=q?0:b/2,dz=q?b/2:0,l=Math.hypot(x1-x0,z1-z0);for(const [x,z,u] of [[x0,z0,0],[x1,z1,l]])o.push([[x-dx,y,z-dz],[x+dx,y,z+dz],u,k+1])});return o},
+   farbe='float mitte=smoothstep(22.,15.,abs(w.z))*smoothstep(36.,28.,abs(w.x));vec2 k=floor((w.xz+1.)/2.);float karo=mod(k.x+k.y,2.);vec3 c;if(art==3)c=mix(a,b,sin(k.x*.32+t*1.6)*cos(k.y*.4-t*1.1)*.5+.5)*(.2+1.1*smoothstep(.1,.9,sin(length(k)*.6-t*3.)));else c=mix(mix(a,b,karo*.6),vec3(1.,.99,.96),mitte*(.6+.4*karo));c=mix(c,mix(a,vec3(1.),step(.5,fract(length(k)*.12-t*2.))),tor);';
+  this.decke=new THREE.Group();L.add(this.decke);
+  this.decke.add(netz(lt(.34,F.decke-.13),led('if(cameraPosition.y>w.y)discard;'+farbe+'float q=fract((u.x)/2.);gl_FragColor=vec4(c*(.75+.5*karo)*step(.06,q),1.);')));
+  this.decke.add(netz(lt(3.4,F.decke-.16),led('if(cameraPosition.y>w.y)discard;'+farbe+'float g=1.-abs(u.y-.5)*2.;gl_FragColor=vec4(c*g*g*.34*(1.-.6*tag),1.);',{},{durch:'plus'})));
+  const ki=this.gruppen.Dach.children.find(o=>o.name.includes('Folienkissen')).geometry,kg0=new THREE.BufferGeometry();kg0.setAttribute('position',ki.attributes.position);kg0.setIndex(ki.index);
+  const kiss=new THREE.Mesh(kg0,led('if(cameraPosition.y>w.y-1.)discard;vec2 k=floor(w.xz/8.),f=abs(fract(w.xz/8.)-.5)*2.;float karo=mod(k.x+k.y,2.),r=max(f.x,f.y);vec3 c;if(art==3){float q=sin(k.x*.9+t*1.6)*cos(k.y*1.1-t*1.1);c=mix(a,b,q*.5+.5)*(.35+.9*smoothstep(.0,.9,sin(length(k)*1.4-t*3.)));}else c=mix(a,b,karo*.7)*(.55+.35*sin(k.x*.8+k.y*.6-t*.6));c=mix(c,mix(a,vec3(1.),step(.5,fract(length(k)*.3-t*2.))),tor);float i=(.10+.55*r*r*r)*(.55+.45*karo)*(1.-.75*tag);gl_FragColor=vec4(c*i,i*.25);',{},{durch:'glas'}));kiss.renderOrder=4;this.decke.add(kiss);
+  // Schilder der Buden, Fanshops und Türen
+  this.bSchild=bild(1024,1024);const sp=[],su=[],si=[];F.schilder.forEach(([x0,z0,x1,z1,y0,y1,n],i)=>{const u=(n%2)/2,v=1-Math.floor(n/2)/16;sp.push(x0,y0,z0,x1,y0,z1,x1,y1,z1,x0,y1,z0);su.push(u,v-1/16,u+.5,v-1/16,u+.5,v,u,v);si.push(i*4,i*4+1,i*4+2,i*4,i*4+2,i*4+3)});
+  const sg0=new THREE.BufferGeometry();sg0.setAttribute('position',new THREE.Float32BufferAttribute(sp,3));sg0.setAttribute('uv',new THREE.Float32BufferAttribute(su,2));sg0.setIndex(si);this.bSchild.t.generateMipmaps=true;this.bSchild.t.minFilter=THREE.LinearMipmapLinearFilter;L.add(this.schilder=new THREE.Mesh(sg0,led('gl_FragColor=texture2D(tx,u);',{tx:{value:this.bSchild.t}},{kopf:'uniform sampler2D tx;'})));this.schildBild();
   // LED-Boden je Sportart: Linien als Bild, Grund gerechnet, Lichtspur am Ball
-  this.boden={};for(const n in F.boden){const [lx,lz]=F.boden[n],q=this.linien(n,lx,lz),m=led('vec2 p=w.xz;float d=length(p-ball);vec3 c=mix(g1,g2,.5+.5*sin(p.x*.25+sin(p.y*.3+t*.3)*2.-t*.4));c+=a*.9*exp(-d*d*.22);c+=b*.35*smoothstep(.25,.0,abs(d-mod(t*7.,40.)*.25-1.))*exp(-d*.35);vec2 j=abs(fract(p/vec2(2.,1.5)+.5)-.5)*vec2(2.,1.5);c*=1.-.35*step(min(j.x,j.y),.012);c=mix(c,mix(a,b,step(.5,fract(length(p)*.22-t*2.2)))*.9,tor);vec4 l=texture2D(tx,u);c=mix(c,l.rgb,l.a);gl_FragColor=vec4(c,1.);',{tx:{value:q.t},g1:{value:new THREE.Color(ART[n].g[0])},g2:{value:new THREE.Color(ART[n].g[1])}},{kopf:'uniform sampler2D tx;uniform vec2 ball;uniform vec3 g1,g2;'});
-   const e=new THREE.Mesh(ebene(lx,lz,F.bodenHoehe),m);this.boden[n]=e;L.add(e)}
-  // Eis
-  const sh=new THREE.Shape(),[el,eb,er]=F.eis,h=el/2,b=eb/2;sh.moveTo(-h+er,-b);sh.lineTo(h-er,-b);sh.absarc(h-er,-b+er,er,-Math.PI/2,0);sh.lineTo(h,b-er);sh.absarc(h-er,b-er,er,0,Math.PI/2);sh.lineTo(-h+er,b);sh.absarc(-h+er,b-er,er,Math.PI/2,Math.PI);sh.lineTo(-h,-b+er);sh.absarc(-h+er,-b+er,er,Math.PI,Math.PI*1.5);
-  const eg=new THREE.ShapeGeometry(sh,12),uv=eg.attributes.uv,ps=eg.attributes.position;for(let i=0;i<uv.count;i++)uv.setXY(i,ps.getX(i)/el+.5,ps.getY(i)/eb+.5);eg.rotateX(-Math.PI/2);eg.translate(0,.02,0);
-  const et=this.linien('Eishockey',el,eb).t;et.encoding=THREE.sRGBEncoding;this.eis=new THREE.Mesh(eg,new THREE.MeshPhongMaterial({map:et,shininess:120,specular:0x99aabb}));L.add(this.eis);
+  const [el,eb,er]=F.eis,h=el/2,b=eb/2,form=y=>{const sh=new THREE.Shape();sh.moveTo(-h+er,-b);sh.lineTo(h-er,-b);sh.absarc(h-er,-b+er,er,-Math.PI/2,0);sh.lineTo(h,b-er);sh.absarc(h-er,b-er,er,0,Math.PI/2);sh.lineTo(-h+er,b);sh.absarc(-h+er,b-er,er,Math.PI/2,Math.PI);sh.lineTo(-h,-b+er);sh.absarc(-h+er,-b+er,er,Math.PI,Math.PI*1.5);
+   const g=new THREE.ShapeGeometry(sh,12),uv=g.attributes.uv,ps=g.attributes.position;for(let i=0;i<uv.count;i++)uv.setXY(i,ps.getX(i)/el+.5,ps.getY(i)/eb+.5);g.rotateX(-Math.PI/2);g.translate(0,y,0);return g};
+  this.boden={};for(const n of ['Handball','Fussball','Eishockey']){const q=this.linien(n,el,eb),eis=n==='Eishockey';
+   const grund='vec2 p=w.xz;float d=length(p-ball);vec3 c=mix(g1,g2,.5+.5*sin(p.x*.25+sin(p.y*.3+t*.3)*2.-t*.4));',ende='c=mix(c,mix(a,b,step(.5,fract(length(p)*.22-t*2.2)))*.9,tor);vec4 l=texture2D(tx,u);';
+   // Eis: 4 cm klares Eis über dem laufenden LED-Bild, hell genug für den Puck, mit Kufenspuren und Spiegelung
+   const code=eis?grund+'float zone=smoothstep(7.3,7.7,abs(p.x));c=mix(c,p.x<0.?g1:vec3(.75,.12,.18),zone*.55);c+=vec3(.0,.55,.9)*smoothstep(.22,.0,abs(d-mod(t*6.,30.)*.2-.6))*exp(-d*.5);'+ende+'c=mix(c,l.rgb,l.a);vec3 blick=normalize(cameraPosition-w);float spur=hash(floor(vec2(p.x*3.+p.y*9.,p.y*2.-p.x*1.3)));c=mix(vec3(.84,.92,.97),c,max(.46,max(l.a*.88,tor*.7)))+(spur-.5)*.025;c=mix(c,vec3(.93,.97,1.),pow(1.-abs(blick.y),4.)*.55);gl_FragColor=vec4(c,1.);'
+    :grund+'c+=a*.9*exp(-d*d*.22);c+=b*.35*smoothstep(.25,.0,abs(d-mod(t*7.,40.)*.25-1.))*exp(-d*.35);vec2 j=abs(fract(p/vec2(2.,1.5)+.5)-.5)*vec2(2.,1.5);c*=1.-.35*step(min(j.x,j.y),.012);'+ende+'c=mix(c,l.rgb,l.a);gl_FragColor=vec4(c,1.);';
+   const e=new THREE.Mesh(form(F.bodenHoehe+(eis?F.eisDicke:0)),led(code,{tx:{value:q.t},g1:{value:new THREE.Color(ART[n].g[0])},g2:{value:new THREE.Color(ART[n].g[1])}},{kopf:'uniform sampler2D tx;uniform vec2 ball;uniform vec3 g1,g2;'}));this.boden[n]=e;L.add(e)}
   // Videowürfel: zwei lange, zwei kurze Seiten
   const [wx,wz,wh,wy]=F.wuerfel;this.bLang=bild(1024,512);this.bKurz=bild(568,512);this.wuerfel=new THREE.Group();L.add(this.wuerfel);
   const seite=(B,br,dr,ab,crop)=>{const m=led('vec4 c=texture2D(tx,u);vec3 v=texture2D(live,vec2(.5+(u.x-.5)*crop,.08+(u.y-.2)*1.1)).rgb;vec3 q=mix(v*1.1,c.rgb,c.a);q=mix(q,mix(a,b,step(.5,fract((u.x+u.y)*3.-t*1.5)))*(1.-c.a)+c.rgb*c.a,tor);gl_FragColor=vec4(q,1.);',{tx:{value:B.t},crop:{value:crop}},{kopf:'uniform sampler2D tx,live;uniform float crop;'});const g=new THREE.PlaneGeometry(br,wh);g.setAttribute('s',new THREE.Float32BufferAttribute([0,0,0,0],1));g.translate(0,0,ab);const e=new THREE.Mesh(g,m);e.position.y=wy+wh/2;e.rotation.y=dr;this.wuerfel.add(e)};
@@ -79,9 +89,12 @@ class Arena{
   const hp=[];const alle=this.sitze=F.sitze.map(b64);alle.forEach(q=>{for(let i=0;i<q.length;i+=4*13)if(q[i]/250>-14)hp.push(q[i]/250,q[i+1]/250+1.35,q[i+2]/250)});const hg=new THREE.BufferGeometry();hg.setAttribute('position',new THREE.Float32BufferAttribute(hp,3));this.show.add(this.handys=new THREE.Points(hg,new THREE.PointsMaterial({color:0xffffff,size:.16,transparent:true,opacity:.9,blending:THREE.AdditiveBlending,depthWrite:false})));
   this.rt=new THREE.WebGLRenderTarget(640,360);this.rt.texture.encoding=THREE.sRGBEncoding;uni.live.value=this.rt.texture;this.tv=new THREE.PerspectiveCamera(30,16/9,.5,200);this.tvz=V(0,1,0)}
 
+ schildBild(){const {x,t}=this.bSchild,N=['BRATWURST','POMMES','BREZELN','GETRÄNKE','PIZZA','BURGER','KAFFEE','FALAFEL','FLAMMKUCHEN','POPCORN','CURRYWURST','SÜSSES','FANSHOP HANDBALL','FANSHOP EISHOCKEY','TOILETTEN'],K=['#a3281e','#b06a00','#6b4423','#0d5c8c','#8a2f14','#7a1f3d','#4a2f22','#3d6b2a','#8c4a12','#a81f5c','#93340f','#6a2f8a','#e0590a','#0f4fb8','#26323c'];
+  for(let i=0;i<29;i++){const px=i%2*512,py=Math.floor(i/2)*64;x.fillStyle=K[i]||'#f4f1ea';x.fillRect(px,py,512,64);schreib(x,N[i]||'BLOCK '+(i-14),px+256,py+35,46,i>14?'#14202b':'#fff','center',480)}t.needsUpdate=true}
+
  // ---------------------------------------------- Spielfeldlinien
  linien(n,lx,lz){const px=n==='Eishockey'?20:20,B=bild(lx*px,lz*px),x=B.x;x.save();x.translate(B.b/2,B.h/2);x.scale(px,px);const li=(...p)=>{x.beginPath();p.forEach((q,i)=>i?x.lineTo(...q):x.moveTo(...q));x.stroke()},kr=(a,b,r,v=0,w=7)=>{x.beginPath();x.arc(a,b,r,v,w);x.stroke()},pt=(a,b,r)=>{x.beginPath();x.arc(a,b,r,0,7);x.fill()};
-  if(n==='Eishockey'){x.fillStyle='#f4fafd';x.fillRect(-lx,-lz,2*lx,2*lz);
+  if(n==='Eishockey'){
    for(const s of [-1,1]){x.strokeStyle='#cf1f2e';x.lineWidth=.08;li([s*26,-15],[s*26,15]);x.fillStyle='#8fc9ee';x.beginPath();x.arc(s*26,0,1.83,0,7);x.save();x.clip();x.fillRect(Math.min(s*26,s*24.1),-1.83,1.9,3.66);x.restore();x.strokeStyle='#cf1f2e';x.beginPath();x.arc(s*26,0,1.83,s>0?Math.PI/2:-Math.PI/2,s>0?Math.PI*1.5:Math.PI/2);x.stroke();
     x.strokeStyle='#1c57b8';x.lineWidth=.3;li([s*7.5,-15],[s*7.5,15]);x.strokeStyle='#cf1f2e';x.fillStyle='#cf1f2e';x.lineWidth=.08;for(const t of [-7,7]){kr(s*20,t,4.5);pt(s*20,t,.3);pt(s*6,t,.3)}}
    x.strokeStyle='#cf1f2e';x.lineWidth=.3;li([0,-15],[0,15]);x.strokeStyle='#1c57b8';x.lineWidth=.08;kr(0,0,4.5);x.fillStyle='#1c57b8';pt(0,0,.25);x.save();x.globalAlpha=.16;x.scale(1/px,1/px);for(const s of [-1,1])schreib(x,'ARENA',s*13.7*px,0,4.2*px,'#0f5fd6');x.restore()}
@@ -119,7 +132,7 @@ class Arena{
  // ---------------------------------------------- Spiel: zwei Mannschaften, Pässe, Schüsse, Tore
  spielBauen(){this.team=new THREE.InstancedMesh(this.gSpieler,this.mMensch,16);this.eisTeam=new THREE.InstancedMesh(this.gEis,this.mMensch,16);for(const m of [this.team,this.eisTeam]){m.frustumCulled=false;m.setColorAt(0,new THREE.Color());m.instanceMatrix.setUsage(THREE.DynamicDrawUsage);this.S.add(m)}
   this.ball=new THREE.Mesh(new THREE.SphereGeometry(1,12,8),new THREE.MeshPhongMaterial({color:0xffffff}));this.S.add(this.ball)}
- anstoss(){const A={Handball:{l:20,b:10,y:this.F.bodenHoehe,n:7,r:.1,v:9,tb:1.3,th:1.7,linie:6.4},Eishockey:{l:26,b:14,y:.03,n:6,r:.09,v:16,tb:.8,th:.5,linie:3},Fussball:{l:23,b:14,y:this.F.bodenHoehe,n:6,r:.13,v:11,tb:1.8,th:1.6,linie:4}}[art];this.A=A;this.sp=[];
+ anstoss(){const A={Handball:{l:20,b:10,y:this.F.bodenHoehe,n:7,r:.1,v:9,tb:1.3,th:1.7,linie:6.4},Eishockey:{l:26,b:14,y:this.F.bodenHoehe+this.F.eisDicke+.005,n:6,r:.09,v:16,tb:.8,th:.5,linie:3},Fussball:{l:23,b:14,y:this.F.bodenHoehe,n:6,r:.13,v:11,tb:1.8,th:1.6,linie:4}}[art];this.A=A;this.sp=[];
   this.team.visible=art!=='Eishockey';this.eisTeam.visible=art==='Eishockey';const c=new THREE.Color();
   if(!A){const m=this.team;[[-20,0],[-23.5,5],[-23.5,-5],[-26,1.5]].forEach((p,i)=>this.sp.push({x:p[0],z:p[1],hx:p[0],hz:p[1],w:Math.PI/2}));m.count=4;for(let i=0;i<4;i++)m.setColorAt(i,c.copy(lin(i?'#1a1a22':'#f5f0ff')));m.instanceColor.needsUpdate=true;this.ball.visible=false;return}
   const m=art==='Eishockey'?this.eisTeam:this.team;m.count=A.n*2;this.ball.visible=true;this.ball.scale.setScalar(A.r);if(art==='Eishockey')this.ball.scale.y*=.35;this.ball.material.color.copy(lin({Handball:'#e8f0ff',Eishockey:'#08080a',Fussball:'#ffffff'}[art]));
@@ -158,7 +171,7 @@ class Arena{
 
  // ---------------------------------------------- Umschalten
  stelle(){const A=ART[art],G=this.gruppen,kon=art==='Konzert';setz(uni.a.value,A.f[0]);setz(uni.b.value,A.f[1]);uni.art.value={Handball:0,Eishockey:1,Fussball:2,Konzert:3}[art];if(A.stand)stand=[...A.stand];torT=-9;
-  for(const n of Object.keys(ART))G[n].visible=n===art;G.Abdeckung.visible=art!=='Eishockey';this.eis.visible=art==='Eishockey';for(const n in this.boden)this.boden[n].visible=n===art;this.show.visible=kon;this.teleStuehle.visible=art==='Handball';
+  for(const n of Object.keys(ART))G[n].visible=n===art;for(const n in this.boden)this.boden[n].visible=n===art;this.show.visible=kon;this.teleStuehle.visible=art==='Handball';
   // Beim Konzert fährt der Würfel unter die Decke
   this.wZiel=kon?3:0;this.anstoss();this.fuellen();this.tafeln();this.licht()}
  licht(){const nacht=zeit==='Abend',hell=innen||dachAb||schnitt,G=this.gruppen,m=this.mat,A=ART[art],kon=art==='Konzert';uni.tag.value=nacht?0:1;
@@ -168,7 +181,7 @@ class Arena{
   setE('fenster_an',w,nacht?.95:.05);setE('laden',w,nacht?1:.25);setE('laterne',w,nacht?1.6:.2);setE('theke',w,.9);setE('strahler',we,kon&&hell?.15:1.4);
   // Foyer und Umläufe sind abends erleuchtet; das Dach leuchtet nach außen in der Farbe des Abends
   setE('umlauf',w,hell?.10:nacht?.42:.08);setE('schwarz_hell',lin('#8fa5c0'),hell?.02:nacht?.05:.02);
-  m.folie.color.set(nacht&&!hell?0x3a4250:0xe6f0fa).convertSRGBToLinear();setE('beton_dunkel',w,innen&&nacht?.12:.02);setE('beton',w,innen&&nacht?.10:.02);m.folie.emissive.copy(hell?(nacht?lin(schnitt?'#7f95b5':'#0a1428'):we):(nacht?T.clone().lerp(B,.3):we)).multiplyScalar(hell?(nacht?.5:.75):(nacht?.8:.12));m.folie.opacity=hell?.45:.8;
+  m.folie.color.set(nacht&&!hell?0x3a4250:0xe6f0fa).convertSRGBToLinear();setE('beton_dunkel',w,innen&&nacht?(kon?.05:.12):.02);setE('beton',w,innen&&nacht?.10:.02);m.folie.emissive.copy(hell?(nacht?lin(schnitt?'#7f95b5':'#0a1428'):we):(nacht?T.clone().lerp(B,.3):we)).multiplyScalar(hell?(nacht?.5:.75):(nacht?.55:.12));m.folie.opacity=hell?.22:nacht?.40:.34;m.folie.specular.setHex(0x222a33);
   this.mMensch.emissive.copy(w).multiplyScalar(!hell&&nacht?.10:0);
   this.ziel_=hell?(kon?{h:.20,s:.10,sp:.25,c:T.clone().lerp(B,.5).lerp(we,.35),bg:nacht?0x070b16:0x9cc3dd}:{h:nacht?.62:.8,s:.42,sp:.55,c:we,bg:nacht?0x0b1222:0xa9cbe3}):nacht?{h:.30,s:.10,sp:.4,c:lin('#a9bfff'),bg:0x101a33}:{h:.85,s:.85,sp:.2,c:we,bg:0xa9cbe3};
   const z=this.ziel_;HL.intensity=z.h;HL.color.copy(z.c);HL.groundColor.copy(z.c).multiplyScalar(hell?.55:.4);SO.intensity=z.s;SP.intensity=z.sp;this.S.background.set(z.bg);if(this.S.fog)this.S.fog.color.copy(this.S.background)}
@@ -179,7 +192,7 @@ class Arena{
   const s=Math.floor(t);if(s!==this.sek){this.sek=s;const r=41*60+7+s;this.uhr=`${String(Math.floor(r/60)%60).padStart(2,'0')}:${String(r%60).padStart(2,'0')}`;this.tafeln()}
   // Livebild für Würfel und Fenster: jedes dritte Bild, ohne Publikum und Stadt
   if(this.k=(this.k||0)+1,this.k%3||schnitt)return;
-  const G=this.gruppen,aus=[G.Stadt,G['Gegenüber'],G.Fassade,G.Dach,G.Dachtragwerk,G.Dachrand,G.Umlauf,this.sitzer,this.steher,this.wuerfel,this.decke,this.front,this.streben,this.schein,this.dachlinie].filter(o=>o.visible);aus.forEach(o=>o.visible=false);
+  const G=this.gruppen,aus=[G.Stadt,G['Gegenüber'],G.Fassade,G.Dach,G.Dachtragwerk,G.Dachrand,G.Umlauf,this.sitzer,this.steher,this.wuerfel,this.decke,this.front,this.streben,this.schein,this.dachlinie,this.schilder].filter(o=>o.visible);aus.forEach(o=>o.visible=false);
   const kon=art==='Konzert',z=this.tvz;z.lerp(V(kon?this.bx:Math.max(-15,Math.min(15,this.bx)),kon?3.2:1,this.bz*.6),Math.min(1,dt*6));if(kon)this.tv.position.set(4,4.6,7);else this.tv.position.set(z.x*.55,13,27);this.tv.fov=kon?34:23;this.tv.updateProjectionMatrix();this.tv.lookAt(z);
   const h=HL.intensity,f=SO.intensity,g=SP.intensity;if(!kon){HL.intensity=.7;SO.intensity=.4;SP.intensity=.6}uni.live.value=null;this.R.setRenderTarget(this.rt);this.R.render(this.S,this.tv);this.R.setRenderTarget(null);uni.live.value=this.rt.texture;HL.intensity=h;SO.intensity=f;SP.intensity=g;aus.forEach(o=>o.visible=true)}
 }
