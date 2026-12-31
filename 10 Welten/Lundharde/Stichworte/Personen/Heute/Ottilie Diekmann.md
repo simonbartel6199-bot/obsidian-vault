@@ -6,8 +6,8 @@ welt: "[[Lundharde]]"
 aliases: ["LU-P-00604"]
 alter: 67
 viertel: []
-organisation: ["[[Bistum Nesborg]]"]
-rolle: "Küsterin: Ottilie Diekmann (67)"
+organisation: []
+rolle: "Küsterin an St"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]
@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-67 Jahre · Bistum Nesborg
+67 Jahre · Küsterin an St. Marien
 
 ## Stichworte
-- Küsterin: Ottilie Diekmann (67)
 
 ## Verbunden mit
-- [[Bistum Nesborg]]
+- [[St. Marien (Nesborg)]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#St. Marien]]
+- [[Gemeindebuch_der_Lundharde#St. Marien, Nesborg]]

@@ -25,8 +25,9 @@ Baujahr: 14./15. Jahrhundert · Stil: schlichte Dorfkirche · Standort: an der D
 - Die Räume: Ein Saal, kein Seitenschiff, Empore im Westen, kleiner Turm mit Glocke
 
 ## Verbunden mit
-- [[Sandhörn]] · [[Dorfstraße]]
+- [[Sandhörn]] · [[Dorfstraße]] · [[Marret Gerkens]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-04 · Kirche Sandhörn · B]]
 - [[Dorfbuch_Sandhoern#Der Dorfteil]]
+- [[Gemeindebuch_der_Lundharde#Sandhörn]]

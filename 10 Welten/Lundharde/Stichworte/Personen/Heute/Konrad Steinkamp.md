@@ -7,7 +7,7 @@ aliases: ["LU-P-00599"]
 alter: 63
 viertel: ["[[Nesborg]]"]
 organisation: ["[[Bistum Nesborg]]"]
-rolle: "Bischof"
+rolle: "Bischof von Nesborg; Bischof"
 ort: ["[[Nesborg]]"]
 ort_art: "Viertel"
 quelle: ["Gemeindebuch_der_Lundharde", "Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg", "Politisches_Netz_der_Lundharde"]
@@ -18,11 +18,10 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-63 Jahre · Bischof · Nesborg · Bistum Nesborg
+63 Jahre · Bischof von Nesborg · Bischof · Nesborg · Bistum Nesborg
 
 ## Stichworte
-- steht dem Bistum seit elf Jahren vor, Sitz im Domhof
-- Ihm unterstehen alle fünf katholischen Pfarrgemeinden des Kreises als gemeinsamer Pfarrverband
+- steht dem Bistum seit elf Jahren vor und führt die fünf katholischen Pfarreien des Kreises als gemeinsamen Pfarrverband
 - groß, hager, spricht leise
 - Er kam aus dem Rheinland und brauchte zehn Jahre, bis man ihn nicht mehr als Zugereisten behandelte
 
@@ -30,7 +29,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Nesborg]] · [[Bistum Nesborg]] · [[Christmette]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#02 · Bistum Nesborg]]
+- [[Gemeindebuch_der_Lundharde#2 · Bistum Nesborg und Dom]]
 - [[Stadtbuch_Nesborg#Bistum und Stift]]
 - [[Buch_der_Menschen_Nesborg#Ortsweit]]
 - [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]

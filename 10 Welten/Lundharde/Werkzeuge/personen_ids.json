@@ -1765,7 +1765,7 @@
    "geburtsjahr": 1987,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Freikirche; Pastor"
+   "rolle": "Freikirche; Pastor der Freikirche Nesborg"
   },
   {
    "id": "LU-P-00177",
@@ -2635,7 +2635,7 @@
    "geburtsjahr": 1965,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "St. Gertrud; Pfarrer"
+   "rolle": "St. Gertrud; Pfarrer an St. Gertrud"
   },
   {
    "id": "LU-P-00264",
@@ -2645,7 +2645,7 @@
    "geburtsjahr": 1969,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Den danske Menighed; Pastorin"
+   "rolle": "Den danske Menighed; Pastorin der Den danske Menighed; Pastorin"
   },
   {
    "id": "LU-P-00265",
@@ -2946,7 +2946,7 @@
    "geburtsjahr": 1965,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Älteste"
+   "rolle": "Älteste; Älteste der Mennonitengemeinde"
   },
   {
    "id": "LU-P-00295",
@@ -3086,7 +3086,7 @@
    "geburtsjahr": 1979,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pastorin"
+   "rolle": "Pastorin; Pastorin für Langby und Sandhörn"
   },
   {
    "id": "LU-P-00309",
@@ -3146,7 +3146,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pastorin"
+   "rolle": "Pastorin; Pastorin für Osterlund und Holtum"
   },
   {
    "id": "LU-P-00315",
@@ -3166,7 +3166,7 @@
    "geburtsjahr": 1947,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Älteste des Orts; bereits als Älteste des Ortes etabliert — übernimmt hier zusätzlich de"
+   "rolle": "Älteste des Orts; Vorsitzende des Kirchenvorstands für Osterlund und Holtum"
   },
   {
    "id": "LU-P-00317",
@@ -5888,7 +5888,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Tobias Grothe.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzender des Ältestenrats der Freikirche"
   },
   {
    "id": "LU-P-00596",
@@ -5928,7 +5929,7 @@
    "geburtsjahr": 1963,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bischof"
+   "rolle": "Bischof von Nesborg; Bischof"
   },
   {
    "id": "LU-P-00600",
@@ -5947,7 +5948,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Fiete Havermann.md",
    "geburtsjahr": 1997,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Domorganist"
   },
   {
    "id": "LU-P-00602",
@@ -5957,7 +5959,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pfarrer; Pfarrer an St. Marien"
+   "rolle": "Pfarrer an St. Marien"
   },
   {
    "id": "LU-P-00603",
@@ -5966,7 +5968,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Hedwig Trentmann.md",
    "geburtsjahr": 1965,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzende des Pfarrgemeinderats St. Marien"
   },
   {
    "id": "LU-P-00604",
@@ -5975,7 +5978,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Ottilie Diekmann.md",
    "geburtsjahr": 1959,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Küsterin an St. Marien"
   },
   {
    "id": "LU-P-00605",
@@ -5985,7 +5989,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pfarrer; Pfarrer an St. Laurentius"
+   "rolle": "Pfarrer an St. Laurentius"
   },
   {
    "id": "LU-P-00606",
@@ -5994,7 +5998,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Anselm Lindemann.md",
    "geburtsjahr": 1967,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzender des Pfarrgemeinderats St. Laurentius"
   },
   {
    "id": "LU-P-00607",
@@ -6003,7 +6008,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Bertram Ostendorf.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Organist an St. Laurentius"
   },
   {
    "id": "LU-P-00608",
@@ -6013,7 +6019,7 @@
    "geburtsjahr": 1966,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pfarrer; Pfarrer an St. Katharinen"
+   "rolle": "Pfarrer an St. Katharinen"
   },
   {
    "id": "LU-P-00609",
@@ -6022,7 +6028,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Adelheid Wilming.md",
    "geburtsjahr": 1961,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzende des Pfarrgemeinderats St. Katharinen"
   },
   {
    "id": "LU-P-00610",
@@ -6031,7 +6038,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Winfried Kortmann.md",
    "geburtsjahr": 1963,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Küster an St. Katharinen"
   },
   {
    "id": "LU-P-00611",
@@ -6041,7 +6049,7 @@
    "geburtsjahr": 1971,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pfarrer; Pfarrer an St. Jürgen"
+   "rolle": "Pfarrer an St. Jürgen"
   },
   {
    "id": "LU-P-00612",
@@ -6050,7 +6058,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Gerhild Rehberg.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzende des Pfarrgemeinderats St. Jürgen"
   },
   {
    "id": "LU-P-00613",
@@ -6059,7 +6068,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Roswitha Winkelmann.md",
    "geburtsjahr": 1962,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Küsterin an St. Jürgen"
   },
   {
    "id": "LU-P-00614",
@@ -6068,7 +6078,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Hedwig Sandmann.md",
    "geburtsjahr": 1963,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzende des Pfarrgemeinderats St. Gertrud"
   },
   {
    "id": "LU-P-00615",
@@ -6077,7 +6088,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Valentin Krey.md",
    "geburtsjahr": 1987,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Küster und Organist an St. Gertrud"
   },
   {
    "id": "LU-P-00616",
@@ -6087,7 +6099,7 @@
    "geburtsjahr": 1992,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pastorin; Pastorin an der Marienkirche"
+   "rolle": "Pastorin an der Marienkirche"
   },
   {
    "id": "LU-P-00617",
@@ -6096,7 +6108,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Jasper Buhrmann.md",
    "geburtsjahr": 1988,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzender des Kirchenvorstands der Marienkirche"
   },
   {
    "id": "LU-P-00618",
@@ -6105,7 +6118,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Finn Isernhagen.md",
    "geburtsjahr": 1999,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Organist an der Marienkirche"
   },
   {
    "id": "LU-P-00619",
@@ -6115,7 +6129,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kantorin"
+   "rolle": "Kantorin an der Marienkirche; Kantorin"
   },
   {
    "id": "LU-P-00620",
@@ -6125,7 +6139,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pastorin; Pastorin an der Nikolaikirche"
+   "rolle": "Pastorin an der Nikolaikirche"
   },
   {
    "id": "LU-P-00621",
@@ -6134,7 +6148,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Grete Kollmar.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzende des Kirchenvorstands der Nikolaikirche"
   },
   {
    "id": "LU-P-00622",
@@ -6143,7 +6158,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Helle Drage.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Älteste der Nikolaikirche"
   },
   {
    "id": "LU-P-00623",
@@ -6152,7 +6168,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Christin Elskop.md",
    "geburtsjahr": 1993,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Küsterin und Organistin an der Nikolaikirche"
   },
   {
    "id": "LU-P-00624",
@@ -6161,7 +6178,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Larissa Kessler.md",
    "geburtsjahr": 1985,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Älteste der Freikirche"
   },
   {
    "id": "LU-P-00625",
@@ -6171,7 +6189,7 @@
    "geburtsjahr": 2000,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Gitarre und Gesang"
+   "rolle": "Gitarrist und Sänger der Freikirchenband"
   },
   {
    "id": "LU-P-00626",
@@ -6181,7 +6199,7 @@
    "geburtsjahr": 1997,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Keyboard — beide auch in der Jugendarbeit aktiv"
+   "rolle": "Keyboarderin der Freikirchenband"
   },
   {
    "id": "LU-P-00627",
@@ -6191,7 +6209,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pastorin"
+   "rolle": "Pastorin; Pastorin in Frederikskoog"
   },
   {
    "id": "LU-P-00628",
@@ -6200,7 +6218,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Hidde Kamphuis.md",
    "geburtsjahr": 1970,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzender des Kirchenvorstands in Frederikskoog"
   },
   {
    "id": "LU-P-00629",
@@ -6209,7 +6228,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Tine Sietsma.md",
    "geburtsjahr": 1963,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Älteste der Kirche Frederikskoog"
   },
   {
    "id": "LU-P-00630",
@@ -6218,7 +6238,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Gijs Everding.md",
    "geburtsjahr": 1988,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Organist und Küster in Frederikskoog"
   },
   {
    "id": "LU-P-00631",
@@ -6227,7 +6248,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Jorrit Andela.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Prediger der Mennonitengemeinde"
   },
   {
    "id": "LU-P-00632",
@@ -6236,7 +6258,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Pieter Dijkema.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Diakon der Mennonitengemeinde"
   },
   {
    "id": "LU-P-00633",
@@ -6245,7 +6268,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Silke-Maria Piening.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzende des Kirchenvorstands in Langby"
   },
   {
    "id": "LU-P-00634",
@@ -6254,7 +6278,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Wibke Sohrmann.md",
    "geburtsjahr": 1960,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Älteste der Schifferkirche Langby"
   },
   {
    "id": "LU-P-00635",
@@ -6263,7 +6288,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Tord Hemme.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Küster und Organist in Langby"
   },
   {
    "id": "LU-P-00636",
@@ -6272,7 +6298,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Folke Edzards.md",
    "geburtsjahr": 1965,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzender des Kirchenvorstands in Sandhörn"
   },
   {
    "id": "LU-P-00637",
@@ -6281,7 +6308,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Marret Gerkens.md",
    "geburtsjahr": 1958,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Älteste der Kirche Sandhörn"
   },
   {
    "id": "LU-P-00638",
@@ -6290,7 +6318,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Siebke Cornelißen.md",
    "geburtsjahr": 1976,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Küsterin in Sandhörn"
   },
   {
    "id": "LU-P-00639",
@@ -6300,7 +6329,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pastorin"
+   "rolle": "Pastorin in Bakendorp; Pastorin"
   },
   {
    "id": "LU-P-00640",
@@ -6309,7 +6338,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Erk Detken.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Vorsitzender des Kirchenvorstands in Bakendorp"
   },
   {
    "id": "LU-P-00641",
@@ -6318,7 +6348,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sietske Harbers.md",
    "geburtsjahr": 1960,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Älteste der Kirche Bakendorp"
   },
   {
    "id": "LU-P-00642",
@@ -6327,7 +6358,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Wiete Ockens.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Küsterin in Bakendorp"
   },
   {
    "id": "LU-P-00643",

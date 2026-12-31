@@ -27,8 +27,9 @@ Baujahr: Ende 19. Jahrhundert (Neugotik) · Stil: schlichte Backsteingotik · St
 - Die Räume: Saal mit flacher Decke · Westempore mit Orgel · Sakristei am Chor
 
 ## Verbunden mit
-- [[Frederikskoog]]
+- [[Frederikskoog]] · [[Tine Sietsma]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-15 · Kirche Frederikskoog · B]]
 - [[Dorfbuch_Frederikskoog#Bauten am Ort]]
+- [[Gemeindebuch_der_Lundharde#Frederikskoog]]

@@ -7,10 +7,10 @@ aliases: ["LU-P-00619"]
 alter: 44
 viertel: []
 organisation: []
-rolle: "Kantorin"
+rolle: "Kantorin an der Marienkirche; Kantorin"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Musikszene_der_Lundharde", "Vereinsbuch_der_Lundharde", "Gemeindebuch_der_Lundharde", "Stadtbuch_Reetum"]
+quelle: ["Gemeindebuch_der_Lundharde", "Musikszene_der_Lundharde", "Vereinsbuch_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Susanne Klang
@@ -18,17 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Kantorin
+44 Jahre · Kantorin an der Marienkirche · Kantorin
 
 ## Stichworte
 - leitet die Marienkantorei
-- Kantorin Susanne Klang (44) leitet weiterhin die Marienkantorei
 
 ## Verbunden mit
-- [[Marienkantorei]] · [[Fiona Vosshage]]
+- [[Marienkantorei]]
 
 ## Fundstellen
+- [[Gemeindebuch_der_Lundharde#Marienkirche, Reetum]]
 - [[Musikszene_der_Lundharde#Marienkantorei]]
 - [[Vereinsbuch_der_Lundharde#Marienkantorei]]
-- [[Gemeindebuch_der_Lundharde#05 · Marienkirche (Reetum) und die Außenstelle Nesborg]]
 - [[Stadtbuch_Reetum#Vereine]]

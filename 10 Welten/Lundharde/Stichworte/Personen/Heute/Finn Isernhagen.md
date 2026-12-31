@@ -7,7 +7,7 @@ aliases: ["LU-P-00618"]
 alter: 27
 viertel: []
 organisation: []
-rolle: "Organist: Finn Isernhagen (27) — spielt sonntags auch mal ein modernes Arrangeme"
+rolle: "Organist an der Marienkirche"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-27 Jahre
+27 Jahre · Organist an der Marienkirche
 
 ## Stichworte
-- Organist: Finn Isernhagen (27) — spielt sonntags auch mal ein modernes Arrangement statt nur Choräle
+- spielt sonntags auch mal ein modernes Arrangement statt nur Choräle
 
 ## Verbunden mit
-- [[Fiona Vosshage]]
+- 
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#05 · Marienkirche (Reetum) und die Außenstelle Nesborg]]
+- [[Gemeindebuch_der_Lundharde#Marienkirche, Reetum]]

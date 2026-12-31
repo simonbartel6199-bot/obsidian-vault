@@ -27,3 +27,4 @@ Standort: im Ring um den Dorfplatz · Adresse: Dorfplatz 1 bis 14
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-11 · Die vierzehn Hallenhäuser · E]]
 - [[Dorfbuch_Osterlund#Die Hallenhäuser]]
+- [[Gemeindebuch_der_Lundharde#Osterlund und Holtum]]

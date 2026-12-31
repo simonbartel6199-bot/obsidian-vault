@@ -7,7 +7,7 @@ aliases: ["LU-P-00641"]
 alter: 66
 viertel: []
 organisation: []
-rolle: "Älteste: Sietske Harbers (66)"
+rolle: "Älteste der Kirche Bakendorp"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]
@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-66 Jahre
+66 Jahre · Älteste der Kirche Bakendorp
 
 ## Stichworte
-- Älteste: Sietske Harbers (66)
 
 ## Verbunden mit
-- 
+- [[Kirche Bakendorp]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#11 · Bakendorp]]
+- [[Gemeindebuch_der_Lundharde#Bakendorp]]
