@@ -2795,7 +2795,7 @@
 "LU-F-00120": {
 "art": "fest",
 "f": {
-"wann": "Passionszeit"
+"wann": "Beweglich, Palmsonntag"
 },
 "name": "Passionskonzert der Marienkantorei"
 },
@@ -19192,7 +19192,7 @@
 "LU-T-00006": {
 "art": "termin",
 "f": {
-"ort": "wechselnde Wohnzimmer",
+"ort": "Lesesaal der Stadtbibliothek",
 "regel": "Jeden zweiten Donnerstag"
 },
 "name": "Buchclub"
@@ -19641,7 +19641,7 @@
 "art": "termin",
 "f": {
 "ort": "Marienkirche",
-"regel": "Passionszeit"
+"regel": "Beweglich, Palmsonntag"
 },
 "name": "Passionskonzert der Marienkantorei"
 },
