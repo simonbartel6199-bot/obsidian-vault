@@ -3,6 +3,7 @@
 Gezählt wird in Feldern zu 5 Grad wie bei den Aufgängen: Feld 0 = Mitte der Logenseite mit dem Hauptportal, 36 = Mitte der Videowand.
 """
 import math, random, sys
+import dach
 import schmuck
 
 PI = math.pi
@@ -13,10 +14,11 @@ TORE = (0, 9, 18, 27, 36, 45, 54, 63)     # Mitte jedes Tors, je drei Felder bre
 GEBAELK = (26.6, 28.9)              # Gebälk zwischen den beiden Steingeschossen
 NISCHE = (8.3, 22.0)                # Hauptportal: Radius der Halbkuppel, Höhe des Ansatzes
 LEISTE = 3.0                        # Höhe der LED-Leisten
-ZACKEN = (20, 10, 10.2, 5.0)        # Muster: Grad steigend, Grad fallend, Hub, Abstand der drei Leisten
+ZACKEN = (20, 10, 12.4, 5.8)        # Muster: Grad steigend, Grad fallend, Hub, Abstand der drei Leisten
 WC_INSEL = (27.6, 40.6)             # Toiletten unter der Tribüne: Tiefe von, bis
 FARBEN = dict(stein=(.90, .86, .77), steindunkel=(.74, .68, .57), holz=(.74, .60, .43), licht=(1, .95, .84), lichtwarm=(1, .87, .66), leibung=(.74, .68, .57), bronze=(.27, .24, .18), leiste1=(.16, .89, .60), leiste2=(.96, .98, 1), leiste3=(1, .78, .20), moebel=(.42, .30, .21), polster=(.24, .45, .39), gruenpflanze=(.29, .47, .24), gold=(.86, .68, .26),
               r_essen=(.86, .50, .22), r_trinken=(.60, .20, .24), r_laden=(.20, .42, .66), r_fan=(.16, .44, .34), r_museum=(.50, .34, .60), r_sport=(.86, .72, .22), r_wc=(.36, .62, .66), r_dienst=(.55, .57, .60), r_kinder=(.90, .46, .56), r_sitz=(.70, .66, .52))
+FARBEN.update(dach.FARBEN)
 ART = dict(restaurant="essen", imbiss="essen", cafe="essen", bar="trinken", laden="laden", fanshop="fan", museum="museum", fitness="sport", wc="wc", dienst="dienst", kinder="kinder", sitz="sitz")
 GRUPPEN = (("essen", "Restaurants, Cafés, Imbisse"), ("trinken", "Bars"), ("fan", "Fanshops"), ("laden", "Shops"), ("museum", "Museum"), ("sport", "Fitnessstudio"), ("kinder", "Kinderland"), ("wc", "Toiletten"), ("dienst", "Service"), ("sitz", "Sitzbereiche"))
 
@@ -56,8 +58,8 @@ RAEUME = belegung(); INSELRADIUS = {}; BODEN = dict(essen="holz", trinken="holz"
 
 
 def bauen(S):
-    global viereck, streifen, stab, quader, am_kreis, feld, G, EBENE, TOP
-    viereck, streifen, stab, quader, am_kreis, feld, G, EBENE, TOP = S.viereck, S.streifen, S.stab, S.quader, S.am_kreis, S.feld, S.GELAENDE, S.EBENE, S.TOP
+    global viereck, streifen, stab, quader, am_kreis, feld, G, EBENE, TOP, RAND
+    viereck, streifen, stab, quader, am_kreis, feld, G, EBENE, TOP = S.viereck, S.streifen, S.stab, S.quader, S.am_kreis, S.feld, S.GELAENDE, S.EBENE, S.TOP; RAND = TOP + dach.ERHOEHT
     fassade_unten(); portal(); schmuck.bauen(sys.modules[__name__], stab); fassade_oben(); tragwerk(S); inseln(S)
     for e, l in enumerate(RAEUME):
         for r in l: raum(e, *r)
@@ -141,17 +143,15 @@ def portal():
 
 def leisten(nr, t):
     """Mitte einer LED-Leiste beim Winkel t in Grad: steigt lang, fällt kurz."""
-    auf, ab, hub, abstand = ZACKEN; x = (t + 10) % (auf + ab); m = ((G + TOP) / 2 + TOP) / 2; return m + (nr - 1) * abstand + hub * ((x / auf if x < auf else 1 - (x - auf) / ab) - .5)
+    auf, ab, hub, abstand = ZACKEN; x = (t + 10) % (auf + ab); m = ((G + TOP) / 2 + RAND) / 2; return m + (nr - 1) * abstand + hub * ((x / auf if x < auf else 1 - (x - auf) / ab) - .5)
 
 
 def fassade_oben():
     """Obere Hälfte ganz aus Glas, davor drei breite LED-Leisten im Zickzack rund um das Stadion."""
-    y0, y1, r = (G + TOP) / 2, TOP - .5, FASSADE - .2; ring("glas", (r, y0), (r, y1))
+    y0, y1, r = (G + TOP) / 2, RAND - .5, FASSADE - .2; ring("glas", (r, y0), (r, y1))
     for i in range(288): t = math.radians(i * 1.25); viereck("metall", pol(t, r, y0), pol(t, r + .22, y0), pol(t, r + .22, y1), pol(t, r, y1))
-    for y in (40.4, 50.3, 54.6): ring("metall", (r + .03, y - .07), (r + .03, y + .07))
-    ring("metall", (r + .02, EBENE[2] - .6), (r + .02, EBENE[2])); ring("stein", (FASSADE + .3, y1), (FASSADE + .3, TOP)); ring("stein", (FASSADE + .3, TOP), (FASSADE - 1, TOP)); ring("stein", (FASSADE + .3, y1), (r, y1))
-    ring("glas", (S_KREIS + .4, TOP - .06), (FASSADE - 1, TOP - .06))
-    for i in range(144): t = math.radians(2.5 * i + 1.25); viereck("metall", *(pol(t + s * .0007, q, TOP - .04) for s, q in ((-1, S_KREIS + .4), (1, S_KREIS + .4), (1, FASSADE - 1), (-1, FASSADE - 1))))
+    for y in (40.4, 50.3, 54.6, 58.7): ring("metall", (r + .03, y - .07), (r + .03, y + .07))
+    ring("metall", (r + .02, EBENE[2] - .6), (r + .02, EBENE[2])); ring("stein", (FASSADE + .3, y1), (FASSADE + .3, RAND)); ring("stein", (FASSADE + .3, RAND), (FASSADE - 1, RAND)); ring("stein", (FASSADE + .3, y1), (r, y1))
     lo, hi = y0 + .15, y1 - .1
     for nr in range(3):
         for i in range(720):
@@ -168,7 +168,7 @@ def tragwerk(S):
         t = feld(k + .5); mitte = k in (71, 0)
         for y in EBENE[1:]: stab("rahmen", pol(t, S_KREIS + .6, y - .9), pol(t, 127.6 if mitte and y < 30 else FASSADE - 1.2, y - .9), .6, .8)
         if not mitte: stab("rahmen", pol(t, LADEN[0] - .3, G), pol(t, LADEN[0] - .3, TOP - .3), .7, .7)
-        stab("rahmen", pol(t, S_KREIS + .5, TOP - .45), pol(t, FASSADE - .6, TOP - .45), .4, .6)
+        stab("rahmen", pol(t, S_KREIS + .5, TOP - .45), pol(t, FASSADE - .4, TOP - .45), .4, .6); stab("rahmen", pol(t, FASSADE - .6, TOP - 23), pol(t, FASSADE - .6, RAND), .35, .5)
     for y in EBENE[1:]: ring("licht", (125.9, y - .52), (126.6, y - .52), von=4 if y < 30 else 0, bis=356 if y < 30 else 360, schritt=2)
 
 
@@ -289,7 +289,7 @@ def pruefen(S, ok, z):
     r1 = S.TREPPE_R; r.append(ok(LADEN[0] - .65 - r1 >= 2.4, f"Umlauf zwischen Treppen und Läden {LADEN[0] - .65 - r1:.2f} m, sonst {LADEN[0] - .65 - S_KREIS - .4:.2f} m; Umläufe insgesamt {FASSADE - S_KREIS - 2.6:.1f} m tiefer"))
     for nr, l in enumerate(RAEUME):
         f = [k % 72 for _, _, a, n in l for k in range(a, a + n)]; r.append(ok(len(f) == len(set(f)) and not (nr == 0 and any(tor(k) is not None for k in f)), f"Umlauf {nr + 1}: {len(l)} Räume auf {len(f)} von 72 Feldern, keine Überschneidung"))
-    y = (G + TOP) / 2; r.append(ok(NISCHE[0] + NISCHE[1] + .9 < y - 1.5, f"Stein bis {y - G:.1f} m, Glas darüber {TOP - y:.1f} m; Portalbogen {2 * NISCHE[0]:.1f} m breit, {NISCHE[0] + NISCHE[1] - G:.1f} m hoch"))
+    y = (G + TOP) / 2; r.append(ok(NISCHE[0] + NISCHE[1] + .9 < y - 1.5, f"Stein bis {y - G:.1f} m, Glas darüber {RAND - y:.1f} m bis zum erhöhten Rand; Portalbogen {2 * NISCHE[0]:.1f} m breit, {NISCHE[0] + NISCHE[1] - G:.1f} m hoch"))
     return all(r)
 
 
