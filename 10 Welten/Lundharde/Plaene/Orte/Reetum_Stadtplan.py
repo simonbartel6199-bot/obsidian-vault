@@ -945,7 +945,7 @@ p.text(511.0, 539.0, 'Speicherviertel', font_size=15, font_weight='bold', text_a
 p.linienzug([(161.6, 339.3), (329.4, 349.1)], fill='none', stroke=P["braun_dunkel7"], stroke_width=9, stroke_linecap='round')
 p.linienzug([(161.6, 339.3), (329.4, 349.1)], fill='none', stroke=P["braun10"], stroke_width=5.4, stroke_linecap='round')
 p.rechteck(144.6, 301.3, 34, 21, rx=3, fill=P["ocker2"], stroke=P["grau_dunkel2"], stroke_width=2)
-p.text(161.6, 316.3, 'B 540', font_size=13, font_weight='bold', text_anchor='middle', fill=P["grau_dunkel2"])
+p.text(161.6, 316.3, 'B 1', font_size=13, font_weight='bold', text_anchor='middle', fill=P["grau_dunkel2"])
 p.rechteck(144.6, 353.3, 34, 21, rx=4, fill=P["blau_dunkel5"], stroke=P["weiss"], stroke_width=2)
 p.text(161.6, 368.3, 'A 32', font_size=13, font_weight='bold', text_anchor='middle', fill=P["weiss"])
 p.linienzug([(271.2, 1043.4), (350.6, 928.2)], fill='none', stroke=P["braun11"], stroke_width=6.5, stroke_linecap='round')

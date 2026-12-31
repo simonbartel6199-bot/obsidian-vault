@@ -930,7 +930,7 @@ p.linienzug([(916.0, 636.0), (850.0, 668.0), (750.5, 716.7)], fill='none', strok
 p.linienzug([(785.3, 9.2), (803.3, 153.2), (713.3, 225.2)], fill='none', stroke=P["grau_dunkel"], stroke_width=9, stroke_linecap='round', stroke_linejoin='round')
 p.linienzug([(785.3, 9.2), (803.3, 153.2), (713.3, 225.2)], fill='none', stroke=P["weiss"], stroke_width=5, stroke_linecap='round', stroke_linejoin='round')
 p.rechteck(819.0, 893.0, 34, 21, rx=3, fill=P["ocker"], stroke=P["grau_dunkel"], stroke_width=2)
-p.text(836.0, 908.0, 'B 540', font_size=13, font_weight='bold', text_anchor='middle', fill=P["grau_dunkel"])
+p.text(836.0, 908.0, 'B 1', font_size=13, font_weight='bold', text_anchor='middle', fill=P["grau_dunkel"])
 p.rechteck(794.0, 293.0, 34, 21, rx=4, fill=P["blau_dunkel"], stroke=P["weiss"], stroke_width=2)
 p.text(811.0, 308.0, 'A 34', font_size=13, font_weight='bold', text_anchor='middle', fill=P["weiss"])
 p.text(912.0, 624.0, 'Landstraße', font_size=11, font_weight='bold', text_anchor='middle', fill='none', stroke=P["weiss"], stroke_width=3.2)

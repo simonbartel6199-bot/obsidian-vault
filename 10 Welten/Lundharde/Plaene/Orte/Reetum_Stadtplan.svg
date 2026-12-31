@@ -167,7 +167,7 @@
 <path d="M161.6,339.3 L329.4,349.1" fill="none" stroke="#7a3d00" stroke-width="9" stroke-linecap="round"/>
 <path d="M161.6,339.3 L329.4,349.1" fill="none" stroke="#ff9c1a" stroke-width="5.4" stroke-linecap="round"/>
 <rect x="144.6" y="301.3" width="34" height="21" rx="3" fill="#ffdd00" stroke="#1a1a1a" stroke-width="2"/>
-<text x="161.6" y="316.3" font-size="13" font-weight="bold" text-anchor="middle" fill="#1a1a1a">B 540</text>
+<text x="161.6" y="316.3" font-size="13" font-weight="bold" text-anchor="middle" fill="#1a1a1a">B 1</text>
 <rect x="144.6" y="353.3" width="34" height="21" rx="4" fill="#12327f" stroke="#ffffff" stroke-width="2"/>
 <text x="161.6" y="368.3" font-size="13" font-weight="bold" text-anchor="middle" fill="#ffffff">A 32</text>
 <path d="M271.2,1043.4 L350.6,928.2" fill="none" stroke="#7d6a45" stroke-width="6.5" stroke-linecap="round"/>

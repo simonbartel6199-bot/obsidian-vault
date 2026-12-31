@@ -98,7 +98,6 @@ Die Namen folgen dem Sprachraum zwischen Niedersachsen, Nordfriesland und dem d�
 
 - **Autobahnen**: **A 32** endet bei Reetum, **A 34** endet bei Nesborg
 - **Bundesstraße B 1**: verbindet das A-32-Ende, Reetum, Frederikskoog und Nesborg, Nordast nach Norderhavn
-- **Bundesstraße B 540**: Reetum–Norderhavn
 - **Anschlussstelle Nesborg-Ost**: A 34 und L 9
 - **Landstraßen**: **L 1** bis **L 12** gehen durch, die **K-Straßen** erschließen das Land dazwischen: K 1xx Südwesten, 2xx Nordwesten, 3xx Nordosten, 4xx Osten, 5xx Südosten. Verlauf und Länge stehen im [[Strassenregister_Lundharde|Straßenregister]], die Karte dazu: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Kreis_Strassen.svg|Gesamtkarte, Straßen und Bahn im Kreis]]
 - **Bahn**: Hauptstrecke entlang der Lehne nach Reetum, zweite Hauptstrecke Reetum–Nesborg nördlich um den See, Regionalstrecken zu den Dörfern und nach Norderhavn

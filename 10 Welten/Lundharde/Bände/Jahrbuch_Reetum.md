@@ -26,7 +26,7 @@ Ganzjährig, ohne Datum.
 | **Buchclub** | **jeden zweiten Donnerstag** | wechselnde Wohnzimmer; ohne Rechtsform |
 | **Ratssitzung** | **letzter Dienstag im Monat**, außer Juli und August | Rathaus, Ratssaal; öffentlich |
 | **Bürgersprechstunde des Bürgermeisters** | **erster Donnerstag im Monat**, 16 bis 18 Uhr | Rathaus; Moritz Bernstein, ohne Anmeldung |
-| **Übungsdienste der vier Löschzüge** | **jeder Zug wöchentlich** | Feuerwache; Zug 1 montags, Zug 2 dienstags, Zug 3 donnerstags, Zug 4 freitags |
+| **Übungsdienste der vier Löschzüge** | **jeder Zug wöchentlich** | Feuerwache; Zug 1 montags, Zug 2 dienstags, Zug 3 mittwochs, Zug 4 donnerstags |
 | **Sonderzug-Übungen** | **1. und 2. Samstag im Monat** | Reetum und Umgebung; 1. Samstag Gefahrstoffzug und Wasserrettungszug, 2. Samstag TH-Zug und Waldbrandzug — getrennt, damit kein AB oder Fahrzeug doppelt gebraucht wird. Für ergänzende Löschgruppen steht der ganze Kreis zur Verfügung |
 | **Übungsdienste des THW Kreisverbands** | **mittwochs, alle zwei Wochen**; einmal im Monat samstags die Großübung | Unterkunft südlich von Reetum |
 | **Ausfahrten der Hochschulschiffe** | unregelmäßig, März bis November | Wissenschaftshafen; Studierende und Forschende |

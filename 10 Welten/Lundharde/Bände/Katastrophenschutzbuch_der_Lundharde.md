@@ -84,7 +84,7 @@ dokumentart: kanon
 
 ### Die Lage im Straßennetz
 
-**Kurze Wege in beide Richtungen** — zur Küste über die **B 540**, ins Bergland über die Landstraße, die dem Flusslauf der Lehne folgt.
+**Kurze Wege in beide Richtungen** — zur Küste über die **B 1**, ins Bergland über die Landstraße, die dem Flusslauf der Lehne folgt.
 
 ### Der Bau
 

@@ -45,7 +45,7 @@ P = {
     "dunkelblau_see": "#14509b",  # Dunkelblau: See und Flüsse
     "braun_gestrichelt": "#7a5326",  # Braun gestrichelt: Wirtschaftswege
     "braun_dunkel2": "#7a3d00",
-    "orange_schild": "#ff9c1a",  # Orange mit Schild: Bundesstraße B 540
+    "orange_schild": "#ff9c1a",  # Orange mit Schild: Bundesstraße B 1
     "blau_schild": "#12327f",  # Blau mit Schild: Autobahn A 32 und A 34
     "braun_dunkel3": "#33240f",
     "rot_orte": "#d20000",  # Rot: Orte und Städte
@@ -4703,9 +4703,9 @@ p.text(1131.0, 328.0, 'Gelb: Sandstrand', font_size=12.5, fill=P["schwarz"], tex
 p.rechteck(1095, 340, 26, 14, fill=P["blau_schild"], stroke=P["weiss"])
 p.text(1131.0, 351.0, 'Blau mit Schild: Autobahn A 32 und A 34', font_size=12.5, fill=P["schwarz"], text_anchor='start')
 
-# Orange mit Schild: Bundesstraße B 540
+# Orange mit Schild: Bundesstraße B 1
 p.rechteck(1095, 363, 26, 14, fill=P["orange_schild"], stroke=P["braun_dunkel2"])
-p.text(1131.0, 374.0, 'Orange mit Schild: Bundesstraße B 540', font_size=12.5, fill=P["schwarz"], text_anchor='start')
+p.text(1131.0, 374.0, 'Orange mit Schild: Bundesstraße B 1', font_size=12.5, fill=P["schwarz"], text_anchor='start')
 
 # Schwarz-weiß: Bahnstrecke, breit =
 p.rechteck(1095, 386, 26, 14, fill=P["schwarz_weiss"])

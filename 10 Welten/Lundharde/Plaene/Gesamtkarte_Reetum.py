@@ -392,8 +392,8 @@ fl(A((15640, 25950), (16010, 25925), (16025, 26060), (15640, 26084)), "#bcd09a",
 fl(A((15655, 26015), (15740, 26010), (15744, 26058), (15658, 26064)), "#cfc9b8", "Parkplatz des Klinikums", P["grau2"], .6)
 fl(np.vstack([A((18643, 25614), (18960, 25213), (19048, 24803), (18970, 24463)), A((19040, 24470), (19090, 24560), (19128, 24800), (19040, 25220), (18725, 25640))]), "#d6d0bf", "Promenade und Kai an der Hafenstraße, Granitplatten", P["grau2"], .8)
 # --- Fernstraßen, Bahn ---
-FERN = [(A((15000, 23410), (15560, 23334)), 21, "#7fa3cc", "Autobahn A 32, Ende bei Reetum"), (A((15560, 23334), (16712, 23402)), 8, "#ffc36a", "Zufahrt der B 540 zur Mühlenstraße"),
-        (A((15560, 23334), (15600, 22980), (15700, 22500), (15850, 22000)), 8, "#ffc36a", "B 540 nach Norderhavn"), (A((15560, 23334), (15400, 24200), (15290, 25300), (15290, 26500), (15400, 27120), (15850, 27420), (16400, 27490), (16620, 27900)), 8, "#ffc36a", "Bundesstraße nach Süden, Lage an den Stadtplan angepasst"),
+FERN = [(A((15000, 23410), (15560, 23334)), 21, "#7fa3cc", "Autobahn A 32, Ende bei Reetum"), (A((15560, 23334), (16712, 23402)), 8, "#ffc36a", "Zufahrt der B 1 zur Mühlenstraße"),
+        (A((15560, 23334), (15600, 22980), (15700, 22500), (15850, 22000)), 8, "#ffc36a", "B 1 nach Norderhavn"), (A((15560, 23334), (15400, 24200), (15290, 25300), (15290, 26500), (15400, 27120), (15850, 27420), (16400, 27490), (16620, 27900)), 8, "#ffc36a", "Bundesstraße nach Süden, Lage an den Stadtplan angepasst"),
         (A((16891, 26787), (16429, 27443), (16400, 27490), (16202, 27640), (15900, 27800)), 6.5, "#ffe9a8", "Landstraße, mündet in die Speicherstraße"), (S["Am Hospital"]["p"], 6, "#f3ecd8", "Am Hospital 6 m"),
         (np.vstack([S["Bahnhofsvorplatz"]["p"][:2], [(16420, 26520)]]), 6.5, "#f3ecd8", "Bahnhofszufahrt, mündet in die Müllerstraße"), (A((16430, 26530), (16480, 26640), (16680, 26880), (16800, 26915)), 6.5, "#f3ecd8", "Verbindung Bahnhofsvorplatz – Landstraße"),
         (A((15600, 22960), (15400, 22935)), 6, "#f3ecd8", "Zufahrt Versorgungsbetrieb"), (A((17590, 23322), (17500, 23232), (17385, 23140), (17310, 23000), (17256, 22928)), 5, "#f3ecd8", "Weg vom Nordertor zum Friedhof"),
@@ -412,7 +412,7 @@ zug(A((15000, 23410), (15560, 23334)), P["papier"], 1.5, "Mittelstreifen A 32")
 def bruecke(p, br, f, k):                                    # Abschnitte über dem Wasser als Brücke
     s = [x for x in np.arange(0, lang(p), 4.) if innen(bei(p, x)[0], WASSER)]
     if s: q = stueck(p, min(s)-14, max(s)+14); zug(q, P["kontur"], br+7, k); zug(q, "#cfc7b4", br+5); zug(q, f, br)
-bruecke(FERN[2][0], 8, "#ffc36a", "Straßenbrücke der B 540"); bruecke(TR, 6, "#b5ada0", "Eisenbahnbrücke nach Nesborg"); bruecke(A((16249, 22484), (15871, 21917)), 5, "#b5ada0", "Eisenbahnbrücke nach Langby")
+bruecke(FERN[2][0], 8, "#ffc36a", "Straßenbrücke der B 1"); bruecke(TR, 6, "#b5ada0", "Eisenbahnbrücke nach Nesborg"); bruecke(A((16249, 22484), (15871, 21917)), 5, "#b5ada0", "Eisenbahnbrücke nach Langby")
 for p in (TR, NK, SK_): zug(p, P["schwarz"], 5.4); zug(p, "#d8d2c2", 3.6); zug(p, "#b5ada0", 2.6)
 zug(A((16249, 22484), (15871, 21917)), P["schwarz"], 1.6)
 # Kopfbahnhof: sechs Gleise, drei Mittelbahnsteige, Halle 140 m
@@ -622,7 +622,7 @@ for q, s, g in ((MM+A(24, -20), "Markt", 13), (A(18079, 25903), "Marienkirche", 
                 (A(15735, 25985), "Klinikum Reetum", 15), (FM.mean(0)+A(46, 6), "Fischmarkt", 9), (ds+A(-30, -56), "Lokschuppen", 11), (GSP.mean(0)+A(8, 24), "Güterschuppen", 10), (A(16399, 25972), "Nissentor", 11), (A(17405, 26950), "Boysentor", 11), (A(17600, 23312), "Nordertor", 11), (A(19075, 25172), "Kaipforte (abgegangen)", 8), (HHF.mean(0), "Hühnerhof", 8), (GMS.mean(0), "Sportplatz", 8), (A(17925, 23410), "Fähranleger", 11), (A(18915, 24290), "Hochschule für Ozeanografie", 9)):
     if s: txt(q, s, g, fett=True)
 for q, s in ((A(17330, 23900), "NORDHÖRN"), (A(16960, 25830), "MÜHLENVIERTEL"), (A(17830, 26180), "MARKTVIERTEL"), (A(17790, 24640), "SPEICHERVIERTEL"), (A(18640, 24880), "KAIVIERTEL")): w(f'<text x="{q[0]}" y="{q[1]}" font-size="78" letter-spacing="10" text-anchor="middle" fill="{P["fachwerk"]}" fill-opacity=".34" font-weight="bold">{s}</text>')
-for q, s, g, a_ in ((A(19000, 23200), "Lundsee", 120, 0), (A(15280, 23368), "A 32", 26, -8), (A(16205, 24780), "K 215 nach Langby", 16, 64), (A(16150, 23352), "B 540", 22, 3), (A(15655, 22700), "B 540 nach Norderhavn", 16, -80), (A(15278, 25700), "nach Süden", 16, -90), (A(16650, 27100), "Landstraße", 16, -55), (A(15620, 24480), "Umgehungsgleis", 15, -78), (A(16130, 22330), "nach Langby", 14, 56), (A(16640, 22260), "nach Nesborg", 14, -59), (A(17850, 27300), "Lundsee", 60, -60)):
+for q, s, g, a_ in ((A(19000, 23200), "Lundsee", 120, 0), (A(15280, 23368), "A 32", 26, -8), (A(16205, 24780), "K 215 nach Langby", 16, 64), (A(16150, 23352), "B 1", 22, 3), (A(15655, 22700), "B 1 nach Norderhavn", 16, -80), (A(15278, 25700), "nach Süden", 16, -90), (A(16650, 27100), "Landstraße", 16, -55), (A(15620, 24480), "Umgehungsgleis", 15, -78), (A(16130, 22330), "nach Langby", 14, 56), (A(16640, 22260), "nach Nesborg", 14, -59), (A(17850, 27300), "Lundsee", 60, -60)):
     txt(q, s, g, a_, "#e6f0f7" if s == "Lundsee" else None, kursiv=True, halo=s != "Lundsee")
 txt(A(15130, 22190), "Reetum", 120, fett=True, anker="start"); txt(A(15135, 22245), "40.000 Einwohner · 7,58 km²", 34, anker="start")
 ende()

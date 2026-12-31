@@ -24,7 +24,7 @@ Der Name: THW Kreisverband Lundharde — er trägt den Namen des Kreises, nicht 
 - Der Übungsrhythmus: Mittwochs, alle zwei Wochen — der reguläre Dienstabend, fachgruppenweise oder gemischt, je nach Ausbildungsstand
 - Der Standort: Südlich von Reetum, an der Straße zum Bergland, auf einer der letzten Erhebungen vor der Ebene — Geestrücken, kein Marschboden
 - Warum genau dort: Der einzige Punkt unter allen Kreiseinrichtungen, der bewusst nicht am Wasser liegt — Feuerwache, Landratsamt und Klinikum sitzen alle stadtnah und wassernah, das THW wählt den einzigen trockenen, erhöhten Punkt in Reichweite
-- Die Lage im Straßennetz: Kurze Wege in beide Richtungen — zur Küste über die B 540, ins Bergland über die Landstraße, die dem Flusslauf der Lehne folgt
+- Die Lage im Straßennetz: Kurze Wege in beide Richtungen — zur Küste über die B 1, ins Bergland über die Landstraße, die dem Flusslauf der Lehne folgt
 - Der Bau: Zweckbau mit großer Fahrzeughalle für die zwanzig Fahrzeuge und Anhänger, Werkstatt, Lager für die Fachgruppenausstattung, Schulungsräume, Stabsraum
 - Das Gelände: Genug Platz für Übungsflächen — Trümmerfeld, Wasserbecken zum Üben mit dem MzAB, eine kleine Rampe
 - Der Fuhrpark: 20 Fahrzeuge, alle Baujahre 2011–2026
