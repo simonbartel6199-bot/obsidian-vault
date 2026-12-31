@@ -5,8 +5,6 @@ dokumentart: kanon
 
 **Zweck:** der Band über die Vereine im Kreis: was sie tun, wer sie führt, wo und wann man sich trifft. Chöre und Bands stehen in der [[Musikszene_der_Lundharde|Musikszene]], der Kunstverein in der [[Bildende_Kunst_der_Lundharde|Bildenden Kunst]], die Feste mit Datum in den Jahrbüchern und im [[Kreisterminkalender_der_Lundharde|Kreisterminkalender]].
 
-**Kennzeichnung:** *(offen)* für Ungeklärtes.
-
 **Gliederung:** 1 Überblick · 2 Reetum · 3 Nesborg · 4 Frederikskoog · 5 Langby · 6 Sandhörn · 7 Bakendorp · 8 Holtum und Osterlund · 9 Kreisweite Vereine · 10 Was quer liegt · 11 Eine Woche im Vereinsheim
 
 ---
@@ -582,12 +580,13 @@ Träger ist die Kirchengemeinde St. Laurentius. Die Gruppe begleitet Sterbende d
 
 | Feld | Angabe |
 |---|---|
-| **Mitglieder** | *(offen)* |
+| **Mitglieder** | 180 |
 | **Sitz** | bei der Feuerwache (N-13) |
 
 - **Miriam Dietz (44), Vorsitzende des Feuerwehrvereins Nesborg**
 
 Er kümmert sich um Feste und Bewirtung und unterstützt die Jugendfeuerwehr.
+
 ---
 
 ## 4 · Frederikskoog
@@ -661,6 +660,7 @@ Mennoniten haben keine Landeskirche, die Gebäude unterhält. Deshalb trägt der
 | **Sitz** | Feuerwache an der Ostergracht (K-17) |
 
 - **Cornelis Jonker (55), Vorsitzender des Feuerwehrvereins Frederikskoog** — war früher Wehrführer, hat das Amt abgegeben und den Verein übernommen.
+
 ---
 
 ## 5 · Langby
@@ -702,6 +702,7 @@ Die Jugend spielt gemeinsam mit Frederikskoog, weil es sonst nicht reicht. Train
 | **Sitz** | Gerätehaus im Außendorf (K-37) |
 
 - **Katja Freese (43), Vorsitzende des Feuerwehrvereins Langby** — hat zwei Kinder in der Jugendfeuerwehr, kam über sie dazu und blieb.
+
 ---
 
 ## 6 · Sandhörn
@@ -750,6 +751,7 @@ Er macht die Feste, im Frühjahr die Strandsäuberung, das Adventsfeuer am Kai u
 | **Sitz** | Feuerwache an der Dorfstraße (K-24) |
 
 - **Georg Prien (61), Vorsitzender des Feuerwehrvereins Sandhörn** — war dreißig Jahre aktiv, fährt nicht mehr mit und macht die Kasse und das Feuerwehrfest.
+
 ---
 
 ## 7 · Bakendorp
@@ -785,6 +787,7 @@ Sie betreuen Salzwiesen, Dünen und die Bakenplate, zählen im Frühjahr und Her
 | **Sitz** | Feuerwehrhaus (K-29) |
 
 - **Nicole Duwe (39), Vorsitzende des Feuerwehrvereins Bakendorp** — ist Pensionswirtin und organisiert im Januar den Grünkohlabend, von dem der Verein lebt.
+
 ---
 
 ## 8 · Holtum und Osterlund
@@ -834,6 +837,7 @@ Mehr steht in der [[Bildende_Kunst_der_Lundharde|Bildenden Kunst]].
 - **Heiko Fink (58), Leiter der Blaskapelle Lundharde**
 
 Mehr steht in der [[Musikszene_der_Lundharde|Musikszene]].
+
 ---
 
 ## 10 · Was quer liegt

@@ -15,6 +15,7 @@ tags: [lundharde, stichwort, verein, entwurf]
 Er kümmert sich um Feste und Bewirtung und unterstützt die Jugendfeuerwehr
 
 ## Stichworte
+- Mitglieder: 180
 - Sitz: bei der Feuerwache (N-13)
 - Miriam Dietz (44), Vorsitzende des Feuerwehrvereins Nesborg
 
