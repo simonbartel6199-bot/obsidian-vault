@@ -1,0 +1,81 @@
+---
+typ: idee
+dokumentart: arbeit
+art: Landschaft
+stimmung: []
+passt_zu:
+buendel:
+status: offen
+verwendet_in:
+tags: [idee]
+---
+# Idee Karte Bergsee
+
+## Idee
+„Ich hab ne Idee für ne Karte. Wir bauen sie als 3D Modell und als 1:1 Vektorgrafik mit Pythonskript.
+Sie soll länglich sein. In der Mitte soll ein See mit natürlichem Rand sein, also nicht gerade und nicht zu kurvig. Schau dir dafür verschiedene Seen als Beispiel an.
+Der See soll am nördlichen Ende direkt am Ufer von Bergen umgeben sein, die nach Süden hin sanfter werden und ein Tal bilden. Am südlichen Ende des Sees soll im Halbkreis direkt am See eine Stadt für ca. 50.000 Einwohner sein, die bekommt erstmal nur Stadtgrenzen. Schau dir dafür echte Stadtgrenzen an. Die Berge im Norden sollen zwischen 1200 und 5000 Meter hoch sein. Auf dem See sollen kleinere und größere Inseln sein. Auf einer soll ein Dorf für etwa 2500 Einwohner sein. An der Ostseite des Sees am Übergang zum See soll ein Dorf für knapp 500 Leute sein. Auf der Westseite soll ein Dorf für 6000 Leute sein. Auch die erstmal nur als Grenze einzeichnen.“ (Simon, 31.12.2026)
+
+## Karte
+![[Karte Bergsee.svg]]
+
+| Was | Maß |
+|---|---|
+| Blatt | 36 × 60 km, Norden oben |
+| See | 103,7 km² Wasser, 25,8 km lang, bis 7 km breit, 9 Inseln von 3 bis 300 ha |
+| Berge im Norden | Gipfel von rund 1.800 bis 5.000 m |
+| Hügel im Süden | meist 850 bis 1.300 m, dazwischen das flache Tal |
+| Stadt, ca. 50.000 Einwohner | 23,0 km² |
+| Dorf Westufer, ca. 6.000 Einwohner | 9,0 km² |
+| Dorf Ostufer, knapp 500 Einwohner | 1,9 km² |
+| Inseldorf, ca. 2.500 Einwohner | 1,6 km², Süden der größten Insel (3,0 km²) |
+
+## Annahmen von Claude
+Das hat Simon nicht gesagt und kann sich jederzeit ändern:
+- Größe des Blatts und des Sees, Seespiegel auf 620 m. Die Berghöhen sind Höhen über dem Meer.
+- Flächen und genauer Verlauf der vier Ortsgrenzen, Zahl und Lage der Inseln.
+- Bäche und der Fluss, der aus dem See durch die Stadt nach Süden läuft. Sie folgen aus dem Gelände.
+- Wald, Wiese, Fels und Schnee in der 3D-Ansicht.
+
+## Vorbilder
+Der See: Uferlinien aus freien Höhendaten vermessen (Mapzen/AWS Terrain Tiles). Die Uferentwicklung ist die Uferlänge geteilt durch den Umfang eines Kreises mit gleicher Fläche; 1 wäre kreisrund.
+
+| See | Uferentwicklung |
+|---|---|
+| Thunersee | 1,8 |
+| **Karte Bergsee** | **1,8** |
+| Loch Lomond | 2,8 |
+| Lago Maggiore | 3,1 |
+| Wakatipu | 3,3 |
+| Lago di Como | 3,9 |
+| Te Anau | 4,5 |
+
+Von Loch Lomond stammt der Gedanke, dass der See im Norden schmal zwischen den Bergen liegt und die Inseln im breiten Süden.
+
+| Ort | Einwohner | Fläche | Quelle |
+|---|---|---|---|
+| Thun, liegt als Hufeisen um das Seeende | 44.163 | 21,6 km² | [swissstat](https://swissstat.ch/bern/thun) |
+| Biel | 57.462 | 21,2 km² | [swissstat](https://swissstat.ch/bern/biel-bienne) |
+| Ligerz | 508 | 1,8 km² | [swissstat](https://swissstat.ch/bern/ligerz) |
+| Spiez | 13.332 | 16,8 km² | [swissstat](https://swissstat.ch/bern) |
+| Insel Lindau | 2.858 | 0,52 km² | [Wikipedia](https://de.wikipedia.org/wiki/Lindau_(Insel)) |
+| Insel Reichenau | 3.570 | 4,3 km² | [Wikipedia](https://de.wikipedia.org/wiki/Reichenau_(Insel)) |
+
+Die Grenzverläufe dieser und weiterer Schweizer Gemeinden sind mit `swiss-maps` (Gemeindegrenzen des Bundesamts für Statistik) verglichen. Daher folgen die Ortsgrenzen gern Bächen und Graten und laufen zwischen den Grenzpunkten gerade.
+
+## Modell und Skript
+Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
+
+| Datei | Inhalt |
+|---|---|
+| `Karte Bergsee.svg` | die Karte, 1 Einheit = 1 m |
+| `Karte Bergsee.glb` | das 3D-Modell, 1 Einheit = 1 m |
+| `Karte Bergsee 3D.html` | die 3D-Ansicht für den Browser, braucht Internet |
+| `gelaende.py` | See, Inseln, Berge und Tal; alle Maße stehen oben |
+| `karte.py` | Ortsgrenzen, Karte, Modell und Ansicht; die Orte stehen oben in `ORTE` |
+| `ansicht_vorlage.html` | Vorlage für die 3D-Ansicht |
+
+**Ändern.** Zahl oben in `gelaende.py` oder `karte.py` ändern, dann `python3 karte.py` ausführen. Das dauert rund eine halbe Minute und baut Karte, Modell und Ansicht aus denselben Daten neu.
+
+## Offene Fragen
+- Wie heißen der See, die Stadt und die drei Dörfer?

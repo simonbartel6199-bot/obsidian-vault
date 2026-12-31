@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Karte Bergsee in 3D</title>
+<meta name="claude:search" content="3D-Landkarte eines erfundenen Bergsees zum Drehen: im Norden Hochgebirge bis 5000 Meter direkt am Ufer, nach Süden ein sanftes Tal, im See kleine und große Inseln. Eine Stadt und drei Dörfer sind als rote Ortsgrenzen eingezeichnet. Man springt zwischen Blickpunkten und schaltet Grenzen, Namen und Höhenlinien ein und aus.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+*{box-sizing:border-box}html,body{height:100%}
+:root{--l:calc(16px + env(safe-area-inset-left));--r:calc(16px + env(safe-area-inset-right));--o:calc(12px + env(safe-area-inset-top));--u:calc(12px + env(safe-area-inset-bottom))}
+body{margin:0;background:#b9d3e6;color:#1b2a33;color-scheme:light;font:16px/1.4 "Barlow",system-ui,sans-serif;overflow:hidden;-webkit-text-size-adjust:100%}
+#v{position:fixed;inset:0;touch-action:none}#v canvas{display:block}
+header{position:fixed;left:var(--l);top:var(--o);right:var(--r);pointer-events:none;width:fit-content;max-width:min(33em,calc(100% - 32px));background:rgba(250,252,250,.92);border-radius:8px;padding:9px 13px}
+h1{font-size:22px;line-height:1.1;margin:0 0 3px;font-weight:700}#t{margin:0}
+nav{position:fixed;left:0;right:0;bottom:0;padding:12px var(--r) var(--u) var(--l);display:flex;flex-wrap:wrap;gap:8px;touch-action:manipulation;pointer-events:none}nav>*{pointer-events:auto}
+nav button,nav label{box-shadow:0 1px 5px rgba(10,20,30,.4);font:600 16px/1 "Barlow",system-ui,sans-serif;min-height:48px;border:0;border-radius:6px;background:#fff;color:#1b2a33;cursor:pointer;flex:none}
+nav button{padding:0 14px}nav label{position:relative;display:block}nav label span{position:absolute;left:13px;top:7px;font-size:13px;color:#4c5a67;pointer-events:none}
+nav select{font:inherit;width:206px;height:48px;padding:19px 30px 4px 12px;border:0;border-radius:6px;color:inherit;cursor:pointer;-webkit-appearance:none;appearance:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231b2a33' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 11px center}
+nav button[aria-pressed=true]{background:#8a1216;color:#fff}
+button:focus-visible,select:focus-visible{outline:3px solid #f0a500;outline-offset:2px}
+#s{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#s div{position:absolute;left:0;top:0;white-space:nowrap;text-align:center;font-weight:600;font-size:14px;line-height:1.15;color:#fff;text-shadow:0 0 3px #10202a,0 0 3px #10202a,0 1px 5px #10202a;will-change:transform}
+#s .ort{font-size:17px;font-weight:700}#s small{display:block;font-size:13px;font-weight:600}
+@media(max-width:600px){#t{font-size:15px}nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;pointer-events:auto}nav::-webkit-scrollbar{display:none}}
+@media(max-height:520px){h1{font-size:18px}#t{font-size:14px}}
+</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap"></head><body>
+<div id="v"></div><div id="s" aria-hidden="true"></div>
+<header><h1>Karte Bergsee</h1><p id="t">Gelände wird geladen …</p></header>
+<nav><label><span>Blick</span><select id="blick"></select></label><button id="grenzen" aria-pressed="true">Grenzen</button><button id="namen" aria-pressed="true">Namen</button><button id="linien" aria-pressed="false">Höhenlinien</button></nav>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+{
+const F=@@DATEN@@;
+const $=i=>document.getElementById(i),txt=$('t'),zahl=n=>n.toLocaleString('de-DE'),ruhig=matchMedia('(prefers-reduced-motion:reduce)').matches;
+addEventListener('error',e=>{if(e.error)txt.textContent='Das hat nicht geklappt: '+e.message});
+// Kartenmaß x nach Osten, y nach Süden; in der Szene ist x Osten, z Süden, y die Höhe, 1 Einheit = 1 m
+const {nx,ny,dx}=F,B=(nx-1)*dx,L=(ny-1)*dx,paare=a=>{const o=[];for(let i=0;i<a.length;i+=2)o.push([a[i],a[i+1]]);return o};
+async function hoehen(){
+ const roh=Uint8Array.from(atob(F.h),c=>c.charCodeAt(0)),u=new Uint8Array(await new Response(new Blob([roh]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()),n=nx*ny,h=new Float32Array(n);
+ let zeile=0;for(let j=0;j<ny;j++){let v=0;for(let i=0;i<nx;i++){const k=j*nx+i,d=(u[k]|u[n+k]<<8)<<16>>16;if(!i){zeile+=d;v=zeile}else v+=d;h[k]=v/10}}return h}
+hoehen().then(H=>{
+const hoch=(x,y)=>{x=Math.min(nx-1.001,Math.max(0,x/dx));y=Math.min(ny-1.001,Math.max(0,y/dx));const i=x|0,j=y|0,a=x-i,b=y-j,k=j*nx+i;return a+b<1?H[k]+a*(H[k+1]-H[k])+b*(H[k+nx]-H[k]):H[k+nx+1]+(1-a)*(H[k+nx]-H[k+nx+1])+(1-b)*(H[k+1]-H[k+nx+1])},oben=(x,y)=>Math.max(F.see,hoch(x,y));
+const R=new THREE.WebGLRenderer({antialias:true,logarithmicDepthBuffer:false,powerPreference:'high-performance'});R.setPixelRatio(Math.min(2,devicePixelRatio));$('v').appendChild(R.domElement);R.domElement.addEventListener('webglcontextrestored',()=>location.reload());
+const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(45,1,20,260000),O=new THREE.OrbitControls(C,R.domElement);O.enableDamping=!ruhig;O.dampingFactor=.1;O.maxDistance=110000;O.minDistance=60;O.maxPolarAngle=1.62;O.screenSpacePanning=false;
+const sonne=new THREE.Vector3(-.62,.62,.42).normalize();
+// Schlagschatten der Berge einmal ausrechnen
+const licht=new Float32Array(nx*ny),wl=Math.hypot(sonne.x,sonne.z),sx=sonne.x/wl,sz=sonne.z/wl,st=sonne.y/wl;
+for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){let a=1,h0=H[j*nx+i];for(let s=1.5;s<60;s*=1.09){const x=i+sx*s,y=j+sz*s;if(x<0||y<0||x>nx-2||y>ny-2)break;const q=hoch(x*dx,y*dx)-h0-st*s*dx;if(q>0){a=Math.max(0,1-q/90);if(!a)break}}licht[j*nx+i]=a}
+// Maske: rot = Grenzlinie, grün = Ortsfläche, blau = Bach, dunkelblau = See
+const cv=document.createElement('canvas');cv.width=1800;cv.height=3000;const g=cv.getContext('2d'),m=cv.width/B;g.fillStyle='#000';g.fillRect(0,0,cv.width,cv.height);g.globalCompositeOperation='lighter';g.lineJoin=g.lineCap='round';
+const zug=(p,zu)=>{g.beginPath();p.forEach(([x,y],i)=>g[i?'lineTo':'moveTo'](x*m,y*m));if(zu)g.closePath()};
+g.globalCompositeOperation='source-over';zug(paare(F.ufer),1);g.fillStyle='#00004d';g.fill();g.strokeStyle='#00004d';g.lineWidth=5;g.stroke();g.strokeStyle='#00f';for(const [a,p] of F.baeche){zug(paare(p));g.lineWidth=Math.min(3.2,1.1+a**.5*.22);g.stroke()}zug(paare(F.fluss));g.lineWidth=4;g.stroke();
+g.globalCompositeOperation='lighter';for(const o of F.orte){const p=paare(o.poly);zug(p,1);g.fillStyle='#0f0';g.fill();g.strokeStyle='#f00';g.lineWidth=o.id=='stadt'?6:4;g.stroke()}
+const maske=new THREE.CanvasTexture(cv);maske.flipY=false;maske.anisotropy=8;
+const U={maske:{value:maske},sonne:{value:sonne},grenzen:{value:1},linien:{value:0},see:{value:F.see},zeit:{value:0},groesse:{value:new THREE.Vector2(B,L)},dunst:{value:new THREE.Color(0xc3d8e6)}};
+const RAUSCH=`float w(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x*7.13);}
+float r(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(w(i),w(i+vec2(1,0)),f.x),mix(w(i+vec2(0,1)),w(i+1.),f.x),f.y);}
+float fb(vec2 p){return .5*r(p)+.27*r(p*2.1+7.)+.15*r(p*4.3+3.)+.08*r(p*8.7+11.);}
+vec3 fern(vec3 c,vec3 P){float d=length(P-cameraPosition);return mix(c,dunst,(1.-exp(-pow(d/95000.,1.35)))*mix(.8,.22,smoothstep(8000.,45000.,cameraPosition.y)));}`;
+const gelaende=new THREE.ShaderMaterial({uniforms:U,extensions:{derivatives:true},
+vertexShader:`attribute float licht;varying vec3 P,N;varying float A;void main(){P=position;N=normal;A=licht;gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}`,
+fragmentShader:`uniform sampler2D maske;uniform vec3 sonne,dunst;uniform float grenzen,linien,see;uniform vec2 groesse;varying vec3 P,N;varying float A;${RAUSCH}
+void main(){vec2 k=P.xz+groesse*.5;float d=length(P-cameraPosition),nah=smoothstep(30000.,3000.,d);vec3 n=normalize(N);float h=P.y,n1=fb(k/900.),n2=fb(k/170.),n3=r(k/22.);
+float eps=14.;n=normalize(n+nah*.5*vec3(fb((k+vec2(eps,0))/120.)-fb(k/120.),0.,fb((k+vec2(0,eps))/120.)-fb(k/120.))*2.);float steil=1.-n.y;
+vec3 wiese=mix(vec3(.45,.55,.24),vec3(.62,.64,.34),n1);wiese=mix(wiese,vec3(.52,.58,.30),n2*.6);
+vec3 wald=mix(vec3(.11,.21,.11),vec3(.20,.31,.15),n2*.7+n3*.3*nah);vec3 alm=mix(vec3(.42,.45,.24),vec3(.55,.50,.33),n1);vec3 fels=mix(vec3(.36,.34,.32),vec3(.56,.53,.49),n2*.7+.3*n1);vec3 firn=mix(vec3(.90,.94,.98),vec3(1.),n2);
+float hh=h+(n1-.5)*620.+(n2-.5)*160.;
+float wd=smoothstep(.035,.07,steil+(n1-.5)*.13+(n2-.5)*.05);vec3 c=mix(wiese,wald,wd);
+c=mix(c,alm,smoothstep(1780.,1980.,hh));c=mix(c,fels,smoothstep(2350.,2700.,hh)*.85);c=mix(c,fels,smoothstep(.24,.33,steil+(n2-.5)*.10)*smoothstep(800.,1700.,h));
+c=mix(c,firn,smoothstep(2850.,3150.,hh-steil*1500.+300.));
+vec3 q=texture2D(maske,k/groesse).rgb;float imSee=smoothstep(.05,.2,q.b);c=mix(c,vec3(.66,.62,.48),imSee*(1.-smoothstep(1.,7.,h-see)));if(h<see&&imSee>.3)c=mix(vec3(.62,.62,.46),vec3(.16,.34,.42),clamp((see-h)/9.,0.,1.));
+if(h>see-2.||imSee<.9)c=mix(c,vec3(.16,.36,.52),smoothstep(.5,.8,q.b));
+c=mix(c,vec3(.86,.55,.42),q.g*grenzen*.34);
+float l=max(dot(n,sonne),0.)*mix(.12,1.,A);vec3 f=c*(vec3(1.18,1.10,.96)*l+vec3(.34,.41,.50)*(.6+.4*n.y));
+if(linien>.5&&h>see+2.){float b=fwidth(h),a1=abs(fract(h/100.-.5)-.5)*100./b,a5=abs(fract(h/500.-.5)-.5)*500./b;f=mix(f,vec3(.22,.13,.07),max((1.-smoothstep(.4,1.2,a1))*.5*smoothstep(75.,25.,b),(1.-smoothstep(.9,1.9,a5))*.85));}
+f=mix(f,vec3(.78,.05,.07),smoothstep(.3,.7,q.r)*grenzen);
+gl_FragColor=vec4(pow(fern(f,P),vec3(.92)),1.);}`});
+{const G=new THREE.BufferGeometry(),p=new Float32Array(nx*ny*3),n=new Float32Array(nx*ny*3),e=new Uint32Array((nx-1)*(ny-1)*6);let t=0;
+for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const k=j*nx+i;p[3*k]=i*dx-B/2;p[3*k+1]=H[k];p[3*k+2]=j*dx-L/2;const a=(H[j*nx+Math.min(nx-1,i+1)]-H[j*nx+Math.max(0,i-1)])/(2*dx),b=(H[Math.min(ny-1,j+1)*nx+i]-H[Math.max(0,j-1)*nx+i])/(2*dx),l=Math.hypot(a,b,1);n[3*k]=-a/l;n[3*k+1]=1/l;n[3*k+2]=-b/l;
+if(i<nx-1&&j<ny-1){e[t++]=k;e[t++]=k+nx;e[t++]=k+1;e[t++]=k+1;e[t++]=k+nx;e[t++]=k+nx+1}}
+G.setAttribute('position',new THREE.BufferAttribute(p,3));G.setAttribute('normal',new THREE.BufferAttribute(n,3));G.setAttribute('licht',new THREE.BufferAttribute(licht,1));G.setIndex(new THREE.BufferAttribute(e,1));const M=new THREE.Mesh(G,gelaende);S.add(M);
+// Sockel: Schnittkante des Blatts
+const s=[],c=[],rand=(i,j,i2,j2)=>{const a=[i*dx-B/2,H[j*nx+i],j*dx-L/2],b=[i2*dx-B/2,H[j2*nx+i2],j2*dx-L/2],q=[[a[0],0,a[2]],a,b,[a[0],0,a[2]],b,[b[0],0,b[2]]];for(const v of q){s.push(...v);const y=v[1]/5000;c.push(.36+.16*y,.30+.17*y,.25+.18*y)}};
+for(let i=0;i<nx-1;i++){rand(i+1,0,i,0);rand(i,ny-1,i+1,ny-1)}for(let j=0;j<ny-1;j++){rand(0,j,0,j+1);rand(nx-1,j+1,nx-1,j)}
+const K=new THREE.BufferGeometry();K.setAttribute('position',new THREE.Float32BufferAttribute(s,3));K.setAttribute('color',new THREE.Float32BufferAttribute(c,3));S.add(new THREE.Mesh(K,new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide})))}
+// See: genau die Uferlinie der Vektorkarte
+const form=new THREE.Shape(paare(F.ufer).map(([x,y])=>new THREE.Vector2(x-B/2,y-L/2)));for(const i of F.inseln)form.holes.push(new THREE.Path(paare(i).map(([x,y])=>new THREE.Vector2(x-B/2,y-L/2))));
+const WG=new THREE.ShapeGeometry(form);WG.rotateX(Math.PI/2);WG.translate(0,F.see,0);
+const wasser=new THREE.ShaderMaterial({uniforms:U,side:THREE.DoubleSide,vertexShader:`varying vec3 P;void main(){P=position;gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}`,
+fragmentShader:`uniform vec3 sonne,dunst;uniform float zeit;varying vec3 P;${RAUSCH}
+void main(){vec3 v=normalize(cameraPosition-P);float d=length(cameraPosition-P),s=.05*smoothstep(26000.,300.,d);vec2 k=P.xz/38.+zeit*vec2(.10,.06);vec3 n=normalize(vec3(s*(r(k)+r(k*2.7)-1.),1.,s*(r(k+31.)+r(k*2.3+9.)-1.)));
+float fr=.03+.72*pow(1.-max(dot(n,v),0.),5.);vec3 himmel=mix(vec3(.70,.80,.87),vec3(.33,.53,.75),clamp(reflect(-v,n).y*1.6,0.,1.));
+vec3 c=mix(mix(vec3(.05,.21,.34),vec3(.08,.28,.40),fb(P.xz/2600.)),himmel,fr);c+=vec3(1.,.93,.78)*pow(max(dot(reflect(-v,n),sonne),0.),220.)*.8;gl_FragColor=vec4(pow(fern(c,P),vec3(.92)),1.);}`});
+S.add(new THREE.Mesh(WG,wasser));
+// Himmel
+const himmel=new THREE.Mesh(new THREE.SphereGeometry(150000,32,16),new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,vertexShader:`varying vec3 q;void main(){q=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,fragmentShader:`varying vec3 q;void main(){float y=q.y;gl_FragColor=vec4(mix(vec3(.80,.88,.92),vec3(.36,.56,.78),smoothstep(-.02,.55,y)),1.);}`}));himmel.frustumCulled=false;himmel.renderOrder=-1;S.add(himmel);
+// Grenzen als halbdurchsichtiges Band über dem Gelände
+const baender=new THREE.Group();for(const o of F.orte){const p=paare(o.poly);p.push(p[0]);const v=[],a=[],hb=o.id=='stadt'?170:o.id=='west'?120:75;
+const an=(x,y)=>{const h=oben(x,y);v.push(x-B/2,h-4,y-L/2,x-B/2,h+hb,y-L/2);a.push(.62,0)};for(let i=0;i<p.length-1;i++){const [x,y]=p[i],[u,w]=p[i+1],n=Math.max(1,Math.ceil(Math.hypot(u-x,w-y)/50));for(let k=0;k<n;k++)an(x+(u-x)*k/n,y+(w-y)*k/n)}an(...p[0]);
+const e=[];for(let i=0;i<v.length/3-2;i+=2)e.push(i,i+1,i+2,i+2,i+1,i+3);const G=new THREE.BufferGeometry();G.setAttribute('position',new THREE.Float32BufferAttribute(v,3));G.setAttribute('a',new THREE.Float32BufferAttribute(a,1));G.setIndex(e);
+baender.add(new THREE.Mesh(G,new THREE.ShaderMaterial({transparent:true,depthWrite:false,side:THREE.DoubleSide,vertexShader:`attribute float a;varying float q;void main(){q=a;gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}`,fragmentShader:`varying float q;void main(){gl_FragColor=vec4(.85,.10,.10,q);}`})))}
+S.add(baender);
+// Beschriftung
+const schilder=[],mitte=p=>{let a=0,x=0,y=0;p.forEach(([u,v],i)=>{const [s,t]=p[(i+1)%p.length],k=u*t-s*v;a+=k;x+=(u+s)*k;y+=(v+t)*k});return[x/3/a,y/3/a]};
+const schild=(x,y,h,kl,a,b)=>{const d=document.createElement('div');d.className=kl;d.textContent=a;if(b){const s=document.createElement('small');s.textContent=b;d.append(s)}$('s').append(d);schilder.push({d,v:new THREE.Vector3(x-B/2,h,y-L/2),kl})};
+const M={};for(const o of F.orte){M[o.id]=mitte(paare(o.poly));schild(...M[o.id],oben(...M[o.id])+320,'ort',o.name,o.ew)}
+const gipfel=[];for(const q of F.gipfel)if(gipfel.length<9&&gipfel.every(r=>Math.hypot(r[1]-q[1],r[2]-q[2])>4200)){gipfel.push(q);schild(q[1],q[2],q[0]+90,'berg','▲ '+zahl(q[0])+' m')}
+const vv=new THREE.Vector3();function beschriften(){const b=innerWidth,h=innerHeight,an=$('namen').getAttribute('aria-pressed')=='true',kopf=document.querySelector('header').getBoundingClientRect(),belegt=[];for(const s of schilder){vv.copy(s.v).project(C);let da=an&&vv.z<1&&Math.abs(vv.x)<1.05&&Math.abs(vv.y)<1.05;const X=(vv.x+1)/2*b,Y=(1-vv.y)/2*h;
+if(da&&X<kopf.right+50&&Y<kopf.bottom+34)da=false;if(da){const o=C.position;for(let i=1;i<48;i++){const t=i/48,x=o.x+(s.v.x-o.x)*t+B/2,y=o.z+(s.v.z-o.z)*t+L/2;if(x>0&&y>0&&x<B&&y<L&&hoch(x,y)>o.y+(s.v.y-o.y)*t){da=false;break}}}
+if(da){const w=s.kl=='ort'?75:42,hh=s.kl=='ort'?40:20;if(belegt.some(r=>Math.abs(r[0]-X)<r[2]+w&&Math.abs(r[1]-Y)<Math.max(r[3],hh)))da=false;else belegt.push([X,Y,w,hh])}
+s.d.style.visibility=da?'visible':'hidden';if(da)s.d.style.transform=`translate(${X.toFixed(1)}px,${Y.toFixed(1)}px) translate(-50%,-100%)`}}
+// Blickpunkte: Standort x, y, Höhe über Grund; Ziel x, y, Höhe über Grund
+const Z=F.zahlen,o=Object.fromEntries(F.orte.map(q=>[q.id,q])),k2=q=>q.km2.toLocaleString('de-DE')+' km²',[mx,my]=M.stadt,[wx,wy]=M.west,[ox,oy]=M.ost,[ix,iy]=M.insel,G1=F.gipfel[0];
+const BL={'Überblick':[23500,81000,29000,18000,33000,0,`${B/1000} × ${L/1000} km, See auf ${F.see} m. Ziehen zum Drehen, zwei Finger zum Zoomen und Verschieben.`],
+'Von oben':[18000,30600,78000,18000,30000,0,'Die Karte von oben, Norden ist oben.'],
+'Nordufer':[17800,28500,900,16800,15500,1100,'Das Nordende des Sees: Hier fallen die Berge direkt ins Wasser.'],
+'Stadt':[mx+5200,my+9000,4200,mx,my-2200,0,`Die Stadt liegt im Halbkreis um das Südende. Grenze: ${k2(o.stadt)}, ${o.stadt.ew}.`],
+'Südufer nach Norden':[mx+300,my-250,60,17500,30000,500,'Blick vom Südufer über den See ins Hochgebirge.'],
+'Inseldorf':[ix-2600,iy+5200,1900,ix+300,iy-900,0,`Das Dorf nimmt den Süden der größten Insel ein. Grenze: ${k2(o.insel)}, ${o.insel.ew}.`],
+'Dorf Westufer':[wx+6200,wy+3600,2500,wx,wy,0,`Das Dorf liegt auf dem flachen Schwemmland am Westufer. Grenze: ${k2(o.west)}, ${o.west.ew}.`],
+'Dorf Ostufer':[ox-4300,oy+2100,1500,ox+300,oy,0,`Das kleine Dorf am Ostufer. Grenze: ${k2(o.ost)}, ${o.ost.ew}.`],
+'Höchster Berg':[G1[1]-5500,G1[2]+13500,4600,G1[1],G1[2],-900,`Der höchste Berg misst ${zahl(G1[0])} m.`],
+'Tal im Süden':[17500,59500,2200,18500,42000,200,'Das Tal südlich der Stadt mit dem Abfluss des Sees, die Hügel bleiben niedrig.']};
+const wahl=$('blick');for(const n in BL)wahl.add(new Option(n));let flug=null;
+const ort=n=>{const [x,y,h,a,b,c]=BL[n],p=new THREE.Vector3(x-B/2,oben(x,y)+h,y-L/2),z=new THREE.Vector3(a-B/2,oben(a,b)+c,b-L/2);const f=Math.max(1,(n=='Von oben'?.47:n=='Überblick'?.62:0)/C.aspect);if(f>1)p.sub(z).multiplyScalar(f).add(z);return{p,z}};
+function geh(n,sofort){const q=ort(n);txt.textContent=BL[n][6];wahl.value=n;if(sofort||ruhig){C.position.copy(q.p);O.target.copy(q.z);O.update();flug=null}else flug={t:0,p0:C.position.clone(),z0:O.target.clone(),...q}}
+wahl.onchange=()=>geh(wahl.value);R.domElement.addEventListener('pointerdown',()=>flug=null);R.domElement.addEventListener('wheel',()=>flug=null,{passive:true});
+const schalter=(id,f)=>$(id).onclick=()=>{const an=$(id).getAttribute('aria-pressed')!='true';$(id).setAttribute('aria-pressed',an);f(an)};schalter('grenzen',a=>{U.grenzen.value=+a;baender.visible=a});schalter('namen',()=>{});schalter('linien',a=>U.linien.value=+a);
+const groesse=()=>{R.setSize(innerWidth,innerHeight);C.aspect=innerWidth/innerHeight;C.fov=C.aspect<1?56:45;C.updateProjectionMatrix()};addEventListener('resize',groesse);groesse();geh('Überblick',1);
+let vor=performance.now();const uhr=new THREE.Clock();
+function bild(t){const d=Math.min(.05,(t-vor)/1000);vor=t;if(flug){flug.t=Math.min(1,flug.t+d/2.2);const s=flug.t*flug.t*(3-2*flug.t);C.position.lerpVectors(flug.p0,flug.p,s);C.position.y+=Math.sin(Math.PI*s)*flug.p0.distanceTo(flug.p)*.12;O.target.lerpVectors(flug.z0,flug.z,s);if(flug.t>=1)flug=null}
+O.update();const x=C.position.x+B/2,y=C.position.z+L/2;if(x>0&&y>0&&x<B&&y<L)C.position.y=Math.max(C.position.y,oben(x,y)+25);C.near=Math.max(5,Math.min(400,C.position.distanceTo(O.target)*.01));C.updateProjectionMatrix();C.lookAt(O.target);C.updateMatrixWorld();himmel.position.copy(C.position);
+if(!ruhig)U.zeit.value=uhr.getElapsedTime();beschriften();R.render(S,C)}
+R.setAnimationLoop(bild);window.pruefen={geh,bild,R}
+}).catch(e=>txt.textContent='Das hat nicht geklappt: '+e.message);
+}
+</script></body></html>
