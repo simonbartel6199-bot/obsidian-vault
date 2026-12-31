@@ -6,6 +6,73 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `6fed704f` Merge pull request #32 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (44)
+
+> [!note]- Alle Änderungen
+> - Andre Behrens: Ämter Schulleiter: Andre Behrens (51) → Schulleiter — hat Auszubildende aus allen Orten im Haus
+> - **entfallen:** Andreas Bonhoff (person)
+> - **neu:** Andris Kalnins (person) – Alter 47; Ämter Steinmetz an der Dombauhütte; Ort Nesborg
+> - Anne-Charlotte Sörensen: Ämter Laden an der Schmiedestraße → Laden in der Stiftsgasse
+> - Anneliese Vogt: Ämter Witwe → Witwe; Bewohnerin
+> - Arnold Frey: Ämter Vereinsabend mittwochs → Schachclub Nesborg
+> - Bernd Kollmorgen: Ämter Erster Stadtrat und Stellvertreter → Erster Stadtrat, Kämmerei
+> - Bernd-Broder Meints: Ämter Berufsschullehrer in Reetum → Lehrer an der Gesamtschule Reetum
+> - Carsten Kaltenbach: Ämter A-Dienst, Leiter des Tagdienstes → A-Dienst, Leiter des Tagdienstes; Leiter des Tagdienstes
+> - Christa Wehner: Ämter Koordinatorin: Christa Wehner (56) → Hospizgruppe Nesborg
+> - Christoph Busch: Ämter 210 Mitglieder → Tennisclub Nesborg
+> - Cornelia Johannsen: Ämter Sandschule → Schulleiterin — nimmt an der Sandschule auch die Kinder von den Höfen
+> - Delphine Ahlmann: Ämter Chez Colette an Am Sande; Geführt von → Chez Colette an Am Sande; Restaurant „Chez Colette“; Geführt von
+> - **entfallen:** Detlev Sanders (person)
+> - Diana Berger: Ämter Training mittwochabends → Yachtclub Nesborg
+> - Dr. Boris Lachmann: umbenannt von „Boris Lachmann“; Ämter Orthopädie → Orthopäde im MVZ; Orthopädie
+> - Dr. Katrin Feddersen: umbenannt von „Katrin Feddersen“; Ämter Ärztliche Leitung → Ärztliche Leitung des MVZ; Ärztliche Leitung; Ärztliche Leitung des MVZ — Allgemeinmedizinerin
+> - Eckhard Beck: Ämter Training dienstags und donnerstags abends → Ruderclub Nesborg
+> - Edith Lützen: Ämter Domschule → Schulleiterin — führt die kleinste Schule Nesborgs
+> - Ernst Binder: Ämter Vorsitz: Ernst Binder (59) → Museumsverein Nesborg
+> - Frank Reich: Ort – → Nesborg; Ort (Art) – → Organisation; Ämter Leitung: Frank Reich (51) → Leiter des Hauses am Kurpark
+> - Fynn Krause: Ämter Zivildienstleistender → Bundesfreiwilliger; Bundesfreiwilliger beim Pflegedienst
+> - Gesa Momsen: Ämter wohnt am Bogen → wohnt am Bogen; Angestellte der Kreisverwaltung
+> - Harald Engel: Ämter 85 Mitglieder → Anglerverein Nordau
+> - Hark Dethlefsen: Ämter Ruhestand → Ruhestand; früher Küster am Dom
+> - Jasper Fink: Ämter Straußvater: Jasper Fink (24) → Straußjugend Nesborg
+> - Johannes Homann: Ämter Pfarrer → Pfarrer; Pfarrer an St
+> - **entfallen:** Katrin Torlau (person)
+> - Kerstin Michels: Ort Nesborg → Reetum
+> - Klaas Wiechert: Ämter Amtsleiter Ordnung und Bürgeramt und damit im Stadtrat → Amtsleiter Ordnung und Bürgeramt; Amtsleiter Ordnung und Bürgeramt und damit im Stadtrat
+> - Klemens Brockhaus: Ämter Pfarrer → Pfarrer; Pfarrer an St
+> - Liis Kalnins: Ämter Familie mit zwei Kindern → Verwaltung des Stifts; Familie mit zwei Kindern
+> - Lone Mehrens: Ämter und Mia Tychsen (30), Café am Domplatz → und Mia Tychsen (30), Café am Domplatz; Café am Domplatz
+> - Ludger Kleefisch: Ämter Pfarrer → Pfarrer; Pfarrer an St
+> - Marlies Kamp: Ämter Stadtwerke → Leiterin der Stadtwerke
+> - Miriam Dietz: Ämter Vorsitz: Miriam Dietz (44) → Feuerwehrverein Nesborg
+> - Nadine Köster: Ämter Wachleitung → Wachleitung; Wachleiterin
+> - Petra Öhlmann: Ämter Praxismanagement → Praxismanagement des MVZ; Praxismanagement
+> - Reiko Ahlborn: Ämter rund 40 Beamte; gebürtiger Nesborger → Wachleiter; rund 40 Beamte; gebürtiger Nesborger
+> - Sascha Clausen: Ämter Schulleiter: Sascha Clausen (48) → Schulleiter — hat anders als die Grundschulen kein inklusives Konzept
+> - Sigrid Matthiesen: Ort – → Nesborg; Ort (Art) – → Organisation; Ämter Leitung: Sigrid Matthiesen (54) → Leiterin der Seniorenresidenz Domblick
+> - Volker Bauer: Ämter Training montags und mittwochs abends → Nesborger FK 1911
+> - Waltraud Meier: Ämter älteste Bewohnerin des Viertels → älteste Bewohnerin des Viertels; älteste Bewohnerin
+> - Werner Kaminski: Ämter Zugezogener → Zugezogener; ehemaliger Kurgast, zugezogen
+
+**Orte und Bauwerke** (10)
+
+- **neu:** Am Sande (straße) – liegt in Sandviertel
+- Barocke Backsteinzeilen (Nesborg): Baujahre Standort: diagonal zur Landzunge, Sülzviertel → Standort: diagonal zur Landzunge, Domhalbinsel
+- **neu:** Domhof 2 (adresse)
+- **neu:** Herrenstraße (straße) – liegt in Sandviertel
+- **neu:** Marktgasse 30 (adresse)
+- **neu:** Marktgasse 5 (adresse)
+- **neu:** Marktgasse 9 (adresse)
+- **neu:** Promenade (straße) – liegt in Marktviertel (Nesborg)
+- Stintmarkt (Nesborg): Baujahre Standort: Uferstraße am Wasser, Sülzviertel → Standort: Uferstraße am Wasser, Domhalbinsel
+- **entfallen:** Westwall-Herrenstraße (straße)
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- Christmette: Ort Dom St. Petri, 16 Uhr; Bischof Konrad Steinkamp zelebriert, die Domsingschule singt. Der ganze Innenraum weihnachtlich geschmückt, die Fassade außen beleuchtet — der einzige Abend im Jahr, an dem der Dom voll ist, und von außen schon von der Stadt aus zu sehen. → Dom St. Petri, 22 Uhr; Bischof Konrad Steinkamp zelebriert, die Domsingschule singt. Der ganze Innenraum weihnachtlich geschmückt, die Fassade außen beleuchtet — der einzige Abend im Jahr, an dem der Dom voll ist, und von außen schon von der Stadt aus zu sehen.
+
 ## 2026-12-31 · `6382a1d6` Merge pull request #31 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (25)
