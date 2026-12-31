@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 25 Jahre · Floristin · Oberfeuerwehrfrau · seit 2022, 4 Jahre, AL·EX 019, Oberfeuerwehrfrau, Truppmann 2 · In den Gassen · Neustadt, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
-- Blumenladen in einer Gasse am Platz; bringt im Advent die Gestecke für die Wache (Personenband Feuerwehr)
+- Blumenladen in einer Gasse am Platz, darüber ihre Wohnung; bringt im Advent die Gestecke für die Wache (Personenband Feuerwehr)
 - Bindet für jede Hochzeit im Rathaus den Strauß und weiß deshalb vor allen, wer heiratet, manchmal sogar vor dem Bräutigam
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 - Truppmann 2
