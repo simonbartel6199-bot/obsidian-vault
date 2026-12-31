@@ -27,3 +27,4 @@ Anlage: 1930er Jahre · Stil: Zweckbau, Stadionanlage · Standort: vor der Mauer
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-32 · Wallstadion · A]]
 - [[Stadtbuch_Reetum#Das Wallstadion]]
+- [[Vereinsbuch_der_Lundharde#Reetumer SV 1904]]

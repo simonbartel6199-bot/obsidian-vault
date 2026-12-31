@@ -12,13 +12,14 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Gerätehaus an der Ostergracht
+Mitglieder: 95
 
 ## Stichworte
-- 95 Mitglieder
+- Sitz: Feuerwache an der Ostergracht (K-17)
+- Cornelis Jonker (55), Vorsitzender des Feuerwehrvereins Frederikskoog — war früher Wehrführer, hat das Amt abgegeben und den Verein übernommen.
 
 ## Verbunden mit
 - [[Frederikskoog]] · [[Cornelis Jonker]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Feuerwehrverein]]
+- [[Vereinsbuch_der_Lundharde#Feuerwehrverein Frederikskoog]]

@@ -18,7 +18,7 @@ Letztes Augustwochenende
 - Lange Straße
 
 ## Verbunden mit
-- [[Langby]] · [[Lange Straße]]
+- [[Langby]] · [[Lange Straße]] · [[Dorfverein Langby]]
 
 ## Fundstellen
 - [[Kreisterminkalender_der_Lundharde#02 · Langby]]

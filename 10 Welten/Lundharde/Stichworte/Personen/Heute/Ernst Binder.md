@@ -7,7 +7,7 @@ aliases: ["LU-P-01016"]
 alter: 59
 viertel: []
 organisation: []
-rolle: "Museumsverein Nesborg"
+rolle: "Vorsitzender des Museumsvereins Nesborg"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde", "Stadtbuch_Nesborg"]
@@ -18,14 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-59 Jahre · Museumsverein Nesborg
+59 Jahre · Vorsitzender des Museumsvereins Nesborg
 
 ## Stichworte
-- Vorsitz: Ernst Binder (59)
 
 ## Verbunden mit
-- [[Museumsverein Nesborg]]
+- [[Nesborg]] · [[Museumsverein Nesborg]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Die Stadt bewahren]]
+- [[Vereinsbuch_der_Lundharde#Museumsverein Nesborg]]
 - [[Stadtbuch_Nesborg#Vereine]]

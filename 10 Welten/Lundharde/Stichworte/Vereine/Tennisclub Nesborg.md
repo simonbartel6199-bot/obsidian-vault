@@ -12,13 +12,15 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Plätze an der Landstraße
+Mitglieder: 210
 
 ## Stichworte
-- 210 Mitglieder
+- Sitz: Plätze an der Landstraße
+- Treffen: Vereinsabend mittwochs
+- Christoph Busch (54), Vorsitzender des Tennisclubs Nesborg
 
 ## Verbunden mit
 - [[Nesborg]] · [[Christoph Busch]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Tennisclub Nesborg]]

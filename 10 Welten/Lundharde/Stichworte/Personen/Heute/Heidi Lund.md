@@ -7,10 +7,10 @@ aliases: ["LU-P-01030"]
 alter: 41
 viertel: ["[[Sandhörn]]"]
 organisation: []
-rolle: "Vorsitzende — kümmert sich mit dem Verein um Feste"
+rolle: "Vorsitzende des Ortsvereins Sandhörn; Vorsitzende — kümmert sich mit dem Verein um Feste"
 ort: ["[[Sandhörn]]"]
 ort_art: "Viertel"
-quelle: ["Dorfbuch_Sandhoern", "Vereinsbuch_der_Lundharde"]
+quelle: ["Vereinsbuch_der_Lundharde", "Dorfbuch_Sandhoern"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Heidi Lund
@@ -18,15 +18,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Vorsitzende — kümmert sich mit dem Verein um Feste · Sandhörn
+41 Jahre · Vorsitzende des Ortsvereins Sandhörn · Vorsitzende — kümmert sich mit dem Verein um Feste · Sandhörn
 
 ## Stichworte
 - Heidi Lund (41), Vorsitzende — kümmert sich mit dem Verein um Feste, Strandsäuberung und die Bänke am Anger
-- Vorsitz: Heidi Lund (41)
 
 ## Verbunden mit
 - [[Sandhörn]] · [[Ortsverein Sandhörn]]
 
 ## Fundstellen
+- [[Vereinsbuch_der_Lundharde#Ortsverein Sandhörn]]
 - [[Dorfbuch_Sandhoern#Vereine]]
-- [[Vereinsbuch_der_Lundharde#Der Ortsverein]]

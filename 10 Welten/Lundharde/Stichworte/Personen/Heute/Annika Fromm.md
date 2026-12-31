@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre
+38 Jahre · Torwarttrainerin der Frauen
 
 ## Stichworte
-- Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38)
 
 ## Verbunden mit
-- [[Nathalie Schröter]] · [[Priscilla Bode]] · [[Amelie Isele]] · [[Celina Hauser]] · [[Chantal Zander]] · [[Cindy Ulmer]] · [[Denise Xander]] · [[Emily Merz]] · [[Jacqueline Bruns]] · [[Jasmin Nitz]] · [[Jennifer Oswald]] · [[Jessica Quint]] · [[Kim Preuss]] · [[Larissa Klug]] · [[Michelle Ehlert]] · [[Paula Noll]] · [[Ramona Traut]] · [[Rebecca Trapp]] · [[Sabrina Geiger]] · [[Vivien Lenz]] · [[Yvonne Vogler]]
+- 
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Reetumer SV 1904]]

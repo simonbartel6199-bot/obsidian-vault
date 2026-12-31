@@ -8,6 +8,8 @@ alter: 44
 viertel: []
 organisation: ["[[Lundharder Bote]]"]
 rolle: "Leiter der Lokalredaktion Nesborg"
+ort: ["[[Nesborg-Arena]]"]
+ort_art: "Organisation"
 quelle: ["Lokalmedien_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---

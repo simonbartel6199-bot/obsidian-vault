@@ -12,15 +12,16 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Kaiviertel
+Der Verein vertritt gegenüber Stadt und Kreis die letzten Berufsfischer, die noch vom Yachthafen hinausfahren
 
 ## Stichworte
-- Rund 30 Mitglieder
-- Kein reiner Freizeitverein — vertritt die letzten Berufsfischer, die noch vom Yachthafen aus rausfahren, gegenüber Stadt und Kreis
-- Richtet den jährlichen Fischerfest-Umzug aus
+- Mitglieder: rund 30
+- Sitz: Kaiviertel
+- Falk Bahr (58), Vorsitzender des Fischereivereins Reetum — ist selbst Fischer.
+- Er richtet jedes Jahr den Umzug zum Fischerfest aus
 
 ## Verbunden mit
 - [[Reetum]] · [[Falk Bahr]] · [[Kaiviertel]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Fischereiverein Reetum]]

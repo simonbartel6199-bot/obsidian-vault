@@ -16,7 +16,7 @@ Die Nordau ist im Nordosten die zweite Verbindung zwischen See und offener Küst
 ## Stichworte
 
 ## Verbunden mit
-- [[Anglerverein Nordau, Bootsschuppen (Nesborg)]]
+- [[Anglerverein Nordau, Bootsschuppen (Nesborg)]] · [[Anglerverein Nordau]]
 
 ## Fundstellen
 - [[Natur_und_Wetter_der_Lundharde#Die Nordau]]

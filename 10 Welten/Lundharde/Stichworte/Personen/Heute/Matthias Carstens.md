@@ -22,11 +22,10 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - eine Herrenmannschaft in der siebten Liga, die Jugend spielt gemeinsam mit Frederikskoog
-- Vorsitz: Matthias Carstens (47)
 
 ## Verbunden mit
 - [[Langby]] · [[Langbyer SV 1932]] · [[Frederikskoog]]
 
 ## Fundstellen
 - [[Dorfbuch_Langby#Ortsweit]]
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Langbyer SV 1932]]

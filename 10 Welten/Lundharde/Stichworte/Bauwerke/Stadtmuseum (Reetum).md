@@ -28,3 +28,4 @@ Baujahr: Speicher 17. Jahrhundert · Stil: Backsteinspeicher · Standort: König
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-15 · Stadtmuseum · B]]
 - [[Stadtbuch_Reetum#Was dort steht]]
+- [[Vereinsbuch_der_Lundharde#Heimatverein Reetum]]

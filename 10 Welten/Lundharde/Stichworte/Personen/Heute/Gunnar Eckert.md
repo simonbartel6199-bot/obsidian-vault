@@ -7,7 +7,7 @@ aliases: ["LU-P-00863"]
 alter: 66
 viertel: []
 organisation: []
-rolle: "Heimatverein; äußert sich zu jedem Bauvorhaben auf der Halbinsel"
+rolle: "Vorsitzender des Heimatvereins Nesborg"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde", "Politisches_Netz_der_Lundharde", "Stadtbuch_Nesborg"]
@@ -18,15 +18,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-66 Jahre · Heimatverein; äußert sich zu jedem Bauvorhaben auf der Halbinsel
+66 Jahre · Vorsitzender des Heimatvereins Nesborg
 
 ## Stichworte
-- Vorsitz: Gunnar Eckert (66)
 
 ## Verbunden mit
-- [[Tag des offenen Denkmals (Nesborg)]] · [[Heimatverein Nesborg]]
+- [[Nesborg]] · [[Tag des offenen Denkmals (Nesborg)]] · [[Heimatverein Nesborg]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Die Stadt bewahren]]
+- [[Vereinsbuch_der_Lundharde#Heimatverein Nesborg]]
 - [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]
 - [[Stadtbuch_Nesborg#Vereine]]
