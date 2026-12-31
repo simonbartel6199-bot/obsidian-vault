@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Kurzprofile Umfeld Simon Bartel
 
-**Zweck:** die Kurzprofile der Familie und des Freundeskreises von Simon Bartel: seine Eltern Vanessa und Frédéric Bartel, dazu Henrik Jacobsen, Maïka Robin, Ricky Trickle, Cole Bobby, Cariad Leone und Rangi Tamihana.
+**Zweck:** die Kurzprofile der Familie und des Freundeskreises von Simon Bartel: seine Eltern Vanessa und Frédéric Bartel, die Großeltern, dazu Henrik Jacobsen, Maïka Robin, Ricky Trickle, Cole Bobby, Cariad Leone und Rangi Tamihana.
 
 **Es regelt nicht:** Simon selbst ([[Vollprofil_Simon_Bartel II|Vollprofil Simon Bartel]]), Josefine Moulin ([[Vollprofil_Josefine_Moulin II|Vollprofil Josefine Moulin]]) und ihr Umfeld ([[Kurzprofile_Umfeld_Josefine_Moulin II|Kurzprofile Umfeld Josefine Moulin]]), die Wechselwirkung zwischen den Figuren ([[Privates_Netz_Firbrook II|Privates Netz Firbrook]], [[Privates_Netz_Firbrook_Umfeld II|Privates Netz Firbrook · Umfeld]], [[Oertliche_Netze II|Örtliche Netze]]) und die Organisationen, in denen sie Dienst tun ([[Organisationsband_Feuerwehr II|Organisationsband Feuerwehr]], [[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]]).
 
@@ -154,6 +154,18 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 ---
 
+## Simons Großeltern
+
+*(Entwurf)*
+
+**Bonnie und Alvar Bartel.** Sie sind 73 und 76 Jahre alt und wohnen in der Fischerwiek. Dort hatten sie zusammen einen kleinen Laden für Farben, bis sie in Rente gingen. In einem Viertel, in dem kein Haus dieselbe Farbe haben will wie das daneben, war das ein gutes Geschäft. Alvar mischte nach Augenmaß, und Bonnie merkte sich, wer was bekommen hatte. Sie kann bis heute an jeder Gasse sagen, wie der Ton an welcher Haustür heißt. Das Hellblau am Haus von Vanessa und Frédéric ist auch von Alvar. Das Rezept hat er aufgeschrieben und den Zettel so gut weggelegt, dass ihn keiner mehr findet.
+
+**Colette und Gordie Guthrie.** Sie sind 72 und 74 Jahre alt und wohnen in [[Ortsband_Glenhaven II|Glenhaven]] in den Hintergassen. Colette war Hebamme im Tal und sagt noch heute erwachsenen Leuten im Laden, was sie bei der Geburt gewogen haben. Simons Gewicht nennt sie am liebsten, wenn er Besuch dabeihat. Gordie war Schreiner und baute vor allem Veranden. Geht er durchs Dorf, klopft er im Vorbeigehen an die Geländer, die von ihm sind, und nickt.
+
+**Zu viert.** Kennengelernt haben sie sich durch ihre Kinder, und seit alle in Rente sind, fahren sie ständig zusammen weg, mit dem Bus, mit der Bahn und einmal mit dem Schiff. Tagsüber verstehen sie sich bestens. Abends spielen sie Karten, und dann können sie sich nicht ausstehen. Gordie schreibt die Punkte auf, Bonnie rechnet nach, Alvar schweigt beleidigt, und Colette hat die Regeln angeblich schon immer so gespielt. Am nächsten Morgen sitzen sie wieder nebeneinander beim Frühstück und planen die nächste Fahrt. Simon bekommt von unterwegs vier Postkarten, und auf jeder hat jemand anderes gewonnen.
+
+---
+
 ## Henrik Jacobsen
 
 ### I · Steckbrief
@@ -209,8 +221,6 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 ---
 
 ## Maïka Robin
-
-*(Entwurf)*
 
 ### I · Steckbrief
 
@@ -292,23 +302,36 @@ Sie hält sich aufrecht, elegant, feminin und selbstbewusst.
 
 Ricky sagt ohne Umweg, was sie denkt. Sie verliert ungern gegen Cariad Leone und jubelt trotzdem bei jedem ihrer Siege am lautesten. Ihr Wunsch: einmal eine ganze Saison ohne Kratzer am „Tomcat“.
 
+Wird es eng, flucht sie. Sie wiederholt sich dabei nie, und Cole schreibt am Kommandostand mit. Die Liste hängt in der Werkstatt innen an der Schranktür, und wer neu ins Team kommt, darf sie einmal lesen. Fahren kann sie währenddessen tadellos.
+
+Bei zweihundert Sachen bremst sie später als die meisten im Feld, aber vor dem Zahnarzt hat sie Angst. Cole muss sie hinfahren, weil sie sonst unterwegs abbiegt. Jedes Auto, das ihre Hebebühne verlässt, ist innen und außen sauber. In ihrer Wohnung liegen dagegen ein Getriebe auf dem Küchentisch und Zündkerzen in der Obstschale.
+
+Dass Cariad bald schneller sein könnte als sie, beschäftigt sie mehr, als sie zugibt. Und sie singt beim Fahren Liebeslieder. Das weiß das ganze Team, seit sie in einer Einführungsrunde vergaß, den Funk zu schließen. Gesagt hat ihr das niemand, aber Simon summt den Refrain manchmal am Kaffeeautomaten.
+
 ### IV · Beruf und Alltag
 
-Unter der Woche richtet sie die Autos des Dorfes. Bei Firglen Racing fährt sie den Audi RS 3 LMS TCR „Tomcat“ mit der Startnummer 87 und schraubt vor jedem Rennen selbst mit ([[Vereinsbuch_Motorsport II#3.2 · Firglen Racing, Candlewick|Vereinsbuch Motorsport]]).
+Unter der Woche richtet sie die Autos des Dorfes. Bei Firglen Racing fährt sie den Audi RS 3 LMS TCR „Tomcat“ mit der Startnummer 87 und schraubt vor jedem Rennen selbst mit ([[Vereinsbuch_Motorsport II#3.2 · Firglen Racing, Candlewick|Vereinsbuch Motorsport]]). Liegt sie unter einem Auto, antwortet sie nicht, und unter einem Auto liegt sie fast immer.
+
+Abends strickt sie, und zwar richtig gut, mit Zopfmuster und ohne Anleitung. Die Hände müssen dafür allerdings erst sauber sein, und das dauert länger als manche Mütze. Auch in der Box hat sie das Strickzeug dabei. Das ganze Team trägt ihre Mützen, und die von Cole ist so geschnitten, dass das Headset darüberpasst.
 
 ### V · Herkunft und Familie
 
-Ricky kommt aus Candlewick. Ihre Familie: *(offen)*.
+Ricky kommt aus Candlewick und ist im Haus ihrer Großmutter groß geworden. Ihre Eltern fuhren zusammen einen Fernlaster, kamen jedes zweite Wochenende nach Hause und brachten aus jedem Land einen Aufkleber mit. Die Großmutter fährt bis heute Traktor, auch zum Einkaufen, und stellt ihn vor dem General Store quer. Auf seinem Kotflügel saß Ricky, bevor sie laufen konnte, mit neun durfte sie ihn starten, und mit elf hatte sie ihn zum ersten Mal zerlegt. Danach lief er wieder, nur schneller. Der Name der Großmutter: *(offen)*.
 
 ### VI · Rolle im Gefüge
 
 Drückt sich Simon vor etwas, sagt sie es ihm, und er nimmt es ihr nicht übel. Steht nach dem Training ihre Kurve mit Kreide am Werkstatttor, malt er etwas daneben, das ihr nicht weiterhilft. Mit Cole Bobby, ihrem Renningenieur, stimmt sie den „Tomcat“ ab. Morcant Griffin ist ihr Chef und der Leiter des Rennteams.
+
+Man begegnet ihr unter der Hebebühne an der Main Street, am Ring und auf der Bank vor der Werkstatt, wo sie in der Mittagspause strickt. Ohne sie hätte Simon für seinen Stapel zu Hause immer eine gute Ausrede, und am Funk wäre es sehr viel höflicher.
 
 Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Candlewick II|Örtliche Netz Candlewick]].
 
 ### VII · Eigenheiten
 
 - Schreibt nach jedem Training mit Kreide ans Werkstatttor, in welcher Kurve sie noch Zeit verliert, und wischt es erst weg, wenn es stimmt.
+- Zieht vor dem Start den linken Handschuh zuerst an. Hat sie es vergessen, zieht sie beide noch einmal aus.
+- Riecht am Öl, bevor sie etwas über einen Motor sagt.
+- Verschenkt Socken zu Weihnachten, bei Teamkollegen mit der Startnummer am Bund.
 
 ---
 
