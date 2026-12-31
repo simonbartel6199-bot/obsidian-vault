@@ -11,11 +11,9 @@ tags: [lundharde, stichwort, tier, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Auf den Dünen Strandhafer, Sanddorn, Kartoffelrose
+Auf den Dünen wachsen Strandhafer, Sanddorn und Kartoffelrose, in den Salzwiesen Andel, Strandaster, Strandflieder, Queller, Strandsimse und Schilf
 
 ## Stichworte
-- In den Salzwiesen wächst, was Salz verträgt: Andel, Strand-Aster, Strandflieder, Queller, Strandsimse und Schilf
-- Als Brutvögel Kiebitz, Rotschenkel, Uferschnepfe und Brandseeschwalbe, dazu Schafstelze und Wiesenpieper
 
 ## Verbunden mit
 - 

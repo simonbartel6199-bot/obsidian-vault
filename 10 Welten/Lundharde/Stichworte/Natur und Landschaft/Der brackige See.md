@@ -11,12 +11,10 @@ tags: [lundharde, stichwort, tier, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Der Salzgehalt entscheidet, wer wo lebt: Meeresfische im Westen nahe dem Sund, Süßwasserfische in den Mündungen
+Der Salzgehalt entscheidet, wer wo lebt
 
 ## Stichworte
-- Dazwischen Aal, Hecht, Barsch, Zander und Plattfische
-- Schweinswale sind da — eine Gruppe steht im Sommer regelmäßig im westlichen See, und man sieht sie von der Fähre aus
-- Im Winter überwintern Meeresenten über den Flachwasserzonen: Eisenten, Eiderenten, Trauerenten, die nach Muscheln tauchen
+- Eine Gruppe Schweinswale steht im Sommer regelmäßig im westlichen See, man sieht sie von der Fähre aus
 
 ## Verbunden mit
 - 

@@ -11,7 +11,7 @@ tags: [lundharde, stichwort, tier, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Am Wasser: Eisvogel an den klaren Bächen, Graureiher überall, Fischotter an den ruhigen Läufen, Biber an Bardau und Osterau
+An den klaren Bächen lebt der Eisvogel, an den ruhigen Läufen der Fischotter, an Bardau und Osterau der Biber
 
 ## Stichworte
 
