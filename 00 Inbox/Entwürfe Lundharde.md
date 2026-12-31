@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**19 Entwürfe, 55 offene Punkte in 24 Dateien.**
+**19 Entwürfe, 56 offene Punkte in 25 Dateien.**
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Lundharde.md (11)
 
@@ -152,6 +152,12 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Ausnahmenregister Lundharde *(Entwurf)* | 5 | Entwurf | # Ausnahmenregister Lundharde *(Entwurf)* |
+
+## Bände/Fuhrparkdokument_Katastrophenschutz.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Zivilschutz | 60 | offen | *(offen)*: Maße der Fahrzeughalle der Unterkunft, ihre Tore und Stellplätze · Länge, Breite und Höhe des GKW I, des LKW mit Ladekran, des Tauchkraftwagens, des  |
 
 ## Bände/Katastrophenschutzbuch_der_Lundharde.md (1)
 

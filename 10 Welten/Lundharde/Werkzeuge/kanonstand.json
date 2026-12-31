@@ -3665,6 +3665,226 @@
 },
 "name": "9/59-4 GW-W"
 },
+"LU-FZ-00109": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "PKW OV",
+"funkrufname": "86/21",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "86/21 PKW OV"
+},
+"LU-FZ-00110": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2016",
+"fahrzeugtyp": "MTW OV",
+"funkrufname": "86/25",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "86/25 MTW OV"
+},
+"LU-FZ-00111": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2024",
+"fahrzeugtyp": "GKW I",
+"funkrufname": "22/51",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "22/51 GKW I"
+},
+"LU-FZ-00112": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2013",
+"fahrzeugtyp": "MzKW",
+"funkrufname": "24/54",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "24/54 MzKW"
+},
+"LU-FZ-00113": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "NEA 50 kVA mit Lichtmast",
+"funkrufname": "24/56",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "24/56 NEA 50 kVA mit Lichtmast"
+},
+"LU-FZ-00114": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2019",
+"fahrzeugtyp": "MLW 4",
+"funkrufname": "48/34",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "48/34 MLW 4"
+},
+"LU-FZ-00115": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "LKW LBW",
+"funkrufname": "48/43",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "48/43 LKW LBW"
+},
+"LU-FZ-00116": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2015",
+"fahrzeugtyp": "LKW-Ldk",
+"funkrufname": "54/61",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "54/61 LKW-Ldk"
+},
+"LU-FZ-00117": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "MzAB Faster 650 CAT",
+"funkrufname": "54/65",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "54/65 MzAB Faster 650 CAT"
+},
+"LU-FZ-00118": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "Anh MzAB",
+"funkrufname": "54/66",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "54/66 Anh MzAB"
+},
+"LU-FZ-00119": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2013",
+"fahrzeugtyp": "TKW",
+"funkrufname": "62/71",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "62/71 TKW"
+},
+"LU-FZ-00120": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2019",
+"fahrzeugtyp": "Radlader",
+"funkrufname": "66/81",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "66/81 Radlader"
+},
+"LU-FZ-00121": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2019",
+"fahrzeugtyp": "Gabelstapler",
+"funkrufname": "66/83",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "66/83 Gabelstapler"
+},
+"LU-FZ-00122": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2018",
+"fahrzeugtyp": "BRmG R kl",
+"funkrufname": "66/85",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "66/85 BRmG R kl"
+},
+"LU-FZ-00123": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2011",
+"fahrzeugtyp": "Kipper mit Ladekran",
+"funkrufname": "76/63",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "76/63 Kipper mit Ladekran"
+},
+"LU-FZ-00124": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2013",
+"fahrzeugtyp": "Schaluppe",
+"funkrufname": "79/85/2",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "79/85/2 Schaluppe"
+},
+"LU-FZ-00125": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2015",
+"fahrzeugtyp": "Schlauchboot",
+"funkrufname": "79/85/3",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "79/85/3 Schlauchboot"
+},
+"LU-FZ-00126": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2015",
+"fahrzeugtyp": "Unimog",
+"funkrufname": "91/11",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "91/11 Unimog"
+},
+"LU-FZ-00127": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2018",
+"fahrzeugtyp": "THV-Kombi",
+"funkrufname": "91/13",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "91/13 THV-Kombi"
+},
+"LU-FZ-00128": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2017",
+"fahrzeugtyp": "BLF",
+"funkrufname": "50/91",
+"stellplatz": "Unterkunft südlich von Reetum"
+},
+"name": "50/91 BLF"
+},
+"LU-FZ-00129": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "Zivilschutz",
+"funkrufname": "KTW Typ B",
+"stellplatz": "Feuerwache Reetum, Halle 1, Platz 4 hinten"
+},
+"name": "KTW Typ B Zivilschutz"
+},
+"LU-FZ-00130": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2025",
+"fahrzeugtyp": "Zivilschutz",
+"funkrufname": "MTW Dekon",
+"stellplatz": "Feuerwache Reetum, Halle 1, Platz 5 hinten"
+},
+"name": "MTW Dekon Zivilschutz"
+},
 "LU-G-00001": {
 "art": "viertel",
 "f": {

@@ -6,6 +6,33 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `f725b0ab` Merge pull request #71 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Fahrzeuge, Teams und Feste** (22)
+
+- **neu:** 22/51 GKW I (fahrzeug) – Typ GKW I
+- **neu:** 24/54 MzKW (fahrzeug) – Typ MzKW
+- **neu:** 24/56 NEA 50 kVA mit Lichtmast (fahrzeug) – Typ NEA 50 kVA mit Lichtmast
+- **neu:** 48/34 MLW 4 (fahrzeug) – Typ MLW 4
+- **neu:** 48/43 LKW LBW (fahrzeug) – Typ LKW LBW
+- **neu:** 50/91 BLF (fahrzeug) – Typ BLF
+- **neu:** 54/61 LKW-Ldk (fahrzeug) – Typ LKW-Ldk
+- **neu:** 54/65 MzAB Faster 650 CAT (fahrzeug) – Typ MzAB Faster 650 CAT
+- **neu:** 54/66 Anh MzAB (fahrzeug) – Typ Anh MzAB
+- **neu:** 62/71 TKW (fahrzeug) – Typ TKW
+- **neu:** 66/81 Radlader (fahrzeug) – Typ Radlader
+- **neu:** 66/83 Gabelstapler (fahrzeug) – Typ Gabelstapler
+- **neu:** 66/85 BRmG R kl (fahrzeug) – Typ BRmG R kl
+- **neu:** 76/63 Kipper mit Ladekran (fahrzeug) – Typ Kipper mit Ladekran
+- **neu:** 79/85/2 Schaluppe (fahrzeug) – Typ Schaluppe
+- **neu:** 79/85/3 Schlauchboot (fahrzeug) – Typ Schlauchboot
+- **neu:** 86/21 PKW OV (fahrzeug) – Typ PKW OV
+- **neu:** 86/25 MTW OV (fahrzeug) – Typ MTW OV
+- **neu:** 91/11 Unimog (fahrzeug) – Typ Unimog
+- **neu:** 91/13 THV-Kombi (fahrzeug) – Typ THV-Kombi
+- **neu:** KTW Typ B Zivilschutz (fahrzeug) – Typ Zivilschutz
+- **neu:** MTW Dekon Zivilschutz (fahrzeug) – Typ Zivilschutz
+
 ## 2026-12-31 · `ac1cbe67` Merge pull request #69 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Fahrzeuge, Teams und Feste** (46)
