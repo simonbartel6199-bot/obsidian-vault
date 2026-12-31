@@ -8,6 +8,7 @@ alter: 30
 viertel: ["[[Gartenfeld II|Gartenfeld]]"]
 organisation: []
 rolle: "Gärtner auf dem Gärtnerhof Beauchamp; Im Wohngebiet am Rand"
+geburtstag: 1996-07-19
 ort: ["[[Gartenfeld II|Gartenfeld]]"]
 ort_art: "Viertel"
 geschwister: ["[[Élianne Beauchamp II|Élianne Beauchamp]]"]

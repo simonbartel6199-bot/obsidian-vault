@@ -32,8 +32,14 @@ tags: [idee]
 
 „Lass uns die Bögen (ab Ende der Säulen) warm-weiß beleuchten als Streifen in der Mitte des Tores von unten gesehen. Und zwischen zwei Tore bzw. Bögen kommen Kandelaber“ (Simon, 31.12.2026)
 
+„Machen wir Wandkandelaber draus. Die Laternen kommen später in die Umgebung“ (Simon, 31.12.2026)
+
+„Perfekt. Jetzt machen wir das Dach. Es soll genauso rund sein wie das Stadion und das Spielfeld freilassen. Es soll genau über dem Stadion beginnen und sozusagen auf dem oberen Rand aufliegen“ (Simon, 31.12.2026)
+
+„Dafür wird der Rand um 4 Meter erhört, damit man unter dem Dach problemlos stehen und sehen kann“ (Simon, 31.12.2026)
+
 ## Stand
-Fest ist, was oben in Simons Worten steht. Mit 67.554 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau, Videowand, Fassade und die Umläufe mit ihren Räumen. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
+Fest ist, was oben in Simons Worten steht. Mit 67.554 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau, Videowand, Fassade, die Umläufe mit ihren Räumen und das Dach. „Erstmal ohne Dach“ ist damit überholt. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
 
 3D-Ansicht: [Footballstadion in 3D](https://claude.ai/artifact/UGogtUW82KsXkbNtv2wdSr) (privat, nur mit Simons Konto). Wer dort auf einen Platz tippt, sitzt darauf.
 
@@ -65,20 +71,28 @@ Von oben ist das Stadion ein genauer Kreis. Die Tribüne misst 240 m, mit Umläu
 - **Untergrenze:** Nach dem Regelbuch der NFL kommen um das Feld 6 Fuß weißer Rand, 6 Fuß bis zur Sperrlinie und 3 Fuß bis zur Wand, zusammen 4,57 m.
 - **Mittellinie:** Die Mannschaftsbänke müssen mindestens 30 Fuß (9,14 m) hinter der Seitenlinie stehen. Dahinter bleiben 2,9 m bis zur Wand. Zum Vergleich: Im Coliseum waren es nach dem Umbau von 1993 bis zu 54 Fuß (16,5 m).
 
-**Gerader Rand:** Hinter der einen Endzone füllt der Logenbau die Senke, hinter der anderen die Videowand. Beide haben die Form einer Sichel: unten folgen sie dem Schwung der Tribüne, oben enden sie genau auf der Höhe der Längsseiten. Der Rand liegt damit rundherum 48 m über dem Gelände. Die Werte für die Endzonen in der Tabelle gelten für die Tribüne darunter.
+**Gerader Rand:** Hinter der einen Endzone füllt der Logenbau die Senke, hinter der anderen die Videowand. Beide haben die Form einer Sichel: unten folgen sie dem Schwung der Tribüne, oben enden sie genau auf der Höhe der Längsseiten. Der Rand der Tribüne liegt damit rundherum 48 m über dem Gelände. Die Werte für die Endzonen in der Tabelle gelten für die Tribüne darunter.
 
 ## Fassade *(Entwurf)*
-Sie steht genau am Rand der früheren grauen Fläche und ist mit 48 m so hoch wie der Rand der Tribüne, nicht höher.
+Sie steht genau am Rand der früheren grauen Fläche und reicht 4 m über den Rand der Tribüne hinaus, zusammen 52 m über dem Gelände. Darauf liegt das Dach.
 
 - **Untere Hälfte, Stein:** zwei Geschosse, reich verziert. Die Säulenordnungen folgen der klassischen Reihenfolge: unten dorisch, darüber ionisch, am Hauptportal korinthisch.
 	- **Unten:** kannelierte dorische Säulen auf Sockeln, dazwischen Rundbögen mit Profilrahmen und Schlussstein. In den Bogenzwickeln sitzen Lorbeerkränze, in ihrer Mitte ein Football. Darüber läuft ein Fries mit Triglyphen und Rosetten.
 	- **Darüber:** ionische Säulen, Balustraden und Fenster mit abwechselnd dreieckigen und runden Giebeln. Den Abschluss bilden Girlanden, Zahnschnitt, Konsolen und Palmetten.
 	- **Licht in den Bögen:** In allen 69 Bögen läuft ein warmweißer Streifen in der Mitte der Laibung, vom Ende der Pfeiler einmal über den Bogen, 24 cm breit. Das Hauptportal hat denselben Streifen am Rand der Kuppel.
-	- **Kandelaber:** 70 Stück, einer vor jedem Pfeiler zwischen zwei Bögen. Sie sind 5,6 m hoch, aus Bronze auf einem Steinsockel, mit fünf Kugelleuchten, und stehen 2,9 m vor der Fassade.
-	- **An den Toren:** zusätzlich eine Laterne in jedem Bogen.
+	- **Wandkandelaber:** 70 Stück, einer an jeder dorischen Säule zwischen zwei Bögen, die Mitte 5,4 m über dem Boden. Sie sind aus Bronze mit goldenem Feld, fünf Arme tragen Kugelleuchten.
 - **Hauptportal:** auf der Logenseite, 16,6 m breit und 19 m hoch, eine Nische mit Halbkuppel, vergoldeten Rosetten und kleinen Säulen zwischen den Türen. Vorbild ist die Rotunde von Ohio. Links und rechts stehen je zwei große korinthische Säulen, darauf vier Footballspieler aus Stein. Die Nische geht nach innen, damit der Kreis von oben rund bleibt.
 - **Obere Hälfte, Glas:** davor laufen drei LED-Leisten, je 3 m hoch, im Zickzack einmal rund um das Stadion. Sie steigen lang und fallen kurz. Grün, Weiß und Gold sind Platzhalter, bis die Vereinsfarben feststehen.
-- **Glasdach:** Zwischen Tribüne und Fassade liegt über dem obersten Umlauf ein Glasdach. Die Tribüne selbst bleibt offen.
+
+## Dach *(Entwurf)*
+Eine flache Kuppel, von oben genau so rund wie das Stadion, mit einer runden Öffnung in der Mitte. Vorbild für Öffnung und Kassetten ist das Pantheon, passend zur Fassade.
+
+- **Auflager:** Das Dach beginnt auf dem um 4 m erhöhten Rand der Fassade. Zusätzliche Stützen stehen auf dem Rand der Tribüne und zwischen den Läden.
+- **Öffnung:** 127 m Durchmesser. Das ganze Feld mit Endzonen und weißem Rand liegt darunter frei. Ihre Kante liegt 73 m über dem Gelände.
+- **Überdacht:** 88 % der Plätze. Offen bleiben vor allem die unteren Reihen der Längsseiten.
+- **Stehen und Sehen:** Über der Oberkante der Tribünen sind es mindestens 8,4 m bis zum Dach. Auch im Stehen reicht der Blick frei bis zum Rand gegenüber.
+- **Aufbau:** 72 Rippen aus Stahl, jede zweite als Fachwerk, dazu Ringe. Zusammen bilden sie Kassetten. Darauf liegt eine helle, lichtdurchlässige Haut, am Rand der Öffnung ein Streifen aus Glas.
+- **Größe:** 269 m Durchmesser, rund 46.000 m². Zum Vergleich: Die Kuppel des Nationalstadions in Singapur misst 310 m.
 
 ## Umläufe *(Entwurf)*
 Alle drei reichen jetzt bis zur Fassade und sind 12,4 m tiefer als vorher. Der obere läuft damit auch hinter den Endzonen durch, dort nur in diesem Ring.
@@ -106,7 +120,7 @@ Der untere Umlauf liegt auf Höhe des Geländes. Zum mittleren sind es 16,7 m, z
 | Aufzugsgruppen mit je drei Kabinen | 2 | Logenbau |
 | Treppen, 95 cm breit | 5 | Logenbau |
 
-- **Lage:** Treppenhäuser und Aufzüge stehen zwischen Tribüne und Läden, unter dem Glasdach. Seit die Umläufe tiefer sind, führen alle bis ganz nach oben.
+- **Lage:** Treppenhäuser und Aufzüge stehen zwischen Tribüne und Läden, unter dem Dach. Seit die Umläufe tiefer sind, führen alle bis ganz nach oben.
 - **Breite:** Für die 32.488 Plätze über dem mittleren und oberen Umlauf sind nach deutscher Regel 65,0 m Treppenbreite nötig, nach US-Regel 66,0 m. Gebaut sind 86,4 m, Rolltreppen nicht mitgezählt.
 
 ## Logenbau *(Entwurf)*
@@ -156,9 +170,10 @@ Sie sitzen oben an einer Längsseite, genau an der Mittellinie. Der Riegel erset
 - **Regelbuch:** Fließtext und Plan der NFL nennen für die Sperrlinie an den Seiten verschiedene Maße (6 und 9 Fuß hinter dem weißen Rand). Mit 4,7 m reicht der Platz auch beim größeren Maß bis zur Linie, danach bleiben aber nur rund 10 cm.
 - **Kommentatoren:** Ihr Boden liegt gut 1 m tiefer als die Terrasse dahinter. Stufen und ein stufenloser Zugang in den Riegel fehlen noch.
 - **Fluchtwege des Logenbaus:** Die 5 Treppen reichen nur nach der US-Regel für Tribünen im Freien (nötig 2,6 m, gebaut 4,75 m). Für geschlossene Räume wären 9,9 m nötig.
-- **Noch nicht gebaut:** Mannschaftsbänke, Spielertunnel und Zufahrt aufs Feld, Flutlicht, Umkleiden, Küchen, Lager, Anlieferung und Haustechnik.
+- **Noch nicht gebaut:** die Umgebung mit Laternen (von Simon für später vorgesehen; Entwürfe für Standkandelaber und Laterne liegen in `schmuck.py` bereit), Mannschaftsbänke, Spielertunnel und Zufahrt aufs Feld, Flutlicht, Umkleiden, Küchen, Lager, Anlieferung und Haustechnik.
 - **Durchgang an den Treppen:** Die 2,85 m neben den Treppenhäusern sind für volle Umläufe knapp. Ausweichen lässt sich unter der Tribüne, im oberen Umlauf hinter den Endzonen aber nicht. Laufströme sind nicht gerechnet.
-- **Brandschutz und Glas:** Rauchabzug unter dem Glasdach, Fluchtwege aus den einzelnen Räumen und das Gewicht der Fassade sind nicht geprüft.
+- **Dach:** Tragwerk, Schub auf den Rand, Schnee, Regenabläufe und das Licht für den Rasen sind nicht gerechnet. Der Anteil überdachter Plätze gilt für senkrechten Regen.
+- **Brandschutz und Glas:** Rauchabzug unter dem Dach, Fluchtwege aus den einzelnen Räumen und das Gewicht der Fassade sind nicht geprüft.
 - **Statik, Wind auf Videowand und Fassade und Grundwasser** sind nicht gerechnet.
 - **Farben:** Das Grün der Sitze ist ein Platzhalter.
 
@@ -174,7 +189,7 @@ Die Rotunde von Ohio ist laut Quelle nach der Kuppel des Pantheons gestaltet. Di
 
 ## Dateien
 - `Footballstadion Modell/stadion.py` ist die Quelle. Ohne Zusatz baut es Modell, Pläne und 3D-Ansicht, mit `--pruefen` rechnet es Plätze, Abstände und Sicht nach.
-- `Footballstadion Modell/umlaeufe.py` enthält Fassade, Umläufe und Raumliste und wird von `stadion.py` aufgerufen. `schmuck.py` daneben enthält die Verzierungen.
+- `Footballstadion Modell/umlaeufe.py` enthält Fassade, Umläufe und Raumliste und wird von `stadion.py` aufgerufen. `schmuck.py` daneben enthält die Verzierungen, `dach.py` das Dach.
 - `Footballstadion Modell/Footballstadion.glb` ist das 3D-Modell der Tribünen ohne Sitze.
 
 ## Quellen
@@ -186,6 +201,7 @@ Die Rotunde von Ohio ist laut Quelle nach der Kuppel des Pantheons gestaltet. Di
 - [Bayerische Versammlungsstättenverordnung, § 7](https://www.gesetze-bayern.de/Content/Document/BayVStaettV-7): 1,20 m Breite je 600 Personen im Freien und in Sportstadien
 - [Bayerische Versammlungsstättenverordnung, § 12](https://www.gesetze-bayern.de/Content/Document/BayVStaettV-12?view=Print): Toiletten je 100 Besucher
 - [Olympiastadion (Bezirksamt Charlottenburg-Wilmersdorf)](https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/bauwerke/sportanlagen/stadien-und-sportplaetze/artikel.154614.php): Pfeilerumgang und Naturstein
+- [Nationalstadion Singapur (designboom)](https://www.designboom.com/architecture/arup-singapore-national-stadium/): Kuppel mit 310 m
 - [US-Baurecht, Fassung Massachusetts, 1028.6](https://regulations.justia.com/states/massachusetts/780-cmr/chapter-10/section-1028/subsection-1028-6): 2 mm Treppenbreite je Person im Freien. Die Werte für geschlossene Räume (7,6 mm) und für Treppen außerhalb der Ränge (Stufe höchstens 17,8 cm) sind aus dem Gedächtnis angesetzt.
 - [Videowände in Jacksonville](https://www.sportsvideo.org/2014/07/22/jacksonville-jaguars-to-unveil-worlds-largest-hd-video-displays-from-daktronics/): 60 × 362 Fuß je Wand
 - [US-Norm ADA, Abschnitt 221.2.1.1](https://www.corada.com/documents/2010ADAStandards/221-2-1-1): 36 Rollstuhlplätze plus einer je 200 Plätze über 5.000, hier also 349

@@ -8,6 +8,7 @@ alter: 48
 viertel: ["[[Fischerwiek II|Fischerwiek]]"]
 organisation: []
 rolle: "Briefträger; Bunte Reihe"
+geburtstag: 1978-10-09
 ort: ["[[Fischerwiek II|Fischerwiek]]"]
 ort_art: "Viertel"
 eltern: ["[[Bonnie Bartel II|Bonnie Bartel]]", "[[Alvar Bartel II|Alvar Bartel]]"]

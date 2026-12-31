@@ -92,7 +92,7 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 | Feld | |
 |---|---|
-| **Alter** | 28 |
+| **Alter** | 28 (geboren 30. Juni 1998) *(Entwurf)* |
 | **Wohnort** | Bunte Reihe, Fischerwiek; bei ihren Eltern |
 | **Zuordnung** | Josefines Partnerin |
 | **Beruf** | Bankangestellte in der Sparkasse Firglen, Hauptplatz 10 |
@@ -270,7 +270,7 @@ Man begegnet ihr hinter der Kasse in der Untertorstraße, im Schaufenster zwisch
 
 | Feld | |
 |---|---|
-| **Alter** | 25 |
+| **Alter** | 25 (geboren 14. Februar 2001) *(Entwurf)* |
 | **Wohnort** | Wohnung über ihrem Blumenladen, In den Gassen, Neustadt; allein |
 | **Zuordnung** | Josefines Freundin |
 | **Beruf** | Floristin, Blumen Moretti |
@@ -322,7 +322,7 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 | Feld | |
 |---|---|
-| **Alter** | 25 (geboren 2001) |
+| **Alter** | 25 (geboren 1. Juni 2001) *(Entwurf)* |
 | **Wohnort** | Wohnung im Kanalviertel, Gartenfeld; allein |
 | **Zuordnung** | Josefines Thekenkollege im Lager 9 |
 | **Beruf** | Erzieher in der Kita am Feldrand, Kartoffelstraße 86, Gartenfeld |

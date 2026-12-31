@@ -5,20 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**8 Entwürfe, 10 offene Punkte in 7 Dateien.**
-
-## Bände/Kurzprofile_Umfeld_Élianne_Beauchamp.md (8)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Übersicht | 16 | Entwurf | *(Entwurf)* |
-| Sioned Beauchamp | 32 | Entwurf | *(Entwurf)* |
-| Thierry Beauchamp | 85 | Entwurf | *(Entwurf)* |
-| Meurig Beauchamp | 129 | Entwurf | *(Entwurf)* |
-| Annabelle Beauchamp | 172 | Entwurf | *(Entwurf)* |
-| Mathys Beauchamp | 237 | Entwurf | *(Entwurf)* |
-| Françoise Beauchamp | 280 | Entwurf | *(Entwurf)* |
-| Azenor Gilchrist | 325 | Entwurf | *(Entwurf)* |
+**1 Entwürfe, 9 offene Punkte in 6 Dateien.**
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 
@@ -46,7 +33,7 @@ dokumentart: arbeit
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| II · Erscheinung und Auftreten | 182 | offen | Henrik ist mittelgroß und sehnig, hat ein offenes Gesicht mit hellen Augen, blonde Locken und einen kurzen, etwas rötlichen Bart *(veränderlich)*. Weiteres: *(o |
+| II · Erscheinung und Auftreten | 183 | Entwurf | *(Entwurf)* |
 
 ## Bände/Viertelband_Klosterbrunn.md (1)
 

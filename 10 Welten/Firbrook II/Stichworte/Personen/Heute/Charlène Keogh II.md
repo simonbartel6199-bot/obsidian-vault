@@ -8,6 +8,7 @@ alter: 31
 viertel: ["[[Candlewick II|Candlewick]]"]
 organisation: ["[[Firbrooker Verkehrsbetriebe II|Firbrooker Verkehrsbetriebe]]"]
 rolle: "Schichtführerin in der Leitstelle der Verkehrsbetriebe; Hang; Schichtführerin in der Leitstelle"
+geburtstag: 1995-05-12
 ort: ["[[Candlewick II|Candlewick]]"]
 ort_art: "Viertel"
 geschwister: ["[[Levi Keogh II|Levi Keogh]]"]

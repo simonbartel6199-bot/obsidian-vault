@@ -8,6 +8,7 @@ alter: 77
 viertel: ["[[Candlewick II|Candlewick]]"]
 organisation: []
 rolle: "Schneiderin im Ruhestand; Hang"
+geburtstag: 1949-11-04
 ort: ["[[Candlewick II|Candlewick]]"]
 ort_art: "Viertel"
 partner: ["[[Wallace Keogh II|Wallace Keogh]]"]

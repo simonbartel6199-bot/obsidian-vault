@@ -31,7 +31,7 @@ dokumentart: kanon
 
 | Feld | |
 |---|---|
-| **Alter** | 31 |
+| **Alter** | 31 (geboren 12. Mai 1995) *(Entwurf)* |
 | **Wohnort** | eigenes Haus am Hang, Candlewick; allein |
 | **Zuordnung** | Levis ältere Schwester |
 | **Beruf** | Schichtführerin in der Leitstelle der Verkehrsbetriebe |
@@ -83,7 +83,7 @@ Levi ruft sie an, bevor er etwas vergisst. Er findet, sie mache sich zu viele So
 
 | Feld | |
 |---|---|
-| **Alter** | 78 |
+| **Alter** | 78 (geboren 28. März 1948) *(Entwurf)* |
 | **Wohnort** | Holzhaus am Hang, Candlewick; mit Myfanwy |
 | **Zuordnung** | Levis Großvater, Vater von Gromit |
 | **Beruf** | Uhrmacher im Ruhestand |
@@ -125,7 +125,7 @@ Von ihm hat Levi das Zuhören. Jeden Sonntag gibt Wallace ihm Käse mit. Levi ka
 
 | Feld | |
 |---|---|
-| **Alter** | 77 |
+| **Alter** | 77 (geboren 4. November 1949) *(Entwurf)* |
 | **Wohnort** | Holzhaus am Hang, Candlewick; mit Wallace |
 | **Zuordnung** | Levis Großmutter, Mutter von Gromit |
 | **Beruf** | Schneiderin im Ruhestand |
@@ -169,7 +169,7 @@ Von ihr hat Levi die Sprichwörter, nur nicht am Stück. Ihre Handschrift stand 
 
 | Feld | |
 |---|---|
-| **Alter** | 54 |
+| **Alter** | 54 (geboren 19. August 1972) *(Entwurf)* |
 | **Wohnort** | außerhalb des Tals |
 | **Zuordnung** | Levis Vater, Sohn von Wallace und Myfanwy |
 | **Körpergröße** | 1,82 m |
@@ -199,7 +199,7 @@ Levi ruft er zu jedem Geburtstag an, meistens einen Tag zu spät. Die Wechselwir
 
 | Feld | |
 |---|---|
-| **Alter** | 52 |
+| **Alter** | 52 (geboren 5. Dezember 1974) *(Entwurf)* |
 | **Wohnort** | außerhalb des Tals |
 | **Zuordnung** | Levis Mutter |
 | **Körpergröße** | 1,63 m |
@@ -229,7 +229,7 @@ Levi schickt sie Pakete mit Pullovern, die einem Vierzehnjährigen passen würde
 
 | Feld | |
 |---|---|
-| **Alter** | 84 |
+| **Alter** | 84 (geboren 6. Juni 1942) *(Entwurf)* |
 | **Wohnort** | Netzgasse 31, Altwiek, Fischerwiek; im eigenen Haus |
 | **Zuordnung** | Levis Vermieter und bester Freund |
 | **Körpergröße** | 1,78 m, nach eigenen Angaben früher zwei Meter |
@@ -270,7 +270,7 @@ Levi wohnt bei ihm zur Untermiete, und keiner von beiden fände die 58 Jahre daz
 
 | Feld | |
 |---|---|
-| **Alter** | 27 |
+| **Alter** | 27 (geboren 2. November 1999) *(Entwurf)* |
 | **Wohnort** | Klosterbrunn |
 | **Zuordnung** | Levis Freund vom Hauptfriedhof |
 | **Beruf** | Bestatter im Familienbetrieb, Haworthstraße |

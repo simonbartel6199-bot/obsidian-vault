@@ -8,6 +8,7 @@ alter: 72
 viertel: ["[[Glenhaven II|Glenhaven]]"]
 organisation: []
 rolle: "Hebamme im Ruhestand; Hintergassen"
+geburtstag: 1954-06-09
 ort: ["[[Glenhaven II|Glenhaven]]"]
 ort_art: "Viertel"
 kinder: ["[[Vanessa Bartel II|Vanessa Bartel]]"]

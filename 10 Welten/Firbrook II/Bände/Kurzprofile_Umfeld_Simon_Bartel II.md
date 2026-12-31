@@ -34,7 +34,7 @@ dokumentart: kanon
 
 | Feld | |
 |---|---|
-| **Alter** | 46 |
+| **Alter** | 46 (geboren 21. August 1980) *(Entwurf)* |
 | **Wohnort** | kleines hellblaues Haus in der Bunten Reihe, Fischerwiek; mit ihrem Mann |
 | **Zuordnung** | Simons Mutter |
 | **Beruf** | Straßenbahnfahrerin bei den Verkehrsbetrieben |
@@ -90,7 +90,7 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 | Feld | |
 |---|---|
-| **Alter** | 48 |
+| **Alter** | 48 (geboren 9. Oktober 1978) *(Entwurf)* |
 | **Wohnort** | kleines hellblaues Haus in der Bunten Reihe, Fischerwiek; mit seiner Frau |
 | **Zuordnung** | Simons Vater |
 | **Beruf** | Briefträger in der Fischerwiek |
@@ -170,7 +170,7 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 | Feld | |
 |---|---|
-| **Alter** | 27 |
+| **Alter** | 27 (geboren 14. März 1999) *(Entwurf)* |
 | **Wohnort** | Kirchacker; mit seiner Partnerin |
 | **Zuordnung** | Simons Freund aus der Jugendfeuerwehr |
 | **Beruf** | Zimmerer bei einem Betrieb in Kirchacker |
@@ -179,8 +179,6 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 | **Zugehörigkeiten** | Freiwillige Feuerwehr der Stadt, Hauptwache, Gruppenführer |
 
 ### II · Erscheinung und Auftreten
-
-*(Entwurf)*
 
 Henrik ist 1,79 m groß und sehnig, einer, der nach wenig aussieht, bis er einen Balken hochhebt. Die Schultern sind gerade, die Unterarme fest und voller kleiner Kratzer. Die Hände sind lang und schwielig, unter dem rechten Daumennagel sitzt fast immer ein Splitter, und am linken Zeigefinger hat er eine alte, helle Narbe von einem Stechbeitel.
 
@@ -284,7 +282,7 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 | Feld | |
 |---|---|
-| **Alter** | 29 |
+| **Alter** | 29 (geboren 8. Juli 1997) *(Entwurf)* |
 | **Wohnort** | Main Street, Candlewick |
 | **Zuordnung** | Simons Freundin aus dem Rennteam |
 | **Beruf** | Kfz-Mechatronikerin in der Werkstatt von Morcant Griffin, Candlewick |
@@ -447,7 +445,7 @@ Für Simon ist Cariad die Fahrerin, deren Auto er betreut. Als sie zur Saison 20
 
 | Feld | |
 |---|---|
-| **Alter** | 29 |
+| **Alter** | 29 (geboren 17. Januar 1997) *(Entwurf)* |
 | **Wohnort** | Kirchacker; mit Frau und Kind |
 | **Zuordnung** | Simons Bekannter aus der Wehr |
 | **Beruf** | Straßenbahnfahrer bei den Verkehrsbetrieben |

@@ -8,6 +8,7 @@ alter: 27
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]]"]
 rolle: "Brandmeister; Gruppenführer"
+geburtstag: 1999-03-14
 ort: ["[[Kirchacker II|Kirchacker]]"]
 ort_art: "Viertel"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vollprofil_Simon_Bartel"]

@@ -8,6 +8,7 @@ alter: 31
 viertel: ["[[Neustadt II|Neustadt]]"]
 organisation: []
 rolle: "Malerin; 14; Am Speicherufer"
+geburtstag: 1995-01-23
 ort: ["[[Neustadt II|Neustadt]]"]
 ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Neustadt"]

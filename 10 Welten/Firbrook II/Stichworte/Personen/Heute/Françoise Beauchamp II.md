@@ -8,6 +8,7 @@ alter: 64
 viertel: []
 organisation: []
 rolle: "Älteste, Vorsitz des Gemeinderats"
+geburtstag: 1962-01-02
 ort: ["[[Gartenfeld II|Gartenfeld]]"]
 ort_art: "Viertel"
 geschwister: ["[[Thierry Beauchamp II|Thierry Beauchamp]]"]
