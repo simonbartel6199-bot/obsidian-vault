@@ -26,6 +26,8 @@ tags: [idee]
 
 „Lass uns die Übergänge von den Türmen zur Tribüne nach unten abwinkeln, so dass sie parallel zur Tribüne liegen. Lege sie so an, dass sie im Zweifel einen seichten kurvigen Übergang haben und nicht aprupt abfallen.“ (Simon, 31.12.2026)
 
+„Als Nächstes kommen LED Leisten an die Balustrade zwischen den Rängen.“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Alles andere stammt von Claude und trägt *(Entwurf)*. Dach und Flutlicht fehlen noch.
 
@@ -69,6 +71,8 @@ Der C-Wert sagt, wie weit man über den Kopf des Vordermanns hinwegsieht. Bei Si
 **Zwischenrang am Wasser.** 22 VIP-Logen, je rund 5,5 × 5,5 m, liegen zwischen Unter- und Oberrang. Vor jeder ist ein eigener Balkon mit zwölf Sesseln. Dahinter liegt ein Foyer mit drei Bars, auf einer Ebene mit der Terrasse und dem zweiten Turmgeschoss. Der Oberrang ist dafür 5,5 m höher gerückt und hat 18 statt 20 Reihen.
 
 **Gästeblock.** Er liegt im Osten an der Ecke zur Straße, unten Stehplätze, direkt darüber Sitze. Glaswände trennen ihn auf beiden Rängen und auf den Umläufen ab. Er hat zwei eigene Treppenanlagen. Mit 3.171 Plätzen (10,2 %) erfüllt er die 10 %, die Gastvereinen in der Bundesliga zustehen. Durch den Eckrang ist er 2 m breiter geworden.
+
+**LED-Leisten.** An der Balustrade vor dem Oberrang laufen an der Straßen- und Osttribüne zwei Leisten, oben und unten. Am Wasser kommt eine dritte über den beiden Leisten der Logen dazu. Sie wechseln die Farbe zusammen mit Türmen und Glasfront. Westkurve und Eckrang haben nur einen Rang und deshalb keine.
 
 **Eckrang.** Er schließt die Ecke zwischen Westkurve und Straßentribüne, vom Spielfeld zur Straße gesehen rechts. Ein Rang mit 36 Reihen läuft im Viertelkreis durch, oben auf gleicher Höhe wie die Westkurve. Vier Treppen und acht Zugänge führen auf die beiden Umläufe, die er mit den Nachbartribünen teilt.
 
