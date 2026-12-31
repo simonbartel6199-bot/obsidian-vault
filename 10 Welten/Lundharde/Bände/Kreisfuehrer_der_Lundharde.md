@@ -39,7 +39,7 @@ Die Eingangstür zum ganzen Kanon. Keine Details, nur Orientierung — jede Info
 ## Wie man sich bewegt
 
 Reetum und Nesborg sind der Knoten: Bahn verbindet beide mit Frederikskoog und Langby, Regiobusse erreichen von dort jedes Dorf stündlich, drei Fährlinien queren den Lundsee. Bakendorp und Sandhörn hängen an der Fähre über den Sund. Ab Norderhavn fahren fünf Skandinavienfähren nach Dänemark, Schweden und Norwegen.
-→ *ÖPNV-Buch der Lundharde*, dazu *Fuhrpark ÖPNV der Lundharde* für die komplette Fahrzeugliste.
+→ *ÖPNV-Buch der Lundharde*, dazu *Fuhrparkdokument ÖPNV* für die komplette Fahrzeugliste.
 
 ---
 

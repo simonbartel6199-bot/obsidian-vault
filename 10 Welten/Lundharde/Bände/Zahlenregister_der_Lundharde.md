@@ -138,7 +138,7 @@ Alle Kennzahlen des Kreises an einer Stelle, mit Kurzverweis auf die Quelle. Rei
 | Einsatzfahrzeuge und Boote gesamt | 195 — [[Fuhrparkdokument_Feuerwehr\|Feuerwehr]] mit den Führungsfahrzeugen 52, [[Fuhrparkdokument_Rettungsdienst\|Rettungsdienst]] 33, Wasserrettung 13, [[Fuhrparkdokument_Katastrophenschutz\|THW]] 20, Zivilschutz 2, [[Fuhrparkdokument_Polizei\|Kreispolizei]] 57, Bundespolizei 18 |
 | Abrollbehälter Feuerwache Reetum | 16 — 1/AB-01 bis 1/AB-16, nicht in den 195 enthalten (kein eigenes Fahrgestell) |
 
-*Straßenkilometer aus der Landschaftskarte berechnet (Maßstab 21,17 Einheiten = 1 km). Verweis: ÖPNV-Buch der Lundharde, Fuhrpark ÖPNV der Lundharde, Stadtbücher, Dorfbücher, Gebäudeführer*
+*Straßenkilometer aus der Landschaftskarte berechnet (Maßstab 21,17 Einheiten = 1 km). Verweis: ÖPNV-Buch der Lundharde, Fuhrparkdokument ÖPNV, Stadtbücher, Dorfbücher, Gebäudeführer*
 
 ---
 
