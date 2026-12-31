@@ -6,6 +6,49 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `8f62dee6` Merge pull request #89 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (38)
+
+- Andre Falk: Ämter Trainer: Andre Falk (54) → Trainer der Herren
+- Andre Kaiser: Ämter Der Achter für die Querfahrt → Ruderer
+- Annika Fromm: Ämter Trainerin: Nathalie Schröter (45) → Torwarttrainerin der Frauen
+- Björn Ackermann: Ämter Der Achter für die Querfahrt → Ruderer
+- Björn Kastner: Ämter ehemals beim NDR, kam vor zehn Jahren zurück in den Kreis → Sprecher der Abendnachrichten
+- Bodil Kristensen: Ämter zweisprachig aufgewachsen, macht die Sendung neben ihrem eigentlichen Beruf als Lehrerin → Moderatorin von „Dansk Time“
+- Daniela Arnold: Ämter Trainerin: Daniela Arnold (43) → Trainerin der Frauen
+- Doreen Halskov: Ort – → Lundharde TV, Studio (Reetum); Ort (Art) – → Organisation; Ämter Moderation → Moderatorin von Lundharde TV; Moderation
+- Dr. Arne Mehlhorn: Ort Reetum → –; Ort (Art) Organisation → –; Ämter Wissenschaftsjournalist, kommt eigentlich vom Boten, macht das Heft als Nebenprojekt → Redakteur des Hafenmagazins; Redakteur des Hafenmagazins — ist Wissenschaftsjournalist beim Boten u
+- Eckhart Bach: Ämter Der Achter für die Querfahrt → Ruderer
+- Enrico Reuter: Ämter Steuermann: Enrico Reuter (46) → Steuermann des Reetumer Achters
+- Frauke Delitz: Ort – → Lundharder Bote, Redaktion (Reetum); Ort (Art) – → Organisation; Ämter seit elf Jahren im Amt, gilt als unbestechlich bei Anzeigenkunden → Chefredakteurin des Lundharder Boten
+- Ines Wobbe: Ämter kennt vermutlich mehr Geburtsdaten im Kreis auswendig als das Einwohnermeldeamt → Redakteurin für Familienanzeigen und Leserbriefe
+- Kai Lorentzen: Ämter zuständig für die Kreisliga-Berichterstattung — und damit auch dafür, Wykers Kolumnentexte gegenzulesen … → Sportredakteur
+- Katja Rehder: Ämter arbeitet sonst in der Tourist-Info, macht das Heft nebenbei → Redakteurin des Kurmagazins
+- Maik Hartmann: Ämter Trainer: Maik Hartmann (49) → Trainer der ersten Mannschaft
+- Malte Ohrt: Ämter steht angeblich um vier Uhr auf, bestreitet aber, dass es ihm etwas ausmacht → Moderator der Frühsendung
+- Marcus Meier: Ämter Der Achter für die Querfahrt → Ruderer
+- Mario Naumann: Ämter Der Achter für die Querfahrt → Ruderer
+- Nele Warnke: Ämter jüngste feste Stimme, macht die Gespräche mit lokalen Vereinen und Betrieben → Moderatorin von „Feierabend“
+- Oliver Witt: Ämter Der Achter für die Querfahrt → Ruderer
+- Peter Vogel: Ämter Trainer: Peter Vogel (56) → Trainer der Herren
+- Petra Wilms: Ort – → Lundharde TV, Studio (Reetum); Ort (Art) – → Organisation; Ämter ehemals bei einer großen Boulevardzeitung, kam vor Jahren „zur Ruhe" in den Kreis — und fand hier trotzdem genug Stoff → Herausgeberin und Chefredakteurin von Lundharde Intern
+- Philipp Grabowski: Ämter Der Achter für die Querfahrt → Ruderer
+- Reiner Brunner: Ämter Der Achter für die Querfahrt → Ruderer
+- René Roth: Ämter Der Achter für die Querfahrt → Ruderer
+- Robert Sander: Ämter Der Achter für die Querfahrt → Ruderer
+- Ronny Vogt: Ämter Der Achter für die Querfahrt → Ruderer
+- Sascha Voigt: Ämter Der Achter für die Querfahrt → Ruderer
+- Sina Dethlefs: Ämter kennt viele Hörer inzwischen beim Vornamen, nach Jahren gleicher Anrufer → Moderatorin des Wunschkonzerts
+- Stephan Busse: Ämter Der Achter für die Querfahrt → Ruderer
+- Thorben Winkler: Ämter Der Achter für die Querfahrt → Ruderer
+- Timo Reetz: Ort – → Lundharde TV, Studio (Reetum); Ort (Art) – → Organisation; Ämter Kamera und Schnitt → Kamera und Schnitt bei Lundharde TV; Kamera und Schnitt
+- Tino Westphal: Ämter Steuermann: Tino Westphal (49) → Steuermann des Nesborger Achters
+- Torben Hass: Ort Herrenbrücke (Nesborg) → –; Ort (Art) Organisation → –; Ämter pendelt über die Herrenbrücke, kennt jeden Ratsbeschluss vor der Sitzung → Leiter der Lokalredaktion Nesborg
+- Ulrich Böhm: Ämter Der Achter für die Querfahrt → Ruderer
+- Vanessa Gerken: Ämter S 5 · Presse und Medien → Redakteurin für Blaulicht und Katastrophenschutz
+- Wilfried Dietz: Ämter Der Achter für die Querfahrt → Ruderer
+
 ## 2026-12-31 · `3c715374` Merge pull request #87 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (18)

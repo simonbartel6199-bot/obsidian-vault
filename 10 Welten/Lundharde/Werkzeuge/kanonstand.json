@@ -6290,7 +6290,7 @@
 "Lundharder Bote, Redaktion (Reetum)"
 ],
 "ort_art": "Organisation",
-"rolle": "S 5 · Presse und Medien"
+"rolle": "Redakteurin für Blaulicht und Katastrophenschutz"
 },
 "name": "Vanessa Gerken"
 },
@@ -11781,7 +11781,7 @@
 "art": "person",
 "f": {
 "alter": "41",
-"rolle": "steht angeblich um vier Uhr auf, bestreitet aber, dass es ihm etwas ausmacht"
+"rolle": "Moderator der Frühsendung"
 },
 "name": "Malte Ohrt"
 },
@@ -11789,7 +11789,7 @@
 "art": "person",
 "f": {
 "alter": "33",
-"rolle": "kennt viele Hörer inzwischen beim Vornamen, nach Jahren gleicher Anrufer"
+"rolle": "Moderatorin des Wunschkonzerts"
 },
 "name": "Sina Dethlefs"
 },
@@ -11797,7 +11797,7 @@
 "art": "person",
 "f": {
 "alter": "48",
-"rolle": "ehemals beim NDR, kam vor zehn Jahren zurück in den Kreis"
+"rolle": "Sprecher der Abendnachrichten"
 },
 "name": "Björn Kastner"
 },
@@ -11805,7 +11805,7 @@
 "art": "person",
 "f": {
 "alter": "29",
-"rolle": "jüngste feste Stimme, macht die Gespräche mit lokalen Vereinen und Betrieben"
+"rolle": "Moderatorin von „Feierabend“"
 },
 "name": "Nele Warnke"
 },
@@ -11813,7 +11813,11 @@
 "art": "person",
 "f": {
 "alter": "46",
-"rolle": "Moderation"
+"ort": [
+"Lundharde TV, Studio (Reetum)"
+],
+"ort_art": "Organisation",
+"rolle": "Moderatorin von Lundharde TV; Moderation"
 },
 "name": "Doreen Halskov"
 },
@@ -11821,7 +11825,11 @@
 "art": "person",
 "f": {
 "alter": "24",
-"rolle": "Kamera und Schnitt"
+"ort": [
+"Lundharde TV, Studio (Reetum)"
+],
+"ort_art": "Organisation",
+"rolle": "Kamera und Schnitt bei Lundharde TV; Kamera und Schnitt"
 },
 "name": "Timo Reetz"
 },
@@ -14146,7 +14154,11 @@
 "art": "person",
 "f": {
 "alter": "52",
-"rolle": "seit elf Jahren im Amt, gilt als unbestechlich bei Anzeigenkunden"
+"ort": [
+"Lundharder Bote, Redaktion (Reetum)"
+],
+"ort_art": "Organisation",
+"rolle": "Chefredakteurin des Lundharder Boten"
 },
 "name": "Frauke Delitz"
 },
@@ -14154,11 +14166,7 @@
 "art": "person",
 "f": {
 "alter": "44",
-"ort": [
-"Herrenbrücke (Nesborg)"
-],
-"ort_art": "Organisation",
-"rolle": "pendelt über die Herrenbrücke, kennt jeden Ratsbeschluss vor der Sitzung"
+"rolle": "Leiter der Lokalredaktion Nesborg"
 },
 "name": "Torben Hass"
 },
@@ -14166,7 +14174,7 @@
 "art": "person",
 "f": {
 "alter": "39",
-"rolle": "zuständig für die Kreisliga-Berichterstattung — und damit auch dafür, Wykers Kolumnentexte gegenzulesen …"
+"rolle": "Sportredakteur"
 },
 "name": "Kai Lorentzen"
 },
@@ -14174,7 +14182,7 @@
 "art": "person",
 "f": {
 "alter": "58",
-"rolle": "kennt vermutlich mehr Geburtsdaten im Kreis auswendig als das Einwohnermeldeamt"
+"rolle": "Redakteurin für Familienanzeigen und Leserbriefe"
 },
 "name": "Ines Wobbe"
 },
@@ -14186,7 +14194,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "arbeitet sonst in der Tourist-Info, macht das Heft nebenbei"
+"rolle": "Redakteurin des Kurmagazins"
 },
 "name": "Katja Rehder"
 },
@@ -14194,11 +14202,7 @@
 "art": "person",
 "f": {
 "alter": "54",
-"ort": [
-"Reetum"
-],
-"ort_art": "Organisation",
-"rolle": "Wissenschaftsjournalist, kommt eigentlich vom Boten, macht das Heft als Nebenprojekt"
+"rolle": "Redakteur des Hafenmagazins; Redakteur des Hafenmagazins — ist Wissenschaftsjournalist beim Boten u"
 },
 "name": "Dr. Arne Mehlhorn"
 },
@@ -14206,7 +14210,11 @@
 "art": "person",
 "f": {
 "alter": "49",
-"rolle": "ehemals bei einer großen Boulevardzeitung, kam vor Jahren „zur Ruhe\" in den Kreis — und fand hier trotzdem genug Stoff"
+"ort": [
+"Lundharde TV, Studio (Reetum)"
+],
+"ort_art": "Organisation",
+"rolle": "Herausgeberin und Chefredakteurin von Lundharde Intern"
 },
 "name": "Petra Wilms"
 },
@@ -14214,7 +14222,7 @@
 "art": "person",
 "f": {
 "alter": "52",
-"rolle": "zweisprachig aufgewachsen, macht die Sendung neben ihrem eigentlichen Beruf als Lehrerin"
+"rolle": "Moderatorin von „Dansk Time“"
 },
 "name": "Bodil Kristensen"
 },
@@ -15288,7 +15296,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Trainer: Andre Falk (54)"
+"rolle": "Trainer der Herren"
 },
 "name": "Andre Falk"
 },
@@ -15552,7 +15560,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Trainerin: Nathalie Schröter (45)"
+"rolle": "Torwarttrainerin der Frauen"
 },
 "name": "Annika Fromm"
 },
@@ -15792,7 +15800,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Steuermann: Enrico Reuter (46)"
+"rolle": "Steuermann des Reetumer Achters"
 },
 "name": "Enrico Reuter"
 },
@@ -15804,7 +15812,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Der Achter für die Querfahrt"
+"rolle": "Ruderer"
 },
 "name": "Marcus Meier"
 },
@@ -15816,7 +15824,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Der Achter für die Querfahrt"
+"rolle": "Ruderer"
 },
 "name": "Mario Naumann"
 },
@@ -15828,7 +15836,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Der Achter für die Querfahrt"
+"rolle": "Ruderer"
 },
 "name": "René Roth"
 },
@@ -15840,7 +15848,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Der Achter für die Querfahrt"
+"rolle": "Ruderer"
 },
 "name": "Robert Sander"
 },
@@ -15852,7 +15860,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Der Achter für die Querfahrt"
+"rolle": "Ruderer"
 },
 "name": "Ronny Vogt"
 },
@@ -15864,7 +15872,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Der Achter für die Querfahrt"
+"rolle": "Ruderer"
 },
 "name": "Sascha Voigt"
 },
@@ -15876,7 +15884,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Der Achter für die Querfahrt"
+"rolle": "Ruderer"
 },
 "name": "Oliver Witt"
 },
@@ -15888,7 +15896,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Der Achter für die Querfahrt"
+"rolle": "Ruderer"
 },
 "name": "Thorben Winkler"
 },
@@ -15936,7 +15944,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Trainer: Peter Vogel (56)"
+"rolle": "Trainer der Herren"
 },
 "name": "Peter Vogel"
 },
@@ -16140,7 +16148,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Trainerin: Daniela Arnold (43)"
+"rolle": "Trainerin der Frauen"
 },
 "name": "Daniela Arnold"
 },
@@ -16356,7 +16364,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Trainer: Maik Hartmann (49)"
+"rolle": "Trainer der ersten Mannschaft"
 },
 "name": "Maik Hartmann"
 },
@@ -16596,7 +16604,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Steuermann: Tino Westphal (49)"
+"rolle": "Steuermann des Nesborger Achters"
 },
 "name": "Tino Westphal"
 },
@@ -16608,7 +16616,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Der Achter für die Querfahrt"
+"rolle": "Ruderer"
 },
 "name": "Björn Ackermann"
 },
@@ -16620,7 +16628,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Der Achter für die Querfahrt"
+"rolle": "Ruderer"
 },
 "name": "Eckhart Bach"
 },
@@ -16632,7 +16640,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Der Achter für die Querfahrt"
+"rolle": "Ruderer"
 },
 "name": "Reiner Brunner"
 },
@@ -16644,7 +16652,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Der Achter für die Querfahrt"
+"rolle": "Ruderer"
 },
 "name": "Stephan Busse"
 },
@@ -16656,7 +16664,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Der Achter für die Querfahrt"
+"rolle": "Ruderer"
 },
 "name": "Ulrich Böhm"
 },
@@ -16668,7 +16676,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Der Achter für die Querfahrt"
+"rolle": "Ruderer"
 },
 "name": "Wilfried Dietz"
 },
@@ -16680,7 +16688,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Der Achter für die Querfahrt"
+"rolle": "Ruderer"
 },
 "name": "Philipp Grabowski"
 },
@@ -16692,7 +16700,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Der Achter für die Querfahrt"
+"rolle": "Ruderer"
 },
 "name": "Andre Kaiser"
 },

@@ -13,7 +13,7 @@ dokumentart: arbeit
 - Zahl weicht ab: Frederikskoog (LU-N-00002), baujahr: 2026 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]] · 2020 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]]
 - Zahl weicht ab: Langby (LU-N-00004), baujahr: 2021 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]] · 2020 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]]
 - Zahl weicht ab: Lundharde TV, Studio (Reetum) (R-54), Einwohner: 120 in [[Hoefebuch_der_Lundharde#Höfebuch der Lundharde]] · 84.600 in [[Rahmenfestlegung_Lundharde#Rahmenfestlegung Lundharde *(Entwurf)*]]
-- 54 Personen ohne Ort (weder Wohnung noch Viertel noch Organisation); einzeln: `python3 weltdb.py selbst`
+- 52 Personen ohne Ort (weder Wohnung noch Viertel noch Organisation); einzeln: `python3 weltdb.py selbst`
 
 ## Namensregister
 
