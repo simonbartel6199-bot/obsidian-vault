@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letzter Sonntag im Oktober
 
 ## Stichworte
-- Kurhaus · Kurbetrieb Nesborg · formelbasiert · letztes Kurkonzert, danach schließt das Kurhaus bis April; ein Teil der Läden im Marktviertel macht mit zu
+- Kurhaus · Kurbetrieb Nesborg · formelbasiert · danach schließt das Kurhaus bis April; ein Teil der Läden im Marktviertel macht mit zu
 
 ## Verbunden mit
 - [[Nesborg]]

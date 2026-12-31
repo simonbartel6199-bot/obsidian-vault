@@ -32,3 +32,4 @@ Baujahr: 1553–1571, barocker Umbau 1706 · Stil: Renaissance mit barocker Übe
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-39 · Wasserschloss Schloßwerder · G]]
 - [[Wasserschloss_Schlosswerder#Steckbrief]]
+- [[Zahlenregister_der_Lundharde#6 · Kultur und Vereine]]

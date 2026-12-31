@@ -6,6 +6,13 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `f8181782` Merge pull request #103 from simonbartel6199-bot/claude/project-thread-aybzyl
+
+**Fahrzeuge, Teams und Feste** (2)
+
+- Christmette: Ort Dom St. Petri, 22 Uhr; Bischof Konrad Steinkamp zelebriert, die Domsingschule singt. Der ganze Innenraum weihnachtlich geschmückt, die Fassade außen beleuchtet — der einzige Abend im Jahr, an dem der Dom voll ist, und von außen schon von der Stadt aus zu sehen. → Dom St. Petri, 22 Uhr; Bischof Konrad Steinkamp zelebriert, die Domsingschule singt. Der ganze Innenraum weihnachtlich geschmückt, Fassade und Türme außen beleuchtet: der einzige Abend im Jahr, an dem der Dom voll ist, und die Türme sieht man schon von der Stadt aus.
+- Ende der Kursaison: Ort letztes Kurkonzert, danach schließt das Kurhaus bis April. Ein Teil der Läden im Marktviertel macht mit zu. → danach schließt das Kurhaus bis April. Ein Teil der Läden im Marktviertel macht mit zu.
+
 ## 2026-12-31 · `59e71e3c` Merge pull request #102 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Orte und Bauwerke** (142)

@@ -780,9 +780,8 @@ def svg_grundriss():
 ICH = sys.modules[__name__]; untergeschoss.vorbereiten(ICH); tribuene(); belegung(); aufgaenge(); schuessel(); logenbau(); videowand(); kabinen(); umlaeufe.bauen(sys.modules[__name__]); umlaeufe.dach.bauen(sys.modules[__name__], umlaeufe.FASSADE, umlaeufe.RAND); seitenlinie.bauen(sys.modules[__name__]); untergeschoss.bauen(ICH); park.bauen(ICH)
 if __name__ == "__main__":
     if "--pruefen" in sys.argv: sys.exit(0 if pruefen() else 1)
-    g = glb() if form.NAME == "Footballstadion" else b""; schreib = lambda n, t: (HIER / f"{form.NAME} {n}.svg").write_text(t, encoding="utf-8")
-    schreib("Schnitt", svg_schnitt()); schreib("Grundriss", svg_grundriss())
-    if form.DACH: schreib("Umläufe", umlaeufe.svg()); schreib("Untergeschoss", untergeschoss.svg())       # ohne Dach sind Räume und Park dieselben
-    if g: (HIER / "Footballstadion.glb").write_bytes(g); schreib("Park", park.svg())
+    ordner = HIER / form.FASSUNG; ordner.mkdir(exist_ok=True)
+    for n, f in (("Grundriss", svg_grundriss), ("Schnitt", svg_schnitt), ("Umläufe", umlaeufe.svg), ("Untergeschoss", untergeschoss.svg), ("Park", park.svg)): (ordner / f"{form.NAME} {n}.svg").write_text(f(), encoding="utf-8")
+    if "--glb" in sys.argv: (ordner / f"{form.NAME}.glb").write_bytes(glb())
     if "--teil" in sys.argv: Path(sys.argv[sys.argv.index("--teil") + 1]).write_bytes(pickle.dumps(dict(teile=dict(TEILE), farben={f: [round(c ** 2.2, 4) for c in FARBEN[f]] for f in TEILE}, daten=daten(), zahlen=zahlen())))
     print(form.NAME, "Dreiecke:", sum(len(d) for _, d in TEILE.values()), "Plätze:", zahlen()["summe"])

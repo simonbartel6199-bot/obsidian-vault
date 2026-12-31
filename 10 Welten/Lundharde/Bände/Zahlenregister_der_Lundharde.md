@@ -217,7 +217,7 @@ dokumentart: register
 
 | Gegenstand | Wert | Einheit | Fundstelle |
 |---|---|---|---|
-| Museen im Kreis (Reetum 5 + Nesborg 1) | 6 | Museen | SB R 12 |
+| Museen im Kreis (Reetum 5 + Nesborg 1 + Schloßwerder 1) | 7 | Museen | SB R 12, GF R-39 |
 | Vereine im Kreis (in den Orten 46 + kreisweit 2) | 48 | Vereine | VB 1 |
 | Mitgliedschaften in den 39 Vereinen, die ihre Mitglieder zählen; ohne Chöre, Kleingärten und lose Runden | 5.605 | Mitgliedschaften | VB 2 bis 9 |
 | Größter Verein, Nesborger HV | 600 | Mitglieder | VB 3 |

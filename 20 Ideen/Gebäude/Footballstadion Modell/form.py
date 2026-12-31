@@ -9,7 +9,7 @@ import math, sys
 
 PI = math.pi
 OVAL, DACH = "--oval" in sys.argv, "--ohne-dach" not in sys.argv
-NAME = "Footballstadion" + " Oval" * OVAL + " ohne Dach" * (not DACH)
+FASSUNG = ("oval" if OVAL else "rund") + (" mit Dach" if DACH else " ohne Dach"); NAME = "Footballstadion " + FASSUNG
 # ---------------------------------------------------------------- MASSE des Ovals
 FASSADE = (147.5, 128.6, 98.0)     # halbe Länge, halbe Breite, Radius der Bögen an den Schmalseiten
 R_T, R_F = 119.4, 134.4             # Rand der Tribüne und Fassade im runden Stadion

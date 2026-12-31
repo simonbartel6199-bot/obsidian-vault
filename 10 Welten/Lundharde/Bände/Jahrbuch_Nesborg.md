@@ -141,7 +141,7 @@ dokumentart: register
 
 **3. Samstag im Oktober — Absegeln des Yachtclubs** · Yachthafen · Yachtclub Nesborg · *formelbasiert*
 
-**Letzter Sonntag im Oktober — Ende der Kursaison** · Kurhaus · Kurbetrieb Nesborg · *formelbasiert* · letztes Kurkonzert, danach schließt das Kurhaus bis April; ein Teil der Läden im Marktviertel macht mit zu
+**Letzter Sonntag im Oktober — Ende der Kursaison** · Kurhaus · Kurbetrieb Nesborg · *formelbasiert* · danach schließt das Kurhaus bis April; ein Teil der Läden im Marktviertel macht mit zu
 
 ### November
 
@@ -165,13 +165,13 @@ dokumentart: register
 
 **24. Dezember, nachmittags — Krippenspiel der Domsingschule** · Dom St. Petri · Domsingschule · *fest*
 
-**Heiligabend — Christmette** · Dom St. Petri, 22 Uhr · Bischof Konrad Steinkamp · *fest* · die Domsingschule singt; der einzige Abend im Jahr, an dem der Dom voll ist
+**Heiligabend — Christmette** · Dom St. Petri, 22 Uhr · Bischof Konrad Steinkamp · *fest* · die Domsingschule singt; innen geschmückt, Fassade und Türme beleuchtet und schon von der Stadt aus zu sehen; der einzige Abend im Jahr, an dem der Dom voll ist
 
 ---
 
 ## 3 · Die Kirchweih
 
-**Erstes Septemberwochenende**, Mittwoch bis Dienstag. Ausgerichtet von der **Straußjugend**, einer Jahrgangsgruppe von etwa sechzehn bis Mitte zwanzig, geleitet vom **Straußvater**. Eine Kirchweih mit Strauß gibt es nur in Nesborg.
+**Erstes Septemberwochenende**, Mittwoch bis Dienstag. Ausgerichtet von der **Straußjugend**, einer Jahrgangsgruppe von etwa sechzehn bis Mitte zwanzig, geleitet vom **Straußvater**. Mit Strauß und Straußjugend gibt es sie nur in Nesborg. Reetum und Langby feiern ihre Kirchweih anders und zu einer anderen Zeit.
 
 ### Der Strauß
 
