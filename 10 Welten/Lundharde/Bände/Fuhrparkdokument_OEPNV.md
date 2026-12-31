@@ -5,7 +5,7 @@ dokumentart: kanon
 
 Organisation: [[OEPNV_der_Lundharde|ÖPNV der Lundharde]] · Gebäude: [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]] · Hafen: [[Hafenbuch_Norderhavn|Hafenbuch Norderhavn]] · Zahlen: [[Zahlenregister_der_Lundharde|Zahlenregister]]
 
-**Zieht mit:** [[OEPNV_der_Lundharde|ÖPNV der Lundharde]], Kapitel 2 bis 6 · [[Zahlenregister_der_Lundharde|Zahlenregister]] (Busse und Schiffe).
+**Zieht mit:** [[OEPNV_der_Lundharde|ÖPNV der Lundharde]], Kapitel IV und V · [[Zahlenregister_der_Lundharde|Zahlenregister]] (Busse und Schiffe).
 
 ---
 

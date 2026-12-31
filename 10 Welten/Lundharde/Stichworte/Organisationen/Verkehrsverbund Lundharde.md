@@ -12,13 +12,13 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Fünf Betreiber fahren zu einem Tarif: Deutsche Bahn, Stadtwerke Reetum, Stadtwerke Nesborg, Nordbus Lundharde und Kreisfähren Lundharde
+Fünf Träger, ein Tarif
 
 ## Stichworte
-- Was das bedeutet: Pendler aus Sandhörn zahlen die Fähre mit der Monatskarte mit und nutzen sie wie einen Bus
+- Nicht im Verbund: die Weiße Flotte Lundharde mit den Rundfahrtschiffen
 
 ## Verbunden mit
-- [[Lundharde]] · [[Reetum]] · [[Nesborg]] · [[Sandhörn]]
+- [[Lundharde]]
 
 ## Fundstellen
 - [[OEPNV_der_Lundharde#Der Verkehrsverbund Lundharde]]

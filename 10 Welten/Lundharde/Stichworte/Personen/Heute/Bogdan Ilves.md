@@ -10,7 +10,7 @@ organisation: []
 rolle: "Busfahrer"
 ort: ["[[Nordhörn]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum", "OEPNV_der_Lundharde", "Stadtbuch_Reetum", "Schulsystem_der_Lundharde"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum", "Schulsystem_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Bogdan Ilves
@@ -23,7 +23,6 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - fährt die Linie durch Nordhörn, morgens die Schulfahrten
 - Er kennt jedes Kind, das regelmäßig zu spät kommt, und wartet trotzdem
-- fährt die Linie durch Nordhörn und wartet morgens auf jedes Kind, das regelmäßig zu spät kommt
 - Nordhörn
 - Bogdan Ilves (48) fährt die Schulfahrten durch Nordhörn
 
@@ -32,6 +31,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Nordhörn]]
-- [[OEPNV_der_Lundharde#Reetum]]
 - [[Stadtbuch_Reetum#15 · Menschen]]
 - [[Schulsystem_der_Lundharde#10 · Schulwege]]
