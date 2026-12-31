@@ -141,7 +141,7 @@ Jede Hauptfigur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen.
 
 ### 3.1 · Die Hauptfiguren
 
-*(Entwurf)* Die sechs duzen sich vom ersten Satz an. Das gilt auch, wenn zwei von ihnen sich zum ersten Mal begegnen, und auch über eine Ladentheke hinweg. Wer den Namen des anderen weiß, nennt ihn beim Vornamen. Levi redet Josefine ohne Namen an. Wer wen kennt: [[Privates_Netz_Firbrook II#4 · Die Paare|Privates Netz, Abschnitt 4]].
+Die sechs duzen sich vom ersten Satz an. Das gilt auch, wenn zwei von ihnen sich zum ersten Mal begegnen, und auch über eine Ladentheke hinweg. Wer den Namen des anderen weiß, nennt ihn beim Vornamen. Levi redet Josefine ohne Namen an. Wer wen kennt: [[Privates_Netz_Firbrook II#4 · Die Paare|Privates Netz, Abschnitt 4]].
 
 ### 3.2 · In den Organisationen
 
@@ -169,7 +169,7 @@ Jede Hauptfigur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen.
 
 ### 3.4 · Die Hauptfiguren im Beruf
 
-*(Entwurf)* Treffen sich zwei der sechs im Dienst, bleiben sie beim Du und beim Vornamen, auch an der Einsatzstelle. Ist die Lage harmlos, siezen sie sich vor Patienten und Kundschaft manchmal todernst und nur zum Spaß. Hinter der nächsten Tür geht es mit dem Du weiter.
+Treffen sich zwei der sechs im Dienst, bleiben sie beim Du und beim Vornamen, auch an der Einsatzstelle. Ist die Lage harmlos, siezen sie sich vor Patienten und Kundschaft manchmal todernst und nur zum Spaß. Hinter der nächsten Tür geht es mit dem Du weiter.
 
 | Figur | Sie | Du |
 |---|---|---|
@@ -195,7 +195,7 @@ Jede Hauptfigur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen.
 | [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] | Kaffee und Rösten | Beruf: Rösterin im Café am Platz, angelernt von Melitta Mann |  |
 | | Camping | fast jede Woche mit dem eigenen Campervan unterwegs |  |
 | | Nähen | Schleifen, Kleider und Vorhänge auf der Nähmaschine ihrer Großmutter |  |
-| | Todesanzeigen *(Entwurf)* | sammelt die unfreiwillig komischen in einem Album |  |
+| | Todesanzeigen | sammelt die unfreiwillig komischen in einem Album |  |
 | [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] | Notfallmedizin und Anästhesie | Beruf: Fachärztin und Notärztin am Klinikum Firbrook, an Rennwochenenden im Medical Car |  |
 | | Gitarre | spielt richtig gut, sagt es aber niemandem |  |
 | | Rennrad | fährt Pässe gegen die eigene Zeit |  |
@@ -210,8 +210,6 @@ Jede Hauptfigur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen.
 | | Kleider der Fünfziger | trägt sie, sucht sie aus zweiter Hand und bessert die Säume selbst aus |  |
 
 ### 4.2 · Wer mit wem auf Augenhöhe redet
-
-*(Entwurf)*
 
 | Thema | Wer | Wie sie darüber reden |
 |---|---|---|

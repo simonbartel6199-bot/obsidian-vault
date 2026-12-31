@@ -1379,6 +1379,8 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 *der Platz vor der Feldkirche mit Bäckerei, Metzgerei, Dorfladen, Wirtshaus, Friseur und Blumenladen, der Kirchhof mit den Pestgräbern*
 
+**Jean-Claude Riordan (66), Brot von gestern** — saß bis zur Rente im Bürgerbüro hinter den Fundsachen und hielt es danach genau drei Wochen zu Hause aus. Seitdem verkauft er aus einem alten Pferdeanhänger das Brot, das in den Bäckereien liegen geblieben ist. Viel geändert habe sich nicht, sagt er, nur holten die Leute ihre Sachen jetzt schneller ab.
+
 **Éamonn Kearney (64), Küster der Feldkirche** — schließt morgens die Feldkirche auf, läutet die kleine Glocke im Rautenturm und hält den Kirchhof in Ordnung. Zeigt jedem, der fragt, in der Sakristei die Laterne des Laternenanzünders und lässt niemanden sie anfassen.
 
 **Nick Olaus (61), Rentner** — war Postbote, bis der Dorfladen die Post übernahm, und ist seitdem jeden Advent der Nikolaus am Eannaplatz, mit echtem Bart. Den Witz über seinen Namen kennt er; er sagt, er habe den Namen zuerst gehabt.
@@ -1401,7 +1403,7 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 #### Leise Verbindungen
 
-Kearney läutet, Pfarrerin Reinhardt predigt, und nach dem Gottesdienst gehen alle zu Cameron. Burkhardt bäckt, Kühn rollt die Stollen, Gagné kauft bei den Höfen. Farrell stellt das erste Licht an Eannas Grab, Olaus kommt im Advent als Nikolaus, und Llewellyn und Atkinson wissen, was im Viertel los ist.
+Kearney läutet, Pfarrerin Reinhardt predigt, und nach dem Gottesdienst gehen alle zu Cameron. Burkhardt bäckt, Kühn rollt die Stollen, Riordan verkauft am nächsten Tag, was übrig blieb, und Gagné kauft bei den Höfen. Farrell stellt das erste Licht an Eannas Grab, Olaus kommt im Advent als Nikolaus, und Llewellyn und Atkinson wissen, was im Viertel los ist.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Kirchacker, Abschnitt 2.1.*
 
@@ -1565,7 +1567,7 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 
 ---
 
-**Verteilung Kirchacker.** Zehn Benannte am Eannaplatz, fünfzehn am Aubry-Ring mit Gérald und Isabel Texier, im Fachwerkviertel mit dem Bürgermeister a. D. zwölf, an den Holzhäusern und Höfen mit Simon Bartel zwanzig, am Stadion mit dem Stadionsprecher zwölf: 69. Alter von 9 bis 89, Median rund 46. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas, Valérie Côté und Hélène Tétreault.
+**Verteilung Kirchacker.** Elf Benannte am Eannaplatz, fünfzehn am Aubry-Ring mit Gérald und Isabel Texier, im Fachwerkviertel mit dem Bürgermeister a. D. zwölf, an den Holzhäusern und Höfen mit Simon Bartel zwanzig, am Stadion mit dem Stadionsprecher zwölf: 70. Alter von 9 bis 89, Median rund 46. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas, Valérie Côté und Hélène Tétreault.
 
 ## Motorsport
 

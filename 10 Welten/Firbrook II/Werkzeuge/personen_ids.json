@@ -1,6 +1,6 @@
 {
  "kuerzel": "F2",
- "naechste": 1669,
+ "naechste": 1670,
  "personen": [
   {
    "id": "F2-P-00001",
@@ -16727,6 +16727,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Schneiderin im Ruhestand; Hang"
+  },
+  {
+   "id": "F2-P-01669",
+   "seit": "2026-12-31",
+   "name": "Jean-Claude Riordan",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Jean-Claude Riordan.md",
+   "geburtsjahr": 1960,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Brot von gestern; Eannaplatz und Feldkirche"
   }
  ],
  "weltjahr": 2026,

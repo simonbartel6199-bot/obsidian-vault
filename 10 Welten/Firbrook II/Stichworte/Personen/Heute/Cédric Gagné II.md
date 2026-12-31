@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Benoît MacRae II|Benoît MacRae]] · [[Delyth Robertson II|Delyth Robertson]] · [[Falko Burkhardt II|Falko Burkhardt]] · [[Jonte Kühn II|Jonte Kühn]] · [[Simon Bartel II|Simon Bartel]] · [[Stuart Paterson II|Stuart Paterson]] · [[Eannaplatz II|Eannaplatz]]
+- [[Kirchacker II|Kirchacker]] · [[Benoît MacRae II|Benoît MacRae]] · [[Delyth Robertson II|Delyth Robertson]] · [[Falko Burkhardt II|Falko Burkhardt]] · [[Jean-Claude Riordan II|Jean-Claude Riordan]] · [[Jonte Kühn II|Jonte Kühn]] · [[Simon Bartel II|Simon Bartel]] · [[Stuart Paterson II|Stuart Paterson]] · [[Eannaplatz II|Eannaplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Eannaplatz und Feldkirche|Buch_der_Menschen_Firbrook › Eannaplatz und Feldkirche]]

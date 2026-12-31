@@ -5,9 +5,9 @@ dokumentart: arbeit
 
 *Stand 2026-12-31. Erzeugt von `Werkzeuge/karte_db.py` nach jedem Push. Arbeitsliste, kein Kanon.*
 
-**Punkte auf dem Stadtplan:** Betrieb 78 von 101 · Organisation 7 von 20 · Verein 6 von 32 · davon abgeleitet 56
+**Punkte auf dem Stadtplan:** Betrieb 79 von 101 · Organisation 7 von 20 · Verein 6 von 32 · davon abgeleitet 57
 
-## Ohne Punkt auf dem Stadtplan (81)
+## Ohne Punkt auf dem Stadtplan (80)
 
 - Krämerstraße 8 (adresse)
 - Almhütten (Gebirge) (bauwerk)
@@ -30,7 +30,6 @@ dokumentart: arbeit
 - Wohngebiet Unterstadt (bauwerk)
 - Autohaus Webb (betrieb)
 - Bauunternehmen Duffy (betrieb)
-- Bestattungshaus Marechal (betrieb) · grob über Straße, Haworthstraße
 - Brückenhaus (betrieb) · grob über Straße, Thibodeaustraße
 - Bäckerei Stollen (betrieb)
 - General Store Hynes (betrieb)
@@ -94,14 +93,13 @@ dokumentart: arbeit
 ## Punkt außerhalb des Viertels laut Band (0)
 
 
-## Hausnummer nicht auf dem Plan (1)
+## Hausnummer nicht auf dem Plan (0)
 
-- Haworthstraße 3: Hausnummer 3 steht nicht an der Haworthstraße auf dem Plan
 
 ## Beschriftung des Plans, die im Kanon nicht vorkommt (0)
 
 
-## Abgeleitete Punkte (56)
+## Abgeleitete Punkte (57)
 
 *Aus Adresse, Haus, Ort oder Text der Bände; „Straße“ heißt Mitte des Verlaufs, „Viertel“ und „Dorf“ nur grob.*
 
@@ -110,6 +108,7 @@ dokumentart: arbeit
 - Idriskai 13–14 (adresse) · Haus, Lager 9 (Gartenfeld)
 - Ó-Ceallaigh-Straße 7 (adresse) · Haus, Krankenhaus (Klosterbrunn)
 - Apotheke am Park (betrieb) · Hausnummer, Ó-Ceallaigh-Straße 32
+- Bestattungshaus Marechal (betrieb) · Hausnummer, Haworthstraße 3
 - Blumen Pendleton (betrieb) · Hausnummer, Ó-Ceallaigh-Straße 30
 - Bootsbau Martensen (betrieb) · Hausnummer, Räucherweg 27
 - Buchhandlung Davies (betrieb) · Platz, Hauptplatz
