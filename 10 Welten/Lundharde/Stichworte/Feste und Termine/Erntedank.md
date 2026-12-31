@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Beweglich, Erntedanksonntag
 
 ## Stichworte
-- alle vier Kirchen · die Gemeinden · beweglich · die Gaben kommen von den Höfen Nordauwisch und Bargenhof
+- alle vier Kirchen; die Höfe des Umlands stellen die Gaben, Nordauwisch und Bargenhof liefern
 
 ## Verbunden mit
 - [[Nesborg]] · [[Nordauwisch]] · [[Bargenhof]]
 
 ## Fundstellen
-- [[Jahrbuch_Nesborg#Oktober]]
+- [[Jahrbuch_Nesborg#September]]

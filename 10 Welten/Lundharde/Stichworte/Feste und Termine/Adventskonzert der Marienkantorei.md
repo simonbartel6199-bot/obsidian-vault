@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 2. Advent
 
 ## Stichworte
-- Marienkirche · Marienkantorei · beweglich · seit Jahren ausverkauft
+- Marienkirche; ausverkauft, seit Jahren
 
 ## Verbunden mit
-- [[Reetum]] · [[Marienkantorei]]
+- [[Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Dezember]]

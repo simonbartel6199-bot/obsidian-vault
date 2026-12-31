@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Beweglich, Pfingstwochenende
 
 ## Stichworte
-- Marienkirche und Kirchplatz · beweglich · das älteste Fest der Stadt, drei Tage, mit Karussell für die Kinder und Bierzelt auf dem Markt
+- Marienkirche und Kirchplatz; ältestes Fest der Stadt, drei Tage, mit Karussell für die Kinder und Bierzelt auf dem Markt
 
 ## Verbunden mit
 - [[Reetum]]

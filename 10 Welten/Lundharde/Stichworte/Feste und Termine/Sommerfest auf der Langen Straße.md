@@ -15,10 +15,9 @@ tags: [lundharde, stichwort, fest, entwurf]
 3. Samstag im Juni
 
 ## Stichworte
-- Lange Straße · Dorfverein Langby · formelbasiert
 
 ## Verbunden mit
-- [[Langby]] · [[Lange Straße]] · [[Dorfverein Langby]]
+- [[Langby]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#2 · Langby]]
+- [[Kreisterminkalender_der_Lundharde#02 · Langby]]

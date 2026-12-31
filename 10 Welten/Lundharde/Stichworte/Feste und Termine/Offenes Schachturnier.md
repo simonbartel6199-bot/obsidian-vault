@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 3. Wochenende im Juli
 
 ## Stichworte
-- Gemeindesaal im Sülzviertel · Schachclub Nesborg · formelbasiert · seit 1998, zwei Tage
+- Gemeindesaal im Sülzviertel; Arnold Frey richtet es seit 1998 aus, gespielt wird über zwei Tage
 
 ## Verbunden mit
-- [[Nesborg]] · [[Sülzviertel]] · [[Schachclub Nesborg]]
+- [[Nesborg]] · [[Sülzviertel]] · [[Arnold Frey]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#Juli]]

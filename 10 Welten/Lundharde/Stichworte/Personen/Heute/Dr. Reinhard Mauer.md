@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Reinhard Mauer (68), Vorsitzender des Denkmalschutzvereins Reetum
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Reetum]] · [[Denkmalschutzverein Reetum]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Denkmalschutzverein Reetum]]

@@ -25,7 +25,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Nicole Duwe (39), Pensionswirtin — leitet den Feuerwehrverein
 
 ## Verbunden mit
-- [[Bakendorp]] · [[Grünkohlabend]]
+- [[Bakendorp]] · [[Feuerwehrverein Bakendorp]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Feuerwehrverein Bakendorp]]

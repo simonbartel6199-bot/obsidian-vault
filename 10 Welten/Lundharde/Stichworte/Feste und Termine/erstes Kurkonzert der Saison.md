@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. Sonntag im Mai
 
 ## Stichworte
-- Kurhausterrasse · Kurverein Nesborg · formelbasiert
+- Kurhausterrasse
 
 ## Verbunden mit
-- [[Nesborg]] · [[Kurverein Nesborg]]
+- [[Nesborg]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#Mai]]

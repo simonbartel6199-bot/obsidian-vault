@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. Montag im April
 
 ## Stichworte
-- Hochschule für Ozeanografie · Hochschule · formelbasiert · die Cafés im Kaiviertel füllen sich
+- Hochschule für Ozeanografie; die Stadt füllt sich wieder, die Cafés im Kaiviertel merken es zuerst
 
 ## Verbunden mit
 - [[Reetum]] · [[Hochschule für Ozeanografie (Reetum)]] · [[Kaiviertel]]

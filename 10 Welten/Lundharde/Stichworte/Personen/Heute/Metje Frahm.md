@@ -27,7 +27,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - betreut beide Gemeinden, weil keine groß genug für eine eigene Stelle ist, und fährt jeden zweiten Sonntag nach Sandhörn
 
 ## Verbunden mit
-- [[Langby]] · [[Sandhörn]] · [[Strandgottesdienst]]
+- [[Langby]] · [[Sandhörn]]
 
 ## Fundstellen
 - [[Dorfbuch_Langby#Kirche]]

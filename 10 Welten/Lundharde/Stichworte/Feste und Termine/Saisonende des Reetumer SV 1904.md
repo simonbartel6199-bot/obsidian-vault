@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letzter Sonntag im Mai
 
 ## Stichworte
-- Wallstadion · Reetumer SV 1904 · formelbasiert · letztes Heimspiel, danach ruht der Rasen bis August
+- Wallstadion; letztes Heimspiel, danach wird der Rasen bis August in Ruhe gelassen
 
 ## Verbunden mit
-- [[Reetum]] · [[Reetumer SV 1904]]
+- [[Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Mai]]

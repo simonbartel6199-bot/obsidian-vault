@@ -44,7 +44,7 @@ Einwohner: 500 in rund zweihundert Haushalten
 - Hilfe von außen: Der Rettungswagen kommt aus Reetum, die Polizeistreife meist auch
 
 ## Verbunden mit
-- [[Feuerwehr Holtum]] · [[Lehner Bergland]] · [[Buchenwald]] · [[Reetum]] · [[Nesborg]] · [[Osterlund]] · [[Sandweg]] · [[Sibbert Dethlefs]] · [[Ihno Fedders]] · [[Feuerwache Sandhörn]] · [[Gerätehaus Holtum]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Dorffest (Holtum)]] · [[Fackelwanderung durchs Bergland (Holtum)]] · [[Fackelwanderung durchs Bergland (Osterlund)]] · [[Wintergrillen des Wandervereins]] · [[Bente Zeller]] · [[Bjørn Lindqvist]] · [[Ede Hufschmidt]] · [[Jörgen Tychsen]] · [[Marianne Madsen]] · [[Metke Quedens]] · [[Rixte Rohwer]] · [[Koppelweg]] · [[Köhlerweg]] · [[Norderweg]]
+- [[Feuerwehr Holtum]] · [[Lehner Bergland]] · [[Buchenwald]] · [[Reetum]] · [[Nesborg]] · [[Osterlund]] · [[Sandweg]] · [[Sibbert Dethlefs]] · [[Ihno Fedders]] · [[Feuerwache Sandhörn]] · [[Gerätehaus Holtum]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Dorffest (Holtum)]] · [[Fackelwanderung durchs Bergland (Holtum)]] · [[Wintergrillen des Wandervereins]] · [[Bente Zeller]] · [[Bjørn Lindqvist]] · [[Ede Hufschmidt]] · [[Jörgen Tychsen]] · [[Marianne Madsen]] · [[Metke Quedens]] · [[Rixte Rohwer]] · [[Koppelweg]] · [[Köhlerweg]] · [[Norderweg]] · [[Wanderverein Holtum]]
 
 ## Fundstellen
 - [[Dorfbuch_Holtum]]

@@ -23,7 +23,7 @@ Im Juli richtet der Verein ein Sportfest mit Turnieren für alle Jugendmannschaf
 - Volker Bauer (58), Vorsitzender des Nesborger FK 1911
 
 ## Verbunden mit
-- [[Nesborg]] · [[Maik Hartmann]] · [[Volker Bauer]] · [[Sportfest des Nesborger FK 1911]]
+- [[Nesborg]] · [[Maik Hartmann]] · [[Volker Bauer]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Nesborger FK 1911]]

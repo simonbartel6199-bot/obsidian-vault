@@ -20,7 +20,7 @@ Sie betreuen Salzwiesen, Dünen und die Bakenplate, zählen im Frühjahr und Her
 - In der Küstenpflege der Inselverwaltung arbeiten praktisch dieselben Leute, nur bezahlt
 
 ## Verbunden mit
-- [[Bakendorp]] · [[Joachim Schacht]] · [[Vogelzählungen]]
+- [[Bakendorp]] · [[Joachim Schacht]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Naturfreunde Bakenoog]]

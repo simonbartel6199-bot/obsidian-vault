@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Ab Januar
 
 ## Stichworte
-- Nesborg-Arena · Nesborger HV · lose · neben dem Handball Konzerte und Messen
+- neben dem Handball Konzerte und Messen; die Halle trägt sich nur, weil sie nicht nur Sport spielt
 
 ## Verbunden mit
-- [[Nesborg]] · [[Nesborg-Arena]] · [[Nesborger HV]]
+- [[Nesborg]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#Januar]]

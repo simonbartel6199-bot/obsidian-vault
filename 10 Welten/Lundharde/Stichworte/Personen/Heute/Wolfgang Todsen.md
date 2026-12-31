@@ -25,7 +25,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Wolfgang Todsen (64), Vorsitzender — fährt mit dem Chor einmal im Jahr nach Reetum
 
 ## Verbunden mit
-- [[Sandhörn]] · [[Reetum]]
+- [[Sandhörn]] · [[Reetum]] · [[Shantychor Sandhörn]]
 
 ## Fundstellen
 - [[Musikszene_der_Lundharde#Shantychor Sandhörn]]

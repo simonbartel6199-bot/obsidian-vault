@@ -25,7 +25,7 @@ Baujahr: 17. Jahrhundert, solange Frederikskoog Zollfreiheit hatte · Stil: Back
 - Das Dach: Steildach, Reet oder Pfannen wie im Ort üblich
 
 ## Verbunden mit
-- [[Frederikskoog]] · [[Vereinsabend des Hollandschen Krings]] · [[Hollandsche Kring Frederikskoog]]
+- [[Frederikskoog]] · [[Hollandsche Kring Frederikskoog]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-14 · Alte Waage · B]]

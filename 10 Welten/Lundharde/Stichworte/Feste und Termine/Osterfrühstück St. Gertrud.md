@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Beweglich, Ostersonntag
 
 ## Stichworte
-- Gemeindehaus St. Gertrud, Nordhörn · Pfarrer Aloys Terbeck · beweglich · statt eines Gottesdienstes, kostenlos und für alle, auch für Leute von außerhalb der Gemeinde, mit kurzer Andacht und Livemusik
+- Gemeindehaus St. Gertrud, Nordhörn; statt Gottesdienst ein großes, kostenloses Frühstück für alle, mit kurzer Andacht und Livemusik
 
 ## Verbunden mit
-- [[Reetum]] · [[St. Gertrud (Reetum)]] · [[Nordhörn]] · [[Aloys Terbeck]]
+- [[Reetum]] · [[St. Gertrud (Reetum)]] · [[Nordhörn]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#April]]

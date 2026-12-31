@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. Wochenende im Juli
 
 ## Stichworte
-- Sportanlage an der Landstraße · Nesborger FK 1911 · formelbasiert · Turniere für alle Jugendmannschaften, abends Bierzelt
+- Sportanlage an der Landstraße; Turniere für alle Jugendmannschaften, abends Bierzelt
 
 ## Verbunden mit
-- [[Nesborg]] · [[Nesborger FK 1911]]
+- [[Nesborg]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#Juli]]

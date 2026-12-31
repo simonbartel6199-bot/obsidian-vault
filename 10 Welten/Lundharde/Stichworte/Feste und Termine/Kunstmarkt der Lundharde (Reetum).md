@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 3. Sonntag im September
 
 ## Stichworte
-- Marktplatz · Kunstverein Lundharde · formelbasiert · rund vierzig Stände, Galerien, Ateliers und Kunsthandwerk aus dem ganzen Kreis
+- Marktplatz; rund vierzig Stände, Kunstverein, Galerien, Ateliers und Kunsthandwerker aus dem ganzen Kreis
 
 ## Verbunden mit
-- [[Reetum]] · [[Kunstverein Lundharde]]
+- [[Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#September]]

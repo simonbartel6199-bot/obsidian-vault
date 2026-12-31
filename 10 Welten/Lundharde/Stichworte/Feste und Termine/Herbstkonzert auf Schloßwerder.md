@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 3. Sonntag im Oktober
 
 ## Stichworte
-- Barockgarten, bei Regen Prunksaal · Familie von Ehrenfeld · formelbasiert · offen für alle, mit Karte
+- Barockgarten, bei Regen Prunksaal; Konzertreihe der Familie von Ehrenfeld, offen für alle, Tickets erforderlich
 
 ## Verbunden mit
 - [[Reetum]]

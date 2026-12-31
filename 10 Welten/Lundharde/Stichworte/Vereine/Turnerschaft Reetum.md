@@ -23,7 +23,7 @@ Sie stellt die Leichtathleten des Kreises
 - Im Juli richtet sie das Sportfest aus
 
 ## Verbunden mit
-- [[Reetum]] · [[Karin Reck]] · [[Sportfest der Turnerschaft]]
+- [[Reetum]] · [[Karin Reck]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Turnerschaft Reetum]]

@@ -25,7 +25,7 @@ Baujahr: um 1480 · Stil: Spätgotik, Backstein · Standort: Nordfront des Markt
 - Der Grundriss: Im Erdgeschoss ein großer Saal über die volle Tiefe — der ehemalige Versammlungsraum der Gilde, mit offener Balkendecke auf Unterzügen
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Krämerstraße]] · [[Konzert von Leuchtfeuer]] · [[Kunsthandwerkermarkt]]
+- [[Marktviertel (Reetum)]] · [[Krämerstraße]] · [[Kunsthandwerkermarkt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-08 · Bürgerhaus am Markt · B]]

@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. Samstag im August
 
 ## Stichworte
-- Wallstadion · Reetumer SV 1904 · formelbasiert · zu den Heimspielen kommt der halbe Kreis
+- Wallstadion
 
 ## Verbunden mit
-- [[Reetum]] · [[Reetumer SV 1904]]
+- [[Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#August]]

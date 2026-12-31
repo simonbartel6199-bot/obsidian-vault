@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 3. Samstag im September
 
 ## Stichworte
-- Bahnhof und Lokschuppen · Eisenbahnverein Reetum · formelbasiert · beide Maschinen unter Dampf, ohne Fahrt; man darf auf den Führerstand, in die Grube schauen und Kohle schaufeln
+- Bahnhof und Lokschuppen; beide Maschinen stehen unter Dampf, aber es wird nicht gefahren — man darf auf den Führerstand, in die Grube schauen und Kohle schaufeln
 
 ## Verbunden mit
-- [[Reetum]] · [[Eisenbahnverein Reetum]]
+- [[Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#September]]

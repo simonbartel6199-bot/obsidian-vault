@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letzter Sonntag im August
 
 ## Stichworte
-- Kleingartenanlage Am Wall · Kleingartenverein Am Wall · formelbasiert · nur mit Einladung
+- Kleingartenanlage Am Wall; kleines Fest hinter den Hecken, zu dem man eingeladen werden muss
 
 ## Verbunden mit
-- [[Reetum]] · [[Kleingartenanlage Am Wall (Reetum)]] · [[Kleingartenverein Am Wall]]
+- [[Reetum]] · [[Kleingartenanlage Am Wall (Reetum)]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#August]]

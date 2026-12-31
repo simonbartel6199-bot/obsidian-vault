@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 2. Advent
 
 ## Stichworte
-- Dom St. Petri · Domchor Nesborg · beweglich
+- Dom; der beste Chor des Kreises, und der einzige, der auch auswärts singt
 
 ## Verbunden mit
-- [[Nesborg]] · [[Dom St. Petri (Nesborg)]] · [[Domchor Nesborg]]
+- [[Nesborg]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#Dezember]]

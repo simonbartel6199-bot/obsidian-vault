@@ -60,7 +60,7 @@ Reetum und Nesborg sind der Knoten: Bahn verbindet beide mit Frederikskoog und L
 
 ## Die wichtigsten Zahlen
 
-45 Sitze im Kreistag · 150 Gebäude im Gebäudeführer · 195 Einsatzfahrzeuge und Boote · 48 Vereine · 777 km Straßennetz · 32 ÖPNV-Linien. → *Zahlenregister der Lundharde*
+45 Sitze im Kreistag · 150 Gebäude im Gebäudeführer · 195 Einsatzfahrzeuge und Boote · 48 Vereine · 772 km Straßennetz · 32 ÖPNV-Linien. → *Zahlenregister der Lundharde*
 
 ---
 

@@ -32,4 +32,3 @@ Baujahr: 1867 · Stil: Gründerzeit, Neorenaissance · Standort: Westseite des M
 - [[Gebaeudefuehrer_der_Lundharde#R-05 · Landratsamt · A]]
 - [[Kreisbuch_der_Lundharde#Der Sitz]]
 - [[Stadtbuch_Reetum#Rund um den Platz]]
-- [[Zahlenregister_der_Lundharde#Politik und Verwaltung]]

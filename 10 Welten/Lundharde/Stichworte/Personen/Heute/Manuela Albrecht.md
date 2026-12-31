@@ -23,7 +23,7 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 
 ## Verbunden mit
-- [[Nesborg]] · [[Sommerfest des Kurvereins]]
+- [[Nesborg]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Kurverein Nesborg]]

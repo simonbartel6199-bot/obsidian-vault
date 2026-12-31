@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Heidi Lund (41), Vorsitzende — kümmert sich mit dem Verein um Feste, Strandsäuberung und die Bänke am Anger
 
 ## Verbunden mit
-- [[Sandhörn]] · [[Strandsäuberung]]
+- [[Sandhörn]] · [[Ortsverein Sandhörn]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Ortsverein Sandhörn]]

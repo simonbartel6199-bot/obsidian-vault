@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Beweglich, am Tag des Sturmflutgedenkens
 
 ## Stichworte
-- Schifferkirche · Dorfverein Langby · fest · eine eigene kleine Feier neben der Reetumer; das Datum ist (offen)
+- eigene, kleinere Zeremonie neben der Reetumer Hauptfeier
 
 ## Verbunden mit
 - [[Langby]] · [[Dorfverein Langby]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#2 · Langby]]
+- [[Kreisterminkalender_der_Lundharde#02 · Langby]]

@@ -15,13 +15,13 @@ tags: [lundharde, stichwort, fest, entwurf]
 2. Wochenende im Januar · 2. Wochenende im April · 2. Wochenende im Juli · 2. Wochenende im Oktober
 
 ## Stichworte
-- Feuerwache und wechselndes Gelände · Feuerwehr Nesborg · formelbasiert · eine von vieren im Jahr
-- Feuerwache und wechselndes Gelände · Feuerwehr Nesborg · formelbasiert · eine von vieren im Jahr
-- Feuerwache und wechselndes Gelände · Feuerwehr Nesborg · formelbasiert · eine von vieren im Jahr
-- Feuerwache und wechselndes Gelände · Feuerwehr Nesborg · formelbasiert · die letzte der vier, vor der Sturmflutsaison
+- Feuerwache und wechselndes Gelände; gemeinsame Übung von Hauptamt und Freiwilliger Wehr, eine von vieren im Jahr
+- Feuerwache und wechselndes Gelände; gemeinsame Übung von Hauptamt und Freiwilliger Wehr, eine von vieren im Jahr
+- Feuerwache und wechselndes Gelände
+- Feuerwache und wechselndes Gelände; die letzte der vier Übungen, bewusst kurz vor Beginn der Sturmflutsaison
 
 ## Verbunden mit
-- [[Nesborg]] · [[Feuerwehr Nesborg]]
+- [[Nesborg]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#Januar]]

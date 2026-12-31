@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Ganzer Monat
 
 ## Stichworte
-- alle Grundschulen · Feuerwehr Reetum · formelbasiert · zwei Wochen lang in den dritten Klassen
+- alle Grundschulen; die Wehr geht durch die dritten Klassen, jedes Jahr dieselben zwei Wochen
 
 ## Verbunden mit
-- [[Reetum]] · [[Feuerwehr Reetum]] · [[Nadine Frederiksen]]
+- [[Reetum]] · [[Nadine Frederiksen]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#November]]

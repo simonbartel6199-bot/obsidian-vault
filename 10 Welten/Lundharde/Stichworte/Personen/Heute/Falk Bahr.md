@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - ist selbst Fischer
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Reetum]] · [[Fischereiverein Reetum]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Fischereiverein Reetum]]

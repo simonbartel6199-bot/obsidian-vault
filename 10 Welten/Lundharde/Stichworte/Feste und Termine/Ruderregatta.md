@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 3. Sonntag im Juni
 
 ## Stichworte
-- Kanal zwischen Lundburgbrücke und Herrenbrücke · Ruderclub Nesborg · formelbasiert · viele Zuschauer auf beiden Brücken
+- Kanal zwischen Lundburgbrücke und Herrenbrücke; kurze Strecke, viele Zuschauer auf beiden Brücken
 
 ## Verbunden mit
-- [[Nesborg]] · [[Ruderclub Nesborg]]
+- [[Nesborg]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#Juni]]

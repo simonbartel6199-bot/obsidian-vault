@@ -18,7 +18,7 @@ Das teuerste Viertel der Stadt, durch das jeden Tag Fremde gehen
 - Was dort steht: Den Dom umgeben Domplatz, Kreuzgang und Domhof (N-04) mit Dompropstei, Domsingschule und Bistumsverwaltung
 
 ## Verbunden mit
-- [[Nesborg]] · [[Barocke Backsteinzeilen (Nesborg)]] · [[Domhof (Nesborg)]] · [[Domplatz (Nesborg)]] · [[Domschule (Nesborg)]] · [[Kreuzgang mit Kräutergarten (Nesborg)]] · [[Lundburggasse (Nesborg)]] · [[Stintmarkt (Nesborg)]] · [[Lebendiger Adventskalender]] · [[Tag des offenen Denkmals (Nesborg)]] · [[Alma Petersen]] · [[Gesa Momsen]] · [[Der Schatz der Lundburg]] · [[Beginenweg]] · [[Bischofsgang]] · [[Grüner Weg]] · [[Kapitelstraße]] · [[Küsterweg]] · [[Lundburggasse]] · [[Propsteistraße]]
+- [[Nesborg]] · [[Barocke Backsteinzeilen (Nesborg)]] · [[Domhof (Nesborg)]] · [[Domplatz (Nesborg)]] · [[Domschule (Nesborg)]] · [[Kreuzgang mit Kräutergarten (Nesborg)]] · [[Lundburggasse (Nesborg)]] · [[Stintmarkt (Nesborg)]] · [[Beleuchtete Häuser im Dorfteil]] · [[Lebendiger Adventskalender]] · [[Tag des offenen Denkmals (Nesborg)]] · [[Alma Petersen]] · [[Gesa Momsen]] · [[Der Schatz der Lundburg]] · [[Beginenweg]] · [[Bischofsgang]] · [[Grüner Weg]] · [[Kapitelstraße]] · [[Küsterweg]] · [[Lundburggasse]] · [[Propsteistraße]] · [[Heimatverein Nesborg]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#6 · Domhalbinsel]]

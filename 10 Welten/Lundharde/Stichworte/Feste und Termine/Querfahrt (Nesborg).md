@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 3. Sonntag im August
 
 ## Stichworte
-- Lundsee zwischen Nesborg und Reetum · Ruderclub Nesborg und Ruderverein Reetum · formelbasiert · im Achter quer über den See, Start und Ziel wechseln jährlich
+- Lundsee zwischen Nesborg und Reetum; Achter quer über den See gegen den Ruderverein Reetum
 
 ## Verbunden mit
-- [[Nesborg]] · [[Lundsee]] · [[Reetum]] · [[Ruderclub Nesborg]] · [[Ruderverein Reetum]]
+- [[Nesborg]] · [[Lundsee]] · [[Reetum]] · [[Ruderverein Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#August]]

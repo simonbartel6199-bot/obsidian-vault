@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 3. Mittwoch im November
 
 ## Stichworte
-- Rathaus · Rat der Stadt · formelbasiert · die einzige Sitzung im Jahr, zu der Publikum kommt
+- Rathaus; die einzige Ratssitzung, zu der Publikum kommt
 
 ## Verbunden mit
 - [[Nesborg]]

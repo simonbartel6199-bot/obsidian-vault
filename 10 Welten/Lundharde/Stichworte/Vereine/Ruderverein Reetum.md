@@ -22,7 +22,7 @@ Im August rudert der Achter die Querfahrt gegen Nesborg (Kapitel 10)
 - Henning Steert (52), Vorsitzender des Rudervereins Reetum
 
 ## Verbunden mit
-- [[Reetum]] · [[Enrico Reuter]] · [[Henning Steert]] · [[Nesborg]] · [[Hafenstraße]] · [[Querfahrt (Nesborg)]] · [[Querfahrt (Reetum)]]
+- [[Reetum]] · [[Enrico Reuter]] · [[Henning Steert]] · [[Nesborg]] · [[Hafenstraße]] · [[Querfahrt (Nesborg)]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Ruderverein Reetum]]

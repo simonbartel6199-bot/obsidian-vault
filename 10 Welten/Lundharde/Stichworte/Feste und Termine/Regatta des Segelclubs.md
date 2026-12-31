@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 2. Sonntag im Juni
 
 ## Stichworte
-- Lundsee vor dem Yachthafen · Segelclub Reetum · formelbasiert · offene Klassen, Start um 10 Uhr
+- Lundsee vor dem Yachthafen; offene Klassen, Startschuss um zehn
 
 ## Verbunden mit
-- [[Reetum]] · [[Lundsee]] · [[Segelclub Reetum]]
+- [[Reetum]] · [[Lundsee]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Juni]]

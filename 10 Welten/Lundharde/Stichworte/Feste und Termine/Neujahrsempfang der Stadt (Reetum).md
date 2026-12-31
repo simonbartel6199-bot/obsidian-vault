@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. Sonntag im Januar
 
 ## Stichworte
-- Rathaus, Großer Saal · Bürgermeister Moritz Bernstein · formelbasiert · geladen sind Rat, Vereine, Wirtschaft und Wehrführung
+- Rathaus, Großer Saal; Bürgermeister Moritz Bernstein spricht, danach steht man mit einem Glas herum
 
 ## Verbunden mit
 - [[Reetum]] · [[Moritz Bernstein]]

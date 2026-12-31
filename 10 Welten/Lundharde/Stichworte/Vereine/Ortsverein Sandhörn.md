@@ -20,7 +20,7 @@ Er macht die Feste, im Frühjahr die Strandsäuberung, das Adventsfeuer am Kai u
 - Heidi Lund (41), Vorsitzende des Ortsvereins Sandhörn
 
 ## Verbunden mit
-- [[Sandhörn]] · [[Heidi Lund]] · [[Strandsäuberung]] · [[Adventsfeuer am Kai]] · [[Dorffest (Sandhörn)]]
+- [[Sandhörn]] · [[Heidi Lund]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Ortsverein Sandhörn]]

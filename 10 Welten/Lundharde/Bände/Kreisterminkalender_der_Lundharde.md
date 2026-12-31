@@ -3,120 +3,106 @@ dokumentart: register
 ---
 # Kreisterminkalender der Lundharde
 
-**Zweck:** alle wiederkehrenden Termine der sechs Dörfer, jeder mit seiner Regel, damit er für jedes Jahr berechenbar bleibt.
+Sammelt die wiederkehrenden Termine der sechs Dörfer — im Format der Jahrbuch: **Formel statt Fixdatum**, damit jeder Termin für jedes Jahr berechenbar bleibt.
 
-**Aufnahmekriterium:** alles, was in einem Dorf regelmäßig wiederkehrt und in einem Band steht. Kreisweite Termine wie Höfefest, Kunstmarkt und Lundharde Live stehen in den Jahrbüchern ([[Jahrbuch_Reetum|Reetum]], [[Jahrbuch_Nesborg|Nesborg]]), Gottesdienste im [[Gemeindebuch_der_Lundharde|Gemeindebuch]], die Übungsdienste der Dorfwehren im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], Kapitel 11.
+**Weniger Termine als in den Städten** — kleinere Orte, kleinere Vereinslandschaft. Wo ein Verein fehlt, fehlt auch das Fest. Osterlund hat überhaupt keinen Verein — dort ist die Feuerwehr der Verein, und der Kalender bleibt entsprechend schmal.
 
-**Gliederung:** 1 Frederikskoog · 2 Langby · 3 Sandhörn · 4 Bakendorp · 5 Holtum · 6 Osterlund. In jedem Kapitel stehen zuerst die laufenden Termine, dann der Jahreslauf.
-
-**Je Termin:** Regel — was · wo · wer richtet aus · Art · wer kommt hin und was man wissen muss.
-
-**Arten:** *formelbasiert* (der Normalfall, „1. Samstag im März“) · *fest* (immer gleiches Datum, „23. Juni“) · *beweglich* (Kirchenjahr, „Pfingstsonntag“) · *lose* (bewusst ohne festen Tag, „Frühjahr“).
-
-*Eintragsregeln: [[Leitfaden Register und Chroniken]], Abschnitt 5 und 6a.*
+**Kreisweite Termine** wie das Höfefest oder das Sturmflutgedenken stehen in den Jahrbüchern; hier nur der Verweis, wenn ein Dorf beteiligt ist.
 
 ---
 
-## 1 · Frederikskoog
+## 01 · Frederikskoog
 
-**Einmal im Monat — Vereinsabend des Hollandschen Krings** · Alte Waage · Hollandsche Kring · *lose*
+**Hollandsche Kring** · monatlicher Vereinsabend, Alte Waage — keine feste Feier, aber regelmäßig genug für den Kalender.
 
-**2. Samstag im März — Jahreshauptversammlung der Feuerwehr** · Gerätehaus · Freiwillige Feuerwehr · *formelbasiert*
+**27. April — Koningsdag** · Markt und Grachten; oranje Fähnchen, Flohmarkt für Kinder, der Hollandsche Kring richtet es aus.
 
-**27. April — Koningsdag** · Markt und Grachten · Hollandsche Kring · *fest* · oranje Fähnchen, Flohmarkt für Kinder
+**5. Dezember — Sinterklaas** · kommt mit dem Boot die Westergracht herunter bis zum Markt, der halbe Ort steht an den Brücken.
 
-**Letztes Septemberwochenende, wenn an der Reihe — Höfefest** · wechselnder Hof im Umland · die Höfe reihum · *formelbasiert* · [[Jahrbuch_Reetum|Jahrbuch Reetum]]
+**2. Samstag im März — Jahreshauptversammlung der Feuerwehr** · Gerätehaus; Beförderungen, Bericht des Wehrführers.
 
-**Herbst — Erntemahl der Mennoniten** · Mennonitische Gemeinde · *lose* · alle tragen etwas bei
-
-**5. Dezember — Sinterklaas** · mit dem Boot die Westergracht herunter bis zum Markt · Hollandsche Kring · *fest* · der halbe Ort steht an den Brücken
-
-**24. Dezember — Turmblasen an Heiligabend** · Kirche · evangelische Gemeinde · *fest*
+**Letztes Septemberwochenende, wenn an der Reihe — Höfefest** · wechselnder Hof im Umland, rotierend mit den anderen Dörfern, *siehe Jahrbuch Reetum*.
 
 ---
 
-## 2 · Langby
+## 02 · Langby
 
-**Letzter Samstag im Februar — Kinderfasching** · Gemeindehaus · *formelbasiert* · ein kleiner Umzug für das Innendorf
+**1. Wochenende im August — Kirchweih** · Schifferkirche und Lange Straße; das Dorffest, ausgerichtet vom Dorfverein.
 
-**Beweglich, am Tag des Sturmflutgedenkens — Kranz an der Schifferkirche** · Schifferkirche · Dorfverein Langby · *fest* · eine eigene kleine Feier neben der Reetumer; das Datum ist *(offen)*
+**Letztes Augustwochenende — Erntefest** · Lange Straße.
 
-**2. Samstag im April — Jahreshauptversammlung der Feuerwehr** · Gerätehaus · Freiwillige Feuerwehr · *formelbasiert*
+**3. Samstag im Juni — Sommerfest auf der Langen Straße**
 
-**Frühsommer — Schiffergedenktag** · Schifferkirche · Kirchengemeinde Langby · *lose* · ein neues Votivschiff wird geweiht, falls jemand eines gestiftet hat
+**2. Adventswochenende — Adventsmarkt** · Lange Straße, mit den Kopflinden geschmückt — der Weihnachtsmarkt des Dorfes.
 
-**3. Samstag im Juni — Sommerfest auf der Langen Straße** · Lange Straße · Dorfverein Langby · *formelbasiert*
+**Beweglich, am Tag des Sturmflutgedenkens — Kranz an der Schifferkirche** · eigene, kleinere Zeremonie neben der Reetumer Hauptfeier.
 
-**1. Wochenende im August — Kirchweih** · Schifferkirche und Lange Straße · Dorfverein Langby · *formelbasiert* · das Dorffest
+**Letzter Samstag im Februar — Kinderfasching** · Gemeindehaus; kleiner, familiärer Umzug fürs Innendorf.
 
-**Letztes Augustwochenende — Erntefest** · Lange Straße · Dorfverein Langby · *formelbasiert*
-
-**2. Adventswochenende — Adventsmarkt** · Lange Straße · Dorfverein Langby · *beweglich* · der Weihnachtsmarkt des Dorfes, die Kopflinden sind geschmückt
+**2. Samstag im April — Jahreshauptversammlung der Feuerwehr** · Gerätehaus.
 
 ---
 
-## 3 · Sandhörn
+## 03 · Sandhörn
 
-**Dienstags — Probe des Shantychors** · Gasthaus am Kai · Shantychor Sandhörn · *formelbasiert* · rund 25 Sänger
+**Dienstags — Probe des Shantychors** · Gasthaus am Kai.
 
-**Letzter Freitag im März — Fischerskat** · Gasthaus am Kai · die Fischer · *formelbasiert* · seit Generationen dieselbe Runde
+**Strandsäuberung im Frühjahr** · Ortsverein, Strand.
 
-**Frühjahr — Strandsäuberung** · Strand · Ortsverein Sandhörn · *lose*
+**Adventsfeuer am Kai** · Advent — der Weihnachtsmarkt-Ersatz des Dorfes.
 
-**2. Samstag im Mai — Jahreshauptversammlung der Feuerwehr** · Gerätehaus · Freiwillige Feuerwehr · *formelbasiert*
+**Ganzer Advent — Beleuchtete Häuser im Dorfteil** · fast alle Häuser weihnachtlich geschmückt, kein Kalenderprinzip wie auf der Domhalbinsel drüben, einfach ein durchgehend beleuchtetes Viertel.
 
-**Sommer — Strandgottesdienst** · Anger · Pastorin Metje Frahm · *lose*
+**Letzter Freitag im März — Fischerskat** · Gasthaus am Kai; Kartenturnier unter den Fischern, informell, seit Generationen dieselbe Runde.
 
-**Letztes Juliwochenende — Dorffest** · Anger · Ortsverein Sandhörn · *formelbasiert* · mit Shantychor und Feuerwehr
+**Letztes Juliwochenende — Dorffest** · Anger; Shantychor und Feuerwehr sind dabei.
 
-**Ganzer Advent — Beleuchtete Häuser im Dorfteil** · Dorfteil · die Bewohner · *beweglich* · fast alle Häuser sind geschmückt
-
-**Vor Weihnachten — Adventsfeuer am Kai** · Kai · Ortsverein Sandhörn · *lose* · statt eines Weihnachtsmarkts
-
-**Einmal im Jahr — Feuerwehrfest** · Gerätehaus · Feuerwehrverein Sandhörn · *lose* · der Termin ist *(offen)*
+**2. Samstag im Mai — Jahreshauptversammlung der Feuerwehr** · Gerätehaus.
 
 ---
 
-## 4 · Bakendorp
+## 04 · Bakendorp
 
-**Im Januar — Grünkohlabend** · Gerätehaus · Feuerwehrverein Bakendorp · *lose* · von dem Abend lebt der Verein
+**Letzter Sonntag im Juli — Tag der Seenotretter** · Inselhafen, DGzRS-Station; bundesweiter Aktionstag, Vorführungen, Besichtigung des Kreuzers, Förderverein sammelt.
 
-**Frühjahr und Herbst — Vogelzählungen** · Salzwiesen und Bakenplate · Naturfreunde Bakenoog · *lose*
+**Vogelzählungen im Frühjahr und Herbst** · Naturfreunde, Salzwiesen und Bakenplate.
 
-**2. Samstag im Juni — Jahreshauptversammlung der Feuerwehr** · Gerätehaus · Freiwillige Feuerwehr · *formelbasiert*
+**Grünkohlabend im Januar** · Feuerwehrverein, Gerätehaus.
 
-**Letzter Sonntag im Juli — Tag der Seenotretter** · Inselhafen, DGzRS-Station · DGzRS und Förderverein der Seenotretter · *formelbasiert* · Vorführungen und Besichtigung des Kreuzers, dazu das Gedenken in der Kirche
+**Letztes Augustwochenende — Dorffest** · Hafen, alle drei Vereine gemeinsam.
 
-**Letztes Augustwochenende — Dorffest** · Hafen · alle drei Vereine · *formelbasiert*
+**Ein Adventswochenende — Weihnachtsmarkt am Hafen** · kleiner als in den Städten, aber ein ganzes Wochenende statt nur eines Nachmittags.
 
-**Ein Adventswochenende — Weihnachtsmarkt am Hafen** · Hafen · *lose* · ein ganzes Wochenende
-
----
-
-## 5 · Holtum
-
-**Sommer, jeden zweiten Sonntag — Sonntagswanderung** · wechselnde Strecke · Wanderverein Holtum · *formelbasiert* · geführt von Norbert Wehde
-
-**Winter, einmal im Monat — Sonntagswanderung** · wechselnde Strecke · Wanderverein Holtum · *lose* · geführt von Norbert Wehde
-
-**Letzter Samstag im März — Fackelwanderung durchs Bergland** · Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern, je 29 km · die Wehren aus Holtum und Osterlund · *formelbasiert* · der einzige gemeinsame Termin beider Gemeinden; der Punsch kommt aus zwei Thermoskannen, einer je Dorf
-
-**3. Samstag im April — Jahreshauptversammlung der Feuerwehr** · Gerätehaus · Freiwillige Feuerwehr · *formelbasiert*
-
-**Letztes Augustwochenende — Dorffest** · Wilke Emckes Hof, neben dem Löschfahrzeug · *formelbasiert*
-
-**2. Adventswochenende — Wintergrillen des Wandervereins** · Gerätehaus · Wanderverein Holtum · *beweglich* · statt eines Weihnachtsmarkts
+**2. Samstag im Juni — Jahreshauptversammlung der Feuerwehr** · Gerätehaus.
 
 ---
 
-## 6 · Osterlund
+## 05 · Holtum
 
-**Letzter Samstag im März — Fackelwanderung durchs Bergland** · Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern, je 29 km · die Wehren aus Holtum und Osterlund · *formelbasiert* · der einzige gemeinsame Termin beider Gemeinden; der Punsch kommt aus zwei Thermoskannen, einer je Dorf
+**Sommer, jeden zweiten Sonntag — Sonntagswanderung** · Wanderverein, wechselnde Strecke.
 
-**4. Samstag im April — Jahreshauptversammlung der Feuerwehr** · Gerätehaus im Hallenhaus · Freiwillige Feuerwehr · *formelbasiert*
+**Winter, einmal im Monat — Sonntagswanderung** · seltener, gleicher Verein.
 
-**Einmal im Jahr — Dorffest** · Dorfplatz, an der Linde · *lose* · der Termin ist *(offen)*
+**Letzter Samstag im März — Fackelwanderung durchs Bergland** · beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (29 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.**
 
-**Spätsommer — Erntefest** · Dorfplatz · *lose*
+**Letztes Augustwochenende — Dorffest** · auf Wilke Emckes Hof, wo das LHF steht und mehrere Wehrmitglieder wohnen — kein Dorfzentrum, also kein anderer Ort.
 
-**Vor Weihnachten — Adventssingen an der Linde** · Dorfplatz · *lose* · ohne Stände, statt eines Weihnachtsmarkts
+**2. Adventswochenende — Wintergrillen des Wandervereins** · Gerätehaus; ersetzt den Weihnachtsmarkt, den die Streusiedlung nicht hergibt.
+
+**3. Samstag im April — Jahreshauptversammlung der Feuerwehr** · Gerätehaus.
+
+---
+
+## 06 · Osterlund
+
+**Überhaupt kein Verein** — hier ist die Feuerwehr der Verein, und der Kalender bleibt entsprechend schmal.
+
+**Letzter Samstag im März — Fackelwanderung durchs Bergland** · beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (29 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.**
+
+**Dorffest** · auf dem Dorfplatz um die Linde — der einzige Gemeinschaftsort des Rundlings.
+
+**Erntefest** · Spätsommer, Dorfplatz — bei vierzehn Höfen naheliegend, auch ohne eigenen Verein.
+
+**Adventssingen an der Linde** · ersetzt den Weihnachtsmarkt, den 180 Einwohner nicht tragen — ohne Stände.
+
+**4. Samstag im April — Jahreshauptversammlung der Feuerwehr** · Gerätehaus im Hallenhaus.

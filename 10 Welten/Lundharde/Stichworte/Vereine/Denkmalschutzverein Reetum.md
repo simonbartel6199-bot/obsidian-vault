@@ -21,7 +21,7 @@ Die Mitglieder haben den Mauerturm in den achtziger Jahren selbst saniert und ö
 - Es gibt mehr Arbeit als Mitglieder
 
 ## Verbunden mit
-- [[Reetum]] · [[Dr. Reinhard Mauer]] · [[Tag des offenen Denkmals (Reetum)]]
+- [[Reetum]] · [[Dr. Reinhard Mauer]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Denkmalschutzverein Reetum]]

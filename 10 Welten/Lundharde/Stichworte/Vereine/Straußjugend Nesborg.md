@@ -21,7 +21,7 @@ Die Jahrgangsgruppe richtet im September die Kirchweih aus, das größte Fest de
 - Jasper Fink (24), Straußvater der Straußjugend Nesborg
 
 ## Verbunden mit
-- [[Nesborg]] · [[Jasper Fink]] · [[Kirchweih (Nesborg)]]
+- [[Nesborg]] · [[Jasper Fink]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Straußjugend Nesborg]]

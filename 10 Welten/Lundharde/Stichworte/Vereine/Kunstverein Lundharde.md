@@ -20,7 +20,7 @@ Gegründet: 1968
 - Gabriele Toft (58), Vorsitzende des Kunstvereins Lundharde
 
 ## Verbunden mit
-- [[Lundharde]] · [[Gabriele Toft]] · [[Reetum]] · [[Speicherviertel]] · [[Kunstmarkt der Lundharde (Nesborg)]] · [[Kunstmarkt der Lundharde (Reetum)]] · [[Schülerausstellung des Kunstvereins]]
+- [[Lundharde]] · [[Gabriele Toft]] · [[Reetum]] · [[Speicherviertel]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Kunstverein Lundharde]]

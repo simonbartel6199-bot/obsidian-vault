@@ -3,7 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: []
-wann: "Beweglich, am Jahrestag der letzten schweren Flut"
+wann: "Beweglich"
 quelle: ["Jahrbuch_Reetum"]
 tags: [lundharde, stichwort, fest, entwurf]
 ---
@@ -12,10 +12,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Beweglich, am Jahrestag der letzten schweren Flut
+Beweglich
 
 ## Stichworte
-- Am Deich vor dem Bardautor · fest · Kranzniederlegung mit einer Abordnung der Wehr, danach Erbsensuppe im Gerätehaus; das Datum ist (offen)
+- Am Deich vor dem Bardautor, am Jahrestag der letzten schweren Flut
 
 ## Verbunden mit
 - [[Reetum]]

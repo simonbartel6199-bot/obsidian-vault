@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 2. Wochenende im August
 
 ## Stichworte
-- Feuerwache und Hof · Feuerwehrverein Reetum · formelbasiert · Fahrzeugschau zum Einsteigen, Vorführungen und Kinderlöschen
+- Feuerwache und Hof; Fahrzeugschau, Vorführungen, Kinderlöschen, Bewirtung durch den Feuerwehrverein
 
 ## Verbunden mit
-- [[Reetum]] · [[Feuerwehrverein Reetum]]
+- [[Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#August]]

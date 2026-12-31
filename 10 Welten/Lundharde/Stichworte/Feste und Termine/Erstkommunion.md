@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Beweglich, Weißer Sonntag
 
 ## Stichworte
-- St. Marien, St. Laurentius und St. Katharinen · die katholischen Gemeinden · beweglich · in getrennten Gottesdiensten
+- St. Marien, St. Laurentius und St. Katharinen, in getrennten Gottesdiensten
 
 ## Verbunden mit
 - [[Nesborg]] · [[St. Marien (Nesborg)]] · [[St. Laurentius (Nesborg)]] · [[St. Katharinen (Nesborg)]]

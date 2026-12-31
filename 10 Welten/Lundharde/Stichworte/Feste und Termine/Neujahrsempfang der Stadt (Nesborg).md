@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. Sonntag im Januar
 
 ## Stichworte
-- Rathaus · Bürgermeisterin Hanne Wittrock · formelbasiert · geladen sind Rat, Vereine, Bistum, Kurbetrieb und Wehrführung
+- Rathaus; Bürgermeisterin Hanne Wittrock spricht, geladen sind Rat, Vereine, Bistum, Kurbetrieb und die Wehrführung
 
 ## Verbunden mit
 - [[Nesborg]] · [[Hanne Wittrock]]

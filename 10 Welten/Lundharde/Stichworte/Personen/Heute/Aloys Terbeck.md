@@ -28,7 +28,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Nordhörn
 
 ## Verbunden mit
-- [[Nordhörn]] · [[St. Gertrud (Reetum)]] · [[Osterfrühstück St. Gertrud]]
+- [[Nordhörn]] · [[St. Gertrud (Reetum)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Nordhörn]]

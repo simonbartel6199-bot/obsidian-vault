@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Heiligabend
 
 ## Stichworte
-- Dom St. Petri, 22 Uhr · Bischof Konrad Steinkamp · fest · die Domsingschule singt; innen geschmückt, Fassade und Türme beleuchtet und schon von der Stadt aus zu sehen; der einzige Abend im Jahr, an dem der Dom voll ist
+- Dom St. Petri, 22 Uhr; Bischof Konrad Steinkamp zelebriert, die Domsingschule singt
 
 ## Verbunden mit
 - [[Nesborg]] · [[Dom St. Petri (Nesborg)]] · [[Konrad Steinkamp]]

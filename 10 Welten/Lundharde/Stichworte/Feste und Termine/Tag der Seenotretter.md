@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letzter Sonntag im Juli
 
 ## Stichworte
-- Inselhafen, DGzRS-Station · DGzRS und Förderverein der Seenotretter · formelbasiert · Vorführungen und Besichtigung des Kreuzers, dazu das Gedenken in der Kirche
+- Inselhafen, DGzRS-Station; bundesweiter Aktionstag, Vorführungen, Besichtigung des Kreuzers, Förderverein sammelt
 
 ## Verbunden mit
 - [[Bakendorp]] · [[Förderverein der Seenotretter Bakendorp]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#4 · Bakendorp]]
+- [[Kreisterminkalender_der_Lundharde#04 · Bakendorp]]

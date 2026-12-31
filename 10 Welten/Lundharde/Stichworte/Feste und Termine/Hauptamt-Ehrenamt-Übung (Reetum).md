@@ -15,13 +15,13 @@ tags: [lundharde, stichwort, fest, entwurf]
 2. Wochenende im Januar · 2. Wochenende im April · 2. Wochenende im Juli · 2. Wochenende im Oktober
 
 ## Stichworte
-- Feuerwache und wechselndes Gelände · Feuerwehr Reetum · formelbasiert · eine von vieren im Jahr
-- Feuerwache und wechselndes Gelände · Feuerwehr Reetum · formelbasiert · eine von vieren im Jahr
-- Feuerwache und wechselndes Gelände · Feuerwehr Reetum · formelbasiert · eine von vieren im Jahr
-- Feuerwache und wechselndes Gelände · Feuerwehr Reetum · formelbasiert · die letzte der vier, vor der Sturmflutsaison
+- Feuerwache und wechselndes Gelände; gemeinsame Übung von Hauptamt und Freiwilliger Wehr, eine von vieren im Jahr
+- Feuerwache und wechselndes Gelände; gemeinsame Übung von Hauptamt und Freiwilliger Wehr, eine von vieren im Jahr
+- Feuerwache und wechselndes Gelände
+- Feuerwache und wechselndes Gelände; die letzte der vier Übungen, bewusst kurz vor Beginn der Sturmflutsaison
 
 ## Verbunden mit
-- [[Reetum]] · [[Feuerwehr Reetum]]
+- [[Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Januar]]

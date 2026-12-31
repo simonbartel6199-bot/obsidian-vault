@@ -23,7 +23,7 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 
 ## Verbunden mit
-- [[Nesborg]]
+- [[Nesborg]] · [[Tag des offenen Denkmals (Nesborg)]] · [[Heimatverein Nesborg]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Heimatverein Nesborg]]

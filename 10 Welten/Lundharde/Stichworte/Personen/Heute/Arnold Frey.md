@@ -23,7 +23,7 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 
 ## Verbunden mit
-- [[Nesborg]]
+- [[Nesborg]] · [[Offenes Schachturnier]] · [[Schachclub Nesborg]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Schachclub Nesborg]]

@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Beweglich, Sonntag nach Ostern
 
 ## Stichworte
-- Marienkirche und Nikolaikirche · die evangelischen Gemeinden · beweglich · in getrennten Gottesdiensten
+- Marienkirche und Nikolaikirche, in getrennten Gottesdiensten
 
 ## Verbunden mit
 - [[Reetum]]

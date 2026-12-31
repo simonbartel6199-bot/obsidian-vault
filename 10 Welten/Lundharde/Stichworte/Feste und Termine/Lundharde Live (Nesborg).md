@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 4. Samstag im Juli
 
 ## Stichworte
-- Nesborg-Arena · Kathrin Fiedler und der Nesborger HV · formelbasiert · das Musikfest des ganzen Kreises, nachmittags Blaskapelle und Chöre, abends Bands und ein Metal-Gastauftritt
+- Nesborg-Arena; das einzige kreisweite Musikfest, von Blaskapelle und Chören nachmittags bis zu Bands und einem Metal-Gastauftritt abends
 
 ## Verbunden mit
-- [[Nesborg]] · [[Nesborg-Arena]] · [[Kathrin Fiedler]] · [[Nesborger HV]]
+- [[Nesborg]] · [[Nesborg-Arena]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#Juli]]

@@ -3,179 +3,147 @@ dokumentart: register
 ---
 # Jahrbuch Nesborg
 
-**Zweck:** alle wiederkehrenden Termine in Nesborg, jeder mit seiner Regel, damit er für jedes Jahr berechenbar bleibt. Das Jahrbuch beantwortet, was an einem beliebigen Tag in der Stadt läuft. Kapitel 3 beschreibt die Kirchweih.
+Sammelt alles Wiederkehrende in Nesborg. Ersetzt keine Einzelbeschreibung, verhindert aber, dass Termine über zehn Bücher verstreut werden und dabei widersprüchlich geraten.
 
-**Aufnahmekriterium:** alles, was in Nesborg regelmäßig wiederkehrt und in einem Band steht, dazu die Dienste der Feuerwehr. Gottesdienste stehen im [[Gemeindebuch_der_Lundharde|Gemeindebuch]], Training und Proben im [[Vereinsbuch_der_Lundharde|Vereinsbuch]], die Termine der Dörfer im [[Kreisterminkalender_der_Lundharde|Kreisterminkalender]].
-
-**Gliederung:** 1 Laufende Termine · 2 Der Jahreslauf, Januar bis Dezember · 3 Die Kirchweih
-
-**Je Termin:** Regel — was · wo · wer richtet aus · Art · wer kommt hin und was man wissen muss.
-
-**Arten:** *formelbasiert* (der Normalfall, „1. Samstag im März“) · *fest* (immer gleiches Datum, „23. Juni“) · *beweglich* (Kirchenjahr, „Pfingstsonntag“) · *lose* (bewusst ohne festen Tag, „Frühjahr“).
-
-*Eintragsregeln: [[Leitfaden Register und Chroniken]], Abschnitt 5 und 6a.*
+> **Formel statt Fixdatum.** Wiederkehrende Termine tragen eine Wochentag-im-Monat-Formel — „1. Samstag im März" statt „7. März".
+>
+> **Drei Terminarten:** *formelbasiert* (der Normalfall) · *beweglich* (kirchliches Jahr) · *lose angekündigt* (bewusst ohne festen Tag).
 
 ---
 
-## 1 · Laufende Termine
+## I · Laufende Termine
 
-### Täglich und wöchentlich
+Ganzjährig, ohne Datum.
 
-**Täglich 7 bis 10 Uhr — Trinkkur** · Brunnenhaus im Kurpark · Ilse Grabowski · *formelbasiert* · rund zwanzig Leute
-
-**Täglich, morgens und vor dem Abendessen — Wandelweg** · Kurpark · *formelbasiert* · Kurgäste, alle gehen in derselben Richtung
-
-**Sechsmal die Woche — Domführungen** · Dom und Kreuzgang · Silvia Kraaz · *formelbasiert* · dreimal auf Deutsch, zweimal auf Dänisch, einmal auf Englisch
-
-**Montags und donnerstags, 7 bis 13 Uhr — Wochenmarkt** · Markt · *formelbasiert* · Höfe aus dem Umland, Fisch vom See; Renate Timmermann steht seit dreiundzwanzig Jahren an derselben Stelle
-
-**Dienstags und freitags — Probe der Domsingschule** · Dom · Christine Sengbusch · *formelbasiert* · achtzig Kinder und Jugendliche
-
-**Donnerstags und samstags, nachmittags — Hofverkauf Nordauwisch** · Verkaufsraum am Weg · Nico und Carolin Uken · *formelbasiert* · Büffelmozzarella und Käse
-
-**Jeder Zug wöchentlich — Übungsdienste der drei Löschzüge** · Feuerwache an der Herrenstraße · Feuerwehr Nesborg · *formelbasiert* · Zug 1 montags, Zug 2 mittwochs, Zug 3 freitags
-
-**Wöchentlich ab Juni, freitags — Straußsitzungen** · Straußbude · Straußvater Jasper Fink · *formelbasiert* · die Straußjugend bereitet die Kirchweih vor
-
-**Samstags 19 Uhr, September bis Mai — Heimspiele des Nesborger HV** · Nesborg-Arena · Nesborger HV · *formelbasiert* · 2. Bundesliga, 4.000 Plätze
-
-**Sonntags 16 Uhr, Mai bis September — Kurkonzerte** · Terrasse des Kurhauses, bei Regen Wandelhalle · Kurverein Nesborg · *formelbasiert*
-
-### Monatlich
-
-**1. und 2. Samstag im Monat — Sonderzug-Übungen in Reetum** · Reetum und Umgebung · Feuerwehren des Kreises · *formelbasiert* · die Nesborger Mitglieder fahren hinüber ([[Jahrbuch_Reetum|Jahrbuch Reetum]])
-
-**Erster Dienstag im Monat, 16 bis 18 Uhr — Bürgersprechstunde der Bürgermeisterin** · Rathaus · Hanne Wittrock · *formelbasiert* · für alle, ohne Anmeldung
-
-**Letzter Mittwoch im Monat, außer Juli und August — Ratssitzung** · Rathaus · Rat der Stadt · *formelbasiert* · öffentlich
+| Termin | Rhythmus | Ort und Bezug |
+|---|---|---|
+| **Wochenmarkt** | **montags und donnerstags**, 7 bis 13 Uhr | Markt; Höfe aus dem Umland, Fisch vom See. Renate Timmermann steht seit dreiundzwanzig Jahren an derselben Stelle |
+| **Trinkkur** | **täglich 7 bis 10 Uhr** | Brunnenhaus im Kurpark; Ilse Grabowski schenkt aus, zwanzig Leute nehmen es noch in Anspruch |
+| **Wandelweg** | zweimal täglich, morgens und vor dem Abendessen | Kurpark; immer in derselben Richtung — wer gegen den Strom läuft, fällt auf |
+| **Domführungen** | **sechsmal die Woche** — dreimal deutsch, zweimal dänisch, einmal englisch | Dom und Kreuzgang; Silvia Kraaz erzählt jede Führung anders |
+| **Probe der Domsingschule** | **dienstags und freitags** | Dom; achtzig Kinder und Jugendliche unter Christine Sengbusch |
+| **Hofverkauf Nordauwisch** | **donnerstags und samstags**, nachmittags | Verkaufsraum am Weg; Büffelmozzarella und Käse von Nico und Carolin Uken |
+| **Kurkonzerte** | **sonntags 16 Uhr**, Mai bis September | Terrasse des Kurhauses, bei Regen in der Wandelhalle; getragen vom Kurverein |
+| **Heimspiele des Nesborger HV** | **samstags 19 Uhr**, September bis Mai | Nesborg-Arena; 4.000 Plätze, zweite Liga |
+| **Ratssitzung** | **letzter Mittwoch im Monat**, außer Juli und August | Rathaus; 33 Mitglieder, öffentlich |
+| **Bürgersprechstunde der Bürgermeisterin** | **erster Dienstag im Monat**, 16 bis 18 Uhr | Rathaus; Hanne Wittrock, ohne Anmeldung |
+| **Übungsdienste der drei Löschzüge** | **jeder Zug wöchentlich** | Feuerwache an der Herrenstraße; Zug 1 montags, Zug 2 mittwochs, Zug 3 freitags |
+| **Sonderzug-Übungen** | **1. und 2. Samstag im Monat, in Reetum** | Nesborger Mitglieder der Sonderzüge fahren mit hinüber — *siehe Jahrbuch Reetum* |
+| **Straußsitzungen** | **wöchentlich ab Juni**, freitags | Straußbude; Vorbereitung der Kirchweih unter Straußvater Jasper Fink |
 
 ---
 
-## 2 · Der Jahreslauf
+## II · Der Jahreskalender
 
 ### Januar
 
-**Ab Januar — Hallensaison in der Arena** · Nesborg-Arena · Nesborger HV · *lose* · neben dem Handball Konzerte und Messen
+**1. Sonntag im Januar — Neujahrsempfang der Stadt** · Rathaus; Bürgermeisterin Hanne Wittrock spricht, geladen sind Rat, Vereine, Bistum, Kurbetrieb und die Wehrführung.
 
-**1. Sonntag im Januar — Neujahrsempfang der Stadt** · Rathaus · Bürgermeisterin Hanne Wittrock · *formelbasiert* · geladen sind Rat, Vereine, Bistum, Kurbetrieb und Wehrführung
+**Ab Januar — Hallensaison in der Arena** · neben dem Handball Konzerte und Messen; die Halle trägt sich nur, weil sie nicht nur Sport spielt.
 
-**2. Wochenende im Januar — Hauptamt-Ehrenamt-Übung** · Feuerwache und wechselndes Gelände · Feuerwehr Nesborg · *formelbasiert* · eine von vieren im Jahr
+**2. Wochenende im Januar — Hauptamt-Ehrenamt-Übung** · Feuerwache und wechselndes Gelände; gemeinsame Übung von Hauptamt und Freiwilliger Wehr, eine von vieren im Jahr.
 
 ### Februar
 
-**2. Samstag im Februar — Jahreshauptversammlung der Freiwilligen Feuerwehr** · Schulungsraum der Wache · Wehrführerin Kirsten Dircksen · *formelbasiert* · Bericht, Beförderungen und Ehrungen
+**2. Samstag im Februar — Jahreshauptversammlung der Freiwilligen Feuerwehr** · Schulungsraum der Wache; Beförderungen und Ehrungen, Bericht von Wehrführerin Kirsten Dircksen.
 
-**Letzter Samstag im Februar — Karnevalsball im Kurhaus** · Kurhaus · *formelbasiert* · maskiert, mit Livemusik
+**Letzter Samstag im Februar — Karnevalsball im Kurhaus** · maskiert, mit Livemusik; passt zum etwas gehobeneren Kurbetrieb-Charakter der Stadt.
 
 ### März
 
-**Letztes Märzwochenende — Ansegeln des Yachtclubs** · Yachthafen · Yachtclub Nesborg · *formelbasiert* · das Becken ist kleiner als in Reetum und bleibt länger flach; Diana Berger hält eine kurze Ansprache
+**Letztes Märzwochenende — Ansegeln des Yachtclubs** · Yachthafen; später als in Reetum, weil das Becken kleiner ist und länger flach bleibt. Diana Berger macht die Ansprache kurz.
 
 ### April
 
-**1. April — Beginn der Kursaison** · Kurhaus, Thermalbad und Brunnenhaus · Kurbetrieb Nesborg · *fest* · die ersten Gäste kommen, die Personalwohnungen im Marktviertel füllen sich
+**1. April — Beginn der Kursaison** · Kurhaus, Thermalbad und Brunnenhaus fahren hoch; die ersten Gäste kommen, die Personalwohnungen im Marktviertel füllen sich.
 
-**Beweglich, Weißer Sonntag — Erstkommunion** · St. Marien, St. Laurentius und St. Katharinen · die katholischen Gemeinden · *beweglich* · in getrennten Gottesdiensten
+**Beweglich, Weißer Sonntag — Erstkommunion** · St. Marien, St. Laurentius und St. Katharinen, in getrennten Gottesdiensten.
 
-**Beweglich, Sonntag nach Ostern — Konfirmation** · Gemeindesaal im Sülzviertel · evangelische Gemeinde · *beweglich* · sechs bis zehn Jugendliche
+**Beweglich, Sonntag nach Ostern — Konfirmation** · Gemeindesaal der evangelischen Gemeinde im Sülzviertel; vierhundert Mitglieder, ein Jahrgang von sechs bis zehn Jugendlichen.
 
-**2. Wochenende im April — Hauptamt-Ehrenamt-Übung** · Feuerwache und wechselndes Gelände · Feuerwehr Nesborg · *formelbasiert* · eine von vieren im Jahr
+**2. Wochenende im April — Hauptamt-Ehrenamt-Übung** · Feuerwache und wechselndes Gelände; gemeinsame Übung von Hauptamt und Freiwilliger Wehr, eine von vieren im Jahr.
 
 ### Mai
 
-**1. Sonntag im Mai — erstes Kurkonzert der Saison** · Kurhausterrasse · Kurverein Nesborg · *formelbasiert*
+**Beweglich, Pfingstsonntag — Domkonzert** · Dom St. Petri; Domchor und Domsingschule gemeinsam, das größte Konzert des Jahres. Christine Sengbusch dirigiert.
 
-**2. Wochenende im Mai — Übung mit den Fachgruppen des THW** · Feuerwache und Übungsgelände · Feuerwehren und THW · *formelbasiert* · einmal im Jahr
+**1. Sonntag im Mai — erstes Kurkonzert der Saison** · Kurhausterrasse.
 
-**Beweglich, Pfingstsonntag — Domkonzert** · Dom St. Petri · Christine Sengbusch · *beweglich* · Domchor und Domsingschule gemeinsam, das größte Konzert des Jahres
+**2. Wochenende im Mai — Übung mit den Fachgruppen des THW** · Feuerwache und Übungsgelände; einmal im Jahr trainieren Feuerwehr und THW-Kreisverband gemeinsam.
 
 ### Juni
 
-**Frühsommer — Gemeindewochenende der Freikirche** · Freikirche · *lose*
+**2. Samstag im Juni — Sommerfest des Kurvereins** · Kurpark zwischen Brunnenhaus und Kurhaus; der einzige Verein mit auswärtigen Mitgliedern, und an diesem Tag sieht man es. Manuela Albrecht begrüßt auf Deutsch und auf Plattdeutsch.
 
-**Fronleichnam — Fronleichnamsprozession** · Dom St. Petri · Domgemeinde · *beweglich*
+**3. Sonntag im Juni — Ruderregatta** · Kanal zwischen Lundburgbrücke und Herrenbrücke; kurze Strecke, viele Zuschauer auf beiden Brücken. Ausrichter ist der Ruderclub unter Eckhard Beck.
 
-**2. Samstag im Juni — Sommerfest des Kurvereins** · Kurpark zwischen Brunnenhaus und Kurhaus · Kurverein Nesborg · *formelbasiert* · auch die auswärtigen Mitglieder kommen; Manuela Albrecht begrüßt auf Deutsch und auf Plattdeutsch
-
-**3. Sonntag im Juni — Ruderregatta** · Kanal zwischen Lundburgbrücke und Herrenbrücke · Ruderclub Nesborg · *formelbasiert* · viele Zuschauer auf beiden Brücken
-
-**4. Wochenende im Juni — Jahreshauptübung** · Feuerwache und wechselndes Szenario · Feuerwehren beider Städte · *formelbasiert* · alle Löschzüge, das Hauptamt und die Sonderzüge
-
-**29. Juni — Patronatsfest St. Petri** · Dom St. Petri · Domgemeinde · *fest*
+**4. Wochenende im Juni — Jahreshauptübung** · Feuerwache und wechselndes Szenario; komplexe Lage über beide Städte, einmal im Jahr. Alle Löschzüge, Hauptamt und die Sonderzüge sind beteiligt.
 
 ### Juli
 
-**1. Wochenende im Juli — Sportfest des Nesborger FK 1911** · Sportanlage an der Landstraße · Nesborger FK 1911 · *formelbasiert* · Turniere für alle Jugendmannschaften, abends Bierzelt
+**1. Wochenende im Juli — Sportfest des Nesborger FK 1911** · Sportanlage an der Landstraße; Turniere für alle Jugendmannschaften, abends Bierzelt.
 
-**2. Wochenende im Juli — Hauptamt-Ehrenamt-Übung** · Feuerwache und wechselndes Gelände · Feuerwehr Nesborg · *formelbasiert* · eine von vieren im Jahr
+**3. Wochenende im Juli — Offenes Schachturnier** · Gemeindesaal im Sülzviertel; Arnold Frey richtet es seit 1998 aus, gespielt wird über zwei Tage.
 
-**3. Wochenende im Juli — Offenes Schachturnier** · Gemeindesaal im Sülzviertel · Schachclub Nesborg · *formelbasiert* · seit 1998, zwei Tage
+**4. Samstag im Juli — Lundharde Live** · Nesborg-Arena; das einzige kreisweite Musikfest, von Blaskapelle und Chören nachmittags bis zu Bands und einem Metal-Gastauftritt abends.
 
-**4. Samstag im Juli — Lundharde Live** · Nesborg-Arena · Kathrin Fiedler und der Nesborger HV · *formelbasiert* · das Musikfest des ganzen Kreises, nachmittags Blaskapelle und Chöre, abends Bands und ein Metal-Gastauftritt
+**2. Wochenende im Juli — Hauptamt-Ehrenamt-Übung** · Feuerwache und wechselndes Gelände.
 
 ### August
 
-**1. Samstag im August — Sommerfest der Freikirche** · vor der Werkstatthalle im Sülzviertel · Freikirche · *formelbasiert* · für alle, mit Grillen und Livemusik von Yannik Wendland und Svenja Achterberg
+**1. Samstag im August — Sommerfest der Freikirche** · vor der Werkstatthalle im Sülzviertel; Grillen, Livemusik von Yannik Wendland und Svenja Achterberg, offen für alle, nicht nur Mitglieder.
 
-**10. August — Patrozinium St. Laurentius** · St. Laurentius · Gemeinde St. Laurentius · *fest* · mit Grillfest
-
-**15. August — Mariä Himmelfahrt** · St. Marien · Gemeinde St. Marien · *fest*
-
-**3. Sonntag im August — Querfahrt** · Lundsee zwischen Nesborg und Reetum · Ruderclub Nesborg und Ruderverein Reetum · *formelbasiert* · im Achter quer über den See, Start und Ziel wechseln jährlich
+**3. Sonntag im August — Querfahrt** · Lundsee zwischen Nesborg und Reetum; Achter quer über den See gegen den Ruderverein Reetum. Start und Ziel wechseln jährlich.
 
 ### September
 
-**1. Wochenende im September — Kirchweih** · Domplatz, Halbinsel und Am Sande · Straußjugend Nesborg · *formelbasiert* · das größte Fest der Stadt, von Mittwoch bis Dienstag (Kapitel 3)
+**1. Wochenende im September — Kirchweih** · Domplatz, Halbinsel und Am Sande; das größte Fest der Stadt, ausgerichtet von der Straußjugend. **Ablauf siehe Abschnitt III.**
 
-**2. Sonntag im September — Tag des offenen Denkmals** · Domhalbinsel · Heimatverein Nesborg · *formelbasiert* · Führungen durch Häuser, die sonst geschlossen sind
+**Beweglich, Erntedanksonntag — Erntedank** · alle vier Kirchen; die Höfe des Umlands stellen die Gaben, Nordauwisch und Bargenhof liefern.
 
-**3. Sonntag im September — Kunstmarkt der Lundharde** · Marktplatz Reetum · Kunstverein Lundharde · *formelbasiert* · für den ganzen Kreis ([[Jahrbuch_Reetum|Jahrbuch Reetum]])
+**2. Sonntag im September — Tag des offenen Denkmals** · Heimatverein unter Gunnar Eckert führt über die Domhalbinsel, in Häuser, die sonst zu sind.
+
+**3. Sonntag im September — Kunstmarkt der Lundharde** · Marktplatz Reetum; kreisweites Event, siehe Jahrbuch Reetum.
 
 ### Oktober
 
-**1. Samstag im Oktober — Museumstag** · Brand- und Feuerwehrmuseum am Sande · Museumsverein und Feuerwehr Nesborg · *formelbasiert* · alle historischen Fahrzeuge stehen auf dem Platz, die Handdruckspritze wird vorgeführt
+**1. Samstag im Oktober — Museumstag** · Brand- und Feuerwehrmuseum am Sande; alle historischen Fahrzeuge stehen auf dem Platz, die Handdruckspritze wird vorgeführt. Ernst Binder und die Wehr machen das gemeinsam.
 
-**Beweglich, Erntedanksonntag — Erntedank** · alle vier Kirchen · die Gemeinden · *beweglich* · die Gaben kommen von den Höfen Nordauwisch und Bargenhof
+**3. Samstag im Oktober — Absegeln des Yachtclubs** · Yachthafen.
 
-**2. Wochenende im Oktober — Hauptamt-Ehrenamt-Übung** · Feuerwache und wechselndes Gelände · Feuerwehr Nesborg · *formelbasiert* · die letzte der vier, vor der Sturmflutsaison
+**Letzter Sonntag im Oktober — Ende der Kursaison** · danach schließt das Kurhaus bis April. Ein Teil der Läden im Marktviertel macht mit zu.
 
-**3. Samstag im Oktober — Absegeln des Yachtclubs** · Yachthafen · Yachtclub Nesborg · *formelbasiert*
-
-**Letzter Sonntag im Oktober — Ende der Kursaison** · Kurhaus · Kurbetrieb Nesborg · *formelbasiert* · danach schließt das Kurhaus bis April; ein Teil der Läden im Marktviertel macht mit zu
+**2. Wochenende im Oktober — Hauptamt-Ehrenamt-Übung** · Feuerwache und wechselndes Gelände; die letzte der vier Übungen, bewusst kurz vor Beginn der Sturmflutsaison.
 
 ### November
 
-**11. November — Martinsfest** · Domplatz · *fest* · der älteste Kindertermin der Stadt, Laternenumzug der Kinder aus allen Kindergärten und Grundschulen, St. Martin zu Pferd, danach Feuer und Brezeln unter den Linden
+**11. November — Martinsfest** · Domplatz; Laternenumzug der Kinder aus allen Kindergärten und Grundschulen, St. Martin zu Pferd, danach Feuer und Brezeln unter den Linden. Der älteste Kindertermin der Stadt.
 
-**Volkstrauertag — Kranzniederlegung** · Friedhof an der Landstraße · Stadt, Wehr und Vereine · *beweglich*
+**Volkstrauertag — Kranzniederlegung** · Friedhof an der Landstraße; Stadt, Wehr und Vereine.
 
-**3. Mittwoch im November — Haushaltsberatung des Rates** · Rathaus · Rat der Stadt · *formelbasiert* · die einzige Sitzung im Jahr, zu der Publikum kommt
-
-**25. November — Patrozinium St. Katharinen** · St. Katharinen · Gemeinde St. Katharinen · *fest*
+**3. Mittwoch im November — Haushaltsberatung des Rates** · Rathaus; die einzige Ratssitzung, zu der Publikum kommt.
 
 ### Dezember
 
-**Ganzer Advent — Weihnachtsbaumstand der Tannenkoppel** · eigener Stand in der Stadt, nicht auf dem Weihnachtsmarkt · Hayo Habben · *beweglich*
+**1. Advent bis 26. Dezember — Weihnachtsmarkt** · Domplatz; Buden unter den Linden, der Dom als Kulisse. Läuft durch bis zum zweiten Feiertag, auch über die Feiertage selbst — das unterscheidet ihn von den meisten.
 
-**1. Advent bis 26. Dezember — Weihnachtsmarkt** · Domplatz · *beweglich* · Buden unter den Linden, auch über die Feiertage
+**Ganzer Advent — Weihnachtsbaumstand der Tannenkoppel** · eigener Stand in der Stadt, bewusst nicht auf dem Weihnachtsmarkt. Hayo Habben will Kundschaft, die Bäume kauft.
 
-**1. bis 24. Dezember — Lebendiger Adventskalender** · Domhalbinsel · Domgemeinde · *fest* · 24 Familien, jeden Abend ein anderes Fenster, mit Andacht oder Punsch davor
+**2. Advent — Adventskonzert des Domchors** · Dom; der beste Chor des Kreises, und der einzige, der auch auswärts singt.
 
-**2. Advent — Adventskonzert des Domchors** · Dom St. Petri · Domchor Nesborg · *beweglich*
+**1. bis 24. Dezember — Lebendiger Adventskalender** · Domhalbinsel; jeden Abend schmückt ein anderes Fenster eines der Häuser entlang der sieben Straßen, mit kleiner Andacht oder Punsch davor. 24 Familien, eine pro Tag, organisiert über die Domgemeinde.
 
-**24. Dezember, nachmittags — Krippenspiel der Domsingschule** · Dom St. Petri · Domsingschule · *fest*
-
-**Heiligabend — Christmette** · Dom St. Petri, 22 Uhr · Bischof Konrad Steinkamp · *fest* · die Domsingschule singt; innen geschmückt, Fassade und Türme beleuchtet und schon von der Stadt aus zu sehen; der einzige Abend im Jahr, an dem der Dom voll ist
+**Heiligabend — Christmette** · Dom St. Petri, 22 Uhr; Bischof Konrad Steinkamp zelebriert, die Domsingschule singt. Der ganze Innenraum weihnachtlich geschmückt, Fassade und Türme außen beleuchtet: der einzige Abend im Jahr, an dem der Dom voll ist, und die Türme sieht man schon von der Stadt aus.
 
 ---
 
-## 3 · Die Kirchweih
+## III · Die Kirchweih
 
 **Erstes Septemberwochenende**, Mittwoch bis Dienstag. Ausgerichtet von der **Straußjugend**, einer Jahrgangsgruppe von etwa sechzehn bis Mitte zwanzig, geleitet vom **Straußvater**. Mit Strauß und Straußjugend gibt es sie nur in Nesborg. Reetum und Langby feiern ihre Kirchweih anders und zu einer anderen Zeit.
 
 ### Der Strauß
 
-Ein Stamm, mit Stroh und Draht umwickelt, daran über Wochen tausende Papierbänder geknüpft — in **Weiß und Gold**, den Stadtfarben. Gebunden wird ab Juni in der Straußbude, freitags nach der Straußsitzung.
+Ein Stamm, mit Stroh und Draht umwickelt, daran über Wochen tausende Papierbänder geknüpft — in **Weiß und Gold**, den Stadtfarben. Die Dörfer nehmen jeweils eigene Farben. Gebunden wird ab Juni in der Straußbude, freitags nach der Straußsitzung.
 
 ### Der Ablauf
 

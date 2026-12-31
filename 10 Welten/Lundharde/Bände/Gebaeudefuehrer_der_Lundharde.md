@@ -1498,50 +1498,12 @@ Die Häuser zählen rechtsherum, vom Fähranleger aus:
 
 *Baujahr: 1553–1571, barocker Umbau 1706 · Stil: Renaissance mit barocker Überformung · Standort: Insel Schloßwerder im Lundsee vor Reetum · Adresse: Schloßwerder 1*
 
-**Eigenes Bauwerksbuch:** [[Wasserschloss_Schlosswerder|Wasserschloss Schloßwerder]], mit allen Räumen.
+**Eigenes Häuserbuch:** [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]] — vollständig, alle Stockwerke und Anbauten im Detail.
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Schlosswerder.svg|Gesamtkarte, Ausschnitt Schloßwerder]] mit [[Strassenregister_Lundharde|Straßenregister]] · Plan: [[10 Welten/Lundharde/Plaene/Schloss/Schlosswerder_Inselplan.svg|Schlosswerder Inselplan]]
 
-Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Schlosswerder.svg|Gesamtkarte, Ausschnitt Schloßwerder]] mit [[Strassenregister_Lundharde|Straßenregister]] · Pläne: [[10 Welten/Lundharde/Plaene/Schloss/Schlosswerder_Inselplan.svg|Schlosswerder Inselplan]], [[10 Welten/Lundharde/Plaene/Schloss/Schlosswerder_Stockwerke.svg|Schlosswerder Stockwerke]]
+**Unregelmäßige Fünfflügelanlage** auf einer Insel von **122 × 111 m**, **acht Türme**, Hauptturm achteckig mit **62 m**, **Rundbogentor zum Hineinfahren mit dem Boot**.
 
-#### Grundriss und Maße
-
-**Unregelmäßige Fünfflügelanlage** auf einer rundlichen Insel von **122 × 111 m**. Die Mauern folgen dem Inselrand, auf der Stadtseite stehen sie unmittelbar im Wasser. Kein Flügel steht rechtwinklig zum anderen.
-
-| Teil | Maß |
-|---|---|
-| Westflügel mit dem Rundbogentor | **48 m** |
-| Nordwestflügel | **26 m** |
-| Nordflügel | **32 m** |
-| Ostflügel, als einziger mit gerader Front | **109 m** |
-| Südwestflügel | **69 m** |
-| Hof | **40 × 88 m** |
-| Prunksaal über dem Gartensaal, Anbau am Ostflügel | **17 × 36 m** |
-| Barockgarten auf der Osthälfte | **61 × 111 m** |
-
-#### Aufbau
-
-**Drei Geschosse über einem Sockel**, der im Wasser steht, dazu das ausgebaute Dachgeschoss. **Steile Ziegeldächer.** Zum Hof sitzen die Fenster in regelmäßigen Achsen, zur Wasserseite unregelmäßig. Prunksaal, Schlosskapelle und Wirtschaftshof sind als Anbauten in den Hof gebaut, Prunksaal und Kapelle gehen durch zwei Geschosse.
-
-#### Die acht Türme
-
-| Turm | Höhe | Form |
-|---|---|---|
-| Hauptturm | **62 m** | achteckig, mit der Haupttreppe und einer verglasten Laterne |
-| sechs Rundtürme | **22 bis 26 m** | welsche Hauben, innen steinerne Wendeltreppen |
-| Torbau | — | aufgesetzter Bau mit eigenem Dach über dem Tor |
-
-#### Das Rundbogentor
-
-**Rundbogen aus Werkstein** in der Mitte des Westflügels, verschließbar mit einem zweiflügeligen Holztor. Dahinter führt ein **tonnengewölbter Gang von rund 12 m** über dem Wasser in das Becken im Hof. Am Schlussstein und über der Durchfahrt zum Hof sitzen zwei gerahmte, leere Flächen.
-
-#### Garten und Nebengebäude
-
-**Vier quadratische Parterres** mit Buchsbaum-Broderie, in der Mitte ein **runder Springbrunnen aus Marmor** mit vier Schalen. Eine Reihe von sieben Winterlinden in Kastenform schließt den Garten nach Süden ab.
-
-| Bau | Maß | Form |
-|---|---|---|
-| Orangerie | **34 × 7 m** | tiefergelegt, Rundbogenfenster, Glasdach, in der Mitte vom Gartenweg überquert |
-| Museum mit Café | **21 × 11 m** | Neubau im Barockstil, honigfarbener Sandstein, Volutengiebel |
-| Bootshaus | innen **17 × 5 m** | Backstein, offener Dachstuhl, Holztor zum Wasser |
+**Westhälfte** Wohnbereich der Familie, **Osthälfte** Barockgarten als öffentlicher Museumsteil.
 
 ---
 
@@ -1567,7 +1529,10 @@ Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Schlosswerder.svg|Gesamtkarte, A
 
 *Baujahr: ab 1170, Ausbau bis ins 16. Jahrhundert · Stil: Gotik mit Renaissance-Überformung · Standort: Domblock auf der Domhalbinsel · Adresse: Domplatz 1*
 
-**Eigenes Bauwerksbuch:** [[Dom_St_Petri|Dom St. Petri]], mit Fenstern, Ausstattung und Rundgang · Grundriss: [[10 Welten/Lundharde/Plaene/Dom/Dom_St_Petri_Grundriss.svg|Dom St Petri Grundriss]]
+**Eigenes Häuserbuch** — **die exakte Architektur steht hier**, Funktionen, Fenster, Ausstattung und Geschichte im Kompendium.
+
+Kompendium: [[Dom_St_Petri|Dom St Petri]] · Grundriss:
+[[10 Welten/Lundharde/Plaene/Dom/Dom_St_Petri_Grundriss.svg|Dom St Petri Grundriss]]
 
 #### Grundriss und Maße
 
@@ -1616,19 +1581,19 @@ Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Schlosswerder.svg|Gesamtkarte, A
 
 **Vorhalle.** Böden: Wittenburger Kalkstein, großformatige Quadratplatten im Läuferverband, unbearbeitet gelassen. Decke: Tonnengewölbe in Backstein, rund 6 m Scheitelhöhe, ungegliedert. Pfeiler: keine freistehenden; die Turmlast liegt auf massiven Wandpfeilern in den vier Ecken, bis zu 3 m Wandstärke. Türen: drei Portale, das mittlere größer; äußere Türblätter aus Eichenbohlen mit schmiedeeisernen Bändern aus dem 13. Jahrhundert (Rankenwerk), innere Türen schlichter. Fenster: keine. Stuck: keiner, Sichtmauerwerk. Wanddeko: unverputztes Backsteinmauerwerk, keine Bemalung. Farben: grau bis dunkelbraun, einziger heller Punkt der Kalksteinboden. Detail: die Türbänder tragen ein Rankenmuster, das sich an keiner anderen Metallarbeit im Bau wiederholt.
 
-**Mittelschiff.** Böden: Backsteinplatten im Fischgrätverband, mit einem Klinkerband samt eingelegten hellen Kalksteinrauten an jeder Jochgrenze. Decke: Kreuzrippengewölbe, birnstabförmige Rippen, Gurtbögen an jeder Jochgrenze, alle Rippen farbig gefasst (dunkelrot mit schmaler Goldkante), Gewölbekappen in gebrochenem Weiß, Schlusssteine mit bemalten Rosetten. Pfeiler: Bündelpfeiler aus rundem Kernschaft und acht Diensten (vier tragend, vier blind), Dienste auf einer Sockelbank rund 40 cm über dem Boden, Kapitelle mit stilisiertem Blattwerk in Grün und Gold gefasst, mit Kopfmasken zwischen den Blattreihen, jedes Joch mit eigener Blattform; umlaufendes gemaltes Rankenband an der Sockelbank. Fenster: Obergaden, je Joch ein Fensterpaar in einer Blendarkade aus zwei Spitzbögen unter einem Rundbogen, Archivolten farbig gefasst (Rot/Gold), Motiv siehe Kapitel 6 des Bauwerksbuchs. Stuck: kein plastischer Stuck, aber gemalte Scheinarchitektur an den Gewölbezwickeln. Wanddeko: Triforium als durchlaufende Arkatur mit je drei Spitzbögen pro Joch vor dunkelblauem Grund, dahinter ein begehbarer Laufgang. Farben: heller Backstein durchsetzt mit Rot, Gold und Dunkelblau. Detail: unter der heutigen Farbfassung der ersten beiden Jochpaare sind ältere, schlichtere Pinselspuren nachweisbar — eine barocke Überarbeitung der gotischen Erstfassung.
+**Mittelschiff.** Böden: Backsteinplatten im Fischgrätverband, mit einem Klinkerband samt eingelegten hellen Kalksteinrauten an jeder Jochgrenze. Decke: Kreuzrippengewölbe, birnstabförmige Rippen, Gurtbögen an jeder Jochgrenze, alle Rippen farbig gefasst (dunkelrot mit schmaler Goldkante), Gewölbekappen in gebrochenem Weiß, Schlusssteine mit bemalten Rosetten. Pfeiler: Bündelpfeiler aus rundem Kernschaft und acht Diensten (vier tragend, vier blind), Dienste auf einer Sockelbank rund 40 cm über dem Boden, Kapitelle mit stilisiertem Blattwerk in Grün und Gold gefasst, mit Kopfmasken zwischen den Blattreihen, jedes Joch mit eigener Blattform; umlaufendes gemaltes Rankenband an der Sockelbank. Fenster: Obergaden, je Joch ein Fensterpaar in einer Blendarkade aus zwei Spitzbögen unter einem Rundbogen, Archivolten farbig gefasst (Rot/Gold), Motiv siehe Kapitel VI. Stuck: kein plastischer Stuck, aber gemalte Scheinarchitektur an den Gewölbezwickeln. Wanddeko: Triforium als durchlaufende Arkatur mit je drei Spitzbögen pro Joch vor dunkelblauem Grund, dahinter ein begehbarer Laufgang. Farben: heller Backstein durchsetzt mit Rot, Gold und Dunkelblau. Detail: unter der heutigen Farbfassung der ersten beiden Jochpaare sind ältere, schlichtere Pinselspuren nachweisbar — eine barocke Überarbeitung der gotischen Erstfassung.
 
 **Seitenschiffe.** Böden: dieselben Backsteinplatten, schmaleres Kalksteinraute-Muster, stärker abgetreten vor den Kapelleneingängen. Decke: Kreuzrippengewölbe, einfachere Fassung als im Mittelschiff (nur dunkelrot, ohne Goldkante), Gewölbekappen unbemalt. Pfeiler: dieselben Kapitelle wie mittelschiffseitig, von der Seitenschiffseite gesehen. Türen: schmale Spitzbogendurchgänge zu den vierzehn Seitenkapellen, je Joch einer, ohne Portalschmuck. Fenster: tiefer und kleiner als im Obergaden, je Joch ein einzelnes Fenster, zusätzliches Licht aus den Kapellen. Stuck: keiner. Wanddeko: Sichtmauerwerk, an den Kapelleneingängen ein gemaltes Wulstprofil. Farben: gedämpfter als das Mittelschiff. Detail: unter den drei Salzfenstern im südlichen Seitenschiff sind die Bodenplatten dunkler verfärbt — Ruß jahrhundertealter Öllampen.
 
-**Seitenkapellen** (vierzehn, je Joch eine). Böden: kleinere Backsteinplatten, ohne Rautenmuster, unterschiedlich abgetreten je nach Besucherzahl. Decke: einfache Kreuzgratgewölbe, niedriger als die Seitenschiffe (rund 9 m), unbemalt bis auf Kalkanstrich. Pfeiler: keine eigenen, Trennwände rund 60 cm stark. Türen: keine eigenen, offene Bogendurchgänge. Fenster: je ein schmales Spitzbogenfenster, Verglasung nach Stiftungsjahr unterschiedlich. Stuck: keiner. Wanddeko: uneinheitlich — einige Kapellen vollflächig bemalt (Rankenwerk, Wappen, vereinzelt kleine Heiligenfiguren), andere mit bloßem Kalkanstrich, je nach Stifter. Farben: von Kapelle zu Kapelle verschieden. Detail: in der reichsten Kapelle (dritte von Westen, Nordseite, Salzsieder-Gilde) reicht die Wandmalerei bis in die Fensterlaibung.
+**Seitenkapellen** (vierzehn, je Joch eine). Böden: kleinere Backsteinplatten, ohne Rautenmuster, unterschiedlich abgetreten je nach Besucherzahl. Decke: einfache Kreuzgratgewölbe, niedriger als die Seitenschiffe (rund 9 m), unbemalt bis auf Kalkanstrich. Pfeiler: keine eigenen, Trennwände rund 60 cm stark. Türen: keine eigenen, offene Bogendurchgänge. Fenster: je ein schmales Spitzbogenfenster, Verglasung nach Stiftungsjahr unterschiedlich. Stuck: keiner. Wanddeko: uneinheitlich — einige Kapellen vollflächig bemalt (Rankenwerk, Wappen, vereinzelt kleine Heiligenfiguren), andere mit bloßem Kalkanstrich, je nach Stifter. Farben: von Kapelle zu Kapelle verschieden. Detail: in der reichsten Kapelle (dritte von Westen, Nordseite, Salzsieder- Gilde) reicht die Wandmalerei bis in die Fensterlaibung.
 
 **Querschiff.** Böden: Backsteinplatten mit Kalksteinrauten in freierem Muster als im Mittelschiff. Decke: Kreuzrippengewölbe wie im Mittelschiff, Rippen laufen am Übergang zur Vierung auf einen gemeinsamen Knoten zu. Pfeiler: reguläre Bündelpfeiler an den Rändern; im südlichen Querschiffarm ein freistehender Stützpfeiler, rund 16 m hoch, dreigeschossig mit umlaufenden Figurennischen — Passionsszenen unten, die vier Evangelisten darüber, zuoberst eine Petrus-Darstellung. Türen: je ein Portal in beiden Stirnwänden, unter den Rosen. Fenster: zwei Rosen, rund 8 m, Backsteinmaßwerk, mit je zwei Lanzettfenstern darunter. **Nordrose:** achtstrahliger Stern aus zwei überlagerten Quadraten, acht schmale Lanzettfelder zwischen den Spitzen, kein Ring, keine Speichen. **Südrose** (über dem Stützpfeiler): sechs ineinandergreifende Kreisbögen in Hexafoil-Grundform, fließendes, wellenartiges Randprofil statt gerader Speichen — ein Echo auf das Wasserthema des Pfeilers darunter. Beide mit demselben schmalen, gekehlten Stegprofil wie die Westrose. Stuck: keiner; die Wirkung kommt aus der Figurenarbeit am Pfeiler. Wanddeko: Sichtmauerwerk. Farben: der Stützpfeiler farbig gefasst (gedeckte Töne mit Gold), der übrige Raum heller Backstein. Detail: an der Pfeilerbasis ein Datum und ein Steinmetzzeichen, das sich mit keinem anderen im Bau deckt.
 
 **Vierung.** Böden: Bodenintarsie aus Marmor (Rot, Grün, Schwarz, Weiß), radiales Sternmuster, das die Kuppel spiegelt — einziger Marmorboden im Bau. Decke: doppelschalige Kuppel, innen vollständig ausgemalt. **Zenit:** Petrus geht auf dem Wasser, daneben die Sturmstillung auf dem See, umgeben von Wolkenformationen mit Engelsscharen. **Umlaufende Ringzone am Kuppelansatz:** Mose teilt das Meer, Noah auf dem Berg nach der Sintflut — alttestamentliche Vorausdeutung auf die beiden Wasser-Wunder im Zenit, Bildzonen durch dieselben Wolkenformationen ineinander übergehend. Pfeiler: die vier Vierungspfeiler innenseitig mit Stuckmarmor verkleidet (Rot- und Grünmarmorimitat) im Gegensatz zum unverkleideten Backstein außen. Türen: keine, offener Durchgangsraum. Fenster: Kranz kleiner Rundfenster im Tambour. Stuck: dichter Weiß-Gold-Stuck an den Übergängen Tambour/Pfeiler, Muschelwerk, Blattranken, Puttenköpfe an den Kämpfern. Wanddeko: Baldachin über der Vierungsmitte, vier gedrehte vergoldete Bronzesäulen mit geschwungenem Gebälk und Kranzabschluss, reiner Raumakzent ohne Altar darunter. Farben: Gold, Weiß, gebrochenes Rot, dazu Blau und Ocker des Freskos — der farbenreichste Punkt im Bau. Detail: im Baldachin-Inneren ein kleines Medaillon mit der Jahreszahl der Kuppelvollendung, nur von direkt darunter sichtbar.
 
-**Chor.** Böden: Fortsetzung des Marmorbodens, in Rot-Weiß-Streifen auf den Hochaltar zulaufend, die fünf Stufen ebenfalls Marmor. Decke: Kreuzrippengewölbe, die drei Chorjoche vollständig ausgemalt. **Erstes Joch:** Abschluss der Noah-Szene aus der Kuppel (Arche, Tauben, Regenbogen). **Zweites und drittes Joch:** Petruslegende, mit der Schlüsselübergabe als Zielbild direkt über dem Hochaltar — ein durchlaufender Bildfaden von der Kuppel bis zum Altar. Pfeiler: wie im Langhaus, Kapitelle zusätzlich vollplastisch vergoldet. Türen: zwei schmale Seitenportale zum Chorumgang. Fenster: die höchsten Fenster des Baus, Laibungen vergoldet — hellster Punkt des Innenraums. Stuck: dichter Weiß-Gold-Stuck mit Ährenbündeln und Weinranken (eucharistisches Motiv). Wanddeko: Intarsienvertäfelung hinter dem Chorgestühl, dunkles Holz mit hellen Einlegearbeiten (Passionswerkzeuge, Evangelistensymbole). Farben: Gold und tiefes Rot, auf den Hochaltar abgestimmt. Detail: im Scheitel des letzten Chorjochs, über dem Hochaltar, eine kleine isolierte Darstellung des Sodemeister-Wappens — derselbe Stifterkreis wie bei Salzfenstern und Sodemeister-Predellen.
+**Chor.** Böden: Fortsetzung des Marmorbodens, in Rot-Weiß-Streifen auf den Hochaltar zulaufend, die fünf Stufen ebenfalls Marmor. Decke: Kreuzrippen­ gewölbe, die drei Chorjoche vollständig ausgemalt. **Erstes Joch:** Abschluss der Noah-Szene aus der Kuppel (Arche, Tauben, Regenbogen). **Zweites und drittes Joch:** Petruslegende, mit der Schlüsselübergabe als Zielbild direkt über dem Hochaltar — ein durchlaufender Bildfaden von der Kuppel bis zum Altar. Pfeiler: wie im Langhaus, Kapitelle zusätzlich vollplastisch vergoldet. Türen: zwei schmale Seitenportale zum Chorumgang. Fenster: die höchsten Fenster des Baus, Laibungen vergoldet — hellster Punkt des Innenraums. Stuck: dichter Weiß-Gold-Stuck mit Ährenbündeln und Weinranken (eucharistisches Motiv). Wanddeko: Intarsienvertäfelung hinter dem Chorgestühl, dunkles Holz mit hellen Einlegearbeiten (Passionswerkzeuge, Evangelistensymbole). Farben: Gold und tiefes Rot, auf den Hochaltar abgestimmt. Detail: im Scheitel des letzten Chorjochs, über dem Hochaltar, eine kleine isolierte Darstellung des Sodemeister-Wappens — derselbe Stifterkreis wie bei Salzfenstern und Sodemeister-Predellen.
 
-**Chorumgang.** Böden: Marmor in drei Farben (Rot, Weiß, schwarze Fassung), Flechtbandmuster an den Kapellenübergängen. Decke: farbig gefasste Rippen wie im Langhaus, an jedem Schlussstein ein gemaltes Medaillon mit einem der sieben Kapellenpatrone. Pfeiler: Kapitelle wie im Chor, zusätzlich vergoldete Blattspitzen. Türen: die beiden Krypta-Portale, bewusst schlicht und ungefasst. Fenster: sieben Kapellennischen (Motive Kapitel 6), vergoldete schmale Laibungen, darüber ein gemalter Rankenfries. Stuck: reduziertes Muschelwerk an den Knotenpunkten, dazwischen kleine vergoldete Kartuschen mit den Kapellennamen. Wanddeko: gemalte Pilaster in kräftigem Rot-Gold zwischen den Nischen. Farben: reicher als Mittel-/Seitenschiffe, unter der Dichte von Chor und Vierung. Detail: an einem Krypta-Zugang ist die oberste Stufe leicht ausgehöhlt — jahrhundertelanges Abstellen von Kerzen vor dem Abstieg.
+**Chorumgang.** Böden: Marmor in drei Farben (Rot, Weiß, schwarze Fassung), Flechtbandmuster an den Kapellenübergängen. Decke: farbig gefasste Rippen wie im Langhaus, an jedem Schlussstein ein gemaltes Medaillon mit einem der sieben Kapellenpatrone. Pfeiler: Kapitelle wie im Chor, zusätzlich vergoldete Blattspitzen. Türen: die beiden Krypta-Portale, bewusst schlicht und ungefasst. Fenster: sieben Kapellennischen (Motive Kapitel VI), vergoldete schmale Laibungen, darüber ein gemalter Rankenfries. Stuck: reduziertes Muschelwerk an den Knotenpunkten, dazwischen kleine vergoldete Kartuschen mit den Kapellennamen. Wanddeko: gemalte Pilaster in kräftigem Rot-Gold zwischen den Nischen. Farben: reicher als Mittel-/Seitenschiffe, unter der Dichte von Chor und Vierung. Detail: an einem Krypta-Zugang ist die oberste Stufe leicht ausgehöhlt — jahrhundertelanges Abstellen von Kerzen vor dem Abstieg.
 
 **Krypta.** Böden: grob behauene Feldsteinplatten, unregelmäßig verlegt, kein Muster. Decke: niedrige Kreuzgratgewölbe, unbemalt, ohne Rippenprofil — romanisch, zweihundert Jahre älter im Stil als der übrige Bau. Pfeiler: gedrungene Rundsäulen mit einfachen Würfelkapitellen, ohne Blattwerk oder Fassung — die einzigen unbemalten Kapitelle im Dom. Türen: keine, offener Raum unter dem Chor, nur über zwei Treppen erreichbar. Fenster: keine. Stuck: keiner. Wanddeko: Feldstein- und Backsteinmauerwerk im Wechsel, teils wiederverwendete Lundburg-Quader mit älteren Bearbeitungsspuren. Farben: grau, braun, ohne Farbakzent — der einzige bewusst farblose Raum im Bau. Details: die Burgquader in der Nordwand, und der ursprüngliche Standort des Taufbeckens, das erst später ins Mittelschiff wanderte.
 
@@ -1636,7 +1601,7 @@ Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Schlosswerder.svg|Gesamtkarte, A
 
 **Glockenstube.** Je ein Geschoss in beiden Flankentürmen, rund 8 m hoch, unterhalb der Kegelhelme. Schallfenster auf allen vier Seiten — paarige Spitzbogenöffnungen mit Lamellen. Zugang im Nordturm über die schon vorhandene Wendeltreppe, im Südturm über eine zweite, engere Wendeltreppe eigens dafür.
 
-**Sakristei.** Eigener Anbau südlich am Chor, direkter Zugang über die Sakristeitür im Chorumgang. Rechteckiger Raum, rund 10 × 6 m, eigenes Kreuzgratgewölbe, ein Fenster nach Süden.
+**Sakristei.** Eigener Anbau südlich am Chor, direkter Zugang über die Sakristeitür im Chorumgang. Rechteckiger Raum, rund 10 × 6 m, eigenes Kreuzgratgewölbe, ein Fenster zum Kreuzgang hin.
 
 **Domschatz.** Schatzkammer im Erdgeschoss des Südturms, unterhalb der Glockenstube, mit eigenem, vom Hauptrundgang getrenntem Zugang. Quadratischer Raum, rund 6 × 6 m, massives Gewölbe, kein Fenster.
 
@@ -1705,8 +1670,8 @@ Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Schlosswerder.svg|Gesamtkarte, A
 **Ein Ensemble aus Gasse und Bebauung, kein Einzelbau.**
 
 - **Schmale Gasse** am Domblock entlang, gepflastert
-- **Erinnert an die Lundburg**, die **Holz-Erde-Burg der dänischen Zeit** — über der Erde ist nichts übrig
-- Ihre Steine stecken in der **Domkrypta**; dort sitzen **Feldsteinquader mit Bearbeitungsspuren, die nicht zum Dom gehören**
+- **Erinnert an die Lundburg**, die **Holz-Erde-Burg der dänischen Zeit** — **kein Stein ist übrig**
+- Die Fundamente stecken in der **Domkrypta**; dort sitzen **Feldsteinquader mit Bearbeitungsspuren, die nicht zum Dom gehören**
 - Bebauung: niedrige Backsteinhäuser, **Traufen zur Gasse**, keine Vorgärten
 
 ---

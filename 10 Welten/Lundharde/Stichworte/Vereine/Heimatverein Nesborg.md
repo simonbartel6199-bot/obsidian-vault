@@ -21,7 +21,7 @@ Er führt über die Domhalbinsel, gibt ein Jahrheft heraus und macht beim Tag de
 - Gunnar Eckert (66), Vorsitzender des Heimatvereins Nesborg
 
 ## Verbunden mit
-- [[Nesborg]] · [[Gunnar Eckert]] · [[Domhalbinsel]] · [[Tag des offenen Denkmals (Nesborg)]]
+- [[Nesborg]] · [[Gunnar Eckert]] · [[Domhalbinsel]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Heimatverein Nesborg]]

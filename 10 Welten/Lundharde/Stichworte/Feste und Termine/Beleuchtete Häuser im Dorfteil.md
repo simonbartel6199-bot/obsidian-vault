@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Ganzer Advent
 
 ## Stichworte
-- Dorfteil · die Bewohner · beweglich · fast alle Häuser sind geschmückt
+- fast alle Häuser weihnachtlich geschmückt, kein Kalenderprinzip wie auf der Domhalbinsel drüben, einfach ein durchgehend beleuchtetes Viertel
 
 ## Verbunden mit
-- [[Sandhörn]]
+- [[Sandhörn]] · [[Domhalbinsel]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#3 · Sandhörn]]
+- [[Kreisterminkalender_der_Lundharde#03 · Sandhörn]]

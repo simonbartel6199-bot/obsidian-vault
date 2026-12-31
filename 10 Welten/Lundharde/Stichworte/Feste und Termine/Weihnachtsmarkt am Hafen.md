@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Ein Adventswochenende
 
 ## Stichworte
-- Hafen · lose · ein ganzes Wochenende
+- kleiner als in den Städten, aber ein ganzes Wochenende statt nur eines Nachmittags
 
 ## Verbunden mit
 - [[Bakendorp]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#4 · Bakendorp]]
+- [[Kreisterminkalender_der_Lundharde#04 · Bakendorp]]

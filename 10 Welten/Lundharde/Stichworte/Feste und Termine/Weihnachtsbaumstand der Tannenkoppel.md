@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Ganzer Advent
 
 ## Stichworte
-- eigener Stand in der Stadt, nicht auf dem Weihnachtsmarkt · Hayo Habben · beweglich
+- eigener Stand in der Stadt, bewusst nicht auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Nesborg]] · [[Hayo Habben]]
+- [[Nesborg]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#Dezember]]

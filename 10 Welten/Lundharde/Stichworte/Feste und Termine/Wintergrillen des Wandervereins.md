@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 2. Adventswochenende
 
 ## Stichworte
-- Gerätehaus · Wanderverein Holtum · beweglich · statt eines Weihnachtsmarkts
+- Gerätehaus; ersetzt den Weihnachtsmarkt, den die Streusiedlung nicht hergibt
 
 ## Verbunden mit
-- [[Holtum]] · [[Wanderverein Holtum]]
+- [[Holtum]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#5 · Holtum]]
+- [[Kreisterminkalender_der_Lundharde#05 · Holtum]]

@@ -20,16 +20,10 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 Baujahr: 1553–1571, barocker Umbau 1706 · Stil: Renaissance mit barocker Überformung · Standort: Insel Schloßwerder im Lundsee vor Reetum · Adresse: Schloßwerder 1
 
 ## Stichworte
-- Eigenes Bauwerksbuch: [[Wasserschloss_Schlosswerder|Wasserschloss Schloßwerder]], mit allen Räumen
-- Grundriss und Maße: Unregelmäßige Fünfflügelanlage auf einer rundlichen Insel von 122 × 111 m
-- Aufbau: Drei Geschosse über einem Sockel, der im Wasser steht, dazu das ausgebaute Dachgeschoss
-- Das Rundbogentor: Rundbogen aus Werkstein in der Mitte des Westflügels, verschließbar mit einem zweiflügeligen Holztor
-- Garten und Nebengebäude: Vier quadratische Parterres mit Buchsbaum-Broderie, in der Mitte ein runder Springbrunnen aus Marmor mit vier Schalen
+- Eigenes Häuserbuch: [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]] — vollständig, alle Stockwerke und Anbauten im Detail
 
 ## Verbunden mit
 - [[Reetum]] · [[Lundsee]] · [[Die Weiße Frau von Schloßwerder]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-39 · Wasserschloss Schloßwerder · G]]
-- [[Wasserschloss_Schlosswerder#Steckbrief]]
-- [[Zahlenregister_der_Lundharde#6 · Kultur und Vereine]]

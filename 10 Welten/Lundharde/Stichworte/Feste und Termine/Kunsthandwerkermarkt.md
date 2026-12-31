@@ -3,7 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: []
-wann: "Adventswochenenden"
+wann: "Parallel"
 quelle: ["Jahrbuch_Reetum"]
 tags: [lundharde, stichwort, fest, entwurf]
 ---
@@ -12,10 +12,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Adventswochenenden
+Parallel
 
 ## Stichworte
-- Bürgerhaus am Markt · beweglich · nur Handgemachtes
+- Bürgerhaus am Markt; nur Handgemachtes, keine Importware, an den vier Adventswochenenden
 
 ## Verbunden mit
 - [[Reetum]] · [[Bürgerhaus am Markt (Reetum)]]

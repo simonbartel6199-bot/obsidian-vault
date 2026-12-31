@@ -19,7 +19,7 @@ Mitglieder: 90
 - Nicole Duwe (39), Vorsitzende des Feuerwehrvereins Bakendorp — ist Pensionswirtin und organisiert im Januar den Grünkohlabend, von dem der Verein lebt.
 
 ## Verbunden mit
-- [[Bakendorp]] · [[Nicole Duwe]] · [[Grünkohlabend]]
+- [[Bakendorp]] · [[Nicole Duwe]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Feuerwehrverein Bakendorp]]

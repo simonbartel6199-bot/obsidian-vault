@@ -22,7 +22,7 @@ Im Juni hat der Club eine eigene Regatta auf dem Kanal, im August die Querfahrt 
 - Eckhard Beck (61), Vorsitzender des Ruderclubs Nesborg
 
 ## Verbunden mit
-- [[Nesborg]] · [[Eckhard Beck]] · [[Tino Westphal]] · [[Reetum]] · [[Herrenstraße]] · [[Querfahrt (Nesborg)]] · [[Querfahrt (Reetum)]] · [[Ruderregatta]]
+- [[Nesborg]] · [[Eckhard Beck]] · [[Tino Westphal]] · [[Reetum]] · [[Herrenstraße]] · [[Querfahrt (Reetum)]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Ruderclub Nesborg]]

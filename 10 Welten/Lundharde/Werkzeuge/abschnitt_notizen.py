@@ -165,12 +165,10 @@ for typ, kap in NATUR:
 # Feste: „**Regel — Titel** · Ort; …“ in Jahrbüchern und Kreisterminkalender
 fest = collections.OrderedDict()
 for b in TERMINE:
-    h = h2 = None
+    h = None
     for l in T[b].split("\n"):
-        if l.startswith("#"):
-            h = sauber(l.lstrip("# ")); h2 = h if l.startswith("## ") else h2; continue
+        if l.startswith("#"): h = sauber(l.lstrip("# ")); continue
         m = re.match(r"^\*\*(.+?) — (.+?)\*\*(.*)", l)
-        if m and "Laufende Termine" in (h2 or ""): continue   # Wochenmarkt, Proben, Ratssitzungen: kein Fest
         if m and not re.search(r"Seit|Übungs|Jahreshauptversammlung", m[1] + m[2]):
             ort = {"Jahrbuch_Reetum": "Reetum", "Jahrbuch_Nesborg": "Nesborg"}.get(b) or next((o for o in ORTE if o in h), None)
             fest.setdefault((sauber(m[2]), ort), []).append((m[1], m[3].strip(" ·"), b, h))
@@ -182,7 +180,7 @@ for (n, ort), st in fest.items():
 
 # Ereignisse: Eckdaten des Zahlenregisters und die datierten Kapitel der Stadtbücher
 h, _, z = abschnitt("Zahlenregister_der_Lundharde", "7 · Historische Eckdaten")
-for e, j in re.findall(r"^\| ([^|]+?) \| ([\d–]+) \| Jahre? \|", "\n".join(z), re.M):
+for j, e in re.findall(r"^\| ([\d–]+) \| (.+?) \|$", "\n".join(z), re.M):
     e = sauber(e); jj = int(j[:4]); sw = []; fund = [f"Zahlenregister_der_Lundharde#{h}"]
     for b in ("Stadtbuch_Reetum", "Stadtbuch_Nesborg", "Landbuch_der_Lundharde"):
         for l in T[b].split("\n"):

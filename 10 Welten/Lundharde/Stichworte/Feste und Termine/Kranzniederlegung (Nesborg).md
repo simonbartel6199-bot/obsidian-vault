@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Volkstrauertag
 
 ## Stichworte
-- Friedhof an der Landstraße · Stadt, Wehr und Vereine · beweglich
+- Friedhof an der Landstraße; Stadt, Wehr und Vereine
 
 ## Verbunden mit
 - [[Nesborg]]

@@ -21,7 +21,7 @@ Die Warteliste ist länger als das Angebot
 - Bruno Sprott (72), Vorsitzender des Kleingartenvereins Am Wall
 
 ## Verbunden mit
-- [[Reetum]] · [[Bruno Sprott]] · [[Am Wall]] · [[Erntefest der Kleingärtner]]
+- [[Reetum]] · [[Bruno Sprott]] · [[Am Wall]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Kleingartenverein Am Wall]]

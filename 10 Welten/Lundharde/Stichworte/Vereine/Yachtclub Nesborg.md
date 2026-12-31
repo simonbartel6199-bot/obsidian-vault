@@ -23,7 +23,7 @@ Er ist kleiner als der Reetumer Club, weil das Becken kleiner ist
 - Dafür ist man schneller auf dem offenen See
 
 ## Verbunden mit
-- [[Nesborg]] · [[Diana Berger]] · [[Absegeln des Yachtclubs]] · [[Ansegeln des Yachtclubs]]
+- [[Nesborg]] · [[Diana Berger]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Yachtclub Nesborg]]

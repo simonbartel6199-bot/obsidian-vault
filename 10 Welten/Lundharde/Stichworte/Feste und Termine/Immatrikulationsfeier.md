@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letzter Freitag im September
 
 ## Stichworte
-- Hochschule · Präsidentin Prof
+- Hochschule; Begrüßung der Erstsemester durch Präsidentin Prof
 
 ## Verbunden mit
 - [[Reetum]]

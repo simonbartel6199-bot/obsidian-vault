@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letztes Aprilwochenende
 
 ## Stichworte
-- Markt und Rathaus · Stadt · formelbasiert · Umzug der Vereine, Ansprache von der Rathaustreppe, Marktstände bis in den Abend
+- Markt und Rathaus; Reetum feiert die Verleihung des Stadtrechts
 
 ## Verbunden mit
 - [[Reetum]]

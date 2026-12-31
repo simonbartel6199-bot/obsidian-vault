@@ -27,7 +27,7 @@ Baujahr: Mittelalter, Wiederaufbau nach 1683 · Stil: Backsteingotik mit barocke
 - Der Patron: Laurentius schützt gegen Feuersbrunst — nach 1683 keine zufällige Wahl
 
 ## Verbunden mit
-- [[Sandviertel]] · [[Laurentiusstraße]] · [[Erstkommunion]] · [[Patrozinium St. Laurentius]] · [[Anselm Lindemann]] · [[Bertram Ostendorf]] · [[Klemens Brockhaus]]
+- [[Sandviertel]] · [[Laurentiusstraße]] · [[Erstkommunion]] · [[Anselm Lindemann]] · [[Bertram Ostendorf]] · [[Klemens Brockhaus]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-12 · St. Laurentius · A]]

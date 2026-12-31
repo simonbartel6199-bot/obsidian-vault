@@ -25,7 +25,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Kathrin Fiedler (46), Geschäftsführerin des Nesborger HV, bot die Halle für einen Abend zur Probe an
 
 ## Verbunden mit
-- [[Nesborger HV]] · [[Lundharde Live (Nesborg)]] · [[Lundharde Live (Reetum)]]
+- [[Nesborger HV]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Nesborger HV]]

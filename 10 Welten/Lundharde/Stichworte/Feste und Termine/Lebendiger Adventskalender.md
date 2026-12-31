@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. bis 24. Dezember
 
 ## Stichworte
-- Domhalbinsel · Domgemeinde · fest · 24 Familien, jeden Abend ein anderes Fenster, mit Andacht oder Punsch davor
+- Domhalbinsel; jeden Abend schmückt ein anderes Fenster eines der Häuser entlang der sieben Straßen, mit kleiner Andacht oder Punsch davor. 24 Familien, eine pro Tag, organisiert über die Domgemeinde
 
 ## Verbunden mit
 - [[Nesborg]] · [[Domhalbinsel]]

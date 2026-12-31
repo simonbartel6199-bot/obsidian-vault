@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 2. Wochenende im Mai
 
 ## Stichworte
-- Feuerwache und Übungsgelände · Feuerwehren und THW · formelbasiert · einmal im Jahr
+- Feuerwache und Übungsgelände; einmal im Jahr trainieren Feuerwehr und THW-Kreisverband gemeinsam
 
 ## Verbunden mit
 - [[Reetum]]

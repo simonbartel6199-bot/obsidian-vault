@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 27. April
 
 ## Stichworte
-- Markt und Grachten · Hollandsche Kring · fest · oranje Fähnchen, Flohmarkt für Kinder
+- Markt und Grachten; oranje Fähnchen, Flohmarkt für Kinder, der Hollandsche Kring richtet es aus
 
 ## Verbunden mit
 - [[Frederikskoog]] · [[Hollandsche Kring Frederikskoog]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#1 · Frederikskoog]]
+- [[Kreisterminkalender_der_Lundharde#01 · Frederikskoog]]

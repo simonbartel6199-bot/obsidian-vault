@@ -19,7 +19,7 @@ Mitglieder: 55
 - Georg Prien (61), Vorsitzender des Feuerwehrvereins Sandhörn — war dreißig Jahre aktiv, fährt nicht mehr mit und macht die Kasse und das Feuerwehrfest.
 
 ## Verbunden mit
-- [[Sandhörn]] · [[Georg Prien]] · [[Dorfstraße]] · [[Feuerwehrfest (Lundharde)]]
+- [[Sandhörn]] · [[Georg Prien]] · [[Dorfstraße]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Feuerwehrverein Sandhörn]]

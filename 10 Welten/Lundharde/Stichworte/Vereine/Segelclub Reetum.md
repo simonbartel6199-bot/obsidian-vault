@@ -22,7 +22,7 @@ Der Club richtet im Juni die Regatta vor dem Yachthafen aus
 - Insa Luv (46), Vorsitzende des Segelclubs Reetum
 
 ## Verbunden mit
-- [[Reetum]] · [[Insa Luv]] · [[Absegeln des Segelclubs]] · [[Ansegeln des Segelclubs]] · [[Regatta des Segelclubs]]
+- [[Reetum]] · [[Insa Luv]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Segelclub Reetum]]

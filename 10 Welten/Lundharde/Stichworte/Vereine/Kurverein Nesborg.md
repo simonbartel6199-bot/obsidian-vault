@@ -22,7 +22,7 @@ Er ist der einzige Verein im Kreis mit auswärtigen Mitgliedern, Stammgästen, d
 - Er trägt die Kurkonzerte
 
 ## Verbunden mit
-- [[Nesborg]] · [[Manuela Albrecht]] · [[Sommerfest des Kurvereins]] · [[erstes Kurkonzert der Saison]]
+- [[Nesborg]] · [[Manuela Albrecht]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Kurverein Nesborg]]
