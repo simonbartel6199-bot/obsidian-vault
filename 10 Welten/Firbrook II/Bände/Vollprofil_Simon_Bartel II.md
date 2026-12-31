@@ -5,7 +5,7 @@ dokumentart: kanon
 
 **Zweck:** das Vollprofil von Simon Bartel in fünfzehn Kapiteln: wer er ist, wie er lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Simon Bartel II|Kleiderschrank]]), seine Aufgabe in der Wehr im Einzelnen ([[Organisationsband_Feuerwehr II|Organisationsband Feuerwehr]], [[Personenband_Feuerwehr II|Personenband Feuerwehr]]), das Rennteam ([[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]]), die Fahrzeuge im Einzelnen ([[Fuhrparkdokument_Privatfahrzeuge II|Fuhrparkdokument Privatfahrzeuge]]), das Viertel ([[Viertelband_Kirchacker II|Viertelband Kirchacker]]) und die Verbindungen der Bewohner untereinander ([[Oertliches_Netz_Kirchacker II|Örtliches Netz Kirchacker]]).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Simon Bartel II|Kleiderschrank]]), seine Aufgabe in der Wehr im Einzelnen ([[Organisationsband_Feuerwehr II|Organisationsband Feuerwehr]], [[Personenband_Feuerwehr II|Personenband Feuerwehr]]), das Rennteam ([[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]]), die Fahrzeuge im Einzelnen ([[Fuhrparkdokument_Privatfahrzeuge II|Fuhrparkdokument Privatfahrzeuge]]), das Viertel ([[Viertelband_Kirchacker II|Viertelband Kirchacker]]), die Kurzprofile seiner Familie und Freunde ([[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile Umfeld Simon Bartel]]) und die Verbindungen der Bewohner untereinander ([[Oertliches_Netz_Kirchacker II|Örtliches Netz Kirchacker]]).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 
