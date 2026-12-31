@@ -15,7 +15,7 @@ NISCHE = (8.3, 22.0)                # Hauptportal: Radius der Halbkuppel, Höhe 
 LEISTE = 3.0                        # Höhe der LED-Leisten
 ZACKEN = (20, 10, 10.2, 5.0)        # Muster: Grad steigend, Grad fallend, Hub, Abstand der drei Leisten
 WC_INSEL = (27.6, 40.6)             # Toiletten unter der Tribüne: Tiefe von, bis
-FARBEN = dict(stein=(.90, .86, .77), steindunkel=(.74, .68, .57), holz=(.74, .60, .43), licht=(1, .95, .84), leiste1=(.16, .89, .60), leiste2=(.96, .98, 1), leiste3=(1, .78, .20), moebel=(.42, .30, .21), polster=(.24, .45, .39), gruenpflanze=(.29, .47, .24), gold=(.86, .68, .26),
+FARBEN = dict(stein=(.90, .86, .77), steindunkel=(.74, .68, .57), holz=(.74, .60, .43), licht=(1, .95, .84), lichtwarm=(1, .87, .66), leibung=(.74, .68, .57), bronze=(.27, .24, .18), leiste1=(.16, .89, .60), leiste2=(.96, .98, 1), leiste3=(1, .78, .20), moebel=(.42, .30, .21), polster=(.24, .45, .39), gruenpflanze=(.29, .47, .24), gold=(.86, .68, .26),
               r_essen=(.86, .50, .22), r_trinken=(.60, .20, .24), r_laden=(.20, .42, .66), r_fan=(.16, .44, .34), r_museum=(.50, .34, .60), r_sport=(.86, .72, .22), r_wc=(.36, .62, .66), r_dienst=(.55, .57, .60), r_kinder=(.90, .46, .56), r_sitz=(.70, .66, .52))
 ART = dict(restaurant="essen", imbiss="essen", cafe="essen", bar="trinken", laden="laden", fanshop="fan", museum="museum", fitness="sport", wc="wc", dienst="dienst", kinder="kinder", sitz="sitz")
 GRUPPEN = (("essen", "Restaurants, Cafés, Imbisse"), ("trinken", "Bars"), ("fan", "Fanshops"), ("laden", "Shops"), ("museum", "Museum"), ("sport", "Fitnessstudio"), ("kinder", "Kinderland"), ("wc", "Toiletten"), ("dienst", "Service"), ("sitz", "Sitzbereiche"))
@@ -52,7 +52,7 @@ def belegung():
     return u
 
 
-RAEUME = belegung(); INSELRADIUS = {}; BODEN = dict(essen="holz", trinken="holz", laden="holz", fan="holz", museum="platz", sport="metall", dienst="platz", sitz="platz"); SCHILDER, LEUTE, WC = [], [], {"inseln": [], "becken": [0, 0, 0]}
+RAEUME = belegung(); INSELRADIUS = {}; BODEN = dict(essen="holz", trinken="holz", laden="holz", fan="holz", museum="platz", sport="metall", dienst="platz", sitz="platz"); SCHILDER, LEUTE, LAMPEN, WC = [], [], [], {"inseln": [], "becken": [0, 0, 0]}
 
 
 def bauen(S):
@@ -98,7 +98,7 @@ def fassade_unten():
             n = 14; b = [(OFFEN * math.cos(PI * i / n), kaempfer + OFFEN * math.sin(PI * i / n)) for i in range(n + 1)]
             for (u, y), (v, z) in zip(b, b[1:]):
                 for q in (VORN, VORN - t): viereck("stein", o(u, q, y), o(v, q, z), o(v, q, y0), o(u, q, y0))
-                viereck("steindunkel", o(u, VORN, y), o(v, VORN, z), o(v, VORN - t, z), o(u, VORN - t, y))
+                viereck("leibung", o(u, VORN, y), o(v, VORN, z), o(v, VORN - t, z), o(u, VORN - t, y))
             for s in (-1, 1):
                 for q in (VORN, VORN - t): viereck("stein", o(s * OFFEN, q, kaempfer), o(s * HALB, q, kaempfer), o(s * HALB, q, y0), o(s * OFFEN, q, y0))
             unten = G + 5.2 if tor(k) is not None else G; g = VORN - t - .05; viereck("glas", o(-OFFEN, g, unten), o(OFFEN, g, unten), o(OFFEN, g, y0 - .4), o(-OFFEN, g, y0 - .4))
@@ -280,7 +280,7 @@ def blicke():
 
 def daten(S):
     """Blickpunkte und Schilder für die 3D-Ansicht."""
-    namen = sorted({s[6] for s in SCHILDER}); return dict(schilder=[[round(v, 3) for v in s[:6]] + [namen.index(s[6]), s[7]] for s in SCHILDER], namen=namen, leute=S.pack(LEUTE), fassade=FASSADE, blick=blicke())
+    namen = sorted({s[6] for s in SCHILDER}); return dict(schilder=[[round(v, 3) for v in s[:6]] + [namen.index(s[6]), s[7]] for s in SCHILDER], namen=namen, leute=S.pack(LEUTE), lampen=[[round(v, 2) for v in p] for p in LAMPEN], lampenhoehe=schmuck.KANDELABER[1], fassade=FASSADE, blick=blicke())
 
 
 def pruefen(S, ok, z):

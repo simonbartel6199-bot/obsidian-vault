@@ -30,6 +30,8 @@ tags: [idee]
 
 „Wir verzieren die untere Hälfte deutlich mehr mit typischen Elementen des Baustils.“ (Simon, 31.12.2026)
 
+„Lass uns die Bögen (ab Ende der Säulen) warm-weiß beleuchten als Streifen in der Mitte des Tores von unten gesehen. Und zwischen zwei Tore bzw. Bögen kommen Kandelaber“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Mit 67.554 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau, Videowand, Fassade und die Umläufe mit ihren Räumen. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
 
@@ -71,7 +73,9 @@ Sie steht genau am Rand der früheren grauen Fläche und ist mit 48 m so hoch wi
 - **Untere Hälfte, Stein:** zwei Geschosse, reich verziert. Die Säulenordnungen folgen der klassischen Reihenfolge: unten dorisch, darüber ionisch, am Hauptportal korinthisch.
 	- **Unten:** kannelierte dorische Säulen auf Sockeln, dazwischen Rundbögen mit Profilrahmen und Schlussstein. In den Bogenzwickeln sitzen Lorbeerkränze, in ihrer Mitte ein Football. Darüber läuft ein Fries mit Triglyphen und Rosetten.
 	- **Darüber:** ionische Säulen, Balustraden und Fenster mit abwechselnd dreieckigen und runden Giebeln. Den Abschluss bilden Girlanden, Zahnschnitt, Konsolen und Palmetten.
-	- **An den Toren:** eine Laterne in jedem Bogen.
+	- **Licht in den Bögen:** In allen 69 Bögen läuft ein warmweißer Streifen in der Mitte der Laibung, vom Ende der Pfeiler einmal über den Bogen, 24 cm breit. Das Hauptportal hat denselben Streifen am Rand der Kuppel.
+	- **Kandelaber:** 70 Stück, einer vor jedem Pfeiler zwischen zwei Bögen. Sie sind 5,6 m hoch, aus Bronze auf einem Steinsockel, mit fünf Kugelleuchten, und stehen 2,9 m vor der Fassade.
+	- **An den Toren:** zusätzlich eine Laterne in jedem Bogen.
 - **Hauptportal:** auf der Logenseite, 16,6 m breit und 19 m hoch, eine Nische mit Halbkuppel, vergoldeten Rosetten und kleinen Säulen zwischen den Türen. Vorbild ist die Rotunde von Ohio. Links und rechts stehen je zwei große korinthische Säulen, darauf vier Footballspieler aus Stein. Die Nische geht nach innen, damit der Kreis von oben rund bleibt.
 - **Obere Hälfte, Glas:** davor laufen drei LED-Leisten, je 3 m hoch, im Zickzack einmal rund um das Stadion. Sie steigen lang und fallen kurz. Grün, Weiß und Gold sind Platzhalter, bis die Vereinsfarben feststehen.
 - **Glasdach:** Zwischen Tribüne und Fassade liegt über dem obersten Umlauf ein Glasdach. Die Tribüne selbst bleibt offen.
