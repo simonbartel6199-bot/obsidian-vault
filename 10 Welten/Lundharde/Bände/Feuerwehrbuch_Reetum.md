@@ -14,7 +14,7 @@ Die Porträts aller Feuerwehrleute stehen im [[Personenband_Feuerwehr_Reetum|Per
 | Feld | |
 |---|---|
 | **Träger** | die Stadt Reetum |
-| **Finanzierung** | Fahrzeuge von der Stadt, Schutzausrüstung vom Kreis |
+| **Finanzierung** | aus dem Haushalt der Stadt, Schutzausrüstung und Lehrgänge vom Kreis |
 | **Zuständigkeitsgebiet** | die Stadt Reetum, dazu überörtliche Hilfe und Sonderzüge im ganzen Kreis |
 | **Standorte** | Feuerwache Am Wall 3, Liegeplatz des Löschboots im Wissenschaftshafen |
 | **Personalstärke** | 37 Hauptamtliche, 95 Freiwillige, 30 in der Jugendfeuerwehr, 40 in der Ehrenabteilung |
@@ -22,13 +22,13 @@ Die Porträts aller Feuerwehrleute stehen im [[Personenband_Feuerwehr_Reetum|Per
 | **Leitung** | Wehrführer Sven-Christian Brandt, hauptamtliche Wache Gerhard Fahr |
 | **Funkkennung** | 1 |
 
-### Wer beschafft
+### Wer bezahlt
 
-**Die Stadt** beschafft und gestaltet ihre Fahrzeuge selbst. **Der Kreis** kauft die Schutzausrüstung für alle acht Wehren. **Das Land** hat das WLF 1/65-2 für den Katastrophenschutz bereitgestellt.
+**Die Stadt** bezahlt das Hauptamt, die Wache, ihre Fahrzeuge, das Löschboot und das Gerät aus dem eigenen Haushalt. Sie beschafft und gestaltet die Fahrzeuge selbst. Große Anschaffungen beschließt der Stadtrat, vorher muss Hauke Kassen von der Kämmerei mitgehen. Über Kleineres entscheiden Sven-Christian Brandt und Gerhard Fahr zusammen.
+
+**Der Kreis** bezahlt die Schutzausrüstung, die Lehrgänge und die Leitstelle. **Das Land** hat das WLF 1/65-2 für den Katastrophenschutz bereitgestellt.
 
 **Der Feuerwehrverein** kauft, was die öffentliche Hand nicht bezahlt, richtet die Feste aus und betreut die Ehemaligen.
-
-*(offen)*: Wer in der Stadt über Anschaffungen entscheidet und wer den hauptamtlichen Tagdienst bezahlt.
 
 ---
 

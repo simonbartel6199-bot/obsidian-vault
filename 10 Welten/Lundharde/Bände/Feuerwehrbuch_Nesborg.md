@@ -14,7 +14,7 @@ Die Porträts aller Feuerwehrleute stehen im [[Personenband_Feuerwehr_Nesborg|Pe
 | Feld | |
 |---|---|
 | **Träger** | die Stadt Nesborg |
-| **Finanzierung** | Fahrzeuge von der Stadt, Schutzausrüstung vom Kreis, der ELW 2 gehört dem Kreis |
+| **Finanzierung** | aus dem Haushalt der Stadt, Schutzausrüstung, Lehrgänge und ELW 2 vom Kreis |
 | **Zuständigkeitsgebiet** | die Stadt Nesborg, dazu überörtliche Hilfe und Sonderzüge im ganzen Kreis |
 | **Standorte** | Feuerwache Herrenstraße 2, Liegeplatz des Feuerlöschboots im Yachthafen |
 | **Personalstärke** | 37 Hauptamtliche, 75 Freiwillige, 25 in der Jugendfeuerwehr, 35 in der Ehrenabteilung |
@@ -23,13 +23,13 @@ Die Porträts aller Feuerwehrleute stehen im [[Personenband_Feuerwehr_Nesborg|Pe
 | **Leitung** | Wehrführerin Kirsten Dircksen, hauptamtliche Wache Carsten Kaltenbach |
 | **Funkkennung** | 2 |
 
-### Wer beschafft
+### Wer bezahlt
 
-**Die Stadt** beschafft und gestaltet ihre Fahrzeuge selbst. **Der Kreis** kauft die Schutzausrüstung für alle acht Wehren, und ihm gehört der ELW 2.
+**Die Stadt** bezahlt das Hauptamt, die Wache, ihre Fahrzeuge, das Löschboot und das Gerät aus dem eigenen Haushalt. Sie beschafft und gestaltet die Fahrzeuge selbst. Große Anschaffungen beschließt der Stadtrat, vorher muss Bernd Kollmorgen von der Kämmerei mitgehen. Über Kleineres entscheiden Kirsten Dircksen und Carsten Kaltenbach zusammen.
+
+**Der Kreis** bezahlt die Schutzausrüstung, die Lehrgänge und den ELW 2.
 
 **Der Feuerwehrverein** kauft, was die öffentliche Hand nicht bezahlt, richtet die Feste aus und betreut die Ehemaligen.
-
-*(offen)*: Wer in der Stadt über Anschaffungen entscheidet und wer den hauptamtlichen Tagdienst bezahlt.
 
 ---
 
