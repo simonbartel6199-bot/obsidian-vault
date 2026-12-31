@@ -7,10 +7,10 @@ aliases: ["LU-P-00579"]
 alter: 49
 viertel: []
 organisation: []
-rolle: "1"
+rolle: "Leiter der Schutzpolizei"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Gebaeudefuehrer_der_Lundharde", "Polizeibuch_der_Lundharde"]
+quelle: ["Polizeibuch_der_Lundharde", "Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Tamme Oltmanns
@@ -18,14 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · 1. Obergeschoss
+49 Jahre · Leiter der Schutzpolizei
 
 ## Stichworte
-- Wachen, Streifendienst, Einsatz- und Ordnungsdienst
+- führt die Wachen in Reetum und Nesborg
+- Reetum
 
 ## Verbunden mit
-- [[Polizeidirektion Reetum (Organisation)]]
+- [[Reetum]] · [[Nesborg]] · [[Polizeidirektion Reetum]]
 
 ## Fundstellen
+- [[Polizeibuch_der_Lundharde#Benannte Personen]]
 - [[Gebaeudefuehrer_der_Lundharde#R-51 · Polizeidirektion Reetum · B]]
-- [[Polizeibuch_der_Lundharde#01 · Träger und Struktur]]

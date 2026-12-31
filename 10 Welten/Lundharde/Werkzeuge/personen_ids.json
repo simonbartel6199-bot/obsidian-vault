@@ -5267,7 +5267,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Lena Kruse.md",
    "geburtsjahr": 1996,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Polizistin"
   },
   {
    "id": "LU-P-00535",
@@ -5713,7 +5714,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "1. Obergeschoss"
+   "rolle": "Leiter der Schutzpolizei"
   },
   {
    "id": "LU-P-00580",
@@ -5723,7 +5724,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "2. Obergeschoss"
+   "rolle": "Leiterin der Kriminalpolizei"
   },
   {
    "id": "LU-P-00581",
@@ -5733,7 +5734,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "2. Obergeschoss"
+   "rolle": "Leiter der Verkehrspolizei"
   },
   {
    "id": "LU-P-00582",
@@ -5743,7 +5744,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Polizeidirektorin"
+   "rolle": "Polizeidirektorin; Polizeidirektorin, Behördenleiterin"
   },
   {
    "id": "LU-P-00583",
@@ -5863,7 +5864,7 @@
    "geburtsjahr": 1979,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Wachleiter; rund 40 Beamte; gebürtiger Nesborger"
+   "rolle": "Wachleiter in Nesborg; Wachleiter; rund 40 Beamte"
   },
   {
    "id": "LU-P-00595",
@@ -8485,7 +8486,7 @@
    "geburtsjahr": 1981,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Wachleiter Streifendienst; untersteht Tamme Oltmanns"
+   "rolle": "Wachleiter Streifendienst in Reetum; Wachleiter Streifendienst"
   },
   {
    "id": "LU-P-00865",
@@ -8495,7 +8496,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leiterin des Polizeipostens; Posten-Chefin"
+   "rolle": "Leiterin des Polizeipostens; Leiterin des Polizeipostens Frederikskoog; Leiterin des Postens"
   },
   {
    "id": "LU-P-00866",
@@ -8505,7 +8506,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bundespolizeioberrätin; Sitz Norderhavn"
+   "rolle": "Bundespolizeioberrätin"
   },
   {
    "id": "LU-P-00867",

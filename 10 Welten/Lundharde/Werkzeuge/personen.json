@@ -21159,113 +21159,254 @@
   "name": "Ilva Warncke",
   "alter": 54,
   "rolle": "Polizeidirektorin",
-  "text": "leitet die Behörde seit acht Jahren — vorher Kriminalpolizei in einer Großstadt, seither ruhiger, aber nach eigener Aussage nicht weniger beschäftigt.",
+  "text": "leitet die Kreispolizeibehörde seit acht Jahren. Vorher war sie bei der Kriminalpolizei in einer Großstadt. Seither lebt sie ruhiger, nach eigener Aussage aber nicht weniger beschäftigt.",
   "band": "Polizeibuch_der_Lundharde",
-  "abschnitt": "01 · Träger und Struktur",
+  "abschnitt": "1 · Überblick, Träger und Finanzierung",
   "kopf": [
    "Polizeibuch der Lundharde",
-   "01 · Träger und Struktur"
+   "1 · Überblick, Träger und Finanzierung"
   ],
-  "zeile": 14,
+  "zeile": 24,
   "art": "prosa"
- },
- {
-  "name": "Tamme Oltmanns",
-  "alter": 49,
-  "rolle": "Schutzpolizei",
-  "text": "Wachen, Streifendienst, Einsatz- und Ordnungsdienst",
-  "band": "Polizeibuch_der_Lundharde",
-  "abschnitt": "01 · Träger und Struktur",
-  "kopf": [
-   "Polizeibuch der Lundharde",
-   "01 · Träger und Struktur"
-  ],
-  "zeile": 18,
-  "art": "zelle"
- },
- {
-  "name": "Heike Bertram",
-  "alter": 46,
-  "rolle": "Kriminalpolizei",
-  "text": "Ermittlungskommissariate, Kriminaltechnik",
-  "band": "Polizeibuch_der_Lundharde",
-  "abschnitt": "01 · Träger und Struktur",
-  "kopf": [
-   "Polizeibuch der Lundharde",
-   "01 · Träger und Struktur"
-  ],
-  "zeile": 19,
-  "art": "zelle"
- },
- {
-  "name": "Jan-Erik Duve",
-  "alter": 52,
-  "rolle": "Verkehrspolizei",
-  "text": "Verkehrsüberwachung, Unfallaufnahme auf den Landstraßen und der A 32",
-  "band": "Polizeibuch_der_Lundharde",
-  "abschnitt": "01 · Träger und Struktur",
-  "kopf": [
-   "Polizeibuch der Lundharde",
-   "01 · Träger und Struktur"
-  ],
-  "zeile": 20,
-  "art": "zelle"
- },
- {
-  "name": "Kai-Uwe Bock",
-  "alter": 45,
-  "rolle": "untersteht Tamme Oltmanns",
-  "text": "Wachleiter Streifendienst: Kai-Uwe Bock (45), untersteht Tamme Oltmanns.",
-  "band": "Polizeibuch_der_Lundharde",
-  "abschnitt": "02 · Polizeidirektion Reetum",
-  "kopf": [
-   "Polizeibuch der Lundharde",
-   "02 · Polizeidirektion Reetum"
-  ],
-  "zeile": 73,
-  "art": "text"
- },
- {
-  "name": "Reiko Ahlborn",
-  "alter": 47,
-  "rolle": "gebürtiger Nesborger",
-  "text": "Wachleiter: Reiko Ahlborn (47), gebürtiger Nesborger, kennt die Halbinsel besser als jede Streifenkarte.",
-  "band": "Polizeibuch_der_Lundharde",
-  "abschnitt": "03 · Polizeiwache Nesborg",
-  "kopf": [
-   "Polizeibuch der Lundharde",
-   "03 · Polizeiwache Nesborg"
-  ],
-  "zeile": 89,
-  "art": "text"
- },
- {
-  "name": "Alrun Harders",
-  "alter": 41,
-  "rolle": "Posten-Chefin",
-  "text": "Besetzung: Posten-Chefin Alrun Harders (41) und zwei weitere Beamte — dreiköpfig, tagsüber besetzt.",
-  "band": "Polizeibuch_der_Lundharde",
-  "abschnitt": "04 · Polizeiposten Frederikskoog",
-  "kopf": [
-   "Polizeibuch der Lundharde",
-   "04 · Polizeiposten Frederikskoog"
-  ],
-  "zeile": 101,
-  "art": "text"
  },
  {
   "name": "Cathrin Lorentzen",
   "alter": 46,
-  "rolle": "Sitz Norderhavn",
-  "text": "Leitung: Bundespolizeioberrätin Cathrin Lorentzen (46), Sitz Norderhavn.",
+  "rolle": "Bundespolizeioberrätin",
+  "text": "leitet beide Dienststellen der Bundespolizei von Norderhavn aus.",
   "band": "Polizeibuch_der_Lundharde",
-  "abschnitt": "05 · Bundespolizei Norderhavn und Reetum",
+  "abschnitt": "1 · Überblick, Träger und Finanzierung",
   "kopf": [
    "Polizeibuch der Lundharde",
-   "05 · Bundespolizei Norderhavn und Reetum"
+   "1 · Überblick, Träger und Finanzierung"
   ],
-  "zeile": 111,
-  "art": "text"
+  "zeile": 26,
+  "art": "prosa"
+ },
+ {
+  "name": "Ilva Warncke",
+  "alter": 54,
+  "rolle": "Polizeidirektorin, Behördenleiterin",
+  "text": "Reetum",
+  "band": "Polizeibuch_der_Lundharde",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Polizeibuch der Lundharde",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 211,
+  "art": "tabelle"
+ },
+ {
+  "name": "Tamme Oltmanns",
+  "alter": 49,
+  "rolle": "Leiter der Schutzpolizei",
+  "text": "Reetum",
+  "band": "Polizeibuch_der_Lundharde",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Polizeibuch der Lundharde",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 212,
+  "art": "tabelle"
+ },
+ {
+  "name": "Heike Bertram",
+  "alter": 46,
+  "rolle": "Leiterin der Kriminalpolizei",
+  "text": "Reetum",
+  "band": "Polizeibuch_der_Lundharde",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Polizeibuch der Lundharde",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 213,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jan-Erik Duve",
+  "alter": 52,
+  "rolle": "Leiter der Verkehrspolizei",
+  "text": "Reetum",
+  "band": "Polizeibuch_der_Lundharde",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Polizeibuch der Lundharde",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 214,
+  "art": "tabelle"
+ },
+ {
+  "name": "Kai-Uwe Bock",
+  "alter": 45,
+  "rolle": "Wachleiter Streifendienst",
+  "text": "Reetum",
+  "band": "Polizeibuch_der_Lundharde",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Polizeibuch der Lundharde",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 215,
+  "art": "tabelle"
+ },
+ {
+  "name": "Lena Kruse",
+  "alter": 30,
+  "rolle": "Polizistin",
+  "text": "*(offen)*",
+  "band": "Polizeibuch_der_Lundharde",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Polizeibuch der Lundharde",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 216,
+  "art": "tabelle"
+ },
+ {
+  "name": "Reiko Ahlborn",
+  "alter": 47,
+  "rolle": "Wachleiter",
+  "text": "Nesborg",
+  "band": "Polizeibuch_der_Lundharde",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Polizeibuch der Lundharde",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 217,
+  "art": "tabelle"
+ },
+ {
+  "name": "Alrun Harders",
+  "alter": 41,
+  "rolle": "Leiterin des Postens",
+  "text": "Frederikskoog",
+  "band": "Polizeibuch_der_Lundharde",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Polizeibuch der Lundharde",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 218,
+  "art": "tabelle"
+ },
+ {
+  "name": "Cathrin Lorentzen",
+  "alter": 46,
+  "rolle": "Bundespolizeioberrätin",
+  "text": "Norderhavn",
+  "band": "Polizeibuch_der_Lundharde",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Polizeibuch der Lundharde",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 219,
+  "art": "tabelle"
+ },
+ {
+  "name": "Tamme Oltmanns",
+  "alter": 49,
+  "rolle": "Leiter der Schutzpolizei",
+  "text": "führt die Wachen in Reetum und Nesborg.",
+  "band": "Polizeibuch_der_Lundharde",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Polizeibuch der Lundharde",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 221,
+  "art": "prosa"
+ },
+ {
+  "name": "Heike Bertram",
+  "alter": 46,
+  "rolle": "Leiterin der Kriminalpolizei",
+  "text": "ihre Ermittlungskommissariate arbeiten für den ganzen Kreis.",
+  "band": "Polizeibuch_der_Lundharde",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Polizeibuch der Lundharde",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 223,
+  "art": "prosa"
+ },
+ {
+  "name": "Jan-Erik Duve",
+  "alter": 52,
+  "rolle": "Leiter der Verkehrspolizei",
+  "text": "sein Verkehrsdienst ist auf allen Straßen des Kreises unterwegs.",
+  "band": "Polizeibuch_der_Lundharde",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Polizeibuch der Lundharde",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 225,
+  "art": "prosa"
+ },
+ {
+  "name": "Kai-Uwe Bock",
+  "alter": 45,
+  "rolle": "Wachleiter Streifendienst in Reetum",
+  "text": "organisiert die Schichten für die Stadt und das Umland.",
+  "band": "Polizeibuch_der_Lundharde",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Polizeibuch der Lundharde",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 227,
+  "art": "prosa"
+ },
+ {
+  "name": "Reiko Ahlborn",
+  "alter": 47,
+  "rolle": "Wachleiter in Nesborg",
+  "text": "ist hier geboren und kennt die Halbinsel besser als jede Streifenkarte.",
+  "band": "Polizeibuch_der_Lundharde",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Polizeibuch der Lundharde",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 229,
+  "art": "prosa"
+ },
+ {
+  "name": "Alrun Harders",
+  "alter": 41,
+  "rolle": "Leiterin des Polizeipostens Frederikskoog",
+  "text": "ist auch für Osterlund die nächste Ansprechpartnerin.",
+  "band": "Polizeibuch_der_Lundharde",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Polizeibuch der Lundharde",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 231,
+  "art": "prosa"
  },
  {
   "name": "Aike Bohnsack",

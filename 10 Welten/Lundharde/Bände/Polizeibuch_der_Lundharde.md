@@ -3,29 +3,122 @@ dokumentart: kanon
 ---
 # Polizeibuch der Lundharde
 
-Die Polizei des Kreises — Kreispolizeibehörde, Wachen, Bundespolizei am Fährterminal, Fuhrpark und die Flächendeckung der Dörfer.
+Gebäude: [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], Polizeidirektion Reetum (R-51), Polizeiwache Nesborg (N-39) und Rathaus Frederikskoog (K-33) · Fahrzeuge aller Organisationen: [[Fuhrparkdokument_der_Lundharde|Fuhrparkdokument]] · Zahlen: [[Zahlenregister_der_Lundharde|Zahlenregister]]
 
 ---
 
-## 01 · Träger und Struktur
+## 1 · Überblick, Träger und Finanzierung
 
-Die **Kreispolizeibehörde Lundharde** ist eine nachgeordnete Behörde der Landespolizei mit **Sitz in Reetum**. Klassischer Zuschnitt: eine Behördenleitung, darunter drei Direktionen.
+> **Zuschnitt.** Der Band führt die Kreispolizeibehörde mit ihren drei Direktionen und ihren Dienststellen in Reetum, Nesborg und Frederikskoog, dazu die Bundespolizei in Norderhavn und Reetum. Das **Amtsgericht** und der **Katastrophenschutzstab** stehen im [[Kreisbuch_der_Lundharde|Kreisbuch]], der **Zoll** im [[Hafenbuch_Norderhavn|Hafenbuch Norderhavn]], die **Integrierte Leitstelle** im [[Buch_der_Kreiswehren|Buch der Kreiswehren]]. **Besonderheit:** Im Kreis arbeiten zwei Polizeien nebeneinander, jede mit eigener Weisungskette.
 
-**Polizeidirektorin Ilva Warncke (54)** leitet die Behörde seit acht Jahren — vorher Kriminalpolizei in einer Großstadt, seither ruhiger, aber nach eigener Aussage nicht weniger beschäftigt.
+| Feld | Kreispolizei | Bundespolizei |
+|---|---|---|
+| **Träger** | das Land; die Kreispolizeibehörde Lundharde ist eine nachgeordnete Behörde der Landespolizei | der Bund |
+| **Finanzierung** | *(offen)* | *(offen)* |
+| **Zuständigkeitsgebiet** | der ganze Landkreis, dazu die Ostsee vor Reetum und Norderhavn und der Lundsee | Grenze, Fähr- und Kreuzfahrtterminal, Bahnhof Reetum und Züge |
+| **Standorte** | Reetum, Am Wall 14 · Nesborg, Landstraße 36 · Frederikskoog, Marktplatz 20 | Norderhavn, Containerstraße 2 · Bahnhof Reetum |
+| **Personalstärke** | rund 180 Beschäftigte | rund 70 Beschäftigte |
+| **Fahrzeuge** | 52 Landfahrzeuge, fünf Boote | 16 Landfahrzeuge, ein Schiff, ein Boot |
+| **Rufname der Boote** | KP | BP |
+
+**Ilva Warncke (54), Polizeidirektorin** — leitet die Kreispolizeibehörde seit acht Jahren. Vorher war sie bei der Kriminalpolizei in einer Großstadt. Seither lebt sie ruhiger, nach eigener Aussage aber nicht weniger beschäftigt.
+
+**Cathrin Lorentzen (46), Bundespolizeioberrätin** — leitet beide Dienststellen der Bundespolizei von Norderhavn aus.
+
+---
+
+## 2 · Geschichte
+
+**2026 · Die „Itzehoe“ kommt nach Norderhavn.** Die Bundespolizei beschafft ein fünftes Schiff der Potsdam-Klasse für die Ostseeküste, weil die vier älteren in Cuxhaven, Neustadt und Warnemünde gebunden sind.
+
+---
+
+## 3 · Struktur
+
+### Gliederung der Kreispolizei
+
+Unter der Behördenleitung arbeiten drei Direktionen.
 
 | Direktion | Leitung | Zuständigkeit |
 |---|---|---|
-| **Schutzpolizei** | **Tamme Oltmanns (49)** | Wachen, Streifendienst, Einsatz- und Ordnungsdienst |
-| **Kriminalpolizei** | **Heike Bertram (46)** | Ermittlungskommissariate, Kriminaltechnik |
-| **Verkehrspolizei** | **Jan-Erik Duve (52)** | Verkehrsüberwachung, Unfallaufnahme auf den Landstraßen und der A 32 |
+| **Schutzpolizei** | Tamme Oltmanns | Wachen, Streifendienst, Einsatz- und Ordnungsdienst |
+| **Kriminalpolizei** | Heike Bertram | Ermittlungskommissariate, Kriminaltechnik |
+| **Verkehrspolizei** | Jan-Erik Duve | Verkehrsüberwachung, Unfallaufnahme auf den Landstraßen und den Autobahnen A 32 und A 34 |
 
-**Rund 180 Beschäftigte** insgesamt, überwiegend in der Schutzpolizei. Zuständig für den gesamten Landkreis — die Fläche wird von mehreren Dienststellen abgedeckt (spätere Kapitel), die Dörfer ohne eigene Wache von Streifen aus Reetum und Nesborg.
+Kriminalpolizei und Verkehrspolizei arbeiten von Reetum aus für den ganzen Kreis und haben in Nesborg keine Außenstelle. Größere Ermittlungen gehen deshalb nach Reetum.
 
-**Verhältnis zur Bundespolizei:** eigene Behörde, eigene Weisungskette, keine Unterstellung unter die Kreispolizeibehörde. Alltägliche Zusammenarbeit, aber getrennt.
+### Dienststellen
+
+| Dienststelle | Leitung | Untersteht | Deckt ab |
+|---|---|---|---|
+| **Polizeidirektion Reetum** | Kai-Uwe Bock, Streifendienst | Tamme Oltmanns | Reetum und Umland, Langby, Holtum, Osterlund |
+| **Polizeiwache Nesborg** | Reiko Ahlborn | Tamme Oltmanns | Nesborg, Sandhörn, Bakendorp, nachts und am Wochenende Frederikskoog |
+| **Polizeiposten Frederikskoog** | Alrun Harders | *(offen)* | Frederikskoog, bei Bedarf Osterlund, Langby und Holtum |
+
+### Bundespolizei
+
+Die Bundespolizei ist eine eigene Behörde mit eigener Weisungskette und der Kreispolizei nicht unterstellt. Sie hat zwei Dienststellen, die Hauptdienststelle in Norderhavn und eine kleinere am Bahnhof Reetum.
+
+### Dienstformen
+
+Die Wachen in Reetum und Nesborg arbeiten im Schichtbetrieb. Der Posten Frederikskoog ist tagsüber besetzt. Auf Bakenoog geht an festen Tagen eine **Fußstreife** aus Nesborg, ein bis zwei Beamte, die mit der Fähre übersetzen.
+
+### Führungsdienste
+
+| Rolle | Wer | Vertretung |
+|---|---|---|
+| **Behördenleitung** | Ilva Warncke | *(offen)* |
+| **Schutzpolizei** | Tamme Oltmanns | *(offen)* |
+| **Kriminalpolizei** | Heike Bertram | *(offen)* |
+| **Verkehrspolizei** | Jan-Erik Duve | *(offen)* |
+| **Wachleitung Reetum** | Kai-Uwe Bock | *(offen)* |
+| **Wachleitung Nesborg** | Reiko Ahlborn | *(offen)* |
+| **Posten Frederikskoog** | Alrun Harders | *(offen)* |
+| **Bundespolizei** | Cathrin Lorentzen | *(offen)* |
+
+### Woraus sich die Stärke ergibt
+
+*(offen)*: Schichten, Mindestbesetzung und Ausfallreserve.
 
 ---
 
-## 1.1 · Fuhrpark der Kreispolizei, Land
+## 4 · Standorte
+
+### Polizeidirektion Reetum
+
+Die Direktion sitzt in einem ehemaligen Kaufmannshaus aus dem 17. Jahrhundert, Am Wall 14, unweit des Landratsamts. Sie ist die größte Dienststelle des Kreises und Sitz der Behördenleitung. In der früheren Diele im Erdgeschoss liegen Wache und Empfang mit eigenem Zugang von der Seitenstraße. Im 1. Obergeschoss arbeitet die Schutzpolizei, im 2. arbeiten Kriminalpolizei und Verkehrspolizei, unter dem Dach sitzt die Behördenleitung.
+
+Im Haus liegt auch das **Lagezentrum** der Polizei. Es ist von der Integrierten Leitstelle für Feuerwehr und Rettungsdienst getrennt. Zum Amtsgericht in der Amtsgasse 2 sind die Wege kurz, dort gibt die Kriminalpolizei ihre Verfahren ab.
+
+Die Küstenboote KP 1 und KP 2 und das Schlauchboot KP 21 liegen am Wissenschaftshafen.
+
+### Polizeiwache Nesborg
+
+Die Wache steht an der Landstraße 36, nahe Busdepot und Sportanlage. Sie ist eine ehemalige Bootswerft-Werkstatt aus der Zeit um 1900 mit hohem Sheddach, das Werkstatttor ist noch zu erkennen. Hier gibt es nur Streifen- und Wachdienst, kein eigenes Kommissariat. Die Boote KP 11 und KP 12 liegen am Yachthafen.
+
+### Polizeiposten Frederikskoog
+
+Der Posten hat ein paar Räume im Erdgeschoss des Rathauses am Marktplatz 20, mit eigenem Zugang neben dem Bürgerbüro. Drei Beamte sind tagsüber da.
+
+### Bundespolizei Norderhavn und Reetum
+
+Die Hauptdienststelle steht am Fähr- und Kreuzfahrtterminal in Norderhavn, Containerstraße 2. Die „Itzehoe“ und das Kontrollboot liegen ebenfalls dort. Die kleinere Dienststelle am Bahnhof Reetum kümmert sich um den Fernverkehr, die Schleierfahndung auf den Zügen Richtung Grenze und die Amtshilfe für den Bahnhof.
+
+### Dörfer ohne eigenen Posten
+
+| Ort | Wer kommt | Weg |
+|---|---|---|
+| **Langby** | meist Reetum | 9,3 Kilometer |
+| **Holtum** | meist Reetum | 26,2 Kilometer |
+| **Osterlund** | eher Frederikskoog | 24,8 Kilometer |
+| **Sandhörn** | Nesborg | 22,5 Kilometer |
+| **Bakendorp** | Fußstreife aus Nesborg | mit der Fähre, an festen Tagen |
+
+---
+
+## 5 · Ausstattung
+
+### Landfahrzeuge der Kreispolizei
 
 | Fahrzeugtyp | Modell | Sonderausstattung | Im Dienst | Reserve | Gesamt |
 |---|---|---|---|---|---|
@@ -40,15 +133,15 @@ Die **Kreispolizeibehörde Lundharde** ist eine nachgeordnete Behörde der Lande
 | Führungsfahrzeug Behördenleitung | Škoda Superb | Funkausstattung, kein Blaulicht | 1 | — | **1** |
 | *Reserve, gemeinsam für Sonderfahrzeuge* | — | — | — | 2 | **2** |
 
-**Gesamt: 52 Fahrzeuge.**
+Zusammen sind es **52 Fahrzeuge**.
 
-**Verteilung nach Standort:** Reetum bekommt den Löwenanteil — alle Zivilfahrzeuge, den gesamten Verkehrsdienst, alle Sonderfahrzeuge, dazu die zwölf eigenen Streifenwagen plus einen Tiguan für die Dorfrouten nach Langby, Holtum und Osterlund. Nesborg hält seine sechs Streifenwagen selbst vor, dazu einen Tiguan für die Route nach Sandhörn. Frederikskoog hat einen Tiguan als einzigen Streifenwagen vor Ort, ohne jede Reserve — bei Ausfall übernimmt Nesborg.
+| Standort | Was dort steht |
+|---|---|
+| **Reetum** | zwölf Streifenwagen, ein Tiguan für Langby, Holtum und Osterlund, alle Zivilfahrzeuge, der ganze Verkehrsdienst, alle Sonderfahrzeuge |
+| **Nesborg** | sechs Streifenwagen, ein Tiguan für Sandhörn |
+| **Frederikskoog** | ein Tiguan ohne Reserve; fällt er aus, übernimmt Nesborg |
 
----
-
-## 1.2 · Schiffe und Boote der Kreispolizei
-
-Fünf Boote, zwei Gewässer: die offene Ostsee vor Reetum und Norderhavn, und der 150 km² große Lundsee vor Nesborg.
+### Boote der Kreispolizei
 
 | Boot | Klasse | Länge/Breite | Tiefgang | Antrieb | Geschwindigkeit | Besatzung | Baujahr | Standort |
 |---|---|---|---|---|---|---|---|---|
@@ -58,69 +151,9 @@ Fünf Boote, zwei Gewässer: die offene Ostsee vor Reetum und Norderhavn, und de
 | **KP 12** | Leichtes Hafenstreifenboot | 17,75 × 4,90 m | k. A. | 1× MAN Diesel, 346 kW | k. A. | k. A. | 2003 | Nesborg |
 | **KP 21** | Schlauchboot, DSB 6.5 SR | 6,50 × 2,50 m | k. A. | 1× Honda-Außenborder, 135 PS | k. A. | 2–3 | 2013 | Reetum |
 
-**KP 1 und KP 2** übernehmen die offene See — Kontrolle der Berufs- und Sportschifffahrt, Amtshilfe bei der Wasserrettung, Präsenz vor Wittsand und Sandhörn. **KP 2** ist das jüngere und stärkere der beiden Boote.
+**KP 1 und KP 2** fahren auf der offenen See: Kontrolle der Berufs- und Sportschifffahrt, Amtshilfe bei der Wasserrettung, Präsenz vor Wittsand und Sandhörn. KP 2 ist das jüngere und stärkere Boot. **KP 11 und KP 12** fahren auf dem Lundsee: Freizeitverkehr, Amtshilfe für die Wasserrettung, Präsenz bei der Querfahrt und anderen Veranstaltungen auf dem Wasser. **KP 21** ist die schnelle Reserve für Hafenbecken und flache Ufer.
 
-**KP 11 und KP 12** patrouillieren den Lundsee — Kontrolle des Freizeitverkehrs, Amtshilfe für die DRK-Wasserrettung, Präsenz bei der Querfahrt und anderen Wasserevents.
-
-**KP 21** liegt griffbereit in Reetum als schnelle Eingreifreserve für Hafenbecken und flache Uferbereiche, wo die großen Boote nicht hinkommen.
-
----
-
-## 02 · Polizeidirektion Reetum
-
-**Standort:** Gebäude Am Wall, unweit des Landratsamts — dieselbe Adresse, an der auch die Behördenleitung sitzt. Reetum ist Sitz der Kreispolizeibehörde und zugleich ihre größte Dienststelle.
-
-**Wachleiter Streifendienst: Kai-Uwe Bock (45)**, untersteht Tamme Oltmanns. Organisiert den Schichtbetrieb für Reetum und das unmittelbare Umland.
-
-Hier sitzen auch die operativen Teile der beiden anderen Direktionen: Heike Bertrams Ermittlungskommissariate und Jan-Erik Duves Verkehrsdienst arbeiten von Reetum aus für den ganzen Kreis, nicht nur für die Stadt.
-
-**Kurze Wege zum Amtsgericht:** Bertrams Ermittlungskommissariate liefern ihre Verfahren beim Amtsgericht Lundharde ab, das ebenfalls in Reetum sitzt — Zivil- und Strafsachen erster Instanz, Familiengericht, Grundbuchamt. Näheres im *Kreisbuch der Lundharde*.
-
-**Eigenes Lagezentrum** im selben Gebäude — getrennt von der Integrierten Leitstelle für Feuerwehr und Rettungsdienst, die woanders sitzt (Kreiswehrenbuch, Kapitel Führungsstab).
-
-**Personalstärke Reetum:** rund 95 Beamtinnen und Beamte plus Verwaltungskräfte — mehr als die Hälfte der gesamten Behörde, weil Kripo und Verkehrsdienst hier konzentriert sind.
-
----
-
-## 03 · Polizeiwache Nesborg
-
-**Standort:** eigenes Gebäude an der Landstraße, in der Nähe von Busdepot und Sportanlage — kleiner als Reetum, kein eigenes Kommissariat vor Ort.
-
-**Wachleiter: Reiko Ahlborn (47)**, gebürtiger Nesborger, kennt die Halbinsel besser als jede Streifenkarte. Untersteht Tamme Oltmanns wie Reetum.
-
-**Aufgabenverteilung:** reiner Streifen- und Wachdienst. Ermittlungen ab einer gewissen Größe gehen nach Reetum zu Heike Bertrams Kommissariaten; auch der Verkehrsdienst hat hier keine eigene Außenstelle.
-
-**Personalstärke:** rund 40 Beamtinnen und Beamte. Deckt Nesborg selbst sowie Sandhörn und Bakendorp über Streifenfahrten und die Fähre mit ab.
-
----
-
-## 04 · Polizeiposten Frederikskoog
-
-**Standort:** kleines Gebäude im Ortskern, geteilt mit der Gemeindeverwaltung.
-
-**Besetzung: Posten-Chefin Alrun Harders (41)** und zwei weitere Beamte — dreiköpfig, tagsüber besetzt. Nachts und am Wochenende übernimmt die Streife aus Nesborg.
-
-**Zuständig für Frederikskoog selbst**; Langby, Holtum und Osterlund werden von hier und von Reetum aus mitbetreut, je nachdem, was näher liegt.
-
----
-
-## 05 · Bundespolizei Norderhavn und Reetum
-
-**Zwei Dienststellen, eine Behörde.** Die Hauptdienststelle liegt am Fähr- und Kreuzfahrtterminal Norderhavn. Dazu eine zweite, kleinere Dienststelle **am Bahnhof Reetum** — zuständig für den Fernverkehr, Schleierfahndung auf den Zügen Richtung Grenze, Amtshilfe für den Bahnhof.
-
-**Leitung: Bundespolizeioberrätin Cathrin Lorentzen (46)**, Sitz Norderhavn.
-
-**Personalstärke: rund 70 Beschäftigte insgesamt** — rund 60 in Norderhavn (Landdienst plus die wechselnde Besatzung der „Itzehoe", die nicht alle gleichzeitig an Bord ist), rund 10 am Bahnhof Reetum.
-
-### BP 85 „Itzehoe"
-
-**Einsatzschiff der Potsdam-Klasse, 86 m, ständig in Norderhavn stationiert** — das fünfte und jüngste Schiff der Klasse, als Ergänzung für die Ostseeküste beschafft, nachdem die vier älteren Einheiten in Cuxhaven, Neustadt und Warnemünde gebunden waren.
-
-**Gemeinsam mit dem WSA betrieben:** Besatzung aus Bundespolizei See und WSA-Personal, Doppelfunktion aus Grenzsicherung und Fahrwasseraufsicht. **Erkennbar an der Farbgebung** — zusätzlich zum Küstenwache-Streifen in Schwarz-Rot-Gold trägt der Rumpf einen WSA-blauen Unterwasseranstrich-Absatz und das WSA-Emblem neben dem Küstenwache-Wappen am Aufbau.
-
----
-
-## 5.1 · Fuhrpark der Bundespolizei, Land
+### Landfahrzeuge der Bundespolizei
 
 | Fahrzeugtyp | Modell | Sonderausstattung | Anzahl | Standort |
 |---|---|---|---|---|
@@ -137,27 +170,130 @@ Hier sitzen auch die operativen Teile der beiden anderen Direktionen: Heike Bert
 | Pressefahrzeug | Mercedes Vito | ohne Sondersignalanlage | 1 | Norderhavn |
 | Wasserwerfer WaWe 10 | Mercedes Actros 3341 AK 6×6 | Deutz-Pumpenmotor, Besatzung 3, ab 2014 | 1 | Norderhavn |
 
-**Gesamt: 16 Landfahrzeuge.**
+Zusammen sind es **16 Fahrzeuge**.
 
----
-
-## 5.2 · Schiffe und Boote der Bundespolizei
+### Schiffe der Bundespolizei
 
 | Schiff/Boot | Klasse | Länge/Breite | Tiefgang | Antrieb | Geschwindigkeit | Besatzung | Baujahr | Standort |
 |---|---|---|---|---|---|---|---|---|
 | **BP 85 „Itzehoe"** | Potsdam-Klasse | 86,02 × 13,42 m | max. 3,95 m | 2× Wärtsilä 12V26F, je 4.080 kW | 21 kn | 14–19 | 2026 | Norderhavn, stationiert |
 | **BP-Kontrollboot** | Typ 66 (Prignitz-Klasse) | 22,90 × 5,20 m | 1,20 m | 2× Diesel, je 588 kW | 23 kn | 4 | 2008 | Norderhavn |
 
-Dazu **Eurocopter EC 155-B**, Seeausstattung, fliegt bei Bedarf ein — kein fester Standort in Lundharde.
+**BP 85 „Itzehoe“** betreibt die Bundespolizei gemeinsam mit dem Wasserstraßen- und Schifffahrtsamt. Die Besatzung kommt aus beiden Behörden, das Schiff sichert die Grenze und beaufsichtigt das Fahrwasser.
+
+Bei Bedarf kommt ein Hubschrauber vom Typ Eurocopter EC 155-B mit Seeausstattung. Im Kreis ist er nicht stationiert.
+
+### Warum genau diese Ausstattung
+
+**Fünf Boote** braucht die Kreispolizei, weil sie zwei Gewässer hat, die offene Ostsee und den 150 Quadratkilometer großen Lundsee. **Drei Tiguan** fahren die Dorfrouten. **Reetum** hat die meisten Fahrzeuge, weil Kriminalpolizei und Verkehrsdienst von dort aus den ganzen Kreis abdecken.
 
 ---
 
-## 06 · Die Dörfer ohne eigene Polizei
+## 6 · Personal
 
-**Langby, Holtum, Osterlund** haben keinen eigenen Posten. Streife kommt aus Frederikskoog oder Reetum, je nach Lage — für Langby und Holtum meist Reetum (neun und 26 Kilometer), für Osterlund eher Frederikskoog.
+### Zahlen
 
-**Sandhörn** wird von Nesborg mitversorgt, mit entsprechend längerer Anfahrt.
+| Bereich | Stärke |
+|---|---|
+| **Polizeidirektion Reetum** | rund 95 Beamtinnen und Beamte, dazu Verwaltungskräfte |
+| **Polizeiwache Nesborg** | rund 40 Beamtinnen und Beamte |
+| **Polizeiposten Frederikskoog** | 3 |
+| **Kreispolizei zusammen** | rund 180 Beschäftigte |
+| **Bundespolizei Norderhavn** | rund 60, Landdienst und wechselnde Besatzung der „Itzehoe“ |
+| **Bundespolizei Bahnhof Reetum** | rund 10 |
 
-**Bakendorp** hat keinen festen Posten, aber eine **Fußstreife** — ein bis zwei Beamte aus Nesborg, die mit der Fähre übersetzen und die Insel zu Fuß abgehen, an festen Tagen statt durchgehend. Passt zum Rhythmus der Insel: klein genug, dass man zu Fuß überallhin kommt, und die Fähre setzt ohnehin den Takt. Bei echten Notfällen übernimmt die Feuerwehr vor Ort die Erstlage, bis Verstärkung da ist.
+*(offen)*: wo die übrigen rund 40 Beschäftigten der Kreispolizei arbeiten.
 
-**Reaktionszeit:** in den Städten wenige Minuten, in den nächstgelegenen Dörfern 15–25 Minuten, auf Bakendorp abhängig von Fährfahrplan und Streifentag.
+### Benannte Personen
+
+| Name | Alter | Funktion | Dienststelle |
+|---|---|---|---|
+| Ilva Warncke | 54 | Polizeidirektorin, Behördenleiterin | Reetum |
+| Tamme Oltmanns | 49 | Leiter der Schutzpolizei | Reetum |
+| Heike Bertram | 46 | Leiterin der Kriminalpolizei | Reetum |
+| Jan-Erik Duve | 52 | Leiter der Verkehrspolizei | Reetum |
+| Kai-Uwe Bock | 45 | Wachleiter Streifendienst | Reetum |
+| Lena Kruse | 30 | Polizistin | *(offen)* |
+| Reiko Ahlborn | 47 | Wachleiter | Nesborg |
+| Alrun Harders | 41 | Leiterin des Postens | Frederikskoog |
+| Cathrin Lorentzen | 46 | Bundespolizeioberrätin | Norderhavn |
+
+**Tamme Oltmanns (49), Leiter der Schutzpolizei** — führt die Wachen in Reetum und Nesborg.
+
+**Heike Bertram (46), Leiterin der Kriminalpolizei** — ihre Ermittlungskommissariate arbeiten für den ganzen Kreis.
+
+**Jan-Erik Duve (52), Leiter der Verkehrspolizei** — sein Verkehrsdienst ist auf allen Straßen des Kreises unterwegs.
+
+**Kai-Uwe Bock (45), Wachleiter Streifendienst in Reetum** — organisiert die Schichten für die Stadt und das Umland.
+
+**Reiko Ahlborn (47), Wachleiter in Nesborg** — ist hier geboren und kennt die Halbinsel besser als jede Streifenkarte.
+
+**Alrun Harders (41), Leiterin des Polizeipostens Frederikskoog** — ist auch für Osterlund die nächste Ansprechpartnerin.
+
+Die Polizistin Lena Kruse gehört zur Freiwilligen Feuerwehr Reetum, ihr Porträt steht im [[Feuerwehrbuch_Reetum|Feuerwehrbuch Reetum]].
+
+---
+
+## 7 · Qualifikationen und Ausbildungswege
+
+*(offen)*
+
+---
+
+## 8 · Nachwuchs
+
+*(offen)*
+
+---
+
+## 9 · Abläufe
+
+| Anlass | Wer kommt | Besonderheit |
+|---|---|---|
+| **Einsatz in Reetum oder Nesborg** | Streife der eigenen Wache | in wenigen Minuten da |
+| **Einsatz in Frederikskoog** | tagsüber der Posten | nachts und am Wochenende die Streife aus Nesborg |
+| **Einsatz in den nächsten Dörfern** | Streife aus Reetum, Nesborg oder Frederikskoog | 15 bis 25 Minuten |
+| **Einsatz in Bakendorp** | Fußstreife, wenn sie auf der Insel ist | sonst nach Fahrplan der Fähre; bei echten Notfällen übernimmt die Inselwehr, bis Verstärkung da ist |
+| **Größere Ermittlung** | Kriminalpolizei aus Reetum | Verfahren gehen ans Amtsgericht Lundharde |
+| **Unfall auf Landstraße oder Autobahn** | Verkehrspolizei aus Reetum | |
+| **Kontrolle auf See und auf dem Lundsee** | Boote der Kreispolizei | |
+| **Grenze, Züge, Terminal** | Bundespolizei | eigene Weisungskette |
+
+---
+
+## 10 · Belastung und Nachsorge
+
+Die Notfallseelsorge des Kreises, Pastorin Annette Fahretoft in Reetum und Pfarrer Klemens Brockhaus in Nesborg, ist auch für die Polizei da.
+
+*(offen)*: Nachsorge in der Behörde selbst.
+
+---
+
+## 11 · Kultur und Traditionen
+
+*(offen)*
+
+---
+
+## 12 · Kennzeichnung und Erscheinungsbild
+
+**BP 85 „Itzehoe“** trägt den Küstenwache-Streifen in Schwarz-Rot-Gold. Am Rumpf kommt ein blauer Absatz des Wasserstraßen- und Schifffahrtsamts dazu, am Aufbau sitzt dessen Emblem neben dem Wappen der Küstenwache.
+
+Die Boote der Kreispolizei heißen KP mit Nummer: einstellig auf der offenen See, ab 11 auf dem Lundsee, 21 für das Schlauchboot.
+
+*(offen)*: Farbe der Fahrzeuge und Kleidung.
+
+---
+
+## 13 · Verhältnis zu anderen Organisationen
+
+| Organisation | Zusammenarbeit | Besonderheit |
+|---|---|---|
+| **Kreispolizei und Bundespolizei** | arbeiten im Alltag zusammen | keine ist der anderen unterstellt |
+| **Kreis** | die Polizei sitzt im Katastrophenschutzstab, neben Landrätin, Kreisbrandmeister, Rettungsdienst, Deichverband und THW | |
+| **Feuerwehr** | Absperrung bei Gefahrstoffeinsätzen wird mit der Polizei abgestimmt | auf Bakenoog übernimmt die Inselwehr die erste Lage |
+| **DRK-Wasserrettung** | die Boote der Kreispolizei leisten Amtshilfe | auf der offenen See wie auf dem Lundsee |
+| **Amtsgericht Lundharde** | nimmt die Verfahren der Kriminalpolizei an | sitzt ebenfalls in Reetum |
+| **Wasserstraßen- und Schifffahrtsamt** | stellt einen Teil der Besatzung der „Itzehoe“ | |
+| **Zoll** | arbeitet wie die Bundespolizei im Hafen Norderhavn | |
+| **Frauenhaus** | die Polizei ist bei Einsätzen der erste Kontakt und vermittelt Plätze | die Adresse ist nicht öffentlich |

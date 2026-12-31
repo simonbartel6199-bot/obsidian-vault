@@ -7,10 +7,10 @@ aliases: ["LU-P-00534"]
 alter: 30
 viertel: []
 organisation: ["[[Feuerwehr Reetum]]"]
-rolle: "Truppführer · ja · — ·  ·"
+rolle: "Polizistin"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Polizeibuch_der_Lundharde", "Feuerwehrbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Lena Kruse
@@ -18,13 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-30 Jahre · Feuerwehr Reetum
+30 Jahre · Polizistin · Feuerwehr Reetum
 
 ## Stichworte
+- *(offen)*
 - Lena Kruse (30)
 
 ## Verbunden mit
 - [[Feuerwehr Reetum]]
 
 ## Fundstellen
+- [[Polizeibuch_der_Lundharde#Benannte Personen]]
 - [[Feuerwehrbuch_Reetum#Zug 4]]

@@ -12,13 +12,12 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Zwei Dienststellen, eine Behörde
+Die Hauptdienststelle steht am Fähr- und Kreuzfahrtterminal in Norderhavn, Containerstraße 2. Die „Itzehoe“ und das Kontrollboot liegen ebenfalls dort
 
 ## Stichworte
-- BP 85 „Itzehoe": Einsatzschiff der Potsdam-Klasse, 86 m, ständig in Norderhavn stationiert — das fünfte und jüngste Schiff der Klasse, als Ergänzung für die Ostseeküste beschafft, nachdem die vier älteren Einheiten in Cuxhaven, Neustadt und Warnemünde gebunden waren
 
 ## Verbunden mit
-- [[Reetum]] · [[Cathrin Lorentzen]] · [[Norderhavn]]
+- [[Reetum]] · [[Norderhavn]] · [[Containerstraße]]
 
 ## Fundstellen
-- [[Polizeibuch_der_Lundharde#05 · Bundespolizei Norderhavn und Reetum]]
+- [[Polizeibuch_der_Lundharde#Bundespolizei Norderhavn und Reetum]]

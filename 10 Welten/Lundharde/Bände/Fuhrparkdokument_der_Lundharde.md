@@ -23,11 +23,11 @@ Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettu
 | **DRK-Wasserrettung** | — | — | — | 13 | — | — | **13** |
 | **THW-Fuhrpark** | — | — | — | 20 | — | — | **20** |
 | **Zivilschutz** (KTW Typ B, MTW Dekon) | — | — | — | 2 | — | — | **2** |
-| **Kreispolizei, Land** | — | — | — | — | 50 | — | **50** |
+| **Kreispolizei, Land** | — | — | — | — | 52 | — | **52** |
 | **Kreispolizei, Wasser** | — | — | — | — | 5 | — | **5** |
-| **Bundespolizei, Land** | — | — | — | — | — | 15 | **15** |
-| **Bundespolizei, Wasser** | — | — | — | — | — | 3 | **3** |
-| **Gesamt** | | | | | | | **185** |
+| **Bundespolizei, Land** | — | — | — | — | — | 16 | **16** |
+| **Bundespolizei, Wasser** | — | — | — | — | — | 2 | **2** |
+| **Gesamt** | | | | | | | **187** |
 
 **Nicht mitgezählt:**
 
@@ -218,7 +218,7 @@ Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettu
 
 ### Kreispolizei
 
-*Verweis: Polizeibuch der Lundharde, Kapitel 1.1 und 1.2*
+*Verweis: Polizeibuch der Lundharde, Kapitel 5*
 
 | Standort | Fahrzeuge |
 |---|---|
@@ -230,9 +230,9 @@ Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettu
 
 ### Bundespolizei
 
-*Verweis: Polizeibuch der Lundharde, Kapitel 5.1 und 5.2*
+*Verweis: Polizeibuch der Lundharde, Kapitel 5*
 
 | Standort | Fahrzeuge |
 |---|---|
-| Norderhavn | zehn der elf Landfahrzeuge, BP 85 „Itzehoe", Kontrollboot, Wawe-Zugmaschine |
-| Reetum, Bahnhof | Halbgruppenkraftwagen (Ford Transit) |
+| Norderhavn | alle übrigen Landfahrzeuge, BP 85 „Itzehoe“, Kontrollboot |
+| Reetum, Bahnhof | Halbgruppenkraftwagen (Ford Transit), dazu ein Teil der Streifenwagen und Krafträder |
