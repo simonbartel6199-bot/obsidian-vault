@@ -2854,7 +2854,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Marie Tammsen.md",
    "geburtsjahr": 1993,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Betreiberin des Campingplatzes an der Küste"
   },
   {
    "id": "LU-P-00286",
@@ -2863,7 +2864,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Jannik Tammsen.md",
    "geburtsjahr": 1990,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Betreiber und Platzwart des Campingplatzes an der Küste"
   },
   {
    "id": "LU-P-00287",
@@ -2882,7 +2884,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Saskia Bruhnsen.md",
    "geburtsjahr": 1992,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Betreiberin des Campingplatzes am See"
   },
   {
    "id": "LU-P-00289",
@@ -2891,7 +2894,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Bram Visser.md",
    "geburtsjahr": 1989,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Betreiber des Campingplatzes am See"
   },
   {
    "id": "LU-P-00290",

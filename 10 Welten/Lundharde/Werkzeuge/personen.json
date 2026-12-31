@@ -4734,77 +4734,77 @@
  {
   "name": "Marie Tammsen",
   "alter": 33,
-  "rolle": "",
-  "text": "Enkelin der Gründer, hier aufgewachsen. Rezeption, Belegung, Abrechnung. Die Dauercamper kennen sie, seit sie laufen kann — manche haben ihr Fahrradfahren beigebracht. Sie hat die Buchung von Zetteln auf ein System umgestellt, und niemand hat ernsthaft widersprochen, **weil sie es war**.",
+  "rolle": "Betreiberin des Campingplatzes an der Küste",
+  "text": "Enkelin der Gründer, hier aufgewachsen, macht Rezeption, Belegung und Abrechnung. Die Dauercamper kennen sie, seit sie laufen kann, manche haben ihr das Fahrradfahren beigebracht. Sie hat die Buchung von Zetteln auf ein System umgestellt, und weil sie es war, hat niemand ernsthaft widersprochen.",
   "band": "Campingbuch_der_Lundharde",
-  "abschnitt": "Wem er gehört",
+  "abschnitt": "Die Familie Tammsen",
   "kopf": [
    "Campingbuch der Lundharde",
-   "II · Der Platz an der Küste",
-   "Wem er gehört"
+   "3 · Betrieb und Menschen an der Küste",
+   "Die Familie Tammsen"
   ],
-  "zeile": 112,
+  "zeile": 119,
   "art": "prosa"
  },
  {
   "name": "Jannik Tammsen",
   "alter": 36,
-  "rolle": "",
-  "text": "angeheiratet, seit sechs Jahren da, gelernter Tischler. Platzwart, repariert alles selbst, hat im ersten Winter die Sanitärgebäude von innen erneuert. Er hat ihren Namen angenommen. Der Zugezogene — gemocht, weil er anpackt und nichts wegdiskutiert.",
+  "rolle": "Betreiber und Platzwart des Campingplatzes an der Küste",
+  "text": "Tischler, seit sechs Jahren da, hat bei der Heirat ihren Namen angenommen. Er repariert alles selbst und hat im ersten Winter die Sanitärgebäude von innen erneuert. Man mag ihn, weil er anpackt und nichts wegdiskutiert.",
   "band": "Campingbuch_der_Lundharde",
-  "abschnitt": "Wem er gehört",
+  "abschnitt": "Die Familie Tammsen",
   "kopf": [
    "Campingbuch der Lundharde",
-   "II · Der Platz an der Küste",
-   "Wem er gehört"
+   "3 · Betrieb und Menschen an der Küste",
+   "Die Familie Tammsen"
   ],
-  "zeile": 114,
+  "zeile": 121,
   "art": "prosa"
  },
  {
   "name": "Elodie Thoms",
   "alter": 23,
-  "rolle": "eine zweite Kraft an der Rezeption",
-  "text": "",
+  "rolle": "Rezeption auf dem Campingplatz an der Küste",
+  "text": "aus Sandhörn, von April bis Oktober neben Marie Tammsen *(Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*.",
   "band": "Campingbuch_der_Lundharde",
   "abschnitt": "Das Personal",
   "kopf": [
    "Campingbuch der Lundharde",
-   "II · Der Platz an der Küste",
+   "3 · Betrieb und Menschen an der Küste",
    "Das Personal"
   ],
-  "zeile": 127,
-  "art": "zelle"
+  "zeile": 137,
+  "art": "prosa"
  },
  {
   "name": "Saskia Bruhnsen",
   "alter": 34,
-  "rolle": "",
-  "text": "Gekauft haben ihn Saskia Bruhnsen (34) und Bram Visser (37) — und der Reiz liegt darin, dass sie keine Erben sind, sondern Gäste waren.",
+  "rolle": "Betreiberin des Campingplatzes am See",
+  "text": "hat als Kind jeden Sommer mit ihren Eltern aus Hannover hier gezeltet.",
   "band": "Campingbuch_der_Lundharde",
-  "abschnitt": "Wem er gehört",
+  "abschnitt": "Saskia Bruhnsen und Bram Visser",
   "kopf": [
    "Campingbuch der Lundharde",
-   "IV · Betrieb und Menschen des Seeplatzes",
-   "Wem er gehört"
+   "5 · Betrieb und Menschen am See",
+   "Saskia Bruhnsen und Bram Visser"
   ],
-  "zeile": 208,
-  "art": "text"
+  "zeile": 244,
+  "art": "prosa"
  },
  {
   "name": "Bram Visser",
   "alter": 37,
-  "rolle": "",
-  "text": "Gekauft haben ihn Saskia Bruhnsen (34) und Bram Visser (37) — und der Reiz liegt darin, dass sie keine Erben sind, sondern Gäste waren.",
+  "rolle": "Betreiber des Campingplatzes am See",
+  "text": "Niederländer, Landschaftsgärtner, kam über sie dazu.",
   "band": "Campingbuch_der_Lundharde",
-  "abschnitt": "Wem er gehört",
+  "abschnitt": "Saskia Bruhnsen und Bram Visser",
   "kopf": [
    "Campingbuch der Lundharde",
-   "IV · Betrieb und Menschen des Seeplatzes",
-   "Wem er gehört"
+   "5 · Betrieb und Menschen am See",
+   "Saskia Bruhnsen und Bram Visser"
   ],
-  "zeile": 208,
-  "art": "text"
+  "zeile": 246,
+  "art": "prosa"
  },
  {
   "name": "Ansgar Kirchhoff",

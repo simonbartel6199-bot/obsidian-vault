@@ -3,93 +3,98 @@ dokumentart: kanon
 ---
 # Campingbuch der Lundharde
 
-Die **zwei Campingplätze** des Kreises in einem Buch: einer an der **Küste** westlich von Norderhavn, einer am **Lundsee** bei Frederikskoog.
+**Zweck:** der Band über die beiden Campingplätze des Kreises: Stellplätze, Gebäude, Saison, Preise und die Menschen, die sie führen und auf ihnen leben. Die Wege dorthin stehen im [[OEPNV_der_Lundharde|ÖPNV der Lundharde]], die Straßen im [[Strassenregister_Lundharde|Straßenregister]].
+
+**Gliederung:** 1 Überblick · 2 Der Platz an der Küste · 3 Betrieb und Menschen an der Küste · 4 Der Platz am See · 5 Betrieb und Menschen am See · 6 Was quer liegt
 
 ---
 
-## I · Überblick
+## 1 · Überblick
 
-| | Platz an der Küste | Platz am See |
+| Feld | Platz an der Küste (K-39) | Platz am See (K-40) |
 |---|---|---|
-| **Lage** | Nordküste, hinter dem Sandstrand, 2 km westlich von Norderhavn | am Lundsee bei Frederikskoog |
-| **Fläche** | **1.390 × 810 m** | 650 × 1.100 m |
-| **Plan** | [[10 Welten/Lundharde/Plaene/Orte/Camping_Kueste_Plan.svg\|Camping Kueste Plan]] | [[10 Welten/Lundharde/Plaene/Orte/Camping_See_Plan.svg\|Camping See Plan]] |
+| **Adresse** | Zum Campingplatz 1 | Landzungenweg 1 |
+| **Lage** | Nordküste hinter dem Sandstrand, westlich von Norderhavn | Landzunge im Lundsee, nördlich von Frederikskoog |
+| **Fläche** | 1.390 × 810 m | 650 × 1.100 m |
+| **Stellplätze** | 244, dazu eine Zeltwiese | 149, dazu drei Sonderflächen |
+| **Davon Dauerstandplätze** | rund 90 | rund 45 |
+| **Geführt von** | Marie und Jannik Tammsen | Saskia Bruhnsen und Bram Visser |
+| **Geöffnet** | Ostern bis Ende Oktober | Mai bis September |
+| **Haltestelle** | Campingplatz an der Küste, Regiobus Reetum–Bakendorp | Campingplatz am See, Bus aus Frederikskoog |
+| **Platzplan** | [[10 Welten/Lundharde/Plaene/Orte/Camping_Kueste_Plan.svg\|Platzplan Küste]] | [[10 Welten/Lundharde/Plaene/Orte/Camping_See_Plan.svg\|Platzplan See]] |
 | **Karte** | [[10 Welten/Lundharde/Plaene/Gesamtkarte_Camping_Kueste.svg\|Gesamtkarte, Ausschnitt Küste]] | [[10 Welten/Lundharde/Plaene/Gesamtkarte_Camping_See.svg\|Gesamtkarte, Ausschnitt See]] |
-| **Stellplätze** | 244 plus Zeltwiese | 149 plus drei Sonderflächen |
+
+Der Kreis hat zwei Campingplätze, einen an der offenen Küste und einen am Lundsee. An der Küste kommt man wegen des Strandes und der Brandung, am See wegen der Ruhe und des flachen Wassers. Beide gehören Paaren in den Dreißigern, die selbst auf dem Platz arbeiten.
+
+Der Küstenplatz ist seit den Fünfzigern in einer Familie. Den Seeplatz haben zwei frühere Gäste 2018 halb leer gekauft und bringen ihn seither wieder in Ordnung.
+
+Zusammen haben beide **393 Stellplätze** und vier Sonderflächen. In der Hochsaison leben dort über tausend Menschen, die in keiner Einwohnerstatistik stehen.
 
 ---
 
-## II · Der Platz an der Küste
+## 2 · Der Platz an der Küste
 
-### Lage und Zuschnitt
-
-**1.390 × 810 Meter** unmittelbar hinter der Dünenkante; der Sandstrand grenzt an die Nordseite. Rundum Marschland mit Entwässerungsgräben. **Eine einzige Zufahrt** von Süden, von der B 1, die zum Hafen führt. Sie heißt **Zum Campingplatz**; an der Ecke zur B 1 hält der Regiobus Reetum–Bakendorp.
-
-Adresse: **Zum Campingplatz 1**
-
-**Die Nähe zu Norderhavn ist zwiespältig:** kurze Wege zum Supermarkt und zur Fähre — aber auch Blick auf Kräne und Fährverkehr.
-
-### Das Wegenetz
-
-| Stufe | Was sie leistet |
+| Feld | Angabe |
 |---|---|
-| **Hauptweg** | eine Rundschleife durch den ganzen Platz, befahrbar |
-| **Nebenwege** | elf Stiche von der Schleife zu den Stellplatzfeldern |
-| **Fußwege** | schmal, unbefestigt — zum Strand und zwischen den Feldern |
+| **Träger** | Familie Tammsen |
+| **Größe** | 1.390 × 810 m, 244 Stellplätze, eine Zeltwiese |
+| **Liegenschaft** | Zum Campingplatz 1 (K-39) |
+
+Der Platz liegt unmittelbar hinter der Dünenkante, an der Nordseite beginnt der Sandstrand. Ringsum ist Marschland mit Entwässerungsgräben. Es gibt eine einzige Zufahrt, die Straße Zum Campingplatz, die von Süden heranführt. Sie zweigt von der B 1 ab, die weiter zum Hafen läuft, und an der Ecke hält der Regiobus.
+
+Bis Norderhavn sind es 3,9 km, fünf Minuten mit dem Auto. Das ist zwiespältig: Supermarkt und Fähre sind nah, dafür sieht man vom Platz aus die Kräne und den Fährverkehr.
+
+### Entfernungen
+
+| Ziel | Weg und Fahrzeit | Wofür |
+|---|---|---|
+| Norderhavn | 3,9 km, 5 Minuten | Supermarkt, Fähren |
+| Reetum, Markt | 12,0 km, 14 Minuten | Tagesausflug |
+| Frederikskoog | 27,0 km, 24 Minuten | von dort kommen die Brötchen |
+| Nesborg | 44,6 km, 40 Minuten | alles, was es auf dem Platz nicht gibt |
 
 ### Stellplätze
 
-**Neunzehn Felder**, davon **eines als Zeltwiese** ohne Parzellen. Bleiben achtzehn Felder zu je sechzehn Parzellen, also **288 theoretisch**. Davon liegen **44 unter Wegen** und fallen weg. Bleiben:
+Der Platz hat neunzehn Felder. Eines ist die Zeltwiese, die übrigen achtzehn haben je sechzehn Parzellen, zusammen 288. Davon liegen 44 unter Wegen, es bleiben **244 nutzbare Stellplätze**. Die Nummern zählen vom Eingang aus.
 
-> **244 nutzbare Stellplätze, dazu die Zeltwiese**
+| Bereich | Nummern | Lage | Wer dort steht |
+|---|---|---|---|
+| **Dauerstandplätze** | 1 bis 90 | hintere, windgeschützte Felder im Süden und Westen | Wohnwagen mit Vorzelt, das ganze Jahr, viele seit Jahrzehnten |
+| **Touristikplätze** | 91 bis 244 | vordere Felder zum Strand hin | Wohnmobile und Wohnwagen für kürzere Aufenthalte |
+| **Zeltwiese** | keine | in der Nordreihe, mit dem kürzesten Weg zum Strand | Zelte, ohne Parzellen, ohne Strom, ohne Zufahrt |
 
-**Die Aufteilung:**
+Wer auf der Zeltwiese steht, trägt sein Zeug vom Parkplatz herüber und zahlt dafür am wenigsten.
 
-**Rund 90 Dauerstandplätze** in den hinteren, windgeschützten Feldern im Süden und Westen. Wohnwagen mit Vorzelt, die das ganze Jahr stehen, viele seit Jahrzehnten. Die Pacht läuft über die Saison, die **Warteliste ist lang**.
+**Warum genau diese Ausstattung.** Ein Drittel Dauerplätze und zwei Drittel Touristikplätze sind gewollt. Die Dauercamper sind das feste Publikum und beleben den Platz auch in der Nebensaison, und für Gäste bleibt trotzdem genug frei.
 
-**Rund 154 Touristikplätze** in den vorderen Feldern zum Strand hin, für Wohnmobile und Wohnwagen. Kürzere Aufenthalte, höhere Preise.
+### Wege, Gebäude und Versorgung
 
-**Die Nummern** zählen vom Eingang aus: **1 bis 90** Dauerstandplätze, **91 bis 244** Touristikplätze.
+Der Hauptweg führt als Rundschleife durch den ganzen Platz und ist befahrbar. Elf Nebenwege gehen als Stiche zu den Feldern. Schmale, unbefestigte Fußwege verbinden die Felder und führen zum Strand.
 
-**Die Zeltwiese** liegt in der Nordreihe, mit dem kürzesten Weg zum Strand: **keine Parzellen, kein Strom, keine Zufahrt**. Wer dort steht, trägt sein Zeug vom Parkplatz herüber und zahlt dafür am wenigsten.
-
-**Das Verhältnis von einem Drittel zu zwei Dritteln** ist gewollt: genug Dauercamper für ein festes Publikum und einen Kern, der den Platz auch außerhalb der Saison belebt — aber nicht so viele, dass für Gäste nichts bleibt.
-
-### Die Gebäude
-
-| Gebäude | Lage |
+| Was | Angabe |
 |---|---|
-| **Eingangsgebäude mit Laden** | am Südrand, wo die Zufahrt ankommt; Rezeption, Kiosk, Brötchen |
-| **Parkfläche** | davor, **vor der Schranke** — wer auf den Platz will, meldet sich an |
-| **Drei Sanitärgebäude** | West, Mitte und Ost, sodass kein Feld weiter als zweihundert Meter entfernt liegt |
-| **Spielplatz** | in der Mitte, zwischen den Feldern |
-
----
-
-### Was es sonst gibt
-
-| | |
-|---|---|
+| **Eingangsgebäude mit Laden** | wo die Zufahrt ankommt; Rezeption, Kiosk, Brötchen, darüber zwei kleine Zimmer für Saisonkräfte |
+| **Parkfläche** | vor der Schranke; wer auf den Platz will, meldet sich an |
+| **Drei Sanitärgebäude** | West, Mitte und Ost, kein Feld liegt weiter als zweihundert Meter entfernt |
+| **Waschküche** | im Anbau des mittleren Sanitärgebäudes, vier Maschinen und zwei Trockner; im August belegt wie ein Wartezimmer |
+| **Spielplatz** | in der Mitte zwischen den Feldern |
 | **Strom** | auf den Dauerstandplätzen und den vorderen Touristikplätzen, über Zähler an der Säule |
-| **Wasser** | Zapfstellen über die Felder verteilt — nicht an jeder Parzelle, sondern eine je Feld |
-| **Entsorgungsstation** | neben dem Eingangsgebäude: Chemietoilette, Grauwasser, Frischwasser. **Die einzige zwischen Reetum und Sandhörn**, weshalb auch Durchreisende halten, die gar nicht bleiben |
-| **Waschküche** | vier Maschinen und zwei Trockner im Anbau des mittleren Sanitärgebäudes. Im August belegt wie ein Wartezimmer |
-| **Brötchenservice** | Bestellung am Vorabend an der Rezeption, Abholung ab sieben. Die Brötchen kommen aus **Frederikskoog**, weil Norderhavn keine Bäckerei hat, nur den Supermarkt |
-| **Kiosk am Strandaufgang** | nur im Juli und August, nachmittags: Eis, Getränke, Luftmatratzen |
+| **Wasser** | eine Zapfstelle je Feld |
+| **Entsorgungsstation** | neben dem Eingangsgebäude, für Chemietoilette, Grauwasser und Frischwasser; die einzige zwischen Reetum und Sandhörn, deshalb halten auch Durchreisende |
+| **Brötchen** | am Vorabend an der Rezeption bestellen, ab sieben abholen; sie kommen von der Bäckerei Hattendorf in Frederikskoog, weil Norderhavn keine Bäckerei hat |
+| **Kiosk am Strandaufgang** | Juli und August, nachmittags: Eis, Getränke, Luftmatratzen |
 
-**Was es bewusst nicht gibt:** kein Restaurant, kein Schwimmbad, keine Animation. Wer das will, fährt nach Nesborg.
+Ein Restaurant, ein Schwimmbad oder Animation gibt es bewusst nicht. Wer das will, fährt nach Nesborg.
 
-### Die Saison
+### Saison
 
-**Geöffnet von Ostern bis Ende Oktober.** In den sechs Sommerwochen ist der Platz voll und ohne Reservierung wird niemand mehr angenommen; im Mai und September ist Platz genug.
+**Geöffnet von Ostern bis Ende Oktober.** In den sechs Sommerwochen ist der Platz voll, ohne Reservierung wird dann niemand mehr angenommen. Im Mai und im September ist Platz genug.
 
-**Im Winter geschlossen** — bis auf die Dauerstandplätze, deren Wagen stehen bleiben. Das Wasser wird abgestellt, die Sanitärgebäude sind zu. Einzelne Dauercamper kommen an Wochenenden trotzdem und heizen mit Gas.
+**Im Winter geschlossen.** Die Wagen auf den Dauerstandplätzen bleiben stehen, das Wasser ist abgestellt, die Sanitärgebäude sind zu. Einzelne Dauercamper kommen trotzdem an den Wochenenden und heizen mit Gas. Von November bis März werden Wege ausgebessert, Hecken geschnitten, Gebäude renoviert und die Buchungen fürs nächste Jahr angenommen.
 
-**Von November bis März** ist die Arbeitszeit: Wege ausbessern, Hecken schneiden, Gebäude renovieren, Buchungen fürs nächste Jahr.
+### Preise
 
-### Die Preise
-
-**Man zahlt den Platz und den Strom. Sonst nichts** — egal ob zwei oder fünf Leute, mit oder ohne Hund.
+Man zahlt den Platz und den Strom, egal ob zwei oder fünf Leute kommen, mit oder ohne Hund. Duschen, Wasser und Müll sind im Platzpreis.
 
 | Je Nacht | Hauptsaison | Nebensaison |
 |---|---|---|
@@ -97,152 +102,127 @@ Adresse: **Zum Campingplatz 1**
 | **Stellplatz hinten** | 26 € | 18 € |
 | **Zeltwiese** | 14 € | 10 € |
 
-**Hauptsaison** sind Juli und August plus die Ferienwochen an Ostern und Pfingsten.
+Hauptsaison sind Juli und August und die Ferienwochen an Ostern und Pfingsten. Strom kostet nach Zähler **0,70 € je Kilowattstunde**.
 
-**Strom** nach Zähler, **0,70 € je Kilowattstunde**. Duschen, Wasser und Müll sind im Platzpreis.
+Ein Dauerstandplatz kostet **1.600 € Saisonpacht** von April bis Oktober, Strom nach Zähler. Dazu kommen **200 € Winterstandgeld**, wenn der Wagen stehen bleibt, was fast alle tun.
 
-**Dauerstandplätze:** **1.600 € Saisonpacht** von April bis Oktober, Strom nach Zähler, dazu **200 € Winterstandgeld**, wenn der Wagen stehen bleibt — was fast alle tun.
+Ab drei Wochen gibt Marie Tammsen zehn Prozent Nachlass. Freundlichkeit ist das nicht, lange Bleiber machen weniger Arbeit als der Wechsel am Samstag.
 
-**Maries Regel:** ab drei Wochen zehn Prozent Nachlass. Nicht aus Freundlichkeit, sondern weil lange Bleiber weniger Arbeit machen als der Samstagswechsel.
+---
 
-### Wem er gehört
+## 3 · Betrieb und Menschen an der Küste
 
-**Der Familie Tammsen**, seit den Fünfzigern. Die Großeltern haben ihn als Zeltwiese begonnen und dreimal erweitert — daher die unregelmäßige Form und die verschieden großen Felder.
+### Die Familie Tammsen
 
-**Marie Tammsen (33)**, Enkelin der Gründer, hier aufgewachsen. Rezeption, Belegung, Abrechnung. Die Dauercamper kennen sie, seit sie laufen kann — manche haben ihr Fahrradfahren beigebracht. Sie hat die Buchung von Zetteln auf ein System umgestellt, und niemand hat ernsthaft widersprochen, **weil sie es war**.
+Der Platz gehört der Familie seit den Fünfzigern. Die Großeltern haben ihn als Zeltwiese begonnen und dreimal erweitert, daher die unregelmäßige Form und die verschieden großen Felder.
 
-**Jannik Tammsen (36)**, angeheiratet, seit sechs Jahren da, gelernter Tischler. Platzwart, repariert alles selbst, hat im ersten Winter die Sanitärgebäude von innen erneuert. Er hat ihren Namen angenommen. Der Zugezogene — gemocht, weil er anpackt und nichts wegdiskutiert.
+**Marie Tammsen (33), Betreiberin des Campingplatzes an der Küste** — Enkelin der Gründer, hier aufgewachsen, macht Rezeption, Belegung und Abrechnung. Die Dauercamper kennen sie, seit sie laufen kann, manche haben ihr das Fahrradfahren beigebracht. Sie hat die Buchung von Zetteln auf ein System umgestellt, und weil sie es war, hat niemand ernsthaft widersprochen.
 
-**Der Unterschied liegt nicht im Alter, sondern in der Herkunft:** Sie gehört dazu, er hat sich hineingearbeitet. Wenn jemand etwas Grundsätzliches will, geht er zu ihr.
+**Jannik Tammsen (36), Betreiber und Platzwart des Campingplatzes an der Küste** — Tischler, seit sechs Jahren da, hat bei der Heirat ihren Namen angenommen. Er repariert alles selbst und hat im ersten Winter die Sanitärgebäude von innen erneuert. Man mag ihn, weil er anpackt und nichts wegdiskutiert.
+
+Sie gehört dazu, er hat sich hineingearbeitet. Wer etwas Grundsätzliches will, geht zu ihr.
 
 ### Das Personal
 
-**Ganzjährig zwei Leute** — Marie und Jannik selbst. Mehr trägt der Platz im Winter nicht.
+In der Hochsaison arbeiten acht Leute auf dem Platz, im Winter zwei. Mehr trägt er dann nicht.
 
-**Von April bis Oktober kommen dazu:**
+| Wer | Wann | Wofür |
+|---|---|---|
+| **Marie und Jannik Tammsen** | ganzjährig | Leitung, Rezeption, Platz |
+| **Zwei Reinigungskräfte** | April bis Oktober | die drei Sanitärgebäude, morgens und nachmittags |
+| **Zweite Kraft an der Rezeption** | April bis Oktober | An- und Abreise liegen gebündelt auf dem Samstag |
+| **Aushilfsplatzwart** | April bis Oktober | Mähen, Müll und Kleinigkeiten neben Jannik Tammsen |
+| **Zwei Saisonkräfte** | Juli und August | oft Studierende, sie wohnen über dem Eingangsgebäude |
 
-| Wer | Wofür |
-|---|---|
-| **zwei Reinigungskräfte** | die drei Sanitärgebäude, morgens und nachmittags |
-| **eine zweite Kraft an der Rezeption** | **Elodie Thoms (23)**, aus Sandhörn — An- und Abreise sind samstags gebündelt; das schafft Marie nicht allein *(Kurzprofil: [[Freundeskreis_um_Walls_of_Seven\|Freundeskreis um Walls of Seven]])* |
-| **ein Aushilfsplatzwart** | Mäharbeiten, Müll und die tausend Kleinigkeiten neben Jannik |
+**Elodie Thoms (23), Rezeption auf dem Campingplatz an der Küste** — aus Sandhörn, von April bis Oktober neben Marie Tammsen *(Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*.
 
-**In der Hochsaison im Juli und August** dazu **zwei Saisonkräfte**, oft Studierende, die auf dem Platz wohnen — in zwei kleinen Zimmern über dem Eingangsgebäude.
-
-**Zusammen acht Leute in der Hochsaison, zwei im Winter.**
-
-**Ein Detail, das dazugehört:** Die Reinigungskräfte sind die Einzigen, die jeden Gast kennen, weil sie zweimal täglich an jedem Platz vorbeikommen. **Wenn irgendwo etwas nicht stimmt, wissen sie es vor Marie.**
+Die Reinigungskräfte kommen zweimal am Tag an jedem Platz vorbei und kennen als Einzige jeden Gast. Wenn irgendwo etwas nicht stimmt, wissen sie es vor der Rezeption.
 
 ### Die Dauercamper
 
-**Neunzig Standplätze und eine Warteliste, die sich kaum bewegt.** Viele stehen seit Jahrzehnten dort, manche in **zweiter Generation** — die Kinder haben den Platz der Eltern übernommen. Ein Platz wird frei, wenn jemand stirbt oder aufgibt.
+Neunzig Standplätze und eine lange Warteliste, die sich kaum bewegt. Manche stehen in zweiter Generation hier, die Kinder haben den Platz der Eltern übernommen. Frei wird einer, wenn jemand stirbt oder aufgibt.
 
-**Die Wagen sind längst keine Wohnwagen mehr**, sondern feste Anlagen: Vorzelt, Holzterrasse, Zaun, Blumenkasten. Manche haben ein Gartenhäuschen dahinter, **was eigentlich nicht erlaubt ist** — aber es stand schon da, als Maries Eltern den Platz führten.
+Aus den Wohnwagen sind feste Anlagen geworden, mit Vorzelt, Holzterrasse, Zaun und Blumenkasten. Hinter manchen steht ein Gartenhäuschen. Erlaubt ist das eigentlich nicht, aber es stand schon da, als Maries Eltern den Platz führten.
 
-**Es gibt ungeschriebene Regeln.** Wo man hingeht und wo nicht. Wer wen grüßt. Dass man am Freitagabend beim ersten Wagen zusammensitzt, ohne dass jemand einlädt.
+**Tradition:** Am Freitagabend sitzt man beim ersten Wagen zusammen, ohne dass jemand einlädt. Auch sonst gelten ungeschriebene Regeln, etwa wer wen grüßt und wo man nicht hingeht.
 
-**Und die Reibung mit den Gästen:** Die Dauercamper sind neun Monate da, die Touristen zwei Wochen. **Die einen finden die anderen laut, die anderen die einen verschroben.** Beide beschweren sich bei Marie, und beide erwarten, dass sie ihnen recht gibt.
+**Konflikt:** Die Dauercamper sind die ganze Saison da, die Gäste zwei Wochen. Die einen finden die anderen laut, die anderen die einen verschroben. Beide beschweren sich bei Marie Tammsen, und beide erwarten, dass sie ihnen recht gibt.
 
 ### Die Gäste
 
-**Aus ganz Deutschland**, am häufigsten aus Nordrhein-Westfalen und Niedersachsen, dazu Dänen und Niederländer. **Viele kommen wieder**, oft in derselben Woche wie im Vorjahr — Marie erkennt Kennzeichen.
+Sie kommen aus ganz Deutschland, am häufigsten aus Nordrhein-Westfalen und Niedersachsen, dazu aus Dänemark und den Niederlanden. Im Schnitt bleiben sie zehn Tage, auf der Zeltwiese oft nur zwei bis drei Nächte. Viele kommen in derselben Woche wieder wie im Vorjahr, und Marie Tammsen erkennt Kennzeichen.
 
-**Wie lange sie bleiben:** im Schnitt zehn Tage. Auf der Zeltwiese kürzer, oft nur zwei bis drei Nächte.
+Die meisten sind wegen des Strandes da. Dazu fahren sie Rad auf dem Deich, einen Tag nach Reetum und einen Tag mit der Personenfähre ab Norderhavn nach Bakenoog. Bei Kindern ist dort die Kutterrundfahrt um den Leuchtturm auf der Bakenplate beliebt.
 
-**Was sie machen:** vor allem Strand. Dazu Radfahren auf dem Deich, ein Tag in Reetum, ein Tag auf **Bakenoog** mit der Fähre ab Norderhavn. Der Kutter zur Bakenplate ist bei Kindern beliebt.
-
-**Und die Durchreisenden, die gar nicht bleiben.** Wer nach Skandinavien fährt, nimmt die Fähre ab Norderhavn — und wer abends ankommt und morgens früh raus muss, steht eine Nacht auf dem Platz. **Das sind einige, und sie zahlen ohne zu handeln.**
+Andere bleiben nur eine Nacht. Wer abends ankommt und morgens früh die Fähre nach Skandinavien nehmen will, schläft hier und zahlt, ohne zu handeln.
 
 ---
 
-## III · Der Platz am See
+## 4 · Der Platz am See
 
-### Lage und Zuschnitt
+| Feld | Angabe |
+|---|---|
+| **Träger** | Saskia Bruhnsen und Bram Visser |
+| **Größe** | 650 × 1.100 m, 149 Stellplätze, drei Sonderflächen |
+| **Liegenschaft** | Landzungenweg 1, Eingangsgebäude mit Laden, und Landzungenweg 3, Wohnhaus der Familie (K-40) |
 
-**650 × 1.100 Meter** auf der **Landzungenspitze nördlich von Frederikskoog**, mit **Wasser auf drei Seiten** — West, Nord und Ost. Nur nach Süden hängt der Platz am Land. **Eine einzige Landstraße** führt von Frederikskoog heran und **endet hier**; dahinter kommt nichts mehr.
+Der Platz liegt auf der Spitze einer Landzunge, im Westen, Norden und Osten ist Wasser. Nur im Süden hängt er am Land. Der Landzungenweg führt von Frederikskoog heran und endet hier.
 
-**Die Nachbarschaft:** der **Kleine Hafen** 1,8 km südöstlich am Ostufer derselben Landzunge, **Frederikskoog** 3,2 km südlich. **Fischerwerder** mit den Rorbu-Häusern liegt nordwestlich gegenüber, keine anderthalb Kilometer über das Wasser — von der Nordspitze sieht man die roten Häuser. Die **Fährlinien des Sees** ziehen östlich und nördlich vorbei.
+Nordwestlich gegenüber liegt Fischerwerder, keine anderthalb Kilometer über das Wasser. Von der Nordspitze sieht man die roten Rorbu-Häuser. Östlich und nördlich ziehen die Fähren der Seelinien vorbei. Seegang, Wind von vorn oder Kräne in Sicht gibt es hier nicht.
 
-### Das Wegenetz
+### Entfernungen
 
-**Der Zuschnitt zwingt zur Länge.** Der Hauptweg läuft als schmale Schleife die Landzunge hinauf und wieder zurück; von ihm gehen **zehn Nebenwege** nach beiden Seiten ans Ufer. Dazu Fußwege zur Nordspitze und zur Badestelle.
+| Ziel | Weg und Fahrzeit | Wofür |
+|---|---|---|
+| Frederikskoog, Markt | 3,3 km, 6 Minuten | Bäcker, Schule, Kindergarten, Arzt |
+| Kleiner Hafen | 2,7 km, 5 Minuten | Nachbar auf der Landzunge |
+| Reetum, Markt | 20,1 km, 23 Minuten | Tagesausflug; viele Gäste kommen von dort |
+| Nesborg | 25,1 km, 28 Minuten | Tagesausflug; viele Gäste kommen von dort |
 
 ### Stellplätze
 
-**Vierzehn Felder**, davon **drei Sonderflächen**. Bleiben elf zu je sechzehn Parzellen, also **176 theoretisch**, davon **27 unter Wegen**. Bleiben:
+Der Platz hat vierzehn Felder, davon drei Sonderflächen. Die übrigen elf haben je sechzehn Parzellen, zusammen 176. Davon liegen 27 unter Wegen, es bleiben **149 nutzbare Stellplätze**. Die Nummern zählen vom Eingang aus.
 
-> **149 nutzbare Stellplätze**
+| Bereich | Nummern | Lage |
+|---|---|---|
+| **Dauerstandplätze** | 1 bis 45 | im Süden nahe dem Eingang |
+| **Touristikplätze** | 46 bis 149 | weiter nördlich |
+| **Zeltwiese** | keine | ganz oben an der Nordspitze, mit dem besten Blick |
+| **Schlaffässer und Tipis** | keine | ein geteiltes Feld mit vier Schlaffässern und vier Tipis, nächteweise mit Bettzeug |
+| **Feld für spontane Übernachtungen** | keine | am Eingang, wird immer freigehalten |
 
-**Rund 45 Dauerstandplätze** im Süden nahe dem Eingang, **104 Touristikplätze** weiter nördlich.
+**Was das bedeutet:** Wer abends ohne Reservierung kommt, wird auch in der Hochsaison nicht weggeschickt.
 
-**Die Nummern** zählen vom Eingang aus: **1 bis 45** Dauerstandplätze, **46 bis 149** Touristikplätze.
+### Wege, Gebäude und Versorgung
 
-Adressen: **Landzungenweg 1** Eingangsgebäude mit Laden · **3** Wohnhaus der Familie
+Der schmale Zuschnitt zwingt zur Länge. Der Hauptweg läuft als Schleife die Landzunge hinauf und wieder zurück, zehn Nebenwege gehen nach beiden Seiten ans Ufer. Fußwege führen zur Nordspitze und zur Badestelle.
 
-### Die drei Sonderflächen
-
-| Feld | Was dort ist |
+| Was | Angabe |
 |---|---|
-| **Zeltwiese** | ganz oben an der Nordspitze, mit dem besten Blick |
-| **Schlaffässer und Tipis** | ein Feld, in der Mitte geteilt: auf der einen Hälfte **vier Schlaffässer**, auf der anderen **vier Tipis**. Gebucht wird nächteweise, mit Bettzeug |
-| **Feld für spontane Übernachtungen** | am Eingang, **wird immer freigehalten**. Wer abends ohne Reservierung kommt, wird nicht weggeschickt |
-
-### Was es hier gibt und am Küstenplatz nicht
-
-**Eine Badestelle** an der Westseite mit flachem Einstieg — und ein **Bootssteg für sechs Boote**. Am See kann man anlegen, an der offenen Küste nicht; einige Dauercamper haben ein Boot dort liegen.
-
-**Die Nordspitze** ist unbebaut und bleibt es. Rundblick über den See, hinüber nach Fischerwerder, auf die Fähren, die vorbeiziehen. Wer dort abends sitzt, sieht die Lichter von Frederikskoog im Süden.
-
-### Der Unterschied
-
-**Hier ist es ruhiger.** Kein Seegang, kein Wind von vorn, keine Kräne in Sicht.
-
----
-
-## IV · Betrieb und Menschen des Seeplatzes
-
-### Wem er gehört
-
-**Fünfzig Jahre lang** gehörte der Platz einer Familie aus Frederikskoog und wurde schlechter geführt, je älter die Besitzer wurden. **2018 stand er zum Verkauf** — halb leer, mit Sanitärgebäuden von 1979.
-
-**Gekauft haben ihn Saskia Bruhnsen (34) und Bram Visser (37)** — und der Reiz liegt darin, dass sie **keine Erben sind, sondern Gäste waren**. Saskia hat als Kind jeden Sommer hier gezeltet, mit ihren Eltern aus Hannover. Bram ist Niederländer, gelernter Landschaftsgärtner, kam über sie dazu.
-
-**Alles auf Kredit.** In sechs Jahren haben sie zwei Sanitärgebäude erneuert, die Badestelle angelegt und den Steg gebaut. **Das dritte Gebäude steht noch aus.**
-
-### Sie wohnen dort
-
-Ganzjährig, in einem umgebauten Haus am Eingang. Ihre Kinder **Mats (7)** und **Lina (4)** sind im Winter **die einzigen Menschen auf der Landzungenspitze** — sie fahren mit dem Bus die drei Kilometer nach Frederikskoog zur Schule und zum Kindergarten.
-
-### Der Unterschied zu den Tammsens
-
-**Die Tammsens haben Autorität geerbt, diese beiden mussten sie sich nehmen.** Fünfzig Dauercamper kannten den alten Besitzer noch und fanden jede Änderung erst einmal falsch. Sechs Jahre später ist das weitgehend vorbei — nicht weil sie geredet hätten, sondern weil die neuen Duschen warm sind.
-
-### Das Personal
-
-**Ganzjährig die beiden selbst.** Von Mai bis September eine Reinigungskraft und eine Aushilfe an der Rezeption, in den Sommerferien zwei Saisonkräfte. **Deutlich weniger als am Küstenplatz** — der Platz ist kleiner, und was bezahlt werden kann, entscheidet der Kredit.
-
-### Die Gebäude und die Versorgung
-
-| | |
-|---|---|
-| **Eingangsgebäude mit Laden** | am Südende, Parken davor; daneben das Wohnhaus der Familie |
-| **Drei Sanitärgebäude** | Süd, Mitte, Nord — **zwei neu, eines noch von 1979** |
+| **Eingangsgebäude mit Laden** | am Südende, Parken davor, daneben das Wohnhaus der Familie |
+| **Drei Sanitärgebäude** | Süd, Mitte und Nord, zwei neu, eines noch von 1979 |
+| **Waschküche** | im mittleren Sanitärgebäude, zwei Maschinen |
+| **Badestelle** | an der Westseite, mit flachem Einstieg |
+| **Bootssteg** | sechs Boote, alle von Dauercampern |
 | **Spielplatz** | zwischen den Feldern |
-| **Grillplatz für alle** | offene Feuerstelle mit Bänken. **Einmal die Woche grillen die Besitzer für alle Gäste** — jeder bringt sein eigenes Grillgut mit |
-| **Strom** | über Zähler auf allen Dauerstandplätzen und den südlichen Touristikfeldern; im Norden nicht |
-| **Wasser** | Zapfstellen je Feld |
-| **Waschküche** | zwei Maschinen im mittleren Sanitärgebäude |
-| **Brötchen** | aus Frederikskoog, Bestellung am Vorabend |
-| **Keine Entsorgungsstation** | dafür fährt man zum Küstenplatz oder nach Frederikskoog |
-| **Kein Kiosk** | |
+| **Grillplatz** | offene Feuerstelle mit Bänken |
+| **Strom** | über Zähler auf den Dauerstandplätzen und den südlichen Touristikfeldern, im Norden nicht |
+| **Wasser** | eine Zapfstelle je Feld |
+| **Brötchen** | von der Bäckerei Hattendorf in Frederikskoog, Bestellung am Vorabend |
 
-### Die Saison
+Eine Entsorgungsstation und einen Kiosk gibt es nicht. Zum Entsorgen fährt man zum Küstenplatz oder nach Frederikskoog.
 
-**Mai bis September** — kürzer als am Küstenplatz. Im April und Oktober lohnt es sich bei dieser Größe nicht. Im Winter geschlossen, die Dauerstandplätze bleiben stehen.
+Die Nordspitze hinter der Zeltwiese ist unbebaut und bleibt es. Wer abends dort sitzt, sieht über den See nach Fischerwerder, auf die vorbeiziehenden Fähren und im Süden die Lichter von Frederikskoog.
 
-### Die Preise
+**Tradition:** Einmal in der Woche grillen die Besitzer für alle Gäste. Sein Grillgut bringt jeder selbst mit.
 
-Durchweg niedriger als an der Küste.
+### Saison
+
+**Geöffnet von Mai bis September.** Im April und im Oktober lohnt es sich bei dieser Größe nicht. Im Winter ist der Platz geschlossen, die Wagen auf den Dauerstandplätzen bleiben stehen.
+
+### Preise
+
+Alles ist etwas günstiger als an der Küste.
 
 | Je Nacht | Hauptsaison | Nebensaison |
 |---|---|---|
@@ -251,46 +231,50 @@ Durchweg niedriger als an der Küste.
 | **Zeltwiese** | 12 € | 9 € |
 | **Schlaffass oder Tipi** | 48 € | 36 € |
 
-**Dauerstandplätze:** 1.200 € Saisonpacht, 150 € Winterstandgeld, Strom nach Zähler.
+Ein Dauerstandplatz kostet **1.200 € Saisonpacht** und **150 € Winterstandgeld**, Strom nach Zähler.
+
+---
+
+## 5 · Betrieb und Menschen am See
+
+### Saskia Bruhnsen und Bram Visser
+
+Fünfzig Jahre lang gehörte der Platz einer Familie aus Frederikskoog und wurde schlechter geführt, je älter die Besitzer wurden. 2018 stand er zum Verkauf, halb leer und mit Sanitärgebäuden von 1979. Gekauft haben ihn zwei, die vorher Gäste waren, alles auf Kredit.
+
+**Saskia Bruhnsen (34), Betreiberin des Campingplatzes am See** — hat als Kind jeden Sommer mit ihren Eltern aus Hannover hier gezeltet.
+
+**Bram Visser (37), Betreiber des Campingplatzes am See** — Niederländer, Landschaftsgärtner, kam über sie dazu.
+
+Seit dem Kauf haben sie zwei Sanitärgebäude erneuert, die Badestelle angelegt und den Steg gebaut. Das dritte Sanitärgebäude steht noch aus.
+
+Die Familie wohnt das ganze Jahr im umgebauten Haus am Eingang. Im Winter sind die vier die einzigen Menschen auf der Landzungenspitze. Mats (7) und Lina (4) fahren mit dem Bus nach Frederikskoog, zur Schule und in den Kindergarten.
+
+### Das Personal
+
+Ganzjährig arbeiten nur die beiden selbst. Von Mai bis September kommen eine Reinigungskraft und eine Aushilfe an der Rezeption dazu, in den Sommerferien zwei Saisonkräfte. Der Platz ist kleiner als der an der Küste, und was bezahlt werden kann, entscheidet der Kredit.
 
 ### Die Dauercamper
 
-**Fünfzig**, viele noch aus der Zeit des alten Besitzers. **Sechs haben ein Boot am Steg.** Weniger fest gefügt als am Küstenplatz — der Besitzerwechsel hat manche vertrieben, und die Neuen kennen einander erst seit ein paar Jahren.
+Rund fünfzig Leute auf 45 Plätzen, viele noch aus der Zeit des alten Besitzers. Sie sind weniger fest gefügt als an der Küste. Der Besitzerwechsel hat manche vertrieben, und die Neuen kennen einander erst seit ein paar Jahren.
+
+**Konflikt:** Wer den alten Besitzer noch kannte, fand jede Änderung erst einmal falsch. Heute ist das weitgehend vorbei. Geredet haben die beiden dafür wenig, aber die neuen Duschen sind warm.
 
 ### Die Gäste
 
-**Kürzer als an der Küste**, im Schnitt sieben Tage. **Mehr Familien mit kleinen Kindern** wegen des flachen Wassers an der Badestelle. Und viele kommen aus **Reetum und Nesborg selbst** — für ein Wochenende, eine halbe Stunde von zu Hause.
+Sie bleiben im Schnitt sieben Tage. Wegen des flachen Wassers an der Badestelle sind mehr Familien mit kleinen Kindern darunter als an der Küste. Viele kommen aus Reetum und Nesborg für ein Wochenende, eine halbe Stunde von zu Hause.
 
 ---
 
-## V · Beziehungen zum Kreis
+## 6 · Was quer liegt
 
-### Die beiden Plätze untereinander
+**Die beiden Plätze.** Sie konkurrieren nicht, weil sie verschiedene Gäste haben. Marie Tammsen und Saskia Bruhnsen telefonieren gelegentlich und schicken einander Gäste, wenn ein Platz voll ist. Marie Tammsen hat ihre Stellung geerbt, Saskia Bruhnsen und Bram Visser mussten sie sich erarbeiten.
 
-**Sie konkurrieren nicht**, weil sie verschiedene Gäste haben — Brandung gegen Ruhe. Marie Tammsen und Saskia Bruhnsen telefonieren gelegentlich und **schicken sich Gäste zu**, wenn einer voll ist.
+**Saison.** Beide leben von den Monaten zwischen Ostern und Oktober. Von November bis März sind beide geschlossen.
 
-### Zu den Orten
+**Orte.** Der Küstenplatz hängt an Norderhavn mit Supermarkt und Fähren, der Seeplatz an [[Dorfbuch_Frederikskoog|Frederikskoog]] mit Bäcker, Schule, Kindergarten und Arzt.
 
-**Der Küstenplatz hängt an Norderhavn:** Supermarkt, Entsorgungsstation, Fähre.
+**Höfe.** Die Eier kommen vom Wiesenkamp, das Gemüse vom Bargenhof über den Reetumer Markt ([[Hoefebuch_der_Lundharde|Höfebuch]]). Was die Gäste essen, wächst größtenteils im Kreis.
 
-**Der Seeplatz an Frederikskoog:** Bäcker, Schule, Kindergarten, Arzt — und die drei Kilometer, die Mats und Lina jeden Morgen mit dem Bus fahren.
+### Die eine Toilette
 
-### Zum Kreis als Wirtschaftsfaktor
-
-Zusammen **393 Stellplätze** und vier Sonderflächen. In der Hochsaison sind das **über tausend Menschen** — mehr als Sandhörn hat, und es steht in keiner Einwohnerstatistik.
-
-### Zu den Höfen
-
-Die **Brötchen** kommen aus Frederikskoog, die **Eier** von Wiesenkamp, das **Gemüse** vom Bargenhof über den Reetumer Markt. Was die Gäste essen, wächst größtenteils im Kreis.
-
-### Was beide teilen
-
-**Sie leben von sechs Monaten.** Von November bis März ist der Kreis für sie geschlossen.
-
----
-
-## Die eine Toilette
-
-**Ein Running Gag des Freundeskreises um Lennart Seifert:** Egal welcher der beiden Plätze, egal wie viele Sanitärgebäude — wenn die sechs gemeinsam campen, funktioniert am Ende genau eine Kabine, und alle müssen dorthin. **Es ist nie dieselbe und nie die naheliegende.**
-
-*Der Freundeskreis:* [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]].
+**Running Gag:** Wenn die sechs aus dem Freundeskreis um Lennart Seifert gemeinsam campen, funktioniert am Ende genau eine Kabine, und alle müssen dorthin. Es ist nie dieselbe und nie die naheliegende, egal auf welchem der beiden Plätze und egal, wie viele Sanitärgebäude er hat ([[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]]).
