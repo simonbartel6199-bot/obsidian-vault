@@ -19,7 +19,8 @@ tags: [lundharde, stichwort, ereignis, entwurf]
 - Was das bedeutet: Seither sitzen zwei Verwaltungen am selben Markt
 - Die preußische Kreisordnung fasste Amt Reetum, Stift Nesborg und die Lundharde zum Kreis zusammen
 - Was das bedeutet: In den Jahrzehnten danach entstanden Bahnhof und Kurhaus
-- Die preußische Kreisordnung fasst alles zum Kreis Lundharde zusammen
+- Die preußische Kreisordnung fasste die drei Gebiete zum Kreis Lundharde zusammen
+- Was das bedeutet: Die Reibung zwischen Reetum und Nesborg reicht bis in die Gegenwart
 
 ## Verbunden mit
 - [[Reetum]] · [[Nesborg]]

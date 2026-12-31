@@ -16,7 +16,7 @@ Der See ist 150 km² groß und führt Salzwasser mit Ebbe und Flut
 ## Stichworte
 
 ## Verbunden mit
-- [[Marienkirche (Reetum)]] · [[Brand von Nesborg (1683)]] · [[Stadtrecht Reetum (1252)]] · [[Querfahrt (Nesborg)]] · [[Querfahrt (Reetum)]] · [[Regatta des Segelclubs]] · [[Die Glocke von Fischerwerder]] · [[Vogelwerder]] · [[Segelverein Frederikskoog]]
+- [[Marienkirche (Reetum)]] · [[Bistumsgründung Nesborg (1163)]] · [[Brand von Nesborg (1683)]] · [[Stadtrecht Reetum (1252)]] · [[Querfahrt (Nesborg)]] · [[Querfahrt (Reetum)]] · [[Regatta des Segelclubs]] · [[Die Glocke von Fischerwerder]] · [[Vogelwerder]] · [[Segelverein Frederikskoog]]
 
 ## Fundstellen
 - [[Natur_und_Wetter_der_Lundharde#Der Lundsee]]

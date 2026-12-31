@@ -7,8 +7,8 @@ aliases: ["LU-P-00573"]
 alter: 54
 viertel: []
 organisation: []
-rolle: "Direktorin: Gundula Reich (54)"
-quelle: ["Gebaeudefuehrer_der_Lundharde", "Kreisbuch_der_Lundharde"]
+rolle: "Direktorin des Amtsgerichts"
+quelle: ["Kreisbuch_der_Lundharde", "Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Gundula Reich
@@ -16,14 +16,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre
+54 Jahre · Direktorin des Amtsgerichts
 
 ## Stichworte
+- leitet das Gericht in Reetum
 - Direktorin: Gundula Reich (54)
 
 ## Verbunden mit
-- [[Amtsgericht (Reetum)]]
+- [[Reetum]] · [[Amtsgericht (Reetum)]]
 
 ## Fundstellen
-- [[Gebaeudefuehrer_der_Lundharde#R-43 · Amtsgericht · B]]
 - [[Kreisbuch_der_Lundharde#Das Amtsgericht]]
+- [[Gebaeudefuehrer_der_Lundharde#R-43 · Amtsgericht · B]]

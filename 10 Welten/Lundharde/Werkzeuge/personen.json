@@ -14163,10 +14163,10 @@
   "abschnitt": "Die Spitze",
   "kopf": [
    "Kreisbuch der Lundharde",
-   "V · Das Landratsamt",
+   "5 · Das Landratsamt",
    "Die Spitze"
   ],
-  "zeile": 125,
+  "zeile": 117,
   "art": "prosa"
  },
  {
@@ -14178,56 +14178,56 @@
   "abschnitt": "Die Spitze",
   "kopf": [
    "Kreisbuch der Lundharde",
-   "V · Das Landratsamt",
+   "5 · Das Landratsamt",
    "Die Spitze"
   ],
-  "zeile": 125,
+  "zeile": 117,
   "art": "text"
  },
  {
   "name": "Detlev Sierk",
   "alter": 57,
-  "rolle": "hauptamtlich beim Kreis",
-  "text": "Kommt aus der Reetumer Wehr.",
+  "rolle": "Kreisbrandmeister",
+  "text": "ist hauptamtlich beim Kreis und kommt aus der Reetumer Wehr. Er führt die Aufsicht über alle acht Ortswehren, vertritt den Kreis bei überörtlichen Lagen und plant die Beschaffung. Dass die Ausstattung zwischen den Wehren verteilt und nicht verdoppelt wird, setzt er durch. Er ist gründlich, aktenfest und unbeliebt bei denen, die er ermahnt, aber niemand bestreitet, dass er recht hat.",
   "band": "Kreisbuch_der_Lundharde",
   "abschnitt": "Der Kreisbrandmeister",
   "kopf": [
    "Kreisbuch der Lundharde",
-   "V · Das Landratsamt",
+   "5 · Das Landratsamt",
    "Der Kreisbrandmeister"
   ],
-  "zeile": 145,
+  "zeile": 138,
   "art": "prosa"
  },
  {
   "name": "Roswitha Schlichting",
   "alter": 55,
-  "rolle": "",
-  "text": "Vorsitz: Roswitha Schlichting (55). Erbte ein Stück Marschland in der Nesborger Marsch von ihren Eltern, die es selbst noch bewirtschaftet hatten — nach deren Tod hat sie es nicht weitergeführt, sondern an Nico und Carolin Uken verpachtet, die auf dem benachbarten Hof 14 (Nordauwisch) ihre Wasserbüffel darauf weiden lassen.",
+  "rolle": "Vorsitzende des Deichverbands",
+  "text": "lebt in Nesborg und arbeitet in einem ganz anderen Beruf. Von ihren Eltern erbte sie ein Stück Land in der Nesborger Marsch und damit das Stimmrecht. Sie hat es an Nico und Carolin Uken vom Hof Nordauwisch verpachtet, die dort ihre Wasserbüffel weiden lassen. Einen Trecker ist sie nie gefahren. Seit über zwanzig Jahren ist sie im Verband, seit acht Jahren an der Spitze. Im Streit zwischen den Höfen hat sie kein eigenes Interesse, deshalb bringt sie gegensätzliche Seiten zusammen, ohne dass sich eine als Verlierer fühlt. Mit der Landrätin verhandelt sie genauso selbstverständlich wie mit den Grundeigentümern.",
   "band": "Kreisbuch_der_Lundharde",
   "abschnitt": "Der Deichverband",
   "kopf": [
    "Kreisbuch der Lundharde",
-   "VI · Weitere Behörden und Verbände",
+   "6 · Weitere Behörden und Verbände",
    "Der Deichverband"
   ],
-  "zeile": 171,
-  "art": "text"
+  "zeile": 161,
+  "art": "prosa"
  },
  {
   "name": "Gundula Reich",
   "alter": 54,
-  "rolle": "",
-  "text": "Direktorin: Gundula Reich (54).",
+  "rolle": "Direktorin des Amtsgerichts",
+  "text": "leitet das Gericht in Reetum.",
   "band": "Kreisbuch_der_Lundharde",
   "abschnitt": "Das Amtsgericht",
   "kopf": [
    "Kreisbuch der Lundharde",
-   "VI · Weitere Behörden und Verbände",
+   "6 · Weitere Behörden und Verbände",
    "Das Amtsgericht"
   ],
-  "zeile": 208,
-  "art": "text"
+  "zeile": 190,
+  "art": "prosa"
  },
  {
   "name": "Konstantin von Ehrenfeld",

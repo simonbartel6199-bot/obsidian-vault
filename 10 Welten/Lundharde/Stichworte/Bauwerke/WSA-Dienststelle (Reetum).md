@@ -29,5 +29,6 @@ Baujahr: 20. Jahrhundert · Stil: Zweckbau · Standort: am Kai des Wissenschafts
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-13 · WSA-Dienststelle · A]]
+- [[Kreisbuch_der_Lundharde#Das WSA]]
 - [[Stadtbuch_Reetum#Was dort steht]]
 - [[Stadtbuch_Reetum#WSA-Dienststelle]]
