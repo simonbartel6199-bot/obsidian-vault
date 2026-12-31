@@ -6,6 +6,38 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `a8986851` Merge pull request #77 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Fahrzeuge, Teams und Feste** (27)
+
+- **neu:** Bakenoog I Personenfähre (fahrzeug) – Typ Personenfähre
+- **neu:** Bardau Autofähre (fahrzeug) – Typ Autofähre
+- **neu:** Erlenbek Autofähre (fahrzeug) – Typ Autofähre
+- **neu:** Fjordkönigin Autofähre (fahrzeug) – Typ Autofähre
+- **neu:** Kattegat Autofähre (fahrzeug) – Typ Autofähre
+- **neu:** Lehne Autofähre (fahrzeug) – Typ Autofähre
+- **neu:** MAN Lion's City E Stadtbus (fahrzeug) – Typ Stadtbus
+- **neu:** Mercedes-Benz Citaro Ü Überlandbus (fahrzeug) – Typ Überlandbus
+- **neu:** Mercedes-Benz Intouro Regiobus für das Bergland (fahrzeug) – Typ Regiobus für das Bergland
+- **neu:** MS Fischerwerder Charterschiff (fahrzeug) – Typ Charterschiff
+- **neu:** MS Lundstern Eventschiff (fahrzeug) – Typ Eventschiff
+- **neu:** MS Nesborg Dreideckmotorschiff (fahrzeug) – Typ Dreideckmotorschiff
+- **neu:** MS Reetum Dreideckmotorschiff (fahrzeug) – Typ Dreideckmotorschiff
+- **neu:** Nixe Raddampfer (fahrzeug) – Typ Raddampfer
+- **neu:** Nordau Autofähre (fahrzeug) – Typ Autofähre
+- **neu:** Nordwind Autofähre (fahrzeug) – Typ Autofähre
+- **neu:** Osterau Autofähre (fahrzeug) – Typ Autofähre
+- **neu:** Skagerrak Autofähre (fahrzeug) – Typ Autofähre
+- **neu:** Solaris Urbino 10,5 electric Kurzer Stadtbus (fahrzeug) – Typ Kurzer Stadtbus
+- **neu:** Solaris Urbino 15 LE electric Regiobus für das flache Seeland (fahrzeug) – Typ Regiobus für das flache Seeland
+- **neu:** Solaris Urbino 18 electric Gelenkbus (fahrzeug) – Typ Gelenkbus
+- **neu:** Steenbek Autofähre (fahrzeug) – Typ Autofähre
+- **neu:** Volvo 7900 Electric Artic Gelenkbus (fahrzeug) – Typ Gelenkbus
+- **neu:** Volvo 7900 Electric Stadtbus (fahrzeug) – Typ Stadtbus
+- **neu:** Volvo 8900 Electric Stadt- und Überlandbus (fahrzeug) – Typ Stadt- und Überlandbus
+- **neu:** Westersund Autofähre (fahrzeug) – Typ Autofähre
+- **neu:** Öresund Autofähre (fahrzeug) – Typ Autofähre
+
 ## 2026-12-31 · `90c18c7f` Merge pull request #73 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Fahrzeuge, Teams und Feste** (28)

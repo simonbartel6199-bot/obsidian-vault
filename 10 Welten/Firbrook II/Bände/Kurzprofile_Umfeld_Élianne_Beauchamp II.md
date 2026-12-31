@@ -13,8 +13,6 @@ dokumentart: kanon
 
 ## Übersicht
 
-*(Entwurf)*
-
 | Person | Alter | Zuordnung | Tiefenstufe |
 |---|---|---|---|
 | Sioned Beauchamp | 55 | Éliannes Mutter | mittel |
@@ -28,8 +26,6 @@ dokumentart: kanon
 ---
 
 ## Sioned Beauchamp
-
-*(Entwurf)*
 
 ### I · Steckbrief
 
@@ -82,8 +78,6 @@ Das Lachen hat Élianne von ihr. Beim Sonntagsessen reicht Sioned ihr die Schüs
 
 ## Thierry Beauchamp
 
-*(Entwurf)*
-
 ### I · Steckbrief
 
 | Feld | |
@@ -126,8 +120,6 @@ Von ihm hat Élianne die ruhigen Hände. Für ihr Auto hat er ihr am Gewächshau
 
 ## Meurig Beauchamp
 
-*(Entwurf)*
-
 ### I · Steckbrief
 
 | Feld | |
@@ -168,8 +160,6 @@ Kommt Élianne sonntags nicht zum Essen, bringt er ihr den Teller vorbei und fra
 ---
 
 ## Annabelle Beauchamp
-
-*(Entwurf)*
 
 ### I · Steckbrief
 
@@ -234,8 +224,6 @@ Sonntags nach dem Gottesdienst sitzt sie mit der ganzen Familie am langen Tisch 
 
 ## Mathys Beauchamp
 
-*(Entwurf)*
-
 ### I · Steckbrief
 
 | Feld | |
@@ -276,8 +264,6 @@ Freitags treffen sich die Geschwister in der Küche, wenn sie nach Hause kommt u
 ---
 
 ## Françoise Beauchamp
-
-*(Entwurf)*
 
 ### I · Steckbrief
 
@@ -321,8 +307,6 @@ In der ersten Klasse war sie Éliannes und Azenors Lehrerin, und Élianne musste
 ---
 
 ## Azenor Gilchrist
-
-*(Entwurf)*
 
 ### I · Steckbrief
 

@@ -174,12 +174,19 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 | **Wohnort** | Kirchacker; mit seiner Partnerin |
 | **Zuordnung** | Simons Freund aus der Jugendfeuerwehr |
 | **Beruf** | Zimmerer bei einem Betrieb in Kirchacker |
+| **Körpergröße** | 1,79 m |
 | **Beziehungsstatus** | vergeben |
 | **Zugehörigkeiten** | Freiwillige Feuerwehr der Stadt, Hauptwache, Gruppenführer |
 
 ### II · Erscheinung und Auftreten
 
-Henrik ist mittelgroß und sehnig, hat ein offenes Gesicht mit hellen Augen, blonde Locken und einen kurzen, etwas rötlichen Bart *(veränderlich)*. Weiteres: *(offen)*.
+*(Entwurf)*
+
+Henrik ist 1,79 m groß und sehnig, einer, der nach wenig aussieht, bis er einen Balken hochhebt. Die Schultern sind gerade, die Unterarme fest und voller kleiner Kratzer. Die Hände sind lang und schwielig, unter dem rechten Daumennagel sitzt fast immer ein Splitter, und am linken Zeigefinger hat er eine alte, helle Narbe von einem Stechbeitel.
+
+Das Gesicht ist offen und eher breit, mit flachen Wangen und einem runden Kinn, das man unter dem Bart nur ahnt. Der Bart ist kurz, etwas rötlich und an der linken Seite dünner. Die blonden Locken stehen in alle Richtungen, und gegen Feierabend findet man darin Sägemehl *(veränderlich: Haar und Bart)*. Die Augen sind hell, zwischen Blau und Grau, und weil er ständig in die Sonne schaut, kneift er das rechte leicht zu. Die Nase ist kurz und von Mai bis September verbrannt. Vom Pfeifen haben sich um den Mund feine Fältchen gebildet, die sonst nur Trompeter haben.
+
+Bei der Arbeit trägt er die schwarze Zunfthose aus Cord mit weitem Schlag, eine Weste und einen Bleistift hinter dem Ohr. Den sucht er mehrmals am Tag. Zu Hause sind es Wollpullover, auf denen Mehl nicht auffällt, weil er sie nach dieser Eigenschaft kauft. Er bewegt sich oben auf dem First sicherer als unten auf dem Gehweg, und dort stolpert er gelegentlich über Dinge, die er selbst hingelegt hat.
 
 ### III · Wesen
 
