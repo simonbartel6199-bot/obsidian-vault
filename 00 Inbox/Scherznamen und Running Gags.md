@@ -54,7 +54,9 @@ dokumentart: arbeit
 
 **Wo.** Altwiek in der Fischerwiek, auf der Bank vor dem blauen Haus und am Küchentisch.
 
-> [!note]- Vorrat (5)
+**Was nur die Leserschaft weiß** *(Entwurf)***.** Forrest war Marathonläufer. Er lief eines Tages los, lief immer weiter und setzte sich in der Netzgasse auf die Bank, weil er müde war. Im Tal weiß das niemand, auch Levi nicht. In den Geschichten kommt es deshalb nur als Andeutung vor, und keine Figur zieht den Schluss.
+
+> [!note]- Vorrat (11)
 > | Was er erlebt hat | Erzählt in |
 > |---|---|
 > | Er hat in jedem Krieg gekämpft, auch in denen, die vor seiner Geburt zu Ende waren. | |
@@ -62,6 +64,12 @@ dokumentart: arbeit
 > | Könige haben ihn um Rat gefragt. | |
 > | Zwei Päpste schulden ihm noch Geld. | |
 > | Eine Raumfahrerin schreibt ihm zu Weihnachten, nur kommt die Karte leider nie an. | |
+> | Andeutung | Erzählt in |
+> |---|---|
+> | Er bindet alles mit Doppelknoten, auch die Hausschuhe. | |
+> | „Ich bin gelaufen.“ Levi fragt, ob er den Bus verpasst habe. | |
+> | Zwischen den Orden hängt eine Medaille mit der Zahl 42. Levi hält sie für eine Hausnummer. | |
+> | Am dritten Sonntag im September, wenn in Firbrook der Marathon läuft, stellt Forrest Becher mit Wasser an die Netzgasse. Die Strecke führt woanders entlang. | |
 
 #### Das Frühstück im Morgenmantel
 
