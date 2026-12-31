@@ -147,6 +147,7 @@ for l in T["Hoefebuch_der_Lundharde"].split("\n"):
     h, _, z = abschnitt("Hoefebuch_der_Lundharde", sauber(m[1]), True); txt = "\n".join(z)
     feld = dict(re.findall(r"^\| \*\*(.+?)\*\* \| (.+?) \|$", txt, re.M)); feld.pop("Karte", None); lage = next((l for l in z if l and l[0] not in "|-#*"), "")
     sw = [f"Lage: {feld.get('Betrieb', '')}. {erster_satz(lage)}"] + [f"{a}: {sauber(b)}" for a, b in feld.items() if a != "Betrieb"]
+    if not feld: sw = [f"{a}: {erster_satz(b)}" for a, b in re.findall(r"^\*\*([^*\n]{3,40}?)\.\*\* (.+)", txt, re.M)]   # Höfe ohne Tabelle
     leute = [eindeutig(n) for n in NAMEN if n in txt]
     schreibe("Höfe", "hof", m[3].strip(), f"Hof {m[2]}" + (" · " + sw[0].split(": ", 1)[1] if sw else ""), sw[1:], leute + [o for o in ORTE if re.search(rf"\b{o}\b", txt)][:3], [f"Hoefebuch_der_Lundharde#{h}"], alias=[f"Hof {m[2]}"])
 
