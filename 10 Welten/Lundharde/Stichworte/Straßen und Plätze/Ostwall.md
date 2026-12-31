@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Ostwall — die östliche Hauptstraße zur Grenze mit dem Marktviertel, derselbe alte Befestigungsring wie Sülzviertels Wallstraße, nur auf der Nordseite
+Ostwall — Verbindungsstraße an der Ostkante, benannt nach dem Wall
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Sandviertel]] · [[Nesborg]] · [[Wallstraße]]
+- [[Sandviertel]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Sandviertels]]
+- [[Stadtbuch_Nesborg#8 · Sandviertel]]

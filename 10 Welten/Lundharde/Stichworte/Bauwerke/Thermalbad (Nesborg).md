@@ -19,7 +19,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 Baujahr: Kurbetrieb ab etwa **1550** · Stil: Kurbau, langgestreckte Badehalle · Standort: Kurpark, außerhalb der alten Stadt
 
 ## Stichworte
-- Vom Brand 1683 verschont — die Landzunge mit dem Kurpark liegt nördlich außerhalb der Stadtmauern, wo das Feuer nicht hinkam
+- Vom Brand 1683 verschont — die Landzunge mit dem Kurpark liegt nördlich außerhalb der Stadt, wo das Feuer nicht hinkam
 - Der Bau: Langgestreckt, mit Badehalle über dem Becken, hohe Fenster nach Süden
 
 ## Verbunden mit
@@ -27,3 +27,4 @@ Baujahr: Kurbetrieb ab etwa **1550** · Stil: Kurbau, langgestreckte Badehalle �
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-20 · Thermalbad · B]]
+- [[Stadtbuch_Nesborg#Kurpark und Landzunge]]

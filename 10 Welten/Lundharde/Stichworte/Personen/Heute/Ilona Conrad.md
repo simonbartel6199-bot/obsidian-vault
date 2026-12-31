@@ -10,7 +10,7 @@ organisation: []
 rolle: "Salz aus der Sole"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Vereinsbuch_der_Lundharde", "Buch_vom_Leben_in_Nesborg"]
+quelle: ["Vereinsbuch_der_Lundharde", "Buch_vom_Leben_in_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ilona Conrad
@@ -30,3 +30,4 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Kur und Sole]]
 - [[Buch_vom_Leben_in_Nesborg#Die Marktstände]]
+- [[Stadtbuch_Nesborg#Vereine]]

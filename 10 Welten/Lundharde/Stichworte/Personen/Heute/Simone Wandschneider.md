@@ -10,7 +10,7 @@ organisation: []
 rolle: "Tagesmutter"
 ort: ["[[Sandviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Simone Wandschneider
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Fünf Kinder in der eigenen Wohnung, Garten im Hinterhof, Mittagsschlaf ist heilig
 - Die Warteliste ist länger als bei jedem Kindergarten der Stadt
+- Sandviertel
 
 ## Verbunden mit
 - [[Sandviertel]] · [[Bernd-Broder Meints]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Sandviertel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

@@ -26,7 +26,9 @@ Baujahr: 1911 · Stil: Wilhelminischer Backsteinbau, dem barocken Straßenraster
 - Die vier Flügel: Volle Innenarchitektur, Raum für Raum: [[Wachbuch_Feuerwache_Nesborg|Wachbuch Feuerwache Nesborg]]
 
 ## Verbunden mit
-- [[Sandviertel]] · [[Herrenbrücke (Nesborg)]]
+- [[Sandviertel]] · [[Herrenstraße]] · [[Herrenbrücke (Nesborg)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-13 · Feuerwache Nesborg · A]]
+- [[Stadtbuch_Nesborg#Was dort steht]]
+- [[Stadtbuch_Nesborg#Die Wehr]]

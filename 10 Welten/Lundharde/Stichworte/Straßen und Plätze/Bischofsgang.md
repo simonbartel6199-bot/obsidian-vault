@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Bischofsgang — die nördlichste, direkt bei der Zufahrt zur Lundburgbrücke
+Bischofsgang — Querstraße, die nördlichste, an der Lundburgbrücke, benannt nach den Bischöfen
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Bischofsgang — die nördlichste, direkt bei der Zufahrt zur Lundburgbrücke
 - [[Domhalbinsel]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen der Domhalbinsel]]
+- [[Stadtbuch_Nesborg#6 · Domhalbinsel]]

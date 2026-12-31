@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Eine dritte Gasse, Grüner Weg, verläuft weiter östlich zwischen Kreuzgangstraße und Pfaffenweg
+Grüner Weg — Gasse weiter östlich, zwischen Kreuzgangstraße und Pfaffenweg, benannt nach dem Grün der Höfe
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Eine dritte Gasse, Grüner Weg, verläuft weiter östlich zwischen Kreuzgangstra
 - [[Domhalbinsel]] · [[Nesborg]] · [[Kreuzgangstraße]] · [[Pfaffenweg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen der Domhalbinsel]]
+- [[Stadtbuch_Nesborg#6 · Domhalbinsel]]

@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Westwall — die Hauptstraße an der Westseite, zur Halbinsel und zum See hin
+Westwall — Hauptstraße an der Westkante, von der Laurentiusgasse zur Großen Bäckerstraße, benannt nach dem Wall
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Marktviertel (Nesborg)]] · [[Nesborg]] · [[Seniorenresidenz Domblick (Nesborg)]] · [[Westwall-Herrenstraße]]
+- [[Marktviertel (Nesborg)]] · [[Nesborg]] · [[Laurentiusgasse]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Nesborg#7 · Marktviertel]]

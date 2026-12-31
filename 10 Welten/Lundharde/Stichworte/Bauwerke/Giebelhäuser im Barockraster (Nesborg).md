@@ -25,3 +25,4 @@ Standort: Marktviertel und angrenzende Straßen
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-10 · Giebelhäuser im Barockraster · E]]
+- [[Stadtbuch_Nesborg#3 · Struktur]]

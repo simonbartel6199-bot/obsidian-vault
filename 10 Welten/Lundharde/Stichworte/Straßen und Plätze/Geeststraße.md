@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Geeststraße
+Geeststraße — Nebenstraße östlich der Kalkbergstraße, benannt nach der Geest
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Marktviertel (Nesborg)]] · [[Nesborg]]
+- [[Marktviertel (Nesborg)]] · [[Nesborg]] · [[Kalkbergstraße]] · [[Geest]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Nesborg#7 · Marktviertel]]

@@ -25,3 +25,4 @@ Anlage: Wiederaufbau nach 1683 · Stil: barocker Reißbrettplatz · Standort: Ma
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-07 · Markt · A]]
+- [[Stadtbuch_Nesborg#Der Markt]]

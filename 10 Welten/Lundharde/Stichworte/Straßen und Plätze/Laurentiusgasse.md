@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Laurentiusgasse, südlich davon, Richtung Sandviertel und St. Laurentius
+Laurentiusgasse — Gasse, die südlichste, benannt nach St. Laurentius
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Marktviertel (Nesborg)]] · [[Nesborg]] · [[Sandviertel]] · [[St. Laurentius (Nesborg)]]
+- [[Marktviertel (Nesborg)]] · [[Nesborg]] · [[St. Laurentius (Nesborg)]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Nesborg#7 · Marktviertel]]

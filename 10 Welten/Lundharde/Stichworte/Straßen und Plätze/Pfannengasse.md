@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Pfannengasse, die südliche
+Pfannengasse — Gasse, die südlichere, benannt nach den Siedepfannen
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Pfannengasse, die südliche
 - [[Sülzviertel]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Sülzviertels]]
+- [[Stadtbuch_Nesborg#9 · Sülzviertel]]

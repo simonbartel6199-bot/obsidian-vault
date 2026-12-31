@@ -271,7 +271,7 @@ dokumentart: kanon
 
 ### Kirchliche Trägerschaft
 
-**Hospizgruppe Nesborg**, getragen von der evangelischen Kirchengemeinde (St. Laurentius). **Rund 20 Ehrenamtliche**, ambulante Sterbebegleitung im ganzen Stadtgebiet, keine eigenen Räume — die Begleitung findet dort statt, wo die Menschen sind. Koordinatorin: **Christa Wehner (56)**.
+**Hospizgruppe Nesborg**, getragen von der Kirchengemeinde St. Laurentius. **Rund 20 Ehrenamtliche**, ambulante Sterbebegleitung im ganzen Stadtgebiet, keine eigenen Räume — die Begleitung findet dort statt, wo die Menschen sind. Koordinatorin: **Christa Wehner (56)**.
 
 ### Feuerwehrverein
 

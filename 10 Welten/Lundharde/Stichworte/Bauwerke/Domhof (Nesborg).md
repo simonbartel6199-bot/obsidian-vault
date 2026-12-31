@@ -26,3 +26,5 @@ Anlage: mittelalterlich, seit 1937 beim Kreis · Stil: geistlicher Wirtschaftsho
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-04 · Domhof · B]]
+- [[Stadtbuch_Nesborg#Der Dom St. Petri]]
+- [[Stadtbuch_Nesborg#Was dort steht]]

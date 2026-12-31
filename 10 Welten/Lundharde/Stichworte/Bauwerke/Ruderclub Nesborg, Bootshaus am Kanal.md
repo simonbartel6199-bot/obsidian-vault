@@ -23,7 +23,8 @@ Baujahr: um 1900 · Stil: Backstein mit Klinkerzier, Flachdach · Standort: Kana
 - Rundbogige Toreinfahrt zum Kanal für die Achter
 
 ## Verbunden mit
-- [[Nesborg]]
+- [[Nesborg]] · [[Herrenstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-41 · Ruderclub Nesborg, Bootshaus am Kanal · C]]
+- [[Stadtbuch_Nesborg#Was dort steht]]

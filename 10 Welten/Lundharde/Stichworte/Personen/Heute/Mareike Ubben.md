@@ -10,7 +10,7 @@ organisation: []
 rolle: "Kneipe an der Wallstraße"
 ort: ["[[Sülzviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Mareike Ubben
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Zwei Zapfhähne, ein Kicker, mittags Günstiges für die Handwerker
 - Die einzige Wirtin der Stadt, die um elf öffnet
+- Sülzviertel
 
 ## Verbunden mit
 - [[Sülzviertel]] · [[Wallstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Sülzviertel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

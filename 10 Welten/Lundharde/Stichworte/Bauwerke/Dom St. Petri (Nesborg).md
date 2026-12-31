@@ -33,3 +33,4 @@ Baujahr: ab 1170, Ausbau bis ins 16. Jahrhundert · Stil: Gotik mit Renaissance-
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-01 · Dom St. Petri · —]]
+- [[Stadtbuch_Nesborg#Der Dom St. Petri]]

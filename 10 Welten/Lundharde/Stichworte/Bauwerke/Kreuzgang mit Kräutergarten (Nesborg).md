@@ -26,3 +26,4 @@ Baujahr: mit dem Dom, 13. Jahrhundert · Stil: Gotik · Standort: am Dom, im Dom
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-03 · Kreuzgang mit Kräutergarten · B]]
+- [[Stadtbuch_Nesborg#Der Dom St. Petri]]

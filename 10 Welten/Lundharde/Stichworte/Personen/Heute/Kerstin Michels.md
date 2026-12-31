@@ -8,9 +8,9 @@ alter: 52
 viertel: []
 organisation: ["[[Landratsamt Lundharde]]"]
 rolle: "Landrätin"
-ort: ["[[Nesborg]]"]
+ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Kreisbuch_der_Lundharde", "Stadtbuch_Nesborg", "Stadtbuch_Reetum", "Gebaeudefuehrer_der_Lundharde", "Politisches_Netz_der_Lundharde"]
+quelle: ["Kreisbuch_der_Lundharde", "Stadtbuch_Reetum", "Gebaeudefuehrer_der_Lundharde", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Kerstin Michels
@@ -22,16 +22,13 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - · **Jan von Störte (46), stellvertretender Landrat**
-- und Wittrock: sachlich einwandfrei, im Ton eine Spur kühler als zwischen Kreis und Reetum
-- Seit **1867** ist Reetum Kreisstadt, und das ist hier nie ganz vergessen worden
 - Sie wird von Kerstin Michels (52), Landrätin, geleitet, ihr Stellvertreter ist Jan von Störte (46)
 
 ## Verbunden mit
-- [[Landratsamt Lundharde]] · [[Jan von Störte]] · [[Reetum]] · [[Landratsamt (Reetum)]]
+- [[Landratsamt Lundharde]] · [[Jan von Störte]] · [[Landratsamt (Reetum)]]
 
 ## Fundstellen
 - [[Kreisbuch_der_Lundharde#Die Spitze]]
-- [[Stadtbuch_Nesborg#Zum Kreis und nach Reetum]]
 - [[Stadtbuch_Reetum#Kreisverwaltung und Gericht]]
 - [[Gebaeudefuehrer_der_Lundharde#Die Räume, Geschoss für Geschoss]]
 - [[Politisches_Netz_der_Lundharde#Kreisebene]]

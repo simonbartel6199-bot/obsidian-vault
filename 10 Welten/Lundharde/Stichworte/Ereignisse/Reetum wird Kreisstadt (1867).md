@@ -17,10 +17,8 @@ tags: [lundharde, stichwort, ereignis, entwurf]
 ## Stichworte
 - Bahnanschluss und Hafen gaben den Ausschlag, nicht Alter oder Rang
 - Was das bedeutet: Seither sitzen zwei Verwaltungen am selben Markt
-- Die preußische Kreisordnung fasst Amt Reetum, Stift Nesborg und die Lundharde zum Kreis Lundharde zusammen
-- Und Kreisstadt wird Reetum — die jüngere, kleinere Stadt, die ihr Recht erst 1252 vom Landesherrn bekam
-- Was bleibt: Der Domhof bleibt außen vor — geistlicher Grund, der nicht Teil der Kreisordnung wird
-- Die Antwort darauf ist gebaut: In den Jahrzehnten danach entstehen der Bahnhof, das Kurhaus und der Ausbau des Kurbetriebs
+- Die preußische Kreisordnung fasste Amt Reetum, Stift Nesborg und die Lundharde zum Kreis zusammen
+- Was das bedeutet: In den Jahrzehnten danach entstanden Bahnhof und Kurhaus
 - Die preußische Kreisordnung fasst alles zum Kreis Lundharde zusammen
 
 ## Verbunden mit

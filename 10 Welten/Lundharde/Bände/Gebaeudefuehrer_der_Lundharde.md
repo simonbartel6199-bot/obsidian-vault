@@ -1731,7 +1731,7 @@ Kompendium: [[Dom_St_Petri|Dom St Petri]] · Grundriss:
 | **Südseite** | das **Rathaus** |
 | **Belag genauer** | grauer Granit in den geraden Bahnen, dunkler Klinker als Fugenlinie |
 
-**Ein Marktbrunnen in der Platzmitte** — barock, passend zur strengen Symmetrie der Anlage, im Gegensatz zu Reetums Markt, der keinen hat. **Vier symmetrisch gepflanzte Lindenreihen**, je eine an jeder Platzseite parallel zur Fassade — barocke Formstrenge auch bei der Bepflanzung.
+**Ein Marktbrunnen in der Platzmitte** — barock, passend zur strengen Symmetrie der Anlage, anders als Reetums schlichter Reetbrunnen. **Vier symmetrisch gepflanzte Lindenreihen**, je eine an jeder Platzseite parallel zur Fassade — barocke Formstrenge auch bei der Bepflanzung.
 
 **Nutzung:** Wochenmarkt und städtische Termine. **Außerhalb der Markttage** ist der Brunnen Treffpunkt — Kinder, Jugendliche, die Nachmittagsrunde älterer Nesborger.
 
@@ -2079,7 +2079,7 @@ Altar · Kanzel · **Westempore mit Orgel** · Sakristei am Chor.
 
 ### N-16 · Stintmarkt · **E**
 
-*Standort: Uferstraße am Wasser, Sülzviertel*
+*Standort: Uferstraße am Wasser, Domhalbinsel*
 
 **Ein Ensemble aus Straße und Bebauung.**
 
@@ -2095,7 +2095,7 @@ Altar · Kanzel · **Westempore mit Orgel** · Sakristei am Chor.
 
 ### N-17 · Barocke Backsteinzeilen · **E**
 
-*Standort: diagonal zur Landzunge, Sülzviertel*
+*Standort: diagonal zur Landzunge, Domhalbinsel*
 
 **Das Gegenstück zu den Giebelhäusern im Raster.**
 
@@ -2180,7 +2180,7 @@ Zum Wasser hin **gezielt freigehaltene Blickschneisen** durch die Baumgruppen �
 
 *Baujahr: Kurbetrieb ab etwa **1550** · Stil: Kurbau, langgestreckte Badehalle · Standort: Kurpark, außerhalb der alten Stadt*
 
-**Vom Brand 1683 verschont** — die Landzunge mit dem Kurpark liegt nördlich außerhalb der Stadtmauern, wo das Feuer nicht hinkam.
+**Vom Brand 1683 verschont** — die Landzunge mit dem Kurpark liegt nördlich außerhalb der Stadt, wo das Feuer nicht hinkam.
 
 **Aus derselben Sole gespeist** wie das Brunnenhaus.
 
@@ -2581,10 +2581,10 @@ Pastor: **Micha Roth (39)**. Ältestenrat-Vorsitz: **Tobias Grothe (44)**.
 
 | Kapitel | Bauwerke |
 |---|---|
-| **B 1 Domhalbinsel** | N-01 bis N-05 |
+| **B 1 Domhalbinsel** | N-01 bis N-05, N-16, N-17 |
 | **B 2 Marktviertel** | N-06 bis N-10 |
 | **B 3 Sandviertel** | N-11 bis N-14 |
-| **B 4 Sülzviertel** | N-15 bis N-17 |
+| **B 4 Sülzviertel** | N-15 |
 | **B 5 Kurpark** | N-18 bis N-21, N-26 |
 | **B 6 Kanal und Brücken** | N-22 bis N-25 |
 | **Außerhalb** | N-27 bis N-36 |

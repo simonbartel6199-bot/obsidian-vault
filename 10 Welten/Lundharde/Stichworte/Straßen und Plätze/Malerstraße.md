@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Malerstraße
+Malerstraße — Nebenstraße in der Mitte, an St. Katharinen, benannt nach den Malern
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Sülzviertel]] · [[Nesborg]] · [[Berufsbildende Schule Lundharde (Nesborg)]]
+- [[Sülzviertel]] · [[Nesborg]] · [[St. Katharinen (Nesborg)]] · [[Berufsbildende Schule Lundharde (Nesborg)]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Sülzviertels]]
+- [[Stadtbuch_Nesborg#9 · Sülzviertel]]

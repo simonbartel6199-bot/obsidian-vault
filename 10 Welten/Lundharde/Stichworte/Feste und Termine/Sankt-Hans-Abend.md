@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 - Strand unterhalb der Promenade; die Dansk Forening Reetum zündet das Feuer, gesungen wird auf Dänisch
 
 ## Verbunden mit
-- [[Reetum]] · [[Dansk Forening Reetum]]
+- [[Reetum]] · [[Promenade]] · [[Dansk Forening Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Juni]]

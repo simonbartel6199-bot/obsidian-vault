@@ -12,14 +12,14 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Sülzstraße — die westlichste, zur Halbinsel/See hin
+Sülzstraße — Nebenstraße, die westlichste, benannt nach den Sülzen, in denen Salz gesotten wurde
 
 ## Stichworte
-- Sülzstraße
+- Sülzstraße — Nebenstraße, die westlichste, zweiter Teil der Straße aus dem Marktviertel, benannt nach den Sülzen, in denen Salz gesotten wurde
 
 ## Verbunden mit
 - [[Marktviertel (Nesborg)]] · [[Sülzviertel]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Marktviertels]]
-- [[Stadtbuch_Nesborg#Die Straßen des Sülzviertels]]
+- [[Stadtbuch_Nesborg#7 · Marktviertel]]
+- [[Stadtbuch_Nesborg#9 · Sülzviertel]]

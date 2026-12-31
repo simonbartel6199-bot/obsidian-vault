@@ -21,15 +21,12 @@ tags: [lundharde, stichwort, person, entwurf]
 54 Jahre · Bürgermeisterin
 
 ## Stichworte
-- kam vor neun Jahren aus der Kreisverwaltung ins Amt und hat als Erstes den Kurbetrieb neu aufgestellt
-- Sie verwaltet eine Stadt mit zwei Bevölkerungen: 30.000 Einwohner und im Sommer bis zu dreitausend Gäste gleichzeitig
-- Jede Entscheidung über Straßen, Parkplätze und Öffnungszeiten trifft beide
-- Hanne Wittrock (54) kam vor neun Jahren aus der Kreisverwaltung und weiß, wie Haushalte funktionieren — das macht die Achse belastbarer als in Reetum das Verhältnis zur Kämmerei
+- kam vor neun Jahren aus der Kreisverwaltung und stellte als Erstes den Kurbetrieb neu auf
+- Jede Entscheidung über Straßen, Parkplätze und Öffnungszeiten trifft bei ihr Einwohner und Gäste zugleich
 
 ## Verbunden mit
-- [[Reetum]] · [[Neujahrsempfang der Stadt (Nesborg)]] · [[Bernd Kollmorgen]]
+- [[Neujahrsempfang der Stadt (Nesborg)]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#Stadtverwaltung]]
-- [[Stadtbuch_Nesborg#Die Kasse]]
 - [[Politisches_Netz_der_Lundharde#Stadt Nesborg · Verwaltung]]

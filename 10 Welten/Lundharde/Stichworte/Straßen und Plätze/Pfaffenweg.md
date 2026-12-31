@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Pfaffenweg — die südlichste, direkt bei der Zufahrt zur Herrenbrücke
+Pfaffenweg — Querstraße, die südlichste, an der Herrenbrücke, benannt nach den Geistlichen
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Pfaffenweg — die südlichste, direkt bei der Zufahrt zur Herrenbrücke
 - [[Domhalbinsel]] · [[Nesborg]] · [[Grüner Weg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen der Domhalbinsel]]
+- [[Stadtbuch_Nesborg#6 · Domhalbinsel]]

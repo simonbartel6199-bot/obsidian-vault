@@ -7,10 +7,10 @@ aliases: ["LU-P-01017"]
 alter: 67
 viertel: []
 organisation: []
-rolle: "Vereinsabend mittwochs"
+rolle: "Schachclub Nesborg"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Vereinsbuch_der_Lundharde"]
+quelle: ["Vereinsbuch_der_Lundharde", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Arnold Frey
@@ -18,14 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-67 Jahre
+67 Jahre · Schachclub Nesborg
 
 ## Stichworte
 - Vereinsabend mittwochs
 - Vorsitz: Arnold Frey (67)
 
 ## Verbunden mit
-- [[Offenes Schachturnier]] · [[Schachclub Nesborg]]
+- [[Schachclub Nesborg]] · [[Offenes Schachturnier]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Denken und Feiern]]
+- [[Stadtbuch_Nesborg#Vereine]]

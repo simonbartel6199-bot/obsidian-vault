@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Gerberstraße
+Gerberstraße — Nebenstraße östlich der Rosenstraße, benannt nach den Gerbern
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Sülzviertel]] · [[Nesborg]] · [[Freikirche Nesborg]]
+- [[Sülzviertel]] · [[Nesborg]] · [[Rosenstraße]] · [[Freikirche Nesborg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Sülzviertels]]
+- [[Stadtbuch_Nesborg#9 · Sülzviertel]]

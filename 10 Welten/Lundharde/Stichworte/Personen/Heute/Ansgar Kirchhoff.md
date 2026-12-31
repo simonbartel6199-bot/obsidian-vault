@@ -24,10 +24,8 @@ tags: [lundharde, stichwort, person, entwurf]
 - führt das Domkapitel, verwaltet das Kirchengut
 - **Domkapellmeisterin Christine Sengbusch (44)** — leitet den Domchor
 - **Domorganist: Fiete Havermann (29)** — jüngster Kirchenmusiker des Kreises, bringt zeitgenössische Orgelmusik in die Gottesdienste, ohne die traditionellen Choräle zu verdrängen
-- führt das Domkapitel und verwaltet das Kirchengut
-- Untersetzt, energisch, immer in Eile
-- Der eigentliche Betriebsleiter des Doms: Bauunterhalt, Personal, Verträge
-- Wenn im Dom etwas kaputt ist, ruft man ihn und nicht den Bischof
+- immer in Eile, der eigentliche Betriebsleiter des Doms
+- Wenn etwas kaputt ist, ruft man ihn und nicht den Bischof
 
 ## Verbunden mit
 - [[Bistum Nesborg]] · [[Christine Sengbusch]] · [[Fiete Havermann]] · [[Domhof (Nesborg)]]

@@ -27,3 +27,4 @@ Baujahr: um 1900, ehemalige Bootswerft-Werkstatt · Stil: Backstein mit Sheddach
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-39 · Polizeiwache Nesborg · C]]
+- [[Stadtbuch_Nesborg#Polizei]]

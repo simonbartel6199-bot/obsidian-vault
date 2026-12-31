@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Feldstraße — die östlichste, die letzte Straße der Stadt
+Feldstraße — Nebenstraße, die östlichste und die letzte vor den Wiesen, benannt nach den Feldern
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Feldstraße — die östlichste, die letzte Straße der Stadt
 - [[Marktviertel (Nesborg)]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Nesborg#7 · Marktviertel]]

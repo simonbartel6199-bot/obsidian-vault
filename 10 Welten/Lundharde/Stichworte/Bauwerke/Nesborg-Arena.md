@@ -29,3 +29,4 @@ Baujahr: 2016 · Stil: moderne Sportarena · Standort: an der Landstraße, neben
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-28 · Nesborg-Arena · A]]
+- [[Stadtbuch_Nesborg#An der Landstraße]]

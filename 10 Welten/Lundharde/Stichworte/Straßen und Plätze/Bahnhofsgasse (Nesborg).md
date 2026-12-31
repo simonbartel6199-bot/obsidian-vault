@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Bahnhofsgasse, näher am Bahnhof im Norden
+Bahnhofsgasse — Gasse, die nördlichste, benannt nach dem Bahnhof
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Bahnhofsgasse, näher am Bahnhof im Norden
 - [[Marktviertel (Nesborg)]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Nesborg#7 · Marktviertel]]

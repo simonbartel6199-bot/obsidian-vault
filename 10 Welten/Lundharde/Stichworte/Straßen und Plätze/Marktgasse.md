@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Marktgasse, die mittlere — hier liegen Markt und Rathaus
+Marktgasse — Gasse in der Mitte, um den Markt herum, benannt nach dem Markt
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Marktgasse, die mittlere — hier liegen Markt und Rathaus
 - [[Marktviertel (Nesborg)]] · [[Nesborg]] · [[Rathaus Nesborg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Nesborg#7 · Marktviertel]]

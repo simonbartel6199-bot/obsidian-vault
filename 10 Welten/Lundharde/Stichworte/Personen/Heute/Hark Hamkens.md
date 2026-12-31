@@ -10,7 +10,7 @@ organisation: []
 rolle: "Gärtner im Kurpark"
 ort: ["[[Kurpark und Landzunge]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Hark Hamkens
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Verantwortlich für Wandelweg, Rasen und Baumbestand
 - Setzt jedes Jahr im Herbst tausend Zwiebeln und weiß, wo sie liegen
+- Kurpark und Landzunge
 
 ## Verbunden mit
 - [[Kurpark und Landzunge]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Kurpark und Landzunge]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

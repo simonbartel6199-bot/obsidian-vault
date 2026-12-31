@@ -11,7 +11,7 @@ rolle: "Elektriker"
 ort: ["[[Sandviertel]]"]
 ort_art: "Wohnung"
 wohnort: ["[[Sandviertel]]"]
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Marcel Zarins
@@ -24,9 +24,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Lette in zweiter Generation, arbeitet für einen Betrieb im Sülzviertel und wohnt im Sandviertel, weil dort die Wohnungen größer sind
 - Zwei kleine Kinder
+- Sandviertel
 
 ## Verbunden mit
 - [[Sandviertel]] · [[Til Rasmussen]] · [[Sülzviertel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Sandviertel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

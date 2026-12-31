@@ -12,31 +12,39 @@ tags: [lundharde, stichwort, stadt, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-# Stadtbuch Nesborg
+Einwohner: 30.000 · Median 42 Jahre
 
 ## Stichworte
-- Die Stadt in drei Sätzen: Nesborg liegt auf einer Landzunge im Lundsee, die ein Kanal vom Ufer trennt und zwei Brücken wieder damit verbinden
+- Fläche: Ortslage 7,50 km² · Gemeinde rund 31 km² mit Marsch und Geest
+- Dichte: 4.000 Einwohner/km² in der Ortslage
+- Lage: Halbinsel im Lundsee und das Ufer gegenüber, durch einen Kanal getrennt und durch zwei Brücken verbunden
+- Bistum: seit 1163, Dombau ab 1170
+- Stadtrecht: 1204, verliehen vom Bischof
+- Brand: 1683, Wiederaufbau 1684 bis 1700
+- Zum Kreis: 1867, der Domhof erst 1937
+- Gliederung: vier Viertel: Domhalbinsel, Marktviertel, Sandviertel und Sülzviertel · dazu Kurpark und Landzunge im Norden
+- Überblick: Die Bischofsstadt im Lundsee, die mit Salz reich wurde und heute von ihren Kurgästen lebt
 - Wappen: Blasonierung: In Silber der rote Dom mit seinen drei Türmen über blauem Wellenschildfuß
-- Zwei Städte, zwei Stadtrechte: Reetum erhielt sein Stadtrecht 1252 vom Landesherrn, Nesborg 1204 vom Bischof
-- Die dänische Landnahme: Im frühen 12. Jahrhundert setzen dänische Siedler über den Lundsee und finden die Landzunge: von drei Seiten Wasser, nur eine schmale Verbindung zum Ufer, gutes Trinkwasser, Fischgründe vor der Tür
-- Der Kanal: Der Graben, den die Siedler quer durch den Hals zogen, füllte sich mit Seewasser und wurde nie wieder trockengelegt
-- 1163 — Das Bistum: Als der Landesherr das Bistum gründet, wählt er nicht zufällig diesen Platz: Die Burg ist bereits da, sie ist verteidigungsfähig, und wer sie hält, hält den See
-- Was daraus folgt: Nesborg ist erst Festung, dann Bischofssitz, dann Stadt
-- Um 1200 — Die Sole: Dreißig Jahre nach Baubeginn des Doms stößt man auf der Landzunge nördlich der Stadt auf Sole
-- Der Salzhandel: Nesborger Salz geht über Norderhavn in die ganze Welt
-- Der Kurbetrieb: Ab etwa 1550 lässt der Ertrag der Quellen nach
-- 1683 — Der Brand: 1679 wird Nesborg zur Festung ausgebaut: Wälle um den Landteil und eine Kaserne draußen vor der Stadt
-- Der Wiederaufbau 1684–1700: Siebzehn Jahre lang wird der Landteil neu gebaut — in geraden Zeilen und rechten Winkeln, auf dem Raster, das bis heute steht
-- 1867 — Das Ende der Selbstständigkeit: Die preußische Kreisordnung fasst Amt Reetum, Stift Nesborg und die Lundharde zum Kreis Lundharde zusammen
-- 1937 — Der Domhof kommt zum Kreis: Siebzig Jahre später wird auch der Domhof eingegliedert
-- Bis heute: In Nesborg sagt man „drüben im Kreis“, wenn man Reetum meint, obwohl man selbst dazugehört
-- Die Grundfigur: Nesborg besteht aus zwei Hälften, die ein Kanal trennt und zwei Brücken verbinden
-- Der Kanal und die zwei Brücken: Der Kanal ist der Wehrgraben der dänischen Siedler, nie trockengelegt
-- Keine Stadtmauer — aber der Wall: Nesborg hat nie eine Stadtmauer gehabt: Die Halbinsel brauchte keine, und die Wälle von 1679 wurden nach dem Brand nie wieder aufgeworfen
-- Das Material: Backstein in allen Schattierungen, wie im ganzen Kreis
+- Die dänische Landnahme: Im frühen 12. Jahrhundert setzten dänische Siedler über den Lundsee und fanden die Landzunge: Wasser auf drei Seiten, gutes Trinkwasser und Fischgründe vor der Tür
+- 1163 — Das Bistum: Der Landesherr gründete hier ein Bistum, weil die Burg schon stand und sich verteidigen ließ
+- Um 1200 — Die Sole: Dreißig Jahre nach Baubeginn stieß man auf der Landzunge nördlich der Stadt auf Sole
+- Ab 1550 — Aus Salz wird Kur: Als der Ertrag der Quellen nachließ, badete man in der Sole, statt sie zu versieden
+- 1683 — Der Brand: 1679 war die Stadt zur Festung ausgebaut worden, mit Wällen um den Landteil und einer Kaserne davor
+- 1684 bis 1700 — Der Wiederaufbau: In siebzehn Jahren wurde der Landteil neu gebaut, in geraden Zeilen und rechten Winkeln
+- 1867 — Das Ende der Selbstständigkeit: Die preußische Kreisordnung fasste Amt Reetum, Stift Nesborg und die Lundharde zum Kreis zusammen
+- 1937 — Der Domhof kommt zum Kreis: Siebzig Jahre später wurde auch der Domhof eingegliedert
+- Struktur: Grundfigur
+- Die vier Viertel im Vergleich: Weitere 700 Menschen wohnen außerhalb, auf den Höfen in der Geest
+- Ränder: Eine Stadtmauer hatte Nesborg nie
+- Kanal und Brücken: Der Kanal (N-22) ist rund 1,2 km lang und 28 bis 34 Meter breit, mit gemauerten Böschungen auf beiden Seiten
+- Die Silhouette: Drei Türme gehören dem Dom, der mittlere mit 142 Metern ist das höchste Bauwerk des Kreises
+- Straßen: Alle drei treffen auf die Verbindungsstraße
+- Bahn: Der Kopfbahnhof (N-09) hat drei Gleise und kaum zweihundert Meter Weg bis zum Kurpark
+- Bus: Vier Stadtlinien fahren alle Viertelstunde, elektrisch, mit Wagen von Solaris und MAN, eine für jedes Viertel
+- Schiff und Häfen: Der Fähranleger liegt an der Westflanke der Landzunge
 
 ## Verbunden mit
-- [[Domhalbinsel]] · [[Marktviertel (Nesborg)]] · [[Sandviertel]] · [[Sülzviertel]] · [[Kurpark und Landzunge]] · [[Feuerwehr Nesborg]] · [[Lundsee]] · [[Reetum]] · [[Der Kanal (Nesborg)]] · [[Norderhavn]] · [[Anglerverein Nordau, Bootsschuppen (Nesborg)]] · [[Berufsbildende Schule Lundharde (Nesborg)]] · [[Busdepot Nesborg]] · [[Domschule (Nesborg)]] · [[Freikirche Nesborg]] · [[Friedhof Nesborg]] · [[Fußballplatz (Nesborg)]] · [[Gemeindesaal Sülzviertel (Nesborg)]] · [[Gemeinschaftsschule Nesborg]] · [[Haus am Kurpark (Nesborg)]] · [[Herrenbrücke (Nesborg)]] · [[Hotels im Backsteinlook (Nesborg)]] · [[Lundburgbrücke (Nesborg)]] · [[Ruderclub Nesborg, Bootshaus am Kanal]] · [[Sandschule (Nesborg)]] · [[Seniorenresidenz Domblick (Nesborg)]] · [[Yachthafen Nesborg]] · [[Bistumsgründung Nesborg (1163)]] · [[Brand von Nesborg (1683)]] · [[Dombau Nesborg beginnt (1170)]] · [[Festungsausbau Nesborg (1679)]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Reetum wird Kreisstadt (1867)]] · [[Stadtrecht Nesborg (1204)]] · [[Wiederaufbau Nesborg (1684–1700)]] · [[Absegeln des Yachtclubs]] · [[Adventskonzert des Domchors]] · [[Ansegeln des Yachtclubs]] · [[Beginn der Kursaison]] · [[Christmette]] · [[Domkonzert]] · [[Ende der Kursaison]] · [[Erntedank]] · [[Erstkommunion]] · [[Hallensaison in der Arena]] · [[Hauptamt-Ehrenamt-Übung (Nesborg)]] · [[Haushaltsberatung des Rates (Nesborg)]] · [[Jahreshauptübung (Nesborg)]] · [[Karnevalsball im Kurhaus]] · [[Kirchweih (Nesborg)]] · [[Kranzniederlegung (Nesborg)]] · [[Kunstmarkt der Lundharde (Nesborg)]] · [[Lebendiger Adventskalender]] · [[Lundharde Live (Nesborg)]] · [[Martinsfest]] · [[Neujahrsempfang der Stadt (Nesborg)]] · [[Offenes Schachturnier]] · [[Querfahrt (Nesborg)]] · [[Querfahrt (Reetum)]] · [[Ruderregatta]] · [[Sommerfest der Freikirche]] · [[Sommerfest des Kurvereins]] · [[Sportfest des Nesborger FK 1911]] · [[Tag des offenen Denkmals (Nesborg)]] · [[Weihnachtsbaumstand der Tannenkoppel]] · [[Weihnachtsmarkt (Nesborg)]] · [[erstes Kurkonzert der Saison]] · [[Übung mit den Fachgruppen des THW (Nesborg)]] · [[Heidkate]] · [[Rohrkamp]] · [[Seekante]] · [[Sietwisch]] · [[Tannenkoppel]] · [[MVZ Nesborg (Organisation)]] · [[Polizeiwache Nesborg (Organisation)]] · [[Bettina Loose]] · [[Britt Andresen]] · [[Bärbel Wessels]] · [[Christel Wandschneider]] · [[Claas Hattendorf]] · [[Delphine Ahlmann]] · [[Doro Schierhorn]] · [[Hauke Martens]] · [[Jörn Ubben]] · [[Kaja Reimers]] · [[Katrin Focken]] · [[Merve Osman]] · [[Piet Wandschneider]] · [[Renate Timmermann]] · [[Silja Lammers]] · [[Sohn Okko]] · [[Timo Meints]] · [[Tochter Mareike]] · [[Tochter Wilhelmine]] · [[Vogelwerder]] · [[Ahornweg]] · [[Bahnhofsgasse (Nesborg)]] · [[Beginenweg]] · [[Bischofsgang]] · [[Deichstraße]] · [[Dünenstraße]] · [[Feldstraße]] · [[Gartengasse]] · [[Geeststraße]] · [[Große Bäckerstraße]] · [[Grüner Weg]] · [[Kalkbergstraße]] · [[Kapitelstraße]] · [[Kramerstraße]] · [[Küsterweg]] · [[Laurentiusgasse]] · [[Lindenweg]] · [[Lundburggasse]] · [[Ostwall]] · [[Pfannengasse]] · [[Propsteistraße]] · [[Sandgasse]] · [[Siedergasse]] · [[Wattstraße]] · [[Westwall-Herrenstraße]] · [[Anglerverein Nordau]] · [[Feuerwehrverein Nesborg]] · [[Heimatverein Nesborg]] · [[Museumsverein Nesborg]] · [[Nesborger FK 1911]] · [[Schachclub Nesborg]] · [[Soleclub Nesborg]] · [[Tennisclub Nesborg]] · [[Yachtclub Nesborg]]
+- [[Domhalbinsel]] · [[Marktviertel (Nesborg)]] · [[Sandviertel]] · [[Sülzviertel]] · [[Kurpark und Landzunge]] · [[Feuerwehr Nesborg]] · [[Marsch]] · [[Geest]] · [[Lundsee]] · [[Reetum]] · [[Der Kanal (Nesborg)]] · [[Anglerverein Nordau, Bootsschuppen (Nesborg)]] · [[Berufsbildende Schule Lundharde (Nesborg)]] · [[Busdepot Nesborg]] · [[Domschule (Nesborg)]] · [[Freikirche Nesborg]] · [[Friedhof Nesborg]] · [[Fußballplatz (Nesborg)]] · [[Gemeindesaal Sülzviertel (Nesborg)]] · [[Gemeinschaftsschule Nesborg]] · [[Haus am Kurpark (Nesborg)]] · [[Herrenbrücke (Nesborg)]] · [[Hotels im Backsteinlook (Nesborg)]] · [[Lundburgbrücke (Nesborg)]] · [[Ruderclub Nesborg, Bootshaus am Kanal]] · [[Sandschule (Nesborg)]] · [[Yachthafen Nesborg]] · [[Bistumsgründung Nesborg (1163)]] · [[Brand von Nesborg (1683)]] · [[Dombau Nesborg beginnt (1170)]] · [[Festungsausbau Nesborg (1679)]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Reetum wird Kreisstadt (1867)]] · [[Stadtrecht Nesborg (1204)]] · [[Wiederaufbau Nesborg (1684–1700)]] · [[Absegeln des Yachtclubs]] · [[Adventskonzert des Domchors]] · [[Ansegeln des Yachtclubs]] · [[Beginn der Kursaison]] · [[Christmette]] · [[Domkonzert]] · [[Ende der Kursaison]] · [[Erntedank]] · [[Erstkommunion]] · [[Hallensaison in der Arena]] · [[Hauptamt-Ehrenamt-Übung (Nesborg)]] · [[Haushaltsberatung des Rates (Nesborg)]] · [[Jahreshauptübung (Nesborg)]] · [[Karnevalsball im Kurhaus]] · [[Kirchweih (Nesborg)]] · [[Kranzniederlegung (Nesborg)]] · [[Kunstmarkt der Lundharde (Nesborg)]] · [[Lebendiger Adventskalender]] · [[Lundharde Live (Nesborg)]] · [[Martinsfest]] · [[Neujahrsempfang der Stadt (Nesborg)]] · [[Offenes Schachturnier]] · [[Querfahrt (Nesborg)]] · [[Querfahrt (Reetum)]] · [[Ruderregatta]] · [[Sommerfest der Freikirche]] · [[Sommerfest des Kurvereins]] · [[Sportfest des Nesborger FK 1911]] · [[Tag des offenen Denkmals (Nesborg)]] · [[Weihnachtsbaumstand der Tannenkoppel]] · [[Weihnachtsmarkt (Nesborg)]] · [[erstes Kurkonzert der Saison]] · [[Übung mit den Fachgruppen des THW (Nesborg)]] · [[Heidkate]] · [[Rohrkamp]] · [[Seekante]] · [[Sietwisch]] · [[Tannenkoppel]] · [[MVZ Nesborg (Organisation)]] · [[Polizeiwache Nesborg (Organisation)]] · [[Bettina Loose]] · [[Britt Andresen]] · [[Bärbel Wessels]] · [[Christa Wehner]] · [[Christel Wandschneider]] · [[Claas Hattendorf]] · [[Delphine Ahlmann]] · [[Doro Schierhorn]] · [[Hauke Martens]] · [[Jasper Fink]] · [[Jörn Ubben]] · [[Kaja Reimers]] · [[Katrin Focken]] · [[Merve Osman]] · [[Piet Wandschneider]] · [[Renate Timmermann]] · [[Silja Lammers]] · [[Sohn Okko]] · [[Timo Meints]] · [[Tochter Mareike]] · [[Tochter Wilhelmine]] · [[Vogelwerder]] · [[Ahornweg]] · [[Bahnhofsgasse (Nesborg)]] · [[Beginenweg]] · [[Bischofsgang]] · [[Deichstraße]] · [[Feldstraße]] · [[Gartengasse]] · [[Große Bäckerstraße]] · [[Grüner Weg]] · [[Kapitelstraße]] · [[Kramerstraße]] · [[Küsterweg]] · [[Lindenweg]] · [[Lundburggasse]] · [[Ostwall]] · [[Pfannengasse]] · [[Propsteistraße]] · [[Sandgasse]] · [[Siedergasse]] · [[Wattstraße]] · [[Heimatverein Nesborg]] · [[Soleclub Nesborg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#I · Überblick]]
+- [[Stadtbuch_Nesborg#1 · Überblick]]

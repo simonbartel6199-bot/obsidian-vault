@@ -27,3 +27,4 @@ Baujahr: vor 1683 (mittelalterlich), Nachfolgerin einer Zugbrücke · Stil: Back
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-23 · Lundburgbrücke · B]]
+- [[Stadtbuch_Nesborg#Kanal und Brücken]]

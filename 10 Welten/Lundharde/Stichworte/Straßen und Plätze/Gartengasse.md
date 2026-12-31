@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Gartengasse, weiter südlich
+Gartengasse — Gasse, die nördlichere, benannt nach den Gärten
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Gartengasse, weiter südlich
 - [[Sandviertel]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Sandviertels]]
+- [[Stadtbuch_Nesborg#8 · Sandviertel]]

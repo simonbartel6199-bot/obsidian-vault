@@ -10,7 +10,7 @@ organisation: []
 rolle: "Domführerin"
 ort: ["[[Domhalbinsel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Silvia Kraaz
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Führt sechsmal die Woche durch Dom und Kreuzgang, dreimal auf Deutsch, zweimal auf Dänisch, einmal auf Englisch
 - Erzählt jede Führung anders, weil sie es sonst nicht aushielte
+- Domhalbinsel
 
 ## Verbunden mit
 - [[Domhalbinsel]] · [[Ferdinand Brar]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Domhalbinsel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

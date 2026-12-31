@@ -37,7 +37,7 @@ dokumentart: kanon
 
 ## 3 · MVZ Nesborg
 
-**Ein einzelnes Gebäude im Marktviertel**, mehrere Fachrichtungen unter einem Dach. **60 Beschäftigte.** Deckt die kleineren Dinge gut ab — wer dort behandelt werden kann, muss nicht über die A 34 nach Reetum oder weiter.
+**Ein einzelnes Gebäude im Marktviertel**, mehrere Fachrichtungen unter einem Dach. **60 Beschäftigte.** Deckt die kleineren Dinge gut ab — wer dort behandelt werden kann, muss nicht über die B 1 nach Reetum oder weiter.
 
 **Fachrichtungen:** Allgemeinmedizin, Innere Medizin, Orthopädie, Gynäkologie, Radiologie und ein kleines Labor.
 

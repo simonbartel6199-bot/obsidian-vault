@@ -133,7 +133,7 @@ Ganzjährig, ohne Datum.
 
 **1. bis 24. Dezember — Lebendiger Adventskalender** · Domhalbinsel; jeden Abend schmückt ein anderes Fenster eines der Häuser entlang der sieben Straßen, mit kleiner Andacht oder Punsch davor. 24 Familien, eine pro Tag, organisiert über die Domgemeinde.
 
-**Heiligabend — Christmette** · Dom St. Petri, 16 Uhr; Bischof Konrad Steinkamp zelebriert, die Domsingschule singt. Der ganze Innenraum weihnachtlich geschmückt, die Fassade außen beleuchtet — der einzige Abend im Jahr, an dem der Dom voll ist, und von außen schon von der Stadt aus zu sehen.
+**Heiligabend — Christmette** · Dom St. Petri, 22 Uhr; Bischof Konrad Steinkamp zelebriert, die Domsingschule singt. Der ganze Innenraum weihnachtlich geschmückt, die Fassade außen beleuchtet — der einzige Abend im Jahr, an dem der Dom voll ist, und von außen schon von der Stadt aus zu sehen.
 
 ---
 

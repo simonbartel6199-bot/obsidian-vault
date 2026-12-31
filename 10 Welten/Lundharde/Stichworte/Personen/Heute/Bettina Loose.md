@@ -10,7 +10,7 @@ organisation: []
 rolle: "Hebammenpraxis"
 ort: ["[[Sandviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Bettina Loose
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Arbeitet mit dem Reetumer Klinikum zusammen und betreut alles, was vorher und nachher kommt
 - In Nesborg wird nicht entbunden — die Wege kennt sie auswendig
+- Sandviertel
 
 ## Verbunden mit
 - [[Sandviertel]] · [[Nesborg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Sandviertel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

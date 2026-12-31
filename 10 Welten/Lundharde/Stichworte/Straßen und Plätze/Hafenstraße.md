@@ -17,7 +17,7 @@ Hafenstraße — Hauptstraße und Promenade, am Ufer durch Nordhörn, Kaiviertel
 ## Stichworte
 
 ## Verbunden mit
-- [[Kaiviertel]] · [[Reetum]] · [[Nordhörn]] · [[Ruderverein Reetum, Bootshaus]] · [[Stadtrecht Reetum (1252)]] · [[Schifferstraße]]
+- [[Kaiviertel]] · [[Reetum]] · [[Promenade]] · [[Nordhörn]] · [[Ruderverein Reetum, Bootshaus]] · [[Stadtrecht Reetum (1252)]] · [[Schifferstraße]]
 
 ## Fundstellen
 - [[Stadtbuch_Reetum#7 · Kaiviertel]]

@@ -2,7 +2,7 @@
 typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
-aliases: ["N-11", "Am Sande"]
+aliases: ["N-11"]
 liegt_in: "[[Sandviertel]]"
 nummer: N-11
 stufe: "A"
@@ -24,7 +24,8 @@ Anlage: Wiederaufbau nach 1683 · Stil: barocke Prachtachse · Standort: Sandvie
 - Die Nutzung: Jahrmarkt, Volksfeste, Sommerkonzerte
 
 ## Verbunden mit
-- [[Sandviertel]] · [[Brand- und Feuerwehrmuseum (Nesborg)]] · [[Jahrmarkt]] · [[Kirchweih (Nesborg)]] · [[Delphine Ahlmann]] · [[Große Bäckerstraße]] · [[Lindenweg]] · [[Sandgasse]]
+- [[Sandviertel]] · [[Brand- und Feuerwehrmuseum (Nesborg)]] · [[Jahrmarkt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-11 · Am Sande · A]]
+- [[Stadtbuch_Nesborg#Was dort steht]]

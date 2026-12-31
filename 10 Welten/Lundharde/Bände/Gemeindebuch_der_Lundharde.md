@@ -19,7 +19,7 @@ Elf Gemeinden im Kreis — katholisch, evangelisch und mennonitisch. Wer sie fü
 
 ## 02 · Bistum Nesborg
 
-**Bischof Konrad Steinkamp (63)** steht dem Bistum seit elf Jahren vor, Sitz im Domhof. Ihm unterstehen alle vier katholischen Pfarrgemeinden des Kreises als gemeinsamer Pfarrverband.
+**Bischof Konrad Steinkamp (63)** steht dem Bistum seit elf Jahren vor, Sitz im Domhof. Ihm unterstehen alle fünf katholischen Pfarrgemeinden des Kreises als gemeinsamer Pfarrverband.
 
 ### Dom St. Petri (Bischofskirche)
 

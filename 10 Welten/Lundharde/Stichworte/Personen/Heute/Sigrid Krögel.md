@@ -10,7 +10,7 @@ organisation: []
 rolle: "Nachbarin"
 ort: ["[[Sandviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Sigrid Krögel
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Wohnt seit 1981 in derselben Wohnung, sitzt bei gutem Wetter mit dem Klappstuhl vor der Tür
 - Kennt jeden im Block und jeden Umzug der letzten vierzig Jahre
+- Sandviertel
 
 ## Verbunden mit
 - [[Sandviertel]] · [[Anneliese Vogt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Sandviertel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

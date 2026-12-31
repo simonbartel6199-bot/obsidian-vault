@@ -12,16 +12,14 @@ tags: [lundharde, stichwort, viertel, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Das größte und belebteste Viertel — Markt, Rathaus, Bahnhof, St. Marien, davor der Kurpark
+Das größte und lauteste Viertel, in dem man alles erledigt
 
 ## Stichworte
-- Hier findet man alles fürs tägliche Leben — aber keinen Supermarkt
-- Der See liefert mit
-- Der Rhythmus
+- Was dort steht: Am Markt liegen Rathaus und Läden, ein paar Schritte weiter St. Marien mit einem Rest des alten Wirtschaftshofs
 
 ## Verbunden mit
-- [[Nesborg]] · [[St. Marien (Nesborg)]] · [[Bahnhof Nesborg]] · [[Markt (Nesborg)]] · [[Rathaus Nesborg]] · [[Britt Andresen]] · [[Doro Schierhorn]] · [[Merve Osman]] · [[Renate Timmermann]] · [[Bahnhofsgasse (Nesborg)]] · [[Deichstraße]] · [[Dünenstraße]] · [[Feldstraße]] · [[Geeststraße]] · [[Große Bäckerstraße]] · [[Kalkbergstraße]] · [[Kramerstraße]] · [[Laurentiusgasse]] · [[Wattstraße]]
+- [[Nesborg]] · [[Am Markt]] · [[St. Marien (Nesborg)]] · [[Bahnhof Nesborg]] · [[Markt (Nesborg)]] · [[Rathaus Nesborg]] · [[Britt Andresen]] · [[Doro Schierhorn]] · [[Merve Osman]] · [[Renate Timmermann]] · [[Bahnhofsgasse (Nesborg)]] · [[Deichstraße]] · [[Feldstraße]] · [[Große Bäckerstraße]] · [[Kramerstraße]] · [[Wattstraße]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Marktviertel]]
+- [[Stadtbuch_Nesborg#7 · Marktviertel]]
 - [[Buch_der_Menschen_Nesborg#Marktviertel]]

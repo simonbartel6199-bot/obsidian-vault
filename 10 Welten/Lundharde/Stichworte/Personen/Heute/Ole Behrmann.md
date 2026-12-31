@@ -10,7 +10,7 @@ organisation: []
 rolle: "Kur und Tourismus"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Stadtbuch_Nesborg", "Politisches_Netz_der_Lundharde"]
+quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ole Behrmann
@@ -21,12 +21,11 @@ tags: [lundharde, stichwort, person, entwurf]
 46 Jahre · Kur und Tourismus
 
 ## Stichworte
-- Susanne Brandt-Lürssen (51) und Ole Behrmann (46) arbeiten an denselben Gebäuden aus zwei Richtungen — und stehen in der Ferienwohnungsfrage auf derselben Seite
+- leitet den Eigenbetrieb mit Kurpark und Thermalbad
 
 ## Verbunden mit
-- [[Dr. Susanne Brandt-Lürssen]]
+- 
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Umkehrung von Reetum]]
 - [[Politisches_Netz_der_Lundharde#Stadt Nesborg · Verwaltung]]
 - [[Stadtbuch_Nesborg#Stadtverwaltung]]

@@ -27,3 +27,4 @@ Baujahr: 1684–1700 · Stil: Barock · Standort: Südbrücke über den Kanal
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-24 · Herrenbrücke · B]]
+- [[Stadtbuch_Nesborg#Kanal und Brücken]]

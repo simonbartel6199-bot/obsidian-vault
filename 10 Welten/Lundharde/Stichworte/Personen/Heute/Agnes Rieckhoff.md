@@ -21,8 +21,8 @@ tags: [lundharde, stichwort, person, entwurf]
 74 Jahre · Küsterei am Dom
 
 ## Stichworte
-- die letzte im Haus, das früher ein ganzer Konvent war
-- Sie schließt morgens auf und abends zu und weiß, welche Tür klemmt
+- die letzte aus einem ganzen Konvent
+- Sie schließt morgens auf und weiß, welche Tür klemmt
 
 ## Verbunden mit
 - 
