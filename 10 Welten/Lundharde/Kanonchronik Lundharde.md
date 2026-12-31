@@ -6,6 +6,64 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `b97c80c2` Merge pull request #64 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Fahrzeuge, Teams und Feste** (52)
+
+> [!note]- Alle Änderungen
+> - **neu:** 0/10-1 First Responder / KdoW (fahrzeug) – Typ First Responder / KdoW
+> - **neu:** 0/10-2 First Responder / KdoW (fahrzeug) – Typ First Responder / KdoW
+> - **neu:** 0/10-3 KdoW (fahrzeug) – Typ KdoW
+> - **neu:** 0/10-4 KdoW (fahrzeug) – Typ KdoW
+> - **neu:** 0/11-1 ELW 1 des Kreisbrandmeisters (fahrzeug) – Typ ELW 1 des Kreisbrandmeisters
+> - **neu:** 1/10-1 KdoW, geländegängig (fahrzeug) – Typ KdoW, geländegängig
+> - **neu:** 1/10-2 KdoW (fahrzeug) – Typ KdoW
+> - **neu:** 1/10-3 KdoW (fahrzeug) – Typ KdoW
+> - **neu:** 1/11-1 ELW 1 (fahrzeug) – Typ ELW 1
+> - **neu:** 1/11-2 ELW 1, geländegängig (KatS) (fahrzeug) – Typ ELW 1, geländegängig (KatS)
+> - **neu:** 1/25-1 PTLF 4000 (fahrzeug) – Typ PTLF 4000
+> - **neu:** 1/32-1 DLA(K) 23/12 (fahrzeug) – Typ DLA(K) 23/12
+> - **neu:** 1/46-1 HLF 20 XL (fahrzeug) – Typ HLF 20 XL
+> - **neu:** 1/52-1 RW (fahrzeug) – Typ RW
+> - **neu:** 1/53-1 GW-L 2 (fahrzeug) – Typ GW-L 2
+> - **neu:** 1/59-1 GW-Taucher „Diver“ (fahrzeug) – Typ GW-Taucher „Diver“
+> - **neu:** 1/65-1 WLF-K 32/6900 (fahrzeug) – Typ WLF-K 32/6900
+> - **neu:** 1/65-2 WLF (fahrzeug) – Typ WLF
+> - **neu:** 1/65-3 WLF, Reserve (fahrzeug) – Typ WLF, Reserve
+> - **neu:** 1/70-1 FwK (fahrzeug) – Typ FwK
+> - **neu:** 1/77-1 HLB (fahrzeug) – Typ HLB
+> - **neu:** 2/11-1 ELW 1 (fahrzeug) – Typ ELW 1
+> - **neu:** 2/11-2 ELW 1, geländegängig (KatS) (fahrzeug) – Typ ELW 1, geländegängig (KatS)
+> - **neu:** 2/12-1 ELW 2 (fahrzeug) – Typ ELW 2
+> - **neu:** 2/24-1 TLF 4000 (fahrzeug) – Typ TLF 4000
+> - **neu:** 2/32-1 DLA(K) 23/12 (fahrzeug) – Typ DLA(K) 23/12
+> - **neu:** 2/33-1 TMF 60 (fahrzeug) – Typ TMF 60
+> - **neu:** 2/44-1 LF 20 KatS (fahrzeug) – Typ LF 20 KatS
+> - **neu:** 2/53-1 GW-L (fahrzeug) – Typ GW-L
+> - **neu:** 2/58-1 GW-Höhenrettung (fahrzeug) – Typ GW-Höhenrettung
+> - **neu:** 2/59-1 GW-Wasserrettung (fahrzeug) – Typ GW-Wasserrettung
+> - **neu:** 2/65-1 WLF-K (fahrzeug) – Typ WLF-K
+> - **neu:** 2/65-2 WLF (fahrzeug) – Typ WLF
+> - **neu:** 2/79-1 FLB (fahrzeug) – Typ FLB
+> - **neu:** 3/24-1 TLF 3000/150 (fahrzeug) – Typ TLF 3000/150
+> - **neu:** 3/46-1 HLF 20 (fahrzeug) – Typ HLF 20
+> - **neu:** 3/53-1 GW-L 1 (fahrzeug) – Typ GW-L 1
+> - **neu:** 3/57-1 GW-Boot (fahrzeug) – Typ GW-Boot
+> - **neu:** 3/65-1 WLF 18/5900 (fahrzeug) – Typ WLF 18/5900
+> - **neu:** 4/46-1 HLF 20 (fahrzeug) – Typ HLF 20
+> - **neu:** 4/47-1 MLF (fahrzeug) – Typ MLF
+> - **neu:** 4/53-1 V-LKW (fahrzeug) – Typ V-LKW
+> - **neu:** 5/46-1 HLF 10 (fahrzeug) – Typ HLF 10
+> - **neu:** 5/47-1 MLF (fahrzeug) – Typ MLF
+> - **neu:** 6/19-1 KLEF (fahrzeug) – Typ KLEF
+> - **neu:** 6/23-1 TLF 16/25 (fahrzeug) – Typ TLF 16/25
+> - **neu:** 6/47-1 MLF (fahrzeug) – Typ MLF
+> - **neu:** 7/12-1 ELW 1 (fahrzeug) – Typ ELW 1
+> - **neu:** 7/24-1 TLF-W (fahrzeug) – Typ TLF-W
+> - **neu:** 7/45-1 LHF 16/16 (fahrzeug) – Typ LHF 16/16
+> - **neu:** 8/44-1 LF 20 (fahrzeug) – Typ LF 20
+> - **neu:** 8/95-1 CBRN-Erkundungswagen (fahrzeug) – Typ CBRN-Erkundungswagen
+
 ## 2026-12-31 · `00ac36db` Merge pull request #60 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (41)

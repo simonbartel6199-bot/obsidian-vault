@@ -2685,6 +2685,526 @@
 },
 "name": "Übung mit den Fachgruppen des THW (Reetum)"
 },
+"LU-FZ-00001": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "ELW 1",
+"funkrufname": "1/11-1",
+"stellplatz": "Halle 1, Platz 1 vorn"
+},
+"name": "1/11-1 ELW 1"
+},
+"LU-FZ-00002": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "ELW 1, geländegängig (KatS)",
+"funkrufname": "1/11-2",
+"stellplatz": "Halle 2, Platz 4"
+},
+"name": "1/11-2 ELW 1, geländegängig (KatS)"
+},
+"LU-FZ-00003": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "PTLF 4000",
+"funkrufname": "1/25-1",
+"stellplatz": "Halle 1, Platz 4 vorn"
+},
+"name": "1/25-1 PTLF 4000"
+},
+"LU-FZ-00004": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "DLA(K) 23/12",
+"funkrufname": "1/32-1",
+"stellplatz": "Halle 1, Platz 3 vorn"
+},
+"name": "1/32-1 DLA(K) 23/12"
+},
+"LU-FZ-00005": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2025",
+"fahrzeugtyp": "HLF 20 XL",
+"funkrufname": "1/46-1",
+"stellplatz": "Halle 1, Platz 2 vorn"
+},
+"name": "1/46-1 HLF 20 XL"
+},
+"LU-FZ-00006": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2024",
+"fahrzeugtyp": "RW",
+"funkrufname": "1/52-1",
+"stellplatz": "Halle 1, Platz 5 vorn"
+},
+"name": "1/52-1 RW"
+},
+"LU-FZ-00007": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2024",
+"fahrzeugtyp": "GW-L 2",
+"funkrufname": "1/53-1",
+"stellplatz": "Halle 1, Platz 2 hinten"
+},
+"name": "1/53-1 GW-L 2"
+},
+"LU-FZ-00008": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "GW-Taucher „Diver“",
+"funkrufname": "1/59-1",
+"stellplatz": "Halle 1, Platz 1 hinten"
+},
+"name": "1/59-1 GW-Taucher „Diver“"
+},
+"LU-FZ-00009": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "WLF-K 32/6900",
+"funkrufname": "1/65-1",
+"stellplatz": "Halle 2, Platz 1"
+},
+"name": "1/65-1 WLF-K 32/6900"
+},
+"LU-FZ-00010": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "WLF",
+"funkrufname": "1/65-2",
+"stellplatz": "Halle 2, Platz 2"
+},
+"name": "1/65-2 WLF"
+},
+"LU-FZ-00011": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2013",
+"fahrzeugtyp": "WLF, Reserve",
+"funkrufname": "1/65-3",
+"stellplatz": "Halle 2, Platz 3"
+},
+"name": "1/65-3 WLF, Reserve"
+},
+"LU-FZ-00012": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "FwK",
+"funkrufname": "1/70-1",
+"stellplatz": "Wetterhalle"
+},
+"name": "1/70-1 FwK"
+},
+"LU-FZ-00013": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2024",
+"fahrzeugtyp": "KdoW, geländegängig",
+"funkrufname": "1/10-1",
+"stellplatz": "Wetterhalle"
+},
+"name": "1/10-1 KdoW, geländegängig"
+},
+"LU-FZ-00014": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "KdoW",
+"funkrufname": "1/10-2",
+"stellplatz": "Wetterhalle"
+},
+"name": "1/10-2 KdoW"
+},
+"LU-FZ-00015": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "KdoW",
+"funkrufname": "1/10-3",
+"stellplatz": "Wetterhalle"
+},
+"name": "1/10-3 KdoW"
+},
+"LU-FZ-00016": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "HLB",
+"funkrufname": "1/77-1",
+"stellplatz": "Wissenschaftshafen"
+},
+"name": "1/77-1 HLB"
+},
+"LU-FZ-00017": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "ELW 1",
+"funkrufname": "2/11-1",
+"stellplatz": "Straßenflügel, Platz 1"
+},
+"name": "2/11-1 ELW 1"
+},
+"LU-FZ-00018": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2013",
+"fahrzeugtyp": "LF 20 KatS",
+"funkrufname": "2/44-1",
+"stellplatz": "Straßenflügel, Platz 2"
+},
+"name": "2/44-1 LF 20 KatS"
+},
+"LU-FZ-00019": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "DLA(K) 23/12",
+"funkrufname": "2/32-1",
+"stellplatz": "Straßenflügel, Platz 3"
+},
+"name": "2/32-1 DLA(K) 23/12"
+},
+"LU-FZ-00020": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2024",
+"fahrzeugtyp": "TLF 4000",
+"funkrufname": "2/24-1",
+"stellplatz": "Straßenflügel, Platz 4"
+},
+"name": "2/24-1 TLF 4000"
+},
+"LU-FZ-00021": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "TMF 60",
+"funkrufname": "2/33-1",
+"stellplatz": "Straßenflügel, Platz 5"
+},
+"name": "2/33-1 TMF 60"
+},
+"LU-FZ-00022": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "WLF-K",
+"funkrufname": "2/65-1",
+"stellplatz": "Gegenüberflügel, Platz 1"
+},
+"name": "2/65-1 WLF-K"
+},
+"LU-FZ-00023": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "WLF",
+"funkrufname": "2/65-2",
+"stellplatz": "Gegenüberflügel, Platz 2"
+},
+"name": "2/65-2 WLF"
+},
+"LU-FZ-00024": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "ELW 1, geländegängig (KatS)",
+"funkrufname": "2/11-2",
+"stellplatz": "Gegenüberflügel, außen"
+},
+"name": "2/11-2 ELW 1, geländegängig (KatS)"
+},
+"LU-FZ-00025": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2019",
+"fahrzeugtyp": "ELW 2",
+"funkrufname": "2/12-1",
+"stellplatz": "Linker Flügel"
+},
+"name": "2/12-1 ELW 2"
+},
+"LU-FZ-00026": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2019",
+"fahrzeugtyp": "GW-Wasserrettung",
+"funkrufname": "2/59-1",
+"stellplatz": "Linker Flügel"
+},
+"name": "2/59-1 GW-Wasserrettung"
+},
+"LU-FZ-00027": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "GW-Höhenrettung",
+"funkrufname": "2/58-1",
+"stellplatz": "Linker Flügel"
+},
+"name": "2/58-1 GW-Höhenrettung"
+},
+"LU-FZ-00028": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2018",
+"fahrzeugtyp": "GW-L",
+"funkrufname": "2/53-1",
+"stellplatz": "Linker Flügel"
+},
+"name": "2/53-1 GW-L"
+},
+"LU-FZ-00029": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "1970",
+"fahrzeugtyp": "FLB",
+"funkrufname": "2/79-1",
+"stellplatz": "Yachthafen"
+},
+"name": "2/79-1 FLB"
+},
+"LU-FZ-00030": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "HLF 20",
+"funkrufname": "3/46-1",
+"stellplatz": "Feuerwache Frederikskoog"
+},
+"name": "3/46-1 HLF 20"
+},
+"LU-FZ-00031": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "TLF 3000/150",
+"funkrufname": "3/24-1",
+"stellplatz": "Feuerwache Frederikskoog"
+},
+"name": "3/24-1 TLF 3000/150"
+},
+"LU-FZ-00032": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2012",
+"fahrzeugtyp": "GW-Boot",
+"funkrufname": "3/57-1",
+"stellplatz": "Feuerwache Frederikskoog"
+},
+"name": "3/57-1 GW-Boot"
+},
+"LU-FZ-00033": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "GW-L 1",
+"funkrufname": "3/53-1",
+"stellplatz": "Feuerwache Frederikskoog"
+},
+"name": "3/53-1 GW-L 1"
+},
+"LU-FZ-00034": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2019",
+"fahrzeugtyp": "WLF 18/5900",
+"funkrufname": "3/65-1",
+"stellplatz": "Feuerwache Frederikskoog"
+},
+"name": "3/65-1 WLF 18/5900"
+},
+"LU-FZ-00035": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2019",
+"fahrzeugtyp": "HLF 20",
+"funkrufname": "4/46-1",
+"stellplatz": "Gerätehaus Langby"
+},
+"name": "4/46-1 HLF 20"
+},
+"LU-FZ-00036": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2018",
+"fahrzeugtyp": "MLF",
+"funkrufname": "4/47-1",
+"stellplatz": "Gerätehaus Langby"
+},
+"name": "4/47-1 MLF"
+},
+"LU-FZ-00037": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2016",
+"fahrzeugtyp": "V-LKW",
+"funkrufname": "4/53-1",
+"stellplatz": "Gerätehaus Langby"
+},
+"name": "4/53-1 V-LKW"
+},
+"LU-FZ-00038": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2019",
+"fahrzeugtyp": "HLF 10",
+"funkrufname": "5/46-1",
+"stellplatz": "Feuerwache Sandhörn"
+},
+"name": "5/46-1 HLF 10"
+},
+"LU-FZ-00039": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2017",
+"fahrzeugtyp": "MLF",
+"funkrufname": "5/47-1",
+"stellplatz": "Feuerwache Sandhörn"
+},
+"name": "5/47-1 MLF"
+},
+"LU-FZ-00040": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "MLF",
+"funkrufname": "6/47-1",
+"stellplatz": "Feuerwehrhaus Bakendorp"
+},
+"name": "6/47-1 MLF"
+},
+"LU-FZ-00041": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2017",
+"fahrzeugtyp": "KLEF",
+"funkrufname": "6/19-1",
+"stellplatz": "Feuerwehrhaus Bakendorp"
+},
+"name": "6/19-1 KLEF"
+},
+"LU-FZ-00042": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "1998",
+"fahrzeugtyp": "TLF 16/25",
+"funkrufname": "6/23-1",
+"stellplatz": "Feuerwehrhaus Bakendorp"
+},
+"name": "6/23-1 TLF 16/25"
+},
+"LU-FZ-00043": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "1996",
+"fahrzeugtyp": "LHF 16/16",
+"funkrufname": "7/45-1",
+"stellplatz": "Sandweg 79"
+},
+"name": "7/45-1 LHF 16/16"
+},
+"LU-FZ-00044": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "TLF-W",
+"funkrufname": "7/24-1",
+"stellplatz": "Gerätehaus Holtum"
+},
+"name": "7/24-1 TLF-W"
+},
+"LU-FZ-00045": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "ELW 1",
+"funkrufname": "7/12-1",
+"stellplatz": "Sandweg 18"
+},
+"name": "7/12-1 ELW 1"
+},
+"LU-FZ-00046": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "1984",
+"fahrzeugtyp": "LF 20",
+"funkrufname": "8/44-1",
+"stellplatz": "Gerätehaus Osterlund"
+},
+"name": "8/44-1 LF 20"
+},
+"LU-FZ-00047": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "CBRN-Erkundungswagen",
+"funkrufname": "8/95-1",
+"stellplatz": "Gerätehaus Osterlund"
+},
+"name": "8/95-1 CBRN-Erkundungswagen"
+},
+"LU-FZ-00048": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "ELW 1 des Kreisbrandmeisters",
+"funkrufname": "0/11-1",
+"stellplatz": "Feuerwache Reetum, Halle 1, Platz 3 hinten"
+},
+"name": "0/11-1 ELW 1 des Kreisbrandmeisters"
+},
+"LU-FZ-00049": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "First Responder / KdoW",
+"funkrufname": "0/10-1",
+"stellplatz": "privat bei Jutta Rathmann"
+},
+"name": "0/10-1 First Responder / KdoW"
+},
+"LU-FZ-00050": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2020",
+"fahrzeugtyp": "First Responder / KdoW",
+"funkrufname": "0/10-2",
+"stellplatz": "privat bei Ralf Tietjen"
+},
+"name": "0/10-2 First Responder / KdoW"
+},
+"LU-FZ-00051": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2024",
+"fahrzeugtyp": "KdoW",
+"funkrufname": "0/10-3",
+"stellplatz": "Sandweg 29, Holtum"
+},
+"name": "0/10-3 KdoW"
+},
+"LU-FZ-00052": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "KdoW",
+"funkrufname": "0/10-4",
+"stellplatz": "Dorfplatz 9, Osterlund"
+},
+"name": "0/10-4 KdoW"
+},
 "LU-G-00001": {
 "art": "viertel",
 "f": {

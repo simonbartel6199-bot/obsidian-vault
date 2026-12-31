@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**19 Entwürfe, 51 offene Punkte in 23 Dateien.**
+**19 Entwürfe, 53 offene Punkte in 23 Dateien.**
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Lundharde.md (11)
 
@@ -74,6 +74,14 @@ dokumentart: arbeit
 | Hauptfigur 1 | 15 | offen | / **Beispielsätze** / *(offen)* / |
 | Hauptfigur 1 | 16 | offen | / **Schriftliche Nachrichten** / *(offen)* / |
 
+## Bände/Fuhrparkdokument_Feuerwehr.md (3)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Führungsfahrzeuge des Kreises | 121 | offen | *(offen)*: Länge, Breite und Höhe von 1/11-1, 1/65-1, 1/65-3, 2/11-1, 2/65-1, 2/12-1, 2/53-1, 2/79-1, 3/57-1, 3/53-1, 3/65-1, 4/53-1, 6/23-1, 7/45-1, 8/44-1 und |
+| Prüfung gegen die Tore | 134 | offen | *(offen)*: Torhöhen beider Wachen, Tore und Stellplätze der Gerätehäuser in den Dörfern. |
+| 4 · Abrollbehälter | 946 | offen | *(offen)*: Beladung der vier Behälter Rüst, Schlauch, Boot und Waldbrand in Frederikskoog. |
+
 ## Erzählgrundlagen/Persoenliche_Terminkalender_Lundharde.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -137,12 +145,6 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Ausnahmenregister Lundharde *(Entwurf)* | 5 | Entwurf | # Ausnahmenregister Lundharde *(Entwurf)* |
-
-## Bände/Feuerwehrbuch_Reetum.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Feuerwache am Wall | 136 | offen | *(offen)*: Wo die drei Kommandowagen 1/10-1 bis 1/10-3 stehen. |
 
 ## Bände/Katastrophenschutzbuch_der_Lundharde.md (1)
 
