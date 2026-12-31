@@ -6,6 +6,15 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `eada2406` Merge pull request #91 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (4)
+
+- Bram Visser: Ämter Gekauft haben ihn Saskia Bruhnsen (34) und Bram Visser (37) — und der Reiz liegt → Betreiber des Campingplatzes am See
+- Jannik Tammsen: Ämter angeheiratet → Betreiber und Platzwart des Campingplatzes an der Küste
+- Marie Tammsen: Ämter Enkelin der Gründer → Betreiberin des Campingplatzes an der Küste
+- Saskia Bruhnsen: Ämter Gekauft haben ihn Saskia Bruhnsen (34) und Bram Visser (37) — und der Reiz liegt → Betreiberin des Campingplatzes am See
+
 ## 2026-12-31 · `8f62dee6` Merge pull request #89 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (38)
