@@ -3203,7 +3203,7 @@
 "alter": "57",
 "oeffentlich_art": "Amt",
 "oeffentlich_rolle": "Kreisbrandmeister; Aufsicht über alle acht Ortswehren und ihre Beschaffung",
-"rolle": "hauptamtlich beim Kreis"
+"rolle": "Kreisbrandmeister; hauptamtlich beim Kreis"
 },
 "name": "Detlev Sierk"
 },
@@ -3239,7 +3239,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Gerätewart"
+"rolle": "Gerätewart; Gerätewart"
 },
 "name": "Klaas Hoekstra"
 },
@@ -3335,7 +3335,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Viertel",
-"rolle": "Marschbauer"
+"rolle": "Marschbauer; Marschbauer"
 },
 "name": "Evert Vink"
 },
@@ -3371,7 +3371,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Bäckerei"
+"rolle": "erw"
 },
 "name": "Grietje van der Meer"
 },
@@ -3383,7 +3383,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Schiffszimmerer"
+"rolle": "erw"
 },
 "name": "Willem de Groot"
 },
@@ -3395,7 +3395,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Kindergärtnerin"
+"rolle": "erw"
 },
 "name": "Lisa-Sara Jonker"
 },
@@ -3419,7 +3419,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Käserei"
+"rolle": "erw"
 },
 "name": "Marijke van Beek"
 },
@@ -3431,7 +3431,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Bootsverleih am Anleger; der jede Gracht auswendig kennt"
+"rolle": "der jede Gracht auswendig kennt"
 },
 "name": "Bastiaan Schipper"
 },
@@ -3443,7 +3443,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Näherin"
+"rolle": "erw"
 },
 "name": "Dieuwke de Graaf"
 },
@@ -3479,7 +3479,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Gerätewart"
+"rolle": "Gerätewart; Gerätewart"
 },
 "name": "Harro Iwersen"
 },
@@ -3491,7 +3491,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Landmaschinenmechaniker in Langby; Landmaschinenmechaniker"
+"rolle": "Landmaschinenmechaniker in Langby; Landmaschinenmechaniker — zwanzig Meter vom Gerätehaus entfernt"
 },
 "name": "Rainer Voigt"
 },
@@ -3503,7 +3503,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Bäckerin an der Langen Straße; Bäckerin — kann bei Alarm sofort schließen"
+"rolle": "Bäckerin — kann bei Alarm sofort schließen; Bäckerin an der Langen Straße"
 },
 "name": "Marga Rine"
 },
@@ -3563,7 +3563,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Kaufmann; Kaufmann — gehört zum harten Kern der Wehr"
+"rolle": "Kaufmann — gehört zum harten Kern der Wehr; Kaufmann"
 },
 "name": "Fabian Jarchow"
 },
@@ -3575,7 +3575,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Tischlerei im Innendorf; Tischler — baut jeden Sarg selbst"
+"rolle": "Tischler — baut jeden Sarg selbst"
 },
 "name": "Hans-Jürgen Petersen-Nommensen"
 },
@@ -3587,7 +3587,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Kaufmannsladen an der Langen Straße; Kauffrau — kennt jeden Kredit im Kopf"
+"rolle": "Kauffrau — kennt jeden Kredit im Kopf"
 },
 "name": "Marie-Luise Cordes"
 },
@@ -3599,7 +3599,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Elektriker"
+"rolle": "erw"
 },
 "name": "Jan-Ole Struck"
 },
@@ -3611,7 +3611,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Krankenpflegerin"
+"rolle": "erw"
 },
 "name": "Ann-Kathrin Voss-Paulsen"
 },
@@ -3623,7 +3623,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Landwirt im Außendorf; Landwirt im Außendorf — bringt zum Einsatz seinen Trecker mit"
+"rolle": "Landwirt im Außendorf — bringt zum Einsatz seinen Trecker mit"
 },
 "name": "Peter-Ove Dircks"
 },
@@ -3659,7 +3659,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Gerätewart"
+"rolle": "Gerätewart; Gerätewart"
 },
 "name": "Tomke Nielsen"
 },
@@ -3686,7 +3686,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Räucherei in Sandhörn; Räucherei; Räucherei — riecht immer ein wenig nach Buchenrauch"
+"rolle": "Räucherei in Sandhörn; Räucherei — riecht immer ein wenig nach Buchenrauch; Räucherei"
 },
 "name": "Nina Prahl"
 },
@@ -3710,7 +3710,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Segelmacherin; Segelmacherin — kennt jedes Boot"
+"rolle": "Segelmacherin — kennt jedes Boot; Segelmacherin"
 },
 "name": "Martina Brandt"
 },
@@ -3734,7 +3734,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Strandverwaltung"
+"rolle": "Strandverwaltung; Strandverwaltung"
 },
 "name": "Lena Timm"
 },
@@ -3765,7 +3765,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Fischverarbeitung; Fischverarbeitung im Hafenviertel"
+"rolle": "Fischverarbeitung"
 },
 "name": "Hanne-Marie Petersen-Cordes"
 },
@@ -3777,7 +3777,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Bootsbauer"
+"rolle": "erw"
 },
 "name": "Karsten-Otto Fock"
 },
@@ -3789,7 +3789,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Erzieherin"
+"rolle": "erw"
 },
 "name": "Karin-Marie Andresen"
 },
@@ -3873,7 +3873,7 @@
 "Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "Gerätewart"
+"rolle": "Gerätewart; Gerätewart"
 },
 "name": "Georg Ipsen"
 },
@@ -3945,7 +3945,7 @@
 "Bakendorp"
 ],
 "ort_art": "Viertel",
-"rolle": "Fährbetrieb"
+"rolle": "Fährbetrieb; Fährbetrieb"
 },
 "name": "Hartmut Cordts"
 },
@@ -3957,7 +3957,7 @@
 "Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "arbeitet in der Pension"
+"rolle": "erw"
 },
 "name": "Kirsten-Christa Petersen-Ahlfsen"
 },
@@ -3969,7 +3969,7 @@
 "Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "Fischer"
+"rolle": "erw"
 },
 "name": "Jens-Ove Andersen"
 },
@@ -3981,7 +3981,7 @@
 "Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "Kellnerin im Fährcafé; Kellnerin — lacht viel"
+"rolle": "Kellnerin — lacht viel"
 },
 "name": "Eva-Kathrin Brandt-Sörensen"
 },
@@ -4008,18 +4008,6 @@
 "rolle": "Krankenschwester"
 },
 "name": "Marie-Ann Reimers-Clausen"
-},
-"LU-P-00077": {
-"art": "person",
-"f": {
-"alter": "58",
-"ort": [
-"Bakendorp"
-],
-"ort_art": "Organisation",
-"rolle": "Ruheständler"
-},
-"name": "Bernd Struve"
 },
 "LU-P-00078": {
 "art": "person",
@@ -4152,7 +4140,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Wehrführer"
+"rolle": "Wehrführer; Wehrführer"
 },
 "name": "Ihno Fedders"
 },
@@ -4176,7 +4164,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Landwirt"
+"rolle": "Landwirt; Landwirt"
 },
 "name": "Wilke Emcke"
 },
@@ -4200,7 +4188,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Forstwirt"
+"rolle": "Forstwirt; Forstwirt"
 },
 "name": "Bernhard Warnke"
 },
@@ -4212,7 +4200,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Sägewerk; Sägewerkerin — bedient die Bandsäge und fährt den Gabelstapler"
+"rolle": "Sägewerkerin — bedient die Bandsäge und fährt den Gabelstapler; Sägewerk"
 },
 "name": "Maike Gerdes"
 },
@@ -4224,7 +4212,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Zusteller"
+"rolle": "Zusteller; Zusteller"
 },
 "name": "Sibbert Dethlefs"
 },
@@ -4236,7 +4224,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "kleiner Hof; Landwirtin — hält Weidevieh auf einer Lichtung im Süden"
+"rolle": "Landwirtin — hält Weidevieh auf einer Lichtung im Süden; kleiner Hof"
 },
 "name": "Jutta Lohmann"
 },
@@ -4248,7 +4236,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Homeoffice; Softwaretester — ist der Jüngste im harten Kern der Wehr und tagsüber"
+"rolle": "Softwaretester — ist der Jüngste im harten Kern der Wehr und tagsüber; Homeoffice"
 },
 "name": "Kevin Bendixen"
 },
@@ -4260,7 +4248,7 @@
 "Holtum"
 ],
 "ort_art": "Viertel",
-"rolle": "Ruheständler"
+"rolle": "Ruheständler; Ruheständler"
 },
 "name": "Rudolf Steen"
 },
@@ -4272,7 +4260,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Hof am Waldrand; Landwirtin — hält nebenbei Bienen am Waldrand"
+"rolle": "Landwirtin — hält nebenbei Bienen am Waldrand"
 },
 "name": "Lisa-Elke Petersen-Asmussen"
 },
@@ -4284,7 +4272,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Selbstständiger Schreiner; Schreiner — hat die Werkstatt am Haus"
+"rolle": "Schreiner — hat die Werkstatt am Haus"
 },
 "name": "Karsten Ohl"
 },
@@ -4296,7 +4284,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Reitstall im Süden; Reitstallbetreiberin — kennt jeden Sandweg zu Pferd"
+"rolle": "Reitstallbetreiberin — kennt jeden Sandweg zu Pferd"
 },
 "name": "Anke-Marie Rohde"
 },
@@ -4308,7 +4296,7 @@
 "Holtum"
 ],
 "ort_art": "Organisation",
-"rolle": "Forstarbeiter bei Warnke; Forstarbeiter"
+"rolle": "Forstarbeiter"
 },
 "name": "Frerk Duncker"
 },
@@ -4332,7 +4320,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Wehrführer"
+"rolle": "Wehrführer; Wehrführer"
 },
 "name": "Ulfert Grotkopp"
 },
@@ -4368,7 +4356,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Landwirt; Landwirt — hält Angler Rotvieh und berät den Kreis bei Einsätzen in de"
+"rolle": "Landwirt — hält Angler Rotvieh und berät den Kreis bei Einsätzen in de; Landwirt"
 },
 "name": "Andreas Timmen"
 },
@@ -4407,7 +4395,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Hofnachfolgerin; Hofnachfolgerin — hält Bunte Bentheimer und übernimmt von ihren Eltern"
+"rolle": "Hofnachfolgerin — hält Bunte Bentheimer und übernimmt von ihren Eltern; Hofnachfolgerin"
 },
 "name": "Laura Kramp"
 },
@@ -4431,7 +4419,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Hof im Ring; Landwirt — hält Milchvieh"
+"rolle": "Landwirt — hält Milchvieh"
 },
 "name": "Wendel Harms"
 },
@@ -4443,7 +4431,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Käserei; Käserin — verkauft ab Hof"
+"rolle": "Käserin — verkauft ab Hof"
 },
 "name": "Hanne-Kathrin Sievers"
 },
@@ -4455,21 +4443,9 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Neffe von Andreas Timmen; Neffe — hilft auf dem Hof mit"
+"rolle": "Neffe — hilft auf dem Hof mit"
 },
 "name": "Jan-Hauke Timmen"
-},
-"LU-P-00114": {
-"art": "person",
-"f": {
-"alter": "41",
-"ort": [
-"Osterlund"
-],
-"ort_art": "Organisation",
-"rolle": "Dorfschule"
-},
-"name": "Sina Ewers"
 },
 "LU-P-00115": {
 "art": "person",
@@ -4479,7 +4455,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Bruder von Volker Meins; Schmied — ist der jüngere der beiden"
+"rolle": "Schmied — ist der jüngere der beiden"
 },
 "name": "Kord Meins"
 },
@@ -4491,7 +4467,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Hofnachfolgerin; Hofnachfolgerin — hält Bienenvölker"
+"rolle": "Hofnachfolgerin — hält Bienenvölker"
 },
 "name": "Britta-Lene Hachmann"
 },

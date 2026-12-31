@@ -6,6 +6,64 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `dcfb08c6` Merge pull request #54 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (52)
+
+> [!note]- Alle Änderungen
+> - Andreas Timmen: Ämter Landwirt; Landwirt — hält Angler Rotvieh und berät den Kreis bei Einsätzen in de → Landwirt — hält Angler Rotvieh und berät den Kreis bei Einsätzen in de; Landwirt
+> - Anke-Marie Rohde: Ämter Reitstall im Süden; Reitstallbetreiberin — kennt jeden Sandweg zu Pferd → Reitstallbetreiberin — kennt jeden Sandweg zu Pferd
+> - Ann-Kathrin Voss-Paulsen: Ämter Krankenpflegerin → erw
+> - Bastiaan Schipper: Ämter Bootsverleih am Anleger; der jede Gracht auswendig kennt → der jede Gracht auswendig kennt
+> - **entfallen:** Bernd Struve (person)
+> - Bernhard Warnke: Ämter Forstwirt → Forstwirt; Forstwirt
+> - Britta-Lene Hachmann: Ämter Hofnachfolgerin; Hofnachfolgerin — hält Bienenvölker → Hofnachfolgerin — hält Bienenvölker
+> - Detlev Sierk: Ämter hauptamtlich beim Kreis → Kreisbrandmeister; hauptamtlich beim Kreis
+> - Dieuwke de Graaf: Ämter Näherin → erw
+> - Eva-Kathrin Brandt-Sörensen: Ämter Kellnerin im Fährcafé; Kellnerin — lacht viel → Kellnerin — lacht viel
+> - Evert Vink: Ämter Marschbauer → Marschbauer; Marschbauer
+> - Fabian Jarchow: Ämter Kaufmann; Kaufmann — gehört zum harten Kern der Wehr → Kaufmann — gehört zum harten Kern der Wehr; Kaufmann
+> - Frerk Duncker: Ämter Forstarbeiter bei Warnke; Forstarbeiter → Forstarbeiter
+> - Georg Ipsen: Ämter Gerätewart → Gerätewart; Gerätewart
+> - Grietje van der Meer: Ämter Bäckerei → erw
+> - Hanne-Kathrin Sievers: Ämter Käserei; Käserin — verkauft ab Hof → Käserin — verkauft ab Hof
+> - Hanne-Marie Petersen-Cordes: Ämter Fischverarbeitung; Fischverarbeitung im Hafenviertel → Fischverarbeitung
+> - Hans-Jürgen Petersen-Nommensen: Ämter Tischlerei im Innendorf; Tischler — baut jeden Sarg selbst → Tischler — baut jeden Sarg selbst
+> - Harro Iwersen: Ämter Gerätewart → Gerätewart; Gerätewart
+> - Hartmut Cordts: Ämter Fährbetrieb → Fährbetrieb; Fährbetrieb
+> - Ihno Fedders: Ämter Wehrführer → Wehrführer; Wehrführer
+> - Jan-Hauke Timmen: Ämter Neffe von Andreas Timmen; Neffe — hilft auf dem Hof mit → Neffe — hilft auf dem Hof mit
+> - Jan-Ole Struck: Ämter Elektriker → erw
+> - Jens-Ove Andersen: Ämter Fischer → erw
+> - Jutta Lohmann: Ämter kleiner Hof; Landwirtin — hält Weidevieh auf einer Lichtung im Süden → Landwirtin — hält Weidevieh auf einer Lichtung im Süden; kleiner Hof
+> - Karin-Marie Andresen: Ämter Erzieherin → erw
+> - Karsten Ohl: Ämter Selbstständiger Schreiner; Schreiner — hat die Werkstatt am Haus → Schreiner — hat die Werkstatt am Haus
+> - Karsten-Otto Fock: Ämter Bootsbauer → erw
+> - Kevin Bendixen: Ämter Homeoffice; Softwaretester — ist der Jüngste im harten Kern der Wehr und tagsüber → Softwaretester — ist der Jüngste im harten Kern der Wehr und tagsüber; Homeoffice
+> - Kirsten-Christa Petersen-Ahlfsen: Ämter arbeitet in der Pension → erw
+> - Klaas Hoekstra: Ämter Gerätewart → Gerätewart; Gerätewart
+> - Kord Meins: Ämter Bruder von Volker Meins; Schmied — ist der jüngere der beiden → Schmied — ist der jüngere der beiden
+> - Laura Kramp: Ämter Hofnachfolgerin; Hofnachfolgerin — hält Bunte Bentheimer und übernimmt von ihren Eltern → Hofnachfolgerin — hält Bunte Bentheimer und übernimmt von ihren Eltern; Hofnachfolgerin
+> - Lena Timm: Ämter Strandverwaltung → Strandverwaltung; Strandverwaltung
+> - Lisa-Elke Petersen-Asmussen: Ämter Hof am Waldrand; Landwirtin — hält nebenbei Bienen am Waldrand → Landwirtin — hält nebenbei Bienen am Waldrand
+> - Lisa-Sara Jonker: Ämter Kindergärtnerin → erw
+> - Maike Gerdes: Ämter Sägewerk; Sägewerkerin — bedient die Bandsäge und fährt den Gabelstapler → Sägewerkerin — bedient die Bandsäge und fährt den Gabelstapler; Sägewerk
+> - Marga Rine: Ämter Bäckerin an der Langen Straße; Bäckerin — kann bei Alarm sofort schließen → Bäckerin — kann bei Alarm sofort schließen; Bäckerin an der Langen Straße
+> - Marie-Luise Cordes: Ämter Kaufmannsladen an der Langen Straße; Kauffrau — kennt jeden Kredit im Kopf → Kauffrau — kennt jeden Kredit im Kopf
+> - Marijke van Beek: Ämter Käserei → erw
+> - Martina Brandt: Ämter Segelmacherin; Segelmacherin — kennt jedes Boot → Segelmacherin — kennt jedes Boot; Segelmacherin
+> - Nina Prahl: Ämter Räucherei in Sandhörn; Räucherei; Räucherei — riecht immer ein wenig nach Buchenrauch → Räucherei in Sandhörn; Räucherei — riecht immer ein wenig nach Buchenrauch; Räucherei
+> - Peter-Ove Dircks: Ämter Landwirt im Außendorf; Landwirt im Außendorf — bringt zum Einsatz seinen Trecker mit → Landwirt im Außendorf — bringt zum Einsatz seinen Trecker mit
+> - Rainer Voigt: Ämter Landmaschinenmechaniker in Langby; Landmaschinenmechaniker → Landmaschinenmechaniker in Langby; Landmaschinenmechaniker — zwanzig Meter vom Gerätehaus entfernt
+> - Rudolf Steen: Ämter Ruheständler → Ruheständler; Ruheständler
+> - Sibbert Dethlefs: Ämter Zusteller → Zusteller; Zusteller
+> - **entfallen:** Sina Ewers (person)
+> - Tomke Nielsen: Ämter Gerätewart → Gerätewart; Gerätewart
+> - Ulfert Grotkopp: Ämter Wehrführer → Wehrführer; Wehrführer
+> - Wendel Harms: Ämter Hof im Ring; Landwirt — hält Milchvieh → Landwirt — hält Milchvieh
+> - Wilke Emcke: Ämter Landwirt → Landwirt; Landwirt
+> - Willem de Groot: Ämter Schiffszimmerer → erw
+
 ## 2026-12-31 · `a5176b8b` Merge pull request #51 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (9)
