@@ -18,7 +18,7 @@ Das Viertel, über das am wenigsten geredet wird und in dem die Leute bleiben wo
 - Was dort steht: Am Sande (N-11) ist die Prachtachse des Wiederaufbaus, 590 × 190 Meter groß, mit vier Reihen Linden, Rasenbahnen und Kieswegen
 
 ## Verbunden mit
-- [[Nesborg]] · [[Am Sande]] · [[Am Sande (Nesborg)]] · [[Sandschule (Nesborg)]] · [[Bettina Loose]] · [[Delphine Ahlmann]] · [[Ahornweg]] · [[Gartengasse]] · [[Große Bäckerstraße]] · [[Lindenweg]] · [[Ostwall]] · [[Sandgasse]]
+- [[Nesborg]] · [[Am Sande]] · [[Am Sande (Nesborg)]] · [[Sandschule (Nesborg)]] · [[Bettina Loose]] · [[Ahornweg]] · [[Gartengasse]] · [[Große Bäckerstraße]] · [[Lindenweg]] · [[Ostwall]] · [[Sandgasse]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#8 · Sandviertel]]

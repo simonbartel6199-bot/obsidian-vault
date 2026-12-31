@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Sülzviertel
 
 ## Verbunden mit
-- [[Sülzviertel]] · [[Ellen Schuback]] · [[Erik Nickelsen]]
+- [[Sülzviertel]] · [[Dr. Susanne Brandt-Lürssen]] · [[Ellen Schuback]] · [[Erik Nickelsen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Sülzviertel]]

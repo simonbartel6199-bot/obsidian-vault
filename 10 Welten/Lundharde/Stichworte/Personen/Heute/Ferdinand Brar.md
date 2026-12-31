@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Domhalbinsel
 
 ## Verbunden mit
-- [[Domhalbinsel]] · [[Anne-Charlotte Sörensen]] · [[Silvia Kraaz]]
+- [[Domhalbinsel]] · [[Anne-Charlotte Sörensen]] · [[Renate Timmermann]] · [[Silvia Kraaz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Domhalbinsel]]

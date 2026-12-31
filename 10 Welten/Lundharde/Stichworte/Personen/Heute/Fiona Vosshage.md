@@ -5,12 +5,12 @@ id: LU-P-00616
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00616"]
 alter: 34
-viertel: []
+viertel: ["[[Reetum]]"]
 organisation: []
-rolle: "Pastorin"
+rolle: "Pastorin; Pastorin an der Marienkirche"
 ort: ["[[Reetum]]"]
-ort_art: "Organisation"
-quelle: ["Gemeindebuch_der_Lundharde"]
+ort_art: "Viertel"
+quelle: ["Gemeindebuch_der_Lundharde", "Buch_der_Menschen_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Fiona Vosshage
@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Pastorin
+34 Jahre · Pastorin · Pastorin an der Marienkirche · Reetum
 
 ## Stichworte
 - jüngste leitende Geistliche im Kreis, seit drei Jahren im Amt, bekannt für kurze, alltagsnahe Predigten statt langer Auslegungen
@@ -26,7 +26,8 @@ tags: [lundharde, stichwort, person, entwurf]
 - **Kantorin Susanne Klang (44)** leitet weiterhin die Marienkantorei
 
 ## Verbunden mit
-- [[Jasper Buhrmann]] · [[Finn Isernhagen]] · [[Susanne Klang]]
+- [[Reetum]] · [[Jasper Buhrmann]] · [[Finn Isernhagen]] · [[Susanne Klang]]
 
 ## Fundstellen
 - [[Gemeindebuch_der_Lundharde#05 · Marienkirche (Reetum) und die Außenstelle Nesborg]]
+- [[Buch_der_Menschen_Reetum#Ortsweit]]

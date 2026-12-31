@@ -5,12 +5,12 @@ id: LU-P-00862
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00862"]
 alter: 45
-viertel: []
+viertel: ["[[Nesborg]]"]
 organisation: ["[[Rettungswache Nesborg]]"]
 rolle: "Wachleitung; Wachleiterin"
 ort: ["[[Nesborg]]"]
-ort_art: "Organisation"
-quelle: ["Rettungsdienst_der_Lundharde", "Stadtbuch_Nesborg", "Politisches_Netz_der_Lundharde"]
+ort_art: "Viertel"
+quelle: ["Rettungsdienst_der_Lundharde", "Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Nadine Köster
@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · Wachleitung · Wachleiterin · Rettungswache Nesborg
+45 Jahre · Wachleitung · Wachleiterin · Nesborg · Rettungswache Nesborg
 
 ## Stichworte
 - Drahtig, sehnig, läuft Marathon und redet nicht darüber
@@ -28,9 +28,10 @@ tags: [lundharde, stichwort, person, entwurf]
 - hat durchgesetzt, dass die Wache im Feuerwehrhaus bleibt, statt an den Stadtrand zu ziehen
 
 ## Verbunden mit
-- [[Rettungswache Nesborg]] · [[Sülzviertel]]
+- [[Nesborg]] · [[Rettungswache Nesborg]] · [[Sülzviertel]]
 
 ## Fundstellen
 - [[Rettungsdienst_der_Lundharde#Personal]]
 - [[Stadtbuch_Nesborg#Rettungsdienst]]
+- [[Buch_der_Menschen_Nesborg#Ortsweit]]
 - [[Politisches_Netz_der_Lundharde#Aktive Beteiligte außerhalb der Verwaltung]]

@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Marktviertel
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Dr. Insa Brand]] · [[Reetumer Ratskeller]] · [[Reetum]]
+- [[Marktviertel (Reetum)]] · [[Hasso Brix]] · [[Reetumer Ratskeller]] · [[Reetum]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Marktviertel]]

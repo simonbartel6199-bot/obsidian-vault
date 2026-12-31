@@ -25,7 +25,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Birte Ohlsen (42), Zugführerin
 
 ## Verbunden mit
-- [[Feuerwehr Reetum]]
+- [[Feuerwehr Reetum]] · [[Anton Vester]]
 
 ## Fundstellen
 - [[Feuerwehrbuch_Reetum#Zug 4]]

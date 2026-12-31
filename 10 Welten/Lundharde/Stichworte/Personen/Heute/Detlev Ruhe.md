@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Mühlenviertel
 
 ## Verbunden mit
-- [[Mühlenviertel]] · [[Merit Stüben]]
+- [[Mühlenviertel]] · [[Enno Kahl]] · [[Merit Stüben]] · [[Silke Ruhe]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Mühlenviertel]]

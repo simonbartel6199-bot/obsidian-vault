@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Er Steinmetz an der Dombauhütte unter Ohlrich, sie in der Verwaltung des Stifts
 
 ## Verbunden mit
-- [[Domhalbinsel]] · [[Bernhard Ohlrich]] · [[Kirsten-Elke Vollrath]]
+- [[Domhalbinsel]] · [[Andris Kalnins]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#14 · Menschen]]

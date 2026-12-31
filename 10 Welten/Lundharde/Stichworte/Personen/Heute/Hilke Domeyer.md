@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Mühlenviertel
 
 ## Verbunden mit
-- [[Mühlenviertel]] · [[Marktviertel (Reetum)]] · [[Reetum]] · [[Erntedank und Mahlfest]]
+- [[Mühlenviertel]] · [[Marktviertel (Reetum)]] · [[Achim Grothmann]] · [[Ruben Domeyer]] · [[Reetum]] · [[Erntedank und Mahlfest]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Mühlenviertel]]

@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Kurpark und Landzunge
 
 ## Verbunden mit
-- [[Kurpark und Landzunge]]
+- [[Kurpark und Landzunge]] · [[Merve Osman]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Kurpark und Landzunge]]

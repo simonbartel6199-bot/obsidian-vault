@@ -27,7 +27,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Domhalbinsel
 
 ## Verbunden mit
-- [[Domhalbinsel]] · [[Stintmarkt]] · [[Lundsee]]
+- [[Domhalbinsel]] · [[Britt Andresen]] · [[Stintmarkt]] · [[Lundsee]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Domhalbinsel]]

@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Domhalbinsel
 
 ## Verbunden mit
-- [[Domhalbinsel]]
+- [[Bernhard Ohlrich]] · [[Kirsten-Elke Vollrath]] · [[Liis Kalnins]] · [[Domhalbinsel]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#14 · Menschen]]

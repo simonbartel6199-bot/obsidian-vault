@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Mühlenviertel
 
 ## Verbunden mit
-- [[Mühlenviertel]]
+- [[Mühlenviertel]] · [[Hilke Domeyer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Mühlenviertel]]

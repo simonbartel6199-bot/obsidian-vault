@@ -27,7 +27,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - vom Lundsee, direkt von den Booten
 
 ## Verbunden mit
-- [[Marktviertel (Nesborg)]] · [[Nesborg]] · [[Lundsee]]
+- [[Marktviertel (Nesborg)]] · [[Ferdinand Brar]] · [[Nesborg]] · [[Lundsee]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Marktviertel]]

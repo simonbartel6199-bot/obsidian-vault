@@ -18,7 +18,7 @@ Das jüngste und dichteste Viertel, mit mehr als einem Drittel aller Einwohner
 - Was dort steht: St. Gertrud (R-26) mit dem Gemeindehaus, die Gertrudenschule (R-27), die Gesamtschule (R-28) und zwei städtische Kindergärten
 
 ## Verbunden mit
-- [[Reetum]] · [[St. Gertrud (Reetum)]] · [[Gertrudenschule (Reetum)]] · [[Osterfrühstück St. Gertrud]] · [[Aloys Terbeck]] · [[Ayse Terzi]] · [[Bogdan Ilves]] · [[Dieter Kruse]] · [[Levi Ohrt]] · [[Meike Dohrn]] · [[Milena Sass]] · [[Sanne Bendtsen]] · [[Tomasz Ostrowski]] · [[Yasmin Redlef]] · [[Gartenstraße]] · [[Gertrudgasse]] · [[Hofgasse]] · [[Kindergartenweg]] · [[Neubaugasse]] · [[Reihenstraße]] · [[Wallgasse]] · [[Zeilenweg]]
+- [[Reetum]] · [[St. Gertrud (Reetum)]] · [[Gertrudenschule (Reetum)]] · [[Osterfrühstück St. Gertrud]] · [[Aloys Terbeck]] · [[Ayse Terzi]] · [[Dieter Kruse]] · [[Levi Ohrt]] · [[Meike Dohrn]] · [[Tomasz Ostrowski]] · [[Gartenstraße]] · [[Gertrudgasse]] · [[Hofgasse]] · [[Kindergartenweg]] · [[Neubaugasse]] · [[Reihenstraße]] · [[Wallgasse]] · [[Zeilenweg]]
 
 ## Fundstellen
 - [[Stadtbuch_Reetum#10 · Nordhörn]]

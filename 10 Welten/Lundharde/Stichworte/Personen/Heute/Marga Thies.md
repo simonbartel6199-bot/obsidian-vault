@@ -23,6 +23,7 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - führte vierzig Jahre lang den Vorgängerladen und hat Antje Sierk eingearbeitet
 - Hilft jeden Vormittag zwei Stunden hinter der Kasse aus, weil sie es nicht lassen kann
+- Weiß, wer bei wem angeschrieben hat, und sagt es niemandem
 - Mühlenviertel
 
 ## Verbunden mit

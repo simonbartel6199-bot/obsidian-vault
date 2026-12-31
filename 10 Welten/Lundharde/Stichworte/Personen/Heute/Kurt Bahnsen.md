@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Mühlenviertel
 
 ## Verbunden mit
-- [[Mühlenviertel]] · [[Fahrradverleih der Stadt (Reetum)]]
+- [[Mühlenviertel]] · [[Nele Bahnsen]] · [[Fahrradverleih der Stadt (Reetum)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Mühlenviertel]]

@@ -29,20 +29,16 @@ def gebiet(p):
     return None
 
 
-verb = collections.defaultdict(set)   # „Leise Verbindungen“: wer dort im selben Satz steht
-for band in MENSCHEN:
-    sekt = {}; kap = None; leise = False; namen = collections.defaultdict(set)
-    for p in P:
-        if p["band"] == band and len(p["kopf"]) > 1: namen[p["kopf"][1]].add(p["name"])
-    for l in TXT[band]:
-        if l.startswith("## "): kap = l[3:].strip(); leise = False
-        elif l.startswith("###"): leise = "Leise Verbindungen" in l
-        elif leise and l.strip():
-            nach = collections.defaultdict(list)
-            for n in namen[kap]: nach[n.split()[-1]].append(n)
-            for s in re.split(r"(?<=[.!?])\s+", l):
-                da = {ns[0] for w, ns in nach.items() if len(ns) == 1 and re.search(r"\b" + re.escape(w) + r"\b", s)}
-                for a in da: verb[a] |= da - {a}
+verb = collections.defaultdict(set)   # Beziehungsnetz: wer mit wem in einer Zeile „A ↔ B“ oder „A → B“ steht
+KENNT = {p["name"]: p["name"] for p in P}
+KENNT.update({re.sub(r"^(Prof\. )?Dr\. |^(Pfarrer|Pastorin|Pastor) ", "", n): n for n in list(KENNT)})
+for band, zeilen in TXT.items():
+    if not band.startswith("Beziehungsnetz_"): continue
+    for l in zeilen:
+        m = re.match(r"^\| (.+?) [↔→] (.+?) \|", l)
+        if not m: continue
+        a, b = (KENNT.get(x) or KENNT.get(re.sub(r"^(Dr\.|Pfarrer|Pastorin|Pastor) | \([^)]*\)$", "", x)) for x in m.groups())
+        if a and b and a != b: verb[a].add(b); verb[b].add(a)
 
 by = collections.OrderedDict()
 for p in P: by.setdefault(p["name"], []).append(p)

@@ -21,7 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 46 Jahre · Bootsvermietung am Yachthafen · Kaiviertel
 
 ## Stichworte
-- vermietet Jollen und Ruderboote, repariert alles selbst und hat für jedes Boot einen Namen, den außer ihr niemand benutzt
+- vermietet Jollen und Ruderboote, repariert alles selbst in einem Schuppen, den sie von der Stadt mietet, und hat für jedes Boot einen Namen, den außer ihr niemand benutzt
 - Kaiviertel
 
 ## Verbunden mit

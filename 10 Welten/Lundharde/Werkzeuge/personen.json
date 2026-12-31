@@ -3782,6 +3782,216 @@
   "art": "zelle"
  },
  {
+  "name": "Hanne Wittrock",
+  "alter": 54,
+  "rolle": "Bürgermeisterin",
+  "text": "",
+  "band": "Buch_der_Menschen_Nesborg",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Nesborgs",
+   "Ortsweit"
+  ],
+  "zeile": 16,
+  "art": "tabelle"
+ },
+ {
+  "name": "Konrad Steinkamp",
+  "alter": 63,
+  "rolle": "Bischof",
+  "text": "",
+  "band": "Buch_der_Menschen_Nesborg",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Nesborgs",
+   "Ortsweit"
+  ],
+  "zeile": 17,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ansgar Kirchhoff",
+  "alter": 57,
+  "rolle": "Dompropst",
+  "text": "",
+  "band": "Buch_der_Menschen_Nesborg",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Nesborgs",
+   "Ortsweit"
+  ],
+  "zeile": 18,
+  "art": "tabelle"
+ },
+ {
+  "name": "Christine Sengbusch",
+  "alter": 44,
+  "rolle": "Domkapellmeisterin",
+  "text": "",
+  "band": "Buch_der_Menschen_Nesborg",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Nesborgs",
+   "Ortsweit"
+  ],
+  "zeile": 19,
+  "art": "tabelle"
+ },
+ {
+  "name": "Johannes Homann",
+  "alter": 58,
+  "rolle": "Pfarrer an St. Marien",
+  "text": "",
+  "band": "Buch_der_Menschen_Nesborg",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Nesborgs",
+   "Ortsweit"
+  ],
+  "zeile": 20,
+  "art": "tabelle"
+ },
+ {
+  "name": "Klemens Brockhaus",
+  "alter": 52,
+  "rolle": "Pfarrer an St. Laurentius",
+  "text": "",
+  "band": "Buch_der_Menschen_Nesborg",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Nesborgs",
+   "Ortsweit"
+  ],
+  "zeile": 21,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ludger Kleefisch",
+  "alter": 60,
+  "rolle": "Pfarrer an St. Katharinen",
+  "text": "",
+  "band": "Buch_der_Menschen_Nesborg",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Nesborgs",
+   "Ortsweit"
+  ],
+  "zeile": 22,
+  "art": "tabelle"
+ },
+ {
+  "name": "Kirsten Dircksen",
+  "alter": 47,
+  "rolle": "Wehrführerin",
+  "text": "",
+  "band": "Buch_der_Menschen_Nesborg",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Nesborgs",
+   "Ortsweit"
+  ],
+  "zeile": 23,
+  "art": "tabelle"
+ },
+ {
+  "name": "Carsten Kaltenbach",
+  "alter": 51,
+  "rolle": "Leiter des Tagdienstes",
+  "text": "",
+  "band": "Buch_der_Menschen_Nesborg",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Nesborgs",
+   "Ortsweit"
+  ],
+  "zeile": 24,
+  "art": "tabelle"
+ },
+ {
+  "name": "Nadine Köster",
+  "alter": 45,
+  "rolle": "Wachleiterin",
+  "text": "",
+  "band": "Buch_der_Menschen_Nesborg",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Nesborgs",
+   "Ortsweit"
+  ],
+  "zeile": 25,
+  "art": "tabelle"
+ },
+ {
+  "name": "Reiko Ahlborn",
+  "alter": 47,
+  "rolle": "Wachleiter",
+  "text": "",
+  "band": "Buch_der_Menschen_Nesborg",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Nesborgs",
+   "Ortsweit"
+  ],
+  "zeile": 26,
+  "art": "tabelle"
+ },
+ {
+  "name": "Cornelia Johannsen",
+  "alter": 58,
+  "rolle": "Schulleiterin der Sandschule",
+  "text": "",
+  "band": "Buch_der_Menschen_Nesborg",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Nesborgs",
+   "Ortsweit"
+  ],
+  "zeile": 27,
+  "art": "tabelle"
+ },
+ {
+  "name": "Edith Lützen",
+  "alter": 61,
+  "rolle": "Schulleiterin der Domschule",
+  "text": "",
+  "band": "Buch_der_Menschen_Nesborg",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Nesborgs",
+   "Ortsweit"
+  ],
+  "zeile": 28,
+  "art": "tabelle"
+ },
+ {
+  "name": "Sascha Clausen",
+  "alter": 48,
+  "rolle": "Schulleiter der Gemeinschaftsschule",
+  "text": "",
+  "band": "Buch_der_Menschen_Nesborg",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Nesborgs",
+   "Ortsweit"
+  ],
+  "zeile": 29,
+  "art": "tabelle"
+ },
+ {
+  "name": "Andre Behrens",
+  "alter": 51,
+  "rolle": "Schulleiter der Berufsbildenden Schule",
+  "text": "",
+  "band": "Buch_der_Menschen_Nesborg",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Nesborgs",
+   "Ortsweit"
+  ],
+  "zeile": 30,
+  "art": "tabelle"
+ },
+ {
   "name": "Bernhard Ohlrich",
   "alter": 61,
   "rolle": "Dombaumeister",
@@ -3792,7 +4002,7 @@
    "Buch der Menschen Nesborgs",
    "Domhalbinsel"
   ],
-  "zeile": 20,
+  "zeile": 38,
   "art": "prosa"
  },
  {
@@ -3806,7 +4016,7 @@
    "Buch der Menschen Nesborgs",
    "Domhalbinsel"
   ],
-  "zeile": 22,
+  "zeile": 40,
   "art": "prosa"
  },
  {
@@ -3820,13 +4030,13 @@
    "Buch der Menschen Nesborgs",
    "Domhalbinsel"
   ],
-  "zeile": 24,
+  "zeile": 42,
   "art": "prosa"
  },
  {
   "name": "Gesa Momsen",
   "alter": 52,
-  "rolle": "wohnt am Bogen",
+  "rolle": "wohnt am Stintmarkt",
   "text": "Haus in der prunkvollsten Zeile, geerbt von der Großmutter, arbeitet in Reetum bei der Kreisverwaltung und pendelt täglich. Vermietet kein Zimmer an Gäste, obwohl sie könnte, und wird deshalb von den Nachbarn für etwas seltsam gehalten.",
   "band": "Buch_der_Menschen_Nesborg",
   "abschnitt": "Domhalbinsel",
@@ -3834,7 +4044,7 @@
    "Buch der Menschen Nesborgs",
    "Domhalbinsel"
   ],
-  "zeile": 26,
+  "zeile": 44,
   "art": "prosa"
  },
  {
@@ -3848,7 +4058,7 @@
    "Buch der Menschen Nesborgs",
    "Domhalbinsel"
   ],
-  "zeile": 28,
+  "zeile": 46,
   "art": "prosa"
  },
  {
@@ -3862,7 +4072,7 @@
    "Buch der Menschen Nesborgs",
    "Domhalbinsel"
   ],
-  "zeile": 30,
+  "zeile": 48,
   "art": "prosa"
  },
  {
@@ -3876,7 +4086,7 @@
    "Buch der Menschen Nesborgs",
    "Domhalbinsel"
   ],
-  "zeile": 32,
+  "zeile": 50,
   "art": "prosa"
  },
  {
@@ -3890,7 +4100,7 @@
    "Buch der Menschen Nesborgs",
    "Domhalbinsel"
   ],
-  "zeile": 34,
+  "zeile": 52,
   "art": "prosa"
  },
  {
@@ -3904,7 +4114,7 @@
    "Buch der Menschen Nesborgs",
    "Domhalbinsel"
   ],
-  "zeile": 36,
+  "zeile": 54,
   "art": "prosa"
  },
  {
@@ -3918,7 +4128,7 @@
    "Buch der Menschen Nesborgs",
    "Domhalbinsel"
   ],
-  "zeile": 38,
+  "zeile": 56,
   "art": "prosa"
  },
  {
@@ -3932,7 +4142,7 @@
    "Buch der Menschen Nesborgs",
    "Domhalbinsel"
   ],
-  "zeile": 40,
+  "zeile": 58,
   "art": "prosa"
  },
  {
@@ -3946,7 +4156,7 @@
    "Buch der Menschen Nesborgs",
    "Domhalbinsel"
   ],
-  "zeile": 40,
+  "zeile": 58,
   "art": "text"
  },
  {
@@ -3960,7 +4170,7 @@
    "Buch der Menschen Nesborgs",
    "Domhalbinsel"
   ],
-  "zeile": 42,
+  "zeile": 60,
   "art": "text"
  },
  {
@@ -3974,7 +4184,7 @@
    "Buch der Menschen Nesborgs",
    "Marktviertel"
   ],
-  "zeile": 54,
+  "zeile": 70,
   "art": "prosa"
  },
  {
@@ -3988,7 +4198,7 @@
    "Buch der Menschen Nesborgs",
    "Marktviertel"
   ],
-  "zeile": 56,
+  "zeile": 72,
   "art": "prosa"
  },
  {
@@ -4002,7 +4212,7 @@
    "Buch der Menschen Nesborgs",
    "Marktviertel"
   ],
-  "zeile": 58,
+  "zeile": 74,
   "art": "prosa"
  },
  {
@@ -4016,7 +4226,7 @@
    "Buch der Menschen Nesborgs",
    "Marktviertel"
   ],
-  "zeile": 60,
+  "zeile": 76,
   "art": "prosa"
  },
  {
@@ -4030,7 +4240,7 @@
    "Buch der Menschen Nesborgs",
    "Marktviertel"
   ],
-  "zeile": 62,
+  "zeile": 78,
   "art": "prosa"
  },
  {
@@ -4044,7 +4254,7 @@
    "Buch der Menschen Nesborgs",
    "Marktviertel"
   ],
-  "zeile": 64,
+  "zeile": 80,
   "art": "prosa"
  },
  {
@@ -4058,7 +4268,7 @@
    "Buch der Menschen Nesborgs",
    "Marktviertel"
   ],
-  "zeile": 66,
+  "zeile": 82,
   "art": "prosa"
  },
  {
@@ -4072,7 +4282,7 @@
    "Buch der Menschen Nesborgs",
    "Marktviertel"
   ],
-  "zeile": 68,
+  "zeile": 84,
   "art": "prosa"
  },
  {
@@ -4086,7 +4296,7 @@
    "Buch der Menschen Nesborgs",
    "Marktviertel"
   ],
-  "zeile": 70,
+  "zeile": 86,
   "art": "prosa"
  },
  {
@@ -4100,7 +4310,7 @@
    "Buch der Menschen Nesborgs",
    "Marktviertel"
   ],
-  "zeile": 72,
+  "zeile": 88,
   "art": "prosa"
  },
  {
@@ -4114,7 +4324,7 @@
    "Buch der Menschen Nesborgs",
    "Marktviertel"
   ],
-  "zeile": 74,
+  "zeile": 90,
   "art": "prosa"
  },
  {
@@ -4128,7 +4338,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 86,
+  "zeile": 100,
   "art": "prosa"
  },
  {
@@ -4142,7 +4352,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 88,
+  "zeile": 102,
   "art": "prosa"
  },
  {
@@ -4156,7 +4366,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 90,
+  "zeile": 104,
   "art": "prosa"
  },
  {
@@ -4170,7 +4380,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 92,
+  "zeile": 106,
   "art": "prosa"
  },
  {
@@ -4184,7 +4394,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 94,
+  "zeile": 108,
   "art": "prosa"
  },
  {
@@ -4198,7 +4408,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 96,
+  "zeile": 110,
   "art": "prosa"
  },
  {
@@ -4212,7 +4422,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 98,
+  "zeile": 112,
   "art": "prosa"
  },
  {
@@ -4226,7 +4436,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 100,
+  "zeile": 114,
   "art": "prosa"
  },
  {
@@ -4240,7 +4450,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 102,
+  "zeile": 116,
   "art": "prosa"
  },
  {
@@ -4254,7 +4464,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 104,
+  "zeile": 118,
   "art": "prosa"
  },
  {
@@ -4268,7 +4478,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 106,
+  "zeile": 120,
   "art": "prosa"
  },
  {
@@ -4282,7 +4492,7 @@
    "Buch der Menschen Nesborgs",
    "Sülzviertel"
   ],
-  "zeile": 118,
+  "zeile": 130,
   "art": "prosa"
  },
  {
@@ -4296,7 +4506,7 @@
    "Buch der Menschen Nesborgs",
    "Sülzviertel"
   ],
-  "zeile": 120,
+  "zeile": 132,
   "art": "prosa"
  },
  {
@@ -4310,7 +4520,7 @@
    "Buch der Menschen Nesborgs",
    "Sülzviertel"
   ],
-  "zeile": 122,
+  "zeile": 134,
   "art": "prosa"
  },
  {
@@ -4324,7 +4534,7 @@
    "Buch der Menschen Nesborgs",
    "Sülzviertel"
   ],
-  "zeile": 124,
+  "zeile": 136,
   "art": "prosa"
  },
  {
@@ -4338,7 +4548,7 @@
    "Buch der Menschen Nesborgs",
    "Sülzviertel"
   ],
-  "zeile": 126,
+  "zeile": 138,
   "art": "prosa"
  },
  {
@@ -4352,7 +4562,7 @@
    "Buch der Menschen Nesborgs",
    "Sülzviertel"
   ],
-  "zeile": 128,
+  "zeile": 140,
   "art": "prosa"
  },
  {
@@ -4366,7 +4576,7 @@
    "Buch der Menschen Nesborgs",
    "Sülzviertel"
   ],
-  "zeile": 130,
+  "zeile": 142,
   "art": "prosa"
  },
  {
@@ -4380,7 +4590,7 @@
    "Buch der Menschen Nesborgs",
    "Sülzviertel"
   ],
-  "zeile": 132,
+  "zeile": 144,
   "art": "prosa"
  },
  {
@@ -4394,7 +4604,7 @@
    "Buch der Menschen Nesborgs",
    "Sülzviertel"
   ],
-  "zeile": 134,
+  "zeile": 146,
   "art": "prosa"
  },
  {
@@ -4408,7 +4618,7 @@
    "Buch der Menschen Nesborgs",
    "Sülzviertel"
   ],
-  "zeile": 136,
+  "zeile": 148,
   "art": "prosa"
  },
  {
@@ -4422,7 +4632,7 @@
    "Buch der Menschen Nesborgs",
    "Kurpark und Landzunge"
   ],
-  "zeile": 146,
+  "zeile": 156,
   "art": "prosa"
  },
  {
@@ -4436,7 +4646,7 @@
    "Buch der Menschen Nesborgs",
    "Kurpark und Landzunge"
   ],
-  "zeile": 148,
+  "zeile": 158,
   "art": "prosa"
  },
  {
@@ -4450,7 +4660,7 @@
    "Buch der Menschen Nesborgs",
    "Kurpark und Landzunge"
   ],
-  "zeile": 150,
+  "zeile": 160,
   "art": "prosa"
  },
  {
@@ -4464,7 +4674,7 @@
    "Buch der Menschen Nesborgs",
    "Kurpark und Landzunge"
   ],
-  "zeile": 152,
+  "zeile": 162,
   "art": "prosa"
  },
  {
@@ -4478,7 +4688,7 @@
    "Buch der Menschen Nesborgs",
    "Kurpark und Landzunge"
   ],
-  "zeile": 154,
+  "zeile": 164,
   "art": "prosa"
  },
  {
@@ -4492,7 +4702,7 @@
    "Buch der Menschen Nesborgs",
    "Kurpark und Landzunge"
   ],
-  "zeile": 156,
+  "zeile": 166,
   "art": "prosa"
  },
  {
@@ -4506,8 +4716,162 @@
    "Buch der Menschen Nesborgs",
    "Kurpark und Landzunge"
   ],
-  "zeile": 158,
+  "zeile": 168,
   "art": "prosa"
+ },
+ {
+  "name": "Moritz Bernstein",
+  "alter": 43,
+  "rolle": "Bürgermeister",
+  "text": "",
+  "band": "Buch_der_Menschen_Reetum",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Reetums",
+   "Ortsweit"
+  ],
+  "zeile": 16,
+  "art": "tabelle"
+ },
+ {
+  "name": "Fiona Vosshage",
+  "alter": 34,
+  "rolle": "Pastorin an der Marienkirche",
+  "text": "",
+  "band": "Buch_der_Menschen_Reetum",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Reetums",
+   "Ortsweit"
+  ],
+  "zeile": 17,
+  "art": "tabelle"
+ },
+ {
+  "name": "Annette Fahretoft",
+  "alter": 44,
+  "rolle": "Pastorin an der Nikolaikirche",
+  "text": "",
+  "band": "Buch_der_Menschen_Reetum",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Reetums",
+   "Ortsweit"
+  ],
+  "zeile": 18,
+  "art": "tabelle"
+ },
+ {
+  "name": "Theodor Pauls",
+  "alter": 55,
+  "rolle": "Pfarrer an St. Jürgen",
+  "text": "",
+  "band": "Buch_der_Menschen_Reetum",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Reetums",
+   "Ortsweit"
+  ],
+  "zeile": 19,
+  "art": "tabelle"
+ },
+ {
+  "name": "Sven-Christian Brandt",
+  "alter": 44,
+  "rolle": "Wehrführer der Freiwilligen Feuerwehr",
+  "text": "",
+  "band": "Buch_der_Menschen_Reetum",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Reetums",
+   "Ortsweit"
+  ],
+  "zeile": 20,
+  "art": "tabelle"
+ },
+ {
+  "name": "Gerhard Fahr",
+  "alter": 49,
+  "rolle": "Leiter der hauptamtlichen Wache",
+  "text": "",
+  "band": "Buch_der_Menschen_Reetum",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Reetums",
+   "Ortsweit"
+  ],
+  "zeile": 21,
+  "art": "tabelle"
+ },
+ {
+  "name": "Aike Bohnsack",
+  "alter": 47,
+  "rolle": "Wachleiterin des Rettungsdienstes",
+  "text": "",
+  "band": "Buch_der_Menschen_Reetum",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Reetums",
+   "Ortsweit"
+  ],
+  "zeile": 22,
+  "art": "tabelle"
+ },
+ {
+  "name": "Kai-Uwe Bock",
+  "alter": 45,
+  "rolle": "Wachleiter Streifendienst",
+  "text": "",
+  "band": "Buch_der_Menschen_Reetum",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Reetums",
+   "Ortsweit"
+  ],
+  "zeile": 23,
+  "art": "tabelle"
+ },
+ {
+  "name": "Marianne Madsen",
+  "alter": 54,
+  "rolle": "Schulleiterin der Gertrudenschule",
+  "text": "",
+  "band": "Buch_der_Menschen_Reetum",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Reetums",
+   "Ortsweit"
+  ],
+  "zeile": 24,
+  "art": "tabelle"
+ },
+ {
+  "name": "Angela Jensen",
+  "alter": 56,
+  "rolle": "Schulleiterin der Gesamtschule",
+  "text": "",
+  "band": "Buch_der_Menschen_Reetum",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Reetums",
+   "Ortsweit"
+  ],
+  "zeile": 25,
+  "art": "tabelle"
+ },
+ {
+  "name": "Prof. Dr. Ingrid Halland",
+  "alter": 58,
+  "rolle": "Präsidentin der Hochschule",
+  "text": "",
+  "band": "Buch_der_Menschen_Reetum",
+  "abschnitt": "Ortsweit",
+  "kopf": [
+   "Buch der Menschen Reetums",
+   "Ortsweit"
+  ],
+  "zeile": 26,
+  "art": "tabelle"
  },
  {
   "name": "Broder Fehn",
@@ -4520,7 +4884,7 @@
    "Buch der Menschen Reetums",
    "Kaiviertel"
   ],
-  "zeile": 23,
+  "zeile": 36,
   "art": "prosa"
  },
  {
@@ -4534,7 +4898,7 @@
    "Buch der Menschen Reetums",
    "Kaiviertel"
   ],
-  "zeile": 27,
+  "zeile": 40,
   "art": "prosa"
  },
  {
@@ -4548,7 +4912,7 @@
    "Buch der Menschen Reetums",
    "Kaiviertel"
   ],
-  "zeile": 29,
+  "zeile": 42,
   "art": "prosa"
  },
  {
@@ -4562,7 +4926,7 @@
    "Buch der Menschen Reetums",
    "Kaiviertel"
   ],
-  "zeile": 31,
+  "zeile": 44,
   "art": "prosa"
  },
  {
@@ -4576,7 +4940,7 @@
    "Buch der Menschen Reetums",
    "Kaiviertel"
   ],
-  "zeile": 33,
+  "zeile": 46,
   "art": "prosa"
  },
  {
@@ -4590,7 +4954,7 @@
    "Buch der Menschen Reetums",
    "Kaiviertel"
   ],
-  "zeile": 37,
+  "zeile": 50,
   "art": "prosa"
  },
  {
@@ -4604,7 +4968,7 @@
    "Buch der Menschen Reetums",
    "Kaiviertel"
   ],
-  "zeile": 39,
+  "zeile": 52,
   "art": "prosa"
  },
  {
@@ -4618,7 +4982,7 @@
    "Buch der Menschen Reetums",
    "Kaiviertel"
   ],
-  "zeile": 41,
+  "zeile": 54,
   "art": "prosa"
  },
  {
@@ -4632,7 +4996,7 @@
    "Buch der Menschen Reetums",
    "Kaiviertel"
   ],
-  "zeile": 43,
+  "zeile": 56,
   "art": "prosa"
  },
  {
@@ -4646,21 +5010,21 @@
    "Buch der Menschen Reetums",
    "Kaiviertel"
   ],
-  "zeile": 45,
+  "zeile": 58,
   "art": "prosa"
  },
  {
   "name": "Gesine Struck",
   "alter": 46,
   "rolle": "Bootsvermietung am Yachthafen",
-  "text": "vermietet Jollen und Ruderboote, repariert alles selbst und hat für jedes Boot einen Namen, den außer ihr niemand benutzt.",
+  "text": "vermietet Jollen und Ruderboote, repariert alles selbst in einem Schuppen, den sie von der Stadt mietet, und hat für jedes Boot einen Namen, den außer ihr niemand benutzt.",
   "band": "Buch_der_Menschen_Reetum",
   "abschnitt": "Kaiviertel",
   "kopf": [
    "Buch der Menschen Reetums",
    "Kaiviertel"
   ],
-  "zeile": 47,
+  "zeile": 60,
   "art": "prosa"
  },
  {
@@ -4674,7 +5038,7 @@
    "Buch der Menschen Reetums",
    "Kaiviertel"
   ],
-  "zeile": 49,
+  "zeile": 62,
   "art": "prosa"
  },
  {
@@ -4688,7 +5052,7 @@
    "Buch der Menschen Reetums",
    "Kaiviertel"
   ],
-  "zeile": 51,
+  "zeile": 64,
   "art": "prosa"
  },
  {
@@ -4702,7 +5066,7 @@
    "Buch der Menschen Reetums",
    "Marktviertel"
   ],
-  "zeile": 63,
+  "zeile": 74,
   "art": "prosa"
  },
  {
@@ -4716,7 +5080,7 @@
    "Buch der Menschen Reetums",
    "Marktviertel"
   ],
-  "zeile": 65,
+  "zeile": 76,
   "art": "prosa"
  },
  {
@@ -4730,7 +5094,7 @@
    "Buch der Menschen Reetums",
    "Marktviertel"
   ],
-  "zeile": 65,
+  "zeile": 76,
   "art": "text"
  },
  {
@@ -4744,7 +5108,7 @@
    "Buch der Menschen Reetums",
    "Marktviertel"
   ],
-  "zeile": 67,
+  "zeile": 78,
   "art": "prosa"
  },
  {
@@ -4758,7 +5122,7 @@
    "Buch der Menschen Reetums",
    "Marktviertel"
   ],
-  "zeile": 69,
+  "zeile": 80,
   "art": "prosa"
  },
  {
@@ -4772,7 +5136,7 @@
    "Buch der Menschen Reetums",
    "Marktviertel"
   ],
-  "zeile": 71,
+  "zeile": 82,
   "art": "prosa"
  },
  {
@@ -4786,7 +5150,7 @@
    "Buch der Menschen Reetums",
    "Marktviertel"
   ],
-  "zeile": 73,
+  "zeile": 84,
   "art": "prosa"
  },
  {
@@ -4800,7 +5164,7 @@
    "Buch der Menschen Reetums",
    "Marktviertel"
   ],
-  "zeile": 75,
+  "zeile": 86,
   "art": "prosa"
  },
  {
@@ -4814,7 +5178,7 @@
    "Buch der Menschen Reetums",
    "Marktviertel"
   ],
-  "zeile": 75,
+  "zeile": 86,
   "art": "text"
  },
  {
@@ -4828,7 +5192,7 @@
    "Buch der Menschen Reetums",
    "Marktviertel"
   ],
-  "zeile": 77,
+  "zeile": 88,
   "art": "prosa"
  },
  {
@@ -4842,7 +5206,7 @@
    "Buch der Menschen Reetums",
    "Marktviertel"
   ],
-  "zeile": 79,
+  "zeile": 90,
   "art": "prosa"
  },
  {
@@ -4856,7 +5220,7 @@
    "Buch der Menschen Reetums",
    "Marktviertel"
   ],
-  "zeile": 81,
+  "zeile": 92,
   "art": "prosa"
  },
  {
@@ -4871,7 +5235,7 @@
    "Marktviertel",
    "Die Stände des Wochenmarkts"
   ],
-  "zeile": 93,
+  "zeile": 100,
   "art": "zelle"
  },
  {
@@ -4886,7 +5250,7 @@
    "Marktviertel",
    "Die Stände des Wochenmarkts"
   ],
-  "zeile": 94,
+  "zeile": 101,
   "art": "zelle"
  },
  {
@@ -4901,7 +5265,7 @@
    "Marktviertel",
    "Die Stände des Wochenmarkts"
   ],
-  "zeile": 95,
+  "zeile": 102,
   "art": "zelle"
  },
  {
@@ -4916,7 +5280,7 @@
    "Marktviertel",
    "Die Stände des Wochenmarkts"
   ],
-  "zeile": 96,
+  "zeile": 103,
   "art": "zelle"
  },
  {
@@ -4931,7 +5295,7 @@
    "Marktviertel",
    "Die Stände des Wochenmarkts"
   ],
-  "zeile": 97,
+  "zeile": 104,
   "art": "zelle"
  },
  {
@@ -4946,7 +5310,7 @@
    "Marktviertel",
    "Die Stände des Wochenmarkts"
   ],
-  "zeile": 98,
+  "zeile": 105,
   "art": "zelle"
  },
  {
@@ -4961,7 +5325,7 @@
    "Marktviertel",
    "Die Stände des Wochenmarkts"
   ],
-  "zeile": 99,
+  "zeile": 106,
   "art": "zelle"
  },
  {
@@ -4976,7 +5340,7 @@
    "Marktviertel",
    "Die Stände des Wochenmarkts"
   ],
-  "zeile": 100,
+  "zeile": 107,
   "art": "zelle"
  },
  {
@@ -4991,7 +5355,7 @@
    "Marktviertel",
    "Die Stände des Wochenmarkts"
   ],
-  "zeile": 101,
+  "zeile": 108,
   "art": "zelle"
  },
  {
@@ -5006,7 +5370,7 @@
    "Marktviertel",
    "Die Stände des Wochenmarkts"
   ],
-  "zeile": 102,
+  "zeile": 109,
   "art": "zelle"
  },
  {
@@ -5021,7 +5385,7 @@
    "Marktviertel",
    "Die Stände des Wochenmarkts"
   ],
-  "zeile": 103,
+  "zeile": 110,
   "art": "zelle"
  },
  {
@@ -5036,7 +5400,7 @@
    "Marktviertel",
    "Die Stände des Wochenmarkts"
   ],
-  "zeile": 104,
+  "zeile": 111,
   "art": "zelle"
  },
  {
@@ -5051,7 +5415,7 @@
    "Marktviertel",
    "Die Stände des Wochenmarkts"
   ],
-  "zeile": 105,
+  "zeile": 112,
   "art": "zelle"
  },
  {
@@ -5066,7 +5430,7 @@
    "Marktviertel",
    "Die Stände des Wochenmarkts"
   ],
-  "zeile": 106,
+  "zeile": 113,
   "art": "zelle"
  },
  {
@@ -5080,7 +5444,7 @@
    "Buch der Menschen Reetums",
    "Speicherviertel"
   ],
-  "zeile": 116,
+  "zeile": 125,
   "art": "prosa"
  },
  {
@@ -5094,7 +5458,7 @@
    "Buch der Menschen Reetums",
    "Speicherviertel"
   ],
-  "zeile": 118,
+  "zeile": 127,
   "art": "prosa"
  },
  {
@@ -5108,7 +5472,7 @@
    "Buch der Menschen Reetums",
    "Speicherviertel"
   ],
-  "zeile": 120,
+  "zeile": 129,
   "art": "prosa"
  },
  {
@@ -5122,7 +5486,7 @@
    "Buch der Menschen Reetums",
    "Speicherviertel"
   ],
-  "zeile": 122,
+  "zeile": 131,
   "art": "prosa"
  },
  {
@@ -5136,7 +5500,7 @@
    "Buch der Menschen Reetums",
    "Speicherviertel"
   ],
-  "zeile": 124,
+  "zeile": 133,
   "art": "prosa"
  },
  {
@@ -5150,7 +5514,7 @@
    "Buch der Menschen Reetums",
    "Speicherviertel"
   ],
-  "zeile": 126,
+  "zeile": 135,
   "art": "prosa"
  },
  {
@@ -5164,7 +5528,7 @@
    "Buch der Menschen Reetums",
    "Speicherviertel"
   ],
-  "zeile": 128,
+  "zeile": 137,
   "art": "prosa"
  },
  {
@@ -5178,7 +5542,7 @@
    "Buch der Menschen Reetums",
    "Speicherviertel"
   ],
-  "zeile": 130,
+  "zeile": 139,
   "art": "prosa"
  },
  {
@@ -5192,7 +5556,7 @@
    "Buch der Menschen Reetums",
    "Speicherviertel"
   ],
-  "zeile": 132,
+  "zeile": 141,
   "art": "prosa"
  },
  {
@@ -5206,7 +5570,7 @@
    "Buch der Menschen Reetums",
    "Speicherviertel"
   ],
-  "zeile": 134,
+  "zeile": 143,
   "art": "prosa"
  },
  {
@@ -5220,7 +5584,7 @@
    "Buch der Menschen Reetums",
    "Speicherviertel"
   ],
-  "zeile": 136,
+  "zeile": 145,
   "art": "prosa"
  },
  {
@@ -5234,7 +5598,7 @@
    "Buch der Menschen Reetums",
    "Speicherviertel"
   ],
-  "zeile": 138,
+  "zeile": 147,
   "art": "prosa"
  },
  {
@@ -5248,7 +5612,7 @@
    "Buch der Menschen Reetums",
    "Speicherviertel"
   ],
-  "zeile": 140,
+  "zeile": 149,
   "art": "prosa"
  },
  {
@@ -5262,7 +5626,7 @@
    "Buch der Menschen Reetums",
    "Speicherviertel"
   ],
-  "zeile": 142,
+  "zeile": 151,
   "art": "prosa"
  },
  {
@@ -5276,7 +5640,7 @@
    "Buch der Menschen Reetums",
    "Speicherviertel"
   ],
-  "zeile": 144,
+  "zeile": 153,
   "art": "prosa"
  },
  {
@@ -5290,7 +5654,7 @@
    "Buch der Menschen Reetums",
    "Mühlenviertel"
   ],
-  "zeile": 156,
+  "zeile": 163,
   "art": "prosa"
  },
  {
@@ -5304,7 +5668,7 @@
    "Buch der Menschen Reetums",
    "Mühlenviertel"
   ],
-  "zeile": 158,
+  "zeile": 165,
   "art": "prosa"
  },
  {
@@ -5318,7 +5682,7 @@
    "Buch der Menschen Reetums",
    "Mühlenviertel"
   ],
-  "zeile": 160,
+  "zeile": 167,
   "art": "prosa"
  },
  {
@@ -5332,7 +5696,7 @@
    "Buch der Menschen Reetums",
    "Mühlenviertel"
   ],
-  "zeile": 162,
+  "zeile": 169,
   "art": "prosa"
  },
  {
@@ -5346,7 +5710,7 @@
    "Buch der Menschen Reetums",
    "Mühlenviertel"
   ],
-  "zeile": 164,
+  "zeile": 171,
   "art": "prosa"
  },
  {
@@ -5360,21 +5724,21 @@
    "Buch der Menschen Reetums",
    "Mühlenviertel"
   ],
-  "zeile": 166,
+  "zeile": 173,
   "art": "prosa"
  },
  {
   "name": "Marga Thies",
   "alter": 73,
   "rolle": "Nachbarin",
-  "text": "führte vierzig Jahre lang den Vorgängerladen und hat Antje Sierk eingearbeitet. Hilft jeden Vormittag zwei Stunden hinter der Kasse aus, weil sie es nicht lassen kann.",
+  "text": "führte vierzig Jahre lang den Vorgängerladen und hat Antje Sierk eingearbeitet. Hilft jeden Vormittag zwei Stunden hinter der Kasse aus, weil sie es nicht lassen kann. Weiß, wer bei wem angeschrieben hat, und sagt es niemandem.",
   "band": "Buch_der_Menschen_Reetum",
   "abschnitt": "Mühlenviertel",
   "kopf": [
    "Buch der Menschen Reetums",
    "Mühlenviertel"
   ],
-  "zeile": 168,
+  "zeile": 175,
   "art": "prosa"
  },
  {
@@ -5388,7 +5752,7 @@
    "Buch der Menschen Reetums",
    "Mühlenviertel"
   ],
-  "zeile": 170,
+  "zeile": 177,
   "art": "prosa"
  },
  {
@@ -5402,7 +5766,7 @@
    "Buch der Menschen Reetums",
    "Mühlenviertel"
   ],
-  "zeile": 172,
+  "zeile": 179,
   "art": "prosa"
  },
  {
@@ -5416,7 +5780,7 @@
    "Buch der Menschen Reetums",
    "Mühlenviertel"
   ],
-  "zeile": 174,
+  "zeile": 181,
   "art": "prosa"
  },
  {
@@ -5430,21 +5794,21 @@
    "Buch der Menschen Reetums",
    "Mühlenviertel"
   ],
-  "zeile": 176,
+  "zeile": 183,
   "art": "prosa"
  },
  {
   "name": "Hanne-Charlotte Ohrt",
   "alter": 42,
   "rolle": "Familie mit drei Kindern — zurückgekommen aus Hamburg",
-  "text": "Jens (44) und Hanne-Charlotte Ohrt (42), Familie mit drei Kindern — zurückgekommen aus Hamburg, als Brittas Elternhaus frei wurde.",
+  "text": "Jens (44) und Hanne-Charlotte Ohrt (42), Familie mit drei Kindern — zurückgekommen aus Hamburg, als ihr Elternhaus frei wurde.",
   "band": "Buch_der_Menschen_Reetum",
   "abschnitt": "Mühlenviertel",
   "kopf": [
    "Buch der Menschen Reetums",
    "Mühlenviertel"
   ],
-  "zeile": 178,
+  "zeile": 185,
   "art": "text"
  },
  {
@@ -5458,7 +5822,7 @@
    "Buch der Menschen Reetums",
    "Nordhörn"
   ],
-  "zeile": 192,
+  "zeile": 197,
   "art": "prosa"
  },
  {
@@ -5472,7 +5836,7 @@
    "Buch der Menschen Reetums",
    "Nordhörn"
   ],
-  "zeile": 194,
+  "zeile": 199,
   "art": "prosa"
  },
  {
@@ -5486,7 +5850,7 @@
    "Buch der Menschen Reetums",
    "Nordhörn"
   ],
-  "zeile": 196,
+  "zeile": 201,
   "art": "prosa"
  },
  {
@@ -5500,7 +5864,7 @@
    "Buch der Menschen Reetums",
    "Nordhörn"
   ],
-  "zeile": 198,
+  "zeile": 203,
   "art": "prosa"
  },
  {
@@ -5514,7 +5878,7 @@
    "Buch der Menschen Reetums",
    "Nordhörn"
   ],
-  "zeile": 200,
+  "zeile": 205,
   "art": "prosa"
  },
  {
@@ -5528,7 +5892,7 @@
    "Buch der Menschen Reetums",
    "Nordhörn"
   ],
-  "zeile": 202,
+  "zeile": 207,
   "art": "prosa"
  },
  {
@@ -5542,7 +5906,7 @@
    "Buch der Menschen Reetums",
    "Nordhörn"
   ],
-  "zeile": 204,
+  "zeile": 209,
   "art": "text"
  },
  {
@@ -5556,7 +5920,7 @@
    "Buch der Menschen Reetums",
    "Nordhörn"
   ],
-  "zeile": 206,
+  "zeile": 211,
   "art": "prosa"
  },
  {
@@ -5570,7 +5934,7 @@
    "Buch der Menschen Reetums",
    "Nordhörn"
   ],
-  "zeile": 208,
+  "zeile": 213,
   "art": "prosa"
  },
  {
@@ -5584,7 +5948,7 @@
    "Buch der Menschen Reetums",
    "Nordhörn"
   ],
-  "zeile": 210,
+  "zeile": 215,
   "art": "prosa"
  },
  {
@@ -5598,7 +5962,7 @@
    "Buch der Menschen Reetums",
    "Nordhörn"
   ],
-  "zeile": 212,
+  "zeile": 217,
   "art": "prosa"
  },
  {
@@ -5612,7 +5976,7 @@
    "Buch der Menschen Reetums",
    "Nordhörn"
   ],
-  "zeile": 214,
+  "zeile": 219,
   "art": "prosa"
  },
  {
@@ -5621,12 +5985,12 @@
   "rolle": "Wirtin der Bahnhofsgaststätte",
   "text": "seit 2003 hinter dem Tresen unter der Kassettendecke. Öffnet um halb sechs für die ersten Züge und weiß, wer regelmäßig den letzten nimmt.",
   "band": "Buch_der_Menschen_Reetum",
-  "abschnitt": "Außerhalb der Mauer",
+  "abschnitt": "Vor der Mauer",
   "kopf": [
    "Buch der Menschen Reetums",
-   "Außerhalb der Mauer"
+   "Vor der Mauer"
   ],
-  "zeile": 228,
+  "zeile": 231,
   "art": "prosa"
  },
  {
@@ -5635,12 +5999,12 @@
   "rolle": "Friedhofsgärtner",
   "text": "pflegt die Lindenalleen seit dreiunddreißig Jahren und hält das Gräberfeld von 1946 so, als lägen dort Verwandte. Er sagt, er kenne die Namen auf der Tafel auswendig, und man glaubt es ihm.",
   "band": "Buch_der_Menschen_Reetum",
-  "abschnitt": "Außerhalb der Mauer",
+  "abschnitt": "Vor der Mauer",
   "kopf": [
    "Buch der Menschen Reetums",
-   "Außerhalb der Mauer"
+   "Vor der Mauer"
   ],
-  "zeile": 230,
+  "zeile": 233,
   "art": "prosa"
  },
  {
@@ -5649,12 +6013,12 @@
   "rolle": "Metallwerkstatt im Handwerkerhof",
   "text": "arbeitet in einem Stand des Lokschuppens, baut Geländer und Beschläge nach altem Muster. Sie schmiedet für Detlev Ruhe, wenn der etwas braucht, das es nicht mehr gibt.",
   "band": "Buch_der_Menschen_Reetum",
-  "abschnitt": "Außerhalb der Mauer",
+  "abschnitt": "Vor der Mauer",
   "kopf": [
    "Buch der Menschen Reetums",
-   "Außerhalb der Mauer"
+   "Vor der Mauer"
   ],
-  "zeile": 232,
+  "zeile": 235,
   "art": "prosa"
  },
  {
@@ -5663,12 +6027,12 @@
   "rolle": "Sattler und Polsterer im Handwerkerhof",
   "text": "zwei Stände weiter, bezieht Stühle für halb Reetum neu, darunter die des Ratskellers. Kommt mit dem Lastenrad, weil sein Transporter nicht durch die Gassen passt.",
   "band": "Buch_der_Menschen_Reetum",
-  "abschnitt": "Außerhalb der Mauer",
+  "abschnitt": "Vor der Mauer",
   "kopf": [
    "Buch der Menschen Reetums",
-   "Außerhalb der Mauer"
+   "Vor der Mauer"
   ],
-  "zeile": 234,
+  "zeile": 237,
   "art": "prosa"
  },
  {
@@ -5677,12 +6041,12 @@
   "rolle": "Platzwart im Wallstadion",
   "text": "mäht, kreidet, streut und schließt ab. Er ist der Einzige, der zwischen Fußball und Leichtathletik neutral bleibt, weil er beide Anlagen pflegen muss.",
   "band": "Buch_der_Menschen_Reetum",
-  "abschnitt": "Außerhalb der Mauer",
+  "abschnitt": "Vor der Mauer",
   "kopf": [
    "Buch der Menschen Reetums",
-   "Außerhalb der Mauer"
+   "Vor der Mauer"
   ],
-  "zeile": 236,
+  "zeile": 239,
   "art": "prosa"
  },
  {
@@ -5691,26 +6055,26 @@
   "rolle": "Pflegekraft im Klinikum",
   "text": "arbeitet im Alten Hospital in der Aufnahme, im Erdgeschoss unter den Kreuzgewölben. Sie ist meistens die Erste, die ein neuer Patient sieht.",
   "band": "Buch_der_Menschen_Reetum",
-  "abschnitt": "Außerhalb der Mauer",
+  "abschnitt": "Vor der Mauer",
   "kopf": [
    "Buch der Menschen Reetums",
-   "Außerhalb der Mauer"
+   "Vor der Mauer"
   ],
-  "zeile": 238,
+  "zeile": 241,
   "art": "prosa"
  },
  {
   "name": "Erwin Kalb",
   "alter": 79,
   "rolle": "Kleingärtner",
-  "text": "Parzelle 14 seit 1979, Rekordhalter der Anlage. Baut ausschließlich alte Sorten an und verschenkt Setzlinge an alle, die neu dazu­kommen.",
+  "text": "Parzelle 14 seit 1979, Rekordhalter der Anlage. Baut ausschließlich alte Sorten an und verschenkt Setzlinge an alle, die neu dazukommen.",
   "band": "Buch_der_Menschen_Reetum",
-  "abschnitt": "Außerhalb der Mauer",
+  "abschnitt": "Vor der Mauer",
   "kopf": [
    "Buch der Menschen Reetums",
-   "Außerhalb der Mauer"
+   "Vor der Mauer"
   ],
-  "zeile": 240,
+  "zeile": 243,
   "art": "prosa"
  },
  {
@@ -5719,12 +6083,12 @@
   "rolle": "Hotelmitarbeiterin am Bahnhofsvorplatz",
   "text": "Rezeption in einem der Backsteinhotels, Frühschicht. Empfiehlt Gästen den Weg durch das Mühlenviertel statt über die Hauptstraße, weil er schöner ist.",
   "band": "Buch_der_Menschen_Reetum",
-  "abschnitt": "Außerhalb der Mauer",
+  "abschnitt": "Vor der Mauer",
   "kopf": [
    "Buch der Menschen Reetums",
-   "Außerhalb der Mauer"
+   "Vor der Mauer"
   ],
-  "zeile": 242,
+  "zeile": 245,
   "art": "prosa"
  },
  {
@@ -5733,12 +6097,12 @@
   "rolle": "Kioskbetreiber am Bahnhofsvorplatz",
   "text": "verkauft Zeitungen, Tabak und Fahrkarten und hält dänische Blätter vorrätig, weil Ole-Heinz Lassen sie sonst nirgends bekäme.",
   "band": "Buch_der_Menschen_Reetum",
-  "abschnitt": "Außerhalb der Mauer",
+  "abschnitt": "Vor der Mauer",
   "kopf": [
    "Buch der Menschen Reetums",
-   "Außerhalb der Mauer"
+   "Vor der Mauer"
   ],
-  "zeile": 244,
+  "zeile": 247,
   "art": "prosa"
  },
  {
@@ -15503,10 +15867,10 @@
   "abschnitt": "Die dänische Gemeinschaft",
   "kopf": [
    "Gesellschaftsstruktur Reetums",
-   "4 · Konfession und Herkunft",
+   "4 · Herkunft und Zugehörigkeit",
    "Die dänische Gemeinschaft"
   ],
-  "zeile": 220,
+  "zeile": 237,
   "art": "text"
  },
  {

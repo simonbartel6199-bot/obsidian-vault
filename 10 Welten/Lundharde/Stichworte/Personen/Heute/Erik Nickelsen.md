@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Sülzviertel
 
 ## Verbunden mit
-- [[Sülzviertel]] · [[Ellen Schuback]] · [[Rolf-Werner Steenbock]]
+- [[Sülzviertel]] · [[Rolf-Werner Steenbock]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Sülzviertel]]

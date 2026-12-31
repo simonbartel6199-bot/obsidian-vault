@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Marktviertel
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Reetum]] · [[Dr. Elke Steenkamp]]
+- [[Marktviertel (Reetum)]] · [[Dr. Elke Steenkamp]] · [[Reetum]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Marktviertel]]

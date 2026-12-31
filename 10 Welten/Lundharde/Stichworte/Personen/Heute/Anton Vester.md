@@ -25,7 +25,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Anton Vester (48), Gruppenführer mit Zugführerqualifikation
 
 ## Verbunden mit
-- [[Feuerwehr Reetum]]
+- [[Feuerwehr Reetum]] · [[Birte Ohlsen]]
 
 ## Fundstellen
 - [[Feuerwehrbuch_Reetum#Abteilung 2]]

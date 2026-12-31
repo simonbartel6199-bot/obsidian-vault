@@ -5,12 +5,12 @@ id: LU-P-00867
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00867"]
 alter: 47
-viertel: []
+viertel: ["[[Reetum]]"]
 organisation: ["[[Rettungswache Reetum]]"]
-rolle: "Wachleiterin"
+rolle: "Wachleiterin; Wachleiterin des Rettungsdienstes"
 ort: ["[[Reetum]]"]
-ort_art: "Organisation"
-quelle: ["Rettungsdienst_der_Lundharde", "Stadtbuch_Reetum"]
+ort_art: "Viertel"
+quelle: ["Rettungsdienst_der_Lundharde", "Stadtbuch_Reetum", "Buch_der_Menschen_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Aike Bohnsack
@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Wachleiterin · Rettungswache Reetum
+47 Jahre · Wachleiterin · Wachleiterin des Rettungsdienstes · Reetum · Rettungswache Reetum
 
 ## Stichworte
 - Mittelgroß, kräftig, dunkelblondes Haar zum Zopf
@@ -27,8 +27,9 @@ tags: [lundharde, stichwort, person, entwurf]
 - fährt selbst noch Schichten, weil sie sonst „das Gefühl für die Lage verliert“
 
 ## Verbunden mit
-- [[Rettungswache Reetum]]
+- [[Reetum]] · [[Rettungswache Reetum]]
 
 ## Fundstellen
 - [[Rettungsdienst_der_Lundharde#Personal]]
 - [[Stadtbuch_Reetum#Rettungsdienst und Wasserrettung]]
+- [[Buch_der_Menschen_Reetum#Ortsweit]]

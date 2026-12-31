@@ -5,12 +5,12 @@ id: LU-P-00608
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00608"]
 alter: 60
-viertel: []
+viertel: ["[[Nesborg]]"]
 organisation: ["[[Bistum Nesborg]]"]
 rolle: "Pfarrer; Pfarrer an St"
 ort: ["[[Nesborg]]"]
-ort_art: "Organisation"
-quelle: ["Gemeindebuch_der_Lundharde", "Stadtbuch_Nesborg"]
+ort_art: "Viertel"
+quelle: ["Gemeindebuch_der_Lundharde", "Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ludger Kleefisch
@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-60 Jahre · Pfarrer · Pfarrer an St. Katharinen · Bistum Nesborg
+60 Jahre · Pfarrer · Pfarrer an St. Katharinen · Nesborg · Bistum Nesborg
 
 ## Stichworte
 - schlichteste der drei
@@ -26,8 +26,9 @@ tags: [lundharde, stichwort, person, entwurf]
 - kennt jeden Handwerksbetrieb im Viertel und tauft in dritter Generation
 
 ## Verbunden mit
-- [[Bistum Nesborg]] · [[St. Katharinen (Nesborg)]] · [[Adelheid Wilming]] · [[Winfried Kortmann]]
+- [[Nesborg]] · [[Bistum Nesborg]] · [[St. Katharinen (Nesborg)]] · [[Adelheid Wilming]] · [[Winfried Kortmann]]
 
 ## Fundstellen
 - [[Gemeindebuch_der_Lundharde#St. Katharinen]]
 - [[Stadtbuch_Nesborg#Bistum und Stift]]
+- [[Buch_der_Menschen_Nesborg#Ortsweit]]

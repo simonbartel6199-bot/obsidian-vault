@@ -27,7 +27,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Marktviertel
 
 ## Verbunden mit
-- [[Marktviertel (Nesborg)]] · [[Hannes Pahl]] · [[Nesborg]]
+- [[Marktviertel (Nesborg)]] · [[Hannes Pahl]] · [[Jonte Skov]] · [[Nesborg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Marktviertel]]

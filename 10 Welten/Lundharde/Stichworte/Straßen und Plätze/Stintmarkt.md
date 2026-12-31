@@ -17,7 +17,7 @@ Stintmarkt — Uferstraße, einmal rund um die Halbinsel, zum See und zum Kanal,
 ## Stichworte
 
 ## Verbunden mit
-- [[Domhalbinsel]] · [[Nesborg]] · [[Uferstraße]] · [[Jan-Otto Andresen]]
+- [[Domhalbinsel]] · [[Nesborg]] · [[Uferstraße]] · [[Gesa Momsen]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#6 · Domhalbinsel]]

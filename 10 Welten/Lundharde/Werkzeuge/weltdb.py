@@ -4063,7 +4063,7 @@ def netze_lesen(aliase, dinge):
         return None
     out = {"verbindung": [], "spitzname": [], "gag": [], "ortsalias": []}
     dateien = [os.path.join(ERZ, "Privates_Netz_Lundharde.md"), os.path.join(ERZ, "Privates_Netz_Lundharde_Umfeld.md")] + \
-              sorted(glob.glob(os.path.join(B, "Oertliches_Netz_*.md")))
+              sorted(glob.glob(os.path.join(B, "Oertliches_Netz_*.md")) + glob.glob(os.path.join(B, "Beziehungsnetz_*.md")))
     for datei in dateien:
         band = os.path.basename(datei)[:-3]; eigner = None; kopf = ""
         for z in _lies(datei).split("\n"):

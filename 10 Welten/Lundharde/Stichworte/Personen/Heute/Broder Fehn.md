@@ -27,7 +27,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Kaiviertel
 
 ## Verbunden mit
-- [[Kaiviertel]] · [[Gesine Struck]] · [[Kalle Diercks]] · [[Sonja Berg]] · [[Reetum]] · [[Jörn Kalfack]]
+- [[Kaiviertel]] · [[Gesine Struck]] · [[Insa Luv]] · [[Kalle Diercks]] · [[Reetum]] · [[Jörn Kalfack]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Kaiviertel]]

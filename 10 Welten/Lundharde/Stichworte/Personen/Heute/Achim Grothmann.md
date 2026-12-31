@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Marktviertel
 
 ## Verbunden mit
-- [[Marktviertel (Nesborg)]] · [[Werner Kaminski]] · [[Nesborg]] · [[Mühlenviertel]] · [[Reetum]]
+- [[Marktviertel (Nesborg)]] · [[Hilke Domeyer]] · [[Werner Kaminski]] · [[Nesborg]] · [[Mühlenviertel]] · [[Reetum]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Marktviertel]]

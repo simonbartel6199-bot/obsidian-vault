@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Speicherviertel
 
 ## Verbunden mit
-- [[Speicherviertel]] · [[Arne Vollmer]] · [[Doris Kuhlmann]] · [[Thies Bargmann]]
+- [[Speicherviertel]] · [[Thies Bargmann]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Speicherviertel]]

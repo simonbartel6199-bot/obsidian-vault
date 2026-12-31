@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Gesellschaftsstruktur Nesborgs
 
-Ausgelagertes Buch zum *Stadtbuch Nesborg*.
+**Zweck:** die Zahlen zur Bevölkerung von Nesborg, wer wo wohnt, wovon man lebt und wer kommt und geht. Alle Angaben gelten für das Weltjahr 2026. Die einzelnen Leute stehen im [[Buch_der_Menschen_Nesborg|Buch der Menschen Nesborg]], Betriebe und Branchen in der [[Wirtschaft_der_Lundharde|Wirtschaft der Lundharde]].
 
 ---
 
@@ -32,6 +32,7 @@ Median **42 Jahre** — drei Jahre älter als Reetum. Der Grund ist strukturell:
 | 18 bis 29 | 11 % | 3.300 |
 | 30 bis 64 | 47 % | 14.100 |
 | 65 und älter | 27 % | 8.100 |
+| **Summe** | **100 %** | **30.000** |
 
 Der Anteil der über 65-Jährigen ist der **höchste im Kreis** — verstärkt durch Zuzug in eine Kurstadt.
 
@@ -66,6 +67,18 @@ Rund **14.000 Erwerbstätige**, aber nur **12.600 Arbeitsplätze** in der Stadt.
 
 Rund **180.000 Übernachtungen im Jahr**, im Sommer bis zu **3.000 Gäste gleichzeitig** — ein Zehntel der Einwohnerzahl. Die Stadt versorgt damit faktisch zwei Bevölkerungen.
 
+### Zieht mit
+
+| Zahl | Steht auch in |
+|---|---|
+| Einwohner der Stadt | Zahlenregister, Stadtbuch Nesborg 1, Kreisbuch, Landbuch |
+| Einwohner und Median je Viertel | Stadtbuch Nesborg 3, Buch der Menschen Nesborg (Median) |
+| Haushalte 14.600 | Stadtbuch Nesborg 16, Politisches Netz (Anteil der Ferienwohnungen) |
+| Arbeitsplätze 12.600, Pendler | Stadtbuch Nesborg 13 |
+| Übernachtungen 180.000 | Stadtbuch Nesborg 13 |
+| Beschäftigte von Wehr und Rettungsdienst | Zahlenregister, Feuerwehrbuch Nesborg, Rettungsdienst |
+| Durchschnittsmiete | Stadtbuch Nesborg |
+
 ---
 
 ## 2 · Wer wo wohnt
@@ -76,7 +89,7 @@ Die Häuser gehören fast alle denen, die darin wohnen. Zwei Gruppen leben neben
 
 Median 52 Jahre, die älteste Bevölkerung Nesborgs, aber keine reine Rentnersiedlung — die Enkelgeneration kommt zurück, wenn ein Haus frei wird. In den Höfen stehen Kinderfahrräder neben Rollatoren.
 
-**Die Besonderheit:** Man wohnt in einem Viertel, durch das täglich Fremde gehen. An Sonntagen ist auf der Halbinsel mehr los als werktags. Die meisten haben sich daran gewöhnt; einige grüßen Fremde grundsätzlich, andere grundsätzlich nicht.
+Man wohnt in einem Viertel, durch das täglich Fremde gehen. An Sonntagen ist auf der Halbinsel mehr los als werktags. Die meisten haben sich daran gewöhnt; einige grüßen Fremde grundsätzlich, andere grundsätzlich nicht.
 
 ### Marktviertel
 
@@ -137,16 +150,21 @@ Nesborg hat **12.600 Arbeitsplätze** — 8.700 weniger als Reetum bei nur 10.00
 | Kultur | 2 % |
 | Landwirtschaft und Fischerei | 2 % |
 | **Industrie** | **0 %** |
+| **Summe** | **100 %** |
 
-**Der Unterschied zu Reetum liegt in zwei Zahlen.** Gastgewerbe und Kur machen hier 18 Prozent aus statt 11 — das ist der Kurbetrieb. Und Handwerk und Bau kommen auf 20 statt 15 Prozent, weil das Sülzviertel der einzige Teil des Kreises ist, in dem noch produziert wird.
+**Der Unterschied zu Reetum liegt in zwei Zahlen.** Gastgewerbe und Kur machen hier 18 Prozent aus statt 11 — das ist der Kurbetrieb. Und Handwerk und Bau kommen auf 20 statt 15 Prozent, weil das Sülzviertel der einzige Teil der Stadt ist, in dem noch produziert wird.
 
 ### Die Saison
 
 Von **Mai bis September** arbeiten rund **700 Menschen mehr** in der Stadt als im Winter: Gastronomie, Hotels, Läden, Kurbetrieb. Ein Teil davon sind Studierende aus Reetum, ein Teil Saisonkräfte von auswärts, die in Personalwohnungen im Marktviertel untergebracht sind.
 
+### Was daraus folgt
+
+Die Stadt hängt am Sommer. Bleiben die Gäste weg, trifft es zuerst Hotels und Läden und danach die Handwerker, die von der Pflege der alten Häuser leben. Einen großen privaten Betrieb, der das auffangen könnte, gibt es nicht. Wer ganzjährig und fest angestellt arbeiten will, geht zur Stadt, zum Stift oder pendelt.
+
 ---
 
-## 4 · Konfession und Herkunft
+## 4 · Herkunft und Zugehörigkeit
 
 ### Die Konfessionen
 
@@ -159,8 +177,9 @@ Nesborg ist Bischofssitz; alle vier Kirchen sind katholisch.
 | evangelisch | 400 | 1,3 % |
 | keiner Gemeinde zugehörig | 11.500 | 38 % |
 | übrige | 600 | 2 % |
+| **Summe** | **30.000** | **100 %** |
 
-**Die evangelische Gemeinde ist winzig** — 400 Menschen in einer Stadt von 30.000. Der Grund liegt in der Geschichte: Das Stift blieb katholisch, bis 1867 wurde hier keine evangelische Kirche gebaut, und danach war der Bedarf zu klein. Sie hat bis heute kein eigenes Gebäude, sondern einen **Gemeindesaal im Sülzviertel**; der Pastor kommt aus Reetum und hält jeden Sonntag Gottesdienst.
+**Die evangelische Gemeinde ist winzig** — 400 Menschen in einer Stadt von 30.000. Der Grund liegt in der Geschichte: Das Stift blieb katholisch, bis 1867 wurde hier keine evangelische Kirche gebaut, und danach war der Bedarf zu klein. Sie hat bis heute kein eigenes Gebäude, sondern einen **Gemeindesaal im Sülzviertel**; Pastorin Fiona Vosshage kommt aus Reetum und hält jeden Sonntag Gottesdienst.
 
 **Die Freikirche ist größer als sie** — rund 500 Mitglieder, gegründet in den Siebzigern, seit 1989 in einer umgebauten Werkstatthalle im Sülzviertel. Sonntagsgottesdienst mit Band, Jugendarbeit, Hauskreise. Sie ist der einzige Ort in Nesborg, an dem Kirchenleben stattfindet, das nichts mit dem Dom zu tun hat.
 
@@ -174,8 +193,17 @@ Rund **2.400 Einwohner** mit Zuwanderungsgeschichte, acht Prozent.
 | Baltikum | 400 |
 | Schweden und Norwegen | 300 |
 | übrige | 1.000 |
+| **Summe** | **2.400** |
 
 Weniger über die Fähren als in Reetum, weil Nesborg keinen Fernverkehr hat.
+
+### Die dänische Gemeinschaft
+
+Die Dänen waren vor allen anderen da: Siedler aus Dänemark setzten im frühen 12. Jahrhundert über den See und bauten die Lundburg. Ein Teil von ihnen blieb, als das Bistum kam. Heute haben rund 700 Nesborger dänische Wurzeln. Im Rat sitzt die Dänische Liste mit sieben Mandaten, die Buchhandlung am Markt führt eine dänische Abteilung, und zweimal in der Woche gibt es eine Domführung auf Dänisch.
+
+### Die baltischen Familien
+
+Rund 400 Menschen stammen aus dem Baltikum. Viele kamen für die Arbeit, auf Baustellen, in Handwerksbetrieben oder an der Dombauhütte. Manche wohnen in zweiter Generation hier, andere zur Untermiete im Sülzviertel und schicken einen Teil des Lohns nach Hause.
 
 ### Die Zugezogenen aus dem Bundesgebiet
 
@@ -200,6 +228,8 @@ Durchschnittsmiete **9,80 € je Quadratmeter**, spürbar unter Reetums 11,20. D
 
 **Die Halbinsel ist teurer als alles in Reetum**, das Sülzviertel günstiger als jedes Reetumer Viertel. Zwischen beiden liegt der Faktor zwei — innerhalb einer Stadt von zwei Kilometern Durchmesser.
 
+Eigentum überwiegt auf der Halbinsel, im Sülzviertel gehört vielen Handwerkern das Vorderhaus samt Werkstatt. Im Marktviertel leben viele zur Miete, manche zur Untermiete oder in einer Personalwohnung.
+
 ### Warum gebaut werden kann
 
 Anders als Reetum hat Nesborg Platz: östlich der Stadt liegt die Marsch, und die Gemeindefläche reicht weit. In den letzten zwanzig Jahren sind an der **Landstraße** rund **vierhundert Wohnungen** entstanden — neu, unauffällig und außerhalb der historischen Stadt. Genau deshalb wollen viele nicht dorthin.
@@ -210,7 +240,7 @@ Rund **900 Wohnungen sind Ferienwohnungen**, gut sechs Prozent des Bestands. **A
 
 ### Der Zielkonflikt
 
-**Die Stadt lebt vom Kurbetrieb und leidet unter ihm.** Eine Beschränkung der Ferienvermietung wäre rechtlich möglich, träfe aber genau die Eigentümer, die den Erhalt der denkmalgeschützten Häuser bezahlen.
+**Konflikt:** Die Stadt lebt vom Kurbetrieb und leidet unter ihm. Eine Beschränkung der Ferienvermietung wäre rechtlich möglich, träfe aber genau die Eigentümer, die den Erhalt der denkmalgeschützten Häuser bezahlen.
 
 **Dr. Susanne Brandt-Lürssen** von der Denkmalpflege und **Ole Behrmann** vom Kurbetrieb stehen dabei ausnahmsweise auf derselben Seite.
 

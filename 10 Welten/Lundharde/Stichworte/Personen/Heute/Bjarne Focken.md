@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Sülzviertel
 
 ## Verbunden mit
-- [[Sülzviertel]]
+- [[Sülzviertel]] · [[Katrin Focken]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Sülzviertel]]

@@ -22,12 +22,12 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - Parzelle 14 seit 1979, Rekordhalter der Anlage
-- Baut ausschließlich alte Sorten an und verschenkt Setzlinge an alle, die neu dazu­kommen
+- Baut ausschließlich alte Sorten an und verschenkt Setzlinge an alle, die neu dazukommen
 - vor der Mauer
 
 ## Verbunden mit
 - [[Reetum]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Reetum#Außerhalb der Mauer]]
+- [[Buch_der_Menschen_Reetum#Vor der Mauer]]
 - [[Stadtbuch_Reetum#15 · Menschen]]

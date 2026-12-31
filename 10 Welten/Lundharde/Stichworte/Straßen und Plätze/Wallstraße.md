@@ -17,7 +17,7 @@ Wallstraße — Verbindungsstraße, im Bogen um das ganze Viertel, benannt nach 
 ## Stichworte
 
 ## Verbunden mit
-- [[Sülzviertel]] · [[Nesborg]] · [[Mareike Ubben]]
+- [[Sülzviertel]] · [[Nesborg]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#9 · Sülzviertel]]

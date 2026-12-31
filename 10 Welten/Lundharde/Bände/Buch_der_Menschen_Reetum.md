@@ -3,14 +3,27 @@ dokumentart: kanon
 ---
 # Buch der Menschen Reetums
 
-Ausgelagertes Buch zum *Stadtbuch Reetum*.
+**Zweck:** die Leute, die man in Reetum aus dem Alltag kennt, nach Vierteln. Altersangaben zum Weltjahr 2026. Wer mit wem zu tun hat, steht im [[Beziehungsnetz_Reetum|Beziehungsnetz Reetum]], wer einem Verein vorsitzt, im [[Vereinsbuch_der_Lundharde|Vereinsbuch]].
 
-> **Abgrenzung:** Hier steht kein Institutionen-Personal — wer eine Amtsbezeichnung, ein Aktenzeichen oder einen
-> Vorstandstitel bräuchte, gehört ins Stadtbuch oder ins Vereinsbuch. Hier zählt nur der Alltag. Jede Person ist an einem bereits beschriebenen Ort verankert,
-> das Alter folgt dem Median des jeweiligen Viertels.
->
-> **Ausnahme:** Ämter dürfen hier stehen, wenn sie nicht zu weit oben sitzen, eine kleine Einrichtung führen oder es organisch Sinn ergibt — eine Pastorin, ein
-> Hausmeister, ein Hafenmeister gehören zum Alltag eines Viertels.
+---
+
+## Ortsweit
+
+Diese Leute stehen für die ganze Stadt. Was sie ausmacht, steht im [[Stadtbuch_Reetum|Stadtbuch Reetum]].
+
+| Name | Alter | Rolle |
+|---|---|---|
+| Moritz Bernstein | 43 | Bürgermeister |
+| Fiona Vosshage | 34 | Pastorin an der Marienkirche |
+| Annette Fahretoft | 44 | Pastorin an der Nikolaikirche |
+| Theodor Pauls | 55 | Pfarrer an St. Jürgen |
+| Sven-Christian Brandt | 44 | Wehrführer der Freiwilligen Feuerwehr |
+| Gerhard Fahr | 49 | Leiter der hauptamtlichen Wache |
+| Aike Bohnsack | 47 | Wachleiterin des Rettungsdienstes |
+| Kai-Uwe Bock | 45 | Wachleiter Streifendienst |
+| Marianne Madsen | 54 | Schulleiterin der Gertrudenschule |
+| Angela Jensen | 56 | Schulleiterin der Gesamtschule |
+| Prof. Dr. Ingrid Halland | 58 | Präsidentin der Hochschule |
 
 ---
 
@@ -18,7 +31,7 @@ Ausgelagertes Buch zum *Stadtbuch Reetum*.
 
 *Median 31 Jahre · jung und in ständiger Bewegung*
 
-*Die Benannten sind älter als der Viertelmedian — hier stehen die, die im Viertel eine Rolle haben: Hafenmeister, Fischer, Ladeninhaber. Die rund 900 Studierenden, die den Median drücken, wohnen in den Speicherwohnungen und tauchen hier nur auf, wo sie arbeiten.*
+*In den Speicherwohnungen leben viele der rund 900 Studierenden der Stadt und drücken den Median.*
 
 **Broder Fehn (59), Hafenmeister des Yachthafens** — sitzt seit 1998 in der Hafenmeisterei am Kopf des Beckens, einem Häuschen mit Fenstern nach drei Seiten. Er vergibt die Liegeplätze, führt das Buch über jedes Boot, das kommt und geht, und hat den Schlüssel zu allem; wer nach Reetum segelt, meldet sich bei ihm. Er ist der Erste, der merkt, wenn auf dem Wasser etwas nicht stimmt — noch vor der DRK-Wasserrettung, deren Station zwanzig Meter weiter steht.
 
@@ -32,7 +45,7 @@ Ausgelagertes Buch zum *Stadtbuch Reetum*.
 
 **Merle Tammsaar (24), Studentin der Meeresbiologie** — wohnt mit drei anderen in einer Speicherwohnung und jobbt bei Ellen Voss. Ihre Großeltern kamen aus Estland über die Fähre.
 
-*Kleine Geschäfte ohne eigene Personen: Bäckerei am Hafen, die um vier aufmacht, weil Fischer und Kaischauer früh anfangen und die Läden der Promenade beliefert werden; dazu ein Kiosk.*
+*Außerdem im Viertel: die Bäckerei am Hafen, die um vier aufmacht, weil Fischer und Kaischauer früh anfangen und die Läden der Promenade beliefert werden, und ein Kiosk.*
 
 **Frauke Ohlsen (62), Souvenirladen** — führt ihn mit ihrer Schwester, die einen zweiten in Nesborg hat, und einem dritten in Bakendorp. Drei Häuser, eine Familie, kein Firmenschild.
 
@@ -44,15 +57,13 @@ Ausgelagertes Buch zum *Stadtbuch Reetum*.
 
 **Ole-Heinz Lassen (71), pensionierter Fährkapitän** — Däne, sitzt jeden Morgen auf derselben Bank an der Promenade und liest Zeitung. Wer sich dazusetzt, bekommt Geschichten, die alle wahr sein könnten.
 
-**Gesine Struck (46), Bootsvermietung am Yachthafen** — vermietet Jollen und Ruderboote, repariert alles selbst und hat für jedes Boot einen Namen, den außer ihr niemand benutzt.
+**Gesine Struck (46), Bootsvermietung am Yachthafen** — vermietet Jollen und Ruderboote, repariert alles selbst in einem Schuppen, den sie von der Stadt mietet, und hat für jedes Boot einen Namen, den außer ihr niemand benutzt.
 
 **Jara Dirks (21), Studentin der Ozeanografie** — bedient abends bei Klaus-Hauke Lorenzen und hat sich angewöhnt, den Gästen zu erklären, warum es so viel Essen gibt. Wohnt zu fünft in einer Speicherwohnung.
 
 **Theo Martens (23), Student der Meeresbiologie** — steht dreimal pro Woche ab vier Uhr in der Bäckerei am Hafen, weil die Frühschicht sich mit den Vorlesungen verträgt. Schläft dafür nachmittags.
 
-### Leise Verbindungen
-
-Diercks liefert an Berg und hat einen der vier Plätze bei Fehn. Tammsaar arbeitet bei Voss. Suhr und Reimers arbeiten am selben Kai. Lassen kennt Lorenzen von der Fähre. Struck mietet ihren Schuppen von der Stadt, die Stege aber bekommt sie über Fehn. Insa Luv vom Segelclub verhandelt mit Fehn jedes Jahr über die Regattaliegeplätze.
+*Verbindungen dieses Teilgebiets: [[Beziehungsnetz_Reetum|Beziehungsnetz Reetum]], Abschnitt „Kaiviertel“.*
 
 ---
 
@@ -80,10 +91,6 @@ Diercks liefert an Berg und hat einen der vier Plätze bei Fehn. Tammsaar arbeit
 
 **Levi Ohrt (17), Schüler** — wohnt bei seiner Mutter über der Apotheke, fährt jeden Morgen nach Nordhörn zur Gesamtschule und sitzt nachmittags mit dem Skateboard am Reetbrunnen, obwohl es dort verboten ist.
 
-### Leise Verbindungen
-
-Kell bezieht seine Bohnen über Terhovens Bruder. Otten liefert an den Buchclub. Petersen hört im Ratskeller, was Brand am nächsten Tag schon weiß. Söth kauft ihre Tees bei Grewe. Ravn schickt Gäste zu Kell, wenn sie warten müssen.
-
 ### Die Stände des Wochenmarkts
 
 **Mittwochs und samstags, 7 bis 13 Uhr**, auf dem Markt. Vierzehn Stände; die Erzeugerstände gehören überwiegend Höfen, die **näher an Nesborg** liegen — man verkauft dort, wo man nicht wohnt.
@@ -106,6 +113,8 @@ Kell bezieht seine Bohnen über Terhovens Bruder. Otten liefert an den Buchclub.
 | **Kräuter und Tee** | Apothekergarten hinter der Ratsapotheke | Dagmar Busse (58) — getrocknete Kräuter, Teemischungen, Salben aus dem Überschuss |
 
 **Zwei Betriebe stehen auf beiden Märkten:** Bargenhof mit Gemüse und Heidkate mit Honig. Bei Eilts fährt sie nach Reetum, er nach Nesborg — die Markttage schlagen sich nicht.
+
+*Verbindungen dieses Teilgebiets: [[Beziehungsnetz_Reetum|Beziehungsnetz Reetum]], Abschnitt „Marktviertel“.*
 
 ---
 
@@ -143,9 +152,7 @@ Kell bezieht seine Bohnen über Terhovens Bruder. Otten liefert an den Buchclub.
 
 **Vincent Kellermann (24), Student der Meeresbiologie** — bedient im Ladehof, wenn die Tische draußen stehen. Im Winter arbeitet er nicht, sondern schreibt.
 
-### Leise Verbindungen
-
-Vollmer ruft Bargmann, wenn die Winde klemmt — und wenn Bargmann nicht weiterweiß, ruft er Struve. Kroll wohnt über Rickmers und isst bei Barg. Blatt kennt Lange über den Buchclub. Kuhlmann versorgt mittags die Handwerker, die bei Struve arbeiten. Rullkötter leiht sich ihre Prüfungsliteratur bei Blatt.
+*Verbindungen dieses Teilgebiets: [[Beziehungsnetz_Reetum|Beziehungsnetz Reetum]], Abschnitt „Speicherviertel“.*
 
 ---
 
@@ -165,7 +172,7 @@ Vollmer ruft Bargmann, wenn die Winde klemmt — und wenn Bargmann nicht weiterw
 
 **Antje Sierk (47), Nahversorgerin** — hat den Laden 2009 übernommen, als er schließen sollte, und ihn seither zweimal vergrößert: Obst, Gemüse, Milch, Konserven, Brot, Zeitungen, zwei Angestellte. Sie fährt zweimal die Woche selbst aus zu den Älteren im Viertel, die nicht mehr kommen können — das steht in keinem Geschäftsmodell und rechnet sich nicht, aber sie hat es von Anfang an so gemacht.
 
-**Marga Thies (73), Nachbarin** — führte vierzig Jahre lang den Vorgängerladen und hat Antje Sierk eingearbeitet. Hilft jeden Vormittag zwei Stunden hinter der Kasse aus, weil sie es nicht lassen kann.
+**Marga Thies (73), Nachbarin** — führte vierzig Jahre lang den Vorgängerladen und hat Antje Sierk eingearbeitet. Hilft jeden Vormittag zwei Stunden hinter der Kasse aus, weil sie es nicht lassen kann. Weiß, wer bei wem angeschrieben hat, und sagt es niemandem.
 
 **Detlev Ruhe (55), Tischler** — Werkstatt im Hof hinter seinem Haus, arbeitet fast nur an Denkmalobjekten und ist deshalb auf Monate ausgebucht. Hat die Fenster im Boysenhaus gemacht.
 
@@ -175,13 +182,11 @@ Vollmer ruft Bargmann, wenn die Winde klemmt — und wenn Bargmann nicht weiterw
 
 **Gudrun Peltz (81), Bewohnerin** — wohnt seit 1968 im selben Haus, hat den größten Garten der Straße und gibt im Spätsommer Zucchini und Bohnen weiter, mehr als jemand essen kann.
 
-**Jens (44) und Hanne-Charlotte Ohrt (42), Familie mit drei Kindern** — zurückgekommen aus Hamburg, als Brittas Elternhaus frei wurde. Er pendelt nach Norderhavn, sie arbeitet im Klinikum.
+**Jens (44) und Hanne-Charlotte Ohrt (42), Familie mit drei Kindern** — zurückgekommen aus Hamburg, als ihr Elternhaus frei wurde. Er pendelt nach Norderhavn, sie arbeitet im Klinikum.
 
-*Kleine Geschäfte ohne eigene Personen: Metzgerei und Friseur.*
+*Außerdem im Viertel: Metzgerei und Friseur.*
 
-### Leise Verbindungen
-
-Ruben Domeyer beliefert die Bäckereien, deren Brot bei Antje Sierk liegt. Detlev Ruhe holt seine Beschläge bei Enno Kahl. Gudrun Peltz stellt ihre Zucchini an Sierks Ladentür. Insa Brand aus dem Marktviertel macht hier ihre Hausbesuche. Kurt und Nele Bahnsen teilen sich die Remise. Marga Thies weiß, wer bei wem angeschrieben hat, und sagt es niemandem.
+*Verbindungen dieses Teilgebiets: [[Beziehungsnetz_Reetum|Beziehungsnetz Reetum]], Abschnitt „Mühlenviertel“.*
 
 ---
 
@@ -213,15 +218,13 @@ Ruben Domeyer beliefert die Bäckereien, deren Brot bei Antje Sierk liegt. Detle
 
 **Pastorin Bettina Vollbehr (57), Den danske Menighed** — die dänische Kirchengemeinde gehört zur Folkekirken und nutzt die Nikolaikirche mit, Gottesdienst auf Dänisch an jedem zweiten Sonntag. Sie wohnt in Nordhörn, anders als ihre Vorgänger, die alle vierzehn Tage über den See kamen.
 
-*Kleine Geschäfte ohne eigene Personen: Bäckerei, Drogerie, Kiosk, Filiale der Ratsapotheke.*
+*Außerdem im Viertel: Bäckerei, Drogerie, Kiosk, Filiale der Ratsapotheke.*
 
-### Leise Verbindungen
-
-Ilves fährt Redlefs Schüler zur Schule. Prieß und Kaja Ostrowski arbeiten im selben Haus. Milena Sass leiht sich ihre Literatur bei Marlene Blatt. Zofia Lange aus dem Speicherviertel hat Reinhold Sass dreimal aufgenommen. Terzi schneidet halb Nordhörn die Haare und weiß entsprechend viel. Vollbehr und Ahlgrimm teilen sich die Vorbereitung des Sankt-Hans-Abends mit dem dänischen Kulturverein.
+*Verbindungen dieses Teilgebiets: [[Beziehungsnetz_Reetum|Beziehungsnetz Reetum]], Abschnitt „Nordhörn“.*
 
 ---
 
-## Außerhalb der Mauer
+## Vor der Mauer
 
 *Bahnhof, Klinikum, Friedhof, Wallstadion, Kleingärten — gemischtes Alter*
 
@@ -237,13 +240,10 @@ Ilves fährt Redlefs Schüler zur Schule. Prieß und Kaja Ostrowski arbeiten im 
 
 **Sabine Groth (47), Pflegekraft im Klinikum** — arbeitet im Alten Hospital in der Aufnahme, im Erdgeschoss unter den Kreuzgewölben. Sie ist meistens die Erste, die ein neuer Patient sieht.
 
-**Erwin Kalb (79), Kleingärtner** — Parzelle 14 seit 1979, Rekordhalter der Anlage. Baut ausschließlich alte Sorten an und verschenkt Setzlinge an alle, die neu dazu­kommen.
+**Erwin Kalb (79), Kleingärtner** — Parzelle 14 seit 1979, Rekordhalter der Anlage. Baut ausschließlich alte Sorten an und verschenkt Setzlinge an alle, die neu dazukommen.
 
 **Nina Wedel (35), Hotelmitarbeiterin am Bahnhofsvorplatz** — Rezeption in einem der Backsteinhotels, Frühschicht. Empfiehlt Gästen den Weg durch das Mühlenviertel statt über die Hauptstraße, weil er schöner ist.
 
 **Ansgar Petsch (68), Kioskbetreiber am Bahnhofsvorplatz** — verkauft Zeitungen, Tabak und Fahrkarten und hält dänische Blätter vorrätig, weil Ole-Heinz Lassen sie sonst nirgends bekäme.
 
-### Leise Verbindungen
-
-Brix bezieht die Stühle des Ratskellers für Hauke Petersen. Stüben schmiedet für Detlev Ruhe. Petsch legt Ole-Heinz Lassen die dänische Zeitung zurück. Willms und Ferdi Hoop leihen sich gegenseitig Geräte, weil Stadion und Friedhof nebeneinanderliegen. Balzer kennt Nina Wedels Schichtplan besser als die selbst.
-
+*Verbindungen dieses Teilgebiets: [[Beziehungsnetz_Reetum|Beziehungsnetz Reetum]], Abschnitt „Vor der Mauer“.*

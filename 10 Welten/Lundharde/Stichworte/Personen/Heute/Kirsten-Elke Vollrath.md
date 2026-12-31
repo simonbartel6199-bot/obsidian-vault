@@ -27,7 +27,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Kirsten-Elke Vollrath (36), Zugführerin
 
 ## Verbunden mit
-- [[Domhalbinsel]] · [[Feuerwehr Nesborg]] · [[Liis Kalnins]]
+- [[Domhalbinsel]] · [[Feuerwehr Nesborg]] · [[Andris Kalnins]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Domhalbinsel]]

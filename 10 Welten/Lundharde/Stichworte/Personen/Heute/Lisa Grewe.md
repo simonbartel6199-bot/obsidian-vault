@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Marktviertel
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Reetum]]
+- [[Marktviertel (Reetum)]] · [[Dr. Klaus Grewe]] · [[Reetum]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Marktviertel]]

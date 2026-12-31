@@ -15,10 +15,16 @@ tags: [lundharde, stichwort, viertel, entwurf]
 Ilse Grabowski (66), Brunnenfrau
 
 ## Stichworte
-- Leise Verbindungen: Dalgaard und Skov arbeiten zweihundert Meter auseinander und sehen sich täglich
+- Mads Dalgaard (49), Hafenmeister des Yachthafens
+- Petra Hagen (52), Bademeisterin im Thermalbad
+- Jonte Skov (26), Fährmatrose
+- Hark Hamkens (58), Gärtner im Kurpark
+- Christel Timmermann (74), Kurgast seit 1979. Kommt jeden Mai für vier Wochen ins selbe Zimmer im selben Haus
+- Rolf-Erik Frederiksen (37), Fahrradverleih an der Promenade
+- Verbindungen dieses Teilgebiets: [[Beziehungsnetz_Nesborg|Beziehungsnetz Nesborg]], Abschnitt „Kurpark und Landzunge“
 
 ## Verbunden mit
-- [[Nesborg]] · [[Ilse Grabowski]] · [[Kurpark (Nesborg)]] · [[Hark Hamkens]] · [[Petra Hagen]] · [[Rolf-Erik Frederiksen]]
+- [[Nesborg]] · [[Ilse Grabowski]] · [[Mads Dalgaard]] · [[Petra Hagen]] · [[Jonte Skov]] · [[Hark Hamkens]] · [[Christel Timmermann]] · [[Rolf-Erik Frederiksen]] · [[Promenade]] · [[Kurpark (Nesborg)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Kurpark und Landzunge]]

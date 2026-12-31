@@ -27,7 +27,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Vorsitz — wenn man es so nennen will: Marlene Blatt (61)
 
 ## Verbunden mit
-- [[Speicherviertel]] · [[Meike Rullkötter]] · [[Zofia Lange]] · [[Buchclub]] · [[Marlen Otten]]
+- [[Speicherviertel]] · [[Marlen Otten]] · [[Meike Rullkötter]] · [[Milena Sass]] · [[Zofia Lange]] · [[Buchclub]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Speicherviertel]]

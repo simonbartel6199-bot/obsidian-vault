@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Speicherviertel
 
 ## Verbunden mit
-- [[Speicherviertel]] · [[Fenja Kroll]] · [[Nikolai Barg]] · [[Lotta Janssen]]
+- [[Speicherviertel]] · [[Fenja Kroll]] · [[Lotta Janssen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Speicherviertel]]

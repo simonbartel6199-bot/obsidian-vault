@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - hat die aufwendigste Bausubstanz des Kreises und kein Budget dafür
 
 ## Verbunden mit
-- 
+- [[Rolf-Werner Steenbock]]
 
 ## Fundstellen
 - [[Politisches_Netz_der_Lundharde#Stadt Nesborg · Verwaltung]]

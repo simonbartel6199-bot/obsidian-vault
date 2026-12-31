@@ -18,7 +18,7 @@ Das größte und lauteste Viertel, in dem man alles erledigt
 - Was dort steht: Am Markt liegen Rathaus und Läden, ein paar Schritte weiter St. Marien mit einem Rest des alten Wirtschaftshofs
 
 ## Verbunden mit
-- [[Nesborg]] · [[Am Markt]] · [[St. Marien (Nesborg)]] · [[Bahnhof Nesborg]] · [[Markt (Nesborg)]] · [[Rathaus Nesborg]] · [[Britt Andresen]] · [[Doro Schierhorn]] · [[Merve Osman]] · [[Renate Timmermann]] · [[Bahnhofsgasse (Nesborg)]] · [[Deichstraße]] · [[Feldstraße]] · [[Große Bäckerstraße]] · [[Kramerstraße]] · [[Wattstraße]]
+- [[Nesborg]] · [[Am Markt]] · [[St. Marien (Nesborg)]] · [[Bahnhof Nesborg]] · [[Markt (Nesborg)]] · [[Rathaus Nesborg]] · [[Doro Schierhorn]] · [[Bahnhofsgasse (Nesborg)]] · [[Deichstraße]] · [[Feldstraße]] · [[Große Bäckerstraße]] · [[Kramerstraße]] · [[Wattstraße]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#7 · Marktviertel]]

@@ -18,7 +18,7 @@ Bootsschuppen am Yachthafen
 - Gegründet 1884. 180 Mitglieder
 
 ## Verbunden mit
-- [[Reetum]] · [[Insa Luv]]
+- [[Reetum]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Sport]]
