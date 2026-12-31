@@ -16,6 +16,10 @@ tags: [idee]
 Sie soll länglich sein. In der Mitte soll ein See mit natürlichem Rand sein, also nicht gerade und nicht zu kurvig. Schau dir dafür verschiedene Seen als Beispiel an.
 Der See soll am nördlichen Ende direkt am Ufer von Bergen umgeben sein, die nach Süden hin sanfter werden und ein Tal bilden. Am südlichen Ende des Sees soll im Halbkreis direkt am See eine Stadt für ca. 50.000 Einwohner sein, die bekommt erstmal nur Stadtgrenzen. Schau dir dafür echte Stadtgrenzen an. Die Berge im Norden sollen zwischen 1200 und 5000 Meter hoch sein. Auf dem See sollen kleinere und größere Inseln sein. Auf einer soll ein Dorf für etwa 2500 Einwohner sein. An der Ostseite des Sees am Übergang zum See soll ein Dorf für knapp 500 Leute sein. Auf der Westseite soll ein Dorf für 6000 Leute sein. Auch die erstmal nur als Grenze einzeichnen.“ (Simon, 31.12.2026)
 
+„Sieht gut aus. Lass uns das Tal hügeliger machen und die höchsten Gipfel nicht an den Rand sondern weiter nach vorne setzen“ (Simon, 31.12.2026)
+
+„Obwohl, lass das Tal wie es ist. Wir streuen nur vereinzelte Hügel ein“ (Simon, 31.12.2026)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -25,8 +29,9 @@ Der See soll am nördlichen Ende direkt am Ufer von Bergen umgeben sein, die nac
 |---|---|
 | Blatt | 36 × 60 km, Norden oben |
 | See | 103,7 km² Wasser, 25,8 km lang, bis 7 km breit, 9 Inseln von 3 bis 300 ha |
-| Berge im Norden | Gipfel von rund 1.800 bis 5.000 m |
+| Berge im Norden | Gipfel von rund 1.800 bis 5.000 m, der höchste gut 8 km vom Blattrand und knapp 9 km vom See |
 | Hügel im Süden | meist 850 bis 1.300 m, dazwischen das flache Tal |
+| Einzelne Hügel im Tal | 9 Stück, 75 bis 230 m über dem Talboden |
 | Stadt, ca. 50.000 Einwohner | 23,0 km² |
 | Dorf Westufer, ca. 6.000 Einwohner | 9,0 km² |
 | Dorf Ostufer, knapp 500 Einwohner | 1,9 km² |
@@ -36,6 +41,7 @@ Der See soll am nördlichen Ende direkt am Ufer von Bergen umgeben sein, die nac
 Das hat Simon nicht gesagt und kann sich jederzeit ändern:
 - Größe des Blatts und des Sees, Seespiegel auf 620 m. Die Berghöhen sind Höhen über dem Meer.
 - Flächen und genauer Verlauf der vier Ortsgrenzen, Zahl und Lage der Inseln.
+- Zahl, Lage und Höhe der einzelnen Hügel im Tal.
 - Bäche und der Fluss, der aus dem See durch die Stadt nach Süden läuft. Sie folgen aus dem Gelände.
 - Wald, Wiese, Fels und Schnee in der 3D-Ansicht.
 

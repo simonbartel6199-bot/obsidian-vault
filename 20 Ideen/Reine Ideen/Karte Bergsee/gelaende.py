@@ -13,6 +13,7 @@ BREITE, HOEHE = 36000, 60000      # Blatt
 SEE = 620.0                       # Seespiegel über dem Meer
 GIPFEL = 5000.0                   # höchster Berg
 DX = 100                          # Maschenweite des Geländes
+NORDTAL = -600                    # Längstal hinter dem Hauptkamm, knapp nördlich des Blatts; so liegen die höchsten Gipfel nicht am Rand
 RAND = 7000                       # so weit wird außerhalb des Blatts mitgerechnet, damit am Blattrand nichts abbricht
 START = 20261252
 NX, NY = (BREITE + 2 * RAND) // DX + 1, (HOEHE + 2 * RAND) // DX + 1
@@ -24,6 +25,11 @@ MITTE = np.array([(16300, 18300, 750), (17500, 20600, 1150), (19300, 23600, 1350
 INSELN = [(16100, 34000, 1420, 640, 12, 62), (18100, 32300, 760, 330, -14, 58), (17900, 36900, 560, 270, 24, 34), (15300, 31100, 330, 170, -20, 24), (18850, 34700, 300, 160, 8, 22),
           (16250, 37600, 230, 130, 30, 14), (19250, 35900, 150, 95, 0, 9), (17350, 30900, 140, 90, 40, 12), (19150, 25300, 260, 120, -8, 36), (17750, 21500, 120, 75, 20, 16)]
 FLUSS = np.array([(18700, 42300), (18900, 43600), (18300, 45600), (18900, 48200), (17900, 51000), (18300, 54000), (17300, 57000), (17700, 60000), (17500, 63500), (17600, 67000)], float)
+# Einzelne Hügel im Talboden: halbe Länge, halbe Breite, Höhe über dem Tal; die Lage wird ausgelost (siehe huegel)
+HUEGEL = [(1150, 560, 230), (950, 480, 165), (820, 430, 200), (760, 380, 125), (700, 400, 150), (620, 330, 95), (560, 300, 115), (480, 270, 75), (420, 260, 85)]
+# Hebung im Süden je Rechenrunde und Nachzug der Höhen, festgehalten aus der ersten Fassung, damit das Tal bleibt, wie es war
+SUEDEN = [1.0, 1.1653, 1.2758, 1.3773, 1.442, 1.5091, 1.5766, 1.6469, 1.6797, 1.6933, 1.6782, 1.6475, 1.614, 1.6605, 1.7293, 1.7907, 1.8249, 1.824, 1.835, 1.835, 1.835, 1.835, 1.835, 1.835]
+NACHZUG = 1.0231
 # Schwemmfächer an den Dorfplätzen: x, y, Radius
 FAECHER = [(13300, 34300, 1900), (21300, 27200, 1100)]
 
@@ -85,17 +91,31 @@ def boeschung(h, grenze, fest, mal):
     return h
 
 
+def huegel(ebene, A, fl):
+    """Vereinzelte Hügel im flachen Talboden, vom Eis in Talrichtung gestreckt, mit Abstand zu Fluss, Bächen, Stadt und zueinander."""
+    zz = np.random.default_rng(START + 77); frei = nd.distance_transform_edt(~((A > 5) | fl)) * DX; auf = np.zeros(X.shape); liste = []
+    for lang, breit, hoch in HUEGEL:
+        for _ in range(4000):
+            a, b = zz.uniform(13500, 22500), zz.uniform(46600, 58900); i, j = int(round((b + RAND) / DX)), int(round((a + RAND) / DX))
+            if ebene[i, j] > .8 and frei[i, j] > breit + 60 and all(np.hypot(a - p, (b - q) * .8) > 1150 + breit for p, q, *_ in liste): break
+        else: continue
+        w = np.radians(zz.uniform(-28, 28)); u, v = (Y - b) * np.cos(w) + (X - a) * np.sin(w), (X - a) * np.cos(w) - (Y - b) * np.sin(w)
+        q = np.hypot(u / lang, v / breit) * (1 + .10 * np.sin(2 * np.arctan2(v, u) + zz.uniform(0, 6)) + .07 * np.sin(3 * np.arctan2(v, u) + zz.uniform(0, 6)))
+        auf += hoch * np.clip(1 - q ** 2, 0, 1) ** 1.25; liste.append((a, b, lang, breit, hoch))
+    print('Hügel im Tal:', [(round(a), round(b), hoch) for a, b, _, _, hoch in liste]); return auf, liste
+
+
 def baue(runden=24):
     zz = np.random.default_rng(START + 1); d = ufer(X, Y); wasser, d = nur_see(d); sued = np.clip(Y / HOEHE, -.12, 1.12)
     fluss, s = flusslinie(); fl = np.zeros(X.shape, bool); hoehe = np.full(X.shape, SEE)
     i, j = np.round((fluss[:, 1] + RAND) / DX).astype(int), np.round((fluss[:, 0] + RAND) / DX).astype(int); ok = (i < NY); i, j, sf = i[ok], j[ok], s[ok]
     neu = ~wasser[i, j]; fl[i[neu], j[neu]] = True; hoehe[i[neu], j[neu]] = SEE - .5 - sf[neu] * .0021
-    aussen = np.zeros(X.shape, bool); aussen[[0, -1]] = aussen[:, [0, -1]] = True
-    hoehe[aussen & ~fl] = np.interp(sued, [-.12, .3, .7, 1.12], [1650, 1400, 860, 700])[aussen & ~fl]
+    aussen = np.zeros(X.shape, bool); aussen[[0, -1]] = aussen[:, [0, -1]] = True; aussen |= Y < NORDTAL
+    hoehe[aussen & ~fl] = np.interp(sued, [-.12, .3, .7, 1.12], [1050, 1400, 860, 700])[aussen & ~fl]
     fest = wasser | fl | aussen
     # Steilheit: im Norden Hochgebirge, nach Süden sanfter; Talboden im Süden und Schwemmfächer fast eben
-    steil = np.interp(sued, [-.12, .12, .30, .45, .60, .75, 1.12], [.23, .25, .25, .165, .085, .042, .030]) * np.exp(.30 * rauschen(zz, 9000) + .16 * rauschen(zz, 3000))
-    steil *= 1 + 1.15 * np.exp(-((X - 18000) / 6500) ** 2 - ((Y - 7500) / 4800) ** 2) + .75 * np.exp(-((X - 17500) / 7000) ** 2 - ((Y - 19500) / 5500) ** 2)          # Hochgebirge nördlich des Sees
+    steil = np.interp(sued, [-.12, .12, .30, .45, .60, .75, 1.12], [.17, .22, .25, .165, .085, .042, .030]) * np.exp(.30 * rauschen(zz, 9000) + .16 * rauschen(zz, 3000))
+    steil *= 1 + 1.15 * np.exp(-((X - 18000) / 6500) ** 2 - ((Y - 9500) / 4000) ** 2) + .75 * np.exp(-((X - 17500) / 7000) ** 2 - ((Y - 19500) / 5500) ** 2)          # Hochgebirge nördlich des Sees
     grat = np.interp(sued, [-.12, .30, .5, .75, 1.12], [.86, .84, .66, .38, .29])
     achse = np.interp(Y[:, 0], fluss[:, 1], fluss[:, 0]); breite = np.interp(Y[:, 0], [33000, 38000, 43000, 48000, 60000], [0, 2600, 4300, 4100, 3300])
     tal = (np.abs(X - achse[:, None]) + 480 * rauschen(zz, 4200) + 170 * rauschen(zz, 1500)) - breite[:, None]
@@ -117,12 +137,13 @@ def baue(runden=24):
     g = coo_matrix((np.concatenate(w1), (np.concatenate(q1), np.concatenate(z1))), shape=(X.size + 1,) * 2).tocsr()
     h0 = dijkstra(g, directed=False, indices=X.size)[:-1].reshape(X.shape)
     h = np.where(fest, hoehe, 2000 + h0); rauh = np.exp(.22 * rauschen(zz, 500)); gewinn = 1.0; innen = (X >= 0) & (X <= BREITE) & (Y >= 0) & (Y <= HOEHE)
+    sued_anteil = np.clip((Y - 24000) / 8000, 0, 1); hebung = lambda g, i: g + (SUEDEN[min(i, len(SUEDEN) - 1)] - g) * sued_anteil      # die Berghöhe im Norden verändert das Tal im Süden nicht
     festl = fest.ravel(); boden = hoehe.ravel()
     for runde in range(runden):
         ziel, lang = abfluss(h, fest); folge = np.argsort(h.ravel(), kind="stable"); zl = ziel.tolist(); A = [DX * DX / 1e6] * h.size
         for k in folge[::-1].tolist():
             if zl[k] != k: A[zl[k]] += A[k]
-        A = np.array(A); s0 = gewinn * (steil * rauh).ravel() * A ** -.45; sg = np.minimum(s0, grat.ravel() * rauh.ravel() ** .5)
+        A = np.array(A); s0 = (hebung(gewinn, runde) * steil * rauh).ravel() * A ** -.45; sg = np.minimum(s0, grat.ravel() * rauh.ravel() ** .5)
         sg = sg * (1 - ebene.ravel()) + ebene.ravel() * np.minimum(.011 * A ** -.35, .035)
         stufe = (np.maximum(sg, 2e-4) * lang).tolist(); hl = boden.tolist(); fe = festl.tolist()
         for k in folge.tolist():
@@ -132,8 +153,8 @@ def baue(runden=24):
     # Talsohlen der großen Gletschertäler verbreitern, Schutt in den Rinnen glätten
     A = A.reshape(X.shape); glatt = nd.gaussian_filter(h, 1.1); h = np.where(fest, h, .55 * h + .45 * glatt)
     h = np.where(insel, SEE + 1 + kuppe * (1 + .16 * rauschen(zz, 420)), h); land = ~wasser; oben = (h > SEE + 60) & ~insel
-    f = (GIPFEL - SEE - 60) / (h[innen].max() - SEE - 60); h = np.where(oben & land, SEE + 60 + (h - SEE - 60) * f, h)
-    print(f'Höhen am Ende um Faktor {f:.3f} nachgezogen'); im_tal = Y > 41500; h = np.where(land & ~fl & ~im_tal, np.maximum(h, SEE + 1.0), h)
+    f = (GIPFEL - SEE - 60) / (h[innen].max() - SEE - 60); h = np.where(oben & land, SEE + 60 + (h - SEE - 60) * (f + (NACHZUG - f) * sued_anteil), h)
+    print(f'Höhen am Ende um Faktor {f:.4f} nachgezogen'); im_tal = Y > 41500; h = h + huegel(ebene, A, fl)[0]; h = np.where(land & ~fl & ~im_tal, np.maximum(h, SEE + 1.0), h)
     # Seegrund so, dass das Gelände genau an der Uferlinie durch den Seespiegel geht
     hang = np.where(land, np.clip((h - SEE) / np.maximum(d, 12), .02, .8), 0); w = land.astype(float); nah = nd.uniform_filter(hang * w, 5) / np.maximum(nd.uniform_filter(w, 5), 1e-6)
     h = np.where(wasser, SEE - np.minimum(-d * np.clip(nah, .03, .7), 60 + 170 * (1 - np.exp(d / 700))), h)
