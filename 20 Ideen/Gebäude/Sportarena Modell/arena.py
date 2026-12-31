@@ -19,7 +19,9 @@ EIS = (60.0, 30.0, 8.5)             # Länge, Breite, Eckradius (IIHF)
 BANDE, GLAS_SEITE, GLAS_TOR = 1.07, 1.8, 2.4
 ABSTAND = 1.5                       # Bande bis erste Reihe, zugleich Tiefe der Spielerbank
 REIHE = 0.80                        # Tiefe einer Sitzreihe
-SITZ, GANG = 0.50, 1.90             # Sitzbreite, Breite der Treppen; Treppen nur an den Türen, also an jeder zweiten Blockgrenze
+SITZ, GANG = 0.50, 1.65             # Sitzbreite, Breite der Haupttreppen; sie liegen an den Türen, also an jeder zweiten Blockgrenze
+ZWISCHEN = 1.20                     # schmale Zwischentreppe ohne Tür an den übrigen Blockgrenzen
+REIHE_MAX = (20, 10)                # Sitze höchstens zwischen zwei Treppen und in einer Sackgasse; passt mehr hin, werden die Sitze etwas breiter
 TUER = 2.40                         # lichte Breite der Türen zwischen Umlauf und Rang
 BUDE = (13.4, 20.8, 24.4)           # Front der Imbissbuden je Umlauf, Abstand von der ersten Reihe
 # Rang: Abstand der Vorderkante von der ersten Reihe, Höhe der ersten Reihe, Stufen zur nächsten Reihe
@@ -46,7 +48,8 @@ TUEREN_SEITE = (14, 2.4)            # Türen zu den Gassen und nach hinten
 LED_PLATTE = (2.0, 1.5)             # ASB LumiFlex, mobile Fassung
 BODEN = {"Handball": (46.0, 24.0), "Fussball": (50.0, 30.0)}
 BODEN_HOEHE = 0.36                  # Oberkante des fest eingebauten LED-Bodens (32 cm Aufbau, 4 cm Dämmung), er füllt die ganze Eisfläche
-EIS_DICKE = 0.04                    # klares Eis über dem LED-Boden
+EIS_DICKE = 0.03                    # klares Eis über dem LED-Boden, gekühlt aus dem Unterbau unter dem Glas (Lösung der Arena in Firbrook)
+KAELTE = (42.6, 54.4, 3.1, 15.5)    # Raum für Eis und Kälte neben der Zufahrt: von x, bis x, von z, bis z
 FELD = 8.0                          # Kantenlänge der Folienkissen; alle Träger darunter liegen auf diesem Raster
 HB_BANDE = (23.0, 12.0, 0.80)       # LED-Bande beim Handball: Abstand von der Mitte hinter dem Tor und an der Seite, Höhe
 HB_FREI = 14.6                      # auf der Bankseite steht die Bande erst ab hier; Bänke und Zeitnehmertisch bleiben frei
@@ -209,6 +212,7 @@ def feld(t, b, t0, t1, d0, y0, d1, y1):
 
 # ---------------------------------------------------------------- Ränge
 SITZE = [[], [], []]     # (x, y, z, Blickrichtung)
+LAENGSTE = {}            # längste Reihe: zwischen zwei Treppen, in einer Sackgasse, größte Sitzbreite
 ROLLI = []
 
 
@@ -223,6 +227,16 @@ def tor_schnitt(k, i, r):
     return (0, 1)
 
 
+def treppe(j, r, i):
+    """Treppe an der Blockgrenze j in Reihe i: von, bis in Metern längs der Reihe, gemessen ab der Grenze. None, wo Tor oder Tunnel liegen."""
+    j %= 28
+    if j % 2 == 0: return -GANG / 2, GANG / 2
+    if r == 0 and j == 9 and i < TOR_REIHEN: return None
+    if r == 0 and j == 15: return .1, .1 + ZWISCHEN          # neben dem Spielertunnel
+    if r == 0 and j == 17: return -.1 - ZWISCHEN, -.1
+    return -ZWISCHEN / 2, ZWISCHEN / 2
+
+
 def raenge():
     offen = ROLLSTUHL
     for r, (d0, _, _) in enumerate(RAENGE):
@@ -233,17 +247,27 @@ def raenge():
             for k, b in enumerate(BL):
                 t0, t1 = tor_schnitt(k, i, r)
                 feld(stufe, b, t0, t1, d, vor, d, y); feld(stufe, b, t0, t1, d, y, d + REIHE, y)
-                # Treppe am Blockanfang, halbe Stufen
-                if i and k % 2 == 0:
-                    x, z, n = P(b, 0, d - .2)
+                # Treppe am Blockanfang, halbe Stufen; schmale Zwischentreppen enden oben an der Wand
+                tr = treppe(k, r, i)
+                if i and tr and treppe(k, r, i - 1):
+                    x, z, n = P(b, 0, d - .2); m = (tr[0] + tr[1]) / 2; B = (tr[1] - tr[0]) / 2
+                    if b[0] == "g": q = laenge(b, 0); x += (b[2][0] - b[1][0]) / q * m; z += (b[2][1] - b[1][1]) / q * m
                     w = math.atan2(n[1], n[0]); h = (y + Y[i - 1]) / 2
-                    kasten(gang, x - .2, x + .2, Y[i - 1], h, z - GANG / 2, z + GANG / 2, w)
+                    kasten(gang, x - .2, x + .2, Y[i - 1], h, z - B, z + B, w)
                 # Sitze
-                rand = .5 if (t0, t1) != (0, 1) else 0; lo, hi = (GANG / 2 + .03, rand) if k % 2 == 0 else (rand, GANG / 2 + .03)
+                zu = (t0, t1) != (0, 1); e = treppe(k + 1, r, i)
+                lo = .5 if t0 else max(0, tr[1]) + .03 if tr else .5; hi = .5 if t1 < 1 else max(0, -e[0]) + .03 if e else .5
                 L = laenge(b, d + .5) * (t1 - t0) - lo - hi
                 rolli = r == 0 and i == len(Y) - 1 and offen > 0 and not (k in (8, 9))
                 w = 1.5 if rolli else SITZ
-                m = max(0, int(L / w + 1e-6))
+                m = max(0, int(L / w + 1e-6)); voll = REIHE_MAX[1 if zu else 0]
+                if m > voll and not rolli:
+                    if zu:          # neben Tor und Tunnel bleibt der Rest der Reihe frei
+                        if t0: lo += L - voll * w
+                        else: hi += L - voll * w
+                    else: w = L / voll
+                    m = voll
+                if not rolli: LAENGSTE[zu] = max(LAENGSTE.get(zu, 0), m); LAENGSTE["breite"] = max(LAENGSTE.get("breite", 0), w)
                 if rolli:
                     m = min(m, offen); offen -= m
                 for s in range(m):
@@ -269,7 +293,28 @@ def raenge():
             kasten(w, HX + i * REIHE, HX + (i + 1) * REIHE, 0, y, s * 3 - .1, s * 3 + .1)
     kasten(w, HX + TOR_REIHEN * REIHE, x1, h - .25, h, -3.1, 3.1)
     kasten(w, HX + TOR_REIHEN * REIHE, HX + TOR_REIHEN * REIHE + .2, h, hoehen(0)[TOR_REIHEN], -3.1, 3.1)
-    kabinen()
+    kabinen(); kaelte()
+
+
+def kaelte():
+    """Eis und Kälte neben der Zufahrt: Kälteanlage, zwei Eismaschinen, Schneegrube und das Lager der Banden."""
+    x0, x1, z0, z1 = KAELTE; H = 3.2; U = lambda n, f: teil("Umlauf", n, f)
+    w, st, ws, sw, bl, li = U("Raum für Eis und Kälte", "putz_d"), U("Kälteanlage", "stahl"), U("Eismaschinen", "bande"), U("Eismaschinen", "schwarz_hell"), U("Eismaschinen", "team_b"), U("Kabinenlicht", "strahler")
+    kasten(w, x0 - .1, x0, 0, H, z0, z1); kasten(w, x1, x1 + .1, 0, H, z0, z1); kasten(w, x0 - .1, x1 + .1, 0, H, z1, z1 + .1); kasten(w, x0 - .1, x1 + .1, H, H + .1, z0, z1 + .1)
+    kasten(w, x0, x0 + 1.2, 0, H, z0, z0 + .1); kasten(w, x1 - 1.6, x1, 0, H, z0, z0 + .1); kasten(w, x0 + 1.2, x1 - 1.6, 2.8, H, z0, z0 + .1)      # breites Tor zur Zufahrt
+    for z in (6, 10, 13.6): kasten(li, x0 + 1, x1 - 1, H - .05, H, z - .06, z + .06)
+    for x in (x1 - 6.8, x1 - 3.4):      # Eismaschinen, Bug zur Zufahrt
+        kasten(sw, x - .95, x + .95, .12, .5, 5.2, 9.2); kasten(ws, x - 1.05, x + 1.05, .5, 1.25, 5.0, 9.3); kasten(bl, x - 1.06, x + 1.06, .8, .95, 4.99, 9.31)
+        kasten(ws, x - 1.0, x + 1.0, 1.25, 2.1, 4.9, 7.7); kasten(sw, x - .35, x + .35, 1.25, 1.75, 8.3, 8.8); kasten(sw, x - .35, x + .35, 1.75, 2.2, 8.7, 8.8); kasten(sw, x - 1.15, x + 1.15, .02, .3, 9.3, 10.1)
+        for a in (-1, 1):
+            for z in (5.9, 8.4): kasten(sw, *sorted((x + a * .8, x + a * 1.08)), 0, .75, z - .37, z + .37)
+    for i in range(3):                  # Verdichter mit Kessel, Leitungen zum Unterbau des LED-Bodens
+        z = 6.4 + i * 2.9; kasten(sw, x0 + .4, x0 + 2.4, 0, .25, z - 1, z + 1); kasten(st, x0 + .6, x0 + 2.2, .25, 1.15, z - .9, z + .9); kasten(bl, x0 + .8, x0 + 1.6, 1.15, 1.75, z - .5, z + .3); stab(st, (x0 + 1.2, 1.7, z + .5), (x0 + 1.2, 2.6, z + .5), .14)
+    for i, y in enumerate((2.6, 2.35)):
+        q = U("Kälteleitungen", "stahl"); stab(q, (x0 + 1.2 - i * .4, y, 4.2), (x0 + 1.2 - i * .4, y, 13), .16); a = x0 - .35 - i * .3; b = 4.2 + i * .35
+        stab(q, (x0 + 1.2 - i * .4, y, b), (a, y, b), .16); stab(q, (a, y, b), (a, .15, b), .16); stab(q, (a, .15, b), (HX - ABSTAND, .15, b), .16)
+    kasten(sw, x1 - 3.6, x1 - .4, 0, .12, z1 - 3.4, z1 - .4); kasten(ws, x1 - 3.4, x1 - .6, .12, .4, z1 - 3.2, z1 - .6); kasten(ws, x1 - 2.8, x1 - 1.2, .4, .75, z1 - 2.6, z1 - 1.1)      # Schneegrube
+    for i in range(9): kasten(U("Bandenlager", "bande"), x1 - 7.6, x1 - 4.6, .1, 1.2, z1 - 2.4 + i * .22, z1 - 2.28 + i * .22)
 
 
 def kabinen():
@@ -416,7 +461,7 @@ def umlaeufe():
     streifen(teil("Umlauf", "Kellerwand", "keller"), AUSSEN, 0, AUSSEN, STRASSE - .4, set(range(28)) - {14, 15})
     kw = teil("Umlauf", "Kabinen", "beton")
     for k, b in enumerate(BL):
-        if k in (8, 9) or 13 <= k <= 16:
+        if k in (7, 8, 9) or 13 <= k <= 16:      # frei für Zufahrt, Eis und Kälte, Umkleiden
             continue
         x, z, _ = P(b, .5, 12.5); a, c = P(b, .5, 12.5), P(b, .5, 20)
         stab_ = [(a[0], 0, a[1]), (c[0], 0, c[1]), (c[0], 3.2, c[1]), (a[0], 3.2, a[1])]; viereck(kw, *stab_)
@@ -1036,7 +1081,7 @@ def svg_schnitt():
     for lz, h, y in (WUERFEL, WUERFEL_RING): L([(-lz / 2, y), (-lz / 2, y + h), (lz / 2, y + h), (lz / 2, y), (-lz / 2, y)], "#e0338a", "#222")
     L([(v, 6), (v, FRONT[3]), (h1, FRONT[3] + .6)], c="#2f7fa8", w=.35); L([(v + .3, MEDIEN_AB), (v + .3, FRONT[3])], c="#e0338a", w=.3)
     L([(-15, BODEN_HOEHE), (15, BODEN_HOEHE)], c="#2f7fa8", w=.5)
-    T(0, 14.6, "Videowürfel", c="#fff", g=1.4); T(0, 33.0, "Seildach mit Folienkissen", g=1.4); T(0, 1.4, "LED-Boden, 6 m unter der Straße", g=1.3)
+    T(0, 14.6, "Videowürfel", c="#fff", g=1.4); T(0, 33.0, "Seildach mit Folienkissen", g=1.4); T(0, 1.4, "LED-Boden mit Kühlung, 6 m unter der Straße", g=1.3)
     for r, y in enumerate(UMLAUF): T(HZ + 24.4, y + (.8 if r < 2 else 3.0), f"Umlauf {r + 1}", g=1.15); T(-HZ - (4.6, 13.8, 20.2)[r], (7.0, 13.2, 18.9)[r], f"Rang {r + 1}", g=1.3)
     T(v + 1, 15.5, "Glasfront", "start", 1.3); T(v + 1, 13.7, "mit LEDs", "start", 1.3); T(66, 7, "Straße", g=1.3); T(-h1 - 3.4, 1, "Anlieferung", g=1.1)
     L([(-58 + 2, -9.5), (-58 + 22, -9.5)], w=.3); T(-46, -8.6, "20 m", g=1.3)
@@ -1057,13 +1102,14 @@ def svg_grundriss():
     for r, c in ((2, "#8fa9b8"), (1, "#5f8aa1"), (0, "#2f6b88")):
         o.append(f'<polygon points="{f(ring(HINTEN[r]))}" fill="{c}"/><polygon points="{f(ring(RAENGE[r][0]))}" fill="#e9e4da" stroke="#e0338a" stroke-width=".5"/>')
         for k, q in enumerate(BL):
-            if k % 2: continue      # nur an den Türen
-            a, e = P(q, 0, RAENGE[r][0]), P(q, 0, HINTEN[r]); o.append(f'<line x1="{a[0]:.2f}" y1="{a[1]:.2f}" x2="{e[0]:.2f}" y2="{e[1]:.2f}" stroke="#fff" stroke-width="{GANG}"/>')
+            tr = treppe(k, r, 99); t = (tr[0] + tr[1]) / 2 / laenge(q, 0) if q[0] == "g" else 0
+            a, e = P(q, t, RAENGE[r][0] + (TOR_REIHEN * REIHE if r == 0 and k == 9 else 0)), P(q, t, HINTEN[r]); o.append(f'<line x1="{a[0]:.2f}" y1="{a[1]:.2f}" x2="{e[0]:.2f}" y2="{e[1]:.2f}" stroke="{"#fff" if k % 2 == 0 else "#ffd76a"}" stroke-width="{tr[1] - tr[0]:.2f}"/>')
     for d, c in ((BUDE[0], "#d9702b"),): o.append(f'<polygon points="{f(ring(d))}" fill="none" stroke="{c}" stroke-width=".5" stroke-dasharray="1.6 .8"/>')
     for s in (-1, 1):
         a, b, n = TUNNEL; k0, k1, d0, d1 = KABINE; R = lambda x0, x1, e0, e1, z: o.append(f'<rect x="{min(s * x0, s * x1):.2f}" y="{-HZ - e1:.2f}" width="{x1 - x0:.2f}" height="{e1 - e0:.2f}" {z}/>')
         R(a, b, 0, n * REIHE, 'fill="#e9e4da"'); R(a, b, n * REIHE, d1, 'fill="#fff" fill-opacity=".35" stroke="#222" stroke-width=".25" stroke-dasharray=".8 .5"')
         R(k0, k1, d0, d1, f'fill="{"#ff7a1a" if s < 0 else "#0f5fd6"}" fill-opacity=".75" stroke="#222" stroke-width=".25" stroke-dasharray=".8 .5"'); T(s * (k0 + k1) / 2, -HZ - 14.3, "Umkleide", 1.6, "#fff"); T(s * (k0 + k1) / 2, -HZ - 12.4, "Heim" if s < 0 else "Gast", 1.6, "#fff")
+    x0, x1, z0, z1 = KAELTE; o.append(f'<rect x="{x0}" y="{z0}" width="{x1 - x0:.2f}" height="{z1 - z0:.2f}" fill="#bfe6f5" fill-opacity=".85" stroke="#222" stroke-width=".25" stroke-dasharray=".8 .5"/>'); T((x0 + x1) / 2, 8.8, "Eis und", 1.6); T((x0 + x1) / 2, 10.9, "Kälte", 1.6)
     o.append(f'<rect x="{HX}" y="-3" width="{TOR_REIHEN * REIHE}" height="6" fill="#e9e4da"/>')
     o.append(f'<polygon points="{f(rund(*EIS))}" fill="#fff" stroke="#444" stroke-width=".4"/><rect x="-23" y="-14" width="46" height="28" fill="none" stroke="#2f8f4e" stroke-width=".35"/><rect x="-23" y="-12" width="46" height="24" fill="#dff" stroke="#d9702b" stroke-width=".3"/><rect x="-20" y="-10" width="40" height="20" fill="none" stroke="#d9702b" stroke-width=".25"/>')
     for l in banden()["Handball"]["linien"]: o.append(f'<polyline points="{f(l)}" fill="none" stroke="#e0338a" stroke-width=".45"/>')
@@ -1092,6 +1138,7 @@ if __name__ == "__main__":
     print(f"Rettungswege: nötig {soll:.1f} m für {mehr} Personen, vorhanden {ist:.1f} m"); print("Umläufe:", UMLAUF, "Hülle:", 2 * (HX + AUSSEN), "x", HZ + AUSSEN + front_z(0), "Steg netto", netto)
     n, alle = verdeckt(); print(f"Vom Videowürfel verstellte Blicke aufs Feld: {n} von {alle}")
     print("Würfel m²:", round(bildflaeche()), " Medienfläche m²:", round(sum(math.dist((a, front_z(a)), (a + .5, front_z(a + .5))) for a in [-45 + .5 * i for i in range(180)]) * (FRONT[3] - MEDIEN_AB)), " LED-Boden m²:", z["led"])
-    voll = max(z["raenge"][0] + len(ROLLI), z["raenge"][1], z["raenge"][2]) / 14; reihe = max(int((laenge(BL[4], d0 + i * REIHE + .5) * 2 - GANG) / SITZ) for r, (d0, _, _) in enumerate(RAENGE) for i in range(len(hoehen(r))))
-    print(f"Treppen: je Rang 14, bis {voll:.0f} Personen, nötig {voll / 200 * 1.2:.2f} m, vorhanden {GANG:.2f} m; längste Reihe zwischen zwei Treppen: {reihe} Sitze"); print("Buden je Umlauf:", BUDEN, f" Abstand der Dachträger vom Kissenraster: {raster():.2f} m")
-    assert n == 0 and raster() < .3 and voll / 200 * 1.2 <= GANG and ist >= soll and min(q[0] for q in c) >= 60 and max(q[2] for q in c) <= 35, "Prüfung nicht bestanden"
+    voll = max(z["raenge"][0] + len(ROLLI), z["raenge"][1], z["raenge"][2]) / 14
+    print(f"Treppen: je Rang 14, bis {voll:.0f} Personen, nötig {voll / 200 * 1.2:.2f} m, vorhanden {GANG:.2f} m; dazu je Rang 14 Zwischentreppen von {ZWISCHEN:.2f} m; längste Reihe zwischen zwei Treppen: {LAENGSTE[False]} Sitze, in einer Sackgasse: {LAENGSTE[True]}, Sitze bis {LAENGSTE['breite']:.2f} m breit")
+    print("Sitze in den obersten Reihen von Rang 2 und 3:", [sum(abs(s[1] - UMLAUF[r]) < .01 for s in SITZE[r]) for r in (1, 2)]); print("Buden je Umlauf:", BUDEN, f" Abstand der Dachträger vom Kissenraster: {raster():.2f} m")
+    assert LAENGSTE[False] <= REIHE_MAX[0] and LAENGSTE[True] <= REIHE_MAX[1] and n == 0 and raster() < .3 and voll / 200 * 1.2 <= GANG and ist >= soll and min(q[0] for q in c) >= 60 and max(q[2] for q in c) <= 35, "Prüfung nicht bestanden"
