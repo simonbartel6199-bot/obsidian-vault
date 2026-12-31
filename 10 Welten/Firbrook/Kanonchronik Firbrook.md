@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `b14655b3` Firbrook: Nachtprüfung 2026-12-31 abgearbeitet (Simon, 31.12.2026)
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- Charger (Dodge Charger SRT Hellcat): antrieb 6,2-l-HEMI-V8 mit Kompressor, 527 kW (717 PS) und 881 Nm; TorqueFlite-Achtgang-Automatik, Hinterradantrieb; Verbrauch 19,9 l/100 km kombiniert. → 6,2-l-HEMI-V8 mit Kompressor, 535 kW (727 PS) und 881 Nm; TorqueFlite-Achtgang-Automatik, Hinterradantrieb; Verbrauch 19,9 l/100 km kombiniert.
+
 ## 2026-12-27 · `7947022d` Firbrook: Jules Vincent führt das Royale (Entwurf); Nachtprüfung 27.12. abgearbeitet
 
 **Personen** (2)
