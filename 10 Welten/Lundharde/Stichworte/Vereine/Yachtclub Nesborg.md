@@ -12,14 +12,18 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Yachthafen
+Er ist kleiner als der Reetumer Club, weil das Becken kleiner ist
 
 ## Stichworte
-- Gegründet 1926. 140 Mitglieder
-- Training mittwochabends
+- Gegründet: 1926
+- Mitglieder: 140
+- Sitz: Yachthafen (N-27)
+- Training: mittwochabends
+- Diana Berger (49), Vorsitzende des Yachtclubs Nesborg
+- Dafür ist man schneller auf dem offenen See
 
 ## Verbunden mit
 - [[Nesborg]] · [[Diana Berger]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Yachtclub Nesborg]]

@@ -12,14 +12,15 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Feuerwache am Wall
+Er richtet im August das Feuerwehrfest aus und unterstützt die Jugendfeuerwehr
 
 ## Stichworte
-- 220 Mitglieder
-- Vorsitz: Gesa Löschke (39)
+- Mitglieder: 220
+- Sitz: Feuerwache am Wall (R-20)
+- Gesa Löschke (39), Vorsitzende des Feuerwehrvereins Reetum
 
 ## Verbunden mit
 - [[Reetum]] · [[Gesa Löschke]] · [[Feuerwache am Wall (Reetum)]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Feuerwehrverein]]
+- [[Vereinsbuch_der_Lundharde#Feuerwehrverein Reetum]]

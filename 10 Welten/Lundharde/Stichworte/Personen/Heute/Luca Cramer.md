@@ -21,10 +21,9 @@ tags: [lundharde, stichwort, person, entwurf]
 20 Jahre · Mittelfeld
 
 ## Stichworte
-- Kader Herren (Regionalliga). Trainer: Andre Falk (54)
 
 ## Verbunden mit
-- [[Andre Falk]]
+- 
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Kader Herren]]

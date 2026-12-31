@@ -30,3 +30,4 @@ Baujahr: 1691 · Stil: Barock · Standort: Südseite des Marktes, Marktviertel �
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-06 · Rathaus Nesborg · A]]
 - [[Stadtbuch_Nesborg#Rund um den Markt]]
+- [[Vereinsbuch_der_Lundharde#Heimatverein Nesborg]]

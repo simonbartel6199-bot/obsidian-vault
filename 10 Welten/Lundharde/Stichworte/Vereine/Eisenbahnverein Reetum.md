@@ -12,15 +12,16 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Lokschuppen am Bahnhof
+Der Verein hält zwei Dampfloks und sechs Waggons betriebsfähig, dazu ein Museum und eine Modellanlage
 
 ## Stichworte
-- 15 bis 20 Leute, die zwei Dampfloks und sechs Waggons betriebsfähig halten, dazu Museum und Modellanlage
-- Museumsfahrten nach Langby von Ostern bis Oktober
-- Vorsitz: Jürgen Ostermann (63)
+- Mitglieder: 15 bis 20
+- Sitz: Lokschuppen am Bahnhof (R-42)
+- Jürgen Ostermann (63), Vorsitzender des Eisenbahnvereins Reetum — ist pensionierter Lokführer.
+- Von Ostern bis Oktober fährt sonntags der Museumszug nach Langby und zurück
 
 ## Verbunden mit
 - [[Reetum]] · [[Jürgen Ostermann]] · [[Langby]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Bewahren]]
+- [[Vereinsbuch_der_Lundharde#Eisenbahnverein Reetum]]

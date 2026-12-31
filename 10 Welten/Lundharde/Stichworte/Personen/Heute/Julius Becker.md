@@ -21,10 +21,9 @@ tags: [lundharde, stichwort, person, entwurf]
 22 Jahre · Torwart
 
 ## Stichworte
-- Kader (Landesliga). Trainer: Maik Hartmann (49)
 
 ## Verbunden mit
-- [[Maik Hartmann]]
+- 
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Kader]]

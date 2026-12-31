@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 - Markt und Grachten; oranje Fähnchen, Flohmarkt für Kinder, der Hollandsche Kring richtet es aus
 
 ## Verbunden mit
-- [[Frederikskoog]]
+- [[Frederikskoog]] · [[Hollandsche Kring Frederikskoog]]
 
 ## Fundstellen
 - [[Kreisterminkalender_der_Lundharde#01 · Frederikskoog]]

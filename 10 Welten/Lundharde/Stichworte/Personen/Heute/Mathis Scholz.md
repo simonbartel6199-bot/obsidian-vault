@@ -21,11 +21,9 @@ tags: [lundharde, stichwort, person, entwurf]
 29 Jahre · Außen
 
 ## Stichworte
-- Kader Herren (2
-- Bundesliga). Trainer: Peter Vogel (56)
 
 ## Verbunden mit
-- [[Peter Vogel]]
+- 
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Kader Herren]]

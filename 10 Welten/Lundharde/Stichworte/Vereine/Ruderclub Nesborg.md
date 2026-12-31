@@ -12,14 +12,17 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Bootshaus am Kanal
+Im Juni hat der Club eine eigene Regatta auf dem Kanal, im August die Querfahrt gegen Reetum (Kapitel 10)
 
 ## Stichworte
-- Gegründet 1887. 70 Mitglieder
-- Training dienstags und donnerstags abends
+- Gegründet: 1887
+- Mitglieder: 70
+- Sitz: Bootshaus am Kanal, Herrenstraße 6 (N-41)
+- Training: dienstags und donnerstags abends
+- Eckhard Beck (61), Vorsitzender des Ruderclubs Nesborg
 
 ## Verbunden mit
-- [[Nesborg]] · [[Eckhard Beck]] · [[Querfahrt (Reetum)]]
+- [[Nesborg]] · [[Eckhard Beck]] · [[Tino Westphal]] · [[Reetum]] · [[Herrenstraße]] · [[Querfahrt (Reetum)]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Ruderclub Nesborg]]
