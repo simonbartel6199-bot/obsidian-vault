@@ -22,6 +22,8 @@ tags: [idee]
 
 „Handball bekommt eine led werbebande zwischen Feld und Zuschauer. bei den Bänken der Teams und auf Höhe der Mittellinie wo die offiziellen sitzen kommt keine hin. Die Bande im Eishockey wird auch eine led werbebande. Das Kleinfeldfußball bekommt einen Käfig wie er üblich ist, zwei ersatzbänke und ebenfalls werbebanden mit LEDs unter dem Netz des Käfigs.“ (Simon, 31.12.2026)
 
+„Eishockey braucht noch Ersatzbänke und strafkabinen. Und es braucht einen Weg von den umkleiden aufs Feld“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Das Äußere hat Simon angenommen (31.12.2026). Alle Maße, Farben und Einzelheiten darunter sind ein Vorschlag von Claude *(Entwurf)*.
 
@@ -34,10 +36,10 @@ Fest ist, was oben in Simons Worten steht. Das Äußere hat Simon angenommen (31
 ## Plätze *(Entwurf)*
 | Belegung | Plätze | Hinweis |
 |---|---|---|
-| Handball | 11.036 | davon 584 auf ausfahrbaren Tribünen nah am Feld |
-| Eishockey | 10.452 | |
-| Kleinfeldfußball | 10.452 | |
-| Konzert | 8.562 | 6.622 Sitze und 1.940 Stehplätze; hinter der Bühne bleibt frei |
+| Handball | 10.966 | davon 584 auf ausfahrbaren Tribünen nah am Feld |
+| Eishockey | 10.382 | |
+| Kleinfeldfußball | 10.382 | |
+| Konzert | 8.492 | 6.552 Sitze und 1.940 Stehplätze; hinter der Bühne bleibt frei |
 
 In jeder Zahl stecken 100 Rollstuhlplätze. Sie liegen in der obersten Reihe von Rang 1 und sind von Umlauf 1 ohne Stufen erreichbar.
 
@@ -55,7 +57,7 @@ In jeder Zahl stecken 100 Rollstuhlplätze. Sie liegen in der obersten Reihe von
 ## Ränge und Umläufe *(Entwurf)*
 | Rang | Reihen | Sitze | Neigung | Sichtlinie (C-Wert) |
 |---|---|---|---|---|
-| Rang 1 | 13 | 4.076 | 29° | 97 bis 116 mm |
+| Rang 1 | 13 | 4.006 | 29° | 97 bis 116 mm |
 | Rang 2 | 7 | 3.068 | 34° | 69 bis 85 mm |
 | Rang 3 | 6 | 3.208 | 35° | 60 bis 68 mm |
 
@@ -73,7 +75,7 @@ Rang 2 beginnt 9,6 m und Rang 3 17,6 m hinter der ersten Reihe. An jeder Balustr
 
 **Wand mit Buden.** Auf jedem Umlauf steht zwischen Gang und Rang eine Wand. An ihr reihen sich 52 Imbissbuden ohne Lücke aneinander, unterbrochen nur von den 14 Türen. Vorn in der Mitte liegen auf jeder Ebene links und rechts der Tür zu Block 2 der Fanshop Handball und der Fanshop Eishockey. Toiletten stehen als Inseln auf Umlauf 1 und 2; Umlauf 3 ist dafür zu schmal.
 
-Die Türen nach draußen sind zusammen 91 m breit. Nach der Bemessung der bayerischen Versammlungsstättenverordnung (1,20 m je 200 Personen) wären rund 67 m nötig. Treppenhäuser und Rettungswege im Inneren sind noch nicht geplant.
+Die Türen nach draußen sind zusammen 91 m breit. Nach der Bemessung der bayerischen Versammlungsstättenverordnung (1,20 m je 200 Personen) wären rund 66 m nötig. Treppenhäuser und Rettungswege im Inneren sind noch nicht geplant.
 
 ## Dach und Licht *(Entwurf)*
 Beide Vorbilder sind kombiniert: Außen und in der Konstruktion gilt das Allegiant Stadium, für das Licht im Innenraum die Little Caesars Arena.
@@ -104,15 +106,22 @@ Der LED-Boden ist fest eingebaut und füllt die ganze Eisfläche, 1.738 m². Der
 
 | Belegung | Höhe | Lage |
 |---|---|---|
-| Handball | 0,8 m | zur Straße auf voller Länge und hinter beiden Toren; auf der Bankseite nur außen, ab 13,6 m von der Mittellinie |
+| Handball | 0,8 m | zur Straße auf voller Länge und hinter beiden Toren; auf der Bankseite nur außen, ab 14,6 m von der Mittellinie |
 | Eishockey | 1,07 m, davon 0,84 m LED | rundum; gelbe Trittleiste und Schutzglas bleiben |
 | Kleinfeldfußball | 1,0 m | rundum im Käfig, offen nur an den Toren und den zwei Türen |
 
 - **Handball:** Die Mitte der Bankseite bleibt frei für zwei Bänke mit je 10 m und den Zeitnehmertisch. Die Bande steht 2 m neben und 3 m hinter dem Feld. So sieht man von den ausfahrbaren Tribünen fast überall noch die Linie. Die Ecken bleiben offen für die Spieler.
 - **Käfig:** unten die LED-Bande, darüber ein Ballfangnetz bis 4 m Höhe an Stahlpfosten. Nach oben ist er offen, damit der Videowürfel frei zu sehen ist.
-- **Ersatzbänke beim Fußball:** zwei Stück zu 8 m, außerhalb des Käfigs, jede mit einer eigenen Tür zum Feld.
+- **Ersatzbänke beim Fußball:** zwei Stück zu 5,4 m, außerhalb des Käfigs, jede mit einer eigenen Tür zum Feld.
+
+**Bänke und Strafkabinen beim Eishockey.**
+- **Spielerbänke:** eine je Team auf der Seite der Umkleiden, 2 bis 13,75 m von der Mittellinie. Jede hat zwei Türen in der Bande, Schutzglas zu den Zuschauern und Platz für die Trainer hinter den Spielern.
+- **Strafkabinen:** gegenüber, jedes Team auf der Seite seiner Bank. Jede ist 4,2 m lang, rundum verglast und hat eine eigene Tür. Dazwischen sitzen die Zeitnehmer.
+
+**Umkleiden und Tunnel.** Unter dem Rang liegt für jedes Team eine Umkleide von rund 82 m². Daneben führt ein eigener Tunnel, 3 m breit, unter Rang 1 hindurch direkt ans Feld. Beim Eishockey endet er genau vor der äußeren Tür der Spielerbank. Der Boden ist mit Gummimatten für Schlittschuhe belegt. Für die Tunnel fallen in den untersten fünf Reihen zusammen 70 Sitze weg.
 
 ## Grenzen
+- **Sackgassen in den Reihen:** Neben den Tunneln erreicht man die untersten fünf Reihen nur noch von einer Seite. Auch das müsste für eine Genehmigung geprüft werden.
 - **Hinter jeder Bande** verschwindet für die vorderen Reihen auf der nahen Seite ein Streifen Boden: beim Handball rund 1 m, beim Eishockey 2 m, beim Fußball knapp 3 m. Das ist in echten Hallen auch so.
 - **Abstand der Handballbande:** Im Europapokal darf sie nur 1 bis 1,5 m vom Feld stehen. Dafür müsste sie näher heran, und die vorderen Reihen sähen weniger von der Linie.
 - **Eis über LED** gibt es schon, aber kleiner und anders gebaut: In Jihlava (seit 2025) und in Guelph (seit September 2026) sind dünne LED-Folien als Werbeflächen in das Eis eingefroren. Eine ganze Eisfläche über einem begehbaren LED-Glasboden habe ich nirgends gefunden.
@@ -142,6 +151,8 @@ Kein Kanon, nur zur Orientierung.
 | Bänke und Zeitnehmertisch | Bänke 1,5 m, Tisch 1 m von der Seitenlinie | [HBL](https://www.opel-hbl.de/downloads/HBL/HBL_GmbH/Downloads_2026_27/20260702_KRO_-_Richtlinie_fur_infrastrukturelle_Anforderungen_an_Spiele_der_Lizenzligen.pdf) |
 | LED-Bande Eishockey | rundum in der Bande, zuerst in Tampere 2021 | [Nokia Arena](https://nokiaarena.fi/en/unique-led-boards-to-tampere-deck-arena-2), [Vepe](https://vepeicepro.com/product/led-360) |
 | Fußballkäfig | Bande rund 1 m, mit Netz 3 bis 5 m hoch | [Stadionwelt](https://www.stadionwelt.de/fachwissen/20968/banden-zaeune-netze-sicherheit-und-belastbarkeit), [SoccerGround](https://www.soccerground.com/de/fussballkaefig) |
+| Bänke Eishockey | Spielerbank mindestens 10 × 1,5 m mit zwei Türen, Strafbank mindestens 4 × 1,5 m gegenüber | [IIHF-Regelbuch 2026/27](https://blob.iihf.com/iihf-media/iihfmvc/media/downloads/rule%20book/2026-27_iihf_rule_book.pdf) |
+| Umkleiden | mindestens 80 m² je Team bei Weltmeisterschaften | [IIHF Event Code](https://blob.iihf.com/iihf-media/iihfmvc/media/downloads/regulations/2026/2026_iihf_event_code_-_divisions_world_championships_1.pdf) |
 | Größe | SAP Garden in München, 11.500 Plätze | |
 
 ## Modell und Skript

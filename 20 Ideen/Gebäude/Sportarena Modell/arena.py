@@ -47,9 +47,13 @@ BODEN_HOEHE = 0.36                  # Oberkante des fest eingebauten LED-Bodens 
 EIS_DICKE = 0.04                    # klares Eis über dem LED-Boden
 FELD = 8.0                          # Kantenlänge der Folienkissen; alle Träger darunter liegen auf diesem Raster
 HB_BANDE = (23.0, 12.0, 0.80)       # LED-Bande beim Handball: Abstand von der Mitte hinter dem Tor und an der Seite, Höhe
-HB_FREI = 13.6                      # auf der Bankseite steht die Bande erst ab hier; Bänke und Zeitnehmertisch bleiben frei
+HB_FREI = 14.6                      # auf der Bankseite steht die Bande erst ab hier; Bänke und Zeitnehmertisch bleiben frei
 KAEFIG = (23.0, 14.0, 1.0, 4.0)     # Fußballkäfig: halbe Länge, halbe Breite, Höhe der Bande, Oberkante des Netzes
 KAEFIG_TUER = (2.2, 3.4)            # Tür je Mannschaft neben der Ersatzbank (Abstand von der Mittellinie)
+TUNNEL = (10.75, 13.75, 5)          # Spielertunnel je Team auf der Bankseite: von x, bis x, Zahl der Reihen darüber, die wegfallen
+KABINE = (1.0, 10.55, 11.0, 19.6)   # Umkleide neben dem Tunnel: von x, bis x, Abstand von der ersten Reihe vorn und hinten
+SPIELERBANK = (2.0, 13.75)          # Eishockey: Spielerbank von x, bis x; die äußere Tür liegt genau vor dem Tunnel
+STRAFBANK = (3.5, 7.7)              # Eishockey: Strafkabine von x, bis x; dazwischen sitzen die Zeitnehmer
 BUEHNE = (-29.0, -15.0, 22.0, 1.6)  # von x, bis x, Breite, Höhe
 
 # ---------------------------------------------------------------- Form der Ränge
@@ -136,7 +140,7 @@ FARBEN = {
     "ziegel": (.46, .23, .17), "stein": (.72, .67, .58), "putz_a": (.80, .74, .62), "putz_b": (.63, .70, .72), "putz_c": (.74, .56, .47), "putz_d": (.84, .82, .78),
     "dach": (.27, .26, .27), "fenster_an": (1.0, .82, .52), "fenster_aus": (.16, .20, .25), "laden": (1.0, .90, .72), "strasse": (.20, .21, .23), "gehweg": (.56, .55, .53),
     "gleis": (.55, .57, .60), "markierung": (.90, .90, .88), "stamm": (.30, .22, .16), "laub": (.22, .40, .18), "laterne": (1.0, .88, .66),
-    "tuer": (.62, .16, .14), "trikot_a": (1.0, .48, .10), "trikot_b": (.06, .37, .84), "kiosk": (.13, .15, .18), "theke": (1.0, .78, .45), "holz": (.55, .38, .24), "abdeckung": (.50, .52, .54), "buehne": (.06, .06, .07), "strahler": (1.0, 1.0, .96),
+    "tuer": (.62, .16, .14), "trikot_a": (1.0, .48, .10), "trikot_b": (.06, .37, .84), "team_a": (1.0, .48, .10), "team_b": (.12, .44, .88), "kiosk": (.13, .15, .18), "theke": (1.0, .78, .45), "gummi": (.10, .105, .115), "spind": (.42, .30, .20), "holz": (.55, .38, .24), "abdeckung": (.50, .52, .54), "buehne": (.06, .06, .07), "strahler": (1.0, 1.0, .96),
     "lkw": (.86, .87, .88), "wuerfel": (.05, .055, .065), "netz": (.95, .95, .95, .25), "fangnetz": (.92, .95, .97, .10), "tele": (.36, .38, .41), "vorhang": (.05, .05, .06),
 }
 TEILE = {}
@@ -211,6 +215,9 @@ def tor_schnitt(k, i, r):
     if r == 0 and i < TOR_REIHEN and k in (8, 9):
         a = 1 - TOR_BREITE / 2 / CZ
         return (0, a) if k == 8 else (1 - a, 1)
+    if r == 0 and i < TUNNEL[2] and k in (14, 17):
+        a = (TUNNEL[1] - TUNNEL[0]) / (CX / 2)
+        return (0, 1 - a) if k == 14 else (a, 1)
     return (0, 1)
 
 
@@ -246,10 +253,12 @@ def raenge():
         if r:
             streifen(teil("Schale", "Unterseiten", "beton_dunkel"), d0, Y[0] - .35, HINTEN[r], Y[-1] - .35)
         else:
-            streifen(teil("Schale", "Unterseiten", "beton_dunkel"), HINTEN[0], 0, HINTEN[0], Y[-1] - .4, set(range(28)) - {8, 9})
+            streifen(teil("Schale", "Unterseiten", "beton_dunkel"), HINTEN[0], 0, HINTEN[0], Y[-1] - .4, set(range(28)) - {8, 9, 14, 17})
+            for k in (14, 17): feld(teil("Schale", "Unterseiten", "beton_dunkel"), BL[k], *tor_schnitt(k, 0, 0), HINTEN[0], 0, HINTEN[0], Y[-1] - .4)
         # Glasbrüstung über dem LED-Band
         g = teil("Schale", "Brüstungen", "gelaender")
-        streifen(g, d0 - .04, Y[0] + (.0 if r == 0 else .12), d0 - .04, Y[0] + .95, set(range(28)) - ({8, 9} if r == 0 else set()))
+        streifen(g, d0 - .04, Y[0] + (.0 if r == 0 else .12), d0 - .04, Y[0] + .95, set(range(28)) - ({8, 9, 14, 17} if r == 0 else set()))
+        for k in (14, 17) if r == 0 else (): feld(g, BL[k], *tor_schnitt(k, 0, 0), d0 - .04, Y[0], d0 - .04, Y[0] + .95)
     # Wand der Zufahrt
     w = teil("Schale", "Zufahrt", "beton"); h = hoehen(0)[TOR_REIHEN] - .3; x1 = HX + HINTEN[0] + 17.1
     for s in (-1, 1):
@@ -258,6 +267,51 @@ def raenge():
             kasten(w, HX + i * REIHE, HX + (i + 1) * REIHE, 0, y, s * 3 - .1, s * 3 + .1)
     kasten(w, HX + TOR_REIHEN * REIHE, x1, h - .25, h, -3.1, 3.1)
     kasten(w, HX + TOR_REIHEN * REIHE, HX + TOR_REIHEN * REIHE + .2, h, hoehen(0)[TOR_REIHEN], -3.1, 3.1)
+    kabinen()
+
+
+def kabinen():
+    """Je Team ein Tunnel unter Rang 1 und daneben die Umkleide. Links Heim, rechts Gast."""
+    a, b, n = TUNNEL; k0, k1, d0, d1 = KABINE; Y = hoehen(0); h = Y[n] - .3; H = 3.0; z = lambda d: -HZ - d
+    w, g, m = teil("Schale", "Spielertunnel", "beton"), teil("Schale", "Tunnelgeländer", "gelaender"), teil("Umlauf", "Gummimatten", "gummi")
+    li, ho, sp = teil("Umlauf", "Kabinenlicht", "strahler"), teil("Umlauf", "Kabinenbänke", "holz"), teil("Umlauf", "Spinde", "spind")
+    for s in (-1, 1):
+        q = lambda t, x0, x1, y0, y1, e0, e1: kasten(t, *sorted((s * x0, s * x1)), y0, y1, z(e1), z(e0))
+        farbe = "team_a" if s < 0 else "team_b"; f = teil("Umlauf", "Teamfarben", farbe)
+        for x in (a, b):
+            for i in range(n):
+                q(w, x - .08, x + .08, 0, Y[i], i * REIHE, (i + 1) * REIHE); q(g, x - .02, x + .02, Y[i], Y[i] + .95, i * REIHE, (i + 1) * REIHE)
+            q(w, x - .08, x + .08, 0, h, n * REIHE, HINTEN[0]); q(f, x + (.09 if x == a else -.11), x + (.11 if x == a else -.09), 1.25, 1.45, .2, HINTEN[0])
+        q(w, a - .08, b + .08, h, Y[n], n * REIHE, n * REIHE + .2); q(w, a - .08, b + .08, h, h + .2, n * REIHE, HINTEN[0]); q(g, a, b, Y[n], Y[n] + .95, n * REIHE - .02, n * REIHE + .02)
+        q(li, (a + b) / 2 - .06, (a + b) / 2 + .06, h - .06, h, n * REIHE + .3, HINTEN[0])
+        # Matte: vom Spielfeldrand über eine flache Rampe bis vor die Umkleide
+        X0, X1 = s * (a + .3), s * (b - .3)
+        viereck(m, (X0, BODEN_HOEHE, z(-ABSTAND + .2)), (X1, BODEN_HOEHE, z(-ABSTAND + .2)), (X1, BODEN_HOEHE, z(0)), (X0, BODEN_HOEHE, z(0)))
+        viereck(m, (X0, BODEN_HOEHE, z(0)), (X1, BODEN_HOEHE, z(0)), (X1, .01, z(5.4)), (X0, .01, z(5.4))); viereck(m, (X0, .01, z(5.4)), (X1, .01, z(5.4)), (X1, .01, z(d1)), (X0, .01, z(d1)))
+        r = teil("Umlauf", "Rampe im Tunnel", "keller"); viereck(r, (s * a, BODEN_HOEHE - .02, z(0)), (s * b, BODEN_HOEHE - .02, z(0)), (s * b, -.01, z(5.4)), (s * a, -.01, z(5.4)))
+        # Gang und Umkleide
+        c = teil("Umlauf", "Umkleiden", "putz_d"); t0, t1 = 14.0, 15.4
+        q(c, b - .08, b + .08, 0, H, HINTEN[0], d1); q(c, k1, k1 + .2, 0, H, d0, t0); q(c, k1, k1 + .2, 0, H, t1, d1); q(c, k1, k1 + .2, 2.3, H, t0, t1)
+        q(c, k0 - .1, k0, 0, H, d0, d1); q(c, k0 - .1, k1 + .2, 0, H, d0 - .1, d0); q(c, k0 - .1, k1 + .2, 0, H, d1, d1 + .1); q(c, k0 - .1, b + .08, H, H + .1, HINTEN[0], d1 + .1)
+        q(f, k0, k1, 0, .015, d0, d1); q(m, k0 + 1.5, k1 - .01, .015, .025, d0 + 1.5, d1 - 1.5); q(f, b - .1, b - .08, 1.25, 1.45, HINTEN[0], d1)
+        for e in (d0 + 2.4, d1 - 2.4): q(li, k0 + 1.5, k1 - 1.5, H - .05, H, e - .08, e + .08)
+        q(li, (a + b) / 2 - .06, (a + b) / 2 + .06, H - .05, H, HINTEN[0] + .3, d1)
+        # Plätze an drei Wänden: Bank, Spind, Trikot
+        for e, v in ((d0, 1), (d1, -1)):
+            q(ho, k0 + .1, k1 - .1, .42, .47, *sorted((e, e + v * .5))); i = 0
+            while k0 + .1 + i * .85 < k1 - .1:
+                x = k0 + .1 + i * .85; q(sp, x - .02, x + .02, .47, 2.1, *sorted((e, e + v * .45))); i += 1
+                if x + .85 < k1: q(f, x + .2, x + .65, 1.05, 1.65, *sorted((e + v * .1, e + v * .16)))
+            q(sp, k0 + .1, k1 - .1, 2.1, 2.14, *sorted((e, e + v * .5)))
+        q(ho, k0, k0 + .5, .42, .47, d0 + .5, d1 - .5); q(sp, k0, k0 + .5, 2.1, 2.14, d0 + .5, d1 - .5)
+        for i in range(10):
+            e = d0 + .55 + i * .83; q(sp, k0, k0 + .45, .47, 2.1, e - .02, e + .02)
+            if i < 9: q(f, k0 + .1, k0 + .16, 1.05, 1.65, e + .2, e + .63)
+        # Schilder
+        x = s * (k1 + .23); e = [z(t0 - .1), z(t1 + .1)] if s > 0 else [z(t1 + .1), z(t0 - .1)]; nr = 29 if s < 0 else 30
+        SCHILDER.append([round(v, 2) for v in (x, e[0], x, e[1], 2.38, 2.58)] + [nr])
+        l, r_ = sorted((s * (a + .3), s * (b - .3))); SCHILDER.append([round(v, 2) for v in (l, z(n * REIHE) + .03, r_, z(n * REIHE) + .03, h - .02, h + .28)] + [nr])
+        SCHILDER.append([round(v, 2) for v in (r_ - .6, z(HINTEN[0]) - .05, l + .6, z(HINTEN[0]) - .05, h - .34, h - .1)] + [31])
 
 
 # ---------------------------------------------------------------- Umläufe
@@ -680,7 +734,7 @@ def tor(g, x, s, br, ho, tiefe, y):
 
 
 TELE = []; STEH = []
-BANK = {"Handball": [], "Eishockey": [], "Fussball": []}     # Teams und Offizielle: (x, z, wer) mit 0 Heim, 1 Gast, 2 offiziell; Blick zum Feld
+BANK = {"Handball": [], "Eishockey": [], "Fussball": []}     # Teams und Offizielle: (x, z, wer, Drehung, steht, Höhe) mit 0 Heim, 1 Gast, 2 offiziell
 
 
 def belegungen():
@@ -747,6 +801,38 @@ def sicht_bande():
     return o
 
 
+def eis_kabinen():
+    """Eishockey: Spielerbänke, gegenüber die Strafkabinen, dazwischen der Platz der Zeitnehmer."""
+    gl, po, ho, bo, li = (teil("Eishockey", n, f) for n, f in (("Schutzglas Bänke", "gelaender"), ("Glaspfosten", "stahl"), ("Spieler- und Strafbänke", "holz"), ("Boden der Bänke", "gummi"), ("Türrahmen in der Bande", "schwarz")))
+    hi, ob = 16.42, 2.3
+    def glas(p, q, y0=0):
+        viereck(gl, (p[0], y0, p[1]), (q[0], y0, q[1]), (q[0], ob, q[1]), (p[0], ob, p[1])); n = max(1, round(math.dist(p, q) / 2.1))
+        for i in range(n + 1):
+            x, z = p[0] + (q[0] - p[0]) * i / n, p[1] + (q[1] - p[1]) * i / n; kasten(po, x - .025, x + .025, 0, ob, z - .025, z + .025)
+        kasten(po, *sorted((p[0] - .02, q[0] + .02)), ob, ob + .04, *sorted((p[1] - .02, q[1] + .02)))
+    def tuer(x0, x1, v):
+        x0, x1 = sorted((x0, x1)); z = v * 14.95
+        for x in (x0, x1): kasten(li, x - .02, x + .02, .02, BANDE + .01, z - .025, z + .025)
+        kasten(po, x1 - .16, x1 - .08, BANDE - .02, BANDE + .05, z - .05, z + .2)
+    a, b = SPIELERBANK; c, d = STRAFBANK; t = TUNNEL[0]
+    for s in (-1, 1):
+        w = int(s > 0); X = lambda u, v: sorted((s * u, s * v))
+        # Spielerbank: Podest, damit die Spieler über die Bande sehen; außen ebenerdig zum Tunnel
+        kasten(bo, *X(a, t), 0, .2, -hi, -15.16); kasten(ho, *X(a + 1.1, t - .3), .62, .69, -15.82, -15.46)
+        for u in (a + 1.3, (a + t) / 2 + .4, t - .5): kasten(po, s * u - .03, s * u + .03, .2, .62, -15.7, -15.58)
+        glas((s * a, -hi), (s * (t - .1), -hi)); glas((s * a, -15.15), (s * a, -hi)); glas((s * b, -15.15), (s * b, -hi))
+        tuer(s * (a + .15), s * (a + 1), -1); tuer(s * (t + .7), s * (t + 1.7), -1)
+        BANK["Eishockey"] += [(s * (a + 1.35 + i * .56), -15.64, w, 0, 0, .2) for i in range(13)] + [(s * u, -16.16, 2, 0, 1, .2) for u in (4.4, 6.6, 8.9)]
+        # Strafkabine: eigene Tür, Glas nach hinten und zu den Seiten
+        kasten(bo, *X(c, d), 0, .2, 15.16, hi); kasten(ho, *X(c + .3, d - 1.2), .62, .69, 15.75, 16.1)
+        for u in (c + .5, d - 1.4): kasten(po, s * u - .03, s * u + .03, .2, .62, 15.9, 16.0)
+        glas((s * c, hi), (s * d, hi)); glas((s * c, 15.15), (s * c, hi)); glas((s * d, 15.15), (s * d, hi)); tuer(s * (d - .2), s * (d - 1.05), 1)
+        BANK["Eishockey"] += [(s * (d - .5), 16.1, 2, math.pi, 1, .2)] + [(s * (c + .7), 15.92, w, math.pi, 0, .2)] * (s > 0)
+    # Zeitnehmer in der Mitte
+    glas((-c, hi), (c, hi)); kasten(bo, -c, c, 0, .2, 15.16, hi); kasten(teil("Eishockey", "Zeitnehmertisch", "schwarz_hell"), -c + .4, c - .4, .92, .97, 15.18, 15.62)
+    kasten(ho, -c + .5, c - .5, .62, .69, 15.85, 16.2); BANK["Eishockey"] += [(x, 16.02, 2, math.pi, 0, .2) for x in (-2.2, -1.1, 0, 1.1, 2.2)]
+
+
 def spielfeld():
     banden_bau()
     # Eishockey: Bande, Leiste, Schutzglas, Spielerbänke
@@ -759,27 +845,25 @@ def spielfeld():
         n = max(1, round(math.dist((x0, z0), (x1, z1)) / 2.4))
         for i in range(n):
             q = [(x0 + (x1 - x0) * s / n, z0 + (z1 - z0) * s / n) for s in (i, i + 1)]; mx, mz = (q[0][0] + q[1][0]) / 2, (q[0][1] + q[1][1]) / 2
-            if mz < 0 and 2 < abs(mx) < 13 and abs(mz) > 14.9: continue      # offen vor den Bänken
+            if mz < 0 and 2 < abs(mx) < 14 and abs(mz) > 14.9: continue      # offen vor den Bänken
             h = BANDE + (GLAS_TOR if abs(mx) > 22 else GLAS_SEITE); viereck(gl, (q[0][0], BANDE, q[0][1]), (q[1][0], BANDE, q[1][1]), (q[1][0], h, q[1][1]), (q[0][0], h, q[0][1]))
     for s in (-1, 1):
-        kasten(teil("Eishockey", "Spielerbänke", "holz"), s * 7.5 - 5, s * 7.5 + 5, .45, .52, -16.4, -15.9)
-        kasten(teil("Eishockey", "Strafbänke", "holz"), s * 5 - 2, s * 5 + 2, .45, .52, 15.9, 16.4)
         tor("Eishockey", s * 26, s, 1.83, 1.22, 1.1, EIS_DICKE)
     for s in (-1, 1):
         w = int(s > 0)
         BANK["Handball"] += [(s * 8 - 4.7 + 9.4 * i / 12, -11.75, w) for i in range(13)]
-        BANK["Eishockey"] += [(s * 7.5 - 4.7 + 9.4 * i / 13, -16.2, w) for i in range(14)]
-        BANK["Fussball"] += [(s * 8 - 3.7 + 7.4 * i / 8, -15.65, w) for i in range(9)]
+        BANK["Fussball"] += [(s * 6.6 - 2.4 + 4.8 * i / 8, -15.65, w) for i in range(9)]
     BANK["Handball"] += [(x, -12.35, 2) for x in (-1.35, -.45, .45, 1.35)]
     kasten(teil("Handball", "Wechselbänke", "holz"), -1.8, 1.8, .42, .5, -12.55, -12.15)
+    eis_kabinen()
     # LED-Boden fest eingebaut; bei Konzerten liegt eine Abdeckung für das Publikum darauf
     flaeche(teil("Spielfeld", "LED-Boden Unterbau", "schwarz"), rund(*EIS), -.012)
     flaeche(teil("Konzert", "Abdeckung", "abdeckung"), rund(*EIS), .04)
     for s in (-1, 1):
         tor("Handball", s * 20, s, 3, 2, 1.0, 0); tor("Fussball", s * 23, s, 4, 2, 1.0, 0)
         kasten(teil("Handball", "Wechselbänke", "holz"), s * 8 - 5, s * 8 + 5, .42, .5, -11.9, -11.5)
-        kasten(teil("Fussball", "Ersatzbänke", "holz"), s * 8 - 4, s * 8 + 4, .42, .5, -15.8, -15.4); kasten(teil("Fussball", "Ersatzbänke", "holz"), s * 8 - 4, s * 8 + 4, .6, .95, -15.84, -15.8)
-        for x in (-3.8, 0, 3.8): kasten(teil("Fussball", "Bankgestell", "schwarz_hell"), s * 8 + x - .04, s * 8 + x + .04, 0, .95, -15.84, -15.76); kasten(teil("Fussball", "Bankgestell", "schwarz_hell"), s * 8 + x - .04, s * 8 + x + .04, 0, .42, -15.5, -15.42)
+        kasten(teil("Fussball", "Ersatzbänke", "holz"), s * 6.6 - 2.7, s * 6.6 + 2.7, .42, .5, -15.8, -15.4); kasten(teil("Fussball", "Ersatzbänke", "holz"), s * 6.6 - 2.7, s * 6.6 + 2.7, .6, .95, -15.84, -15.8)
+        for x in (-2.6, 0, 2.6): kasten(teil("Fussball", "Bankgestell", "schwarz_hell"), s * 8 + x - .04, s * 8 + x + .04, 0, .95, -15.84, -15.76); kasten(teil("Fussball", "Bankgestell", "schwarz_hell"), s * 8 + x - .04, s * 8 + x + .04, 0, .42, -15.5, -15.42)
     kasten(teil("Handball", "Zeitnehmertisch", "schwarz_hell"), -2, 2, 0, .75, -11.9, -11.3)
     # Ausziehbare Tribünen beim Handball: Stirnseiten 5 Reihen, zur Straße 3 Reihen
     t = teil("Handball", "Ausziehtribünen", "tele")
@@ -862,10 +946,10 @@ def pack(liste):
 
 def daten():
     rr = lambda p: [[round(a, 2), round(b, 2)] for a, b in p]; rr3 = lambda p: [[round(a, 3), round(b, 3)] for a, b in p]
-    return dict(banden={k: dict(v, linien=[rr3(l) for l in v["linien"]]) for k, v in banden().items()}, strasse=STRASSE, umlauf=UMLAUF, decke=DECKE, eis=EIS, boden=BODEN, bodenHoehe=BODEN_HOEHE, wuerfel=WUERFEL, buehne=BUEHNE[:3] + (BUEHNE[3] + BODEN_HOEHE,), front=FRONT, medien=MEDIEN_AB, led=LED_BAND,
+    return dict(tunnel=TUNNEL, banden={k: dict(v, linien=[rr3(l) for l in v["linien"]]) for k, v in banden().items()}, strasse=STRASSE, umlauf=UMLAUF, decke=DECKE, eis=EIS, boden=BODEN, bodenHoehe=BODEN_HOEHE, wuerfel=WUERFEL, buehne=BUEHNE[:3] + (BUEHNE[3] + BODEN_HOEHE,), front=FRONT, medien=MEDIEN_AB, led=LED_BAND,
                 schilder=SCHILDER, traeger=TRAEGER, eisDicke=EIS_DICKE, feld=FELD, form=dict(cx=CX, cz=CZ, r=R0, aussen=AUSSEN, ring=RING), streben=streben(),
                 baender=[dict(p=rr(ring(d - .06)), y=round(RAENGE[i][1] + BAND_Y[i], 3)) for i, (d, _, _) in enumerate(RAENGE)], dachlinie=dict(p=rr(ring(AUSSEN + 2.24)), y=27.75),
-                sitze=[pack(s) for s in SITZE], rolli=pack(ROLLI), tele=pack(TELE), steh=pack(STEH), bank={k: [[round(x, 2), z, w] for x, z, w in v] for k, v in BANK.items()}, menschen=pack(MENSCHEN))
+                sitze=[pack(s) for s in SITZE], rolli=pack(ROLLI), tele=pack(TELE), steh=pack(STEH), bank={k: [[round(q[0], 2), *q[1:]] for q in v] for k, v in BANK.items()}, menschen=pack(MENSCHEN))
 
 
 def zahlen(netto):
@@ -939,6 +1023,10 @@ def svg_grundriss():
             if k % 2: continue      # nur an den Türen
             a, e = P(q, 0, RAENGE[r][0]), P(q, 0, HINTEN[r]); o.append(f'<line x1="{a[0]:.2f}" y1="{a[1]:.2f}" x2="{e[0]:.2f}" y2="{e[1]:.2f}" stroke="#fff" stroke-width="{GANG}"/>')
     for d, c in ((BUDE[0], "#d9702b"),): o.append(f'<polygon points="{f(ring(d))}" fill="none" stroke="{c}" stroke-width=".5" stroke-dasharray="1.6 .8"/>')
+    for s in (-1, 1):
+        a, b, n = TUNNEL; k0, k1, d0, d1 = KABINE; R = lambda x0, x1, e0, e1, z: o.append(f'<rect x="{min(s * x0, s * x1):.2f}" y="{-HZ - e1:.2f}" width="{x1 - x0:.2f}" height="{e1 - e0:.2f}" {z}/>')
+        R(a, b, 0, n * REIHE, 'fill="#e9e4da"'); R(a, b, n * REIHE, d1, 'fill="#fff" fill-opacity=".35" stroke="#222" stroke-width=".25" stroke-dasharray=".8 .5"')
+        R(k0, k1, d0, d1, f'fill="{"#ff7a1a" if s < 0 else "#0f5fd6"}" fill-opacity=".75" stroke="#222" stroke-width=".25" stroke-dasharray=".8 .5"'); T(s * (k0 + k1) / 2, -HZ - 14.3, "Umkleide", 1.6, "#fff"); T(s * (k0 + k1) / 2, -HZ - 12.4, "Heim" if s < 0 else "Gast", 1.6, "#fff")
     o.append(f'<rect x="{HX}" y="-3" width="{TOR_REIHEN * REIHE}" height="6" fill="#e9e4da"/>')
     o.append(f'<polygon points="{f(rund(*EIS))}" fill="#fff" stroke="#444" stroke-width=".4"/><rect x="-23" y="-14" width="46" height="28" fill="none" stroke="#2f8f4e" stroke-width=".35"/><rect x="-23" y="-12" width="46" height="24" fill="#dff" stroke="#d9702b" stroke-width=".3"/><rect x="-20" y="-10" width="40" height="20" fill="none" stroke="#d9702b" stroke-width=".25"/>')
     for l in banden()["Handball"]["linien"]: o.append(f'<polyline points="{f(l)}" fill="none" stroke="#e0338a" stroke-width=".45"/>')
