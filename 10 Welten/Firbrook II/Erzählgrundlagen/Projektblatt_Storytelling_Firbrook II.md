@@ -45,7 +45,7 @@ dokumentart: leitfaden
 | Seraphina Hudson | Speicherufer 6 | Neustadt, Dachwohnung in einem alten Speicherhaus | [[Wohnungsbuch_Speicherufer_6 II\|Wohnungsbuch Speicherufer 6]] |
 | Levi Keogh | Netzgasse 31 | Fischerwiek, Kammer unter dem Dach im blauen Haus von Forrest Gump | [[Hausbuch_Netzgasse_31 II\|Hausbuch Netzgasse 31]] |
 | Fiora Lozano | Turoldgasse 9 | Neelville, altes Bauernhaus mit Stadel, zur Miete | [[Hausbuch_Turoldgasse_9 II\|Hausbuch Turoldgasse 9]] |
-| Élianne Beauchamp | Ghislainestraße 23 | Gartenfeld, Dachwohnung in einem Backsteinhaus, zusammen mit ihrem Bruder Mathys | *(offen)* |
+| Élianne Beauchamp | Ghislainestraße 23 | Gartenfeld, Dachwohnung in einem Eckhaus aus Backstein, zusammen mit ihrem Bruder Mathys | [[Wohnungsbuch_Ghislainestraße_23 II\|Wohnungsbuch Ghislainestraße 23]] |
 
 ## 4 · Wege
 
