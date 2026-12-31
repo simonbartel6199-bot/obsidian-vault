@@ -32,6 +32,8 @@ tags: [idee]
 
 „Lass uns die Bögen (ab Ende der Säulen) warm-weiß beleuchten als Streifen in der Mitte des Tores von unten gesehen. Und zwischen zwei Tore bzw. Bögen kommen Kandelaber“ (Simon, 31.12.2026)
 
+„Machen wir Wandkandelaber draus. Die Laternen kommen später in die Umgebung“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Mit 67.554 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau, Videowand, Fassade und die Umläufe mit ihren Räumen. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
 
@@ -74,8 +76,7 @@ Sie steht genau am Rand der früheren grauen Fläche und ist mit 48 m so hoch wi
 	- **Unten:** kannelierte dorische Säulen auf Sockeln, dazwischen Rundbögen mit Profilrahmen und Schlussstein. In den Bogenzwickeln sitzen Lorbeerkränze, in ihrer Mitte ein Football. Darüber läuft ein Fries mit Triglyphen und Rosetten.
 	- **Darüber:** ionische Säulen, Balustraden und Fenster mit abwechselnd dreieckigen und runden Giebeln. Den Abschluss bilden Girlanden, Zahnschnitt, Konsolen und Palmetten.
 	- **Licht in den Bögen:** In allen 69 Bögen läuft ein warmweißer Streifen in der Mitte der Laibung, vom Ende der Pfeiler einmal über den Bogen, 24 cm breit. Das Hauptportal hat denselben Streifen am Rand der Kuppel.
-	- **Kandelaber:** 70 Stück, einer vor jedem Pfeiler zwischen zwei Bögen. Sie sind 5,6 m hoch, aus Bronze auf einem Steinsockel, mit fünf Kugelleuchten, und stehen 2,9 m vor der Fassade.
-	- **An den Toren:** zusätzlich eine Laterne in jedem Bogen.
+	- **Wandkandelaber:** 70 Stück, einer an jeder dorischen Säule zwischen zwei Bögen, die Mitte 5,4 m über dem Boden. Sie sind aus Bronze mit goldenem Feld, fünf Arme tragen Kugelleuchten.
 - **Hauptportal:** auf der Logenseite, 16,6 m breit und 19 m hoch, eine Nische mit Halbkuppel, vergoldeten Rosetten und kleinen Säulen zwischen den Türen. Vorbild ist die Rotunde von Ohio. Links und rechts stehen je zwei große korinthische Säulen, darauf vier Footballspieler aus Stein. Die Nische geht nach innen, damit der Kreis von oben rund bleibt.
 - **Obere Hälfte, Glas:** davor laufen drei LED-Leisten, je 3 m hoch, im Zickzack einmal rund um das Stadion. Sie steigen lang und fallen kurz. Grün, Weiß und Gold sind Platzhalter, bis die Vereinsfarben feststehen.
 - **Glasdach:** Zwischen Tribüne und Fassade liegt über dem obersten Umlauf ein Glasdach. Die Tribüne selbst bleibt offen.
@@ -156,7 +157,7 @@ Sie sitzen oben an einer Längsseite, genau an der Mittellinie. Der Riegel erset
 - **Regelbuch:** Fließtext und Plan der NFL nennen für die Sperrlinie an den Seiten verschiedene Maße (6 und 9 Fuß hinter dem weißen Rand). Mit 4,7 m reicht der Platz auch beim größeren Maß bis zur Linie, danach bleiben aber nur rund 10 cm.
 - **Kommentatoren:** Ihr Boden liegt gut 1 m tiefer als die Terrasse dahinter. Stufen und ein stufenloser Zugang in den Riegel fehlen noch.
 - **Fluchtwege des Logenbaus:** Die 5 Treppen reichen nur nach der US-Regel für Tribünen im Freien (nötig 2,6 m, gebaut 4,75 m). Für geschlossene Räume wären 9,9 m nötig.
-- **Noch nicht gebaut:** Mannschaftsbänke, Spielertunnel und Zufahrt aufs Feld, Flutlicht, Umkleiden, Küchen, Lager, Anlieferung und Haustechnik.
+- **Noch nicht gebaut:** die Umgebung mit Laternen (von Simon für später vorgesehen; Entwürfe für Standkandelaber und Laterne liegen in `schmuck.py` bereit), Mannschaftsbänke, Spielertunnel und Zufahrt aufs Feld, Flutlicht, Umkleiden, Küchen, Lager, Anlieferung und Haustechnik.
 - **Durchgang an den Treppen:** Die 2,85 m neben den Treppenhäusern sind für volle Umläufe knapp. Ausweichen lässt sich unter der Tribüne, im oberen Umlauf hinter den Endzonen aber nicht. Laufströme sind nicht gerechnet.
 - **Brandschutz und Glas:** Rauchabzug unter dem Glasdach, Fluchtwege aus den einzelnen Räumen und das Gewicht der Fassade sind nicht geprüft.
 - **Statik, Wind auf Videowand und Fassade und Grundwasser** sind nicht gerechnet.

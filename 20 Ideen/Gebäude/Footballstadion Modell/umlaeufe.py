@@ -280,7 +280,7 @@ def blicke():
 
 def daten(S):
     """Blickpunkte und Schilder für die 3D-Ansicht."""
-    namen = sorted({s[6] for s in SCHILDER}); return dict(schilder=[[round(v, 3) for v in s[:6]] + [namen.index(s[6]), s[7]] for s in SCHILDER], namen=namen, leute=S.pack(LEUTE), lampen=[[round(v, 2) for v in p] for p in LAMPEN], lampenhoehe=schmuck.KANDELABER[1], fassade=FASSADE, blick=blicke())
+    namen = sorted({s[6] for s in SCHILDER}); return dict(schilder=[[round(v, 3) for v in s[:6]] + [namen.index(s[6]), s[7]] for s in SCHILDER], namen=namen, leute=S.pack(LEUTE), lampen=[[round(v, 2) for v in p] for p in LAMPEN], fassade=FASSADE, blick=blicke())
 
 
 def pruefen(S, ok, z):

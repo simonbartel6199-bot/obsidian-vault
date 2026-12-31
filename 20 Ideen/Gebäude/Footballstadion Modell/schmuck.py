@@ -8,7 +8,8 @@ OBERE = (.50, .28)                  # oberes Geschoss: Radius der Säulen in der
 KOLOSSAL = 1.0                      # Säulen am Hauptportal: Radius
 TRIGLYPHEN = 8                      # je Feld im Fries
 BALUSTER = 14                       # je Feld in der Balustrade
-KANDELABER = (2.9, 5.6)             # Abstand vor der Fassade, Höhe
+WANDLICHT = 5.4                     # Wandkandelaber an den unteren Säulen: Höhe der Mitte über dem Gelände
+KANDELABER = 5.6                    # Höhe der freistehenden Kandelaber, vorgesehen für die Umgebung
 STREIFEN = .24                      # Breite der warmweißen Lichtstreifen in den Bögen
 KRANZ = .74                         # Medaillons in den Bogenzwickeln: Radius
 S, D = "stein", "steindunkel"
@@ -84,7 +85,7 @@ def giebel(o, u, b, y, h, n0, n1, rund=False):
 
 
 def laterne(o, u, n, y, oben):
-    """Hängende Laterne unter dem Bogen."""
+    """Für die Umgebung, noch nicht aufgestellt: hängende Laterne."""
     kiste("metall", o, u - .03, u + .03, n - .03, n + .03, y + 1.5, oben); drehform("licht", o, u, n, [(.24, y), (.38, y + 1.1)], 6, 0, False); drehform("metall", o, u, n, [(.46, y + 1.1), (.30, y + 1.35), (.04, y + 1.6)], 6, 0, False); drehform("metall", o, u, n, [(.02, y - .25), (.27, y)], 6, 0, False)
 
 
@@ -97,8 +98,8 @@ def lichtstreifen(o, y, r, n, seg):
 
 
 def kandelaber(o, n, y):
-    """Freistehender Kandelaber aus Bronze auf einem Steinsockel: vier geschwungene Arme und eine Mitte, fünf Kugeln."""
-    h = KANDELABER[1]; b = "bronze"; quader(S, o, -.55, .55, n - .55, n + .55, y, y + .22); quader(S, o, -.42, .42, n - .42, n + .42, y + .22, y + .85); quader(S, o, -.5, .5, n - .5, n + .5, y + .85, y + .97)
+    """Für die Umgebung, noch nicht aufgestellt: freistehender Kandelaber aus Bronze auf einem Steinsockel: vier geschwungene Arme und eine Mitte, fünf Kugeln."""
+    h = KANDELABER; b = "bronze"; quader(S, o, -.55, .55, n - .55, n + .55, y, y + .22); quader(S, o, -.42, .42, n - .42, n + .42, y + .22, y + .85); quader(S, o, -.5, .5, n - .5, n + .5, y + .85, y + .97)
     drehform(b, o, 0, n, [(.36, y + .97), (.36, y + 1.08), (.17, y + 1.3), (.25, y + 1.6), (.11, y + 1.85)], 8, 0, False); drehform(b, o, 0, n, [(.12, y + 1.85), (.08, y + h - 1.75)], 8, .2, False)
     drehform("gold", o, 0, n, [(.10, y + 2.5), (.17, y + 2.58), (.10, y + 2.66)], 6, 0, False); drehform("gold", o, 0, n, [(.09, y + h - 1.75), (.2, y + h - 1.6), (.12, y + h - 1.4)], 6, 0, False); drehform(b, o, 0, n, [(.09, y + h - 1.4), (.05, y + h - .56)], 6, 0, False)
     kugel(o, 0, n, y + h - .27, .27)
@@ -106,6 +107,15 @@ def kandelaber(o, n, y):
         w = PI / 4 + PI / 2 * i; p = lambda q, z: o(q * math.cos(w), n + q * math.sin(w), y + h + z)
         for (q0, z0), (q1, z1) in (((.08, -1.55), (.45, -1.72)), ((.45, -1.72), (.78, -1.52)), ((.78, -1.52), (.82, -1.2))): stab(b, p(q0, z0), p(q1, z1), .07, .07)
         kugel(o, .82 * math.cos(w), n + .82 * math.sin(w), y + h - .92, .23)
+
+
+def wandkandelaber(o, n, y):
+    """Wandkandelaber aus Bronze an einer Säule mit der Vorderkante n: Wappenschild, fünf aufsteigende Arme im Fächer, fünf Kugeln."""
+    b = "bronze"; quader(b, o, -.24, .24, n - .12, n + .05, y - .95, y + .75); quader("gold", o, -.17, .17, n + .05, n + .08, y - .5, y + .3); kiste(b, o, -.32, .32, n - .1, n + .09, y + .75, y + .87); drehform(b, o, 0, n, [(.03, y - 1.45), (.15, y - 1.15), (.24, y - .95)], 6, 0, True); drehform("gold", o, 0, n + .1, [(.02, y - .72), (.16, y - .56), (.02, y - .4)], 6, 0, False)
+    for u, v, h, r in ((-1.0, .30, .35, .22), (-.55, .40, .85, .22), (0, .44, 1.35, .26), (.55, .40, .85, .22), (1.0, .30, .35, .22)):
+        q = [(0, .05, -.55), (u * .55, v * .75, -.72 + .12 * h), (u * .95, v, -.35 + .3 * h), (u, v, h - .28)]
+        for p0, p1 in zip(q, q[1:]): stab(b, o(p0[0], n + p0[1], y + p0[2]), o(p1[0], n + p1[1], y + p1[2]), .07, .07)
+        kugel(o, u, n + v, y + h, r)
 
 
 def kugel(o, u, n, y, r):
@@ -133,7 +143,7 @@ def unten(U):
     for k in range(72):
         if k not in (71, 0):                            # dorische Dreiviertelsäule auf einem Sockel vor jedem Pfeiler
             a = U.am_kreis(k + .5); n = R + .12; quader(S, a, -1.12, 1.12, R - .3, R + 1.2, G, G + .35); quader(S, a, -1.03, 1.03, R - .3, R + 1.1, G + .35, G + sockel - .2); quader(S, a, -1.12, 1.12, R - .3, R + 1.2, G + sockel - .2, G + sockel); quader(D, a, -.66, .66, R + 1.0, R + 1.13, G + .6, G + sockel - .42)
-            saeule(a, 0, n, r, G + sockel, y0, "dorisch", seg); kandelaber(a, R + KANDELABER[0], G); U.LAMPEN.append(a(0, R + KANDELABER[0], G))
+            saeule(a, 0, n, r, G + sockel, y0, "dorisch", seg); wandkandelaber(a, n + r * .97, G + WANDLICHT); U.LAMPEN.append(a(0, R + 1.5, G + WANDLICHT + .7))
         if (k + 1) % 72 <= 2: continue
         o = U.am_kreis(k); bogen(S, o, k0, OFFEN, OFFEN + .30, VORN - .05, VORN + .14); bogen(S, o, k0, OFFEN + .30, OFFEN + .60, VORN - .05, VORN + .27)
         for q0, q1, b0, b1, t in ((-.12, .62, .34, .44, .5), (.62, 1.2, .44, .54, .62)):      # Schlussstein als Konsole
@@ -142,7 +152,6 @@ def unten(U):
         rosette(D, o, 0, k0 + OFFEN + .28, VORN + .56, .24)
         for s in (-1, 1): kranz(o, s * 3.93, k0 + 5.02, VORN, KRANZ)
         lichtstreifen(o, k0, OFFEN, VORN - .65, 14)
-        if U.tor(k) is not None: laterne(o, 0, VORN - .65, k0 + 1.5, k0 + OFFEN)
 
 
 def gebaelk(U):
