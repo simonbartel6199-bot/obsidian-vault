@@ -13,8 +13,6 @@ dokumentart: kanon
 
 ## Übersicht
 
-*(Entwurf)*
-
 | Person | Alter | Zuordnung | Tiefenstufe |
 |---|---|---|---|
 | Graham Hudson | 62 | Seraphinas Vater; lebt außerhalb des Tals | knapp |
@@ -24,8 +22,6 @@ dokumentart: kanon
 ---
 
 ## Graham Hudson
-
-*(Entwurf)*
 
 ### I · Steckbrief
 
@@ -69,8 +65,6 @@ Dass Seraphina heute selbst losfährt, wenn andere in Not sind, hat er mit einem
 ---
 
 ## Joshua Hudson
-
-*(Entwurf)*
 
 ### I · Steckbrief
 

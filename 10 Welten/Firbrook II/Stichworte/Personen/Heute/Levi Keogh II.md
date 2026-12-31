@@ -13,6 +13,7 @@ ort: ["Netzgasse 31"]
 ort_art: "Wohnung"
 wohnort: ["Netzgasse 31"]
 geschwister: ["[[Charlène Keogh II|Charlène Keogh]]"]
+grosseltern: ["[[Wallace Keogh II|Wallace Keogh]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke", "Viertelband_Fischerwiek", "Vollprofil_Simon_Bartel", "Vollprofil_Levi_Keogh"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -363,6 +363,12 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 
 **Winnifred Trickle (76), Bewohnerin am Hang** — fährt mit dem Traktor zum Einkaufen und stellt ihn vor dem General Store quer. Bei ihr ist ihre Enkelin Ricky Trickle groß geworden, die den Traktor mit elf zerlegt und wieder zusammengebaut hat.
 
+**Wallace Keogh (78), Uhrmacher im Ruhestand** — baut im Schuppen Apparate, die einem das Frühstück abnehmen sollen und danach meistens die Küche. Hat immer Käse dabei. Großvater von Charlène und Levi Keogh.
+
+**Myfanwy Keogh (77), Schneiderin im Ruhestand** — hat für jede Lage ein Sprichwort, und das halbe Dorf trägt noch Säume von ihr. Frau von Wallace Keogh.
+
+**Charlène Keogh (31), Schichtführerin in der Leitstelle der Verkehrsbetriebe** — lenkt jede Bahn und jeden Bus im Tal und hat selbst keinen Führerschein. Fährt mit dem Passbus zum Dienst, der an diesen Tagen auffallend pünktlich ist. Enkelin von Wallace und Myfanwy Keogh.
+
 #### Leise Verbindungen
 
 In einem der Holzhäuser am Hang haben Wallace und Myfanwy Keogh ihre Enkel Charlène und Levi aufgezogen; Levi sitzt bis heute jeden Sonntag bei ihnen am Tisch ([[Vollprofil_Levi_Keogh II#V · Herkunft und Familie|Vollprofil, Kapitel V]]). Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr das Holz. Zufall und Ross arbeiten beide im Bergwald. Menzies hält die Lichter am Bergwerk an. Weir und Rees fahren zusammen im Passbus, Kearney sitzt morgens schon darin. Jenkins fragt die Alten aus, Coates und Cameron zuerst.
@@ -394,7 +400,7 @@ MacEachern führt den Verein, Galbraith hat mit ihr den Stollen geöffnet, Kinca
 
 ---
 
-**Verteilung Candlewick.** Vierzehn Benannte an der Main Street, fünfzehn am Hang, drei am Bergwerk: 32, darunter Ruth MacEachern aus dem Geschichtsbuch und die Inhaberinnen Tegan Hynes und Megan Sutherland aus Kapitel 4; 16 Frauen und 16 Männer. Alter von 8 bis 82, Median 44. **Scherznamen** an der Main Street und am Hang: Chris T. Stollen, Rainer Zufall. **Verwandtschaft:** Winnifred und Ricky Trickle.
+**Verteilung Candlewick.** Vierzehn Benannte an der Main Street, achtzehn am Hang, drei am Bergwerk: 35, darunter Ruth MacEachern aus dem Geschichtsbuch und die Inhaberinnen Tegan Hynes und Megan Sutherland aus Kapitel 4; 18 Frauen und 17 Männer. Alter von 8 bis 82, Median 44. **Scherznamen** an der Main Street und am Hang: Chris T. Stollen, Rainer Zufall. **Verwandtschaft:** Winnifred und Ricky Trickle; Wallace, Myfanwy und Charlène Keogh.
 
 ## Motorsport
 

@@ -1,6 +1,6 @@
 {
  "kuerzel": "F2",
- "naechste": 1667,
+ "naechste": 1669,
  "personen": [
   {
    "id": "F2-P-00001",
@@ -16586,7 +16586,7 @@
    "geburtsjahr": 1995,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schichtführerin in der Leitstelle"
+   "rolle": "Schichtführerin in der Leitstelle der Verkehrsbetriebe; Hang; Schichtführerin in der Leitstelle"
   },
   {
    "id": "F2-P-01655",
@@ -16707,6 +16707,26 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Händler im Ruhestand; Bunte Reihe"
+  },
+  {
+   "id": "F2-P-01667",
+   "seit": "2026-12-31",
+   "name": "Wallace Keogh",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Wallace Keogh.md",
+   "geburtsjahr": 1948,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Uhrmacher im Ruhestand; Hang"
+  },
+  {
+   "id": "F2-P-01668",
+   "seit": "2026-12-31",
+   "name": "Myfanwy Keogh",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Myfanwy Keogh.md",
+   "geburtsjahr": 1949,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schneiderin im Ruhestand; Hang"
   }
  ],
  "weltjahr": 2026,

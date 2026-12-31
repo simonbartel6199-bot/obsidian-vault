@@ -154,7 +154,7 @@ dokumentart: kanon
 | Levi Keogh → Ciara Ramos | trägt den Leuten samstags die Stühle zum Auto, die sie vor dem Sperrmüll gerettet hat (Stadtwerke) |
 | Levi Keogh → Conor Lessard | sein Pfarrer in Glenhaven; hat drei Jahre lang seine Fragen beantwortet (Glenhaven) |
 | Levi Keogh → Eileen Cloutier | hat ihm mit fünfzehn in der Blockkirche die Streichhölzer für die Kerzen in die Hand gedrückt (Glenhaven) |
-| Levi Keogh ↔ Charlène Keogh | Bruder und ältere Schwester; telefonieren, wenn er im Auto sitzt (Verkehrsbetriebe) |
+| Levi Keogh ↔ Charlène Keogh | Bruder und ältere Schwester; telefonieren, wenn er im Auto sitzt (Candlewick) |
 | Levi Keogh ↔ Wallace Keogh, Myfanwy Keogh | Enkel und Großeltern, bei denen er aufgewachsen ist; sonntags sitzt er nach der Messe bei ihnen am Tisch (Candlewick) |
 | Levi Keogh ↔ Josefine Moulin | grüßen sich seit Monaten im Lager 9, wenn Simon Bartel dabei ist; er hat ihren Namen nicht verstanden und traut sich nicht, noch einmal zu fragen (Unterstadt) |
 | Levi Keogh ↔ Élianne Beauchamp | kennen sich nur vom Sehen aus dem Lager 9; einmal trugen sie das gleiche Shirt und hoben die Gläser (Gartenfeld) |

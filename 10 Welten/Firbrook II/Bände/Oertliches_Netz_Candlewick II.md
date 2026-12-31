@@ -67,6 +67,8 @@ dokumentart: kanon
 
 | Verbindung | Grund |
 |---|---|
+| Wallace Keogh ↔ Myfanwy Keogh | Ehepaar; er schaltet seine Apparate vorher aus, wenn sie zusieht |
+| Wallace Keogh, Myfanwy Keogh ↔ Charlène Keogh | Großeltern und Enkelin; sie ist bei ihnen aufgewachsen und wohnt heute im eigenen Haus am Hang |
 | Winnifred Trickle ↔ Ricky Trickle | Großmutter und Enkelin; Ricky ist bei ihr groß geworden |
 | Alasdair Ross → Kirsty Rankin | spielt freitags in ihrem Saloon Fiddle, die Lieder, die seine Familie aus Übersee mitgebracht hat |
 | Lachlan Weir → Ruth MacEachern | hilft im Sommer im Schaubergwerk ihres Vereins und kann die Führung schon auswendig |
@@ -97,6 +99,7 @@ dokumentart: kanon
 | Cariad Leone ↔ Simon Bartel | er ist ihr Renningenieur bei Firglen Racing (Kirchacker) |
 | Ricky Trickle ↔ Simon Bartel | Freunde aus dem Rennteam (Kirchacker) |
 | Cole Bobby ↔ Simon Bartel | Renningenieure im selben Team (Kirchacker) |
+| Charlène Keogh ↔ Levi Keogh | ältere Schwester und Bruder; ruft ihn an, bevor er etwas vergisst (Fischerwiek) |
 | Wallace Keogh, Myfanwy Keogh ↔ Levi Keogh | Großeltern und Enkel; er sitzt jeden Sonntag nach der Messe bei ihnen am Tisch (Fischerwiek) |
 
 ---

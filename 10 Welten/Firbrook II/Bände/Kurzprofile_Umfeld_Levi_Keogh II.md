@@ -29,8 +29,6 @@ dokumentart: kanon
 
 ## Charlène Keogh
 
-*(Entwurf)*
-
 ### I · Steckbrief
 
 | Feld | |
@@ -77,7 +75,7 @@ Levi ruft sie an, bevor er etwas vergisst. Er findet, sie mache sich zu viele So
 
 ### VII · Eigenheiten
 
-*(offen)*
+- Beendet Telefonate mit „Bitte zurückbleiben“, auch private.
 
 ---
 
@@ -92,6 +90,7 @@ Levi ruft sie an, bevor er etwas vergisst. Er findet, sie mache sich zu viele So
 | **Alter** | 78 |
 | **Wohnort** | Holzhaus am Hang, Candlewick; mit Myfanwy |
 | **Zuordnung** | Levis Großvater, Vater von Gromit |
+| **Beruf** | Uhrmacher im Ruhestand |
 | **Körpergröße** | 1,69 m |
 | **Beziehungsstatus** | verheiratet mit Myfanwy |
 
@@ -101,11 +100,13 @@ Wallace ist 1,69 m groß und um die Mitte herum gemütlich. Auf dem Kopf ist nic
 
 ### III · Wesen
 
-Wallace ist zuversichtlich, und zwar unabhängig vom Ergebnis. Wenn er nicht schraubt, kann er eine Stunde neben jemandem auf der Veranda sitzen, bis der von selbst anfängt. Weitere Seiten: *(offen)*.
+Wallace ist zuversichtlich, und zwar unabhängig vom Ergebnis. Wenn er nicht schraubt, kann er eine Stunde neben jemandem auf der Veranda sitzen, bis der von selbst anfängt.
+
+Vor Myfanwys Augen führt er seine Apparate mit großer Geste vor. Den Hauptschalter hat er vorher heimlich ausgemacht. Wenn dann nichts geschieht, murmelt er etwas von einer Feder, und die Küche bleibt stehen. Myfanwy hält ihn deshalb für den vorsichtigsten Erfinder des Tals. Der richtige Test findet statt, sobald sie einkaufen ist.
 
 ### IV · Beruf und Alltag
 
-Im Schuppen baut er Apparate, die einem das Frühstück abnehmen sollen und danach meistens die Küche. Einer hält sonntags Levis Teller warm. Sein früherer Beruf: *(offen)*.
+Im Schuppen baut er Apparate, die einem das Frühstück abnehmen sollen und danach meistens die Küche. Einer hält sonntags Levis Teller warm. Er war Uhrmacher, und jede Uhr, die er je in der Hand hatte, geht auf die Sekunde. Seit es im Ruhestand nichts mehr gibt, was genau sein muss, baut er größer. Auch die Käseuhr in Levis Küche ist von ihm. Die Uhrzeit darauf stimmt.
 
 ### V · Herkunft und Familie
 
@@ -118,6 +119,7 @@ Von ihm hat Levi das Zuhören. Jeden Sonntag gibt Wallace ihm Käse mit. Levi ka
 ### VII · Eigenheiten
 
 - Zu allem gibt es bei ihm Käse.
+- Zieht sonntags nach dem Essen sämtliche Uhren im Haus auf, und zwar in der Reihenfolge, in der sie eingezogen sind.
 
 ---
 
@@ -132,6 +134,7 @@ Von ihm hat Levi das Zuhören. Jeden Sonntag gibt Wallace ihm Käse mit. Levi ka
 | **Alter** | 77 |
 | **Wohnort** | Holzhaus am Hang, Candlewick; mit Wallace |
 | **Zuordnung** | Levis Großmutter, Mutter von Gromit |
+| **Beruf** | Schneiderin im Ruhestand |
 | **Körpergröße** | 1,61 m |
 | **Beziehungsstatus** | verheiratet mit Wallace |
 
@@ -141,11 +144,15 @@ Myfanwy ist 1,61 m groß, rund an Hüften und Armen und hält sich so gerade, da
 
 ### III · Wesen
 
-Sie hat für jede Lage ein Sprichwort. Die Hälfte davon brachte ihre Familie aus Übersee mit, und beim Übersetzen ist einiges verrutscht. Weitere Seiten: *(offen)*.
+Sie hat für jede Lage ein Sprichwort. Die Hälfte davon brachte ihre Familie aus Übersee mit, und beim Übersetzen ist einiges verrutscht.
+
+Die andere Hälfte erfindet sie selbst, oft erst beim Reden. „Wer den Mond anbellt, braucht keinen Hut“ haben im Dorf inzwischen drei Familien von ihren eigenen Großmüttern. Sie widerspricht ihnen nicht.
+
+Heimlich schreibt sie Sarah Briefe, seit sechzehn Jahren und jeden Monat einen. Sie berichtet darin von Charlène und Levi und fragt nie, warum Sarah gegangen ist. Die Antworten liegen im Nähkasten, unter den Knöpfen.
 
 ### IV · Beruf und Alltag
 
-Ihr früherer Beruf: *(offen)*.
+Sie war Schneiderin, und das halbe Dorf trägt noch Säume von ihr. Heute näht sie nur für die Familie. Levis Bandshirts stopft sie gründlich, auch die Löcher, die dort hingehören.
 
 ### V · Herkunft und Familie
 
@@ -157,7 +164,8 @@ Von ihr hat Levi die Sprichwörter, nur nicht am Stück. Ihre Handschrift stand 
 
 ### VII · Eigenheiten
 
-*(offen)*
+- Nimmt bei jeder Umarmung unauffällig Maß und sagt danach, ob jemand abgenommen hat.
+- Hat immer eine Nadel mit Faden am Kragen stecken, für Notfälle bei anderen.
 
 ---
 
@@ -185,7 +193,7 @@ Gromit sagt fast nichts. Am Telefon hört man nur, wie er die Stirn runzelt.
 
 ### V · Herkunft und Familie
 
-Er ist in Candlewick aufgewachsen und zog am 14. September 2009 als Erster fort, erst einmal nur für den Übergang.
+Er ist in Candlewick aufgewachsen und zog am 14. September 2009 als Erster fort, erst einmal nur für den Übergang. Warum, weiß im Dorf niemand genau. Wallace hat ihn einmal am Telefon gefragt und danach eine Stunde lang zugehört, wie er die Stirn runzelte.
 
 ### VI · Rolle im Gefüge
 
@@ -213,15 +221,15 @@ Sarah ist 1,63 m groß, mit schmalen Schultern, einer weichen Taille und etwas b
 
 ### III · Wesen
 
-*(offen)*
+Sarah schreibt lieber, als dass sie anruft, und beantwortet in ihren Briefen alles, wonach man sie fragt. Dass Myfanwy nach dem Wichtigsten nie fragt, fällt beiden auf.
 
 ### V · Herkunft und Familie
 
-Sie zog am 6. Februar 2010 fort, ein paar Monate nach Gromit und in eine andere Richtung.
+Sie zog am 6. Februar 2010 fort, ein paar Monate nach Gromit und in eine andere Richtung. Auch bei ihr kennt niemand den genauen Grund.
 
 ### VI · Rolle im Gefüge
 
-Levi schickt sie Pakete mit Pullovern, die einem Vierzehnjährigen passen würden. Er zieht sie einmal an, macht ein Foto und bedankt sich. Die Wechselwirkung führt das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]].
+Levi schickt sie Pakete mit Pullovern, die einem Vierzehnjährigen passen würden. Er zieht sie einmal an, macht ein Foto und bedankt sich. Die Maße hat Sarah aus einem von Myfanwys Briefen, und der ist zwölf Jahre alt. Die Wechselwirkung führt das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]].
 
 ---
 
@@ -244,15 +252,15 @@ Forrest ist 1,78 m groß, hager und hält sich wie vor einer Parade. Das weiße 
 
 ### III · Wesen
 
-Forrest erzählt sein Leben, jeden Abend ein anderes. Er war in jedem Krieg, auch in denen, die vor seiner Geburt zu Ende waren. Passen zwei Geschichten nicht zusammen, war es eben ein langer Tag. Weitere Seiten: *(offen)*.
+Forrest erzählt sein Leben, jeden Abend ein anderes. Er war in jedem Krieg, auch in denen, die vor seiner Geburt zu Ende waren. Passen zwei Geschichten nicht zusammen, war es eben ein langer Tag. Er verbirgt nichts. Er erzählt alles, auch das, was nicht passiert ist, und ist dabei der zufriedenste Mensch der Altwiek.
 
 ### IV · Beruf und Alltag
 
-Er hält Küche, Holzstapel und Feldbett in militärischer Ordnung und schreitet jeden Morgen den Zaun ab. Sonntags kocht er Bohnen oder Linsen nach den Rezepten seiner Feldküche, für zweihundert Mann. Das Haus beschreibt das [[Hausbuch_Netzgasse_31 II|Hausbuch Netzgasse 31]]. Was er wirklich war: *(offen)*.
+Er hält Küche, Holzstapel und Feldbett in militärischer Ordnung und schreitet jeden Morgen den Zaun ab. Sonntags kocht er Bohnen oder Linsen nach den Rezepten seiner Feldküche, für zweihundert Mann. Das Haus beschreibt das [[Hausbuch_Netzgasse_31 II|Hausbuch Netzgasse 31]]. Was er früher von Beruf war, weiß keiner, auch Levi nicht. Beim Einwohneramt steht „ja“.
 
 ### V · Herkunft und Familie
 
-*(offen)*
+Nach seiner Herkunft gefragt, nennt Forrest gern mehrere. Die Leute an der Netzgasse wissen nur, dass er eines Tages auf der Bank saß und schon mitten in einer Geschichte war.
 
 ### VI · Rolle im Gefüge
 
@@ -285,7 +293,11 @@ Steffan ist 1,80 m groß und schlank, mit geraden Schultern, auf denen jeder sch
 
 ### III · Wesen
 
-*(offen)*
+Steffan hat einen Humor, der schwärzer ist als sein Anzug, und einen Beruf, in dem er ihn nicht zeigen darf. Die besten Sätze fallen ihm am offenen Grab ein. Er schreibt sie danach auf die Rückseite der Ablaufpläne und liest sie Levi auf der Bank vor, und Levi fragt dann, ob das der Witwe geholfen hätte.
+
+Um fünf ist Feierabend, und um fünf nach fünf trägt er ein Hawaiihemd. Er besitzt neunzehn Stück, das leiseste hat Papageien. Trauernde, denen er abends im Supermarkt zwischen den Ananas begegnet, grüßen ihn nicht, weil sie glauben, er habe einen Bruder.
+
+Er möchte genau diesen Beruf und keinen anderen. Er würde nur gern gefragt werden. Als Levi es tat, sagte er sofort Ja und wartet seitdem darauf, dass seine Eltern dieselbe Frage stellen. Die Eltern warten darauf, dass er etwas sagt.
 
 ### IV · Beruf und Alltag
 
@@ -301,4 +313,4 @@ Kennengelernt haben sich die beiden an dem Tag, an dem Levi einer Witwe „Bis z
 
 ### VII · Eigenheiten
 
-*(offen)*
+- Hat im Leichenwagen ein Hawaiihemd auf dem Bügel hängen, in einem schwarzen Kleidersack.

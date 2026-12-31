@@ -57,6 +57,7 @@ Um die alte Kirche die Altwiek mit den Fischerhäusern ab um 1600.
   - [[Hausbuch_Netzgasse_31 II#Dachgeschoss|Hausbuch_Netzgasse_31 › Dachgeschoss]]
 - [[Kurzprofile_Umfeld_Levi_Keogh II|Kurzprofile_Umfeld_Levi_Keogh]]
   - [[Kurzprofile_Umfeld_Levi_Keogh II#I · Steckbrief|Kurzprofile_Umfeld_Levi_Keogh › I · Steckbrief]]
+  - [[Kurzprofile_Umfeld_Levi_Keogh II#III · Wesen|Kurzprofile_Umfeld_Levi_Keogh › III · Wesen]]
 - [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile_Umfeld_Simon_Bartel]]
   - [[Kurzprofile_Umfeld_Simon_Bartel II#I · Steckbrief|Kurzprofile_Umfeld_Simon_Bartel › I · Steckbrief]]
 - [[Oertliches_Netz_Fischerwiek II|Oertliches_Netz_Fischerwiek]]

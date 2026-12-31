@@ -289,6 +289,9 @@ Die Menschen von Candlewick stehen im **Buch der Menschen der Dörfer**, Abschni
 | Hang | Bénédicte Rostami (58), Restauratorin für Gemälde, Fahrerin beim historischen Rennen |
 | Hang | Fergie Protheroe (38), Teamchefin und Fahrerin von Protheroe Motorsport |
 | Hang | Winnifred Trickle (76), Bewohnerin am Hang |
+| Hang | Wallace Keogh (78), Uhrmacher im Ruhestand |
+| Hang | Myfanwy Keogh (77), Schneiderin im Ruhestand |
+| Hang | Charlène Keogh (31), Schichtführerin in der Leitstelle der Verkehrsbetriebe |
 | Bergwerk | Ruth MacEachern (68), Vorsitzende des Grubenvereins |
 | Bergwerk | Archie Galbraith (82), Helfer von damals |
 | Bergwerk | Ewan Kincaid (27), Bergwerksführer |

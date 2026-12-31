@@ -1924,6 +1924,51 @@
   "art": "prosa"
  },
  {
+  "name": "Wallace Keogh",
+  "alter": 78,
+  "rolle": "Uhrmacher im Ruhestand",
+  "text": "baut im Schuppen Apparate, die einem das Frühstück abnehmen sollen und danach meistens die Küche. Hat immer Käse dabei. Großvater von Charlène und Levi Keogh.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Hang",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Candlewick",
+   "Hang"
+  ],
+  "zeile": 366,
+  "art": "prosa"
+ },
+ {
+  "name": "Myfanwy Keogh",
+  "alter": 77,
+  "rolle": "Schneiderin im Ruhestand",
+  "text": "hat für jede Lage ein Sprichwort, und das halbe Dorf trägt noch Säume von ihr. Frau von Wallace Keogh.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Hang",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Candlewick",
+   "Hang"
+  ],
+  "zeile": 368,
+  "art": "prosa"
+ },
+ {
+  "name": "Charlène Keogh",
+  "alter": 31,
+  "rolle": "Schichtführerin in der Leitstelle der Verkehrsbetriebe",
+  "text": "lenkt jede Bahn und jeden Bus im Tal und hat selbst keinen Führerschein. Fährt mit dem Passbus zum Dienst, der an diesen Tagen auffallend pünktlich ist. Enkelin von Wallace und Myfanwy Keogh.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Hang",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Candlewick",
+   "Hang"
+  ],
+  "zeile": 370,
+  "art": "prosa"
+ },
+ {
   "name": "Cariad Leone",
   "alter": 22,
   "rolle": "Physiotherapeutin in der Kuranlage",
@@ -1936,7 +1981,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 372,
+  "zeile": 378,
   "art": "prosa"
  },
  {
@@ -1952,7 +1997,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 374,
+  "zeile": 380,
   "art": "prosa"
  },
  {
@@ -1968,7 +2013,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 377,
+  "zeile": 383,
   "art": "prosa"
  },
  {
@@ -1983,7 +2028,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 383,
+  "zeile": 389,
   "art": "prosa"
  },
  {
@@ -1998,7 +2043,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 385,
+  "zeile": 391,
   "art": "prosa"
  },
  {
@@ -2013,7 +2058,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 387,
+  "zeile": 393,
   "art": "prosa"
  },
  {
@@ -2027,7 +2072,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 401,
+  "zeile": 407,
   "art": "prosa"
  },
  {
@@ -2041,7 +2086,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 403,
+  "zeile": 409,
   "art": "prosa"
  },
  {
@@ -2055,7 +2100,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 405,
+  "zeile": 411,
   "art": "prosa"
  },
  {
@@ -2069,7 +2114,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 407,
+  "zeile": 413,
   "art": "prosa"
  },
  {
@@ -2083,7 +2128,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 409,
+  "zeile": 415,
   "art": "prosa"
  },
  {
@@ -2097,7 +2142,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 411,
+  "zeile": 417,
   "art": "prosa"
  },
  {
@@ -17976,6 +18021,48 @@
   "art": "zelle"
  },
  {
+  "name": "Wallace Keogh",
+  "alter": 78,
+  "rolle": "Hang",
+  "text": "",
+  "band": "Ortsband_Candlewick",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Candlewick",
+   "7 · Menschen"
+  ],
+  "zeile": 292,
+  "art": "zelle"
+ },
+ {
+  "name": "Myfanwy Keogh",
+  "alter": 77,
+  "rolle": "Hang",
+  "text": "",
+  "band": "Ortsband_Candlewick",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Candlewick",
+   "7 · Menschen"
+  ],
+  "zeile": 293,
+  "art": "zelle"
+ },
+ {
+  "name": "Charlène Keogh",
+  "alter": 31,
+  "rolle": "Hang",
+  "text": "",
+  "band": "Ortsband_Candlewick",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Candlewick",
+   "7 · Menschen"
+  ],
+  "zeile": 294,
+  "art": "zelle"
+ },
+ {
   "name": "Ruth MacEachern",
   "alter": 68,
   "rolle": "Bergwerk",
@@ -17986,7 +18073,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 292,
+  "zeile": 295,
   "art": "zelle"
  },
  {
@@ -18000,7 +18087,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 293,
+  "zeile": 296,
   "art": "zelle"
  },
  {
@@ -18014,7 +18101,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 294,
+  "zeile": 297,
   "art": "zelle"
  },
  {
