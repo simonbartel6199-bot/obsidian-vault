@@ -6,6 +6,74 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `29671796` Merge pull request #92 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (52)
+
+> [!note]- Alle Änderungen
+> - Arnold Frey: Ämter Schachclub Nesborg → Vorsitzender des Schachclubs Nesborg
+> - Barbara Hollmann: Ämter Vorsitzende des Dorfvereins → Vorsitzende des Dorfvereins; Vorsitzende des Dorfvereins Langby
+> - Bastiaan de Wit: Ämter Vorsitzender → Vorsitzender des Yachtclubs Frederikskoog; Vorsitzender
+> - Bruno Sprott: Ämter Gartenobst und Eingemachtes → Vorsitzender des Kleingartenvereins Am Wall
+> - Christa Wehner: Ämter Koordinatorin der Hospizgruppe → Koordinatorin der Hospizgruppe Nesborg; Koordinatorin der Hospizgruppe
+> - Christiane Rohde: Ämter Vorsitzende — führt mit dem Verein den Besuchsbetrieb → Vorsitzende des Leuchtturmvereins Sandhörn; Vorsitzende — führt mit dem Verein den Besuchsbetrieb
+> - Christoph Busch: Ämter Tennisclub Nesborg → Vorsitzender des Tennisclubs Nesborg
+> - Cornelia Voss: Ort – → Wallstadion (Reetum); Ort (Art) – → Organisation
+> - Cornelis de Jong: Ämter Vorsitzender — die Jugend spielt gemeinsam mit Langby → Vorsitzender des Frederikskooger SV 1925; Vorsitzender — die Jugend spielt gemeinsam mit Langby
+> - Cornelis Jonker: Ämter Vorsitzender — war früher selbst Wehrführer → Vorsitzender des Feuerwehrvereins Frederikskoog; Vorsitzender — war früher selbst Wehrführer
+> - Daniel Becker: Ort – → Wallstadion (Reetum); Ort (Art) – → Organisation
+> - Diana Berger: Ämter Yachtclub Nesborg → Vorsitzende des Yachtclubs Nesborg
+> - Dieuwke Huisman: Ämter Vorsitzende — hält mit dem Verein die Sprache und den Kontakt in die N → Vorsitzende des Hollandschen Krings; Vorsitzende — hält mit dem Verein die Sprache und den Kontakt in die N
+> - Dr. Reinhard Mauer: Ämter Denkmalschutzverein; gehört nicht zur Verwaltung und ist an jedem Verfahren beteiligt → Vorsitzender des Denkmalschutzvereins Reetum
+> - Dörte Krohn: Ämter Heimatverein Reetum → Vorsitzende des Heimatvereins Reetum
+> - Eckhard Beck: Ämter Ruderclub Nesborg → Vorsitzender des Ruderclubs Nesborg
+> - Ernst Binder: Ämter Museumsverein Nesborg → Vorsitzender des Museumsvereins Nesborg
+> - Falk Bahr: Ämter selbst Fischer → Vorsitzender des Fischereivereins Reetum
+> - Gabriele Bruhns: Ämter Vorsitzende — sammelt mit dem Verein für die Station → Vorsitzende des Fördervereins der Seenotretter Bakendorp; Vorsitzende — sammelt mit dem Verein für die Station
+> - Geertje van Beek: Ämter Vorsitzende → Vorsitzende des Segelvereins Frederikskoog; Vorsitzende
+> - Georg Prien: Ämter Vorsitzender — war dreißig Jahre aktiv und macht heute die Kasse und d → Vorsitzender des Feuerwehrvereins Sandhörn; Vorsitzender — war dreißig Jahre aktiv und macht heute die Kasse und d
+> - Gesa Löschke: Ämter Feuerwehrverein Reetum → Vorsitzende des Feuerwehrvereins Reetum
+> - Gunnar Eckert: Ämter Heimatverein; äußert sich zu jedem Bauvorhaben auf der Halbinsel → Vorsitzender des Heimatvereins Nesborg
+> - Harald Engel: Ämter Anglerverein Nordau → Vorsitzender des Anglervereins Nordau
+> - Heidi Lund: Ämter Vorsitzende — kümmert sich mit dem Verein um Feste → Vorsitzende des Ortsvereins Sandhörn; Vorsitzende — kümmert sich mit dem Verein um Feste
+> - Henning Steert: Ämter Ruderverein Reetum → Vorsitzender des Rudervereins Reetum
+> - Ilona Conrad: Ämter Salz aus der Sole → Vorsitzende des Soleclubs Nesborg
+> - Ilona Naumann: Ort – → Nesborg-Arena; Ort (Art) – → Organisation
+> - Insa Luv: Ämter Segelclub Reetum → Vorsitzende des Segelclubs Reetum
+> - Jantje de Graaf: Ämter Vorsitzende → Vorsitzende des Mennonitischen Gemeindevereins; Vorsitzende
+> - Jasper Fink: Ämter Straußjugend Nesborg → Straußvater der Straußjugend Nesborg
+> - Joachim Schacht: Ämter Vorsitzender — betreut mit ihnen Salzwiesen → Vorsitzender der Naturfreunde Bakenoog; Vorsitzender — betreut mit ihnen Salzwiesen
+> - Julia Weber: Ort – → Wallstadion (Reetum); Ort (Art) – → Organisation
+> - Jürgen Ostermann: Ämter Eisenbahnverein Reetum → Vorsitzender des Eisenbahnvereins Reetum
+> - Kalle Torgau: Ämter Reetumer SV 1904 → Vorsitzender des Reetumer SV 1904
+> - Karin Reck: Ämter Turnerschaft Reetum → Vorsitzende der Turnerschaft Reetum
+> - Kathrin Fiedler: Ämter Geschäftsführerin des Nesborger HV; Sportökonomin → Geschäftsführerin des Nesborger HV
+> - Katja Freese: Ämter Vorsitzende des Feuerwehrvereins; Vorsitz → Vorsitzende des Feuerwehrvereins; Vorsitzende des Feuerwehrvereins Langby; Vorsitz
+> - Ludger Brauer: Ort – → Wallstadion (Reetum); Ort (Art) – → Organisation
+> - Manuela Albrecht: Ämter Kurverein; spricht auch für die auswärtigen Mitglieder → Vorsitzende des Kurvereins Nesborg
+> - Markus Fischer: Ort – → Nesborg-Arena; Ort (Art) – → Organisation
+> - Mette Kjær: Ämter Dansk Forening Reetum → Vorsitzende von Dansk Forening Reetum
+> - Miriam Dietz: Ämter Feuerwehrverein Nesborg → Vorsitzende des Feuerwehrvereins Nesborg
+> - Nathalie Schröter: Ämter Co-Trainerin: Priscilla Bode → Trainerin der Frauen
+> - Nicole Duwe: Ämter Pensionswirtin — leitet den Feuerwehrverein; Pensionswirtin — sie organisiert den Grünkohlabend im Januar → Vorsitzende des Feuerwehrvereins Bakendorp; Pensionswirtin — leitet den Feuerwehrverein
+> - Norbert Wehde: Ämter Vorsitzender; Waldarbeiter im Ruhestand → Vorsitzender; Vorsitzender des Wandervereins Holtum
+> - Oliver Richter: Ort – → Nesborg-Arena; Ort (Art) – → Organisation
+> - Priscilla Bode: Ämter Torwarttrainerin: Annika Fromm → Co-Trainerin der Frauen
+> - Sabine Rickmers: Ort – → Wallstadion (Reetum); Ort (Art) – → Organisation
+> - Stefanie Koch: Ort – → Nesborg-Arena; Ort (Art) – → Organisation
+> - Torben Hass: Ort – → Nesborg-Arena; Ort (Art) – → Organisation
+> - Volker Bauer: Ämter Nesborger FK 1911 → Vorsitzender des Nesborger FK 1911
+
+**Orte und Bauwerke** (7)
+
+- **neu:** Blaskapelle Lundharde (verein) – liegt in [[Lundharde]]
+- **neu:** Domchor Nesborg (verein) – liegt in Nesborg
+- **neu:** Hospizgruppe Nesborg (verein) – liegt in Nesborg
+- **neu:** Jazzensemble Nesborg (verein) – liegt in Nesborg
+- **neu:** Kunstverein Lundharde (verein) – liegt in [[Lundharde]]
+- **neu:** Marienkantorei (verein) – liegt in Reetum
+- **neu:** Straußjugend Nesborg (verein) – liegt in Nesborg
+
 ## 2026-12-31 · `eada2406` Merge pull request #91 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (4)

@@ -7522,7 +7522,7 @@
 "Marktviertel (Reetum)"
 ],
 "ort_art": "Viertel",
-"rolle": "Gartenobst und Eingemachtes"
+"rolle": "Vorsitzender des Kleingartenvereins Am Wall"
 },
 "name": "Bruno Sprott"
 },
@@ -8185,7 +8185,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Salz aus der Sole"
+"rolle": "Vorsitzende des Soleclubs Nesborg"
 },
 "name": "Ilona Conrad"
 },
@@ -11573,6 +11573,10 @@
 "art": "person",
 "f": {
 "alter": "49",
+"ort": [
+"Wallstadion (Reetum)"
+],
+"ort_art": "Organisation",
 "rolle": "Reetum"
 },
 "name": "Sabine Rickmers"
@@ -11937,7 +11941,7 @@
 "Langby"
 ],
 "ort_art": "Viertel",
-"rolle": "Vorsitzende des Feuerwehrvereins; Vorsitz"
+"rolle": "Vorsitzende des Feuerwehrvereins; Vorsitzende des Feuerwehrvereins Langby; Vorsitz"
 },
 "name": "Katja Freese"
 },
@@ -12561,6 +12565,10 @@
 "art": "person",
 "f": {
 "alter": "58",
+"ort": [
+"Wallstadion (Reetum)"
+],
+"ort_art": "Organisation",
 "rolle": "Leiter des Seniorenzentrums Am Wall in Reetum"
 },
 "name": "Ludger Brauer"
@@ -12581,6 +12589,10 @@
 "art": "person",
 "f": {
 "alter": "52",
+"ort": [
+"Wallstadion (Reetum)"
+],
+"ort_art": "Organisation",
 "rolle": "Leiterin der Beratungsstelle in Reetum"
 },
 "name": "Cornelia Voss"
@@ -14166,6 +14178,10 @@
 "art": "person",
 "f": {
 "alter": "44",
+"ort": [
+"Nesborg-Arena"
+],
+"ort_art": "Organisation",
 "rolle": "Leiter der Lokalredaktion Nesborg"
 },
 "name": "Torben Hass"
@@ -14659,7 +14675,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Denkmalschutzverein; gehört nicht zur Verwaltung und ist an jedem Verfahren beteiligt"
+"rolle": "Vorsitzender des Denkmalschutzvereins Reetum"
 },
 "name": "Dr. Reinhard Mauer"
 },
@@ -14673,7 +14689,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Reetumer SV 1904"
+"rolle": "Vorsitzender des Reetumer SV 1904"
 },
 "name": "Kalle Torgau"
 },
@@ -14687,7 +14703,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Turnerschaft Reetum"
+"rolle": "Vorsitzende der Turnerschaft Reetum"
 },
 "name": "Karin Reck"
 },
@@ -14923,7 +14939,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Geschäftsführerin des Nesborger HV; Sportökonomin"
+"rolle": "Geschäftsführerin des Nesborger HV"
 },
 "name": "Kathrin Fiedler"
 },
@@ -14937,7 +14953,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Kurverein; spricht auch für die auswärtigen Mitglieder"
+"rolle": "Vorsitzende des Kurvereins Nesborg"
 },
 "name": "Manuela Albrecht"
 },
@@ -14965,7 +14981,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Heimatverein; äußert sich zu jedem Bauvorhaben auf der Halbinsel"
+"rolle": "Vorsitzender des Heimatvereins Nesborg"
 },
 "name": "Gunnar Eckert"
 },
@@ -15060,6 +15076,10 @@
 "art": "person",
 "f": {
 "alter": "39",
+"ort": [
+"Nesborg-Arena"
+],
+"ort_art": "Organisation",
 "rolle": "Standortleiter Nesborg; Standortleiter"
 },
 "name": "Markus Fischer"
@@ -15068,6 +15088,10 @@
 "art": "person",
 "f": {
 "alter": "26",
+"ort": [
+"Wallstadion (Reetum)"
+],
+"ort_art": "Organisation",
 "rolle": "Rettungsschwimmerin Reetum; Rettungsschwimmerin"
 },
 "name": "Julia Weber"
@@ -15076,6 +15100,10 @@
 "art": "person",
 "f": {
 "alter": "24",
+"ort": [
+"Wallstadion (Reetum)"
+],
+"ort_art": "Organisation",
 "rolle": "Rettungsschwimmer Reetum; Rettungsschwimmer"
 },
 "name": "Daniel Becker"
@@ -15084,6 +15112,10 @@
 "art": "person",
 "f": {
 "alter": "29",
+"ort": [
+"Nesborg-Arena"
+],
+"ort_art": "Organisation",
 "rolle": "Rettungsschwimmerin Nesborg; Rettungsschwimmerin"
 },
 "name": "Stefanie Koch"
@@ -15092,6 +15124,10 @@
 "art": "person",
 "f": {
 "alter": "31",
+"ort": [
+"Nesborg-Arena"
+],
+"ort_art": "Organisation",
 "rolle": "Rettungsschwimmer Nesborg; Rettungsschwimmer"
 },
 "name": "Oliver Richter"
@@ -15248,7 +15284,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Segelclub Reetum"
+"rolle": "Vorsitzende des Segelclubs Reetum"
 },
 "name": "Insa Luv"
 },
@@ -15260,7 +15296,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Ruderverein Reetum"
+"rolle": "Vorsitzender des Rudervereins Reetum"
 },
 "name": "Henning Steert"
 },
@@ -15272,7 +15308,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Feuerwehrverein Reetum"
+"rolle": "Vorsitzende des Feuerwehrvereins Reetum"
 },
 "name": "Gesa Löschke"
 },
@@ -15284,7 +15320,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Eisenbahnverein Reetum"
+"rolle": "Vorsitzender des Eisenbahnvereins Reetum"
 },
 "name": "Jürgen Ostermann"
 },
@@ -15536,7 +15572,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Co-Trainerin: Priscilla Bode"
+"rolle": "Trainerin der Frauen"
 },
 "name": "Nathalie Schröter"
 },
@@ -15548,7 +15584,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Torwarttrainerin: Annika Fromm"
+"rolle": "Co-Trainerin der Frauen"
 },
 "name": "Priscilla Bode"
 },
@@ -15908,7 +15944,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "selbst Fischer"
+"rolle": "Vorsitzender des Fischereivereins Reetum"
 },
 "name": "Falk Bahr"
 },
@@ -15920,7 +15956,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Heimatverein Reetum"
+"rolle": "Vorsitzende des Heimatvereins Reetum"
 },
 "name": "Dörte Krohn"
 },
@@ -15932,7 +15968,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Dansk Forening Reetum"
+"rolle": "Vorsitzende von Dansk Forening Reetum"
 },
 "name": "Mette Kjær"
 },
@@ -16352,7 +16388,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Nesborger FK 1911"
+"rolle": "Vorsitzender des Nesborger FK 1911"
 },
 "name": "Volker Bauer"
 },
@@ -16592,7 +16628,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Ruderclub Nesborg"
+"rolle": "Vorsitzender des Ruderclubs Nesborg"
 },
 "name": "Eckhard Beck"
 },
@@ -16712,7 +16748,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Yachtclub Nesborg"
+"rolle": "Vorsitzende des Yachtclubs Nesborg"
 },
 "name": "Diana Berger"
 },
@@ -16724,7 +16760,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Tennisclub Nesborg"
+"rolle": "Vorsitzender des Tennisclubs Nesborg"
 },
 "name": "Christoph Busch"
 },
@@ -16736,7 +16772,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Anglerverein Nordau"
+"rolle": "Vorsitzender des Anglervereins Nordau"
 },
 "name": "Harald Engel"
 },
@@ -16748,7 +16784,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Museumsverein Nesborg"
+"rolle": "Vorsitzender des Museumsvereins Nesborg"
 },
 "name": "Ernst Binder"
 },
@@ -16760,7 +16796,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Schachclub Nesborg"
+"rolle": "Vorsitzender des Schachclubs Nesborg"
 },
 "name": "Arnold Frey"
 },
@@ -16772,7 +16808,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Straußjugend Nesborg"
+"rolle": "Straußvater der Straußjugend Nesborg"
 },
 "name": "Jasper Fink"
 },
@@ -16784,7 +16820,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Koordinatorin der Hospizgruppe"
+"rolle": "Koordinatorin der Hospizgruppe Nesborg; Koordinatorin der Hospizgruppe"
 },
 "name": "Christa Wehner"
 },
@@ -16796,7 +16832,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Feuerwehrverein Nesborg"
+"rolle": "Vorsitzende des Feuerwehrvereins Nesborg"
 },
 "name": "Miriam Dietz"
 },
@@ -16808,7 +16844,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Viertel",
-"rolle": "Vorsitzende"
+"rolle": "Vorsitzende des Segelvereins Frederikskoog; Vorsitzende"
 },
 "name": "Geertje van Beek"
 },
@@ -16820,7 +16856,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Viertel",
-"rolle": "Vorsitzender"
+"rolle": "Vorsitzender des Yachtclubs Frederikskoog; Vorsitzender"
 },
 "name": "Bastiaan de Wit"
 },
@@ -16832,7 +16868,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Viertel",
-"rolle": "Vorsitzender — die Jugend spielt gemeinsam mit Langby"
+"rolle": "Vorsitzender des Frederikskooger SV 1925; Vorsitzender — die Jugend spielt gemeinsam mit Langby"
 },
 "name": "Cornelis de Jong"
 },
@@ -16844,7 +16880,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Viertel",
-"rolle": "Vorsitzende — hält mit dem Verein die Sprache und den Kontakt in die N"
+"rolle": "Vorsitzende des Hollandschen Krings; Vorsitzende — hält mit dem Verein die Sprache und den Kontakt in die N"
 },
 "name": "Dieuwke Huisman"
 },
@@ -16856,7 +16892,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Viertel",
-"rolle": "Vorsitzende"
+"rolle": "Vorsitzende des Mennonitischen Gemeindevereins; Vorsitzende"
 },
 "name": "Jantje de Graaf"
 },
@@ -16868,7 +16904,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Viertel",
-"rolle": "Vorsitzender — war früher selbst Wehrführer"
+"rolle": "Vorsitzender des Feuerwehrvereins Frederikskoog; Vorsitzender — war früher selbst Wehrführer"
 },
 "name": "Cornelis Jonker"
 },
@@ -16880,7 +16916,7 @@
 "Langby"
 ],
 "ort_art": "Viertel",
-"rolle": "Vorsitzende des Dorfvereins"
+"rolle": "Vorsitzende des Dorfvereins; Vorsitzende des Dorfvereins Langby"
 },
 "name": "Barbara Hollmann"
 },
@@ -16904,7 +16940,7 @@
 "Sandhörn"
 ],
 "ort_art": "Viertel",
-"rolle": "Vorsitzende — führt mit dem Verein den Besuchsbetrieb"
+"rolle": "Vorsitzende des Leuchtturmvereins Sandhörn; Vorsitzende — führt mit dem Verein den Besuchsbetrieb"
 },
 "name": "Christiane Rohde"
 },
@@ -16916,7 +16952,7 @@
 "Sandhörn"
 ],
 "ort_art": "Viertel",
-"rolle": "Vorsitzende — kümmert sich mit dem Verein um Feste"
+"rolle": "Vorsitzende des Ortsvereins Sandhörn; Vorsitzende — kümmert sich mit dem Verein um Feste"
 },
 "name": "Heidi Lund"
 },
@@ -16928,7 +16964,7 @@
 "Sandhörn"
 ],
 "ort_art": "Viertel",
-"rolle": "Vorsitzender — war dreißig Jahre aktiv und macht heute die Kasse und d"
+"rolle": "Vorsitzender des Feuerwehrvereins Sandhörn; Vorsitzender — war dreißig Jahre aktiv und macht heute die Kasse und d"
 },
 "name": "Georg Prien"
 },
@@ -16940,7 +16976,7 @@
 "Bakendorp"
 ],
 "ort_art": "Viertel",
-"rolle": "Vorsitzende — sammelt mit dem Verein für die Station"
+"rolle": "Vorsitzende des Fördervereins der Seenotretter Bakendorp; Vorsitzende — sammelt mit dem Verein für die Station"
 },
 "name": "Gabriele Bruhns"
 },
@@ -16952,7 +16988,7 @@
 "Bakendorp"
 ],
 "ort_art": "Viertel",
-"rolle": "Vorsitzender — betreut mit ihnen Salzwiesen"
+"rolle": "Vorsitzender der Naturfreunde Bakenoog; Vorsitzender — betreut mit ihnen Salzwiesen"
 },
 "name": "Joachim Schacht"
 },
@@ -16964,7 +17000,7 @@
 "Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "Pensionswirtin — leitet den Feuerwehrverein; Pensionswirtin — sie organisiert den Grünkohlabend im Januar"
+"rolle": "Vorsitzende des Feuerwehrvereins Bakendorp; Pensionswirtin — leitet den Feuerwehrverein"
 },
 "name": "Nicole Duwe"
 },
@@ -16976,7 +17012,7 @@
 "Holtum"
 ],
 "ort_art": "Viertel",
-"rolle": "Vorsitzender; Waldarbeiter im Ruhestand"
+"rolle": "Vorsitzender; Vorsitzender des Wandervereins Holtum"
 },
 "name": "Norbert Wehde"
 },
@@ -16984,6 +17020,10 @@
 "art": "person",
 "f": {
 "alter": "53",
+"ort": [
+"Nesborg-Arena"
+],
+"ort_art": "Organisation",
 "rolle": "arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb n"
 },
 "name": "Ilona Naumann"
@@ -20061,6 +20101,65 @@
 ]
 },
 "name": "Yachtclub Nesborg"
+},
+"LU-V-00042": {
+"art": "verein",
+"f": {
+"liegt_in": "[[Lundharde]]"
+},
+"name": "Blaskapelle Lundharde"
+},
+"LU-V-00043": {
+"art": "verein",
+"f": {
+"liegt_in": [
+"Nesborg"
+]
+},
+"name": "Domchor Nesborg"
+},
+"LU-V-00044": {
+"art": "verein",
+"f": {
+"liegt_in": [
+"Nesborg"
+]
+},
+"name": "Hospizgruppe Nesborg"
+},
+"LU-V-00045": {
+"art": "verein",
+"f": {
+"liegt_in": [
+"Nesborg"
+]
+},
+"name": "Jazzensemble Nesborg"
+},
+"LU-V-00046": {
+"art": "verein",
+"f": {
+"liegt_in": "[[Lundharde]]"
+},
+"name": "Kunstverein Lundharde"
+},
+"LU-V-00047": {
+"art": "verein",
+"f": {
+"liegt_in": [
+"Reetum"
+]
+},
+"name": "Marienkantorei"
+},
+"LU-V-00048": {
+"art": "verein",
+"f": {
+"liegt_in": [
+"Nesborg"
+]
+},
+"name": "Straußjugend Nesborg"
 },
 "N-01": {
 "art": "bauwerk",
