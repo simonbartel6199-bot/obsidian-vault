@@ -28,6 +28,8 @@ tags: [idee]
 
 „Perfekt. Jetzt die Fassade. Dafür werden die Umläufe tiefer. Also von der Tribüne ausgesehen. Der Bereich der grau auf dem Boden ist wird ebenfalls zu Umläufen. Die Fassade an sich ist in der oberen Hälfte durchweg aus Glas mit einem mutigen Muster von breiten LED Leisten und unten bisschen Neoklassizistisch, wie in Ohio oder dem Olympiastadion in Berlin. In den Umläufen sind ein Museum, Shops, Fanshops, Restaurants, Bars, Cafés, Imbisse, Toiletten, Sitzgelegenheiten, ein Fitnessstudio, und was noch alles dazu gehört.“ (Simon, 31.12.2026)
 
+„Wir verzieren die untere Hälfte deutlich mehr mit typischen Elementen des Baustils.“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Mit 67.554 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau, Videowand, Fassade und die Umläufe mit ihren Räumen. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
 
@@ -66,8 +68,11 @@ Von oben ist das Stadion ein genauer Kreis. Die Tribüne misst 240 m, mit Umläu
 ## Fassade *(Entwurf)*
 Sie steht genau am Rand der früheren grauen Fläche und ist mit 48 m so hoch wie der Rand der Tribüne, nicht höher.
 
-- **Untere Hälfte, Stein:** unten Rundbögen zwischen kräftigen Wandpfeilern, darüber ein zweites Geschoss mit schlanken Pfeilern und ein Gesims. Die zwei Pfeilergeschosse greifen das Olympiastadion auf.
-- **Hauptportal:** auf der Logenseite, 16,6 m breit und 19 m hoch, eine Nische mit Halbkuppel und Kassetten. Vorbild ist die Rotunde von Ohio. Die Nische geht nach innen, damit der Kreis von oben rund bleibt.
+- **Untere Hälfte, Stein:** zwei Geschosse, reich verziert. Die Säulenordnungen folgen der klassischen Reihenfolge: unten dorisch, darüber ionisch, am Hauptportal korinthisch.
+	- **Unten:** kannelierte dorische Säulen auf Sockeln, dazwischen Rundbögen mit Profilrahmen und Schlussstein. In den Bogenzwickeln sitzen Lorbeerkränze, in ihrer Mitte ein Football. Darüber läuft ein Fries mit Triglyphen und Rosetten.
+	- **Darüber:** ionische Säulen, Balustraden und Fenster mit abwechselnd dreieckigen und runden Giebeln. Den Abschluss bilden Girlanden, Zahnschnitt, Konsolen und Palmetten.
+	- **An den Toren:** eine Laterne in jedem Bogen.
+- **Hauptportal:** auf der Logenseite, 16,6 m breit und 19 m hoch, eine Nische mit Halbkuppel, vergoldeten Rosetten und kleinen Säulen zwischen den Türen. Vorbild ist die Rotunde von Ohio. Links und rechts stehen je zwei große korinthische Säulen, darauf vier Footballspieler aus Stein. Die Nische geht nach innen, damit der Kreis von oben rund bleibt.
 - **Obere Hälfte, Glas:** davor laufen drei LED-Leisten, je 3 m hoch, im Zickzack einmal rund um das Stadion. Sie steigen lang und fallen kurz. Grün, Weiß und Gold sind Platzhalter, bis die Vereinsfarben feststehen.
 - **Glasdach:** Zwischen Tribüne und Fassade liegt über dem obersten Umlauf ein Glasdach. Die Tribüne selbst bleibt offen.
 
@@ -161,11 +166,11 @@ Nur zur Inspiration, nichts ist nachgebaut.
 - **Beaver Stadium:** 1978 wurden die Ränge in Teile zerlegt und angehoben. Wo vorher die Laufbahn war, kamen rund 16.000 Plätze dazu.
 - **Olympiastadion Berlin:** außen ein zweigeschossiger Pfeilerumgang mit Platten aus Naturstein.
 
-Die Rotunde von Ohio ist laut Quelle nach der Kuppel des Pantheons gestaltet. Die großen Rundbögen dort sind aus dem Gedächtnis angesetzt.
+Die Rotunde von Ohio ist laut Quelle nach der Kuppel des Pantheons gestaltet. Die großen Rundbögen dort und die Regeln der Säulenordnungen sind aus dem Gedächtnis angesetzt.
 
 ## Dateien
 - `Footballstadion Modell/stadion.py` ist die Quelle. Ohne Zusatz baut es Modell, Pläne und 3D-Ansicht, mit `--pruefen` rechnet es Plätze, Abstände und Sicht nach.
-- `Footballstadion Modell/umlaeufe.py` enthält Fassade, Umläufe und Raumliste und wird von `stadion.py` aufgerufen.
+- `Footballstadion Modell/umlaeufe.py` enthält Fassade, Umläufe und Raumliste und wird von `stadion.py` aufgerufen. `schmuck.py` daneben enthält die Verzierungen.
 - `Footballstadion Modell/Footballstadion.glb` ist das 3D-Modell der Tribünen ohne Sitze.
 
 ## Quellen

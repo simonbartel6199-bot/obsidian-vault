@@ -2,7 +2,8 @@
 
 Gezählt wird in Feldern zu 5 Grad wie bei den Aufgängen: Feld 0 = Mitte der Logenseite mit dem Hauptportal, 36 = Mitte der Videowand.
 """
-import math, random
+import math, random, sys
+import schmuck
 
 PI = math.pi
 # ---------------------------------------------------------------- MASSE
@@ -14,7 +15,7 @@ NISCHE = (8.3, 22.0)                # Hauptportal: Radius der Halbkuppel, Höhe 
 LEISTE = 3.0                        # Höhe der LED-Leisten
 ZACKEN = (20, 10, 10.2, 5.0)        # Muster: Grad steigend, Grad fallend, Hub, Abstand der drei Leisten
 WC_INSEL = (27.6, 40.6)             # Toiletten unter der Tribüne: Tiefe von, bis
-FARBEN = dict(stein=(.95, .91, .82), steindunkel=(.83, .78, .67), holz=(.74, .60, .43), licht=(1, .95, .84), leiste1=(.16, .89, .60), leiste2=(.96, .98, 1), leiste3=(1, .78, .20), moebel=(.42, .30, .21), polster=(.24, .45, .39), gruenpflanze=(.29, .47, .24), gold=(.86, .68, .26),
+FARBEN = dict(stein=(.90, .86, .77), steindunkel=(.74, .68, .57), holz=(.74, .60, .43), licht=(1, .95, .84), leiste1=(.16, .89, .60), leiste2=(.96, .98, 1), leiste3=(1, .78, .20), moebel=(.42, .30, .21), polster=(.24, .45, .39), gruenpflanze=(.29, .47, .24), gold=(.86, .68, .26),
               r_essen=(.86, .50, .22), r_trinken=(.60, .20, .24), r_laden=(.20, .42, .66), r_fan=(.16, .44, .34), r_museum=(.50, .34, .60), r_sport=(.86, .72, .22), r_wc=(.36, .62, .66), r_dienst=(.55, .57, .60), r_kinder=(.90, .46, .56), r_sitz=(.70, .66, .52))
 ART = dict(restaurant="essen", imbiss="essen", cafe="essen", bar="trinken", laden="laden", fanshop="fan", museum="museum", fitness="sport", wc="wc", dienst="dienst", kinder="kinder", sitz="sitz")
 GRUPPEN = (("essen", "Restaurants, Cafés, Imbisse"), ("trinken", "Bars"), ("fan", "Fanshops"), ("laden", "Shops"), ("museum", "Museum"), ("sport", "Fitnessstudio"), ("kinder", "Kinderland"), ("wc", "Toiletten"), ("dienst", "Service"), ("sitz", "Sitzbereiche"))
@@ -57,7 +58,7 @@ RAEUME = belegung(); INSELRADIUS = {}; BODEN = dict(essen="holz", trinken="holz"
 def bauen(S):
     global viereck, streifen, stab, quader, am_kreis, feld, G, EBENE, TOP
     viereck, streifen, stab, quader, am_kreis, feld, G, EBENE, TOP = S.viereck, S.streifen, S.stab, S.quader, S.am_kreis, S.feld, S.GELAENDE, S.EBENE, S.TOP
-    fassade_unten(); portal(); fassade_oben(); tragwerk(S); inseln(S)
+    fassade_unten(); portal(); schmuck.bauen(sys.modules[__name__], stab); fassade_oben(); tragwerk(S); inseln(S)
     for e, l in enumerate(RAEUME):
         for r in l: raum(e, *r)
     besucher(S)
@@ -100,23 +101,18 @@ def fassade_unten():
                 viereck("steindunkel", o(u, VORN, y), o(v, VORN, z), o(v, VORN - t, z), o(u, VORN - t, y))
             for s in (-1, 1):
                 for q in (VORN, VORN - t): viereck("stein", o(s * OFFEN, q, kaempfer), o(s * HALB, q, kaempfer), o(s * HALB, q, y0), o(s * OFFEN, q, y0))
-            kiste("stein", o, -.45, .45, VORN - .1, VORN + .32, kaempfer + OFFEN - .15, y0)
             unten = G + 5.2 if tor(k) is not None else G; g = VORN - t - .05; viereck("glas", o(-OFFEN, g, unten), o(OFFEN, g, unten), o(OFFEN, g, y0 - .4), o(-OFFEN, g, y0 - .4))
             for u in (-2.4, 0, 2.4): viereck("metall", *(o(u + a, g + .05, y) for a, y in ((-.08, unten), (.08, unten), (.08, y0 - .4), (-.08, y0 - .4))))
             for y in (G + 5.2, G + 9.3): viereck("metall", o(-OFFEN, g + .05, y - .1), o(OFFEN, g + .05, y - .1), o(OFFEN, g + .05, y + .1), o(-OFFEN, g + .05, y + .1))
             if (n_ := tor(k)) is not None and abs(math.remainder(k - n_, 72)) < .5:
                 name = f"TOR {TORE.index(n_) + 1}"; quader("steindunkel", o, -2.3, 2.3, VORN - .55, VORN - .3, G + 5.3, G + 6.9); SCHILDER.append((*o(0, VORN - .27, G + 6.1), feld(k), 4.4, 1.5, name, 1)); SCHILDER.append((*o(0, VORN - 1.5, G + 6.1), feld(k), 4.4, 1.5, name, -1))
         # oberes Pfeilergeschoss
-        for u in (-OFFEN + .1, -1.95, 1.25, OFFEN - .8): kiste("stein", o, u, u + .7, VORN - 1.1, VORN - .1, y1, halb - 1.5)
+        for u in (-OFFEN + .1, OFFEN - .8): kiste("stein", o, u, u + .7, VORN - 1.1, VORN - .1, y1, halb - 1.5)
         viereck("glas", o(-HALB, VORN - .9, y1), o(HALB, VORN - .9, y1), o(HALB, VORN - .9, halb - 1.5), o(-HALB, VORN - .9, halb - 1.5)); kiste("stein", o, -HALB, HALB, VORN - .7, VORN - .15, y1, y1 + .5)
-        # Wandpfeiler vor der Achse, durch beide Geschosse
         a = am_kreis(k + .5); r = FASSADE
-        if k not in (71, 0):
-            for b, v, p, q in ((1.05, .55, G, G + 1.3), (.8, .32, G + 1.3, y0 - .9), (1.05, .5, y0 - .9, y0)): kiste("stein", a, -b, b, r - .3, r + v, p, q)
-        kiste("stein", a, -.9, .9, r - 1.1, r + .2, y1, halb - 1.5)
-    ausser = dict(von=7.5, bis=352.5); ring("stein", (FASSADE, y0), (FASSADE, y1 - .5), **ausser); gesims(y0 + .5, y0 + .75, .12, "steindunkel", **ausser); gesims(y1 - .7, y1, .75, **ausser); ring("stein", (FASSADE - 1.3, y0), (FASSADE - 1.3, y1), **ausser); ring("steindunkel", (FASSADE, y0), (FASSADE - 1.3, y0), **ausser)
-    ring("stein", (FASSADE, halb - 1.5), (FASSADE, halb - .6)); ring("stein", (FASSADE - 1.1, halb - 1.5), (FASSADE - 1.1, halb)); ring("steindunkel", (FASSADE, halb - 1.5), (FASSADE - 1.1, halb - 1.5)); gesims(halb - .7, halb, .9)
-    for i in range(360): o = am_kreis(i / 5); kiste("steindunkel", o, -.35, .35, FASSADE - .1, FASSADE + .5, halb - 1.0, halb - .62)
+        kiste("stein", a, -.9, .9, r - 1.1, r + .05, y1, halb - 1.5)
+    ausser = dict(von=7.5, bis=352.5); ring("stein", (FASSADE, y0), (FASSADE, y1 - .5), **ausser); gesims(y1 - .7, y1, .9, **ausser); ring("stein", (FASSADE - 1.3, y0), (FASSADE - 1.3, y1), **ausser); ring("steindunkel", (FASSADE, y0), (FASSADE - 1.3, y0), **ausser)
+    ring("stein", (FASSADE, halb - 1.5), (FASSADE, halb - .6)); ring("stein", (FASSADE - 1.1, halb - 1.5), (FASSADE - 1.1, halb)); ring("steindunkel", (FASSADE, halb - 1.5), (FASSADE - 1.1, halb - 1.5)); gesims(halb - .28, halb, 1.2)
 
 
 def portal():
@@ -134,9 +130,6 @@ def portal():
         a, b = PI * i / n, PI * (i + 1) / n; tuer = i % 4 in (1, 2); h = G + 4.6 if tuer else G; viereck("stein", q(a, h), q(b, h), q(b, y0), q(a, y0)); viereck("steindunkel", q(a, y0 - .5, .97), q(b, y0 - .5, .97), q(b, y0, .97), q(a, y0, .97))
         for j in range(8):
             c, d = PI / 2 * j / 8, PI / 2 * (j + 1) / 8; f = lambda phi, th, k=1: q(phi, y0 + r * k * math.sin(th), k * math.cos(th)); viereck("steindunkel" if (i // 2 + j) % 2 and j < 7 else "stein", f(a, c), f(b, c), f(b, d), f(a, d))
-    for x in (-15.2, -10.6, 10.6, 15.2):                    # Kolossalpfeiler neben dem Bogen
-        t = math.asin(x / FASSADE); a = am_kreis(t / feld(1))
-        for b, v, p, h in ((1.3, .7, G, G + 1.4), (1.0, .5, G + 1.4, oben - 1.4), (1.35, .7, oben - 1.4, oben - .2)): kiste("stein", a, -b, b, FASSADE - .2, FASSADE + v, p, h)
     for x in (-12.9, 12.9): t = math.asin(x / FASSADE); a = am_kreis(t / feld(1)); quader("metall", a, -1.15, 1.15, FASSADE - .1, FASSADE + .06, G, G + 4.4); quader("steindunkel", a, -1.5, 1.5, FASSADE - .1, FASSADE + .3, G + 4.4, G + 4.9)
     for a, b in ((-7.5, -4.1), (4.1, 7.5)): gesims(oben - .7, oben, .75, von=a, bis=b, schritt=1)
     # im mittleren Umlauf ragt die Kuppel durch den Boden: Boden bis an die Kuppel
