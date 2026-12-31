@@ -170,6 +170,7 @@ Alle weiteren Verbindungen führt das [[Privates_Netz_Firbrook_Umfeld II|Private
 - **Die Ehewetten.** Josefine wettet mit Sienna Moretti, wie lange eine Ehe hält. Sienna tut jedes Mal schockiert und liegt meistens näher dran.
 - **Die Thermoskanne.** Jeden Winter will Frédérique MacRae Josefine auf Ski stellen, und jeden Winter wartet Josefine mit der Thermoskanne unten.
 - **Mama, bitte.** Joëlle Moulin erzählt beim Zeltaufbau, mit wem sie früher hier war und wie es ging. Josefine zieht sich die Sonnenbrille ins Gesicht, sagt „Mama, bitte“ und geht nicht weg.
+- **Die Hennen.** Josefine hat die fünf Hennen im Haselweg nach Romanheldinnen benannt, Joëlle ruft sie nach früheren Liebhabern. Die Hennen kommen zu Joëlle.
 - **Der Verstorbene.** So nennt Josefine ihren letzten Freund, obwohl es ihm gut geht.
 - **Verschluckt.** Josefine macht hinter der Theke im Lager 9 die Witze, bei denen Theodore Blackie sich verschluckt.
 - **Nur ganz kurz.** Mit diesen Worten kommt Josefine zur Tür herein, behält die Schuhe an und bleibt zwei Stunden.

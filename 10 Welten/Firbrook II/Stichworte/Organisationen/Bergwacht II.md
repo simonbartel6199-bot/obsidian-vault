@@ -87,6 +87,8 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Gebaeudefuehrer II#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C|Gebaeudefuehrer › ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
   - [[Gebaeudefuehrer II#ST-66 · Bergrettungswache · C|Gebaeudefuehrer › ST-66 · Bergrettungswache · C]]
   - [[Gebaeudefuehrer II#ST-52 · Schutzhütten · E|Gebaeudefuehrer › ST-52 · Schutzhütten · E]]
+- [[Kurzprofile_Umfeld_Josefine_Moulin II|Kurzprofile_Umfeld_Josefine_Moulin]]
+  - [[Kurzprofile_Umfeld_Josefine_Moulin II#III · Wesen|Kurzprofile_Umfeld_Josefine_Moulin › III · Wesen]]
 - [[Oeffentliches_Netz II|Oeffentliches_Netz]]
   - [[Oeffentliches_Netz II#2.2 · Die politischen Achsen|Oeffentliches_Netz › 2.2 · Die politischen Achsen]]
 - [[Oertliches_Netz_Klosterbrunn II|Oertliches_Netz_Klosterbrunn]]

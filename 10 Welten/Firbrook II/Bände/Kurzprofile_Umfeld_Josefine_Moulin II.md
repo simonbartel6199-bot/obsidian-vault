@@ -28,8 +28,6 @@ dokumentart: kanon
 
 ## Joëlle Moulin
 
-*(Entwurf)*
-
 ### I · Steckbrief
 
 | Feld | |
@@ -91,8 +89,6 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 ---
 
 ## Fanny Bouquet
-
-*(Entwurf)*
 
 ### I · Steckbrief
 
@@ -156,7 +152,7 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 | **Zuordnung** | Josefines Freundin; hat alle ihre Tattoos gestochen |
 | **Beruf** | Tätowiererin mit eigenem Studio an der Thibodeaustraße seit 2023 |
 | **Körpergröße** | 1,67 m |
-| **Beziehungsstatus** | *(offen)* |
+| **Beziehungsstatus** | Single, meistens |
 
 ### II · Erscheinung und Auftreten
 
@@ -164,7 +160,7 @@ Frédérique ist 1,67 m groß, kräftig und kurvig, mit einer ausgeprägten Sand
 
 Das Gesicht ist oval und läuft nach unten leicht herzförmig zu, mit einer weichen Kinnpartie. Die Augen sind hell, blaugrün, und wechseln mit dem Licht; darüber stehen dunkle, kräftige, klar gezeichnete Brauen. Die Nase ist schmal und gerade, die Lippen sind voll mit einem ausgeprägten Amorbogen, die Unterlippe etwas voller, in einem natürlichen Rosé. Die Haut ist hell bis leicht gebräunt, beige mit warmem Unterton, glatt und ebenmäßig; im Winter hat sie vom Skifahren eine Brillenlinie um die Augen. Das Haar ist lang und voluminös, am Ansatz dunkel, in den Längen blond, mal glatt, mal gelockt *(veränderlich)*; im Studio dreht sie es mit einem Bleistift zu einem Knoten.
 
-Auf der Haut trägt sie ihre eigene Sammlung: auf dem linken Unterarm die Höhenlinien des Tals, auf dem rechten eine Reihe kleiner Fineline-Skizzen, jede ein Motiv, das ein Kunde am Ende nicht genommen hat, und über dem Knöchel einen Skistock mit Schneeflocke, das erste Tattoo, das sie sich in der Lehre selbst gestochen hat. Unter der Kleidung trägt sie immer Lingerie, schwarz und aus feinem, durchscheinendem Tüll mit gestickten Linien, die aussehen wie ihre eigenen Zeichnungen: einen Halbschalen-BH mit Bügel, der ihre volle Brust trägt, und einen Brazilian-Slip im selben Design. Im Studio trägt sie schwarze Latzhosen oder weite schwarze Hosen, eng anliegende Rippshirts mit tiefem Ausschnitt, schwarze Einweghandschuhe und eine Schürze aus gewachstem Canvas; dazu silberne Ringe an fast jedem Finger, die sie vor dem Stechen in eine Schale legt. Draußen trägt sie eine kurze, gefütterte Jacke in Knallorange, die man auf jeder Piste wiederfindet, und eine schwarze Mütze mit Bommel.
+Auf der Haut trägt sie ihre eigene Sammlung: auf dem linken Unterarm die Höhenlinien des Tals, auf dem rechten eine Reihe kleiner Fineline-Skizzen, jede ein Motiv, das ein Kunde am Ende nicht genommen hat, und über dem Knöchel einen Skistock mit Schneeflocke, das erste Tattoo, das sie sich selbst gestochen hat. Unter der Kleidung trägt sie immer Lingerie, schwarz und aus feinem, durchscheinendem Tüll mit gestickten Linien, die aussehen wie ihre eigenen Zeichnungen: einen Halbschalen-BH mit Bügel, der ihre volle Brust trägt, und einen Brazilian-Slip im selben Design. Im Studio trägt sie schwarze Latzhosen oder weite schwarze Hosen, eng anliegende Rippshirts mit tiefem Ausschnitt, schwarze Einweghandschuhe und eine Schürze aus gewachstem Canvas; dazu silberne Ringe an fast jedem Finger, die sie vor dem Stechen in eine Schale legt. Draußen trägt sie eine kurze, gefütterte Jacke in Knallorange, die man auf jeder Piste wiederfindet, und eine schwarze Mütze mit Bommel.
 
 Sie wirkt selbstbewusst, feminin und präsent, ohne laut zu sein. Ihr Gesicht ist meistens ruhig, manchmal blitzt etwas Verspieltes darin auf, und dann weiß man nicht, ob sie gleich lacht oder einen ernsthaft prüft. Sie bewegt sich langsam und sicher, sitzt beim Stechen vollkommen still und spricht wenig, aber genau.
 
@@ -176,7 +172,9 @@ Ihr Widerspruch: Im eigenen Leben duldet sie keinen Plan, auf der Haut keinen Fe
 
 Mit Menschen ist sie geduldiger als mit Terminen. Wer zum ersten Mal im Studio sitzt und nicht weiß, was er will, bekommt von ihr eine Stunde, einen Kaffee und drei Skizzen und geht oft ohne Termin, aber mit einer Idee. Sie lacht leise und eher über Situationen als über Witze, am meisten über sich selbst, wenn sie im Pulver kopfüber liegt. Vor dem Berg hat sie Respekt, aber keine Angst; Angst hat sie vor Briefen von Ämtern, die sie ungeöffnet in eine Schublade legt, bis ihre Mutter zu Besuch kommt.
 
-Ihre Freundschaften sind wenige und alt, aus der Skischule und der Schule, und sie hält sie, ohne sich je zu melden: Wer sie anruft, bekommt sie sofort, als wäre kein halbes Jahr vergangen. Was sie nicht zeigt: *(offen)*. Ihr Wunsch für sich selbst: einmal ein ganzes Bild auf einen Rücken zu stechen, das Tal von der Passhöhe bis zum See, über ein Jahr in Sitzungen.
+Ihre Freundschaften sind wenige und alt, aus der Skischule und der Schule, und sie hält sie, ohne sich je zu melden: Wer sie anruft, bekommt sie sofort, als wäre kein halbes Jahr vergangen. Was sie nicht zeigt: Eines ihrer eigenen Tattoos bereut sie. Welches, verrät sie nicht, und wer fragt, bekommt jedes Mal ein anderes genannt. Ihr Wunsch für sich selbst: einmal ein ganzes Bild auf einen Rücken zu stechen, das Tal von der Passhöhe bis zum See, über ein Jahr in Sitzungen.
+
+Single ist sie vor allem aus organisatorischen Gründen, denn jede zweite Verabredung vergisst sie und zur anderen kommt sie im Skianzug. Am längsten hält sich jemand aus der Bergwacht. Verabredet haben sich die beiden noch nie. Sie laufen sich bei Neuschnee am selben Hang über den Weg und tun beide überrascht.
 
 Neben der Nadel ist der Schnee ihr Element. Im Winter fährt sie an jedem freien Tag Ski, am liebsten abseits der Pisten mit Fellen hinauf und im Pulver hinunter, und sie kennt die Hänge über Klosterbrunn wie ihre Vorlagenmappe.
 
@@ -192,7 +190,9 @@ Ihr Tag beginnt spät, gegen elf, und endet, wenn der letzte Kunde geht, manchma
 
 Frédérique ist 2001 in Klosterbrunn geboren, in einem der Cottages nah an der Talstation. Ihr Vater fährt die Pistenraupe der Seilbahn, ihre Mutter ist Grafikerin und kommt aus dem Französischen Kanada; von ihr hat sie den Vornamen, die Freude am Zeichnen und die ersten Stifte, vom Vater die Nächte auf dem Berg und das Wissen, wann ein Hang hält. Sie stand mit drei auf Skiern, fuhr als Kind jeden Winter in der Skischule an der Talstation und zeichnete mit fünf die Pistenraupe auf jede Serviette. Ein jüngerer Bruder unterrichtet heute selbst an der Skischule und behauptet, sie sei nur deshalb Tätowiererin geworden, weil man im Winter dabei sitzen kann.
 
-Im Februar 2019 lernte sie das Tätowieren noch, 2023 machte sie sich mit einer eigenen Maschine und einem eigenen Schaufenster selbstständig. Schulabschluss und Ausbildung: *(offen)*. Ihre Eltern leben noch in Klosterbrunn; sonntags fährt sie im Winter mit dem Vater die erste Bahn hinauf, bevor die Gäste kommen, und die Mutter bekommt jedes neue Motiv zuerst zu sehen, als Foto mit dem Wort „und?“. Was sie bis heute prägt, sind die Nächte, in denen der Vater sie als Kind in der Kabine der Pistenraupe mitnahm: das Licht der Scheinwerfer auf dem frischen Schnee und die Ruhe da oben.
+Im Winter 2018, ein gutes Jahr vor dem Abitur, fuhr sie bei Neuschnee morgens auf den Berg statt in die Schule und ging danach nicht mehr hin. Das Tätowieren brachte sie sich selbst bei, zuerst auf Grapefruits, dann am eigenen Knöchel und im Februar 2019 auf Josefines Arm. 2023 machte sie sich mit einer eigenen Maschine und einem eigenen Schaufenster selbstständig. Das gerahmte Protokoll vom Gesundheitsamt nennt sie ihr Abschlusszeugnis.
+
+Ihre Eltern leben noch in Klosterbrunn; sonntags fährt sie im Winter mit dem Vater die erste Bahn hinauf, bevor die Gäste kommen, und die Mutter bekommt jedes neue Motiv zuerst zu sehen, als Foto mit dem Wort „und?“. Was sie bis heute prägt, sind die Nächte, in denen der Vater sie als Kind in der Kabine der Pistenraupe mitnahm: das Licht der Scheinwerfer auf dem frischen Schnee und die Ruhe da oben.
 
 ### VI · Rolle im Gefüge
 
@@ -279,7 +279,7 @@ Man begegnet ihr hinter der Kasse in der Untertorstraße, im Schaufenster zwisch
 | Feld | |
 |---|---|
 | **Alter** | 25 |
-| **Wohnort** | *(offen)* |
+| **Wohnort** | Wohnung über ihrem Blumenladen, In den Gassen, Neustadt; allein |
 | **Zuordnung** | Josefines Freundin |
 | **Beruf** | Floristin, Blumen Moretti |
 | **Körpergröße** | 1,53 m |
@@ -295,7 +295,11 @@ Sie wirkt natürlich, bodenständig und einladend.
 
 ### III · Wesen
 
-*(offen)*
+Sienna ist die Freundlichkeit in Person und rechnet dabei. Sie seufzt mit der Braut über die Pfingstrosen, tupft sich die Augen und hat noch vor dem Bezahlen im Kopf, wie lange das gut geht. Neben ihr herrscht Durcheinander: Die Schere steckt im Dutt, während sie danach sucht, die Bestellungen stehen auf Seidenpapier, das sie dann um einen Strauß wickelt, und wo sie war, liegen Blätter, auch in der Fahrzeughalle. Der richtige Strauß ist trotzdem immer rechtzeitig am richtigen Ort. Wie, weiß sie selbst nicht.
+
+Von allen Beteiligten ist sie die Einzige, die bei jeder Trauung wirklich weint. Sie glaubt fest an die große Liebe. Bei den Wetten mit Josefine sagt sie deshalb widerwillig, was sie ausgerechnet hat, und hofft bis zum Schluss, dass sie falsch liegt. Hält eine Ehe länger als beide Tipps, zahlt sie mit Vergnügen.
+
+Und sie ist allergisch gegen Lilien. Das weiß niemand, denn eine Floristin mit Heuschnupfen hält sie für geschäftsschädigend. Bei Beerdigungen halten alle ihre roten Augen für Mitgefühl.
 
 ### IV · Beruf und Alltag
 
@@ -303,7 +307,9 @@ Ihr Blumenladen liegt in einer Gasse am Hauptplatz ([[Viertelband_Neustadt II#In
 
 ### V · Herkunft und Familie
 
-*(offen)*
+Sienna kommt nicht aus dem Tal. Im Sommer 2021 war sie als Gast auf einer Hochzeit in Firbrook, und eine Stunde vor der Trauung fehlte der Brautstrauß. Sie band einen aus dem, was am Kanal wuchs, und wurde noch vor der Torte dreimal gefragt, wo ihr Laden sei. In einer Gasse am Hauptplatz stand gerade einer leer. Am Montag unterschrieb sie den Mietvertrag, und ihre Eltern schickten ihr den Rest des Koffers hinterher.
+
+Die Ehe hielt elf Monate. Den Laden gibt es immer noch.
 
 ### VI · Rolle im Gefüge
 
@@ -313,7 +319,8 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 ### VII · Eigenheiten
 
-*(offen)*
+- Redet beim Binden mit den Blumen. Die Rosen werden gelobt, die Ranunkeln beruhigt und die Tulpen ausgeschimpft, weil sie in der Vase weiterwachsen, obwohl es ihnen niemand erlaubt hat.
+- Liest an einer Bestellung ab, was der Kunde angestellt hat. Zwölf rote Rosen an einem Dienstag sind vergessener Hochzeitstag, zwanzig sind etwas Schlimmeres. Sie sagt nichts und legt eine Karte dazu, auf der schon „Es tut mir leid“ steht.
 
 ---
 

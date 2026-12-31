@@ -25,10 +25,11 @@ tags: [firbrook, stichwort, person, entwurf]
 - trägt am Hauptplatz tagsüber Bluse und steht freitags im Lager 9 in der ersten Reihe
 - Rechnet schneller, als andere fragen, und sagt auch die wichtigen Dinge so nüchtern, dass man sie leicht überhört
 - In ihrer Schublade liegt ganz oben ein Paarfoto in Herzform
+- Wohnt übergangsweise bei ihren Eltern in der Bunten Reihe der Fischerwiek, seit sechs Jahren
 - Freundin von Josefine Moulin ([[Vollprofil_Josefine_Moulin II|Vollprofil]])
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Josefine Moulin II|Josefine Moulin]] · [[Melitta Mann II|Melitta Mann]] · [[Firglen II|Firglen]] · [[Hauptplatz II|Hauptplatz]] · [[Lager 9 (Gartenfeld) II|Lager 9 (Gartenfeld)]]
+- [[Neustadt II|Neustadt]] · [[Josefine Moulin II|Josefine Moulin]] · [[Melitta Mann II|Melitta Mann]] · [[Firglen II|Firglen]] · [[Hauptplatz II|Hauptplatz]] · [[Lager 9 (Gartenfeld) II|Lager 9 (Gartenfeld)]] · [[Fischerwiek II|Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Hauptplatz|Buch_der_Menschen_Firbrook › Am Hauptplatz]]
