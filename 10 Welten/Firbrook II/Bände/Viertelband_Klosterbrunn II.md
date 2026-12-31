@@ -438,7 +438,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 | Luftrettungsstation | Fionnánring 94 |
 | Friedhofsgärtnerei Radcliffe | Haworthstraße 4 |
 | Steinmetz Haworth | Haworthstraße 1 |
-| Bestattungshaus Marechal | Haworthstraße, Hausnummer *(offen)* |
+| Bestattungshaus Marechal | Haworthstraße 3 |
 | Apotheke am Park | Ó-Ceallaigh-Straße 32 |
 | Blumen Pendleton | Ó-Ceallaigh-Straße 30 |
 | Café am Park | Ó-Ceallaigh-Straße 34 |

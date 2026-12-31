@@ -94,8 +94,9 @@ dokumentart: arbeit
 ## Punkt außerhalb des Viertels laut Band (0)
 
 
-## Hausnummer nicht auf dem Plan (0)
+## Hausnummer nicht auf dem Plan (1)
 
+- Haworthstraße 3: Hausnummer 3 steht nicht an der Haworthstraße auf dem Plan
 
 ## Beschriftung des Plans, die im Kanon nicht vorkommt (0)
 

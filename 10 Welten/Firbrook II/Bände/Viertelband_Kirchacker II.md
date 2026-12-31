@@ -380,6 +380,7 @@ Der **Rettungsdienst** kommt aus Klosterbrunn, der **Katastrophenschutz** mit de
 - **Metzgerei** gegenüber; **Cédric Gagné**, 45, verkauft Fleisch und Wurst von den Höfen am Rand, an Spieltagen die Bratwürste für die Stände vor dem Stadion.
 - **Dorfladen**; **Rhian Llewellyn**, 52, führt den Laden mit dem breiten Sortiment, Post, Zeitung und Lotto, und bestellt, was fehlt, bis zum nächsten Tag.
 - **Wirtshaus**; **Alistair Cameron**, 58, zapft das Bier der Klosterbrauerei, kocht Zicklein und Lamm von den Weiden des Viertels; am Stammtisch sitzen die Feuerwehrleute nach der Übung. Ab 11 Uhr, montags Ruhetag.
+- **Brot von gestern** *(Entwurf)*, ein alter Pferdeanhänger am Rand des Platzes; verkauft zum halben Preis, was in den Bäckereien der Stadt am Vortag liegen geblieben ist. Montags bis samstags ab 7 Uhr, bis der Anhänger leer ist.
 - **Friseur**; **Laurie Atkinson**, 33, schneidet im Erdgeschoss eines Fachwerkhauses und geht einmal in der Woche ins Pflegeheim.
 
 ### Am Kirchhof
@@ -426,6 +427,7 @@ Der **Rettungsdienst** kommt aus Klosterbrunn, der **Katastrophenschutz** mit de
 | Bäckerei mit Café am Eannaplatz | Eannaplatz 3 |
 | Metzgerei am Eannaplatz | Eannaplatz 4 |
 | Dorfladen am Eannaplatz | Eannaplatz 5 |
+| Brot von gestern | Eannaplatz, Pferdeanhänger ohne Hausnummer |
 | Friseur am Eannaplatz | Ochsenweg 2 |
 | Blumenladen am Kirchhof | Scheunenweg 14 |
 | Fahrradwerkstatt | Bjarnasonweg 26 |
@@ -447,7 +449,7 @@ Der **Rettungsdienst** kommt aus Klosterbrunn, der **Katastrophenschutz** mit de
 | **Medizinisches Versorgungszentrum mit Apotheke** | Aubry-Ring | rund **55** | Hausärzte, Kinderarzt, Zahnarzt und Fachpraxen mit Ärzten und Praxisteams, dazu rund 6 in der Apotheke |
 | **Stadion und Verein** | Ostrand (ST-41) | rund **60** fest, an Spieltagen dazu rund **400** Aushilfen | Geschäftsstelle, Platzwart und Greenkeeper, Technik, Stadiongaststätte, Fanladen, Stadionführungen; an Spieltagen Ordner, Kassen und Stände |
 | **Grundschule und Kitas** | Wohngebiet | rund **45** | rund 170 Grundschulkinder in acht Klassen, mit den Kindern aus der Neustadt, zwei Kitas mit je rund 12 Kräften |
-| **Läden, Wirtshaus und Handwerk** | Eannaplatz, Kirchhof, Bjarnasonweg | rund **35** | Bäckerei mit Café, Metzgerei, Dorfladen, Wirtshaus, Friseur, Blumenladen, Fahrradwerkstatt (Kapitel 9) |
+| **Läden, Wirtshaus und Handwerk** | Eannaplatz, Kirchhof, Bjarnasonweg | rund **35** | Bäckerei mit Café, Brot von gestern, Metzgerei, Dorfladen, Wirtshaus, Friseur, Blumenladen, Fahrradwerkstatt (Kapitel 9) |
 | **Heathcote Schornsteinfeger** | Aubry-Ring | **6** | je Stadtteil jemand fest zuständig; unterwegs in der ganzen Stadt |
 | **Höfe** | Hofblöcke am Rand | rund **20** | neun Höfe mit Ziegen, Schafen, Pferden und Kühen, einer mit Hofladen |
 | **Feldkirche** | Eannaplatz (ST-43) | rund **3** | Pfarrerin oder Pfarrer, Küster, Organist |

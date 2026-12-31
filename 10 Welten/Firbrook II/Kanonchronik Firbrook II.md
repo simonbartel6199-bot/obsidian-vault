@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `fa467005` Umgang der sechs, Brot von gestern, Beifang und Haworthstraße 3 (Entwurf)
+
+**Orte und Bauwerke** (1)
+
+- **neu:** Haworthstraße 3 (adresse)
+
 ## 2026-12-31 · `4e236786` Geburtstage: 33 Personen der Kurzprofile als Entwurf, Henriks Aussehen bestätigt
 
 **Personen** (25)

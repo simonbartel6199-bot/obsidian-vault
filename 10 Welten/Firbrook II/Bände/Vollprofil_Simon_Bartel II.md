@@ -215,7 +215,7 @@ dokumentart: kanon
 
 **Kochen.** An freien Tagen oder wenn Besuch kommt, kocht er gerne aufwendig. Dann gibt es drei Gänge, von denen er zwei zum ersten Mal ausprobiert. Anschließend sieht die Küche aus wie nach einem Einsatz. Gegessen wird meistens eine Stunde später als angekündigt, und das Warten lohnt sich.
 
-**Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es landet nichts im Müll, und Simon behauptet, das Brot habe schon Lebenserfahrung.
+**Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei [[Viertelband_Kirchacker II#Am Eannaplatz|„Brot von gestern“]] *(Entwurf)*. Das ist ein alter Pferdeanhänger am Eannaplatz, und verkauft wird dort genau das, was draufsteht. Es ist günstiger, es landet nichts im Müll, und Simon behauptet, das Brot habe schon Lebenserfahrung.
 
 **Auswärts.** An Spieltagen holt er sich vor dem [[Gebaeudefuehrer II#ST-41 · Stadion · **A**|Stadion]] eine Bratwurst. Die ist auch von Gagné und vom Grill, also zählt sie. Sonst isst er dort, wo er gerade ist.
 

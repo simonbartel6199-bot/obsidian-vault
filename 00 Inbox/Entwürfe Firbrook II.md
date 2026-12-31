@@ -5,22 +5,16 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**0 Entwürfe, 9 offene Punkte in 5 Dateien.**
+**8 Entwürfe, 2 offene Punkte in 6 Dateien.**
 
-## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 6 · Spitznamen und Anreden | 137 | offen | / Simon Bartel / „die Zwillinge“, zusammen mit Levi / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
-| 6 · Spitznamen und Anreden | 138 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
-| 6 · Spitznamen und Anreden | 140 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
-
-## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (2)
+## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (4)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| 3.4 · Die Hauptfiguren im Beruf | 172 | offen | *(offen)* |
-| 4.2 · Wer mit wem auf Augenhöhe redet | 204 | offen | *(offen)* |
+| 3.1 · Die Hauptfiguren | 144 | Entwurf | *(Entwurf)* Die sechs duzen sich vom ersten Satz an. Das gilt auch, wenn zwei von ihnen sich zum ersten Mal begegnen, und auch über eine Ladentheke hinweg. Wer  |
+| 3.4 · Die Hauptfiguren im Beruf | 172 | Entwurf | *(Entwurf)* Treffen sich zwei der sechs im Dienst, bleiben sie beim Du und beim Vornamen, auch an der Einsatzstelle. Ist die Lage harmlos, siezen sie sich vor P |
+| 4.1 · Die Domänen der Hauptfiguren | 198 | Entwurf | / / Todesanzeigen *(Entwurf)* / sammelt die unfreiwillig komischen in einem Album / / |
+| 4.2 · Wer mit wem auf Augenhöhe redet | 214 | Entwurf | *(Entwurf)* |
 
 ## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (2)
 
@@ -29,15 +23,27 @@ dokumentart: arbeit
 | 1 · Startpunkt | 20 | offen | *(offen)* |
 | 4 · Wege | 52 | offen | *(offen)* |
 
-## Bände/Viertelband_Klosterbrunn.md (1)
+## Bände/Themenband_Wirtschaft_und_Handel.md (1)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| Adressen | 441 | offen | / Bestattungshaus Marechal / Haworthstraße, Hausnummer *(offen)* / |
+| 7 · Kirchacker | 201 | Entwurf | **Am Eannaplatz.** Kirchacker kauft fast alles für die Woche am eigenen Platz, nur nicht im Supermarkt. In der **Bäckerei mit Café** backt Falko Burkhardt (47)  |
+
+## Bände/Viertelband_Kirchacker.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Am Eannaplatz | 383 | Entwurf | - **Brot von gestern** *(Entwurf)*, ein alter Pferdeanhänger am Rand des Platzes; verkauft zum halben Preis, was in den Bäckereien der Stadt am Vortag liegen ge |
+
+## Bände/Vollprofil_Seraphina_Hudson.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| III · Persönlichkeit | 83 | Entwurf | **Verborgenes.** Fragt man sie nach ihren musikalischen Fähigkeiten, bezeichnet sie diese als „drei brauchbare Akkorde“. Welche drei das sein sollen, hat sie bi |
 
 ## Bände/Vollprofil_Simon_Bartel.md (1)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| XI · Essen und Ernährung | 218 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
+| XI · Essen und Ernährung | 218 | Entwurf | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei [[Viertelband_Kirchacker II#Am Eannaplatz/„Brot von gestern“\|Viertelband_Kirchacker › Am Eannaplatz/„Brot von gestern“]] *(Entwurf)*. Das ist ein alter Pferdeanhänger |
 

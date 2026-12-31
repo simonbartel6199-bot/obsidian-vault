@@ -72,6 +72,7 @@ Tal · das ganze Gebiet innerhalb der Grate, mit dem Warmen Land
 - [[Privates_Netz_Firbrook II|Privates_Netz_Firbrook]]
   - [[Privates_Netz_Firbrook II#Vorhanden|Privates_Netz_Firbrook › Vorhanden]]
 - [[Projektblatt_Dialog_Firbrook II|Projektblatt_Dialog_Firbrook]]
+  - [[Projektblatt_Dialog_Firbrook II#3.4 · Die Hauptfiguren im Beruf|Projektblatt_Dialog_Firbrook › 3.4 · Die Hauptfiguren im Beruf]]
   - [[Projektblatt_Dialog_Firbrook II#4.1 · Die Domänen der Hauptfiguren|Projektblatt_Dialog_Firbrook › 4.1 · Die Domänen der Hauptfiguren]]
 - [[Projektblatt_Storytelling_Firbrook II|Projektblatt_Storytelling_Firbrook]]
   - [[Projektblatt_Storytelling_Firbrook II#2 · Hauptfiguren|Projektblatt_Storytelling_Firbrook › 2 · Hauptfiguren]]
