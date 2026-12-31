@@ -12,15 +12,16 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Mauerturm
+Die Mitglieder haben den Mauerturm in den achtziger Jahren selbst saniert und öffnen ihn an Museumstagen
 
 ## Stichworte
-- Rund 45 Mitglieder — sie haben den Turm in den Achtzigern selbst saniert und öffnen ihn an Museumstagen
-- Mehr Arbeit als Mitglieder
-- Reinhard Mauer (68)
+- Mitglieder: rund 45
+- Sitz: Mauerturm
+- Dr. Reinhard Mauer (68), Vorsitzender des Denkmalschutzvereins Reetum
+- Es gibt mehr Arbeit als Mitglieder
 
 ## Verbunden mit
 - [[Reetum]] · [[Dr. Reinhard Mauer]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Bewahren]]
+- [[Vereinsbuch_der_Lundharde#Denkmalschutzverein Reetum]]

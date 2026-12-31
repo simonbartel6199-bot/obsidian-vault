@@ -12,18 +12,20 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Wallstadion
+Die Vereinsfarben sind Grün und Orange, wie die der Stadt
 
 ## Stichworte
-- Gegründet 1904 — im Namen geführt
-- 450 Mitglieder
-- Liga — deutlich höherklassig als die Herren
-- Vereinsfarben Grün und Orange nach den Stadtfarben
-- Heimspiele versammeln den halben Kreis: Busse aus Nesborg, Zuschauer von den Höfen
-- Training dienstags und donnerstags abends
+- Gegründet: 1904
+- Mitglieder: 450
+- Sitz: Wallstadion (R-32), Geschäftsstelle unter der Tribüne
+- Training: dienstags und donnerstags abends
+- Liga: Herren Regionalliga, unteres Tabellendrittel · Frauen 3. Liga
+- Kalle Torgau (55), Vorsitzender des Reetumer SV 1904 — stand früher selbst im Tor.
+- Die Frauen spielen deutlich höherklassig als die Herren
+- Zu den Heimspielen kommt der halbe Kreis, mit Bussen aus Nesborg und von den Höfen
 
 ## Verbunden mit
-- [[Reetum]] · [[Kalle Torgau]] · [[Nesborg]]
+- [[Reetum]] · [[Andre Falk]] · [[Annika Fromm]] · [[Kalle Torgau]] · [[Nathalie Schröter]] · [[Priscilla Bode]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Reetumer SV 1904]]

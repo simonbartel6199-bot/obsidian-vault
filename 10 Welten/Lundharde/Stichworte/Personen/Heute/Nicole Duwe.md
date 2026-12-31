@@ -7,10 +7,10 @@ aliases: ["LU-P-01034"]
 alter: 39
 viertel: []
 organisation: []
-rolle: "Pensionswirtin — leitet den Feuerwehrverein; Pensionswirtin — sie organisiert den Grünkohlabend im Januar"
+rolle: "Vorsitzende des Feuerwehrvereins Bakendorp; Pensionswirtin — leitet den Feuerwehrverein"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
-quelle: ["Inselbuch_Bakenoog", "Vereinsbuch_der_Lundharde"]
+quelle: ["Vereinsbuch_der_Lundharde", "Inselbuch_Bakenoog"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Nicole Duwe
@@ -18,16 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-39 Jahre · Pensionswirtin — leitet den Feuerwehrverein · Pensionswirtin — sie organisiert den Grünkohlabend im Januar
+39 Jahre · Vorsitzende des Feuerwehrvereins Bakendorp · Pensionswirtin — leitet den Feuerwehrverein
 
 ## Stichworte
+- ist Pensionswirtin und organisiert im Januar den Grünkohlabend, von dem der Verein lebt
 - Nicole Duwe (39), Pensionswirtin — leitet den Feuerwehrverein
-- 90 Mitglieder
-- Vorsitz: Nicole Duwe (39), Pensionswirtin — sie organisiert den Grünkohlabend im Januar, von dem der Verein lebt
 
 ## Verbunden mit
-- [[Feuerwehrverein Bakendorp]]
+- [[Bakendorp]] · [[Feuerwehrverein Bakendorp]]
 
 ## Fundstellen
+- [[Vereinsbuch_der_Lundharde#Feuerwehrverein Bakendorp]]
 - [[Inselbuch_Bakenoog#Tourismus]]
-- [[Vereinsbuch_der_Lundharde#Feuerwehrverein]]

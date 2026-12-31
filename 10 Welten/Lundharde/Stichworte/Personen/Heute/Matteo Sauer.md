@@ -21,10 +21,9 @@ tags: [lundharde, stichwort, person, entwurf]
 21 Jahre · Sturm
 
 ## Stichworte
-- Kader (Landesliga). Trainer: Maik Hartmann (49)
 
 ## Verbunden mit
-- [[Maik Hartmann]]
+- 
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Kader]]

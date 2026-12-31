@@ -7,7 +7,7 @@ aliases: ["LU-P-01018"]
 alter: 24
 viertel: []
 organisation: []
-rolle: "Straußjugend Nesborg"
+rolle: "Straußvater der Straußjugend Nesborg"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde", "Stadtbuch_Nesborg"]
@@ -18,14 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-24 Jahre · Straußjugend Nesborg
+24 Jahre · Straußvater der Straußjugend Nesborg
 
 ## Stichworte
-- Straußvater: Jasper Fink (24)
 
 ## Verbunden mit
-- [[Nesborg]]
+- [[Straußjugend Nesborg]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Denken und Feiern]]
+- [[Vereinsbuch_der_Lundharde#Straußjugend Nesborg]]
 - [[Stadtbuch_Nesborg#Vereine]]

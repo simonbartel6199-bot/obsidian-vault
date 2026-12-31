@@ -8,6 +8,8 @@ alter: 24
 viertel: []
 organisation: ["[[DRK-Wasserrettung Lundharde]]"]
 rolle: "Rettungsschwimmer Reetum; Rettungsschwimmer"
+ort: ["[[Wallstadion (Reetum)]]"]
+ort_art: "Organisation"
 quelle: ["Rettungsdienst_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---

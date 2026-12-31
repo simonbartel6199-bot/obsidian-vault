@@ -10,7 +10,7 @@ organisation: []
 rolle: "Kantorin"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Musikszene_der_Lundharde", "Gemeindebuch_der_Lundharde", "Vereinsbuch_der_Lundharde", "Stadtbuch_Reetum"]
+quelle: ["Musikszene_der_Lundharde", "Vereinsbuch_der_Lundharde", "Gemeindebuch_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Susanne Klang
@@ -23,14 +23,12 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - leitet die Marienkantorei
 - Kantorin Susanne Klang (44) leitet weiterhin die Marienkantorei
-- Probe donnerstagabends
-- Leitung: Kantorin Susanne Klang (44)
 
 ## Verbunden mit
-- [[Fiona Vosshage]]
+- [[Marienkantorei]] · [[Fiona Vosshage]]
 
 ## Fundstellen
 - [[Musikszene_der_Lundharde#Marienkantorei]]
+- [[Vereinsbuch_der_Lundharde#Marienkantorei]]
 - [[Gemeindebuch_der_Lundharde#05 · Marienkirche (Reetum) und die Außenstelle Nesborg]]
-- [[Vereinsbuch_der_Lundharde#Musik und Lesen]]
 - [[Stadtbuch_Reetum#Vereine]]

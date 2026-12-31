@@ -12,14 +12,16 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Gemeindesaal im Sülzviertel
+Seit 1998 richtet der Club im Juli ein offenes Turnier aus
 
 ## Stichworte
-- 22 Mitglieder, richtet seit 1998 das offene Turnier im Juli aus
-- Vereinsabend mittwochs
+- Mitglieder: 22
+- Sitz: Gemeindesaal im Sülzviertel, Rosenstraße 41 (N-43)
+- Treffen: Vereinsabend mittwochs
+- Arnold Frey (67), Vorsitzender des Schachclubs Nesborg
 
 ## Verbunden mit
-- [[Nesborg]] · [[Arnold Frey]] · [[Sülzviertel]]
+- [[Nesborg]] · [[Arnold Frey]] · [[Sülzviertel]] · [[Rosenstraße]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Denken und Feiern]]
+- [[Vereinsbuch_der_Lundharde#Schachclub Nesborg]]

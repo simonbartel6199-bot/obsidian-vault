@@ -12,14 +12,19 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Nesborg-Arena
+Er ist der größte Verein im Kreis und der einzige, der hauptamtlich geführt wird, mit Geschäftsstelle und Angestellten
 
 ## Stichworte
-- Gegründet 1949. 600 Mitglieder
-- Training dienstags und donnerstags abends
+- Gegründet: 1949
+- Mitglieder: 600
+- Sitz: Nesborg-Arena (N-28)
+- Training: dienstags und donnerstags abends
+- Liga: Herren 2. Bundesliga · Frauen 3. Liga
+- Kathrin Fiedler (46), Geschäftsführerin des Nesborger HV — ist Sportökonomin und hat die Finanzierung der Arena aufgestellt.
+- Heimspiele sind von September bis Mai samstags um 19 Uhr
 
 ## Verbunden mit
-- [[Nesborg]] · [[Kathrin Fiedler]] · [[Nesborg-Arena]]
+- [[Nesborg]] · [[Daniela Arnold]] · [[Kathrin Fiedler]] · [[Peter Vogel]] · [[Nesborg-Arena]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Nesborger HV]]

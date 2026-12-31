@@ -12,14 +12,16 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Wallgrünzug
+Die Warteliste ist länger als das Angebot
 
 ## Stichworte
-- Gegründet 1919. 80 Parzellen, und die Warteliste ist länger als das Angebot
-- Vorsitz: Bruno Sprott (72)
+- Gegründet: 1919
+- Mitglieder: 80 Parzellen
+- Sitz: Vereinshaus am Wallgrünzug (R-35)
+- Bruno Sprott (72), Vorsitzender des Kleingartenvereins Am Wall
 
 ## Verbunden mit
-- [[Reetum]] · [[Bruno Sprott]]
+- [[Reetum]] · [[Bruno Sprott]] · [[Am Wall]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Garten und Herkunft]]
+- [[Vereinsbuch_der_Lundharde#Kleingartenverein Am Wall]]

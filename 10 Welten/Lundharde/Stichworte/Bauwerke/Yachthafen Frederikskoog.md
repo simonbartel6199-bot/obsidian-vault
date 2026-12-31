@@ -26,3 +26,5 @@ Standort: östlich des Ortsrasters an der Lehne, am Ende der Fährlinie · Adres
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-42 · Yachthafen Frederikskoog · C]]
 - [[Dorfbuch_Frederikskoog#Yachthafen]]
+- [[Vereinsbuch_der_Lundharde#Segelverein Frederikskoog]]
+- [[Vereinsbuch_der_Lundharde#Yachtclub Frederikskoog]]

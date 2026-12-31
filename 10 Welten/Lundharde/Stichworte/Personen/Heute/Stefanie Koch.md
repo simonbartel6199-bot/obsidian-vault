@@ -8,6 +8,8 @@ alter: 29
 viertel: []
 organisation: ["[[DRK-Wasserrettung Lundharde]]"]
 rolle: "Rettungsschwimmerin Nesborg; Rettungsschwimmerin"
+ort: ["[[Nesborg-Arena]]"]
+ort_art: "Organisation"
 quelle: ["Rettungsdienst_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---

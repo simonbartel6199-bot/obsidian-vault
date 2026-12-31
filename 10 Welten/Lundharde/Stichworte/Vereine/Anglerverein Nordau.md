@@ -12,13 +12,14 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Bootsschuppen an der Nordau
+Mitglieder: 85
 
 ## Stichworte
-- 85 Mitglieder
+- Sitz: Bootsschuppen an der Nordau (N-42)
+- Harald Engel (63), Vorsitzender des Anglervereins Nordau
 
 ## Verbunden mit
 - [[Nesborg]] · [[Harald Engel]] · [[Nordau]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Anglerverein Nordau]]
