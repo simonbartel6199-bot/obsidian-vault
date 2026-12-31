@@ -14581,19 +14581,62 @@
   "art": "text"
  },
  {
+  "name": "Hannes Pahl",
+  "alter": 28,
+  "rolle": "Zugbegleiter",
+  "text": "fährt achtmal am Tag zwischen Nesborg und Reetum und kennt jeden Schüler, der morgens zur Oberstufe pendelt.",
+  "band": "OEPNV_der_Lundharde",
+  "abschnitt": "3 · Bahn",
+  "kopf": [
+   "ÖPNV der Lundharde",
+   "3 · Bahn"
+  ],
+  "zeile": 79,
+  "art": "prosa"
+ },
+ {
+  "name": "Jorik Klindt",
+  "alter": 49,
+  "rolle": "Bahnhofsvorsteher in Langby",
+  "text": "verkauft Fahrkarten und kehrt den Bahnsteig.",
+  "band": "OEPNV_der_Lundharde",
+  "abschnitt": "3 · Bahn",
+  "kopf": [
+   "ÖPNV der Lundharde",
+   "3 · Bahn"
+  ],
+  "zeile": 81,
+  "art": "prosa"
+ },
+ {
+  "name": "Bogdan Ilves",
+  "alter": 48,
+  "rolle": "Busfahrer",
+  "text": "fährt die Linie durch Nordhörn und wartet morgens auf jedes Kind, das regelmäßig zu spät kommt.",
+  "band": "OEPNV_der_Lundharde",
+  "abschnitt": "Reetum",
+  "kopf": [
+   "ÖPNV der Lundharde",
+   "4 · Stadtbusse",
+   "Reetum"
+  ],
+  "zeile": 118,
+  "art": "prosa"
+ },
+ {
   "name": "Manfred Jessen",
   "alter": 54,
-  "rolle": "",
-  "text": "Geschäftsführer: Manfred Jessen (54). Rund 280 Beschäftigte an Bord der fünf Schiffe (Decks-, Maschinen- und Servicepersonal), rund 20 an Land in Verwaltung, Buchung und Terminaldienst.",
+  "rolle": "Geschäftsführer der Lundlinie",
+  "text": "leitet die Reederei, die eigens für diese drei Linien gegründet wurde. Rund 280 Leute arbeiten an Bord, rund 20 an Land in Verwaltung, Buchung und Terminal.",
   "band": "OEPNV_der_Lundharde",
   "abschnitt": "Skandinavienfähren",
   "kopf": [
    "ÖPNV der Lundharde",
-   "IV · Schiffsverkehr",
+   "6 · Schiffe",
    "Skandinavienfähren"
   ],
-  "zeile": 216,
-  "art": "text"
+  "zeile": 242,
+  "art": "prosa"
  },
  {
   "name": "Kirsten Dircksen",
