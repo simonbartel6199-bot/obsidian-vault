@@ -802,6 +802,106 @@
   },
   {
    "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Diele",
+   "flaeche": 11.0,
+   "wohnflaeche": 11.0,
+   "haus": "Netzgasse_31",
+   "band": "Hausbuch_Netzgasse_31",
+   "plan": "Netzgasse_31_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Forrests Stube",
+   "flaeche": 24.7,
+   "wohnflaeche": 24.7,
+   "haus": "Netzgasse_31",
+   "band": "Hausbuch_Netzgasse_31",
+   "plan": "Netzgasse_31_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Forrests Küche",
+   "flaeche": 13.0,
+   "wohnflaeche": 13.0,
+   "haus": "Netzgasse_31",
+   "band": "Hausbuch_Netzgasse_31",
+   "plan": "Netzgasse_31_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Levis Küche",
+   "flaeche": 22.2,
+   "wohnflaeche": 22.2,
+   "haus": "Netzgasse_31",
+   "band": "Hausbuch_Netzgasse_31",
+   "plan": "Netzgasse_31_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Bad",
+   "flaeche": 9.2,
+   "wohnflaeche": 9.2,
+   "haus": "Netzgasse_31",
+   "band": "Hausbuch_Netzgasse_31",
+   "plan": "Netzgasse_31_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Vorrat",
+   "flaeche": 4.4,
+   "wohnflaeche": 0.0,
+   "haus": "Netzgasse_31",
+   "band": "Hausbuch_Netzgasse_31",
+   "plan": "Netzgasse_31_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Flur",
+   "flaeche": 9.8,
+   "wohnflaeche": 8.9,
+   "haus": "Netzgasse_31",
+   "band": "Hausbuch_Netzgasse_31",
+   "plan": "Netzgasse_31_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Levis Kammer",
+   "flaeche": 27.1,
+   "wohnflaeche": 23.0,
+   "haus": "Netzgasse_31",
+   "band": "Hausbuch_Netzgasse_31",
+   "plan": "Netzgasse_31_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "WC",
+   "flaeche": 2.9,
+   "wohnflaeche": 2.1,
+   "haus": "Netzgasse_31",
+   "band": "Hausbuch_Netzgasse_31",
+   "plan": "Netzgasse_31_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Speicher",
+   "flaeche": 36.3,
+   "wohnflaeche": 0.0,
+   "haus": "Netzgasse_31",
+   "band": "Hausbuch_Netzgasse_31",
+   "plan": "Netzgasse_31_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
    "geschoss": "Dachgeschoss",
    "raum": "Wohnraum",
    "flaeche": 42.5,

@@ -6,6 +6,48 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `6382a1d6` Merge pull request #31 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (25)
+
+- Andrea Schmidt: Ort – → Reetum; Ort (Art) – → Organisation; Ämter Standortleiterin Reetum → Standortleiterin Reetum; Standortleiterin der Wasserrettung
+- Angela Jensen: Ämter Schulleiterin: Angela Jensen (56) → Schulleiterin — hat Kinder aus fast allen Orten des Kreises im Haus
+- Ansgar Petsch: Ort Bahnhofsvorplatz (Reetum) → Reetum
+- Dr. Stefan Bracker: Ämter Kanzler → Kanzler; Kanzler — führt die Verwaltung der Hochschule
+- Dörte Krohn: Ämter Rund 60 Mitglieder → Heimatverein Reetum
+- Erwin Kalb: Ort – → Reetum; Ort (Art) – → Organisation
+- Ferdi Hoop: Ort – → Reetum; Ort (Art) – → Organisation
+- Gerd Willms: Ort Wallstadion (Reetum) → Reetum
+- Hanne-Charlotte Ohrt: Ämter Familie mit drei Kindern — zurückgekommen aus Hamburg → Familie mit drei Kindern; Familie mit drei Kindern — zurückgekommen aus Hamburg
+- Hasso Brix: Ort – → Reetum; Ort (Art) – → Organisation
+- **neu:** Jens Ohrt (person) – Alter 44; Ämter Familie mit drei Kindern; Ort Reetum
+- Kai-Uwe Bock: Ämter untersteht Tamme Oltmanns → Wachleiter Streifendienst; untersteht Tamme Oltmanns
+- Kaja Ostrowski: Ämter Familie mit zwei Kindern — er Fliesenleger auf Baustellen im ganzen Kr → Familie mit zwei Kindern; Familie mit zwei Kindern — er Fliesenleger auf Baustellen im ganzen Kr
+- Marianne Madsen: Ämter Gertrudenschule → Schulleiterin — nimmt auch die Grundschulkinder aus Holtum auf
+- Meike Volkert: Ämter Stadtwerke → Leiterin der Stadtwerke
+- Merit Stüben: Ort – → Reetum; Ort (Art) – → Organisation
+- Mette Kjær: Ämter Vorsitz: Mette Kjær (51) → Dansk Forening Reetum
+- Michael Rickmers: Ämter Kapitän; Reetum → Reetum; Kapitän
+- Nina Wedel: Ort Bahnhofsvorplatz (Reetum) → Reetum
+- Prof. Dr. Ingrid Halland: Ämter Präsidentin → Präsidentin; Präsidentin — hat ihr Büro im gläsernen Zwischenbau zwischen den beide
+- Rita Balzer: Ort – → Reetum; Ort (Art) – → Organisation
+- Sabine Groth: Ort Klinikum Reetum → Reetum
+- **neu:** Tomasz Ostrowski (person) – Alter 45; Ämter Familie mit zwei Kindern; Ort Reetum
+- Ulrike Grönwold: Ämter Erste Stadträtin und Stellvertreterin → Erste Stadträtin, Umwelt und Stadtentwicklung
+- Wiebke Harms: Ämter B-Dienst; Führer der beiden Tagdienstabteilungen → B-Dienst
+
+**Orte und Bauwerke** (9)
+
+- **neu:** Am Kai (straße) – liegt in Kaiviertel
+- **neu:** Am Markt (straße) – liegt in Marktviertel (Reetum)
+- **neu:** Am Wall (straße) – liegt in Speicherviertel
+- **neu:** An der Kaipforte (straße) – liegt in Kaiviertel
+- Bardauer Straße: liegt in Mühlenviertel → Speicherviertel
+- **neu:** Große Burgstraße (straße) – liegt in Mühlenviertel
+- Hafenstraße: liegt in Marktviertel (Reetum) → Kaiviertel
+- Königstraße: liegt in Marktviertel (Reetum) → Kaiviertel
+- **neu:** Mühlenstraße (straße) – liegt in Nordhörn
+
 ## 2026-12-31 · `dcc85266` Merge pull request #29 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Orte und Bauwerke** (1)

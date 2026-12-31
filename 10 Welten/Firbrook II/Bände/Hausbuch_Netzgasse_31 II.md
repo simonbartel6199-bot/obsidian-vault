@@ -9,7 +9,7 @@ dokumentart: kanon
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-**Pläne:** `Plaene/Netzgasse_31/Netzgasse_31_Lageplan.svg` (Lageplan), erzeugt von dem Skript daneben.
+**Pläne:** `Plaene/Netzgasse_31/Netzgasse_31_Lageplan.svg` (Lageplan), `Netzgasse_31_Grundrisse.svg` (Grundrisse unmöbliert) und `Netzgasse_31_Grundrisse_moebliert.svg` (möbliert), erzeugt von den Skripten daneben.
 
 **Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Garten.
 
@@ -17,14 +17,12 @@ dokumentart: kanon
 
 ## Steckbrief
 
-*(Entwurf)*
-
 | Feld | |
 |---|---|
 | **Lage** | Netzgasse 31, Altwiek, Fischerwiek |
-| **Wohnfläche** | *(offen)* |
+| **Wohnfläche** | rund 114 m² |
 | **Geschosse** | Erdgeschoss und Dachgeschoss |
-| **Zimmerzahl** | *(offen)* |
+| **Zimmerzahl** | zwei Zimmer, dazu zwei Küchen, Bad und WC |
 | **Grundstücksfläche** | 27 × 38 m, 1.026 m² |
 | **Baujahr** | um 1650 |
 | **Stil** | altes Fischerhaus der Altwiek, lang und niedrig, kräftig blau verputzt, mit weißen Fenstern, schwedischroter Tür und roten Pfannen |
@@ -34,8 +32,6 @@ dokumentart: kanon
 ---
 
 ## 1 · Grundstück
-
-*(Entwurf)*
 
 **Lage.** Die Netzgasse ist die alte Gasse der Altwiek und führt vom Steinarplatz nach Westen, zwischen Fischerhäusern und Netzschuppen hindurch. Die Nummer 31 steht auf der Nordseite, gut hundert Meter vom Platz entfernt. Im Osten schaut der Turm der weißen Kirche über die Dächer, und fast genauso nah liegt die Räucherei Eriksson. Donnerstags, wenn dort der Ofen brennt, riecht der ganze Garten nach Forelle. Levi isst keinen Fisch, aber gemütlich findet er es trotzdem. Die Nachbarhäuser Nummer 29 und Nummer 27 stehen 15 und 13 m entfernt. Gegenüber ist zwischen den Häusern ein Grundstück frei geblieben, eine Wiese mit einem Baum und einer Bank. Von der eigenen Bank aus haben Forrest und Levi sie den ganzen Abend im Blick. Setzt sich dort drüben jemand hin, sitzt er meistens nach kurzer Zeit auf dieser Seite der Gasse.
 
@@ -57,8 +53,6 @@ Lageplan: `Plaene/Netzgasse_31/Netzgasse_31_Lageplan.svg`.
 
 ## 2 · Architektur
 
-*(Entwurf)*
-
 **Baukörper.** Ein langes, niedriges Fischerhaus mit einem Geschoss und Dach, 13 × 8,2 m groß, mit der Längsseite zur Gasse. Für die Altwiek ist es ein großes Haus, denn hier wohnten einmal zwei Fischerfamilien Wand an Wand. Die Traufe liegt bei rund 3,1 m, der First bei 6,9 m. Wie seine Nachbarn steht es ein wenig schief zur Gasse, als hätte es sich beim Hinsetzen noch einmal zurechtgerückt.
 
 **Fassade.** Backstein unter glattem Putz, in einem **kräftigen Blau** gestrichen, das man noch vom Steinarplatz aus erkennt. Fensterrahmen und Traufbretter sind weiß abgesetzt, unten läuft ein niedriger Sockel aus runden Flusssteinen. Auf Höhe der Balken sitzen vier schwarze **Maueranker**, geschmiedet in der Form von Angelhaken.
@@ -79,7 +73,55 @@ Lageplan: `Plaene/Netzgasse_31/Netzgasse_31_Lageplan.svg`.
 
 ## 3 · Grundriss und Flächenübersicht
 
-*(offen)*
+*(Entwurf)*
+
+**Erdgeschoss**
+
+| Raum | Fläche | Himmelsrichtung |
+|---|---|---|
+| Forrests Stube | 24,7 m² | Süden, Westen, Norden |
+| Levis Küche | 22,2 m² | Norden (Fenster und Hintertür), Osten |
+| Forrests Küche | 13,0 m² | Norden |
+| Diele | 11,0 m² | Süden (Haustür) |
+| Bad | 9,2 m² | Süden |
+| **Erdgeschoss** | **80,1 m²** | |
+
+**Dachgeschoss**
+
+| Raum | Fläche | Himmelsrichtung |
+|---|---|---|
+| Levis Kammer | 27,1 m² | Osten |
+| Flur | 9,8 m² | – |
+| WC | 2,9 m² | – |
+| **Dachgeschoss** | **39,8 m²** | |
+
+**Nebenflächen**
+
+| Fläche | Grundfläche | Himmelsrichtung |
+|---|---|---|
+| Speicher | 36,3 m² | Westen |
+| Vorrat | 4,4 m² | Süden |
+| **Nebenflächen** | **40,7 m²** | |
+
+**Wohnfläche rund 114 m².** Im Dachgeschoss beginnen die Räume an Kniewänden von gut einem Meter Höhe, und die Streifen unter 2 m Höhe zählen nur zur Hälfte. Von Levis Kammer bleiben so 23 m². Unter dem First ist sie dafür über 4 m hoch.
+
+**Zwei Hälften.** Man sieht dem Haus noch an, dass hier zwei Familien wohnten. Der Schornstein steht genau in der Mitte, und rechts und links von ihm liegen Wand an Wand die beiden alten **Küchen**, jede mit ihrem eigenen Herd. Im Westen kocht Forrest, im Osten Levi. Durch die Wand hört jeder, was es beim anderen gibt.
+
+**Erschließung.** Die Haustür führt in die **Diele**. Links liegt **Forrests Stube**, geradeaus geht es am Schornstein vorbei in die Küchen, links in seine, rechts in Levis. An der rechten Wand beginnt gleich neben der Garderobe die Treppe.
+
+Die Stube ist Forrests einziges Zimmer. Sie zieht sich um seine Küche herum von der Gasse bis zum Garten, und eine zweite Tür verbindet die beiden. Vorn wird erzählt, hinten geschlafen, und zwar auf einem **Feldbett**, das Forrest nach eigenen Angaben vom D-Day mitgebracht hat. Levi hat nachgerechnet und kam auf ein Alter von zwei Jahren. Man habe damals jeden Mann gebraucht, sagt Forrest.
+
+**Levis Küche ist der Durchgangsraum des Hauses.** Von ihr gehen die Hintertür, der **Vorrat** und das **Bad** ab, das einzige im Haus. Wenn Forrest baden oder in den Garten will, kommt er also bei Levi vorbei. Meistens hat er dabei etwas in der Hand, das er im Vorübergehen wegwirft.
+
+Die **Treppe** macht unten eine Vierteldrehung und kommt oben im **Flur** an. Der Schornstein geht dort mitten durch den Raum, und im Winter ist es hier am wärmsten. Nach Osten geht es in **Levis Kammer**, nach Norden in das kleine **WC**, das ihm nachts den Weg durch das halbe Haus erspart.
+
+**Levis Kammer** nimmt das ganze östliche Ende des Dachs ein. An der Seite zur Gasse stehen Bett und Kleider, an der Seite zum Garten die Kisten, in Reihen und mit einem Gang dazwischen. Die Tür liegt in der Mitte, und der Weg von ihr zum Fenster bleibt immer frei.
+
+Gegenüber liegt der **Speicher**, der größte Raum im Haus. Hier lagert, was von Forrests Vergangenheit nicht mehr in den Netzschuppen gepasst hat.
+
+**Pläne:** beide Geschosse unmöbliert in `Plaene/Netzgasse_31/Netzgasse_31_Grundrisse.svg` und möbliert in `Plaene/Netzgasse_31/Netzgasse_31_Grundrisse_moebliert.svg`, erzeugt von `Netzgasse_31_Grundrisse.py`.
+
+---
 
 ## 4 · Räume im Detail
 
