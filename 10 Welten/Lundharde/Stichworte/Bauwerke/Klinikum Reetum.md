@@ -25,7 +25,7 @@ Baujahr: Hospitalkern mittelalterlich, Bettenhäuser 20. Jahrhundert · Stil: mi
 - Der Hubschrauberlandeplatz: Auf dem Dach des mittleren Bettenhauses — Standort von Christoph Lundharde
 
 ## Verbunden mit
-- [[Reetum]] · [[Dr. Bernhard Oltmann]] · [[Dr. Christiane Ziemer]]
+- [[Reetum]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-31 · Klinikum Reetum · A]]

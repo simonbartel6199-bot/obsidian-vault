@@ -28,7 +28,7 @@ Baujahr: um 1320 · Stil: Backsteingotik · Standort: Mühlenviertel · Adresse:
 - Der Turm: Quadratischer Schaft, 94 Meter, mit Turmuhr
 
 ## Verbunden mit
-- [[Mühlenviertel]] · [[Speicherstraße]] · [[Reetum]] · [[Haus St. Jürgen (Reetum)]] · [[Klinikum Reetum (Organisation)]] · [[Theodor Pauls]]
+- [[Mühlenviertel]] · [[Speicherstraße]] · [[Reetum]] · [[Haus St. Jürgen (Reetum)]] · [[Theodor Pauls]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-18 · St. Jürgen · A]]

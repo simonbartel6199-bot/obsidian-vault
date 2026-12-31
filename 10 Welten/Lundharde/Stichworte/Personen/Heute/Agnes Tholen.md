@@ -7,10 +7,10 @@ aliases: ["LU-P-00645"]
 alter: 71
 viertel: []
 organisation: ["[[Klinikum Reetum]]"]
-rolle: "Seelsorge; Seelsorge — die letzte Ordensschwester im Haus"
+rolle: "Seelsorge"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Stadtbuch_Reetum", "Gesundheits_und_Sozialwesen_der_Lundharde"]
+quelle: ["Gesundheits_und_Sozialwesen_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Agnes Tholen
@@ -18,15 +18,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-71 Jahre · Seelsorge · Seelsorge — die letzte Ordensschwester im Haus · Klinikum Reetum
+71 Jahre · Seelsorge · Klinikum Reetum
 
 ## Stichworte
 - ist die letzte Ordensschwester im Haus
-- Schwester Agnes Tholen (71), Seelsorge — die letzte Ordensschwester im Haus
 
 ## Verbunden mit
 - [[Klinikum Reetum]] · [[Klinikum Reetum (Organisation)]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Klinikum]]
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#2 · Klinikum Reetum]]
+- [[Stadtbuch_Reetum#Klinikum]]

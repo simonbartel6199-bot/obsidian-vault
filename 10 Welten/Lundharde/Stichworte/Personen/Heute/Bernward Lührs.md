@@ -10,7 +10,7 @@ organisation: ["[[Klinikum Reetum]]"]
 rolle: "Stiftungsvorstand"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Stadtbuch_Reetum", "Gesundheits_und_Sozialwesen_der_Lundharde", "Politisches_Netz_der_Lundharde"]
+quelle: ["Gesundheits_und_Sozialwesen_der_Lundharde", "Stadtbuch_Reetum", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Bernward Lührs
@@ -21,12 +21,11 @@ tags: [lundharde, stichwort, person, entwurf]
 66 Jahre · Stiftungsvorstand · Klinikum Reetum
 
 ## Stichworte
-- Propst Bernward Lührs (66), Stiftungsvorstand
 
 ## Verbunden mit
 - [[Klinikum Reetum]] · [[Klinikum Reetum (Organisation)]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Klinikum]]
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#2 · Klinikum Reetum]]
+- [[Stadtbuch_Reetum#Klinikum]]
 - [[Politisches_Netz_der_Lundharde#3.1 · Die Akteure]]
