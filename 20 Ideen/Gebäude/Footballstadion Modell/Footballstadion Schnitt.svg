@@ -197,6 +197,7 @@
 <polyline points="121.40,-11.24 119.70,-57.03" fill="none" stroke="#777" stroke-width="0.9" />
 <polyline points="78.38,-27.70 122.00,-27.70 122.00,-29.00" fill="none" stroke="#444" stroke-width="0.4" />
 <polyline points="100.22,-45.47 122.00,-45.47 122.00,-46.77" fill="none" stroke="#444" stroke-width="0.4" />
+<polyline points="-133.40,-59.03 133.40,-59.03" fill="none" stroke="#777" stroke-width="0.12" stroke-dasharray="1.5 1"/>
 <polyline points="109.96,-57.83 24.38,0.00" fill="none" stroke="#b3261e" stroke-width="0.14" stroke-dasharray=".9 .7"/>
 <polyline points="-36.38,-3.40 -24.38,-3.40" fill="none" stroke="#b3261e" stroke-width="0.2" />
 <text x="-30.4" y="-4.4" font-size="2" text-anchor="middle" fill="#b3261e">12,0 m</text>
@@ -343,6 +344,20 @@
 <polyline points="112.60,74.76 112.60,51.60" fill="none" stroke="#777" stroke-width="0.6" />
 <polyline points="121.40,74.76 119.70,44.65" fill="none" stroke="#777" stroke-width="0.9" />
 <polyline points="107.56,58.30 122.00,58.30 122.00,57.00" fill="none" stroke="#444" stroke-width="0.4" />
+<polyline points="110.40,42.65 110.40,26.97 119.80,26.97 119.80,42.65" fill="#e9e2d0" stroke="#333" stroke-width="0.25" />
+<polyline points="110.40,41.42 119.80,41.42" fill="none" stroke="#333" stroke-width="0.35" />
+<polyline points="117.40,41.42 117.40,38.22" fill="none" stroke="#8a6a48" stroke-width="0.3" />
+<polyline points="110.40,37.77 119.80,37.77" fill="none" stroke="#333" stroke-width="0.35" />
+<polyline points="117.40,37.77 117.40,34.57" fill="none" stroke="#8a6a48" stroke-width="0.3" />
+<polyline points="110.40,34.12 119.80,34.12" fill="none" stroke="#333" stroke-width="0.35" />
+<polyline points="117.40,34.12 117.40,30.92" fill="none" stroke="#8a6a48" stroke-width="0.3" />
+<polyline points="110.40,30.47 119.80,30.47" fill="none" stroke="#333" stroke-width="0.35" />
+<polyline points="117.40,30.47 117.40,27.27" fill="none" stroke="#8a6a48" stroke-width="0.3" />
+<polyline points="-117.60,42.65 -117.60,26.97 -119.80,26.97 -119.80,42.65" fill="#565d63" stroke="#333" stroke-width="0.2" />
+<polyline points="-117.60,42.65 -117.60,26.97" fill="none" stroke="#1769c2" stroke-width="0.7" />
+<text x="108.4" y="34.0" font-size="2.6" text-anchor="end" fill="#222">Logen, Presse,</text>
+<text x="108.4" y="37.4" font-size="2.6" text-anchor="end" fill="#222">Kommentatoren</text>
+<text x="-115.6" y="34.0" font-size="2.6" text-anchor="start" fill="#222">Videowand</text>
 <polyline points="118.14,45.29 54.86,86.00" fill="none" stroke="#b3261e" stroke-width="0.14" stroke-dasharray=".9 .7"/>
 <polyline points="-65.56,82.60 -54.86,82.60" fill="none" stroke="#b3261e" stroke-width="0.2" />
 <text x="-60.2" y="81.6" font-size="2" text-anchor="middle" fill="#b3261e">10,7 m</text>
