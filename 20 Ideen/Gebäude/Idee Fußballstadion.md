@@ -32,10 +32,12 @@ tags: [idee]
 
 „Die LEDs an der Balustrade sollen die ganze Balustrade einnehmen und Spielstände, Werbung, Aufstellung, News, Statistiken und so anzeigen“ (Simon, 31.12.2026)
 
-## Stand
-Fest ist, was oben in Simons Worten steht. Alles andere stammt von Claude und trägt *(Entwurf)*. Dach und Flutlicht fehlen noch.
+„Jetzt widmen wir uns dem Dach. Es soll wellenförmig sein. Und zwar in Längsrichtung. Immer gegensätzlich. Also wo auf einer Linie die Welle runtergeht, geht sie auf der nächsten Linie hoch. Ungefähr verstanden was ich meine? Das Dach soll nur die Tribünen abdecken und ebenfalls beleuchtet sein mit LEDs im Stoff.“ (Simon, 31.12.2026)
 
-3D-Ansicht: [Fußballstadion am Wasser in 3D](https://claude.ai/artifact/AWKDJGpbgP6mw1vS2CXtjA) (privat, nur mit Simons Konto). Dort wechselt man Blickpunkt und Tageszeit und schaltet das Publikum ein.
+## Stand
+Fest ist, was oben in Simons Worten steht. Alles andere stammt von Claude und trägt *(Entwurf)*. Das Flutlicht fehlt noch.
+
+3D-Ansicht: [Fußballstadion am Wasser in 3D](https://claude.ai/artifact/AWKDJGpbgP6mw1vS2CXtjA) (privat, nur mit Simons Konto). Dort wechselt man Blickpunkt und Tageszeit und schaltet Publikum und Dach ein und aus.
 
 ![[Fussballstadion Schnitt.svg]]
 
@@ -82,6 +84,16 @@ Der C-Wert sagt, wie weit man über den Kopf des Vordermanns hinwegsieht. Bei Si
 
 **Am Wasser.** Wassertribüne, Osttribüne und Westkurve reichen bis an die Türme.
 
+## Dach *(Entwurf)*
+Ein gespanntes, helles Gewebe auf Stahlbindern. Es liegt nur über den Tribünen, Spielfeld und Stadionpark bleiben offen.
+
+- **Wellen:** Vier Linien laufen hintereinander längs über jede Tribüne. Jede ist eine Welle von 17 bis 19 m Länge und schwingt gegen ihre Nachbarn: Neben jedem Hochpunkt liegt ein Tiefpunkt. Zwischen Hoch- und Tiefpunkt sind es hinten 3,2 m und vorn 4,2 m.
+- **Teile:** Über Straßentribüne, Eckrang und Westkurve läuft das Dach in einem Zug durch, in der runden Ecke liegen die Wellen enger. Osttribüne und Wassertribüne haben eigene Dächer.
+- **Höhe:** 28 bis 33,5 m über dem Rasen, am Wasser 31 bis 36,4 m, weil die Tribüne dort höher ist. Die Türme überragen es.
+- **Tragwerk:** An jedem Hoch- und Tiefpunkt sitzt ein Stahlbinder auf den hintersten Stützen. Vor den Zuschauern steht keine Stütze.
+- **LEDs im Stoff:** Leuchtpunkte im Abstand von rund 0,9 m sitzen im Gewebe und leuchten nach oben und unten. Am hellsten sind sie entlang der vier Linien, und das Licht wandert in benachbarten Linien in entgegengesetzte Richtungen. Die Farbe wechselt mit den LED-Leisten am Gebäude, eine Leiste zeichnet die Vorderkante nach.
+- **Sicht:** Aus den letzten Reihen aller vier Tribünen sind beide Videowände ganz frei. Vom Gehweg gegenüber ragen nur die Wellenberge bis rund 2 m über die Hausdächer.
+
 ## Straßenseite *(Entwurf)*
 Straßentribüne und Häuser sind ein Gebäude. Die Tribüne steckt in den sechs mittleren Häusern, ihre obersten Reihen liegen unter dem Hausdach.
 
@@ -126,13 +138,15 @@ Zwei schlanke Glastürme mit gerundeten Ecken, je 16 × 24 m, rund 36 bis 39,5 m
 
 **Seite zum Spielfeld.** Vor jedem Turm schließt ein Glasdach die Ecke zwischen den Tribünen. Es fällt mit den Unterrängen bis zur ersten Reihe ab. Darüber laufen neben den LED-Anzeigen der Balustraden weiße Bänder mit LED-Leisten im Bogen in die Geschossdecken des Turms. An der Westkurve folgt das Glasdach den steileren Stufen und schwingt vor dem Turm auf die niedrigere Seite herab. Aus dem untersten Geschoss sieht man dort durch das Glas aufs Feld, die Rippen und ein LED-Band queren den Blick.
 
-**Videowand.** Je Turm eine, 14,5 × 8,1 m, auf halber Höhe in der Seite zum Spielfeld. Aus den vier Geschossen darunter und darüber sieht man das ganze Spielfeld (nachgerechnet an drei Standorten je Geschoss). Die zwei Geschosse dahinter sehen nur zum Wasser.
+**Videowand.** Je Turm eine, 14,5 × 8,1 m, auf halber Höhe in der Seite zum Spielfeld. Aus den zwei Geschossen darunter und dem direkt darüber sieht man das ganze Spielfeld (nachgerechnet an drei Standorten je Geschoss). Im obersten Geschoss verdeckt das Dach einen Teil: In der Mitte der Glasfront sieht man noch 98 % des Feldes, an den Seiten 44 bis 59 %. Die zwei Geschosse dahinter sehen nur zum Wasser.
 
 ## Wege *(Entwurf)*
 - **Sitzreihen:** höchstens 28 Sitze zwischen zwei Treppen und 18 in einer Sackgasse. Erlaubt sind im Freien 40 und 20.
 - **Ausgänge:** nötig sind rund 62 m Breite. Vorhanden sind 84 m in den Portalen und 32 m am Ufer.
 
 ## Grenzen
+- **Dach:** Statik, Schnee und Wind sind nicht gerechnet. Die Binder kragen rund 30 m aus und hängen nur an der hintersten Stützenreihe, das müsste ein Tragwerksplaner lösen. An den Tiefpunkten sammelt sich Regen, dort braucht es Abläufe.
+- **Dach und LEDs:** Für Leuchtpunkte direkt im Gewebe eines Stadiondachs ist kein gebautes Vorbild gefunden. Gebaut sind beleuchtete Membrandächer und Folienkissen mit LEDs dahinter.
 - **Wasser:** Der Rasen liegt nur 1 m über dem Wasserspiegel. Hochwasser und Grundwasser müsste ein Fachplaner prüfen.
 - **Westkurve:** Stehblöcke dürfen höchstens 2.500 Personen fassen. Die Zäune zwischen den Blöcken fehlen noch. Rollstuhlplätze gibt es in der Kurve nicht.
 - **Gäste:** Ein Sicherheitskonzept müsste klären, ob zwischen Heim- und Gästefans ein leerer Streifen nötig ist. Im Modell trennt sie nur die Glaswand. Ihr Weg führt über die Gasse im Osten, ein eigener Einlass dort fehlt noch.
@@ -155,6 +169,10 @@ Kein Kanon, nur zur Orientierung.
 | Nutzung der Türme | Museum des 1. FC Kaiserslautern im Nordostturm | [Betze-Forum](https://betze-forum.de/fck-wiki/entry-pdf-export/25-das-stadion-heute/) |
 | Westkurve | Südtribüne in Dortmund, 25.000 Zuschauer, größte Stehplatztribüne Europas | [BVB](https://www.bvb.de/de/de/signal-iduna-park/suedtribuene.html) |
 | Wasserseite | Fulham Pier an der Themse: Restaurant und Street-Food-Markt in der Tribüne am Fluss, außer an einigen Spieltagen das ganze Jahr offen | [Time Out](https://www.timeout.com/london/things-to-do/fulham-pier) |
+| Dach am Fluss | Estádio Beira-Rio in Porto Alegre: 65 Stahlträger mit PTFE-beschichtetem Glasgewebe, nachts beleuchtet | [k-online](https://k-online.de/de/Media_News/News/Archiv_Branchen-News/3M_PTFE-beschichtete_Membranen_f%C3%BCr_langlebiges_Stadiondach) |
+| Dach nur über den Tribünen | Olympiastadion Kiew: 80 Membranfelder zu je rund 600 m², Flutlicht im Dach | [Hightex](https://hightex-maintenance.de/projektdatenbank/olympiastadion-kiev) |
+| Wellendach und Regen | Stadion in Leshan: 42 Membranfelder in Wellenform, die Fugen leiten den Regen ab | [SkyTensile](https://skytensile.com/leshan-olympic-center) |
+| LEDs im Dach | Allianz Arena in München: LEDs hinter den Folienkissen der Hülle | [Architektur-Lexikon](https://architektur-lexikon.de/cms/lexikon/34-lexikon-a/6126-allianz-arena-muenchen.html) |
 | Fassade | Merkmale des Beaux-Arts-Stils | [History Colorado](https://historycolorado.org/node/3616) |
 | Spielfeld | 105 × 68 m mit Rasen und Umlauf dahinter | [FIFA](https://publications.fifa.com/de/football-stadiums-guidelines/technical-guideline/stadium-guidelines/pitch-dimensions-and-surrounding-areas) |
 | Reihen, Treppen, Stehplätze | §§ 1, 7, 10, 27 und 28 VStättV Bayern | [Gesetzestext](https://www.gesetze-bayern.de/Content/Document/BayVStaettV/true?view=Print) |
@@ -175,7 +193,7 @@ Alles liegt im Ordner `Fußballstadion Modell` neben dieser Notiz.
 
 **Ändern.** Maß im Block `MASSE` ändern, dann `python3 stadion.py` ausführen. Das baut Modell, Pläne und `Fussballstadion_3D.html` neu.
 
-**Nachmessen.** `python3 stadion.py --pruefen` rechnet Plätze, Sichtlinien, Neigung, Treppen- und Ausgangsbreiten nach, dazu den Blick aus den Türmen und was man von der Straße sieht.
+**Nachmessen.** `python3 stadion.py --pruefen` rechnet Plätze, Sichtlinien, Neigung, Treppen- und Ausgangsbreiten nach, dazu Kopfhöhe und Sicht unter dem Dach, den Blick aus den Türmen und was man von der Straße sieht.
 
 ## Offene Fragen
 - Wie heißt das Stadion, und in welcher Stadt oder Welt steht es?
