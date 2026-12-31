@@ -17,7 +17,7 @@ dokumentart: kanon
 | **E** | **Ensemble** — nicht das Einzelhaus, sondern das wiederkehrende Muster |
 | **—** | **eigenes Häuserbuch**, hier nur Kopfzeile und Verweis |
 
-**Ausnahme Dom St. Petri:** Er hat ein eigenes Häuserbuch, seine **exakte Architektur steht trotzdem hier** — das Kompendium behält Funktionen und Einrichtung.
+**Ausnahme Dom St. Petri:** Er hat ein eigenes Bauwerksbuch, seine **exakte Architektur steht trotzdem hier** — das Bauwerksbuch behält Funktionen und Einrichtung.
 
 ---
 
@@ -1534,9 +1534,9 @@ Ehemaliges Haus eines Schiffers oder Kaischauers, niedriger als die Speicher rin
 
 *Baujahr: ab 1170, Ausbau bis ins 16. Jahrhundert · Stil: Gotik mit Renaissance-Überformung · Standort: Domblock auf der Domhalbinsel · Adresse: Domplatz 1*
 
-**Eigenes Häuserbuch** — **die exakte Architektur steht hier**, Funktionen, Fenster, Ausstattung und Geschichte im Kompendium.
+**Eigenes Bauwerksbuch** — **die exakte Architektur steht hier**, Funktionen, Fenster, Ausstattung und Geschichte im Bauwerksbuch.
 
-Kompendium: [[Dom_St_Petri|Dom St Petri]] · Grundriss:
+Bauwerksbuch: [[Dom_St_Petri|Dom St Petri]] · Grundriss:
 [[10 Welten/Lundharde/Plaene/Dom/Dom_St_Petri_Grundriss.svg|Dom St Petri Grundriss]]
 
 #### Grundriss und Maße
@@ -1586,7 +1586,7 @@ Kompendium: [[Dom_St_Petri|Dom St Petri]] · Grundriss:
 
 **Vorhalle.** Böden: Wittenburger Kalkstein, großformatige Quadratplatten im Läuferverband, unbearbeitet gelassen. Decke: Tonnengewölbe in Backstein, rund 6 m Scheitelhöhe, ungegliedert. Pfeiler: keine freistehenden; die Turmlast liegt auf massiven Wandpfeilern in den vier Ecken, bis zu 3 m Wandstärke. Türen: drei Portale, das mittlere größer; äußere Türblätter aus Eichenbohlen mit schmiedeeisernen Bändern aus dem 13. Jahrhundert (Rankenwerk), innere Türen schlichter. Fenster: keine. Stuck: keiner, Sichtmauerwerk. Wanddeko: unverputztes Backsteinmauerwerk, keine Bemalung. Farben: grau bis dunkelbraun, einziger heller Punkt der Kalksteinboden. Detail: die Türbänder tragen ein Rankenmuster, das sich an keiner anderen Metallarbeit im Bau wiederholt.
 
-**Mittelschiff.** Böden: Backsteinplatten im Fischgrätverband, mit einem Klinkerband samt eingelegten hellen Kalksteinrauten an jeder Jochgrenze. Decke: Kreuzrippengewölbe, birnstabförmige Rippen, Gurtbögen an jeder Jochgrenze, alle Rippen farbig gefasst (dunkelrot mit schmaler Goldkante), Gewölbekappen in gebrochenem Weiß, Schlusssteine mit bemalten Rosetten. Pfeiler: Bündelpfeiler aus rundem Kernschaft und acht Diensten (vier tragend, vier blind), Dienste auf einer Sockelbank rund 40 cm über dem Boden, Kapitelle mit stilisiertem Blattwerk in Grün und Gold gefasst, mit Kopfmasken zwischen den Blattreihen, jedes Joch mit eigener Blattform; umlaufendes gemaltes Rankenband an der Sockelbank. Fenster: Obergaden, je Joch ein Fensterpaar in einer Blendarkade aus zwei Spitzbögen unter einem Rundbogen, Archivolten farbig gefasst (Rot/Gold), Motiv siehe Kapitel VI. Stuck: kein plastischer Stuck, aber gemalte Scheinarchitektur an den Gewölbezwickeln. Wanddeko: Triforium als durchlaufende Arkatur mit je drei Spitzbögen pro Joch vor dunkelblauem Grund, dahinter ein begehbarer Laufgang. Farben: heller Backstein durchsetzt mit Rot, Gold und Dunkelblau. Detail: unter der heutigen Farbfassung der ersten beiden Jochpaare sind ältere, schlichtere Pinselspuren nachweisbar — eine barocke Überarbeitung der gotischen Erstfassung.
+**Mittelschiff.** Böden: Backsteinplatten im Fischgrätverband, mit einem Klinkerband samt eingelegten hellen Kalksteinrauten an jeder Jochgrenze. Decke: Kreuzrippengewölbe, birnstabförmige Rippen, Gurtbögen an jeder Jochgrenze, alle Rippen farbig gefasst (dunkelrot mit schmaler Goldkante), Gewölbekappen in gebrochenem Weiß, Schlusssteine mit bemalten Rosetten. Pfeiler: Bündelpfeiler aus rundem Kernschaft und acht Diensten (vier tragend, vier blind), Dienste auf einer Sockelbank rund 40 cm über dem Boden, Kapitelle mit stilisiertem Blattwerk in Grün und Gold gefasst, mit Kopfmasken zwischen den Blattreihen, jedes Joch mit eigener Blattform; umlaufendes gemaltes Rankenband an der Sockelbank. Fenster: Obergaden, je Joch ein Fensterpaar in einer Blendarkade aus zwei Spitzbögen unter einem Rundbogen, Archivolten farbig gefasst (Rot/Gold), Motiv siehe Kapitel 6. Stuck: kein plastischer Stuck, aber gemalte Scheinarchitektur an den Gewölbezwickeln. Wanddeko: Triforium als durchlaufende Arkatur mit je drei Spitzbögen pro Joch vor dunkelblauem Grund, dahinter ein begehbarer Laufgang. Farben: heller Backstein durchsetzt mit Rot, Gold und Dunkelblau. Detail: unter der heutigen Farbfassung der ersten beiden Jochpaare sind ältere, schlichtere Pinselspuren nachweisbar — eine barocke Überarbeitung der gotischen Erstfassung.
 
 **Seitenschiffe.** Böden: dieselben Backsteinplatten, schmaleres Kalksteinraute-Muster, stärker abgetreten vor den Kapelleneingängen. Decke: Kreuzrippengewölbe, einfachere Fassung als im Mittelschiff (nur dunkelrot, ohne Goldkante), Gewölbekappen unbemalt. Pfeiler: dieselben Kapitelle wie mittelschiffseitig, von der Seitenschiffseite gesehen. Türen: schmale Spitzbogendurchgänge zu den vierzehn Seitenkapellen, je Joch einer, ohne Portalschmuck. Fenster: tiefer und kleiner als im Obergaden, je Joch ein einzelnes Fenster, zusätzliches Licht aus den Kapellen. Stuck: keiner. Wanddeko: Sichtmauerwerk, an den Kapelleneingängen ein gemaltes Wulstprofil. Farben: gedämpfter als das Mittelschiff. Detail: unter den drei Salzfenstern im südlichen Seitenschiff sind die Bodenplatten dunkler verfärbt — Ruß jahrhundertealter Öllampen.
 
@@ -1598,7 +1598,7 @@ Kompendium: [[Dom_St_Petri|Dom St Petri]] · Grundriss:
 
 **Chor.** Böden: Fortsetzung des Marmorbodens, in Rot-Weiß-Streifen auf den Hochaltar zulaufend, die fünf Stufen ebenfalls Marmor. Decke: Kreuzrippen­ gewölbe, die drei Chorjoche vollständig ausgemalt. **Erstes Joch:** Abschluss der Noah-Szene aus der Kuppel (Arche, Tauben, Regenbogen). **Zweites und drittes Joch:** Petruslegende, mit der Schlüsselübergabe als Zielbild direkt über dem Hochaltar — ein durchlaufender Bildfaden von der Kuppel bis zum Altar. Pfeiler: wie im Langhaus, Kapitelle zusätzlich vollplastisch vergoldet. Türen: zwei schmale Seitenportale zum Chorumgang. Fenster: die höchsten Fenster des Baus, Laibungen vergoldet — hellster Punkt des Innenraums. Stuck: dichter Weiß-Gold-Stuck mit Ährenbündeln und Weinranken (eucharistisches Motiv). Wanddeko: Intarsienvertäfelung hinter dem Chorgestühl, dunkles Holz mit hellen Einlegearbeiten (Passionswerkzeuge, Evangelistensymbole). Farben: Gold und tiefes Rot, auf den Hochaltar abgestimmt. Detail: im Scheitel des letzten Chorjochs, über dem Hochaltar, eine kleine isolierte Darstellung des Sodemeister-Wappens — derselbe Stifterkreis wie bei Salzfenstern und Sodemeister-Predellen.
 
-**Chorumgang.** Böden: Marmor in drei Farben (Rot, Weiß, schwarze Fassung), Flechtbandmuster an den Kapellenübergängen. Decke: farbig gefasste Rippen wie im Langhaus, an jedem Schlussstein ein gemaltes Medaillon mit einem der sieben Kapellenpatrone. Pfeiler: Kapitelle wie im Chor, zusätzlich vergoldete Blattspitzen. Türen: die beiden Krypta-Portale, bewusst schlicht und ungefasst. Fenster: sieben Kapellennischen (Motive Kapitel VI), vergoldete schmale Laibungen, darüber ein gemalter Rankenfries. Stuck: reduziertes Muschelwerk an den Knotenpunkten, dazwischen kleine vergoldete Kartuschen mit den Kapellennamen. Wanddeko: gemalte Pilaster in kräftigem Rot-Gold zwischen den Nischen. Farben: reicher als Mittel-/Seitenschiffe, unter der Dichte von Chor und Vierung. Detail: an einem Krypta-Zugang ist die oberste Stufe leicht ausgehöhlt — jahrhundertelanges Abstellen von Kerzen vor dem Abstieg.
+**Chorumgang.** Böden: Marmor in drei Farben (Rot, Weiß, schwarze Fassung), Flechtbandmuster an den Kapellenübergängen. Decke: farbig gefasste Rippen wie im Langhaus, an jedem Schlussstein ein gemaltes Medaillon mit einem der sieben Kapellenpatrone. Pfeiler: Kapitelle wie im Chor, zusätzlich vergoldete Blattspitzen. Türen: die beiden Krypta-Portale, bewusst schlicht und ungefasst. Fenster: sieben Kapellennischen (Motive Kapitel 6), vergoldete schmale Laibungen, darüber ein gemalter Rankenfries. Stuck: reduziertes Muschelwerk an den Knotenpunkten, dazwischen kleine vergoldete Kartuschen mit den Kapellennamen. Wanddeko: gemalte Pilaster in kräftigem Rot-Gold zwischen den Nischen. Farben: reicher als Mittel-/Seitenschiffe, unter der Dichte von Chor und Vierung. Detail: an einem Krypta-Zugang ist die oberste Stufe leicht ausgehöhlt — jahrhundertelanges Abstellen von Kerzen vor dem Abstieg.
 
 **Krypta.** Böden: grob behauene Feldsteinplatten, unregelmäßig verlegt, kein Muster. Decke: niedrige Kreuzgratgewölbe, unbemalt, ohne Rippenprofil — romanisch, zweihundert Jahre älter im Stil als der übrige Bau. Pfeiler: gedrungene Rundsäulen mit einfachen Würfelkapitellen, ohne Blattwerk oder Fassung — die einzigen unbemalten Kapitelle im Dom. Türen: keine, offener Raum unter dem Chor, nur über zwei Treppen erreichbar. Fenster: keine. Stuck: keiner. Wanddeko: Feldstein- und Backsteinmauerwerk im Wechsel, teils wiederverwendete Lundburg-Quader mit älteren Bearbeitungsspuren. Farben: grau, braun, ohne Farbakzent — der einzige bewusst farblose Raum im Bau. Details: die Burgquader in der Nordwand, und der ursprüngliche Standort des Taufbeckens, das erst später ins Mittelschiff wanderte.
 
@@ -1606,7 +1606,7 @@ Kompendium: [[Dom_St_Petri|Dom St Petri]] · Grundriss:
 
 **Glockenstube.** Je ein Geschoss in beiden Flankentürmen, rund 8 m hoch, unterhalb der Kegelhelme. Schallfenster auf allen vier Seiten — paarige Spitzbogenöffnungen mit Lamellen. Zugang im Nordturm über die schon vorhandene Wendeltreppe, im Südturm über eine zweite, engere Wendeltreppe eigens dafür.
 
-**Sakristei.** Eigener Anbau südlich am Chor, direkter Zugang über die Sakristeitür im Chorumgang. Rechteckiger Raum, rund 10 × 6 m, eigenes Kreuzgratgewölbe, ein Fenster zum Kreuzgang hin.
+**Sakristei.** Eigener Anbau südlich am Chor, direkter Zugang über die Sakristeitür im Chorumgang. Rechteckiger Raum, rund 10 × 6 m, eigenes Kreuzgratgewölbe, ein Fenster nach Süden.
 
 **Domschatz.** Schatzkammer im Erdgeschoss des Südturms, unterhalb der Glockenstube, mit eigenem, vom Hauptrundgang getrenntem Zugang. Quadratischer Raum, rund 6 × 6 m, massives Gewölbe, kein Fenster.
 
@@ -1675,8 +1675,8 @@ Kompendium: [[Dom_St_Petri|Dom St Petri]] · Grundriss:
 **Ein Ensemble aus Gasse und Bebauung, kein Einzelbau.**
 
 - **Schmale Gasse** am Domblock entlang, gepflastert
-- **Erinnert an die Lundburg**, die **Holz-Erde-Burg der dänischen Zeit** — **kein Stein ist übrig**
-- Die Fundamente stecken in der **Domkrypta**; dort sitzen **Feldsteinquader mit Bearbeitungsspuren, die nicht zum Dom gehören**
+- **Erinnert an die Lundburg**, die **Holz-Erde-Burg der dänischen Zeit** — über der Erde ist nichts übrig
+- Ihre Steine stecken in der **Domkrypta**; dort sitzen **Feldsteinquader mit Bearbeitungsspuren, die nicht zum Dom gehören**
 - Bebauung: niedrige Backsteinhäuser, **Traufen zur Gasse**, keine Vorgärten
 
 ---

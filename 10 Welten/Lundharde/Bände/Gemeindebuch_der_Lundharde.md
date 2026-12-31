@@ -246,7 +246,7 @@ Die Nikolaikirche ist die Kirche der Schiffer im Kaiviertel, unter der Decke hä
 | **Mitglieder** | rund 1.700 |
 | **Gottesdienstbesuch** | 90, im Schnitt 58 Jahre |
 | **Liegenschaft** | Schifferkirche, Lange Straße 12 (K-07) |
-| **Gottesdienste** | So 10 Uhr |
+| **Gottesdienste** | So 10 Uhr, an den Sonntagen mit Gottesdienst in Sandhörn erst um 11 Uhr |
 
 **Metje Frahm (47), Pastorin für Langby und Sandhörn** — betreut beide Gemeinden, weil keine groß genug für eine eigene Stelle ist, und fährt jeden zweiten Sonntag nach Sandhörn.
 

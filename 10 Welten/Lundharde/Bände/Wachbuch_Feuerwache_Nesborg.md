@@ -59,7 +59,7 @@ Wer zum Dienst kommt, parkt im Viertel und geht das letzte Stück zu Fuß. Beim 
 
 **Zurück vom Einsatz.** Die verschmutzte Kleidung des Hauptamts kommt in die Kiste neben den Spinden im Straßenflügel, danach geht es oben unter die Dusche und erst dann in die Umkleide. Die Freiwilligen gehen durch Schwarzraum und Dusche in ihren Spindbereich. Gewaschen werden die Fahrzeuge am Stellplatz, Schläuche gehen in die Werkstätten.
 
-*(offen)*: wie lange es bis zum Ausrücken dauert.
+**Die Zeit.** Der Tagdienst ist nach einer Minute auf der Straße. Nachts und am Wochenende kommen die Freiwilligen von zu Hause, dann rückt das erste Fahrzeug nach 3, allerspätestens nach 5 Minuten aus.
 
 ---
 

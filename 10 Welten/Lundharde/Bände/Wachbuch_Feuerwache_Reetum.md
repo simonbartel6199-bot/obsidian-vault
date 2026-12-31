@@ -60,7 +60,7 @@ Wer zum Dienst kommt, parkt im Viertel und geht das letzte Stück zu Fuß. Beim 
 
 **Zurück vom Einsatz.** Die Fahrzeuge werden auf dem Waschplatz grob gereinigt. Die Kräfte gehen von Halle 1 in den Schwarzraum, legen dort die verschmutzte Kleidung ab, duschen und kommen erst dann in den Spindbereich. Geräte gehen in die Atemschutzwerkstatt, Schläuche in die Schlauchpflege, beide liegen gleich neben der Halle.
 
-*(offen)*: wie lange es bis zum Ausrücken dauert.
+**Die Zeit.** Der Tagdienst ist nach einer Minute auf der Straße. Nachts und am Wochenende kommen die Freiwilligen von zu Hause, dann rückt das erste Fahrzeug nach 3, allerspätestens nach 5 Minuten aus.
 
 ---
 

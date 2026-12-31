@@ -4807,19 +4807,139 @@
   "art": "prosa"
  },
  {
+  "name": "Konrad Steinkamp",
+  "alter": 63,
+  "rolle": "Bischof von Nesborg",
+  "text": "zelebriert an den hohen Festen selbst.",
+  "band": "Dom_St_Petri",
+  "abschnitt": "Wer hier arbeitet",
+  "kopf": [
+   "Bauwerksbuch · N-01 · Dom St. Petri",
+   "10 · Nutzung heute",
+   "Wer hier arbeitet"
+  ],
+  "zeile": 334,
+  "art": "prosa"
+ },
+ {
   "name": "Ansgar Kirchhoff",
   "alter": 57,
-  "rolle": "Dompropstei",
-  "text": "",
+  "rolle": "Dompropst",
+  "text": "führt den Betrieb. Wenn etwas kaputt ist, ruft man ihn und nicht den Bischof.",
   "band": "Dom_St_Petri",
-  "abschnitt": "Der Domhof",
+  "abschnitt": "Wer hier arbeitet",
   "kopf": [
-   "Häuserbuch · Dom St. Petri",
-   "VIII · Kreuzgang, Kräutergarten und Domhof",
-   "Der Domhof"
+   "Bauwerksbuch · N-01 · Dom St. Petri",
+   "10 · Nutzung heute",
+   "Wer hier arbeitet"
   ],
-  "zeile": 535,
-  "art": "zelle"
+  "zeile": 335,
+  "art": "prosa"
+ },
+ {
+  "name": "Christine Sengbusch",
+  "alter": 44,
+  "rolle": "Domkapellmeisterin",
+  "text": "leitet Domchor und Domsingschule.",
+  "band": "Dom_St_Petri",
+  "abschnitt": "Wer hier arbeitet",
+  "kopf": [
+   "Bauwerksbuch · N-01 · Dom St. Petri",
+   "10 · Nutzung heute",
+   "Wer hier arbeitet"
+  ],
+  "zeile": 336,
+  "art": "prosa"
+ },
+ {
+  "name": "Fiete Havermann",
+  "alter": 29,
+  "rolle": "Domorganist",
+  "text": "spielt neben den alten Chorälen auch neue Orgelmusik.",
+  "band": "Dom_St_Petri",
+  "abschnitt": "Wer hier arbeitet",
+  "kopf": [
+   "Bauwerksbuch · N-01 · Dom St. Petri",
+   "10 · Nutzung heute",
+   "Wer hier arbeitet"
+  ],
+  "zeile": 337,
+  "art": "prosa"
+ },
+ {
+  "name": "Agnes Rieckhoff",
+  "alter": 74,
+  "rolle": "Küsterei am Dom",
+  "text": "schließt morgens auf und weiß, welche Tür klemmt.",
+  "band": "Dom_St_Petri",
+  "abschnitt": "Wer hier arbeitet",
+  "kopf": [
+   "Bauwerksbuch · N-01 · Dom St. Petri",
+   "10 · Nutzung heute",
+   "Wer hier arbeitet"
+  ],
+  "zeile": 338,
+  "art": "prosa"
+ },
+ {
+  "name": "Silvia Kraaz",
+  "alter": 48,
+  "rolle": "Domführerin",
+  "text": "erzählt jede Führung anders.",
+  "band": "Dom_St_Petri",
+  "abschnitt": "Wer hier arbeitet",
+  "kopf": [
+   "Bauwerksbuch · N-01 · Dom St. Petri",
+   "10 · Nutzung heute",
+   "Wer hier arbeitet"
+  ],
+  "zeile": 339,
+  "art": "prosa"
+ },
+ {
+  "name": "Bernhard Ohlrich",
+  "alter": 61,
+  "rolle": "Dombaumeister",
+  "text": "weiß bei jedem Stein, wann er zuletzt ersetzt wurde.",
+  "band": "Dom_St_Petri",
+  "abschnitt": "Wer hier arbeitet",
+  "kopf": [
+   "Bauwerksbuch · N-01 · Dom St. Petri",
+   "10 · Nutzung heute",
+   "Wer hier arbeitet"
+  ],
+  "zeile": 340,
+  "art": "prosa"
+ },
+ {
+  "name": "Andris Kalnins",
+  "alter": 47,
+  "rolle": "Steinmetz an der Dombauhütte",
+  "text": "arbeitet unter Bernhard Ohlrich.",
+  "band": "Dom_St_Petri",
+  "abschnitt": "Wer hier arbeitet",
+  "kopf": [
+   "Bauwerksbuch · N-01 · Dom St. Petri",
+   "10 · Nutzung heute",
+   "Wer hier arbeitet"
+  ],
+  "zeile": 341,
+  "art": "prosa"
+ },
+ {
+  "name": "Kirsten-Elke Vollrath",
+  "alter": 36,
+  "rolle": "Restauratorin",
+  "text": "arbeitet an den Chorfenstern.",
+  "band": "Dom_St_Petri",
+  "abschnitt": "Wer hier arbeitet",
+  "kopf": [
+   "Bauwerksbuch · N-01 · Dom St. Petri",
+   "10 · Nutzung heute",
+   "Wer hier arbeitet"
+  ],
+  "zeile": 342,
+  "art": "prosa"
  },
  {
   "name": "Bastiaan Schipper",

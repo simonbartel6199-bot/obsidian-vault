@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="1889 1889 47237 53852" font-family="Georgia, 'Times New Roman', serif">
 <title>Gesamtkarte der Lundharde – ganzer Kreis mit allen Orten</title>
-<!-- Gesamtkarte der Lundharde, 1 Einheit = 1 m, ein Blatt für alles. Erzeugt von Gesamtkarte_Lundharde.py aus den Einzelblättern, nicht von Hand ändern. Quellen 630e55314249 -->
+<!-- Gesamtkarte der Lundharde, 1 Einheit = 1 m, ein Blatt für alles. Erzeugt von Gesamtkarte_Lundharde.py aus den Einzelblättern, nicht von Hand ändern. Quellen 97ae08b2b025 -->
 <!-- Palette: Land #f4eedb, Bergland #d6e0bf, Marsch #e6ebcf, Wasser #3d7fb0, Strand #ecd9a0, Inseln #dfe6c8, Schrift #2a2622, Papier #f4f1ea; Orte wie auf ihren Blättern -->
 <view id="Knoten_Abzweig_Frederikskoog" viewBox="20150 32700 1500 1500"/>
 <view id="Knoten_Nesborg_Ost" viewBox="37635 18177 1600 1040"/>
@@ -46591,9 +46591,9 @@
 <!-- N-03 Kreuzgang, vier Flügel --><path d="M29638 21237l-52 0 0-50 52 0z" class="v33"/>
 <!-- N-03 Kräutergarten --><path d="M29632 21231l-40 0 0-38 40 0z" class="w33"/>
 <!-- N-03 Beet --><path d="M29609.5 21209.5l-14 0 0-13 14 0z" class="x33"/>
-<path d="M29609.5 21227.5l-14 0 0-13 14 0z" class="x33"/>
+<path d="M29609.5 21227.5l-14 0 0-13 14 0z" class="y33"/>
 <path d="M29628.5 21209.5l-14 0 0-13 14 0z" class="x33"/>
-<path d="M29628.5 21227.5l-14 0 0-13 14 0z" class="y33"/>
+<path d="M29628.5 21227.5l-14 0 0-13 14 0z" class="x33"/>
 <!-- N-03 Brunnen --><circle cx="29612" cy="21212" r="2" class="z33"/>
 <!-- N-28 Nesborg-Arena, 4.000 Plätze --><path d="M32736.6 22202l1.5 3.7 .9 3.8 .4 4.1-.2 4.2-.7 4.2-1.3 4.3-1.8 4.3-2.4 4.2-2.8 4.1-3.3 4-3.7 3.7-4.1 3.5-4.4 3.2-4.7 2.9-4.9 2.6-5.1 2.1-5.2 1.8-5.2 1.3-5.3 .9-5.2 .4-5 0-4.9-.5-4.7-.9-4.3-1.4-4-1.8-3.7-2.2-3.2-2.6-2.7-2.9-2.3-3.3-1.7-3.5-1.2-3.8-.7-3.9-.1-4.2 .5-4.2 1-4.3 1.6-4.3 2-4.2 2.6-4.2 3.1-4 3.5-3.9 3.9-3.6 4.2-3.4 4.6-3 4.8-2.8 5-2.3 5.2-2 5.2-1.5 5.3-1.1 5.2-.7 5.1-.2 5 .3 4.8 .7 4.5 1.1 4.2 1.6 3.8 2 3.4 2.4 3 2.8 2.5 3.1z" class="a34"/>
 <!-- N-28 Spielfeld 40 x 20 m --><path d="M32712.4 22225.1l-35.9 17.7-8.9-17.9 35.9-17.7z" class="b34"/>
