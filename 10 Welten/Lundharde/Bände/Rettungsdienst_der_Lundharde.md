@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Rettungsdienst der Lundharde
 
-Karte und Gebäude: [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], Klinikum Reetum (R-31) und Feuerwache Nesborg (N-13) · Fahrzeuge aller Organisationen: [[Fuhrparkdokument_der_Lundharde|Fuhrparkdokument]] · Zahlen: [[Zahlenregister_der_Lundharde|Zahlenregister]]
+Karte und Gebäude: [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], Klinikum Reetum (R-31) und Feuerwache Nesborg (N-13) · Fahrzeuge: [[Fuhrparkdokument_Rettungsdienst|Fuhrparkdokument Rettungsdienst]] · Zahlen: [[Zahlenregister_der_Lundharde|Zahlenregister]]
 
 ---
 
@@ -142,51 +142,60 @@ Die Container halten die Ausrüstung bereit, bei Bedarf fährt der Nesborger Pic
 
 ## 5 · Ausstattung
 
+Maße, Motor, Aufbau und Warnanlagen stehen im [[Fuhrparkdokument_Rettungsdienst|Fuhrparkdokument Rettungsdienst]].
+
 ### Fahrzeuge in Reetum
 
-| Kennung | Fahrzeug | Typ | Typische Beladung |
-|---|---|---|---|
-| 1/82-1 | NEF | RDF-tec auf MB Vito 4MATIC | Hänsch DBS 850 LED-Warnbalken vorn und heck mit Zusatzblitzern, Hänsch HT-B-System frontseitig, Martin-Horn verdeckt im Motorraum, Umfeldbeleuchtung mit Alley-Lights, Tetra-Digitalfunk mit Analogfunk-Doppelanlage, Höherlegung +30 mm für Gelände abseits der Straße, kompletter Heckausbau für medizinisches Material |
-| 1/83-1 bis 1/83-3 | RTW | WAS 500 RTW Typ C, 5 t, MB Sprinter | WAS Smart Control mit integrierter Sauerstoff- und Statusüberwachung, WAS Lift Assist zur ergonomischen Be- und Entladung des Tragestuhls, elektrisches Schließsystem, 360°-Kamerasystem mit KI-Objekterkennung, integrierte LED-Warnanlage vorn und heck |
-| 1/83-4 und 1/83-5 | RTW | TIGIS N20 mit Wechselkoffer-System | Wechselkoffer auf eloxierten Aluminium-Leichtbauprofilen, 40 mm Isolierschicht gegen Schall und Wärme, crashgeprüft bis 51 km/h Realtest; aerodynamischer Dachaufbau mit LED-Blaulichthauben und mittigem Powerblitz, Eckscheinwerfer schalten sich beim Rückwärtsgang automatisch zu |
-| 1/85-1 bis 1/85-4 | KTW | Strobel Kastenbau, Ford Transit V710 / VW | GFK-Kofferaufbau aus einem Stück mit integrierten Staufächern für Vakuummatratze und Decken, Trennwandschrank mit System-Strobel-Fronttragestuhl |
-| 1/85-5 | NKTW | Strobel Kastenbau, MB Sprinter Hochdach | Trennwandschrank, Hochschrank, Vakuummatratzenschrank, ausklappbare Auffahrschienen und Seitentritt, starrer Tragetisch mit ausziehbarer Edelstahl-Oberbühne, Schublade für Schaufeltrage |
-| 1/86-1 | ITW | WAS 500 S-RTW, Schwerlast- und Intensivtransport, einziger im Kreis | Innenraum 4.790 mm Länge; in die Ladebordwand integrierte Waage ermittelt das exakte Patientengewicht für Dosierung und Übergabeprotokoll; Airlineschienen für variabel anbringbare Sitze; ausgelegt für Intensiv-, Adipositas- und Schwerlasttransporte |
-| 1/87-1 | KTW 4×4 | WAS 500 4×4 Typ B, geländegängig, einziger im Kreis | Zwei Tragenlagerungen, zweite Trage sowie zwei 11-l-Sauerstoffflaschen und Bergewerkzeug in Außen- und Unterflurstaufächern; Allradantrieb mit Differentialsperren; mechanisch-pneumatische Hebeunterstützung wegen der hohen Kofferbodenhöhe |
+| Kennung | Fahrzeug | Baujahr | Typ | Typische Beladung |
+|---|---|---|---|---|
+| 1/82-1 | NEF | 2022 | RDF-tec · Mercedes-Benz Vito 4MATIC | nach DIN 75079 |
+| 1/83-1, 1/83-2 | RTW | 2025 | WAS 500, Typ C · Mercedes-Benz Sprinter 519 CDI, 4×2 | nach DIN EN 1789 Typ C, Tragestuhl |
+| 1/83-3 | RTW | 2026 | WAS 500, Typ C · Mercedes-Benz Sprinter 519 CDI, 4×2 | nach DIN EN 1789 Typ C, Tragestuhl |
+| 1/83-4, 1/83-5 | RTW | 2021 | Ambulanz Mobile, Wechselkoffer TIGIS N20 · Mercedes-Benz Sprinter, 4×2 | nach DIN EN 1789 Typ C, Tragestuhl |
+| 1/85-1 bis 1/85-4 | KTW | 2025 | System Strobel, Kastenbau · Ford Transit V710 / VW | Tragestuhl, Vakuummatratze, Decken |
+| 1/85-5 | NKTW | 2022 | System Strobel, Kastenbau · Mercedes-Benz Sprinter, Hochdach | nach DIN EN 1789 Typ B, Vakuummatratze, Schaufeltrage |
+| 1/86-1 | ITW | 2019 | WAS 500 S-RTW · Mercedes-Benz Atego 1024 L | – |
+| 1/87-1 | KTW 4×4 | 2023 | WAS 500 4×4, Typ B · Iveco Daily 4×4 70S18 | nach DIN EN 1789 Typ B, zweite Trage, zwei 11-l-Sauerstoffflaschen, Bergewerkzeug |
 
 ### Fahrzeuge in Nesborg
 
-| Kennung | Fahrzeug | Typ | Typische Beladung |
-|---|---|---|---|
-| 2/82-1 | NEF | RDF-tec auf MB Vito 4MATIC | Hänsch DBS 850 LED-Warnbalken vorn und heck mit Zusatzblitzern, Hänsch HT-B-System frontseitig, Martin-Horn verdeckt im Motorraum, Umfeldbeleuchtung mit Alley-Lights, Tetra-Digitalfunk mit Analogfunk-Doppelanlage, Höherlegung +30 mm für Gelände abseits der Straße, kompletter Heckausbau für medizinisches Material |
-| 2/83-1 bis 2/83-3 | RTW | WAS 500 RTW Typ C, 5 t, MB Sprinter | WAS Smart Control mit integrierter Sauerstoff- und Statusüberwachung, WAS Lift Assist zur ergonomischen Be- und Entladung des Tragestuhls, elektrisches Schließsystem, 360°-Kamerasystem mit KI-Objekterkennung, integrierte LED-Warnanlage vorn und heck |
-| 2/83-4 und 2/83-5 | RTW | TIGIS N20 mit Wechselkoffer-System | Wechselkoffer auf eloxierten Aluminium-Leichtbauprofilen, 40 mm Isolierschicht gegen Schall und Wärme, crashgeprüft bis 51 km/h Realtest; aerodynamischer Dachaufbau mit LED-Blaulichthauben und mittigem Powerblitz, Eckscheinwerfer schalten sich beim Rückwärtsgang automatisch zu |
-| 2/85-1 bis 2/85-4 | KTW | Strobel Kastenbau, Ford Transit V710 / VW | GFK-Kofferaufbau aus einem Stück mit integrierten Staufächern für Vakuummatratze und Decken, Trennwandschrank mit System-Strobel-Fronttragestuhl |
-| 2/85-5 | NKTW | Strobel Kastenbau, MB Sprinter Hochdach | Trennwandschrank, Hochschrank, Vakuummatratzenschrank, ausklappbare Auffahrschienen und Seitentritt, starrer Tragetisch mit ausziehbarer Edelstahl-Oberbühne, Schublade für Schaufeltrage |
-| 2/89-1 | GW San | WAS 900 Gerätewagen Sanität, Katastrophenschutz, einziger im Kreis | Koffer im WAS-VacuTherm-Verfahren mit Aluminium-Strukturrahmen, 7.410 × 2.500 × 3.200 mm, Kofferaußenlänge 4.200 mm; Regalsystem mit variabler Profilwelt für die gesamte Verletztenversorgung; LED-Außenscheinwerfer an beiden Seiten und am Heck; klappbare seitliche Auftritte mit Verbindungsbrücken; Ladebordwand mit 1.000 kg Lastaufnahme |
-| 2/87-1 | 4-Tragen-KTW | WAS 500 4×4 KatS auf Mercedes-Benz Unimog U 5023, einziger im Kreis | Hochgeländegängig, Wattiefe bis 1.200 mm, hohe Bodenfreiheit; vier liegende Patienten — zwei crashgetestete Tragenplätze, zwei zusätzliche Nottransportplätze; ausgelegt für Naturkatastrophen, Hochwasserlagen, Waldbrände und unwegsames Gelände; für Rettung und Erstversorgung im Schadensgebiet mit Transport zu Übergabepunkten außerhalb der Gefahrenzone |
+| Kennung | Fahrzeug | Baujahr | Typ | Typische Beladung |
+|---|---|---|---|---|
+| 2/82-1 | NEF | 2022 | RDF-tec · Mercedes-Benz Vito 4MATIC | nach DIN 75079 |
+| 2/83-1, 2/83-2 | RTW | 2025 | WAS 500, Typ C · Mercedes-Benz Sprinter 519 CDI, 4×2 | nach DIN EN 1789 Typ C, Tragestuhl |
+| 2/83-3 | RTW | 2026 | WAS 500, Typ C · Mercedes-Benz Sprinter 519 CDI, 4×2 | nach DIN EN 1789 Typ C, Tragestuhl |
+| 2/83-4, 2/83-5 | RTW | 2021 | Ambulanz Mobile, Wechselkoffer TIGIS N20 · Mercedes-Benz Sprinter, 4×2 | nach DIN EN 1789 Typ C, Tragestuhl |
+| 2/85-1 bis 2/85-4 | KTW | 2025 | System Strobel, Kastenbau · Ford Transit V710 / VW | Tragestuhl, Vakuummatratze, Decken |
+| 2/85-5 | NKTW | 2022 | System Strobel, Kastenbau · Mercedes-Benz Sprinter, Hochdach | nach DIN EN 1789 Typ B, Vakuummatratze, Schaufeltrage |
+| 2/89-1 | GW San | 2018 | WAS 900 · MAN TGL 10.220, 4×2 | Material für die gesamte Verletztenversorgung |
+| 2/87-1 | 4-Tragen-KTW | 2026 | WAS 500 4×4 KatS · Mercedes-Benz Unimog U 5023, 4×4 | vier Tragenplätze |
 
 ### Fahrzeuge in den Dörfern
 
-| Ort | Fahrzeug | Typ |
-|---|---|---|
-| Frederikskoog | RTW | WAS 500 RTW Typ C, 5 t |
-| Frederikskoog | First Responder | BMW X3 xDrive20d |
-| Langby | RTW | TIGIS N20 mit Wechselkoffer-System |
-| Langby | First Responder | BMW X3 xDrive20d |
-| Sandhörn | RTW | WAS 500 RTW Typ C, 5 t |
-| Bakendorp | KTW | WAS 500 E-KTW VSAV auf Iveco eDaily, elektrisch |
-| Bakendorp | NEF | RDF-tec auf Mercedes eVito, elektrisch |
-
-**Der E-KTW in Bakendorp** hat 140 kW, eine Batterie mit 74 kWh, davon 70 nutzbar, und fährt 120 km/h. Auf der Insel reicht die Reichweite, und kein Diesel muss mit der Fähre kommen. VSAV steht für den französischen Standard *Véhicule de Secours et d'Assistance aux Victimes*, nach dem das Fahrzeug gebaut ist. Der Koffer besteht aus Aluminium-Polyurethan-Sandwichpaneelen mit wasserabweisender Beschichtung und getönten Scheiben. Seitlich hat er eine Drehtür mit Trittstufe, hinten Doppelflügeltüren, die sich um 90 und 270 Grad öffnen, links ein beleuchtetes Außenstaufach. Vorn und hinten sitzt je ein Warnbalken, die Sirene hat ein Feuerwehr-Signalhorn. Boden und Möbel sind aus PVC, damit sie sich leicht desinfizieren lassen, dazu kommen seitliche Staufächer und ein Dachstaufach.
+| Ort | Kennung | Fahrzeug | Baujahr | Typ |
+|---|---|---|---|---|
+| Frederikskoog | 3/83-1 | RTW | 2026 | WAS 500, Typ C · Mercedes-Benz Sprinter 519 CDI, 4×2 |
+| Frederikskoog | 3/10-1 | First Responder | 2020 | BMW X3 xDrive20d |
+| Langby | 4/83-1 | RTW | 2021 | Ambulanz Mobile, Wechselkoffer TIGIS N20 · Mercedes-Benz Sprinter, 4×2 |
+| Langby | 4/10-1 | First Responder | 2020 | BMW X3 xDrive20d |
+| Sandhörn | 5/83-1 | RTW | 2025 | WAS 500, Typ C · Mercedes-Benz Sprinter 519 CDI, 4×2 |
+| Bakendorp | 6/85-1 | KTW, elektrisch | 2024 | WAS 500 E-KTW VSAV · Iveco eDaily, 4×2 |
+| Bakendorp | 6/82-1 | NEF, elektrisch | 2023 | RDF-tec · Mercedes-Benz eVito |
 
 ### Fahrzeuge der Wasserrettung
 
-| Fahrzeug | Anzahl | Standort | Beladung |
-|---|---|---|---|
-| GW-W (MB Sprinter) | 4 | je 2× Reetum, Nesborg | Rettungsbretter, Rettungsbojen, Wurfsäcke, Fernglas und Megafon, Erste-Hilfe mit AED, Funkgeräte, Absperr- und Markierungsbojen |
-| WRF-B, Pickup (Ford Ranger) | 5 | 1× Reetum, 4× Nesborg für die Stadt, Frederikskoog, Sandhörn und Wittsand | zieht Bootsanhänger mit Schnelleinsatzboot |
-| Rettungsquad | 4 | Frederikskoog, Sandhörn, Wittsand, Bakendorp | Rettungsrucksack, Defibrillator, geländegängig für Strand und Dünen |
+| Kennung | Fahrzeug | Baujahr | Standort | Typische Beladung |
+|---|---|---|---|---|
+| 9/59-1 und 9/59-2 | GW-W (Mercedes-Benz Sprinter) | 2019 | Reetum, am Yachthafen | Rettungsbretter, Rettungsbojen, Wurfsäcke, Fernglas und Megafon, Erste-Hilfe-Ausrüstung mit AED, Funkgeräte, Absperr- und Markierungsbojen |
+| 9/59-3 und 9/59-4 | GW-W (Mercedes-Benz Sprinter) | 2021 | Nesborg | Rettungsbretter, Rettungsbojen, Wurfsäcke, Fernglas und Megafon, Erste-Hilfe-Ausrüstung mit AED, Funkgeräte, Absperr- und Markierungsbojen |
+| 9/56-1 | WRF-B (Ford Ranger) | 2023 | Reetum, am Yachthafen | Bootsanhänger mit Schnelleinsatzboot |
+| 9/56-2 bis 9/56-5 | WRF-B (Ford Ranger) | 2023 | Nesborg | Bootsanhänger mit Schnelleinsatzboot |
+| 9/18-1 | Rettungsquad | 2020 | Frederikskoog, Am Yachthafen 4 | Rettungsrucksack, Defibrillator |
+| 9/18-2 | Rettungsquad | 2020 | Sandhörn, Am Yachthafen 3 | Rettungsrucksack, Defibrillator |
+| 9/18-3 | Rettungsquad | 2020 | Wittsand | Rettungsrucksack, Defibrillator |
+| 9/18-4 | Rettungsquad | 2020 | Bakendorp, Kirchgasse 30 | Rettungsrucksack, Defibrillator |
+
+Die vier Nesborger WRF-B sind für die Stadt, Frederikskoog, Sandhörn und Wittsand da.
 
 ### Warum genau diese Ausstattung
 

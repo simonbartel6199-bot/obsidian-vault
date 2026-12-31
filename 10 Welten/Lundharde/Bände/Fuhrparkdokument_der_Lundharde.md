@@ -43,67 +43,9 @@ Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettu
 
 Alle 52 Fahrzeuge und Boote der acht Wehren und des Kreises stehen im [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]].
 
-### Reetum — Rettungsdienst
+### Rettungsdienst und Wasserrettung
 
-*Verweis: Rettungsdienst der Lundharde, Kapitel 5*
-
-| Kennung | Typ | Anzahl |
-|---|---|---|
-| 1/82-1 | NEF | 1 |
-| 1/83-1 bis 1/83-3 | RTW, WAS 500 Typ C | 3 |
-| 1/83-4, 1/83-5 | RTW, TIGIS N20 | 2 |
-| 1/85-1 bis 1/85-4 | KTW | 4 |
-| 1/85-5 | NKTW | 1 |
-| 1/86-1 | ITW | 1 |
-| 1/87-1 | KTW 4×4 | 1 |
-
-### Nesborg — Rettungsdienst
-
-*Verweis: Rettungsdienst der Lundharde, Kapitel 5*
-
-| Kennung | Typ | Anzahl |
-|---|---|---|
-| 2/82-1 | NEF | 1 |
-| 2/83-1 bis 2/83-3 | RTW, WAS 500 Typ C | 3 |
-| 2/83-4, 2/83-5 | RTW, TIGIS N20 | 2 |
-| 2/85-1 bis 2/85-4 | KTW | 4 |
-| 2/85-5 | NKTW | 1 |
-| 2/89-1 | GW San | 1 |
-| 2/87-1 | 4-Tragen-KTW | 1 |
-
-### Frederikskoog — Rettungsdienst
-
-*Verweis: Rettungsdienst der Lundharde, Kapitel 5*
-
-RTW (WAS 500 Typ C), First Responder (BMW X3)
-
-### Langby — Rettungsdienst
-
-*Verweis: Rettungsdienst der Lundharde, Kapitel 5*
-
-RTW (TIGIS N20), First Responder (BMW X3)
-
-### Sandhörn — Rettungsdienst
-
-*Verweis: Rettungsdienst der Lundharde, Kapitel 5*
-
-RTW (WAS 500 Typ C) — kein First Responder
-
-### Bakendorp — Rettungsdienst
-
-*Verweis: Rettungsdienst der Lundharde, Kapitel 5*
-
-KTW (E-KTW VSAV), NEF (RDF-tec auf Mercedes eVito) — kein RTW, kein Krankenhaus
-
-### DRK-Wasserrettung — sechs Standorte
-
-*Verweis: Rettungsdienst der Lundharde, Kapitel 5*
-
-| Fahrzeug | Anzahl | Standort |
-|---|---|---|
-| GW-W | 4 | je 2× Reetum, Nesborg |
-| WRF-B (Pickup) | 5 | Reetum 1, Nesborg 4 |
-| Rettungsquad | 4 | Frederikskoog, Sandhörn, Wittsand, Bakendorp |
+Alle 46 Fahrzeuge stehen im [[Fuhrparkdokument_Rettungsdienst|Fuhrparkdokument Rettungsdienst]].
 
 ### THW-Kreisverband
 
