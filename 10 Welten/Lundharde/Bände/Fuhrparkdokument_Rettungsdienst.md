@@ -5,7 +5,7 @@ dokumentart: kanon
 
 Organisation: [[Rettungsdienst_der_Lundharde|Rettungsdienst der Lundharde]] · Wache Nesborg: [[Wachbuch_Feuerwache_Nesborg|Wachbuch Feuerwache Nesborg]] · Zahlen: [[Zahlenregister_der_Lundharde|Zahlenregister]]
 
-**Zieht mit:** [[Rettungsdienst_der_Lundharde|Rettungsdienst der Lundharde]], Kapitel 4, 5 und 12 · [[Wachbuch_Feuerwache_Nesborg|Wachbuch Feuerwache Nesborg]] (Stellplätze) · [[Zahlenregister_der_Lundharde|Zahlenregister]] (Bestand) · [[Fuhrparkdokument_der_Lundharde|Fuhrparkdokument der Lundharde]] (Summen).
+**Zieht mit:** [[Rettungsdienst_der_Lundharde|Rettungsdienst der Lundharde]], Kapitel 4, 5 und 12 · [[Wachbuch_Feuerwache_Nesborg|Wachbuch Feuerwache Nesborg]] (Stellplätze) · [[Zahlenregister_der_Lundharde|Zahlenregister]] (Bestand).
 
 ---
 

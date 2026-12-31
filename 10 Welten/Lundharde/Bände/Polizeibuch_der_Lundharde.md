@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Polizeibuch der Lundharde
 
-Gebäude: [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], Polizeidirektion Reetum (R-51), Polizeiwache Nesborg (N-39) und Rathaus Frederikskoog (K-33) · Fahrzeuge aller Organisationen: [[Fuhrparkdokument_der_Lundharde|Fuhrparkdokument]] · Zahlen: [[Zahlenregister_der_Lundharde|Zahlenregister]]
+Gebäude: [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], Polizeidirektion Reetum (R-51), Polizeiwache Nesborg (N-39) und Rathaus Frederikskoog (K-33) · Fahrzeuge: [[Fuhrparkdokument_Polizei|Fuhrparkdokument Polizei]] · Zahlen: [[Zahlenregister_der_Lundharde|Zahlenregister]]
 
 ---
 
@@ -146,19 +146,21 @@ Die Hauptdienststelle steht am Fähr- und Kreuzfahrtterminal in Norderhavn, Cont
 
 ## 5 · Ausstattung
 
+Maße, Motoren und Sonderausstattung stehen im [[Fuhrparkdokument_Polizei|Fuhrparkdokument Polizei]].
+
 ### Landfahrzeuge der Kreispolizei
 
-| Fahrzeugtyp | Modell | Sonderausstattung | Im Dienst | Reserve | Gesamt |
+| Fahrzeugtyp | Modell | Baujahr | Im Dienst | Reserve | Gesamt |
 |---|---|---|---|---|---|
-| Funkstreifenwagen | Mercedes-Benz C-Klasse T-Modell | Hänsch DBS 4000, Front- und Heckblitzer | 18 | 3 | **21** |
-| Funkstreifenwagen, Dorfrouten | VW Tiguan | Hänsch DBS 4000, Frontblitzer | 3 | — | **3** |
-| Zivilfahrzeuge Kriminalpolizei | Škoda Octavia Combi | unauffällig, Blaulicht im Kühlergrill nachrüstbar | 8 | 2 | **10** |
-| Verkehrsdienst-PKW | BMW 3er Touring | ProVida-Messanlage, Hänsch DBS 4000 | 5 | 2 | **7** |
-| Krafträder | BMW R 1250 RT | Frontblitzer, teleskopierbares Heckblaulicht | 2 | 2 | **4** |
-| Gefangenentransporter | Mercedes-Benz Sprinter | Trenngitter, zwei Einzelzellen, Kennleuchten | 1 | — | **1** |
-| Kriminaltechnik-Fahrzeug | VW Transporter | Spurensicherungsausstattung, Kühlfach, Waschbecken | 1 | — | **1** |
-| Diensthundeführer-Fahrzeug | VW Caddy | belüftete Hundebox, Trenngitter | 2 | — | **2** |
-| Führungsfahrzeug Behördenleitung | Škoda Superb | Funkausstattung, kein Blaulicht | 1 | — | **1** |
+| Funkstreifenwagen | Mercedes-Benz C-Klasse T-Modell | 2022 | 18 | 3 | **21** |
+| Funkstreifenwagen, Dorfrouten | VW Tiguan | 2021 | 3 | — | **3** |
+| Zivilfahrzeuge Kriminalpolizei | Škoda Octavia Combi | 2021 | 8 | 2 | **10** |
+| Verkehrsdienst-PKW | BMW 3er Touring | 2022 | 5 | 2 | **7** |
+| Krafträder | BMW R 1250 RT | 2021 | 2 | 2 | **4** |
+| Gefangenentransporter | Mercedes-Benz Sprinter | 2019 | 1 | — | **1** |
+| Kriminaltechnik-Fahrzeug | VW Transporter | 2020 | 1 | — | **1** |
+| Diensthundeführer-Fahrzeug | VW Caddy | 2021 | 2 | — | **2** |
+| Führungsfahrzeug Behördenleitung | Škoda Superb | 2022 | 1 | — | **1** |
 | *Reserve, gemeinsam für Sonderfahrzeuge* | — | — | — | 2 | **2** |
 
 Zusammen sind es **52 Fahrzeuge**.
@@ -171,41 +173,41 @@ Zusammen sind es **52 Fahrzeuge**.
 
 ### Boote der Kreispolizei
 
-| Boot | Klasse | Länge/Breite | Tiefgang | Antrieb | Geschwindigkeit | Besatzung | Baujahr | Standort |
-|---|---|---|---|---|---|---|---|---|
-| **KP 1** | Küstenstreifenboot, Fassmer FPB 29 | 29,50 × 6,40 m | k. A. | 3 Diesel, zus. 2.670 PS | k. A. | 5–6 | 1995 | Reetum |
-| **KP 2** | Küstenstreifenboot, Fassmer FPB 34 | 34,20 × 7,00 m | 1,60 m | 2× MTU 16V 2000 M72, je 1.440 kW | 24 kn | 5 | 2009 | Reetum |
-| **KP 11** | Schweres Hafenstreifenboot | 17,65 × 4,90 m | k. A. | 1× MAN Diesel, 571 PS | k. A. | k. A. | 2006 | Nesborg |
-| **KP 12** | Leichtes Hafenstreifenboot | 17,75 × 4,90 m | k. A. | 1× MAN Diesel, 346 kW | k. A. | k. A. | 2003 | Nesborg |
-| **KP 21** | Schlauchboot, DSB 6.5 SR | 6,50 × 2,50 m | k. A. | 1× Honda-Außenborder, 135 PS | k. A. | 2–3 | 2013 | Reetum |
+| Boot | Klasse | Baujahr | Besatzung | Standort |
+|---|---|---|---|---|
+| **KP 1** | Küstenstreifenboot, Fassmer FPB 29 | 1995 | 5–6 | Reetum |
+| **KP 2** | Küstenstreifenboot, Fassmer FPB 34 | 2009 | 5 | Reetum |
+| **KP 11** | Schweres Hafenstreifenboot | 2006 | k. A. | Nesborg |
+| **KP 12** | Leichtes Hafenstreifenboot | 2003 | k. A. | Nesborg |
+| **KP 21** | Schlauchboot, DSB 6.5 SR | 2013 | 2–3 | Reetum |
 
 **KP 1 und KP 2** fahren auf der offenen See: Kontrolle der Berufs- und Sportschifffahrt, Amtshilfe bei der Wasserrettung, Präsenz vor Wittsand und Sandhörn. KP 2 ist das jüngere und stärkere Boot. **KP 11 und KP 12** fahren auf dem Lundsee: Freizeitverkehr, Amtshilfe für die Wasserrettung, Präsenz bei der Querfahrt und anderen Veranstaltungen auf dem Wasser. **KP 21** ist die schnelle Reserve für Hafenbecken und flache Ufer.
 
 ### Landfahrzeuge der Bundespolizei
 
-| Fahrzeugtyp | Modell | Sonderausstattung | Anzahl | Standort |
+| Fahrzeugtyp | Modell | Baujahr | Anzahl | Standort |
 |---|---|---|---|---|
-| Funkstreifenwagen | BMW 5er Touring (g61) | Hänsch DBS 4000, Frontblitzer in den Rückspiegeln, Heckblitzer | 4 | beide Dienststellen |
-| Geländewagen | Land Rover Discovery | Hänsch DBS 4000, Frontblitzer Sputnik SL | 1 | Norderhavn |
-| Geländewagen | VW Touareg II | Hella RTK7, Frontblitzer | 1 | Norderhavn |
-| Kraftrad | BMW R 1250 RT | Frontblitzer, teleskopierbares Heckblaulicht | 2 | beide |
-| Führungsfahrzeug | Mercedes Sprinter 316 CI | 3 Kennleuchten Hänsch Comet-B LED (eine am Heck), 2 Frontblitzer Sputnik SL | 1 | Norderhavn |
-| Entschärfer-Fahrzeug | Mercedes Sprinter 313 CDI | keine Sondersignalanlage, USBV-Ausstattung | 1 | Norderhavn |
-| Halbgruppenkraftwagen | Ford Transit 2.0 | Hänsch DBS 4000, Frontblitzer Sputnik SL, Comet B-LED Heck | 1 | Reetum, Bahnhof |
-| Mastkraftwagen | MAN 25.422, Mast bis 34 m | ohne Sondersignal, 4 fernsteuerbare Rotoren | 1 | Norderhavn |
-| Lautsprecherkraftwagen | Mercedes Sprinter 416 CDI | 3× Hella KL 700, 2× Starktonhorn | 1 | Norderhavn |
-| Toilettenkraftwagen | MAN TGM 15.250 | Hänsch Nova LED vorn/hinten, Frontblitzer Sputnik nano | 1 | zentral, für Großlagen |
-| Pressefahrzeug | Mercedes Vito | ohne Sondersignalanlage | 1 | Norderhavn |
-| Wasserwerfer WaWe 10 | Mercedes Actros 3341 AK 6×6 | Deutz-Pumpenmotor, Besatzung 3, ab 2014 | 1 | Norderhavn |
+| Funkstreifenwagen | BMW 5er Touring | 2025 | 4 | beide Dienststellen |
+| Geländewagen | Land Rover Discovery | 2018 | 1 | Norderhavn |
+| Geländewagen | VW Touareg II | 2014 | 1 | Norderhavn |
+| Kraftrad | BMW R 1250 RT | 2021 | 2 | beide |
+| Führungsfahrzeug | Mercedes Sprinter 316 CDI | 2016 | 1 | Norderhavn |
+| Entschärfer-Fahrzeug | Mercedes Sprinter 313 CDI | 2014 | 1 | Norderhavn |
+| Halbgruppenkraftwagen | Ford Transit 2.0 | 2024 | 1 | Reetum, Bahnhof |
+| Mastkraftwagen | MAN 25.422, Mast bis 34 m | 1997 | 1 | Norderhavn |
+| Lautsprecherkraftwagen | Mercedes Sprinter 416 CDI | 2006 | 1 | Norderhavn |
+| Toilettenkraftwagen | MAN TGM 15.250 | 2016 | 1 | zentral, für Großlagen |
+| Pressefahrzeug | Mercedes Vito | 2019 | 1 | Norderhavn |
+| Wasserwerfer WaWe 10 | Mercedes Actros 3341 AK 6×6 | 2014 | 1 | Norderhavn |
 
 Zusammen sind es **16 Fahrzeuge**.
 
 ### Schiffe der Bundespolizei
 
-| Schiff/Boot | Klasse | Länge/Breite | Tiefgang | Antrieb | Geschwindigkeit | Besatzung | Baujahr | Standort |
-|---|---|---|---|---|---|---|---|---|
-| **BP 85 „Itzehoe"** | Potsdam-Klasse | 86,02 × 13,42 m | max. 3,95 m | 2× Wärtsilä 12V26F, je 4.080 kW | 21 kn | 14–19 | 2026 | Norderhavn, stationiert |
-| **BP-Kontrollboot** | Typ 66 (Prignitz-Klasse) | 22,90 × 5,20 m | 1,20 m | 2× Diesel, je 588 kW | 23 kn | 4 | 2008 | Norderhavn |
+| Schiff oder Boot | Klasse | Baujahr | Besatzung | Standort |
+|---|---|---|---|---|
+| **BP 85 „Itzehoe"** | Potsdam-Klasse | 2026 | 14–19 | Norderhavn, stationiert |
+| **BP-Kontrollboot** | Typ 66 (Prignitz-Klasse) | 2008 | 4 | Norderhavn |
 
 **BP 85 „Itzehoe“** betreibt die Bundespolizei gemeinsam mit dem Wasserstraßen- und Schifffahrtsamt. Die Besatzung kommt aus beiden Behörden, das Schiff sichert die Grenze und beaufsichtigt das Fahrwasser.
 

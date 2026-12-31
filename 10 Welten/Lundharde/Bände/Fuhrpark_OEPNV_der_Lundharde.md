@@ -5,7 +5,7 @@ dokumentart: kanon
 
 Alle Fahrzeuge des öffentlichen Nahverkehrs an einer Stelle — Busse, Züge, Fähren. Reines Nachschlagewerk: Teil A für die schnelle Zahl nach Fahrzeugtyp, Teil B für den genauen Einsatzort. Technische Daten und Ausstattung stehen im *ÖPNV-Buch der Lundharde*, hier nicht wiederholt.
 
-**Einsatzfahrzeuge (Feuerwehr, Rettungsdienst, THW, Polizei) stehen separat im** *Fuhrparkdokument der Lundharde*.
+**Einsatzfahrzeuge (Feuerwehr, Rettungsdienst, THW, Polizei) stehen separat:** [[Fuhrparkdokument_Feuerwehr|Feuerwehr]] · [[Fuhrparkdokument_Rettungsdienst|Rettungsdienst]] · [[Fuhrparkdokument_Katastrophenschutz|Katastrophenschutz]] · [[Fuhrparkdokument_Polizei|Polizei]].
 
 ---
 
