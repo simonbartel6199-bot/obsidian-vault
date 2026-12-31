@@ -184,8 +184,6 @@ Rechts ist **Forrests Hälfte**. In der Ecke wacht die **Rüstung des Legionärs
 
 ## 5 · Garten
 
-*(Entwurf)*
-
 **Auf einen Blick.** Vorn wird gesessen, in der Mitte wird gearbeitet, und hinten passiert nichts, jedenfalls bis jemand Feuer macht. An der Nordwand des Hauses stapelt sich neben der Hintertür das Brennholz, Scheit auf Scheit und auf Stoß, denn das macht Forrest. Weiter östlich brummt die **Wärmepumpe**, ein tiefes B, sagt Levi. An der westlichen Ecke fängt eine **Regentonne** auf, was vom Dach kommt.
 
 **Das Gemüse.** Die vier Beete sind **Levis Revier**. Auf dem Friedhof hat er gelernt, wie man ordentlich harkt, und so sieht es hier auch aus: Kürbis, Kohl, Bohnen und Kartoffeln, vorweg Radieschen und Salat, alles in Reihen, an denen man ein Lineal prüfen könnte. Am Ende jeder Reihe steckt ein Schild, und sobald sie abgeerntet ist, schreibt Levi es um. „Radieschen. Sie hatten es eilig.“ Oder: „Kopfsalat. Zu früh geschossen.“ Er gießt jeden Abend und erkundigt sich dabei nach dem Befinden. Die Bohnen antworten nicht, aber sie wachsen, und Forrest bekommt trotzdem immer noch einen Sack dazu.
