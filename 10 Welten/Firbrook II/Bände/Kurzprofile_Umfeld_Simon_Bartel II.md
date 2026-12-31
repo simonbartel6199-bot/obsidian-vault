@@ -34,7 +34,7 @@ dokumentart: kanon
 
 | Feld | |
 |---|---|
-| **Alter** | 46 (geboren 21. August 1980) *(Entwurf)* |
+| **Alter** | 46 (geboren 21. August 1980) |
 | **Wohnort** | kleines hellblaues Haus in der Bunten Reihe, Fischerwiek; mit ihrem Mann |
 | **Zuordnung** | Simons Mutter |
 | **Beruf** | Straßenbahnfahrerin bei den Verkehrsbetrieben |
@@ -90,7 +90,7 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 | Feld | |
 |---|---|
-| **Alter** | 48 (geboren 9. Oktober 1978) *(Entwurf)* |
+| **Alter** | 48 (geboren 9. Oktober 1978) |
 | **Wohnort** | kleines hellblaues Haus in der Bunten Reihe, Fischerwiek; mit seiner Frau |
 | **Zuordnung** | Simons Vater |
 | **Beruf** | Briefträger in der Fischerwiek |
@@ -170,7 +170,7 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 | Feld | |
 |---|---|
-| **Alter** | 27 (geboren 14. März 1999) *(Entwurf)* |
+| **Alter** | 27 (geboren 14. März 1999) |
 | **Wohnort** | Kirchacker; mit seiner Partnerin |
 | **Zuordnung** | Simons Freund aus der Jugendfeuerwehr |
 | **Beruf** | Zimmerer bei einem Betrieb in Kirchacker |
@@ -282,7 +282,7 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 | Feld | |
 |---|---|
-| **Alter** | 29 (geboren 8. Juli 1997) *(Entwurf)* |
+| **Alter** | 29 (geboren 8. Juli 1997) |
 | **Wohnort** | Main Street, Candlewick |
 | **Zuordnung** | Simons Freundin aus dem Rennteam |
 | **Beruf** | Kfz-Mechatronikerin in der Werkstatt von Morcant Griffin, Candlewick |
@@ -445,7 +445,7 @@ Für Simon ist Cariad die Fahrerin, deren Auto er betreut. Als sie zur Saison 20
 
 | Feld | |
 |---|---|
-| **Alter** | 29 (geboren 17. Januar 1997) *(Entwurf)* |
+| **Alter** | 29 (geboren 17. Januar 1997) |
 | **Wohnort** | Kirchacker; mit Frau und Kind |
 | **Zuordnung** | Simons Bekannter aus der Wehr |
 | **Beruf** | Straßenbahnfahrer bei den Verkehrsbetrieben |

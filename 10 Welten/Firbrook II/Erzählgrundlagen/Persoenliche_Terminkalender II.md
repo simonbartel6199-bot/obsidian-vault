@@ -277,48 +277,48 @@ Alle *fest*, jedes Jahr am selben Tag; der 29. Februar gilt in Jahren ohne Schal
 
 | Datum | Wer | Profil |
 |---|---|---|
-| 2. Januar | Françoise Beauchamp (1962) *(Entwurf)* | [[Kurzprofile_Umfeld_Élianne_Beauchamp II#Françoise Beauchamp\|Umfeld Élianne Beauchamp]] |
+| 2. Januar | Françoise Beauchamp (1962) | [[Kurzprofile_Umfeld_Élianne_Beauchamp II#Françoise Beauchamp\|Umfeld Élianne Beauchamp]] |
 | 6. Januar | Simon Bartel (1999) | [[Vollprofil_Simon_Bartel II\|Vollprofil Simon]] |
-| 17. Januar | Rangi Tamihana (1997) *(Entwurf)* | [[Kurzprofile_Umfeld_Simon_Bartel II#Rangi Tamihana\|Umfeld Simon Bartel]] |
-| 23. Januar | Blair Lindsay (1995) *(Entwurf)* | [[Kurzprofile_Umfeld_Seraphina_Hudson II#Blair Lindsay\|Umfeld Seraphina Hudson]] |
+| 17. Januar | Rangi Tamihana (1997) | [[Kurzprofile_Umfeld_Simon_Bartel II#Rangi Tamihana\|Umfeld Simon Bartel]] |
+| 23. Januar | Blair Lindsay (1995) | [[Kurzprofile_Umfeld_Seraphina_Hudson II#Blair Lindsay\|Umfeld Seraphina Hudson]] |
 | 10. Februar | Josefine Moulin (2001) | [[Vollprofil_Josefine_Moulin II\|Vollprofil Josefine]] |
-| 14. Februar | Sienna Moretti (2001) *(Entwurf)* | [[Kurzprofile_Umfeld_Josefine_Moulin II#Sienna Moretti\|Umfeld Josefine Moulin]] |
+| 14. Februar | Sienna Moretti (2001) | [[Kurzprofile_Umfeld_Josefine_Moulin II#Sienna Moretti\|Umfeld Josefine Moulin]] |
 | 25. Februar | Cariad Leone (2004) | [[Kurzprofile_Umfeld_Simon_Bartel II#Cariad Leone\|Umfeld Simon Bartel]] |
 | 29. Februar | Seraphina Hudson (1996) | [[Vollprofil_Seraphina_Hudson II\|Vollprofil Seraphina]] |
-| 14. März | Henrik Jacobsen (1999), Simons bester Freund *(Entwurf)* | [[Kurzprofile_Umfeld_Simon_Bartel II#Henrik Jacobsen\|Umfeld Simon Bartel]] |
-| 21. März | Annabelle Beauchamp (1998) *(Entwurf)* | [[Kurzprofile_Umfeld_Élianne_Beauchamp II#Annabelle Beauchamp\|Umfeld Élianne Beauchamp]] |
-| 28. März | Wallace Keogh (1948) *(Entwurf)* | [[Kurzprofile_Umfeld_Levi_Keogh II#Wallace Keogh\|Umfeld Levi Keogh]] |
+| 14. März | Henrik Jacobsen (1999), Simons bester Freund | [[Kurzprofile_Umfeld_Simon_Bartel II#Henrik Jacobsen\|Umfeld Simon Bartel]] |
+| 21. März | Annabelle Beauchamp (1998) | [[Kurzprofile_Umfeld_Élianne_Beauchamp II#Annabelle Beauchamp\|Umfeld Élianne Beauchamp]] |
+| 28. März | Wallace Keogh (1948) | [[Kurzprofile_Umfeld_Levi_Keogh II#Wallace Keogh\|Umfeld Levi Keogh]] |
 | 1. April | Levi Keogh (2000) | [[Vollprofil_Levi_Keogh II\|Vollprofil Levi]] |
-| 15. April | Bonnie Bartel (1953), Simons Großmutter *(Entwurf)* | [[Kurzprofile_Umfeld_Simon_Bartel II#Simons Großeltern\|Umfeld Simon Bartel]] |
+| 15. April | Bonnie Bartel (1953), Simons Großmutter | [[Kurzprofile_Umfeld_Simon_Bartel II#Simons Großeltern\|Umfeld Simon Bartel]] |
 | 18. April | Frédérique MacRae (2001) | [[Kurzprofile_Umfeld_Josefine_Moulin II#Frédérique MacRae\|Umfeld Josefine Moulin]] |
-| 29. April | Tabea Cordier (1997) *(Entwurf)* | [[Kurzprofile_Umfeld_Fiora_Lozano II#Tabea Cordier\|Umfeld Fiora Lozano]] |
+| 29. April | Tabea Cordier (1997) | [[Kurzprofile_Umfeld_Fiora_Lozano II#Tabea Cordier\|Umfeld Fiora Lozano]] |
 | 30. April | Joëlle Moulin (1982), Josefines Mutter | [[Vollprofil_Josefine_Moulin II#V · Herkunft und Familie\|Vollprofil Josefine, Kap. V]] |
-| 5. Mai | Mathys Beauchamp (2007) *(Entwurf)* | [[Kurzprofile_Umfeld_Élianne_Beauchamp II#Mathys Beauchamp\|Umfeld Élianne Beauchamp]] |
+| 5. Mai | Mathys Beauchamp (2007) | [[Kurzprofile_Umfeld_Élianne_Beauchamp II#Mathys Beauchamp\|Umfeld Élianne Beauchamp]] |
 | 8. Mai | Élianne Beauchamp (2001) | [[Vollprofil_Élianne_Beauchamp II\|Vollprofil Élianne]] |
-| 12. Mai | Charlène Keogh (1995) *(Entwurf)* | [[Kurzprofile_Umfeld_Levi_Keogh II#Charlène Keogh\|Umfeld Levi Keogh]] |
-| 18. Mai | Gianna Lozano (1979) *(Entwurf)* | [[Kurzprofile_Umfeld_Fiora_Lozano II#Gianna Lozano\|Umfeld Fiora Lozano]] |
+| 12. Mai | Charlène Keogh (1995) | [[Kurzprofile_Umfeld_Levi_Keogh II#Charlène Keogh\|Umfeld Levi Keogh]] |
+| 18. Mai | Gianna Lozano (1979) | [[Kurzprofile_Umfeld_Fiora_Lozano II#Gianna Lozano\|Umfeld Fiora Lozano]] |
 | 26. Mai | Cole Bobby (1996) | [[Kurzprofile_Umfeld_Simon_Bartel II#Cole Bobby\|Umfeld Simon Bartel]] |
-| 1. Juni | Theodore Blackie (2001) *(Entwurf)* | [[Kurzprofile_Umfeld_Josefine_Moulin II#Theodore Blackie\|Umfeld Josefine Moulin]] |
-| 6. Juni | Forrest Gump (1942) *(Entwurf)* | [[Kurzprofile_Umfeld_Levi_Keogh II#Forrest Gump\|Umfeld Levi Keogh]] |
-| 9. Juni | Colette Guthrie (1954), Simons Großmutter *(Entwurf)* | [[Kurzprofile_Umfeld_Simon_Bartel II#Simons Großeltern\|Umfeld Simon Bartel]] |
-| 10. Juni | Gordie Guthrie (1952), Simons Großvater *(Entwurf)* | [[Kurzprofile_Umfeld_Simon_Bartel II#Simons Großeltern\|Umfeld Simon Bartel]] |
-| 21. Juni | Joshua Hudson (1992) *(Entwurf)* | [[Kurzprofile_Umfeld_Seraphina_Hudson II#Joshua Hudson\|Umfeld Seraphina Hudson]] |
-| 30. Juni | Fanny Bouquet (1998) *(Entwurf)* | [[Kurzprofile_Umfeld_Josefine_Moulin II#Fanny Bouquet\|Umfeld Josefine Moulin]] |
-| 2. Juli | Spencer Lozano (1975) *(Entwurf)* | [[Kurzprofile_Umfeld_Fiora_Lozano II#Spencer Lozano\|Umfeld Fiora Lozano]] |
-| 8. Juli | Ricky Trickle (1997) *(Entwurf)* | [[Kurzprofile_Umfeld_Simon_Bartel II#Ricky Trickle\|Umfeld Simon Bartel]] |
-| 19. Juli | Meurig Beauchamp (1996) *(Entwurf)* | [[Kurzprofile_Umfeld_Élianne_Beauchamp II#Meurig Beauchamp\|Umfeld Élianne Beauchamp]] |
-| 12. August | Harper Lozano (2004) *(Entwurf)* | [[Kurzprofile_Umfeld_Fiora_Lozano II#Harper Lozano\|Umfeld Fiora Lozano]] |
-| 19. August | Gromit Keogh (1972) *(Entwurf)* | [[Kurzprofile_Umfeld_Levi_Keogh II#Gromit Keogh\|Umfeld Levi Keogh]] |
-| 21. August | Vanessa Bartel (1980), Simons Mutter *(Entwurf)* | [[Kurzprofile_Umfeld_Simon_Bartel II#Vanessa Bartel\|Umfeld Simon Bartel]] |
-| 12. September | Thierry Beauchamp (1968) *(Entwurf)* | [[Kurzprofile_Umfeld_Élianne_Beauchamp II#Thierry Beauchamp\|Umfeld Élianne Beauchamp]] |
+| 1. Juni | Theodore Blackie (2001) | [[Kurzprofile_Umfeld_Josefine_Moulin II#Theodore Blackie\|Umfeld Josefine Moulin]] |
+| 6. Juni | Forrest Gump (1942) | [[Kurzprofile_Umfeld_Levi_Keogh II#Forrest Gump\|Umfeld Levi Keogh]] |
+| 9. Juni | Colette Guthrie (1954), Simons Großmutter | [[Kurzprofile_Umfeld_Simon_Bartel II#Simons Großeltern\|Umfeld Simon Bartel]] |
+| 10. Juni | Gordie Guthrie (1952), Simons Großvater | [[Kurzprofile_Umfeld_Simon_Bartel II#Simons Großeltern\|Umfeld Simon Bartel]] |
+| 21. Juni | Joshua Hudson (1992) | [[Kurzprofile_Umfeld_Seraphina_Hudson II#Joshua Hudson\|Umfeld Seraphina Hudson]] |
+| 30. Juni | Fanny Bouquet (1998) | [[Kurzprofile_Umfeld_Josefine_Moulin II#Fanny Bouquet\|Umfeld Josefine Moulin]] |
+| 2. Juli | Spencer Lozano (1975) | [[Kurzprofile_Umfeld_Fiora_Lozano II#Spencer Lozano\|Umfeld Fiora Lozano]] |
+| 8. Juli | Ricky Trickle (1997) | [[Kurzprofile_Umfeld_Simon_Bartel II#Ricky Trickle\|Umfeld Simon Bartel]] |
+| 19. Juli | Meurig Beauchamp (1996) | [[Kurzprofile_Umfeld_Élianne_Beauchamp II#Meurig Beauchamp\|Umfeld Élianne Beauchamp]] |
+| 12. August | Harper Lozano (2004) | [[Kurzprofile_Umfeld_Fiora_Lozano II#Harper Lozano\|Umfeld Fiora Lozano]] |
+| 19. August | Gromit Keogh (1972) | [[Kurzprofile_Umfeld_Levi_Keogh II#Gromit Keogh\|Umfeld Levi Keogh]] |
+| 21. August | Vanessa Bartel (1980), Simons Mutter | [[Kurzprofile_Umfeld_Simon_Bartel II#Vanessa Bartel\|Umfeld Simon Bartel]] |
+| 12. September | Thierry Beauchamp (1968) | [[Kurzprofile_Umfeld_Élianne_Beauchamp II#Thierry Beauchamp\|Umfeld Élianne Beauchamp]] |
 | 24. September | Fiora Lozano (2001) | [[Vollprofil_Fiora_Lozano II\|Vollprofil Fiora]] |
-| 9. Oktober | Frédéric Bartel (1978), Simons Vater *(Entwurf)* | [[Kurzprofile_Umfeld_Simon_Bartel II#Frédéric Bartel\|Umfeld Simon Bartel]] |
-| 13. Oktober | Azenor Gilchrist (2001) *(Entwurf)* | [[Kurzprofile_Umfeld_Élianne_Beauchamp II#Azenor Gilchrist\|Umfeld Élianne Beauchamp]] |
+| 9. Oktober | Frédéric Bartel (1978), Simons Vater | [[Kurzprofile_Umfeld_Simon_Bartel II#Frédéric Bartel\|Umfeld Simon Bartel]] |
+| 13. Oktober | Azenor Gilchrist (2001) | [[Kurzprofile_Umfeld_Élianne_Beauchamp II#Azenor Gilchrist\|Umfeld Élianne Beauchamp]] |
 | 16. Oktober | Léa Fortin (2003) | [[Kurzprofile_Umfeld_Josefine_Moulin II#Léa Fortin\|Umfeld Josefine Moulin]] |
-| 27. Oktober | Graham Hudson (1964) *(Entwurf)* | [[Kurzprofile_Umfeld_Seraphina_Hudson II#Graham Hudson\|Umfeld Seraphina Hudson]] |
-| 2. November | Steffan Marechal (1999) *(Entwurf)* | [[Kurzprofile_Umfeld_Levi_Keogh II#Steffan Marechal\|Umfeld Levi Keogh]] |
-| 4. November | Myfanwy Keogh (1949) *(Entwurf)* | [[Kurzprofile_Umfeld_Levi_Keogh II#Myfanwy Keogh\|Umfeld Levi Keogh]] |
+| 27. Oktober | Graham Hudson (1964) | [[Kurzprofile_Umfeld_Seraphina_Hudson II#Graham Hudson\|Umfeld Seraphina Hudson]] |
+| 2. November | Steffan Marechal (1999) | [[Kurzprofile_Umfeld_Levi_Keogh II#Steffan Marechal\|Umfeld Levi Keogh]] |
+| 4. November | Myfanwy Keogh (1949) | [[Kurzprofile_Umfeld_Levi_Keogh II#Myfanwy Keogh\|Umfeld Levi Keogh]] |
 | 11. November | Maïka Robin (2000) | [[Kurzprofile_Umfeld_Simon_Bartel II#Maïka Robin\|Umfeld Simon Bartel]] |
-| 30. November | Alvar Bartel (1950), Simons Großvater *(Entwurf)* | [[Kurzprofile_Umfeld_Simon_Bartel II#Simons Großeltern\|Umfeld Simon Bartel]] |
-| 5. Dezember | Sarah Keogh (1974) *(Entwurf)* | [[Kurzprofile_Umfeld_Levi_Keogh II#Sarah Keogh\|Umfeld Levi Keogh]] |
-| 23. Dezember | Sioned Beauchamp (1971) *(Entwurf)* | [[Kurzprofile_Umfeld_Élianne_Beauchamp II#Sioned Beauchamp\|Umfeld Élianne Beauchamp]] |
+| 30. November | Alvar Bartel (1950), Simons Großvater | [[Kurzprofile_Umfeld_Simon_Bartel II#Simons Großeltern\|Umfeld Simon Bartel]] |
+| 5. Dezember | Sarah Keogh (1974) | [[Kurzprofile_Umfeld_Levi_Keogh II#Sarah Keogh\|Umfeld Levi Keogh]] |
+| 23. Dezember | Sioned Beauchamp (1971) | [[Kurzprofile_Umfeld_Élianne_Beauchamp II#Sioned Beauchamp\|Umfeld Élianne Beauchamp]] |

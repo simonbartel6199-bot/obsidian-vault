@@ -27,7 +27,7 @@ dokumentart: kanon
 
 | Feld | |
 |---|---|
-| **Alter** | 62 (geboren 27. Oktober 1964) *(Entwurf)* |
+| **Alter** | 62 (geboren 27. Oktober 1964) |
 | **Wohnort** | Hafenstadt außerhalb des Tals |
 | **Zuordnung** | Seraphinas Vater |
 | **Beruf** | Seenotretter |
@@ -70,7 +70,7 @@ Dass Seraphina heute selbst losfährt, wenn andere in Not sind, hat er mit einem
 
 | Feld | |
 |---|---|
-| **Alter** | 34 (geboren 21. Juni 1992) *(Entwurf)* |
+| **Alter** | 34 (geboren 21. Juni 1992) |
 | **Wohnort** | außerhalb des Tals |
 | **Zuordnung** | Seraphinas älterer Bruder |
 | **Beruf** | Musiklehrer |
@@ -112,7 +112,7 @@ Er weiß von Seraphinas Band und verrät niemandem etwas, weil sie ihn darum geb
 
 | Feld | |
 |---|---|
-| **Alter** | 31 (geboren 23. Januar 1995) *(Entwurf)* |
+| **Alter** | 31 (geboren 23. Januar 1995) |
 | **Wohnort** | im Atelier am Speicherufer, Neustadt; laut Mietvertrag nur zum Arbeiten |
 | **Zuordnung** | Seraphinas engste Freundin |
 | **Beruf** | Malerin mit Atelier am Speicherufer, Neustadt |

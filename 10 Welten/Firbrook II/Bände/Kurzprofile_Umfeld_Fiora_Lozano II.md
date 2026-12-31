@@ -28,7 +28,7 @@ dokumentart: kanon
 
 | Feld | |
 |---|---|
-| **Alter** | 47 (geboren 18. Mai 1979) *(Entwurf)* |
+| **Alter** | 47 (geboren 18. Mai 1979) |
 | **Wohnort** | lebt außerhalb des Tals |
 | **Zuordnung** | Fioras Mutter |
 | **Beruf** | grillt beruflich; ehemalige NASCAR-Fahrerin |
@@ -80,7 +80,7 @@ Von ihr hat Fiora das Lenkrad. Über einen achtzehnten Platz konnte Gianna sich 
 
 | Feld | |
 |---|---|
-| **Alter** | 51 (geboren 2. Juli 1975) *(Entwurf)* |
+| **Alter** | 51 (geboren 2. Juli 1975) |
 | **Wohnort** | lebt außerhalb des Tals |
 | **Zuordnung** | Fioras Vater |
 | **Beruf** | Sportkommentator im Fernsehen, vor allem Football und Eishockey |
@@ -122,7 +122,7 @@ Von ihm hat Fiora das Tempo beim Reden und die Liebe zum Eishockey. Fährt sie s
 
 | Feld | |
 |---|---|
-| **Alter** | 22 (geboren 12. August 2004) *(Entwurf)* |
+| **Alter** | 22 (geboren 12. August 2004) |
 | **Wohnort** | lebt außerhalb des Tals |
 | **Zuordnung** | Fioras jüngere Schwester und beste Freundin |
 | **Beruf** | lernt Fluglotsin |
@@ -167,7 +167,7 @@ Harper ist die Erste, die von Fiora etwas erfährt, und die Einzige, der sie nic
 
 | Feld | |
 |---|---|
-| **Alter** | 29 (geboren 29. April 1997) *(Entwurf)* |
+| **Alter** | 29 (geboren 29. April 1997) |
 | **Wohnort** | lebt außerhalb des Tals |
 | **Zuordnung** | Fioras Freundin aus dem Ford-Team |
 | **Beruf** | Mechanikerin am Ford mit der Startnummer 48; schreibt unter falschem Namen Liebesromane |
