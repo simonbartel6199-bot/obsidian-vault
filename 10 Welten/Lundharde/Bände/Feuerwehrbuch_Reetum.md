@@ -63,12 +63,12 @@ Die Porträts aller Feuerwehrleute stehen im [[Personenband_Feuerwehr_Reetum|Per
 
 | Rolle | Wer | Aufgabe | Vertretung |
 |---|---|---|---|
-| **Wehrführer** | Sven-Christian Brandt | führt die Freiwillige Wehr | *(offen)* |
-| **A-Dienst** | Gerhard Fahr | leitet die hauptamtliche Wache, bei größeren Schadenslagen gestaffelt dabei | *(offen)* |
+| **Wehrführer** | Sven-Christian Brandt | führt die Freiwillige Wehr | Jörn Sanders-Volkertsen, Zugführer von Zug 1 |
+| **A-Dienst** | Gerhard Fahr | leitet die hauptamtliche Wache, bei größeren Schadenslagen gestaffelt dabei | der B-Dienst der Abteilung, die gerade Dienst hat |
 | **B-Dienst, Abteilung 1** | Sönke Feddersen | Einsatzleiter im ELW, sobald der Löschzug alarmiert ist; teilt jede Schicht die Fahrzeugbesetzung ein | Malte Sievers |
 | **B-Dienst, Abteilung 2** | Wiebke Harms | wie Abteilung 1 | Anton Vester |
 
-A- und B-Dienst sitzen zwischen den Einsätzen im Büro auf der Wache. Bei größeren Lagen kommt der BvE aus dem Landratsamt gestaffelt dazu.
+Übernimmt ein B-Dienst für Gerhard Fahr, rückt seine eigene Vertretung auf den ELW nach. A- und B-Dienst sitzen zwischen den Einsätzen im Büro auf der Wache. Bei größeren Lagen kommt der BvE aus dem Landratsamt gestaffelt dazu.
 
 | Zug | Zugführung | Gruppenführung |
 |---|---|---|

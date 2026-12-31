@@ -68,10 +68,12 @@ Die alten Fahrzeuge und die erste Handdruckspritze stehen im Brand- und Feuerweh
 
 | Rolle | Wer | Aufgabe | Vertretung |
 |---|---|---|---|
-| **Wehrführerin** | Kirsten Dircksen | führt die Freiwillige Wehr | *(offen)* |
-| **A-Dienst** | Carsten Kaltenbach | leitet den Tagdienst, bei größeren Schadenslagen gestaffelt dabei | *(offen)* |
+| **Wehrführerin** | Kirsten Dircksen | führt die Freiwillige Wehr | Bernd Matthiesen, Zugführer von Zug 1 |
+| **A-Dienst** | Carsten Kaltenbach | leitet den Tagdienst, bei größeren Schadenslagen gestaffelt dabei | der B-Dienst der Abteilung, die gerade Dienst hat |
 | **B-Dienst, Abteilung 1** | Maren Sühlbeck und Lennart Seifert im Wechsel | Einsatzleiter im ELW, teilt jede Schicht die Besetzung ein | einander |
 | **B-Dienst, Abteilung 2** | Torsten Rademacher | wie Abteilung 1 | Anke Tychsen |
+
+Übernimmt ein B-Dienst für Carsten Kaltenbach, rückt seine eigene Vertretung auf den ELW nach.
 
 **Zwei B-Dienste in Abteilung 1.** Maren Sühlbeck und Lennart Seifert wechseln sich je Dienstwoche der Abteilung ab. Hat er B-Dienst, ist sie automatisch Gruppenführerin. Hat sie B-Dienst, nimmt er, was er kriegt: Gruppenführer, Maschinist, Trupp oder das WLF-K.
 
