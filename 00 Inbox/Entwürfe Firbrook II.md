@@ -5,27 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**19 Entwürfe, 36 offene Punkte in 11 Dateien.**
-
-## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (15)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Übersicht | 16 | Entwurf | *(Entwurf)* |
-| Joëlle Moulin | 31 | Entwurf | *(Entwurf)* |
-| Fanny Bouquet | 95 | Entwurf | *(Entwurf)* |
-| Frédérique MacRae | 148 | Entwurf | *(Entwurf)* |
-| I · Steckbrief | 159 | offen | / **Beziehungsstatus** / *(offen)* / |
-| III · Wesen | 179 | offen | Ihre Freundschaften sind wenige und alt, aus der Skischule und der Schule, und sie hält sie, ohne sich je zu melden: Wer sie anruft, bekommt sie sofort, als wär |
-| V · Herkunft und Familie | 195 | offen | Im Februar 2019 lernte sie das Tätowieren noch, 2023 machte sie sich mit einer eigenen Maschine und einem eigenen Schaufenster selbstständig. Schulabschluss und |
-| Léa Fortin | 221 | Entwurf | *(Entwurf)* |
-| Sienna Moretti | 275 | Entwurf | *(Entwurf)* |
-| I · Steckbrief | 282 | offen | / **Wohnort** / *(offen)* / |
-| III · Wesen | 298 | offen | *(offen)* |
-| V · Herkunft und Familie | 306 | offen | *(offen)* |
-| VII · Eigenheiten | 316 | offen | *(offen)* |
-| Theodore Blackie | 322 | Entwurf | *(Entwurf)* |
-| III · Wesen | 349 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
+**17 Entwürfe, 29 offene Punkte in 11 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Élianne_Beauchamp.md (10)
 
@@ -55,6 +35,17 @@ dokumentart: arbeit
 | Tabea Cordier | 118 | Entwurf | *(Entwurf)* |
 | III · Wesen | 143 | offen | *(offen)* |
 | V · Herkunft und Familie | 151 | offen | *(offen)* |
+
+## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (6)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Übersicht | 16 | Entwurf | *(Entwurf)* |
+| Frédérique MacRae | 144 | Entwurf | *(Entwurf)* |
+| Léa Fortin | 221 | Entwurf | *(Entwurf)* |
+| Sienna Moretti | 275 | Entwurf | *(Entwurf)* |
+| Theodore Blackie | 329 | Entwurf | *(Entwurf)* |
+| III · Wesen | 356 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
 
 ## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (6)
 
