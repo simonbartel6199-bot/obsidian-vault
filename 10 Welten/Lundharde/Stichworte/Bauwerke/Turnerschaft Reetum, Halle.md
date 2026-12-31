@@ -27,3 +27,4 @@ Baujahr: 1930er Jahre · Stil: Reformarchitektur, Backstein mit Klinkerornamenti
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-55 · Turnerschaft Reetum, Halle · C]]
 - [[Stadtbuch_Reetum#Vereine]]
+- [[Vereinsbuch_der_Lundharde#Turnerschaft Reetum]]

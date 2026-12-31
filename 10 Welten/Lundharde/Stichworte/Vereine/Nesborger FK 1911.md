@@ -12,14 +12,18 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Sportanlage an der Landstraße
+Im Juli richtet der Verein ein Sportfest mit Turnieren für alle Jugendmannschaften aus
 
 ## Stichworte
-- 320 Mitglieder
-- Training montags und mittwochs abends
+- Gegründet: 1911
+- Mitglieder: 320
+- Sitz: Fußballplatz, Landstraße 3 (N-29)
+- Training: montags und mittwochs abends
+- Liga: erste Mannschaft Landesliga · zweite Mannschaft siebte Liga
+- Volker Bauer (58), Vorsitzender des Nesborger FK 1911
 
 ## Verbunden mit
-- [[Nesborg]] · [[Volker Bauer]]
+- [[Nesborg]] · [[Maik Hartmann]] · [[Volker Bauer]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Nesborger FK 1911]]

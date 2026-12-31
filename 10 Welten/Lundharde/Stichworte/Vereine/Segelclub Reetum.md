@@ -12,13 +12,17 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Bootsschuppen am Yachthafen
+Der Club richtet im Juni die Regatta vor dem Yachthafen aus
 
 ## Stichworte
-- Gegründet 1884. 180 Mitglieder
+- Gegründet: 1884
+- Mitglieder: 180
+- Sitz: Bootsschuppen am Yachthafen (R-56)
+- Training: mittwochabends, Jugend samstags vormittags
+- Insa Luv (46), Vorsitzende des Segelclubs Reetum
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Reetum]] · [[Insa Luv]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Segelclub Reetum]]

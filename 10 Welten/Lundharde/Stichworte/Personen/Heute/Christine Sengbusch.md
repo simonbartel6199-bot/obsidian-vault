@@ -10,7 +10,7 @@ organisation: ["[[Bistum Nesborg]]"]
 rolle: "Domkapellmeisterin"
 ort: ["[[Nesborg]]"]
 ort_art: "Viertel"
-quelle: ["Musikszene_der_Lundharde", "Schulsystem_der_Lundharde", "Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg", "Gemeindebuch_der_Lundharde", "Vereinsbuch_der_Lundharde"]
+quelle: ["Musikszene_der_Lundharde", "Schulsystem_der_Lundharde", "Stadtbuch_Nesborg", "Vereinsbuch_der_Lundharde", "Buch_der_Menschen_Nesborg", "Gemeindebuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Christine Sengbusch
@@ -25,19 +25,17 @@ tags: [lundharde, stichwort, person, entwurf]
 - Wer als Kind bei ihr anfängt, kann als Erwachsener bei ihr weitersingen
 - leitet Domsingschule und Domchor
 - Ihr Chor ist der beste des Kreises, und sie sagt das auch
+- leitet den Domchor
 - Domkapellmeisterin Christine Sengbusch (44) — leitet den Domchor
-- Träger ist das Domkapitel
-- Probe donnerstagabends
-- Leitung: Domkapellmeisterin Christine Sengbusch (44)
 
 ## Verbunden mit
-- [[Nesborg]] · [[Bistum Nesborg]]
+- [[Nesborg]] · [[Bistum Nesborg]] · [[Domchor Nesborg]]
 
 ## Fundstellen
 - [[Musikszene_der_Lundharde#Domchor Nesborg]]
 - [[Schulsystem_der_Lundharde#Domsingschule]]
 - [[Stadtbuch_Nesborg#Bistum und Stift]]
+- [[Vereinsbuch_der_Lundharde#Domchor Nesborg]]
 - [[Buch_der_Menschen_Nesborg#Ortsweit]]
 - [[Gemeindebuch_der_Lundharde#Dom St. Petri (Bischofskirche)]]
-- [[Vereinsbuch_der_Lundharde#Musik]]
 - [[Stadtbuch_Nesborg#Vereine]]

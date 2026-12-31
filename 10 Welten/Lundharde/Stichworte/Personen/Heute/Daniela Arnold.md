@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-43 Jahre
+43 Jahre · Trainerin der Frauen
 
 ## Stichworte
-- Trainerin: Daniela Arnold (43)
 
 ## Verbunden mit
-- [[Anna Blum]] · [[Antonia Kern]] · [[Charlotte Kling]] · [[Clara Knoll]] · [[Elisa Kraft]] · [[Ella Lindner]] · [[Emilia Maier]] · [[Hanna Dietrich]] · [[Johanna Ernst]] · [[Lara Fried]] · [[Luisa Gerlach]] · [[Madeleine Haas]] · [[Sanne Heinrich]] · [[Sarah Hofmann]] · [[Sophie Huber]] · [[Viktoria Jung]]
+- 
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Nesborger HV]]

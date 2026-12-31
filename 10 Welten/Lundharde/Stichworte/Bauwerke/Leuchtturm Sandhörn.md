@@ -32,3 +32,4 @@ Baujahr: um 1900 · Stil: Backsteinturm · Standort: südlich des Orts auf der L
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-02 · Leuchtturm Sandhörn · A]]
 - [[Dorfbuch_Sandhoern#Der Leuchtturm]]
+- [[Vereinsbuch_der_Lundharde#Leuchtturmverein Sandhörn]]

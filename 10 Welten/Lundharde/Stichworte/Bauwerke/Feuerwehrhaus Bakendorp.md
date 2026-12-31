@@ -30,3 +30,4 @@ Baujahr: frühes 20. Jahrhundert · Stil: Backstein mit Reetdach, wie die Wohnh�
 - [[Buch_der_Kreiswehren#Bakendorp]]
 - [[Inselbuch_Bakenoog#Das Dorf]]
 - [[Inselbuch_Bakenoog#Gerätehaus]]
+- [[Vereinsbuch_der_Lundharde#Feuerwehrverein Bakendorp]]

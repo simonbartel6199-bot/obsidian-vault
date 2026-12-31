@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-56 Jahre
+56 Jahre · Trainer der Herren
 
 ## Stichworte
-- Trainer: Peter Vogel (56)
 
 ## Verbunden mit
-- [[Felix Stein]] · [[Florian Thiel]] · [[Jan-Ole Ullrich]] · [[Johannes Stiller]] · [[Lennart Sommer]] · [[Manuel Seidel]] · [[Mathis Scholz]] · [[Michael Wille]] · [[Niklas Wild]] · [[Nikolai Wolf]] · [[Ruben Wittmann]] · [[Simon Zimmermann]] · [[Tarek Urban]] · [[Thore Werner]] · [[Tom Ziegler]] · [[Vincent Winter]]
+- 
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Nesborger HV]]

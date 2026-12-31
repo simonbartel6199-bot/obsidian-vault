@@ -12,13 +12,18 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Turm auf der Landzunge
+Den Turm betreibt technisch das WSA, der Verein die Besuche
 
 ## Stichworte
-- 40 Mitglieder
+- Mitglieder: 40
+- Sitz: Leuchtturm auf der Landzunge (K-02)
+- Christiane Rohde (48), Vorsitzende des Leuchtturmvereins Sandhörn
+- Er bezahlt die Turmwärterin, hält den Kaffeegarten und macht im Sommer Kutterfahrten
+- Hört Levke Ahlfsen einmal auf, vergibt er auch ihre Stelle
+- Im Ort spricht man darüber nur vorsichtig
 
 ## Verbunden mit
-- [[Sandhörn]] · [[Christiane Rohde]]
+- [[Sandhörn]] · [[Christiane Rohde]] · [[Levke Ahlfsen]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Der Leuchtturmverein]]
+- [[Vereinsbuch_der_Lundharde#Leuchtturmverein Sandhörn]]

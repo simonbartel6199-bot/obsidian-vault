@@ -12,14 +12,14 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Gerätehaus im Außendorf
+Mitglieder: 60
 
 ## Stichworte
-- 60 Mitglieder
-- Sie kam über die Kinder dazu und blieb
+- Sitz: Gerätehaus im Außendorf (K-37)
+- Katja Freese (43), Vorsitzende des Feuerwehrvereins Langby — hat zwei Kinder in der Jugendfeuerwehr, kam über sie dazu und blieb.
 
 ## Verbunden mit
 - [[Langby]] · [[Katja Freese]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Feuerwehrverein]]
+- [[Vereinsbuch_der_Lundharde#Feuerwehrverein Langby]]

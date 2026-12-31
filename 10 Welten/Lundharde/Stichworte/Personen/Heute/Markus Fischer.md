@@ -8,6 +8,8 @@ alter: 39
 viertel: []
 organisation: ["[[DRK-Wasserrettung Lundharde]]"]
 rolle: "Standortleiter Nesborg; Standortleiter"
+ort: ["[[Nesborg-Arena]]"]
+ort_art: "Organisation"
 quelle: ["Rettungsdienst_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
