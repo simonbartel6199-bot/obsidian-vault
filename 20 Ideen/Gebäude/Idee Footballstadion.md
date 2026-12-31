@@ -26,8 +26,10 @@ tags: [idee]
 
 „Wir machen den led Schirm bei den Logen jeweils bis zur nächsten Treppe auf der Tribüne breiter“ (Simon, 31.12.2026)
 
+„Perfekt. Jetzt die Fassade. Dafür werden die Umläufe tiefer. Also von der Tribüne ausgesehen. Der Bereich der grau auf dem Boden ist wird ebenfalls zu Umläufen. Die Fassade an sich ist in der oberen Hälfte durchweg aus Glas mit einem mutigen Muster von breiten LED Leisten und unten bisschen Neoklassizistisch, wie in Ohio oder dem Olympiastadion in Berlin. In den Umläufen sind ein Museum, Shops, Fanshops, Restaurants, Bars, Cafés, Imbisse, Toiletten, Sitzgelegenheiten, ein Fitnessstudio, und was noch alles dazu gehört.“ (Simon, 31.12.2026)
+
 ## Stand
-Fest ist, was oben in Simons Worten steht. Mit 67.554 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau und Videowand. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
+Fest ist, was oben in Simons Worten steht. Mit 67.554 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau, Videowand, Fassade und die Umläufe mit ihren Räumen. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
 
 3D-Ansicht: [Footballstadion in 3D](https://claude.ai/artifact/UGogtUW82KsXkbNtv2wdSr) (privat, nur mit Simons Konto). Wer dort auf einen Platz tippt, sitzt darauf.
 
@@ -35,8 +37,10 @@ Fest ist, was oben in Simons Worten steht. Mit 67.554 Plätzen liegt der Entwurf
 
 ![[Footballstadion Schnitt.svg]]
 
+![[Footballstadion Umläufe.svg]]
+
 ## Form *(Entwurf)*
-Von oben ist das Stadion ein genauer Kreis mit 240 m Durchmesser. Innen folgen die Reihen weiter dem langen Feld und reichen bis dicht heran.
+Von oben ist das Stadion ein genauer Kreis. Die Tribüne misst 240 m, mit Umläufen und Fassade sind es 269 m. Innen folgen die Reihen weiter dem langen Feld und reichen bis dicht heran.
 
 **So geht beides zusammen:** Alle Reihen laufen parallel zur Innenkante, und der Kreis schneidet sie außen ab. An den Längsseiten ist zwischen Feld und Kreis mehr Platz als hinter den Endzonen. Dort liegen deshalb mehr Reihen übereinander, und der Rand steigt höher. Von der Seite gesehen schwingt er.
 
@@ -59,19 +63,41 @@ Von oben ist das Stadion ein genauer Kreis mit 240 m Durchmesser. Innen folgen d
 
 **Gerader Rand:** Hinter der einen Endzone füllt der Logenbau die Senke, hinter der anderen die Videowand. Beide haben die Form einer Sichel: unten folgen sie dem Schwung der Tribüne, oben enden sie genau auf der Höhe der Längsseiten. Der Rand liegt damit rundherum 48 m über dem Gelände. Die Werte für die Endzonen in der Tabelle gelten für die Tribüne darunter.
 
+## Fassade *(Entwurf)*
+Sie steht genau am Rand der früheren grauen Fläche und ist mit 48 m so hoch wie der Rand der Tribüne, nicht höher.
+
+- **Untere Hälfte, Stein:** unten Rundbögen zwischen kräftigen Wandpfeilern, darüber ein zweites Geschoss mit schlanken Pfeilern und ein Gesims. Die zwei Pfeilergeschosse greifen das Olympiastadion auf.
+- **Hauptportal:** auf der Logenseite, 16,6 m breit und 19 m hoch, eine Nische mit Halbkuppel und Kassetten. Vorbild ist die Rotunde von Ohio. Die Nische geht nach innen, damit der Kreis von oben rund bleibt.
+- **Obere Hälfte, Glas:** davor laufen drei LED-Leisten, je 3 m hoch, im Zickzack einmal rund um das Stadion. Sie steigen lang und fallen kurz. Grün, Weiß und Gold sind Platzhalter, bis die Vereinsfarben feststehen.
+- **Glasdach:** Zwischen Tribüne und Fassade liegt über dem obersten Umlauf ein Glasdach. Die Tribüne selbst bleibt offen.
+
+## Umläufe *(Entwurf)*
+Alle drei reichen jetzt bis zur Fassade und sind 12,4 m tiefer als vorher. Der obere läuft damit auch hinter den Endzonen durch, dort nur in diesem Ring.
+
+| Umlauf | Räume |
+|---|---|
+| Unterer, ebenerdig | Football-Museum (zwei Geschosse), großer Fanshop, Trikotdruck, Tickets, Fitnessstudio, Sportgeschäft, Restaurant, Brauhaus, Steakhaus, Sportsbar, Cafés, Imbisse, Shops, Barbier, Kinderland, Wickeln und Stillen, Info und Fundbüro, Erste Hilfe, Ordner und Polizei |
+| Mittlerer | Imbisse, Bars, Fanshops, Kiosk, Geldautomaten, Toiletten, Sitzbereiche |
+| Oberer | Panoramarestaurant über dem Hauptportal, Skybars, Cafés, Imbisse, Fanshops, Toiletten, Sitzbereiche am Glas |
+
+- **Anzahl:** 106 Räume und 29 Sitzbereiche an der Fassade, dazu 30 Toilettenblöcke unter der Tribüne.
+- **Toiletten:** 416 für Damen, 267 für Herren und 480 Urinale. Nach der bayerischen Verordnung wären für 67.554 Plätze bei gleicher Verteilung 355, 227 und 412 nötig.
+- **Eingänge:** 8 Tore mit zusammen 213 m Breite, nötig sind 135 m.
+- **Durchgang:** zwischen Treppen und Läden 2,85 m, sonst rund 8 m.
+
 ## Aufgänge *(Entwurf)*
-Der untere Umlauf liegt auf Höhe des Geländes. Zum mittleren sind es 16,7 m, zum oberen 34,4 m. Den oberen gibt es nur an den Längsseiten.
+Der untere Umlauf liegt auf Höhe des Geländes. Zum mittleren sind es 16,7 m, zum oberen 34,4 m.
 
 | Weg | Anzahl | Führt auf |
 |---|---|---|
-| Treppenhäuser, Läufe 2,40 m breit | 36, davon 12 bis ganz oben | mittleren und oberen Umlauf |
+| Treppenhäuser, Läufe 2,40 m breit | 36 | mittleren und oberen Umlauf |
 | Rolltreppen, je drei nebeneinander | 6 Bänke, je in zwei Zügen | mittleren und oberen Umlauf |
-| Aufzugsgruppen mit je zwei Kabinen | 10, davon 4 bis ganz oben | mittleren und oberen Umlauf |
+| Aufzugsgruppen mit je zwei Kabinen | 10 | mittleren und oberen Umlauf |
 | Glasaufzüge mit je zwei Kabinen | 2 | beide Terrassen, einer davon zu den Kommentatoren |
 | Aufzugsgruppen mit je drei Kabinen | 2 | Logenbau |
 | Treppen, 95 cm breit | 5 | Logenbau |
 
-- **Lage:** Jedes Treppenhaus steht zwischen zwei Betonrahmen. Kein Aufgang ragt über die Kante der Umläufe hinaus, von oben bleibt der Kreis rund.
+- **Lage:** Treppenhäuser und Aufzüge stehen zwischen Tribüne und Läden, unter dem Glasdach. Seit die Umläufe tiefer sind, führen alle bis ganz nach oben.
 - **Breite:** Für die 32.488 Plätze über dem mittleren und oberen Umlauf sind nach deutscher Regel 65,0 m Treppenbreite nötig, nach US-Regel 66,0 m. Gebaut sind 86,4 m, Rolltreppen nicht mitgezählt.
 
 ## Logenbau *(Entwurf)*
@@ -121,8 +147,10 @@ Sie sitzen oben an einer Längsseite, genau an der Mittellinie. Der Riegel erset
 - **Regelbuch:** Fließtext und Plan der NFL nennen für die Sperrlinie an den Seiten verschiedene Maße (6 und 9 Fuß hinter dem weißen Rand). Mit 4,7 m reicht der Platz auch beim größeren Maß bis zur Linie, danach bleiben aber nur rund 10 cm.
 - **Kommentatoren:** Ihr Boden liegt gut 1 m tiefer als die Terrasse dahinter. Stufen und ein stufenloser Zugang in den Riegel fehlen noch.
 - **Fluchtwege des Logenbaus:** Die 5 Treppen reichen nur nach der US-Regel für Tribünen im Freien (nötig 2,6 m, gebaut 4,75 m). Für geschlossene Räume wären 9,9 m nötig.
-- **Noch nicht gebaut:** Mannschaftsbänke, Spielertunnel und Zufahrt aufs Feld, Fassade, Flutlicht, Umkleiden, Toiletten, Küchen und alle Räume unter den Rängen.
-- **Statik, Wind auf die Videowand, Laufwege und Grundwasser** sind nicht gerechnet.
+- **Noch nicht gebaut:** Mannschaftsbänke, Spielertunnel und Zufahrt aufs Feld, Flutlicht, Umkleiden, Küchen, Lager, Anlieferung und Haustechnik.
+- **Durchgang an den Treppen:** Die 2,85 m neben den Treppenhäusern sind für volle Umläufe knapp. Ausweichen lässt sich unter der Tribüne, im oberen Umlauf hinter den Endzonen aber nicht. Laufströme sind nicht gerechnet.
+- **Brandschutz und Glas:** Rauchabzug unter dem Glasdach, Fluchtwege aus den einzelnen Räumen und das Gewicht der Fassade sind nicht geprüft.
+- **Statik, Wind auf Videowand und Fassade und Grundwasser** sind nicht gerechnet.
 - **Farben:** Das Grün der Sitze ist ein Platzhalter.
 
 ## Reale Vorbilder
@@ -131,9 +159,13 @@ Nur zur Inspiration, nichts ist nachgebaut.
 - **Lambeau Field:** Eine Schüssel um das ganze Feld; 1995 wurde die offene Nordseite geschlossen.
 - **Ohio Stadium:** Hufeisen mit überhängendem Oberrang. Nach 1998 wurde die Laufbahn entfernt und das Feld abgesenkt, damit die Plätze näher heranrücken.
 - **Beaver Stadium:** 1978 wurden die Ränge in Teile zerlegt und angehoben. Wo vorher die Laufbahn war, kamen rund 16.000 Plätze dazu.
+- **Olympiastadion Berlin:** außen ein zweigeschossiger Pfeilerumgang mit Platten aus Naturstein.
+
+Die Rotunde von Ohio ist laut Quelle nach der Kuppel des Pantheons gestaltet. Die großen Rundbögen dort sind aus dem Gedächtnis angesetzt.
 
 ## Dateien
 - `Footballstadion Modell/stadion.py` ist die Quelle. Ohne Zusatz baut es Modell, Pläne und 3D-Ansicht, mit `--pruefen` rechnet es Plätze, Abstände und Sicht nach.
+- `Footballstadion Modell/umlaeufe.py` enthält Fassade, Umläufe und Raumliste und wird von `stadion.py` aufgerufen.
 - `Footballstadion Modell/Footballstadion.glb` ist das 3D-Modell der Tribünen ohne Sitze.
 
 ## Quellen
@@ -143,6 +175,8 @@ Nur zur Inspiration, nichts ist nachgebaut.
 - [FIFA Stadium Guidelines, Sitz- und Stehplätze](https://publications.fifa.com/fr/football-stadiums-guidelines/technical-guideline/stadium-guidelines/seating-and-standing-areas): Sitzbreite 50 cm, Reihentiefe 80 cm, rund 28 Sitze zwischen zwei Treppen
 - [Coliseum (USC)](https://usctrojans.com/sports/2017/8/15/coliseum-overview), [Lambeau Field](https://en.wikipedia.org/wiki/Lambeau_Field), [Ohio Stadium](https://en.wikipedia.org/wiki/Ohio_Stadium), [Beaver Stadium](https://en.wikipedia.org/wiki/Beaver_Stadium)
 - [Bayerische Versammlungsstättenverordnung, § 7](https://www.gesetze-bayern.de/Content/Document/BayVStaettV-7): 1,20 m Breite je 600 Personen im Freien und in Sportstadien
+- [Bayerische Versammlungsstättenverordnung, § 12](https://www.gesetze-bayern.de/Content/Document/BayVStaettV-12?view=Print): Toiletten je 100 Besucher
+- [Olympiastadion (Bezirksamt Charlottenburg-Wilmersdorf)](https://www.berlin.de/ba-charlottenburg-wilmersdorf/ueber-den-bezirk/bauwerke/sportanlagen/stadien-und-sportplaetze/artikel.154614.php): Pfeilerumgang und Naturstein
 - [US-Baurecht, Fassung Massachusetts, 1028.6](https://regulations.justia.com/states/massachusetts/780-cmr/chapter-10/section-1028/subsection-1028-6): 2 mm Treppenbreite je Person im Freien. Die Werte für geschlossene Räume (7,6 mm) und für Treppen außerhalb der Ränge (Stufe höchstens 17,8 cm) sind aus dem Gedächtnis angesetzt.
 - [Videowände in Jacksonville](https://www.sportsvideo.org/2014/07/22/jacksonville-jaguars-to-unveil-worlds-largest-hd-video-displays-from-daktronics/): 60 × 362 Fuß je Wand
 - [US-Norm ADA, Abschnitt 221.2.1.1](https://www.corada.com/documents/2010ADAStandards/221-2-1-1): 36 Rollstuhlplätze plus einer je 200 Plätze über 5.000, hier also 349
@@ -150,4 +184,3 @@ Nur zur Inspiration, nichts ist nachgebaut.
 ## Offene Fragen
 - Wie heißt das Stadion, und in welcher Stadt oder Welt steht es?
 - Welche Mannschaft spielt dort, und welche Farben hat sie?
-- Wie soll es außen aussehen?
