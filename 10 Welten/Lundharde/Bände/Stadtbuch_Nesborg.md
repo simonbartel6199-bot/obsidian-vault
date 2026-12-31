@@ -7,7 +7,7 @@ dokumentart: kanon
 
 **Die Bischofsstadt im Lundsee, die mit Salz reich wurde und heute von ihren Kurgästen lebt.**
 
-**Zweck:** der Band über Nesborg. Die Gebäude stehen im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], der Dom im [[Dom_St_Petri|Häuserbuch Dom St. Petri]], die Zahlen zu Einwohnern, Mieten und Betrieben in der [[Gesellschaftsstruktur_Nesborg|Gesellschaftsstruktur Nesborg]], die Leute im [[Buch_der_Menschen_Nesborg|Buch der Menschen Nesborg]], ihre Treffpunkte im [[Buch_vom_Leben_in_Nesborg|Buch vom Leben in Nesborg]], ihre Verbindungen im [[Beziehungsnetz_Nesborg|Beziehungsnetz Nesborg]], die Wehr im [[Feuerwehrbuch_Nesborg|Feuerwehrbuch Nesborg]], die Vereine im [[Vereinsbuch_der_Lundharde|Vereinsbuch]], die Termine im [[Jahrbuch_Nesborg|Jahrbuch Nesborg]], Rat und Verwaltung im [[Politisches_Netz_der_Lundharde|Politischen Netz]].
+**Zweck:** der Band über Nesborg. Die Gebäude stehen im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], der Dom im [[Dom_St_Petri|Bauwerksbuch Dom St. Petri]], die Zahlen zu Einwohnern, Mieten und Betrieben in der [[Gesellschaftsstruktur_Nesborg|Gesellschaftsstruktur Nesborg]], die Leute im [[Buch_der_Menschen_Nesborg|Buch der Menschen Nesborg]], ihre Treffpunkte im [[Buch_vom_Leben_in_Nesborg|Buch vom Leben in Nesborg]], ihre Verbindungen im [[Beziehungsnetz_Nesborg|Beziehungsnetz Nesborg]], die Wehr im [[Feuerwehrbuch_Nesborg|Feuerwehrbuch Nesborg]], die Vereine im [[Vereinsbuch_der_Lundharde|Vereinsbuch]], die Termine im [[Jahrbuch_Nesborg|Jahrbuch Nesborg]], Rat und Verwaltung im [[Politisches_Netz_der_Lundharde|Politischen Netz]].
 
 Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Nesborg.svg|Gesamtkarte, Ausschnitt Nesborg]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Nesborg_Stadtplan.svg|Nesborg Stadtplan]] · Wappen: [[10 Welten/Lundharde/Plaene/Wappen/Nesborg_Wappen.svg|Nesborg Wappen]]
 
@@ -220,7 +220,7 @@ Der Domplatz (N-02) liegt vor der weißen Westfassade, achtzig Meter tief. 1683 
 
 ### Der Dom St. Petri
 
-Der Dom (N-01) ist 118 Meter lang, hat drei Türme und über der Vierung eine Kuppel mit Kupferdach. Die Westfassade ist aus weißem Kalkstein, alles andere aus Backstein. Südlich schließt der Kreuzgang mit dem Kräutergarten an (N-03), östlich der Domhof (N-04). Es ist der aufwendigste Bau des Kreises. Im [[Dom_St_Petri|Häuserbuch]] steht er Raum für Raum.
+Der Dom (N-01) ist 118 Meter lang, hat drei Türme und über der Vierung eine Kuppel mit Kupferdach. Die Westfassade ist aus weißem Kalkstein, alles andere aus Backstein. Südlich schließt der Kreuzgang mit dem Kräutergarten an (N-03), östlich der Domhof (N-04). Es ist der aufwendigste Bau des Kreises. Im [[Dom_St_Petri|Bauwerksbuch]] steht er Raum für Raum.
 
 ### Die drei Pfarrkirchen
 
@@ -789,3 +789,4 @@ Manuela Albrecht spricht im Rathaus auch für die auswärtigen Mitglieder des Ku
 ### Was die anderen übelnehmen
 
 Wittrock ist mit der Dominoliste nachsichtiger als mit den übrigen Fraktionen, weil von dort nie Widerstand kommt. Bemerkt haben es alle drei.
+erkt haben es alle drei.
