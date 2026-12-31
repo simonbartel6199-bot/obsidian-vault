@@ -114,7 +114,7 @@ FARBEN = {
     "eisen": (.09, .10, .11), "fenster_an": (1.0, .83, .55), "fenster_aus": (.17, .22, .27), "laden": (.98, .88, .70), "tor": (.23, .14, .09),
     "platte_a": (.72, .13, .10), "platte_b": (.84, .24, .11), "platte_c": (.90, .43, .14), "platte_d": (.55, .09, .09), "licht": (1.0, .95, .84), "boden": (.70, .62, .52), "bild": (.04, .06, .10), "moebel": (.32, .22, .15),
     "asphalt": (.24, .25, .27), "gehweg": (.67, .65, .61), "pflaster": (.60, .56, .50), "markierung": (.92, .92, .88), "stamm": (.31, .23, .17), "laub": (.27, .43, .19), "laub_b": (.34, .49, .22), "ufer": (.35, .46, .27), "fern": (.63, .67, .69), "fern_b": (.57, .62, .65),
-    "kiosk": (.24, .31, .30), "bande": (.12, .22, .35), "netz": (.95, .95, .95, .28), "boot": (.93, .92, .88), "boot_b": (.44, .20, .15), "auto_a": (.16, .20, .28), "auto_b": (.55, .57, .58), "auto_c": (.45, .12, .12), "bank": (.15, .28, .42), "led": (.95, .30, .22), "profil": (.16, .18, .21), "schirm": (.93, .90, .84), "ware": (.72, .20, .16), "ware_b": (.22, .36, .48),
+    "kiosk": (.24, .31, .30), "bande": (.12, .22, .35), "netz": (.95, .95, .95, .28), "boot": (.93, .92, .88), "boot_b": (.44, .20, .15), "auto_a": (.16, .20, .28), "auto_b": (.55, .57, .58), "auto_c": (.45, .12, .12), "bank": (.15, .28, .42), "led": (.95, .30, .22), "profil": (.16, .18, .21), "membran": (.94, .94, .91), "dachstahl": (.86, .88, .90), "dachled": (.95, .30, .22), "schirm": (.93, .90, .84), "ware": (.72, .20, .16), "ware_b": (.22, .36, .48),
 }
 TEILE, MODULE, KNOTEN = {}, {}, []       # feste Teile; wiederholte Bauteile; deren Standorte
 MENSCHEN, SITZE, STEHER, ROLLIS, PRESSEPLATZ = [], {}, {}, {}, []
@@ -325,8 +325,8 @@ def tribuene(s):
         quader(bet, s, A, B, h - .25, h, y - .55, y + .12); platte(gl, s, A, B, h - .1, y + .12, h - .1, y + 1.1); quader(sta, s, A, B, h - .14, h - .06, y + 1.08, y + 1.14)
     H, ende = letzter["H"], letzter["d"] + len(letzter["H"]) * letzter["tief"]; ok = H[-1]
     [platte(dk, s, a, b, 4.4, STRASSE, 4.4, RAENGE[s][0]["H"][5]) for a, b in abzug(A, B, [(-TUNNEL[0], TUNNEL[0])] if s == "Straße" else [])]; quader(bet, s, A, B, HI - .25, HI, ok - .6, ok + 1.15); platte(st, s, A, B, ende, ok, HI - .2, ok)
-    # Rahmen aus Beton; die hinterste Stütze reicht über den Rang hinaus und nimmt später das Dach auf
-    kopf = ok + (1.9 if not steht(s) else OBERKANTE - ok + 1.9) if s != "Straße" else STRASSE + sum(STOCKWERKE) + MANSARDE + .1
+    # Rahmen aus Beton; die hinterste Stütze reicht über den Rang hinaus und trägt das Dach
+    kopf = {"Straße": DACHKOPF[0] + 1.5, "Wasser": DACHKOPF[1] - .1}.get(s, DACHKOPF[0] - .1)
     n = round((B - A) / 7.5); stuetzen = ((9.0, HU[11] - .3), (17.2, UM[2] - .3), (24.0, HO[13] - .4)) if not steht(s) else ((9.0, HW[11] - .5), (17.2, UM[2] - .3), (24.0, HW[30] - .5))
     if s == "Wasser": stuetzen = ((9.0, HU[11] - .3), (16.35, LOGE_Y - .3), (27.2, HOW[7] - .4))
     for i in range(n + 1):
@@ -343,6 +343,7 @@ def tribuene(s):
 
 
 DACHPUNKTE = []
+DACHKOPF = (STRASSE + sum(STOCKWERKE) + MANSARDE - 1.4, OBERKANTE_WASSER + 2)     # Oberkante der hintersten Stützen; am Wasser höher
 
 
 def treppenloch(s):
@@ -1170,6 +1171,74 @@ def stadt():
 
 
 # ---------------------------------------------------------------- Ausgabe
+# ---------------------------------------------------------------- Dach
+# Wellen in Längsrichtung der Tribünen: vier Linien hintereinander, jede schwingt gegen ihre Nachbarn (Hochpunkt neben Tiefpunkt).
+DACH = dict(linien=3, rand=.4, hinten=(29.7, 1.6), vorn=(31.4, 2.1), wasser=2.9, binder=(.6, 2.6), auflager=23.0)   # Felder zwischen den Linien; Überstand vorn; Mittelhöhe und Ausschlag; Aufschlag am Wasser; Binderhöhe vorn und hinten; vordere Strebe
+DACHNETZ = (12, 24)           # Punkte je Welle und in der Tiefe
+DACHTEILE = []                # je Dachteil: Funktion (Welle, Tiefe) -> x, z; Wellen; Tiefe; Stelle im Bogen
+
+
+def dachteile():
+    B = math.pi / 2; q = -DACH["rand"]
+    def lang(t):          # Straße, runde Ecke und Westkurve in einem Zug; t zählt Wellen
+        if t <= 6: return lambda d: P("Straße", LX - t * 2 * LX / 6, d)
+        if t <= 8: return lambda d: eckpunkt((t - 6) / 2 * B, d)
+        return lambda d: P("West", LZ - (t - 8) * (LZ + VZ) / 4, d)
+    DACHTEILE[:] = [("Straße, runde Ecke und Westkurve", lambda t, d: lang(t)(d), 12, q, HINTEN, 0, lambda t: math.sin((t - 6) * B) ** 2 if 6 < t < 8 else 0),
+                    ("Ost", lambda t, d: P("Ost", -VZ + t * (LZ + VZ) / 4, d), 4, q, HINTEN, 0, lambda t: 0),
+                    ("Wasser", lambda t, d: P("Wasser", -VX + t * 2 * VX / 7, d), 7, q, HINTEN_WASSER, DACH["wasser"], lambda t: 0)]
+
+
+def dachmitte(teil_, t, d):
+    """Mittlere Höhe und Ausschlag; im Bogen wird der Ausschlag vorn kleiner, weil die Wellen dort enger liegen."""
+    _, _, _, d0, d1, auf, bogen = teil_; v = (d - d0) / (d1 - d0); (h, hs), (y, ys) = DACH["hinten"], DACH["vorn"]
+    return y + (h - y) * v + auf, (ys + (hs - ys) * v) * (1 - .6 * bogen(t) * (1 - v) ** 2)
+
+
+def dachhoehe(teil_, t, d):
+    m, a = dachmitte(teil_, t, d); v = (d - teil_[3]) / (teil_[4] - teil_[3]); return m + a * math.cos(2 * math.pi * t) * math.cos(math.pi * DACH["linien"] * v)
+
+
+def untergurt(teil_, t, d):
+    m, a = dachmitte(teil_, t, d); v = (d - teil_[3]) / (teil_[4] - teil_[3]); b, c = DACH["binder"]; return m - a - (b + (c - b) * min(1, v * 1.35))
+
+
+def dach():
+    dachteile(); haut, st, led = teil("Dach", "membran"), teil("Dach", "dachstahl"), teil("Dach", "dachled"); N, M = DACHNETZ
+    for T in DACHTEILE:
+        _, ort, w, d0, d1, _, _ = T; tief = lambda v: d0 + (d1 - d0) * v
+        def p(t, d, y=0): x, z = ort(t, d); return x, dachhoehe(T, t, d) + y, z
+        def g(t, d): x, z = ort(t, d); return x, untergurt(T, t, d), z
+        o, f = haut; n = len(o); o += [p(i / N, tief(j / M)) for i in range(w * N + 1) for j in range(M + 1)]
+        f += [q for i in range(w * N) for j in range(M) for a in (n + i * (M + 1) + j,) for q in ((a, a + M + 2, a + 1), (a, a + M + 1, a + M + 2))]
+        for j, s in ((0, .34), (M, .34)): [stab(st, p(i / N, tief(j / M), -.12), p((i + 1) / N, tief(j / M), -.12), s) for i in range(w * N)]
+        [stab(led, p(i / N, d0 - .16, -.1), p((i + 1) / N, d0 - .16, -.1), .16) for i in range(w * N)]
+        for k in range(1, DACH["linien"]): [stab(st, p(i / N, tief(k / DACH["linien"]), -.16), p((i + 1) / N, tief(k / DACH["linien"]), -.16), .2) for i in range(w * N)]
+        for k in range(2 * w + 1):       # Binder an jedem Hoch- und Tiefpunkt
+            t = min(max(k / 2, .012), w - .012); q = [tief(j / 12) for j in range(13)]
+            for a, b in zip(q, q[1:]): stab(st, p(t, a, -.36), p(t, b, -.36), .26)
+            u = [q[0]] + q[2::2]; s = [p(t, q[0], -.4)] + [g(t, d) for d in u[1:]]
+            for a, b in zip(s, s[1:]): stab(st, a, b, .3)
+            for i, d in enumerate(u[1:]):
+                stab(st, s[i + 1], p(t, d, -.2), .13)
+                if i + 2 < len(s): stab(st, p(t, q[2 * i + 3], -.2), s[i + 1], .13); stab(st, p(t, q[2 * i + 3], -.2), s[i + 2], .13)
+            x, z = ort(t, d1 - .6); fuss = (x, DACHKOPF[0] if T[0] != "Wasser" else DACHKOPF[1], z)
+            stab(st, fuss, g(t, d1 - .6), .5); stab(st, fuss, g(t, DACH["auflager"] + d1 - HINTEN), .42)
+        [stab(st, *((x, DACHKOPF[0] if T[0] != "Wasser" else DACHKOPF[1], z) for x, z in (ort(i / N, d1 - .6), ort((i + 1) / N, d1 - .6))), .42) for i in range(w * N)]
+
+
+def dach_bei(x, z):
+    """Dachhöhe und Untergurt über einem Punkt, sonst None."""
+    def s(T, t, d): return (dachhoehe(T, t, d), untergurt(T, t, d)) if T[3] <= d <= T[4] else None
+    A, O, W = DACHTEILE
+    if -VX <= x <= VX and z <= -VZ + DACH["rand"]: return s(W, (x + VX) / (2 * VX) * 7, -z - VZ)
+    if -LX <= x <= LX and z > 0: return s(A, (LX - x) / (2 * LX) * 6, z - VZ)
+    if x < -LX and z > LZ:
+        w = math.atan2(-(x - EM[0]), z - EM[1]); d = math.hypot(x - EM[0], z - EM[1]) - (RAND[0] + (RAND[1] - RAND[0]) * w * 2 / math.pi); return s(A, 6 + 2 * w / (math.pi / 2), d)
+    if x < 0 and -VZ <= z <= LZ and x <= -VX + 1: return s(A, 8 + (LZ - z) / (LZ + VZ) * 4, -x - VX)
+    if x > 0 and -VZ <= z <= LZ and x >= VX - 1: return s(O, (z + VZ) / (LZ + VZ) * 4, x - VX)
+
+
 def glb():
     bin_, views, accs, meshes, nodes, mats, nr = bytearray(), [], [], [], [], [], {}
     def prim(farbe, p, d):
@@ -1198,7 +1267,7 @@ def pack(l):
 
 
 def daten():
-    return dict(breite=FLUSS, strasse=STRASSE, wasser=WASSER, kai=KAI, front=FRONT, umlauf=UMLAUF, stock=TURM_BODEN, sitze=[pack(v) for k, v in SITZE.items() if k[1] in (0, 1)], gast=pack(SITZE[("Ost", "gast")]), vip=pack(SITZE[("Wasser", "vip")]), presse=pack(PRESSEPLATZ), park=pack(PARKGAESTE), bande=[[round(v, 3) for v in p] for p in BANDENWEG], bandenhoehe=BANDE[2], leinwand=LEINWAND, anzeigen=ANZEIGEN, steher=[pack(v) for v in STEHER.values() if v], rolli=[pack(v) for v in ROLLIS.values() if v], menschen=pack(MENSCHEN), bild=dict(a=ecke(-TURM_BILD[2] / 2, TURM[1] - .8), b=ecke(TURM_BILD[2] / 2, TURM[1] - .8), y=BILD_Y), schilder=SCHILDER, blick=[ecke(.8, TURM[1] + 1.0), ecke(3, TURM[2] - 1.2)], steh=UMLAEUFE["West"])
+    return dict(breite=FLUSS, strasse=STRASSE, wasser=WASSER, kai=KAI, front=FRONT, umlauf=UMLAUF, stock=TURM_BODEN, sitze=[pack(v) for k, v in SITZE.items() if k[1] in (0, 1)], gast=pack(SITZE[("Ost", "gast")]), vip=pack(SITZE[("Wasser", "vip")]), presse=pack(PRESSEPLATZ), park=pack(PARKGAESTE), bande=[[round(v, 3) for v in p] for p in BANDENWEG], bandenhoehe=BANDE[2], leinwand=LEINWAND, dachnetz=[T[2] * DACHNETZ[0] + 1 for T in DACHTEILE], dachtiefe=[DACHNETZ[1] + 1] + [round(T[4] - T[3], 2) for T in DACHTEILE], anzeigen=ANZEIGEN, steher=[pack(v) for v in STEHER.values() if v], rolli=[pack(v) for v in ROLLIS.values() if v], menschen=pack(MENSCHEN), bild=dict(a=ecke(-TURM_BILD[2] / 2, TURM[1] - .8), b=ecke(TURM_BILD[2] / 2, TURM[1] - .8), y=BILD_Y), schilder=SCHILDER, blick=[ecke(.8, TURM[1] + 1.0), ecke(3, TURM[2] - 1.2)], steh=UMLAEUFE["West"])
 
 
 def zahlen():
@@ -1246,6 +1315,25 @@ def turmblick():
     return o
 
 
+def dachpruefung():
+    """Kopfhöhe unter den Bindern, Blick zu den Videowänden aus den letzten Reihen, Blick aus den Türmen am Dach vorbei, Sicht von der Straße."""
+    o = {"Höhen": {T[0]: tuple(round(f(dachhoehe(T, i / 24, T[3] + (T[4] - T[3]) * j / 48) for i in range(24 * T[2] + 1) for j in range(49)), 1) for f in (min, max)) for T in DACHTEILE}}
+    reihen = {s: [(P(s, TRIB[s][0] + (TRIB[s][1] - TRIB[s][0]) * (k + .5) / 80, q["d"] + i * q["tief"]), h) for q in RAENGE[s] for i, h in enumerate(q["H"]) for k in range(80)] for s in TRIB}
+    reihen["Ecke"] = [(eckpunkt(w / 20, i * ECKRANG[3]), ECKRANG[1] + i * ECKRANG[2]) for w in range(1, 31) for i in range(ECKRANG[0])]
+    o["Untergurt über der Stufe, mindestens"] = {s: round(min(dach_bei(*p)[1] - h for p, h in v), 2) for s, v in reihen.items()}
+    def frei(a, b, i):      # i = 1: unter dem Untergurt bleiben; i = 0: die Dachhaut nicht durchstoßen
+        alt = None
+        for t in range(1, 160):
+            x, y, z = (a[k] + (b[k] - a[k]) * t / 160 for k in range(3)); q = dach_bei(x, z); neu = q and y > q[i]
+            if i and neu or alt is not None and q and neu != alt: return False
+            alt = neu
+        return True
+    wand = [(*ecke(0, TURM[1] - .8, sx), y) for sx in (1, -1) for y in BILD_Y]
+    o["letzte Reihe, beide Videowände ganz frei"] = {s: f"{sum(all(frei((x, h + 1.2, z), (a, y, b), 1) for a, b, y in wand) for (x, z), h in v[-(30 if s == 'Ecke' else 80):])} von {30 if s == 'Ecke' else 80}" for s, v in reihen.items() if s != "Ecke"}
+    o["Feld aus den Türmen, ohne vom Dach verdeckt zu sein, in %"] = {y: [round(100 * sum(frei((x, y + 1.6, z), (-LX + FELD[0] * i / 21, 0, -LZ + FELD[1] * j / 14), 0) for i in range(22) for j in range(15)) / 330) for x, z in (ecke(w, TURM[1] + .5) for w in (-6, 0, 6))] for y in TURM_BODEN}
+    T = DACHTEILE[0]; o["Wellenberge an der Straße über der Sichtgrenze, höchstens m"] = round(max(dachhoehe(T, i / 24, d) for i in range(145) for d in (HINTEN,)) - strassenblick(), 1); return o
+
+
 def strassenblick():
     """Höchster Punkt (y), der über der Hinterkante der Straßentribüne liegen darf, ohne von der anderen Straßenseite sichtbar zu sein."""
     ay, az = STRASSE + 1.7, FRONT + STRASSE_BREITE - .5; fy, fz = STRASSE + sum(STOCKWERKE) + MANSARDE - 1, FRONT - 1.9; f2 = (STRASSE + sum(STOCKWERKE) + MANSARDE, FRONT - HAUS_TIEFE / 2)
@@ -1265,9 +1353,20 @@ def pruefen():
     m = WESTKURVE[4]; k = (m[0] + MUNDLOCH[1] + m[1]) // 2 - 1; print("Westkurve, Personen je Treppe zum unteren und oberen Zugang:", round(z["steh"] / GAENGE["West"] * k / len(HW)), round(z["steh"] / GAENGE["West"] * (1 - k / len(HW))), "(fasst 1200)")
     print("Westkurve: Neigung", round(math.degrees(math.atan(WESTKURVE[2] / WESTKURVE[3])), 1), "Grad, je Block zwischen zwei Treppen höchstens", max(sum(2 * int((b - a) * 2) for a, b in [freie("West", 0, i)[k]]) for i in (0,) for k in range(GAENGE["West"] + 1)) * len(HW), "Personen"); print("Videowand", TURM_BILD[2], "x", round(BILD_Y[1] - BILD_Y[0], 1), "m, Mitte bei y =", round(sum(BILD_Y) / 2, 1), "| Turm", TURM[0], "x", TURM[2] - TURM[1], "m, Oberkante über der Straße", [round(v - STRASSE, 1) for v in TURM_DACH]); print("Blick aus dem Turm, % des Feldes je Geschoss (drei Standorte):", turmblick()); print("Von der Straße unsichtbar bis y =", strassenblick(), "| Tribüne", round(OBERKANTE + 2, 1), "| Hausfirst", STRASSE + sum(STOCKWERKE) + MANSARDE)
     print("Maße gesamt:", 2 * (VX + HINTEN), "x", FRONT - KAI, "Dachpunkte", len(DACHPUNKTE))
+    for k, v in dachpruefung().items(): print("Dach,", k + ":", v)
 
 
 # ---------------------------------------------------------------- Pläne
+def dachschnitt(L, T, t, ort):
+    """Dachhaut am Binder t, dazu gestrichelt der nächste Binder, an dem jede Linie andersherum steht."""
+    q = [T[3] + (T[4] - T[3]) * j / 24 for j in range(25)]; k = T[4] - .6; y = DACHKOPF[T[0] == "Wasser"]; u = [q[0]] + q[4::4]
+    L([(ort(d), dachhoehe(T, t + .5, d)) for d in q], c="#e0402c", w=.18, x='stroke-dasharray=".8 .5"')
+    L([(ort(q[0]), dachhoehe(T, t, q[0]) - .4)] + [(ort(d), untergurt(T, t, d)) for d in u[1:]], c="#777", w=.25)
+    for a, d in zip(u, u[1:]): L([(ort((a + d) / 2), dachhoehe(T, t, (a + d) / 2)), (ort(d), untergurt(T, t, d)), (ort(d), dachhoehe(T, t, d))], c="#777", w=.12)
+    for d in (k, k - 6.2): L([(ort(k), y), (ort(d), untergurt(T, t, d))], c="#555", w=.4)
+    L([(ort(d), dachhoehe(T, t, d)) for d in q], c="#e0402c", w=.45)
+
+
 def svg_schnitt():
     z0, z1 = KAI - 22, FRONT + STRASSE_BREITE + 12; o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{z0} -46 {z1 - z0} 56" font-family="Helvetica,Arial,sans-serif">', f'<title>Querschnitt durch das Stadion, 1 Einheit = 1 m</title><rect x="{z0}" y="-46" width="{z1 - z0}" height="56" fill="#eef3f6"/>']
     L = lambda p, f="none", c="#222", w=.15, x="": o.append(f'<polyline points="{" ".join(f"{a:.2f},{-b:.2f}" for a, b in p)}" fill="{f}" stroke="{c}" stroke-width="{w}" {x}/>')
@@ -1275,6 +1374,7 @@ def svg_schnitt():
     L([(z0, WASSER), (KAI - .5, WASSER), (KAI - .5, -10), (z0, -10)], "#8fbdd0", "none"); S = STRASSE
     L([(KAI - .5, -10), (KAI - .5, S), (-VZ - 2.4, S), (-VZ - 2.4, 0), (VZ + 2.4, 0), (VZ + 2.4, S), (z1, S), (z1, -10)], "#cdbd9f", "#7d6d50"); L([(-LZ, 0), (LZ, 0)], c="#3f8a2c", w=.7)
     q = [(ecke(w, n)[1], turm_dach(n)) for w, n in turm_form()]; a, b = min(q), max(q); L([(b[0], S), b, a, (a[0], S), (b[0], S)], "#4f8fa3", "#17475a", .2, 'fill-opacity=".22" stroke-dasharray="1 .7"')
+    for D_, t, s in ((DACHTEILE[0], 3, 1), (DACHTEILE[2], 3.5, -1)): dachschnitt(L, D_, t, lambda d: s * (VZ + d))
     for y in TURM_BODEN: L([(a[0], y), (b[0], y)], c="#17475a", w=.1, x='stroke-dasharray="1 .7"')
     v = [ecke(w, TURM[1])[1] for w in (-7.25, 7.25)]; L([(v[0], BILD_Y[0]), (v[1], BILD_Y[0]), (v[1], BILD_Y[1]), (v[0], BILD_Y[1]), (v[0], BILD_Y[0])], "#222", "#222", .1, 'fill-opacity=".55"')
     for s in (-1, 1):
@@ -1302,7 +1402,7 @@ def svg_schnitt():
     for y in UMLAUF[1:]: L([(VZ + HINTEN, y - .15), (VZ + HINTEN + GALERIE, y - .15)], c="#555", w=.35)
     a = FRONT + STRASSE_BREITE; b = a + HAUS_TIEFE; L([(a, S), (a, h), (a - .9, h), (a - .3, h + .2), (a + 1.9, y1), ((a + b) / 2, y1 + 1), (b - 1.9, y1), (b, h + .2), (b, S)], "#dccbaa", "#6b5a3a"); y = S
     for g in STOCKWERKE: y += g; L([(a, y), (b, y)], c="#6b5a3a", w=.12)
-    y = strassenblick(); az = FRONT + STRASSE_BREITE - .5; L([(az, S + 1.7), (VZ + HINTEN, y)], c="#b3261e", w=.14, x='stroke-dasharray=".8 .6"'); o.append(f'<circle cx="{az}" cy="{-(S + 1.7)}" r=".35" fill="#b3261e"/>'); T(VZ + HINTEN - 1, y + .8, "Darunter bleibt alles von der Straße aus unsichtbar, auch ein Dach", "end", 1.7, "#b3261e")
+    y = strassenblick(); az = FRONT + STRASSE_BREITE - .5; L([(az, S + 1.7), (VZ + HINTEN, y)], c="#b3261e", w=.14, x='stroke-dasharray=".8 .6"'); o.append(f'<circle cx="{az}" cy="{-(S + 1.7)}" r=".35" fill="#b3261e"/>'); T(VZ + HINTEN + 3, y + 3.4, "Blick von der Straße: Nur die", "start", 1.6, "#b3261e"); T(VZ + HINTEN + 3, y + 1.4, "Wellenberge ragen darüber", "start", 1.6, "#b3261e"); T(0, 33, "Dach: durchgezogen am Binder, gestrichelt am nächsten", c="#e0402c", g=1.7)
     T(0, 1.2, "Spielfeld, 1,5 m unter der Straße"); T(FRONT - 3.2, 4, "Halle", g=1.6); T(FRONT + STRASSE_BREITE / 2, 3, "Straße"); T(z0 + 10, -4.5, "Wasser", c="#17475a"); T(-38, 42.4, "Turm mit Videowand (dahinter)", c="#17475a"); T(KAI + 4.5, 3.4, "Ufer", g=1.6); T(-VZ - 27, 3.6, "Bar, Shop", g=1.4, c="#17475a"); T(za + 3.2, 9.6, "Restau-", g=1.3, c="#17475a"); T(za + 3.2, 8.3, "rant", g=1.3, c="#17475a"); T(-VZ - HINTEN_WASSER - 1, 14.2, "Terrasse", "end", 1.4, "#17475a"); T(-38, 13.4, "VIP-Logen", "start", c="#6b4c10"); L([(-38.4, 14), (-VZ - g - 1, 14.2)], c="#6b4c10", w=.12); T(-38, 9, "Wassertribüne", "start"); T(38, 9, "Straßentribüne", "end"); T(VZ + 13, 21.2, "Presse", "end", c="#1c5f86"); T(VZ - 3.5, 3.4, "Spielertunnel", "end", 1.7, "#a3271d")
     L([(z0 + 3, -8.4), (z0 + 23, -8.4)], w=.3); T(z0 + 13, -7.6, "20 m", g=1.6); return "\n".join(o + ["</svg>"])
 
@@ -1356,7 +1456,7 @@ def svg_grundriss():
 
 
 def svg_kurve():
-    x0, x1 = -VX - HINTEN - 6, -LX + 14; o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x0} -27 {x1 - x0} 32" font-family="Helvetica,Arial,sans-serif"><title>Schnitt durch die Westkurve, 1 Einheit = 1 m</title><rect x="{x0}" y="-27" width="{x1 - x0}" height="32" fill="#eef3f6"/>']; S = STRASSE; UM = UMLAEUFE["West"]
+    x0, x1 = -VX - HINTEN - 6, -LX + 14; o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x0} -36 {x1 - x0} 41" font-family="Helvetica,Arial,sans-serif"><title>Schnitt durch die Westkurve, 1 Einheit = 1 m</title><rect x="{x0}" y="-36" width="{x1 - x0}" height="41" fill="#eef3f6"/>']; S = STRASSE; UM = UMLAEUFE["West"]
     L = lambda p, f="none", c="#222", w=.12: o.append(f'<polyline points="{" ".join(f"{a:.2f},{-b:.2f}" for a, b in p)}" fill="{f}" stroke="{c}" stroke-width="{w}"/>')
     T = lambda x, y, t, g=1.3, a="middle": o.append(f'<text x="{x:.1f}" y="{-y:.1f}" font-size="{g}" text-anchor="{a}">{t}</text>')
     L([(x0, -5), (x0, S), (-VX - 2.4, S), (-VX - 2.4, 0), (x1, 0), (x1, -5)], "#cdbd9f", "#7d6d50"); L([(-LX, 0), (x1, 0)], c="#3f8a2c", w=.5); p = [(-VX, 0)]
@@ -1366,13 +1466,14 @@ def svg_kurve():
         if i and i % 2 == 0: L([(a, y), (a, y + 1.1)], c="#333", w=.1)
     e = -VX - len(HW) * WESTKURVE[3]; L(p + [(-VX - HINTEN, HW[-1]), (-VX - HINTEN, HW[-1] - .7), (e, HW[-1] - .9), (-VX - 1.5, 0)], "#d79a3c", "#5a3d10")
     for y, m in zip(UM[1:], WESTKURVE[4]): L([(-VX - (m + 1) * WESTKURVE[3], y - .15), (-VX - HINTEN, y - .15)], c="#555", w=.3)
-    L([(-VX - HINTEN + .5, S), (-VX - HINTEN + .5, OBERKANTE + 2)], c="#555", w=.6); [L([(-VX - d, S), (-VX - d, y)], c="#777", w=.4) for d, y in ((9, HW[11] - .9), (17.2, UM[2] - .3), (24, HW[30] - .9))]
+    L([(-VX - HINTEN + .5, S), (-VX - HINTEN + .6, DACHKOPF[0])], c="#555", w=.6); [L([(-VX - d, S), (-VX - d, y)], c="#777", w=.4) for d, y in ((9, HW[11] - .9), (17.2, UM[2] - .3), (24, HW[30] - .9))]
+    dachschnitt(lambda p, f="none", c="#222", w=.12, x="": o.append(f'<polyline points="{" ".join(f"{a:.2f},{-b:.2f}" for a, b in p)}" fill="{f}" stroke="{c}" stroke-width="{w}" {x}/>'), DACHTEILE[0], 10, lambda d: -VX - d)
     T(-VX + 3, 15, "Westkurve: ein Rang,", a="start"); T(-VX + 3, 13.2, f"{WESTKURVE[0] * 2} Stehstufen, {math.degrees(math.atan(WESTKURVE[2] / WESTKURVE[3])):.0f}° steil".replace(".", ","), a="start"); T(-LX + 6, .5, "Spielfeld", 1.1); L([(x1 - 13, -3.4), (x1 - 3, -3.4)], w=.25); T(x1 - 8, -3, "10 m", 1); return "\n".join(o + ["</svg>"])
 
 
 if __name__ == "__main__":
     for s in TRIB: tribuene(s)
-    eckrang(); logen(); gaestezaun(); pressetribuene(); tunnel(); spielfeld(); verbindungen(1); verbindungen(-1); turm(1); turm(-1); turmfuss(1); turmfuss(-1); bauteile(); stadt(); wasserfront()
+    eckrang(); logen(); gaestezaun(); pressetribuene(); tunnel(); spielfeld(); verbindungen(1); verbindungen(-1); turm(1); turm(-1); turmfuss(1); turmfuss(-1); bauteile(); stadt(); wasserfront(); dach()
     if "--pruefen" in sys.argv: pruefen(); sys.exit()
     g = glb(); (HIER / "Fussballstadion.glb").write_bytes(g); (HIER / "Fussballstadion Schnitt.svg").write_text(svg_schnitt(), encoding="utf-8"); (HIER / "Fussballstadion Grundriss.svg").write_text(svg_grundriss(), encoding="utf-8"); (HIER / "Fussballstadion Westkurve.svg").write_text(svg_kurve(), encoding="utf-8")
     v = HIER / "ansicht_vorlage.html"
