@@ -56,6 +56,7 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
   - [[Hausbuch_Mohnweg_18 II#Obergeschoss|Hausbuch_Mohnweg_18 › Obergeschoss]]
 - [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile_Umfeld_Simon_Bartel]]
   - [[Kurzprofile_Umfeld_Simon_Bartel II#I · Steckbrief|Kurzprofile_Umfeld_Simon_Bartel › I · Steckbrief]]
+  - [[Kurzprofile_Umfeld_Simon_Bartel II#VI · Rolle im Gefüge|Kurzprofile_Umfeld_Simon_Bartel › VI · Rolle im Gefüge]]
   - [[Kurzprofile_Umfeld_Simon_Bartel II#Vanessa und Frédéric · Gemeinsam|Kurzprofile_Umfeld_Simon_Bartel › Vanessa und Frédéric · Gemeinsam]]
 - [[Oertliches_Netz_Fischerwiek II|Oertliches_Netz_Fischerwiek]]
   - [[Oertliches_Netz_Fischerwiek II#1 · Notation und Zuschnitt|Oertliches_Netz_Fischerwiek › 1 · Notation und Zuschnitt]]

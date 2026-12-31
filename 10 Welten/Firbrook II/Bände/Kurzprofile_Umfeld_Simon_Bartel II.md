@@ -49,29 +49,40 @@ Vanessa ist 1,75 m groß und wiegt 75 kg, eine füllige Sanduhrfigur, an der sic
 
 Das Gesicht ist oval, mit vollen, weichen Konturen, einer Andeutung von Wangengruben und kleinen Grübchen, und es lässt sie deutlich jünger aussehen, als sie ist. Die Augen sind braun und rund, nur ein wenig mandelförmig, darüber liegen gerade, dunkelblonde Brauen mit klarer Kontur. Die Nase ist eine leichte Stupsnase mit runder Spitze, die Lippen sind klein und herzförmig. Die Haut ist hell und warm im Ton, mit vereinzelten Muttermalen und kleinen Unreinheiten am ganzen Körper. Das Haar ist weißblond, am Ansatz etwas dunkler, glatt und schulterlang; meistens bindet sie es zum Pferdeschwanz, manchmal trägt sie es offen oder in zwei eng am Kopf geflochtenen Zöpfen *(veränderlich)*.
 
-Sie schaut freundlich und aufgeschlossen in die Welt.
+Außer Dienst trägt sie schwarze Bandshirts, die schon einige Hundert Wäschen hinter sich haben, dazu Jeans und Turnschuhe *(veränderlich)*. Sie schaut freundlich und aufgeschlossen in die Welt. Ihre Sprüche kommen leise und ohne jede Betonung, sodass Fremde einen Moment brauchen, bis sie lachen.
 
 ### III · Wesen
 
-Vanessa hat Humor und Gelassenheit, und beides hat Simon von ihr.
+Vanessa bringt so schnell nichts aus der Ruhe, und zu fast allem fällt ihr etwas Trockenes ein. Beides hat Simon von ihr. Wird es eng, spricht sie langsamer, macht erst das eine und dann das andere, und der Spruch kommt, wenn alles vorbei ist.
+
+Im Dienst zählt bei ihr jede Sekunde, und keine Bahn fährt ihretwegen zu spät ab. Privat kommt sie grundsätzlich zu spät, und zwar überallhin. Frédéric nennt ihr deshalb Uhrzeiten, die eine halbe Stunde zu früh sind. Sie weiß das und rechnet es wieder ab. Und sie hört die härteste Musik in der ganzen Straße, weint aber bei jedem Tierfilm, auch bei denen, die gut ausgehen.
+
+Zwei Dinge behält sie für sich. Fährt ein Löschfahrzeug mit Blaulicht an ihrer Bahn vorbei, sieht sie nach, ob Simon darin sitzt. Sie klingelt einmal, sagt die nächste Haltestelle an und wartet bis zum Abend auf einen Sticker von ihm. Kommt er, schickt sie einen zurück und erwähnt das Ganze mit keinem Wort. Das andere sind die Pläne, die sie mit achtzehn hatte: *(offen)*. Bereut hat sie nichts, aber manchmal denkt sie noch daran.
 
 ### IV · Beruf und Alltag
 
-Sie fährt Straßenbahn bei den [[Themenband_Nahverkehr II#2 · Die Verkehrsbetriebe|Verkehrsbetrieben]], in wechselnden Diensten. Auf dem Weg dorthin läuft Thrash Metal, im Führerstand ist sie die Ruhe selbst. Streiten sich hinter ihr zwei um einen Sitzplatz, reicht eine trockene Durchsage, und der Wagen lacht.
+Sie fährt Straßenbahn bei den [[Themenband_Nahverkehr II#2 · Die Verkehrsbetriebe|Verkehrsbetrieben]], seit sie einundzwanzig ist, in wechselnden Diensten und auf allen Linien. Am liebsten ist ihr die 2 nach Glenhaven. Auf dem Weg zum Dienst läuft Thrash Metal, im Führerstand ist sie die Ruhe selbst. Streiten sich hinter ihr zwei um einen Sitzplatz, reicht eine trockene Durchsage, und der Wagen lacht. Während der Fahrt ist sie nicht zu erreichen, Antworten kommen von der Endhaltestelle.
+
+Hat sie frei, arbeitet sie im Garten. Im Herbst kocht sie Apfelmus vom eigenen Baum ein, bei offenem Küchenfenster und voller Lautstärke, und die Nachbarn wissen dann, dass sie bald ein Glas bekommen. Von April bis Oktober zieht es sie am ersten Samstag im Monat auf den [[Terminkalender II|Flohmarkt]] am Speicherufer, wo sie die Kisten nach Platten durchsieht. Um acht will sie dort sein, gegen elf ist sie es.
 
 ### V · Herkunft und Familie
 
-Vanessa ist eine geborene Guthrie. Mit achtzehn bekam sie Simon, ihr einziges Kind. Ihre Eltern: *(offen)*.
+Vanessa ist eine geborene Guthrie und in [[Ortsband_Glenhaven II|Glenhaven]] aufgewachsen, an der Endstation der Linie 2. Damit fuhr sie jeden Tag zum Schulzentrum, einmal quer durch die Stadt und am liebsten ganz vorne, wo man dem Fahrer auf die Hände sehen konnte. Am Steuer saß oft [[Buch_der_Menschen_Doerfer II|Trevor Noseworthy]]. Heute steht er morgens an seinem Gartenzaun und winkt, und sie klingelt zurück. Mit elf kaufte sie vom eigenen Geld ihre erste Metalplatte, „Arise“ von Sepultura. Mit achtzehn bekam sie Simon, ihr einziges Kind. Ihre Eltern: *(offen)*.
 
 ### VI · Rolle im Gefüge
 
-Simons erste Metalplatte stand in ihrem Regal, und sie will sie seit Jahren zurückhaben. An seinen Rennwochenenden nimmt sie mit Frédéric die Hündin Gojira. Manchmal fährt Simon abends in der Bahn mit, in der sie vorne im Führerstand sitzt. Rangi Tamihana fährt ebenfalls Straßenbahn, und so weiß jeder der beiden ständig etwas über Simon, das er lieber für sich behalten hätte.
+Vanessa ist die, bei der Simon nichts erklären muss. „Arise“, seine erste Metalplatte, stand zuerst in ihrem Regal, und sie will sie seit Jahren zurückhaben. Auf dem Flohmarkt hat sie dieselbe Platte schon dreimal in der Hand gehabt und dreimal zurückgestellt, denn sie will ihre. An seinen Rennwochenenden nimmt sie mit Frédéric die Hündin Gojira. Manchmal fährt Simon abends in der Bahn mit, in der sie vorne im Führerstand sitzt. Halb Firbrook kennt ihre Stimme von den Durchsagen, ohne zu wissen, wem sie gehört. Rangi Tamihana fährt ebenfalls Straßenbahn, und so weiß jeder der beiden ständig etwas über Simon, das er lieber für sich behalten hätte.
+
+Man begegnet ihr in der Straßenbahn, am Küchentisch in der Bunten Reihe und zwischen den Plattenkisten am Speicherufer. Ohne sie bliebe es an diesem Tisch oft ernst, denn Vater und Sohn sind beide stur, und sie ist diejenige, die dann etwas Albernes sagt.
 
 Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Fischerwiek II|Örtliche Netz Fischerwiek]].
 
 ### VII · Eigenheiten
 
 - Kommt an Weihnachten im Bandshirt in die weiße Kirche.
+- Schreibt auf jedes Glas Apfelmus den Jahrgang und den Namen der Platte, die beim Kochen lief.
+- Liest bei Tierfilmen vorher das Ende nach. Es hilft nicht.
+- Dreht jede Platte auf dem Flohmarkt ins Licht, bevor sie nach dem Preis fragt.
 
 ---
 
@@ -87,11 +98,18 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 | **Wohnort** | kleines hellblaues Haus in der Bunten Reihe, Fischerwiek; mit seiner Frau |
 | **Zuordnung** | Simons Vater |
 | **Beruf** | Briefträger in der Fischerwiek |
+| **Körpergröße** | 1,69 m |
 | **Beziehungsstatus** | verheiratet mit Vanessa Bartel |
 
 ### II · Erscheinung und Auftreten
 
-*(offen)*
+Frédéric ist 1,69 m groß und wiegt 74 kg *(veränderlich: Gewicht)*, sechs Zentimeter kleiner als seine Frau, was ihn noch nie gestört hat. Er ist kompakt und fest gebaut, mit breitem, gewölbtem Brustkorb, runden Schultern, die er leicht nach vorn trägt, und einem kurzen, kräftigen Hals. Die Taille ist kaum zu erkennen, über dem Gürtel sitzt ein kleiner, weicher Bauch. Die Hüften sind schmal, der Po ist flach und fest, die Beine sind eher kurz für den langen Oberkörper, mit kräftigen Oberschenkeln und harten, runden Waden. Die Arme sind kurz und stämmig, die Hände breit, mit kurzen Fingern und flachen Nägeln. Auf Brust, Unterarmen und Beinen wächst dichtes, dunkles Haar, auf der Brust ist es schon grau.
+
+Das Gesicht ist länglich, mit hoher Stirn, schmalen Wangen und einem breiten Kinn mit einer Kerbe. Zwei tiefe Falten laufen von der Nase zu den Mundwinkeln, und um die Augen liegen feine, helle Linien, die sich beim Lachen schließen. Die Augen sind graublau und liegen etwas tief, das linke Lid hängt eine Spur weiter herunter als das rechte, weshalb er immer aussieht, als wüsste er schon, was man gleich sagen will. Die Brauen sind dunkel, buschig und fast gerade. Die Nase ist groß, mit breitem Rücken, und biegt sich leicht nach links. Der Mund ist breit, mit schmaler Oberlippe, zwischen den oberen Schneidezähnen ist eine kleine Lücke. Die Ohren stehen etwas ab, im Winter sind sie zuerst rot. Er ist glatt rasiert und vergisst dabei gern dieselbe Stelle unter dem linken Kiefer.
+
+Das Haar ist nussbraun, dicht und wellig wie das von Simon, an den Schläfen und über der Stirn grau durchzogen. Er trägt es länger, sodass es über die Ohren und bis in den Nacken fällt, und am Hinterkopf steht ein Wirbel hoch, gegen den kein Kamm hilft *(veränderlich)*. Die Haut ist hell, an Gesicht, Nacken und Unterarmen das halbe Jahr über gebräunt und oberhalb der Ärmel ganz weiß *(veränderlich: Bräune)*. Auf dem rechten Schulterblatt hat er ein großes, flaches Muttermal, sonst nur wenige kleine.
+
+Neben den schwarzen Bandshirts seiner Frau wirkt er wie ein Farbkasten. Er trägt Strickpullover in Senfgelb, Ziegelrot und Türkis, im Sommer kurzärmelige Hemden in denselben Farben, dazu Cordhosen, und am rechten Hosenbein klemmt fast immer noch die Fahrradklammer. Um das linke Handgelenk hat er zwei, drei Gummiringe von den Briefbündeln, auch sonntags. Er geht mit kurzen, schnellen Schritten und bleibt dann plötzlich stehen, weil er jemanden gesehen hat. Seine Stimme ist hell und ein wenig heiser. Beim Zuhören legt er den Kopf schief und lässt die Leute ausreden, und beim Erzählen braucht er beide Hände.
 
 ### III · Wesen
 
@@ -127,7 +145,7 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 **Mit Simon.** Sie wurden jung Eltern und haben vieles einfach ausprobiert, und zu dritt geht es eher zu wie in einer Wohngemeinschaft. Ab und zu kommt er zum Essen, und der Hund bekommt dann unter dem Tisch mehr, als er soll. Dazwischen gehen Sticker und kurze Nachrichten hin und her. An Weihnachten kommen die beiden mit in die weiße Kirche.
 
-**Wie sie sich kennengelernt haben:** *(offen)*
+**Wie sie sich kennengelernt haben.** Glenhaven bekommt seine Post mit dem Wagen aus der Stadt, und eine Zeit lang saß Frédéric am Steuer, frisch ausgelernt und neunzehn Jahre alt. Bei den Guthries machte meistens Vanessa auf. Irgendwann klingelte er auch, wenn nur Werbung dabei war, und eines Sonntags stand er ohne Post vor der Tür, mit der Linie 2 gekommen und mit nichts in der Hand. „Heute ist nichts für dich dabei“, sagte er. Vanessa sah ihn an und fragte, ob er dafür eine Unterschrift brauche.
 
 ---
 
