@@ -301,7 +301,7 @@ with p.gruppe(transform='translate(30,725)'):
                 (120, -6, '1–6'), (340, -6, '7–11'), (520, -6, '12–15'), (640, -6, '16–17'),
         ):
             p.text(x, y, t)
-p.text(30, 936, 'Alle 14 hier beheimateten Fahrzeuge haben jetzt einen festen Platz — zehn in Halle 1', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
-p.text(30, 952, '(fünf vorn, fünf hinten), vier in Halle 2. Kein Fahrzeug mehr im Freien.', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
+p.text(30, 936, 'Alle 18 hier beheimateten Fahrzeuge haben einen festen Platz — zehn in Halle 1', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
+p.text(30, 952, '(fünf vorn, fünf hinten), vier in Halle 2, FwK und drei KdoW in der Wetterhalle.', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
 
 p.fertig()

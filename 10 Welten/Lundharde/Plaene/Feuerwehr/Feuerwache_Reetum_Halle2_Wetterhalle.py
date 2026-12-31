@@ -87,7 +87,7 @@ with p.gruppe(transform='translate(30,164)'):
 # WETTERHALLE
 p.ebene('WETTERHALLE')
 p.text(380, 130, 'Wetterhalle', font_family='Helvetica,Arial,sans-serif', font_size=16, font_weight='bold', fill=P["grau_dunkel"])
-p.text(380, 148, 'offene Halle, kein Tor — 16 Abrollbehälter in zwei Reihen zu acht, dazu der FwK', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
+p.text(380, 148, 'offene Halle, kein Tor — 16 Abrollbehälter in zwei Reihen zu acht, dazu FwK und drei KdoW', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
 with p.gruppe(transform='translate(380,164)'):
 
     # Wetterhalle: offene Stuetzenkonstruktion, kein Wandumriss, nur Dachkontur gestrichelt
@@ -157,10 +157,20 @@ with p.gruppe(transform='translate(380,164)'):
 
     # FwK, umgezogen aus Halle 2
     p.ebene('FwK, umgezogen aus Halle 2')
-    p.rechteck(284, 30, 130, 55, fill=P["sand3"], stroke=P["grau_dunkel"], stroke_width=1.3)
-    p.text(349, 52, 'FwK', font_size=10, font_weight='bold', text_anchor='middle', fill=P["grau_dunkel"])
-    p.text(349, 66, 'Tadano AC 4.100L-1', font_size=8.5, text_anchor='middle', fill=P["braun_dunkel"])
-    p.text(349, 98, 'Freifläche für Abstützung und Auslegerdrehkreis', font_size=7.5, text_anchor='middle', fill=P["grau"])
+    p.rechteck(284, 12, 134, 26, fill=P["sand3"], stroke=P["grau_dunkel"], stroke_width=1.3)
+    p.text(351, 23, 'FwK 1/70-1', font_size=10, font_weight='bold', text_anchor='middle', fill=P["grau_dunkel"])
+    p.text(351, 34, 'Tadano AC 4.100L-1', font_size=8.5, text_anchor='middle', fill=P["braun_dunkel"])
+    p.text(351, 66, 'Freifläche für Abstützung und Auslegerdrehkreis', font_size=7.5, text_anchor='middle', fill=P["grau"])
+
+    # Drei Kommandowagen, in wahrer Groesse
+    p.ebene('Drei Kommandowagen, in wahrer Groesse')
+    for x, b, h, t in (
+            (290, 22, 49, '1/10-1'), (332, 18, 43, '1/10-2'), (370, 18, 43, '1/10-3'),
+    ):
+        p.rechteck(x, 144 - h, b, h, fill=P["sand3"], stroke=P["grau_dunkel"], stroke_width=1.3)
+        mx, my = x + b / 2 + 2.5, 144 - h / 2
+        p.text(mx, my, t, font_size=7.5, font_weight='bold', text_anchor='middle', fill=P["grau_dunkel"], transform=f'rotate(-90,{mx},{my})')
+    p.text(404, 118, 'KdoW', font_size=8.5, fill=P["braun_dunkel"])
 p.text(30, 400, 'HINWEIS', font_family='Helvetica,Arial,sans-serif', font_size=12, font_weight='bold', fill=P["grau2"])
 p.text(30, 420, 'Container-Maße angenommen (rund 2,5 × 7 m je Abrollbehälter), im Kanon bisher nicht einzeln beziffert.', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
 p.text(30, 438, 'Anordnung und genaue Lage von Halle 2 und Wetterhalle zueinander folgt dem Lageplan, hier nicht maßstäblich zueinander verortet.', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])

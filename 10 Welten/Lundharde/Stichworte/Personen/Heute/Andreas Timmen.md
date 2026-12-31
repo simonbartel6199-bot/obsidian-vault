@@ -23,7 +23,6 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Andreas Timmen (49), Landwirt — hält Angler Rotvieh und berät den Kreis bei Einsätzen in der Landwirtschaft
 - Andreas Timmen (49), Landwirt
-- Ford Ranger Wildtrak, Allrad, Automatik, Ausbau Compoint. Hänsch DBS5000 Signalbalken, Martin-Presslufthorn, Hänsch Außendurchsage, Digitalfunk, RettBox-Einspeisung, feste Lagerung der Beladung. RAL 3000
 
 ## Verbunden mit
 - [[Feuerwehr Osterlund]]
@@ -32,5 +31,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Dorfbuch_Osterlund#Landwirtschaft]]
 - [[Personenband_Kreiswehren#Harter Kern]]
 - [[Buch_der_Kreiswehren#Die Fachberater]]
-- [[Buch_der_Kreiswehren#Privat stationierte KdoW]]
 - [[Buch_der_Kreiswehren#Qualifikationen in Osterlund]]

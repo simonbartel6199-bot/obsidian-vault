@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="1889 1889 47237 53852" font-family="Georgia, 'Times New Roman', serif">
 <title>Gesamtkarte der Lundharde – ganzer Kreis mit allen Orten</title>
-<!-- Gesamtkarte der Lundharde, 1 Einheit = 1 m, ein Blatt für alles. Erzeugt von Gesamtkarte_Lundharde.py aus den Einzelblättern, nicht von Hand ändern. Quellen 233fed6b2232 -->
+<!-- Gesamtkarte der Lundharde, 1 Einheit = 1 m, ein Blatt für alles. Erzeugt von Gesamtkarte_Lundharde.py aus den Einzelblättern, nicht von Hand ändern. Quellen 7ee028622248 -->
 <!-- Palette: Land #f4eedb, Bergland #d6e0bf, Marsch #e6ebcf, Wasser #3d7fb0, Strand #ecd9a0, Inseln #dfe6c8, Schrift #2a2622, Papier #f4f1ea; Orte wie auf ihren Blättern -->
 <view id="Knoten_Abzweig_Frederikskoog" viewBox="20150 32700 1500 1500"/>
 <view id="Knoten_Nesborg_Ost" viewBox="37635 18177 1600 1040"/>
@@ -66628,7 +66628,7 @@
 <!-- Alter Kirchhof St. Jürgen --><path d="M16901 26076.3l-73.7 7.1-6.1-63.7 73.7-7.1z" class="x32"/>
 <!-- Kirchplatz St. Gertrud --><path d="M17315.3 23561.5l-66.9 50.7-29-38.2 67-50.8z" class="r44"/>
 <!-- Kirchplatz Nikolaikirche --><path d="M18740.9 24665.4l-57.1 24.3-18-42.4 57.1-24.2z" class="s44"/>
-<!-- R-20 Hof der Feuerwache mit acht Toren --><path d="M17294 25059.7l-3.1 61.9-38-1.9 3.1-61.9z" class="g9"/>
+<!-- R-20 Hof der Feuerwache mit fünf Toren --><path d="M17294 25059.7l-3.1 61.9-38-1.9 3.1-61.9z" class="g9"/>
 <!-- R-20 Schlauchturm --><path d="M17265.9 25060.3l-.3 6-6-.3 .3-6z" class="h33"/>
 <!-- R-27 Pausenhof mit Kastanien --><path d="M18097.2 24030.3l33.9 44.6-25.5 19.3-33.9-44.6z" class="e21"/>
 <!-- R-27 Turnhalle --><path d="M18079.4 24063.9l14.5 19.1-10.3 7.9-14.6-19.2z" class="c31"/>

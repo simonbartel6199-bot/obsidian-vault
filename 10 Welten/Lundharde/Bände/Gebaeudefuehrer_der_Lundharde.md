@@ -728,7 +728,7 @@ Studierende arbeiten mit **Peildaten des Westersunds**, Doktorarbeiten entstehen
 
 **Siebzehn Achsen** zur Wallseite, **Segmentbogenfenster** in Werksteingewänden, umlaufendes **Gurtgesims** zwischen den Geschossen. Backstein, im Sockel Feldstein aus dem Wall.
 
-**Zum Hof acht Tore**, in die alten Fensterachsen gebrochen — **man sieht die geänderten Stürze**.
+**Zum Hof fünf Tore**, in die alten Fensterachsen gebrochen — **man sieht die geänderten Stürze**.
 
 #### Das Dach
 
@@ -736,7 +736,7 @@ Studierende arbeiten mit **Peildaten des Westersunds**, Doktorarbeiten entstehen
 
 #### Die Fahrzeughalle
 
-**Im ehemaligen Waffensaal:** acht Tore zum Hof, **zwei Reihen gusseiserner Stützen** in der Mitte, darüber sichtbare Unterzüge.
+**Im ehemaligen Waffensaal:** fünf Tore zum Hof, **zwei Reihen gusseiserner Stützen** in der Mitte, darüber sichtbare Unterzüge.
 
 #### Die Räume
 

@@ -47,7 +47,7 @@
 </g>
 <!-- WETTERHALLE -->
 <text x="380" y="130" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="bold" fill="#2a2622">Wetterhalle</text>
-<text x="380" y="148" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">offene Halle, kein Tor — 16 Abrollbehälter in zwei Reihen zu acht, dazu der FwK</text>
+<text x="380" y="148" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">offene Halle, kein Tor — 16 Abrollbehälter in zwei Reihen zu acht, dazu FwK und drei KdoW</text>
 <g transform="translate(380,164)">
   <!-- Wetterhalle: offene Stuetzenkonstruktion, kein Wandumriss, nur Dachkontur gestrichelt -->
   <rect x="0" y="0" width="440" height="150" fill="none" stroke="#8a8175" stroke-width="1.6" stroke-dasharray="5 3"/>
@@ -116,10 +116,18 @@
   <rect x="252" y="6" width="14" height="138" fill="#eee8da" stroke="#8a8175" stroke-width="1"/>
   <text x="259" y="76" font-size="7.5" text-anchor="middle" fill="#6a625a" transform="rotate(-90,259,76)">Regale, weiteres Material</text>
   <!-- FwK, umgezogen aus Halle 2 -->
-  <rect x="284" y="30" width="130" height="55" fill="#f7f3ea" stroke="#2a2622" stroke-width="1.3"/>
-  <text x="349" y="52" font-size="10" font-weight="bold" text-anchor="middle" fill="#2a2622">FwK</text>
-  <text x="349" y="66" font-size="8.5" text-anchor="middle" fill="#4a443c">Tadano AC 4.100L-1</text>
-  <text x="349" y="98" font-size="7.5" text-anchor="middle" fill="#8a8175">Freifläche für Abstützung und Auslegerdrehkreis</text>
+  <rect x="284" y="12" width="134" height="26" fill="#f7f3ea" stroke="#2a2622" stroke-width="1.3"/>
+  <text x="351" y="23" font-size="10" font-weight="bold" text-anchor="middle" fill="#2a2622">FwK 1/70-1</text>
+  <text x="351" y="34" font-size="8.5" text-anchor="middle" fill="#4a443c">Tadano AC 4.100L-1</text>
+  <text x="351" y="66" font-size="7.5" text-anchor="middle" fill="#8a8175">Freifläche für Abstützung und Auslegerdrehkreis</text>
+  <!-- Drei Kommandowagen, in wahrer Groesse -->
+  <rect x="290" y="95" width="22" height="49" fill="#f7f3ea" stroke="#2a2622" stroke-width="1.3"/>
+  <text x="303.5" y="119.5" font-size="7.5" font-weight="bold" text-anchor="middle" fill="#2a2622" transform="rotate(-90,303.5,119.5)">1/10-1</text>
+  <rect x="332" y="101" width="18" height="43" fill="#f7f3ea" stroke="#2a2622" stroke-width="1.3"/>
+  <text x="343.5" y="122.5" font-size="7.5" font-weight="bold" text-anchor="middle" fill="#2a2622" transform="rotate(-90,343.5,122.5)">1/10-2</text>
+  <rect x="370" y="101" width="18" height="43" fill="#f7f3ea" stroke="#2a2622" stroke-width="1.3"/>
+  <text x="381.5" y="122.5" font-size="7.5" font-weight="bold" text-anchor="middle" fill="#2a2622" transform="rotate(-90,381.5,122.5)">1/10-3</text>
+  <text x="404" y="118" font-size="8.5" fill="#4a443c">KdoW</text>
 </g>
 <text x="30" y="400" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#6a625a">HINWEIS</text>
 <text x="30" y="420" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">Container-Maße angenommen (rund 2,5 × 7 m je Abrollbehälter), im Kanon bisher nicht einzeln beziffert.</text>

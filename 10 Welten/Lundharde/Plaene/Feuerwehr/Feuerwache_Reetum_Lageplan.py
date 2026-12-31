@@ -123,7 +123,7 @@ with p.gruppe(transform='translate(110,144)'):
             p.linie(x1, y1, x2, y2)
     with p.gruppe(font_size=7, text_anchor='middle', fill=P["braun_dunkel"]):
         for x, y, t in (
-                (73, 222, 'WLF-K'), (93, 222, 'WLF'), (115, 222, 'Res.-WLF'), (137, 222, 'FwK'),
+                (73, 222, 'WLF-K'), (93, 222, 'WLF'), (115, 222, 'Res.-WLF'), (139, 222, 'ELW 1'),
         ):
             p.text(x, y, t)
 
@@ -136,7 +136,7 @@ with p.gruppe(transform='translate(110,144)'):
                 (194, 154, 21, 32), (217, 154, 21, 32), (240, 154, 21, 32), (263, 154, 21, 32),
         ):
             p.rechteck(x, y, b, h)
-    p.text(240, 198, '16 Abrollbehälter (in vier Reihen gestapelt/gereiht)', font_size=8.5, text_anchor='middle', fill=P["grau"])
+    p.text(240, 198, '16 Abrollbehälter, FwK, drei KdoW', font_size=8.5, text_anchor='middle', fill=P["grau"])
 
     # Uebungsflaeche, restlicher Hof, jetzt gefuellt: alles an den Raendern, Mitte bleibt frei
     p.ebene('Uebungsflaeche, restlicher Hof, jetzt gefuellt: alles an den Raendern, Mitte bleibt frei')
@@ -182,8 +182,8 @@ with p.gruppe(transform='translate(110,144)'):
     p.text(17, 233, 'Material-', font_size=6, text_anchor='middle', fill=P["braun_dunkel"])
     p.text(17, 240, 'schuppen', font_size=6, text_anchor='middle', fill=P["braun_dunkel"])
     p.text(30, 255, 'Übungsfläche (Mitte frei)', font_size=9, fill=P["grau"])
-p.text(30, 600, 'Alle 14 Fahrzeuge stehen jetzt unter Dach — zehn in Halle 1 (Erdgeschoss Hauptgebäude,', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
-p.text(30, 616, 'nicht auf diesem Lageplan sichtbar), vier in Halle 2. Kein Fahrzeug mehr im Freien.', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
+p.text(30, 600, 'Alle 18 Fahrzeuge stehen unter Dach — zehn in Halle 1 (Erdgeschoss Hauptgebäude,', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
+p.text(30, 616, 'nicht auf diesem Lageplan sichtbar), vier in Halle 2, FwK und drei KdoW in der Wetterhalle.', font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["grau"])
 with p.gruppe(font_family='Helvetica,Arial,sans-serif', font_size=11, fill=P["braun_dunkel"]):
     p.text(30, 650, 'LEGENDE', font_weight='bold', fill=P["grau2"])
     p.linie(30, 662, 50, 662, stroke=P["rot"], stroke_width=3.4)

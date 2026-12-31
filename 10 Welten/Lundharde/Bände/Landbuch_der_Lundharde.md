@@ -109,7 +109,7 @@ Die Namen folgen dem Sprachraum zwischen Niedersachsen, Nordfriesland und dem d�
 
 ## 7. Feuerwehr
 
-Neun Standorte, Kreisverbund ohne Berufsfeuerwehr; die beiden Städte mit hauptamtlichem Tagdienst 8–18 Uhr in zwei Abteilungen. Vollständige Fahrzeug-, Abrollbehälter- und Rollcontainerverteilung siehe [[Fahrzeugverteilung_der_Lundharde|Fahrzeugverteilung]].
+Neun Standorte, Kreisverbund ohne Berufsfeuerwehr; die beiden Städte mit hauptamtlichem Tagdienst 8–18 Uhr in zwei Abteilungen. Vollständige Fahrzeug-, Abrollbehälter- und Rollcontainerverteilung siehe [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]].
 
 **Nesborg** hält als einziger Standort eine **Hubrettungsbühne mit 60 m Arbeitshöhe** vor. **Holtum** hat ein älteres Löschfahrzeug, ein Waldbrand-TLF und einen ELW 1; **Osterlund** ein älteres Löschfahrzeug und den CBRN-Erkundungswagen des Kreises. Das **Löschboot LB 40** liegt in **Norderhavn** und wird vom Hafen selbst betrieben, nicht von der Feuerwehr.
 

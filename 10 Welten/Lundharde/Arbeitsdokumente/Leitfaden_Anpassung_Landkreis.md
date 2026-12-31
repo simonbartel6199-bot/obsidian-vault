@@ -119,7 +119,7 @@ Wenn ein Buch fertig ist, wird **jedes betroffene Dokument** durchgegangen:
 | Neue Gebäude eintragen | `sammellisten/Sammelliste_Gebaeude_*.md` mit Stufe |
 | Neue Vereine, Termine | [[Vereinsbuch_der_Lundharde\|Vereinsbuch der Lundharde]], [[Sammelliste_Jahrbuch\|Sammelliste Jahrbuch]] |
 | Neue Namen prüfen | [[Namensregister_der_Lundharde\|Namensregister]] — Doppelungen, Ähnlichkeiten, Jahrgänge |
-| Fahrzeuge und Gerät | [[Fahrzeugverteilung_der_Lundharde\|Fahrzeugverteilung]], [[Rettungsdienst_der_Lundharde\|Rettungsdienst]] |
+| Fahrzeuge und Gerät | [[Fuhrparkdokument_Feuerwehr\|Fuhrparkdokument Feuerwehr]], [[Rettungsdienst_der_Lundharde\|Rettungsdienst]] |
 | Zahlen gegenrechnen | Einwohner, Flächen, Stückzahlen — Summen müssen aufgehen |
 | Querverweise | Verweist ein Buch auf ein anderes, muss dort dasselbe stehen |
 | Platzhalter | Sind welche geschlossen worden? Sind neue entstanden? |
@@ -143,7 +143,7 @@ Wenn ein Buch fertig ist, wird **jedes betroffene Dokument** durchgegangen:
 
 | Was | Wo |
 |---|---|
-| Fahrzeuge, Abrollbehälter, Rollcontainer | [[Fahrzeugverteilung_der_Lundharde\|Fahrzeugverteilung]] |
+| Fahrzeuge, Abrollbehälter, Rollcontainer | [[Fuhrparkdokument_Feuerwehr\|Fuhrparkdokument Feuerwehr]] |
 | Rettungsdienstfahrzeuge | [[Rettungsdienst_der_Lundharde\|Rettungsdienst]] |
 | Befehlsketten, Kommandosprache, Meldewesen | [[Feuerwehrleitfaden_der_Lundharde\|Feuerwehrleitfaden der Lundharde]] |
 | Namen und Jahrgänge | [[Namensregister_der_Lundharde\|Namensregister]] und die Bücher der Menschen |

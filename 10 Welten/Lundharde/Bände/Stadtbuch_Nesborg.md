@@ -521,7 +521,7 @@ Die Wache (N-13) von 1911 steht an der Herrenstraße 2 neben der Herrenbrücke, 
 | 2/65-1 und 2/65-2 | WLF-K und WLF, mit zwölf Abrollbehältern |
 | 2/79-1 | Feuerlöschboot im Yachthafen |
 
-Fahrgestelle, Aufbauten und Beladung stehen im [[Feuerwehrbuch_Nesborg|Feuerwehrbuch Nesborg]].
+Schwerpunkte und Beladung stehen im [[Feuerwehrbuch_Nesborg|Feuerwehrbuch Nesborg]], die Technik im [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]].
 
 **Warum genau diese Ausstattung.** Die Drehleiter reicht für die Giebelhäuser, aber nicht für den Dom. Dafür gibt es die Hubrettungsbühne mit sechzig Metern Arbeitshöhe, die an Kanal und Hafenbecken auch zehn Meter in die Tiefe reicht. Ein Rüstwagen fehlt, bei Unfällen bringt der Wechsellader den Abrollbehälter Rüst mit. Das Löschboot ist stärker als das Reetumer, weil es auf dem nördlichen See allein ist und kein anderes rechtzeitig hier wäre.
 

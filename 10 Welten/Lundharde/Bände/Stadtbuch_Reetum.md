@@ -562,7 +562,7 @@ Die Wache (R-20) steht Am Wall 3 im ehemaligen Zeughaus. Im selben Haus sitzt di
 | 1/70-1 | Feuerwehrkran |
 | 1/77-1 | Hilfeleistungslöschboot im Wissenschaftshafen |
 
-Fahrgestelle, Aufbauten und Beladung stehen im [[Feuerwehrbuch_Reetum|Feuerwehrbuch Reetum]].
+Schwerpunkte und Beladung stehen im [[Feuerwehrbuch_Reetum|Feuerwehrbuch Reetum]], die Technik im [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]].
 
 **Warum genau diese Ausstattung.** Der Löschzug aus ELW, HLF und Drehleiter muss tagsüber den ersten Angriff allein schaffen, in einer Altstadt mit hohen Speichern und engen Gassen. Das PTLF steht wegen des Hafens hier, für Fahrzeug- und Tankbrände auf den Kaianlagen, und es bringt Wasser mit, wo auf dem Land keins ist. Löschboot und GW-Taucher sind für Lundsee, Ufer und Boote da. Kran, Wechsellader und Abrollbehälter fahren für den ganzen Kreis.
 
