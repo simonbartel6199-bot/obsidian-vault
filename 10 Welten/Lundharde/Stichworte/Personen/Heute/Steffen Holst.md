@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Nesborg]]"]
 rolle: "Seit 2008 dabei, 18 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman"
 ort: ["[[Sülzviertel]]"]
 ort_art: "Viertel"
-quelle: ["Feuerwehrbuch_Nesborg"]
+quelle: ["Personenband_Feuerwehr_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Steffen Holst
@@ -30,4 +30,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Nesborg]] · [[Sülzviertel]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Nesborg#Abteilung 1]]
+- [[Personenband_Feuerwehr_Nesborg#2 · Hauptamt, Abteilung 1]]

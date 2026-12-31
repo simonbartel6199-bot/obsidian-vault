@@ -11,7 +11,7 @@ rolle: "seit 2020"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 fuehrt: ["Fraktion der kleinen Leute"]
-quelle: ["Feuerwehrbuch_Reetum", "Politisches_Netz_der_Lundharde"]
+quelle: ["Personenband_Feuerwehr_Reetum", "Feuerwehrbuch_Reetum", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Rune Sandvik
@@ -29,5 +29,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]]
 
 ## Fundstellen
+- [[Personenband_Feuerwehr_Reetum#Erweiterter Kern]]
 - [[Feuerwehrbuch_Reetum#Zug 1]]
 - [[Politisches_Netz_der_Lundharde#2.1 · Die Akteure]]

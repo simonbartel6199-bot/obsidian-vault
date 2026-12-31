@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Reetum]]"]
 rolle: "Seit 2024 dabei, 2 Jahre, Dräger HPS SafeGuard"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Nils Hattendorf
@@ -29,4 +29,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]] · [[Frederikskoog]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Reetum#Abteilung 2]]
+- [[Personenband_Feuerwehr_Reetum#3 · Hauptamt, Abteilung 2]]

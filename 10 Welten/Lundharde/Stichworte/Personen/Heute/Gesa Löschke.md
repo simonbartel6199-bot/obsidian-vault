@@ -6,11 +6,11 @@ welt: "[[Lundharde]]"
 aliases: ["LU-P-00893"]
 alter: 39
 viertel: []
-organisation: []
+organisation: ["[[Feuerwehr Reetum]]"]
 rolle: "Feuerwehrverein Reetum"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Vereinsbuch_der_Lundharde", "Stadtbuch_Reetum"]
+quelle: ["Feuerwehrbuch_Reetum", "Vereinsbuch_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Gesa Löschke
@@ -18,14 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-39 Jahre · Feuerwehrverein Reetum
+39 Jahre · Feuerwehrverein Reetum · Feuerwehr Reetum
 
 ## Stichworte
+- Der Feuerwehrverein Reetum hat 220 Mitglieder, den Vorsitz führt Gesa Löschke (39)
 - Vorsitz: Gesa Löschke (39)
 
 ## Verbunden mit
-- [[Feuerwehrverein Reetum]]
+- [[Feuerwehr Reetum]] · [[Feuerwehrverein Reetum]]
 
 ## Fundstellen
+- [[Feuerwehrbuch_Reetum#Ehrenabteilung und Verein]]
 - [[Vereinsbuch_der_Lundharde#Feuerwehrverein]]
 - [[Stadtbuch_Reetum#Vereine]]

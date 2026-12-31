@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Reetum]]"]
 rolle: "raucht in jeder Pause"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum", "Feuerwehrbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Frank Nickelsen
@@ -27,4 +27,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]]
 
 ## Fundstellen
+- [[Personenband_Feuerwehr_Reetum#Loser Kern]]
 - [[Feuerwehrbuch_Reetum#Zug 1]]

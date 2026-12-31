@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Nesborg]]"]
 rolle: "Seit 2003 dabei, 23 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Nesborg"]
+quelle: ["Personenband_Feuerwehr_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Rudi Tondern
@@ -30,4 +30,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Nesborg]] · [[Sönke Everts]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Nesborg#Abteilung 2]]
+- [[Personenband_Feuerwehr_Nesborg#3 · Hauptamt, Abteilung 2]]

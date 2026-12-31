@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Reetum]]"]
 rolle: "Bäcker — beliefert beide Campingplätze und fährt montags und donnersta"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
-quelle: ["Dorfbuch_Frederikskoog", "Feuerwehrbuch_Reetum", "Buch_vom_Leben_in_Nesborg"]
+quelle: ["Dorfbuch_Frederikskoog", "Personenband_Feuerwehr_Reetum", "Buch_vom_Leben_in_Nesborg", "Feuerwehrbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Claas Hattendorf
@@ -29,5 +29,6 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Dorfbuch_Frederikskoog#Das Kleinhandwerk]]
-- [[Feuerwehrbuch_Reetum#Zug 4]]
+- [[Personenband_Feuerwehr_Reetum#Harter Kern]]
 - [[Buch_vom_Leben_in_Nesborg#Die Marktstände]]
+- [[Feuerwehrbuch_Reetum#Zug 4]]

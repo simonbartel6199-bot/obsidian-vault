@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Reetum]]"]
 rolle: "Polizistin im Streifendienst"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Polizeibuch_der_Lundharde", "Feuerwehrbuch_Reetum"]
+quelle: ["Polizeibuch_der_Lundharde", "Personenband_Feuerwehr_Reetum", "Feuerwehrbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Lena Kruse
@@ -29,4 +29,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Polizeibuch_der_Lundharde#Benannte Personen]]
+- [[Personenband_Feuerwehr_Reetum#Harter Kern]]
 - [[Feuerwehrbuch_Reetum#Zug 4]]

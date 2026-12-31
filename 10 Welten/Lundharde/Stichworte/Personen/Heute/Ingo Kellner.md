@@ -7,10 +7,10 @@ aliases: ["LU-P-00531"]
 alter: 47
 viertel: []
 organisation: ["[[Feuerwehr Reetum]]"]
-rolle: "Truppführer · ja · ja ·  · TH-Zug"
+rolle: "Ingo Kellner (47)"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum", "Feuerwehrbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ingo Kellner
@@ -27,4 +27,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]]
 
 ## Fundstellen
+- [[Personenband_Feuerwehr_Reetum#Harter Kern]]
 - [[Feuerwehrbuch_Reetum#Zug 4]]

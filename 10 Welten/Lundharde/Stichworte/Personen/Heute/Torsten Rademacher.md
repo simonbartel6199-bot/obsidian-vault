@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Nesborg]]"]
 rolle: "B-Dienst"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Nesborg", "Buch_der_Kreiswehren"]
+quelle: ["Personenband_Feuerwehr_Nesborg", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Torsten Rademacher
@@ -27,5 +27,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Nesborg]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Nesborg#Abteilung 2]]
+- [[Personenband_Feuerwehr_Nesborg#3 · Hauptamt, Abteilung 2]]
 - [[Buch_der_Kreiswehren#Die feste Besetzung — 13 Mitglieder]]

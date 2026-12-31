@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Reetum]]"]
 rolle: "Zugführer"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Reetum", "Buch_der_Kreiswehren"]
+quelle: ["Personenband_Feuerwehr_Reetum", "Buch_der_Kreiswehren", "Feuerwehrbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Jörn Sanders-Volkertsen
@@ -30,5 +30,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]] · [[Reetum]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Reetum#Zug 1]]
+- [[Personenband_Feuerwehr_Reetum#Harter Kern]]
 - [[Buch_der_Kreiswehren#Wasserrettungszug]]
+- [[Feuerwehrbuch_Reetum#Zug 1]]

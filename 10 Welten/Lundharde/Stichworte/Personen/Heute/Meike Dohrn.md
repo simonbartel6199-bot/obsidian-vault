@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Reetum]]"]
 rolle: "Reetum; Zugführerin"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Feuerwehrbuch_Reetum"]
+quelle: ["Buch_der_Kreiswehren", "Personenband_Feuerwehr_Reetum", "Feuerwehrbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Meike Dohrn
@@ -29,4 +29,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Kreiswehren#Gefahrstoffzug]]
+- [[Personenband_Feuerwehr_Reetum#Harter Kern]]
 - [[Feuerwehrbuch_Reetum#Zug 2]]

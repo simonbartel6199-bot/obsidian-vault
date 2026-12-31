@@ -56,7 +56,8 @@ ORGANISATIONEN = {
 
 
 # Personenband einer Organisation (Leitfaden Personen, Teil P) → Organisation
-PERSONENBAENDE = {'Personenband_THW': 'THW-Kreisverband Lundharde'}
+PERSONENBAENDE = {'Personenband_THW': 'THW-Kreisverband Lundharde', 'Personenband_Feuerwehr_Reetum': 'Feuerwehr Reetum',
+                  'Personenband_Feuerwehr_Nesborg': 'Feuerwehr Nesborg'}
 # Personenband mehrerer Organisationen: Kapitel „1 · Frederikskoog“ → „Feuerwehr Frederikskoog“
 PERSONENKAPITEL = {'Personenband_Kreiswehren': 'Feuerwehr '}
 
@@ -69,7 +70,6 @@ def organisation_von(band, kopf):
     if band in PERSONENBAENDE: out.append(PERSONENBAENDE[band])
     if band in PERSONENKAPITEL: out += [o for o in ORGANISATIONEN for h in kopf if h and PERSONENKAPITEL[band] + re.sub(r'^\d+ · ', '', sauber(h)) == o]
     if band == 'Katastrophenschutzbuch_der_Lundharde' and any(h and h.startswith('5a ·') for h in kopf): out = []   # Zivilschutz: Leute der Dorfwehren
-    if band in ('Feuerwehrbuch_Nesborg',) and any(h and h.startswith('08 ·') for h in kopf): out = ['Rettungswache Nesborg']
     return out
 
 

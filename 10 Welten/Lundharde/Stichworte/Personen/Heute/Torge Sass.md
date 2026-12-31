@@ -11,7 +11,7 @@ rolle: "seit 2011"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 fuehrt: ["Fischerfraktion"]
-quelle: ["Feuerwehrbuch_Reetum", "Politisches_Netz_der_Lundharde"]
+quelle: ["Personenband_Feuerwehr_Reetum", "Feuerwehrbuch_Reetum", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Torge Sass
@@ -29,5 +29,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]] · [[Reinhold Sass]]
 
 ## Fundstellen
+- [[Personenband_Feuerwehr_Reetum#Erweiterter Kern]]
 - [[Feuerwehrbuch_Reetum#Zug 4]]
 - [[Politisches_Netz_der_Lundharde#2.1 · Die Akteure]]

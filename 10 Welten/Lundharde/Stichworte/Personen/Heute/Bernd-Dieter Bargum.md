@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Nesborg]]"]
 rolle: "Seit 2023 dabei, 3 Jahre, Dräger HPS SafeGuard"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Nesborg"]
+quelle: ["Personenband_Feuerwehr_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Bernd-Dieter Bargum
@@ -29,4 +29,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Nesborg]] · [[Jakob Uphusen]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Nesborg#Abteilung 2]]
+- [[Personenband_Feuerwehr_Nesborg#3 · Hauptamt, Abteilung 2]]

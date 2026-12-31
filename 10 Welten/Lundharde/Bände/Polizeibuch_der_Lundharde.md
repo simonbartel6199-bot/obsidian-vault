@@ -258,7 +258,7 @@ Bei Bedarf kommt ein Hubschrauber vom Typ Eurocopter EC 155-B mit Seeausstattung
 
 **Alrun Harders (41), Leiterin des Polizeipostens Frederikskoog** — ist auch für Osterlund die nächste Ansprechpartnerin.
 
-Lena Kruse fährt Streife in Reetum. Sie gehört auch zur Freiwilligen Feuerwehr Reetum, ihr Porträt steht im [[Feuerwehrbuch_Reetum|Feuerwehrbuch Reetum]].
+Lena Kruse fährt Streife in Reetum. Sie gehört auch zur Freiwilligen Feuerwehr Reetum, ihr Porträt steht im [[Personenband_Feuerwehr_Reetum|Personenband Feuerwehr Reetum]].
 
 ---
 

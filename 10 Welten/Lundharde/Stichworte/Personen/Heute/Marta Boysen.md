@@ -7,10 +7,10 @@ aliases: ["LU-P-00532"]
 alter: 39
 viertel: []
 organisation: ["[[Feuerwehr Reetum]]"]
-rolle: "Truppführer · ja · — ·  ·"
+rolle: "Marta Boysen (39)"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum", "Feuerwehrbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Marta Boysen
@@ -27,4 +27,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]]
 
 ## Fundstellen
+- [[Personenband_Feuerwehr_Reetum#Harter Kern]]
 - [[Feuerwehrbuch_Reetum#Zug 4]]

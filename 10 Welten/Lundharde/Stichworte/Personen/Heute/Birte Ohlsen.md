@@ -11,7 +11,7 @@ rolle: "Zugführerin"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 partner: ["[[Anton Vester]]"]
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum", "Feuerwehrbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Birte Ohlsen
@@ -28,4 +28,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]] · [[Anton Vester]]
 
 ## Fundstellen
+- [[Personenband_Feuerwehr_Reetum#Harter Kern]]
 - [[Feuerwehrbuch_Reetum#Zug 4]]

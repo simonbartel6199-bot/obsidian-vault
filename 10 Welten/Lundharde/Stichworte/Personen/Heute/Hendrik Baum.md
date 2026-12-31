@@ -7,11 +7,11 @@ aliases: ["LU-P-00469"]
 alter: 29
 viertel: []
 organisation: ["[[Feuerwehr Reetum]]"]
-rolle: "Truppführer · ja · — · ABC-Erkundung ·"
+rolle: "Hendrik Baum (29)"
 ort: ["[[Kaiviertel]]"]
 ort_art: "Wohnung"
 wohnort: ["[[Kaiviertel]]"]
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum", "Feuerwehrbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Hendrik Baum
@@ -28,4 +28,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]]
 
 ## Fundstellen
+- [[Personenband_Feuerwehr_Reetum#Harter Kern]]
 - [[Feuerwehrbuch_Reetum#Zug 1]]

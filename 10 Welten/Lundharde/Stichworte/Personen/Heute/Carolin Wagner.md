@@ -11,7 +11,7 @@ rolle: "Carolin Wagner (29)"
 ort: ["[[Nordhörn]]"]
 ort_art: "Wohnung"
 wohnort: ["[[Nordhörn]]"]
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Carolin Wagner
@@ -28,4 +28,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Reetum#Abteilung 2]]
+- [[Personenband_Feuerwehr_Reetum#3 · Hauptamt, Abteilung 2]]
