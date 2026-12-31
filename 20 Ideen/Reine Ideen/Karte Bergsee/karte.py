@@ -1,9 +1,10 @@
 """Karte Bergsee: baut aus einem einzigen Gelände die Vektorkarte im Maßstab 1:1, das 3D-Modell und die 3D-Ansicht.
 
-Aufruf: python3 karte.py (rund eine halbe Minute; braucht numpy, scipy, matplotlib).
+Aufruf: python3 karte.py (braucht numpy, scipy, matplotlib). Das Gelände steht fest in grundlage.npz; gelaende.py hat es erzeugt.
   Karte Bergsee.svg      1 Einheit = 1 m, Norden oben, Nullpunkt oben links; jedes Element trägt einen Kommentar
   Karte Bergsee.glb      1 Einheit = 1 m, y ist die Höhe über dem Meer
   Karte Bergsee 3D.html  Ansicht zum Drehen aus ansicht_vorlage.html
+  Gestein, Boden, Lebensräume, Schutzgebiete und Längsschnitt kommen aus untergrund.py und werden im selben Lauf gebaut
 
 Vermessene Vorbilder. Uferentwicklung = Uferlänge geteilt durch den Umfang eines Kreises gleicher Fläche, Inseln nicht mitgezählt:
   Thunersee 1,8 · Loch Lomond 2,8 · Lago Maggiore 3,1 · Wakatipu 3,3 · Lago di Como 3,9 · Te Anau 4,5
@@ -23,6 +24,13 @@ HIER = Path(__file__).parent; W, H, SEE, DX = G.BREITE, G.HOEHE, G.SEE, G.DX
 # Orte: Kürzel, Name, Einwohner, Mittelpunkt am Ufer, Zielfläche in km², Winkel der beiden Uferpunkte (0 = Ost, 90 = Süd), Streckung (x, y)
 ORTE = [("stadt", "Stadt", "ca. 50.000 Einwohner", (18700, 41300), 23.0, (-14, 196), (1.0, 1.0)), ("west", "Dorf Westufer", "ca. 6.000 Einwohner", (13700, 34300), 9.0, (100, 262), (1.0, .95)),
         ("ost", "Dorf Ostufer", "knapp 500 Einwohner", (21250, 27200), 1.9, (-88, 85), (1.1, .9)), ("insel", "Inseldorf", "ca. 2.500 Einwohner", (16100, 34000), 1.6, None, (1, 1))]
+
+
+def grundlage():
+    """Das festgelegte Gelände. Simon hat Karte, Höhenlinien und Struktur am 31.12.2026 festgelegt; alles Weitere baut darauf auf, gelaende.py wird dafür nicht mehr gerechnet."""
+    with np.load(HIER / "grundlage.npz") as d: g = {k: d[k] for k in d.files}
+    for k in ("h", "A", "d"): g[k] = g[k].astype(float)
+    return g
 
 
 def laenge(p): return float(np.hypot(*np.diff(p, axis=0).T).sum())
@@ -244,15 +252,17 @@ def auf_gelaende(p, h, schritt=60):
 def packen(roh): return base64.b64encode(gzip.compress(roh, 9, mtime=0)).decode()
 
 
-def ansicht(h, see, inseln, orte, linien, fluss, spitzen, zahlen):
+def ansicht(h, see, inseln, orte, linien, fluss, spitzen, zahlen, k):
+    import untergrund as U
     q = np.round(h * 10).astype(int); d = np.diff(q, axis=1, prepend=0); d[:, 0] = np.diff(q[:, 0], prepend=0); u = (d.astype("<i2")).view("u1").reshape(-1, 2); ganz = lambda p: np.round(p).astype(int).ravel().tolist()
     daten = dict(nx=h.shape[1], ny=h.shape[0], dx=DX, see=SEE, h=packen(u[:, 0].tobytes() + u[:, 1].tobytes()), ufer=ganz(see), inseln=[ganz(r) for r in inseln], baeche=[[round(a), ganz(p)] for a, p in linien], fluss=ganz(fluss),
-                 orte=[dict(id=k, name=n, ew=e, km2=round(flaeche(p) / 1e6, 1), land=ganz(l), poly=ganz(p)) for k, n, e, l, p in orte], gipfel=[[round(a), b, c] for a, b, c in spitzen], zahlen=zahlen)
+                 orte=[dict(id=k, name=n, ew=e, km2=round(flaeche(p) / 1e6, 1), land=ganz(l), poly=ganz(p)) for k, n, e, l, p in orte], gipfel=[[round(a), b, c] for a, b, c in spitzen], zahlen=zahlen,
+                 themen=[dict(name=n, k=packen(k[q].astype("u1").tobytes()), kl=[[b, f, U.ko(a)] for (_, b, f, *_), a in zip(l, U.km2(k[q], len(l)))]) for n, q, l in (("Gestein", "gestein", U.GESTEIN), ("Boden", "boden", U.BODEN), ("Lebensräume", "leben", U.LEBEN), ("Schutzgebiete", "schutz", U.SCHUTZ))])
     return (HIER / "ansicht_vorlage.html").read_text(encoding="utf-8").replace("@@DATEN@@", json.dumps(daten, separators=(",", ":"), ensure_ascii=False))
 
 
 if __name__ == "__main__":
-    g = G.baue(); h, wasser = g["h"], g["wasser"]; see, inseln = uferlinien()
+    g = grundlage(); h, wasser = g["h"], g["wasser"]; see, inseln = uferlinien()
     orte = [(o[0], o[1], o[2], *grenze(o, h, g["A"], wasser, see, inseln)) for o in ORTE]; linien = baeche(g, see)
     f = g["fluss"]; f = f[(f[:, 1] <= H + 200) & (~innen(see, f[:, 0], f[:, 1]))]; xx = np.arange(0, W, 25); breit = max(innen(see, xx, np.full(xx.shape, y)).sum() * 25 for y in range(16000, 44000, 200)) / 1000
     A0 = flaeche(see); zahlen = dict(wasser=round((A0 - sum(map(flaeche, inseln))) / 1e6, 1), lang=round((see[:, 1].max() - see[:, 1].min()) / 1000, 1), breit=round(breit, 1), ufer=round(laenge(duenn(see, 100)) / 1000), inseln=len(inseln), gipfel=round(float(h.max())), see=SEE)
@@ -260,7 +270,8 @@ if __name__ == "__main__":
     for q in alle:      # auf die Karte kommen die höchsten, mit Abstand zueinander und zum Blattrand
         if 900 < q[1] < W - 900 and 700 < q[2] < H - 900 and all(np.hypot(q[1] - r[1], q[2] - r[2]) > (2300 if q[2] < 24000 else 4500) for r in wahl) and len(wahl) < 46: wahl.append(q)
     (HIER / "Karte Bergsee.svg").write_text(svg(h, see, inseln, orte, linien, f, wahl, zahlen), encoding="utf-8"); (HIER / "Karte Bergsee.glb").write_bytes(glb(h, wasser, orte))
-    if (HIER / "ansicht_vorlage.html").exists(): (HIER / "Karte Bergsee 3D.html").write_text(ansicht(h, see, inseln, orte, linien, f, wahl, zahlen), encoding="utf-8")
+    import untergrund as U
+    k, _ = U.bauen(g, orte); (HIER / "Karte Bergsee 3D.html").write_text(ansicht(h, see, inseln, orte, linien, f, wahl, zahlen, k), encoding="utf-8")
     print("Zahlen", zahlen, f"Uferentwicklung {laenge(duenn(see, 100)) / (2 * np.sqrt(np.pi * A0)):.2f}"); print("Inseln km²", [round(flaeche(r) / 1e6, 3) for r in inseln])
     for k, n, e, l, p in orte: print(n, e, f"{flaeche(p) / 1e6:.2f} km², Landgrenze {laenge(l) / 1000:.1f} km, {len(l)} Punkte")
     print(f"Gipfel im Norden: {len(nord)}, von {nord[-1][0]:.0f} bis {nord[0][0]:.0f} m")
