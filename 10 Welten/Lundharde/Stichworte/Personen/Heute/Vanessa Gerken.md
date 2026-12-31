@@ -6,11 +6,11 @@ welt: "[[Lundharde]]"
 aliases: ["LU-P-00123"]
 alter: 35
 viertel: []
-organisation: []
-rolle: "S 5 · Presse und Medien"
+organisation: ["[[Lundharder Bote]]"]
+rolle: "Redakteurin für Blaulicht und Katastrophenschutz"
 ort: ["[[Lundharder Bote, Redaktion (Reetum)]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Lokalmedien_der_Lundharde"]
+quelle: ["Lokalmedien_der_Lundharde", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Vanessa Gerken
@@ -18,13 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · S 5 · Presse und Medien
+35 Jahre · Redakteurin für Blaulicht und Katastrophenschutz · Lundharder Bote
 
 ## Stichworte
+- macht im Einsatz ehrenamtlich die Pressearbeit der Reetumer Wehr
+- Sie schreibt tagsüber über Einsätze, bei denen sie abends selbst dabei sein könnte
 
 ## Verbunden mit
-- 
+- [[Lundharder Bote]]
 
 ## Fundstellen
+- [[Lokalmedien_der_Lundharde#2 · Der Lundharder Bote]]
 - [[Buch_der_Kreiswehren#Der Führungsstab des Kreises]]
-- [[Lokalmedien_der_Lundharde#Die Redaktion]]

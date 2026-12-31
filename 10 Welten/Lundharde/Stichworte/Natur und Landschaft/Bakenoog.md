@@ -18,7 +18,7 @@ Dünen und Salzwiesen
 - Vorgelagert die Bakenplate, eine Sandbank, die bei jeder Flut untergeht
 
 ## Verbunden mit
-- [[Inselhafen Bakendorp]] · [[Ratsapotheke (Reetum)]] · [[Welle Lundharde]] · [[Das Sturmlicht]]
+- [[Inselhafen Bakendorp]] · [[Ratsapotheke (Reetum)]] · [[Das Sturmlicht]]
 
 ## Fundstellen
 - [[Natur_und_Wetter_der_Lundharde#Bakenoog]]
