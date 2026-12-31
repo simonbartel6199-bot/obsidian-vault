@@ -257,7 +257,7 @@ dokumentart: arbeit
 
 *Firbrook II · [[Running_Gags_Firbrook II#26 · Das Sprichwort an der Tafel|Quelle]]*
 
-**Formel.** Levi Keogh schreibt abends ein verdrehtes Sprichwort an die Schiefertafel. Morgens steht es richtig da, und er verbessert den Fehler. Wer nachts korrigiert, weiß niemand. *(Entwurf)*
+**Formel.** Levi Keogh schreibt abends ein verdrehtes Sprichwort an die Schiefertafel. Morgens steht es richtig da, und er verbessert den Fehler. Wer nachts korrigiert, weiß niemand.
 
 **Wo.** Netzgasse 31, in Levis Küche, morgens um vier; [[Hausbuch_Netzgasse_31 II|Hausbuch Netzgasse 31]].
 
@@ -265,7 +265,7 @@ dokumentart: arbeit
 
 *Firbrook II · [[Running_Gags_Firbrook II#27 · Die leere Kiste|Quelle]]*
 
-**Formel.** Beschriftet Levi Keogh seine leere Kiste für eine neue Begeisterung, steht am nächsten Morgen wieder eine leere daneben. *(Entwurf)*
+**Formel.** Beschriftet Levi Keogh seine leere Kiste für eine neue Begeisterung, steht am nächsten Morgen wieder eine leere daneben.
 
 **Wo.** Netzgasse 31, in Levis Kammer, am Anfang einer neuen Begeisterung; [[Hausbuch_Netzgasse_31 II|Hausbuch Netzgasse 31]].
 
