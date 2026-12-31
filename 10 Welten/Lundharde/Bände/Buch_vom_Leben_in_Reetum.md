@@ -3,13 +3,14 @@ dokumentart: kanon
 ---
 # Buch vom Leben in Reetum
 
-**Zweck:** der Band über die Treffpunkte in Reetum: wohin die Leute gehen, warum und seit wann. Wer wo wohnt, steht in der [[Gesellschaftsstruktur_Reetum|Gesellschaftsstruktur Reetum]], die Menschen im [[Buch_der_Menschen_Reetum|Buch der Menschen Reetum]], die Gebäude im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], die Termine im [[Jahrbuch_Reetum|Jahrbuch Reetum]].
+Ausgelagertes Buch zum *Stadtbuch Reetum* — die gelbe Hälfte des Doppelkapitels. Es steht neben der *Gesellschaftsstruktur Reetums* und beantwortet dieselbe Frage von der anderen Seite: nicht wer wo wohnt, sondern **wohin die Leute gehen**.
 
-**Gliederung:** 1 Kaiviertel · 2 Marktviertel · 3 Speicherviertel · 4 Mühlenviertel · 5 Nordhörn · 6 Außerhalb der Mauer
+> **Zuschnitt:** Keine Ortsbeschreibungen — die liefert der Gebäudeführer. Hier zählt die soziale Funktion: wer geht hin, warum, seit wann.
+> Drei bis sechs Treffpunkte je Viertel, gemischt aus alteingesessenen und neueren Orten. Wiederkehrende Ereignisse werden nur verwiesen, nicht dupliziert.
 
 ---
 
-## 1 · Kaiviertel
+## Kaiviertel
 
 **Der Fischmarkt** — die erste Adresse des Viertels, seit es das Viertel gibt. Wer morgens zwischen sechs und acht kommt, trifft dieselben Gesichter; wer später kommt, kauft, was übrig ist. Sonja Bergs Stand ist der Fixpunkt, an dem man erfährt, welches Boot draußen war und wer nicht zurück ist.
 
@@ -19,13 +20,13 @@ dokumentart: kanon
 
 **Die Eismanufaktur** — der Ort im Wandel. Seit 2016 da, im Sommer Schlange bis auf die Straße, überwiegend Gäste und Studierende. Die alten Promenadenläden haben lange gebraucht, sich damit abzufinden, dass vor Ellen Voss' Tür mehr Leute stehen als vor allen anderen zusammen — inzwischen schicken sie sich gegenseitig Kundschaft.
 
-**Ole-Heinz Lassens Bank** — die dritte Bank von Norden an der Promenade. Kein Ort im eigentlichen Sinn, aber jeder weiß, wer dort morgens sitzt. Wer eine Frage über die Fährverbindungen hat oder einfach reden will, setzt sich dazu; „die dänische Bank“ nennen es die, die den Witz kennen.
+**Ole-Heinz Lassens Bank** — die dritte Bank von Norden an der Promenade. Kein Ort im eigentlichen Sinn, aber jeder weiß, wer dort morgens sitzt. Wer eine Frage über die Fährverbindungen hat oder einfach reden will, setzt sich dazu; „die dänische Bank" nennen es die, die den Witz kennen.
 
-**Wiederkehrend:** Hafenfest und Regatta bringen das Viertel einmal im Jahr an seine Grenzen.
+*Wiederkehrend: Hafenfest und Regatta bringen das Viertel einmal im Jahr an seine Grenzen — Termine im Jahrbuch.*
 
 ---
 
-## 2 · Marktviertel
+## Marktviertel
 
 **Der Reetumer Ratskeller** — das Haus, in dem die Stadt sich selbst trifft. Mittags die Verwaltung, abends alle anderen. Wer wissen will, worüber im Rathaus gesprochen wurde, kommt gegen halb eins. Hauke Petersen erzählt nichts weiter, aber er hört alles.
 
@@ -37,11 +38,11 @@ dokumentart: kanon
 
 **Die versteckten Höfe** — vier davon öffentlich, aber nur, wenn man den Durchgang kennt. Die beiden mit Spielplätzen sind das Wohnzimmer der wenigen Familien im Viertel; die beiden anderen gehören denen, die dort seit Jahrzehnten wohnen.
 
-**Wiederkehrend:** Wochenmarkt, Jahrmarkt, Weihnachtsmarkt und das Höfefest.
+*Wiederkehrend: Wochenmarkt, Jahrmarkt, Weihnachtsmarkt und das Höfefest — Termine im Jahrbuch.*
 
 ---
 
-## 3 · Speicherviertel
+## Speicherviertel
 
 **Das Gasthaus „Zur Speicherwaage“** — der alteingesessene Pol, seit 1989 dieselbe Karte und dieselben Papierdecken. Mittags die Handwerker und Lagerhalter aus dem Viertel, abends die Älteren, die schon vorher da waren. Doris Kuhlmann kennt jeden mit Vornamen und niemanden mit Nachnamen.
 
@@ -53,11 +54,11 @@ dokumentart: kanon
 
 **Die Stadtbibliothek** — tagsüber der stillste Ort des Viertels und der einzige, an dem sich Studierende und Schulkinder mischen. Marlene Blatt duldet, dass am hinteren Tisch gelernt und nicht ausgeliehen wird. Alle vierzehn Tage donnerstagabends der Buchclub.
 
-**Wiederkehrend:** Die Nacht der Museen, wenn Stadtmuseum, Handelsmuseum und Museum 1683 gleichzeitig öffnen und das Viertel voll wird.
+*Wiederkehrend: die Nacht der Museen, wenn Stadtmuseum, Handelsmuseum und Museum 1683 gleichzeitig öffnen und das Viertel voll wird — Termin im Jahrbuch.*
 
 ---
 
-## 4 · Mühlenviertel
+## Mühlenviertel
 
 **Antje Sierks Laden** — der Mittelpunkt des Viertels. Man geht nicht nur zum Einkaufen hin, sondern auch, um zu erfahren, wer krank ist und wer wieder zu Hause. Marga Thies steht vormittags an der Kasse, und wer sie erwischt, bleibt länger als geplant.
 
@@ -65,17 +66,17 @@ dokumentart: kanon
 
 **Das Hoftor von Almut Sieh** — Eier an der Selbstbedienungstheke, Kinder dürfen füttern. Nachmittags stehen dort mehr Erwachsene als nötig, weil ihre Kinder noch nicht gehen wollen.
 
-**Bahnsens Remise am Bardautor** — der Fahrradverleih ist gleichzeitig die Werkstatt des Viertels. Kurt Bahnsen repariert, was hereinkommt, auch fremde Räder; wer wartet, sitzt auf der Bank davor. Nele Bahnsen hat inzwischen ihre eigene Stammkundschaft, die lieber nachmittags kommt.
+**Bahnsens Remise am Bardautor** — der Fahrradverleih ist gleichzeitig die Werkstatt des Viertels. Kurt Bahnsen repariert, was hereinkommt, auch fremde Räder; wer wartet, sitzt auf der Bank davor. Nele hat inzwischen ihre eigene Stammkundschaft, die lieber nachmittags kommt.
 
 **Gudrun Peltz' Gartenzaun** — kein Treffpunkt mit Öffnungszeiten, aber jeder in der Straße bleibt dort stehen. Im Spätsommer liegt auf dem Mäuerchen, was sie nicht mehr essen kann, und niemand geht mit leeren Händen vorbei.
 
 **Der Alte Kirchhof von St. Jürgen** — als Grünanlage zugänglich, aber kaum jemand nutzt ihn außer den Ältesten des Viertels, die dort ihre Runde drehen. Der ruhigste Ort in Reetum.
 
-**Wiederkehrend:** Erntedank und Mahlfest an der Mühle.
+*Wiederkehrend: Erntedank und Mahlfest an der Mühle — Termin im Jahrbuch.*
 
 ---
 
-## 5 · Nordhörn
+## Nordhörn
 
 **Ayse Terzis Salon** — zwei Stühle, Termine nur telefonisch, und die eigentliche Nachrichtenzentrale des Viertels. Wer wissen will, was los ist, braucht keinen Termin, sondern nur einen Grund vorbeizuschauen. Terzi gibt nichts weiter, was ihr im Vertrauen gesagt wurde, und alle wissen das.
 
@@ -89,11 +90,11 @@ dokumentart: kanon
 
 **Die Bushaltestelle am Nordertor** — Umsteigepunkt für alle, die morgens von auswärts zur Schule kommen. Vor halb acht der vollste Ort der Stadt, danach der leerste.
 
-**Wiederkehrend:** Kirchweih und der Sankt-Hans-Abend, den der dänische Kulturverein mit der Gemeinde vorbereitet.
+*Wiederkehrend: Kirchweih und der Sankt-Hans-Abend, den der dänische Kulturverein mit der Gemeinde vorbereitet — Termine im Jahrbuch.*
 
 ---
 
-## 6 · Außerhalb der Mauer
+## Außerhalb der Mauer
 
 **Die Bahnhofsgaststätte** — der einzige Ort der Stadt, der um halb sechs öffnet. Morgens die Pendler und Frühschichten, tagsüber Wartende, abends die, die den letzten Zug verpasst haben. Rita Balzer kennt beide Gruppen und hält sie auseinander.
 
@@ -101,9 +102,10 @@ dokumentart: kanon
 
 **Das Vereinshaus der Kleingärten** — mit dem Platz unter der alten Linde davor. Formell für Versammlungen, tatsächlich der Ort, an dem sich die Parzellenbesitzer im Sommer abends treffen. Erwin Kalb sitzt fast immer dort, und wer neu dazukommt, bekommt von ihm Setzlinge und ungefragt Ratschläge.
 
-**Der Handwerkerhof im Lokschuppen** — zwei Stände an der Drehscheibe, die übrigen drei gehören dem Eisenbahnverein. Untereinander wird geliehen, geschweißt und geholfen, ohne dass Rechnungen geschrieben werden. An Museumstagen ist der Hof voller Fremder, was die Handwerker mit gemischten Gefühlen ertragen.
+**Der Handwerkerhof im Lokschuppen** — zwei Stände an der Drehscheibe, die übrigen drei gehören dem Eisenbahnverein.
+Untereinander wird geliehen, geschweißt und geholfen, ohne dass Rechnungen geschrieben werden. An Museumstagen ist der Hof voller Fremder, was die Handwerker mit gemischten Gefühlen ertragen.
 
 **Der Bahnhofsvorplatz** — kein Aufenthaltsort, aber der Ort, an dem sich alle Wege kreuzen: ZOB, Taxen, Fahrradstation, Kiosk. Ansgar Petschs Kiosk ist die einzige Konstante darin.
 
-**Wiederkehrend:** Die Museumsfahrten des Eisenbahnvereins, das Sportfest im Juli und das Feuerwehrfest im August.
+*Wiederkehrend: die Museumsfahrten des Eisenbahnvereins, das Sportfest im Juli und das Feuerwehrfest im August — Termine im Jahrbuch.*
 

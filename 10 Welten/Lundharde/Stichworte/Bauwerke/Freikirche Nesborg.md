@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["N-40"]
-liegt_in: "[[Sülzviertel]]"
+liegt_in: "[[Nesborg]]"
 nummer: N-40
 stufe: "B"
 zeit: "Werkstatthalle, frühes 20. Jahrhundert"
@@ -23,7 +23,7 @@ Baujahr: Werkstatthalle, frühes 20. Jahrhundert · Stil: Backstein mit Sheddach
 - Seit 1989 in der umgebauten Halle, rund 500 Mitglieder — die mit Abstand jüngste Gemeinde des Kreises
 
 ## Verbunden mit
-- [[Sülzviertel]] · [[Micha Roth]] · [[Tobias Grothe]] · [[Gerberstraße]]
+- [[Nesborg]] · [[Micha Roth]] · [[Tobias Grothe]] · [[Sülzviertel]] · [[Gerberstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-40 · Freikirche Nesborg · B]]

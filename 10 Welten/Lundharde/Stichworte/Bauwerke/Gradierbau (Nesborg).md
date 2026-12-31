@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["N-26", "Gradierbau"]
-liegt_in: "[[Kurpark und Landzunge]]"
+liegt_in: "[[Nesborg]]"
 nummer: N-26
 stufe: "A"
 zeit: "um 1600"
@@ -28,7 +28,7 @@ Baujahr: um 1600 · Stil: Gradierwerk, Holzkonstruktion mit Reisigwänden · Sta
 - Heute: Freiluftinhalatorium des Kurbetriebs
 
 ## Verbunden mit
-- [[Kurpark und Landzunge]] · [[Kurpark (Nesborg)]]
+- [[Nesborg]] · [[Kurpark (Nesborg)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-26 · Gradierbau · A]]

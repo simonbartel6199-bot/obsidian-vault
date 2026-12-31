@@ -23,7 +23,7 @@ Baujahr: späteres 20. Jahrhundert · Stil: Hafen-Zweckbau, Terminal · Standort
 - Ein Liegeplatz mit eigenem Terminalgebäude, getrennt vom Fähranleger
 
 ## Verbunden mit
-- [[Norderhavn]] · [[Norderhavn (K-41)]]
+- [[Norderhavn]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-20 · Kreuzfahrtkai · B]]

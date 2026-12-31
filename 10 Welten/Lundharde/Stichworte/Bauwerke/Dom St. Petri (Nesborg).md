@@ -5,7 +5,7 @@ welt: "[[Lundharde]]"
 aliases: ["N-01", "Dom St. Petri"]
 liegt_in: "[[Domhalbinsel]]"
 nummer: N-01
-stufe: "G"
+stufe: "—"
 zeit: "ab 1170, Ausbau bis ins 16. Jahrhundert"
 stil: "Gotik mit Renaissance-Überformung"
 adresse: "Domplatz 1"
@@ -20,7 +20,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 Baujahr: ab 1170, Ausbau bis ins 16. Jahrhundert · Stil: Gotik mit Renaissance-Überformung · Standort: Domblock auf der Domhalbinsel · Adresse: Domplatz 1
 
 ## Stichworte
-- Eigenes Bauwerksbuch: [[Dom_St_Petri|Dom St. Petri]], mit Fenstern, Ausstattung und Rundgang · Grundriss: [[10 Welten/Lundharde/Plaene/Dom/Dom_St_Petri_Grundriss.svg|Dom St Petri Grundriss]]
+- Eigenes Häuserbuch — die exakte Architektur steht hier, Funktionen, Fenster, Ausstattung und Geschichte im Kompendium
 - Grundriss und Maße: Dreischiffige Basilika mit Querschiff, rundem Ostende und Chorumgang
 - Die Westfassade: Weißer Kalkstein aus den Brüchen bei Wittenburg — die einzige Seite, die nicht aus Backstein besteht
 - Die übrigen Fassaden: Backstein
@@ -32,9 +32,7 @@ Baujahr: ab 1170, Ausbau bis ins 16. Jahrhundert · Stil: Gotik mit Renaissance-
 - [[Domhalbinsel]] · [[Christmette]] · [[Domkonzert]] · [[Der Schatz der Lundburg]] · [[Domchor Nesborg]]
 
 ## Fundstellen
-- [[Gebaeudefuehrer_der_Lundharde#N-01 · Dom St. Petri · G]]
-- [[Dom_St_Petri#Zuschnitt]]
-- [[Dom_St_Petri#Steckbrief]]
+- [[Gebaeudefuehrer_der_Lundharde#N-01 · Dom St. Petri · —]]
 - [[Gemeindebuch_der_Lundharde#2 · Bistum Nesborg und Dom]]
 - [[Musikszene_der_Lundharde#6 · Wo gespielt wird]]
 - [[Stadtbuch_Nesborg#Der Dom St. Petri]]

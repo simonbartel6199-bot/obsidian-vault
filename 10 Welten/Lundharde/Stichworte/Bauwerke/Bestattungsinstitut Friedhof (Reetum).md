@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["R-48", "Bestattungsinstitut Friedhof"]
-liegt_in: "[[Mühlenviertel]]"
+liegt_in: "[[Reetum]]"
 nummer: R-48
 stufe: "C"
 zeit: "Mühlenviertel-Haus, 19. Jahrhundert"
@@ -23,7 +23,7 @@ Baujahr: Mühlenviertel-Haus, 19. Jahrhundert · Stil: schlicht, mit Wirtschafts
 - Eines der schlichteren Mühlenviertel-Häuser, freistehend mit Garten — die Kapelle im ehemaligen Wirtschaftsgebäude dahinter untergebracht
 
 ## Verbunden mit
-- [[Mühlenviertel]] · [[Heinrich Friedhof]] · [[Sackstraße]]
+- [[Reetum]] · [[Heinrich Friedhof]] · [[Mühlenviertel]] · [[Sackstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-48 · Bestattungsinstitut Friedhof · C]]

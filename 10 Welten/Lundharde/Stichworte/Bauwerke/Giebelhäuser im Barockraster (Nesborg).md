@@ -6,8 +6,6 @@ aliases: ["N-10", "Giebelhäuser im Barockraster"]
 liegt_in: "[[Marktviertel (Nesborg)]]"
 nummer: N-10
 stufe: "E"
-zeit: "Wiederaufbau nach 1683"
-stil: "Barock, geplante Reihenbebauung"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +14,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: Wiederaufbau nach 1683 · Stil: Barock, geplante Reihenbebauung · Standort: Marktviertel und angrenzende Straßen
+Standort: Marktviertel und angrenzende Straßen
 
 ## Stichworte
 - Ein Ensemble, kein Einzelbau — die Bebauung des Wiederaufbaus nach 1683

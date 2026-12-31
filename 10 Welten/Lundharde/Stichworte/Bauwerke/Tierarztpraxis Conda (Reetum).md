@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["R-49", "Tierarztpraxis Conda"]
-liegt_in: "[[Mühlenviertel]]"
+liegt_in: "[[Reetum]]"
 nummer: R-49
 stufe: "C"
 zeit: "Mühlenviertel-Wohnhaus, 19. Jahrhundert"
@@ -23,7 +23,7 @@ Baujahr: Mühlenviertel-Wohnhaus, 19. Jahrhundert · Stil: Backstein mit Garten 
 - Ehemaliges Wohnhaus mit Garten, Praxisräume im Erdgeschoss, der alte Schuppen dahinter zum Großtier-Behandlungsraum umgebaut
 
 ## Verbunden mit
-- [[Mühlenviertel]] · [[Dr. Anna Conda]] · [[Radmacherstraße]]
+- [[Reetum]] · [[Dr. Anna Conda]] · [[Mühlenviertel]] · [[Radmacherstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-49 · Tierarztpraxis Conda · C]]

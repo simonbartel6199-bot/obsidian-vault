@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["R-54", "Studio"]
-liegt_in: "[[Speicherviertel]]"
+liegt_in: "[[Reetum]]"
 nummer: R-54
 stufe: "B"
 zeit: "Speicher 18. Jahrhundert"
@@ -23,7 +23,7 @@ Baujahr: Speicher 18. Jahrhundert · Stil: Backsteinspeicher mit Blendnischen un
 - Bürgerfernsehen eines kleinen Vereins, wöchentliches Magazin freitags, dazu monatliches Wyker-Interview
 
 ## Verbunden mit
-- [[Speicherviertel]] · [[Doreen Halskov]] · [[Timo Reetz]] · [[Königstraße]]
+- [[Reetum]] · [[Doreen Halskov]] · [[Timo Reetz]] · [[Königstraße]] · [[Speicherviertel]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-54 · Lundharde TV, Studio · B]]

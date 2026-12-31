@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["R-59", "Galerie am Kai"]
-liegt_in: "[[Kaiviertel]]"
+liegt_in: "[[Reetum]]"
 nummer: R-59
 stufe: "B"
 zeit: "Schifferhaus, 18./19. Jahrhundert"
@@ -23,7 +23,7 @@ Baujahr: Schifferhaus, 18./19. Jahrhundert · Stil: niedriger Backsteinbau, hafe
 - Jünger und kleiner, seit 2016. Inhaberin Bente Sörensen (34), zeigt regionale Nachwuchskünstler, wechselnde Ausstellungen alle sechs Wochen
 
 ## Verbunden mit
-- [[Kaiviertel]] · [[Bente Sörensen]] · [[Am Kai]]
+- [[Reetum]] · [[Bente Sörensen]] · [[Kaiviertel]] · [[Am Kai]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-59 · Galerie am Kai · B]]

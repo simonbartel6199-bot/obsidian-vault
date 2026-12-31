@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["R-50", "Redaktion"]
-liegt_in: "[[Marktviertel (Reetum)]]"
+liegt_in: "[[Reetum]]"
 nummer: R-50
 stufe: "C"
 zeit: "Kaufmannshaus, Marktviertel"
@@ -23,7 +23,7 @@ Baujahr: Kaufmannshaus, Marktviertel · Stil: Backstein mit Treppengiebel · Sta
 - Redaktionsräume im Obergeschoss eines Kaufmannshauses, Druckerei ausgelagert
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Krämerstraße]]
+- [[Reetum]] · [[Krämerstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-50 · Lundharder Bote, Redaktion · C]]

@@ -21,7 +21,7 @@ Standort: neben Nord- und Südbecken, Norderhavn · Adresse: Silostraße 1
 - Eigener Liegeplatz neben Nord- und Südbecken
 
 ## Verbunden mit
-- [[Norderhavn]] · [[Silostraße]] · [[Norderhavn (K-41)]]
+- [[Norderhavn]] · [[Silostraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-22 · Silos und Schüttgutliegeplatz · C]]

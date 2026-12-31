@@ -25,7 +25,7 @@ Baujahr: 20. Jahrhundert, mehrfach erweitert · Stil: Zweckbau · Standort: Ostk
 - Der Betrieb: Mehrere Abfahrten täglich auf allen drei Linien, LKW-Verkehr rund um die Uhr, Pkw-Verkehr saisonal verstärkt im Sommer
 
 ## Verbunden mit
-- [[Norderhavn]] · [[Terminalstraße]] · [[Norderhavn (K-41)]]
+- [[Norderhavn]] · [[Terminalstraße]] · [[Sundbrücke (Norderhavn)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-19 · Fähranleger Skandinavien · A]]

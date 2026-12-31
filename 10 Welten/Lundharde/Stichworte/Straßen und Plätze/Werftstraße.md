@@ -17,7 +17,7 @@ Werftstraße — zur Werft im Nordwesten
 ## Stichworte
 
 ## Verbunden mit
-- [[Norderhavn]]
+- [[Norderhavn]] · [[Werft Norderhavn]]
 
 ## Fundstellen
 - [[Hafenbuch_Norderhavn#Die Straßen]]

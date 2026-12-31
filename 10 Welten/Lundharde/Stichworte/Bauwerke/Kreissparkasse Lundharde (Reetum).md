@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["R-44"]
-liegt_in: "[[Marktviertel (Reetum)]]"
+liegt_in: "[[Reetum]]"
 nummer: R-44
 stufe: "A"
 zeit: "Kern 1680 als Kaufmannshaus, Bankumbau 1897"
@@ -25,7 +25,7 @@ Baujahr: Kern 1680 als Kaufmannshaus, Bankumbau 1897 · Stil: Barockkern mit gr�
 - Die Raumaufteilung: Die Schalterhalle — bei der Sanierung 1987 bewusst nicht modernisiert, sondern auf den barocken Originalzustand zurückgeführt: dunkel getäfelte Wände, eine bemalte Kassettendecke mit Kaufmannssymbolen aus der Bauzeit, schmiedeeiserne Schaltergitter …
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Kreissparkasse Lundharde]] · [[Hartmut Pfennig]] · [[Krämerstraße]]
+- [[Reetum]] · [[Kreissparkasse Lundharde]] · [[Hartmut Pfennig]] · [[Krämerstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-44 · Kreissparkasse Lundharde · A]]

@@ -3,13 +3,14 @@ dokumentart: kanon
 ---
 # Buch vom Leben in Nesborg
 
-**Zweck:** der Band über die Treffpunkte in Nesborg: wohin die Leute gehen, warum und seit wann. Wer wo wohnt, steht in der [[Gesellschaftsstruktur_Nesborg|Gesellschaftsstruktur Nesborg]], die Menschen im [[Buch_der_Menschen_Nesborg|Buch der Menschen Nesborg]], die Gebäude im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], die Termine im [[Jahrbuch_Nesborg|Jahrbuch Nesborg]].
+Ausgelagertes Buch zum *Stadtbuch Nesborg* — die gelbe Hälfte des Doppelkapitels. Es steht neben der *Gesellschaftsstruktur Nesborgs* und beantwortet dieselbe Frage von der anderen Seite: nicht wer wo wohnt, sondern **wohin die Leute gehen**.
 
-**Gliederung:** 1 Domhalbinsel · 2 Marktviertel · 3 Sandviertel · 4 Sülzviertel · 5 Kurpark und Landzunge
+> **Zuschnitt:** Keine Ortsbeschreibungen — die liefert der Gebäudeführer. Hier zählt die soziale Funktion: wer geht hin, warum, seit wann.
+> Drei bis sechs Treffpunkte je Viertel, gemischt aus alteingesessenen und neueren Orten. Wiederkehrende Ereignisse werden nur verwiesen, nicht dupliziert.
 
 ---
 
-## 1 · Domhalbinsel
+## Domhalbinsel
 
 **Der Domplatz** — der ruhigste Platz der Stadt und im Sommer der kühlste. Mittags sitzt halb Nesborg auf den Bänken unter den Linden, nachmittags gehören sie den Besuchern. Wer sich auf der Halbinsel verabredet, verabredet sich hier.
 
@@ -25,11 +26,11 @@ dokumentart: kanon
 
 **Das Café am Domplatz** — der Ort im Wandel, seit drei Jahren in einem ehemaligen Ladenlokal. Lone Mehrens und Mia Tychsen rösten selbst und kochen mittags eine Suppe. Die Jüngeren treffen sich hier, die Führungsgäste sowieso — und ein Teil der alteingesessenen Nachbarschaft betritt es aus Prinzip nicht.
 
-**Wiederkehrend:** Weihnachtsmarkt und Martinsfest auf dem Domplatz.
+*Wiederkehrend: Weihnachtsmarkt und Martinsfest auf dem Domplatz — Termine im Jahrbuch.*
 
 ---
 
-## 2 · Marktviertel
+## Marktviertel
 
 **Der Wochenmarkt** — **montags und donnerstags**. Renate Timmermanns Fischstand ist der Fixpunkt; wer wissen will, was gefangen wurde, geht dorthin, bevor er etwas kauft.
 
@@ -39,7 +40,7 @@ dokumentart: kanon
 
 **Der Bahnhof** — kein Aufenthaltsort, aber der Punkt, an dem die Stadt jeden Morgen und jeden Nachmittag durchläuft. Schüler zur Oberstufe, Pendler nach Reetum, Kurgäste mit Koffern. Klaus-Jürgen Deichmann steht davor, wenn ein Zug kommt.
 
-**Die Kneipe „Zum Anker“ an der Großen Bäckerstraße** — die einzige des Viertels, alteingesessen, laut, ohne Anspruch. Wer am Markt arbeitet, geht nach Feierabend dorthin.
+**Die Kneipe „Zum Anker" an der Großen Bäckerstraße** — die einzige des Viertels, alteingesessen, laut, ohne Anspruch. Wer am Markt arbeitet, geht nach Feierabend dorthin.
 
 **Die Rathaustreppe** — die doppelläufige Freitreppe an der Südseite. Kein Treffpunkt im Wortsinn, aber der Ort, an dem in Nesborg fotografiert wird: Hochzeiten, Schulabschlüsse, Vereinsjubiläen. Wer heiratet, steht dort, und wer vorbeikommt, bleibt stehen.
 
@@ -47,7 +48,7 @@ dokumentart: kanon
 
 ### Die Marktstände
 
-**Montags und donnerstags, 7 bis 13 Uhr**, auf dem Markt. Zwölf Stände; die Erzeugerstände kommen **aus dem ganzen Kreis**. Mehrere Höfe beschicken beide Wochenmärkte, weil die Mengen für einen allein zu groß wären.
+**Montags und donnerstags, 7 bis 13 Uhr**, auf dem Markt. Zwölf Stände; die Erzeugerstände kommen **aus dem ganzen Kreis** — von der Autobahn im Osten bis zum westlichen Kreisrand. Mehrere Höfe beschicken beide Wochenmärkte, weil die Mengen für einen allein zu groß wären.
 
 | Stand | Betrieb | Wer steht dort |
 |---|---|---|
@@ -66,11 +67,11 @@ dokumentart: kanon
 
 **Zwei Betriebe stehen auf beiden Märkten:** Bargenhof mit Gemüse und Heidkate mit Honig — bei Eilts fährt er nach Nesborg, seine Frau nach Reetum.
 
-**Wiederkehrend:** Wochenmarkt, städtische Termine und der Weihnachtsmarkt, der auf dem Domplatz stattfindet.
+*Wiederkehrend: Wochenmarkt, städtische Termine und der Weihnachtsmarkt, der auf dem Domplatz stattfindet — Termine im Jahrbuch.*
 
 ---
 
-## 3 · Sandviertel
+## Sandviertel
 
 **Am Sande** — das Wohnzimmer des Viertels und der einzige offene Raum. Spielplatz an der einen Seite, Bänke unter den Linden an der anderen, im Sommer Boule und Feierabendrunden. Wer sich trifft, trifft sich dort, weil es sonst nirgends Platz gibt.
 
@@ -88,11 +89,11 @@ dokumentart: kanon
 
 Geführt von **Delphine Ahlmann (33)**. Man geht hin, wenn etwas zu feiern ist. Reservierung nötig, auch an einem Dienstag im November.
 
-**Wiederkehrend:** Jahrmarkt, Volksfeste und Sommerkonzerte auf Am Sande.
+*Wiederkehrend: Jahrmarkt, Volksfeste und Sommerkonzerte auf Am Sande — Termine im Jahrbuch.*
 
 ---
 
-## 4 · Sülzviertel
+## Sülzviertel
 
 **Mareike Ubbens Kneipe an der Wallstraße** — öffnet um elf, weil die Handwerker mittags essen. Zwei Zapfhähne, ein Kicker, Tagesgericht. Der wichtigste Raum des Viertels und der einzige, in dem sich Betriebe begegnen, die sonst nur telefonieren.
 
@@ -106,7 +107,7 @@ Geführt von **Delphine Ahlmann (33)**. Man geht hin, wenn etwas zu feiern ist. 
 
 ---
 
-## 5 · Kurpark und Landzunge
+## Kurpark und Landzunge
 
 **Der Wandelweg** — zweimal täglich in derselben Richtung, morgens und vor dem Abendessen. Die Stammgäste kennen einander vom Gehen, ohne je ein Gespräch angefangen zu haben. Wer gegen den Strom läuft, fällt auf.
 
@@ -120,4 +121,4 @@ Geführt von **Delphine Ahlmann (33)**. Man geht hin, wenn etwas zu feiern ist. 
 
 **Mads Dalgaards Hafenmeisterei** — Liegeplätze und Papiere offiziell, tatsächlich die Stelle, an der alles zusammenläuft, was auf dem Wasser passiert.
 
-**Wiederkehrend:** Kurkonzerte im Sommer, bei Regen im Kurhaus.
+*Wiederkehrend: Kurkonzerte im Sommer, bei Regen im Kurhaus — Termine im Jahrbuch.*
