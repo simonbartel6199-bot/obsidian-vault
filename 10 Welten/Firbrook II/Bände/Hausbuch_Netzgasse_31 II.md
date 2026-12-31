@@ -9,7 +9,7 @@ dokumentart: kanon
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-**Pläne:** `Plaene/Netzgasse_31/Netzgasse_31_Lageplan.svg` (Lageplan), `Netzgasse_31_Grundrisse.svg` (Grundrisse unmöbliert) und `Netzgasse_31_Grundrisse_moebliert.svg` (möbliert), erzeugt von den Skripten daneben.
+**Pläne:** `Plaene/Netzgasse_31/Netzgasse_31_Lageplan.svg` (Lageplan), `Netzgasse_31_Grundrisse.svg` (Grundrisse unmöbliert), `Netzgasse_31_Grundrisse_moebliert.svg` (möbliert) und `Netzgasse_31_Garten.svg` (Garten), erzeugt von den Skripten daneben.
 
 **Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Garten.
 
@@ -124,8 +124,6 @@ Gegenüber liegt der **Speicher**, der größte Raum im Haus. Hier lagert, was v
 
 ## 4 · Räume im Detail
 
-*(Entwurf)*
-
 **Für alle Räume:** Die Wände sind weiß gekalkt und ein wenig uneben, unter den niedrigen Decken im Erdgeschoss laufen dunkle Balken. In der Diele und den beiden Küchen liegt ein Boden aus roten Ziegeln, in der Stube und oben sind es breite, alte Dielen, im Bad kleine Fliesen in Blau und Weiß. Geheizt wird mit den beiden Holzherden am Schornstein und einer Wärmepumpe im Garten. Jede Fensterbank ist tief genug, um darauf etwas abzustellen, und meistens hat das auch jemand getan.
 
 ### Erdgeschoss
@@ -186,4 +184,34 @@ Rechts ist **Forrests Hälfte**. In der Ecke wacht die **Rüstung des Legionärs
 
 ## 5 · Garten
 
-*(offen)*
+*(Entwurf)*
+
+**Auf einen Blick.** Vorn wird gesessen, in der Mitte wird gearbeitet, und hinten passiert nichts, jedenfalls bis jemand Feuer macht. An der Nordwand des Hauses stapelt sich neben der Hintertür das Brennholz, Scheit auf Scheit und auf Stoß, denn das macht Forrest. Weiter östlich brummt die **Wärmepumpe**, ein tiefes B, sagt Levi. An der westlichen Ecke fängt eine **Regentonne** auf, was vom Dach kommt.
+
+**Das Gemüse.** Die vier Beete sind **Levis Revier**. Auf dem Friedhof hat er gelernt, wie man ordentlich harkt, und so sieht es hier auch aus: Kürbis, Kohl, Bohnen und Kartoffeln, vorweg Radieschen und Salat, alles in Reihen, an denen man ein Lineal prüfen könnte. Am Ende jeder Reihe steckt ein Schild, und sobald sie abgeerntet ist, schreibt Levi es um. „Radieschen. Sie hatten es eilig.“ Oder: „Kopfsalat. Zu früh geschossen.“ Er gießt jeden Abend und erkundigt sich dabei nach dem Befinden. Die Bohnen antworten nicht, aber sie wachsen, und Forrest bekommt trotzdem immer noch einen Sack dazu.
+
+**Moos und Glockenblumen.** Beide Beete stammen aus Wochen, in denen Levi alles über ein Thema wissen wollte. Die **Glockenblumen** blühen im Juni blau und passen dann genau zum Haus. Das **Moosbeet** liegt hinter dem Schuppen im Schatten und braucht nichts außer Ruhe. Levi besucht es gelegentlich.
+
+**Der „Gartenteich“.** Östlich vom Schuppen verläuft in zwei sauberen Knicken ein **Schützengraben**, gut sechs Meter lang, einen Meter breit und an den Wänden mit Weide verflochten. Forrest hat ihn in einem einzigen Frühjahr ausgehoben, um in Übung zu bleiben. Als die Nachbarn fragten, was das werde, sagte er: „Ein Gartenteich.“ In der folgenden Woche regnete es sechs Tage lang, und seitdem stimmt es. Heute schwimmen **Seerosen** darin, am Rand blühen Schwertlilien, und im Frühjahr ziehen Frösche ein. Forrest führt sie als Verstärkung.
+
+**Vor dem Netzschuppen.** Unter dem Vordach stehen zwei **Holzstühle** für die Abende, an denen es regnet. Von dort hört man die Tropfen auf den Pfannen und Forrest darunter. Beide kommen ohne Pause aus.
+
+**Unter den Obstbäumen.** Zwischen **Apfelbaum** und **Birnbaum** hängt eine **Hängematte** aus einem alten Fischernetz, gut fünf Meter von Stamm zu Stamm, mit einer Decke darin. Hier gilt die einzige Hausregel, die Levi je aufgestellt hat: In der Hängematte wird nicht erzählt. Forrest hält sich daran. Er stellt sich daneben und schweigt so auffällig, dass Levi nach fünf Minuten fragt, was los ist.
+
+**Die Feuerstelle.** Weit genug weg von Bäumen und Schuppen liegt ein Kreis aus Flusssteinen mit fünf **Baumstämmen** zum Sitzen. Darüber passt ein Dreibein, und an das Dreibein passt der Sechzig-Liter-Topf. Montags kommt hier die halbe Netzgasse zusammen, um beim Aufessen vom Sonntag zu helfen. Nach dem zweiten Teller beginnt Forrest zu erzählen, und Levi stellt die Fragen, die sonst keiner stellt. Es wird immer später, als alle vorhatten.
+
+**Die Vogelhäuser.** Fünf Stück stehen auf Pfosten im Garten, alle rot und alle selbst gebaut. Zwei sind von Levi: eines sieht aus wie die Blockkirche in Glenhaven, das andere wie ein Müllwagen, mit dem Einflugloch hinten, wo man einwirft. Drei sind von Forrest und haben Schießscharten. Die Meisen ziehen am liebsten in den Müllwagen.
+
+**Die Katze.** Sie ist grau getigert, gehört niemandem und wohnt hier. Einen Namen hat sie nicht. Forrest redet sie mit ihrem Dienstgrad an, und da er sie jedes Jahr befördert, ist sie inzwischen Oberst. Morgens um vier sitzt sie auf der Fensterbank in Levis Küche und bekommt etwas von der Butter, um sieben sitzt sie bei Forrest und hat noch nichts gehabt. Beide wissen nichts voneinander. Den Rest des Tages verbringt sie unter den Vogelhäusern und schaut hinauf wie andere Leute in ein Schaufenster. Gekauft hat sie bisher nie.
+
+**Vorgarten.** Gras, der Weg zur Haustür und die **Bank** unter dem Fenster. Mehr braucht er nicht, denn die Unterhaltung kommt von allein vorbei.
+
+**Wer sich kümmert.** Levi um Gemüse, Moos, Blumen und Obst. Forrest um Holz, Feuer, Graben und den Zaun, den er jeden Morgen abschreitet. Das Gras mäht er mit der Sense, und zwar in Formation. Wer die Katze füttert, ist offiziell ungeklärt.
+
+**Über das Jahr.** Im März werden die Beete geharkt, und die Frösche rücken ein. Im Mai blühen die Obstbäume, und Levi schläft darunter ein statt auf der Bank. Im Sommer gibt es Kirschen, so viele man erreicht, und den Rest holen die Vögel. Im Herbst kommen Kürbisse, Äpfel und Birnen herein, und die Nachbarn finden Tüten an ihren Türen. Im Winter liegt Schnee auf der Wiese, bis zur Feuerstelle führt eine Spur, und daneben läuft eine kleinere mit vier Pfoten.
+
+**Advent.** In der Netzgasse hält man sich im Dezember nicht zurück, und die Nummer 31 will nicht schuld sein, wenn es irgendwo dunkel bleibt. Die ganze Traufe trägt **Lichterketten**, ebenso der Zaun, jeder Obstbaum bis in die Spitzen und die Bank, auf der man dann vom Steinarplatz aus zu erkennen ist. Auf dem First laufen **acht leuchtende Rentiere** in Marschordnung, und der Hering auf dem Giebel trägt eine rote Mütze. An den vier **Tonnen** hängen Schleifen in der Farbe ihres Deckels, und jede Schleife leuchtet. Beim dritten Rentier flog im ersten Jahr die Sicherung heraus. Seitdem hängt der halbe Garten am **Renault**, der Strom abgeben kann, und Levi fährt morgens erst los, wenn er den Dezember ausgesteckt hat.
+
+Am hellsten ist es am Graben. Dort steht zwischen den Seerosen auf einem Brett ein **kleiner Tannenbaum mit Kerzen**, denn Forrest war dabei, als sie 1914 an Weihnachten aus den Gräben stiegen und zusammen Fußball spielten. Den Ball hatte er mitgebracht. An Heiligabend zünden die beiden den Baum an, setzen sich auf den Rand und sagen eine Weile nichts. Es ist die einzige Geschichte, zu der Levi nie eine Frage gestellt hat.
+
+**Gartenzeichnung:** `Plaene/Netzgasse_31/Netzgasse_31_Garten.svg`, erzeugt von `Netzgasse_31_Lageplan.py`.

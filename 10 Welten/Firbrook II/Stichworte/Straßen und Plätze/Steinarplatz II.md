@@ -46,6 +46,7 @@ der Platz vor der alten Kirche, unter den Linden des Kirchhofs
 - [[Hausbuch_Netzgasse_31 II|Hausbuch_Netzgasse_31]]
   - [[Hausbuch_Netzgasse_31 II#1 · Grundstück|Hausbuch_Netzgasse_31 › 1 · Grundstück]]
   - [[Hausbuch_Netzgasse_31 II#2 · Architektur|Hausbuch_Netzgasse_31 › 2 · Architektur]]
+  - [[Hausbuch_Netzgasse_31 II#5 · Garten|Hausbuch_Netzgasse_31 › 5 · Garten]]
 - [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile_Umfeld_Simon_Bartel]]
   - [[Kurzprofile_Umfeld_Simon_Bartel II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Simon_Bartel › IV · Beruf und Alltag]]
 - [[Persoenliche_Terminkalender II|Persoenliche_Terminkalender]]

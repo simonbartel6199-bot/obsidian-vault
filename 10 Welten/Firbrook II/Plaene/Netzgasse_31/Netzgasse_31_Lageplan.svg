@@ -29,10 +29,16 @@
 <rect x="0.20" y="-19.20" width="4.50" height="1.50" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.1" /><!-- Moosbeet im Schatten des Schuppens 4,5 x 1,5 m -->
 <circle cx="-8" cy="-22.5" r="3.0" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.1"/><!-- Apfelbaum, Krone Ø 6 m -->
 <circle cx="-8" cy="-22.5" r="0.2" fill="#5c5442"/>
-<circle cx="-1" cy="-25.3" r="2.6" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.1"/><!-- Birnbaum, Krone Ø 5,2 m -->
-<circle cx="-1" cy="-25.3" r="0.2" fill="#5c5442"/>
+<circle cx="-3.2" cy="-24.0" r="2.6" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.1"/><!-- Birnbaum, Krone Ø 5,2 m -->
+<circle cx="-3.2" cy="-24.0" r="0.2" fill="#5c5442"/>
 <circle cx="8" cy="-22" r="3.2" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.1"/><!-- Kirschbaum, Krone Ø 6,4 m -->
 <circle cx="8" cy="-22" r="0.2" fill="#5c5442"/>
+<path d="M6.9 -16.6 L8.5 -16.6 L9.4 -14.4 L11.8 -14.4" fill="none" stroke="#5c5442" stroke-width="1.3"/><path d="M6.9 -16.6 L8.5 -16.6 L9.4 -14.4 L11.8 -14.4" fill="none" stroke="#9fc3d9" stroke-width="0.9"/><!-- Graben, genannt Gartenteich, 1 m breit, mit Flechtwerk aus Weide -->
+<circle cx="7.6" cy="-16.6" r="0.2" fill="#5f8a4a"/><!-- Seerose -->
+<circle cx="9.0" cy="-15.4" r="0.2" fill="#5f8a4a"/><!-- Seerose -->
+<circle cx="10.6" cy="-14.4" r="0.2" fill="#5f8a4a"/><!-- Seerose -->
+<circle cx="11.3" cy="-14.5" r="0.2" fill="#5f8a4a"/><!-- Seerose -->
+<text x="9.9" y="-13.2" font-family="Georgia, serif" font-size="0.6" fill="#1a1a1a" text-anchor="middle" >„Gartenteich“</text>
 <path d="M-14.0 8.7 L-1.6 8.7 M0 8.7 L7.2 8.7 M10.2 8.7 L13.0 8.7 L13.0 -29.3 L-14.0 -29.3 L-14.0 8.7" fill="none" stroke="#5c5442" stroke-width="0.25" stroke-dasharray="0.5 0.25"/><!-- niedriger Lattenzaun, offen am Gartentor und am Stellplatz -->
 <text x="-10" y="14.299999999999999" font-family="Georgia, serif" font-size="1.3" fill="#1a1a1a" text-anchor="middle" font-style="italic">Netzgasse</text>
 <text x="0" y="17.7" font-family="Georgia, serif" font-size="0.95" fill="#5a584f" text-anchor="middle" font-style="italic">gegenüber die Grünfläche</text>
@@ -48,9 +54,9 @@
 <text x="7.85" y="-8.6" font-family="Georgia, serif" font-size="0.75" fill="#1a1a1a" text-anchor="middle" >Glockenblumen</text>
 <text x="2.45" y="-19.6" font-family="Georgia, serif" font-size="0.75" fill="#1a1a1a" text-anchor="middle" >Moos</text>
 <text x="-8" y="-18.6" font-family="Georgia, serif" font-size="0.85" fill="#1a1a1a" text-anchor="middle" >Apfel</text>
-<text x="-1" y="-21.9" font-family="Georgia, serif" font-size="0.85" fill="#1a1a1a" text-anchor="middle" >Birne</text>
+<text x="-3.2" y="-20.7" font-family="Georgia, serif" font-size="0.85" fill="#1a1a1a" text-anchor="middle" >Birne</text>
 <text x="8" y="-17.9" font-family="Georgia, serif" font-size="0.85" fill="#1a1a1a" text-anchor="middle" >Kirsche</text>
-<text x="5" y="-27.6" font-family="Georgia, serif" font-size="0.95" fill="#5a584f" text-anchor="middle" font-style="italic">Wiese</text>
+<text x="8.2" y="-27.3" font-family="Georgia, serif" font-size="0.95" fill="#5a584f" text-anchor="middle" font-style="italic">Wiese</text>
 <text x="-0.5" y="-30.1" font-family="Georgia, serif" font-size="0.85" fill="#5a584f" text-anchor="middle" >27 m</text>
 <text x="-14.6" y="-10" font-family="Georgia, serif" font-size="0.85" fill="#5a584f" text-anchor="middle" transform="rotate(-90 -14.6 -10)">38 m</text>
 <g transform="translate(16.2 -30)"><path d="M0 -1.9 L0.7 1 L0 0.5 L-0.7 1 Z" fill="#2a2622"/><text x="0" y="-2.2" font-family="Georgia, serif" font-size="1.1" text-anchor="middle" fill="#1a1a1a">N</text></g><!-- Nordpfeil -->
