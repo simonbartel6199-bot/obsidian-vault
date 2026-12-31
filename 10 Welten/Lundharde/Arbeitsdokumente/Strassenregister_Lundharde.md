@@ -783,7 +783,7 @@ Die Insel selbst ist die Adresse; 1 ist das Schloss, danach folgen die Bauten im
 | Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |
 |---|---|---|---|
 | Wasserschloss Schloßwerder | R-39 | Schloßwerder 1 | 20013 / 24898 |
-| Museum mit Café | R-39 | Schloßwerder 2 | 20024 / 24860 |
+| Museum mit Café | R-39 | Schloßwerder 2 | 20029 / 24858 |
 | Orangerie | R-39 | Schloßwerder 3 | 20069 / 24896 |
 | Bootshaus | R-39 | Schloßwerder 4 | 20052 / 24941 |
 
@@ -795,7 +795,7 @@ Die Insel selbst ist die Adresse; 1 ist das Schloss, danach folgen die Bauten im
 
 ## Fischerwerder
 
-Keine Straße; die Häuser zählen rechtsherum vom Fähranleger aus, 17 ist das Gemeinschaftshaus in der Mitte.
+Keine Straße; die Häuser zählen rechtsherum vom Anleger aus, 17 ist das Gemeinschaftshaus in der Mitte.
 
 ### Straßen in Fischerwerder
 
@@ -811,12 +811,6 @@ Keine Straße; die Häuser zählen rechtsherum vom Fähranleger aus, 17 ist das 
 | Fischerhütte | R-38 | Fischerwerder 5 | 23208 / 28393 |
 | Fischerhütte | R-38 | Fischerwerder 10 | 22902 / 27734 |
 | Gemeinschaftshaus mit Sauna | R-38 | Fischerwerder 17 | 23181 / 27916 |
-
-### Haltestellen in Fischerwerder
-
-| Haltestelle | Lage | Linien | Umstieg |
-|---|---|---|---|
-| Fischerwerder | Fähranleger an der Ostseite der Insel |  | – |
 
 ## Campingplatz an der Küste
 

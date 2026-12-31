@@ -40,6 +40,7 @@ dokumentart: register
 |---|---|---|---|---|
 | St. Gertrud in Reetum ist ein neugotischer Bau von 1898 bis 1903, die Gemeinde hielt schon bei der Reformation am alten Glauben fest | [[Gebaeudefuehrer_der_Lundharde\|Gebäudeführer]], [[Gemeindebuch_der_Lundharde\|Gemeindebuch]], [[Stadtbuch_Reetum\|Stadtbuch Reetum]] | Baujahr passt zur Geschichte der Gemeinde | so gewollt, kein Widerspruch | 31.12.2026 |
 | Die Weiße Frau steht in der Sage auf der Zugbrücke von Schloßwerder, das Schloss hat keine Zugbrücke | [[Sagen_und_Geschichten_der_Lundharde\|Sagen und Geschichten]], [[Running_Gags_Lundharde\|Running Gags]], [[Wasserschloss_Schlosswerder\|Wasserschloss]] | Lage und Bauwerke stimmen in allen Bänden überein | so gewollt, die Sage bleibt, wie man sie erzählt | 31.12.2026 |
+| Fischerwerder ist zum Teil dauerhaft bewohnt und hat keine Fährlinie, man kommt nur mit dem eigenen Boot hin | [[Gebaeudefuehrer_der_Lundharde\|Gebäudeführer]], [[OEPNV_der_Lundharde\|ÖPNV]] | bewohnte Orte haben eine Verbindung | seit jeher so gewollt | 31.12.2026 |
 
 ---
 
