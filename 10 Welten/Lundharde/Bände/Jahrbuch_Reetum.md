@@ -58,6 +58,8 @@ Ganzjährig, ohne Datum.
 
 **1. Montag im April — Beginn des Sommersemesters** · Hochschule für Ozeanografie; die Stadt füllt sich wieder, die Cafés im Kaiviertel merken es zuerst.
 
+**Beweglich, Palmsonntag — Passionskonzert der Marienkantorei** · Marienkirche.
+
 **Beweglich, Ostersonntag — Erste Fahrt des Eisenbahnvereins** · Bahnhof; beide Dampfloks unter Feuer, die Saison ist eröffnet. Kinder fahren umsonst.
 
 **2. Wochenende im April — Hauptamt-Ehrenamt-Übung** · Feuerwache und wechselndes Gelände; gemeinsame Übung von Hauptamt und Freiwilliger Wehr, eine von vieren im Jahr.
