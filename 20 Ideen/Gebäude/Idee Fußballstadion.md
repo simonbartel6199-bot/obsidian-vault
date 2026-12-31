@@ -30,6 +30,8 @@ tags: [idee]
 
 „Die Türme lassen wir auf der Seite des Spielfelds genauso harmonisch mit den Tribünen zusammen laufen“ (Simon, 31.12.2026)
 
+„Die LEDs an der Balustrade sollen die ganze Balustrade einnehmen und Spielstände, Werbung, Aufstellung, News, Statistiken und so anzeigen“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Alles andere stammt von Claude und trägt *(Entwurf)*. Dach und Flutlicht fehlen noch.
 
@@ -74,7 +76,7 @@ Der C-Wert sagt, wie weit man über den Kopf des Vordermanns hinwegsieht. Bei Si
 
 **Gästeblock.** Er liegt im Osten an der Ecke zur Straße, unten Stehplätze, direkt darüber Sitze. Glaswände trennen ihn auf beiden Rängen und auf den Umläufen ab. Er hat zwei eigene Treppenanlagen. Mit 3.171 Plätzen (10,2 %) erfüllt er die 10 %, die Gastvereinen in der Bundesliga zustehen. Durch den Eckrang ist er 2 m breiter geworden.
 
-**LED-Leisten.** An der Balustrade vor dem Oberrang laufen an der Straßen- und Osttribüne zwei Leisten, oben und unten. Am Wasser kommt eine dritte über den beiden Leisten der Logen dazu. Sie wechseln die Farbe zusammen mit Türmen und Glasfront. Westkurve und Eckrang haben nur einen Rang und deshalb keine.
+**LED-Anzeigen.** Die Balustraden zwischen den Rängen sind auf ganzer Länge und Höhe LED-Flächen: 1,2 m hoch an Straßen- und Osttribüne, 0,8 m am Balkon der Logen und 0,65 m am Oberrang der Wassertribüne. Sie zeigen Spielstand, beide Aufstellungen, Statistiken, News und Werbung. Alle neun Sekunden rollt der nächste Inhalt herein, jede Seite zeigt gerade etwas anderes. Der Spielstand steht immer dazwischen. Alle Inhalte sind Platzhalter, statt Spielernamen stehen dort Nummern und Positionen. Westkurve und Eckrang haben nur einen Rang und deshalb keine Anzeige.
 
 **Eckrang.** Er schließt die Ecke zwischen Westkurve und Straßentribüne, vom Spielfeld zur Straße gesehen rechts. Ein Rang mit 36 Reihen läuft im Viertelkreis durch, oben auf gleicher Höhe wie die Westkurve. Vier Treppen und acht Zugänge führen auf die beiden Umläufe, die er mit den Nachbartribünen teilt.
 
@@ -122,7 +124,7 @@ Zwei schlanke Glastürme mit gerundeten Ecken, je 16 × 24 m, rund 36 bis 39,5 m
 
 **Dächer der Übergänge.** Sie sind aus Glas mit weißen Rippen und fallen parallel zu den Sitzreihen ab, rund 1,3 m über den Stufen. Oben und unten sind sie ausgerundet, zum Turm hin steigen sie in einem flachen Bogen um höchstens 2,2 m an.
 
-**Seite zum Spielfeld.** Vor jedem Turm schließt ein Glasdach die Ecke zwischen den Tribünen. Es fällt mit den Unterrängen bis zur ersten Reihe ab. Darüber laufen die Balustraden mit ihren LED-Leisten im Bogen in die Geschossdecken des Turms. An der Westkurve folgt das Glasdach den steileren Stufen und schwingt vor dem Turm auf die niedrigere Seite herab. Aus dem untersten Geschoss sieht man dort durch das Glas aufs Feld, die Rippen und ein LED-Band queren den Blick.
+**Seite zum Spielfeld.** Vor jedem Turm schließt ein Glasdach die Ecke zwischen den Tribünen. Es fällt mit den Unterrängen bis zur ersten Reihe ab. Darüber laufen neben den LED-Anzeigen der Balustraden weiße Bänder mit LED-Leisten im Bogen in die Geschossdecken des Turms. An der Westkurve folgt das Glasdach den steileren Stufen und schwingt vor dem Turm auf die niedrigere Seite herab. Aus dem untersten Geschoss sieht man dort durch das Glas aufs Feld, die Rippen und ein LED-Band queren den Blick.
 
 **Videowand.** Je Turm eine, 14,5 × 8,1 m, auf halber Höhe in der Seite zum Spielfeld. Aus den vier Geschossen darunter und darüber sieht man das ganze Spielfeld (nachgerechnet an drei Standorten je Geschoss). Die zwei Geschosse dahinter sehen nur zum Wasser.
 

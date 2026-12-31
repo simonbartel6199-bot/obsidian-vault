@@ -251,14 +251,23 @@ def presse(s, r, i, u):
     return s == "Straße" and r == 1 and i >= PRESSE[0] and abs(u) < PRESSE[3]
 
 
+ANZEIGEN = []     # LED-Anzeigen an den Balustraden: Anfang x, z, Ende x, z (vom Spielfeld aus von links nach rechts), Unterkante, Oberkante
+
+
+def anzeige(s, d, y0, y1):
+    """Durchgehende LED-Fläche vor einer Balustrade; den Inhalt malt die Ansicht im Browser."""
+    A, B = TRIB[s]; quader(teil("Tribüne " + s, "bild"), s, A, B, d - .26, d - .18, y0, y1); a, b = P(s, A, d - .275), P(s, B, d - .275)
+    if s == "Straße": a, b = b, a
+    ANZEIGEN.append([round(v, 3) for v in (*a, *b, y0 + .02, y1 - .02)])
+
+
 def tribuene(s):
     g = "Tribüne " + s; A, B = TRIB[s]; HI = hin(s); st, hell, bet, dk = teil(g, "stufe"), teil(g, "treppe"), teil(g, "beton"), teil(g, "beton_dunkel"); gl, sta = teil(g, "gelaender"), teil(g, "stahl"); w = halb(s, 1, 0); MB = mund(s); UM = UMLAEUFE[s]
     for r, rang in enumerate(RAENGE[s]):
         H, d0, T = rang["H"], rang["d"], rang["tief"]; sit = SITZE.setdefault((s, r), []); steher = STEHER.setdefault((s, r), []); rolli = ROLLIS.setdefault((s, r), [])
         vor = H[0] - ((.4 if s == "Wasser" else .95) if r else H[0])
         for a, b in abzug(A, B, ausschnitt(s, r, 0)): quader(bet, s, a, b, d0 - .18, d0, vor, H[0] + (.25 if r else .35)); platte(gl, s, a, b, d0 - .09, H[0] + (.25 if r else .35), d0 - .09, H[0] + 1.0); quader(sta, s, a, b, d0 - .12, d0 - .06, H[0] + .98, H[0] + 1.03)
-        if r:                                          # LED-Leisten an der Balustrade zwischen den Rängen
-            for y0, y1 in ((H[0] + .06, H[0] + .2),) if s == "Wasser" else ((H[0] + .06, H[0] + .2), (vor + .06, vor + .16)): quader(teil(g, "led"), s, A, B, d0 - .23, d0 - .18, y0, y1)
+        if r: anzeige(s, d0, vor, H[0] + .25)          # LED-Anzeige über die ganze Balustrade zwischen den Rängen
         for i, y in enumerate(H):
             d = d0 + i * T; ab = H[i - 1] if i else y; loch = oeffnung(s, r, i) is not None; nach = next((m for m in rang["loch"] if i == m + MUNDLOCH[1] + 1), None); stueck, k = [], A
             for a in gaenge(s):
@@ -822,7 +831,7 @@ def turmfuss(sx):
 def logen():
     """Zwischenrang der Wassertribüne: Balkon mit Sesseln, dahinter die VIP-Logen, dahinter das Foyer."""
     g = "Logen"; T = lambda f: teil(g, f); s = "Wasser"; n, reihen, d0, tr, br, tief = LOGEN; A, B = TRIB[s]; l = (B - A) / n; dg = d0 + reihen * tr; y = LOGE_Y; o = LOGEN_DECKE; ziel = SITZE.setdefault((s, "vip"), []); zuf = random.Random(6)
-    quader(T("beton"), s, A, B, d0 - .18, d0, HL[0] - .5, HL[0] + .3); quader(T("led"), s, A, B, d0 - .22, d0 - .18, HL[0] - .15, HL[0] + .02); platte(T("gelaender"), s, A, B, d0 - .09, HL[0] + .3, d0 - .09, HL[0] + 1.0); quader(T("stahl"), s, A, B, d0 - .12, d0 - .06, HL[0] + .98, HL[0] + 1.03)
+    quader(T("beton"), s, A, B, d0 - .18, d0, HL[0] - .5, HL[0] + .3); anzeige(s, d0, HL[0] - .5, HL[0] + .3); platte(T("gelaender"), s, A, B, d0 - .09, HL[0] + .3, d0 - .09, HL[0] + 1.0); quader(T("stahl"), s, A, B, d0 - .12, d0 - .06, HL[0] + .98, HL[0] + 1.03)
     for i, h in enumerate(HL): quader(T("stufe"), s, A, B, d0 + i * tr, d0 + (i + 1) * tr, HL[0] - .4, h)
     quader(T("boden"), s, A, B, dg, dg + tief, y - .3, y); quader(T("weiss"), s, A, B, dg - .9, dg + tief, o - .25, o); quader(T("led"), s, A, B, dg - .95, dg - .9, o - .2, o - .06); quader(T("weiss"), s, A, B, dg - .12, dg, y - .57, y)
     for k in range(n + 1):
@@ -1189,7 +1198,7 @@ def pack(l):
 
 
 def daten():
-    return dict(breite=FLUSS, strasse=STRASSE, wasser=WASSER, kai=KAI, front=FRONT, umlauf=UMLAUF, stock=TURM_BODEN, sitze=[pack(v) for k, v in SITZE.items() if k[1] in (0, 1)], gast=pack(SITZE[("Ost", "gast")]), vip=pack(SITZE[("Wasser", "vip")]), presse=pack(PRESSEPLATZ), park=pack(PARKGAESTE), bande=[[round(v, 3) for v in p] for p in BANDENWEG], bandenhoehe=BANDE[2], leinwand=LEINWAND, steher=[pack(v) for v in STEHER.values() if v], rolli=[pack(v) for v in ROLLIS.values() if v], menschen=pack(MENSCHEN), bild=dict(a=ecke(-TURM_BILD[2] / 2, TURM[1] - .8), b=ecke(TURM_BILD[2] / 2, TURM[1] - .8), y=BILD_Y), schilder=SCHILDER, blick=[ecke(.8, TURM[1] + 1.0), ecke(3, TURM[2] - 1.2)], steh=UMLAEUFE["West"])
+    return dict(breite=FLUSS, strasse=STRASSE, wasser=WASSER, kai=KAI, front=FRONT, umlauf=UMLAUF, stock=TURM_BODEN, sitze=[pack(v) for k, v in SITZE.items() if k[1] in (0, 1)], gast=pack(SITZE[("Ost", "gast")]), vip=pack(SITZE[("Wasser", "vip")]), presse=pack(PRESSEPLATZ), park=pack(PARKGAESTE), bande=[[round(v, 3) for v in p] for p in BANDENWEG], bandenhoehe=BANDE[2], leinwand=LEINWAND, anzeigen=ANZEIGEN, steher=[pack(v) for v in STEHER.values() if v], rolli=[pack(v) for v in ROLLIS.values() if v], menschen=pack(MENSCHEN), bild=dict(a=ecke(-TURM_BILD[2] / 2, TURM[1] - .8), b=ecke(TURM_BILD[2] / 2, TURM[1] - .8), y=BILD_Y), schilder=SCHILDER, blick=[ecke(.8, TURM[1] + 1.0), ecke(3, TURM[2] - 1.2)], steh=UMLAEUFE["West"])
 
 
 def zahlen():
