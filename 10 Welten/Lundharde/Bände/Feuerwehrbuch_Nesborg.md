@@ -97,9 +97,21 @@ Wie in Reetum teilt der Wachabteilungsführer die Rollen **jede Schicht neu** ei
 
 ### Woraus sich die Stärke ergibt
 
-Jeden Tag sind zwei der achtzehn im Bootsdienst am Yachthafen.
+Gerechnet wird mit der **Mindestbesetzung**, nicht mit den Sitzplätzen.
 
-*(offen)*: Wie sich die übrigen sechzehn auf Fahrzeuge und Ausfallreserve verteilen.
+| Posten je Diensttag | Kräfte |
+|---|---|
+| ELW 1 | 2 |
+| LF 20 KatS | 6 |
+| TLF 4000 | 2 |
+| Drehleiter | 2 |
+| Bootsdienst auf dem FLB | 2 |
+| Springer für WLF-K, TMF 60 und die Gerätewagen | 2 |
+| **Zusammen** | **16** |
+| Ausfallreserve für Urlaub, Krankheit und Lehrgänge | 2 |
+| **Je Abteilung** | **18** |
+
+Der Löschzug fährt immer vollständig aus. Alles darüber hinaus trägt die Freiwillige Wehr, nachts der Bereitschaftszug.
 
 ---
 
