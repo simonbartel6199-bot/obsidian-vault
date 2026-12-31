@@ -7,10 +7,10 @@ aliases: ["LU-P-01019"]
 alter: 56
 viertel: []
 organisation: []
-rolle: "Hospizgruppe Nesborg"
+rolle: "Koordinatorin der Hospizgruppe"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Vereinsbuch_der_Lundharde", "Stadtbuch_Nesborg"]
+quelle: ["Gesundheits_und_Sozialwesen_der_Lundharde", "Vereinsbuch_der_Lundharde", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Christa Wehner
@@ -18,14 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-56 Jahre · Hospizgruppe Nesborg
+56 Jahre · Koordinatorin der Hospizgruppe
 
 ## Stichworte
+- Christa Wehner (56), Koordinatorin der Hospizgruppe
 - Koordinatorin: Christa Wehner (56)
 
 ## Verbunden mit
-- [[Nesborg]]
+- 
 
 ## Fundstellen
+- [[Gesundheits_und_Sozialwesen_der_Lundharde#7 · Pflege und Sterbebegleitung]]
 - [[Vereinsbuch_der_Lundharde#Kirchliche Trägerschaft]]
 - [[Stadtbuch_Nesborg#Vereine]]

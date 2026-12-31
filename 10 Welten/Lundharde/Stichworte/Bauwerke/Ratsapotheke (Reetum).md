@@ -30,5 +30,5 @@ Baujahr: Kern 16. Jahrhundert, Apothekergarten seit dem 18. · Stil: Backsteingo
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-07 · Ratsapotheke · B]]
-- [[Gesundheits_und_Sozialwesen_der_Lundharde#6 · Apotheken im Kreis]]
+- [[Gesundheits_und_Sozialwesen_der_Lundharde#6 · Apotheken]]
 - [[Stadtbuch_Reetum#Rund um den Platz]]

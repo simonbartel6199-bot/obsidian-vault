@@ -504,7 +504,7 @@ Die Hochschule (R-10) hat rund 900 Studierende und vier Institute: Physikalische
 
 ### Klinikum
 
-Das einzige Krankenhaus des Kreises hat rund 250 Betten und 900 Beschäftigte. Es bietet Innere Medizin, Chirurgie, Unfallchirurgie, Geburtshilfe, Anästhesie und Notaufnahme, wer mehr braucht, wird verlegt. Für Holtum und Osterlund fährt es die Rollende Praxis. Mehr steht im [[Gesundheits_und_Sozialwesen_der_Lundharde|Gesundheits- und Sozialwesen]].
+Das einzige Krankenhaus des Kreises hat rund 340 Betten und 900 Beschäftigte. Es bietet Innere Medizin, Chirurgie, Unfallchirurgie, Geburtshilfe, Anästhesie und Notaufnahme, wer mehr braucht, wird verlegt. Für Holtum und Osterlund fährt es die Rollende Praxis. Mehr steht im [[Gesundheits_und_Sozialwesen_der_Lundharde|Gesundheits- und Sozialwesen]].
 
 Trägerin ist die Hospitalstiftung St. Jürgen aus dem Mittelalter, heute mit dem Landkreis als Hauptgesellschafter. Nach dem Deichverband ist sie die zweitälteste Einrichtung des Kreises.
 

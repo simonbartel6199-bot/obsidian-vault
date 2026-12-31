@@ -21,7 +21,7 @@ Hof 12 · Äußerster Nordosten, achtzehn Kilometer bis Nesborg
 - Was den Hof ausmacht: Die Abgeschiedenheit ist kein Nachteil, sondern der Grund für die Betriebsform
 
 ## Verbunden mit
-- [[Fiete Carstensen]] · [[Gisa Brodersen]] · [[Nesborg]] · [[Geest]] · [[Marsch]] · [[Seekante]]
+- [[Fiete Carstensen]] · [[Gisa Brodersen]] · [[Mareike Brodersen]] · [[Reetum]] · [[Nesborg]] · [[Geest]] · [[Marsch]] · [[Seekante]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 12 · Nordermarsch]]
