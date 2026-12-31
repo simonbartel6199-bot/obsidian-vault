@@ -1952,6 +1952,11 @@
 "f": {},
 "name": "Domhof 2"
 },
+"LU-A-00204": {
+"art": "adresse",
+"f": {},
+"name": "Kirchgasse 30"
+},
 "LU-F-00001": {
 "art": "fest",
 "f": {
@@ -3486,7 +3491,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Landmaschinenmechaniker; Landmaschinenmechaniker — zwanzig Meter vom Gerätehaus entfernt"
+"rolle": "Landmaschinenmechaniker in Langby; Landmaschinenmechaniker"
 },
 "name": "Rainer Voigt"
 },
@@ -3681,7 +3686,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Räucherei; Räucherei — riecht immer ein wenig nach Buchenrauch"
+"rolle": "Räucherei in Sandhörn; Räucherei; Räucherei — riecht immer ein wenig nach Buchenrauch"
 },
 "name": "Nina Prahl"
 },
@@ -3916,7 +3921,7 @@
 "Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "Strandverwaltung"
+"rolle": "Strandverwaltung; Strandverwaltung in Bakendorp"
 },
 "name": "Sebastian Gronau"
 },
@@ -4375,7 +4380,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Mitarbeiterin der Apotheke; Apotheke"
+"rolle": "Mitarbeiterin der Apotheke; Apotheke in Osterlund; Apotheke"
 },
 "name": "Bettina Renken"
 },
@@ -4574,7 +4579,11 @@
 "art": "person",
 "f": {
 "alter": "46",
-"rolle": "0/10-1"
+"ort": [
+"Reetum"
+],
+"ort_art": "Organisation",
+"rolle": "Notfallsanitäterin und Organisatorische Leiterin; Notfallsanitäterin"
 },
 "name": "Jutta Rathmann"
 },
@@ -4582,7 +4591,11 @@
 "art": "person",
 "f": {
 "alter": "52",
-"rolle": "im Wechsel"
+"ort": [
+"Nesborg"
+],
+"ort_art": "Organisation",
+"rolle": "Notfallsanitäter und Organisatorischer Leiter; Notfallsanitäter"
 },
 "name": "Ralf Tietjen"
 },
@@ -4590,17 +4603,17 @@
 "art": "person",
 "f": {
 "alter": "52",
-"rolle": "Anästhesie"
+"rolle": "Leitende Notärztin"
 },
-"name": "Christiane Ziemer"
+"name": "Dr. Christiane Ziemer"
 },
 "LU-P-00128": {
 "art": "person",
 "f": {
 "alter": "47",
-"rolle": "Innere Medizin"
+"rolle": "Leitender Notarzt"
 },
-"name": "Bernhard Oltmann"
+"name": "Dr. Bernhard Oltmann"
 },
 "LU-P-00129": {
 "art": "person",
@@ -4610,7 +4623,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Gruppenführer"
+"rolle": "Gruppenführer; Gruppenführer, Fachberater Bau und Statik"
 },
 "name": "Siegfried Böttger"
 },
@@ -11952,7 +11965,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Reetum"
+"rolle": "Reetum — plant jede Übung bis ins Detail durch"
 },
 "name": "Holger Ockens"
 },
@@ -11964,7 +11977,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Frederikskoog"
+"rolle": "Frederikskoog — beantwortet jede Mail noch am selben Tag"
 },
 "name": "Kirstin Momsen"
 },
@@ -11976,7 +11989,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Nesborg"
+"rolle": "Nesborg — kennt die Geschichte jedes Fahrzeugs im Bestand"
 },
 "name": "Detlef Volkertsen"
 },
@@ -11988,7 +12001,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Langby"
+"rolle": "Langby — hebt lieber selbst mit an"
 },
 "name": "Jörg Feddersen"
 },
@@ -12000,7 +12013,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Sandhörn"
+"rolle": "Sandhörn — findet in jeder Übung eine Verbesserung"
 },
 "name": "Sina Ahrens"
 },
@@ -12012,7 +12025,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Osterlund"
+"rolle": "Osterlund — redet wenig"
 },
 "name": "Rico Boysen"
 },
@@ -12024,7 +12037,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Holtum"
+"rolle": "Holtum — merkt sich jeden Namen beim ersten Mal"
 },
 "name": "Marlies Detlefsen"
 },
@@ -12036,7 +12049,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Bakendorp"
+"rolle": "Bakendorp — ist bei jeder Nachtübung dabei"
 },
 "name": "Kai Everts"
 },
@@ -12048,7 +12061,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Sandhörn"
+"rolle": "Sandhörn — prüft jedes Kabel doppelt"
 },
 "name": "Bendix Onnen"
 },
@@ -12060,7 +12073,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Reetum"
+"rolle": "Reetum — hat für jeden Stecker den passenden Adapter dabei"
 },
 "name": "Insa Krause"
 },
@@ -12072,7 +12085,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Langby"
+"rolle": "Langby — lernt jede neue Anlage in einem Tag"
 },
 "name": "Torge Behrens"
 },
@@ -12084,7 +12097,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Osterlund"
+"rolle": "Osterlund — bleibt auch bei Ausfällen um Mitternacht ruhig"
 },
 "name": "Marlene Focken"
 },
@@ -12096,7 +12109,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Holtum"
+"rolle": "Holtum — riecht eine undichte Leitung förmlich"
 },
 "name": "Hinnerk Sanders"
 },
@@ -12108,7 +12121,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Bakendorp"
+"rolle": "Bakendorp — packt am schnellsten von allen die Schläuche"
 },
 "name": "Jytte Grothmann"
 },
@@ -12120,7 +12133,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Frederikskoog"
+"rolle": "Frederikskoog — kennt jede Kellerüberschwemmung im Kreis seit Jahren"
 },
 "name": "Claas Wille"
 },
@@ -12132,7 +12145,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Nesborg"
+"rolle": "Nesborg — bringt immer Kaffee mit"
 },
 "name": "Anke Riedel"
 },
@@ -12144,7 +12157,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Sandhörn"
+"rolle": "Sandhörn — ist der Erste am Fahrzeug"
 },
 "name": "Ove Schult"
 },
@@ -12156,7 +12169,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Bakendorp"
+"rolle": "Bakendorp — springt als Erster ins kalte Wasser"
 },
 "name": "Jarne Prien"
 },
@@ -12168,7 +12181,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Sandhörn"
+"rolle": "Sandhörn — kennt jede Boje im Westersund"
 },
 "name": "Wibke Ricklefs"
 },
@@ -12180,7 +12193,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Nesborg"
+"rolle": "Nesborg — fährt den Kran auch bei Wellengang ruhig"
 },
 "name": "Timo Meints"
 },
@@ -12192,7 +12205,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Frederikskoog"
+"rolle": "Frederikskoog — packt den Bootsanhänger schneller als jeder andere"
 },
 "name": "Ilka Hamkens"
 },
@@ -12204,7 +12217,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Langby"
+"rolle": "Langby — hat für jeden Knoten den richtigen Namen"
 },
 "name": "Karl-Erik Habben"
 },
@@ -12216,7 +12229,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Holtum"
+"rolle": "Holtum — fragt immer als Erste nach"
 },
 "name": "Rieke Eilts"
 },
@@ -12228,7 +12241,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Sandhörn"
+"rolle": "Sandhörn — taucht auch bei schlechter Sicht ohne zu zögern"
 },
 "name": "Marten Kruse"
 },
@@ -12240,7 +12253,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Bakendorp"
+"rolle": "Bakendorp — packt die Ausrüstung so"
 },
 "name": "Gesa Lüders"
 },
@@ -12252,7 +12265,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Nesborg"
+"rolle": "Nesborg — prüft jede Flasche zweimal"
 },
 "name": "Jörn Ubben"
 },
@@ -12264,7 +12277,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Osterlund"
+"rolle": "Osterlund — schätzt jedes Gewicht auf Anhieb richtig"
 },
 "name": "Broder Freerks"
 },
@@ -12276,7 +12289,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Reetum"
+"rolle": "Reetum — fährt den Gabelstapler fast blind"
 },
 "name": "Hanne Thies"
 },
@@ -12288,7 +12301,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Bakendorp"
+"rolle": "Bakendorp — ist bei jeder Übung der Ruhigste"
 },
 "name": "Jes Uken"
 },
@@ -12300,7 +12313,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Sandhörn"
+"rolle": "Sandhörn — merkt sich jede Ersatzteilnummer"
 },
 "name": "Christel Willms"
 },
@@ -12312,7 +12325,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Frederikskoog"
+"rolle": "Frederikskoog — hat für jedes Fahrzeug einen Spitznamen"
 },
 "name": "Nis Onnen"
 },
@@ -12324,7 +12337,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Langby"
+"rolle": "Langby — packt am Ende immer noch eine Kiste extra ein"
 },
 "name": "Gisa Peters"
 },
@@ -12336,7 +12349,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Holtum"
+"rolle": "Holtum — ist als Letzter startklar"
 },
 "name": "Jörgen Tychsen"
 },
@@ -12348,7 +12361,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Nesborg"
+"rolle": "Nesborg — kennt jede Ersatzlampe im Regal"
 },
 "name": "Bärbel Wessels"
 },
@@ -12360,7 +12373,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Osterlund"
+"rolle": "Osterlund — war schon dabei"
 },
 "name": "Egon Freerks"
 },
@@ -12372,7 +12385,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Sandhörn"
+"rolle": "Sandhörn — hält bei jedem Wetter durch"
 },
 "name": "Traute Loose"
 },
@@ -13376,7 +13389,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Standortleiterin Reetum; Standortleiterin der Wasserrettung"
+"rolle": "Standortleiterin Reetum; Standortleiterin der Wasserrettung; Standortleiterin"
 },
 "name": "Andrea Schmidt"
 },
@@ -13384,7 +13397,7 @@
 "art": "person",
 "f": {
 "alter": "39",
-"rolle": "Standortleiter Nesborg"
+"rolle": "Standortleiter Nesborg; Standortleiter"
 },
 "name": "Markus Fischer"
 },
@@ -13392,7 +13405,7 @@
 "art": "person",
 "f": {
 "alter": "26",
-"rolle": "Rettungsschwimmerin Reetum"
+"rolle": "Rettungsschwimmerin Reetum; Rettungsschwimmerin"
 },
 "name": "Julia Weber"
 },
@@ -13400,7 +13413,7 @@
 "art": "person",
 "f": {
 "alter": "24",
-"rolle": "Rettungsschwimmer Reetum"
+"rolle": "Rettungsschwimmer Reetum; Rettungsschwimmer"
 },
 "name": "Daniel Becker"
 },
@@ -13408,7 +13421,7 @@
 "art": "person",
 "f": {
 "alter": "29",
-"rolle": "Rettungsschwimmerin Nesborg"
+"rolle": "Rettungsschwimmerin Nesborg; Rettungsschwimmerin"
 },
 "name": "Stefanie Koch"
 },
@@ -13416,7 +13429,7 @@
 "art": "person",
 "f": {
 "alter": "31",
-"rolle": "Rettungsschwimmer Nesborg"
+"rolle": "Rettungsschwimmer Nesborg; Rettungsschwimmer"
 },
 "name": "Oliver Richter"
 },
@@ -16926,7 +16939,7 @@
 "art": "termin",
 "f": {
 "ort": "Unterkunft südlich von Reetum",
-"regel": "mittwochs, alle zwei Wochen; einmal im Monat samstags die Großübung"
+"regel": "mittwochs, alle zwei Wochen in den ungeraden Kalenderwochen ab 19:30 Uhr; 2. Samstag im Monat ab 9 Uhr die Großübung"
 },
 "name": "Übungsdienste des THW Kreisverbands"
 },
