@@ -19,11 +19,11 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
 - Gefahren werden Rallye- und Schneerennen auf der vollen Runde.
 - Eis- und Schneerennen, der Weihnachtsmarkt im Fahrerlager.
 - Heute: Im Sommer fahren eine lokale Formelserie, Läufe von IMSA und WEC, die Firestone GT Series, Tourenwagen, Cuprennen und historische Rennen, dazu Trackdays; im Winter Eis- und Schneerennen.
+- Im Winter schaufelt Fiora die Strecke frei, nur eine Schneeschippe breit, und sagt, man müsse auch Schneerennen üben.
 - Im Obergeschoss des Sockels, neben den Konferenzräumen, liegen die Büros von Geschäftsführung, Verwaltung und Veranstaltungen und Verkauf, die Kasse für Karten und Trackdays und der Raum, in dem die Gesellschafterversammlung tagt.
 - Der Winter mit Schneerennen auf festgewalzter Decke und einer Natureisbahn braucht eigenes Gerät.
 - Bei Trackdays steht ein RTW an der Strecke.
 - Rennen des Clubs: Formelserie, Tourenwagen und Cuprennen mit je drei Läufen, die Firestone GT Series mit vier Läufen, zwei eigenen und zwei im Rahmen von IMSA und IGTC, dazu ein historisches Rennen; als Rahmenserie stehen die Wagen der Firestone GT Series im Fahrerlager; Rennleiter ist Vito McGrath.
-- Trackdays: an den Wochentagen zwischen den Rennwochenenden, nicht in den Wochen der großen Serien und des Festivals.
 
 ## Verbunden mit
 - [[Rennstrecke mit ihren Bauten (Tal) II|Rennstrecke mit ihren Bauten (Tal)]] · [[Enid Breton II|Enid Breton]] · [[Mea Mathieu II|Mea Mathieu]] · [[Gaëtan Renaud II|Gaëtan Renaud]] · [[Jaro Proulx II|Jaro Proulx]] · [[Weihnachtsmarkt im Fahrerlager II|Weihnachtsmarkt im Fahrerlager]] · [[Vito McGrath II|Vito McGrath]]
@@ -47,6 +47,8 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
   - [[Buch_der_kleinen_Vereine II#Automobilclub Salzpass|Buch_der_kleinen_Vereine › Automobilclub Salzpass]]
 - [[Gebaeudefuehrer II|Gebaeudefuehrer]]
   - [[Gebaeudefuehrer II#ST-44 · Rennstrecke mit ihren Bauten · G|Gebaeudefuehrer › ST-44 · Rennstrecke mit ihren Bauten · G]]
+- [[Hausbuch_Turoldgasse_9 II|Hausbuch_Turoldgasse_9]]
+  - [[Hausbuch_Turoldgasse_9 II#5 · Terrasse und Garten|Hausbuch_Turoldgasse_9 › 5 · Terrasse und Garten]]
 - [[Organisationsband_Polizei II|Organisationsband_Polizei]]
   - [[Organisationsband_Polizei II#Jahreslauf|Organisationsband_Polizei › Jahreslauf]]
 - [[Organisationsband_Rennstrecke II|Organisationsband_Rennstrecke]]

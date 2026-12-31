@@ -138,7 +138,7 @@ dokumentart: kanon
 
 ### VI · Wohnen
 
-**Das Haus.** Fiora wohnt seit dem Herbst 2026 in der [[Ortsband_Neelville II#3 · Struktur|Turoldgasse]] in Neelville, mit zwei Katzen und ohne Boxenmannschaft. Das alte Bauernhaus hat unten dicke weiße Mauern, oben dunkles Holz und einen Balkon zum Vorgarten. Sie mietet es für rund 1.100 Euro im Monat. Bei der Besichtigung prüfte Fiora zunächst, ob der Shelby in den Stadel passte. Das tat er. Damit waren die wesentlichen Anforderungen an ihren zukünftigen Wohnort erfüllt. Das zugehörige Bauernhaus erwies sich ebenfalls als angenehm. Neben der Holzlege lädt der Prius.
+**Das Haus.** Fiora wohnt seit dem Herbst 2026 in der [[Ortsband_Neelville II#3 · Struktur|Turoldgasse]] in Neelville, mit zwei Katzen und ohne Boxenmannschaft. Das alte Bauernhaus hat unten dicke weiße Mauern, oben dunkles Holz und einen Balkon zum Vorgarten. Sie mietet es für rund 1.100 Euro im Monat von [[Buch_der_Menschen_Doerfer II#Neelville|Marthe Lefebvre]], deren Vater hier der letzte Wagner war ([[Hausbuch_Turoldgasse_9 II|Hausbuch Turoldgasse 9]]). Bei der Besichtigung prüfte Fiora zunächst, ob der Shelby in den Stadel passte. Das tat er. Damit waren die wesentlichen Anforderungen an ihren zukünftigen Wohnort erfüllt. Das zugehörige Bauernhaus erwies sich ebenfalls als angenehm. Neben der Holzlege lädt der Prius.
 
 **Ihre Räume.** Unten ist es gemütlich: ein Kachelofen, ein tiefes Sofa, zu viele Decken, ein Stapel Gesellschaftsspiele, die sie alle schon verloren hat. Die Möbel sind alt und von ihr selbst hergerichtet. Oben wird es dunkler und weicher. Die Wände im Schlafzimmer haben die Farbe von schwerem Rotwein, das Bett ist aus Eisen und breit genug für vier, und die Bettwäsche ist aus Satin, weil sie das auf der Haut mag. Darüber hängt eine Kohlezeichnung, der Rücken einer Frau, mit wenigen Strichen. Das Licht kommt von kleinen Lampen und abends von Kerzen. Ein hoher Spiegel lehnt an der Wand, und über dem Samtsessel liegt meistens etwas aus Spitze, das eigentlich in den Schrank gehört. Der hat ein eigenes Zimmer bekommen.
 
@@ -148,7 +148,7 @@ dokumentart: kanon
 
 **Was es ihr bedeutet.** An gut hundert Tagen im Jahr schläft sie in Betten, die alle gleich aussehen. Hier weiß sie im Dunkeln, welche Stufe knarrt. Es ist der einzige Ort, an dem sie nicht die Schnellste sein muss, und an guten Tagen fällt ihr das sogar auf.
 
-**Adresse.** Turoldgasse 9. **Grundriss** *(offen)*
+**Adresse.** Turoldgasse 9. **Grundriss:** [[Hausbuch_Turoldgasse_9 II#3 · Grundriss und Flächenübersicht|Hausbuch, Kapitel 3]]
 
 ---
 
@@ -262,7 +262,7 @@ Die andere ist **Tabea Cordier (29)**, Mechanikerin am Ford mit der Startnummer 
 | **Sportbrille** | Scicon, leuchtend pink | große, blau verspiegelte Scheibe, zum Laufen | neben der Haustür, bei den Laufschuhen |
 | **Laufuhr** | — | führt Bestzeiten für jeden Abschnitt rund um Neelville | am Handgelenk |
 | **Massagestab** | Fun Factory Vim, schwarz, 31,5 cm | biegsamer Hals, Kopf aus Silikon, fünf Stufen und drei Rhythmen, wasserdicht, lädt über USB-C. Für sich allein, für entspannte Abendstunden und gegen den verspannten Nacken nach einem Rennen. Sie macht daraus kein Geheimnis und keine Geschichte | in der Schublade am Bett |
-| **Espressomaschine** | — | das Einzige in der Küche, das sie neu gekauft hat | auf der Arbeitsfläche |
+| **Espressomaschine** | Sage the Barista Express (SES875BSS), gebürsteter Edelstahl | Siebträger mit eingebautem Mahlwerk und Druckmesser, Wassertank 2 l; das Einzige in der Küche, das sie neu gekauft hat | auf der Arbeitsfläche |
 
 **Im Rennwagen.** Dort fährt nichts mit, was nicht ins Auto gehört. Einen Glücksbringer hat sie nicht. Es wäre kein Platz dafür, es kommt auf jedes Gramm an, und sie glaubt sowieso nicht daran.
 

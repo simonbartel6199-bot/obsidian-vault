@@ -23,9 +23,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hat den Brand von 1755 nicht erlebt, erzählt ihn aber so, als hätte ihre Urgroßmutter es ihr selbst erzählt
 - Strickt Socken für die ganze Feuerwehr
+- Kam im Wagnerhaus an der Turoldgasse 9 zur Welt, als Tochter des letzten Wagners, und vermietet es heute an Fiora Lozano ([[Hausbuch_Turoldgasse_9 II|Hausbuch Turoldgasse 9]])
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Estelle Roche II|Estelle Roche]] · [[Fiora Lozano II|Fiora Lozano]] · [[Leif Ohrt II|Leif Ohrt]] · [[Tjorben Wiese II|Tjorben Wiese]] · [[Burgfest in Caisteal Nèill II|Burgfest in Caisteal Nèill]]
+- [[Neelville II|Neelville]] · [[Estelle Roche II|Estelle Roche]] · [[Fiora Lozano II|Fiora Lozano]] · [[Leif Ohrt II|Leif Ohrt]] · [[Tjorben Wiese II|Tjorben Wiese]] · [[Turoldgasse II|Turoldgasse]] · [[Burgfest in Caisteal Nèill II|Burgfest in Caisteal Nèill]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Gassen|Buch_der_Menschen_Doerfer › Gassen]]

@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**30 Entwürfe, 54 offene Punkte in 13 Dateien.**
+**31 Entwürfe, 50 offene Punkte in 13 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -107,15 +107,6 @@ dokumentart: arbeit
 | I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
 | VII · Eigenheiten | 70 | offen | *(offen)* |
 
-## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (4)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 1 · Startpunkt | 20 | offen | *(offen)* |
-| 3 · Wohnorte | 47 | offen | / Fiora Lozano / Turoldgasse 9 / Neelville, altes Bauernhaus mit Stadel, zur Miete / *(offen)* / |
-| 3 · Wohnorte | 48 | offen | / Élianne Beauchamp / Ghislainestraße 23 / Gartenfeld, Dachwohnung in einem Backsteinhaus, zusammen mit ihrem Bruder Mathys / *(offen)* / |
-| 4 · Wege | 52 | offen | *(offen)* |
-
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -124,13 +115,6 @@ dokumentart: arbeit
 | 6 · Spitznamen und Anreden | 138 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 140 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
 
-## Bände/Hausbuch_Netzgasse_31.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 4 · Räume im Detail | 127 | Entwurf | *(Entwurf)* |
-| 5 · Garten | 189 | offen | *(offen)* |
-
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -138,21 +122,34 @@ dokumentart: arbeit
 | 3.4 · Die Hauptfiguren im Beruf | 172 | offen | *(offen)* |
 | 4.2 · Wer mit wem auf Augenhöhe redet | 204 | offen | *(offen)* |
 
+## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 1 · Startpunkt | 20 | offen | *(offen)* |
+| 4 · Wege | 52 | offen | *(offen)* |
+
 ## Bände/Viertelband_Klosterbrunn.md (1)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Adressen | 441 | offen | / Bestattungshaus Marechal / Haworthstraße, Hausnummer *(offen)* / |
 
-## Bände/Vollprofil_Fiora_Lozano.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| VI · Wohnen | 151 | offen | **Adresse.** Turoldgasse 9. **Grundriss** *(offen)* |
-
 ## Bände/Vollprofil_Simon_Bartel.md (1)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | XI · Essen und Ernährung | 216 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
+
+## Bände/Vollprofil_Élianne_Beauchamp.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| VI · Wohnen | 147 | Entwurf | **Das Wohnzimmer.** Das dritte Zimmer teilen sie sich. Darin stehen ein riesiges kirschrotes Samtsofa, auf dem fast immer jemand übernachtet, und eine Wand voll |
+
+## Bände/Wohnungsbuch_Ghislainestraße_23.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 4 · Räume im Detail | 89 | Entwurf | *(Entwurf)* |
 

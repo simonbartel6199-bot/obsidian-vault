@@ -223,7 +223,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank, auch Rennanzüge und Helme (
 | E-Gitarre | Ibanez RG5121RET Prestige, Polar Lights | Evertune-Steg, aktive Fishman-Fluence-Tonabnehmer, 24 Edelstahlbünde | an der Wand im Proberaum |
 | Schlagzeug | Tama Starclassic Bubinga, White Pearl | zwei Bassdrums 22″, Toms 12″/13″/16″, Snare PL565 Bell Brass; Zildjian-Becken, DW-Pedale | Proberaum im Schuppen |
 | Auto | BMW M3 E46 Coupé, 2004, gebraucht gekauft 2021 | Imolarot; 343 PS, Sechsgang-Schaltgetriebe; Saisonkennzeichen April bis Oktober | Werkstatt Griffin, Candlewick |
-| Auto | Dodge Charger SRT Hellcat, Modelljahr 2023, über das Autohaus Webb geleast | Weiß; 717 PS, Hinterradantrieb, Achtgang-Automatik | auf dem Kiesplatz am Mönchsufer 54 |
+| Auto | Dodge Charger SRT Hellcat, Modelljahr 2023, über das Autohaus Webb geleast | Weiß; 727 PS, Hinterradantrieb, Achtgang-Automatik | auf dem Kiesplatz am Mönchsufer 54 |
 | Reisemobil | Dethleffs Globebus Performance 4x4 T 46, „Klaus“, Baujahr 2025, als Jahreswagen gekauft, mit Hilfe der Familie | teilintegriert, VW Crafter 4Motion, 2,0 l TDI 163 PS, 6,85 × 2,20 × 2,88 m, zGG 3.880 kg, 2 Schlafplätze, beheizte Heckgarage | auf dem Kiesplatz hinter dem Haus am Mönchsufer 54 |
 | Rennwagen | Audi RS 3 LMS TCR, „Tomcat“, Design „Axalta Audi #87“ | gehört dem Team | Werkstatt Griffin, Candlewick |
 | Rennwagen | Chevrolet Corvette Z06 GT3.R, #87, Design „Valvoline #87“, ab 2027 | gehört dem Team | FBM Racing, Am Sägewerk 13 |

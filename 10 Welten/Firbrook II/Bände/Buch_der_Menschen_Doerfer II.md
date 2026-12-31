@@ -206,7 +206,7 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 
 **Annaig Le Floch (51), Imkerin** — hält Bienen an den Rändern der Weiden und verkauft den Honig in beiden Hofläden; Vorsitzende des Imkervereins Firbrook und Tal. Stellt im Sommer Bienenstöcke unter die Mauern von *Caisteal Nèill*, weil dort am meisten blüht. Im Advent mit Ständen auf dem Adventsmarkt auf der Festwiese und auf dem kleinen Markt am Anger.
 
-**Marthe Lefebvre (84), die Älteste im Dorf** — hat den Brand von 1755 nicht erlebt, erzählt ihn aber so, als hätte ihre Urgroßmutter es ihr selbst erzählt. Strickt Socken für die ganze Feuerwehr.
+**Marthe Lefebvre (84), die Älteste im Dorf** — hat den Brand von 1755 nicht erlebt, erzählt ihn aber so, als hätte ihre Urgroßmutter es ihr selbst erzählt. Strickt Socken für die ganze Feuerwehr. Kam im Wagnerhaus an der Turoldgasse 9 zur Welt, als Tochter des letzten Wagners, und vermietet es heute an Fiora Lozano ([[Hausbuch_Turoldgasse_9 II|Hausbuch Turoldgasse 9]]).
 
 **Tjorben Wiese (10), Schüler** — Sohn von Freya Wiese; darf bei der Übung der Wehr den Schlauch halten und hilft auf dem Hof der Großeltern beim Melken.
 

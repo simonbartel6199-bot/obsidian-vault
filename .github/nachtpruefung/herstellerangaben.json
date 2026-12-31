@@ -1,6 +1,6 @@
 {
  "zweck": "Recherchierte Herstellerangaben für die Fahrzeuge der Fuhrparkdokumente (hersteller.py). Werte in Normeinheit, jeder mit https-Quelle und Abrufdatum; Farben werden nicht geprüft. Einträge nur über „hersteller.py eintragen“.",
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "modelle": {
   "Ahorn Camp CV 560 auf Renault Master|2026": {
    "bezeichnung": "Ahorn Camp CV 560 auf Renault Master",
@@ -27,6 +27,161 @@
      "quelle": "https://ahorn-camp.de/en/ahorn-motorhomes/campervan/cv560",
      "abgerufen": "2026-12-30",
      "hinweis": "Serie 3.500 kg, auf Wunsch 4.000 kg"
+    }
+   }
+  },
+  "BMW M3 E46 Coupé|2004": {
+   "bezeichnung": "BMW M3 E46 Coupé",
+   "baujahr": "2004",
+   "werte": {
+    "leistung_kw": {
+     "wert": 252,
+     "quelle": "https://bmw-m.com/de/topics/magazine-article-pool/bmw-m3-e46-portraet.html",
+     "abgerufen": "2026-12-31",
+     "hinweis": "BMW M: 343 PS (252 kW); ebenso BMW-Pressemappe '20 Jahre BMW M3'"
+    },
+    "leistung_ps": {
+     "wert": 343,
+     "quelle": "https://bmw-m.com/de/topics/magazine-article-pool/bmw-m3-e46-portraet.html",
+     "abgerufen": "2026-12-31"
+    },
+    "hubraum_l": {
+     "wert": 3.2,
+     "quelle": "https://bmw-m.com/de/topics/magazine-article-pool/bmw-m3-e46-portraet.html",
+     "abgerufen": "2026-12-31",
+     "hinweis": "3,2-Liter S54B32; exakt 3.246 cm³ laut bmwgroup-classic.com"
+    },
+    "gaenge": {
+     "wert": 6,
+     "quelle": "https://adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e46-facelift/201181",
+     "abgerufen": "2026-12-31",
+     "hinweis": "BMW-Datenblatt (BMW AG Presse, technische Daten M3 Coupé 2000–2006, press.bmwgroup.com/united-kingdom/article/attachment/T0082301EN_GB/125225) nicht abrufbar (Weiterleitung/Freigabe abgelehnt); ADAC-Autokatalog, Kategorie 'Herstellerangabe'; 6-Gang-Schaltgetriebe (alternativ SMG II, ebenfalls 6 Gänge)"
+    },
+    "antrieb": {
+     "wert": [
+      "hinterrad",
+      "hinterradantrieb",
+      "heckantrieb"
+     ],
+     "quelle": "https://adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e46-facelift/201181",
+     "abgerufen": "2026-12-31",
+     "hinweis": "BMW-Datenblatt (BMW AG Presse, technische Daten M3 Coupé 2000–2006, press.bmwgroup.com/united-kingdom/article/attachment/T0082301EN_GB/125225) nicht abrufbar (Weiterleitung/Freigabe abgelehnt); ADAC-Autokatalog, Kategorie 'Herstellerangabe'"
+    },
+    "laenge_mm": {
+     "wert": 4492,
+     "quelle": "https://adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e46-facelift/201181",
+     "abgerufen": "2026-12-31",
+     "hinweis": "BMW-Datenblatt (BMW AG Presse, technische Daten M3 Coupé 2000–2006, press.bmwgroup.com/united-kingdom/article/attachment/T0082301EN_GB/125225) nicht abrufbar (Weiterleitung/Freigabe abgelehnt); ADAC-Autokatalog, Kategorie 'Herstellerangabe'"
+    },
+    "breite_mm": {
+     "wert": 1780,
+     "quelle": "https://adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e46-facelift/201181",
+     "abgerufen": "2026-12-31",
+     "hinweis": "BMW-Datenblatt (BMW AG Presse, technische Daten M3 Coupé 2000–2006, press.bmwgroup.com/united-kingdom/article/attachment/T0082301EN_GB/125225) nicht abrufbar (Weiterleitung/Freigabe abgelehnt); ADAC-Autokatalog, Kategorie 'Herstellerangabe'"
+    },
+    "hoehe_mm": {
+     "wert": 1372,
+     "quelle": "https://adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e46-facelift/201181",
+     "abgerufen": "2026-12-31",
+     "hinweis": "BMW-Datenblatt (BMW AG Presse, technische Daten M3 Coupé 2000–2006, press.bmwgroup.com/united-kingdom/article/attachment/T0082301EN_GB/125225) nicht abrufbar (Weiterleitung/Freigabe abgelehnt); ADAC-Autokatalog, Kategorie 'Herstellerangabe'"
+    },
+    "radstand_mm": {
+     "wert": 2731,
+     "quelle": "https://adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/bmw/3er-reihe/e46-facelift/201181",
+     "abgerufen": "2026-12-31",
+     "hinweis": "BMW-Datenblatt (BMW AG Presse, technische Daten M3 Coupé 2000–2006, press.bmwgroup.com/united-kingdom/article/attachment/T0082301EN_GB/125225) nicht abrufbar (Weiterleitung/Freigabe abgelehnt); ADAC-Autokatalog, Kategorie 'Herstellerangabe'"
+    },
+    "leergewicht_kg": {
+     "nicht_pruefbar": "BMW-Datenblatt nicht abrufbar; ADAC nennt 1.570 kg (EU, mit Fahrer), Wikipedia 1.535 kg (Schaltgetriebe) bzw. 1.570 kg (SMG); Bezugsnorm unklar, 1.550 kg nicht belegt"
+    }
+   }
+  },
+  "Dodge Charger SRT Hellcat|2023": {
+   "bezeichnung": "Dodge Charger SRT Hellcat",
+   "baujahr": "2023",
+   "werte": {
+    "leistung_kw": {
+     "wert": 535,
+     "quelle": "https://media.stellantisnorthamerica.com/view-spec.do?id=24019",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Stellantis Media, 2023 Dodge Charger / Charger SRT Specifications (2023_DG_Charger_ChargerSRT_SP.pdf); Spalte SRT Hellcat: 717 hp (535 kW) @ 6.100/min"
+    },
+    "leistung_ps": {
+     "wert": 727,
+     "quelle": "https://media.stellantisnorthamerica.com/view-spec.do?id=24019",
+     "abgerufen": "2026-12-31",
+     "hinweis": "umgerechnet aus 535 kW bzw. 717 hp (Hersteller nennt keine PS)"
+    },
+    "drehmoment_nm": {
+     "wert": 881,
+     "quelle": "https://media.stellantisnorthamerica.com/view-spec.do?id=24019",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Stellantis Media, 2023 Dodge Charger / Charger SRT Specifications (2023_DG_Charger_ChargerSRT_SP.pdf); Spalte SRT Hellcat: 650 lb-ft (881 N·m)"
+    },
+    "hubraum_l": {
+     "wert": 6.2,
+     "quelle": "https://media.stellantisnorthamerica.com/view-spec.do?id=24019",
+     "abgerufen": "2026-12-31",
+     "hinweis": "6.166 cm³ (376 cu in)"
+    },
+    "zylinder": {
+     "wert": 8,
+     "quelle": "https://media.stellantisnorthamerica.com/view-spec.do?id=24019",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Supercharged 6.2-liter HEMI Hellcat V-8"
+    },
+    "gaenge": {
+     "wert": 8,
+     "quelle": "https://media.stellantisnorthamerica.com/view-spec.do?id=24019",
+     "abgerufen": "2026-12-31",
+     "hinweis": "TorqueFlite 8HP90 Achtgang-Automatik, Serie bei SRT Hellcat"
+    },
+    "antrieb": {
+     "wert": [
+      "hinterrad",
+      "hinterradantrieb",
+      "rwd",
+      "heckantrieb"
+     ],
+     "quelle": "https://media.stellantisnorthamerica.com/view-spec.do?id=24019",
+     "abgerufen": "2026-12-31",
+     "hinweis": "AWD nur SXT AWD/GT AWD; Hellcat mit Hinterachs-Sperrdifferenzial"
+    },
+    "verbrauch_l100km": {
+     "nicht_pruefbar": "Hersteller/EPA nennen nur den US-EPA-Wert (15 mpg combined); kein WLTP/NEFZ-Wert für dieses Modell (kein offizieller EU-Verkauf), Zyklen nicht vergleichbar."
+    },
+    "laenge_mm": {
+     "wert": 5105,
+     "quelle": "https://media.stellantisnorthamerica.com/view-spec.do?id=24019",
+     "abgerufen": "2026-12-31",
+     "hinweis": "201.0 in (5.105 mm) – Scat Pack Widebody, SRT Hellcat, SRT Hellcat Redeye"
+    },
+    "breite_mm": {
+     "wert": 1989,
+     "quelle": "https://media.stellantisnorthamerica.com/view-spec.do?id=24019",
+     "abgerufen": "2026-12-31",
+     "hinweis": "ohne Spiegel, 78.3 in (1.989 mm) an den hinteren Kotflügelverbreiterungen; SRT Hellcat 2023 nur als Widebody"
+    },
+    "hoehe_mm": {
+     "wert": 1462,
+     "quelle": "https://media.stellantisnorthamerica.com/view-spec.do?id=24019",
+     "abgerufen": "2026-12-31",
+     "hinweis": "57.6 in (1.462 mm) – SRT Hellcat"
+    },
+    "radstand_mm": {
+     "wert": 3048,
+     "quelle": "https://media.stellantisnorthamerica.com/view-spec.do?id=24019",
+     "abgerufen": "2026-12-31",
+     "hinweis": "120 in (3.048 mm)"
+    },
+    "leergewicht_kg": {
+     "wert": 2083,
+     "quelle": "https://media.stellantisnorthamerica.com/view-spec.do?id=24019",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Curb weight 4.594 lb (2.083 kg) – SRT Hellcat"
+    },
+    "kofferraum_l": {
+     "nicht_pruefbar": "Hersteller nennt nur das US-Gepäckvolumen nach SAE (16.5 cu ft ≈ 467 l); Messnorm weicht von VDA ab, Dokumentwert damit nicht vergleichbar."
     }
    }
   },
@@ -456,6 +611,74 @@
     }
    }
   },
+  "Fiat Ducato Maxi 35 130 Multijet|2012": {
+   "bezeichnung": "Fiat Ducato Maxi 35 130 Multijet",
+   "baujahr": "2012",
+   "werte": {
+    "leistung_kw": {
+     "wert": 96,
+     "quelle": "https://www.media.stellantis.com/uploads/uk/UK/2011/FIAT_PROF/PRESS/65551fia-Ducato_Tech_specs.doc",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Fiat UK Technical Specifications zum Ducato 2011 (Verkauf ab Okt. 2011, Euro 5), 130 MultiJet II: 'EC max. power: kW (hp) 96 (130) 3600'. Fiat-Prospekt DE 03/2012 identisch."
+    },
+    "leistung_ps": {
+     "wert": 130,
+     "quelle": "https://doczz.net/doc/6087627/der-neue-fiat-ducato",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Fiat-Prospekt 'Der neue Fiat Ducato' (Fahrgestelle), Fiat Marketing 02.3.0943.50, 03/2012: '96 (130) bei 3 600' kW (PS). Fiat veröffentlicht den Prospekt nicht mehr; Kopie auf doczz.net."
+    },
+    "drehmoment_nm": {
+     "wert": 320,
+     "quelle": "https://www.media.stellantis.com/uploads/uk/UK/2011/FIAT_PROF/PRESS/65551fia-Ducato_Tech_specs.doc",
+     "abgerufen": "2026-12-31",
+     "hinweis": "'EC peak torque: Nm 320 (32.6) 1800'; Prospekt DE 03/2012 identisch."
+    },
+    "zylinder": {
+     "wert": 4,
+     "quelle": "https://www.media.stellantis.com/uploads/uk/UK/2011/FIAT_PROF/PRESS/65551fia-Ducato_Tech_specs.doc",
+     "abgerufen": "2026-12-31",
+     "hinweis": "'Number of cylinders, arrangement: 4, in line'."
+    },
+    "gaenge": {
+     "wert": 6,
+     "quelle": "https://www.media.stellantis.com/uploads/uk/UK/2011/FIAT_PROF/PRESS/65551fia-Ducato_Tech_specs.doc",
+     "abgerufen": "2026-12-31",
+     "hinweis": "'Gearbox: no. of speeds 6 + R'."
+    },
+    "antrieb": {
+     "wert": [
+      "vorderrad",
+      "vorderradantrieb",
+      "frontantrieb"
+     ],
+     "quelle": "https://www.media.stellantis.com/uploads/uk/UK/2011/FIAT_PROF/PRESS/65551fia-Ducato_Tech_specs.doc",
+     "abgerufen": "2026-12-31",
+     "hinweis": "'Drive: Front'; Prospekt DE 03/2012: 'Antriebsart Frontantrieb'."
+    },
+    "breite_mm": {
+     "wert": 2050,
+     "quelle": "https://doczz.net/doc/6087627/der-neue-fiat-ducato",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Fiat-Prospekt 03/2012, 'Ducato Fahrgestelle mit Fahrerhaus', Fahrgestelle Maxi 35: Außenbreite 2 050 mm (alle Radstände). Kopie auf doczz.net, Fiat veröffentlicht den Prospekt nicht mehr."
+    },
+    "laenge_mm": {
+     "nicht_pruefbar": "Länge mit Aufbau (Marktmobil) hängt vom Aufbau ab; Aufbauhersteller/Datenblatt unbekannt. Fiat nennt nur Fahrgestell-Längen (L4: 5 943, L5: 6 308 mm) und max. Aufbaulänge."
+    },
+    "breite_mm_2": {
+     "nicht_pruefbar": "Breite mit Aufbau hängt vom Aufbau ab; Fiat nennt nur die max. zulässige Aufbaubreite (2 350 mm), kein Datenblatt für den konkreten Aufbau."
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Höhe mit Aufbau hängt vom Aufbau ab; kein Datenblatt für den konkreten Aufbau."
+    },
+    "radstand_mm": {
+     "quelle": "https://doczz.net/doc/6087627/der-neue-fiat-ducato",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Fiat-Prospekt 03/2012, Fahrgestelle Maxi 35 (mit 130 Multijet lieferbar): Radstände 3 450 (L2), 3 800 (L3), 4 035 (L4), 4 035 (L5). Der Dokumentwert 4035 ('langer Radstand') ist eine dieser Varianten.",
+     "von": 3450,
+     "bis": 4035
+    }
+   }
+  },
   "Ford Explorer EV|2025": {
    "bezeichnung": "Ford Explorer EV",
    "baujahr": "2025",
@@ -578,6 +801,90 @@
     }
    },
    "hinweis": "Doppelkabine. Motor im Dokument nicht genannt, daher Spanne: 2.0 EcoBlue 151 kW 3.280 kg, 3.0 EcoBlue 177 kW 3.350 kg (Spaltenzuordnung der Ford-Gewichtstabelle im PDF-Text nicht beschriftet)."
+  },
+  "Iveco Daily 72C21 mit Koffer Spier Athlet|2022": {
+   "bezeichnung": "Iveco Daily 72C21 mit Koffer Spier Athlet",
+   "baujahr": "2022",
+   "werte": {
+    "leistung_kw": {
+     "von": 152,
+     "bis": 154,
+     "quelle": "https://dealer.iveco.ch/wp-content/uploads/2024/05/Broschure_IVECO_Daily_Fahrgestell.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "IVECO-Unterlagen derselben Generation (ab 06/2021) widersprechen sich: deutsche Broschüre Daily Fahrgestell 152 kW (207 PS), englische Broschüre https://new.iveco.com/-/media/IVECOdotcom/docs/brochure/my2024/daily2.pdf '207 (154 kW)' (207 hp = 210 PS). Darum Spanne. FPT F1C: 'up to 152 kW (207 hp)'."
+    },
+    "leistung_ps": {
+     "von": 207,
+     "bis": 210,
+     "quelle": "https://dealer.iveco.ch/wp-content/uploads/2024/05/Broschure_IVECO_Daily_Fahrgestell.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "IVECO-Unterlagen derselben Generation (ab 06/2021) widersprechen sich: deutsche Broschüre Daily Fahrgestell 152 kW (207 PS), englische Broschüre https://new.iveco.com/-/media/IVECOdotcom/docs/brochure/my2024/daily2.pdf '207 (154 kW)' (207 hp = 210 PS). Darum Spanne. FPT F1C: 'up to 152 kW (207 hp)'."
+    },
+    "drehmoment_nm": {
+     "wert": 470,
+     "quelle": "https://dealer.iveco.ch/wp-content/uploads/2024/05/Broschure_IVECO_Daily_Fahrgestell.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "IVECO-Broschüre, Motor 210 (3,0 l F1C): 470 Nm; deckt sich mit FPT und der englischen IVECO-Broschüre."
+    },
+    "zylinder": {
+     "wert": 4,
+     "quelle": "https://fptindustrial.com/-/media/FPT/PDF-Press-Release/2025/Fuso-2025/20250514_FPT_FUSO-SUPPLIER-AWARD_EN.pdf?rev=1e31ded7c56d4c93a8e1a349c2746ea1",
+     "abgerufen": "2026-12-31",
+     "hinweis": "FPT Industrial (Motorenhersteller im Iveco-Konzern), Pressemitteilung 14.05.2025, Datenblatt F1C: 'No. of Cylinders: 4'. Dass der Daily 3,0 l den F1C nutzt, steht in der IVECO-Broschüre (https://dealer.iveco.ch/wp-content/uploads/2024/05/Broschure_IVECO_Daily_Fahrgestell.pdf). Die IVECO-Broschüre selbst nennt die Zylinderzahl nicht."
+    },
+    "gaenge": {
+     "wert": 8,
+     "quelle": "https://dealer.iveco.ch/wp-content/uploads/2024/05/Broschure_IVECO_Daily_Fahrgestell.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "IVECO-Broschüre: Motor 210 nur mit HI-MATIC; 'HI-MATIC 8-Gang-Automatikgetriebe'."
+    },
+    "antrieb": {
+     "wert": [
+      "hinterrad",
+      "hinterradantrieb",
+      "heckantrieb"
+     ],
+     "quelle": "https://de.wikipedia.org/wiki/Iveco_Daily",
+     "abgerufen": "2026-12-31",
+     "hinweis": "IVECO nennt in Broschüre/Website nur '4x2', nicht ausdrücklich die angetriebene Achse; Beleg daher Wikipedia ('Leiterrahmen ... und Hinterradantrieb. Diese Bauweise wurde seither bei allen neuen Modellen beibehalten')."
+    },
+    "laenge_mm": {
+     "nicht_pruefbar": "Gesamtlänge hängt vom Aufbau ab; weder IVECO noch SPIER nennen für Daily 72C + Athlet (RS 5100) eine Gesamtlänge (SPIER-Seite nennt nur Radstand, Ladehöhe, Fahrzeughöhe, Innenmaße)."
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Außenbreite über dem Koffer wird von SPIER für diese Kombination nicht genannt (nur Innenbreite 2.496 mm)."
+    },
+    "hoehe_mm": {
+     "wert": 3376,
+     "quelle": "https://spier.de/fahrzeugsuche/fahrzeug/iveco-daily-72c-mit-spier-plywood-kofferaufbau",
+     "abgerufen": "2026-12-31",
+     "hinweis": "SPIER-Fahrzeugseite 'IVECO Daily 72C mit SPIER Kofferaufbau Athlet (Plywood)', Radstand 5100 mm: Fahrzeughöhe 3376 mm. Baujahr auf der Seite nicht angegeben. Dokument: 3,38 m (gerundet)."
+    },
+    "radstand_mm": {
+     "wert": 5100,
+     "quelle": "https://spier.de/fahrzeugsuche/fahrzeug/iveco-daily-72c-mit-spier-plywood-kofferaufbau",
+     "abgerufen": "2026-12-31",
+     "hinweis": "SPIER-Seite für genau diese Kombination: Radstand 5100 mm. IVECO-Broschüre (Generation 2021) führt 5100 mm für Normalkabine 5,2–7,2 t (Radstände für 7,2 t: 3750–5100 mm)."
+    },
+    "innen_laenge_mm": {
+     "wert": 6050,
+     "quelle": "https://spier.de/fahrzeugsuche/fahrzeug/iveco-daily-72c-mit-spier-plywood-kofferaufbau",
+     "abgerufen": "2026-12-31",
+     "hinweis": "SPIER: Innenmaße 6050x2496x2369 mm (Athlet Plywood auf Daily 72C, RS 5100). Baujahr nicht angegeben."
+    },
+    "innen_breite_mm": {
+     "wert": 2496,
+     "quelle": "https://spier.de/fahrzeugsuche/fahrzeug/iveco-daily-72c-mit-spier-plywood-kofferaufbau",
+     "abgerufen": "2026-12-31",
+     "hinweis": "SPIER: Innenmaße 6050x2496x2369 mm. Dokument nennt 2,50 m (gerundet; mm-Wert weicht um 4 mm ab)."
+    },
+    "innen_hoehe_mm": {
+     "wert": 2369,
+     "quelle": "https://spier.de/fahrzeugsuche/fahrzeug/iveco-daily-72c-mit-spier-plywood-kofferaufbau",
+     "abgerufen": "2026-12-31",
+     "hinweis": "SPIER: Innenmaße 6050x2496x2369 mm. Dokument nennt 2,37 m (gerundet)."
+    }
+   }
   },
   "Iveco Eurocargo 150 E 30 W|2010": {
    "bezeichnung": "Iveco Eurocargo 150 E 30 W",
@@ -753,6 +1060,102 @@
     }
    },
    "hinweis": "Keine Typbezeichnung; Spanne der zul. Gesamtmasse über die Eurocargo-4x4-Baureihe (110E 11.500 / 120E 12.000 / 150E 15.000 kg) laut IVECO UK; aktuelle Herstellerseite, nicht MY2022-spezifisch."
+  },
+  "Land Rover Defender 110 Station Wagon 2.2 TD4|2015": {
+   "bezeichnung": "Land Rover Defender 110 Station Wagon 2.2 TD4",
+   "baujahr": "2015",
+   "werte": {
+    "leistung_kw": {
+     "wert": 90,
+     "quelle": "https://auto.meinestadt.de/technische-daten/land-rover/land-rover-defender",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr (alte Spezifikationsseite landrover.com/defender/specifications.html liefert 404, kein Pressedatenblatt MY2015 auffindbar); Sekundärquelle; meinestadt: Defender 110 DPF Station Wagon 2015/05–2015/12, 90 kW/122 PS; gleich autozeitung (2.2 TD4 110 SW)"
+    },
+    "leistung_ps": {
+     "wert": 122,
+     "quelle": "https://auto.meinestadt.de/technische-daten/land-rover/land-rover-defender",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr (alte Spezifikationsseite landrover.com/defender/specifications.html liefert 404, kein Pressedatenblatt MY2015 auffindbar); Sekundärquelle"
+    },
+    "drehmoment_nm": {
+     "wert": 360,
+     "quelle": "https://autozeitung.de/land-rover-defender-station-wagon-diesel-bilder-und-technische-daten-gn398421-53065.html",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr (alte Spezifikationsseite landrover.com/defender/specifications.html liefert 404, kein Pressedatenblatt MY2015 auffindbar); Sekundärquelle; bestätigt durch motor1-Test 110 SW 2015/16"
+    },
+    "hubraum_l": {
+     "wert": 2.198,
+     "quelle": "https://autozeitung.de/land-rover-defender-station-wagon-diesel-bilder-und-technische-daten-gn398421-53065.html",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr (alte Spezifikationsseite landrover.com/defender/specifications.html liefert 404, kein Pressedatenblatt MY2015 auffindbar); Sekundärquelle; 2.198 cm³"
+    },
+    "zylinder": {
+     "wert": 4,
+     "quelle": "https://autozeitung.de/land-rover-defender-station-wagon-diesel-bilder-und-technische-daten-gn398421-53065.html",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr (alte Spezifikationsseite landrover.com/defender/specifications.html liefert 404, kein Pressedatenblatt MY2015 auffindbar); Sekundärquelle"
+    },
+    "gaenge": {
+     "wert": 6,
+     "quelle": "https://de.motor1.com/reviews/153100/ein-gelandewagen-klassiker-geht-in-rente-der-land-rover-defender-110-station-wagon-im-test",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr (alte Spezifikationsseite landrover.com/defender/specifications.html liefert 404, kein Pressedatenblatt MY2015 auffindbar); Sekundärquelle; manuelles Sechsgang-Getriebe"
+    },
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "permanenter allrad",
+      "allradantrieb",
+      "4x4"
+     ],
+     "quelle": "https://de.motor1.com/reviews/153100/ein-gelandewagen-klassiker-geht-in-rente-der-land-rover-defender-110-station-wagon-im-test",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr (alte Spezifikationsseite landrover.com/defender/specifications.html liefert 404, kein Pressedatenblatt MY2015 auffindbar); Sekundärquelle; permanenter Allradantrieb, Mittendifferenzialsperre, Geländeuntersetzung"
+    },
+    "tank_l": {
+     "wert": 75,
+     "quelle": "https://auto.meinestadt.de/technische-daten/land-rover/land-rover-defender",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr (alte Spezifikationsseite landrover.com/defender/specifications.html liefert 404, kein Pressedatenblatt MY2015 auffindbar); Sekundärquelle; bestätigt goauto MY14"
+    },
+    "vmax_kmh": {
+     "wert": 145,
+     "quelle": "https://auto.meinestadt.de/technische-daten/land-rover/land-rover-defender",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr (alte Spezifikationsseite landrover.com/defender/specifications.html liefert 404, kein Pressedatenblatt MY2015 auffindbar); Sekundärquelle"
+    },
+    "breite_mm": {
+     "wert": 1790,
+     "quelle": "https://goauto.com.au/car-reviews/land-rover/defender/110-wagon/2014-01-09/51587.html",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr (alte Spezifikationsseite landrover.com/defender/specifications.html liefert 404, kein Pressedatenblatt MY2015 auffindbar); Sekundärquelle; ohne Spiegel (mit Spiegeln 1.992 mm)"
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr; Zweitquellen nennen 2.021 mm, die Höhe hängt aber von der Bereifung ab (früher laut Land Rover etwa 2.000–2.182 mm). Ohne Herstellerwert nicht prüfbar; 2,06 m bleiben (Simon, 31.12.2026)."
+    },
+    "radstand_mm": {
+     "wert": 2794,
+     "quelle": "https://48to16.com/models/defender-110",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr (alte Spezifikationsseite landrover.com/defender/specifications.html liefert 404, kein Pressedatenblatt MY2015 auffindbar); Sekundärquelle; 110 in = 2.794 mm, ebenso encycarpedia und LR-Prospekt 2011"
+    },
+    "leergewicht_kg": {
+     "nicht_pruefbar": "Kein Herstellerwert MY2015 abrufbar; Sekundärquellen widersprechen sich (meinestadt 2015: 2.040 kg, goauto MY14: 2.038 kg, autoscout 2015: 2.043 kg, Shoreline 'ab' 2.064 kg, motor1 7-Sitzer: 2.125 kg); keine bestätigt 2.062 kg"
+    },
+    "zul_gesamtmasse_kg": {
+     "wert": 3050,
+     "quelle": "https://auto.meinestadt.de/technische-daten/land-rover/land-rover-defender",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr (alte Spezifikationsseite landrover.com/defender/specifications.html liefert 404, kein Pressedatenblatt MY2015 auffindbar); Sekundärquelle; bestätigt goauto MY14, autoscout 2015"
+    },
+    "laenge_mm": {
+     "quelle": "https://goauto.com.au/car-reviews/land-rover/defender/110-wagon/2014-01-09/51587.html",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Land Rover veröffentlicht keine Daten zum klassischen Defender mehr (alte Spezifikationsseite landrover.com/defender/specifications.html liefert 404, kein Pressedatenblatt MY2015 auffindbar); Sekundärquelle; 4.785 mm inkl. Reserverad an der Hecktür (goauto MY14, Shoreline mit Bezug auf LR-Angaben bis 2016, Schweizer 2015er-Inserate); Land-Rover-Prospekt 2011 nennt 4.639 mm (Baujahr passt nicht exakt) – Unterschied ist Messdefinition",
+     "von": 4639,
+     "bis": 4785
+    }
+   }
   },
   "MAN TGM 13.290 4×4 BL|2024": {
    "bezeichnung": "MAN TGM 13.290 4×4 BL",
@@ -996,6 +1399,12 @@
     },
     "hoehe_mm": {
      "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "zul_gesamtmasse_kg": {
+     "wert": 16000,
+     "quelle": "https://archiv.typenscheinschweiz.ch/tg/393236",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Amtliche Schweizer Typengenehmigung (ASTRA) TG 393236 für MERCEDES-BENZ 1625, Hersteller Daimler-Benz AG, geprüft 5.1.81, Nachträge 1982/83, gültig bis 1985. Werte: Gesamtgewicht 16.000 kg, Fabrikgarantie 16.000 kg. Originalscan: https://opendata.astra.admin.ch/ivzod/2000-Typengenehmigungen_TG_TARGA/2400-pdf-Scans_TG_bis_1985/2420-deutsch/393236.pdf. Die Typengenehmigung gilt für das Fahrgestell 'Lastwagen od. Sattelschlepper' mit Hinterradantrieb; ein eigenes Feuerwehr-Allradfahrgestell (z. B. 1625 A) deckt sie nicht ausdrücklich ab. Gelesen wurde die OCR-Abschrift des Archivs, nicht der Originalscan selbst. Ein Werksprospekt von Daimler-Benz von 1984 ist online nicht mehr verfügbar."
     }
    }
   },
@@ -1011,6 +1420,14 @@
     },
     "hoehe_mm": {
      "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "antrieb": {
+     "nicht_pruefbar": "Das Dokument nennt kein Baumuster (z. B. 1841 AK). Die Actros-Baureihe 2012 gab es mit 4x2, 6x2, 6x4, 8x4 und 4x4; der Antrieb hängt also von der Ausführung ab. Ein Hersteller-Datenblatt oder Werksprospekt von 2012 für ein Actros-Allrad-Fahrgestell war nicht zu finden, ebenso kein Datenblatt eines Aufbauherstellers oder ein BBK-Typenblatt für genau dieses Fahrzeug. Allrad-Actros um 2012 (1841 AK 4x4, EZ 05/2012) belegen nur Händlerinserate (truckscout24), keine Herstellerquelle.",
+     "abgerufen": "2026-12-31"
+    },
+    "zul_gesamtmasse_kg": {
+     "nicht_pruefbar": "Die zulässige Gesamtmasse hängt vom Baumuster und von der Gewichtsvariante ab. Ein Hersteller-Datenblatt für einen Actros-Allrad von 2012 war nicht zu finden; die Mercedes-Feuerwehrbroschüre von 2015 und der Bau-Prospekt von 2008 passen nicht zum Baujahr. Händlerinserate für Actros 1841 AK 4x4 bzw. 1848 4x4 nennen 18.000 kg, ein Inserat aber auch eine Gewichtsvariante von 20.500 kg. Eine Spanne nur aus Händlerangaben wird nicht eingetragen.",
+     "abgerufen": "2026-12-31"
     }
    }
   },
@@ -1239,6 +1656,18 @@
      "quelle": "https://www.koneviesti.fi/en/konedata/traktorit/mb-trac-unimog/mb-trac-700-1100",
      "abgerufen": "2026-12-30",
      "hinweis": "Mercedes-Benz veröffentlicht keine Daten mehr; Fachzeitschrift Koneviesti (Konedata MB-trac 700–1100, 1987–91); Allrad"
+    },
+    "breite_mm": {
+     "wert": 2240,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Mercedes-Benz_MB_trac_1100_(441.163)",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Daimler-Benz veröffentlicht zum MB-trac nichts mehr. Wikibooks (Traktorenlexikon) beschreibt Baumuster 441.163, gebaut März 1987 bis Dezember 1991, also das Modell für Baujahr 1987; der ältere MB-trac 1100 (442/443) lief im August 1986 aus und war 2500 mm breit. Der Einzelnachweis ist das Werkstatt-Handbuch MB-trac 440/441, S. 1.3."
+    },
+    "bodenfreiheit_mm": {
+     "wert": 550,
+     "quelle": "https://de.wikibooks.org/wiki/Traktorenlexikon:_Mercedes-Benz_MB_trac_1100_(441.163)",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Wie bei der Breite: Wikibooks zu Baumuster 441.163 (1987–1991), Einzelnachweis Werkstatt-Handbuch MB-trac 440/441, S. 1.3. Daimler-Benz veröffentlicht nichts mehr. Die Seite traktor-daten.de nennt 53 cm, vermischt aber das alte Modell von 1976–86 mit dem neuen und wurde deshalb nicht verwendet."
     }
    }
   },
@@ -1319,6 +1748,84 @@
    },
    "hinweis": "Wie U 5023|2023; Abgasnorm Euro 6e nicht geprüft."
   },
+  "Opel Rocks GS|?": {
+   "bezeichnung": "Opel Rocks GS",
+   "baujahr": "?",
+   "werte": {
+    "leistung_kw": {
+     "wert": 6,
+     "quelle": "https://www.media.stellantis.com/de-de/opel/press/klar-mutig-unverwechselbar-neuer-opel-rocks-ab-sofort-bestellbar",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Opel-Pressemeldung zum neuen Rocks nennt den Wert für die Baureihe (Edition), der ADAC-Autokatalog denselben für den Rocks GS: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/rocks-electric/1generation-facelift/340296"
+    },
+    "leistung_ps": {
+     "wert": 8,
+     "quelle": "https://www.media.stellantis.com/de-de/opel/press/klar-mutig-unverwechselbar-neuer-opel-rocks-ab-sofort-bestellbar",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Opel-Pressemeldung zum neuen Rocks nennt den Wert für die Baureihe (Edition), der ADAC-Autokatalog denselben für den Rocks GS: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/rocks-electric/1generation-facelift/340296"
+    },
+    "reichweite_km": {
+     "wert": 75,
+     "quelle": "https://www.media.stellantis.com/de-de/opel/press/klar-mutig-unverwechselbar-neuer-opel-rocks-ab-sofort-bestellbar",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Opel-Pressemeldung zum neuen Rocks nennt den Wert für die Baureihe (Edition), der ADAC-Autokatalog denselben für den Rocks GS: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/rocks-electric/1generation-facelift/340296"
+    },
+    "vmax_kmh": {
+     "wert": 45,
+     "quelle": "https://www.media.stellantis.com/de-de/opel/press/klar-mutig-unverwechselbar-neuer-opel-rocks-ab-sofort-bestellbar",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Opel-Pressemeldung zum neuen Rocks nennt den Wert für die Baureihe (Edition), der ADAC-Autokatalog denselben für den Rocks GS: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/opel/rocks-electric/1generation-facelift/340296"
+    },
+    "akku_kwh": {
+     "nicht_pruefbar": "Das Dokument nennt keine Akkugröße; die 7,2 kWh sind der Verbrauch auf 100 km (so auch Opel), das Skript liest sie als Akku."
+    }
+   }
+  },
+  "Peugeot E-208 GTi|?": {
+   "bezeichnung": "Peugeot E-208 GTi",
+   "baujahr": "?",
+   "werte": {
+    "leistung_kw": {
+     "wert": 207,
+     "quelle": "https://www.media.stellantis.com/de-de/peugeot/press/peugeot-e-208-gti-eine-neue-legende-wird-geboren",
+     "abgerufen": "2026-12-31"
+    },
+    "leistung_ps": {
+     "wert": 281,
+     "quelle": "https://www.media.stellantis.com/de-de/peugeot/press/peugeot-e-208-gti-eine-neue-legende-wird-geboren",
+     "abgerufen": "2026-12-31"
+    },
+    "drehmoment_nm": {
+     "wert": 345,
+     "quelle": "https://www.media.stellantis.com/de-de/peugeot/press/peugeot-e-208-gti-eine-neue-legende-wird-geboren",
+     "abgerufen": "2026-12-31"
+    }
+   }
+  },
+  "Renault 5 E-Tech, Ausstattung Evolution|?": {
+   "bezeichnung": "Renault 5 E-Tech, Ausstattung Evolution",
+   "baujahr": "?",
+   "werte": {
+    "leistung_kw": {
+     "wert": 110,
+     "quelle": "https://cdn.group.renault.com/ren/ch/renault-new-cars/pricelists/Renault_R5_E-Tech_Electric_PL_DE.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Renault-Preisliste Schweiz, gültig ab 26.11.2026, Version 150 Comfort Range"
+    },
+    "leistung_ps": {
+     "wert": 150,
+     "quelle": "https://cdn.group.renault.com/ren/ch/renault-new-cars/pricelists/Renault_R5_E-Tech_Electric_PL_DE.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Renault-Preisliste Schweiz, gültig ab 26.11.2026, Version 150 Comfort Range"
+    },
+    "laenge_mm": {
+     "wert": 3922,
+     "quelle": "https://cdn.group.renault.com/ren/ch/renault-new-cars/pricelists/Renault_R5_E-Tech_Electric_PL_DE.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Renault-Preisliste Schweiz, gültig ab 26.11.2026, Version 150 Comfort Range; im Dokument auf 3,92 m gerundet"
+    }
+   }
+  },
   "Scania G 500 B6x24 NB|2025": {
    "bezeichnung": "Scania G 500 B6x24 NB",
    "baujahr": "2025",
@@ -1361,6 +1868,91 @@
    },
    "hinweis": "Motordaten Scania Super 13-Liter 500 PS (368 kW), Hubraum laut Scania 12,74 l (Dokument 12.742 cm³ = gerundet identisch). Scania nennt Nenndrehzahl 1.800/min (Dokument: 1.900/min, kein geprüftes Merkmal)."
   },
+  "Toyota Hilux 2.8 D-4D|2021": {
+   "bezeichnung": "Toyota Hilux 2.8 D-4D",
+   "baujahr": "2021",
+   "werte": {
+    "leistung_kw": {
+     "wert": 150,
+     "quelle": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2021/03/1611922571210129MHiluxTechSpec.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Toyota UK Technical Specifications Hilux (Ref. 210129M, 2021), 2.8 1GD-FTV: 201 bhp / 204 DIN hp / 150 kW"
+    },
+    "leistung_ps": {
+     "wert": 204,
+     "quelle": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2021/03/1611922571210129MHiluxTechSpec.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "204 DIN hp"
+    },
+    "zylinder": {
+     "wert": 4,
+     "quelle": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2021/03/1611922571210129MHiluxTechSpec.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "4-cylinder in-line"
+    },
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "4x4",
+      "allradantrieb",
+      "zuschaltbarer allrad"
+     ],
+     "quelle": "https://media.toyota.co.uk/the-new-toyota-hilux-with-added-power-performance-and-style",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Toyota-UK-Pressemitteilung zum Hilux 2021: zuschaltbarer Allrad mit Fahrmodi H2 (Hinterrad) und L4 (Allrad, Geländeuntersetzung); Wert nur aus Suchauszug der Seite gelesen"
+    },
+    "laenge_mm": {
+     "wert": 5325,
+     "quelle": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2021/03/1611922571210129MHiluxTechSpec.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Double Cab"
+    },
+    "hoehe_mm": {
+     "wert": 1815,
+     "quelle": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2021/03/1611922571210129MHiluxTechSpec.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Double Cab"
+    },
+    "radstand_mm": {
+     "wert": 3085,
+     "quelle": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2021/03/1611922571210129MHiluxTechSpec.pdf",
+     "abgerufen": "2026-12-31"
+    },
+    "bodenfreiheit_mm": {
+     "wert": 310,
+     "quelle": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2021/03/1611922571210129MHiluxTechSpec.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Min. running ground clearance, Double Cab"
+    },
+    "zul_gesamtmasse_kg": {
+     "wert": 3210,
+     "quelle": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2021/03/1611922571210129MHiluxTechSpec.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Double Cab"
+    },
+    "drehmoment_nm": {
+     "quelle": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2021/03/1611922571210129MHiluxTechSpec.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "500 Nm mit 6-Gang-Automatik, 420 Nm mit 6-Gang-Schaltgetriebe",
+     "von": 420,
+     "bis": 500
+    },
+    "breite_mm": {
+     "quelle": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2021/03/1611922571210129MHiluxTechSpec.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Double Cab 1.855 mm, Invincible X 1.900 mm",
+     "von": 1855,
+     "bis": 1900
+    },
+    "nutzlast_kg": {
+     "quelle": "https://media.toyota.co.uk/wp-content/uploads/sites/5/2021/03/1611922571210129MHiluxTechSpec.pdf",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Double Cab 2.8: 1.015 kg (6MT), 1.010 kg (6AT)",
+     "von": 1010,
+     "bis": 1015
+    }
+   }
+  },
   "Toyota Land Cruiser, Baureihe 250|?": {
    "bezeichnung": "Toyota Land Cruiser, Baureihe 250",
    "baujahr": "?",
@@ -1399,6 +1991,55 @@
      "wert": 4925,
      "quelle": "https://localform.toyota.at/pdf/pricelist/land-cruiser.pdf",
      "abgerufen": "2026-12-30"
+    }
+   }
+  },
+  "VW Crafter 4MOTION|2025": {
+   "bezeichnung": "VW Crafter 4MOTION",
+   "baujahr": "2025",
+   "werte": {
+    "leistung_kw": {
+     "wert": 120,
+     "quelle": "https://volkswagen-nutzfahrzeuge.de/de/modelle/crafter/technische-daten.html",
+     "abgerufen": "2026-12-31",
+     "hinweis": "VW-Nutzfahrzeuge-Seite Technische Daten (abgerufen 31.12.2026): Crafter 35 Kastenwagen, '120 kW', 'TDI EURO VI-e SCR', '4MOTION 8-Gang-Automatikgetriebe'. Seite zeigt den aktuellen Stand, kein Modelljahr. Für 2025 gestützt durch VW-Pressemitteilung 23.11.2023 zum überarbeiteten Crafter (Verkauf ab Sommer 2024): Motoren 103/120/130 kW, Front-, Heck- und Allradantrieb, 8-Gang-Automat für Front und Allrad (https://nfz.vwpress.ch/press/erste-fakten-volkswagen-nutzfahrzeuge-hat-den-erfolgreichen-crafter-weiterentwickelt)."
+    },
+    "leistung_ps": {
+     "wert": 163,
+     "quelle": "https://nfz.vwpress.ch/press/erste-fakten-volkswagen-nutzfahrzeuge-hat-den-erfolgreichen-crafter-weiterentwickelt",
+     "abgerufen": "2026-12-31",
+     "hinweis": "VW-Pressemitteilung (VW Nutzfahrzeuge Schweiz), 23.11.2023: '103 kW (140 PS), 120 kW (163 PS) und 130 kW (177 PS)' für den neuen Crafter."
+    },
+    "hubraum_l": {
+     "wert": 2.0,
+     "quelle": "https://volkswagen-nutzfahrzeuge.de/de/konfigurator.html/__app/der-crafter.app",
+     "abgerufen": "2026-12-31",
+     "hinweis": "VW-Konfigurator Crafter: 'Leistung 103 — 130kW Hubraum 2L' (aus dem Suchauszug der Seite; Seite selbst nicht vollständig geladen). Ältere VW-Pressetexte nennen für den Crafter-TDI '2.0 Liter'."
+    },
+    "gaenge": {
+     "wert": 8,
+     "quelle": "https://volkswagen-nutzfahrzeuge.de/de/modelle/crafter/technische-daten.html",
+     "abgerufen": "2026-12-31",
+     "hinweis": "'4MOTION 8-Gang-Automatikgetriebe' (120 kW). Pressemitteilung 23.11.2023: '8-Gang-Automaten für Front- und Allradantrieb'."
+    },
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "allradantrieb",
+      "4motion"
+     ],
+     "quelle": "https://volkswagen-nutzfahrzeuge.de/de/modelle/crafter/technische-daten.html",
+     "abgerufen": "2026-12-31",
+     "hinweis": "Ausführung 4MOTION = Allradantrieb (VW: 'Front-, Heck- und Allradantrieb')."
+    },
+    "laenge_mm": {
+     "nicht_pruefbar": "Reisemobil-Ausbau: Gesamtmaße hängen vom Ausbau/Ausbauer ab, der nicht bekannt ist; kein Hersteller-Datenblatt für genau dieses Reisemobil. (Zum Vergleich, nicht übertragbar: VW Crafter 35 Kastenwagen lang Superhochdach 6836 mm lang, 2040 mm breit.)"
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Reisemobil-Ausbau unbekannt; Breite (mit/ohne Spiegel, Aufbau) nicht für genau dieses Fahrzeug belegbar."
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Reisemobil-Ausbau unbekannt; Höhe hängt von Dach/Aufbau ab."
     }
    }
   },
