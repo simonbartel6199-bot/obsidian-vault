@@ -13,8 +13,6 @@ dokumentart: kanon
 
 ## Übersicht
 
-*(Entwurf)*
-
 | Person | Alter | Zuordnung | Tiefenstufe |
 |---|---|---|---|
 | Vanessa Bartel, geb. Guthrie | 46 | Simons Mutter | mittel |
@@ -387,8 +385,6 @@ Man begegnet ihm vor allem in der Boxengasse, am Kommandostand und in der Werkst
 
 ## Cariad Leone
 
-*(Entwurf)*
-
 ### I · Steckbrief
 
 | Feld | |
@@ -439,8 +435,6 @@ Für Simon ist Cariad die Fahrerin, deren Auto er betreut. Als sie zur Saison 20
 ---
 
 ## Rangi Tamihana
-
-*(Entwurf)*
 
 ### I · Steckbrief
 

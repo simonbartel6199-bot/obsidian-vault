@@ -49,11 +49,19 @@ Das Gesicht ist oval bis leicht länglich, an den Wangen am breitesten und zum K
 
 Die Haut ist olivfarben gebräunt, Wangen und Nase sind rosig, die Struktur ist fein, mit vereinzelt sichtbaren Poren. Das Gesicht ist voller hell- bis dunkelbrauner Sommersprossen, dicht auf der Stirn und am dichtesten auf dem Nasenrücken. Über den ganzen Körper verteilen sich Pigmentflecken, vor allem auf den Schultern und gut sichtbar im Dekolleté, dazu kommen leichte Unreinheiten am Po. Das Haar ist rosskastanienbraun, außergewöhnlich dicht und voluminös und reicht bis zum Po, mit einem tiefen Seitenscheitel, der rechts auf Höhe der Augenbraue beginnt, und rahmt Stirn und Wangen geschlossen ein; die obere Hälfte fällt fast glatt, die untere in natürlichen Wellen *(veränderlich)*.
 
+Im Schritt trägt sie einen dichten Busch in derselben Farbe und mit demselben Eigensinn wie das Haar auf dem Kopf. Eine Schere hat er nie gesehen.
+
 Als Wäsche trägt sie einen aufreizenden Balconette-BH, der die Brust anhebt und ihre Form betont, und eine hoch geschnittene Panty. Ihre Haltung ist entspannt und feminin, ihr Gesicht ruhig und gelassen, bis ein breites Lächeln daraus wird.
 
 ### III · Wesen
 
 Ein Schamgefühl hat Joëlle nie vermisst. Sie redet über alles, und zwar in der Lautstärke, in der andere eine Runde bestellen. Sie nimmt die Leute und das Leben, wie sie kommen, und fragt selten, was jemand davon hält.
+
+Von sich erzählt sie alles, von anderen nichts. Was ihr jemand in der Sauna anvertraut, bleibt dort, und wer nachbohrt, bekommt stattdessen eine Geschichte über sie selbst, meistens eine schlimmere. Die Leute halten sie für eine Plaudertasche. Dabei kennt sie die Hälfte der Geheimnisse der Unterstadt und hat noch keines weitergegeben.
+
+Im Haus steht bei ihr jede Tür offen, nur die Haustür nicht. Ehe die nicht abgeschlossen ist, schläft sie nicht ein, und deshalb steht sie nachts noch zweimal auf und rüttelt daran, in der Regel ohne etwas an.
+
+Sie hat Angst vor dem Tag, an dem Josefine auszieht. Gesagt hat sie es nie. Sie kocht nur jedes Mal zu viel, sobald Josefine Wohnungsanzeigen erwähnt, und findet an jeder Wohnung etwas auszusetzen, das mit der Wohnung nichts zu tun hat.
 
 ### IV · Beruf und Alltag
 
@@ -73,6 +81,8 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 ### VII · Eigenheiten
 
+- Ruft die fünf Hennen im Garten nicht bei den Namen, die Josefine ihnen gegeben hat, sondern nach früheren Liebhabern. Henriette, die ständig durchbrennt, heißt bei ihr nach dem, der das auch tat. Zwei der Namen kennt Josefine von der Liste.
+- Bekam von Josefine zum Geburtstag wortlos einen Rasierer hingelegt. Sie freute sich sehr und nimmt ihn für die Fusseln an den Wollpullovern. Kommt Besuch, geht Josefine seitdem mit einem Handtuch voraus.
 - Hält Kleidung im eigenen Haus für überflüssig und Türen für einen Vorschlag. Nur an die Tür der Scheune klopft sie.
 - Steht im Türrahmen und erzählt weiter, wo sie in der Küche aufgehört hat.
 - Ruft „Na endlich!“ über den Hof, sobald der Campervan um die Ecke biegt, und will dann alles wissen.
@@ -89,16 +99,17 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 | Feld | |
 |---|---|
 | **Alter** | 28 |
-| **Wohnort** | *(offen)* |
+| **Wohnort** | Bunte Reihe, Fischerwiek; bei ihren Eltern |
 | **Zuordnung** | Josefines Partnerin |
 | **Beruf** | Bankangestellte in der Sparkasse Firglen, Hauptplatz 10 |
 | **Beziehungsstatus** | vergeben, Josefine Moulin, zum dritten Mal |
+| **Körpergröße** | 1,68 m |
 
 ### II · Erscheinung und Auftreten
 
-Fanny ist mittelgroß und weich-kurvig gebaut, mit einem deutlichen Kontrast zwischen schmaler Taille und breitem Becken. Die Schultern sind mittelbreit und leicht gerundet, der Oberkörper ist kompakt. Die Brust ist voll und rundlich, weich, mit der meisten Fülle unten und an den Seiten. Der Bauch ist weich und leicht bis mäßig gerundet, mit einer natürlichen Wölbung unterhalb des Nabels. Der Rücken ist oben mäßig breit, verjüngt sich zur Taille und geht unten schmal in das breite, deutlich gerundete Becken über. Der Po ist breit, ausgeprägt und rund und geht weich in Hüften und Oberschenkel über. Die Oberschenkel sind kräftig, vor allem oben, von dort werden die Beine bis zu den schlankeren Unterschenkeln und Knöcheln gleichmäßig schmaler. Die Arme sind mittelkräftig und weich, die Hände eher fein, mit langen, schlanken Fingern.
+Fanny ist 1,68 m groß und weich-kurvig gebaut, mit einem deutlichen Kontrast zwischen schmaler Taille und breitem Becken. Die Schultern sind mittelbreit und leicht gerundet, der Oberkörper ist kompakt. Die Brust ist voll und rundlich, weich, mit der meisten Fülle unten und an den Seiten. Der Bauch ist weich und leicht bis mäßig gerundet, mit einer natürlichen Wölbung unterhalb des Nabels. Der Rücken ist oben mäßig breit, verjüngt sich zur Taille und geht unten schmal in das breite, deutlich gerundete Becken über. Der Po ist breit, ausgeprägt und rund und geht weich in Hüften und Oberschenkel über. Die Oberschenkel sind kräftig, vor allem oben, von dort werden die Beine bis zu den schlankeren Unterschenkeln und Knöcheln gleichmäßig schmaler. Die Arme sind mittelkräftig und weich, die Hände eher fein, mit langen, schlanken Fingern.
 
-Das Gesicht ist oval bis leicht herzförmig, nach unten schmal, Kinn und Kiefer sind weich gerundet. Die Augen sind groß und liegen unter natürlichen, feinen Brauen; ihre Farbe: *(offen)*. Die Nase ist schmal und gerade, die Lippen sind mittelvoll, die untere etwas stärker. Die Haut ist hell und gleichmäßig, mit kleinen Pigmentmalen und vereinzelten Unregelmäßigkeiten. Das Haar ist mittel- bis dunkelbraun und reicht bis zum oberen oder mittleren Rücken, überwiegend glatt mit leichter natürlicher Bewegung; sie trägt es offen oder zusammengebunden *(veränderlich)*.
+Das Gesicht ist oval bis leicht herzförmig, nach unten schmal, Kinn und Kiefer sind weich gerundet. Die Augen sind groß und dunkelbraun und liegen unter natürlichen, feinen Brauen. Die Nase ist schmal und gerade, die Lippen sind mittelvoll, die untere etwas stärker. Die Haut ist hell und gleichmäßig, mit kleinen Pigmentmalen und vereinzelten Unregelmäßigkeiten. Das Haar ist mittel- bis dunkelbraun und reicht bis zum oberen oder mittleren Rücken, überwiegend glatt mit leichter natürlicher Bewegung; sie trägt es offen oder zusammengebunden *(veränderlich)*.
 
 Tagsüber trägt sie Bluse, freitags steht sie im Lager 9 in der ersten Reihe.
 
@@ -106,17 +117,23 @@ Tagsüber trägt sie Bluse, freitags steht sie im Lager 9 in der ersten Reihe.
 
 Fanny rechnet schneller, als andere fragen, und sagt auch die wichtigen Dinge so nüchtern, dass man sie leicht überhört. Romantische Abende sind ihr schnell zu viel; dann macht sie einen Witz oder fragt, wer das alles wieder wegräumt. Dabei will sie längst mehr als etwas Leichtes.
 
+Was sie nicht zeigt: Sie sucht seit Monaten eine Wohnung für zwei. Die Angebote stehen in einer Tabelle, mit Miete, Quadratmetern und einer eigenen Spalte dafür, ob ein Campervan vor die Tür passt. Außerdem übt sie vor dem Spiegel in der Personaltoilette romantische Sätze und verwirft sie alle. Am weitesten kam bisher „Du bist mir nicht zu teuer“.
+
 ### IV · Beruf und Alltag
 
 Sie arbeitet in der [[Gebaeudefuehrer II#ST-68 · Sparkasse · **B**|Sparkasse]] am Hauptplatz. In der Mittagspause holt sie sich im Café von Melitta Mann einen Kaffee und bleibt länger als nötig. Freitags ist sie im [[Buch_der_kleinen_Vereine II#Lager 9|Lager 9]].
 
 ### V · Herkunft und Familie
 
-*(offen)*
+Fanny kommt aus einem Haus, in dem alle Kunst machen und niemand Rechnungen. Ihre Mutter malt Bilder, die nicht durch die Haustür passen, ihr Vater baut Skulpturen aus Treibholz, und Geld war immer nur da, wenn gerade etwas verkauft wurde. Mit neun fand Fanny die Mahnungen in der Pinseldose, legte sie nach Datum und schrieb den ersten Haushaltsplan der Familie, auf die Rückseite einer Aktzeichnung.
+
+Heute ist sie im Haus die Einzige mit festem Gehalt und bezahlt den Strom. Sie wohnt noch immer in ihrem alten Zimmer und sagt in der Sparkasse, das sei übergangsweise. Das sagt sie seit sechs Jahren.
 
 ### VI · Rolle im Gefüge
 
 Josefine und sie lernten sich 2024 im Lager 9 kennen. Fanny bestellte ein Wasser, sah auf die Blümchen und fragte, ob die Beerdigung schon vorbei sei. Josefine sagte, sie warte noch auf die Leiche. Das erste Mal war Schluss, als Fanny ein Paarfoto in Herzform vor dem ersten Kunden vom Schreibtisch in die Schublade legte. Das zweite Mal rechnete sie Josefine aus, wie schnell der Campervan zu zweit abbezahlt wäre. Beide Male sprachen sie sich Wochen später im Auto aus und ließen das Wichtigste weg. Josefines Album mit den Todesanzeigen kennt sie und musste sehr darüber lachen.
+
+Ungestört sind die beiden nirgends. Bei Fanny sitzt meistens jemand Modell in der Küche, und bei Josefine steht Joëlle im Türrahmen. Deshalb kennt Fanny den Campervan inzwischen besser als manche Mieter ihre Wohnung.
 
 Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Neustadt II|Örtliche Netz Neustadt]].
 
