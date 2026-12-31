@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**32 Entwürfe, 52 offene Punkte in 12 Dateien.**
+**33 Entwürfe, 52 offene Punkte in 13 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -124,13 +124,12 @@ dokumentart: arbeit
 | 6 · Spitznamen und Anreden | 138 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 140 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
 
-## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (3)
+## Bände/Wohnungsbuch_Ghislainestraße_23.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| 1 · Startpunkt | 20 | offen | *(offen)* |
-| 3 · Wohnorte | 48 | offen | / Élianne Beauchamp / Ghislainestraße 23 / Gartenfeld, Dachwohnung in einem Backsteinhaus, zusammen mit ihrem Bruder Mathys / *(offen)* / |
-| 4 · Wege | 52 | offen | *(offen)* |
+| 3 · Grundriss und Raumaufteilung | 56 | Entwurf | *(Entwurf)* |
+| 4 · Räume im Detail | 91 | offen | *(offen)* |
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (2)
 
@@ -138,6 +137,13 @@ dokumentart: arbeit
 |---|---|---|---|
 | 3.4 · Die Hauptfiguren im Beruf | 172 | offen | *(offen)* |
 | 4.2 · Wer mit wem auf Augenhöhe redet | 204 | offen | *(offen)* |
+
+## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 1 · Startpunkt | 20 | offen | *(offen)* |
+| 4 · Wege | 52 | offen | *(offen)* |
 
 ## Bände/Viertelband_Klosterbrunn.md (1)
 
