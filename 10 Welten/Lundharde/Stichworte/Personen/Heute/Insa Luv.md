@@ -23,11 +23,10 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Training mittwochabends, Jugend samstags vormittags
 - Vorsitz: Insa Luv (46)
-- Bootsschuppen am Yachthafen, eigener Steg mit Jollenliegeplätzen
 
 ## Verbunden mit
 - [[Segelclub Reetum]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Sport]]
-- [[Stadtbuch_Reetum#2 · Vereine]]
+- [[Stadtbuch_Reetum#Vereine]]

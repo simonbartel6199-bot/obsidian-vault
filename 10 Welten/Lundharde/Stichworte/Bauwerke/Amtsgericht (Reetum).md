@@ -28,3 +28,4 @@ Baujahr: 1902 · Stil: Historismus, Backstein mit Sandsteingliederung · Standor
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-43 · Amtsgericht · B]]
 - [[Kreisbuch_der_Lundharde#Das Amtsgericht]]
+- [[Stadtbuch_Reetum#Was dort steht]]

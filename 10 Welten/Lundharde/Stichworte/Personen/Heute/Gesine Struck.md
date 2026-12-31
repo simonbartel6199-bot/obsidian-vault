@@ -10,7 +10,7 @@ organisation: []
 rolle: "Bootsvermietung am Yachthafen"
 ort: ["[[Kaiviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Gesine Struck
@@ -22,9 +22,11 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - vermietet Jollen und Ruderboote, repariert alles selbst und hat für jedes Boot einen Namen, den außer ihr niemand benutzt
+- Kaiviertel
 
 ## Verbunden mit
 - [[Kaiviertel]] · [[Broder Fehn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Kaiviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

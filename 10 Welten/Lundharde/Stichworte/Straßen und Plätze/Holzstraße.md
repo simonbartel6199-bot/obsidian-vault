@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Holzstraße
+Holzstraße — Nebenstraße im Osten, benannt nach dem Holz
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Holzstraße
 - [[Speicherviertel]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Speicherviertels]]
+- [[Stadtbuch_Reetum#8 · Speicherviertel]]

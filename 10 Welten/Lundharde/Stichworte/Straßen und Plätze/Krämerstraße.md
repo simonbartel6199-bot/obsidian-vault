@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Krämerstraße — mit den Läden, hier liegen Rathaus und Markt
+Krämerstraße — Nebenstraße in der Mitte, mit Rathaus und Markt, benannt nach den Krämern
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Krämerstraße — mit den Läden, hier liegen Rathaus und Markt
 - [[Marktviertel (Reetum)]] · [[Reetum]] · [[Das Rathaus (Reetum)]] · [[Kreissparkasse Lundharde (Reetum)]] · [[Lundharder Bote, Redaktion (Reetum)]] · [[Welle Lundharde, Studio (Reetum)]] · [[Tag des offenen Denkmals (Reetum)]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Reetum#6 · Marktviertel]]

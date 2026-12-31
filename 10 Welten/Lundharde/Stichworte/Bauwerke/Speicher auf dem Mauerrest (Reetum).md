@@ -29,3 +29,4 @@ Baujahr: Speicher 18. Jahrhundert auf älterem Sockel · Stil: Backsteinspeicher
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-11 · Speicher auf dem Mauerrest · B]]
+- [[Stadtbuch_Reetum#Was dort steht]]

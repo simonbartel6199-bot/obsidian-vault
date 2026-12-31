@@ -3,7 +3,7 @@ typ: straße
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: []
-liegt_in: "[[Mühlenviertel]]"
+liegt_in: "[[Speicherviertel]]"
 quelle: ["Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, straße, entwurf]
 ---
@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Ränder: Stadtmauer im Westen, Breite Straße und Am Wall im Osten, Mühlenstraße im Norden
+Bardauer Straße — Hauptstraße und Nordgrenze, von der Mauer im Westen bis zur Hafenstraße, benannt nach der Bardau
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Mühlenviertel]] · [[Reetum]] · [[Breite Straße]]
+- [[Speicherviertel]] · [[Reetum]] · [[Hafenstraße]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Mühlenviertels]]
+- [[Stadtbuch_Reetum#8 · Speicherviertel]]

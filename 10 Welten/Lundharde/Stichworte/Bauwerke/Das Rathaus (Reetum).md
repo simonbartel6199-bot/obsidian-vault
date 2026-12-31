@@ -30,3 +30,4 @@ Baujahr: Kern um 1290, Schauwand um 1350, Renaissance-Laube 1578, Südflügel 17
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-02 · Das Rathaus · A]]
+- [[Stadtbuch_Reetum#Rund um den Platz]]

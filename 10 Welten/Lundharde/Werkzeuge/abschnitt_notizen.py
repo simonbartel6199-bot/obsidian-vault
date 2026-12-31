@@ -18,15 +18,18 @@ zahl = collections.Counter()
 
 
 def abschnitt(band, anfang, genau=False):
-    """(Überschrift, Ebene, Zeilen) des ersten Abschnitts, dessen Überschrift so beginnt; None: der ganze Band."""
+    """(Überschrift, Ebene, Zeilen) des ersten Abschnitts, dessen Überschrift so beginnt; None: der ganze Band.
+    Findet sich keiner, zählt die Kapitelnummer nicht mit („7 · Kaiviertel“, „1 · Überblick“ statt „I · Überblick“)."""
     z = T[band].split("\n")
     if anfang is None: return None, 1, z
-    for i, l in enumerate(z):
-        m = re.match(r"^(#{1,4}) (.*)", l)
-        if m and (sauber(m[2]) == anfang if genau else sauber(m[2]).startswith(anfang)):
-            j = i + 1
-            while j < len(z) and not (re.match(r"^#{1,4} ", z[j]) and len(z[j].split(" ")[0]) <= len(m[1])): j += 1
-            return sauber(m[2]), len(m[1]), z[i + 1:j]
+    ohne = lambda s: re.sub(r"^(?:\d+|[IVX]+) · ", "", s)
+    for f in (lambda s: s, ohne):
+        for i, l in enumerate(z):
+            m = re.match(r"^(#{1,4}) (.*)", l)
+            if m and (f(sauber(m[2])) == f(anfang) if genau else f(sauber(m[2])).startswith(f(anfang))):
+                j = i + 1
+                while j < len(z) and not (re.match(r"^#{1,4} ", z[j]) and len(z[j].split(" ")[0]) <= len(m[1])): j += 1
+                return sauber(m[2]), len(m[1]), z[i + 1:j]
     print("FEHLER Abschnitt fehlt:", band, anfang); return None, 0, []
 
 
@@ -86,8 +89,13 @@ for o, b in DOERFER.items():
 # Straßen und Plätze der Viertel („### Die Straßen des …“): jede fett gesetzte Straße
 str_ = collections.OrderedDict()
 for s, vs in STAEDTE.items():
-    z = T[STB[s]].split("\n"); v = None
+    z = T[STB[s]].split("\n"); v = kv = None
     for l in z:
+        if l.startswith("## "): kv = next((x for x in vs if re.sub(r"^\d+ · ", "", l[3:].strip()) == x), None); kh = sauber(l[3:])   # Viertel als Kapitel („## 7 · Kaiviertel“)
+        if l.startswith("#"): tab = bool(kv) and l.strip() == "### Die Straßen"
+        c = [x.strip() for x in l.strip().strip("|").split("|")] if tab and l.startswith("|") else []            # Straßentabelle „Straße | Lage | Benannt nach“
+        if len(c) >= 3 and c[0] != "Straße" and not c[0].startswith("-"):
+            n = c[0].removesuffix(f" ({s})"); str_.setdefault((s, n), []).append((kv, kh, f"{n} — {c[1]}, benannt nach {c[2]}")); continue
         m = re.match(r"^### Die Straßen (?:der|des|von) (.+)", l)
         if l.startswith("#"): v = next((x for x in vs if m and (x in m[1] or x + "s" == m[1])), None); h = sauber(l.lstrip("# ")); continue
         if not v: continue

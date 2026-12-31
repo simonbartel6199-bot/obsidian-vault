@@ -10,7 +10,7 @@ organisation: []
 rolle: "Touristeninformation im Boysenhaus"
 ort: ["[[Marktviertel (Reetum)]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ilka Ravn
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - kam vor zwölf Jahren als Praktikantin und ging nie wieder
 - Kennt jede Ferienwohnung im Kreis auswendig und schickt Gäste ohne Zögern nach Bakendorp weiter, wenn Reetum voll ist
+- Marktviertel
 
 ## Verbunden mit
 - [[Marktviertel (Reetum)]] · [[Jan-Uwe Kell]] · [[Reetum]] · [[Bakendorp]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Marktviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

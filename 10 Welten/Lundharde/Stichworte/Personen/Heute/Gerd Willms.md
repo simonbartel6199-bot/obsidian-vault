@@ -8,9 +8,9 @@ alter: 51
 viertel: ["[[Reetum]]"]
 organisation: []
 rolle: "Platzwart im Wallstadion"
-ort: ["[[Wallstadion (Reetum)]]"]
+ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Gerd Willms
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - mäht, kreidet, streut und schließt ab
 - Er ist der Einzige, der zwischen Fußball und Leichtathletik neutral bleibt, weil er beide Anlagen pflegen muss
+- vor der Mauer
 
 ## Verbunden mit
 - [[Reetum]] · [[Ferdi Hoop]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Außerhalb der Mauer]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

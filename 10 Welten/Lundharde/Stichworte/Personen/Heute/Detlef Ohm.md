@@ -21,6 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 55 Jahre · Dienststellenleiter
 
 ## Stichworte
+- führt vierzig Leute an Land und an Bord
 
 ## Verbunden mit
 - 

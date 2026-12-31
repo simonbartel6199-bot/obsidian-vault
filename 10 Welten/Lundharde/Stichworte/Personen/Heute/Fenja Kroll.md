@@ -10,7 +10,7 @@ organisation: []
 rolle: "Bewohnerin"
 ort: ["[[Speicherviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Fenja Kroll
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - wohnt über dem Windenbalken und hat sich damit abgefunden
 - Sitzt an warmen Abenden im Ladehof, wo es leiser ist, und kennt dort inzwischen alle
+- Speicherviertel
 
 ## Verbunden mit
 - [[Speicherviertel]] · [[Jonte Rickmers]] · [[Nikolai Barg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Speicherviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

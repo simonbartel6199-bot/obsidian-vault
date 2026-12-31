@@ -10,7 +10,7 @@ organisation: []
 rolle: "Elektriker"
 ort: ["[[Mühlenviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Enno Kahl
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - dritte Generation, Werkstatt an der Speicherstraße
 - Der Einzige im Kreis, der alte Hausinstallationen versteht, ohne alles herauszureißen
+- Mühlenviertel
 
 ## Verbunden mit
 - [[Mühlenviertel]] · [[Speicherstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Mühlenviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

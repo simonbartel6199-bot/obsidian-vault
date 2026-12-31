@@ -30,3 +30,4 @@ Baujahr: 18./19. Jahrhundert · Stil: städtischer Wirtschaftshof · Standort: m
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-24 · Hühnerhof · B]]
+- [[Stadtbuch_Reetum#Was dort steht]]

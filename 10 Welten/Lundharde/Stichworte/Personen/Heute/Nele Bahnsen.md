@@ -10,7 +10,7 @@ organisation: []
 rolle: "Auszubildende"
 ort: ["[[Mühlenviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Nele Bahnsen
@@ -22,9 +22,11 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - seine Enkelin, lernt Zweiradmechanikerin und übernimmt nachmittags die Werkstatt, wenn er zum Kaffee nach Hause geht
+- Mühlenviertel
 
 ## Verbunden mit
 - [[Mühlenviertel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Mühlenviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

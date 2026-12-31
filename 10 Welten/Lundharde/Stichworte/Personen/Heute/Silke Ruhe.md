@@ -10,7 +10,7 @@ organisation: []
 rolle: "Malerin und Lackiererin"
 ort: ["[[Mühlenviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Silke Ruhe
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - seine Frau, eigener Betrieb im selben Hof
 - Die beiden arbeiten oft auf derselben Baustelle und streiten dort so, dass Kunden sich Sorgen machen
+- Mühlenviertel
 
 ## Verbunden mit
 - [[Mühlenviertel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Mühlenviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

@@ -15,8 +15,9 @@ tags: [lundharde, stichwort, ereignis, entwurf]
 1683 · Brand von Nesborg
 
 ## Stichworte
-- Nesborg brennt
-- Reibung: Nesborg ist die ältere Stadt und stand plötzlich in der Schuld des jüngeren Handelsplatzes
+- Nesborg brannte, und über tausend Menschen kamen in den Wochen danach über den See
+- Was das bedeutet: Ein Teil der Nesborger blieb, deshalb kommen manche Familiennamen in beiden Städten vor
+- Konflikt: Nesborg ist die ältere Stadt und stand in der Schuld des jüngeren Handelsplatzes
 - 1679 wird Nesborg zur Festung ausgebaut: Wälle um den Landteil und eine Kaserne draußen vor der Stadt
 - Gebrannt hat es dann aus eigener Schuld
 - Die Bekämpfung misslingt

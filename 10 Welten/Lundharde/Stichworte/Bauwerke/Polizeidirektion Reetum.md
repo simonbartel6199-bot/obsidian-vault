@@ -23,7 +23,8 @@ Baujahr: 17. Jahrhundert als Kaufmannshaus · Stil: lübisch-wismarische Backste
 - Sitz der Kreispolizeibehörde Lundharde, zuständig für den gesamten Landkreis, rund 180 Beschäftigte
 
 ## Verbunden mit
-- [[Reetum]] · [[Heike Bertram]] · [[Ilva Warncke]] · [[Jan-Erik Duve]] · [[Tamme Oltmanns]]
+- [[Reetum]] · [[Heike Bertram]] · [[Ilva Warncke]] · [[Jan-Erik Duve]] · [[Tamme Oltmanns]] · [[Am Wall]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-51 · Polizeidirektion Reetum · B]]
+- [[Stadtbuch_Reetum#Was dort steht]]

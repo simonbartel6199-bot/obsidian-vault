@@ -29,3 +29,4 @@ Baujahr: 1867 · Stil: Backstein-Zweckbau der Gründerzeit · Standort: am Bahnh
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-41 · Güterschuppen · B]]
 - [[Bildende_Kunst_der_Lundharde#5 · Kunst im öffentlichen Raum]]
+- [[Stadtbuch_Reetum#Der Bahnhof]]

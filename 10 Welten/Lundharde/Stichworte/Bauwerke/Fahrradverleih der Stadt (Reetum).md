@@ -21,7 +21,8 @@ Standort: ehemalige Wagenremise am Bardautor, Mühlenviertel · Adresse: Große 
 - Langgestreckte Remise mit Toren zur Hofseite, Backstein, flaches Satteldach
 
 ## Verbunden mit
-- [[Mühlenviertel]] · [[Kurt Bahnsen]]
+- [[Mühlenviertel]] · [[Große Burgstraße]] · [[Kurt Bahnsen]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-25 · Fahrradverleih der Stadt · C]]
+- [[Stadtbuch_Reetum#Was dort steht]]

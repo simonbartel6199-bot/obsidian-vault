@@ -10,7 +10,7 @@ organisation: []
 rolle: "Bar „Windenbalken“"
 ort: ["[[Speicherviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Jonte Rickmers
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - laut, voll, Tresen aus einer alten Ladeluke, Musik bis zwei
 - Er selbst trinkt nicht und steht deshalb immer bis zum Schluss
+- Speicherviertel
 
 ## Verbunden mit
 - [[Speicherviertel]] · [[Fenja Kroll]] · [[Nikolai Barg]] · [[Lotta Janssen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Speicherviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

@@ -7,10 +7,10 @@ aliases: ["LU-P-00564"]
 alter: 53
 viertel: []
 organisation: []
-rolle: "Kapitän; Reetum"
+rolle: "Reetum; Kapitän"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Stadtbuch_Reetum", "Freundeskreis_um_Walls_of_Seven"]
+quelle: ["Freundeskreis_um_Walls_of_Seven", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Michael Rickmers
@@ -18,16 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-53 Jahre · Kapitän · Reetum
+53 Jahre · Reetum · Kapitän
 
 ## Stichworte
-- zweiter Führer der **Heimdall**, wechselt sich mit Sven Matthiesen ab *(Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*
 - Daniels Vater
 - zweiter Kapitän der Heimdall; gibt Befehle so leise, dass alle lauschen, und baut Schiffe in Flaschen
+- Kapitän Sven Matthiesen (48) und Kapitän Michael Rickmers (53) wechseln sich als Führer der *Heimdall* ab *(Kurzprofil von Rickmers: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*
 
 ## Verbunden mit
 - [[Reetum]] · [[Sven Matthiesen]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#WSA-Dienststelle]]
 - [[Freundeskreis_um_Walls_of_Seven#2 · Familien und Umfeld]]
+- [[Stadtbuch_Reetum#WSA-Dienststelle]]

@@ -25,9 +25,8 @@ Baujahr: 1896 · Stil: Historismus, an mittelalterliche Wehrtürme angelehnt · 
 - Die Räume: Er ist weiterhin Wasserturm und in Betrieb
 
 ## Verbunden mit
-- [[Mühlenviertel]] · [[Welle Lundharde, Studio (Reetum)]]
+- [[Mühlenviertel]] · [[Am Wall]] · [[Welle Lundharde, Studio (Reetum)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-21 · Wasserturm · A]]
-- [[Stadtbuch_Reetum#Öffentliche Gebäude]]
-- [[Stadtbuch_Reetum#Das Ozeanografische Museum]]
+- [[Stadtbuch_Reetum#Wasser, Strom und Wärme]]

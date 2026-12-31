@@ -20967,199 +20967,289 @@
   "art": "prosa"
  },
  {
-  "name": "Moritz Bernstein",
-  "alter": 43,
-  "rolle": "Bürgermeister",
-  "text": "will die Stadt erhalten, bezahlbar machen und ökologisch umbauen; drei Ziele, die sich in einer Altstadt aus originaler Bausubstanz regelmäßig gegenseitig im Weg stehen.",
-  "band": "Stadtbuch_Reetum",
-  "abschnitt": "Das Rathaus",
-  "kopf": [
-   "Stadtbuch Reetum",
-   "V · Das Zentrum",
-   "Das Rathaus"
-  ],
-  "zeile": 244,
-  "art": "prosa"
- },
- {
-  "name": "Kerstin Michels",
+  "name": "Jörn Kalfack",
   "alter": 52,
-  "rolle": "Landrätin",
-  "text": "",
+  "rolle": "Leiter der Hafenverwaltung",
+  "text": "zuständig für beide Häfen, Gebührenordnung und Verträge. Was Hafenmeister Broder Fehn den Fischern berechnet, hat er nie geprüft.",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "Kreisverwaltung",
+  "abschnitt": "Schiff und Häfen",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Kreisverwaltung"
+   "4 · Infrastruktur und Versorgung",
+   "Schiff und Häfen"
   ],
-  "zeile": 540,
+  "zeile": 188,
   "art": "prosa"
  },
  {
-  "name": "Jan von Störte",
-  "alter": 46,
-  "rolle": "stellvertretender Landrat",
-  "text": "",
+  "name": "Meike Volkert",
+  "alter": 47,
+  "rolle": "Leiterin der Stadtwerke",
+  "text": "hat 210 Beschäftigte, 85 davon im Fahrdienst und in der Werkstatt der Stadtbusse.",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "Kreisverwaltung",
+  "abschnitt": "Wasser, Strom und Wärme",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Kreisverwaltung"
+   "4 · Infrastruktur und Versorgung",
+   "Wasser, Strom und Wärme"
   ],
-  "zeile": 541,
+  "zeile": 194,
   "art": "prosa"
  },
  {
   "name": "Moritz Bernstein",
   "alter": 43,
   "rolle": "Bürgermeister",
-  "text": "will die Stadt erhalten, bezahlbar machen und ökologisch umbauen; drei Ziele, die sich in einer Altstadt aus originaler Bausubstanz regelmäßig gegenseitig im Weg stehen",
+  "text": "will die Stadt erhalten, bezahlbar machen und ökologisch umbauen. In einer Altstadt aus originaler Bausubstanz stehen sich diese Ziele oft im Weg.",
   "band": "Stadtbuch_Reetum",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
+   "12 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 549,
-  "art": "prosa"
- },
- {
-  "name": "Ulrike Grönwold",
-  "alter": 49,
-  "rolle": "Erste Stadträtin und Stellvertreterin",
-  "text": "",
-  "band": "Stadtbuch_Reetum",
-  "abschnitt": "Stadtverwaltung",
-  "kopf": [
-   "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Stadtverwaltung"
-  ],
-  "zeile": 550,
+  "zeile": 470,
   "art": "prosa"
  },
  {
   "name": "Ulrike Grönwold",
   "alter": 49,
   "rolle": "Umwelt und Stadtentwicklung",
-  "text": "",
+  "text": "Erste Stadträtin und Stellvertreterin, muss Bernsteins Ziele in Bebauungspläne übersetzen",
   "band": "Stadtbuch_Reetum",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
+   "12 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 554,
+  "zeile": 474,
   "art": "zelle"
  },
  {
   "name": "Dr. Elke Steenkamp",
   "alter": 56,
   "rolle": "Bauen und Denkmalpflege",
-  "text": "",
+  "text": "sagt zu vielem Nein und hat fast immer recht",
   "band": "Stadtbuch_Reetum",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
+   "12 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 555,
+  "zeile": 475,
   "art": "zelle"
  },
  {
   "name": "Frauke Jungclaus",
   "alter": 44,
   "rolle": "Jugend, Familie und Schule",
-  "text": "",
+  "text": "hat beide Schulen in einem Viertel, das morgens verstopft ist",
   "band": "Stadtbuch_Reetum",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
+   "12 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 556,
+  "zeile": 476,
   "art": "zelle"
  },
  {
   "name": "Nils Radke",
   "alter": 35,
   "rolle": "Mobilität",
-  "text": "",
+  "text": "jüngster Amtsleiter, hat den Fahrradvorrang durchgesetzt",
   "band": "Stadtbuch_Reetum",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
+   "12 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 557,
+  "zeile": 477,
   "art": "zelle"
  },
  {
   "name": "Ole Priel",
   "alter": 51,
   "rolle": "Häfen und Wasser",
-  "text": "",
+  "text": "Yacht- und Wissenschaftshafen, Promenade, Fischmarkt",
   "band": "Stadtbuch_Reetum",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
+   "12 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 558,
+  "zeile": 478,
   "art": "zelle"
  },
  {
   "name": "Hauke Kassen",
   "alter": 57,
   "rolle": "Kämmerei",
-  "text": "",
+  "text": "gegen ihn läuft nichts",
   "band": "Stadtbuch_Reetum",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
+   "12 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 559,
+  "zeile": 479,
   "art": "zelle"
  },
  {
   "name": "Sabine Ordemann",
   "alter": 45,
   "rolle": "Ordnung und Bürgeramt",
-  "text": "",
+  "text": "führt sechzig Leute und das Bürgerbüro in der Rathaushalle",
   "band": "Stadtbuch_Reetum",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
+   "12 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 560,
+  "zeile": 480,
   "art": "zelle"
  },
  {
   "name": "Bente Salm",
   "alter": 39,
   "rolle": "Kultur und Museen",
-  "text": "",
+  "text": "fünf Museen, Bibliothek und die Nacht der Museen",
   "band": "Stadtbuch_Reetum",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
+   "12 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 561,
+  "zeile": 481,
   "art": "zelle"
+ },
+ {
+  "name": "Kerstin Michels",
+  "alter": 52,
+  "rolle": "Landrätin",
+  "text": "Sie wird von Kerstin Michels (52), Landrätin, geleitet, ihr Stellvertreter ist Jan von Störte (46).",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "Kreisverwaltung und Gericht",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "12 · Ortsweite Einrichtungen",
+   "Kreisverwaltung und Gericht"
+  ],
+  "zeile": 485,
+  "art": "text"
+ },
+ {
+  "name": "Jan von Störte",
+  "alter": 46,
+  "rolle": "",
+  "text": "Sie wird von Kerstin Michels (52), Landrätin, geleitet, ihr Stellvertreter ist Jan von Störte (46).",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "Kreisverwaltung und Gericht",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "12 · Ortsweite Einrichtungen",
+   "Kreisverwaltung und Gericht"
+  ],
+  "zeile": 485,
+  "art": "text"
+ },
+ {
+  "name": "Marianne Madsen",
+  "alter": 54,
+  "rolle": "Schulleiterin — nimmt auch die Grundschulkinder aus Holtum auf",
+  "text": "Marianne Madsen (54), Schulleiterin — nimmt auch die Grundschulkinder aus Holtum auf.",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "Schulen und Kindergärten",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "12 · Ortsweite Einrichtungen",
+   "Schulen und Kindergärten"
+  ],
+  "zeile": 489,
+  "art": "text"
+ },
+ {
+  "name": "Angela Jensen",
+  "alter": 56,
+  "rolle": "Schulleiterin — hat Kinder aus fast allen Orten des Kreises im Haus",
+  "text": "Angela Jensen (56), Schulleiterin — hat Kinder aus fast allen Orten des Kreises im Haus.",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "Schulen und Kindergärten",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "12 · Ortsweite Einrichtungen",
+   "Schulen und Kindergärten"
+  ],
+  "zeile": 490,
+  "art": "text"
+ },
+ {
+  "name": "Prof. Dr. Ingrid Halland",
+  "alter": 58,
+  "rolle": "Präsidentin",
+  "text": "hat ihr Büro im gläsernen Zwischenbau zwischen den beiden Speichern.",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "Hochschule für Ozeanografie",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "12 · Ortsweite Einrichtungen",
+   "Hochschule für Ozeanografie"
+  ],
+  "zeile": 501,
+  "art": "prosa"
+ },
+ {
+  "name": "Prof. Dr. Ingrid Halland",
+  "alter": 58,
+  "rolle": "Präsidentin — hat ihr Büro im gläsernen Zwischenbau zwischen den beide",
+  "text": "Ingrid Halland (58), Präsidentin — hat ihr Büro im gläsernen Zwischenbau zwischen den beiden Speichern.",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "Hochschule für Ozeanografie",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "12 · Ortsweite Einrichtungen",
+   "Hochschule für Ozeanografie"
+  ],
+  "zeile": 501,
+  "art": "text"
+ },
+ {
+  "name": "Dr. Stefan Bracker",
+  "alter": 50,
+  "rolle": "Kanzler",
+  "text": "führt die Verwaltung der Hochschule.",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "Hochschule für Ozeanografie",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "12 · Ortsweite Einrichtungen",
+   "Hochschule für Ozeanografie"
+  ],
+  "zeile": 503,
+  "art": "prosa"
+ },
+ {
+  "name": "Dr. Stefan Bracker",
+  "alter": 50,
+  "rolle": "Kanzler — führt die Verwaltung der Hochschule",
+  "text": "Stefan Bracker (50), Kanzler — führt die Verwaltung der Hochschule.",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "Hochschule für Ozeanografie",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "12 · Ortsweite Einrichtungen",
+   "Hochschule für Ozeanografie"
+  ],
+  "zeile": 503,
+  "art": "text"
  },
  {
   "name": "Peter G. Sund",
@@ -21167,13 +21257,13 @@
   "rolle": "Ärztliche Leitung",
   "text": "",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "Klinikum Reetum",
+  "abschnitt": "Klinikum",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Klinikum Reetum"
+   "12 · Ortsweite Einrichtungen",
+   "Klinikum"
   ],
-  "zeile": 571,
+  "zeile": 511,
   "art": "prosa"
  },
  {
@@ -21182,13 +21272,13 @@
   "rolle": "Pflegedirektion",
   "text": "",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "Klinikum Reetum",
+  "abschnitt": "Klinikum",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Klinikum Reetum"
+   "12 · Ortsweite Einrichtungen",
+   "Klinikum"
   ],
-  "zeile": 572,
+  "zeile": 512,
   "art": "prosa"
  },
  {
@@ -21197,13 +21287,13 @@
   "rolle": "kaufmännische Leitung",
   "text": "",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "Klinikum Reetum",
+  "abschnitt": "Klinikum",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Klinikum Reetum"
+   "12 · Ortsweite Einrichtungen",
+   "Klinikum"
   ],
-  "zeile": 573,
+  "zeile": 513,
   "art": "prosa"
  },
  {
@@ -21212,283 +21302,1275 @@
   "rolle": "Stiftungsvorstand",
   "text": "",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "Klinikum Reetum",
+  "abschnitt": "Klinikum",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Klinikum Reetum"
+   "12 · Ortsweite Einrichtungen",
+   "Klinikum"
   ],
-  "zeile": 574,
+  "zeile": 514,
   "art": "prosa"
  },
  {
   "name": "Agnes Tholen",
   "alter": 71,
   "rolle": "Seelsorge",
-  "text": "die letzte Ordensschwester im Haus",
+  "text": "ist die letzte Ordensschwester im Haus.",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "Klinikum Reetum",
+  "abschnitt": "Klinikum",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Klinikum Reetum"
+   "12 · Ortsweite Einrichtungen",
+   "Klinikum"
   ],
-  "zeile": 575,
+  "zeile": 515,
   "art": "prosa"
- },
- {
-  "name": "Sven-Christian Brandt",
-  "alter": 44,
-  "rolle": "Wehrführer der Freiwilligen Feuerwehr",
-  "text": "sein Name ist in der Wehr ein alter Witz, den er selbst am wenigsten lustig findet",
-  "band": "Stadtbuch_Reetum",
-  "abschnitt": "Feuerwehr",
-  "kopf": [
-   "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Feuerwehr"
-  ],
-  "zeile": 581,
-  "art": "prosa"
- },
- {
-  "name": "Gerhard Fahr",
-  "alter": 49,
-  "rolle": "Leiter der hauptamtlichen Wache",
-  "text": "auf der Alarmliste steht er als „G. Fahr“, was niemand mehr ändern will",
-  "band": "Stadtbuch_Reetum",
-  "abschnitt": "Feuerwehr",
-  "kopf": [
-   "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Feuerwehr"
-  ],
-  "zeile": 582,
-  "art": "prosa"
- },
- {
-  "name": "Sönke Feddersen",
-  "alter": 38,
-  "rolle": "",
-  "text": "und **Wiebke Harms (41)**, Führer der beiden Tagdienstabteilungen",
-  "band": "Stadtbuch_Reetum",
-  "abschnitt": "Feuerwehr",
-  "kopf": [
-   "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Feuerwehr"
-  ],
-  "zeile": 583,
-  "art": "prosa"
- },
- {
-  "name": "Wiebke Harms",
-  "alter": 41,
-  "rolle": "Führer der beiden Tagdienstabteilungen",
-  "text": "Sönke Feddersen (38) und Wiebke Harms (41), Führer der beiden Tagdienstabteilungen",
-  "band": "Stadtbuch_Reetum",
-  "abschnitt": "Feuerwehr",
-  "kopf": [
-   "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Feuerwehr"
-  ],
-  "zeile": 583,
-  "art": "text"
- },
- {
-  "name": "Prof. Dr. Ingrid Halland",
-  "alter": 58,
-  "rolle": "Präsidentin",
-  "text": "",
-  "band": "Stadtbuch_Reetum",
-  "abschnitt": "Hochschule für Ozeanografie",
-  "kopf": [
-   "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Hochschule für Ozeanografie"
-  ],
-  "zeile": 591,
-  "art": "prosa"
- },
- {
-  "name": "Prof. Dr. Ingrid Halland",
-  "alter": 58,
-  "rolle": "Präsidentin",
-  "text": "Ingrid Halland (58), Präsidentin",
-  "band": "Stadtbuch_Reetum",
-  "abschnitt": "Hochschule für Ozeanografie",
-  "kopf": [
-   "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Hochschule für Ozeanografie"
-  ],
-  "zeile": 591,
-  "art": "text"
- },
- {
-  "name": "Dr. Stefan Bracker",
-  "alter": 50,
-  "rolle": "Kanzler",
-  "text": "",
-  "band": "Stadtbuch_Reetum",
-  "abschnitt": "Hochschule für Ozeanografie",
-  "kopf": [
-   "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Hochschule für Ozeanografie"
-  ],
-  "zeile": 592,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Stefan Bracker",
-  "alter": 50,
-  "rolle": "Kanzler",
-  "text": "Stefan Bracker (50), Kanzler",
-  "band": "Stadtbuch_Reetum",
-  "abschnitt": "Hochschule für Ozeanografie",
-  "kopf": [
-   "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Hochschule für Ozeanografie"
-  ],
-  "zeile": 592,
-  "art": "text"
  },
  {
   "name": "Detlef Ohm",
   "alter": 55,
   "rolle": "Dienststellenleiter",
-  "text": "",
+  "text": "führt vierzig Leute an Land und an Bord.",
   "band": "Stadtbuch_Reetum",
   "abschnitt": "WSA-Dienststelle",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
+   "12 · Ortsweite Einrichtungen",
    "WSA-Dienststelle"
   ],
-  "zeile": 600,
+  "zeile": 523,
   "art": "prosa"
  },
  {
   "name": "Sven Matthiesen",
   "alter": 48,
   "rolle": "Kapitän",
-  "text": "Führer des Tonnenlegers **Heimdall** — benannt nach dem Wächter, der sieht, was kommt, bei Tag und bei Nacht; ein Name, der die Aufgabe des Schiffes miterzählt: Tonnen setzen, Fahrwasser prüfen, Seezeichen unterhalten",
+  "text": "und **Kapitän Michael Rickmers (53)** wechseln sich als Führer der *Heimdall* ab *(Kurzprofil von Rickmers: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*.",
   "band": "Stadtbuch_Reetum",
   "abschnitt": "WSA-Dienststelle",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
+   "12 · Ortsweite Einrichtungen",
    "WSA-Dienststelle"
   ],
-  "zeile": 601,
+  "zeile": 525,
   "art": "prosa"
  },
  {
   "name": "Michael Rickmers",
   "alter": 53,
   "rolle": "Kapitän",
-  "text": "zweiter Führer der **Heimdall**, wechselt sich mit Sven Matthiesen ab *(Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*",
+  "text": "Kapitän Sven Matthiesen (48) und Kapitän Michael Rickmers (53) wechseln sich als Führer der *Heimdall* ab *(Kurzprofil von Rickmers: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*.",
   "band": "Stadtbuch_Reetum",
   "abschnitt": "WSA-Dienststelle",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
+   "12 · Ortsweite Einrichtungen",
    "WSA-Dienststelle"
   ],
-  "zeile": 602,
-  "art": "prosa"
+  "zeile": 525,
+  "art": "text"
  },
  {
-  "name": "Jörn Kalfack",
-  "alter": 52,
-  "rolle": "Leiter der Hafenverwaltung",
-  "text": "zuständig für beide Häfen, Gebührenordnung und Verträge; der Hafenmeister des Yachthafens sitzt am Wasser (siehe *Buch der Menschen Reetums*)",
+  "name": "Sven-Christian Brandt",
+  "alter": 44,
+  "rolle": "Wehrführer der Freiwilligen Feuerwehr",
+  "text": "sein Name ist in der Wehr ein alter Witz, den er selbst am wenigsten lustig findet.",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "Häfen und Stadtwerke",
+  "abschnitt": "Die Wehr",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Häfen und Stadtwerke"
+   "13 · Gefahrenabwehr",
+   "Die Wehr"
   ],
-  "zeile": 606,
+  "zeile": 539,
   "art": "prosa"
  },
  {
-  "name": "Meike Volkert",
+  "name": "Gerhard Fahr",
+  "alter": 49,
+  "rolle": "Leiter der hauptamtlichen Wache",
+  "text": "steht auf der Alarmliste als „G. Fahr“, und niemand will das mehr ändern.",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "13 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 541,
+  "art": "prosa"
+ },
+ {
+  "name": "Sönke Feddersen",
+  "alter": 38,
+  "rolle": "",
+  "text": "und **Wiebke Harms (41)** führen die beiden Abteilungen des Tagdienstes, die sich wochenweise abwechseln.",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "13 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 543,
+  "art": "prosa"
+ },
+ {
+  "name": "Wiebke Harms",
+  "alter": 41,
+  "rolle": "",
+  "text": "Sönke Feddersen (38) und Wiebke Harms (41) führen die beiden Abteilungen des Tagdienstes, die sich wochenweise abwechseln.",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "13 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 543,
+  "art": "text"
+ },
+ {
+  "name": "Aike Bohnsack",
   "alter": 47,
-  "rolle": "Stadtwerke",
-  "text": "Versorgungsbetrieb und Busdepot an der B 1",
+  "rolle": "Wachleiterin",
+  "text": "fährt selbst noch Schichten, weil sie sonst „das Gefühl für die Lage verliert“.",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "Häfen und Stadtwerke",
+  "abschnitt": "Rettungsdienst und Wasserrettung",
   "kopf": [
    "Stadtbuch Reetum",
-   "VIII · Stadtweite Institutionen",
-   "Häfen und Stadtwerke"
+   "13 · Gefahrenabwehr",
+   "Rettungsdienst und Wasserrettung"
   ],
-  "zeile": 607,
+  "zeile": 577,
   "art": "prosa"
  },
  {
-  "name": "Marianne Madsen",
-  "alter": 54,
-  "rolle": "",
-  "text": "Schulleiterin: Marianne Madsen (54).",
+  "name": "Andrea Schmidt",
+  "alter": 43,
+  "rolle": "Standortleiterin der Wasserrettung",
+  "text": "kennt jede Sandbank vor dem Yachthafen.",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "1 · Bildung",
+  "abschnitt": "Rettungsdienst und Wasserrettung",
   "kopf": [
    "Stadtbuch Reetum",
-   "IX · Textur",
-   "1 · Bildung"
+   "13 · Gefahrenabwehr",
+   "Rettungsdienst und Wasserrettung"
   ],
-  "zeile": 615,
-  "art": "text"
+  "zeile": 581,
+  "art": "prosa"
  },
  {
-  "name": "Angela Jensen",
-  "alter": 56,
-  "rolle": "",
-  "text": "Schulleiterin: Angela Jensen (56).",
+  "name": "Kai-Uwe Bock",
+  "alter": 45,
+  "rolle": "Wachleiter Streifendienst",
+  "text": "organisiert die Schichten für die Stadt und das Umland.",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "1 · Bildung",
+  "abschnitt": "Polizei",
   "kopf": [
    "Stadtbuch Reetum",
-   "IX · Textur",
-   "1 · Bildung"
+   "13 · Gefahrenabwehr",
+   "Polizei"
   ],
-  "zeile": 617,
-  "art": "text"
+  "zeile": 587,
+  "art": "prosa"
+ },
+ {
+  "name": "Ilka Ravn",
+  "alter": 43,
+  "rolle": "Touristeninformation im Boysenhaus",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 629,
+  "art": "tabelle"
+ },
+ {
+  "name": "Dr. Klaus Grewe",
+  "alter": 61,
+  "rolle": "Ratsapotheke",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 630,
+  "art": "tabelle"
+ },
+ {
+  "name": "Lisa Grewe",
+  "alter": 28,
+  "rolle": "Apothekerin",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 631,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jan-Uwe Kell",
+  "alter": 36,
+  "rolle": "Café Diele im Boysenhaus",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 632,
+  "art": "tabelle"
+ },
+ {
+  "name": "Marlen Otten",
+  "alter": 54,
+  "rolle": "Buchladen im Boysenhaus",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 633,
+  "art": "tabelle"
+ },
+ {
+  "name": "Hauke Petersen",
+  "alter": 58,
+  "rolle": "Wirt im Reetumer Ratskeller",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 634,
+  "art": "tabelle"
+ },
+ {
+  "name": "Dr. Insa Brand",
+  "alter": 49,
+  "rolle": "Hausärztin am Markt",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 635,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jörg Terhoven",
+  "alter": 52,
+  "rolle": "Rechtsanwalt",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 636,
+  "art": "tabelle"
+ },
+ {
+  "name": "Renate Söth",
+  "alter": 78,
+  "rolle": "Bewohnerin",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 637,
+  "art": "tabelle"
+ },
+ {
+  "name": "Levi Ohrt",
+  "alter": 17,
+  "rolle": "Schüler",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 638,
+  "art": "tabelle"
+ },
+ {
+  "name": "Broder Fehn",
+  "alter": 59,
+  "rolle": "Hafenmeister des Yachthafens",
+  "text": "Kaiviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 639,
+  "art": "tabelle"
+ },
+ {
+  "name": "Sonja Berg",
+  "alter": 58,
+  "rolle": "Fischhändlerin am Fischmarkt",
+  "text": "Kaiviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 640,
+  "art": "tabelle"
+ },
+ {
+  "name": "Kalle Diercks",
+  "alter": 67,
+  "rolle": "Fischer",
+  "text": "Kaiviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 641,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ellen Voss",
+  "alter": 34,
+  "rolle": "Eismanufaktur an der Promenade",
+  "text": "Kaiviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 642,
+  "art": "tabelle"
+ },
+ {
+  "name": "Merle Tammsaar",
+  "alter": 24,
+  "rolle": "Studentin der Meeresbiologie",
+  "text": "Kaiviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 643,
+  "art": "tabelle"
+ },
+ {
+  "name": "Frauke Ohlsen",
+  "alter": 62,
+  "rolle": "Souvenirladen",
+  "text": "Kaiviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 644,
+  "art": "tabelle"
+ },
+ {
+  "name": "Klaus-Hauke Lorenzen",
+  "alter": 52,
+  "rolle": "Wirt an der Promenade",
+  "text": "Kaiviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 645,
+  "art": "tabelle"
+ },
+ {
+  "name": "Hendrik Suhr",
+  "alter": 41,
+  "rolle": "Kaischauer im Wissenschaftshafen",
+  "text": "Kaiviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 646,
+  "art": "tabelle"
+ },
+ {
+  "name": "Steffi Reimers",
+  "alter": 37,
+  "rolle": "Decksfrau auf der Heimdall",
+  "text": "Kaiviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 647,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ole-Heinz Lassen",
+  "alter": 71,
+  "rolle": "pensionierter Fährkapitän",
+  "text": "Kaiviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 648,
+  "art": "tabelle"
+ },
+ {
+  "name": "Gesine Struck",
+  "alter": 46,
+  "rolle": "Bootsvermietung am Yachthafen",
+  "text": "Kaiviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 649,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jara Dirks",
+  "alter": 21,
+  "rolle": "Studentin der Ozeanografie",
+  "text": "Kaiviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 650,
+  "art": "tabelle"
+ },
+ {
+  "name": "Theo Martens",
+  "alter": 23,
+  "rolle": "Student der Meeresbiologie",
+  "text": "Kaiviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 651,
+  "art": "tabelle"
+ },
+ {
+  "name": "Zofia Lange",
+  "alter": 39,
+  "rolle": "Interviewerin im Museum 1683",
+  "text": "Speicherviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 652,
+  "art": "tabelle"
+ },
+ {
+  "name": "Arne Vollmer",
+  "alter": 67,
+  "rolle": "Führer im Handelsmuseum",
+  "text": "Speicherviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 653,
+  "art": "tabelle"
+ },
+ {
+  "name": "Meike Rullkötter",
+  "alter": 26,
+  "rolle": "Aufsicht im Stadtmuseum",
+  "text": "Speicherviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 654,
+  "art": "tabelle"
+ },
+ {
+  "name": "Thies Bargmann",
+  "alter": 58,
+  "rolle": "Hausmeister aller drei Speichermuseen",
+  "text": "Speicherviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 655,
+  "art": "tabelle"
+ },
+ {
+  "name": "Marlene Blatt",
+  "alter": 61,
+  "rolle": "Bibliothekarin",
+  "text": "Speicherviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 656,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jonte Rickmers",
+  "alter": 29,
+  "rolle": "Bar „Windenbalken“",
+  "text": "Speicherviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 657,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ute Schuback",
+  "alter": 52,
+  "rolle": "Weinstube „Zum Kran“",
+  "text": "Speicherviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 658,
+  "art": "tabelle"
+ },
+ {
+  "name": "Nikolai Barg",
+  "alter": 35,
+  "rolle": "Restaurant „Ladehof“",
+  "text": "Speicherviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 659,
+  "art": "tabelle"
+ },
+ {
+  "name": "Doris Kuhlmann",
+  "alter": 63,
+  "rolle": "Gasthaus „Zur Speicherwaage“",
+  "text": "Speicherviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 660,
+  "art": "tabelle"
+ },
+ {
+  "name": "Hinnerk Struve",
+  "alter": 48,
+  "rolle": "Lagerhalter",
+  "text": "Speicherviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 661,
+  "art": "tabelle"
+ },
+ {
+  "name": "Sara Ihlenfeld",
+  "alter": 31,
+  "rolle": "Grafikerin",
+  "text": "Speicherviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 662,
+  "art": "tabelle"
+ },
+ {
+  "name": "Fenja Kroll",
+  "alter": 33,
+  "rolle": "Bewohnerin",
+  "text": "Speicherviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 663,
+  "art": "tabelle"
+ },
+ {
+  "name": "Bruno Ahrens",
+  "alter": 71,
+  "rolle": "Bewohner",
+  "text": "Speicherviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 664,
+  "art": "tabelle"
+ },
+ {
+  "name": "Lotta Janssen",
+  "alter": 22,
+  "rolle": "Studentin der Ozeanografie",
+  "text": "Speicherviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 665,
+  "art": "tabelle"
+ },
+ {
+  "name": "Vincent Kellermann",
+  "alter": 24,
+  "rolle": "Student der Meeresbiologie",
+  "text": "Speicherviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 666,
+  "art": "tabelle"
+ },
+ {
+  "name": "Hilke Domeyer",
+  "alter": 64,
+  "rolle": "Müllerin auf der Jürgensmühle",
+  "text": "Mühlenviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 667,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ruben Domeyer",
+  "alter": 31,
+  "rolle": "Mehlladen",
+  "text": "Mühlenviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 668,
+  "art": "tabelle"
+ },
+ {
+  "name": "Almut Sieh",
+  "alter": 57,
+  "rolle": "Hühnerhof",
+  "text": "Mühlenviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 669,
+  "art": "tabelle"
+ },
+ {
+  "name": "Kurt Bahnsen",
+  "alter": 69,
+  "rolle": "Fahrradverleih der Stadt",
+  "text": "Mühlenviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 670,
+  "art": "tabelle"
+ },
+ {
+  "name": "Nele Bahnsen",
+  "alter": 19,
+  "rolle": "Auszubildende",
+  "text": "Mühlenviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 671,
+  "art": "tabelle"
+ },
+ {
+  "name": "Antje Sierk",
+  "alter": 47,
+  "rolle": "Nahversorgerin",
+  "text": "Mühlenviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 672,
+  "art": "tabelle"
+ },
+ {
+  "name": "Marga Thies",
+  "alter": 73,
+  "rolle": "Nachbarin",
+  "text": "Mühlenviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 673,
+  "art": "tabelle"
+ },
+ {
+  "name": "Detlev Ruhe",
+  "alter": 55,
+  "rolle": "Tischler",
+  "text": "Mühlenviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 674,
+  "art": "tabelle"
+ },
+ {
+  "name": "Silke Ruhe",
+  "alter": 51,
+  "rolle": "Malerin und Lackiererin",
+  "text": "Mühlenviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 675,
+  "art": "tabelle"
+ },
+ {
+  "name": "Enno Kahl",
+  "alter": 46,
+  "rolle": "Elektriker",
+  "text": "Mühlenviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 676,
+  "art": "tabelle"
+ },
+ {
+  "name": "Gudrun Peltz",
+  "alter": 81,
+  "rolle": "Bewohnerin",
+  "text": "Mühlenviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 677,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jens Ohrt",
+  "alter": 44,
+  "rolle": "Familie mit drei Kindern",
+  "text": "Mühlenviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 678,
+  "art": "tabelle"
+ },
+ {
+  "name": "Hanne-Charlotte Ohrt",
+  "alter": 42,
+  "rolle": "Familie mit drei Kindern",
+  "text": "Mühlenviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 679,
+  "art": "tabelle"
+ },
+ {
+  "name": "Lisa-Maria Ahlgrimm",
+  "alter": 41,
+  "rolle": "Erzieherin im städtischen Kindergarten",
+  "text": "Nordhörn",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 680,
+  "art": "tabelle"
+ },
+ {
+  "name": "Sanne Bendtsen",
+  "alter": 36,
+  "rolle": "Erzieherin",
+  "text": "Nordhörn",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 681,
+  "art": "tabelle"
+ },
+ {
+  "name": "Dieter Kruse",
+  "alter": 59,
+  "rolle": "Hausmeister der Gesamtschule",
+  "text": "Nordhörn",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 682,
+  "art": "tabelle"
+ },
+ {
+  "name": "Yasmin Redlef",
+  "alter": 33,
+  "rolle": "Lehrerin an der Gertrudenschule",
+  "text": "Nordhörn",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 683,
+  "art": "tabelle"
+ },
+ {
+  "name": "Bogdan Ilves",
+  "alter": 48,
+  "rolle": "Busfahrer",
+  "text": "Nordhörn",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 684,
+  "art": "tabelle"
+ },
+ {
+  "name": "Hannah Prieß",
+  "alter": 29,
+  "rolle": "Krankenschwester im Klinikum",
+  "text": "Nordhörn",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 685,
+  "art": "tabelle"
+ },
+ {
+  "name": "Tomasz Ostrowski",
+  "alter": 45,
+  "rolle": "Familie mit zwei Kindern",
+  "text": "Nordhörn",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 686,
+  "art": "tabelle"
+ },
+ {
+  "name": "Kaja Ostrowski",
+  "alter": 43,
+  "rolle": "Familie mit zwei Kindern",
+  "text": "Nordhörn",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 687,
+  "art": "tabelle"
+ },
+ {
+  "name": "Reinhold Sass",
+  "alter": 76,
+  "rolle": "Bewohner",
+  "text": "Nordhörn",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 688,
+  "art": "tabelle"
+ },
+ {
+  "name": "Milena Sass",
+  "alter": 24,
+  "rolle": "Studentin des Küsteningenieurwesens",
+  "text": "Nordhörn",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 689,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ayse Terzi",
+  "alter": 52,
+  "rolle": "Friseurin",
+  "text": "Nordhörn",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 690,
+  "art": "tabelle"
+ },
+ {
+  "name": "Aloys Terbeck",
+  "alter": 61,
+  "rolle": "St. Gertrud",
+  "text": "Nordhörn",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 691,
+  "art": "tabelle"
+ },
+ {
+  "name": "Bettina Vollbehr",
+  "alter": 57,
+  "rolle": "Den danske Menighed",
+  "text": "Nordhörn",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 692,
+  "art": "tabelle"
+ },
+ {
+  "name": "Rita Balzer",
+  "alter": 56,
+  "rolle": "Wirtin der Bahnhofsgaststätte",
+  "text": "vor der Mauer",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 693,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ferdi Hoop",
+  "alter": 62,
+  "rolle": "Friedhofsgärtner",
+  "text": "vor der Mauer",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 694,
+  "art": "tabelle"
+ },
+ {
+  "name": "Merit Stüben",
+  "alter": 38,
+  "rolle": "Metallwerkstatt im Handwerkerhof",
+  "text": "vor der Mauer",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 695,
+  "art": "tabelle"
+ },
+ {
+  "name": "Hasso Brix",
+  "alter": 44,
+  "rolle": "Sattler und Polsterer im Handwerkerhof",
+  "text": "vor der Mauer",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 696,
+  "art": "tabelle"
+ },
+ {
+  "name": "Gerd Willms",
+  "alter": 51,
+  "rolle": "Platzwart im Wallstadion",
+  "text": "vor der Mauer",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 697,
+  "art": "tabelle"
+ },
+ {
+  "name": "Sabine Groth",
+  "alter": 47,
+  "rolle": "Pflegekraft im Klinikum",
+  "text": "vor der Mauer",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 698,
+  "art": "tabelle"
+ },
+ {
+  "name": "Erwin Kalb",
+  "alter": 79,
+  "rolle": "Kleingärtner",
+  "text": "vor der Mauer",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 699,
+  "art": "tabelle"
+ },
+ {
+  "name": "Nina Wedel",
+  "alter": 35,
+  "rolle": "Hotelmitarbeiterin am Bahnhofsvorplatz",
+  "text": "vor der Mauer",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 700,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ansgar Petsch",
+  "alter": 68,
+  "rolle": "Kioskbetreiber am Bahnhofsvorplatz",
+  "text": "vor der Mauer",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "15 · Menschen",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "15 · Menschen"
+  ],
+  "zeile": 701,
+  "art": "tabelle"
+ },
+ {
+  "name": "Kalle Torgau",
+  "alter": 55,
+  "rolle": "Reetumer SV 1904",
+  "text": "Wallstadion",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "17 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 767,
+  "art": "zelle"
+ },
+ {
+  "name": "Karin Reck",
+  "alter": 58,
+  "rolle": "Turnerschaft Reetum",
+  "text": "eigene Halle am Wallstadion (R-55)",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "17 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 768,
+  "art": "zelle"
  },
  {
   "name": "Insa Luv",
   "alter": 46,
   "rolle": "Segelclub Reetum",
-  "text": "Bootsschuppen am Yachthafen, eigener Steg mit Jollenliegeplätzen",
+  "text": "Bootsschuppen am Yachthafen",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "2 · Vereine",
+  "abschnitt": "Vereine",
   "kopf": [
    "Stadtbuch Reetum",
-   "IX · Textur",
-   "2 · Vereine"
+   "17 · Gesellschaftsebenen",
+   "Vereine"
   ],
-  "zeile": 635,
+  "zeile": 769,
   "art": "zelle"
  },
  {
   "name": "Henning Steert",
   "alter": 52,
   "rolle": "Ruderverein Reetum",
-  "text": "Bootshaus an der Hafenstraße südlich des Yachthafens",
+  "text": "Bootshaus, Hafenstraße 3",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "2 · Vereine",
+  "abschnitt": "Vereine",
   "kopf": [
    "Stadtbuch Reetum",
-   "IX · Textur",
-   "2 · Vereine"
+   "17 · Gesellschaftsebenen",
+   "Vereine"
   ],
-  "zeile": 636,
+  "zeile": 770,
+  "art": "zelle"
+ },
+ {
+  "name": "Falk Bahr",
+  "alter": 58,
+  "rolle": "Fischereiverein Reetum",
+  "text": "Kaiviertel",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "17 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 771,
   "art": "zelle"
  },
  {
@@ -21497,28 +22579,43 @@
   "rolle": "Feuerwehrverein Reetum",
   "text": "Feuerwache am Wall",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "2 · Vereine",
+  "abschnitt": "Vereine",
   "kopf": [
    "Stadtbuch Reetum",
-   "IX · Textur",
-   "2 · Vereine"
+   "17 · Gesellschaftsebenen",
+   "Vereine"
   ],
-  "zeile": 637,
+  "zeile": 772,
   "art": "zelle"
  },
  {
   "name": "Dr. Reinhard Mauer",
   "alter": 68,
   "rolle": "Denkmalschutzverein Reetum",
-  "text": "im Mauerturm",
+  "text": "Mauerturm",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "2 · Vereine",
+  "abschnitt": "Vereine",
   "kopf": [
    "Stadtbuch Reetum",
-   "IX · Textur",
-   "2 · Vereine"
+   "17 · Gesellschaftsebenen",
+   "Vereine"
   ],
-  "zeile": 638,
+  "zeile": 773,
+  "art": "zelle"
+ },
+ {
+  "name": "Dörte Krohn",
+  "alter": 63,
+  "rolle": "Heimatverein Reetum",
+  "text": "Stadtmuseum",
+  "band": "Stadtbuch_Reetum",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Reetum",
+   "17 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 774,
   "art": "zelle"
  },
  {
@@ -21527,58 +22624,13 @@
   "rolle": "Eisenbahnverein Reetum",
   "text": "Lokschuppen am Bahnhof",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "2 · Vereine",
+  "abschnitt": "Vereine",
   "kopf": [
    "Stadtbuch Reetum",
-   "IX · Textur",
-   "2 · Vereine"
+   "17 · Gesellschaftsebenen",
+   "Vereine"
   ],
-  "zeile": 639,
-  "art": "zelle"
- },
- {
-  "name": "Kalle Torgau",
-  "alter": 55,
-  "rolle": "Reetumer SV 1904",
-  "text": "Wallstadion",
-  "band": "Stadtbuch_Reetum",
-  "abschnitt": "2 · Vereine",
-  "kopf": [
-   "Stadtbuch Reetum",
-   "IX · Textur",
-   "2 · Vereine"
-  ],
-  "zeile": 640,
-  "art": "zelle"
- },
- {
-  "name": "Karin Reck",
-  "alter": 58,
-  "rolle": "Turnerschaft Reetum",
-  "text": "Wallstadion, eigene Halle",
-  "band": "Stadtbuch_Reetum",
-  "abschnitt": "2 · Vereine",
-  "kopf": [
-   "Stadtbuch Reetum",
-   "IX · Textur",
-   "2 · Vereine"
-  ],
-  "zeile": 641,
-  "art": "zelle"
- },
- {
-  "name": "Bruno Sprott",
-  "alter": 72,
-  "rolle": "Kleingartenverein Am Wall",
-  "text": "Vereinshaus am Wallgrünzug",
-  "band": "Stadtbuch_Reetum",
-  "abschnitt": "2 · Vereine",
-  "kopf": [
-   "Stadtbuch Reetum",
-   "IX · Textur",
-   "2 · Vereine"
-  ],
-  "zeile": 642,
+  "zeile": 775,
   "art": "zelle"
  },
  {
@@ -21587,149 +22639,119 @@
   "rolle": "Marienkantorei",
   "text": "Marienkirche",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "2 · Vereine",
+  "abschnitt": "Vereine",
   "kopf": [
    "Stadtbuch Reetum",
-   "IX · Textur",
-   "2 · Vereine"
+   "17 · Gesellschaftsebenen",
+   "Vereine"
   ],
-  "zeile": 643,
+  "zeile": 776,
   "art": "zelle"
  },
  {
   "name": "Marlene Blatt",
   "alter": 61,
   "rolle": "Buchclub",
-  "text": "Stadtbibliothek, jeden zweiten Donnerstag",
+  "text": "Stadtbibliothek",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "2 · Vereine",
+  "abschnitt": "Vereine",
   "kopf": [
    "Stadtbuch Reetum",
-   "IX · Textur",
-   "2 · Vereine"
+   "17 · Gesellschaftsebenen",
+   "Vereine"
   ],
-  "zeile": 644,
+  "zeile": 777,
   "art": "zelle"
  },
  {
-  "name": "Moritz Bernstein",
-  "alter": 43,
-  "rolle": "Bürgermeister",
-  "text": "will drei Dinge gleichzeitig: die Stadt erhalten, bezahlbar machen und ökologisch umbauen. In einer Altstadt aus originaler Bausubstanz stehen sich diese Ziele gegenseitig im Weg. **Ulrike Grönwold (49)** soll sie in Bebauungspläne übersetzen und scheitert regelmäßig an genau diesem Auftrag. Beide wissen es und arbeiten trotzdem weiter — die engste Verbindung im Netz.",
+  "name": "Bruno Sprott",
+  "alter": 72,
+  "rolle": "Kleingartenverein Am Wall",
+  "text": "Vereinshaus am Wallgrünzug",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "Die Grundspannung",
+  "abschnitt": "Vereine",
   "kopf": [
    "Stadtbuch Reetum",
-   "XI · Politisches Beziehungsgeflecht",
-   "Die Grundspannung"
+   "17 · Gesellschaftsebenen",
+   "Vereine"
   ],
-  "zeile": 761,
-  "art": "prosa"
+  "zeile": 778,
+  "art": "zelle"
  },
  {
-  "name": "Ulrike Grönwold",
-  "alter": 49,
-  "rolle": "",
-  "text": "Ulrike Grönwold (49) soll sie in Bebauungspläne übersetzen und scheitert regelmäßig an genau diesem Auftrag.",
+  "name": "Mette Kjær",
+  "alter": 51,
+  "rolle": "Dansk Forening Reetum",
+  "text": "Stadtbibliothek",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "Die Grundspannung",
+  "abschnitt": "Vereine",
   "kopf": [
    "Stadtbuch Reetum",
-   "XI · Politisches Beziehungsgeflecht",
-   "Die Grundspannung"
+   "17 · Gesellschaftsebenen",
+   "Vereine"
   ],
-  "zeile": 761,
-  "art": "text"
+  "zeile": 779,
+  "art": "zelle"
  },
  {
-  "name": "Dr. Elke Steenkamp",
-  "alter": 56,
-  "rolle": "",
-  "text": "Bauen und Denkmalpflege, sagt zu vielem Nein und hat fast immer recht. Sie braucht Grönwold nicht, Grönwold braucht sie. **Dr. Reinhard Mauer (68)** vom Denkmalschutzverein ist fachlich mit ihr einig, ohne dass sie sich je verabreden — wenn die Denkmalpflege ablehnt, hat der Verein meist schon geschrieben.",
+  "name": "Berndt Delfs",
+  "alter": 54,
+  "rolle": "Bürgerliste Reetum",
+  "text": "15",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "Die Bremse",
+  "abschnitt": "Der Rat",
   "kopf": [
    "Stadtbuch Reetum",
-   "XI · Politisches Beziehungsgeflecht",
-   "Die Bremse"
+   "19 · Politisches Geflecht",
+   "Der Rat"
   ],
-  "zeile": 765,
-  "art": "prosa"
+  "zeile": 831,
+  "art": "zelle"
  },
  {
-  "name": "Dr. Elke Steenkamp",
-  "alter": 56,
-  "rolle": "Bauen und Denkmalpflege",
-  "text": "Elke Steenkamp (56), Bauen und Denkmalpflege, sagt zu vielem Nein und hat fast immer recht.",
+  "name": "Timm Hollmann",
+  "alter": 58,
+  "rolle": "Wählergemeinschaft Hafen und Marsch",
+  "text": "12",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "Die Bremse",
+  "abschnitt": "Der Rat",
   "kopf": [
    "Stadtbuch Reetum",
-   "XI · Politisches Beziehungsgeflecht",
-   "Die Bremse"
+   "19 · Politisches Geflecht",
+   "Der Rat"
   ],
-  "zeile": 765,
-  "art": "text"
+  "zeile": 832,
+  "art": "zelle"
  },
  {
-  "name": "Dr. Reinhard Mauer",
-  "alter": 68,
-  "rolle": "",
-  "text": "Reinhard Mauer (68) vom Denkmalschutzverein ist fachlich mit ihr einig, ohne dass sie sich je verabreden — wenn die Denkmalpflege ablehnt, hat der Verein meist schon geschrieben.",
+  "name": "Dr. Halina Meinert",
+  "alter": 47,
+  "rolle": "Grüne Liste",
+  "text": "8",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "Die Bremse",
+  "abschnitt": "Der Rat",
   "kopf": [
    "Stadtbuch Reetum",
-   "XI · Politisches Beziehungsgeflecht",
-   "Die Bremse"
+   "19 · Politisches Geflecht",
+   "Der Rat"
   ],
-  "zeile": 765,
-  "art": "text"
+  "zeile": 833,
+  "art": "zelle"
  },
  {
-  "name": "Hauke Kassen",
-  "alter": 57,
-  "rolle": "",
-  "text": "Kämmerei, sagt was geht. Einseitig, aber wirksam — gegen ihn läuft nichts, und mit ihm läuft auch nicht alles.",
+  "name": "Kevin Riecken",
+  "alter": 33,
+  "rolle": "Burgerliste",
+  "text": "4",
   "band": "Stadtbuch_Reetum",
-  "abschnitt": "Die Kasse",
+  "abschnitt": "Der Rat",
   "kopf": [
    "Stadtbuch Reetum",
-   "XI · Politisches Beziehungsgeflecht",
-   "Die Kasse"
+   "19 · Politisches Geflecht",
+   "Der Rat"
   ],
-  "zeile": 769,
-  "art": "prosa"
- },
- {
-  "name": "Jörn Kalfack",
-  "alter": 52,
-  "rolle": "",
-  "text": "Jörn Kalfack (52) hat es nie geprüft.",
-  "band": "Stadtbuch_Reetum",
-  "abschnitt": "Was ohne Absicht funktioniert",
-  "kopf": [
-   "Stadtbuch Reetum",
-   "XI · Politisches Beziehungsgeflecht",
-   "Was ohne Absicht funktioniert"
-  ],
-  "zeile": 773,
-  "art": "text"
- },
- {
-  "name": "Kerstin Michels",
-  "alter": 52,
-  "rolle": "Landrätin",
-  "text": "und Bernstein sitzen hundert Meter auseinander am selben Markt. Höflich, sachlich, mit unterschiedlichen Kassen — und schwächer verbunden als alles innerhalb der Stadtverwaltung.",
-  "band": "Stadtbuch_Reetum",
-  "abschnitt": "Kreis und Stadt",
-  "kopf": [
-   "Stadtbuch Reetum",
-   "XI · Politisches Beziehungsgeflecht",
-   "Kreis und Stadt"
-  ],
-  "zeile": 781,
-  "art": "prosa"
+  "zeile": 834,
+  "art": "zelle"
  },
  {
   "name": "Kalle Torgau",

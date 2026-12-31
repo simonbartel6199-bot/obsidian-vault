@@ -10,7 +10,7 @@ organisation: []
 rolle: "Hausmeister der Gesamtschule"
 ort: ["[[Nordhörn]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Dieter Kruse
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - kennt neunhundert Schüler nicht mit Namen, aber jeden, der schon einmal etwas kaputt gemacht hat
 - Schließt morgens um sechs auf und stellt die Fahrradständer gerade, bevor die Busse kommen
+- Nordhörn
 
 ## Verbunden mit
 - [[Nordhörn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Nordhörn]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

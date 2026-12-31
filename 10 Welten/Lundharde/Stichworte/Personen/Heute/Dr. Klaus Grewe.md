@@ -10,7 +10,7 @@ organisation: []
 rolle: "Ratsapotheke; Ratsapotheke — vierte Generation im selben Haus"
 ort: ["[[Marktviertel (Reetum)]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Dr. Klaus Grewe
@@ -23,6 +23,7 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - vierte Generation im selben Haus, führt den Apothekergarten hinter der Offizin weiter, weil sein Vater es tat und dessen Vater auch
 - Trocknet die Kräuter noch selbst auf dem Dachboden und verkauft Tees, die es sonst nirgends gibt
+- Marktviertel
 - Klaus Grewe (61), Ratsapotheke — vierte Generation im selben Haus, führt den Apothekergarten hinter der Offizin weiter, weil sein Vater es tat und dessen Vater auch
 
 ## Verbunden mit
@@ -30,3 +31,4 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Marktviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

@@ -27,3 +27,4 @@ Baujahr: Speicher 18. Jahrhundert · Stil: Backsteinspeicher · Standort: Kaufma
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-16 · Handelsmuseum · B]]
+- [[Stadtbuch_Reetum#Was dort steht]]

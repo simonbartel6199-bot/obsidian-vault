@@ -26,8 +26,9 @@ Baujahr: Kern 16. Jahrhundert, Apothekergarten seit dem 18. · Stil: Backsteingo
 - Die Filiale: Die Apothekenfiliale auf Bakenoog wird von hier aus beliefert
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Bakenoog]]
+- [[Marktviertel (Reetum)]] · [[Am Markt]] · [[Bakenoog]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-07 · Ratsapotheke · B]]
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#6 · Apotheken im Kreis]]
+- [[Stadtbuch_Reetum#Rund um den Platz]]

@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Seilerstraße
+Seilerstraße — Nebenstraße in der Nordhälfte, in der Mitte, benannt nach den Seilern
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Seilerstraße
 - [[Mühlenviertel]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Mühlenviertels]]
+- [[Stadtbuch_Reetum#9 · Mühlenviertel]]

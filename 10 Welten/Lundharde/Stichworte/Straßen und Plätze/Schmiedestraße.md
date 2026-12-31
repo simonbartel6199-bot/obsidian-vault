@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Schmiedestraße — wo bis ins 19. Jahrhundert die Schmieden lagen
+Schmiedestraße — Nebenstraße, östlich der Kleinen Burgstraße, benannt nach den Schmieden, die bis ins 19. Jahrhundert hier lagen
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Schmiedestraße — wo bis ins 19. Jahrhundert die Schmieden lagen
 - [[Marktviertel (Reetum)]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Reetum#6 · Marktviertel]]

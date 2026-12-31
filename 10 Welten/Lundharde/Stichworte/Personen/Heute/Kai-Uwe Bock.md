@@ -7,10 +7,10 @@ aliases: ["LU-P-00864"]
 alter: 45
 viertel: []
 organisation: ["[[Polizeidirektion Reetum]]"]
-rolle: "untersteht Tamme Oltmanns"
+rolle: "Wachleiter Streifendienst; untersteht Tamme Oltmanns"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Polizeibuch_der_Lundharde"]
+quelle: ["Stadtbuch_Reetum", "Polizeibuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Kai-Uwe Bock
@@ -18,13 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · untersteht Tamme Oltmanns · Polizeidirektion Reetum
+45 Jahre · Wachleiter Streifendienst · untersteht Tamme Oltmanns · Polizeidirektion Reetum
 
 ## Stichworte
+- organisiert die Schichten für die Stadt und das Umland
 - Wachleiter Streifendienst: Kai-Uwe Bock (45), untersteht Tamme Oltmanns
 
 ## Verbunden mit
 - [[Polizeidirektion Reetum]] · [[Tamme Oltmanns]] · [[Polizeidirektion Reetum (Organisation)]]
 
 ## Fundstellen
+- [[Stadtbuch_Reetum#Polizei]]
 - [[Polizeibuch_der_Lundharde#02 · Polizeidirektion Reetum]]

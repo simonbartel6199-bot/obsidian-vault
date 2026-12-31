@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Zeughausgasse
+Zeughausgasse — Gasse in der Nordhälfte, im Osten, benannt nach dem Zeughaus
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Zeughausgasse
 - [[Mühlenviertel]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Mühlenviertels]]
+- [[Stadtbuch_Reetum#9 · Mühlenviertel]]

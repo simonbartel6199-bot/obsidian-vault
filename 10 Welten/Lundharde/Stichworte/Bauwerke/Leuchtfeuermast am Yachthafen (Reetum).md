@@ -24,3 +24,4 @@ Standort: Yachthafen, Kaiviertel
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-40 · Leuchtfeuermast am Yachthafen · C]]
+- [[Stadtbuch_Reetum#Die Silhouette]]

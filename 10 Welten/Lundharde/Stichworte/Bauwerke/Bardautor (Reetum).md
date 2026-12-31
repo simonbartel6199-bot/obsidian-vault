@@ -27,7 +27,8 @@ Baujahr: 14. Jahrhundert · Stil: Backsteingotik · Standort: am Ende der Große
 - Wohin es führt: Zur Furt und nach Langby — die Straße ist so alt wie die Stadt
 
 ## Verbunden mit
-- [[Mühlenviertel]] · [[Langby]]
+- [[Mühlenviertel]] · [[Große Burgstraße]] · [[Langby]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-19 · Bardautor · A]]
+- [[Stadtbuch_Reetum#Die fünf Tore]]

@@ -26,7 +26,9 @@ Baujahr: 1881, zwei Jahre Bauzeit · Stil: Neorenaissance · Standort: Wissensch
 - Die Ausstellungsräume: Die Walhalle — der Raum, den alle zuerst sehen
 
 ## Verbunden mit
-- [[Kaiviertel]]
+- [[Kaiviertel]] · [[Am Kai]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-09 · Ozeanografisches Museum · A]]
+- [[Stadtbuch_Reetum#Was dort steht]]
+- [[Stadtbuch_Reetum#Museen]]

@@ -30,3 +30,5 @@ Baujahr: erster Bau 1867, heutiges Empfangsgebäude 1893 · Stil: Historismus mi
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-29 · Bahnhof Reetum · A]]
+- [[Stadtbuch_Reetum#Bahn]]
+- [[Stadtbuch_Reetum#Der Bahnhof]]

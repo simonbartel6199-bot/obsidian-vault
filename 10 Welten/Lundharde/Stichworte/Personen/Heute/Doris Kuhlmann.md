@@ -10,7 +10,7 @@ organisation: []
 rolle: "Gasthaus „Zur Speicherwaage“"
 ort: ["[[Speicherviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Doris Kuhlmann
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - seit 1989 dieselbe Karte, Schnitzel und Labskaus, Papierdecken auf den Tischen
 - Die Handwerker aus dem Viertel essen mittags bei ihr, die Bargäste abends bei Barg
+- Speicherviertel
 
 ## Verbunden mit
 - [[Speicherviertel]] · [[Hinnerk Struve]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Speicherviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

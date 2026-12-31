@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Gertrudstraße
+Gertrudstraße — Nebenstraße im Westen, an der Mauer, benannt nach St. Gertrud
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Nordhörn]] · [[Reetum]]
+- [[Nordhörn]] · [[Reetum]] · [[St. Gertrud (Reetum)]] · [[Gartenstraße]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen von Nordhörn]]
+- [[Stadtbuch_Reetum#10 · Nordhörn]]

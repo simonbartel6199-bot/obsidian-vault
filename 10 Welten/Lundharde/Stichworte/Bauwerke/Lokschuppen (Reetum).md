@@ -27,3 +27,4 @@ Baujahr: 19. Jahrhundert · Stil: Rundschuppen, Backstein · Standort: am Bahnho
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-42 · Lokschuppen · B]]
+- [[Stadtbuch_Reetum#Der Bahnhof]]

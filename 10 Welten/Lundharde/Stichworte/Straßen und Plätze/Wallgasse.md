@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Wallgasse — Richtung Stadtmauer
+Wallgasse — Gasse ganz im Norden, zwischen den Mauern, benannt nach dem Wall
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Wallgasse — Richtung Stadtmauer
 - [[Nordhörn]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen von Nordhörn]]
+- [[Stadtbuch_Reetum#10 · Nordhörn]]

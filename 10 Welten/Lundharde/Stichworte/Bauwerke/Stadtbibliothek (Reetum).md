@@ -27,3 +27,4 @@ Baujahr: Speicher 18. Jahrhundert · Stil: Backsteinspeicher · Standort: Speich
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-14 · Stadtbibliothek · B]]
+- [[Stadtbuch_Reetum#Was dort steht]]

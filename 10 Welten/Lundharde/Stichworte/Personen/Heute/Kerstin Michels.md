@@ -24,8 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - · **Jan von Störte (46), stellvertretender Landrat**
 - und Wittrock: sachlich einwandfrei, im Ton eine Spur kühler als zwischen Kreis und Reetum
 - Seit **1867** ist Reetum Kreisstadt, und das ist hier nie ganz vergessen worden
-- und Bernstein sitzen hundert Meter auseinander am selben Markt
-- Höflich, sachlich, mit unterschiedlichen Kassen — und schwächer verbunden als alles innerhalb der Stadtverwaltung
+- Sie wird von Kerstin Michels (52), Landrätin, geleitet, ihr Stellvertreter ist Jan von Störte (46)
 
 ## Verbunden mit
 - [[Landratsamt Lundharde]] · [[Jan von Störte]] · [[Reetum]] · [[Landratsamt (Reetum)]]
@@ -33,7 +32,6 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Kreisbuch_der_Lundharde#Die Spitze]]
 - [[Stadtbuch_Nesborg#Zum Kreis und nach Reetum]]
-- [[Stadtbuch_Reetum#Kreisverwaltung]]
-- [[Stadtbuch_Reetum#Kreis und Stadt]]
+- [[Stadtbuch_Reetum#Kreisverwaltung und Gericht]]
 - [[Gebaeudefuehrer_der_Lundharde#Die Räume, Geschoss für Geschoss]]
 - [[Politisches_Netz_der_Lundharde#Kreisebene]]

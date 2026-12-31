@@ -44,7 +44,7 @@ Einwohner: 500 in rund zweihundert Haushalten
 - Alarmierung: Alarmiert wird über Sirene, weil Funkmelder im Wald nicht überall Empfang haben
 
 ## Verbunden mit
-- [[Feuerwehr Holtum]] · [[Lehner Bergland]] · [[Buchenwald]] · [[Reetum]] · [[Nesborg]] · [[Osterlund]] · [[Sandweg]] · [[Sibbert Dethlefs]] · [[Ihno Fedders]] · [[Feuerwache Sandhörn]] · [[Gerätehaus Holtum]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Dorffest (Holtum)]] · [[Fackelwanderung durchs Bergland (Holtum)]] · [[Sonntagswanderung]] · [[Wintergrillen des Wandervereins]] · [[Heidhus]] · [[Bente Zeller]] · [[Bjørn Lindqvist]] · [[Grietje Vollertsen]] · [[Jörgen Tychsen]] · [[Metke Quedens]] · [[Rieke Eilts]] · [[Rixte Rohwer]] · [[Koppelweg]] · [[Köhlerweg]] · [[Norderweg]]
+- [[Feuerwehr Holtum]] · [[Lehner Bergland]] · [[Buchenwald]] · [[Reetum]] · [[Nesborg]] · [[Osterlund]] · [[Sandweg]] · [[Sibbert Dethlefs]] · [[Ihno Fedders]] · [[Feuerwache Sandhörn]] · [[Gerätehaus Holtum]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Dorffest (Holtum)]] · [[Fackelwanderung durchs Bergland (Holtum)]] · [[Sonntagswanderung]] · [[Wintergrillen des Wandervereins]] · [[Heidhus]] · [[Bente Zeller]] · [[Bjørn Lindqvist]] · [[Grietje Vollertsen]] · [[Jörgen Tychsen]] · [[Marianne Madsen]] · [[Metke Quedens]] · [[Rieke Eilts]] · [[Rixte Rohwer]] · [[Koppelweg]] · [[Köhlerweg]] · [[Norderweg]]
 
 ## Fundstellen
 - [[Dorfbuch_Holtum]]

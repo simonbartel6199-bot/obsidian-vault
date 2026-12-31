@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Die Breite Straße als Hauptstraße und Westgrenze, die Fischergrube im Norden, die Hafenstraße zum Wasser im Südosten — ein kleines Stück Königstraße bildet die Grenze zum Kaiviertel
+Breite Straße — Hauptstraße und Westgrenze, vom Boysentor nach Norden bis zur Großen Burgstraße, benannt nach der Breite
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Reetum]] · [[Fischergrube]] · [[Hafenstraße]] · [[Königstraße]] · [[Kaiviertel]] · [[Bardauer Straße]]
+- [[Marktviertel (Reetum)]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Reetum#6 · Marktviertel]]

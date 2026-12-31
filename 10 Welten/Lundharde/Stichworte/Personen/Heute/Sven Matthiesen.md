@@ -21,10 +21,10 @@ tags: [lundharde, stichwort, person, entwurf]
 48 Jahre · Kapitän
 
 ## Stichworte
-- Führer des Tonnenlegers **Heimdall** — benannt nach dem Wächter, der sieht, was kommt, bei Tag und bei Nacht; ein Name, der die Aufgabe des Schiffes miterzählt: Tonnen setzen, Fahrwasser prüfen, Seezeichen unterhalten
+- und **Kapitän Michael Rickmers (53)** wechseln sich als Führer der *Heimdall* ab *(Kurzprofil von Rickmers: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]])*
 
 ## Verbunden mit
-- [[WSA-Dienststelle (Reetum)]] · [[Michael Rickmers]]
+- [[Michael Rickmers]] · [[WSA-Dienststelle (Reetum)]]
 
 ## Fundstellen
 - [[Stadtbuch_Reetum#WSA-Dienststelle]]

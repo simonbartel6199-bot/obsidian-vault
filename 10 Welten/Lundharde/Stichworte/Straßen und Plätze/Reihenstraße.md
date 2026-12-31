@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Reihenstraße — nach den gleichmäßigen Reihenhäusern
+Reihenstraße — Nebenstraße in der Mitte, bis in den nördlichen Zipfel, benannt nach den Reihenhäusern
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Reihenstraße — nach den gleichmäßigen Reihenhäusern
 - [[Nordhörn]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen von Nordhörn]]
+- [[Stadtbuch_Reetum#10 · Nordhörn]]

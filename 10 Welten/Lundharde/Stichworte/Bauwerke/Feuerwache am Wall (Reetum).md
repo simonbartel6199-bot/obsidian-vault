@@ -27,7 +27,9 @@ Baujahr: Zeughaus 17. Jahrhundert, Umbau zur Wache im 20. · Stil: barocker Zwec
 - Die Räume: Hier steht auch der ELW 0/11-1 des Kreisbrandmeisters
 
 ## Verbunden mit
-- [[Mühlenviertel]]
+- [[Mühlenviertel]] · [[Am Wall]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-20 · Feuerwache am Wall · A]]
+- [[Stadtbuch_Reetum#Was dort steht]]
+- [[Stadtbuch_Reetum#Die Wehr]]

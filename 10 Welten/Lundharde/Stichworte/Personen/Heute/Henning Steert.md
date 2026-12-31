@@ -23,11 +23,10 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Training dienstags und donnerstags abends, sonntags vormittags
 - Vorsitz: Henning Steert (52)
-- Bootshaus an der Hafenstraße südlich des Yachthafens
 
 ## Verbunden mit
-- [[Ruderverein Reetum]] · [[Hafenstraße]]
+- [[Ruderverein Reetum]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Sport]]
-- [[Stadtbuch_Reetum#2 · Vereine]]
+- [[Stadtbuch_Reetum#Vereine]]

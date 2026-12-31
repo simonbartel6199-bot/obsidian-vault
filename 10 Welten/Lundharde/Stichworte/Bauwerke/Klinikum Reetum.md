@@ -30,3 +30,4 @@ Baujahr: Hospitalkern mittelalterlich, Bettenhäuser 20. Jahrhundert · Stil: mi
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-31 · Klinikum Reetum · A]]
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#2 · Klinikum Reetum]]
+- [[Stadtbuch_Reetum#Das Klinikum]]

@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Müllerstraße — nach der Jürgensmühle
+Müllerstraße — Nebenstraße in der Südhälfte, an der Mauer, benannt nach dem Müller der Jürgensmühle
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Müllerstraße — nach der Jürgensmühle
 - [[Mühlenviertel]] · [[Reetum]] · [[Jürgensmühle (Reetum)]] · [[Mühlenmuseum (Reetum)]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Mühlenviertels]]
+- [[Stadtbuch_Reetum#9 · Mühlenviertel]]

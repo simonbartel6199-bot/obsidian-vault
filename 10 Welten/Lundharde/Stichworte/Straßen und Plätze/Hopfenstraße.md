@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hopfenstraße
+Hopfenstraße — Nebenstraße in der Mitte, an der Stadtbibliothek, benannt nach dem Hopfen
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Hopfenstraße
 - [[Speicherviertel]] · [[Reetum]] · [[Stadtbibliothek (Reetum)]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Speicherviertels]]
+- [[Stadtbuch_Reetum#8 · Speicherviertel]]

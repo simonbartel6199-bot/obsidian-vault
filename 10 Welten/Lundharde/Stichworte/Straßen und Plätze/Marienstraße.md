@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Marienstraße — hier steht die Marienkirche
+Marienstraße — Nebenstraße östlich des Marktes, benannt nach der Marienkirche
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Marienstraße — hier steht die Marienkirche
 - [[Marktviertel (Reetum)]] · [[Reetum]] · [[Marienkirche (Reetum)]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Reetum#6 · Marktviertel]]

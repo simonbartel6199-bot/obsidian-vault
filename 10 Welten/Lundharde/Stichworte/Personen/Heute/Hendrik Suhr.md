@@ -10,7 +10,7 @@ organisation: []
 rolle: "Kaischauer im Wissenschaftshafen"
 ort: ["[[Kaiviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Hendrik Suhr
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - bedient den Kran und kennt jede Tonne, die die *Heimdall* an Bord nimmt
 - Kommt seit siebzehn Jahren mit demselben Fahrrad
+- Kaiviertel
 
 ## Verbunden mit
 - [[Kaiviertel]] · [[Steffi Reimers]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Kaiviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

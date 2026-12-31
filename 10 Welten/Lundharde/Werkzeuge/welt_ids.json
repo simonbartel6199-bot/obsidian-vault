@@ -450,7 +450,11 @@
 "LU-R|Gebaeudefuehrer_der_Lundharde|R-26|Südturm, Untergeschoss": "LU-R-00026",
 "LU-R|Gebaeudefuehrer_der_Lundharde|R-26|Westempore": "LU-R-00025",
 "LU-S|Ahornweg": "LU-S-00001",
+"LU-S|Am Kai": "LU-S-00163",
+"LU-S|Am Markt": "LU-S-00164",
+"LU-S|Am Wall": "LU-S-00165",
 "LU-S|Amtsgasse": "LU-S-00002",
+"LU-S|An der Kaipforte": "LU-S-00166",
 "LU-S|Apothekergasse": "LU-S-00003",
 "LU-S|Bahnhofsgasse": "LU-S-00004",
 "LU-S|Bahnhofsgasse (Langby)": "LU-S-00080",
@@ -491,6 +495,7 @@
 "LU-S|Gertrudgasse": "LU-S-00021",
 "LU-S|Gertrudstraße": "LU-S-00022",
 "LU-S|Gildegasse": "LU-S-00023",
+"LU-S|Große Burgstraße": "LU-S-00167",
 "LU-S|Große Bäckerstraße": "LU-S-00024",
 "LU-S|Grüner Weg": "LU-S-00088",
 "LU-S|Hafengasse": "LU-S-00102",
@@ -546,6 +551,7 @@
 "LU-S|Moppengasse": "LU-S-00156",
 "LU-S|Muschelweg": "LU-S-00105",
 "LU-S|Möwenweg": "LU-S-00106",
+"LU-S|Mühlenstraße": "LU-S-00168",
 "LU-S|Müllerstraße": "LU-S-00050",
 "LU-S|Nesborger Gang": "LU-S-00051",
 "LU-S|Netzgasse (Lundharde)": "LU-S-00126",
@@ -792,7 +798,7 @@
 "LU-V|Yachtclub Frederikskoog": "LU-V-00040",
 "LU-V|Yachtclub Nesborg": "LU-V-00041"
 },
-"stand": "2026-12-30",
+"stand": "2026-12-31",
 "zaehler": {
 "LU-A": 199,
 "LU-E": 14,
@@ -801,7 +807,7 @@
 "LU-N": 36,
 "LU-O": 29,
 "LU-R": 33,
-"LU-S": 162,
+"LU-S": 168,
 "LU-T": 139,
 "LU-V": 41
 }

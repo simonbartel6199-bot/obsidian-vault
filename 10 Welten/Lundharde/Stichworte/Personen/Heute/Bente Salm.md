@@ -21,9 +21,10 @@ tags: [lundharde, stichwort, person, entwurf]
 39 Jahre · Kultur und Museen
 
 ## Stichworte
+- fünf Museen, Bibliothek und die Nacht der Museen
 
 ## Verbunden mit
-- 
+- [[Nacht der Museen]]
 
 ## Fundstellen
 - [[Politisches_Netz_der_Lundharde#Stadt Reetum · Verwaltung]]

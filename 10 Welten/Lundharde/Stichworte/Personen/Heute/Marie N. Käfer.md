@@ -26,4 +26,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - 
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Klinikum Reetum]]
+- [[Stadtbuch_Reetum#Klinikum]]

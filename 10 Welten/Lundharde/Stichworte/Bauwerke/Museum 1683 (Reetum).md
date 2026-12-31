@@ -27,3 +27,4 @@ Baujahr: Speicher 17. Jahrhundert · Stil: Backsteinspeicher · Standort: am Nes
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-17 · Museum 1683 · B]]
+- [[Stadtbuch_Reetum#Was dort steht]]

@@ -10,7 +10,7 @@ organisation: []
 rolle: "Bauen und Denkmalpflege"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Stadtbuch_Reetum", "Politisches_Netz_der_Lundharde"]
+quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Dr. Elke Steenkamp
@@ -21,15 +21,11 @@ tags: [lundharde, stichwort, person, entwurf]
 56 Jahre · Bauen und Denkmalpflege
 
 ## Stichworte
-- Bauen und Denkmalpflege, sagt zu vielem Nein und hat fast immer recht
-- Sie braucht Grönwold nicht, Grönwold braucht sie
-- Reinhard Mauer (68)** vom Denkmalschutzverein ist fachlich mit ihr einig, ohne dass sie sich je verabreden — wenn die Denkmalpflege ablehnt, hat der Verein meist schon geschrieben
-- Elke Steenkamp (56), Bauen und Denkmalpflege, sagt zu vielem Nein und hat fast immer recht
+- sagt zu vielem Nein und hat fast immer recht
 
 ## Verbunden mit
-- [[Dr. Reinhard Mauer]] · [[Jörg Terhoven]]
+- [[Jörg Terhoven]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Bremse]]
 - [[Politisches_Netz_der_Lundharde#Stadt Reetum · Verwaltung]]
 - [[Stadtbuch_Reetum#Stadtverwaltung]]

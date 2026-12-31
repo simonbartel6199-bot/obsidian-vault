@@ -26,3 +26,4 @@ Baujahr: Anlage im 13. Jahrhundert · Stil: gewachsener Platzraum · Standort: M
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-01 · Der Markt · A]]
+- [[Stadtbuch_Reetum#Der Markt]]

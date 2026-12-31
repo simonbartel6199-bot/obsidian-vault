@@ -29,3 +29,4 @@ Baujahr: um 1480 · Stil: Spätgotik, Backstein · Standort: Nordfront des Markt
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-08 · Bürgerhaus am Markt · B]]
+- [[Stadtbuch_Reetum#Rund um den Platz]]

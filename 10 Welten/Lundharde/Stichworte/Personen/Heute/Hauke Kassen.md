@@ -10,7 +10,7 @@ organisation: []
 rolle: "Kämmerei"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Stadtbuch_Reetum", "Politisches_Netz_der_Lundharde"]
+quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Hauke Kassen
@@ -21,13 +21,11 @@ tags: [lundharde, stichwort, person, entwurf]
 57 Jahre · Kämmerei
 
 ## Stichworte
-- Kämmerei, sagt was geht
-- Einseitig, aber wirksam — gegen ihn läuft nichts, und mit ihm läuft auch nicht alles
+- gegen ihn läuft nichts
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Kasse]]
 - [[Politisches_Netz_der_Lundharde#Stadt Reetum · Verwaltung]]
 - [[Stadtbuch_Reetum#Stadtverwaltung]]

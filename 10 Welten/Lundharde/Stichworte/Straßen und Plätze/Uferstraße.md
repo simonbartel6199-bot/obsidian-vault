@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Uferstraße — am nächsten zur Hafenstraße und zum Wasser
+Uferstraße — Nebenstraße, die östlichste, benannt nach dem Ufer
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Reetum]] · [[Hafenstraße]] · [[Stintmarkt (Nesborg)]]
+- [[Marktviertel (Reetum)]] · [[Reetum]] · [[Stintmarkt (Nesborg)]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Reetum#6 · Marktviertel]]

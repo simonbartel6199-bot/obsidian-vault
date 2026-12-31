@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Salzstraße
+Salzstraße — Nebenstraße östlich der Königstraße, benannt nach dem Salz
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Kaiviertel]] · [[Reetum]]
+- [[Kaiviertel]] · [[Reetum]] · [[Königstraße]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Kaiviertels]]
+- [[Stadtbuch_Reetum#7 · Kaiviertel]]

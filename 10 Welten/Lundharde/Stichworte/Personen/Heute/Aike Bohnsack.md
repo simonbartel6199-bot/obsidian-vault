@@ -10,7 +10,7 @@ organisation: ["[[Rettungswache Reetum]]"]
 rolle: "Wachleiterin"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Rettungsdienst_der_Lundharde"]
+quelle: ["Rettungsdienst_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Aike Bohnsack
@@ -24,9 +24,11 @@ tags: [lundharde, stichwort, person, entwurf]
 - Mittelgroß, kräftig, dunkelblondes Haar zum Zopf
 - Verheiratet, zwei Kinder
 - Fährt selbst noch Schichten, weil sie sonst „das Gefühl für die Lage verliert" — ihr Satz, den inzwischen alle zitieren
+- fährt selbst noch Schichten, weil sie sonst „das Gefühl für die Lage verliert“
 
 ## Verbunden mit
 - [[Rettungswache Reetum]]
 
 ## Fundstellen
 - [[Rettungsdienst_der_Lundharde#Personal]]
+- [[Stadtbuch_Reetum#Rettungsdienst und Wasserrettung]]

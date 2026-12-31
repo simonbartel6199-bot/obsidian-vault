@@ -10,7 +10,7 @@ organisation: []
 rolle: "Studentin des Küsteningenieurwesens"
 ort: ["[[Nordhörn]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Milena Sass
@@ -22,9 +22,11 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - seine Enkelin, wohnt bei ihm, weil das Zimmer da ist und die Miete im Kaiviertel nicht
+- Nordhörn
 
 ## Verbunden mit
 - [[Nordhörn]] · [[Kaiviertel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Nordhörn]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

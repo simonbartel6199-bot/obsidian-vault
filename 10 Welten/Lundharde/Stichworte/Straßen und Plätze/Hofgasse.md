@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hofgasse
+Hofgasse — Gasse im Westen, die nördlichere, benannt nach den Höfen
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Hofgasse
 - [[Nordhörn]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen von Nordhörn]]
+- [[Stadtbuch_Reetum#10 · Nordhörn]]

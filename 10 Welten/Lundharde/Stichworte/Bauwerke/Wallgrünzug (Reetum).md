@@ -25,3 +25,4 @@ Anlage: nach Schleifung der Wallbefestigung, 19. Jahrhundert · Stil: Grünanlag
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-34 · Wallgrünzug · B]]
+- [[Stadtbuch_Reetum#Ränder]]

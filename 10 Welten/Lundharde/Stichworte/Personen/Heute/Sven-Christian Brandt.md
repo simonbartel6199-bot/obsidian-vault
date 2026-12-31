@@ -29,4 +29,4 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Feuerwehrbuch_Reetum#Führungsdienste]]
-- [[Stadtbuch_Reetum#Feuerwehr]]
+- [[Stadtbuch_Reetum#Die Wehr]]

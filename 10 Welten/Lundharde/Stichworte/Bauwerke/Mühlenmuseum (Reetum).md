@@ -27,3 +27,4 @@ Baujahr: Wirtschaftsgebäude der Mühle, 19. Jahrhundert · Stil: schlichter Bac
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-23 · Mühlenmuseum · B]]
+- [[Stadtbuch_Reetum#Was dort steht]]

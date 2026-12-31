@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Böttcherstraße — hier steht die Nikolaikirche
+Böttcherstraße — Nebenstraße in der Mitte, an der Nikolaikirche, benannt nach den Böttchern
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Böttcherstraße — hier steht die Nikolaikirche
 - [[Kaiviertel]] · [[Reetum]] · [[Handwerkskammer Lundharde (Reetum)]] · [[Nikolaikirche (Reetum)]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Kaiviertels]]
+- [[Stadtbuch_Reetum#7 · Kaiviertel]]

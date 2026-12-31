@@ -15,11 +15,12 @@ tags: [lundharde, stichwort, ereignis, entwurf]
 1252 · Stadtrecht Reetum
 
 ## Stichworte
-- Nicht die Größe des Ortes gibt den Ausschlag, sondern die Lage: Wer den Ausfluss der Bardau hält, hält den Zugang vom Lundsee zur Ostsee
+- Den Ausschlag gab die Lage: Wer den Ausfluss der Bardau hält, hält den Zugang vom Lundsee zur Ostsee
+- Was das bedeutet: Die Hafenstraße liegt bis heute auf der Grundlinie dieses Kais
 
 ## Verbunden mit
-- [[Reetum]] · [[Lundsee]]
+- [[Reetum]] · [[Lundsee]] · [[Hafenstraße]]
 
 ## Fundstellen
 - [[Zahlenregister_der_Lundharde#7 · Historische Eckdaten]]
-- [[Stadtbuch_Reetum#Stadtrecht 1252]]
+- [[Stadtbuch_Reetum#1252 — Das Stadtrecht]]

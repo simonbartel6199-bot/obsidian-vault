@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hühnergasse — am Hühnerhof
+Hühnergasse — Gasse in der Südhälfte, die nördlichste, benannt nach dem Hühnerhof
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Hühnergasse — am Hühnerhof
 - [[Mühlenviertel]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Mühlenviertels]]
+- [[Stadtbuch_Reetum#9 · Mühlenviertel]]
