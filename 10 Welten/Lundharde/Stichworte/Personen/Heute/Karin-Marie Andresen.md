@@ -18,10 +18,10 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-31 Jahre · erw. Kern · Feuerwehr Sandhörn
+31 Jahre · erw. Kern, Jugendwart · Feuerwehr Sandhörn
 
 ## Stichworte
-- Karin-Marie Andresen (31) — Erzieherin, bringt jedes Jahr eine Klasse zum Gerätehaus
+- Karin-Marie Andresen (31) — Erzieherin und Jugendwartin, bringt jedes Jahr eine Klasse zum Gerätehaus
 
 ## Verbunden mit
 - [[Feuerwehr Sandhörn]]

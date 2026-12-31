@@ -18,10 +18,10 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · erw. Kern · Feuerwehr Osterlund
+41 Jahre · erw. Kern, Jugendwart · Feuerwehr Osterlund
 
 ## Stichworte
-- Christa-Sophie Ewers (41) — Dorfschule, unterrichtet die Kleinsten
+- Christa-Sophie Ewers (41) — Dorfschule, unterrichtet die Kleinsten, Jugendwartin
 
 ## Verbunden mit
 - [[Feuerwehr Osterlund]]

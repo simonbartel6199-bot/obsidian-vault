@@ -14,7 +14,7 @@ Die Porträts aller Feuerwehrleute der Dörfer stehen im [[Personenband_Kreisweh
 | Feld | |
 |---|---|
 | **Träger** | der Landkreis Lundharde |
-| **Finanzierung** | *(offen)* |
+| **Finanzierung** | aus dem Kreishaushalt, der CBRN-Erkundungswagen vom Bund |
 | **Zuständigkeitsgebiet** | jede Wehr ihr Ort, dazu überörtliche Hilfe im ganzen Kreis |
 | **Standorte** | Frederikskoog, Langby, Sandhörn, Bakendorp, Holtum, Osterlund |
 | **Personalstärke** | 179 Aktive, alle ehrenamtlich, dazu 71 Kinder und Jugendliche |
@@ -23,6 +23,14 @@ Die Porträts aller Feuerwehrleute der Dörfer stehen im [[Personenband_Kreisweh
 | **Funkkennungen** | 3 bis 8, der Kreis die 0 |
 
 **Detlev Sierk (57), Kreisbrandmeister** — ist hauptamtlich beim Kreis und kommt aus der Reetumer Wehr. Er führt die Aufsicht über alle acht Ortswehren, vertritt den Kreis bei überörtlichen Lagen und plant die Beschaffung. Mehr über ihn und sein Faxgerät steht im [[Kreisbuch_der_Lundharde|Kreisbuch]].
+
+### Wer bezahlt
+
+**Der Kreis** bezahlt Fahrzeuge, Gerät, Schutzausrüstung, Lehrgänge und die Gerätehäuser der sechs Dörfer aus dem Kreishaushalt. Große Anschaffungen beschließt der Kreistag, über alles andere entscheidet Detlev Sierk.
+
+**Der Bund** bezahlt den CBRN-Erkundungswagen in Osterlund, weil er zum Zivilschutz gehört.
+
+**Die Feuerwehrvereine** bezahlen Feste, Jugendfahrten und Kleinigkeiten. Holtum und Osterlund haben keinen Verein, dort legen die Leute zusammen.
 
 ### Wer beschafft
 
@@ -74,13 +82,15 @@ Die Besatzung in den Fahrzeugtabellen ist die Zahl der Plätze, nicht die Einsat
 
 | Rolle | Wer | Vertretung |
 |---|---|---|
-| **Kreisbrandmeister** | Detlev Sierk | *(offen)* |
+| **Kreisbrandmeister** | Detlev Sierk | im Einsatz Gerhard Fahr, danach Carsten Kaltenbach |
 | **Frederikskoog** | Sander Dijkstra | Femke Mulder |
 | **Langby** | Uwe-Heinz Rathje | Sandra Delfs |
 | **Sandhörn** | Thöre Eggersen | Marie-Sophie Hinrichsen |
 | **Bakendorp** | Ede Sievertsen | Carina Rickert |
 | **Holtum** | Ihno Fedders | Rembert Ahsbahs |
 | **Osterlund** | Ulfert Grotkopp | Janina Schnoor |
+
+Fällt Detlev Sierk im Einsatz aus, übernimmt Gerhard Fahr. Leitstelle und Lagezentrum liegen in seiner Wache. Ist er selbst gebunden, übernimmt Carsten Kaltenbach. Im Büro vertritt Sierk niemand: Anträge und Beschaffungen bleiben liegen, bis er wieder da ist.
 
 ### Integrierte Leitstelle
 
@@ -421,11 +431,11 @@ Alle Aktiven der Dorfwehren sind ehrenamtlich. 97 von ihnen sind benannt, ihre P
 | Wehr | Wehrführung | Stellvertretung | Gerätewart | Jugendwart |
 |---|---|---|---|---|
 | **Frederikskoog** | Sander Dijkstra | Femke Mulder | Klaas Hoekstra | Karsten-Uwe Jansen |
-| **Langby** | Uwe-Heinz Rathje | Sandra Delfs | Harro Iwersen | *(offen)* |
-| **Sandhörn** | Thöre Eggersen | Marie-Sophie Hinrichsen | Tomke Nielsen | *(offen)* |
-| **Bakendorp** | Ede Sievertsen | Carina Rickert | Georg Ipsen | *(offen)* |
-| **Holtum** | Ihno Fedders | Rembert Ahsbahs | Dirk Brodthagen | *(offen)* |
-| **Osterlund** | Ulfert Grotkopp | Janina Schnoor | Wiebke Tewes | *(offen)* |
+| **Langby** | Uwe-Heinz Rathje | Sandra Delfs | Harro Iwersen | Tanja Lohse |
+| **Sandhörn** | Thöre Eggersen | Marie-Sophie Hinrichsen | Tomke Nielsen | Karin-Marie Andresen |
+| **Bakendorp** | Ede Sievertsen | Carina Rickert | Georg Ipsen | Sebastian Gronau |
+| **Holtum** | Ihno Fedders | Rembert Ahsbahs | Dirk Brodthagen | Kevin Bendixen |
+| **Osterlund** | Ulfert Grotkopp | Janina Schnoor | Wiebke Tewes | Christa-Sophie Ewers |
 
 ### Wer tagsüber fehlt
 
@@ -445,7 +455,17 @@ Marc Ehlers aus Osterlund ist umgekehrt nur tagsüber da, nachts rückt er vom H
 
 Die Lehrgänge und ihre Dauer nach FwDV 2 stehen im [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden]], Kapitel 1. Einem Sonderzug ist nur zugeordnet, bei wem der Beruf es hergibt. **AGT** steht für Atemschutzgeräteträger.
 
-*(offen)*: Wo die Dörfer ausbilden und wer das macht.
+### Wo ausgebildet wird
+
+| Lehrgang | Ort |
+|---|---|
+| **Truppmann Teil 2** | im Übungsdienst der eigenen Wehr |
+| **Alles, was nicht an die Landesfeuerwehrschule muss** | Feuerwache Reetum oder Feuerwache Nesborg |
+| **Alles, was dorthin muss** | Landesfeuerwehrschule, außerhalb des Kreises |
+
+Welche der beiden Wachen es ist, richtet sich nach dem Weg. Frederikskoog, Langby, Bakendorp und Holtum fahren nach Reetum, Osterlund und Sandhörn nach Nesborg. Für Sandhörn wäre Reetum zwar kürzer, aber nur, solange die Autofähre fährt.
+
+Truppmann Teil 1, Truppführer, Sprechfunk, Atemschutz und Maschinist lernt man also im Kreis, für die Führungslehrgänge ab dem Gruppenführer fährt man zur Landesfeuerwehrschule. Die Lehrgänge bezahlt der Kreis.
 
 ### Qualifikationen in Frederikskoog
 
@@ -482,7 +502,7 @@ Die Lehrgänge und ihre Dauer nach FwDV 2 stehen im [[Feuerwehrleitfaden_der_Lun
 | Rainer Voigt (44) | | Truppführer | ja | ja | | TH-Zug |
 | Marga Rine (36) | | Truppführer | ja | — | | |
 | Habbo Eggers (58) | | Truppführer | — | ja | | Wasserrettungszug |
-| Tanja Lohse (27) | | Truppführer | ja | — | | |
+| Tanja Lohse (27) | Jugendwart | Truppführer | ja | — | | |
 | Wiard Bruhn (49) | | Truppführer | ja | ja | | TH-Zug |
 | Hilke Wriedt (41) | | Truppführer | ja | ja | | |
 | Fabian Jarchow (33) | | Truppführer | ja | — | | |
@@ -508,7 +528,7 @@ Die Lehrgänge und ihre Dauer nach FwDV 2 stehen im [[Feuerwehrleitfaden_der_Lun
 | Lennart Seifert (27) | | Gruppenführer/Zugführer | ja | ja | hauptamtlich in Nesborg | Fachzug THL (zweiter Zugführer) |
 | Hanne-Marie Petersen-Cordes (39) | erw. Kern | Truppführer | ja | — | | |
 | Karsten-Otto Fock (52) | erw. Kern | Truppführer | ja | — | | Wasserrettungszug |
-| Karin-Marie Andresen (31) | erw. Kern | Truppführer | ja | — | | |
+| Karin-Marie Andresen (31) | erw. Kern, Jugendwart | Truppführer | ja | — | | |
 | Sven-Jürgen Matzen (46) | erw. Kern | Truppführer | ja | — | | Gefahrstoffzug |
 | Renate Hoyer (58) | erw. Kern | Truppführer | — | — | | |
 | Klaus Duncker (35) | erw. Kern | Truppführer | ja | — | | TH-Zug |
@@ -524,7 +544,7 @@ Die Lehrgänge und ihre Dauer nach FwDV 2 stehen im [[Feuerwehrleitfaden_der_Lun
 | Beate Lembke (43) | | Truppführer | ja | — | | |
 | Albert Tross (29) | | Truppführer | ja | — | | Wasserrettungszug |
 | Monika Fock (51) | | Truppführer | ja | — | | |
-| Sebastian Gronau (35) | | Truppführer | ja | — | | |
+| Sebastian Gronau (35) | Jugendwart | Truppführer | ja | — | | |
 | Verena Dallmann (40) | | Truppführer | ja | — | | |
 | Hartmut Cordts (59) | | Truppführer | — | ja | | Wasserrettungszug |
 | Kirsten-Christa Petersen-Ahlfsen (44) | erw. Kern | Truppführer | ja | — | | |
@@ -546,7 +566,7 @@ Die Lehrgänge und ihre Dauer nach FwDV 2 stehen im [[Feuerwehrleitfaden_der_Lun
 | Maike Gerdes (34) | | Truppführer | ja | ja | | Waldbrandzug |
 | Sibbert Dethlefs (63) | | Truppführer | — | ja | | |
 | Jutta Lohmann (46) | | Truppführer | ja | ja | | |
-| Kevin Bendixen (28) | | Truppmann 2 | ja | — | | |
+| Kevin Bendixen (28) | Jugendwart | Truppmann 2 | ja | — | | |
 | Rudolf Steen (66) | | Truppführer | — | ja | | Waldbrandzug |
 | Lisa-Elke Petersen-Asmussen (46) | erw. Kern | Truppführer | ja | — | | |
 | Karsten Ohl (39) | erw. Kern | Truppführer | ja | — | | TH-Zug |
@@ -569,7 +589,7 @@ Die Lehrgänge und ihre Dauer nach FwDV 2 stehen im [[Feuerwehrleitfaden_der_Lun
 | Wendel Harms (49) | erw. Kern | Truppführer | ja | ja | | |
 | Hanne-Kathrin Sievers (36) | erw. Kern | Truppführer | ja | — | | |
 | Jan-Hauke Timmen (24) | erw. Kern | Truppmann 2 | ja | — | | |
-| Christa-Sophie Ewers (41) | erw. Kern | Truppführer | ja | — | | |
+| Christa-Sophie Ewers (41) | erw. Kern, Jugendwart | Truppführer | ja | — | | |
 | Kord Meins (52) | erw. Kern | Truppführer | ja | ja | | TH-Zug |
 | Britta-Lene Hachmann (33) | erw. Kern | Truppführer | ja | — | | |
 | Onno Deters (58) | erw. Kern | Truppführer | — | — | | |
@@ -580,7 +600,16 @@ Die Lehrgänge und ihre Dauer nach FwDV 2 stehen im [[Feuerwehrleitfaden_der_Lun
 
 Jede der sechs Wehren hat eine Jugendfeuerwehr, zusammen sind es 71 Kinder und Jugendliche. Die Jugendfeuerwehren des Kreises treffen sich beim Kreiswettbewerb. In Holtum gehört jeder zur Wehr, ohne einzutreten.
 
-*(offen)*: Alter, Treffen und Betreuung außerhalb von Frederikskoog.
+| Wehr | Kinder und Jugendliche | Treffen, jeweils 17:00 bis 18:30 Uhr | Jugendwart |
+|---|---|---|---|
+| **Frederikskoog** | 18 | jeden Donnerstag | Karsten-Uwe Jansen |
+| **Langby** | 14 | jeden Mittwoch | Tanja Lohse |
+| **Sandhörn** | 11 | jeden Dienstag | Karin-Marie Andresen |
+| **Bakendorp** | 9 | Montag in geraden Kalenderwochen | Sebastian Gronau |
+| **Holtum** | 11 | Mittwoch in ungeraden Kalenderwochen | Kevin Bendixen |
+| **Osterlund** | 8 | Mittwoch in geraden Kalenderwochen | Christa-Sophie Ewers |
+
+Mitmachen kann, wer zwischen 10 und 17 Jahre alt ist. Mit 18 wechseln die Jugendlichen zu den Aktiven. Die Treffen sind am Gerätehaus, direkt vor dem Übungsdienst der Erwachsenen.
 
 ---
 

@@ -82,7 +82,7 @@ Der harte Kern ist immer da, der erweiterte Kern kommt, wenn Zeit ist. Führung 
 
 **Habbo Eggers (58), Fährmann im Ruhestand. Seit 2011 dabei, 15 Jahre, Colsman AL·EX 015.** Klein, breit, weißer Schnurrbart, ein Ohr taub. Verwitwet. Fuhr vierzig Jahre auf dem See, ist seit drei Jahren zu Hause — **und deshalb immer da.**
 
-**Tanja Lohse (27), Gärtnerin. Seit 2021 dabei, 5 Jahre, Colsman AL·EX 015.** Groß, sehnig, blondes Haar unter einem Tuch, sonnenverbrannte Unterarme. Ledig. Betreut die Gärten im Außendorf.
+**Tanja Lohse (27), Gärtnerin. Seit 2021 dabei, 5 Jahre, Colsman AL·EX 015.** Groß, sehnig, blondes Haar unter einem Tuch, sonnenverbrannte Unterarme. Ledig. Betreut die Gärten im Außendorf und ist Jugendwartin.
 
 **Wiard Bruhn (49), Kfz-Meister. Seit 2009 dabei, 17 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Gedrungen, kahl, Brille mit dickem Rahmen. Verheiratet, drei Kinder. Eigene Werkstatt am Ortsrand — **er repariert alles, was der V-LKW an Anbauten hat.**
 
@@ -130,7 +130,7 @@ Der harte Kern ist immer da, der erweiterte Kern kommt, wenn Zeit ist. Führung 
 
 - Hanne-Marie Petersen-Cordes (39) — Fischverarbeitung im Hafenviertel, spült Netze im Schlaf sauber
 - Karsten-Otto Fock (52) — Bootsbauer, flickt auch fremde Kähne
-- Karin-Marie Andresen (31) — Erzieherin, bringt jedes Jahr eine Klasse zum Gerätehaus
+- Karin-Marie Andresen (31) — Erzieherin und Jugendwartin, bringt jedes Jahr eine Klasse zum Gerätehaus
 - Sven-Jürgen Matzen (46) — Deichvogt, kennt jede schwache Stelle
 - Renate Hoyer (58) — Rentnerin, war Krankenschwester, macht Erste-Hilfe-Kurse
 - Klaus Duncker (35) — Zimmermann, baut jedes Jahr die Standbühne fürs Dorffest
@@ -157,7 +157,7 @@ Der harte Kern ist immer da, der erweiterte Kern kommt, wenn Zeit ist. Führung 
 
 **Monika Fock (51), Kaufmannsladen. Seit 2008 dabei, 18 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Klein, rund, silberne Kurzhaarfrisur. Geschieden. **Ihr Laden liegt gegenüber dem Feuerwehrhaus.**
 
-**Sebastian Gronau (35), Strandverwaltung. Seit 2017 dabei, 9 Jahre, Colsman AL·EX 015.** Hochgewachsen, tätowierte Unterarme, dunkler Zopf. Ledig. Im Sommer draußen, im Winter im Bauhof.
+**Sebastian Gronau (35), Strandverwaltung. Seit 2017 dabei, 9 Jahre, Colsman AL·EX 015.** Hochgewachsen, tätowierte Unterarme, dunkler Zopf. Ledig. Im Sommer draußen, im Winter im Bauhof. Jugendwart.
 
 **Verena Dallmann (40), Apothekenfiliale. Seit 2015 dabei, 11 Jahre, Colsman AL·EX 015.** Mittelgroß, Brille, brünett. Verheiratet, zwei Kinder. **Die Einzige mit medizinischer Ausbildung neben der Ärztin.**
 
@@ -196,7 +196,7 @@ Der harte Kern ist immer da, der erweiterte Kern kommt, wenn Zeit ist. Führung 
 
 **Jutta Lohmann (46), kleiner Hof. Seit 2012 dabei, 14 Jahre, Colsman AL·EX 015.** Mittelgroß, sehnig, langer grauer Zopf. Verheiratet, drei Kinder. Weidevieh auf einer Lichtung im Süden.
 
-**Kevin Bendixen (28), Homeoffice. Seit 2022 dabei, 4 Jahre, Colsman AL·EX 015.** Schlank, blass, Brille, dunkle Locken. Ledig. Softwaretester — **jüngster im harten Kern und tagsüber immer verfügbar.**
+**Kevin Bendixen (28), Homeoffice. Seit 2022 dabei, 4 Jahre, Colsman AL·EX 015.** Schlank, blass, Brille, dunkle Locken. Ledig. Softwaretester — **jüngster im harten Kern und tagsüber immer verfügbar.** Jugendwart.
 
 **Rudolf Steen (66), Ruheständler. Seit 1998 dabei, 28 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Klein, drahtig, kahl. Verwitwet. War Waldarbeiter, seit fünf Jahren zu Hause und im Sommer trotzdem täglich im Bestand unterwegs.
 
@@ -237,7 +237,7 @@ Der harte Kern ist immer da, der erweiterte Kern kommt, wenn Zeit ist. Führung 
 - Wendel Harms (49) — Hof im Ring, hält Milchvieh
 - Hanne-Kathrin Sievers (36) — Käserei, verkauft ab Hof
 - Jan-Hauke Timmen (24) — Neffe von Andreas Timmen, hilft auf dem Hof mit
-- Christa-Sophie Ewers (41) — Dorfschule, unterrichtet die Kleinsten
+- Christa-Sophie Ewers (41) — Dorfschule, unterrichtet die Kleinsten, Jugendwartin
 - Kord Meins (52) — Bruder von Volker Meins, arbeitet mit ihm in der Schmiede
 - Britta-Lene Hachmann (33) — Hofnachfolgerin, hält Bienenvölker
 - Onno Deters (58) — Ruheständler, war Melker, kennt jede Kuh im Ring beim Namen
