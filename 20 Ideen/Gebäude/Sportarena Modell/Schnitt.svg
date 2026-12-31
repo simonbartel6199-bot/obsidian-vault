@@ -31,7 +31,7 @@
 <circle cx="-31.40" cy="-12.74" r=".17" fill="#14506b"/>
 <polyline points="-31.70,-11.44 -44.00,-11.44" fill="none" stroke="#5b6066" stroke-width="0.4"/>
 <polyline points="-34.10,-13.75 -34.10,-14.10 -34.90,-14.10 -34.90,-14.66 -35.70,-14.66 -35.70,-15.22 -36.50,-15.22 -36.50,-15.78 -37.30,-15.78 -37.30,-16.34 -38.10,-16.34 -38.10,-16.90 -38.90,-16.90 -38.90,-16.50" fill="#8b9299" stroke="#333" stroke-width="0.12"/>
-<rect x="-34.25" y="-14.28" width=".3" height="0.9" fill="#e0338a"/>
+<rect x="-34.25" y="-14.62" width=".3" height="0.9" fill="#e0338a"/>
 <circle cx="-34.60" cy="-15.20" r=".17" fill="#14506b"/>
 <circle cx="-35.40" cy="-15.76" r=".17" fill="#14506b"/>
 <circle cx="-36.20" cy="-16.32" r=".17" fill="#14506b"/>
@@ -68,7 +68,7 @@
 <circle cx="31.40" cy="-12.74" r=".17" fill="#14506b"/>
 <polyline points="31.70,-11.44 44.00,-11.44" fill="none" stroke="#5b6066" stroke-width="0.4"/>
 <polyline points="34.10,-13.75 34.10,-14.10 34.90,-14.10 34.90,-14.66 35.70,-14.66 35.70,-15.22 36.50,-15.22 36.50,-15.78 37.30,-15.78 37.30,-16.34 38.10,-16.34 38.10,-16.90 38.90,-16.90 38.90,-16.50" fill="#8b9299" stroke="#333" stroke-width="0.12"/>
-<rect x="33.95" y="-14.28" width=".3" height="0.9" fill="#e0338a"/>
+<rect x="33.95" y="-14.62" width=".3" height="0.9" fill="#e0338a"/>
 <circle cx="34.60" cy="-15.20" r=".17" fill="#14506b"/>
 <circle cx="35.40" cy="-15.76" r=".17" fill="#14506b"/>
 <circle cx="36.20" cy="-16.32" r=".17" fill="#14506b"/>
@@ -89,19 +89,26 @@
 <polyline points="16.00,-24.24 16.00,-31.29" fill="none" stroke="#777" stroke-width="0.12"/>
 <polyline points="24.00,-24.63 24.00,-30.12" fill="none" stroke="#777" stroke-width="0.12"/>
 <polyline points="32.00,-25.25 32.00,-28.24" fill="none" stroke="#777" stroke-width="0.12"/>
-<polyline points="-33.00,-22.80 33.00,-22.80" fill="none" stroke="#e0338a" stroke-width="0.25"/>
+<polyline points="-38.90,-22.80 38.90,-22.80" fill="none" stroke="#e0338a" stroke-width="0.25"/>
+<polyline points="-38.90,-23.70 38.90,-23.70" fill="none" stroke="#777" stroke-width="0.12"/>
+<rect x="-29.90" y="-8.30" width="2.90" height="2.3" fill="#d9702b"/>
+<rect x="-37.30" y="-13.94" width="3.18" height="2.3" fill="#d9702b"/>
+<rect x="-40.90" y="-19.20" width="1.90" height="2.3" fill="#d9702b"/>
+<rect x="27.00" y="-8.30" width="2.90" height="2.3" fill="#d9702b"/>
+<rect x="34.12" y="-13.94" width="3.18" height="2.3" fill="#d9702b"/>
+<rect x="39.00" y="-19.20" width="1.90" height="2.3" fill="#d9702b"/>
 <polyline points="-5.00,-10.50 -5.00,-19.50 5.00,-19.50 5.00,-10.50 -5.00,-10.50" fill="#e0338a" stroke="#222" stroke-width="0.12"/>
 <polyline points="52.50,-6.00 52.50,-23.50 44.00,-24.10" fill="none" stroke="#2f7fa8" stroke-width="0.35"/>
 <polyline points="52.80,-10.00 52.80,-23.50" fill="none" stroke="#e0338a" stroke-width="0.3"/>
-<polyline points="-15.00,0.00 15.00,0.00" fill="none" stroke="#2f7fa8" stroke-width="0.5"/>
+<polyline points="-15.00,-0.36 15.00,-0.36" fill="none" stroke="#2f7fa8" stroke-width="0.5"/>
 <text x="0" y="-14.6" font-size="1.4" text-anchor="middle" fill="#fff">Videowürfel</text>
 <text x="0" y="-33.0" font-size="1.4" text-anchor="middle" fill="#222">Seildach mit Folienkissen</text>
-<text x="0" y="-1.0" font-size="1.3" text-anchor="middle" fill="#222">Spielfläche, 6 m unter der Straße</text>
-<text x="40.9" y="-6.8" font-size="1.3" text-anchor="middle" fill="#222">Umlauf 1</text>
+<text x="0" y="-1.4" font-size="1.3" text-anchor="middle" fill="#222">LED-Boden, 6 m unter der Straße</text>
+<text x="40.9" y="-6.8" font-size="1.15" text-anchor="middle" fill="#222">Umlauf 1</text>
 <text x="-21.1" y="-7.0" font-size="1.3" text-anchor="middle" fill="#222">Rang 1</text>
-<text x="40.9" y="-12.440000000000001" font-size="1.3" text-anchor="middle" fill="#222">Umlauf 2</text>
+<text x="40.9" y="-12.440000000000001" font-size="1.15" text-anchor="middle" fill="#222">Umlauf 2</text>
 <text x="-30.3" y="-13.2" font-size="1.3" text-anchor="middle" fill="#222">Rang 2</text>
-<text x="40.9" y="-17.7" font-size="1.3" text-anchor="middle" fill="#222">Umlauf 3</text>
+<text x="40.9" y="-19.9" font-size="1.15" text-anchor="middle" fill="#222">Umlauf 3</text>
 <text x="-36.7" y="-18.9" font-size="1.3" text-anchor="middle" fill="#222">Rang 3</text>
 <text x="53.5" y="-15.5" font-size="1.3" text-anchor="start" fill="#222">Glasfront</text>
 <text x="53.5" y="-13.7" font-size="1.3" text-anchor="start" fill="#222">mit LEDs</text>

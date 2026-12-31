@@ -18,8 +18,10 @@ tags: [idee]
 
 „Das Dach soll ähnlich des Allegiant Stadiums in las Vegas sein. In den Fenstern zur Straße sollen auch LEDs sein, so dass man da das Spiel oder Werbung oder alles mögliche drauf abspielen kann“ (Simon, 31.12.2026)
 
+„Wir machen das Eis über das LED. Zwischen Umlauf und Tribüne kommt eine Wand und diese Wand aneinander gereiht und nur von den Türen zur Tribüne getrennt die Imbissbuden, von Handball und Eishockey auf jeder Ebene ein Fanshop. Und wir nehmen jede zweite Treppe weg und nur noch an Türen ist eine Treppe. Außen ist richtig gut. Dass kann so bleiben. Dass Dach muss etwas durchsichtiger werden. Die Verstrebungen unter dem Dach nach der detroiter Arena wird so gebaut, dass sie parallel zu den Grenzen der ETFE Kissen verlaufen und man sie von oben nicht sieht wenn man genau drauf guckt.“ (Simon, 31.12.2026)
+
 ## Stand
-Fest ist, was oben in Simons Worten steht. Alle Maße, Farben und Einzelheiten darunter sind ein Vorschlag von Claude *(Entwurf)*.
+Fest ist, was oben in Simons Worten steht. Das Äußere hat Simon angenommen (31.12.2026). Alle Maße, Farben und Einzelheiten darunter sind ein Vorschlag von Claude *(Entwurf)*.
 
 3D-Ansicht: [Sportarena in 3D](https://claude.ai/artifact/G1v2vdyDEKiN3K5WpC5MPF) (privat, nur mit Simons Konto). Dort wechselt man Belegung, Blickpunkt, Programm der Fenster und Tageszeit, nimmt das Dach ab und schneidet das Gebäude auf.
 
@@ -30,10 +32,10 @@ Fest ist, was oben in Simons Worten steht. Alle Maße, Farben und Einzelheiten d
 ## Plätze *(Entwurf)*
 | Belegung | Plätze | Hinweis |
 |---|---|---|
-| Handball | 10.526 | davon 584 auf ausfahrbaren Tribünen nah am Feld |
-| Eishockey | 9.942 | |
-| Kleinfeldfußball | 9.942 | |
-| Konzert | 8.206 | 6.266 Sitze und 1.940 Stehplätze; hinter der Bühne bleibt frei |
+| Handball | 11.036 | davon 584 auf ausfahrbaren Tribünen nah am Feld |
+| Eishockey | 10.452 | |
+| Kleinfeldfußball | 10.452 | |
+| Konzert | 8.562 | 6.622 Sitze und 1.940 Stehplätze; hinter der Bühne bleibt frei |
 
 In jeder Zahl stecken 100 Rollstuhlplätze. Sie liegen in der obersten Reihe von Rang 1 und sind von Umlauf 1 ohne Stufen erreichbar.
 
@@ -51,9 +53,9 @@ In jeder Zahl stecken 100 Rollstuhlplätze. Sie liegen in der obersten Reihe von
 ## Ränge und Umläufe *(Entwurf)*
 | Rang | Reihen | Sitze | Neigung | Sichtlinie (C-Wert) |
 |---|---|---|---|---|
-| Rang 1 | 13 | 3.818 | 29° | 97 bis 116 mm |
-| Rang 2 | 7 | 2.936 | 34° | 69 bis 85 mm |
-| Rang 3 | 6 | 3.088 | 35° | 60 bis 68 mm |
+| Rang 1 | 13 | 4.076 | 29° | 97 bis 116 mm |
+| Rang 2 | 7 | 3.068 | 34° | 69 bis 85 mm |
+| Rang 3 | 6 | 3.208 | 35° | 60 bis 68 mm |
 
 Der C-Wert sagt, wie weit man über den Kopf des Vordermanns hinwegsieht. 60 mm gelten als Minimum, 90 mm als gut. Rang 3 liegt also gerade an der Grenze.
 
@@ -65,14 +67,18 @@ Rang 2 beginnt 9,6 m und Rang 3 17,6 m hinter der ersten Reihe. An jeder Balustr
 | Umlauf 2 | 5,6 m | hinter Rang 2, vorn offen zum Foyer |
 | Umlauf 3 | 10,9 m | hinter Rang 3, vorn offen zum Foyer |
 
-Die Türen nach draußen sind zusammen 91 m breit. Nach der Bemessung der bayerischen Versammlungsstättenverordnung (1,20 m je 200 Personen) wären rund 64 m nötig. Treppenhäuser und Rettungswege im Inneren sind noch nicht geplant.
+**Treppen.** Jeder Rang hat 14 Treppen, je eine an einer Tür. Vorher waren es 28. Die übrigen sind dafür 1,90 statt 1,20 m breit, damit sie die Menge fassen.
+
+**Wand mit Buden.** Auf jedem Umlauf steht zwischen Gang und Rang eine Wand. An ihr reihen sich 52 Imbissbuden ohne Lücke aneinander, unterbrochen nur von den 14 Türen. Vorn in der Mitte liegen auf jeder Ebene links und rechts der Tür zu Block 2 der Fanshop Handball und der Fanshop Eishockey. Toiletten stehen als Inseln auf Umlauf 1 und 2; Umlauf 3 ist dafür zu schmal.
+
+Die Türen nach draußen sind zusammen 91 m breit. Nach der Bemessung der bayerischen Versammlungsstättenverordnung (1,20 m je 200 Personen) wären rund 67 m nötig. Treppenhäuser und Rettungswege im Inneren sind noch nicht geplant.
 
 ## Dach und Licht *(Entwurf)*
 Beide Vorbilder sind kombiniert: Außen und in der Konstruktion gilt das Allegiant Stadium, für das Licht im Innenraum die Little Caesars Arena.
 
-- **Dach:** ein schwarzer, nach außen geneigter Ring. Darin spannt ein Seilnetz in Form einer Linse, oben mit durchscheinenden Folienkissen. Abends leuchtet das Dach in der Farbe der Veranstaltung. Eine LED-Linie läuft um den Ring.
-- **Lichtdecke:** 16,8 m über der Straße hängt unter dem Seilnetz ein Raster aus einzeln steuerbaren LED-Leuchten im Schachbrett.
-- **Flutlicht:** an zwei Stegen über den Längsseiten, dazu ein Traversenring um den Videowürfel.
+- **Dach:** ein schwarzer, nach außen geneigter Ring. Darin spannt ein Seilnetz in Form einer Linse, oben mit klar durchsichtigen Folienkissen von 8 × 8 m. Abends leuchtet das Dach in der Farbe der Veranstaltung. Eine LED-Linie läuft um den Ring.
+- **Lichtträger:** Das Fachwerk nach dem Vorbild Detroit hängt 16,8 m über der Straße und trägt einzeln steuerbare LED-Leisten. Alle Träger laufen genau unter den Rändern der Folienkissen. Von genau oben verschwinden sie unter den 60 cm breiten Klemmleisten. Dasselbe gilt für Seile, Luftstützen, Flutlicht und die Aufhängung des Würfels.
+- **Flutlicht:** unter den Trägern über den Längsseiten, dazu ein Rahmen um den Videowürfel.
 
 ## Glasfront *(Entwurf)*
 - **Streben:** schräg wie Strahlen gestellt, auf Straßenhöhe alle 3,2 m, jede mit LED-Streifen.
@@ -85,18 +91,21 @@ Beide Vorbilder sind kombiniert: Außen und in der Konstruktion gilt das Allegia
 ## Spielflächen *(Entwurf)*
 | Belegung | Fläche | Boden |
 |---|---|---|
-| Eishockey | 60 × 30 m | Eis |
-| Handball | Feld 40 × 20 m | LED-Boden 46 × 24 m, 368 Platten |
-| Kleinfeldfußball | Feld 46 × 28 m | LED-Boden 50 × 30 m, 500 Platten |
-| Konzert | Bühne 22 × 14 m mit LED-Boden | Abdeckung über dem Eis für das Publikum |
+| Eishockey | 60 × 30 m | 4 cm klares Eis über dem LED-Boden |
+| Handball | Feld 40 × 20 m | LED-Boden |
+| Kleinfeldfußball | Feld 46 × 28 m | LED-Boden |
+| Konzert | Bühne 22 × 14 m mit LED-Boden | Abdeckung über dem LED-Boden für das Publikum |
 
-Der einzige Hersteller ist ASB GlassFloor mit dem Boden LumiFlex. Die mobile Fassung besteht aus Platten von 2 × 1,5 m und ist 32 cm hoch.
+Der LED-Boden ist fest eingebaut und füllt die ganze Eisfläche, 1.738 m². Der einzige Hersteller ist ASB GlassFloor mit dem Boden LumiFlex, Platten von 2 × 1,5 m, 32 cm hoch. Beim Eishockey zeigt er Linien und Bilder durch das Eis hindurch.
 
 ## Grenzen
-- **Eishockey und LED-Boden gehen nicht zugleich.** Gespielt wird auf Eis. Bilder auf dem Eis gehen nur mit Projektoren unter dem Dach.
-- **Der Umbau dauert.** In Köln lag der mobile LED-Boden beim Lidl Final4 im April 2026 zwischen zwei Eishockeyspielen über dem Eis; der Aufbau dauerte einen Tag. Hockey am Freitag und Handball am Samstagmittag wird damit eng.
+- **Eis über LED** gibt es schon, aber kleiner und anders gebaut: In Jihlava (seit 2025) und in Guelph (seit September 2026) sind dünne LED-Folien als Werbeflächen in das Eis eingefroren. Eine ganze Eisfläche über einem begehbaren LED-Glasboden habe ich nirgends gefunden.
+- **Die Kühlung** ist der schwierige Punkt. Üblich liegen die Kühlrohre im Beton direkt unter dem Eis. Hier läge der LED-Boden dazwischen. Er müsste entweder selbst gekühlt werden oder eine dünne, durchsichtige Kühlschicht tragen, und Wasser darf nicht an die Elektronik kommen. Dafür bräuchte es eine Entwicklung mit dem Hersteller.
+- **Das Bild im Eis** wird blasser, denn der Puck braucht helles Eis und die Kufen machen es matt.
+- **Der Umbau** heißt jetzt Abtauen und neu Aufbauen des Eises. Das dürfte eher Tage als Stunden dauern (Schätzung). Wechselt der Spielplan oft, wäre eine Abdeckung über dem Eis mit mobilem LED-Boden schneller; so lief es im April 2026 in Köln.
+- **Lange Sitzreihen:** Zwischen zwei Treppen liegen jetzt bis zu 46 Sitze. In Hallen erlaubt die Versammlungsstättenverordnung 20, in Sportstadien 40. Bis zu 50 gehen in Versammlungsräumen nur, wenn es auf jeder Seite je vier Reihen eine Tür gibt. Für eine echte Genehmigung bräuchte es also mehr Treppen oder eine Ausnahme.
 - **Kleinfeldfußball** wird nach den Regeln des Verbands auf Kunstrasen gespielt. Auf dem LED-Boden ist es Hallenfußball. Kunstrasen darüber würde die LEDs verdecken.
-- **Das durchscheinende Dach** braucht für Konzerte am Tag eine Verdunkelung.
+- **Das durchsichtige Dach** braucht für Konzerte am Tag eine Verdunkelung.
 - **Lasten:** Ein Seilnetz trägt schwere Konzerttechnik und einen so großen Würfel weniger leicht als ein Dach aus Fachwerk. Das müsste ein Tragwerksplaner berechnen.
 - **Bewegte Werbung zur Straße** braucht eine Genehmigung, wegen Verkehr und Nachbarn.
 
@@ -106,10 +115,12 @@ Kein Kanon, nur zur Orientierung.
 | Thema | Vorbild | Quelle |
 |---|---|---|
 | Dach | Allegiant Stadium: Seilnetz als Linse mit 100 Seilen und 152 Stützen, 213 m Spannweite | [Freyssinet](https://www.freyssinet.com) |
-| Lichtdecke | Little Caesars Arena: 372 Felder mit rund 1.700 LED-Leisten auf rund 4.000 m² | [Live Design](https://www.livedesignonline.com/news/little-caesars-arena-elation-custom-light-ceiling) |
+| Lichtträger | Little Caesars Arena: 372 Felder mit rund 1.700 LED-Leisten auf rund 4.000 m² | [Live Design](https://www.livedesignonline.com/news/little-caesars-arena-elation-custom-light-ceiling) |
 | Videowürfel | Little Caesars Arena: 474 m² | [Daktronics](https://www.daktronics.com) |
 | LED-Boden | ASB LumiFlex, zugelassen für Handball, Basketball und Volleyball | [ASB](https://asbglassfloor.com/asb-lumiflex-2), [Production Partner](https://www.production-partner.de/story/led-trifft-sportboden-was-kann-ein-sporttauglicher-led-boden) |
 | Umbau über Eis | Lanxess Arena Köln, April 2026 | [ASB](https://asbglassfloor.com/professional-handball-debuts-on-mobile-full-surface-led-glass-floor-at-the-lidl-final4-2026) |
+| LED im Eis | Horácká Aréna in Jihlava, Sleeman Centre in Guelph | [AV Magazine](https://www.avinteractive.com/territories-news/europe/world-first-permanent-in-ice-led-display-comes-to-hockey-24-06-2025), [Athletica](https://www.athletica.com/liveled-in-ice-display) |
+| Sitzreihen und Treppen | § 10 VStättV Bayern | [Gesetzestext](https://www.gesetze-bayern.de/Content/Document/BayVStaettV-10) |
 | Kleinfeldfußball | Feld 46 × 28 m, 5 + 1 Spieler, Tore 4 × 2 m | [Regeln](https://www.kleinfeldfussball.com/regeln) |
 | Größe | SAP Garden in München, 11.500 Plätze | |
 
@@ -126,7 +137,7 @@ Alles liegt im Ordner `Sportarena Modell` neben dieser Notiz.
 
 **Ändern.** Maß im Block `MASSE` ändern, dann `python3 arena.py` ausführen. Das baut Modell, Pläne und `Sportarena_3D.html` neu.
 
-**Nachmessen.** `python3 arena.py --pruefen` rechnet Plätze, Sichtlinien, Neigung und Türbreiten nach.
+**Nachmessen.** `python3 arena.py --pruefen` rechnet Plätze, Sichtlinien, Neigung, Treppen- und Türbreiten nach und ob alle Dachträger unter den Kissenrändern liegen.
 
 ## Offene Fragen
 - Wie heißt die Arena, und in welcher Stadt oder Welt steht sie?
