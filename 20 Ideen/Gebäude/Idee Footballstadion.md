@@ -24,6 +24,8 @@ tags: [idee]
 
 „Ja. Genau in die Mitte des Logenbaus. Es soll die volle Höhe des Logenbaus ausfüllen und die Logen in zwei Hälften teilen. Die Kommentatoren wandern auf eine der beiden längsgeraden und nehmen da 4 vertikale Sitzreihen auf einem Fünftel der Seite ein, um den geraden Abschluss oben zu behalten“ (Simon, 31.12.2026, auf die Frage nach einem LED-Band für die Plätze unter der Videowand)
 
+„Wir machen den led Schirm bei den Logen jeweils bis zur nächsten Treppe auf der Tribüne breiter“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Mit 67.554 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau und Videowand. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
 
@@ -73,7 +75,7 @@ Der untere Umlauf liegt auf Höhe des Geländes. Zum mittleren sind es 16,7 m, z
 - **Breite:** Für die 32.488 Plätze über dem mittleren und oberen Umlauf sind nach deutscher Regel 65,0 m Treppenbreite nötig, nach US-Regel 66,0 m. Gebaut sind 86,4 m, Rolltreppen nicht mitgezählt.
 
 ## Logenbau *(Entwurf)*
-Vier Geschosse, 9 m tief, über den obersten Reihen hinter der Endzone. In der Mitte steht ein LED-Schirm, 32 m breit und mit 15,7 m so hoch wie der ganze Bau. Er teilt die Logen in zwei gleiche Hälften. Hinter ihm bleiben Räume ohne Fenster, zum Beispiel für Küchen und Lager; der Flur an der Rückseite verbindet beide Hälften.
+Vier Geschosse, 9 m tief, über den obersten Reihen hinter der Endzone. In der Mitte steht ein LED-Schirm, 58 m breit und mit 15,7 m so hoch wie der ganze Bau. Seine Kanten liegen auf beiden Seiten genau in der Flucht einer Treppe auf der Tribüne darunter. Er teilt die Logen in zwei gleiche Hälften. Hinter ihm bleiben Räume ohne Fenster, zum Beispiel für Küchen und Lager; der Flur an der Rückseite verbindet beide Hälften.
 
 | Geschoss | Räume neben dem Schirm |
 |---|---|
@@ -82,7 +84,7 @@ Vier Geschosse, 9 m tief, über den obersten Reihen hinter der Endzone. In der M
 | 3 | nur Logen |
 | 4 (oben) | Club, je zur Hälfte links und rechts, dazu Logen |
 
-Zusammen sind es 86 Logen, mit dem Club 1.524 Plätze. Sie zählen in den 67.554 nicht mit. Von allen Plätzen sieht man die Endlinie, in der zweiten Reihe oben nur knapp.
+Zusammen sind es 64 Logen, mit dem Club 1.164 Plätze. Sie zählen in den 67.554 nicht mit. Von allen Plätzen sieht man die Endlinie, in der zweiten Reihe oben nur knapp.
 
 ## Kommentatoren *(Entwurf)*
 Sie sitzen oben an einer Längsseite, genau an der Mittellinie. Der Riegel ersetzt dort die obersten vier Reihen (85 bis 88) auf 22 m, einem Fünftel der Länge der obersten Reihe. Oben schließt er genau mit dem Rand ab.
@@ -118,7 +120,7 @@ Sie sitzen oben an einer Längsseite, genau an der Mittellinie. Der Riegel erset
 - **Vordere Reihen:** Die erste Reihe liegt 0,9 m über dem Rasen. Wer vor der Bankzone sitzt, schaut teilweise gegen stehende Spieler. Höher ginge es nur mit steileren Reihen oder mehr Abstand.
 - **Regelbuch:** Fließtext und Plan der NFL nennen für die Sperrlinie an den Seiten verschiedene Maße (6 und 9 Fuß hinter dem weißen Rand). Mit 4,7 m reicht der Platz auch beim größeren Maß bis zur Linie, danach bleiben aber nur rund 10 cm.
 - **Kommentatoren:** Ihr Boden liegt gut 1 m tiefer als die Terrasse dahinter. Stufen und ein stufenloser Zugang in den Riegel fehlen noch.
-- **Fluchtwege des Logenbaus:** Die 5 Treppen reichen nur nach der US-Regel für Tribünen im Freien (nötig 3,4 m, gebaut 4,75 m). Für geschlossene Räume wären 12,7 m nötig.
+- **Fluchtwege des Logenbaus:** Die 5 Treppen reichen nur nach der US-Regel für Tribünen im Freien (nötig 2,6 m, gebaut 4,75 m). Für geschlossene Räume wären 9,9 m nötig.
 - **Noch nicht gebaut:** Mannschaftsbänke, Spielertunnel und Zufahrt aufs Feld, Fassade, Flutlicht, Umkleiden, Toiletten, Küchen und alle Räume unter den Rängen.
 - **Statik, Wind auf die Videowand, Laufwege und Grundwasser** sind nicht gerechnet.
 - **Farben:** Das Grün der Sitze ist ein Platzhalter.
