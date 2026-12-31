@@ -53,6 +53,7 @@ dokumentart: kanon
 | Jan G. Sund → Tammo Behrens | läuft jeden Morgen um sechs an seinem Fenster vorbei; nach ihm stellt Behrens die Uhren, nach dem Turm nicht |
 | Nele Vasseur → Annette Coates | bringt die Kita-Kinder einmal im Jahr an ihren Webstuhl |
 | Ylvie Delmas → Kalle Weir | lässt bei ihm ihr Rad reparieren und zahlt in Zimtschnecken |
+| Frédéric Bartel ↔ Kalle Weir | Weir hebt ihm Teile für die alten Räder auf, die er herrichtet und verschenkt |
 | Vanessa Bartel ↔ Frédéric Bartel | Ehepaar; ihre Dienste wechseln ständig, deshalb schreiben sie sich Zettel auf dem Küchentisch |
 
 ### 2.3 · Sveinssonstraße
@@ -130,6 +131,7 @@ dokumentart: kanon
 | Yannick Morin → Allan Munro | bezieht das Mehl für die Mensa vom Munro-Hof |
 | Vanessa Bartel ↔ Simon Bartel | Mutter und Sohn (Kirchacker) |
 | Frédéric Bartel ↔ Simon Bartel | Vater und Sohn (Kirchacker) |
+| Frédéric Bartel → Sidonie Metcalfe | Mitglied im Angelverein Firwater, dessen Vorsitzende sie ist |
 | Vanessa Bartel ↔ Trevor Noseworthy | er fuhr die Linie 2, mit der sie zur Schule kam; heute winkt er morgens am Gartenzaun, und sie klingelt zurück (Glenhaven) |
 | Maïka Robin ↔ Simon Bartel | Freunde seit der Kindheit in der weißen Kirche; er spielt in ihrem Kindergottesdienst mit (Kirchacker) |
 | Maïka Robin ↔ Seraphina Hudson | aus der weißen Kirche, seit dem ersten langen Tisch; gehen ab und zu am Kanal spazieren (Neustadt) |

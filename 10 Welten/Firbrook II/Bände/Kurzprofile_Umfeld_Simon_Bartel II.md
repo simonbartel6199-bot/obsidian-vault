@@ -86,8 +86,6 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 ## Frédéric Bartel
 
-*(Entwurf)*
-
 ### I · Steckbrief
 
 | Feld | |
@@ -101,7 +99,7 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 ### II · Erscheinung und Auftreten
 
-Frédéric ist 1,69 m groß und wiegt 74 kg *(veränderlich: Gewicht)*, sechs Zentimeter kleiner als seine Frau, was ihn noch nie gestört hat. Er ist kompakt und fest gebaut, mit breitem, gewölbtem Brustkorb, runden Schultern, die er leicht nach vorn trägt, und einem kurzen, kräftigen Hals. Die Taille ist kaum zu erkennen, über dem Gürtel sitzt ein kleiner, weicher Bauch. Die Hüften sind schmal, der Po ist flach und fest, die Beine sind eher kurz für den langen Oberkörper, mit kräftigen Oberschenkeln und harten, runden Waden. Die Arme sind kurz und stämmig, die Hände breit, mit kurzen Fingern und flachen Nägeln. Auf Brust, Unterarmen und Beinen wächst dichtes, dunkles Haar, auf der Brust ist es schon grau.
+Frédéric ist 1,69 m groß und wiegt 74 kg *(veränderlich: Gewicht)*, sechs Zentimeter kleiner als seine Frau, was ihn noch nie gestört hat. Er ist kompakt und fest gebaut, mit breiten, runden Schultern, die er leicht nach vorn trägt, einem kurzen, kräftigen Hals und einem kleinen Bauch über dem Gürtel. Vom Radfahren hat er stramme Waden. Die Hände sind breit, mit kurzen Fingern, und an den Unterarmen wächst dichtes, dunkles Haar.
 
 Das Gesicht ist länglich, mit hoher Stirn, schmalen Wangen und einem breiten Kinn mit einer Kerbe. Zwei tiefe Falten laufen von der Nase zu den Mundwinkeln, und um die Augen liegen feine, helle Linien, die sich beim Lachen schließen. Die Augen sind graublau und liegen etwas tief, das linke Lid hängt eine Spur weiter herunter als das rechte, weshalb er immer aussieht, als wüsste er schon, was man gleich sagen will. Die Brauen sind dunkel, buschig und fast gerade. Die Nase ist groß, mit breitem Rücken, und biegt sich leicht nach links. Der Mund ist breit, mit schmaler Oberlippe, zwischen den oberen Schneidezähnen ist eine kleine Lücke. Die Ohren stehen etwas ab, im Winter sind sie zuerst rot. Er ist glatt rasiert und vergisst dabei gern dieselbe Stelle unter dem linken Kiefer.
 
@@ -177,25 +175,38 @@ Henrik ist mittelgroß und sehnig, hat ein offenes Gesicht mit hellen Augen, blo
 
 ### III · Wesen
 
-*(offen)*
+Henrik ist einer, bei dem alle gern mitarbeiten. Er erklärt etwas auch zum dritten Mal so, als wäre es das erste, und schlechte Laune hält neben ihm selten bis zur Mittagspause. Wird es eng, wird er genau. Er gibt kurze Anweisungen und lässt sich jede bestätigen.
+
+Auf dem Dach stimmt bei ihm jeder Millimeter. Zu Hause ist seit Jahren alles fast fertig, dem Regal im Flur fehlt nur noch das oberste Brett und der Bank nur noch die Lehne. Auf der Drehleiter steht er in dreißig Metern Höhe so ruhig wie andere an der Bushaltestelle, aber ein Karussell hält er keine zwei Runden aus.
+
+Dass er pfeift, weiß jeder. Dass er am lautesten pfeift, wenn er nervös ist, weiß nur Simon, und deshalb rät er dann so lange falsch, bis Henrik lachen muss. Zwei andere Dinge hat Henrik noch niemandem gesagt. Er hätte gern seinen eigenen Betrieb, den Namen dafür hat er schon, nur der Mut fehlt. Und in seinem Werkzeugkasten liegt unter den Stechbeiteln ein Verlobungsring. Den richtigen Moment hat er schon sechsmal verpasst.
 
 ### IV · Beruf und Alltag
 
 Er arbeitet als Zimmerer, im selben Betrieb lernt Iker Domínguez. Bei der Wehr ist er Brandmeister und Gruppenführer, Maschinist, auch an der Drehleiter, führt die Motorkettensäge und gehört zu den drei Leuten für den Vorbeugenden Brandschutz, die bei der Abnahme des Weihnachtsmarkts mitgehen ([[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband Feuerwehr]], [[Personenband_Feuerwehr II|Personenband Feuerwehr]]).
 
+Tagsüber ist er auf irgendeinem Dach und geht nicht ans Telefon. Wer ihn sucht, geht dem Pfeifen nach. An freien Tagen klettert er mit Leuten aus dem [[Buch_der_kleinen_Vereine II#Bergsteigerverein Firbrook|Bergsteigerverein Firbrook]] am Fels. Bei schlechtem Wetter backt er, und zwar richtig gut, am liebsten Torten mit mehreren Böden. Auf der Hauptwache steht nach einem verregneten Wochenende fast immer etwas davon im Kühlschrank, allerdings nicht lange.
+
 ### V · Herkunft und Familie
 
-*(offen)*
+Henrik kommt aus [[Ortsband_Neelville II|Neelville]], aus einem Haus mit fünf Kindern, von denen er das mittlere ist. Dort war es nie still, und wer beim Essen zu spät kam, bekam nichts mehr. Backen lernte er, weil fünf Geburtstage im Jahr fünf Kuchen bedeuteten und er als Einziger die Geduld dafür hatte. Auf sein Handwerk und auf die Feuerwehr brachte ihn derselbe Mann, Leif Ohrt, der im Dorf Zimmermann und Wehrführer ist. Mit zwölf wollte er aber dorthin, wo die Drehleiter steht, und fuhr von da an jeden Montag mit der Bahn zur Jugendfeuerwehr in die Stadt.
 
 ### VI · Rolle im Gefüge
 
 Henrik kam 2011 zur Jugendfeuerwehr. Simon war schon zwei Jahre dabei und zeigte ihm, wo der Kakao steht. Heute sind beide Gruppenführer an der Hauptwache. Rücken sie zusammen aus, sitzen sie meistens auf demselben Löschfahrzeug; dann führt einer, und der andere fährt oder geht im Trupp mit. Tagsüber treffen sie sich auf den Dächern von Kirchacker. Henrik pfeift, und Simon errät das Lied absichtlich falsch.
+
+Seine Partnerin hat noch nie jemand gesehen, auch Simon nicht. Sie ist gerade gegangen, kommt gleich nach oder hat sich kurz hingelegt. Henrik erzählt gern von ihr, und er richtet Grüße aus. Auf der Hauptwache gibt es inzwischen zwei Lager, und Simon gehört zu denen, die an sie glauben, denn er hat einmal ihre Jacke gesehen.
+
+Man begegnet Henrik auf den Dächern von Kirchacker, an der Hauptwache und am Weihnachtsmarkt, wenn er mit dem Klemmbrett von Stand zu Stand geht. Simon verlässt sich im Einsatz auf ihn, ohne darüber nachzudenken. Ohne ihn wäre es auf den Dächern still, und der Kühlschrank der Hauptwache enthielte nur Senf.
 
 Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Kirchacker II|Örtliche Netz Kirchacker]].
 
 ### VII · Eigenheiten
 
 - Pfeift bei der Arbeit, auch unter Atemschutz, wo es nur er selbst hört.
+- Streicht Torten mit der Wasserwaage glatt.
+- Hält am Kettenkarussell auf dem Hauptplatz allen die Jacken und sieht dabei auf den Boden.
+- Bringt von jeder Feier ein zweites Stück Kuchen mit nach Hause. Am nächsten Tag richtet er aus, dass es ihr geschmeckt hat.
 
 ---
 

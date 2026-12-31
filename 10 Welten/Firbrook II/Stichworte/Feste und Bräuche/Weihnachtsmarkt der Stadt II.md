@@ -73,6 +73,7 @@ Sanitätsdienst auf dem Weihnachtsmarkt
   - [[Kurzprofile_Umfeld_Seraphina_Hudson II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Seraphina_Hudson › IV · Beruf und Alltag]]
 - [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile_Umfeld_Simon_Bartel]]
   - [[Kurzprofile_Umfeld_Simon_Bartel II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Simon_Bartel › IV · Beruf und Alltag]]
+  - [[Kurzprofile_Umfeld_Simon_Bartel II#VI · Rolle im Gefüge|Kurzprofile_Umfeld_Simon_Bartel › VI · Rolle im Gefüge]]
 - [[Natur-und-Klimaband II|Natur-und-Klimaband]]
   - [[Natur-und-Klimaband II#2.1 Tal|Natur-und-Klimaband › 2.1 Tal]]
 - [[Oeffentliches_Netz II|Oeffentliches_Netz]]

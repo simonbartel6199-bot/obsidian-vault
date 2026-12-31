@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Vater von Simon Bartel ([[Vollprofil_Simon_Bartel II#V · Herkunft und Familie|Vollprofil, Kapitel V]]), und dass der Sohn bei der Feuerwehr ist, erzählt er der ganzen Straße
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Simon Bartel II|Simon Bartel]] · [[Vanessa Bartel II|Vanessa Bartel]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]]
+- [[Fischerwiek II|Fischerwiek]] · [[Kalle Weir II|Kalle Weir]] · [[Sidonie Metcalfe II|Sidonie Metcalfe]] · [[Simon Bartel II|Simon Bartel]] · [[Vanessa Bartel II|Vanessa Bartel]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch_der_Menschen_Firbrook › Bunte Reihe]]
