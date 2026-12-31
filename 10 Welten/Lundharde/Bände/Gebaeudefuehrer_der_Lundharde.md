@@ -1230,16 +1230,53 @@ Die Häuser zählen rechtsherum, vom Fähranleger aus:
 
 ---
 
-### R-39 · Wasserschloss Schloßwerder · **—**
+### R-39 · Wasserschloss Schloßwerder · **G**
 
 *Baujahr: 1553–1571, barocker Umbau 1706 · Stil: Renaissance mit barocker Überformung · Standort: Insel Schloßwerder im Lundsee vor Reetum · Adresse: Schloßwerder 1*
 
-**Eigenes Häuserbuch:** [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]] — vollständig, alle Stockwerke und Anbauten im Detail.
-Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Schlosswerder.svg|Gesamtkarte, Ausschnitt Schloßwerder]] mit [[Strassenregister_Lundharde|Straßenregister]] · Plan: [[10 Welten/Lundharde/Plaene/Schloss/Schlosswerder_Inselplan.svg|Schlosswerder Inselplan]]
+**Eigenes Bauwerksbuch:** [[Wasserschloss_Schlosswerder|Wasserschloss Schloßwerder]], mit allen Räumen.
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Schlosswerder.svg|Gesamtkarte, Ausschnitt Schloßwerder]] mit [[Strassenregister_Lundharde|Straßenregister]] · Pläne: [[10 Welten/Lundharde/Plaene/Schloss/Schlosswerder_Inselplan.svg|Schlosswerder Inselplan]], [[10 Welten/Lundharde/Plaene/Schloss/Schlosswerder_Stockwerke.svg|Schlosswerder Stockwerke]]
 
-**Unregelmäßige Fünfflügelanlage** auf einer Insel von **122 × 111 m**, **acht Türme**, Hauptturm achteckig mit **62 m**, **Rundbogentor zum Hineinfahren mit dem Boot**.
+#### Grundriss und Maße
 
-**Westhälfte** Wohnbereich der Familie, **Osthälfte** Barockgarten als öffentlicher Museumsteil.
+**Unregelmäßige Fünfflügelanlage** auf einer rundlichen Insel von **122 × 111 m**. Die Mauern folgen dem Inselrand, auf der Stadtseite stehen sie unmittelbar im Wasser. Kein Flügel steht rechtwinklig zum anderen.
+
+| Teil | Maß |
+|---|---|
+| Westflügel mit dem Rundbogentor | **48 m** |
+| Nordwestflügel | **26 m** |
+| Nordflügel | **32 m** |
+| Ostflügel, als einziger mit gerader Front | **109 m** |
+| Südwestflügel | **69 m** |
+| Hof | **40 × 88 m** |
+| Prunksaal über dem Gartensaal, Anbau am Ostflügel | **17 × 36 m** |
+| Barockgarten auf der Osthälfte | **61 × 111 m** |
+
+#### Aufbau
+
+**Drei Geschosse über einem Sockel**, der im Wasser steht, dazu das ausgebaute Dachgeschoss. **Steile Ziegeldächer.** Zum Hof sitzen die Fenster in regelmäßigen Achsen, zur Wasserseite unregelmäßig. Prunksaal, Schlosskapelle und Wirtschaftshof sind als Anbauten in den Hof gebaut, Prunksaal und Kapelle gehen durch zwei Geschosse.
+
+#### Die acht Türme
+
+| Turm | Höhe | Form |
+|---|---|---|
+| Hauptturm | **62 m** | achteckig, mit der Haupttreppe und einer verglasten Laterne |
+| sechs Rundtürme | **22 bis 26 m** | welsche Hauben, innen steinerne Wendeltreppen |
+| Torbau | — | aufgesetzter Bau mit eigenem Dach über dem Tor |
+
+#### Das Rundbogentor
+
+**Rundbogen aus Werkstein** in der Mitte des Westflügels, verschließbar mit einem zweiflügeligen Holztor. Dahinter führt ein **tonnengewölbter Gang von rund 12 m** über dem Wasser in das Becken im Hof. Am Schlussstein und über der Durchfahrt zum Hof sitzen zwei gerahmte, leere Flächen.
+
+#### Garten und Nebengebäude
+
+**Vier quadratische Parterres** mit Buchsbaum-Broderie, in der Mitte ein **runder Springbrunnen aus Marmor** mit vier Schalen. Eine Reihe von sieben Winterlinden in Kastenform schließt den Garten nach Süden ab.
+
+| Bau | Maß | Form |
+|---|---|---|
+| Orangerie | **34 × 7 m** | tiefergelegt, Rundbogenfenster, Glasdach, in der Mitte vom Gartenweg überquert |
+| Museum mit Café | **21 × 11 m** | Neubau im Barockstil, honigfarbener Sandstein, Volutengiebel |
+| Bootshaus | innen **17 × 5 m** | Backstein, offener Dachstuhl, Holztor zum Wasser |
 
 ---
 

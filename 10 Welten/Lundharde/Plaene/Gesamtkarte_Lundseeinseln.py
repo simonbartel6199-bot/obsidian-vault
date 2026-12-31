@@ -66,7 +66,7 @@ RT = [q1(*c) for c in ((229.5, 324.4), (338.1, 227.5), (478.5, 179.1), (402.7, 7
 TOR, HT = q((163.6, 436.8), (258.8, 436.8), (258.8, 504.0), (163.6, 504.0)), q1(186, 465.1)
 BECK = q((286.8, 431.2), (320.4, 397.6), (365.2, 397.6), (365.2, 543.2), (320.4, 543.2), (286.8, 509.6))
 PRU, KAP, WIR = q((383.7, 372.4), (478.9, 372.4), (478.9, 574.0), (383.7, 574.0)), q((368.6, 285.0), (419.0, 259.8), (444.2, 310.2), (393.8, 335.4)), q((257.7, 549.4), (290.2, 621.0), (341.1, 598.1), (309.2, 526.4))
-MUS, TER = q((533.2, 218.4), (589.2, 218.4), (589.2, 257.6), (533.2, 257.6)), q((533.2, 257.6), (589.2, 257.6), (589.2, 274.4), (533.2, 274.4))
+MUS, TER = q((528, 198), (644, 198), (644, 257.6), (528, 257.6)), q((528, 257.6), (644, 257.6), (644, 272), (528, 272))
 ORA = q((790.8, 341.6), (830.0, 341.6), (830.0, 532.0), (790.8, 532.0))
 LAEN, QUER_ = np.array([q1(510.8, 453.6), q1(852, 453.6)]), np.array([q1(667.6, 233.5), q1(667.6, 742)])
 PAR = [("Voluten", (544.4, 274.4), "#d9c3a0", "#b5694a"), ("Flechtband", (678.8, 274.4), "#d2d1ca", "#f0efe8"), ("Blüte aus vier Blättern", (544.4, 476.), "#cfab62", "#8d6b45"), ("freier Rankenwurf", (678.8, 476.), "#d9c8a4", "#8fa0ae")]
@@ -102,9 +102,9 @@ LI = [q1(x, 625) for x in (541, 574, 607, 640, 697, 728, 759)]            # Inse
 w("<!-- Lindenreihe, sieben Linden, in Kastenform geschnitten -->"); [fl(re_(c, A(1, 0), 4.7, 4.4), "#5f8442", "", "#3f5c2c", .2) for c in LI]; [fl(re_(c-A(.3, .3), A(1, 0), 3.1, 2.8), "#6f9450") for c in LI]
 [fl(re_(q1(x, 647), A(1, 0), 2, .6), "#b9b3a2", "Steinbank", KON, .1) for x in (574, 624)]
 fl(ORA, "#cfe0dc", "Orangerie, Glasbau, 34 x 7 m", KON, .35); sam([[q1(790.8, y), q1(830, y)] for y in np.arange(353, 530, 11.75)]+[[q1(810.4, 341.6), q1(810.4, 532)]], 'fill="none" stroke="#7d8f84" stroke-width=".22"', "Glassprossen", False)
-[fl(re_(q1(x, 453.6), A(0, 1), 3.2, .7), "#8f8877", "Tür an der Mittelachse", KON, .1) for x in (790.8, 830)]
+fl(q((790.8, 442), (836, 442), (836, 465), (790.8, 465)), "#ded3b4", "Weg über das Dach der Orangerie zum Besucheranleger"); sam([[q1(790.8, y), q1(836, y)] for y in (442, 465)], f'fill="none" stroke="{P["papier"]}" stroke-width=".45"', "Balustrade", False)
 fl(TER, "#e2d9c2", "Caféterrasse mit Balustrade", KON, .2)
-for x, y in ((543, 266), (556, 266), (569, 266), (581, 266)): kreis(q1(x, y), .85, "#efe6cf", "Sonnenschirm" if x == 543 else "", ' stroke="#a89a78" stroke-width=".15"')
+for x, y in ((543, 265), (560, 265), (577, 265), (594, 265), (611, 265), (628, 265)): kreis(q1(x, y), .85, "#efe6cf", "Sonnenschirm" if x == 543 else "", ' stroke="#a89a78" stroke-width=".15"')
 # --- Hof des Schlosses ---
 fl(FLA, "#c7bda6", "R-39 Wasserschloss, Mauerring der fünf Flügel", KON, .4); fl(HOF, "#9fbf78", "Schlosshof, Wiese", KON, .25)
 BEET = []
@@ -139,7 +139,7 @@ for h, n, qu in ((PRU, "Prunksaal über dem Gartensaal, 17 x 36 m", 0), (KAP, "S
     fl(h, "#bd7355", f"R-39 {n}", KON, .35); a, b, c, d_ = h; L1, L2 = np.hypot(*(b-a)), np.hypot(*(c-b)); p1, p2 = ((a+b)/2, (c+d_)/2) if L1 < L2 else ((b+c)/2, (d_+a)/2); u = ein(p2-p1); m = min(L1, L2)/2; s1, s2 = p1+u*m*.8, p2-u*m*.8
     e = [(a, s1), (b, s1), (c, s2), (d_, s2)] if L1 < L2 else [(b, s1), (c, s1), (d_, s2), (a, s2)]; sam([[s1, s2]]+[list(x) for x in e], f'fill="none" stroke="{P["fachwerk"]}" stroke-width=".28"', "First und Grate", False)
 kreis(q1(406, 297), .5, "#c9a24a", "Dachreiter der Kapelle")
-for h, n, f in ((MUS, "Museumsgebäude mit Café, 10 x 7 m", "#bd7355"), (BOOT, "Bootshaus, Backstein, innen 17 x 5 m", "#8f5a45")):
+for h, n, f in ((MUS, "Museumsgebäude mit Café, 21 x 11 m", "#bd7355"), (BOOT, "Bootshaus, Backstein, innen 17 x 5 m", "#8f5a45")):
     fl(h, f, f"R-39 {n}", KON, .3); a, b, c, d_ = h; e = ((a+b)/2, (c+d_)/2) if np.hypot(*(b-a)) < np.hypot(*(c-b)) else ((b+c)/2, (d_+a)/2); zug(e, P["fachwerk"], .28)
 OKT = lambda c, r: np.array([c+ri(22.5+45*k)*r for k in range(8)])
 def haube(c, r, n, f=("#6f8f86", "#86a69c", "#a5bfb5")):
@@ -163,7 +163,7 @@ w("<!-- Hausnummern -->")
 for n, _, c, _ in SWH: c = {"1": q1(495, 660), "2": MUS.mean(0), "3": q1(810.4, 380), "4": BOOT.mean(0)}[n]; kreis(c, 1.75, P["papier"], "", f' stroke="{KON}" stroke-width=".15"'); txt(c+A(0, .9), n, 2.5, fett=True, halo=False)
 T = lambda x, y, s, g=2.6, **k: txt(q1(x, y), s, g, **k)
 T(431, 520, "Prunksaal", 2.6, fett=True); T(406, 317, "Kapelle", 2.4, fett=True); T(300, 580, "Wirtschafts-", 2, fett=True); T(300, 592, "hof", 2, fett=True); T(326, 476, "Becken", 2, kursiv=True); T(428, 652, "Schlosshof", 2.6, kursiv=True)
-T(150, 424, "Hauptturm, 62 m", 3, fett=True, anker="end"); T(150, 524, "Torbau mit Rundbogentor", 3, fett=True, anker="end"); T(561, 212, "Museum mit Café", 2.4, fett=True); T(667.6, 401, "Springbrunnen", 2.2, kursiv=True)
+T(150, 424, "Hauptturm, 62 m", 3, fett=True, anker="end"); T(150, 524, "Torbau mit Rundbogentor", 3, fett=True, anker="end"); T(586, 213, "Museum mit Café", 2.4, fett=True); T(667.6, 401, "Springbrunnen", 2.2, kursiv=True)
 T(724, 240, "Barockgarten", 3.2, kursiv=True); T(848, 372, "Orangerie", 2.8, fett=True, anker="start"); T(752, 742, "Bootshaus", 2.8, fett=True, anker="start"); T(699, 805, "„Antonia“", 2, kursiv=True, anker="start"); T(644, 810, "„Elisabeth“", 2, kursiv=True, anker="end"); T(668, 856, "Bootsanleger der Familie", 2.6); T(598, 668, "Lindenreihe", 2.2, kursiv=True)
 for a, s, wi in ((q1(252, 262), "Nordwestflügel", -41), (q1(400, 184), "Nordflügel", -19), (q1(206, 650), "Südwestflügel", 57), (q1(330, 755), "Südwestflügel", 30)):
     if s != "Südwestflügel" or wi == 30: txt(a, s, 2.4, wi, kursiv=True)
