@@ -145,7 +145,7 @@ tags: [entwurf]
 
 **Formel.** Walls of Seven spielt rohen Deathcore, und jedes Set endet mit „Never Gonna Give You Up“. An der Stelle, an der alle den Breakdown erwarten, läuft das Original unverändert weiter.
 
-**Wo.** Der Bunker in Norderhavn und überall, wo die Band auftritt; [[Walls_of_Seven#7 · Auftritte|Walls of Seven, Kapitel 7]].
+**Wo.** Der Bunker in Norderhavn und überall, wo die Band auftritt; [[Walls_of_Seven#8 · Auftritte|Walls of Seven, Kapitel 8]].
 
 ## 20 · Hochwohlgeboren
 

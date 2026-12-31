@@ -7,7 +7,7 @@ aliases: ["LU-P-00008"]
 alter: 57
 viertel: []
 organisation: ["[[Landratsamt Lundharde]]"]
-rolle: "Kreisbrandmeister; hauptamtlich beim Kreis"
+rolle: "Kreisbrandmeister"
 quelle: ["Buch_der_Kreiswehren", "Kreisbuch_der_Lundharde", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -16,13 +16,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-57 Jahre · Kreisbrandmeister · hauptamtlich beim Kreis · Landratsamt Lundharde
+57 Jahre · Kreisbrandmeister · Landratsamt Lundharde
 
 ## Stichworte
 - ist hauptamtlich beim Kreis und kommt aus der Reetumer Wehr
 - Er führt die Aufsicht über alle acht Ortswehren, vertritt den Kreis bei überörtlichen Lagen und plant die Beschaffung
 - Mehr über ihn und sein Faxgerät steht im [[Kreisbuch_der_Lundharde|Kreisbuch]]
-- Kommt aus der Reetumer Wehr
+- Dass die Ausstattung zwischen den Wehren verteilt und nicht verdoppelt wird, setzt er durch
+- Er ist gründlich, aktenfest und unbeliebt bei denen, die er ermahnt, aber niemand bestreitet, dass er recht hat
 
 ## Verbunden mit
 - [[Landratsamt Lundharde]]

@@ -22,11 +22,8 @@ tags: [lundharde, stichwort, ereignis, entwurf]
 - Beim Anzünden der Straßenlaternen fiel abends ein Funke in die offene Gosse
 - Vor dem Dom blieb es stehen
 - Was das bedeutet: In der Stadt blieb nur der Dom ohne Schaden
-- 1679 lässt der Landesherr Nesborg zur Festung ausbauen, um die Kontrolle über den Lundsee und den Schiffsverkehr durch den Westersund zu sichern
-- Gebrannt hat es dann aus eigener Schuld
-- Eine Wehr gibt es nicht, nur die Nachbarschaftspflicht mit Ledereimern und Einreißhaken
-- Zwischen 1684 und 1700 entsteht Nesborg als barocke Planstadt neu, auf dem regelmäßigen Raster, das der Stadtplan bis heute zeigt
-- Die wichtigste Folge: Noch beim Wiederaufbau wird die erste Feuerwehr des Kreises gegründet
+- 1679 ließ der Landesherr Nesborg zur Festung ausbauen, um das Zollrecht auf dem Lundsee zu sichern
+- Was das bedeutet: Nesborg hat zwei Gesichter, den mittelalterlichen Domhof auf der Halbinsel und die Barockstadt auf dem Landteil
 
 ## Verbunden mit
 - [[Nesborg]] · [[Lundsee]]

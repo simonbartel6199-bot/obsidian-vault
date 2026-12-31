@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: []
 zeit: "1163"
-quelle: ["Zahlenregister_der_Lundharde", "Stadtbuch_Nesborg"]
+quelle: ["Zahlenregister_der_Lundharde", "Stadtbuch_Nesborg", "Landbuch_der_Lundharde"]
 tags: [lundharde, stichwort, ereignis, entwurf]
 ---
 # Bistumsgründung Nesborg (1163)
@@ -17,10 +17,12 @@ tags: [lundharde, stichwort, ereignis, entwurf]
 ## Stichworte
 - Der Landesherr gründete hier ein Bistum, weil die Burg schon stand und sich verteidigen ließ
 - Was das bedeutet: Nesborg war zuerst Festung, dann Bischofssitz, dann Stadt
+- Der Landesherr gründete auf der Halbinsel im Lundsee ein Bistum
 
 ## Verbunden mit
-- [[Nesborg]]
+- [[Nesborg]] · [[Lundsee]]
 
 ## Fundstellen
 - [[Zahlenregister_der_Lundharde#7 · Historische Eckdaten]]
 - [[Stadtbuch_Nesborg#1163 — Das Bistum]]
+- [[Landbuch_der_Lundharde#1163 — Das Bistum]]

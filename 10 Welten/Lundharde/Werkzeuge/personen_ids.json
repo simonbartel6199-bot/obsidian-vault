@@ -81,7 +81,7 @@
    "geburtsjahr": 1969,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kreisbrandmeister; hauptamtlich beim Kreis"
+   "rolle": "Kreisbrandmeister"
   },
   {
    "id": "LU-P-00009",
@@ -5669,7 +5669,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Gundula Reich.md",
    "geburtsjahr": 1972,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Direktorin des Amtsgerichts"
   },
   {
    "id": "LU-P-00574",
