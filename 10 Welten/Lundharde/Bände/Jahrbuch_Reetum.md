@@ -114,7 +114,7 @@ Ganzjährig, ohne Datum.
 
 ### September
 
-**1. Wochenende im September — Jahrmarkt** · Markt und Bahnhofsvorplatz; vier Tage, Fahrgeschäfte, der größte Rummel des Kreises.
+**1. Wochenende im September — Jahrmarkt** · Markt und Bahnhofsvorplatz; vier Tage, Fahrgeschäfte, der größte Rummel der Stadt.
 
 **2. Sonntag im September — Tag des offenen Denkmals** · Denkmalschutzverein führt durch den Turm und die Stadtmauerreste, dazu durch die **Kreissparkasse** in der Krämerstraße, wo die Archivkisten für den Tag am Flaschenzug aus der Ladeluke heruntergelassen werden.
 
