@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["N-36", "Haus am Kurpark"]
-liegt_in: "[[Nesborg]]"
+liegt_in: "[[Marktviertel (Nesborg)]]"
 nummer: N-36
 stufe: "C"
 zeit: "Gründerzeit als Kurpension, Umbau zum Pflegeheim"
@@ -23,7 +23,7 @@ Baujahr: Gründerzeit als Kurpension, Umbau zum Pflegeheim · Stil: Historismus 
 - Ehemaliges Kurpensionsgebäude, kirchlich übernommen
 
 ## Verbunden mit
-- [[Nesborg]] · [[Frank Reich (Lundharde)]] · [[Promenade]]
+- [[Marktviertel (Nesborg)]] · [[Frank Reich (Lundharde)]] · [[Promenade]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-36 · Haus am Kurpark · C]]

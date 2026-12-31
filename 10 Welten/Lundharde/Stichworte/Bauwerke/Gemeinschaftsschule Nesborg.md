@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["N-37"]
-liegt_in: "[[Nesborg]]"
+liegt_in: "[[Sülzviertel]]"
 nummer: N-37
 stufe: "B"
 zeit: "um 1900 als Handelsschule"
@@ -23,7 +23,7 @@ Baujahr: um 1900 als Handelsschule · Stil: Backstein-Giebelhaus, Sülzviertel �
 - Ehemalige Handelsschule, heute Gemeinschaftsschule bis Klasse zehn, rund 700 Schüler
 
 ## Verbunden mit
-- [[Nesborg]] · [[Sülzviertel]] · [[Bootsbauerstraße]] · [[Sandschule (Nesborg)]]
+- [[Sülzviertel]] · [[Bootsbauerstraße]] · [[Sandschule (Nesborg)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-37 · Gemeinschaftsschule Nesborg · B]]

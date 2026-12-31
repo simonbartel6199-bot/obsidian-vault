@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["N-43", "Gemeindesaal Sülzviertel"]
-liegt_in: "[[Nesborg]]"
+liegt_in: "[[Sülzviertel]]"
 nummer: N-43
 stufe: "C"
 zeit: "um 1900 als Giebelhaus"
@@ -23,7 +23,7 @@ Baujahr: um 1900 als Giebelhaus · Stil: Backstein-Giebelhaus mit farbig abgeset
 - Gezackter Ziergiebel in Kontrastfarbe zur Backsteinfassade
 
 ## Verbunden mit
-- [[Nesborg]] · [[Sülzviertel]] · [[Rosenstraße]]
+- [[Sülzviertel]] · [[Rosenstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-43 · Gemeindesaal Sülzviertel · C]]

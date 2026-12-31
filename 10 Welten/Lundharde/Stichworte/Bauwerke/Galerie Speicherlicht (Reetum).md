@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["R-58", "Galerie Speicherlicht"]
-liegt_in: "[[Reetum]]"
+liegt_in: "[[Speicherviertel]]"
 nummer: R-58
 stufe: "B"
 zeit: "Speicher 18. Jahrhundert"
@@ -23,7 +23,7 @@ Baujahr: Speicher 18. Jahrhundert · Stil: Backsteinspeicher mit Blendnischen un
 - Die etablierteste Galerie des Kreises, seit 1994. Inhaber Malik Wessels (52), Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie
 
 ## Verbunden mit
-- [[Reetum]] · [[Malik Wessels]] · [[Kaufmannsgasse]] · [[Speicherviertel]]
+- [[Speicherviertel]] · [[Malik Wessels]] · [[Kaufmannsgasse]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-58 · Galerie Speicherlicht · B]]

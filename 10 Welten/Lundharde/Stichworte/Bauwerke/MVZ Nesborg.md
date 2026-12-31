@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["N-34"]
-liegt_in: "[[Nesborg]]"
+liegt_in: "[[Marktviertel (Nesborg)]]"
 nummer: N-34
 stufe: "C"
 stil: "drei zusammengelegte Giebelhäuser im Barockraster, wie die Nachbarhäuser"
@@ -22,7 +22,7 @@ Stil: drei zusammengelegte Giebelhäuser im Barockraster, wie die Nachbarhäuser
 - Von außen kaum zu erkennen — dieselbe Traufhöhe, dieselben schmalen Backsteingiebel wie die Nachbarreihe
 
 ## Verbunden mit
-- [[Nesborg]] · [[Giebelhäuser im Barockraster (Nesborg)]] · [[Wiesenweg]]
+- [[Marktviertel (Nesborg)]] · [[Giebelhäuser im Barockraster (Nesborg)]] · [[Wiesenweg]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-34 · MVZ Nesborg · C]]

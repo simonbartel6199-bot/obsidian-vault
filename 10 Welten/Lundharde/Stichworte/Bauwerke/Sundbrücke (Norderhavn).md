@@ -22,7 +22,7 @@ Baujahr: mit der Bahnstrecke, spätes 19. Jahrhundert · Stil: Stahlfachwerk-Dre
 - Einzige Bahnverbindung nach Sandhörn — Abzweig von der Hauptstrecke Nordost, quert hier den Sund zwischen den beiden Fähranlegern
 
 ## Verbunden mit
-- [[Norderhavn]] · [[Fähranleger Skandinavien (Norderhavn)]] · [[Bakendorp]] · [[Sandhörn]]
+- [[Norderhavn]] · [[Fähranleger Skandinavien (Norderhavn)]] · [[Bakendorp]] · [[Sandhörn]] · [[Norderhavn (K-41)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-23 · Sundbrücke · B]]

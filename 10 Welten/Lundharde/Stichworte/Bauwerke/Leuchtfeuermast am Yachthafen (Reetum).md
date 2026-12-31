@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["R-40", "Leuchtfeuermast am Yachthafen"]
-liegt_in: "[[Reetum]]"
+liegt_in: "[[Kaiviertel]]"
 nummer: R-40
 stufe: "C"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
@@ -20,7 +20,7 @@ Standort: Yachthafen, Kaiviertel
 - 19 m hoch, weiß mit grün-orangem Ring
 
 ## Verbunden mit
-- [[Reetum]] · [[Kaiviertel]]
+- [[Kaiviertel]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-40 · Leuchtfeuermast am Yachthafen · C]]

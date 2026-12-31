@@ -9823,6 +9823,112 @@
   "art": "zelle"
  },
  {
+  "name": "Gundula Reich",
+  "alter": 54,
+  "rolle": "",
+  "text": "Direktorin: Gundula Reich (54).",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "R-43 · Amtsgericht · **B**",
+  "kopf": [
+   "Teil A · Reetum",
+   "A 1 · Marktviertel",
+   "R-43 · Amtsgericht · **B**"
+  ],
+  "zeile": 337,
+  "art": "text"
+ },
+ {
+  "name": "Hartmut Pfennig",
+  "alter": 58,
+  "rolle": "siehe *Wirtschaft der Lundharde*",
+  "text": "Vorstandsvorsitz: Hartmut Pfennig (58), siehe *Wirtschaft der Lundharde*.",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "Die Raumaufteilung",
+  "kopf": [
+   "Teil A · Reetum",
+   "A 1 · Marktviertel",
+   "R-44 · Kreissparkasse Lundharde · **A**",
+   "Die Raumaufteilung"
+  ],
+  "zeile": 371,
+  "art": "text"
+ },
+ {
+  "name": "Marion Callsen",
+  "alter": 51,
+  "rolle": "siehe *Wirtschaft der Lundharde*",
+  "text": "Geschäftsführerin: Marion Callsen (51), siehe *Wirtschaft der Lundharde*.",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "R-45 · Wohnungsbaugesellschaft Lundharde · **C**",
+  "kopf": [
+   "Teil A · Reetum",
+   "A 1 · Marktviertel",
+   "R-45 · Wohnungsbaugesellschaft Lundharde · **C**"
+  ],
+  "zeile": 383,
+  "art": "text"
+ },
+ {
+  "name": "Malte Ohrt",
+  "alter": 41,
+  "rolle": "",
+  "text": "Feste Stimmen: Malte Ohrt (41) Frühsendung, Sina Dethlefs (33) Wunschkonzert, Björn Kastner (48) Abendnachrichten, Nele Warnke (29) Feierabend-Interviews.",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "R-53 · Welle Lundharde, Studio · **B**",
+  "kopf": [
+   "Teil A · Reetum",
+   "A 1 · Marktviertel",
+   "R-53 · Welle Lundharde, Studio · **B**"
+  ],
+  "zeile": 408,
+  "art": "text"
+ },
+ {
+  "name": "Sina Dethlefs",
+  "alter": 33,
+  "rolle": "",
+  "text": "Feste Stimmen: Malte Ohrt (41) Frühsendung, Sina Dethlefs (33) Wunschkonzert, Björn Kastner (48) Abendnachrichten, Nele Warnke (29) Feierabend-Interviews.",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "R-53 · Welle Lundharde, Studio · **B**",
+  "kopf": [
+   "Teil A · Reetum",
+   "A 1 · Marktviertel",
+   "R-53 · Welle Lundharde, Studio · **B**"
+  ],
+  "zeile": 408,
+  "art": "text"
+ },
+ {
+  "name": "Björn Kastner",
+  "alter": 48,
+  "rolle": "",
+  "text": "Feste Stimmen: Malte Ohrt (41) Frühsendung, Sina Dethlefs (33) Wunschkonzert, Björn Kastner (48) Abendnachrichten, Nele Warnke (29) Feierabend-Interviews.",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "R-53 · Welle Lundharde, Studio · **B**",
+  "kopf": [
+   "Teil A · Reetum",
+   "A 1 · Marktviertel",
+   "R-53 · Welle Lundharde, Studio · **B**"
+  ],
+  "zeile": 408,
+  "art": "text"
+ },
+ {
+  "name": "Nele Warnke",
+  "alter": 29,
+  "rolle": "",
+  "text": "Feste Stimmen: Malte Ohrt (41) Frühsendung, Sina Dethlefs (33) Wunschkonzert, Björn Kastner (48) Abendnachrichten, Nele Warnke (29) Feierabend-Interviews.",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "R-53 · Welle Lundharde, Studio · **B**",
+  "kopf": [
+   "Teil A · Reetum",
+   "A 1 · Marktviertel",
+   "R-53 · Welle Lundharde, Studio · **B**"
+  ],
+  "zeile": 408,
+  "art": "text"
+ },
+ {
   "name": "Prof. Dr. Ingrid Halland",
   "alter": 58,
   "rolle": "Zwischenbau",
@@ -9835,7 +9941,7 @@
    "R-10 · Hochschule für Ozeanografie · **B**",
    "Die Räume"
   ],
-  "zeile": 397,
+  "zeile": 480,
   "art": "zelle"
  },
  {
@@ -9851,54 +9957,188 @@
    "R-10 · Hochschule für Ozeanografie · **B**",
    "Die Räume"
   ],
-  "zeile": 397,
+  "zeile": 480,
   "art": "zelle"
  },
  {
-  "name": "Gundula Reich",
-  "alter": 54,
-  "rolle": "",
-  "text": "Direktorin: Gundula Reich (54).",
+  "name": "Wenke Rickers",
+  "alter": 39,
+  "rolle": "zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle",
+  "text": "Präsidentin: Wenke Rickers (39), zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle, die im Kreis als Vorteil gilt, weil Handwerksanliegen direkt den Stadtrat erreichen.",
   "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-43 · Amtsgericht · **B**",
+  "abschnitt": "R-52 · Handwerkskammer Lundharde · **B**",
   "kopf": [
    "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-43 · Amtsgericht · **B**"
+   "A 2 · Kaiviertel",
+   "R-52 · Handwerkskammer Lundharde · **B**"
   ],
-  "zeile": 1339,
+  "zeile": 632,
   "art": "text"
  },
  {
-  "name": "Hartmut Pfennig",
+  "name": "Bente Sörensen",
+  "alter": 34,
+  "rolle": "zeigt regionale Nachwuchskünstler",
+  "text": "Inhaberin Bente Sörensen (34), zeigt regionale Nachwuchskünstler, wechselnde Ausstellungen alle sechs Wochen.",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "R-59 · Galerie am Kai · **B**",
+  "kopf": [
+   "Teil A · Reetum",
+   "A 2 · Kaiviertel",
+   "R-59 · Galerie am Kai · **B**"
+  ],
+  "zeile": 666,
+  "art": "text"
+ },
+ {
+  "name": "Doreen Halskov",
+  "alter": 46,
+  "rolle": "Moderation",
+  "text": "Feste Besetzung: Doreen Halskov (46), Moderation, einzige Angestellte; Timo Reetz (24), Kamera und Schnitt, Rest ehrenamtlich.",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "R-54 · Lundharde TV, Studio · **B**",
+  "kopf": [
+   "Teil A · Reetum",
+   "A 3 · Speicherviertel",
+   "R-54 · Lundharde TV, Studio · **B**"
+  ],
+  "zeile": 758,
+  "art": "text"
+ },
+ {
+  "name": "Timo Reetz",
+  "alter": 24,
+  "rolle": "Kamera und Schnitt",
+  "text": "Feste Besetzung: Doreen Halskov (46), Moderation, einzige Angestellte; Timo Reetz (24), Kamera und Schnitt, Rest ehrenamtlich.",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "R-54 · Lundharde TV, Studio · **B**",
+  "kopf": [
+   "Teil A · Reetum",
+   "A 3 · Speicherviertel",
+   "R-54 · Lundharde TV, Studio · **B**"
+  ],
+  "zeile": 758,
+  "art": "text"
+ },
+ {
+  "name": "Malik Wessels",
+  "alter": 52,
+  "rolle": "Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie",
+  "text": "Inhaber Malik Wessels (52), Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie.",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "R-58 · Galerie Speicherlicht · **B**",
+  "kopf": [
+   "Teil A · Reetum",
+   "A 3 · Speicherviertel",
+   "R-58 · Galerie Speicherlicht · **B**"
+  ],
+  "zeile": 766,
+  "art": "text"
+ },
+ {
+  "name": "Ludger Brauer",
   "alter": 58,
-  "rolle": "siehe *Wirtschaft der Lundharde*",
-  "text": "Vorstandsvorsitz: Hartmut Pfennig (58), siehe *Wirtschaft der Lundharde*.",
+  "rolle": "",
+  "text": "Leitung: Ludger Brauer (58).",
   "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "Die Raumaufteilung",
+  "abschnitt": "R-47 · Seniorenzentrum Am Wall · **C**",
   "kopf": [
    "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-44 · Kreissparkasse Lundharde · **A**",
-   "Die Raumaufteilung"
+   "A 4 · Mühlenviertel",
+   "R-47 · Seniorenzentrum Am Wall · **C**"
   ],
-  "zeile": 1373,
+  "zeile": 1033,
   "art": "text"
  },
  {
-  "name": "Marion Callsen",
-  "alter": 51,
-  "rolle": "siehe *Wirtschaft der Lundharde*",
-  "text": "Geschäftsführerin: Marion Callsen (51), siehe *Wirtschaft der Lundharde*.",
+  "name": "Heinrich Friedhof",
+  "alter": 54,
+  "rolle": "in dritter Generation",
+  "text": "Inhaber: Heinrich Friedhof (54), in dritter Generation.",
   "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-45 · Wohnungsbaugesellschaft Lundharde · **C**",
+  "abschnitt": "R-48 · Bestattungsinstitut Friedhof · **C**",
   "kopf": [
    "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-45 · Wohnungsbaugesellschaft Lundharde · **C**"
+   "A 4 · Mühlenviertel",
+   "R-48 · Bestattungsinstitut Friedhof · **C**"
   ],
-  "zeile": 1386,
+  "zeile": 1041,
   "art": "text"
+ },
+ {
+  "name": "Dr. Anna Conda",
+  "alter": 43,
+  "rolle": "",
+  "text": "Anna Conda (43).",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "R-49 · Tierarztpraxis Conda · **C**",
+  "kopf": [
+   "Teil A · Reetum",
+   "A 4 · Mühlenviertel",
+   "R-49 · Tierarztpraxis Conda · **C**"
+  ],
+  "zeile": 1049,
+  "art": "text"
+ },
+ {
+  "name": "Tamme Oltmanns",
+  "alter": 49,
+  "rolle": "1. Obergeschoss",
+  "text": "",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "R-51 · Polizeidirektion Reetum · **B**",
+  "kopf": [
+   "Teil A · Reetum",
+   "A 4 · Mühlenviertel",
+   "R-51 · Polizeidirektion Reetum · **B**"
+  ],
+  "zeile": 1064,
+  "art": "zelle"
+ },
+ {
+  "name": "Heike Bertram",
+  "alter": 46,
+  "rolle": "2. Obergeschoss",
+  "text": "",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "R-51 · Polizeidirektion Reetum · **B**",
+  "kopf": [
+   "Teil A · Reetum",
+   "A 4 · Mühlenviertel",
+   "R-51 · Polizeidirektion Reetum · **B**"
+  ],
+  "zeile": 1065,
+  "art": "zelle"
+ },
+ {
+  "name": "Jan-Erik Duve",
+  "alter": 52,
+  "rolle": "2. Obergeschoss",
+  "text": "",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "R-51 · Polizeidirektion Reetum · **B**",
+  "kopf": [
+   "Teil A · Reetum",
+   "A 4 · Mühlenviertel",
+   "R-51 · Polizeidirektion Reetum · **B**"
+  ],
+  "zeile": 1065,
+  "art": "zelle"
+ },
+ {
+  "name": "Ilva Warncke",
+  "alter": 54,
+  "rolle": "Dachgeschoss",
+  "text": "",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "R-51 · Polizeidirektion Reetum · **B**",
+  "kopf": [
+   "Teil A · Reetum",
+   "A 4 · Mühlenviertel",
+   "R-51 · Polizeidirektion Reetum · **B**"
+  ],
+  "zeile": 1066,
+  "art": "zelle"
  },
  {
   "name": "Ingrid Bahnsen",
@@ -9912,247 +10152,7 @@
    "A 6 · Außerhalb der Mauer",
    "R-46 · Haus St. Jürgen · **C**"
   ],
-  "zeile": 1394,
-  "art": "text"
- },
- {
-  "name": "Ludger Brauer",
-  "alter": 58,
-  "rolle": "",
-  "text": "Leitung: Ludger Brauer (58).",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-47 · Seniorenzentrum Am Wall · **C**",
-  "kopf": [
-   "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-47 · Seniorenzentrum Am Wall · **C**"
-  ],
-  "zeile": 1402,
-  "art": "text"
- },
- {
-  "name": "Heinrich Friedhof",
-  "alter": 54,
-  "rolle": "in dritter Generation",
-  "text": "Inhaber: Heinrich Friedhof (54), in dritter Generation.",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-48 · Bestattungsinstitut Friedhof · **C**",
-  "kopf": [
-   "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-48 · Bestattungsinstitut Friedhof · **C**"
-  ],
-  "zeile": 1410,
-  "art": "text"
- },
- {
-  "name": "Dr. Anna Conda",
-  "alter": 43,
-  "rolle": "",
-  "text": "Anna Conda (43).",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-49 · Tierarztpraxis Conda · **C**",
-  "kopf": [
-   "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-49 · Tierarztpraxis Conda · **C**"
-  ],
-  "zeile": 1418,
-  "art": "text"
- },
- {
-  "name": "Tamme Oltmanns",
-  "alter": 49,
-  "rolle": "1. Obergeschoss",
-  "text": "",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-51 · Polizeidirektion Reetum · **B**",
-  "kopf": [
-   "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-51 · Polizeidirektion Reetum · **B**"
-  ],
-  "zeile": 1441,
-  "art": "zelle"
- },
- {
-  "name": "Heike Bertram",
-  "alter": 46,
-  "rolle": "2. Obergeschoss",
-  "text": "",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-51 · Polizeidirektion Reetum · **B**",
-  "kopf": [
-   "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-51 · Polizeidirektion Reetum · **B**"
-  ],
-  "zeile": 1442,
-  "art": "zelle"
- },
- {
-  "name": "Jan-Erik Duve",
-  "alter": 52,
-  "rolle": "2. Obergeschoss",
-  "text": "",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-51 · Polizeidirektion Reetum · **B**",
-  "kopf": [
-   "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-51 · Polizeidirektion Reetum · **B**"
-  ],
-  "zeile": 1442,
-  "art": "zelle"
- },
- {
-  "name": "Ilva Warncke",
-  "alter": 54,
-  "rolle": "Dachgeschoss",
-  "text": "",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-51 · Polizeidirektion Reetum · **B**",
-  "kopf": [
-   "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-51 · Polizeidirektion Reetum · **B**"
-  ],
-  "zeile": 1443,
-  "art": "zelle"
- },
- {
-  "name": "Wenke Rickers",
-  "alter": 39,
-  "rolle": "zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle",
-  "text": "Präsidentin: Wenke Rickers (39), zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle, die im Kreis als Vorteil gilt, weil Handwerksanliegen direkt den Stadtrat erreichen.",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-52 · Handwerkskammer Lundharde · **B**",
-  "kopf": [
-   "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-52 · Handwerkskammer Lundharde · **B**"
-  ],
-  "zeile": 1451,
-  "art": "text"
- },
- {
-  "name": "Malte Ohrt",
-  "alter": 41,
-  "rolle": "",
-  "text": "Feste Stimmen: Malte Ohrt (41) Frühsendung, Sina Dethlefs (33) Wunschkonzert, Björn Kastner (48) Abendnachrichten, Nele Warnke (29) Feierabend-Interviews.",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-53 · Welle Lundharde, Studio · **B**",
-  "kopf": [
-   "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-53 · Welle Lundharde, Studio · **B**"
-  ],
-  "zeile": 1476,
-  "art": "text"
- },
- {
-  "name": "Sina Dethlefs",
-  "alter": 33,
-  "rolle": "",
-  "text": "Feste Stimmen: Malte Ohrt (41) Frühsendung, Sina Dethlefs (33) Wunschkonzert, Björn Kastner (48) Abendnachrichten, Nele Warnke (29) Feierabend-Interviews.",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-53 · Welle Lundharde, Studio · **B**",
-  "kopf": [
-   "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-53 · Welle Lundharde, Studio · **B**"
-  ],
-  "zeile": 1476,
-  "art": "text"
- },
- {
-  "name": "Björn Kastner",
-  "alter": 48,
-  "rolle": "",
-  "text": "Feste Stimmen: Malte Ohrt (41) Frühsendung, Sina Dethlefs (33) Wunschkonzert, Björn Kastner (48) Abendnachrichten, Nele Warnke (29) Feierabend-Interviews.",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-53 · Welle Lundharde, Studio · **B**",
-  "kopf": [
-   "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-53 · Welle Lundharde, Studio · **B**"
-  ],
-  "zeile": 1476,
-  "art": "text"
- },
- {
-  "name": "Nele Warnke",
-  "alter": 29,
-  "rolle": "",
-  "text": "Feste Stimmen: Malte Ohrt (41) Frühsendung, Sina Dethlefs (33) Wunschkonzert, Björn Kastner (48) Abendnachrichten, Nele Warnke (29) Feierabend-Interviews.",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-53 · Welle Lundharde, Studio · **B**",
-  "kopf": [
-   "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-53 · Welle Lundharde, Studio · **B**"
-  ],
-  "zeile": 1476,
-  "art": "text"
- },
- {
-  "name": "Doreen Halskov",
-  "alter": 46,
-  "rolle": "Moderation",
-  "text": "Feste Besetzung: Doreen Halskov (46), Moderation, einzige Angestellte; Timo Reetz (24), Kamera und Schnitt, Rest ehrenamtlich.",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-54 · Lundharde TV, Studio · **B**",
-  "kopf": [
-   "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-54 · Lundharde TV, Studio · **B**"
-  ],
-  "zeile": 1488,
-  "art": "text"
- },
- {
-  "name": "Timo Reetz",
-  "alter": 24,
-  "rolle": "Kamera und Schnitt",
-  "text": "Feste Besetzung: Doreen Halskov (46), Moderation, einzige Angestellte; Timo Reetz (24), Kamera und Schnitt, Rest ehrenamtlich.",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-54 · Lundharde TV, Studio · **B**",
-  "kopf": [
-   "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-54 · Lundharde TV, Studio · **B**"
-  ],
-  "zeile": 1488,
-  "art": "text"
- },
- {
-  "name": "Malik Wessels",
-  "alter": 52,
-  "rolle": "Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie",
-  "text": "Inhaber Malik Wessels (52), Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie.",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-58 · Galerie Speicherlicht · **B**",
-  "kopf": [
-   "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-58 · Galerie Speicherlicht · **B**"
-  ],
-  "zeile": 1523,
-  "art": "text"
- },
- {
-  "name": "Bente Sörensen",
-  "alter": 34,
-  "rolle": "zeigt regionale Nachwuchskünstler",
-  "text": "Inhaberin Bente Sörensen (34), zeigt regionale Nachwuchskünstler, wechselnde Ausstellungen alle sechs Wochen.",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "R-59 · Galerie am Kai · **B**",
-  "kopf": [
-   "Teil A · Reetum",
-   "A 6 · Außerhalb der Mauer",
-   "R-59 · Galerie am Kai · **B**"
-  ],
-  "zeile": 1533,
+  "zeile": 1424,
   "art": "text"
  },
  {
@@ -10167,23 +10167,8 @@
    "B 1 · Domhalbinsel",
    "N-04 · Domhof · **B**"
   ],
-  "zeile": 1702,
+  "zeile": 1695,
   "art": "zelle"
- },
- {
-  "name": "Cornelia Johannsen",
-  "alter": 58,
-  "rolle": "",
-  "text": "Schulleiterin: Cornelia Johannsen (58)",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "N-32 · Sandschule · **C**",
-  "kopf": [
-   "Teil B · Nesborg",
-   "B 6 · Kanal und Brücken",
-   "N-32 · Sandschule · **C**"
-  ],
-  "zeile": 2478,
-  "art": "text"
  },
  {
   "name": "Edith Lützen",
@@ -10194,10 +10179,10 @@
   "abschnitt": "N-33 · Domschule · **C**",
   "kopf": [
    "Teil B · Nesborg",
-   "B 6 · Kanal und Brücken",
+   "B 1 · Domhalbinsel",
    "N-33 · Domschule · **C**"
   ],
-  "zeile": 2489,
+  "zeile": 1752,
   "art": "text"
  },
  {
@@ -10209,10 +10194,10 @@
   "abschnitt": "N-35 · Seniorenresidenz Domblick · **C**",
   "kopf": [
    "Teil B · Nesborg",
-   "B 6 · Kanal und Brücken",
+   "B 2 · Marktviertel",
    "N-35 · Seniorenresidenz Domblick · **C**"
   ],
-  "zeile": 2508,
+  "zeile": 1941,
   "art": "text"
  },
  {
@@ -10224,25 +10209,25 @@
   "abschnitt": "N-36 · Haus am Kurpark · **C**",
   "kopf": [
    "Teil B · Nesborg",
-   "B 6 · Kanal und Brücken",
+   "B 2 · Marktviertel",
    "N-36 · Haus am Kurpark · **C**"
   ],
-  "zeile": 2516,
+  "zeile": 1949,
   "art": "text"
  },
  {
-  "name": "Reiko Ahlborn",
-  "alter": 47,
-  "rolle": "rund 40 Beamte",
-  "text": "Wachleiter: Reiko Ahlborn (47), rund 40 Beamte",
+  "name": "Cornelia Johannsen",
+  "alter": 58,
+  "rolle": "",
+  "text": "Schulleiterin: Cornelia Johannsen (58)",
   "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "N-39 · Polizeiwache Nesborg · **C**",
+  "abschnitt": "N-32 · Sandschule · **C**",
   "kopf": [
    "Teil B · Nesborg",
-   "B 6 · Kanal und Brücken",
-   "N-39 · Polizeiwache Nesborg · **C**"
+   "B 3 · Sandviertel",
+   "N-32 · Sandschule · **C**"
   ],
-  "zeile": 2558,
+  "zeile": 2149,
   "art": "text"
  },
  {
@@ -10254,10 +10239,10 @@
   "abschnitt": "N-40 · Freikirche Nesborg · **B**",
   "kopf": [
    "Teil B · Nesborg",
-   "B 6 · Kanal und Brücken",
+   "B 4 · Sülzviertel",
    "N-40 · Freikirche Nesborg · **B**"
   ],
-  "zeile": 2575,
+  "zeile": 2252,
   "art": "text"
  },
  {
@@ -10269,25 +10254,25 @@
   "abschnitt": "N-40 · Freikirche Nesborg · **B**",
   "kopf": [
    "Teil B · Nesborg",
-   "B 6 · Kanal und Brücken",
+   "B 4 · Sülzviertel",
    "N-40 · Freikirche Nesborg · **B**"
   ],
-  "zeile": 2575,
+  "zeile": 2252,
   "art": "text"
  },
  {
-  "name": "Levke Ahlfsen",
-  "alter": 57,
-  "rolle": "Turmwärterin",
-  "text": "Im Nebenhaus wohnt die Turmwärterin Levke Ahlfsen (57). Die Stelle wird weitergegeben, immer an jemanden aus dem Ort.",
+  "name": "Reiko Ahlborn",
+  "alter": 47,
+  "rolle": "rund 40 Beamte",
+  "text": "Wachleiter: Reiko Ahlborn (47), rund 40 Beamte",
   "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "Bewohnt",
+  "abschnitt": "N-39 · Polizeiwache Nesborg · **C**",
   "kopf": [
-   "Teil C · Der Kreis",
-   "K-02 · Leuchtturm Sandhörn · **A**",
-   "Bewohnt"
+   "Teil B · Nesborg",
+   "B 7 · Außerhalb der Stadt",
+   "N-39 · Polizeiwache Nesborg · **C**"
   ],
-  "zeile": 2735,
+  "zeile": 2591,
   "art": "text"
  },
  {
@@ -10299,9 +10284,26 @@
   "abschnitt": "K-28 · Grundschule Bakendorp · **C**",
   "kopf": [
    "Teil C · Der Kreis",
+   "C 1 · Bakenoog",
    "K-28 · Grundschule Bakendorp · **C**"
   ],
-  "zeile": 2835,
+  "zeile": 2771,
+  "art": "text"
+ },
+ {
+  "name": "Levke Ahlfsen",
+  "alter": 57,
+  "rolle": "Turmwärterin",
+  "text": "Im Nebenhaus wohnt die Turmwärterin Levke Ahlfsen (57). Die Stelle wird weitergegeben, immer an jemanden aus dem Ort.",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "Bewohnt",
+  "kopf": [
+   "Teil C · Der Kreis",
+   "C 2 · Sandhörn",
+   "K-02 · Leuchtturm Sandhörn · **A**",
+   "Bewohnt"
+  ],
+  "zeile": 2833,
   "art": "text"
  },
  {
@@ -10313,23 +10315,10 @@
   "abschnitt": "K-21 · Werft Norderhavn · **B**",
   "kopf": [
    "Teil C · Der Kreis",
+   "C 3 · Norderhavn",
    "K-21 · Werft Norderhavn · **B**"
   ],
-  "zeile": 3212,
-  "art": "text"
- },
- {
-  "name": "Brigitte Asmussen",
-  "alter": 52,
-  "rolle": "",
-  "text": "Schulleiterin: Brigitte Asmussen (52).",
-  "band": "Gebaeudefuehrer_der_Lundharde",
-  "abschnitt": "K-35 · Gemeinschaftsschule Frederikskoog · **B**",
-  "kopf": [
-   "Teil C · Der Kreis",
-   "K-35 · Gemeinschaftsschule Frederikskoog · **B**"
-  ],
-  "zeile": 3321,
+  "zeile": 2988,
   "art": "text"
  },
  {
@@ -10341,9 +10330,10 @@
   "abschnitt": "K-37 · Gerätehaus Langby · **B**",
   "kopf": [
    "Teil C · Der Kreis",
+   "C 4 · Langby",
    "K-37 · Gerätehaus Langby · **B**"
   ],
-  "zeile": 3338,
+  "zeile": 3116,
   "art": "text"
  },
  {
@@ -10355,9 +10345,25 @@
   "abschnitt": "K-37 · Gerätehaus Langby · **B**",
   "kopf": [
    "Teil C · Der Kreis",
+   "C 4 · Langby",
    "K-37 · Gerätehaus Langby · **B**"
   ],
-  "zeile": 3338,
+  "zeile": 3116,
+  "art": "text"
+ },
+ {
+  "name": "Brigitte Asmussen",
+  "alter": 52,
+  "rolle": "",
+  "text": "Schulleiterin: Brigitte Asmussen (52).",
+  "band": "Gebaeudefuehrer_der_Lundharde",
+  "abschnitt": "K-35 · Gemeinschaftsschule Frederikskoog · **B**",
+  "kopf": [
+   "Teil C · Der Kreis",
+   "C 7 · Frederikskoog",
+   "K-35 · Gemeinschaftsschule Frederikskoog · **B**"
+  ],
+  "zeile": 3390,
   "art": "text"
  },
  {

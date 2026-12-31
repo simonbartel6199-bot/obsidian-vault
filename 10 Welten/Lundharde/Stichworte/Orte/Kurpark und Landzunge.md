@@ -24,7 +24,7 @@ Ilse Grabowski (66), Brunnenfrau
 - Verbindungen dieses Teilgebiets: [[Beziehungsnetz_Nesborg|Beziehungsnetz Nesborg]], Abschnitt „Kurpark und Landzunge“
 
 ## Verbunden mit
-- [[Nesborg]] · [[Ilse Grabowski]] · [[Mads Dalgaard]] · [[Petra Hagen]] · [[Jonte Skov]] · [[Hark Hamkens]] · [[Christel Timmermann]] · [[Rolf-Erik Frederiksen]] · [[Promenade]] · [[Kurpark (Nesborg)]]
+- [[Nesborg]] · [[Ilse Grabowski]] · [[Mads Dalgaard]] · [[Petra Hagen]] · [[Jonte Skov]] · [[Hark Hamkens]] · [[Christel Timmermann]] · [[Rolf-Erik Frederiksen]] · [[Promenade]] · [[Kurpark (Nesborg)]] · [[Yachthafen Nesborg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Kurpark und Landzunge]]

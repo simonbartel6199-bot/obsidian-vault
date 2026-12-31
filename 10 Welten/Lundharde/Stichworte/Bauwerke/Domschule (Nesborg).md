@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["N-33", "Domschule"]
-liegt_in: "[[Nesborg]]"
+liegt_in: "[[Domhalbinsel]]"
 nummer: N-33
 stufe: "C"
 stil: "ehemaliges Stiftsgebäude"
@@ -22,7 +22,7 @@ Stil: ehemaliges Stiftsgebäude · Standort: Domhalbinsel · Adresse: Stiftsgass
 - Einzügig, im ehemaligen Stiftsgebäude
 
 ## Verbunden mit
-- [[Nesborg]] · [[Edith Lützen]] · [[Domhalbinsel]] · [[Stiftsgasse]]
+- [[Domhalbinsel]] · [[Edith Lützen]] · [[Stiftsgasse]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-33 · Domschule · C]]

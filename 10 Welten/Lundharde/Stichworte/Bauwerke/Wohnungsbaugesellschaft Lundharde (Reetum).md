@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["R-45"]
-liegt_in: "[[Reetum]]"
+liegt_in: "[[Marktviertel (Reetum)]]"
 nummer: R-45
 stufe: "C"
 zeit: "17. Jahrhundert als Kaufmannshaus"
@@ -23,7 +23,7 @@ Baujahr: 17. Jahrhundert als Kaufmannshaus · Stil: Barock, Diele zu Bürofläch
 - Ehemaliges Kaufmannshaus, Fassade und Treppengiebel unverändert
 
 ## Verbunden mit
-- [[Reetum]] · [[Wohnungsbaugesellschaft Lundharde]] · [[Marion Callsen]] · [[Amtsgasse]]
+- [[Marktviertel (Reetum)]] · [[Wohnungsbaugesellschaft Lundharde]] · [[Marion Callsen]] · [[Amtsgasse]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-45 · Wohnungsbaugesellschaft Lundharde · C]]
