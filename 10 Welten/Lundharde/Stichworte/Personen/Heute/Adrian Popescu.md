@@ -7,10 +7,7 @@ aliases: ["LU-P-00683"]
 alter: 35
 viertel: []
 organisation: []
-rolle: "Angestellter auf der Ostkoppel"
-ort: ["[[Ostkoppel]]"]
-ort_art: "Wohnung"
-wohnort: ["[[Ostkoppel]]"]
+rolle: "Rumäne"
 quelle: ["Hoefebuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -19,13 +16,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Angestellter auf der Ostkoppel
+35 Jahre · Rumäne
 
 ## Stichworte
-- kommt aus Rumänien und arbeitet seit sechs Jahren fest auf dem Hof
+- Dazu Adrian Popescu (35), Rumäne, seit sechs Jahren fest angestellt
 
 ## Verbunden mit
-- [[Ostkoppel]]
+- 
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 15 · Ostkoppel]]

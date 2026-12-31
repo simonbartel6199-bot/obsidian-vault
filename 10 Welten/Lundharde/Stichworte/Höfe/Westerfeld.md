@@ -11,17 +11,16 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 17 · konventioneller Ackerbau. Westerfeld liegt auf der Geest zwischen Marsch und Heide und hat mit sechs Schlägen die meiste Ackerfläche am Westufer
+Hof 17 · Auf der Geest zwischen Marsch und Heide, mit sechs Ackerschlägen — die meiste Ackerfläche am Westufer
 
 ## Stichworte
-- Größe: 210 ha, teils eigen, teils gepachtet
-- Verkauf: Handel, ein Teil des Hafers an eine Mühle
-- Adresse: Westerfeld 1
-- Entfernung: 9,5 km nach Langby, 18,3 km nach Reetum
-- Nachbarhöfe: Heidkate 2,9 km, Wiesenkamp 3,0 km
+- Der Hof: Hofplatz in Reihe: Wohnhaus von 1878 mit Krüppelwalmdach, dahinter die alte Scheune, heute Werkstatt, und zwei große Maschinenhallen von 1994 und 2012. Am Rand drei Getreidesilos mit Trocknungsanlage — die einzigen im Kreis, die auch Nachbarn nutzen dürfen
+- Der Betrieb: 210 Hektar konventioneller Ackerbau, teils eigen, teils gepachtet: Winterweizen, Wintergerste, Roggen und Hafer in Fruchtfolge, dazu ein Schlag Ackerbohnen als Unterbrechung
+- Die Leute: Hein Klausen (57) in vierter Generation
+- Was den Hof ausmacht: Die Trocknung ist der eigentliche Wert
 
 ## Verbunden mit
-- [[Hein Klausen]] · [[Miriam Klausen]] · [[Vincent Klausen]] · [[Reetum]] · [[Langby]] · [[Geest]] · [[Marsch]] · [[Heidkate]] · [[Wiesenkamp]]
+- [[Reetum]] · [[Langby]] · [[Geest]] · [[Marsch]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 17 · Westerfeld]]

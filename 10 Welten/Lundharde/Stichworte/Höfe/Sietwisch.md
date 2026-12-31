@@ -11,18 +11,17 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 20 · Milchvieh. Der Name ist plattdeutsch, „siet“ heißt niedrig und „Wisch“ heißt Wiese
+Hof 20 · Südlich der A 34, 13,7 km nach Nesborg
 
 ## Stichworte
-- Größe: 140 Milchkühe mit Nachzucht, Grünland und drei Ackerschläge
-- Verkauf: Molkerei, ein kleiner Teil als Rohmilch am Automaten
-- Adresse: Sietwisch 1 (Wohnhaus), 2 (Altenteil)
-- Entfernung: 13,7 km nach Nesborg, 30,7 km nach Osterlund
-- Nachbarhöfe: Heidhof 3,3 km, Bargenhof 3,4 km
-- Windgenossenschaft: Räder auf eigenem Land
+- Der Hof: Langgestreckte Anlage entlang des Weges: Wohnhaus von 1936, dahinter der Boxenlaufstall von 1998 mit Anbau von 2015, daneben zwei Fahrsilos, ein Hochsilo und die Grübe
+- Der Betrieb: 140 Milchkühe plus Nachzucht
+- Windpark Geestrücken: Auf dem Geestrücken stehen Windräder der Genossenschaft, an der der Hof beteiligt ist — die Pacht ist ein verlässlicher Nebenerlös, der nicht vom Wetter der Saison abhängt
+- Die Leute: Heiko Witt (52) in dritter Generation, seine Frau Kathrin (48) macht Buchhaltung, Kalbinnenaufzucht und den Milchautomaten
+- Was den Hof ausmacht: Milch ist das einzige Erzeugnis im Kreis, das täglich weg muss — das bestimmt alles
 
 ## Verbunden mit
-- [[Heiko Witt]] · [[Jannik Witt]] · [[Kathrin Witt]] · [[Wilhelm Witt]] · [[Nesborg]] · [[Osterlund]] · [[Heidhof]] · [[Bargenhof]]
+- [[Wilhelm Witt]] · [[Nesborg]] · [[Frau Kathrin]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 20 · Sietwisch]]

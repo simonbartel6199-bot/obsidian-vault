@@ -53,7 +53,7 @@ Ausgelagertes Buch zum *Stadtbuch Nesborg* — die gelbe Hälfte des Doppelkapit
 | Stand | Betrieb | Wer steht dort |
 |---|---|---|
 | **Fisch** | vom Lundsee, direkt von den Booten | Renate Timmermann (58) — seit dreiundzwanzig Jahren an derselben Stelle; sie sagt jedem, welches Boot den Fisch gebracht hat |
-| **Gemüse** | Bargenhof, südlich der A 34 | Karsten Thomsen (49) |
+| **Gemüse** | Bargenhof, nördlich der A 34 | Karsten Thomsen (49) |
 | **Eier** | Wiesenkamp am Westufer — Bio | Theresa Freerks-Rasmussen (45) |
 | **Honig** | Heidkate am Westufer | Focko Eilts (52) |
 | **Käse** | Nordauwisch — Büffelmozzarella und Schnittkäse | Carolin Uken (41) |

@@ -7,7 +7,7 @@ aliases: ["LU-P-00629"]
 alter: 63
 viertel: []
 organisation: []
-rolle: "Älteste der Kirche Frederikskoog"
+rolle: "Älteste: Tine Sietsma (63)"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]
@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-63 Jahre · Älteste der Kirche Frederikskoog
+63 Jahre
 
 ## Stichworte
+- Älteste: Tine Sietsma (63)
 
 ## Verbunden mit
-- [[Kirche Frederikskoog]]
+- [[Marleen Woltering]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#Frederikskoog]]
+- [[Gemeindebuch_der_Lundharde#08 · Frederikskoog]]

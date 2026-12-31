@@ -11,17 +11,16 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 3 · Raps, Kartoffeln und Mais. Der Hof liegt am Ostrand des Kreises, mit Flächen auf beiden Seiten der Grenze
+Hof 3 · Unmittelbar an der Kreisgrenze, mit Flächen auf beiden Seiten — 40 der 180 Hektar sind jenseits der Grenze gepachtet, was für den Betrieb zwei Kreisverwaltungen bedeutet
 
 ## Stichworte
-- Größe: rund 180 ha, davon 40 im Nachbarkreis gepachtet
-- Verkauf: Kartoffeln an den Handel, Raps an die Ölmühle, Mais zum Teil an eine Biogasanlage außerhalb des Kreises
-- Adresse: Grenzkamp 1
-- Entfernung: 24,7 km nach Nesborg, der weiteste Weg aller Höfe in die nächste Stadt
-- Nachbarhöfe: Höhenkate 3,8 km, Nordermarsch 4,5 km
+- Der Hof: Winkelhof — Wohnhaus und Wirtschaftsgebäude im rechten Winkel, davor eine offene Maschinenfläche
+- Der Betrieb: Rund 180 Hektar, davon 40 gepachtet im Nachbarkreis
+- Die Leute: Uwe Christiansen (54) führt den Betrieb, seine Frau Bettina (51) macht die Buchhaltung und arbeitet nebenher als Steuerfachangestellte für zwei andere Höfe
+- Was den Hof ausmacht: Die Grenzlage ist Alltag: zwei Kreisverwaltungen, zwei Landwirtschaftskammern, zwei Sätze Formulare
 
 ## Verbunden mit
-- [[Bettina Christiansen]] · [[Lars Christiansen]] · [[Uwe Christiansen]] · [[Nesborg]] · [[Höhenkate]] · [[Nordermarsch]]
+- [[Frau Bettina]] · [[Höhenkate]] · [[Rohrkamp]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 3 · Grenzkamp]]

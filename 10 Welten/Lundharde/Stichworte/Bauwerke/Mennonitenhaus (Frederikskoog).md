@@ -32,5 +32,4 @@ Baujahr: 1687, mit dem Ort selbst · Stil: niederländisches Kaufmannshaus · St
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-13 · Mennonitenhaus · A]]
 - [[Dorfbuch_Frederikskoog#Bauten am Ort]]
-- [[Gemeindebuch_der_Lundharde#6 · Die Mennonitengemeinde Frederikskoog]]
 - [[Vereinsbuch_der_Lundharde#Mennonitischer Gemeindeverein]]

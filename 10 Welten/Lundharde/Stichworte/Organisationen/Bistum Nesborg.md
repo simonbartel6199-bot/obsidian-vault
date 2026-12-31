@@ -12,17 +12,16 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Konrad Steinkamp (63), Bischof von Nesborg — steht dem Bistum seit elf Jahren vor und führt die fünf katholischen Pfarreien des Kreises als gemeinsamen Pfarrverband
+Bischof Konrad Steinkamp (63) steht dem Bistum seit elf Jahren vor, Sitz im Domhof
 
 ## Stichworte
-- Ansgar Kirchhoff (57), Dompropst — führt das Domkapitel und verwaltet das Kirchengut
-- Christine Sengbusch (44), Domkapellmeisterin — leitet Domchor und Domsingschule
-- Fiete Havermann (29), Domorganist — bringt zeitgenössische Orgelmusik in die Gottesdienste, ohne die alten Choräle zu verdrängen
-- Die Domgemeinde ist spürbar jünger als die drei Pfarreien der Stadt
-- Zu Ostern predigt der Bischof selbst
+- Dom St. Petri (Bischofskirche): Dompropst Ansgar Kirchhoff (57) — führt das Domkapitel, verwaltet das Kirchengut
+- St. Marien: Pfarrer Johannes Homann (58)
+- St. Laurentius: Pfarrer Klemens Brockhaus (52) — größte der drei Pfarrkirchen
+- St. Katharinen: Pfarrer Ludger Kleefisch (60) — schlichteste der drei
 
 ## Verbunden mit
-- [[Nesborg]] · [[Konrad Steinkamp]] · [[Ansgar Kirchhoff]] · [[Christine Sengbusch]] · [[Fiete Havermann]]
+- [[Nesborg]] · [[Konrad Steinkamp]] · [[Ansgar Kirchhoff]] · [[Christine Sengbusch]] · [[Fiete Havermann]] · [[Johannes Homann]] · [[Hedwig Trentmann]] · [[Ottilie Diekmann]] · [[Klemens Brockhaus]] · [[Anselm Lindemann]] · [[Bertram Ostendorf]] · [[Ludger Kleefisch]] · [[Adelheid Wilming]] · [[Winfried Kortmann]] · [[Dom St. Petri (Nesborg)]] · [[St. Marien (Nesborg)]] · [[St. Laurentius (Nesborg)]] · [[St. Katharinen (Nesborg)]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#2 · Bistum Nesborg und Dom]]
+- [[Gemeindebuch_der_Lundharde#02 · Bistum Nesborg]]

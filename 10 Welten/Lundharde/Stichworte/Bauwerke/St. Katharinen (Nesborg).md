@@ -29,9 +29,8 @@ Baujahr: Mittelalter, Wiederaufbau nach 1683 · Stil: Backsteingotik, nüchtern 
 - Die Patronin: Katharina, Patronin der Handwerker und Müller — passend zum Viertel, in dem die Werkstätten sitzen
 
 ## Verbunden mit
-- [[Sülzviertel]] · [[Malerstraße]] · [[Erstkommunion]] · [[Adelheid Wilming]] · [[Ludger Kleefisch]] · [[Winfried Kortmann]]
+- [[Sülzviertel]] · [[Malerstraße]] · [[Erstkommunion]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-15 · St. Katharinen · A]]
-- [[Gemeindebuch_der_Lundharde#St. Katharinen, Nesborg]]
 - [[Stadtbuch_Nesborg#Die drei Pfarrkirchen]]

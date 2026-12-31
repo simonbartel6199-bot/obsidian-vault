@@ -17,7 +17,7 @@ Der Sandboden ist nährstoffarm und durchlässig, was hier wächst, wächst lang
 - Heide bleibt nur Heide, wenn sie beweidet oder gepflegt wird
 
 ## Verbunden mit
-- 
+- [[Westerfeld]]
 
 ## Fundstellen
 - [[Natur_und_Wetter_der_Lundharde#Die Geest]]

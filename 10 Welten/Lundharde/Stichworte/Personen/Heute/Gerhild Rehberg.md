@@ -7,7 +7,7 @@ aliases: ["LU-P-00612"]
 alter: 58
 viertel: []
 organisation: []
-rolle: "Vorsitzende des Pfarrgemeinderats St"
+rolle: "Pfarrgemeinderat-Vorsitz: Gerhild Rehberg (58)"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]
@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Vorsitzende des Pfarrgemeinderats St. Jürgen
+58 Jahre
 
 ## Stichworte
+- Pfarrgemeinderat-Vorsitz: Gerhild Rehberg (58)
 
 ## Verbunden mit
-- [[St. Jürgen (Reetum)]]
+- [[Theodor Pauls]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#St. Jürgen, Reetum]]
+- [[Gemeindebuch_der_Lundharde#03 · St. Jürgen (Reetum)]]

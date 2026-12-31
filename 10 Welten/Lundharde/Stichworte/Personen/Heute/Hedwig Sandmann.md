@@ -7,7 +7,7 @@ aliases: ["LU-P-00614"]
 alter: 63
 viertel: []
 organisation: []
-rolle: "Vorsitzende des Pfarrgemeinderats St"
+rolle: "Pfarrgemeinderat-Vorsitz: Hedwig Sandmann (63)"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]
@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-63 Jahre · Vorsitzende des Pfarrgemeinderats St. Gertrud
+63 Jahre
 
 ## Stichworte
+- Pfarrgemeinderat-Vorsitz: Hedwig Sandmann (63)
 
 ## Verbunden mit
-- [[St. Gertrud (Reetum)]]
+- [[Aloys Terbeck]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#St. Gertrud, Reetum]]
+- [[Gemeindebuch_der_Lundharde#04 · St. Gertrud (Reetum)]]

@@ -11,17 +11,16 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 11 · Schäferei. Die Höhenkate liegt am Fuß der Hügel, deren Hänge direkt hinter dem Hof ansteigen
+Hof 11 · 3,8 km westlich von Grenzkamp, aber ganz anderes Gelände
 
 ## Stichworte
-- Größe: rund 400 Mutterschafe (Weiße Hornlose Heidschnucke), zwei Ackerschläge für Heu und Kraftfutter
-- Verkauf: Lammfleisch ab Hof und auf dem Wochenmarkt Reetum, dazu Wolle
-- Adresse: Höhenkate 1
-- Entfernung: 21,5 km nach Nesborg
-- Nachbarhöfe: Nordermarsch 3,2 km, Grenzkamp 3,8 km
+- Der Hof: Kein geschlossener Hof, sondern drei einzelne Gebäude am Hangfuß: das reetgedeckte Wohnhaus von 1782, der lange Schafstall aus den Sechzigern, ein Schuppen
+- Der Betrieb: Rund 400 Mutterschafe der Rasse Weiße Hornlose Heidschnucke, dazu Lämmer
+- Die Leute: Hark Detlefsen (61) hütet seit vierzig Jahren, sein Vater davor — der einzige hauptberufliche Schäfer im Kreis
+- Was den Hof ausmacht: Die Hänge, die Christiansen nicht bewirtschaften könnte, sind hier die Grundlage
 
 ## Verbunden mit
-- [[Almuth Detlefsen]] · [[Hark Detlefsen]] · [[Nis Jacobsen]] · [[Reetum]] · [[Nesborg]] · [[Nordermarsch]] · [[Grenzkamp]]
+- [[Nis Jacobsen]] · [[Grenzkamp]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 11 · Höhenkate]]

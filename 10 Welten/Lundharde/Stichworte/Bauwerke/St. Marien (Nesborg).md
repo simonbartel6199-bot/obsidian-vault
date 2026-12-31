@@ -25,9 +25,8 @@ St. Marien
 - Der Wirtschaftshofrest: Einstöckiger Backsteinbau mit Segmentbogentoren, heute Gemeindehaus
 
 ## Verbunden mit
-- [[Marktviertel (Nesborg)]] · [[Erstkommunion]] · [[Hedwig Trentmann]] · [[Johannes Homann]] · [[Ottilie Diekmann]]
+- [[Marktviertel (Nesborg)]] · [[Erstkommunion]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-08 · St. Marien · A]]
-- [[Gemeindebuch_der_Lundharde#St. Marien, Nesborg]]
 - [[Stadtbuch_Nesborg#Die drei Pfarrkirchen]]

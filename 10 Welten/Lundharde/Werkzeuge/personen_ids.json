@@ -1,6 +1,6 @@
 {
  "kuerzel": "LU",
- "naechste": 1054,
+ "naechste": 1044,
  "weltjahr": 2026,
  "personen": [
   {
@@ -1084,7 +1084,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Elektriker; Elektriker in Osterlund"
+   "rolle": "Elektriker"
   },
   {
    "id": "LU-P-00109",
@@ -1765,7 +1765,7 @@
    "geburtsjahr": 1987,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Freikirche; Pastor der Freikirche Nesborg"
+   "rolle": "Freikirche; Pastor"
   },
   {
    "id": "LU-P-00177",
@@ -2145,7 +2145,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bäuerin auf dem Bargenhof"
+   "rolle": "Gemüse"
   },
   {
    "id": "LU-P-00215",
@@ -2155,7 +2155,7 @@
    "geburtsjahr": 1999,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Obstbauer am Sünnenhang"
+   "rolle": "Obst und Saft"
   },
   {
    "id": "LU-P-00216",
@@ -2165,7 +2165,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leiterin der Räucherei auf dem Bekhof"
+   "rolle": "Räucherfisch"
   },
   {
    "id": "LU-P-00217",
@@ -2175,7 +2175,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bäuerin auf Aumarsch"
+   "rolle": "Käse"
   },
   {
    "id": "LU-P-00218",
@@ -2185,7 +2185,7 @@
    "geburtsjahr": 1971,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bäuerin auf Nordermarsch"
+   "rolle": "Fleisch und Wurst"
   },
   {
    "id": "LU-P-00219",
@@ -2195,7 +2195,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bäuerin auf der Höhenkate"
+   "rolle": "Lamm"
   },
   {
    "id": "LU-P-00220",
@@ -2205,7 +2205,7 @@
    "geburtsjahr": 1978,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Imkerin auf der Heidkate"
+   "rolle": "Honig"
   },
   {
    "id": "LU-P-00221",
@@ -2635,7 +2635,7 @@
    "geburtsjahr": 1965,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "St. Gertrud; Pfarrer an St. Gertrud"
+   "rolle": "St. Gertrud; Pfarrer"
   },
   {
    "id": "LU-P-00264",
@@ -2645,7 +2645,7 @@
    "geburtsjahr": 1969,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Den danske Menighed; Pastorin der Den danske Menighed; Pastorin"
+   "rolle": "Den danske Menighed; Pastorin"
   },
   {
    "id": "LU-P-00265",
@@ -2745,7 +2745,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Gemüsebauer auf dem Bargenhof"
+   "rolle": "Gemüse"
   },
   {
    "id": "LU-P-00275",
@@ -2755,7 +2755,7 @@
    "geburtsjahr": 1981,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leiterin der Packstelle auf dem Wiesenkamp"
+   "rolle": "Eier"
   },
   {
    "id": "LU-P-00276",
@@ -2765,7 +2765,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Imkermeister auf der Heidkate"
+   "rolle": "Honig"
   },
   {
    "id": "LU-P-00277",
@@ -2775,7 +2775,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Molkereifachfrau auf Nordauwisch"
+   "rolle": "Käse"
   },
   {
    "id": "LU-P-00278",
@@ -2785,7 +2785,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Baumschulgärtner auf dem Werderkamp"
+   "rolle": "Gehölze, Stauden und Urkorn"
   },
   {
    "id": "LU-P-00279",
@@ -2805,7 +2805,7 @@
    "geburtsjahr": 1966,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bäuerin auf der Aukoppel"
+   "rolle": "Gänse und Enten, Oktober bis Dezember"
   },
   {
    "id": "LU-P-00281",
@@ -2946,7 +2946,7 @@
    "geburtsjahr": 1965,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Älteste; Älteste der Mennonitengemeinde"
+   "rolle": "Älteste"
   },
   {
    "id": "LU-P-00295",
@@ -3086,7 +3086,7 @@
    "geburtsjahr": 1979,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pastorin; Pastorin für Langby und Sandhörn"
+   "rolle": "Pastorin"
   },
   {
    "id": "LU-P-00309",
@@ -3146,7 +3146,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pastorin; Pastorin für Osterlund und Holtum"
+   "rolle": "Pastorin"
   },
   {
    "id": "LU-P-00315",
@@ -3166,7 +3166,7 @@
    "geburtsjahr": 1947,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Älteste des Orts; Vorsitzende des Kirchenvorstands für Osterlund und Holtum"
+   "rolle": "Älteste des Orts; bereits als Älteste des Ortes etabliert — übernimmt hier zusätzlich de"
   },
   {
    "id": "LU-P-00317",
@@ -5888,8 +5888,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Tobias Grothe.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Vorsitzender des Ältestenrats der Freikirche"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00596",
@@ -5929,7 +5928,7 @@
    "geburtsjahr": 1963,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Bischof von Nesborg; Bischof"
+   "rolle": "Bischof"
   },
   {
    "id": "LU-P-00600",
@@ -5948,8 +5947,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Fiete Havermann.md",
    "geburtsjahr": 1997,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Domorganist"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00602",
@@ -5959,7 +5957,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pfarrer an St. Marien"
+   "rolle": "Pfarrer; Pfarrer an St. Marien"
   },
   {
    "id": "LU-P-00603",
@@ -5968,8 +5966,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Hedwig Trentmann.md",
    "geburtsjahr": 1965,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Vorsitzende des Pfarrgemeinderats St. Marien"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00604",
@@ -5978,8 +5975,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Ottilie Diekmann.md",
    "geburtsjahr": 1959,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Küsterin an St. Marien"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00605",
@@ -5989,7 +5985,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pfarrer an St. Laurentius"
+   "rolle": "Pfarrer; Pfarrer an St. Laurentius"
   },
   {
    "id": "LU-P-00606",
@@ -5998,8 +5994,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Anselm Lindemann.md",
    "geburtsjahr": 1967,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Vorsitzender des Pfarrgemeinderats St. Laurentius"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00607",
@@ -6008,8 +6003,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Bertram Ostendorf.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Organist an St. Laurentius"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00608",
@@ -6019,7 +6013,7 @@
    "geburtsjahr": 1966,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pfarrer an St. Katharinen"
+   "rolle": "Pfarrer; Pfarrer an St. Katharinen"
   },
   {
    "id": "LU-P-00609",
@@ -6028,8 +6022,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Adelheid Wilming.md",
    "geburtsjahr": 1961,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Vorsitzende des Pfarrgemeinderats St. Katharinen"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00610",
@@ -6038,8 +6031,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Winfried Kortmann.md",
    "geburtsjahr": 1963,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Küster an St. Katharinen"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00611",
@@ -6049,7 +6041,7 @@
    "geburtsjahr": 1971,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pfarrer an St. Jürgen"
+   "rolle": "Pfarrer; Pfarrer an St. Jürgen"
   },
   {
    "id": "LU-P-00612",
@@ -6058,8 +6050,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Gerhild Rehberg.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Vorsitzende des Pfarrgemeinderats St. Jürgen"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00613",
@@ -6068,8 +6059,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Roswitha Winkelmann.md",
    "geburtsjahr": 1962,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Küsterin an St. Jürgen"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00614",
@@ -6078,8 +6068,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Hedwig Sandmann.md",
    "geburtsjahr": 1963,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Vorsitzende des Pfarrgemeinderats St. Gertrud"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00615",
@@ -6088,8 +6077,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Valentin Krey.md",
    "geburtsjahr": 1987,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Küster und Organist an St. Gertrud"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00616",
@@ -6099,7 +6087,7 @@
    "geburtsjahr": 1992,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pastorin an der Marienkirche"
+   "rolle": "Pastorin; Pastorin an der Marienkirche"
   },
   {
    "id": "LU-P-00617",
@@ -6108,8 +6096,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Jasper Buhrmann.md",
    "geburtsjahr": 1988,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Vorsitzender des Kirchenvorstands der Marienkirche"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00618",
@@ -6118,8 +6105,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Finn Isernhagen.md",
    "geburtsjahr": 1999,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Organist an der Marienkirche"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00619",
@@ -6129,7 +6115,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kantorin an der Marienkirche; Kantorin"
+   "rolle": "Kantorin"
   },
   {
    "id": "LU-P-00620",
@@ -6139,7 +6125,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pastorin an der Nikolaikirche"
+   "rolle": "Pastorin; Pastorin an der Nikolaikirche"
   },
   {
    "id": "LU-P-00621",
@@ -6148,8 +6134,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Grete Kollmar.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Vorsitzende des Kirchenvorstands der Nikolaikirche"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00622",
@@ -6158,8 +6143,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Helle Drage.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Älteste der Nikolaikirche"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00623",
@@ -6168,8 +6152,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Christin Elskop.md",
    "geburtsjahr": 1993,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Küsterin und Organistin an der Nikolaikirche"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00624",
@@ -6178,8 +6161,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Larissa Kessler.md",
    "geburtsjahr": 1985,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Älteste der Freikirche"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00625",
@@ -6189,7 +6171,7 @@
    "geburtsjahr": 2000,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Gitarrist und Sänger der Freikirchenband"
+   "rolle": "Gitarre und Gesang"
   },
   {
    "id": "LU-P-00626",
@@ -6199,7 +6181,7 @@
    "geburtsjahr": 1997,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Keyboarderin der Freikirchenband"
+   "rolle": "Keyboard — beide auch in der Jugendarbeit aktiv"
   },
   {
    "id": "LU-P-00627",
@@ -6209,7 +6191,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pastorin; Pastorin in Frederikskoog"
+   "rolle": "Pastorin"
   },
   {
    "id": "LU-P-00628",
@@ -6218,8 +6200,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Hidde Kamphuis.md",
    "geburtsjahr": 1970,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Vorsitzender des Kirchenvorstands in Frederikskoog"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00629",
@@ -6228,8 +6209,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Tine Sietsma.md",
    "geburtsjahr": 1963,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Älteste der Kirche Frederikskoog"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00630",
@@ -6238,8 +6218,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Gijs Everding.md",
    "geburtsjahr": 1988,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Organist und Küster in Frederikskoog"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00631",
@@ -6248,8 +6227,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Jorrit Andela.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Prediger der Mennonitengemeinde"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00632",
@@ -6258,8 +6236,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Pieter Dijkema.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Diakon der Mennonitengemeinde"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00633",
@@ -6268,8 +6245,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Silke-Maria Piening.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Vorsitzende des Kirchenvorstands in Langby"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00634",
@@ -6278,8 +6254,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Wibke Sohrmann.md",
    "geburtsjahr": 1960,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Älteste der Schifferkirche Langby"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00635",
@@ -6288,8 +6263,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Tord Hemme.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Küster und Organist in Langby"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00636",
@@ -6298,8 +6272,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Folke Edzards.md",
    "geburtsjahr": 1965,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Vorsitzender des Kirchenvorstands in Sandhörn"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00637",
@@ -6308,8 +6281,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Marret Gerkens.md",
    "geburtsjahr": 1958,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Älteste der Kirche Sandhörn"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00638",
@@ -6318,8 +6290,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Siebke Cornelißen.md",
    "geburtsjahr": 1976,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Küsterin in Sandhörn"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00639",
@@ -6329,7 +6300,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pastorin in Bakendorp; Pastorin"
+   "rolle": "Pastorin"
   },
   {
    "id": "LU-P-00640",
@@ -6338,8 +6309,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Erk Detken.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Vorsitzender des Kirchenvorstands in Bakendorp"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00641",
@@ -6348,8 +6318,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sietske Harbers.md",
    "geburtsjahr": 1960,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Älteste der Kirche Bakendorp"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00642",
@@ -6358,8 +6327,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Wiete Ockens.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Küsterin in Bakendorp"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00643",
@@ -6554,12 +6522,11 @@
   {
    "id": "LU-P-00662",
    "seit": "2026-12-30",
-   "name": "Thies Brodersen",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Thies Brodersen.md",
+   "name": "Leute. Thies Brodersen",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Thies Brodersen.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Bauer auf Nordermarsch"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00663",
@@ -6579,47 +6546,43 @@
    "geburtsjahr": 1992,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Angestellter auf Nordermarsch"
+   "rolle": "angestellt"
   },
   {
    "id": "LU-P-00665",
    "seit": "2026-12-30",
-   "name": "Uwe Christiansen",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Uwe Christiansen.md",
+   "name": "Leute. Uwe Christiansen",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Uwe Christiansen.md",
    "geburtsjahr": 1972,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Bauer auf Grenzkamp"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00666",
    "seit": "2026-12-30",
-   "name": "Bettina Christiansen",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Bettina Christiansen.md",
+   "name": "Frau Bettina",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Frau Bettina.md",
    "geburtsjahr": 1975,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Steuerfachangestellte"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00667",
    "seit": "2026-12-30",
-   "name": "Lars Christiansen",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Lars Christiansen.md",
+   "name": "Sohn Lars",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sohn Lars.md",
    "geburtsjahr": 2000,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Landwirt auf Grenzkamp"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00668",
    "seit": "2026-12-30",
-   "name": "Hark Detlefsen",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Hark Detlefsen.md",
+   "name": "Leute. Hark Detlefsen",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Hark Detlefsen.md",
    "geburtsjahr": 1965,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Schäfer auf der Höhenkate"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00669",
@@ -6629,7 +6592,7 @@
    "geburtsjahr": 2002,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Auszubildender auf der Höhenkate"
+   "rolle": "Auszubildender"
   },
   {
    "id": "LU-P-00670",
@@ -6638,18 +6601,16 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Karsten Thomsen.md",
    "geburtsjahr": 1977,
    "zeit": null,
-   "status": "verwaist",
-   "verwaist_seit": "2026-12-31"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00671",
    "seit": "2026-12-30",
-   "name": "Greta Thomsen",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Greta Thomsen.md",
+   "name": "Tochter Greta",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Tochter Greta.md",
    "geburtsjahr": 2009,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Schülerin in Reetum"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00672",
@@ -6659,17 +6620,16 @@
    "geburtsjahr": 1988,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Angestellter auf dem Bargenhof"
+   "rolle": "fest angestellt"
   },
   {
    "id": "LU-P-00673",
    "seit": "2026-12-30",
-   "name": "Katja Sander",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Katja Sander.md",
+   "name": "Leute. Katja Sander",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Katja Sander.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Pferdewirtin auf dem Heidhof"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00674",
@@ -6678,8 +6638,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Tochter Frida.md",
    "geburtsjahr": 2011,
    "zeit": null,
-   "status": "verwaist",
-   "verwaist_seit": "2026-12-31"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00675",
@@ -6688,8 +6647,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sohn Mats.md",
    "geburtsjahr": 2014,
    "zeit": null,
-   "status": "verwaist",
-   "verwaist_seit": "2026-12-31"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00676",
@@ -6699,37 +6657,34 @@
    "geburtsjahr": 2003,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Auszubildende auf dem Heidhof"
+   "rolle": "Auszubildende"
   },
   {
    "id": "LU-P-00677",
    "seit": "2026-12-30",
-   "name": "Heiko Witt",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Heiko Witt.md",
+   "name": "Leute. Heiko Witt",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Heiko Witt.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Milchbauer auf Sietwisch"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00678",
    "seit": "2026-12-30",
-   "name": "Kathrin Witt",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Kathrin Witt.md",
+   "name": "Frau Kathrin",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Frau Kathrin.md",
    "geburtsjahr": 1978,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Bäuerin auf Sietwisch"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00679",
    "seit": "2026-12-30",
-   "name": "Jannik Witt",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Jannik Witt.md",
+   "name": "Sohn Jannik",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sohn Jannik.md",
    "geburtsjahr": 2002,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Landwirt auf Sietwisch"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00680",
@@ -6739,27 +6694,25 @@
    "geburtsjahr": 1945,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Altbauer auf Sietwisch"
+   "rolle": "Der Großvater"
   },
   {
    "id": "LU-P-00681",
    "seit": "2026-12-30",
-   "name": "Olaf Naumann",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Olaf Naumann.md",
+   "name": "Leute. Olaf Naumann",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Olaf Naumann.md",
    "geburtsjahr": 1970,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Schweinemäster auf der Ostkoppel"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00682",
    "seit": "2026-12-30",
-   "name": "Maik Naumann",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Maik Naumann.md",
+   "name": "Sohn Maik",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sohn Maik.md",
    "geburtsjahr": 1998,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Landwirt auf der Ostkoppel"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00683",
@@ -6769,77 +6722,71 @@
    "geburtsjahr": 1991,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Angestellter auf der Ostkoppel"
+   "rolle": "Rumäne"
   },
   {
    "id": "LU-P-00684",
    "seit": "2026-12-30",
-   "name": "Sievert Ricklefs",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sievert Ricklefs.md",
+   "name": "Leute. Sievert Ricklefs",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Sievert Ricklefs.md",
    "geburtsjahr": 1963,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Geflügelbauer auf der Aukoppel"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00685",
    "seit": "2026-12-30",
-   "name": "Wilhelmine Ricklefs",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Wilhelmine Ricklefs.md",
+   "name": "Tochter Wilhelmine",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Tochter Wilhelmine.md",
    "geburtsjahr": 1992,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Physiotherapeutin in Nesborg"
+   "rolle": "von allen Wilma gerufen"
   },
   {
    "id": "LU-P-00686",
    "seit": "2026-12-30",
-   "name": "Frerk Wessels",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Frerk Wessels.md",
+   "name": "Leute. Frerk Wessels",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Frerk Wessels.md",
    "geburtsjahr": 1969,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Reetbauer auf dem Rohrkamp"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00687",
    "seit": "2026-12-30",
-   "name": "Okko Wessels",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Okko Wessels.md",
+   "name": "Sohn Okko",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sohn Okko.md",
    "geburtsjahr": 1996,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Dachdecker in Nesborg"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00688",
    "seit": "2026-12-30",
-   "name": "Onno Thiessen",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Onno Thiessen.md",
+   "name": "Leute. Onno Thiessen",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Onno Thiessen.md",
    "geburtsjahr": 1975,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Fischwirt auf dem Bekhof"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00689",
    "seit": "2026-12-30",
-   "name": "Roland Bergmann",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Roland Bergmann.md",
+   "name": "Leute. Roland Bergmann",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Roland Bergmann.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Obstbauer am Sünnenhang"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00690",
    "seit": "2026-12-30",
-   "name": "Verena Bergmann",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Verena Bergmann.md",
+   "name": "Tochter Verena",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Tochter Verena.md",
    "geburtsjahr": 1995,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Agraringenieurin bei der Landwirtschaftskammer"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00691",
@@ -6848,8 +6795,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sohn Marvin.md",
    "geburtsjahr": 1999,
    "zeit": null,
-   "status": "verwaist",
-   "verwaist_seit": "2026-12-31"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00692",
@@ -6858,8 +6804,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Judith Riedel.md",
    "geburtsjahr": 1980,
    "zeit": null,
-   "status": "verwaist",
-   "verwaist_seit": "2026-12-31"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00693",
@@ -6868,8 +6813,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Robin Nagel.md",
    "geburtsjahr": 1977,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Bauer auf Aumarsch"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00694",
@@ -6878,18 +6822,16 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Kinder Lotta.md",
    "geburtsjahr": 2007,
    "zeit": null,
-   "status": "verwaist",
-   "verwaist_seit": "2026-12-31"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00695",
    "seit": "2026-12-30",
-   "name": "Marvin Reuter",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Marvin Reuter.md",
+   "name": "Leute. Marvin Reuter",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Marvin Reuter.md",
    "geburtsjahr": 1985,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Betreiber des Ferienhofs Seekante"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00696",
@@ -6898,8 +6840,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Kinder Nora.md",
    "geburtsjahr": 2015,
    "zeit": null,
-   "status": "verwaist",
-   "verwaist_seit": "2026-12-31"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00697",
@@ -6908,118 +6849,106 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Focko Eilts.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "verwaist",
-   "verwaist_seit": "2026-12-31"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00698",
    "seit": "2026-12-30",
-   "name": "Lennart Eilts",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Lennart Eilts.md",
+   "name": "Sohn Lennart",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sohn Lennart.md",
    "geburtsjahr": 2004,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Imkerlehrling in Niedersachsen"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00699",
    "seit": "2026-12-30",
-   "name": "Hein Klausen",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Hein Klausen.md",
+   "name": "Leute. Hein Klausen",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Hein Klausen.md",
    "geburtsjahr": 1969,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Bauer auf Westerfeld"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00700",
    "seit": "2026-12-30",
-   "name": "Vincent Klausen",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Vincent Klausen.md",
+   "name": "Sohn Vincent",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sohn Vincent.md",
    "geburtsjahr": 1997,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Landwirt auf Westerfeld"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00701",
    "seit": "2026-12-30",
-   "name": "Ubbo Freerks",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Ubbo Freerks.md",
+   "name": "Leute. Ubbo Freerks",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Ubbo Freerks.md",
    "geburtsjahr": 1978,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Geflügelbauer auf dem Wiesenkamp"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00702",
    "seit": "2026-12-30",
-   "name": "Niklas Freerks",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Niklas Freerks.md",
+   "name": "Sohn Niklas",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sohn Niklas.md",
    "geburtsjahr": 2006,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Auszubildender zum Landwirt"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00703",
    "seit": "2026-12-30",
-   "name": "Emilia Freerks",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Emilia Freerks.md",
+   "name": "Tochter Emilia",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Tochter Emilia.md",
    "geburtsjahr": 2009,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Schülerin in Reetum"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00704",
    "seit": "2026-12-30",
-   "name": "Hayo Habben",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Hayo Habben.md",
+   "name": "Leute. Hayo Habben",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Hayo Habben.md",
    "geburtsjahr": 1971,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Baumbauer auf der Tannenkoppel"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00705",
    "seit": "2026-12-30",
-   "name": "Emil Habben",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Emil Habben.md",
+   "name": "Sohn Emil",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sohn Emil.md",
    "geburtsjahr": 2002,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Forstwirt auf der Tannenkoppel"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00706",
    "seit": "2026-12-30",
-   "name": "Reemt Onnen",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Reemt Onnen.md",
+   "name": "Leute. Reemt Onnen",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Reemt Onnen.md",
    "geburtsjahr": 1977,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Landschaftspfleger auf Heidhus"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00707",
    "seit": "2026-12-30",
-   "name": "Josefine Onnen",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Josefine Onnen.md",
+   "name": "Tochter Josefine",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Tochter Josefine.md",
    "geburtsjahr": 2012,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Schülerin"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00708",
    "seit": "2026-12-30",
-   "name": "Nico Uken",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Nico Uken.md",
+   "name": "Leute. Nico Uken",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Nico Uken.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Büffelbauer auf Nordauwisch"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00709",
@@ -7028,8 +6957,7 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Kinder Julius.md",
    "geburtsjahr": 2013,
    "zeit": null,
-   "status": "verwaist",
-   "verwaist_seit": "2026-12-31"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00710",
@@ -7038,18 +6966,16 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Leute. Mirko Bödeker.md",
    "geburtsjahr": 1980,
    "zeit": null,
-   "status": "verwaist",
-   "verwaist_seit": "2026-12-31"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00711",
    "seit": "2026-12-30",
-   "name": "Marla Bödeker",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Marla Bödeker.md",
+   "name": "Töchter Marla",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Töchter Marla.md",
    "geburtsjahr": 2010,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Schülerin"
+   "status": "aktiv"
   },
   {
    "id": "LU-P-00712",
@@ -10302,7 +10228,7 @@
    "geburtsjahr": 1973,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Mitarbeiterin der Apotheke am Markt in Nesborg"
+   "rolle": "arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb n"
   },
   {
    "id": "LU-P-01037",
@@ -10372,107 +10298,7 @@
    "geburtsjahr": 1997,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "angestellte Tierärztin in der Praxis Conda; Tierärztin in der Praxis Conda"
-  },
-  {
-   "id": "LU-P-01044",
-   "seit": "2026-12-31",
-   "name": "Gesche Wessels",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Gesche Wessels.md",
-   "geburtsjahr": 1971,
-   "zeit": null,
-   "status": "aktiv",
-   "rolle": "Bäuerin auf dem Rohrkamp"
-  },
-  {
-   "id": "LU-P-01045",
-   "seit": "2026-12-31",
-   "name": "Jonathan Thiessen",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Jonathan Thiessen.md",
-   "geburtsjahr": 2007,
-   "zeit": null,
-   "status": "aktiv",
-   "rolle": "Helfer auf dem Bekhof"
-  },
-  {
-   "id": "LU-P-01046",
-   "seit": "2026-12-31",
-   "name": "Tomke Thiessen",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Tomke Thiessen.md",
-   "geburtsjahr": 2007,
-   "zeit": null,
-   "status": "aktiv",
-   "rolle": "Helferin auf dem Bekhof"
-  },
-  {
-   "id": "LU-P-01047",
-   "seit": "2026-12-31",
-   "name": "Manuela Bergmann",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Manuela Bergmann.md",
-   "geburtsjahr": 1971,
-   "zeit": null,
-   "status": "aktiv",
-   "rolle": "Leiterin der Mosterei am Sünnenhang"
-  },
-  {
-   "id": "LU-P-01048",
-   "seit": "2026-12-31",
-   "name": "Daniela Reuter",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Daniela Reuter.md",
-   "geburtsjahr": 1987,
-   "zeit": null,
-   "status": "aktiv",
-   "rolle": "Betreiberin des Ferienhofs Seekante"
-  },
-  {
-   "id": "LU-P-01049",
-   "seit": "2026-12-31",
-   "name": "Miriam Klausen",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Miriam Klausen.md",
-   "geburtsjahr": 1972,
-   "zeit": null,
-   "status": "aktiv",
-   "rolle": "Erzieherin in Langby"
-  },
-  {
-   "id": "LU-P-01050",
-   "seit": "2026-12-31",
-   "name": "Daniela Habben",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Daniela Habben.md",
-   "geburtsjahr": 1974,
-   "zeit": null,
-   "status": "aktiv",
-   "rolle": "Buchhalterin in Reetum"
-  },
-  {
-   "id": "LU-P-01051",
-   "seit": "2026-12-31",
-   "name": "Saskia Onnen",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Saskia Onnen.md",
-   "geburtsjahr": 1981,
-   "zeit": null,
-   "status": "aktiv",
-   "rolle": "Landschaftsplanerin"
-  },
-  {
-   "id": "LU-P-01052",
-   "seit": "2026-12-31",
-   "name": "Christin Bödeker",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Christin Bödeker.md",
-   "geburtsjahr": 1982,
-   "zeit": null,
-   "status": "aktiv",
-   "rolle": "Archäobotanikerin an der Hochschule in Reetum"
-  },
-  {
-   "id": "LU-P-01053",
-   "seit": "2026-12-31",
-   "name": "Ela Bödeker",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Ela Bödeker.md",
-   "geburtsjahr": 2014,
-   "zeit": null,
-   "status": "aktiv",
-   "rolle": "Schülerin"
+   "rolle": "angestellte Tierärztin in der Praxis Conda; Tochter"
   }
  ],
  "stand": "2026-12-31"

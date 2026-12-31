@@ -26,5 +26,4 @@ Anlage: 19. Jahrhundert · Stil: städtischer Friedhof · Standort: an der Lands
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-30 · Friedhof Nesborg · B]]
-- [[Gemeindebuch_der_Lundharde#10 · Was quer liegt]]
 - [[Stadtbuch_Nesborg#An der Landstraße]]

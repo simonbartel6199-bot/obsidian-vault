@@ -7,10 +7,7 @@ aliases: ["LU-P-00672"]
 alter: 38
 viertel: []
 organisation: []
-rolle: "Angestellter auf dem Bargenhof"
-ort: ["[[Bargenhof]]"]
-ort_art: "Wohnung"
-wohnort: ["[[Bargenhof]]"]
+rolle: "fest angestellt"
 quelle: ["Hoefebuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -19,13 +16,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre · Angestellter auf dem Bargenhof
+38 Jahre · fest angestellt
 
 ## Stichworte
-- arbeitet fest auf dem Hof
+- Matthias Lüders (38), fest angestellt, dazu zur Saison fünfzehn bis dreißig Erntehelfer, meist aus Polen und Rumänien, untergebracht in einem umgebauten Stallgebäude
 
 ## Verbunden mit
-- [[Bargenhof]]
+- 
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 5 · Bargenhof]]

@@ -6,8 +6,8 @@ welt: "[[Lundharde]]"
 aliases: ["LU-P-00606"]
 alter: 59
 viertel: []
-organisation: []
-rolle: "Vorsitzender des Pfarrgemeinderats St"
+organisation: ["[[Bistum Nesborg]]"]
+rolle: "Pfarrgemeinderat-Vorsitz: Anselm Lindemann (59)"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]
@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-59 Jahre · Vorsitzender des Pfarrgemeinderats St. Laurentius
+59 Jahre · Bistum Nesborg
 
 ## Stichworte
+- Pfarrgemeinderat-Vorsitz: Anselm Lindemann (59)
 
 ## Verbunden mit
-- [[St. Laurentius (Nesborg)]]
+- [[Bistum Nesborg]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#St. Laurentius, Nesborg]]
+- [[Gemeindebuch_der_Lundharde#St. Laurentius]]

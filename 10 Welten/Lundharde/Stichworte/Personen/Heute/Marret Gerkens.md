@@ -7,7 +7,7 @@ aliases: ["LU-P-00637"]
 alter: 68
 viertel: []
 organisation: []
-rolle: "Älteste der Kirche Sandhörn"
+rolle: "Älteste: Marret Gerkens (68)"
 ort: ["[[Sandhörn]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]
@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-68 Jahre · Älteste der Kirche Sandhörn
+68 Jahre
 
 ## Stichworte
+- Älteste: Marret Gerkens (68)
 
 ## Verbunden mit
-- [[Kirche Sandhörn]]
+- 
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#Sandhörn]]
+- [[Gemeindebuch_der_Lundharde#10 · Sandhörn]]

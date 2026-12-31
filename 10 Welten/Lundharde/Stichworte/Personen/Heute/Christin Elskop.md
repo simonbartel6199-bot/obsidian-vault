@@ -7,7 +7,7 @@ aliases: ["LU-P-00623"]
 alter: 33
 viertel: []
 organisation: []
-rolle: "Küsterin und Organistin an der Nikolaikirche"
+rolle: "Küsterin und Organistin in Personalunion: Christin Elskop (33)"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]
@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-33 Jahre · Küsterin und Organistin an der Nikolaikirche
+33 Jahre
 
 ## Stichworte
+- Küsterin und Organistin in Personalunion: Christin Elskop (33)
 
 ## Verbunden mit
-- 
+- [[Annette Fahretoft]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#Nikolaikirche, Reetum]]
+- [[Gemeindebuch_der_Lundharde#06 · Nikolaikirche (Reetum)]]

@@ -7,7 +7,7 @@ aliases: ["LU-P-00642"]
 alter: 44
 viertel: []
 organisation: []
-rolle: "Küsterin in Bakendorp"
+rolle: "Küsterin: Wiete Ockens (44)"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
 quelle: ["Gemeindebuch_der_Lundharde"]
@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Küsterin in Bakendorp
+44 Jahre
 
 ## Stichworte
+- Küsterin: Wiete Ockens (44)
 
 ## Verbunden mit
-- [[Bakendorp]]
+- 
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#Bakendorp]]
+- [[Gemeindebuch_der_Lundharde#11 · Bakendorp]]

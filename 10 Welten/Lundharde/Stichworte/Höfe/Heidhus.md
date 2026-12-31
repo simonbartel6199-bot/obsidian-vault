@@ -11,18 +11,17 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 10 · Landschaftspflege im Vertragsnaturschutz und Vermietung. Heidhus ist plattdeutsch für Heidehaus
+Hof 10 · Im äußersten Südwesten, mitten in der Heide — einer der abgelegensten Höfe: 23 km bis Reetum, 26 bis Holtum
 
 ## Stichworte
-- Größe: rund 180 ha Heide, 35 Galloways, acht Ponys, vier Ferienhäuser
-- Verkauf: Ausgleichszahlungen, Vermietung, Fleisch der Galloways ab Hof
-- Adresse: Heidhus 1 (Wohnhaus), 2 bis 5 (Ferienhäuser)
-- Entfernung: 23,0 km nach Reetum, 26,4 km nach Holtum
-- Nachbarhöfe: Tannenkoppel 4,1 km, Werderkamp 12,2 km
-- Windgenossenschaft: Genosse ohne Anlage
+- Der Hof: Ein reetgedecktes Wohnhaus von 1832, das älteste Gebäude unter allen zwanzig Höfen
+- Der Betrieb: Landschaftspflege im Vertragsnaturschutz auf rund 180 Hektar Heide, teils eigen, teils im Auftrag des Kreises
+- Windpark Geestrücken: Der Hof ist Mitglied der Betreibergenossenschaft, ohne dass Räder auf eigenem Land stehen — ein Anteil, der jährlich ausschüttet
+- Die Leute: Reemt Onnen (49) hat den Hof 2009 gekauft, als er zum Verkauf stand und niemand ihn wollte
+- Was den Hof ausmacht: Die Gäste kommen wegen der Stille und wegen dem, was es hier nicht gibt
 
 ## Verbunden mit
-- [[Josefine Onnen]] · [[Reemt Onnen]] · [[Saskia Onnen]] · [[Reetum]] · [[Holtum]] · [[Tannenkoppel]] · [[Werderkamp]]
+- [[Reetum]] · [[Holtum]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 10 · Heidhus]]

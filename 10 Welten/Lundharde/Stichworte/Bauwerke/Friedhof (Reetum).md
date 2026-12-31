@@ -26,5 +26,4 @@ Baujahr: 1834 · Stil: Parkfriedhof mit Lindenalleen · Standort: nördlich vor 
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-36 · Friedhof · B]]
-- [[Gemeindebuch_der_Lundharde#10 · Was quer liegt]]
 - [[Stadtbuch_Reetum#Der Friedhof]]

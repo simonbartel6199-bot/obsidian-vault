@@ -27,5 +27,4 @@ Baujahr: Werkstatthalle, frühes 20. Jahrhundert · Stil: Backstein mit Sheddach
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-40 · Freikirche Nesborg · B]]
-- [[Gemeindebuch_der_Lundharde#7 · Die Freikirche Nesborg]]
 - [[Stadtbuch_Nesborg#Was dort steht]]

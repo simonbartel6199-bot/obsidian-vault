@@ -11,17 +11,17 @@ tags: [lundharde, stichwort, hof, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hof 6 · Forellenzucht und Räucherei. Der Bekhof liegt östlich der Erlenbek am Fuß eines Hügels und ist der einzige Hof, der von fließendem Wasser lebt
+Hof 6 · Am Ostufer der Erlenbek, die hier in einer breiten Marschzunge mündet
 
 ## Stichworte
-- Größe: elf Erdteiche, rund zwölf Tonnen im Jahr
-- Verkauf: Gastronomie und Fischhändler, ab Hof donnerstags und samstags, Räucherfisch auf dem Wochenmarkt Reetum
-- Adresse: Bekhof 1
-- Entfernung: 21,9 km nach Osterlund, 30,8 km nach Nesborg
-- Nachbarhöfe: Aumarsch 3,4 km, Sünnenhang 4,4 km
+- Der Hof: Wohnhaus von 1923 mit Anbau, dahinter die Betriebsgebäude in Reihe: Brutanlage, Aufzuchthalle, Räucherei und ein kleiner Verkaufsraum
+- Der Betrieb: Forellenzucht: Regenbogenforelle und Bachsaibling, dazu ein Teich mit Karpfen
+- Die Leute: Onno Thiessen (51) hat die Anlage von seinem Vater übernommen, der sie 1971 anlegte
+- Was den Hof ausmacht: Alles hängt am Wasser
+- Nachbarschaft: Naumann von der Ostkoppel bringt seine Gülle nicht in die Nähe der Bek — nicht vorgeschrieben, sondern zwischen den beiden geklärt
 
 ## Verbunden mit
-- [[Jonathan Thiessen]] · [[Kristin Thiessen]] · [[Onno Thiessen]] · [[Tomke Thiessen]] · [[Reetum]] · [[Nesborg]] · [[Osterlund]] · [[Aumarsch]] · [[Sünnenhang]]
+- [[Osterlund]] · [[Ostkoppel]] · [[Kristin Thiessen]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 6 · Bekhof]]
