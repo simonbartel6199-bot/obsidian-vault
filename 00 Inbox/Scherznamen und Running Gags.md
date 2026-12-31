@@ -7,7 +7,7 @@ dokumentart: arbeit
 
 | Welt | Gags für die Leserschaft | Späße zwischen Figuren | Scherznamen | davon vergeben |
 |---|---|---|---|---|
-| Firbrook II | 28 | 38 | 58 | 46 |
+| Firbrook II | 29 | 38 | 58 | 46 |
 | Firbrook | 36 | 38 | 55 | 43 |
 | Lundharde | 21 | 4 | 13 | 13 |
 
@@ -285,6 +285,14 @@ dokumentart: arbeit
 **Formel.** Henrik Jacobsen lebt seit Jahren mit seiner Partnerin zusammen, und noch nie hat jemand sie gesehen. Sie ist gerade gegangen, kommt gleich nach oder lässt grüßen. Was man findet, sind Spuren: eine Jacke, eine halb volle Tasse, ein leerer Kuchenteller.
 
 **Wo.** Überall, wo Henrik ist, vor allem auf der Hauptwache und bei ihm in Kirchacker; [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile · Umfeld Simon Bartel]].
+
+#### Halb drei
+
+*Firbrook II · [[Running_Gags_Firbrook II#29 · Halb drei|Quelle]]*
+
+**Formel.** Bei Mathys Beauchamp ist es nachts immer halb drei. Um halb drei steht er auf, um halb drei sitzt er mit seiner Schwester zehn Minuten am Küchentisch, und um halb drei schleicht er mit den Schuhen in der Hand die Treppe hinunter.
+
+**Wo.** Ghislainestraße 23, zwischen Bett und Haustür; [[Wohnungsbuch_Ghislainestraße_23 II|Wohnungsbuch Ghislainestraße 23]] und [[Kurzprofile_Umfeld_Élianne_Beauchamp II#Mathys Beauchamp|Kurzprofile · Umfeld Élianne Beauchamp]].
 
 ### Firbrook · Leserschaft
 
