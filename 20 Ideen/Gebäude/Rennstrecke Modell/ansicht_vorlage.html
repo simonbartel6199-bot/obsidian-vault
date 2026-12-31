@@ -116,13 +116,17 @@ function blick(n){const [p,z]=BL[n]();frei();C.fov=45;C.updateProjectionMatrix()
  O.target.set(...z);C.position.set(...p).multiplyScalar(f);O.maxDistance=5000;O.update();txt.textContent=HILFE;wahl=n;zeige()}
 const V3=(x,y,z)=>new THREE.Vector3(x,y,z),ruhig=matchMedia('(prefers-reduced-motion:reduce)').matches;
 Wagenbau.umgebung(R);
-// Die drei NASCAR-Marken fahren mit denselben Fahrleistungen und demselben Motorklang
-const STOCK={'Ford Mustang (NASCAR)':'21','Toyota Camry XSE (NASCAR)':'11','Dodge Charger SRT (NASCAR)':'16','Chevrolet Camaro ZL1 (NASCAR)':'30'};
+// Alle NASCAR-Wagen fahren mit denselben Fahrleistungen und demselben Motorklang: die echten Lackierungen und die vier Vorstellungswagen
+const ECHT=Object.keys(LACKE.T).sort((a,b)=>LACKE.T[a].nr-LACKE.T[b].nr||(a>b?1:-1)).map(id=>[`${LACKE.T[id].nr} ${LACKE.T[id].name} (${LACKE.T[id].marke})`,Object.assign([],{lack:[id]})]),
+ VORN=['Ford Mustang (NASCAR)','Toyota Camry XSE (NASCAR)','Dodge Charger SRT (NASCAR)','Chevrolet Camaro ZL1 (NASCAR)'].map((n,i)=>[n,VORSTELLUNG[i]]),STOCK=Object.fromEntries([...VORN,...ECHT]);
 for(const n in STOCK){F.wagen[n]=F.wagen.NASCAR;MOTOREN[n]=MOTOREN.NASCAR;for(const w in F.wege)if(F.wege[w].wagen.NASCAR)F.wege[w].wagen[n]=F.wege[w].wagen.NASCAR}
 const SITZ={IndyCar:[0,.89,.10]},OVAL=['NASCAR','IndyCar'],OVALWAGEN=[...Object.keys(STOCK),'IndyCar'];
 const autos={},probe=[];
 // Wagen entstehen erst, wenn sie gebraucht werden
-function hol(n){if(!autos[n]){const m=STOCK[n]?nascarBau(FELD.find(f=>f[0]===STOCK[n]),0,true):n==='IndyCar'?Wagenbau.indycar():Wagenbau.GT3.includes(n)?Wagenbau.gt3(n):Wagenbau.proto(n);
+// Von den vielen NASCAR-Wagen bleibt nur der gewählte im Speicher
+function weg1(m){S.remove(m);if(umfeld&&umfeld.spiegel)umfeld.spiegel=umfeld.spiegel.filter(q=>q!==m.lack);m.frei()}
+function hol(n){if(!autos[n]){if(STOCK[n])for(const k in STOCK)if(autos[k]&&k!==n){weg1(autos[k]);delete autos[k];const i=probe.findIndex(p=>p.name===k);if(i>=0)probe.splice(i,1)}
+  const m=STOCK[n]?nascarBau(STOCK[n],0,true):n==='IndyCar'?Wagenbau.indycar():Wagenbau.GT3.includes(n)?Wagenbau.gt3(n):Wagenbau.proto(n);
   autos[n]=m;if(m.innen)m.innen.visible=false;SITZ[n]=SITZ[n]||m.sitz||[-.2,.93,-.12];S.add(m);if(umfeld)umfeld.anschluss()}return autos[n]}
 function probeVon(n){let p=probe.find(a=>a.name===n);if(!p){p=new Probe(n,OVALWAGEN.includes(n)?'Oval':'Infield',hol(n),STOCK[n]?-3.4:n==='IndyCar'?1.5:null,F);probe.push(p)}return p}
 const RENNEN={};let art='frei',rennen=null,serie='NASCAR',ton=null,tonan=false,wand=null,umfeld=null,team=null,sicher=null,aussen=false,kamera='Regie',folgt=null,hz=0,st={},regie=new Regie(['Tribüne','Strecke','Verfolger','Helikopter','Strecke','Mauer','Bordkamera','Strecke']);
@@ -171,7 +175,7 @@ function mitfahrt(dt){const f=fahrt,w=f.w,N=w.x.length;f.t+=dt;let q=f.p[f.phase
  $('rz').textContent=dez(t)+' s';$('lz').textContent=f.last?dez(f.last)+' s':'–'}
 // Rennserie wählen oder wechseln; ein angefangenes Rennen läuft beim Zurückwechseln weiter
 function rennenStart(neu,s=serie){const lang=!OVAL.includes(s),alt=rennen;serie=s;
- if(!RENNEN[s]){weiterbauen(true);RENNEN[s]=lang?new Langstrecke(F.wege.Infield,F.wagen,hol):new Rennen(F.wege.Oval,F.wege.Oval.wagen[s].flug.v,s);if(!lang)for(const a of [...RENNEN[s].autos,RENNEN[s].pace])S.add(a.m);umfeld.anschluss()}else if(neu)RENNEN[s].neu();if(s==='Training')weiterbauen(true);
+ if(!RENNEN[s]){weiterbauen(true);RENNEN[s]=lang?new Langstrecke(F.wege.Infield,F.wagen,hol):new Rennen(F.wege.Oval,F.wege.Oval.wagen[s].flug.v,s);if(!lang){for(const a of [...RENNEN[s].autos,RENNEN[s].pace])S.add(a.m);RENNEN[s].getauscht=alt=>alt?weg1(alt):umfeld.anschluss()}umfeld.anschluss()}else if(neu)RENNEN[s].neu();if(s==='Training')weiterbauen(true);
  rennen=RENNEN[s];if(neu||art!=='rennen'||alt!==rennen){regie=new Regie(lang?['Strecke','Verfolger','Helikopter','Strecke','Bordkamera','Strecke','Verfolger']:['Tribüne','Strecke','Verfolger','Helikopter','Strecke','Mauer','Bordkamera','Strecke']);folgt=null;$('rl').replaceChildren();$('rl').scrollTop=0;ru=0}
  if(lang&&(kamera==='Mauer'||kamera==='Tribüne'))kamera='Regie';art='rennen';fahrt=null;O.enabled=false;stelleKamera(kamera);
  txt.textContent=s==='Training'?'Freies Training auf dem Infield-Kurs, gereiht nach der besten Runde. Tippe in der Rangliste auf einen Wagen, um ihm zu folgen.':lang?`Langstreckenrennen über ${rennen.runden} Runden: 7 Hypercars, 3 LMP2 und 8 GT3-Wagen auf dem Infield-Kurs. Tippe in der Rangliste auf einen Wagen, um ihm zu folgen.`:`${s}-Rennen über ${rennen.runden} Runden mit ${rennen.autos.length} Wagen. Tippe in der Rangliste auf einen Wagen, um ihm zu folgen.`}
@@ -217,7 +221,7 @@ new THREE.GLTFLoader().parse(roh.buffer,'',g=>{
  wl('bp','Blickpunkt',[['Überblick',['Übersicht','Gesamtes Gelände','Von oben']],['Vor den Toren',['Eingänge','Einlass','Parkplätze','Einfahrt','Verwaltung','Sicherheitszentrale','Übertragungshof','Camping Nord']],['Versorgung',['WC und Erste Hilfe','Kameraturm','Umspannwerk','Wasserturm','Regenbecken']],['Strecke',['Start/Ziel','Steilkurve','Schikane','Boxen','Garagen','Videowand','Lichttafel','Rettungstor']],['Zuschauer',['Haupttribüne','Tribünenplatz','Terrasse']],['Infield',['Fanbereich','Camping','Hospitality','Rahmenserien','Tunnel','Marshallposten','Kiesbett','Betriebshof']]],blick,'frei');
  kn('Gelbe Flagge',gelbDruck,'frei rennen','gf');
  for(const n in F.wege)kn(n+' fahren',()=>fahre(n),'frei fahrt','f'+n);
- wl('wa','Wagen',[['Hypercar',Wagenbau.PROTO],['LMP2',Wagenbau.LMP2],['GT3',Wagenbau.GT3],['Oval',OVALWAGEN]],n=>{wagen=n;if(art==='schau')schaue(wagen);else if(fahrt)fahre(fahrt.n);else zeige()},'frei fahrt schau');
+ wl('wa','Wagen',[['Hypercar',Wagenbau.PROTO],['LMP2',Wagenbau.LMP2],['GT3',Wagenbau.GT3],['Oval',[...VORN.map(v=>v[0]),'IndyCar']],['NASCAR, echte Lackierungen',ECHT.map(e=>e[0])]],n=>{wagen=n;if(art==='schau')schaue(wagen);else if(fahrt)fahre(fahrt.n);else zeige()},'frei fahrt schau');
  kn('Wagen ansehen',()=>schaue(wagen),'frei');kn('',()=>{aussen=!aussen;drehAus();zeige();txt.textContent=aussen?DREHTEXT:`${wagen}, Blick aus dem Cockpit.`},'fahrt','au');kn('Neues Rennen',()=>rennenStart(true),'rennen','nr');
  wl('li','Licht',[['',[...Object.keys(ZEITEN),'Zeitraffer']]],n=>umfeld.stelleZeit(n),'frei fahrt rennen schau');
  kn('Ton: aus',tonSchalten,'frei fahrt rennen schau','to');$('to').setAttribute('aria-pressed',false);

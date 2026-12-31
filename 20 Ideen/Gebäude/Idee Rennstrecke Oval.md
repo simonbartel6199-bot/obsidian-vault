@@ -64,6 +64,8 @@ tags: [idee]
 
 „Jap klar.“ (Simon, 31.12.2026, mit sieben Bildern, auf die Frage, ob Chevrolet als vierte Marke dazukommt)
 
+„https://www.nascar.com/gallery/best-paint-schemes-from-the-2026-nascar-season/ gib den nascars liveris von dieser Seite. Dazu die aus dem Anhang. Versuche sie so genau wie möglich nachzumachen. Inklusive der Sponsoren Namen“ (Simon, 31.12.2026, mit sieben Bildern)
+
 ## Stand
 Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Tribünen, Licht, weitere Videowände und das Leben im Infield sind nach dem Vorschlag gebaut und von Simon angenommen; der Infield-Kurs bleibt nachts dunkel. Auch Parkplätze, Zufahrten und Eingänge sowie Sicherheit, Betriebshof und Verwaltung mit Museum sind nach dem freigegebenen Vorschlag gebaut. Dazu gekommen sind Fernsehen, Versorgung der Zuschauer, Sicherheitszentrale, Strom und Wasser sowie Camping vor den Toren. Auf eine zweite Strecke (Kurzoval oder Dragstrip) verzichtet Simon. Was dort über den Vorschlag hinausgeht, ist mit *(Entwurf)* markiert. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
@@ -331,7 +333,7 @@ Alle Wände zeigen dasselbe laufende Bild.
 Zum Infield-Kurs bleiben überall mindestens 14 m frei, zum Apron 10 m.
 
 ## Wagen
-23 Wagenmodelle fahren in der 3D-Ansicht, geformt nach Simons Fotos. Fehlende Ansichten sind recherchiert. Die Lackierungen sind vereinfacht, statt der Sponsoren stehen Platzhalter darauf *(Entwurf)*. Alle haben Felgen mit Bremsscheiben, Auspuffrohre, Lüftungsschlitze, Abschleppösen, Antennen und Fugen; Hypercars, LMP2 und GT3 auch Scheibenwischer, Regenlicht und beim harten Bremsen glühende Scheiben. Mit ≈ markierte Maße sind geschätzt.
+23 Wagenmodelle fahren in der 3D-Ansicht, geformt nach Simons Fotos. Fehlende Ansichten sind recherchiert. Die Lackierungen sind vereinfacht, statt der Sponsoren stehen Platzhalter darauf *(Entwurf)*; nur die NASCAR-Wagen im Rennen tragen echte Lackierungen mit den echten Sponsorennamen. Alle haben Felgen mit Bremsscheiben, Auspuffrohre, Lüftungsschlitze, Abschleppösen, Antennen und Fugen; Hypercars, LMP2 und GT3 auch Scheibenwischer, Regenlicht und beim harten Bremsen glühende Scheiben. Mit ≈ markierte Maße sind geschätzt.
 
 **Oval**
 
@@ -343,7 +345,7 @@ Zum Infield-Kurs bleiben überall mindestens 14 m frei, zum Apron 10 m.
 | Chevrolet Camaro ZL1 (NASCAR, 2026) | wie Ford | schmales Wabenband zwischen schrägen Scheinwerfern mit weißer Unterkante, großer Wabengrill, senkrechte Lichtleisten in den Seiteneinlässen, erhabene Haubenkuppel, je zwei rot umrandete Heckleuchten; blau, Nr. 30 |
 | IndyCar | 5,1 × 1,94 m, 3,02 m | orange und schwarz, Kopfschutz aus Scheibe und Rahmen, Nr. 7 |
 
-Die vier NASCAR-Marken teilen Fahrwerk, Zelle und Räder, wie in echt. Eigen sind Front, Leuchten, Heck und Dachauslauf. Gemeinsam sind auch Splitter, Auspuff und Schlitze in beiden Schwellern, Haubenentlüftung, Tankstutzen links hinten, Fensternetz auf der Fahrerseite, Streben in der Heckscheibe, Spoiler mit klarem Aufsatz und Diffusor mit sechs Finnen. Markenzeichen und Sponsoren sind durch neutrale Flächen und Rennwörter ersetzt; der Camry auf den Fotos trägt keine Nummer, die 11 ist ausgedacht, ebenso die 30 des Camaro *(Entwurf)*. Der Camaro folgt in der Form den grauen Bildern, in der Farbe dem blauen Wagen auf der Strecke.
+Die vier NASCAR-Marken teilen Fahrwerk, Zelle und Räder, wie in echt. Eigen sind Front, Leuchten, Heck und Dachauslauf. Gemeinsam sind auch Splitter, Auspuff und Schlitze in beiden Schwellern, Haubenentlüftung, Tankstutzen links hinten, Fensternetz auf der Fahrerseite, Streben in der Heckscheibe, Spoiler mit klarem Aufsatz und Diffusor mit sechs Finnen. Auf den vier Vorstellungswagen stehen statt Markenzeichen und Sponsoren neutrale Flächen und Rennwörter; der Camry auf den Fotos trägt keine Nummer, die 11 ist ausgedacht, ebenso die 30 des Camaro *(Entwurf)*. Der Camaro folgt in der Form den grauen Bildern, in der Farbe dem blauen Wagen auf der Strecke.
 
 Quellen: [Next Gen](https://en.wikipedia.org/wiki/Next_Gen_(NASCAR)), [Mustang 2027](https://www.motor1.com/news/815218/), [Charger 2027](https://www.motor1.com/news/817869/), [Dallara DW12](https://wikiwand.com/en/Dallara_DW12).
 
@@ -391,14 +393,48 @@ Die Standardansicht zeigt ein freies Training auf dem Infield-Kurs: 7 Hypercars,
 ### NASCAR-Rennen
 NASCAR-Rennen auf dem Oval über 15 Runden mit 36 Wagen, Dauer rund acht Minuten, mit Gelbphase rund zehn. Das Tempo kommt aus der Rundenrechnung unten; dazu kommen Windschatten, Spurwechsel und Überholen. Jedes Rennen läuft anders aus.
 
-Jeder Wagen hat seine eigene Lackierung. 21 und 16 folgen den Vorstellungswagen, 11 dem grauen Camry, 30 dem blauen Camaro, 2 und 12 behalten das Neongelb und Blau der ersten Fotos. Alle übrigen Farben, Nummern und Schriftzüge sind erfunden *(Entwurf)*.
+Jeder Wagen hat seine eigene Lackierung. 32 Nummern tragen echte Lackierungen mit den Namen der Sponsoren: alle aus der NASCAR-Galerie „Best Paint Schemes 2026“ und die aus Simons Anhang, zusammen 47. Manche Nummer hat mehrere; im ersten Rennen fährt die zuerst genannte, bei jedem neuen Rennen die nächste *(Entwurf)*. Lackierungen aus der O'Reilly-Serie und von den Trucks sitzen auf dem Cup-Wagen derselben Marke *(Entwurf)*.
 
-| Marke | Startnummern |
+| Nr. | Lackierungen |
 |---|---|
-| Ford | 2, 6, 12, 17, 21, 22, 38, 41, 60 |
-| Toyota | 11, 19, 20, 23, 35, 42, 43, 54, 67 |
-| Dodge | 1, 8, 16, 24, 31, 47, 48, 51, 99 |
-| Chevrolet | 5, 9, 10, 30, 33, 45, 77, 84, 88 |
+| 1 | Busch Light Hunting, Ross Chastain (Chevrolet, Cup); Tootsies Orchid Lounge, Ross Chastain (Chevrolet, Cup); Wilde Protein, Carson Kvapil (Chevrolet, O'Reilly); ShopTRICON.com, Lanie Annunziata (Toyota, Truck) |
+| 2 | Menards, Austin Cindric (Ford, Cup) |
+| 3 | Bass Pro Shops / Winchester, Austin Dillon (Chevrolet, Cup) |
+| 4 | Budweiser, Kevin Harvick (Ford, Cup) |
+| 5 | HendrickCars.com, Kyle Larson (Chevrolet, Cup) |
+| 7 | Modo Super Gaming App, Daniel Suárez (Chevrolet, Cup); HendrickCars.com, Kyle Busch (Chevrolet, Truck) |
+| 8 | Pilot, Sammy Smith (Chevrolet, O'Reilly) |
+| 9 | NAPA / Children's Healthcare, Chase Elliott (Chevrolet, Cup); Arby's Cheesesteak, Carson Kvapil (Chevrolet, O'Reilly) |
+| 11 | King's Hawaiian, Denny Hamlin (Toyota, Cup) |
+| 12 | Menards / Peak, Ryan Blaney (Ford, Cup) |
+| 17 | Kroger / Kool-Aid / Little Bites, Chris Buescher (Ford, Cup) |
+| 19 | Free Bird, Chase Briscoe (Toyota, Cup) |
+| 20 | Saia LTL Freight, Christopher Bell (Toyota, Cup) |
+| 22 | Pennzoil Ultra Platinum, Joey Logano (Ford, Cup) |
+| 23 | Coca-Cola, Bubba Wallace (Toyota, Cup); Hardee's, Bubba Wallace (Toyota, Cup) |
+| 24 | Axalta, William Byron (Chevrolet, Cup); Raptor, William Byron (Chevrolet, Cup); Klutch Vodka, Harrison Burton (Toyota, O'Reilly) |
+| 28 | Hiami Hooch, Kyle Sieg (Chevrolet, O'Reilly) |
+| 33 | Rebel Bourbon, Austin Hill (Chevrolet, Cup); Malcolm in the Middle, Frankie Muniz (Ford, Truck) |
+| 34 | Grillo's Pickles, Todd Gilliland (Ford, Cup); Wheelhouse Racing School, Layne Riggs (Ford, Truck) |
+| 40 | Traveller Whiskey, Justin Allgaier (Chevrolet, Cup) |
+| 41 | Sysco / Hooters, Cole Custer (Chevrolet, Cup); Andy's Frozen Custard, Sam Mayer (Chevrolet, O'Reilly) |
+| 42 | Luckiest Man Sports Cards, Brad Perez (Chevrolet, O'Reilly); Niece / Foundation for Pops, Tyler Reif (Chevrolet, Truck) |
+| 45 | Jordan Brand, Tyler Reddick (Toyota, Cup); Jordan Space Jam, Tyler Reddick (Toyota, Cup) |
+| 48 | Lowe's / Kobalt, Jimmie Johnson (Chevrolet, Cup) |
+| 51 | Evel Knievel Experience, Cody Ware (Chevrolet, Cup) |
+| 52 | Halmar International, Stewart Friesen (Toyota, Truck) |
+| 54 | M&M's, Ty Gibbs (Toyota, Cup) |
+| 71 | Gainbridge / The Annika, Michael McDowell (Chevrolet, Cup) |
+| 77 | Chili's Ride the 'Dente, Carson Hocevar (Chevrolet, Cup); Modo Casino, Carson Hocevar (Chevrolet, Cup); Modo Super Gaming App, Nick Sanchez (Chevrolet, Truck) |
+| 84 | Carvana, Jimmie Johnson (Toyota, Cup) |
+| 96 | Dude Wipes Poopsicle, Anthony Alfredo (Chevrolet, O'Reilly) |
+| 99 | Nashville Stampede, Ben Rhodes (Ford, Truck) |
+
+Dodge fuhr 2026 nicht im Cup. Damit die Marke im Feld bleibt, fahren vier Dodge mit: die 16 nach dem Vorstellungswagen, dazu 31, 47 und 88 mit erfundenen Farben und Schriftzügen *(Entwurf)*. Die Vorstellungswagen 21, 11 und 30 lassen sich weiter einzeln ansehen und fahren.
+
+Alles ist selbst gezeichnet, kein Foto liegt im Modell. Figuren wie der M&M, die Minions oder der Kopf auf dem Modo-Wagen sind vereinfacht, die Schriften den echten nur ähnlich, sehr kleine Aufkleber fehlen. Wo die Bilder eine Seite nicht zeigen, vor allem Heck und Dach, ist sie ergänzt *(Entwurf)*. Die Wagen 24 (Axalta), 48 (Lowe's) und 4 (Budweiser) stammen aus Simons Anhang und fuhren in echt mit älteren Karosserien, hier sitzen sie auf den heutigen.
+
+Quellen: [NASCAR-Galerie 2026](https://www.nascar.com/gallery/best-paint-schemes-from-the-2026-nascar-season/), fehlende Ansichten bei [Jayski](https://www.jayski.com/). Schriften: Google Fonts unter SIL Open Font License (Archivo Black, Anton, Lobster, Kaushan Script, Permanent Marker, Racing Sans One, Alfa Slab One, Rubik, Audiowide, Russo One, Passion One, Saira Extra Condensed, Bungee, Graduate, Oleo Script).
 
 ### IndyCar-Rennen
 IndyCar-Rennen auf dem Oval über 20 Runden mit 16 Wagen, Dauer rund neun Minuten, mit Gelbphase rund zehneinhalb, Spitze im Windschatten rund 365 km/h. Nummer 7 folgt den Fotos, die Farben der übrigen 15 sind erfunden *(Entwurf)*.
@@ -533,6 +569,8 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 | `ton.js` | Motorklang |
 | `runde.py` | Ideallinie und Tempo der Mitfahrt, wird von `rennstrecke.py` benutzt |
 | `wagen.js` | die Wagen als 3D-Modelle |
+| `lackierungen.js` | die 47 echten NASCAR-Lackierungen, aus Flächen und Schriften gezeichnet |
+| `schriften.js` | Buchstaben als Umrisse, erzeugt mit `schriften.py` |
 | `rennen.js` | Training, die drei Rennen, Kameras, Videowand und Anzeigeturm |
 | `box.js` | Boxenstopps, Gelbphasen, Pace Car, Boxenmannschaften |
 | `sicherheit.py` | Randsteine, Kiesbetten, Leitplanken, Marshallposten, Lichttafeln, Schutzwand, Rettungstore und Betriebshof; eigener Block `MASSE` |

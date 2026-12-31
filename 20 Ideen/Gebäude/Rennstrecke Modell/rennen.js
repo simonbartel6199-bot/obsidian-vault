@@ -13,32 +13,30 @@ const MX=new THREE.Matrix4();
 function stelle(m,o){const h=o.vor.clone().negate(),re=new THREE.Vector3().crossVectors(o.auf,h).normalize();h.crossVectors(re,o.auf);m.position.copy(o.pos);m.quaternion.setFromRotationMatrix(MX.makeBasis(re,o.auf,h))}
 
 // ---- Rennen: Feld auf dem Oval, Tempo aus der Rundenrechnung, dazu Windschatten, Spurwechsel und Überholen
-// 36 Wagen, je neun Ford, Toyota, Dodge und Chevrolet: [Nummer, drei Farben, Marke, Muster, Schriftzug]. Erfundene Farben und Worte, keine echten Fahrer oder Sponsoren;
-// 21, 11, 16 und 30 folgen den Vorstellungswagen auf den Fotos, 2 und 12 behalten Simons erste Farben
-const FELD=[['21','#0f5fe0','#1a37c4','#0b0c0e','Ford','Ford','SPEEDWAY'], ['11','#6f7276','#4a4c50','#33363a','Toyota','Toyota','SPEEDWAY'], ['16','#e0261c','#e0261c','#0c0d0f','Dodge','Dodge','SPEEDWAY',{dachziffer:'#e6e01c',rand:'#e0261c'}],
- ['2','#d6f21d','#2a49c4','#d8431f','Ford','keil','SPEEDWAY'], ['20','#f2d21e','#14181c','#e23a26','Toyota','zacken','LAP LEADER'], ['31','#6b2bd0','#14181c','#b8f22a','Dodge','blitz','HIGH BANKS'],
- ['12','#d6f21d','#2f6fd6','#14181c','Ford','blitz','OVAL 1,5'], ['19','#f2f2ee','#14181c','#ee7722','Toyota','welle','TOP SPEED'], ['48','#7a3fc0','#e03a8c','#f2f2ee','Dodge','bogen','RACE WEEK'],
- ['5','#1c4fb8','#e8322a','#f2f2ee','Chevrolet','welle','RACING'], ['54','#6a2fa0','#f07a1a','#f2f2ee','Toyota','flammen','LATE BRAKER'], ['24','#e23a26','#14181c','#f2c230','Dodge','streifen','OVAL 1,5'],
- ['17','#1f7a3d','#f2f2ee','#f2c81e','Ford','streifen','GREEN FLAG'], ['45','#14181c','#c9281e','#f2f2ee','Chevrolet','blitz','OVERTIME'], ['8','#7fb8e6','#14306e','#f2f2ee','Dodge','keil','RESTART'],
- ['22','#f2c81e','#c9281e','#14181c','Ford','flammen','FULL THROTTLE'], ['23','#f2f2ee','#2f9d8a','#14181c','Toyota','bogen','SPEEDWAY'], ['1','#2f8fd0','#14306e','#e23a26','Dodge','splitter','FRONT ROW'],
- ['6','#0f2f66','#e2572a','#f2f2ee','Ford','zacken','TURN 1'], ['9','#12806f','#f2f2ee','#f2c230','Chevrolet','keil','TURN 4'], ['33','#3fae2a','#14181c','#f2f2ee','Chevrolet','zacken','GREEN FLAG'],
- ['38','#f07a1a','#14181c','#f2f2ee','Ford','karo','PIT STOP'], ['43','#6fb6ea','#d8362a','#f2f2ee','Toyota','zwei','VICTORY LANE'], ['77','#14181c','#f2a21e','#f2f2ee','Chevrolet','flammen','LAST LAP'],
- ['60','#8a1f2d','#e9d9b8','#c9a13a','Ford','zwei','HERITAGE'], ['42','#e65aa0','#14181c','#f2f2ee','Toyota','splitter','SLIPSTREAM'], ['88','#f2f2ee','#c8261c','#14306e','Chevrolet','waben','SPEEDWAY'],
- ['41','#14181c','#23b06a','#e8f5ec','Ford','waben','NIGHT RACE'], ['67','#1b2430','#3fc0e8','#d6f21d','Toyota','waben','RACING'], ['51','#c86a2a','#2a1a14','#f2e2c0','Dodge','verlauf','BACKSTRETCH'],
- ['10','#f2f2ee','#1f8fd6','#e23a26','Chevrolet','splitter','INFIELD'], ['84','#c8261c','#f2f2ee','#14306e','Chevrolet','streifen','ROUND ONE'], ['47','#0e4f4a','#e8b72a','#f2f2ee','Dodge','welle','WHITE FLAG'],
- ['30','#1c86e0','#125fb8','#0e1114','Chevrolet','Chevrolet','SPEEDWAY'], ['35','#e9dfc6','#2b5d3a','#c9281e','Toyota','verlauf','CAMPGROUND'], ['99','#ffd400','#1d4fc4','#f2f2ee','Dodge','karo','PIT STOP']];
+// 36 Wagen: 32 mit echten Lackierungen, meist der Saison 2026, aus lackierungen.js, dazu vier Dodge, weil Dodge 2026 nicht im Cup fuhr.
+// Eine Nummer kann mehrere Lackierungen haben; die erste fährt im ersten Rennen, danach wechseln sie mit jedem neuen Rennen
+const echt=(...lack)=>{const k=LACKE.T[lack[0]];return Object.assign([k.nr,k.f,k.f,k.f,k.marke],{lack})};
+const FELD=[echt('84'),echt('2'),echt('12'),echt('48'),echt('24','24b','24K'),echt('4'),echt('54'),echt('5'),echt('17'),echt('3'),echt('1','1b','1W','1T'),echt('9','9A'),
+ echt('23','23b'),echt('22'),echt('45','45b'),echt('77','77b','77T'),echt('11'),echt('34','34W'),echt('40'),echt('19'),echt('7','7T'),echt('20'),echt('51'),echt('71'),echt('41','41A'),echt('33','33M'),
+ echt('8'),echt('28'),echt('96'),echt('42L','42N'),echt('52'),echt('99'),
+ // Dodge: die 16 folgt dem Vorstellungswagen auf den Fotos, 31, 47 und 88 sind eigene Entwürfe
+ ['16','#e0261c','#e0261c','#0c0d0f','Dodge','Dodge','SPEEDWAY',{dachziffer:'#e6e01c',rand:'#e0261c'}],['31','#6b2bd0','#14181c','#b8f22a','Dodge','blitz','HIGH BANKS'],['47','#0e4f4a','#e8b72a','#f2f2ee','Dodge','welle','WHITE FLAG'],['88','#f2f2ee','#c8261c','#14306e','Dodge','waben','SPEEDWAY']];
+// Vorstellungswagen der vier Marken nach den Fotos, nur zum Ansehen und Fahren
+const VORSTELLUNG=[['21','#0f5fe0','#1a37c4','#0b0c0e','Ford','Ford','SPEEDWAY'],['11','#6f7276','#4a4c50','#33363a','Toyota','Toyota','SPEEDWAY'],FELD.find(f=>f[0]==='16'),['30','#1c86e0','#125fb8','#0e1114','Chevrolet','Chevrolet','SPEEDWAY']];
 // IndyCar: erfundene Farben, nur die 7 folgt den Fotos
 const FELDI=[['7','#f58220','#14171a'],['3','#f2d21e','#14181c'],['10','#1f8fd6','#f2f2ee'],['28','#e8c21a','#b3202a'],['5','#ff7a14','#f2f2ee'],['12','#f2f2ee','#c9281e'],['2','#1c3f94','#e23a26'],['9','#d8431f','#14181c'],
  ['60','#e65aa0','#14181c'],['26','#2f9d5a','#f2f2ee'],['45','#14181c','#e23a26'],['8','#c9281e','#f2f2ee'],['14','#7a1424','#f2f2ee'],['20','#8fd14f','#14181c'],['21','#6a2fa0','#f2f2ee'],['77','#5fd0d8','#14306e']];
 const SPUR=3.4;
-const nascarBau=([nr,a,b,c,marke,muster,titel,mehr],i,fein)=>Wagenbau.nascar({nr,farben:[a,b,c],marke,muster,titel,stil:i%4,fein:fein===true,...mehr});
+const nascarBau=(f,i,fein,v=0)=>{if(f.lack)return Wagenbau.nascar({lack:f.lack[v],fein:fein===true});const [nr,a,b,c,marke,muster,titel,mehr]=f;return Wagenbau.nascar({nr,farben:[a,b,c],marke,muster,titel,stil:i%4,fein:fein===true,...mehr})};
 // Ovalserien: Länge, Masse und Luftwiderstand der Wagen, Runden, Tempo in der Einführungsrunde, Stärke des Windschattens
 const SERIEN={
  NASCAR:{feld:FELD,runden:15,laenge:4.91,masse:1610,kw:455,luft:.62,start:31,sog:.019,streu:.011,bau:nascarBau},
  IndyCar:{feld:FELDI,runden:20,laenge:5.12,masse:815,kw:400,luft:.405,start:36,sog:.026,streu:.010,bau:([nr,...farben],i)=>Wagenbau.indycar({nr,farben,fein:i<2})}};
 class Rennen{
- constructor(w,v,serie='NASCAR'){const D=this.D=SERIEN[serie];this.serie=serie;this.w=w;this.vp=v;this.runden=D.runden;const vmax=Math.max(...v);this.ds=schritt(w);this.N=w.x.length;this.autos=D.feld.map((f,i)=>({nr:f[0],farbe:f[1],m:D.bau(f,i),name:'Nummer '+f[0],kurz:serie==='NASCAR'?f[4]:undefined,motor:serie,vmax}));this.neu()}
- neu(){this.t=0;this.ende=null;this.fuehrung=0;this.wechsel=0;const los=this.autos.map(a=>[Math.random(),a]).sort((a,b)=>a[0]-b[0]).map(q=>q[1]);
+ constructor(w,v,serie='NASCAR'){const D=this.D=SERIEN[serie];this.serie=serie;this.w=w;this.vp=v;this.runden=D.runden;const vmax=Math.max(...v);this.ds=schritt(w);this.N=w.x.length;this.autos=D.feld.map((f,i)=>({nr:f[0],farbe:f[1],m:D.bau(f,i),name:'Nummer '+f[0],kurz:serie==='NASCAR'?f[4]:undefined,motor:serie,vmax,lack:f.lack,v:0}));this.lauf0=0;this.neu()}
+ // Wagen mit mehreren Lackierungen bekommen für jedes weitere Rennen die nächste
+ umlackieren(){let neu=false;for(const a of this.autos)if(a.lack&&a.lack.length>1){const alt=a.m,j=(this.lauf0-1)%a.lack.length,k=LACKE.T[a.lack[j]];a.m=nascarBau(a,0,false,j);a.m.visible=alt.visible;a.farbe=k.f;a.kurz=k.marke;if(alt.parent){alt.parent.add(a.m);alt.parent.remove(alt)}if(this.getauscht)this.getauscht(alt);neu=true}if(neu&&this.getauscht)this.getauscht()}
+ neu(){if(this.lauf0++)this.umlackieren();this.t=0;this.ende=null;this.fuehrung=0;this.wechsel=0;const los=this.autos.map(a=>[Math.random(),a]).sort((a,b)=>a[0]-b[0]).map(q=>q[1]);
   los.forEach((a,i)=>{a.s=-(45+Math.floor(i/2)*11+(i%2)*2);a.spur=i%2?-1:0;a.seit=a.spur*SPUR;a.v=this.D.start;a.form=(Math.random()-.5)*this.D.streu-(i*.0002);a.ph=Math.random()*6;a.om=.05+Math.random()*.07;a.ziel=null;a.warte=0});
   this.rang=los.slice();this.boxNeu(this.serie);this.paceNeu()}
  get runde(){return Math.min(this.runden,Math.max(1,Math.floor(this.rang[0].s/(this.N*this.ds))+1))}
