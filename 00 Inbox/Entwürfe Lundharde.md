@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**19 Entwürfe, 49 offene Punkte in 21 Dateien.**
+**19 Entwürfe, 50 offene Punkte in 22 Dateien.**
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Lundharde.md (11)
 
@@ -149,6 +149,12 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | 2.1 · Die Akteure | 36 | offen | / **Fischereifraktion** / 4 / *(offen)* / Reeder, Großhändler und ein Kühlhausbesitzer. Kein einziges Mitglied fischt selbst / |
+
+## Bände/Polizeibuch_der_Lundharde.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 11 · Kultur und Traditionen | 319 | offen | *(offen)* |
 
 ## Erzählgrundlagen/Chronik_Lundharde.md (1)
 

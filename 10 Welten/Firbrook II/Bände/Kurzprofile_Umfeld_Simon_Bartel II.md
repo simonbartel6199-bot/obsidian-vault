@@ -30,8 +30,6 @@ dokumentart: kanon
 
 ## Vanessa Bartel
 
-*(Entwurf)*
-
 ### I · Steckbrief
 
 | Feld | |
@@ -49,35 +47,44 @@ Vanessa ist 1,75 m groß und wiegt 75 kg, eine füllige Sanduhrfigur, an der sic
 
 Das Gesicht ist oval, mit vollen, weichen Konturen, einer Andeutung von Wangengruben und kleinen Grübchen, und es lässt sie deutlich jünger aussehen, als sie ist. Die Augen sind braun und rund, nur ein wenig mandelförmig, darüber liegen gerade, dunkelblonde Brauen mit klarer Kontur. Die Nase ist eine leichte Stupsnase mit runder Spitze, die Lippen sind klein und herzförmig. Die Haut ist hell und warm im Ton, mit vereinzelten Muttermalen und kleinen Unreinheiten am ganzen Körper. Das Haar ist weißblond, am Ansatz etwas dunkler, glatt und schulterlang; meistens bindet sie es zum Pferdeschwanz, manchmal trägt sie es offen oder in zwei eng am Kopf geflochtenen Zöpfen *(veränderlich)*.
 
-Sie schaut freundlich und aufgeschlossen in die Welt.
+Außer Dienst trägt sie schwarze Bandshirts, die schon einige Hundert Wäschen hinter sich haben, dazu Jeans und Turnschuhe *(veränderlich)*. Sie schaut freundlich und aufgeschlossen in die Welt. Ihre Sprüche kommen leise und ohne jede Betonung, sodass Fremde einen Moment brauchen, bis sie lachen.
 
 ### III · Wesen
 
-Vanessa hat Humor und Gelassenheit, und beides hat Simon von ihr.
+Vanessa bringt so schnell nichts aus der Ruhe, und zu fast allem fällt ihr etwas Trockenes ein. Beides hat Simon von ihr. Wird es eng, spricht sie langsamer, macht erst das eine und dann das andere, und der Spruch kommt, wenn alles vorbei ist.
+
+Im Dienst zählt bei ihr jede Sekunde, und keine Bahn fährt ihretwegen zu spät ab. Privat kommt sie grundsätzlich zu spät, und zwar überallhin. Frédéric nennt ihr deshalb Uhrzeiten, die eine halbe Stunde zu früh sind. Sie weiß das und rechnet es wieder ab. Und sie hört die härteste Musik in der ganzen Straße, weint aber bei jedem Tierfilm, auch bei denen, die gut ausgehen.
+
+Zwei Dinge behält sie für sich. Fährt ein Löschfahrzeug mit Blaulicht an ihrer Bahn vorbei, sieht sie nach, ob Simon darin sitzt. Sie klingelt einmal, sagt die nächste Haltestelle an und wartet bis zum Abend auf einen Sticker von ihm. Kommt er, schickt sie einen zurück und erwähnt das Ganze mit keinem Wort. Das andere sind die Pläne, die sie mit achtzehn hatte. Sie wollte mit einer Band auf Tour gehen, als Schlagzeugerin. Als Simon mit zwölf sein erstes Set bekam und dazu ihre Platten auflegte, stand sie auf der Treppe und hörte zu, sagte aber nichts. Bereut hat sie nichts, nur manchmal denkt sie noch daran, und dann klopfen ihre Finger an der Endhaltestelle den Takt aufs Fahrpult.
 
 ### IV · Beruf und Alltag
 
-Sie fährt Straßenbahn bei den [[Themenband_Nahverkehr II#2 · Die Verkehrsbetriebe|Verkehrsbetrieben]], in wechselnden Diensten. Auf dem Weg dorthin läuft Thrash Metal, im Führerstand ist sie die Ruhe selbst. Streiten sich hinter ihr zwei um einen Sitzplatz, reicht eine trockene Durchsage, und der Wagen lacht.
+Sie fährt Straßenbahn bei den [[Themenband_Nahverkehr II#2 · Die Verkehrsbetriebe|Verkehrsbetrieben]], seit sie einundzwanzig ist, in wechselnden Diensten und auf allen Linien. Am liebsten ist ihr die 2 nach Glenhaven. Auf dem Weg zum Dienst läuft Thrash Metal, im Führerstand ist sie die Ruhe selbst. Streiten sich hinter ihr zwei um einen Sitzplatz, reicht eine trockene Durchsage, und der Wagen lacht. Während der Fahrt ist sie nicht zu erreichen, Antworten kommen von der Endhaltestelle.
+
+Hat sie frei, arbeitet sie im Garten. Im Herbst kocht sie Apfelmus vom eigenen Baum ein, bei offenem Küchenfenster und voller Lautstärke, und die Nachbarn wissen dann, dass sie bald ein Glas bekommen. Von April bis Oktober zieht es sie am ersten Samstag im Monat auf den [[Terminkalender II|Flohmarkt]] am Speicherufer, wo sie die Kisten nach Platten durchsieht. Um acht will sie dort sein, gegen elf ist sie es.
 
 ### V · Herkunft und Familie
 
-Vanessa ist eine geborene Guthrie. Mit achtzehn bekam sie Simon, ihr einziges Kind. Ihre Eltern: *(offen)*.
+Vanessa ist eine geborene Guthrie und in [[Ortsband_Glenhaven II|Glenhaven]] aufgewachsen, an der Endstation der Linie 2. Damit fuhr sie jeden Tag zum Schulzentrum, einmal quer durch die Stadt und am liebsten ganz vorne, wo man dem Fahrer auf die Hände sehen konnte. Am Steuer saß oft [[Buch_der_Menschen_Doerfer II|Trevor Noseworthy]]. Heute steht er morgens an seinem Gartenzaun und winkt, und sie klingelt zurück. Mit elf kaufte sie vom eigenen Geld ihre erste Metalplatte, „Arise“ von Sepultura. Mit achtzehn bekam sie Simon, ihr einziges Kind. Ihre Eltern sind Colette Guthrie und Gordie Guthrie.
 
 ### VI · Rolle im Gefüge
 
-Simons erste Metalplatte stand in ihrem Regal, und sie will sie seit Jahren zurückhaben. An seinen Rennwochenenden nimmt sie mit Frédéric die Hündin Gojira. Manchmal fährt Simon abends in der Bahn mit, in der sie vorne im Führerstand sitzt. Rangi Tamihana fährt ebenfalls Straßenbahn, und so weiß jeder der beiden ständig etwas über Simon, das er lieber für sich behalten hätte.
+Vanessa ist die, bei der Simon nichts erklären muss. „Arise“, seine erste Metalplatte, stand zuerst in ihrem Regal, und sie will sie seit Jahren zurückhaben. Auf dem Flohmarkt hat sie dieselbe Platte schon dreimal in der Hand gehabt und dreimal zurückgestellt, denn sie will ihre. An seinen Rennwochenenden nimmt sie mit Frédéric die Hündin Gojira. Manchmal fährt Simon abends in der Bahn mit, in der sie vorne im Führerstand sitzt. Halb Firbrook kennt ihre Stimme von den Durchsagen, ohne zu wissen, wem sie gehört. Rangi Tamihana fährt ebenfalls Straßenbahn, und so weiß jeder der beiden ständig etwas über Simon, das er lieber für sich behalten hätte.
+
+Man begegnet ihr in der Straßenbahn, am Küchentisch in der Bunten Reihe und zwischen den Plattenkisten am Speicherufer. Ohne sie bliebe es an diesem Tisch oft ernst, denn Vater und Sohn sind beide stur, und sie ist diejenige, die dann etwas Albernes sagt.
 
 Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Fischerwiek II|Örtliche Netz Fischerwiek]].
 
 ### VII · Eigenheiten
 
 - Kommt an Weihnachten im Bandshirt in die weiße Kirche.
+- Schreibt auf jedes Glas Apfelmus den Jahrgang und den Namen der Platte, die beim Kochen lief.
+- Liest bei Tierfilmen vorher das Ende nach. Es hilft nicht.
+- Dreht jede Platte auf dem Flohmarkt ins Licht, bevor sie nach dem Preis fragt.
 
 ---
 
 ## Frédéric Bartel
-
-*(Entwurf)*
 
 ### I · Steckbrief
 
@@ -87,39 +94,55 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 | **Wohnort** | kleines hellblaues Haus in der Bunten Reihe, Fischerwiek; mit seiner Frau |
 | **Zuordnung** | Simons Vater |
 | **Beruf** | Briefträger in der Fischerwiek |
+| **Körpergröße** | 1,69 m |
 | **Beziehungsstatus** | verheiratet mit Vanessa Bartel |
 
 ### II · Erscheinung und Auftreten
 
-*(offen)*
+Frédéric ist 1,69 m groß und wiegt 74 kg *(veränderlich: Gewicht)*, sechs Zentimeter kleiner als seine Frau, was ihn noch nie gestört hat. Er ist kompakt und fest gebaut, mit breiten, runden Schultern, die er leicht nach vorn trägt, einem kurzen, kräftigen Hals und einem kleinen Bauch über dem Gürtel. Vom Radfahren hat er stramme Waden. Die Hände sind breit, mit kurzen Fingern, und an den Unterarmen wächst dichtes, dunkles Haar.
+
+Das Gesicht ist länglich, mit hoher Stirn, schmalen Wangen und einem breiten Kinn mit einer Kerbe. Zwei tiefe Falten laufen von der Nase zu den Mundwinkeln, und um die Augen liegen feine, helle Linien, die sich beim Lachen schließen. Die Augen sind graublau und liegen etwas tief, das linke Lid hängt eine Spur weiter herunter als das rechte, weshalb er immer aussieht, als wüsste er schon, was man gleich sagen will. Die Brauen sind dunkel, buschig und fast gerade. Die Nase ist groß, mit breitem Rücken, und biegt sich leicht nach links. Der Mund ist breit, mit schmaler Oberlippe, zwischen den oberen Schneidezähnen ist eine kleine Lücke. Die Ohren stehen etwas ab, im Winter sind sie zuerst rot. Er ist glatt rasiert und vergisst dabei gern dieselbe Stelle unter dem linken Kiefer.
+
+Das Haar ist nussbraun, dicht und wellig wie das von Simon, an den Schläfen und über der Stirn grau durchzogen. Er trägt es länger, sodass es über die Ohren und bis in den Nacken fällt, und am Hinterkopf steht ein Wirbel hoch, gegen den kein Kamm hilft *(veränderlich)*. Die Haut ist hell, an Gesicht, Nacken und Unterarmen das halbe Jahr über gebräunt und oberhalb der Ärmel ganz weiß *(veränderlich: Bräune)*. Auf dem rechten Schulterblatt hat er ein großes, flaches Muttermal, sonst nur wenige kleine.
+
+Neben den schwarzen Bandshirts seiner Frau wirkt er wie ein Farbkasten. Er trägt Strickpullover in Senfgelb, Ziegelrot und Türkis, im Sommer kurzärmelige Hemden in denselben Farben, dazu Cordhosen, und am rechten Hosenbein klemmt fast immer noch die Fahrradklammer. Um das linke Handgelenk hat er zwei, drei Gummiringe von den Briefbündeln, auch sonntags. Er geht mit kurzen, schnellen Schritten und bleibt dann plötzlich stehen, weil er jemanden gesehen hat. Seine Stimme ist hell und ein wenig heiser. Beim Zuhören legt er den Kopf schief und lässt die Leute ausreden, und beim Erzählen braucht er beide Hände.
 
 ### III · Wesen
 
-Frédéric merkt, wer Hilfe braucht. Von ihm hat Simon das frühe Aufstehen, das Aufschieben und den Sturkopf.
+Frédéric merkt, wer Hilfe braucht, meistens bevor derjenige es selbst zugibt. Er fragt dann nicht lange, sondern fasst mit an. Von ihm hat Simon das frühe Aufstehen, das Aufschieben und den Sturkopf. Wird es eng, redet er weniger, und wer ihn kennt, merkt daran, dass es ernst ist.
+
+Er weiß, wer in der Fischerwiek umzieht, wer ein Kind erwartet und wessen Katze seit Dienstag fehlt. Seine eigenen Termine vergisst er. Beim Zahnarzt war er schon zweimal am richtigen Tag, nur im falschen Monat. Er redet mit jedem, der an einem Gartentor steht, aber Telefonieren ist ihm ein Graus. Klingelt es, sieht er das Telefon an, bis es aufhört, und fährt lieber mit dem Rad vorbei.
+
+Ein Geheimnis hat er vor seiner Frau. Der Metal ist ihm zu laut, und zwar seit dem ersten Tag. Er hört lieber Blues und Jazz, am liebsten langsame Stücke, in denen lange nichts passiert. Gesagt hat er ihr das nie, denn er sieht zu gern, wie sie dazu durch die Küche tanzt.
 
 ### IV · Beruf und Alltag
 
-Er ist [[Themenband_Infrastruktur II#8 · Telefon, Internet und Post|Briefträger]] und bringt die Post mit dem Rad durch die Fischerwiek, von Gartentor zu Gartentor. Um sechs steht er beim Sortieren, und seine Runde könnte mittags vorbei sein, nur bleibt er an jedem zweiten Tor stehen. Manchmal trägt er auch die Einkäufe mit hinein.
+Er ist [[Themenband_Infrastruktur II#8 · Telefon, Internet und Post|Briefträger]] und bringt die Post mit dem Rad durch die Fischerwiek, von Gartentor zu Gartentor. Um sechs steht er beim Sortieren, und seine Runde könnte mittags vorbei sein, nur bleibt er an jedem zweiten Tor stehen. Manchmal trägt er auch die Einkäufe mit hinein. Wer etwas von ihm will, wartet am besten am Gartentor oder schreibt ihm einen Zettel.
+
+Nach Feierabend richtet er im Nebenhaus alte Fahrräder her, und dort läuft leise das Radio mit seiner Musik. Kalle Weir von der [[Kalle Weir II|Radwerkstatt]] hebt ihm dafür Teile auf, die zum Wegwerfen zu schade sind. Ist ein Rad fertig, verschenkt er es an jemanden, der eins brauchen kann, und weil er jeden kennt, muss er nie lange überlegen. An freien Tagen sitzt er mit der Angel am Mühlkanal. Er ist seit vielen Jahren im [[Buch_der_kleinen_Vereine II#Angelverein Firwater|Angelverein Firwater]] und hat noch keinen einzigen Fisch gefangen. Den Uferputz im Mai lässt er trotzdem nie aus.
 
 ### V · Herkunft und Familie
 
-Mit zwanzig wurde er Vater. Simon ist sein einziges Kind. Seine Eltern: *(offen)*.
+Frédéric ist in der Fischerwiek aufgewachsen, nur ein paar Gassen von dem Haus entfernt, in dem er heute wohnt. Als Kind ist er über die meisten der Zäune geklettert, an denen er jetzt die Post abgibt, und ein paar der Älteren erinnern ihn gern daran. Nach der Schule ging er zur Post, und dort ist er geblieben. Mit zwanzig wurde er Vater. Simon ist sein einziges Kind. Seine Eltern sind Bonnie Bartel und Alvar Bartel.
 
 ### VI · Rolle im Gefüge
 
-Simon ist der Erste in der Familie bei der Feuerwehr, und Frédéric erzählt es an jedem Gartentor. An den Rennwochenenden nimmt er mit Vanessa die Hündin Gojira.
+Simon ist der Erste in der Familie bei der Feuerwehr, und Frédéric erzählt es an jedem Gartentor. Die Leute auf seiner Runde kennen Simons Einsätze deshalb oft besser als Simon selbst. An den Rennwochenenden nimmt er mit Vanessa die Hündin Gojira. Dann läuft sie morgens die halbe Runde neben dem Rad her und bekommt an einigen Toren etwas zugesteckt.
+
+Man begegnet ihm vormittags überall in der Fischerwiek, nachmittags im Nebenhaus zwischen Rahmen und Reifen und an freien Tagen am Mühlkanal. Über ihn erfährt Simon, wem in der alten Nachbarschaft etwas fehlt, und manchmal steht der Schornsteinfeger dann ohne Termin vor der Tür. Ohne ihn bekäme die Fischerwiek ihre Post früher, aber mancher hätte den ganzen Tag mit niemandem gesprochen.
 
 Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Fischerwiek II|Örtliche Netz Fischerwiek]].
 
 ### VII · Eigenheiten
 
 - Lässt seine eigene Post tagelang ungeöffnet liegen.
+- Klingelt mit der Fahrradklingel immer zweimal kurz, damit die Hunde wissen, dass er es ist.
+- Nimmt zum Angeln zwei Klappstühle mit. Auf dem zweiten sitzt früher oder später jemand.
+- Kennt von jedem verschenkten Rad noch, wer es gerade fährt.
 
 ---
 
 ## Vanessa und Frédéric · Gemeinsam
-
-*(Entwurf)*
 
 **Das Haus.** Sie wohnen noch immer in dem kleinen hellblauen Haus mit dem Apfelbaum im Vorgarten, in dem Simon aufgewachsen ist ([[Viertelband_Fischerwiek II#In der Bunten Reihe|Viertelband Fischerwiek]]).
 
@@ -127,13 +150,11 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 **Mit Simon.** Sie wurden jung Eltern und haben vieles einfach ausprobiert, und zu dritt geht es eher zu wie in einer Wohngemeinschaft. Ab und zu kommt er zum Essen, und der Hund bekommt dann unter dem Tisch mehr, als er soll. Dazwischen gehen Sticker und kurze Nachrichten hin und her. An Weihnachten kommen die beiden mit in die weiße Kirche.
 
-**Wie sie sich kennengelernt haben:** *(offen)*
+**Wie sie sich kennengelernt haben.** Glenhaven bekommt seine Post mit dem Wagen aus der Stadt, und eine Zeit lang saß Frédéric am Steuer, frisch ausgelernt und neunzehn Jahre alt. Bei den Guthries machte meistens Vanessa auf. Irgendwann klingelte er auch, wenn nur Werbung dabei war, und eines Sonntags stand er ohne Post vor der Tür, mit der Linie 2 gekommen und mit nichts in der Hand. „Heute ist nichts für dich dabei“, sagte er. Vanessa sah ihn an und fragte, ob er dafür eine Unterschrift brauche.
 
 ---
 
 ## Henrik Jacobsen
-
-*(Entwurf)*
 
 ### I · Steckbrief
 
@@ -148,29 +169,42 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 ### II · Erscheinung und Auftreten
 
-Henrik ist mittelgroß und sehnig, hat ein offenes Gesicht mit hellen Augen, blonde Locken und einen kurzen, etwas rötlichen Bart *(veränderlich)*.
+Henrik ist mittelgroß und sehnig, hat ein offenes Gesicht mit hellen Augen, blonde Locken und einen kurzen, etwas rötlichen Bart *(veränderlich)*. Weiteres: *(offen)*.
 
 ### III · Wesen
 
-*(offen)*
+Henrik ist einer, bei dem alle gern mitarbeiten. Er erklärt etwas auch zum dritten Mal so, als wäre es das erste, und schlechte Laune hält neben ihm selten bis zur Mittagspause. Wird es eng, wird er genau. Er gibt kurze Anweisungen und lässt sich jede bestätigen.
+
+Auf dem Dach stimmt bei ihm jeder Millimeter. Zu Hause ist seit Jahren alles fast fertig, dem Regal im Flur fehlt nur noch das oberste Brett und der Bank nur noch die Lehne. Auf der Drehleiter steht er in dreißig Metern Höhe so ruhig wie andere an der Bushaltestelle, aber ein Karussell hält er keine zwei Runden aus.
+
+Dass er pfeift, weiß jeder. Dass er am lautesten pfeift, wenn er nervös ist, weiß nur Simon, und deshalb rät er dann so lange falsch, bis Henrik lachen muss. Zwei andere Dinge hat Henrik noch niemandem gesagt. Er hätte gern seinen eigenen Betrieb, den Namen dafür hat er schon, nur der Mut fehlt. Und in seinem Werkzeugkasten liegt unter den Stechbeiteln ein Verlobungsring. Den richtigen Moment hat er schon sechsmal verpasst.
 
 ### IV · Beruf und Alltag
 
 Er arbeitet als Zimmerer, im selben Betrieb lernt Iker Domínguez. Bei der Wehr ist er Brandmeister und Gruppenführer, Maschinist, auch an der Drehleiter, führt die Motorkettensäge und gehört zu den drei Leuten für den Vorbeugenden Brandschutz, die bei der Abnahme des Weihnachtsmarkts mitgehen ([[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband Feuerwehr]], [[Personenband_Feuerwehr II|Personenband Feuerwehr]]).
 
+Tagsüber ist er auf irgendeinem Dach und geht nicht ans Telefon. Wer ihn sucht, geht dem Pfeifen nach. An freien Tagen klettert er mit Leuten aus dem [[Buch_der_kleinen_Vereine II#Bergsteigerverein Firbrook|Bergsteigerverein Firbrook]] am Fels. Bei schlechtem Wetter backt er, und zwar richtig gut, am liebsten Torten mit mehreren Böden. Auf der Hauptwache steht nach einem verregneten Wochenende fast immer etwas davon im Kühlschrank, allerdings nicht lange.
+
 ### V · Herkunft und Familie
 
-*(offen)*
+Henrik kommt aus [[Ortsband_Neelville II|Neelville]], aus einem Haus mit fünf Kindern, von denen er das mittlere ist. Dort war es nie still, und wer beim Essen zu spät kam, bekam nichts mehr. Backen lernte er, weil fünf Geburtstage im Jahr fünf Kuchen bedeuteten und er als Einziger die Geduld dafür hatte. Auf sein Handwerk und auf die Feuerwehr brachte ihn derselbe Mann, Leif Ohrt, der im Dorf Zimmermann und Wehrführer ist. Mit zwölf wollte er aber dorthin, wo die Drehleiter steht, und fuhr von da an jeden Montag mit der Bahn zur Jugendfeuerwehr in die Stadt.
 
 ### VI · Rolle im Gefüge
 
 Henrik kam 2011 zur Jugendfeuerwehr. Simon war schon zwei Jahre dabei und zeigte ihm, wo der Kakao steht. Heute sind beide Gruppenführer an der Hauptwache. Rücken sie zusammen aus, sitzen sie meistens auf demselben Löschfahrzeug; dann führt einer, und der andere fährt oder geht im Trupp mit. Tagsüber treffen sie sich auf den Dächern von Kirchacker. Henrik pfeift, und Simon errät das Lied absichtlich falsch.
+
+Seine Partnerin hat noch nie jemand gesehen, auch Simon nicht. Sie ist gerade gegangen, kommt gleich nach oder hat sich kurz hingelegt. Henrik erzählt gern von ihr, und er richtet Grüße aus. Auf der Hauptwache gibt es inzwischen zwei Lager, und Simon gehört zu denen, die an sie glauben, denn er hat einmal ihre Jacke gesehen.
+
+Man begegnet Henrik auf den Dächern von Kirchacker, an der Hauptwache und am Weihnachtsmarkt, wenn er mit dem Klemmbrett von Stand zu Stand geht. Simon verlässt sich im Einsatz auf ihn, ohne darüber nachzudenken. Ohne ihn wäre es auf den Dächern still, und der Kühlschrank der Hauptwache enthielte nur Senf.
 
 Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Kirchacker II|Örtliche Netz Kirchacker]].
 
 ### VII · Eigenheiten
 
 - Pfeift bei der Arbeit, auch unter Atemschutz, wo es nur er selbst hört.
+- Streicht Torten mit der Wasserwaage glatt.
+- Hält am Kettenkarussell auf dem Hauptplatz allen die Jacken und sieht dabei auf den Boden.
+- Bringt von jeder Feier ein zweites Stück Kuchen mit nach Hause. Am nächsten Tag richtet er aus, dass es ihr geschmeckt hat.
 
 ---
 
@@ -199,19 +233,27 @@ Im Alltag trägt sie Jeans mit hoher Taille und weitem Bein, eng anliegende Ripp
 
 Maïka ist ruhig, geduldig und so ausgeglichen, dass andere neben ihr zur Ruhe kommen; vor ihrer dritten Klasse wird sie nie laut. Ihr Widerspruch: Vor dreißig Kindern erzählt sie mit zehn Stimmen, vor drei Erwachsenen der Gemeinde bekommt sie kein Wort heraus, und die Abkündigungen überlässt sie immer anderen. Ihr Wunsch: das alte Boot aus dem Schuppen hinter ihrem Haus, eines von 1927, wieder flottzumachen und einmal damit auf die Firwater zu fahren.
 
+Wird es eng, spricht sie noch leiser und noch langsamer und fängt gleichzeitig an, Aufgaben zu verteilen. Beides zusammen macht alle um sie herum nervös. Drei Leute holen dann dasselbe, einer steht mit einer Leiter da und weiß nicht, wofür, und am Ende ist trotzdem alles fertig, meistens anders als geplant.
+
+Manchmal zweifelt sie selbst an dem, was sie sonntags erzählt. Das weiß nur Simon. Dass es ihr abends in dem kleinen Haus oft zu still ist, weiß auch er nicht. Sie sagt, sie genieße die Ruhe, und lässt in der Küche das Radio laufen.
+
 ### IV · Beruf und Alltag
 
 Maïka unterrichtet an der Grundschule Fischerwiek im Schulzentrum ([[Themenband_Bildung II|Themenband Bildung]]), eine dritte Klasse, Deutsch, Religion und Musik. Fehlt ihr für den Sonntag eine Figur, spielt Simon sie. Sonntags um halb elf hält sie den Kindergottesdienst in der weißen Kirche am Steinarplatz ([[Themenband_Kirchen_und_Glaube II#6 · Die Freie evangelische Gemeinde|Themenband Kirchen und Glaube]]). Im Dezember hilft Maïka Robin mit Caitlin Hayes beim Luciafest der Grundschule.
 
+Abends steht sie oft im Schuppen und schleift am Boot, mit einem Hörbuch im Ohr. Ist die Geschichte spannend, wird die Planke dünner, als sie sollte. Danach geht sie zum [[Wiekenahorn II|Wiekenahorn]] hinaus und schwimmt in der Firwater, auch dann noch, wenn die anderen längst Mützen tragen. Im Winter bleibt sie nur so lange drin, wie ein Weihnachtslied dauert, alle Strophen.
+
 ### V · Herkunft und Familie
 
-Maïka ist 2000 geboren, als Tochter einer Vermessungstechnikerin im Bauamt, die im Trupp von Keren Gauvin misst, und eines Dachdeckers; sie hat zwei jüngere Brüder, Zwillinge. Als Kind gehörte sie zur Nachbarschaft von Simon. Wo genau sie aufgewachsen ist und wo die Eltern heute wohnen: *(offen)*. Nach dem Abitur 2019 an den MacCorquodale-Schulen studierte Maïka Lehramt an Grundschulen außerhalb des Tals, machte 2024 den Master und danach das Referendariat an der Grundschule Fischerwiek; seit Anfang 2026 ist sie dort fest.
+Maïka ist 2000 geboren, als Tochter einer Vermessungstechnikerin im Bauamt, die im Trupp von Keren Gauvin misst, und eines Dachdeckers; sie hat zwei jüngere Brüder, Zwillinge. Aufgewachsen ist sie in der Bunten Reihe, in der Nachbarschaft von Simon. Ihre Eltern sind inzwischen nach Kirchacker gezogen. Trifft ihr Vater Simon dort auf einem Dach, ruft er ihm zu, was Maïka als Nächstes mit ihm vorhat. Nach dem Abitur 2019 an den MacCorquodale-Schulen studierte Maïka Lehramt an Grundschulen außerhalb des Tals, machte 2024 den Master und danach das Referendariat an der Grundschule Fischerwiek; seit Anfang 2026 ist sie dort fest.
 
 ### VI · Rolle im Gefüge
 
 Für Simon ist Maïka die Freundin, mit der er über Glauben reden kann, ohne dass es feierlich wird. Sie gehörte zu den Kindern, die ihn damals in die weiße Kirche mitnahmen. Heute erzählt sie dort die Geschichten, und braucht sie einen Esel, einen Drachen oder einen störrischen Propheten, spielt er ihn mit unbewegter Miene.
 
-Man begegnet ihr in ihrem Klassenzimmer, an der Netzgasse und sonntags vorn in der weißen Kirche mit der Ukulele. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Fischerwiek II|Örtliche Netz Fischerwiek]].
+Man begegnet ihr in ihrem Klassenzimmer, an der Netzgasse und sonntags vorn in der weißen Kirche mit der Ukulele. Ohne sie säße Simon sonntags auf einer Bank wie alle anderen, und kein Mensch käme auf die Idee, ihm Eselsohren aufzusetzen.
+
+Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Fischerwiek II|Örtliche Netz Fischerwiek]].
 
 ### VII · Eigenheiten
 

@@ -9509,7 +9509,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer · ja · — ·  ·"
+"rolle": "Polizistin im Streifendienst"
 },
 "name": "Lena Kruse"
 },
@@ -10028,7 +10028,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "1"
+"rolle": "Leiter der Schutzpolizei"
 },
 "name": "Tamme Oltmanns"
 },
@@ -10040,7 +10040,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "2"
+"rolle": "Leiterin der Kriminalpolizei"
 },
 "name": "Heike Bertram"
 },
@@ -10052,7 +10052,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "2"
+"rolle": "Leiter der Verkehrspolizei"
 },
 "name": "Jan-Erik Duve"
 },
@@ -10064,7 +10064,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Polizeidirektorin"
+"rolle": "Polizeidirektorin; Polizeidirektorin, Behördenleiterin"
 },
 "name": "Ilva Warncke"
 },
@@ -10186,7 +10186,7 @@
 "Nesborg"
 ],
 "ort_art": "Viertel",
-"rolle": "Wachleiter; rund 40 Beamte; gebürtiger Nesborger"
+"rolle": "Wachleiter in Nesborg; Wachleiter; rund 40 Beamte"
 },
 "name": "Reiko Ahlborn"
 },
@@ -13314,7 +13314,7 @@
 "Reetum"
 ],
 "ort_art": "Viertel",
-"rolle": "Wachleiter Streifendienst; untersteht Tamme Oltmanns"
+"rolle": "Wachleiter Streifendienst in Reetum; Wachleiter Streifendienst"
 },
 "name": "Kai-Uwe Bock"
 },
@@ -13326,7 +13326,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Leiterin des Polizeipostens; Posten-Chefin"
+"rolle": "Leiterin des Polizeipostens; Leiterin des Polizeipostens Frederikskoog; Leiterin des Postens"
 },
 "name": "Alrun Harders"
 },
@@ -13338,7 +13338,7 @@
 "Norderhavn"
 ],
 "ort_art": "Organisation",
-"rolle": "Bundespolizeioberrätin; Sitz Norderhavn"
+"rolle": "Bundespolizeioberrätin"
 },
 "name": "Cathrin Lorentzen"
 },

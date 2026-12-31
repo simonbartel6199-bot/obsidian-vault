@@ -156,7 +156,7 @@ Alle weiteren Verbindungen führt das [[Privates_Netz_Firbrook_Umfeld II|Private
 - **Jahrgang 1834.** In der Trinkhalle verkostet Simon das Quellwasser wie ein Weinkenner: schwenken, riechen, den kleinen Finger abspreizen. Sein Urteil fällt mit ernster Miene: „Leicht mineralisch. Im Abgang deutlich 1834.“
 - **Das Lied auf dem Dach.** Henrik Jacobsen pfeift bei der Arbeit, und Simon errät das Lied absichtlich falsch.
 - **Die Kreide am Tor.** Ricky Trickle schreibt nach jedem Training ans Werkstatttor, in welcher Kurve sie noch Zeit verliert. Simon malt etwas daneben, das ihr nicht weiterhilft.
-- **Die geliehene Platte.** Vanessa Bartel will seit Jahren ihre erste Metalplatte zurück. Sie steht bei Simon im Regal, ganz vorne.
+- **Die geliehene Platte.** Vanessa Bartel will seit Jahren ihre erste Metalplatte zurück, „Arise“ von Sepultura. Sie steht bei Simon im Regal, ganz vorne.
 - **Das Gartentor.** Frédéric Bartel erzählt an jedem Gartentor, dass sein Sohn bei der Feuerwehr ist.
 - **Der störrische Prophet.** Braucht Maïka Robin für den Kindergottesdienst einen Esel, einen Drachen oder einen Propheten, spielt Simon ihn mit unbewegter Miene.
 - **Der Ärmel.** Vor dem Dorfladen fassen die Leute Simon an die Schulter, bevor sie ihren Lottoschein abgeben. Er sagt jedes Mal, für den Jackpot müssten sie den Ärmel nehmen.

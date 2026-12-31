@@ -203,3 +203,9 @@ dokumentart: leitfaden
 **Formel.** Beschriftet Levi Keogh seine leere Kiste für eine neue Begeisterung, steht am nächsten Morgen wieder eine leere daneben.
 
 **Wo.** Netzgasse 31, in Levis Kammer, am Anfang einer neuen Begeisterung; [[Hausbuch_Netzgasse_31 II|Hausbuch Netzgasse 31]].
+
+## 28 · Henriks Partnerin
+
+**Formel.** Henrik Jacobsen lebt seit Jahren mit seiner Partnerin zusammen, und noch nie hat jemand sie gesehen. Sie ist gerade gegangen, kommt gleich nach oder lässt grüßen. Was man findet, sind Spuren: eine Jacke, eine halb volle Tasse, ein leerer Kuchenteller.
+
+**Wo.** Überall, wo Henrik ist, vor allem auf der Hauptwache und bei ihm in Kirchacker; [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile · Umfeld Simon Bartel]].

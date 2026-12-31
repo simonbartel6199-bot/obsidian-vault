@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 
 ## Verbunden mit
-- [[Knud Ingwersen II|Knud Ingwersen]] · [[Tjark Eriksson II|Tjark Eriksson]]
+- [[Frédéric Bartel II|Frédéric Bartel]] · [[Knud Ingwersen II|Knud Ingwersen]] · [[Tjark Eriksson II|Tjark Eriksson]]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine II#Angelverein Firwater|Buch_der_kleinen_Vereine › Angelverein Firwater]]

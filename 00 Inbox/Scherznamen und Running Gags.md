@@ -7,7 +7,7 @@ dokumentart: arbeit
 
 | Welt | Gags für die Leserschaft | Späße zwischen Figuren | Scherznamen | davon vergeben |
 |---|---|---|---|---|
-| Firbrook II | 27 | 35 | 58 | 46 |
+| Firbrook II | 28 | 35 | 58 | 46 |
 | Firbrook | 36 | 38 | 55 | 43 |
 
 ## Running Gags für die Leserschaft
@@ -268,6 +268,14 @@ dokumentart: arbeit
 **Formel.** Beschriftet Levi Keogh seine leere Kiste für eine neue Begeisterung, steht am nächsten Morgen wieder eine leere daneben.
 
 **Wo.** Netzgasse 31, in Levis Kammer, am Anfang einer neuen Begeisterung; [[Hausbuch_Netzgasse_31 II|Hausbuch Netzgasse 31]].
+
+#### Henriks Partnerin
+
+*Firbrook II · [[Running_Gags_Firbrook II#28 · Henriks Partnerin|Quelle]]*
+
+**Formel.** Henrik Jacobsen lebt seit Jahren mit seiner Partnerin zusammen, und noch nie hat jemand sie gesehen. Sie ist gerade gegangen, kommt gleich nach oder lässt grüßen. Was man findet, sind Spuren: eine Jacke, eine halb volle Tasse, ein leerer Kuchenteller.
+
+**Wo.** Überall, wo Henrik ist, vor allem auf der Hauptwache und bei ihm in Kirchacker; [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile · Umfeld Simon Bartel]].
 
 ### Firbrook · Leserschaft
 
@@ -711,7 +719,7 @@ dokumentart: arbeit
 - **Jahrgang 1834.** In der Trinkhalle verkostet Simon das Quellwasser wie ein Weinkenner: schwenken, riechen, den kleinen Finger abspreizen. Sein Urteil fällt mit ernster Miene: „Leicht mineralisch. Im Abgang deutlich 1834.“ *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
 - **Das Lied auf dem Dach.** Henrik Jacobsen pfeift bei der Arbeit, und Simon errät das Lied absichtlich falsch. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
 - **Die Kreide am Tor.** Ricky Trickle schreibt nach jedem Training ans Werkstatttor, in welcher Kurve sie noch Zeit verliert. Simon malt etwas daneben, das ihr nicht weiterhilft. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
-- **Die geliehene Platte.** Vanessa Bartel will seit Jahren ihre erste Metalplatte zurück. Sie steht bei Simon im Regal, ganz vorne. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
+- **Die geliehene Platte.** Vanessa Bartel will seit Jahren ihre erste Metalplatte zurück, „Arise“ von Sepultura. Sie steht bei Simon im Regal, ganz vorne. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
 - **Das Gartentor.** Frédéric Bartel erzählt an jedem Gartentor, dass sein Sohn bei der Feuerwehr ist. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
 - **Der störrische Prophet.** Braucht Maïka Robin für den Kindergottesdienst einen Esel, einen Drachen oder einen Propheten, spielt Simon ihn mit unbewegter Miene. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
 - **Der Ärmel.** Vor dem Dorfladen fassen die Leute Simon an die Schulter, bevor sie ihren Lottoschein abgeben. Er sagt jedes Mal, für den Jackpot müssten sie den Ärmel nehmen. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*

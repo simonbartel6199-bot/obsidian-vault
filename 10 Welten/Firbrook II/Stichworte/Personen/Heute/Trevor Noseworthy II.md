@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Steht morgens um sieben an seinem Gartenzaun und winkt der ersten Bahn, und die Fahrer klingeln zurück
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Gabrielle Pittman II|Gabrielle Pittman]] · [[Rurik Olsen II|Rurik Olsen]]
+- [[Glenhaven II|Glenhaven]] · [[Gabrielle Pittman II|Gabrielle Pittman]] · [[Rurik Olsen II|Rurik Olsen]] · [[Vanessa Bartel II|Vanessa Bartel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Hintergassen|Buch_der_Menschen_Doerfer › Hintergassen]]

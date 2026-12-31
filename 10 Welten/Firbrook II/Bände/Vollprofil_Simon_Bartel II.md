@@ -99,11 +99,13 @@ dokumentart: kanon
 
 **Aufgewachsen.** Simon ist in der [[Viertelband_Fischerwiek II#In der Bunten Reihe|Bunten Reihe]] in der Fischerwiek groß geworden, als einziges Kind in einem kleinen hellblauen Haus mit einem Apfelbaum im Vorgarten. Reich waren sie nie, gefehlt hat ihm nichts. Seine Eltern waren 18 und 20 Jahre alt, als Simon geboren wurde. Vieles fanden sie einfach durch Ausprobieren heraus. Bis heute ähnelt der Umgang der drei miteinander eher dem einer Wohngemeinschaft.
 
-**Mutter: Vanessa Bartel (46).** Sie ist eine geborene Guthrie und fährt Straßenbahn bei den [[Themenband_Nahverkehr II#2 · Die Verkehrsbetriebe|Verkehrsbetrieben]]. Auf dem Weg zum Dienst läuft Thrash Metal, im Führerstand ist sie die Ruhe selbst. Wenn sich hinter ihr zwei um einen Sitzplatz streiten, reicht eine trockene Durchsage, und der Wagen lacht. Von ihr hat Simon den Humor und die Gelassenheit, und seine erste Metalplatte stand in ihrem Regal.
+**Mutter: Vanessa Bartel (46).** Sie ist eine geborene Guthrie und fährt Straßenbahn bei den [[Themenband_Nahverkehr II#2 · Die Verkehrsbetriebe|Verkehrsbetrieben]]. Auf dem Weg zum Dienst läuft Thrash Metal, im Führerstand ist sie die Ruhe selbst. Wenn sich hinter ihr zwei um einen Sitzplatz streiten, reicht eine trockene Durchsage, und der Wagen lacht. Von ihr hat Simon den Humor und die Gelassenheit, und seine erste Metalplatte, „Arise“ von Sepultura, stand in ihrem Regal.
 
 **Vater: Frédéric Bartel (48).** Er ist [[Themenband_Infrastruktur II#8 · Telefon, Internet und Post|Briefträger]] und bringt die Post mit dem Rad durch die Fischerwiek. Früh um sechs sortiert er schon, und mittags wäre er längst fertig, wenn er nicht an jedem zweiten Gartentor stehen bliebe. Er merkt, wer Hilfe braucht, und trägt dann auch mal die Einkäufe mit hinein. Seine eigene Post lässt er tagelang ungeöffnet liegen. Von ihm hat Simon die Gewohnheit, früh aufzustehen, seine Neigung zum Aufschieben und seine Sturheit.
 
-**Was ihn geprägt hat.** Weil beide im Morgengrauen aus dem Haus mussten und ihre Dienste ständig wechselten, lief das Familienleben über Zettel auf dem Küchentisch. Wer zuletzt ging, schrieb etwas Albernes darunter. Simon schreibt bis heute lieber, als zu telefonieren. In die [[Themenband_Kirchen_und_Glaube II#6 · Die Freie evangelische Gemeinde|weiße Kirche]] nahmen ihn Kinder aus der Nachbarschaft mit, und er blieb. Seine Eltern kommen an Weihnachten dazu, seine Mutter im Bandshirt.
+**Großeltern.** Die Eltern seiner Mutter sind Colette Guthrie und Gordie Guthrie, die seines Vaters Bonnie Bartel und Alvar Bartel.
+
+**Was ihn geprägt hat.** Weil seine Eltern im Morgengrauen aus dem Haus mussten und ihre Dienste ständig wechselten, lief das Familienleben über Zettel auf dem Küchentisch. Wer zuletzt ging, schrieb etwas Albernes darunter. Simon schreibt bis heute lieber, als zu telefonieren. In die [[Themenband_Kirchen_und_Glaube II#6 · Die Freie evangelische Gemeinde|weiße Kirche]] nahmen ihn Kinder aus der Nachbarschaft mit, und er blieb. Seine Eltern kommen an Weihnachten dazu, seine Mutter im Bandshirt.
 
 **Heute.** Die Eltern wohnen noch immer im hellblauen Haus ([[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch der Menschen]]). Ab und zu kommt Simon zum Essen vorbei, und der Hund bekommt dann unter dem Tisch mehr, als er soll. Dazwischen gehen Sticker und kurze Nachrichten hin und her. Bei der Feuerwehr ist er der Erste in der Familie, und sein Vater erzählt es an jedem Gartentor.
 
@@ -242,7 +244,7 @@ dokumentart: kanon
 | **Fernseher** | Panasonic W80C, 75 Zoll | 4K QLED mit Fire TV, auf einem Schwenkarm, damit er sich zum Sofa drehen lässt | in der Wohnküche, an der Treppenwand |
 | **Soundsystem** | Teufel CINEBAR PRO 2, Surround-Set 7.1.2 für Dolby Atmos, schwarz | Soundbar mit kabellosem Subwoofer und zwei hinteren Lautsprechern | unter dem Fernseher und über dem Sofa |
 | **Plattenspieler** | — | dazu ein Regal voller Metalplatten | in der Wohnküche, auf der Wohnseite |
-| **Seine erste Metalplatte** | — | stammt aus dem Regal seiner Mutter, die sie seit Jahren zurückhaben will | im Plattenregal, ganz vorne |
+| **Seine erste Metalplatte** | Sepultura, „Arise“ (1991) | stammt aus dem Regal seiner Mutter, die sie seit Jahren zurückhaben will | im Plattenregal, ganz vorne |
 | **Filmregal** | — | vier Fächer für Filme, Kriegsfilme, Serien und Dokus, die Titel stehen unter der Tabelle | in der Wohnküche, neben den Platten |
 | **Lottoschein** | Kopie | der Schein vom Spiel 77 mit den 77.777 Euro, inzwischen etwas verblichen | am Kühlschrank |
 | **Zettel vom Küchentisch** | gerahmt | „Milch ist alle“, darunter „Wer alle?“ und in Kinderschrift „Die Kuh.“; stammt aus der Bunten Reihe, von seinen Eltern und ihm | in der Küche, neben dem Lottoschein |

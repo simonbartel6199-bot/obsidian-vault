@@ -5,34 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**30 Entwürfe, 50 offene Punkte in 12 Dateien.**
-
-## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Übersicht | 16 | Entwurf | *(Entwurf)* |
-| Vanessa Bartel | 33 | Entwurf | *(Entwurf)* |
-| V · Herkunft und Familie | 64 | offen | Vanessa ist eine geborene Guthrie. Mit achtzehn bekam sie Simon, ihr einziges Kind. Ihre Eltern: *(offen)*. |
-| Frédéric Bartel | 80 | Entwurf | *(Entwurf)* |
-| II · Erscheinung und Auftreten | 94 | offen | *(offen)* |
-| V · Herkunft und Familie | 106 | offen | Mit zwanzig wurde er Vater. Simon ist sein einziges Kind. Seine Eltern: *(offen)*. |
-| Vanessa und Frédéric · Gemeinsam | 122 | Entwurf | *(Entwurf)* |
-| Vanessa und Frédéric · Gemeinsam | 130 | offen | **Wie sie sich kennengelernt haben:** *(offen)* |
-| Henrik Jacobsen | 136 | Entwurf | *(Entwurf)* |
-| III · Wesen | 155 | offen | *(offen)* |
-| V · Herkunft und Familie | 163 | offen | *(offen)* |
-| Maïka Robin | 179 | Entwurf | *(Entwurf)* |
-| V · Herkunft und Familie | 208 | offen | Maïka ist 2000 geboren, als Tochter einer Vermessungstechnikerin im Bauamt, die im Trupp von Keren Gauvin misst, und eines Dachdeckers; sie hat zwei jüngere Brü |
-| Ricky Trickle | 226 | Entwurf | *(Entwurf)* |
-| V · Herkunft und Familie | 259 | offen | Ricky kommt aus Candlewick. Ihre Familie: *(offen)*. |
-| Cole Bobby | 275 | Entwurf | *(Entwurf)* |
-| Cariad Leone | 320 | Entwurf | *(Entwurf)* |
-| II · Erscheinung und Auftreten | 338 | offen | Das Gesicht ist oval mit einem zarten herzförmigen Einschlag, das Kinn klein und abgerundet, die Kieferlinie sehr weich. Die Augen sind bernsteinfarben, groß, o |
-| VII · Eigenheiten | 367 | offen | - Der Name, den sie ihrem Audi mit der Startnummer 11 gegeben hat: *(offen)* |
-| Rangi Tamihana | 373 | Entwurf | *(Entwurf)* |
-| III · Wesen | 392 | offen | *(offen)* |
-| V · Herkunft und Familie | 400 | offen | Er ist verheiratet und hat ein Kind. Seine Herkunft: *(offen)*. |
+**27 Entwürfe, 46 offene Punkte in 12 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (18)
 
@@ -56,6 +29,26 @@ dokumentart: arbeit
 | VII · Eigenheiten | 299 | offen | *(offen)* |
 | Theodore Blackie | 305 | Entwurf | *(Entwurf)* |
 | III · Wesen | 332 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
+
+## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (15)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Übersicht | 16 | Entwurf | *(Entwurf)* |
+| V · Herkunft und Familie | 68 | offen | Vanessa ist eine geborene Guthrie und in [[Ortsband_Glenhaven/Glenhaven II\|Glenhaven]] aufgewachsen, an der Endstation der Linie 2. Damit fuhr sie jeden Tag zum Schulzentrum |
+| V · Herkunft und Familie | 126 | offen | Frédéric ist in der Fischerwiek aufgewachsen, nur ein paar Gassen von dem Haus entfernt, in dem er heute wohnt. Als Kind ist er über die meisten der Zäune gekle |
+| Henrik Jacobsen | 159 | Entwurf | *(Entwurf)* |
+| Maïka Robin | 215 | Entwurf | *(Entwurf)* |
+| V · Herkunft und Familie | 244 | offen | Maïka ist 2000 geboren, als Tochter einer Vermessungstechnikerin im Bauamt, die im Trupp von Keren Gauvin misst, und eines Dachdeckers; sie hat zwei jüngere Brü |
+| Ricky Trickle | 262 | Entwurf | *(Entwurf)* |
+| V · Herkunft und Familie | 295 | offen | Ricky kommt aus Candlewick. Ihre Familie: *(offen)*. |
+| Cole Bobby | 311 | Entwurf | *(Entwurf)* |
+| Cariad Leone | 356 | Entwurf | *(Entwurf)* |
+| II · Erscheinung und Auftreten | 374 | offen | Das Gesicht ist oval mit einem zarten herzförmigen Einschlag, das Kinn klein und abgerundet, die Kieferlinie sehr weich. Die Augen sind bernsteinfarben, groß, o |
+| VII · Eigenheiten | 403 | offen | - Der Name, den sie ihrem Audi mit der Startnummer 11 gegeben hat: *(offen)* |
+| Rangi Tamihana | 409 | Entwurf | *(Entwurf)* |
+| III · Wesen | 428 | offen | *(offen)* |
+| V · Herkunft und Familie | 436 | offen | Er ist verheiratet und hat ein Kind. Seine Herkunft: *(offen)*. |
 
 ## Bände/Kurzprofile_Umfeld_Élianne_Beauchamp.md (10)
 
@@ -129,12 +122,6 @@ dokumentart: arbeit
 | 1 · Startpunkt | 20 | offen | *(offen)* |
 | 4 · Wege | 52 | offen | *(offen)* |
 
-## Bände/Hausbuch_Netzgasse_31.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Erdgeschoss | 153 | Entwurf | Zwischen den Türen zu Vorrat und Bad tickt eine **Wanduhr**, die Wallace gebaut hat. Das große Zifferblatt zeigt die Uhrzeit, das kleine darunter den Reifegrad  |
-
 ## Bände/Viertelband_Klosterbrunn.md (1)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -146,4 +133,10 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | XI · Essen und Ernährung | 216 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
+
+## Erzählgrundlagen/Running_Gags_Firbrook.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 28 · Henriks Partnerin | 209 | Entwurf | *(Entwurf)* |
 

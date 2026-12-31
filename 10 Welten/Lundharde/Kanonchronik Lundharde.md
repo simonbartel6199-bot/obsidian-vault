@@ -6,6 +6,20 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `a5176b8b` Merge pull request #51 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (9)
+
+- Alrun Harders: Ämter Leiterin des Polizeipostens; Posten-Chefin → Leiterin des Polizeipostens; Leiterin des Polizeipostens Frederikskoog; Leiterin des Postens
+- Cathrin Lorentzen: Ämter Bundespolizeioberrätin; Sitz Norderhavn → Bundespolizeioberrätin
+- Heike Bertram: Ämter 2 → Leiterin der Kriminalpolizei
+- Ilva Warncke: Ämter Polizeidirektorin → Polizeidirektorin; Polizeidirektorin, Behördenleiterin
+- Jan-Erik Duve: Ämter 2 → Leiter der Verkehrspolizei
+- Kai-Uwe Bock: Ämter Wachleiter Streifendienst; untersteht Tamme Oltmanns → Wachleiter Streifendienst in Reetum; Wachleiter Streifendienst
+- Lena Kruse: Ämter Truppführer · ja · — ·  · → Polizistin im Streifendienst
+- Reiko Ahlborn: Ämter Wachleiter; rund 40 Beamte; gebürtiger Nesborger → Wachleiter in Nesborg; Wachleiter; rund 40 Beamte
+- Tamme Oltmanns: Ämter 1 → Leiter der Schutzpolizei
+
 ## 2026-12-31 · `ac1bdc43` Merge pull request #46 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (51)
