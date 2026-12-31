@@ -5,8 +5,6 @@ dokumentart: kanon
 
 **Zweck:** der Band über Krankenhaus, Praxen, Apotheken, Pflege und Hilfe im Kreis, dazu Bestattung und Tierarzt. Er regelt, welche Einrichtungen es gibt, wer sie trägt und leitet und wohin man geht, wenn man krank wird. Rettungswachen, Notärzte und Fahrzeuge stehen im [[Rettungsdienst_der_Lundharde|Rettungsdienst]], die Gebäude im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]].
 
-**Kennzeichnung:** *(offen)* für Ungeklärtes.
-
 **Gliederung:** 1 Überblick · 2 Klinikum Reetum · 3 MVZ Nesborg · 4 Die Rollende Praxis · 5 Praxen und Hebammen · 6 Apotheken · 7 Pflege und Sterbebegleitung · 8 Bestattungsinstitut · 9 Tierarztpraxis · 10 Frauenhaus und Beratungsstelle · 11 Was quer liegt · 12 Wenn man krank wird
 
 ---
@@ -194,7 +192,9 @@ Er arbeitet mit allen Friedhöfen des Kreises zusammen. Bei rund 85.000 Einwohne
 | **Schwerpunkt** | Nutztiere und Kleintiere |
 | **Liegenschaft** | Radmacherstraße 4, Reetum, Mühlenviertel, der alte Schuppen ist Behandlungsraum für große Tiere (R-49) |
 
-**Dr. Anna Conda (43), Tierärztin** — fährt für die zwanzig Höfe selbst hinaus. Hunde und Katzen kommen zu ihr in die Praxis.
+**Dr. Anna Conda (43), Tierärztin** — fährt für die zwanzig Höfe selbst hinaus. Kleintiere kommen zu ihr in die Praxis.
+
+**Mareike Brodersen (29), angestellte Tierärztin in der Praxis Conda** — wohnt in Nesborg und ist an den Wochenenden auf dem Hof ihrer Eltern in der Nordermarsch.
 
 ---
 

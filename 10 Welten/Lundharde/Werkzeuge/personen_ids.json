@@ -1,6 +1,6 @@
 {
  "kuerzel": "LU",
- "naechste": 1043,
+ "naechste": 1044,
  "weltjahr": 2026,
  "personen": [
   {
@@ -10260,6 +10260,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Tierärztin; Tierärztin — fährt für die zwanzig Höfe selbst hinaus"
+  },
+  {
+   "id": "LU-P-01043",
+   "seit": "2026-12-31",
+   "name": "Mareike Brodersen",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Mareike Brodersen.md",
+   "geburtsjahr": 1997,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "angestellte Tierärztin in der Praxis Conda"
   }
  ],
  "stand": "2026-12-31"

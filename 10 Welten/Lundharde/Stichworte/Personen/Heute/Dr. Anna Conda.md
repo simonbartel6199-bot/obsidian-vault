@@ -20,7 +20,7 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - fährt für die zwanzig Höfe selbst hinaus
-- Hunde und Katzen kommen zu ihr in die Praxis
+- Kleintiere kommen zu ihr in die Praxis
 - Anna Conda (43)
 - Anna Conda (43), Tierärztin — fährt für die zwanzig Höfe selbst hinaus
 
