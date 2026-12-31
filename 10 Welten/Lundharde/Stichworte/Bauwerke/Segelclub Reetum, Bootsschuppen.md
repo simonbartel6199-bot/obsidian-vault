@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["R-56"]
-liegt_in: "[[Reetum]]"
+liegt_in: "[[Kaiviertel]]"
 nummer: R-56
 stufe: "C"
 zeit: "frühes 20. Jahrhundert"
@@ -22,7 +22,7 @@ Baujahr: frühes 20. Jahrhundert · Stil: Holzbau auf Pfählen, hafenüblich ges
 - Weiß gestrichenes Holzgebäude mit grünen Fensterläden, breites Schiebetor zum Wasser
 
 ## Verbunden mit
-- [[Reetum]] · [[Kaiviertel]]
+- [[Kaiviertel]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-56 · Segelclub Reetum, Bootsschuppen · C]]

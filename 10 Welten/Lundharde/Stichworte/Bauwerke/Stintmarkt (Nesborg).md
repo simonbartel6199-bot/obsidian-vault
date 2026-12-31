@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["N-16"]
-liegt_in: "[[Sülzviertel]]"
+liegt_in: "[[Domhalbinsel]]"
 nummer: N-16
 stufe: "E"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
@@ -20,7 +20,7 @@ Standort: Uferstraße am Wasser, Domhalbinsel
 - Ein Ensemble aus Straße und Bebauung
 
 ## Verbunden mit
-- [[Sülzviertel]] · [[Uferstraße]] · [[Domhalbinsel]]
+- [[Domhalbinsel]] · [[Uferstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-16 · Stintmarkt · E]]

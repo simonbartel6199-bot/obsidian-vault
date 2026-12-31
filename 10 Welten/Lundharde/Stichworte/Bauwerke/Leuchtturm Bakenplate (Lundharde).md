@@ -16,11 +16,11 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: spätes 19. Jahrhundert, im selben Zug wie Bahnbau und Ausbau Norderhavns · Stil: Stahlturm auf Senkkasten-Fundament · Standort: Sandbank nördöstlich vor Bakenoog
+Baujahr: spätes 19. Jahrhundert, im selben Zug wie Bahnbau und Ausbau Norderhavns · Stil: Stahlturm auf Senkkasten-Fundament · Standort: Sandbank nordöstlich vor Bakenoog
 
 ## Stichworte
 - Er steht im Wasser — die Bakenplate wird bei jeder Flut überspült
-- Das Fundament: Ein Senkkasten aus Stahl, auf den Grund abgesenkt, mit Backsteinen ausgemauert und Beton ausgegoßen
+- Das Fundament: Ein Senkkasten aus Stahl, auf den Grund abgesenkt, mit Backsteinen ausgemauert und Beton ausgegossen
 - Der Turm: Stahlkonstruktion, von Platten verhüllt — von fern wirkt er gemauert
 - Das Leuchtfeuer: Blz.(2) W. 15s — Blitzfeuer mit zwei Blitzen, weiß, Wiederkehr 15 Sekunden
 - Die Räume: Er ist unbemannt und automatisiert, Wartung durch das WSA Reetum mit dem Tonnenleger Heimdall

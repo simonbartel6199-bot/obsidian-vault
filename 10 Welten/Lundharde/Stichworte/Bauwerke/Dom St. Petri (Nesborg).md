@@ -5,7 +5,7 @@ welt: "[[Lundharde]]"
 aliases: ["N-01", "Dom St. Petri"]
 liegt_in: "[[Domhalbinsel]]"
 nummer: N-01
-stufe: "—"
+stufe: "G"
 zeit: "ab 1170, Ausbau bis ins 16. Jahrhundert"
 stil: "Gotik mit Renaissance-Überformung"
 adresse: "Domplatz 1"
@@ -32,7 +32,7 @@ Baujahr: ab 1170, Ausbau bis ins 16. Jahrhundert · Stil: Gotik mit Renaissance-
 - [[Domhalbinsel]] · [[Christmette]] · [[Domkonzert]] · [[Der Schatz der Lundburg]] · [[Domchor Nesborg]]
 
 ## Fundstellen
-- [[Gebaeudefuehrer_der_Lundharde#N-01 · Dom St. Petri · —]]
+- [[Gebaeudefuehrer_der_Lundharde#N-01 · Dom St. Petri · G]]
 - [[Gemeindebuch_der_Lundharde#2 · Bistum Nesborg und Dom]]
 - [[Musikszene_der_Lundharde#6 · Wo gespielt wird]]
 - [[Stadtbuch_Nesborg#Der Dom St. Petri]]

@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["N-31", "Hotels im Backsteinlook"]
-liegt_in: "[[Nesborg]]"
+liegt_in: "[[Marktviertel (Nesborg)]]"
 nummer: N-31
 stufe: "E"
 adresse: "Bahnhofsgasse 1, Promenade 4 und 36"
@@ -21,7 +21,7 @@ Standort: am Bahnhofsvorplatz und an der Kurparkkante · Adresse: Bahnhofsgasse 
 - Die einzigen Neubauten, die als Ensemble auftreten
 
 ## Verbunden mit
-- [[Nesborg]] · [[Promenade]]
+- [[Marktviertel (Nesborg)]] · [[Promenade]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-31 · Hotels im Backsteinlook · E]]

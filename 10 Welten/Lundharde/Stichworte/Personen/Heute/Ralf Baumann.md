@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Reparatur und Wartung, kein Neubau — das sagt der Werftleiter Ralf Baumann (52) selbst so
 
 ## Verbunden mit
-- [[Werft Norderhavn]]
+- 
 
 ## Fundstellen
 - [[Hafenbuch_Norderhavn#Werft]]

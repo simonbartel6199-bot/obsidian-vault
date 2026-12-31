@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["R-43", "Amtsgericht"]
-liegt_in: "[[Reetum]]"
+liegt_in: "[[Marktviertel (Reetum)]]"
 nummer: R-43
 stufe: "B"
 zeit: "1902"
@@ -23,7 +23,7 @@ Baujahr: 1902 · Stil: Historismus, Backstein mit Sandsteingliederung · Standor
 - Zuständigkeit für den gesamten Kreis — Zivil- und Strafsachen erster Instanz, Familiengericht, Grundbuchamt
 
 ## Verbunden mit
-- [[Reetum]] · [[Gundula Reich]] · [[Amtsgasse]]
+- [[Marktviertel (Reetum)]] · [[Gundula Reich]] · [[Amtsgasse]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-43 · Amtsgericht · B]]

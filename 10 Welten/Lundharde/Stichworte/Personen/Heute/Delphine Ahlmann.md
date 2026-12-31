@@ -33,4 +33,4 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Sandviertel]]
 - [[Stadtbuch_Nesborg#14 · Menschen]]
-- [[Buch_vom_Leben_in_Nesborg#Sandviertel]]
+- [[Buch_vom_Leben_in_Nesborg#3 · Sandviertel]]
