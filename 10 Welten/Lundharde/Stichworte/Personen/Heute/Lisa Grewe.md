@@ -10,7 +10,7 @@ organisation: []
 rolle: "Apothekerin"
 ort: ["[[Marktviertel (Reetum)]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Lisa Grewe
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - seine Tochter, seit zwei Jahren zurück in der Stadt
 - Will die Offizin modernisieren und den Garten behalten; über die Reihenfolge sind Vater und Tochter sich nicht einig
+- Marktviertel
 
 ## Verbunden mit
 - [[Marktviertel (Reetum)]] · [[Reetum]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Marktviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

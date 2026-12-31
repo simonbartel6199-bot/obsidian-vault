@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Kindergartenweg
+Kindergartenweg — Gasse im Westen, die südlichere, benannt nach dem Kindergarten
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Kindergartenweg
 - [[Nordhörn]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen von Nordhörn]]
+- [[Stadtbuch_Reetum#10 · Nordhörn]]

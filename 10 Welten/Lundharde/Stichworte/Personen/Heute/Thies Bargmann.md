@@ -10,7 +10,7 @@ organisation: []
 rolle: "Hausmeister aller drei Speichermuseen"
 ort: ["[[Speicherviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Thies Bargmann
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - kennt jede Klappe, jede Sicherung und jeden Wasserschaden
 - Hat den Schlüsselbund, um den ihn alle beneiden, und öffnet zur Nacht der Museen als Erster und schließt als Letzter
+- Speicherviertel
 
 ## Verbunden mit
 - [[Speicherviertel]] · [[Arne Vollmer]] · [[Hinnerk Struve]] · [[Nacht der Museen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Speicherviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

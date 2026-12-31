@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Gildegasse — nach dem Gildehaus
+Gildegasse — Gasse ganz im Süden, benannt nach dem Gildehaus
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Gildegasse — nach dem Gildehaus
 - [[Marktviertel (Reetum)]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Reetum#6 · Marktviertel]]

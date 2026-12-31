@@ -21,6 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 44 Jahre · Jugend, Familie und Schule
 
 ## Stichworte
+- hat beide Schulen in einem Viertel, das morgens verstopft ist
 
 ## Verbunden mit
 - 

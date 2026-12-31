@@ -10,7 +10,7 @@ organisation: []
 rolle: "Café Diele im Boysenhaus"
 ort: ["[[Marktviertel (Reetum)]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Jan-Uwe Kell
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - hat die Diele mit dem offenen Dachstuhl gepachtet und stellt bei jedem Wetter Tische auf die Beischläge hinaus
 - Röstet seinen Kaffee selbst, im Hinterhof, was der Denkmalschutz noch nicht bemerkt hat
+- Marktviertel
 
 ## Verbunden mit
 - [[Marktviertel (Reetum)]] · [[Ilka Ravn]] · [[Reetum]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Marktviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

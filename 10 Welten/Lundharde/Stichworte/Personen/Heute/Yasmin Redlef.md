@@ -10,7 +10,7 @@ organisation: []
 rolle: "Lehrerin an der Gertrudenschule"
 ort: ["[[Nordhörn]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Yasmin Redlef
@@ -22,9 +22,11 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - unterrichtet zweite Klasse und wohnt drei Straßen weiter, was bedeutet, dass sie beim Einkaufen von Eltern angesprochen wird
+- Nordhörn
 
 ## Verbunden mit
 - [[Nordhörn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Nordhörn]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

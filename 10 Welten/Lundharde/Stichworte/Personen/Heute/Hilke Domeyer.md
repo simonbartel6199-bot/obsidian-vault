@@ -10,7 +10,7 @@ organisation: []
 rolle: "Müllerin auf der Jürgensmühle"
 ort: ["[[Mühlenviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Hilke Domeyer
@@ -23,10 +23,12 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - mahlt freitags und samstags, wie es ihr Vater tat
 - Sie stellt die Flügel nach dem Wind, nicht nach der Uhr, und wenn kein Wind geht, hängt am Mehlladen ein Zettel
+- Mühlenviertel
 
 ## Verbunden mit
 - [[Mühlenviertel]] · [[Marktviertel (Reetum)]] · [[Reetum]] · [[Erntedank und Mahlfest]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Mühlenviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]
 - [[Buch_der_Menschen_Reetum#Die Stände des Wochenmarkts]]

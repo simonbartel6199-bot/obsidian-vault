@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Amtsgasse — hier liegt das Landratsamt
+Amtsgasse — Gasse am Landratsamt, benannt nach dem Landratsamt
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Amtsgasse — hier liegt das Landratsamt
 - [[Marktviertel (Reetum)]] · [[Reetum]] · [[Amtsgericht (Reetum)]] · [[Landratsamt (Reetum)]] · [[Wohnungsbaugesellschaft Lundharde (Reetum)]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Reetum#6 · Marktviertel]]

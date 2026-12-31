@@ -23,7 +23,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Inhaberin Bente Sörensen (34), zeigt regionale Nachwuchskünstler, wechselnde Ausstellungen alle sechs Wochen
 
 ## Verbunden mit
-- [[Galerie am Kai (Reetum)]]
+- 
 
 ## Fundstellen
 - [[Bildende_Kunst_der_Lundharde#3 · Galerien]]

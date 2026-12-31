@@ -21,12 +21,12 @@ tags: [lundharde, stichwort, person, entwurf]
 71 Jahre · Seelsorge · Seelsorge — die letzte Ordensschwester im Haus · Klinikum Reetum
 
 ## Stichworte
-- die letzte Ordensschwester im Haus
+- ist die letzte Ordensschwester im Haus
 - Schwester Agnes Tholen (71), Seelsorge — die letzte Ordensschwester im Haus
 
 ## Verbunden mit
 - [[Klinikum Reetum]] · [[Klinikum Reetum (Organisation)]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Klinikum Reetum]]
+- [[Stadtbuch_Reetum#Klinikum]]
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#2 · Klinikum Reetum]]

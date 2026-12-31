@@ -10,7 +10,7 @@ organisation: []
 rolle: "Eismanufaktur an der Promenade"
 ort: ["[[Kaiviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ellen Voss
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - 2016 eröffnet, entwickelt im Winter die Sorten für den Sommer
 - Ihre bekannteste heißt *Reetkolben* und ist Karamell mit Salz; auf die Frage nach dem Rezept lächelt sie nur
+- Kaiviertel
 
 ## Verbunden mit
 - [[Kaiviertel]] · [[Merle Tammsaar]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Kaiviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

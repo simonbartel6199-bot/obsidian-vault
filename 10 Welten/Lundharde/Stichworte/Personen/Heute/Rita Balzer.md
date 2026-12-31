@@ -8,7 +8,9 @@ alter: 56
 viertel: ["[[Reetum]]"]
 organisation: []
 rolle: "Wirtin der Bahnhofsgaststätte"
-quelle: ["Buch_der_Menschen_Reetum"]
+ort: ["[[Reetum]]"]
+ort_art: "Organisation"
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Rita Balzer
@@ -21,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - seit 2003 hinter dem Tresen unter der Kassettendecke
 - Öffnet um halb sechs für die ersten Züge und weiß, wer regelmäßig den letzten nimmt
+- vor der Mauer
 
 ## Verbunden mit
 - [[Reetum]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Außerhalb der Mauer]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

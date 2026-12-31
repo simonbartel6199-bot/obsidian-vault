@@ -21,6 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 45 Jahre · Ordnung und Bürgeramt
 
 ## Stichworte
+- führt sechzig Leute und das Bürgerbüro in der Rathaushalle
 
 ## Verbunden mit
 - 

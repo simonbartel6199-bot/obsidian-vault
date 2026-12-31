@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Torgasse — Richtung Nordertor
+Torgasse — Gasse an St. Gertrud, zum Nordertor, benannt nach dem Nordertor
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Nordhörn]] · [[Reetum]]
+- [[Nordhörn]] · [[Reetum]] · [[St. Gertrud (Reetum)]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen von Nordhörn]]
+- [[Stadtbuch_Reetum#10 · Nordhörn]]

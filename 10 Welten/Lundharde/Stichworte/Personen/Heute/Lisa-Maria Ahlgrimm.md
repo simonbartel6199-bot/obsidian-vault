@@ -10,7 +10,7 @@ organisation: []
 rolle: "Erzieherin im städtischen Kindergarten"
 ort: ["[[Nordhörn]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Lisa-Maria Ahlgrimm
@@ -22,9 +22,11 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - leitet die dänische Gruppe, ist selbst zweisprachig aufgewachsen und singt mit den Kindern Lieder, die deren Eltern nicht verstehen
+- Nordhörn
 
 ## Verbunden mit
 - [[Nordhörn]] · [[Bettina Vollbehr]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Nordhörn]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

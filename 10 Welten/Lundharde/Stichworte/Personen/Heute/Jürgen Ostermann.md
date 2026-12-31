@@ -28,4 +28,4 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Bewahren]]
-- [[Stadtbuch_Reetum#2 · Vereine]]
+- [[Stadtbuch_Reetum#Vereine]]

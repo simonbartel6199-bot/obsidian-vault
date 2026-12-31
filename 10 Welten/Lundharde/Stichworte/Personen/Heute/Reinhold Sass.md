@@ -10,7 +10,7 @@ organisation: []
 rolle: "Bewohner"
 ort: ["[[Nordhörn]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Reinhold Sass
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - kam 1947 als Kind über See, wuchs zwei Straßen weiter auf und ist nie weggezogen
 - Einer der Letzten, die sich an die Ankunft selbst erinnern
+- Nordhörn
 
 ## Verbunden mit
 - [[Nordhörn]] · [[Torge Sass]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Nordhörn]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

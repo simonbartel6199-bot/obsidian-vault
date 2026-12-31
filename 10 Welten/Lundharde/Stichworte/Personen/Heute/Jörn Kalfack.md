@@ -21,13 +21,12 @@ tags: [lundharde, stichwort, person, entwurf]
 52 Jahre · Leiter der Hafenverwaltung
 
 ## Stichworte
-- zuständig für beide Häfen, Gebührenordnung und Verträge; der Hafenmeister des Yachthafens sitzt am Wasser (siehe *Buch der Menschen Reetums*)
-- Jörn Kalfack (52) hat es nie geprüft
+- zuständig für beide Häfen, Gebührenordnung und Verträge
+- Was Hafenmeister Broder Fehn den Fischern berechnet, hat er nie geprüft
 
 ## Verbunden mit
-- 
+- [[Broder Fehn]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Häfen und Stadtwerke]]
-- [[Stadtbuch_Reetum#Was ohne Absicht funktioniert]]
+- [[Stadtbuch_Reetum#Schiff und Häfen]]
 - [[Politisches_Netz_der_Lundharde#Stadt Reetum · Verwaltung]]

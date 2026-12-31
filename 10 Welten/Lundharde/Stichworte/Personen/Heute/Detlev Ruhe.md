@@ -10,7 +10,7 @@ organisation: []
 rolle: "Tischler"
 ort: ["[[Mühlenviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Detlev Ruhe
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Werkstatt im Hof hinter seinem Haus, arbeitet fast nur an Denkmalobjekten und ist deshalb auf Monate ausgebucht
 - Hat die Fenster im Boysenhaus gemacht
+- Mühlenviertel
 
 ## Verbunden mit
 - [[Mühlenviertel]] · [[Merit Stüben]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Mühlenviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

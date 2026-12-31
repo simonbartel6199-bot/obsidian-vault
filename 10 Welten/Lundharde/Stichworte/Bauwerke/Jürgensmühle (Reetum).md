@@ -29,3 +29,4 @@ Baujahr: 18./19. Jahrhundert · Stil: hölzerner Galerieholländer · Standort: 
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-22 · Jürgensmühle · A]]
+- [[Stadtbuch_Reetum#Was dort steht]]

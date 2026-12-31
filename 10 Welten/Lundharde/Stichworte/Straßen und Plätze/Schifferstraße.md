@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Schifferstraße — nach den Schiffern und Kaischauern, die hier wohnten
+Schifferstraße — Nebenstraße nahe der Hafenstraße, benannt nach den Schiffern
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Kaiviertel]] · [[Reetum]]
+- [[Kaiviertel]] · [[Reetum]] · [[Hafenstraße]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Kaiviertels]]
+- [[Stadtbuch_Reetum#7 · Kaiviertel]]

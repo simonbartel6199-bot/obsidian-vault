@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Boysengasse — nach dem Boysenhaus am Markt
+Boysengasse — Gasse, die nördlichste, benannt nach dem Boysenhaus
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Boysengasse — nach dem Boysenhaus am Markt
 - [[Marktviertel (Reetum)]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Reetum#6 · Marktviertel]]

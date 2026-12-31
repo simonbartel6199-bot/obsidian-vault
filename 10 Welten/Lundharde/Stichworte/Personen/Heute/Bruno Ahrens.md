@@ -10,7 +10,7 @@ organisation: []
 rolle: "Bewohner"
 ort: ["[[Speicherviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Bruno Ahrens
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - zog 1994 in den ersten umgebauten Speicher des Viertels, als noch niemand hier wohnen wollte
 - Sagt, damals sei es nachts still gewesen, und meint es nicht als Vorwurf
+- Speicherviertel
 
 ## Verbunden mit
 - [[Speicherviertel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Speicherviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

@@ -31,3 +31,4 @@ Baujahr: 14. Jahrhundert · Stil: Backsteingotik · Standort: Böttcherstraße, 
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-12 · Nikolaikirche · A]]
+- [[Stadtbuch_Reetum#Die vier Kirchen]]

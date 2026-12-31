@@ -27,6 +27,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Klinikum Reetum]] · [[Klinikum Reetum (Organisation)]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Klinikum Reetum]]
+- [[Stadtbuch_Reetum#Klinikum]]
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#2 · Klinikum Reetum]]
 - [[Politisches_Netz_der_Lundharde#Aktive Beteiligte außerhalb der Verwaltung]]

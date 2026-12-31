@@ -26,3 +26,4 @@ Standort: an der **B 1** zwischen Reetum und Norderhavn · Adresse: Am Wasserwer
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-37 · Wasser-, Klär- und Umspannwerk · C]]
 - [[Hafenbuch_Norderhavn#Vor dem Tor]]
+- [[Stadtbuch_Reetum#Wasser, Strom und Wärme]]

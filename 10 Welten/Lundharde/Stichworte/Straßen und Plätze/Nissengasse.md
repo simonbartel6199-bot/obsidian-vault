@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Nissengasse — zum Nissentor
+Nissengasse — Gasse in der Südhälfte, zum Nissentor, benannt nach dem Nissentor
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Nissengasse — zum Nissentor
 - [[Mühlenviertel]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Mühlenviertels]]
+- [[Stadtbuch_Reetum#9 · Mühlenviertel]]

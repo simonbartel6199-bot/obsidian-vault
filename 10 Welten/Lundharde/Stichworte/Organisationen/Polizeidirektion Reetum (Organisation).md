@@ -22,7 +22,7 @@ Standort: Gebäude Am Wall, unweit des Landratsamts — dieselbe Adresse, an der
 - Personalstärke Reetum: rund 95 Beamtinnen und Beamte plus Verwaltungskräfte — mehr als die Hälfte der gesamten Behörde, weil Kripo und Verkehrsdienst hier konzentriert sind
 
 ## Verbunden mit
-- [[Reetum]] · [[Kai-Uwe Bock]] · [[Tamme Oltmanns]]
+- [[Reetum]] · [[Kai-Uwe Bock]] · [[Am Wall]] · [[Tamme Oltmanns]]
 
 ## Fundstellen
 - [[Polizeibuch_der_Lundharde#02 · Polizeidirektion Reetum]]

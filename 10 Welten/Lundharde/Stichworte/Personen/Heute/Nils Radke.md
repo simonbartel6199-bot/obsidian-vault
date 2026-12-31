@@ -21,6 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 35 Jahre · Mobilität
 
 ## Stichworte
+- jüngster Amtsleiter, hat den Fahrradvorrang durchgesetzt
 
 ## Verbunden mit
 - 

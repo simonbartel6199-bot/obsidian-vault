@@ -10,7 +10,7 @@ organisation: []
 rolle: "Bürgerliste Reetum"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Politisches_Netz_der_Lundharde"]
+quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Berndt Delfs
@@ -28,3 +28,4 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Politisches_Netz_der_Lundharde#Stadt Reetum · Verwaltung]]
+- [[Stadtbuch_Reetum#Der Rat]]

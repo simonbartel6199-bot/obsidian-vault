@@ -30,4 +30,4 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Sport]]
 - [[Politisches_Netz_der_Lundharde#Aktive Beteiligte außerhalb der Verwaltung]]
-- [[Stadtbuch_Reetum#2 · Vereine]]
+- [[Stadtbuch_Reetum#Vereine]]

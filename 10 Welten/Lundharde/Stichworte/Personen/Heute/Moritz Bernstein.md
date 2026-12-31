@@ -23,18 +23,13 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - und Wittrock: zwei Bürgermeister, zwei Kalender, zwei Bevölkerungen
 - Man sieht sich bei Kreisterminen und bei der Querfahrt — keine Feindschaft, aber auch keine Zusammenarbeit über das Nötige hinaus
-- will die Stadt erhalten, bezahlbar machen und ökologisch umbauen; drei Ziele, die sich in einer Altstadt aus originaler Bausubstanz regelmäßig gegenseitig im Weg stehen
-- will drei Dinge gleichzeitig: die Stadt erhalten, bezahlbar machen und ökologisch umbauen
-- In einer Altstadt aus originaler Bausubstanz stehen sich diese Ziele gegenseitig im Weg
-- **Ulrike Grönwold (49)** soll sie in Bebauungspläne übersetzen und scheitert regelmäßig an genau diesem Auftrag
-- Beide wissen es und arbeiten trotzdem weiter — die engste Verbindung im Netz
+- will die Stadt erhalten, bezahlbar machen und ökologisch umbauen
+- In einer Altstadt aus originaler Bausubstanz stehen sich diese Ziele oft im Weg
 
 ## Verbunden mit
-- [[Ulrike Grönwold]] · [[Neujahrsempfang der Stadt (Reetum)]]
+- [[Neujahrsempfang der Stadt (Reetum)]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#Zum Kreis und nach Reetum]]
-- [[Stadtbuch_Reetum#Das Rathaus]]
 - [[Stadtbuch_Reetum#Stadtverwaltung]]
-- [[Stadtbuch_Reetum#Die Grundspannung]]
 - [[Politisches_Netz_der_Lundharde#Stadt Reetum · Verwaltung]]

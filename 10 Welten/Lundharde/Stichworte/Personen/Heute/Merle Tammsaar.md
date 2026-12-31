@@ -10,7 +10,7 @@ organisation: []
 rolle: "Studentin der Meeresbiologie"
 ort: ["[[Kaiviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Merle Tammsaar
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - wohnt mit drei anderen in einer Speicherwohnung und jobbt bei Ellen Voss
 - Ihre Großeltern kamen aus Estland über die Fähre
+- Kaiviertel
 
 ## Verbunden mit
 - [[Kaiviertel]] · [[Ellen Voss]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Kaiviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

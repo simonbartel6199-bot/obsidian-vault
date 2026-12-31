@@ -10,7 +10,7 @@ organisation: []
 rolle: "Weinstube „Zum Kran“"
 ort: ["[[Speicherviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ute Schuback
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - zwölf Plätze, kein Schild draußen, offen nur donnerstags bis samstags
 - Wer nicht weiß, dass es sie gibt, findet sie nicht
+- Speicherviertel
 
 ## Verbunden mit
 - [[Speicherviertel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Speicherviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

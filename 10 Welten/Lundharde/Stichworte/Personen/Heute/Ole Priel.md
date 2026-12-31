@@ -21,6 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 51 Jahre · Häfen und Wasser
 
 ## Stichworte
+- Yacht- und Wissenschaftshafen, Promenade, Fischmarkt
 
 ## Verbunden mit
 - 

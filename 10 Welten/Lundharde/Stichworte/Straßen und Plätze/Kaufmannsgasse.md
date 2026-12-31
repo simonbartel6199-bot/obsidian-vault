@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Kaufmannsgasse — hier liegt das Handelsmuseum
+Kaufmannsgasse — Gasse im Norden, benannt nach den Kaufleuten
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Kaufmannsgasse — hier liegt das Handelsmuseum
 - [[Speicherviertel]] · [[Reetum]] · [[Galerie Speicherlicht (Reetum)]] · [[Handelsmuseum (Reetum)]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Speicherviertels]]
+- [[Stadtbuch_Reetum#8 · Speicherviertel]]

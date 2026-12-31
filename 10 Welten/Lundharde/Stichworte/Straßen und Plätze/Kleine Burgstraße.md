@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Kleine Burgstraße — nächste zum Mühlenviertel
+Kleine Burgstraße — Nebenstraße, die westlichste, benannt nach der Burg
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Reetum]] · [[Mühlenviertel]]
+- [[Marktviertel (Reetum)]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Reetum#6 · Marktviertel]]

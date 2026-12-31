@@ -23,6 +23,7 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Training montags und mittwochs abends
 - Vorsitz: Karin Reck (58)
+- eigene Halle am Wallstadion (R-55)
 
 ## Verbunden mit
 - [[Reetumer SV 1904]] · [[Turnerschaft Reetum]]
@@ -30,4 +31,4 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Sport]]
 - [[Politisches_Netz_der_Lundharde#Aktive Beteiligte außerhalb der Verwaltung]]
-- [[Stadtbuch_Reetum#2 · Vereine]]
+- [[Stadtbuch_Reetum#Vereine]]

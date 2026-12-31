@@ -10,7 +10,7 @@ organisation: []
 rolle: "Restaurant „Ladehof“"
 ort: ["[[Speicherviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Nikolai Barg
@@ -22,9 +22,11 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - kocht im ehemaligen Ladehof unter freiem Himmel, wenn das Wetter es zulässt, mit einer Karte, die täglich wechselt und nie länger als sechs Gerichte hat
+- Speicherviertel
 
 ## Verbunden mit
 - [[Speicherviertel]] · [[Fenja Kroll]] · [[Jonte Rickmers]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Speicherviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

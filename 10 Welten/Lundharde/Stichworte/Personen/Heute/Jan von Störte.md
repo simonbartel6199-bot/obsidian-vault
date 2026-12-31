@@ -10,7 +10,7 @@ organisation: []
 rolle: "stellvertretender Landrat"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Stadtbuch_Reetum", "Kreisbuch_der_Lundharde", "Gebaeudefuehrer_der_Lundharde", "Politisches_Netz_der_Lundharde"]
+quelle: ["Kreisbuch_der_Lundharde", "Stadtbuch_Reetum", "Gebaeudefuehrer_der_Lundharde", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Jan von Störte
@@ -22,12 +22,13 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - Jan von Störte (46), stellvertretender Landrat
+- Sie wird von Kerstin Michels (52), Landrätin, geleitet, ihr Stellvertreter ist Jan von Störte (46)
 
 ## Verbunden mit
-- [[Landratsamt (Reetum)]]
+- [[Kerstin Michels]] · [[Landratsamt (Reetum)]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Kreisverwaltung]]
 - [[Kreisbuch_der_Lundharde#Die Spitze]]
+- [[Stadtbuch_Reetum#Kreisverwaltung und Gericht]]
 - [[Gebaeudefuehrer_der_Lundharde#Die Räume, Geschoss für Geschoss]]
 - [[Politisches_Netz_der_Lundharde#Kreisebene]]

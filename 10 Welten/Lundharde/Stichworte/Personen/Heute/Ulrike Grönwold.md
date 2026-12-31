@@ -7,10 +7,10 @@ aliases: ["LU-P-00826"]
 alter: 49
 viertel: []
 organisation: []
-rolle: "Erste Stadträtin und Stellvertreterin"
+rolle: "Erste Stadträtin, Umwelt und Stadtentwicklung"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Stadtbuch_Reetum", "Politisches_Netz_der_Lundharde"]
+quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ulrike Grönwold
@@ -18,15 +18,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Erste Stadträtin und Stellvertreterin
+49 Jahre · Erste Stadträtin, Umwelt und Stadtentwicklung
 
 ## Stichworte
-- Ulrike Grönwold (49) soll sie in Bebauungspläne übersetzen und scheitert regelmäßig an genau diesem Auftrag
+- Erste Stadträtin und Stellvertreterin, muss Bernsteins Ziele in Bebauungspläne übersetzen
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Stadtverwaltung]]
-- [[Stadtbuch_Reetum#Die Grundspannung]]
 - [[Politisches_Netz_der_Lundharde#Stadt Reetum · Verwaltung]]
+- [[Stadtbuch_Reetum#Stadtverwaltung]]

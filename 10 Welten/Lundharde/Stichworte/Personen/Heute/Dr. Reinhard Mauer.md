@@ -10,7 +10,7 @@ organisation: []
 rolle: "Denkmalschutzverein; außerhalb der Verwaltung, innerhalb jedes Verfahrens"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Stadtbuch_Reetum", "Vereinsbuch_der_Lundharde", "Politisches_Netz_der_Lundharde"]
+quelle: ["Vereinsbuch_der_Lundharde", "Politisches_Netz_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Dr. Reinhard Mauer
@@ -21,14 +21,12 @@ tags: [lundharde, stichwort, person, entwurf]
 68 Jahre · Denkmalschutzverein; außerhalb der Verwaltung, innerhalb jedes Verfahrens
 
 ## Stichworte
-- Reinhard Mauer (68) vom Denkmalschutzverein ist fachlich mit ihr einig, ohne dass sie sich je verabreden — wenn die Denkmalpflege ablehnt, hat der Verein meist schon geschrieben
 - Reinhard Mauer (68)
 
 ## Verbunden mit
 - [[Denkmalschutzverein Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Bremse]]
 - [[Vereinsbuch_der_Lundharde#Bewahren]]
 - [[Politisches_Netz_der_Lundharde#Aktive Beteiligte außerhalb der Verwaltung]]
-- [[Stadtbuch_Reetum#2 · Vereine]]
+- [[Stadtbuch_Reetum#Vereine]]

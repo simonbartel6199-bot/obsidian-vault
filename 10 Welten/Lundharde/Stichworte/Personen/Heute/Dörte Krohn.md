@@ -7,10 +7,10 @@ aliases: ["LU-P-00947"]
 alter: 63
 viertel: []
 organisation: []
-rolle: "Rund 60 Mitglieder"
+rolle: "Heimatverein Reetum"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Vereinsbuch_der_Lundharde"]
+quelle: ["Vereinsbuch_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Dörte Krohn
@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-63 Jahre
+63 Jahre · Heimatverein Reetum
 
 ## Stichworte
 - Rund 60 Mitglieder
@@ -29,3 +29,4 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Bewahren]]
+- [[Stadtbuch_Reetum#Vereine]]

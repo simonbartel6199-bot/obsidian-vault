@@ -24,3 +24,4 @@ Standort: vor dem Bahnhof, außerhalb der Mauer
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-30 · Bahnhofsvorplatz · C]]
+- [[Stadtbuch_Reetum#Der Bahnhof]]

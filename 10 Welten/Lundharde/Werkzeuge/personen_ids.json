@@ -1,6 +1,6 @@
 {
  "kuerzel": "LU",
- "naechste": 1037,
+ "naechste": 1039,
  "weltjahr": 2026,
  "personen": [
   {
@@ -1363,7 +1363,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "B-Dienst; Führer der beiden Tagdienstabteilungen"
+   "rolle": "B-Dienst"
   },
   {
    "id": "LU-P-00137",
@@ -2523,7 +2523,7 @@
    "geburtsjahr": 1984,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Familie mit drei Kindern — zurückgekommen aus Hamburg"
+   "rolle": "Familie mit drei Kindern; Familie mit drei Kindern — zurückgekommen aus Hamburg"
   },
   {
    "id": "LU-P-00253",
@@ -2593,7 +2593,7 @@
    "geburtsjahr": 1983,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Familie mit zwei Kindern — er Fliesenleger auf Baustellen im ganzen Kr"
+   "rolle": "Familie mit zwei Kindern; Familie mit zwei Kindern — er Fliesenleger auf Baustellen im ganzen Kr"
   },
   {
    "id": "LU-P-00260",
@@ -5566,7 +5566,7 @@
    "geburtsjahr": 1973,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kapitän; Reetum"
+   "rolle": "Reetum; Kapitän"
   },
   {
    "id": "LU-P-00565",
@@ -5636,7 +5636,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Präsidentin"
+   "rolle": "Präsidentin; Präsidentin — hat ihr Büro im gläsernen Zwischenbau zwischen den beide"
   },
   {
    "id": "LU-P-00572",
@@ -5646,7 +5646,7 @@
    "geburtsjahr": 1976,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kanzler"
+   "rolle": "Kanzler; Kanzler — führt die Verwaltung der Hochschule"
   },
   {
    "id": "LU-P-00573",
@@ -8102,7 +8102,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Erste Stadträtin und Stellvertreterin"
+   "rolle": "Erste Stadträtin, Umwelt und Stadtentwicklung"
   },
   {
    "id": "LU-P-00827",
@@ -8192,7 +8192,7 @@
    "geburtsjahr": 1979,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Stadtwerke"
+   "rolle": "Leiterin der Stadtwerke"
   },
   {
    "id": "LU-P-00836",
@@ -8482,7 +8482,7 @@
    "geburtsjahr": 1981,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "untersteht Tamme Oltmanns"
+   "rolle": "Wachleiter Streifendienst; untersteht Tamme Oltmanns"
   },
   {
    "id": "LU-P-00865",
@@ -8542,7 +8542,7 @@
    "geburtsjahr": 1983,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Standortleiterin Reetum"
+   "rolle": "Standortleiterin Reetum; Standortleiterin der Wasserrettung"
   },
   {
    "id": "LU-P-00871",
@@ -8622,7 +8622,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Gertrudenschule"
+   "rolle": "Schulleiterin — nimmt auch die Grundschulkinder aus Holtum auf"
   },
   {
    "id": "LU-P-00879",
@@ -8631,7 +8631,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Angela Jensen.md",
    "geburtsjahr": 1970,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Schulleiterin — hat Kinder aus fast allen Orten des Kreises im Haus"
   },
   {
    "id": "LU-P-00880",
@@ -9296,7 +9297,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Dörte Krohn.md",
    "geburtsjahr": 1963,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Heimatverein Reetum"
   },
   {
    "id": "LU-P-00948",
@@ -9305,7 +9307,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Mette Kjær.md",
    "geburtsjahr": 1975,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Dansk Forening Reetum"
   },
   {
    "id": "LU-P-00949",
@@ -10164,6 +10167,26 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb n"
+  },
+  {
+   "id": "LU-P-01037",
+   "seit": "2026-12-31",
+   "name": "Jens Ohrt",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Jens Ohrt.md",
+   "geburtsjahr": 1982,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Familie mit drei Kindern"
+  },
+  {
+   "id": "LU-P-01038",
+   "seit": "2026-12-31",
+   "name": "Tomasz Ostrowski",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Tomasz Ostrowski.md",
+   "geburtsjahr": 1981,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Familie mit zwei Kindern"
   }
  ],
  "stand": "2026-12-31"

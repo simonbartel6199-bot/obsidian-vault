@@ -25,7 +25,9 @@ Baujahr: 20. Jahrhundert · Stil: Zweckbau · Standort: am Kai des Wissenschafts
 - Die Heimdall: Fassmer BL-44, Tonnenleger und Mehrzweckschiff
 
 ## Verbunden mit
-- [[Kaiviertel]] · [[Sven Matthiesen]]
+- [[Kaiviertel]] · [[Sven Matthiesen]] · [[Am Kai]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-13 · WSA-Dienststelle · A]]
+- [[Stadtbuch_Reetum#Was dort steht]]
+- [[Stadtbuch_Reetum#WSA-Dienststelle]]

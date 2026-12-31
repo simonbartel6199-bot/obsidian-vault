@@ -10,7 +10,7 @@ organisation: []
 rolle: "Führer im Handelsmuseum"
 ort: ["[[Speicherviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Arne Vollmer
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - pensionierter Lehrer, ehrenamtlich
 - Lässt bei jeder Führung das originale Windenwerk laufen, obwohl das offiziell nur zweimal im Monat erlaubt ist
+- Speicherviertel
 
 ## Verbunden mit
 - [[Speicherviertel]] · [[Hinnerk Struve]] · [[Thies Bargmann]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Speicherviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

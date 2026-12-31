@@ -10,7 +10,7 @@ organisation: []
 rolle: "Bewohnerin"
 ort: ["[[Marktviertel (Reetum)]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Renate Söth
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - wohnt seit 1971 über der Kanzlei, sieht vom Fenster auf den Markt und weiß, wann welcher Stand aufbaut
 - Gießt im Sommer die Kübel vor dem Haus, obwohl das die Stadt macht
+- Marktviertel
 
 ## Verbunden mit
 - [[Marktviertel (Reetum)]] · [[Reetum]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Marktviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

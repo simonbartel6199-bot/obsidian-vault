@@ -10,7 +10,7 @@ organisation: []
 rolle: "selbst Fischer"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Vereinsbuch_der_Lundharde"]
+quelle: ["Vereinsbuch_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Falk Bahr
@@ -29,3 +29,4 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Stadtbuch_Reetum#Vereine]]

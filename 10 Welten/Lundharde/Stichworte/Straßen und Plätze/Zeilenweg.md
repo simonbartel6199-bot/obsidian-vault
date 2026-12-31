@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Zeilenweg — nach den Mehrfamilienhaus-Zeilen
+Zeilenweg — Nebenstraße gleich östlich der Mühlenstraße, benannt nach den Zeilen der Mehrfamilienhäuser
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Nordhörn]] · [[Reetum]]
+- [[Nordhörn]] · [[Reetum]] · [[Mühlenstraße]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen von Nordhörn]]
+- [[Stadtbuch_Reetum#10 · Nordhörn]]

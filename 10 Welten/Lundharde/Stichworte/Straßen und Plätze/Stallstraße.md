@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Stallstraße
+Stallstraße — Nebenstraße in der Nordhälfte, die südlichste, benannt nach den Ställen
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Stallstraße
 - [[Mühlenviertel]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Mühlenviertels]]
+- [[Stadtbuch_Reetum#9 · Mühlenviertel]]

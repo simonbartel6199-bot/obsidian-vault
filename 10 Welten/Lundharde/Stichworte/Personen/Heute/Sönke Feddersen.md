@@ -21,7 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 38 Jahre · B-Dienst · Feuerwehr Reetum
 
 ## Stichworte
-- und **Wiebke Harms (41)**, Führer der beiden Tagdienstabteilungen
+- und **Wiebke Harms (41)** führen die beiden Abteilungen des Tagdienstes, die sich wochenweise abwechseln
 - Sönke Feddersen (38), B-Dienst
 - Beispiel Namensregister/Personenlisten
 - Dort steht: „Sönke Feddersen (38), B-Dienst." Das ist die Karteikarte, keine Vorstellung einer Person in einer Geschichte
@@ -31,7 +31,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]] · [[Wiebke Harms]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Feuerwehr]]
+- [[Stadtbuch_Reetum#Die Wehr]]
 - [[Feuerwehrbuch_Reetum#Abteilung 1]]
 - [[Leitfaden_Storytelling_der_Lundharde#4 · Namen und Titel]]
 - [[Buch_der_Kreiswehren#Die feste Besetzung — 13 Mitglieder]]

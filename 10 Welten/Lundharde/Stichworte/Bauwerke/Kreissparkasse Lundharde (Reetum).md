@@ -29,3 +29,4 @@ Baujahr: Kern 1680 als Kaufmannshaus, Bankumbau 1897 · Stil: Barockkern mit gr�
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-44 · Kreissparkasse Lundharde · A]]
+- [[Stadtbuch_Reetum#Was dort steht]]

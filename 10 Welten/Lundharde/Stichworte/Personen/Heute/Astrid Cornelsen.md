@@ -25,7 +25,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Astrid Cornelsen (52) und Dr
 
 ## Verbunden mit
-- 
+- [[Am Markt]]
 
 ## Fundstellen
 - [[Dorfbuch_Frederikskoog#Gesundheit und Pflege]]

@@ -12,19 +12,14 @@ tags: [lundharde, stichwort, viertel, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Lage und Grenzen
+Das Ausgehviertel, in dem die Speicher bis zum Markt stehen
 
 ## Stichworte
-- Architektur
-- Die drei Museen, jedes in einem eigenen Speicher:
-- Dass das Museum 1683 dort steht, wo 1683 die Nesborger überwinterten, ist der ganze Punkt
-- Der Rest
-- Der Nesborger Gang ist eine schmale Gasse zwischen zwei Speichern, mit einer Tafel am Eingang
-- Grüne Ecken
+- Was dort steht: Stadtmuseum (R-15) — Königstraße 3, von der Warftsiedlung bis heute, mit der Urkunde von 1252 und einem Modell der Stadt vor dem Mauerabbruch
 
 ## Verbunden mit
-- [[Reetum]] · [[Museum 1683 (Reetum)]] · [[Nesborger Gang]] · [[Galerie Speicherlicht (Reetum)]] · [[Handelsmuseum (Reetum)]] · [[Lundharde TV, Studio (Reetum)]] · [[Stadtbibliothek (Reetum)]] · [[Stadtmuseum (Reetum)]] · [[Bruno Ahrens]] · [[Frieda Kortmann]] · [[Jarne Boysen]] · [[Lotta Janssen]] · [[Sara Ihlenfeld]] · [[Ute Schuback]] · [[Vincent Kellermann]] · [[Holzstraße]] · [[Kornstraße]]
+- [[Reetum]] · [[Königstraße]] · [[Galerie Speicherlicht (Reetum)]] · [[Handelsmuseum (Reetum)]] · [[Lundharde TV, Studio (Reetum)]] · [[Stadtbibliothek (Reetum)]] · [[Stadtmuseum (Reetum)]] · [[Bruno Ahrens]] · [[Frieda Kortmann]] · [[Jarne Boysen]] · [[Lotta Janssen]] · [[Sara Ihlenfeld]] · [[Ute Schuback]] · [[Vincent Kellermann]] · [[Holzstraße]] · [[Kornstraße]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Speicherviertel]]
+- [[Stadtbuch_Reetum#8 · Speicherviertel]]
 - [[Buch_der_Menschen_Reetum#Speicherviertel]]

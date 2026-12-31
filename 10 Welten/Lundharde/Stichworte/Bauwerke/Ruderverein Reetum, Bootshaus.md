@@ -27,3 +27,4 @@ Baujahr: um 1900 · Stil: Backstein mit Klinkerzier, Flachdach · Standort: Kaiv
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-57 · Ruderverein Reetum, Bootshaus · C]]
+- [[Stadtbuch_Reetum#Was dort steht]]

@@ -32,3 +32,4 @@ Baujahr: 13. bis 15. Jahrhundert · Stil: Backsteingotik · Standort: Ostseite d
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-04 · Marienkirche · A]]
+- [[Stadtbuch_Reetum#Die vier Kirchen]]

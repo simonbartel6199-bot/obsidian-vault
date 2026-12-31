@@ -27,3 +27,4 @@ Baujahr: 19. Jahrhundert als Hospital-Wirtschaftsgebäude, Umbau zum Pflegeheim 
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-46 · Haus St. Jürgen · C]]
+- [[Stadtbuch_Reetum#Das Klinikum]]

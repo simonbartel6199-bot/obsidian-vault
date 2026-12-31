@@ -27,3 +27,4 @@ Baujahr: mit dem Rathauskern um 1290 · Stil: Gotik · Standort: unter der Ratha
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-03 · Reetumer Ratskeller · B]]
+- [[Stadtbuch_Reetum#Rund um den Platz]]

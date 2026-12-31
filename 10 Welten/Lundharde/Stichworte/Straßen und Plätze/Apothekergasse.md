@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Apothekergasse — nach dem Apothekergarten
+Apothekergasse — Gasse südlich davon, benannt nach dem Apothekergarten
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Apothekergasse — nach dem Apothekergarten
 - [[Marktviertel (Reetum)]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Reetum#6 · Marktviertel]]

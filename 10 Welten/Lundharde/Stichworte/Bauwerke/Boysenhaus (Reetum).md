@@ -26,7 +26,8 @@ Baujahr: 15. Jahrhundert · Stil: Backsteingotik, Kaufmannshaus · Standort: Nor
 - Das Dach: Steildach hinter dem Giebel, mit Ladeluken übereinander und dem Windenbalken im First — hier wurde Ware in die Speicherböden gezogen
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]]
+- [[Marktviertel (Reetum)]] · [[Am Markt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-06 · Boysenhaus · A]]
+- [[Stadtbuch_Reetum#Rund um den Platz]]

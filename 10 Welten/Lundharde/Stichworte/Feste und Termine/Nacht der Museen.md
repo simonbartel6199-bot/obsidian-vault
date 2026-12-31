@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 - alle Museen der Stadt bis Mitternacht geöffnet; der Denkmalschutzverein öffnet den Turm, der sonst zu ist
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Reetum]] · [[Bente Salm]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Juli]]

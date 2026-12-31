@@ -32,3 +32,5 @@ Baujahr: um 1320 · Stil: Backsteingotik · Standort: Mühlenviertel · Adresse:
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-18 · St. Jürgen · A]]
+- [[Stadtbuch_Reetum#Die vier Kirchen]]
+- [[Stadtbuch_Reetum#Was dort steht]]

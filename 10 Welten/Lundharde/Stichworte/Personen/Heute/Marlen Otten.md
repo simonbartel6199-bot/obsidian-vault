@@ -10,7 +10,7 @@ organisation: []
 rolle: "Buchladen im Boysenhaus"
 ort: ["[[Marktviertel (Reetum)]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Marlen Otten
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - führt ihn seit neunzehn Jahren, dazu die dänische Ecke für den Kulturverein
 - Sie liefert die Bücher für den Buchclub in der Stadtbibliothek und weiß vorher, was Marlene Blatt vorschlagen wird
+- Marktviertel
 
 ## Verbunden mit
 - [[Marktviertel (Reetum)]] · [[Reetum]] · [[Buchclub]] · [[Marlene Blatt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Marktviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

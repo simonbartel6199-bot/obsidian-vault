@@ -8,7 +8,9 @@ alter: 38
 viertel: ["[[Reetum]]"]
 organisation: []
 rolle: "Metallwerkstatt im Handwerkerhof"
-quelle: ["Buch_der_Menschen_Reetum"]
+ort: ["[[Reetum]]"]
+ort_art: "Organisation"
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Merit Stüben
@@ -21,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - arbeitet in einem Stand des Lokschuppens, baut Geländer und Beschläge nach altem Muster
 - Sie schmiedet für Detlev Ruhe, wenn der etwas braucht, das es nicht mehr gibt
+- vor der Mauer
 
 ## Verbunden mit
 - [[Reetum]] · [[Detlev Ruhe]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Außerhalb der Mauer]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

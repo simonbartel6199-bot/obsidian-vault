@@ -25,3 +25,4 @@ Anlage: frühes 20. Jahrhundert · Stil: Kleingartenanlage · Standort: auf dem 
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-35 · Kleingartenanlage Am Wall · B]]
+- [[Stadtbuch_Reetum#Die Kleingärten am Wall]]

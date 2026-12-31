@@ -10,7 +10,7 @@ organisation: []
 rolle: "Decksfrau auf der Heimdall"
 ort: ["[[Kaiviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Steffi Reimers
@@ -22,9 +22,11 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - seit zwölf Jahren an Bord, kennt die Untiefen des Westersunds besser als die Seekarte, die sie mitkorrigiert hat
+- Kaiviertel
 
 ## Verbunden mit
 - [[Kaiviertel]] · [[Hendrik Suhr]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Kaiviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

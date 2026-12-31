@@ -21,13 +21,13 @@ tags: [lundharde, stichwort, person, entwurf]
 49 Jahre · Leiter der hauptamtlichen Wache
 
 ## Stichworte
-- auf der Alarmliste steht er als „G. Fahr“, was niemand mehr ändern will
+- steht auf der Alarmliste als „G. Fahr“, und niemand will das mehr ändern
 - Bürodienst auf der Wache; bei größeren Schadenslagen automatisch gestaffelt dabei
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Feuerwehr]]
+- [[Stadtbuch_Reetum#Die Wehr]]
 - [[Buch_der_Kreiswehren#Die feste Besetzung — 13 Mitglieder]]
 - [[Feuerwehrbuch_Reetum#Führungsdienste]]

@@ -10,7 +10,7 @@ organisation: []
 rolle: "Student der Meeresbiologie"
 ort: ["[[Kaiviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum"]
+quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Theo Martens
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - steht dreimal pro Woche ab vier Uhr in der Bäckerei am Hafen, weil die Frühschicht sich mit den Vorlesungen verträgt
 - Schläft dafür nachmittags
+- Kaiviertel
 
 ## Verbunden mit
 - [[Kaiviertel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Kaiviertel]]
+- [[Stadtbuch_Reetum#15 · Menschen]]

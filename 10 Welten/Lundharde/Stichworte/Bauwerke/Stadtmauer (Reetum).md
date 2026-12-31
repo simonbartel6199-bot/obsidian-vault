@@ -28,3 +28,4 @@ Baujahr: 13./14. Jahrhundert · Stil: mittelalterliche Wehrmauer · Standort: vo
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-33 · Stadtmauer · B]]
+- [[Stadtbuch_Reetum#Ränder]]

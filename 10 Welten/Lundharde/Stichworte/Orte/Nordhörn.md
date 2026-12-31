@@ -12,18 +12,14 @@ tags: [lundharde, stichwort, viertel, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Lage und Grenzen
+Das jüngste und dichteste Viertel, mit mehr als einem Drittel aller Einwohner
 
 ## Stichworte
-- Architektur
-- Warum das so aussieht
-- Was dort steht
-- Wer dort wohnt
-- Reibung: Das Viertel trägt zwei Lasten gleichzeitig — den gesamten Landverkehr und die gesamten Schulwege der Stadt
+- Was dort steht: St. Gertrud (R-26) mit dem Gemeindehaus, die Gertrudenschule (R-27), die Gesamtschule (R-28) und zwei städtische Kindergärten
 
 ## Verbunden mit
-- [[Reetum]] · [[Gertrudenschule (Reetum)]] · [[Osterfrühstück St. Gertrud]] · [[Aloys Terbeck]] · [[Ayse Terzi]] · [[Bogdan Ilves]] · [[Dieter Kruse]] · [[Levi Ohrt]] · [[Meike Dohrn]] · [[Milena Sass]] · [[Sanne Bendtsen]] · [[Yasmin Redlef]] · [[Gartenstraße]] · [[Gertrudgasse]] · [[Gertrudstraße]] · [[Hofgasse]] · [[Kindergartenweg]] · [[Neubaugasse]] · [[Reihenstraße]] · [[Wallgasse]] · [[Zeilenweg]]
+- [[Reetum]] · [[St. Gertrud (Reetum)]] · [[Gertrudenschule (Reetum)]] · [[Osterfrühstück St. Gertrud]] · [[Aloys Terbeck]] · [[Ayse Terzi]] · [[Bogdan Ilves]] · [[Dieter Kruse]] · [[Levi Ohrt]] · [[Meike Dohrn]] · [[Milena Sass]] · [[Sanne Bendtsen]] · [[Tomasz Ostrowski]] · [[Yasmin Redlef]] · [[Gartenstraße]] · [[Gertrudgasse]] · [[Hofgasse]] · [[Kindergartenweg]] · [[Neubaugasse]] · [[Reihenstraße]] · [[Wallgasse]] · [[Zeilenweg]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Nordhörn]]
+- [[Stadtbuch_Reetum#10 · Nordhörn]]
 - [[Buch_der_Menschen_Reetum#Nordhörn]]

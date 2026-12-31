@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Nesborger Gang — hier liegt das Museum 1683
+Nesborger Gang — Gasse im Süden, mit einer Tafel am Eingang, benannt nach den Nesborgern, die 1683 hier überwinterten
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Speicherviertel]] · [[Reetum]] · [[Museum 1683 (Reetum)]]
+- [[Speicherviertel]] · [[Reetum]]
 
 ## Fundstellen
-- [[Stadtbuch_Reetum#Die Straßen des Speicherviertels]]
+- [[Stadtbuch_Reetum#8 · Speicherviertel]]

@@ -27,3 +27,4 @@ Baujahr: Speicher 18. Jahrhundert · Stil: Backsteinspeicher mit Blendnischen un
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-58 · Galerie Speicherlicht · B]]
+- [[Stadtbuch_Reetum#Was dort steht]]
