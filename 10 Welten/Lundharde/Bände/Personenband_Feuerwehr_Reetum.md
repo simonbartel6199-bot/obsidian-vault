@@ -65,7 +65,7 @@ Der Wehrführer kommt dazu.
 
 **Linus Hoffmann (19), Brandmeisteranwärter. Seit April 2026 dabei, fünf Monate, Dräger HPS SafeGuard.** Mittelgroß, jungenhaft, zu weite Dienstjacke, weil die richtige Größe nachbestellt ist. Wohnt noch bei den Eltern im Mühlenviertel. Kam direkt nach dem Abitur, hat den Studienplatz zurückgegeben und das seinen Eltern erst danach erzählt. Schreibt alles mit, fragt Boysen um Rat statt die Älteren und merkt nicht, dass sie das freut. Noch ohne Truppführer, Maschinist und Sonderzug.
 
-*Kran: Sievers, Lorenzen, Tamm, Nissen · Boot: Roeloffs, Ohm, Wiegand, Lienau · Anwärter: Hoffmann*
+*Kran: Sievers, Lorenzen, Tamm, Nissen · Boot: Roeloffs, Ohm, Wiegand, Lienau · Tauchen: Jessen, Ohm, Wiegand, Lienau · Anwärter: Hoffmann*
 
 ---
 
@@ -107,7 +107,7 @@ Der Wehrführer kommt dazu.
 
 **Henri Keller (20), Brandmeisteranwärter. Seit Juni 2026 dabei, drei Monate, Dräger HPS SafeGuard.** Groß, kurzes Haar nach Vorschrift, Rücken gerade wie ein Lineal. Wohnt in einer WG im Kaiviertel. Kam nach zwei Jahren Bundeswehr, grüßt noch zu militärisch und steht auf, wenn Harms den Raum betritt, was sie zum Lachen bringt. Noch ohne Truppführer, Maschinist und Sonderzug.
 
-*Kran: Vester, Wallmann, Sandvik, Brix · Boot: Ahlers, Wittmaack, Kellner, Ritter · Anwärter: Keller*
+*Kran: Vester, Wallmann, Sandvik, Brix · Boot: Ahlers, Wittmaack, Kellner, Ritter · Tauchen: Ahlers, Wittmaack, Kellner · Anwärter: Keller*
 
 ---
 

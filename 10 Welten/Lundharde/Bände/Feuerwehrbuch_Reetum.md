@@ -9,7 +9,7 @@ Die Porträts aller Feuerwehrleute stehen im [[Personenband_Feuerwehr_Reetum|Per
 
 ## 1 · Überblick, Träger und Finanzierung
 
-> **Zuschnitt.** Der Band führt die Feuerwehr Reetum mit ihrem hauptamtlichen Tagdienst und den vier Zügen der Freiwilligen Wehr. Die **Räume der Wache** stehen im [[Wachbuch_Feuerwache_Reetum|Wachbuch Feuerwache Reetum]], **Kreisbrandmeister, Leitstelle, Führungsgruppe, Sonderzüge und Schutzausrüstung** im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], **Befehls- und Handlungsketten** im [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden]], Kapitel 4 und 5, die **Rettungswache** im [[Rettungsdienst_der_Lundharde|Rettungsdienst]]. **Besonderheit:** Reetum hat keine Berufsfeuerwehr, sondern eine Freiwillige Wehr mit hauptamtlichem Tagdienst.
+> **Zuschnitt.** Der Band führt die Feuerwehr Reetum mit ihrem hauptamtlichen Tagdienst und den vier Zügen der Freiwilligen Wehr. Die **Räume der Wache** stehen im [[Wachbuch_Feuerwache_Reetum|Wachbuch Feuerwache Reetum]], **Kreisbrandmeister, Leitstelle, Führungsgruppe, Sonderzüge und Schutzausrüstung** im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], **Befehls- und Handlungsketten** im [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]], Kapitel 5 und 6, die **Rettungswache** im [[Rettungsdienst_der_Lundharde|Rettungsdienst]]. **Besonderheit:** Reetum hat keine Berufsfeuerwehr, sondern eine Freiwillige Wehr mit hauptamtlichem Tagdienst.
 
 | Feld | |
 |---|---|
@@ -281,7 +281,7 @@ Heike Tammsaar aus Zug 1 steht um vier auf und ist deshalb tagsüber fast immer 
 
 ## 7 · Qualifikationen und Ausbildungswege
 
-Die Lehrgänge und ihre Dauer nach FwDV 2 stehen im [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden]], Kapitel 1. **AGT** steht für Atemschutzgeräteträger.
+Die Lehrgänge und ihre Dauer nach FwDV 2 stehen im [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]], Kapitel 1. **AGT** steht für Atemschutzgeräteträger.
 
 ### Wo ausgebildet wird
 
@@ -338,6 +338,15 @@ Auch Frederikskoog, Langby, Bakendorp und Holtum schicken ihre Leute zu den Lehr
 | Pascal Schulze | Gefahrstoffzug | Chemielaborant |
 | Carolin Wagner | TH-Zug | Landmaschinenmechanikerin |
 | Henri Keller, Anwärter | — | noch in der Grundausbildung |
+
+### Taucher
+
+Alle haben Stufe 2. Wer frei hat, wird mitalarmiert, wie bei den Sonderzügen. Getaucht wird erst, wenn vier da sind: Taucheinsatzführer, Taucher, Sicherheitstaucher und Signalmann. Bis dahin sucht die Feuerwehr vom Boot und vom Ufer aus. Die Vorschriften dazu stehen im [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]], Kapitel 10.
+
+| | Taucheinsatzführung | Taucher |
+|---|---|---|
+| **Abteilung 1** | Ove Jessen | Jannis Ohm, Lasse Wiegand, Wenke Lienau |
+| **Abteilung 2** | Piet Ahlers | Marten Wittmaack, Ronja Kellner |
 
 ### Freiwillige Wehr
 
@@ -480,9 +489,9 @@ Getrennt vom Fuhrpark: Hier steht, **welche Fahrzeuge gemeinsam ausrücken**, ni
 
 | Alarm | Fahrzeuge | Bei welchen Lagen |
 |---|---|---|
-| **Löschzug** | ELW, HLF, DLK | Feuer und alles, was nach Brand aussieht |
+| **Löschzug** | ELW, HLF, DLK | Feuer und alles, was nach Brand aussieht, auch jede ausgelöste Brandmeldeanlage |
 | **Rüstzug** | ELW, HLF, RW | Verkehrsunfälle und technische Hilfeleistung; der RW ersetzt die DLK |
-| **HLF allein** | HLF | Kleinbrände, Türöffnungen, Ölspuren, ausgelöste Brandmelder, Tierrettung — alles, wofür Material und Personal des HLF reichen |
+| **HLF allein** | HLF | Kleinbrände, Türöffnungen, Ölspuren, Tierrettung — alles, wofür Material und Personal des HLF reichen |
 
 **Das PTLF** rückt bei Hafen- und Schiffslagen, Gefahrgut und Bränden am Kreuzfahrtterminal aus, also überall dort, wo Wasser allein nicht hilft. Es **ergänzt den Löschzug** zusätzlich bei größeren Bränden in der Stadt und bei Lagen auf dem Land, an denen die Wasserversorgung schlecht ist — mit 4.000 Litern an Bord ist es dort das erste Fahrzeug, das überhaupt etwas ausrichtet.
 

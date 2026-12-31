@@ -9,7 +9,7 @@ Die Porträts aller Feuerwehrleute stehen im [[Personenband_Feuerwehr_Nesborg|Pe
 
 ## 1 · Überblick, Träger und Finanzierung
 
-> **Zuschnitt.** Der Band führt die Feuerwehr Nesborg mit ihrem hauptamtlichen Tagdienst und den drei Zügen der Freiwilligen Wehr. Die **Räume der Wache** stehen im [[Wachbuch_Feuerwache_Nesborg|Wachbuch Feuerwache Nesborg]], **Kreisbrandmeister, Leitstelle, Führungsgruppe, Sonderzüge und Schutzausrüstung** im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], **Befehls- und Handlungsketten** im [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden]], Kapitel 4 und 5, die **Rettungswache** im linken Flügel im [[Rettungsdienst_der_Lundharde|Rettungsdienst]]. **Besonderheit:** Nesborg hat die älteste Wehr des Kreises, gegründet beim Wiederaufbau nach dem Brand von 1683.
+> **Zuschnitt.** Der Band führt die Feuerwehr Nesborg mit ihrem hauptamtlichen Tagdienst und den drei Zügen der Freiwilligen Wehr. Die **Räume der Wache** stehen im [[Wachbuch_Feuerwache_Nesborg|Wachbuch Feuerwache Nesborg]], **Kreisbrandmeister, Leitstelle, Führungsgruppe, Sonderzüge und Schutzausrüstung** im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], **Befehls- und Handlungsketten** im [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]], Kapitel 5 und 6, die **Rettungswache** im linken Flügel im [[Rettungsdienst_der_Lundharde|Rettungsdienst]]. **Besonderheit:** Nesborg hat die älteste Wehr des Kreises, gegründet beim Wiederaufbau nach dem Brand von 1683.
 
 | Feld | |
 |---|---|
@@ -257,7 +257,7 @@ Eike Ozols arbeitet zu Hause und ist tagsüber verfügbar wie kaum jemand sonst.
 
 ## 7 · Qualifikationen und Ausbildungswege
 
-Die Lehrgänge und ihre Dauer nach FwDV 2 stehen im [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden]], Kapitel 1. **AGT** steht für Atemschutzgeräteträger.
+Die Lehrgänge und ihre Dauer nach FwDV 2 stehen im [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]], Kapitel 1. **AGT** steht für Atemschutzgeräteträger.
 
 ### Wo ausgebildet wird
 
@@ -314,6 +314,16 @@ Auch Osterlund und Sandhörn schicken ihre Leute zu den Lehrgängen auf die Nesb
 | Eva Rantrum | Gefahrstoffzug | Lagerlogistik im Hafen |
 | Rudi Tondern | Gefahrstoffzug | Messtechnik |
 | Jakob Uphusen, Anwärter | — | noch in der Grundausbildung |
+
+### Taucher
+
+Alle haben Stufe 2. Wer frei hat, wird mitalarmiert, wie bei den Sonderzügen. Getaucht wird erst, wenn vier da sind: Taucheinsatzführer, Taucher, Sicherheitstaucher und Signalmann. Bis dahin sucht die Feuerwehr vom Boot und vom Ufer aus. Die Vorschriften dazu stehen im [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]], Kapitel 10.
+
+| Aufgabe | Wer |
+|---|---|
+| **Taucheinsatzführung** | Kjell Solberg, Freiwillige Wehr |
+| **Taucher aus Abteilung 1** | Nina Böttger |
+| **Taucher aus Abteilung 2** | Janne Knudsen, Ole-Erik Ockholm, Signe Ahlmann |
 
 ### Freiwillige Wehr
 

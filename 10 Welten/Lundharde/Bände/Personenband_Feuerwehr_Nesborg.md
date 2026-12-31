@@ -63,7 +63,7 @@ Die Wehrführerin kommt dazu.
 
 **Thea Kollmar (18), Brandmeisteranwärterin. Seit August 2026 dabei, erst einen Monat, Dräger HPS SafeGuard.** Klein und zierlich, noch kleiner als die Wehrführerin, und wird deshalb ständig unterschätzt — wer ihr den schweren Schlauch nicht zutraut, merkt es spätestens beim zweiten. Wohnt bei den Eltern im Marktviertel. Kommt aus dem Rettungsdienst: FSJ beim DRK auf der Rettungswache im linken Flügel, dort Rettungssanitäterin geworden, dann über den Hof gewechselt. Brennt für Führungsaufgaben, fragt Sühlbeck nach jeder Einteilung, warum sie so ist, und schreibt die Antworten auf. Noch ohne Truppführer, Maschinist und Sonderzug.
 
-*Bühne: Ockholm, Dahmen · Boot: Erichsen, Böttger, Everts, Hinrichs · Anwärterin: Kollmar*
+*Bühne: Ockholm, Dahmen · Boot: Erichsen, Böttger, Everts, Hinrichs · Tauchen: Böttger · Anwärterin: Kollmar*
 
 **Lennart Seifert (27), B-Dienst. Seit 2021 dabei, 5 Jahre, Dräger HPS SafeGuard.** Kompakt, athletisch, Slick-Back-Haar, schwarze Browline-Brille, Tattoo-Sleeve am rechten Arm. Wohnt in Sandhörn, in Beziehung mit Elodie. Spezialisiert auf das WLF-K als Maschinist — übernimmt es zusätzlich zur eigenen Schicht, sobald ein Sonderzug-Einsatz es braucht. *Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]].*
 
@@ -107,7 +107,7 @@ Die Wehrführerin kommt dazu.
 
 **Jakob Uphusen (21), Brandmeisteranwärter. Seit Juli 2026 dabei, zwei Monate, Dräger HPS SafeGuard.** Groß, schlaksig, Zahnspange bis vor einem Jahr. Wohnt in einer WG im Marktviertel. Gelernter Anlagenmechaniker, kam nach der Ausbildung direkt zur Wache. Macht alles, was man ihm sagt, sofort und gründlich — und fragt erst danach, ob es so gemeint war. Noch ohne Truppführer, Maschinist und Sonderzug.
 
-*Bühne: Hamkens, Oland · Boot: Everts, Knudsen, Ockholm, Ahlmann · Anwärter: Uphusen*
+*Bühne: Hamkens, Oland · Boot: Everts, Knudsen, Ockholm, Ahlmann · Tauchen: Knudsen, Ockholm, Ahlmann · Anwärter: Uphusen*
 
 ---
 
@@ -187,7 +187,7 @@ Anja Ketelsen (41), zuverlässig bei Übungen · Sören Vestergaard (37), Sohn d
 
 **Kirsten-Sara Vestergaard (35), Gruppenführerin. Seit 2015 dabei, 11 Jahre, Colsman AL·EX 015.** Mittelgroß, sportlich, kurzes blondes Haar. Enkelin des Ältesten aus Zug 1, Physiotherapeutin, ledig. Dritte Generation in der Wehr.
 
-**Kjell Solberg (41), Gruppenführer. Seit 2013 dabei, 13 Jahre, Colsman AL·EX 015.** Kräftig, rotblond, Vollbart. Norweger, Bootsbauer bei Jan-Otto Andresen, verheiratet, ein Kind. Wohnt auf der Halbinsel und ist der Zweite, der bei Alarm über die Brücke kommt.
+**Kjell Solberg (41), Gruppenführer. Seit 2013 dabei, 13 Jahre, Colsman AL·EX 015.** Kräftig, rotblond, Vollbart. Norweger, Bootsbauer bei Jan-Otto Andresen, verheiratet, ein Kind. Wohnt auf der Halbinsel und ist der Zweite, der bei Alarm über die Brücke kommt. Führt in Nesborg die Taucheinsätze.
 
 **Doro Wilkens (48). Seit 2011 dabei, 15 Jahre, Colsman AL·EX 015.** Kompakt, dunkles Haar, laute Stimme. Verkäuferin in Fockens Metzgerei, verheiratet, drei Kinder. Kennt das halbe Sülzviertel von der Theke.
 

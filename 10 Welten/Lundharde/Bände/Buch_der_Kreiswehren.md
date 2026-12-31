@@ -9,7 +9,7 @@ Die Porträts aller Feuerwehrleute der Dörfer stehen im [[Personenband_Kreisweh
 
 ## 1 · Überblick, Träger und Finanzierung
 
-> **Zuschnitt.** Der Band führt die sechs Freiwilligen Feuerwehren außerhalb der beiden Städte und die Kreisebene: Kreisbrandmeister, Leitstelle, Führungsgruppe, Führungsstab, Führungsfahrzeuge und Sonderzüge. Die **Schutzausrüstung** und die **Kennzeichnung im Einsatz** gelten für alle acht Wehren und stehen ebenfalls hier. **Befehls- und Handlungsketten** stehen im [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden]], Kapitel 4 und 5, die **Organisatorische Leitung** und die **Leitenden Notärzte** im [[Rettungsdienst_der_Lundharde|Rettungsdienst]], die **Gerätehäuser** im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]]. In Kapitel 4a steht die Station der **Seenotretter**. **Besonderheit:** Der Kreis beschafft für alle sechs Dörfer gemeinsam, und keine Wehr bekommt doppelt, was eine andere schon hat.
+> **Zuschnitt.** Der Band führt die sechs Freiwilligen Feuerwehren außerhalb der beiden Städte und die Kreisebene: Kreisbrandmeister, Leitstelle, Führungsgruppe, Führungsstab, Führungsfahrzeuge und Sonderzüge. Die **Schutzausrüstung** und die **Kennzeichnung im Einsatz** gelten für alle acht Wehren und stehen ebenfalls hier. **Befehls- und Handlungsketten** stehen im [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]], Kapitel 5 und 6, die **Organisatorische Leitung** und die **Leitenden Notärzte** im [[Rettungsdienst_der_Lundharde|Rettungsdienst]], die **Gerätehäuser** im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]]. In Kapitel 4a steht die Station der **Seenotretter**. **Besonderheit:** Der Kreis beschafft für alle sechs Dörfer gemeinsam, und keine Wehr bekommt doppelt, was eine andere schon hat.
 
 | Feld | |
 |---|---|
@@ -454,7 +454,7 @@ Marc Ehlers aus Osterlund ist umgekehrt nur tagsüber da, nachts rückt er vom H
 
 ## 7 · Qualifikationen und Ausbildungswege
 
-Die Lehrgänge und ihre Dauer nach FwDV 2 stehen im [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden]], Kapitel 1. Einem Sonderzug ist nur zugeordnet, bei wem der Beruf es hergibt. **AGT** steht für Atemschutzgeräteträger.
+Die Lehrgänge und ihre Dauer nach FwDV 2 stehen im [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]], Kapitel 1. Einem Sonderzug ist nur zugeordnet, bei wem der Beruf es hergibt. **AGT** steht für Atemschutzgeräteträger.
 
 ### Wo ausgebildet wird
 

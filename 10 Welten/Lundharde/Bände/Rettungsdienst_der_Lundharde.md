@@ -9,7 +9,7 @@ Karte und Gebäude: [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], Klinikum 
 
 ## 1 · Überblick, Träger und Finanzierung
 
-> **Zuschnitt.** Der Band führt den Rettungsdienst des Kreises mit seinen beiden Wachen und den Fahrzeugen in den Dörfern, die Organisatorische Leitung, die Leitenden Notärzte und die DRK-Wasserrettung. Die **Räume der Wache Nesborg** stehen im [[Wachbuch_Feuerwache_Nesborg|Wachbuch Feuerwache Nesborg]], das **Klinikum** und das **MVZ** im [[Gesundheits_und_Sozialwesen_der_Lundharde|Gesundheits- und Sozialwesen]], die **Führungsfahrzeuge des Kreises** und die **Seenotretter** im [[Buch_der_Kreiswehren|Buch der Kreiswehren]]. **Befehlsketten, Meldewesen und Mayday-Protokoll** gelten für Feuerwehr und Rettungsdienst gleichermaßen und stehen im [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden]], Kapitel 4 bis 6. **Besonderheit:** Der Kreis hat nur ein Krankenhaus, es steht in Reetum.
+> **Zuschnitt.** Der Band führt den Rettungsdienst des Kreises mit seinen beiden Wachen und den Fahrzeugen in den Dörfern, die Organisatorische Leitung, die Leitenden Notärzte und die DRK-Wasserrettung. Die **Räume der Wache Nesborg** stehen im [[Wachbuch_Feuerwache_Nesborg|Wachbuch Feuerwache Nesborg]], das **Klinikum** und das **MVZ** im [[Gesundheits_und_Sozialwesen_der_Lundharde|Gesundheits- und Sozialwesen]], die **Führungsfahrzeuge des Kreises** und die **Seenotretter** im [[Buch_der_Kreiswehren|Buch der Kreiswehren]]. **Befehlsketten, Meldewesen und Mayday-Protokoll** gelten für Feuerwehr und Rettungsdienst gleichermaßen und stehen im [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]], Kapitel 5 bis 7. **Besonderheit:** Der Kreis hat nur ein Krankenhaus, es steht in Reetum.
 
 | Feld | Angabe |
 |---|---|

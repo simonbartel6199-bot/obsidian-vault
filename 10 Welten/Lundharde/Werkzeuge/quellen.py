@@ -22,7 +22,7 @@ DOPPELT = {v for v in STAEDTE['Reetum'] if v in STAEDTE['Nesborg']}   # Marktvie
 
 # Bände, die Personen nur nennen, nicht führen
 OHNE_PERSONEN = {'Ausnahmenregister_Lundharde', 'Namensregister_der_Lundharde', 'Zahlenregister_der_Lundharde',
-                 'Fuhrparkdokument_Feuerwehr', 'Fuhrparkdokument_Rettungsdienst', 'Fuhrparkdokument_Katastrophenschutz', 'Fuhrparkdokument_Polizei', 'Fuhrparkdokument_OEPNV', 'Rahmenfestlegung_Lundharde', 'Feuerwehrleitfaden_der_Lundharde'}
+                 'Fuhrparkdokument_Feuerwehr', 'Fuhrparkdokument_Rettungsdienst', 'Fuhrparkdokument_Katastrophenschutz', 'Fuhrparkdokument_Polizei', 'Fuhrparkdokument_OEPNV', 'Rahmenfestlegung_Lundharde', 'Fachleitfaden_Feuerwehr_Lundharde'}
 MENSCHEN = {'Buch_der_Menschen_Reetum': 'Reetum', 'Buch_der_Menschen_Nesborg': 'Nesborg'}
 TERMINE = ['Jahrbuch_Reetum', 'Jahrbuch_Nesborg', 'Kreisterminkalender_der_Lundharde']
 
