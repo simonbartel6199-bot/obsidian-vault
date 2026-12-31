@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**33 Entwürfe, 50 offene Punkte in 13 Dateien.**
+**29 Entwürfe, 50 offene Punkte in 11 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -115,13 +115,6 @@ dokumentart: arbeit
 | 6 · Spitznamen und Anreden | 138 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 140 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
 
-## Bände/Hausbuch_Netzgasse_31.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Eigenheit des Hauses | 223 | Entwurf | **Das Sprichwort an der Tafel.** *(Entwurf)* Neben dem Küchenbuffet hängt eine kleine Schiefertafel. Darauf schreibt Levi jeden Abend ein Sprichwort von Myfanwy |
-| Eigenheit des Hauses | 225 | Entwurf | **Die leere Kiste.** *(Entwurf)* In Levis Kammer wartet immer eine leere Kiste auf die nächste Begeisterung. Sobald er weiß, worum es diesmal geht, bekommt sie  |
-
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -135,13 +128,6 @@ dokumentart: arbeit
 |---|---|---|---|
 | 1 · Startpunkt | 20 | offen | *(offen)* |
 | 4 · Wege | 52 | offen | *(offen)* |
-
-## Erzählgrundlagen/Running_Gags_Firbrook.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 26 · Das Sprichwort an der Tafel | 197 | Entwurf | **Formel.** Levi Keogh schreibt abends ein verdrehtes Sprichwort an die Schiefertafel. Morgens steht es richtig da, und er verbessert den Fehler. Wer nachts kor |
-| 27 · Die leere Kiste | 203 | Entwurf | **Formel.** Beschriftet Levi Keogh seine leere Kiste für eine neue Begeisterung, steht am nächsten Morgen wieder eine leere daneben. *(Entwurf)* |
 
 ## Bände/Viertelband_Klosterbrunn.md (1)
 
