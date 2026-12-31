@@ -4664,7 +4664,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "B-Dienst; Führer der beiden Tagdienstabteilungen"
+"rolle": "B-Dienst"
 },
 "name": "Wiebke Harms"
 },
@@ -6059,7 +6059,7 @@
 "Mühlenviertel"
 ],
 "ort_art": "Viertel",
-"rolle": "Familie mit drei Kindern — zurückgekommen aus Hamburg"
+"rolle": "Familie mit drei Kindern; Familie mit drei Kindern — zurückgekommen aus Hamburg"
 },
 "name": "Hanne-Charlotte Ohrt"
 },
@@ -6146,7 +6146,7 @@
 "Nordhörn"
 ],
 "ort_art": "Viertel",
-"rolle": "Familie mit zwei Kindern — er Fliesenleger auf Baustellen im ganzen Kr"
+"rolle": "Familie mit zwei Kindern; Familie mit zwei Kindern — er Fliesenleger auf Baustellen im ganzen Kr"
 },
 "name": "Kaja Ostrowski"
 },
@@ -6214,6 +6214,10 @@
 "art": "person",
 "f": {
 "alter": "56",
+"ort": [
+"Reetum"
+],
+"ort_art": "Organisation",
 "rolle": "Wirtin der Bahnhofsgaststätte"
 },
 "name": "Rita Balzer"
@@ -6222,6 +6226,10 @@
 "art": "person",
 "f": {
 "alter": "62",
+"ort": [
+"Reetum"
+],
+"ort_art": "Organisation",
 "rolle": "Friedhofsgärtner"
 },
 "name": "Ferdi Hoop"
@@ -6230,6 +6238,10 @@
 "art": "person",
 "f": {
 "alter": "38",
+"ort": [
+"Reetum"
+],
+"ort_art": "Organisation",
 "rolle": "Metallwerkstatt im Handwerkerhof"
 },
 "name": "Merit Stüben"
@@ -6238,6 +6250,10 @@
 "art": "person",
 "f": {
 "alter": "44",
+"ort": [
+"Reetum"
+],
+"ort_art": "Organisation",
 "rolle": "Sattler und Polsterer im Handwerkerhof"
 },
 "name": "Hasso Brix"
@@ -6247,7 +6263,7 @@
 "f": {
 "alter": "51",
 "ort": [
-"Wallstadion (Reetum)"
+"Reetum"
 ],
 "ort_art": "Organisation",
 "rolle": "Platzwart im Wallstadion"
@@ -6259,7 +6275,7 @@
 "f": {
 "alter": "47",
 "ort": [
-"Klinikum Reetum"
+"Reetum"
 ],
 "ort_art": "Organisation",
 "rolle": "Pflegekraft im Klinikum"
@@ -6270,6 +6286,10 @@
 "art": "person",
 "f": {
 "alter": "79",
+"ort": [
+"Reetum"
+],
+"ort_art": "Organisation",
 "rolle": "Kleingärtner"
 },
 "name": "Erwin Kalb"
@@ -6279,7 +6299,7 @@
 "f": {
 "alter": "35",
 "ort": [
-"Bahnhofsvorplatz (Reetum)"
+"Reetum"
 ],
 "ort_art": "Organisation",
 "rolle": "Hotelmitarbeiterin am Bahnhofsvorplatz"
@@ -6291,7 +6311,7 @@
 "f": {
 "alter": "68",
 "ort": [
-"Bahnhofsvorplatz (Reetum)"
+"Reetum"
 ],
 "ort_art": "Organisation",
 "rolle": "Kioskbetreiber am Bahnhofsvorplatz"
@@ -9782,7 +9802,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Kapitän; Reetum"
+"rolle": "Reetum; Kapitän"
 },
 "name": "Michael Rickmers"
 },
@@ -9858,7 +9878,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Präsidentin"
+"rolle": "Präsidentin; Präsidentin — hat ihr Büro im gläsernen Zwischenbau zwischen den beide"
 },
 "name": "Prof. Dr. Ingrid Halland"
 },
@@ -9870,7 +9890,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Kanzler"
+"rolle": "Kanzler; Kanzler — führt die Verwaltung der Hochschule"
 },
 "name": "Dr. Stefan Bracker"
 },
@@ -12633,7 +12653,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Erste Stadträtin und Stellvertreterin"
+"rolle": "Erste Stadträtin, Umwelt und Stadtentwicklung"
 },
 "name": "Ulrike Grönwold"
 },
@@ -12741,7 +12761,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Stadtwerke"
+"rolle": "Leiterin der Stadtwerke"
 },
 "name": "Meike Volkert"
 },
@@ -13089,7 +13109,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "untersteht Tamme Oltmanns"
+"rolle": "Wachleiter Streifendienst; untersteht Tamme Oltmanns"
 },
 "name": "Kai-Uwe Bock"
 },
@@ -13160,7 +13180,11 @@
 "art": "person",
 "f": {
 "alter": "43",
-"rolle": "Standortleiterin Reetum"
+"ort": [
+"Reetum"
+],
+"ort_art": "Organisation",
+"rolle": "Standortleiterin Reetum; Standortleiterin der Wasserrettung"
 },
 "name": "Andrea Schmidt"
 },
@@ -13236,7 +13260,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Gertrudenschule"
+"rolle": "Schulleiterin — nimmt auch die Grundschulkinder aus Holtum auf"
 },
 "name": "Marianne Madsen"
 },
@@ -13248,7 +13272,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Schulleiterin: Angela Jensen (56)"
+"rolle": "Schulleiterin — hat Kinder aus fast allen Orten des Kreises im Haus"
 },
 "name": "Angela Jensen"
 },
@@ -14064,7 +14088,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Rund 60 Mitglieder"
+"rolle": "Heimatverein Reetum"
 },
 "name": "Dörte Krohn"
 },
@@ -14076,7 +14100,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Vorsitz: Mette Kjær (51)"
+"rolle": "Dansk Forening Reetum"
 },
 "name": "Mette Kjær"
 },
@@ -15132,6 +15156,30 @@
 },
 "name": "Ilona Naumann"
 },
+"LU-P-01037": {
+"art": "person",
+"f": {
+"alter": "44",
+"ort": [
+"Reetum"
+],
+"ort_art": "Organisation",
+"rolle": "Familie mit drei Kindern"
+},
+"name": "Jens Ohrt"
+},
+"LU-P-01038": {
+"art": "person",
+"f": {
+"alter": "45",
+"ort": [
+"Reetum"
+],
+"ort_art": "Organisation",
+"rolle": "Familie mit zwei Kindern"
+},
+"name": "Tomasz Ostrowski"
+},
 "LU-S-00001": {
 "art": "straße",
 "f": {
@@ -15163,7 +15211,7 @@
 "art": "straße",
 "f": {
 "liegt_in": [
-"Mühlenviertel"
+"Speicherviertel"
 ]
 },
 "name": "Bardauer Straße"
@@ -15343,7 +15391,7 @@
 "art": "straße",
 "f": {
 "liegt_in": [
-"Marktviertel (Reetum)"
+"Kaiviertel"
 ]
 },
 "name": "Hafenstraße"
@@ -15469,7 +15517,7 @@
 "art": "straße",
 "f": {
 "liegt_in": [
-"Marktviertel (Reetum)"
+"Kaiviertel"
 ]
 },
 "name": "Königstraße"
@@ -16553,6 +16601,60 @@
 ]
 },
 "name": "Webergasse"
+},
+"LU-S-00163": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Kaiviertel"
+]
+},
+"name": "Am Kai"
+},
+"LU-S-00164": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Marktviertel (Reetum)"
+]
+},
+"name": "Am Markt"
+},
+"LU-S-00165": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Speicherviertel"
+]
+},
+"name": "Am Wall"
+},
+"LU-S-00166": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Kaiviertel"
+]
+},
+"name": "An der Kaipforte"
+},
+"LU-S-00167": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Mühlenviertel"
+]
+},
+"name": "Große Burgstraße"
+},
+"LU-S-00168": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Nordhörn"
+]
+},
+"name": "Mühlenstraße"
 },
 "LU-T-00001": {
 "art": "termin",
