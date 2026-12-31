@@ -75,7 +75,7 @@ def bauen(S):
         for u in (-29.5, 31.0):
             steh(u, 5.2, STAB); w = [i * math.pi / 5 for i in range(11)]
             for a, b in zip(w, w[1:]): viereck("s_netz", o(u, 4.95, 1.3), o(u, 4.95, 1.3), *(o(u + .33 * math.cos(t), 4.78, 1.3 + .33 * math.sin(t)) for t in (a, b)))
-        for u in (-41, -39.8, 38.5, 39.6): steh(u, 5.3, STAB)
+        for u in (-41, -39.8, 41.2, 42.3): steh(u, 5.3, STAB)
         # Versuchstafel, Yard-Tafeln auf beiden Seiten; Kette nur gegenüber den Kommentatoren
         d = RAND + .35; b = DOWN["ball"]; st("s_orange", (b, d, 0), (b, d, 1.75), .04); k("s_schwarz", b - .2, b + .2, d - .06, d + .06, 1.75, 2.2); TAFELN.append((b, 1.975, s * (S.FZ + d), .38, .42, .07, "2", 1)); steh(b, d + .35, STAB)
         if s > 0:
