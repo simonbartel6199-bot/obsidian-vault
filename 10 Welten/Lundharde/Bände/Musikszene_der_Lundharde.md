@@ -89,7 +89,7 @@ Der Chor singt bei Ortsfesten und zum Saisonstart auf der Fähre.
 | **Träger** | eigener Verein seit drei Jahren, vorher ein loses Blasorchester |
 | **Größe** | rund 30 Mitglieder aus dem ganzen Kreis |
 | **Probe** | mittwochabends, abwechselnd in Reetum und in Nesborg |
-| **Auftritte** | im Sommer sonntagnachmittags am Musikpavillon im Kurpark, Nesborg |
+| **Auftritte** | im Sommer sonntagnachmittags am Musikpavillon im Kurpark, Nesborg, vor dem Kurkonzert um 16 Uhr |
 
 - **Heiko Fink (58), Leiter der Blaskapelle Lundharde** — war Feuerwehrmann, ist im Ruhestand und hat aus dem losen Orchester einen Verein gemacht.
 
