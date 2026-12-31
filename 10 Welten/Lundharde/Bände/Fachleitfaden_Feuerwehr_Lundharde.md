@@ -913,10 +913,11 @@ werden muss:
 | **Blitz** | „Blitz" / „BBB" | unterbricht andere Kommunikation, muss sofort entgegengenommen werden — nur bei unmittelbarer Lebensgefahr, Kapitalverbrechen, unmittelbar bevorstehender Katastrophe. Ein normaler Notruf entspricht automatisch einer Blitz-Nachricht |
 
 > [!info] In der Lundharde
-> - **Funkkennungen:** 1 Reetum, 2 Nesborg, 3 Frederikskoog, 4 Langby, 5 Sandhörn, 6 Bakendorp, 7 Holtum, 8 Osterlund, 0 Fahrzeuge des Kreises. Danach kommen die Kennzahl des Fahrzeugs und die laufende Nummer: 1/46-1 ist das HLF 20 in Reetum. Alle Rufnamen: [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]], Kapitel 2.
+> - **Funkkennungen:** 1 Reetum, 2 Nesborg, 3 Frederikskoog, 4 Langby, 5 Sandhörn, 6 Bakendorp, 7 Holtum, 8 Osterlund, 0 Fahrzeuge des Kreises. Danach kommen die Kennzahl des Fahrzeugs und die laufende Nummer: 1/46-1 ist das HLF 20 in Reetum. Alle Kennungen: [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]], Kapitel 2.
+> - **Rufnamen:** Florian, der Ort der Wehr und die Kennung des Fahrzeugs, etwa **Florian Reetum 1/46-1** oder **Florian Holtum 7/24-1**. Fahrzeuge des Kreises heißen **Florian Lundharde**, der Wagen von Detlev Sierk also Florian Lundharde 0/11-1. Gesprochen wird „eins sechsundvierzig eins“. „Florian Reetum 1“ ohne Fahrzeug meint die Wache.
 > - **Leitstelle:** Die Integrierte Leitstelle in der Feuerwache am Wall in Reetum heißt am Funk **Leitstelle**. Dort sitzen rund um die Uhr zwei bis drei Disponenten, zuständig für Feuerwehr und Rettungsdienst des ganzen Kreises.
 > - **Netz:** Die Fahrzeuge funken digital. Das Löschboot in Reetum hat zusätzlich analogen Seefunk.
-> - **Beispiel:** „Florian Reetum 1 von Leitstelle — kommen." — „Hier Florian Reetum 1." — „Neuer Einsatzauftrag: Brand in der Musikschule, Krämerstraße 8." — „Verstanden, wir fahren zur Krämerstraße 8 — kommen." — „Ende."
+> - **Beispiel:** „Florian Reetum 1/46-1 von Leitstelle — kommen." — „Hier Florian Reetum 1/46-1." — „Neuer Einsatzauftrag: Brand in der Musikschule, Krämerstraße 8." — „Verstanden, wir fahren zur Krämerstraße 8 — kommen." — „Ende."
 
 ---
 
