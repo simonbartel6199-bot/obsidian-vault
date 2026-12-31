@@ -16,4 +16,4 @@ dokumentart: arbeit
 
 ## Namensregister
 
-- 121 Abweichungen (Register / Personen mit Alter in den Bänden). Wer im Kanon ohne Alter steht, fehlt in der zweiten Zahl. Einzeln: `python3 namen.py zaehler`
+- 0 Abweichungen (Register / Personen mit Alter in den Bänden). Wer im Kanon ohne Alter steht, fehlt in der zweiten Zahl. Einzeln: `python3 namen.py zaehler`

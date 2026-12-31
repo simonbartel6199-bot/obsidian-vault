@@ -6,6 +6,300 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `9bab9dc2` Merge pull request #107 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Fahrzeuge, Teams und Feste** (288)
+
+> [!note]- Alle Änderungen
+> - **entfallen:** Absegeln des Segelclubs (termin)
+> - **neu:** Absegeln des Segelclubs (termin) – Ort Yachthafen; Regel 3. Samstag im Oktober
+> - **entfallen:** Absegeln des Yachtclubs (termin)
+> - **neu:** Absegeln des Yachtclubs (termin) – Ort Yachthafen; Regel 3. Samstag im Oktober
+> - **entfallen:** Absolventenfeier (termin)
+> - **neu:** Absolventenfeier (termin) – Ort Hochschule, großer Hörsaal im Speicher; Regel Letzter Freitag im Juli
+> - **neu:** Adventsfeuer am Kai (fest)
+> - **neu:** Adventsfeuer am Kai (termin) – Ort Kai; Regel Vor Weihnachten
+> - **entfallen:** Adventskonzert der Marienkantorei (termin)
+> - **neu:** Adventskonzert der Marienkantorei (termin) – Ort Marienkirche; Regel 2. Advent
+> - **entfallen:** Adventskonzert des Domchors (termin)
+> - **neu:** Adventskonzert des Domchors (termin) – Ort Dom St. Petri; Regel 2. Advent
+> - Adventsmarkt: Ort Lange Straße, mit den Kopflinden geschmückt — der Weihnachtsmarkt des Dorfes. → Lange Straße
+> - **neu:** Adventssingen an der Linde (fest)
+> - **neu:** Adventssingen an der Linde (termin) – Ort Dorfplatz; Regel Vor Weihnachten
+> - **entfallen:** Ansegeln des Segelclubs (termin)
+> - **neu:** Ansegeln des Segelclubs (termin) – Ort Yachthafen; Regel 3. Samstag im April
+> - **entfallen:** Ansegeln des Yachtclubs (termin)
+> - **neu:** Ansegeln des Yachtclubs (termin) – Ort Yachthafen; Regel Letztes Märzwochenende
+> - Ausfahrten der Hochschulschiffe: Ort Wissenschaftshafen; Studierende und Forschende → Wissenschaftshafen; Regel unregelmäßig, März bis November → März bis November, unregelmäßig
+> - **neu:** Ausstellungseröffnung des Kunstvereins (termin) – Ort Vereinsgalerie im Speicherviertel; Regel 1. Freitag im Monat
+> - **entfallen:** Beginn der Kursaison (termin)
+> - **neu:** Beginn der Kursaison (termin) – Ort Kurhaus, Thermalbad und Brunnenhaus; Regel 1. April
+> - **entfallen:** Beginn des Sommersemesters (termin)
+> - **neu:** Beginn des Sommersemesters (termin) – Ort Hochschule für Ozeanografie; Regel 1. Montag im April
+> - **entfallen:** Beginn des Wintersemesters (termin)
+> - **neu:** Beginn des Wintersemesters (termin) – Ort Hochschule für Ozeanografie; Regel 1. Montag im Oktober
+> - Beleuchtete Häuser im Dorfteil: Ort fast alle Häuser weihnachtlich geschmückt, kein Kalenderprinzip wie auf der Domhalbinsel drüben, einfach ein durchgehend beleuchtetes Viertel. → Dorfteil
+> - **entfallen:** Boßelturnier der Vereine (termin)
+> - **neu:** Boßelturnier der Vereine (termin) – Ort Wallgrünzug; Regel Letzter Samstag im Februar
+> - **entfallen:** Brandschutzerziehung (termin)
+> - **neu:** Brandschutzerziehung (termin) – Ort alle Grundschulen; Regel Ganzer Monat
+> - Buchclub: Ort wechselnde Wohnzimmer; ohne Rechtsform → wechselnde Wohnzimmer; Regel jeden zweiten Donnerstag → Jeden zweiten Donnerstag
+> - Bürgersprechstunde der Bürgermeisterin: Ort Rathaus; Hanne Wittrock, ohne Anmeldung → Rathaus; Regel erster Dienstag im Monat, 16 bis 18 Uhr → Erster Dienstag im Monat, 16 bis 18 Uhr
+> - Bürgersprechstunde des Bürgermeisters: Ort Rathaus; Moritz Bernstein, ohne Anmeldung → Rathaus; Regel erster Donnerstag im Monat, 16 bis 18 Uhr → Erster Donnerstag im Monat, 16 bis 18 Uhr
+> - **entfallen:** Christmette (termin)
+> - **neu:** Christmette (termin) – Ort Dom St. Petri, 22 Uhr; Regel Heiligabend
+> - Domführungen: Ort Dom und Kreuzgang; Silvia Kraaz erzählt jede Führung anders → Dom und Kreuzgang; Regel sechsmal die Woche — dreimal deutsch, zweimal dänisch, einmal englisch → Sechsmal die Woche
+> - **entfallen:** Domkonzert (termin)
+> - **neu:** Domkonzert (termin) – Ort Dom St. Petri; Regel Beweglich, Pfingstsonntag
+> - Dorffest: Ort Anger; Shantychor und Feuerwehr sind dabei. → Anger
+> - Dorffest: Ort Hafen, alle drei Vereine gemeinsam. → Hafen
+> - Dorffest: Ort auf Wilke Emckes Hof, wo das LHF steht und mehrere Wehrmitglieder wohnen — kein Dorfzentrum, also kein anderer Ort. → Wilke Emckes Hof, neben dem Löschfahrzeug
+> - **neu:** Dorffest (termin) – Ort Dorfplatz, an der Linde; Regel Einmal im Jahr
+> - **neu:** Dorffest (Osterlund) (fest)
+> - **entfallen:** Ende der Kursaison (termin)
+> - **neu:** Ende der Kursaison (termin) – Ort Kurhaus; Regel Letzter Sonntag im Oktober
+> - **entfallen:** Erntedank (termin)
+> - **neu:** Erntedank (termin) – Ort alle vier Kirchen; Regel Beweglich, Erntedanksonntag
+> - **entfallen:** Erntedank und Mahlfest (termin)
+> - **neu:** Erntedank und Mahlfest (termin) – Ort Marienkirche und Jürgensmühle; Regel Beweglich, Erntedanksonntag
+> - **entfallen:** Erntefest (fest)
+> - Erntefest: Ort Lange Straße. → Lange Straße
+> - **neu:** Erntefest (termin) – Ort Dorfplatz; Regel Spätsommer
+> - **neu:** Erntefest (Langby) (fest)
+> - **neu:** Erntefest (Osterlund) (fest)
+> - **entfallen:** Erntefest der Kleingärtner (termin)
+> - **neu:** Erntefest der Kleingärtner (termin) – Ort Kleingartenanlage Am Wall; Regel Letzter Sonntag im August
+> - **neu:** Erntemahl der Mennoniten (fest)
+> - **neu:** Erntemahl der Mennoniten (termin) – Ort Mennonitische Gemeinde; Regel Herbst
+> - **entfallen:** Erste Fahrt des Eisenbahnvereins (termin)
+> - **neu:** Erste Fahrt des Eisenbahnvereins (termin) – Ort Bahnhof; Regel Beweglich, Ostersonntag
+> - **entfallen:** erstes Kurkonzert der Saison (termin)
+> - **neu:** erstes Kurkonzert der Saison (termin) – Ort Kurhausterrasse; Regel 1. Sonntag im Mai
+> - **entfallen:** Erstkommunion (termin)
+> - **neu:** Erstkommunion (termin) – Ort St. Marien, St. Laurentius und St. Katharinen; Regel Beweglich, Weißer Sonntag
+> - Fackelwanderung durchs Bergland: Ort beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (29 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.** → Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern, je 29 km
+> - Fackelwanderung durchs Bergland: Ort beide Wehren fahren zu einem Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern (29 km von jedem), und gehen von dort eine Fackelrunde. Der Punsch kommt aus zwei Thermoskannen, einer je Dorf. **Der einzige Termin im Jahr, an dem die beiden Gemeinden etwas gemeinsam machen, das nicht das Amt ist.** → Waldparkplatz im Großen Buchenwald, auf halbem Weg zwischen den Dörfern, je 29 km
+> - **neu:** Feuerwehrfest (termin) – Ort Gerätehaus; Regel Einmal im Jahr
+> - **neu:** Feuerwehrfest (Lundharde) (fest)
+> - **entfallen:** Feuerwehrfest und Tag der offenen Wache (termin)
+> - **neu:** Feuerwehrfest und Tag der offenen Wache (termin) – Ort Feuerwache und Hof; Regel 2. Wochenende im August
+> - **neu:** Fischerfest mit Umzug (fest)
+> - **neu:** Fischerfest mit Umzug (termin) – Ort Kaiviertel; Regel Einmal im Jahr
+> - Fischerskat: Ort Gasthaus am Kai; Kartenturnier unter den Fischern, informell, seit Generationen dieselbe Runde. → Gasthaus am Kai
+> - Fischmarkt: Ort Hafenstraße am Kai; direkt von den Booten → Hafenstraße am Kai; Regel täglich, solange die Boote draußen waren → Täglich, solange die Boote draußen waren
+> - Flohmarkt: Ort Markt und Bahnhofsvorplatz; privat, keine Händler → Markt und Bahnhofsvorplatz
+> - **neu:** Fronleichnamsprozession (fest)
+> - **neu:** Fronleichnamsprozession (termin) – Ort Dom St. Petri; Regel Fronleichnam
+> - **entfallen:** Frühjahrskonzert auf Schloßwerder (termin)
+> - **neu:** Frühjahrskonzert auf Schloßwerder (termin) – Ort Barockgarten; Regel 3. Sonntag im Mai
+> - **neu:** Führung durch die Feuerwache (termin) – Ort Feuerwache am Wall; Regel 1. Samstag im Monat
+> - **entfallen:** Gedenken an den Winter 1683/84 (termin)
+> - **neu:** Gedenken an den Winter 1683/84 (termin) – Ort Marienkirche; Regel Letzter Sonntag im Januar
+> - **neu:** Gemeindewochenende der Freikirche (fest)
+> - **neu:** Gemeindewochenende der Freikirche (termin) – Ort Freikirche; Regel Frühsommer
+> - **neu:** Grünkohlabend (fest)
+> - **neu:** Grünkohlabend (termin) – Ort Gerätehaus; Regel Im Januar
+> - **entfallen:** Hafenfest (termin)
+> - **neu:** Hafenfest (termin) – Ort Kai und Hafenstraße; Regel Letztes Augustwochenende
+> - **entfallen:** Hallensaison in der Arena (termin)
+> - **neu:** Hallensaison in der Arena (termin) – Ort Nesborg-Arena; Regel Ab Januar
+> - **entfallen:** Hauptamt-Ehrenamt-Übung (termin)
+> - **entfallen:** Hauptamt-Ehrenamt-Übung (termin)
+> - **neu:** Hauptamt-Ehrenamt-Übung (termin) – Ort Feuerwache und wechselndes Gelände; Regel 2. Wochenende im April, 2. Wochenende im Januar, 2. Wochenende im Juli, 2. Wochenende im Oktober
+> - **neu:** Hauptamt-Ehrenamt-Übung (termin) – Ort Feuerwache und wechselndes Gelände; Regel 2. Wochenende im April, 2. Wochenende im Januar, 2. Wochenende im Juli, 2. Wochenende im Oktober
+> - **entfallen:** Haushaltsberatung des Rates (termin)
+> - **entfallen:** Haushaltsberatung des Rates (termin)
+> - **neu:** Haushaltsberatung des Rates (termin) – Ort Rathaus; Regel 3. Dienstag im November
+> - **neu:** Haushaltsberatung des Rates (termin) – Ort Rathaus; Regel 3. Mittwoch im November
+> - Heimspiele des Nesborger HV: Ort Nesborg-Arena; 4.000 Plätze, zweite Liga → Nesborg-Arena; Regel samstags 19 Uhr, September bis Mai → Samstags 19 Uhr, September bis Mai
+> - **entfallen:** Herbstkonzert auf Schloßwerder (termin)
+> - **neu:** Herbstkonzert auf Schloßwerder (termin) – Ort Barockgarten, bei Regen Prunksaal; Regel 3. Sonntag im Oktober
+> - Hofverkauf Nordauwisch: Ort Verkaufsraum am Weg; Büffelmozzarella und Käse von Nico und Carolin Uken → Verkaufsraum am Weg; Regel donnerstags und samstags, nachmittags → Donnerstags und samstags, nachmittags
+> - **entfallen:** Höfefest (termin)
+> - Höfefest: Ort wechselnder Hof im Umland, rotierend mit den anderen Dörfern, *siehe Jahrbuch Reetum*. → wechselnder Hof im Umland
+> - **neu:** Höfefest (termin) – Ort wechselnder Hof im Umland; Regel Letztes Septemberwochenende
+> - **entfallen:** Immatrikulationsfeier (termin)
+> - **neu:** Immatrikulationsfeier (termin) – Ort Hochschule; Regel Letzter Freitag im September
+> - Jahreshauptversammlung der Feuerwehr: Ort Gerätehaus; Beförderungen, Bericht des Wehrführers. → Gerätehaus
+> - Jahreshauptversammlung der Feuerwehr: Ort Gerätehaus. → Gerätehaus
+> - Jahreshauptversammlung der Feuerwehr: Ort Gerätehaus. → Gerätehaus
+> - Jahreshauptversammlung der Feuerwehr: Ort Gerätehaus. → Gerätehaus
+> - Jahreshauptversammlung der Feuerwehr: Ort Gerätehaus. → Gerätehaus
+> - Jahreshauptversammlung der Feuerwehr: Ort Gerätehaus im Hallenhaus. → Gerätehaus im Hallenhaus
+> - **entfallen:** Jahreshauptversammlung der Freiwilligen Feuerwehr (termin)
+> - **entfallen:** Jahreshauptversammlung der Freiwilligen Feuerwehr (termin)
+> - **neu:** Jahreshauptversammlung der Freiwilligen Feuerwehr (termin) – Ort Feuerwache, Schulungsraum; Regel 2. Samstag im März
+> - **neu:** Jahreshauptversammlung der Freiwilligen Feuerwehr (termin) – Ort Schulungsraum der Wache; Regel 2. Samstag im Februar
+> - **entfallen:** Jahreshauptübung (termin)
+> - **entfallen:** Jahreshauptübung (termin)
+> - **neu:** Jahreshauptübung (termin) – Ort Feuerwache und wechselndes Szenario; Regel 4. Wochenende im Juni
+> - **neu:** Jahreshauptübung (termin) – Ort Feuerwache und wechselndes Szenario; Regel 4. Wochenende im Juni
+> - **entfallen:** Jahrmarkt (termin)
+> - **neu:** Jahrmarkt (termin) – Ort Markt und Bahnhofsvorplatz; Regel 1. Wochenende im September
+> - **entfallen:** Julefrokost (termin)
+> - **neu:** Julefrokost (termin) – Ort Dansk Forening Reetum; Regel Samstag vor Weihnachten
+> - **entfallen:** Karnevalsball im Kurhaus (termin)
+> - **neu:** Karnevalsball im Kurhaus (termin) – Ort Kurhaus; Regel Letzter Samstag im Februar
+> - Kinderfasching: Ort Gemeindehaus; kleiner, familiärer Umzug fürs Innendorf. → Gemeindehaus
+> - **entfallen:** Kirchweih (termin)
+> - **entfallen:** Kirchweih (termin)
+> - Kirchweih: Ort Schifferkirche und Lange Straße; das Dorffest, ausgerichtet vom Dorfverein. → Schifferkirche und Lange Straße
+> - **neu:** Kirchweih (termin) – Ort Marienkirche und Kirchplatz; Regel Beweglich, Pfingstwochenende
+> - **neu:** Kirchweih (termin) – Ort Domplatz, Halbinsel und Am Sande; Regel 1. Wochenende im September
+> - **entfallen:** Konfirmation (termin)
+> - **neu:** Konfirmation (termin) – Ort Gemeindesaal im Sülzviertel; Regel Beweglich, Sonntag nach Ostern
+> - **entfallen:** Konfirmationen (termin)
+> - **neu:** Konfirmationen (termin) – Ort Marienkirche und Nikolaikirche; Regel Beweglich, Sonntag nach Ostern
+> - Koningsdag: Ort Markt und Grachten; oranje Fähnchen, Flohmarkt für Kinder, der Hollandsche Kring richtet es aus. → Markt und Grachten
+> - **neu:** Konzert von Leuchtfeuer (fest)
+> - **neu:** Konzert von Leuchtfeuer (termin) – Ort Bürgerhaus am Markt; Regel Einmal im Jahr
+> - Kranz an der Schifferkirche: Ort eigene, kleinere Zeremonie neben der Reetumer Hauptfeier. → Schifferkirche
+> - **entfallen:** Kranzniederlegung (termin)
+> - **entfallen:** Kranzniederlegung (termin)
+> - **neu:** Kranzniederlegung (termin) – Ort Friedhof; Regel Volkstrauertag
+> - **neu:** Kranzniederlegung (termin) – Ort Friedhof an der Landstraße; Regel Volkstrauertag
+> - **neu:** Krippenspiel der Domsingschule (fest)
+> - **neu:** Krippenspiel der Domsingschule (termin) – Ort Dom St. Petri; Regel 24. Dezember, nachmittags
+> - Kunsthandwerkermarkt: wann Parallel → Adventswochenenden
+> - **entfallen:** Kunsthandwerkermarkt (termin)
+> - **neu:** Kunsthandwerkermarkt (termin) – Ort Bürgerhaus am Markt; Regel Adventswochenenden
+> - **entfallen:** Kunstmarkt der Lundharde (termin)
+> - **entfallen:** Kunstmarkt der Lundharde (termin)
+> - **neu:** Kunstmarkt der Lundharde (termin) – Ort Marktplatz; Regel 3. Sonntag im September
+> - **neu:** Kunstmarkt der Lundharde (termin) – Ort Marktplatz Reetum; Regel 3. Sonntag im September
+> - Kurkonzerte: Ort Terrasse des Kurhauses, bei Regen in der Wandelhalle; getragen vom Kurverein → Terrasse des Kurhauses, bei Regen Wandelhalle; Regel sonntags 16 Uhr, Mai bis September → Sonntags 16 Uhr, Mai bis September
+> - **entfallen:** Lebendiger Adventskalender (termin)
+> - **neu:** Lebendiger Adventskalender (termin) – Ort Domhalbinsel; Regel 1. bis 24. Dezember
+> - **entfallen:** Lundharde Live (termin)
+> - **entfallen:** Lundharde Live (termin)
+> - **neu:** Lundharde Live (termin) – Ort Nesborg-Arena; Regel 4. Samstag im Juli
+> - **neu:** Lundharde Live (termin) – Ort Nesborg-Arena; Regel 4. Samstag im Juli
+> - Mahltage der Jürgensmühle: Ort Mühlenviertel; Hilke Domeyer mahlt, Besucher dürfen zusehen → Mühlenviertel; Regel freitags und samstags → Freitags und samstags
+> - **neu:** Mariä Himmelfahrt (fest)
+> - **neu:** Mariä Himmelfahrt (termin) – Ort St. Marien; Regel 15. August
+> - **entfallen:** Martinsfest (termin)
+> - **neu:** Martinsfest (termin) – Ort Domplatz; Regel 11. November
+> - Museumsfahrten des Eisenbahnvereins: Ort Bahnhof nach Langby und zurück, drei Fahrten am Tag → Bahnhof; Regel sonntags von Ostern bis Ende Oktober → Sonntags von Ostern bis Ende Oktober
+> - **entfallen:** Museumstag (termin)
+> - **neu:** Museumstag (termin) – Ort Brand- und Feuerwehrmuseum am Sande; Regel 1. Samstag im Oktober
+> - **entfallen:** Nacht der Museen (termin)
+> - **neu:** Nacht der Museen (termin) – Ort alle Museen der Stadt; Regel 3. Samstag im Juli
+> - **entfallen:** Neujahrsempfang der Stadt (termin)
+> - **entfallen:** Neujahrsempfang der Stadt (termin)
+> - **neu:** Neujahrsempfang der Stadt (termin) – Ort Rathaus, Großer Saal; Regel 1. Sonntag im Januar
+> - **neu:** Neujahrsempfang der Stadt (termin) – Ort Rathaus; Regel 1. Sonntag im Januar
+> - **entfallen:** Nikolausfahrt (termin)
+> - **neu:** Nikolausfahrt (termin) – Ort Bahnhof; Regel Beweglich, Nikolaus
+> - **neu:** Nikolaustag (termin) – Ort Nikolaikirche; Regel 6. Dezember
+> - **neu:** Nikolaustag (Lundharde) (fest)
+> - **entfallen:** Offenes Schachturnier (termin)
+> - **neu:** Offenes Schachturnier (termin) – Ort Gemeindesaal im Sülzviertel; Regel 3. Wochenende im Juli
+> - **entfallen:** Osterfrühstück St. Gertrud (termin)
+> - **neu:** Osterfrühstück St. Gertrud (termin) – Ort Gemeindehaus St. Gertrud, Nordhörn; Regel Beweglich, Ostersonntag
+> - **neu:** Passionskonzert der Marienkantorei (fest)
+> - **neu:** Passionskonzert der Marienkantorei (termin) – Ort Marienkirche; Regel Passionszeit
+> - **neu:** Patronatsfest St. Petri (fest)
+> - **neu:** Patronatsfest St. Petri (termin) – Ort Dom St. Petri; Regel 29. Juni
+> - **neu:** Patrozinium St. Georg (fest)
+> - **neu:** Patrozinium St. Georg (termin) – Ort St. Jürgen; Regel 23. April
+> - **neu:** Patrozinium St. Gertrud (fest)
+> - **neu:** Patrozinium St. Gertrud (termin) – Ort St. Gertrud, Nordhörn; Regel 17. März
+> - **neu:** Patrozinium St. Katharinen (fest)
+> - **neu:** Patrozinium St. Katharinen (termin) – Ort St. Katharinen; Regel 25. November
+> - **neu:** Patrozinium St. Laurentius (fest)
+> - **neu:** Patrozinium St. Laurentius (termin) – Ort St. Laurentius; Regel 10. August
+> - Probe der Domsingschule: Ort Dom; achtzig Kinder und Jugendliche unter Christine Sengbusch → Dom; Regel dienstags und freitags → Dienstags und freitags
+> - Probe des Shantychors: Ort Gasthaus am Kai. → Gasthaus am Kai
+> - **entfallen:** Querfahrt (termin)
+> - **entfallen:** Querfahrt (termin)
+> - **neu:** Querfahrt (termin) – Ort Lundsee zwischen Reetum und Nesborg; Regel 3. Sonntag im August
+> - **neu:** Querfahrt (termin) – Ort Lundsee zwischen Nesborg und Reetum; Regel 3. Sonntag im August
+> - Ratssitzung: Ort Rathaus, Ratssaal; öffentlich → Rathaus, Ratssaal; Regel letzter Dienstag im Monat, außer Juli und August → Letzter Dienstag im Monat, außer Juli und August
+> - Ratssitzung: Ort Rathaus; 33 Mitglieder, öffentlich → Rathaus; Regel letzter Mittwoch im Monat, außer Juli und August → Letzter Mittwoch im Monat, außer Juli und August
+> - **neu:** Reformationstag (fest)
+> - **neu:** Reformationstag (termin) – Ort Marienkirche; Regel 31. Oktober
+> - **entfallen:** Regatta des Segelclubs (termin)
+> - **neu:** Regatta des Segelclubs (termin) – Ort Lundsee vor dem Yachthafen; Regel 2. Sonntag im Juni
+> - **entfallen:** Ruderregatta (termin)
+> - **neu:** Ruderregatta (termin) – Ort Kanal zwischen Lundburgbrücke und Herrenbrücke; Regel 3. Sonntag im Juni
+> - **entfallen:** Saisonende der Museumsfahrten (termin)
+> - **neu:** Saisonende der Museumsfahrten (termin) – Ort Bahnhof; Regel Letzter Sonntag im Oktober
+> - **entfallen:** Saisonende des Reetumer SV 1904 (termin)
+> - **neu:** Saisonende des Reetumer SV 1904 (termin) – Ort Wallstadion; Regel Letzter Sonntag im Mai
+> - **entfallen:** Saisonstart des Reetumer SV 1904 (termin)
+> - **neu:** Saisonstart des Reetumer SV 1904 (termin) – Ort Wallstadion; Regel 1. Samstag im August
+> - **entfallen:** Sankt-Hans-Abend (termin)
+> - **neu:** Sankt-Hans-Abend (termin) – Ort Strand unterhalb der Promenade; Regel 23. Juni
+> - **neu:** Schiffergedenktag (fest)
+> - **neu:** Schiffergedenktag (termin) – Ort Schifferkirche; Regel Frühsommer
+> - **neu:** Schülerausstellung des Kunstvereins (fest)
+> - **neu:** Schülerausstellung des Kunstvereins (termin) – Ort Foyer des Rathauses; Regel Einmal im Jahr
+> - **neu:** Segen für die Flotte (fest)
+> - **neu:** Segen für die Flotte (termin) – Ort am Kai; Regel Frühjahr
+> - Sinterklaas: Ort kommt mit dem Boot die Westergracht herunter bis zum Markt, der halbe Ort steht an den Brücken. → mit dem Boot die Westergracht herunter bis zum Markt
+> - Sommerfest auf der Langen Straße: Ort – → Lange Straße
+> - **entfallen:** Sommerfest der Freikirche (termin)
+> - **neu:** Sommerfest der Freikirche (termin) – Ort vor der Werkstatthalle im Sülzviertel; Regel 1. Samstag im August
+> - **entfallen:** Sommerfest des Kurvereins (termin)
+> - **neu:** Sommerfest des Kurvereins (termin) – Ort Kurpark zwischen Brunnenhaus und Kurhaus; Regel 2. Samstag im Juni
+> - Sonderzug-Übungen: Ort Reetum und Umgebung; 1. Samstag Gefahrstoffzug und Wasserrettungszug, 2. Samstag TH-Zug und Waldbrandzug — getrennt, damit kein AB oder Fahrzeug doppelt gebraucht wird. Für ergänzende Löschgruppen steht der ganze Kreis zur Verfügung → Reetum und Umgebung
+> - **entfallen:** Sonderzug-Übungen (termin)
+> - **neu:** Sonderzug-Übungen in Reetum (termin) – Ort Reetum und Umgebung; Regel 1. und 2. Samstag im Monat
+> - Sonntagswanderung: Ort Wanderverein, wechselnde Strecke., seltener, gleicher Verein. → wechselnde Strecke
+> - **entfallen:** Sportfest der Turnerschaft (termin)
+> - **neu:** Sportfest der Turnerschaft (termin) – Ort Wallstadion und Turnhalle; Regel 1. Wochenende im Juli
+> - **entfallen:** Sportfest des Nesborger FK 1911 (termin)
+> - **neu:** Sportfest des Nesborger FK 1911 (termin) – Ort Sportanlage an der Landstraße; Regel 1. Wochenende im Juli
+> - **entfallen:** Stadtrechtstag (termin)
+> - **neu:** Stadtrechtstag (termin) – Ort Markt und Rathaus; Regel Letztes Aprilwochenende
+> - **neu:** Strandgottesdienst (fest)
+> - **neu:** Strandgottesdienst (termin) – Ort Anger; Regel Sommer
+> - **neu:** Strandsäuberung (fest)
+> - **neu:** Strandsäuberung (termin) – Ort Strand; Regel Frühjahr
+> - Straußsitzungen: Ort Straußbude; Vorbereitung der Kirchweih unter Straußvater Jasper Fink → Straußbude; Regel wöchentlich ab Juni, freitags → Wöchentlich ab Juni, freitags
+> - Sturmflutgedenken: wann Beweglich → Beweglich, am Jahrestag der letzten schweren Flut
+> - **entfallen:** Sturmflutgedenken (termin)
+> - **neu:** Sturmflutgedenken (termin) – Ort Am Deich vor dem Bardautor; Regel Beweglich, am Jahrestag der letzten schweren Flut
+> - Sturmflutsaison: Ort keine Veranstaltung, sondern ein Zustand — die Wehr fährt in dieser Zeit die meisten Einsätze → Küste und Seeufer
+> - **entfallen:** Tag der dampfenden Loks (termin)
+> - **neu:** Tag der dampfenden Loks (termin) – Ort Bahnhof und Lokschuppen; Regel 3. Samstag im September
+> - **entfallen:** Tag der Forschung (termin)
+> - **neu:** Tag der Forschung (termin) – Ort Hochschule für Ozeanografie und Wissenschaftshafen; Regel 2. Samstag im November
+> - Tag der Seenotretter: Ort Inselhafen, DGzRS-Station; bundesweiter Aktionstag, Vorführungen, Besichtigung des Kreuzers, Förderverein sammelt. → Inselhafen, DGzRS-Station
+> - **entfallen:** Tag des offenen Denkmals (termin)
+> - **entfallen:** Tag des offenen Denkmals (termin)
+> - **neu:** Tag des offenen Denkmals (termin) – Ort Mauerturm, Stadtmauer und Kreissparkasse in der Krämerstraße; Regel 2. Sonntag im September
+> - **neu:** Tag des offenen Denkmals (termin) – Ort Domhalbinsel; Regel 2. Sonntag im September
+> - Trinkkur: Ort Brunnenhaus im Kurpark; Ilse Grabowski schenkt aus, zwanzig Leute nehmen es noch in Anspruch → Brunnenhaus im Kurpark; Regel täglich 7 bis 10 Uhr → Täglich 7 bis 10 Uhr
+> - **neu:** Turmblasen an Heiligabend (fest)
+> - **neu:** Turmblasen an Heiligabend (termin) – Ort Kirche; Regel 24. Dezember
+> - **neu:** Vereinsabend des Hollandschen Krings (fest)
+> - **neu:** Vereinsabend des Hollandschen Krings (termin) – Ort Alte Waage; Regel Einmal im Monat
+> - **neu:** Vogelzählungen (fest)
+> - **neu:** Vogelzählungen (termin) – Ort Salzwiesen und Bakenplate; Regel Frühjahr und Herbst
+> - Wandelweg: Ort Kurpark; immer in derselben Richtung — wer gegen den Strom läuft, fällt auf → Kurpark; Regel zweimal täglich, morgens und vor dem Abendessen → Täglich, morgens und vor dem Abendessen
+> - **entfallen:** Weihnachtsbaumstand der Tannenkoppel (termin)
+> - **neu:** Weihnachtsbaumstand der Tannenkoppel (termin) – Ort eigener Stand in der Stadt, nicht auf dem Weihnachtsmarkt; Regel Ganzer Advent
+> - **entfallen:** Weihnachtsbaumverkauf der Tannenkoppel (termin)
+> - **neu:** Weihnachtsbaumverkauf der Tannenkoppel (termin) – Ort eigener Stand in der Stadt, nicht auf dem Weihnachtsmarkt; Regel Ganzer Advent
+> - **entfallen:** Weihnachtsmarkt (termin)
+> - **entfallen:** Weihnachtsmarkt (termin)
+> - **neu:** Weihnachtsmarkt (termin) – Ort Markt, rings um den Reetbrunnen; Regel 1. Advent bis 26. Dezember
+> - **neu:** Weihnachtsmarkt (termin) – Ort Domplatz; Regel 1. Advent bis 26. Dezember
+> - Weihnachtsmarkt am Hafen: Ort kleiner als in den Städten, aber ein ganzes Wochenende statt nur eines Nachmittags. → Hafen
+> - **entfallen:** Weihnachtsschmuck auf Schloßwerder (termin)
+> - **neu:** Weihnachtsschmuck auf Schloßwerder (termin) – Ort von der Uferpromenade aus zu sehen; Regel Ganzer Advent
+> - Wintergrillen des Wandervereins: Ort Gerätehaus; ersetzt den Weihnachtsmarkt, den die Streusiedlung nicht hergibt. → Gerätehaus
+> - Wochenmarkt: Ort Markt; Höfe aus dem Umland, Gärtnereien, Imker → Markt; Regel mittwochs und samstags, 7 bis 13 Uhr → Mittwochs und samstags, 7 bis 13 Uhr
+> - Wochenmarkt: Ort Markt; Höfe aus dem Umland, Fisch vom See. Renate Timmermann steht seit dreiundzwanzig Jahren an derselben Stelle → Markt; Regel montags und donnerstags, 7 bis 13 Uhr → Montags und donnerstags, 7 bis 13 Uhr
+> - **entfallen:** Übung mit den Fachgruppen des THW (termin)
+> - **entfallen:** Übung mit den Fachgruppen des THW (termin)
+> - **neu:** Übung mit den Fachgruppen des THW (termin) – Ort Feuerwache und Übungsgelände; Regel 2. Wochenende im Mai
+> - **neu:** Übung mit den Fachgruppen des THW (termin) – Ort Feuerwache und Übungsgelände; Regel 2. Wochenende im Mai
+> - Übungsdienste der drei Löschzüge: Ort Feuerwache an der Herrenstraße; Zug 1 montags, Zug 2 mittwochs, Zug 3 freitags → Feuerwache an der Herrenstraße; Regel jeder Zug wöchentlich → Jeder Zug wöchentlich
+> - Übungsdienste der vier Löschzüge: Ort Feuerwache; Zug 1 montags, Zug 2 dienstags, Zug 3 mittwochs, Zug 4 donnerstags → Feuerwache; Regel jeder Zug wöchentlich → Jeder Zug wöchentlich
+> - Übungsdienste des THW Kreisverbands: Regel mittwochs, alle zwei Wochen in den ungeraden Kalenderwochen ab 19:30 Uhr; 2. Samstag im Monat ab 9 Uhr die Großübung → Mittwochs, alle zwei Wochen in den ungeraden Kalenderwochen ab 19:30 Uhr
+
 ## 2026-12-31 · `969eb078` Merge pull request #105 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (2)

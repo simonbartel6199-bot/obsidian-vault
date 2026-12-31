@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**19 Entwürfe, 57 offene Punkte in 27 Dateien.**
+**17 Entwürfe, 62 offene Punkte in 28 Dateien.**
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Lundharde.md (11)
 
@@ -82,6 +82,14 @@ dokumentart: arbeit
 | Prüfung gegen die Tore | 134 | offen | *(offen)*: Torhöhen beider Wachen, Tore und Stellplätze der Gerätehäuser in den Dörfern. |
 | 4 · Abrollbehälter | 946 | offen | *(offen)*: Beladung der vier Behälter Rüst, Schlauch, Boot und Waldbrand in Frederikskoog. |
 
+## Bände/Kreisterminkalender_der_Lundharde.md (3)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 2 · Langby | 42 | offen | **Beweglich, am Tag des Sturmflutgedenkens — Kranz an der Schifferkirche** · Schifferkirche · Dorfverein Langby · *fest* · eine eigene kleine Feier neben der Re |
+| 3 · Sandhörn | 76 | offen | **Einmal im Jahr — Feuerwehrfest** · Gerätehaus · Feuerwehrverein Sandhörn · *lose* · der Termin ist *(offen)* |
+| 6 · Osterlund | 118 | offen | **Einmal im Jahr — Dorffest** · Dorfplatz, an der Linde · *lose* · der Termin ist *(offen)* |
+
 ## Erzählgrundlagen/Persoenliche_Terminkalender_Lundharde.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -112,12 +120,12 @@ dokumentart: arbeit
 | Wasserrettung | 100 | offen | *(offen)*: Länge, Breite und Höhe der RTW WAS 500, der KTW, der NKTW, des ITW und der GW-W · Beladung des ITW, des elektrischen KTW und der beiden First Respond |
 | Prüfung gegen die Stellplätze | 108 | offen | *(offen)*: Maße der Fahrzeughalle in Reetum, Torhöhe in Nesborg, Stellplätze der Fahrzeuge in Frederikskoog, Langby und Sandhörn. |
 
-## Bände/Rahmenfestlegung_Lundharde.md (2)
+## Bände/Jahrbuch_Reetum.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| Rahmenfestlegung Lundharde *(Entwurf)* | 5 | Entwurf | # Rahmenfestlegung Lundharde *(Entwurf)* |
-| Rahmenfestlegung Lundharde *(Entwurf)* | 14 | offen | / **Hauptfiguren** / *(offen)*; Entwürfe unter `Hauptfiguren/` / |
+| Februar | 72 | offen | **Beweglich, am Jahrestag der letzten schweren Flut — Sturmflutgedenken** · Am Deich vor dem Bardautor · *fest* · Kranzniederlegung mit einer Abordnung der Wehr |
+| Ohne festen Monat | 210 | offen | **Einmal im Jahr — Fischerfest mit Umzug** · Kaiviertel · Fischereiverein Reetum · *lose* · der Termin ist *(offen)* |
 
 ## Erzählgrundlagen/Tagesblatt_Lundharde.md (2)
 
@@ -139,12 +147,6 @@ dokumentart: arbeit
 |---|---|---|---|
 | Wochenraster Lundharde *(Entwurf)* | 5 | Entwurf | # Wochenraster Lundharde *(Entwurf)* |
 | Wochenraster Lundharde *(Entwurf)* | 9 | offen | *(offen)* |
-
-## Bände/Ausnahmenregister_Lundharde.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Ausnahmenregister Lundharde *(Entwurf)* | 5 | Entwurf | # Ausnahmenregister Lundharde *(Entwurf)* |
 
 ## Bände/Fuhrparkdokument_Katastrophenschutz.md (1)
 
@@ -181,6 +183,12 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | 11 · Kultur und Traditionen | 321 | offen | *(offen)* |
+
+## Bände/Rahmenfestlegung_Lundharde.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Rahmenfestlegung Lundharde | 17 | offen | / **Hauptfiguren** / *(offen)*; Entwürfe unter `Hauptfiguren/` / |
 
 ## Erzählgrundlagen/Chronik_Lundharde.md (1)
 
