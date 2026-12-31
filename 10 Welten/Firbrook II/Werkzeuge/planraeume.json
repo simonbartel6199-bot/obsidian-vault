@@ -2,6 +2,66 @@
  "raeume": [
   {
    "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Flur",
+   "flaeche": 7.2,
+   "wohnflaeche": 7.2,
+   "haus": "Ghislainestraße_23",
+   "band": "Wohnungsbuch_Ghislainestraße_23",
+   "plan": "Ghislainestraße_23_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Küche",
+   "flaeche": 11.2,
+   "wohnflaeche": 11.2,
+   "haus": "Ghislainestraße_23",
+   "band": "Wohnungsbuch_Ghislainestraße_23",
+   "plan": "Ghislainestraße_23_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Éliannes Zimmer",
+   "flaeche": 22.7,
+   "wohnflaeche": 20.1,
+   "haus": "Ghislainestraße_23",
+   "band": "Wohnungsbuch_Ghislainestraße_23",
+   "plan": "Ghislainestraße_23_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Mathys' Zimmer",
+   "flaeche": 10.3,
+   "wohnflaeche": 9.0,
+   "haus": "Ghislainestraße_23",
+   "band": "Wohnungsbuch_Ghislainestraße_23",
+   "plan": "Ghislainestraße_23_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Wohnzimmer",
+   "flaeche": 10.3,
+   "wohnflaeche": 8.9,
+   "haus": "Ghislainestraße_23",
+   "band": "Wohnungsbuch_Ghislainestraße_23",
+   "plan": "Ghislainestraße_23_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Bad",
+   "flaeche": 6.9,
+   "wohnflaeche": 5.9,
+   "haus": "Ghislainestraße_23",
+   "band": "Wohnungsbuch_Ghislainestraße_23",
+   "plan": "Ghislainestraße_23_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
    "geschoss": "Erdgeschoss",
    "raum": "Stube",
    "flaeche": 19.9,
