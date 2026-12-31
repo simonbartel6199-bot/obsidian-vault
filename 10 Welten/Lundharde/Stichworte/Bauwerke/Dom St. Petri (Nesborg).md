@@ -29,7 +29,7 @@ Baujahr: ab 1170, Ausbau bis ins 16. Jahrhundert · Stil: Gotik mit Renaissance-
 - Die Nebenräume: Glockenstube
 
 ## Verbunden mit
-- [[Domhalbinsel]] · [[Christmette]] · [[Domkonzert]] · [[Der Schatz der Lundburg]] · [[Domchor Nesborg]]
+- [[Domhalbinsel]] · [[Adventskonzert des Domchors]] · [[Christmette]] · [[Domkonzert]] · [[Fronleichnamsprozession]] · [[Krippenspiel der Domsingschule]] · [[Patronatsfest St. Petri]] · [[Der Schatz der Lundburg]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-01 · Dom St. Petri · G]]

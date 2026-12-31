@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. Montag im Oktober
 
 ## Stichworte
-- Hochschule für Ozeanografie
+- Hochschule für Ozeanografie · Hochschule · formelbasiert
 
 ## Verbunden mit
 - [[Reetum]] · [[Hochschule für Ozeanografie (Reetum)]]

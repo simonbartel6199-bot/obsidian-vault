@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. Samstag im Oktober
 
 ## Stichworte
-- Brand- und Feuerwehrmuseum am Sande; alle historischen Fahrzeuge stehen auf dem Platz, die Handdruckspritze wird vorgeführt
+- Brand- und Feuerwehrmuseum am Sande · Museumsverein und Feuerwehr Nesborg · formelbasiert · alle historischen Fahrzeuge stehen auf dem Platz, die Handdruckspritze wird vorgeführt
 
 ## Verbunden mit
-- [[Nesborg]] · [[Brand- und Feuerwehrmuseum (Nesborg)]] · [[Museumsverein Nesborg]]
+- [[Nesborg]] · [[Brand- und Feuerwehrmuseum (Nesborg)]] · [[Feuerwehr Nesborg]] · [[Museumsverein Nesborg]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#Oktober]]

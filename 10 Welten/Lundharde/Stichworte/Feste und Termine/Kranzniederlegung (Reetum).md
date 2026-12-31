@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Volkstrauertag
 
 ## Stichworte
-- Friedhof; Stadt, Wehr und Vereine
+- Friedhof · Stadt, Wehr und Vereine · beweglich
 
 ## Verbunden mit
 - [[Reetum]]

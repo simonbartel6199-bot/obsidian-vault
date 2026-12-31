@@ -21,7 +21,7 @@ Der Verein markiert die Wege im Wald selbst
 - In einer Streusiedlung trifft man sich nicht zufällig, also verabredet man sich zum Wandern
 
 ## Verbunden mit
-- [[Holtum]] · [[Norbert Wehde]] · [[Sonntagswanderung]]
+- [[Holtum]] · [[Norbert Wehde]] · [[Sonntagswanderung]] · [[Wintergrillen des Wandervereins]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Wanderverein Holtum]]

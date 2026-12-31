@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. Advent bis 26. Dezember
 
 ## Stichworte
-- Domplatz; Buden unter den Linden, der Dom als Kulisse
+- Domplatz · beweglich · Buden unter den Linden, auch über die Feiertage
 
 ## Verbunden mit
 - [[Nesborg]]

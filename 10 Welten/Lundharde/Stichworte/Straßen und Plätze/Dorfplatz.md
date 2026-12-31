@@ -17,7 +17,7 @@ Dorfplatz — der Ring, einzige Adresse im Ort
 ## Stichworte
 
 ## Verbunden mit
-- [[Osterlund]] · [[Die vierzehn Hallenhäuser (Lundharde)]]
+- [[Osterlund]] · [[Die vierzehn Hallenhäuser (Lundharde)]] · [[Adventssingen an der Linde]] · [[Dorffest (Osterlund)]] · [[Erntefest (Osterlund)]]
 
 ## Fundstellen
 - [[Dorfbuch_Osterlund#Die Straßen]]

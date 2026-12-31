@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 3. Samstag im Oktober
 
 ## Stichworte
-- Yachthafen
+- Yachthafen · Yachtclub Nesborg · formelbasiert
 
 ## Verbunden mit
-- [[Nesborg]]
+- [[Nesborg]] · [[Yachtclub Nesborg]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#Oktober]]

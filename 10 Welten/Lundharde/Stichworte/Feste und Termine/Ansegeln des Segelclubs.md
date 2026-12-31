@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 3. Samstag im April
 
 ## Stichworte
-- Yachthafen; die Boote kommen ins Wasser, danach Grillen am Steg
+- Yachthafen · Segelclub Reetum · formelbasiert · die Boote kommen ins Wasser, danach Grillen am Steg
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Reetum]] · [[Segelclub Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#April]]

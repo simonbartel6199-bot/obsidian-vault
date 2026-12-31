@@ -21,7 +21,7 @@ Der Verein vertritt gegenüber Stadt und Kreis die letzten Berufsfischer, die no
 - Er richtet jedes Jahr den Umzug zum Fischerfest aus
 
 ## Verbunden mit
-- [[Reetum]] · [[Falk Bahr]] · [[Kaiviertel]]
+- [[Reetum]] · [[Falk Bahr]] · [[Kaiviertel]] · [[Fischerfest mit Umzug]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Fischereiverein Reetum]]

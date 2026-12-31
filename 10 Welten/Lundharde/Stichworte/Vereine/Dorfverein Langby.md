@@ -24,7 +24,7 @@ Der Verein trägt das ganze Jahr: Kirchweih, Erntefest, Sommerfest und Adventsma
 - Eine Schlafstadt ist das Dorf nicht
 
 ## Verbunden mit
-- [[Langby]] · [[Barbara Hollmann]] · [[Erntefest]] · [[Adventsmarkt]] · [[Kranz an der Schifferkirche]] · [[Lange Straße]] · [[Reetum]]
+- [[Langby]] · [[Barbara Hollmann]] · [[Adventsmarkt]] · [[Kranz an der Schifferkirche]] · [[Lange Straße]] · [[Reetum]] · [[Erntefest (Langby)]] · [[Kirchweih (Langby)]] · [[Sommerfest auf der Langen Straße]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Dorfverein Langby]]

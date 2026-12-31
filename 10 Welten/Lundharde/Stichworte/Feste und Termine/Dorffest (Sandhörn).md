@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letztes Juliwochenende
 
 ## Stichworte
-- Anger; Shantychor und Feuerwehr sind dabei
+- Anger · Ortsverein Sandhörn · formelbasiert · mit Shantychor und Feuerwehr
 
 ## Verbunden mit
-- [[Sandhörn]]
+- [[Sandhörn]] · [[Ortsverein Sandhörn]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#03 · Sandhörn]]
+- [[Kreisterminkalender_der_Lundharde#3 · Sandhörn]]

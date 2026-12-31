@@ -20,7 +20,7 @@ Mitglieder: rund 25 Sänger
 - Wolfgang Todsen (64), Vorsitzender des Shantychors Sandhörn
 
 ## Verbunden mit
-- [[Sandhörn]] · [[Wolfgang Todsen]]
+- [[Sandhörn]] · [[Wolfgang Todsen]] · [[Probe des Shantychors]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Shantychor Sandhörn]]

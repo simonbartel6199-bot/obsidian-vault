@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. Wochenende im August
 
 ## Stichworte
-- Schifferkirche und Lange Straße; das Dorffest, ausgerichtet vom Dorfverein
+- Schifferkirche und Lange Straße · Dorfverein Langby · formelbasiert · das Dorffest
 
 ## Verbunden mit
-- [[Langby]] · [[Lange Straße]]
+- [[Langby]] · [[Lange Straße]] · [[Dorfverein Langby]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#02 · Langby]]
+- [[Kreisterminkalender_der_Lundharde#2 · Langby]]

@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 3. Samstag im Juli
 
 ## Stichworte
-- alle Museen der Stadt bis Mitternacht geöffnet; der Denkmalschutzverein öffnet den Turm, der sonst zu ist
+- alle Museen der Stadt · die Museen, Denkmalschutzverein · formelbasiert · bis Mitternacht, auch der Mauerturm ist offen
 
 ## Verbunden mit
 - [[Reetum]] · [[Bente Salm]]

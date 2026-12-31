@@ -20,7 +20,7 @@ Er richtet im August das Feuerwehrfest aus und unterstützt die Jugendfeuerwehr
 - Gesa Löschke (39), Vorsitzende des Feuerwehrvereins Reetum
 
 ## Verbunden mit
-- [[Reetum]] · [[Gesa Löschke]] · [[Feuerwache am Wall (Reetum)]]
+- [[Reetum]] · [[Gesa Löschke]] · [[Feuerwache am Wall (Reetum)]] · [[Feuerwehrfest und Tag der offenen Wache]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Feuerwehrverein Reetum]]

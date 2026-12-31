@@ -17,7 +17,7 @@ Dorfstraße — am Hang, mit Feuerwache, Schule, Kirche und Anger
 ## Stichworte
 
 ## Verbunden mit
-- [[Sandhörn]] · [[Bahnhof Sandhörn]] · [[Feuerwache Sandhörn]] · [[Sundschule Sandhörn]] · [[Hangweg]] · [[Feuerwehrverein Sandhörn]]
+- [[Sandhörn]] · [[Bahnhof Sandhörn]] · [[Feuerwache Sandhörn]] · [[Sundschule Sandhörn]] · [[Hangweg]]
 
 ## Fundstellen
 - [[Dorfbuch_Sandhoern#Die Straßen]]

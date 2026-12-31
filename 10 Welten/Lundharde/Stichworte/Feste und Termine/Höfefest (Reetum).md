@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letztes Septemberwochenende
 
 ## Stichworte
-- wechselnder Hof im Umland; die Höfe des Kreises richten es reihum aus, mit Hofführung, Verkauf und Verpflegung
+- wechselnder Hof im Umland · die Höfe reihum · formelbasiert · Hofführung, Verkauf und Verpflegung
 
 ## Verbunden mit
 - [[Reetum]]

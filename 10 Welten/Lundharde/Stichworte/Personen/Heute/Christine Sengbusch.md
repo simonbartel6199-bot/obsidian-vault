@@ -28,7 +28,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - leitet den Domchor
 
 ## Verbunden mit
-- [[Nesborg]] · [[Bistum Nesborg]] · [[Domchor Nesborg]]
+- [[Nesborg]] · [[Bistum Nesborg]] · [[Domkonzert]]
 
 ## Fundstellen
 - [[Dom_St_Petri#Wer hier arbeitet]]

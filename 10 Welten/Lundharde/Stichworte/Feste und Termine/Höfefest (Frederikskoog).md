@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letztes Septemberwochenende, wenn an der Reihe
 
 ## Stichworte
-- wechselnder Hof im Umland, rotierend mit den anderen Dörfern, siehe Jahrbuch Reetum
+- wechselnder Hof im Umland · die Höfe reihum · formelbasiert · [[Jahrbuch_Reetum|Jahrbuch Reetum]]
 
 ## Verbunden mit
-- [[Frederikskoog]] · [[Reetum]]
+- [[Frederikskoog]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#01 · Frederikskoog]]
+- [[Kreisterminkalender_der_Lundharde#1 · Frederikskoog]]

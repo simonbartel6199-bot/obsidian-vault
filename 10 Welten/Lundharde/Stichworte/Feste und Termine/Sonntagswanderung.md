@@ -15,11 +15,11 @@ tags: [lundharde, stichwort, fest, entwurf]
 Sommer, jeden zweiten Sonntag · Winter, einmal im Monat
 
 ## Stichworte
-- Wanderverein, wechselnde Strecke
-- seltener, gleicher Verein
+- wechselnde Strecke · Wanderverein Holtum · formelbasiert · geführt von Norbert Wehde
+- wechselnde Strecke · Wanderverein Holtum · lose · geführt von Norbert Wehde
 
 ## Verbunden mit
-- [[Holtum]] · [[Wanderverein Holtum]]
+- [[Holtum]] · [[Wanderverein Holtum]] · [[Norbert Wehde]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#05 · Holtum]]
+- [[Kreisterminkalender_der_Lundharde#5 · Holtum]]

@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Beweglich, Sonntag nach Ostern
 
 ## Stichworte
-- Gemeindesaal der evangelischen Gemeinde im Sülzviertel; vierhundert Mitglieder, ein Jahrgang von sechs bis zehn Jugendlichen
+- Gemeindesaal im Sülzviertel · evangelische Gemeinde · beweglich · sechs bis zehn Jugendliche
 
 ## Verbunden mit
 - [[Nesborg]] · [[Sülzviertel]] · [[Bente Zeller]]

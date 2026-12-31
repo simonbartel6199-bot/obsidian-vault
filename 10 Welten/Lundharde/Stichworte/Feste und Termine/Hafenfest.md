@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letztes Augustwochenende
 
 ## Stichworte
-- Kai und Hafenstraße; Schiffe zum Anschauen, Fischbuden, abends Musik
+- Kai und Hafenstraße · formelbasiert · Schiffe zum Anschauen, Fischbuden, abends Musik; das WSA öffnet seine Dienststelle
 
 ## Verbunden mit
 - [[Reetum]] · [[Hafenstraße]] · [[Der Buttkönig]]

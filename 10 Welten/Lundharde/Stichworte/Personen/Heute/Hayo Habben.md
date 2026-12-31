@@ -27,7 +27,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Er nennt es Landwirtschaft in Zeitlupe: Man pflanzt für jemanden, der man in zehn Jahren ist
 
 ## Verbunden mit
-- [[Tannenkoppel]]
+- [[Tannenkoppel]] · [[Weihnachtsbaumstand der Tannenkoppel]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 2 · Tannenkoppel]]

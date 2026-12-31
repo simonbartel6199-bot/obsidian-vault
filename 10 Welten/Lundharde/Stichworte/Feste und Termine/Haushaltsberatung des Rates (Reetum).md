@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 3. Dienstag im November
 
 ## Stichworte
-- Rathaus; die einzige Ratssitzung des Jahres, zu der Publikum kommt
+- Rathaus · Rat der Stadt · formelbasiert · die einzige Sitzung im Jahr, zu der Publikum kommt
 
 ## Verbunden mit
 - [[Reetum]]

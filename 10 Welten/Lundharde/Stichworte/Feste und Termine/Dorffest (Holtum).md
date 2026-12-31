@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letztes Augustwochenende
 
 ## Stichworte
-- auf Wilke Emckes Hof, wo das LHF steht und mehrere Wehrmitglieder wohnen — kein Dorfzentrum, also kein anderer Ort
+- Wilke Emckes Hof, neben dem Löschfahrzeug · formelbasiert
 
 ## Verbunden mit
 - [[Holtum]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#05 · Holtum]]
+- [[Kreisterminkalender_der_Lundharde#5 · Holtum]]

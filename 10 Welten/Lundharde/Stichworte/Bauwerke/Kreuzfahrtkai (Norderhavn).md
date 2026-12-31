@@ -28,3 +28,4 @@ Baujahr: späteres 20. Jahrhundert · Stil: Hafen-Zweckbau, Terminal · Standort
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-20 · Kreuzfahrtkai · B]]
 - [[Hafenbuch_Norderhavn#Innerhalb des Tors]]
+- [[Zahlenregister_der_Lundharde#Häfen]]

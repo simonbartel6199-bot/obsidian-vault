@@ -3,22 +3,22 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: []
-wann: "Letztes Augustwochenende"
-quelle: ["Kreisterminkalender_der_Lundharde"]
+wann: "15. August"
+quelle: ["Jahrbuch_Nesborg"]
 tags: [lundharde, stichwort, fest, entwurf]
 ---
-# Erntefest
+# Mariä Himmelfahrt
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Letztes Augustwochenende
+15. August
 
 ## Stichworte
-- Lange Straße
+- St. Marien · Gemeinde St. Marien · fest
 
 ## Verbunden mit
-- [[Langby]] · [[Lange Straße]] · [[Dorfverein Langby]]
+- [[Nesborg]] · [[St. Marien (Nesborg)]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#02 · Langby]]
+- [[Jahrbuch_Nesborg#August]]

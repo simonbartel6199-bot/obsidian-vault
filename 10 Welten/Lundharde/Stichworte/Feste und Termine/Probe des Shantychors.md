@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Dienstags
 
 ## Stichworte
-- Gasthaus am Kai
+- Gasthaus am Kai · Shantychor Sandhörn · formelbasiert · rund 25 Sänger
 
 ## Verbunden mit
-- [[Sandhörn]]
+- [[Sandhörn]] · [[Shantychor Sandhörn]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#03 · Sandhörn]]
+- [[Kreisterminkalender_der_Lundharde#3 · Sandhörn]]

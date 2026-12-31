@@ -59,7 +59,7 @@ tags: [welt, lundharde]
 |---|---|
 | Bauwerke | 150 |
 | Ereignisse | 14 |
-| Feste und Termine | 104 |
+| Feste und Termine | 133 |
 | Höfe | 20 |
 | Natur und Landschaft | 20 |
 | Organisationen | 29 |
