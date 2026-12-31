@@ -6,6 +6,17 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `d17276e1` Merge pull request #94 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (6)
+
+- Hartmut Pfennig: Ämter siehe *Wirtschaft der Lundharde* → Vorstandsvorsitzender der Kreissparkasse; siehe *Wirtschaft der Lundharde*
+- Helge Brunner: Ämter Hafenmeister → Hafenmeister; Hafenmeister in Norderhavn
+- Jorik Klindt: Ämter Bahnhofsvorsteher → Bahnhofsvorsteher; Bahnhofsvorsteher in Langby
+- Manfred Jessen: Ämter Geschäftsführer — leitet die private Reederei → Geschäftsführer der Lundlinie; Geschäftsführer — leitet die private Reederei
+- Marion Callsen: Ämter siehe *Wirtschaft der Lundharde* → Geschäftsführerin der Wohnungsbaugesellschaft; siehe *Wirtschaft der Lundharde*
+- Wenke Rickers: Ämter zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle → Präsidentin der Handwerkskammer; zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle
+
 ## 2026-12-31 · `29671796` Merge pull request #92 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (52)
