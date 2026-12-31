@@ -71,7 +71,7 @@
 <polyline points="14.60,-12.00 20.00,-12.00" fill="none" stroke="#e0338a" stroke-width=".45"/>
 <polyline points="23.00,-10.00 23.00,10.00" fill="none" stroke="#e0338a" stroke-width=".45"/>
 <polyline points="-23.00,10.00 -23.00,-10.00" fill="none" stroke="#e0338a" stroke-width=".45"/>
-<rect x="-9" y="-5" width="18" height="10" fill="#e0338a" fill-opacity=".25" stroke="#e0338a" stroke-width=".3"/>
+<circle r="8" fill="#e0338a" fill-opacity=".25" stroke="#e0338a" stroke-width=".3"/><circle r="10" fill="none" stroke="#e0338a" stroke-width=".4"/>
 <text x="0" y="0.8" font-size="2.2" text-anchor="middle" fill="#222">Videowürfel</text>
 <text x="0" y="47.6" font-size="2.2" text-anchor="middle" fill="#222">Umlauf 1 und Foyer</text>
 <text x="0" y="57" font-size="2.2" text-anchor="middle" fill="#222">Glasfront</text>

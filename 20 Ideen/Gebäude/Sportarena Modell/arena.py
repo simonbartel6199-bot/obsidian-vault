@@ -35,7 +35,9 @@ TOR_BREITE, TOR_REIHEN = 6.0, 9     # Zufahrt für Eismaschine und Technik im Os
 DECKE = 22.8                        # Lichtdecke
 SEIL_RAND, SEIL_UNTEN, SEIL_OBEN = 26.0, 24.0, 32.0   # Linse aus Seilen: Rand, tiefster und höchster Punkt
 RING = 22.4                         # Innenkante des Druckrings
-WUERFEL = (18.0, 10.0, 9.0, 10.5)   # Videowürfel: Länge, Breite, Höhe, Unterkante
+WUERFEL = (16.0, 7.5, 10.5)         # runder Videowürfel: Durchmesser, Höhe, Unterkante
+WUERFEL_RING = (20.0, 2.4, 19.2)    # LED-Ring darüber: Durchmesser, Höhe, Unterkante
+WUERFEL_UNTEN = (5.0, 3.5, 9.0, 4.4) # kleine Schirme darunter: Abstand von der Mitte oben und unten, Unterkante, Breite
 FRONT = (45.0, 48.0, 4.5, 23.5)     # Glasfront: halbe Breite, z am Rand, Wölbung, Oberkante (y)
 STREBEN, STREBEN_TIEFE = 3.2, 56.0  # Abstand auf Straßenhöhe; Strahlenpunkt so tief unter der Straße
 MEDIEN_AB = 10.0                    # ab dieser Höhe (y) sind LEDs in den Scheiben
@@ -590,7 +592,7 @@ def dach():
     for sz in (-1, 1):
         for i in range(24):
             x = -32.2 + i * 2.8; kasten(la, x - .45, x + .45, DECKE - .6, DECKE - .25, sz * 24 - .22, sz * 24 + .22)
-    ra = teil("Dachtragwerk", "Rahmen um den Würfel", "schwarz_hell"); e = [(-16, -8), (16, -8), (16, 8), (-16, 8)]
+    ra = teil("Dachtragwerk", "Rahmen um den Würfel", "schwarz_hell"); e = [(-16, -16), (16, -16), (16, 16), (-16, 16)]
     for (ax, az), (bx, bz) in zip(e, e[1:] + e[:1]):
         for y in (20.6, 21.3): stab(ra, (ax, y, az), (bx, y, bz), .14)
         stab(ra, (ax, 21.3, az), (ax, DECKE, az), .1); m = round(math.dist((ax, az), (bx, bz)) / 2)
@@ -909,11 +911,40 @@ def flaeche_z(t, x, z, r, y0, y1):
     t[1].extend((n, n + 1 + (i + 1) % 28, n + 1 + i) for i in range(28)); band(t, [(a, y0, c) for a, c in p], [(a, y1, c) for a, c in p])
 
 
+def verdeckt():
+    """Blicke von den Plätzen auf das Feld (60 × 30 m), die der Videowürfel verstellt; geprüft wird jeder siebte Platz."""
+    ziele = [(x, z) for x in range(-30, 31, 10) for z in (-15, -7.5, 0, 7.5, 15) if abs(x) < 30 or abs(z) < 15]; n = alle = 0
+    for x, y, z, _ in [s for r in SITZE for s in r][::7]:
+        for a, b in ziele:
+            alle += 1; dx, dz = a - x, b - z; q = dx * dx + dz * dz
+            for r, unten in ((WUERFEL[0] / 2, WUERFEL[2]), (WUERFEL_UNTEN[0], WUERFEL_UNTEN[2])):
+                p = (x * dx + z * dz) / q; w = p * p - (x * x + z * z - r * r) / q
+                if w > 0 and 0 < -p - math.sqrt(w) < 1 and y + 1.2 + (BODEN_HOEHE - y - 1.2) * (-p - math.sqrt(w)) > unten: n += 1; break
+    return n, alle
+
+
 def wuerfel():
-    lx, lz, h, y = WUERFEL; w = teil("Würfel", "Gehäuse", "wuerfel")
-    kasten(w, -lx / 2 + .1, lx / 2 - .1, y, y + h, -lz / 2 + .1, lz / 2 - .1)
-    for x in (-8, 8):      # auf dem Kissenraster
-        for z in (-4, 4): stab(teil("Würfel", "Kettenzüge", "stahl"), (x, y + h, z), (x, DECKE, z), .1)
+    D, h, y = WUERFEL; R = D / 2 - .08; w = teil("Würfel", "Gehäuse", "wuerfel"); g = teil("Würfel", "Gestell", "schwarz_hell"); s = teil("Würfel", "Kettenzüge", "stahl")
+    kreis = lambda r, y, n=48: [(r * math.cos(2 * math.pi * i / n), y, r * math.sin(2 * math.pi * i / n)) for i in range(n)]
+    def scheibe(t, r, y):
+        k = kreis(r, y); n = len(t[0]); t[0].append((0, y, 0)); t[0].extend(k); t[1].extend((n, n + 1 + i, n + 1 + (i + 1) % 48) for i in range(48))
+    band(w, kreis(R, y), kreis(R, y + h)); band(w, kreis(R - .5, y), kreis(R - .5, y + h)); band(w, kreis(R - .5, y), kreis(R, y)); scheibe(w, R, y + h); scheibe(w, R - .5, y + 1.8)
+    # offenes Gestell an der Unterseite, daran vier kleine Schirme für die unteren Reihen
+    ro, ru, yu, b = WUERFEL_UNTEN; k0, k1 = kreis(R - .5, y + .1, 16), kreis(ro - .3, y + .1, 16)
+    for i in range(16): stab(g, k0[i], k1[i], .1); stab(g, k1[i], k1[(i + 1) % 16], .1); stab(g, k0[i], (k1[(i + 1) % 16][0], y + 1.5, k1[(i + 1) % 16][2]), .07)
+    for i in range(4):
+        c, d = [(0, 1), (1, 0), (0, -1), (-1, 0)][i]; e = lambda r, q, v: (c * r + d * q, v, d * r - c * q)
+        viereck(w, e(ro - .06, -b / 2 - .1, y + .1), e(ro - .06, b / 2 + .1, y + .1), e(ru - .06, b / 2 + .1, yu - .08), e(ru - .06, -b / 2 - .1, yu - .08))
+        for q in (-b / 2, b / 2): stab(g, e(ro - .1, q, y + .1), e(ru - .1, q, yu), .08); stab(g, e(ru - .1, q, yu), e(1.5, q * .4, y + 1.6), .07)
+    # Hängung auf dem Raster der Folienkissen, dazwischen das Schild der Arena
+    for x, z in ((6, 0), (-6, 0), (0, 6), (0, -6)): stab(s, (x, y + h, z), (x, DECKE, z), .1)
+    band(w, kreis(4.42, y + h + .1), kreis(4.42, y + h + 1.1)); scheibe(w, 4.42, y + h + 1.1)
+    D, h, y = WUERFEL_RING; R = D / 2 - .06; r = teil("Ring", "Gehäuse Ring", "wuerfel"); s = teil("Ring", "Kettenzüge Ring", "stahl")
+    band(r, kreis(R, y), kreis(R, y + h)); band(r, kreis(R - .35, y), kreis(R - .35, y + h))
+    for v in (y, y + h): band(r, kreis(R - .35, v), kreis(R, v))
+    q = math.sqrt((R - .17) ** 2 - 64)
+    for x in (-8, 8):
+        for z in (-q, q): stab(s, (x, y + h, z), (x, DECKE, z), .08)
 
 
 # ---------------------------------------------------------------- Ausgabe
@@ -944,9 +975,14 @@ def pack(liste):
     return base64.b64encode(b"".join(struct.pack("<4h", *(round(v * 250) for v in s[:3]), round(s[3] * 1000)) for s in liste)).decode()
 
 
+def bildflaeche():
+    ro, ru, yu, b = WUERFEL_UNTEN
+    return math.pi * (WUERFEL[0] * WUERFEL[1] + WUERFEL_RING[0] * WUERFEL_RING[1]) + 4 * b * math.hypot(ro - ru, WUERFEL[2] - yu)
+
+
 def daten():
     rr = lambda p: [[round(a, 2), round(b, 2)] for a, b in p]; rr3 = lambda p: [[round(a, 3), round(b, 3)] for a, b in p]
-    return dict(tunnel=TUNNEL, banden={k: dict(v, linien=[rr3(l) for l in v["linien"]]) for k, v in banden().items()}, strasse=STRASSE, umlauf=UMLAUF, decke=DECKE, eis=EIS, boden=BODEN, bodenHoehe=BODEN_HOEHE, wuerfel=WUERFEL, buehne=BUEHNE[:3] + (BUEHNE[3] + BODEN_HOEHE,), front=FRONT, medien=MEDIEN_AB, led=LED_BAND,
+    return dict(tunnel=TUNNEL, banden={k: dict(v, linien=[rr3(l) for l in v["linien"]]) for k, v in banden().items()}, strasse=STRASSE, umlauf=UMLAUF, decke=DECKE, eis=EIS, boden=BODEN, bodenHoehe=BODEN_HOEHE, wuerfel=WUERFEL, ring=WUERFEL_RING, unten=WUERFEL_UNTEN, bild=round(bildflaeche()), buehne=BUEHNE[:3] + (BUEHNE[3] + BODEN_HOEHE,), front=FRONT, medien=MEDIEN_AB, led=LED_BAND,
                 schilder=SCHILDER, traeger=TRAEGER, eisDicke=EIS_DICKE, feld=FELD, form=dict(cx=CX, cz=CZ, r=R0, aussen=AUSSEN, ring=RING), streben=streben(),
                 baender=[dict(p=rr(ring(d - .06)), y=round(RAENGE[i][1] + BAND_Y[i], 3)) for i, (d, _, _) in enumerate(RAENGE)], dachlinie=dict(p=rr(ring(AUSSEN + 2.24)), y=27.75),
                 sitze=[pack(s) for s in SITZE], rolli=pack(ROLLI), tele=pack(TELE), steh=pack(STEH), bank={k: [[round(q[0], 2), *q[1:]] for q in v] for k, v in BANK.items()}, menschen=pack(MENSCHEN))
@@ -996,7 +1032,8 @@ def svg_schnitt():
     for s in (-1, 1):       # Wand und Buden
         for r, y in enumerate(UMLAUF):
             o.append(f'<rect x="{min(s * (HZ + WAND[r]), s * (HZ + BUDE[r])):.2f}" y="{-(y + 2.3):.2f}" width="{BUDE[r] - WAND[r]:.2f}" height="2.3" fill="#d9702b"/>')
-    _, lz, h, y = WUERFEL; L([(-lz / 2, y), (-lz / 2, y + h), (lz / 2, y + h), (lz / 2, y), (-lz / 2, y)], "#e0338a", "#222")
+    ro, ru, yu, _ = WUERFEL_UNTEN; L([(-ro, WUERFEL[2]), (-ru, yu), (ru, yu), (ro, WUERFEL[2])], "#e0338a", "#222"); L([(-4.4, 18), (-4.4, 19.1), (4.4, 19.1), (4.4, 18)], "#222")
+    for lz, h, y in (WUERFEL, WUERFEL_RING): L([(-lz / 2, y), (-lz / 2, y + h), (lz / 2, y + h), (lz / 2, y), (-lz / 2, y)], "#e0338a", "#222")
     L([(v, 6), (v, FRONT[3]), (h1, FRONT[3] + .6)], c="#2f7fa8", w=.35); L([(v + .3, MEDIEN_AB), (v + .3, FRONT[3])], c="#e0338a", w=.3)
     L([(-15, BODEN_HOEHE), (15, BODEN_HOEHE)], c="#2f7fa8", w=.5)
     T(0, 14.6, "Videowürfel", c="#fff", g=1.4); T(0, 33.0, "Seildach mit Folienkissen", g=1.4); T(0, 1.4, "LED-Boden, 6 m unter der Straße", g=1.3)
@@ -1030,7 +1067,7 @@ def svg_grundriss():
     o.append(f'<rect x="{HX}" y="-3" width="{TOR_REIHEN * REIHE}" height="6" fill="#e9e4da"/>')
     o.append(f'<polygon points="{f(rund(*EIS))}" fill="#fff" stroke="#444" stroke-width=".4"/><rect x="-23" y="-14" width="46" height="28" fill="none" stroke="#2f8f4e" stroke-width=".35"/><rect x="-23" y="-12" width="46" height="24" fill="#dff" stroke="#d9702b" stroke-width=".3"/><rect x="-20" y="-10" width="40" height="20" fill="none" stroke="#d9702b" stroke-width=".25"/>')
     for l in banden()["Handball"]["linien"]: o.append(f'<polyline points="{f(l)}" fill="none" stroke="#e0338a" stroke-width=".45"/>')
-    o.append('<rect x="-9" y="-5" width="18" height="10" fill="#e0338a" fill-opacity=".25" stroke="#e0338a" stroke-width=".3"/>'); T(0, .8, "Videowürfel")
+    o.append('<circle r="8" fill="#e0338a" fill-opacity=".25" stroke="#e0338a" stroke-width=".3"/><circle r="10" fill="none" stroke="#e0338a" stroke-width=".4"/>'); T(0, .8, "Videowürfel")
     T(0, 47.6, "Umlauf 1 und Foyer"); T(0, 57, "Glasfront"); T(-52, 42, "Kopfbau", 2, "#fff"); T(52, 42, "Kopfbau", 2, "#fff"); T(-20, -47, "Rampe zur Anlieferung", 2)
     o.append(f'<line x1="-80" y1="-57" x2="-60" y2="-57" stroke="#222" stroke-width=".5"/>'); T(-70, -58, "20 m", 2)
     return "\n".join(o + ["</svg>"])
@@ -1053,7 +1090,8 @@ if __name__ == "__main__":
     print("Plätze:", z); print("C-Werte min/max in mm, Neigung in Grad:", c); print("Hinter der Bande verdeckter Bodenstreifen in m (vorn, hinten):", sicht_bande())
     mehr = max(z["handball"], z["konzert"], z["eishockey"]); soll = math.ceil(mehr / 200 * 2) / 2 * 1.2; ist = TUEREN[0] * TUEREN[1] + TUEREN_SEITE[0] * TUEREN_SEITE[1]
     print(f"Rettungswege: nötig {soll:.1f} m für {mehr} Personen, vorhanden {ist:.1f} m"); print("Umläufe:", UMLAUF, "Hülle:", 2 * (HX + AUSSEN), "x", HZ + AUSSEN + front_z(0), "Steg netto", netto)
-    print("Würfel m²:", 2 * (WUERFEL[0] + WUERFEL[1]) * WUERFEL[2], " Medienfläche m²:", round(sum(math.dist((a, front_z(a)), (a + .5, front_z(a + .5))) for a in [-45 + .5 * i for i in range(180)]) * (FRONT[3] - MEDIEN_AB)), " LED-Boden m²:", z["led"])
+    n, alle = verdeckt(); print(f"Vom Videowürfel verstellte Blicke aufs Feld: {n} von {alle}")
+    print("Würfel m²:", round(bildflaeche()), " Medienfläche m²:", round(sum(math.dist((a, front_z(a)), (a + .5, front_z(a + .5))) for a in [-45 + .5 * i for i in range(180)]) * (FRONT[3] - MEDIEN_AB)), " LED-Boden m²:", z["led"])
     voll = max(z["raenge"][0] + len(ROLLI), z["raenge"][1], z["raenge"][2]) / 14; reihe = max(int((laenge(BL[4], d0 + i * REIHE + .5) * 2 - GANG) / SITZ) for r, (d0, _, _) in enumerate(RAENGE) for i in range(len(hoehen(r))))
     print(f"Treppen: je Rang 14, bis {voll:.0f} Personen, nötig {voll / 200 * 1.2:.2f} m, vorhanden {GANG:.2f} m; längste Reihe zwischen zwei Treppen: {reihe} Sitze"); print("Buden je Umlauf:", BUDEN, f" Abstand der Dachträger vom Kissenraster: {raster():.2f} m")
-    assert raster() < .3 and voll / 200 * 1.2 <= GANG and ist >= soll and min(q[0] for q in c) >= 60 and max(q[2] for q in c) <= 35, "Prüfung nicht bestanden"
+    assert n == 0 and raster() < .3 and voll / 200 * 1.2 <= GANG and ist >= soll and min(q[0] for q in c) >= 60 and max(q[2] for q in c) <= 35, "Prüfung nicht bestanden"
