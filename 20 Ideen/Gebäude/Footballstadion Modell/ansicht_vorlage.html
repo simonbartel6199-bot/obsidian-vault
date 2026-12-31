@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="de"><head><meta charset="utf-8"><title>Footballstadion in 3D</title>
-<meta name="claude:search" content="3D-Modell eines American-Football-Stadions zum Drehen und Begehen: vier Fassungen zum Umschalten, rund oder oval, mit flachem Dach oder offen, außen Stein mit Bögen und Glas mit LED-Leisten, mit rund 67.000 grünen Sitzen bis dicht ans Spielfeld, Logenbau mit LED-Schirm auf der einen und Videowand auf der anderen Schmalseite. In den Umläufen Museum, Fanshops, Restaurants, Bars und Fitnessstudio. Per Tippen setzt man sich auf einen beliebigen Platz. Ringsum ein Park mit Alleen, Laternen, Orangerie, Palmenhaus, Teich, Cafés und Spielplätzen. Dazu Publikum, Schnitt und Blickpunkte vom Feld bis zur obersten Reihe.">
+<html lang="de"><head><meta charset="utf-8"><title>@@TITEL@@ in 3D</title>
+<meta name="claude:search" content="3D-Modell eines American-Football-Stadions zum Drehen und Begehen: rund oder oval, mit flachem Dach oder offen, außen Stein mit Bögen und Glas mit LED-Leisten, mit rund 67.000 grünen Sitzen bis dicht ans Spielfeld, Logenbau mit LED-Schirm auf der einen und Videowand auf der anderen Schmalseite. In den Umläufen Museum, Fanshops, Restaurants, Bars und Fitnessstudio. Per Tippen setzt man sich auf einen beliebigen Platz. Ringsum ein Park mit Alleen, Laternen, Orangerie, Palmenhaus, Teich, Cafés und Spielplätzen. Dazu Publikum, Schnitt und Blickpunkte vom Feld bis zur obersten Reihe.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
 *{box-sizing:border-box}html,body{height:100%}
@@ -12,7 +12,7 @@ header div{width:fit-content;max-width:min(34em,100%);background:rgba(250,250,24
 h1{font-size:21px;line-height:1.15;margin:0 0 3px;font-weight:700}#t{margin:0}
 nav{position:fixed;left:0;right:0;bottom:0;padding:12px var(--r) var(--u) var(--l);display:flex;gap:8px;touch-action:manipulation}
 nav button,nav label{box-shadow:0 1px 5px rgba(20,30,25,.4);font:600 16px/1 "Barlow",system-ui,sans-serif;min-height:48px;border:0;border-radius:6px;background:#fdfdf9;color:#1b2220;cursor:pointer;flex:none}
-nav button{padding:0 14px}#da[hidden]{display:none}nav #fl{flex:none;width:174px}nav #fl select{padding-right:26px}nav label{position:relative;display:block;flex:0 1 270px;min-width:0}
+nav button{padding:0 14px}#da[hidden],#fl[hidden]{display:none!important}nav #fl{flex:none;width:174px}nav #fl select{padding-right:26px}nav label{position:relative;display:block;flex:0 1 270px;min-width:0}
 nav label span{position:absolute;left:13px;top:7px;font-size:13px;color:#535e59;pointer-events:none}
 nav select{font:inherit;width:100%;height:48px;padding:19px 30px 4px 12px;border:0;border-radius:6px;color:inherit;cursor:pointer;-webkit-appearance:none;appearance:none;text-overflow:ellipsis;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231b2220' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 11px center}
 nav button[aria-pressed=true]{background:#2f5d50;color:#fff}
@@ -21,7 +21,7 @@ button:focus-visible,select:focus-visible{outline:3px solid #1c5f86;outline-offs
 @media(max-height:520px){h1{display:none}#t{font-size:14px}}
 </style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap"></head><body>
 <div id="v"></div>
-<header><div><h1>Footballstadion</h1><p id="t" aria-live="polite">Modell wird geladen …</p></div></header>
+<header><div><h1>@@TITEL@@</h1><p id="t" aria-live="polite">Modell wird geladen …</p></div></header>
 <nav><label id="fl"><span>Stadion</span><select id="fa"></select></label><label><span>Blick</span><select id="bp"></select></label><button id="pu" aria-pressed="false">Publikum</button><button id="na" aria-pressed="false">Nacht</button><button id="da" aria-pressed="true">Dach</button><button id="st" aria-pressed="true" aria-label="Licht der Treppenstufen wechseln">Stufen: warm</button></nav>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
@@ -42,7 +42,7 @@ async function einlesen(o){if(!o||typeof o!=='object')return o;if('_' in o){cons
 let ende=null,lauf=0;async function laden(i,stand){const nr=++lauf;$('fa').value=i;txt.textContent='Stadion wird geladen …';if(stand)await new Promise(r=>setTimeout(r,30));
  try{const d=JSON.parse(new TextDecoder().decode(await paket(FASSUNGEN[i][1])));if(ende){ende();ende=null}const [F,netze]=await Promise.all([einlesen(d.F),Promise.all(d.netze.map(netz))]);if(nr===lauf)ende=stadion(F,d.Z,netze,stand||{})}
  catch(e){txt.textContent=typeof DecompressionStream==='undefined'?'Dafür ist der Browser zu alt. Auf dem iPhone braucht es iOS 16.4 oder neuer.':'Das Modell konnte nicht geladen werden: '+e.message}}
-FASSUNGEN.forEach(([n],i)=>$('fa').append(new Option(n,i)));let merke=()=>({});$('fa').onchange=e=>laden(+e.target.value,merke());laden(0);
+FASSUNGEN.forEach(([n],i)=>$('fa').append(new Option(n,i)));$('fl').hidden=FASSUNGEN.length<2;let merke=()=>({});$('fa').onchange=e=>laden(+e.target.value,merke());laden(0);
 function stadion(F,Z,netze,stand){
 const [FX,FZ]=F.feld,G=F.gelaende,O=F.ort,HO=F.hoehen,[A,B]=F.b,OV=Z.oval,MD=Z.mitdach,uhren=[],aus=new AbortController(),HOER={signal:aus.signal},takt=(f,ms)=>uhren.push(setInterval(f,ms));let tot=false;
 // Ort an der Fassade: t im Bogenmaß entlang der 72 gleich breiten Felder, d Meter davor
