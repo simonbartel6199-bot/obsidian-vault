@@ -40,6 +40,7 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
   - [[Viertelband_Fischerwiek II#6 · Verkehr im Viertel|Viertelband_Fischerwiek › 6 · Verkehr im Viertel]]
   - … und 10 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook II|Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook II#Am Hauptplatz|Buch_der_Menschen_Firbrook › Am Hauptplatz]]
   - [[Buch_der_Menschen_Firbrook II#Fischerwiek|Buch_der_Menschen_Firbrook › Fischerwiek]]
   - [[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch_der_Menschen_Firbrook › Bunte Reihe]]
   - [[Buch_der_Menschen_Firbrook II#Sveinssonstraße|Buch_der_Menschen_Firbrook › Sveinssonstraße]]
@@ -85,6 +86,8 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
   - [[Themenband_Wirtschaft_und_Handel II#4 · Fischerwiek|Themenband_Wirtschaft_und_Handel › 4 · Fischerwiek]]
 - [[Vereinsbuch_Handball II|Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball II#Vorstand des e. V., ehrenamtlich|Vereinsbuch_Handball › Vorstand des e. V., ehrenamtlich]]
+- [[Vollprofil_Josefine_Moulin II|Vollprofil_Josefine_Moulin]]
+  - [[Vollprofil_Josefine_Moulin II#VIII · Beziehungsdynamik|Vollprofil_Josefine_Moulin › VIII · Beziehungsdynamik]]
 - [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
   - [[Vollprofil_Simon_Bartel II#V · Herkunft und Familie|Vollprofil_Simon_Bartel › V · Herkunft und Familie]]
   - [[Vollprofil_Simon_Bartel II#X · Lieblingsorte und Hobbys|Vollprofil_Simon_Bartel › X · Lieblingsorte und Hobbys]]

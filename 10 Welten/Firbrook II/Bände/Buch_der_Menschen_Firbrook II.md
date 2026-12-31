@@ -45,7 +45,7 @@ Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 
 **Maryse Aziz (59), Vorstandsvorsitzende der Sparkasse Firglen** — hat als Bankkauffrau am Schalter der Hauptstelle angefangen und ist über das Kreditgeschäft mit Höfen und Handwerk in den Vorstand gekommen. Kennt die meisten Betriebe im Tal noch von ihrem ersten Kredit und fragt bei jedem Antrag zuerst, wer den Laden nach dem Inhaber führen wird. Möchte, dass die Filialen in den Dörfern bleiben, solange sie im Vorstand sitzt.
 
-**Fanny Bouquet (28), Bankangestellte in der Sparkasse Firglen** — trägt am Hauptplatz tagsüber Bluse und steht freitags im Lager 9 in der ersten Reihe. Rechnet schneller, als andere fragen, und sagt auch die wichtigen Dinge so nüchtern, dass man sie leicht überhört. In ihrer Schublade liegt ganz oben ein Paarfoto in Herzform. Freundin von Josefine Moulin ([[Vollprofil_Josefine_Moulin II|Vollprofil]]).
+**Fanny Bouquet (28), Bankangestellte in der Sparkasse Firglen** — trägt am Hauptplatz tagsüber Bluse und steht freitags im Lager 9 in der ersten Reihe. Rechnet schneller, als andere fragen, und sagt auch die wichtigen Dinge so nüchtern, dass man sie leicht überhört. In ihrer Schublade liegt ganz oben ein Paarfoto in Herzform. Wohnt übergangsweise bei ihren Eltern in der Bunten Reihe der Fischerwiek, seit sechs Jahren. Freundin von Josefine Moulin ([[Vollprofil_Josefine_Moulin II|Vollprofil]]).
 
 **Kyla Rhys (42), Vorstand der Sparkasse Firglen** — verantwortet die Privatkunden und die Automaten in Läden und an der Straße; die Jüngste, die je im Vorstand der Sparkasse saß. Stellt jeden neuen Automaten selbst mit auf und probiert ihn mit der eigenen Karte aus, bevor er läuft. Will, dass im ganzen Tal jeder zu Fuß an Bargeld kommt.
 
