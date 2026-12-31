@@ -1,0 +1,847 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 204 480" font-family="Helvetica,Arial,sans-serif">
+<title>Räume in den oberen Geschossen, 1 Einheit = 1 m</title><rect width="204" height="480" fill="#fbf8f2"/>
+<polygon points="49.50,149.50 154.50,149.50 154.50,179.30 49.50,179.30" fill="#e9e3d7"/>
+<polygon points="56.02,174.10 69.22,174.10 69.22,179.30 56.02,179.30" fill="#cfc6b4"/>
+<polygon points="82.28,174.10 95.47,174.10 95.47,179.30 82.28,179.30" fill="#cfc6b4"/>
+<polygon points="108.53,174.10 121.72,174.10 121.72,179.30 108.53,179.30" fill="#cfc6b4"/>
+<polygon points="134.78,174.10 147.97,174.10 147.97,179.30 134.78,179.30" fill="#cfc6b4"/>
+<polygon points="41.00,66.50 163.00,66.50 163.00,30.10 41.00,30.10" fill="#e9e3d7"/>
+<polygon points="49.65,35.30 62.85,35.30 62.85,30.10 49.65,30.10" fill="#cfc6b4"/>
+<polygon points="80.15,35.30 93.35,35.30 93.35,30.10 80.15,30.10" fill="#cfc6b4"/>
+<polygon points="110.65,35.30 123.85,35.30 123.85,30.10 110.65,30.10" fill="#cfc6b4"/>
+<polygon points="141.15,35.30 154.35,35.30 154.35,30.10 141.15,30.10" fill="#cfc6b4"/>
+<polygon points="163.00,66.50 163.00,142.00 192.80,142.00 192.80,66.50" fill="#e9e3d7"/>
+<polygon points="187.60,69.34 187.60,82.54 192.80,82.54 192.80,69.34" fill="#cfc6b4"/>
+<polygon points="187.60,88.21 187.60,101.41 192.80,101.41 192.80,88.21" fill="#cfc6b4"/>
+<polygon points="187.60,107.09 187.60,120.29 192.80,120.29 192.80,107.09" fill="#cfc6b4"/>
+<polygon points="187.60,125.96 187.60,139.16 192.80,139.16 192.80,125.96" fill="#cfc6b4"/>
+<polygon points="41.00,66.50 41.00,142.00 11.20,142.00 11.20,66.50" fill="#e9e3d7"/>
+<polygon points="16.40,69.34 16.40,82.54 11.20,82.54 11.20,69.34" fill="#cfc6b4"/>
+<polygon points="16.40,88.21 16.40,101.41 11.20,101.41 11.20,88.21" fill="#cfc6b4"/>
+<polygon points="16.40,107.09 16.40,120.29 11.20,120.29 11.20,107.09" fill="#cfc6b4"/>
+<polygon points="16.40,125.96 16.40,139.16 11.20,139.16 11.20,125.96" fill="#cfc6b4"/>
+<polygon points="49.50,149.50 48.94,149.48 48.39,149.44 47.84,149.36 47.30,149.24 46.77,149.10 46.25,148.93 45.74,148.73 45.25,148.50 44.78,148.24 44.33,147.95 43.90,147.64 43.49,147.30 43.11,146.95 42.76,146.57 42.43,146.17 42.14,145.75 41.88,145.32 41.65,144.87 41.45,144.41 41.29,143.94 41.16,143.46 41.07,142.98 41.02,142.49 41.00,142.00 11.20,142.00 11.28,144.44 11.53,146.87 11.94,149.28 12.51,151.65 13.23,153.99 14.12,156.27 15.15,158.50 16.33,160.65 17.65,162.72 19.11,164.71 20.70,166.59 22.42,168.38 24.25,170.04 26.18,171.59 28.22,173.01 30.35,174.30 32.56,175.45 34.84,176.46 37.19,177.32 39.59,178.03 42.03,178.58 44.50,178.98 47.00,179.22 49.50,179.30" fill="#e9e3d7"/>
+<polygon points="49.50,74.00 154.50,74.00 154.50,142.00 49.50,142.00" fill="#a9c58b"/>
+<polygon points="28.63,63.32 27.95,63.71 27.18,63.71 26.50,63.32 14.84,51.65 14.00,50.60 13.42,49.39 13.12,48.08 13.12,46.74 13.42,45.43 14.00,44.22 14.84,43.17 21.63,36.38 21.80,36.27 22.01,36.27 22.19,36.38 37.82,52.00 38.21,52.68 38.21,53.45 37.82,54.13" fill="#e9e3d7"/>
+<polygon points="175.37,63.32 176.05,63.71 176.82,63.71 177.50,63.32 189.16,51.65 190.00,50.60 190.58,49.39 190.88,48.08 190.88,46.74 190.58,45.43 190.00,44.22 189.16,43.17 182.37,36.38 182.20,36.27 181.99,36.27 181.81,36.38 166.18,52.00 165.79,52.68 165.79,53.45 166.18,54.13" fill="#e9e3d7"/>
+<polygon points="62.90,35.45 80.10,35.45 80.10,31.15 62.90,31.15" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 74 m²</title></polygon>
+<polygon points="123.90,35.45 141.10,35.45 141.10,31.15 123.90,31.15" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 74 m²</title></polygon>
+<polygon points="95.53,173.95 108.47,173.95 108.47,178.25 95.53,178.25" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 56 m²</title></polygon>
+<polygon points="69.28,173.95 82.22,173.95 82.22,178.25 69.28,178.25" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 56 m²</title></polygon>
+<polygon points="121.78,173.95 134.72,173.95 134.72,178.25 121.78,178.25" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 56 m²</title></polygon>
+<polygon points="38.42,172.28 32.03,169.20 30.16,173.07 36.56,176.16" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 31 m²</title></polygon>
+<polygon points="25.99,164.66 21.56,159.11 18.20,161.79 22.63,167.35" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 31 m²</title></polygon>
+<polygon points="50.20,171.10 55.92,171.10 55.92,175.60 50.20,175.60" fill="#b6d7c3" stroke="#4b443b" stroke-width=".08"><title>Erste Hilfe, 26 m²</title></polygon>
+<polygon points="148.07,171.10 153.80,171.10 153.80,175.60 148.07,175.60" fill="#b6d7c3" stroke="#4b443b" stroke-width=".08"><title>Erste Hilfe, 26 m²</title></polygon>
+<polygon points="16.55,101.46 16.55,107.04 12.25,107.04 12.25,101.46" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 24 m²</title></polygon>
+<polygon points="16.55,120.34 16.55,125.91 12.25,125.91 12.25,120.34" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 24 m²</title></polygon>
+<polygon points="187.45,120.34 187.45,125.91 191.75,125.91 191.75,120.34" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 24 m²</title></polygon>
+<polygon points="16.55,82.59 16.55,88.16 12.25,88.16 12.25,82.59" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 24 m²</title></polygon>
+<polygon points="187.45,82.59 187.45,88.16 191.75,88.16 191.75,82.59" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 24 m²</title></polygon>
+<polygon points="187.45,101.46 187.45,106.70 191.75,106.70 191.75,101.46" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 23 m²</title></polygon>
+<polygon points="31.21,168.97 26.52,165.23 24.27,168.04 28.96,171.78" fill="#ebc39c" stroke="#4b443b" stroke-width=".08"><title>Kiosk, 22 m²</title></polygon>
+<polygon points="81.70,47.40 84.10,47.40 84.10,44.50 81.70,44.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="182.10,85.45 182.10,87.85 185.00,87.85 185.00,85.45" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="182.10,130.75 182.10,133.15 185.00,133.15 185.00,130.75" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="182.10,76.55 182.10,78.95 185.00,78.95 185.00,76.55" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="21.90,82.93 21.90,85.33 19.00,85.33 19.00,82.93" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="96.95,47.40 99.35,47.40 99.35,44.50 96.95,44.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="98.35,168.60 100.75,168.60 100.75,171.50 98.35,171.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="113.35,168.60 115.75,168.60 115.75,171.50 113.35,171.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="89.45,168.60 91.85,168.60 91.85,171.50 89.45,171.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="104.45,168.60 106.85,168.60 106.85,171.50 104.45,171.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="90.60,47.40 93.00,47.40 93.00,44.50 90.60,44.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="112.20,47.40 114.60,47.40 114.60,44.50 112.20,44.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="182.10,100.55 182.10,102.95 185.00,102.95 185.00,100.55" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="182.10,115.65 182.10,118.05 185.00,118.05 185.00,115.65" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="182.10,91.65 182.10,94.05 185.00,94.05 185.00,91.65" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="182.10,121.85 182.10,124.25 185.00,124.25 185.00,121.85" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="105.85,47.40 108.25,47.40 108.25,44.50 105.85,44.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="68.35,168.60 70.75,168.60 70.75,171.50 68.35,171.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="83.35,168.60 85.75,168.60 85.75,171.50 83.35,171.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="128.35,168.60 130.75,168.60 130.75,171.50 128.35,171.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="143.35,168.60 145.75,168.60 145.75,171.50 143.35,171.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="59.45,168.60 61.85,168.60 61.85,171.50 59.45,171.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="74.45,168.60 76.85,168.60 76.85,171.50 74.45,171.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="60.10,47.40 62.50,47.40 62.50,44.50 60.10,44.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="75.35,47.40 77.75,47.40 77.75,44.50 75.35,44.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="121.10,47.40 123.50,47.40 123.50,44.50 121.10,44.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="136.35,47.40 138.75,47.40 138.75,44.50 136.35,44.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="151.60,47.40 154.00,47.40 154.00,44.50 151.60,44.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="51.20,47.40 53.60,47.40 53.60,44.50 51.20,44.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="66.45,47.40 68.85,47.40 68.85,44.50 66.45,44.50" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>WC barrierefrei, 7 m²</title></polygon>
+<polygon points="16.30,66.70 16.30,69.24 13.80,69.24 13.80,66.70" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="16.30,139.26 16.30,141.80 13.80,141.80 13.80,139.26" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="187.70,66.70 187.70,69.24 190.20,69.24 190.20,66.70" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="187.70,139.26 187.70,141.80 190.20,141.80 190.20,139.26" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="41.15,37.80 43.60,37.80 43.60,35.30 41.15,35.30" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="160.40,37.80 162.85,37.80 162.85,35.30 160.40,35.30" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="49.70,175.70 52.10,175.70 52.10,178.20 49.70,178.20" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="52.20,175.70 54.60,175.70 54.60,178.20 52.20,178.20" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="151.90,175.70 154.30,175.70 154.30,178.20 151.90,178.20" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="149.40,175.70 151.80,175.70 151.80,178.20 149.40,178.20" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<path d="M69.28 174.00L82.22 174.00" stroke="#2c2620" stroke-width=".16"/>
+<path d="M69.28 178.20L69.83 178.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M70.92 178.20L82.22 178.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M69.33 173.95L69.33 178.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M82.17 173.95L82.17 178.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M71.53 174.05L71.53 175.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M71.53 176.70L71.53 178.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M95.53 174.00L108.47 174.00" stroke="#2c2620" stroke-width=".16"/>
+<path d="M95.53 178.20L106.83 178.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M107.92 178.20L108.47 178.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M95.58 173.95L95.58 178.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M108.42 173.95L108.42 178.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M106.22 174.05L106.22 175.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M106.22 176.70L106.22 178.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M121.78 174.00L134.72 174.00" stroke="#2c2620" stroke-width=".16"/>
+<path d="M121.78 178.20L122.33 178.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M123.42 178.20L134.72 178.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M121.83 173.95L121.83 178.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M134.68 173.95L134.68 178.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M124.03 174.05L124.03 175.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M124.03 176.70L124.03 178.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M50.20 171.15L50.60 171.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M52.00 171.15L55.92 171.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M50.20 175.55L55.92 175.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M50.25 171.10L50.25 175.60" stroke="#2c2620" stroke-width=".16"/>
+<path d="M55.88 171.10L55.88 175.60" stroke="#2c2620" stroke-width=".16"/>
+<path d="M148.07 171.15L148.47 171.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M149.88 171.15L153.80 171.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M148.07 175.55L153.80 175.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M148.12 171.10L148.12 175.60" stroke="#2c2620" stroke-width=".16"/>
+<path d="M153.75 171.10L153.75 175.60" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.50 82.59L16.50 83.14" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.50 84.24L16.50 88.16" stroke="#2c2620" stroke-width=".16"/>
+<path d="M12.30 82.59L12.30 88.16" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.55 82.64L12.25 82.64" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.55 88.11L12.25 88.11" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.45 84.84L15.00 84.84" stroke="#2c2620" stroke-width=".16"/>
+<path d="M13.80 84.84L12.35 84.84" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.50 101.46L16.50 102.01" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.50 103.11L16.50 107.04" stroke="#2c2620" stroke-width=".16"/>
+<path d="M12.30 101.46L12.30 107.04" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.55 101.51L12.25 101.51" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.55 106.99L12.25 106.99" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.45 103.71L15.00 103.71" stroke="#2c2620" stroke-width=".16"/>
+<path d="M13.80 103.71L12.35 103.71" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.50 120.34L16.50 120.89" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.50 121.99L16.50 125.91" stroke="#2c2620" stroke-width=".16"/>
+<path d="M12.30 120.34L12.30 125.91" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.55 120.39L12.25 120.39" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.55 125.86L12.25 125.86" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.45 122.59L15.00 122.59" stroke="#2c2620" stroke-width=".16"/>
+<path d="M13.80 122.59L12.35 122.59" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.50 82.59L187.50 83.14" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.50 84.24L187.50 88.16" stroke="#2c2620" stroke-width=".16"/>
+<path d="M191.70 82.59L191.70 88.16" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.45 82.64L191.75 82.64" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.45 88.11L191.75 88.11" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.55 84.84L189.00 84.84" stroke="#2c2620" stroke-width=".16"/>
+<path d="M190.20 84.84L191.65 84.84" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.50 101.46L187.50 105.05" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.50 106.15L187.50 106.70" stroke="#2c2620" stroke-width=".16"/>
+<path d="M191.70 101.46L191.70 106.70" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.45 101.51L191.75 101.51" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.45 106.65L191.75 106.65" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.55 104.45L189.00 104.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M190.20 104.45L191.65 104.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.50 120.34L187.50 120.89" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.50 121.99L187.50 125.91" stroke="#2c2620" stroke-width=".16"/>
+<path d="M191.70 120.34L191.70 125.91" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.45 120.39L191.75 120.39" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.45 125.86L191.75 125.86" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.55 122.59L189.00 122.59" stroke="#2c2620" stroke-width=".16"/>
+<path d="M190.20 122.59L191.65 122.59" stroke="#2c2620" stroke-width=".16"/>
+<path d="M38.40 172.33L37.91 172.09" stroke="#2c2620" stroke-width=".16"/>
+<path d="M36.92 171.61L32.01 169.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M36.58 176.11L30.18 173.03" stroke="#2c2620" stroke-width=".16"/>
+<path d="M38.38 172.26L36.51 176.13" stroke="#2c2620" stroke-width=".16"/>
+<path d="M32.07 169.22L30.21 173.10" stroke="#2c2620" stroke-width=".16"/>
+<path d="M36.35 171.40L35.72 172.70" stroke="#2c2620" stroke-width=".16"/>
+<path d="M35.20 173.78L34.57 175.09" stroke="#2c2620" stroke-width=".16"/>
+<path d="M25.95 164.70L25.61 164.27" stroke="#2c2620" stroke-width=".16"/>
+<path d="M24.92 163.41L21.53 159.14" stroke="#2c2620" stroke-width=".16"/>
+<path d="M22.67 167.31L18.24 161.76" stroke="#2c2620" stroke-width=".16"/>
+<path d="M25.96 164.63L22.60 167.31" stroke="#2c2620" stroke-width=".16"/>
+<path d="M21.60 159.15L18.23 161.83" stroke="#2c2620" stroke-width=".16"/>
+<path d="M24.51 162.97L23.38 163.87" stroke="#2c2620" stroke-width=".16"/>
+<path d="M22.44 164.62L21.30 165.52" stroke="#2c2620" stroke-width=".16"/>
+<path d="M28.99 171.74L24.30 168.00" stroke="#2c2620" stroke-width=".16"/>
+<path d="M31.17 168.94L28.92 171.75" stroke="#2c2620" stroke-width=".16"/>
+<path d="M26.56 165.26L24.31 168.07" stroke="#2c2620" stroke-width=".16"/>
+<path d="M31.02 169.20L27.03 166.02" stroke="#2c2620" stroke-width=".16"/>
+<path d="M62.90 35.40L63.45 35.40" stroke="#2c2620" stroke-width=".16"/>
+<path d="M64.55 35.40L80.10 35.40" stroke="#2c2620" stroke-width=".16"/>
+<path d="M62.90 31.20L80.10 31.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M62.95 35.45L62.95 31.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M80.05 35.45L80.05 31.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M65.15 35.35L65.15 33.90" stroke="#2c2620" stroke-width=".16"/>
+<path d="M65.15 32.70L65.15 31.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M123.90 35.40L139.45 35.40" stroke="#2c2620" stroke-width=".16"/>
+<path d="M140.55 35.40L141.10 35.40" stroke="#2c2620" stroke-width=".16"/>
+<path d="M123.90 31.20L141.10 31.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M123.95 35.45L123.95 31.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M141.05 35.45L141.05 31.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M138.85 35.35L138.85 33.90" stroke="#2c2620" stroke-width=".16"/>
+<path d="M138.85 32.70L138.85 31.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M68.35 168.65L70.75 168.65" stroke="#2c2620" stroke-width=".16"/>
+<path d="M68.35 171.45L68.60 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M69.60 171.45L70.75 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M68.40 168.60L68.40 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M70.70 168.60L70.70 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M83.35 168.65L85.75 168.65" stroke="#2c2620" stroke-width=".16"/>
+<path d="M83.35 171.45L83.60 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M84.60 171.45L85.75 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M83.40 168.60L83.40 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M85.70 168.60L85.70 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M98.35 168.65L100.75 168.65" stroke="#2c2620" stroke-width=".16"/>
+<path d="M98.35 171.45L98.60 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M99.60 171.45L100.75 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M98.40 168.60L98.40 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M100.70 168.60L100.70 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M113.35 168.65L115.75 168.65" stroke="#2c2620" stroke-width=".16"/>
+<path d="M113.35 171.45L113.60 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M114.60 171.45L115.75 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M113.40 168.60L113.40 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M115.70 168.60L115.70 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M128.35 168.65L130.75 168.65" stroke="#2c2620" stroke-width=".16"/>
+<path d="M128.35 171.45L128.60 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M129.60 171.45L130.75 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M128.40 168.60L128.40 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M130.70 168.60L130.70 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M143.35 168.65L145.75 168.65" stroke="#2c2620" stroke-width=".16"/>
+<path d="M143.35 171.45L143.60 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M144.60 171.45L145.75 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M143.40 168.60L143.40 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M145.70 168.60L145.70 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M59.45 168.65L61.85 168.65" stroke="#2c2620" stroke-width=".16"/>
+<path d="M59.45 171.45L59.70 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M60.70 171.45L61.85 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M59.50 168.60L59.50 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M61.80 168.60L61.80 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M74.45 168.65L76.85 168.65" stroke="#2c2620" stroke-width=".16"/>
+<path d="M74.45 171.45L74.70 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M75.70 171.45L76.85 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M74.50 168.60L74.50 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M76.80 168.60L76.80 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M89.45 168.65L91.85 168.65" stroke="#2c2620" stroke-width=".16"/>
+<path d="M89.45 171.45L89.70 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M90.70 171.45L91.85 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M89.50 168.60L89.50 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M91.80 168.60L91.80 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M104.45 168.65L106.85 168.65" stroke="#2c2620" stroke-width=".16"/>
+<path d="M104.45 171.45L104.70 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M105.70 171.45L106.85 171.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M104.50 168.60L104.50 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M106.80 168.60L106.80 171.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M60.10 47.35L62.50 47.35" stroke="#2c2620" stroke-width=".16"/>
+<path d="M60.10 44.55L60.35 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M61.35 44.55L62.50 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M60.15 47.40L60.15 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M62.45 47.40L62.45 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M75.35 47.35L77.75 47.35" stroke="#2c2620" stroke-width=".16"/>
+<path d="M75.35 44.55L75.60 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M76.60 44.55L77.75 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M75.40 47.40L75.40 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M77.70 47.40L77.70 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M90.60 47.35L93.00 47.35" stroke="#2c2620" stroke-width=".16"/>
+<path d="M90.60 44.55L90.85 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M91.85 44.55L93.00 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M90.65 47.40L90.65 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M92.95 47.40L92.95 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M105.85 47.35L108.25 47.35" stroke="#2c2620" stroke-width=".16"/>
+<path d="M105.85 44.55L106.10 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M107.10 44.55L108.25 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M105.90 47.40L105.90 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M108.20 47.40L108.20 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M121.10 47.35L123.50 47.35" stroke="#2c2620" stroke-width=".16"/>
+<path d="M121.10 44.55L121.35 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M122.35 44.55L123.50 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M121.15 47.40L121.15 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M123.45 47.40L123.45 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M136.35 47.35L138.75 47.35" stroke="#2c2620" stroke-width=".16"/>
+<path d="M136.35 44.55L136.60 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M137.60 44.55L138.75 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M136.40 47.40L136.40 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M138.70 47.40L138.70 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M151.60 47.35L154.00 47.35" stroke="#2c2620" stroke-width=".16"/>
+<path d="M151.60 44.55L151.85 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M152.85 44.55L154.00 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M151.65 47.40L151.65 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M153.95 47.40L153.95 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M51.20 47.35L53.60 47.35" stroke="#2c2620" stroke-width=".16"/>
+<path d="M51.20 44.55L51.45 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M52.45 44.55L53.60 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M51.25 47.40L51.25 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M53.55 47.40L53.55 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M66.45 47.35L68.85 47.35" stroke="#2c2620" stroke-width=".16"/>
+<path d="M66.45 44.55L66.70 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M67.70 44.55L68.85 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M66.50 47.40L66.50 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M68.80 47.40L68.80 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M81.70 47.35L84.10 47.35" stroke="#2c2620" stroke-width=".16"/>
+<path d="M81.70 44.55L81.95 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M82.95 44.55L84.10 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M81.75 47.40L81.75 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M84.05 47.40L84.05 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M96.95 47.35L99.35 47.35" stroke="#2c2620" stroke-width=".16"/>
+<path d="M96.95 44.55L97.20 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M98.20 44.55L99.35 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M97.00 47.40L97.00 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M99.30 47.40L99.30 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M112.20 47.35L114.60 47.35" stroke="#2c2620" stroke-width=".16"/>
+<path d="M112.20 44.55L112.45 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M113.45 44.55L114.60 44.55" stroke="#2c2620" stroke-width=".16"/>
+<path d="M112.25 47.40L112.25 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M114.55 47.40L114.55 44.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.15 85.45L182.15 87.85" stroke="#2c2620" stroke-width=".16"/>
+<path d="M184.95 85.45L184.95 85.70" stroke="#2c2620" stroke-width=".16"/>
+<path d="M184.95 86.70L184.95 87.85" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.10 85.50L185.00 85.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.10 87.80L185.00 87.80" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.15 100.55L182.15 102.95" stroke="#2c2620" stroke-width=".16"/>
+<path d="M184.95 100.55L184.95 100.80" stroke="#2c2620" stroke-width=".16"/>
+<path d="M184.95 101.80L184.95 102.95" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.10 100.60L185.00 100.60" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.10 102.90L185.00 102.90" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.15 115.65L182.15 118.05" stroke="#2c2620" stroke-width=".16"/>
+<path d="M184.95 115.65L184.95 115.90" stroke="#2c2620" stroke-width=".16"/>
+<path d="M184.95 116.90L184.95 118.05" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.10 115.70L185.00 115.70" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.10 118.00L185.00 118.00" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.15 130.75L182.15 133.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M184.95 130.75L184.95 131.00" stroke="#2c2620" stroke-width=".16"/>
+<path d="M184.95 132.00L184.95 133.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.10 130.80L185.00 130.80" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.10 133.10L185.00 133.10" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.15 76.55L182.15 78.95" stroke="#2c2620" stroke-width=".16"/>
+<path d="M184.95 76.55L184.95 76.80" stroke="#2c2620" stroke-width=".16"/>
+<path d="M184.95 77.80L184.95 78.95" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.10 76.60L185.00 76.60" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.10 78.90L185.00 78.90" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.15 91.65L182.15 94.05" stroke="#2c2620" stroke-width=".16"/>
+<path d="M184.95 91.65L184.95 91.90" stroke="#2c2620" stroke-width=".16"/>
+<path d="M184.95 92.90L184.95 94.05" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.10 91.70L185.00 91.70" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.10 94.00L185.00 94.00" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.15 121.85L182.15 124.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M184.95 121.85L184.95 122.10" stroke="#2c2620" stroke-width=".16"/>
+<path d="M184.95 123.10L184.95 124.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.10 121.90L185.00 121.90" stroke="#2c2620" stroke-width=".16"/>
+<path d="M182.10 124.20L185.00 124.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M21.85 82.93L21.85 85.33" stroke="#2c2620" stroke-width=".16"/>
+<path d="M19.05 82.93L19.05 83.18" stroke="#2c2620" stroke-width=".16"/>
+<path d="M19.05 84.18L19.05 85.33" stroke="#2c2620" stroke-width=".16"/>
+<path d="M21.90 82.98L19.00 82.98" stroke="#2c2620" stroke-width=".16"/>
+<path d="M21.90 85.28L19.00 85.28" stroke="#2c2620" stroke-width=".16"/>
+<text font-size="1.90" text-anchor="middle" fill="#1f1b16"><tspan x="75.75" y="176.76">Herren</tspan></text>
+<text font-size="1.90" text-anchor="middle" fill="#1f1b16"><tspan x="102.00" y="176.76">Damen</tspan></text>
+<text font-size="1.90" text-anchor="middle" fill="#1f1b16"><tspan x="128.25" y="176.76">Herren</tspan></text>
+<text font-size="0.70" text-anchor="middle" fill="#1f1b16"><tspan x="50.90" y="177.19">Aufzug</tspan></text>
+<text font-size="0.70" text-anchor="middle" fill="#1f1b16"><tspan x="53.40" y="177.19">Aufzug</tspan></text>
+<text font-size="1.80" text-anchor="middle" fill="#1f1b16"><tspan x="53.06" y="173.03">Erste</tspan><tspan x="53.06" y="174.92">Hilfe</tspan></text>
+<text font-size="0.70" text-anchor="middle" fill="#1f1b16"><tspan x="153.10" y="177.19">Aufzug</tspan></text>
+<text font-size="0.70" text-anchor="middle" fill="#1f1b16"><tspan x="150.60" y="177.19">Aufzug</tspan></text>
+<text font-size="1.80" text-anchor="middle" fill="#1f1b16"><tspan x="150.94" y="173.03">Erste</tspan><tspan x="150.94" y="174.92">Hilfe</tspan></text>
+<text font-size="1.50" text-anchor="middle" fill="#1f1b16"><tspan x="14.40" y="85.90">Damen</tspan></text>
+<text font-size="1.25" text-anchor="middle" fill="#1f1b16"><tspan x="14.40" y="104.69">Herren</tspan></text>
+<text font-size="1.50" text-anchor="middle" fill="#1f1b16"><tspan x="14.40" y="123.65">Damen</tspan></text>
+<text font-size="0.73" text-anchor="middle" fill="#1f1b16"><tspan x="15.05" y="68.22">Aufzug</tspan></text>
+<text font-size="0.73" text-anchor="middle" fill="#1f1b16"><tspan x="15.05" y="140.79">Aufzug</tspan></text>
+<text font-size="1.50" text-anchor="middle" fill="#1f1b16"><tspan x="189.60" y="85.90">Damen</tspan></text>
+<text font-size="1.25" text-anchor="middle" fill="#1f1b16"><tspan x="189.60" y="104.52">Herren</tspan></text>
+<text font-size="1.50" text-anchor="middle" fill="#1f1b16"><tspan x="189.60" y="123.65">Damen</tspan></text>
+<text font-size="0.73" text-anchor="middle" fill="#1f1b16"><tspan x="188.95" y="68.22">Aufzug</tspan></text>
+<text font-size="0.73" text-anchor="middle" fill="#1f1b16"><tspan x="188.95" y="140.79">Aufzug</tspan></text>
+<text font-size="1.90" text-anchor="middle" fill="#1f1b16"><tspan x="34.29" y="173.34">Damen</tspan></text>
+<text font-size="1.68" text-anchor="middle" fill="#1f1b16"><tspan x="22.10" y="163.82">Herren</tspan></text>
+<text font-size="1.70" text-anchor="middle" fill="#1f1b16"><tspan x="27.74" y="169.10">Kiosk</tspan></text>
+<text font-size="1.90" text-anchor="middle" fill="#1f1b16"><tspan x="71.50" y="33.96">Damen</tspan></text>
+<text font-size="1.90" text-anchor="middle" fill="#1f1b16"><tspan x="132.50" y="33.96">Herren</tspan></text>
+<text font-size="0.71" text-anchor="middle" fill="#1f1b16"><tspan x="42.38" y="36.80">Aufzug</tspan></text>
+<text font-size="0.71" text-anchor="middle" fill="#1f1b16"><tspan x="161.62" y="36.80">Aufzug</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="69.55" y="169.95">WC</tspan><tspan x="69.55" y="170.53">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="84.55" y="169.95">WC</tspan><tspan x="84.55" y="170.53">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="99.55" y="169.95">WC</tspan><tspan x="99.55" y="170.53">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="114.55" y="169.95">WC</tspan><tspan x="114.55" y="170.53">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="129.55" y="169.95">WC</tspan><tspan x="129.55" y="170.53">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="144.55" y="169.95">WC</tspan><tspan x="144.55" y="170.53">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="60.65" y="169.95">WC</tspan><tspan x="60.65" y="170.53">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="75.65" y="169.95">WC</tspan><tspan x="75.65" y="170.53">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="90.65" y="169.95">WC</tspan><tspan x="90.65" y="170.53">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="105.65" y="169.95">WC</tspan><tspan x="105.65" y="170.53">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="61.30" y="45.85">WC</tspan><tspan x="61.30" y="46.43">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="76.55" y="45.85">WC</tspan><tspan x="76.55" y="46.43">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="91.80" y="45.85">WC</tspan><tspan x="91.80" y="46.43">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="107.05" y="45.85">WC</tspan><tspan x="107.05" y="46.43">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="122.30" y="45.85">WC</tspan><tspan x="122.30" y="46.43">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="137.55" y="45.85">WC</tspan><tspan x="137.55" y="46.43">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="152.80" y="45.85">WC</tspan><tspan x="152.80" y="46.43">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="52.40" y="45.85">WC</tspan><tspan x="52.40" y="46.43">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="67.65" y="45.85">WC</tspan><tspan x="67.65" y="46.43">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="82.90" y="45.85">WC</tspan><tspan x="82.90" y="46.43">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="98.15" y="45.85">WC</tspan><tspan x="98.15" y="46.43">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="113.40" y="45.85">WC</tspan><tspan x="113.40" y="46.43">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="183.55" y="86.55">WC</tspan><tspan x="183.55" y="87.13">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="183.55" y="101.65">WC</tspan><tspan x="183.55" y="102.23">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="183.55" y="116.75">WC</tspan><tspan x="183.55" y="117.33">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="183.55" y="131.85">WC</tspan><tspan x="183.55" y="132.43">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="183.55" y="77.65">WC</tspan><tspan x="183.55" y="78.23">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="183.55" y="92.75">WC</tspan><tspan x="183.55" y="93.33">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="183.55" y="122.95">WC</tspan><tspan x="183.55" y="123.53">barrierefrei</tspan></text>
+<text font-size="0.55" text-anchor="middle" fill="#1f1b16"><tspan x="20.45" y="84.04">WC</tspan><tspan x="20.45" y="84.61">barrierefrei</tspan></text>
+<text x="3" y="8" font-size="3" font-weight="bold" fill="#1f1b16">Umlauf 2</text>
+<polygon points="49.50,335.50 154.50,335.50 154.50,365.30 49.50,365.30" fill="#e9e3d7"/>
+<polygon points="56.02,360.10 69.22,360.10 69.22,365.30 56.02,365.30" fill="#cfc6b4"/>
+<polygon points="82.28,360.10 95.47,360.10 95.47,365.30 82.28,365.30" fill="#cfc6b4"/>
+<polygon points="108.53,360.10 121.72,360.10 121.72,365.30 108.53,365.30" fill="#cfc6b4"/>
+<polygon points="134.78,360.10 147.97,360.10 147.97,365.30 134.78,365.30" fill="#cfc6b4"/>
+<polygon points="41.00,252.50 163.00,252.50 163.00,216.10 41.00,216.10" fill="#e9e3d7"/>
+<polygon points="49.65,221.30 62.85,221.30 62.85,216.10 49.65,216.10" fill="#cfc6b4"/>
+<polygon points="80.15,221.30 93.35,221.30 93.35,216.10 80.15,216.10" fill="#cfc6b4"/>
+<polygon points="110.65,221.30 123.85,221.30 123.85,216.10 110.65,216.10" fill="#cfc6b4"/>
+<polygon points="141.15,221.30 154.35,221.30 154.35,216.10 141.15,216.10" fill="#cfc6b4"/>
+<polygon points="163.00,252.50 163.00,328.00 192.80,328.00 192.80,252.50" fill="#e9e3d7"/>
+<polygon points="187.60,255.34 187.60,268.54 192.80,268.54 192.80,255.34" fill="#cfc6b4"/>
+<polygon points="187.60,274.21 187.60,287.41 192.80,287.41 192.80,274.21" fill="#cfc6b4"/>
+<polygon points="187.60,293.09 187.60,306.29 192.80,306.29 192.80,293.09" fill="#cfc6b4"/>
+<polygon points="187.60,311.96 187.60,325.16 192.80,325.16 192.80,311.96" fill="#cfc6b4"/>
+<polygon points="41.00,252.50 41.00,328.00 11.20,328.00 11.20,252.50" fill="#e9e3d7"/>
+<polygon points="16.40,255.34 16.40,268.54 11.20,268.54 11.20,255.34" fill="#cfc6b4"/>
+<polygon points="16.40,274.21 16.40,287.41 11.20,287.41 11.20,274.21" fill="#cfc6b4"/>
+<polygon points="16.40,293.09 16.40,306.29 11.20,306.29 11.20,293.09" fill="#cfc6b4"/>
+<polygon points="16.40,311.96 16.40,325.16 11.20,325.16 11.20,311.96" fill="#cfc6b4"/>
+<polygon points="49.50,335.50 48.94,335.48 48.39,335.44 47.84,335.36 47.30,335.24 46.77,335.10 46.25,334.93 45.74,334.73 45.25,334.50 44.78,334.24 44.33,333.95 43.90,333.64 43.49,333.30 43.11,332.95 42.76,332.57 42.43,332.17 42.14,331.75 41.88,331.32 41.65,330.87 41.45,330.41 41.29,329.94 41.16,329.46 41.07,328.98 41.02,328.49 41.00,328.00 11.20,328.00 11.28,330.44 11.53,332.87 11.94,335.28 12.51,337.65 13.23,339.99 14.12,342.27 15.15,344.50 16.33,346.65 17.65,348.72 19.11,350.71 20.70,352.59 22.42,354.38 24.25,356.04 26.18,357.59 28.22,359.01 30.35,360.30 32.56,361.45 34.84,362.46 37.19,363.32 39.59,364.03 42.03,364.58 44.50,364.98 47.00,365.22 49.50,365.30" fill="#e9e3d7"/>
+<polygon points="49.50,260.00 154.50,260.00 154.50,328.00 49.50,328.00" fill="#a9c58b"/>
+<polygon points="28.63,249.32 27.95,249.71 27.18,249.71 26.50,249.32 14.84,237.65 14.00,236.60 13.42,235.39 13.12,234.08 13.12,232.74 13.42,231.43 14.00,230.22 14.84,229.17 21.63,222.38 21.80,222.27 22.01,222.27 22.19,222.38 37.82,238.00 38.21,238.68 38.21,239.45 37.82,240.13" fill="#e9e3d7"/>
+<polygon points="175.37,249.32 176.05,249.71 176.82,249.71 177.50,249.32 189.16,237.65 190.00,236.60 190.58,235.39 190.88,234.08 190.88,232.74 190.58,231.43 190.00,230.22 189.16,229.17 182.37,222.38 182.20,222.27 181.99,222.27 181.81,222.38 166.18,238.00 165.79,238.68 165.79,239.45 166.18,240.13" fill="#e9e3d7"/>
+<polygon points="95.53,359.95 108.47,359.95 108.47,364.25 95.53,364.25" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 56 m²</title></polygon>
+<polygon points="69.28,359.95 82.22,359.95 82.22,364.25 69.28,364.25" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 56 m²</title></polygon>
+<polygon points="121.78,359.95 134.72,359.95 134.72,364.25 121.78,364.25" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 56 m²</title></polygon>
+<polygon points="123.90,221.45 132.90,221.45 132.90,217.15 123.90,217.15" fill="#ebc39c" stroke="#4b443b" stroke-width=".08"><title>VIP-Küche, 39 m²</title></polygon>
+<polygon points="132.90,221.45 141.10,221.45 141.10,217.15 132.90,217.15" fill="#c0a7c0" stroke="#4b443b" stroke-width=".08"><title>Logenservice, 35 m²</title></polygon>
+<polygon points="38.42,358.28 32.03,355.20 30.16,359.07 36.56,362.16" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 31 m²</title></polygon>
+<polygon points="25.99,350.66 21.56,345.11 18.20,347.79 22.63,353.35" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 31 m²</title></polygon>
+<polygon points="62.90,221.45 68.90,221.45 68.90,217.15 62.90,217.15" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 26 m²</title></polygon>
+<polygon points="68.90,221.45 74.90,221.45 74.90,217.15 68.90,217.15" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 26 m²</title></polygon>
+<polygon points="16.55,287.46 16.55,293.04 12.25,293.04 12.25,287.46" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 24 m²</title></polygon>
+<polygon points="16.55,306.34 16.55,311.91 12.25,311.91 12.25,306.34" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 24 m²</title></polygon>
+<polygon points="187.45,306.34 187.45,311.91 191.75,311.91 191.75,306.34" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 24 m²</title></polygon>
+<polygon points="16.55,268.59 16.55,274.16 12.25,274.16 12.25,268.59" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 24 m²</title></polygon>
+<polygon points="187.45,268.59 187.45,274.16 191.75,274.16 191.75,268.59" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 24 m²</title></polygon>
+<polygon points="187.45,287.46 187.45,292.70 191.75,292.70 191.75,287.46" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 23 m²</title></polygon>
+<polygon points="74.90,221.45 80.10,221.45 80.10,217.15 74.90,217.15" fill="#c0a7c0" stroke="#4b443b" stroke-width=".08"><title>Garderobe, 22 m²</title></polygon>
+<polygon points="31.21,354.97 26.52,351.23 24.27,354.04 28.96,357.78" fill="#ebc39c" stroke="#4b443b" stroke-width=".08"><title>Kiosk, 22 m²</title></polygon>
+<polygon points="16.30,252.70 16.30,255.24 13.80,255.24 13.80,252.70" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="16.30,325.26 16.30,327.80 13.80,327.80 13.80,325.26" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="187.70,252.70 187.70,255.24 190.20,255.24 190.20,252.70" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="187.70,325.26 187.70,327.80 190.20,327.80 190.20,325.26" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="41.15,223.80 43.60,223.80 43.60,221.30 41.15,221.30" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="160.40,223.80 162.85,223.80 162.85,221.30 160.40,221.30" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="49.70,361.70 52.10,361.70 52.10,364.20 49.70,364.20" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="52.20,361.70 54.60,361.70 54.60,364.20 52.20,364.20" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="151.90,361.70 154.30,361.70 154.30,364.20 151.90,364.20" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<polygon points="149.40,361.70 151.80,361.70 151.80,364.20 149.40,364.20" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 6 m²</title></polygon>
+<path d="M69.28 360.00L82.22 360.00" stroke="#2c2620" stroke-width=".16"/>
+<path d="M69.28 364.20L69.83 364.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M70.92 364.20L82.22 364.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M69.33 359.95L69.33 364.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M82.17 359.95L82.17 364.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M71.53 360.05L71.53 361.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M71.53 362.70L71.53 364.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M95.53 360.00L108.47 360.00" stroke="#2c2620" stroke-width=".16"/>
+<path d="M95.53 364.20L96.08 364.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M97.17 364.20L108.47 364.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M95.58 359.95L95.58 364.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M108.42 359.95L108.42 364.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M97.78 360.05L97.78 361.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M97.78 362.70L97.78 364.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M121.78 360.00L134.72 360.00" stroke="#2c2620" stroke-width=".16"/>
+<path d="M121.78 364.20L133.07 364.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M134.18 364.20L134.72 364.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M121.83 359.95L121.83 364.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M134.68 359.95L134.68 364.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M132.47 360.05L132.47 361.50" stroke="#2c2620" stroke-width=".16"/>
+<path d="M132.47 362.70L132.47 364.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.50 268.59L16.50 269.14" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.50 270.24L16.50 274.16" stroke="#2c2620" stroke-width=".16"/>
+<path d="M12.30 268.59L12.30 274.16" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.55 268.64L12.25 268.64" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.55 274.11L12.25 274.11" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.45 270.84L15.00 270.84" stroke="#2c2620" stroke-width=".16"/>
+<path d="M13.80 270.84L12.35 270.84" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.50 287.46L16.50 288.01" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.50 289.11L16.50 293.04" stroke="#2c2620" stroke-width=".16"/>
+<path d="M12.30 287.46L12.30 293.04" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.55 287.51L12.25 287.51" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.55 292.99L12.25 292.99" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.45 289.71L15.00 289.71" stroke="#2c2620" stroke-width=".16"/>
+<path d="M13.80 289.71L12.35 289.71" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.50 306.34L16.50 306.89" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.50 307.99L16.50 311.91" stroke="#2c2620" stroke-width=".16"/>
+<path d="M12.30 306.34L12.30 311.91" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.55 306.39L12.25 306.39" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.55 311.86L12.25 311.86" stroke="#2c2620" stroke-width=".16"/>
+<path d="M16.45 308.59L15.00 308.59" stroke="#2c2620" stroke-width=".16"/>
+<path d="M13.80 308.59L12.35 308.59" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.50 268.59L187.50 269.14" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.50 270.24L187.50 274.16" stroke="#2c2620" stroke-width=".16"/>
+<path d="M191.70 268.59L191.70 274.16" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.45 268.64L191.75 268.64" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.45 274.11L191.75 274.11" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.55 270.84L189.00 270.84" stroke="#2c2620" stroke-width=".16"/>
+<path d="M190.20 270.84L191.65 270.84" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.50 287.46L187.50 291.05" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.50 292.15L187.50 292.70" stroke="#2c2620" stroke-width=".16"/>
+<path d="M191.70 287.46L191.70 292.70" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.45 287.51L191.75 287.51" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.45 292.65L191.75 292.65" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.55 290.45L189.00 290.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M190.20 290.45L191.65 290.45" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.50 306.34L187.50 306.89" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.50 307.99L187.50 311.91" stroke="#2c2620" stroke-width=".16"/>
+<path d="M191.70 306.34L191.70 311.91" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.45 306.39L191.75 306.39" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.45 311.86L191.75 311.86" stroke="#2c2620" stroke-width=".16"/>
+<path d="M187.55 308.59L189.00 308.59" stroke="#2c2620" stroke-width=".16"/>
+<path d="M190.20 308.59L191.65 308.59" stroke="#2c2620" stroke-width=".16"/>
+<path d="M38.40 358.33L37.91 358.09" stroke="#2c2620" stroke-width=".16"/>
+<path d="M36.92 357.61L32.01 355.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M36.58 362.11L30.18 359.03" stroke="#2c2620" stroke-width=".16"/>
+<path d="M38.38 358.26L36.51 362.13" stroke="#2c2620" stroke-width=".16"/>
+<path d="M32.07 355.22L30.21 359.10" stroke="#2c2620" stroke-width=".16"/>
+<path d="M36.35 357.40L35.72 358.70" stroke="#2c2620" stroke-width=".16"/>
+<path d="M35.20 359.78L34.57 361.09" stroke="#2c2620" stroke-width=".16"/>
+<path d="M25.95 350.70L25.61 350.27" stroke="#2c2620" stroke-width=".16"/>
+<path d="M24.92 349.41L21.53 345.14" stroke="#2c2620" stroke-width=".16"/>
+<path d="M22.67 353.31L18.24 347.76" stroke="#2c2620" stroke-width=".16"/>
+<path d="M25.96 350.63L22.60 353.31" stroke="#2c2620" stroke-width=".16"/>
+<path d="M21.60 345.15L18.23 347.83" stroke="#2c2620" stroke-width=".16"/>
+<path d="M24.51 348.97L23.38 349.87" stroke="#2c2620" stroke-width=".16"/>
+<path d="M22.44 350.62L21.30 351.52" stroke="#2c2620" stroke-width=".16"/>
+<path d="M28.99 357.74L24.30 354.00" stroke="#2c2620" stroke-width=".16"/>
+<path d="M31.17 354.94L28.92 357.75" stroke="#2c2620" stroke-width=".16"/>
+<path d="M26.56 351.26L24.31 354.07" stroke="#2c2620" stroke-width=".16"/>
+<path d="M31.02 355.20L27.03 352.02" stroke="#2c2620" stroke-width=".16"/>
+<path d="M62.90 221.40L63.45 221.40" stroke="#2c2620" stroke-width=".16"/>
+<path d="M64.55 221.40L68.90 221.40" stroke="#2c2620" stroke-width=".16"/>
+<path d="M62.90 217.20L68.90 217.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M62.95 221.45L62.95 217.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M68.85 221.45L68.85 217.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M65.15 221.35L65.15 219.90" stroke="#2c2620" stroke-width=".16"/>
+<path d="M65.15 218.70L65.15 217.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M68.90 221.40L69.45 221.40" stroke="#2c2620" stroke-width=".16"/>
+<path d="M70.55 221.40L74.90 221.40" stroke="#2c2620" stroke-width=".16"/>
+<path d="M68.90 217.20L74.90 217.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M68.95 221.45L68.95 217.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M74.85 221.45L74.85 217.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M71.15 221.35L71.15 219.90" stroke="#2c2620" stroke-width=".16"/>
+<path d="M71.15 218.70L71.15 217.25" stroke="#2c2620" stroke-width=".16"/>
+<path d="M74.90 217.20L80.10 217.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M74.95 221.45L74.95 217.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M80.05 221.45L80.05 217.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M75.10 221.15L79.00 221.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M123.90 221.40L124.70 221.40" stroke="#2c2620" stroke-width=".16"/>
+<path d="M125.90 221.40L132.90 221.40" stroke="#2c2620" stroke-width=".16"/>
+<path d="M123.90 217.20L132.90 217.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M123.95 221.45L123.95 217.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M132.85 221.45L132.85 217.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M132.90 221.40L133.75 221.40" stroke="#2c2620" stroke-width=".16"/>
+<path d="M134.85 221.40L141.10 221.40" stroke="#2c2620" stroke-width=".16"/>
+<path d="M132.90 217.20L141.10 217.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M132.95 221.45L132.95 217.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M141.05 221.45L141.05 217.15" stroke="#2c2620" stroke-width=".16"/>
+<path d="M49.65 221.46L62.85 221.46" stroke="#2c2620" stroke-width=".16"/>
+<path d="M49.65 221.46L49.65 216.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M62.85 221.46L62.85 216.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M80.15 221.46L93.35 221.46" stroke="#2c2620" stroke-width=".16"/>
+<path d="M80.15 221.46L80.15 216.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M93.35 221.46L93.35 216.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M110.65 221.46L123.85 221.46" stroke="#2c2620" stroke-width=".16"/>
+<path d="M110.65 221.46L110.65 216.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M123.85 221.46L123.85 216.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M141.15 221.46L154.35 221.46" stroke="#2c2620" stroke-width=".16"/>
+<path d="M141.15 221.46L141.15 216.20" stroke="#2c2620" stroke-width=".16"/>
+<path d="M154.35 221.46L154.35 216.20" stroke="#2c2620" stroke-width=".16"/>
+<text font-size="1.90" text-anchor="middle" fill="#1f1b16"><tspan x="75.75" y="362.77">Damen</tspan></text>
+<text font-size="1.90" text-anchor="middle" fill="#1f1b16"><tspan x="102.00" y="362.77">Herren</tspan></text>
+<text font-size="1.90" text-anchor="middle" fill="#1f1b16"><tspan x="128.25" y="362.77">Damen</tspan></text>
+<text font-size="0.70" text-anchor="middle" fill="#1f1b16"><tspan x="50.90" y="363.19">Aufzug</tspan></text>
+<text font-size="0.70" text-anchor="middle" fill="#1f1b16"><tspan x="53.40" y="363.19">Aufzug</tspan></text>
+<text font-size="0.70" text-anchor="middle" fill="#1f1b16"><tspan x="153.10" y="363.19">Aufzug</tspan></text>
+<text font-size="0.70" text-anchor="middle" fill="#1f1b16"><tspan x="150.60" y="363.19">Aufzug</tspan></text>
+<text font-size="1.25" text-anchor="middle" fill="#1f1b16"><tspan x="14.40" y="271.81">Herren</tspan></text>
+<text font-size="1.50" text-anchor="middle" fill="#1f1b16"><tspan x="14.40" y="290.77">Damen</tspan></text>
+<text font-size="1.25" text-anchor="middle" fill="#1f1b16"><tspan x="14.40" y="309.56">Herren</tspan></text>
+<text font-size="0.73" text-anchor="middle" fill="#1f1b16"><tspan x="15.05" y="254.22">Aufzug</tspan></text>
+<text font-size="0.73" text-anchor="middle" fill="#1f1b16"><tspan x="15.05" y="326.79">Aufzug</tspan></text>
+<text font-size="1.25" text-anchor="middle" fill="#1f1b16"><tspan x="189.60" y="271.81">Herren</tspan></text>
+<text font-size="1.50" text-anchor="middle" fill="#1f1b16"><tspan x="189.60" y="290.61">Damen</tspan></text>
+<text font-size="1.25" text-anchor="middle" fill="#1f1b16"><tspan x="189.60" y="309.56">Herren</tspan></text>
+<text font-size="0.73" text-anchor="middle" fill="#1f1b16"><tspan x="188.95" y="254.22">Aufzug</tspan></text>
+<text font-size="0.73" text-anchor="middle" fill="#1f1b16"><tspan x="188.95" y="326.79">Aufzug</tspan></text>
+<text font-size="1.68" text-anchor="middle" fill="#1f1b16"><tspan x="34.29" y="359.27">Herren</tspan></text>
+<text font-size="1.90" text-anchor="middle" fill="#1f1b16"><tspan x="22.10" y="349.89">Damen</tspan></text>
+<text font-size="1.70" text-anchor="middle" fill="#1f1b16"><tspan x="27.74" y="355.10">Kiosk</tspan></text>
+<text font-size="0.71" text-anchor="middle" fill="#1f1b16"><tspan x="42.38" y="222.80">Aufzug</tspan></text>
+<text font-size="0.71" text-anchor="middle" fill="#1f1b16"><tspan x="161.62" y="222.80">Aufzug</tspan></text>
+<text font-size="1.90" text-anchor="middle" fill="#1f1b16"><tspan x="65.90" y="219.97">Damen</tspan></text>
+<text font-size="1.74" text-anchor="middle" fill="#1f1b16"><tspan x="71.90" y="219.91">Herren</tspan></text>
+<text font-size="1.01" text-anchor="middle" fill="#1f1b16"><tspan x="77.50" y="219.65">Garderobe</tspan></text>
+<text font-size="1.74" text-anchor="middle" fill="#1f1b16"><tspan x="128.40" y="219.91">VIP-Küche</tspan></text>
+<text font-size="1.19" text-anchor="middle" fill="#1f1b16"><tspan x="137.00" y="219.72">Logenservice</tspan></text>
+<text x="3" y="194" font-size="3" font-weight="bold" fill="#1f1b16">Umlauf 3</text>
+<text x="60" y="194" font-size="2.6" fill="#1f1b16">Umlauf 4 gibt es nur am Wasser: Herren, Kiosk und Damen, dazu die Treppen zum Oberrang.</text>
+<text x="3" y="384" font-size="3" font-weight="bold" fill="#1f1b16">Linker Turm</text>
+<polygon points="10.35,396.50 10.50,395.93 10.92,395.50 11.50,395.35 28.00,395.35 29.26,395.49 30.45,395.91 31.52,396.58 32.42,397.48 33.09,398.55 33.51,399.74 33.65,401.00 33.65,410.60 33.64,410.62 33.62,410.64 33.60,410.65 11.50,410.65 10.92,410.50 10.50,410.07 10.35,409.50" fill="#d4c0a2" stroke="#2c2620" stroke-width=".2"/>
+<polygon points="21.20,406.15 21.20,403.05 27.00,403.05 27.00,406.15" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="21.20,402.95 21.20,399.85 27.00,399.85 27.00,402.95" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="19.20,410.60 19.20,408.00 23.10,408.00 23.10,410.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 10 m²</title></polygon>
+<polygon points="23.20,410.60 23.20,408.00 27.10,408.00 27.10,410.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 10 m²</title></polygon>
+<polygon points="19.00,404.05 19.00,401.95 21.20,401.95 21.20,404.05" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="19.00,406.18 19.00,404.08 21.20,404.08 21.20,406.18" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="19.00,401.92 19.00,399.82 21.20,399.82 21.20,401.92" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="20.10" y="405.41">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="20.10" y="403.28">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="20.10" y="401.15">Aufzug</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="24.10" y="404.92">Treppenhaus</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="24.10" y="401.72">Treppenhaus</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="21.15" y="409.78">Damen</tspan></text>
+<text font-size="1.13" text-anchor="middle" fill="#1f1b16"><tspan x="25.15" y="409.70">Herren</tspan></text>
+<text x="21.0" y="414.5" font-size="2.1" text-anchor="middle" fill="#1f1b16">1. OG: Vereinsmuseum</text>
+<polygon points="42.75,396.50 42.90,395.93 43.32,395.50 43.90,395.35 60.40,395.35 61.66,395.49 62.85,395.91 63.92,396.58 64.82,397.48 65.49,398.55 65.91,399.74 66.05,401.00 66.05,410.60 66.04,410.62 66.02,410.64 66.00,410.65 43.90,410.65 43.32,410.50 42.90,410.07 42.75,409.50" fill="#d4c0a2" stroke="#2c2620" stroke-width=".2"/>
+<polygon points="53.60,406.15 53.60,403.05 59.40,403.05 59.40,406.15" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="53.60,402.95 53.60,399.85 59.40,399.85 59.40,402.95" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="51.60,410.60 51.60,408.00 55.50,408.00 55.50,410.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 10 m²</title></polygon>
+<polygon points="55.60,410.60 55.60,408.00 59.50,408.00 59.50,410.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 10 m²</title></polygon>
+<polygon points="51.40,404.05 51.40,401.95 53.60,401.95 53.60,404.05" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="51.40,406.18 51.40,404.08 53.60,404.08 53.60,406.18" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="51.40,401.92 51.40,399.82 53.60,399.82 53.60,401.92" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="52.50" y="405.41">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="52.50" y="403.28">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="52.50" y="401.15">Aufzug</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="56.50" y="404.92">Treppenhaus</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="56.50" y="401.72">Treppenhaus</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="53.55" y="409.78">Damen</tspan></text>
+<text font-size="1.13" text-anchor="middle" fill="#1f1b16"><tspan x="57.55" y="409.70">Herren</tspan></text>
+<text x="53.4" y="414.5" font-size="2.1" text-anchor="middle" fill="#1f1b16">2. OG: Ruhmeshalle</text>
+<polygon points="75.15,396.50 75.30,395.93 75.72,395.50 76.30,395.35 92.80,395.35 94.06,395.49 95.25,395.91 96.32,396.58 97.22,397.48 97.89,398.55 98.31,399.74 98.45,401.00 98.45,410.60 98.44,410.62 98.42,410.64 98.40,410.65 76.30,410.65 75.72,410.50 75.30,410.07 75.15,409.50" fill="#ded1bd" stroke="#2c2620" stroke-width=".2"/>
+<polygon points="76.20,401.40 76.20,395.60 82.00,395.60 82.00,401.40" fill="#ded1bd" stroke="#4b443b" stroke-width=".08"><title>Kartenverkauf und Mitglieder, 34 m²</title></polygon>
+<polygon points="76.20,410.40 76.20,405.40 82.00,405.40 82.00,410.40" fill="#ded1bd" stroke="#4b443b" stroke-width=".08"><title>Besprechung, 29 m²</title></polygon>
+<polygon points="86.00,406.15 86.00,403.05 91.80,403.05 91.80,406.15" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="86.00,402.95 86.00,399.85 91.80,399.85 91.80,402.95" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="84.00,410.60 84.00,408.00 87.90,408.00 87.90,410.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 10 m²</title></polygon>
+<polygon points="88.00,410.60 88.00,408.00 91.90,408.00 91.90,410.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 10 m²</title></polygon>
+<polygon points="83.80,404.05 83.80,401.95 86.00,401.95 86.00,404.05" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="83.80,406.18 83.80,404.08 86.00,404.08 86.00,406.18" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="83.80,401.92 83.80,399.82 86.00,399.82 86.00,401.92" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="84.90" y="405.41">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="84.90" y="403.28">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="84.90" y="401.15">Aufzug</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="88.90" y="404.92">Treppenhaus</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="88.90" y="401.72">Treppenhaus</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="85.95" y="409.78">Damen</tspan></text>
+<text font-size="1.13" text-anchor="middle" fill="#1f1b16"><tspan x="89.95" y="409.70">Herren</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="79.10" y="408.22">Besprechung</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="79.10" y="398.36">Kartenverkauf und</tspan><tspan x="79.10" y="399.20">Mitglieder</tspan></text>
+<text x="85.8" y="414.5" font-size="2.1" text-anchor="middle" fill="#1f1b16">3. OG: Geschäftsstelle</text>
+<polygon points="107.55,396.50 107.70,395.93 108.12,395.50 108.70,395.35 125.20,395.35 126.46,395.49 127.65,395.91 128.72,396.58 129.62,397.48 130.29,398.55 130.71,399.74 130.85,401.00 130.85,410.60 130.84,410.62 130.82,410.64 130.80,410.65 108.70,410.65 108.12,410.50 107.70,410.07 107.55,409.50" fill="#ded1bd" stroke="#2c2620" stroke-width=".2"/>
+<polygon points="108.60,401.40 108.60,395.60 114.40,395.60 114.40,401.40" fill="#ded1bd" stroke="#4b443b" stroke-width=".08"><title>Vorstand, 34 m²</title></polygon>
+<polygon points="108.60,410.40 108.60,405.40 114.40,405.40 114.40,410.40" fill="#ded1bd" stroke="#4b443b" stroke-width=".08"><title>Besprechung, 29 m²</title></polygon>
+<polygon points="118.40,406.15 118.40,403.05 124.20,403.05 124.20,406.15" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="118.40,402.95 118.40,399.85 124.20,399.85 124.20,402.95" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="116.40,410.60 116.40,408.00 120.30,408.00 120.30,410.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 10 m²</title></polygon>
+<polygon points="120.40,410.60 120.40,408.00 124.30,408.00 124.30,410.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 10 m²</title></polygon>
+<polygon points="116.20,404.05 116.20,401.95 118.40,401.95 118.40,404.05" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="116.20,406.18 116.20,404.08 118.40,404.08 118.40,406.18" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="116.20,401.92 116.20,399.82 118.40,399.82 118.40,401.92" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="117.30" y="405.41">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="117.30" y="403.28">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="117.30" y="401.15">Aufzug</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="121.30" y="404.92">Treppenhaus</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="121.30" y="401.72">Treppenhaus</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="118.35" y="409.78">Damen</tspan></text>
+<text font-size="1.13" text-anchor="middle" fill="#1f1b16"><tspan x="122.35" y="409.70">Herren</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="111.50" y="408.22">Besprechung</tspan></text>
+<text font-size="1.26" text-anchor="middle" fill="#1f1b16"><tspan x="111.50" y="398.94">Vorstand</tspan></text>
+<text x="118.19999999999999" y="414.5" font-size="2.1" text-anchor="middle" fill="#1f1b16">4. OG: Geschäftsstelle</text>
+<polygon points="139.95,396.50 140.10,395.93 140.52,395.50 141.10,395.35 157.60,395.35 158.86,395.49 160.05,395.91 161.12,396.58 162.02,397.48 162.69,398.55 163.11,399.74 163.25,401.00 163.25,410.60 163.24,410.62 163.22,410.64 163.20,410.65 141.10,410.65 140.52,410.50 140.10,410.07 139.95,409.50" fill="#e8d498" stroke="#2c2620" stroke-width=".2"/>
+<polygon points="140.20,405.60 140.20,400.40 146.00,400.40 146.00,405.60" fill="#e8d498" stroke="#4b443b" stroke-width=".08"><title>Regie und Stadionsprecher, 30 m²</title></polygon>
+<polygon points="140.20,410.50 140.20,405.60 146.00,405.60 146.00,410.50" fill="#e8d498" stroke="#4b443b" stroke-width=".08"><title>Polizei, 28 m²</title></polygon>
+<polygon points="140.20,400.40 140.20,395.50 146.00,395.50 146.00,400.40" fill="#e8d498" stroke="#4b443b" stroke-width=".08"><title>Feuerwehr, Rettung, Ordner, 28 m²</title></polygon>
+<polygon points="158.00,409.60 158.00,403.40 162.40,403.40 162.40,409.60" fill="#e8d498" stroke="#4b443b" stroke-width=".08"><title>Lageraum, 27 m²</title></polygon>
+<polygon points="150.80,406.15 150.80,403.05 156.60,403.05 156.60,406.15" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="150.80,402.95 150.80,399.85 156.60,399.85 156.60,402.95" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="148.80,410.60 148.80,408.00 152.70,408.00 152.70,410.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 10 m²</title></polygon>
+<polygon points="152.80,410.60 152.80,408.00 156.70,408.00 156.70,410.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 10 m²</title></polygon>
+<polygon points="148.60,404.05 148.60,401.95 150.80,401.95 150.80,404.05" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="148.60,406.18 148.60,404.08 150.80,404.08 150.80,406.18" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="148.60,401.92 148.60,399.82 150.80,399.82 150.80,401.92" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="149.70" y="405.41">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="149.70" y="403.28">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="149.70" y="401.15">Aufzug</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="153.70" y="404.92">Treppenhaus</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="153.70" y="401.72">Treppenhaus</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="150.75" y="409.78">Damen</tspan></text>
+<text font-size="1.13" text-anchor="middle" fill="#1f1b16"><tspan x="154.75" y="409.70">Herren</tspan></text>
+<text font-size="1.44" text-anchor="middle" fill="#1f1b16"><tspan x="143.10" y="408.55">Polizei</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="143.10" y="402.86">Regie und</tspan><tspan x="143.10" y="403.70">Stadionsprecher</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="143.10" y="397.81">Feuerwehr, Rettung,</tspan><tspan x="143.10" y="398.65">Ordner</tspan></text>
+<text font-size="1.35" text-anchor="middle" fill="#1f1b16" transform="rotate(-90 160.20 406.50)"><tspan x="160.20" y="406.97">Lageraum</tspan></text>
+<text x="150.6" y="414.5" font-size="2.1" text-anchor="middle" fill="#1f1b16">5. OG: Einsatzzentrale</text>
+<polygon points="172.35,396.50 172.50,395.93 172.92,395.50 173.50,395.35 190.00,395.35 191.26,395.49 192.45,395.91 193.52,396.58 194.42,397.48 195.09,398.55 195.51,399.74 195.65,401.00 195.65,410.60 195.64,410.62 195.62,410.64 195.60,410.65 173.50,410.65 172.92,410.50 172.50,410.07 172.35,409.50" fill="#ded1bd" stroke="#2c2620" stroke-width=".2"/>
+<polygon points="183.20,406.15 183.20,403.05 189.00,403.05 189.00,406.15" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="183.20,402.95 183.20,399.85 189.00,399.85 189.00,402.95" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="181.20,410.60 181.20,408.00 185.10,408.00 185.10,410.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 10 m²</title></polygon>
+<polygon points="185.20,410.60 185.20,408.00 189.10,408.00 189.10,410.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 10 m²</title></polygon>
+<polygon points="181.00,404.05 181.00,401.95 183.20,401.95 183.20,404.05" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="181.00,406.18 181.00,404.08 183.20,404.08 183.20,406.18" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="181.00,401.92 181.00,399.82 183.20,399.82 183.20,401.92" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="182.10" y="405.41">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="182.10" y="403.28">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="182.10" y="401.15">Aufzug</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="186.10" y="404.92">Treppenhaus</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="186.10" y="401.72">Treppenhaus</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="183.15" y="409.78">Damen</tspan></text>
+<text font-size="1.13" text-anchor="middle" fill="#1f1b16"><tspan x="187.15" y="409.70">Herren</tspan></text>
+<text x="183.0" y="414.5" font-size="2.1" text-anchor="middle" fill="#1f1b16">6. OG: Sitzungssaal</text>
+<text x="3" y="428" font-size="3" font-weight="bold" fill="#1f1b16">Rechter Turm</text>
+<polygon points="10.35,440.50 10.50,439.93 10.92,439.50 11.50,439.35 28.00,439.35 29.26,439.49 30.45,439.91 31.52,440.58 32.42,441.48 33.09,442.55 33.51,443.74 33.65,445.00 33.65,454.60 33.64,454.62 33.62,454.64 33.60,454.65 11.50,454.65 10.92,454.50 10.50,454.07 10.35,453.50" fill="#e4afac" stroke="#2c2620" stroke-width=".2"/>
+<polygon points="21.20,450.15 21.20,447.05 27.00,447.05 27.00,450.15" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="21.20,446.95 21.20,443.85 27.00,443.85 27.00,446.95" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="19.20,454.60 19.20,452.00 23.10,452.00 23.10,454.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 10 m²</title></polygon>
+<polygon points="23.20,454.60 23.20,452.00 27.10,452.00 27.10,454.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 10 m²</title></polygon>
+<polygon points="19.00,448.05 19.00,445.95 21.20,445.95 21.20,448.05" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="19.00,450.18 19.00,448.08 21.20,448.08 21.20,450.18" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="19.00,445.92 19.00,443.82 21.20,443.82 21.20,445.92" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="20.10" y="449.41">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="20.10" y="447.28">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="20.10" y="445.15">Aufzug</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="24.10" y="448.92">Treppenhaus</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="24.10" y="445.72">Treppenhaus</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="21.15" y="453.78">Damen</tspan></text>
+<text font-size="1.13" text-anchor="middle" fill="#1f1b16"><tspan x="25.15" y="453.70">Herren</tspan></text>
+<text x="21.0" y="458.5" font-size="2.1" text-anchor="middle" fill="#1f1b16">1. OG: Kinderwelt</text>
+<polygon points="42.75,440.50 42.90,439.93 43.32,439.50 43.90,439.35 60.40,439.35 61.66,439.49 62.85,439.91 63.92,440.58 64.82,441.48 65.49,442.55 65.91,443.74 66.05,445.00 66.05,454.60 66.04,454.62 66.02,454.64 66.00,454.65 43.90,454.65 43.32,454.50 42.90,454.07 42.75,453.50" fill="#c0a7c0" stroke="#2c2620" stroke-width=".2"/>
+<polygon points="43.10,454.40 43.10,448.40 48.60,448.40 48.60,454.40" fill="#afaccd" stroke="#4b443b" stroke-width=".08"><title>Glasstudio mit Blick aufs Feld, 33 m²</title></polygon>
+<polygon points="53.60,450.15 53.60,447.05 59.40,447.05 59.40,450.15" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="53.60,446.95 53.60,443.85 59.40,443.85 59.40,446.95" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="51.60,454.60 51.60,452.00 55.50,452.00 55.50,454.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 10 m²</title></polygon>
+<polygon points="55.60,454.60 55.60,452.00 59.50,452.00 59.50,454.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 10 m²</title></polygon>
+<polygon points="51.40,448.05 51.40,445.95 53.60,445.95 53.60,448.05" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="51.40,450.18 51.40,448.08 53.60,448.08 53.60,450.18" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="51.40,445.92 51.40,443.82 53.60,443.82 53.60,445.92" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="52.50" y="449.41">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="52.50" y="447.28">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="52.50" y="445.15">Aufzug</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="56.50" y="448.92">Treppenhaus</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="56.50" y="445.72">Treppenhaus</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="53.55" y="453.78">Damen</tspan></text>
+<text font-size="1.13" text-anchor="middle" fill="#1f1b16"><tspan x="57.55" y="453.70">Herren</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="45.85" y="451.26">Glasstudio mit Blick</tspan><tspan x="45.85" y="452.10">aufs Feld</tspan></text>
+<text x="53.4" y="458.5" font-size="2.1" text-anchor="middle" fill="#1f1b16">2. OG: Glasstudio und Lounge</text>
+<polygon points="75.15,440.50 75.30,439.93 75.72,439.50 76.30,439.35 92.80,439.35 94.06,439.49 95.25,439.91 96.32,440.58 97.22,441.48 97.89,442.55 98.31,443.74 98.45,445.00 98.45,454.60 98.44,454.62 98.42,454.64 98.40,454.65 76.30,454.65 75.72,454.50 75.30,454.07 75.15,453.50" fill="#bdc7af" stroke="#2c2620" stroke-width=".2"/>
+<polygon points="93.40,453.90 93.40,449.60 98.10,449.60 98.10,453.90" fill="#bdc7af" stroke="#4b443b" stroke-width=".08"><title>Zimmer, 20 m²</title></polygon>
+<polygon points="93.40,449.60 93.40,445.30 98.10,445.30 98.10,449.60" fill="#bdc7af" stroke="#4b443b" stroke-width=".08"><title>Zimmer, 20 m²</title></polygon>
+<polygon points="86.00,450.15 86.00,447.05 91.80,447.05 91.80,450.15" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="86.00,446.95 86.00,443.85 91.80,443.85 91.80,446.95" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="77.80,454.60 77.80,451.50 82.50,451.50 82.50,454.60" fill="#bdc7af" stroke="#4b443b" stroke-width=".08"><title>Zimmer, 15 m²</title></polygon>
+<polygon points="82.50,454.60 82.50,451.50 87.20,451.50 87.20,454.60" fill="#bdc7af" stroke="#4b443b" stroke-width=".08"><title>Zimmer, 15 m²</title></polygon>
+<polygon points="87.20,454.60 87.20,451.50 91.90,451.50 91.90,454.60" fill="#bdc7af" stroke="#4b443b" stroke-width=".08"><title>Zimmer, 15 m²</title></polygon>
+<polygon points="77.80,442.50 77.80,439.40 82.50,439.40 82.50,442.50" fill="#bdc7af" stroke="#4b443b" stroke-width=".08"><title>Zimmer, 15 m²</title></polygon>
+<polygon points="82.50,442.50 82.50,439.40 87.20,439.40 87.20,442.50" fill="#bdc7af" stroke="#4b443b" stroke-width=".08"><title>Zimmer, 15 m²</title></polygon>
+<polygon points="87.20,442.50 87.20,439.40 91.90,439.40 91.90,442.50" fill="#bdc7af" stroke="#4b443b" stroke-width=".08"><title>Zimmer, 15 m²</title></polygon>
+<polygon points="83.80,448.05 83.80,445.95 86.00,445.95 86.00,448.05" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="83.80,450.18 83.80,448.08 86.00,448.08 86.00,450.18" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="83.80,445.92 83.80,443.82 86.00,443.82 86.00,445.92" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="84.90" y="449.41">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="84.90" y="447.28">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="84.90" y="445.15">Aufzug</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="88.90" y="448.92">Treppenhaus</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="88.90" y="445.72">Treppenhaus</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="80.15" y="453.53">Zimmer</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="84.85" y="453.53">Zimmer</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="89.55" y="453.53">Zimmer</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="80.15" y="441.43">Zimmer</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="84.85" y="441.43">Zimmer</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="89.55" y="441.43">Zimmer</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="95.75" y="452.23">Zimmer</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="95.75" y="447.93">Zimmer</tspan></text>
+<text x="85.8" y="458.5" font-size="2.1" text-anchor="middle" fill="#1f1b16">3. OG: Hotel</text>
+<polygon points="107.55,440.50 107.70,439.93 108.12,439.50 108.70,439.35 125.20,439.35 126.46,439.49 127.65,439.91 128.72,440.58 129.62,441.48 130.29,442.55 130.71,443.74 130.85,445.00 130.85,454.60 130.84,454.62 130.82,454.64 130.80,454.65 108.70,454.65 108.12,454.50 107.70,454.07 107.55,453.50" fill="#bdc7af" stroke="#2c2620" stroke-width=".2"/>
+<polygon points="125.80,453.90 125.80,449.60 130.50,449.60 130.50,453.90" fill="#bdc7af" stroke="#4b443b" stroke-width=".08"><title>Zimmer, 20 m²</title></polygon>
+<polygon points="125.80,449.60 125.80,445.30 130.50,445.30 130.50,449.60" fill="#bdc7af" stroke="#4b443b" stroke-width=".08"><title>Zimmer, 20 m²</title></polygon>
+<polygon points="118.40,450.15 118.40,447.05 124.20,447.05 124.20,450.15" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="118.40,446.95 118.40,443.85 124.20,443.85 124.20,446.95" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="110.20,454.60 110.20,451.50 114.90,451.50 114.90,454.60" fill="#bdc7af" stroke="#4b443b" stroke-width=".08"><title>Zimmer, 15 m²</title></polygon>
+<polygon points="114.90,454.60 114.90,451.50 119.60,451.50 119.60,454.60" fill="#bdc7af" stroke="#4b443b" stroke-width=".08"><title>Zimmer, 15 m²</title></polygon>
+<polygon points="119.60,454.60 119.60,451.50 124.30,451.50 124.30,454.60" fill="#bdc7af" stroke="#4b443b" stroke-width=".08"><title>Zimmer, 15 m²</title></polygon>
+<polygon points="110.20,442.50 110.20,439.40 114.90,439.40 114.90,442.50" fill="#bdc7af" stroke="#4b443b" stroke-width=".08"><title>Zimmer, 15 m²</title></polygon>
+<polygon points="114.90,442.50 114.90,439.40 119.60,439.40 119.60,442.50" fill="#bdc7af" stroke="#4b443b" stroke-width=".08"><title>Zimmer, 15 m²</title></polygon>
+<polygon points="119.60,442.50 119.60,439.40 124.30,439.40 124.30,442.50" fill="#bdc7af" stroke="#4b443b" stroke-width=".08"><title>Zimmer, 15 m²</title></polygon>
+<polygon points="116.20,448.05 116.20,445.95 118.40,445.95 118.40,448.05" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="116.20,450.18 116.20,448.08 118.40,448.08 118.40,450.18" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="116.20,445.92 116.20,443.82 118.40,443.82 118.40,445.92" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="117.30" y="449.41">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="117.30" y="447.28">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="117.30" y="445.15">Aufzug</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="121.30" y="448.92">Treppenhaus</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="121.30" y="445.72">Treppenhaus</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="112.55" y="453.53">Zimmer</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="117.25" y="453.53">Zimmer</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="121.95" y="453.53">Zimmer</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="112.55" y="441.43">Zimmer</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="117.25" y="441.43">Zimmer</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="121.95" y="441.43">Zimmer</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="128.15" y="452.23">Zimmer</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="128.15" y="447.93">Zimmer</tspan></text>
+<text x="118.19999999999999" y="458.5" font-size="2.1" text-anchor="middle" fill="#1f1b16">4. OG: Hotel</text>
+<polygon points="139.95,440.50 140.10,439.93 140.52,439.50 141.10,439.35 157.60,439.35 158.86,439.49 160.05,439.91 161.12,440.58 162.02,441.48 162.69,442.55 163.11,443.74 163.25,445.00 163.25,454.60 163.24,454.62 163.22,454.64 163.20,454.65 141.10,454.65 140.52,454.50 140.10,454.07 139.95,453.50" fill="#ebc39c" stroke="#2c2620" stroke-width=".2"/>
+<polygon points="150.80,450.15 150.80,447.05 156.60,447.05 156.60,450.15" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="150.80,446.95 150.80,443.85 156.60,443.85 156.60,446.95" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="148.80,454.60 148.80,452.00 152.70,452.00 152.70,454.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 10 m²</title></polygon>
+<polygon points="152.80,454.60 152.80,452.00 156.70,452.00 156.70,454.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 10 m²</title></polygon>
+<polygon points="148.60,448.05 148.60,445.95 150.80,445.95 150.80,448.05" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="148.60,450.18 148.60,448.08 150.80,448.08 150.80,450.18" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="148.60,445.92 148.60,443.82 150.80,443.82 150.80,445.92" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="149.70" y="449.41">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="149.70" y="447.28">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="149.70" y="445.15">Aufzug</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="153.70" y="448.92">Treppenhaus</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="153.70" y="445.72">Treppenhaus</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="150.75" y="453.78">Damen</tspan></text>
+<text font-size="1.13" text-anchor="middle" fill="#1f1b16"><tspan x="154.75" y="453.70">Herren</tspan></text>
+<text x="150.6" y="458.5" font-size="2.1" text-anchor="middle" fill="#1f1b16">5. OG: Restaurant im Turm</text>
+<polygon points="172.35,440.50 172.50,439.93 172.92,439.50 173.50,439.35 190.00,439.35 191.26,439.49 192.45,439.91 193.52,440.58 194.42,441.48 195.09,442.55 195.51,443.74 195.65,445.00 195.65,454.60 195.64,454.62 195.62,454.64 195.60,454.65 173.50,454.65 172.92,454.50 172.50,454.07 172.35,453.50" fill="#ebc39c" stroke="#2c2620" stroke-width=".2"/>
+<polygon points="183.20,450.15 183.20,447.05 189.00,447.05 189.00,450.15" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="183.20,446.95 183.20,443.85 189.00,443.85 189.00,446.95" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Treppenhaus, 18 m²</title></polygon>
+<polygon points="181.20,454.60 181.20,452.00 185.10,452.00 185.10,454.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Damen, 10 m²</title></polygon>
+<polygon points="185.20,454.60 185.20,452.00 189.10,452.00 189.10,454.60" fill="#c0dbe4" stroke="#4b443b" stroke-width=".08"><title>Herren, 10 m²</title></polygon>
+<polygon points="181.00,448.05 181.00,445.95 183.20,445.95 183.20,448.05" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="181.00,450.18 181.00,448.08 183.20,448.08 183.20,450.18" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<polygon points="181.00,445.92 181.00,443.82 183.20,443.82 183.20,445.92" fill="#dedbd2" stroke="#4b443b" stroke-width=".08"><title>Aufzug, 5 m²</title></polygon>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="182.10" y="449.41">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="182.10" y="447.28">Aufzug</tspan></text>
+<text font-size="0.80" text-anchor="middle" fill="#1f1b16"><tspan x="182.10" y="445.15">Aufzug</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="186.10" y="448.92">Treppenhaus</tspan></text>
+<text font-size="0.92" text-anchor="middle" fill="#1f1b16"><tspan x="186.10" y="445.72">Treppenhaus</tspan></text>
+<text font-size="1.36" text-anchor="middle" fill="#1f1b16"><tspan x="183.15" y="453.78">Damen</tspan></text>
+<text font-size="1.13" text-anchor="middle" fill="#1f1b16"><tspan x="187.15" y="453.70">Herren</tspan></text>
+<text x="183.0" y="458.5" font-size="2.1" text-anchor="middle" fill="#1f1b16">6. OG: Skybar</text>
+<rect x="3" y="468.9" width="2.6" height="2.6" fill="#cd958d" stroke="#4b443b" stroke-width=".1"/><text x="6.6" y="471" font-size="2.3" fill="#1f1b16">Mannschaften</text>
+<rect x="25.0" y="468.9" width="2.6" height="2.6" fill="#9cafc7" stroke="#4b443b" stroke-width=".1"/><text x="28.6" y="471" font-size="2.3" fill="#1f1b16">Gastmannschaft</text>
+<rect x="49.5" y="468.9" width="2.6" height="2.6" fill="#afaccd" stroke="#4b443b" stroke-width=".1"/><text x="53.1" y="471" font-size="2.3" fill="#1f1b16">Medien</text>
+<rect x="64.0" y="468.9" width="2.6" height="2.6" fill="#b6d7c3" stroke="#4b443b" stroke-width=".1"/><text x="67.6" y="471" font-size="2.3" fill="#1f1b16">Medizin</text>
+<rect x="79.75" y="468.9" width="2.6" height="2.6" fill="#e8d498" stroke="#4b443b" stroke-width=".1"/><text x="83.35" y="471" font-size="2.3" fill="#1f1b16">Sicherheit</text>
+<rect x="99.25" y="468.9" width="2.6" height="2.6" fill="#c0dbe4" stroke="#4b443b" stroke-width=".1"/><text x="102.85" y="471" font-size="2.3" fill="#1f1b16">Toiletten</text>
+<rect x="117.5" y="468.9" width="2.6" height="2.6" fill="#ebc39c" stroke="#4b443b" stroke-width=".1"/><text x="121.1" y="471" font-size="2.3" fill="#1f1b16">Essen und Trinken</text>
+<rect x="145.75" y="468.9" width="2.6" height="2.6" fill="#c0c2c3" stroke="#4b443b" stroke-width=".1"/><text x="149.35" y="471" font-size="2.3" fill="#1f1b16">Technik und Lager</text>
+<rect x="3" y="473.09999999999997" width="2.6" height="2.6" fill="#e4afac" stroke="#4b443b" stroke-width=".1"/><text x="6.6" y="475.2" font-size="2.3" fill="#1f1b16">Fans</text>
+<rect x="15.0" y="473.09999999999997" width="2.6" height="2.6" fill="#ded1bd" stroke="#4b443b" stroke-width=".1"/><text x="18.6" y="475.2" font-size="2.3" fill="#1f1b16">Büros</text>
+<rect x="28.25" y="473.09999999999997" width="2.6" height="2.6" fill="#c0a7c0" stroke="#4b443b" stroke-width=".1"/><text x="31.85" y="475.2" font-size="2.3" fill="#1f1b16">VIP</text>
+<rect x="39.0" y="473.09999999999997" width="2.6" height="2.6" fill="#dedbd2" stroke="#4b443b" stroke-width=".1"/><text x="42.6" y="475.2" font-size="2.3" fill="#1f1b16">Wege und Aufzüge</text>
+<rect x="66.0" y="473.09999999999997" width="2.6" height="2.6" fill="#d4c0a2" stroke="#4b443b" stroke-width=".1"/><text x="69.6" y="475.2" font-size="2.3" fill="#1f1b16">Museum</text>
+<rect x="80.5" y="473.09999999999997" width="2.6" height="2.6" fill="#bdc7af" stroke="#4b443b" stroke-width=".1"/><text x="84.1" y="475.2" font-size="2.3" fill="#1f1b16">Hotel</text>
+<rect x="93.75" y="473.09999999999997" width="2.6" height="2.6" fill="#90b986" stroke="#4b443b" stroke-width=".1"/><text x="97.35" y="475.2" font-size="2.3" fill="#1f1b16">Aufwärmen</text>
+</svg>
