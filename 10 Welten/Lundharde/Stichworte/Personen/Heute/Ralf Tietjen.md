@@ -10,7 +10,7 @@ organisation: ["[[Rettungswache Nesborg]]"]
 rolle: "Notfallsanitäter und Organisatorischer Leiter; Notfallsanitäter"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Rettungsdienst_der_Lundharde"]
+quelle: ["Rettungsdienst_der_Lundharde", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ralf Tietjen
@@ -21,7 +21,6 @@ tags: [lundharde, stichwort, person, entwurf]
 52 Jahre · Notfallsanitäter und Organisatorischer Leiter · Notfallsanitäter · Rettungswache Nesborg
 
 ## Stichworte
-- Notfallsanitäter in Nesborg und **seit dreißig Jahren in der dortigen Wehr** — bei ihm kommen Rettungsdienst und Feuerwehr in einer Person zusammen
 - Seit dreißig Jahren in der Nesborger Wehr, bei ihm kommen Rettungsdienst und Feuerwehr in einer Person zusammen
 - Sein First Responder 0/10-2 steht bei ihm zu Hause
 - Rettungswache Nesborg
@@ -29,10 +28,9 @@ tags: [lundharde, stichwort, person, entwurf]
 - First Responder / KdoW
 
 ## Verbunden mit
-- [[Rettungswache Nesborg]] · [[Nesborg]]
+- [[Rettungswache Nesborg]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Organisatorische Leitung Rettungsdienst]]
 - [[Rettungsdienst_der_Lundharde#Rettungswache Nesborg]]
 - [[Rettungsdienst_der_Lundharde#Aufstellung]]
 - [[Buch_der_Kreiswehren#Privat stationierte KdoW]]

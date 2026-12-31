@@ -2749,7 +2749,7 @@ Ursprünglich Gerätelager der Fischer. Giebel zum Wasser.
 
 Verwaltung und Werkstatt. Die Wachbesatzung lebt an Bord des Kreuzers.
 
-*Kreuzer, Besatzung und Aufgaben vollständig im* **[[Buch_der_Kreiswehren|Buch der Kreiswehren]]**, *Kapitel 04.*
+*Kreuzer, Besatzung und Aufgaben vollständig im* **[[Buch_der_Kreiswehren|Buch der Kreiswehren]]**, *Kapitel 4a.*
 
 ---
 

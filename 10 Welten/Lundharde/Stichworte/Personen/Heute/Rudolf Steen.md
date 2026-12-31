@@ -7,10 +7,10 @@ aliases: ["LU-P-00097"]
 alter: 66
 viertel: ["[[Holtum]]"]
 organisation: ["[[Feuerwehr Holtum]]"]
-rolle: "Ruheständler"
+rolle: "Ruheständler; Ruheständler"
 ort: ["[[Holtum]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Kreiswehren", "Dorfbuch_Holtum"]
+quelle: ["Dorfbuch_Holtum", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Rudolf Steen
@@ -18,18 +18,18 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-66 Jahre · Ruheständler. Seit 1998 dabei, 28 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman · Ruheständler · Holtum · Feuerwehr Holtum
+66 Jahre · Ruheständler · Ruheständler. Seit 1998 dabei, 28 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman · Holtum · Feuerwehr Holtum
 
 ## Stichworte
+- war Waldarbeiter und ist im Sommer trotzdem täglich im Bestand unterwegs
 - Klein, drahtig, kahl
 - Verwitwet
 - War Waldarbeiter, seit fünf Jahren zu Hause und im Sommer trotzdem täglich im Bestand unterwegs
-- war Waldarbeiter und ist im Sommer trotzdem täglich im Bestand unterwegs
 
 ## Verbunden mit
 - [[Holtum]] · [[Feuerwehr Holtum]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Harter Kern]]
 - [[Dorfbuch_Holtum#7 · Menschen]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Harter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Holtum]]

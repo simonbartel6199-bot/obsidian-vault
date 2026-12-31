@@ -17,7 +17,7 @@ Hafengasse — parallel zur Wasserseite, biegt im Osten zum Kai ab
 ## Stichworte
 
 ## Verbunden mit
-- [[Bakendorp]] · [[Hummerbuden Bakendorp]] · [[Inselhafen Bakendorp]]
+- [[Bakendorp]] · [[DGzRS-Station Bakendorp]] · [[Hummerbuden Bakendorp]] · [[Inselhafen Bakendorp]]
 
 ## Fundstellen
 - [[Inselbuch_Bakenoog#Die Straßen]]

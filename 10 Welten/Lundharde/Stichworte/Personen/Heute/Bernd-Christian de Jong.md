@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Frederikskoog]]"]
 rolle: "Grachtenhaus am Markt"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Viertel"
-quelle: ["Dorfbuch_Frederikskoog", "Buch_der_Kreiswehren"]
+quelle: ["Dorfbuch_Frederikskoog", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Bernd-Christian de Jong
@@ -22,12 +22,12 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - repariert jedes Fahrrad im Ort
-- Bernd-Christian de Jong (54), Grachtenhaus am Markt, repariert jedes Fahrrad im Ort
+- Bernd-Christian de Jong (54) — Grachtenhaus am Markt, repariert jedes Fahrrad im Ort
 
 ## Verbunden mit
 - [[Frederikskoog]] · [[Feuerwehr Frederikskoog]]
 
 ## Fundstellen
 - [[Dorfbuch_Frederikskoog#7 · Menschen]]
-- [[Buch_der_Kreiswehren#Erweiterter Kern]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Erweiterter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Frederikskoog]]

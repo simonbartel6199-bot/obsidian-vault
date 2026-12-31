@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Frederikskoog]]"]
 rolle: "Kranführerin; Kranführerin im Kleinen Hafen"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
-quelle: ["Hafenbuch_Kleiner_Hafen", "Buch_der_Kreiswehren"]
+quelle: ["Hafenbuch_Kleiner_Hafen", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Fenna Bakker
@@ -29,5 +29,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Hafenbuch_Kleiner_Hafen#7 · Menschen]]
-- [[Buch_der_Kreiswehren#Harter Kern]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Harter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Frederikskoog]]

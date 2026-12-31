@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Osterlund]]"]
 rolle: "Schmied"
 ort: ["[[Osterlund]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Dorfbuch_Osterlund"]
+quelle: ["Personenband_Kreiswehren", "Dorfbuch_Osterlund", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Volker Meins
@@ -30,6 +30,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Osterlund]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Harter Kern]]
+- [[Personenband_Kreiswehren#Harter Kern]]
 - [[Dorfbuch_Osterlund#Handwerk und Verarbeitung]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Osterlund]]

@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Frederikskoog]]"]
 rolle: "Bäckergeselle bei Hattendorf"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Viertel"
-quelle: ["Dorfbuch_Frederikskoog", "Buch_der_Kreiswehren"]
+quelle: ["Dorfbuch_Frederikskoog", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Teunis Blom
@@ -29,5 +29,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Dorfbuch_Frederikskoog#7 · Menschen]]
-- [[Buch_der_Kreiswehren#Harter Kern]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Harter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Frederikskoog]]

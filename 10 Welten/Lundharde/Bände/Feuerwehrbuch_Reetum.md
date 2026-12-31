@@ -58,7 +58,7 @@ Jeder Zug hat einen Zugführer und zwei Gruppenführer.
 
 **Nachts hat jeweils ein Zug Bereitschaft** — im Wechsel, sodass jeder Zug jede vierte Nacht dran ist. **Tagsüber kommt, wer kommt**: Die Freiwilligen rücken aus, wenn sie können, denn die übergeordnete Führung liegt ohnehin beim Hauptamt.
 
-**Ausnahme Sonderzug-Alarmierung:** Wird einer der vier Sonderzüge des Kreises alarmiert, gilt das **rund um die Uhr** — auch außerhalb des Tagdienstes. Wer die passende Zusatzqualifikation trägt, wird alarmiert, unabhängig vom normalen Dienstplan. *Siehe* [[Buch_der_Kreiswehren|Buch der Kreiswehren]], *Kapitel 12.*
+**Ausnahme Sonderzug-Alarmierung:** Wird einer der vier Sonderzüge des Kreises alarmiert, gilt das **rund um die Uhr** — auch außerhalb des Tagdienstes. Wer die passende Zusatzqualifikation trägt, wird alarmiert, unabhängig vom normalen Dienstplan. *Siehe* [[Buch_der_Kreiswehren|Buch der Kreiswehren]], *Kapitel 9.*
 
 Diese Aufteilung ist der Grund, warum der Tagdienst sechzehn bis achtzehn Kräfte umfasst: Er muss den Erstangriff allein tragen können, während er nachts nur ergänzt.
 
@@ -641,4 +641,4 @@ Tagesleuchtfarben sind an Fahrzeugen genehmigungspflichtig; die Stadt hat die La
 
 **Die Fahrzeuge beschafft und gestaltet die Stadt selbst, die PSA kommt über den Kreis.**
 
-*Vollständig mit allen Datenblättern im* **[[Buch_der_Kreiswehren|Buch der Kreiswehren]]**, *Kapitel 08.*
+*Vollständig mit allen Datenblättern im* **[[Buch_der_Kreiswehren|Buch der Kreiswehren]]**, *Kapitel 12.*

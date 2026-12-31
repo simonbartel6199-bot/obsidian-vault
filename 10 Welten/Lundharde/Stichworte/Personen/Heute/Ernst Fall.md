@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Sandhörn]]"]
 rolle: "Netzmacher"
 ort: ["[[Sandhörn]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Dorfbuch_Sandhoern", "Gebaeudefuehrer_der_Lundharde"]
+quelle: ["Personenband_Kreiswehren", "Dorfbuch_Sandhoern", "Gebaeudefuehrer_der_Lundharde", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ernst Fall
@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 > [!warning] Verschiedenes Alter *(offen)*
-> In den Bänden stehen verschiedene Alter: 56 im Buch_der_Kreiswehren, 56 im Dorfbuch_Sandhoern, 58 im Gebaeudefuehrer_der_Lundharde, 56 im Buch_der_Kreiswehren.
+> In den Bänden stehen verschiedene Alter: 56 im Personenband_Kreiswehren, 56 im Dorfbuch_Sandhoern, 58 im Gebaeudefuehrer_der_Lundharde, 56 im Buch_der_Kreiswehren.
 
 ## Kurz
 56/58 Jahre · Netzmacher. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman · Netzmacher — hat im Winter die meiste Arbeit · Feuerwehr Sandhörn
@@ -34,7 +34,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Sandhörn]] · [[Seniorenzentrum Am Wall (Reetum)]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Harter Kern]]
+- [[Personenband_Kreiswehren#Harter Kern]]
 - [[Dorfbuch_Sandhoern#Werkstätten im Erdgeschoss]]
 - [[Gebaeudefuehrer_der_Lundharde#R-47 · Seniorenzentrum Am Wall · C]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Sandhörn]]

@@ -27,5 +27,6 @@ Baujahr: frühes 20. Jahrhundert · Stil: Backstein mit Reetdach, wie die Wohnh�
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-29 · Feuerwehrhaus Bakendorp · B]]
+- [[Buch_der_Kreiswehren#Bakendorp]]
 - [[Inselbuch_Bakenoog#Das Dorf]]
 - [[Inselbuch_Bakenoog#Gerätehaus]]

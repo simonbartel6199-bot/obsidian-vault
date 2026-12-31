@@ -10,7 +10,7 @@ Kein Standort erreicht die Schwelle zur Berufsfeuerwehr. Die Feuerwehr ist als *
 - **Reetum** und **Nesborg**: Freiwillige Feuerwehr mit **hauptamtlichem Tagdienst 8–18 Uhr in zwei Abteilungen**, außerhalb der Tagdienstzeit rein ehrenamtlich.
 - **Sandhörn**, **Langby**, **Frederikskoog**, **Holtum**, **Osterlund**: Freiwillige Feuerwehr, rein ehrenamtlich.
 - **Bakendorp**: Freiwillige Feuerwehr, rein ehrenamtlich; wasserseitig durch die DGzRS-Station am Inselhafen abgedeckt, daher kein eigenes Feuerlöschboot.
-- **PSA**: für alle Wachen einheitlich — vollständig im *Buch der Kreiswehren*, Kapitel 08.
+- **PSA**: für alle Wachen einheitlich — vollständig im *Buch der Kreiswehren*, Kapitel 12.
 
 ---
 
@@ -256,4 +256,4 @@ Der AB Kranzubehör in Reetum gehört dagegen zum Feuerwehrkran Tadano.
 | **1/10-1** | KdoW schweres Gelände (INEOS Grenadier) | Wache Reetum |
 | **1/10-2**, **1/10-3** | KdoW (VW ID.3) | Wache Reetum |
 
-*Vollständig mit Datenblättern im* **[[Buch_der_Kreiswehren|Buch der Kreiswehren]]**, *Kapitel 11.*
+*Vollständig mit Datenblättern im* **[[Buch_der_Kreiswehren|Buch der Kreiswehren]]**, *Kapitel 5.*

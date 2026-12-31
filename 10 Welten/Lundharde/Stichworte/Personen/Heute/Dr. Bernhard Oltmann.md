@@ -8,7 +8,7 @@ alter: 47
 viertel: []
 organisation: []
 rolle: "Leitender Notarzt"
-quelle: ["Rettungsdienst_der_Lundharde", "Buch_der_Kreiswehren"]
+quelle: ["Rettungsdienst_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Dr. Bernhard Oltmann
@@ -22,7 +22,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - Facharzt für Innere Medizin, ebenfalls am Klinikum, fährt das NEF im Wechsel
 - Klinikum Reetum
 - Innere Medizin, Notfallmedizin
-- Bernhard Oltmann (47). Facharzt für Innere Medizin mit Zusatzbezeichnung Notfallmedizin, ebenfalls am Klinikum, fährt das NEF im Wechsel
 - Bernhard Oltmann (47), Leitender Notarzt
 
 ## Verbunden mit
@@ -31,4 +30,3 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Rettungsdienst_der_Lundharde#Leitende Notärzte]]
 - [[Rettungsdienst_der_Lundharde#Aufstellung]]
-- [[Buch_der_Kreiswehren#Leitende Notärzte]]

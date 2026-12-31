@@ -108,7 +108,7 @@ Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettu
 
 ### Frederikskoog — Kennung 3
 
-*Verweis: Buch der Kreiswehren, Kapitel 01 · Rettungsdienst der Lundharde, Kapitel 5*
+*Verweis: Buch der Kreiswehren, Kapitel 5 · Rettungsdienst der Lundharde, Kapitel 5*
 
 | Kennung | Typ | Baujahr |
 |---|---|---|
@@ -121,7 +121,7 @@ Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettu
 
 ### Langby — Kennung 4
 
-*Verweis: Buch der Kreiswehren, Kapitel 02 · Rettungsdienst der Lundharde, Kapitel 5*
+*Verweis: Buch der Kreiswehren, Kapitel 5 · Rettungsdienst der Lundharde, Kapitel 5*
 
 | Kennung | Typ | Baujahr |
 |---|---|---|
@@ -132,7 +132,7 @@ Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettu
 
 ### Sandhörn — Kennung 5
 
-*Verweis: Buch der Kreiswehren, Kapitel 03 · Rettungsdienst der Lundharde, Kapitel 5*
+*Verweis: Buch der Kreiswehren, Kapitel 5 · Rettungsdienst der Lundharde, Kapitel 5*
 
 | Kennung | Typ | Baujahr |
 |---|---|---|
@@ -142,7 +142,7 @@ Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettu
 
 ### Bakendorp — Kennung 6
 
-*Verweis: Buch der Kreiswehren, Kapitel 04 · Rettungsdienst der Lundharde, Kapitel 5*
+*Verweis: Buch der Kreiswehren, Kapitel 5 · Rettungsdienst der Lundharde, Kapitel 5*
 
 | Kennung | Typ | Baujahr |
 |---|---|---|
@@ -153,7 +153,7 @@ Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettu
 
 ### Holtum — Kennung 7
 
-*Verweis: Buch der Kreiswehren, Kapitel 05 — keine eigene Rettungsdienstpräsenz*
+*Verweis: Buch der Kreiswehren, Kapitel 5 — keine eigene Rettungsdienstpräsenz*
 
 | Kennung | Typ | Baujahr |
 |---|---|---|
@@ -163,7 +163,7 @@ Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettu
 
 ### Osterlund — Kennung 8
 
-*Verweis: Buch der Kreiswehren, Kapitel 06 — keine eigene Rettungsdienstpräsenz*
+*Verweis: Buch der Kreiswehren, Kapitel 5 — keine eigene Rettungsdienstpräsenz*
 
 | Kennung | Typ | Baujahr |
 |---|---|---|

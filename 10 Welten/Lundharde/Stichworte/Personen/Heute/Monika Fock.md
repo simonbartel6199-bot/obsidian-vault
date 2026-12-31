@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Bakendorp]]"]
 rolle: "Kaufmannsladen"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Inselbuch_Bakenoog"]
+quelle: ["Personenband_Kreiswehren", "Inselbuch_Bakenoog", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Monika Fock
@@ -30,6 +30,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Bakendorp]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Harter Kern]]
+- [[Personenband_Kreiswehren#Harter Kern]]
 - [[Inselbuch_Bakenoog#Handel]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Bakendorp]]

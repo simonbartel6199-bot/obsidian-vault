@@ -7,10 +7,10 @@ aliases: ["LU-P-00065"]
 alter: 54
 viertel: []
 organisation: ["[[Feuerwehr Bakendorp]]"]
-rolle: "Gerätewart"
+rolle: "Gerätewart; Gerätewart"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Inselbuch_Bakenoog"]
+quelle: ["Inselbuch_Bakenoog", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Georg Ipsen
@@ -18,19 +18,19 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Gerätewart. Seit 2002 dabei, 24 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman · Gerätewart · Feuerwehr Bakendorp
+54 Jahre · Gerätewart · Gerätewart. Seit 2002 dabei, 24 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman · Feuerwehr Bakendorp
 
 ## Stichworte
+- betreut das TLF 16/25, seit er dreißig ist
+- Er sagt, es sei besser als sein Ruf
 - Untersetzt, weißer Bart, langsam
 - Verwitwet
 - Betreut das TLF 16/25, seit er dreißig ist — **er sagt, es sei besser als sein Ruf.**
-- betreut das TLF 16/25, seit er dreißig ist
-- Er sagt, es sei besser als sein Ruf
 
 ## Verbunden mit
 - [[Feuerwehr Bakendorp]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Führung]]
 - [[Inselbuch_Bakenoog#Die Wehr]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Führung]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Bakendorp]]

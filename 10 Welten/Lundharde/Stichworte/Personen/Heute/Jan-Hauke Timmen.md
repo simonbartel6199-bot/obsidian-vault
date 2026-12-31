@@ -7,10 +7,10 @@ aliases: ["LU-P-00113"]
 alter: 24
 viertel: []
 organisation: ["[[Feuerwehr Osterlund]]"]
-rolle: "Neffe von Andreas Timmen; Neffe — hilft auf dem Hof mit"
+rolle: "Neffe — hilft auf dem Hof mit"
 ort: ["[[Osterlund]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Dorfbuch_Osterlund"]
+quelle: ["Dorfbuch_Osterlund", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Jan-Hauke Timmen
@@ -18,16 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-24 Jahre · Neffe von Andreas Timmen · Neffe — hilft auf dem Hof mit · Feuerwehr Osterlund
+24 Jahre · Neffe — hilft auf dem Hof mit · Feuerwehr Osterlund
 
 ## Stichworte
-- Jan-Hauke Timmen (24), Neffe von Andreas Timmen, hilft auf dem Hof mit
 - Jan-Hauke Timmen (24), Neffe — hilft auf dem Hof mit
+- Jan-Hauke Timmen (24) — Neffe von Andreas Timmen, hilft auf dem Hof mit
 
 ## Verbunden mit
 - [[Feuerwehr Osterlund]] · [[Andreas Timmen]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Erweiterter Kern]]
 - [[Dorfbuch_Osterlund#Landwirtschaft]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Erweiterter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Osterlund]]

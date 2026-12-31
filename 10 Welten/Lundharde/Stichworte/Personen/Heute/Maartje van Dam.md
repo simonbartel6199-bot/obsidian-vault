@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Frederikskoog]]"]
 rolle: "Seglerschneiderin"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+quelle: ["Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Maartje van Dam
@@ -27,5 +27,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Frederikskoog]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Harter Kern]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Harter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Frederikskoog]]

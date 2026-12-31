@@ -11,7 +11,7 @@ rolle: "Elektriker"
 ort: ["[[Heidhof]]"]
 ort_art: "Wohnung"
 wohnort: ["[[Heidhof]]"]
-quelle: ["Dorfbuch_Osterlund", "Buch_der_Kreiswehren"]
+quelle: ["Dorfbuch_Osterlund", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Marc Ehlers
@@ -31,6 +31,6 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Dorfbuch_Osterlund#Handwerk und Verarbeitung]]
-- [[Buch_der_Kreiswehren#Harter Kern]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Harter Kern]]
 - [[Buch_der_Kreiswehren#Die Fachberater]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Osterlund]]

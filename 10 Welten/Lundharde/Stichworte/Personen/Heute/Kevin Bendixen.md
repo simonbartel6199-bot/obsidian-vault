@@ -7,10 +7,10 @@ aliases: ["LU-P-00096"]
 alter: 28
 viertel: []
 organisation: ["[[Feuerwehr Holtum]]"]
-rolle: "Homeoffice; Softwaretester — ist der Jüngste im harten Kern der Wehr und tagsüber"
+rolle: "Softwaretester — ist der Jüngste im harten Kern der Wehr und tagsüber; Homeoffice"
 ort: ["[[Holtum]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Dorfbuch_Holtum"]
+quelle: ["Dorfbuch_Holtum", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Kevin Bendixen
@@ -18,16 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · Homeoffice · Softwaretester — ist der Jüngste im harten Kern der Wehr und tagsüber · Feuerwehr Holtum
+28 Jahre · Softwaretester — ist der Jüngste im harten Kern der Wehr und tagsüber · Homeoffice · Feuerwehr Holtum
 
 ## Stichworte
-- Kevin Bendixen (28), Homeoffice
 - Kevin Bendixen (28), Softwaretester — ist der Jüngste im harten Kern der Wehr und tagsüber immer da
+- Kevin Bendixen (28), Homeoffice
 
 ## Verbunden mit
 - [[Feuerwehr Holtum]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Harter Kern]]
 - [[Dorfbuch_Holtum#Homeoffice und Pendler]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Harter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Holtum]]

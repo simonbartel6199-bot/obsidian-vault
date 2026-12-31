@@ -10,7 +10,7 @@ organisation: ["[[Rettungswache Reetum]]"]
 rolle: "Notfallsanitäterin und Organisatorische Leiterin; Notfallsanitäterin"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Rettungsdienst_der_Lundharde"]
+quelle: ["Rettungsdienst_der_Lundharde", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Jutta Rathmann
@@ -21,9 +21,8 @@ tags: [lundharde, stichwort, person, entwurf]
 46 Jahre · Notfallsanitäterin und Organisatorische Leiterin · Notfallsanitäterin · Rettungswache Reetum
 
 ## Stichworte
-- Notfallsanitäterin auf der Rettungswache Reetum, seit vierzehn Jahren im Dienst, Führungsausbildung an der Landesfeuerwehrschule
-- Fährt normal Schicht und ist im Wechsel in Rufbereitschaft
 - Seit vierzehn Jahren im Dienst, Führungsausbildung an der Landesfeuerwehrschule
+- Fährt normal Schicht und ist im Wechsel in Rufbereitschaft
 - Ihr First Responder 0/10-1 steht bei ihr zu Hause
 - Rettungswache Reetum
 - Organisatorische Leiterin
@@ -34,7 +33,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Rettungswache Reetum]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Organisatorische Leitung Rettungsdienst]]
 - [[Rettungsdienst_der_Lundharde#Rettungswache Reetum]]
 - [[Rettungsdienst_der_Lundharde#Aufstellung]]
 - [[Buch_der_Kreiswehren#Privat stationierte KdoW]]

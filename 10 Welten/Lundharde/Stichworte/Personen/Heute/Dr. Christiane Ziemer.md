@@ -8,7 +8,7 @@ alter: 52
 viertel: []
 organisation: []
 rolle: "Leitende Notärztin"
-quelle: ["Rettungsdienst_der_Lundharde", "Buch_der_Kreiswehren"]
+quelle: ["Rettungsdienst_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Dr. Christiane Ziemer
@@ -22,7 +22,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - Fachärztin für Anästhesiologie am Reetumer Klinikum, seit achtzehn Jahren im Notarztdienst
 - Klinikum Reetum
 - Anästhesiologie, Notfallmedizin
-- Christiane Ziemer (52). Fachärztin für Anästhesiologie am Reetumer Klinikum, Zusatzbezeichnung Notfallmedizin, seit achtzehn Jahren im Notarztdienst
 - Christiane Ziemer (52), Leitende Notärztin
 
 ## Verbunden mit
@@ -31,4 +30,3 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Rettungsdienst_der_Lundharde#Leitende Notärzte]]
 - [[Rettungsdienst_der_Lundharde#Aufstellung]]
-- [[Buch_der_Kreiswehren#Leitende Notärzte]]

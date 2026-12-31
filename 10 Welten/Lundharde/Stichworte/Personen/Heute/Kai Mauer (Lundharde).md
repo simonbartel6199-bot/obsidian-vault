@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Sandhörn]]"]
 rolle: "Hafenarbeiter; Hafenarbeiter in Norderhavn"
 ort: ["[[Sandhörn]]"]
 ort_art: "Organisation"
-quelle: ["Dorfbuch_Sandhoern", "Buch_der_Kreiswehren"]
+quelle: ["Dorfbuch_Sandhoern", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Kai Mauer
@@ -30,5 +30,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Dorfbuch_Sandhoern#Die Wehr]]
-- [[Buch_der_Kreiswehren#Harter Kern]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Harter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Sandhörn]]

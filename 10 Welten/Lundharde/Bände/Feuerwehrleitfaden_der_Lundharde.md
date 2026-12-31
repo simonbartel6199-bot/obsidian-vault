@@ -86,8 +86,8 @@ Fünf Alarmstufen, die direkt festlegen, wer führt und mit welcher Unterstützu
 | **1** | bis zu zwei Gruppen | A — „ohne Führungseinheit" | Gruppenführer vor Ort | keine, direkt über Melder/Funk |
 | **2** | ein Zug | A/B | Zugführer | ggf. Zugtrupp |
 | **3** | Zug oder ein Verband an einer Einsatzstelle | B — „mit örtlichen Führungseinheiten" | Verbandsführer, i. d. R. Wehrführer | Führungstrupp oder -staffel, ELW 1 |
-| **4** | ein Verband an einer Einsatzstelle, mit voller Führungsgruppe | C — „mit einer Führungsgruppe" | Einsatzleiter mit Führungsgruppe | die 13-köpfige Führungsgruppe ([[Buch_der_Kreiswehren\|Buch der Kreiswehren]], Kap. 13), ELW 2 |
-| **5** | **mehrere** Verbände, an einer oder an mehreren Einsatzstellen im Schadengebiet | D — „mit Führungsgruppe bzw. Führungsstab" | Führungsgruppe oder Kreisbrandmeister Sierk mit Führungsstab | Führungsgruppe bis Kreis-Führungsstab S1–S6 (beide [[Buch_der_Kreiswehren\|Buch der Kreiswehren]], Kap. 13 bzw. 10), Leitstelle Reetum |
+| **4** | ein Verband an einer Einsatzstelle, mit voller Führungsgruppe | C — „mit einer Führungsgruppe" | Einsatzleiter mit Führungsgruppe | die 13-köpfige Führungsgruppe ([[Buch_der_Kreiswehren\|Buch der Kreiswehren]], Kap. 3), ELW 2 |
+| **5** | **mehrere** Verbände, an einer oder an mehreren Einsatzstellen im Schadengebiet | D — „mit Führungsgruppe bzw. Führungsstab" | Führungsgruppe oder Kreisbrandmeister Sierk mit Führungsstab | Führungsgruppe bis Kreis-Führungsstab S1–S6 (beide [[Buch_der_Kreiswehren\|Buch der Kreiswehren]], Kap. 3), Leitstelle Reetum |
 
 **Der Unterschied zwischen Stufe 3 und 4 liegt nicht in der Größe** — beide betreffen einen einzelnen Verband an einer Einsatzstelle. Der Unterschied liegt darin, ob ein kleiner Führungstrupp reicht oder die volle Führungsgruppe gebraucht wird. **Stufe 5 ist kein harter Sprung**, sondern eine Spanne: Sie beginnt bei der Führungsgruppe und steigert sich je nach Ausmaß bis zum vollen Kreis-Führungsstab.
 
@@ -705,6 +705,6 @@ Windrichtung fließt immer in die Festlegung der Grenzen ein. Rauchen, Essen und
 | **Verband** | Verbandsführer, i. d. R. Wehrführer | führt einen Verband an einer Einsatzstelle |
 | **Einsatzstelle** | Einsatzleiter (EL) | gesamtverantwortlich für die technisch-taktische Durchführung |
 | **Einsatzabschnitt** | Einsatzabschnittsleiter (EAL) | verantwortlich für einen Einsatzabschnitt |
-| **Führungsgruppe** | 13-köpfige Führungsgruppe ([[Buch_der_Kreiswehren\|Buch der Kreiswehren]], Kap. 13) | koordiniert mehrere Verbände / größere Lagen |
-| **Kreis** | Kreisbrandmeister Sierk mit Führungsstab S1–S6 ([[Buch_der_Kreiswehren\|Buch der Kreiswehren]], Kap. 10) | Großschadenlagen, Katastrophenfall, gesamter Kreis |
+| **Führungsgruppe** | 13-köpfige Führungsgruppe ([[Buch_der_Kreiswehren\|Buch der Kreiswehren]], Kap. 3) | koordiniert mehrere Verbände / größere Lagen |
+| **Kreis** | Kreisbrandmeister Sierk mit Führungsstab S1–S6 ([[Buch_der_Kreiswehren\|Buch der Kreiswehren]], Kap. 3) | Großschadenlagen, Katastrophenfall, gesamter Kreis |
 | **Leitstelle** | Integrierte Leitstelle Reetum | alarmiert, disponiert, hält Verbindung zu allen Ebenen |
