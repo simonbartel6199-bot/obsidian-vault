@@ -84,6 +84,10 @@ def typschluessel(t):
     return t
 
 
+# Funkrufname am Anfang der Überschrift: 1/46-1, beim THW und Zivilschutz auch 22/51 und 79/85/2
+KENNUNG = re.compile(r'\d+/\d+(?:-\d+|/\d+|$)')
+
+
 def lesen(pfad):
     """Übersicht und Abschnitte. Einsatzfahrzeuge: Übersicht mit Spalte Funkrufname, Abschnitte „### Funkrufname · Typ ·
     Baujahr · Stellplatz“. Übrige Fuhrparks (Hof, Stadtwerke, Privatfahrzeuge; Simon, 28.12.2026): Übersicht mit erster
@@ -126,7 +130,7 @@ def lesen(pfad):
             funk, typ = f[0], (f[1] if len(f) > 2 else '')
             bj = jahre[0] if jahre else ''
             sp = f[-1] if len(f) > 2 and not re.match(r'\d', f[-1]) else ''
-        elif re.match(r'^\d+/\d+-\d+', f[0]):
+        elif KENNUNG.match(f[0]):
             funk, typ, bj, sp = f[0], (f[1] if len(f) > 1 else ''), (f[2] if len(f) > 2 else ''), (f[3] if len(f) > 3 else '')
         else:
             funk, typ = (sorted(codes)[0] if codes else f[0]), f[0]
@@ -216,8 +220,9 @@ def pruefen(pfad, tor=None, stell=None):
         if k in TYPEN and 'Beladung' not in a['felder'] and k not in ('KDOW',):
             melde('Hinweis', a['funk'], 'kein Absatz „Beladung“')
     alle_codes = set().union(*[a['codes'] for a in abs_]) if abs_ else set()
+    eigene = {a['funk'] for a in abs_}   # Kennungen ohne laufende Nummer (22/51) stehen nicht in codes_aus
     ohne = [u.get('funkrufname') for u in ueb
-            if not (codes_aus(u.get('funkrufname', '')) and codes_aus(u.get('funkrufname', '')) <= alle_codes)]
+            if u.get('funkrufname') not in eigene and not (codes_aus(u.get('funkrufname', '')) and codes_aus(u.get('funkrufname', '')) <= alle_codes)]
     for f in (ohne if art == 'einsatz' else []):
         melde('Hinweis', f, 'in der Übersicht, aber ohne eigenen Abschnitt')
     stufe = {'Fehler': 0, 'Rückfrage': 1, 'Hinweis': 2}
