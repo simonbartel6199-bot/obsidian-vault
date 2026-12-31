@@ -11,7 +11,7 @@ tags: [lundharde, stichwort, gewässer, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Zweite Verbindung zwischen See und offener Küste im Nordosten
+Die Nordau ist im Nordosten die zweite Verbindung zwischen See und offener Küste
 
 ## Stichworte
 

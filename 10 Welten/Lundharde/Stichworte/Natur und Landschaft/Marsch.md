@@ -11,10 +11,9 @@ tags: [lundharde, stichwort, naturraum, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Grünlandgürtel entlang aller Gewässer
+Entlang aller Gewässer zieht sich Grünland auf Kleiboden, der schwer und fruchtbar ist und den bei Nässe niemand befahren kann
 
 ## Stichworte
-- Grüppen durchziehen das Grünland: flache offene Gräben, die das Wasser sammeln und zu den Sielen führen
 
 ## Verbunden mit
 - [[Rohrkamp]] · [[Westerfeld]] · [[Das künstliche Netz]] · [[Leute. Sievert Ricklefs]] · [[Rieka Peper]] · [[Timm Hollmann]]
