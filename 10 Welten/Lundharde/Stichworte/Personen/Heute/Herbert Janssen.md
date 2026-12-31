@@ -7,7 +7,7 @@ aliases: ["LU-P-00651"]
 alter: 60
 viertel: []
 organisation: []
-rolle: "Leitung: Herbert Janssen (60)"
+rolle: "Leiter des Seniorenheims Koogblick"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
 quelle: ["Dorfbuch_Frederikskoog", "Gesundheits_und_Sozialwesen_der_Lundharde"]

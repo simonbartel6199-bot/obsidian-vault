@@ -23,9 +23,10 @@ Baujahr: um 1900 als Handelsschule · Stil: Backstein-Giebelhaus, Sülzviertel �
 - Ehemalige Handelsschule, heute Gemeinschaftsschule bis Klasse zehn, rund 700 Schüler
 
 ## Verbunden mit
-- [[Nesborg]] · [[Sülzviertel]] · [[Bootsbauerstraße]]
+- [[Nesborg]] · [[Sülzviertel]] · [[Bootsbauerstraße]] · [[Sandschule (Nesborg)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-37 · Gemeinschaftsschule Nesborg · B]]
+- [[Schulsystem_der_Lundharde#Gemeinschaftsschule Nesborg]]
 - [[Stadtbuch_Nesborg#Was dort steht]]
 - [[Stadtbuch_Nesborg#Schulen und Kindergärten]]

@@ -23,9 +23,10 @@ Baujahr: 1889 · Stil: Backstein, hohe Fenster · Standort: Sandviertel · Adres
 - Backsteinbau von 1889, zwei Geschosse, Mittelflur
 
 ## Verbunden mit
-- [[Nesborg]] · [[Cornelia Johannsen]] · [[Sandviertel]] · [[Laurentiusstraße]]
+- [[Nesborg]] · [[Cornelia Johannsen]] · [[Gemeinschaftsschule Nesborg]] · [[Sandviertel]] · [[Laurentiusstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-32 · Sandschule · C]]
+- [[Schulsystem_der_Lundharde#2 · Grundschulen]]
 - [[Stadtbuch_Nesborg#Was dort steht]]
 - [[Stadtbuch_Nesborg#Schulen und Kindergärten]]

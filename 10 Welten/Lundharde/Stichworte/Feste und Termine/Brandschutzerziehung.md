@@ -18,7 +18,7 @@ Ganzer Monat
 - alle Grundschulen; die Wehr geht durch die dritten Klassen, jedes Jahr dieselben zwei Wochen
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Reetum]] · [[Nadine Frederiksen]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#November]]

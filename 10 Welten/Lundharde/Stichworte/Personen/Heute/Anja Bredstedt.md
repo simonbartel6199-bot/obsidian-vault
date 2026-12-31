@@ -7,7 +7,7 @@ aliases: ["LU-P-00364"]
 alter: 45
 viertel: []
 organisation: ["[[Feuerwehr Nesborg]]"]
-rolle: "Anja Bredstedt (45)"
+rolle: "Pflegerin im ambulanten Dienst"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Personenband_Feuerwehr_Nesborg", "Feuerwehrbuch_Nesborg"]

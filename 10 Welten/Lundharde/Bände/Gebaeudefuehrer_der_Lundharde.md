@@ -2439,7 +2439,7 @@ Zum Wasser hin **gezielt freigehaltene Blickschneisen** durch die Baumgruppen �
 - **Backsteinbau von 1889**, zwei Geschosse, Mittelflur
 - **Turnhalle im Hof**
 - **Größere der beiden Nesborger Grundschulen**, inklusiv geführt. Schulleiterin: Cornelia Johannsen (58)
-- Weiterführend geht es **nach Reetum** — Nesborg hat keine eigene Gesamtschule
+- Weiterführend geht es zur **Gemeinschaftsschule** im Sülzviertel (N-37), für das Abitur nach Reetum
 
 ---
 

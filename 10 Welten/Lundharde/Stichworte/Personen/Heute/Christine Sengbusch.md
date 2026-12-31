@@ -10,7 +10,7 @@ organisation: ["[[Bistum Nesborg]]"]
 rolle: "Domkapellmeisterin; Leitung Domkapellmeisterin"
 ort: ["[[Nesborg]]"]
 ort_art: "Viertel"
-quelle: ["Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg", "Gemeindebuch_der_Lundharde", "Musikszene_der_Lundharde", "Vereinsbuch_der_Lundharde"]
+quelle: ["Schulsystem_der_Lundharde", "Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg", "Gemeindebuch_der_Lundharde", "Musikszene_der_Lundharde", "Vereinsbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Christine Sengbusch
@@ -21,6 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 44 Jahre · Domkapellmeisterin · Leitung Domkapellmeisterin · Nesborg · Bistum Nesborg
 
 ## Stichworte
+- leitet Domsingschule und Domchor
 - leitet Domchor und Domsingschule
 - Ihr Chor ist der beste des Kreises, und sie sagt das auch
 - Domkapellmeisterin Christine Sengbusch (44) — leitet den Domchor
@@ -33,6 +34,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Nesborg]] · [[Bistum Nesborg]]
 
 ## Fundstellen
+- [[Schulsystem_der_Lundharde#Domsingschule]]
 - [[Stadtbuch_Nesborg#Bistum und Stift]]
 - [[Buch_der_Menschen_Nesborg#Ortsweit]]
 - [[Gemeindebuch_der_Lundharde#Dom St. Petri (Bischofskirche)]]

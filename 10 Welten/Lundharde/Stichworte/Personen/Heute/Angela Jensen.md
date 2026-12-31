@@ -10,7 +10,7 @@ organisation: []
 rolle: "Schulleiterin der Gesamtschule; Schulleiterin — hat Kinder aus fast allen Orten des Kreises im Haus"
 ort: ["[[Reetum]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum", "Schulsystem_der_Lundharde", "Stadtbuch_Reetum"]
+quelle: ["Schulsystem_der_Lundharde", "Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Angela Jensen
@@ -21,13 +21,13 @@ tags: [lundharde, stichwort, person, entwurf]
 56 Jahre · Schulleiterin der Gesamtschule · Schulleiterin — hat Kinder aus fast allen Orten des Kreises im Haus · Reetum
 
 ## Stichworte
-- Schulleiterin: Angela Jensen (56)
+- hat Kinder aus fast allen Orten des Kreises im Haus
 - Angela Jensen (56), Schulleiterin — hat Kinder aus fast allen Orten des Kreises im Haus
 
 ## Verbunden mit
 - [[Reetum]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Reetum#Ortsweit]]
 - [[Schulsystem_der_Lundharde#Gesamtschule Reetum]]
+- [[Buch_der_Menschen_Reetum#Ortsweit]]
 - [[Stadtbuch_Reetum#Schulen und Kindergärten]]

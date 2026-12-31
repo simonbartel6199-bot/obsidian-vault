@@ -10,7 +10,7 @@ organisation: []
 rolle: "Schulleiterin der Gertrudenschule; Schulleiterin — nimmt auch die Grundschulkinder aus Holtum auf"
 ort: ["[[Reetum]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum", "Schulsystem_der_Lundharde"]
+quelle: ["Schulsystem_der_Lundharde", "Buch_der_Menschen_Reetum", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Marianne Madsen
@@ -21,13 +21,13 @@ tags: [lundharde, stichwort, person, entwurf]
 54 Jahre · Schulleiterin der Gertrudenschule · Schulleiterin — nimmt auch die Grundschulkinder aus Holtum auf · Reetum
 
 ## Stichworte
+- nimmt auch die Grundschulkinder aus Holtum auf
 - Marianne Madsen (54), Schulleiterin — nimmt auch die Grundschulkinder aus Holtum auf
-- Backstein 1908, vierzügig, ~400 Kinder
 
 ## Verbunden mit
 - [[Reetum]] · [[Holtum]]
 
 ## Fundstellen
+- [[Schulsystem_der_Lundharde#2 · Grundschulen]]
 - [[Buch_der_Menschen_Reetum#Ortsweit]]
 - [[Stadtbuch_Reetum#Schulen und Kindergärten]]
-- [[Schulsystem_der_Lundharde#2 · Die acht Grundschulen]]

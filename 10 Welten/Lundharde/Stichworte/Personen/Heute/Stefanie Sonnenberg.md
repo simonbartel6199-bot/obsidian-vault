@@ -10,7 +10,7 @@ organisation: []
 rolle: "Jugend, Familie und Schule"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Nesborg"]
+quelle: ["Politisches_Netz_der_Lundharde", "Schulsystem_der_Lundharde", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Stefanie Sonnenberg
@@ -28,4 +28,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]
+- [[Schulsystem_der_Lundharde#1 · Überblick]]
 - [[Stadtbuch_Nesborg#Stadtverwaltung]]

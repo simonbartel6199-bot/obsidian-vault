@@ -7,7 +7,7 @@ aliases: ["LU-P-00576"]
 alter: 56
 viertel: []
 organisation: []
-rolle: "Leitung: Ingrid Bahnsen (56)"
+rolle: "Leiterin des Hauses St"
 quelle: ["Gebaeudefuehrer_der_Lundharde", "Gesundheits_und_Sozialwesen_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---

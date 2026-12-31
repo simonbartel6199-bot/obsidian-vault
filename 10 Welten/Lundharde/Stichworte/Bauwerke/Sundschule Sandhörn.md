@@ -28,3 +28,4 @@ Baujahr: 19. Jahrhundert · Stil: Bruchstein mit Sandsteingewänden, Steinplatte
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-38 · Sundschule Sandhörn · C]]
 - [[Dorfbuch_Sandhoern#Der Dorfteil]]
+- [[Schulsystem_der_Lundharde#2 · Grundschulen]]

@@ -7,7 +7,7 @@ aliases: ["LU-P-00650"]
 alter: 58
 viertel: []
 organisation: []
-rolle: "Leitung: Ludger Brauer (58)"
+rolle: "Leiter des Seniorenzentrums Am Wall in Reetum"
 quelle: ["Gesundheits_und_Sozialwesen_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---

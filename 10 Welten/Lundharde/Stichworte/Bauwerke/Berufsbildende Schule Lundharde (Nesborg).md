@@ -27,5 +27,6 @@ Baujahr: frühes 20. Jahrhundert, ehemalige Werft-Werkstätten · Stil: Backstei
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-38 · Berufsbildende Schule Lundharde · B]]
+- [[Schulsystem_der_Lundharde#4 · Berufsbildende Schule Lundharde]]
 - [[Stadtbuch_Nesborg#Was dort steht]]
 - [[Stadtbuch_Nesborg#Schulen und Kindergärten]]

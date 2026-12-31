@@ -7,7 +7,7 @@ aliases: ["LU-P-00317"]
 alter: 46
 viertel: []
 organisation: []
-rolle: "Schulleiterin"
+rolle: "Schulleiterin; Schulleiterin der Sundschule"
 ort: ["[[Sandhörn]]"]
 ort_art: "Organisation"
 quelle: ["Dorfbuch_Sandhoern", "Schulsystem_der_Lundharde"]
@@ -18,16 +18,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-46 Jahre · Schulleiterin
+46 Jahre · Schulleiterin · Schulleiterin der Sundschule
 
 ## Stichworte
 - steht morgens an der Tür und zählt mit, ohne dass es wie Zählen aussieht
-- Benannt nach der Sundmündung
-- Bis Klasse vier, danach Bahn nach Reetum
 
 ## Verbunden mit
-- [[Reetum]]
+- 
 
 ## Fundstellen
 - [[Dorfbuch_Sandhoern#Schule]]
-- [[Schulsystem_der_Lundharde#2 · Die acht Grundschulen]]
+- [[Schulsystem_der_Lundharde#2 · Grundschulen]]

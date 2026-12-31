@@ -31,5 +31,6 @@ Baujahr: 1908 · Stil: Backsteinbau der Kaiserzeit · Standort: Nordhörn · Adr
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-27 · Gertrudenschule · A]]
+- [[Schulsystem_der_Lundharde#2 · Grundschulen]]
 - [[Stadtbuch_Reetum#Was dort steht]]
 - [[Stadtbuch_Reetum#Schulen und Kindergärten]]

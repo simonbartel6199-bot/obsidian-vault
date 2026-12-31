@@ -29,5 +29,6 @@ Baujahr: 1970er Jahre · Stil: Klinkerbau der Nachkriegsmoderne · Standort: Nor
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-28 · Gesamtschule Reetum · B]]
+- [[Schulsystem_der_Lundharde#Gesamtschule Reetum]]
 - [[Stadtbuch_Reetum#Was dort steht]]
 - [[Stadtbuch_Reetum#Schulen und Kindergärten]]
