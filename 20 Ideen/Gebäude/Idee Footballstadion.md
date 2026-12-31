@@ -40,8 +40,10 @@ tags: [idee]
 
 „Das Dach soll flach sein, die Leisten LED, die Beleuchtung kommt an die Öffnung wie du es vorschlägst und an Stahlseilen an der Öffnung hängt noch ein schmaler LED- Ring mit Statistiken, Aufstellungen, Daten, Fakten, Werbung und dem Spielstand“ (Simon, 31.12.2026)
 
+„Als Nächstes bauen wir alles was an die Sideline eines Footballfeldes der NFL gehört. Und wir beleuchten die Treppenstufen, so dass man damit Lichtspiele machen kann.“ (Simon, 31.12.2026)
+
 ## Stand
-Fest ist, was oben in Simons Worten steht. Mit 67.554 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau, Videowand, Fassade, die Umläufe mit ihren Räumen und das Dach. „Erstmal ohne Dach“ ist damit überholt. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
+Fest ist, was oben in Simons Worten steht. Mit 67.554 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau, Videowand, Fassade, die Umläufe mit ihren Räumen, das Dach, die Seitenlinien und das Treppenlicht. „Erstmal ohne Dach“ ist damit überholt. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
 
 3D-Ansicht: [Footballstadion in 3D](https://claude.ai/artifact/UGogtUW82KsXkbNtv2wdSr) (privat, nur mit Simons Konto). Wer dort auf einen Platz tippt, sitzt darauf.
 
@@ -71,7 +73,7 @@ Von oben ist das Stadion ein genauer Kreis. Die Tribüne misst 240 m, mit Umläu
 | Rundherum im Mittel | 9,3 m |
 
 - **Untergrenze:** Nach dem Regelbuch der NFL kommen um das Feld 6 Fuß weißer Rand, 6 Fuß bis zur Sperrlinie und 3 Fuß bis zur Wand, zusammen 4,57 m.
-- **Mittellinie:** Die Mannschaftsbänke müssen mindestens 30 Fuß (9,14 m) hinter der Seitenlinie stehen. Dahinter bleiben 2,9 m bis zur Wand. Zum Vergleich: Im Coliseum waren es nach dem Umbau von 1993 bis zu 54 Fuß (16,5 m).
+- **Mittellinie:** Die Mannschaftsbänke müssen mindestens 30 Fuß 4 Zoll (9,25 m) hinter der Seitenlinie stehen. Dafür sind dort 12 m Platz. Zum Vergleich: Im Coliseum waren es nach dem Umbau von 1993 bis zu 54 Fuß (16,5 m).
 
 **Gerader Rand:** Hinter der einen Endzone füllt der Logenbau die Senke, hinter der anderen die Videowand. Beide haben die Form einer Sichel: unten folgen sie dem Schwung der Tribüne, oben enden sie genau auf der Höhe der Längsseiten. Der Rand der Tribüne liegt damit rundherum 48 m über dem Gelände. Die Werte für die Endzonen in der Tabelle gelten für die Tribüne darunter.
 
@@ -128,6 +130,30 @@ Der untere Umlauf liegt auf Höhe des Geländes. Zum mittleren sind es 16,7 m, z
 - **Lage:** Treppenhäuser und Aufzüge stehen zwischen Tribüne und Läden, unter dem Dach. Seit die Umläufe tiefer sind, führen alle bis ganz nach oben.
 - **Breite:** Für die 32.488 Plätze über dem mittleren und oberen Umlauf sind nach deutscher Regel 65,0 m Treppenbreite nötig, nach US-Regel 66,0 m. Gebaut sind 86,4 m, Rolltreppen nicht mitgezählt.
 
+## Seitenlinien *(Entwurf)*
+Heim und Gast haben je eine Längsseite, die Heimseite liegt gegenüber den Kommentatoren. Linien und Abstände folgen dem NFL-Regelbuch 2026.
+
+- **Linien:** weißer Rand mit 6 Fuß, dahinter im Bankbereich eine durchgezogene gelbe Linie, vor der nur Trainer stehen dürfen. Außerhalb läuft gestrichelt die gelbe Sperrlinie 4,67 m hinter der Seitenlinie, dazu die weiße Linie davor.
+- **Bänke:** je Mannschaft acht mit zusammen 48 Plätzen, Heizung und Kühlung, zwischen den beiden 30-Yard-Linien. Dahinter bleiben mindestens 1,2 m.
+- **Trainer und Technik:** Wagen mit Tablets, Funkwagen, Taktiktafel.
+- **Versorgung und Medizin:** Getränketische, Ventilatoren mit Sprühnebel, blaues Untersuchungszelt, Liege, Trage, Wagen für Verletzte, Materialkisten.
+- **Aufwärmen:** zwei Standräder und das Kicknetz.
+- **Schiedsgericht:** Versuchstafel auf beiden Seiten, Zehn-Yard-Kette auf der Heimseite, orange Yard-Tafeln, zwölf Pylonen und ein Bildschirm. Seit 2025 misst die NFL den ersten Versuch mit Kameras nach.
+- **Fernsehen:** je Seite ein Kamerawagen, zwei Richtmikrofone, dazu Fotografen.
+- **Menschen:** Spieler, Trainer und Betreuer erscheinen mit dem Knopf „Publikum“.
+
+## Treppenlicht *(Entwurf)*
+In 9.914 Stufen der Tribünentreppen steckt an der Kante eine Lichtleiste, zusammen 11,9 km. Jede Stufe ist einzeln steuerbar, so werden die Treppen rundherum zu einem großen Bild. In der 3D-Ansicht wechselt der Knopf „Stufen“ zwischen:
+
+- **Warm:** ruhiges Licht für den Weg
+- **Welle:** läuft einmal um das Stadion
+- **Aufstieg:** Ringe steigen vom Feld nach oben
+- **Farben:** Bänder in Grün, Weiß und Gold drehen sich
+- **Funkeln:** jede Stufe für sich
+- **Touchdown:** goldene Welle nach oben
+
+Bei den bewegten Lichtspielen dimmt nachts das Flutlicht.
+
 ## Logenbau *(Entwurf)*
 Vier Geschosse, 9 m tief, über den obersten Reihen hinter der Endzone. In der Mitte steht ein LED-Schirm, 58 m breit und mit 15,7 m so hoch wie der ganze Bau. Seine Kanten liegen auf beiden Seiten genau in der Flucht einer Treppe auf der Tribüne darunter. Er teilt die Logen in zwei gleiche Hälften. Hinter ihm bleiben Räume ohne Fenster, zum Beispiel für Küchen und Lager; der Flur an der Rückseite verbindet beide Hälften.
 
@@ -172,12 +198,14 @@ Sie sitzen oben an einer Längsseite, genau an der Mittellinie. Der Riegel erset
 - **Steilheit:** In Deutschland dürfen Stufen höchstens 19 cm hoch sein (Wert aus der Notiz zum Fußballstadion übernommen). Dort ginge es nur bis rund 35°.
 - **Höhe:** Von den obersten Reihen der Längsseiten sind es 88 Reihen bis ganz nach unten. Zum oberen Umlauf führen Rolltreppen und Aufzüge.
 - **Vordere Reihen:** Die erste Reihe liegt 0,9 m über dem Rasen. Wer vor der Bankzone sitzt, schaut teilweise gegen stehende Spieler. Höher ginge es nur mit steileren Reihen oder mehr Abstand.
-- **Regelbuch:** Fließtext und Plan der NFL nennen für die Sperrlinie an den Seiten verschiedene Maße (6 und 9 Fuß hinter dem weißen Rand). Mit 4,7 m reicht der Platz auch beim größeren Maß bis zur Linie, danach bleiben aber nur rund 10 cm.
+- **Gelbe Linie hinter den Bänken:** Nach dem Regelbuch soll sie, wo möglich, 1,8 m hinter den Bänken laufen. So viel Platz ist nicht, sie läuft hier rund 60 cm dahinter.
 - **Kommentatoren:** Ihr Boden liegt gut 1 m tiefer als die Terrasse dahinter. Stufen und ein stufenloser Zugang in den Riegel fehlen noch.
 - **Fluchtwege des Logenbaus:** Die 5 Treppen reichen nur nach der US-Regel für Tribünen im Freien (nötig 2,6 m, gebaut 4,75 m). Für geschlossene Räume wären 9,9 m nötig.
-- **Noch nicht gebaut:** die Umgebung mit Laternen (von Simon für später vorgesehen; Entwürfe für Standkandelaber und Laterne liegen in `schmuck.py` bereit), Mannschaftsbänke, Spielertunnel und Zufahrt aufs Feld, Umkleiden, Küchen, Lager, Anlieferung und Haustechnik.
+- **Noch nicht gebaut:** die Umgebung mit Laternen (von Simon für später vorgesehen; Entwürfe für Standkandelaber und Laterne liegen in `schmuck.py` bereit), Spielertunnel und Zufahrt aufs Feld, Umkleiden, Küchen, Lager, Anlieferung und Haustechnik.
 - **Durchgang an den Treppen:** Die 2,85 m neben den Treppenhäusern sind für volle Umläufe knapp. Ausweichen lässt sich unter der Tribüne, im oberen Umlauf hinter den Endzonen aber nicht. Laufströme sind nicht gerechnet.
 - **Dach:** Tragwerk (die Träger ragen rund 56 m frei über die Stützen hinaus und sind nur 2,8 m hoch), Gefälle, Schub auf den Rand, Schnee, Regenabläufe und das Licht für den Rasen sind nicht gerechnet. Der Anteil überdachter Plätze gilt für senkrechten Regen.
+- **Seitenlinien:** Die Maße der Geräte sind angenommen. Standräder, Kicknetz, Ventilatoren, Kamerawagen, Bildschirm und die Seite der Kette sind aus dem Gedächtnis angesetzt. Zelt, Kamerawagen und stehende Spieler nehmen den vordersten Reihen Sicht, wie viel ist nicht gerechnet.
+- **Treppenlicht:** Wie stark es beim Gehen blendet oder ablenkt, ist nicht geprüft. Solange Menschen auf den Treppen laufen, sollte es warm und ruhig leuchten.
 - **Flutlicht und LED-Ring:** Die Lichtrechnung ist überschlägig, Lichtkegel und Verluste sind angenommen. Blendung und Vorgaben fürs Fernsehen sind nicht geprüft, Gewicht und Schwingen des Rings nicht gerechnet. Spielstand, Namen und Werbung sind Platzhalter.
 - **Brandschutz und Glas:** Rauchabzug unter dem Dach, Fluchtwege aus den einzelnen Räumen und das Gewicht der Fassade sind nicht geprüft.
 - **Statik, Wind auf Videowand und Fassade und Grundwasser** sind nicht gerechnet.
@@ -195,11 +223,15 @@ Die Rotunde von Ohio ist laut Quelle nach der Kuppel des Pantheons gestaltet. Di
 
 ## Dateien
 - `Footballstadion Modell/stadion.py` ist die Quelle. Ohne Zusatz baut es Modell, Pläne und 3D-Ansicht, mit `--pruefen` rechnet es Plätze, Abstände und Sicht nach.
-- `Footballstadion Modell/umlaeufe.py` enthält Fassade, Umläufe und Raumliste und wird von `stadion.py` aufgerufen. `schmuck.py` daneben enthält die Verzierungen, `dach.py` das Dach mit Flutlicht und LED-Ring.
+- `Footballstadion Modell/umlaeufe.py` enthält Fassade, Umläufe und Raumliste und wird von `stadion.py` aufgerufen. `schmuck.py` daneben enthält die Verzierungen, `dach.py` das Dach mit Flutlicht und LED-Ring, `seitenlinie.py` alles an den Seitenlinien.
 - `Footballstadion Modell/Footballstadion.glb` ist das 3D-Modell der Tribünen ohne Sitze.
 
 ## Quellen
 - [NFL-Regelbuch 2024](https://operations.nfl.com/media/24emxacq/2024-nfl-rulebook.pdf), Regel 1: Feld, Ränder, Bänke, Tore
+- [NFL-Regelbuch 2026](https://operations.nfl.com/the-rules/nfl-rulebook/), Regel 1: gelbe und weiße Linien, Bänke, Pylonen
+- [NFL, Helfer an der Seitenlinie](https://operations.nfl.com/the-game/game-day-assistants/sideline-assistants) und [Vorbereitung am Spieltag](https://www.nfl.com/news/game-and-stadium-prep): Tablets, Funk, Drucker, Notärzte
+- [NFL, Untersuchungszelt](https://www.nfl.com/_amp/medical-examination-tents-to-improve-injury-evaluations-on-nfl-sidelines): blau, im oder neben dem Bankbereich
+- [NPR, Messung mit Kameras](https://www.npr.org/2025/04/01/nx-s1-5347990/nfl-first-downs-measurements-hawk-eye): Ketten messen seit 2025 nicht mehr nach
 - [US-Baurecht zu Treppen in Tribünen (Fassung Massachusetts, 1028.11)](https://regulations.justia.com/states/massachusetts/780-cmr/chapter-10/section-1028/subsection-1028-11): Stufen bis 8 Zoll, für die Sicht bis 9 Zoll, Auftritt mindestens 11 Zoll
 - [Sightline (Wikipedia)](https://en.wikipedia.org/wiki/Sightline_(architecture)): C-Werte 60, 90 und 120 mm
 - [FIFA Stadium Guidelines, Sitz- und Stehplätze](https://publications.fifa.com/fr/football-stadiums-guidelines/technical-guideline/stadium-guidelines/seating-and-standing-areas): Sitzbreite 50 cm, Reihentiefe 80 cm, rund 28 Sitze zwischen zwei Treppen
