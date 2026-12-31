@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**30 Entwürfe, 54 offene Punkte in 13 Dateien.**
+**30 Entwürfe, 53 offene Punkte in 13 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -124,19 +124,18 @@ dokumentart: arbeit
 | 6 · Spitznamen und Anreden | 138 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 140 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
 
-## Bände/Hausbuch_Netzgasse_31.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 4 · Räume im Detail | 127 | Entwurf | *(Entwurf)* |
-| 5 · Garten | 189 | offen | *(offen)* |
-
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | 3.4 · Die Hauptfiguren im Beruf | 172 | offen | *(offen)* |
 | 4.2 · Wer mit wem auf Augenhöhe redet | 204 | offen | *(offen)* |
+
+## Bände/Hausbuch_Netzgasse_31.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 5 · Garten | 187 | Entwurf | *(Entwurf)* |
 
 ## Bände/Viertelband_Klosterbrunn.md (1)
 
