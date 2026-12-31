@@ -48,6 +48,15 @@ dokumentart: leitfaden
 | Zwei Päpste schulden ihm noch Geld. | |
 | Eine Raumfahrerin schreibt ihm zu Weihnachten, nur kommt die Karte leider nie an. | |
 
+**Was nur die Leserschaft weiß** *(Entwurf)***.** Forrest war Marathonläufer. Er lief eines Tages los, lief immer weiter und setzte sich in der Netzgasse auf die Bank, weil er müde war. Im Tal weiß das niemand, auch Levi nicht. In den Geschichten kommt es deshalb nur als Andeutung vor, und keine Figur zieht den Schluss.
+
+| Andeutung | Erzählt in |
+|---|---|
+| Er bindet alles mit Doppelknoten, auch die Hausschuhe. | |
+| „Ich bin gelaufen.“ Levi fragt, ob er den Bus verpasst habe. | |
+| Zwischen den Orden hängt eine Medaille mit der Zahl 42. Levi hält sie für eine Hausnummer. | |
+| Am dritten Sonntag im September, wenn in Firbrook der Marathon läuft, stellt Forrest Becher mit Wasser an die Netzgasse. Die Strecke führt woanders entlang. | |
+
 ## 4 · Das Frühstück im Morgenmantel
 
 **Formel.** Führt die Tour der Müllabfuhr durch ihre Gasse, hat die Dame im Morgenmantel auf dem Tonnendeckel ein vollständiges englisches Frühstück gedeckt. Beim Abstellen beugt sie sich weit nach vorn. Levi weist sie freundlich darauf hin, dass man gerade alles sieht, und sie bietet ihm frische Milch an. Er trinke morgens keine Milch, sagt er, und erkundigt sich, von welchem Hof sie ist. Den Teller bekommt ein Mann, der zwei Straßen weiter im Freien schläft. Der Ablauf ist fest, und Levi versteht es nie.

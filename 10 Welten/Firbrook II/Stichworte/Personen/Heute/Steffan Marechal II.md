@@ -26,12 +26,14 @@ tags: [firbrook, stichwort, person, entwurf]
 - arbeitet im Betrieb seiner Familie, den er einmal übernehmen soll; ob er das möchte, hat ihn bisher nur Levi Keogh gefragt
 - Steht bei Beerdigungen ganz hinten, in Schwarz, und gibt Levi vor jeder Trauerfeier genau eine Aufgabe, klar und in einem Satz
 - Ist alles vorbei, essen die beiden auf der Bank hinter der Friedhofskapelle ihre Brote
+- Nach Feierabend trägt er Hawaiihemden
 - arbeitet im Bestattungshaus Marechal, das seiner Familie gehört und das er einmal übernehmen soll
 - Ob er das möchte, hat ihn noch keiner gefragt, außer Levi
 - Bei den Beerdigungen steht er neben ihm, ganz hinten, in Schwarz
 - Kennengelernt haben sie sich an dem Tag, an dem Levi einer Witwe zum ersten Mal „Bis zum nächsten Mal“ wünschte und Steffan sehr plötzlich husten musste
 - Seitdem bekommt Levi von ihm vor jeder Trauerfeier genau eine Aufgabe, klar und in einem Satz, und es geht deutlich weniger schief
-- Wenn alle fort sind, essen die beiden auf der Bank hinter der Kapelle ihre Brote und reden über alles, nur nicht über die Arbeit
+- Wenn alle fort sind, essen die beiden auf der Bank hinter der Kapelle ihre Brote, und Steffan liest vor, was ihm am Grab eingefallen ist und dort nicht gesagt werden durfte
+- Danach reden sie über alles andere
 
 ## Verbunden mit
 - [[Klosterbrunn II|Klosterbrunn]] · [[Felicity Bentley II|Felicity Bentley]] · [[Georgina Denton II|Georgina Denton]] · [[Kenji Wolff II|Kenji Wolff]] · [[Levi Keogh II|Levi Keogh]] · [[Neil Radcliffe II|Neil Radcliffe]] · [[Reuben Barker II|Reuben Barker]] · [[Toby Haworth II|Toby Haworth]] · [[Ategnatastraße II|Ategnatastraße]]

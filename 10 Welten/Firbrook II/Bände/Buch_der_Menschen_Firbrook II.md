@@ -1111,7 +1111,7 @@ Townsend wohnt bei Prescott und fährt mit Crabtree, den Winterbottom ankündigt
 
 **Toby Haworth (33), Steinmetz Haworth** — Ururenkel von Cuthbert Haworth, der 1872 die Friedhofskapelle baute; haut Grabsteine aus dem Kalkstein des Tals und bessert an den Cottages Fenstergewände und Knäufe aus. Arbeitet oft mit Kai Mauer und hat dessen Firmenschild in Stein gehauen.
 
-**Steffan Marechal (27), Bestattungshaus Marechal** — arbeitet im Betrieb seiner Familie, den er einmal übernehmen soll; ob er das möchte, hat ihn bisher nur Levi Keogh gefragt. Steht bei Beerdigungen ganz hinten, in Schwarz, und gibt Levi vor jeder Trauerfeier genau eine Aufgabe, klar und in einem Satz. Ist alles vorbei, essen die beiden auf der Bank hinter der Friedhofskapelle ihre Brote.
+**Steffan Marechal (27), Bestattungshaus Marechal** — arbeitet im Betrieb seiner Familie, den er einmal übernehmen soll; ob er das möchte, hat ihn bisher nur Levi Keogh gefragt. Steht bei Beerdigungen ganz hinten, in Schwarz, und gibt Levi vor jeder Trauerfeier genau eine Aufgabe, klar und in einem Satz. Ist alles vorbei, essen die beiden auf der Bank hinter der Friedhofskapelle ihre Brote. Nach Feierabend trägt er Hawaiihemden.
 
 **Robyn Dawes (30), Leichtathletiktrainerin** — trainiert nachmittags die Jugend im Stadion und richtet den Kurpark-Lauf mit aus. Hat Harris Oldroyd erklärt, dass man über den Bannasteig nicht rennt, sondern geht, und ist dann selbst gerannt.
 

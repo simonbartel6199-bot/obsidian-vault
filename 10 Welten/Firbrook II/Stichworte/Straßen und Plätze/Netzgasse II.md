@@ -54,6 +54,7 @@ die alte Gasse durch die Altwiek vom Steinarplatz nach Westen, zwischen den Netz
 - [[Projektblatt_Storytelling_Firbrook II|Projektblatt_Storytelling_Firbrook]]
   - [[Projektblatt_Storytelling_Firbrook II#3 · Wohnorte|Projektblatt_Storytelling_Firbrook › 3 · Wohnorte]]
 - [[Running_Gags_Firbrook II|Running_Gags_Firbrook]]
+  - [[Running_Gags_Firbrook II#3 · Forrest Gumps Leben|Running_Gags_Firbrook › 3 · Forrest Gumps Leben]]
   - [[Running_Gags_Firbrook II#23 · Der Deckel|Running_Gags_Firbrook › 23 · Der Deckel]]
   - [[Running_Gags_Firbrook II#26 · Das Sprichwort an der Tafel|Running_Gags_Firbrook › 26 · Das Sprichwort an der Tafel]]
   - [[Running_Gags_Firbrook II#27 · Die leere Kiste|Running_Gags_Firbrook › 27 · Die leere Kiste]]
