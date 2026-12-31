@@ -31,6 +31,7 @@ Städte ab rund 100.000 Einwohnern gilt, steht im Leitfaden Viertelband, Abschni
 - [[Leitfaden Ortsband]]
 - [[Leitfaden Viertelband]]
 - [[Leitfaden Themenband]]
+- [[Leitfaden Natur- und Klimaband]] – Entwurf, noch nicht freigegeben
 - [[Leitfaden Organisationsband]]
 - [[Leitfaden Gebaeudefuehrer]]
 - [[Leitfaden Bauwerksbuch]]
