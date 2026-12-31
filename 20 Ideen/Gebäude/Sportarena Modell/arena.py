@@ -46,6 +46,10 @@ BODEN = {"Handball": (46.0, 24.0), "Fussball": (50.0, 30.0)}
 BODEN_HOEHE = 0.36                  # Oberkante des fest eingebauten LED-Bodens (32 cm Aufbau, 4 cm Dämmung), er füllt die ganze Eisfläche
 EIS_DICKE = 0.04                    # klares Eis über dem LED-Boden
 FELD = 8.0                          # Kantenlänge der Folienkissen; alle Träger darunter liegen auf diesem Raster
+HB_BANDE = (23.0, 12.0, 0.80)       # LED-Bande beim Handball: Abstand von der Mitte hinter dem Tor und an der Seite, Höhe
+HB_FREI = 13.6                      # auf der Bankseite steht die Bande erst ab hier; Bänke und Zeitnehmertisch bleiben frei
+KAEFIG = (23.0, 14.0, 1.0, 4.0)     # Fußballkäfig: halbe Länge, halbe Breite, Höhe der Bande, Oberkante des Netzes
+KAEFIG_TUER = (2.2, 3.4)            # Tür je Mannschaft neben der Ersatzbank (Abstand von der Mittellinie)
 BUEHNE = (-29.0, -15.0, 22.0, 1.6)  # von x, bis x, Breite, Höhe
 
 # ---------------------------------------------------------------- Form der Ränge
@@ -133,7 +137,7 @@ FARBEN = {
     "dach": (.27, .26, .27), "fenster_an": (1.0, .82, .52), "fenster_aus": (.16, .20, .25), "laden": (1.0, .90, .72), "strasse": (.20, .21, .23), "gehweg": (.56, .55, .53),
     "gleis": (.55, .57, .60), "markierung": (.90, .90, .88), "stamm": (.30, .22, .16), "laub": (.22, .40, .18), "laterne": (1.0, .88, .66),
     "tuer": (.62, .16, .14), "trikot_a": (1.0, .48, .10), "trikot_b": (.06, .37, .84), "kiosk": (.13, .15, .18), "theke": (1.0, .78, .45), "holz": (.55, .38, .24), "abdeckung": (.50, .52, .54), "buehne": (.06, .06, .07), "strahler": (1.0, 1.0, .96),
-    "lkw": (.86, .87, .88), "wuerfel": (.05, .055, .065), "netz": (.95, .95, .95, .25), "tele": (.36, .38, .41), "vorhang": (.05, .05, .06),
+    "lkw": (.86, .87, .88), "wuerfel": (.05, .055, .065), "netz": (.95, .95, .95, .25), "fangnetz": (.92, .95, .97, .10), "tele": (.36, .38, .41), "vorhang": (.05, .05, .06),
 }
 TEILE = {}
 
@@ -676,6 +680,7 @@ def tor(g, x, s, br, ho, tiefe, y):
 
 
 TELE = []; STEH = []
+BANK = {"Handball": [], "Eishockey": [], "Fussball": []}     # Teams und Offizielle: (x, z, wer) mit 0 Heim, 1 Gast, 2 offiziell; Blick zum Feld
 
 
 def belegungen():
@@ -692,7 +697,58 @@ def heben():
     viereck(teil("Umlauf", "Rampe zum Spielfeld", "keller"), (HX, BODEN_HOEHE, -3), (HX, BODEN_HOEHE, 3), (HX + 6, 0, 3), (HX + 6, 0, -3))
 
 
+def banden():
+    """LED-Banden je Sportart: Linien von links nach rechts, vom Feld aus gesehen; dazu Unter- und Oberkante über dem LED-Boden."""
+    x, z, h = HB_BANDE; kx, kz, kh, _ = KAEFIG; a, b = KAEFIG_TUER; f = HB_FREI
+    p = [(u * .9992, v * .9985) for u, v in rund(*EIS)]
+    if sum(q[0] * r[1] - r[0] * q[1] for q, r in zip(p, p[1:] + p[:1])) < 0: p.reverse()
+    return {
+        "Handball": dict(y0=.06, y1=h, linien=[[(20, z), (-20, z)], [(-20, -z), (-f, -z)], [(f, -z), (20, -z)], [(x, -10), (x, 10)], [(-x, 10), (-x, -10)]]),
+        "Eishockey": dict(y0=.2, y1=BANDE - .03, linien=[p + p[:1]]),
+        "Fussball": dict(y0=.06, y1=kh - .04, linien=[[(kx, kz), (-kx, kz)], [(-kx, -kz), (-b, -kz)], [(-a, -kz), (a, -kz)], [(b, -kz), (kx, -kz)], [(kx, -kz), (kx, -2.04)], [(kx, 2.04), (kx, kz)], [(-kx, kz), (-kx, 2.04)], [(-kx, -2.04), (-kx, -kz)]])}
+
+
+def banden_bau():
+    """Gehäuse hinter den LEDs; beim Fußball dazu Pfosten, Netz und Türen des Käfigs."""
+    B = banden()
+    for g in ("Handball", "Fussball"):
+        t = teil(g, "Bandengehäuse", "schwarz_hell"); h = B[g]["y1"] + .04
+        for (x0, z0), (x1, z1) in B[g]["linien"]:
+            q = z0 == z1; n = math.copysign(1, z0 if q else x0); i, a = .02 * n, .14 * n
+            if q: kasten(t, *sorted((x0, x1)), 0, h, *sorted((z0 + i, z0 + a)))
+            else: kasten(t, *sorted((x0 + i, x0 + a)), 0, h, *sorted((z0, z1)))
+    X, Z, h, o = KAEFIG; s, n = teil("Fussball", "Käfiggestell", "stahl"), teil("Fussball", "Ballfangnetz", "fangnetz"); r = .035; aus = .08
+    for v in (-1, 1):
+        z, x = v * (Z + aus), v * (X + aus)
+        for i in range(17): kasten(s, -X + 2 * X * i / 16 - r, -X + 2 * X * i / 16 + r, 0, o, z - r, z + r)
+        for i in range(11):
+            c = -Z + 2 * Z * i / 10
+            if abs(c) > 2.1: kasten(s, x - r, x + r, 0, o, c - r, c + r)
+        for c in (-2.1, 2.1): kasten(s, x - r, x + r, 0, o, c - r, c + r)
+        kasten(s, -X - aus, X + aus, o - 2 * r, o, z - r, z + r); kasten(s, x - r, x + r, o - 2 * r, o, -Z - aus, Z + aus)
+        viereck(n, (-X, h, z), (X, h, z), (X, o, z), (-X, o, z))
+        viereck(n, (x, 2, -2.1), (x, 2, 2.1), (x, o, 2.1), (x, o, -2.1)); kasten(s, x - r, x + r, 2, 2 + 2 * r, -2.1, 2.1)
+        for w in (-1, 1): viereck(n, (x, h, w * 2.1), (x, h, w * Z), (x, o, w * Z), (x, o, w * 2.1))
+        # Türen neben den Ersatzbänken, unten in gelbem Rahmen
+        a, b = sorted(v * q for q in KAEFIG_TUER); d = teil("Fussball", "Käfigtüren", "leiste"); zt = -Z - .05
+        for c in (a, b): kasten(d, c - .04, c + .04, 0, 2.2, zt - .04, zt + .04)
+        for y in (0, h - .06, 2.14): kasten(d, a, b, y, y + .06, zt - .03, zt + .03)
+        viereck(n, (a, 0, zt), (b, 0, zt), (b, h, zt), (a, h, zt))
+
+
+def sicht_bande():
+    """Wie viel vom Boden an der nahen Linie hinter der Bande verschwindet: je Belegung (erste Reihe, Reihe 6) in m, Handball auch für die Ausziehtribünen."""
+    Y = hoehen(0); o = {}
+    weg = lambda auge, d, h, linie: max(0, h * d / (auge - h) - linie)       # d: Auge bis Bande, linie: Bande bis Linie
+    for n, (z, h, l) in dict(Handball=(HB_BANDE[1], HB_BANDE[2], HB_BANDE[1] - 10), Eishockey=(15, BANDE, 0), Fussball=(KAEFIG[1], KAEFIG[2], 0)).items():
+        o[n] = [round(weg(Y[i] - BODEN_HOEHE + 1.2, HZ + i * REIHE + .3 - z, h, l), 1) for i in (0, 5)]
+    o["Ausziehtribüne Tor"] = [round(weg(.2 + .16 * i + 1.2, 24.6 + REIHE * i + .5 - HB_BANDE[0], HB_BANDE[2], HB_BANDE[0] - 20), 1) for i in (0, 4)]
+    o["Ausziehtribüne Straße"] = [round(weg(.2 + .22 * i + 1.2, 13 + REIHE * i + .5 - HB_BANDE[1], HB_BANDE[2], HB_BANDE[1] - 10), 1) for i in (0, 2)]
+    return o
+
+
 def spielfeld():
+    banden_bau()
     # Eishockey: Bande, Leiste, Schutzglas, Spielerbänke
     p = rund(*EIS); a = rund(EIS[0] + .3, EIS[1] + .3, EIS[2] + .15)
     band(teil("Eishockey", "Bande", "bande"), [(x, 0, z) for x, z in p], [(x, BANDE, z) for x, z in p]); band(teil("Eishockey", "Bande", "bande"), [(x, 0, z) for x, z in a], [(x, BANDE, z) for x, z in a])
@@ -709,13 +765,21 @@ def spielfeld():
         kasten(teil("Eishockey", "Spielerbänke", "holz"), s * 7.5 - 5, s * 7.5 + 5, .45, .52, -16.4, -15.9)
         kasten(teil("Eishockey", "Strafbänke", "holz"), s * 5 - 2, s * 5 + 2, .45, .52, 15.9, 16.4)
         tor("Eishockey", s * 26, s, 1.83, 1.22, 1.1, EIS_DICKE)
+    for s in (-1, 1):
+        w = int(s > 0)
+        BANK["Handball"] += [(s * 8 - 4.7 + 9.4 * i / 12, -11.75, w) for i in range(13)]
+        BANK["Eishockey"] += [(s * 7.5 - 4.7 + 9.4 * i / 13, -16.2, w) for i in range(14)]
+        BANK["Fussball"] += [(s * 8 - 3.7 + 7.4 * i / 8, -15.65, w) for i in range(9)]
+    BANK["Handball"] += [(x, -12.35, 2) for x in (-1.35, -.45, .45, 1.35)]
+    kasten(teil("Handball", "Wechselbänke", "holz"), -1.8, 1.8, .42, .5, -12.55, -12.15)
     # LED-Boden fest eingebaut; bei Konzerten liegt eine Abdeckung für das Publikum darauf
     flaeche(teil("Spielfeld", "LED-Boden Unterbau", "schwarz"), rund(*EIS), -.012)
     flaeche(teil("Konzert", "Abdeckung", "abdeckung"), rund(*EIS), .04)
     for s in (-1, 1):
         tor("Handball", s * 20, s, 3, 2, 1.0, 0); tor("Fussball", s * 23, s, 4, 2, 1.0, 0)
         kasten(teil("Handball", "Wechselbänke", "holz"), s * 8 - 5, s * 8 + 5, .42, .5, -11.9, -11.5)
-        kasten(teil("Fussball", "Wechselbänke", "holz"), s * 8 - 4, s * 8 + 4, .45, .52, -16.3, -15.9)
+        kasten(teil("Fussball", "Ersatzbänke", "holz"), s * 8 - 4, s * 8 + 4, .42, .5, -15.8, -15.4); kasten(teil("Fussball", "Ersatzbänke", "holz"), s * 8 - 4, s * 8 + 4, .6, .95, -15.84, -15.8)
+        for x in (-3.8, 0, 3.8): kasten(teil("Fussball", "Bankgestell", "schwarz_hell"), s * 8 + x - .04, s * 8 + x + .04, 0, .95, -15.84, -15.76); kasten(teil("Fussball", "Bankgestell", "schwarz_hell"), s * 8 + x - .04, s * 8 + x + .04, 0, .42, -15.5, -15.42)
     kasten(teil("Handball", "Zeitnehmertisch", "schwarz_hell"), -2, 2, 0, .75, -11.9, -11.3)
     # Ausziehbare Tribünen beim Handball: Stirnseiten 5 Reihen, zur Straße 3 Reihen
     t = teil("Handball", "Ausziehtribünen", "tele")
@@ -797,11 +861,11 @@ def pack(liste):
 
 
 def daten():
-    rr = lambda p: [[round(a, 2), round(b, 2)] for a, b in p]
-    return dict(strasse=STRASSE, umlauf=UMLAUF, decke=DECKE, eis=EIS, boden=BODEN, bodenHoehe=BODEN_HOEHE, wuerfel=WUERFEL, buehne=BUEHNE[:3] + (BUEHNE[3] + BODEN_HOEHE,), front=FRONT, medien=MEDIEN_AB, led=LED_BAND,
+    rr = lambda p: [[round(a, 2), round(b, 2)] for a, b in p]; rr3 = lambda p: [[round(a, 3), round(b, 3)] for a, b in p]
+    return dict(banden={k: dict(v, linien=[rr3(l) for l in v["linien"]]) for k, v in banden().items()}, strasse=STRASSE, umlauf=UMLAUF, decke=DECKE, eis=EIS, boden=BODEN, bodenHoehe=BODEN_HOEHE, wuerfel=WUERFEL, buehne=BUEHNE[:3] + (BUEHNE[3] + BODEN_HOEHE,), front=FRONT, medien=MEDIEN_AB, led=LED_BAND,
                 schilder=SCHILDER, traeger=TRAEGER, eisDicke=EIS_DICKE, feld=FELD, form=dict(cx=CX, cz=CZ, r=R0, aussen=AUSSEN, ring=RING), streben=streben(),
                 baender=[dict(p=rr(ring(d - .06)), y=round(RAENGE[i][1] + BAND_Y[i], 3)) for i, (d, _, _) in enumerate(RAENGE)], dachlinie=dict(p=rr(ring(AUSSEN + 2.24)), y=27.75),
-                sitze=[pack(s) for s in SITZE], rolli=pack(ROLLI), tele=pack(TELE), steh=pack(STEH), menschen=pack(MENSCHEN))
+                sitze=[pack(s) for s in SITZE], rolli=pack(ROLLI), tele=pack(TELE), steh=pack(STEH), bank={k: [[round(x, 2), z, w] for x, z, w in v] for k, v in BANK.items()}, menschen=pack(MENSCHEN))
 
 
 def zahlen(netto):
@@ -876,7 +940,8 @@ def svg_grundriss():
             a, e = P(q, 0, RAENGE[r][0]), P(q, 0, HINTEN[r]); o.append(f'<line x1="{a[0]:.2f}" y1="{a[1]:.2f}" x2="{e[0]:.2f}" y2="{e[1]:.2f}" stroke="#fff" stroke-width="{GANG}"/>')
     for d, c in ((BUDE[0], "#d9702b"),): o.append(f'<polygon points="{f(ring(d))}" fill="none" stroke="{c}" stroke-width=".5" stroke-dasharray="1.6 .8"/>')
     o.append(f'<rect x="{HX}" y="-3" width="{TOR_REIHEN * REIHE}" height="6" fill="#e9e4da"/>')
-    o.append(f'<polygon points="{f(rund(*EIS))}" fill="#fff" stroke="#444" stroke-width=".4"/><rect x="-25" y="-15" width="50" height="30" fill="none" stroke="#2f8f4e" stroke-width=".3"/><rect x="-23" y="-12" width="46" height="24" fill="#dff" stroke="#d9702b" stroke-width=".3"/><rect x="-20" y="-10" width="40" height="20" fill="none" stroke="#d9702b" stroke-width=".25"/>')
+    o.append(f'<polygon points="{f(rund(*EIS))}" fill="#fff" stroke="#444" stroke-width=".4"/><rect x="-23" y="-14" width="46" height="28" fill="none" stroke="#2f8f4e" stroke-width=".35"/><rect x="-23" y="-12" width="46" height="24" fill="#dff" stroke="#d9702b" stroke-width=".3"/><rect x="-20" y="-10" width="40" height="20" fill="none" stroke="#d9702b" stroke-width=".25"/>')
+    for l in banden()["Handball"]["linien"]: o.append(f'<polyline points="{f(l)}" fill="none" stroke="#e0338a" stroke-width=".45"/>')
     o.append('<rect x="-9" y="-5" width="18" height="10" fill="#e0338a" fill-opacity=".25" stroke="#e0338a" stroke-width=".3"/>'); T(0, .8, "Videowürfel")
     T(0, 47.6, "Umlauf 1 und Foyer"); T(0, 57, "Glasfront"); T(-52, 42, "Kopfbau", 2, "#fff"); T(52, 42, "Kopfbau", 2, "#fff"); T(-20, -47, "Rampe zur Anlieferung", 2)
     o.append(f'<line x1="-80" y1="-57" x2="-60" y2="-57" stroke="#222" stroke-width=".5"/>'); T(-70, -58, "20 m", 2)
@@ -897,7 +962,7 @@ if __name__ == "__main__":
         if v.exists():
             (HIER / "Sportarena_3D.html").write_text(v.read_text(encoding="utf-8").replace("@@GLB@@", base64.b64encode(g).decode()).replace("@@DATEN@@", json.dumps(daten(), separators=(",", ":"))).replace("@@ZAHLEN@@", json.dumps(z)).replace("@@ARENA@@", (HIER / "arena.js").read_text(encoding="utf-8")), encoding="utf-8")
         print("Dreiecke im Modell:", sum(len(d) for _, d in TEILE.values()), " Teile:", len(TEILE), f" {len(g) / 1e6:.1f} MB")
-    print("Plätze:", z); print("C-Werte min/max in mm, Neigung in Grad:", c)
+    print("Plätze:", z); print("C-Werte min/max in mm, Neigung in Grad:", c); print("Hinter der Bande verdeckter Bodenstreifen in m (vorn, hinten):", sicht_bande())
     mehr = max(z["handball"], z["konzert"], z["eishockey"]); soll = math.ceil(mehr / 200 * 2) / 2 * 1.2; ist = TUEREN[0] * TUEREN[1] + TUEREN_SEITE[0] * TUEREN_SEITE[1]
     print(f"Rettungswege: nötig {soll:.1f} m für {mehr} Personen, vorhanden {ist:.1f} m"); print("Umläufe:", UMLAUF, "Hülle:", 2 * (HX + AUSSEN), "x", HZ + AUSSEN + front_z(0), "Steg netto", netto)
     print("Würfel m²:", 2 * (WUERFEL[0] + WUERFEL[1]) * WUERFEL[2], " Medienfläche m²:", round(sum(math.dist((a, front_z(a)), (a + .5, front_z(a + .5))) for a in [-45 + .5 * i for i in range(180)]) * (FRONT[3] - MEDIEN_AB)), " LED-Boden m²:", z["led"])

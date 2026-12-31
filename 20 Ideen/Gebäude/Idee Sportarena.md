@@ -20,6 +20,8 @@ tags: [idee]
 
 „Wir machen das Eis über das LED. Zwischen Umlauf und Tribüne kommt eine Wand und diese Wand aneinander gereiht und nur von den Türen zur Tribüne getrennt die Imbissbuden, von Handball und Eishockey auf jeder Ebene ein Fanshop. Und wir nehmen jede zweite Treppe weg und nur noch an Türen ist eine Treppe. Außen ist richtig gut. Dass kann so bleiben. Dass Dach muss etwas durchsichtiger werden. Die Verstrebungen unter dem Dach nach der detroiter Arena wird so gebaut, dass sie parallel zu den Grenzen der ETFE Kissen verlaufen und man sie von oben nicht sieht wenn man genau drauf guckt.“ (Simon, 31.12.2026)
 
+„Handball bekommt eine led werbebande zwischen Feld und Zuschauer. bei den Bänken der Teams und auf Höhe der Mittellinie wo die offiziellen sitzen kommt keine hin. Die Bande im Eishockey wird auch eine led werbebande. Das Kleinfeldfußball bekommt einen Käfig wie er üblich ist, zwei ersatzbänke und ebenfalls werbebanden mit LEDs unter dem Netz des Käfigs.“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Das Äußere hat Simon angenommen (31.12.2026). Alle Maße, Farben und Einzelheiten darunter sind ein Vorschlag von Claude *(Entwurf)*.
 
@@ -93,12 +95,26 @@ Beide Vorbilder sind kombiniert: Außen und in der Konstruktion gilt das Allegia
 |---|---|---|
 | Eishockey | 60 × 30 m | 4 cm klares Eis über dem LED-Boden |
 | Handball | Feld 40 × 20 m | LED-Boden |
-| Kleinfeldfußball | Feld 46 × 28 m | LED-Boden |
+| Kleinfeldfußball | Feld 46 × 28 m im Käfig | LED-Boden |
 | Konzert | Bühne 22 × 14 m mit LED-Boden | Abdeckung über dem LED-Boden für das Publikum |
 
 Der LED-Boden ist fest eingebaut und füllt die ganze Eisfläche, 1.738 m². Der einzige Hersteller ist ASB GlassFloor mit dem Boden LumiFlex, Platten von 2 × 1,5 m, 32 cm hoch. Beim Eishockey zeigt er Linien und Bilder durch das Eis hindurch.
 
+**LED-Banden.** Alle Banden zeigen sechs Anzeigen nebeneinander und springen bei einem Tor in die Farben der Mannschaft. Die Namen darauf sind Platzhalter.
+
+| Belegung | Höhe | Lage |
+|---|---|---|
+| Handball | 0,8 m | zur Straße auf voller Länge und hinter beiden Toren; auf der Bankseite nur außen, ab 13,6 m von der Mittellinie |
+| Eishockey | 1,07 m, davon 0,84 m LED | rundum; gelbe Trittleiste und Schutzglas bleiben |
+| Kleinfeldfußball | 1,0 m | rundum im Käfig, offen nur an den Toren und den zwei Türen |
+
+- **Handball:** Die Mitte der Bankseite bleibt frei für zwei Bänke mit je 10 m und den Zeitnehmertisch. Die Bande steht 2 m neben und 3 m hinter dem Feld. So sieht man von den ausfahrbaren Tribünen fast überall noch die Linie. Die Ecken bleiben offen für die Spieler.
+- **Käfig:** unten die LED-Bande, darüber ein Ballfangnetz bis 4 m Höhe an Stahlpfosten. Nach oben ist er offen, damit der Videowürfel frei zu sehen ist.
+- **Ersatzbänke beim Fußball:** zwei Stück zu 8 m, außerhalb des Käfigs, jede mit einer eigenen Tür zum Feld.
+
 ## Grenzen
+- **Hinter jeder Bande** verschwindet für die vorderen Reihen auf der nahen Seite ein Streifen Boden: beim Handball rund 1 m, beim Eishockey 2 m, beim Fußball knapp 3 m. Das ist in echten Hallen auch so.
+- **Abstand der Handballbande:** Im Europapokal darf sie nur 1 bis 1,5 m vom Feld stehen. Dafür müsste sie näher heran, und die vorderen Reihen sähen weniger von der Linie.
 - **Eis über LED** gibt es schon, aber kleiner und anders gebaut: In Jihlava (seit 2025) und in Guelph (seit September 2026) sind dünne LED-Folien als Werbeflächen in das Eis eingefroren. Eine ganze Eisfläche über einem begehbaren LED-Glasboden habe ich nirgends gefunden.
 - **Die Kühlung** ist der schwierige Punkt. Üblich liegen die Kühlrohre im Beton direkt unter dem Eis. Hier läge der LED-Boden dazwischen. Er müsste entweder selbst gekühlt werden oder eine dünne, durchsichtige Kühlschicht tragen, und Wasser darf nicht an die Elektronik kommen. Dafür bräuchte es eine Entwicklung mit dem Hersteller.
 - **Das Bild im Eis** wird blasser, denn der Puck braucht helles Eis und die Kufen machen es matt.
@@ -122,6 +138,10 @@ Kein Kanon, nur zur Orientierung.
 | LED im Eis | Horácká Aréna in Jihlava, Sleeman Centre in Guelph | [AV Magazine](https://www.avinteractive.com/territories-news/europe/world-first-permanent-in-ice-led-display-comes-to-hockey-24-06-2025), [Athletica](https://www.athletica.com/liveled-in-ice-display) |
 | Sitzreihen und Treppen | § 10 VStättV Bayern | [Gesetzestext](https://www.gesetze-bayern.de/Content/Document/BayVStaettV-10) |
 | Kleinfeldfußball | Feld 46 × 28 m, 5 + 1 Spieler, Tore 4 × 2 m | [Regeln](https://www.kleinfeldfussball.com/regeln) |
+| LED-Bande Handball | 0,8 bis 1,1 m hoch, 40 m lang und je 20 m hinter den Toren | [EHF](https://www.eurohandball.com/media/qoznbzmk/eabs-manual-club-competitions-2024_25.pdf) |
+| Bänke und Zeitnehmertisch | Bänke 1,5 m, Tisch 1 m von der Seitenlinie | [HBL](https://www.opel-hbl.de/downloads/HBL/HBL_GmbH/Downloads_2026_27/20260702_KRO_-_Richtlinie_fur_infrastrukturelle_Anforderungen_an_Spiele_der_Lizenzligen.pdf) |
+| LED-Bande Eishockey | rundum in der Bande, zuerst in Tampere 2021 | [Nokia Arena](https://nokiaarena.fi/en/unique-led-boards-to-tampere-deck-arena-2), [Vepe](https://vepeicepro.com/product/led-360) |
+| Fußballkäfig | Bande rund 1 m, mit Netz 3 bis 5 m hoch | [Stadionwelt](https://www.stadionwelt.de/fachwissen/20968/banden-zaeune-netze-sicherheit-und-belastbarkeit), [SoccerGround](https://www.soccerground.com/de/fussballkaefig) |
 | Größe | SAP Garden in München, 11.500 Plätze | |
 
 ## Modell und Skript
@@ -137,7 +157,7 @@ Alles liegt im Ordner `Sportarena Modell` neben dieser Notiz.
 
 **Ändern.** Maß im Block `MASSE` ändern, dann `python3 arena.py` ausführen. Das baut Modell, Pläne und `Sportarena_3D.html` neu.
 
-**Nachmessen.** `python3 arena.py --pruefen` rechnet Plätze, Sichtlinien, Neigung, Treppen- und Türbreiten nach und ob alle Dachträger unter den Kissenrändern liegen.
+**Nachmessen.** `python3 arena.py --pruefen` rechnet Plätze, Sichtlinien, Neigung, Treppen- und Türbreiten nach, wie viel Boden hinter den Banden verschwindet und ob alle Dachträger unter den Kissenrändern liegen.
 
 ## Offene Fragen
 - Wie heißt die Arena, und in welcher Stadt oder Welt steht sie?
