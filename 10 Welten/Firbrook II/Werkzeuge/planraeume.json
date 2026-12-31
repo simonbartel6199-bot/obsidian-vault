@@ -902,6 +902,16 @@
   },
   {
    "gebaeude": null,
+   "geschoss": "Schuppen",
+   "raum": "Netzschuppen",
+   "flaeche": 17.5,
+   "wohnflaeche": 0.0,
+   "haus": "Netzgasse_31",
+   "band": "Hausbuch_Netzgasse_31",
+   "plan": "Netzgasse_31_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
    "geschoss": "Dachgeschoss",
    "raum": "Wohnraum",
    "flaeche": 42.5,

@@ -73,8 +73,6 @@ Lageplan: `Plaene/Netzgasse_31/Netzgasse_31_Lageplan.svg`.
 
 ## 3 · Grundriss und Flächenübersicht
 
-*(Entwurf)*
-
 **Erdgeschoss**
 
 | Raum | Fläche | Himmelsrichtung |
@@ -100,8 +98,9 @@ Lageplan: `Plaene/Netzgasse_31/Netzgasse_31_Lageplan.svg`.
 | Fläche | Grundfläche | Himmelsrichtung |
 |---|---|---|
 | Speicher | 36,3 m² | Westen |
+| Netzschuppen | 17,5 m² | Süden (Tor) |
 | Vorrat | 4,4 m² | Süden |
-| **Nebenflächen** | **40,7 m²** | |
+| **Nebenflächen** | **58,2 m²** | |
 
 **Wohnfläche rund 114 m².** Im Dachgeschoss beginnen die Räume an Kniewänden von gut einem Meter Höhe, und die Streifen unter 2 m Höhe zählen nur zur Hälfte. Von Levis Kammer bleiben so 23 m². Unter dem First ist sie dafür über 4 m hoch.
 
@@ -119,13 +118,71 @@ Die **Treppe** macht unten eine Vierteldrehung und kommt oben im **Flur** an. De
 
 Gegenüber liegt der **Speicher**, der größte Raum im Haus. Hier lagert, was von Forrests Vergangenheit nicht mehr in den Netzschuppen gepasst hat.
 
-**Pläne:** beide Geschosse unmöbliert in `Plaene/Netzgasse_31/Netzgasse_31_Grundrisse.svg` und möbliert in `Plaene/Netzgasse_31/Netzgasse_31_Grundrisse_moebliert.svg`, erzeugt von `Netzgasse_31_Grundrisse.py`.
+**Pläne:** beide Geschosse und der Netzschuppen unmöbliert in `Plaene/Netzgasse_31/Netzgasse_31_Grundrisse.svg` und möbliert in `Plaene/Netzgasse_31/Netzgasse_31_Grundrisse_moebliert.svg`, erzeugt von `Netzgasse_31_Grundrisse.py`.
 
 ---
 
 ## 4 · Räume im Detail
 
-*(offen)*
+*(Entwurf)*
+
+**Für alle Räume:** Die Wände sind weiß gekalkt und ein wenig uneben, unter den niedrigen Decken im Erdgeschoss laufen dunkle Balken. In der Diele und den beiden Küchen liegt ein Boden aus roten Ziegeln, in der Stube und oben sind es breite, alte Dielen, im Bad kleine Fliesen in Blau und Weiß. Geheizt wird mit den beiden Holzherden am Schornstein und einer Wärmepumpe im Garten. Jede Fensterbank ist tief genug, um darauf etwas abzustellen, und meistens hat das auch jemand getan.
+
+### Erdgeschoss
+
+**Diele, 11,0 m².** Licht fällt durch die obere Hälfte der Haustür herein, die bei gutem Wetter offen steht. Rechts neben der Tür ist die **Garderobe**. Dort hängen Forrests Feldjacke, Levis knöchellanger Trenchcoat und ein Tropenhelm, bei dem beide glauben, er gehöre dem anderen. Dahinter beginnt die Treppe. Geradeaus steht der gemauerte **Schornstein**, und wer im Winter von draußen kommt, stellt sich erst einmal mit dem Rücken daran. Verabschiedet wird sich in diesem Raum auch, bei Levi dauert das ungefähr so lange wie der Besuch.
+
+**Advent:** Jeder schmückt seine Hälfte des Hauses, und in der Diele treffen sie sich. Vor dem Schornstein steht der **Baum**, schmal und zwei Meter hoch, und durch ihn verläuft die Grenze. Links hängen Forrests **Orden**, blank poliert an roten Bändern, darunter einer für besondere Verdienste im Kartoffelschälen. Rechts hängen Levis **Glasfiguren** aus der Zeit bei Halvorsen, wunderschön bemalt und fast alle nur bis zur Hälfte. Wer den Stern auf die Spitze setzen darf, wird jedes Jahr neu verhandelt.
+
+**Forrests Stube, 24,7 m².** Zwei Fenster nach Süden zur Bank und zur Gasse, eines nach Westen über den Tonnen und eines nach Norden zum Garten. Eine Tür führt zur Diele, eine zur Küche. An jeder freien Stelle der Wände hängen die **Beweise**. Es sind Fotos von Staatsbesuchen, Siegesfeiern und einer Mondlandung, und auf jedem ist Forrest zu sehen: hier als Ellenbogen am Bildrand, dort als Hut in der letzten Reihe, einmal als Schatten. Auf dem Mond ist er der, der fotografiert. Dazwischen hängen gerahmt die **Schuldscheine zweier Päpste**. Beide hatten bemerkenswerterweise dieselbe Handschrift.
+
+Rechts neben der Tür und gegenüber an der Giebelwand reichen **Bücherregale** bis unter die Balken. Fast alles darin handelt von Geschichte, und an vielen Seitenrändern steht mit Bleistift „Stimmt so nicht“. Was in den Regalen keinen Platz mehr fand, stapelt sich davor. Links steht der **Kartentisch**, bedeckt mit Seekarten, Feldzügen und einem Stadtplan von Firbrook. Rote Stecknadeln zeigen, wo Forrest überall war. In Firbrook steckt nur eine, genau auf der Bank vor dem Haus.
+
+Vorn stehen unter den Gassenfenstern zwei abgewetzte **Ledersessel** mit einem Tisch dazwischen. In dem einen wird erzählt, in dem anderen gefragt. Hinten, wo der Raum schmal wird, kommt nach dem Kleiderschrank unter dem Gartenfenster das **Feldbett**, straff bezogen und mit einer grauen Wolldecke, die auf Kante liegt. Forrest hat es vom D-Day mitgenommen, weil es dort sonst weggekommen wäre. An einem Bein klebt noch das Etikett eines Campingladens. Das war zur Tarnung.
+
+**Advent:** In jedem Fenster steht ein **Kerzenleuchter** nach schwedischer Art. Quer durch die Stube ist eine Schnur mit Weihnachtskarten gespannt. In der Mitte bleibt eine Klammer frei, für die Karte der Raumfahrerin.
+
+**Forrests Küche, 13,0 m².** Ein Fenster nach Norden zum Garten, die Türen zur Diele und zur Stube. Es ist eine **Feldküche** mit Fensterbrett: Edelstahl, weiße Kacheln und kein Krümel. Geradeaus läuft unter dem Fenster die Zeile mit der Spüle. Messer, Kellen und Schöpflöffel hängen darüber der Größe nach und in gleichem Abstand. Rechts steht am Schornstein der schwarze **Holzherd**, daneben an der Wand das **Regal mit den Blechtassen**. Spielt Levi im Netzschuppen die tiefste Saite, setzen sie sich in Bewegung. Forrest schiebt sie danach wieder in Linie und nennt es Appell.
+
+Links hinten nehmen die **Töpfe** ein ganzes Regal ein. Der kleinste reicht für zwanzig Leute, der größte fasst sechzig Liter, und umgerührt wird er mit einem Paddel. Für einen kleinen Topf sah Forrest nie Bedarf, weshalb er sein Frühstücksei in fünf Litern Wasser kocht. Links vorn steht ein schmaler **Küchentisch** mit zwei Stühlen. Hier gibt es am Sonntagabend Bohnen oder Linsen und dazu eine Geschichte, in der beides vorkommt. **Advent:** An der Kellenstange hängt Tannengrün, auf den Zentimeter ausgerichtet, und im Sechzig-Liter-Topf zieht der Punsch für die Nachbarschaft.
+
+**Levis Küche, 22,2 m².** Ein Fenster nach Norden zum Garten, eines nach Osten zum Renault und die niedrige rote Hintertür. Hier ist noch alles aus **altem Holz**, wie es immer war, dunkel vom Alter und rund an den Kanten. Links steht am Schornstein der zweite **Holzherd**, Rücken an Rücken mit dem von Forrest. Dahinter folgt das **Küchenbuffet**, das vermutlich genauso lange hier wohnt wie das Haus. In den oberen Fächern stehen Teller, in den unteren Nudeln, nach Form sortiert. Rechts neben der Hintertür zieht sich die lange Zeile mit einer Platte aus Eiche bis in die Ecke.
+
+Unter der Spüle beginnt Levis Fachgebiet: **sechs Behälter** für den Müll, jeder beschriftet und einer davon nur für Deckel. Forrest kommt auf dem Weg ins Bad daran vorbei und trifft zuverlässig den falschen. Levi hat es mit größerer Schrift versucht, dann mit Bildern. Seitdem sortiert er nachts um, und Forrest findet, das System habe sich gut eingespielt.
+
+Unter dem Giebelfenster steht der große **Küchentisch** mit einer Bank und zwei Stühlen. Seine Platte ist von Generationen glatt gescheuert, die vier Brandringe stammen aus der Sauerteigwoche. Auf dem Tisch liegt meistens, was Levi gerade begeistert, zurzeit ein Notizbuch mit den Tönen der Mülltonnen. Um kurz nach vier schmiert er hier im Stehen sein Butterbrot. **Advent:** In der Fensterbank steht Levis **Krippe** aus geschnitztem Holz. Hinter den Heiligen Drei Königen hält ein kleiner Müllwagen, denn irgendjemand muss das Geschenkpapier ja mitnehmen. Vor dem Gartenfenster hängen Sterne aus Papier, und auf dem Tisch wartet ein **Nussknacker von Wallace** mit Kurbel und Zahnrädern. Er schafft vier Nüsse auf einmal und den Teller darunter auch.
+
+**Vorrat, 4,4 m².** Ein Fenster nach Süden, die Tür zu Levis Küche. Unter dem Fenster steht die Waschmaschine, die sich beide teilen. Im Regal links verläuft die Grenze zwischen den Haushalten waagerecht: oben Nudeln und Kästen mit Limonade, alles Zero, unten **Säcke mit Bohnen und Linsen** in Mengen, die einer Belagerung standhalten. Auf dem obersten Brett steht unter einer Glasglocke der **Käse von Wallace**. Das Fenster ist deshalb immer gekippt.
+
+**Bad, 9,2 m².** Ein Fenster nach Süden mit geriffelter Scheibe, die Tür zu Levis Küche. Links steht die lange **Badewanne**, in der Forrest für den Ärmelkanal trainiert hat. Geradeaus kommt unter dem Fenster der Waschtisch, links von ihm das WC und rechts eine gemauerte Dusche, an deren Wand der Spiegel hängt. Auf der Fensterbank hat jeder eine Seite. Auf Forrests liegen Rasierpinsel, Seife und Kamm im rechten Winkel. Auf Levis steht die Bartwichse für den Schnurrbart, offen, denn den Deckel hat er in der Küche in den richtigen Behälter getan. **Advent:** In der Mitte der Fensterbank liegt ein Tannenzweig, genau auf der Grenze.
+
+### Dachgeschoss
+
+**Flur, 9,8 m².** Ohne Fenster, mit Türen zu Levis Kammer, zum WC und zum Speicher. In der Mitte ragt der warme Schornstein durch den Raum, und daneben trocknen im Winter die Arbeitssachen. An der Schräge zur Gasse steht eine lange **Truhe** mit Decken für die Bank vor dem Haus. An der Wand hängt eine Trompete. Damit hat Forrest einmal versucht, Levi an einem Samstag zu wecken. **Advent:** Über der Treppe hängen kleine Glocken, sauber gestimmt. Nur das hohe F fehlt.
+
+**WC, 2,9 m².** Ohne Fenster, die Tür zum Flur. Links das Waschbecken, rechts das WC unter der Schräge, bei der man sich das Aufstehen gut einteilen muss. In Augenhöhe klebt eine Tafel mit dem **Morsealphabet**. Levi kann es bis H.
+
+**Levis Kammer, 27,1 m².** Ein Fenster nach Osten über dem Renault, die Tür zum Flur. Der Raum ist bis unter den First offen, und zwischen den alten Balken hängen **Lichterketten**, warmweiß und das ganze Jahr. Unter ihnen liegen Flickenteppiche auf den Dielen. Es ist der gemütlichste Raum im Haus, und von den Wänden schreit es einen an.
+
+Rechts neben der Tür hängt an der **Kleiderstange** der Band-Merch, Schwarz neben Schwarz, dann der mintfarbene Hoodie und ganz am Ende der beige Dreiteiler. Darüber beginnen die **Poster**: Suicide Silence, Shadow of Intent, Heaven Shall Burn und Whitechapel, die meisten mit Schriftzügen, die man nur lesen kann, wenn man sie schon kennt. Zwischen den letzten beiden hängt ein schlichtes **Holzkreuz** aus Glenhaven. Der Platz ergab sich, und Levi findet, es verträgt sich.
+
+Rechts hinten steht unter der Schräge das **Bett**, 1,40 m breit, mit einer dicken karierten Decke. Auf dem Nachttisch liegen der Rosenkranz und die Kopfhörer, meistens ineinander verknotet, neben einem Wecker mit zwei Glocken. Montags bis freitags hört ihn die ganze Netzgasse, samstags hört ihn nicht einmal Levi. In einer Schachtel unter dem Bett liegen die Pullover von Sarah, alle in der Größe eines Vierzehnjährigen. Er hat keinen weggegeben.
+
+Die linke Seite gehört den **Kisten**. Sie stehen in zwei Reihen zu je drei, wie auf dem Wertstoffhof und jede mit Schild: Glocken, Morsen und Knoten unter der Schräge, Moos, Sauerteig und eine leere davor. Das Mikroskop liegt bei Moos, der Sauerteig ist inzwischen aus seiner Kiste ausgezogen und wohnt bei Forrest im Kühlschrank. Der Gang zum Fenster bleibt frei. Es ist der einzige Raum in der Altwiek mit einem ausgeschilderten Fluchtweg. **Advent:** Im Fenster hängt ein großer **Stern**, der morgens um vier das einzige Licht in der Gasse ist, und die Lichterketten haben Verstärkung in Rot und Gold bekommen.
+
+**Speicher, 36,3 m².** Ein Fenster nach Westen, die Tür zum Flur. Hier geht Forrests Vergangenheit weiter. Unter der Schräge zum Garten stehen zwei **Truhen**, eine mit Uniformen von Armeen, die gegeneinander gekämpft haben, die andere mit Dankschreiben. Im Regal lagern ein Taucherhelm, das Ruder eines Wikingerschiffs, ein halber Kronleuchter von einem Zaren und ein Einmachglas mit **Mondgestein**. Es sieht dem Kies vom Stellplatz erstaunlich ähnlich. Levi hat das als Beleg dafür genommen, wie nah wir dem Mond eigentlich sind.
+
+In den Kisten zur Gasse hin wartet, was Forrest noch sortieren will. Alle paar Wochen steigt er mit einer Lampe hinauf, um etwas Bestimmtes zu holen, und kommt mit etwas anderem und einer neuen Geschichte wieder herunter. **Advent:** Leer sind im Dezember nur die beiden Kartons mit dem Weihnachtsschmuck, beschriftet mit „Front“ und „Heimat“.
+
+### Netzschuppen
+
+**Netzschuppen, 17,5 m².** Das zweiflügelige Tor nach Süden zum Haus. Die Grenze verläuft in der Mitte, und beide halten sich daran, bis auf den Gitarrenkoffer.
+
+Links ist **Levis Hälfte**. An der Wand steht der **Verstärker** mit viel zu viel Bass, daneben im Ständer die **Ibanez RG5320R Prestige** in Cosmic Shadow. Sie hat als Einzige weder Kiste noch Schild. Davor stehen ein Hocker und, mitten im Weg, der **Koffer**. An den Brettern hängt das ausgedruckte Foto der Siebensaitigen, und darunter steht auf einem kleinen Bord die **Spardose**, ein Einmachglas mit der Aufschrift „Nur für den Übergang“. An manchen Abenden wirft auch Forrest etwas hinein, zuletzt eine Münze mit dem Kopf von Kaiser Augustus.
+
+Rechts ist **Forrests Hälfte**. In der Ecke wacht die **Rüstung des Legionärs** auf einem Kleiderständer, die Sandalen ordentlich davor. Im Regal daneben liegen Zweispitz und Säbel, Stahlhelm und Gasmaske, Helm und Funkgerät, jedes mit einem Kärtchen, auf dem das Jahr mehrfach verbessert wurde. In der Truhe an der Rückwand sind die Teile, für die Forrest die passende Geschichte noch sucht. Bei Levis tiefster Saite klappert die Rüstung im Takt. Forrest sagt, das habe sie bei den Germanen auch getan. **Advent:** Am Tor hängt ein **Kranz** zwischen den Netzen und Bojen, der Legionär trägt eine rote Zipfelmütze, und um den Verstärker läuft eine Lichterkette, die bei jedem Breakdown kurz ausgeht.
+
+---
 
 ## 5 · Garten
 
