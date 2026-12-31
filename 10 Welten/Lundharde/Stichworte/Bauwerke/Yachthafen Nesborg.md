@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["N-27"]
-liegt_in: "[[Nesborg]]"
+liegt_in: "[[Kurpark und Landzunge]]"
 nummer: N-27
 stufe: "B"
 zeit: "20. Jahrhundert"
@@ -22,7 +22,7 @@ Baujahr: 20. Jahrhundert · Stil: Zweckbau, Hafenanlage · Standort: Westflanke 
 - Eigenes Becken, vier Stege
 
 ## Verbunden mit
-- [[Nesborg]]
+- [[Kurpark und Landzunge]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-27 · Yachthafen Nesborg · B]]

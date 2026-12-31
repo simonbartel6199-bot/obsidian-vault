@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["N-32", "Sandschule"]
-liegt_in: "[[Nesborg]]"
+liegt_in: "[[Sandviertel]]"
 nummer: N-32
 stufe: "C"
 zeit: "1889"
@@ -23,7 +23,7 @@ Baujahr: 1889 · Stil: Backstein, hohe Fenster · Standort: Sandviertel · Adres
 - Backsteinbau von 1889, zwei Geschosse, Mittelflur
 
 ## Verbunden mit
-- [[Nesborg]] · [[Cornelia Johannsen]] · [[Gemeinschaftsschule Nesborg]] · [[Sandviertel]] · [[Laurentiusstraße]]
+- [[Sandviertel]] · [[Cornelia Johannsen]] · [[Gemeinschaftsschule Nesborg]] · [[Laurentiusstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-32 · Sandschule · C]]

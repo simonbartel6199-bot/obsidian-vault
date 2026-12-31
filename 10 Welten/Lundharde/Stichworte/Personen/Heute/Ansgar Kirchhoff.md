@@ -10,7 +10,7 @@ organisation: ["[[Bistum Nesborg]]"]
 rolle: "Dompropst"
 ort: ["[[Nesborg]]"]
 ort_art: "Viertel"
-quelle: ["Gemeindebuch_der_Lundharde", "Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg", "Dom_St_Petri", "Gebaeudefuehrer_der_Lundharde", "Politisches_Netz_der_Lundharde"]
+quelle: ["Dom_St_Petri", "Gemeindebuch_der_Lundharde", "Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg", "Gebaeudefuehrer_der_Lundharde", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ansgar Kirchhoff
@@ -21,17 +21,18 @@ tags: [lundharde, stichwort, person, entwurf]
 57 Jahre · Dompropst · Nesborg · Bistum Nesborg
 
 ## Stichworte
+- führt den Betrieb
+- Wenn etwas kaputt ist, ruft man ihn und nicht den Bischof
 - führt das Domkapitel und verwaltet das Kirchengut
 - immer in Eile, der eigentliche Betriebsleiter des Doms
-- Wenn etwas kaputt ist, ruft man ihn und nicht den Bischof
 
 ## Verbunden mit
 - [[Nesborg]] · [[Bistum Nesborg]] · [[Domhof (Nesborg)]]
 
 ## Fundstellen
+- [[Dom_St_Petri#Wer hier arbeitet]]
 - [[Gemeindebuch_der_Lundharde#2 · Bistum Nesborg und Dom]]
 - [[Stadtbuch_Nesborg#Bistum und Stift]]
 - [[Buch_der_Menschen_Nesborg#Ortsweit]]
-- [[Dom_St_Petri#Der Domhof]]
 - [[Gebaeudefuehrer_der_Lundharde#N-04 · Domhof · B]]
 - [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]

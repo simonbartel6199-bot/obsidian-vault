@@ -3,21 +3,21 @@ dokumentart: kanon
 ---
 # Gebäudeführer der Lundharde
 
-**Das Grundlagenwerk zur gebauten Stadt.** Jedes im Stadtkompendium nur erwähnte Bauwerk bekommt hier seine vollständige bauliche Beschreibung — andere Dokumente verweisen hierher, statt Architekturdetails zu wiederholen.
+**Zweck:** der Band über die gebaute Lundharde. Jedes Bauwerk, das baulich etwas hergibt, ist hier beschrieben, mit Maßen, Höhen, Material und Aufbau. Bauwerke mit eigenem Buch stehen hier mit ihren baulichen Fakten, das Buch führt weiter.
 
-**Gliederung nach Geografie, nicht nach Bautyp.** Nummerierung durchlaufend je Stadt.
+**Gliederung:** nach Orten. Teil A ist Reetum und Teil B Nesborg, je ein Kapitel je Viertel, was außerhalb liegt, steht am Ende. Teil C ist der übrige Kreis, ein Kapitel je Ort. Jeder Teil endet mit einem Abschluss, am Ende des Bandes steht die Gesamtübersicht.
+
+**Nummern:** R für Reetum, N für Nesborg, K für den Kreis, dazu eine laufende Nummer. Sie bleibt, auch wenn ein Eintrag an anderer Stelle steht.
 
 ## Die Stufen der Detailtiefe
 
 | Stufe | Was beschrieben wird |
 |---|---|
-| **A** | **volle Detailtiefe** — der komplette Architektur-im-Detail-Block |
-| **B** | **Grundriss und Architektur** werden beschrieben, knapper |
-| **C** | die Architektur **stichpunktartig** |
-| **E** | **Ensemble** — nicht das Einzelhaus, sondern das wiederkehrende Muster |
-| **—** | **eigenes Häuserbuch**, hier nur Kopfzeile und Verweis |
-
-**Ausnahme Dom St. Petri:** Er hat ein eigenes Häuserbuch, seine **exakte Architektur steht trotzdem hier** — das Kompendium behält Funktionen und Einrichtung.
+| **A** | volle Detailtiefe |
+| **B** | Grundriss und Architektur, knapper |
+| **C** | die Architektur in Stichpunkten |
+| **E** | Ensemble, das wiederkehrende Muster statt des einzelnen Hauses |
+| **G** | eigenes Buch, hier die baulichen Fakten |
 
 ---
 
@@ -326,6 +326,89 @@ Im Erdgeschoss ein **großer Saal über die volle Tiefe** — der ehemalige Vers
 
 ---
 
+### R-43 · Amtsgericht · **B**
+
+*Baujahr: 1902 · Stil: Historismus, Backstein mit Sandsteingliederung · Standort: Marktviertel, unweit des Landratsamts · Adresse: Amtsgasse 2*
+
+**Zuständigkeit für den gesamten Kreis** — Zivil- und Strafsachen erster Instanz, Familiengericht, Grundbuchamt.
+
+**Zweigeschossiger Backsteinbau**, strenge Fassade, Sandsteingewände um Fenster und Portal — bewusst nüchterner gehalten als das benachbarte Landratsamt, passend zum Anspruch der Unabhängigkeit der Justiz.
+
+**Direktorin: Gundula Reich (54).**
+
+---
+
+### R-44 · Kreissparkasse Lundharde · **A**
+
+*Baujahr: Kern 1680 als Kaufmannshaus, Bankumbau 1897 · Stil: Barockkern mit gründerzeitlicher Schalterhalle · Standort: Marktviertel · Adresse: Krämerstraße 22*
+
+**Zwei Bauphasen, deutlich ablesbar.** Das ursprüngliche Kaufmannshaus mit Treppengiebel und farbig glasierten Formsteinen blieb zur Straße hin fast unverändert — nur die Beischläge mit den steinernen Bänken wichen 1897 dem heutigen Portal.
+
+#### Der Straßengiebel
+
+**Sieben Stufen** je Seite, jede mit eigener Abdeckplatte, dazwischen **schwarzgrün glasierte Formsteine** in einem Rautenmuster über die ganze Giebelfläche — dieselbe Glasur wie an den vier Stadtkirchen, in kleinerem Maßstab. Breite **9,40 m**, Höhe bis zur Giebelspitze **17 m**, vier Geschosse.
+
+Im Giebelfeld zwei **Ladeluken** übereinander, noch mit dem eisernen Kloben für den Flaschenzug; die obere ist zugemauert, die untere funktioniert.
+
+**Die Fenster** in Backsteingewänden: im Erdgeschoss vier hohe Korbbogenfenster, in den Obergeschossen je fünf rechteckige mit Sprossen. **Alle Läden im dritten Geschoss sind noch original** und werden zweimal im Jahr gestrichen.
+
+**Das Portal von 1897** ist der einzige Bruch: Sandstein statt Backstein, zwei kurze Säulen, darüber ein Segmentbogen mit dem Reliefband **„Sparkasse des Kreises"** in Antiqua — die Schrift ihrer Zeit, nicht der des Hauses.
+
+#### Die Raumaufteilung
+
+| Geschoss | Nutzung |
+|---|---|
+| **Erdgeschoss** | die **alte Diele**, über zwei Geschosse offen wie im Original — heute Kundenbereich mit vier Beratungsplätzen an den Wänden, die Mitte bleibt leer |
+| **Hofbau, Erdgeschoss** | die **Schalterhalle** im ehemaligen Hof |
+| **1. Obergeschoss** | Kreditabteilung und drei Besprechungsräume, zur Diele hin über eine **umlaufende Galerie** erschlossen |
+| **2. Obergeschoss** | Verwaltung, Buchhaltung, Personal |
+| **3. Obergeschoss** | Vorstandsetage: zwei Büros, Sitzungssaal für zwölf, Vorzimmer |
+| **Dachgeschoss** | Archiv in den alten Speicherböden, Regale zwischen den Sparren |
+| **Keller** | zwei Gewölbekeller aus der Bauzeit, im hinteren der **Tresorraum** von 1897 mit der originalen Panzertür |
+
+**Die Schalterhalle** — bei der Sanierung 1987 bewusst nicht modernisiert, sondern auf den barocken Originalzustand zurückgeführt: dunkel getäfelte Wände, eine bemalte **Kassettendecke mit Kaufmannssymbolen** aus der Bauzeit, schmiedeeiserne Schaltergitter im historischen Muster nachgefertigt. Boden aus **schwarzen und weißen Marmorplatten** im Schachbrett, an den Rändern abgelaufen. Kein Anachronismus, sondern das Ergebnis jahrelanger Recherche in den Stadtarchiven, wie der Saal um 1700 tatsächlich ausgesehen haben muss.
+
+**Vorstandsvorsitz: Hartmut Pfennig (58)**, siehe *Wirtschaft der Lundharde*.
+
+> **Kleindetail: Die untere Ladeluke**
+>
+> Sie wird einmal im Jahr geöffnet — am **Tag des offenen Denkmals**, wenn der Denkmalschutzverein durchs Haus führt und die Archivkisten am Flaschenzug heruntergelassen werden, statt sie durchs Treppenhaus zu tragen. **Es wäre einfacher, sie zu tragen.**
+
+---
+
+### R-45 · Wohnungsbaugesellschaft Lundharde · **C**
+
+*Baujahr: 17. Jahrhundert als Kaufmannshaus · Stil: Barock, Diele zu Büroflächen umgebaut · Standort: Marktviertel · Adresse: Amtsgasse 5*
+
+Ehemaliges Kaufmannshaus, Fassade und Treppengiebel unverändert. Geschäftsführerin: Marion Callsen (51), siehe *Wirtschaft der Lundharde*.
+
+---
+
+### R-50 · Lundharder Bote, Redaktion · **C**
+
+*Baujahr: Kaufmannshaus, Marktviertel · Stil: Backstein mit Treppengiebel · Standort: Marktviertel · Adresse: Krämerstraße 11*
+
+Redaktionsräume im Obergeschoss eines Kaufmannshauses, Druckerei ausgelagert.
+
+---
+
+### R-53 · Welle Lundharde, Studio · **B**
+
+*Baujahr: 16. Jahrhundert als Kaufmannshaus · Stil: Backsteingotik, Treppengiebel, glasierte Formsteine · Standort: Marktviertel · Adresse: Krämerstraße 17*
+
+**Der Kreissender**, rund um die Uhr auf Sendung, moderiert von 6 bis 20 Uhr. Der Sendemast sitzt nicht am eigenen Haus, sondern auf dem **Wasserturm am Wall (R-21)**.
+
+**Ehemaliges Kaufmannshaus** mit Treppengiebel und farbig glasierten Formsteinen in der Fassade, die Diele über zwei Geschosse blieb als Redaktionsraum erhalten.
+
+| Bauteil | Nutzung |
+|---|---|
+| **Erdgeschoss und 1. Obergeschoss** | Büros in der ehemaligen Diele |
+| **Dachgeschoss** | Sendestudio und Redaktion, wegen der Kabelverbindung zum Wasserturm |
+
+Feste Stimmen: **Malte Ohrt (41)** Frühsendung, **Sina Dethlefs (33)** Wunschkonzert, **Björn Kastner (48)** Abendnachrichten, **Nele Warnke (29)** Feierabend-Interviews.
+
+---
+
 ## A 2 · Kaiviertel
 
 ### R-09 · Ozeanografisches Museum · **A**
@@ -503,7 +586,7 @@ Studierende arbeiten mit **Peildaten des Westersunds**, Doktorarbeiten entstehen
 
 #### Der Bau
 
-**Zweigeschossig, sachlich**, Klinker und Sichtbeton, flach gedeckt. **Zum Kai hin ein Hallentrakt** mit Toren, in dem Tonnen, Ketten und Gerät lagern.
+**Zweigeschossig, sachlich**, Klinker, flach gedeckt. **Zum Kai hin ein Hallentrakt** mit Toren, in dem Tonnen, Ketten und Gerät lagern.
 
 #### Die Räume
 
@@ -528,6 +611,61 @@ Studierende arbeiten mit **Peildaten des Westersunds**, Doktorarbeiten entstehen
 | **Besonderheit** | **zwei Feuerlöschmonitore** — das Schiff kann auch zur Brandbekämpfung eingesetzt werden |
 
 **Ihre Aufgaben im Kreis:** Tonnen setzen und versetzen im Westersund und auf dem Lundsee, **Wartung der beiden Leuchttürme** Bakenplate und Sandhörn, Peilfahrten — und Messkampagnen mit der Hochschule.
+
+---
+
+### R-40 · Leuchtfeuermast am Yachthafen · **C**
+
+*Standort: Yachthafen, Kaiviertel*
+
+- **19 m hoch**, **weiß mit grün-orangem Ring**
+- **Kein Leuchtturm, sondern ein modernes Hafenfeuer**
+- **Der dritte Bau der Stadt, der bewusst aus der Reihe fällt**, nach Landratsamt und Klinikanbauten
+- **Einer der sieben Türme der Silhouette** — neben fünf kirchlichen und dem Rathausturm
+
+---
+
+### R-52 · Handwerkskammer Lundharde · **B**
+
+*Baujahr: Speicher 17. Jahrhundert · Stil: Backsteinspeicher, glasierte Formsteine, Treppengiebel · Standort: Böttcherstraße, Kaiviertel · Adresse: Böttcherstraße 6*
+
+**Vertritt rund 1.100 Handwerksbetriebe** im gesamten Kreis. Präsidentin: **Wenke Rickers (39)**, zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle, die im Kreis als Vorteil gilt, weil Handwerksanliegen direkt den Stadtrat erreichen.
+
+**Ehemaliger Speicher** mit Treppengiebel und glasierten Formsteinen in Reihen, Windenbalken mit verzierter Konsole unter dem First, die Ladeluken zu Reihenfenstern erweitert.
+
+| Bauteil | Nutzung |
+|---|---|
+| **Erdgeschoss** | ehemaliges Lagergeschoss, heute Empfang und Beratung |
+| **Mittlere Böden** | Geschäftsstelle und Verwaltung |
+| **Oberster Speicherboden** | unter dem offenen Dachstuhl, hier tagt die Kammerversammlung — das Kammerwappen hängt an der Giebelwand |
+
+---
+
+### R-56 · Segelclub Reetum, Bootsschuppen · **C**
+
+*Baujahr: frühes 20. Jahrhundert · Stil: Holzbau auf Pfählen, hafenüblich gestrichen · Standort: Yachthafen, Kaiviertel*
+
+- Weiß gestrichenes Holzgebäude mit grünen Fensterläden, breites Schiebetor zum Wasser
+- Offene Traglattung für die Winterlagerung
+
+---
+
+### R-57 · Ruderverein Reetum, Bootshaus · **C**
+
+*Baujahr: um 1900 · Stil: Backstein mit Klinkerzier, Flachdach · Standort: Kaiviertel · Adresse: Hafenstraße 3*
+
+- Breite, rundbogige Toreinfahrt zum Wasser für die Achter
+- Umkleide im Anbau, Vereinsfarben am Türrahmen
+
+---
+
+### R-59 · Galerie am Kai · **B**
+
+*Baujahr: Schifferhaus, 18./19. Jahrhundert · Stil: niedriger Backsteinbau, hafentypisch · Standort: Kaiviertel · Adresse: Am Kai 7*
+
+**Jünger und kleiner**, seit 2016. Inhaberin **Bente Sörensen (34)**, zeigt regionale Nachwuchskünstler, wechselnde Ausstellungen alle sechs Wochen.
+
+Ehemaliges Haus eines Schiffers oder Kaischauers, niedriger als die Speicher ringsum, das frühere Erdgeschoss mit vergrößerten Fenstern zum Ausstellungsraum geöffnet.
 
 ---
 
@@ -606,6 +744,28 @@ Studierende arbeiten mit **Peildaten des Westersunds**, Doktorarbeiten entstehen
 | **2. Boden** | **bis zur Teilungszeit** — wie aus zwei Städten zwei Kreise wurden |
 
 **Der Bau selbst gehört zur Geschichte:** Er stand schon, als die Nesborger kamen.
+
+---
+
+### R-54 · Lundharde TV, Studio · **B**
+
+*Baujahr: Speicher 18. Jahrhundert · Stil: Backsteinspeicher mit Blendnischen und Rundbogenfriesen · Standort: Königstraße, Speicherviertel · Adresse: Königstraße 9*
+
+**Bürgerfernsehen eines kleinen Vereins**, wöchentliches Magazin freitags, dazu monatliches Wyker-Interview.
+
+**Ehemaliger Hafenspeicher** mit glasierten Formsteinen in Reihen und gestaffeltem Ziergiebel, Ladeluken an der Giebelseite nachträglich verglast, das offene Speichergeschoss zur Studiohalle umgebaut. Der schwarz gestrichene Kranbalken mit verzierter Konsole blieb unter dem First als Deckenelement erhalten, die Winde daneben dekorativ bewahrt.
+
+Feste Besetzung: **Doreen Halskov (46)**, Moderation, einzige Angestellte; **Timo Reetz (24)**, Kamera und Schnitt, Rest ehrenamtlich.
+
+---
+
+### R-58 · Galerie Speicherlicht · **B**
+
+*Baujahr: Speicher 18. Jahrhundert · Stil: Backsteinspeicher mit Blendnischen und Rundbogenfriesen · Standort: Kaufmannsgasse, Speicherviertel · Adresse: Kaufmannsgasse 4*
+
+**Die etablierteste Galerie des Kreises**, seit 1994. Inhaber **Malik Wessels (52)**, Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie.
+
+Kleiner ehemaliger Speicher mit glasierten Formsteinen im Giebel und Rundbogenfries unter der Traufe, ein Geschoss zur durchgehenden Ausstellungsfläche geöffnet, nachträglich eingebautes Oberlicht im Dach lässt das ursprüngliche Sparrenwerk sichtbar.
 
 ---
 
@@ -709,9 +869,11 @@ Studierende arbeiten mit **Peildaten des Westersunds**, Doktorarbeiten entstehen
 
 ---
 
-### R-20 · Feuerwache am Wall · **A**
+### R-20 · Feuerwache am Wall · **G**
 
 *Baujahr: Zeughaus 17. Jahrhundert, Umbau zur Wache 1897 · Stil: barocker Zweckbau · Standort: am Wall, Mühlenviertel · Adresse: Am Wall 3*
+
+**Eigenes Dienstgebäudebuch:** [[Wachbuch_Feuerwache_Reetum|Wachbuch Feuerwache Reetum]], Raum für Raum · Grundriss: [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Reetum_Grundrisse.svg|Feuerwache Reetum Grundrisse]]
 
 **Das ehemalige Zeughaus**, langgestreckter Backsteinbau.
 
@@ -748,8 +910,6 @@ Studierende arbeiten mit **Peildaten des Westersunds**, Doktorarbeiten entstehen
 | **Im Hof** | **Schlauchturm**, Übungsfläche, Stellplätze |
 
 **Hier steht auch der ELW 0/11-1** des Kreisbrandmeisters.
-
-**Volle Innenarchitektur, Raum für Raum:** [[Wachbuch_Feuerwache_Reetum|Wachbuch Feuerwache Reetum]]
 
 ---
 
@@ -863,6 +1023,47 @@ Studierende arbeiten mit **Peildaten des Westersunds**, Doktorarbeiten entstehen
 - Innen **eine Halle** mit Ständern, seitlich Werkstatt und Ausgabe
 - **Praktisch gelegen:** vom Bardautor führen Landstraße und Wallgrünzug hinaus
 - **Räder haben in Reetum überall Vorrang**
+
+---
+
+### R-47 · Seniorenzentrum Am Wall · **C**
+
+*Baujahr: 17./18. Jahrhundert als Kaufmannshaus, Umbau zum Pflegeheim · Stil: Barock · Standort: Am Wall, Mühlenviertel · Adresse: Am Wall 1*
+
+Diele und Obergeschosse zu Wohnbereichen umgebaut, Garten zum ehemaligen Hof hin. **70 Plätze**, städtisch getragen. Leitung: Ludger Brauer (58).
+
+---
+
+### R-48 · Bestattungsinstitut Friedhof · **C**
+
+*Baujahr: Mühlenviertel-Haus, 19. Jahrhundert · Stil: schlicht, mit Wirtschaftsgebäude · Standort: Mühlenviertel · Adresse: Sackstraße 3*
+
+Eines der schlichteren Mühlenviertel-Häuser, freistehend mit Garten — die Kapelle im ehemaligen Wirtschaftsgebäude dahinter untergebracht. Inhaber: Heinrich Friedhof (54), in dritter Generation.
+
+---
+
+### R-49 · Tierarztpraxis Conda · **C**
+
+*Baujahr: Mühlenviertel-Wohnhaus, 19. Jahrhundert · Stil: Backstein mit Garten · Standort: Mühlenviertel · Adresse: Radmacherstraße 4*
+
+Ehemaliges Wohnhaus mit Garten, Praxisräume im Erdgeschoss, der alte Schuppen dahinter zum Großtier-Behandlungsraum umgebaut. Inhaberin: Dr. Anna Conda (43).
+
+---
+
+### R-51 · Polizeidirektion Reetum · **B**
+
+*Baujahr: 17. Jahrhundert als Kaufmannshaus · Stil: Backsteingotik, Treppengiebel · Standort: Am Wall, Mühlenviertel · Adresse: Am Wall 14*
+
+**Sitz der Kreispolizeibehörde Lundharde**, zuständig für den gesamten Landkreis, rund 180 Beschäftigte.
+
+**Ehemaliges Kaufmannshaus**, dunkelroter Backstein mit glasierten schwarzgrünen Formsteinen im Treppengiebel zur Straße, die frühere Diele im Erdgeschoss heute Wache und Empfang mit eigenem Zugang von der Seitenstraße.
+
+| Bauteil | Nutzung |
+|---|---|
+| **Erdgeschoss** | Wache und Empfang |
+| **1. Obergeschoss** | Schutzpolizei — **Tamme Oltmanns (49)**, Streifendienst und Einsatzleitung |
+| **2. Obergeschoss** | Kriminalpolizei — **Heike Bertram (46)** — und Verkehrspolizei — **Jan-Erik Duve (52)** |
+| **Dachgeschoss** | Behördenleitung, **Polizeidirektorin Ilva Warncke (54)** |
 
 ---
 
@@ -1102,6 +1303,15 @@ Kabinen · **Geschäftsstelle des SV 1904** · Gerätelager · Vereinsgaststätt
 
 ---
 
+### R-55 · Turnerschaft Reetum, Halle · **C**
+
+*Baujahr: 1930er Jahre · Stil: Reformarchitektur, Backstein mit Klinkerornamentik · Standort: Wallgrünzug, neben der Wallstadion-Tribüne*
+
+- Satteldachbau mit gestuftem Klinkerfries unter der Traufe, zeitgleich mit dem Stadion errichtet
+- Hohe Sprossenfenster in geschwungenen Backsteinbögen
+
+---
+
 ### R-33 · Stadtmauer · **B**
 
 *Baujahr: 13./14. Jahrhundert · Stil: mittelalterliche Wehrmauer · Standort: von Westen über Süden bis Südosten*
@@ -1170,6 +1380,51 @@ Kabinen · **Geschäftsstelle des SV 1904** · Gerätelager · Vereinsgaststätt
 
 ---
 
+### R-41 · Güterschuppen · **B**
+
+*Baujahr: 1867 · Stil: Backstein-Zweckbau der Gründerzeit · Standort: am Bahnhof, außerhalb der Mauer*
+
+**Aus dem ersten Bahnhofsbau** — älter als das heutige Empfangsgebäude.
+
+#### Der Bau
+
+**Langgestreckter Backsteinbau**, rund **48 × 14 m**, eingeschossig. **Segmentbogentore** zur Gleisseite, **Laderampe** über die volle Länge auf Wagenbodenhöhe. Flaches Satteldach mit weitem Überstand über der Rampe.
+
+#### Die Nutzung
+
+**Heute vermietet** — Lager und Werkstätten. **Die Rampe ist erhalten**, die Gleise davor sind es nicht mehr.
+
+---
+
+### R-42 · Lokschuppen · **B**
+
+*Baujahr: 19. Jahrhundert · Stil: Rundschuppen, Backstein · Standort: am Bahnhof, außerhalb der Mauer*
+
+#### Der Bau
+
+**Halbrund, mit Drehscheibe davor**, **fünf Stände**.
+
+Backstein, **hohe Tore mit Segmentbogen**, über jedem Stand ein **Rauchabzug im Dach**.
+
+#### Die Nutzung
+
+| Stände | Wer |
+|---|---|
+| **drei** | der **Eisenbahnverein Reetum** — **zwei Dampfloks und sechs Waggons** |
+| **zwei** | der **Handwerkerhof** |
+
+**Von hier gehen die Museumsfahrten nach Langby**, Ostern bis Oktober.
+
+---
+
+### R-46 · Haus St. Jürgen · **C**
+
+*Baujahr: 19. Jahrhundert als Hospital-Wirtschaftsgebäude, Umbau zum Pflegeheim · Stil: Backstein · Standort: neben dem Klinikumsgelände · Adresse: Am Hospital 2*
+
+Ehemaliges Wirtschaftsgebäude des Hospitals, passend zur Hospitalstiftung St. Jürgen, die es bis heute trägt. **80 Plätze.** Leitung: Ingrid Bahnsen (56).
+
+---
+
 ### R-37 · Wasser-, Klär- und Umspannwerk · **C**
 
 *Standort: an der **B 1** zwischen Reetum und Norderhavn · Adresse: Am Wasserwerk 1 bis 4*
@@ -1179,6 +1434,15 @@ Kabinen · **Geschäftsstelle des SV 1904** · Gerätelager · Vereinsgaststätt
 - **Klärwerk** mit Rundbecken, vom Sund her sichtbar
 - **Umspannwerk** mit Freiluftschaltanlage
 - Zweckbauten, Klinker und Beton, **keine Schauarchitektur**
+
+---
+
+### R-60 · Busdepot Reetum/Norderhavn · **C**
+
+*Baujahr: umgebaute Scheune, 19. Jahrhundert · Stil: Backstein, Satteldach · Standort: B 1 zwischen Reetum und Norderhavn · Adresse: Reetumer Straße 6*
+
+- Ehemalige Wirtschaftsscheune eines Hofs, das große Dielentor zur Einfahrt erweitert
+- Ziegelrotes Mauerwerk, Werkstattanbau im selben Material
 
 ---
 
@@ -1230,299 +1494,68 @@ Die Häuser zählen rechtsherum, vom Fähranleger aus:
 
 ---
 
-### R-39 · Wasserschloss Schloßwerder · **—**
+### R-39 · Wasserschloss Schloßwerder · **G**
 
 *Baujahr: 1553–1571, barocker Umbau 1706 · Stil: Renaissance mit barocker Überformung · Standort: Insel Schloßwerder im Lundsee vor Reetum · Adresse: Schloßwerder 1*
 
-**Eigenes Häuserbuch:** [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]] — vollständig, alle Stockwerke und Anbauten im Detail.
-Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Schlosswerder.svg|Gesamtkarte, Ausschnitt Schloßwerder]] mit [[Strassenregister_Lundharde|Straßenregister]] · Plan: [[10 Welten/Lundharde/Plaene/Schloss/Schlosswerder_Inselplan.svg|Schlosswerder Inselplan]]
+**Eigenes Bauwerksbuch:** [[Wasserschloss_Schlosswerder|Wasserschloss Schloßwerder]], mit allen Räumen.
 
-**Unregelmäßige Fünfflügelanlage** auf einer Insel von **122 × 111 m**, **acht Türme**, Hauptturm achteckig mit **62 m**, **Rundbogentor zum Hineinfahren mit dem Boot**.
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Schlosswerder.svg|Gesamtkarte, Ausschnitt Schloßwerder]] mit [[Strassenregister_Lundharde|Straßenregister]] · Pläne: [[10 Welten/Lundharde/Plaene/Schloss/Schlosswerder_Inselplan.svg|Schlosswerder Inselplan]], [[10 Welten/Lundharde/Plaene/Schloss/Schlosswerder_Stockwerke.svg|Schlosswerder Stockwerke]]
 
-**Westhälfte** Wohnbereich der Familie, **Osthälfte** Barockgarten als öffentlicher Museumsteil.
+#### Grundriss und Maße
 
----
+**Unregelmäßige Fünfflügelanlage** auf einer rundlichen Insel von **122 × 111 m**. Die Mauern folgen dem Inselrand, auf der Stadtseite stehen sie unmittelbar im Wasser. Kein Flügel steht rechtwinklig zum anderen.
 
-### R-40 · Leuchtfeuermast am Yachthafen · **C**
-
-*Standort: Yachthafen, Kaiviertel*
-
-- **19 m hoch**, **weiß mit grün-orangem Ring**
-- **Kein Leuchtturm, sondern ein modernes Hafenfeuer**
-- **Der dritte bewusst moderne Bau der Stadt** nach Landratsamt und Klinikanbauten
-- **Einer der sieben Türme der Silhouette** — neben fünf kirchlichen und dem Rathausturm
-
----
-
-### R-41 · Güterschuppen · **B**
-
-*Baujahr: 1867 · Stil: Backstein-Zweckbau der Gründerzeit · Standort: am Bahnhof, außerhalb der Mauer*
-
-**Aus dem ersten Bahnhofsbau** — älter als das heutige Empfangsgebäude.
-
-#### Der Bau
-
-**Langgestreckter Backsteinbau**, rund **48 × 14 m**, eingeschossig. **Segmentbogentore** zur Gleisseite, **Laderampe** über die volle Länge auf Wagenbodenhöhe. Flaches Satteldach mit weitem Überstand über der Rampe.
-
-#### Die Nutzung
-
-**Heute vermietet** — Lager und Werkstätten. **Die Rampe ist erhalten**, die Gleise davor sind es nicht mehr.
-
----
-
-### R-42 · Lokschuppen · **B**
-
-*Baujahr: 19. Jahrhundert · Stil: Rundschuppen, Backstein · Standort: am Bahnhof, außerhalb der Mauer*
-
-#### Der Bau
-
-**Halbrund, mit Drehscheibe davor**, **fünf Stände**.
-
-Backstein, **hohe Tore mit Segmentbogen**, über jedem Stand ein **Rauchabzug im Dach**.
-
-#### Die Nutzung
-
-| Stände | Wer |
+| Teil | Maß |
 |---|---|
-| **drei** | der **Eisenbahnverein Reetum** — **zwei Dampfloks und sechs Waggons** |
-| **zwei** | der **Handwerkerhof** |
+| Westflügel mit dem Rundbogentor | **48 m** |
+| Nordwestflügel | **26 m** |
+| Nordflügel | **32 m** |
+| Ostflügel, als einziger mit gerader Front | **109 m** |
+| Südwestflügel | **69 m** |
+| Hof | **40 × 88 m** |
+| Prunksaal über dem Gartensaal, Anbau am Ostflügel | **17 × 36 m** |
+| Barockgarten auf der Osthälfte | **61 × 111 m** |
 
-**Von hier gehen die Museumsfahrten nach Langby**, Ostern bis Oktober.
+#### Aufbau
 
----
+**Drei Geschosse über einem Sockel**, der im Wasser steht, dazu das ausgebaute Dachgeschoss. **Steile Ziegeldächer.** Zum Hof sitzen die Fenster in regelmäßigen Achsen, zur Wasserseite unregelmäßig. Prunksaal, Schlosskapelle und Wirtschaftshof sind als Anbauten in den Hof gebaut, Prunksaal und Kapelle gehen durch zwei Geschosse.
 
-### R-43 · Amtsgericht · **B**
+#### Die acht Türme
 
-*Baujahr: 1902 · Stil: Historismus, Backstein mit Sandsteingliederung · Standort: Marktviertel, unweit des Landratsamts · Adresse: Amtsgasse 2*
+| Turm | Höhe | Form |
+|---|---|---|
+| Hauptturm | **62 m** | achteckig, mit der Haupttreppe und einer verglasten Laterne |
+| sechs Rundtürme | **22 bis 26 m** | welsche Hauben, innen steinerne Wendeltreppen |
+| Torbau | — | aufgesetzter Bau mit eigenem Dach über dem Tor |
 
-**Zuständigkeit für den gesamten Kreis** — Zivil- und Strafsachen erster Instanz, Familiengericht, Grundbuchamt.
+#### Das Rundbogentor
 
-**Zweigeschossiger Backsteinbau**, strenge Fassade, Sandsteingewände um Fenster und Portal — bewusst nüchterner gehalten als das benachbarte Landratsamt, passend zum Anspruch der Unabhängigkeit der Justiz.
+**Rundbogen aus Werkstein** in der Mitte des Westflügels, verschließbar mit einem zweiflügeligen Holztor. Dahinter führt ein **tonnengewölbter Gang von rund 12 m** über dem Wasser in das Becken im Hof. Am Schlussstein und über der Durchfahrt zum Hof sitzen zwei gerahmte, leere Flächen.
 
-**Direktorin: Gundula Reich (54).**
+#### Garten und Nebengebäude
 
----
+**Vier quadratische Parterres** mit Buchsbaum-Broderie, in der Mitte ein **runder Springbrunnen aus Marmor** mit vier Schalen. Eine Reihe von sieben Winterlinden in Kastenform schließt den Garten nach Süden ab.
 
-### R-44 · Kreissparkasse Lundharde · **A**
-
-*Baujahr: Kern 1680 als Kaufmannshaus, Bankumbau 1897 · Stil: Barockkern mit gründerzeitlicher Schalterhalle · Standort: Marktviertel · Adresse: Krämerstraße 22*
-
-**Zwei Bauphasen, deutlich ablesbar.** Das ursprüngliche Kaufmannshaus mit Treppengiebel und farbig glasierten Formsteinen blieb zur Straße hin fast unverändert — nur die Beischläge mit den steinernen Bänken wichen 1897 dem heutigen Portal.
-
-#### Der Straßengiebel
-
-**Sieben Stufen** je Seite, jede mit eigener Abdeckplatte, dazwischen **schwarzgrün glasierte Formsteine** in einem Rautenmuster über die ganze Giebelfläche — dieselbe Glasur wie an den vier Stadtkirchen, in kleinerem Maßstab. Breite **9,40 m**, Höhe bis zur Giebelspitze **17 m**, vier Geschosse.
-
-Im Giebelfeld zwei **Ladeluken** übereinander, noch mit dem eisernen Kloben für den Flaschenzug; die obere ist zugemauert, die untere funktioniert.
-
-**Die Fenster** in Backsteingewänden: im Erdgeschoss vier hohe Korbbogenfenster, in den Obergeschossen je fünf rechteckige mit Sprossen. **Alle Läden im dritten Geschoss sind noch original** und werden zweimal im Jahr gestrichen.
-
-**Das Portal von 1897** ist der einzige Bruch: Sandstein statt Backstein, zwei kurze Säulen, darüber ein Segmentbogen mit dem Reliefband **„Sparkasse des Kreises"** in Antiqua — die Schrift ihrer Zeit, nicht der des Hauses.
-
-#### Die Raumaufteilung
-
-| Geschoss | Nutzung |
-|---|---|
-| **Erdgeschoss** | die **alte Diele**, über zwei Geschosse offen wie im Original — heute Kundenbereich mit vier Beratungsplätzen an den Wänden, die Mitte bleibt leer |
-| **Hofbau, Erdgeschoss** | die **Schalterhalle** im ehemaligen Hof |
-| **1. Obergeschoss** | Kreditabteilung und drei Besprechungsräume, zur Diele hin über eine **umlaufende Galerie** erschlossen |
-| **2. Obergeschoss** | Verwaltung, Buchhaltung, Personal |
-| **3. Obergeschoss** | Vorstandsetage: zwei Büros, Sitzungssaal für zwölf, Vorzimmer |
-| **Dachgeschoss** | Archiv in den alten Speicherböden, Regale zwischen den Sparren |
-| **Keller** | zwei Gewölbekeller aus der Bauzeit, im hinteren der **Tresorraum** von 1897 mit der originalen Panzertür |
-
-**Die Schalterhalle** — bei der Sanierung 1987 bewusst nicht modernisiert, sondern auf den barocken Originalzustand zurückgeführt: dunkel getäfelte Wände, eine bemalte **Kassettendecke mit Kaufmannssymbolen** aus der Bauzeit, schmiedeeiserne Schaltergitter im historischen Muster nachgefertigt. Boden aus **schwarzen und weißen Marmorplatten** im Schachbrett, an den Rändern abgelaufen. Kein Anachronismus, sondern das Ergebnis jahrelanger Recherche in den Stadtarchiven, wie der Saal um 1700 tatsächlich ausgesehen haben muss.
-
-**Vorstandsvorsitz: Hartmut Pfennig (58)**, siehe *Wirtschaft der Lundharde*.
-
-> **Kleindetail: Die untere Ladeluke**
->
-> Sie wird einmal im Jahr geöffnet — am **Tag des offenen Denkmals**, wenn der Denkmalschutzverein durchs Haus führt und die Archivkisten am Flaschenzug
-> heruntergelassen werden, statt sie durchs Treppenhaus zu tragen. **Es wäre einfacher, sie zu tragen.**
-
----
-
-### R-45 · Wohnungsbaugesellschaft Lundharde · **C**
-
-*Baujahr: 17. Jahrhundert als Kaufmannshaus · Stil: Barock, Diele zu Büroflächen umgebaut · Standort: Marktviertel · Adresse: Amtsgasse 5*
-
-Ehemaliges Kaufmannshaus, Fassade und Treppengiebel unverändert. Geschäftsführerin: Marion Callsen (51), siehe *Wirtschaft der Lundharde*.
-
----
-
-### R-46 · Haus St. Jürgen · **C**
-
-*Baujahr: 19. Jahrhundert als Hospital-Wirtschaftsgebäude, Umbau zum Pflegeheim · Stil: Backstein · Standort: neben dem Klinikumsgelände · Adresse: Am Hospital 2*
-
-Ehemaliges Wirtschaftsgebäude des Hospitals, passend zur Hospitalstiftung St. Jürgen, die es bis heute trägt. **80 Plätze.** Leitung: Ingrid Bahnsen (56).
-
----
-
-### R-47 · Seniorenzentrum Am Wall · **C**
-
-*Baujahr: 17./18. Jahrhundert als Kaufmannshaus, Umbau zum Pflegeheim · Stil: Barock · Standort: Am Wall · Adresse: Am Wall 1*
-
-Diele und Obergeschosse zu Wohnbereichen umgebaut, Garten zum ehemaligen Hof hin. **70 Plätze**, städtisch getragen. Leitung: Ludger Brauer (58).
-
----
-
-### R-48 · Bestattungsinstitut Friedhof · **C**
-
-*Baujahr: Mühlenviertel-Haus, 19. Jahrhundert · Stil: schlicht, mit Wirtschaftsgebäude · Standort: Mühlenviertel · Adresse: Sackstraße 3*
-
-Eines der schlichteren Mühlenviertel-Häuser, freistehend mit Garten — die Kapelle im ehemaligen Wirtschaftsgebäude dahinter untergebracht. Inhaber: Heinrich Friedhof (54), in dritter Generation.
-
----
-
-### R-49 · Tierarztpraxis Conda · **C**
-
-*Baujahr: Mühlenviertel-Wohnhaus, 19. Jahrhundert · Stil: Backstein mit Garten · Standort: Mühlenviertel · Adresse: Radmacherstraße 4*
-
-Ehemaliges Wohnhaus mit Garten, Praxisräume im Erdgeschoss, der alte Schuppen dahinter zum Großtier-Behandlungsraum umgebaut. Inhaberin: Dr. Anna Conda (43).
-
----
-
-### R-50 · Lundharder Bote, Redaktion · **C**
-
-*Baujahr: Kaufmannshaus, Marktviertel · Stil: Backstein mit Treppengiebel · Standort: Marktviertel · Adresse: Krämerstraße 11*
-
-Redaktionsräume im Obergeschoss eines Kaufmannshauses, Druckerei ausgelagert.
-
----
-
-### R-51 · Polizeidirektion Reetum · **B**
-
-*Baujahr: 17. Jahrhundert als Kaufmannshaus · Stil: lübisch-wismarische Backsteingotik, Treppengiebel · Standort: Am Wall, unweit des Landratsamts · Adresse: Am Wall 14*
-
-**Sitz der Kreispolizeibehörde Lundharde**, zuständig für den gesamten Landkreis, rund 180 Beschäftigte.
-
-**Ehemaliges Kaufmannshaus**, dunkelroter Backstein mit glasierten schwarzgrünen Formsteinen im Treppengiebel zur Straße, die frühere Diele im Erdgeschoss heute Wache und Empfang mit eigenem Zugang von der Seitenstraße.
-
-| Bauteil | Nutzung |
-|---|---|
-| **Erdgeschoss** | Wache und Empfang |
-| **1. Obergeschoss** | Schutzpolizei — **Tamme Oltmanns (49)**, Streifendienst und Einsatzleitung |
-| **2. Obergeschoss** | Kriminalpolizei — **Heike Bertram (46)** — und Verkehrspolizei — **Jan-Erik Duve (52)** |
-| **Dachgeschoss** | Behördenleitung, **Polizeidirektorin Ilva Warncke (54)** |
-
----
-
-### R-52 · Handwerkskammer Lundharde · **B**
-
-*Baujahr: Speicher 17. Jahrhundert · Stil: Backsteinspeicher, glasierte Formsteine, Treppengiebel · Standort: Böttcherstraße, Kaiviertel · Adresse: Böttcherstraße 6*
-
-**Vertritt rund 1.100 Handwerksbetriebe** im gesamten Kreis. Präsidentin: **Wenke Rickers (39)**, zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle, die im Kreis als Vorteil gilt, weil Handwerksanliegen direkt den Stadtrat erreichen.
-
-**Ehemaliger Speicher** mit Treppengiebel und glasierten Formsteinen in Reihen, Windenbalken mit verzierter Konsole unter dem First, die Ladeluken zu Reihenfenstern erweitert.
-
-| Bauteil | Nutzung |
-|---|---|
-| **Erdgeschoss** | ehemaliges Lagergeschoss, heute Empfang und Beratung |
-| **Mittlere Böden** | Geschäftsstelle und Verwaltung |
-| **Oberster Speicherboden** | unter dem offenen Dachstuhl, hier tagt die Kammerversammlung — das Kammerwappen hängt an der Giebelwand |
-
----
-
-### R-53 · Welle Lundharde, Studio · **B**
-
-*Baujahr: 16. Jahrhundert als Kaufmannshaus · Stil: lübisch-wismarische Backsteingotik, Treppengiebel, glasierte Formsteine · Standort: Marktviertel · Adresse: Krämerstraße 17*
-
-**Der Kreissender**, rund um die Uhr auf Sendung, moderiert von 6 bis 20 Uhr. Der Sendemast sitzt nicht am eigenen Haus, sondern auf dem **Wasserturm am Wall (R-21)**.
-
-**Ehemaliges Kaufmannshaus** mit Treppengiebel und farbig glasierten Formsteinen in der Fassade, die Diele über zwei Geschosse blieb als Redaktionsraum erhalten.
-
-| Bauteil | Nutzung |
-|---|---|
-| **Erdgeschoss und 1. Obergeschoss** | Büros in der ehemaligen Diele |
-| **Dachgeschoss** | Sendestudio und Redaktion, wegen der Kabelverbindung zum Wasserturm |
-
-Feste Stimmen: **Malte Ohrt (41)** Frühsendung, **Sina Dethlefs (33)** Wunschkonzert, **Björn Kastner (48)** Abendnachrichten, **Nele Warnke (29)** Feierabend-Interviews.
-
----
-
-### R-54 · Lundharde TV, Studio · **B**
-
-*Baujahr: Speicher 18. Jahrhundert · Stil: Backsteinspeicher mit Blendnischen und Rundbogenfriesen · Standort: Königstraße, Speicherviertel · Adresse: Königstraße 9*
-
-**Bürgerfernsehen eines kleinen Vereins**, wöchentliches Magazin freitags, dazu monatliches Wyker-Interview.
-
-**Ehemaliger Hafenspeicher** mit glasierten Formsteinen in Reihen und gestaffeltem Ziergiebel, Ladeluken an der Giebelseite nachträglich verglast, das offene Speichergeschoss zur Studiohalle umgebaut. Der schwarz gestrichene Kranbalken mit verzierter Konsole blieb unter dem First als Deckenelement erhalten, die Winde daneben dekorativ bewahrt.
-
-Feste Besetzung: **Doreen Halskov (46)**, Moderation, einzige Angestellte; **Timo Reetz (24)**, Kamera und Schnitt, Rest ehrenamtlich.
-
----
-
-### R-55 · Turnerschaft Reetum, Halle · **C**
-
-*Baujahr: 1930er Jahre · Stil: Reformarchitektur, Backstein mit Klinkerornamentik · Standort: Wallgrünzug, neben der Wallstadion-Tribüne*
-
-- Satteldachbau mit gestuftem Klinkerfries unter der Traufe, zeitgleich mit dem Stadion errichtet
-- Hohe Sprossenfenster in geschwungenen Backsteinbögen
-
----
-
-### R-56 · Segelclub Reetum, Bootsschuppen · **C**
-
-*Baujahr: frühes 20. Jahrhundert · Stil: Holzbau auf Pfählen, hafenüblich gestrichen · Standort: Yachthafen, Kaiviertel*
-
-- Weiß gestrichenes Holzgebäude mit grünen Fensterläden, breites Schiebetor zum Wasser
-- Offene Traglattung für die Winterlagerung
-
----
-
-### R-57 · Ruderverein Reetum, Bootshaus · **C**
-
-*Baujahr: um 1900 · Stil: Backstein mit Klinkerzier, Flachdach · Standort: Kaiviertel · Adresse: Hafenstraße 3*
-
-- Breite, rundbogige Toreinfahrt zum Wasser für die Achter
-- Umkleide im Anbau, Vereinsfarben am Türrahmen
-
----
-
-### R-58 · Galerie Speicherlicht · **B**
-
-*Baujahr: Speicher 18. Jahrhundert · Stil: Backsteinspeicher mit Blendnischen und Rundbogenfriesen · Standort: Kaufmannsgasse, Speicherviertel · Adresse: Kaufmannsgasse 4*
-
-**Die etablierteste Galerie des Kreises**, seit 1994. Inhaber **Malik Wessels (52)**, Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie.
-
-Kleiner ehemaliger Speicher mit glasierten Formsteinen im Giebel und Rundbogenfries unter der Traufe, ein Geschoss zur durchgehenden Ausstellungsfläche geöffnet, nachträglich eingebautes Oberlicht im Dach lässt das ursprüngliche Sparrenwerk sichtbar.
-
----
-
-### R-59 · Galerie am Kai · **B**
-
-*Baujahr: Schifferhaus, 18./19. Jahrhundert · Stil: niedriger Backsteinbau, hafentypisch · Standort: Kaiviertel · Adresse: Am Kai 7*
-
-**Jünger und kleiner**, seit 2016. Inhaberin **Bente Sörensen (34)**, zeigt regionale Nachwuchskünstler, wechselnde Ausstellungen alle sechs Wochen.
-
-Ehemaliges Haus eines Schiffers oder Kaischauers, niedriger als die Speicher ringsum, das frühere Erdgeschoss mit vergrößerten Fenstern zum Ausstellungsraum geöffnet.
-
----
-
-### R-60 · Busdepot Reetum/Norderhavn · **C**
-
-*Baujahr: umgebaute Scheune, 19. Jahrhundert · Stil: Backstein, Satteldach · Standort: B 1 zwischen Reetum und Norderhavn · Adresse: Reetumer Straße 6*
-
-- Ehemalige Wirtschaftsscheune eines Hofs, das große Dielentor zur Einfahrt erweitert
-- Ziegelrotes Mauerwerk, Werkstattanbau im selben Material
+| Bau | Maß | Form |
+|---|---|---|
+| Orangerie | **34 × 7 m** | tiefergelegt, Rundbogenfenster, Glasdach, in der Mitte vom Gartenweg überquert |
+| Museum mit Café | **21 × 11 m** | Neubau im Barockstil, honigfarbener Sandstein, Volutengiebel |
+| Bootshaus | innen **17 × 5 m** | Backstein, offener Dachstuhl, Holztor zum Wasser |
 
 ---
 
 ## Teil A abgeschlossen
 
-**Reetum: 60 Bauwerke in sechs Kapiteln.**
+**Reetum: 60 Einträge in sechs Kapiteln.**
 
-| Kapitel | Bauwerke |
+| Stufe | Einträge |
 |---|---|
-| **A 1 Marktviertel** | R-01 bis R-08 |
-| **A 2 Kaiviertel** | R-09 bis R-13 |
-| **A 3 Speicherviertel** | R-14 bis R-17 |
-| **A 4 Mühlenviertel** | R-18 bis R-25, **R-48, R-49** (Bestattungsinstitut, Tierarztpraxis) |
-| **A 5 Nordhörn** | R-26 bis R-28 |
-| **A 6 Außerhalb der Mauer** | R-29 bis R-50 (R-43, R-44, R-45, R-50
-  liegen thematisch im Marktviertel, R-46, R-47 sind Pflegeheime ohne eigenes Kapitel — alle am Ende angehängt statt einsortiert) |
-| **Nachtrag (Suchlauf)** | R-51 bis R-60 — thematisch verteilt auf Am
-  Wall, Kaiviertel, Marktviertel, Speicherviertel und Außerhalb der Mauer, ohne eigenes Kapitel, alle am Ende angehängt |
+| **A** | 18 |
+| **B** | 25 |
+| **C** | 14 |
+| **E** | 1 |
+| **G** | 2 |
 
 ---
 
@@ -1530,14 +1563,11 @@ Ehemaliges Haus eines Schiffers oder Kaischauers, niedriger als die Speicher rin
 
 ## B 1 · Domhalbinsel
 
-### N-01 · Dom St. Petri · **—**
+### N-01 · Dom St. Petri · **G**
 
 *Baujahr: ab 1170, Ausbau bis ins 16. Jahrhundert · Stil: Gotik mit Renaissance-Überformung · Standort: Domblock auf der Domhalbinsel · Adresse: Domplatz 1*
 
-**Eigenes Häuserbuch** — **die exakte Architektur steht hier**, Funktionen, Fenster, Ausstattung und Geschichte im Kompendium.
-
-Kompendium: [[Dom_St_Petri|Dom St Petri]] · Grundriss:
-[[10 Welten/Lundharde/Plaene/Dom/Dom_St_Petri_Grundriss.svg|Dom St Petri Grundriss]]
+**Eigenes Bauwerksbuch:** [[Dom_St_Petri|Dom St. Petri]], mit Fenstern, Ausstattung und Rundgang · Grundriss: [[10 Welten/Lundharde/Plaene/Dom/Dom_St_Petri_Grundriss.svg|Dom St Petri Grundriss]]
 
 #### Grundriss und Maße
 
@@ -1586,19 +1616,19 @@ Kompendium: [[Dom_St_Petri|Dom St Petri]] · Grundriss:
 
 **Vorhalle.** Böden: Wittenburger Kalkstein, großformatige Quadratplatten im Läuferverband, unbearbeitet gelassen. Decke: Tonnengewölbe in Backstein, rund 6 m Scheitelhöhe, ungegliedert. Pfeiler: keine freistehenden; die Turmlast liegt auf massiven Wandpfeilern in den vier Ecken, bis zu 3 m Wandstärke. Türen: drei Portale, das mittlere größer; äußere Türblätter aus Eichenbohlen mit schmiedeeisernen Bändern aus dem 13. Jahrhundert (Rankenwerk), innere Türen schlichter. Fenster: keine. Stuck: keiner, Sichtmauerwerk. Wanddeko: unverputztes Backsteinmauerwerk, keine Bemalung. Farben: grau bis dunkelbraun, einziger heller Punkt der Kalksteinboden. Detail: die Türbänder tragen ein Rankenmuster, das sich an keiner anderen Metallarbeit im Bau wiederholt.
 
-**Mittelschiff.** Böden: Backsteinplatten im Fischgrätverband, mit einem Klinkerband samt eingelegten hellen Kalksteinrauten an jeder Jochgrenze. Decke: Kreuzrippengewölbe, birnstabförmige Rippen, Gurtbögen an jeder Jochgrenze, alle Rippen farbig gefasst (dunkelrot mit schmaler Goldkante), Gewölbekappen in gebrochenem Weiß, Schlusssteine mit bemalten Rosetten. Pfeiler: Bündelpfeiler aus rundem Kernschaft und acht Diensten (vier tragend, vier blind), Dienste auf einer Sockelbank rund 40 cm über dem Boden, Kapitelle mit stilisiertem Blattwerk in Grün und Gold gefasst, mit Kopfmasken zwischen den Blattreihen, jedes Joch mit eigener Blattform; umlaufendes gemaltes Rankenband an der Sockelbank. Fenster: Obergaden, je Joch ein Fensterpaar in einer Blendarkade aus zwei Spitzbögen unter einem Rundbogen, Archivolten farbig gefasst (Rot/Gold), Motiv siehe Kapitel VI. Stuck: kein plastischer Stuck, aber gemalte Scheinarchitektur an den Gewölbezwickeln. Wanddeko: Triforium als durchlaufende Arkatur mit je drei Spitzbögen pro Joch vor dunkelblauem Grund, dahinter ein begehbarer Laufgang. Farben: heller Backstein durchsetzt mit Rot, Gold und Dunkelblau. Detail: unter der heutigen Farbfassung der ersten beiden Jochpaare sind ältere, schlichtere Pinselspuren nachweisbar — eine barocke Überarbeitung der gotischen Erstfassung.
+**Mittelschiff.** Böden: Backsteinplatten im Fischgrätverband, mit einem Klinkerband samt eingelegten hellen Kalksteinrauten an jeder Jochgrenze. Decke: Kreuzrippengewölbe, birnstabförmige Rippen, Gurtbögen an jeder Jochgrenze, alle Rippen farbig gefasst (dunkelrot mit schmaler Goldkante), Gewölbekappen in gebrochenem Weiß, Schlusssteine mit bemalten Rosetten. Pfeiler: Bündelpfeiler aus rundem Kernschaft und acht Diensten (vier tragend, vier blind), Dienste auf einer Sockelbank rund 40 cm über dem Boden, Kapitelle mit stilisiertem Blattwerk in Grün und Gold gefasst, mit Kopfmasken zwischen den Blattreihen, jedes Joch mit eigener Blattform; umlaufendes gemaltes Rankenband an der Sockelbank. Fenster: Obergaden, je Joch ein Fensterpaar in einer Blendarkade aus zwei Spitzbögen unter einem Rundbogen, Archivolten farbig gefasst (Rot/Gold), Motiv siehe Kapitel 6 des Bauwerksbuchs. Stuck: kein plastischer Stuck, aber gemalte Scheinarchitektur an den Gewölbezwickeln. Wanddeko: Triforium als durchlaufende Arkatur mit je drei Spitzbögen pro Joch vor dunkelblauem Grund, dahinter ein begehbarer Laufgang. Farben: heller Backstein durchsetzt mit Rot, Gold und Dunkelblau. Detail: unter der heutigen Farbfassung der ersten beiden Jochpaare sind ältere, schlichtere Pinselspuren nachweisbar — eine barocke Überarbeitung der gotischen Erstfassung.
 
 **Seitenschiffe.** Böden: dieselben Backsteinplatten, schmaleres Kalksteinraute-Muster, stärker abgetreten vor den Kapelleneingängen. Decke: Kreuzrippengewölbe, einfachere Fassung als im Mittelschiff (nur dunkelrot, ohne Goldkante), Gewölbekappen unbemalt. Pfeiler: dieselben Kapitelle wie mittelschiffseitig, von der Seitenschiffseite gesehen. Türen: schmale Spitzbogendurchgänge zu den vierzehn Seitenkapellen, je Joch einer, ohne Portalschmuck. Fenster: tiefer und kleiner als im Obergaden, je Joch ein einzelnes Fenster, zusätzliches Licht aus den Kapellen. Stuck: keiner. Wanddeko: Sichtmauerwerk, an den Kapelleneingängen ein gemaltes Wulstprofil. Farben: gedämpfter als das Mittelschiff. Detail: unter den drei Salzfenstern im südlichen Seitenschiff sind die Bodenplatten dunkler verfärbt — Ruß jahrhundertealter Öllampen.
 
-**Seitenkapellen** (vierzehn, je Joch eine). Böden: kleinere Backsteinplatten, ohne Rautenmuster, unterschiedlich abgetreten je nach Besucherzahl. Decke: einfache Kreuzgratgewölbe, niedriger als die Seitenschiffe (rund 9 m), unbemalt bis auf Kalkanstrich. Pfeiler: keine eigenen, Trennwände rund 60 cm stark. Türen: keine eigenen, offene Bogendurchgänge. Fenster: je ein schmales Spitzbogenfenster, Verglasung nach Stiftungsjahr unterschiedlich. Stuck: keiner. Wanddeko: uneinheitlich — einige Kapellen vollflächig bemalt (Rankenwerk, Wappen, vereinzelt kleine Heiligenfiguren), andere mit bloßem Kalkanstrich, je nach Stifter. Farben: von Kapelle zu Kapelle verschieden. Detail: in der reichsten Kapelle (dritte von Westen, Nordseite, Salzsieder- Gilde) reicht die Wandmalerei bis in die Fensterlaibung.
+**Seitenkapellen** (vierzehn, je Joch eine). Böden: kleinere Backsteinplatten, ohne Rautenmuster, unterschiedlich abgetreten je nach Besucherzahl. Decke: einfache Kreuzgratgewölbe, niedriger als die Seitenschiffe (rund 9 m), unbemalt bis auf Kalkanstrich. Pfeiler: keine eigenen, Trennwände rund 60 cm stark. Türen: keine eigenen, offene Bogendurchgänge. Fenster: je ein schmales Spitzbogenfenster, Verglasung nach Stiftungsjahr unterschiedlich. Stuck: keiner. Wanddeko: uneinheitlich — einige Kapellen vollflächig bemalt (Rankenwerk, Wappen, vereinzelt kleine Heiligenfiguren), andere mit bloßem Kalkanstrich, je nach Stifter. Farben: von Kapelle zu Kapelle verschieden. Detail: in der reichsten Kapelle (dritte von Westen, Nordseite, Salzsieder-Gilde) reicht die Wandmalerei bis in die Fensterlaibung.
 
 **Querschiff.** Böden: Backsteinplatten mit Kalksteinrauten in freierem Muster als im Mittelschiff. Decke: Kreuzrippengewölbe wie im Mittelschiff, Rippen laufen am Übergang zur Vierung auf einen gemeinsamen Knoten zu. Pfeiler: reguläre Bündelpfeiler an den Rändern; im südlichen Querschiffarm ein freistehender Stützpfeiler, rund 16 m hoch, dreigeschossig mit umlaufenden Figurennischen — Passionsszenen unten, die vier Evangelisten darüber, zuoberst eine Petrus-Darstellung. Türen: je ein Portal in beiden Stirnwänden, unter den Rosen. Fenster: zwei Rosen, rund 8 m, Backsteinmaßwerk, mit je zwei Lanzettfenstern darunter. **Nordrose:** achtstrahliger Stern aus zwei überlagerten Quadraten, acht schmale Lanzettfelder zwischen den Spitzen, kein Ring, keine Speichen. **Südrose** (über dem Stützpfeiler): sechs ineinandergreifende Kreisbögen in Hexafoil-Grundform, fließendes, wellenartiges Randprofil statt gerader Speichen — ein Echo auf das Wasserthema des Pfeilers darunter. Beide mit demselben schmalen, gekehlten Stegprofil wie die Westrose. Stuck: keiner; die Wirkung kommt aus der Figurenarbeit am Pfeiler. Wanddeko: Sichtmauerwerk. Farben: der Stützpfeiler farbig gefasst (gedeckte Töne mit Gold), der übrige Raum heller Backstein. Detail: an der Pfeilerbasis ein Datum und ein Steinmetzzeichen, das sich mit keinem anderen im Bau deckt.
 
 **Vierung.** Böden: Bodenintarsie aus Marmor (Rot, Grün, Schwarz, Weiß), radiales Sternmuster, das die Kuppel spiegelt — einziger Marmorboden im Bau. Decke: doppelschalige Kuppel, innen vollständig ausgemalt. **Zenit:** Petrus geht auf dem Wasser, daneben die Sturmstillung auf dem See, umgeben von Wolkenformationen mit Engelsscharen. **Umlaufende Ringzone am Kuppelansatz:** Mose teilt das Meer, Noah auf dem Berg nach der Sintflut — alttestamentliche Vorausdeutung auf die beiden Wasser-Wunder im Zenit, Bildzonen durch dieselben Wolkenformationen ineinander übergehend. Pfeiler: die vier Vierungspfeiler innenseitig mit Stuckmarmor verkleidet (Rot- und Grünmarmorimitat) im Gegensatz zum unverkleideten Backstein außen. Türen: keine, offener Durchgangsraum. Fenster: Kranz kleiner Rundfenster im Tambour. Stuck: dichter Weiß-Gold-Stuck an den Übergängen Tambour/Pfeiler, Muschelwerk, Blattranken, Puttenköpfe an den Kämpfern. Wanddeko: Baldachin über der Vierungsmitte, vier gedrehte vergoldete Bronzesäulen mit geschwungenem Gebälk und Kranzabschluss, reiner Raumakzent ohne Altar darunter. Farben: Gold, Weiß, gebrochenes Rot, dazu Blau und Ocker des Freskos — der farbenreichste Punkt im Bau. Detail: im Baldachin-Inneren ein kleines Medaillon mit der Jahreszahl der Kuppelvollendung, nur von direkt darunter sichtbar.
 
-**Chor.** Böden: Fortsetzung des Marmorbodens, in Rot-Weiß-Streifen auf den Hochaltar zulaufend, die fünf Stufen ebenfalls Marmor. Decke: Kreuzrippen­ gewölbe, die drei Chorjoche vollständig ausgemalt. **Erstes Joch:** Abschluss der Noah-Szene aus der Kuppel (Arche, Tauben, Regenbogen). **Zweites und drittes Joch:** Petruslegende, mit der Schlüsselübergabe als Zielbild direkt über dem Hochaltar — ein durchlaufender Bildfaden von der Kuppel bis zum Altar. Pfeiler: wie im Langhaus, Kapitelle zusätzlich vollplastisch vergoldet. Türen: zwei schmale Seitenportale zum Chorumgang. Fenster: die höchsten Fenster des Baus, Laibungen vergoldet — hellster Punkt des Innenraums. Stuck: dichter Weiß-Gold-Stuck mit Ährenbündeln und Weinranken (eucharistisches Motiv). Wanddeko: Intarsienvertäfelung hinter dem Chorgestühl, dunkles Holz mit hellen Einlegearbeiten (Passionswerkzeuge, Evangelistensymbole). Farben: Gold und tiefes Rot, auf den Hochaltar abgestimmt. Detail: im Scheitel des letzten Chorjochs, über dem Hochaltar, eine kleine isolierte Darstellung des Sodemeister-Wappens — derselbe Stifterkreis wie bei Salzfenstern und Sodemeister-Predellen.
+**Chor.** Böden: Fortsetzung des Marmorbodens, in Rot-Weiß-Streifen auf den Hochaltar zulaufend, die fünf Stufen ebenfalls Marmor. Decke: Kreuzrippengewölbe, die drei Chorjoche vollständig ausgemalt. **Erstes Joch:** Abschluss der Noah-Szene aus der Kuppel (Arche, Tauben, Regenbogen). **Zweites und drittes Joch:** Petruslegende, mit der Schlüsselübergabe als Zielbild direkt über dem Hochaltar — ein durchlaufender Bildfaden von der Kuppel bis zum Altar. Pfeiler: wie im Langhaus, Kapitelle zusätzlich vollplastisch vergoldet. Türen: zwei schmale Seitenportale zum Chorumgang. Fenster: die höchsten Fenster des Baus, Laibungen vergoldet — hellster Punkt des Innenraums. Stuck: dichter Weiß-Gold-Stuck mit Ährenbündeln und Weinranken (eucharistisches Motiv). Wanddeko: Intarsienvertäfelung hinter dem Chorgestühl, dunkles Holz mit hellen Einlegearbeiten (Passionswerkzeuge, Evangelistensymbole). Farben: Gold und tiefes Rot, auf den Hochaltar abgestimmt. Detail: im Scheitel des letzten Chorjochs, über dem Hochaltar, eine kleine isolierte Darstellung des Sodemeister-Wappens — derselbe Stifterkreis wie bei Salzfenstern und Sodemeister-Predellen.
 
-**Chorumgang.** Böden: Marmor in drei Farben (Rot, Weiß, schwarze Fassung), Flechtbandmuster an den Kapellenübergängen. Decke: farbig gefasste Rippen wie im Langhaus, an jedem Schlussstein ein gemaltes Medaillon mit einem der sieben Kapellenpatrone. Pfeiler: Kapitelle wie im Chor, zusätzlich vergoldete Blattspitzen. Türen: die beiden Krypta-Portale, bewusst schlicht und ungefasst. Fenster: sieben Kapellennischen (Motive Kapitel VI), vergoldete schmale Laibungen, darüber ein gemalter Rankenfries. Stuck: reduziertes Muschelwerk an den Knotenpunkten, dazwischen kleine vergoldete Kartuschen mit den Kapellennamen. Wanddeko: gemalte Pilaster in kräftigem Rot-Gold zwischen den Nischen. Farben: reicher als Mittel-/Seitenschiffe, unter der Dichte von Chor und Vierung. Detail: an einem Krypta-Zugang ist die oberste Stufe leicht ausgehöhlt — jahrhundertelanges Abstellen von Kerzen vor dem Abstieg.
+**Chorumgang.** Böden: Marmor in drei Farben (Rot, Weiß, schwarze Fassung), Flechtbandmuster an den Kapellenübergängen. Decke: farbig gefasste Rippen wie im Langhaus, an jedem Schlussstein ein gemaltes Medaillon mit einem der sieben Kapellenpatrone. Pfeiler: Kapitelle wie im Chor, zusätzlich vergoldete Blattspitzen. Türen: die beiden Krypta-Portale, bewusst schlicht und ungefasst. Fenster: sieben Kapellennischen (Motive Kapitel 6), vergoldete schmale Laibungen, darüber ein gemalter Rankenfries. Stuck: reduziertes Muschelwerk an den Knotenpunkten, dazwischen kleine vergoldete Kartuschen mit den Kapellennamen. Wanddeko: gemalte Pilaster in kräftigem Rot-Gold zwischen den Nischen. Farben: reicher als Mittel-/Seitenschiffe, unter der Dichte von Chor und Vierung. Detail: an einem Krypta-Zugang ist die oberste Stufe leicht ausgehöhlt — jahrhundertelanges Abstellen von Kerzen vor dem Abstieg.
 
 **Krypta.** Böden: grob behauene Feldsteinplatten, unregelmäßig verlegt, kein Muster. Decke: niedrige Kreuzgratgewölbe, unbemalt, ohne Rippenprofil — romanisch, zweihundert Jahre älter im Stil als der übrige Bau. Pfeiler: gedrungene Rundsäulen mit einfachen Würfelkapitellen, ohne Blattwerk oder Fassung — die einzigen unbemalten Kapitelle im Dom. Türen: keine, offener Raum unter dem Chor, nur über zwei Treppen erreichbar. Fenster: keine. Stuck: keiner. Wanddeko: Feldstein- und Backsteinmauerwerk im Wechsel, teils wiederverwendete Lundburg-Quader mit älteren Bearbeitungsspuren. Farben: grau, braun, ohne Farbakzent — der einzige bewusst farblose Raum im Bau. Details: die Burgquader in der Nordwand, und der ursprüngliche Standort des Taufbeckens, das erst später ins Mittelschiff wanderte.
 
@@ -1606,7 +1636,7 @@ Kompendium: [[Dom_St_Petri|Dom St Petri]] · Grundriss:
 
 **Glockenstube.** Je ein Geschoss in beiden Flankentürmen, rund 8 m hoch, unterhalb der Kegelhelme. Schallfenster auf allen vier Seiten — paarige Spitzbogenöffnungen mit Lamellen. Zugang im Nordturm über die schon vorhandene Wendeltreppe, im Südturm über eine zweite, engere Wendeltreppe eigens dafür.
 
-**Sakristei.** Eigener Anbau südlich am Chor, direkter Zugang über die Sakristeitür im Chorumgang. Rechteckiger Raum, rund 10 × 6 m, eigenes Kreuzgratgewölbe, ein Fenster zum Kreuzgang hin.
+**Sakristei.** Eigener Anbau südlich am Chor, direkter Zugang über die Sakristeitür im Chorumgang. Rechteckiger Raum, rund 10 × 6 m, eigenes Kreuzgratgewölbe, ein Fenster nach Süden.
 
 **Domschatz.** Schatzkammer im Erdgeschoss des Südturms, unterhalb der Glockenstube, mit eigenem, vom Hauptrundgang getrenntem Zugang. Quadratischer Raum, rund 6 × 6 m, massives Gewölbe, kein Fenster.
 
@@ -1675,9 +1705,51 @@ Kompendium: [[Dom_St_Petri|Dom St Petri]] · Grundriss:
 **Ein Ensemble aus Gasse und Bebauung, kein Einzelbau.**
 
 - **Schmale Gasse** am Domblock entlang, gepflastert
-- **Erinnert an die Lundburg**, die **Holz-Erde-Burg der dänischen Zeit** — **kein Stein ist übrig**
-- Die Fundamente stecken in der **Domkrypta**; dort sitzen **Feldsteinquader mit Bearbeitungsspuren, die nicht zum Dom gehören**
+- **Erinnert an die Lundburg**, die **Holz-Erde-Burg der dänischen Zeit** — über der Erde ist nichts übrig
+- Ihre Steine stecken in der **Domkrypta**; dort sitzen **Feldsteinquader mit Bearbeitungsspuren, die nicht zum Dom gehören**
 - Bebauung: niedrige Backsteinhäuser, **Traufen zur Gasse**, keine Vorgärten
+
+---
+
+### N-16 · Stintmarkt · **E**
+
+*Standort: Uferstraße am Wasser, Domhalbinsel*
+
+**Ein Ensemble aus Straße und Bebauung.**
+
+| | |
+|---|---|
+| **Die Straße** | **schmal**, direkt an der Kaikante — zwischen Häuserfront und Wasser bleiben nur wenige Meter |
+| **Die Häuser** | dichte Reihe kleiner Bauten, **Traufen zur Straße**, zwei Geschosse |
+| **Die Erdgeschosse** | **Werkstätten und Läden** |
+
+**Der Name kommt vom Fischhandel.**
+
+---
+
+### N-17 · Barocke Backsteinzeilen · **E**
+
+*Baujahr: Barock · Stil: Backstein, traufständig · Standort: diagonal zur Landzunge, Domhalbinsel*
+
+**Das Gegenstück zu den Giebelhäusern im Raster.**
+
+| | |
+|---|---|
+| **Stellung** | **lockere Reihen**, diagonal zur Landzunge |
+| **Ausrichtung** | **Traufe zur Straße** statt Giebel |
+| **Höhe** | **zwei Geschosse**, niedriger als im Raster |
+| **Breite** | **breit** statt schmal |
+| **Abstände** | größer, **dazwischen Gärten** |
+
+---
+
+### N-33 · Domschule · **C**
+
+*Stil: ehemaliges Stiftsgebäude · Standort: Domhalbinsel · Adresse: Stiftsgasse 4*
+
+- **Einzügig**, im ehemaligen Stiftsgebäude
+- **Die kleinste Schule Nesborgs** — hätte längst geschlossen, wenn die Halbinselkinder sonst nicht zweimal täglich über die Brücken müssten
+- Inklusiv geführt. Schulleiterin: Edith Lützen (61)
 
 ---
 
@@ -1741,8 +1813,7 @@ Kompendium: [[Dom_St_Petri|Dom St Petri]] · Grundriss:
 
 ### N-08 · St. Marien · **A**
 
-*Baujahr: Mittelalter, als Klosterkirche, **1:1 wiederaufgebaut nach 1683** · Stil: Backsteingotik · Standort:
-Marktviertel · Adresse: Marktgasse 43*
+*Baujahr: Mittelalter, als Klosterkirche, **1:1 wiederaufgebaut nach 1683** · Stil: Backsteingotik · Standort: Marktviertel · Adresse: Marktgasse 43*
 
 **Ehemalige Klosterkirche**, katholisch. **Das Kloster ist verschwunden**, ein Rest des Wirtschaftshofs steht noch.
 
@@ -1817,7 +1888,7 @@ Marktviertel · Adresse: Marktgasse 43*
 
 ### N-10 · Giebelhäuser im Barockraster · **E**
 
-*Standort: Marktviertel und angrenzende Straßen*
+*Baujahr: Wiederaufbau nach 1683 · Stil: Barock, geplante Reihenbebauung · Standort: Marktviertel und angrenzende Straßen*
 
 **Ein Ensemble, kein Einzelbau** — die Bebauung des Wiederaufbaus nach 1683.
 
@@ -1834,6 +1905,48 @@ Marktviertel · Adresse: Marktgasse 43*
 **Warum sie so gleich sind:** Nach dem Brand wurde **in einem Zug und nach Vorgabe** gebaut — gleiche Parzellenbreite, gleiche Höhe, gleiche Traufe.
 
 **Der Unterschied zu Reetum:** Dort sind die Giebelhäuser über Jahrhunderte gewachsen und deshalb ungleich. **Hier sind sie geplant und deshalb gleich.**
+
+---
+
+### N-31 · Hotels im Backsteinlook · **E**
+
+*Standort: am Bahnhofsvorplatz und an der Kurparkkante · Adresse: Bahnhofsgasse 1, Promenade 4 und 36*
+
+**Die einzigen Neubauten, die als Ensemble auftreten.**
+
+| | |
+|---|---|
+| **Bauweise** | Neubauten mit **Backsteinverblendung** |
+| **Höhe** | vier bis fünf Geschosse — höher als die Altstadt |
+| **Giebel** | angedeutet, ohne Funktion |
+| **Warum** | sie sollen sich einfügen und tun es **auf den zweiten Blick nicht** |
+
+---
+
+### N-34 · MVZ Nesborg · **C**
+
+*Stil: drei zusammengelegte Giebelhäuser im Barockraster, wie die Nachbarhäuser · Standort: Marktviertel · Adresse: Wiesenweg 6*
+
+- **Von außen kaum zu erkennen** — dieselbe Traufhöhe, dieselben schmalen Backsteingiebel wie die Nachbarreihe
+- Innen die Trennwände zwischen den drei Häusern herausgenommen, auf allen Geschossen durchgängig
+- Kein Neubau, sondern dieselbe Umnutzung, die im Viertel überall üblich ist — Erdgeschoss Empfang und Labor, darüber die Fachrichtungen verteilt
+- **60 Beschäftigte**, mehrere Fachrichtungen unter einem Dach
+
+---
+
+### N-35 · Seniorenresidenz Domblick · **C**
+
+*Baujahr: nach 1683, Umbau zum Pflegeheim · Stil: Backstein-Giebelhaus im Barockraster · Standort: Marktviertel, am Westwall · Adresse: Westwall 59*
+
+Ehemaliges Giebelhaus-Ensemble im Barockraster, zwei benachbarte Häuser zusammengelegt, Traufhöhe unverändert. **75 Plätze.** Leitung: Sigrid Matthiesen (54).
+
+---
+
+### N-36 · Haus am Kurpark · **C**
+
+*Baujahr: Gründerzeit als Kurpension, Umbau zum Pflegeheim · Stil: Historismus · Standort: Marktviertel, am Kurpark · Adresse: Promenade 61*
+
+Ehemaliges Kurpensionsgebäude, kirchlich übernommen. **65 Plätze.** Leitung: Frank Reich (51).
 
 ---
 
@@ -1900,9 +2013,11 @@ Marktviertel · Adresse: Marktgasse 43*
 
 ---
 
-### N-13 · Feuerwache Nesborg · **A**
+### N-13 · Feuerwache Nesborg · **G**
 
 *Baujahr: 1911 · Stil: Wilhelminischer Backsteinbau, dem barocken Straßenraster angepasst · Standort: Herrenstraße neben der Herrenbrücke, Wasserseite, Sandviertel · Adresse: Herrenstraße 2*
+
+**Eigenes Dienstgebäudebuch:** [[Wachbuch_Feuerwache_Nesborg|Wachbuch Feuerwache Nesborg]], Raum für Raum · Pläne: [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Nesborg_Lageplan.svg|Feuerwache Nesborg Lageplan]], [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Nesborg_Gruendrisse.svg|Feuerwache Nesborg Grundrisse]]
 
 #### Der Bau
 
@@ -1949,8 +2064,6 @@ Marktviertel · Adresse: Marktgasse 43*
 | **Gegenüberflügel** | zwölf Abrollbehälter, WLF-K, WLF, ELW 1 geländegängig | — |
 | **Linker Flügel** | ELW 2, GW-Wasserrettung, GW-Höhenrettung, GW-L; **Rettungswache** mit eigenem Tor | Schlafräume, Aufenthalt, Sanitär, Umkleide RD |
 | **Rechter Flügel** | Werkstätten, Schulungsräume, Büros, Umkleide Freiwillige | — |
-
-**Volle Innenarchitektur, Raum für Raum:** [[Wachbuch_Feuerwache_Nesborg|Wachbuch Feuerwache Nesborg]]
 
 ---
 
@@ -2027,9 +2140,22 @@ Marktviertel · Adresse: Marktgasse 43*
 
 ---
 
+### N-32 · Sandschule · **C**
+
+*Baujahr: 1889 · Stil: Backstein, hohe Fenster · Standort: Sandviertel · Adresse: Laurentiusstraße 20*
+
+- **Backsteinbau von 1889**, zwei Geschosse, Mittelflur
+- **Turnhalle im Hof**
+- **Größere der beiden Nesborger Grundschulen**, inklusiv geführt. Schulleiterin: Cornelia Johannsen (58)
+- Weiterführend geht es zur **Gemeinschaftsschule** im Sülzviertel (N-37), für das Abitur nach Reetum
+
+---
+
 ## B 4 · Sülzviertel
 
 **Das Viertel der Werkstätten** — es trägt die Namen des Salzwesens.
+
+---
 
 ### N-15 · St. Katharinen · **A**
 
@@ -2077,41 +2203,70 @@ Altar · Kanzel · **Westempore mit Orgel** · Sakristei am Chor.
 
 ---
 
-### N-16 · Stintmarkt · **E**
+### N-37 · Gemeinschaftsschule Nesborg · **B**
 
-*Standort: Uferstraße am Wasser, Domhalbinsel*
+*Baujahr: um 1900 als Handelsschule · Stil: Backstein-Giebelhaus, Sülzviertel · Standort: Sülzviertel · Adresse: Bootsbauerstraße 12*
 
-**Ein Ensemble aus Straße und Bebauung.**
+**Ehemalige Handelsschule**, heute Gemeinschaftsschule bis Klasse zehn, rund 700 Schüler.
 
-| | |
+**Roter Backstein mit einem gezackten Ziergiebel** zur Straße, die alten Kontorräume zu Klassenzimmern umgebaut, ein rückwärtiger Anbau als Aula mit hohen Rundbogenfenstern.
+
+| Bauteil | Nutzung |
 |---|---|
-| **Die Straße** | **schmal**, direkt an der Kaikante — zwischen Häuserfront und Wasser bleiben nur wenige Meter |
-| **Die Häuser** | dichte Reihe kleiner Bauten, **Traufen zur Straße**, zwei Geschosse |
-| **Die Erdgeschosse** | **Werkstätten und Läden** |
+| **Erdgeschoss** | Verwaltung, untere Klassenstufen |
+| **Obergeschosse** | Klassenzimmer in der ehemaligen Kontorraum-Aufteilung |
+| **Rückwärtiger Anbau** | Aula |
 
-**Der Name kommt vom Fischhandel.**
+Nutzt abends auch die **Volkshochschule**, die kein eigenes Gebäude hat.
 
 ---
 
-### N-17 · Barocke Backsteinzeilen · **E**
+### N-38 · Berufsbildende Schule Lundharde · **B**
 
-*Standort: diagonal zur Landzunge, Domhalbinsel*
+*Baujahr: frühes 20. Jahrhundert, ehemalige Werft-Werkstätten · Stil: Backstein mit Sheddach · Standort: Sülzviertel · Adresse: Malerstraße 8*
 
-**Das Gegenstück zu den Giebelhäusern im Raster.**
+**Die einzige Berufsschule des Kreises**, dient allen Auszubildenden unabhängig vom Wohnort.
 
-| | |
+**Ehemalige Werkhallen mit hohem Sheddach**, dessen Oberlichter auch heute die Werkräume gleichmäßig beleuchten, das Vorderhaus mit farbig abgesetztem Gesims zur Straße.
+
+| Bauteil | Nutzung |
 |---|---|
-| **Stellung** | **lockere Reihen**, diagonal zur Landzunge |
-| **Ausrichtung** | **Traufe zur Straße** statt Giebel |
-| **Höhe** | **zwei Geschosse**, niedriger als im Raster |
-| **Breite** | **breit** statt schmal |
-| **Abstände** | größer, **dazwischen Gärten** |
+| **Vorderhaus** | Verwaltung, allgemeinbildende Fächer |
+| **Werkhallen dahinter** | Fachpraxis nach Gewerk |
+
+---
+
+### N-40 · Freikirche Nesborg · **B**
+
+*Baujahr: Werkstatthalle, frühes 20. Jahrhundert · Stil: Backstein mit Sheddach · Standort: Sülzviertel · Adresse: Gerberstraße 48*
+
+**Seit 1989** in der umgebauten Halle, rund 500 Mitglieder — die mit Abstand jüngste Gemeinde des Kreises.
+
+**Hohes Sheddach mit durchgehendem Oberlicht**, das der früheren Werkhalle ihr charakteristisches, gleichmäßiges Licht gab und heute den Gottesdienstraum durchflutet — die große offene Halle blieb ungeteilt.
+
+| Bauteil | Nutzung |
+|---|---|
+| **Haupthalle** | Gottesdienstraum, Bandbühne an der Stirnseite |
+| **Nebenräume** | Jugendarbeit, Hauskreis-Vorbereitung |
+
+Pastor: **Micha Roth (39)**. Ältestenrat-Vorsitz: **Tobias Grothe (44)**.
+
+---
+
+### N-43 · Gemeindesaal Sülzviertel · **C**
+
+*Baujahr: um 1900 als Giebelhaus · Stil: Backstein-Giebelhaus mit farbig abgesetztem Ziergiebel · Standort: Sülzviertel · Adresse: Rosenstraße 41*
+
+- Gezackter Ziergiebel in Kontrastfarbe zur Backsteinfassade
+- Mehrfach genutzt: kleine evangelische Außenstelle sonntags früh, Schachclub mittwochs
 
 ---
 
 ## B 5 · Kurpark
 
 **Die Reihenfolge der vier Bauten erzählt die Geschichte:** Quellen um **1200** · Bad ab **1550** · Kurhaus nach **1867**. **Dreimal wurde aus derselben Sole etwas anderes gemacht.**
+
+---
 
 ### N-18 · Kurpark · **A**
 
@@ -2234,6 +2389,68 @@ Zum Wasser hin **gezielt freigehaltene Blickschneisen** durch die Baumgruppen �
 
 ---
 
+### N-26 · Gradierbau · **A**
+
+*Baujahr: um 1600 · Stil: Gradierwerk, Holzkonstruktion mit Reisigwänden · Standort: im Kurpark, außerhalb der alten Stadt*
+
+**Gebaut, als der Ertrag der Solequellen nachließ** — ein Gradierwerk **konzentriert schwache Sole vor und spart dabei Brennstoff beim Sieden**.
+
+#### Der Bau
+
+**Frei stehendes Holzgerüst aus Eiche**, gefüllt mit **Reisigbündeln aus Schwarzdorn**.
+
+| | |
+|---|---|
+| **Länge** | **180 m** |
+| **Höhe** | **12 m** |
+| **Dach** | mit **offenem, luftdurchlässigem Dachstuhl** — damit Regen die Sole nicht verdünnt |
+
+#### Warum Schwarzdorn
+
+**Er verursacht mit seinen vielen Zacken und Spitzen eine große Verteilung des herunterrieselnden Wassers in einzelne Tropfen.**
+
+**Stroh, das man vorher nahm, schimmelte** — und verdarb die Qualität des Salzes.
+
+#### Die Technik
+
+**Im Dachstuhl** wannenähnliche Behälter und **Rieselbretter**, die die Sole gleichmäßig verteilen.
+
+**Unten Holzwannen**, die sie auffangen und in den **Kreislauf** zurückführen. Die Pumpe trieb früher ein **Göpelwerk**.
+
+**Der Vorgang wurde mehrfach wiederholt** — jeder Durchlauf machte die Sole hochgradiger.
+
+#### Der Nebeneffekt
+
+**Kalk, Gips und Eisenstein lagern sich am Reisig ab** und verkrusten es zu **Dornstein** — **die Sole wird dabei gereinigt.**
+
+#### Warum er 1683 verschont blieb
+
+**Er stand außerhalb, weil er Wind braucht.**
+
+#### Heute
+
+**Freiluftinhalatorium des Kurbetriebs.** Das Salzaerosol schafft ein **Mikroklima wie an der Küste**.
+
+---
+
+### N-27 · Yachthafen Nesborg · **B**
+
+*Baujahr: 20. Jahrhundert · Stil: Zweckbau, Hafenanlage · Standort: Westflanke der Landzunge*
+
+**Eigenes Becken**, **vier Stege**.
+
+| | |
+|---|---|
+| **Lage** | Westflanke der Landzunge, am Kurpark |
+| **Stege** | vier |
+| **Bauten** | Hafenmeisterei, Sanitärgebäude, Kran |
+
+**Kleiner als Reetums Yachthafen, weil das Becken kleiner ist** — dafür die bessere Ausgangslage in den offenen See.
+
+**Molenfeuer an der Einfahrt:** **Fest.Rot**, auf der Nordmole — markiert die Steuerbordseite für einlaufende Boote.
+
+---
+
 ## B 6 · Kanal und Brücken
 
 ### N-22 · Der Kanal · **A**
@@ -2301,67 +2518,16 @@ Zum Wasser hin **gezielt freigehaltene Blickschneisen** durch die Baumgruppen �
 
 ---
 
-### N-26 · Gradierbau · **A**
+### N-41 · Ruderclub Nesborg, Bootshaus am Kanal · **C**
 
-*Baujahr: um 1600 · Stil: Gradierwerk, Holzkonstruktion mit Reisigwänden · Standort: im Kurpark, außerhalb der alten Stadt*
+*Baujahr: um 1900 · Stil: Backstein mit Klinkerzier, Flachdach · Standort: Kanal und Brücken · Adresse: Herrenstraße 6*
 
-**Gebaut, als der Ertrag der Solequellen nachließ** — ein Gradierwerk **konzentriert schwache Sole vor und spart dabei Brennstoff beim Sieden**.
-
-#### Der Bau
-
-**Frei stehendes Holzgerüst aus Eiche**, gefüllt mit **Reisigbündeln aus Schwarzdorn**.
-
-| | |
-|---|---|
-| **Länge** | **180 m** |
-| **Höhe** | **12 m** |
-| **Dach** | mit **offenem, luftdurchlässigem Dachstuhl** — damit Regen die Sole nicht verdünnt |
-
-#### Warum Schwarzdorn
-
-**Er verursacht mit seinen vielen Zacken und Spitzen eine große Verteilung des herunterrieselnden Wassers in einzelne Tropfen.**
-
-**Stroh, das man vorher nahm, schimmelte** — und verdarb die Qualität des Salzes.
-
-#### Die Technik
-
-**Im Dachstuhl** wannenähnliche Behälter und **Rieselbretter**, die die Sole gleichmäßig verteilen.
-
-**Unten Holzwannen**, die sie auffangen und in den **Kreislauf** zurückführen. Die Pumpe trieb früher ein **Göpelwerk**.
-
-**Der Vorgang wurde mehrfach wiederholt** — jeder Durchlauf machte die Sole hochgradiger.
-
-#### Der Nebeneffekt
-
-**Kalk, Gips und Eisenstein lagern sich am Reisig ab** und verkrusten es zu **Dornstein** — **die Sole wird dabei gereinigt.**
-
-#### Warum er 1683 verschont blieb
-
-**Er stand außerhalb, weil er Wind braucht.**
-
-#### Heute
-
-**Freiluftinhalatorium des Kurbetriebs.** Das Salzaerosol schafft ein **Mikroklima wie an der Küste**.
+- Rundbogige Toreinfahrt zum Kanal für die Achter
+- Vereinsfarben am Türrahmen, wie beim Reetumer Pendant
 
 ---
 
-### N-27 · Yachthafen Nesborg · **B**
-
-*Baujahr: 20. Jahrhundert · Stil: Zweckbau, Hafenanlage · Standort: Westflanke der Landzunge*
-
-**Eigenes Becken**, **vier Stege**.
-
-| | |
-|---|---|
-| **Lage** | Westflanke der Landzunge, am Kurpark |
-| **Stege** | vier |
-| **Bauten** | Hafenmeisterei, Sanitärgebäude, Kran |
-
-**Kleiner als Reetums Yachthafen, weil das Becken kleiner ist** — dafür die bessere Ausgangslage in den offenen See.
-
-**Molenfeuer an der Einfahrt:** **Fest.Rot**, auf der Nordmole — markiert die Steuerbordseite für einlaufende Boote.
-
----
+## B 7 · Außerhalb der Stadt
 
 ### N-28 · Nesborg-Arena · **A**
 
@@ -2417,152 +2583,12 @@ Zum Wasser hin **gezielt freigehaltene Blickschneisen** durch die Baumgruppen �
 
 ---
 
-### N-31 · Hotels im Backsteinlook · **E**
-
-*Standort: am Bahnhofsvorplatz und an der Kurparkkante · Adresse: Bahnhofsgasse 1, Promenade 4 und 36*
-
-**Die einzigen Neubauten, die als Ensemble auftreten.**
-
-| | |
-|---|---|
-| **Bauweise** | Neubauten mit **Backsteinverblendung** |
-| **Höhe** | vier bis fünf Geschosse — höher als die Altstadt |
-| **Giebel** | angedeutet, ohne Funktion |
-| **Warum** | sie sollen sich einfügen und tun es **auf den zweiten Blick nicht** |
-
----
-
-### N-32 · Sandschule · **C**
-
-*Baujahr: 1889 · Stil: Backstein, hohe Fenster · Standort: Sandviertel · Adresse: Laurentiusstraße 20*
-
-- **Backsteinbau von 1889**, zwei Geschosse, Mittelflur
-- **Turnhalle im Hof**
-- **Größere der beiden Nesborger Grundschulen**, inklusiv geführt. Schulleiterin: Cornelia Johannsen (58)
-- Weiterführend geht es zur **Gemeinschaftsschule** im Sülzviertel (N-37), für das Abitur nach Reetum
-
----
-
-### N-33 · Domschule · **C**
-
-*Stil: ehemaliges Stiftsgebäude · Standort: Domhalbinsel · Adresse: Stiftsgasse 4*
-
-- **Einzügig**, im ehemaligen Stiftsgebäude
-- **Die kleinste Schule Nesborgs** — hätte längst geschlossen, wenn die Halbinselkinder sonst nicht zweimal täglich über die Brücken müssten
-- Inklusiv geführt. Schulleiterin: Edith Lützen (61)
-
----
-
-### N-34 · MVZ Nesborg · **C**
-
-*Stil: drei zusammengelegte Giebelhäuser im Barockraster, wie die Nachbarhäuser · Standort: Marktviertel · Adresse: Wiesenweg 6*
-
-- **Von außen kaum zu erkennen** — dieselbe Traufhöhe, dieselben schmalen Backsteingiebel wie die Nachbarreihe
-- Innen die Trennwände zwischen den drei Häusern herausgenommen, auf allen Geschossen durchgängig
-- Kein Neubau, sondern dieselbe Umnutzung, die im Viertel überall üblich ist — Erdgeschoss Empfang und Labor, darüber die Fachrichtungen verteilt
-- **60 Beschäftigte**, mehrere Fachrichtungen unter einem Dach
-
----
-
-### N-35 · Seniorenresidenz Domblick · **C**
-
-*Baujahr: Barockraster, Umbau zum Pflegeheim · Stil: Backstein-Giebelhaus · Standort: Landteil Nesborg, nahe der Domhalbinsel · Adresse: Westwall 59*
-
-Ehemaliges Giebelhaus-Ensemble im Barockraster, zwei benachbarte Häuser zusammengelegt, Traufhöhe unverändert. **75 Plätze.** Leitung: Sigrid Matthiesen (54).
-
----
-
-### N-36 · Haus am Kurpark · **C**
-
-*Baujahr: Gründerzeit als Kurpension, Umbau zum Pflegeheim · Stil: Historismus · Standort: Marktviertel, am Kurpark · Adresse: Promenade 61*
-
-Ehemaliges Kurpensionsgebäude, kirchlich übernommen. **65 Plätze.** Leitung: Frank Reich (51).
-
----
-
-### N-37 · Gemeinschaftsschule Nesborg · **B**
-
-*Baujahr: um 1900 als Handelsschule · Stil: Backstein-Giebelhaus, Sülzviertel · Standort: Sülzviertel · Adresse: Bootsbauerstraße 12*
-
-**Ehemalige Handelsschule**, heute Gemeinschaftsschule bis Klasse zehn, rund 700 Schüler.
-
-**Roter Backstein mit einem gezackten Ziergiebel** zur Straße, die alten Kontorräume zu Klassenzimmern umgebaut, ein rückwärtiger Anbau als Aula mit hohen Rundbogenfenstern.
-
-| Bauteil | Nutzung |
-|---|---|
-| **Erdgeschoss** | Verwaltung, untere Klassenstufen |
-| **Obergeschosse** | Klassenzimmer in der ehemaligen Kontorraum-Aufteilung |
-| **Rückwärtiger Anbau** | Aula |
-
-Nutzt abends auch die **Volkshochschule**, die kein eigenes Gebäude hat.
-
----
-
-### N-38 · Berufsbildende Schule Lundharde · **B**
-
-*Baujahr: frühes 20. Jahrhundert, ehemalige Werft-Werkstätten · Stil: Backstein mit Sheddach · Standort: Sülzviertel · Adresse: Malerstraße 8*
-
-**Die einzige Berufsschule des Kreises**, dient allen Auszubildenden unabhängig vom Wohnort.
-
-**Ehemalige Werkhallen mit hohem Sheddach**, dessen Oberlichter auch heute die Werkräume gleichmäßig beleuchten, das Vorderhaus mit farbig abgesetztem Gesims zur Straße.
-
-| Bauteil | Nutzung |
-|---|---|
-| **Vorderhaus** | Verwaltung, allgemeinbildende Fächer |
-| **Werkhallen dahinter** | Fachpraxis nach Gewerk |
-
----
-
 ### N-39 · Polizeiwache Nesborg · **C**
 
 *Baujahr: um 1900, ehemalige Bootswerft-Werkstatt · Stil: Backstein mit Sheddach · Standort: Landstraße, nahe Busdepot und Sportanlage · Adresse: Landstraße 36*
 
 - Werkhalle mit hohem Sheddach, Werkstatttor zur einstigen Bootswerft noch erkennbar
 - Wachleiter: **Reiko Ahlborn (47)**, rund 40 Beamte
-
----
-
-### N-40 · Freikirche Nesborg · **B**
-
-*Baujahr: Werkstatthalle, frühes 20. Jahrhundert · Stil: Backstein mit Sheddach · Standort: Sülzviertel · Adresse: Gerberstraße 48*
-
-**Seit 1989** in der umgebauten Halle, rund 500 Mitglieder — die mit Abstand jüngste Gemeinde des Kreises.
-
-**Hohes Sheddach mit durchgehendem Oberlicht**, das der früheren Werkhalle ihr charakteristisches, gleichmäßiges Licht gab und heute den Gottesdienstraum durchflutet — die große offene Halle blieb ungeteilt.
-
-| Bauteil | Nutzung |
-|---|---|
-| **Haupthalle** | Gottesdienstraum, Bandbühne an der Stirnseite |
-| **Nebenräume** | Jugendarbeit, Hauskreis-Vorbereitung |
-
-Pastor: **Micha Roth (39)**. Ältestenrat-Vorsitz: **Tobias Grothe (44)**.
-
----
-
-### N-41 · Ruderclub Nesborg, Bootshaus am Kanal · **C**
-
-*Baujahr: um 1900 · Stil: Backstein mit Klinkerzier, Flachdach · Standort: Kanal und Brücken · Adresse: Herrenstraße 6*
-
-- Rundbogige Toreinfahrt zum Kanal für die Achter
-- Vereinsfarben am Türrahmen, wie beim Reetumer Pendant
-
----
-
-### N-42 · Anglerverein Nordau, Bootsschuppen · **C**
-
-*Baujahr: frühes 20. Jahrhundert · Stil: Holzbau, kräftig gestrichen · Standort: an der Nordau*
-
-- Kleinster Bootsschuppen des Kreises, leuchtend blaue Fensterläden
-- Offene Traglattung für die Boote im Winter
-
----
-
-### N-43 · Gemeindesaal Sülzviertel · **C**
-
-*Baujahr: um 1900 als Giebelhaus · Stil: Backstein-Giebelhaus mit farbig abgesetztem Ziergiebel · Standort: Sülzviertel · Adresse: Rosenstraße 41*
-
-- Gezackter Ziergiebel in Kontrastfarbe zur Backsteinfassade
-- Mehrfach genutzt: kleine evangelische Außenstelle sonntags früh, Schachclub mittwochs
 
 ---
 
@@ -2575,35 +2601,42 @@ Pastor: **Micha Roth (39)**. Ältestenrat-Vorsitz: **Tobias Grothe (44)**.
 
 ---
 
+### N-42 · Anglerverein Nordau, Bootsschuppen · **C**
+
+*Baujahr: frühes 20. Jahrhundert · Stil: Holzbau, kräftig gestrichen · Standort: an der Nordau*
+
+- Kleinster Bootsschuppen des Kreises, leuchtend blaue Fensterläden
+- Offene Traglattung für die Boote im Winter
+
+---
+
 ## Teil B abgeschlossen
 
-**Nesborg: 44 Bauwerke in sechs Kapiteln.**
+**Nesborg: 44 Einträge in sieben Kapiteln.**
 
-| Kapitel | Bauwerke |
+| Stufe | Einträge |
 |---|---|
-| **B 1 Domhalbinsel** | N-01 bis N-05, N-16, N-17 |
-| **B 2 Marktviertel** | N-06 bis N-10 |
-| **B 3 Sandviertel** | N-11 bis N-14 |
-| **B 4 Sülzviertel** | N-15 |
-| **B 5 Kurpark** | N-18 bis N-21, N-26 |
-| **B 6 Kanal und Brücken** | N-22 bis N-25 |
-| **Außerhalb** | N-27 bis N-36 |
-| **Nachtrag (Suchlauf)** | N-37 bis N-44 — Sülzviertel, Kanal und
-  Landstraße, ohne eigenes Kapitel, am Ende angehängt |
+| **A** | 14 |
+| **B** | 12 |
+| **C** | 11 |
+| **E** | 5 |
+| **G** | 2 |
 
 ---
 
 # Teil C · Der Kreis
 
+## C 1 · Bakenoog
+
 ### K-01 · Leuchtturm Bakenplate · **A**
 
-*Baujahr: spätes 19. Jahrhundert, im selben Zug wie Bahnbau und Ausbau Norderhavns · Stil: Stahlturm auf Senkkasten-Fundament · Standort: Sandbank nördöstlich vor Bakenoog*
+*Baujahr: spätes 19. Jahrhundert, im selben Zug wie Bahnbau und Ausbau Norderhavns · Stil: Stahlturm auf Senkkasten-Fundament · Standort: Sandbank nordöstlich vor Bakenoog*
 
 **Er steht im Wasser** — die Bakenplate wird **bei jeder Flut überspült**.
 
 #### Das Fundament
 
-Ein **Senkkasten aus Stahl**, auf den Grund abgesenkt, mit **Backsteinen ausgemauert und Beton ausgegoßen**. Zylinderförmig — **er ragt bei Niedrigwasser gut anderthalb Meter als Plattform über die Wasseroberfläche**, sonst ist er nicht zu sehen.
+Ein **Senkkasten aus Stahl**, auf den Grund abgesenkt, mit **Backsteinen ausgemauert und Beton ausgegossen**. Zylinderförmig — **er ragt bei Niedrigwasser gut anderthalb Meter als Plattform über die Wasseroberfläche**, sonst ist er nicht zu sehen.
 
 #### Die Höhen
 
@@ -2644,66 +2677,6 @@ Ein **Senkkasten aus Stahl**, auf den Grund abgesenkt, mit **Backsteinen ausgema
 **Er ist unbemannt und automatisiert**, Wartung durch das **WSA Reetum** mit dem Tonnenleger **Heimdall**.
 
 **Im Sommer fahren Kutter-Rundfahrten hinaus** — man kann ihn umrunden, aber nicht betreten.
-
----
-
-### K-02 · Leuchtturm Sandhörn · **A**
-
-*Baujahr: um 1900 · Stil: Backsteinturm · Standort: südlich des Orts auf der Landzunge · Adresse: Leuchtturmweg 1 (Turm), 2 (Nebenhaus)*
-
-#### Der Turm
-
-**Achteckiger Backsteinturm**, gelber Backstein mit **roter Laterne**, **umlaufende Galerie**.
-
-| | |
-|---|---|
-| **Höhe** | rund **38 m** |
-| **Stufen** | **162** |
-| **Sichtweite** | rund **30 km** |
-
-#### Das Leuchtfeuer
-
-**Er sichert die Einfahrt in den Westersund von Osten** — dafür braucht es ein **Sektorenfeuer**.
-
-**Ubr.(2) WRG. 12s** — **unterbrochenes Sektorenfeuer**, weiß, rot und grün, Wiederkehr **12 Sekunden**.
-
-**Wie es gelesen wird:**
-
-| Farbe | Bedeutung |
-|---|---|
-| **Weiß** | im Fahrwasser |
-| **Rot** | zu weit nördlich |
-| **Grün** | zu weit südlich |
-
-**Das Muster:** zweimal kurz verdunkelt sich das sonst durchgehende Licht — daran erkennt man das Feuer wieder, unabhängig von der Farbe, in der man es gerade sieht.
-
-**Tragweite:** weiß rund **22 Seemeilen**, farbig rund **15** — **farbiges Licht trägt kürzer als weißes**.
-
-#### Der Turm ist begehbar
-
-**162 Stufen zur Aussichtsplattform** — eng, spiralförmig, gusseiserne Stufen.
-
-| Ebene | Nutzung |
-|---|---|
-| **Erdgeschoss** | kleiner Eingangsraum, von dem die Treppe abgeht |
-| **Zwischenebenen** | Lagerräume, Technik für Nebel- und Ersatzstromversorgung |
-| **Oben** | die **Laterne** mit dem Sektorenfeuer, davor der **umlaufende Balkon** |
-
-#### Die zweifarbige Fassade
-
-**Witterung setzte dem gelben Backstein zu** — ein Teil wurde durch **rote Ziegel ersetzt**. Eine unregelmäßige, zweifarbige Fassade, die es an keinem anderen Turm des Kreises gibt.
-
-#### Bewohnt
-
-**Im Nebenhaus wohnt die Turmwärterin Levke Ahlfsen (57).** **Die Stelle wird weitergegeben**, immer an jemanden aus dem Ort.
-
-**Das Nebenhaus:** eingeschossiger Backsteinbau, giebelständig neben dem Turm, mit dem **Kaffeegarten** zur Seeseite. **Wohnräume, Küche, ein kleines Büro** für den Besucherbetrieb — Kasse, Postkarten, Führungsanmeldung.
-
-**Die Verbindung zum Turm:** ein kurzer, überdachter Gang — damit man bei Sturm nicht über den offenen Hof muss.
-
-**Feuer automatisiert, Wartung durch das WSA Reetum.**
-
----
 
 ---
 
@@ -2807,6 +2780,64 @@ Das **Reetdach** ist tief heruntergezogen wie überall auf der Insel; in der Mit
 
 ---
 
+## C 2 · Sandhörn
+
+### K-02 · Leuchtturm Sandhörn · **A**
+
+*Baujahr: um 1900 · Stil: Backsteinturm · Standort: südlich des Orts auf der Landzunge · Adresse: Leuchtturmweg 1 (Turm), 2 (Nebenhaus)*
+
+#### Der Turm
+
+**Achteckiger Backsteinturm**, gelber Backstein mit **roter Laterne**, **umlaufende Galerie**.
+
+| | |
+|---|---|
+| **Höhe** | rund **38 m** |
+| **Stufen** | **162** |
+| **Sichtweite** | rund **30 km** |
+
+#### Das Leuchtfeuer
+
+**Er sichert die Einfahrt in den Westersund von Osten** — dafür braucht es ein **Sektorenfeuer**.
+
+**Ubr.(2) WRG. 12s** — **unterbrochenes Sektorenfeuer**, weiß, rot und grün, Wiederkehr **12 Sekunden**.
+
+**Wie es gelesen wird:**
+
+| Farbe | Bedeutung |
+|---|---|
+| **Weiß** | im Fahrwasser |
+| **Rot** | zu weit nördlich |
+| **Grün** | zu weit südlich |
+
+**Das Muster:** zweimal kurz verdunkelt sich das sonst durchgehende Licht — daran erkennt man das Feuer wieder, unabhängig von der Farbe, in der man es gerade sieht.
+
+**Tragweite:** weiß rund **22 Seemeilen**, farbig rund **15** — **farbiges Licht trägt kürzer als weißes**.
+
+#### Der Turm ist begehbar
+
+**162 Stufen zur Aussichtsplattform** — eng, spiralförmig, gusseiserne Stufen.
+
+| Ebene | Nutzung |
+|---|---|
+| **Erdgeschoss** | kleiner Eingangsraum, von dem die Treppe abgeht |
+| **Zwischenebenen** | Lagerräume, Technik für Nebel- und Ersatzstromversorgung |
+| **Oben** | die **Laterne** mit dem Sektorenfeuer, davor der **umlaufende Balkon** |
+
+#### Die zweifarbige Fassade
+
+**Witterung setzte dem gelben Backstein zu** — ein Teil wurde durch **rote Ziegel ersetzt**. Eine unregelmäßige, zweifarbige Fassade, die es an keinem anderen Turm des Kreises gibt.
+
+#### Bewohnt
+
+**Im Nebenhaus wohnt die Turmwärterin Levke Ahlfsen (57).** **Die Stelle wird weitergegeben**, immer an jemanden aus dem Ort.
+
+**Das Nebenhaus:** eingeschossiger Backsteinbau, giebelständig neben dem Turm, mit dem **Kaffeegarten** zur Seeseite. **Wohnräume, Küche, ein kleines Büro** für den Besucherbetrieb — Kasse, Postkarten, Führungsanmeldung.
+
+**Die Verbindung zum Turm:** ein kurzer, überdachter Gang — damit man bei Sturm nicht über den offenen Hof muss.
+
+**Feuer automatisiert, Wartung durch das WSA Reetum.**
+
 ---
 
 ### K-04 · Kirche Sandhörn · **B**
@@ -2850,7 +2881,156 @@ Ein **Saal**, kein Seitenschiff, **Empore im Westen**, kleiner Turm mit Glocke.
 
 ---
 
+### K-24 · Feuerwache Sandhörn · **B**
+
+*Baujahr: passend zum Dorfteil, 19./20. Jahrhundert · Stil: Steinbau wie die übrigen Dorfteil-Häuser · Standort: Dorfstraße, direkt oberhalb des Bahnhofs · Adresse: Dorfstraße 2*
+
+- **Zwei Fahrzeugboxen** für MLF und HLF 10 — ein echtes Zwei-Fahrzeug-Haus, kein Einzelschuppen wie in Holtum
+- **Steinbau**, wie die größeren Häuser des Dorfteils — kein Backstein wie im Hafenviertel
+- Liegt am nördlichen Ende der Dorfstraße, direkt beim Bahnhof, nicht am Anger
+- Kein Bootsanleger, keine Wasserrettungsausstattung — Sandhörn hat kein eigenes Boot
+
 ---
+
+### K-31 · Grüne Fassaden des Hafenviertels · **E**
+
+*Standort: Sandhörn, Hafenviertel · Ensemble, keine Einzeladresse*
+
+Reihen kleiner Feldstein- und Backsteinhäuser mit Schieferdächern, giebelständig zur engen Gasse. Über Jahrzehnte haben Moos, Flechten, Mauerraute und Hauswurz die unteren Wandbereiche und Dachkanten erobert — ein Effekt der ständigen Seeluft-Feuchtigkeit, nicht der Pflege. Keine Vorgärten, Türen direkt zur Gasse.
+
+---
+
+### K-38 · Sundschule Sandhörn · **C**
+
+*Baujahr: 19. Jahrhundert · Stil: Bruchstein mit Sandsteingewänden, Steinplattendach · Standort: Dorfteil, an der Dorfstraße · Adresse: Dorfstraße 6*
+
+- Bruchstein wie die Kirche gleich nebenan, freistehend mit Garten
+- Benannt nach der Lage an der Sundmündung
+
+---
+
+### K-44 · Haus Seifert-Thoms · **C**
+
+*Standort: oberer Dorfteil von Sandhörn · Adresse: Hinterweg 23*
+
+Zuhause von **Lennart Seifert** und **Elodie Thoms**.
+
+---
+
+## C 3 · Norderhavn
+
+### K-41 · Norderhavn · **G**
+
+*Baujahr: Ausbau im späten 19. Jahrhundert, nach der Sturmflut 1962 aufgeschüttet · Stil: Hafenanlage, Zweckbauten der sechziger und siebziger Jahre · Standort: Norderhavn, am Ausgang des Westersunds*
+
+**Eigenes Hafenbuch:** [[Hafenbuch_Norderhavn|Hafenbuch Norderhavn]] · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Norderhavn.svg|Gesamtkarte, Ausschnitt Norderhavn]] mit [[Strassenregister_Lundharde|Straßenregister]]
+
+#### Das Gelände
+
+| | |
+|---|---|
+| **Maße** | rund **1.390 × 1.760 m**, umzäunt, ein Tor |
+| **Grund** | flach, seit 1962 gut zwei Meter höher |
+| **Belag** | Betonplatten und Asphalt, auf den Umschlagflächen Schwerlastpflaster |
+| **Licht** | Strahler auf Stahlmasten an den Fahrwegen, Flutlicht über den Umschlagflächen |
+
+#### Die Teile
+
+| Teil | Bauten |
+|---|---|
+| **Ostkante** | Fähranleger Skandinavien (K-19), Fähranleger Bakendorp mit Wartehalle, Fähranleger Sandhörn |
+| **Nordkante** | Kreuzfahrtkai mit Terminal (K-20) |
+| **Nordbecken** | Kräne, Halle und Stapelfläche für Container |
+| **Südbecken** | Lagerhalle, Kühlhaus, Liegeplatz des Löschboots; daneben die Silos (K-22) |
+| **Nordwestrand** | Werft mit eigenem Becken (K-21) |
+| **Mitte** | Hafenmeisterei, Zoll, Werkstätten, Betriebshof |
+| **Bahn** | Güterbahnhof mit drei Gleisen und einem Bahnsteiggleis, Sundbrücke (K-23) |
+| **Westrand** | drei Wohnheime, Zeilenbauten, möblierte Wohnungen, ein paar Häuser |
+
+---
+
+### K-19 · Fähranleger Skandinavien · **A**
+
+*Baujahr: 20. Jahrhundert, mehrfach erweitert · Stil: Zweckbau · Standort: Ostkante des Hafens, Norderhavn · Adresse: Terminalstraße 2 (Terminal)*
+
+**Zwei RoRo-Liegeplätze mit Klappenrampen** für die Linien nach **Dänemark, Schweden und Norwegen** — **das eigentliche Geschäft des Hafens.**
+
+#### Die Anlage
+
+**Zwei Klappenrampen**, Fahrspurbreite je **18 m**, **Hubweite bis zu 6 m** für den Tidenhub.
+
+| | |
+|---|---|
+| **Terminalgebäude** | zweigeschossig, Abfertigung, Wartebereich, Zoll |
+| **Vorstaufläche** | rund **4,5 Hektar**, in Fahrspuren markiert |
+| **Kapazität** | bis zu **1.200 Fahrzeuge** gleichzeitig auf der Fläche |
+
+#### Der Betrieb
+
+**Mehrere Abfahrten täglich** auf allen drei Linien, LKW-Verkehr rund um die Uhr, Pkw-Verkehr saisonal verstärkt im Sommer. **Güterumschlag rund 850.000 Tonnen im Jahr**, größtenteils über den RoRo-Verkehr.
+
+---
+
+### K-20 · Kreuzfahrtkai · **B**
+
+*Baujahr: späteres 20. Jahrhundert · Stil: Hafen-Zweckbau, Terminal · Standort: Nordkante des Hafens, Norderhavn · Adresse: Am Kreuzfahrtkai 2 (Terminal)*
+
+**Ein Liegeplatz mit eigenem Terminalgebäude**, getrennt vom Fähranleger. **Rund 30 Kreuzfahrtanläufe im Jahr**, saisonal von Mai bis September.
+
+**Die Gäste werden mit Bussen nach Reetum und Nesborg gefahren** — der Kai selbst bietet kaum Aufenthalt.
+
+---
+
+### K-21 · Werft Norderhavn · **B**
+
+*Baujahr: 20. Jahrhundert · Stil: Werftanlage, Zweckbau · Standort: Nordwestrand, eigenes Becken, Norderhavn · Adresse: Werftstraße 3 (Maschinenbauhalle), 7 (Schiffbauhalle)*
+
+**Reparatur und Wartung, kein Neubau** — das sagt der Werftleiter **Ralf Baumann (52)** selbst so.
+
+#### Der Bau
+
+**Hallen am eigenen Becken**, Slipanlage, Kranbahn.
+
+---
+
+### K-22 · Silos und Schüttgutliegeplatz · **C**
+
+*Standort: neben Nord- und Südbecken, Norderhavn · Adresse: Silostraße 1*
+
+- Eigener Liegeplatz neben Nord- und Südbecken
+- Umschlag von Schüttgut, das nicht in Container passt
+
+---
+
+### K-23 · Sundbrücke · **B**
+
+*Baujahr: mit der Bahnstrecke, spätes 19. Jahrhundert · Stil: Stahlfachwerk-Drehbrücke · Standort: Norderhavn, zwischen Fähranleger Skandinavien und Fähranleger Bakendorp*
+
+**Einzige Bahnverbindung nach Sandhörn** — Abzweig von der Hauptstrecke Nordost, quert hier den Sund zwischen den beiden Fähranlegern.
+
+**Warum genau dort:** Die großen Skandinavien-Fähren bleiben nördlich der Brücke, der kleinere Regionalverkehr (Bakendorp, Sandhörn) südlich davon — die Brücke muss für die großen Schiffe nie öffnen.
+
+**Drehbrücke**, Stahlfachwerk auf einem drehbaren Mittelpfeiler, öffnet für Schiffe mit zu hohem Aufbau, die zum Südbecken oder zu den kleineren Liegeplätzen müssen.
+
+**Bedienung:** vom Fahrdienstleiter im Güterbahnhof aus, nach Voranmeldung.
+
+---
+
+### K-30 · Der Bunker · **B**
+
+*Baujahr: Lagerhalle, frühes 20. Jahrhundert · Stil: Backstein-Industriebau · Standort: Rand von Norderhavn · Adresse: Werftstraße 1*
+
+**Außen unverändert** — eine schlichte Backstein-Lagerhalle mit hohen, teils vergitterten Sprossenfenstern, Blechtor an der Stirnseite, keine Beschilderung außer einem handgesprühten Schriftzug neben der Tür.
+
+**Innen ein einziger Raum**, rund 12 Meter tief: nackter Betonboden, Backsteinwände unverputzt, teils mit Graffiti und Bandaufklebern übersät. Keine erhöhte Bühne — nur ein leicht abgesetzter Bereich am Ende der Halle, markiert durch Kabelkanäle statt durch ein Podest. Die Decke liegt offen, Stahlträger und Lüftungsrohre sichtbar, dazwischen provisorisch gehängte Scheinwerfer.
+
+**An der Rückwand die Proberaum-Ecke**, mit Teppichresten zur Dämmung notdürftig abgetrennt — hier proben Sturmwacht und Kellerkind, wenn der Raum nicht für Auftritte gebraucht wird.
+
+**Platz für rund 50 Leute.** Eine kleine Theke aus Europaletten in der Ecke, Getränke aus der Kühlbox.
+
+---
+
+## C 4 · Langby
 
 ### K-07 · Schifferkirche Langby · **A**
 
@@ -2896,8 +3076,6 @@ Ein **Saal**, kein Seitenschiff, **Empore im Westen**, kleiner Turm mit Glocke.
 
 ---
 
----
-
 ### K-08 · Häuser der Langen Straße · **E**
 
 *Standort: Innendorf Langby, entlang der Langen Straße*
@@ -2922,7 +3100,39 @@ Ein **Saal**, kein Seitenschiff, **Empore im Westen**, kleiner Turm mit Glocke.
 
 ---
 
+### K-36 · Schifferschule Langby · **C**
+
+*Baujahr: frühes 20. Jahrhundert · Stil: Backstein-Villenbau, Außendorf-Charakter · Standort: Außendorf, nahe Bahnhof · Adresse: Bahnhofsgasse 24*
+
+- Freistehend im eigenen Garten, wie die übrigen Außendorf-Häuser
+- Benannt nach der Schifferkirche im Innendorf, aber baulich dem jüngeren Außendorf zugehörig
+
 ---
+
+### K-37 · Gerätehaus Langby · **B**
+
+*Baujahr: frühes 20. Jahrhundert · Stil: Backstein-Villenbau, Außendorf-Charakter · Standort: Außendorf am Ostrand, nahe der Gasse zum Bahnhof · Adresse: 15. Gasse 6*
+
+Wehrführer: **Uwe-Heinz Rathje (44)**, seit 2010. Feuerwehrverein separat: 60 Mitglieder, Vorsitz **Katja Freese (43)**.
+
+Freistehend im eigenen Garten wie die übrigen jüngeren Außendorf-Häuser, aber mit drei breiten Toren zur Straße statt Wohnfenstern — von außen als einziges Gebäude der Gasse sofort als Sonderbau erkennbar.
+
+| Bauteil | Nutzung |
+|---|---|
+| **Erdgeschoss** | drei Fahrzeughallen |
+| **Anbau** | Umkleide, Schulungsraum |
+
+---
+
+### K-45 · Haus Rickmers · **C**
+
+*Standort: 2. Gasse, Außendorf Langby, an der Bardau · Adresse: 2. Gasse 33*
+
+Zuhause von **Daniel Rickmers**, mit der Garage, in der Walls of Seven probt.
+
+---
+
+## C 5 · Holtum
 
 ### K-09 · Gerätehaus Holtum · **C**
 
@@ -2953,7 +3163,7 @@ Ein **Saal**, kein Seitenschiff, **Empore im Westen**, kleiner Turm mit Glocke.
 
 ---
 
----
+## C 6 · Osterlund
 
 ### K-11 · Die vierzehn Hallenhäuser · **E**
 
@@ -2983,7 +3193,7 @@ Ein **Saal**, kein Seitenschiff, **Empore im Westen**, kleiner Turm mit Glocke.
 
 ---
 
----
+## C 7 · Frederikskoog
 
 ### K-13 · Mennonitenhaus · **A**
 
@@ -3082,8 +3292,6 @@ Wartehalle · Fahrkartenschalter · kleines Diensträumchen.
 
 ---
 
----
-
 ### K-17 · Feuerwache Frederikskoog · **B**
 
 *Baujahr: 20. Jahrhundert · Stil: Zweckbau · Standort: an der Ostergracht, Frederikskoog · Adresse: Ostergracht 181*
@@ -3131,108 +3339,6 @@ Wartehalle · Fahrkartenschalter · kleines Diensträumchen.
 #### Der Rhythmus
 
 **Schmale Parzellen, dicht gereiht** — wie in den niederländischen Grachtenstädten.
-
----
-
----
-
-### K-19 · Fähranleger Skandinavien · **A**
-
-*Baujahr: 20. Jahrhundert, mehrfach erweitert · Stil: Zweckbau · Standort: Ostkante des Hafens, Norderhavn · Adresse: Terminalstraße 2 (Terminal)*
-
-**Zwei RoRo-Liegeplätze mit Klappenrampen** für die Linien nach **Dänemark, Schweden und Norwegen** — **das eigentliche Geschäft des Hafens.**
-
-#### Die Anlage
-
-**Zwei Klappenrampen**, Fahrspurbreite je **18 m**, **Hubweite bis zu 6 m** für den Tidenhub.
-
-| | |
-|---|---|
-| **Terminalgebäude** | zweigeschossig, Abfertigung, Wartebereich, Zoll |
-| **Vorstaufläche** | rund **4,5 Hektar**, in Fahrspuren markiert |
-| **Kapazität** | bis zu **1.200 Fahrzeuge** gleichzeitig auf der Fläche |
-
-#### Der Betrieb
-
-**Mehrere Abfahrten täglich** auf allen drei Linien, LKW-Verkehr rund um die Uhr, Pkw-Verkehr saisonal verstärkt im Sommer. **Güterumschlag rund 850.000 Tonnen im Jahr**, größtenteils über den RoRo-Verkehr.
-
----
-
-### K-20 · Kreuzfahrtkai · **B**
-
-*Baujahr: späteres 20. Jahrhundert · Stil: Hafen-Zweckbau, Terminal · Standort: Nordkante des Hafens, Norderhavn · Adresse: Am Kreuzfahrtkai 2 (Terminal)*
-
-**Ein Liegeplatz mit eigenem Terminalgebäude**, getrennt vom Fähranleger. **Rund 30 Kreuzfahrtanläufe im Jahr**, saisonal von Mai bis September — ein regionaler Ostseehafen, kein großer Hub wie Kiel oder Hamburg.
-
-**Die Gäste werden mit Bussen nach Reetum und Nesborg gefahren** — der Kai selbst bietet kaum Aufenthalt.
-
----
-
-### K-21 · Werft Norderhavn · **B**
-
-*Baujahr: 20. Jahrhundert · Stil: Werftanlage, Zweckbau · Standort: Nordwestrand, eigenes Becken, Norderhavn · Adresse: Werftstraße 3 (Maschinenbauhalle), 7 (Schiffbauhalle)*
-
-**Reparatur und Wartung, kein Neubau** — das sagt der Werftleiter **Ralf Baumann (52)** selbst so.
-
-#### Der Bau
-
-**Hallen am eigenen Becken**, Slipanlage, Kranbahn.
-
----
-
-### K-22 · Silos und Schüttgutliegeplatz · **C**
-
-*Standort: neben Nord- und Südbecken, Norderhavn · Adresse: Silostraße 1*
-
-- Eigener Liegeplatz neben Nord- und Südbecken
-- Umschlag von Schüttgut, das nicht in Container passt
-
----
-
-### K-23 · Sundbrücke · **B**
-
-*Baujahr: mit der Bahnstrecke, spätes 19. Jahrhundert · Stil: Stahlfachwerk-Drehbrücke · Standort: Norderhavn, zwischen Fähranleger Skandinavien und Fähranleger Bakendorp*
-
-**Einzige Bahnverbindung nach Sandhörn** — Abzweig von der Hauptstrecke Nordost, quert hier den Sund zwischen den beiden Fähranlegern.
-
-**Warum genau dort:** Die großen Skandinavien-Fähren bleiben nördlich der Brücke, der kleinere Regionalverkehr (Bakendorp, Sandhörn) südlich davon — die Brücke muss für die großen Schiffe nie öffnen.
-
-**Drehbrücke**, Stahlfachwerk auf einem drehbaren Mittelpfeiler, öffnet für Schiffe mit zu hohem Aufbau, die zum Südbecken oder zu den kleineren Liegeplätzen müssen.
-
-**Bedienung:** vom Fahrdienstleiter im Güterbahnhof aus, nach Voranmeldung.
-
----
-
-### K-24 · Feuerwache Sandhörn · **B**
-
-*Baujahr: passend zum Dorfteil, 19./20. Jahrhundert · Stil: Steinbau wie die übrigen Dorfteil-Häuser · Standort: Dorfstraße, direkt oberhalb des Bahnhofs · Adresse: Dorfstraße 2*
-
-- **Zwei Fahrzeugboxen** für MLF und HLF 10 — ein echtes Zwei-Fahrzeug-Haus, kein Einzelschuppen wie in Holtum
-- **Steinbau**, wie die größeren Häuser des Dorfteils — kein Backstein wie im Hafenviertel
-- Liegt am nördlichen Ende der Dorfstraße, direkt beim Bahnhof, nicht am Anger
-- Kein Bootsanleger, keine Wasserrettungsausstattung — Sandhörn hat kein eigenes Boot
-
----
-
-### K-30 · Der Bunker · **B**
-
-*Baujahr: Lagerhalle, frühes 20. Jahrhundert · Stil: Backstein-Industriebau · Standort: Rand von Norderhavn · Adresse: Werftstraße 1*
-
-**Außen unverändert** — eine schlichte Backstein-Lagerhalle mit hohen, teils vergitterten Sprossenfenstern, Blechtor an der Stirnseite, keine Beschilderung außer einem handgesprühten Schriftzug neben der Tür.
-
-**Innen ein einziger Raum**, rund 12 Meter tief: nackter Betonboden, Backsteinwände unverputzt, teils mit Graffiti und Bandaufklebern übersät. Keine erhöhte Bühne — nur ein leicht abgesetzter Bereich am Ende der Halle, markiert durch Kabelkanäle statt durch ein Podest. Die Decke liegt offen, Stahlträger und Lüftungsrohre sichtbar, dazwischen provisorisch gehängte Scheinwerfer.
-
-**An der Rückwand die Proberaum-Ecke**, mit Teppichresten zur Dämmung notdürftig abgetrennt — hier proben Sturmwacht und Kellerkind, wenn der Raum nicht für Auftritte gebraucht wird.
-
-**Platz für rund 50 Leute.** Eine kleine Theke aus Europaletten in der Ecke, Getränke aus der Kühlbox.
-
----
-
-### K-31 · Grüne Fassaden des Hafenviertels · **E**
-
-*Standort: Sandhörn, Hafenviertel · Ensemble, keine Einzeladresse*
-
-Reihen kleiner Feldstein- und Backsteinhäuser mit Schieferdächern, giebelständig zur engen Gasse. Über Jahrzehnte haben Moos, Flechten, Mauerraute und Hauswurz die unteren Wandbereiche und Dachkanten erobert — ein Effekt der ständigen Seeluft-Feuchtigkeit, nicht der Pflege. Keine Vorgärten, Türen direkt zur Gasse.
 
 ---
 
@@ -3285,62 +3391,54 @@ Schulleiterin: **Brigitte Asmussen (52)**.
 
 ---
 
-### K-36 · Schifferschule Langby · **C**
+### K-46 · Wohnung Lindqvist · **C**
 
-*Baujahr: frühes 20. Jahrhundert · Stil: Backstein-Villenbau, Außendorf-Charakter · Standort: Außendorf, nahe Bahnhof · Adresse: Bahnhofsgasse 24*
+*Standort: im historischen Grachtenraster von Frederikskoog · Adresse: Westergracht 245*
 
-- Freistehend im eigenen Garten, wie die übrigen Außendorf-Häuser
-- Benannt nach der Schifferkirche im Innendorf, aber baulich dem jüngeren Außendorf zugehörig
+Zuhause von **Tabea Lindqvist**; der GAMO Back-Master als Verkaufswagen steht meist woanders.
 
 ---
 
-### K-37 · Gerätehaus Langby · **B**
+## C 8 · Außerhalb der Orte
 
-*Baujahr: frühes 20. Jahrhundert · Stil: Backstein-Villenbau, Außendorf-Charakter · Standort: Außendorf am Ostrand, nahe der Gasse zum Bahnhof · Adresse: 15. Gasse 6*
+### K-39 · Campingplatz an der Küste · **G**
 
-Wehrführer: **Uwe-Heinz Rathje (44)**, seit 2010. Feuerwehrverein separat: 60 Mitglieder, Vorsitz **Katja Freese (43)**.
+*Baujahr: seit den fünfziger Jahren · Standort: Nordküste hinter dem Sandstrand · Adresse: Zum Campingplatz 1*
 
-Freistehend im eigenen Garten wie die übrigen jüngeren Außendorf-Häuser, aber mit drei breiten Toren zur Straße statt Wohnfenstern — von außen als einziges Gebäude der Gasse sofort als Sonderbau erkennbar.
+**Eigenes Campingbuch:** [[Campingbuch_der_Lundharde|Campingbuch der Lundharde]] · Platzplan: [[10 Welten/Lundharde/Plaene/Orte/Camping_Kueste_Plan.svg|Platzplan Küste]] · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Camping_Kueste.svg|Gesamtkarte, Ausschnitt Campingplatz an der Küste]] mit [[Strassenregister_Lundharde|Straßenregister]]
 
-| Bauteil | Nutzung |
+#### Fläche und Bauten
+
+| | |
 |---|---|
-| **Erdgeschoss** | drei Fahrzeughallen |
-| **Anbau** | Umkleide, Schulungsraum |
+| **Gelände** | **1.390 × 810 m**, unmittelbar hinter der Dünenkante, ringsum Marschland mit Entwässerungsgräben |
+| **Felder** | neunzehn, davon eine Zeltwiese; **244** nutzbare Stellplätze |
+| **Eingangsgebäude** | am Ende der Zufahrt, Rezeption und Laden, darüber zwei kleine Zimmer |
+| **Sanitärgebäude** | drei, West, Mitte und Ost; am mittleren ein Anbau mit der Waschküche |
+| **Entsorgungsstation** | neben dem Eingangsgebäude |
+| **Kiosk** | am Strandaufgang |
+| **Wege** | Rundschleife, elf Nebenwege als Stiche, unbefestigte Fußwege zum Strand |
 
 ---
 
-### K-38 · Sundschule Sandhörn · **C**
+### K-40 · Campingplatz am See · **G**
 
-*Baujahr: 19. Jahrhundert · Stil: Bruchstein mit Sandsteingewänden, Steinplattendach · Standort: Dorfteil, an der Dorfstraße · Adresse: Dorfstraße 6*
+*Standort: Landzunge im Lundsee · Adresse: Landzungenweg 1, Wohnhaus Landzungenweg 3*
 
-- Bruchstein wie die Kirche gleich nebenan, freistehend mit Garten
-- Benannt nach der Lage an der Sundmündung
+**Eigenes Campingbuch:** [[Campingbuch_der_Lundharde|Campingbuch der Lundharde]] · Platzplan: [[10 Welten/Lundharde/Plaene/Orte/Camping_See_Plan.svg|Platzplan See]] · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Camping_See.svg|Gesamtkarte, Ausschnitt Campingplatz am See]] mit [[Strassenregister_Lundharde|Straßenregister]]
 
----
+#### Fläche und Bauten
 
-### K-39 · Campingplatz an der Küste · **—**
-
-*Adresse: Zum Campingplatz 1*
-
-Eigenes Campingbuch: [[Campingbuch_der_Lundharde|Campingbuch der Lundharde]].
-
-Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Camping_Kueste.svg|Gesamtkarte, Ausschnitt Campingplatz an der Küste]] mit [[Strassenregister_Lundharde|Straßenregister]]
-
----
-
-### K-40 · Campingplatz am See · **—**
-
-*Adresse: Landzungenweg 1, Wohnhaus Landzungenweg 3*
-
-Eigenes Campingbuch: [[Campingbuch_der_Lundharde|Campingbuch der Lundharde]].
-
-Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Camping_See.svg|Gesamtkarte, Ausschnitt Campingplatz am See]] mit [[Strassenregister_Lundharde|Straßenregister]]
-
----
-
-### K-41 · Norderhavn · **—**
-
-Eigenes Hafenbuch: [[Hafenbuch_Norderhavn|Hafenbuch Norderhavn]].
+| | |
+|---|---|
+| **Gelände** | **650 × 1.100 m**, auf drei Seiten Wasser, nur im Süden Land |
+| **Felder** | vierzehn, davon drei Sonderflächen; **149** nutzbare Stellplätze |
+| **Eingangsgebäude** | am Südende, mit Laden, daneben das Wohnhaus |
+| **Sanitärgebäude** | drei, Süd, Mitte und Nord; zwei neu, eines von 1979 |
+| **Sonderbauten** | vier Schlaffässer und vier Tipis auf einem gemeinsamen Feld |
+| **Am Ufer** | Badestelle mit flachem Einstieg an der Westseite, Bootssteg für sechs Boote |
+| **Wege** | Schleife die Landzunge hinauf und zurück, zehn Nebenwege nach beiden Ufern |
+| **Unbebaut** | die Nordspitze hinter der Zeltwiese |
 
 ---
 
@@ -3355,49 +3453,204 @@ Eigenes Hafenbuch: [[Hafenbuch_Norderhavn|Hafenbuch Norderhavn]].
 
 ---
 
-### K-43 · Kleiner Hafen · **—**
+### K-43 · Kleiner Hafen · **G**
 
 *Standort: an der Lehne, nordöstlich von Frederikskoog · Adresse: Zum Kleinen Hafen 2 (Fischhalle), 4 und 6 (Lagerhallen Stückgut), 8 (Fahrzeugwaage), 10 (Hafenbüro)*
 
-Eigenes Hafenbuch: [[Hafenbuch_Kleiner_Hafen|Hafenbuch Kleiner Hafen]].
+**Eigenes Hafenbuch:** [[Hafenbuch_Kleiner_Hafen|Hafenbuch Kleiner Hafen]] · Plan: [[10 Welten/Lundharde/Plaene/Orte/KleinerHafen_Plan.svg|KleinerHafen Plan]] · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Frederikskoog.svg|Gesamtkarte, Ausschnitt Frederikskoog]] mit [[Strassenregister_Lundharde|Straßenregister]]
 
----
+#### Der Kai
 
-### K-44 · Haus Seifert-Thoms · **C**
+| | |
+|---|---|
+| **Gelände** | rund **450 × 720 m**, ohne Zaun |
+| **Kai** | gerade, **570 m**, Spundwand mit Betonholm, davor **3,50 m** Wasser |
+| **Belag** | Betonplatten und Asphalt, auf den Umschlagflächen Schwerlastpflaster |
 
-*Standort: oberer Dorfteil von Sandhörn · Adresse: Hinterweg 23*
+#### Die Liegeplätze, von Nord nach Süd
 
-Zuhause von **Lennart Seifert** und **Elodie Thoms**.
-
----
-
-### K-45 · Haus Rickmers · **C**
-
-*Standort: 2. Gasse, Außendorf Langby, an der Bardau · Adresse: 2. Gasse 33*
-
-Zuhause von **Daniel Rickmers**, mit der Garage, in der Walls of Seven probt.
-
----
-
-### K-46 · Wohnung Lindqvist · **C**
-
-*Standort: im historischen Grachtenraster von Frederikskoog · Adresse: Westergracht 245*
-
-Zuhause von **Tabea Lindqvist**; der GAMO Back-Master als Verkaufswagen steht meist woanders.
+| Liegeplatz | Länge | Bauten |
+|---|---|---|
+| **Container** | 110 m | Stapelfläche für rund 200 TEU, Portalkran |
+| **Schüttgut** | 110 m | vier Silos, Trichter, Förderband, Greiferkran |
+| **Stückgut 1** | 90 m | Lagerhalle, Zum Kleinen Hafen 6 |
+| **Stückgut 2** | 90 m | Lagerhalle, Zum Kleinen Hafen 4 |
+| **Fischerei** | 80 m | Steg für vier Kutter, Fischhalle mit Eismaschine |
 
 ---
 
 ## Teil C abgeschlossen
 
-**46 Bauwerke.**
+**Der Kreis: 46 Einträge in acht Kapiteln.**
+
+| Stufe | Einträge |
+|---|---|
+| **A** | 6 |
+| **B** | 18 |
+| **C** | 13 |
+| **E** | 5 |
+| **G** | 4 |
 
 ---
 
 ## Gesamtübersicht
 
-| Teil | Bauwerke |
-|---|---|
-| **A · Reetum** | 60 |
-| **B · Nesborg** | 44 |
-| **C · Der Kreis** | 46 |
-| **Gesamt** | **150** |
+| Teil | A | B | C | E | G | Gesamt |
+|---|---|---|---|---|---|---|
+| **A · Reetum** | 18 | 25 | 14 | 1 | 2 | 60 |
+| **B · Nesborg** | 14 | 12 | 11 | 5 | 2 | 44 |
+| **C · Der Kreis** | 6 | 18 | 13 | 5 | 4 | 46 |
+| **Gesamt** | 38 | 55 | 38 | 11 | 8 | **150** |
+
+| Nummer | Name | Stufe | Teilgebiet |
+|---|---|---|---|
+| R-01 | Der Markt | A | Reetum, Marktviertel |
+| R-02 | Das Rathaus | A | Reetum, Marktviertel |
+| R-03 | Reetumer Ratskeller | B | Reetum, Marktviertel |
+| R-04 | Marienkirche | A | Reetum, Marktviertel |
+| R-05 | Landratsamt | A | Reetum, Marktviertel |
+| R-06 | Boysenhaus | A | Reetum, Marktviertel |
+| R-07 | Ratsapotheke | B | Reetum, Marktviertel |
+| R-08 | Bürgerhaus am Markt | B | Reetum, Marktviertel |
+| R-09 | Ozeanografisches Museum | A | Reetum, Kaiviertel |
+| R-10 | Hochschule für Ozeanografie | B | Reetum, Kaiviertel |
+| R-11 | Speicher auf dem Mauerrest | B | Reetum, Kaiviertel |
+| R-12 | Nikolaikirche | A | Reetum, Kaiviertel |
+| R-13 | WSA-Dienststelle | A | Reetum, Kaiviertel |
+| R-14 | Stadtbibliothek | B | Reetum, Speicherviertel |
+| R-15 | Stadtmuseum | B | Reetum, Speicherviertel |
+| R-16 | Handelsmuseum | B | Reetum, Speicherviertel |
+| R-17 | Museum 1683 | B | Reetum, Speicherviertel |
+| R-18 | St. Jürgen | A | Reetum, Mühlenviertel |
+| R-19 | Bardautor | A | Reetum, Mühlenviertel |
+| R-20 | Feuerwache am Wall | G | Reetum, Mühlenviertel |
+| R-21 | Wasserturm | A | Reetum, Mühlenviertel |
+| R-22 | Jürgensmühle | A | Reetum, Mühlenviertel |
+| R-23 | Mühlenmuseum | B | Reetum, Mühlenviertel |
+| R-24 | Hühnerhof | B | Reetum, Mühlenviertel |
+| R-25 | Fahrradverleih der Stadt | C | Reetum, Mühlenviertel |
+| R-26 | St. Gertrud | A | Reetum, Nordhörn |
+| R-27 | Gertrudenschule | A | Reetum, Nordhörn |
+| R-28 | Gesamtschule Reetum | B | Reetum, Nordhörn |
+| R-29 | Bahnhof Reetum | A | Reetum, Außerhalb der Mauer |
+| R-30 | Bahnhofsvorplatz | C | Reetum, Außerhalb der Mauer |
+| R-31 | Klinikum Reetum | A | Reetum, Außerhalb der Mauer |
+| R-32 | Wallstadion | A | Reetum, Außerhalb der Mauer |
+| R-33 | Stadtmauer | B | Reetum, Außerhalb der Mauer |
+| R-34 | Wallgrünzug | B | Reetum, Außerhalb der Mauer |
+| R-35 | Kleingartenanlage Am Wall | B | Reetum, Außerhalb der Mauer |
+| R-36 | Friedhof | B | Reetum, Außerhalb der Mauer |
+| R-37 | Wasser-, Klär- und Umspannwerk | C | Reetum, Außerhalb der Mauer |
+| R-38 | Fischerwerder — Rorbu-Siedlung | E | Reetum, Außerhalb der Mauer |
+| R-39 | Wasserschloss Schloßwerder | G | Reetum, Außerhalb der Mauer |
+| R-40 | Leuchtfeuermast am Yachthafen | C | Reetum, Kaiviertel |
+| R-41 | Güterschuppen | B | Reetum, Außerhalb der Mauer |
+| R-42 | Lokschuppen | B | Reetum, Außerhalb der Mauer |
+| R-43 | Amtsgericht | B | Reetum, Marktviertel |
+| R-44 | Kreissparkasse Lundharde | A | Reetum, Marktviertel |
+| R-45 | Wohnungsbaugesellschaft Lundharde | C | Reetum, Marktviertel |
+| R-46 | Haus St. Jürgen | C | Reetum, Außerhalb der Mauer |
+| R-47 | Seniorenzentrum Am Wall | C | Reetum, Mühlenviertel |
+| R-48 | Bestattungsinstitut Friedhof | C | Reetum, Mühlenviertel |
+| R-49 | Tierarztpraxis Conda | C | Reetum, Mühlenviertel |
+| R-50 | Lundharder Bote, Redaktion | C | Reetum, Marktviertel |
+| R-51 | Polizeidirektion Reetum | B | Reetum, Mühlenviertel |
+| R-52 | Handwerkskammer Lundharde | B | Reetum, Kaiviertel |
+| R-53 | Welle Lundharde, Studio | B | Reetum, Marktviertel |
+| R-54 | Lundharde TV, Studio | B | Reetum, Speicherviertel |
+| R-55 | Turnerschaft Reetum, Halle | C | Reetum, Außerhalb der Mauer |
+| R-56 | Segelclub Reetum, Bootsschuppen | C | Reetum, Kaiviertel |
+| R-57 | Ruderverein Reetum, Bootshaus | C | Reetum, Kaiviertel |
+| R-58 | Galerie Speicherlicht | B | Reetum, Speicherviertel |
+| R-59 | Galerie am Kai | B | Reetum, Kaiviertel |
+| R-60 | Busdepot Reetum/Norderhavn | C | Reetum, Außerhalb der Mauer |
+| N-01 | Dom St. Petri | G | Nesborg, Domhalbinsel |
+| N-02 | Domplatz | A | Nesborg, Domhalbinsel |
+| N-03 | Kreuzgang mit Kräutergarten | B | Nesborg, Domhalbinsel |
+| N-04 | Domhof | B | Nesborg, Domhalbinsel |
+| N-05 | Lundburggasse | E | Nesborg, Domhalbinsel |
+| N-06 | Rathaus Nesborg | A | Nesborg, Marktviertel |
+| N-07 | Markt | A | Nesborg, Marktviertel |
+| N-08 | St. Marien | A | Nesborg, Marktviertel |
+| N-09 | Bahnhof Nesborg | A | Nesborg, Marktviertel |
+| N-10 | Giebelhäuser im Barockraster | E | Nesborg, Marktviertel |
+| N-11 | Am Sande | A | Nesborg, Sandviertel |
+| N-12 | St. Laurentius | A | Nesborg, Sandviertel |
+| N-13 | Feuerwache Nesborg | G | Nesborg, Sandviertel |
+| N-14 | Brand- und Feuerwehrmuseum | A | Nesborg, Sandviertel |
+| N-15 | St. Katharinen | A | Nesborg, Sülzviertel |
+| N-16 | Stintmarkt | E | Nesborg, Domhalbinsel |
+| N-17 | Barocke Backsteinzeilen | E | Nesborg, Domhalbinsel |
+| N-18 | Kurpark | A | Nesborg, Kurpark |
+| N-19 | Brunnenhaus | B | Nesborg, Kurpark |
+| N-20 | Thermalbad | B | Nesborg, Kurpark |
+| N-21 | Kurhaus | A | Nesborg, Kurpark |
+| N-22 | Der Kanal | A | Nesborg, Kanal und Brücken |
+| N-23 | Lundburgbrücke | B | Nesborg, Kanal und Brücken |
+| N-24 | Herrenbrücke | B | Nesborg, Kanal und Brücken |
+| N-25 | Altes E-Werk am Kanal | B | Nesborg, Kanal und Brücken |
+| N-26 | Gradierbau | A | Nesborg, Kurpark |
+| N-27 | Yachthafen Nesborg | B | Nesborg, Kurpark |
+| N-28 | Nesborg-Arena | A | Nesborg, Außerhalb der Stadt |
+| N-29 | Fußballplatz | C | Nesborg, Außerhalb der Stadt |
+| N-30 | Friedhof Nesborg | B | Nesborg, Außerhalb der Stadt |
+| N-31 | Hotels im Backsteinlook | E | Nesborg, Marktviertel |
+| N-32 | Sandschule | C | Nesborg, Sandviertel |
+| N-33 | Domschule | C | Nesborg, Domhalbinsel |
+| N-34 | MVZ Nesborg | C | Nesborg, Marktviertel |
+| N-35 | Seniorenresidenz Domblick | C | Nesborg, Marktviertel |
+| N-36 | Haus am Kurpark | C | Nesborg, Marktviertel |
+| N-37 | Gemeinschaftsschule Nesborg | B | Nesborg, Sülzviertel |
+| N-38 | Berufsbildende Schule Lundharde | B | Nesborg, Sülzviertel |
+| N-39 | Polizeiwache Nesborg | C | Nesborg, Außerhalb der Stadt |
+| N-40 | Freikirche Nesborg | B | Nesborg, Sülzviertel |
+| N-41 | Ruderclub Nesborg, Bootshaus am Kanal | C | Nesborg, Kanal und Brücken |
+| N-42 | Anglerverein Nordau, Bootsschuppen | C | Nesborg, Außerhalb der Stadt |
+| N-43 | Gemeindesaal Sülzviertel | C | Nesborg, Sülzviertel |
+| N-44 | Busdepot Nesborg | C | Nesborg, Außerhalb der Stadt |
+| K-01 | Leuchtturm Bakenplate | A | Bakenoog |
+| K-02 | Leuchtturm Sandhörn | A | Sandhörn |
+| K-03 | Inselhafen Bakendorp | B | Bakenoog |
+| K-04 | Kirche Sandhörn | B | Sandhörn |
+| K-05 | Bahnhof Sandhörn | B | Sandhörn |
+| K-06 | Yachthafen Sandhörn | C | Sandhörn |
+| K-07 | Schifferkirche Langby | A | Langby |
+| K-08 | Häuser der Langen Straße | E | Langby |
+| K-09 | Gerätehaus Holtum | C | Holtum |
+| K-10 | Reetgedeckte Waldhäuser | E | Holtum |
+| K-11 | Die vierzehn Hallenhäuser | E | Osterlund |
+| K-12 | Dorflinde Osterlund | C | Osterlund |
+| K-13 | Mennonitenhaus | A | Frederikskoog |
+| K-14 | Alte Waage | B | Frederikskoog |
+| K-15 | Kirche Frederikskoog | B | Frederikskoog |
+| K-16 | Bahnhof Frederikskoog | B | Frederikskoog |
+| K-17 | Feuerwache Frederikskoog | B | Frederikskoog |
+| K-18 | Grachtenhäuser Frederikskoog | E | Frederikskoog |
+| K-19 | Fähranleger Skandinavien | A | Norderhavn |
+| K-20 | Kreuzfahrtkai | B | Norderhavn |
+| K-21 | Werft Norderhavn | B | Norderhavn |
+| K-22 | Silos und Schüttgutliegeplatz | C | Norderhavn |
+| K-23 | Sundbrücke | B | Norderhavn |
+| K-24 | Feuerwache Sandhörn | B | Sandhörn |
+| K-25 | Hummerbuden Bakendorp | B | Bakenoog |
+| K-26 | DGzRS-Station Bakendorp | B | Bakenoog |
+| K-27 | Kirche Bakendorp | A | Bakenoog |
+| K-28 | Grundschule Bakendorp | C | Bakenoog |
+| K-29 | Feuerwehrhaus Bakendorp | B | Bakenoog |
+| K-30 | Der Bunker | B | Norderhavn |
+| K-31 | Grüne Fassaden des Hafenviertels | E | Sandhörn |
+| K-32 | Seniorenheim Koogblick | C | Frederikskoog |
+| K-33 | Rathaus Frederikskoog | B | Frederikskoog |
+| K-34 | Grundschule Frederikskoog | C | Frederikskoog |
+| K-35 | Gemeinschaftsschule Frederikskoog | B | Frederikskoog |
+| K-36 | Schifferschule Langby | C | Langby |
+| K-37 | Gerätehaus Langby | B | Langby |
+| K-38 | Sundschule Sandhörn | C | Sandhörn |
+| K-39 | Campingplatz an der Küste | G | Außerhalb der Orte |
+| K-40 | Campingplatz am See | G | Außerhalb der Orte |
+| K-41 | Norderhavn | G | Norderhavn |
+| K-42 | Yachthafen Frederikskoog | C | Außerhalb der Orte |
+| K-43 | Kleiner Hafen | G | Außerhalb der Orte |
+| K-44 | Haus Seifert-Thoms | C | Sandhörn |
+| K-45 | Haus Rickmers | C | Langby |
+| K-46 | Wohnung Lindqvist | C | Frederikskoog |

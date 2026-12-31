@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["R-52"]
-liegt_in: "[[Reetum]]"
+liegt_in: "[[Kaiviertel]]"
 nummer: R-52
 stufe: "B"
 zeit: "Speicher 17. Jahrhundert"
@@ -23,7 +23,7 @@ Baujahr: Speicher 17. Jahrhundert · Stil: Backsteinspeicher, glasierte Formstei
 - Vertritt rund 1.100 Handwerksbetriebe im gesamten Kreis
 
 ## Verbunden mit
-- [[Reetum]] · [[Handwerkskammer Lundharde]] · [[Wenke Rickers]] · [[Böttcherstraße]] · [[Kaiviertel]]
+- [[Kaiviertel]] · [[Handwerkskammer Lundharde]] · [[Wenke Rickers]] · [[Böttcherstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-52 · Handwerkskammer Lundharde · B]]

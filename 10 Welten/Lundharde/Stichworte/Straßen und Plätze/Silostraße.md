@@ -17,7 +17,7 @@ Silostraße — nördlich des Südbeckens
 ## Stichworte
 
 ## Verbunden mit
-- [[Norderhavn]] · [[Silos und Schüttgutliegeplatz (Norderhavn)]]
+- [[Norderhavn]]
 
 ## Fundstellen
 - [[Hafenbuch_Norderhavn#Die Straßen]]

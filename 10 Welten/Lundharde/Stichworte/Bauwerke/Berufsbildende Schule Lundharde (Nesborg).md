@@ -3,7 +3,7 @@ typ: bauwerk
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: ["N-38", "Berufsbildende Schule Lundharde"]
-liegt_in: "[[Nesborg]]"
+liegt_in: "[[Sülzviertel]]"
 nummer: N-38
 stufe: "B"
 zeit: "frühes 20. Jahrhundert, ehemalige Werft-Werkstätten"
@@ -23,7 +23,7 @@ Baujahr: frühes 20. Jahrhundert, ehemalige Werft-Werkstätten · Stil: Backstei
 - Die einzige Berufsschule des Kreises, dient allen Auszubildenden unabhängig vom Wohnort
 
 ## Verbunden mit
-- [[Nesborg]] · [[Sülzviertel]] · [[Malerstraße]]
+- [[Sülzviertel]] · [[Malerstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-38 · Berufsbildende Schule Lundharde · B]]

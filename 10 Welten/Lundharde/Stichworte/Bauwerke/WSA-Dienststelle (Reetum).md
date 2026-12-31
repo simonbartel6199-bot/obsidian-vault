@@ -21,7 +21,7 @@ Baujahr: 20. Jahrhundert · Stil: Zweckbau · Standort: am Kai des Wissenschafts
 
 ## Stichworte
 - Betriebsgebäude des Wasserstraßen- und Schifffahrtsamts
-- Der Bau: Zweigeschossig, sachlich, Klinker und Sichtbeton, flach gedeckt
+- Der Bau: Zweigeschossig, sachlich, Klinker, flach gedeckt
 - Die Heimdall: Fassmer BL-44, Tonnenleger und Mehrzweckschiff
 
 ## Verbunden mit

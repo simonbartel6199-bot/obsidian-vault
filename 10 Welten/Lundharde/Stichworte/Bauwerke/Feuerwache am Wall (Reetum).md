@@ -5,7 +5,7 @@ welt: "[[Lundharde]]"
 aliases: ["R-20", "Feuerwache am Wall"]
 liegt_in: "[[Mühlenviertel]]"
 nummer: R-20
-stufe: "A"
+stufe: "G"
 zeit: "Zeughaus 17. Jahrhundert, Umbau zur Wache 1897"
 stil: "barocker Zweckbau"
 adresse: "Am Wall 3"
@@ -20,7 +20,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 Baujahr: Zeughaus 17. Jahrhundert, Umbau zur Wache 1897 · Stil: barocker Zweckbau · Standort: am Wall, Mühlenviertel · Adresse: Am Wall 3
 
 ## Stichworte
-- Das ehemalige Zeughaus, langgestreckter Backsteinbau
+- Eigenes Dienstgebäudebuch: [[Wachbuch_Feuerwache_Reetum|Wachbuch Feuerwache Reetum]], Raum für Raum · Grundriss: [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Reetum_Grundrisse.svg|Feuerwache Reetum Grundrisse]]
 - Die Fassaden: Siebzehn Achsen zur Wallseite, Segmentbogenfenster in Werksteingewänden, umlaufendes Gurtgesims zwischen den Geschossen
 - Das Dach: Flaches Walmdach, Pfannendeckung, drei Schleppgauben zur Wallseite
 - Die Fahrzeughalle: Im ehemaligen Waffensaal: fünf Tore zum Hof, zwei Reihen gusseiserner Stützen in der Mitte, darüber sichtbare Unterzüge
@@ -30,7 +30,7 @@ Baujahr: Zeughaus 17. Jahrhundert, Umbau zur Wache 1897 · Stil: barocker Zweckb
 - [[Mühlenviertel]] · [[Am Wall]]
 
 ## Fundstellen
-- [[Gebaeudefuehrer_der_Lundharde#R-20 · Feuerwache am Wall · A]]
+- [[Gebaeudefuehrer_der_Lundharde#R-20 · Feuerwache am Wall · G]]
 - [[Feuerwehrbuch_Reetum#Feuerwache am Wall]]
 - [[Stadtbuch_Reetum#Was dort steht]]
 - [[Stadtbuch_Reetum#Die Wehr]]
