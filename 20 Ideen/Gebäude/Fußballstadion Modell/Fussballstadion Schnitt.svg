@@ -4,6 +4,28 @@
 <polyline points="-93.90,10.00 -93.90,-1.50 -43.90,-1.50 -43.90,0.00 43.90,0.00 43.90,-1.50 111.80,-1.50 111.80,10.00" fill="#cdbd9f" stroke="#7d6d50" stroke-width="0.15" />
 <polyline points="-34.00,0.00 34.00,0.00" fill="none" stroke="#3f8a2c" stroke-width="0.7" />
 <polyline points="-44.29,-1.50 -44.29,-37.71 -71.73,-40.97 -71.73,-1.50 -44.29,-1.50" fill="#4f8fa3" stroke="#17475a" stroke-width="0.2" fill-opacity=".22" stroke-dasharray="1 .7"/>
+<polyline points="41.10,-29.30 42.36,-29.41 43.62,-29.80 44.88,-30.41 46.13,-31.12 47.39,-31.81 48.65,-32.37 49.91,-32.71 51.17,-32.77 52.42,-32.53 53.68,-32.03 54.94,-31.34 56.20,-30.55 57.46,-29.78 58.72,-29.13 59.98,-28.69 61.23,-28.50 62.49,-28.58 63.75,-28.91 65.01,-29.40 66.27,-29.98 67.53,-30.55 68.78,-31.00 70.04,-31.27 71.30,-31.30" fill="none" stroke="#e0402c" stroke-width="0.18" stroke-dasharray=".8 .5"/>
+<polyline points="41.10,-33.10 46.13,-28.05 51.17,-27.40 56.20,-26.75 61.23,-26.10 66.27,-25.70 71.30,-25.50" fill="none" stroke="#777" stroke-width="0.25" />
+<polyline points="43.62,-32.71 46.13,-28.05 46.13,-31.12" fill="none" stroke="#777" stroke-width="0.12" />
+<polyline points="48.65,-29.58 51.17,-27.40 51.17,-28.90" fill="none" stroke="#777" stroke-width="0.12" />
+<polyline points="53.68,-29.35 56.20,-26.75 56.20,-30.55" fill="none" stroke="#777" stroke-width="0.12" />
+<polyline points="58.72,-31.69 61.23,-26.10 61.23,-32.03" fill="none" stroke="#777" stroke-width="0.12" />
+<polyline points="63.75,-31.34 66.27,-25.70 66.27,-29.98" fill="none" stroke="#777" stroke-width="0.12" />
+<polyline points="68.78,-28.68 71.30,-25.50 71.30,-28.10" fill="none" stroke="#777" stroke-width="0.12" />
+<polyline points="70.70,-24.50 70.70,-25.52" fill="none" stroke="#555" stroke-width="0.4" />
+<polyline points="70.70,-24.50 64.50,-25.77" fill="none" stroke="#555" stroke-width="0.4" />
+<polyline points="41.10,-33.50 42.36,-33.25 43.62,-32.71 44.88,-31.97 46.13,-31.12 47.39,-30.28 48.65,-29.58 49.91,-29.10 51.17,-28.90 52.42,-29.00 53.68,-29.35 54.94,-29.90 56.20,-30.55 57.46,-31.18 58.72,-31.69 59.98,-31.99 61.23,-32.03 62.49,-31.81 63.75,-31.34 65.01,-30.71 66.27,-29.98 67.53,-29.28 68.78,-28.68 70.04,-28.27 71.30,-28.10" fill="none" stroke="#e0402c" stroke-width="0.45" />
+<polyline points="-41.10,-36.40 -42.63,-36.15 -44.17,-35.61 -45.70,-34.87 -47.23,-34.02 -48.77,-33.18 -50.30,-32.48 -51.83,-32.00 -53.37,-31.80 -54.90,-31.90 -56.43,-32.25 -57.97,-32.80 -59.50,-33.45 -61.03,-34.08 -62.57,-34.59 -64.10,-34.89 -65.63,-34.93 -67.17,-34.71 -68.70,-34.24 -70.23,-33.61 -71.77,-32.88 -73.30,-32.18 -74.83,-31.58 -76.37,-31.17 -77.90,-31.00" fill="none" stroke="#e0402c" stroke-width="0.18" stroke-dasharray=".8 .5"/>
+<polyline points="-41.10,-31.80 -47.23,-30.95 -53.37,-30.30 -59.50,-29.65 -65.63,-29.00 -71.77,-28.60 -77.90,-28.40" fill="none" stroke="#777" stroke-width="0.25" />
+<polyline points="-44.17,-32.70 -47.23,-30.95 -47.23,-34.02" fill="none" stroke="#777" stroke-width="0.12" />
+<polyline points="-50.30,-35.27 -53.37,-30.30 -53.37,-35.67" fill="none" stroke="#777" stroke-width="0.12" />
+<polyline points="-56.43,-34.93 -59.50,-29.65 -59.50,-33.45" fill="none" stroke="#777" stroke-width="0.12" />
+<polyline points="-62.57,-32.03 -65.63,-29.00 -65.63,-31.40" fill="none" stroke="#777" stroke-width="0.12" />
+<polyline points="-68.70,-31.81 -71.77,-28.60 -71.77,-32.88" fill="none" stroke="#777" stroke-width="0.12" />
+<polyline points="-74.83,-33.90 -77.90,-28.40 -77.90,-34.20" fill="none" stroke="#777" stroke-width="0.12" />
+<polyline points="-77.30,-27.79 -77.30,-28.42" fill="none" stroke="#555" stroke-width="0.4" />
+<polyline points="-77.30,-27.79 -71.10,-28.62" fill="none" stroke="#555" stroke-width="0.4" />
+<polyline points="-41.10,-32.20 -42.63,-32.31 -44.17,-32.70 -45.70,-33.31 -47.23,-34.02 -48.77,-34.71 -50.30,-35.27 -51.83,-35.61 -53.37,-35.67 -54.90,-35.43 -56.43,-34.93 -57.97,-34.24 -59.50,-33.45 -61.03,-32.68 -62.57,-32.03 -64.10,-31.59 -65.63,-31.40 -67.17,-31.48 -68.70,-31.81 -70.23,-32.30 -71.77,-32.88 -73.30,-33.45 -74.83,-33.90 -76.37,-34.17 -77.90,-34.20" fill="none" stroke="#e0402c" stroke-width="0.45" />
 <polyline points="-71.73,-7.95 -44.29,-7.95" fill="none" stroke="#17475a" stroke-width="0.1" stroke-dasharray="1 .7"/>
 <polyline points="-71.73,-12.88 -44.29,-12.88" fill="none" stroke="#17475a" stroke-width="0.1" stroke-dasharray="1 .7"/>
 <polyline points="-71.73,-17.81 -44.29,-17.81" fill="none" stroke="#17475a" stroke-width="0.1" stroke-dasharray="1 .7"/>
@@ -135,7 +157,9 @@
 <polyline points="99.80,-20.90 111.80,-20.90" fill="none" stroke="#6b5a3a" stroke-width="0.12" />
 <polyline points="99.30,-3.20 71.30,-29.20" fill="none" stroke="#b3261e" stroke-width="0.14" stroke-dasharray=".8 .6"/>
 <circle cx="99.3" cy="-3.2" r=".35" fill="#b3261e"/>
-<text x="70.3" y="-30.0" font-size="1.7" text-anchor="end" fill="#b3261e">Darunter bleibt alles von der Straße aus unsichtbar, auch ein Dach</text>
+<text x="74.3" y="-32.6" font-size="1.6" text-anchor="start" fill="#b3261e">Blick von der Straße: Nur die</text>
+<text x="74.3" y="-30.6" font-size="1.6" text-anchor="start" fill="#b3261e">Wellenberge ragen darüber</text>
+<text x="0.0" y="-33.0" font-size="1.7" text-anchor="middle" fill="#e0402c">Dach: durchgezogen am Binder, gestrichelt am nächsten</text>
 <text x="0.0" y="-1.2" font-size="2" text-anchor="middle" fill="#222">Spielfeld, 1,5 m unter der Straße</text>
 <text x="74.6" y="-4.0" font-size="1.6" text-anchor="middle" fill="#222">Halle</text>
 <text x="88.8" y="-3.0" font-size="2" text-anchor="middle" fill="#222">Straße</text>
