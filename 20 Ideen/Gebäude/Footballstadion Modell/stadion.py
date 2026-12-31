@@ -27,7 +27,9 @@ REIHE, SITZ = 0.84, 0.50            # Tiefe einer Reihe (drei Auftritte zu 28 cm
 ERSTE = 0.90                        # Höhe der ersten Reihe über dem Rasen
 STUFE_MAX = 0.685                   # drei Stufen zu 22,8 cm; so steil erlaubt es das US-Baurecht, wenn die Sicht es braucht
 AUGE, C_ZIEL, C_MIN = 1.20, 0.10, 0.08   # Augenhöhe im Sitzen; so weit sieht man über den Vordermann hinweg (Ziel, Untergrenze)
-BAND = (20, 46, 72, 99)             # Zugänge hinter Reihe 20, 46 und 72; die letzte Zahl ist die höchste mögliche Reihe
+BAND = (20, 46, 72, 88)             # Zugänge hinter Reihe 20, 46 und 72; die letzte Zahl ist die oberste Reihe. Sie bestimmt, wie stark der Rand schwingt;
+                                    # dahinter liegt an den Längsseiten bis zum Kreis eine ebene Terrasse
+WEICH = 1.6                         # so sanft geht der steigende Rand in den ebenen über
 GANG = 1.20                         # Breite der Treppen
 MUND = (2.40, 4)                    # Zugang: Breite, Reihen tief; liegt neben der Treppe
 ROLLI = (0.95, 0.50)                # Rollstuhlplatz und Platz der Begleitung daneben
@@ -215,7 +217,9 @@ def zugang(a, von):
     i = von + MUND[1]; oben = H[i] + BRUESTUNG; unten = H[i] - .45; a_, b_ = P(f0, d1), P(f1, d1); viereck("bruestung", (a_[0], unten, a_[1]), (b_[0], unten, b_[1]), (b_[0], oben, b_[1]), (a_[0], oben, a_[1]))
 
 
-def oben(f): return lauf(tief(f)) + 1.6          # Oberkante der Brüstung am Außenrand
+def oben(f):
+    """Oberkante der Brüstung am Außenrand: folgt den Reihen und läuft weich in die Höhe der Terrasse aus."""
+    d = tief(f) - (BAND[-1] - 1) * REIHE; a = H[-1] + d / REIHE * STUFE_MAX if d > 0 else lauf(tief(f)); return H[-1] - WEICH * math.log(math.exp(min(60, (H[-1] - a) / WEICH)) + 1) + 1.3 + WEICH * math.log(2)
 
 
 def schuessel():
@@ -232,6 +236,11 @@ def schuessel():
     # Unterseite der Ränge
     hu = lambda d: lauf(d) - .65
     for i in range(BAND[0] + MUND[1], BAND[-1], 5): u, o = ((lambda f, j=j: (min(j * REIHE, tief(f)), hu(min(j * REIHE, tief(f))))) for j in (i, i + 5)); streifen("wand", w, u, o)
+    # Terrasse hinter der obersten Reihe
+    e = BAND[-1] * REIHE
+    for a, b in ((0, PI), (PI, 2 * PI)):
+        for p, q in bereiche(a, b, e + .05, 200):
+            t = [p, *(f for f in w if p < f < q), q]; streifen("platz", t, (e, H[-1]), lambda f: (max(e, tief(f)), H[-1])); streifen("wand", t, (e, H[-1] - .65), lambda f: (max(e, tief(f)), H[-1] - .65))
     # Umläufe: Decke, Unterseite, Kante; dazu die Rückwand mit den Öffnungen der Zugänge
     for k, y in enumerate(EBENE):
         i = BAND[k] + MUND[1]; g = i * REIHE
@@ -251,7 +260,7 @@ def schuessel():
     for k in range(BINDER):
         s = ort[0] + 2 * PI * (k + .5) / BINDER; j = max(i for i, l in enumerate(ort) if l <= s); j = min(j, len(w) - 2); f = w[j] + (w[j + 1] - w[j]) * (s - ort[j]) / (ort[j + 1] - ort[j]); t = tief(f)
         o = lambda d, y: (P(f, d)[0], y, P(f, d)[1])
-        e = [i * REIHE for i in range(BAND[0] + MUND[1], BAND[-1], 10) if i * REIHE < t - 2] + [t]
+        e = [i * REIHE for i in range(BAND[0] + MUND[1], BAND[-1], 10) if i * REIHE < t - 2] + ([BAND[-1] * REIHE] if t > BAND[-1] * REIHE + 2 else []) + [t]
         for c, d in zip(e, e[1:]): stab("rahmen", o(c, hu(c) - .7), o(d, hu(d) - .7), .7, 1.4)
         for i in STUETZEN:
             if i * REIHE < t - 5: stab("rahmen", o(i * REIHE, GELAENDE), o(i * REIHE, hu(i * REIHE) - 1.2), .9, .9)
@@ -299,7 +308,7 @@ REIHEN = lambda f: max(s[4] for q in SITZE for s in q if abs(math.remainder(s[3]
 def daten():
     m = MUENDER[8]; f = (m[0] + m[1]) / 2; z = lambda f, d, y: [round(P(f, d)[0], 2), round(y, 2), round(P(f, d)[1], 2)]; q = PI / 2 + .012
     return dict(sitze=[pack(s) for s in SITZE], rolli=pack(ROLLIS), feld=[FX, FZ], innen=rand(-.05), kreis=KREIS, grube=rand(BAND[0] * REIHE + .1), gelaende=round(GELAENDE, 3), hoehen=[round(h, 3) for h in H], tiefe=tief(PI / 2), reihe=REIHE, b=[A, B], band=BAND, bank=BANK,
-        ort=dict(vorn=platz_bei(q, 0), endzone=platz_bei(.05, 0), ecke=platz_bei((F1 + F2) / 2, 45), mitte=platz_bei(q, 36), oben=platz_bei(q, None), endeoben=platz_bei(.05, None), zugang=z(f, (BAND[0] + MUND[1]) * REIHE + 2.5, EBENE[0] + 1.7), zugangziel=z(f, 0, EBENE[0] - 1.5), rolli=[ROLLIS[(n := min(range(len(ROLLIS)), key=lambda k: (ROLLIS[k][1] > EBENE[0] + .1, abs(ROLLIS[k][3] - PI / 2 - .02))))][0], ROLLIS[n][1] + 1.2, ROLLIS[n][2]]))
+        ort=dict(vorn=platz_bei(q, 0), endzone=platz_bei(.05, 0), ecke=platz_bei((F1 + F2) / 2, 45), mitte=platz_bei(q, 36), oben=platz_bei(q, None), terrasse=z(q, tief(q) - 2.5, H[-1] + 1.7), endeoben=platz_bei(.05, None), zugang=z(f, (BAND[0] + MUND[1]) * REIHE + 2.5, EBENE[0] + 1.7), zugangziel=z(f, 0, EBENE[0] - 1.5), rolli=[ROLLIS[(n := min(range(len(ROLLIS)), key=lambda k: (ROLLIS[k][1] > EBENE[0] + .1, abs(ROLLIS[k][3] - PI / 2 - .02))))][0], ROLLIS[n][1] + 1.2, ROLLIS[n][2]]))
 
 
 def zahlen():
@@ -313,14 +322,14 @@ def sicht():
     c = []
     for n in range(720):
         f = 2 * PI * n / 720; d0 = feldabstand(*P(f, 0)) + .47
-        for i in range(1, int(tief(f) / REIHE)): e, d = H[i] + AUGE, d0 + i * REIHE; c.append((e - e / d * REIHE - H[i - 1] - AUGE, i, f))
+        for i in range(1, min(BAND[-1], int(tief(f) / REIHE))): e, d = H[i] + AUGE, d0 + i * REIHE; c.append((e - e / d * REIHE - H[i - 1] - AUGE, i, f))
     return c
 
 
 def pruefen():
     z = zahlen(); c = sicht(); w = [x[0] for x in c]; ok = lambda b, t: print("ok    " if b else "FEHLER", t) or b; r = []
     je = max(sum(1 for s in q if s[4] == i) for q in SITZE for i in {s[4] for s in q})
-    r.append(ok(69500 <= z["summe"] <= 70500, f"Plätze {z['summe']}: Bänder {z['band']}, Rollstuhl {z['rolli']}"))
+    r.append(ok(67000 <= z["summe"] <= 70500, f"Plätze {z['summe']}: Bänder {z['band']}, Rollstuhl {z['rolli']}"))
     r.append(ok(z["engste"] >= MINDEST, f"engste Stelle {z['engste']:.2f} m, nötig {MINDEST:.2f} m; Mittel {z['mittel']:.2f} m; Mittellinie {z['seite']} m, Endzone {z['ende']} m"))
     r.append(ok(ABSTAND[1] - BANK >= 2.5, f"hinter der Bank {ABSTAND[1] - BANK:.2f} m bis zur Wand"))
     r.append(ok(min(w) >= C_MIN - .001, f"C-Wert {min(w) * 1000:.0f} bis {max(w) * 1000:.0f} mm, Median {sorted(w)[len(w) // 2] * 1000:.0f} mm, ab 90 mm {sum(x >= .0899 for x in w) / len(w):.0%}"))
@@ -331,7 +340,7 @@ def pruefen():
     for x, y, zz, *_ in alle[::7]: eng = min([eng] + [math.dist((x, y, zz), q) for i in (-1, 0, 1) for j in (-1, 0, 1) for q in orte.get((round(x) + i, round(zz) + j), []) if q != (x, y, zz)])
     r.append(ok(eng > .49, f"kleinster Sitzabstand {eng:.3f} m"))
     m = [math.hypot(x, y + AUGE, zz) for x, y, zz, *_ in alle]; print(f"       weitester Platz zur Feldmitte {max(m):.0f} m, im Mittel {sum(m) / len(m):.0f} m; zum Feldrand im Mittel {sum(feldabstand(s[0], s[2]) for s in alle) / len(alle):.0f} m"); print("      ", {k: v if not isinstance(v, float) else round(v, 2) for k, v in z.items()})
-    r.append(ok(all(math.hypot(x, zz) < KREIS for x, y, zz, *_ in alle), "alle Plätze innerhalb des Kreises")); r.append(ok(int(tief(PI / 2) / REIHE) < BAND[-1], f"Tribüne {tief(PI / 2) / REIHE:.1f} Reihen tief an der Längsseite, {min(tief(k / 500) for k in range(785)) / REIHE:.1f} an der schmalsten Stelle, {tief(0) / REIHE:.1f} hinter der Endzone"))
+    r.append(ok(all(math.hypot(x, zz) < KREIS for x, y, zz, *_ in alle), "alle Plätze innerhalb des Kreises")); r.append(ok(z["rand"][1] - H[REIHEN(0) - 1] > 1.1 and min(oben(k / 500) - lauf(tief(k / 500)) for k in range(785)) >= 1.1, f"Rand schwingt um {z['rand'][0] - z['rand'][1]:.1f} m, Brüstung überall mindestens 1,1 m; Terrasse bis {tief(PI / 2) - BAND[-1] * REIHE:.1f} m tief; {min(tief(k / 500) for k in range(785)) / REIHE:.1f} an der schmalsten Stelle, {tief(0) / REIHE:.1f} hinter der Endzone"))
     kopf = H[BAND[0] + MUND[1]] - .45 - EBENE[0], H[BAND[1] + MUND[1]] - .45 - EBENE[1]; r.append(ok(min(kopf) >= 2.1, f"Durchgangshöhe der Zugänge {kopf[0]:.2f} und {kopf[1]:.2f} m"))
     return all(r)
 
@@ -348,10 +357,10 @@ def svg_schnitt():
         for s in (-1, 1):
             p = [(s * start, 0)]
             for i in range(N): p += [(s * (start + i * REIHE), H[i]), (s * (start + (i + 1) * REIHE), H[i])]
-            e = start + t; p += [(s * e, oben(f)), (s * (e + .4), oben(f)), (s * (e + .4), oben(f) - 3)] + [(s * (start + i * REIHE), H[i] - .9) for i in range(N - 1, 0, -6)] + [(s * start, 0)]; L(p, "#8d9298", "#333")
+            e = start + t; p += [(s * e, H[N - 1]), (s * e, oben(f)), (s * (e + .4), oben(f)), (s * (e + .4), oben(f) - 3)] + [(s * (start + i * REIHE), H[i] - .9) for i in range(N - 1, 0, -6)] + [(s * start, 0)]; L(p, "#8d9298", "#333")
             o.extend(f'<circle cx="{s * (start + i * REIHE + .5):.2f}" cy="{v - H[i] - 1.1:.2f}" r=".24" fill="#2f5d50"/>' for i in range(N))
             for i in STUETZEN:
-                if i * REIHE < t - 5: L([(s * (start + i * REIHE), GELAENDE), (s * (start + i * REIHE), H[i] - 1)], c="#777", w=.6)
+                if i * REIHE < t - 5: L([(s * (start + i * REIHE), GELAENDE), (s * (start + i * REIHE), lauf(i * REIHE) - 1)], c="#777", w=.6)
             L([(s * (e + 2), GELAENDE), (s * (e + .3), oben(f) - 2)], c="#777", w=.9)
             for q, y in enumerate(EBENE):
                 g = (BAND[q] + MUND[1]) * REIHE
@@ -365,6 +374,7 @@ def svg_grundriss():
     X = KREIS + 12; o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-X:.1f} {-X:.1f} {2 * X:.1f} {2 * X:.1f}" font-family="Helvetica,Arial,sans-serif"><title>Grundriss, 1 Einheit = 1 m</title><rect x="{-X:.1f}" y="{-X:.1f}" width="{2 * X:.1f}" height="{2 * X:.1f}" fill="#e4e0d4"/><circle r="{KREIS + 2.6}" fill="#c9c5ba" stroke="#777" stroke-width=".3"/>']
     R = lambda d, f, c="none", w=.3: o.append('<polygon points="%s" fill="%s" stroke="%s" stroke-width="%s"/>' % (" ".join("%.2f,%.2f" % P(k * PI / 180, min(d, tief(k * PI / 180))) for k in range(360)), f, c, w))
     T = lambda x, z, t, g=3.4, c="#fff": o.append(f'<text x="{x}" y="{z:.1f}" font-size="{g}" text-anchor="middle" fill="{c}">{t}</text>')
+    R(999, "#d8d2c4", "#777", .3)
     for k, c in zip((3, 2, 1, 0), ("#1f463c", "#2f5d50", "#457566", "#5d8f80")): R(BAND[k] * REIHE, c, "#f1ede0", .4)
     R(0, "#cfc8b4", "#333", .4)
     for band in range(4):

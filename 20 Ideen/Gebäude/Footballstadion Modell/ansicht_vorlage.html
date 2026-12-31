@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Footballstadion in 3D</title>
-<meta name="claude:search" content="3D-Modell eines American-Football-Stadions zum Drehen und Begehen: eine kreisrunde, steile Betonschüssel ohne Dach mit geschwungenem Rand und rund 70.000 grünen Sitzen bis dicht ans Spielfeld. Per Tippen setzt man sich auf einen beliebigen Platz. Dazu Publikum, Schnitt und Blickpunkte vom Feld bis zur obersten Reihe.">
+<meta name="claude:search" content="3D-Modell eines American-Football-Stadions zum Drehen und Begehen: eine kreisrunde, steile Betonschüssel ohne Dach mit sanft geschwungenem Rand und rund 68.000 grünen Sitzen bis dicht ans Spielfeld. Per Tippen setzt man sich auf einen beliebigen Platz. Dazu Publikum, Schnitt und Blickpunkte vom Feld bis zur obersten Reihe.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
 *{box-sizing:border-box}html,body{height:100%}
@@ -41,7 +41,7 @@ const sitz=(p,z,text)=>({p,z,text}),frei=(p,z,text)=>({p,z,text,frei:1});
 const BL={
  'Aus der Luft':frei([165,150,185],[0,10,0],`Außen ein genauer Kreis, innen Ränge bis dicht ans Feld: ${zahl(Z.summe)} Plätze ohne Dach. Tippe auf einen Platz, um dich dorthin zu setzen.`),
  'Von oben':frei([0,1300,3],[0,0,0],`Von oben ganz rund, ${zahl(Z.durchmesser)}\u00a0m im Durchmesser. Die inneren Reihen folgen dem Feld, außen schneidet der Kreis sie ab.`),
- 'Von außen':frei([250,G+40,150],[0,G+18,0],`Der Rand schwingt: über den Längsseiten ${zahl(Z.rand[0]-G)}\u00a0m hoch, hinter den Endzonen ${zahl(Z.rand[1]-G)}\u00a0m.`),
+ 'Von außen':frei([250,G+40,150],[0,G+18,0],`Der Rand schwingt sanft: über den Längsseiten ${zahl(Z.rand[0]-G)}\u00a0m hoch, hinter den Endzonen ${zahl(Z.rand[1]-G)}\u00a0m.`),
  'Vor den Rängen':sitz([120,G+1.7,170],[35,G+26,60],'Außen sind die Betonrahmen noch offen. Eine Fassade gibt es bisher nicht.'),
  'Durch den Zugang':sitz(O.zugang,O.zugangziel,'So kommst du herein: ebenerdig vom unteren Umlauf, und das ganze Feld liegt vor dir.'),
  'Anstoßpunkt':sitz([0,1.8,0],[-24,17,-40],'In der Feldmitte. An den Längsseiten steigen die Ränge am höchsten.'),
@@ -53,6 +53,7 @@ const BL={
  'Oben in der Ecke':sitz(O.ecke,[0,0,0],'Reihe 46 in der Ecke, mit Blick über das ganze Feld.'),
  'Oben hinter der Endzone':sitz(O.endeoben,[0,0,0],`Oberste Reihe hinter der Endzone, die ${Z.reihen[1]}.`),
  'Oberste Reihe':sitz(O.oben,[-6,0,-4],`Ganz oben an der Längsseite, ${zahl(Z.hoehe[0])} m über dem Rasen.`),
+ 'Terrasse':sitz(O.terrasse,[0,45,0],'Die Terrasse hinter der obersten Reihe an der Längsseite. Sie füllt den Platz bis zum Kreis.'),
  'Schnitt':frei([215,80,40],[0,18,0],'Schnitt an der Mittellinie: Alle Reihen steigen in einem Zug an und werden nach oben immer steiler.')};
 let wahl='Aus der Luft',volk=false,modell,schnittBild;const bloecke=[],M=new THREE.Matrix4();
 // ---------- Sitze und Publikum: je Block eine nahe und eine ferne Fassung, beide teilen sich die Standorte
@@ -93,7 +94,7 @@ function rasen(){const W=2048,H=1024,mm=W/132,k=document.createElement('canvas')
 function gelaende(){flaeche(Array.from({length:48},(_,i)=>[1700*Math.cos(i*Math.PI/24),1700*Math.sin(i*Math.PI/24)]),G-.06,'#93a878',F.grube);flaeche(Array.from({length:96},(_,i)=>[(F.kreis+15)*Math.cos(i*Math.PI/48),(F.kreis+15)*Math.sin(i*Math.PI/48)]),G-.03,'#b9b4a6',F.grube)}
 function schnitt(){const g=new THREE.Group(),x=1.44,bild=(p,f)=>{const m=new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(p.map(([z,y])=>new THREE.Vector2(-z,y)))),new THREE.MeshBasicMaterial({color:lin(f),side:THREE.DoubleSide}));m.rotation.y=Math.PI/2;m.position.x=x;g.add(m);return m};
  const e=B+F.band[0]*F.reihe;bild([[-230,-70],[-230,G-.1],[-e,G-.1],[-B,-.05],[B,-.05],[e,G-.1],[230,G-.1],[230,-70]],'#8a765a').position.x=x-.02;
- for(const s of [-1,1]){const p=[[s*B,-.1]];const N=Math.floor(F.tiefe/F.reihe);HO.slice(0,N).forEach((h,i)=>p.push([s*(B+i*F.reihe),h],[s*(B+(i+1)*F.reihe),h]));for(let i=N-1;i>0;i-=3)p.push([s*(B+(i+1)*F.reihe),HO[i]-.55]);bild(p,'#5b5e60')}
+ for(const s of [-1,1]){const p=[[s*B,-.1]];const N=Math.min(HO.length,Math.floor(F.tiefe/F.reihe));HO.slice(0,N).forEach((h,i)=>p.push([s*(B+i*F.reihe),h],[s*(B+(i+1)*F.reihe),h]));p.push([s*(B+F.tiefe),HO[N-1]],[s*(B+F.tiefe),HO[N-1]-.55]);for(let i=N-1;i>0;i-=3)p.push([s*(B+(i+1)*F.reihe),HO[i]-.55]);bild(p,'#5b5e60')}
  g.visible=false;S.add(g);schnittBild=g}
 // ---------- Steuerung
 function groesse(){const w=el.clientWidth||innerWidth,h=el.clientHeight||innerHeight;R.setSize(w,h);C.aspect=w/h;C.updateProjectionMatrix();male()}
