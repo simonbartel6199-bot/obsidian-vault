@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `ecdd5055` Firbrook II: Befunde der Nachtprüfung eingearbeitet, Running Gag Halb drei
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- ID.5 (Volkswagen ID.5 Pro): antrieb Elektromotor an der Hinterachse, 210 kW (286 PS), Spitze 160 km/h. → Elektromotor an der Hinterachse, 210 kW (286 PS), Spitze 180 km/h.
+
 ## 2026-12-31 · `9c609dad` Umgang der sechs bestätigt, Jean-Claude Riordan (Entwurf), Haworthstraße 3 im Stadtplan
 
 **Personen** (1)

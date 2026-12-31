@@ -113,8 +113,8 @@ dokumentart: kanon
 
 #### ID.5 · Volkswagen ID.5 Pro · elektrisches SUV-Coupé, geleast · Stellplatz Gartenfeld, auf einem Anwohnerplatz im Bahnhofsviertel
 
-- **Antrieb:** Elektromotor an der Hinterachse, 210 kW (286 PS), Spitze 160 km/h.
-- **Batterie und Laden:** 77 kWh, bis zu 520 km Reichweite, lädt mit bis zu 135 kW. Geladen wird sonntags an der Kraftstromdose neben dem Gewächshaus auf dem Gärtnerhof ihrer Eltern.
+- **Antrieb:** Elektromotor an der Hinterachse, 210 kW (286 PS), Spitze 180 km/h.
+- **Batterie und Laden:** 77 kWh, bis zu 556 km Reichweite, lädt mit bis zu 135 kW. Geladen wird sonntags an der Kraftstromdose neben dem Gewächshaus auf dem Gärtnerhof ihrer Eltern.
 - **Maße und Massen:** 4,60 m lang, fünf Sitze, 549 bis 1.561 l Kofferraum.
 - **Ausführung:** Costa Azul Metallic, ein leuchtendes Blau, mit schwarzem Dach; abfallende Dachlinie mit Spoiler, Parkassistent.
 - **Besonderheiten:** Auf dem Rücksitz liegt immer ein Petticoat. Nachts, wenn es etwas zu trinken gibt, bleibt der Wagen stehen, und zur Arbeit fährt Élianne mit der Straßenbahn.
