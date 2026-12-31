@@ -7,10 +7,10 @@ aliases: ["LU-P-00820"]
 alter: 54
 viertel: []
 organisation: []
-rolle: "Geschäftsführer — leitet die private Reederei"
+rolle: "Geschäftsführer der Lundlinie; Geschäftsführer — leitet die private Reederei"
 ort: ["[[Norderhavn]]"]
 ort_art: "Organisation"
-quelle: ["Hafenbuch_Norderhavn", "OEPNV_der_Lundharde"]
+quelle: ["OEPNV_der_Lundharde", "Hafenbuch_Norderhavn"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Manfred Jessen
@@ -18,15 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre · Geschäftsführer — leitet die private Reederei
+54 Jahre · Geschäftsführer der Lundlinie · Geschäftsführer — leitet die private Reederei
 
 ## Stichworte
+- leitet die Reederei, die eigens für diese drei Linien gegründet wurde
+- Rund 280 Leute arbeiten an Bord, rund 20 an Land in Verwaltung, Buchung und Terminal
 - Manfred Jessen (54), Geschäftsführer — leitet die private Reederei, die eigens für die drei Skandinavienlinien gegründet wurde
-- Geschäftsführer: Manfred Jessen (54). Rund 280 Beschäftigte an Bord der fünf Schiffe (Decks-, Maschinen- und Servicepersonal), rund 20 an Land in Verwaltung, Buchung und Terminaldienst
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Hafenbuch_Norderhavn#Hafen und Fähren]]
 - [[OEPNV_der_Lundharde#Skandinavienfähren]]
+- [[Hafenbuch_Norderhavn#Hafen und Fähren]]

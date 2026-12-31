@@ -28,3 +28,4 @@ Baujahr: 17. Jahrhundert als Kaufmannshaus · Stil: Barock, Diele zu Bürofläch
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-45 · Wohnungsbaugesellschaft Lundharde · C]]
 - [[Stadtbuch_Reetum#6 · Marktviertel]]
+- [[Wirtschaft_der_Lundharde#9 · Wohnungsbaugesellschaft Lundharde]]

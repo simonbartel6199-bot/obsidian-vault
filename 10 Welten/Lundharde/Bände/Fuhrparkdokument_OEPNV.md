@@ -5,7 +5,7 @@ dokumentart: kanon
 
 Organisation: [[OEPNV_der_Lundharde|ÖPNV der Lundharde]] · Gebäude: [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]] · Hafen: [[Hafenbuch_Norderhavn|Hafenbuch Norderhavn]] · Zahlen: [[Zahlenregister_der_Lundharde|Zahlenregister]]
 
-**Zieht mit:** [[OEPNV_der_Lundharde|ÖPNV der Lundharde]], Kapitel IV und V · [[Zahlenregister_der_Lundharde|Zahlenregister]] (Busse und Schiffe).
+**Zieht mit:** [[OEPNV_der_Lundharde|ÖPNV der Lundharde]], Kapitel 2 bis 6 · [[Zahlenregister_der_Lundharde|Zahlenregister]] (Busse und Schiffe).
 
 ---
 
@@ -33,7 +33,7 @@ Das Dokument führt die Technik der Busse, Schiffe und Züge, die im Kreis fahre
 | Mercedes-Benz Intouro | Regiobus für das Bergland | 10 | 2022 | 12,18 × 2,53 × 3,37 m | 19.500 kg | Nordbus Lundharde |
 | Mercedes-Benz Citaro Ü | Überlandbus | 6 | 2017 | 12,14 × 2,55 m | – | Nordbus Lundharde |
 
-**Busse: 63**, davon 20 in Reetum, 16 in Nesborg und 27 beim Nordbus Lundharde (19 im Umlauf, 8 in Reserve)
+**Busse: 63**, davon 20 in Reetum, 16 in Nesborg und 27 beim Nordbus Lundharde (20 im Umlauf, 7 in Reserve)
 
 ### Fähren im Kreis, Kreisfähren Lundharde
 
@@ -173,7 +173,7 @@ Das Dokument führt die Technik der Busse, Schiffe und Züge, die im Kreis fahre
 
 **Maße und Massen.** **12,14 × 2,55 m**.
 
-**Besonderheiten.** Reserve auf allen Überlandlinien, auch für die zusätzlichen Schulfahrten.
+**Besonderheiten.** Einer fährt den Bus zum Campingplatz am See. Die übrigen fünf sind Reserve auf allen Überlandlinien, auch für die zusätzlichen Schulfahrten.
 
 **Anzahl.** 6.
 

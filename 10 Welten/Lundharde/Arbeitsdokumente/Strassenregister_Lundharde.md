@@ -1168,7 +1168,7 @@ Straßen zwischen den Orten, ohne Hausnummern. L-Straßen gehen durch, K-Straße
 | Regiobus Nesborg–Bakendorp | Bus | stündlich | 29,9 km | Nesborg, Bahnhof – Abzweig Nordauwisch – Norderhavn, Fähranleger Sandhörn – Norderhavn, Fähranleger – Norderhavn, Wohnheime – Norderhavn, Güterbahnhof – Norderhavn, Gewerbegebiet | L 6, L 11, L 10, Autofähre Norderhavn–Sandhörn |
 | Regiobus Nesborg–Holtum | Bus | stündlich | 57,3 km | Nesborg, Bahnhof – Holtum Nord – Holtum Mitte – Holtum Süd | B 1, L 1 |
 | Regiobus Nesborg–Osterlund | Bus | stündlich | 36,2 km | Nesborg, Bahnhof – Osterlund, Dorfplatz | B 1, L 5, L 7, L 12 |
-| Bus zum Campingplatz am See | Bus | – | 6,5 km | Frederikskoog, Bahnhof – Frederikskoog, Markt – Frederikskoog, Fähranleger – Frederikskoog, Kleiner Hafen – Campingplatz am See | – |
+| Bus zum Campingplatz am See | Bus | stündlich | 6,5 km | Frederikskoog, Bahnhof – Frederikskoog, Markt – Frederikskoog, Fähranleger – Frederikskoog, Kleiner Hafen – Campingplatz am See | – |
 | Schulfahrt östliche Geest–Nesborg | Bus | Schulzeiten | 15,0 km | Abzweig Heidhof – Abzweig Sietwisch – Abzweig Bargenhof – Nesborg, St. Laurentius | L 6 |
 | Schulfahrt Sünnenhang–Osterlund | Bus | Schulzeiten | 18,0 km | Abzweig Sünnenhang – Osterlund, Dorfplatz | L 6, L 5, L 7, L 12 |
 | Schulfahrt Heidhus–Reetum | Bus | Schulzeiten | 24,9 km | Abzweig Heidhus – Abzweig Werderkamp – Reetum, Nordertor | K 102, L 2, L 1 |

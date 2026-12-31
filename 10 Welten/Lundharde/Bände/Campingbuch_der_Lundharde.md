@@ -20,7 +20,7 @@ dokumentart: kanon
 | **Davon Dauerstandplätze** | rund 90 | rund 45 |
 | **Geführt von** | Marie und Jannik Tammsen | Saskia Bruhnsen und Bram Visser |
 | **Geöffnet** | Ostern bis Ende Oktober | Mai bis September |
-| **Haltestelle** | Campingplatz an der Küste, Regiobus Reetum–Bakendorp | Campingplatz am See, Bus aus Frederikskoog |
+| **Haltestelle** | Campingplatz an der Küste, Regiobus Reetum–Bakendorp | Campingplatz am See, Bus aus Frederikskoog, stündlich |
 | **Platzplan** | [[10 Welten/Lundharde/Plaene/Orte/Camping_Kueste_Plan.svg\|Platzplan Küste]] | [[10 Welten/Lundharde/Plaene/Orte/Camping_See_Plan.svg\|Platzplan See]] |
 | **Karte** | [[10 Welten/Lundharde/Plaene/Gesamtkarte_Camping_Kueste.svg\|Gesamtkarte, Ausschnitt Küste]] | [[10 Welten/Lundharde/Plaene/Gesamtkarte_Camping_See.svg\|Gesamtkarte, Ausschnitt See]] |
 

@@ -28,3 +28,4 @@ Baujahr: Speicher 17. Jahrhundert · Stil: Backsteinspeicher, glasierte Formstei
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-52 · Handwerkskammer Lundharde · B]]
 - [[Stadtbuch_Reetum#Was dort steht]]
+- [[Wirtschaft_der_Lundharde#6 · Handwerk und Handwerkskammer]]

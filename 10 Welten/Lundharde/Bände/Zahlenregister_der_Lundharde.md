@@ -122,9 +122,10 @@ Alle Kennzahlen des Kreises an einer Stelle, mit Kurzverweis auf die Quelle. Rei
 | — davon Bundesstraße (B 1) | 39,2 km |
 | — davon Landstraßen | 577,6 km |
 | — davon Wirtschaftswege | 123,4 km |
-| ÖPNV-Linien gesamt | 31 |
+| ÖPNV-Linien gesamt | 32 |
 | — Bahnlinien (RE 1, RB 1) | 2 |
 | — Regiobus-Linien (Dörfer) | 12 |
+| — Bus zum Campingplatz am See | 1 |
 | — Stadtlinien Reetum | 5 |
 | — Stadtlinien Nesborg | 4 |
 | — Lundsee-Fährlinien | 3 (sechs Schiffe) |

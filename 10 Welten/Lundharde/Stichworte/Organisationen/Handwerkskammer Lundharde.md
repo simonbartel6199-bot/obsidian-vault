@@ -12,16 +12,15 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Sitz in Reetum, zuständig für den gesamten Kreis
+Wenke Rickers (39), Präsidentin der Handwerkskammer — sitzt zugleich für die Bürgerliste im Reetumer Stadtrat und spricht dort ausdrücklich für das Handwerk
 
 ## Stichworte
-- Präsidentin: Wenke Rickers (39) — dieselbe, die auch für die Bürgerliste Reetum im Stadtrat sitzt und dort ausdrücklich für die Handwerkskammer spricht
-- Die größten vertretenen Gewerke:
-- Die Ausbildungssituation: Eng verzahnt mit der Berufsbildenden Schule Lundharde in Nesborg — die Kammer sitzt im Prüfungsausschuss, organisiert die überbetriebliche Ausbildung für kleinere Betriebe, die selbst nicht jede Fachrichtung anbieten können
-- Der Fachkräftemangel ist da, nur eben andersherum als anderswo: nicht zu wenig Nachfrage nach Ausbildungsplätzen, sondern zu wenig Betriebe, die genug ausbilden können, um den Bedarf zu decken
+- In Nesborg gehört jeder fünfte Arbeitsplatz zu Handwerk und Bau
+- Ausbildung
+- Konflikt: An Bewerbern für eine Lehre fehlt es nicht
 
 ## Verbunden mit
-- [[Lundharde]] · [[Wenke Rickers]] · [[Reetum]] · [[Nesborg]] · [[Handwerkskammer Lundharde (Reetum)]]
+- [[Lundharde]] · [[Wenke Rickers]] · [[Nesborg]] · [[Handwerkskammer Lundharde (Reetum)]]
 
 ## Fundstellen
-- [[Wirtschaft_der_Lundharde#3 · Handwerkskammer Lundharde]]
+- [[Wirtschaft_der_Lundharde#6 · Handwerk und Handwerkskammer]]

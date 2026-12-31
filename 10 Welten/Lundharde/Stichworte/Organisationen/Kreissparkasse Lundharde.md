@@ -12,16 +12,13 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Hauptsitz Reetum (Marktviertel), Filialen in Nesborg, Frederikskoog, Langby, Sandhörn
+Hartmut Pfennig (58), Vorstandsvorsitzender der Kreissparkasse — finanziert die Werft, das Handwerk und die zwanzig Höfe
 
 ## Stichworte
-- Vorstandsvorsitz: Hartmut Pfennig (58)
-- Bilanzsumme rund 1,2 Milliarden Euro
-- Rund 180 Beschäftigte kreisweit
-- Größter Finanzierer der zwanzig Höfe und des Mittelstands — Werft und Handwerksbetriebe finanzieren fast ausschließlich über sie
+- Die Kreissparkasse ist der größte Geldgeber für Höfe und Mittelstand
 
 ## Verbunden mit
-- [[Lundharde]] · [[Hartmut Pfennig]] · [[Reetum]] · [[Nesborg]] · [[Frederikskoog]] · [[Langby]] · [[Sandhörn]] · [[Kreissparkasse Lundharde (Reetum)]]
+- [[Lundharde]] · [[Hartmut Pfennig]] · [[Kreissparkasse Lundharde (Reetum)]]
 
 ## Fundstellen
-- [[Wirtschaft_der_Lundharde#5 · Kreissparkasse Lundharde]]
+- [[Wirtschaft_der_Lundharde#8 · Kreissparkasse Lundharde]]

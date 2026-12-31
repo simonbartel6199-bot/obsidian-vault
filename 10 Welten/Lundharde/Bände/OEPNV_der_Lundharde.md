@@ -3,372 +3,282 @@ dokumentart: kanon
 ---
 # ÖPNV der Lundharde
 
-Bahn, Bus und Schiff — und wie man tatsächlich von einem Ort zum anderen kommt.
+**Zweck:** der Band über Bahn, Bus und Schiff im Kreis: Betreiber, Linien, Takte, Tarif und wie man von einem Ort zum anderen kommt. Technik und Maße der Fahrzeuge stehen im [[Fuhrparkdokument_OEPNV|Fuhrparkdokument ÖPNV]], Bahnhöfe und Anleger im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], alle Haltestellen und Linienwege im [[Strassenregister_Lundharde|Straßenregister]].
 
-Karte aller Linien im Kreis: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Kreis_Linien.svg|Gesamtkarte, Linien im Kreis]]. Jede Linie steht mit Länge, Halten und Straßen im [[Strassenregister_Lundharde|Straßenregister]].
-
----
-
-## I · Überblick
-
-**Drei Verkehrsträger, und keiner deckt den Kreis allein ab.**
-
-| Träger | Was er erschließt |
-|---|---|
-| **Bahn** | den Norden und Westen: Norderhavn, Sandhörn, Reetum, Langby, Frederikskoog. **Elektrifiziert** |
-| **Bus** | alles Übrige, vor allem den Süden — **Holtum und Osterlund haben keine andere Anbindung** |
-| **Schiff** | was über Land Umwege bedeutet: **Bakenoog geht nur so**, Sandhörn ist über Wasser 3 km und über Land 62 |
-
-### Die Zweiteilung zeigt sich auch hier
-
-**Im Norden am Wasser** gibt es Bahn, Bus und Fähre nebeneinander.
-
-**Im Bergland gibt es Bus.**
-
-### Zwei Städte mit eigenem Stadtverkehr
-
-**Reetum und Nesborg**, beide elektrisch.
-
-### Was den Kreis eigen macht
-
-Wer in Sandhörn wohnt und in Norderhavn arbeitet, nimmt die Fähre wie anderswo den Bus — **das Schiff ist hier Nahverkehr, kein Ausflugsmittel.**
+**Gliederung:** 1 Überblick · 2 Die Betreiber · 3 Bahn · 4 Stadtbusse · 5 Regiobusse und Schulfahrten · 6 Schiffe · 7 Tarif und Fahrkarten · 8 Was quer liegt · 9 Wege durch den Kreis
 
 ---
 
-## II · Bahn
+## 1 · Überblick
 
-**Elektrifiziert.** Fernverkehr endet in Reetum — **wer weiter will, steigt dort um.**
-
-### Zwei Linien
-
-| Linie | Fahrzeug | Verlauf |
-|---|---|---|
-| **RE 1** | **Twindexx Vario** | **Frederikskoog – Nesborg**: verbindet **alle Orte mit Bahnanschluss**, also alle Orte am Wasser außer Langby |
-| **RB 1** | **Talent 2** | **Frederikskoog – Reetum – Langby**, durchgehend, in Reetum wendet der Zug |
-
-### Der Takt
-
-**RE 1 — Twindexx Vario**
-
-| Zeit | Takt |
+| Feld | Angabe |
 |---|---|
-| 4–6 Uhr | stündlich |
-| **6–20 Uhr** | **halbstündlich** |
-| 20–23 Uhr | stündlich |
+| **Bahn** | zwei Linien, RE 1 und RB 1, elektrisch; Fernverkehr bis Reetum |
+| **Bus** | fünf Stadtlinien in Reetum, vier in Nesborg, zwölf Regiobuslinien, dazu der Bus zum Campingplatz am See |
+| **Schiff** | Autofähre nach Sandhörn, Personenfähre nach Bakendorp, drei Seelinien, drei Linien nach Skandinavien, dazu Rundfahrten |
+| **Fahrzeuge** | 63 Busse, 18 Schiffe; die Züge gehören der Deutschen Bahn |
+| **Tarif** | Verkehrsverbund Lundharde, Wabennetz, Deutschlandticket gilt |
+| **Knoten** | Reetum, Bahnhof / ZOB: Fernverkehr, RE 1, RB 1, sechs Regiobuslinien und zwei Stadtlinien |
+| **Karte** | [[10 Welten/Lundharde/Plaene/Gesamtkarte_Kreis_Linien.svg\|Gesamtkarte, Linien im Kreis]] |
 
-**RB 1 — Talent 2**
+Kein Verkehrsmittel erschließt den Kreis allein. Die **Bahn** verbindet die Orte im Norden und Westen: Frederikskoog, Reetum, Langby, Norderhavn, Sandhörn und Nesborg. Der **Bus** fährt überall sonst hin, vor allem in den Süden. Holtum und Osterlund haben keine andere Anbindung. Das **Schiff** kürzt ab, wo der Landweg ein Umweg wäre. Nach Bakenoog kommt man nur so, und von Norderhavn nach Sandhörn sind es über den Sund drei Kilometer, über Land 62.
 
-**Stündlich von 5:30 bis 22:30.**
+Im Norden am Wasser gibt es also Bahn, Bus und Fähre nebeneinander, im Bergland nur den Bus.
 
-### Was daraus folgt
+**Was das bedeutet:** Das Schiff ist hier Nahverkehr. Wer in Sandhörn wohnt und in Norderhavn arbeitet, nimmt die Fähre wie anderswo den Bus.
 
-**Beide Linien enden in Frederikskoog** und fahren von dort wieder zurück. Unterwegs halten beide in Reetum. Der Bahnhof dort ist ein Kopfbahnhof: Der Zug fährt ein, wechselt die Richtung und fährt weiter.
+---
 
-**Die RB 1 fährt durch.** Frederikskoog – Reetum – Langby ohne Umstieg — **wer aus Langby nach Frederikskoog will, bleibt in Reetum sitzen.**
+## 2 · Die Betreiber
 
-**In Reetum steigt nur um, wer zwischen Langby und der Strecke nach Nesborg wechselt.**
+| Betreiber | Träger | Was er fährt | Fahrzeuge |
+|---|---|---|---|
+| **Deutsche Bahn** | bundeseigen | RE 1 und RB 1 | Twindexx Vario, Talent 2 |
+| **Stadtwerke Reetum** | Stadt Reetum | fünf Stadtlinien | 20 Busse |
+| **Stadtwerke Nesborg** | Stadt Nesborg | vier Stadtlinien | 16 Busse |
+| **Nordbus Lundharde** | privat | zwölf Regiobuslinien, den Bus zum Campingplatz am See und die Schulfahrten | 27 Busse, davon 7 in Reserve |
+| **Kreisfähren Lundharde** | Eigenbetrieb des Kreises | Autofähre, Personenfähre, drei Seelinien | 8 Schiffe |
+| **Weiße Flotte Lundharde** | privat | Rundfahrten auf dem Lundsee | 5 Schiffe |
+| **Lundlinie** | private Reederei in Norderhavn | drei Linien nach Skandinavien | 5 Schiffe |
 
-**Reetum ist trotzdem der Knoten:** Fernverkehrsende, Halt beider Linien, und der eine Umstieg, den es gibt.
+Bahn, Stadtwerke, Nordbus und Kreisfähren bilden den Verkehrsverbund. Die Weiße Flotte und die Lundlinie gehören nicht dazu und haben eigene Preise.
 
-### Das Streckennetz
+### Wie sich die 63 Busse ergeben
+
+| | Linien | Takt | Umlauf | Busse je Linie | Summe |
+|---|:--:|---|---|:--:|:--:|
+| **Reetum** | 5 | 15 Minuten | rund 50 Minuten | 4 | 20 |
+| **Nesborg** | 4 | 15 Minuten | rund 48 Minuten | 4 | 16 |
+| **Regiobusse** | 12 | 60 Minuten | 25 bis 100 Minuten | 1 bis 2 | 19 |
+| **Bus zum Campingplatz am See** | 1 | 60 Minuten | | 1 | 1 |
+| **Reserve** | | | | | 7 |
+| **Zusammen** | | | | | **63** |
+
+Fünf Regiobuslinien kommen mit einem Bus aus. Zwei brauchen die langen Strecken Reetum–Holtum, Reetum–Osterlund, Nesborg–Langby, Nesborg–Holtum und Nesborg–Osterlund. Auch die beiden Linien nach Frederikskoog haben je zwei, weil bei einem Umlauf von 55 Minuten sonst nur fünf Minuten Puffer blieben.
+
+---
+
+## 3 · Bahn
+
+| Linie | Weg | Länge | Takt | Fahrzeug |
+|---|---|---|---|---|
+| **RE 1** | Frederikskoog – Reetum – Norderhavn – Sandhörn – Nesborg | 41,8 km | siehe unten | Twindexx Vario, doppelstöckig |
+| **RB 1** | Frederikskoog – Reetum – Langby | 19,7 km | stündlich von 5:30 bis 22:30 Uhr | Talent 2, Triebzug |
+
+**Takt des RE 1:**
+
+| Wann | Takt |
+|---|---|
+| 4 bis 6 Uhr | stündlich |
+| 6 bis 20 Uhr | halbstündlich |
+| 20 bis 23 Uhr | stündlich |
+
+Der RE 1 trägt die Hauptlast zwischen den Städten und verbindet alle Orte mit Bahnhof außer Langby. Die RB 1 ist die Nebenlinie nach Langby. Beide beginnen in Frederikskoog und fahren über Reetum. Der Bahnhof dort ist ein Kopfbahnhof, die Züge fahren ein, wechseln die Richtung und fahren weiter.
+
+**Hannes Pahl (28), Zugbegleiter** — fährt achtmal am Tag zwischen Nesborg und Reetum und kennt jeden Schüler, der morgens zur Oberstufe pendelt.
+
+**Jorik Klindt (49), Bahnhofsvorsteher in Langby** — verkauft Fahrkarten und kehrt den Bahnsteig.
+
+**Was das bedeutet:** Wer aus Langby nach Frederikskoog will, bleibt in Reetum sitzen. Umsteigen muss nur, wer von Langby in Richtung Norderhavn und Nesborg fährt oder in den Fernverkehr will.
+
+### Die Strecken
 
 | Strecke | Länge | Verlauf |
 |---|---|---|
-| **Hauptstrecke Süd** | **35,8 km** | aus dem Nachbarkreis, folgt der **Lehne** durch das Bergland nach Norden, endet in **Reetum** |
-| **Hauptstrecke Nordost** | **21,3 km** | **Reetum – Norderhavn – Nesborg**, im Bogen über den Hafen |
-| **Abzweig Frederikskoog** | | von der Südstrecke in den Ort, **Bahnhof am Südwestrand** |
-| **Abzweig Langby** | | von Reetum nach Westen, **Bahnhof am Südrand** |
-| **Abzweig Sandhörn** | | von der Nordoststrecke über die Brücke, **Endbahnhof mit Fußsteg** |
-| **Hafengleis** | | in das Betriebsgelände Norderhavn, Güterbahnhof mit einem Bahnsteiggleis |
+| **Hauptstrecke Süd** | 31,9 km | aus dem Nachbarkreis durch das Bergland, folgt der Lehne nach Norden und endet in Reetum |
+| **Hauptstrecke Nordost** | 25,6 km | Reetum – Norderhavn – Nesborg, im Bogen über den Hafen und den Westersund |
+| **Abzweig Frederikskoog** | | von der Südstrecke zum Bahnhof am Südwestrand |
+| **Abzweig Langby** | | von Reetum nach Westen zum Bahnhof am Südrand |
+| **Abzweig Sandhörn** | 1,9 km | von der Nordoststrecke zum Endbahnhof mit Fußsteg |
+| **Hafengleis** | 0,8 km | ins Betriebsgelände Norderhavn, Güterbahnhof mit einem Bahnsteiggleis |
 
-**Reetum und Nesborg sind nicht direkt verbunden, sondern über Norderhavn.**
-
-**Das erklärt den Pendlerweg:** Wer aus Nesborg zum Landratsamt fährt, nimmt die einundzwanzig Kilometer über den Hafen.
+Eine direkte Strecke zwischen den beiden Städten gibt es nicht. Wer aus Nesborg zum Landratsamt fährt, nimmt die fast 26 Kilometer über den Hafen.
 
 ---
 
-## III · Bus
+## 4 · Stadtbusse
 
-### Reetum — fünf Stadtlinien
+Beide Städte haben ein eigenes Netz mit einer Linie je Viertel, alle elektrisch und alle im **Viertelstundentakt**.
 
-**Eine je Viertel:** Nordhörn · Mühlenviertel · Speicherviertel · Marktviertel · Kaiviertel.
+### Reetum
 
-**Jede führt über die Hauptstraßen und je eine Nebenstraße pro Viertel** — so hat jedes Viertel eine Erschließung, **ohne dass der Verkehr in die Wohngassen kommt.**
-
-Alle laufen über den **Markt** und hinunter zum **Hafen**; eine fährt die **Promenade** entlang.
-
-| Linie | Viertel | Verlauf |
+| Linie | Viertel | Weg |
 |---|---|---|
-| 1 | Mühlenviertel | Boysentor – Markt – Am Wall – Bardautor – Nissentor – Bahnhof / ZOB |
-| 2 | Speicherviertel | Yachthafen – Markt – Speicherviertel – Bardauer Straße |
-| 3 | Kaiviertel | Nordertor – Wissenschaftshafen – Kaipforte – Yachthafen – Markt |
-| 4 | Nordhörn | Nordhörn – St. Gertrud – Schulen – Königstraße – Markt – Yachthafen |
-| 5 | Marktviertel | Bahnhof / ZOB – Bardautor – Markt – Yachthafen – Hafenstraße Süd |
+| **1** | Mühlenviertel | Boysentor – Markt – Am Wall – Bardautor – Nissentor – Bahnhof / ZOB |
+| **2** | Speicherviertel | Yachthafen – Markt – Speicherviertel – Bardauer Straße |
+| **3** | Kaiviertel | Nordertor – Wissenschaftshafen – Kaipforte – Yachthafen – Markt |
+| **4** | Nordhörn | Nordhörn – St. Gertrud – Schulen – Königstraße – Markt – Yachthafen |
+| **5** | Marktviertel | Bahnhof / ZOB – Bardautor – Markt – Yachthafen – Hafenstraße Süd |
 
-Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
+Jede Linie fährt über die Hauptstraßen und durch je eine Nebenstraße ihres Viertels. So ist jedes Viertel erschlossen, und die Wohngassen bleiben frei. Alle fünf treffen sich am Markt.
 
-**Viertelstundentakt.** Depot außerhalb an der **B 1** zwischen Reetum und Norderhavn, auf dem gemeinsamen Gelände mit Wasser-, Klär- und Umspannwerk.
+Gefahren wird mit zwölf Volvo 7900 Electric, vier Gelenkbussen Volvo 7900 Electric Artic und vier Volvo 8900 Electric. Das Depot (R-60) liegt vor der Stadt an der Reetumer Straße 6, auf einem Gelände mit Wasserwerk, Klärwerk und Umspannwerk.
 
-### Nesborg — vier Stadtlinien
+**Bogdan Ilves (48), Busfahrer** — fährt die Linie durch Nordhörn und wartet morgens auf jedes Kind, das regelmäßig zu spät kommt.
 
-**Eine je Viertel:** Domhalbinsel · Marktviertel · Sandviertel · Sülzviertel.
+### Nesborg
 
-Über die Hauptstraßen, zum **Fähranleger**, durch den **Kurpark** und je eine Nebenstraße. **Die Domhalbinsel wird über die zwei Brücken erschlossen.**
-
-| Linie | Viertel | Verlauf |
+| Linie | Viertel | Weg |
 |---|---|---|
-| 1 | Domhalbinsel | Bahnhof – Kurpark – Markt – Große Bäckerstraße – Westwall – Kapitelstraße – Stintmarkt – Pfaffenweg – Herrenbrücke – Am Sande |
-| 2 | Marktviertel | Fähranleger – Kurpark – Bahnhof – St. Marien – Große Bäckerstraße – Feldstraße |
-| 3 | Sandviertel | Fähranleger – Kurpark – Markt – Große Bäckerstraße – St. Laurentius – Am Sande – Ostwall – Friedhof – Arena |
-| 4 | Sülzviertel | Bahnhof – St. Marien – Große Bäckerstraße – Herrenbrücke – Am Sande – St. Katharinen – Wallstraße – Papenstraße – Ostwall |
+| **1** | Domhalbinsel | Bahnhof – Kurpark – Markt – Große Bäckerstraße – Westwall – Kapitelstraße – Stintmarkt – Pfaffenweg – Herrenbrücke – Am Sande |
+| **2** | Marktviertel | Fähranleger – Kurpark – Bahnhof – St. Marien – Große Bäckerstraße – Feldstraße |
+| **3** | Sandviertel | Fähranleger – Kurpark – Markt – Große Bäckerstraße – St. Laurentius – Am Sande – Ostwall – Friedhof – Arena |
+| **4** | Sülzviertel | Bahnhof – St. Marien – Große Bäckerstraße – Herrenbrücke – Am Sande – St. Katharinen – Wallstraße – Papenstraße – Ostwall |
 
-Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
+Die Linien folgen den Hauptstraßen, dazu je einer Nebenstraße im Viertel. Die Domhalbinsel erreicht Linie 1 über die zwei Brücken.
 
-**Viertelstundentakt.** Depot draußen an der **Landstraße**.
+**Warum genau diese Ausstattung.** Auf Linie 1 fahren vier kurze Solaris Urbino 10,5 electric, weil die Straßen der Domhalbinsel eng sind. Die stark belasteten Linien haben vier Gelenkbusse Solaris Urbino 18 electric, die übrigen Umläufe acht MAN Lion's City E. Das Depot liegt draußen an der Landstraße.
 
-### Die Regiobusse
+---
 
-**Aus jeder Stadt fährt eine Linie in jedes Dorf.**
+## 5 · Regiobusse und Schulfahrten
 
-**Sechs Dörfer, zwei Städte — zwölf Linien.** Alle **stündlich**.
+Aus jeder der beiden Städte fährt eine Linie in jedes der sechs Dörfer. Alle zwölf fahren **stündlich**.
 
-| Von Reetum nach | Von Nesborg nach |
+| Linie | Länge | Halte unterwegs und am Ziel | Fahrzeug |
+|---|---|---|---|
+| **Reetum–Frederikskoog** | 17,7 km | Ringstraße Süd, Markt, Bahnhof | Solaris Urbino 15 LE electric |
+| **Reetum–Langby** | 9,2 km | Schifferkirche, Schifferschule, Bahnhof | Solaris Urbino 15 LE electric |
+| **Reetum–Sandhörn** | 19,3 km | mit der Autofähre; Fähranleger, Anger, Bahnhofssteg | Solaris Urbino 15 LE electric |
+| **Reetum–Bakendorp** | 15,0 km | Campingplatz an der Küste, dann Norderhavn bis zum Fähranleger | Solaris Urbino 15 LE electric |
+| **Reetum–Holtum** | 26,4 km | Abzweig Werderkamp, Holtum Nord, Mitte und Süd | Mercedes-Benz Intouro |
+| **Reetum–Osterlund** | 38,1 km | Dorfplatz | Mercedes-Benz Intouro |
+| **Nesborg–Frederikskoog** | 24,2 km | Ringstraße Süd, Markt, Bahnhof | Solaris Urbino 15 LE electric |
+| **Nesborg–Langby** | 43,1 km | Schifferkirche, Schifferschule, Bahnhof | Solaris Urbino 15 LE electric |
+| **Nesborg–Sandhörn** | 24,4 km | Abzweig Nordauwisch; Bahnhofssteg, Anger, Fähranleger | Solaris Urbino 15 LE electric |
+| **Nesborg–Bakendorp** | 29,9 km | Abzweig Nordauwisch, mit der Autofähre, dann Norderhavn | Solaris Urbino 15 LE electric |
+| **Nesborg–Holtum** | 57,3 km | Holtum Nord, Mitte und Süd | Mercedes-Benz Intouro |
+| **Nesborg–Osterlund** | 36,2 km | Dorfplatz | Mercedes-Benz Intouro |
+
+In Norderhavn halten die Linien nach Bakendorp an Gewerbegebiet, Güterbahnhof, Wohnheime, Fähranleger und Fähranleger Sandhörn. Auf Bakenoog selbst fährt kein Bus, die Linien enden an der Personenfähre.
+
+Die Linien Reetum–Sandhörn und Nesborg–Bakendorp setzen mit der Autofähre über den Westersund. Fährt sie nicht, wenden die Busse am Fähranleger, und wer hinüber will, nimmt den RE 1.
+
+**Warum genau diese Ausstattung.** Die Elektrobusse fahren nur im flachen Seeland. Auf den langen Strecken ins Bergland sind die Intouro unterwegs. Fünf Mercedes-Benz Citaro Ü stehen als Reserve bereit und übernehmen auch zusätzliche Schulfahrten.
+
+### Der Bus zum Campingplatz am See
+
+Er fährt 6,5 Kilometer vom Bahnhof Frederikskoog über Markt, Fähranleger und Kleinen Hafen zum Campingplatz am See, dem Endhalt. Den Bus fährt der Nordbus Lundharde, stündlich und das ganze Jahr. Ein Mercedes-Benz Citaro Ü reicht dafür.
+
+### Schulfahrten
+
+Eigene Schulbuslinien gibt es nicht. Zu den Schulzeiten fahren die Regiobusse zusätzlich.
+
+| Woher | Wohin |
 |---|---|
-| Frederikskoog | Frederikskoog |
-| Langby | Langby |
-| Sandhörn | Sandhörn |
-| Bakendorp *(bis zum Fähranleger)* | Bakendorp *(bis zum Fähranleger)* |
-| Holtum | Holtum |
-| Osterlund | Osterlund |
+| Frederikskoog, Holtum, Osterlund | Gesamtschule Reetum |
+| Holtum, Klasse eins bis vier | Gertrudenschule Reetum |
+| östliche Geest nördlich der Osterau | Sandschule Nesborg |
+| östliche Geest südlich der Osterau | Grundschule Osterlund |
 
-**In Frederikskoog** halten beide Regiobusse an **Bahnhof**, **Markt** und **Ringstraße Süd**. Der Bus zum Campingplatz am See hält an **Bahnhof**, **Markt**, **Fähranleger**, **Kleiner Hafen** und **Campingplatz am See**, dem Endhalt. Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
+Drei Schulfahrten halten auch an den Höfen:
 
-**In Sandhörn** halten beide Regiobusse an **Bahnhofssteg**, **Anger** und **Fähranleger**. Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
+| Schulfahrt | Länge | Halte |
+|---|---|---|
+| **Östliche Geest–Nesborg** | 15,0 km | Abzweig Heidhof, Abzweig Sietwisch, Abzweig Bargenhof, St. Laurentius |
+| **Sünnenhang–Osterlund** | 18,0 km | Abzweig Sünnenhang, Dorfplatz |
+| **Heidhus–Reetum** | 24,9 km | Abzweig Heidhus, Abzweig Werderkamp, Nordertor |
 
-**In Norderhavn** halten die beiden Regiobusse nach Bakendorp an **Gewerbegebiet**, **Güterbahnhof**, **Wohnheime**, **Fähranleger** und **Fähranleger Sandhörn**. Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
-
-**An der B 1** hält der Regiobus Reetum–Bakendorp an **Campingplatz an der Küste**, Ecke Zum Campingplatz.
-
-**Auf Bakenoog** gibt es nur den Halt **Fähranleger** der Personenfähre; ein Bus fährt auf der Insel nicht.
-
-**In Holtum** halten beide Regiobusse an **Holtum Nord**, **Holtum Mitte** und **Holtum Süd**; am Süderweg liegt der Wendeplatz.
-
-**In Osterlund** halten beide Regiobusse am **Dorfplatz** und wenden um ihn herum.
-
-**Zwischen den Orten** halten die Regiobusse an zwei Abzweigen: Reetum–Holtum an **Abzweig Werderkamp** (L 1), Nesborg–Sandhörn und Nesborg–Bakendorp an **Abzweig Nordauwisch** (L 10, Ecke L 11). Die Linien Reetum–Sandhörn und Nesborg–Bakendorp setzen mit der Autofähre über den Westersund, **wenn sie fährt**. Fährt sie nicht, wenden sie am Fähranleger, und wer hinüber will, nimmt den **RE 1**.
-
-**An der Schlossinsel Schloßwerder** legen die Rundfahrtschiffe der Weißen Flotte am **Besucheranleger** an.
-
-**Holtum und Osterlund haben keine andere Anbindung** — für sie ist der Regiobus alles.
-
-### Schulbusse
-
-**Keine eigenen Linien, sondern zusätzliche Fahrten der Regiobusse** zu den Schulzeiten.
-
-Morgens kommen so die Kinder aus **Frederikskoog, Holtum und Osterlund nach Reetum** zur Gesamtschule, aus Holtum auch die Jüngeren zur Gertrudenschule — und die Kinder der östlichen Geest zur Grundschule: nördlich der Osterau zur Sandschule nach **Nesborg**, südlich davon nach **Osterlund**.
-
-**Drei Schulfahrten halten auch an den Höfen:** Die Fahrt der östlichen Geest nach Nesborg beginnt an **Abzweig Heidhof** und hält an **Abzweig Sietwisch** und **Abzweig Bargenhof**, alle an der L 6; Endhalt ist **St. Laurentius** bei der Sandschule. Die Fahrt nach Osterlund beginnt an **Abzweig Sünnenhang**, ebenfalls an der L 6. Die Fahrt von **Abzweig Heidhus** (K 102) nach Reetum hält auch an **Abzweig Werderkamp**.
-
-**Langby und Sandhörn fahren dagegen mit der Bahn**, dieselbe, die die Pendler nutzen; **Bakendorp** über die Fähre nach Norderhavn und von dort weiter.
+Aus Langby und Sandhörn kommen die Schüler mit der Bahn, im selben Zug wie die Pendler. Aus Bakendorp nehmen sie die Fähre nach Norderhavn und fahren von dort weiter.
 
 ---
 
-## IV · Schiffsverkehr
+## 6 · Schiffe
 
-**Westersund, Bakenoog I und die sechs Seelinienschiffe werden von den Kreisfähren Lundharde betrieben** — dem Eigenbetrieb des Kreises für alle Fähren in öffentlicher Hand.
+### Fähren über den Westersund und nach Bakenoog
 
-### Autofähre Norderhavn – Sandhörn
+| Linie | Länge | Takt | Schiff |
+|---|---|---|---|
+| **Autofähre Norderhavn–Sandhörn** | 2,3 km | nach der Tide, der Fahrplan wechselt täglich | Westersund |
+| **Personenfähre Norderhavn–Bakendorp** | 4,0 km | dreimal am Tag, nach der Tide | Bakenoog I |
 
-**Ein Schiff, nach der Tide.** Drei Kilometer über den Westersund. Der Fahrplan wechselt täglich.
+Um Niedrigwasser liegt die Autofähre still. Wer dann hinüber will, nimmt den RE 1.
 
-**Um Niedrigwasser liegt sie still.** Wer dann hinüber will, nimmt den **RE 1**.
+Der Plan der Personenfähre steht für das ganze Jahr, weil sich die normale Tide vorhersagen lässt. Bei schlechtem Wetter ändert er sich kurzfristig. Die Bakenoog I nimmt nur Personen und Gepäck mit. Das Gepäck kommt in kleinen Containern mit einem Kran auf das Achterschiff. Die einzige regelmäßige Fracht ist die Post.
 
-### Personenfähre Norderhavn – Bakendorp
-
-**Dreimal am Tag, nach der Tide.**
-
-**Der Plan steht für das ganze Jahr:** Die normale Tide lässt sich zuverlässig vorhersagen. **Je nach Wetter kann es spontan zu Änderungen kommen.**
-
-**Nur Personen und Gepäck** — die Gepäckstücke werden in kleinen Containern mit einem Kran auf das Achterschiff geladen. **Die einzige regelmäßige Fracht ist die Post.**
+Bei Sturm fährt keine der beiden.
 
 ### Die Seelinien
 
-**Drei Linien, sechs Schiffe:**
+| Linie | Weg | Länge | Schiffe |
+|---|---|---|---|
+| **1** | Nesborg – Reetum | 13,0 km | Lehne und Bardau, die größten |
+| **2** | Nesborg – Frederikskoog | 14,2 km | Nordau und Osterau |
+| **3** | Frederikskoog – Reetum | 14,3 km | Erlenbek und Steenbek, die wendigsten |
 
-| Linie | Verlauf |
+| Wann | Takt |
 |---|---|
-| **1** | Nesborg – Reetum |
-| **2** | Nesborg – Frederikskoog |
-| **3** | Frederikskoog – Reetum |
+| Sommer | sechsmal am Tag |
+| Winter | viermal am Tag |
 
-**Auf jeder Linie fahren zwei Schiffe gegenläufig.** Sie sind so getaktet, dass **in jeder Stadt immer eines ankommt** — und **sie begegnen einander in der Mitte der Strecke**.
+Alle drei Seelinien sind Autofähren. Auf jeder Linie fahren zwei Schiffe gegenläufig und begegnen einander in der Mitte der Strecke. In Nesborg und Frederikskoog legen sie am Fähranleger an, in Reetum am Nordertor.
 
-### Seerundfahrten
+**Tradition:** Die Schiffe der Seelinien heißen nach den Flüssen des Kreises. Die Krumme Au ist noch frei, als Name für ein Ersatzschiff.
 
-**Sie halten in allen Städten.** Man kann **überall ein- und aussteigen** — oder die ganze Runde fahren.
+### Rundfahrten
 
-**Damit sind sie beides:** Ausflugsverkehr und Nahverkehr, je nachdem, wer einsteigt.
-
-### Skandinavienfähren
-
-**Ab Norderhavn**, zwei RoRo-Liegeplätze an der Ostseite. Betrieben von der **Lundlinie**, einer privaten Reederei mit Sitz in Norderhavn, eigens für diese drei Linien gegründet.
-
-**Geschäftsführer: Manfred Jessen (54).** Rund 280 Beschäftigte an Bord der fünf Schiffe (Decks-, Maschinen- und Servicepersonal), rund 20 an Land in Verwaltung, Buchung und Terminaldienst. Eigenständig, keine Konzernanbindung — der einzige größere Reeder des Kreises neben der Hafengesellschaft selbst.
-
-| Land | Schiffe |
-|---|---|
-| **Dänemark** | **Kattegat** und **Skagerrak** |
-| **Schweden** | **Öresund** und **Nordwind**, zwei baugleiche Schwesterschiffe, im Wechsel auf derselben Linie |
-| **Norwegen** | **Fjordkönigin** |
-
----
-
-## V · Fahrzeuge
-
-Maße, Antrieb und Ausstattung stehen im [[Fuhrparkdokument_OEPNV|Fuhrparkdokument ÖPNV]].
-
-### Die Schiffe
-
-**18 Schiffe**, davon fünf Skandinavienfähren (Kapitel IV).
+Die Weiße Flotte fährt über den Lundsee und hält in Reetum, Nesborg und Frederikskoog, dazu am Besucheranleger von Schloßwerder. Man kann überall ein- und aussteigen oder die ganze Runde fahren.
 
 | Schiff | Baujahr | Einsatz |
 |---|---|---|
-| **Westersund** | 2008 | Autofähre Norderhavn – Sandhörn, ein Schiff, drei Kilometer, nach der Tide |
-| **Bakenoog I** | 2011 | Personenfähre Norderhavn – Bakendorp, nur Personen, Gepäck und Post |
-| **Lehne** und **Bardau** | 2004 | Seelinie 1, Nesborg – Reetum, die größten |
-| **Nordau** und **Osterau** | 1998 | Seelinie 2, Nesborg – Frederikskoog |
-| **Erlenbek** und **Steenbek** | 2012 | Seelinie 3, Frederikskoog – Reetum, die wendigsten |
 | **Nixe** | 1905 | Raddampfer, Rundfahrten |
 | **MS Reetum** und **MS Nesborg** | 1962 und 1964 | das Rückgrat der Rundfahrten |
-| **MS Lundstern** | 2022 | Eventschiff für Hochzeiten, Firmenfeiern, Konzerte und Jubiläen |
-| **MS Fischerwerder** | 2019 | Charterschiff für kleinere Gesellschaften |
+| **MS Lundstern** | 2022 | Hochzeiten, Firmenfeiern, Konzerte und Jubiläen |
+| **MS Fischerwerder** | 2019 | Charter für kleinere Gesellschaften |
 
-**Alle drei Seelinien sind Autofähren.** Je zwei Schiffe fahren gegenläufig.
+### Skandinavienfähren
 
-**Die Namen der Seelinienschiffe kommen von den Flüssen des Kreises.** Die **Krumme Au** ist bewusst freigeblieben, als Name für ein Ersatzschiff.
+Die Lundlinie fährt mit fünf Schiffen von zwei RoRo-Liegeplätzen an der Ostseite Norderhavns ab, mehrmals am Tag.
 
-**Die Rundfahrtschiffe gehören der Weißen Flotte Lundharde, einem eigenen, privaten Betreiber.** Sie halten in allen drei Städten. Man kann überall ein- und aussteigen oder die ganze Runde fahren.
+| Land | Schiffe |
+|---|---|
+| **Dänemark** | Kattegat und Skagerrak |
+| **Schweden** | Öresund und Nordwind, zwei baugleiche Schwesterschiffe, im Wechsel auf derselben Linie |
+| **Norwegen** | Fjordkönigin |
 
-### Die Züge
+**Manfred Jessen (54), Geschäftsführer der Lundlinie** — leitet die Reederei, die eigens für diese drei Linien gegründet wurde. Rund 280 Leute arbeiten an Bord, rund 20 an Land in Verwaltung, Buchung und Terminal.
 
-**Betreiber: Deutsche Bahn.** Beide Linien elektrisch.
-
-| Linie | Fahrzeug | Merkmal |
-|---|---|---|
-| **RE 1** | **Twindexx Vario** | Doppelstock — für die Hauptlast zwischen den Städten |
-| **RB 1** | **Talent 2** | Triebzug — für die Nebenstrecke nach Langby |
-
-### Die Busse
-
-**63 Fahrzeuge.**
-
-#### Wie sich die Zahl ergibt
-
-**Fahrzeuge je Linie = Umlaufzeit ÷ Taktzeit**, aufgerundet. Die Umlaufzeit ist Hin- und Rückfahrt plus Wendezeiten.
-
-| | Linien | Takt | Umlauf | je Linie | Summe |
-|---|---|---|---|---|---|
-| **Reetum** | 5 | 15 min | rund 50 min | 4 | **20** |
-| **Nesborg** | 4 | 15 min | rund 48 min | 4 | **16** |
-| **Regio** | 12 | 60 min | 25–100 min | 1–2 | **19** |
-| | | | | **Umlauf** | **55** |
-| | | | | **Reserve 15 %** | **8** |
-| | | | | **Flotte** | **63** |
-
-**Die meisten Regiolinien kommen mit einem Bus aus.** Zwei brauchen die langen Strecken — Reetum–Holtum, Reetum–Osterlund, Nesborg–Langby, Nesborg–Holtum, Nesborg–Osterlund.
-
-**Und die beiden Frederikskoog-Linien** bekommen ebenfalls zwei: Mit einem Bus lägen sie bei 55 Minuten Umlauf und 60 Minuten Takt — **fünf Minuten Puffer sind zu wenig.**
-
-#### Reetum — Stadtwerke Reetum
-
-**20 Busse**, alle elektrisch.
-
-| Modell | Anzahl | Baujahr |
-|---|:--:|---|
-| **Volvo 7900 Electric** | 12 | 2022 |
-| **Volvo 7900 Electric Artic**, Gelenkbus | 4 | 2023 |
-| **Volvo 8900 Electric** | 4 | 2026 |
-
-#### Nesborg — Stadtwerke Nesborg
-
-**16 Busse**, alle elektrisch.
-
-| Modell | Anzahl | Baujahr | Wo |
-|---|:--:|---|---|
-| **Solaris Urbino 18 electric**, Gelenkbus | 4 | 2021 | die stark belasteten Linien |
-| **MAN Lion's City E** | 8 | 2022 | |
-| **Solaris Urbino 10,5 electric**, kurz | 4 | 2026 | Linie 1, die **engen Straßen der Domhalbinsel** |
-
-#### Regio — Nordbus Lundharde, privater Träger
-
-**27 Busse**, davon 19 im Umlauf und 8 in Reserve.
-
-| Modell | Anzahl | Baujahr | Wo |
-|---|:--:|---|---|
-| **Solaris Urbino 15 LE electric** | 11 | 2022 | **nur im flachen Seeland**: Frederikskoog, Langby, Sandhörn, Bakendorp |
-| **Mercedes-Benz Intouro** | 10 | 2022 | die langen Strecken ins Bergland, **Holtum und Osterlund**, zwei davon in Reserve |
-| **Mercedes-Benz Citaro Ü** | 6 | 2017 | Reserve auf allen Überlandlinien, auch für die zusätzlichen Schulfahrten |
+Zu einem Konzern gehört die Lundlinie nicht. Sie ist neben der Hafengesellschaft der einzige größere Reeder des Kreises.
 
 ---
 
-## VI · Tarif und Betreiber
+## 7 · Tarif und Fahrkarten
 
 ### Der Verkehrsverbund Lundharde
 
-**Fünf Träger, ein Tarif.**
+Fünf Betreiber fahren zu einem Tarif: Deutsche Bahn, Stadtwerke Reetum, Stadtwerke Nesborg, Nordbus Lundharde und Kreisfähren Lundharde. Abgerechnet wird nach Waben, und das Deutschlandticket gilt.
 
-| Wer | Was |
-|---|---|
-| **Deutsche Bahn** | RE 1 und RB 1 |
-| **Stadtwerke Reetum** | fünf Stadtlinien |
-| **Stadtwerke Nesborg** | vier Stadtlinien |
-| **Privater Träger** | **Nordbus Lundharde**, zwölf Regiobuslinien |
-| **Öffentliche Hand** | **Kreisfähren Lundharde** — Westersund, Bakenoog I, die sechs Seelinienschiffe |
+| Fahrkarte | Bahn und Bus | Fähren des Kreises |
+|---|---|---|
+| **Einzelfahrschein** | gilt | gilt nicht, die Fähre kostet extra |
+| **Monats- und Jahreskarte** | gilt | gilt |
 
-**Nicht im Verbund:** die **Weiße Flotte Lundharde** mit den Rundfahrtschiffen. Ein eigener, privater Betreiber mit eigenen Preisen.
-
-### Der Tarif
-
-**Wabennetz**, wie üblich — und **das Deutschlandticket gilt**.
-
-### Die Fähren — die Ausnahme
-
-**Sie gehören zum Verbund, aber nur für Monats- und Jahreskarten.**
-
-**Wer eine Zeitkarte hat, fährt mit — alles andere zahlt immer.**
-
-**Das trifft genau die Richtigen:** Wer in Sandhörn wohnt und in Norderhavn arbeitet, nutzt die Fähre wie einen Bus — und zahlt sie über die Monatskarte mit. **Wer einmal im Jahr nach Bakenoog will, zahlt einzeln.**
+**Was das bedeutet:** Pendler aus Sandhörn zahlen die Fähre mit der Monatskarte mit und nutzen sie wie einen Bus. Wer einmal im Jahr nach Bakenoog will, zahlt die Überfahrt einzeln.
 
 ---
 
-## VII · Wege durch den Kreis
+## 8 · Was quer liegt
 
-### Osterlund – Reetum
+**Tide.** Autofähre und Personenfähre fahren nach dem Wasser, Bahn und Bus nach der Uhr. Die Anschlüsse in Norderhavn passen deshalb jeden Tag anders, und kein Zug wartet auf ein Schiff.
 
-**38 km mit dem Regiobus**, stündlich, rund fünfzig Minuten Fahrzeit über die Landstraßen des Berglands. Mercedes Intouro.
+**Bahn als Ersatz.** Der RE 1 fährt über die Brücke am Westersund und hält die Verbindung nach Sandhörn, wenn die Autofähre stillliegt. Für Bakenoog gibt es keinen solchen Ersatz.
 
-### Bakenoog – Nesborg
+**Schule.** Alle Verkehrsmittel bringen morgens Kinder nach Reetum. Die Wege stehen im [[Schulsystem_der_Lundharde|Schulsystem]].
 
-**Fähre nach Norderhavn, dann RE 1.** Die Fähre fährt dreimal am Tag nach der Tide und bestimmt damit den ganzen Weg — der Zug fährt halbstündlich und wartet nicht.
+**Bergland.** Holtum und Osterlund hängen allein am Regiobus. Für beide ist der stündliche Bus zugleich Schulweg, Arztfahrt und Einkauf.
 
-Wer die letzte Fähre verpasst, kommt am selben Tag nicht mehr auf die Insel zurück.
+---
 
-### Holtum zum Klinikum
+## 9 · Wege durch den Kreis
 
-**Regiobus nach Reetum, 26 km, rund fünfunddreißig Minuten.** Im Notfall fährt der Rettungsdienst — Holtum hat keinen eigenen, der nächste RTW steht in Reetum.
+**Osterlund nach Reetum.** 38 Kilometer mit dem Regiobus über die Landstraßen des Berglands, rund fünfzig Minuten.
 
-### Sandhörn zur Arbeit
+**Holtum zum Klinikum.** 26 Kilometer mit dem Regiobus nach Reetum, rund fünfunddreißig Minuten. Im Notfall kommt der Rettungsdienst, der nächste RTW steht in Reetum.
 
-**Fähre nach Norderhavn: 3 km, nach der Tide.** Fährt sie nicht, bleibt der RE 1. Über Land wären es 62.
+**Langby nach Frederikskoog.** Mit der RB 1 ohne Umstieg über Reetum. Bis Reetum sind es zehn Minuten.
 
-Mit Monats- oder Jahreskarte ist die Fahrt eingeschlossen; das machen die meisten, die drüben arbeiten.
+**Sandhörn zur Arbeit.** Mit der Autofähre nach Norderhavn, sonst mit dem RE 1.
 
-### Langby – Frederikskoog
+**Bakenoog nach Nesborg.** Erst die Fähre nach Norderhavn, dann der RE 1. Die Fähre bestimmt den ganzen Weg. Wer abends die letzte verpasst, kommt am selben Tag nicht mehr auf die Insel zurück.
 
-**RB 1 durchgehend**, Zwischenhalt Reetum, kein Umstieg. Stündlich von 5:30 bis 22:30, am Wochenende wie unter der Woche.
-
-### Holtum – Osterlund
-
-**57,9 km quer durch das Bergland, ohne Stadt dazwischen.**
-
-Mit dem Bus wären es zwei Linien über Reetum oder Nesborg. Praktisch fährt man mit dem Auto — auch die gemeinsame Verwaltung erledigt man so.
+**Holtum nach Osterlund.** 57,9 Kilometer quer durch das Bergland, ohne Stadt dazwischen. Mit dem Bus wären es zwei Linien über Reetum oder Nesborg. Praktisch fährt man mit dem Auto, auch für die gemeinsame Verwaltung.

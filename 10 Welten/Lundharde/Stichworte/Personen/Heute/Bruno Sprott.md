@@ -23,7 +23,7 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Am Wall]] · [[Reetum]]
+- [[Marktviertel (Reetum)]] · [[Am Wall]] · [[Reetum]] · [[Kleingartenverein Am Wall]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Kleingartenverein Am Wall]]
