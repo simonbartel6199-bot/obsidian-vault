@@ -500,7 +500,9 @@ def pruefen(vault, werkzeuge, welt, links_in):
         # (Teil 6 Namen); die Kopie von namen.py zählt nur für Welten ohne (Simon, 23.12.2026)
         eigene_namen = os.path.exists(os.path.join(wp, 'Werkzeuge', 'namen_vorrat.json'))
         if hat_baende and not eigene_namen and any(f.startswith('Namensregister') for f in os.listdir(baende)):
-            d, err = lauf_json([W('namen.py'), 'stand', vault, rel])
+            # Von Hand geführtes Register mit eigenem Lesewerkzeug (Lundharde): dessen Lesart gilt
+            eigen = os.path.join(wp, 'Werkzeuge', 'namen.py')
+            d, err = lauf_json([W('welt_namen.py'), os.path.dirname(eigen)] if os.path.exists(eigen) else [W('namen.py'), 'stand', vault, rel])
             if err: stoerungen.append(f'{welt} namen: {err}')
             for k in ('zaehler_abweichend', 'ohne_registereintrag', 'gesperrt_oder_drueber', 'voller_name_doppelt'):
                 for x in (d or {}).get(k, []): add(welt, k, x)
@@ -530,6 +532,8 @@ def pruefen(vault, werkzeuge, welt, links_in):
         for x in wochenenden(wp): add(welt, 'wochenende_datum', x)
         wdb = os.path.join(wp, 'Werkzeuge', 'weltdb.py')
         if os.path.exists(wdb):   # Weltdatenbank der Welt: doppelt angelegte Dinge, abweichende Zahlen
+            pfad_vorher, module_vorher = list(sys.path), set(sys.modules)
+            sys.path.insert(0, os.path.dirname(os.path.abspath(wdb)))   # eigene Module der Welt (Lundharde: quellen.py)
             try:
                 import importlib.util, tempfile
                 os.environ.setdefault('FIRBROOK_WELTDB', os.path.join(tempfile.gettempdir(), f'welt_{welt}.db'))
@@ -544,6 +548,10 @@ def pruefen(vault, werkzeuge, welt, links_in):
                         add(welt, 'datenbank_fehler' if st == 'F' else art.get(teil[:1], 'datenbank_vollstaendig'), f'{teil} · {text}')
             except Exception as e:
                 stoerungen.append(f'{welt} weltdatenbank: {e}')
+            finally:   # gleichnamige Module der nächsten Welt nicht verdecken
+                sys.path[:] = pfad_vorher
+                for k in set(sys.modules) - module_vorher:
+                    if (getattr(sys.modules[k], '__file__', None) or '').startswith(os.path.dirname(os.path.abspath(wdb)) + os.sep): del sys.modules[k]
         tst = os.path.join(wp, 'Werkzeuge', 'tests', 'tests.py')
         if os.path.exists(tst):   # Werkzeugtests: Testfälle gegen erwartete Ergebnisse (Simon, 22.12.2026)
             try:
