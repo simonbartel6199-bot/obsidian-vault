@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**42 Entwürfe, 50 offene Punkte in 18 Dateien.**
+**30 Entwürfe, 50 offene Punkte in 12 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -86,18 +86,6 @@ dokumentart: arbeit
 | III · Wesen | 143 | offen | *(offen)* |
 | V · Herkunft und Familie | 151 | offen | *(offen)* |
 
-## Erzählgrundlagen/Running_Gags_Firbrook.md (7)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 19 · Sonstiges 1 | 155 | Entwurf | **Formel.** Alles, was Simon Bartel zu Hause gerade dringend braucht, ist in der Umzugskiste „Sonstiges 1“. Es gibt nur eine „Sonstiges 2“. *(Entwurf)* |
-| 20 · Die Grillzange | 161 | Entwurf | **Formel.** Sie hängt immer am Haken, bis das Feuer brennt. Dann taucht sie dort auf, wo sie nichts zu suchen hat, und nach dem Essen hängt sie wieder da. *(Ent |
-| 21 · Der Badschlüssel | 167 | Entwurf | **Formel.** Der verschwundene Schlüssel taucht an den absurdesten Orten auf. Bis Josefine Moulin damit an der Badtür ist, ist er wieder weg. *(Entwurf)* |
-| 22 · Die Pflaster | 173 | Entwurf | **Formel.** In der Wohnung der Notärztin Seraphina Hudson sind überall Pflaster, bis sich jemand schneidet. Danach fallen sie aus dem Schrank. *(Entwurf)* |
-| 23 · Der Deckel | 179 | Entwurf | **Formel.** Ein blauer Deckel passt auf nichts im Haus. Levi Keogh gibt ihn ordentlich ab, und zwei Tage später liegt er wieder im Behälter. *(Entwurf)* |
-| 24 · Das Ofenrennen | 185 | Entwurf | **Formel.** Auf dem Kachelofen fahren kleine Kutschen im Kreis, und morgens führt manchmal eine andere als am Abend. Fiora Lozano führt Buch. *(Entwurf)* |
-| 25 · Die Korkenzieher | 191 | Entwurf | **Formel.** Élianne Beauchamp besitzt drei. Steht ein Mann mit einer Flasche Wein in der Küche, ist keiner da, und am nächsten Morgen liegen alle wieder in der  |
-
 ## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (6)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -141,29 +129,11 @@ dokumentart: arbeit
 | 1 · Startpunkt | 20 | offen | *(offen)* |
 | 4 · Wege | 52 | offen | *(offen)* |
 
-## Bände/Hausbuch_Haselweg_12.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Eigenheit des Hauses *(Entwurf)* | 216 | Entwurf | ## Eigenheit des Hauses *(Entwurf)* |
-
-## Bände/Hausbuch_Mohnweg_18.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Eigenheit des Hauses *(Entwurf)* | 196 | Entwurf | ## Eigenheit des Hauses *(Entwurf)* |
-
 ## Bände/Hausbuch_Netzgasse_31.md (1)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| Eigenheit des Hauses *(Entwurf)* | 219 | Entwurf | ## Eigenheit des Hauses *(Entwurf)* |
-
-## Bände/Hausbuch_Turoldgasse_9.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Eigenheit des Hauses *(Entwurf)* | 231 | Entwurf | ## Eigenheit des Hauses *(Entwurf)* |
+| Erdgeschoss | 153 | Entwurf | Zwischen den Türen zu Vorrat und Bad tickt eine **Wanduhr**, die Wallace gebaut hat. Das große Zifferblatt zeigt die Uhrzeit, das kleine darunter den Reifegrad  |
 
 ## Bände/Viertelband_Klosterbrunn.md (1)
 
@@ -176,16 +146,4 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | XI · Essen und Ernährung | 216 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
-
-## Bände/Wohnungsbuch_Ghislainestraße_23.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Eigenheit der Wohnung *(Entwurf)* | 123 | Entwurf | ## Eigenheit der Wohnung *(Entwurf)* |
-
-## Bände/Wohnungsbuch_Speicherufer_6.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Eigenheit der Wohnung *(Entwurf)* | 108 | Entwurf | ## Eigenheit der Wohnung *(Entwurf)* |
 

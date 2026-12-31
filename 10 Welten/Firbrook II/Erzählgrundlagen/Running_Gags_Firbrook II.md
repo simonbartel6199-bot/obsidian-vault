@@ -152,42 +152,54 @@ dokumentart: leitfaden
 
 ## 19 · Sonstiges 1
 
-**Formel.** Alles, was Simon Bartel zu Hause gerade dringend braucht, ist in der Umzugskiste „Sonstiges 1“. Es gibt nur eine „Sonstiges 2“. *(Entwurf)*
+**Formel.** Alles, was Simon Bartel zu Hause gerade dringend braucht, ist in der Umzugskiste „Sonstiges 1“. Es gibt nur eine „Sonstiges 2“.
 
 **Wo.** Mohnweg 18, Kleines Zimmer, und überall, wo Simon etwas sucht; [[Hausbuch_Mohnweg_18 II|Hausbuch Mohnweg 18]].
 
 ## 20 · Die Grillzange
 
-**Formel.** Sie hängt immer am Haken, bis das Feuer brennt. Dann taucht sie dort auf, wo sie nichts zu suchen hat, und nach dem Essen hängt sie wieder da. *(Entwurf)*
+**Formel.** Sie hängt immer am Haken, bis das Feuer brennt. Dann taucht sie dort auf, wo sie nichts zu suchen hat, und nach dem Essen hängt sie wieder da.
 
 **Wo.** Mohnweg 18, am Grill; [[Hausbuch_Mohnweg_18 II|Hausbuch Mohnweg 18]].
 
 ## 21 · Der Badschlüssel
 
-**Formel.** Der verschwundene Schlüssel taucht an den absurdesten Orten auf. Bis Josefine Moulin damit an der Badtür ist, ist er wieder weg. *(Entwurf)*
+**Formel.** Der verschwundene Schlüssel taucht an den absurdesten Orten auf. Bis Josefine Moulin damit an der Badtür ist, ist er wieder weg.
 
 **Wo.** Haselweg 12, in Haus, Hof und Garten; [[Hausbuch_Haselweg_12 II|Hausbuch Haselweg 12]].
 
 ## 22 · Die Pflaster
 
-**Formel.** In der Wohnung der Notärztin Seraphina Hudson sind überall Pflaster, bis sich jemand schneidet. Danach fallen sie aus dem Schrank. *(Entwurf)*
+**Formel.** In der Wohnung der Notärztin Seraphina Hudson sind überall Pflaster, bis sich jemand schneidet. Danach fallen sie aus dem Schrank.
 
 **Wo.** Speicherufer 6, meistens in der Küche; [[Wohnungsbuch_Speicherufer_6 II|Wohnungsbuch Speicherufer 6]].
 
 ## 23 · Der Deckel
 
-**Formel.** Ein blauer Deckel passt auf nichts im Haus. Levi Keogh gibt ihn ordentlich ab, und zwei Tage später liegt er wieder im Behälter. *(Entwurf)*
+**Formel.** Ein blauer Deckel passt auf nichts im Haus. Levi Keogh gibt ihn ordentlich ab, und zwei Tage später liegt er wieder im Behälter.
 
 **Wo.** Netzgasse 31, unter der Spüle in Levis Küche; [[Hausbuch_Netzgasse_31 II|Hausbuch Netzgasse 31]].
 
 ## 24 · Das Ofenrennen
 
-**Formel.** Auf dem Kachelofen fahren kleine Kutschen im Kreis, und morgens führt manchmal eine andere als am Abend. Fiora Lozano führt Buch. *(Entwurf)*
+**Formel.** Auf dem Kachelofen fahren kleine Kutschen im Kreis, und morgens führt manchmal eine andere als am Abend. Fiora Lozano führt Buch.
 
 **Wo.** Turoldgasse 9, in der Stube; [[Hausbuch_Turoldgasse_9 II|Hausbuch Turoldgasse 9]].
 
 ## 25 · Die Korkenzieher
 
-**Formel.** Élianne Beauchamp besitzt drei. Steht ein Mann mit einer Flasche Wein in der Küche, ist keiner da, und am nächsten Morgen liegen alle wieder in der Schublade. *(Entwurf)*
+**Formel.** Élianne Beauchamp besitzt drei. Steht ein Mann mit einer Flasche Wein in der Küche, ist keiner da, und am nächsten Morgen liegen alle wieder in der Schublade.
 
 **Wo.** Ghislainestraße 23, in der Küche; [[Wohnungsbuch_Ghislainestraße_23 II|Wohnungsbuch Ghislainestraße 23]].
+
+## 26 · Das Sprichwort an der Tafel
+
+**Formel.** Levi Keogh schreibt abends ein verdrehtes Sprichwort an die Schiefertafel. Morgens steht es richtig da, und er verbessert den Fehler. Wer nachts korrigiert, weiß niemand.
+
+**Wo.** Netzgasse 31, in Levis Küche, morgens um vier; [[Hausbuch_Netzgasse_31 II|Hausbuch Netzgasse 31]].
+
+## 27 · Die leere Kiste
+
+**Formel.** Beschriftet Levi Keogh seine leere Kiste für eine neue Begeisterung, steht am nächsten Morgen wieder eine leere daneben.
+
+**Wo.** Netzgasse 31, in Levis Kammer, am Anfang einer neuen Begeisterung; [[Hausbuch_Netzgasse_31 II|Hausbuch Netzgasse 31]].

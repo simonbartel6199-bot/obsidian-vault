@@ -120,6 +120,6 @@ Geduscht wird drum herum. Man schiebt die Petticoats nach hinten, setzt sich vor
 
 ---
 
-## Eigenheit der Wohnung *(Entwurf)*
+## Eigenheit der Wohnung
 
 **Die Korkenzieher.** Élianne besitzt drei: einen aus Messing vom Flohmarkt, einen mit einem Herz am Griff und einen, den jemand vergessen hat. Sie liegen beim Besteck in der alten Kassenschublade. Steht abends ein Mann mit einer Flasche Wein in der Küche, klingelt die Schublade, und alle drei sind weg. Wie er die Flasche dann aufbekommt, hält Élianne für aufschlussreich. Einer nahm seinen Schuh, einer fragte Mathys, und einer zog einen eigenen aus der Tasche und durfte zum Frühstück bleiben. Am nächsten Morgen liegen die Korkenzieher wieder an ihrem Platz, der Größe nach. An diesem Morgen waren es vier.

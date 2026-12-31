@@ -136,7 +136,7 @@ Der **Dachboden** ist ein einziger großer Raum, in der Mitte 3,4 m hoch und an 
 
 ### Erdgeschoss
 
-**Flur, 10,9 m².** Ein Fenster nach Südosten neben der Haustür. Links hinter der Tür steht die schmale **Garderobe**. An ihr hängen die schwarze **Kettentasche** und jede Menge Leder, darunter stehen die Laufschuhe, und griffbereit daneben liegt die pinke Sportbrille. Geradeaus beginnt die Treppe. Die siebte Stufe knarrt. Nachts steigt Fiora darüber hinweg, um die Katzen nicht zu wecken, und Bonnie und Clyde sitzen dann schon oben und warten. **Advent:** Um das Geländer windet sich Tannengrün mit roten Samtschleifen und goldenen Glöckchen.
+**Flur, 10,9 m².** Ein Fenster nach Südosten neben der Haustür. Links hinter der Tür steht die schmale **Garderobe**. An ihr hängen die schwarze **Kettentasche** und jede Menge Leder, darunter stehen die Laufschuhe, und griffbereit daneben liegt die pinke Sportbrille. Zwischen den drei kleinen Türen hängen **Fotos** in Rahmen vom Sperrmüll, von denen keiner zum anderen passt. Auf einem sitzen die vier Lozanos vor dem Camper, und nur Spencer redet. Auf dem nächsten lächelt Harper über ein Spielbrett hinweg, so wie man lächelt, wenn der andere noch nicht weiß, dass er verloren hat. Fiora führt das Bild als Beweismittel. Das dritte ist schwarz-weiß und zeigt den letzten Wagner vor seinem Stadel, an der Hand ein kleines Mädchen mit Zöpfen. Marthe hat es zum Einzug mitgebracht und gesagt, er wolle bestimmt sehen, wer hier ein und aus fährt. Geradeaus beginnt die Treppe. Die siebte Stufe knarrt. Nachts steigt Fiora darüber hinweg, um die Katzen nicht zu wecken, und Bonnie und Clyde sitzen dann schon oben und warten. **Advent:** Um das Geländer windet sich Tannengrün mit roten Samtschleifen und goldenen Glöckchen.
 
 **Stube, 18,0 m².** Zwei Fenster nach Südosten zur Gasse, eines nach Nordosten. Eine Tür führt zum Flur, der breite Durchgang zur Küche. Bis auf Schulterhöhe sind die Wände mit **dunklem Holz getäfelt**, darüber sind sie weiß, und Boden und Deckenbalken aus heller Lärche halten dagegen. Links hinten steht der **Kachelofen**, dunkelgrün glasiert, mit einer Bank davor. Auf den Kacheln fahren kleine Kutschen im Kreis. Marthe sagt, als Kind habe sie gewusst, welche gewinnt.
 
@@ -228,6 +228,6 @@ Hinten am Stadel hängt die **Startampel**, vier große Lichter aus roten Lichte
 
 ---
 
-## Eigenheit des Hauses *(Entwurf)*
+## Eigenheit des Hauses
 
 **Das Ofenrennen.** Auf den Kacheln des Ofens fahren die kleinen Kutschen im Kreis, und vorn ist, wer der Ofenbank am nächsten kommt. Abends, wenn Fiora das letzte Holz nachlegt, führt meistens die mit dem Hund auf dem Bock. Morgens liegt manchmal eine andere vorn. Fiora schreibt die Reihenfolge mit Kreide an den Geschirrschrank, gleich unter die Zeiten vom Espresso. Eine Weile verdächtigte sie Clyde, dann gab sie der führenden Kutsche fünf Sekunden wegen Frühstarts. Am nächsten Morgen war sie Letzte. Als Fiora endlich Marthe danach fragte, wollte die nur wissen, wer gerade führt. Dann nickte sie und sagte, das habe sich schon 1950 abgezeichnet.

@@ -257,6 +257,7 @@ Die andere ist **Tabea Cordier (29)**, Mechanikerin am Ford mit der Startnummer 
 | **Bildschirm** | Samsung Odyssey OLED G9 | 49 Zoll, gebogen, 240 Hz; er füllt die Kammer fast von Wand zu Wand | am Simulator |
 | **Pedale** | Moza CRP2, Gas und Bremse | Aluminium, Fersenplatte aus Carbon; die Bremse misst bis 200 kg, und sie nutzt mehr davon, als der Kammerboden gernhat | am Simulator |
 | **Der Reifen** | abgefahrener Slick | aus ihrem ersten Rennen in der GTWC, mit Gummiresten und einer flachen Stelle von einem Verbremser, den sie bis heute erklären kann. Mit einer Glasplatte darauf ist er der Couchtisch | vor dem Sofa |
+| **Drei Fotos** | in Rahmen vom Sperrmüll, keiner passt zum anderen | die vier Lozanos vor dem Camper, Harper mit verdächtigem Lächeln über einem Spielbrett und, von Marthe, der letzte Wagner vor seinem Stadel | im Flur unten, zwischen den kleinen Türen |
 | **Dessousschrank** | alter Wäscheschrank, von ihr selbst hergerichtet | nur für Dessous. Flache Schubladen, mit Stoff ausgeschlagen, nach Farben sortiert, und das heißt: vier Schubladen Rot und eine für alles andere. Die Schlösser gehen, der Schlüssel steckt | im Ankleidezimmer |
 | **Kettentasche** | Saint Laurent, schwarz | weiche Überschlagtasche mit Steppung in V-Form, silberfarbene Doppelkette | an der Garderobe |
 | **Sportbrille** | Scicon, leuchtend pink | große, blau verspiegelte Scheibe, zum Laufen | neben der Haustür, bei den Laufschuhen |

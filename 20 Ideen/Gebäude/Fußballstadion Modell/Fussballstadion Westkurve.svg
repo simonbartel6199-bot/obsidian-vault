@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-96.8 -27 58.3 32" font-family="Helvetica,Arial,sans-serif"><title>Schnitt durch die Westkurve, 1 Einheit = 1 m</title><rect x="-96.8" y="-27" width="58.3" height="32" fill="#eef3f6"/>
+<polyline points="-96.80,5.00 -96.80,-1.50 -63.40,-1.50 -63.40,0.00 -38.50,0.00 -38.50,5.00" fill="#cdbd9f" stroke="#7d6d50" stroke-width="0.12"/>
+<polyline points="-52.50,0.00 -38.50,0.00" fill="none" stroke="#3f8a2c" stroke-width="0.5"/>
+<circle cx="-61.18" cy="-2.52" r=".12" fill="#8d2a26"/><line x1="-61.18" y1="-0.90" x2="-61.18" y2="-2.35" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-61.57" cy="-2.81" r=".12" fill="#8d2a26"/><line x1="-61.57" y1="-1.19" x2="-61.57" y2="-2.63" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-61.96" cy="-3.09" r=".12" fill="#8d2a26"/><line x1="-61.96" y1="-1.47" x2="-61.96" y2="-2.92" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-62.35" cy="-3.38" r=".12" fill="#8d2a26"/><line x1="-62.35" y1="-1.75" x2="-62.35" y2="-3.21" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-62.74" cy="-3.66" r=".12" fill="#8d2a26"/><line x1="-62.74" y1="-2.04" x2="-62.74" y2="-3.49" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-63.13" cy="-3.95" r=".12" fill="#8d2a26"/><line x1="-63.13" y1="-2.33" x2="-63.13" y2="-3.78" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-62.56,-2.04 -62.56,-3.14" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-63.52" cy="-4.23" r=".12" fill="#8d2a26"/><line x1="-63.52" y1="-2.61" x2="-63.52" y2="-4.06" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-63.91" cy="-4.52" r=".12" fill="#8d2a26"/><line x1="-63.91" y1="-2.90" x2="-63.91" y2="-4.34" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-64.30" cy="-4.80" r=".12" fill="#8d2a26"/><line x1="-64.30" y1="-3.18" x2="-64.30" y2="-4.63" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-64.69" cy="-5.08" r=".12" fill="#8d2a26"/><line x1="-64.69" y1="-3.46" x2="-64.69" y2="-4.92" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-64.12,-3.18 -64.12,-4.28" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-65.08" cy="-5.37" r=".12" fill="#8d2a26"/><line x1="-65.08" y1="-3.75" x2="-65.08" y2="-5.20" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-65.47" cy="-5.65" r=".12" fill="#8d2a26"/><line x1="-65.47" y1="-4.03" x2="-65.47" y2="-5.48" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-65.86" cy="-5.94" r=".12" fill="#8d2a26"/><line x1="-65.86" y1="-4.32" x2="-65.86" y2="-5.77" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-66.25" cy="-6.23" r=".12" fill="#8d2a26"/><line x1="-66.25" y1="-4.61" x2="-66.25" y2="-6.06" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-65.68,-4.32 -65.68,-5.42" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-66.64" cy="-6.51" r=".12" fill="#8d2a26"/><line x1="-66.64" y1="-4.89" x2="-66.64" y2="-6.34" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-67.03" cy="-6.79" r=".12" fill="#8d2a26"/><line x1="-67.03" y1="-5.17" x2="-67.03" y2="-6.62" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-67.42" cy="-7.08" r=".12" fill="#8d2a26"/><line x1="-67.42" y1="-5.46" x2="-67.42" y2="-6.91" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-67.81" cy="-7.37" r=".12" fill="#8d2a26"/><line x1="-67.81" y1="-5.75" x2="-67.81" y2="-7.20" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-67.24,-5.46 -67.24,-6.56" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-68.20" cy="-7.65" r=".12" fill="#8d2a26"/><line x1="-68.20" y1="-6.03" x2="-68.20" y2="-7.48" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-68.59" cy="-7.94" r=".12" fill="#8d2a26"/><line x1="-68.59" y1="-6.32" x2="-68.59" y2="-7.77" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-68.98" cy="-8.22" r=".12" fill="#8d2a26"/><line x1="-68.98" y1="-6.60" x2="-68.98" y2="-8.05" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-69.37" cy="-8.50" r=".12" fill="#8d2a26"/><line x1="-69.37" y1="-6.88" x2="-69.37" y2="-8.33" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-68.80,-6.60 -68.80,-7.70" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-69.76" cy="-8.79" r=".12" fill="#8d2a26"/><line x1="-69.76" y1="-7.17" x2="-69.76" y2="-8.62" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-70.15" cy="-9.07" r=".12" fill="#8d2a26"/><line x1="-70.15" y1="-7.46" x2="-70.15" y2="-8.90" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-70.54" cy="-9.36" r=".12" fill="#8d2a26"/><line x1="-70.54" y1="-7.74" x2="-70.54" y2="-9.19" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-70.93" cy="-9.64" r=".12" fill="#8d2a26"/><line x1="-70.93" y1="-8.03" x2="-70.93" y2="-9.47" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-70.36,-7.74 -70.36,-8.84" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-71.32" cy="-9.93" r=".12" fill="#8d2a26"/><line x1="-71.32" y1="-8.31" x2="-71.32" y2="-9.76" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-71.71" cy="-10.21" r=".12" fill="#8d2a26"/><line x1="-71.71" y1="-8.59" x2="-71.71" y2="-10.04" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-72.10" cy="-10.50" r=".12" fill="#8d2a26"/><line x1="-72.10" y1="-8.88" x2="-72.10" y2="-10.33" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-72.49" cy="-10.79" r=".12" fill="#8d2a26"/><line x1="-72.49" y1="-9.16" x2="-72.49" y2="-10.61" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-71.92,-8.88 -71.92,-9.98" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-72.88" cy="-11.07" r=".12" fill="#8d2a26"/><line x1="-72.88" y1="-9.45" x2="-72.88" y2="-10.90" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-73.27" cy="-11.36" r=".12" fill="#8d2a26"/><line x1="-73.27" y1="-9.73" x2="-73.27" y2="-11.18" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-73.66" cy="-11.64" r=".12" fill="#8d2a26"/><line x1="-73.66" y1="-10.02" x2="-73.66" y2="-11.47" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-74.05" cy="-11.93" r=".12" fill="#8d2a26"/><line x1="-74.05" y1="-10.30" x2="-74.05" y2="-11.75" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-73.48,-10.02 -73.48,-11.12" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-74.44" cy="-12.21" r=".12" fill="#8d2a26"/><line x1="-74.44" y1="-10.59" x2="-74.44" y2="-12.04" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-74.83" cy="-12.50" r=".12" fill="#8d2a26"/><line x1="-74.83" y1="-10.88" x2="-74.83" y2="-12.32" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-75.22" cy="-12.78" r=".12" fill="#8d2a26"/><line x1="-75.22" y1="-11.16" x2="-75.22" y2="-12.61" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-75.61" cy="-13.07" r=".12" fill="#8d2a26"/><line x1="-75.61" y1="-11.45" x2="-75.61" y2="-12.89" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-75.04,-11.16 -75.04,-12.26" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-76.00" cy="-13.35" r=".12" fill="#8d2a26"/><line x1="-76.00" y1="-11.73" x2="-76.00" y2="-13.18" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-76.39" cy="-13.63" r=".12" fill="#8d2a26"/><line x1="-76.39" y1="-12.01" x2="-76.39" y2="-13.46" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-76.78" cy="-13.92" r=".12" fill="#8d2a26"/><line x1="-76.78" y1="-12.30" x2="-76.78" y2="-13.75" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-77.17" cy="-14.20" r=".12" fill="#8d2a26"/><line x1="-77.17" y1="-12.58" x2="-77.17" y2="-14.03" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-76.60,-12.30 -76.60,-13.40" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-77.56" cy="-14.49" r=".12" fill="#8d2a26"/><line x1="-77.56" y1="-12.87" x2="-77.56" y2="-14.32" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-77.95" cy="-14.77" r=".12" fill="#8d2a26"/><line x1="-77.95" y1="-13.15" x2="-77.95" y2="-14.60" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-78.34" cy="-15.06" r=".12" fill="#8d2a26"/><line x1="-78.34" y1="-13.44" x2="-78.34" y2="-14.89" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-78.73" cy="-15.34" r=".12" fill="#8d2a26"/><line x1="-78.73" y1="-13.72" x2="-78.73" y2="-15.17" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-78.16,-13.44 -78.16,-14.54" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-79.12" cy="-15.63" r=".12" fill="#8d2a26"/><line x1="-79.12" y1="-14.01" x2="-79.12" y2="-15.46" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-79.51" cy="-15.91" r=".12" fill="#8d2a26"/><line x1="-79.51" y1="-14.29" x2="-79.51" y2="-15.74" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-79.90" cy="-16.20" r=".12" fill="#8d2a26"/><line x1="-79.90" y1="-14.58" x2="-79.90" y2="-16.03" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-80.29" cy="-16.48" r=".12" fill="#8d2a26"/><line x1="-80.29" y1="-14.87" x2="-80.29" y2="-16.32" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-79.72,-14.58 -79.72,-15.68" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-80.68" cy="-16.77" r=".12" fill="#8d2a26"/><line x1="-80.68" y1="-15.15" x2="-80.68" y2="-16.60" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-81.07" cy="-17.05" r=".12" fill="#8d2a26"/><line x1="-81.07" y1="-15.43" x2="-81.07" y2="-16.88" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-81.46" cy="-17.34" r=".12" fill="#8d2a26"/><line x1="-81.46" y1="-15.72" x2="-81.46" y2="-17.17" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-81.85" cy="-17.62" r=".12" fill="#8d2a26"/><line x1="-81.85" y1="-16.00" x2="-81.85" y2="-17.45" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-81.28,-15.72 -81.28,-16.82" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-82.24" cy="-17.91" r=".12" fill="#8d2a26"/><line x1="-82.24" y1="-16.29" x2="-82.24" y2="-17.74" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-82.63" cy="-18.20" r=".12" fill="#8d2a26"/><line x1="-82.63" y1="-16.57" x2="-82.63" y2="-18.02" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-83.02" cy="-18.48" r=".12" fill="#8d2a26"/><line x1="-83.02" y1="-16.86" x2="-83.02" y2="-18.31" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-83.41" cy="-18.77" r=".12" fill="#8d2a26"/><line x1="-83.41" y1="-17.14" x2="-83.41" y2="-18.59" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-82.84,-16.86 -82.84,-17.96" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-83.80" cy="-19.05" r=".12" fill="#8d2a26"/><line x1="-83.80" y1="-17.43" x2="-83.80" y2="-18.88" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-84.19" cy="-19.33" r=".12" fill="#8d2a26"/><line x1="-84.19" y1="-17.71" x2="-84.19" y2="-19.16" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-84.58" cy="-19.62" r=".12" fill="#8d2a26"/><line x1="-84.58" y1="-18.00" x2="-84.58" y2="-19.45" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-84.97" cy="-19.90" r=".12" fill="#8d2a26"/><line x1="-84.97" y1="-18.28" x2="-84.97" y2="-19.73" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-84.40,-18.00 -84.40,-19.10" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-85.36" cy="-20.19" r=".12" fill="#8d2a26"/><line x1="-85.36" y1="-18.57" x2="-85.36" y2="-20.02" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-85.75" cy="-20.47" r=".12" fill="#8d2a26"/><line x1="-85.75" y1="-18.85" x2="-85.75" y2="-20.30" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-86.14" cy="-20.76" r=".12" fill="#8d2a26"/><line x1="-86.14" y1="-19.14" x2="-86.14" y2="-20.59" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-86.53" cy="-21.04" r=".12" fill="#8d2a26"/><line x1="-86.53" y1="-19.42" x2="-86.53" y2="-20.87" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-85.96,-19.14 -85.96,-20.24" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-86.92" cy="-21.33" r=".12" fill="#8d2a26"/><line x1="-86.92" y1="-19.71" x2="-86.92" y2="-21.16" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-87.31" cy="-21.61" r=".12" fill="#8d2a26"/><line x1="-87.31" y1="-19.99" x2="-87.31" y2="-21.44" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-87.70" cy="-21.90" r=".12" fill="#8d2a26"/><line x1="-87.70" y1="-20.28" x2="-87.70" y2="-21.73" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-88.09" cy="-22.18" r=".12" fill="#8d2a26"/><line x1="-88.09" y1="-20.56" x2="-88.09" y2="-22.01" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-87.52,-20.28 -87.52,-21.38" fill="none" stroke="#333" stroke-width="0.1"/>
+<circle cx="-88.48" cy="-22.47" r=".12" fill="#8d2a26"/><line x1="-88.48" y1="-20.85" x2="-88.48" y2="-22.30" stroke="#8d2a26" stroke-width=".16"/>
+<circle cx="-88.87" cy="-22.75" r=".12" fill="#8d2a26"/><line x1="-88.87" y1="-21.13" x2="-88.87" y2="-22.58" stroke="#8d2a26" stroke-width=".16"/>
+<polyline points="-61.00,0.00 -61.00,-0.90 -61.39,-0.90 -61.39,-1.19 -61.78,-1.19 -61.78,-1.47 -62.17,-1.47 -62.17,-1.75 -62.56,-1.75 -62.56,-2.04 -62.95,-2.04 -62.95,-2.33 -63.34,-2.33 -63.34,-2.61 -63.73,-2.61 -63.73,-2.90 -64.12,-2.90 -64.12,-3.18 -64.51,-3.18 -64.51,-3.46 -64.90,-3.46 -64.90,-3.75 -65.29,-3.75 -65.29,-4.03 -65.68,-4.03 -65.68,-4.32 -66.07,-4.32 -66.07,-4.61 -66.46,-4.61 -66.46,-4.89 -66.85,-4.89 -66.85,-5.17 -67.24,-5.17 -67.24,-5.46 -67.63,-5.46 -67.63,-5.75 -68.02,-5.75 -68.02,-6.03 -68.41,-6.03 -68.41,-6.32 -68.80,-6.32 -68.80,-6.60 -69.19,-6.60 -69.19,-6.88 -69.58,-6.88 -69.58,-7.17 -69.97,-7.17 -69.97,-7.46 -70.36,-7.46 -70.36,-7.74 -70.75,-7.74 -70.75,-8.03 -71.14,-8.03 -71.14,-8.31 -71.53,-8.31 -71.53,-8.59 -71.92,-8.59 -71.92,-8.88 -72.31,-8.88 -72.31,-9.16 -72.70,-9.16 -72.70,-9.45 -73.09,-9.45 -73.09,-9.73 -73.48,-9.73 -73.48,-10.02 -73.87,-10.02 -73.87,-10.30 -74.26,-10.30 -74.26,-10.59 -74.65,-10.59 -74.65,-10.88 -75.04,-10.88 -75.04,-11.16 -75.43,-11.16 -75.43,-11.45 -75.82,-11.45 -75.82,-11.73 -76.21,-11.73 -76.21,-12.01 -76.60,-12.01 -76.60,-12.30 -76.99,-12.30 -76.99,-12.58 -77.38,-12.58 -77.38,-12.87 -77.77,-12.87 -77.77,-13.15 -78.16,-13.15 -78.16,-13.44 -78.55,-13.44 -78.55,-13.72 -78.94,-13.72 -78.94,-14.01 -79.33,-14.01 -79.33,-14.29 -79.72,-14.29 -79.72,-14.58 -80.11,-14.58 -80.11,-14.87 -80.50,-14.87 -80.50,-15.15 -80.89,-15.15 -80.89,-15.43 -81.28,-15.43 -81.28,-15.72 -81.67,-15.72 -81.67,-16.00 -82.06,-16.00 -82.06,-16.29 -82.45,-16.29 -82.45,-16.57 -82.84,-16.57 -82.84,-16.86 -83.23,-16.86 -83.23,-17.14 -83.62,-17.14 -83.62,-17.43 -84.01,-17.43 -84.01,-17.71 -84.40,-17.71 -84.40,-18.00 -84.79,-18.00 -84.79,-18.28 -85.18,-18.28 -85.18,-18.57 -85.57,-18.57 -85.57,-18.85 -85.96,-18.85 -85.96,-19.14 -86.35,-19.14 -86.35,-19.42 -86.74,-19.42 -86.74,-19.71 -87.13,-19.71 -87.13,-19.99 -87.52,-19.99 -87.52,-20.28 -87.91,-20.28 -87.91,-20.56 -88.30,-20.56 -88.30,-20.85 -88.69,-20.85 -88.69,-21.13 -89.08,-21.13 -90.80,-20.85 -90.80,-20.15 -89.08,-19.95 -62.50,0.00" fill="#d79a3c" stroke="#5a3d10" stroke-width="0.12"/>
+<polyline points="-71.14,-7.59 -90.80,-7.59" fill="none" stroke="#555" stroke-width="0.3"/>
+<polyline points="-78.16,-12.72 -90.80,-12.72" fill="none" stroke="#555" stroke-width="0.3"/>
+<polyline points="-90.30,-1.50 -90.30,-23.43" fill="none" stroke="#555" stroke-width="0.6"/>
+<polyline points="-70.00,-1.50 -70.00,-6.27" fill="none" stroke="#777" stroke-width="0.4"/>
+<polyline points="-78.20,-1.50 -78.20,-12.57" fill="none" stroke="#777" stroke-width="0.4"/>
+<polyline points="-85.00,-1.50 -85.00,-17.10" fill="none" stroke="#777" stroke-width="0.4"/>
+<text x="-58.0" y="-15.0" font-size="1.3" text-anchor="start">Westkurve: ein Rang,</text>
+<text x="-58.0" y="-13.2" font-size="1.3" text-anchor="start">72 Stehstufen, 36° steil</text>
+<text x="-46.5" y="-0.5" font-size="1.1" text-anchor="middle">Spielfeld</text>
+<polyline points="-51.50,3.40 -41.50,3.40" fill="none" stroke="#222" stroke-width="0.25"/>
+<text x="-46.5" y="3.0" font-size="1" text-anchor="middle">10 m</text>
+</svg>

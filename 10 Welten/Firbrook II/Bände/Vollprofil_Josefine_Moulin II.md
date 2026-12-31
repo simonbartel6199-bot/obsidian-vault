@@ -215,6 +215,8 @@ dokumentart: kanon
 | **French Press** | Edelstahl | bruchsicher, mit einer Delle vom ersten Ausflug; zieht genau vier Minuten, und so lange redet sie mit niemandem | im Campervan |
 | **Nähmaschine** | alt, von Bernadette | schwarz mit goldenen Ranken, läuft mit Fußpedal und rattert so laut, dass Joëlle im Haus weiß, wann eine Schleife fertig wird | in der Scheunenwohnung, am Fenster |
 | **Album** | Rosen auf dem Einband | die gesammelten Todesanzeigen, mit der Zackenschere ausgeschnitten und nach Peinlichkeit sortiert | in ihrem Zimmer, zwischen den Liebesromanen |
+| **Stickbild** | selbst gestickt | ein Kranz aus Rosen, darin der Spruch von einem alten Grabstein: „Hier ruht, was selten schwieg.“ | in der Stube, über dem Sessel, in dem Joëlle erzählt |
+| **Wasserfotos** | klein, in cremefarbenen Rahmen | früh am Morgen aufgenommen, von jeder Fahrt genau eines; der Löschteich durfte bisher immer bleiben | in ihrem Zimmer, an der Wand zum Bad |
 | **Plattenspieler** | aus dem Haus der Großeltern | dazu ihre alten Chansons; bei einer Platte springt die Nadel immer beim selben „je t’aime“ | in ihrem Zimmer, auf Bernadettes Kommode |
 | **Ohrstöpsel** | in einem Döschen mit Blümchen | ein zweites Paar liegt immer dabei, für Neue hinter der Theke | in der Umhängetasche |
 | **Haarklammer** | groß | hält fast immer ihr Haar am Hinterkopf | im Haar |
