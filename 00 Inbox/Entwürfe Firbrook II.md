@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**33 Entwürfe, 52 offene Punkte in 13 Dateien.**
+**31 Entwürfe, 52 offene Punkte in 13 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -107,15 +107,6 @@ dokumentart: arbeit
 | I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
 | VII · Eigenheiten | 70 | offen | *(offen)* |
 
-## Bände/Hausbuch_Turoldgasse_9.md (4)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Hausbuch Turoldgasse 9 | 14 | offen | **Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail *(offen)* · 5 Terrasse und Garten *(offen)*. |
-| Steckbrief | 23 | Entwurf | / **Wohnfläche** / rund 136 m² *(Entwurf)* / |
-| Steckbrief | 25 | Entwurf | / **Zimmerzahl** / 4 Zimmer, dazu Küche, Bad, Gäste-WC und eine Kammer *(Entwurf)* / |
-| 3 · Grundriss und Flächenübersicht *(Entwurf)* | 78 | Entwurf | ## 3 · Grundriss und Flächenübersicht *(Entwurf)* |
-
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -123,6 +114,13 @@ dokumentart: arbeit
 | 6 · Spitznamen und Anreden | 137 | offen | / Simon Bartel / „die Zwillinge“, zusammen mit Levi / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 138 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 140 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
+
+## Bände/Hausbuch_Turoldgasse_9.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Hausbuch Turoldgasse 9 | 14 | offen | **Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Terrasse und Garten *(offen)*. |
+| 4 · Räume im Detail *(Entwurf)* | 133 | Entwurf | ## 4 · Räume im Detail *(Entwurf)* |
 
 ## Bände/Wohnungsbuch_Ghislainestraße_23.md (2)
 
