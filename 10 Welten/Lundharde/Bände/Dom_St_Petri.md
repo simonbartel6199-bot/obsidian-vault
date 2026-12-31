@@ -319,13 +319,11 @@ In der Mitte steht ein Brunnen, darum liegen vier Beete in Buchsbaum.
 
 ## 10 · Nutzung heute
 
-**Der Dom ist Bischofskirche.** Das Hochamt ist sonntags um 10 Uhr, dazu gibt es Messen am Samstagabend und am Mittwochmorgen und einmal im Monat eine Jugendmesse mit Band. Alle Zeiten stehen im [[Gemeindebuch_der_Lundharde|Gemeindebuch]], Kapitel 2. Voll ist der Dom nur an einem Abend im Jahr, zur Christmette an Heiligabend um 22 Uhr. Dann ist die Fassade beleuchtet und von der ganzen Stadt aus zu sehen.
+**Der Dom ist Bischofskirche.** Das Hochamt ist sonntags um 10 Uhr, dazu gibt es Messen am Samstagabend und am Mittwochmorgen und einmal im Monat eine Jugendmesse mit Band. Alle Zeiten stehen im [[Gemeindebuch_der_Lundharde|Gemeindebuch]], Kapitel 2. Voll ist der Dom nur an einem Abend im Jahr, zur Christmette an Heiligabend um 22 Uhr. Dann sind Fassade und Türme beleuchtet und von der ganzen Stadt aus zu sehen.
 
 **Er klingt auch ohne Gottesdienst.** Die Domsingschule probt dienstags und freitags, der Domchor donnerstagabends. Das größte Konzert ist das Domkonzert am Pfingstsonntag, am 2. Advent folgt das Adventskonzert.
 
-**Besucher sind willkommen.** Die Domführerin zeigt sechsmal in der Woche Dom und Kreuzgang, dreimal auf Deutsch, zweimal auf Dänisch und einmal auf Englisch. Der Domschatz kostet Eintritt. Glockenstuben, Dachstuhl und Sakristei sind nicht öffentlich.
-
-*(offen)*: wann der Dom und der Domschatz geöffnet sind und ob Besucher in die Laterne der Kuppel dürfen.
+**Besucher sind willkommen.** Der Dom ist täglich von 7 bis 19 Uhr offen. Domschatz und Laterne kosten Eintritt und sind von 10 bis 17 Uhr zugänglich, sonntags ab 12 Uhr. Die Domführerin zeigt sechsmal in der Woche Dom und Kreuzgang, dreimal auf Deutsch, zweimal auf Dänisch und einmal auf Englisch. Glockenstuben, Dachstuhl und Sakristei sind nicht öffentlich.
 
 **Es wird immer gebaut.** Die Dombauhütte hält den Bau instand, vor allem Fugen, Dachrinnen und das Maßwerk der Westfassade, das jedes Jahr ein Stück weiter verwittert. An den Chorfenstern wird seit sechs Jahren gearbeitet, fünf weitere stehen noch bevor. Malerei, Tischlerei und Schlosserarbeiten kommen von Betrieben aus dem Sülzviertel.
 

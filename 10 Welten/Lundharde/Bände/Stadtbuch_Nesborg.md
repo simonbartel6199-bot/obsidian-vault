@@ -789,4 +789,3 @@ Manuela Albrecht spricht im Rathaus auch für die auswärtigen Mitglieder des Ku
 ### Was die anderen übelnehmen
 
 Wittrock ist mit der Dominoliste nachsichtiger als mit den übrigen Fraktionen, weil von dort nie Widerstand kommt. Bemerkt haben es alle drei.
-erkt haben es alle drei.
