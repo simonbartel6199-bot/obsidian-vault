@@ -17322,10 +17322,13 @@
 "art": "person",
 "f": {
 "alter": "64",
+"geschwister": [
+"Thierry Beauchamp"
+],
 "ort": [
 "Gartenfeld"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Älteste, Vorsitz des Gemeinderats",
 "verwandt": [
 "Élianne Beauchamp"
@@ -25664,10 +25667,13 @@
 "Élianne Beauchamp"
 ],
 "ort": [
-"Gartenfeld"
+"Ghislainestraße 23"
 ],
-"ort_art": "Viertel",
-"rolle": "Bäckerlehrling bei Fontaine; Herluinstraße und Bahnhofsviertel"
+"ort_art": "Wohnung",
+"rolle": "Bäckerlehrling bei Fontaine; Herluinstraße und Bahnhofsviertel",
+"wohnort": [
+"Ghislainestraße 23"
+]
 },
 "name": "Mathys Beauchamp"
 },
@@ -25675,6 +25681,9 @@
 "art": "person",
 "f": {
 "alter": "58",
+"geschwister": [
+"Françoise Beauchamp"
+],
 "kinder": [
 "Élianne Beauchamp"
 ],
