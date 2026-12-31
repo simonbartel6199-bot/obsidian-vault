@@ -6,6 +6,103 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `897f444b` Merge pull request #110 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Orte und Bauwerke** (91)
+
+> [!note]- Alle Änderungen
+> - Alte Waage (Frederikskoog): gf_bis 3215 → 3250; gf_von 3191 → 3226
+> - Altes E-Werk am Kanal (Nesborg): gf_bis 2485 → 2520; gf_von 2470 → 2505
+> - Am Sande (Nesborg): gf_bis 1946 → 1981; gf_von 1920 → 1955
+> - Anglerverein Nordau, Bootsschuppen (Nesborg): gf_bis 2577 → 2612; gf_von 2569 → 2604
+> - Bahnhof Frederikskoog: gf_bis 3259 → 3294; gf_von 3240 → 3275
+> - Bahnhof Nesborg: gf_bis 1853 → 1888; gf_von 1823 → 1858
+> - Bahnhof Sandhörn: gf_bis 2837 → 2872; gf_von 2824 → 2859
+> - Barocke Backsteinzeilen (Nesborg): gf_bis 1710 → 1745; gf_von 1695 → 1730
+> - Berufsbildende Schule Lundharde (Nesborg): gf_bis 2203 → 2238; gf_von 2189 → 2224
+> - Brand- und Feuerwehrmuseum (Nesborg): gf_bis 2107 → 2142; gf_von 2035 → 2070
+> - Brunnenhaus (Nesborg): gf_bis 2298 → 2333; gf_von 2276 → 2311
+> - Busdepot Nesborg: gf_bis 2568 → 2603; gf_von 2560 → 2595
+> - Campingplatz am See (Lundharde): gf_bis 3409 → 3444; gf_von 3389 → 3424
+> - Campingplatz an der Küste (Lundharde): gf_bis 3388 → 3423; gf_von 3369 → 3404
+> - Der Bunker (Norderhavn): gf_bis 2997 → 3032; gf_von 2984 → 3019
+> - Der Kanal (Nesborg): gf_bis 2439 → 2474; gf_von 2421 → 2456
+> - DGzRS-Station Bakendorp: gf_bis 2693 → 2728; gf_von 2682 → 2717
+> - Die vierzehn Hallenhäuser (Lundharde): gf_bis 3150 → 3185; gf_von 3133 → 3168
+> - Dom St. Petri (Nesborg): gf_bis 1609 → 1644; gf_von 1528 → 1566
+> - Domhof (Nesborg): gf_bis 1665 → 1700; gf_von 1652 → 1687
+> - Domplatz (Nesborg): gf_bis 1633 → 1668; gf_von 1610 → 1645
+> - Domschule (Nesborg): gf_bis 1720 → 1755; gf_von 1711 → 1746
+> - Dorflinde Osterlund: gf_bis 3160 → 3195; gf_von 3151 → 3186
+> - Feuerwache Frederikskoog: gf_bis 3289 → 3324; gf_von 3260 → 3295
+> - Feuerwache Nesborg: gf_bis 2034 → 2069; gf_von 1981 → 2016
+> - Feuerwache Sandhörn: gf_bis 2859 → 2894; gf_von 2849 → 2884
+> - Feuerwehrhaus Bakendorp: gf_bis 2747 → 2782; gf_von 2740 → 2775
+> - Freikirche Nesborg: gf_bis 2220 → 2255; gf_von 2204 → 2239
+> - Friedhof Nesborg: gf_bis 2550 → 2585; gf_von 2537 → 2572
+> - Fußballplatz (Nesborg): gf_bis 2536 → 2571; gf_von 2526 → 2561
+> - Fähranleger Skandinavien (Norderhavn): gf_bis 2938 → 2973; gf_von 2917 → 2952
+> - Gemeindesaal Sülzviertel (Nesborg): gf_bis 2229 → 2264; gf_von 2221 → 2256
+> - Gemeinschaftsschule Frederikskoog: gf_bis 3358 → 3393; gf_von 3342 → 3377
+> - Gemeinschaftsschule Nesborg: gf_bis 2188 → 2223; gf_von 2171 → 2206
+> - Gerätehaus Holtum: gf_bis 3112 → 3147; gf_von 3102 → 3137
+> - Gerätehaus Langby: gf_bis 3091 → 3126; gf_von 3077 → 3112
+> - Giebelhäuser im Barockraster (Nesborg): gf_bis 1875 → 1910; gf_von 1854 → 1889
+> - Grachtenhäuser Frederikskoog: gf_bis 3309 → 3344; gf_von 3290 → 3325
+> - Gradierbau (Nesborg): gf_bis 2400 → 2435; gf_von 2357 → 2392
+> - Grundschule Bakendorp: gf_bis 2739 → 2774; gf_von 2732 → 2767
+> - Grundschule Frederikskoog: gf_bis 3341 → 3376; gf_von 3333 → 3368
+> - Grüne Fassaden des Hafenviertels (Sandhörn): gf_bis 2867 → 2902; gf_von 2860 → 2895
+> - Haus am Kurpark (Nesborg): gf_bis 1917 → 1952; gf_von 1910 → 1945
+> - Haus Rickmers (Langby): gf_bis 3099 → 3134; gf_von 3092 → 3127
+> - Haus Seifert-Thoms (Sandhörn): gf_bis 2884 → 2919; gf_von 2877 → 2912
+> - Herrenbrücke (Nesborg): gf_bis 2469 → 2504; gf_von 2456 → 2491
+> - Hotels im Backsteinlook (Nesborg): gf_bis 1890 → 1925; gf_von 1876 → 1911
+> - Hummerbuden Bakendorp: gf_bis 2681 → 2716; gf_von 2664 → 2699
+> - Häuser der Langen Straße (Langby): gf_bis 3067 → 3102; gf_von 3044 → 3079
+> - Inselhafen Bakendorp: gf_bis 2663 → 2698; gf_von 2648 → 2683
+> - Kirche Bakendorp: gf_bis 2731 → 2766; gf_von 2694 → 2729
+> - Kirche Frederikskoog: gf_bis 3239 → 3274; gf_von 3216 → 3251
+> - Kirche Sandhörn: gf_bis 2823 → 2858; gf_von 2808 → 2843
+> - Kleiner Hafen (Frederikskoog): gf_bis 3446 → 3481; gf_von 3421 → 3456
+> - Kreuzfahrtkai (Norderhavn): gf_bis 2948 → 2983; gf_von 2939 → 2974
+> - Kreuzgang mit Kräutergarten (Nesborg): gf_bis 1651 → 1686; gf_von 1634 → 1669
+> - Kurhaus (Nesborg): gf_bis 2356 → 2391; gf_von 2320 → 2355
+> - Kurpark (Nesborg): gf_bis 2275 → 2310; gf_von 2236 → 2271
+> - Leuchtturm Bakenplate (Lundharde): gf_bis 2647 → 2682; gf_von 2596 → 2631
+> - Leuchtturm Sandhörn: gf_bis 2807 → 2842; gf_von 2750 → 2785
+> - Lundburgbrücke (Nesborg): gf_bis 2455 → 2490; gf_von 2440 → 2475
+> - Lundburggasse (Nesborg): gf_bis 1678 → 1713; gf_von 1666 → 1701
+> - Markt (Nesborg): gf_bis 1778 → 1813; gf_von 1757 → 1792
+> - Mennonitenhaus (Frederikskoog): gf_bis 3190 → 3225; gf_von 3163 → 3198
+> - MVZ Nesborg: gf_bis 1901 → 1936; gf_von 1891 → 1926
+> - Nesborg-Arena: gf_bis 2525 → 2560; gf_von 2497 → 2532
+> - Norderhavn (K-41): gf_bis 2916 → 2951; gf_von 2887 → 2922
+> - Polizeiwache Nesborg: gf_bis 2559 → 2594; gf_von 2551 → 2586
+> - Rathaus Frederikskoog: gf_bis 3332 → 3367; gf_von 3318 → 3353
+> - Rathaus Nesborg: gf_bis 1756 → 1791; gf_von 1723 → 1758
+> - Reetgedeckte Waldhäuser (Lundharde): gf_bis 3130 → 3165; gf_von 3113 → 3148
+> - Ruderclub Nesborg, Bootshaus am Kanal: gf_bis 2494 → 2529; gf_von 2486 → 2521
+> - Sandschule (Nesborg): gf_bis 2118 → 2153; gf_von 2108 → 2143
+> - Schifferkirche Langby: gf_bis 3043 → 3078; gf_von 3000 → 3035
+> - Schifferschule Langby: gf_bis 3076 → 3111; gf_von 3068 → 3103
+> - Seniorenheim Koogblick (Frederikskoog): gf_bis 3317 → 3352; gf_von 3310 → 3345
+> - Seniorenresidenz Domblick (Nesborg): gf_bis 1909 → 1944; gf_von 1902 → 1937
+> - Silos und Schüttgutliegeplatz (Norderhavn): gf_bis 2969 → 3004; gf_von 2961 → 2996
+> - St. Katharinen (Nesborg): gf_bis 2170 → 2205; gf_von 2125 → 2160
+> - St. Laurentius (Nesborg): gf_bis 1980 → 2015; gf_von 1947 → 1982
+> - St. Marien (Nesborg): gf_bis 1822 → 1857; gf_von 1779 → 1814
+> - Stintmarkt (Nesborg): gf_bis 1694 → 1729; gf_von 1679 → 1714
+> - Sundbrücke (Norderhavn): gf_bis 2983 → 3018; gf_von 2970 → 3005
+> - Sundschule Sandhörn: gf_bis 2876 → 2911; gf_von 2868 → 2903
+> - Thermalbad (Nesborg): gf_bis 2319 → 2354; gf_von 2299 → 2334
+> - Wasserschloss Schloßwerder (Reetum): dach – → Haube; geschosse – → 2–3; gf_bis 1509 → 1547; material Reet → Backstein, Marmor, Reet, Sandstein
+> - Werft Norderhavn: gf_bis 2960 → 2995; gf_von 2949 → 2984
+> - Wohnung Lindqvist (Frederikskoog): gf_bis 3366 → 3401; gf_von 3359 → 3394
+> - Yachthafen Frederikskoog: gf_bis 3420 → 3455; gf_von 3410 → 3445
+> - Yachthafen Nesborg: gf_bis 2418 → 2453; gf_von 2401 → 2436
+> - Yachthafen Sandhörn: gf_bis 2848 → 2883; gf_von 2838 → 2873
+
 ## 2026-12-31 · `64d7fcff` Merge pull request #108 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Fahrzeuge, Teams und Feste** (3)
