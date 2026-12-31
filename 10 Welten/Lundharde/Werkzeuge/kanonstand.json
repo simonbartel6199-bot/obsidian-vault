@@ -4895,7 +4895,11 @@
 "art": "person",
 "f": {
 "alter": "58",
-"rolle": "selbst Malerin"
+"ort": [
+"Lundharde TV, Studio (Reetum)"
+],
+"ort_art": "Organisation",
+"rolle": "Vorsitzende des Kunstvereins Lundharde"
 },
 "name": "Gabriele Toft"
 },
@@ -4903,7 +4907,7 @@
 "art": "person",
 "f": {
 "alter": "52",
-"rolle": "Inhaber; Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie"
+"rolle": "Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie"
 },
 "name": "Malik Wessels"
 },
@@ -4911,7 +4915,7 @@
 "art": "person",
 "f": {
 "alter": "34",
-"rolle": "Inhaberin; zeigt regionale Nachwuchskünstler"
+"rolle": "zeigt regionale Nachwuchskünstler"
 },
 "name": "Bente Sörensen"
 },
@@ -11951,7 +11955,7 @@
 "Nesborg"
 ],
 "ort_art": "Viertel",
-"rolle": "Domkapellmeisterin; Leitung Domkapellmeisterin"
+"rolle": "Domkapellmeisterin"
 },
 "name": "Christine Sengbusch"
 },
@@ -12179,7 +12183,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Kantorin; Leitung Kantorin"
+"rolle": "Kantorin"
 },
 "name": "Susanne Klang"
 },
@@ -14222,7 +14226,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "der eigens aus Reetum zu den Proben pendelt"
+"rolle": "Leiter des Jazzensembles Nesborg"
 },
 "name": "Axel Braun"
 },
@@ -14234,7 +14238,7 @@
 "Sandhörn"
 ],
 "ort_art": "Viertel",
-"rolle": "Vorsitzender — fährt mit dem Chor einmal im Jahr nach Reetum; Vorsitz"
+"rolle": "Vorsitzender des Shantychors Sandhörn; Vorsitzender — fährt mit dem Chor einmal im Jahr nach Reetum"
 },
 "name": "Wolfgang Todsen"
 },
@@ -14242,7 +14246,11 @@
 "art": "person",
 "f": {
 "alter": "58",
-"rolle": "Leitung: Heiko Fink (58) — selbst früher Feuerwehrmann"
+"ort": [
+"Lundharde TV, Studio (Reetum)"
+],
+"ort_art": "Organisation",
+"rolle": "Leiter der Blaskapelle Lundharde"
 },
 "name": "Heiko Fink"
 },
@@ -14250,10 +14258,6 @@
 "art": "person",
 "f": {
 "alter": "24",
-"ort": [
-"Reetum"
-],
-"ort_art": "Organisation",
 "rolle": "Gesang"
 },
 "name": "Nele Fromm"
@@ -14262,10 +14266,6 @@
 "art": "person",
 "f": {
 "alter": "26",
-"ort": [
-"Reetum"
-],
-"ort_art": "Organisation",
 "rolle": "Gitarre"
 },
 "name": "Kolja Bruns"
@@ -14274,10 +14274,6 @@
 "art": "person",
 "f": {
 "alter": "23",
-"ort": [
-"Reetum"
-],
-"ort_art": "Organisation",
 "rolle": "Bass"
 },
 "name": "Svea Isele"
@@ -14286,10 +14282,6 @@
 "art": "person",
 "f": {
 "alter": "25",
-"ort": [
-"Reetum"
-],
-"ort_art": "Organisation",
 "rolle": "Schlagzeug"
 },
 "name": "Malik Klug"
@@ -14298,10 +14290,6 @@
 "art": "person",
 "f": {
 "alter": "27",
-"ort": [
-"Nesborg"
-],
-"ort_art": "Organisation",
 "rolle": "Gesang, Gitarre"
 },
 "name": "Finn Lenz"
@@ -14310,10 +14298,6 @@
 "art": "person",
 "f": {
 "alter": "25",
-"ort": [
-"Nesborg"
-],
-"ort_art": "Organisation",
 "rolle": "Gitarre"
 },
 "name": "Jella Merz"
@@ -14322,10 +14306,6 @@
 "art": "person",
 "f": {
 "alter": "29",
-"ort": [
-"Nesborg"
-],
-"ort_art": "Organisation",
 "rolle": "Bass"
 },
 "name": "Erik Noll"
@@ -14334,10 +14314,6 @@
 "art": "person",
 "f": {
 "alter": "24",
-"ort": [
-"Nesborg"
-],
-"ort_art": "Organisation",
 "rolle": "Schlagzeug"
 },
 "name": "Rasmus Oswald"
@@ -14346,10 +14322,6 @@
 "art": "person",
 "f": {
 "alter": "26",
-"ort": [
-"Nesborg"
-],
-"ort_art": "Organisation",
 "rolle": "Keyboard"
 },
 "name": "Wencke Preuss"
@@ -14943,7 +14915,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Sportökonomin"
+"rolle": "Geschäftsführerin des Nesborger HV; Sportökonomin"
 },
 "name": "Kathrin Fiedler"
 },

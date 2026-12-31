@@ -6,6 +6,29 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `3c715374` Merge pull request #87 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (18)
+
+- Axel Braun: Ämter der eigens aus Reetum zu den Proben pendelt → Leiter des Jazzensembles Nesborg
+- Bente Sörensen: Ämter Inhaberin; zeigt regionale Nachwuchskünstler → zeigt regionale Nachwuchskünstler
+- Christine Sengbusch: Ämter Domkapellmeisterin; Leitung Domkapellmeisterin → Domkapellmeisterin
+- Erik Noll: Ort Nesborg → –; Ort (Art) Organisation → –
+- Finn Lenz: Ort Nesborg → –; Ort (Art) Organisation → –
+- Gabriele Toft: Ort – → Lundharde TV, Studio (Reetum); Ort (Art) – → Organisation; Ämter selbst Malerin → Vorsitzende des Kunstvereins Lundharde
+- Heiko Fink: Ort – → Lundharde TV, Studio (Reetum); Ort (Art) – → Organisation; Ämter Leitung: Heiko Fink (58) — selbst früher Feuerwehrmann → Leiter der Blaskapelle Lundharde
+- Jella Merz: Ort Nesborg → –; Ort (Art) Organisation → –
+- Kathrin Fiedler: Ämter Sportökonomin → Geschäftsführerin des Nesborger HV; Sportökonomin
+- Kolja Bruns: Ort Reetum → –; Ort (Art) Organisation → –
+- Malik Klug: Ort Reetum → –; Ort (Art) Organisation → –
+- Malik Wessels: Ämter Inhaber; Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie → Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie
+- Nele Fromm: Ort Reetum → –; Ort (Art) Organisation → –
+- Rasmus Oswald: Ort Nesborg → –; Ort (Art) Organisation → –
+- Susanne Klang: Ämter Kantorin; Leitung Kantorin → Kantorin
+- Svea Isele: Ort Reetum → –; Ort (Art) Organisation → –
+- Wencke Preuss: Ort Nesborg → –; Ort (Art) Organisation → –
+- Wolfgang Todsen: Ämter Vorsitzender — fährt mit dem Chor einmal im Jahr nach Reetum; Vorsitz → Vorsitzender des Shantychors Sandhörn; Vorsitzender — fährt mit dem Chor einmal im Jahr nach Reetum
+
 ## 2026-12-31 · `34ece7b4` Merge pull request #86 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (33)
