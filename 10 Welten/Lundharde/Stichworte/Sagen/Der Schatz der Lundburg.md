@@ -11,16 +11,17 @@ tags: [lundharde, stichwort, sage, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Ort: Dom St. Petri, Krypta, Domhalbinsel
+Kern: Silber, eine Kriegskasse oder eine Reliquie, vergraben vor dem Ende der Burg
 
 ## Stichworte
-- Die Lundburg, die einst an der Stelle stand, wo heute die Lundburgbrücke ihren Namen trägt, ist bis auf ein paar Wandmalerei-Fragmente in der Domkrypta spurlos verschwunden
-- Warum ihn nie jemand fand: Mit dem Dombau darüber und rundherum wäre jede Suche eine Suche unter dem Gotteshaus selbst — was seit Jahrhunderten als unschicklich gilt und nie ernsthaft versucht wurde
-- Wie ernst wird sie genommen: Historiker im Museumsverein winken ab — für sie sind die Krypta-Fragmente alles, was von der Burg übrig sein kann
-- Nicht zu verwechseln mit dem echten Domschatz in der Schatzkammer des Südturms — der ist bekannt, katalogisiert und öffentlich zu besichtigen
+- Ort: Domhalbinsel in Nesborg, unter dem Dom St. Petri
+- Wie ernst: Historiker winken ab, Schatzsucher kommen trotzdem
+- Die Lundburg stand, wo heute der Dom steht
+- Gesucht hat ihn nie jemand ernsthaft, denn man müsste unter dem Gotteshaus graben, und das gilt seit Jahrhunderten als unschicklich
+- Der Domschatz in der Schatzkammer des Südturms ist etwas anderes
 
 ## Verbunden mit
-- [[Lundharde]] · [[Dom St. Petri (Nesborg)]] · [[Domhalbinsel]]
+- [[Lundharde]] · [[Domhalbinsel]] · [[Nesborg]] · [[Dom St. Petri (Nesborg)]]
 
 ## Fundstellen
-- [[Sagen_und_Geschichten_der_Lundharde#4 · Der Schatz der Lundburg]]
+- [[Sagen_und_Geschichten_der_Lundharde#5 · Der Schatz der Lundburg]]

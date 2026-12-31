@@ -121,7 +121,7 @@ tags: [entwurf]
 
 **Formel.** Der größte Steinbutt, der je vor der Lundharde schwamm, wächst mit jeder Generation. Verschwundene Bootsschlüssel, ein leergefressenes Butterbrot, ein umgekippter Eimer Köder: „Das war bestimmt der Buttkönig“, heißt es mit todernstem Gesicht. Beim Hafenfest wird der größte Fang des Tages zum Buttkönig gekürt und gleich am Kai gegrillt. Wyker posiert schon vor dem Start als Sieger, fängt jedes Jahr den kleinsten Butt und erklärt hinterher, warum die Wertung falsch liegt.
 
-**Wo.** Häfen und Küste, einmal im Jahr das Hafenfest in Reetum; [[Sagen_und_Geschichten_der_Lundharde#7 · Der Buttkönig|Sagen und Geschichten, Kapitel 7]].
+**Wo.** Häfen und Küste, einmal im Jahr das Hafenfest in Reetum; [[Sagen_und_Geschichten_der_Lundharde#8 · Der Buttkönig|Sagen und Geschichten, Kapitel 8]].
 
 | So groß ist er gerade | Erzählt in |
 |---|---|
@@ -133,7 +133,7 @@ tags: [entwurf]
 
 **Formel.** In Nebelnächten steht auf der Zugbrücke von Schloßwerder eine Ahnfrau, deren Kleid nie ganz trocken wirkt. Wer sie grüßt, hat im Jahr darauf Glück; wer vorbeigeht, hat eben keins. Auf dem Schloss gibt es dazu weder Bestätigung noch Dementi.
 
-**Wo.** Schloßwerder und Umgebung, gern bei Führungen; [[Sagen_und_Geschichten_der_Lundharde#2 · Die Weiße Frau von Schloßwerder|Sagen und Geschichten, Kapitel 2]].
+**Wo.** Schloßwerder und Umgebung, gern bei Führungen; [[Sagen_und_Geschichten_der_Lundharde#3 · Die Weiße Frau von Schloßwerder|Sagen und Geschichten, Kapitel 3]].
 
 ## 18 · Die dänische Bank
 

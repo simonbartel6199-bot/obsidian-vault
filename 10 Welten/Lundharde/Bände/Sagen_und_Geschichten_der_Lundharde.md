@@ -3,96 +3,153 @@ dokumentart: kanon
 ---
 # Sagen und Geschichten der Lundharde
 
-Sieben Legenden, verteilt über den ganzen Kreis — jede an einen bereits bestehenden Ort oder ein bereits bestehendes Kanon-Detail geknüpft, keine davon widerspricht dem, was dort schon feststeht.
+**Zweck:** der Band über die sieben Sagen des Kreises: wo sie spielen, was erzählt wird und wie ernst man sie nimmt. Die Wendungen, die daraus im Alltag geworden sind, stehen in den [[Running_Gags_Lundharde|Running Gags]], Tiere und Wetter in [[Natur_und_Wetter_der_Lundharde|Natur und Wetter der Lundharde]].
+
+**Gliederung:** 1 Überblick · 2 Der Schwarze Bock · 3 Die Weiße Frau von Schloßwerder · 4 Die Glocke von Fischerwerder · 5 Der Schatz der Lundburg · 6 Vogelwerder · 7 Das Sturmlicht · 8 Der Buttkönig · 9 Was quer liegt
 
 ---
 
-## 1 · Der Schwarze Bock
+## 1 · Überblick
 
-**Ort:** Das Bergland, Großer Buchenwald.
+| Feld | Angabe |
+|---|---|
+| **Sagen** | 7 |
+| **Am und im Lundsee** | Weiße Frau, Glocke von Fischerwerder, Vogelwerder |
+| **An der Ostsee** | Sturmlicht, Buttkönig |
+| **An Land** | Schwarzer Bock im Bergland, Schatz der Lundburg in Nesborg |
 
-Eine alte Geschichte, älter als jede Wildkamera: Schäfer und Waldarbeiter erzählen sich seit Generationen vom **Schwarzen Bock**, der in klaren Winternächten durchs Bergland zieht — größer als ein Luchs, lautlos, mit Augen, die im Scheinwerferlicht nicht aufleuchten wie bei anderen Tieren. Wer ihn sieht, soll im selben Jahr eine wichtige Entscheidung noch einmal überdenken.
+Fast alle Sagen der Lundharde handeln vom Wasser. Drei spielen am Lundsee, zwei an der Ostsee, eine im Bergland und eine unter dem Dom in Nesborg. Erzählt werden sie auf Booten, bei Führungen, am Tresen und am Kinderbett.
 
-**Warum sie gerade jetzt wieder erzählt wird:** Die neuen Wildkamera-Aufnahmen — auf denen man nicht erkennt, ob es ein Luchs ist oder etwas Größeres — haben die alte Geschichte neu befeuert. Die einen sagen, das sei natürlich nur ein großer Luchs. Die anderen holen die alte Geschichte vom Schwarzen Bock wieder hervor. Gelöst wird es dadurch nicht — im Gegenteil.
-
-*Der Wolf im Bergland bleibt davon unberührt — eigenes Thema, keine Legende, nur eine offene Verwaltungsfrage.*
-
----
-
-## 2 · Die Weiße Frau von Schloßwerder
-
-**Ort:** Wasserschloss Schloßwerder.
-
-Eine Ahnfrau des Geschlechts von Ehrenfeld soll vor Generationen im Burggraben ertrunken sein. Seither erzählt man sich: In Nebelnächten steht sie auf der Zugbrücke, weißes Kleid, das nie ganz trocken wirkt, und schaut zum Wasser hinunter.
-
-**Wer sie grüßt, dem soll im Jahr darauf ein Glücksfall widerfahren.** Wer an ihr vorbeigeht, ohne sie zu beachten, dem widerfährt nichts Schlimmes — nur eben auch kein Glück.
-
-**Wie ernst wird sie genommen:** Auf dem Schloss selbst hält man sich bedeckt dazu — weder Bestätigung noch Dementi, eine gewisse stille Duldung der Geschichte gegenüber Besuchern. In der Umgebung ist sie eher liebevoller Running Gag als echte Gruselgeschichte, gern bei Führungen erzählt.
+Offen daran glauben will kaum jemand. Nach dreien richtet man sich trotzdem: Wer die Glocke hört, bleibt an Land, wer das Sturmlicht gesehen hat, wird danach gefragt, und wer als Kind vom Vogelwerder gehört hat, paddelt nicht hinüber.
 
 ---
 
-## 3 · Die Glocke von Fischerwerder
+## 2 · Der Schwarze Bock
 
-**Ort:** Fischerwerder, Rorbu-Siedlung im Lundsee.
+| Feld | Angabe |
+|---|---|
+| **Ort** | Lehner Bergland, Großer Buchenwald |
+| **Kern** | ein großes, lautloses Tier in klaren Winternächten |
+| **Wie ernst** | die einen sagen Luchs, die anderen Schwarzer Bock |
 
-Vor Generationen soll ein Fischerboot bei einem plötzlichen Sturm auf dem Lundsee gesunken sein, mit der kleinen Schiffsglocke an Bord, die jedes Boot der Insel damals trug. Seither erzählt man sich: Wenn ein schwerer Sturm aufzieht, ist unter Wasser noch ein einzelner, gedämpfter Glockenschlag zu hören — ein letztes Warnsignal.
+Schäfer und Waldarbeiter erzählen seit Generationen vom Schwarzen Bock, der in klaren Winternächten durchs Bergland zieht. Er ist größer als ein Luchs und lautlos, und seine Augen leuchten im Scheinwerferlicht nicht auf wie bei anderen Tieren. Wer ihn sieht, soll im selben Jahr eine wichtige Entscheidung noch einmal überdenken.
 
-**Die Regel unter den Fischerwerder-Bewohnern:** Wer die Glocke zu hören glaubt, fährt an diesem Tag nicht raus, ganz gleich, wie ruhig das Wasser gerade aussieht. Niemand gibt offen zu, wirklich daran zu glauben — aber es fährt trotzdem niemand raus, wenn jemand sagt, er habe sie gehört.
-
-**Wie ernst wird sie genommen:** Unter den neun Dauerbewohnern und den drei verbliebenen Fischern durchaus ernst — eine Art stiller Sicherheitsregel, in Legendenform verpackt. Die Feriengäste in den anderen Häusern kennen die Geschichte meist nur als hübsche Anekdote vom Vermieter.
-
----
-
-## 4 · Der Schatz der Lundburg
-
-**Ort:** Dom St. Petri, Krypta, Domhalbinsel.
-
-Die Lundburg, die einst an der Stelle stand, wo heute die Lundburgbrücke ihren Namen trägt, ist bis auf ein paar Wandmalerei-Fragmente in der Domkrypta spurlos verschwunden. Die Legende sagt: Bevor die Burg aufgegeben oder zerstört wurde, habe man ihren Schatz — Silber, eine Kriegskasse, manche sagen sogar eine Reliquie — irgendwo zwischen Burggelände und der neuen Kirche vergraben, „dorthin, wo Gottes Schutz beginnt".
-
-**Warum ihn nie jemand fand:** Mit dem Dombau darüber und rundherum wäre jede Suche eine Suche unter dem Gotteshaus selbst — was seit Jahrhunderten als unschicklich gilt und nie ernsthaft versucht wurde.
-
-**Wie ernst wird sie genommen:** Historiker im Museumsverein winken ab — für sie sind die Krypta-Fragmente alles, was von der Burg übrig sein kann. Schatzsucher mit Metalldetektoren tauchen trotzdem alle paar Jahre am Rand der Domhalbinsel auf, werden aber schnell vom Küster verscheucht, sobald sie zu nah ans Kirchengelände kommen.
-
-*Nicht zu verwechseln mit dem echten Domschatz in der Schatzkammer des Südturms — der ist bekannt, katalogisiert und öffentlich zu besichtigen.*
+Die neuen Aufnahmen der Wildkameras haben die alte Geschichte wieder aufgebracht. Man erkennt darauf nicht, ob es ein Luchs ist oder etwas Größeres. Mit dem Wolf im Bergland hat die Sage nichts zu tun.
 
 ---
 
-## 5 · Vogelwerder
+## 3 · Die Weiße Frau von Schloßwerder
 
-**Ort:** Die Vogelwerder, Kleininseln im Lundsee vor Nesborg.
+| Feld | Angabe |
+|---|---|
+| **Ort** | Wasserschloss Schloßwerder |
+| **Kern** | eine ertrunkene Ahnfrau steht in Nebelnächten auf der Zugbrücke |
+| **Wie ernst** | eher liebevoller Running Gag als Gruselgeschichte |
 
-Die Vogelwerder liegen von Nesborgs Westufer aus gut sichtbar im Lundsee — und genau das macht die Geschichte glaubwürdig, die sich hält: Wer eine der Inseln betritt, verliert die Orientierung im Schilf, obwohl man das Ufer die ganze Zeit sehen kann. Manche berichten, sie seien Stunden umhergeirrt, nur wenige hundert Meter von der eigenen Anlegestelle entfernt.
+Eine Ahnfrau der Familie von Ehrenfeld soll vor Generationen im Burggraben ertrunken sein. Seither steht sie in Nebelnächten auf der Zugbrücke und schaut zum Wasser hinunter. Ihr weißes Kleid wirkt nie ganz trocken.
 
-**Die nüchterne Erklärung, die alle kennen und trotzdem ignorieren:** Dichtes, mannshohes Schilf und ähnlich aussehende schmale Wasserrinnen zwischen den Halmen verwirren tatsächlich die Orientierung — ein reiner Naturschutzgrund, kein Rätsel. Das Betretungsverbot dient dem Brutgebiet, nicht dem Schutz vor der Geschichte.
+Wer sie grüßt, dem soll im Jahr darauf ein Glücksfall widerfahren. Wer an ihr vorbeigeht, dem geschieht nichts Schlimmes, er hat nur eben auch kein Glück.
 
-**Wie ernst wird sie genommen:** Als Kindergeschichte sehr ernst — Eltern nutzen sie gezielt, um Kinder vom heimlichen Übersetzen mit dem eigenen Kanu abzuhalten. Erwachsene erzählen sie eher augenzwinkernd weiter, wissen aber genau, dass das Verbot ohnehin aus gutem Grund besteht.
-
----
-
-## 6 · Das Sturmlicht
-
-**Ort:** Die Ostseeküste, vor allem bei Norderhavn.
-
-Alte Fischer und Küstenbewohner erzählen: Bevor eine wirklich schwere Sturmflut aufzieht, soll draußen auf dem Wasser für wenige Sekunden ein fahles, grünliches Licht am Horizont stehen — zu lange für einen Blitz, zu kurz für ein Schiff, an einer Stelle, wo keine Fahrrinne verläuft.
-
-**Die Sturmflut von 1962**, die die Deiche bei Norderhavn und auf Bakenoog brach, ist der Grund, warum die Geschichte bis heute ernst genommen wird: Mehrere ältere Fischer schwören noch immer, das Licht in der Nacht davor gesehen zu haben — lange bevor irgendeine Wetterwarnung kam.
-
-**Wie ernst wird sie genommen:** Bei der DGzRS-Station und unter älteren Fischern durchaus mit einem gewissen Respekt behandelt — niemand würde deswegen einen offiziellen Alarm auslösen, aber wer das Licht gesehen haben will, wird nicht ausgelacht, sondern ernst gefragt, wo genau und wie lange. Jüngere Fischer und Wissenschaftler halten es für Nachleuchten von Algen oder Reflexionen und winken ab — aber sie fahren an solchen Abenden trotzdem nicht ganz so weit raus wie sonst.
+Auf dem Schloss hält man sich bedeckt. Es gibt weder Bestätigung noch Dementi, und vor Besuchern wird die Geschichte still geduldet. In der Umgebung erzählt man sie gern bei Führungen.
 
 ---
 
-## 7 · Der Buttkönig
+## 4 · Die Glocke von Fischerwerder
 
-**Ort:** Die Ostsee vor der Lundharde, der alte Fischereihafen in Reetum — heute der Yachthafen —, Hafenfest.
+| Feld | Angabe |
+|---|---|
+| **Ort** | Fischerwerder im Lundsee |
+| **Kern** | ein gedämpfter Glockenschlag unter Wasser warnt vor schwerem Sturm |
+| **Wie ernst** | unter den Bewohnern durchaus ernst |
 
-Fischer erzählen sich seit jeher vom **Buttkönig** — angeblich der größte Steinbutt, der je durch die Ostsee vor der Lundharde gezogen ist. In der Erzählung wächst er mit jeder Generation: Mal so groß wie ein Tischtuch, mal „so groß wie das Beiboot", mal — bei der neuesten Version, erzählt von einem Fünfzehnjährigen am Fähranleger — „größer als der Kreuzfahrtkai".
+Vor Generationen soll ein Fischerboot bei einem plötzlichen Sturm auf dem Lundsee gesunken sein. An Bord war die kleine Schiffsglocke, die damals jedes Boot der Insel trug. Zieht ein schwerer Sturm auf, ist unter Wasser noch ein einzelner Schlag zu hören.
 
-**Das Lächerliche daran ist allen bewusst:** Ein Butt ist flach, langsam, lebt am Grund und hat noch nie irgendjemandem etwas getan außer selbst gefangen zu werden. Trotzdem wird ihm reihenweise Unfug angehängt: verschwundene Bootsschlüssel, ein leergefressenes Butterbrot aus der Kombüse, ein umgekippter Eimer Köder — „das war bestimmt der Buttkönig", heißt es dann, mit todernstem Gesicht.
+**Tradition:** Wer die Glocke zu hören glaubt, fährt an diesem Tag nicht hinaus, ganz gleich, wie ruhig das Wasser aussieht. Niemand gibt zu, daran zu glauben, aber wenn jemand sagt, er habe sie gehört, bleiben alle an Land.
 
-**Der jährliche Angelwettbewerb macht daraus Tradition:** Beim Hafenfest wird tatsächlich geangelt — wer den größten Steinbutt des Tages an Land zieht, wird zum diesjährigen „Buttkönig" gekürt. Der Fisch wird direkt am Kai gegrillt und unter allen Anwesenden verteilt — die Krone hat also, anders als bei der alten Legende, eine sehr kurze Regierungszeit.
+Für die neun Dauerbewohner und die drei verbliebenen Fischer ist das eine stille Sicherheitsregel. Die Feriengäste kennen die Geschichte meist nur als hübsche Anekdote vom Vermieter.
 
-**Wyker macht jedes Jahr mit** — meldet sich früh an, posiert schon vor dem Start für Fotos, als hätte er längst gewonnen. Nachweislich fängt er zuverlässig den kleinsten Butt im gesamten Teilnehmerfeld, Jahr für Jahr, was ihn nicht davon abhält, sich selbst hinterher als eigentlichen Sieger zu bezeichnen — mit wechselnden Ausreden, warum die offizielle Wertung falsch liege.
+---
 
-**Die Kinder dürfen zusätzlich raten**, wie groß der Buttkönig der alten Legende inzwischen geworden sein müsste — der Gewinner bekommt den „Buttkönig-Wanderpokal", ein schlecht lackierter, ziemlich kleiner Holzfisch, passend zum ganzen Größenwahn der Geschichte.
+## 5 · Der Schatz der Lundburg
 
-**Wie ernst wird sie genommen:** Die Legende selbst gar nicht — das ist der Witz. Der Wettbewerb dagegen wird jedes Jahr mit vollem Ernst und großem Vergnügen ausgetragen, nicht zuletzt wegen Wykers verlässlichem Auftritt als selbsternannter Verlierer-Sieger.
+| Feld | Angabe |
+|---|---|
+| **Ort** | Domhalbinsel in Nesborg, unter dem Dom St. Petri |
+| **Kern** | Silber, eine Kriegskasse oder eine Reliquie, vergraben vor dem Ende der Burg |
+| **Wie ernst** | Historiker winken ab, Schatzsucher kommen trotzdem |
+
+Die Lundburg stand, wo heute der Dom steht. Geblieben sind von ihr nur Steine in der Krypta. Bevor die Burg verschwand, heißt es, habe man ihren Schatz zwischen Burggelände und neuer Kirche vergraben, „dorthin, wo Gottes Schutz beginnt“. Die einen reden von Silber, die anderen von einer Kriegskasse, manche von einer Reliquie.
+
+Gesucht hat ihn nie jemand ernsthaft, denn man müsste unter dem Gotteshaus graben, und das gilt seit Jahrhunderten als unschicklich. Im [[Vereinsbuch_der_Lundharde#Museumsverein Nesborg|Museumsverein Nesborg]] hält man die Steine der Krypta für alles, was von der Burg übrig ist. Alle paar Jahre tauchen am Rand der Domhalbinsel Leute mit Metalldetektoren auf. Sobald sie der Kirche zu nahe kommen, werden sie aus der Küsterei verscheucht.
+
+Der Domschatz in der Schatzkammer des Südturms ist etwas anderes. Er ist bekannt, katalogisiert und zu besichtigen.
+
+---
+
+## 6 · Vogelwerder
+
+| Feld | Angabe |
+|---|---|
+| **Ort** | die Vogelwerder, Kleininseln im Lundsee vor Nesborg |
+| **Kern** | wer eine der Inseln betritt, verirrt sich im Schilf |
+| **Wie ernst** | als Kindergeschichte sehr ernst, sonst mit einem Augenzwinkern |
+
+Die Vogelwerder sind vom Westufer Nesborgs gut zu sehen. Wer eine der Inseln betritt, heißt es, verliert im Schilf die Orientierung, obwohl das Ufer die ganze Zeit in Sicht ist. Manche berichten, sie seien stundenlang umhergeirrt, nur wenige hundert Meter von der eigenen Anlegestelle entfernt.
+
+Die nüchterne Erklärung kennen alle: Das Schilf ist mannshoch, und die schmalen Wasserrinnen dazwischen sehen gleich aus. Betreten ist ohnehin verboten, weil dort Vögel brüten.
+
+Eltern erzählen die Geschichte gezielt, damit Kinder nicht heimlich mit dem Kanu übersetzen. Erwachsene geben sie eher augenzwinkernd weiter.
+
+---
+
+## 7 · Das Sturmlicht
+
+| Feld | Angabe |
+|---|---|
+| **Ort** | Ostseeküste, vor allem bei Norderhavn |
+| **Kern** | ein fahles, grünliches Licht am Horizont vor einer schweren Sturmflut |
+| **Wie ernst** | mit Respekt, besonders bei älteren Fischern |
+
+Bevor eine schwere Sturmflut aufzieht, soll draußen auf dem Wasser für wenige Sekunden ein fahles, grünliches Licht stehen. Es bleibt zu lange für einen Blitz und zu kurz für ein Schiff, und es steht dort, wo keine Fahrrinne verläuft.
+
+Dass die Geschichte bis heute ernst genommen wird, liegt an der Sturmflut von 1962, die die Deiche bei Norderhavn und auf Bakenoog brach. Mehrere ältere Fischer schwören, das Licht in der Nacht davor gesehen zu haben, lange bevor eine Wetterwarnung kam.
+
+Auf der Station der DGzRS löst deswegen niemand Alarm aus. Wer das Licht gesehen haben will, wird aber nicht ausgelacht, sondern gefragt, wo genau und wie lange. Jüngere Fischer und Wissenschaftler halten es für leuchtende Algen oder Reflexionen. An solchen Abenden fahren auch sie nicht ganz so weit hinaus wie sonst.
+
+---
+
+## 8 · Der Buttkönig
+
+| Feld | Angabe |
+|---|---|
+| **Ort** | Ostsee vor der Lundharde, Hafenfest in Reetum |
+| **Kern** | der größte Steinbutt, der je hier schwamm, wächst mit jeder Generation |
+| **Wie ernst** | die Sage gar nicht, der Wettbewerb sehr |
+
+Fischer erzählen seit jeher vom größten Steinbutt, der je durch die Ostsee vor der Lundharde gezogen ist. Mal ist er so groß wie ein Tischtuch, mal „so groß wie das Beiboot“. In der neuesten Fassung, erzählt von einem Fünfzehnjährigen am Fähranleger, ist er „größer als der Kreuzfahrtkai“.
+
+**Running Gag:** Ein Butt ist flach, langsam und lebt am Grund. Trotzdem wird ihm allerlei angehängt: verschwundene Bootsschlüssel, ein leergefressenes Butterbrot aus der Kombüse, ein umgekippter Eimer Köder. „Das war bestimmt der Buttkönig“, heißt es dann mit todernstem Gesicht.
+
+### Der Wettbewerb beim Hafenfest
+
+**Tradition:** Beim Hafenfest am letzten Augustwochenende wird um die Wette geangelt. Wer den größten Steinbutt des Tages an Land zieht, ist für ein Jahr Buttkönig. Der Fisch wird direkt am Kai gegrillt und unter allen verteilt.
+
+Die Kinder raten, wie groß der Buttkönig der Sage inzwischen sein müsste. Wer gewinnt, bekommt den Buttkönig-Wanderpokal, einen schlecht lackierten, ziemlich kleinen Holzfisch.
+
+Björn Wyker macht jedes Jahr mit. Er meldet sich früh an und posiert schon vor dem Start für Fotos, als hätte er gewonnen. Dann fängt er zuverlässig den kleinsten Butt im ganzen Feld und erklärt sich hinterher mit wechselnden Ausreden zum eigentlichen Sieger.
+
+---
+
+## 9 · Was quer liegt
+
+| Was | Wo es sonst vorkommt |
+|---|---|
+| **Schwarzer Bock** | Streit um Luchs und Wildkameras, [[Natur_und_Wetter_der_Lundharde\|Natur und Wetter]] |
+| **Weiße Frau** | Familie von Ehrenfeld, [[Wasserschloss_Schlosswerder\|Wasserschloss Schloßwerder]] |
+| **Schatz der Lundburg** | Krypta und Schatzkammer, [[Dom_St_Petri\|Dom St. Petri]] |
+| **Sturmlicht** | Sturmflut von 1962, [[Hafenbuch_Norderhavn\|Hafenbuch Norderhavn]] und [[Inselbuch_Bakenoog\|Inselbuch Bakenoog]] |
+| **Buttkönig** | Hafenfest, [[Jahrbuch_Reetum\|Jahrbuch Reetum]] |
+
+**Warnungen in Sagenform.** Glocke, Sturmlicht und Vogelwerder halten Leute vom Wasser fern, wenn es gefährlich oder verboten ist.
+
+**Alt gegen jung.** Beim Sturmlicht schwören die Älteren, und die Jüngeren winken ab. Beim Buttkönig ist es umgekehrt, dort kommt die größte Übertreibung von einem Fünfzehnjährigen.

@@ -11,18 +11,17 @@ tags: [lundharde, stichwort, sage, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Ort: Die Ostsee vor der Lundharde, der alte Fischereihafen in Reetum — heute der Yachthafen —, Hafenfest
+Kern: der größte Steinbutt, der je hier schwamm, wächst mit jeder Generation
 
 ## Stichworte
-- Fischer erzählen sich seit jeher vom Buttkönig — angeblich der größte Steinbutt, der je durch die Ostsee vor der Lundharde gezogen ist
-- Das Lächerliche daran ist allen bewusst: Ein Butt ist flach, langsam, lebt am Grund und hat noch nie irgendjemandem etwas getan außer selbst gefangen zu werden
-- Der jährliche Angelwettbewerb macht daraus Tradition: Beim Hafenfest wird tatsächlich geangelt — wer den größten Steinbutt des Tages an Land zieht, wird zum diesjährigen „Buttkönig" gekürt
-- Wyker macht jedes Jahr mit — meldet sich früh an, posiert schon vor dem Start für Fotos, als hätte er längst gewonnen
-- Die Kinder dürfen zusätzlich raten, wie groß der Buttkönig der alten Legende inzwischen geworden sein müsste — der Gewinner bekommt den „Buttkönig-Wanderpokal", ein schlecht lackierter, ziemlich kleiner Holzfisch, passend zum ganzen Größenwahn der Geschichte
-- Wie ernst wird sie genommen: Die Legende selbst gar nicht — das ist der Witz
+- Ort: Ostsee vor der Lundharde, Hafenfest in Reetum
+- Wie ernst: die Sage gar nicht, der Wettbewerb sehr
+- Fischer erzählen seit jeher vom größten Steinbutt, der je durch die Ostsee vor der Lundharde gezogen ist
+- Die Kinder raten, wie groß der Buttkönig der Sage inzwischen sein müsste
+- Björn Wyker macht jedes Jahr mit
 
 ## Verbunden mit
-- [[Lundharde]] · [[Reetum]] · [[Hafenfest]]
+- [[Lundharde]] · [[Hafenfest]] · [[Reetum]] · [[Björn Wyker]]
 
 ## Fundstellen
-- [[Sagen_und_Geschichten_der_Lundharde#7 · Der Buttkönig]]
+- [[Sagen_und_Geschichten_der_Lundharde#8 · Der Buttkönig]]
