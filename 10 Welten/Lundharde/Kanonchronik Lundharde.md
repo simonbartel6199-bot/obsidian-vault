@@ -6,6 +6,125 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `0c123598` Merge pull request #98 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (113)
+
+> [!note]- Alle Änderungen
+> - Adelheid Wilming: Ämter Pfarrgemeinderat-Vorsitz: Adelheid Wilming (65) → Vorsitzende des Pfarrgemeinderats St
+> - Adrian Popescu: Ort – → Ostkoppel; Ort (Art) – → Wohnung; Ämter Rumäne → Angestellter auf der Ostkoppel; Wohnort – → Ostkoppel
+> - Almuth Detlefsen: Ämter Lamm → Bäuerin auf der Höhenkate
+> - Anselm Lindemann: Ämter Pfarrgemeinderat-Vorsitz: Anselm Lindemann (59) → Vorsitzender des Pfarrgemeinderats St
+> - Bertram Ostendorf: Ämter Organist: Bertram Ostendorf (44) → Organist an St
+> - Bettina Christiansen: umbenannt von „Frau Bettina“; Ort – → Grenzkamp; Ort (Art) – → Wohnung; Ämter Die Leute → Steuerfachangestellte; Wohnort – → Grenzkamp
+> - Bianca Eilts: Ämter Honig → Imkerin auf der Heidkate
+> - Carolin Uken: Ort – → Nordauwisch; Ort (Art) – → Wohnung; Ämter Käse → Molkereifachfrau auf Nordauwisch; Wohnort – → Nordauwisch
+> - **neu:** Christin Bödeker (person) – Alter 44; Ämter Archäobotanikerin an der Hochschule in Reetum; Ort Werderkamp
+> - Christin Elskop: Ämter Küsterin und Organistin in Personalunion: Christin Elskop (33) → Küsterin und Organistin an der Nikolaikirche
+> - **neu:** Daniela Habben (person) – Alter 52; Ämter Buchhalterin in Reetum; Ort Tannenkoppel
+> - **neu:** Daniela Reuter (person) – Alter 39; Ämter Betreiberin des Ferienhofs Seekante; Ort Seekante
+> - **neu:** Ela Bödeker (person) – Alter 12; Ämter Schülerin; Ort Werderkamp
+> - Emil Habben: umbenannt von „Sohn Emil“; Ort – → Tannenkoppel; Ort (Art) – → Wohnung; Ämter Sohn Emil (24) ist Forstwirt und im Betrieb → Forstwirt auf der Tannenkoppel; Wohnort – → Tannenkoppel
+> - Emilia Freerks: umbenannt von „Tochter Emilia“; Ort Langby → Wiesenkamp; Ort (Art) Organisation → Wohnung; Ämter Sohn Niklas (20) macht eine Ausbildung zum Landwirt → Schülerin in Reetum; Wohnort – → Wiesenkamp
+> - Erk Detken: Ämter Kirchenvorstand-Vorsitz: Erk Detken (58) → Vorsitzender des Kirchenvorstands in Bakendorp
+> - Fiete Carstensen: Ort – → Nordermarsch; Ort (Art) – → Wohnung; Ämter angestellt → Angestellter auf Nordermarsch; Wohnort – → Nordermarsch
+> - Fiete Havermann: Ämter Domorganist: Fiete Havermann (29) — jüngster Kirchenmusiker des Kreises → Domorganist
+> - Finn Isernhagen: Ämter Organist: Finn Isernhagen (27) — spielt sonntags auch mal ein modernes Arrangeme → Organist an der Marienkirche
+> - Focko Eilts: Ort – → Heidkate; Ort (Art) – → Wohnung; Ämter Honig → Imkermeister auf der Heidkate; Wohnort – → Heidkate
+> - Folke Edzards: Ämter Kirchenvorstand-Vorsitz: Folke Edzards (61) → Vorsitzender des Kirchenvorstands in Sandhörn
+> - Frerk Wessels: umbenannt von „Leute. Frerk Wessels“; Ort – → Rohrkamp; Ort (Art) – → Wohnung; Ämter Die Leute → Reetbauer auf dem Rohrkamp; Wohnort – → Rohrkamp
+> - Gerhild Rehberg: Ämter Pfarrgemeinderat-Vorsitz: Gerhild Rehberg (58) → Vorsitzende des Pfarrgemeinderats St
+> - **neu:** Gesche Wessels (person) – Alter 55; Ämter Bäuerin auf dem Rohrkamp; Ort Rohrkamp
+> - Gijs Everding: Ämter Organist und Küster in Personalunion: Gijs Everding (38) → Organist und Küster in Frederikskoog
+> - Gisa Brodersen: Ämter Fleisch und Wurst → Bäuerin auf Nordermarsch
+> - Greta Thomsen: umbenannt von „Tochter Greta“; Ort – → Bargenhof; Ort (Art) – → Wohnung; Ämter Tochter Greta (17) geht in Reetum zur Schule → Schülerin in Reetum; Wohnort – → Bargenhof
+> - Grete Kollmar: Ämter Kirchenvorstand-Vorsitz: Grete Kollmar (58) → Vorsitzende des Kirchenvorstands der Nikolaikirche
+> - Hark Detlefsen: umbenannt von „Leute. Hark Detlefsen“; Ort – → Höhenkate; Ort (Art) – → Wohnung; Ämter Die Leute → Schäfer auf der Höhenkate; Wohnort – → Höhenkate
+> - Hartmut Pfennig: Ämter siehe *Wirtschaft der Lundharde* → Vorstandsvorsitzender der Kreissparkasse; siehe *Wirtschaft der Lundharde*
+> - Hayo Habben: umbenannt von „Leute. Hayo Habben“; Ort – → Tannenkoppel; Ort (Art) – → Wohnung; Ämter Die Leute → Baumbauer auf der Tannenkoppel; Wohnort – → Tannenkoppel
+> - Hedwig Sandmann: Ämter Pfarrgemeinderat-Vorsitz: Hedwig Sandmann (63) → Vorsitzende des Pfarrgemeinderats St
+> - Hedwig Trentmann: Ämter Pfarrgemeinderat-Vorsitz: Hedwig Trentmann (61) → Vorsitzende des Pfarrgemeinderats St
+> - Heiko Witt: umbenannt von „Leute. Heiko Witt“; Ort – → Sietwisch; Ort (Art) – → Wohnung; Ämter Die Leute → Milchbauer auf Sietwisch; Wohnort – → Sietwisch
+> - Hein Klausen: umbenannt von „Leute. Hein Klausen“; Ort Langby → Westerfeld; Ort (Art) Organisation → Wohnung; Ämter Die Leute → Bauer auf Westerfeld; Wohnort – → Westerfeld
+> - Helge Brunner: Ämter Hafenmeister → Hafenmeister; Hafenmeister in Norderhavn
+> - Helle Drage: Ämter Älteste: Helle Drage (52) → Älteste der Nikolaikirche
+> - Hidde Kamphuis: Ämter Kirchenvorstand-Vorsitz: Hidde Kamphuis (56) → Vorsitzender des Kirchenvorstands in Frederikskoog
+> - Ilona Naumann: Ort Nesborg-Arena → Ostkoppel; Ort (Art) Organisation → Wohnung; Ämter arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb n → Mitarbeiterin der Apotheke am Markt in Nesborg; Wohnort – → Ostkoppel
+> - Inken Thomsen: Ämter Gemüse → Bäuerin auf dem Bargenhof
+> - Jannik Witt: umbenannt von „Sohn Jannik“; Ort – → Sietwisch; Ort (Art) – → Wohnung; Ämter Sohn Jannik (24) ist gelernter Landwirt und arbeitet mit → Landwirt auf Sietwisch; Wohnort – → Sietwisch
+> - Jasper Buhrmann: Ämter Kirchenvorstand-Vorsitz: Jasper Buhrmann (38) → Vorsitzender des Kirchenvorstands der Marienkirche
+> - **neu:** Jonathan Thiessen (person) – Alter 19; Ämter Helfer auf dem Bekhof; Ort Bekhof
+> - Jorik Klindt: Ämter Bahnhofsvorsteher → Bahnhofsvorsteher; Bahnhofsvorsteher in Langby
+> - Jorrit Andela: Ämter Prediger: Jorrit Andela (52) → Prediger der Mennonitengemeinde
+> - Josefine Onnen: umbenannt von „Tochter Josefine“; Ort – → Heidhus; Ort (Art) – → Wohnung; Ämter Tochter Josefine (14) fährt jeden Morgen vierzig Minuten mit dem Bus zur Schule → Schülerin; Wohnort – → Heidhus
+> - Judith Riedel: Ämter Käse → Bäuerin auf Aumarsch
+> - Karsten Thomsen: Ort – → Bargenhof; Ort (Art) – → Wohnung; Ämter Gemüse → Gemüsebauer auf dem Bargenhof; Wohnort – → Bargenhof
+> - Kathrin Witt: umbenannt von „Frau Kathrin“; Ort – → Sietwisch; Ort (Art) – → Wohnung; Ämter Die Leute → Bäuerin auf Sietwisch; Wohnort – → Sietwisch
+> - Katja Sander: umbenannt von „Leute. Katja Sander“; Ort – → Heidhof; Ort (Art) – → Wohnung; Ämter Die Leute → Pferdewirtin auf dem Heidhof; Wohnort – → Heidhof
+> - **entfallen:** Kinder Julius (person)
+> - **entfallen:** Kinder Lotta (person)
+> - **entfallen:** Kinder Nora (person)
+> - Kristin Thiessen: Ämter Räucherfisch → Leiterin der Räucherei auf dem Bekhof
+> - Larissa Kessler: Ämter Älteste: Larissa Kessler (41) → Älteste der Freikirche
+> - Lars Christiansen: umbenannt von „Sohn Lars“; Ort – → Grenzkamp; Ort (Art) – → Wohnung; Ämter Sohn Lars (26) hat Agrarwirtschaft studiert → Landwirt auf Grenzkamp; Wohnort – → Grenzkamp
+> - Lennart Eilts: umbenannt von „Sohn Lennart“; Ämter Sohn Lennart (22) macht die Imkerlehre bei einem Betrieb in Niedersachsen → Imkerlehrling in Niedersachsen
+> - **entfallen:** Leute. Focko Eilts (person)
+> - **entfallen:** Leute. Judith Riedel (person)
+> - **entfallen:** Leute. Karsten Thomsen (person)
+> - **entfallen:** Leute. Mirko Bödeker (person)
+> - Maik Naumann: umbenannt von „Sohn Maik“; Ort – → Ostkoppel; Ort (Art) – → Wohnung; Ämter Sohn Maik (28) ist mit eingestiegen → Landwirt auf der Ostkoppel; Wohnort – → Ostkoppel
+> - Manfred Jessen: Ämter Geschäftsführer — leitet die private Reederei → Geschäftsführer der Lundlinie; Geschäftsführer — leitet die private Reederei
+> - **neu:** Manuela Bergmann (person) – Alter 55; Ämter Leiterin der Mosterei am Sünnenhang; Ort Sünnenhang
+> - Marc Ehlers: Ämter Elektriker → Elektriker; Elektriker in Osterlund
+> - Mareike Brodersen: Ämter angestellte Tierärztin in der Praxis Conda; Tochter → angestellte Tierärztin in der Praxis Conda; Tierärztin in der Praxis Conda
+> - Marion Callsen: Ämter siehe *Wirtschaft der Lundharde* → Geschäftsführerin der Wohnungsbaugesellschaft; siehe *Wirtschaft der Lundharde*
+> - Marla Bödeker: umbenannt von „Töchter Marla“; Ort Reetum → Werderkamp; Ort (Art) Organisation → Wohnung; Ämter Die Töchter Marla (16) und Ela (12) helfen mit → Schülerin; Wohnort – → Werderkamp
+> - Marret Gerkens: Ämter Älteste: Marret Gerkens (68) → Älteste der Kirche Sandhörn
+> - Marvin Bergmann: Ämter Obst und Saft → Obstbauer am Sünnenhang
+> - Marvin Reuter: umbenannt von „Leute. Marvin Reuter“; Ort – → Seekante; Ort (Art) – → Wohnung; Ämter Die Leute → Betreiber des Ferienhofs Seekante; Wohnort – → Seekante
+> - Matthias Lüders: Ort – → Bargenhof; Ort (Art) – → Wohnung; Ämter fest angestellt → Angestellter auf dem Bargenhof; Wohnort – → Bargenhof
+> - Michaela Wendt: Ort – → Heidhof; Ort (Art) – → Wohnung; Ämter Auszubildende → Auszubildende auf dem Heidhof; Wohnort – → Heidhof
+> - **neu:** Miriam Klausen (person) – Alter 54; Ämter Erzieherin in Langby; Ort Westerfeld
+> - Mirko Bödeker: Ort – → Werderkamp; Ort (Art) – → Wohnung; Ämter Gehölze, Stauden und Urkorn → Baumschulgärtner auf dem Werderkamp; Wohnort – → Werderkamp
+> - Nico Uken: umbenannt von „Leute. Nico Uken“; Ort – → Nordauwisch; Ort (Art) – → Wohnung; Ämter Die Leute → Büffelbauer auf Nordauwisch; Wohnort – → Nordauwisch
+> - Niklas Freerks: umbenannt von „Sohn Niklas“; Ort Langby → Wiesenkamp; Ort (Art) Organisation → Wohnung; Ämter Sohn Niklas (20) macht eine Ausbildung zum Landwirt → Auszubildender zum Landwirt; Wohnort – → Wiesenkamp
+> - Nis Jacobsen: Ort – → Höhenkate; Ort (Art) – → Wohnung; Ämter Auszubildender → Auszubildender auf der Höhenkate; Wohnort – → Höhenkate
+> - Okko Wessels: umbenannt von „Sohn Okko“; Ort – → Nesborg-Arena; Ort (Art) – → Organisation; Ämter Sohn Okko (30) ist Dachdecker in Nesborg — er deckt mit dem Reet seines Vaters → Dachdecker in Nesborg
+> - Olaf Naumann: umbenannt von „Leute. Olaf Naumann“; Ort – → Ostkoppel; Ort (Art) – → Wohnung; Ämter Die Leute → Schweinemäster auf der Ostkoppel; Wohnort – → Ostkoppel
+> - Onno Thiessen: umbenannt von „Leute. Onno Thiessen“; Ort – → Bekhof; Ort (Art) – → Wohnung; Ämter Die Leute → Fischwirt auf dem Bekhof; Wohnort – → Bekhof
+> - Ottilie Diekmann: Ämter Küsterin: Ottilie Diekmann (67) → Küsterin an St
+> - Pieter Dijkema: Ämter Diakon: Pieter Dijkema (58) → Diakon der Mennonitengemeinde
+> - Reemt Onnen: umbenannt von „Leute. Reemt Onnen“; Ort – → Heidhus; Ort (Art) – → Wohnung; Ämter Die Leute → Landschaftspfleger auf Heidhus; Wohnort – → Heidhus
+> - Robin Nagel: Ort – → Aumarsch; Ort (Art) – → Wohnung; Ämter Die Leute → Bauer auf Aumarsch; Wohnort – → Aumarsch
+> - Roland Bergmann: umbenannt von „Leute. Roland Bergmann“; Ort – → Sünnenhang; Ort (Art) – → Wohnung; Ämter Die Leute → Obstbauer am Sünnenhang; Wohnort – → Sünnenhang
+> - Roswitha Winkelmann: Ämter Küsterin: Roswitha Winkelmann (64) → Küsterin an St
+> - **neu:** Saskia Onnen (person) – Alter 45; Ämter Landschaftsplanerin; Ort Heidhus
+> - Siebke Cornelißen: Ämter Küsterin: Siebke Cornelißen (50) → Küsterin in Sandhörn
+> - Sietske Harbers: Ämter Älteste: Sietske Harbers (66) → Älteste der Kirche Bakendorp
+> - Sievert Ricklefs: umbenannt von „Leute. Sievert Ricklefs“; Ort – → Aukoppel; Ort (Art) – → Wohnung; Ämter Die Leute → Geflügelbauer auf der Aukoppel; Wohnort – → Aukoppel
+> - Silke-Maria Piening: Ämter Kirchenvorstand-Vorsitz: Silke-Maria Piening (52) → Vorsitzende des Kirchenvorstands in Langby
+> - **entfallen:** Sohn Marvin (person)
+> - **entfallen:** Sohn Mats (person)
+> - Theresa Freerks-Rasmussen: Ort – → Wiesenkamp; Ort (Art) – → Wohnung; Ämter Eier → Leiterin der Packstelle auf dem Wiesenkamp; Wohnort – → Wiesenkamp
+> - Thies Brodersen: umbenannt von „Leute. Thies Brodersen“; Ort – → Nordermarsch; Ort (Art) – → Wohnung; Ämter Die Leute → Bauer auf Nordermarsch; Wohnort – → Nordermarsch
+> - Tine Sietsma: Ämter Älteste: Tine Sietsma (63) → Älteste der Kirche Frederikskoog
+> - Tobias Grothe: Ämter Vorsitz des Ältestenrats: Tobias Grothe (44) → Vorsitzender des Ältestenrats der Freikirche
+> - **entfallen:** Tochter Frida (person)
+> - **neu:** Tomke Thiessen (person) – Alter 19; Ämter Helferin auf dem Bekhof; Ort Bekhof
+> - Tord Hemme: Ämter Küster und Organist in Personalunion: Tord Hemme (44) → Küster und Organist in Langby
+> - Traute Ricklefs: Ort – → Aukoppel; Ort (Art) – → Wohnung; Ämter Gänse und Enten, Oktober bis Dezember → Bäuerin auf der Aukoppel; Wohnort – → Aukoppel
+> - Ubbo Freerks: umbenannt von „Leute. Ubbo Freerks“; Ort Langby → Wiesenkamp; Ort (Art) Organisation → Wohnung; Ämter Die Leute → Geflügelbauer auf dem Wiesenkamp; Wohnort – → Wiesenkamp
+> - Uwe Christiansen: umbenannt von „Leute. Uwe Christiansen“; Ort – → Grenzkamp; Ort (Art) – → Wohnung; Ämter Die Leute → Bauer auf Grenzkamp; Wohnort – → Grenzkamp
+> - Valentin Krey: Ämter Küster und Organist in Personalunion: Valentin Krey (39) → Küster und Organist an St
+> - Verena Bergmann: umbenannt von „Tochter Verena“; Ämter Tochter Verena (31) ist Agraringenieurin bei der Landwirtschaftskammer — sie ber → Agraringenieurin bei der Landwirtschaftskammer
+> - Vincent Klausen: umbenannt von „Sohn Vincent“; Ort Langby → Westerfeld; Ort (Art) Organisation → Wohnung; Ämter Sohn Vincent (29) ist Landwirt und fährt daneben für ein Lohnunternehmen → Landwirt auf Westerfeld; Wohnort – → Westerfeld
+> - Wenke Rickers: Ämter zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle → Präsidentin der Handwerkskammer; zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle
+> - Wibke Sohrmann: Ämter Älteste: Wibke Sohrmann (66) → Älteste der Schifferkirche Langby
+> - Wiete Ockens: Ämter Küsterin: Wiete Ockens (44) → Küsterin in Bakendorp
+> - Wilhelm Witt: Ort – → Sietwisch; Ort (Art) – → Wohnung; Ämter Der Großvater → Altbauer auf Sietwisch; Wohnort – → Sietwisch
+> - Wilhelmine Ricklefs: umbenannt von „Tochter Wilhelmine“; Ort – → Nesborg-Arena; Ort (Art) – → Organisation; Ämter von allen Wilma gerufen → Physiotherapeutin in Nesborg
+> - Winfried Kortmann: Ämter Küster: Winfried Kortmann (63) → Küster an St
+
 ## 2026-12-31 · `d17276e1` Merge pull request #94 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (6)

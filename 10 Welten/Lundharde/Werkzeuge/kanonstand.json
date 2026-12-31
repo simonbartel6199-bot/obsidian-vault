@@ -6131,7 +6131,7 @@
 "Heidhof"
 ],
 "ort_art": "Wohnung",
-"rolle": "Elektriker",
+"rolle": "Elektriker; Elektriker in Osterlund",
 "wohnort": [
 "Heidhof"
 ]
@@ -7388,7 +7388,7 @@
 "Marktviertel (Reetum)"
 ],
 "ort_art": "Viertel",
-"rolle": "Gemüse"
+"rolle": "Bäuerin auf dem Bargenhof"
 },
 "name": "Inken Thomsen"
 },
@@ -7400,7 +7400,7 @@
 "Marktviertel (Reetum)"
 ],
 "ort_art": "Viertel",
-"rolle": "Obst und Saft"
+"rolle": "Obstbauer am Sünnenhang"
 },
 "name": "Marvin Bergmann"
 },
@@ -7412,7 +7412,7 @@
 "Marktviertel (Reetum)"
 ],
 "ort_art": "Viertel",
-"rolle": "Räucherfisch"
+"rolle": "Leiterin der Räucherei auf dem Bekhof"
 },
 "name": "Kristin Thiessen"
 },
@@ -7424,7 +7424,7 @@
 "Marktviertel (Reetum)"
 ],
 "ort_art": "Viertel",
-"rolle": "Käse"
+"rolle": "Bäuerin auf Aumarsch"
 },
 "name": "Judith Riedel"
 },
@@ -7436,7 +7436,7 @@
 "Marktviertel (Reetum)"
 ],
 "ort_art": "Viertel",
-"rolle": "Fleisch und Wurst"
+"rolle": "Bäuerin auf Nordermarsch"
 },
 "name": "Gisa Brodersen"
 },
@@ -7448,7 +7448,7 @@
 "Marktviertel (Reetum)"
 ],
 "ort_art": "Viertel",
-"rolle": "Lamm"
+"rolle": "Bäuerin auf der Höhenkate"
 },
 "name": "Almuth Detlefsen"
 },
@@ -7460,7 +7460,7 @@
 "Marktviertel (Reetum)"
 ],
 "ort_art": "Viertel",
-"rolle": "Honig"
+"rolle": "Imkerin auf der Heidkate"
 },
 "name": "Bianca Eilts"
 },
@@ -8109,7 +8109,14 @@
 "art": "person",
 "f": {
 "alter": "49",
-"rolle": "Gemüse"
+"ort": [
+"Bargenhof"
+],
+"ort_art": "Wohnung",
+"rolle": "Gemüsebauer auf dem Bargenhof",
+"wohnort": [
+"Bargenhof"
+]
 },
 "name": "Karsten Thomsen"
 },
@@ -8117,7 +8124,14 @@
 "art": "person",
 "f": {
 "alter": "45",
-"rolle": "Eier"
+"ort": [
+"Wiesenkamp"
+],
+"ort_art": "Wohnung",
+"rolle": "Leiterin der Packstelle auf dem Wiesenkamp",
+"wohnort": [
+"Wiesenkamp"
+]
 },
 "name": "Theresa Freerks-Rasmussen"
 },
@@ -8125,7 +8139,14 @@
 "art": "person",
 "f": {
 "alter": "52",
-"rolle": "Honig"
+"ort": [
+"Heidkate"
+],
+"ort_art": "Wohnung",
+"rolle": "Imkermeister auf der Heidkate",
+"wohnort": [
+"Heidkate"
+]
 },
 "name": "Focko Eilts"
 },
@@ -8133,7 +8154,14 @@
 "art": "person",
 "f": {
 "alter": "41",
-"rolle": "Käse"
+"ort": [
+"Nordauwisch"
+],
+"ort_art": "Wohnung",
+"rolle": "Molkereifachfrau auf Nordauwisch",
+"wohnort": [
+"Nordauwisch"
+]
 },
 "name": "Carolin Uken"
 },
@@ -8141,7 +8169,14 @@
 "art": "person",
 "f": {
 "alter": "46",
-"rolle": "Gehölze, Stauden und Urkorn"
+"ort": [
+"Werderkamp"
+],
+"ort_art": "Wohnung",
+"rolle": "Baumschulgärtner auf dem Werderkamp",
+"wohnort": [
+"Werderkamp"
+]
 },
 "name": "Mirko Bödeker"
 },
@@ -8161,7 +8196,14 @@
 "art": "person",
 "f": {
 "alter": "60",
-"rolle": "Gänse und Enten, Oktober bis Dezember"
+"ort": [
+"Aukoppel"
+],
+"ort_art": "Wohnung",
+"rolle": "Bäuerin auf der Aukoppel",
+"wohnort": [
+"Aukoppel"
+]
 },
 "name": "Traute Ricklefs"
 },
@@ -8504,7 +8546,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Bahnhofsvorsteher"
+"rolle": "Bahnhofsvorsteher; Bahnhofsvorsteher in Langby"
 },
 "name": "Jorik Klindt"
 },
@@ -11681,7 +11723,7 @@
 "Lundharde TV, Studio (Reetum)"
 ],
 "ort_art": "Organisation",
-"rolle": "siehe *Wirtschaft der Lundharde*"
+"rolle": "Vorstandsvorsitzender der Kreissparkasse; siehe *Wirtschaft der Lundharde*"
 },
 "name": "Hartmut Pfennig"
 },
@@ -11695,7 +11737,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "siehe *Wirtschaft der Lundharde*"
+"rolle": "Geschäftsführerin der Wohnungsbaugesellschaft; siehe *Wirtschaft der Lundharde*"
 },
 "name": "Marion Callsen"
 },
@@ -11777,7 +11819,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle"
+"rolle": "Präsidentin der Handwerkskammer; zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle"
 },
 "name": "Wenke Rickers"
 },
@@ -11905,7 +11947,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Vorsitz des Ältestenrats: Tobias Grothe (44)"
+"rolle": "Vorsitzender des Ältestenrats der Freikirche"
 },
 "name": "Tobias Grothe"
 },
@@ -11979,7 +12021,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Domorganist: Fiete Havermann (29) — jüngster Kirchenmusiker des Kreises"
+"rolle": "Domorganist"
 },
 "name": "Fiete Havermann"
 },
@@ -12003,7 +12045,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Pfarrgemeinderat-Vorsitz: Hedwig Trentmann (61)"
+"rolle": "Vorsitzende des Pfarrgemeinderats St"
 },
 "name": "Hedwig Trentmann"
 },
@@ -12015,7 +12057,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Küsterin: Ottilie Diekmann (67)"
+"rolle": "Küsterin an St"
 },
 "name": "Ottilie Diekmann"
 },
@@ -12039,7 +12081,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Pfarrgemeinderat-Vorsitz: Anselm Lindemann (59)"
+"rolle": "Vorsitzender des Pfarrgemeinderats St"
 },
 "name": "Anselm Lindemann"
 },
@@ -12051,7 +12093,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Organist: Bertram Ostendorf (44)"
+"rolle": "Organist an St"
 },
 "name": "Bertram Ostendorf"
 },
@@ -12075,7 +12117,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Pfarrgemeinderat-Vorsitz: Adelheid Wilming (65)"
+"rolle": "Vorsitzende des Pfarrgemeinderats St"
 },
 "name": "Adelheid Wilming"
 },
@@ -12087,7 +12129,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Küster: Winfried Kortmann (63)"
+"rolle": "Küster an St"
 },
 "name": "Winfried Kortmann"
 },
@@ -12111,7 +12153,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Pfarrgemeinderat-Vorsitz: Gerhild Rehberg (58)"
+"rolle": "Vorsitzende des Pfarrgemeinderats St"
 },
 "name": "Gerhild Rehberg"
 },
@@ -12123,7 +12165,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Küsterin: Roswitha Winkelmann (64)"
+"rolle": "Küsterin an St"
 },
 "name": "Roswitha Winkelmann"
 },
@@ -12135,7 +12177,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Pfarrgemeinderat-Vorsitz: Hedwig Sandmann (63)"
+"rolle": "Vorsitzende des Pfarrgemeinderats St"
 },
 "name": "Hedwig Sandmann"
 },
@@ -12147,7 +12189,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Küster und Organist in Personalunion: Valentin Krey (39)"
+"rolle": "Küster und Organist an St"
 },
 "name": "Valentin Krey"
 },
@@ -12171,7 +12213,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Kirchenvorstand-Vorsitz: Jasper Buhrmann (38)"
+"rolle": "Vorsitzender des Kirchenvorstands der Marienkirche"
 },
 "name": "Jasper Buhrmann"
 },
@@ -12183,7 +12225,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Organist: Finn Isernhagen (27) — spielt sonntags auch mal ein modernes Arrangeme"
+"rolle": "Organist an der Marienkirche"
 },
 "name": "Finn Isernhagen"
 },
@@ -12219,7 +12261,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Kirchenvorstand-Vorsitz: Grete Kollmar (58)"
+"rolle": "Vorsitzende des Kirchenvorstands der Nikolaikirche"
 },
 "name": "Grete Kollmar"
 },
@@ -12231,7 +12273,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Älteste: Helle Drage (52)"
+"rolle": "Älteste der Nikolaikirche"
 },
 "name": "Helle Drage"
 },
@@ -12243,7 +12285,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Küsterin und Organistin in Personalunion: Christin Elskop (33)"
+"rolle": "Küsterin und Organistin an der Nikolaikirche"
 },
 "name": "Christin Elskop"
 },
@@ -12255,7 +12297,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Älteste: Larissa Kessler (41)"
+"rolle": "Älteste der Freikirche"
 },
 "name": "Larissa Kessler"
 },
@@ -12303,7 +12345,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Kirchenvorstand-Vorsitz: Hidde Kamphuis (56)"
+"rolle": "Vorsitzender des Kirchenvorstands in Frederikskoog"
 },
 "name": "Hidde Kamphuis"
 },
@@ -12315,7 +12357,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Älteste: Tine Sietsma (63)"
+"rolle": "Älteste der Kirche Frederikskoog"
 },
 "name": "Tine Sietsma"
 },
@@ -12327,7 +12369,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Organist und Küster in Personalunion: Gijs Everding (38)"
+"rolle": "Organist und Küster in Frederikskoog"
 },
 "name": "Gijs Everding"
 },
@@ -12339,7 +12381,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Prediger: Jorrit Andela (52)"
+"rolle": "Prediger der Mennonitengemeinde"
 },
 "name": "Jorrit Andela"
 },
@@ -12351,7 +12393,7 @@
 "Frederikskoog"
 ],
 "ort_art": "Organisation",
-"rolle": "Diakon: Pieter Dijkema (58)"
+"rolle": "Diakon der Mennonitengemeinde"
 },
 "name": "Pieter Dijkema"
 },
@@ -12363,7 +12405,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Kirchenvorstand-Vorsitz: Silke-Maria Piening (52)"
+"rolle": "Vorsitzende des Kirchenvorstands in Langby"
 },
 "name": "Silke-Maria Piening"
 },
@@ -12375,7 +12417,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Älteste: Wibke Sohrmann (66)"
+"rolle": "Älteste der Schifferkirche Langby"
 },
 "name": "Wibke Sohrmann"
 },
@@ -12387,7 +12429,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Küster und Organist in Personalunion: Tord Hemme (44)"
+"rolle": "Küster und Organist in Langby"
 },
 "name": "Tord Hemme"
 },
@@ -12399,7 +12441,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Kirchenvorstand-Vorsitz: Folke Edzards (61)"
+"rolle": "Vorsitzender des Kirchenvorstands in Sandhörn"
 },
 "name": "Folke Edzards"
 },
@@ -12411,7 +12453,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Älteste: Marret Gerkens (68)"
+"rolle": "Älteste der Kirche Sandhörn"
 },
 "name": "Marret Gerkens"
 },
@@ -12423,7 +12465,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Küsterin: Siebke Cornelißen (50)"
+"rolle": "Küsterin in Sandhörn"
 },
 "name": "Siebke Cornelißen"
 },
@@ -12447,7 +12489,7 @@
 "Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "Kirchenvorstand-Vorsitz: Erk Detken (58)"
+"rolle": "Vorsitzender des Kirchenvorstands in Bakendorp"
 },
 "name": "Erk Detken"
 },
@@ -12459,7 +12501,7 @@
 "Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "Älteste: Sietske Harbers (66)"
+"rolle": "Älteste der Kirche Bakendorp"
 },
 "name": "Sietske Harbers"
 },
@@ -12471,7 +12513,7 @@
 "Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "Küsterin: Wiete Ockens (44)"
+"rolle": "Küsterin in Bakendorp"
 },
 "name": "Wiete Ockens"
 },
@@ -12641,7 +12683,7 @@
 "Lotsenweg 13"
 ],
 "ort_art": "Wohnung",
-"rolle": "Hafenmeister",
+"rolle": "Hafenmeister; Hafenmeister in Norderhavn",
 "wohnort": [
 "Lotsenweg 13"
 ]
@@ -12712,15 +12754,29 @@
 "art": "person",
 "f": {
 "alter": "58",
-"rolle": "Die Leute"
+"ort": [
+"Nordermarsch"
+],
+"ort_art": "Wohnung",
+"rolle": "Bauer auf Nordermarsch",
+"wohnort": [
+"Nordermarsch"
+]
 },
-"name": "Leute. Thies Brodersen"
+"name": "Thies Brodersen"
 },
 "LU-P-00664": {
 "art": "person",
 "f": {
 "alter": "34",
-"rolle": "angestellt"
+"ort": [
+"Nordermarsch"
+],
+"ort_art": "Wohnung",
+"rolle": "Angestellter auf Nordermarsch",
+"wohnort": [
+"Nordermarsch"
+]
 },
 "name": "Fiete Carstensen"
 },
@@ -12728,63 +12784,104 @@
 "art": "person",
 "f": {
 "alter": "54",
-"rolle": "Die Leute"
+"ort": [
+"Grenzkamp"
+],
+"ort_art": "Wohnung",
+"rolle": "Bauer auf Grenzkamp",
+"wohnort": [
+"Grenzkamp"
+]
 },
-"name": "Leute. Uwe Christiansen"
+"name": "Uwe Christiansen"
 },
 "LU-P-00666": {
 "art": "person",
 "f": {
 "alter": "51",
-"rolle": "Die Leute"
+"ort": [
+"Grenzkamp"
+],
+"ort_art": "Wohnung",
+"rolle": "Steuerfachangestellte",
+"wohnort": [
+"Grenzkamp"
+]
 },
-"name": "Frau Bettina"
+"name": "Bettina Christiansen"
 },
 "LU-P-00667": {
 "art": "person",
 "f": {
 "alter": "26",
-"rolle": "Sohn Lars (26) hat Agrarwirtschaft studiert"
+"ort": [
+"Grenzkamp"
+],
+"ort_art": "Wohnung",
+"rolle": "Landwirt auf Grenzkamp",
+"wohnort": [
+"Grenzkamp"
+]
 },
-"name": "Sohn Lars"
+"name": "Lars Christiansen"
 },
 "LU-P-00668": {
 "art": "person",
 "f": {
 "alter": "61",
-"rolle": "Die Leute"
+"ort": [
+"Höhenkate"
+],
+"ort_art": "Wohnung",
+"rolle": "Schäfer auf der Höhenkate",
+"wohnort": [
+"Höhenkate"
+]
 },
-"name": "Leute. Hark Detlefsen"
+"name": "Hark Detlefsen"
 },
 "LU-P-00669": {
 "art": "person",
 "f": {
 "alter": "24",
-"rolle": "Auszubildender"
+"ort": [
+"Höhenkate"
+],
+"ort_art": "Wohnung",
+"rolle": "Auszubildender auf der Höhenkate",
+"wohnort": [
+"Höhenkate"
+]
 },
 "name": "Nis Jacobsen"
-},
-"LU-P-00670": {
-"art": "person",
-"f": {
-"alter": "49",
-"rolle": "Die Leute"
-},
-"name": "Leute. Karsten Thomsen"
 },
 "LU-P-00671": {
 "art": "person",
 "f": {
 "alter": "17",
-"rolle": "Tochter Greta (17) geht in Reetum zur Schule"
+"ort": [
+"Bargenhof"
+],
+"ort_art": "Wohnung",
+"rolle": "Schülerin in Reetum",
+"wohnort": [
+"Bargenhof"
+]
 },
-"name": "Tochter Greta"
+"name": "Greta Thomsen"
 },
 "LU-P-00672": {
 "art": "person",
 "f": {
 "alter": "38",
-"rolle": "fest angestellt"
+"ort": [
+"Bargenhof"
+],
+"ort_art": "Wohnung",
+"rolle": "Angestellter auf dem Bargenhof",
+"wohnort": [
+"Bargenhof"
+]
 },
 "name": "Matthias Lüders"
 },
@@ -12792,31 +12889,29 @@
 "art": "person",
 "f": {
 "alter": "44",
-"rolle": "Die Leute"
+"ort": [
+"Heidhof"
+],
+"ort_art": "Wohnung",
+"rolle": "Pferdewirtin auf dem Heidhof",
+"wohnort": [
+"Heidhof"
+]
 },
-"name": "Leute. Katja Sander"
-},
-"LU-P-00674": {
-"art": "person",
-"f": {
-"alter": "15",
-"rolle": "Tochter Frida (15) reitet"
-},
-"name": "Tochter Frida"
-},
-"LU-P-00675": {
-"art": "person",
-"f": {
-"alter": "12",
-"rolle": "Tochter Frida (15) reitet"
-},
-"name": "Sohn Mats"
+"name": "Katja Sander"
 },
 "LU-P-00676": {
 "art": "person",
 "f": {
 "alter": "23",
-"rolle": "Auszubildende"
+"ort": [
+"Heidhof"
+],
+"ort_art": "Wohnung",
+"rolle": "Auszubildende auf dem Heidhof",
+"wohnort": [
+"Heidhof"
+]
 },
 "name": "Michaela Wendt"
 },
@@ -12824,31 +12919,59 @@
 "art": "person",
 "f": {
 "alter": "52",
-"rolle": "Die Leute"
+"ort": [
+"Sietwisch"
+],
+"ort_art": "Wohnung",
+"rolle": "Milchbauer auf Sietwisch",
+"wohnort": [
+"Sietwisch"
+]
 },
-"name": "Leute. Heiko Witt"
+"name": "Heiko Witt"
 },
 "LU-P-00678": {
 "art": "person",
 "f": {
 "alter": "48",
-"rolle": "Die Leute"
+"ort": [
+"Sietwisch"
+],
+"ort_art": "Wohnung",
+"rolle": "Bäuerin auf Sietwisch",
+"wohnort": [
+"Sietwisch"
+]
 },
-"name": "Frau Kathrin"
+"name": "Kathrin Witt"
 },
 "LU-P-00679": {
 "art": "person",
 "f": {
 "alter": "24",
-"rolle": "Sohn Jannik (24) ist gelernter Landwirt und arbeitet mit"
+"ort": [
+"Sietwisch"
+],
+"ort_art": "Wohnung",
+"rolle": "Landwirt auf Sietwisch",
+"wohnort": [
+"Sietwisch"
+]
 },
-"name": "Sohn Jannik"
+"name": "Jannik Witt"
 },
 "LU-P-00680": {
 "art": "person",
 "f": {
 "alter": "81",
-"rolle": "Der Großvater"
+"ort": [
+"Sietwisch"
+],
+"ort_art": "Wohnung",
+"rolle": "Altbauer auf Sietwisch",
+"wohnort": [
+"Sietwisch"
+]
 },
 "name": "Wilhelm Witt"
 },
@@ -12856,23 +12979,44 @@
 "art": "person",
 "f": {
 "alter": "56",
-"rolle": "Die Leute"
+"ort": [
+"Ostkoppel"
+],
+"ort_art": "Wohnung",
+"rolle": "Schweinemäster auf der Ostkoppel",
+"wohnort": [
+"Ostkoppel"
+]
 },
-"name": "Leute. Olaf Naumann"
+"name": "Olaf Naumann"
 },
 "LU-P-00682": {
 "art": "person",
 "f": {
 "alter": "28",
-"rolle": "Sohn Maik (28) ist mit eingestiegen"
+"ort": [
+"Ostkoppel"
+],
+"ort_art": "Wohnung",
+"rolle": "Landwirt auf der Ostkoppel",
+"wohnort": [
+"Ostkoppel"
+]
 },
-"name": "Sohn Maik"
+"name": "Maik Naumann"
 },
 "LU-P-00683": {
 "art": "person",
 "f": {
 "alter": "35",
-"rolle": "Rumäne"
+"ort": [
+"Ostkoppel"
+],
+"ort_art": "Wohnung",
+"rolle": "Angestellter auf der Ostkoppel",
+"wohnort": [
+"Ostkoppel"
+]
 },
 "name": "Adrian Popescu"
 },
@@ -12880,117 +13024,123 @@
 "art": "person",
 "f": {
 "alter": "63",
-"rolle": "Die Leute"
+"ort": [
+"Aukoppel"
+],
+"ort_art": "Wohnung",
+"rolle": "Geflügelbauer auf der Aukoppel",
+"wohnort": [
+"Aukoppel"
+]
 },
-"name": "Leute. Sievert Ricklefs"
+"name": "Sievert Ricklefs"
 },
 "LU-P-00685": {
 "art": "person",
 "f": {
 "alter": "34",
-"rolle": "von allen Wilma gerufen"
+"ort": [
+"Nesborg-Arena"
+],
+"ort_art": "Organisation",
+"rolle": "Physiotherapeutin in Nesborg"
 },
-"name": "Tochter Wilhelmine"
+"name": "Wilhelmine Ricklefs"
 },
 "LU-P-00686": {
 "art": "person",
 "f": {
 "alter": "57",
-"rolle": "Die Leute"
+"ort": [
+"Rohrkamp"
+],
+"ort_art": "Wohnung",
+"rolle": "Reetbauer auf dem Rohrkamp",
+"wohnort": [
+"Rohrkamp"
+]
 },
-"name": "Leute. Frerk Wessels"
+"name": "Frerk Wessels"
 },
 "LU-P-00687": {
 "art": "person",
 "f": {
 "alter": "30",
-"rolle": "Sohn Okko (30) ist Dachdecker in Nesborg — er deckt mit dem Reet seines Vaters"
+"ort": [
+"Nesborg-Arena"
+],
+"ort_art": "Organisation",
+"rolle": "Dachdecker in Nesborg"
 },
-"name": "Sohn Okko"
+"name": "Okko Wessels"
 },
 "LU-P-00688": {
 "art": "person",
 "f": {
 "alter": "51",
-"rolle": "Die Leute"
+"ort": [
+"Bekhof"
+],
+"ort_art": "Wohnung",
+"rolle": "Fischwirt auf dem Bekhof",
+"wohnort": [
+"Bekhof"
+]
 },
-"name": "Leute. Onno Thiessen"
+"name": "Onno Thiessen"
 },
 "LU-P-00689": {
 "art": "person",
 "f": {
 "alter": "58",
-"rolle": "Die Leute"
+"ort": [
+"Sünnenhang"
+],
+"ort_art": "Wohnung",
+"rolle": "Obstbauer am Sünnenhang",
+"wohnort": [
+"Sünnenhang"
+]
 },
-"name": "Leute. Roland Bergmann"
+"name": "Roland Bergmann"
 },
 "LU-P-00690": {
 "art": "person",
 "f": {
 "alter": "31",
-"rolle": "Tochter Verena (31) ist Agraringenieurin bei der Landwirtschaftskammer — sie ber"
+"rolle": "Agraringenieurin bei der Landwirtschaftskammer"
 },
-"name": "Tochter Verena"
-},
-"LU-P-00691": {
-"art": "person",
-"f": {
-"alter": "27",
-"rolle": "Sohn Marvin (27) ist im Betrieb und wird übernehmen"
-},
-"name": "Sohn Marvin"
-},
-"LU-P-00692": {
-"art": "person",
-"f": {
-"alter": "46",
-"rolle": "Die Leute"
-},
-"name": "Leute. Judith Riedel"
+"name": "Verena Bergmann"
 },
 "LU-P-00693": {
 "art": "person",
 "f": {
 "alter": "49",
-"rolle": "Die Leute"
+"ort": [
+"Aumarsch"
+],
+"ort_art": "Wohnung",
+"rolle": "Bauer auf Aumarsch",
+"wohnort": [
+"Aumarsch"
+]
 },
 "name": "Robin Nagel"
-},
-"LU-P-00694": {
-"art": "person",
-"f": {
-"alter": "19",
-"rolle": "Die Kinder Lotta (19) und Mathis (16)"
-},
-"name": "Kinder Lotta"
 },
 "LU-P-00695": {
 "art": "person",
 "f": {
 "alter": "41",
-"rolle": "Die Leute"
-},
-"name": "Leute. Marvin Reuter"
-},
-"LU-P-00696": {
-"art": "person",
-"f": {
-"alter": "11",
-"rolle": "Die Kinder Nora (11) und Jannik (8) wachsen mit ständig fremden Kindern im Hof a"
-},
-"name": "Kinder Nora"
-},
-"LU-P-00697": {
-"art": "person",
-"f": {
-"alter": "52",
 "ort": [
-"Langby"
+"Seekante"
 ],
-"ort_art": "Organisation",
-"rolle": "Die Leute"
+"ort_art": "Wohnung",
+"rolle": "Betreiber des Ferienhofs Seekante",
+"wohnort": [
+"Seekante"
+]
 },
-"name": "Leute. Focko Eilts"
+"name": "Marvin Reuter"
 },
 "LU-P-00698": {
 "art": "person",
@@ -13000,141 +13150,174 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Sohn Lennart (22) macht die Imkerlehre bei einem Betrieb in Niedersachsen"
+"rolle": "Imkerlehrling in Niedersachsen"
 },
-"name": "Sohn Lennart"
+"name": "Lennart Eilts"
 },
 "LU-P-00699": {
 "art": "person",
 "f": {
 "alter": "57",
 "ort": [
-"Langby"
+"Westerfeld"
 ],
-"ort_art": "Organisation",
-"rolle": "Die Leute"
+"ort_art": "Wohnung",
+"rolle": "Bauer auf Westerfeld",
+"wohnort": [
+"Westerfeld"
+]
 },
-"name": "Leute. Hein Klausen"
+"name": "Hein Klausen"
 },
 "LU-P-00700": {
 "art": "person",
 "f": {
 "alter": "29",
 "ort": [
-"Langby"
+"Westerfeld"
 ],
-"ort_art": "Organisation",
-"rolle": "Sohn Vincent (29) ist Landwirt und fährt daneben für ein Lohnunternehmen"
+"ort_art": "Wohnung",
+"rolle": "Landwirt auf Westerfeld",
+"wohnort": [
+"Westerfeld"
+]
 },
-"name": "Sohn Vincent"
+"name": "Vincent Klausen"
 },
 "LU-P-00701": {
 "art": "person",
 "f": {
 "alter": "48",
 "ort": [
-"Langby"
+"Wiesenkamp"
 ],
-"ort_art": "Organisation",
-"rolle": "Die Leute"
+"ort_art": "Wohnung",
+"rolle": "Geflügelbauer auf dem Wiesenkamp",
+"wohnort": [
+"Wiesenkamp"
+]
 },
-"name": "Leute. Ubbo Freerks"
+"name": "Ubbo Freerks"
 },
 "LU-P-00702": {
 "art": "person",
 "f": {
 "alter": "20",
 "ort": [
-"Langby"
+"Wiesenkamp"
 ],
-"ort_art": "Organisation",
-"rolle": "Sohn Niklas (20) macht eine Ausbildung zum Landwirt"
+"ort_art": "Wohnung",
+"rolle": "Auszubildender zum Landwirt",
+"wohnort": [
+"Wiesenkamp"
+]
 },
-"name": "Sohn Niklas"
+"name": "Niklas Freerks"
 },
 "LU-P-00703": {
 "art": "person",
 "f": {
 "alter": "17",
 "ort": [
-"Langby"
+"Wiesenkamp"
 ],
-"ort_art": "Organisation",
-"rolle": "Sohn Niklas (20) macht eine Ausbildung zum Landwirt"
+"ort_art": "Wohnung",
+"rolle": "Schülerin in Reetum",
+"wohnort": [
+"Wiesenkamp"
+]
 },
-"name": "Tochter Emilia"
+"name": "Emilia Freerks"
 },
 "LU-P-00704": {
 "art": "person",
 "f": {
 "alter": "55",
-"rolle": "Die Leute"
+"ort": [
+"Tannenkoppel"
+],
+"ort_art": "Wohnung",
+"rolle": "Baumbauer auf der Tannenkoppel",
+"wohnort": [
+"Tannenkoppel"
+]
 },
-"name": "Leute. Hayo Habben"
+"name": "Hayo Habben"
 },
 "LU-P-00705": {
 "art": "person",
 "f": {
 "alter": "24",
-"rolle": "Sohn Emil (24) ist Forstwirt und im Betrieb"
+"ort": [
+"Tannenkoppel"
+],
+"ort_art": "Wohnung",
+"rolle": "Forstwirt auf der Tannenkoppel",
+"wohnort": [
+"Tannenkoppel"
+]
 },
-"name": "Sohn Emil"
+"name": "Emil Habben"
 },
 "LU-P-00706": {
 "art": "person",
 "f": {
 "alter": "49",
-"rolle": "Die Leute"
+"ort": [
+"Heidhus"
+],
+"ort_art": "Wohnung",
+"rolle": "Landschaftspfleger auf Heidhus",
+"wohnort": [
+"Heidhus"
+]
 },
-"name": "Leute. Reemt Onnen"
+"name": "Reemt Onnen"
 },
 "LU-P-00707": {
 "art": "person",
 "f": {
 "alter": "14",
-"rolle": "Tochter Josefine (14) fährt jeden Morgen vierzig Minuten mit dem Bus zur Schule"
+"ort": [
+"Heidhus"
+],
+"ort_art": "Wohnung",
+"rolle": "Schülerin",
+"wohnort": [
+"Heidhus"
+]
 },
-"name": "Tochter Josefine"
+"name": "Josefine Onnen"
 },
 "LU-P-00708": {
 "art": "person",
 "f": {
 "alter": "44",
-"rolle": "Die Leute"
-},
-"name": "Leute. Nico Uken"
-},
-"LU-P-00709": {
-"art": "person",
-"f": {
-"alter": "13",
-"rolle": "Die Kinder Julius (13) und Kim (9)"
-},
-"name": "Kinder Julius"
-},
-"LU-P-00710": {
-"art": "person",
-"f": {
-"alter": "46",
 "ort": [
-"Reetum"
+"Nordauwisch"
 ],
-"ort_art": "Organisation",
-"rolle": "Die Leute"
+"ort_art": "Wohnung",
+"rolle": "Büffelbauer auf Nordauwisch",
+"wohnort": [
+"Nordauwisch"
+]
 },
-"name": "Leute. Mirko Bödeker"
+"name": "Nico Uken"
 },
 "LU-P-00711": {
 "art": "person",
 "f": {
 "alter": "16",
 "ort": [
-"Reetum"
+"Werderkamp"
 ],
-"ort_art": "Organisation",
-"rolle": "Die Töchter Marla (16) und Ela (12) helfen mit"
+"ort_art": "Wohnung",
+"rolle": "Schülerin",
+"wohnort": [
+"Werderkamp"
+]
 },
-"name": "Töchter Marla"
+"name": "Marla Bödeker"
 },
 "LU-P-00712": {
 "art": "person",
@@ -14358,7 +14541,7 @@
 "Norderhavn"
 ],
 "ort_art": "Organisation",
-"rolle": "Geschäftsführer — leitet die private Reederei"
+"rolle": "Geschäftsführer der Lundlinie; Geschäftsführer — leitet die private Reederei"
 },
 "name": "Manfred Jessen"
 },
@@ -17021,10 +17204,13 @@
 "f": {
 "alter": "53",
 "ort": [
-"Nesborg-Arena"
+"Ostkoppel"
 ],
-"ort_art": "Organisation",
-"rolle": "arbeitet in Nesborg in der Apotheke am Markt und hat mit dem Betrieb n"
+"ort_art": "Wohnung",
+"rolle": "Mitarbeiterin der Apotheke am Markt in Nesborg",
+"wohnort": [
+"Ostkoppel"
+]
 },
 "name": "Ilona Naumann"
 },
@@ -17100,9 +17286,159 @@
 "art": "person",
 "f": {
 "alter": "29",
-"rolle": "angestellte Tierärztin in der Praxis Conda; Tochter"
+"rolle": "angestellte Tierärztin in der Praxis Conda; Tierärztin in der Praxis Conda"
 },
 "name": "Mareike Brodersen"
+},
+"LU-P-01044": {
+"art": "person",
+"f": {
+"alter": "55",
+"ort": [
+"Rohrkamp"
+],
+"ort_art": "Wohnung",
+"rolle": "Bäuerin auf dem Rohrkamp",
+"wohnort": [
+"Rohrkamp"
+]
+},
+"name": "Gesche Wessels"
+},
+"LU-P-01045": {
+"art": "person",
+"f": {
+"alter": "19",
+"ort": [
+"Bekhof"
+],
+"ort_art": "Wohnung",
+"rolle": "Helfer auf dem Bekhof",
+"wohnort": [
+"Bekhof"
+]
+},
+"name": "Jonathan Thiessen"
+},
+"LU-P-01046": {
+"art": "person",
+"f": {
+"alter": "19",
+"ort": [
+"Bekhof"
+],
+"ort_art": "Wohnung",
+"rolle": "Helferin auf dem Bekhof",
+"wohnort": [
+"Bekhof"
+]
+},
+"name": "Tomke Thiessen"
+},
+"LU-P-01047": {
+"art": "person",
+"f": {
+"alter": "55",
+"ort": [
+"Sünnenhang"
+],
+"ort_art": "Wohnung",
+"rolle": "Leiterin der Mosterei am Sünnenhang",
+"wohnort": [
+"Sünnenhang"
+]
+},
+"name": "Manuela Bergmann"
+},
+"LU-P-01048": {
+"art": "person",
+"f": {
+"alter": "39",
+"ort": [
+"Seekante"
+],
+"ort_art": "Wohnung",
+"rolle": "Betreiberin des Ferienhofs Seekante",
+"wohnort": [
+"Seekante"
+]
+},
+"name": "Daniela Reuter"
+},
+"LU-P-01049": {
+"art": "person",
+"f": {
+"alter": "54",
+"ort": [
+"Westerfeld"
+],
+"ort_art": "Wohnung",
+"rolle": "Erzieherin in Langby",
+"wohnort": [
+"Westerfeld"
+]
+},
+"name": "Miriam Klausen"
+},
+"LU-P-01050": {
+"art": "person",
+"f": {
+"alter": "52",
+"ort": [
+"Tannenkoppel"
+],
+"ort_art": "Wohnung",
+"rolle": "Buchhalterin in Reetum",
+"wohnort": [
+"Tannenkoppel"
+]
+},
+"name": "Daniela Habben"
+},
+"LU-P-01051": {
+"art": "person",
+"f": {
+"alter": "45",
+"ort": [
+"Heidhus"
+],
+"ort_art": "Wohnung",
+"rolle": "Landschaftsplanerin",
+"wohnort": [
+"Heidhus"
+]
+},
+"name": "Saskia Onnen"
+},
+"LU-P-01052": {
+"art": "person",
+"f": {
+"alter": "44",
+"ort": [
+"Werderkamp"
+],
+"ort_art": "Wohnung",
+"rolle": "Archäobotanikerin an der Hochschule in Reetum",
+"wohnort": [
+"Werderkamp"
+]
+},
+"name": "Christin Bödeker"
+},
+"LU-P-01053": {
+"art": "person",
+"f": {
+"alter": "12",
+"ort": [
+"Werderkamp"
+],
+"ort_art": "Wohnung",
+"rolle": "Schülerin",
+"wohnort": [
+"Werderkamp"
+]
+},
+"name": "Ela Bödeker"
 },
 "LU-S-00001": {
 "art": "straße",
