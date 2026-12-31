@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letzter Freitag im März
 
 ## Stichworte
-- Gasthaus am Kai; Kartenturnier unter den Fischern, informell, seit Generationen dieselbe Runde
+- Gasthaus am Kai · die Fischer · formelbasiert · seit Generationen dieselbe Runde
 
 ## Verbunden mit
 - [[Sandhörn]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#03 · Sandhörn]]
+- [[Kreisterminkalender_der_Lundharde#3 · Sandhörn]]

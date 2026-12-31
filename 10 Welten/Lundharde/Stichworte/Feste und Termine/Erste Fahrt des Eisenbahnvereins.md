@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Beweglich, Ostersonntag
 
 ## Stichworte
-- Bahnhof; beide Dampfloks unter Feuer, die Saison ist eröffnet
+- Bahnhof · Eisenbahnverein Reetum · beweglich · beide Dampfloks unter Feuer, Kinder fahren umsonst
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Reetum]] · [[Eisenbahnverein Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#April]]

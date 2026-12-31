@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letzter Freitag im Juli
 
 ## Stichworte
-- Hochschule, großer Hörsaal im Speicher; Zeugnisübergabe, danach Empfang am Kai
+- Hochschule, großer Hörsaal im Speicher · Hochschule für Ozeanografie · formelbasiert · Zeugnisübergabe, die Familien reisen aus dem ganzen Bundesgebiet an, die Hotels sind voll; danach Empfang am Kai
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Reetum]] · [[Hochschule für Ozeanografie (Reetum)]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Juli]]

@@ -21,7 +21,7 @@ Der Verein hält zwei Dampfloks und sechs Waggons betriebsfähig, dazu ein Museu
 - Von Ostern bis Oktober fährt sonntags der Museumszug nach Langby und zurück
 
 ## Verbunden mit
-- [[Reetum]] · [[Jürgen Ostermann]] · [[Langby]]
+- [[Reetum]] · [[Jürgen Ostermann]] · [[Langby]] · [[Erste Fahrt des Eisenbahnvereins]] · [[Nikolausfahrt]] · [[Saisonende der Museumsfahrten]] · [[Tag der dampfenden Loks]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Eisenbahnverein Reetum]]

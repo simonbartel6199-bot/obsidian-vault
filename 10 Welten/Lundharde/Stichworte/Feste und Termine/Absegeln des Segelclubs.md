@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 3. Samstag im Oktober
 
 ## Stichworte
-- Yachthafen; die Boote kommen raus, danach Grünkohl
+- Yachthafen · Segelclub Reetum · formelbasiert · die Boote kommen heraus, danach Grünkohl
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Reetum]] · [[Segelclub Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Oktober]]

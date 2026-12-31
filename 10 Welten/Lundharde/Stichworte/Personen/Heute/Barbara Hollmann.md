@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - mit 310 Mitgliedern trägt ihr Verein Kirchweih, Erntefest, Sommerfest und Adventsmarkt, dazu Kopflinden und Klönbänke
 
 ## Verbunden mit
-- [[Langby]] · [[Erntefest]] · [[Adventsmarkt]] · [[Dorfverein Langby]]
+- [[Langby]] · [[Adventsmarkt]]
 
 ## Fundstellen
 - [[Dorfbuch_Langby#Ortsweit]]

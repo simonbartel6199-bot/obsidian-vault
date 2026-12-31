@@ -26,7 +26,7 @@ Baujahr: Speicher 19. Jahrhundert, Umbau in den 1970er Jahren · Stil: Backstein
 - Die Zusammenarbeit mit dem WSA: Das WSA misst, die Hochschule forscht
 
 ## Verbunden mit
-- [[Kaiviertel]] · [[Dr. Stefan Bracker]] · [[Prof. Dr. Ingrid Halland]] · [[Am Kai]] · [[Beginn des Sommersemesters]] · [[Beginn des Wintersemesters]] · [[Tag der Forschung]]
+- [[Kaiviertel]] · [[Dr. Stefan Bracker]] · [[Prof. Dr. Ingrid Halland]] · [[Am Kai]] · [[Absolventenfeier]] · [[Beginn des Sommersemesters]] · [[Beginn des Wintersemesters]] · [[Tag der Forschung]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-10 · Hochschule für Ozeanografie · B]]

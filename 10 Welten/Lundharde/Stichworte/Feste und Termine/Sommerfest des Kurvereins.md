@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 2. Samstag im Juni
 
 ## Stichworte
-- Kurpark zwischen Brunnenhaus und Kurhaus; der einzige Verein mit auswärtigen Mitgliedern, und an diesem Tag sieht man es
+- Kurpark zwischen Brunnenhaus und Kurhaus · Kurverein Nesborg · formelbasiert · auch die auswärtigen Mitglieder kommen; Manuela Albrecht begrüßt auf Deutsch und auf Plattdeutsch
 
 ## Verbunden mit
-- [[Nesborg]]
+- [[Nesborg]] · [[Kurverein Nesborg]] · [[Manuela Albrecht]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#Juni]]

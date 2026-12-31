@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 3. Sonntag im Mai
 
 ## Stichworte
-- Barockgarten; Konzertreihe der Familie von Ehrenfeld, offen für alle, Tickets erforderlich
+- Barockgarten · Familie von Ehrenfeld · formelbasiert · offen für alle, mit Karte
 
 ## Verbunden mit
 - [[Reetum]]

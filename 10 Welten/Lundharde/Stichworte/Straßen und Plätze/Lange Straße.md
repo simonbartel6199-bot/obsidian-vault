@@ -17,7 +17,7 @@ Lange Straße — Hauptstraße von West nach Ost, 2,2 km
 ## Stichworte
 
 ## Verbunden mit
-- [[Langby]] · [[Kirchweih (Langby)]] · [[Dorfverein Langby]]
+- [[Langby]] · [[Erntefest (Langby)]] · [[Kirchweih (Langby)]] · [[Sommerfest auf der Langen Straße]]
 
 ## Fundstellen
 - [[Dorfbuch_Langby#Die Straßen]]

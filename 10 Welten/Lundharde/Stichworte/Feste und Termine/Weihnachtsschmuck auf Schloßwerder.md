@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Ganzer Advent
 
 ## Stichworte
-- von der Uferpromenade aus sichtbar; Lichterketten rahmen sämtliche Fenster und ziehen sich an den Giebeln entlang, dazu Girlanden an Türen und Geländern im gesamten Anwesen
+- von der Uferpromenade aus zu sehen · Familie von Ehrenfeld · beweglich · Lichterketten an Fenstern und Giebeln, Girlanden an Türen und Geländern, im Garten ein großer Weihnachtsbaum
 
 ## Verbunden mit
 - [[Reetum]]

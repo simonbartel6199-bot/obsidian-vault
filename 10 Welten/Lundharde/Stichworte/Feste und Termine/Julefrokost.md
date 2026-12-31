@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Samstag vor Weihnachten
 
 ## Stichworte
-- Vereinsheim der Dansk Forening; dänisches Weihnachtsessen, Anmeldung nötig, Plätze knapp
+- Dansk Forening Reetum · beweglich · dänisches Weihnachtsessen, mit Anmeldung, die Plätze sind knapp
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Reetum]] · [[Dansk Forening Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Dezember]]

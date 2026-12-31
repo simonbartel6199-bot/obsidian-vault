@@ -25,7 +25,7 @@ Baujahr: 2016 · Stil: moderne Sportarena · Standort: an der Landstraße, neben
 - Die Räume: Der Nesborger HV spielt hier zweitklassig — der einzige hauptamtlich geführte Verein des Kreises
 
 ## Verbunden mit
-- [[Nesborg]] · [[Nesborger HV]] · [[Lundharde Live (Nesborg)]] · [[Lundharde Live (Reetum)]]
+- [[Nesborg]] · [[Nesborger HV]] · [[Hallensaison in der Arena]] · [[Lundharde Live (Nesborg)]] · [[Lundharde Live (Reetum)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-28 · Nesborg-Arena · A]]

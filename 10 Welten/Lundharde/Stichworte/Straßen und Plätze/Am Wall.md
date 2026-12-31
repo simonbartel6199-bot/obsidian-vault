@@ -17,7 +17,7 @@ Am Wall — Hauptstraße und Westgrenze, zwischen Bardauer Straße und Fischergr
 ## Stichworte
 
 ## Verbunden mit
-- [[Speicherviertel]] · [[Reetum]] · [[Bardauer Straße]] · [[Fischergrube]] · [[Polizeidirektion Reetum]] · [[Seniorenzentrum Am Wall (Reetum)]] · [[Polizeidirektion Reetum (Organisation)]] · [[Kleingartenverein Am Wall]]
+- [[Speicherviertel]] · [[Reetum]] · [[Bardauer Straße]] · [[Fischergrube]] · [[Polizeidirektion Reetum]] · [[Seniorenzentrum Am Wall (Reetum)]] · [[Polizeidirektion Reetum (Organisation)]]
 
 ## Fundstellen
 - [[Stadtbuch_Reetum#8 · Speicherviertel]]

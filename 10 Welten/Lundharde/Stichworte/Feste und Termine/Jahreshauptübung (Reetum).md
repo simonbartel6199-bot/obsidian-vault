@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 4. Wochenende im Juni
 
 ## Stichworte
-- Feuerwache und wechselndes Szenario; komplexe Lage über beide Städte, einmal im Jahr
+- Feuerwache und wechselndes Szenario · Feuerwehren beider Städte · formelbasiert · alle Löschzüge, das Hauptamt und die Sonderzüge
 
 ## Verbunden mit
 - [[Reetum]]

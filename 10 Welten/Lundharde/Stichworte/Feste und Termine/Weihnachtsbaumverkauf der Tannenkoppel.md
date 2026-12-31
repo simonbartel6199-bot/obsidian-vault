@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Ganzer Advent
 
 ## Stichworte
-- eigener Stand in der Stadt, bewusst nicht auf dem Weihnachtsmarkt
+- eigener Stand in der Stadt, nicht auf dem Weihnachtsmarkt · Tannenkoppel · beweglich
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Reetum]] · [[Tannenkoppel]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Dezember]]

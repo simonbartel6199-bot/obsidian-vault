@@ -25,7 +25,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - war Waldarbeiter und ist im Ruhestand
 
 ## Verbunden mit
-- [[Holtum]] · [[Wanderverein Holtum]]
+- [[Holtum]]
 
 ## Fundstellen
 - [[Dorfbuch_Holtum#Wanderverein Holtum]]

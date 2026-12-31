@@ -25,7 +25,7 @@ Die Vereinsfarben sind Grün und Orange, wie die der Stadt
 - Zu den Heimspielen kommt der halbe Kreis, mit Bussen aus Nesborg und von den Höfen
 
 ## Verbunden mit
-- [[Reetum]] · [[Andre Falk]] · [[Annika Fromm]] · [[Kalle Torgau]] · [[Nathalie Schröter]] · [[Priscilla Bode]] · [[Nesborg]]
+- [[Reetum]] · [[Andre Falk]] · [[Annika Fromm]] · [[Kalle Torgau]] · [[Nathalie Schröter]] · [[Priscilla Bode]] · [[Nesborg]] · [[Saisonende des Reetumer SV 1904]] · [[Saisonstart des Reetumer SV 1904]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Reetumer SV 1904]]

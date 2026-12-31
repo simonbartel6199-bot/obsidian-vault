@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letztes Märzwochenende
 
 ## Stichworte
-- Yachthafen; später als in Reetum, weil das Becken kleiner ist und länger flach bleibt
+- Yachthafen · Yachtclub Nesborg · formelbasiert · das Becken ist kleiner als in Reetum und bleibt länger flach; Diana Berger hält eine kurze Ansprache
 
 ## Verbunden mit
-- [[Nesborg]] · [[Reetum]]
+- [[Nesborg]] · [[Yachtclub Nesborg]] · [[Reetum]] · [[Diana Berger]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#März]]
