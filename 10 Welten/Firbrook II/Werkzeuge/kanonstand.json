@@ -25387,6 +25387,9 @@
 "art": "person",
 "f": {
 "alter": "29",
+"grosseltern": [
+"Winnifred Trickle"
+],
 "ort": [
 "Candlewick"
 ],
@@ -25403,6 +25406,10 @@
 "art": "person",
 "f": {
 "alter": "46",
+"eltern": [
+"Colette Guthrie",
+"Gordie Guthrie"
+],
 "geburtsname": "Guthrie",
 "kinder": [
 "Simon Bartel"
@@ -25422,6 +25429,10 @@
 "art": "person",
 "f": {
 "alter": "48",
+"eltern": [
+"Bonnie Bartel",
+"Alvar Bartel"
+],
 "kinder": [
 "Simon Bartel"
 ],
@@ -25709,6 +25720,87 @@
 "rolle": "Zimmerin bei Moreau; Gewerbe an der Bahn und Güterbahnhof"
 },
 "name": "Annabelle Beauchamp"
+},
+"F2-P-01662": {
+"art": "person",
+"f": {
+"alter": "72",
+"kinder": [
+"Vanessa Bartel"
+],
+"ort": [
+"Glenhaven"
+],
+"ort_art": "Viertel",
+"rolle": "Hebamme im Ruhestand; Hintergassen"
+},
+"name": "Colette Guthrie"
+},
+"F2-P-01663": {
+"art": "person",
+"f": {
+"alter": "74",
+"kinder": [
+"Vanessa Bartel"
+],
+"ort": [
+"Glenhaven"
+],
+"ort_art": "Viertel",
+"rolle": "Schreiner im Ruhestand; Hintergassen"
+},
+"name": "Gordie Guthrie"
+},
+"F2-P-01664": {
+"art": "person",
+"f": {
+"alter": "76",
+"enkel": [
+"Ricky Trickle"
+],
+"ort": [
+"Candlewick"
+],
+"ort_art": "Viertel",
+"rolle": "Bewohnerin am Hang; Hang"
+},
+"name": "Winnifred Trickle"
+},
+"F2-P-01665": {
+"art": "person",
+"f": {
+"alter": "73",
+"kinder": [
+"Frédéric Bartel"
+],
+"ort": [
+"Fischerwiek"
+],
+"ort_art": "Viertel",
+"partner": [
+"Alvar Bartel"
+],
+"rolle": "Händlerin im Ruhestand; Bunte Reihe"
+},
+"name": "Bonnie Bartel"
+},
+"F2-P-01666": {
+"art": "person",
+"f": {
+"alter": "76",
+"kinder": [
+"Frédéric Bartel"
+],
+"ort": [
+"Fischerwiek"
+],
+"ort_art": "Viertel",
+"partner": [
+"Bonnie Bartel"
+],
+"rolle": "Händler im Ruhestand; Bunte Reihe"
+},
+"name": "Alvar Bartel"
 },
 "F2-S-00001": {
 "art": "straße",

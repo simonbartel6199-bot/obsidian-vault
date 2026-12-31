@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**25 Entwürfe, 44 offene Punkte in 11 Dateien.**
+**23 Entwürfe, 43 offene Punkte in 11 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (18)
 
@@ -29,23 +29,6 @@ dokumentart: arbeit
 | VII · Eigenheiten | 299 | offen | *(offen)* |
 | Theodore Blackie | 305 | Entwurf | *(Entwurf)* |
 | III · Wesen | 332 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
-
-## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (12)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Übersicht | 16 | Entwurf | *(Entwurf)* |
-| Simons Großeltern | 159 | Entwurf | *(Entwurf)* |
-| II · Erscheinung und Auftreten | 184 | offen | Henrik ist mittelgroß und sehnig, hat ein offenes Gesicht mit hellen Augen, blonde Locken und einen kurzen, etwas rötlichen Bart *(veränderlich)*. Weiteres: *(o |
-| Ricky Trickle | 278 | Entwurf | *(Entwurf)* |
-| V · Herkunft und Familie | 319 | offen | Ricky kommt aus Candlewick und ist im Haus ihrer Großmutter groß geworden. Ihre Eltern fuhren zusammen einen Fernlaster, kamen jedes zweite Wochenende nach Haus |
-| Cole Bobby | 340 | Entwurf | *(Entwurf)* |
-| Cariad Leone | 385 | Entwurf | *(Entwurf)* |
-| II · Erscheinung und Auftreten | 403 | offen | Das Gesicht ist oval mit einem zarten herzförmigen Einschlag, das Kinn klein und abgerundet, die Kieferlinie sehr weich. Die Augen sind bernsteinfarben, groß, o |
-| VII · Eigenheiten | 432 | offen | - Der Name, den sie ihrem Audi mit der Startnummer 11 gegeben hat: *(offen)* |
-| Rangi Tamihana | 438 | Entwurf | *(Entwurf)* |
-| III · Wesen | 457 | offen | *(offen)* |
-| V · Herkunft und Familie | 465 | offen | Er ist verheiratet und hat ein Kind. Seine Herkunft: *(offen)*. |
 
 ## Bände/Kurzprofile_Umfeld_Élianne_Beauchamp.md (10)
 
@@ -75,6 +58,20 @@ dokumentart: arbeit
 | Tabea Cordier | 118 | Entwurf | *(Entwurf)* |
 | III · Wesen | 143 | offen | *(offen)* |
 | V · Herkunft und Familie | 151 | offen | *(offen)* |
+
+## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (9)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Übersicht | 16 | Entwurf | *(Entwurf)* |
+| II · Erscheinung und Auftreten | 182 | offen | Henrik ist mittelgroß und sehnig, hat ein offenes Gesicht mit hellen Augen, blonde Locken und einen kurzen, etwas rötlichen Bart *(veränderlich)*. Weiteres: *(o |
+| Cole Bobby | 336 | Entwurf | *(Entwurf)* |
+| Cariad Leone | 390 | Entwurf | *(Entwurf)* |
+| II · Erscheinung und Auftreten | 408 | offen | Das Gesicht ist oval mit einem zarten herzförmigen Einschlag, das Kinn klein und abgerundet, die Kieferlinie sehr weich. Die Augen sind bernsteinfarben, groß, o |
+| VII · Eigenheiten | 437 | offen | - Der Name, den sie ihrem Audi mit der Startnummer 11 gegeben hat: *(offen)* |
+| Rangi Tamihana | 443 | Entwurf | *(Entwurf)* |
+| III · Wesen | 462 | offen | *(offen)* |
+| V · Herkunft und Familie | 470 | offen | Er ist verheiratet und hat ein Kind. Seine Herkunft: *(offen)*. |
 
 ## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (6)
 
