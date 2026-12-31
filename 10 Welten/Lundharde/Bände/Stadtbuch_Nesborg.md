@@ -97,7 +97,7 @@ In siebzehn Jahren wurde der Landteil neu gebaut, in geraden Zeilen und rechten 
 
 ### 1867 — Das Ende der Selbstständigkeit
 
-Die preußische Kreisordnung fasste Amt Reetum, Stift Nesborg und die Lundharde zum Kreis zusammen. Die Stadt verlor Gerichtsbarkeit, Verwaltung und die Selbstverwaltung, die sie seit 1204 gehabt hatte. Kreisstadt wurde Reetum, die jüngere Stadt, weil sie Bahnanschluss und Frachthafen hatte. Der Domhof blieb als geistlicher Grund außen vor, und die Quellen gehörten weiter dem Stift.
+Die preußische Kreisordnung fasste Amt Reetum, Stift Nesborg und die Lundharde zum Kreis zusammen. Die Stadt verlor die Verwaltung und die Selbstverwaltung, die sie seit 1204 gehabt hatte. Kreisstadt wurde Reetum, die jüngere Stadt, weil sie Bahnanschluss und Frachthafen hatte. Der Domhof blieb als geistlicher Grund außen vor, und die Quellen gehörten weiter dem Stift.
 
 **Was das bedeutet:** In den Jahrzehnten danach entstanden Bahnhof und Kurhaus. Wenn die Stadt nicht Kreisstadt sein durfte, wollte sie Kurstadt sein, mit Gästen von weither.
 
