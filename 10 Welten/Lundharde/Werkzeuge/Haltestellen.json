@@ -1248,7 +1248,7 @@
   },
   "Bus zum Campingplatz am See": {
    "art": "Bus",
-   "takt": "",
+   "takt": "stündlich",
    "km": 6.5,
    "halte": [
     "Frederikskoog, Bahnhof",

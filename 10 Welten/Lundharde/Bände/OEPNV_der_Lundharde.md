@@ -5,8 +5,6 @@ dokumentart: kanon
 
 **Zweck:** der Band über Bahn, Bus und Schiff im Kreis: Betreiber, Linien, Takte, Tarif und wie man von einem Ort zum anderen kommt. Technik und Maße der Fahrzeuge stehen im [[Fuhrparkdokument_OEPNV|Fuhrparkdokument ÖPNV]], Bahnhöfe und Anleger im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], alle Haltestellen und Linienwege im [[Strassenregister_Lundharde|Straßenregister]].
 
-**Kennzeichnung:** *(offen)* für Ungeklärtes.
-
 **Gliederung:** 1 Überblick · 2 Die Betreiber · 3 Bahn · 4 Stadtbusse · 5 Regiobusse und Schulfahrten · 6 Schiffe · 7 Tarif und Fahrkarten · 8 Was quer liegt · 9 Wege durch den Kreis
 
 ---
@@ -38,7 +36,7 @@ Im Norden am Wasser gibt es also Bahn, Bus und Fähre nebeneinander, im Bergland
 | **Deutsche Bahn** | bundeseigen | RE 1 und RB 1 | Twindexx Vario, Talent 2 |
 | **Stadtwerke Reetum** | Stadt Reetum | fünf Stadtlinien | 20 Busse |
 | **Stadtwerke Nesborg** | Stadt Nesborg | vier Stadtlinien | 16 Busse |
-| **Nordbus Lundharde** | privat | zwölf Regiobuslinien und die Schulfahrten | 27 Busse, davon 8 in Reserve |
+| **Nordbus Lundharde** | privat | zwölf Regiobuslinien, den Bus zum Campingplatz am See und die Schulfahrten | 27 Busse, davon 7 in Reserve |
 | **Kreisfähren Lundharde** | Eigenbetrieb des Kreises | Autofähre, Personenfähre, drei Seelinien | 8 Schiffe |
 | **Weiße Flotte Lundharde** | privat | Rundfahrten auf dem Lundsee | 5 Schiffe |
 | **Lundlinie** | private Reederei in Norderhavn | drei Linien nach Skandinavien | 5 Schiffe |
@@ -52,7 +50,8 @@ Bahn, Stadtwerke, Nordbus und Kreisfähren bilden den Verkehrsverbund. Die Weiß
 | **Reetum** | 5 | 15 Minuten | rund 50 Minuten | 4 | 20 |
 | **Nesborg** | 4 | 15 Minuten | rund 48 Minuten | 4 | 16 |
 | **Regiobusse** | 12 | 60 Minuten | 25 bis 100 Minuten | 1 bis 2 | 19 |
-| **Reserve** | | | | | 8 |
+| **Bus zum Campingplatz am See** | 1 | 60 Minuten | | 1 | 1 |
+| **Reserve** | | | | | 7 |
 | **Zusammen** | | | | | **63** |
 
 Fünf Regiobuslinien kommen mit einem Bus aus. Zwei brauchen die langen Strecken Reetum–Holtum, Reetum–Osterlund, Nesborg–Langby, Nesborg–Holtum und Nesborg–Osterlund. Auch die beiden Linien nach Frederikskoog haben je zwei, weil bei einem Umlauf von 55 Minuten sonst nur fünf Minuten Puffer blieben.
@@ -155,13 +154,11 @@ In Norderhavn halten die Linien nach Bakendorp an Gewerbegebiet, Güterbahnhof, 
 
 Die Linien Reetum–Sandhörn und Nesborg–Bakendorp setzen mit der Autofähre über den Westersund. Fährt sie nicht, wenden die Busse am Fähranleger, und wer hinüber will, nimmt den RE 1.
 
-**Warum genau diese Ausstattung.** Die Elektrobusse fahren nur im flachen Seeland. Auf den langen Strecken ins Bergland sind die Intouro unterwegs. Sechs Mercedes-Benz Citaro Ü stehen als Reserve bereit und übernehmen auch zusätzliche Schulfahrten.
+**Warum genau diese Ausstattung.** Die Elektrobusse fahren nur im flachen Seeland. Auf den langen Strecken ins Bergland sind die Intouro unterwegs. Fünf Mercedes-Benz Citaro Ü stehen als Reserve bereit und übernehmen auch zusätzliche Schulfahrten.
 
 ### Der Bus zum Campingplatz am See
 
-Er fährt 6,5 Kilometer vom Bahnhof Frederikskoog über Markt, Fähranleger und Kleinen Hafen zum Campingplatz am See, dem Endhalt.
-
-*(offen)*: Betreiber und Takt.
+Er fährt 6,5 Kilometer vom Bahnhof Frederikskoog über Markt, Fähranleger und Kleinen Hafen zum Campingplatz am See, dem Endhalt. Den Bus fährt der Nordbus Lundharde, stündlich und das ganze Jahr. Ein Mercedes-Benz Citaro Ü reicht dafür.
 
 ### Schulfahrten
 

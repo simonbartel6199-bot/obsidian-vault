@@ -438,7 +438,7 @@ TAKT = {"RE 1": "4–6 stündlich, 6–20 halbstündlich, 20–23 stündlich", "
 HN_ = lambda h: h[1] if h[1].startswith((h[0], "Abzweig")) else f"{h[0]}, {h[1]}"
 K.hal["linien"] = {}
 [h["linien"].append("Schulfahrten der Regiobusse") for h in K.hal["haltestellen"] if (h["ort"], h["name"]) == ("Nesborg", "St. Laurentius") and "Schulfahrten der Regiobusse" not in h["linien"]]
-for n, (h, _, _) in BUS.items(): K.hal["linien"][n] = dict(art="Bus", takt="Schulzeiten" if n[0] == "S" else "" if n[:3] == "Bus" else "stündlich", km=round(WEGE[n][0]/1000, 1), halte=[HN_(x) for x in h], strassen=list(dict.fromkeys(x for x in WEGE[n][2] if x in STR or x == AF)))
+for n, (h, _, _) in BUS.items(): K.hal["linien"][n] = dict(art="Bus", takt="Schulzeiten" if n[0] == "S" else "stündlich", km=round(WEGE[n][0]/1000, 1), halte=[HN_(x) for x in h], strassen=list(dict.fromkeys(x for x in WEGE[n][2] if x in STR or x == AF)))
 for n, (z, h, _) in ZUG.items(): K.hal["linien"][n] = dict(art="Bahn", takt=TAKT[n], km=round(lang(z)/1000, 1), halte=[HN_(x) for x in h], strassen=[])
 for n, (z, t, h) in SCHIFF.items(): K.hal["linien"][n] = dict(art="Schiff", takt=t, km=round(lang(z)/1000, 1), halte=list(h), strassen=[])
 for n_, x in (("Strassenregister.json", json.dumps(K.reg, ensure_ascii=False)), ("Haltestellen.json", json.dumps(K.hal, ensure_ascii=False, indent=1))): open(os.path.join(K.ZIEL if NUR else K.WERK, n_), "w", encoding="utf-8").write(x+"\n")
