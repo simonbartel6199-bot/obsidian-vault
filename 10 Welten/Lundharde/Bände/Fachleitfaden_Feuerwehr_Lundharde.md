@@ -375,9 +375,21 @@ Fahrzeuge kommen und wer führt — noch bevor sie im Fahrzeug sitzt.
 > |---|---|---|
 > | **Löschzug** | ELW 1, HLF 20, DLK; bei schlechter Wasserversorgung und größeren Bränden das PTLF | ELW 1, LF 20 KatS, TLF 4000, DLK |
 > | **Rüstzug** | ELW 1, HLF 20, RW | der Löschzug und der WLF-K mit dem AB Rüst |
-> | **HLF allein** | Kleinbrände, Türöffnungen, Ölspuren, ausgelöste Brandmelder, Tierrettung | – |
+> | **HLF allein** | Kleinbrände, Türöffnungen, Ölspuren, Tierrettung | – |
 > | **Wasser im Spiel** | HLB, GW-Taucher | FLB, GW-Wasserrettung |
 >
+> - **Einsatzstichworte:** Es gelten B 1 bis B 6, B BMA und TH 1 bis TH 7 aus der Tabelle oben. In Reetum heißt das:
+>
+> | Stichwort | Wer ausrückt |
+> |---|---|
+> | **B 1, TH 1 bis TH 3** | HLF allein |
+> | **B 2 bis B 4, B BMA** | Löschzug |
+> | **B 5, B 6** | Löschzug, weitere Wehren und die Führungsgruppe |
+> | **TH 4, TH 5** | Rüstzug |
+> | **TH 6, TH 7** | Rüstzug, Fachzug Technische Hilfeleistung und die Führungsgruppe |
+>
+> - **Bei B BMA kommt immer der ganze Löschzug**, weil vorher niemand weiß, was einen erwartet.
+> - **In Nesborg** fährt der Löschzug immer vollständig, ab TH 4 mit dem AB Rüst. In den Dörfern kommt bei jedem Stichwort die ganze Wehr.
 > - **Mindestbesetzung im Tagdienst:** Das HLF 20 in Reetum und das LF 20 KatS in Nesborg fahren mit 1/5, ELW, Drehleiter und Tanklöschfahrzeug zu zweit. Eine Gruppenführerin oder ein Gruppenführer sitzt immer auf dem HLF.
 > - **Tagesalarmsicherheit:** In den Städten trägt der Tagdienst den Erstangriff allein, die Freiwilligen werden bei Löschzug und Rüstzug mitalarmiert. In den Dörfern gibt es keine Ausrückordnung: Alle werden alarmiert, und wer kommt, besetzt das nächste Fahrzeug.
 

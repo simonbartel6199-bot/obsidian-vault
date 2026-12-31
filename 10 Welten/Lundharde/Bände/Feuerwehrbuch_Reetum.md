@@ -480,9 +480,9 @@ Getrennt vom Fuhrpark: Hier steht, **welche Fahrzeuge gemeinsam ausrücken**, ni
 
 | Alarm | Fahrzeuge | Bei welchen Lagen |
 |---|---|---|
-| **Löschzug** | ELW, HLF, DLK | Feuer und alles, was nach Brand aussieht |
+| **Löschzug** | ELW, HLF, DLK | Feuer und alles, was nach Brand aussieht, auch jede ausgelöste Brandmeldeanlage |
 | **Rüstzug** | ELW, HLF, RW | Verkehrsunfälle und technische Hilfeleistung; der RW ersetzt die DLK |
-| **HLF allein** | HLF | Kleinbrände, Türöffnungen, Ölspuren, ausgelöste Brandmelder, Tierrettung — alles, wofür Material und Personal des HLF reichen |
+| **HLF allein** | HLF | Kleinbrände, Türöffnungen, Ölspuren, Tierrettung — alles, wofür Material und Personal des HLF reichen |
 
 **Das PTLF** rückt bei Hafen- und Schiffslagen, Gefahrgut und Bränden am Kreuzfahrtterminal aus, also überall dort, wo Wasser allein nicht hilft. Es **ergänzt den Löschzug** zusätzlich bei größeren Bränden in der Stadt und bei Lagen auf dem Land, an denen die Wasserversorgung schlecht ist — mit 4.000 Litern an Bord ist es dort das erste Fahrzeug, das überhaupt etwas ausrichtet.
 
