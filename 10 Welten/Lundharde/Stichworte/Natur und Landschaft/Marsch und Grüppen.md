@@ -11,7 +11,7 @@ tags: [lundharde, stichwort, tier, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Wiesenvögel im Grünland, in den Gräben Stichling und Schleie, dazu Amphibien
+Im Grünland brüten Wiesenvögel, in den Gräben leben Stichling, Schleie und Amphibien
 
 ## Stichworte
 

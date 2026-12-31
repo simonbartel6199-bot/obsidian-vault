@@ -21,11 +21,9 @@ tags: [lundharde, stichwort, person, entwurf]
 20 Jahre · Torwart
 
 ## Stichworte
-- Kader Frauen (3
-- Liga). Trainerin: Daniela Arnold (43)
 
 ## Verbunden mit
-- [[Daniela Arnold]]
+- 
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Kader Frauen]]

@@ -11,11 +11,9 @@ tags: [lundharde, stichwort, gewässer, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Sie führen das Wasser des Sees hinaus, die Bardau nach Westen, die Osterau nach Osten — und erreichen das Meer erst weit außerhalb des Kreises
+Die Bardau führt das Wasser des Sees nach Westen hinaus, die Osterau nach Osten
 
 ## Stichworte
-- Auch sie sind lange Flüsse, nur in der anderen Richtung
-- Weil beide lang und flach sind, wirkt die Tide weit in sie hinein
 
 ## Verbunden mit
 - [[Fließgewässer]]

@@ -10,7 +10,7 @@ organisation: []
 rolle: "Vorsitzende des Kunstvereins Lundharde"
 ort: ["[[Lundharde TV, Studio (Reetum)]]"]
 ort_art: "Organisation"
-quelle: ["Bildende_Kunst_der_Lundharde"]
+quelle: ["Bildende_Kunst_der_Lundharde", "Vereinsbuch_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Gabriele Toft
@@ -24,7 +24,8 @@ tags: [lundharde, stichwort, person, entwurf]
 - ist selbst Malerin und seit zwölf Jahren im Amt
 
 ## Verbunden mit
-- 
+- [[Kunstverein Lundharde]]
 
 ## Fundstellen
 - [[Bildende_Kunst_der_Lundharde#2 · Kunstverein Lundharde]]
+- [[Vereinsbuch_der_Lundharde#Kunstverein Lundharde]]

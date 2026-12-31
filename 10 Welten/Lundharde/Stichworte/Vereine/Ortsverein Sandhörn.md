@@ -12,14 +12,15 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Dorfteil
+Er macht die Feste, im Frühjahr die Strandsäuberung, das Adventsfeuer am Kai und kümmert sich um die Bänke am Anger
 
 ## Stichworte
-- 130 Mitglieder
-- Vorsitz: Heidi Lund (41)
+- Mitglieder: 130
+- Sitz: Dorfteil
+- Heidi Lund (41), Vorsitzende des Ortsvereins Sandhörn
 
 ## Verbunden mit
 - [[Sandhörn]] · [[Heidi Lund]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Der Ortsverein]]
+- [[Vereinsbuch_der_Lundharde#Ortsverein Sandhörn]]

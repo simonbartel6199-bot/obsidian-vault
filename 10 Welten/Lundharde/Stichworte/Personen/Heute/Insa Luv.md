@@ -7,7 +7,7 @@ aliases: ["LU-P-00891"]
 alter: 46
 viertel: []
 organisation: []
-rolle: "Segelclub Reetum"
+rolle: "Vorsitzende des Segelclubs Reetum"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde", "Stadtbuch_Reetum"]
@@ -18,15 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-46 Jahre · Segelclub Reetum
+46 Jahre · Vorsitzende des Segelclubs Reetum
 
 ## Stichworte
-- Training mittwochabends, Jugend samstags vormittags
-- Vorsitz: Insa Luv (46)
 
 ## Verbunden mit
-- [[Broder Fehn]] · [[Segelclub Reetum]]
+- [[Broder Fehn]] · [[Reetum]] · [[Segelclub Reetum]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Segelclub Reetum]]
 - [[Stadtbuch_Reetum#Vereine]]

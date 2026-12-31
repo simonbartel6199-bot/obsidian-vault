@@ -10,7 +10,7 @@ organisation: []
 rolle: "Bibliothekarin"
 ort: ["[[Speicherviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Reetum", "Stadtbuch_Reetum", "Vereinsbuch_der_Lundharde"]
+quelle: ["Buch_der_Menschen_Reetum", "Vereinsbuch_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Marlene Blatt
@@ -23,14 +23,14 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - steht seit über zwanzig Jahren an der Ausleihe der Stadtbibliothek und führt den Buchclub nebenbei
 - Kennt jeden Studierenden mit Namen, der öfter als dreimal kommt
+- hat den Buchclub gegründet und führt ihn, wenn man es so nennen will
 - Speicherviertel
-- Vorsitz — wenn man es so nennen will: Marlene Blatt (61)
 
 ## Verbunden mit
 - [[Speicherviertel]] · [[Marlen Otten]] · [[Meike Rullkötter]] · [[Milena Sass]] · [[Zofia Lange]] · [[Buchclub]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Speicherviertel]]
+- [[Vereinsbuch_der_Lundharde#Buchclub]]
 - [[Stadtbuch_Reetum#15 · Menschen]]
-- [[Vereinsbuch_der_Lundharde#Musik und Lesen]]
 - [[Stadtbuch_Reetum#Vereine]]

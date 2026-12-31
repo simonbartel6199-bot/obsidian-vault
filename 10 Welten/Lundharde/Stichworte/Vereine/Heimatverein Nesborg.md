@@ -12,14 +12,16 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Rathaus
+Er führt über die Domhalbinsel, gibt ein Jahrheft heraus und macht beim Tag des offenen Denkmals mit
 
 ## Stichworte
-- Gegründet 1903. Rund 90 Mitglieder — Stadtführungen über die Halbinsel, Jahrheft, Tag des offenen Denkmals
-- Vorsitz: Gunnar Eckert (66)
+- Gegründet: 1903
+- Mitglieder: rund 90
+- Sitz: Rathaus (N-06)
+- Gunnar Eckert (66), Vorsitzender des Heimatvereins Nesborg
 
 ## Verbunden mit
-- [[Nesborg]] · [[Gunnar Eckert]]
+- [[Nesborg]] · [[Gunnar Eckert]] · [[Domhalbinsel]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Die Stadt bewahren]]
+- [[Vereinsbuch_der_Lundharde#Heimatverein Nesborg]]

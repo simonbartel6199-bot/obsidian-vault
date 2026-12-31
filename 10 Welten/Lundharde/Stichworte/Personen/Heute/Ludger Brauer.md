@@ -8,6 +8,8 @@ alter: 58
 viertel: []
 organisation: []
 rolle: "Leiter des Seniorenzentrums Am Wall in Reetum"
+ort: ["[[Wallstadion (Reetum)]]"]
+ort_art: "Organisation"
 quelle: ["Gesundheits_und_Sozialwesen_der_Lundharde", "Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---

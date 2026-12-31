@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-46 Jahre
+46 Jahre · Steuermann des Reetumer Achters
 
 ## Stichworte
-- Steuermann: Enrico Reuter (46)
 
 ## Verbunden mit
-- [[Marcus Meier]] · [[Mario Naumann]] · [[Oliver Witt]] · [[René Roth]] · [[Robert Sander]] · [[Ronny Vogt]] · [[Sascha Voigt]] · [[Thorben Winkler]]
+- 
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Vereinsbuch_der_Lundharde#Ruderverein Reetum]]
