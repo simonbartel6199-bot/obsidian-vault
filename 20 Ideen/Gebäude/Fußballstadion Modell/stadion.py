@@ -786,6 +786,39 @@ def verbindungen(sx):
             for _ in range(4): MENSCHEN.append((sx * zuf.uniform(VX + 19, VX + 25), y, -VZ - zuf.uniform(1, 7), zuf.uniform(-3, 3)))
 
 
+def turmfuss(sx):
+    """Übergang zum Spielfeld hin: Ein Glasdach schließt die Ecke vor dem Turm und fällt mit den Unterrängen bis zur ersten Reihe ab; Balustraden und LED-Leisten laufen im Bogen in den Turm."""
+    g = "Turm " + ("rechts" if sx > 0 else "links"); T = lambda f: teil(g, f); k = math.sqrt(.5); b = TURM[0] / 2; n0 = TURM[1]; D = (n0 + b) * k; seite = "Ost" if sx > 0 else "West"; glatt = lambda v: v * v * (3 - 2 * v)
+    pos = lambda s, d, u, y: (sx * (VX + u), y, -VZ - d) if s == "Wasser" else (sx * (VX + d), y, -VZ - u)
+    def linie(s, d):                                   # Höhe über der Linie der Stufen
+        q = RAENGE[s][0]; v = d / q["tief"]; i = min(int(v), len(q["H"]) - 2); return q["H"][i] + (q["H"][i + 1] - q["H"][i]) * (v - i) + UEBERGANG[1]
+    def rand(f):                                       # Abstand der Turmfront von der Ecke der Tribünen, f = 0 an der Stirnseite
+        c, s = math.cos(f), math.sin(f); return min(2 * n0 * k / (c + s), D / max(c, s))
+    def O(v, f, dy=0.0):
+        r = D * v * (1 - v) + rand(f) * v * v; q = glatt(f / (math.pi / 2)); return pos("Ost", r * math.cos(f), r * math.sin(f), linie(seite, D * v) * (1 - q) + linie("Wasser", D * v) * q + dy)
+    nv, nf = 16, 24; F = [math.pi / 2 * i / nf for i in range(nf + 1)]; V = [i / nv for i in range(nv + 1)]
+    for v0, v1 in zip(V, V[1:]):
+        for f0, f1 in zip(F, F[1:]): viereck(T("glas"), O(v0, f0), O(v1, f0), O(v1, f1), O(v0, f1))
+        for i in (0, nf):
+            p, q = O(v0, F[i]), O(v1, F[i]); viereck(T("weiss"), (p[0], p[1] - .6, p[2]), (q[0], q[1] - .6, q[2]), (q[0], q[1] + .1, q[2]), (p[0], p[1] + .1, p[2])); stab(T("weiss"), (p[0], p[1] + .1, p[2]), (q[0], q[1] + .1, q[2]), .22); stab(T("led"), (p[0], p[1] + .24, p[2]), (q[0], q[1] + .24, q[2]), .09)
+        for i in range(4, nf, 4): v0 >= .12 and stab(T("weiss"), O(v0, F[i], -.06), O(v1, F[i], -.06), .13)
+    for v in V[2:-1:2]: [stab(T("weiss"), O(v, a, -.08), O(v, c, -.08), .14) for a, c in zip(F, F[1:])]
+    for a, c in zip(F, F[1:]): stab(T("weiss"), O(1, a), O(1, c), .3); stab(T("led"), O(1, a, .19), O(1, c, .19), .09)
+    p = O(0, 0); stab(T("weiss"), (p[0], 0, p[2]), p, .3)
+    # Bänder: von den Balustraden der Tribünen im Bogen auf die Geschossdecken in der Front des Turms
+    def band(s, d0, y0, y1):
+        n1 = n0 - .55; m = 18; E = lambda w: ((n1 + w) * k, (n1 - w) * k); a, e, c2 = (d0 - .12, -.3), E(.6), E(5.2); c1 = (d0 - .12, max(.8, 2 * n1 * k - d0) * .8); P_ = []
+        for i in range(m + 1): q = i / m; d, u = (sum(w * z[j] for w, z in zip(((1 - q) ** 3, 3 * q * (1 - q) ** 2, 3 * q * q * (1 - q), q ** 3), (a, c1, c2, e))) for j in (0, 1)); P_.append((d, u, y0 + (y1 - .17 - y0) * glatt(q)))
+        for p, q in zip(P_, P_[1:]):
+            A, B = pos(s, *p), pos(s, *q); stab(T("weiss"), A, B, .42); l = math.hypot(q[0] - p[0], q[1] - p[1]); nd, nu = -(q[1] - p[1]) / l * .2, (q[0] - p[0]) / l * .2; stab(T("led"), pos(s, p[0] + nd, p[1] + nu, p[2]), pos(s, q[0] + nd, q[1] + nu, q[2]), .12)
+        return [pos(s, *p) for p in P_]
+    y1, y2, y3 = UMLAUF[1], UMLAUF[2], TURM_BODEN[2]; dg = LOGEN[2] + LOGEN[1] * LOGEN[3]
+    paare = [(band("Wasser", dg - .9, LOGEN_DECKE - .13, y3), band("Wasser", LOGEN[2] - .2, HL[0] - .07, y2)), (None, band("Wasser", LOGEN[2] - .2, HL[0] - .45, y1))]
+    if seite == "Ost": paare.append((band("Ost", OBEN[2] - .2, HO[0] + .13, y2), band("Ost", OBEN[2] - .2, HO[0] - .84, y1)))
+    for o, u in paare:
+        if o: [viereck(T("glas"), a, c, d, e) for a, c, d, e in zip(u, u[1:], o[1:], o)]
+
+
 def logen():
     """Zwischenrang der Wassertribüne: Balkon mit Sesseln, dahinter die VIP-Logen, dahinter das Foyer."""
     g = "Logen"; T = lambda f: teil(g, f); s = "Wasser"; n, reihen, d0, tr, br, tief = LOGEN; A, B = TRIB[s]; l = (B - A) / n; dg = d0 + reihen * tr; y = LOGE_Y; o = LOGEN_DECKE; ziel = SITZE.setdefault((s, "vip"), []); zuf = random.Random(6)
@@ -1303,6 +1336,7 @@ def svg_grundriss():
             (a, c), (e, g) = P(s, u - w / 2, 0), P(s, u + w / 2, e1); R(a, e, c, g, "#f4ead2")
             for m in letzter["loch"]: d0 = letzter["d"] + (m + 1) * letzter["tief"]; (a, c), (e, g) = P(s, u + w / 2, d0), P(s, u + w / 2 + mund(s), d0 + MUNDLOCH[1] * letzter["tief"]); R(a, e, c, g, "#2c2c2e")
     a = VZ + OBEN[2]; [R(q * .6, q * 14.4, a + PRESSE[0] * REIHE, a + UNTEN[0] * REIHE, "#1c5f86") for q in (-1, 1)]; R(-TUNNEL[0], TUNNEL[0], VZ - 2.6, VZ + 6.4, "#a3271d", "#fff"); R(VX, VX + HINTEN, GAST_AB - .3, GAST_AB + .3, "#fff")
+    for sx in (-1, 1): o.append(f'<polygon points="{" ".join(f"{x:.2f},{z:.2f}" for x, z in ((sx * VX, -VZ), (sx * (VX + 13.4), -VZ), ecke(8, 11, sx), ecke(-8, 11, sx), (sx * VX, -VZ - 13.4)))}" fill="#a9d8e6" stroke="#17475a" stroke-width=".3"/>')      # Glasdach vor dem Turm
     for q in (-1, 1): R(q * BANK[0], q * bank_ende(), VZ, VZ + 2.4, "#fff", "#222")
     for sx in (-1, 1):
         o.append(f'<polygon points="{" ".join("%.2f,%.2f" % ecke(w, n, sx) for w, n in turm_form())}" fill="#5fa3b8" stroke="#17475a" stroke-width=".5"/>'); (a, b), (c, d) = ecke(-TURM_BILD[2] / 2, TURM[1] - .5, sx), ecke(TURM_BILD[2] / 2, TURM[1] - .5, sx); o.append(f'<line x1="{a:.2f}" y1="{b:.2f}" x2="{c:.2f}" y2="{d:.2f}" stroke="#111" stroke-width="1.4"/>'); T(*ecke(0, 24, sx), "Turm", 3.4, "#fff")
@@ -1329,7 +1363,7 @@ def svg_kurve():
 
 if __name__ == "__main__":
     for s in TRIB: tribuene(s)
-    eckrang(); logen(); gaestezaun(); pressetribuene(); tunnel(); spielfeld(); verbindungen(1); verbindungen(-1); turm(1); turm(-1); bauteile(); stadt(); wasserfront()
+    eckrang(); logen(); gaestezaun(); pressetribuene(); tunnel(); spielfeld(); verbindungen(1); verbindungen(-1); turm(1); turm(-1); turmfuss(1); turmfuss(-1); bauteile(); stadt(); wasserfront()
     if "--pruefen" in sys.argv: pruefen(); sys.exit()
     g = glb(); (HIER / "Fussballstadion.glb").write_bytes(g); (HIER / "Fussballstadion Schnitt.svg").write_text(svg_schnitt(), encoding="utf-8"); (HIER / "Fussballstadion Grundriss.svg").write_text(svg_grundriss(), encoding="utf-8"); (HIER / "Fussballstadion Westkurve.svg").write_text(svg_kurve(), encoding="utf-8")
     v = HIER / "ansicht_vorlage.html"
