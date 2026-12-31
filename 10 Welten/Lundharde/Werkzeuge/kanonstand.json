@@ -5416,10 +5416,7 @@
 "LU-P-00049": {
 "art": "person",
 "f": {
-"alter": [
-"56",
-"58"
-],
+"alter": "56",
 "ort": [
 "Sandhörn"
 ],
@@ -5683,7 +5680,7 @@
 "Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "Apothekenfiliale"
+"rolle": "Apothekenfiliale in Bakendorp; Apothekenfiliale"
 },
 "name": "Verena Dallmann"
 },
@@ -6082,7 +6079,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Stellvertreterin"
+"rolle": "Stellvertreterin; Mitarbeiterin der Osterlunder Apotheke"
 },
 "name": "Janina Schnoor"
 },
@@ -6118,7 +6115,7 @@
 "Osterlund"
 ],
 "ort_art": "Organisation",
-"rolle": "Mitarbeiterin der Apotheke; Apotheke in Osterlund; Apotheke"
+"rolle": "Mitarbeiterin der Apotheke; Mitarbeiterin der Osterlunder Apotheke; Apotheke in Osterlund; Apotheke"
 },
 "name": "Bettina Renken"
 },
@@ -6329,7 +6326,11 @@
 "art": "person",
 "f": {
 "alter": "52",
-"rolle": "Leitende Notärztin"
+"ort": [
+"Reetum"
+],
+"ort_art": "Organisation",
+"rolle": "Anästhesistin; Leitende Notärztin; Anästhesistin — ist Leitende Notärztin und seit achtzehn Jahren im Not"
 },
 "name": "Dr. Christiane Ziemer"
 },
@@ -6337,7 +6338,11 @@
 "art": "person",
 "f": {
 "alter": "47",
-"rolle": "Leitender Notarzt"
+"ort": [
+"Reetum"
+],
+"ort_art": "Organisation",
+"rolle": "Internist; Leitender Notarzt; Internist — ist Leitender Notarzt und fährt das NEF im Wechsel"
 },
 "name": "Dr. Bernhard Oltmann"
 },
@@ -6361,7 +6366,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Reetum; Zugführerin"
+"rolle": "Apothekerin in der Filiale in Nordhörn; Reetum; Zugführerin"
 },
 "name": "Meike Dohrn"
 },
@@ -6724,7 +6729,7 @@
 "Marktviertel (Reetum)"
 ],
 "ort_art": "Viertel",
-"rolle": "Physiotherapeutin"
+"rolle": "Physiotherapeutin; Physiotherapeutin in Nesborg"
 },
 "name": "Merve Osman"
 },
@@ -6823,7 +6828,7 @@
 "Sandviertel"
 ],
 "ort_art": "Viertel",
-"rolle": "Hebammenpraxis"
+"rolle": "Hebammenpraxis; Hebamme in Nesborg"
 },
 "name": "Bettina Loose"
 },
@@ -7329,7 +7334,7 @@
 "Marktviertel (Reetum)"
 ],
 "ort_art": "Viertel",
-"rolle": "Hausärztin am Markt; Hausärztin am Markt — Praxis im Erdgeschoss"
+"rolle": "Hausärztin am Markt; Hausärztin am Markt in Reetum; Hausärztin am Markt — Praxis im Erdgeschoss"
 },
 "name": "Dr. Insa Brand"
 },
@@ -7909,7 +7914,7 @@
 "Wohnung Lindqvist (Frederikskoog)"
 ],
 "ort_art": "Wohnung",
-"rolle": "Krankenschwester im Klinikum",
+"rolle": "Krankenschwester im Klinikum; Krankenschwester",
 "wohnort": [
 "Wohnung Lindqvist (Frederikskoog)"
 ]
@@ -8056,7 +8061,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Pflegekraft im Klinikum"
+"rolle": "Pflegekraft im Klinikum; Pflegekraft in der Aufnahme"
 },
 "name": "Sabine Groth"
 },
@@ -8274,30 +8279,6 @@
 },
 "name": "Brigitte Asmussen"
 },
-"LU-P-00292": {
-"art": "person",
-"f": {
-"alter": "52",
-"ort": [
-"Frederikskoog"
-],
-"ort_art": "Organisation",
-"rolle": "Astrid Cornelsen (52) und Dr"
-},
-"name": "Astrid Cornelsen"
-},
-"LU-P-00293": {
-"art": "person",
-"f": {
-"alter": "58",
-"ort": [
-"Frederikskoog"
-],
-"ort_art": "Organisation",
-"rolle": "unabhängig voneinander"
-},
-"name": "Jörg Petersen"
-},
 "LU-P-00294": {
 "art": "person",
 "f": {
@@ -8459,7 +8440,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Hausärztin; Hausärztin — führt die einzige Praxis im Ort"
+"rolle": "Hausärztin; Hausärztin in Langby; Hausärztin — führt die einzige Praxis im Ort"
 },
 "name": "Dr. Doris Wilkens"
 },
@@ -8618,7 +8599,7 @@
 "Sandhörn"
 ],
 "ort_art": "Organisation",
-"rolle": "Hausärztin; Hausärztin — hat die Praxis an der Dorfstraße 47 und wohnt darüber"
+"rolle": "Hausärztin; Hausärztin in Sandhörn; Hausärztin — hat die Praxis an der Dorfstraße 47 und wohnt darüber"
 },
 "name": "Dr. Leetje Wittbek"
 },
@@ -9387,7 +9368,7 @@
 "partner": [
 "Jörn Ketelsen-Sievertsen"
 ],
-"rolle": "Gruppenführerin"
+"rolle": "Zahnärztin am Markt in Nesborg; Gruppenführerin"
 },
 "name": "Trine Poulsen"
 },
@@ -11151,7 +11132,7 @@
 "partner": [
 "Anton Vester"
 ],
-"rolle": "Zugführerin"
+"rolle": "Hebamme am Klinikum; Zugführerin"
 },
 "name": "Birte Ohlsen"
 },
@@ -11714,6 +11695,10 @@
 "art": "person",
 "f": {
 "alter": "56",
+"ort": [
+"St. Jürgen (Reetum)"
+],
+"ort_art": "Organisation",
 "rolle": "Leiterin des Hauses St"
 },
 "name": "Ingrid Bahnsen"
@@ -11722,17 +11707,9 @@
 "art": "person",
 "f": {
 "alter": "54",
-"rolle": "in dritter Generation"
+"rolle": "Inhaber; in dritter Generation"
 },
 "name": "Heinrich Friedhof"
-},
-"LU-P-00578": {
-"art": "person",
-"f": {
-"alter": "43",
-"rolle": "Anna Conda (43)"
-},
-"name": "Anna Conda"
 },
 "LU-P-00579": {
 "art": "person",
@@ -12516,7 +12493,7 @@
 "Reetum"
 ],
 "ort_art": "Organisation",
-"rolle": "Seelsorge; Seelsorge — die letzte Ordensschwester im Haus"
+"rolle": "Seelsorge"
 },
 "name": "Agnes Tholen"
 },
@@ -12528,7 +12505,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Ärztliche Leitung des MVZ; Ärztliche Leitung; Ärztliche Leitung des MVZ — Allgemeinmedizinerin"
+"rolle": "Ärztliche Leitung des MVZ; Ärztliche Leitung des MVZ — Allgemeinmedizinerin"
 },
 "name": "Dr. Katrin Feddersen"
 },
@@ -12540,7 +12517,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Orthopäde im MVZ; Orthopädie"
+"rolle": "Orthopäde im MVZ"
 },
 "name": "Dr. Boris Lachmann"
 },
@@ -12552,7 +12529,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Praxismanagement des MVZ; Praxismanagement"
+"rolle": "Praxismanagement des MVZ"
 },
 "name": "Petra Öhlmann"
 },
@@ -12564,7 +12541,7 @@
 "Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "Ärztin; Ärztin — hat die einzige Praxis der Insel"
+"rolle": "Ärztin in Bakendorp; Ärztin; Ärztin in Bakendorp — kennt jede Krankengeschichte im Dorf und fährt d"
 },
 "name": "Dr. Christiane Momsen"
 },
@@ -12592,7 +12569,7 @@
 "art": "person",
 "f": {
 "alter": "52",
-"rolle": "Sozialarbeiterin"
+"rolle": "Leiterin der Beratungsstelle in Reetum"
 },
 "name": "Cornelia Voss"
 },
@@ -12714,14 +12691,6 @@
 "rolle": "Die Leute"
 },
 "name": "Leute. Thies Brodersen"
-},
-"LU-P-00663": {
-"art": "person",
-"f": {
-"alter": "29",
-"rolle": "Tochter Mareike (29) ist Tierärztin in Nesborg und kommt an den Wochenenden"
-},
-"name": "Tochter Mareike"
 },
 "LU-P-00664": {
 "art": "person",
@@ -16835,7 +16804,7 @@
 "Nesborg"
 ],
 "ort_art": "Organisation",
-"rolle": "Hospizgruppe Nesborg"
+"rolle": "Koordinatorin der Hospizgruppe"
 },
 "name": "Christa Wehner"
 },
@@ -17074,6 +17043,46 @@
 "rolle": "Steinmetz an der Dombauhütte"
 },
 "name": "Andris Kalnins"
+},
+"LU-P-01040": {
+"art": "person",
+"f": {
+"alter": "52",
+"ort": [
+"Frederikskoog"
+],
+"ort_art": "Organisation",
+"rolle": "Hausärztin in Frederikskoog"
+},
+"name": "Dr. Astrid Cornelsen"
+},
+"LU-P-01041": {
+"art": "person",
+"f": {
+"alter": "58",
+"ort": [
+"Frederikskoog"
+],
+"ort_art": "Organisation",
+"rolle": "Hausarzt in Frederikskoog"
+},
+"name": "Dr. Jörg Petersen"
+},
+"LU-P-01042": {
+"art": "person",
+"f": {
+"alter": "43",
+"rolle": "Tierärztin; Tierärztin — fährt für die zwanzig Höfe selbst hinaus"
+},
+"name": "Dr. Anna Conda"
+},
+"LU-P-01043": {
+"art": "person",
+"f": {
+"alter": "29",
+"rolle": "angestellte Tierärztin in der Praxis Conda; Tochter"
+},
+"name": "Mareike Brodersen"
 },
 "LU-S-00001": {
 "art": "straße",
