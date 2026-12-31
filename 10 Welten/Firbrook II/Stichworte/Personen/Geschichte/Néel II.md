@@ -28,7 +28,7 @@ Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält 
 - Drei Parteien stehen sich gegenüber: das Haus des Néel im Vorland, die Ritter mit Lehen im Kessel, die von keltischen Familien abstammen, und die Burgmannen, die in der Stadt unter der Burg sitzen und dem Fürsten dienen.
 - Das Haus des Néel und die Burgmannen stammen von den Normannen ab, die es vor hundert Jahren erobert haben.
 - Hamon, der Sohn des Néel, besitzt den größten Stier im Tal, ein schwarzes Tier, das man bis zum Kessel brüllen hört.
-- … weitere 24 Stellen in den Fundstellen
+- … weitere 25 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Herluin II|Herluin]] · [[Waleran II|Waleran]] · [[Turold II|Turold]] · [[Segovesos II|Segovesos]] · [[Josce II|Josce]] · [[Isabeau Fitz-Néel II|Isabeau Fitz-Néel]] · [[Hugues Fitz-Néel II|Hugues Fitz-Néel]] · [[Hamon II|Hamon]] · [[Fouque II|Fouque]] · [[Eporedorix II|Eporedorix]] · [[Aelis II|Aelis]] · [[Vorland II|Vorland]] · [[Amaury Fitz-Néel II|Amaury Fitz-Néel]] · [[Neelville II|Neelville]] · [[Bérénice Fitz-Néel II|Bérénice Fitz-Néel]] · [[Klosterbrunn II|Klosterbrunn]]
@@ -50,6 +50,7 @@ Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält 
 - [[Geschichtsbuch II#Der Verrat am Salzpass (1388)|Geschichtsbuch › Der Verrat am Salzpass (1388)]]
 - [[Geschichtsbuch II#Die Bergrennen (ab 1905)|Geschichtsbuch › Die Bergrennen (ab 1905)]]
 - [[Hausbuch_Turoldgasse_9 II#1 · Grundstück|Hausbuch_Turoldgasse_9 › 1 · Grundstück]]
+- [[Hausbuch_Turoldgasse_9 II#5 · Terrasse und Garten|Hausbuch_Turoldgasse_9 › 5 · Terrasse und Garten]]
 - [[Oeffentliches_Netz II#3.2 · Neelville|Oeffentliches_Netz › 3.2 · Neelville]]
 - [[Ortsband_Neelville II#1 · Überblick|Ortsband_Neelville › 1 · Überblick]]
 - [[Ortsband_Neelville II#Um 1150 — Das Lehen des Néel|Ortsband_Neelville › Um 1150 — Das Lehen des Néel]]

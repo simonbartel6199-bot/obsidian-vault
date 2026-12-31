@@ -63,6 +63,8 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
   - [[Gesellschaftsstruktur II#3 · Wovon man lebt|Gesellschaftsstruktur › 3 · Wovon man lebt]]
 - [[Hausbuch_Mohnweg_18 II|Hausbuch_Mohnweg_18]]
   - [[Hausbuch_Mohnweg_18 II#Obergeschoss|Hausbuch_Mohnweg_18 › Obergeschoss]]
+- [[Hausbuch_Turoldgasse_9 II|Hausbuch_Turoldgasse_9]]
+  - [[Hausbuch_Turoldgasse_9 II#5 · Terrasse und Garten|Hausbuch_Turoldgasse_9 › 5 · Terrasse und Garten]]
 - [[Oeffentliches_Netz II|Oeffentliches_Netz]]
   - [[Oeffentliches_Netz II#2.1 · Die Akteure|Oeffentliches_Netz › 2.1 · Die Akteure]]
   - [[Oeffentliches_Netz II#2.4 · Die wirtschaftlichen Achsen|Oeffentliches_Netz › 2.4 · Die wirtschaftlichen Achsen]]

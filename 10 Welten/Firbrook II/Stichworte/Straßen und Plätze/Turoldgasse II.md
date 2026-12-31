@@ -32,6 +32,7 @@ Gasse nach Nordosten
 - [[Hausbuch_Turoldgasse_9 II|Hausbuch_Turoldgasse_9]]
   - [[Hausbuch_Turoldgasse_9 II#Steckbrief|Hausbuch_Turoldgasse_9 › Steckbrief]]
   - [[Hausbuch_Turoldgasse_9 II#1 · Grundstück|Hausbuch_Turoldgasse_9 › 1 · Grundstück]]
+  - [[Hausbuch_Turoldgasse_9 II#5 · Terrasse und Garten|Hausbuch_Turoldgasse_9 › 5 · Terrasse und Garten]]
 - [[Oertliches_Netz_Neelville II|Oertliches_Netz_Neelville]]
   - [[Oertliches_Netz_Neelville II#2.2 · Gassen|Oertliches_Netz_Neelville › 2.2 · Gassen]]
 - [[Projektblatt_Storytelling_Firbrook II|Projektblatt_Storytelling_Firbrook]]

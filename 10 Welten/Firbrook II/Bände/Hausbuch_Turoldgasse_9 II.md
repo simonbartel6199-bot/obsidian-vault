@@ -9,9 +9,9 @@ dokumentart: kanon
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-**Pläne:** `Plaene/Turoldgasse_9/Turoldgasse_9_Lageplan.svg` (Lageplan) und `Turoldgasse_9_Grundrisse.svg` (Grundrisse, möbliert in `Turoldgasse_9_Grundrisse_moebliert.svg`), erzeugt von `Turoldgasse_9_Lageplan.py` und `Turoldgasse_9_Grundrisse.py`.
+**Pläne:** `Plaene/Turoldgasse_9/Turoldgasse_9_Lageplan.svg` (Lageplan), `Turoldgasse_9_Garten.svg` (Garten, möbliert) und `Turoldgasse_9_Grundrisse.svg` (Grundrisse, möbliert in `Turoldgasse_9_Grundrisse_moebliert.svg`), erzeugt von `Turoldgasse_9_Lageplan.py` und `Turoldgasse_9_Grundrisse.py`.
 
-**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Terrasse und Garten *(offen)*.
+**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Terrasse und Garten.
 
 ---
 
@@ -130,7 +130,7 @@ Der **Dachboden** ist ein einziger großer Raum, in der Mitte 3,4 m hoch und an 
 
 ---
 
-## 4 · Räume im Detail *(Entwurf)*
+## 4 · Räume im Detail
 
 **Für alle Räume:** Unten liegen im Flur, in der Küche und im Vorrat alte Platten aus Kalkstein, in der Stube und in allen Zimmern oben breite Dielen aus Lärche, die unter den Füßen warm sind. Die Decken tragen Balken. Den Winter über heizt der Kachelofen das Erdgeschoss und mit seiner Wassertasche die Heizkörper oben. Ist Fiora unterwegs, übernimmt eine Wärmepumpe im Garten. Fast jedes Möbelstück ist alt und von ihr selbst hergerichtet. Gäste erfahren zu jedem den Preis.
 
@@ -195,3 +195,33 @@ Rechts liegt die **Kartzeit**. Im Regal stehen die Pokale, blank geputzt von Gia
 **Stadel, 22,8 m².** Das zweiflügelige Tor nach Südwesten, ein Fenster nach Nordosten. In der Mitte steht der **Shelby** unter seiner Plane, und auf der Plane liegen Bonnie und Clyde. Links an der Wand ist die **Werkbank**, darunter der rote **Werkzeugkasten** mit fünf Fächern, alten Aufklebern und ohne Zehnerschlüssel. Darüber hängt eine Schiefertafel, auf der Fiora die Zeitstrafen der Katzen führt. Verbüßt wurde bisher keine.
 
 Rechts wartet das **Möbelstück**, das gerade an der Reihe ist, zurzeit ein Küchenschrank mit elf Schichten Lack. Bei der siebten kam ein Blau zum Vorschein, und seitdem überlegt sie. Auf dem Boden sind mit Kreide die Standplätze der Räder markiert, auf den Zentimeter. **Advent:** Über der Werkbank hängt eine Lichterkette in Rot und Gold, und der Shelby hat eine große rote Schleife auf der Haube. Sie liegt über der Plane, damit er sich keine Kratzer holt.
+
+---
+
+## 5 · Terrasse und Garten *(Entwurf)*
+
+**Auf einen Blick.** Vorn blüht es, wie es sich für die Turoldgasse gehört. Hinten gibt es eine Terrasse für den Abend, eine Wiese mit vier Obstbäumen und eine Rennstrecke. Die **Wärmepumpe** steht neben der Terrasse an der Hauswand, unter dem Dachüberstand und mit einer Verkleidung aus Lärche. Bonnie prüft im Winter regelmäßig, ob sie warm ist.
+
+**Die Terrasse.** Auf dem Kalkstein stehen zwei **Liegen** aus Holz, mit dicken Decken und dem Fußende zur Ruine, dazwischen ein kleiner Tisch. Links davon wartet die **Feuerschale**, weit genug weg vom Dach und vom Apfelbaum. Fiora hat sie aus einer alten Radfelge geschweißt. Die zweite Liege ist für Besuch gedacht. Wer darauf Platz nehmen will, muss vorher mit Clyde sprechen. Wenn der Himmel hinter den Mauern von *Caisteal Nèill* rot wird, wird hier nicht geredet, und das hält Fiora fast vier Minuten durch.
+
+**Die Rennstrecke.** Die Obstwiese darf hoch wachsen, bis auf einen gemähten Pfad von einem halben Meter Breite. Wer von oben schaut, erkennt ihn: Es ist der [[Organisationsband_Rennstrecke II|Glenhaven Ring]] mit allen Kurven, im Maßstab eins zu hundertzwanzig. Eine Runde misst gut 48 m. Fiora hat ihn mit Schnur und Pflöcken abgesteckt und mäht ihn mit einem Handmäher, immer in Fahrtrichtung. Kurve 13 wendet kurz vor dem Stadel, der Busstop liegt am Weg zur Terrasse, und wo eine echte Tribüne stünde, steht der Zwetschgenbaum.
+
+Vor einem Rennen geht sie die Runde barfuß, langsam und mit den Händen am Lenkrad, das nur sie sieht. Danach darf jeder. Es gibt einen Rundenrekord zu Fuß, und den hält zu Fioras Ärger ihre Schwester Harper. Sie habe abgekürzt, sagt Fiora. Harper verweist darauf, dass an Kurve 9 kein Streckenposten stand. Die Reisegruppen an der Ruine halten das Ganze für einen keltischen Irrgarten, und noch hat sie niemand berichtigt.
+
+**Die Hängematte.** Mitten im Innenfeld hängt zwischen **Apfel** und **Zwetschge** eine Hängematte, gut sechs Meter von Stamm zu Stamm, mit langen Seilen. Sie ist rot. Fiora legt sich hinein, um Daten zu lesen, und schläft meistens vor der zweiten Seite ein. Im September fallen die Zwetschgen, ohne Vorwarnung und mit guter Trefferquote.
+
+**Der Zuber.** Zwischen Stadel und **Birne** steht ein runder **Holzzuber**, 1,60 m breit. Der Wagner hat darin sein Holz gewässert, damit es sich biegen ließ. Fiora hat ihn abgedichtet und badet darin, im Sommer kalt und an Herbstabenden mit heißem Wasser aus einem kleinen Holzofen daneben. An einem Haken am Stadel hängt der Bademantel. Von der Mauer der Ruine aus sieht man auch das. Fiora winkt dann hinauf, und die Reisegruppe interessiert sich plötzlich sehr für die Geschichte des Hauses Néel.
+
+**Der Thron.** Links vom Weg zum Stadel stehen zwei Stapel aus alten **Slicks**, jeder mit einem roten Samtkissen obendrauf. Es ist der Thron von **Bonnie und Clyde**, in der Sonne, mit Aussicht über ihr gesamtes Reich. Fiora hat dafür einen halben Tag gebraucht. Die beiden haben ihn einmal beschnuppert. Seitdem liegen sie in der **Zufahrt**, genau in der Mitte der Kiesspur. Der Shelby muss davor stehen bleiben, der Motor blubbert, und niemand steht auf. Hupen hat keinen Zweck. Fiora steigt jedes Mal aus, trägt erst Bonnie und dann Clyde auf den Thron und geht zurück zum Wagen. Bis sie sitzt, liegen beide wieder im Kies.
+
+**Vorgarten und Balkon.** Vorn ist es ein **Bauerngarten**, wie er zu dem Haus gehört. Rote **Rosen** säumen den Weg zur Haustür, in den beiden Beeten am Zaun wachsen Pfingstrosen, Rittersporn, Margeriten und Lavendel, und rechts neben der Bank reichen die **Stockrosen** im Juli bis an den Balkon. In dessen Kästen blühen die roten Geranien. Die Rosen hat noch Marthes Mutter gepflanzt. Marthe erklärte bei der Übergabe eine Stunde lang, wie man sie schneidet, und Fiora machte sich Notizen wie bei einer Streckenbegehung.
+
+**Wer sich kümmert.** Fiora um die Rennstrecke, die Obstbäume und alles, was man ölen oder schrauben kann. **Marthe** gießt Geranien und Rosen, wenn Fiora unterwegs ist, und oft auch, wenn nicht. Das hohe Gras mäht zweimal im Jahr jemand vom Hof von [[Buch_der_Menschen_Doerfer II#Neelville|Marit Eks]] mit der Sense und nimmt es als Heu mit. Die Rennleitung liegt bei den Katzen.
+
+**Über das Jahr.** Im März werden die Rosen geschnitten und die Strecke abgesteckt. Im April blühen die Obstbäume, und die Bienen von Annaig Le Floch kommen zu Besuch. Im Juni steht das Gras hoch, und man sieht von einer Katze auf der Gegengeraden nur noch den Schwanz. Im August gibt es Mirabellen, im September Zwetschgen, danach Birnen und Äpfel. Marthe kocht daraus Mus und Fiora etwas Scharfes, das sie Chutney nennt. Im Oktober brennt jeden Abend die Feuerschale. Im Winter schaufelt Fiora die Strecke frei, nur eine Schneeschippe breit, und sagt, man müsse auch Schneerennen üben.
+
+**Advent.** Vorn ist es elegant. Über das ganze Geländer des **Balkons** läuft Tannengrün mit **roten Schleifen** und warmem, goldenem Licht, der kleine Balkon darüber bekommt dasselbe in klein. An der Haustür hängt ein altes **Wagenrad** mit zwölf Speichen, umwunden mit Tanne, roten Beeren und goldenem Band. Laternen stehen am Weg zwischen den Rosen, und über die Hausecke fällt so viel Licht, dass auch der Vierspänner etwas davon hat. Marthe kommt jeden Abend vorbei und sagt, es sei ein bisschen viel. Dann bleibt sie zehn Minuten stehen.
+
+Hinten am Stadel hängt die **Startampel**, vier große Lichter aus roten Lichterketten, über dem Tor in einer Reihe. An jedem Adventssonntag geht eines an. Am vierten stehen alle auf Rot, und an Heiligabend, wenn die Kirche am Anger läutet, springt die Ampel auf **Grün**. Fiora steht dann in Laufschuhen auf der Startlinie im Schnee, neben ihr jeder, der gerade zu Besuch ist, und gefahren wird eine Runde zu Fuß um das größte Stück Käsekuchen. Bonnie und Clyde sind auch dabei. Sie liegen in Kurve 1.
+
+**Gartenzeichnung:** `Plaene/Turoldgasse_9/Turoldgasse_9_Garten.svg`, erzeugt von `Turoldgasse_9_Lageplan.py`.
