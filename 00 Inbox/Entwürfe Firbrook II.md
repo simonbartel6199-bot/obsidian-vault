@@ -5,7 +5,32 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**16 Entwürfe, 28 offene Punkte in 11 Dateien.**
+**19 Entwürfe, 33 offene Punkte in 10 Dateien.**
+
+## Bände/Kurzprofile_Umfeld_Levi_Keogh.md (20)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Übersicht | 16 | Entwurf | *(Entwurf)* |
+| Charlène Keogh | 32 | Entwurf | *(Entwurf)* |
+| VII · Eigenheiten | 80 | offen | *(offen)* |
+| Wallace Keogh | 86 | Entwurf | *(Entwurf)* |
+| III · Wesen | 104 | offen | Wallace ist zuversichtlich, und zwar unabhängig vom Ergebnis. Wenn er nicht schraubt, kann er eine Stunde neben jemandem auf der Veranda sitzen, bis der von sel |
+| IV · Beruf und Alltag | 108 | offen | Im Schuppen baut er Apparate, die einem das Frühstück abnehmen sollen und danach meistens die Küche. Einer hält sonntags Levis Teller warm. Sein früherer Beruf: |
+| Myfanwy Keogh | 126 | Entwurf | *(Entwurf)* |
+| III · Wesen | 144 | offen | Sie hat für jede Lage ein Sprichwort. Die Hälfte davon brachte ihre Familie aus Übersee mit, und beim Übersetzen ist einiges verrutscht. Weitere Seiten: *(offen |
+| IV · Beruf und Alltag | 148 | offen | Ihr früherer Beruf: *(offen)*. |
+| VII · Eigenheiten | 160 | offen | *(offen)* |
+| Gromit Keogh | 166 | Entwurf | *(Entwurf)* |
+| Sarah Keogh | 198 | Entwurf | *(Entwurf)* |
+| III · Wesen | 216 | offen | *(offen)* |
+| Forrest Gump | 230 | Entwurf | *(Entwurf)* |
+| III · Wesen | 247 | offen | Forrest erzählt sein Leben, jeden Abend ein anderes. Er war in jedem Krieg, auch in denen, die vor seiner Geburt zu Ende waren. Passen zwei Geschichten nicht zu |
+| IV · Beruf und Alltag | 251 | offen | Er hält Küche, Holzstapel und Feldbett in militärischer Ordnung und schreitet jeden Morgen den Zaun ab. Sonntags kocht er Bohnen oder Linsen nach den Rezepten s |
+| V · Herkunft und Familie | 255 | offen | *(offen)* |
+| Steffan Marechal | 270 | Entwurf | *(Entwurf)* |
+| III · Wesen | 288 | offen | *(offen)* |
+| VII · Eigenheiten | 304 | offen | *(offen)* |
 
 ## Bände/Kurzprofile_Umfeld_Élianne_Beauchamp.md (10)
 
@@ -36,28 +61,13 @@ dokumentart: arbeit
 | III · Wesen | 143 | offen | *(offen)* |
 | V · Herkunft und Familie | 151 | offen | *(offen)* |
 
-## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (8)
+## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Übersicht | 16 | Entwurf | *(Entwurf)* |
 | Graham Hudson | 28 | Entwurf | *(Entwurf)* |
-| III · Wesen | 47 | offen | Er redet ruhig und wird nie laut. Zustimmung, Stolz und Rührung drückt er mit demselben Nicken aus, und seine Kinder können es unterscheiden. Weitere Seiten: *( |
-| IV · Beruf und Alltag | 51 | offen | Ging früher nachts der Alarm, hörten die Kinder die Haustür und dann den Motor im Hafen, und am Morgen saß er am Frühstückstisch und fragte nach den Hausaufgabe |
-| Joshua Hudson | 69 | Entwurf | *(Entwurf)* |
-| III · Wesen | 87 | offen | Joshua übernimmt in der Familie das Reden, für alle drei. Vater und Schwester nicken. Weitere Seiten: *(offen)*. |
-| IV · Beruf und Alltag | 91 | offen | Er ist Musiklehrer. Freizeit: *(offen)*. |
-| Blair Lindsay | 109 | Entwurf | *(Entwurf)* |
-
-## Bände/Kurzprofile_Umfeld_Levi_Keogh.md (5)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Übersicht | 16 | Entwurf | *(Entwurf)* |
-| Übersicht | 20 | offen | / Charlène Keogh / 31 / Levis ältere Schwester / *(offen)* / |
-| Charlène Keogh | 26 | Entwurf | *(Entwurf)* |
-| I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
-| VII · Eigenheiten | 70 | offen | *(offen)* |
+| Joshua Hudson | 73 | Entwurf | *(Entwurf)* |
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 
@@ -66,13 +76,6 @@ dokumentart: arbeit
 | 6 · Spitznamen und Anreden | 137 | offen | / Simon Bartel / „die Zwillinge“, zusammen mit Levi / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 138 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 140 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
-
-## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Übersicht | 16 | Entwurf | *(Entwurf)* |
-| Theodore Blackie | 323 | Entwurf | *(Entwurf)* |
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (2)
 

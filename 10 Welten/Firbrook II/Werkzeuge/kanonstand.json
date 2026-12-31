@@ -25549,10 +25549,13 @@
 "f": {
 "alter": "84",
 "ort": [
-"Fischerwiek"
+"Netzgasse 31"
 ],
-"ort_art": "Viertel",
-"rolle": "Bewohner an der Netzgasse; Altwiek"
+"ort_art": "Wohnung",
+"rolle": "Bewohner an der Netzgasse; Altwiek",
+"wohnort": [
+"Netzgasse 31"
+]
 },
 "name": "Forrest Gump"
 },
@@ -25582,9 +25585,9 @@
 "Levi Keogh"
 ],
 "ort": [
-"Am Betriebshof 5"
+"Candlewick"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Schichtführerin in der Leitstelle"
 },
 "name": "Charlène Keogh"
