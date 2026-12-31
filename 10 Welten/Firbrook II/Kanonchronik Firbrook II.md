@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `9c609dad` Umgang der sechs bestätigt, Jean-Claude Riordan (Entwurf), Haworthstraße 3 im Stadtplan
+
+**Personen** (1)
+
+- **neu:** Jean-Claude Riordan (person) – Alter 66; Ämter Brot von gestern; Eannaplatz und Feldkirche; Ort Kirchacker
+
 ## 2026-12-31 · `fa467005` Umgang der sechs, Brot von gestern, Beifang und Haworthstraße 3 (Entwurf)
 
 **Orte und Bauwerke** (1)
