@@ -19,10 +19,16 @@ tags: [lundharde, stichwort, person, entwurf]
 55 Jahre · Vorsitzende des Deichverbands
 
 ## Stichworte
-- Vorsitz: Roswitha Schlichting (55). Erbte ein Stück Marschland in der Nesborger Marsch von ihren Eltern, die es selbst noch bewirtschaftet hatten — nach deren Tod hat sie es nicht weitergeführt, sondern an Nico und Carolin Uken verpachtet, die auf dem benachbarten Hof 14 (Nordauwisch) ihre Wasserbüffel darauf weiden lassen
+- lebt in Nesborg und arbeitet in einem ganz anderen Beruf
+- Von ihren Eltern erbte sie ein Stück Land in der Nesborger Marsch und damit das Stimmrecht
+- Sie hat es an Nico und Carolin Uken vom Hof Nordauwisch verpachtet, die dort ihre Wasserbüffel weiden lassen
+- Einen Trecker ist sie nie gefahren
+- Seit über zwanzig Jahren ist sie im Verband, seit acht Jahren an der Spitze
+- Im Streit zwischen den Höfen hat sie kein eigenes Interesse, deshalb bringt sie gegensätzliche Seiten zusammen, ohne dass sich eine als Verlierer fühlt
+- Mit der Landrätin verhandelt sie genauso selbstverständlich wie mit den Grundeigentümern
 
 ## Verbunden mit
-- [[Marsch]] · [[Carolin Uken]] · [[Nordauwisch]]
+- [[Nesborg]] · [[Marsch]] · [[Carolin Uken]] · [[Nordauwisch]]
 
 ## Fundstellen
 - [[Kreisbuch_der_Lundharde#Der Deichverband]]

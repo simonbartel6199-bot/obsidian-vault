@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Sitze, sieben Fraktionen — von der Naturschutzfraktion bis zu den beiden verwechselbaren Paaren: Fischereifraktion und Fischerfraktion mit fast entgegengesetzter Politik, Fraktion der kleinen Leute und Sozialfraktion, von denen nur die zweite das …
+Der Kreistag hat 45 Sitze und sieben Fraktionen und tagt im Sitzungssaal des Landratsamts
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ tags: [lundharde, stichwort, organisation, entwurf]
 - [[Lundharde]]
 
 ## Fundstellen
-- [[Kreisbuch_der_Lundharde#IV · Der Kreistag]]
+- [[Kreisbuch_der_Lundharde#4 · Der Kreistag]]

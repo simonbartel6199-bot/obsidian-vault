@@ -44,7 +44,7 @@ ORGANISATIONEN = {
     'Polizeidirektion Reetum': ('Polizeibuch_der_Lundharde', 'Polizeidirektion Reetum'), 'Polizeiwache Nesborg': ('Polizeibuch_der_Lundharde', 'Polizeiwache Nesborg'),
     'Polizeiposten Frederikskoog': ('Polizeibuch_der_Lundharde', 'Polizeiposten Frederikskoog'),
     'Bundespolizei Norderhavn und Reetum': ('Polizeibuch_der_Lundharde', 'Bundespolizei Norderhavn und Reetum'),
-    'Landratsamt Lundharde': ('Kreisbuch_der_Lundharde', 'V · Das Landratsamt'), 'Kreistag Lundharde': ('Kreisbuch_der_Lundharde', 'IV · Der Kreistag'),
+    'Landratsamt Lundharde': ('Kreisbuch_der_Lundharde', '5 · Das Landratsamt'), 'Kreistag Lundharde': ('Kreisbuch_der_Lundharde', '4 · Der Kreistag'),
     'Bistum Nesborg': ('Gemeindebuch_der_Lundharde', '2 · Bistum Nesborg'),
     'Kreissparkasse Lundharde': ('Wirtschaft_der_Lundharde', '8 ·'), 'Handwerkskammer Lundharde': ('Wirtschaft_der_Lundharde', '6 ·'),
     'Wohnungsbaugesellschaft Lundharde': ('Wirtschaft_der_Lundharde', '9 ·'),

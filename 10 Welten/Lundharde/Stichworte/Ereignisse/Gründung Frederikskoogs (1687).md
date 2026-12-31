@@ -15,10 +15,11 @@ tags: [lundharde, stichwort, ereignis, entwurf]
 1687 · Gründung Frederikskoogs, niederländische Glaubensflüchtlinge
 
 ## Stichworte
-- Vier Jahre nach dem Brand holt Herzog Frederik III. von Norderholm niederländische Glaubensflüchtlinge ins Land
+- Herzog Frederik III. von Norderholm holte niederländische Glaubensflüchtlinge ins Land
+- Was das bedeutet: Innerhalb von zwei Jahrzehnten entstanden zwei Orte nach Plan, Frederikskoog und das neue Nesborg
 
 ## Verbunden mit
-- [[Frederikskoog]]
+- [[Frederikskoog]] · [[Nesborg]]
 
 ## Fundstellen
 - [[Zahlenregister_der_Lundharde#7 · Historische Eckdaten]]
