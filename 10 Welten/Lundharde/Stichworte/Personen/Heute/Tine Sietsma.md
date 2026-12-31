@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-63 Jahre
+63 Jahre · Älteste der Kirche Frederikskoog
 
 ## Stichworte
-- Älteste: Tine Sietsma (63)
 
 ## Verbunden mit
-- [[Marleen Woltering]]
+- [[Kirche Frederikskoog]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#08 · Frederikskoog]]
+- [[Gemeindebuch_der_Lundharde#Frederikskoog]]

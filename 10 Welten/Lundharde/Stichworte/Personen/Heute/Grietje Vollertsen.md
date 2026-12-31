@@ -7,7 +7,7 @@ aliases: ["LU-P-00316"]
 alter: 79
 viertel: ["[[Osterlund]]"]
 organisation: []
-rolle: "Älteste des Orts; bereits als Älteste des Ortes etabliert — übernimmt hier zusätzlich de"
+rolle: "Älteste des Orts; Vorsitzende des Kirchenvorstands für Osterlund und Holtum"
 ort: ["Dorfplatz 14"]
 ort_art: "Wohnung"
 wohnort: ["Dorfplatz 14"]
@@ -19,16 +19,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-79 Jahre · Älteste des Orts · bereits als Älteste des Ortes etabliert — übernimmt hier zusätzlich de · Osterlund
+79 Jahre · Älteste des Orts · Vorsitzende des Kirchenvorstands für Osterlund und Holtum · Osterlund
 
 ## Stichworte
 - wohnt Dorfplatz 14 und führt den Kirchenvorstand für Osterlund und Holtum
 - Sie sagt, das Dorf sei kleiner geworden und wichtiger zugleich
-- Kirchenvorstand-Vorsitz (gemeinsam für beide Orte): Grietje Vollertsen (79), bereits als Älteste des Ortes etabliert — übernimmt hier zusätzlich den Vorsitz
+- ist zugleich die Älteste des Orts
 
 ## Verbunden mit
-- [[Osterlund]] · [[Dorfplatz]] · [[Holtum]]
+- [[Osterlund]] · [[Holtum]] · [[Dorfplatz]]
 
 ## Fundstellen
 - [[Dorfbuch_Osterlund#7 · Menschen]]
-- [[Gemeindebuch_der_Lundharde#12 · Osterlund und Holtum, gemeinsame Landpfarrstelle]]
+- [[Gemeindebuch_der_Lundharde#Osterlund und Holtum]]

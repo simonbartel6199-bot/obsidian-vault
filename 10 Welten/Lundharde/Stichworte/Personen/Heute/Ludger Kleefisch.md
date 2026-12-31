@@ -6,8 +6,8 @@ welt: "[[Lundharde]]"
 aliases: ["LU-P-00608"]
 alter: 60
 viertel: ["[[Nesborg]]"]
-organisation: ["[[Bistum Nesborg]]"]
-rolle: "Pfarrer; Pfarrer an St"
+organisation: []
+rolle: "Pfarrer an St"
 ort: ["[[Nesborg]]"]
 ort_art: "Viertel"
 quelle: ["Gemeindebuch_der_Lundharde", "Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg"]
@@ -18,17 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-60 Jahre · Pfarrer · Pfarrer an St. Katharinen · Nesborg · Bistum Nesborg
+60 Jahre · Pfarrer an St. Katharinen · Nesborg
 
 ## Stichworte
-- schlichteste der drei
-- Pfarrgemeinderat-Vorsitz: **Adelheid Wilming (65)**. Küster: **Winfried Kortmann (63)**
 - kennt jeden Handwerksbetrieb im Viertel und tauft in dritter Generation
 
 ## Verbunden mit
-- [[Nesborg]] · [[Bistum Nesborg]] · [[St. Katharinen (Nesborg)]] · [[Adelheid Wilming]] · [[Winfried Kortmann]]
+- [[Nesborg]] · [[St. Katharinen (Nesborg)]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#St. Katharinen]]
+- [[Gemeindebuch_der_Lundharde#St. Katharinen, Nesborg]]
 - [[Stadtbuch_Nesborg#Bistum und Stift]]
 - [[Buch_der_Menschen_Nesborg#Ortsweit]]

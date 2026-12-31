@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre
+38 Jahre · Vorsitzender des Kirchenvorstands der Marienkirche
 
 ## Stichworte
-- Kirchenvorstand-Vorsitz: Jasper Buhrmann (38)
 
 ## Verbunden mit
-- [[Fiona Vosshage]]
+- 
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#05 · Marienkirche (Reetum) und die Außenstelle Nesborg]]
+- [[Gemeindebuch_der_Lundharde#Marienkirche, Reetum]]

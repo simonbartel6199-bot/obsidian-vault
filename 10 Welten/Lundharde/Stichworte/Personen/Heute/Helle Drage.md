@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre
+52 Jahre · Älteste der Nikolaikirche
 
 ## Stichworte
-- Älteste: Helle Drage (52)
 
 ## Verbunden mit
-- [[Annette Fahretoft]]
+- 
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#06 · Nikolaikirche (Reetum)]]
+- [[Gemeindebuch_der_Lundharde#Nikolaikirche, Reetum]]

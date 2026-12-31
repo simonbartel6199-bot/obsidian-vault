@@ -6,7 +6,7 @@ welt: "[[Lundharde]]"
 aliases: ["LU-P-00609"]
 alter: 65
 viertel: []
-organisation: ["[[Bistum Nesborg]]"]
+organisation: []
 rolle: "Vorsitzende des Pfarrgemeinderats St"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-65 Jahre · Bistum Nesborg
+65 Jahre · Vorsitzende des Pfarrgemeinderats St. Katharinen
 
 ## Stichworte
-- Pfarrgemeinderat-Vorsitz: Adelheid Wilming (65)
 
 ## Verbunden mit
-- [[Bistum Nesborg]]
+- [[St. Katharinen (Nesborg)]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#St. Katharinen]]
+- [[Gemeindebuch_der_Lundharde#St. Katharinen, Nesborg]]

@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-38 Jahre
+38 Jahre · Organist und Küster in Frederikskoog
 
 ## Stichworte
-- Organist und Küster in Personalunion: Gijs Everding (38)
 
 ## Verbunden mit
-- [[Marleen Woltering]]
+- [[Frederikskoog]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#08 · Frederikskoog]]
+- [[Gemeindebuch_der_Lundharde#Frederikskoog]]

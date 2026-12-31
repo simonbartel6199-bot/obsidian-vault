@@ -6,7 +6,7 @@ welt: "[[Lundharde]]"
 aliases: ["LU-P-00607"]
 alter: 44
 viertel: []
-organisation: ["[[Bistum Nesborg]]"]
+organisation: []
 rolle: "Organist an St"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Bistum Nesborg
+44 Jahre · Organist an St. Laurentius
 
 ## Stichworte
-- Organist: Bertram Ostendorf (44)
 
 ## Verbunden mit
-- [[Bistum Nesborg]]
+- [[St. Laurentius (Nesborg)]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#St. Laurentius]]
+- [[Gemeindebuch_der_Lundharde#St. Laurentius, Nesborg]]

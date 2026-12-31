@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-50 Jahre
+50 Jahre · Küsterin in Sandhörn
 
 ## Stichworte
-- Küsterin: Siebke Cornelißen (50)
 
 ## Verbunden mit
-- 
+- [[Sandhörn]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#10 · Sandhörn]]
+- [[Gemeindebuch_der_Lundharde#Sandhörn]]

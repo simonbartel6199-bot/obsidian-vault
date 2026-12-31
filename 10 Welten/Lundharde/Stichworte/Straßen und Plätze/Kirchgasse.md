@@ -17,7 +17,7 @@ Kirchgasse — parallel auf der anderen Seite
 ## Stichworte
 
 ## Verbunden mit
-- [[Bakendorp]] · [[Kirche Bakendorp]]
+- [[Bakendorp]]
 
 ## Fundstellen
 - [[Inselbuch_Bakenoog#Die Straßen]]

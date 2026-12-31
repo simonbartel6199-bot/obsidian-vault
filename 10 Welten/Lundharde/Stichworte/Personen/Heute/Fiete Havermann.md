@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · Bistum Nesborg
+29 Jahre · Domorganist · Bistum Nesborg
 
 ## Stichworte
-- Domorganist: Fiete Havermann (29) — jüngster Kirchenmusiker des Kreises, bringt zeitgenössische Orgelmusik in die Gottesdienste, ohne die traditionellen Choräle zu verdrängen
+- bringt zeitgenössische Orgelmusik in die Gottesdienste, ohne die alten Choräle zu verdrängen
 
 ## Verbunden mit
 - [[Bistum Nesborg]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#Dom St. Petri (Bischofskirche)]]
+- [[Gemeindebuch_der_Lundharde#2 · Bistum Nesborg und Dom]]

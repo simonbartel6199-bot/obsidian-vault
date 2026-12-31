@@ -18,13 +18,12 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre
+52 Jahre · Vorsitzende des Kirchenvorstands in Langby
 
 ## Stichworte
-- Kirchenvorstand-Vorsitz: Silke-Maria Piening (52)
 
 ## Verbunden mit
-- 
+- [[Langby]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#09 · Langby]]
+- [[Gemeindebuch_der_Lundharde#Langby]]
