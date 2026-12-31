@@ -81,7 +81,7 @@ Nach Süden wird es mit jedem Schritt privater. Ein Bücherregal trennt den **Sc
 
 ## 4 · Räume im Detail
 
-**Für alle Räume:** Die Wände und die Schrägen sind weiß, die Dachbalken dunkel und so alt wie das Haus. In einigen stecken noch die eisernen Haken, an denen früher die Säcke hingen. Der Boden besteht aus breiten Dielen, die in vier Jahrhunderten von Fässern und Stiefeln glatt geworden sind. Geheizt wird mit dem Kanal: Eine **Wärmepumpe** holt sich die Wärme aus dem Wasser vor dem Haus, das auch im tiefsten Winter nie ganz zufriert. Sie hängt unten im Treppenhaus, eine Handbreit über der Marke von 1927, und Gilbert hat dafür zweimal nachgemessen. *(Entwurf)* Steht ein Fenster offen, hört man das Wasser und die Boote, und ein Fenster steht fast immer offen.
+**Für alle Räume:** Die Wände und die Schrägen sind weiß, die Dachbalken dunkel und so alt wie das Haus. In einigen stecken noch die eisernen Haken, an denen früher die Säcke hingen. Der Boden besteht aus breiten Dielen, die in vier Jahrhunderten von Fässern und Stiefeln glatt geworden sind. Geheizt wird mit Holz: Unten auf der Hofseite steht ein **Holzkessel**, der über Heizkörper das ganze Haus wärmt, und Gilbert legt morgens und abends die Scheite nach. Wird es unter dem Dach doch einmal kühl, klopft Seraphina zweimal ans Rohr, und kurz darauf klappt unten die Kesseltür. *(Entwurf)* Steht ein Fenster offen, hört man das Wasser und die Boote, und ein Fenster steht fast immer offen.
 
 ### Dachgeschoss
 
