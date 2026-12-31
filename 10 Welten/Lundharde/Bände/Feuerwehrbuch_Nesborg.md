@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Feuerwehrbuch Nesborg
 
-Die Porträts aller Feuerwehrleute stehen im [[Personenband_Feuerwehr_Nesborg|Personenband Feuerwehr Nesborg]] · die Stadt im [[Stadtbuch_Nesborg|Stadtbuch Nesborg]] · Fahrzeuge aller Organisationen im [[Fuhrparkdokument_der_Lundharde|Fuhrparkdokument]]
+Die Porträts aller Feuerwehrleute stehen im [[Personenband_Feuerwehr_Nesborg|Personenband Feuerwehr Nesborg]] · die Stadt im [[Stadtbuch_Nesborg|Stadtbuch Nesborg]] · Fahrzeuge im [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]]
 
 ---
 
@@ -152,25 +152,25 @@ Das FLB liegt drei Kilometer nördlich an der Landzunge.
 
 ## 5 · Ausstattung
 
-Die Kennungen beginnen mit der **2**. **Besatzung** ist die Zahl der Plätze auf dem Fahrzeug, nicht die Einsatzbesetzung.
+Die Kennungen beginnen mit der **2**. **Besatzung** ist die Zahl der Plätze auf dem Fahrzeug, nicht die Einsatzbesetzung. Maße, Motor, Pumpe, Kran, Leiter und Aufbaudetails stehen im [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]].
 
 ### Fahrzeuge
 
-| Kennung | Typ | Fahrgestell | Aufbau | Besatzung | Beladung und Technik |
-|---|---|---|---|---|---|
-| **2/11-1** | ELW 1 | Kastenwagen, ca. 3.880–5.000 kg | GSF, Ausbau nach DIN 14507 | 1/3 | Pneumatischer Teleskopmast als Licht- und Antennenmast bis 6 m, Inomatic-Bedienteile, LED-Warnbalken der Hänsch-DBS-Serie mit Zusatzblitzern und Rückwarnsystem, Kreuzungsblitzsystem mit Sputnik-Mini und Sputnik-SL, Tonfolgeanlage Hänsch Typ 624 |
-| **2/11-2** | ELW 1, geländegängig (KatS) | Volkswagen Crafter 4Motion, Allradantrieb | Schlechtwegefahrwerk, Schnorchel, Unterfahrschutz, Geländebereifung | 1/2 | **Kein Bestandteil des Löschzugs** — Reserve für den Katastrophenschutz und für Sonderzüge, die zusätzlich zu einem bereits laufenden Einsatz alarmiert werden und eine zweite, eigenständige Einsatzleitung brauchen, ohne dass die Lage den ELW 2 rechtfertigt. LARDIS-Funkbediensystem (VoIP, 2× 10"-Touchbedienoberfläche), zwei Funkarbeitsplätze mit drehbaren M1-Sitzen, 4× TETRA-BOS-Handfunkgerät (Sepura), 2× 2-m-TETRA-BOS-Mobilfunkgerät, LTE-Router mit MultiSIM, Lithium-Ionen-Batterie 230 Ah/3.000 Wh mit 2.600-W-Sinus-Wechselrichter, Hänsch-DBS-4000-Sondersignalanlage mit Kreuzungsblitz, 12-kg-ABC-Pulverlöscher, Kompressor-Kühlbox |
-| **2/12-1** | **ELW 2** | Mercedes-Benz Atego | Binz, DIN 14507 | 1/5 | **Fahrzeug des Kreises**, in Nesborg stationiert. Besprechungsraum mit Tisch und Beamer, Arbeitsplätze mit Klappmechanik, Schränke, Sitzbänke links und rechts, Tischtank; separater Funkraum; INOMATIC-Bedienteile und -Display; ausfahrbarer Generator, seitliche und rückwärtige Staufächer, Aufstiegsleiter am Heck |
-| **2/24-1** | TLF 4000 | MAN TGM 38 D 4×4, 235 kW (320 PS), Radstand 4.200 mm, 7.900 × 2.500 × 3.300 mm, 18.000 kg | Ziegler ALPAS der neuesten Generation | 1/2 | **Löschmittel: 6.000 l Wasser mit Trinkwasserschutz, 500 l Schaummittel.** Z-Pump 10-3000-1H, Zumischsystem Z-Foam S 24. Frontwerfer Alco APF 1, Dachwerfer Alco APF 3-C-DC auf pneumatischem Hublift mit Düse MVZ 3000. Bedienkonzept Z-Control, Z-Connect Telematik, Top Integro, Z-Vision Side, pneumatischer Lichtmast mit vier LED-Scheinwerfern, Trokomat, 360°-BirdView-Kamerasystem, **Pump and Roll** |
-| **2/32-1** | DLA(K) 23/12 | Scania P 280 B 4×2 NA, 206 kW (280 PS) bei 1.900/min, 9.290 ccm, Radstand 4.950 mm, 10.350 × 2.500 × 3.300 mm, 16.000 kg | Rosenbauer Karlsruhe, L32A-XS 3.2 | 1/1 | DIN EN 14043: **Rettungshöhe 23 m bei 12 m Ausladung** — die Normleistung. Maximale Arbeitshöhe bei aufgerichteter Leiter 32 m, Korbbodenhöhe 30 m, Korbarmlänge 4,35 m. Abstützbreite 2.500–4.850 mm, vierfach waagrecht-senkrecht, jede Stütze einzeln und stufenlos ausfahrbar. Leiterstuhl mit Niveauregulierung, Hauptbedienstand M500, fünfteiliger Leitersatz mit abneigbarem Korbarm aus Feinkornstahl, Steigleitung im obersten Leiterteil und im Korbarm, Stromhochführung 24/230/400 V, Plattform rechts für Stromerzeuger und Druckbelüfter. **Rettungskorb HR-500-MF, 500 kg**, vier Zugänge (drei vorn, einer hinten), drei Einstiege aufrecht begehbar |
-| **2/33-1** | **TMF 60** — Hubrettungsbühne mit Rettungsleiter | ca. 34 t, Fahrzeuglänge ca. 12 m, Transporthöhe ca. 4 m | **Bronto Skylift F60RLX**, RLX-Serie | 1/1 | **Arbeitshöhe 60 m** — das höchste Hubrettungsfahrzeug des Kreises. Horizontale Reichweite 31,4 m, **Unterflur-Reichweite 10,5 m**, Korbtraglast **500 kg**, Wasserdurchfluss **3.800 l/min**. Steuerung Bronto 5+. Geräumiger Rettungskorb, stabile Rettungsleiter am Ausleger, kompakte Bauweise mit gutem Höhen-Gewichts-Verhältnis. **Optionen an Bord:** Atemluft, Strom und Hydraulik im Arbeitskorb, Fernbedienung für Auslegerbewegungen und Wasserwerferbedienfeld, Reservesystem für den Notfall, Hochspannungsdetektor, Laser-Entfernungsmesser, Bronto Loadman zur Messung der Bodentragfähigkeit |
-| **2/44-1** | **LF 20 KatS** | MAN TGM 13.290 4×4, Euro 5, 213 kW (290 PS), Radstand 3.950 mm, 7.300 × 2.500 × 3.300 mm, 14.000 kg | Ziegler ALPAS, Z-Cab | **1/8** | FPN 10-2000-1H, 2.000 l Wasser. Pneumatischer Lichtmast, hydraulische Schwimmpumpe, acht LED-Scheinwerfer à 43 W (24.000 lm), Z-Vision-Beleuchtungssystem, Hygieneboard „Push“, Z-Rack Helmablage. **Fest am Fahrzeug: EPH Schlauch rechts** (Barth, DIN 14826-2:2012-09, Aluminium-Haspeltrommel, 55 kg, 160 m B-Schlauch, rechts montiertes Kurbelgetriebe, Haspel rot RAL 3000, Rahmen weiß RAL 9010) |
-| **2/53-1** | GW-L | Ziegler, Produktlinie GW-L 2 | ALPAS Aluminium-Paneel-System | 1/2 | Modulares Beladungskonzept auf Rollcontainer-Basis, Ver- und Entladen über hydraulische Ladebordwand; zwei Geräteräume für feuerwehrtechnische Beladung; homogene Umfeld- und Geräteraumbeleuchtung, Lichtmast. Trägt den vollständigen Rollcontainersatz, siehe eigenen Abschnitt |
-| **2/59-1** | **GW-Wasserrettung** | MAN TGM 13.290 4×4 BL, 213 kW (289 PS), Euro 5, Radstand 4.250 mm, 8.280 × 2.500 × 3.640 mm, 16.000 kg, Baujahr 2019 | ITURRI, isolierende Sandwichplatten | 1/5 | Dreigeteilter Aufbau: Mannschaftsraum mit drei Sitzen entgegen der Fahrtrichtung, Lagerraum für Tauchausrüstung, Raum für Rollcontainer. Pneumatischer Lichtmast mit sechs LED-Einheiten à 50 W, dreh- und neigbar, mit Kabelfernbedienung und Kamera; Ladebordwand im Heck 1.500 kg; selbsttragende Kastenmarkise 5.200 mm; Standheizung 3,5 kW, Staukastenklimaanlage; Wassertank 150 l mit fester Pumpe; Hygienestation; Rückfahrkamera 360°; Stromerzeuger 3,8 kW. **Rollcontainer:** Tauchgeräte, Abwurfwanne, Technische Hilfe |
-| **2/58-1** | **GW-Höhenrettung** | Mercedes-Benz Atego 1330 4×2, 220 kW (299 PS), Euro 6, Radstand 4.160 mm, 8.020 × 2.400 × 3.300 mm, 13.500 kg, Baujahr 2020 | ITURRI, „AluPrime“-Aufbau, zweigeteilt in vorderen Geräteraum und Heckgeräteraum | 1+5 | Ausrüstung für Rettung aus Höhen und Tiefen. Regal an der Rückwand für Kunststoffkästen, zwei Staukasten, Ladebordwand im Heck mit 1.000 kg Tragkraft, Hygienestation auf Auszugwand, LED-Umfeldbeleuchtung, Standheizung 5 kW, Rückfahrkamera 360°. **Rollcontainer:** Baumrettung/Werkzeug, Transport/Werkbank |
-| **2/65-1** | WLF-K | MAN TGS, 316 kW (430 PS), 32.000 kg | Wechselladeraufbau mit vollhydraulischem Falt-Ladekran | 1/1 | DIN 14505; maschinelle Zugeinrichtung mit 90 m Seil, Ladekran 4 m/10.400 kg bis 16 m/2.450 kg mit eigener Seilwinde. Trägt die Abrollbehälter des Standorts, siehe eigene Zeilen — den AB-Wasser nur, wenn das WLF 2/65-2 gebunden ist. Kann bei Bedarf auch ohne aufgesattelten Behälter ausrücken, wenn nur der Kran gebraucht wird |
-| **2/65-2** | WLF | MAN TGS 26.430, Euro VI, 316 kW (430 PS), 26.000 kg, mitlenkende Liftachse am Heck | Freytag Karosseriebau, HIAB-Hakenlift, Baujahr 2023/Indienststellung 2024 | 1/2 | Reines Trägerfahrzeug ohne eigenen Kran — **passt im Fahrgestell zur WLF-K, beide MAN.** Sicherstellung der Löschwasserversorgung, überörtliche Gefahrenabwehr. **Stammträger des AB-Wasser 2/AB-12** — so bleibt der Kran-WLF für den AB Rüst frei; trägt bei Bedarf auch jeden anderen Behälter. Verkehrsabsicherungsmaterial, Rettungsrucksack, Material zur Ladungssicherung |
-| **2/79-1** | **FLB** | Doppelschraubenschiff mit vier Flächenrudern und Bugstrahlruderanlage, Rheinwerft, Baujahr 1970 | — | Schiffsführer, Maschinist, zwei Matrosen | **Gasdicht verschließbar** — Gebläse erzeugen Überdruck im Bootskörper, das Boot kann durch ein explosives Gas-Luft-Gemisch fahren. Navigation: Radar, Echolot, Ruderlagenanzeige, Windmesser, Bordsprechanlage, Gaswarnanlage, Maschinenüberwachung. **Löschtechnik:** drei Wasserkanonen (1 × 10.000, 2 × 3.000 l/min) mit je eigener Kreiselpumpe, Wurfweite 90–120 m. **Schaum:** Schwerschaumkanonen (1 × 90.000, 2 × 45.000 l/min), Mittelschaumanlage mit 16 Schaumrohren zum Abdecken eines ganzen Hafenbeckens, Schaumvorrat für rund 7 m Bedeckung eines Fußballfelds. Dazu LED-Flutlichtmast, Selbstschutzsprühanlage, Hochdrucklöschanlage mit zwei Schnellangriffseinheiten für Kajütbrände, Beiboot mit Ablaufrutsche |
+| Kennung | Typ | Baujahr | Fahrgestell · Aufbau | Besatzung | Schwerpunkt | Typische Beladung |
+|---|---|---|---|---|---|---|
+| **2/11-1** | ELW 1 | 2020 | Kastenwagen · GSF | 1/3 | Führung des Löschzugs | Normbeladung ELW 1: Funk, Lagekarten, Führungsmittel, Warnkleidung |
+| **2/44-1** | LF 20 KatS | 2013 | MAN TGM 13.290, 4×4 · Ziegler | 1/8 | Erstangriff, Wasserförderung, Katastrophenschutz | DIN 14530-8: Tragkraftspritze, 2.000 l Wasser, B-Schlauch, Armaturen, einfache technische Hilfe |
+| **2/32-1** | DLA(K) 23/12 | 2021 | Scania P 280 B, 4×2 · Rosenbauer Karlsruhe | 1/1 | Menschenrettung und Löschangriff aus der Höhe | DIN EN 14043: Rettungskorb, Wasserführung bis zum Korb, Stromerzeuger, Druckbelüfter |
+| **2/24-1** | TLF 4000 | 2024 | MAN TGM 38 D, 4×4 · Ziegler | 1/2 | Löschwasser für Brände ohne Hydrant, Waldbrand | 6.000 l Wasser, 500 l Schaummittel, Front- und Dachwerfer |
+| **2/33-1** | TMF 60 | 2021 | Bronto Skylift | 1/1 | Rettung und Löschangriff bis 60 m Höhe, dazu unter Flur | Rettungskorb, Atemluft, Strom und Hydraulik im Korb, Wasserwerfer |
+| **2/65-1** | WLF-K | 2021 | MAN TGS · Wechselladeraufbau mit Falt-Ladekran | 1/1 | Abrollbehälter tragen, vor allem den AB Rüst, Lasten heben | DIN 14505: Hakenlift, Ladekran, maschinelle Zugeinrichtung |
+| **2/65-2** | WLF | 2023 | MAN TGS 26.430 · Freytag | 1/2 | Stammträger des AB-Wasser, Löschwasserversorgung | Hakenlift, Verkehrsabsicherung, Ladungssicherung, Rettungsrucksack |
+| **2/11-2** | ELW 1, geländegängig (KatS) | 2022 | Volkswagen Crafter 4Motion · geländegängiger Ausbau | 1/2 | zweite Einsatzleitung für Katastrophenschutz und Sonderzüge, gehört nicht zum Löschzug | Funk- und Führungsmittel, vier TETRA-BOS-Handfunkgeräte, 12-kg-ABC-Pulverlöscher |
+| **2/12-1** | ELW 2 | 2019 | Mercedes-Benz Atego · Binz | 1/5 | Führung großer Lagen im ganzen Kreis, Fahrzeug des Kreises | DIN 14507: Besprechungsraum, Funkraum, Führungsmittel, Generator |
+| **2/59-1** | GW-Wasserrettung | 2019 | MAN TGM 13.290, 4×4 BL · ITURRI | 1/5 | Wasserrettung und Tauchereinsätze | Rollcontainer Tauchgeräte, Abwurfwanne und Technische Hilfe |
+| **2/58-1** | GW-Höhenrettung | 2020 | Mercedes-Benz Atego 1330, 4×2 · ITURRI | 1/5 | Rettung aus Höhen und Tiefen | Ausrüstung der Höhenrettung, Rollcontainer Baumrettung/Werkzeug und Transport/Werkbank |
+| **2/53-1** | GW-L | 2018 | Ziegler GW-L 2 · Ziegler | 1/2 | Transport von Rollcontainern | Rollcontainer nach Lage, feuerwehrtechnische Beladung in zwei Geräteräumen |
+| **2/79-1** | FLB | 1970 | Doppelschraubenschiff · Rheinwerft | 4 | Brände und Notfälle auf dem nördlichen Lundsee, Gaslagen | drei Wasserkanonen, Schwer- und Mittelschaumanlage, Beiboot |
 
 ### Abrollbehälter
 
@@ -191,13 +191,13 @@ Zwölf Stück. Kennung nach dem Muster **2/AB-**. Getragen vom **WLF-K 2/65-1**,
 | 2/AB-11 | Pritsche | offene Ladefläche für Paletten, Gitterboxen, IBC, Sandsäcke |
 | 2/AB-12 | **Wasser** | **10.000 l Löschwasser**, Tragkraftspritze 8/8 (PFPN 10-2000), Tauchpumpe 8/1, Faltbehälter 10.000 l, Stromerzeuger, Umfeldbeleuchtung, diverse wasserführende Armaturen. Aufbau Sieglift GmbH, Leergewicht 3.160 kg, Gesamtgewicht 15.000 kg, Indienststellung 2020. **Kein Schaum.** Schwerpunkte: Brandeinsätze im Stadtgebiet, Waldbrände, überörtliche Einsätze |
 
-*Die kreisweite Verteilung aller 35 Behälter steht in [[Fahrzeugverteilung_der_Lundharde|Fahrzeugverteilung]].* Was Nesborg nicht vorhält — Dekon, ManV, Wasser/Schaum/Tank, Strom, Einsatzleitung, Lüfter, Kranzubehör — steht in **Reetum** und wird bei Bedarf herangefahren. **Den AB-Wasser ohne Schaum hat nur Nesborg.**
+*Alle 35 Behälter des Kreises stehen im [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]], Kapitel 4.* Was Nesborg nicht vorhält — Dekon, ManV, Wasser/Schaum/Tank, Strom, Einsatzleitung, Lüfter, Kranzubehör — steht in **Reetum** und wird bei Bedarf herangefahren. **Den AB-Wasser ohne Schaum hat nur Nesborg.**
 
 ### Rollcontainer auf dem GW-L
 
 **Vollständiger Satz aller zwanzig Typen** — wie in Reetum, dazu der eigens für Nesborg geschaffene **Rollcontainer Kranzubehör** mit Anschlagmitteln und Greifern für den Kran des WLF-K.
 
-*Die vollständige Typenliste steht in [[Fahrzeugverteilung_der_Lundharde|Fahrzeugverteilung]].*
+*Die vollständige Typenliste steht im [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]], Kapitel 5.*
 
 ### Warum genau diese Ausstattung
 

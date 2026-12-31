@@ -19,6 +19,7 @@ Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettu
 | **Wechsellader** (WLF/WLF-K, inkl. Reserve) | 3 | 2 | 1 | — | — | — | **6** |
 | **Rüst-/Gerätewagen, Sonderfahrzeuge** (Feuerwehr) | 4 | 3 | 5 | — | — | — | **12** |
 | **Feuerwehrboote** (HLB/FLB) | 1 | 1 | — | — | — | — | **2** |
+| **Führungsfahrzeuge** (Kreisbrandmeister, KdoW, First Responder) | 4 | — | 4 | — | — | — | **8** |
 | **Rettungsdienst, Straße** | 13 | 13 | 7 | — | — | — | **33** |
 | **DRK-Wasserrettung** | — | — | — | 13 | — | — | **13** |
 | **THW-Fuhrpark** | — | — | — | 20 | — | — | **20** |
@@ -27,36 +28,20 @@ Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettu
 | **Kreispolizei, Wasser** | — | — | — | — | 5 | — | **5** |
 | **Bundespolizei, Land** | — | — | — | — | — | 16 | **16** |
 | **Bundespolizei, Wasser** | — | — | — | — | — | 2 | **2** |
-| **Gesamt** | | | | | | | **187** |
+| **Gesamt** | | | | | | | **195** |
 
 **Nicht mitgezählt:**
 
 - **Der Bundespolizei-Hubschrauber** (Eurocopter EC 155-B) — fliegt bei Bedarf ein, ist nirgends im Kreis stationiert.
-- **Die sechzehn Abrollbehälter der Feuerwache Reetum** (1/AB-01 bis 1/AB-16) — sie haben kein eigenes Fahrgestell und fahren nur auf einem der drei Wechsellader. In der Wetterhalle im Hof abgestellt, Einzelaufzählung im [[Wachbuch_Feuerwache_Reetum|Wachbuch Feuerwache Reetum]] und im [[Feuerwehrbuch_Reetum|Feuerwehrbuch Reetum]].
+- **Die 35 Abrollbehälter der Feuerwehren** — sie haben kein eigenes Fahrgestell und fahren nur auf einem der sechs Wechsellader. Einzeln stehen sie im [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]], Kapitel 4.
 
 ---
 
 ## Teil B · Nach Standort
 
-### Reetum — Feuerwehr
+### Feuerwehr und Führungsfahrzeuge
 
-*Verweis: Feuerwehrbuch Reetum*
-
-| Kennung | Typ | Baujahr |
-|---|---|---|
-| 1/11-1 | ELW 1 | k. A. |
-| 1/11-2 | ELW 1, geländegängig (KatS) | k. A. |
-| 1/25-1 | PTLF 4000 | k. A. |
-| 1/32-1 | DLA(K) 23/12 | k. A. |
-| 1/46-1 | HLF 20 XL | k. A. |
-| 1/52-1 | RW | k. A. |
-| 1/53-1 | GW-L 2 | k. A. |
-| 1/65-1 | WLF-K 32/6900 | 2022 |
-| 1/65-2 | WLF, Katastrophenschutz | 2023 |
-| 1/65-3 | WLF, Reserve | 2013 |
-| 1/70-1 | FwK | 2023 |
-| 1/59-1 | GW-Taucher „Diver" | k. A. |
-| 1/77-1 | HLB | 2023 |
+Alle 52 Fahrzeuge und Boote der acht Wehren und des Kreises stehen im [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]].
 
 ### Reetum — Rettungsdienst
 
@@ -72,26 +57,6 @@ Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettu
 | 1/86-1 | ITW | 1 |
 | 1/87-1 | KTW 4×4 | 1 |
 
-### Nesborg — Feuerwehr
-
-*Verweis: Feuerwehrbuch Nesborg*
-
-| Kennung | Typ | Baujahr |
-|---|---|---|
-| 2/11-1 | ELW 1 | k. A. |
-| 2/11-2 | ELW 1, geländegängig (KatS) | k. A. |
-| 2/12-1 | ELW 2 | k. A. |
-| 2/24-1 | TLF 4000 | k. A. |
-| 2/32-1 | DLA(K) 23/12 | k. A. |
-| 2/33-1 | TMF 60 | k. A. |
-| 2/44-1 | LF 20 KatS | k. A. |
-| 2/53-1 | GW-L | k. A. |
-| 2/59-1 | GW-Wasserrettung | 2019 |
-| 2/58-1 | GW-Höhenrettung | 2020 |
-| 2/65-1 | WLF-K | k. A. |
-| 2/65-2 | WLF | 2023/2024 |
-| 2/79-1 | FLB | 1970 |
-
 ### Nesborg — Rettungsdienst
 
 *Verweis: Rettungsdienst der Lundharde, Kapitel 5*
@@ -106,69 +71,29 @@ Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettu
 | 2/89-1 | GW San | 1 |
 | 2/87-1 | 4-Tragen-KTW | 1 |
 
-### Frederikskoog — Kennung 3
+### Frederikskoog — Rettungsdienst
 
-*Verweis: Buch der Kreiswehren, Kapitel 5 · Rettungsdienst der Lundharde, Kapitel 5*
+*Verweis: Rettungsdienst der Lundharde, Kapitel 5*
 
-| Kennung | Typ | Baujahr |
-|---|---|---|
-| 3/46-1 | HLF 20 | k. A. |
-| 3/24-1 | TLF 3000/150, Waldbrand | k. A. |
-| 3/57-1 | GW-Boot | 2012 |
-| 3/53-1 | GW-L 1 | k. A. |
-| 3/65-1 | WLF 18/5900 | k. A. |
-| — | RTW (WAS 500 Typ C), First Responder (BMW X3) | — |
+RTW (WAS 500 Typ C), First Responder (BMW X3)
 
-### Langby — Kennung 4
+### Langby — Rettungsdienst
 
-*Verweis: Buch der Kreiswehren, Kapitel 5 · Rettungsdienst der Lundharde, Kapitel 5*
+*Verweis: Rettungsdienst der Lundharde, Kapitel 5*
 
-| Kennung | Typ | Baujahr |
-|---|---|---|
-| 4/46-1 | HLF 20 | k. A. |
-| 4/47-1 | MLF | k. A. |
-| 4/53-1 | GW-L / V-LKW | k. A. |
-| — | RTW (TIGIS N20), First Responder (BMW X3) | — |
+RTW (TIGIS N20), First Responder (BMW X3)
 
-### Sandhörn — Kennung 5
+### Sandhörn — Rettungsdienst
 
-*Verweis: Buch der Kreiswehren, Kapitel 5 · Rettungsdienst der Lundharde, Kapitel 5*
+*Verweis: Rettungsdienst der Lundharde, Kapitel 5*
 
-| Kennung | Typ | Baujahr |
-|---|---|---|
-| 5/46-1 | HLF 10 | k. A. |
-| 5/47-1 | MLF | k. A. |
-| — | RTW (WAS 500 Typ C) — kein First Responder | — |
+RTW (WAS 500 Typ C) — kein First Responder
 
-### Bakendorp — Kennung 6
+### Bakendorp — Rettungsdienst
 
-*Verweis: Buch der Kreiswehren, Kapitel 5 · Rettungsdienst der Lundharde, Kapitel 5*
+*Verweis: Rettungsdienst der Lundharde, Kapitel 5*
 
-| Kennung | Typ | Baujahr |
-|---|---|---|
-| 6/47-1 | MLF | k. A. |
-| 6/19-1 | KLEF | 2017 |
-| 6/23-1 | TLF 16/25 | k. A. — ältestes Fahrzeug der Insel |
-| — | KTW (E-KTW VSAV), NEF (RDF-tec auf Mercedes eVito) — kein RTW, kein Krankenhaus | — |
-
-### Holtum — Kennung 7
-
-*Verweis: Buch der Kreiswehren, Kapitel 5 — keine eigene Rettungsdienstpräsenz*
-
-| Kennung | Typ | Baujahr |
-|---|---|---|
-| 7/45-1 | LHF 16/16 | 1996 |
-| 7/24-1 | TLF-W, Waldbrand | k. A. |
-| 7/12-1 | ELW 1 | k. A. |
-
-### Osterlund — Kennung 8
-
-*Verweis: Buch der Kreiswehren, Kapitel 5 — keine eigene Rettungsdienstpräsenz*
-
-| Kennung | Typ | Baujahr |
-|---|---|---|
-| 8/44-1 | LF 20 | 1984 — ältestes Löschfahrzeug des Kreises |
-| 8/95-1 | CBRN-Erkundungswagen (WAS 900) | k. A. — Kreisfahrzeug, hier stationiert |
+KTW (E-KTW VSAV), NEF (RDF-tec auf Mercedes eVito) — kein RTW, kein Krankenhaus
 
 ### DRK-Wasserrettung — sechs Standorte
 

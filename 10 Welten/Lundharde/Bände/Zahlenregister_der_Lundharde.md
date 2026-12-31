@@ -135,8 +135,8 @@ Alle Kennzahlen des Kreises an einer Stelle, mit Kurzverweis auf die Quelle. Rei
 | Schulen gesamt | 12 — acht Grundschulen, zwei Gemeinschaftsschulen, eine Gesamtschule, eine Berufsschule |
 | Hochschule | 1 — Hochschule für Ozeanografie, Reetum, rund 900 Studierende |
 | Gebäude im Gebäudeführer | 150 — Reetum 60, Nesborg 44, der Kreis 46 |
-| Einsatzfahrzeuge und Boote gesamt | 187 — Feuerwehr, Rettungsdienst, THW, Kreis- und Bundespolizei |
-| Abrollbehälter Feuerwache Reetum | 16 — 1/AB-01 bis 1/AB-16, nicht in den 187 enthalten (kein eigenes Fahrgestell) |
+| Einsatzfahrzeuge und Boote gesamt | 195 — Feuerwehr mit den Führungsfahrzeugen, Rettungsdienst, THW, Kreis- und Bundespolizei |
+| Abrollbehälter Feuerwache Reetum | 16 — 1/AB-01 bis 1/AB-16, nicht in den 195 enthalten (kein eigenes Fahrgestell) |
 
 *Straßenkilometer aus der Landschaftskarte berechnet (Maßstab 21,17 Einheiten = 1 km). Verweis: ÖPNV-Buch der Lundharde, Fuhrpark ÖPNV der Lundharde, Stadtbücher, Dorfbücher, Gebäudeführer*
 

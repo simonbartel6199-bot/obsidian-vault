@@ -74,7 +74,7 @@
     <text x="73" y="222">WLF-K</text>
     <text x="93" y="222">WLF</text>
     <text x="115" y="222">Res.-WLF</text>
-    <text x="137" y="222">FwK</text>
+    <text x="139" y="222">ELW 1</text>
   </g>
   <!-- Wetterdach mit 16 Abrollbehaeltern, an der Hofmauer rechts -->
   <rect x="190" y="150" width="100" height="40" fill="none" stroke="#8a8175" stroke-width="1.6" stroke-dasharray="3 2"/>
@@ -85,7 +85,7 @@
     <rect x="240" y="154" width="21" height="32"/>
     <rect x="263" y="154" width="21" height="32"/>
   </g>
-  <text x="240" y="198" font-size="8.5" text-anchor="middle" fill="#8a8175">16 Abrollbehälter (in vier Reihen gestapelt/gereiht)</text>
+  <text x="240" y="198" font-size="8.5" text-anchor="middle" fill="#8a8175">16 Abrollbehälter, FwK, drei KdoW</text>
   <!-- Uebungsflaeche, restlicher Hof, jetzt gefuellt: alles an den Raendern, Mitte bleibt frei -->
   <!-- Waschplatz, unten links, aus dem Einfahrtsweg raus -->
   <rect x="4" y="270" width="45" height="28" fill="#e7edf3" stroke="#8a8175" stroke-width="1.2"/>
@@ -116,8 +116,8 @@
   <text x="17" y="240" font-size="6" text-anchor="middle" fill="#4a443c">schuppen</text>
   <text x="30" y="255" font-size="9" fill="#8a8175">Übungsfläche (Mitte frei)</text>
 </g>
-<text x="30" y="600" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">Alle 14 Fahrzeuge stehen jetzt unter Dach — zehn in Halle 1 (Erdgeschoss Hauptgebäude,</text>
-<text x="30" y="616" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">nicht auf diesem Lageplan sichtbar), vier in Halle 2. Kein Fahrzeug mehr im Freien.</text>
+<text x="30" y="600" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">Alle 18 Fahrzeuge stehen unter Dach — zehn in Halle 1 (Erdgeschoss Hauptgebäude,</text>
+<text x="30" y="616" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#8a8175">nicht auf diesem Lageplan sichtbar), vier in Halle 2, FwK und drei KdoW in der Wetterhalle.</text>
 <g font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#4a443c">
   <text x="30" y="650" font-weight="bold" fill="#6a625a">LEGENDE</text>
   <line x1="30" y1="662" x2="50" y2="662" stroke="#8a1216" stroke-width="3.4"/>

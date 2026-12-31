@@ -500,7 +500,7 @@ fl(MKT, "#d9c9a2", "R-01 Der Markt 123/117 x 90 m, Kopfsteinpflaster", P["kontur
 for r in range(6, 44, 5): kreis(MM, r, "none", "", f' stroke="{"#b8a67c" if r % 2 else "#efe4c4"}" stroke-width="1.6"')
 kreis(MM, 2.6, P["wasser"], "R-01 Reetbrunnen 5,2 m", f' stroke="{P["grau"]}" stroke-width=".9"')
 fl(KIH, "#b2c592", "Kirchhof der Marienkirche", P["grau2"], .6); fl(KJH, "#a9c187", "Alter Kirchhof St. Jürgen", P["grau2"], .8); fl(re_(tkc, tu, 84, 48), "#b7c99a", "Kirchplatz St. Gertrud", P["grau2"], .6); fl(re_(nk, bgn, 62, 46), "#cfc7ab", "Kirchplatz Nikolaikirche", P["grau2"], .6)
-fl(WAH, "#c9c4b6", "R-20 Hof der Feuerwache mit acht Toren", P["grau2"], .5); fl(SCHL, "#9c3126", "R-20 Schlauchturm", P["kontur"], .5)
+fl(WAH, "#c9c4b6", "R-20 Hof der Feuerwache mit fünf Toren", P["grau2"], .5); fl(SCHL, "#9c3126", "R-20 Schlauchturm", P["kontur"], .5)
 fl(GSH, "#d8c9a4", "R-27 Pausenhof mit Kastanien", P["grau2"], .5); fl(GST, "#a65f3e", "R-27 Turnhalle", P["kontur"], .5); fl(GMP, "#d8c9a4", "R-28 Pausenhof", P["grau2"], .5); fl(GMS, "#86ab66", "R-28 Sportplatz 80 x 44 m", P["papier"], .8)
 for h in GMR: fl(h, "#a65f3e", "R-28 Gesamtschule, Riegel 57 x 15 m", P["kontur"], .5)
 fl(GMH, "#8d8271", "R-28 Sporthalle, Dreifachfeld", P["kontur"], .5); fl(HHF, "#b7cc8c", "R-24 Freilauf zwischen Obstbäumen", "#7f9a62", .9)

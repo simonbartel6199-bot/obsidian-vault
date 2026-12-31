@@ -7,7 +7,7 @@ dokumentart: kanon
 
 **Ein Hafen, auf dessen Betriebsgelände 2.500 Menschen wohnen und keiner eine Gemeinde hat.**
 
-**Zweck:** der Band über den Hafen. Anleger, Werft und Brücke stehen im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], Fähren und Schiffe im [[OEPNV_der_Lundharde|ÖPNV]], die Bundespolizei im [[Polizeibuch_der_Lundharde|Polizeibuch]], das Löschboot in der [[Fahrzeugverteilung_der_Lundharde|Fahrzeugverteilung]], die Betriebe in der [[Wirtschaft_der_Lundharde|Wirtschaft]].
+**Zweck:** der Band über den Hafen. Anleger, Werft und Brücke stehen im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], Fähren und Schiffe im [[OEPNV_der_Lundharde|ÖPNV]], die Bundespolizei im [[Polizeibuch_der_Lundharde|Polizeibuch]], das Löschboot im [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]], die Betriebe in der [[Wirtschaft_der_Lundharde|Wirtschaft]].
 
 Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Norderhavn.svg|Gesamtkarte, Ausschnitt Norderhavn]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Norderhavn_Hafenplan.svg|Norderhavn Hafenplan]]
 

@@ -10,7 +10,7 @@ organisation: ["[[Rettungswache Reetum]]"]
 rolle: "Notfallsanitäterin und Organisatorische Leiterin; Notfallsanitäterin"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Rettungsdienst_der_Lundharde", "Buch_der_Kreiswehren"]
+quelle: ["Rettungsdienst_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Jutta Rathmann
@@ -26,8 +26,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - Ihr First Responder 0/10-1 steht bei ihr zu Hause
 - Rettungswache Reetum
 - Organisatorische Leiterin
-- First Responder / KdoW
-- BMW X3 xDrive20d, Ausbau Compoint. 140 kW (190 PS), Allrad, 8-Gang-Automatik. Rauwers Allegiant Signalbalken, Hänsch TFA624, HT Kreuzungsblitz, Heckklappenblitzer, edsc Bedieneinheit, DEFA 230-V-Einspeisung und Heizlüfter, Marderabwehr, Tetra MRT und HRT, LARDIS ONE mini, Heckausbau mit Schwerlastauszügen und Lagerung für medizinische Beladung. RAL 3000
 
 ## Verbunden mit
 - [[Rettungswache Reetum]]
@@ -35,4 +33,3 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Rettungsdienst_der_Lundharde#Rettungswache Reetum]]
 - [[Rettungsdienst_der_Lundharde#Aufstellung]]
-- [[Buch_der_Kreiswehren#Privat stationierte KdoW]]

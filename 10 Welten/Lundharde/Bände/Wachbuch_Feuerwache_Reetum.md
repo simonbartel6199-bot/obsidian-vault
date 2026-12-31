@@ -231,7 +231,7 @@ Reetums Hauptamt ist reiner Tagdienst, Montag bis Freitag, 8 bis 18 Uhr — niem
 
 ---
 
-### Halle 1 (Achsen 5–9, 20 × 13 m, fünf Stellplätze mit Zweitbelegung)
+### Halle 1 (Achsen 5–9, 20 × 19 m, fünf Stellplätze mit Zweitbelegung)
 
 **Ein anerkannter Nachteil des wiederverwendeten Gebäudes:** Die fünf Tore liegen zum Hof, nicht zur Straße — historisch bedingt, weil das Zeughaus seine Warenanlieferung schon vor dem Umbau 1897 nie direkt zur Straße hatte. Jedes ausrückende Fahrzeug braucht dadurch ein paar Sekunden länger als bei einer Wache mit Toren direkt zur Straße. Die Zufahrt vom Hof zu Am Wall wurde darum bewusst großzügig und möglichst direkt angelegt (siehe Lageplan), um den Umweg so kurz wie möglich zu halten.
 
@@ -331,7 +331,7 @@ ELW 1/11-2)
 
 ---
 
-### Wetterhalle (offene Halle für die sechzehn Abrollbehälter und den FwK)
+### Wetterhalle (offene Halle für die sechzehn Abrollbehälter, den FwK und drei Kommandowagen)
 
 **Dach:** so geneigt, dass Regen zuverlässig und schnell abläuft — keine stehende Nässe, keine flachen Sammelstellen auf der Dachfläche.
 
@@ -341,7 +341,7 @@ ELW 1/11-2)
 
 **Anordnung der Abrollbehälter:** **Rücken an Rücken** in zwei Reihen — jede Reihe mit der Ladeseite nach außen, sodass ein WLF von beiden Seiten der Halle direkt anfahren und aufnehmen kann, ohne die andere Reihe zu blockieren. Innerhalb jeder Reihe stehen alle Behälter **nebeneinander**.
 
-**Zusätzlich:** neben den Behältern eigene **Regale mit weiterem Material** — Ergänzung zu dem, was direkt in den Behältern selbst liegt. Auf der verbleibenden Freifläche steht seit dem Fahrzeugtausch außerdem der **FwK** (Tadano AC 4.100L-1) — genug Platz ringsum für die asymmetrische Abstützung und den Auslegerdrehkreis, bevor er zum Einsatz ausrückt.
+**Zusätzlich:** neben den Behältern eigene **Regale mit weiterem Material** — Ergänzung zu dem, was direkt in den Behältern selbst liegt. Auf der verbleibenden Freifläche steht seit dem Fahrzeugtausch außerdem der **FwK** (Tadano AC 4.100L-1) — mit freier Fläche daneben für die asymmetrische Abstützung und den Auslegerdrehkreis, bevor er zum Einsatz ausrückt. Ihm gegenüber stehen die drei Kommandowagen: der geländegängige **1/10-1** sowie **1/10-2** und **1/10-3**.
 
 ---
 

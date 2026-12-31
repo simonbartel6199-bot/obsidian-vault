@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Die Porträts aller Feuerwehrleute stehen im [[Personenband_Feuerwehr_Reetum|Personenband Feuerwehr Reetum]] · die Stadt im [[Stadtbuch_Reetum|Stadtbuch Reetum]] · Fahrzeuge aller Organisationen im [[Fuhrparkdokument_der_Lundharde|Fuhrparkdokument]]
+Die Porträts aller Feuerwehrleute stehen im [[Personenband_Feuerwehr_Reetum|Personenband Feuerwehr Reetum]] · die Stadt im [[Stadtbuch_Reetum|Stadtbuch Reetum]] · Fahrzeuge im [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]]
 
 ## Stichworte
 - Wer bezahlt: Die Stadt bezahlt das Hauptamt, die Wache, ihre Fahrzeuge, das Löschboot und das Gerät aus dem eigenen Haushalt

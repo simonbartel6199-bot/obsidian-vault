@@ -23,7 +23,7 @@ Baujahr: Zeughaus 17. Jahrhundert, Umbau zur Wache im 20. · Stil: barocker Zwec
 - Das ehemalige Zeughaus, langgestreckter Backsteinbau
 - Die Fassaden: Siebzehn Achsen zur Wallseite, Segmentbogenfenster in Werksteingewänden, umlaufendes Gurtgesims zwischen den Geschossen
 - Das Dach: Flaches Walmdach, Pfannendeckung, drei Schleppgauben zur Wallseite
-- Die Fahrzeughalle: Im ehemaligen Waffensaal: acht Tore zum Hof, zwei Reihen gusseiserner Stützen in der Mitte, darüber sichtbare Unterzüge
+- Die Fahrzeughalle: Im ehemaligen Waffensaal: fünf Tore zum Hof, zwei Reihen gusseiserner Stützen in der Mitte, darüber sichtbare Unterzüge
 - Die Räume: Hier steht auch der ELW 0/11-1 des Kreisbrandmeisters
 
 ## Verbunden mit

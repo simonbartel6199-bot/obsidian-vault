@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Buch der Kreiswehren
 
-Die Porträts aller Feuerwehrleute der Dörfer stehen im [[Personenband_Kreiswehren|Personenband Kreiswehren]] · Reetum und Nesborg haben eigene Bücher: [[Feuerwehrbuch_Reetum|Feuerwehrbuch Reetum]], [[Feuerwehrbuch_Nesborg|Feuerwehrbuch Nesborg]] · Fahrzeuge aller Organisationen: [[Fuhrparkdokument_der_Lundharde|Fuhrparkdokument]]
+Die Porträts aller Feuerwehrleute der Dörfer stehen im [[Personenband_Kreiswehren|Personenband Kreiswehren]] · Reetum und Nesborg haben eigene Bücher: [[Feuerwehrbuch_Reetum|Feuerwehrbuch Reetum]], [[Feuerwehrbuch_Nesborg|Feuerwehrbuch Nesborg]] · Fahrzeuge: [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]]
 
 ---
 
@@ -278,17 +278,17 @@ Die Leitstelle sitzt in der Feuerwache am Wall in Reetum, dem ehemaligen Zeughau
 
 ## 5 · Ausstattung
 
-Fahrgestelle, Aufbauten und Beladung stehen hier je Ort. Die Kennungen beginnen mit der Ziffer der Wehr.
+Die Kennungen beginnen mit der Ziffer der Wehr. Maße, Motor, Pumpe, Kran, Leiter und Aufbaudetails stehen im [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]].
 
 ### Fahrzeuge in Frederikskoog
 
-| Kennung | Typ | Fahrgestell | Aufbau | Besatzung | Typische Beladung |
-|---|---|---|---|---|---|
-| **3/46-1** | HLF 20 | MAN TGM 4×4, Euro 6, 235 kW (320 PS), Radstand 4.250 mm | Rosenbauer **AT — Advanced Technology**, Mannschaftsraum in den Aufbau integriert, Steuerung **LCS** über CAN-Bus mit 10-Zoll-Touchdisplay im Fahrerhaus und am Pumpenbedienstand im Heck | **1/8** (2+3+4) | DIN 14530-27; zwei COMFORT-PA-Halter in und gegen Fahrtrichtung, Drehtreppe unter den Mannschaftsraumtüren, Standheizung. 2.000 l Wasser |
-| **3/24-1** | TLF 3000/150 — Waldbrand | **Unimog U5023 4×4**, Euro 6 D, 170 kW (231 PS), Getriebe MB UG100E, Radstand 3.850 mm | Rosenbauer **MT — Modular Technology**, lasergeschnittene Aluminiumbleche und Strangpressprofile auf Hilfsrahmen | **1/1** | Normaldruckpumpe **N25** aus Leichtmetall, **2.500 l/min bei 10 bar**, **Pump-&-Roll-Betrieb möglich**; Original-Unimog-Fahrerhaus |
-| **3/57-1** | GW-Boot | allradgetrieben, geländegängig | Ziegler, Baujahr 2012 | — | **Transportfahrzeug für das Rettungsboot**; zugleich Rüstwagen für technische Hilfeleistungen **an Gewässern** |
-| **3/53-1** | GW-L 1 | **Scania P 280 B4×2 NA** | Meindl, **Pritschenaufbau mit Schiebeplane und Ladebordwand** | — | trägt **sechs Rollcontainer parallel**. Sondersignal: Rundumkennleuchten Hänsch Nova-LED, Frontblitzer Sputnik SL, Heckportal in Niedrigbauweise mit 2× Sputnik Hybrid und 2× Sputnik Flat als 3-Kammer-Leuchte, 4× Sputnik Flat als Rückwarnsystem, 4× LED-Dachkantenleuchte, Preßlufthorn Martin, 230-V-Einspeisung DEFA |
-| **3/65-1** | WLF 18/5900 | **MAN TGS 18 4×2 BL**, Euro 6, Motor MAN D2676, Radstand 4.500 mm, **18.000 kg** (Achslasten 8,0 / 11,5 t), Bereifung 315/70 R22,5 | Meindl, Wechselladereinrichtung **MEILLER RK 14.55**, MEINDL UFS | 1/1 | DIN 14505. Leergewicht rund 9.485 kg, **Zuladung rund 8.515 kg**; zulässige Behälteraußenlänge **5.900 mm**. Trägt die sieben Abrollbehälter — **immer nur einen** |
+| Kennung | Typ | Baujahr | Fahrgestell · Aufbau | Besatzung | Schwerpunkt | Typische Beladung |
+|---|---|---|---|---|---|---|
+| **3/46-1** | HLF 20 | 2022 | MAN TGM, 4×4 · Rosenbauer | 1/8 | Erstangriff bei Brand und technischer Hilfe | DIN 14530-27: Pressluftatmer, 2.000 l Wasser, hydraulischer Rettungssatz, Stromerzeuger, Tauchpumpe, tragbare Leitern |
+| **3/24-1** | TLF 3000/150 | 2022 | Mercedes-Benz Unimog U 5023, 4×4 · Rosenbauer | 1/1 | Waldbrand | 3.000 l Wasser, 150 l Schaummittel |
+| **3/57-1** | GW-Boot | 2012 | Allradfahrgestell · Ziegler | – | Transport des Rettungsbootes, technische Hilfe an Gewässern | Rettungsboot, Gerät für technische Hilfe am Wasser |
+| **3/53-1** | GW-L 1 | 2020 | Scania P 280 B, 4×2 NA · Meindl | – | Rollcontainer parallel zum Wechsellader fahren, vor allem Wasserversorgung | sieben Rollcontainer (Kapitel 5) |
+| **3/65-1** | WLF 18/5900 | 2019 | MAN TGS 18, 4×2 BL · Meindl | 1/1 | trägt die sieben Abrollbehälter, immer nur einen | DIN 14505: Hakenlift |
 
 #### Abrollbehälter
 
@@ -298,7 +298,7 @@ Sieben Stück, alle für das WLF **3/65-1**. Kennung nach dem Muster **3/AB-**.
 |---|---|---|
 | 3/AB-01 | Bau/Unwetter/Sturm | Kettensägen, Notdachplanen, Kanthölzer, Absperrmaterial |
 | 3/AB-02 | Rüst/Technische Hilfeleistung | |
-| 3/AB-03 | **Schlauch** | **einziger im Kreis außerhalb Reetums** |
+| 3/AB-03 | **Schlauch** | **einziger im Kreis** |
 | 3/AB-04 | **Boot** | **einziger im Kreis** |
 | 3/AB-05 | Trinkwassernotversorgung | Trinkwassertank, Aufbereitungs- und Filteranlagen, Zapfstellen, Kanister |
 | 3/AB-06 | Pritsche | offene Ladefläche |
@@ -306,7 +306,7 @@ Sieben Stück, alle für das WLF **3/65-1**. Kennung nach dem Muster **3/AB-**.
 
 #### Rollcontainer auf dem GW-L 1
 
-Sechs Stück, **parallel verlastet** — die Wasserversorgung ist damit unabhängig vom Wechsellader verfügbar.
+Sieben Stück, sechs davon beladen und **parallel verlastet** — die Wasserversorgung ist damit unabhängig vom Wechsellader verfügbar.
 
 | Rollcontainer | Inhalt |
 |---|---|
@@ -316,14 +316,15 @@ Sechs Stück, **parallel verlastet** — die Wasserversorgung ist damit unabhän
 | Waldbrand | auf die Waldbrandausrüstung abgestimmt |
 | Strom/Licht | Stromerzeuger, Lichtmast, Kabeltrommeln, Powermoon |
 | Hochwasser | Tauch- und Schmutzwasserpumpen, Saug- und Druckschläuche |
+| Plattform | freier Transportplatz |
 
 ### Fahrzeuge in Langby
 
-| Kennung | Typ | Fahrgestell | Aufbau | Besatzung | Typische Beladung |
-|---|---|---|---|---|---|
-| **4/46-1** | HLF 20 | **MAN TGM 13.290 4×4**, Euro 6, 213 kW (290 PS), Radstand 4.250 mm, 16.000 kg | **Schmitz**, L 8,60 m | 1/8 | DIN 14530-27 |
-| **4/47-1** | MLF | **Iveco 72 C 18** Euro 6 | **Ziegler mit Z-Cab** | 1/5 (Staffel) | DIN 14530-25 |
-| **4/53-1** | GW-L / V-LKW | **MAN TGM 13.290**, Doppelkabine | Logistikaufbau | — | trägt **sechs Rollcontainer** |
+| Kennung | Typ | Baujahr | Fahrgestell · Aufbau | Besatzung | Schwerpunkt | Typische Beladung |
+|---|---|---|---|---|---|---|
+| **4/46-1** | HLF 20 | 2019 | MAN TGM 13.290, 4×4 · Schmitz | 1/8 | Erstangriff bei Brand und technischer Hilfe | DIN 14530-27: Pressluftatmer, Löschwasser, hydraulischer Rettungssatz, Stromerzeuger, Tauchpumpe, tragbare Leitern |
+| **4/47-1** | MLF | 2018 | Iveco Daily 72 C 18 · Ziegler | 1/5 | zweites Löschfahrzeug, Staffel | DIN 14530-25: Pressluftatmer, Löschwasser, Schlauch, Armaturen, tragbare Leitern |
+| **4/53-1** | V-LKW | 2016 | MAN TGM 13.290 · Logistikaufbau | – | Löschwasser aus der Bardau, Landstraßeneinsätze, Transport | sechs Rollcontainer (Kapitel 5) |
 
 #### Rollcontainer auf dem V-LKW
 
@@ -338,33 +339,33 @@ Sechs Stück, **parallel verlastet** — die Wasserversorgung ist damit unabhän
 
 ### Fahrzeuge in Sandhörn
 
-| Kennung | Typ | Fahrgestell | Aufbau | Besatzung | Typische Beladung |
-|---|---|---|---|---|---|
-| **5/46-1** | HLF 10 | **MAN TGL 12.250 BB 4×2** Euro 6, 184 kW (250 PS), 12-Gang MAN TipMatic, Radstand 3.900 mm, Rosenbauer Unterfahrschutz | Rosenbauer **CT — Compact Technology**, selbsttragender Großraumaufbau in Leichtbauweise aus Alu-Laserteilen, Strangpressprofilen und Sandwichplatten; Mannschaftsraum in den Aufbau integriert mit Durchreiche nach vorn; Steuerung **LCS** mit 10-Zoll-Display | **1/8** (2+3+4) | Normaldruckpumpe **N35** in Leichtmetall mit LCS-Displaysteuerung, Pumpendruckregler, freier Tankeinlauf mit gedämpften Einspeiseklappen. Zwei COMFORT-PA-Halterungen in und gegen Fahrtrichtung, Dreipunktgurte mit lösbarem Schultergurt an den PA-Sitzen, pneumatische Klappauftritte, beleuchtete Griffstangen; begehbare Gerätetiefräume mit Drehfächern |
-| **5/47-1** | MLF | **Iveco Daily 70C18 4×4**, Euro 6, 132 kW (180 PS), Radstand 3.750 mm, 7.200 kg; große Variante, ca. 6.500 × 2.500 × 3.100 mm | **Lentner**, Aluminiumbauweise, **Dach uneingeschränkt begehbar** | **1/5** (Staffel) | DIN 14530-25. **FPN 10-1000** (1.500 l/min bei 10 bar), Zumischer Z4, GFK-Tank mit bis zu 1.000 l, sechs 20-l-Schaumkanister. Schnellangriff 30 m S32; 14× B75-20, 12× C42-15, 4× Saugschlauch A-1500-K. **Erstangriff einer Staffel**, dazu Vegetationsbrand und Wasserförderung |
+| Kennung | Typ | Baujahr | Fahrgestell · Aufbau | Besatzung | Schwerpunkt | Typische Beladung |
+|---|---|---|---|---|---|---|
+| **5/46-1** | HLF 10 | 2019 | MAN TGL 12.250 BB, 4×2 · Rosenbauer | 1/8 | Erstangriff bei Brand und technischer Hilfe | DIN 14530-26: Pressluftatmer, Löschwasser, hydraulischer Rettungssatz, Stromerzeuger, Tauchpumpe, tragbare Leitern |
+| **5/47-1** | MLF | 2017 | Iveco Daily 70 C 18, 4×4 · Lentner | 1/5 | Erstangriff einer Staffel, Vegetationsbrand, Wasserförderung | DIN 14530-25: 1.000 l Wasser, sechs Schaumkanister zu 20 l, 14 B- und 12 C-Schläuche, vier Saugschläuche |
 
 ### Fahrzeuge in Bakendorp
 
-| Kennung | Typ | Fahrgestell | Aufbau | Besatzung | Typische Beladung |
-|---|---|---|---|---|---|
-| **6/47-1** | MLF | **Iveco Daily 72C18 4×4**, Euro 6, 132 kW (180 PS), Radstand 3.750 mm, 7.500 kg; zulässige Gesamtmasse 3,0 < GM ≤ 7,5 t, **unter 3.000 mm Gesamthöhe darstellbar** | **Magirus**, Team Cab M Integrale, **AluFire3**-Geräteraumsystem; Mannschaftskabine mit Fahrerhaus und Aufbau verbunden | **1/5** | **FPN 10-1000**, Wasserbehälter **1.000 l**. Zwei Atemschutzgeräte im Mannschaftsraum, Dreipunktgurte in Rot, Antirutschboden, LED-Innenbeleuchtung, HMI-Bedieneinheit. **Kompakt und wendig — gebaut für enge Straßenverhältnisse** |
-| **6/19-1** | KLEF | **MB Sprinter 516 CDI KA 4×2**, 120 kW (163 PS) Euro 6, 6.220 × 1.980 × 2.850 mm, Radstand 3.665 mm, **5.000 kg**, Baujahr 2017 | **ITURRI**, Kastenwagen; Innenausbau aus eloxierten Aluminiumprofilen, Boden heckseitig Edelstahl, vorn Alu-Quintett, Trennwand, LED-Geräteraumbeleuchtung | — | **Umweltschutz- und Gefahrgut-Kleineinsätze**: Öl- und Gefahrgutbeladung, **Tierfangsystem mit Transportbox**, Container TP4, Probenahmeset, Kettensäge, Absperrgerätesatz, Öltiger. Dazu **Vegetationsbrand** in Dünen und Salzwiesen |
-| **6/23-1** | TLF 16/25 | **MAN 14.264 MA-LF**, 191 kW (260 PS), 6.871 cm³ | **Metz** | **1/8** (Gruppe) | Pumpe **1.600 l/min bei 8 bar**, **2.400 l Wasser**, 140 l Schaummittel. Stromgenerator 10 kVA, Lichtmast mit zwei Strahlern à 1.000 W. **Das älteste Fahrzeug der Insel** — Ersatz würde eine Fährfahrt bedeuten |
+| Kennung | Typ | Baujahr | Fahrgestell · Aufbau | Besatzung | Schwerpunkt | Typische Beladung |
+|---|---|---|---|---|---|---|
+| **6/47-1** | MLF | 2020 | Iveco Daily 72 C 18, 4×4 · Magirus | 1/5 | Erstangriff in den engen Gassen des Dorfs | DIN 14530-25: zwei Atemschutzgeräte im Mannschaftsraum, 1.000 l Wasser, Schlauch, Armaturen, tragbare Leitern |
+| **6/19-1** | KLEF | 2017 | Mercedes-Benz Sprinter 516 CDI, 4×2 · ITURRI | – | Umweltschutz- und Gefahrgut-Kleineinsätze, Vegetationsbrand in Dünen und Salzwiesen | Öl- und Gefahrgutbeladung, Tierfangsystem mit Transportbox, Probenahmeset, Kettensäge, Absperrgerätesatz, Öltiger |
+| **6/23-1** | TLF 16/25 | 1998 | MAN 14.264 MA-LF · Metz | 1/8 | Löschwasser auf der Insel | 2.400 l Wasser, 140 l Schaummittel, Stromerzeuger, Lichtmast |
 
 ### Fahrzeuge in Holtum
 
-| Kennung | Typ | Fahrgestell | Aufbau | Besatzung | Typische Beladung |
-|---|---|---|---|---|---|
-| **7/45-1** | LHF 16/16 | **MAN 12.232 FA**, Baujahr **1996** | **Ziegler** | **1/8** (Gruppe) | Pumpe **1.600 l/min bei 8 bar**, **1.600 l Wasser**. Seit Indienststellung im Dienst |
-| **7/24-1** | TLF-W — Waldbrand | **Unimog U 5023 4×4** mit **Doppelkabine** | **Schlingmann VARUS 4×4**, **Edelstahl-Aluminium-Verbundbauweise**, kompakter Waldbrandaufbau nach AGBF-Fachempfehlung | 1/5 | **3.000 l** im T-förmigen STT-Tank, zwei **Sicherheitstanks à 230 l**. **Zwei Dachluken mit Hohlstrahlrohren und Werfer, während der Fahrt einsetzbar.** **Sprühdüsen vor allen vier Rädern und am Astabweiser** |
-| **7/12-1** | ELW 1 | **Iveco Daily 70 C 21H A8**, **152 kW**, Radstand **4.350 mm**, 7.300 × 2.300 × 3.250 mm, **7.200 kg** | **Ziegler Z-X Xplore**, Z-Cab | **1+3** | **Ladebordwand bis 1.000 kg**. Führungsstelle vor Ort — **der einzige ELW außerhalb der Städte** |
+| Kennung | Typ | Baujahr | Fahrgestell · Aufbau | Besatzung | Schwerpunkt | Typische Beladung |
+|---|---|---|---|---|---|---|
+| **7/45-1** | LHF 16/16 | 1996 | MAN 12.232 FA · Ziegler | 1/8 | Erstangriff von der Mitte der Siedlung aus | 1.600 l Wasser, Beladung für eine Gruppe |
+| **7/24-1** | TLF-W | 2023 | Mercedes-Benz Unimog U 5023, 4×4 · Schlingmann | 1/5 | Waldbrand, auch während der Fahrt | 3.000 l Wasser, zwei Sicherheitstanks zu 230 l, Hohlstrahlrohre, Werfer |
+| **7/12-1** | ELW 1 | 2023 | Iveco Daily 70 C 21H A8 · Ziegler | 1/3 | Führungsstelle vor Ort bei Suchen und Lagen im Wald | Normbeladung ELW 1: Funk, Lagekarten, Führungsmittel, Warnkleidung |
 
 ### Fahrzeuge in Osterlund
 
-| Kennung | Typ | Fahrgestell | Aufbau | Besatzung | Typische Beladung |
-|---|---|---|---|---|---|
-| **8/44-1** | LF 20 | **Mercedes-Benz SK 1625**, Baujahr **1984** | **Metz** | **1/8** (Gruppe) | **Das älteste Löschfahrzeug des Kreises.** Neun Plätze wie bei jedem LF und HLF — voll besetzt fährt es nie |
-| **8/95-1** | CBRN-Erkundungswagen | **WAS 900** | mobile Mess-Station | 1/1 bis 1/3 | **Kreisfahrzeug**, hier stationiert, weil Osterlund den ganzen Kreis schnell erreicht. Sondersignal Hänsch DBS 5000, Comet S, Hybrid-Frontblitzer, Warnanlage Typ 624, LED-Umfeldbeleuchtung, Rückwarnsystem Sputnik Compact |
+| Kennung | Typ | Baujahr | Fahrgestell · Aufbau | Besatzung | Schwerpunkt | Typische Beladung |
+|---|---|---|---|---|---|---|
+| **8/44-1** | LF 20 | 1984 | Mercedes-Benz SK 1625 · Metz | 1/8 | Erstangriff der Dorfwehr | Beladung für eine Gruppe |
+| **8/95-1** | CBRN-Erkundungswagen | 2023 | Mercedes-Benz Sprinter 519 CDI, Allrad · WAS | 1/1 bis 1/3 | Messen und Erkunden bei Gefahrstoffen im ganzen Kreis, Fahrzeug des Kreises | mobile Messstation, Pressluftatmer in den Sitzen, Markierungsmaterial, Hygienemodul |
 
 ### Warum genau diese Ausstattung
 
@@ -383,9 +384,9 @@ Sie gehören keiner Wehr und tragen deshalb die **Null**, außer denen an der Re
 
 #### Der ELW des Kreisbrandmeisters
 
-| Kennung | Typ | Daten |
-|---|---|---|
-| **0/11-1** | **ELW 1** | **Mercedes-Benz Vito 116 CDI lang**, Ausbau **Binz**, nach **DIN 14507**. 120 kW (163 PS), L 5.200 × B 2.000 × H 2.050 mm, 3.200 kg. **Arbeitstisch für zwei Personen** mit Staufächern, **Funkarbeitsplatz mit Lardis-Touchmonitor und Inomatic-Bedienteil**, Technikfach hinter der linken Schiebetür, ergonomisch angeordnete Funk- und Bedienelemente im Fahrerraum |
+| Kennung | Typ | Baujahr | Fahrgestell · Aufbau | Besatzung | Schwerpunkt | Typische Beladung |
+|---|---|---|---|---|---|---|
+| **0/11-1** | ELW 1 des Kreisbrandmeisters | 2020 | Mercedes-Benz Vito 116 CDI lang · Binz | – | Fahrzeug des Kreisbrandmeisters Sierk, solange kein ELW 2 oder AB Einsatzleitung im Einsatz ist | Normbeladung ELW 1: Funk, Lagekarten, Führungsmittel, Warnkleidung |
 
 **Sierks Fahrzeug**, solange kein **ELW 2** oder **AB Einsatzleitung** im Einsatz ist.
 
@@ -395,22 +396,22 @@ Sie gehören keiner Wehr und tragen deshalb die **Null**, außer denen an der Re
 
 **Vier Fahrzeuge, die bei ihren Nutzern zu Hause stehen.**
 
-| Kennung | Typ | Wer | Daten |
-|---|---|---|---|
-| **0/10-1** | **First Responder / KdoW** | **Jutta Rathmann (46)**, OrgL | **BMW X3 xDrive20d**, Ausbau **Compoint**. 140 kW (190 PS), Allrad, 8-Gang-Automatik. Rauwers Allegiant Signalbalken, Hänsch TFA624, HT Kreuzungsblitz, Heckklappenblitzer, edsc Bedieneinheit, DEFA 230-V-Einspeisung und Heizlüfter, Marderabwehr, Tetra MRT und HRT, LARDIS ONE mini, **Heckausbau mit Schwerlastauszügen und Lagerung für medizinische Beladung**. RAL 3000 |
-| **0/10-2** | **First Responder / KdoW** | **Ralf Tietjen (52)**, OrgL | wie 0/10-1 |
-| **0/10-3** | **KdoW** | **Ihno Fedders (51)**, Holtum — Fachberater Forst und Waldbrand | **Ford Ranger Tremor**, Allrad, Ausbau **Compoint**. **151 kW (205 PS) Diesel**, 10-Gang-Automatik. Hänsch DBS4000 LED-Signalbalken, Sputnik SL Frontblitzer, Sputnik Mini gelb/blau am Heck, **verdeckt verbautes Martin-Presslufthorn**, MRT und HRT mit Funkfreisprechanlage, CARLS Funknavigation, edsc CAN-Bus, DEFA-Einspeisung, Unfalldatenschreiber. **Auch für das EU-Waldbrandmodul im Ausland vorgesehen** |
-| **0/10-4** | **KdoW** | **Andreas Timmen (49)**, Osterlund — Fachberater Landwirtschaft | **Ford Ranger Wildtrak**, Allrad, Automatik, Ausbau **Compoint**. Hänsch DBS5000 Signalbalken, Martin-Presslufthorn, Hänsch Außendurchsage, Digitalfunk, RettBox-Einspeisung, **feste Lagerung der Beladung**. RAL 3000 |
+| Kennung | Typ | Baujahr | Fahrgestell · Aufbau | Besatzung | Schwerpunkt | Typische Beladung |
+|---|---|---|---|---|---|---|
+| **0/10-1** | First Responder / KdoW | 2020 | BMW X3 xDrive20d · Compoint | – | Organisatorische Leitung Rettungsdienst | medizinische Beladung, Funk, Führungsmittel |
+| **0/10-2** | First Responder / KdoW | 2020 | BMW X3 xDrive20d · Compoint | – | Organisatorische Leitung Rettungsdienst | medizinische Beladung, Funk, Führungsmittel |
+| **0/10-3** | KdoW | 2024 | Ford Ranger Tremor · Compoint | – | Fachberater Forst und Waldbrand, Ihno Fedders | Funk, Führungsmittel, Absicherung |
+| **0/10-4** | KdoW | 2023 | Ford Ranger Wildtrak · Compoint | – | Fachberater Landwirtschaft, Andreas Timmen | Funk, Führungsmittel, Absicherung |
 
 **Warum diese vier:** Die OrgL müssen unmittelbar an die Einsatzstelle. Fedders und Timmen wohnen im **Bergland**, wo kein Fahrzeug in der Nähe steht — und ihre Lagen sind Wald, Hochwasser, Sturm und unstete Wege.
 
 #### An der Wache Reetum
 
-| Kennung | Typ | Daten |
-|---|---|---|
-| **1/10-1** | **KdoW schweres Gelände** | **INEOS Grenadier Trialmaster**, Ausbau **WAS/GEWA**. BMW-Reihensechszylinder Diesel, **183 kW (249 PS)**, 2.993 cm³, 550 Nm, ZF8HP76 8-Gang. L 4.895 × B 2.146 × H 2.050 mm. **Bodenfreiheit 264 mm, Wattiefe 800 mm.** DBS850 Warnbalken mit Powerblitz und Arbeitsscheinwerfer, LED-Kreuzungs- und Frontblitz, LED-Heckwarnsystem, HNS Typ 724 im Stoßfänger, Martin-Druckluftsignal. Universaler Heckschrank von außen zugänglich, Schwerlastauszug, 230-V-Heizlüfter mit Thermostat, Unfalldatenschreiber |
-| **1/10-2** | **KdoW** | **VW ID.3**, vollelektrisch, Ausbau **Compoint**. Hänsch DBS5000 Signalbalken, TFA624 Sondersignal, Sputnik Flat Frontblitzer, **Original Martin-Presslufthorn**, edsc CAN-Bus, MRT und HRT. Flächenfolierung **RAL 3024**, Kontur- und Heckwarnmarkierung reflektierend |
-| **1/10-3** | **KdoW** | wie 1/10-2 |
+| Kennung | Typ | Baujahr | Fahrgestell · Aufbau | Besatzung | Schwerpunkt | Typische Beladung |
+|---|---|---|---|---|---|---|
+| **1/10-1** | KdoW, geländegängig | 2024 | INEOS Grenadier Trialmaster · WAS/GEWA | – | Erkundung und Führung in schwerem Gelände | Funk, Führungsmittel, Absicherung |
+| **1/10-2** | KdoW | 2022 | Volkswagen ID.3, elektrisch · Compoint | – | Führungskräfte und Leitstelle | Funk, Führungsmittel, Absicherung |
+| **1/10-3** | KdoW | 2022 | Volkswagen ID.3, elektrisch · Compoint | – | wie 1/10-2 | Funk, Führungsmittel, Absicherung |
 
 **Der Grenadier steht nicht privat**, weil ihn niemand täglich braucht — er wird geholt, wenn die Lage es verlangt.
 
