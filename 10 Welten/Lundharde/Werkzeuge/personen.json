@@ -2,99 +2,99 @@
  {
   "name": "Gabriele Toft",
   "alter": 58,
-  "rolle": "selbst Malerin",
-  "text": "Vorsitzende: Gabriele Toft (58), selbst Malerin, seit zwölf Jahren im Amt.",
+  "rolle": "Vorsitzende des Kunstvereins Lundharde",
+  "text": "ist selbst Malerin und seit zwölf Jahren im Amt.",
   "band": "Bildende_Kunst_der_Lundharde",
   "abschnitt": "2 · Kunstverein Lundharde",
   "kopf": [
    "Bildende Kunst der Lundharde",
    "2 · Kunstverein Lundharde"
   ],
-  "zeile": 24,
-  "art": "text"
+  "zeile": 36,
+  "art": "prosa"
  },
  {
   "name": "Malik Wessels",
   "alter": 52,
-  "rolle": "Inhaber",
-  "text": "Inhaber Malik Wessels (52).",
+  "rolle": "",
+  "text": "Inhaber ist Malik Wessels (52).",
   "band": "Bildende_Kunst_der_Lundharde",
-  "abschnitt": "3 · Galerien",
+  "abschnitt": "3 · Galerien und Läden",
   "kopf": [
    "Bildende Kunst der Lundharde",
-   "3 · Galerien"
+   "3 · Galerien und Läden"
   ],
-  "zeile": 34,
+  "zeile": 44,
   "art": "text"
  },
  {
   "name": "Bente Sörensen",
   "alter": 34,
-  "rolle": "Inhaberin",
-  "text": "Inhaberin Bente Sörensen (34).",
+  "rolle": "",
+  "text": "Inhaberin ist Bente Sörensen (34).",
   "band": "Bildende_Kunst_der_Lundharde",
-  "abschnitt": "3 · Galerien",
+  "abschnitt": "3 · Galerien und Läden",
   "kopf": [
    "Bildende Kunst der Lundharde",
-   "3 · Galerien"
+   "3 · Galerien und Läden"
   ],
-  "zeile": 36,
+  "zeile": 45,
   "art": "text"
  },
  {
   "name": "Frieda Kortmann",
   "alter": 61,
   "rolle": "Malerin",
-  "text": "Atelier im Speicherviertel, seit über zwanzig Jahren am selben Fleck. Großformatige Ölbilder, meist Wattenmeer und Küstenlicht. Mitglied im Kunstverein, regelmäßig auf der Vereinsausstellung.",
+  "text": "hat ihr Atelier seit über zwanzig Jahren am selben Fleck im Speicherviertel. Sie malt große Ölbilder, meist Wattenmeer und Küstenlicht, und stellt regelmäßig im Kunstverein aus.",
   "band": "Bildende_Kunst_der_Lundharde",
-  "abschnitt": "4 · Ateliers und lokale Künstler",
+  "abschnitt": "4 · Künstler und Ateliers",
   "kopf": [
    "Bildende Kunst der Lundharde",
-   "4 · Ateliers und lokale Künstler"
+   "4 · Künstler und Ateliers"
   ],
-  "zeile": 46,
-  "art": "prosa"
- },
- {
-  "name": "Onno Clausen",
-  "alter": 48,
-  "rolle": "Bildhauer",
-  "text": "Werkstatt in einer ehemaligen Scheune bei Langby — Holz und Stein, oft mit maritimen Motiven. Zwei seiner Arbeiten stehen im öffentlichen Raum (siehe Abschnitt 5).",
-  "band": "Bildende_Kunst_der_Lundharde",
-  "abschnitt": "4 · Ateliers und lokale Künstler",
-  "kopf": [
-   "Bildende Kunst der Lundharde",
-   "4 · Ateliers und lokale Künstler"
-  ],
-  "zeile": 48,
-  "art": "prosa"
- },
- {
-  "name": "Kaja Reimers",
-  "alter": 39,
-  "rolle": "Keramikerin",
-  "text": "Kleine Werkstatt im Sülzviertel von Nesborg, verkauft auch über den Kunsthandwerksladen am Boysenhaus.",
-  "band": "Bildende_Kunst_der_Lundharde",
-  "abschnitt": "4 · Ateliers und lokale Künstler",
-  "kopf": [
-   "Bildende Kunst der Lundharde",
-   "4 · Ateliers und lokale Künstler"
-  ],
-  "zeile": 50,
+  "zeile": 52,
   "art": "prosa"
  },
  {
   "name": "Jarne Boysen",
   "alter": 44,
   "rolle": "Drucker und Grafiker",
-  "text": "Radierungen und Linolschnitte, Atelier im Speicherviertel, Tür an Tür mit Kortmann.",
+  "text": "macht Radierungen und Linolschnitte, Tür an Tür mit Frieda Kortmann.",
   "band": "Bildende_Kunst_der_Lundharde",
-  "abschnitt": "4 · Ateliers und lokale Künstler",
+  "abschnitt": "4 · Künstler und Ateliers",
   "kopf": [
    "Bildende Kunst der Lundharde",
-   "4 · Ateliers und lokale Künstler"
+   "4 · Künstler und Ateliers"
   ],
-  "zeile": 52,
+  "zeile": 53,
+  "art": "prosa"
+ },
+ {
+  "name": "Onno Clausen",
+  "alter": 48,
+  "rolle": "Bildhauer",
+  "text": "arbeitet in einer ehemaligen Scheune bei Langby in Holz und Stein, oft mit Motiven von der See. Zwei seiner Arbeiten stehen im öffentlichen Raum.",
+  "band": "Bildende_Kunst_der_Lundharde",
+  "abschnitt": "4 · Künstler und Ateliers",
+  "kopf": [
+   "Bildende Kunst der Lundharde",
+   "4 · Künstler und Ateliers"
+  ],
+  "zeile": 54,
+  "art": "prosa"
+ },
+ {
+  "name": "Kaja Reimers",
+  "alter": 39,
+  "rolle": "Keramikerin",
+  "text": "hat eine kleine Werkstatt im Sülzviertel von Nesborg und verkauft auch im Kunsthandwerksladen am Boysenhaus.",
+  "band": "Bildende_Kunst_der_Lundharde",
+  "abschnitt": "4 · Künstler und Ateliers",
+  "kopf": [
+   "Bildende Kunst der Lundharde",
+   "4 · Künstler und Ateliers"
+  ],
+  "zeile": 55,
   "art": "prosa"
  },
  {
@@ -14360,76 +14360,76 @@
  {
   "name": "Susanne Klang",
   "alter": 44,
-  "rolle": "Leitung Kantorin",
-  "text": "Probe donnerstagabends, Leitung Kantorin Susanne Klang (44).",
+  "rolle": "Kantorin",
+  "text": "leitet die Marienkantorei.",
   "band": "Musikszene_der_Lundharde",
   "abschnitt": "Marienkantorei",
   "kopf": [
    "Musikszene der Lundharde",
-   "2 · Die vier Ensembles im Detail",
+   "2 · Chöre und Ensembles",
    "Marienkantorei"
   ],
-  "zeile": 33,
-  "art": "text"
+  "zeile": 43,
+  "art": "prosa"
  },
  {
   "name": "Christine Sengbusch",
   "alter": 44,
-  "rolle": "Leitung Domkapellmeisterin",
-  "text": "Probe donnerstagabends, Leitung Domkapellmeisterin Christine Sengbusch (44) — dieselbe, die auch die Domsingschule leitet, ein durchgängiger musikalischer Weg vom Kind bis zum erwachsenen Sänger.",
+  "rolle": "Domkapellmeisterin",
+  "text": "leitet Domchor und Domsingschule. Wer als Kind bei ihr anfängt, kann als Erwachsener bei ihr weitersingen.",
   "band": "Musikszene_der_Lundharde",
   "abschnitt": "Domchor Nesborg",
   "kopf": [
    "Musikszene der Lundharde",
-   "2 · Die vier Ensembles im Detail",
+   "2 · Chöre und Ensembles",
    "Domchor Nesborg"
   ],
-  "zeile": 39,
-  "art": "text"
+  "zeile": 55,
+  "art": "prosa"
  },
  {
   "name": "Axel Braun",
   "alter": 55,
-  "rolle": "der eigens aus Reetum zu den Proben pendelt",
-  "text": "Leitung Axel Braun (55), der eigens aus Reetum zu den Proben pendelt.",
+  "rolle": "Leiter des Jazzensembles Nesborg",
+  "text": "wohnt in Reetum und pendelt zu den Proben.",
   "band": "Musikszene_der_Lundharde",
   "abschnitt": "Jazzensemble Nesborg",
   "kopf": [
    "Musikszene der Lundharde",
-   "2 · Die vier Ensembles im Detail",
+   "2 · Chöre und Ensembles",
    "Jazzensemble Nesborg"
   ],
-  "zeile": 45,
-  "art": "text"
+  "zeile": 66,
+  "art": "prosa"
  },
  {
   "name": "Wolfgang Todsen",
   "alter": 64,
-  "rolle": "Vorsitz",
-  "text": "Rund 25 Sänger, überwiegend Männer, Vorsitz Wolfgang Todsen (64).",
+  "rolle": "Vorsitzender des Shantychors Sandhörn",
+  "text": "fährt mit dem Chor einmal im Jahr nach Reetum.",
   "band": "Musikszene_der_Lundharde",
   "abschnitt": "Shantychor Sandhörn",
   "kopf": [
    "Musikszene der Lundharde",
-   "2 · Die vier Ensembles im Detail",
+   "2 · Chöre und Ensembles",
    "Shantychor Sandhörn"
   ],
-  "zeile": 51,
-  "art": "text"
+  "zeile": 77,
+  "art": "prosa"
  },
  {
   "name": "Heiko Fink",
   "alter": 58,
-  "rolle": "",
-  "text": "Leitung: Heiko Fink (58) — selbst früher Feuerwehrmann, heute im Ruhestand, hat die Formalisierung des Orchesters vor drei Jahren angestoßen.",
+  "rolle": "Leiter der Blaskapelle Lundharde",
+  "text": "war Feuerwehrmann, ist im Ruhestand und hat aus dem losen Orchester einen Verein gemacht.",
   "band": "Musikszene_der_Lundharde",
   "abschnitt": "3 · Blaskapelle Lundharde",
   "kopf": [
    "Musikszene der Lundharde",
    "3 · Blaskapelle Lundharde"
   ],
-  "zeile": 71,
-  "art": "text"
+  "zeile": 94,
+  "art": "prosa"
  },
  {
   "name": "Nele Fromm",
@@ -14437,13 +14437,13 @@
   "rolle": "Gesang",
   "text": "",
   "band": "Musikszene_der_Lundharde",
-  "abschnitt": "Leuchtfeuer (Popband, Reetum)",
+  "abschnitt": "Leuchtfeuer",
   "kopf": [
    "Musikszene der Lundharde",
-   "4 · Bands",
-   "Leuchtfeuer (Popband, Reetum)"
+   "4 · Pop und Rock",
+   "Leuchtfeuer"
   ],
-  "zeile": 85,
+  "zeile": 108,
   "art": "tabelle"
  },
  {
@@ -14452,13 +14452,13 @@
   "rolle": "Gitarre",
   "text": "",
   "band": "Musikszene_der_Lundharde",
-  "abschnitt": "Leuchtfeuer (Popband, Reetum)",
+  "abschnitt": "Leuchtfeuer",
   "kopf": [
    "Musikszene der Lundharde",
-   "4 · Bands",
-   "Leuchtfeuer (Popband, Reetum)"
+   "4 · Pop und Rock",
+   "Leuchtfeuer"
   ],
-  "zeile": 86,
+  "zeile": 109,
   "art": "tabelle"
  },
  {
@@ -14467,13 +14467,13 @@
   "rolle": "Bass",
   "text": "",
   "band": "Musikszene_der_Lundharde",
-  "abschnitt": "Leuchtfeuer (Popband, Reetum)",
+  "abschnitt": "Leuchtfeuer",
   "kopf": [
    "Musikszene der Lundharde",
-   "4 · Bands",
-   "Leuchtfeuer (Popband, Reetum)"
+   "4 · Pop und Rock",
+   "Leuchtfeuer"
   ],
-  "zeile": 87,
+  "zeile": 110,
   "art": "tabelle"
  },
  {
@@ -14482,13 +14482,13 @@
   "rolle": "Schlagzeug",
   "text": "",
   "band": "Musikszene_der_Lundharde",
-  "abschnitt": "Leuchtfeuer (Popband, Reetum)",
+  "abschnitt": "Leuchtfeuer",
   "kopf": [
    "Musikszene der Lundharde",
-   "4 · Bands",
-   "Leuchtfeuer (Popband, Reetum)"
+   "4 · Pop und Rock",
+   "Leuchtfeuer"
   ],
-  "zeile": 88,
+  "zeile": 111,
   "art": "tabelle"
  },
  {
@@ -14497,13 +14497,13 @@
   "rolle": "Gesang, Gitarre",
   "text": "",
   "band": "Musikszene_der_Lundharde",
-  "abschnitt": "Sturmflut (Pop-Rock-Band, Nesborg)",
+  "abschnitt": "Sturmflut",
   "kopf": [
    "Musikszene der Lundharde",
-   "4 · Bands",
-   "Sturmflut (Pop-Rock-Band, Nesborg)"
+   "4 · Pop und Rock",
+   "Sturmflut"
   ],
-  "zeile": 98,
+  "zeile": 123,
   "art": "tabelle"
  },
  {
@@ -14512,13 +14512,13 @@
   "rolle": "Gitarre",
   "text": "",
   "band": "Musikszene_der_Lundharde",
-  "abschnitt": "Sturmflut (Pop-Rock-Band, Nesborg)",
+  "abschnitt": "Sturmflut",
   "kopf": [
    "Musikszene der Lundharde",
-   "4 · Bands",
-   "Sturmflut (Pop-Rock-Band, Nesborg)"
+   "4 · Pop und Rock",
+   "Sturmflut"
   ],
-  "zeile": 99,
+  "zeile": 124,
   "art": "tabelle"
  },
  {
@@ -14527,13 +14527,13 @@
   "rolle": "Bass",
   "text": "",
   "band": "Musikszene_der_Lundharde",
-  "abschnitt": "Sturmflut (Pop-Rock-Band, Nesborg)",
+  "abschnitt": "Sturmflut",
   "kopf": [
    "Musikszene der Lundharde",
-   "4 · Bands",
-   "Sturmflut (Pop-Rock-Band, Nesborg)"
+   "4 · Pop und Rock",
+   "Sturmflut"
   ],
-  "zeile": 100,
+  "zeile": 125,
   "art": "tabelle"
  },
  {
@@ -14542,13 +14542,13 @@
   "rolle": "Schlagzeug",
   "text": "",
   "band": "Musikszene_der_Lundharde",
-  "abschnitt": "Sturmflut (Pop-Rock-Band, Nesborg)",
+  "abschnitt": "Sturmflut",
   "kopf": [
    "Musikszene der Lundharde",
-   "4 · Bands",
-   "Sturmflut (Pop-Rock-Band, Nesborg)"
+   "4 · Pop und Rock",
+   "Sturmflut"
   ],
-  "zeile": 101,
+  "zeile": 126,
   "art": "tabelle"
  },
  {
@@ -14557,14 +14557,28 @@
   "rolle": "Keyboard",
   "text": "",
   "band": "Musikszene_der_Lundharde",
-  "abschnitt": "Sturmflut (Pop-Rock-Band, Nesborg)",
+  "abschnitt": "Sturmflut",
   "kopf": [
    "Musikszene der Lundharde",
-   "4 · Bands",
-   "Sturmflut (Pop-Rock-Band, Nesborg)"
+   "4 · Pop und Rock",
+   "Sturmflut"
   ],
-  "zeile": 102,
+  "zeile": 127,
   "art": "tabelle"
+ },
+ {
+  "name": "Kathrin Fiedler",
+  "alter": 46,
+  "rolle": "Geschäftsführerin des Nesborger HV",
+  "text": "Kathrin Fiedler (46), Geschäftsführerin des Nesborger HV, bot die Halle für einen Abend zur Probe an.",
+  "band": "Musikszene_der_Lundharde",
+  "abschnitt": "7 · Lundharde Live",
+  "kopf": [
+   "Musikszene der Lundharde",
+   "7 · Lundharde Live"
+  ],
+  "zeile": 172,
+  "art": "text"
  },
  {
   "name": "Manfred Jessen",

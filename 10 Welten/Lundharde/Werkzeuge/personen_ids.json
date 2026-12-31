@@ -11,7 +11,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "selbst Malerin"
+   "rolle": "Vorsitzende des Kunstvereins Lundharde"
   },
   {
    "id": "LU-P-00002",
@@ -21,7 +21,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Inhaber; Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie"
+   "rolle": "Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie"
   },
   {
    "id": "LU-P-00003",
@@ -31,7 +31,7 @@
    "geburtsjahr": 1992,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Inhaberin; zeigt regionale Nachwuchskünstler"
+   "rolle": "zeigt regionale Nachwuchskünstler"
   },
   {
    "id": "LU-P-00004",
@@ -5934,7 +5934,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Domkapellmeisterin; Leitung Domkapellmeisterin"
+   "rolle": "Domkapellmeisterin"
   },
   {
    "id": "LU-P-00601",
@@ -6111,7 +6111,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kantorin; Leitung Kantorin"
+   "rolle": "Kantorin"
   },
   {
    "id": "LU-P-00620",
@@ -7941,7 +7941,7 @@
    "geburtsjahr": 1971,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "der eigens aus Reetum zu den Proben pendelt"
+   "rolle": "Leiter des Jazzensembles Nesborg"
   },
   {
    "id": "LU-P-00809",
@@ -7951,7 +7951,7 @@
    "geburtsjahr": 1962,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Vorsitzender — fährt mit dem Chor einmal im Jahr nach Reetum; Vorsitz"
+   "rolle": "Vorsitzender des Shantychors Sandhörn; Vorsitzender — fährt mit dem Chor einmal im Jahr nach Reetum"
   },
   {
    "id": "LU-P-00810",
@@ -7960,7 +7960,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Heiko Fink.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Leiter der Blaskapelle Lundharde"
   },
   {
    "id": "LU-P-00811",
@@ -8460,7 +8461,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Sportökonomin"
+   "rolle": "Geschäftsführerin des Nesborger HV; Sportökonomin"
   },
   {
    "id": "LU-P-00861",

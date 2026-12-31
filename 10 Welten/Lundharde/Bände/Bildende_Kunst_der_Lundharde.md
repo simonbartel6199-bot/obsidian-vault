@@ -3,74 +3,94 @@ dokumentart: kanon
 ---
 # Bildende Kunst der Lundharde
 
-Kunstverein, Galerien, Ateliers und lokale Künstler, Kunst im öffentlichen Raum, und der jährliche Kunstmarkt der Lundharde.
+**Zweck:** der Band über Kunstverein, Galerien, Künstler, Kunst im öffentlichen Raum und den Kunstmarkt im Kreis. Die Häuser stehen im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]].
+
+**Gliederung:** 1 Überblick · 2 Kunstverein Lundharde · 3 Galerien und Läden · 4 Künstler und Ateliers · 5 Kunst im öffentlichen Raum · 6 Kunstmarkt der Lundharde · 7 Was quer liegt
 
 ---
 
 ## 1 · Überblick
 
-**Sechs Museen bewahren, eine lebendige Szene erschafft.** Wo Stadtmuseum, Handelsmuseum und Museum 1683 in Reetum, das Mühlenmuseum, das Ozeanografische Museum und Nesborgs Brand- und Feuerwehrmuseum die Vergangenheit zeigen, sind Kunstverein, Galerien und Ateliers der Ort, an dem im Kreis tatsächlich gemalt, gedruckt und gebildhauert wird — Tag für Tag, nicht nur zur Ausstellungseröffnung.
+| Feld | Angabe |
+|---|---|
+| **Verein** | Kunstverein Lundharde, seit 1968, rund 140 Mitglieder |
+| **Galerien** | Galerie Speicherlicht, Galerie am Kai und die Vereinsgalerie, alle in Reetum |
+| **Künstler** | Frieda Kortmann, Onno Clausen, Kaja Reimers, Jarne Boysen |
+| **Kunstmarkt** | 3. Sonntag im September, Marktplatz Reetum |
 
-**Beständigkeit prägt die Szene.** Die Ateliers bleiben oft über Jahrzehnte am selben Ort — eine Szene, die auf Kontinuität und langjährige Beziehungen zwischen Künstlern und Publikum baut.
+**Der Mittelpunkt ist das Speicherviertel in Reetum.** Die hohen, kühlen Räume haben das Licht und die Höhe, die ein Atelier braucht. Mehrere Künstler arbeiten dort Tür an Tür mit Restaurants und Bars, manche seit Jahrzehnten.
 
-**Die Speicherviertel-Höhe wird zum Vorteil.** Die kühlen, hohen Speicherräume, die im Sommer vor der Hitze schützen, bieten genau das Licht und die Raumhöhe, die Ateliers brauchen — mehrere Künstler haben sich dort eingemietet, Tür an Tür mit Restaurants und Bars.
+**Nesborg hat keine eigene Galerie.** Reetum ist 35 Minuten entfernt, und für eine zweite reicht es nicht.
 
 ---
 
 ## 2 · Kunstverein Lundharde
 
-**Gegründet 1968**, Sitz in Reetum, kreisweit aktiv. Rund 140 Mitglieder, davon knapp die Hälfte aktiv ausstellende Künstler, der Rest fördernde Mitglieder.
+| Feld | Angabe |
+|---|---|
+| **Gegründet** | 1968 |
+| **Sitz** | Reetum, aktiv im ganzen Kreis |
+| **Mitglieder** | rund 140, knapp die Hälfte stellt selbst aus, der Rest fördert |
+| **Vereinsgalerie** | im Speicherviertel, meist jeden Monat eine neue Ausstellung |
 
-**Vorsitzende: Gabriele Toft (58)**, selbst Malerin, seit zwölf Jahren im Amt.
+- **Gabriele Toft (58), Vorsitzende des Kunstvereins Lundharde** — ist selbst Malerin und seit zwölf Jahren im Amt.
 
-**Die Vereinsgalerie** im Speicherviertel zeigt wechselnde Ausstellungen, meist monatlich, mit Vernissage am ersten Freitag. Mitglieder können sich für freie Termine bewerben, eine Jury entscheidet.
-
-**Kooperation mit den Schulen:** Kunstunterricht-Projekte, eine jährliche Schülerausstellung im Foyer des Rathauses.
-
----
-
-## 3 · Galerien
-
-**Galerie Speicherlicht** (Reetum, Speicherviertel) — die etablierteste, seit 1994. Inhaber **Malik Wessels (52)**. Schwerpunkt norddeutsche Landschaftsmalerei und Fotografie.
-
-**Galerie am Kai** (Reetum, Kaiviertel) — jünger, seit 2016, kleiner. Inhaberin **Bente Sörensen (34)**. Zeigt vor allem regionale Nachwuchskünstler, wechselnde Ausstellungen alle sechs Wochen.
-
-**Kunsthandwerksladen am Boysenhaus** (Reetum, Marktviertel) — kein reiner Galerieraum, aber fester Verkaufsort für Keramik, Holzarbeiten und kleinere Grafiken lokaler Kunsthandwerker, direkt neben der Touristeninformation.
-
-**Nesborg hat keine eigene Galerie** — die Galerien in Reetum (35 Minuten) und der kleinere Kunstmarkt tragen keine zweite Struktur.
+Eröffnet wird am ersten Freitag im Monat. Für freie Termine können sich die Mitglieder bewerben, eine Jury entscheidet. Mit den Schulen macht der Verein Projekte im Kunstunterricht, und einmal im Jahr zeigt er im Foyer des Rathauses eine Schülerausstellung.
 
 ---
 
-## 4 · Ateliers und lokale Künstler
+## 3 · Galerien und Läden
 
-**Frieda Kortmann (61), Malerin.** Atelier im Speicherviertel, seit über zwanzig Jahren am selben Fleck. Großformatige Ölbilder, meist Wattenmeer und Küstenlicht. Mitglied im Kunstverein, regelmäßig auf der Vereinsausstellung.
+- **Galerie Speicherlicht** — Kaufmannsgasse 4, Reetum (R-58), seit 1994 und die bekannteste im Kreis. Sie zeigt norddeutsche Landschaftsmalerei und Fotografie. Inhaber ist **Malik Wessels (52)**.
+- **Galerie am Kai** — Am Kai 7, Reetum (R-59), seit 2016 und kleiner. Sie zeigt vor allem Nachwuchs aus der Region und wechselt alle sechs Wochen. Inhaberin ist **Bente Sörensen (34)**.
+- **Kunsthandwerksladen am Boysenhaus** — Am Markt 1, Reetum (R-06), gleich neben der Touristeninformation. Hier gibt es Keramik, Holzarbeiten und kleine Grafiken aus dem Kreis.
 
-**Onno Clausen (48), Bildhauer.** Werkstatt in einer ehemaligen Scheune bei Langby — Holz und Stein, oft mit maritimen Motiven. Zwei seiner Arbeiten stehen im öffentlichen Raum (siehe Abschnitt 5).
+---
 
-**Kaja Reimers (39), Keramikerin.** Kleine Werkstatt im Sülzviertel von Nesborg, verkauft auch über den Kunsthandwerksladen am Boysenhaus.
+## 4 · Künstler und Ateliers
 
-**Jarne Boysen (44), Drucker und Grafiker.** Radierungen und Linolschnitte, Atelier im Speicherviertel, Tür an Tür mit Kortmann.
+- **Frieda Kortmann (61), Malerin** — hat ihr Atelier seit über zwanzig Jahren am selben Fleck im Speicherviertel. Sie malt große Ölbilder, meist Wattenmeer und Küstenlicht, und stellt regelmäßig im Kunstverein aus.
+- **Jarne Boysen (44), Drucker und Grafiker** — macht Radierungen und Linolschnitte, Tür an Tür mit Frieda Kortmann.
+- **Onno Clausen (48), Bildhauer** — arbeitet in einer ehemaligen Scheune bei Langby in Holz und Stein, oft mit Motiven von der See. Zwei seiner Arbeiten stehen im öffentlichen Raum.
+- **Kaja Reimers (39), Keramikerin** — hat eine kleine Werkstatt im Sülzviertel von Nesborg und verkauft auch im Kunsthandwerksladen am Boysenhaus.
 
 ---
 
 ## 5 · Kunst im öffentlichen Raum
 
-**Zwei Arbeiten von Onno Clausen:**
-- **„Netzwerfer"** — eine Bronzefigur am Fischmarkt im Kaiviertel, ein Fischer im Wurf erstarrt. Seit 2009, mittlerweile ein beliebter Treffpunkt („Wir treffen uns am Netzwerfer").
-- **„Strandgut"** — eine Steinskulptur aus Treibholz-Formen, am Yachthafen Nesborg, 2018 zum hundertjährigen Bestehen des Hafens aufgestellt.
+| Werk | Wo | Von | Seit |
+|---|---|---|---|
+| **„Netzwerfer“**, Bronze | Fischmarkt, Kaiviertel, Reetum | Onno Clausen | 2009 |
+| **„Strandgut“**, Stein | Yachthafen Nesborg (N-27) | Onno Clausen | 2018 |
+| **Wandbild am Güterschuppen** | Reetum (R-41) | Schüler der Gesamtschule | 2019 |
 
-**Wandmalerei am Güterschuppen** (Reetum, R-41) — ein Wandbild von Schülern der Gesamtschule, 2019 im Rahmen eines Kunstverein-Schulprojekts entstanden: die Geschichte der Eisenbahn in der Lundharde, von der Dampflok bis zum RE 1.
+**„Netzwerfer“** zeigt einen Fischer mitten im Wurf. In Reetum verabredet man sich dort: „Wir treffen uns am Netzwerfer.“
 
-**Kein systematisches Programm** — anders als in manchen Städten gibt es keine feste Quote für Kunst am Bau. Was entsteht, entsteht aus Anlässen: Jubiläen, Schulprojekte, private Stiftungen.
+**„Strandgut“** nimmt die Formen von Treibholz auf und wurde zum hundertjährigen Bestehen des Hafens aufgestellt.
+
+**Das Wandbild** entstand in einem Schulprojekt des Kunstvereins. Es erzählt die Geschichte der Eisenbahn in der Lundharde, von der Dampflok bis zum RE 1.
+
+Eine feste Quote für Kunst am Bau gibt es nicht. Neues entsteht zu Jubiläen, in Schulprojekten oder durch private Stiftungen.
 
 ---
 
 ## 6 · Kunstmarkt der Lundharde
 
-**3. Sonntag im September**, Marktplatz Reetum — bewusst nicht der 2. Sonntag, an dem der Tag des offenen Denkmals liegt. Rund vierzig Stände — Kunstvereinsmitglieder, Galerien, Ateliers und Kunsthandwerker aus dem ganzen Kreis, dazu Gäste aus den Nachbarkreisen.
+| Feld | Angabe |
+|---|---|
+| **Wann** | 3. Sonntag im September |
+| **Wo** | Marktplatz Reetum |
+| **Größe** | rund vierzig Stände |
+| **Wer** | Kunstverein, Galerien, Ateliers und Kunsthandwerker aus dem Kreis, dazu Gäste aus den Nachbarkreisen |
 
-**Bewusst außerhalb der Sommersaison** — nach der Nacht der Museen (Juli) und Lundharde Live (Juli), damit sich die kulturellen Höhepunkte des Jahres nicht ballen.
+Wer will, kann beim Malen zusehen, und mehrere Ateliers im Speicherviertel öffnen an dem Tag ihre Türen. Der Termin liegt mit Absicht spät im Jahr. Im Juli sind schon die Nacht der Museen und Lundharde Live, und am 2. Sonntag im September ist der Tag des offenen Denkmals.
 
-**Live-Malerei und offene Ateliers** ergänzen die Stände: Wer will, kann Künstlern beim Arbeiten zusehen, mehrere Ateliers im Speicherviertel öffnen für den Tag ihre Türen.
+---
 
-**In beiden Jahrbüchern verankert.**
+## 7 · Was quer liegt
+
+**Kunst und Schule.** Der Kunstverein ist in den Schulen, die Schüler sind im Rathaus und am Güterschuppen zu sehen ([[Schulsystem_der_Lundharde|Schulsystem]]).
+
+**Zwei Städte.** Verein, Galerien und Kunstmarkt sind alle in Reetum. Aus Nesborg kommt Kaja Reimers, und auch sie verkauft in Reetum.
+
+**Kunst und Handwerk** stehen auf dem Kunstmarkt nebeneinander. An den Adventswochenenden gibt es im Bürgerhaus am Markt dazu einen eigenen Kunsthandwerkermarkt.

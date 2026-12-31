@@ -8,8 +8,6 @@ alter: 26
 viertel: []
 organisation: []
 rolle: "Keyboard"
-ort: ["[[Nesborg]]"]
-ort_art: "Organisation"
 quelle: ["Musikszene_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -26,4 +24,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - 
 
 ## Fundstellen
-- [[Musikszene_der_Lundharde#Sturmflut (Pop-Rock-Band, Nesborg)]]
+- [[Musikszene_der_Lundharde#Sturmflut]]

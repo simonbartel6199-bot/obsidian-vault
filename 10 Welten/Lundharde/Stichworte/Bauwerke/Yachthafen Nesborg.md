@@ -26,4 +26,5 @@ Baujahr: 20. Jahrhundert · Stil: Zweckbau, Hafenanlage · Standort: Westflanke 
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-27 · Yachthafen Nesborg · B]]
+- [[Bildende_Kunst_der_Lundharde#5 · Kunst im öffentlichen Raum]]
 - [[Stadtbuch_Nesborg#Schiff und Häfen]]

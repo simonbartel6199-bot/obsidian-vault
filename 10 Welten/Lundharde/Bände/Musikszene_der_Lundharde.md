@@ -3,82 +3,105 @@ dokumentart: kanon
 ---
 # Musikszene der Lundharde
 
-Chöre, Ensembles, Bands, Veranstaltungsorte und das jährliche Musikfest — die musikalische Seite des Kreises an einem Ort gesammelt.
+**Zweck:** der Band über Chöre, Ensembles, Bands, ihre Auftrittsorte und das jährliche Musikfest im Kreis. Musikschule und Domsingschule stehen im [[Schulsystem_der_Lundharde|Schulsystem]], die Häuser im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], die Band Walls of Seven hat einen [[Walls_of_Seven|eigenen Band]].
+
+**Gliederung:** 1 Überblick · 2 Chöre und Ensembles · 3 Blaskapelle Lundharde · 4 Pop und Rock · 5 Metal und Hardcore · 6 Wo gespielt wird · 7 Lundharde Live · 8 Was quer liegt · 9 Eine Woche Musik
 
 ---
 
 ## 1 · Überblick
 
-**Vier feste Ensembles, zwei Städte, ein Dorf.** Die Musikszene der Lundharde ist bislang stark kirchlich und traditionell geprägt — drei der vier bestehenden Gruppen sind Chöre, keine einzige spielt zeitgenössische Musik.
+| Gruppe | Wo | Größe | Musik | Probe |
+|---|---|---|---|---|
+| **Marienkantorei** | Marienkirche, Reetum | 70 | Kirchenmusik | donnerstagabends |
+| **Domchor Nesborg** | Dom St. Petri, Nesborg | 55 | Kirchenmusik | donnerstagabends |
+| **Jazzensemble Nesborg** | Kurhaus, Nesborg | 11 | Jazz | montagabends |
+| **Shantychor Sandhörn** | Gasthaus am Kai, Sandhörn | rund 25 | Shantys, Seemannslieder | dienstags |
+| **Blaskapelle Lundharde** | kreisweit | rund 30 | Blasmusik, Märsche, Filmmusik | mittwochabends |
+| **Leuchtfeuer** | Reetum | 4 | deutschsprachiger Pop | |
+| **Sturmflut** | Nesborg | 5 | Pop-Rock | |
+| **Sturmwacht** | Der Bunker, Norderhavn | 4 | Metal | |
+| **Kellerkind** | Der Bunker, Norderhavn | 3 | Hardcore | |
+| **Walls of Seven** | Langby | 5 | Old-School-Deathcore | |
 
-| Gruppe | Ort | Größe | Genre |
-|---|---|---|---|
-| Marienkantorei | Reetum, Marienkirche | 70 | Kirchenmusik (Passion, Advent) |
-| Domchor Nesborg | Nesborg, Dom | 55 | Kirchenmusik, einziger auswärts singender Chor |
-| Jazzensemble Nesborg | Nesborg, Kurhaus | 11 | Jazz |
-| Shantychor Sandhörn | Sandhörn, Gasthaus am Kai | 25 | Shanty, Seemannslieder |
+**Bekannt sind vor allem die vier alten Gruppen:** Marienkantorei, Domchor, Jazzensemble und Shantychor. Hinter ihnen stehen Kirche, Kurbetrieb oder ein ganzes Dorf. Die Bands organisieren sich selbst und spielen, wo man sie lässt.
 
-**Was fehlt, bevor wir weitermachen:** eine Blaskapelle als echter Verein (bisher nur informell im Kurpark), jede Form von Band- oder Popmusik, ein fester Veranstaltungsort für zeitgenössische Musik, und ein gemeinsames Ereignis, das die ganze Szene einmal im Jahr zusammenbringt.
-
-**Die Grundspannung, die das Kapitel prägt:** Traditionelle, institutionell getragene Musik (Kirche, Kurbetrieb) ist bestens versorgt — junge, selbstorganisierte Musik hat im Kreis bislang praktisch keinen Platz.
-
-**Richtig etabliert und über kleine Szenen hinaus bekannt sind nur diese vier** — alles Weitere, was in diesem Dokument entsteht, ist kleiner, informeller und lokaler.
+**Einen Konzertsaal gibt es im Kreis nicht.** Gesungen und gespielt wird in Kirchen, im Kurhaus, im Bürgerhaus, in Kneipen und in einer alten Lagerhalle.
 
 ---
 
-## 2 · Die vier Ensembles im Detail
+## 2 · Chöre und Ensembles
 
 ### Marienkantorei
 
-**70 Sängerinnen und Sänger**, größter Chor der Stadt, Träger die evangelische Kirchengemeinde St. Marien. Probe donnerstagabends, Leitung **Kantorin Susanne Klang (44)**.
+| Feld | Angabe |
+|---|---|
+| **Träger** | evangelische Kirchengemeinde St. Marien, Reetum |
+| **Größe** | 70 Sängerinnen und Sänger, der größte Chor der Stadt |
+| **Probe** | donnerstagabends |
 
-**Ihr fester Jahresrhythmus:** Passionskonzert vor Ostern, Adventskonzert im Dezember — beide gelten als Höhepunkte im Reetumer Kulturkalender, oft ausverkauft. Dazwischen wenig öffentlicher Auftritt, nur der übliche Gottesdienstgesang.
+- **Susanne Klang (44), Kantorin** — leitet die Marienkantorei.
+
+Das Jahr hat zwei Höhepunkte, das Passionskonzert vor Ostern und das Adventskonzert, das seit Jahren ausverkauft ist. Dazwischen singt die Kantorei im Gottesdienst.
 
 ### Domchor Nesborg
 
-**55 Sänger**, aus der Domsingschule herausgewachsen, Träger das Domkapitel. Probe donnerstagabends, Leitung **Domkapellmeisterin Christine Sengbusch (44)** — dieselbe, die auch die Domsingschule leitet, ein durchgängiger musikalischer Weg vom Kind bis zum erwachsenen Sänger.
+| Feld | Angabe |
+|---|---|
+| **Träger** | Domkapitel |
+| **Größe** | 55 Sänger, aus der Domsingschule hervorgegangen |
+| **Probe** | donnerstagabends |
 
-**Der einzige Chor, der auch auswärts singt** — Einladungen zu Domkonzerten in anderen Bistümern, was ihm im Kreis den Ruf als „bester Chor" einbringt, nicht unbedingt zur Freude der Marienkantorei.
+- **Christine Sengbusch (44), Domkapellmeisterin** — leitet Domchor und Domsingschule. Wer als Kind bei ihr anfängt, kann als Erwachsener bei ihr weitersingen.
+
+Der Domchor ist der einzige Chor im Kreis, der auch auswärts singt, auf Einladung zu Domkonzerten in anderen Bistümern. Er gilt als der beste des Kreises, und die Marienkantorei hört das nicht gern.
 
 ### Jazzensemble Nesborg
 
-**Elf Leute**, proben montagabends im Kurhaus, in der Wandelhalle. Leitung **Axel Braun (55)**, der eigens aus Reetum zu den Proben pendelt.
+| Feld | Angabe |
+|---|---|
+| **Größe** | elf Leute |
+| **Probe** | montagabends in der Wandelhalle des Kurhauses (N-21) |
 
-**Spielt bei Kurkonzerten und städtischen Terminen** — eher Hintergrundmusik für Kurgäste als eigenständiges Konzertprogramm, was die Mitglieder selbst gelegentlich bedauern. Der Anspruch, einmal ein eigenes Abendkonzert zu spielen, kursiert seit Jahren, ohne dass es bisher dazu kam.
+- **Axel Braun (55), Leiter des Jazzensembles Nesborg** — wohnt in Reetum und pendelt zu den Proben.
+
+Das Ensemble spielt bei Kurkonzerten und städtischen Terminen, meist als Hintergrund für Kurgäste. Die Mitglieder bedauern das selbst. Von einem eigenen Abendkonzert reden sie seit Jahren, stattgefunden hat es nie.
 
 ### Shantychor Sandhörn
 
-**Rund 25 Sänger, überwiegend Männer**, Vorsitz **Wolfgang Todsen (64)**. Singt bei Ortsfesten, auf der Fähre zum Saisonstart, und einmal im Jahr in Reetum.
+| Feld | Angabe |
+|---|---|
+| **Größe** | rund 25 Sänger, überwiegend Männer |
+| **Probe** | dienstags im Gasthaus am Kai |
 
-**Die Reetum-Fahrt** ist informell zu einer festen Tradition geworden — sie treten dort meist am Fischerkai im Yachthafen auf, ohne große Ankündigung, einfach weil sich das über die Jahre so eingespielt hat. Die Reetumer kennen die Termine inzwischen und kommen gezielt vorbei.
+- **Wolfgang Todsen (64), Vorsitzender des Shantychors Sandhörn** — fährt mit dem Chor einmal im Jahr nach Reetum.
 
-### Wo sich die vier begegnen
+Der Chor singt bei Ortsfesten und zum Saisonstart auf der Fähre.
 
-**So gut wie nie direkt** — unterschiedliche Trägerschaften, unterschiedliche Städte, unterschiedliche Genres. Die einzige regelmäßige Berührung ist die Shantychor-Fahrt nach Reetum, die zufällig manchmal mit einem Marienkantorei-Termin zusammenfällt, ohne dass beide je gemeinsam aufgetreten wären.
+**Tradition:** Einmal im Jahr singt der Chor in Reetum, meist am Fischerkai im Yachthafen. Angekündigt wird das nicht groß, aber die Reetumer kennen den Termin inzwischen und kommen gezielt vorbei.
 
 ---
 
 ## 3 · Blaskapelle Lundharde
 
-**Formalisiert, was bisher nur als „gelegentliches Blasorchester" im Kurpark-Musikpavillon lief.** Rund 30 Mitglieder, kreisweit zusammengesetzt — nicht an eine einzelne Stadt gebunden, was sie von den anderen drei Ensembles unterscheidet.
+| Feld | Angabe |
+|---|---|
+| **Träger** | eigener Verein seit drei Jahren, vorher ein loses Blasorchester |
+| **Größe** | rund 30 Mitglieder aus dem ganzen Kreis |
+| **Probe** | mittwochabends, abwechselnd in Reetum und in Nesborg |
+| **Auftritte** | im Sommer sonntagnachmittags am Musikpavillon im Kurpark, Nesborg |
 
-**Fester Auftrittsort:** der Musikpavillon im Kurpark, Sonntagnachmittage im Sommer, wie bisher schon informell üblich — nur jetzt mit echtem Vereinsstatus, festem Programm und Ankündigung im Lundharder Boten statt einfach spontan.
+- **Heiko Fink (58), Leiter der Blaskapelle Lundharde** — war Feuerwehrmann, ist im Ruhestand und hat aus dem losen Orchester einen Verein gemacht.
 
-**Woher die Mitglieder kommen:** ein guter Teil aus den Spielmannszügen der Feuerwehren — mehrere Feuerwehrleute aus Reetum und den Dörfern spielen dort mit, eine in Deutschland übliche Verbindung zwischen Blasmusik und Feuerwehr, die sich hier organisch fortsetzt.
-
-**Probe:** mittwochabends, abwechselnd im Reetumer und im Nesborger Proberaum, damit keine Seite den weiteren Weg hat.
-
-**Leitung:** Heiko Fink (58) — selbst früher Feuerwehrmann, heute im Ruhestand, hat die Formalisierung des Orchesters vor drei Jahren angestoßen.
-
-**Repertoire:** klassische Blasmusik, Marschmusik, im Sommer auch ein moderner Filmmusik-Querschnitt — inzwischen der am besten besuchte Termin der ganzen Reihe. Was als Versuch begann, jüngeres Publikum in den Kurpark zu locken, hat sich zum echten Publikumsmagneten entwickelt: Familien bringen Picknickdecken mit, die Bänke reichen an diesen Sonntagen längst nicht mehr aus, und der Musikpavillon füllt sich weit über den üblichen Kreis der Stammgäste hinaus.
+Ein guter Teil der Mitglieder kommt aus den Spielmannszügen der Feuerwehren in Reetum und den Dörfern. Gespielt werden klassische Blasmusik und Märsche, im Sommer dazu ein Querschnitt durch die Filmmusik. Der sollte jüngere Leute in den Kurpark locken und ist heute der bestbesuchte Termin der Reihe. Familien bringen Picknickdecken mit, weil die Bänke nicht reichen.
 
 ---
 
-## 4 · Bands
+## 4 · Pop und Rock
 
-### Leuchtfeuer (Popband, Reetum)
+### Leuchtfeuer
 
-**Vier Mitglieder**, proben im Übungsraum über der Turnerschaft-Halle. Deutschsprachiger Pop, gelegentlich Coverversionen bei Stadtfesten, ein paar eigene Stücke, die auf Kreisebene bekannt sind, ohne dass je etwas daraus geworden wäre.
+Vier Leute aus Reetum, die deutschsprachigen Pop spielen und bei Stadtfesten auch einmal covern. Geprobt wird im Übungsraum über der Halle der Turnerschaft. Ein paar eigene Stücke kennt man im Kreis, weiter hinaus hat es keines geschafft.
 
 | Name | Alter | Rolle |
 |---|---|---|
@@ -87,11 +110,13 @@ Chöre, Ensembles, Bands, Veranstaltungsorte und das jährliche Musikfest — di
 | Svea Isele | 23 | Bass |
 | Malik Klug | 25 | Schlagzeug |
 
-**Auftritte:** Stadtfest, gelegentlich das Hafenfest, einmal im Jahr ein eigenes kleines Konzert im Bürgerhaus am Markt — meist zeitgleich mit einer Musikschulveranstaltung, was für Terminkonflikte um den Saal sorgt.
+**Auftritte:** Stadtfest, gelegentlich Hafenfest, dazu einmal im Jahr ein eigenes kleines Konzert im Bürgerhaus am Markt.
 
-### Sturmflut (Pop-Rock-Band, Nesborg)
+**Konflikt:** Das Konzert im Bürgerhaus fällt meist auf denselben Abend wie eine Veranstaltung der Musikschule, und beide wollen den Saal.
 
-**Fünf Mitglieder**, deutlich rockiger als Leuchtfeuer, textlich oft um Küste und Wetter — der Bandname ist Programm. Proben in einer alten Werkstatt im Sülzviertel.
+### Sturmflut
+
+Fünf Leute aus Nesborg, deutlich rockiger als Leuchtfeuer, mit Texten über Küste und Wetter. Geprobt wird in einer alten Werkstatt im Sülzviertel.
 
 | Name | Alter | Rolle |
 |---|---|---|
@@ -101,55 +126,71 @@ Chöre, Ensembles, Bands, Veranstaltungsorte und das jährliche Musikfest — di
 | Rasmus Oswald | 24 | Schlagzeug |
 | Wencke Preuss | 26 | Keyboard |
 
-**Auftritte:** vor allem Nesborger Kneipen, ein fester Termin beim Sommerfest im Kurpark — nicht am Musikpavillon selbst, sondern auf einer improvisierten Bühne am Rand, bewusst getrennt vom eher konservativen Blaskapelle-Publikum.
-
-### Die Metal-Szene
-
-**Klein, aber es gibt sie — konzentriert um drei Bands und einen eigenen Auftrittsort.**
-
-**Der Bunker** — eine kleine Location in einer ehemaligen Lagerhalle am Rand von Norderhavn, in der auch geprobt wird. Platz für rund 50 Leute, keine erhöhte Bühne, keine Absperrung zwischen Musikern und Publikum — wer vorne steht, steht direkt neben der Band. Architektur und Innenraum im Detail im *Gebäudeführer der Lundharde*, K-30.
-
-**Sturmwacht** — vier Mitglieder, härter, textlich oft an nordische Mythologie angelehnt. Regelmäßige Auftritte im Bunker, solide besucht.
-
-**Kellerkind** — drei Mitglieder, jünger, roher, kaum über das erste Demo hinausgekommen — und trotzdem die Band mit den am besten besuchten Abenden im Bunker. Reiner Hardcore, roher Sound, keine Kompromisse: Die Band selbst springt von der nicht vorhandenen Bühnenkante direkt in die Crowd, Circle Pits und Moshpits sind Standard, nicht Ausnahme. Genau diese Kompromisslosigkeit zieht Leute aus dem ganzen Kreis an, die bei den saubereren Pop- und Rockbands nie auftauchen würden.
-
-**Walls of Seven** — fünfköpfig (plus gelegentliche Verstärkung), alter Old-School-Deathcore statt modernem, episch-komponiertem Sound. Unregelmäßige Auftritte, dafür klar die größte Fanbase der drei Bands. Vollständig dokumentiert in *[[Walls_of_Seven|Walls of Seven]]*.
-
-**Auftrittsorte darüber hinaus praktisch nicht vorhanden** — kein anderer Club im Kreis bucht Metal oder Hardcore. Der Bunker ist die einzige feste Anlaufstelle, informell über Mundpropaganda beworben, mit einem harten Kern an Stammgästen aus beiden Städten und den nahen Dörfern.
-
-**Wie sie zueinanderstehen:** Die beiden Pop/Rock-Bands und die Metal-Szene kennen sich kaum — unterschiedliche Generationen, unterschiedliche Orte, unterschiedliches Publikum. Kein Konflikt, einfach zwei Welten, die sich selten kreuzen.
+**Auftritte:** vor allem in Nesborger Kneipen, dazu jedes Jahr beim Sommerfest im Kurpark. Dort spielt die Band auf einer improvisierten Bühne am Rand, mit Absicht weit weg vom Musikpavillon und vom Publikum der Blaskapelle.
 
 ---
 
-## 5 · Musikveranstaltungsorte
+## 5 · Metal und Hardcore
 
-**Kein einziger dedizierter Konzertsaal im ganzen Kreis** — jede Musik findet in Räumen statt, die eigentlich für etwas anderes gebaut wurden.
+Die Szene ist klein. Sie besteht aus drei Bands und einem Ort, dem **Bunker** in Norderhavn. In die ehemalige Lagerhalle an der Werftstraße 1 (K-30) passen rund fünfzig Leute. Es gibt keine erhöhte Bühne und keine Absperrung, wer vorne steht, steht neben der Band. Kein anderer Club im Kreis bucht Metal oder Hardcore. Beworben wird nur über Mundpropaganda, und der harte Kern der Gäste kommt aus beiden Städten und den nahen Dörfern.
 
-| Ort | Wo | Wer tritt dort auf |
-|---|---|---|
-| **Marienkirche** | Reetum | Marienkantorei |
-| **Dom St. Petri** | Nesborg | Domchor Nesborg |
-| **Kurhaus, Wandelhalle** | Nesborg | Jazzensemble Nesborg |
-| **Gasthaus am Kai** | Sandhörn | Shantychor Sandhörn |
-| **Musikpavillon** | Kurpark, Nesborg | Blaskapelle Lundharde |
-| **Bürgerhaus am Markt** | Reetum | Leuchtfeuer (jährliches Konzert), Musikschule |
-| **Nesborger Kneipen, Kurpark-Sommerfest** | Nesborg | Sturmflut |
-| **Der Bunker** | ehemalige Lagerhalle, Norderhavn | Sturmwacht, Kellerkind, Walls of Seven |
+**Sturmwacht** — vier Mitglieder, die Texte sind oft an die nordische Mythologie angelehnt. Die Band probt im Bunker und tritt dort regelmäßig auf, die Abende sind solide besucht.
 
-**Die Nesborg-Arena** — die einzige Halle im Kreis mit genug Platz für ein großes Konzert, und den größten Teil des Jahres reine Handballhalle. Jahrzehntelang hat keine musikalische Veranstaltung genug Publikum angezogen, um sie zu rechtfertigen; Musik lief höchstens als Nebensache bei Vereinsfeiern. **Einmal im Jahr ist das anders** — siehe *Lundharde Live* im nächsten Kapitel.
+**Kellerkind** — drei Mitglieder, jünger und roher, reiner Hardcore. Über das erste Demo ist die Band kaum hinausgekommen, trotzdem sind ihre Abende im Bunker die vollsten. Circle Pits und Moshpits gehören dazu, und die Musiker springen selbst mitten in die Menge. Auch Kellerkind probt im Bunker.
 
-**Die Lücke, die bleibt:** Außerhalb dieses einen Juli-Wochenendes gibt es keinen Ort im Kreis, der für alle Genres gleichermaßen passt. Jedes Ensemble und jede Band hat ihren eigenen Raum, und keiner dieser Räume wurde für Musik gebaut.
+**[[Walls_of_Seven|Walls of Seven]]** — fünf Mitglieder, Old-School-Deathcore, Proberaum in einer Garage in Langby. Die Band tritt unregelmäßig auf und hat die größte Fanbase der drei.
 
 ---
 
-## 6 · Lundharde Live
+## 6 · Wo gespielt wird
 
-**Der erste Versuch, die Nesborg-Arena für ein kreisweites Musikfest zu nutzen** — einzelne Konzerte gab es dort vorher schon, etwa am Kirchweih-Samstag, aber Lundharde Live ist der einzige Tag im Jahr, an dem die ganze Szene, traditionell und jung, tatsächlich denselben Raum teilt.
+| Ort | Wer dort auftritt |
+|---|---|
+| **Marienkirche**, Reetum | Marienkantorei |
+| **Bürgerhaus am Markt**, Reetum (R-08) | Musikschule, einmal im Jahr Leuchtfeuer |
+| **Dom St. Petri**, Nesborg (N-01) | Domchor |
+| **Kurhaus, Wandelhalle**, Nesborg (N-21) | Jazzensemble, Kurkonzerte bei Regen |
+| **Musikpavillon im Kurpark**, Nesborg | Blaskapelle |
+| **Kneipen in Nesborg** | Sturmflut |
+| **Gasthaus am Kai**, Sandhörn | Shantychor |
+| **Der Bunker**, Norderhavn (K-30) | Sturmwacht, Kellerkind, Walls of Seven |
+| **Nesborg-Arena** (N-28) | Lundharde Live, einzelne Konzerte |
 
-**Fester Termin: 4. Samstag im Juli** — mitten in der eigentlichen Sommerpause der Arena, da die Handballsaison des Nesborger HV erst im September beginnt und im Mai endet. Entstanden aus einer eher zufälligen Initiative: Kathrin Fiedler, Geschäftsführerin des Nesborger HV, bot die Halle testweise für einen Abend an, nachdem beim Kreisfest wieder einmal jemand beklagt hatte, dass es keinen Ort für „richtige" Konzerte gebe.
+**Die Nesborg-Arena** ist die einzige Halle im Kreis mit genug Platz für ein großes Konzert. Sie steht seit 2016 und ist fast das ganze Jahr Handballhalle. Außer Lundharde Live gibt es dort nur einzelne Konzerte, etwa am Kirchweih-Samstag.
 
-**Der Ablauf:** Nachmittags die traditionelle Seite — Blaskapelle Lundharde, Auszüge aus dem Repertoire von Marienkantorei und Domchor, das Jazzensemble. Abends übernehmen Leuchtfeuer und Sturmflut die Hauptbühne. Den Abschluss machen kurze, extra dafür organisierte Gastauftritte aller drei Bunker-Bands — Sturmwacht, Kellerkind und Walls of Seven.
+---
 
-**Wie gut es funktioniert:** Unterschiedlich. Manche Jahre bleibt das ältere Publikum bis zum Abend, manche Jahre leert sich die Halle nach dem Nachmittagsprogramm fast komplett, bevor die Bands anfangen. Der Shantychor war noch nie dabei — Sandhörn liegt vielen zu weit für einen Tagesausflug, der schon am Nachmittag beginnt.
+## 7 · Lundharde Live
 
-**Warum es trotzdem jedes Jahr wieder stattfindet:** Weil es der einzige Tag ist, an dem überhaupt der Versuch unternommen wird, den Kreis musikalisch als Ganzes zu zeigen — auch wenn er dieses Ziel nie ganz erreicht.
+| Feld | Angabe |
+|---|---|
+| **Wann** | 4. Samstag im Juli, in der Sommerpause des Handballs |
+| **Wo** | Nesborg-Arena (N-28) |
+| **Nachmittags** | Blaskapelle, Marienkantorei, Domchor, Jazzensemble |
+| **Abends** | Leuchtfeuer und Sturmflut, zum Schluss Sturmwacht, Kellerkind und Walls of Seven |
+
+Es ist das einzige kreisweite Musikfest. Angefangen hat es, als auf dem Kreisfest wieder einmal jemand klagte, es gebe keinen Ort für „richtige“ Konzerte. **Kathrin Fiedler (46), Geschäftsführerin des Nesborger HV,** bot die Halle für einen Abend zur Probe an.
+
+Wie gut es läuft, hängt vom Jahr ab. Manchmal bleiben die Älteren bis zum Abend, manchmal ist die Halle nach dem Nachmittag fast leer, bevor die erste Band anfängt. Der Shantychor war noch nie dabei. Vielen in Sandhörn ist der Weg zu weit für einen Tag, der schon am Nachmittag beginnt.
+
+---
+
+## 8 · Was quer liegt
+
+**Alt und jung treffen sich einmal im Jahr.** Pop, Rock und Metal kennen sich kaum, die Chöre und Ensembles treten nie gemeinsam auf. Streit gibt es keinen, man hat nur nichts miteinander zu tun. Bei Lundharde Live stehen alle bis auf den Shantychor am selben Tag in derselben Halle.
+
+**Zwei Chöre, ein Abend.** Marienkantorei und Domchor proben beide donnerstags. Wer in beiden singen wollte, könnte es nicht.
+
+**Feuerwehr und Blasmusik.** Die Blaskapelle lebt von den Spielmannszügen der Wehren, und auch ihr Leiter war Feuerwehrmann.
+
+**Kinder lernen woanders.** Die Musikschule in Reetum unterrichtet Instrumente, die Domsingschule in Nesborg Gesang. Beide stehen im [[Schulsystem_der_Lundharde|Schulsystem]].
+
+**Der Bote** kündigt die Auftritte der Blaskapelle an. Vom Bunker erfährt man nur, wenn man jemanden kennt.
+
+---
+
+## 9 · Eine Woche Musik
+
+**Montagabends** probt der Jazz in der Wandelhalle, **dienstags** singt das Gasthaus am Kai in Sandhörn. **Mittwochs** hat die Blaskapelle Probe, in der einen Woche in Reetum, in der nächsten in Nesborg, damit keine Seite immer den weiteren Weg hat. **Donnerstags** wird in der Marienkirche und in Nesborg zur gleichen Zeit geprobt.
+
+**Sonntagnachmittags** liegen im Sommer die Picknickdecken vor dem Musikpavillon.

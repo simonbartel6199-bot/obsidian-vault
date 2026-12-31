@@ -29,5 +29,6 @@ Baujahr: um 1480 · Stil: Spätgotik, Backstein · Standort: Nordfront des Markt
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-08 · Bürgerhaus am Markt · B]]
+- [[Musikszene_der_Lundharde#6 · Wo gespielt wird]]
 - [[Schulsystem_der_Lundharde#Musikschule Reetum]]
 - [[Stadtbuch_Reetum#Rund um den Platz]]

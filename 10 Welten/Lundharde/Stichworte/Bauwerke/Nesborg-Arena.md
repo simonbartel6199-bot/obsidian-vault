@@ -29,4 +29,6 @@ Baujahr: 2016 · Stil: moderne Sportarena · Standort: an der Landstraße, neben
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-28 · Nesborg-Arena · A]]
+- [[Musikszene_der_Lundharde#6 · Wo gespielt wird]]
+- [[Musikszene_der_Lundharde#7 · Lundharde Live]]
 - [[Stadtbuch_Nesborg#An der Landstraße]]
