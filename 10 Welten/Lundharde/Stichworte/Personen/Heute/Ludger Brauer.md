@@ -8,7 +8,7 @@ alter: 58
 viertel: []
 organisation: []
 rolle: "Leiter des Seniorenzentrums Am Wall in Reetum"
-quelle: ["Gesundheits_und_Sozialwesen_der_Lundharde"]
+quelle: ["Gesundheits_und_Sozialwesen_der_Lundharde", "Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ludger Brauer
@@ -19,9 +19,11 @@ tags: [lundharde, stichwort, person, entwurf]
 58 Jahre · Leiter des Seniorenzentrums Am Wall in Reetum
 
 ## Stichworte
+- Leitung: Ludger Brauer (58)
 
 ## Verbunden mit
-- [[Am Wall]] · [[Reetum]]
+- [[Am Wall]] · [[Reetum]] · [[Seniorenzentrum Am Wall (Reetum)]]
 
 ## Fundstellen
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#7 · Pflege und Sterbebegleitung]]
+- [[Gebaeudefuehrer_der_Lundharde#R-47 · Seniorenzentrum Am Wall · C]]

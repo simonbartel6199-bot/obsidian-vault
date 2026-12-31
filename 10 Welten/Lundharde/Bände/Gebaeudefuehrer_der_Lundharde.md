@@ -1362,7 +1362,7 @@ Ehemaliges Wirtschaftsgebäude des Hospitals, passend zur Hospitalstiftung St. J
 
 *Baujahr: 17./18. Jahrhundert als Kaufmannshaus, Umbau zum Pflegeheim · Stil: Barock · Standort: Am Wall · Adresse: Am Wall 1*
 
-Diele und Obergeschosse zu Wohnbereichen umgebaut, Garten zum ehemaligen Hof hin. **70 Plätze**, städtisch getragen. Leitung: Ernst Fall (58).
+Diele und Obergeschosse zu Wohnbereichen umgebaut, Garten zum ehemaligen Hof hin. **70 Plätze**, städtisch getragen. Leitung: Ludger Brauer (58).
 
 ---
 

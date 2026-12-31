@@ -23,7 +23,7 @@ Baujahr: 17./18. Jahrhundert als Kaufmannshaus, Umbau zum Pflegeheim · Stil: Ba
 - Diele und Obergeschosse zu Wohnbereichen umgebaut, Garten zum ehemaligen Hof hin
 
 ## Verbunden mit
-- [[Reetum]] · [[Ernst Fall]] · [[Am Wall]]
+- [[Reetum]] · [[Ludger Brauer]] · [[Am Wall]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-47 · Seniorenzentrum Am Wall · C]]
