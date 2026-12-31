@@ -1,0 +1,412 @@
+---
+dokumentart: kanon
+---
+# Kurzprofile Umfeld Simon Bartel
+
+**Zweck:** die Kurzprofile der Familie und des Freundeskreises von Simon Bartel: seine Eltern Vanessa und Frédéric Bartel, dazu Henrik Jacobsen, Maïka Robin, Ricky Trickle, Cole Bobby, Cariad Leone und Rangi Tamihana.
+
+**Es regelt nicht:** Simon selbst ([[Vollprofil_Simon_Bartel II|Vollprofil Simon Bartel]]), Josefine Moulin ([[Vollprofil_Josefine_Moulin II|Vollprofil Josefine Moulin]]) und ihr Umfeld ([[Kurzprofile_Umfeld_Josefine_Moulin II|Kurzprofile Umfeld Josefine Moulin]]), die Wechselwirkung zwischen den Figuren ([[Privates_Netz_Firbrook II|Privates Netz Firbrook]], [[Privates_Netz_Firbrook_Umfeld II|Privates Netz Firbrook · Umfeld]], [[Oertliche_Netze II|Örtliche Netze]]) und die Organisationen, in denen sie Dienst tun ([[Organisationsband_Feuerwehr II|Organisationsband Feuerwehr]], [[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]]).
+
+**Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(Entwurf)* für noch nicht Bestätigtes, *(offen)* für Ungeklärtes.
+
+---
+
+## Übersicht
+
+*(Entwurf)*
+
+| Person | Alter | Zuordnung | Tiefenstufe |
+|---|---|---|---|
+| Vanessa Bartel, geb. Guthrie | 46 | Simons Mutter | mittel |
+| Frédéric Bartel | 48 | Simons Vater | mittel |
+| Henrik Jacobsen | 27 | Freund aus der Jugendfeuerwehr; Gruppenführer an der Hauptwache | mittel |
+| Maïka Robin | 26 | Freundin seit der Kindheit; Freie evangelische Gemeinde | mittel |
+| Ricky Trickle | 29 | Freundin aus dem Rennteam; Fahrerin der Startnummer 87 | mittel |
+| Cole Bobby | 30 | Renningenieur der Startnummer 87 | knapp |
+| Cariad Leone | 22 | Fahrerin der Startnummer 11, die Simon als Renningenieur betreut | mittel |
+| Rangi Tamihana | 29 | Kamerad aus der Wehr; Kollege von Simons Mutter | knapp |
+
+---
+
+## Vanessa Bartel
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 46 |
+| **Wohnort** | kleines hellblaues Haus in der Bunten Reihe, Fischerwiek; mit ihrem Mann |
+| **Zuordnung** | Simons Mutter |
+| **Beruf** | Straßenbahnfahrerin bei den Verkehrsbetrieben |
+| **Körpergröße** | 1,75 m |
+| **Beziehungsstatus** | verheiratet mit Frédéric Bartel |
+
+### II · Erscheinung und Auftreten
+
+Vanessa ist 1,75 m groß und wiegt 75 kg, eine füllige Sanduhrfigur, an der sich das Volumen gleichmäßig verteilt; bei ihrer Größe wirkt das stattlich und in sich stimmig. Der Oberkörper ist überall gleich voll. Die Brust ist sehr groß, Körbchengröße F bis G, länglich und rund zugleich, mit einer deutlichen Lücke am Brustbein, sodass sich die Brüste ohne BH nicht berühren. Der Po ist voluminös und rund, und auch die Beine haben eine natürliche, weiche Fülle.
+
+Das Gesicht ist oval, mit vollen, weichen Konturen, einer Andeutung von Wangengruben und kleinen Grübchen, und es lässt sie deutlich jünger aussehen, als sie ist. Die Augen sind braun und rund, nur ein wenig mandelförmig, darüber liegen gerade, dunkelblonde Brauen mit klarer Kontur. Die Nase ist eine leichte Stupsnase mit runder Spitze, die Lippen sind klein und herzförmig. Die Haut ist hell und warm im Ton, mit vereinzelten Muttermalen und kleinen Unreinheiten am ganzen Körper. Das Haar ist weißblond, am Ansatz etwas dunkler, glatt und schulterlang; meistens bindet sie es zum Pferdeschwanz, manchmal trägt sie es offen oder in zwei eng am Kopf geflochtenen Zöpfen *(veränderlich)*.
+
+Sie schaut freundlich und aufgeschlossen in die Welt.
+
+### III · Wesen
+
+Vanessa hat Humor und Gelassenheit, und beides hat Simon von ihr.
+
+### IV · Beruf und Alltag
+
+Sie fährt Straßenbahn bei den [[Themenband_Nahverkehr II#2 · Die Verkehrsbetriebe|Verkehrsbetrieben]], in wechselnden Diensten. Auf dem Weg dorthin läuft Thrash Metal, im Führerstand ist sie die Ruhe selbst. Streiten sich hinter ihr zwei um einen Sitzplatz, reicht eine trockene Durchsage, und der Wagen lacht.
+
+### V · Herkunft und Familie
+
+Vanessa ist eine geborene Guthrie. Mit achtzehn bekam sie Simon, ihr einziges Kind. Ihre Eltern: *(offen)*.
+
+### VI · Rolle im Gefüge
+
+Simons erste Metalplatte stand in ihrem Regal, und sie will sie seit Jahren zurückhaben. An seinen Rennwochenenden nimmt sie mit Frédéric die Hündin Gojira. Manchmal fährt Simon abends in der Bahn mit, in der sie vorne im Führerstand sitzt. Rangi Tamihana fährt ebenfalls Straßenbahn, und so weiß jeder der beiden ständig etwas über Simon, das er lieber für sich behalten hätte.
+
+Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Fischerwiek II|Örtliche Netz Fischerwiek]].
+
+### VII · Eigenheiten
+
+- Kommt an Weihnachten im Bandshirt in die weiße Kirche.
+
+---
+
+## Frédéric Bartel
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 48 |
+| **Wohnort** | kleines hellblaues Haus in der Bunten Reihe, Fischerwiek; mit seiner Frau |
+| **Zuordnung** | Simons Vater |
+| **Beruf** | Briefträger in der Fischerwiek |
+| **Beziehungsstatus** | verheiratet mit Vanessa Bartel |
+
+### II · Erscheinung und Auftreten
+
+*(offen)*
+
+### III · Wesen
+
+Frédéric merkt, wer Hilfe braucht. Von ihm hat Simon das frühe Aufstehen, das Aufschieben und den Sturkopf.
+
+### IV · Beruf und Alltag
+
+Er ist [[Themenband_Infrastruktur II#8 · Telefon, Internet und Post|Briefträger]] und bringt die Post mit dem Rad durch die Fischerwiek, von Gartentor zu Gartentor. Um sechs steht er beim Sortieren, und seine Runde könnte mittags vorbei sein, nur bleibt er an jedem zweiten Tor stehen. Manchmal trägt er auch die Einkäufe mit hinein.
+
+### V · Herkunft und Familie
+
+Mit zwanzig wurde er Vater. Simon ist sein einziges Kind. Seine Eltern: *(offen)*.
+
+### VI · Rolle im Gefüge
+
+Simon ist der Erste in der Familie bei der Feuerwehr, und Frédéric erzählt es an jedem Gartentor. An den Rennwochenenden nimmt er mit Vanessa die Hündin Gojira.
+
+Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Fischerwiek II|Örtliche Netz Fischerwiek]].
+
+### VII · Eigenheiten
+
+- Lässt seine eigene Post tagelang ungeöffnet liegen.
+
+---
+
+## Vanessa und Frédéric · Gemeinsam
+
+*(Entwurf)*
+
+**Das Haus.** Sie wohnen noch immer in dem kleinen hellblauen Haus mit dem Apfelbaum im Vorgarten, in dem Simon aufgewachsen ist ([[Viertelband_Fischerwiek II#In der Bunten Reihe|Viertelband Fischerwiek]]).
+
+**Die Zettel.** Beide mussten im Morgengrauen aus dem Haus, und ihre Dienste wechselten ständig. Deshalb lief das Familienleben über Zettel auf dem Küchentisch, und wer zuletzt ging, schrieb etwas Albernes darunter. So schreiben sie sich bis heute.
+
+**Mit Simon.** Sie wurden jung Eltern und haben vieles einfach ausprobiert, und zu dritt geht es eher zu wie in einer Wohngemeinschaft. Ab und zu kommt er zum Essen, und der Hund bekommt dann unter dem Tisch mehr, als er soll. Dazwischen gehen Sticker und kurze Nachrichten hin und her. An Weihnachten kommen die beiden mit in die weiße Kirche.
+
+**Wie sie sich kennengelernt haben:** *(offen)*
+
+---
+
+## Henrik Jacobsen
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 27 |
+| **Wohnort** | Kirchacker; mit seiner Partnerin |
+| **Zuordnung** | Simons Freund aus der Jugendfeuerwehr |
+| **Beruf** | Zimmerer bei einem Betrieb in Kirchacker |
+| **Beziehungsstatus** | vergeben |
+| **Zugehörigkeiten** | Freiwillige Feuerwehr der Stadt, Hauptwache, Gruppenführer |
+
+### II · Erscheinung und Auftreten
+
+Henrik ist mittelgroß und sehnig, hat ein offenes Gesicht mit hellen Augen, blonde Locken und einen kurzen, etwas rötlichen Bart *(veränderlich)*.
+
+### III · Wesen
+
+*(offen)*
+
+### IV · Beruf und Alltag
+
+Er arbeitet als Zimmerer, im selben Betrieb lernt Iker Domínguez. Bei der Wehr ist er Brandmeister und Gruppenführer, Maschinist, auch an der Drehleiter, führt die Motorkettensäge und gehört zu den drei Leuten für den Vorbeugenden Brandschutz, die bei der Abnahme des Weihnachtsmarkts mitgehen ([[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband Feuerwehr]], [[Personenband_Feuerwehr II|Personenband Feuerwehr]]).
+
+### V · Herkunft und Familie
+
+*(offen)*
+
+### VI · Rolle im Gefüge
+
+Henrik kam 2011 zur Jugendfeuerwehr. Simon war schon zwei Jahre dabei und zeigte ihm, wo der Kakao steht. Heute sind beide Gruppenführer an der Hauptwache. Rücken sie zusammen aus, sitzen sie meistens auf demselben Löschfahrzeug; dann führt einer, und der andere fährt oder geht im Trupp mit. Tagsüber treffen sie sich auf den Dächern von Kirchacker. Henrik pfeift, und Simon errät das Lied absichtlich falsch.
+
+Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Kirchacker II|Örtliche Netz Kirchacker]].
+
+### VII · Eigenheiten
+
+- Pfeift bei der Arbeit, auch unter Atemschutz, wo es nur er selbst hört.
+
+---
+
+## Maïka Robin
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 26 (geboren 11. November 2000) |
+| **Wohnort** | Fischerhaus an der Netzgasse, Altwiek, Fischerwiek; zur Miete, allein |
+| **Zuordnung** | Simons Freundin seit der Kindheit; hält den Kindergottesdienst der Freien evangelischen Gemeinde |
+| **Beruf** | Lehrerin an der Grundschule Fischerwiek, seit 2026 fest |
+| **Körpergröße** | 1,72 m |
+| **Beziehungsstatus** | Single |
+
+### II · Erscheinung und Auftreten
+
+Maïka ist 1,72 m groß und wiegt 74 kg, eine Mischung aus Dreieck und Sanduhr, mit etwas schmaleren Schultern, einer schmalen Taille und weichen Hüften; sie steht fest auf beiden Füßen und hält sich sehr feminin. Ihre Brust ist mittelgroß, Körbchengröße C bis D, sehr weich und länglich, mit hohem Ansatz direkt unter den Schlüsselbeinen und einem sehr breiten Dekolleté; sie liegt weit auseinander und flach auf dem Brustkorb und hängt deutlich. Der Bauch ist weich und gleichmäßig. Ihr Po ist breit und weich gerundet, mit dem meisten Volumen in der Mitte, weit nach außen über beide Hälften und mit einer breiten, runden Unterkante zu den Oberschenkeln; die Oberschenkel sind mäßig voll, mit einer kleinen Lücke dazwischen. Unter der Kleidung trägt sie einen aufreizenden Balconette-BH und einen hoch geschnittenen Slip. Das Gesicht ist oval bis rautenförmig, mit breiten Jochbeinen und sanft zulaufendem Kinn, mandelförmigen, leicht nach außen schwingenden Augen in strahlendem Smaragdgrün unter braunen, sanft geschwungenen Brauen, einer Nase mit gezeichnetem Rücken und leicht angehobener, runder Spitze und schmalen, breiten Lippen; ihr Blick ist entspannt und ein wenig geheimnisvoll. Die Haut ist hell und rosig gebräunt, mit feinen hellen Sommersprossen im Gesicht und Pigmentflecken über den ganzen Körper. Das Haar ist dunkelblond und kinnlang, oben glatt, unten wellig *(veränderlich)*, und meist zu einem strengen, glatten, halbhohen Dutt gesteckt.
+
+Im Alltag trägt sie Jeans mit hoher Taille und weitem Bein, eng anliegende Rippstrick-Oberteile mit Karree-Ausschnitt, die sie in den Bund steckt, kurze Strickjacken und Chelsea-Boots, im Winter einen kurzen Teddymantel in Creme und eine dünne Goldkette mit einem kleinen Kreuz. Sonntags in der Kirche trägt sie Wickelkleider in Midilänge, smaragdgrün wie ihre Augen, weinrot oder mit kleinen Blumen, die ihre Taille betonen, dazu Stiefeletten mit kleinem Absatz. Sie spricht langsam und tief und wird leiser statt lauter, wenn sie will, dass alle zuhören.
+
+### III · Wesen
+
+Maïka ist ruhig, geduldig und so ausgeglichen, dass andere neben ihr zur Ruhe kommen; vor ihrer dritten Klasse wird sie nie laut. Ihr Widerspruch: Vor dreißig Kindern erzählt sie mit zehn Stimmen, vor drei Erwachsenen der Gemeinde bekommt sie kein Wort heraus, und die Abkündigungen überlässt sie immer anderen. Ihr Wunsch: das alte Boot aus dem Schuppen hinter ihrem Haus, eines von 1927, wieder flottzumachen und einmal damit auf die Firwater zu fahren.
+
+### IV · Beruf und Alltag
+
+Maïka unterrichtet an der Grundschule Fischerwiek im Schulzentrum ([[Themenband_Bildung II|Themenband Bildung]]), eine dritte Klasse, Deutsch, Religion und Musik. Fehlt ihr für den Sonntag eine Figur, spielt Simon sie. Sonntags um halb elf hält sie den Kindergottesdienst in der weißen Kirche am Steinarplatz ([[Themenband_Kirchen_und_Glaube II#6 · Die Freie evangelische Gemeinde|Themenband Kirchen und Glaube]]). Im Dezember hilft Maïka Robin mit Caitlin Hayes beim Luciafest der Grundschule.
+
+### V · Herkunft und Familie
+
+Maïka ist 2000 geboren, als Tochter einer Vermessungstechnikerin im Bauamt, die im Trupp von Keren Gauvin misst, und eines Dachdeckers; sie hat zwei jüngere Brüder, Zwillinge. Als Kind gehörte sie zur Nachbarschaft von Simon. Wo genau sie aufgewachsen ist und wo die Eltern heute wohnen: *(offen)*. Nach dem Abitur 2019 an den MacCorquodale-Schulen studierte Maïka Lehramt an Grundschulen außerhalb des Tals, machte 2024 den Master und danach das Referendariat an der Grundschule Fischerwiek; seit Anfang 2026 ist sie dort fest.
+
+### VI · Rolle im Gefüge
+
+Für Simon ist Maïka die Freundin, mit der er über Glauben reden kann, ohne dass es feierlich wird. Sie gehörte zu den Kindern, die ihn damals in die weiße Kirche mitnahmen. Heute erzählt sie dort die Geschichten, und braucht sie einen Esel, einen Drachen oder einen störrischen Propheten, spielt er ihn mit unbewegter Miene.
+
+Man begegnet ihr in ihrem Klassenzimmer, an der Netzgasse und sonntags vorn in der weißen Kirche mit der Ukulele. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Fischerwiek II|Örtliche Netz Fischerwiek]].
+
+### VII · Eigenheiten
+
+- Hat für jede Figur eine eigene Stimme; den Wal aus der Jona-Geschichte wünschen sich die Kinder so oft, dass sie ihn inzwischen auch in Geschichten unterbringt, in denen er nichts zu suchen hat.
+- Spielt die Ukulele nicht besonders gut und sagt, den Kindern falle das nicht auf.
+- Schickt Simon sonntags um neun eine Sprachnachricht in der Stimme der Figur, die er heute spielen soll.
+
+---
+
+## Ricky Trickle
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 29 |
+| **Wohnort** | Main Street, Candlewick |
+| **Zuordnung** | Simons Freundin aus dem Rennteam |
+| **Beruf** | Kfz-Mechatronikerin in der Werkstatt von Morcant Griffin, Candlewick |
+| **Körpergröße** | 1,74 m |
+| **Zugehörigkeiten** | Firglen Racing, Fahrerin der Startnummer 87 |
+
+### II · Erscheinung und Auftreten
+
+Ricky ist 1,74 m groß und wiegt 65 kg, schlank und ausgewogen gebaut, mit einer sanften Sanduhrform und Armen und Beinen, die im Verhältnis zum Oberkörper lang sind. Die Brust hat Körbchengröße C, ist flach-rund, fest und athletisch und setzt tief am Brustkorb an; zum Dekolleté hin verläuft sie gerader, und zwischen den Brüsten bleibt durchgehend ein Abstand von drei bis fünf Zentimetern. Der Bauch ist ganz flach und weich, ohne sichtbare Muskeln, Beckenknochen und Rippenansatz deuten sich nur an. Die Hüfte schließt sanft an und lädt seitlich kaum aus. Der Po beginnt hoch am unteren Rücken, läuft nach unten schmaler zu, mehr V als Pfirsich, lädt seitlich wenig aus und ist nach hinten eher flach; der Übergang zu den Oberschenkeln sitzt hoch und geht weich in die Gesäßfalte über. Die Beine sind schlank, mit einer breiten Lücke zwischen den Oberschenkeln, und verjüngen sich gleichmäßig bis zu den feinen Knöcheln. Die Arme sind lang und schlank, die Finger schmal und langgliedrig, die Nägel sauber gerundet, Hände und Füße gut proportioniert.
+
+Das Gesicht ist weich, oval bis leicht herzförmig, mit hoher Stirn, sanft ausgeprägten Wangen und einem fein zulaufenden Kinn. Die Augen sind mandelförmig und strahlend smaragdgrün, mit langen Wimpern und einem aufmerksamen, verspielten Blick, die Brauen mittelstark und natürlich geschwungen. Die Nase ist schmal und gerade mit weich gerundeter Spitze. Die Lippen sind schmal und bogenförmig, die untere etwas voller, und um den Mund liegt etwas jugendlich Freundliches mit einer trockenen Kante. Die Haut ist hell und rosig, feinporig und glatt, mit einigen Pigmentflecken und dunklen Muttermalen, die sich über Gesicht und Körper verstreuen. Das Haar ist dunkelblond, vollkommen glatt und reicht bis zum Bauchnabel, mit einem präzisen Mittelscheitel *(veränderlich)*.
+
+Unter der Kleidung trägt sie feine Lingerie aus zarter, halb durchsichtiger Leavers-Spitze mit filigranen, grafischen Borten: einen Balconette-BH mit tiefen, offenen Cups und einen Spitzenstring im selben Design, mit hohen Beinausschnitten aus weicher, elastischer Borte.
+
+Sie hält sich aufrecht, elegant, feminin und selbstbewusst.
+
+### III · Wesen
+
+Ricky sagt ohne Umweg, was sie denkt. Sie verliert ungern gegen Cariad Leone und jubelt trotzdem bei jedem ihrer Siege am lautesten. Ihr Wunsch: einmal eine ganze Saison ohne Kratzer am „Tomcat“.
+
+### IV · Beruf und Alltag
+
+Unter der Woche richtet sie die Autos des Dorfes. Bei Firglen Racing fährt sie den Audi RS 3 LMS TCR „Tomcat“ mit der Startnummer 87 und schraubt vor jedem Rennen selbst mit ([[Vereinsbuch_Motorsport II#3.2 · Firglen Racing, Candlewick|Vereinsbuch Motorsport]]).
+
+### V · Herkunft und Familie
+
+Ricky kommt aus Candlewick. Ihre Familie: *(offen)*.
+
+### VI · Rolle im Gefüge
+
+Drückt sich Simon vor etwas, sagt sie es ihm, und er nimmt es ihr nicht übel. Steht nach dem Training ihre Kurve mit Kreide am Werkstatttor, malt er etwas daneben, das ihr nicht weiterhilft. Mit Cole Bobby, ihrem Renningenieur, stimmt sie den „Tomcat“ ab. Morcant Griffin ist ihr Chef und der Leiter des Rennteams.
+
+Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Candlewick II|Örtliche Netz Candlewick]].
+
+### VII · Eigenheiten
+
+- Schreibt nach jedem Training mit Kreide ans Werkstatttor, in welcher Kurve sie noch Zeit verliert, und wischt es erst weg, wenn es stimmt.
+
+---
+
+## Cole Bobby
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 30 (geboren 26. Mai 1996) |
+| **Wohnort** | Main Street, Candlewick |
+| **Zuordnung** | Simons Gegenüber bei Firglen Racing |
+| **Beruf** | Fahrzeugingenieur in der Werkstatt von Morcant Griffin, Candlewick |
+| **Zugehörigkeiten** | Firglen Racing, Renningenieur der Startnummer 87 |
+
+### II · Erscheinung und Auftreten
+
+Cole ist mittelgroß und schlank, hat dunkelblondes, kurzes Haar *(veränderlich)*, braune Augen und einen kurzen Dreitagebart *(veränderlich)*. An der Rennstrecke trägt er Teamkleidung, Headset und meistens eine Baseballkappe. Er wirkt gelassen und konzentriert und spricht ruhig und präzise.
+
+### III · Wesen
+
+Cole ist pragmatisch, technisch versiert und hat einen trockenen Humor. Unter Druck bleibt er sachlich und arbeitet Probleme systematisch ab. Er nimmt seine Arbeit ernst, sich selbst dagegen selten. Fehler ärgern ihn länger, als er nach außen zeigt.
+
+### IV · Beruf und Alltag
+
+Cole ist Fahrzeugingenieur in Morcant Griffins Werkstatt und betreut bei Firglen Racing den Audi RS 3 LMS TCR „Tomcat“ mit der Startnummer 87. An Rennwochenenden kümmert er sich um die Fahrzeugabstimmung, wertet Telemetriedaten aus und spricht über den Boxenfunk mit Ricky Trickle ([[Vereinsbuch_Motorsport II#3.2 · Firglen Racing, Candlewick|Vereinsbuch Motorsport]]).
+
+### V · Herkunft und Familie
+
+Cole stammt aus einer Familie mit nordamerikanischen Wurzeln und ist in Candlewick aufgewachsen. Sein Interesse an Fahrzeugtechnik entstand bereits in seiner Jugend.
+
+### VI · Rolle im Gefüge
+
+Simon zeigte ihm eine Auswertung seiner eigenen Runden aus dem Simulator, und Cole ließ ihn bei Testfahrten an die echten Daten. Seit der Saison 2025 betreut Cole die 87 und Simon die 11. Sie streiten über Zehntelsekunden und teilen danach den letzten Kaffee. Mit Ricky Trickle verbindet ihn eine vertrauensvolle Zusammenarbeit mit Anspielungen auf *Top Gun*, und am Boxenfunk unterhalten sich die beiden grundsätzlich auf Englisch.
+
+Man begegnet ihm vor allem in der Boxengasse, am Kommandostand und in der Werkstatt. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Candlewick II|Örtliche Netz Candlewick]].
+
+### VII · Eigenheiten
+
+- Wird von Ricky am Funk Goose genannt.
+- Nennt Ricky im Gegenzug Maverick.
+- Reagiert auf Funksprüche mit trockenem Humor.
+- Kennt die Eigenheiten des Audi mit der Startnummer 87 sehr genau.
+
+---
+
+## Cariad Leone
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 22 (geboren 25. Februar 2004) |
+| **Wohnort** | ausgebautes Dachgeschoss im Haus ihrer Eltern am Hang, Candlewick |
+| **Zuordnung** | Fahrerin bei Firglen Racing; Simon ist ihr Renningenieur |
+| **Beruf** | Physiotherapeutin in der Kuranlage, Klosterbrunn, seit Herbst 2026 |
+| **Körpergröße** | 1,65 m |
+| **Beziehungsstatus** | Single |
+| **Zugehörigkeiten** | Firglen Racing, Startnummer 11; Automobilclub Salzpass |
+
+### II · Erscheinung und Auftreten
+
+Cariad ist 1,65 m groß und wiegt etwa 64 kg, eine leichte Sanduhrfigur, die von vorn und von hinten schmal wirkt und im Profil deutliche Kurven zeigt. Die Brust ist voll, rundlich bis leicht tropfenförmig, mit der meisten Fülle in der Mitte und unten; sie setzt breit am Brustkorb an, ragt deutlich nach vorn und lädt zu den Seiten aus. Unten und außen ist sie gleichmäßig gerundet: Die Unterseite schließt in einem vollen, weichen Bogen an den Brustkorb an, und die Außenseite wölbt sich von vorn gesehen ein Stück über ihn hinaus. Innen liegen die Ansätze weit auseinander, und das Dekolleté steigt weich und gefüllt an. Der Bauch ist sehr flach, dabei weich und entspannt, der Nabel sitzt ein wenig nach rechts und nach oben versetzt. Der Po ist klassisch pfirsichförmig, voll und rund nach hinten gewölbt und ganz weich, Muskeln und Knochen zeichnen sich kaum ab. Er setzt sehr hoch am unteren Rücken an, verläuft in einer senkrecht geschwungenen Linie nach unten und geht fließend in die Oberschenkel über; die Spalte ist sehr tief und so breit, dass sich die Ränder nicht berühren. Zwischen den Oberschenkeln bleibt eine ausgeprägte Lücke. Arme und Beine sind etwas voller und passen zum übrigen Körper, Hände, Finger, Füße und Zehen sind wohlproportioniert.
+
+Das Gesicht ist oval mit einem zarten herzförmigen Einschlag, das Kinn klein und abgerundet, die Kieferlinie sehr weich. Die Augen sind bernsteinfarben, groß, offen und mandelförmig, mit leicht aufschwingenden Winkeln und einem warmen, freundlichen Blick, die Wimpern normal lang und dicht, die Brauen schmal, in sanftem Bogen und klar gezeichnet. Die Nase ist klassisch geformt mit einer leichten Tendenz zur Stupsnase, die Lippen sind voll und sanft geschwungen, und weil die Mundwinkel ein wenig nach oben zeigen, scheint sie immer leicht zu lächeln. Die Haut ist olivfarben und dunkel gebräunt, mit einem auffälligen Muttermal; wo es sitzt: *(offen)*. Das Haar ist bernsteinfarben mit sehr dunklem Ansatz, brustlang, normal dicht, sanft gestuft und leicht gewellt, mit Seitenscheitel *(veränderlich)*; unter dem Helm trägt sie es zu einem tiefen Zopf.
+
+Unter der Kleidung trägt sie feine Spitzenlingerie, einen Balconette-BH und einen Stringtanga mit Blütenspitze.
+
+In der Kuranlage trägt sie die weiße Praxiskleidung, Hose und Poloshirt, und weiße Laufschuhe. Privat trägt sie vor allem die rote Teamjacke von Firglen Racing, kurz geschnitten und immer offen, darunter ein schmales Bustier, dazu eine hoch geschnittene, weite Baggy-Jeans, im Sommer kurze Hotpants; die Jacke zieht sie auch im Winter nicht aus. An der Strecke trägt sie den Rennanzug, oben offen und um die Hüfte geknotet, solange sie nicht im Wagen sitzt. Sie bewegt sich schnell und federnd und redet schnell, mit Händen, die beim Erzählen eine Kurve nach der anderen nachfahren.
+
+### III · Wesen
+
+Cariad ist ehrgeizig, direkt und sehr jung in ihrer Ungeduld. Sie will gewinnen und sagt es; die Serie will sie gewinnen, bevor Morcant Griffin aufhört, und das sagt sie auch ihm. Wird es eng, ein Dreher in der ersten Runde, ein Motor, der im Training aussetzt, wird sie nicht laut, sondern genau: Sie schreibt auf, was passiert ist, Runde für Runde, und erst danach flucht sie. Ihr Widerspruch: Auf der Strecke kennt sie keine Rücksicht und keinen Zentimeter Platz für andere, und nach dem Rennen knetet sie denselben Fahrern die Nacken, die sie eben in der Schikane abgedrängt hat. Was sie nicht zeigt: dass sie vor jedem Start einmal zum Kommandostand hinüberschaut, ob Simon das Headset schon aufhat, weil sie sich dann ruhiger fühlt. Sie lernt gern, von jedem, der etwas besser kann, und gibt es zu. Mit Patienten in der Kuranlage ist sie überraschend geduldig, als hätte sie ihre ganze Ungeduld für die Strecke aufgehoben; die älteren Kurgäste fragen nach „der Kleinen mit den Bernsteinaugen“. Ihr Humor ist schnell und frech, und über eine verpatzte Runde kann sie am Abend schon lachen. Ihr Wunsch: einmal mit Firglen Racing ein Rennen der großen Serien am Ring fahren, wie Griffin es sich wünscht, und dann mit Simon am Funk.
+
+### IV · Beruf und Alltag
+
+Cariad arbeitet seit Herbst 2026 als Physiotherapeutin in der Kuranlage in Klosterbrunn ([[Gebaeudefuehrer II#ST-59 · Kuranlage · **A**|Gebäudeführer, ST-59]]): Rücken, Knie und Schultern der Kurgäste, Bewegungsbad am Vormittag, Einzeltermine am Nachmittag. Die Ausbildung hat sie von 2023 bis 2026 an einer Berufsfachschule außerhalb des Tals gemacht, die praktischen Einsätze in der Kuranlage und im Krankenhaus. Sie fährt morgens um sieben mit dem Auto von Candlewick hinunter und ist gegen halb fünf fertig. An den Abenden vor einem Rennwochenende sitzt sie in Morcant Griffins Werkstatt an der Main Street und schaut zu, wie am Wagen geschraubt wird; die Saison läuft von Juni bis September, drei Läufe am Ring mit je zwei Rennen ([[Vereinsbuch_Motorsport II#3.2 · Firglen Racing, Candlewick|Vereinsbuch Motorsport]]). Erreichbar ist sie nach der Arbeit sofort, an Rennwochenenden gar nicht.
+
+### V · Herkunft und Familie
+
+Cariad ist 2004 in Candlewick geboren und am Hang aufgewachsen, als einziges Kind. Ihr Vater ist Lackierer in Morcant Griffins Werkstatt, ihre Mutter führt Gruppen durch das Schaubergwerk; die Großmutter kam aus Wales und hat ihr den Namen gegeben. Als Kind saß sie nach der Schule in der Werkstatt zwischen den Karosserien, mit zwölf fuhr sie in der Kartjugend des Automobilclubs auf der Kartbahn im Fahrerlager, und mit sechzehn führte sie, wie jedes Kind aus Candlewick einmal, die erste Gruppe durch den Stollen. Abitur machte sie 2023 an den MacCorquodale-Schulen. Seit 2025 fährt sie für Firglen Racing. Die Eltern stehen bei jedem Rennen in Griffins Box, der Vater mit einem Lappen für den Lack, die Mutter mit belegten Broten für das ganze Team.
+
+### VI · Rolle im Gefüge
+
+Für Simon ist Cariad die Fahrerin, deren Auto er betreut. Als sie zur Saison 2025 ins Team kam, übernahm er die 11. Sie sagt, seine Stimme am Funk werde immer ruhiger, je knapper es wird. Im Teamchat schreibt sie die Rundenzeiten und er die Memes, und sie teilt die Rennbilder schneller als er selbst. Für Morcant Griffin ist sie die Fahrerin, mit der er noch etwas gewinnen will; er nennt sie seit dem Kart „die Kleine vom Lackierer“, und sie lässt es nur ihm durchgehen. Ricky Trickle ist die Teamkollegin, die sie schlagen will und die bei ihren Siegen am lautesten jubelt. Mit Élodie Thibodeau, die für Racing Neelville im Cuprennen fährt, steht sie im Fahrerlager oft nebeneinander, und die beiden vergleichen nach jedem Lauf ihre Rundenzeiten. In der Boxengasse kennt sie jeder, weil sie nach dem Rennen die Nacken behandelt, auch die der Gegner. Man begegnet ihr in der Kuranlage, in der Werkstatt an der Main Street, im Fahrerlager am Ring und abends am Hang in Candlewick. Sie weiß die Startaufstellung jedes Rennens der letzten zwei Jahre, aus ihrem kleinen Heft. Fehlt sie, fährt die 11 nicht. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Candlewick II|Örtliche Netz Candlewick]].
+
+### VII · Eigenheiten
+
+- Schreibt die Startaufstellung jedes Rennens in ein kleines Heft, mit Wetter und Reifendruck, und liest sie vor dem nächsten Rennen laut vor, wie die elf Namen am Stollen.
+- Verteilt vor jedem Rennen an die Fahrer der anderen Teams Termine für danach, „für den Nacken“.
+- Wärmt sich vor dem Start die Hände an Simons Thermosbecher mit der heißen Schokolade und gibt ihn halb leer zurück.
+- Fährt im Alltag so vorsichtig, dass ihre Mutter sie auslacht.
+- Fährt beim Erzählen jede Kurve mit der Hand nach, auch beim Abendessen.
+- Der Name, den sie ihrem Audi mit der Startnummer 11 gegeben hat: *(offen)*
+
+---
+
+## Rangi Tamihana
+
+*(Entwurf)*
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 29 |
+| **Wohnort** | Kirchacker; mit Frau und Kind |
+| **Zuordnung** | Simons Bekannter aus der Wehr |
+| **Beruf** | Straßenbahnfahrer bei den Verkehrsbetrieben |
+| **Beziehungsstatus** | verheiratet |
+| **Zugehörigkeiten** | Freiwillige Feuerwehr der Stadt, Hauptwache, Truppführer |
+
+### II · Erscheinung und Auftreten
+
+Rangi ist mittelgroß und kräftig, mit einem breiten Gesicht, dunklen Augen und schwarzen Locken bis zum Kinn, die er im Dienst zusammenbindet *(veränderlich)*.
+
+### III · Wesen
+
+*(offen)*
+
+### IV · Beruf und Alltag
+
+Er fährt im Schichtdienst Straßenbahn ([[Themenband_Nahverkehr II#2 · Die Verkehrsbetriebe|Themenband Nahverkehr]]). Bei der Wehr ist er seit 2015, heute als Löschmeister und Truppführer, Maschinist und Bootsführer, und führt die Motorkettensäge ([[Personenband_Feuerwehr II|Personenband Feuerwehr]]).
+
+### V · Herkunft und Familie
+
+Er ist verheiratet und hat ein Kind. Seine Herkunft: *(offen)*.
+
+### VI · Rolle im Gefüge
+
+Simon kennt ihn aus der Wehr. Weil Rangi wie Vanessa Bartel Straßenbahn fährt, weiß jeder der beiden ständig etwas über Simon, das er lieber für sich behalten hätte.
+
+Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Kirchacker II|Örtliche Netz Kirchacker]].
+
+### VII · Eigenheiten
+
+- Kann jeden Fahrplan der Stadt auswendig.
+- Nennt Einsatzstellen nach der nächsten Haltestelle, deshalb heißt er in der Wehr „Haltestelle“.
+

@@ -1,0 +1,270 @@
+---
+typ: organisation
+dokumentart: abgeleitet
+welt: "[[Firbrook II|Firbrook]]"
+aliases: ["Bauhof", "Müllabfuhr", "Stadtwerke mit Bauhof"]
+art: Unternehmen
+quelle: ["Organisationsband_Stadtwerke", "Fuhrparkdokument_Stadtwerke", "Stadtbuch", "Viertelband_Kirchacker", "Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, organisation, entwurf]
+---
+# Stadtwerke
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfall, Abwasser und Bauhof für das ganze Tal, gegründet 1868.
+
+## Stichworte
+- Stadtwerke Firbrook GmbH
+- Gwenaëlle McCarthy
+- 223 Stellen
+- 53 Fahrzeuge
+- Lawinendienst des Bauhofs
+- Netzleitstelle im Heizkraftwerk
+- Stadtwerke mit Wasser, Strom und Fernwärme (Themenband Infrastruktur, vorgemerkt)
+- Träger von allem sind die Stadtwerke
+- Müllabfuhr der Stadtwerke, Wertstoffhof an der Sveinssonstraße
+- deren Betriebshof vor dem Stadtrand an der Isabeaustraße liegt
+- Am Betriebshof 4
+- von denen sie den Strom für Bahnen, Busse und Seilbahn beziehen
+
+## Verbunden mit
+- [[Stadtverwaltung Firbrook II|Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe II|Firbrooker Verkehrsbetriebe]] · [[Kirchacker II|Kirchacker]] · [[Gwenaëlle McCarthy II|Gwenaëlle McCarthy]] · [[Lars Krismes II|Lars Krismes]] · [[Barnabas Maguire II|Barnabas Maguire]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt II|Rettungsdienst der Stadt]] · [[Polizeiinspektion II|Polizeiinspektion]] · [[Glenhaven II|Glenhaven]] · [[Neelville II|Neelville]] · [[Candlewick II|Candlewick]] · [[Sveinssonstraße II|Sveinssonstraße]] · [[Isabeaustraße II|Isabeaustraße]] · [[Weihnachtsessen auf der Rettungswache II|Weihnachtsessen auf der Rettungswache]] · [[Weihnachtsessen der Stadtwerke II|Weihnachtsessen der Stadtwerke]] · [[Clarisse Parent II|Clarisse Parent]] · [[Maelwyn Vallée II|Maelwyn Vallée]]
+
+## Personen (38)
+- [[Tanja Arndt II|Tanja Arndt]] (52) · Fahrerin beim Bauhof
+- [[Carlotta Babineau II|Carlotta Babineau]] (58) · Kundenservice der Stadtwerke
+- [[Mona Berger II|Mona Berger]] (43) · Fachkraft in der Kläranlage der Stadtwerke
+- [[Maëlle Le Bihan II|Maëlle Le Bihan]] (26) · Netze
+- [[Fionn Byrne II|Fionn Byrne]] (21) · Netze
+- [[Abel Carpentier II|Abel Carpentier]] (46) · Leitung Entsorgung
+- [[Ivy Cormier II|Ivy Cormier]] (49) · Bauhof
+- [[Damaris Desmarais II|Damaris Desmarais]] (44) · Leitung Erzeugung
+- [[Jory Douglas II|Jory Douglas]] (58) · Leitung des kaufmännischen Bereichs und Stellvertretung der Geschäftsführung
+- [[Tiernan Emerson II|Tiernan Emerson]] (25) · Winterdienst im Bauhof der Stadtwerke
+- [[Ornella Flanagan II|Ornella Flanagan]] (58) · Gärtnerin im Bauhof der Stadtwerke
+- [[Kathleen Garrido II|Kathleen Garrido]] (49) · Erzeugung
+- [[Lenny Gerlach II|Lenny Gerlach]] (31) · Elektriker bei den Stadtwerken
+- [[Aengus Hackett II|Aengus Hackett]] (64) · Winterdienst im Bauhof der Stadtwerke
+- [[Ina James II|Ina James]] (50) · Leitung Netze
+- [[Levi Keogh II|Levi Keogh]] (26) · Müllwerker der Stadtwerke
+- [[Jarek Kowalczyk II|Jarek Kowalczyk]] (25) · Bauhof
+- [[Lars Krismes II|Lars Krismes]] (38) · Lichtertechniker der Stadtwerke
+- [[Cedrik Laflamme II|Cedrik Laflamme]] (36) · Lader bei der Müllabfuhr der Stadtwerke
+- [[Matthieu Leroux II|Matthieu Leroux]] (33) · Ingenieur bei den Stadtwerken
+- [[Steven Mackenzie II|Steven Mackenzie]] (42) · Elektriker bei den Stadtwerken
+- [[Gwenaëlle McCarthy II|Gwenaëlle McCarthy]] (54) · Leitung
+- [[Tali McInnes II|Tali McInnes]] (31) · Fahrerin bei der Müllabfuhr der Stadtwerke
+- [[Seth McNeil II|Seth McNeil]] (81) · im Ruhestand
+- [[Aliza Le Meur II|Aliza Le Meur]] (31) · Kehrmaschinenfahrerin im Bauhof der Stadtwerke
+- [[Giles Nicholas II|Giles Nicholas]] (51) · Kranladerfahrer der Stadtwerke
+- [[Freya Nilsson II|Freya Nilsson]] (28) · Bauhof
+- [[Rhys Okafor II|Rhys Okafor]] (45) · Erzeugung
+- [[Ruadhar Pierre II|Ruadhar Pierre]] (51) · Schichtleiter im Heizkraftwerk der Stadtwerke
+- [[Aline Pothier II|Aline Pothier]] (41) · Leitung Abwasser
+- [[Brian Power II|Brian Power]] (54) · Leitung Bauhof
+- [[Perrine Prieto II|Perrine Prieto]] (31) · Gärtnerin im Bauhof der Stadtwerke
+- [[Ciara Ramos II|Ciara Ramos]] (43) · Wertstoffhof der Stadtwerke
+- [[Brett Rowe II|Brett Rowe]] (43) · Elektriker bei den Stadtwerken
+- [[Damhnait Spencer II|Damhnait Spencer]] (43) · Unimog-Fahrerin im Bauhof der Stadtwerke
+- [[Hana Tanaka II|Hana Tanaka]] (30) · Erzeugung
+- [[Floyd Wahl II|Floyd Wahl]] (36) · Kanalarbeiter der Stadtwerke
+- [[Coilín Wheeler II|Coilín Wheeler]] (36) · Müllwerker der Stadtwerke
+
+## Fundstellen
+- [[Organisationsband_Stadtwerke II|Organisationsband_Stadtwerke]]
+  - [[Organisationsband_Stadtwerke II#1 · Überblick, Träger und Finanzierung|Organisationsband_Stadtwerke › 1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Stadtwerke II#1866–1868 · Wasserturm und Pumpwerk|Organisationsband_Stadtwerke › 1866–1868 · Wasserturm und Pumpwerk]]
+  - [[Organisationsband_Stadtwerke II#1899–1900 · Das Licht|Organisationsband_Stadtwerke › 1899–1900 · Das Licht]]
+  - [[Organisationsband_Stadtwerke II#1994 · Die Stadtwerke Firbrook GmbH|Organisationsband_Stadtwerke › 1994 · Die Stadtwerke Firbrook GmbH]]
+  - [[Organisationsband_Stadtwerke II#Seit 2019|Organisationsband_Stadtwerke › Seit 2019]]
+  - [[Organisationsband_Stadtwerke II#Gliederung|Organisationsband_Stadtwerke › Gliederung]]
+  - [[Organisationsband_Stadtwerke II#Dienstformen|Organisationsband_Stadtwerke › Dienstformen]]
+  - [[Organisationsband_Stadtwerke II#Führung und Vertretung|Organisationsband_Stadtwerke › Führung und Vertretung]]
+  - [[Organisationsband_Stadtwerke II#Stärken|Organisationsband_Stadtwerke › Stärken]]
+  - [[Organisationsband_Stadtwerke II#4 · Standorte|Organisationsband_Stadtwerke › 4 · Standorte]]
+  - [[Organisationsband_Stadtwerke II#Fahrzeuge|Organisationsband_Stadtwerke › Fahrzeuge]]
+  - [[Organisationsband_Stadtwerke II#Gerät und Bestände|Organisationsband_Stadtwerke › Gerät und Bestände]]
+  - … und 17 weitere Abschnitte
+- [[Fuhrparkdokument_Stadtwerke II|Fuhrparkdokument_Stadtwerke]]
+  - [[Fuhrparkdokument_Stadtwerke II#1 · Zuschnitt|Fuhrparkdokument_Stadtwerke › 1 · Zuschnitt]]
+  - [[Fuhrparkdokument_Stadtwerke II#Bauhof · Winter|Fuhrparkdokument_Stadtwerke › Bauhof · Winter]]
+  - [[Fuhrparkdokument_Stadtwerke II#Bauhof · Grün|Fuhrparkdokument_Stadtwerke › Bauhof · Grün]]
+  - [[Fuhrparkdokument_Stadtwerke II#Bauhof · Kehren|Fuhrparkdokument_Stadtwerke › Bauhof · Kehren]]
+  - [[Fuhrparkdokument_Stadtwerke II#Tradition|Fuhrparkdokument_Stadtwerke › Tradition]]
+  - [[Fuhrparkdokument_Stadtwerke II#SW 11–15 · 5 × Winterdienst-Lkw · Bauhof|Fuhrparkdokument_Stadtwerke › SW 11–15 · 5 × Winterdienst-Lkw · Bauhof]]
+  - [[Fuhrparkdokument_Stadtwerke II#SW 16–17 · 2 × Geräteträger · Bauhof|Fuhrparkdokument_Stadtwerke › SW 16–17 · 2 × Geräteträger · Bauhof]]
+  - [[Fuhrparkdokument_Stadtwerke II#SW 18–19 · 2 × Geräteträger · Bauhof|Fuhrparkdokument_Stadtwerke › SW 18–19 · 2 × Geräteträger · Bauhof]]
+  - [[Fuhrparkdokument_Stadtwerke II#SW 20–22 · 3 × Geräteträger · Bauhof|Fuhrparkdokument_Stadtwerke › SW 20–22 · 3 × Geräteträger · Bauhof]]
+  - [[Fuhrparkdokument_Stadtwerke II#SW 23–24 · 2 × Transporter · Bauhof|Fuhrparkdokument_Stadtwerke › SW 23–24 · 2 × Transporter · Bauhof]]
+  - [[Fuhrparkdokument_Stadtwerke II#SW 25 · Kompaktlader · Bauhof|Fuhrparkdokument_Stadtwerke › SW 25 · Kompaktlader · Bauhof]]
+  - [[Fuhrparkdokument_Stadtwerke II#SW 26–29 · 4 × Elektro-Nutzfahrzeug · Bauhof|Fuhrparkdokument_Stadtwerke › SW 26–29 · 4 × Elektro-Nutzfahrzeug · Bauhof]]
+  - … und 8 weitere Abschnitte
+- [[Stadtbuch II|Stadtbuch]]
+  - [[Stadtbuch II#Steckbrief|Stadtbuch › Steckbrief]]
+  - [[Stadtbuch II#Sicherheit und Gesundheit|Stadtbuch › Sicherheit und Gesundheit]]
+  - [[Stadtbuch II#Verkehr und Versorgung|Stadtbuch › Verkehr und Versorgung]]
+  - [[Stadtbuch II#Ein Wintertag · der Junge aus der Unterstadt|Stadtbuch › Ein Wintertag · der Junge aus der Unterstadt]]
+  - [[Stadtbuch II#Ver- und Entsorgung|Stadtbuch › Ver- und Entsorgung]]
+  - [[Stadtbuch II#5 · Gefahrenabwehr|Stadtbuch › 5 · Gefahrenabwehr]]
+  - [[Stadtbuch II#Spezialisierung|Stadtbuch › Spezialisierung]]
+  - [[Stadtbuch II#Die öffentliche Hand|Stadtbuch › Die öffentliche Hand]]
+  - [[Stadtbuch II#7 · Menschen|Stadtbuch › 7 · Menschen]]
+- [[Viertelband_Kirchacker II|Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker II#1 · Überblick|Viertelband_Kirchacker › 1 · Überblick]]
+  - [[Viertelband_Kirchacker II#6 · Verkehr im Viertel|Viertelband_Kirchacker › 6 · Verkehr im Viertel]]
+  - [[Viertelband_Kirchacker II#7 · Infrastruktur und Versorgung|Viertelband_Kirchacker › 7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Kirchacker II#8 · Gefahrenabwehr|Viertelband_Kirchacker › 8 · Gefahrenabwehr]]
+  - [[Viertelband_Kirchacker II#Adressen|Viertelband_Kirchacker › Adressen]]
+  - [[Viertelband_Kirchacker II#13 · Menschen|Viertelband_Kirchacker › 13 · Menschen]]
+- [[Buch_der_Menschen_Firbrook II|Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook II#Die Lichter in der Stadt|Buch_der_Menschen_Firbrook › Die Lichter in der Stadt]]
+  - [[Buch_der_Menschen_Firbrook II#Altwiek|Buch_der_Menschen_Firbrook › Altwiek]]
+  - [[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch_der_Menschen_Firbrook › Bunte Reihe]]
+  - [[Buch_der_Menschen_Firbrook II#Bei den Stadtwerken|Buch_der_Menschen_Firbrook › Bei den Stadtwerken]]
+  - [[Buch_der_Menschen_Firbrook II#Gewerbegebiet an der Isabeaustraße und Tankstellen|Buch_der_Menschen_Firbrook › Gewerbegebiet an der Isabeaustraße und Tankstellen]]
+  - [[Buch_der_Menschen_Firbrook II#Fachwerkviertel|Buch_der_Menschen_Firbrook › Fachwerkviertel]]
+  - [[Buch_der_Menschen_Firbrook II#Holzhäuser und Höfe|Buch_der_Menschen_Firbrook › Holzhäuser und Höfe]]
+- [[Buch_der_Menschen_Doerfer II|Buch_der_Menschen_Doerfer]]
+  - [[Buch_der_Menschen_Doerfer II#Hintergassen|Buch_der_Menschen_Doerfer › Hintergassen]]
+  - [[Buch_der_Menschen_Doerfer II#Gassen|Buch_der_Menschen_Doerfer › Gassen]]
+- [[Fachleitfaden_Feuerwehr_Firbrook II|Fachleitfaden_Feuerwehr_Firbrook]]
+  - [[Fachleitfaden_Feuerwehr_Firbrook II#11 · ABC-Einsatz (FwDV 500)|Fachleitfaden_Feuerwehr_Firbrook › 11 · ABC-Einsatz (FwDV 500)]]
+- [[Gesellschaftsstruktur II|Gesellschaftsstruktur]]
+  - [[Gesellschaftsstruktur II#3 · Wovon man lebt|Gesellschaftsstruktur › 3 · Wovon man lebt]]
+- [[Oeffentliches_Netz II|Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz II#2.1 · Die Akteure|Oeffentliches_Netz › 2.1 · Die Akteure]]
+  - [[Oeffentliches_Netz II#2.2 · Die politischen Achsen|Oeffentliches_Netz › 2.2 · Die politischen Achsen]]
+  - [[Oeffentliches_Netz II#2.3 · Der Ursprungsanker: der Kohleausstieg 2038|Oeffentliches_Netz › 2.3 · Der Ursprungsanker: der Kohleausstieg 2038]]
+  - [[Oeffentliches_Netz II#2.4 · Die wirtschaftlichen Achsen|Oeffentliches_Netz › 2.4 · Die wirtschaftlichen Achsen]]
+  - [[Oeffentliches_Netz II#2.5 · Wie Politik hier auf die Wirtschaft wirkt|Oeffentliches_Netz › 2.5 · Wie Politik hier auf die Wirtschaft wirkt]]
+- [[Oertliches_Netz_Fischerwiek II|Oertliches_Netz_Fischerwiek]]
+  - [[Oertliches_Netz_Fischerwiek II#2.2 · Bunte Reihe|Oertliches_Netz_Fischerwiek › 2.2 · Bunte Reihe]]
+  - [[Oertliches_Netz_Fischerwiek II#4 · Nach außen|Oertliches_Netz_Fischerwiek › 4 · Nach außen]]
+  - [[Oertliches_Netz_Fischerwiek II#Die Uhren|Oertliches_Netz_Fischerwiek › Die Uhren]]
+- [[Oertliches_Netz_Glenhaven II|Oertliches_Netz_Glenhaven]]
+  - [[Oertliches_Netz_Glenhaven II#4 · Nach außen|Oertliches_Netz_Glenhaven › 4 · Nach außen]]
+- [[Oertliches_Netz_Kirchacker II|Oertliches_Netz_Kirchacker]]
+  - [[Oertliches_Netz_Kirchacker II#3 · Quer durch Kirchacker|Oertliches_Netz_Kirchacker › 3 · Quer durch Kirchacker]]
+  - [[Oertliches_Netz_Kirchacker II#4 · Nach außen|Oertliches_Netz_Kirchacker › 4 · Nach außen]]
+  - [[Oertliches_Netz_Kirchacker II#Bei den Stadtwerken|Oertliches_Netz_Kirchacker › Bei den Stadtwerken]]
+  - [[Oertliches_Netz_Kirchacker II#Am Gewerbegebiet an der Isabeaustraße|Oertliches_Netz_Kirchacker › Am Gewerbegebiet an der Isabeaustraße]]
+  - [[Oertliches_Netz_Kirchacker II#Die Hauptwache|Oertliches_Netz_Kirchacker › Die Hauptwache]]
+- [[Oertliches_Netz_Neustadt II|Oertliches_Netz_Neustadt]]
+  - [[Oertliches_Netz_Neustadt II#4 · Nach außen|Oertliches_Netz_Neustadt › 4 · Nach außen]]
+- [[Organisationsband_Bergbahnen II|Organisationsband_Bergbahnen]]
+  - [[Organisationsband_Bergbahnen II#1 · Überblick, Träger und Finanzierung|Organisationsband_Bergbahnen › 1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Bergbahnen II#3 · Struktur|Organisationsband_Bergbahnen › 3 · Struktur]]
+  - [[Organisationsband_Bergbahnen II#6 · Personal|Organisationsband_Bergbahnen › 6 · Personal]]
+  - [[Organisationsband_Bergbahnen II#7 · Qualifikationen und Ausbildungswege|Organisationsband_Bergbahnen › 7 · Qualifikationen und Ausbildungswege]]
+  - [[Organisationsband_Bergbahnen II#13 · Verhältnis zu anderen Organisationen|Organisationsband_Bergbahnen › 13 · Verhältnis zu anderen Organisationen]]
+- [[Organisationsband_Bergwacht II|Organisationsband_Bergwacht]]
+  - [[Organisationsband_Bergwacht II#1 · Überblick, Träger und Finanzierung|Organisationsband_Bergwacht › 1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Bergwacht II#Aushilfe|Organisationsband_Bergwacht › Aushilfe]]
+- [[Organisationsband_Feuerwehr II|Organisationsband_Feuerwehr]]
+  - [[Organisationsband_Feuerwehr II#Fachberater und Fachgruppen|Organisationsband_Feuerwehr › Fachberater und Fachgruppen]]
+  - [[Organisationsband_Feuerwehr II#Quereinstieg|Organisationsband_Feuerwehr › Quereinstieg]]
+  - [[Organisationsband_Feuerwehr II#Zusammenarbeit|Organisationsband_Feuerwehr › Zusammenarbeit]]
+- [[Organisationsband_Polizei II|Organisationsband_Polizei]]
+  - [[Organisationsband_Polizei II#Zusammenarbeit|Organisationsband_Polizei › Zusammenarbeit]]
+  - [[Organisationsband_Polizei II#Wer wem aushilft|Organisationsband_Polizei › Wer wem aushilft]]
+- [[Organisationsband_Rettungsdienst II|Organisationsband_Rettungsdienst]]
+  - [[Organisationsband_Rettungsdienst II#1 · Überblick, Träger und Finanzierung|Organisationsband_Rettungsdienst › 1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Rettungsdienst II#Schnelleinsatzgruppen|Organisationsband_Rettungsdienst › Schnelleinsatzgruppen]]
+- [[Organisationsband_Stadtverwaltung II|Organisationsband_Stadtverwaltung]]
+  - [[Organisationsband_Stadtverwaltung II#1 · Überblick, Träger und Finanzierung|Organisationsband_Stadtverwaltung › 1 · Überblick, Träger und Finanzierung]]
+  - [[Organisationsband_Stadtverwaltung II#6 · Personal|Organisationsband_Stadtverwaltung › 6 · Personal]]
+  - [[Organisationsband_Stadtverwaltung II#9 · Abläufe|Organisationsband_Stadtverwaltung › 9 · Abläufe]]
+  - [[Organisationsband_Stadtverwaltung II#13 · Verhältnis zu anderen Organisationen|Organisationsband_Stadtverwaltung › 13 · Verhältnis zu anderen Organisationen]]
+- [[Ortsband_Glenhaven II|Ortsband_Glenhaven]]
+  - [[Ortsband_Glenhaven II#7 · Menschen|Ortsband_Glenhaven › 7 · Menschen]]
+- [[Ortsband_Neelville II|Ortsband_Neelville]]
+  - [[Ortsband_Neelville II#7 · Menschen|Ortsband_Neelville › 7 · Menschen]]
+- [[Persoenliche_Terminkalender II|Persoenliche_Terminkalender]]
+  - [[Persoenliche_Terminkalender II#Laufende Termine|Persoenliche_Terminkalender › Laufende Termine]]
+  - [[Persoenliche_Terminkalender II#Jahreslauf|Persoenliche_Terminkalender › Jahreslauf]]
+- [[Personenband_Feuerwehr II|Personenband_Feuerwehr]]
+  - [[Personenband_Feuerwehr II#Wehrleitung|Personenband_Feuerwehr › Wehrleitung]]
+  - [[Personenband_Feuerwehr II#Gruppenführerinnen und Gruppenführer|Personenband_Feuerwehr › Gruppenführerinnen und Gruppenführer]]
+  - [[Personenband_Feuerwehr II#Weitere im harten Kern|Personenband_Feuerwehr › Weitere im harten Kern]]
+  - [[Personenband_Feuerwehr II#3 · Hauptwache · Erweiterter Kern|Personenband_Feuerwehr › 3 · Hauptwache · Erweiterter Kern]]
+- [[Projektblatt_Dialog_Firbrook II|Projektblatt_Dialog_Firbrook]]
+  - [[Projektblatt_Dialog_Firbrook II#4.1 · Die Domänen der Hauptfiguren|Projektblatt_Dialog_Firbrook › 4.1 · Die Domänen der Hauptfiguren]]
+- [[Projektblatt_Storytelling_Firbrook II|Projektblatt_Storytelling_Firbrook]]
+  - [[Projektblatt_Storytelling_Firbrook II#2 · Hauptfiguren|Projektblatt_Storytelling_Firbrook › 2 · Hauptfiguren]]
+- [[Stimmenbuch_Firbrook II|Stimmenbuch_Firbrook]]
+  - [[Stimmenbuch_Firbrook II#Levi Keogh|Stimmenbuch_Firbrook › Levi Keogh]]
+- [[Terminkalender II|Terminkalender]]
+  - [[Terminkalender II#Januar|Terminkalender › Januar]]
+  - [[Terminkalender II#Oktober|Terminkalender › Oktober]]
+  - [[Terminkalender II#November|Terminkalender › November]]
+  - [[Terminkalender II#Dezember|Terminkalender › Dezember]]
+- [[Terminregister II|Terminregister]]
+  - [[Terminregister II#Advent und Weihnachten|Terminregister › Advent und Weihnachten]]
+  - [[Terminregister II#Herbst|Terminregister › Herbst]]
+- [[Themenband_Behoerden II|Themenband_Behoerden]]
+  - [[Themenband_Behoerden II#2 · Die Leitstelle|Themenband_Behoerden › 2 · Die Leitstelle]]
+  - [[Themenband_Behoerden II#7 · Straßen und Pässe|Themenband_Behoerden › 7 · Straßen und Pässe]]
+  - [[Themenband_Behoerden II#8 · Gesundheitsamt|Themenband_Behoerden › 8 · Gesundheitsamt]]
+  - [[Themenband_Behoerden II#9 · Bund|Themenband_Behoerden › 9 · Bund]]
+  - [[Themenband_Behoerden II#10 · Was quer liegt|Themenband_Behoerden › 10 · Was quer liegt]]
+- [[Themenband_Bildung II|Themenband_Bildung]]
+  - [[Themenband_Bildung II#4 · Berufliche Bildung|Themenband_Bildung › 4 · Berufliche Bildung]]
+- [[Themenband_Gesundheitsversorgung II|Themenband_Gesundheitsversorgung]]
+  - [[Themenband_Gesundheitsversorgung II#12 · Was quer liegt|Themenband_Gesundheitsversorgung › 12 · Was quer liegt]]
+- [[Themenband_Infrastruktur II|Themenband_Infrastruktur]]
+  - [[Themenband_Infrastruktur II#1 · Überblick|Themenband_Infrastruktur › 1 · Überblick]]
+  - [[Themenband_Infrastruktur II#2 · Wasser|Themenband_Infrastruktur › 2 · Wasser]]
+  - [[Themenband_Infrastruktur II#3 · Strom|Themenband_Infrastruktur › 3 · Strom]]
+  - [[Themenband_Infrastruktur II#4 · Fernwärme|Themenband_Infrastruktur › 4 · Fernwärme]]
+  - [[Themenband_Infrastruktur II#5 · Abwasser|Themenband_Infrastruktur › 5 · Abwasser]]
+  - [[Themenband_Infrastruktur II#6 · Straßen, Brücken und Pässe|Themenband_Infrastruktur › 6 · Straßen, Brücken und Pässe]]
+  - [[Themenband_Infrastruktur II#8 · Telefon, Internet und Post|Themenband_Infrastruktur › 8 · Telefon, Internet und Post]]
+  - [[Themenband_Infrastruktur II#9 · Was quer liegt|Themenband_Infrastruktur › 9 · Was quer liegt]]
+  - [[Themenband_Infrastruktur II#10 · Ein Tag im Tal|Themenband_Infrastruktur › 10 · Ein Tag im Tal]]
+- [[Themenband_Kultur_und_Medien II|Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien II#12 · Das Lokalfernsehen|Themenband_Kultur_und_Medien › 12 · Das Lokalfernsehen]]
+- [[Themenband_Nahverkehr II|Themenband_Nahverkehr]]
+  - [[Themenband_Nahverkehr II#2 · Die Verkehrsbetriebe|Themenband_Nahverkehr › 2 · Die Verkehrsbetriebe]]
+- [[Themenband_Vereine_und_Sport II|Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport II#Der Hausberg|Themenband_Vereine_und_Sport › Der Hausberg]]
+  - [[Themenband_Vereine_und_Sport II#8 · Was quer liegt|Themenband_Vereine_und_Sport › 8 · Was quer liegt]]
+- [[Themenband_Weihnachten_und_Advent II|Themenband_Weihnachten_und_Advent]]
+  - [[Themenband_Weihnachten_und_Advent II#1 · Überblick|Themenband_Weihnachten_und_Advent › 1 · Überblick]]
+  - [[Themenband_Weihnachten_und_Advent II#3 · Der Weihnachtsmarkt der Stadt|Themenband_Weihnachten_und_Advent › 3 · Der Weihnachtsmarkt der Stadt]]
+  - [[Themenband_Weihnachten_und_Advent II#8 · Lichter, Bäume und Schmuck|Themenband_Weihnachten_und_Advent › 8 · Lichter, Bäume und Schmuck]]
+  - [[Themenband_Weihnachten_und_Advent II#11 · Essen und Trinken|Themenband_Weihnachten_und_Advent › 11 · Essen und Trinken]]
+  - [[Themenband_Weihnachten_und_Advent II#12 · Heiligabend bis Dreikönig|Themenband_Weihnachten_und_Advent › 12 · Heiligabend bis Dreikönig]]
+  - [[Themenband_Weihnachten_und_Advent II#13 · Wer trägt und bezahlt|Themenband_Weihnachten_und_Advent › 13 · Wer trägt und bezahlt]]
+  - [[Themenband_Weihnachten_und_Advent II#15 · Ein Adventsabend|Themenband_Weihnachten_und_Advent › 15 · Ein Adventsabend]]
+- [[Themenband_Wirtschaft_und_Handel II|Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel II#1 · Überblick|Themenband_Wirtschaft_und_Handel › 1 · Überblick]]
+  - [[Themenband_Wirtschaft_und_Handel II#8 · Außengebiete|Themenband_Wirtschaft_und_Handel › 8 · Außengebiete]]
+- [[Viertelband_Fischerwiek II|Viertelband_Fischerwiek]]
+  - [[Viertelband_Fischerwiek II#1 · Überblick|Viertelband_Fischerwiek › 1 · Überblick]]
+  - [[Viertelband_Fischerwiek II#7 · Infrastruktur und Versorgung|Viertelband_Fischerwiek › 7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Fischerwiek II#10 · Arbeiten im Viertel|Viertelband_Fischerwiek › 10 · Arbeiten im Viertel]]
+  - [[Viertelband_Fischerwiek II#Wer hier arbeitet|Viertelband_Fischerwiek › Wer hier arbeitet]]
+  - [[Viertelband_Fischerwiek II#13 · Menschen|Viertelband_Fischerwiek › 13 · Menschen]]
+- [[Viertelband_Gartenfeld II|Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld II#1 · Überblick|Viertelband_Gartenfeld › 1 · Überblick]]
+  - [[Viertelband_Gartenfeld II#7 · Infrastruktur und Versorgung|Viertelband_Gartenfeld › 7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Gartenfeld II#10 · Arbeiten im Viertel|Viertelband_Gartenfeld › 10 · Arbeiten im Viertel]]
+- [[Viertelband_Klosterbrunn II|Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn II#1 · Überblick|Viertelband_Klosterbrunn › 1 · Überblick]]
+  - [[Viertelband_Klosterbrunn II#7 · Infrastruktur und Versorgung|Viertelband_Klosterbrunn › 7 · Infrastruktur und Versorgung]]
+- [[Viertelband_Neustadt II|Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt II#1 · Überblick|Viertelband_Neustadt › 1 · Überblick]]
+  - [[Viertelband_Neustadt II#7 · Infrastruktur und Versorgung|Viertelband_Neustadt › 7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Neustadt II#8 · Gefahrenabwehr|Viertelband_Neustadt › 8 · Gefahrenabwehr]]
+  - [[Viertelband_Neustadt II#Wer hier arbeitet|Viertelband_Neustadt › Wer hier arbeitet]]
+  - [[Viertelband_Neustadt II#13 · Menschen|Viertelband_Neustadt › 13 · Menschen]]
+- [[Viertelband_Unterstadt II|Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt II#1 · Überblick|Viertelband_Unterstadt › 1 · Überblick]]
+  - [[Viertelband_Unterstadt II#7 · Infrastruktur und Versorgung|Viertelband_Unterstadt › 7 · Infrastruktur und Versorgung]]
+- [[Vollprofil_Levi_Keogh II|Vollprofil_Levi_Keogh]]
+  - [[Vollprofil_Levi_Keogh II#I · Steckbrief|Vollprofil_Levi_Keogh › I · Steckbrief]]
+  - [[Vollprofil_Levi_Keogh II#IV · Beruf|Vollprofil_Levi_Keogh › IV · Beruf]]
+  - [[Vollprofil_Levi_Keogh II#VII · Freunde|Vollprofil_Levi_Keogh › VII · Freunde]]
+  - [[Vollprofil_Levi_Keogh II#XII · Ausstattung|Vollprofil_Levi_Keogh › XII · Ausstattung]]
+  - [[Vollprofil_Levi_Keogh II#XIV · Typischer Alltag|Vollprofil_Levi_Keogh › XIV · Typischer Alltag]]
