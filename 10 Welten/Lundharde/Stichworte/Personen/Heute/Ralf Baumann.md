@@ -10,7 +10,7 @@ organisation: []
 rolle: "Werftleiter"
 ort: ["[[Norderhavn]]"]
 ort_art: "Organisation"
-quelle: ["Hafenbuch_Norderhavn", "Gebaeudefuehrer_der_Lundharde"]
+quelle: ["Hafenbuch_Norderhavn", "Wirtschaft_der_Lundharde", "Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ralf Baumann
@@ -30,4 +30,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Hafenbuch_Norderhavn#Werft]]
+- [[Wirtschaft_der_Lundharde#3 · Häfen und Werft]]
 - [[Gebaeudefuehrer_der_Lundharde#K-21 · Werft Norderhavn · B]]

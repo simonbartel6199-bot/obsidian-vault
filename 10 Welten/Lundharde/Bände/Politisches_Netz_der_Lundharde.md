@@ -434,7 +434,7 @@ Die Heimatfraktion trägt die Sacharbeit zum großen Teil ohne ihren Vorsitzende
 |---|---|---|
 | **Bischof Konrad Steinkamp (63)** | Amt und Eigentum | Bistum Nesborg |
 | **Dompropst Ansgar Kirchhoff (57)** | Amt | Domkapitel |
-| **Kurbetrieb Nesborg** | Betrieb | rund 430 Beschäftigte |
+| **Kurbetrieb Nesborg** | Betrieb | 180 Beschäftigte |
 | **Kathrin Fiedler (46)** | Verband | Nesborger HV; die Arena ist gebaut, aber nicht abbezahlt |
 | **Manuela Albrecht (57)** | Verband | Kurverein; spricht auch für die auswärtigen Mitglieder |
 | **Nadine Köster (45)** | Amt | Leiterin der Rettungswache |

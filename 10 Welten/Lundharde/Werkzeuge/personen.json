@@ -28844,46 +28844,74 @@
   "art": "prosa"
  },
  {
-  "name": "Wenke Rickers",
-  "alter": 39,
-  "rolle": "",
-  "text": "Präsidentin: Wenke Rickers (39) — dieselbe, die auch für die Bürgerliste Reetum im Stadtrat sitzt und dort ausdrücklich für die Handwerkskammer spricht.",
+  "name": "Helge Brunner",
+  "alter": 57,
+  "rolle": "Hafenmeister in Norderhavn",
+  "text": "führt den Betrieb seit vierzehn Jahren.",
   "band": "Wirtschaft_der_Lundharde",
-  "abschnitt": "3 · Handwerkskammer Lundharde",
+  "abschnitt": "3 · Häfen und Werft",
   "kopf": [
    "Wirtschaft der Lundharde",
-   "3 · Handwerkskammer Lundharde"
+   "3 · Häfen und Werft"
   ],
-  "zeile": 57,
-  "art": "text"
+  "zeile": 77,
+  "art": "prosa"
+ },
+ {
+  "name": "Ralf Baumann",
+  "alter": 52,
+  "rolle": "Werftleiter",
+  "text": "sagt jedem, der fragt, dass er repariert und wartet und nichts Neues baut.",
+  "band": "Wirtschaft_der_Lundharde",
+  "abschnitt": "3 · Häfen und Werft",
+  "kopf": [
+   "Wirtschaft der Lundharde",
+   "3 · Häfen und Werft"
+  ],
+  "zeile": 79,
+  "art": "prosa"
+ },
+ {
+  "name": "Wenke Rickers",
+  "alter": 39,
+  "rolle": "Präsidentin der Handwerkskammer",
+  "text": "sitzt zugleich für die Bürgerliste im Reetumer Stadtrat und spricht dort ausdrücklich für das Handwerk. Im Kreis gilt das als Vorteil, weil die Anliegen direkt im Rat ankommen.",
+  "band": "Wirtschaft_der_Lundharde",
+  "abschnitt": "6 · Handwerk und Handwerkskammer",
+  "kopf": [
+   "Wirtschaft der Lundharde",
+   "6 · Handwerk und Handwerkskammer"
+  ],
+  "zeile": 129,
+  "art": "prosa"
  },
  {
   "name": "Hartmut Pfennig",
   "alter": 58,
-  "rolle": "",
-  "text": "Vorstandsvorsitz: Hartmut Pfennig (58)",
+  "rolle": "Vorstandsvorsitzender der Kreissparkasse",
+  "text": "finanziert die Werft, das Handwerk und die zwanzig Höfe.",
   "band": "Wirtschaft_der_Lundharde",
-  "abschnitt": "5 · Kreissparkasse Lundharde",
+  "abschnitt": "8 · Kreissparkasse Lundharde",
   "kopf": [
    "Wirtschaft der Lundharde",
-   "5 · Kreissparkasse Lundharde"
+   "8 · Kreissparkasse Lundharde"
   ],
-  "zeile": 85,
-  "art": "text"
+  "zeile": 175,
+  "art": "prosa"
  },
  {
   "name": "Marion Callsen",
   "alter": 51,
-  "rolle": "",
-  "text": "Geschäftsführerin: Marion Callsen (51)",
+  "rolle": "Geschäftsführerin der Wohnungsbaugesellschaft",
+  "text": "hat mehrfach Flächen am Wallgrünzug vorgeschlagen, bisher ohne Erfolg.",
   "band": "Wirtschaft_der_Lundharde",
-  "abschnitt": "6 · Wohnungsbaugesellschaft Lundharde",
+  "abschnitt": "9 · Wohnungsbaugesellschaft Lundharde",
   "kopf": [
    "Wirtschaft der Lundharde",
-   "6 · Wohnungsbaugesellschaft Lundharde"
+   "9 · Wohnungsbaugesellschaft Lundharde"
   ],
-  "zeile": 96,
-  "art": "text"
+  "zeile": 189,
+  "art": "prosa"
  },
  {
   "name": "Sönke Feddersen",

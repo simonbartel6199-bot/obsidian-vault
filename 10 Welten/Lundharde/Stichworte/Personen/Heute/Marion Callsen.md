@@ -7,10 +7,10 @@ aliases: ["LU-P-00575"]
 alter: 51
 viertel: []
 organisation: ["[[Wohnungsbaugesellschaft Lundharde]]"]
-rolle: "siehe *Wirtschaft der Lundharde*"
+rolle: "Geschäftsführerin der Wohnungsbaugesellschaft; siehe *Wirtschaft der Lundharde*"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Gebaeudefuehrer_der_Lundharde", "Wirtschaft_der_Lundharde", "Politisches_Netz_der_Lundharde"]
+quelle: ["Wirtschaft_der_Lundharde", "Gebaeudefuehrer_der_Lundharde", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Marion Callsen
@@ -18,16 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-51 Jahre · siehe *Wirtschaft der Lundharde* · Wohnungsbaugesellschaft Lundharde
+51 Jahre · Geschäftsführerin der Wohnungsbaugesellschaft · siehe *Wirtschaft der Lundharde* · Wohnungsbaugesellschaft Lundharde
 
 ## Stichworte
+- hat mehrfach Flächen am Wallgrünzug vorgeschlagen, bisher ohne Erfolg
 - Geschäftsführerin: Marion Callsen (51), siehe *Wirtschaft der Lundharde*
-- Geschäftsführerin: Marion Callsen (51)
 
 ## Verbunden mit
 - [[Wohnungsbaugesellschaft Lundharde]] · [[Wohnungsbaugesellschaft Lundharde (Reetum)]]
 
 ## Fundstellen
+- [[Wirtschaft_der_Lundharde#9 · Wohnungsbaugesellschaft Lundharde]]
 - [[Gebaeudefuehrer_der_Lundharde#R-45 · Wohnungsbaugesellschaft Lundharde · C]]
-- [[Wirtschaft_der_Lundharde#6 · Wohnungsbaugesellschaft Lundharde]]
 - [[Politisches_Netz_der_Lundharde#3.1 · Die Akteure]]

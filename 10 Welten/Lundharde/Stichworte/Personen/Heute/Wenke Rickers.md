@@ -7,10 +7,10 @@ aliases: ["LU-P-00583"]
 alter: 39
 viertel: []
 organisation: ["[[Handwerkskammer Lundharde]]"]
-rolle: "zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle"
+rolle: "Präsidentin der Handwerkskammer; zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Gebaeudefuehrer_der_Lundharde", "Wirtschaft_der_Lundharde", "Politisches_Netz_der_Lundharde"]
+quelle: ["Wirtschaft_der_Lundharde", "Gebaeudefuehrer_der_Lundharde", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Wenke Rickers
@@ -18,17 +18,18 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-39 Jahre · zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle · Handwerkskammer Lundharde
+39 Jahre · Präsidentin der Handwerkskammer · zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle · Handwerkskammer Lundharde
 
 ## Stichworte
+- sitzt zugleich für die Bürgerliste im Reetumer Stadtrat und spricht dort ausdrücklich für das Handwerk
+- Im Kreis gilt das als Vorteil, weil die Anliegen direkt im Rat ankommen
 - Präsidentin: Wenke Rickers (39), zugleich für die Bürgerliste im Reetumer Stadtrat — eine Doppelrolle, die im Kreis als Vorteil gilt, weil Handwerksanliegen direkt den Stadtrat erreichen
-- Präsidentin: Wenke Rickers (39) — dieselbe, die auch für die Bürgerliste Reetum im Stadtrat sitzt und dort ausdrücklich für die Handwerkskammer spricht
 
 ## Verbunden mit
-- [[Handwerkskammer Lundharde]] · [[Reetum]] · [[Handwerkskammer Lundharde (Reetum)]]
+- [[Handwerkskammer Lundharde]] · [[Handwerkskammer Lundharde (Reetum)]]
 
 ## Fundstellen
+- [[Wirtschaft_der_Lundharde#6 · Handwerk und Handwerkskammer]]
 - [[Gebaeudefuehrer_der_Lundharde#R-52 · Handwerkskammer Lundharde · B]]
-- [[Wirtschaft_der_Lundharde#3 · Handwerkskammer Lundharde]]
 - [[Politisches_Netz_der_Lundharde#2.1 · Die Akteure]]
 - [[Politisches_Netz_der_Lundharde#3.1 · Die Akteure]]
