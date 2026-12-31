@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Sportarena in 3D</title>
-<meta name="claude:search" content="3D-Modell einer Sportarena für rund 10.000 Zuschauer zum Drehen und Begehen. Man schaltet zwischen Handball, Eishockey, Kleinfeldfußball und Konzert um, sitzt auf allen drei Rängen, geht durch die Umläufe und sieht Videowürfel, LED-Boden, LED-Bänder und die Glasfront zur Straße, auf der das Spiel oder Werbung läuft. Tag und Abend, abnehmbares Dach, Schnitt durch das Gebäude.">
+<meta name="claude:search" content="3D-Modell einer Sportarena für rund 11.000 Zuschauer zum Drehen und Begehen. Man schaltet zwischen Handball, Eishockey, Kleinfeldfußball und Konzert um, sitzt auf allen vier Rängen und in den VIP-Logen, geht durch die Umläufe und sieht Videowürfel, LED-Boden, LED-Bänder und die Glasfront zur Straße, auf der das Spiel oder Werbung läuft. Tag und Abend, abnehmbares Dach, Schnitt durch das Gebäude.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
 *{box-sizing:border-box}html,body{height:100%}
@@ -40,21 +40,26 @@ const S=new THREE.Scene();S.background=new THREE.Color(0x101a33);
 const C=new THREE.PerspectiveCamera(50,1,.5,900),O=new THREE.OrbitControls(C,R.domElement);O.enableDamping=!ruhig;O.dampingFactor=.12;
 HL=new THREE.HemisphereLight(0xffffff,0x888888,.6);SO=new THREE.DirectionalLight(0xffffff,.5);SO.position.set(60,120,140);SP=new THREE.SpotLight(0xffffff,.5,0,1.05,1,0);SP.position.set(0,46,0);S.add(HL,SO,SP,SP.target);
 // Blickpunkte: Standort, Ziel, Text; frei = um das Ziel drehen, sonst umschauen
-const e=(x,y,z,zx,zy,zz,text,frei)=>({p:[x,y,z],z:[zx,zy,zz],text,frei}),[u1,u2,u3]=F.umlauf,st=F.strasse;
+const e=(x,y,z,zx,zy,zz,text,frei)=>({p:[x,y,z],z:[zx,zy,zz],text,frei}),[u1,u2,u3,u4]=F.umlauf,st=F.strasse;
 const BL={
  'Straßenfront':e(30,st+12,112,-1,st+8,46,'Die Glasfront zur Straße. In den Scheiben sitzen LEDs, die Streben dazwischen tragen Lichtstreifen.',1),
  'Eingang':e(-13,st+1.7,63,2,st+7,46,'Vor dem Haupteingang, auf Augenhöhe.'),
  'Gegenüber':e(0,st+9,76,0,st+9,48,'Blick aus dem Haus gegenüber.'),
  'Aus der Luft':e(105,112,150,0,8,8,'Der Block von oben. Das Dach aus Folienkissen leuchtet abends in der Farbe des Abends.',1),
  'Lieferhof':e(20,st+24,-67,-18,1,-47,'Rampe hinunter zum Spielfeld, sechs Meter unter der Straße.'),
- 'Foyer':e(-20,u1+1.7,47.8,14,u1+5.5,44.5,'Das Foyer hinter der Glasfront, offen über alle drei Umläufe.'),
+ 'Foyer':e(-20,u1+1.7,47.8,14,u1+5.5,44.5,'Das Foyer hinter der Glasfront, offen über alle vier Umläufe.'),
  'Umlauf 1':e(-14,u1+1.7,-34.6,12,u1+1.5,-30.4,'Umlauf 1: Imbissbuden an der Wand, dazwischen die Türen zum Rang.'),
  'Fanshops':e(0,u1+1.7,40.5,0,u1+1.7,30,'Umlauf 1: links der Fanshop Handball, rechts der Fanshop Eishockey, in der Mitte die Tür zu Block 2.'),
  'Umlauf 2':e(-4.4,u2+1.7,40.7,18,u2+1.5,36.6,'Umlauf 2: Buden und Fanshops auf der einen Seite, das Foyer auf der anderen.'),
- 'Umlauf 3':e(17,u3+1.7,42.8,-14,u3+1.3,42.6,'Umlauf 3, ganz oben, mit eigenen Buden und Fanshops.'),
+ 'Umlauf 3':e(17,u3+1.7,42.8,-14,u3+1.3,42.6,'Umlauf 3 mit eigenen Buden und Fanshops.'),
+ 'Umlauf 4':e(-8,u4+1.7,-42.6,14,u4+1.2,-42.4,'Umlauf 4: rechts die Türen der Logen, dazwischen die Türen zu den Sitzen von Rang 4.'),
  'Rang 1, Reihe 9':e(8.5,5.4,23.6,-2,5.5,0,'Platz in Rang 1, Reihe 9, auf der Längsseite.'),
  'Rang 2, Reihe 4':e(-30,11.4,24.5,0,6,0,'Platz in Rang 2, Reihe 4, über Eck.'),
- 'Rang 3, letzte Reihe':e(6,18.2,37.8,0,8,0,'Der höchste Platz: letzte Reihe in Rang 3.'),
+ 'Rang 3, letzte Reihe':e(6,17.6,37.8,0,8,0,'Letzte Reihe in Rang 3, darüber beginnt Rang 4.'),
+ 'Rang 4, Reihe 2':e(6,19.9,36.2,0,7,0,'Platz in Rang 4, Reihe 2, vor den Logen.'),
+ 'Logen von innen':e(-1,u4+1.8,-39,-3.9,u4+.55,-41.3,'Eine Loge von innen: Theke, Tür zum Umlauf und Sofa. Durch die Glaswand geht es auf den Balkon.'),
+ 'Balkon einer Loge':e(-2.6,u4+1.35,-37.9,1,7,0,'Auf dem Balkon einer Loge, hinter dem Glaszaun.'),
+ 'Logen und Rang 4':e(-6,22,-34.9,-2,20,-38.9,'Rang 4: Balkone der Logen mit Glaszaun, dazwischen je eine Tür mit Treppe zu den Sitzen.'),
  'Zwischentreppen':e(-15,10.5,3,-3,8.6,27,'Zwischen zwei Haupttreppen an den Türen liegt je eine schmale Zwischentreppe ohne eigene Tür.'),
  'Stirnseite':e(44.1,11.5,1.5,0,7,0,'Rang 2 an der Stirnseite.'),
  'Spielfeld':e(17,1.9,8.5,-8,9,-6,'Auf dem Spielfeld, mitten zwischen den Rängen.'),
@@ -70,7 +75,7 @@ const BL={
  'Lichtdecke':e(-13,3.5,11,8,22,-7,'Lichtträger nach dem Vorbild der Little Caesars Arena, genau unter den Rändern der Folienkissen.'),
  'Technikdecke':e(-28,24.4,12,10,26.4,-6,'Zwischen Lichtträgern und Dach: das Netz aus Seilen und Luftstützen.'),
  'Dach von oben':e(0,2600,18,0,26,0,'Genau von oben: Die Träger verschwinden unter den Rändern der Kissen.',1),
- 'Von oben':e(0,118,34,0,4,2,'Ohne Dach: Spielfeld, drei Ränge und Umläufe.',1),
+ 'Von oben':e(0,118,34,0,4,2,'Ohne Dach: Spielfeld, vier Ränge, Logen und Umläufe.',1),
  'Schnitt':e(92,24,16,0,11,3,'Schnitt durch die Mitte: links die Straße mit der Glasfront, rechts die Rückseite.',1)};
 const FREI=Object.values(BL).map(b=>b.p);let wahl='Straßenfront';
 function groesse(){const w=el.clientWidth||innerWidth,h=el.clientHeight||innerHeight;R.setSize(w,h);C.aspect=w/h;C.updateProjectionMatrix()}
@@ -93,7 +98,7 @@ function schleife(t){const dt=Math.min(.1,Math.max(0,(t-letzt)/1000));mittel+=(M
 const roh=Uint8Array.from(atob("@@GLB@@"),c=>c.charCodeAt(0));
 new THREE.GLTFLoader().parse(roh.buffer,'',g=>{
  wl('ar','Belegung',[['',['Handball','Eishockey',['Fussball','Kleinfeldfußball'],'Konzert']]],wechsel);
- wl('bp','Blickpunkt',[['Stadt',['Straßenfront','Eingang','Gegenüber','Aus der Luft','Lieferhof']],['Umläufe',['Foyer','Fanshops','Umlauf 1','Umlauf 2','Umlauf 3']],['Ränge',['Rang 1, Reihe 9','Rang 2, Reihe 4','Rang 3, letzte Reihe','Zwischentreppen','Stirnseite']],['Innenraum',['Spielfeld','Bande und Bänke','Spielerbank','Strafkabinen','Umkleide','Spielertunnel','Eis und Kälte','Videowürfel','Spielertafel','Unter dem Würfel','Lichtdecke','Technikdecke']],['Überblick',['Dach von oben','Von oben','Schnitt']]],blick);
+ wl('bp','Blickpunkt',[['Stadt',['Straßenfront','Eingang','Gegenüber','Aus der Luft','Lieferhof']],['Umläufe',['Foyer','Fanshops','Umlauf 1','Umlauf 2','Umlauf 3','Umlauf 4']],['Ränge',['Rang 1, Reihe 9','Rang 2, Reihe 4','Rang 3, letzte Reihe','Rang 4, Reihe 2','Logen und Rang 4','Logen von innen','Balkon einer Loge','Zwischentreppen','Stirnseite']],['Innenraum',['Spielfeld','Bande und Bänke','Spielerbank','Strafkabinen','Umkleide','Spielertunnel','Eis und Kälte','Videowürfel','Spielertafel','Unter dem Würfel','Lichtdecke','Technikdecke']],['Überblick',['Dach von oben','Von oben','Schnitt']]],blick);
  wl('fe','Fenster zeigen',[['',['Spiel live','Werbung','Lichtspiel','Aus']]],n=>{fenster=n;A.frontBild();A.licht();zeige();if(!['Straßenfront','Eingang','Gegenüber'].includes(wahl))blick('Straßenfront')});
  wl('ze','Tageszeit',[['',['Tag','Abend']]],n=>{zeit=n;A.licht();zeige()});
  kn('','da',()=>{dachAb=!dachAb;A.licht();zeige()});kn('','pu',()=>{volk=!volk;A.fuellen();zeige()});

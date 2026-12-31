@@ -32,6 +32,8 @@ tags: [idee]
 
 „Für die LED unter dem Eis haben wir in der Firbrooker Arena eine Lösung die wir übernehmen könnten. Und wir können zwischen den Haupttreppen schmälere zwischen Treppen ziehen, die keine Tür haben.“ (Simon, 31.12.2026)
 
+„Wir bauen den Gang und stocken einen Rang auf. Der hat alle weggefallenen Sitzplätze und die VIP Logen, die wir noch nicht haben. Zwischen zwei Logen ist die Treppe und Tür zu den Sitzplätzen, die Logen haben eigene Balkone mit Glaszaun und Sitze“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Das Äußere hat Simon angenommen (31.12.2026). Alle Maße, Farben und Einzelheiten darunter sind ein Vorschlag von Claude *(Entwurf)*.
 
@@ -44,10 +46,10 @@ Fest ist, was oben in Simons Worten steht. Das Äußere hat Simon angenommen (31
 ## Plätze *(Entwurf)*
 | Belegung | Plätze | Hinweis |
 |---|---|---|
-| Handball | 10.210 | davon 584 auf ausfahrbaren Tribünen nah am Feld |
-| Eishockey | 9.626 | |
-| Kleinfeldfußball | 9.626 | |
-| Konzert | 8.012 | 6.072 Sitze und 1.940 Stehplätze; hinter der Bühne bleibt frei |
+| Handball | 11.586 | davon 584 auf ausfahrbaren Tribünen nah am Feld |
+| Eishockey | 11.002 | davon 396 auf den Balkonen der Logen |
+| Kleinfeldfußball | 11.002 | |
+| Konzert | 8.846 | 6.906 Sitze und 1.940 Stehplätze; hinter der Bühne bleibt frei |
 
 In jeder Zahl stecken 100 Rollstuhlplätze. Sie liegen in der obersten Reihe von Rang 1 und sind von Umlauf 1 ohne Stufen erreichbar.
 
@@ -65,25 +67,31 @@ In jeder Zahl stecken 100 Rollstuhlplätze. Sie liegen in der obersten Reihe von
 ## Ränge und Umläufe *(Entwurf)*
 | Rang | Reihen | Sitze | Neigung | Sichtlinie (C-Wert) |
 |---|---|---|---|---|
-| Rang 1 | 13 | 4.006 | 29° | 97 bis 116 mm |
-| Rang 2 | 7 | 3.068 | 34° | 69 bis 85 mm |
-| Rang 3 | 6 | 3.208 | 35° | 60 bis 68 mm |
+| Rang 1 | 13 | 3.662, dazu 100 Rollstuhlplätze | 29° | 97 bis 116 mm |
+| Rang 2 | 7 | 2.872 | 34° | 69 bis 85 mm |
+| Rang 3 | 5 | 2.488 | 35° | 60 bis 68 mm |
+| Rang 4 | 3 | 1.484 | 36° | −16 mm, auf Lücke gesetzt |
 
-Der C-Wert sagt, wie weit man über den Kopf des Vordermanns hinwegsieht. 60 mm gelten als Minimum, 90 mm als gut. Rang 3 liegt also gerade an der Grenze.
+Der C-Wert sagt, wie weit man über den Kopf des Vordermanns hinwegsieht. 60 mm gelten als Minimum, 90 mm als gut. Rang 3 liegt also gerade an der Grenze, Rang 4 darunter (siehe Grenzen).
 
-Rang 2 beginnt 9,6 m und Rang 3 17,6 m hinter der ersten Reihe. An jeder Balustrade läuft ein LED-Band von 0,9 m Höhe rund um die Halle.
+Rang 2 beginnt 9,6 m , Rang 3 17,6 m und Rang 4 18,4 m hinter der ersten Reihe. An jeder Balustrade läuft ein LED-Band von 0,9 m Höhe rund um die Halle.
 
 | Umlauf | Höhe über der Straße | Lage |
 |---|---|---|
 | Umlauf 1 | 0 m | hinter Rang 1, zugleich Foyer |
 | Umlauf 2 | 5,6 m | hinter Rang 2, vorn offen zum Foyer |
 | Umlauf 3 | 10,9 m | hinter Rang 3, vorn offen zum Foyer |
+| Umlauf 4 | 14,3 m | hinter den Logen, vorn offen zum Foyer, 2,2 m breit |
 
-**Treppen.** Jeder Rang hat 14 Haupttreppen, je eine an einer Tür, 1,65 m breit. Dazwischen liegt je eine schmale Zwischentreppe ohne Tür, 1,20 m breit. Die Haupttreppen sind so bemessen, dass sie die Menge auch allein fassen (nötig 1,61 m). Zwischen zwei Treppen liegen höchstens 20 Sitze, neben den Spielertunneln und der Zufahrt höchstens 10. In den Ecken von Rang 2 und 3 sind die Sitze dafür bis zu 56 statt 50 cm breit. Gegenüber der Fassung ohne Zwischentreppen fallen 756 Sitze weg.
+**Rang 4 und VIP-Logen.** Rang 4 liegt unter dem vorhandenen Dach, außen ändert sich nichts. Vorn liegen drei Sitzreihen, dahinter und 1 m höher 52 Logen. Jede Loge ist rund 5 m breit und 3 m tief, mit Theke, Sofa und Glaswand. Davor liegt der eigene Balkon, 1,5 m tief, mit Glaszaun und 7 oder 8 Sitzen. An 28 Stellen führt zwischen zwei Logen eine Tür mit Treppe hinunter zu den Sitzen. Zwischen zwei Durchgängen liegen je zwei Logen, an den Stirnseiten zum Teil nur eine. Rang 4 hat 1.484 Sitze und ersetzt damit alle 1.260 Plätze, die durch Zwischentreppen und Gang weggefallen sind. Über Rolltreppen im Foyer kommt man bis Umlauf 4.
+
+**Gang hinter den Reihen.** Hinter jedem der unteren drei Ränge liegt ein freier Gang zu den Türen, mindestens 1,20 m breit. Bei Rang 1 sind Wand und Buden dafür nach hinten gerückt, die Rollstuhlplätze bleiben. Bei Rang 2 war der Platz schon da. Bei Rang 3 ist die oberste Reihe entfallen.
+
+**Treppen.** Die Ränge 1 bis 3 haben je 14 Haupttreppen, je eine an einer Tür, 1,65 m breit. Dazwischen liegt je eine schmale Zwischentreppe ohne Tür, 1,20 m breit. Die Haupttreppen sind so bemessen, dass sie die Menge auch allein fassen (nötig 1,61 m). Zwischen zwei Treppen liegen höchstens 20 Sitze, neben den Spielertunneln und der Zufahrt höchstens 10. In den Ecken sind die Sitze dafür bis zu 54 statt 50 cm breit. In Rang 4 hat jede Treppe ihre eigene Tür.
 
 **Wand mit Buden.** Auf jedem Umlauf steht zwischen Gang und Rang eine Wand. An ihr reihen sich 52 Imbissbuden ohne Lücke aneinander, unterbrochen nur von den 14 Türen. Vorn in der Mitte liegen auf jeder Ebene links und rechts der Tür zu Block 2 der Fanshop Handball und der Fanshop Eishockey. Toiletten stehen als Inseln auf Umlauf 1 und 2; Umlauf 3 ist dafür zu schmal.
 
-Die Türen nach draußen sind zusammen 91 m breit. Nach der Bemessung der bayerischen Versammlungsstättenverordnung (1,20 m je 200 Personen) wären rund 62 m nötig. Treppenhäuser und Rettungswege im Inneren sind noch nicht geplant.
+Die Türen nach draußen sind zusammen 91 m breit. Nach der Bemessung der bayerischen Versammlungsstättenverordnung (1,20 m je 200 Personen) wären rund 70 m nötig. Treppenhäuser und Rettungswege im Inneren sind noch nicht geplant.
 
 ## Dach und Licht *(Entwurf)*
 Beide Vorbilder sind kombiniert: Außen und in der Konstruktion gilt das Allegiant Stadium, für das Licht im Innenraum die Little Caesars Arena.
@@ -102,7 +110,7 @@ Aufbau nach dem Videowürfel im SAP Center, aber rund. Zusammen rund 565 m² Bil
 
 | Teil | Maß | Inhalt |
 |---|---|---|
-| Hauptschirm | rund, 16 m Durchmesser, 7,5 m hoch, Unterkante 10,5 m über dem Spielfeld | vier Bilder nebeneinander, dazwischen im Wechsel hohe Tafeln für Heim und Gast, unten der Spielstand |
+| Hauptschirm | rund, 16 m Durchmesser, 7,5 m hoch, Unterkante 10,9 m über dem Spielfeld | vier Bilder nebeneinander, dazwischen im Wechsel hohe Tafeln für Heim und Gast, unten der Spielstand |
 | Schild | über dem Hauptschirm | Name der Arena, noch ein Platzhalter |
 | LED-Ring | 20 m Durchmesser, 2,4 m hoch, hängt frei darüber | Werbung im Wechsel mit Statistiken, Fun Facts und den nächsten Spielen |
 | Kleine Schirme | vier Stück an der schwarzen Unterseite, schräg nach unten | Spiel live für die unteren Reihen |
@@ -111,7 +119,7 @@ Aufbau nach dem Videowürfel im SAP Center, aber rund. Zusammen rund 565 m² Bil
 
 **Programm auf dem Ring.** Jede Seite steht sieben Sekunden, jede zweite ist Werbung: Werbung, Statistik beider Teams, Werbung, Fun Facts, Werbung, nächstes Heim- und Auswärtsspiel. Ein Teil der Fun Facts wird aus dem laufenden Spiel berechnet, zum Beispiel wer am besten trifft oder wie oft ein Tor fällt. Gegner und Termine sind Platzhalter.
 
-Bei einem Tor leuchten alle Teile mit. Bei Konzerten fährt der Hauptschirm nach oben in den Ring hinein. Kein Platz verliert durch den Würfel die Sicht aufs Feld (nachgerechnet mit `arena.py`, jeder siebte Platz).
+Bei einem Tor leuchten alle Teile mit. Bei Konzerten fährt der Hauptschirm nach oben in den Ring hinein. Er hängt seit Rang 4 0,4 m höher. Kein Platz verliert durch den Würfel die Sicht aufs Feld (nachgerechnet mit `arena.py`, jeder siebte Platz).
 
 ## Spielflächen *(Entwurf)*
 | Belegung | Fläche | Boden |
@@ -144,7 +152,8 @@ Der LED-Boden ist fest eingebaut und füllt die ganze Eisfläche, 1.738 m². Der
 **Umkleiden und Tunnel.** Unter dem Rang liegt für jedes Team eine Umkleide von rund 82 m². Daneben führt ein eigener Tunnel, 3 m breit, unter Rang 1 hindurch direkt ans Feld. Beim Eishockey endet er genau vor der äußeren Tür der Spielerbank. Der Boden ist mit Gummimatten für Schlittschuhe belegt. Für die Tunnel fallen in den untersten fünf Reihen Sitze weg.
 
 ## Grenzen
-- **Zwischentreppen ohne Tür:** Sie enden oben an der Wand. Wer dort sitzt, muss durch eine Reihe zur nächsten Haupttreppe. Die Versammlungsstättenverordnung verlangt hinter den Blöcken einen freien Gang von 1,20 m. Fällt dafür in Rang 2 und 3 die oberste Reihe weg, kostet das rund 940 Plätze. In Rang 1 müssten die Rollstuhlplätze anders liegen.
+- **Sicht in Rang 4:** Das Dach begrenzt die Höhe, und steiler als 36° darf die Treppe kaum werden. In der zweiten und dritten Reihe verdecken die Köpfe davor beim Handball auf der nahen Längsseite bis zu 3,6 m Feld. Die Sitze stehen deshalb auf Lücke. Die erste Reihe und die Balkone der Logen sehen alles. Ganz lösen ließe es sich nur mit einer breiteren Halle.
+- **Letzte Reihe in Rang 3:** Rang 4 ragt darüber. Man sieht den Hauptschirm ganz, vom LED-Ring darüber aber den oberen Rand nicht.
 - **Hinter jeder Bande** verschwindet für die vorderen Reihen auf der nahen Seite ein Streifen Boden: beim Handball rund 1 m, beim Eishockey 2 m, beim Fußball knapp 3 m. Das ist in echten Hallen auch so.
 - **Abstand der Handballbande:** Im Europapokal darf sie nur 1 bis 1,5 m vom Feld stehen. Dafür müsste sie näher heran, und die vorderen Reihen sähen weniger von der Linie.
 - **Eis über LED** gibt es schon, aber kleiner und anders gebaut: In Jihlava (seit 2025) und in Guelph (seit September 2026) sind dünne LED-Folien als Werbeflächen in das Eis eingefroren. Eine ganze Eisfläche über einem begehbaren LED-Glasboden habe ich nirgends gefunden.
