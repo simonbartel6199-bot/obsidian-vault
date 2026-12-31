@@ -5,8 +5,6 @@ dokumentart: kanon
 
 **Zweck:** der Band über das Lernen im Kreis, vom Kindergarten bis zur Hochschule. Er regelt, welche Schulen es gibt, wer sie leitet, wer sie besucht und wie die Kinder hinkommen. Die Gebäude stehen im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], die Busse und Bahnen im [[OEPNV_der_Lundharde|ÖPNV-Buch]], die Feste und Semestertermine in den Jahrbüchern.
 
-**Kennzeichnung:** *(offen)* für Ungeklärtes.
-
 **Gliederung:** 1 Überblick · 2 Grundschulen · 3 Weiterführende Schulen · 4 Berufsbildende Schule Lundharde · 5 Hochschule für Ozeanografie · 6 Musikschule, Domsingschule und Volkshochschule · 7 Sonderpädagogik und Inklusion · 8 Kindergärten · 9 Was quer liegt · 10 Schulwege
 
 ---
@@ -26,7 +24,7 @@ dokumentart: kanon
 | **Beschäftigte** | Schulen und Kindergärten in Reetum 340, in Nesborg 230 |
 | **Abitur** | nur an der Gesamtschule Reetum |
 
-*(offen)*: Wer die Schulen in den Dörfern, die Berufsschule, die Musikschule, die Volkshochschule und die Hochschule trägt.
+**Wer was trägt.** Die Städte und Gemeinden tragen ihre Schulen selbst. Der Kreis trägt die Berufsbildende Schule, die Musikschule und die Volkshochschule, weil sie für alle Orte da sind. Das Land bezahlt die Lehrkräfte der Schulen und trägt die Hochschule.
 
 **Ein Kreis, eine Oberstufe.** Nur die Gesamtschule Reetum führt zum Abitur. Die beiden Gemeinschaftsschulen enden nach Klasse zehn, und wer weitermachen will, fährt danach jeden Morgen nach Reetum.
 
@@ -92,6 +90,7 @@ In Langby, Sandhörn, Osterlund und Bakendorp geht die Schule bis Klasse vier. I
 
 | Feld | Angabe |
 |---|---|
+| **Träger** | Stadt Reetum |
 | **Klassen** | fünf bis zum Abitur, einzige Oberstufe des Kreises |
 | **Größe** | rund 900 Schüler |
 | **Liegenschaft** | Schulstraße 20, Nordhörn, Klinkerbau der siebziger Jahre (R-28) |
@@ -109,6 +108,7 @@ Drei Riegel stehen um einen Pausenhof. Im Norden liegen die Klassenräume, im Os
 
 | Feld | Angabe |
 |---|---|
+| **Träger** | Stadt Nesborg |
 | **Klassen** | fünf bis zehn |
 | **Größe** | rund 700 Schüler |
 | **Liegenschaft** | Bootsbauerstraße 12, Sülzviertel, frühere Handelsschule von etwa 1900 (N-37) |
@@ -122,6 +122,7 @@ Die alten Kontorräume sind heute Klassenzimmer, im Anbau hinten liegt die Aula 
 
 | Feld | Angabe |
 |---|---|
+| **Träger** | Gemeinde Frederikskoog |
 | **Klassen** | fünf bis zehn |
 | **Liegenschaft** | Freiheitsstraße 6, Treppengiebelhaus aus Moppen-Backstein neben der Grundschule (K-35) |
 
@@ -135,6 +136,7 @@ Nach Klasse zehn fährt man mit der Bahn oder den Zusatzfahrten der Busse nach R
 
 | Feld | Angabe |
 |---|---|
+| **Träger** | der Kreis |
 | **Aufgabe** | die einzige Berufsschule des Kreises, für alle Auszubildenden unabhängig vom Wohnort |
 | **Liegenschaft** | Malerstraße 8, Nesborg, Sülzviertel, in früheren Werkstätten der Werft (N-38) |
 
@@ -158,6 +160,7 @@ Unterrichtet wird, was die Betriebe im Kreis brauchen. Im Vorderhaus liegen die 
 
 | Feld | Angabe |
 |---|---|
+| **Träger** | das Land |
 | **Größe** | rund 900 Studierende, rund 180 Beschäftigte |
 | **Institute** | vier: Physikalische Ozeanografie, Meeresbiologie, Küsteningenieurwesen, Limnologie |
 | **Liegenschaft** | Am Kai 11, Reetum, zwei umgebaute Speicher mit gläsernem Zwischenbau am Wissenschaftshafen (R-10) |
@@ -177,7 +180,7 @@ Die Studierenden kommen aus dem ganzen Bundesgebiet. Das Sommersemester beginnt 
 
 ### Musikschule Reetum
 
-Die einzige Musikschule des Kreises sitzt im Bürgerhaus am Markt, Krämerstraße 8, dem früheren Gildehaus (R-08). Schüler hat sie aus beiden Städten. Der große Saal im Erdgeschoss ist auch Konzertraum, darüber liegen die Unterrichtsräume.
+Die einzige Musikschule im Kreis gehört dem Kreis und sitzt im Bürgerhaus am Markt, Krämerstraße 8, dem früheren Gildehaus (R-08). Schüler hat sie aus beiden Städten. Der große Saal im Erdgeschoss ist auch Konzertraum, darüber liegen die Unterrichtsräume.
 
 - **Stephan Schult (55), Leiter der Musikschule**
 - **Alma Petersen (29), Cellistin und Lehrerin an der Musikschule** — wohnt in Nesborg und kommt mit der Fähre, wenn das Wetter es zulässt.
@@ -190,7 +193,7 @@ Die Singschule am Dom in Nesborg, Domhof 2, bildet rund achtzig Kinder und Jugen
 
 ### Volkshochschule
 
-Sie hat kein eigenes Haus. Abends nutzt sie in Reetum die Gesamtschule und in Nesborg die Gemeinschaftsschule, im Sommer das Kurhaus, für Kurse am Wasser die Hochschule. Auf dem Programm stehen Sprachen, vor allem Dänisch und gelegentlich Niederländisch, Handarbeit, EDV-Grundkurse für Ältere und jedes Jahr ein Vorbereitungskurs für den Segelschein, für den der Yachtclub wirbt.
+Der Kreis trägt sie, ein eigenes Haus hat sie nicht. Abends nutzt sie in Reetum die Gesamtschule und in Nesborg die Gemeinschaftsschule, im Sommer das Kurhaus, für Kurse am Wasser die Hochschule. Auf dem Programm stehen Sprachen, vor allem Dänisch und gelegentlich Niederländisch, Handarbeit, EDV-Grundkurse für Ältere und jedes Jahr ein Vorbereitungskurs für den Segelschein, für den der Yachtclub wirbt.
 
 ---
 
