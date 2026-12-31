@@ -44,8 +44,10 @@ tags: [idee]
 
 „Dann legen wir das an. Dazu alle weiteren Innenräume die es benötigt und die noch fehlen“ (Simon, 31.12.2026, auf den Vorschlag eines Spielertunnels mit Umkleiden)
 
+„Machen wir das. Um das Stadion soll eine Parkanlage stehen. Mit wegen (wie die Laternen stehen), vielen Bäumen, Grün, Sitzgelegenheiten, Spielplätze, Cafés, Restaurants, Buden, Pavillons, Orangerie, Gewächshaus im Neoklassizismus/Historismus/Jugendstil“ (Simon, 31.12.2026, auf den Vorschlag der Umgebung mit Laternen)
+
 ## Stand
-Fest ist, was oben in Simons Worten steht. Mit 67.263 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau, Videowand, Fassade, die Umläufe mit ihren Räumen, das Dach, die Seitenlinien, das Treppenlicht und das Untergeschoss mit Spielertunneln, Umkleiden und Betriebsräumen. „Erstmal ohne Dach“ ist damit überholt. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
+Fest ist, was oben in Simons Worten steht. Mit 67.263 Plätzen liegt der Entwurf bewusst unter den 70.000 aus der ersten Vorgabe. Alles andere stammt von Claude und trägt *(Entwurf)*. Gebaut sind bisher Tribünen, Spielfeld, Aufgänge, Logenbau, Videowand, Fassade, die Umläufe mit ihren Räumen, das Dach, die Seitenlinien, das Treppenlicht das Untergeschoss mit Spielertunneln, Umkleiden und Betriebsräumen und die Parkanlage ringsum. „Erstmal ohne Dach“ ist damit überholt. „Seite“ ist hier als Schmalseite gelesen: Nur hinter den Endzonen hat der Rand eine Senke, die sich füllen lässt.
 
 3D-Ansicht: [Footballstadion in 3D](https://claude.ai/artifact/UGogtUW82KsXkbNtv2wdSr) (privat, nur mit Simons Konto). Wer dort auf einen Platz tippt, sitzt darauf.
 
@@ -56,6 +58,8 @@ Fest ist, was oben in Simons Worten steht. Mit 67.263 Plätzen liegt der Entwurf
 ![[Footballstadion Umläufe.svg]]
 
 ![[Footballstadion Untergeschoss.svg]]
+
+![[Footballstadion Park.svg]]
 
 ## Form *(Entwurf)*
 Von oben ist das Stadion ein genauer Kreis. Die Tribüne misst 240 m, mit Umläufen und Fassade sind es 269 m. Innen folgen die Reihen weiter dem langen Feld und reichen bis dicht heran.
@@ -184,6 +188,30 @@ Auf Höhe des Rasens liegt unter Tribünen und unterem Umlauf ein ganzes Geschos
 - **Verbindung nach oben:** Die 10 Aufzugsgruppen der Umläufe reichen jetzt bis hier herunter, dazu 5 Treppen zum unteren Umlauf.
 - **Maßstab für die Umkleiden:** Das Raumprogramm für das neue Stadion der Buffalo Bills nennt rund 80 Schränke für das Heimteam, 70 für den Gast und je 20 Duschen.
 
+## Parkanlage *(Entwurf)*
+Der Park umgibt das Stadion als Kreis mit 816 m Durchmesser. Zwischen Vorplatz und Zaun liegen rund 43 ha, 73 % davon sind grün.
+
+- **Wege:** Von jedem der acht Tore führt eine Allee nach außen. Vor dem Hauptportal sind es zwei Bahnen mit Beeten und einem großen Brunnen dazwischen. Zwei Rundwege und geschwungene Pfade verbinden alles, zusammen 12,2 km.
+- **Laternen:** 413 Kandelaber an Alleen, Rundwegen und auf dem Vorplatz, 235 kleinere Laternen an den Pfaden. Kein Wegstück liegt weiter als 22 m von der nächsten entfernt.
+- **Grün:** 2.642 Bäume (Linden, Eichen, Ahorn, Blutbuchen, Birken, Kirschen, Fichten, Weiden), dazu Büsche, Beete, ein Rosengarten, ein Staudengarten und ein Heckenlabyrinth.
+- **Sitzen:** 733 Bänke, dazu Tische auf den Terrassen.
+
+| Bau | Stil und Lage |
+|---|---|
+| Orangerie, 96 × 14 m | Neoklassizismus: ionische Säulen, Giebel, hohe Rundbogenfenster, Kuppel in der Mitte. Nördlich der Hauptachse, die Fenster nach Süden. Innen Zitrusbäume und ein Café |
+| Palmenhaus, 96 × 28 m, 22 m hoch | Eisen und Glas wie im Historismus, mit einem Portal im Jugendstil. Der Orangerie gegenüber |
+| Seerestaurant | Jugendstil, mit Terrasse am Teich |
+| Parkrestaurant, Biergarten, Teehaus | Historismus, mit runden Ecktürmen |
+| Café Kastanie, Musikcafé, Rosencafé | Jugendstil, mit Glasvordach und goldenen Bändern |
+| Monopteros | Neoklassizismus, Rundtempel auf der Insel im Teich, über eine Bogenbrücke erreichbar |
+| Musikpavillon, Rosenpavillon, Teepavillon | Jugendstil, aus Eisen |
+| 28 Buden | achteckig mit Zwiebeldach: 12 auf dem Markt, je 2 vor jedem Tor |
+| 4 Toilettenhäuser | über den Park verteilt |
+
+- **Spielplätze:** ein großer mit Burg, Rutschen, Karussell, Kletternetz, Schaukeln und kleinem Footballfeld, dazu ein Waldspielplatz mit Baumhaus.
+- **Freiflächen:** eine Festwiese vor dem Musikpavillon. Auf dem Vorplatz bleiben ringsum 26 m vor der Fassade frei.
+- **Zufahrt:** Die Rampe ins Untergeschoss liegt im Wäldchen auf der Seite der Videowand. Der äußere Rundweg kreuzt die Straße an einem Zebrastreifen, der innere läuft über dem Tunnel.
+
 ## Logenbau *(Entwurf)*
 Vier Geschosse, 9 m tief, über den obersten Reihen hinter der Endzone. In der Mitte steht ein LED-Schirm, 58 m breit und mit 15,7 m so hoch wie der ganze Bau. Seine Kanten liegen auf beiden Seiten genau in der Flucht einer Treppe auf der Tribüne darunter. Er teilt die Logen in zwei gleiche Hälften. Hinter ihm bleiben Räume ohne Fenster, zum Beispiel für Küchen und Lager; der Flur an der Rückseite verbindet beide Hälften.
 
@@ -231,7 +259,9 @@ Sie sitzen oben an einer Längsseite, genau an der Mittellinie. Der Riegel erset
 - **Gelbe Linie hinter den Bänken:** Nach dem Regelbuch soll sie, wo möglich, 1,8 m hinter den Bänken laufen. So viel Platz ist nicht, sie läuft hier rund 60 cm dahinter.
 - **Kommentatoren:** Ihr Boden liegt gut 1 m tiefer als die Terrasse dahinter. Stufen und ein stufenloser Zugang in den Riegel fehlen noch.
 - **Fluchtwege des Logenbaus:** Die 5 Treppen reichen nur nach der US-Regel für Tribünen im Freien (nötig 2,6 m, gebaut 4,75 m). Für geschlossene Räume wären 9,9 m nötig.
-- **Noch nicht gebaut:** die Umgebung mit Laternen (von Simon für später vorgesehen; Entwürfe für Standkandelaber und Laterne liegen in `schmuck.py` bereit).
+- **Park:** Größe, runde Form, Lage der Bauten und ihre Namen sind angenommen, ebenso die Straße außen herum. Parkplätze und Haltestellen fehlen. Leitungen, Baumwurzeln über dem Untergeschoss, Barrierefreiheit im Einzelnen und Fallschutz auf den Spielplätzen sind nicht geprüft.
+- **Park, Besucherströme:** Die Alleen sind zusammen 140 m breit, nach der Regel für Sportstadien im Freien wären 135 m nötig. Das passt nur, wenn sich alle gleichmäßig verteilen.
+- **Park, Baustile:** Die Formen sind nach typischen Merkmalen gezeichnet, die Einzelheiten aus dem Gedächtnis.
 - **Untergeschoss, Stützen:** 156 von 426 Stützen stünden in Fluren, auf der Straße, im Hof oder in den Haltebuchten. Im Modell enden sie darüber, dort müssten schwere Träger sie abfangen. Gerechnet ist das nicht.
 - **Untergeschoss, Technik und Wege:** Größe von Küche, Lüftung, Kälte, Strom und Löschwasser ist geschätzt. Fluchtwege, Rauchabzug, Kurven für Sattelzüge und Grundwasser sind nicht geprüft. Die 5 Treppen sind nur 1,55 m breit.
 - **Untergeschoss, Presse:** Das Vorbild in Buffalo plant rund 200 Schreibplätze, hier sind es 122 und dazu die Presseplätze im Logenbau.
@@ -254,10 +284,12 @@ Nur zur Inspiration, nichts ist nachgebaut.
 
 Die Rotunde von Ohio ist laut Quelle nach der Kuppel des Pantheons gestaltet. Die großen Rundbögen dort und die Regeln der Säulenordnungen sind aus dem Gedächtnis angesetzt.
 
+**Für den Park:** Das Palmenhaus Schönbrunn in Wien (1882) ist 111 m lang, 28 m breit und 25 m hoch, mit einem Mittelbau und zwei Flügeln. Es gab Aufteilung und Größe für das Gewächshaus vor. Das Orangerieschloss in Potsdam ist mit über 300 m viel länger, in seinen Pflanzenhallen überwintern bis heute Kübelpflanzen.
+
 ## Dateien
 - `Footballstadion Modell/stadion.py` ist die Quelle. Ohne Zusatz baut es Modell, Pläne und 3D-Ansicht, mit `--pruefen` rechnet es Plätze, Abstände und Sicht nach.
-- `Footballstadion Modell/umlaeufe.py` enthält Fassade, Umläufe und Raumliste und wird von `stadion.py` aufgerufen. `schmuck.py` daneben enthält die Verzierungen, `dach.py` das Dach mit Flutlicht und LED-Ring, `seitenlinie.py` alles an den Seitenlinien, `untergeschoss.py` Tunnel, Rampe und alle Räume auf Höhe des Rasens.
-- `Footballstadion Modell/Footballstadion.glb` ist das 3D-Modell der Tribünen ohne Sitze.
+- `Footballstadion Modell/umlaeufe.py` enthält Fassade, Umläufe und Raumliste und wird von `stadion.py` aufgerufen. `schmuck.py` daneben enthält die Verzierungen, `dach.py` das Dach mit Flutlicht und LED-Ring, `seitenlinie.py` alles an den Seitenlinien, `untergeschoss.py` Tunnel, Rampe und alle Räume auf Höhe des Rasens, `park.py` die Parkanlage.
+- `Footballstadion Modell/Footballstadion.glb` ist das 3D-Modell ohne Sitze. Auch Bäume, Laternen, Bänke, Blumen und Zaun setzt erst die 3D-Ansicht ein.
 
 ## Quellen
 - [NFL-Regelbuch 2024](https://operations.nfl.com/media/24emxacq/2024-nfl-rulebook.pdf), Regel 1: Feld, Ränder, Bänke, Tore
@@ -277,6 +309,8 @@ Die Rotunde von Ohio ist laut Quelle nach der Kuppel des Pantheons gestaltet. Di
 - [Videowände in Jacksonville](https://www.sportsvideo.org/2014/07/22/jacksonville-jaguars-to-unveil-worlds-largest-hd-video-displays-from-daktronics/): 60 × 362 Fuß je Wand
 - [Raumprogramm Stadion Buffalo Bills (Empire State Development)](https://esd.ny.gov/sites/default/files/media/document/AppendixBProjectProgramStatement-ECSCCodeComplianceEnforcementServicesRFP.pdf): Umkleiden, Duschen, Presse, Küchen, Betriebsräume
 - [FIFA Stadium Guidelines, Betriebsräume](https://publications.fifa.com/fr/football-stadiums-guidelines/technical-guideline/main-user-groups/offices-and-back-of-house) und [Spieler und Schiedsrichter](https://publications.fifa.com/fr/football-stadiums-guidelines/technical-guideline/main-user-groups/players-and-officials): Anlieferung neben Lager und Müll, eigene Wege für den Betrieb, Untersuchungsraum ab 25 m²
+- [Palmenhaus Schönbrunn (Wikipedia)](https://en.wikipedia.org/wiki/Palmenhaus_Sch%C3%B6nbrunn): Maße und Aufbau
+- [Orangerieschloss Potsdam (SPSG)](https://www.spsg.de/en/palaces-gardens/object/orangery-palace): Länge und Pflanzenhallen
 - [US-Norm ADA, Abschnitt 221.2.1.1](https://www.corada.com/documents/2010ADAStandards/221-2-1-1): 36 Rollstuhlplätze plus einer je 200 Plätze über 5.000, hier also 348
 
 ## Offene Fragen
