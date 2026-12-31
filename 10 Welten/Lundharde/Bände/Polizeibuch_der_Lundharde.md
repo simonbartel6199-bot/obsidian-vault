@@ -14,7 +14,7 @@ Gebäude: [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], Polizeidirektion Re
 | Feld | Kreispolizei | Bundespolizei |
 |---|---|---|
 | **Träger** | das Land; die Kreispolizeibehörde Lundharde ist eine nachgeordnete Behörde der Landespolizei | der Bund |
-| **Finanzierung** | *(offen)* | *(offen)* |
+| **Finanzierung** | das Land | der Bund; die Betriebskosten der „Itzehoe“ teilt sich die Bundespolizei mit dem Wasserstraßen- und Schifffahrtsamt |
 | **Zuständigkeitsgebiet** | der ganze Landkreis, dazu die Ostsee vor Reetum und Norderhavn und der Lundsee | Grenze, Fähr- und Kreuzfahrtterminal, Bahnhof Reetum und Züge |
 | **Standorte** | Reetum, Am Wall 14 · Nesborg, Landstraße 36 · Frederikskoog, Marktplatz 20 | Norderhavn, Containerstraße 2 · Bahnhof Reetum |
 | **Personalstärke** | rund 180 Beschäftigte | rund 70 Beschäftigte |
@@ -24,6 +24,12 @@ Gebäude: [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], Polizeidirektion Re
 **Ilva Warncke (54), Polizeidirektorin** — leitet die Kreispolizeibehörde seit acht Jahren. Vorher war sie bei der Kriminalpolizei in einer Großstadt. Seither lebt sie ruhiger, nach eigener Aussage aber nicht weniger beschäftigt.
 
 **Cathrin Lorentzen (46), Bundespolizeioberrätin** — leitet beide Dienststellen der Bundespolizei von Norderhavn aus.
+
+### Wer bezahlt und beschafft
+
+**Das Land** zahlt Personal, Gebäude, Fahrzeuge und Boote der Kreispolizei und beschafft sie zentral. Ilva Warncke meldet den Bedarf und entscheidet selbst über kleinere Anschaffungen und Reparaturen. Die Räume des Postens Frederikskoog mietet das Land von der Gemeinde.
+
+**POLITIK:** Der Kreis zahlt nichts für die Polizei und hat ihr nichts zu sagen. Der Kreistag kann nur Wünsche äußern.
 
 ---
 
@@ -53,7 +59,7 @@ Kriminalpolizei und Verkehrspolizei arbeiten von Reetum aus für den ganzen Krei
 |---|---|---|---|
 | **Polizeidirektion Reetum** | Kai-Uwe Bock, Streifendienst | Tamme Oltmanns | Reetum und Umland, Langby, Holtum, Osterlund |
 | **Polizeiwache Nesborg** | Reiko Ahlborn | Tamme Oltmanns | Nesborg, Sandhörn, Bakendorp, nachts und am Wochenende Frederikskoog |
-| **Polizeiposten Frederikskoog** | Alrun Harders | *(offen)* | Frederikskoog, bei Bedarf Osterlund, Langby und Holtum |
+| **Polizeiposten Frederikskoog** | Alrun Harders | Tamme Oltmanns | Frederikskoog, bei Bedarf Osterlund, Langby und Holtum |
 
 ### Bundespolizei
 
@@ -61,24 +67,46 @@ Die Bundespolizei ist eine eigene Behörde mit eigener Weisungskette und der Kre
 
 ### Dienstformen
 
-Die Wachen in Reetum und Nesborg arbeiten im Schichtbetrieb. Der Posten Frederikskoog ist tagsüber besetzt. Auf Bakenoog geht an festen Tagen eine **Fußstreife** aus Nesborg, ein bis zwei Beamte, die mit der Fähre übersetzen.
+| Dienststelle | Besetzung |
+|---|---|
+| **Reetum** | tagsüber fünf Streifen, nachts drei; das Lagezentrum rund um die Uhr zu zweit |
+| **Nesborg** | drei Streifen rund um die Uhr; nachts und am Wochenende fährt eine davon auch nach Frederikskoog |
+| **Frederikskoog** | werktags tagsüber eine Streife |
+| **Bakenoog** | an festen Tagen eine **Fußstreife** aus Nesborg, ein bis zwei Beamte, die mit der Fähre übersetzen |
+| **Bootsgruppe** | täglich eine Besatzung für die Ostsee und eine für den Lundsee, nachts Rufbereitschaft |
+
+Eine Streife besteht aus zwei Beamten. Die Besatzung für die Ostsee fährt entweder KP 1 oder KP 2, nie beide zugleich.
 
 ### Führungsdienste
 
 | Rolle | Wer | Vertretung |
 |---|---|---|
-| **Behördenleitung** | Ilva Warncke | *(offen)* |
-| **Schutzpolizei** | Tamme Oltmanns | *(offen)* |
-| **Kriminalpolizei** | Heike Bertram | *(offen)* |
-| **Verkehrspolizei** | Jan-Erik Duve | *(offen)* |
-| **Wachleitung Reetum** | Kai-Uwe Bock | *(offen)* |
-| **Wachleitung Nesborg** | Reiko Ahlborn | *(offen)* |
-| **Posten Frederikskoog** | Alrun Harders | *(offen)* |
-| **Bundespolizei** | Cathrin Lorentzen | *(offen)* |
+| **Behördenleitung** | Ilva Warncke | Tamme Oltmanns |
+| **Schutzpolizei** | Tamme Oltmanns | Kai-Uwe Bock |
+| **Kriminalpolizei** | Heike Bertram | aus der eigenen Direktion |
+| **Verkehrspolizei** | Jan-Erik Duve | aus der eigenen Direktion |
+| **Wachleitung Reetum** | Kai-Uwe Bock | Reiko Ahlborn |
+| **Wachleitung Nesborg** | Reiko Ahlborn | Kai-Uwe Bock |
+| **Posten Frederikskoog** | Alrun Harders | Reiko Ahlborn, von Nesborg aus |
+| **Bundespolizei** | Cathrin Lorentzen | Leitung der Dienststelle am Bahnhof Reetum |
 
 ### Woraus sich die Stärke ergibt
 
-*(offen)*: Schichten, Mindestbesetzung und Ausfallreserve.
+Eine Kraft arbeitet im Jahr rund 1.600 Stunden. Ein Platz, der rund um die Uhr besetzt ist, braucht deshalb etwa fünfeinhalb Leute.
+
+| Bereich | Stärke |
+|---|---|
+| Reetum, Streifendienst | 44 |
+| Reetum, Kriminalpolizei mit Kriminaltechnik | 20 |
+| Reetum, Verkehrspolizei | 12 |
+| Reetum, Lagezentrum | 11 |
+| Reetum, Wache und Empfang | 5 |
+| Reetum, Leitung | 3 |
+| Nesborg, Streifendienst, Wache und Wachleiter | 40 |
+| Frederikskoog | 3 |
+| Bootsgruppe, Reetum und Nesborg | 20 |
+| Verwaltung, Technik und Werkstatt | 22 |
+| **Zusammen** | **180** |
 
 ---
 
@@ -195,14 +223,14 @@ Bei Bedarf kommt ein Hubschrauber vom Typ Eurocopter EC 155-B mit Seeausstattung
 
 | Bereich | Stärke |
 |---|---|
-| **Polizeidirektion Reetum** | rund 95 Beamtinnen und Beamte, dazu Verwaltungskräfte |
+| **Polizeidirektion Reetum** | rund 95 Beamtinnen und Beamte |
 | **Polizeiwache Nesborg** | rund 40 Beamtinnen und Beamte |
 | **Polizeiposten Frederikskoog** | 3 |
+| **Bootsgruppe** | rund 20 |
+| **Verwaltung, Technik und Werkstatt** | rund 22 |
 | **Kreispolizei zusammen** | rund 180 Beschäftigte |
 | **Bundespolizei Norderhavn** | rund 60, Landdienst und wechselnde Besatzung der „Itzehoe“ |
 | **Bundespolizei Bahnhof Reetum** | rund 10 |
-
-*(offen)*: wo die übrigen rund 40 Beschäftigten der Kreispolizei arbeiten.
 
 ### Benannte Personen
 
@@ -213,7 +241,7 @@ Bei Bedarf kommt ein Hubschrauber vom Typ Eurocopter EC 155-B mit Seeausstattung
 | Heike Bertram | 46 | Leiterin der Kriminalpolizei | Reetum |
 | Jan-Erik Duve | 52 | Leiter der Verkehrspolizei | Reetum |
 | Kai-Uwe Bock | 45 | Wachleiter Streifendienst | Reetum |
-| Lena Kruse | 30 | Polizistin | *(offen)* |
+| Lena Kruse | 30 | Polizistin im Streifendienst | Reetum |
 | Reiko Ahlborn | 47 | Wachleiter | Nesborg |
 | Alrun Harders | 41 | Leiterin des Postens | Frederikskoog |
 | Cathrin Lorentzen | 46 | Bundespolizeioberrätin | Norderhavn |
@@ -230,30 +258,47 @@ Bei Bedarf kommt ein Hubschrauber vom Typ Eurocopter EC 155-B mit Seeausstattung
 
 **Alrun Harders (41), Leiterin des Polizeipostens Frederikskoog** — ist auch für Osterlund die nächste Ansprechpartnerin.
 
-Die Polizistin Lena Kruse gehört zur Freiwilligen Feuerwehr Reetum, ihr Porträt steht im [[Feuerwehrbuch_Reetum|Feuerwehrbuch Reetum]].
+Lena Kruse fährt Streife in Reetum. Sie gehört auch zur Freiwilligen Feuerwehr Reetum, ihr Porträt steht im [[Feuerwehrbuch_Reetum|Feuerwehrbuch Reetum]].
 
 ---
 
 ## 7 · Qualifikationen und Ausbildungswege
 
-*(offen)*
+| Aufgabe | Voraussetzung |
+|---|---|
+| **Streifendienst** | dreijähriges Studium an der Polizeihochschule des Landes |
+| **Kriminalpolizei, Verkehrspolizei, Diensthunde, Bootsgruppe** | mindestens drei Jahre Streifendienst und ein eigener Lehrgang |
+| **Boot führen** | dazu ein Patent, für die Ostsee ein größeres als für den Lundsee |
+| **Bundespolizei** | Ausbildung an deren eigenen Schulen |
+
+Die Polizeihochschule und die Schulen der Bundespolizei liegen außerhalb des Kreises. Die Praxisabschnitte des Studiums finden auf den Wachen in Reetum und Nesborg statt.
 
 ---
 
 ## 8 · Nachwuchs
 
-*(offen)*
+Das Land schickt jedes Jahr etwa vier bis fünf neue Beamtinnen und Beamte. Das deckt ungefähr die Pensionierungen. Beide Wachen nehmen Schülerinnen und Schüler für Praktika. Eine Jugendgruppe wie bei Feuerwehr, DRK und THW gibt es nicht.
 
 ---
 
 ## 9 · Abläufe
+
+### Vom Notruf zur Streife
+
+1. Jeder Anruf unter **110** aus dem Kreis landet im Lagezentrum in Reetum.
+2. Das Lagezentrum schickt die nächste freie Streife, egal zu welcher Dienststelle sie gehört.
+3. Braucht es auch Rettungsdienst oder Feuerwehr, geht der Einsatz über eine direkte Leitung an die Integrierte Leitstelle. Umgekehrt gilt dasselbe.
+4. Größere Lagen führt der Wachleiter, sehr große Tamme Oltmanns.
+5. Meldungen aus Zügen, vom Bahnhof Reetum und vom Terminal gehen an die Bundespolizei.
+
+### Wer wohin kommt
 
 | Anlass | Wer kommt | Besonderheit |
 |---|---|---|
 | **Einsatz in Reetum oder Nesborg** | Streife der eigenen Wache | in wenigen Minuten da |
 | **Einsatz in Frederikskoog** | tagsüber der Posten | nachts und am Wochenende die Streife aus Nesborg |
 | **Einsatz in den nächsten Dörfern** | Streife aus Reetum, Nesborg oder Frederikskoog | 15 bis 25 Minuten |
-| **Einsatz in Bakendorp** | Fußstreife, wenn sie auf der Insel ist | sonst nach Fahrplan der Fähre; bei echten Notfällen übernimmt die Inselwehr, bis Verstärkung da ist |
+| **Einsatz in Bakendorp** | Fußstreife, wenn sie auf der Insel ist | sonst nach Fahrplan der Fähre; fährt nachts keine, setzt die Bootsgruppe die Streife über. Bei echten Notfällen übernimmt die Inselwehr, bis Verstärkung da ist |
 | **Größere Ermittlung** | Kriminalpolizei aus Reetum | Verfahren gehen ans Amtsgericht Lundharde |
 | **Unfall auf Landstraße oder Autobahn** | Verkehrspolizei aus Reetum | |
 | **Kontrolle auf See und auf dem Lundsee** | Boote der Kreispolizei | |
@@ -263,9 +308,9 @@ Die Polizistin Lena Kruse gehört zur Freiwilligen Feuerwehr Reetum, ihr Porträ
 
 ## 10 · Belastung und Nachsorge
 
-Die Notfallseelsorge des Kreises, Pastorin Annette Fahretoft in Reetum und Pfarrer Klemens Brockhaus in Nesborg, ist auch für die Polizei da.
+Die meisten kommen auch mit schweren Einsätzen zurecht und fahren danach weiter Streife. Wer nicht mehr kann, sagt es dem Wachleiter und wird abgelöst. Wer später reden will, geht zu den Kollegen, zur Notfallseelsorge oder zu den Psychologen der Landespolizei.
 
-*(offen)*: Nachsorge in der Behörde selbst.
+Die **Notfallseelsorge** des Kreises sind Pastorin Annette Fahretoft in Reetum und Pfarrer Klemens Brockhaus in Nesborg.
 
 ---
 
@@ -281,7 +326,7 @@ Die Notfallseelsorge des Kreises, Pastorin Annette Fahretoft in Reetum und Pfarr
 
 Die Boote der Kreispolizei heißen KP mit Nummer: einstellig auf der offenen See, ab 11 auf dem Lundsee, 21 für das Schlauchboot.
 
-*(offen)*: Farbe der Fahrzeuge und Kleidung.
+Fahrzeuge und Kleidung sehen aus wie überall bei der deutschen Polizei: Die Streifenwagen sind silbern mit blauer Reflexfolie und dem Schriftzug POLIZEI, die Boote haben einen blauen Rumpf und weiße Aufbauten, die Uniform ist dunkelblau. Bei der Bundespolizei steht BUNDESPOLIZEI auf den Wagen. Die Kriminalpolizei arbeitet in Zivil und fährt unauffällige Wagen.
 
 ---
 

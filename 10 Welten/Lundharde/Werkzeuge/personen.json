@@ -21195,7 +21195,7 @@
    "6 · Personal",
    "Benannte Personen"
   ],
-  "zeile": 211,
+  "zeile": 239,
   "art": "tabelle"
  },
  {
@@ -21210,7 +21210,7 @@
    "6 · Personal",
    "Benannte Personen"
   ],
-  "zeile": 212,
+  "zeile": 240,
   "art": "tabelle"
  },
  {
@@ -21225,7 +21225,7 @@
    "6 · Personal",
    "Benannte Personen"
   ],
-  "zeile": 213,
+  "zeile": 241,
   "art": "tabelle"
  },
  {
@@ -21240,7 +21240,7 @@
    "6 · Personal",
    "Benannte Personen"
   ],
-  "zeile": 214,
+  "zeile": 242,
   "art": "tabelle"
  },
  {
@@ -21255,14 +21255,14 @@
    "6 · Personal",
    "Benannte Personen"
   ],
-  "zeile": 215,
+  "zeile": 243,
   "art": "tabelle"
  },
  {
   "name": "Lena Kruse",
   "alter": 30,
-  "rolle": "Polizistin",
-  "text": "*(offen)*",
+  "rolle": "Polizistin im Streifendienst",
+  "text": "Reetum",
   "band": "Polizeibuch_der_Lundharde",
   "abschnitt": "Benannte Personen",
   "kopf": [
@@ -21270,7 +21270,7 @@
    "6 · Personal",
    "Benannte Personen"
   ],
-  "zeile": 216,
+  "zeile": 244,
   "art": "tabelle"
  },
  {
@@ -21285,7 +21285,7 @@
    "6 · Personal",
    "Benannte Personen"
   ],
-  "zeile": 217,
+  "zeile": 245,
   "art": "tabelle"
  },
  {
@@ -21300,7 +21300,7 @@
    "6 · Personal",
    "Benannte Personen"
   ],
-  "zeile": 218,
+  "zeile": 246,
   "art": "tabelle"
  },
  {
@@ -21315,7 +21315,7 @@
    "6 · Personal",
    "Benannte Personen"
   ],
-  "zeile": 219,
+  "zeile": 247,
   "art": "tabelle"
  },
  {
@@ -21330,7 +21330,7 @@
    "6 · Personal",
    "Benannte Personen"
   ],
-  "zeile": 221,
+  "zeile": 249,
   "art": "prosa"
  },
  {
@@ -21345,7 +21345,7 @@
    "6 · Personal",
    "Benannte Personen"
   ],
-  "zeile": 223,
+  "zeile": 251,
   "art": "prosa"
  },
  {
@@ -21360,7 +21360,7 @@
    "6 · Personal",
    "Benannte Personen"
   ],
-  "zeile": 225,
+  "zeile": 253,
   "art": "prosa"
  },
  {
@@ -21375,7 +21375,7 @@
    "6 · Personal",
    "Benannte Personen"
   ],
-  "zeile": 227,
+  "zeile": 255,
   "art": "prosa"
  },
  {
@@ -21390,7 +21390,7 @@
    "6 · Personal",
    "Benannte Personen"
   ],
-  "zeile": 229,
+  "zeile": 257,
   "art": "prosa"
  },
  {
@@ -21405,7 +21405,7 @@
    "6 · Personal",
    "Benannte Personen"
   ],
-  "zeile": 231,
+  "zeile": 259,
   "art": "prosa"
  },
  {
