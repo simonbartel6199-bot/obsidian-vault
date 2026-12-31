@@ -57,6 +57,7 @@ const BL={
  'Rang 3, letzte Reihe':e(6,18.2,37.8,0,8,0,'Der höchste Platz: letzte Reihe in Rang 3.'),
  'Stirnseite':e(44.1,11.5,1.5,0,7,0,'Rang 2 an der Stirnseite.'),
  'Spielfeld':e(17,1.9,8.5,-8,9,-6,'Auf dem Spielfeld, mitten zwischen den Rängen.'),
+ 'Bande und Bänke':e(3,3.2,.5,-1.5,.8,-12,'Blick auf die LED-Banden und die Bänke der Teams.'),
  'Videowürfel':e(20,9,17,0,14.6,0,`Vier Seiten, zusammen ${zahl(2*(F.wuerfel[0]+F.wuerfel[1])*F.wuerfel[2])} m² Bild.`,1),
  'Lichtdecke':e(-13,3.5,11,8,22,-7,'Lichtträger nach dem Vorbild der Little Caesars Arena, genau unter den Rändern der Folienkissen.'),
  'Technikdecke':e(-28,24.4,12,10,26.4,-6,'Zwischen Lichtträgern und Dach: das Netz aus Seilen und Luftstützen.'),
@@ -72,7 +73,7 @@ function blick(n){wahl=n;const b=BL[n];schnitt=n==='Schnitt';if(schnitt||n==='Vo
  else{O.target.copy(p).add(z.sub(p).normalize().multiplyScalar(.5));O.minDistance=O.maxDistance=.5;O.maxPolarAngle=3;O.rotateSpeed=-.35;O.enablePan=O.enableZoom=false;C.near=.12;C.fov=C.aspect<1?82:66}
  C.position.copy(p);C.updateProjectionMatrix();O.update();innen=lage();txt.textContent=b.text;A.licht();zeige()}
 function zeige(){$('bp').value=wahl;$('ar').value=art;$('fe').value=fenster;$('ze').value=zeit;$('da').textContent=dachAb?'Dach aufsetzen':'Dach abnehmen';$('da').setAttribute('aria-pressed',dachAb);$('pu').textContent=volk?'Publikum: an':'Publikum: aus';$('pu').setAttribute('aria-pressed',volk);document.body.classList.toggle('tag',zeit==='Tag'&&!innen)}
-function wechsel(n){art=n;const s=ART[n].ansage;A.stelle();zeige();txt.textContent={Handball:`Handball auf dem LED-Boden: ${zahl(Z.handball)} Plätze, dafür fahren Tribünen bis nah ans Feld.`,Eishockey:`Eishockey: ${zahl(Z.eishockey)} Plätze. Das Eis liegt über dem LED-Boden, das Bild scheint hindurch.`,Fussball:`Kleinfeldfußball, 46 × 28 m auf dem LED-Boden: ${zahl(Z.fussball)} Plätze.`,Konzert:`Konzert: ${zahl(Z.konzert)} Gäste, davon ${zahl(Z.konzert_steh)} im Innenraum. Der Würfel fährt nach oben.`}[n]}
+function wechsel(n){art=n;const s=ART[n].ansage;A.stelle();zeige();txt.textContent={Handball:`Handball auf dem LED-Boden: ${zahl(Z.handball)} Plätze, dafür fahren Tribünen bis nah ans Feld. Die LED-Bande bleibt vor Bänken und Zeitnehmertisch offen.`,Eishockey:`Eishockey: ${zahl(Z.eishockey)} Plätze. Das Eis liegt über dem LED-Boden, das Bild scheint hindurch. Die ganze Bande ist ein LED-Schirm.`,Fussball:`Kleinfeldfußball im Käfig, 46 × 28 m: ${zahl(Z.fussball)} Plätze. Unten LED-Banden, darüber das Ballfangnetz.`,Konzert:`Konzert: ${zahl(Z.konzert)} Gäste, davon ${zahl(Z.konzert_steh)} im Innenraum. Der Würfel fährt nach oben.`}[n]}
 const kn=(n,id,f)=>{const b=document.createElement('button');b.textContent=n;b.id=id;b.onclick=f;nav.append(b)};
 const wl=(id,name,gr,f)=>{const l=document.createElement('label'),t=document.createElement('span'),s=document.createElement('select');t.textContent=name;s.id=id;for(const [g,L] of gr){let z=s;if(g){z=document.createElement('optgroup');z.label=g;s.append(z)}for(const [a,b] of L.map(q=>Array.isArray(q)?q:[q,q]))z.append(new Option(b,a))}s.onchange=()=>f(s.value);l.append(t,s);nav.append(l)};
 let letzt=0,uhr=0,mittel=20,seit=0;
@@ -84,7 +85,7 @@ function schleife(t){const dt=Math.min(.1,Math.max(0,(t-letzt)/1000));mittel+=(M
 const roh=Uint8Array.from(atob("@@GLB@@"),c=>c.charCodeAt(0));
 new THREE.GLTFLoader().parse(roh.buffer,'',g=>{
  wl('ar','Belegung',[['',['Handball','Eishockey',['Fussball','Kleinfeldfußball'],'Konzert']]],wechsel);
- wl('bp','Blickpunkt',[['Stadt',['Straßenfront','Eingang','Gegenüber','Aus der Luft','Lieferhof']],['Umläufe',['Foyer','Fanshops','Umlauf 1','Umlauf 2','Umlauf 3']],['Ränge',['Rang 1, Reihe 9','Rang 2, Reihe 4','Rang 3, letzte Reihe','Stirnseite']],['Innenraum',['Spielfeld','Videowürfel','Lichtdecke','Technikdecke']],['Überblick',['Dach von oben','Von oben','Schnitt']]],blick);
+ wl('bp','Blickpunkt',[['Stadt',['Straßenfront','Eingang','Gegenüber','Aus der Luft','Lieferhof']],['Umläufe',['Foyer','Fanshops','Umlauf 1','Umlauf 2','Umlauf 3']],['Ränge',['Rang 1, Reihe 9','Rang 2, Reihe 4','Rang 3, letzte Reihe','Stirnseite']],['Innenraum',['Spielfeld','Bande und Bänke','Videowürfel','Lichtdecke','Technikdecke']],['Überblick',['Dach von oben','Von oben','Schnitt']]],blick);
  wl('fe','Fenster zeigen',[['',['Spiel live','Werbung','Lichtspiel','Aus']]],n=>{fenster=n;A.frontBild();A.licht();zeige();if(!['Straßenfront','Eingang','Gegenüber'].includes(wahl))blick('Straßenfront')});
  wl('ze','Tageszeit',[['',['Tag','Abend']]],n=>{zeit=n;A.licht();zeige()});
  kn('','da',()=>{dachAb=!dachAb;A.licht();zeige()});kn('','pu',()=>{volk=!volk;A.fuellen();zeige()});
