@@ -182,6 +182,20 @@ class Arena{
  hand(){return this.A.y+(art==='Handball'?1.15:this.A.r)}
 
  // ---------------------------------------------- Bilder der Tafeln
+ // LED-Ring: alle sieben Sekunden eine Seite, jede zweite ist Werbung; dazwischen Statistik, Fun Facts und die nächsten Spiele
+ ringBild(jubel,kon,uhr){const {x,b,h,t}=this.bRing,A=ART[art],n=Math.floor(uni.t.value/7),seite=this.ringSeite??n%6,o=h*.64;x.clearRect(0,0,b,h);
+  const unten=(s,c,w,f='#fff')=>schreib(x,s,c,h*.83,40,f,'center',w),grund=f=>{x.fillStyle=f;x.fillRect(0,0,b,o)};
+  // zwei breite Felder: farbiges Schild links, große Zeile, darunter die kleine
+  const feld=(i,schild,g,f,gross,klein)=>{const l=i*b/2;x.fillStyle=g;x.fillRect(l,0,250,o);schreib(x,schild,l+125,o/2+4,44,f,'center',226);schreib(x,gross,l+270+(b/2-290)/2,o/2+4,64,'#fff','center',b/2-300);unten(klein,l+b/4,b/2-40,'#ffd76a')};
+  if(jubel)for(let i=0;i<4;i++)schreib(x,A.tor,(i+.5)*b/4,h/2+6,130,'#fff');
+  else if(seite%2===0){const S=[['#6d2aa0','STADTBAHN'],['#f2b705','BÄCKEREI AM RING'],['#0a7d5a','BRATWURST AM BLOCK 5'],['#c8202f','KONZERTSOMMER']];grund('#f4f6f8');
+   for(let i=0;i<4;i++){const q=S[(i%2+seite)%4],c=(i+.5)*b/4;x.fillStyle=q[0];x.fillRect(c-b/8+22,14,72,o-28);schreib(x,q[1],c+44,h*.33,60,'#12161d','center',b/4-140);unten(kon?['EINLASS 18:30','BEGINN 20:00'][i%2]:i%2?'FANSHOPS AUF ALLEN UMLÄUFEN':`HEIM ${stand[0]} : ${stand[1]} GAST`,c,b/4-30)}}
+  else if(kon){grund('#180628');const P={1:[['ABLAUF','BEGINN 20:00 UHR','VORBAND AB 19:15 UHR'],['ABLAUF','PAUSE 21:00 UHR','GETRÄNKE AUF ALLEN UMLÄUFEN']],3:[['FUN FACT',Math.round(this.F.bild)+' M² BILD ÜBER DIR','SO GROSS IST DER VIDEOWÜRFEL'],['FUN FACT','DIE BÜHNE IST EIN LED-SCHIRM','DU SIEHST DAS BILD UNTER DEN FÜSSEN DER BAND']],5:[['DEMNÄCHST','KONZERTSOMMER','KARTEN GIBT ES AM EINGANG'],['DEMNÄCHST','HANDBALL · SA 09.01.','ANWURF 19:30 UHR']]}[seite];P.forEach((q,i)=>feld(i,q[0],A.f[i],'#fff',q[1],q[2]))}
+  else if(seite===1){grund('#0b0e13');const H=werte(0),G=werte(1);for(let i=0;i<4;i++){const c=(i+.5)*b/4,w=b/8-14;x.fillStyle=A.heim;x.fillRect(c-w,12,14,o-24);x.fillStyle=A.gast;x.fillRect(c+w-14,12,14,o-24);schreib(x,H[i][1],c-w+84,o/2+4,58,'#fff','center',112);schreib(x,G[i][1],c+w-84,o/2+4,58,'#fff','center',112);schreib(x,H[i][0],c,o/2+4,40,'#ffd76a','center',190);unten(i%2?uhr:`HEIM ${stand[0]} : ${stand[1]} GAST`,c,b/4-30)}}
+  else if(seite===3){grund('#0b0e13');const m=n%12<6?0:1,k=tore[m].indexOf(Math.max(...tore[m])),z=tore[m][k],[mi,se]=uhr.split(':').map(Number),alle=stand[0]+stand[1],takt=(mi*60+se)/alle,FF={Handball:['SEIT 1972 IMMER BEI OLYMPIA','HALLENHANDBALL DER MÄNNER, FRAUEN SEIT 1976'],Eishockey:['DER PUCK KOMMT AUS DEM GEFRIERFACH','KALT SPRINGT ER WENIGER'],Fussball:['5 GEGEN 5, DAZU JE EIN TORWART','DAS FELD IST 46 × 28 METER GROSS']}[art];
+   feld(0,'FUN FACT',A.f[0],'#10141a',...(n%4===1?[`${KADER[art][m][k][1]} TRIFFT AM BESTEN`,`HEUTE ${z} ${z===1?'TOR':'TORE'} FÜR ${m?'DIE GÄSTE':'UNSER TEAM'}`]:[takt<100?`ALLE ${Math.round(takt)} SEKUNDEN EIN TOR`:`ALLE ${Math.round(takt/60)} MINUTEN EIN TOR`,`${alle} TORE IN ${mi} MINUTEN`]));feld(1,'FUN FACT',A.f[0],'#10141a',...FF)}
+  else{grund('#0b0e13');const S={Handball:[['FALKEN NORD','SA 09.01. · 19:30 UHR'],['HC HAFENSTADT','MI 13.01. · 19:00 UHR']],Eishockey:[['EISBRECHER SÜD','FR 08.01. · 19:30 UHR'],['HC BERGTAL','SO 10.01. · 17:00 UHR']],Fussball:[['BLAU-WEISS WEST','SO 10.01. · 15:00 UHR'],['KICKERS AM KANAL','SA 16.01. · 18:00 UHR']]}[art];feld(0,'HEIMSPIEL',A.heim,'#fff','GEGEN '+S[0][0],S[0][1]+' · KARTEN IM FANSHOP');feld(1,'AUSWÄRTS',A.gast,A.gast==='#f0f0f0'?'#14202b':'#fff','BEI '+S[1][0],S[1][1])}
+  t.needsUpdate=true}
  tafel(x,p,l,h,k,kon,jubel){const A=ART[art],li=p-l+20,re=p+l-20,seite=Math.floor(uni.t.value/7)%3,kopf=(t,g,f)=>{x.fillStyle=g;x.fillRect(p-l,0,2*l,84);schreib(x,t,p,46,50,f,'center',2*l-30)},
    zeile=(i,n,a1,a2,f='#fff')=>{const y=96+(i+.5)*(h-104)/n;if(i%2===0){x.fillStyle='rgba(255,255,255,.08)';x.fillRect(p-l,96+i*(h-104)/n,2*l,(h-104)/n)}schreib(x,a1,li,y+3,n>5?36:38,f,'left',n>5?l*1.28:l*.84);schreib(x,a2,re,y+3,n>5?40:44,'#ffd76a','right')};
   x.fillStyle=kon?'#180628':'#0b0e13';x.fillRect(p-l,0,2*l,h);
@@ -192,7 +206,6 @@ class Arena{
   else if(seite===1){kopf(k?'GAST · TEAM':'HEIM · TEAM',g,f);werte(k).forEach((q,i)=>zeile(i,5,...q))}
   else{const i=tore[k].indexOf(Math.max(...tore[k]));kopf(k?'GAST · TOP':'HEIM · TOP',g,f);trikot(K[i][0],118);schreib(x,K[i][1],p,372,56,'#fff','center',2*l-30);schreib(x,tore[k][i]===1?'TOR':'TORE',p,452,40,'#fff');schreib(x,tore[k][i],p,540,104,'#ffd76a')}}
  tafeln(){const A=ART[art],uhr=this.uhr||'41:07',kon=art==='Konzert',jubel=uni.t.value-torT<4&&!kon;
-  const AD=[['#6d2aa0','#fff','STADTBAHN'],['#f2b705','#1a1400','BÄCKEREI AM RING']];
   {const {x,h,t}=this.bLang,b=1024,l=b*.15,m=b*.70,u=h*.78,s=h*.22;x.clearRect(0,0,2*b,h);
    for(const o of [0,b]){
     if(jubel){schreib(x,A.tor,o+b/2,h*.4,200,'#fff');schreib(x,`${stand[0]} : ${stand[1]}`,o+b/2,h*.78,120,'#fff')}
@@ -202,10 +215,7 @@ class Arena{
    // Tafeln: Heim in der Mitte des Bildes, Gast an der Naht; so wechseln sie sich rund um den Würfel ab
    for(const [p,k] of [[b,0],[0,1],[2*b,1]])this.tafel(x,p,l,h,k,kon,jubel);
    t.needsUpdate=true}
-  // Ring: oben Werbung auf hellem Grund, unten eine schmale Zeile mit Hinweisen
-  {const {x,b,h,t}=this.bRing;x.clearRect(0,0,b,h);if(jubel)for(let i=0;i<4;i++)schreib(x,A.tor,(i+.5)*b/4,h/2+6,130,'#fff');
-   else{x.fillStyle='#f4f6f8';x.fillRect(0,0,b,h*.64);for(let i=0;i<4;i++){const q=AD[(i+Math.floor(uni.t.value/7))%2],c=(i+.5)*b/4;x.fillStyle=q[0];x.fillRect(c-b/8+22,14,72,h*.64-28);schreib(x,q[2],c+44,h*.33,60,'#12161d','center',b/4-140);schreib(x,(kon?['EINLASS 18:30','BEGINN 20:00']:[`HEIM ${stand[0]} : ${stand[1]} GAST`,'FANSHOPS AUF ALLEN UMLÄUFEN'])[i%2],c,h*.83,40,'#fff','center',b/4-30)}}
-   t.needsUpdate=true}
+  this.ringBild(jubel,kon,uhr);
   {const {x,b,h,t}=this.bBand;x.clearRect(0,0,b,h);if(jubel)for(let i=0;i<8;i++)schreib(x,A.tor,(i+.5)*b/8,h/2+2,36,'#fff');else{const w=kon?['HEUTE LIVE','WILLKOMMEN IN DER ARENA','HEUTE LIVE','LAUTER!']:[A.ansage,`HEIM ${stand[0]} : ${stand[1]} GAST`,'WILLKOMMEN IN DER ARENA','AUF GEHT’S HEIM'];w.forEach((s,i)=>{schreib(x,s,(i+.5)*b/4,h/2+2,28,'#fff');x.fillStyle=A.f[1];x.fillRect(i*b/4-3,8,6,h-16)})}t.needsUpdate=true}
   {const {x,b,h,t}=this.bBande,W=jubel?null:[[A.f[0],'#10141a',A.ansage],['#0a7d5a','#fff','STADTBAHN'],['#f2b705','#1a1400','BÄCKEREI AM RING'],['#f4f1ea','#14202b','FANSHOP UMLAUF 1'],['#151a4a','#ff6fb1','KONZERTSOMMER'],['#c8202f','#fff','BRATWURST AM BLOCK 5']];
    for(let i=0;i<6;i++){const l=i*b/6;x.fillStyle=W?W[i][0]:'#000';x.fillRect(l,0,b/6+1,h);schreib(x,W?W[i][2]:A.tor,l+b/12,h/2+3,W?44:62,W?W[i][1]:'#fff','center',b/6-28)}t.needsUpdate=true}

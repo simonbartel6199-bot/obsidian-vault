@@ -28,6 +28,8 @@ tags: [idee]
 
 „Da wo vertikal Werbung steht auf dem Würfel sollen Spiekernamen und Statistiken stehen.“ (Simon, 31.12.2026)
 
+„Die Werbung oben darf bleiben, aber im wechsel mit Statistiken, Fun Facts zum Spiel, Ankündigung des nächsten Heim- und/oder Auswärtsspielen“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Das Äußere hat Simon angenommen (31.12.2026). Alle Maße, Farben und Einzelheiten darunter sind ein Vorschlag von Claude *(Entwurf)*.
 
@@ -100,10 +102,12 @@ Aufbau nach dem Videowürfel im SAP Center, aber rund. Zusammen rund 565 m² Bil
 |---|---|---|
 | Hauptschirm | rund, 16 m Durchmesser, 7,5 m hoch, Unterkante 10,5 m über dem Spielfeld | vier Bilder nebeneinander, dazwischen im Wechsel hohe Tafeln für Heim und Gast, unten der Spielstand |
 | Schild | über dem Hauptschirm | Name der Arena, noch ein Platzhalter |
-| LED-Ring | 20 m Durchmesser, 2,4 m hoch, hängt frei darüber | oben Werbung, unten eine Zeile mit Hinweisen |
+| LED-Ring | 20 m Durchmesser, 2,4 m hoch, hängt frei darüber | Werbung im Wechsel mit Statistiken, Fun Facts und den nächsten Spielen |
 | Kleine Schirme | vier Stück an der schwarzen Unterseite, schräg nach unten | Spiel live für die unteren Reihen |
 
 **Tafeln für Heim und Gast.** Alle sieben Sekunden wechselt der Inhalt: erst die Namen mit ihren Toren, dann die Statistik des Teams, dann wer am besten trifft. Nach einem Tor steht dort, wer getroffen hat. Tore, Schüsse und Paraden zählen mit dem Spiel mit. Alle Namen und Zahlen sind Platzhalter. Beim Konzert zeigen die Tafeln den Ablauf des Abends.
+
+**Programm auf dem Ring.** Jede Seite steht sieben Sekunden, jede zweite ist Werbung: Werbung, Statistik beider Teams, Werbung, Fun Facts, Werbung, nächstes Heim- und Auswärtsspiel. Ein Teil der Fun Facts wird aus dem laufenden Spiel berechnet, zum Beispiel wer am besten trifft oder wie oft ein Tor fällt. Gegner und Termine sind Platzhalter.
 
 Bei einem Tor leuchten alle Teile mit. Bei Konzerten fährt der Hauptschirm nach oben in den Ring hinein. Kein Platz verliert durch den Würfel die Sicht aufs Feld (nachgerechnet mit `arena.py`, jeder siebte Platz).
 
