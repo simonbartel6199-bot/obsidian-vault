@@ -10,7 +10,7 @@ organisation: []
 rolle: "Malerbetrieb"
 ort: ["[[Sülzviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ellen Schuback
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Hat den Betrieb ihres Vaters übernommen und auf Restaurierung umgestellt — Kalkfarben, Leimfarben, historische Töne
 - Arbeitet fast nur für Stift und Denkmalpflege
+- Sülzviertel
 
 ## Verbunden mit
 - [[Sülzviertel]] · [[Erik Nickelsen]] · [[Rolf-Werner Steenbock]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Sülzviertel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

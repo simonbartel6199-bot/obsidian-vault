@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Nesborg]]"]
 rolle: "Restauratorin; Zugführerin"
 ort: ["[[Domhalbinsel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg", "Feuerwehrbuch_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg", "Feuerwehrbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Kirsten-Elke Vollrath
@@ -23,6 +23,7 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Arbeitet an den Chorfenstern, seit sechs Jahren, und hat noch fünf vor sich
 - Werkstatt im Grünen Weg, ein Fenster nach Norden, weil Nordlicht nicht täuscht
+- Domhalbinsel
 - Kirsten-Elke Vollrath (36), Zugführerin
 
 ## Verbunden mit
@@ -30,4 +31,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Domhalbinsel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]
 - [[Feuerwehrbuch_Nesborg#Zug 2]]

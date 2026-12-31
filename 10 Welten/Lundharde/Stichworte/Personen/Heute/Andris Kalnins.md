@@ -1,31 +1,30 @@
 ---
 typ: person
 dokumentart: abgeleitet
-id: LU-P-00883
+id: LU-P-01039
 welt: "[[Lundharde]]"
-aliases: ["LU-P-00883"]
-alter: 52
+aliases: ["LU-P-01039"]
+alter: 47
 viertel: []
 organisation: []
-rolle: "St"
+rolle: "Steinmetz an der Dombauhütte"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
-# Andreas Bonhoff
+# Andris Kalnins
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · St. Marien
+47 Jahre · Steinmetz an der Dombauhütte
 
 ## Stichworte
-- die Gemeinde mit den meisten Kurgästen im Gottesdienst
-- Er predigt kurz, weil er weiß, dass die halbe Kirche in zwei Wochen wieder abreist
+- Domhalbinsel
 
 ## Verbunden mit
-- [[St. Marien (Nesborg)]]
+- [[Domhalbinsel]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Bistum und Stift]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

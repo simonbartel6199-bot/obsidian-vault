@@ -10,7 +10,7 @@ organisation: []
 rolle: "Sportökonomin"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Vereinsbuch_der_Lundharde", "Politisches_Netz_der_Lundharde"]
+quelle: ["Vereinsbuch_der_Lundharde", "Politisches_Netz_der_Lundharde", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Kathrin Fiedler
@@ -30,3 +30,4 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Sport]]
 - [[Politisches_Netz_der_Lundharde#Aktive Beteiligte außerhalb der Verwaltung]]
+- [[Stadtbuch_Nesborg#Vereine]]

@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Lindengasse, näher am Platz Am Sande
+Lindengasse — Gasse, die südlichere, näher am Platz, benannt nach den Linden
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Sandviertel]] · [[Nesborg]] · [[Am Sande (Nesborg)]] · [[Sandgasse]]
+- [[Sandviertel]] · [[Nesborg]] · [[Sandgasse]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Sandviertels]]
+- [[Stadtbuch_Nesborg#8 · Sandviertel]]

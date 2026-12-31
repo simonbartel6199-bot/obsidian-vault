@@ -10,7 +10,7 @@ organisation: []
 rolle: "Café am Domplatz"
 ort: ["[[Domhalbinsel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Mia Tychsen
@@ -21,6 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 30 Jahre · Café am Domplatz · Domhalbinsel
 
 ## Stichworte
+- Domhalbinsel
 - Lone Mehrens (32) und Mia Tychsen (30), Café am Domplatz
 - Seit der Schulzeit befreundet, beide von der Halbinsel, beide weggewesen und zurückgekommen — Mehrens hat in Kopenhagen gelernt, Tychsen in Hamburg
 
@@ -28,4 +29,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Domhalbinsel]] · [[Anne-Charlotte Sörensen]] · [[Lone Mehrens]]
 
 ## Fundstellen
+- [[Stadtbuch_Nesborg#14 · Menschen]]
 - [[Buch_der_Menschen_Nesborg#Domhalbinsel]]

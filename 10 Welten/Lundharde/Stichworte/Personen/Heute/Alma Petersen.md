@@ -10,7 +10,7 @@ organisation: []
 rolle: "Cellistin"
 ort: ["[[Domhalbinsel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Alma Petersen
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Kam wegen der Domsingschule, blieb wegen einer Wohnung mit Blick auf den Kreuzgang
 - Unterrichtet an der Musikschule in Reetum und pendelt mit der Fähre, wenn das Wetter es zulässt
+- Domhalbinsel
 
 ## Verbunden mit
 - [[Domhalbinsel]] · [[Reetum]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Domhalbinsel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

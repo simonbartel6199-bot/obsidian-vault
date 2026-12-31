@@ -12,14 +12,14 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Große Bäckerstraße (Südgrenze zum Sandviertel) ist die einzige Hauptstraße, die das Viertel begrenzt — im Osten endet schlicht die Stadt, keine weitere Hauptstraße nötig
+Große Bäckerstraße — Hauptstraße und Südgrenze, vom Kanal bis zur A 34, benannt nach den Bäckern
 
 ## Stichworte
-- Große Bäckerstraße (Nordgrenze zum Marktviertel) und Am Sande (Südgrenze zum Sülzviertel) sind die beiden Hauptstraßen, die das Viertel begrenzen, ohne es zu durchschneiden
+- Große Bäckerstraße — Hauptstraße und Nordgrenze, benannt nach den Bäckern
 
 ## Verbunden mit
-- [[Marktviertel (Nesborg)]] · [[Sandviertel]] · [[Nesborg]] · [[Am Sande (Nesborg)]] · [[Sülzviertel]]
+- [[Marktviertel (Nesborg)]] · [[Sandviertel]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Marktviertels]]
-- [[Stadtbuch_Nesborg#Die Straßen des Sandviertels]]
+- [[Stadtbuch_Nesborg#7 · Marktviertel]]
+- [[Stadtbuch_Nesborg#8 · Sandviertel]]

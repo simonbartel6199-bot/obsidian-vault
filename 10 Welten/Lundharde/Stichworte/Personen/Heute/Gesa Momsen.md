@@ -7,10 +7,10 @@ aliases: ["LU-P-00142"]
 alter: 52
 viertel: ["[[Domhalbinsel]]"]
 organisation: []
-rolle: "wohnt am Bogen"
+rolle: "wohnt am Bogen; Angestellte der Kreisverwaltung"
 ort: ["[[Domhalbinsel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Gesa Momsen
@@ -18,14 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · wohnt am Bogen · Domhalbinsel
+52 Jahre · wohnt am Bogen · Angestellte der Kreisverwaltung · Domhalbinsel
 
 ## Stichworte
 - Haus in der prunkvollsten Zeile, geerbt von der Großmutter, arbeitet in Reetum bei der Kreisverwaltung und pendelt täglich
 - Vermietet kein Zimmer an Gäste, obwohl sie könnte, und wird deshalb von den Nachbarn für etwas seltsam gehalten
+- Domhalbinsel
 
 ## Verbunden mit
 - [[Domhalbinsel]] · [[Reetum]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Domhalbinsel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

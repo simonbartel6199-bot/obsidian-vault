@@ -7,10 +7,10 @@ aliases: ["LU-P-00851"]
 alter: 56
 viertel: []
 organisation: []
-rolle: "Stadtwerke"
+rolle: "Leiterin der Stadtwerke"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Nesborg"]
+quelle: ["Stadtbuch_Nesborg", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Marlies Kamp
@@ -18,13 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-56 Jahre · Stadtwerke
+56 Jahre · Leiterin der Stadtwerke
 
 ## Stichworte
+- hat 190 Beschäftigte an drei Standorten, weil das E-Werk vom Kanal nicht wegzubekommen ist
+- In Reetum liegt alles auf einem Gelände
 
 ## Verbunden mit
-- 
+- [[Reetum]]
 
 ## Fundstellen
+- [[Stadtbuch_Nesborg#Strom, Wärme und Abfall]]
 - [[Politisches_Netz_der_Lundharde#Stadt Nesborg · Verwaltung]]
-- [[Stadtbuch_Nesborg#Stadtverwaltung]]

@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Nesborg]]"]
 rolle: "Wehrführerin"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Nesborg", "Politisches_Netz_der_Lundharde"]
+quelle: ["Feuerwehrbuch_Nesborg", "Stadtbuch_Nesborg", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Kirsten Dircksen
@@ -26,10 +26,12 @@ tags: [lundharde, stichwort, person, entwurf]
 - Verheiratet mit einem Kollegen aus Reetum, den sie auf einem Lehrgang kennengelernt hat; die beiden sehen sich unter der Woche kaum
 - Ungeduldig, redet schnell, fällt Leuten ins Wort
 - Geht bei größeren Einsätzen mit hinein, statt draußen zu stehen — was der Kreisbrandmeister ihr zweimal schriftlich untersagt hat
+- geht bei großen Einsätzen mit hinein, statt draußen zu stehen, was ihr schon zweimal schriftlich untersagt wurde
 
 ## Verbunden mit
 - [[Feuerwehr Nesborg]] · [[Reetum]]
 
 ## Fundstellen
 - [[Feuerwehrbuch_Nesborg#Führungsdienste]]
+- [[Stadtbuch_Nesborg#Die Wehr]]
 - [[Politisches_Netz_der_Lundharde#Aktive Beteiligte außerhalb der Verwaltung]]

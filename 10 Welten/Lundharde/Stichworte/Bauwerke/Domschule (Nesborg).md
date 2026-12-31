@@ -26,3 +26,5 @@ Stil: ehemaliges Stiftsgebäude · Standort: Domhalbinsel · Adresse: Stiftsgass
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-33 · Domschule · C]]
+- [[Stadtbuch_Nesborg#Was dort steht]]
+- [[Stadtbuch_Nesborg#Schulen und Kindergärten]]

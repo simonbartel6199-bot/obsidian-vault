@@ -30,3 +30,4 @@ Anlage: 19./20. Jahrhundert · Stil: Landschaftspark · Standort: Landzunge nör
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-18 · Kurpark · A]]
+- [[Stadtbuch_Nesborg#Kurpark und Landzunge]]

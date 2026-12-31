@@ -27,3 +27,4 @@ Baujahr: Barockraster, Umbau zum Pflegeheim · Stil: Backstein-Giebelhaus · Sta
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-35 · Seniorenresidenz Domblick · C]]
+- [[Stadtbuch_Nesborg#Was dort steht]]

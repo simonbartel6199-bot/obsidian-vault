@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Heiligabend
 
 ## Stichworte
-- Dom St. Petri, 16 Uhr; Bischof Konrad Steinkamp zelebriert, die Domsingschule singt
+- Dom St. Petri, 22 Uhr; Bischof Konrad Steinkamp zelebriert, die Domsingschule singt
 
 ## Verbunden mit
 - [[Nesborg]] · [[Dom St. Petri (Nesborg)]] · [[Konrad Steinkamp]]

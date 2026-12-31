@@ -27,3 +27,5 @@ Baujahr: um 1900 als Handelsschule · Stil: Backstein-Giebelhaus, Sülzviertel �
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-37 · Gemeinschaftsschule Nesborg · B]]
+- [[Stadtbuch_Nesborg#Was dort steht]]
+- [[Stadtbuch_Nesborg#Schulen und Kindergärten]]

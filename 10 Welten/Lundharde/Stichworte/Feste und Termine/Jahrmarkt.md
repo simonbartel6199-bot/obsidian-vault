@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 - Markt und Bahnhofsvorplatz; vier Tage, Fahrgeschäfte, der größte Rummel des Kreises
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Reetum]] · [[Am Sande (Nesborg)]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#September]]

@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Wiesenweg
+Wiesenweg — Nebenstraße östlich der Geeststraße, benannt nach den Wiesen
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Marktviertel (Nesborg)]] · [[Nesborg]]
+- [[Marktviertel (Nesborg)]] · [[Nesborg]] · [[Geeststraße]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Nesborg#7 · Marktviertel]]

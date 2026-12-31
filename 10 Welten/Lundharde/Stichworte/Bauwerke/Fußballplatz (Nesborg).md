@@ -25,3 +25,4 @@ Standort: an der Landstraße, neben der Arena · Adresse: Landstraße 3
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-29 · Fußballplatz · C]]
+- [[Stadtbuch_Nesborg#An der Landstraße]]

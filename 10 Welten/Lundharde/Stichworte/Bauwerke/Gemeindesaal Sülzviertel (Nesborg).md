@@ -27,3 +27,4 @@ Baujahr: um 1900 als Giebelhaus · Stil: Backstein-Giebelhaus mit farbig abgeset
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-43 · Gemeindesaal Sülzviertel · C]]
+- [[Stadtbuch_Nesborg#Was dort steht]]

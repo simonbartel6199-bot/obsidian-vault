@@ -10,7 +10,7 @@ organisation: []
 rolle: "Fahrradverleih an der Promenade"
 ort: ["[[Kurpark und Landzunge]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Rolf-Erik Frederiksen
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Vermietet von April bis Oktober, repariert das ganze Jahr
 - Hat sich auf E-Bikes umgestellt, weil die Gäste älter werden
+- Kurpark und Landzunge
 
 ## Verbunden mit
-- [[Kurpark und Landzunge]]
+- [[Kurpark und Landzunge]] · [[Promenade]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Kurpark und Landzunge]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

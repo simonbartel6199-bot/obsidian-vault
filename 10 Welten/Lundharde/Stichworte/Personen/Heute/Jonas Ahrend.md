@@ -21,6 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 35 Jahre · Kultur
 
 ## Stichworte
+- Museum, Kurkonzerte und Stadtfeste
 
 ## Verbunden mit
 - 

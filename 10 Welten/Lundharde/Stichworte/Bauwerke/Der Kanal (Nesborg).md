@@ -24,3 +24,4 @@ Entstehung: als Wehrgraben der Siedler, seither nie trockengelegt · Standort: q
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-22 · Der Kanal · A]]
+- [[Stadtbuch_Nesborg#Kanal und Brücken]]

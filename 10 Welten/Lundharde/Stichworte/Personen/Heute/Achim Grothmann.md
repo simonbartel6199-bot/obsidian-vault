@@ -10,7 +10,7 @@ organisation: []
 rolle: "Bäcker am Markt"
 ort: ["[[Marktviertel (Reetum)]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Achim Grothmann
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Zweite Generation, öffnet um halb sechs
 - Backt seit vier Jahren wieder mit dem Mehl aus dem Mühlenviertel in Reetum, weil ein Kunde ihn so lange gefragt hat, bis er es probierte
+- Marktviertel
 
 ## Verbunden mit
 - [[Marktviertel (Nesborg)]] · [[Werner Kaminski]] · [[Nesborg]] · [[Mühlenviertel]] · [[Reetum]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Marktviertel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Papenstraße
+Papenstraße — Nebenstraße, die östlichste, benannt nach einem alten Flurnamen
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Papenstraße
 - [[Sülzviertel]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Sülzviertels]]
+- [[Stadtbuch_Nesborg#9 · Sülzviertel]]

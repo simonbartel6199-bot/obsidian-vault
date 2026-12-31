@@ -7,10 +7,10 @@ aliases: ["LU-P-00151"]
 alter: 44
 viertel: ["[[Domhalbinsel]]"]
 organisation: []
-rolle: "Familie mit zwei Kindern"
+rolle: "Verwaltung des Stifts; Familie mit zwei Kindern"
 ort: ["[[Domhalbinsel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Liis Kalnins
@@ -18,9 +18,10 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Familie mit zwei Kindern · Domhalbinsel
+44 Jahre · Verwaltung des Stifts · Familie mit zwei Kindern · Domhalbinsel
 
 ## Stichworte
+- Domhalbinsel
 - Andris (47) und Liis Kalnins (44), Familie mit zwei Kindern
 - Er Steinmetz an der Dombauhütte unter Ohlrich, sie in der Verwaltung des Stifts
 
@@ -28,4 +29,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Domhalbinsel]] · [[Bernhard Ohlrich]] · [[Kirsten-Elke Vollrath]]
 
 ## Fundstellen
+- [[Stadtbuch_Nesborg#14 · Menschen]]
 - [[Buch_der_Menschen_Nesborg#Domhalbinsel]]

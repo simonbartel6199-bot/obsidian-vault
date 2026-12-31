@@ -21,7 +21,8 @@ Standort: am Bahnhofsvorplatz und an der Kurparkkante · Adresse: Bahnhofsgasse 
 - Die einzigen Neubauten, die als Ensemble auftreten
 
 ## Verbunden mit
-- [[Nesborg]]
+- [[Nesborg]] · [[Promenade]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-31 · Hotels im Backsteinlook · E]]
+- [[Stadtbuch_Nesborg#7 · Marktviertel]]

@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Wallstraße — der Ring entlang des alten Walls, umschließt das ganze Viertel
+Wallstraße — Verbindungsstraße, im Bogen um das ganze Viertel, benannt nach dem alten Wall
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Sülzviertel]] · [[Nesborg]] · [[Mareike Ubben]] · [[Ostwall]]
+- [[Sülzviertel]] · [[Nesborg]] · [[Mareike Ubben]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Sülzviertels]]
+- [[Stadtbuch_Nesborg#9 · Sülzviertel]]

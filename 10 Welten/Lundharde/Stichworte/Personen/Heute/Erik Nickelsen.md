@@ -10,7 +10,7 @@ organisation: []
 rolle: "Schlosser"
 ort: ["[[Sülzviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Erik Nickelsen
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Fertigt Geländer, Tore und Beschläge nach altem Muster, oft im Auftrag von Steenbock
 - Werkstatt voller Maße, die er nirgends aufgeschrieben hat
+- Sülzviertel
 
 ## Verbunden mit
 - [[Sülzviertel]] · [[Ellen Schuback]] · [[Rolf-Werner Steenbock]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Sülzviertel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

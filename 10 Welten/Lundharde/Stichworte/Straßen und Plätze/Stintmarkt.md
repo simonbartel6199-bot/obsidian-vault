@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Stintmarkt — die Ringstraße, die einmal komplett um die Halbinsel läuft, an Land- und Wasserseite zugleich
+Stintmarkt — Uferstraße, einmal rund um die Halbinsel, zum See und zum Kanal, benannt nach dem Fischhandel mit Stint
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Domhalbinsel]] · [[Nesborg]] · [[Jan-Otto Andresen]]
+- [[Domhalbinsel]] · [[Nesborg]] · [[Uferstraße]] · [[Jan-Otto Andresen]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen der Domhalbinsel]]
+- [[Stadtbuch_Nesborg#6 · Domhalbinsel]]

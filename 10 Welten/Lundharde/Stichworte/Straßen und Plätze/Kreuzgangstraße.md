@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Kreuzgangstraße — auf Höhe des Doms, nördliche Seite
+Kreuzgangstraße — Querstraße auf der Höhe des Doms, an der Nordseite, benannt nach dem Kreuzgang
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Kreuzgangstraße — auf Höhe des Doms, nördliche Seite
 - [[Domhalbinsel]] · [[Nesborg]] · [[Grüner Weg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen der Domhalbinsel]]
+- [[Stadtbuch_Nesborg#6 · Domhalbinsel]]

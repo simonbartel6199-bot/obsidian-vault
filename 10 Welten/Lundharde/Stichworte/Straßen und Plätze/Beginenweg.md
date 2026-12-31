@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Beginenweg
+Beginenweg — Querstraße südlich des Doms, benannt nach den Beginen
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Beginenweg
 - [[Domhalbinsel]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen der Domhalbinsel]]
+- [[Stadtbuch_Nesborg#6 · Domhalbinsel]]

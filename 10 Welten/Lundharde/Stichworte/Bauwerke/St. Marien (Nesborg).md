@@ -25,7 +25,8 @@ St. Marien
 - Der Wirtschaftshofrest: Einstöckiger Backsteinbau mit Segmentbogentoren, heute Gemeindehaus
 
 ## Verbunden mit
-- [[Marktviertel (Nesborg)]] · [[Erstkommunion]] · [[Andreas Bonhoff]]
+- [[Marktviertel (Nesborg)]] · [[Erstkommunion]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-08 · St. Marien · A]]
+- [[Stadtbuch_Nesborg#Die drei Pfarrkirchen]]

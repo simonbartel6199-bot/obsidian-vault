@@ -7,10 +7,10 @@ aliases: ["LU-P-00134"]
 alter: 51
 viertel: []
 organisation: ["[[Feuerwehr Nesborg]]"]
-rolle: "A-Dienst, Leiter des Tagdienstes"
+rolle: "A-Dienst, Leiter des Tagdienstes; Leiter des Tagdienstes"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Nesborg", "Buch_der_Kreiswehren"]
+quelle: ["Feuerwehrbuch_Nesborg", "Stadtbuch_Nesborg", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Carsten Kaltenbach
@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-51 Jahre · A-Dienst, Leiter des Tagdienstes · Feuerwehr Nesborg
+51 Jahre · A-Dienst, Leiter des Tagdienstes · Leiter des Tagdienstes · Feuerwehr Nesborg
 
 ## Stichworte
 - Schwer, breit, ein Gesicht, das immer leicht gerötet ist
@@ -26,10 +26,12 @@ tags: [lundharde, stichwort, person, entwurf]
 - Geschieden, eine erwachsene Tochter in Kiel, die er zu selten sieht und das auch sagt
 - Sarkastisch bis an die Grenze, weich darunter
 - Rechnet gern vor, dass die Nesborger Wehr älter sei als jede andere im Land, und liegt damit meistens daneben
+- wollte drei Jahre bleiben und ist im neunzehnten
 
 ## Verbunden mit
 - [[Feuerwehr Nesborg]]
 
 ## Fundstellen
 - [[Feuerwehrbuch_Nesborg#Führungsdienste]]
+- [[Stadtbuch_Nesborg#Die Wehr]]
 - [[Buch_der_Kreiswehren#Die feste Besetzung — 13 Mitglieder]]

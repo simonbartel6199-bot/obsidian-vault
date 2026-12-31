@@ -10,7 +10,7 @@ organisation: []
 rolle: "Auszubildender"
 ort: ["[[Sandviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Til Rasmussen
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Lernt Anlagenmechaniker in einem Betrieb im Sülzviertel, wohnt noch bei den Eltern und spart auf ein Auto
 - Spielt Handball in der zweiten Mannschaft
+- Sandviertel
 
 ## Verbunden mit
 - [[Sandviertel]] · [[Marcel Zarins]] · [[Sülzviertel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Sandviertel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Stiftsgasse, Ostseite
+Stiftsgasse — Gasse an der Ostseite des Domblocks, benannt nach dem Stift
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Stiftsgasse, Ostseite
 - [[Domhalbinsel]] · [[Nesborg]] · [[Domschule (Nesborg)]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen der Domhalbinsel]]
+- [[Stadtbuch_Nesborg#6 · Domhalbinsel]]

@@ -10,7 +10,7 @@ organisation: []
 rolle: "Freikirche; Pastor"
 ort: ["[[Sülzviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg", "Gemeindebuch_der_Lundharde", "Gebaeudefuehrer_der_Lundharde"]
+quelle: ["Buch_der_Menschen_Nesborg", "Gemeindebuch_der_Lundharde", "Stadtbuch_Nesborg", "Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Micha Roth
@@ -27,6 +27,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - kam aus Hessen, spielt Gitarre, predigt in Turnschuhen
 - Vorsitz des Ältestenrats: **Tobias Grothe (44)**. Älteste: **Larissa Kessler (41)**. Jugendarbeit unter anderem von **Ines Kramer (33)**, Erzieherin im städtischen Kindergarten, die aus Bremen wegen der günstigen Miete kam und wegen der Freikirche blieb
 - **Die Band: Yannik Wendland (26)**, Gitarre und Gesang, und **Svenja Achterberg (29)**, Keyboard — beide auch in der Jugendarbeit aktiv
+- Sülzviertel
 - Pastor: Micha Roth (39)
 
 ## Verbunden mit
@@ -35,4 +36,5 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Sülzviertel]]
 - [[Gemeindebuch_der_Lundharde#07 · Freikirche Nesborg]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]
 - [[Gebaeudefuehrer_der_Lundharde#N-40 · Freikirche Nesborg · B]]

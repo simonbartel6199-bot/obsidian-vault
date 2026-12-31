@@ -16,11 +16,11 @@ Ausgelagertes Buch zum *Stadtbuch Nesborg* — die gelbe Hälfte des Doppelkapit
 
 **Ferdinand Brars Gasthaus im Grünen Weg** — der alteingesessene Ort: zwölf Tische, keine Karte, drei Gerichte am Tag. Wer hier isst, wohnt meistens auf der Halbinsel. Die Gäste, die Silvia Kraaz nach ihren Führungen herschickt, sind der einzige Fremdverkehr, und Brar findet das gerade noch erträglich.
 
-**Anne-Charlotte Sörensens Laden an der Schmiedestraße** — Nahversorgung und Nachrichtenumschlag in einem. Man geht hin, auch wenn man nichts braucht, weil man sonst nicht erfährt, wer krank ist.
+**Anne-Charlotte Sörensens Laden in der Stiftsgasse** — Nahversorgung und Nachrichtenumschlag in einem. Man geht hin, auch wenn man nichts braucht, weil man sonst nicht erfährt, wer krank ist.
 
 **Der Stintmarkt am Wasser** — die Uferstraße im Bogen. Abends spazieren dort die Anwohner, morgens sitzen Angler an der Kaikante. Vor Andresens Bootsschuppen steht immer irgendetwas Halbfertiges, das man begutachten kann.
 
-**Die Lundburgbrücke** — kein Treffpunkt, aber die Stelle, an der jeder anhält. Von dort sieht man die weiße Domfassade in ganzer Höhe, und Jens Wiechmann kennt alle, die regelmäßig stehen bleiben.
+**Die Lundburgbrücke** — kein Treffpunkt, aber die Stelle, an der jeder anhält. Von dort sieht man den Dom in ganzer Höhe, und Jens Wiechmann kennt alle, die regelmäßig stehen bleiben.
 
 **Die Kaikante am Stintmarkt** — im Sommer die Badestelle der Halbinsel. Man springt von der Kante, klettert an der Leiter zurück, und die Älteren schauen von der Uferstraße aus zu. Offiziell ist es nicht erlaubt, offiziell hat auch noch nie jemand etwas gesagt. Wer bei Andresen vorbeigeht, bekommt die Handtücher trocken gehängt.
 
@@ -40,7 +40,7 @@ Ausgelagertes Buch zum *Stadtbuch Nesborg* — die gelbe Hälfte des Doppelkapit
 
 **Der Bahnhof** — kein Aufenthaltsort, aber der Punkt, an dem die Stadt jeden Morgen und jeden Nachmittag durchläuft. Schüler zur Oberstufe, Pendler nach Reetum, Kurgäste mit Koffern. Klaus-Jürgen Deichmann steht davor, wenn ein Zug kommt.
 
-**Die Kneipe „Zum Anker" an der Bäckerstraße** — die einzige des Viertels, alteingesessen, laut, ohne Anspruch. Wer am Markt arbeitet, geht nach Feierabend dorthin.
+**Die Kneipe „Zum Anker" an der Großen Bäckerstraße** — die einzige des Viertels, alteingesessen, laut, ohne Anspruch. Wer am Markt arbeitet, geht nach Feierabend dorthin.
 
 **Die Rathaustreppe** — die doppelläufige Freitreppe an der Südseite. Kein Treffpunkt im Wortsinn, aber der Ort, an dem in Nesborg fotografiert wird: Hochzeiten, Schulabschlüsse, Vereinsjubiläen. Wer heiratet, steht dort, und wer vorbeikommt, bleibt stehen.
 

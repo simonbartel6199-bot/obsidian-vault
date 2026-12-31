@@ -27,3 +27,5 @@ Stil: drei zusammengelegte Giebelhäuser im Barockraster, wie die Nachbarhäuser
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-34 · MVZ Nesborg · C]]
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#3 · MVZ Nesborg]]
+- [[Stadtbuch_Nesborg#Was dort steht]]
+- [[Stadtbuch_Nesborg#Gesundheit und Pflege]]

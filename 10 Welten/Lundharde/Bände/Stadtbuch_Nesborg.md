@@ -3,706 +3,789 @@ dokumentart: kanon
 ---
 # Stadtbuch Nesborg
 
-*Bischofsstadt auf der Halbinsel im Lundsee*
+## 1 · Überblick
 
----
+**Die Bischofsstadt im Lundsee, die mit Salz reich wurde und heute von ihren Kurgästen lebt.**
 
-**Karte:** [[10 Welten/Lundharde/Plaene/Gesamtkarte_Nesborg.svg|Gesamtkarte, Ausschnitt Nesborg]] mit [[Strassenregister_Lundharde|Straßenregister]]. **Älterer Plan:** [[10 Welten/Lundharde/Plaene/Orte/Nesborg_Stadtplan.svg|Nesborg Stadtplan]] — Domhalbinsel, Brücken, Landteil mit Barockraster und die vier Viertel. **Wappen:** [[10 Welten/Lundharde/Plaene/Wappen/Nesborg_Wappen.svg|Nesborg Wappen]].
+**Zweck:** der Band über Nesborg. Die Gebäude stehen im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], der Dom im [[Dom_St_Petri|Häuserbuch Dom St. Petri]], die Zahlen zu Einwohnern, Mieten und Betrieben in der [[Gesellschaftsstruktur_Nesborg|Gesellschaftsstruktur Nesborg]], die Leute im [[Buch_der_Menschen_Nesborg|Buch der Menschen Nesborg]], ihre Treffpunkte im [[Buch_vom_Leben_in_Nesborg|Buch vom Leben in Nesborg]], ihre Verbindungen im [[Beziehungsnetz_Nesborg|Beziehungsnetz Nesborg]], die Wehr im [[Feuerwehrbuch_Nesborg|Feuerwehrbuch Nesborg]], die Vereine im [[Vereinsbuch_der_Lundharde|Vereinsbuch]], die Termine im [[Jahrbuch_Nesborg|Jahrbuch Nesborg]], Rat und Verwaltung im [[Politisches_Netz_der_Lundharde|Politischen Netz]].
 
-## I · Überblick
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Nesborg.svg|Gesamtkarte, Ausschnitt Nesborg]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Nesborg_Stadtplan.svg|Nesborg Stadtplan]] · Wappen: [[10 Welten/Lundharde/Plaene/Wappen/Nesborg_Wappen.svg|Nesborg Wappen]]
 
-### Steckbrief
-
-| | |
+| Feld | Angabe |
 |---|---|
-| Name | Nesborg |
-| Namensdeutung | *Nes* für Landzunge, *-borg* für Burg — dänisch geprägt |
-| Einwohner | 30.000 |
-| Ortslage | 7,50 km², Dichte 4.000 Einwohner/km² |
-| Gemeindefläche | rund 31 km² |
-| Lage | Halbinsel im Lundsee, durch einen Kanal vom Landteil getrennt, verbunden durch zwei Brücken |
-| Stadtviertel | Domhalbinsel · Marktviertel · Sandviertel · Sülzviertel |
-| Bistumsgründung | 1163 |
-| Dombau | ab 1170 |
-| Stadtrecht | 1204, verliehen vom **Bischof** — nicht vom Landesherrn |
-| Festungsausbau | 1679 |
-| Brand | 1683, Wiederaufbau 1684–1700 |
-| Zum Kreis | 1867; der Domhof erst 1937 |
-| Verkehr | Endpunkt der A 34, Anschluss an B 1 und Landstraße, Kopfbahnhof im Marktviertel, Fähren nach Reetum und Frederikskoog |
-| Stadtfarben | Weiß und Gold |
+| **Einwohner** | 30.000 · Median 42 Jahre |
+| **Fläche** | Ortslage 7,50 km² · Gemeinde rund 31 km² mit Marsch und Geest |
+| **Dichte** | 4.000 Einwohner/km² in der Ortslage |
+| **Lage** | Halbinsel im Lundsee und das Ufer gegenüber, durch einen Kanal getrennt und durch zwei Brücken verbunden |
+| **Bistum** | seit 1163, Dombau ab 1170 |
+| **Stadtrecht** | 1204, verliehen vom Bischof |
+| **Brand** | 1683, Wiederaufbau 1684 bis 1700 |
+| **Zum Kreis** | 1867, der Domhof erst 1937 |
+| **Gliederung** | vier Viertel: Domhalbinsel, Marktviertel, Sandviertel und Sülzviertel · dazu Kurpark und Landzunge im Norden |
+| **Anbindung** | Endpunkt der A 34 · B 1 · Kopfbahnhof des RE 1 · Seelinien 1 und 2 · vier Stadtlinien im Viertelstundentakt · Regiobusse |
+| **Häfen** | Yachthafen, Fähranleger |
+| **Zuständigkeiten** | eigene Stadtverwaltung · Sitz des Bistums · Berufsschule für den Kreis · Feuerwache mit Tagdienst, Rettungswache, Polizeiwache |
+| **Namensdeutung** | dänisch, *Nes* für Landzunge und *borg* für Burg |
+| **Stadtfarben** | Weiß und Gold |
+| **Prägung** | **eine Kurstadt mit zwei Gesichtern, gewachsen um den Dom und geplant auf dem Land gegenüber** |
 
-### Die Stadt in drei Sätzen
+**Entfernungen**
 
-Nesborg liegt auf einer Landzunge im Lundsee, die ein Kanal vom Ufer trennt und zwei Brücken wieder damit verbinden. Auf der Halbinsel steht der Dom St. Petri mit seinen drei Türmen über einem Ort, der 1683 als einziger dem Brand entging; drüben auf dem Landteil wurde alles andere in siebzehn Jahren neu gebaut, in geraden Zeilen und rechten Winkeln. Die Stadt ist damit zweimal vorhanden — einmal so, wie sie war, und einmal so, wie man sie danach haben wollte.
+| Ort | Entfernung | Wofür |
+|---|---|---|
+| Sandhörn | 22,5 km, 23 Minuten | Pendler, Rettungswagen und Streife fahren von hier |
+| Frederikskoog | 22,6 km, 24 Minuten | Supermarkt, Kleinhandwerk |
+| Osterlund | 34,0 km, 33 Minuten | Kundschaft für MVZ und Handel |
+| Reetum | 35,1 km, 35 Minuten | Klinikum, Oberstufe, Kreisverwaltung |
+| Langby | 42,0 km, 38 Minuten | Auszubildende auf dem Weg zur Berufsschule |
+| Norderhavn | 45,1 km, 39 Minuten | Großeinkauf, Arbeit im Gewerbegebiet |
+| Holtum | 55,6 km, 53 Minuten | Auszubildende auf dem Weg zur Berufsschule |
+
+Über den See ist es kürzer. Mit dem Schiff sind es 13,0 km nach Reetum und 14,2 km nach Frederikskoog.
 
 ### Wappen
 
 **Blasonierung:** In Silber der rote Dom mit seinen drei Türmen über blauem Wellenschildfuß.
 
-Der Dom steht für das Bistum und für das, was den Brand überstand; der Wellenschildfuß für Lundsee und Kanal. **Stadtfarben Weiß und Gold**, nach dem Rang des Apostels Petrus, dem die Kirche geweiht ist — nicht nach dem Kirchenstaat.
-
-### Zwei Städte, zwei Stadtrechte
-
-Reetum erhielt sein Stadtrecht **1252 vom Landesherrn**, Nesborg **1204 vom Bischof**. Nesborg ist damit nicht nur die ältere Stadt; die beiden Rechte stammen aus verschiedenen Quellen. Daraus erklärt sich die Sonderstellung des **Stifts Nesborg**, das bis 1867 niemandem außer sich selbst gehörte.
+Der Dom steht für das Bistum und für das, was den Brand überstand, der Wellenschildfuß für Lundsee und Kanal. Die Stadtfarben Weiß und Gold folgen dem Rang des Apostels Petrus, dem der Dom geweiht ist.
 
 ---
 
-## II · Geschichte
+## 2 · Geschichte
 
 ### Die dänische Landnahme
 
-Im frühen 12. Jahrhundert setzen **dänische Siedler** über den Lundsee und finden die Landzunge: von drei Seiten Wasser, nur eine schmale Verbindung zum Ufer, gutes Trinkwasser, Fischgründe vor der Tür. Sie riegeln den Hals mit Wall und Graben ab und bauen darauf die **Lundburg** aus Holz und Erde. Daher der Name — *Nes-borg*, die Burg auf der Landzunge. Der Ort ist von Anfang an ein Stützpunkt, keine Bauernsiedlung.
+Im frühen 12. Jahrhundert setzten dänische Siedler über den Lundsee und fanden die Landzunge: Wasser auf drei Seiten, gutes Trinkwasser und Fischgründe vor der Tür. Sie zogen einen Graben quer durch den Hals, warfen einen Wall auf und bauten dahinter die **Lundburg** aus Holz und Erde.
 
-### Der Kanal
-
-Der Graben, den die Siedler quer durch den Hals zogen, füllte sich mit Seewasser und wurde nie wieder trockengelegt. Aus dem Wehrgraben wurde der **Kanal**, der die Halbinsel bis heute vom Landteil trennt. Die beiden **Brücken** — Lundburgbrücke im Norden, Herrenbrücke im Süden — sind die Nachfolger der Zugbrücken.
+**Was das bedeutet:** Der Graben füllte sich mit Seewasser und wurde nie wieder trockengelegt. Er ist der heutige Kanal, und die beiden Brücken stehen dort, wo früher die Zugbrücken lagen.
 
 ### 1163 — Das Bistum
 
-Als der Landesherr das Bistum gründet, wählt er nicht zufällig diesen Platz: Die Burg ist bereits da, sie ist verteidigungsfähig, und wer sie hält, hält den See. Die Lundburg wird abgetragen, an ihrer Stelle beginnt **1170 der Dombau**. Ihr Name lebt in der **Lundburggasse** weiter, die am Domblock entlangführt.
+Der Landesherr gründete hier ein Bistum, weil die Burg schon stand und sich verteidigen ließ. Wer sie hielt, hielt den See. Die Burg wurde abgetragen, 1170 begann an ihrer Stelle der Bau des Doms. Ein Teil der Dänen blieb.
 
-Ein Teil der dänischen Bevölkerung bleibt — die **erste Wurzel der dänischen Gemeinschaft im Kreis**, lange vor den Fährverbindungen.
-
-### Was daraus folgt
-
-Nesborg ist erst Festung, dann Bischofssitz, dann Stadt. Diese Reihenfolge erklärt, warum die Stadt auf einer militärisch günstigen Halbinsel liegt und nicht am bequemeren Ufer — und warum sie sich **1679 so leicht wieder befestigen ließ**: Die Wälle waren nie ganz verschwunden.
+**Was das bedeutet:** Nesborg war zuerst Festung, dann Bischofssitz, dann Stadt. Deshalb liegt es auf einer Halbinsel und nicht am bequemeren Ufer. Von der Burg ist nur der Name der Lundburggasse geblieben.
 
 ### Um 1200 — Die Sole
 
-Dreißig Jahre nach Baubeginn des Doms stößt man auf der **Landzunge nördlich der Stadt** auf Sole. Das **Stift** lässt die Quellen fassen und behält sie — sie gehören dem Dom, nicht der Stadt. Das entscheidet auf Jahrhunderte, wem Nesborg gehört.
+Dreißig Jahre nach Baubeginn stieß man auf der Landzunge nördlich der Stadt auf Sole. Das Stift ließ die Quellen fassen und behielt sie für sich. Viele große Kirchen blieben damals stecken, weil das Geld ausging. Nesborg hatte das Salz und konnte weiterbauen.
 
-Der Fund kommt zum richtigen Zeitpunkt: Große Kirchen blieben damals reihenweise in der Finanzierung stecken. Das Salz ist der Grund, warum Nesborg einen Dom dieser Größe überhaupt fertigstellen konnte.
+1204 verlieh der Bischof das Stadtrecht. Der Ort war innerhalb weniger Jahre zum Handelsplatz geworden und brauchte eine Verwaltung. Das Salz ging über Norderhavn in die ganze Welt. Dem Hansebund gehörte Nesborg nie an, handelte mit den Hansestädten aber weit mehr als Reetum.
 
-**1204 folgt das Stadtrecht.** Vier Jahre nach dem Fund braucht der Bischof eine Verwaltung für einen Ort, der über Nacht zum Handelsplatz geworden ist. Das Stadtrecht ist die Folge des Salzes, nicht sein Anfang.
+**Was das bedeutet:** Reetum bekam sein Recht 1252 vom Landesherrn, Nesborg 1204 vom Bischof. Das Stift gehörte bis 1867 niemandem außer sich selbst, und über Jahrhunderte war Nesborg die reichere der beiden Städte.
 
-### Der Salzhandel
+### Ab 1550 — Aus Salz wird Kur
 
-Nesborger Salz geht über Norderhavn **in die ganze Welt**. Der Handel mit den Hansestädten wird weit umfangreicher als der Reetums — auch wenn Nesborg dem Bund nie angehört. Der Ort ist damit über Jahrhunderte die reichere der beiden Städte, und der Dom ist der sichtbare Beweis: Wo Prunk war, kam Prunk neu dazu.
+Als der Ertrag der Quellen nachließ, badete man in der Sole, statt sie zu versieden. Das Brunnenhaus stand schon über den Quellen, das Thermalbad kam dazu. Um 1600 folgte der Gradierbau, mit dem man schwache Sole eindickte, um beim Sieden Brennstoff zu sparen. Er steht auf der Landzunge, weil er Wind braucht.
 
-Als **1683** alles brennt, ist es dieses Salz, das zusammen mit den Reetumer Krediten den Wiederaufbau bezahlt.
-
-### Der Kurbetrieb
-
-**Ab etwa 1550** lässt der Ertrag der Quellen nach. Man badet in der Sole, statt sie zu versieden. **Brunnenhaus** und **Thermalbad** stehen zu dieser Zeit bereits.
-
-**Um 1600 kommt der Gradierbau dazu** — ein Versuch, das Sieden doch noch zu retten: Ein Gradierwerk konzentriert schwache Sole vor und spart dabei Brennstoff. Es steht **außerhalb, weil es Wind braucht**, und blieb deshalb 1683 verschont.
-
-**Das Kurhaus kam zuletzt.** Es entstand erst, als die Stadt neue Einnahmen von auswärts suchte und den Kurbetrieb dafür herrichtete: ein repräsentativer Bau mit Wandelhalle, gedacht für Gäste, die von weither kommen sollten. Dass der Bahnhof kaum zweihundert Meter entfernt liegt, ist kein Zufall — wer zur Kur nach Nesborg kommt, steigt aus dem Zug und ist da.
+**Was das bedeutet:** Alle drei lagen außerhalb der Stadt und überstanden den Brand.
 
 ### 1683 — Der Brand
 
-**1679** wird Nesborg zur Festung ausgebaut: Wälle um den Landteil und eine Kaserne draußen vor der Stadt. Anlass ist der Streit um das Zollrecht auf dem Lundsee.
+1679 war die Stadt zur Festung ausgebaut worden, mit Wällen um den Landteil und einer Kaserne davor. Anlass war der Streit um das Zollrecht auf dem Lundsee. Gebrannt hat es dann aus eigener Schuld.
 
-Gebrannt hat es dann aus eigener Schuld. Am Abend des Brandtages fällt beim Anzünden der Straßenlaternen ein Funke in die offene **Gosse**, die entlang der Häuser läuft. Nach einem trockenen Sommer liegt darin nichts als Unrat, Stroh und Talgreste. Das Feuer läuft in der Rinne von Haus zu Haus, schneller als jeder gehen kann, und weil die Gosse unmittelbar an den Fachwerkgiebeln entlangführt, steht binnen einer Stunde eine ganze Straßenzeile in Flammen.
+Beim Anzünden der Straßenlaternen fiel abends ein Funke in die offene Gosse. Nach einem trockenen Sommer lagen darin Unrat, Stroh und Talgreste. Das Feuer lief in der Rinne an den Fachwerkgiebeln entlang, und binnen einer Stunde stand eine ganze Straßenzeile in Flammen. Eine Wehr gab es nicht, nur Nachbarn mit Ledereimern und Einreißhaken. Sie rissen Häuser nieder, um Schneisen zu schlagen, aber das Feuer war schneller und sprang über beide Brücken auf die Halbinsel.
 
-**Die Bekämpfung misslingt.** Es gibt keine Wehr, nur die Nachbarschaftspflicht mit Ledereimern und Einreißhaken. Man versucht Brandgassen zu schlagen und reißt Häuser nieder, aber das Feuer ist schneller. Über die beiden Brücken springt es auf die Halbinsel über.
+Vor dem Dom blieb es stehen. Der Platz war achtzig Meter breit und ganz gepflastert, ohne Baum und ohne Haus.
 
-**Der Domplatz rettet den Dom.** Er ist damals vollständig gepflastert, ohne einen Baum und ohne ein Haus darauf — eine Schneise von achtzig Metern. Dort bleibt das Feuer stehen. Alles ringsum brennt, der Dom nicht.
+**Was das bedeutet:** In der Stadt blieb nur der Dom ohne Schaden. Noch beim Wiederaufbau gründete die Stadt eine Feuerwehr, zweihundert Jahre bevor Reetum seine ins Zeughaus setzte. Öl brennt seither in keiner Straßenlaterne mehr, und die Gosse ist verschlossen.
 
-**Die Folge: die erste Feuerwehr des Kreises.** Noch beim Wiederaufbau gegründet, zweihundert Jahre bevor Reetum seine Wehr ins Zeughaus setzte. Nesborg hat damit die älteste Wehr der Lundharde.
+### 1684 bis 1700 — Der Wiederaufbau
 
-Daran erinnert das **Brand- und Feuerwehrmuseum**, das beides zusammen erzählt: den Brand und die Wehr, die daraus entstand. Darin stehen die erste Handdruckspritze, der Handwagen und die historischen Fahrzeuge des 20. Jahrhunderts.
+In siebzehn Jahren wurde der Landteil neu gebaut, in geraden Zeilen und rechten Winkeln. Bezahlt wurde er aus dem Salz und mit den Krediten der Reetumer Kaufleute. Wälle und Kaserne baute man nicht wieder auf.
 
-### Der Wiederaufbau 1684–1700
-
-Siebzehn Jahre lang wird der Landteil neu gebaut — in geraden Zeilen und rechten Winkeln, auf dem Raster, das bis heute steht. Bezahlt aus dem Salz und aus den Krediten, die Reetumer Kaufleute streckten. **Die Festungswerke werden nie wieder aufgebaut** — auch die Kaserne nicht.
+**Was das bedeutet:** Auf dem Landteil sind die Häuser gleich breit und gleich hoch, weil sie nach Vorgabe entstanden. Die Verbindungsstraße um Sand- und Sülzviertel liegt auf dem alten Wall.
 
 ### 1867 — Das Ende der Selbstständigkeit
 
-Die preußische Kreisordnung fasst **Amt Reetum**, **Stift Nesborg** und die **Lundharde** zum Kreis Lundharde zusammen. Für Nesborg ist das der schwerste Einschnitt seit dem Brand: Die Stadt verliert die eigene Gerichtsbarkeit, die eigene Verwaltung und die Selbstverwaltung, die sie seit 1204 hatte.
+Die preußische Kreisordnung fasste Amt Reetum, Stift Nesborg und die Lundharde zum Kreis zusammen. Die Stadt verlor Gerichtsbarkeit, Verwaltung und die Selbstverwaltung, die sie seit 1204 gehabt hatte. Kreisstadt wurde Reetum, die jüngere Stadt, weil sie Bahnanschluss und Frachthafen hatte. Der Domhof blieb als geistlicher Grund außen vor, und die Quellen gehörten weiter dem Stift.
 
-Und Kreisstadt wird **Reetum** — die jüngere, kleinere Stadt, die ihr Recht erst 1252 vom Landesherrn bekam. Der Grund ist nüchtern: Reetum hat Bahnanschluss und einen Hafen für Frachtverkehr, Nesborg liegt auf einer Halbinsel und ist über zwei Brücken erreichbar. Verwaltung braucht Wege. Gefühlt hat es das niemand so.
-
-**Was bleibt:** Der **Domhof** bleibt außen vor — geistlicher Grund, der nicht Teil der Kreisordnung wird. Und die **Solequellen** gehören weiter dem Stift, nicht der Stadt und nicht dem Kreis. Nesborg verliert die Verwaltung, aber nicht das Salz.
-
-**Die Antwort darauf ist gebaut:** In den Jahrzehnten danach entstehen der **Bahnhof**, das **Kurhaus** und der Ausbau des Kurbetriebs. Wenn die Stadt schon nicht Kreisstadt sein darf, dann eben Kurstadt — mit Gästen, die von weither kommen.
+**Was das bedeutet:** In den Jahrzehnten danach entstanden Bahnhof und Kurhaus. Wenn die Stadt nicht Kreisstadt sein durfte, wollte sie Kurstadt sein, mit Gästen von weither.
 
 ### 1937 — Der Domhof kommt zum Kreis
 
-Siebzig Jahre später wird auch der Domhof eingegliedert. Damit endet die **territoriale Sonderstellung** des Stifts, nicht das Stift selbst: **Bistum und Stift bestehen bis heute fort**, sie verlieren nur ihre weltliche Herrschaft.
+Siebzig Jahre später wurde auch der Domhof eingegliedert. Bistum und Stift verloren ihre weltliche Herrschaft, bestehen aber bis heute fort. Dom, Domhof und Kirchengut blieben beim Stift, die Solequellen und der Kurbetrieb gingen an die Stadt.
 
-Der Besitz wird geteilt. Dom, Domhof und Kirchengut bleiben beim Stift; die **Solequellen und der Kurbetrieb gehen an die Stadt**. Erst 1937 gehört Nesborg das Salz, das es reich gemacht hat — 737 Jahre nach dem Fund.
-
-### Bis heute
-
-In Nesborg sagt man „drüben im Kreis“, wenn man Reetum meint, obwohl man selbst dazugehört.
-
-
-
+**Was das bedeutet:** Das Salz, das Nesborg reich gemacht hat, gehört der Stadt erst seit 1937. Wer Reetum meint, sagt in Nesborg bis heute „drüben im Kreis“, obwohl man selbst dazugehört.
 
 ---
 
-## III · Stadtstruktur
+## 3 · Struktur
 
-### Die Grundfigur
+**Grundfigur.** Nesborg besteht aus zwei Hälften. Auf der Halbinsel stehen breite, niedrige Häuser in lockeren Reihen, diagonal zur Landzunge, dazwischen der Dom mit Kreuzgang und Domhof. Der Landteil ist ein rechtwinkliges Raster schmaler Giebelhäuser. Die Halbinsel wuchs über Jahrhunderte, der Landteil entstand am Reißbrett.
 
-Nesborg besteht aus zwei Hälften, die ein Kanal trennt und zwei Brücken verbinden.
+**Topografie.** Flaches Land am Wasser. Durch den Landteil zieht sich ein sandiger Dünenrücken, auf dem schlecht zu bauen war. Dort blieb die große Fläche von Am Sande frei.
 
-Auf der **Domhalbinsel** stehen **barocke Backsteinzeilen**: breite, niedrige Häuser in lockeren Reihen, diagonal zur Landzunge gestellt, dazwischen der Domblock mit Kreuzgang und Kräutergarten. Auf dem **Landteil** ein streng rechtwinkliges **Barockraster** mit schmalen Giebelhäusern, Reihe an Reihe, alle gleich hoch.
+**Bebauung.** Backstein in allen Schattierungen. Die einzige Ausnahme ist die Westfassade des Doms aus weißem Kalkstein, der über den See herangeschafft wurde. Im Raster stehen die Giebel zur Straße, barock geschweift und alle mit derselben Traufe um elf Meter (N-10). Auf der Halbinsel stehen die Häuser mit der Traufe zur Straße, zwei Geschosse hoch, mit Gärten dazwischen (N-17).
 
-Der Unterschied ist kein Stilwille, sondern Chronologie: Die Halbinsel wuchs über Jahrhunderte, der Landteil entstand in siebzehn Jahren am Reißbrett.
+**Erschließung.** Die Hauptstraßen sind asphaltiert, die Nebenstraßen des Landteils haben Großpflaster, die Halbinsel hat Granitkleinpflaster in Bögen. Dort stehen überall dreiflammige Gusskandelaber, 3,35 Meter hoch, mit sechsseitigen Leuchten aus Altdeutschem Glas, das mit seinen Lufteinschlüssen das Licht unruhig macht. Auf dem Landteil stehen moderne Leuchten neben elektrifizierten Masten aus der Zeit des Wiederaufbaus. Das Licht der alten Leuchten ist warmweiß.
 
-### Der Kanal und die zwei Brücken
+**Verkehrsordnung.** Auf den Hauptstraßen dürfen alle fahren, in den Nebenstraßen nur Anwohner und nur elektrisch. Die Gassen gehören Fußgängern und Rädern, und Fahrräder haben überall Vorrang. Ausgenommen ist die Verbindungsstraße aus Ostwall und Wallstraße. Dort darf jeder mit jedem Fahrzeug fahren, damit der Schwerverkehr nicht in die Stadt muss. Die Halbinsel ist autofrei.
 
-Der Kanal ist der Wehrgraben der dänischen Siedler, nie trockengelegt.
+### Die vier Viertel im Vergleich
 
-**Die Lundburgbrücke** im Norden ist die ältere: in Backsteingotik gemauert und beim Wiederaufbau mit Material aus den Trümmern erneuert.
+| Viertel | Lage | Einwohner | Median | Was es unterscheidet |
+|---|---|---|---|---|
+| **Domhalbinsel** | westlich des Kanals | 3.200 | 52 | der Dom, keine Autos, die höchsten Preise |
+| **Marktviertel** | im Norden des Landteils | 11.900 | 43 | Läden, Bahnhof und Gäste |
+| **Sandviertel** | in der Mitte | 6.400 | 40 | Familien, dichte Zeilen, kaum Gewerbe |
+| **Sülzviertel** | im Süden | 7.800 | 37 | Werkstätten in den Höfen, die günstigsten Mieten |
 
-**Die Herrenbrücke** im Süden ist barock, gebaut zwischen 1684 und 1700, mit geschwungener Brüstung und Wappenstein am Scheitel.
+Weitere 700 Menschen wohnen außerhalb, auf den Höfen in der Geest.
 
-### Keine Stadtmauer — aber der Wall
+Viertelgrenzen auf dem Landteil sind Große Bäckerstraße und Am Sande. Westwall und Herrenstraße bilden die Kante zum Kanal. Jedes Viertel hat genau eine alte Kirche, auf der Halbinsel ist es der Dom.
 
-Nesborg hat nie eine Stadtmauer gehabt: Die Halbinsel brauchte keine, und die Wälle von **1679** wurden nach dem Brand nie wieder aufgeworfen.
+### Ränder
 
-Verschwunden sind sie trotzdem nicht. **Die Verbindungsstraße liegt auf dem alten Wall.** Wer heute den Ring um Sand- und Sülzviertel fährt, fährt auf der Trasse der Festung von 1679. Das erklärt ihren Verlauf: Sie folgt keiner Bebauung, sondern einer Verteidigungslinie, die es nicht mehr gibt.
+Eine Stadtmauer hatte Nesborg nie. Die Halbinsel brauchte keine, und um den Landteil lagen nur die Wälle von 1679. Wer heute über Ostwall und Wallstraße um Sand- und Sülzviertel fährt, fährt auf der Trasse der Festung. Im Osten endet die Stadt an der Feldstraße und am Ostwall, dahinter beginnen die Marschwiesen. Im Norden geht sie am Bahnhof in den Kurpark über.
 
-### Das Material
+### Kanal und Brücken
 
-Backstein in allen Schattierungen, wie im ganzen Kreis. Die einzige Ausnahme ist der **Dom**, dessen Westfassade aus **weißem Kalkstein** besteht — Material, das es hier nicht gibt und das über den See herangeschafft werden musste. Wer über den Lundsee kommt, sieht eine weiße Front, wo überall sonst rote Ziegel stehen.
+Der **Kanal** (N-22) ist rund 1,2 km lang und 28 bis 34 Meter breit, mit gemauerten Böschungen auf beiden Seiten.
 
-### Die Straßenbeleuchtung
+- **Lundburgbrücke** (N-23) — die nördliche und ältere, ein Bau der Backsteingotik mit Spitzbögen. Nach dem Brand wurde sie mit Steinen aus den Trümmern ausgebessert, und man sieht die Mischung im Mauerwerk.
+- **Herrenbrücke** (N-24) — die südliche, barock, mit geschwungener Brüstung und Wappenstein am Scheitel. Sie allein trägt schwere Fahrzeuge.
 
-**Dreiflammige Gusskandelaber**, auf der **Domhalbinsel** flächendeckend und ohne Ausnahme: Leuchtenkörper sechsseitig, Gesamthöhe **3,35 m**, kannelierter Mast mit Zierringen und einer verschlossenen Klemmtür im Fuß. Aluminiumguss, schwarz seidenmatt. Die Verglasung ist **Altdeutsches Glas** — Klarglas mit Lufteinschlüssen, was dem Licht seine leichte Unruhe gibt. **Das Licht ist warmweiß**, wie in allen Leuchten des Kreises, die älter als siebzig Jahre sind.
+### Die Silhouette
 
-**Auf dem Landteil dagegen gemischt** — moderne Straßenleuchten neben alten Masten aus der Zeit des Stadtbaus 1684–1700, die elektrifiziert wurden und stehen blieben. **Öl brennt in keiner mehr:** Eine Öllaterne war 1683 der Auslöser des Brands, und beim Wiederaufbau wurde die Gosse, in die ihr Funke fiel, mit den Straßen zusammen verschlossen.
-
-### Das Pflaster
-
-**Auf der Halbinsel Granitkleinpflaster in Bögen.** Auf dem Landteil liegt **Großpflaster** im Barockraster, die Hauptstraßen sind asphaltiert.
-
-**Der Domplatz ist die Ausnahme:** 1683 war er vollständig gepflastert und rettete dadurch den Dom — heute liegen dort Rasenflächen zwischen gepflasterten Wegen.
-
-### Die vier Viertel
-
-| Viertel | Lage | Fläche |
-|---|---|---|
-| **Domhalbinsel** | westlich des Kanals, mit Dom und Domblock | 1,44 km² |
-| **Marktviertel** | Norden, mit Markt, Rathaus, Bahnhof und Kurpark | 1,97 km² |
-| **Sandviertel** | Mitte, um den Platz Am Sande | 0,94 km² |
-| **Sülzviertel** | Süden, mit den Namen des Salzwesens | 1,64 km² |
-
-Die Grenzen bilden **Große Bäckerstraße**, **Westwall**, **Herrenstraße** und **Am Sande**. Jedes Viertel hat genau eine Kirche — auf der Halbinsel ist das der Dom.
+Drei Türme gehören dem Dom, der mittlere mit 142 Metern ist das höchste Bauwerk des Kreises. Dahinter stehen auf dem Landteil die zwei ungleichen Türme von St. Laurentius, der wuchtige Westturm von St. Katharinen mit 68 Metern, der Rathausturm und der schlanke Dachreiter von St. Marien. Wer von Reetum über den Lundsee kommt, sieht die weiße Domfront, wo sonst überall rote Ziegel sind.
 
 ---
 
-## IV · Infrastruktur
+## 4 · Infrastruktur und Versorgung
 
-### Anschluss von außen
+### Straßen
 
 | Zufahrt | Lage | Mündet auf |
 |---|---|---|
-| **A 34** | Nordosten, Endpunkt der Autobahn | Große Bäckerstraße |
-| **B 1** | Südosten | Verbindungsstraße im Sülzviertel |
-| **Landstraße** | Osten, an ihrem Knick auf Höhe des Sandviertels | Verbindungsstraße |
-| **Bahn** | Nordosten, endet in der Stadt | Kopfbahnhof im Marktviertel |
-| **Autofähre** | Nordwesten | Fähranleger an der Landzunge |
+| **A 34** aus dem Osten, mit der Anschlussstelle Nesborg-Ost an die L 9 | Nordosten | Große Bäckerstraße |
+| **B 1** aus Frederikskoog und Reetum | Südosten | Wallstraße |
+| **Landstraße**, weiter als L 6 in die östliche Geest und nach Sandhörn | Osten | Ecke Ostwall und Wallstraße |
 
-Alle drei Straßenanschlüsse enden auf derselben Straße. Wer von außen kommt, fährt erst auf den Ring und von dort in die Viertel.
+Alle drei treffen auf die Verbindungsstraße. Wer von außen kommt, fährt erst auf den Ring und von dort in die Viertel. Nach Reetum und Norderhavn fährt man über die B 1 südlich um den See, im Norden geht es nur mit der Autofähre von Sandhörn weiter.
 
 ### Bahn
 
-**Kopfbahnhof im Marktviertel**, keine zweihundert Meter vom Kurpark. Die Lage ist kein Zufall: Der Bahnhof wurde für die Kurgäste gebaut, die von weither kommen sollten. Wer zur Kur nach Nesborg fährt, steigt aus und ist da.
+Der Kopfbahnhof (N-09) hat drei Gleise und kaum zweihundert Meter Weg bis zum Kurpark. Hier endet der RE 1, der über Sandhörn, Norderhavn und Reetum nach Frederikskoog fährt. Fernverkehr gibt es nicht.
 
-### Die Verbindungsstraße
+### Bus
 
-Sie liegt auf dem **Wall von 1679** und umschließt Sand- und Sülzviertel als äußerer Ring.
+Vier Stadtlinien fahren alle Viertelstunde, elektrisch, mit Wagen von Solaris und MAN, eine für jedes Viertel. Auf der Halbinsel fahren kurze Wagen, weil die Straßen eng sind. Alle Linien halten an der Großen Bäckerstraße. Die Regiobusse fahren stündlich vom Bahnhof in die Dörfer. Das Busdepot (N-44) liegt an der Landstraße.
 
-### Verkehrsordnung
+### Schiff und Häfen
 
-Wie in Reetum:
+Der **Fähranleger** liegt an der Westflanke der Landzunge. Hier legen die Autofähren der Seelinien 1 nach Reetum und 2 nach Frederikskoog an, im Winter viermal am Tag, im Sommer sechsmal. Ein Weg führt vom Kai direkt in den Kurpark.
 
-- **Hauptstraßen**: für den allgemeinen Verkehr frei
-- **Nebenstraßen**: nur für Anwohner, und nur elektrisch
-- **Gänge**: Fußgängern und Rädern vorbehalten
-- **Fahrräder haben überall Vorrang**
+Der **Yachthafen** (N-27) daneben hat ein eigenes Becken mit vier Stegen und 150 Liegeplätzen. Auf der Nordmole brennt ein festes rotes Feuer.
 
-**Die Ausnahme ist die Verbindungsstraße.** Sie ist uneingeschränkt befahrbar — für jeden, mit jedem Fahrzeug. Auf ihr laufen Autobahn, Bundesstraße und Landstraße zusammen, sie nimmt den Schwerverkehr auf und hält ihn aus der Stadt. Ohne diese Ausnahme funktionierte die Ordnung nicht.
+**Was das bedeutet:** Fähre, Kurpark und Bahnhof liegen dicht beieinander. Wer zur Kur kommt, ist mit dem Schiff und mit dem Zug sofort da.
 
-### Busse
+### Strom, Wärme und Abfall
 
-Elektrisch, über die Hauptstraßen, zum Fähranleger, durch den Kurpark und je eine Nebenstraße pro Viertel. Das **Busdepot** liegt draußen an der **Landstraße**.
+Das **alte E-Werk** (N-25) an der Herrenstraße 4 nutzte die Strömung zwischen Lundsee und Kanal, weil es sonst nirgends Gefälle gibt. Heute ist es Fernwärmezentrale, und eine modernisierte Turbine erzeugt weiter Strom. Ohne die Wärme aus der **Müllverbrennung mit Recyclinghof** an der B 1, südlich hinter dem Sülzviertel, käme es nicht aus.
 
-### Ver- und Entsorgung
+**Marlies Kamp (56), Leiterin der Stadtwerke** — hat 190 Beschäftigte an drei Standorten, weil das E-Werk vom Kanal nicht wegzubekommen ist. In Reetum liegt alles auf einem Gelände.
 
-**Das alte E-Werk am Kanal**, ein Backsteinbau des späten 19. Jahrhunderts, nutzte die Strömung zwischen Lundsee und Kanal. Heute Fernwärmezentrale mit modernisierter Turbine, die weiter Strom erzeugt. Der Standort erklärt sich von selbst: Der Kanal ist die einzige Stelle mit Gefälle.
+### Einkaufen
 
-**Müllverbrennungsanlage mit Recyclinghof** weit draußen im Süden an der **B 1**, hinter dem Sülzviertel. Sie liefert die Wärme, ohne die das E-Werk nicht auskäme.
+Fast alles liegt im Marktviertel: Bäcker, Metzger, Gemüse, Molkereiwaren, Drogerie, Apotheke, Zeitschriften und Haushaltswaren. Im Sandviertel gibt es Bäcker, einen kleinen Lebensmittelladen, Friseur und Kiosk, im Sülzviertel Bäcker, Metzger und einen Getränkemarkt. Auf der Halbinsel hält sich ein einziger Laden in der Stiftsgasse, den die Stadt stützt, weil den Älteren der Weg über die Brücken zu weit ist.
 
-Damit ist Nesborgs Versorgung anders organisiert als Reetums: Dort liegt alles auf einem gemeinsamen Gelände, hier auf drei Standorten — weil das E-Werk historisch am Kanal entstand und nicht mehr wegzubekommen ist.
+Wochenmarkt ist montags und donnerstags von 7 bis 13 Uhr auf dem Markt, mit zwölf Ständen aus dem ganzen Kreis und Fisch direkt von den Booten.
 
-### Häfen
+Wegen der Gäste gibt es mehr Cafés, Andenkenläden und Eis, als die Stadt sonst trüge. Ein Teil davon macht im Winter zu. Das Sanitätshaus und das Geschäft für Bademode haben das ganze Jahr offen, ohne Kurbetrieb gäbe es beide nicht.
 
-**Yachthafen** an der Westflanke der Landzunge, ein eigenes Becken mit vier Stegen, **150 Liegeplätze**. Daneben der **Fähranleger**: ein Kai am Ufer, breit genug für die **Autofähre**, mit eigener Straßenanbindung. Von dort führt ein Weg direkt in den **Kurpark**.
-
-Fähre, Kurpark und Bahnhof liegen innerhalb von dreihundert Metern beieinander. Wer zur Kur kommt, hat die Wahl zwischen Schiff und Zug und ist in beiden Fällen sofort da — die gebaute Antwort auf den Verlust der Kreisstadt 1867.
+**Was das bedeutet:** Einen Supermarkt hat Nesborg nicht. Der nächste steht in Frederikskoog, für den Großeinkauf fahren viele bis Norderhavn.
 
 ---
 
-## V · Das Zentrum
+## 5 · Das Zentrum
 
-Nesborg hat **zwei Zentren**: den Markt auf dem Landteil und den Domplatz auf der Halbinsel. Das weltliche und das geistliche, getrennt durch den Kanal.
+Nesborg hat zwei Mitten. Auf dem Landteil liegt der Markt mit dem Rathaus, auf der Halbinsel der Domplatz mit dem Dom, und der Kanal trennt sie.
 
 ### Der Markt
 
-Rund **150 × 110 Meter**, am Reißbrett angelegt und entsprechend regelmäßig — größer als Reetums Markt, wie es sich für die repräsentativere Stadt gehört. Ringsum barocke Giebelhäuser gleicher Höhe, Pflaster in geraden Bahnen. Wochenmarkt und die übrigen städtischen Termine; der Weihnachtsmarkt findet nicht hier statt, sondern auf dem Domplatz.
+Der Markt (N-07) misst 150 × 110 Meter und ist damit größer als der Reetumer. Er wurde am Reißbrett angelegt: Granit in geraden Bahnen, ringsum Giebelhäuser gleicher Höhe, an jeder Seite eine Reihe Linden und genau in der Mitte ein barocker Brunnen.
 
-### Das Rathaus
+Tagsüber gehört er den Leuten, die in Nesborg etwas zu erledigen haben, und zweimal in der Woche den Marktständen. Abends ist er still.
 
-An der Südseite des Marktes, ein **Barockbau von 1691** — repräsentativ wie alles in dieser Stadt: doppelläufige Freitreppe, Sandsteinportal mit dem Stadtwappen, hohe Fensterachsen mit gesprengten Giebeln, Mansarddach und ein achteckiger Turm mit Haube über der Mitte. Innen ein Treppenhaus mit Deckengemälde und der Ratssaal mit Stuckdecke.
+### Rund um den Markt
 
-Der Bau entstand auf einen Schlag, weil die Verwaltung nach dem Brand auf einen Schlag ein Haus brauchte — geschlossener als Reetums über Jahrhunderte gewachsenes Rathaus, aber nicht nüchterner.
-
-Darin: Ratssaal, Bürgermeisteramt, Standesamt, Bürgerbüro.
+- **Rathaus** (N-06) — Marktgasse 18, an der Südseite, 1691 in einem Zug gebaut. Es hat elf Achsen, eine doppelläufige Freitreppe, ein Sandsteinportal mit dem Stadtwappen und einen achteckigen Turm mit Haube. Der Ratssaal hat eine Stuckdecke.
+- **Bäckerei Grothmann** — Marktgasse 9, ab halb sechs offen und bis acht die einzige offene Tür am Platz.
+- **Café Yildiz** — Marktgasse 5, das erste Café der Stadt, das auch im Winter öffnete.
+- **Buchhandlung Andresen** — Marktgasse 30, mit einer großen dänischen Abteilung.
 
 ### Der Domplatz
 
-Achtzig Meter freie Fläche vor der weißen Westfassade. **1683 war er vollständig gepflastert, ohne Baum und ohne Haus** — deshalb blieb das Feuer dort stehen und der Dom erhalten.
-
-Heute ist er eine **grüne Oase**: Linden in Reihen, Rasenflächen, Bänke im Schatten, die Pflasterbahnen nur noch als Wege dazwischen. Der ruhigste Platz der Stadt und im Sommer der kühlste. Hier finden der **Weihnachtsmarkt** und das **Martinsfest** statt.
+Der Domplatz (N-02) liegt vor der weißen Westfassade, achtzig Meter tief. 1683 rettete er den Dom, weil er kahl war. Heute stehen an den Seiten Linden, dazwischen liegen Rasen, gepflasterte Wege und Bänke, und die Mitte bleibt frei. Es ist der ruhigste Platz der Stadt und im Sommer der kühlste. Mittags sitzt dort halb Nesborg, nachmittags gehört er den Besuchern. Weihnachtsmarkt und Martinsfest finden hier statt, nicht auf dem Markt.
 
 ### Der Dom St. Petri
 
-Drei Türme, weißer Kalkstein an der Westfassade, Kuppel über der Vierung, Kreuzgang mit Kräutergarten, Domhof. Der aufwendigste Bau des Kreises und das höchste Bauwerk weit und breit.
-
-*Die vollständige Baubeschreibung steht im Gebäudeführer.*
+Der Dom (N-01) ist 118 Meter lang, hat drei Türme und über der Vierung eine Kuppel mit Kupferdach. Die Westfassade ist aus weißem Kalkstein, alles andere aus Backstein. Südlich schließt der Kreuzgang mit dem Kräutergarten an (N-03), östlich der Domhof (N-04). Es ist der aufwendigste Bau des Kreises. Im [[Dom_St_Petri|Häuserbuch]] steht er Raum für Raum.
 
 ### Die drei Pfarrkirchen
 
-Eine je Viertel auf dem Landteil, alle drei **katholisch**. Alle brannten 1683 und wurden danach wiederaufgebaut — deutlich schlichter als der Dom, aber jede mit eigenem Gesicht.
+Auf dem Landteil hat jedes Viertel eine katholische Pfarrkirche. Alle drei brannten 1683 und wurden wiederaufgebaut, schlichter als der Dom.
 
-**St. Marien** im Marktviertel — die älteste, ursprünglich Klosterkirche: ein langgestreckter Backsteinbau mit hohem, schmalem Schiff, kreuzförmigem Grundriss und einem schlanken **Dachreiter** statt eines Westturms, innen ein Sterngewölbe über der ganzen Länge. Das Kloster ist längst verschwunden; geblieben sind die Kirche und ein Rest des Wirtschaftshofs.
+| Kirche | Viertel | Woran man sie erkennt |
+|---|---|---|
+| **St. Marien** (N-08), Marktgasse 43 | Marktviertel | hohes, schmales Schiff mit Dachreiter statt Turm, früher Klosterkirche |
+| **St. Laurentius** (N-12), Laurentiusstraße 14 | Sandviertel | die größte, zwei ungleiche Westtürme, einer mit Spitzhelm und einer mit Zwiebelhaube |
+| **St. Katharinen** (N-15), Malerstraße 9 | Sülzviertel | die schlichteste, eine Hallenkirche mit einem einzelnen wuchtigen Turm |
 
-**St. Laurentius** im Sandviertel — die größte: eine dreischiffige Backsteinbasilika mit **zwei ungleichen Westtürmen**, der eine mit spitzem Helm, der andere mit barocker Zwiebelhaube. Chorumgang mit Kapellenkranz, innen reich ausgemalt. Laurentius ist der Patron gegen Feuersbrunst — nach 1683 keine zufällige Wahl.
-
-**St. Katharinen** im Sülzviertel — die schlichteste: eine **Hallenkirche** mit drei gleich hohen Schiffen unter einem Dach und einem einzelnen wuchtigen Westturm, nach dem Brand nüchtern wiederaufgebaut. Katharina ist die Patronin der Handwerker und Müller.
-
----
-
-## VI · Die vier Viertel
-
-### Domhalbinsel
-
-**Autofrei.** Es gibt keine, und es hat nie welche gegeben — die Gassen sind zu eng, und zwei Brücken sind kein Straßennetz. Die Müllabfuhr kommt mit kleinen Spezialfahrzeugen, die eigens dafür beschafft wurden. **Nur die Herrenbrücke**, die jüngere, ist breit genug für moderne Einsatzfahrzeuge der Feuerwehr; über die Lundburgbrücke kommt nichts Großes.
-
-**Die Bebauung.** Breite, niedrige Backsteinhäuser in lockeren Reihen, diagonal zur Landzunge gestellt. **Jedes Haus hat seinen Hinterhof**, dazwischen liegen die gemeinsamen Höfe. Überall Bäume, Rasen, alte Hecken — der grünste Teil der Stadt.
-
-**Die Uferstraße im Bogen** — der Stintmarkt und seine Fortsetzung um die Spitze — ist die prunkvollste Zeile des Viertels: die aufwendigsten Fassaden, die besten Aussichten, Wasser auf der einen und Bäume auf der anderen Seite.
-
-**Wer hier wohnt.** Entweder seit Generationen oder mit entsprechendem Geld. Dazwischen gibt es wenig. Häuser kommen selten auf den Markt, und wenn, dann teuer.
-
-**Und alle anderen kommen zum Gehen.** Dom, Domplatz, Kreuzgang und der Bogen am Wasser sind das, was Besucher von Nesborg sehen wollen — und das, wo Nesborger spazieren gehen. Sonntags ist mehr los als werktags.
-
-### Die Straßen der Domhalbinsel
-
-**Stintmarkt** — die Ringstraße, die einmal komplett um die Halbinsel läuft, an Land- und Wasserseite zugleich. Die „Uferstraße im Bogen" mit den aufwendigsten Fassaden.
-
-Sieben Querstraßen laufen von einer Ringseite zur anderen, von der Lundburgbrücke im Norden zur Herrenbrücke im Süden, in dieser Reihenfolge:
-
-1. **Bischofsgang** — die nördlichste, direkt bei der Zufahrt zur Lundburgbrücke
-2. **Kapitelstraße**
-3. **Propsteistraße**
-4. **Kreuzgangstraße** — auf Höhe des Doms, nördliche Seite
-5. **Beginenweg**
-6. **Küsterweg**
-7. **Pfaffenweg** — die südlichste, direkt bei der Zufahrt zur Herrenbrücke
-
-**Zwei Gassen** liegen genau auf Höhe des Doms, dort, wo der Domblock eine durchgehende Straße unmöglich macht — je eine auf jeder Seite:
-- **Lundburggasse**, Westseite
-- **Stiftsgasse**, Ostseite
-
-Eine dritte Gasse, **Grüner Weg**, verläuft weiter östlich zwischen Kreuzgangstraße und Pfaffenweg. Am Dom liegen dazu der Domplatz und der Domhof.
-
-**Reibung:** Das exklusivste Wohnviertel der Stadt ist zugleich ihr meistbesuchter Ort.
-
-### Marktviertel
-
-**Das größte und belebteste Viertel** — Markt, Rathaus, Bahnhof, St. Marien, davor der Kurpark. Geschäfte in den Erdgeschossen, Wohnungen darüber, Büros und Praxen dazwischen. Wer in Nesborg etwas erledigen will, kommt hierher.
-
-**Hier findet man alles fürs tägliche Leben** — aber keinen Supermarkt. Stattdessen der **Wochenmarkt** mit den Höfen aus dem Umland, **Fischhändler** mit dem Fang vom See, Bäcker, Metzger, Gemüsehändler, Molkereiverkauf, dazu Drogerie, Apotheke, Zeitschriften und Haushaltswaren. Alles kleinteilig, alles zu Fuß erreichbar, fast alles aus dem Kreis.
-
-**Der See liefert mit.** Fisch kommt direkt vom Wasser, nicht über den Handel; das Umland liefert Getreide, Gemüse, Milch, Fleisch und Eier. Was von weiter herkommen muss, kommt über die B 1 — oder man fährt nach Norderhavn zum Supermarkt.
-
-**Der Rhythmus.** Morgens und nachmittags voll, abends still. Das Viertel arbeitet und versorgt; gewohnt wird darüber und ringsum. Der Bahnhof bringt Pendler und Kurgäste, der Kurpark hält sie am Rand, dazwischen liegt die Einkaufslage.
-
-### Die Straßen des Marktviertels
-
-**Große Bäckerstraße** (Südgrenze zum Sandviertel) ist die einzige Hauptstraße, die das Viertel begrenzt — im Osten endet schlicht die Stadt, keine weitere Hauptstraße nötig.
-
-**Westwall** — die Hauptstraße an der Westseite, zur Halbinsel und zum See hin.
-
-Neun Nebenstraßen laufen von Nord nach Süd, von der Halbinselseite bis zum östlichen Stadtrand:
-
-1. **Sülzstraße** — die westlichste, zur Halbinsel/See hin
-2. **Dünenstraße**
-3. **Wattstraße**
-4. **Deichstraße**
-5. **Kalkbergstraße**
-6. **Geeststraße**
-7. **Wiesenweg**
-8. **Kramerstraße**
-9. **Feldstraße** — die östlichste, die letzte Straße der Stadt. Danach kommt nichts mehr, bis die A 34 mit ihrem Knick in der Großen Bäckerstraße endet.
-
-Drei Gassen queren von West nach Ost:
-1. **Bahnhofsgasse**, näher am Bahnhof im Norden
-2. **Marktgasse**, die mittlere — hier liegen Markt und Rathaus
-3. **Laurentiusgasse**, südlich davon, Richtung Sandviertel und St. Laurentius
-
-**Promenade** — die Uferstraße am Kurpark, an der Nordkante des Viertels.
-
-### Sandviertel
-
-**Das Mittelstück** zwischen Großer Bäckerstraße und Am Sande, das kleinste der vier Viertel und fast reines Wohngebiet. Dichte Zeilen schmaler Giebelhäuser, wenig Gewerbe, kaum Durchgangsverkehr — die Hauptstraßen begrenzen es, statt es zu durchschneiden.
-
-**Der Platz Am Sande** ist die **Prachtachse des Wiederaufbaus**: rund **590 × 190 Meter**, kein Platz neben einer Straße, sondern ein Platz, durch den eine Straße führt. Vier Reihen Linden, dazwischen Rasenbahnen und Kieswege, an den Rändern die geschlossenen Giebelhausfronten.
-
-Der Name kommt vom Boden: Dort zieht sich ein sandiger Dünenrücken durch den Landteil, auf dem schlecht zu bauen war. Man ließ die Fläche frei und machte eine Tugend daraus.
-
-Genutzt wird er für **Jahrmarkt**, Volksfeste und Sommerkonzerte, sonst einfach zum Aufenthalt — Spielplatz an der einen Seite, Bänke unter Bäumen an der anderen, im Sommer Boule und Feierabendrunden.
-
-**St. Laurentius** mit ihren zwei ungleichen Türmen ist der einzige große Bau und von überall im Viertel zu sehen.
-
-**Wer hier wohnt.** Familien, mittlere Altersstruktur, viele seit zehn bis zwanzig Jahren. Bürgerlich, ruhig, unauffällig. Zur Versorgung ein Bäcker, ein kleiner Lebensmittelladen, ein Friseur, ein Kiosk — für alles Weitere sind es fünf Minuten ins Marktviertel.
-
-**Der Charakter in einem Satz:** das Viertel, über das am wenigsten geredet wird — und in dem die meisten Leute wohnen, die bleiben wollen.
-
-### Die Straßen des Sandviertels
-
-**Große Bäckerstraße** (Nordgrenze zum Marktviertel) und **Am Sande** (Südgrenze zum Sülzviertel) sind die beiden Hauptstraßen, die das Viertel begrenzen, ohne es zu durchschneiden.
-
-Fünf Straßen laufen von West nach Ost durchs Viertel:
-
-1. **Westwall/Herrenstraße** — die Westkante, ein durchgehender Straßenzug: Westwall im nördlichen Abschnitt, Herrenstraße ab der Höhe der Großen Bäckerstraße bis zur Herrenbrücke
-2. **Laurentiusstraße** — nach der Kirche St. Laurentius
-3. **Lindenweg** — nach den vier Lindenreihen am Platz Am Sande
-4. **Ahornweg**
-5. **Ostwall** — die östliche Hauptstraße zur Grenze mit dem Marktviertel, derselbe alte Befestigungsring wie Sülzviertels Wallstraße, nur auf der Nordseite
-
-Zwei Gassen queren dazu von Ost nach West:
-- **Lindengasse**, näher am Platz Am Sande
-- **Gartengasse**, weiter südlich
-
-Am Ostrand führt die **Sandgasse** von der Lindengasse zum Platz Am Sande.
-
-### Sülzviertel
-
-**Das südliche Viertel**, das größte nach dem Marktviertel und das mit dem meisten Handwerk. Werkstätten in den Höfen, Betriebe zwischen den Wohnhäusern — Tischler, Schlosser, Elektriker, Bootsbauer, Malerbetriebe. Der einzige Teil der Stadt, in dem noch produziert wird.
-
-**Die Bebauung** ist dieselbe wie überall auf dem Landteil, aber schlichter ausgeführt: Giebelhäuser ohne aufwendige Fassaden, tiefe Grundstücke mit Werkstattbauten hinten heraus. Wo anderswo Gärten liegen, stehen hier Hallen.
-
-**Die Straßennamen mischen zwei Spuren:** Sülzstraße und Wallstraße erinnern ans Salz und den alten Wall, Rosenstraße und Papenstraße sind ältere Flurnamen, Bootsbauerstraße und Malerstraße erinnern an die Gewerke, die das Viertel bis heute prägen.
-
-**Wer hier wohnt.** Handwerkerfamilien, oft im eigenen Betrieb, dazu Mieter — hier sind die günstigsten Wohnungen der Stadt. Die gemischteste Bevölkerung Nesborgs und die mit dem größten Anteil an Zugezogenen.
-
-**Versorgung.** Bäcker, Metzger, ein Getränkemarkt, zwei Kneipen — die einfachsten der Stadt und die einzigen, in denen mittags gegessen wird.
-
-**Die Lage hilft.** Die Verbindungsstraße läuft am Viertel entlang, die B 1 mündet direkt darauf. Wer einen Betrieb mit Lieferverkehr hat, sitzt hier richtig — die Lastwagen müssen nicht durch die Stadt.
-
-### Die Straßen des Sülzviertels
-
-**Am Sande** — die Hauptstraße, zugleich die Grenze zum Sandviertel im Norden.
-
-**Wallstraße** — der Ring entlang des alten Walls, umschließt das ganze Viertel.
-
-Sechs Nebenstraßen laufen vom Sande zum Ring, von Westen nach Osten:
-
-1. **Sülzstraße**
-2. **Rosenstraße**
-3. **Gerberstraße**
-4. **Malerstraße**
-5. **Bootsbauerstraße**
-6. **Papenstraße**
-
-Zwei Gassen queren das Viertel:
-- **Siedergasse**, die nördliche
-- **Pfannengasse**, die südliche
-
+Laurentius ist der Patron gegen Feuersbrunst, Katharina die Patronin der Handwerker und Müller.
 
 ---
 
-## VII · Umland
+## 6 · Domhalbinsel
 
-**Nesborg ist fast vollständig von Wasser umgeben.** Nur nach Osten gibt es Landverbindung — die gesamte Gemeindefläche von rund **31 km²** liegt östlich der Stadt.
+**Das teuerste Viertel der Stadt, durch das jeden Tag Fremde gehen.** Es liegt westlich des Kanals und reicht vom Bischofsgang an der Lundburgbrücke bis zum Pfaffenweg an der Herrenbrücke.
 
-### Die Landschaft
+**Bebauung.** Breite, niedrige Backsteinhäuser in lockeren Reihen, jedes mit eigenem Hinterhof. Überall stehen Bäume und alte Hecken. Die prunkvollste Zeile ist der Stintmarkt am Ufer, mit Wasser auf der einen und Bäumen auf der anderen Seite (N-16). Die Gassen waren immer zu eng für Autos. Der Müll wird mit kleinen Spezialfahrzeugen geholt, und schwere Einsatzfahrzeuge kommen nur über die Herrenbrücke.
 
-**Unmittelbar östlich** die **Marschwiesen**: Grünland mit Entwässerungsgräben, durchzogen von Feldwegen, Rinderweiden bis an die Ufer. Die flachste und feuchteste Ecke der Gemeinde.
+**Wer dort wohnt.** Familien, die seit Generationen hier sind, und Zugezogene mit Geld, dazwischen kaum jemand. Fast alle Häuser gehören denen, die darin wohnen. Wird eines frei, ist es meist ein Erbfall, und oft zieht die Enkelgeneration ein. In den Höfen stehen Kinderfahrräder neben Rollatoren.
 
-**Die Osterau** bildet den östlichen Rand der Marsch. Jenseits davon steigt das Land zur **Geest** an: Äcker, Knicks, verstreute **Höfe** und das Netz der alten Landwege. Dort quert die **A 34** und läuft die **Landstraße** nach Süden.
+**Zum Nachbarviertel.** Drüben im Marktviertel wohnt man über dem Laden und hat alles vor der Tür. Hier hat man einen Garten und geht für fast jeden Einkauf über die Brücke.
 
-**Im Norden** trennt die **Nordau** die Gemeinde vom weiteren Ufer; die Bahnstrecke überquert sie und läuft von dort in die Stadt.
+**Konflikt:** Jede vierte Wohnung ist eine Ferienwohnung. Wer erbt und nicht selbst einzieht, verdient in acht Sommerwochen mehr als mit einem Jahr Dauermiete. Sonntags ist hier mehr los als werktags. Einige grüßen Fremde grundsätzlich, andere grundsätzlich nicht.
 
-**Im Westen** der **Lundsee** mit den **Vogelwerdern** — kleinen Inseln, die als Brutgebiet gesperrt sind. Sie liegen in Sichtweite, aber man darf sie nicht betreten.
+### Die Straßen
 
-**Im Süden** führt die **B 1** am Ufer entlang Richtung Frederikskoog.
+| Straße | Lage | Benannt nach |
+|---|---|---|
+| Stintmarkt | Uferstraße, einmal rund um die Halbinsel, zum See und zum Kanal | dem Fischhandel mit Stint |
+| Bischofsgang | Querstraße, die nördlichste, an der Lundburgbrücke | den Bischöfen |
+| Kapitelstraße | Querstraße südlich des Bischofsgangs | dem Domkapitel |
+| Propsteistraße | Querstraße nördlich des Doms | der Dompropstei |
+| Kreuzgangstraße | Querstraße auf der Höhe des Doms, an der Nordseite | dem Kreuzgang |
+| Beginenweg | Querstraße südlich des Doms | den Beginen |
+| Küsterweg | Querstraße südlich des Beginenwegs | den Küstern |
+| Pfaffenweg | Querstraße, die südlichste, an der Herrenbrücke | den Geistlichen |
+| Lundburggasse | Gasse an der Westseite des Domblocks | der verschwundenen Lundburg |
+| Stiftsgasse | Gasse an der Ostseite des Domblocks | dem Stift |
+| Grüner Weg | Gasse weiter östlich, zwischen Kreuzgangstraße und Pfaffenweg | dem Grün der Höfe |
 
-### Die Bauten außerhalb
+### Was dort steht
 
-| Bau | Lage |
-|---|---|
-| **Kurpark** mit Kurhaus, Thermalbad, Brunnenhaus und Gradierbau | Landzunge nördlich der Stadt |
-| **Yachthafen und Fähranleger** | Westflanke der Landzunge |
-| **Friedhof** | an der Landstraße |
-| **Sportanlage**: Fußballplatz und **Nesborg-Arena** | ebenfalls an der Landstraße, aber nicht beim Friedhof |
-| **Busdepot** | an der Landstraße |
-| **Müllverbrennung mit Recyclinghof** | an der B 1, südlich hinter dem Sülzviertel |
-| **Altes E-Werk** | am Kanal |
-
-### Die Sportanlage
-
-Ein **kleines Fußballfeld** für den örtlichen Verein, der in der **Landesliga** spielt. Daneben die **Nesborg-Arena**, eine **Multifunktionshalle von 2016 mit 4.000 Plätzen** — größte Halle des Kreises. Der **Nesborger HV** spielt dort zweitklassig; dazu Konzerte, Messen und städtische Veranstaltungen.
+Den Dom umgeben Domplatz, Kreuzgang und **Domhof** (N-04) mit Dompropstei, Domsingschule und Bistumsverwaltung. Die Domschule (N-33) sitzt in einem alten Stiftsgebäude in der Stiftsgasse, in derselben Gasse hat Anne-Charlotte Sörensen ihren Laden. Am Grünen Weg liegen das Gasthaus von Ferdinand Brar und die Werkstatt für die Chorfenster, am Stintmarkt der Bootsschuppen der Werft Andresen. Das Café am Domplatz hat ein früheres Ladenlokal übernommen, und ein Teil der Nachbarschaft betritt es aus Prinzip nicht.
 
 ---
 
-## VIII · Stadtweite Institutionen
+## 7 · Marktviertel
+
+**Das größte und lauteste Viertel, in dem man alles erledigt.** Es liegt zwischen Kurpark im Norden, Westwall im Westen, Großer Bäckerstraße im Süden und Feldstraße im Osten.
+
+**Bebauung.** Schmale Giebelhäuser Wand an Wand, unten Läden, Praxen und Büros, darüber Wohnungen, viele davon klein. Am Bahnhof und an der Kurparkkante stehen Hotels mit vier und fünf Geschossen, verblendet mit Backstein (N-31). Sie sollen sich einfügen und fallen beim zweiten Hinsehen doch auf.
+
+**Wer dort wohnt.** Leute aus Verwaltung, Handel und Handwerk, dazu ehemalige Kurgäste, die im Ruhestand hergezogen sind. Rings um Bahnhof und Kurpark wohnen die Beschäftigten der Hotels und des Kurbetriebs, viele zur Untermiete oder in Personalwohnungen. Im Sommer sind es mehr als im Winter. Die Haushalte sind die kleinsten der Stadt.
+
+**Zum Nachbarviertel.** Südlich der Großen Bäckerstraße wird es still. Im Sandviertel sind die Wohnungen größer, und zum Einkaufen kommt man in fünf Minuten herüber.
+
+**Konflikt:** Man hat es zu allem nah und nirgends Ruhe. Im Juli sitzen in Elif Yildiz’ Café fünfzig Leute, im Januar fünf. Gäste und Einheimische kennen sich dort vom Sehen und reden kaum miteinander.
+
+### Die Straßen
+
+| Straße | Lage | Benannt nach |
+|---|---|---|
+| Große Bäckerstraße | Hauptstraße und Südgrenze, vom Kanal bis zur A 34 | den Bäckern |
+| Westwall | Hauptstraße an der Westkante, von der Laurentiusgasse zur Großen Bäckerstraße | dem Wall |
+| Sülzstraße | Nebenstraße, die westlichste | den Sülzen, in denen Salz gesotten wurde |
+| Dünenstraße | Nebenstraße östlich der Sülzstraße | den Dünen |
+| Wattstraße | Nebenstraße östlich der Dünenstraße | dem Watt |
+| Deichstraße | Nebenstraße an der Ostseite des Marktes | den Deichen |
+| Kalkbergstraße | Nebenstraße vom Bahnhof nach Süden | dem Kalkberg |
+| Geeststraße | Nebenstraße östlich der Kalkbergstraße | der Geest |
+| Wiesenweg | Nebenstraße östlich der Geeststraße | den Wiesen |
+| Kramerstraße | Nebenstraße östlich des Wiesenwegs | den Kramern |
+| Feldstraße | Nebenstraße, die östlichste und die letzte vor den Wiesen | den Feldern |
+| Bahnhofsgasse (Nesborg) | Gasse, die nördlichste | dem Bahnhof |
+| Marktgasse | Gasse in der Mitte, um den Markt herum | dem Markt |
+| Laurentiusgasse | Gasse, die südlichste | St. Laurentius |
+| Promenade | Uferstraße an der Nordkante, am Kurpark | dem Spaziergang |
+
+### Was dort steht
+
+Am Markt liegen Rathaus und Läden, ein paar Schritte weiter St. Marien mit einem Rest des alten Wirtschaftshofs. Im Wiesenweg 6 verbirgt sich das MVZ (N-34) hinter drei gewöhnlichen Giebeln. Die Kneipe „Zum Anker“ in der Großen Bäckerstraße ist die einzige des Viertels, laut und ohne Anspruch. Am Westwall steht die Seniorenresidenz Domblick (N-35), an der Promenade das Haus am Kurpark (N-36).
+
+---
+
+## 8 · Sandviertel
+
+**Das Viertel, über das am wenigsten geredet wird und in dem die Leute bleiben wollen.** Es liegt zwischen Großer Bäckerstraße im Norden, Am Sande im Süden, Herrenstraße im Westen und Ostwall im Osten und ist das kleinste auf dem Landteil.
+
+**Bebauung.** Die dichtesten Zeilen der Stadt, schmale Giebelhäuser mit wenigen Läden. Die Hauptstraßen laufen außen herum, deshalb gibt es kaum Durchgangsverkehr. St. Laurentius ist von überall zu sehen.
+
+**Wer dort wohnt.** Familien, bürgerlich und unauffällig. Wer einzieht, bleibt zehn bis zwanzig Jahre. Die Wohnungen sind größer als im Marktviertel und billiger als auf der Halbinsel, und die Haushalte sind die größten der Stadt.
+
+**Zum Nachbarviertel.** Am Sande trennt das Sandviertel vom Sülzviertel. Der Elektriker Marcel Zarins arbeitet drüben und wohnt hier, weil die Wohnungen größer sind.
+
+**Konflikt:** Am Sande ist der einzige offene Raum des Viertels. Zu Jahrmarkt und Kirchweih gehört er der ganzen Stadt.
+
+### Die Straßen
+
+| Straße | Lage | Benannt nach |
+|---|---|---|
+| Große Bäckerstraße | Hauptstraße und Nordgrenze | den Bäckern |
+| Am Sande | Hauptstraße und Südgrenze, führt durch den Platz | dem sandigen Dünenrücken |
+| Herrenstraße | Hauptstraße am Kanal, von der Großen Bäckerstraße an der Herrenbrücke vorbei bis Am Sande | der Herrenbrücke |
+| Ostwall | Verbindungsstraße an der Ostkante | dem Wall |
+| Laurentiusstraße | Nebenstraße im Westen, an Kirche und Sandschule | St. Laurentius |
+| Lindenweg | Nebenstraße in der Mitte | den Lindenreihen Am Sande |
+| Ahornweg | Nebenstraße im Osten | den Ahornbäumen |
+| Gartengasse | Gasse, die nördlichere | den Gärten |
+| Lindengasse | Gasse, die südlichere, näher am Platz | den Linden |
+| Sandgasse | Gasse am Ostrand, von der Lindengasse zum Platz | dem Sand |
+
+### Was dort steht
+
+**Am Sande** (N-11) ist die Prachtachse des Wiederaufbaus, 590 × 190 Meter groß, mit vier Reihen Linden, Rasenbahnen und Kieswegen. Eine Straße führt mitten hindurch. An einer Seite ist ein Spielplatz, an der anderen stehen Bänke, im Sommer wird Boule gespielt. Tagsüber gehört der Platz Kindern und Älteren, ab sechs den Heimkehrern. Hier sind Jahrmarkt, Volksfeste und Sommerkonzerte.
+
+An der Nordkante steht das Brand- und Feuerwehrmuseum (N-14), in derselben Zeile fällt das „Chez Colette“ auf, ein Pariser Restaurant mit Markise und Messingleisten zwischen lauter schlichten Giebeln. Die Sandschule (N-32) liegt in der Laurentiusstraße, ihr Schulhof gehört nachmittags dem Viertel. An der Herrenstraße stehen am Wasser die Feuerwache (N-13), das alte E-Werk und das Bootshaus des Ruderclubs (N-41).
+
+---
+
+## 9 · Sülzviertel
+
+**Der einzige Teil der Stadt, in dem noch etwas hergestellt wird.** Es ist der Süden Nesborgs, zwischen Am Sande und dem Bogen der Wallstraße.
+
+**Bebauung.** Giebelhäuser wie im übrigen Landteil, aber ohne aufwendige Fassaden. Die Grundstücke sind tief. Wo anderswo Gärten liegen, stehen hier Werkstätten und Hallen, einige mit Sheddach.
+
+**Wer dort wohnt.** Handwerkerfamilien im eigenen Betrieb, mit der Werkstatt im Hof und der Wohnung im Vorderhaus, dazu Mieter. Mit 7,60 Euro je Quadratmeter sind die Wohnungen die günstigsten in beiden Städten. Die Bevölkerung ist die jüngste und gemischteste Nesborgs.
+
+**Zum Nachbarviertel.** Im Sandviertel trifft man sich auf dem Platz, hier in den Höfen. In vielen steht abends noch jemand mit einem Bier, und man wird hineingewinkt oder eben nicht.
+
+**Konflikt:** Gewohnt und gearbeitet wird Wand an Wand. Über den Lärm beschweren sich fast immer Zugezogene, die den Betrieb nebenan beim Einzug gesehen haben.
+
+### Die Straßen
+
+| Straße | Lage | Benannt nach |
+|---|---|---|
+| Am Sande | Hauptstraße und Nordgrenze | dem sandigen Dünenrücken |
+| Wallstraße | Verbindungsstraße, im Bogen um das ganze Viertel | dem alten Wall |
+| Sülzstraße | Nebenstraße, die westlichste, zweiter Teil der Straße aus dem Marktviertel | den Sülzen, in denen Salz gesotten wurde |
+| Rosenstraße | Nebenstraße östlich der Sülzstraße | einem alten Flurnamen |
+| Gerberstraße | Nebenstraße östlich der Rosenstraße | den Gerbern |
+| Malerstraße | Nebenstraße in der Mitte, an St. Katharinen | den Malern |
+| Bootsbauerstraße | Nebenstraße östlich der Malerstraße | den Bootsbauern |
+| Papenstraße | Nebenstraße, die östlichste | einem alten Flurnamen |
+| Siedergasse | Gasse, die nördlichere | den Salzsiedern |
+| Pfannengasse | Gasse, die südlichere | den Siedepfannen |
+
+### Was dort steht
+
+St. Katharinen und die Berufsbildende Schule (N-38) liegen sich in der Malerstraße gegenüber, die Gemeinschaftsschule (N-37) steht in der Bootsbauerstraße. Die Freikirche (N-40) hat eine Werkstatthalle in der Gerberstraße, der Gemeindesaal (N-43) in der Rosenstraße gehört der evangelischen Gemeinde und mittwochs dem Schachclub.
+
+Mareike Ubbens Kneipe an der Wallstraße öffnet um elf, weil die Handwerker mittags essen. Dort begegnen sich Betriebe, die sonst nur telefonieren. Lastwagen erreichen das Viertel von der B 1 über die Wallstraße und müssen nicht durch die Stadt.
+
+---
+
+## 10 · Umland
+
+Die Gemeinde reicht nach Norden auf die Landzunge und nach Osten in Marsch und Geest. Den Naturraum beschreibt das [[Landbuch_der_Lundharde|Landbuch]].
+
+### Kurpark und Landzunge
+
+Der **Kurpark** (N-18) nördlich der Stadt ist mit 0,43 km² die größte Grünfläche beider Städte. Der **Wandelweg** führt schnurgerade von Süden nach Norden, unter Kastanien und Linden, mit Blick zum Wasser. Geschwungene Nebenwege verbinden die vier Kurbauten:
+
+- **Brunnenhaus** (N-19) — ein kleiner achteckiger Bau über den Solequellen. Täglich von sieben bis zehn wird zur Trinkkur ausgeschenkt.
+- **Thermalbad** (N-20) — eine lange Badehalle mit hohen Fenstern nach Süden, der belebteste Ort der Landzunge.
+- **Gradierbau** (N-26) — ein Eichengerüst mit Schwarzdorn, 180 Meter lang und zwölf Meter hoch, über das die Sole rieselt.
+- **Kurhaus** (N-21) — nach 1867 gebaut, mit Säulenportikus, Terrasse und einer Wandelhalle von 68 Metern, in der man auch bei Regen gehen kann.
+
+Die Kursaison läuft von April bis Ende Oktober. An der Westflanke liegen Yachthafen und Fähranleger.
+
+**Konflikt:** Der Kurbetrieb will die alten Häuser nutzen und modernisieren, die Denkmalpflege will sie erhalten. Beides ist berechtigt.
+
+### An der Landstraße
+
+An der Landstraße liegt, wofür in der Stadt kein Platz ist. Der **Friedhof** (N-30) hat gerade Wege, Alleen aus Ahorn und Linde und eine schlichte Kapelle. Weiter draußen kommen der Fußballplatz (N-29) des Nesborger FK und die Plätze des Tennisclubs.
+
+Die **Nesborg-Arena** (N-28) von 2016 ist mit 4.000 Plätzen die größte Halle des Kreises. Der Nesborger HV spielt dort zweitklassig, dazu gibt es Konzerte und Messen.
+
+In den letzten zwanzig Jahren sind an der Landstraße rund vierhundert Wohnungen entstanden, neu und unauffällig. Weil sie außerhalb der alten Stadt liegen, wollen viele nicht dorthin.
+
+**Konflikt:** Die Arena ist gebaut, aber nicht abbezahlt. Der Verein muss jedes Jahr wieder zum Kämmerer.
+
+### Marsch, Geest und Wasser
+
+Gleich hinter der Stadt beginnen die Marschwiesen mit Gräben, Feldwegen und Rinderweiden bis ans Ufer. An ihrem Ostrand fließt die **Osterau**, jenseits steigt das Land zur Geest mit Äckern und Knicks an. Im Norden bildet die **Nordau** die Grenze, dort überquert die Bahn das Wasser, und der Anglerverein hat seinen Bootsschuppen (N-42).
+
+Im Westen liegen im Lundsee die **Vogelwerder**, kleine Inseln in Sichtweite, die niemand betreten darf, weil dort Vögel brüten.
+
+### Die Höfe
+
+Die Höfe der Geest beliefern den Wochenmarkt. Sie stehen im [[Hoefebuch_der_Lundharde|Höfebuch]].
+
+---
+
+## 11 · Ortsweite Einrichtungen
 
 ### Stadtverwaltung
 
-Sitz ist das **Rathaus am Markt**.
+Sitz ist das Rathaus am Markt. 260 Leute arbeiten für die Stadt.
 
-- **Hanne Wittrock (54), Bürgermeisterin** — kam vor neun Jahren aus der Kreisverwaltung ins Amt und hat als Erstes den Kurbetrieb neu aufgestellt. Sie verwaltet eine Stadt mit zwei Bevölkerungen: 30.000 Einwohner und im Sommer bis zu dreitausend Gäste gleichzeitig. Jede Entscheidung über Straßen, Parkplätze und Öffnungszeiten trifft beide.
-- **Bernd Kollmorgen (58), Erster Stadtrat und Stellvertreter** — führt die Kämmerei und gilt als der Mann, der weiß, was sich die Stadt leisten kann.
+**Hanne Wittrock (54), Bürgermeisterin** — kam vor neun Jahren aus der Kreisverwaltung und stellte als Erstes den Kurbetrieb neu auf. Jede Entscheidung über Straßen, Parkplätze und Öffnungszeiten trifft bei ihr Einwohner und Gäste zugleich.
 
-Die Ämter sind kleiner geschnitten als in Reetum, weil hier kein Kreis mitzuverwalten ist.
-
-| Amt | Leitung |
-|---|---|
-| Bauen und Denkmalpflege | **Dr. Susanne Brandt-Lürssen (51)** — hat die aufwendigste Bausubstanz des Kreises unter sich und kein Budget dafür |
-| Kur und Tourismus | **Ole Behrmann (46)** — leitet den städtischen Eigenbetrieb Kurpark und Thermalbad |
-| Stadtentwicklung und Umwelt | **Marit Hagedorn (39)** |
-| Ordnung und Bürgeramt | **Klaas Wiechert (49)** |
-| Jugend, Familie und Schule | **Stefanie Sonnenberg (43)** |
-| Häfen, Fähre und Verkehr | **Torben Riewe (52)** |
-| Stadtwerke | **Marlies Kamp (56)** — E-Werk, Fernwärme, Müllverbrennung, Busdepot |
-| Kultur | **Jonas Ahrend (35)** — Brand- und Feuerwehrmuseum, Kurkonzerte, Stadtfeste |
-
-**Der Rat** hat 33 Mitglieder und die Bürgermeisterin. Vier Fraktionen: Bürgerliste Nesborg, Wählergemeinschaft Kur und Stadt, Dänische Liste, Dominoliste — Details im *Politischen Netz der Lundharde*.
-
-**Reibung:** Brandt-Lürssen und Behrmann arbeiten an denselben Gebäuden aus zwei Richtungen. Der Kurbetrieb will sie nutzen und modernisieren, die Denkmalpflege will sie erhalten. Beides ist berechtigt.
-
-### Feuerwehr
-
-**Die älteste Wehr des Kreises**, gegründet beim Wiederaufbau nach 1683. Die vollständige Struktur steht im *Feuerwehrbuch Nesborg*.
-
-**Die Wache** liegt **an der Herrenstraße, unmittelbar neben der Herrenbrücke**, auf der Wasserseite — der einzigen Brücke, über die schwere Fahrzeuge auf die Domhalbinsel kommen.
-
-Ein **quadratischer Bau um einen großen Innenhof**, im Stil nahtlos ins Stadtbild eingefügt.
-
-| Flügel | Inhalt |
-|---|---|
-| **zur Straße** | Tore zum Hof **und** zur Straße: ELW 1, LF 20 KatS, DLA(K) 23/12, TLF 4000 |
-| **gegenüber** | die zwölf Abrollbehälter, in einer Reihe nebeneinander |
-| **links** | ELW 2, GW-Wasserrettung, GW-L |
-| **rechts** | Werkstätten, Schulungsräume, Büros |
-
-**Das FLB liegt im Yachthafen.** Tagsüber haben dort ständig **zwei Hauptamtliche Bootsdienst** und verbringen ihre Schicht auf dem Boot — dieselbe Regelung wie in Reetum.
-
-### Rettungswache
-
-**Im selben Haus wie die Feuerwehr.** Neben dem GW-L ist Platz; dort stehen die Fahrzeuge in mehreren Reihen hintereinander.
-
-**Wege zum Krankenhaus.** Nesborg hat keines — das einzige des Kreises steht in Reetum. Notfälle gehen über das **FLB** oder den **Hubschrauber**, alles andere per RTW über die **A 34**. Lange Wege, wie in solchen Regionen üblich.
-
-**Das MVZ.** In der Stadt sitzt in einem einzelnen Gebäude ein **Medizinisches Versorgungszentrum** mit mehreren Fachrichtungen, das die kleineren Dinge gut abdeckt. Wer dort behandelt werden kann, muss nicht über die Autobahn. Ausführlich mit Fachrichtungen und Leitung im *Gesundheits- und Sozialwesen der Lundharde*, Abschnitt 3.
-
-### Schulen und Kindergärten
-
-Alle in **bereits bestehenden Häusern** untergebracht — kein Neubau, sondern Umnutzung — und **über die Viertel verteilt**, nicht an einem Ort gebündelt.
+| Amt | Leitung | |
+|---|---|---|
+| Kämmerei | **Bernd Kollmorgen (58)** | Erster Stadtrat und Stellvertreter, weiß, was sich die Stadt leisten kann |
+| Bauen und Denkmalpflege | **Dr. Susanne Brandt-Lürssen (51)** | hat die aufwendigste Bausubstanz des Kreises und kein Budget dafür |
+| Kur und Tourismus | **Ole Behrmann (46)** | leitet den Eigenbetrieb mit Kurpark und Thermalbad |
+| Stadtentwicklung und Umwelt | **Marit Hagedorn (39)** | sucht Wohnraum |
+| Ordnung und Bürgeramt | **Klaas Wiechert (49)** | erteilt die Ausnahmen für die autofreie Halbinsel, zuständig für den Katastrophenschutz |
+| Jugend, Familie und Schule | **Stefanie Sonnenberg (43)** | zwei Grundschulen, eine Gemeinschaftsschule, fünf Kindergärten |
+| Häfen, Fähre und Verkehr | **Torben Riewe (52)** | rechnet jedes Jahr neu, ob Fähre und Yachthafen Geld bringen oder kosten |
+| Kultur | **Jonas Ahrend (35)** | Museum, Kurkonzerte und Stadtfeste |
 
 ### Bistum und Stift
 
-**Bistum und Stift gehören zusammen** und bestehen bis heute fort; 1937 endete nur ihre weltliche Herrschaft. Sitz ist ein Gebäude **in der Nähe des Doms** auf der Domhalbinsel.
+Das Bistum führt die katholischen Gemeinden des Kreises. Dom, Domhof und Kreuzgang gehören dem Stift. Zusammen haben beide 120 Beschäftigte. Mehr steht im [[Gemeindebuch_der_Lundharde|Gemeindebuch]].
 
-Zum Kirchengut gehören Dom, Domhof und Kreuzgang. Die **Solequellen und der Kurbetrieb** liegen seit 1937 bei der Stadt.
+**Konrad Steinkamp (63), Bischof** — groß, hager, spricht leise. Er kam aus dem Rheinland und brauchte zehn Jahre, bis man ihn nicht mehr als Zugereisten behandelte.
 
-**Die Personen:**
+**Ansgar Kirchhoff (57), Dompropst** — immer in Eile, der eigentliche Betriebsleiter des Doms. Wenn etwas kaputt ist, ruft man ihn und nicht den Bischof.
 
-**Bischof Konrad Steinkamp (63)** — steht dem Bistum seit elf Jahren vor. Groß, hager, spricht leise und langsam. Kam aus dem Rheinland und hat zehn Jahre gebraucht, bis man ihn nicht mehr als Zugereisten behandelte. Sein Name kommt aus der Gegend, seine Aussprache nicht.
+**Christine Sengbusch (44), Domkapellmeisterin** — leitet Domchor und Domsingschule. Ihr Chor ist der beste des Kreises, und sie sagt das auch.
 
-**Dompropst Ansgar Kirchhoff (57)** — führt das Domkapitel und verwaltet das Kirchengut. Untersetzt, energisch, immer in Eile. Der eigentliche Betriebsleiter des Doms: Bauunterhalt, Personal, Verträge. Wenn im Dom etwas kaputt ist, ruft man ihn und nicht den Bischof.
+**Schwester Agnes Rieckhoff (74), Küsterei am Dom** — die letzte aus einem ganzen Konvent. Sie schließt morgens auf und weiß, welche Tür klemmt.
 
-**Domkapellmeisterin Christine Sengbusch (44)** — leitet Domchor und Domsingschule und spielt selbst die große Orgel. Der Domchor ist der beste Chor des Kreises, und sie sagt das auch.
+**Johannes Homann (58), Pfarrer an St. Marien** — predigt kurz, weil die halbe Kirche in zwei Wochen wieder abreist.
 
-**Pfarrer Andreas Bonhoff (52), St. Marien** — die Gemeinde mit den meisten Kurgästen im Gottesdienst. Er predigt kurz, weil er weiß, dass die halbe Kirche in zwei Wochen wieder abreist.
+**Klemens Brockhaus (52), Pfarrer an St. Laurentius** — hat die größte der drei Pfarrgemeinden, mit Familienarbeit, Firmunterricht und drei Chören.
 
-**Pfarrerin Katrin Torlau (39), St. Laurentius** — die größte Gemeinde der Stadt. Familienarbeit, Firmunterricht, drei Chöre. Die Jüngste im Amt und die mit den vollsten Bänken.
+**Ludger Kleefisch (60), Pfarrer an St. Katharinen** — kennt jeden Handwerksbetrieb im Viertel und tauft in dritter Generation.
 
-**Pfarrer Detlev Sanders (66), St. Katharinen** — seit dreißig Jahren dieselbe Gemeinde. Kennt jeden Handwerksbetrieb im Viertel und tauft in dritter Generation.
+### Die anderen Gemeinden
 
-**Schwester Agnes Rieckhoff (74), Küsterei am Dom** — die letzte im Haus, das früher ein ganzer Konvent war. Sie schließt morgens auf und abends zu und weiß, welche Tür klemmt.
+Die **Freikirche** ist mit rund 500 Mitgliedern größer als die evangelische Gemeinde mit 400. Diese hat keine eigene Kirche. Sonntags um acht hält Pastorin Fiona Vosshage im Gemeindesaal Gottesdienst und fährt danach zurück nach Reetum in die Marienkirche.
 
-### Die Führung von Feuerwehr und Rettungswache
+### Schulen und Kindergärten
 
-**Kirsten Dircksen** (Wehrführerin), **Carsten Kaltenbach** und **Torsten Rademacher** (B-Dienst), **Nadine Köster** (Leitung der Rettungswache) — vollständige Profile im *Feuerwehrbuch Nesborg*.
+Alle Schulen sitzen in älteren Häusern, verteilt über die Viertel.
 
-**BvE: Klaas Wiechert (49)**, Amtsleiter Ordnung und Bürgeramt und damit im Stadtrat. Zuständig für den Katastrophenschutz, bei größeren Lagen gestaffelt dabei.
+- **Sandschule** (N-32) — Laurentiusstraße 20, Backstein von 1889, die größere der beiden Grundschulen, inklusiv. Das Einzugsgebiet reicht bis zu den Höfen nördlich der Osterau. **Cornelia Johannsen (58), Schulleiterin** — nimmt an der Sandschule auch die Kinder von den Höfen auf.
+- **Domschule** (N-33) — Stiftsgasse 4, einzügig und inklusiv. Sie wäre längst geschlossen, wenn die Halbinselkinder sonst nicht jeden Tag über die Brücken müssten. **Edith Lützen (61), Schulleiterin** — führt die kleinste Schule Nesborgs.
+- **Gemeinschaftsschule Nesborg** (N-37) — Bootsbauerstraße 12, eine frühere Handelsschule mit rund 700 Schülern bis zur zehnten Klasse. **Sascha Clausen (48), Schulleiter** — hat anders als die Grundschulen kein inklusives Konzept.
+- **Berufsbildende Schule Lundharde** (N-38) — Malerstraße 8, die einzige Berufsschule des Kreises, für Hafen und Schifffahrt, Handwerk, Hauswirtschaft und Pflege, Landwirtschaft, Verwaltung und Handel. **Andre Behrens (51), Schulleiter** — hat Auszubildende aus allen Orten im Haus.
+- **Fünf Kindergärten** — zwei städtische im Sülz- und im Sandviertel, einer der Domgemeinde auf der Halbinsel, einer im Marktviertel und eine Elterninitiative in einem Speicherhaus.
+- **Domsingschule** — Domhof 2, rund achtzig Kinder und Jugendliche, Aufnahme nach Vorsingen, Probe dienstags und freitags.
+- **Volkshochschule** — ohne eigenes Haus, abends in der Gemeinschaftsschule, im Sommer im Kurhaus.
 
+**Was das bedeutet:** Eine Oberstufe fehlt. Wer Abitur machen will, fährt nach der zehnten Klasse jeden Morgen mit der Bahn nach Reetum. Einzelheiten stehen im [[Schulsystem_der_Lundharde|Schulsystem]].
 
+### Gesundheit und Pflege
 
+Das **MVZ Nesborg** (N-34) hat 60 Beschäftigte und bietet Allgemeinmedizin, Innere Medizin, Orthopädie, Gynäkologie, Radiologie und ein kleines Labor. Ein Krankenhaus gibt es nicht, auch entbunden wird in Reetum. Mehr steht im [[Gesundheits_und_Sozialwesen_der_Lundharde|Gesundheits- und Sozialwesen]].
 
+- **Dr. Katrin Feddersen (51), Ärztliche Leitung des MVZ** — Allgemeinmedizinerin.
+- **Dr. Boris Lachmann (47), Orthopäde im MVZ**
+- **Petra Öhlmann (44), Praxismanagement des MVZ**
+- **Sigrid Matthiesen (54), Leiterin der Seniorenresidenz Domblick** — 75 Plätze am Westwall. Viele Bewohner kennen den Dom seit Kindertagen.
+- **Frank Reich (51), Leiter des Hauses am Kurpark** — 65 Plätze in kirchlicher Trägerschaft, in einer alten Kurpension.
+
+### Brand- und Feuerwehrmuseum
+
+Das Museum (N-14) Am Sande 3 erzählt vom Brand und von der Wehr, die daraus entstand. In der Halle stehen die erste Handdruckspritze, der Handwagen und die historischen Fahrzeuge. An Museumstagen kommen sie auf den Platz.
 
 ---
 
-## IX · Textur
+## 12 · Gefahrenabwehr
 
-### 1 · Bildung
+### Die Wehr
 
-**Zwei Grundschulen**, beide in älteren Häusern, **beide inklusiv geführt**.
+Nesborg hat die älteste Wehr des Kreises, gegründet beim Wiederaufbau nach 1683. Sie ist eine Freiwillige Feuerwehr mit hauptamtlichem Tagdienst. 37 Hauptamtliche tragen den Dienst montags bis freitags von 8 bis 18 Uhr, in zwei Abteilungen, die sich wochenweise abwechseln. Dazu kommen 75 Freiwillige in drei Zügen. Nachts hat ein Zug Bereitschaft, tagsüber kommt, wer kann. Zur Jugendfeuerwehr gehören 25 Kinder, zur Ehrenabteilung 35 Leute.
 
-Die **Sandschule** im Sandviertel, ein Backsteinbau von 1889 mit hohen Fenstern und Turnhalle im Hof — die größere der beiden. Schulleiterin: **Cornelia Johannsen (58)**.
+**Kirsten Dircksen (47), Wehrführerin** — geht bei großen Einsätzen mit hinein, statt draußen zu stehen, was ihr schon zweimal schriftlich untersagt wurde.
 
-Die **Domschule** auf der Halbinsel, einzügig, in einem ehemaligen Stiftsgebäude. Sie ist die **kleinste Schule Nesborgs** und hätte längst geschlossen, wenn die Halbinselkinder sonst nicht zweimal täglich über die Brücken müssten. Schulleiterin: **Edith Lützen (61)**.
+**Carsten Kaltenbach (51), Leiter des Tagdienstes** — wollte drei Jahre bleiben und ist im neunzehnten.
 
-**Eine Gemeinschaftsschule** im Sülzviertel, rund 700 Schüler, im Gebäude einer ehemaligen Handelsschule. Sie führt bis zur zehnten Klasse — **ohne inklusives Konzept**, anders als die beiden Grundschulen. Schulleiter: **Sascha Clausen (48)**.
+**Klaas Wiechert (49), Amtsleiter Ordnung und Bürgeramt** — ist für den Katastrophenschutz zuständig und bei größeren Lagen dabei.
 
-**Wer Abitur machen will, fährt nach Reetum** an die Gesamtschule. Das ist der Punkt, an dem Nesborg trotz seiner Größe kürzer kommt: 30.000 Einwohner ohne eigene Oberstufe. Der Bus fährt morgens um zehn nach sieben.
+**Übungsdienst** ist von 18:30 bis 22:00 Uhr, montags bei Zug 1, mittwochs bei Zug 2 und freitags bei Zug 3.
 
-**Die Berufsbildende Schule Lundharde**, ebenfalls im Sülzviertel — die einzige Berufsschule des Kreises. Fachrichtungen: Hafen und Schifffahrt, Handwerk, Hauswirtschaft und Pflege, Landwirtschaft, Verwaltung und Handel. Schulleiter: **Andre Behrens (51)**.
+Die Wache (N-13) von 1911 steht an der Herrenstraße 2 neben der Herrenbrücke, der einzigen Brücke, über die schwere Fahrzeuge auf die Halbinsel kommen. Vier Flügel umschließen einen Innenhof von sechzig mal sechzig Metern. Fünf schmale Giebel zur Straße nehmen den Rhythmus der Nachbarhäuser auf, dahinter ahnt man keine Fahrzeughalle. Raum für Raum beschreibt sie das [[Wachbuch_Feuerwache_Nesborg|Wachbuch Feuerwache Nesborg]].
 
-**Fünf Kindergärten**, über die Viertel verteilt: zwei städtische in Sülz- und Sandviertel, einer der Domgemeinde auf der Halbinsel, einer im Marktviertel, einer als Elterninitiative in einem Speicherhaus.
+### Fahrzeuge
 
-**Die Domsingschule** am Dom, geleitet von Christine Sengbusch. Rund achtzig Kinder und Jugendliche, Aufnahme nach Vorsingen, Probe zweimal die Woche. Wer dort mitsingt, ist im Kreis bekannt — und wer aufhört, hört meistens nicht freiwillig auf.
-
-**Die Volkshochschule** nutzt abends die Gemeinschaftsschule, im Sommer Räume im Kurhaus.
-
-### 2 · Vereine
-
-Ausgearbeitet werden sie im kreisweiten *Vereinsbuch*. Hier steht, was es gibt.
-
-| Verein | Sitz |
+| Kennung | Fahrzeug |
 |---|---|
-| **Nesborger FK 1911** | Sportanlage an der Landstraße, Landesliga |
-| **Nesborger HV** | Nesborg-Arena an der Landstraße, zweitklassig |
-| **Ruderclub Nesborg** | Bootshaus am Kanal; Gegner Reetums bei der Querfahrt |
-| **Yachtclub Nesborg** | Yachthafen — kleiner als der Reetumer, weil das Becken kleiner ist, dafür mit besserer Ausgangslage in den offenen See |
-| **Feuerwehrverein Nesborg** | neben der städtischen Wehr; Jugendfeuerwehr, Feste, Bewirtung |
-| **Domchor** | am Dom, aus der Domsingschule herausgewachsen; der beste Chor des Kreises und der einzige, der auch auswärts singt |
-| **Kurverein Nesborg** | trägt Kurkonzerte mit und sammelt für Erhaltungsarbeiten im Park |
-| **Museumsverein** | Träger des Brand- und Feuerwehrmuseums, personell eng mit der Wehr verflochten |
-| **Heimatverein Nesborg** | pflegt Stadtgeschichte, führt über die Halbinsel, gibt ein Jahrheft heraus |
-| **Anglerverein Nordau** | Bootsschuppen an der Nordau |
+| 2/11-1 | ELW 1 |
+| 2/11-2 | ELW 1, geländegängig, für den Katastrophenschutz |
+| 2/12-1 | ELW 2, Fahrzeug des Kreises |
+| 2/24-1 | TLF 4000 |
+| 2/32-1 | DLA(K) 23/12 |
+| 2/33-1 | TMF 60, Hubrettungsbühne |
+| 2/44-1 | LF 20 KatS |
+| 2/53-1 | GW-L |
+| 2/58-1 | GW-Höhenrettung |
+| 2/59-1 | GW-Wasserrettung |
+| 2/65-1 und 2/65-2 | WLF-K und WLF, mit zwölf Abrollbehältern |
+| 2/79-1 | Feuerlöschboot im Yachthafen |
 
-**Der Kurverein** ist der einzige Verein im Kreis mit **auswärtigen Mitgliedern**: zur Hälfte Einheimische, zur Hälfte Stammgäste, die seit Jahrzehnten kommen.
+Fahrgestelle, Aufbauten und Beladung stehen im [[Feuerwehrbuch_Nesborg|Feuerwehrbuch Nesborg]].
 
-**Einen Kleingartenverein gibt es nicht.** Auf der Halbinsel hat jedes Haus seinen Hinterhof, im Sülzviertel jeder Betrieb seinen Hof — der Bedarf ist nie entstanden.
+**Warum genau diese Ausstattung.** Die Drehleiter reicht für die Giebelhäuser, aber nicht für den Dom. Dafür gibt es die Hubrettungsbühne mit sechzig Metern Arbeitshöhe, die an Kanal und Hafenbecken auch zehn Meter in die Tiefe reicht. Ein Rüstwagen fehlt, bei Unfällen bringt der Wechsellader den Abrollbehälter Rüst mit. Das Löschboot ist stärker als das Reetumer, weil es auf dem nördlichen See allein ist und kein anderes rechtzeitig hier wäre.
 
-**Das Brand- und Feuerwehrmuseum** liegt **längsseits an Am Sande**, ein langgestreckter Bau an der Nordkante des Platzes. Die Fahrzeughalle nimmt die ganze Länge ein.
+### Spezialisierung
 
-### 3 · Kleinode
+Nesborg hat den Schwerpunkt Katastrophenschutz, mit viel Löschwasser und dem ELW 2 des Kreises. Reetum deckt schwere Unfälle, Industrie und Schiffsunglücke ab. Die Hauptamtlichen gehören nach der Ausbildung zu den Sonderzügen des Kreises und werden dafür auch nachts alarmiert. Zwei von ihnen haben tagsüber Bootsdienst und verbringen ihre Schicht auf dem Löschboot.
 
-**Die Fensterrose von innen.** An klaren Nachmittagen fällt die Sonne durch das Maßwerk über den Portalen, und das Muster wandert langsam über den Boden des Mittelschiffs. Wer es sehen will, muss zwischen halb drei und vier kommen.
+### Rettungsdienst
 
-**Der Kräutergarten im Kreuzgang.** Vier Beete in Buchsbaumeinfassung, ein Brunnen in der Mitte. Zugänglich über eine Tür im südlichen Seitenschiff, die nicht beschildert ist — man muss wissen, welche.
+Die Rettungswache des DRK liegt im selben Haus wie die Feuerwehr, mit eigenen Toren. Sie hat dreizehn Fahrzeuge und rund 60 Beschäftigte und besetzt auch den RTW in Sandhörn. Die Notärzte kommen aus Praxen und aus dem MVZ. Einzelheiten stehen im [[Rettungsdienst_der_Lundharde|Rettungsdienst]].
 
-**Die Lundburggasse.** Benannt nach einer Burg, die seit 1170 nicht mehr steht. Kein Stein davon ist übrig, nur der Name.
+**Nadine Köster (45), Wachleiterin** — hat durchgesetzt, dass die Wache im Feuerwehrhaus bleibt, statt an den Stadtrand zu ziehen.
 
-**Der Blick von der Herrenbrücke.** Der einzige Punkt der Stadt, von dem aus man die weiße Westfassade in ganzer Höhe sieht — vom Domplatz aus steht man zu nah, vom Wasser aus zu schräg. Auf der Brücke bleiben deshalb ständig Leute stehen, was den Verkehr nicht freut.
+**Was das bedeutet:** Zum Klinikum nach Reetum sind es über die B 1 35 Kilometer. Notfälle gehen deshalb mit dem Löschboot über den See oder mit dem Hubschrauber.
 
-**Der Wandelweg im Kurpark.** Ältere Gäste gehen ihn zweimal täglich, morgens und vor dem Abendessen, immer in derselben Richtung. Wer gegen den Strom läuft, fällt auf.
+### Polizei
 
-**Die Lindenreihen auf dem Domplatz.** Im Sommer der kühlste Ort der Stadt. Mittags sitzt dort halb Nesborg auf den Bänken.
+Die Polizeiwache (N-39) sitzt in einer alten Werkhalle an der Landstraße 36. Rund 40 Beamte fahren Streife in Nesborg, Sandhörn und auf Bakenoog. Größere Ermittlungen übernimmt Reetum. Mehr steht im [[Polizeibuch_der_Lundharde|Polizeibuch]].
 
-**Die Trinkkur im Brunnenhaus.** Jeden Morgen von sieben bis zehn wird ausgeschenkt. Kaum jemand nimmt es noch in Anspruch, angeboten wird es trotzdem — und die, die kommen, kommen seit Jahrzehnten.
+**Reiko Ahlborn (47), Wachleiter** — ist hier geboren und kennt die Halbinsel besser als jede Streifenkarte.
 
-**Die Türen der Domhalbinsel.** Fast jedes Haus hat ein anderes Oberlicht über der Tür. Wer darauf achtet, findet auf einem Spaziergang keine zwei gleichen.
+### Hilfe von außen
 
-### 4 · Versorgung des Alltags
-
-**Was es gibt.** Der **Wochenmarkt** am Markt — **montags und donnerstags** — mit den Höfen aus dem Umland, **Fisch vom See** direkt von den Booten, dazu Bäcker, Metzger, Molkereiverkauf, Drogerie und Apotheke — alles kleinteilig im Marktviertel.
-
-**Was die Gäste ändern.** Es gibt mehr Cafés, mehr Andenkenläden und mehr Eis, als eine Stadt dieser Größe sonst trüge; ein Teil davon macht im Winter zu. Zwei Läden gäbe es ohne Kurbetrieb gar nicht: ein **Sanitätshaus** und ein Geschäft für **Bademode**, beide ganzjährig geöffnet, beide leben von den Gästen.
-
-**Die Halbinsel hat eigene Nahversorgung** — einen kleinen Laden an der Stiftsgasse, weil der Weg über die Brücken für die Älteren zu weit ist. Er wäre längst unwirtschaftlich, wenn die Stadt ihn nicht stützte.
-
-**Was fehlt.** Auch Nesborg hat keinen Supermarkt. Für den großen Einkauf fährt man über die A 34 nach Norderhavn.
-
-
-
+| Wer kommt | Woher | Weg |
+|---|---|---|
+| **Feuerwehr Sandhörn** | Sandhörn | 22,5 km, 23 Minuten |
+| **Feuerwehr Frederikskoog** | Frederikskoog | 22,6 km, 24 Minuten |
+| **Feuerwehr Reetum** | Reetum | 35,1 km, 35 Minuten |
 
 ---
 
-## X · Übrige Gesellschaftsebenen
+## 13 · Wovon man lebt
 
-Vier Ebenen sind **eigene Bücher**, weil sie das Stadtbuch sprengen würden. Hier steht, was sie im Kern sagen, und wo sie stehen.
+In Nesborg gibt es rund 12.600 Arbeitsplätze und 14.000 Erwerbstätige. Jeden Tag fahren 3.200 Menschen hinaus, vor allem ins Klinikum und in die Verwaltung nach Reetum und ins Gewerbegebiet nach Norderhavn. 1.800 kommen herein.
 
-### Die Zahlen · *Gesellschaftsstruktur Nesborgs*
+### Kur und Gäste
 
-**30.000 Einwohner** auf vier Viertel und das Umland. Median **42 Jahre**, drei Jahre älter als Reetum — und das ist strukturell: **keine Hochschule, keine Oberstufe**. Wer sechzehn ist, fährt zum Lernen nach Reetum, wer achtzehn ist, bleibt oft gleich dort. Der Anteil der über 65-Jährigen ist mit **27 Prozent der höchste im Kreis**.
+Rund 180.000 Übernachtungen zählt die Stadt im Jahr, im Sommer sind bis zu 3.000 Gäste gleichzeitig da. Der Kurbetrieb hat als städtischer Eigenbetrieb 180 Beschäftigte. Die größten Hotels am Kurpark haben je rund vierzig. Von Mai bis September arbeiten etwa 700 Menschen mehr in der Stadt als im Winter, ein Teil davon Studierende aus Reetum.
 
-**Rund 12.600 Arbeitsplätze** bei 14.000 Erwerbstätigen. **Nesborg ist Auspendlerstadt** — 3.200 fahren hinaus, 1.800 kommen herein. Kein einziger privater Betrieb kommt über hundert Beschäftigte.
+### Handwerk
 
-Konfessionell **katholisch geprägt** (57 Prozent) — die Umkehrung von Reetum. Die **Freikirche** hat mehr Mitglieder als die evangelische Landeskirche vor Ort.
+Jeder fünfte Arbeitsplatz gehört zu Handwerk und Bau, mehr als in Reetum. Tischler, Schlosser, Maler und Elektriker sitzen im Sülzviertel. Viele leben davon, dass die alte Stadt erhalten werden muss: Rolf-Werner Steenbock baut Fenster für denkmalgeschützte Häuser und ist auf ein Jahr ausgebucht.
 
-**Wohnen** kostet im Schnitt **9,80 € je Quadratmeter**, günstiger als in Reetum. Aber auf der Halbinsel ist **jede vierte Wohnung eine Ferienwohnung** — das ist der Konflikt, an dem sich die halbe Stadtpolitik entzündet.
+### Öffentliche Arbeitgeber
 
-**Der Kurbetrieb** kommt als eigene Größe dazu: 180.000 Übernachtungen im Jahr, im Sommer bis zu 3.000 Gäste gleichzeitig. Die Stadt versorgt zwei Bevölkerungen.
+Die Stadtverwaltung hat 260 Beschäftigte, Schulen und Kindergärten haben 230, die Stadtwerke 190, Bistum und Stift 120, Feuerwehr und Rettungswache zusammen 97, das MVZ 60.
 
-*Vollständig in* **[[Gesellschaftsstruktur_Nesborg|Gesellschaftsstruktur Nesborg]]**.
+### See und Umland
 
-### Die Menschen · *Buch der Menschen Nesborgs*
+Fisch kommt direkt von den Booten, Gemüse, Milch, Fleisch und Eier kommen von den Höfen. Salz aus der eigenen Sole gibt es noch auf dem Wochenmarkt, am Stand des Soleclubs.
 
-**53 Personen** aus dem Alltag, über vier Viertel und die Landzunge verteilt — vom Dombaumeister über die Brunnenfrau bis zu den beiden, die das Café am Domplatz führen. Kein Institutionenpersonal; wer einen Vorstandstitel bräuchte, steht in Kapitel VIII oder im Vereinsbuch.
+**Was das bedeutet:** Kein privater Betrieb hat mehr als hundert Beschäftigte, und Industrie gibt es nicht. Die Stadt hängt am Sommer. Bleiben die Gäste weg, merken es Hotels und Läden zuerst, dann die Handwerker und am Ende die Häuser der Halbinsel.
 
-*Vollständig in* **[[Buch_der_Menschen_Nesborg|Buch der Menschen Nesborg]]**.
+---
 
-### Die Orte des Alltags · *Buch vom Leben in Nesborg*
+## 14 · Menschen
 
-**32 Treffpunkte** — der Wandelweg, den man zweimal täglich in derselben Richtung geht; Sigrid Krögels Klappstuhl vor der Haustür; die Kaikante als Badestelle; die Höfe im Sülzviertel, in die man hineingewinkt wird oder eben nicht.
+Die Amtsträger stehen in den Kapiteln 4, 11 und 12, die Vereinsvorsitzenden im Kapitel 16. Die folgenden Leute kennt man aus dem Alltag, ihre Einträge stehen im [[Buch_der_Menschen_Nesborg|Buch der Menschen Nesborg]].
 
-*Vollständig in* **[[Buch_vom_Leben_in_Nesborg|Buch vom Leben in Nesborg]]**.
+| Name | Alter | Rolle | Teilgebiet |
+|---|---|---|---|
+| Bernhard Ohlrich | 61 | Dombaumeister | Domhalbinsel |
+| Silvia Kraaz | 48 | Domführerin | Domhalbinsel |
+| Jan-Otto Andresen | 58 | Bootsbauer am Stintmarkt | Domhalbinsel |
+| Gesa Momsen | 52 | Angestellte der Kreisverwaltung | Domhalbinsel |
+| Jens Wiechmann | 44 | Brückenwart | Domhalbinsel |
+| Anne-Charlotte Sörensen | 67 | Laden in der Stiftsgasse | Domhalbinsel |
+| Hark Dethlefsen | 73 | früher Küster am Dom | Domhalbinsel |
+| Kirsten-Elke Vollrath | 36 | Restauratorin | Domhalbinsel |
+| Ferdinand Brar | 55 | Gastwirt im Grünen Weg | Domhalbinsel |
+| Alma Petersen | 29 | Cellistin | Domhalbinsel |
+| Lone Mehrens | 32 | Café am Domplatz | Domhalbinsel |
+| Mia Tychsen | 30 | Café am Domplatz | Domhalbinsel |
+| Andris Kalnins | 47 | Steinmetz an der Dombauhütte | Domhalbinsel |
+| Liis Kalnins | 44 | Verwaltung des Stifts | Domhalbinsel |
+| Renate Timmermann | 58 | Fischhändlerin auf dem Wochenmarkt | Marktviertel |
+| Achim Grothmann | 46 | Bäcker am Markt | Marktviertel |
+| Britt Andresen | 39 | Buchhandlung | Marktviertel |
+| Peter-Broder Lundgreen | 51 | Hotel am Kurpark | Marktviertel |
+| Elif Yildiz | 34 | Café am Markt | Marktviertel |
+| Hannes Pahl | 28 | Zugbegleiter | Marktviertel |
+| Doro Schierhorn | 63 | Andenkenladen | Marktviertel |
+| Werner Kaminski | 71 | ehemaliger Kurgast, zugezogen | Marktviertel |
+| Merve Osman | 31 | Physiotherapeutin | Marktviertel |
+| Klaus-Jürgen Deichmann | 56 | Taxifahrer | Marktviertel |
+| Nadja Winkler | 42 | Kellnerin und Saisonkraft | Marktviertel |
+| Kerstin Bötticher | 45 | Bäckereiverkäuferin | Sandviertel |
+| Bernd-Broder Meints | 41 | Lehrer an der Gesamtschule Reetum | Sandviertel |
+| Sigrid Krögel | 69 | Nachbarin | Sandviertel |
+| Jana Hinrichs | 36 | Erzieherin an der Sandschule | Sandviertel |
+| Marcel Zarins | 33 | Elektriker | Sandviertel |
+| Bettina Loose | 52 | Hebammenpraxis | Sandviertel |
+| Delphine Ahlmann | 33 | Restaurant „Chez Colette“ | Sandviertel |
+| Til Rasmussen | 24 | Auszubildender | Sandviertel |
+| Anneliese Vogt | 77 | Bewohnerin | Sandviertel |
+| Fynn Krause | 19 | Bundesfreiwilliger beim Pflegedienst | Sandviertel |
+| Simone Wandschneider | 48 | Tagesmutter | Sandviertel |
+| Rolf-Werner Steenbock | 54 | Tischlerei | Sülzviertel |
+| Ellen Schuback | 43 | Malerbetrieb | Sülzviertel |
+| Pastor Micha Roth | 39 | Freikirche | Sülzviertel |
+| Mareike Ubben | 35 | Kneipe an der Wallstraße | Sülzviertel |
+| Sandis Vaher | 29 | Fliesenleger | Sülzviertel |
+| Katrin Focken | 47 | Metzgerei | Sülzviertel |
+| Erik Nickelsen | 58 | Schlosser | Sülzviertel |
+| Ines Kramer | 33 | Erzieherin im städtischen Kindergarten | Sülzviertel |
+| Bjarne Focken | 22 | Auszubildender | Sülzviertel |
+| Waltraud Meier | 81 | älteste Bewohnerin | Sülzviertel |
+| Ilse Grabowski | 66 | Brunnenfrau | Kurpark und Landzunge |
+| Mads Dalgaard | 49 | Hafenmeister des Yachthafens | Kurpark und Landzunge |
+| Petra Hagen | 52 | Bademeisterin im Thermalbad | Kurpark und Landzunge |
+| Jonte Skov | 26 | Fährmatrose | Kurpark und Landzunge |
+| Hark Hamkens | 58 | Gärtner im Kurpark | Kurpark und Landzunge |
+| Christel Timmermann | 74 | Kurgast seit 1979 | Kurpark und Landzunge |
+| Rolf-Erik Frederiksen | 37 | Fahrradverleih an der Promenade | Kurpark und Landzunge |
 
-### Wer mit wem · *Beziehungsnetz Nesborgs*
+---
 
-41 Verbindungen in acht Gruppen, dazu sechs Konstellationen. Die stärkste ist die **Dombauhütte**: fünf Menschen aus drei Vierteln an einem Bau, die sich nie alle gleichzeitig sehen. Und als Muster durch die ganze Stadt: **die zwei Bevölkerungen**, die überall nebeneinandersitzen und fast nirgends miteinander reden.
+## 15 · Textur
 
-*Vollständig in* **[[Beziehungsnetz_Nesborg|Beziehungsnetz Nesborg]]**.
+### Ein Tag in Nesborg
 
-### Dazu
+Um vier steht Katrin Focken in der Wurstküche. Um halb sechs öffnet Achim Grothmann die Bäckerei am Markt, und bis acht kaufen dort Schichtarbeiter und Pendler. Ab sieben schenkt Ilse Grabowski im Brunnenhaus die Sole aus. Zwanzig Leute kommen noch, und sie weiß bei jedem, wie viel er nimmt. Am Bahnhof steigen die Schüler in den Zug zur Oberstufe, und Hannes Pahl lässt sie manchmal fahren, wenn die Karte fehlt.
 
-| Buch | Was drinsteht |
+Um elf macht Mareike Ubben ihre Kneipe auf, mittags sitzen dort die Handwerker beim Tagesgericht. Auf dem Domplatz sind dann alle Bänke unter den Linden besetzt. Wenn ein Zug kommt, steht Klaus-Jürgen Deichmann mit dem Taxi am Bahnhof, und wenn ein Schiff kommt, am Fähranleger.
+
+Vor dem Abendessen gehen die Kurgäste noch einmal den Wandelweg. Ab sechs setzen sich die Heimkehrer Am Sande auf die Bänke, im Sommer bis Mitternacht. Im Marktviertel wird es still, nur im „Anker“ nicht.
+
+### Kleinode
+
+- **Die Fensterrose** — an klaren Nachmittagen wandert ihr Muster über den Boden des Mittelschiffs. Man muss zwischen halb drei und vier kommen.
+- **Die Tür zum Kräutergarten** — sie liegt im südlichen Seitenschiff und ist nicht beschildert. Dahinter sind vier Beete, eines bleibt immer leer.
+- **Die Lundburggasse** — sie heißt nach einer Burg, von der seit 1170 nichts mehr steht.
+- **Der Blick von den Brücken** — von hier sieht man den Dom in ganzer Höhe. Es bleiben ständig Leute stehen, und Brückenwart Jens Wiechmann kennt alle, die das regelmäßig tun.
+- **Der Wandelweg** — ältere Gäste gehen ihn immer in derselben Richtung. Wer gegen den Strom läuft, fällt auf.
+- **Die Türen der Halbinsel** — fast jedes Haus hat ein anderes Oberlicht.
+- **Die Badestelle am Stintmarkt** — im Sommer springt man von der Kaikante. Offiziell ist es nicht erlaubt, offiziell hat auch noch nie jemand etwas gesagt.
+- **Sigrid Krögels Klappstuhl** — bei gutem Wetter steht er im Sandviertel vor der Haustür. Dort erfährt man alles, was man nicht fragen wollte.
+- **Die Rathaustreppe** — auf ihr wird in Nesborg fotografiert, nach Hochzeiten und Schulabschlüssen.
+- **Das Halbfertige** — vor Jan-Otto Andresens Bootsschuppen steht immer etwas, das man begutachten kann.
+
+### Übers Jahr
+
+**Tradition:** Am ersten Septemberwochenende ist **Kirchweih**, das größte Fest der Stadt. Die Straußjugend bindet ab Juni einen Stamm mit Tausenden Papierbändern in Weiß und Gold. Am Sonntag zieht der Umzug vom Domplatz über die Herrenbrücke bis Am Sande, am Dienstag wird die Kirchweih begraben. In der gereimten Straußred kommt alles vor, was im Jahr schiefging. Namen fallen keine, und jeder weiß, wer gemeint ist.
+
+**Tradition:** Zur **Querfahrt** im August rudert der Achter gegen Reetum quer über den See. Start und Ziel wechseln jedes Jahr.
+
+**Tradition:** Im Dezember schmückt auf der Halbinsel jeden Abend eine andere Familie ihr Fenster, mit Andacht oder Punsch davor. Der Weihnachtsmarkt auf dem Domplatz läuft bis zum zweiten Feiertag durch.
+
+Im Juni rudern die Vereine auf dem Kanal, sonntags von Mai bis September gibt es Kurkonzerte auf der Terrasse des Kurhauses. Im Oktober ist Museumstag, am 11. November ziehen die Kinder mit Laternen zum Domplatz. Alle Termine stehen im [[Jahrbuch_Nesborg|Jahrbuch Nesborg]].
+
+---
+
+## 16 · Gesellschaftsebenen
+
+### Wer hier lebt
+
+| | Nesborg |
 |---|---|
-| **[[Feuerwehrbuch_Nesborg\|Feuerwehrbuch Nesborg]]** | 37 Hauptamtliche, drei Löschzüge, elf Fahrzeuge und ein Boot, Ausrückordnung, Fahrzeugdesign, Rettungswache |
-| **[[Jahrbuch_Nesborg\|Jahrbuch Nesborg]]** | zwölf laufende Termine, 30 im Jahreslauf, dazu die **Kirchweih** mit eigenem Abschnitt |
-| **[[Vereinsbuch_der_Lundharde\|Vereinsbuch der Lundharde]]** | fünfzehn Vereine mit Vorsitz |
-| **[[Hoefebuch_der_Lundharde\|Hoefebuch der Lundharde]]** | die Höfe, die den Wochenmarkt beschicken |
+| **Haushalte** | rund 14.600, im Schnitt 2,05 Personen |
+| **über 65** | 27 %, der höchste Anteil im Kreis |
+| **katholisch** | 57 % |
+| **Freikirche und evangelisch** | 3 % |
+| **ohne Gemeinde** | 38 % |
+| **mit Zuwanderungsgeschichte** | 8 %, die meisten aus Dänemark und dem Baltikum |
+| **Miete** | 9,80 Euro je Quadratmeter im Schnitt, von 7,60 im Sülzviertel bis 15,40 auf der Halbinsel |
+
+Hochschule und Oberstufe fehlen, deshalb beginnt der Wegzug schon mit sechzehn. Viele bleiben gleich in Reetum. Zurück kommt man wegen eines Hauses auf der Halbinsel oder eines Betriebs im Sülzviertel. Dafür ziehen Ältere her: Rund 1.800 Menschen kamen aus dem übrigen Bundesgebiet, viele von ihnen früher als Kurgäste.
+
+**Konflikt:** Rund 900 Wohnungen sind Ferienwohnungen. Sie fehlen denen, die hier leben wollen, und bezahlen zugleich den Erhalt der alten Häuser.
+
+### Die dänische Gemeinschaft
+
+Die Dänen waren vor allen anderen da. Heute haben rund 700 Nesborger dänische Wurzeln. Ihre Liste sitzt im Rat, und Britt Andresen führt für sie eine Abteilung in der Buchhandlung, die sich kaum rechnet. Zweimal in der Woche gibt es eine Domführung auf Dänisch.
+
+### Vereine
+
+| Verein | Sitz | Vorsitz |
+|---|---|---|
+| **Nesborger HV** | Nesborg-Arena | **Kathrin Fiedler (46)**, hauptamtliche Geschäftsführerin |
+| **Nesborger FK 1911** | Sportanlage an der Landstraße | **Volker Bauer (58)** |
+| **Ruderclub Nesborg** | Bootshaus am Kanal, Herrenstraße 6 | **Eckhard Beck (61)** |
+| **Yachtclub Nesborg** | Yachthafen | **Diana Berger (49)** |
+| **Tennisclub Nesborg** | Plätze an der Landstraße | **Christoph Busch (54)** |
+| **Anglerverein Nordau** | Bootsschuppen an der Nordau | **Harald Engel (63)** |
+| **Museumsverein Nesborg** | Brand- und Feuerwehrmuseum | **Ernst Binder (59)** |
+| **Heimatverein Nesborg** | Rathaus | **Gunnar Eckert (66)** |
+| **Kurverein Nesborg** | Kurhaus | **Manuela Albrecht (57)** |
+| **Soleclub Nesborg** | Brunnenhaus | **Ilona Conrad (52)** |
+| **Domchor Nesborg** | Dom | **Christine Sengbusch (44)**, Domkapellmeisterin |
+| **Jazzensemble Nesborg** | Wandelhalle im Kurhaus | **Axel Braun (55)**, pendelt aus Reetum zu den Proben |
+| **Schachclub Nesborg** | Gemeindesaal im Sülzviertel | **Arnold Frey (67)** |
+| **Straußjugend Nesborg** | Straußbude | **Jasper Fink (24)**, Straußvater |
+| **Hospizgruppe Nesborg** | ohne eigene Räume | **Christa Wehner (56)**, Koordinatorin |
+| **Feuerwehrverein Nesborg** | bei der Feuerwehr | **Miriam Dietz (44)** |
+
+Der Kurverein ist der einzige Verein im Kreis mit auswärtigen Mitgliedern. Die Hälfte sind Stammgäste, die seit Jahrzehnten kommen. Einen Kleingartenverein gibt es nicht, weil auf der Halbinsel jedes Haus und im Sülzviertel jeder Betrieb seinen eigenen Hof hat.
+
+### Wer mit wem
+
+Gäste und Einheimische sitzen im Café, im Thermalbad und im Wartezimmer nebeneinander und reden fast nie miteinander. Am Dom arbeiten Steinmetz, Restauratorin, Malerin, Tischler und Schlosser aus zwei Vierteln an einem Bau und sind nie alle gleichzeitig da. Auf der Halbinsel kaufen Ferdinand Brar und die beiden vom Café bei Anne-Charlotte Sörensen, obwohl es teurer ist.
 
 ---
 
-## XI · Politisches Beziehungsgeflecht
+## 17 · Beziehungen zur übergeordneten Ebene
 
-Ausgelagert in **[[Politisches_Netz_der_Lundharde|Politisches Netz der Lundharde]]**, Abschnitt *Nesborg*. Hier der Kern.
+### Zum Kreis: drüben
 
-### Der Ursprungsanker
+Seit 1867 ist Reetum Kreisstadt, und in Nesborg ist das nie ganz vergessen worden. Mit Landrätin Kerstin Michels arbeitet Hanne Wittrock sachlich gut zusammen, im Ton eine Spur kühler, als es zwischen Kreis und Reetum üblich ist.
 
-**Die Ferienwohnungsfrage** — kein abgebrochenes Verfahren wie Reetums Wallgärten, sondern eines, das **nie begonnen wurde**. Auf der Halbinsel ist jede vierte Wohnung eine Ferienwohnung, stadtweit rund 900. Eine Beschränkung wäre rechtlich möglich und träfe genau die Eigentümer, die den Erhalt der denkmalgeschützten Häuser bezahlen. Seit Jahren spricht der Rat darüber und beschließt nichts.
+### Zu Reetum: Arbeit, Abitur und Klinikum
 
-**Die Stadt lebt vom Kurbetrieb und leidet unter ihm.** Darauf läuft in Nesborg alles zurück.
+Morgens fahren Schüler, Pflegekräfte und Verwaltungsleute hinüber. Die beiden Bürgermeister sehen sich bei Kreisterminen und bei der Querfahrt und arbeiten nur zusammen, wo es nötig ist. Über die Hilfe von 1683 redet man ungern.
 
-### Die Umkehrung von Reetum
+### Zu Sandhörn: Rettungswagen und Streife
 
-**Dr. Susanne Brandt-Lürssen (51)** und **Ole Behrmann (46)** arbeiten an denselben Gebäuden aus zwei Richtungen — und stehen in der Ferienwohnungsfrage **auf derselben Seite**. Beide brauchen die Eigentümer, die den Erhalt bezahlen. In Reetum stehen Denkmalpflege und Stadtentwicklung gegeneinander; hier stehen sie zusammen.
+Nesborg besetzt den RTW im Dorf, und die Polizei fährt von hier hin. Mit dem RE 1 ist es die nächste Station.
 
-**Marit Hagedorn (39)** von der Stadtentwicklung braucht Wohnraum und steht damit allein gegen zwei.
+### Zu Frederikskoog: über den See
 
-### Die Kasse
+Die Seelinie 2 verbindet beide Orte. Claas Hattendorf kommt montags und donnerstags mit dem Brotstand zum Wochenmarkt.
 
-**Bernd Kollmorgen (58)** führt die Kämmerei. **Hanne Wittrock (54)** kam vor neun Jahren aus der Kreisverwaltung und weiß, wie Haushalte funktionieren — das macht die Achse belastbarer als in Reetum das Verhältnis zur Kämmerei.
+### Zu Norderhavn: alter Salzhafen
 
-### Die zweite Macht
+Von dort ging das Nesborger Salz in die Welt. Heute fahren Pendler ins Gewerbegebiet, und im Sommer kommen Busse mit Kreuzfahrtgästen.
 
-**Bischof Konrad Steinkamp (63)**. Seit **1937** sind Stadt und Bistum getrennt: Der Domhof kam zum Kreis, Bistum und Stift bestehen fort, die Sole ging an die Stadt. Man trifft sich bei Terminen, ist höflich und hat getrennte Kassen — und trotzdem ist das die Achse, die das Stadtbild bestimmt.
+### Zu den Höfen im Osten: Markt und Schule
 
-### Eine Stimme ohne Wähler
+Die Höfe nördlich der Osterau schicken ihre Kinder in die Sandschule und verkaufen auf dem Wochenmarkt.
 
-**Manuela Albrecht (57)** führt den Kurverein, der zur Hälfte aus auswärtigen Mitgliedern besteht. Sie vertritt Leute, die hier nichts zu wählen haben. Behrmann hört zu, weil sie zahlen.
+---
+
+## 18 · Politisches Geflecht
+
+Alle Achsen stehen im [[Politisches_Netz_der_Lundharde|Politischen Netz]].
+
+### Die Ferienwohnungen
+
+Eine Beschränkung wäre rechtlich möglich. Sie träfe die Eigentümer, die den Erhalt der denkmalgeschützten Häuser bezahlen, und die Gäste, von denen die Stadt lebt. Seit Jahren spricht der Rat darüber und beschließt nichts.
 
 ### Der Rat
 
-**33 Mitglieder** und die Bürgermeisterin. Vier Fraktionen: Bürgerliste Nesborg, Wählergemeinschaft Kur und Stadt, Dänische Liste, Dominoliste — Details im *Politischen Netz der Lundharde*.
+Er hat 33 Mitglieder und die Bürgermeisterin.
 
-### Zum Kreis und nach Reetum
+| Fraktion | Sitze | Vorsitz |
+|---|---|---|
+| **Bürgerliste Nesborg** | 12 | **Hauke Martens (55)**, will die Ferienwohnungen beschränken |
+| **Wählergemeinschaft Kur und Stadt** | 10 | **Christel Wandschneider (60)**, kommt aus dem Kurbetrieb und hält dagegen |
+| **Dänische Liste** | 7 | **Mette Lorentzen (49)**, stimmt mit wechselnden Partnern |
+| **Dominoliste** | 4 | **Rudi Tiedemann (44)**, will öffentliche Dominotische Am Sande |
 
-**Kerstin Michels (52)** und Wittrock: sachlich einwandfrei, im Ton eine Spur kühler als zwischen Kreis und Reetum. Seit **1867** ist Reetum Kreisstadt, und das ist hier nie ganz vergessen worden.
+**Running Gag:** Die Dominoliste wird ständig mit dem Domkapitel verwechselt, bei der Post, bei Presseterminen und einmal bei der Einladung zur Bischofsvisite. Tiedemann und Dompropst Kirchhoff machen daraus längst gemeinsame Witze, und das verwirrt alle anderen.
 
-**Moritz Bernstein (43)** und Wittrock: zwei Bürgermeister, zwei Kalender, zwei Bevölkerungen. Man sieht sich bei Kreisterminen und bei der Querfahrt — keine Feindschaft, aber auch keine Zusammenarbeit über das Nötige hinaus.
+### Woran es hängt
 
-*Alle Achsen mit Notation in* **[[Politisches_Netz_der_Lundharde|Politisches Netz der Lundharde]]**.
+Susanne Brandt-Lürssen und Ole Behrmann wollen mit denselben Häusern Verschiedenes, nur bei den Ferienwohnungen sind sie sich einig: Beide brauchen die Eigentümer. Marit Hagedorn braucht Wohnraum und steht allein gegen zwei. Hauke Martens liefert ihr im Rat die Argumente, ohne dass sie sich je abgesprochen hätten. Bernd Kollmorgen sagt, was es kosten darf, und Wittrock versteht genug von Haushalten, um ihm zu folgen.
+
+### Die zweite Macht
+
+Seit 1937 sind Stadt und Bistum getrennt. Bischof Steinkamp und die Bürgermeisterin treffen sich bei Terminen, sind höflich und haben getrennte Kassen. Trotzdem prägt kein anderes Verhältnis das Stadtbild so sehr.
+
+### Eine Stimme ohne Wähler
+
+Manuela Albrecht spricht im Rathaus auch für die auswärtigen Mitglieder des Kurvereins, die hier nicht wählen dürfen. Ole Behrmann hört ihr zu, weil sie zahlen.
+
+### Was die anderen übelnehmen
+
+Wittrock ist mit der Dominoliste nachsichtiger als mit den übrigen Fraktionen, weil von dort nie Widerstand kommt. Bemerkt haben es alle drei.

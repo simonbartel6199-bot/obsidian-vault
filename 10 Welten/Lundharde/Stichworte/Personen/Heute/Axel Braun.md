@@ -10,7 +10,7 @@ organisation: []
 rolle: "der eigens aus Reetum zu den Proben pendelt"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Musikszene_der_Lundharde", "Vereinsbuch_der_Lundharde"]
+quelle: ["Musikszene_der_Lundharde", "Vereinsbuch_der_Lundharde", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Axel Braun
@@ -31,4 +31,5 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Musikszene_der_Lundharde#Jazzensemble Nesborg]]
 - [[Vereinsbuch_der_Lundharde#Musik]]
+- [[Stadtbuch_Nesborg#Vereine]]
 - [[Vereinsbuch_der_Lundharde#Wer über Ortsgrenzen wirkt]]

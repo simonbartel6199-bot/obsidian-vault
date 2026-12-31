@@ -15,8 +15,8 @@ tags: [lundharde, stichwort, ereignis, entwurf]
 1163 · Bistumsgründung Nesborg
 
 ## Stichworte
-- Als der Landesherr das Bistum gründet, wählt er nicht zufällig diesen Platz: Die Burg ist bereits da, sie ist verteidigungsfähig, und wer sie hält, hält den See
-- Ein Teil der dänischen Bevölkerung bleibt — die erste Wurzel der dänischen Gemeinschaft im Kreis, lange vor den Fährverbindungen
+- Der Landesherr gründete hier ein Bistum, weil die Burg schon stand und sich verteidigen ließ
+- Was das bedeutet: Nesborg war zuerst Festung, dann Bischofssitz, dann Stadt
 
 ## Verbunden mit
 - [[Nesborg]]

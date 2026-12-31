@@ -7,10 +7,10 @@ aliases: ["LU-P-01013"]
 alter: 49
 viertel: []
 organisation: []
-rolle: "Training mittwochabends"
+rolle: "Yachtclub Nesborg"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Vereinsbuch_der_Lundharde"]
+quelle: ["Vereinsbuch_der_Lundharde", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Diana Berger
@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre
+49 Jahre · Yachtclub Nesborg
 
 ## Stichworte
 - Training mittwochabends
@@ -29,3 +29,4 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Sport]]
+- [[Stadtbuch_Nesborg#Vereine]]

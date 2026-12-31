@@ -22,13 +22,9 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - steht dem Bistum seit elf Jahren vor, Sitz im Domhof
-- Ihm unterstehen alle vier katholischen Pfarrgemeinden des Kreises als gemeinsamer Pfarrverband
-- steht dem Bistum seit elf Jahren vor
-- Groß, hager, spricht leise und langsam
-- Kam aus dem Rheinland und hat zehn Jahre gebraucht, bis man ihn nicht mehr als Zugereisten behandelte
-- Sein Name kommt aus der Gegend, seine Aussprache nicht
-- Seit **1937** sind Stadt und Bistum getrennt: Der Domhof kam zum Kreis, Bistum und Stift bestehen fort, die Sole ging an die Stadt
-- Man trifft sich bei Terminen, ist höflich und hat getrennte Kassen — und trotzdem ist das die Achse, die das Stadtbild bestimmt
+- Ihm unterstehen alle fünf katholischen Pfarrgemeinden des Kreises als gemeinsamer Pfarrverband
+- groß, hager, spricht leise
+- Er kam aus dem Rheinland und brauchte zehn Jahre, bis man ihn nicht mehr als Zugereisten behandelte
 
 ## Verbunden mit
 - [[Bistum Nesborg]] · [[Christmette]]
@@ -36,5 +32,4 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Gemeindebuch_der_Lundharde#02 · Bistum Nesborg]]
 - [[Stadtbuch_Nesborg#Bistum und Stift]]
-- [[Stadtbuch_Nesborg#Die zweite Macht]]
 - [[Politisches_Netz_der_Lundharde#Bistum und Stift]]

@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Küsterweg
+Küsterweg — Querstraße südlich des Beginenwegs, benannt nach den Küstern
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Küsterweg
 - [[Domhalbinsel]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen der Domhalbinsel]]
+- [[Stadtbuch_Nesborg#6 · Domhalbinsel]]

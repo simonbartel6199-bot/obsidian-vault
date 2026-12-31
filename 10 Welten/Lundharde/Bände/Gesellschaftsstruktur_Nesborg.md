@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Gesellschaftsstruktur Nesborgs
 
-Ausgelagertes Buch zum *Stadtbuch Nesborg*. Die Kapitel X und XI des Stadtbuchs fassen später zusammen, was hier entsteht.
+Ausgelagertes Buch zum *Stadtbuch Nesborg*.
 
 ---
 
@@ -100,7 +100,7 @@ Handwerkerfamilien im eigenen Betrieb, dazu Mieter — hier sind die günstigste
 
 Viele wohnen dort, wo sie arbeiten: Werkstatt im Hof, Wohnung im Vorderhaus. Das hält Familien über Generationen am selben Ort — und macht es schwer, den Betrieb aufzugeben, weil daran das Haus hängt.
 
-**Reibung:** Es ist das einzige Viertel, in dem gearbeitet und gewohnt zugleich wird, und beides stört sich gelegentlich. Beschwerden über Lärm kommen fast immer von Zugezogenen, die den Betrieb nebenan beim Einzug gesehen haben.
+**Konflikt:** Es ist das einzige Viertel, in dem gearbeitet und gewohnt zugleich wird, und beides stört sich gelegentlich. Beschwerden über Lärm kommen fast immer von Zugezogenen, die den Betrieb nebenan beim Einzug gesehen haben.
 
 ---
 

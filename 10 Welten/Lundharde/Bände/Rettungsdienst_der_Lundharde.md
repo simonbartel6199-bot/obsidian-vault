@@ -75,7 +75,7 @@ Dass sie nicht an den Stadtrand gezogen ist, geht auf **Nadine Köster** zurück
 
 ### Wege zum Krankenhaus
 
-Nesborg hat keines — das einzige des Kreises steht in Reetum. Notfälle gehen über das **FLB** oder den **Hubschrauber**, alles andere per RTW über die **A 34**. Lange Wege, wie in solchen Regionen üblich. Was ohne Autobahnfahrt geht, deckt das **MVZ** in der Stadt ab.
+Nesborg hat keines — das einzige des Kreises steht in Reetum. Notfälle gehen über das **FLB** oder den **Hubschrauber**, alles andere per RTW über die **B 1**. Lange Wege, wie in solchen Regionen üblich. Was ohne die lange Fahrt geht, deckt das **MVZ** in der Stadt ab.
 
 ### Fuhrpark
 

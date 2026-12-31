@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Lindenweg — nach den vier Lindenreihen am Platz Am Sande
+Lindenweg — Nebenstraße in der Mitte, benannt nach den Lindenreihen Am Sande
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Sandviertel]] · [[Nesborg]] · [[Am Sande (Nesborg)]]
+- [[Sandviertel]] · [[Nesborg]] · [[Am Sande]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Sandviertels]]
+- [[Stadtbuch_Nesborg#8 · Sandviertel]]

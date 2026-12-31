@@ -3854,7 +3854,7 @@
  {
   "name": "Anne-Charlotte Sörensen",
   "alter": 67,
-  "rolle": "Laden an der Schmiedestraße",
+  "rolle": "Laden in der Stiftsgasse",
   "text": "Der einzige Laden der Halbinsel, von der Stadt gestützt. Führt ihn seit 1994, liefert dreimal die Woche zu den Älteren und weiß, wer wann zuletzt eingekauft hat.",
   "band": "Buch_der_Menschen_Nesborg",
   "abschnitt": "Domhalbinsel",
@@ -3967,7 +3967,7 @@
   "name": "Renate Timmermann",
   "alter": 58,
   "rolle": "Fischhändlerin auf dem Wochenmarkt",
-  "text": "Steht mittwochs und samstags an derselben Stelle, seit dreiundzwanzig Jahren. Der Fisch kommt vom See, nicht vom Großhandel, und sie sagt jedem, der fragt, welches Boot ihn gebracht hat.",
+  "text": "Steht montags und donnerstags an derselben Stelle, seit dreiundzwanzig Jahren. Der Fisch kommt vom See, nicht vom Großhandel, und sie sagt jedem, der fragt, welches Boot ihn gebracht hat.",
   "band": "Buch_der_Menschen_Nesborg",
   "abschnitt": "Marktviertel",
   "kopf": [
@@ -4079,7 +4079,7 @@
   "name": "Merve Osman",
   "alter": 31,
   "rolle": "Physiotherapeutin",
-  "text": "Praxis in der Bäckerstraße, arbeitet zur Hälfte für den Kurbetrieb und zur Hälfte für Einheimische. Die beiden Gruppen begegnen sich in ihrem Wartezimmer und reden nicht miteinander.",
+  "text": "Praxis in der Großen Bäckerstraße, arbeitet zur Hälfte für den Kurbetrieb und zur Hälfte für Einheimische. Die beiden Gruppen begegnen sich in ihrem Wartezimmer und reden nicht miteinander.",
   "band": "Buch_der_Menschen_Nesborg",
   "abschnitt": "Marktviertel",
   "kopf": [
@@ -4134,7 +4134,7 @@
  {
   "name": "Bernd-Broder Meints",
   "alter": 41,
-  "rolle": "Berufsschullehrer in Reetum",
+  "rolle": "Lehrer an der Gesamtschule Reetum",
   "text": "Pendelt täglich, zwei Kinder in der Sandschule, Frau im Schichtdienst am Reetumer Klinikum. Organisiert die Nachbarschaft, wenn auf Am Sande etwas repariert gehört.",
   "band": "Buch_der_Menschen_Nesborg",
   "abschnitt": "Sandviertel",
@@ -4246,7 +4246,7 @@
  {
   "name": "Fynn Krause",
   "alter": 19,
-  "rolle": "Zivildienstleistender",
+  "rolle": "Bundesfreiwilliger",
   "text": "Arbeitet beim ambulanten Pflegedienst, fährt den ganzen Tag Fahrrad, kennt inzwischen jede Haustür im Viertel.",
   "band": "Buch_der_Menschen_Nesborg",
   "abschnitt": "Sandviertel",
@@ -14713,7 +14713,7 @@
   "name": "Konrad Steinkamp",
   "alter": 63,
   "rolle": "Bischof",
-  "text": "steht dem Bistum seit elf Jahren vor, Sitz im Domhof. Ihm unterstehen alle vier katholischen Pfarrgemeinden des Kreises als gemeinsamer Pfarrverband.",
+  "text": "steht dem Bistum seit elf Jahren vor, Sitz im Domhof. Ihm unterstehen alle fünf katholischen Pfarrgemeinden des Kreises als gemeinsamer Pfarrverband.",
   "band": "Gemeindebuch_der_Lundharde",
   "abschnitt": "02 · Bistum Nesborg",
   "kopf": [
@@ -15552,7 +15552,7 @@
   "art": "text"
  },
  {
-  "name": "Katrin Feddersen",
+  "name": "Dr. Katrin Feddersen",
   "alter": 51,
   "rolle": "Ärztliche Leitung",
   "text": "Katrin Feddersen (51), Ärztliche Leitung, Allgemeinmedizin",
@@ -15566,7 +15566,7 @@
   "art": "text"
  },
  {
-  "name": "Boris Lachmann",
+  "name": "Dr. Boris Lachmann",
   "alter": 47,
   "rolle": "Orthopädie",
   "text": "Boris Lachmann (47), Orthopädie",
@@ -20487,484 +20487,1541 @@
   "art": "text"
  },
  {
+  "name": "Marlies Kamp",
+  "alter": 56,
+  "rolle": "Leiterin der Stadtwerke",
+  "text": "hat 190 Beschäftigte an drei Standorten, weil das E-Werk vom Kanal nicht wegzubekommen ist. In Reetum liegt alles auf einem Gelände.",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Strom, Wärme und Abfall",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "4 · Infrastruktur und Versorgung",
+   "Strom, Wärme und Abfall"
+  ],
+  "zeile": 186,
+  "art": "prosa"
+ },
+ {
   "name": "Hanne Wittrock",
   "alter": 54,
   "rolle": "Bürgermeisterin",
-  "text": "kam vor neun Jahren aus der Kreisverwaltung ins Amt und hat als Erstes den Kurbetrieb neu aufgestellt. Sie verwaltet eine Stadt mit zwei Bevölkerungen: 30.000 Einwohner und im Sommer bis zu dreitausend Gäste gleichzeitig. Jede Entscheidung über Straßen, Parkplätze und Öffnungszeiten trifft beide.",
+  "text": "kam vor neun Jahren aus der Kreisverwaltung und stellte als Erstes den Kurbetrieb neu auf. Jede Entscheidung über Straßen, Parkplätze und Öffnungszeiten trifft bei ihr Einwohner und Gäste zugleich.",
   "band": "Stadtbuch_Nesborg",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
+   "11 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 462,
+  "zeile": 426,
   "art": "prosa"
  },
  {
   "name": "Bernd Kollmorgen",
   "alter": 58,
-  "rolle": "Erster Stadtrat und Stellvertreter",
-  "text": "führt die Kämmerei und gilt als der Mann, der weiß, was sich die Stadt leisten kann.",
+  "rolle": "Kämmerei",
+  "text": "Erster Stadtrat und Stellvertreter, weiß, was sich die Stadt leisten kann",
   "band": "Stadtbuch_Nesborg",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
+   "11 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 463,
-  "art": "prosa"
+  "zeile": 430,
+  "art": "zelle"
  },
  {
   "name": "Dr. Susanne Brandt-Lürssen",
   "alter": 51,
   "rolle": "Bauen und Denkmalpflege",
-  "text": "",
+  "text": "hat die aufwendigste Bausubstanz des Kreises und kein Budget dafür",
   "band": "Stadtbuch_Nesborg",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
+   "11 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 469,
+  "zeile": 431,
   "art": "zelle"
  },
  {
   "name": "Ole Behrmann",
   "alter": 46,
   "rolle": "Kur und Tourismus",
-  "text": "",
+  "text": "leitet den Eigenbetrieb mit Kurpark und Thermalbad",
   "band": "Stadtbuch_Nesborg",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
+   "11 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 470,
+  "zeile": 432,
   "art": "zelle"
  },
  {
   "name": "Marit Hagedorn",
   "alter": 39,
   "rolle": "Stadtentwicklung und Umwelt",
-  "text": "",
+  "text": "sucht Wohnraum",
   "band": "Stadtbuch_Nesborg",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
+   "11 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 471,
+  "zeile": 433,
   "art": "zelle"
  },
  {
   "name": "Klaas Wiechert",
   "alter": 49,
   "rolle": "Ordnung und Bürgeramt",
-  "text": "",
+  "text": "erteilt die Ausnahmen für die autofreie Halbinsel, zuständig für den Katastrophenschutz",
   "band": "Stadtbuch_Nesborg",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
+   "11 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 472,
+  "zeile": 434,
   "art": "zelle"
  },
  {
   "name": "Stefanie Sonnenberg",
   "alter": 43,
   "rolle": "Jugend, Familie und Schule",
-  "text": "",
+  "text": "zwei Grundschulen, eine Gemeinschaftsschule, fünf Kindergärten",
   "band": "Stadtbuch_Nesborg",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
+   "11 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 473,
+  "zeile": 435,
   "art": "zelle"
  },
  {
   "name": "Torben Riewe",
   "alter": 52,
   "rolle": "Häfen, Fähre und Verkehr",
-  "text": "",
+  "text": "rechnet jedes Jahr neu, ob Fähre und Yachthafen Geld bringen oder kosten",
   "band": "Stadtbuch_Nesborg",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
+   "11 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 474,
-  "art": "zelle"
- },
- {
-  "name": "Marlies Kamp",
-  "alter": 56,
-  "rolle": "Stadtwerke",
-  "text": "",
-  "band": "Stadtbuch_Nesborg",
-  "abschnitt": "Stadtverwaltung",
-  "kopf": [
-   "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
-   "Stadtverwaltung"
-  ],
-  "zeile": 475,
+  "zeile": 436,
   "art": "zelle"
  },
  {
   "name": "Jonas Ahrend",
   "alter": 35,
   "rolle": "Kultur",
-  "text": "",
+  "text": "Museum, Kurkonzerte und Stadtfeste",
   "band": "Stadtbuch_Nesborg",
   "abschnitt": "Stadtverwaltung",
   "kopf": [
    "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
+   "11 · Ortsweite Einrichtungen",
    "Stadtverwaltung"
   ],
-  "zeile": 476,
+  "zeile": 437,
   "art": "zelle"
  },
  {
   "name": "Konrad Steinkamp",
   "alter": 63,
   "rolle": "Bischof",
-  "text": "steht dem Bistum seit elf Jahren vor. Groß, hager, spricht leise und langsam. Kam aus dem Rheinland und hat zehn Jahre gebraucht, bis man ihn nicht mehr als Zugereisten behandelte. Sein Name kommt aus der Gegend, seine Aussprache nicht.",
+  "text": "groß, hager, spricht leise. Er kam aus dem Rheinland und brauchte zehn Jahre, bis man ihn nicht mehr als Zugereisten behandelte.",
   "band": "Stadtbuch_Nesborg",
   "abschnitt": "Bistum und Stift",
   "kopf": [
    "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
+   "11 · Ortsweite Einrichtungen",
    "Bistum und Stift"
   ],
-  "zeile": 519,
+  "zeile": 443,
   "art": "prosa"
  },
  {
   "name": "Ansgar Kirchhoff",
   "alter": 57,
   "rolle": "Dompropst",
-  "text": "führt das Domkapitel und verwaltet das Kirchengut. Untersetzt, energisch, immer in Eile. Der eigentliche Betriebsleiter des Doms: Bauunterhalt, Personal, Verträge. Wenn im Dom etwas kaputt ist, ruft man ihn und nicht den Bischof.",
+  "text": "immer in Eile, der eigentliche Betriebsleiter des Doms. Wenn etwas kaputt ist, ruft man ihn und nicht den Bischof.",
   "band": "Stadtbuch_Nesborg",
   "abschnitt": "Bistum und Stift",
   "kopf": [
    "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
+   "11 · Ortsweite Einrichtungen",
    "Bistum und Stift"
   ],
-  "zeile": 521,
+  "zeile": 445,
   "art": "prosa"
  },
  {
   "name": "Christine Sengbusch",
   "alter": 44,
   "rolle": "Domkapellmeisterin",
-  "text": "leitet Domchor und Domsingschule und spielt selbst die große Orgel. Der Domchor ist der beste Chor des Kreises, und sie sagt das auch.",
+  "text": "leitet Domchor und Domsingschule. Ihr Chor ist der beste des Kreises, und sie sagt das auch.",
   "band": "Stadtbuch_Nesborg",
   "abschnitt": "Bistum und Stift",
   "kopf": [
    "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
+   "11 · Ortsweite Einrichtungen",
    "Bistum und Stift"
   ],
-  "zeile": 523,
-  "art": "prosa"
- },
- {
-  "name": "Andreas Bonhoff",
-  "alter": 52,
-  "rolle": "St. Marien",
-  "text": "die Gemeinde mit den meisten Kurgästen im Gottesdienst. Er predigt kurz, weil er weiß, dass die halbe Kirche in zwei Wochen wieder abreist.",
-  "band": "Stadtbuch_Nesborg",
-  "abschnitt": "Bistum und Stift",
-  "kopf": [
-   "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
-   "Bistum und Stift"
-  ],
-  "zeile": 525,
-  "art": "prosa"
- },
- {
-  "name": "Katrin Torlau",
-  "alter": 39,
-  "rolle": "St. Laurentius",
-  "text": "die größte Gemeinde der Stadt. Familienarbeit, Firmunterricht, drei Chöre. Die Jüngste im Amt und die mit den vollsten Bänken.",
-  "band": "Stadtbuch_Nesborg",
-  "abschnitt": "Bistum und Stift",
-  "kopf": [
-   "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
-   "Bistum und Stift"
-  ],
-  "zeile": 527,
-  "art": "prosa"
- },
- {
-  "name": "Detlev Sanders",
-  "alter": 66,
-  "rolle": "St. Katharinen",
-  "text": "seit dreißig Jahren dieselbe Gemeinde. Kennt jeden Handwerksbetrieb im Viertel und tauft in dritter Generation.",
-  "band": "Stadtbuch_Nesborg",
-  "abschnitt": "Bistum und Stift",
-  "kopf": [
-   "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
-   "Bistum und Stift"
-  ],
-  "zeile": 529,
+  "zeile": 447,
   "art": "prosa"
  },
  {
   "name": "Agnes Rieckhoff",
   "alter": 74,
   "rolle": "Küsterei am Dom",
-  "text": "die letzte im Haus, das früher ein ganzer Konvent war. Sie schließt morgens auf und abends zu und weiß, welche Tür klemmt.",
+  "text": "die letzte aus einem ganzen Konvent. Sie schließt morgens auf und weiß, welche Tür klemmt.",
   "band": "Stadtbuch_Nesborg",
   "abschnitt": "Bistum und Stift",
   "kopf": [
    "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
+   "11 · Ortsweite Einrichtungen",
    "Bistum und Stift"
   ],
-  "zeile": 531,
+  "zeile": 449,
   "art": "prosa"
  },
  {
-  "name": "Klaas Wiechert",
-  "alter": 49,
-  "rolle": "Amtsleiter Ordnung und Bürgeramt und damit im Stadtrat",
-  "text": "BvE: Klaas Wiechert (49), Amtsleiter Ordnung und Bürgeramt und damit im Stadtrat.",
+  "name": "Johannes Homann",
+  "alter": 58,
+  "rolle": "Pfarrer an St. Marien",
+  "text": "predigt kurz, weil die halbe Kirche in zwei Wochen wieder abreist.",
   "band": "Stadtbuch_Nesborg",
-  "abschnitt": "Die Führung von Feuerwehr und Rettungswache",
+  "abschnitt": "Bistum und Stift",
   "kopf": [
    "Stadtbuch Nesborg",
-   "VIII · Stadtweite Institutionen",
-   "Die Führung von Feuerwehr und Rettungswache"
+   "11 · Ortsweite Einrichtungen",
+   "Bistum und Stift"
   ],
-  "zeile": 537,
-  "art": "text"
+  "zeile": 451,
+  "art": "prosa"
+ },
+ {
+  "name": "Klemens Brockhaus",
+  "alter": 52,
+  "rolle": "Pfarrer an St. Laurentius",
+  "text": "hat die größte der drei Pfarrgemeinden, mit Familienarbeit, Firmunterricht und drei Chören.",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Bistum und Stift",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "11 · Ortsweite Einrichtungen",
+   "Bistum und Stift"
+  ],
+  "zeile": 453,
+  "art": "prosa"
+ },
+ {
+  "name": "Ludger Kleefisch",
+  "alter": 60,
+  "rolle": "Pfarrer an St. Katharinen",
+  "text": "kennt jeden Handwerksbetrieb im Viertel und tauft in dritter Generation.",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Bistum und Stift",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "11 · Ortsweite Einrichtungen",
+   "Bistum und Stift"
+  ],
+  "zeile": 455,
+  "art": "prosa"
  },
  {
   "name": "Cornelia Johannsen",
   "alter": 58,
-  "rolle": "",
-  "text": "Schulleiterin: Cornelia Johannsen (58).",
+  "rolle": "Schulleiterin — nimmt an der Sandschule auch die Kinder von den Höfen",
+  "text": "Cornelia Johannsen (58), Schulleiterin — nimmt an der Sandschule auch die Kinder von den Höfen auf.",
   "band": "Stadtbuch_Nesborg",
-  "abschnitt": "1 · Bildung",
+  "abschnitt": "Schulen und Kindergärten",
   "kopf": [
    "Stadtbuch Nesborg",
-   "IX · Textur",
-   "1 · Bildung"
+   "11 · Ortsweite Einrichtungen",
+   "Schulen und Kindergärten"
   ],
-  "zeile": 551,
+  "zeile": 465,
   "art": "text"
  },
  {
   "name": "Edith Lützen",
   "alter": 61,
-  "rolle": "",
-  "text": "Schulleiterin: Edith Lützen (61).",
+  "rolle": "Schulleiterin — führt die kleinste Schule Nesborgs",
+  "text": "Edith Lützen (61), Schulleiterin — führt die kleinste Schule Nesborgs.",
   "band": "Stadtbuch_Nesborg",
-  "abschnitt": "1 · Bildung",
+  "abschnitt": "Schulen und Kindergärten",
   "kopf": [
    "Stadtbuch Nesborg",
-   "IX · Textur",
-   "1 · Bildung"
+   "11 · Ortsweite Einrichtungen",
+   "Schulen und Kindergärten"
   ],
-  "zeile": 553,
+  "zeile": 466,
   "art": "text"
  },
  {
   "name": "Sascha Clausen",
   "alter": 48,
-  "rolle": "",
-  "text": "Schulleiter: Sascha Clausen (48).",
+  "rolle": "Schulleiter — hat anders als die Grundschulen kein inklusives Konzept",
+  "text": "Sascha Clausen (48), Schulleiter — hat anders als die Grundschulen kein inklusives Konzept.",
   "band": "Stadtbuch_Nesborg",
-  "abschnitt": "1 · Bildung",
+  "abschnitt": "Schulen und Kindergärten",
   "kopf": [
    "Stadtbuch Nesborg",
-   "IX · Textur",
-   "1 · Bildung"
+   "11 · Ortsweite Einrichtungen",
+   "Schulen und Kindergärten"
   ],
-  "zeile": 555,
+  "zeile": 467,
   "art": "text"
  },
  {
   "name": "Andre Behrens",
   "alter": 51,
-  "rolle": "",
-  "text": "Schulleiter: Andre Behrens (51).",
+  "rolle": "Schulleiter — hat Auszubildende aus allen Orten im Haus",
+  "text": "Andre Behrens (51), Schulleiter — hat Auszubildende aus allen Orten im Haus.",
   "band": "Stadtbuch_Nesborg",
-  "abschnitt": "1 · Bildung",
+  "abschnitt": "Schulen und Kindergärten",
   "kopf": [
    "Stadtbuch Nesborg",
-   "IX · Textur",
-   "1 · Bildung"
+   "11 · Ortsweite Einrichtungen",
+   "Schulen und Kindergärten"
   ],
-  "zeile": 559,
+  "zeile": 468,
   "art": "text"
  },
  {
-  "name": "Dr. Susanne Brandt-Lürssen",
+  "name": "Dr. Katrin Feddersen",
   "alter": 51,
-  "rolle": "",
-  "text": "und **Ole Behrmann (46)** arbeiten an denselben Gebäuden aus zwei Richtungen — und stehen in der Ferienwohnungsfrage **auf derselben Seite**. Beide brauchen die Eigentümer, die den Erhalt bezahlen. In Reetum stehen Denkmalpflege und Stadtentwicklung gegeneinander; hier stehen sie zusammen.",
+  "rolle": "Ärztliche Leitung des MVZ",
+  "text": "Allgemeinmedizinerin.",
   "band": "Stadtbuch_Nesborg",
-  "abschnitt": "Die Umkehrung von Reetum",
+  "abschnitt": "Gesundheit und Pflege",
   "kopf": [
    "Stadtbuch Nesborg",
-   "XI · Politisches Beziehungsgeflecht",
-   "Die Umkehrung von Reetum"
+   "11 · Ortsweite Einrichtungen",
+   "Gesundheit und Pflege"
   ],
-  "zeile": 682,
+  "zeile": 479,
   "art": "prosa"
  },
  {
-  "name": "Dr. Susanne Brandt-Lürssen",
+  "name": "Dr. Katrin Feddersen",
   "alter": 51,
-  "rolle": "",
-  "text": "Susanne Brandt-Lürssen (51) und Ole Behrmann (46) arbeiten an denselben Gebäuden aus zwei Richtungen — und stehen in der Ferienwohnungsfrage auf derselben Seite.",
+  "rolle": "Ärztliche Leitung des MVZ — Allgemeinmedizinerin",
+  "text": "Katrin Feddersen (51), Ärztliche Leitung des MVZ — Allgemeinmedizinerin.",
   "band": "Stadtbuch_Nesborg",
-  "abschnitt": "Die Umkehrung von Reetum",
+  "abschnitt": "Gesundheit und Pflege",
   "kopf": [
    "Stadtbuch Nesborg",
-   "XI · Politisches Beziehungsgeflecht",
-   "Die Umkehrung von Reetum"
+   "11 · Ortsweite Einrichtungen",
+   "Gesundheit und Pflege"
   ],
-  "zeile": 682,
+  "zeile": 479,
   "art": "text"
  },
  {
-  "name": "Ole Behrmann",
-  "alter": 46,
-  "rolle": "",
-  "text": "Susanne Brandt-Lürssen (51) und Ole Behrmann (46) arbeiten an denselben Gebäuden aus zwei Richtungen — und stehen in der Ferienwohnungsfrage auf derselben Seite.",
+  "name": "Dr. Boris Lachmann",
+  "alter": 47,
+  "rolle": "Orthopäde im MVZ",
+  "text": "",
   "band": "Stadtbuch_Nesborg",
-  "abschnitt": "Die Umkehrung von Reetum",
+  "abschnitt": "Gesundheit und Pflege",
   "kopf": [
    "Stadtbuch Nesborg",
-   "XI · Politisches Beziehungsgeflecht",
-   "Die Umkehrung von Reetum"
+   "11 · Ortsweite Einrichtungen",
+   "Gesundheit und Pflege"
   ],
-  "zeile": 682,
+  "zeile": 480,
+  "art": "prosa"
+ },
+ {
+  "name": "Dr. Boris Lachmann",
+  "alter": 47,
+  "rolle": "Orthopäde im MVZ",
+  "text": "Boris Lachmann (47), Orthopäde im MVZ",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Gesundheit und Pflege",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "11 · Ortsweite Einrichtungen",
+   "Gesundheit und Pflege"
+  ],
+  "zeile": 480,
   "art": "text"
  },
  {
-  "name": "Marit Hagedorn",
-  "alter": 39,
-  "rolle": "",
-  "text": "von der Stadtentwicklung braucht Wohnraum und steht damit allein gegen zwei.",
+  "name": "Petra Öhlmann",
+  "alter": 44,
+  "rolle": "Praxismanagement des MVZ",
+  "text": "",
   "band": "Stadtbuch_Nesborg",
-  "abschnitt": "Die Umkehrung von Reetum",
+  "abschnitt": "Gesundheit und Pflege",
   "kopf": [
    "Stadtbuch Nesborg",
-   "XI · Politisches Beziehungsgeflecht",
-   "Die Umkehrung von Reetum"
+   "11 · Ortsweite Einrichtungen",
+   "Gesundheit und Pflege"
   ],
-  "zeile": 684,
+  "zeile": 481,
   "art": "prosa"
  },
  {
-  "name": "Bernd Kollmorgen",
-  "alter": 58,
-  "rolle": "",
-  "text": "führt die Kämmerei. **Hanne Wittrock (54)** kam vor neun Jahren aus der Kreisverwaltung und weiß, wie Haushalte funktionieren — das macht die Achse belastbarer als in Reetum das Verhältnis zur Kämmerei.",
-  "band": "Stadtbuch_Nesborg",
-  "abschnitt": "Die Kasse",
-  "kopf": [
-   "Stadtbuch Nesborg",
-   "XI · Politisches Beziehungsgeflecht",
-   "Die Kasse"
-  ],
-  "zeile": 688,
-  "art": "prosa"
- },
- {
-  "name": "Hanne Wittrock",
+  "name": "Sigrid Matthiesen",
   "alter": 54,
-  "rolle": "",
-  "text": "Hanne Wittrock (54) kam vor neun Jahren aus der Kreisverwaltung und weiß, wie Haushalte funktionieren — das macht die Achse belastbarer als in Reetum das Verhältnis zur Kämmerei.",
+  "rolle": "Leiterin der Seniorenresidenz Domblick",
+  "text": "75 Plätze am Westwall. Viele Bewohner kennen den Dom seit Kindertagen.",
   "band": "Stadtbuch_Nesborg",
-  "abschnitt": "Die Kasse",
+  "abschnitt": "Gesundheit und Pflege",
   "kopf": [
    "Stadtbuch Nesborg",
-   "XI · Politisches Beziehungsgeflecht",
-   "Die Kasse"
+   "11 · Ortsweite Einrichtungen",
+   "Gesundheit und Pflege"
   ],
-  "zeile": 688,
-  "art": "text"
+  "zeile": 482,
+  "art": "prosa"
  },
  {
-  "name": "Konrad Steinkamp",
-  "alter": 63,
-  "rolle": "Bischof",
-  "text": "Seit **1937** sind Stadt und Bistum getrennt: Der Domhof kam zum Kreis, Bistum und Stift bestehen fort, die Sole ging an die Stadt. Man trifft sich bei Terminen, ist höflich und hat getrennte Kassen — und trotzdem ist das die Achse, die das Stadtbild bestimmt.",
+  "name": "Frank Reich",
+  "alter": 51,
+  "rolle": "Leiter des Hauses am Kurpark",
+  "text": "65 Plätze in kirchlicher Trägerschaft, in einer alten Kurpension.",
   "band": "Stadtbuch_Nesborg",
-  "abschnitt": "Die zweite Macht",
+  "abschnitt": "Gesundheit und Pflege",
   "kopf": [
    "Stadtbuch Nesborg",
-   "XI · Politisches Beziehungsgeflecht",
-   "Die zweite Macht"
+   "11 · Ortsweite Einrichtungen",
+   "Gesundheit und Pflege"
   ],
-  "zeile": 692,
+  "zeile": 483,
   "art": "prosa"
+ },
+ {
+  "name": "Kirsten Dircksen",
+  "alter": 47,
+  "rolle": "Wehrführerin",
+  "text": "geht bei großen Einsätzen mit hinein, statt draußen zu stehen, was ihr schon zweimal schriftlich untersagt wurde.",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "12 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 497,
+  "art": "prosa"
+ },
+ {
+  "name": "Carsten Kaltenbach",
+  "alter": 51,
+  "rolle": "Leiter des Tagdienstes",
+  "text": "wollte drei Jahre bleiben und ist im neunzehnten.",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "12 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 499,
+  "art": "prosa"
+ },
+ {
+  "name": "Klaas Wiechert",
+  "alter": 49,
+  "rolle": "Amtsleiter Ordnung und Bürgeramt",
+  "text": "ist für den Katastrophenschutz zuständig und bei größeren Lagen dabei.",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Die Wehr",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "12 · Gefahrenabwehr",
+   "Die Wehr"
+  ],
+  "zeile": 501,
+  "art": "prosa"
+ },
+ {
+  "name": "Nadine Köster",
+  "alter": 45,
+  "rolle": "Wachleiterin",
+  "text": "hat durchgesetzt, dass die Wache im Feuerwehrhaus bleibt, statt an den Stadtrand zu ziehen.",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Rettungsdienst",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "12 · Gefahrenabwehr",
+   "Rettungsdienst"
+  ],
+  "zeile": 536,
+  "art": "prosa"
+ },
+ {
+  "name": "Reiko Ahlborn",
+  "alter": 47,
+  "rolle": "Wachleiter",
+  "text": "ist hier geboren und kennt die Halbinsel besser als jede Streifenkarte.",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Polizei",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "12 · Gefahrenabwehr",
+   "Polizei"
+  ],
+  "zeile": 544,
+  "art": "prosa"
+ },
+ {
+  "name": "Bernhard Ohlrich",
+  "alter": 61,
+  "rolle": "Dombaumeister",
+  "text": "Domhalbinsel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 586,
+  "art": "tabelle"
+ },
+ {
+  "name": "Silvia Kraaz",
+  "alter": 48,
+  "rolle": "Domführerin",
+  "text": "Domhalbinsel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 587,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jan-Otto Andresen",
+  "alter": 58,
+  "rolle": "Bootsbauer am Stintmarkt",
+  "text": "Domhalbinsel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 588,
+  "art": "tabelle"
+ },
+ {
+  "name": "Gesa Momsen",
+  "alter": 52,
+  "rolle": "Angestellte der Kreisverwaltung",
+  "text": "Domhalbinsel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 589,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jens Wiechmann",
+  "alter": 44,
+  "rolle": "Brückenwart",
+  "text": "Domhalbinsel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 590,
+  "art": "tabelle"
+ },
+ {
+  "name": "Anne-Charlotte Sörensen",
+  "alter": 67,
+  "rolle": "Laden in der Stiftsgasse",
+  "text": "Domhalbinsel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 591,
+  "art": "tabelle"
+ },
+ {
+  "name": "Hark Dethlefsen",
+  "alter": 73,
+  "rolle": "früher Küster am Dom",
+  "text": "Domhalbinsel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 592,
+  "art": "tabelle"
+ },
+ {
+  "name": "Kirsten-Elke Vollrath",
+  "alter": 36,
+  "rolle": "Restauratorin",
+  "text": "Domhalbinsel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 593,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ferdinand Brar",
+  "alter": 55,
+  "rolle": "Gastwirt im Grünen Weg",
+  "text": "Domhalbinsel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 594,
+  "art": "tabelle"
+ },
+ {
+  "name": "Alma Petersen",
+  "alter": 29,
+  "rolle": "Cellistin",
+  "text": "Domhalbinsel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 595,
+  "art": "tabelle"
+ },
+ {
+  "name": "Lone Mehrens",
+  "alter": 32,
+  "rolle": "Café am Domplatz",
+  "text": "Domhalbinsel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 596,
+  "art": "tabelle"
+ },
+ {
+  "name": "Mia Tychsen",
+  "alter": 30,
+  "rolle": "Café am Domplatz",
+  "text": "Domhalbinsel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 597,
+  "art": "tabelle"
+ },
+ {
+  "name": "Andris Kalnins",
+  "alter": 47,
+  "rolle": "Steinmetz an der Dombauhütte",
+  "text": "Domhalbinsel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 598,
+  "art": "tabelle"
+ },
+ {
+  "name": "Liis Kalnins",
+  "alter": 44,
+  "rolle": "Verwaltung des Stifts",
+  "text": "Domhalbinsel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 599,
+  "art": "tabelle"
+ },
+ {
+  "name": "Renate Timmermann",
+  "alter": 58,
+  "rolle": "Fischhändlerin auf dem Wochenmarkt",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 600,
+  "art": "tabelle"
+ },
+ {
+  "name": "Achim Grothmann",
+  "alter": 46,
+  "rolle": "Bäcker am Markt",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 601,
+  "art": "tabelle"
+ },
+ {
+  "name": "Britt Andresen",
+  "alter": 39,
+  "rolle": "Buchhandlung",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 602,
+  "art": "tabelle"
+ },
+ {
+  "name": "Peter-Broder Lundgreen",
+  "alter": 51,
+  "rolle": "Hotel am Kurpark",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 603,
+  "art": "tabelle"
+ },
+ {
+  "name": "Elif Yildiz",
+  "alter": 34,
+  "rolle": "Café am Markt",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 604,
+  "art": "tabelle"
+ },
+ {
+  "name": "Hannes Pahl",
+  "alter": 28,
+  "rolle": "Zugbegleiter",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 605,
+  "art": "tabelle"
+ },
+ {
+  "name": "Doro Schierhorn",
+  "alter": 63,
+  "rolle": "Andenkenladen",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 606,
+  "art": "tabelle"
+ },
+ {
+  "name": "Werner Kaminski",
+  "alter": 71,
+  "rolle": "ehemaliger Kurgast, zugezogen",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 607,
+  "art": "tabelle"
+ },
+ {
+  "name": "Merve Osman",
+  "alter": 31,
+  "rolle": "Physiotherapeutin",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 608,
+  "art": "tabelle"
+ },
+ {
+  "name": "Klaus-Jürgen Deichmann",
+  "alter": 56,
+  "rolle": "Taxifahrer",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 609,
+  "art": "tabelle"
+ },
+ {
+  "name": "Nadja Winkler",
+  "alter": 42,
+  "rolle": "Kellnerin und Saisonkraft",
+  "text": "Marktviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 610,
+  "art": "tabelle"
+ },
+ {
+  "name": "Kerstin Bötticher",
+  "alter": 45,
+  "rolle": "Bäckereiverkäuferin",
+  "text": "Sandviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 611,
+  "art": "tabelle"
+ },
+ {
+  "name": "Bernd-Broder Meints",
+  "alter": 41,
+  "rolle": "Lehrer an der Gesamtschule Reetum",
+  "text": "Sandviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 612,
+  "art": "tabelle"
+ },
+ {
+  "name": "Sigrid Krögel",
+  "alter": 69,
+  "rolle": "Nachbarin",
+  "text": "Sandviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 613,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jana Hinrichs",
+  "alter": 36,
+  "rolle": "Erzieherin an der Sandschule",
+  "text": "Sandviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 614,
+  "art": "tabelle"
+ },
+ {
+  "name": "Marcel Zarins",
+  "alter": 33,
+  "rolle": "Elektriker",
+  "text": "Sandviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 615,
+  "art": "tabelle"
+ },
+ {
+  "name": "Bettina Loose",
+  "alter": 52,
+  "rolle": "Hebammenpraxis",
+  "text": "Sandviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 616,
+  "art": "tabelle"
+ },
+ {
+  "name": "Delphine Ahlmann",
+  "alter": 33,
+  "rolle": "Restaurant „Chez Colette“",
+  "text": "Sandviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 617,
+  "art": "tabelle"
+ },
+ {
+  "name": "Til Rasmussen",
+  "alter": 24,
+  "rolle": "Auszubildender",
+  "text": "Sandviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 618,
+  "art": "tabelle"
+ },
+ {
+  "name": "Anneliese Vogt",
+  "alter": 77,
+  "rolle": "Bewohnerin",
+  "text": "Sandviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 619,
+  "art": "tabelle"
+ },
+ {
+  "name": "Fynn Krause",
+  "alter": 19,
+  "rolle": "Bundesfreiwilliger beim Pflegedienst",
+  "text": "Sandviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 620,
+  "art": "tabelle"
+ },
+ {
+  "name": "Simone Wandschneider",
+  "alter": 48,
+  "rolle": "Tagesmutter",
+  "text": "Sandviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 621,
+  "art": "tabelle"
+ },
+ {
+  "name": "Rolf-Werner Steenbock",
+  "alter": 54,
+  "rolle": "Tischlerei",
+  "text": "Sülzviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 622,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ellen Schuback",
+  "alter": 43,
+  "rolle": "Malerbetrieb",
+  "text": "Sülzviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 623,
+  "art": "tabelle"
+ },
+ {
+  "name": "Micha Roth",
+  "alter": 39,
+  "rolle": "Freikirche",
+  "text": "Sülzviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 624,
+  "art": "tabelle"
+ },
+ {
+  "name": "Mareike Ubben",
+  "alter": 35,
+  "rolle": "Kneipe an der Wallstraße",
+  "text": "Sülzviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 625,
+  "art": "tabelle"
+ },
+ {
+  "name": "Sandis Vaher",
+  "alter": 29,
+  "rolle": "Fliesenleger",
+  "text": "Sülzviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 626,
+  "art": "tabelle"
+ },
+ {
+  "name": "Katrin Focken",
+  "alter": 47,
+  "rolle": "Metzgerei",
+  "text": "Sülzviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 627,
+  "art": "tabelle"
+ },
+ {
+  "name": "Erik Nickelsen",
+  "alter": 58,
+  "rolle": "Schlosser",
+  "text": "Sülzviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 628,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ines Kramer",
+  "alter": 33,
+  "rolle": "Erzieherin im städtischen Kindergarten",
+  "text": "Sülzviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 629,
+  "art": "tabelle"
+ },
+ {
+  "name": "Bjarne Focken",
+  "alter": 22,
+  "rolle": "Auszubildender",
+  "text": "Sülzviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 630,
+  "art": "tabelle"
+ },
+ {
+  "name": "Waltraud Meier",
+  "alter": 81,
+  "rolle": "älteste Bewohnerin",
+  "text": "Sülzviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 631,
+  "art": "tabelle"
+ },
+ {
+  "name": "Ilse Grabowski",
+  "alter": 66,
+  "rolle": "Brunnenfrau",
+  "text": "Kurpark und Landzunge",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 632,
+  "art": "tabelle"
+ },
+ {
+  "name": "Mads Dalgaard",
+  "alter": 49,
+  "rolle": "Hafenmeister des Yachthafens",
+  "text": "Kurpark und Landzunge",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 633,
+  "art": "tabelle"
+ },
+ {
+  "name": "Petra Hagen",
+  "alter": 52,
+  "rolle": "Bademeisterin im Thermalbad",
+  "text": "Kurpark und Landzunge",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 634,
+  "art": "tabelle"
+ },
+ {
+  "name": "Jonte Skov",
+  "alter": 26,
+  "rolle": "Fährmatrose",
+  "text": "Kurpark und Landzunge",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 635,
+  "art": "tabelle"
+ },
+ {
+  "name": "Hark Hamkens",
+  "alter": 58,
+  "rolle": "Gärtner im Kurpark",
+  "text": "Kurpark und Landzunge",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 636,
+  "art": "tabelle"
+ },
+ {
+  "name": "Christel Timmermann",
+  "alter": 74,
+  "rolle": "Kurgast seit 1979",
+  "text": "Kurpark und Landzunge",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 637,
+  "art": "tabelle"
+ },
+ {
+  "name": "Rolf-Erik Frederiksen",
+  "alter": 37,
+  "rolle": "Fahrradverleih an der Promenade",
+  "text": "Kurpark und Landzunge",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 638,
+  "art": "tabelle"
+ },
+ {
+  "name": "Kathrin Fiedler",
+  "alter": 46,
+  "rolle": "Nesborger HV",
+  "text": "Nesborg-Arena",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "16 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 703,
+  "art": "zelle"
+ },
+ {
+  "name": "Volker Bauer",
+  "alter": 58,
+  "rolle": "Nesborger FK 1911",
+  "text": "Sportanlage an der Landstraße",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "16 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 704,
+  "art": "zelle"
+ },
+ {
+  "name": "Eckhard Beck",
+  "alter": 61,
+  "rolle": "Ruderclub Nesborg",
+  "text": "Bootshaus am Kanal, Herrenstraße 6",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "16 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 705,
+  "art": "zelle"
+ },
+ {
+  "name": "Diana Berger",
+  "alter": 49,
+  "rolle": "Yachtclub Nesborg",
+  "text": "Yachthafen",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "16 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 706,
+  "art": "zelle"
+ },
+ {
+  "name": "Christoph Busch",
+  "alter": 54,
+  "rolle": "Tennisclub Nesborg",
+  "text": "Plätze an der Landstraße",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "16 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 707,
+  "art": "zelle"
+ },
+ {
+  "name": "Harald Engel",
+  "alter": 63,
+  "rolle": "Anglerverein Nordau",
+  "text": "Bootsschuppen an der Nordau",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "16 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 708,
+  "art": "zelle"
+ },
+ {
+  "name": "Ernst Binder",
+  "alter": 59,
+  "rolle": "Museumsverein Nesborg",
+  "text": "Brand- und Feuerwehrmuseum",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "16 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 709,
+  "art": "zelle"
+ },
+ {
+  "name": "Gunnar Eckert",
+  "alter": 66,
+  "rolle": "Heimatverein Nesborg",
+  "text": "Rathaus",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "16 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 710,
+  "art": "zelle"
  },
  {
   "name": "Manuela Albrecht",
   "alter": 57,
-  "rolle": "",
-  "text": "führt den Kurverein, der zur Hälfte aus auswärtigen Mitgliedern besteht. Sie vertritt Leute, die hier nichts zu wählen haben. Behrmann hört zu, weil sie zahlen.",
+  "rolle": "Kurverein Nesborg",
+  "text": "Kurhaus",
   "band": "Stadtbuch_Nesborg",
-  "abschnitt": "Eine Stimme ohne Wähler",
+  "abschnitt": "Vereine",
   "kopf": [
    "Stadtbuch Nesborg",
-   "XI · Politisches Beziehungsgeflecht",
-   "Eine Stimme ohne Wähler"
+   "16 · Gesellschaftsebenen",
+   "Vereine"
   ],
-  "zeile": 696,
-  "art": "prosa"
+  "zeile": 711,
+  "art": "zelle"
  },
  {
-  "name": "Kerstin Michels",
+  "name": "Ilona Conrad",
   "alter": 52,
-  "rolle": "",
-  "text": "und Wittrock: sachlich einwandfrei, im Ton eine Spur kühler als zwischen Kreis und Reetum. Seit **1867** ist Reetum Kreisstadt, und das ist hier nie ganz vergessen worden.",
+  "rolle": "Soleclub Nesborg",
+  "text": "Brunnenhaus",
   "band": "Stadtbuch_Nesborg",
-  "abschnitt": "Zum Kreis und nach Reetum",
+  "abschnitt": "Vereine",
   "kopf": [
    "Stadtbuch Nesborg",
-   "XI · Politisches Beziehungsgeflecht",
-   "Zum Kreis und nach Reetum"
+   "16 · Gesellschaftsebenen",
+   "Vereine"
   ],
-  "zeile": 704,
-  "art": "prosa"
+  "zeile": 712,
+  "art": "zelle"
  },
  {
-  "name": "Moritz Bernstein",
-  "alter": 43,
-  "rolle": "",
-  "text": "und Wittrock: zwei Bürgermeister, zwei Kalender, zwei Bevölkerungen. Man sieht sich bei Kreisterminen und bei der Querfahrt — keine Feindschaft, aber auch keine Zusammenarbeit über das Nötige hinaus.",
+  "name": "Christine Sengbusch",
+  "alter": 44,
+  "rolle": "Domchor Nesborg",
+  "text": "Dom",
   "band": "Stadtbuch_Nesborg",
-  "abschnitt": "Zum Kreis und nach Reetum",
+  "abschnitt": "Vereine",
   "kopf": [
    "Stadtbuch Nesborg",
-   "XI · Politisches Beziehungsgeflecht",
-   "Zum Kreis und nach Reetum"
+   "16 · Gesellschaftsebenen",
+   "Vereine"
   ],
-  "zeile": 706,
-  "art": "prosa"
+  "zeile": 713,
+  "art": "zelle"
+ },
+ {
+  "name": "Axel Braun",
+  "alter": 55,
+  "rolle": "Jazzensemble Nesborg",
+  "text": "Wandelhalle im Kurhaus",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "16 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 714,
+  "art": "zelle"
+ },
+ {
+  "name": "Arnold Frey",
+  "alter": 67,
+  "rolle": "Schachclub Nesborg",
+  "text": "Gemeindesaal im Sülzviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "16 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 715,
+  "art": "zelle"
+ },
+ {
+  "name": "Jasper Fink",
+  "alter": 24,
+  "rolle": "Straußjugend Nesborg",
+  "text": "Straußbude",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "16 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 716,
+  "art": "zelle"
+ },
+ {
+  "name": "Christa Wehner",
+  "alter": 56,
+  "rolle": "Hospizgruppe Nesborg",
+  "text": "ohne eigene Räume",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "16 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 717,
+  "art": "zelle"
+ },
+ {
+  "name": "Miriam Dietz",
+  "alter": 44,
+  "rolle": "Feuerwehrverein Nesborg",
+  "text": "bei der Feuerwehr",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Vereine",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "16 · Gesellschaftsebenen",
+   "Vereine"
+  ],
+  "zeile": 718,
+  "art": "zelle"
+ },
+ {
+  "name": "Hauke Martens",
+  "alter": 55,
+  "rolle": "Bürgerliste Nesborg",
+  "text": "12",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Der Rat",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "18 · Politisches Geflecht",
+   "Der Rat"
+  ],
+  "zeile": 770,
+  "art": "zelle"
+ },
+ {
+  "name": "Christel Wandschneider",
+  "alter": 60,
+  "rolle": "Wählergemeinschaft Kur und Stadt",
+  "text": "10",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Der Rat",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "18 · Politisches Geflecht",
+   "Der Rat"
+  ],
+  "zeile": 771,
+  "art": "zelle"
+ },
+ {
+  "name": "Mette Lorentzen",
+  "alter": 49,
+  "rolle": "Dänische Liste",
+  "text": "7",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Der Rat",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "18 · Politisches Geflecht",
+   "Der Rat"
+  ],
+  "zeile": 772,
+  "art": "zelle"
+ },
+ {
+  "name": "Rudi Tiedemann",
+  "alter": 44,
+  "rolle": "Dominoliste",
+  "text": "4",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "Der Rat",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "18 · Politisches Geflecht",
+   "Der Rat"
+  ],
+  "zeile": 773,
+  "art": "zelle"
  },
  {
   "name": "Jörn Kalfack",

@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Lundburggasse, Westseite
+Lundburggasse — Gasse an der Westseite des Domblocks, benannt nach der verschwundenen Lundburg
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Lundburggasse, Westseite
 - [[Domhalbinsel]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen der Domhalbinsel]]
+- [[Stadtbuch_Nesborg#6 · Domhalbinsel]]

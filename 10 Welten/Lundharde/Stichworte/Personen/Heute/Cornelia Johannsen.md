@@ -7,7 +7,7 @@ aliases: ["LU-P-00590"]
 alter: 58
 viertel: []
 organisation: []
-rolle: "Sandschule"
+rolle: "Schulleiterin — nimmt an der Sandschule auch die Kinder von den Höfen"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Gebaeudefuehrer_der_Lundharde", "Stadtbuch_Nesborg", "Schulsystem_der_Lundharde"]
@@ -18,10 +18,11 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Sandschule
+58 Jahre · Schulleiterin — nimmt an der Sandschule auch die Kinder von den Höfen
 
 ## Stichworte
 - Schulleiterin: Cornelia Johannsen (58)
+- Cornelia Johannsen (58), Schulleiterin — nimmt an der Sandschule auch die Kinder von den Höfen auf
 - Backstein 1889, Turnhalle im Hof
 - Größere der beiden Nesborger Grundschulen, inklusiv
 
@@ -30,5 +31,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-32 · Sandschule · C]]
-- [[Stadtbuch_Nesborg#1 · Bildung]]
+- [[Stadtbuch_Nesborg#Schulen und Kindergärten]]
 - [[Schulsystem_der_Lundharde#2 · Die acht Grundschulen]]

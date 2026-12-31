@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Kaiviertel
 
 ## Verbunden mit
-- [[Kaiviertel]] · [[Klaus-Hauke Lorenzen]] · [[Ansgar Petsch]]
+- [[Kaiviertel]] · [[Klaus-Hauke Lorenzen]] · [[Promenade]] · [[Ansgar Petsch]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Kaiviertel]]

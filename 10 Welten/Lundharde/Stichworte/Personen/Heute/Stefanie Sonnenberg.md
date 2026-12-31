@@ -21,6 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 43 Jahre · Jugend, Familie und Schule
 
 ## Stichworte
+- zwei Grundschulen, eine Gemeinschaftsschule, fünf Kindergärten
 
 ## Verbunden mit
 - 

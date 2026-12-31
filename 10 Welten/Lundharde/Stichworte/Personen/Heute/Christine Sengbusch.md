@@ -21,8 +21,8 @@ tags: [lundharde, stichwort, person, entwurf]
 44 Jahre · Domkapellmeisterin · Leitung Domkapellmeisterin · Bistum Nesborg
 
 ## Stichworte
-- leitet Domchor und Domsingschule und spielt selbst die große Orgel
-- Der Domchor ist der beste Chor des Kreises, und sie sagt das auch
+- leitet Domchor und Domsingschule
+- Ihr Chor ist der beste des Kreises, und sie sagt das auch
 - Domkapellmeisterin Christine Sengbusch (44) — leitet den Domchor
 - Probe donnerstagabends, Leitung Domkapellmeisterin Christine Sengbusch (44) — dieselbe, die auch die Domsingschule leitet, ein durchgängiger musikalischer Weg vom Kind bis zum erwachsenen Sänger
 - Träger ist das Domkapitel
@@ -37,3 +37,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Gemeindebuch_der_Lundharde#Dom St. Petri (Bischofskirche)]]
 - [[Musikszene_der_Lundharde#Domchor Nesborg]]
 - [[Vereinsbuch_der_Lundharde#Musik]]
+- [[Stadtbuch_Nesborg#Vereine]]

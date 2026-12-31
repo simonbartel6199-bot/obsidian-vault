@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 - Domplatz, Halbinsel und Am Sande; das größte Fest der Stadt, ausgerichtet von der Straußjugend
 
 ## Verbunden mit
-- [[Nesborg]] · [[Am Sande (Nesborg)]]
+- [[Nesborg]] · [[Am Sande]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#September]]

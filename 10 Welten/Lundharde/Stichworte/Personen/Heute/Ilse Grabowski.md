@@ -10,7 +10,7 @@ organisation: []
 rolle: "Brunnenfrau"
 ort: ["[[Kurpark und Landzunge]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ilse Grabowski
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Schenkt jeden Morgen von sieben bis zehn die Sole aus
 - Kennt die zwanzig Leute, die noch kommen, und weiß bei jedem, wie viel er nimmt
+- Kurpark und Landzunge
 
 ## Verbunden mit
 - [[Kurpark und Landzunge]] · [[Christel Timmermann]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Kurpark und Landzunge]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

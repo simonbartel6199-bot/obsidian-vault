@@ -23,7 +23,8 @@ Baujahr: Gründerzeit als Kurpension, Umbau zum Pflegeheim · Stil: Historismus 
 - Ehemaliges Kurpensionsgebäude, kirchlich übernommen
 
 ## Verbunden mit
-- [[Nesborg]] · [[Frank Reich (Lundharde)]]
+- [[Nesborg]] · [[Frank Reich (Lundharde)]] · [[Promenade]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-36 · Haus am Kurpark · C]]
+- [[Stadtbuch_Nesborg#Was dort steht]]

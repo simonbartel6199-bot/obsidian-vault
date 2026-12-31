@@ -25,7 +25,8 @@ Baujahr: spätes 19. Jahrhundert · Stil: Backsteinbau der Industriezeit · Stan
 - Heute: Fernwärmezentrale mit modernisierter Turbine — der Bau blieb, die Technik wurde ersetzt
 
 ## Verbunden mit
-- [[Nesborg]] · [[Lundsee]]
+- [[Nesborg]] · [[Herrenstraße]] · [[Lundsee]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-25 · Altes E-Werk am Kanal · B]]
+- [[Stadtbuch_Nesborg#Strom, Wärme und Abfall]]

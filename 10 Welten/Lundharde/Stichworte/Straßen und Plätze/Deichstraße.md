@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Deichstraße
+Deichstraße — Nebenstraße an der Ostseite des Marktes, benannt nach den Deichen
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Deichstraße
 - [[Marktviertel (Nesborg)]] · [[Nesborg]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Marktviertels]]
+- [[Stadtbuch_Nesborg#7 · Marktviertel]]

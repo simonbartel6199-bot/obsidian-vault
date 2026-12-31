@@ -7,10 +7,10 @@ aliases: ["LU-P-00648"]
 alter: 44
 viertel: []
 organisation: ["[[MVZ Nesborg]]"]
-rolle: "Praxismanagement"
+rolle: "Praxismanagement des MVZ; Praxismanagement"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Gesundheits_und_Sozialwesen_der_Lundharde"]
+quelle: ["Stadtbuch_Nesborg", "Gesundheits_und_Sozialwesen_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Petra Öhlmann
@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Praxismanagement · MVZ Nesborg
+44 Jahre · Praxismanagement des MVZ · Praxismanagement · MVZ Nesborg
 
 ## Stichworte
 - Petra Öhlmann (44), Praxismanagement
@@ -27,4 +27,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[MVZ Nesborg]] · [[MVZ Nesborg (Organisation)]]
 
 ## Fundstellen
+- [[Stadtbuch_Nesborg#Gesundheit und Pflege]]
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#3 · MVZ Nesborg]]

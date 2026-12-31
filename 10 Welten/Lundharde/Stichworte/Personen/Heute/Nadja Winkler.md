@@ -10,7 +10,7 @@ organisation: []
 rolle: "Kellnerin und Saisonkraft"
 ort: ["[[Marktviertel (Reetum)]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Nadja Winkler
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Arbeitet von April bis Oktober in drei verschiedenen Häusern am Kurpark, im Winter in Reetum
 - Wohnt in einer Personalwohnung, die ihr nicht gehört, und hat sich daran gewöhnt
+- Marktviertel
 
 ## Verbunden mit
 - [[Marktviertel (Nesborg)]] · [[Peter-Broder Lundgreen]] · [[Nesborg]] · [[Reetum]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Marktviertel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

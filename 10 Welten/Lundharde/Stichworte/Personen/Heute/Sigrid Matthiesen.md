@@ -7,8 +7,10 @@ aliases: ["LU-P-00592"]
 alter: 54
 viertel: []
 organisation: []
-rolle: "Leitung: Sigrid Matthiesen (54)"
-quelle: ["Gebaeudefuehrer_der_Lundharde", "Gesundheits_und_Sozialwesen_der_Lundharde"]
+rolle: "Leiterin der Seniorenresidenz Domblick"
+ort: ["[[Nesborg]]"]
+ort_art: "Organisation"
+quelle: ["Stadtbuch_Nesborg", "Gebaeudefuehrer_der_Lundharde", "Gesundheits_und_Sozialwesen_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Sigrid Matthiesen
@@ -16,15 +18,18 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-54 Jahre
+54 Jahre · Leiterin der Seniorenresidenz Domblick
 
 ## Stichworte
+- 75 Plätze am Westwall
+- Viele Bewohner kennen den Dom seit Kindertagen
 - 75 Plätze
 - Leitung: Sigrid Matthiesen (54)
 
 ## Verbunden mit
-- [[Seniorenresidenz Domblick (Nesborg)]]
+- [[Seniorenresidenz Domblick (Nesborg)]] · [[Westwall]]
 
 ## Fundstellen
+- [[Stadtbuch_Nesborg#Gesundheit und Pflege]]
 - [[Gebaeudefuehrer_der_Lundharde#N-35 · Seniorenresidenz Domblick · C]]
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#7 · Pflegeheime]]

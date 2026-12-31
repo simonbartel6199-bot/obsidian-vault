@@ -26,3 +26,4 @@ Baujahr: frühes 20. Jahrhundert · Stil: Holzbau, kräftig gestrichen · Stando
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-42 · Anglerverein Nordau, Bootsschuppen · C]]
+- [[Stadtbuch_Nesborg#Marsch, Geest und Wasser]]

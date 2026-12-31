@@ -29,3 +29,4 @@ Baujahr: 19. Jahrhundert · Stil: Historismus · Standort: Marktviertel, keine 2
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-09 · Bahnhof Nesborg · A]]
+- [[Stadtbuch_Nesborg#Bahn]]

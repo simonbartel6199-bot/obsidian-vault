@@ -10,7 +10,7 @@ organisation: []
 rolle: "Dominoliste"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Politisches_Netz_der_Lundharde"]
+quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Rudi Tiedemann
@@ -28,3 +28,4 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Politisches_Netz_der_Lundharde#Stadt Nesborg · Verwaltung]]
+- [[Stadtbuch_Nesborg#Der Rat]]

@@ -32,3 +32,4 @@ Baujahr: um 1600 · Stil: Gradierwerk, Holzkonstruktion mit Reisigwänden · Sta
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-26 · Gradierbau · A]]
+- [[Stadtbuch_Nesborg#Kurpark und Landzunge]]

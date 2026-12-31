@@ -1,6 +1,6 @@
 {
  "kuerzel": "LU",
- "naechste": 1039,
+ "naechste": 1040,
  "weltjahr": 2026,
  "personen": [
   {
@@ -1343,7 +1343,7 @@
    "geburtsjahr": 1975,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "A-Dienst, Leiter des Tagdienstes"
+   "rolle": "A-Dienst, Leiter des Tagdienstes; Leiter des Tagdienstes"
   },
   {
    "id": "LU-P-00135",
@@ -1423,7 +1423,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "wohnt am Bogen"
+   "rolle": "wohnt am Bogen; Angestellte der Kreisverwaltung"
   },
   {
    "id": "LU-P-00143",
@@ -1443,7 +1443,7 @@
    "geburtsjahr": 1959,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Laden an der Schmiedestraße"
+   "rolle": "Laden in der Stiftsgasse"
   },
   {
    "id": "LU-P-00145",
@@ -1453,7 +1453,7 @@
    "geburtsjahr": 1953,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Ruhestand"
+   "rolle": "Ruhestand; früher Küster am Dom"
   },
   {
    "id": "LU-P-00146",
@@ -1493,7 +1493,7 @@
    "geburtsjahr": 1994,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "und Mia Tychsen (30), Café am Domplatz"
+   "rolle": "und Mia Tychsen (30), Café am Domplatz; Café am Domplatz"
   },
   {
    "id": "LU-P-00150",
@@ -1513,7 +1513,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Familie mit zwei Kindern"
+   "rolle": "Verwaltung des Stifts; Familie mit zwei Kindern"
   },
   {
    "id": "LU-P-00152",
@@ -1593,7 +1593,7 @@
    "geburtsjahr": 1955,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Zugezogener"
+   "rolle": "Zugezogener; ehemaliger Kurgast, zugezogen"
   },
   {
    "id": "LU-P-00160",
@@ -1643,7 +1643,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Berufsschullehrer in Reetum"
+   "rolle": "Lehrer an der Gesamtschule Reetum"
   },
   {
    "id": "LU-P-00165",
@@ -1693,7 +1693,7 @@
    "geburtsjahr": 1993,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Chez Colette an Am Sande; Geführt von"
+   "rolle": "Chez Colette an Am Sande; Restaurant „Chez Colette“; Geführt von"
   },
   {
    "id": "LU-P-00170",
@@ -1713,7 +1713,7 @@
    "geburtsjahr": 1949,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Witwe"
+   "rolle": "Witwe; Bewohnerin"
   },
   {
    "id": "LU-P-00172",
@@ -1723,7 +1723,7 @@
    "geburtsjahr": 2007,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Zivildienstleistender"
+   "rolle": "Bundesfreiwilliger; Bundesfreiwilliger beim Pflegedienst"
   },
   {
    "id": "LU-P-00173",
@@ -1833,7 +1833,7 @@
    "geburtsjahr": 1945,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "älteste Bewohnerin des Viertels"
+   "rolle": "älteste Bewohnerin des Viertels; älteste Bewohnerin"
   },
   {
    "id": "LU-P-00184",
@@ -3248,7 +3248,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Amtsleiter Ordnung und Bürgeramt und damit im Stadtrat"
+   "rolle": "Amtsleiter Ordnung und Bürgeramt; Amtsleiter Ordnung und Bürgeramt und damit im Stadtrat"
   },
   {
    "id": "LU-P-00326",
@@ -5823,7 +5823,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Sandschule"
+   "rolle": "Schulleiterin — nimmt an der Sandschule auch die Kinder von den Höfen"
   },
   {
    "id": "LU-P-00591",
@@ -5833,7 +5833,7 @@
    "geburtsjahr": 1965,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Domschule"
+   "rolle": "Schulleiterin — führt die kleinste Schule Nesborgs"
   },
   {
    "id": "LU-P-00592",
@@ -5842,7 +5842,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sigrid Matthiesen.md",
    "geburtsjahr": 1972,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Leiterin der Seniorenresidenz Domblick"
   },
   {
    "id": "LU-P-00593",
@@ -5851,7 +5852,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Frank Reich (Lundharde).md",
    "geburtsjahr": 1975,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Leiter des Hauses am Kurpark"
   },
   {
    "id": "LU-P-00594",
@@ -5861,7 +5863,7 @@
    "geburtsjahr": 1979,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "rund 40 Beamte; gebürtiger Nesborger"
+   "rolle": "Wachleiter; rund 40 Beamte; gebürtiger Nesborger"
   },
   {
    "id": "LU-P-00595",
@@ -5939,7 +5941,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pfarrer"
+   "rolle": "Pfarrer; Pfarrer an St. Marien"
   },
   {
    "id": "LU-P-00603",
@@ -5967,7 +5969,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pfarrer"
+   "rolle": "Pfarrer; Pfarrer an St. Laurentius"
   },
   {
    "id": "LU-P-00606",
@@ -5995,7 +5997,7 @@
    "geburtsjahr": 1966,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pfarrer"
+   "rolle": "Pfarrer; Pfarrer an St. Katharinen"
   },
   {
    "id": "LU-P-00609",
@@ -6344,22 +6346,22 @@
   {
    "id": "LU-P-00646",
    "seit": "2026-12-30",
-   "name": "Katrin Feddersen",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Katrin Feddersen.md",
+   "name": "Dr. Katrin Feddersen",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Dr. Katrin Feddersen.md",
    "geburtsjahr": 1975,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Ärztliche Leitung"
+   "rolle": "Ärztliche Leitung des MVZ; Ärztliche Leitung; Ärztliche Leitung des MVZ — Allgemeinmedizinerin"
   },
   {
    "id": "LU-P-00647",
    "seit": "2026-12-30",
-   "name": "Boris Lachmann",
-   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Boris Lachmann.md",
+   "name": "Dr. Boris Lachmann",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Dr. Boris Lachmann.md",
    "geburtsjahr": 1979,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Orthopädie"
+   "rolle": "Orthopäde im MVZ; Orthopädie"
   },
   {
    "id": "LU-P-00648",
@@ -6369,7 +6371,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Praxismanagement"
+   "rolle": "Praxismanagement des MVZ; Praxismanagement"
   },
   {
    "id": "LU-P-00649",
@@ -8302,7 +8304,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Erster Stadtrat und Stellvertreter"
+   "rolle": "Erster Stadtrat, Kämmerei"
   },
   {
    "id": "LU-P-00847",
@@ -8352,7 +8354,7 @@
    "geburtsjahr": 1970,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Stadtwerke"
+   "rolle": "Leiterin der Stadtwerke"
   },
   {
    "id": "LU-P-00852",
@@ -8462,7 +8464,7 @@
    "geburtsjahr": 1981,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Wachleitung"
+   "rolle": "Wachleitung; Wachleiterin"
   },
   {
    "id": "LU-P-00863",
@@ -8641,7 +8643,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Sascha Clausen.md",
    "geburtsjahr": 1978,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Schulleiter — hat anders als die Grundschulen kein inklusives Konzept"
   },
   {
    "id": "LU-P-00881",
@@ -8650,7 +8653,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Andre Behrens.md",
    "geburtsjahr": 1975,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Schulleiter — hat Auszubildende aus allen Orten im Haus"
   },
   {
    "id": "LU-P-00882",
@@ -8668,8 +8672,9 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Andreas Bonhoff.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "St. Marien"
+   "status": "verwaist",
+   "rolle": "St. Marien",
+   "verwaist_seit": "2026-12-31"
   },
   {
    "id": "LU-P-00884",
@@ -8678,8 +8683,9 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Katrin Torlau.md",
    "geburtsjahr": 1987,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "St. Laurentius"
+   "status": "verwaist",
+   "rolle": "St. Laurentius",
+   "verwaist_seit": "2026-12-31"
   },
   {
    "id": "LU-P-00885",
@@ -8688,8 +8694,9 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Detlev Sanders.md",
    "geburtsjahr": 1960,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "St. Katharinen"
+   "status": "verwaist",
+   "rolle": "St. Katharinen",
+   "verwaist_seit": "2026-12-31"
   },
   {
    "id": "LU-P-00886",
@@ -9655,7 +9662,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Volker Bauer.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Nesborger FK 1911"
   },
   {
    "id": "LU-P-00984",
@@ -9853,7 +9861,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Eckhard Beck.md",
    "geburtsjahr": 1965,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Ruderclub Nesborg"
   },
   {
    "id": "LU-P-01004",
@@ -9943,7 +9952,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Diana Berger.md",
    "geburtsjahr": 1977,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Yachtclub Nesborg"
   },
   {
    "id": "LU-P-01014",
@@ -9952,7 +9962,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Christoph Busch.md",
    "geburtsjahr": 1972,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Tennisclub Nesborg"
   },
   {
    "id": "LU-P-01015",
@@ -9961,7 +9972,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Harald Engel.md",
    "geburtsjahr": 1963,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Anglerverein Nordau"
   },
   {
    "id": "LU-P-01016",
@@ -9970,7 +9982,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Ernst Binder.md",
    "geburtsjahr": 1967,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Museumsverein Nesborg"
   },
   {
    "id": "LU-P-01017",
@@ -9979,7 +9992,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Arnold Frey.md",
    "geburtsjahr": 1959,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Schachclub Nesborg"
   },
   {
    "id": "LU-P-01018",
@@ -9988,7 +10002,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Jasper Fink.md",
    "geburtsjahr": 2002,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Straußjugend Nesborg"
   },
   {
    "id": "LU-P-01019",
@@ -9997,7 +10012,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Christa Wehner.md",
    "geburtsjahr": 1970,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Hospizgruppe Nesborg"
   },
   {
    "id": "LU-P-01020",
@@ -10006,7 +10022,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Miriam Dietz.md",
    "geburtsjahr": 1982,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Feuerwehrverein Nesborg"
   },
   {
    "id": "LU-P-01021",
@@ -10187,6 +10204,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Familie mit zwei Kindern"
+  },
+  {
+   "id": "LU-P-01039",
+   "seit": "2026-12-31",
+   "name": "Andris Kalnins",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Andris Kalnins.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Steinmetz an der Dombauhütte"
   }
  ],
  "stand": "2026-12-31"

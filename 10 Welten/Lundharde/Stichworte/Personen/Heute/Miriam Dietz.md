@@ -7,10 +7,10 @@ aliases: ["LU-P-01020"]
 alter: 44
 viertel: []
 organisation: []
-rolle: "Vorsitz: Miriam Dietz (44)"
+rolle: "Feuerwehrverein Nesborg"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Vereinsbuch_der_Lundharde"]
+quelle: ["Vereinsbuch_der_Lundharde", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Miriam Dietz
@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre
+44 Jahre · Feuerwehrverein Nesborg
 
 ## Stichworte
 - Vorsitz: Miriam Dietz (44)
@@ -28,3 +28,4 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Feuerwehrverein]]
+- [[Stadtbuch_Nesborg#Vereine]]

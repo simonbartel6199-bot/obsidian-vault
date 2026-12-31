@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Yacht- und Wissenschaftshafen, Promenade, Fischmarkt
 
 ## Verbunden mit
-- 
+- [[Promenade]]
 
 ## Fundstellen
 - [[Politisches_Netz_der_Lundharde#Stadt Reetum · Verwaltung]]

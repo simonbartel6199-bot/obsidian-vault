@@ -27,3 +27,5 @@ Baujahr: 1889 · Stil: Backstein, hohe Fenster · Standort: Sandviertel · Adres
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-32 · Sandschule · C]]
+- [[Stadtbuch_Nesborg#Was dort steht]]
+- [[Stadtbuch_Nesborg#Schulen und Kindergärten]]

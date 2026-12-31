@@ -26,7 +26,9 @@ Baujahr: im Wiederaufbau nach 1683 · Stil: barockes Giebelhaus · Standort: lä
 - Die Fahrzeughalle: Sieben Fahrzeuge und Geräte, alle fahrbereit gehalten:
 
 ## Verbunden mit
-- [[Sandviertel]] · [[Am Sande (Nesborg)]] · [[Brand von Nesborg (1683)]] · [[Museumsverein Nesborg]]
+- [[Sandviertel]] · [[Am Sande]] · [[Am Sande (Nesborg)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-14 · Brand- und Feuerwehrmuseum · A]]
+- [[Stadtbuch_Nesborg#Was dort steht]]
+- [[Stadtbuch_Nesborg#Brand- und Feuerwehrmuseum]]

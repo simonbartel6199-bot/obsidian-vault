@@ -27,3 +27,4 @@ Baujahr: ehemalige Bootswerft-Werkhalle, frühes 20. Jahrhundert · Stil: Backst
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-44 · Busdepot Nesborg · C]]
+- [[Stadtbuch_Nesborg#Bus]]

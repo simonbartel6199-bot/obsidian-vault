@@ -12,7 +12,7 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Laurentiusstraße — nach der Kirche St. Laurentius
+Laurentiusstraße — Nebenstraße im Westen, an Kirche und Sandschule, benannt nach St. Laurentius
 
 ## Stichworte
 
@@ -20,4 +20,4 @@ Laurentiusstraße — nach der Kirche St. Laurentius
 - [[Sandviertel]] · [[Nesborg]] · [[St. Laurentius (Nesborg)]] · [[Sandschule (Nesborg)]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Sandviertels]]
+- [[Stadtbuch_Nesborg#8 · Sandviertel]]

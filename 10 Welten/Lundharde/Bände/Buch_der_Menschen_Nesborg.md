@@ -27,7 +27,7 @@ Ausgelagertes Buch zum *Stadtbuch Nesborg*.
 
 **Jens Wiechmann (44), Brückenwart.** Zuständig für Lundburg- und Herrenbrücke: Geländer, Beleuchtung, Fugen, im Winter das Streuen. Steht öfter auf der Brücke als irgendwo sonst und kennt jeden, der regelmäßig hinübergeht.
 
-**Anne-Charlotte Sörensen (67), Laden an der Schmiedestraße.** Der einzige Laden der Halbinsel, von der Stadt gestützt. Führt ihn seit 1994, liefert dreimal die Woche zu den Älteren und weiß, wer wann zuletzt eingekauft hat.
+**Anne-Charlotte Sörensen (67), Laden in der Stiftsgasse.** Der einzige Laden der Halbinsel, von der Stadt gestützt. Führt ihn seit 1994, liefert dreimal die Woche zu den Älteren und weiß, wer wann zuletzt eingekauft hat.
 
 **Hark Dethlefsen (73), Ruhestand.** War Küster am Dom, jetzt nur noch Zuhörer in der letzten Reihe. Wohnt zwei Häuser vom Domplatz entfernt, geht jeden Morgen einmal um den Dom herum und hat noch nie gesagt, warum.
 
@@ -51,7 +51,7 @@ Ohlrich hat Kalnins geholt und weiß, dass er ihn nicht halten kann. Vollrath un
 
 *Median 43 Jahre · gemischt, Läden unten, Wohnungen oben*
 
-**Renate Timmermann (58), Fischhändlerin auf dem Wochenmarkt.** Steht mittwochs und samstags an derselben Stelle, seit dreiundzwanzig Jahren. Der Fisch kommt vom See, nicht vom Großhandel, und sie sagt jedem, der fragt, welches Boot ihn gebracht hat.
+**Renate Timmermann (58), Fischhändlerin auf dem Wochenmarkt.** Steht montags und donnerstags an derselben Stelle, seit dreiundzwanzig Jahren. Der Fisch kommt vom See, nicht vom Großhandel, und sie sagt jedem, der fragt, welches Boot ihn gebracht hat.
 
 **Achim Grothmann (46), Bäcker am Markt.** Zweite Generation, öffnet um halb sechs. Backt seit vier Jahren wieder mit dem Mehl aus dem Mühlenviertel in Reetum, weil ein Kunde ihn so lange gefragt hat, bis er es probierte.
 
@@ -67,7 +67,7 @@ Ohlrich hat Kalnins geholt und weiß, dass er ihn nicht halten kann. Vollrath un
 
 **Werner Kaminski (71), Zugezogener.** Kam vor zwölf Jahren als Kurgast, blieb nach dem dritten Aufenthalt ganz. Wohnung mit Blick auf den Park, Mitglied im Kurverein, geht den Wandelweg zweimal täglich. Sagt, er habe nie vorgehabt hierzubleiben.
 
-**Merve Osman (31), Physiotherapeutin.** Praxis in der Bäckerstraße, arbeitet zur Hälfte für den Kurbetrieb und zur Hälfte für Einheimische. Die beiden Gruppen begegnen sich in ihrem Wartezimmer und reden nicht miteinander.
+**Merve Osman (31), Physiotherapeutin.** Praxis in der Großen Bäckerstraße, arbeitet zur Hälfte für den Kurbetrieb und zur Hälfte für Einheimische. Die beiden Gruppen begegnen sich in ihrem Wartezimmer und reden nicht miteinander.
 
 **Klaus-Jürgen Deichmann (56), Taxifahrer.** Steht am Bahnhof, wenn ein Zug kommt, und am Fähranleger, wenn ein Schiff kommt. Dazwischen liest er. Fährt im Sommer bis Mitternacht, im Winter bis acht.
 
@@ -85,7 +85,7 @@ Grothmann bezieht sein Mehl aus Reetum. Timmermann verkauft an Brar auf der Halb
 
 **Kerstin Bötticher (45), Bäckereiverkäuferin.** Steht in der Filiale an der Papenstraße, kennt die Schulkinder mit Namen und weiß, wer sein Brot anschreiben lassen muss.
 
-**Bernd-Broder Meints (41), Berufsschullehrer in Reetum.** Pendelt täglich, zwei Kinder in der Sandschule, Frau im Schichtdienst am Reetumer Klinikum. Organisiert die Nachbarschaft, wenn auf Am Sande etwas repariert gehört.
+**Bernd-Broder Meints (41), Lehrer an der Gesamtschule Reetum.** Pendelt täglich, zwei Kinder in der Sandschule, Frau im Schichtdienst am Reetumer Klinikum. Organisiert die Nachbarschaft, wenn auf Am Sande etwas repariert gehört.
 
 **Sigrid Krögel (69), Nachbarin.** Wohnt seit 1981 in derselben Wohnung, sitzt bei gutem Wetter mit dem Klappstuhl vor der Tür. Kennt jeden im Block und jeden Umzug der letzten vierzig Jahre.
 
@@ -101,7 +101,7 @@ Grothmann bezieht sein Mehl aus Reetum. Timmermann verkauft an Brar auf der Halb
 
 **Anneliese Vogt (77), Witwe.** Wohnt allein im Erdgeschoss, lässt sich von Sörensen nichts liefern, weil sie auf der Landseite wohnt — geht stattdessen jeden zweiten Tag selbst zum Markt und braucht dafür eine Stunde.
 
-**Fynn Krause (19), Zivildienstleistender.** Arbeitet beim ambulanten Pflegedienst, fährt den ganzen Tag Fahrrad, kennt inzwischen jede Haustür im Viertel.
+**Fynn Krause (19), Bundesfreiwilliger.** Arbeitet beim ambulanten Pflegedienst, fährt den ganzen Tag Fahrrad, kennt inzwischen jede Haustür im Viertel.
 
 **Simone Wandschneider (48), Tagesmutter.** Fünf Kinder in der eigenen Wohnung, Garten im Hinterhof, Mittagsschlaf ist heilig. Die Warteliste ist länger als bei jedem Kindergarten der Stadt.
 

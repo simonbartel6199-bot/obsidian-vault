@@ -10,7 +10,7 @@ organisation: []
 rolle: "Andenkenladen"
 ort: ["[[Marktviertel (Reetum)]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Doro Schierhorn
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Postkarten, Domansichten, Salzpackungen aus der eigenen Sole
 - Macht von November bis März zu und fährt dann drei Wochen weg, den Rest der Zeit räumt sie um
+- Marktviertel
 
 ## Verbunden mit
 - [[Marktviertel (Nesborg)]] · [[Nesborg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Marktviertel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

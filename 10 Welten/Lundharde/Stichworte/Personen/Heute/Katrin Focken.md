@@ -10,7 +10,7 @@ organisation: []
 rolle: "Metzgerei"
 ort: ["[[Sülzviertel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Katrin Focken
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Vierte Generation, verkauft an halb Nesborg und beliefert drei Gaststätten
 - Steht ab vier in der Wurstküche und ab sieben im Laden
+- Sülzviertel
 
 ## Verbunden mit
 - [[Sülzviertel]] · [[Nesborg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Sülzviertel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]

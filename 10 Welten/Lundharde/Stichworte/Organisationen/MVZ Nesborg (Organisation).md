@@ -23,7 +23,7 @@ Ein einzelnes Gebäude im Marktviertel, mehrere Fachrichtungen unter einem Dach
 - Petra Öhlmann (44), Praxismanagement
 
 ## Verbunden mit
-- [[Nesborg]] · [[Katrin Feddersen]] · [[Boris Lachmann]] · [[Petra Öhlmann]]
+- [[Nesborg]] · [[Dr. Katrin Feddersen]] · [[Dr. Boris Lachmann]] · [[Petra Öhlmann]]
 
 ## Fundstellen
 - [[Gesundheits_und_Sozialwesen_der_Lundharde#3 · MVZ Nesborg]]

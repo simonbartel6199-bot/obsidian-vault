@@ -12,12 +12,12 @@ tags: [lundharde, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Am Ostrand führt die Sandgasse von der Lindengasse zum Platz Am Sande
+Sandgasse — Gasse am Ostrand, von der Lindengasse zum Platz, benannt nach dem Sand
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Sandviertel]] · [[Nesborg]] · [[Lindengasse]] · [[Am Sande (Nesborg)]]
+- [[Sandviertel]] · [[Nesborg]] · [[Lindengasse]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Sandviertels]]
+- [[Stadtbuch_Nesborg#8 · Sandviertel]]

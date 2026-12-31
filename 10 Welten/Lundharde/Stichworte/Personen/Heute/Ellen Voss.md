@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Kaiviertel
 
 ## Verbunden mit
-- [[Kaiviertel]] · [[Merle Tammsaar]]
+- [[Kaiviertel]] · [[Merle Tammsaar]] · [[Promenade]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Kaiviertel]]

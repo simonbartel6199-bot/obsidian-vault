@@ -29,3 +29,4 @@ Baujahr: nach 1867 · Stil: Historismus · Standort: Kurpark
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-21 · Kurhaus · A]]
+- [[Stadtbuch_Nesborg#Kurpark und Landzunge]]

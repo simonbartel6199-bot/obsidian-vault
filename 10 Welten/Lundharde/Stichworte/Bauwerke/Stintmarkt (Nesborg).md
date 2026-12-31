@@ -14,13 +14,14 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Standort: Uferstraße am Wasser, Sülzviertel
+Standort: Uferstraße am Wasser, Domhalbinsel
 
 ## Stichworte
 - Ein Ensemble aus Straße und Bebauung
 
 ## Verbunden mit
-- [[Sülzviertel]] · [[Uferstraße]]
+- [[Sülzviertel]] · [[Uferstraße]] · [[Domhalbinsel]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-16 · Stintmarkt · E]]
+- [[Stadtbuch_Nesborg#6 · Domhalbinsel]]

@@ -10,7 +10,7 @@ organisation: []
 rolle: "Brückenwart"
 ort: ["[[Domhalbinsel]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Nesborg"]
+quelle: ["Buch_der_Menschen_Nesborg", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Jens Wiechmann
@@ -23,9 +23,11 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 - Zuständig für Lundburg- und Herrenbrücke: Geländer, Beleuchtung, Fugen, im Winter das Streuen
 - Steht öfter auf der Brücke als irgendwo sonst und kennt jeden, der regelmäßig hinübergeht
+- Domhalbinsel
 
 ## Verbunden mit
 - [[Domhalbinsel]] · [[Hark Dethlefsen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Domhalbinsel]]
+- [[Stadtbuch_Nesborg#14 · Menschen]]
