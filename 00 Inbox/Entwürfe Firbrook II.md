@@ -5,30 +5,27 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**22 Entwürfe, 39 offene Punkte in 11 Dateien.**
+**19 Entwürfe, 36 offene Punkte in 11 Dateien.**
 
-## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (18)
+## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (15)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Übersicht | 16 | Entwurf | *(Entwurf)* |
 | Joëlle Moulin | 31 | Entwurf | *(Entwurf)* |
-| Fanny Bouquet | 85 | Entwurf | *(Entwurf)* |
-| I · Steckbrief | 92 | offen | / **Wohnort** / *(offen)* / |
-| II · Erscheinung und Auftreten | 101 | offen | Das Gesicht ist oval bis leicht herzförmig, nach unten schmal, Kinn und Kiefer sind weich gerundet. Die Augen sind groß und liegen unter natürlichen, feinen Bra |
-| V · Herkunft und Familie | 115 | offen | *(offen)* |
-| Frédérique MacRae | 131 | Entwurf | *(Entwurf)* |
-| I · Steckbrief | 142 | offen | / **Beziehungsstatus** / *(offen)* / |
-| III · Wesen | 162 | offen | Ihre Freundschaften sind wenige und alt, aus der Skischule und der Schule, und sie hält sie, ohne sich je zu melden: Wer sie anruft, bekommt sie sofort, als wär |
-| V · Herkunft und Familie | 178 | offen | Im Februar 2019 lernte sie das Tätowieren noch, 2023 machte sie sich mit einer eigenen Maschine und einem eigenen Schaufenster selbstständig. Schulabschluss und |
-| Léa Fortin | 204 | Entwurf | *(Entwurf)* |
-| Sienna Moretti | 258 | Entwurf | *(Entwurf)* |
-| I · Steckbrief | 265 | offen | / **Wohnort** / *(offen)* / |
-| III · Wesen | 281 | offen | *(offen)* |
-| V · Herkunft und Familie | 289 | offen | *(offen)* |
-| VII · Eigenheiten | 299 | offen | *(offen)* |
-| Theodore Blackie | 305 | Entwurf | *(Entwurf)* |
-| III · Wesen | 332 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
+| Fanny Bouquet | 95 | Entwurf | *(Entwurf)* |
+| Frédérique MacRae | 148 | Entwurf | *(Entwurf)* |
+| I · Steckbrief | 159 | offen | / **Beziehungsstatus** / *(offen)* / |
+| III · Wesen | 179 | offen | Ihre Freundschaften sind wenige und alt, aus der Skischule und der Schule, und sie hält sie, ohne sich je zu melden: Wer sie anruft, bekommt sie sofort, als wär |
+| V · Herkunft und Familie | 195 | offen | Im Februar 2019 lernte sie das Tätowieren noch, 2023 machte sie sich mit einer eigenen Maschine und einem eigenen Schaufenster selbstständig. Schulabschluss und |
+| Léa Fortin | 221 | Entwurf | *(Entwurf)* |
+| Sienna Moretti | 275 | Entwurf | *(Entwurf)* |
+| I · Steckbrief | 282 | offen | / **Wohnort** / *(offen)* / |
+| III · Wesen | 298 | offen | *(offen)* |
+| V · Herkunft und Familie | 306 | offen | *(offen)* |
+| VII · Eigenheiten | 316 | offen | *(offen)* |
+| Theodore Blackie | 322 | Entwurf | *(Entwurf)* |
+| III · Wesen | 349 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
 
 ## Bände/Kurzprofile_Umfeld_Élianne_Beauchamp.md (10)
 
@@ -80,15 +77,6 @@ dokumentart: arbeit
 | I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
 | VII · Eigenheiten | 70 | offen | *(offen)* |
 
-## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (4)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Übersicht | 16 | Entwurf | *(Entwurf)* |
-| II · Erscheinung und Auftreten | 184 | offen | Henrik ist mittelgroß und sehnig, hat ein offenes Gesicht mit hellen Augen, blonde Locken und einen kurzen, etwas rötlichen Bart *(veränderlich)*. Weiteres: *(o |
-| Cariad Leone | 390 | Entwurf | *(Entwurf)* |
-| Rangi Tamihana | 443 | Entwurf | *(Entwurf)* |
-
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -110,6 +98,12 @@ dokumentart: arbeit
 |---|---|---|---|
 | 1 · Startpunkt | 20 | offen | *(offen)* |
 | 4 · Wege | 52 | offen | *(offen)* |
+
+## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| II · Erscheinung und Auftreten | 182 | offen | Henrik ist mittelgroß und sehnig, hat ein offenes Gesicht mit hellen Augen, blonde Locken und einen kurzen, etwas rötlichen Bart *(veränderlich)*. Weiteres: *(o |
 
 ## Bände/Viertelband_Klosterbrunn.md (1)
 
