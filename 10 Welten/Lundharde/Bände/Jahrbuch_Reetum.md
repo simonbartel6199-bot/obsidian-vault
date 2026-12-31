@@ -29,7 +29,7 @@ dokumentart: register
 
 **Jeder Zug wöchentlich — Übungsdienste der vier Löschzüge** · Feuerwache · Feuerwehr Reetum · *formelbasiert* · Zug 1 montags, Zug 2 dienstags, Zug 3 mittwochs, Zug 4 donnerstags
 
-**Jeden zweiten Donnerstag — Buchclub** · wechselnde Wohnzimmer · Marlene Blatt · *formelbasiert* · neun Mitglieder
+**Jeden zweiten Donnerstag — Buchclub** · Lesesaal der Stadtbibliothek · Marlene Blatt · *formelbasiert* · neun Mitglieder
 
 **Sonntags von Ostern bis Ende Oktober — Museumsfahrten des Eisenbahnvereins** · Bahnhof · Eisenbahnverein Reetum · *beweglich* · nach Langby und zurück, drei Fahrten am Tag
 
@@ -75,8 +75,6 @@ dokumentart: register
 
 ### März
 
-**Passionszeit — Passionskonzert der Marienkantorei** · Marienkirche · Marienkantorei · *beweglich*
-
 **2. Samstag im März — Jahreshauptversammlung der Freiwilligen Feuerwehr** · Feuerwache, Schulungsraum · Freiwillige Feuerwehr · *formelbasiert* · Bericht des Wehrführers, Beförderungen, Ehrungen für 25 und 40 Jahre
 
 **17. März — Patrozinium St. Gertrud** · St. Gertrud, Nordhörn · Pfarrei St. Gertrud · *fest*
@@ -84,6 +82,8 @@ dokumentart: register
 ### April
 
 **Frühjahr — Segen für die Flotte** · am Kai · Nikolaikirche · *lose*
+
+**Beweglich, Palmsonntag — Passionskonzert der Marienkantorei** · Marienkirche · Marienkantorei · *beweglich*
 
 **Beweglich, Ostersonntag — Osterfrühstück St. Gertrud** · Gemeindehaus St. Gertrud, Nordhörn · Pfarrer Aloys Terbeck · *beweglich* · statt eines Gottesdienstes, kostenlos und für alle, auch für Leute von außerhalb der Gemeinde, mit kurzer Andacht und Livemusik
 
@@ -145,7 +145,7 @@ dokumentart: register
 
 ### September
 
-**1. Wochenende im September — Jahrmarkt** · Markt und Bahnhofsvorplatz · *formelbasiert* · vier Tage, der größte Rummel des Kreises
+**1. Wochenende im September — Jahrmarkt** · Markt und Bahnhofsvorplatz · *formelbasiert* · vier Tage, der größte Rummel der Stadt
 
 **2. Sonntag im September — Tag des offenen Denkmals** · Mauerturm, Stadtmauer und Kreissparkasse in der Krämerstraße · Denkmalschutzverein Reetum · *formelbasiert* · Führungen; in der Kreissparkasse kommen die Archivkisten am Flaschenzug aus der Ladeluke
 

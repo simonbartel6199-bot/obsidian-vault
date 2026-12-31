@@ -175,7 +175,7 @@ dokumentart: register
 
 ### Der Strauß
 
-Ein Stamm, mit Stroh und Draht umwickelt, daran über Wochen tausende Papierbänder geknüpft — in **Weiß und Gold**, den Stadtfarben. Gebunden wird ab Juni in der Straußbude, freitags nach der Straußsitzung.
+Ein Stamm, mit Stroh und Draht umwickelt, daran über Wochen tausende Papierbänder geknüpft — in **Weiß und Gold**, den Stadtfarben. Die Dörfer nehmen jeweils eigene Farben. Gebunden wird ab Juni in der Straußbude, freitags nach der Straußsitzung.
 
 ### Der Ablauf
 
@@ -194,7 +194,7 @@ Start am **Domplatz**, über die **Domhalbinsel**, über die **Herrenbrücke** �
 
 **Wagen stellen:** die Freiwillige Feuerwehr, der Feuerwehrverein, Nesborger FK 1911, Nesborger HV, Ruderclub, Yachtclub, Soleclub, Anglerverein, Tennisclub und die Straußjugend selbst mit dem Strauß. Dazu die Kapelle.
 
-**Am Sande** steht das **Volksfest**: Fahrgeschäfte, Buden, Bierzelt. Der Platz mit seinen 590 × 190 Metern ist der einzige im Kreis, der das trägt.
+**Am Sande** steht das **Volksfest**: Fahrgeschäfte, Buden, Bierzelt. Der Platz mit seinen 590 × 190 Metern ist der einzige im Kreis, der ein Fest dieser Größe trägt.
 
 ### Die Straußred
 

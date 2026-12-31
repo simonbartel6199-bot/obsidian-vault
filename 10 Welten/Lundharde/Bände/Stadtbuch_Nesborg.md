@@ -318,7 +318,7 @@ Am Markt liegen Rathaus und Läden, ein paar Schritte weiter St. Marien mit eine
 
 **Zum Nachbarviertel.** Am Sande trennt das Sandviertel vom Sülzviertel. Der Elektriker Marcel Zarins arbeitet drüben und wohnt hier, weil die Wohnungen größer sind.
 
-**Konflikt:** Am Sande ist der einzige offene Raum des Viertels. Zu Jahrmarkt und Kirchweih gehört er der ganzen Stadt.
+**Konflikt:** Am Sande ist der einzige offene Raum des Viertels. Zur Kirchweih gehört er der ganzen Stadt.
 
 ### Die Straßen
 
@@ -337,7 +337,7 @@ Am Markt liegen Rathaus und Läden, ein paar Schritte weiter St. Marien mit eine
 
 ### Was dort steht
 
-**Am Sande** (N-11) ist die Prachtachse des Wiederaufbaus, 590 × 190 Meter groß, mit vier Reihen Linden, Rasenbahnen und Kieswegen. Eine Straße führt mitten hindurch. An einer Seite ist ein Spielplatz, an der anderen stehen Bänke, im Sommer wird Boule gespielt. Tagsüber gehört der Platz Kindern und Älteren, ab sechs den Heimkehrern. Hier sind Jahrmarkt, Volksfeste und Sommerkonzerte.
+**Am Sande** (N-11) ist die Prachtachse des Wiederaufbaus, 590 × 190 Meter groß, mit vier Reihen Linden, Rasenbahnen und Kieswegen. Eine Straße führt mitten hindurch. An einer Seite ist ein Spielplatz, an der anderen stehen Bänke, im Sommer wird Boule gespielt. Tagsüber gehört der Platz Kindern und Älteren, ab sechs den Heimkehrern. Hier steht das Volksfest der Kirchweih.
 
 An der Nordkante steht das Brand- und Feuerwehrmuseum (N-14), in derselben Zeile fällt das „Chez Colette“ auf, ein Pariser Restaurant mit Markise und Messingleisten zwischen lauter schlichten Giebeln. Die Sandschule (N-32) liegt in der Laurentiusstraße, ihr Schulhof gehört nachmittags dem Viertel. An der Herrenstraße stehen am Wasser die Feuerwache (N-13), das alte E-Werk und das Bootshaus des Ruderclubs (N-41).
 
