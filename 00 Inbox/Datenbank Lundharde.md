@@ -7,14 +7,13 @@ dokumentart: arbeit
 
 ## Bitte ansehen
 
-- VERSCHIEDENES ALTER Ernst Fall [56, 58] ['Buch_der_Kreiswehren', 'Dorfbuch_Sandhoern', 'Gebaeudefuehrer_der_Lundharde', 'Personenband_Kreiswehren']
 - Öffentliches Netz, Achse KB10 · Fischerei und Gäste: keine Beteiligten in der Datenbank
 - Öffentliches Netz, Achse KB8 · Höfe und Wochenmärkte: keine Beteiligten in der Datenbank
 - Zahl weicht ab: Bakendorp (LU-N-00001), baujahr: 2024 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]] · 2023 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]]
 - Zahl weicht ab: Frederikskoog (LU-N-00002), baujahr: 2026 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]] · 2020 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]]
 - Zahl weicht ab: Langby (LU-N-00004), baujahr: 2021 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]] · 2020 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]]
 - Zahl weicht ab: Lundharde TV, Studio (Reetum) (R-54), Einwohner: 120 in [[Hoefebuch_der_Lundharde#Höfebuch der Lundharde]] · 84.600 in [[Rahmenfestlegung_Lundharde#Rahmenfestlegung Lundharde *(Entwurf)*]]
-- 52 Personen ohne Ort (weder Wohnung noch Viertel noch Organisation); einzeln: `python3 weltdb.py selbst`
+- 54 Personen ohne Ort (weder Wohnung noch Viertel noch Organisation); einzeln: `python3 weltdb.py selbst`
 
 ## Namensregister
 

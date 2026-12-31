@@ -6,6 +6,44 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `34ece7b4` Merge pull request #86 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (33)
+
+- Agnes Tholen: Ämter Seelsorge; Seelsorge — die letzte Ordensschwester im Haus → Seelsorge
+- **entfallen:** Anna Conda (person)
+- **entfallen:** Astrid Cornelsen (person)
+- Bettina Loose: Ämter Hebammenpraxis → Hebammenpraxis; Hebamme in Nesborg
+- Bettina Renken: Ämter Mitarbeiterin der Apotheke; Apotheke in Osterlund; Apotheke → Mitarbeiterin der Apotheke; Mitarbeiterin der Osterlunder Apotheke; Apotheke in Osterlund; Apotheke
+- Birte Ohlsen: Ämter Zugführerin → Hebamme am Klinikum; Zugführerin
+- Christa Wehner: Ämter Hospizgruppe Nesborg → Koordinatorin der Hospizgruppe
+- Cornelia Voss: Ämter Sozialarbeiterin → Leiterin der Beratungsstelle in Reetum
+- **neu:** Dr. Anna Conda (person) – Alter 43; Ämter Tierärztin; Tierärztin — fährt für die zwanzig Höfe selbst hinaus
+- **neu:** Dr. Astrid Cornelsen (person) – Alter 52; Ämter Hausärztin in Frederikskoog; Ort Frederikskoog
+- Dr. Bernhard Oltmann: Ort – → Reetum; Ort (Art) – → Organisation; Ämter Leitender Notarzt → Internist; Leitender Notarzt; Internist — ist Leitender Notarzt und fährt das NEF im Wechsel
+- Dr. Boris Lachmann: Ämter Orthopäde im MVZ; Orthopädie → Orthopäde im MVZ
+- Dr. Christiane Momsen: Ämter Ärztin; Ärztin — hat die einzige Praxis der Insel → Ärztin in Bakendorp; Ärztin; Ärztin in Bakendorp — kennt jede Krankengeschichte im Dorf und fährt d
+- Dr. Christiane Ziemer: Ort – → Reetum; Ort (Art) – → Organisation; Ämter Leitende Notärztin → Anästhesistin; Leitende Notärztin; Anästhesistin — ist Leitende Notärztin und seit achtzehn Jahren im Not
+- Dr. Doris Wilkens: Ämter Hausärztin; Hausärztin — führt die einzige Praxis im Ort → Hausärztin; Hausärztin in Langby; Hausärztin — führt die einzige Praxis im Ort
+- Dr. Insa Brand: Ämter Hausärztin am Markt; Hausärztin am Markt — Praxis im Erdgeschoss → Hausärztin am Markt; Hausärztin am Markt in Reetum; Hausärztin am Markt — Praxis im Erdgeschoss
+- **neu:** Dr. Jörg Petersen (person) – Alter 58; Ämter Hausarzt in Frederikskoog; Ort Frederikskoog
+- Dr. Katrin Feddersen: Ämter Ärztliche Leitung des MVZ; Ärztliche Leitung; Ärztliche Leitung des MVZ — Allgemeinmedizinerin → Ärztliche Leitung des MVZ; Ärztliche Leitung des MVZ — Allgemeinmedizinerin
+- Dr. Leetje Wittbek: Ämter Hausärztin; Hausärztin — hat die Praxis an der Dorfstraße 47 und wohnt darüber → Hausärztin; Hausärztin in Sandhörn; Hausärztin — hat die Praxis an der Dorfstraße 47 und wohnt darüber
+- Ernst Fall: Alter 56, 58 → 56
+- Hannah Prieß: Ämter Krankenschwester im Klinikum → Krankenschwester im Klinikum; Krankenschwester
+- Heinrich Friedhof: Ämter in dritter Generation → Inhaber; in dritter Generation
+- Ingrid Bahnsen: Ort – → St. Jürgen (Reetum); Ort (Art) – → Organisation
+- Janina Schnoor: Ämter Stellvertreterin → Stellvertreterin; Mitarbeiterin der Osterlunder Apotheke
+- **entfallen:** Jörg Petersen (person)
+- **neu:** Mareike Brodersen (person) – Alter 29; Ämter angestellte Tierärztin in der Praxis Conda; Tochter
+- Meike Dohrn: Ämter Reetum; Zugführerin → Apothekerin in der Filiale in Nordhörn; Reetum; Zugführerin
+- Merve Osman: Ämter Physiotherapeutin → Physiotherapeutin; Physiotherapeutin in Nesborg
+- Petra Öhlmann: Ämter Praxismanagement des MVZ; Praxismanagement → Praxismanagement des MVZ
+- Sabine Groth: Ämter Pflegekraft im Klinikum → Pflegekraft im Klinikum; Pflegekraft in der Aufnahme
+- **entfallen:** Tochter Mareike (person)
+- Trine Poulsen: Ämter Gruppenführerin → Zahnärztin am Markt in Nesborg; Gruppenführerin
+- Verena Dallmann: Ämter Apothekenfiliale → Apothekenfiliale in Bakendorp; Apothekenfiliale
+
 ## 2026-12-31 · `fb969c3f` Merge pull request #83 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (20)
