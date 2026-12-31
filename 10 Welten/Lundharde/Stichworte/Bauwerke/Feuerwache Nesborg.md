@@ -34,3 +34,5 @@ Baujahr: 1911 · Stil: Wilhelminischer Backsteinbau, dem barocken Straßenraster
 - [[Stadtbuch_Nesborg#Was dort steht]]
 - [[Stadtbuch_Nesborg#Die Wehr]]
 - [[Vereinsbuch_der_Lundharde#Feuerwehrverein Nesborg]]
+- [[Wachbuch_Feuerwache_Nesborg#Zuschnitt]]
+- [[Wachbuch_Feuerwache_Nesborg#Steckbrief]]
