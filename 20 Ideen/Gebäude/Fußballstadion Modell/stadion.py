@@ -33,10 +33,12 @@ HINTEN_WASSER = 36.4          # am Wasser tiefer, weil der Zwischenrang den Ober
 OBEN_WASSER = (18, 16.1, 21.0, 0.57, (3,))     # Oberrang am Wasser: Reihen, erste Höhe, Vorderkante, Stufe, Zugang hinter Reihe
 LOGEN = (22, 2, 14.4, 0.85, 0.60, 5.5)         # Zwischenrang: Zahl der Logen, Sitzreihen davor, Vorderkante, Tiefe und Breite eines Platzes, Tiefe der Räume
 LOGEN_DECKE = 15.75
-GAST_AB = 3.8                 # Osttribüne: ab hier bis zum Ende zur Straße hin Gästeblock, unten Stehplätze, oben Sitze
+GAST_AB = 1.7                 # Osttribüne: ab hier bis zum Ende zur Straße hin Gästeblock, unten Stehplätze, oben Sitze
 GAST_FLUR = -1.2              # auf den Umläufen beginnt der Gästebereich etwas früher, damit er zwei eigene Treppenanlagen hat
 PRESSE = (10, 5, 0.65, 15.0)  # Pressetribüne im Oberrang zur Straße: erste Reihe, Zahl der Pultreihen (je zwei Reihen tief), Breite je Platz, bis zu dieser Treppe links und rechts der Mitte
 TUNNEL = (2.6, 8, 1.2, 22.0)  # Spielertunnel: halbe Breite, so viele Reihen offen, Breite der Treppen daneben, Länge
+ECKRANG = (36, 0.90, 0.57, 0.80, (12, 21), 4)  # runde Ecke neben der Westkurve: Reihen, erste Höhe, Stufe, Tiefe, Zugänge hinter Reihe, Treppen
+BANDE = (4.15, 5.15, 1.0, 3.0)                 # Werbebande: Abstand zur Seitenlinie und zur Torlinie, Höhe, Rundung der Ecken
 BANK = (6.2, 18, 5, 0.62, 3)  # Ersatzbank: Beginn neben der Mittellinie, Plätze, Zusatzplätze, Breite je Platz, so viele Reihen rückt sie in die Tribüne
 TREPPEN = (4, 2, 2.40)        # Treppenanlagen je Tribüne, Läufe je Anlage, Breite
 HAUS_TIEFE = 12.0             # Tiefe der Häuser
@@ -376,10 +378,176 @@ def spielfeld():
         viereck(nz, (e, 0, -b_), (e, 0, b_), (x + s * .9, h, b_), (x + s * .9, h, -b_)); viereck(nz, (x, h, -b_), (x, h, b_), (x + s * .9, h, b_), (x + s * .9, h, -b_))
         for z in (-b_, b_): viereck(nz, (x, 0, z), (e, 0, z), (x + s * .9, h, z), (x, h, z))
     # Banden; vor den Ersatzbänken frei
-    t = teil("Feld", "bande"); kasten(t, -LX, LX, 0, .95, -LZ - 4.3, -LZ - 4.15)
-    e = bank_ende() + 1.5
-    for x0, x1 in ((-LX, -e), (e, LX)): kasten(t, x0, x1, 0, .95, LZ + 4.15, LZ + 4.3)
-    for s in (-1, 1): kasten(t, s * (LX + 5.15), s * (LX + 5.3), 0, .95, -LZ, LZ)
+    t = teil("Feld", "bande")
+    r = [(x * 1.0, z * 1.0) for x, z in BANDENWEG]; n = [(x * (1 + .12 / 58), z * (1 + .12 / 38)) for x, z in r]
+    wand(t, n, 0, BANDE[2]); wand(t, r, 0, .08)
+    for (a, b), (c, d), (e, f), (g, h) in zip(r, r[1:], n[1:], n): viereck(t, (a, BANDE[2], b), (c, BANDE[2], d), (e, BANDE[2], f), (g, BANDE[2], h))
+
+
+def bandenweg():
+    """Verlauf der Werbebande von einer Ersatzbank rund ums Feld bis zur anderen; dazwischen bleibt sie für Tunnel und Technische Zonen offen."""
+    x, z, _, r = (LX + BANDE[1], LZ + BANDE[0], 0, BANDE[3]); e = bank_ende() + 1.5; o = [(e, z)]
+    for cx, cz, a in ((x - r, z - r, 90), (x - r, r - z, 0), (r - x, r - z, -90), (r - x, z - r, -180)): o += [(cx + r * math.cos(math.radians(a - 90 * i / 6)), cz + r * math.sin(math.radians(a - 90 * i / 6))) for i in range(7)]
+    return o + [(-e, z)]
+
+
+BANDENWEG = bandenweg()
+
+
+# ---------------------------------------------------------------- Runde Ecke
+EM = (-LX, LZ)                    # Mitte der Rundung
+
+
+def eckpunkt(w, d):
+    """Punkt im Eckrang: w = 0 an der Straßentribüne, pi / 2 an der Westkurve; d Meter hinter der ersten Reihe."""
+    return EM[0] - (RAND[1] + d) * math.sin(w), EM[1] + (RAND[0] + d) * math.cos(w)
+
+
+def eckrang():
+    """Ein durchgehender Rang mit Sitzplätzen, der Straßentribüne und Westkurve im Bogen verbindet."""
+    g = "Eckrang"; T = lambda f: teil(g, f); n, y0, st, tiefe, zug, tr = ECKRANG; H = [y0 + i * st for i in range(n)]; Q = math.pi / 2; sit = SITZE.setdefault(("Ecke", 0), []); R = lambda d: (RAND[0] + RAND[1]) / 2 + d
+    mitten = [Q * (k + .5) / tr for k in range(tr)]; MB = MUNDLOCH[2]; hw = GANG / 2
+    def ring(t, a, b, d0, h0, d1, h1):
+        m = max(1, math.ceil((b - a) / math.radians(4)))
+        for i in range(m):
+            u, v = a + (b - a) * i / m, a + (b - a) * (i + 1) / m; viereck(t, *[(p[0], h, p[1]) for p, h in ((eckpunkt(u, d0), h0), (eckpunkt(v, d0), h0), (eckpunkt(v, d1), h1), (eckpunkt(u, d1), h1))])
+    ring(T("beton"), 0, Q, -.18, 0, -.18, H[0] + .35); ring(T("beton"), 0, Q, -.18, H[0] + .35, 0, H[0] + .35); ring(T("gelaender"), 0, Q, -.09, H[0] + .35, -.09, H[0] + 1.0); ring(T("stahl"), 0, Q, -.09, H[0] + .98, -.09, H[0] + 1.04)
+    for i, y in enumerate(H):
+        d = i * tiefe; ab = H[i - 1] if i else y; rr = R(d); m = next((q for q in zug if q < i <= q + MUNDLOCH[1]), None); nach = next((q for q in zug if i == q + MUNDLOCH[1] + 1), None); weg = [(a + hw / rr, a + (hw + MB) / rr) for a in mitten]
+        for a, b in abzug(0, Q, weg if m is not None else []): ring(T("stufe"), a, b, d, y, d + tiefe, y); i and ring(T("stufe"), a, b, d, ab, d, y)
+        if nach is not None: [ring(T("beton"), a, b, d, H[nach] + 2.45, d, y) for a, b in weg]
+        for a in mitten:
+            for q in range(3 if i else 0): yy, dd = ab + st * (q + 1) / 3, d - (2 - q) * tiefe / 3; ring(T("treppe"), a - hw / rr, a + hw / rr, dd, yy + .012, dd + tiefe / 3, yy + .012); ring(T("treppe"), a - hw / rr, a + hw / rr, dd, yy - st / 3, dd, yy + .012)
+        rs = R(d + .5); frei = abzug(.35 / rs, Q - .35 / rs, [(a - hw / rs, a + (hw + (MB if m is not None else 0)) / rs) for a in mitten]); 
+        for k, (a, b) in enumerate(frei):
+            z = int((b - a) * rs / SITZ + 1e-6); c = "Sackgasse" if a < .1 or b > Q - .1 or m is not None else "zwischen"; REIHEN[c] = max(REIHEN.get(c, 0), z)
+            for q in range(z): w = (a + b) / 2 + (q - (z - 1) / 2) * SITZ / rs; x, zz = eckpunkt(w, d + tiefe * .62); sit.append((x, y, zz, math.pi - w))
+        for w in (0, Q):                               # Wangen zu den Nachbartribünen
+            for h0, h1, f in ((y - 1.0, y + .9, "beton"),): p, q = eckpunkt(w, d), eckpunkt(w, d + tiefe); viereck(T(f), (p[0], h0, p[1]), (q[0], h0, q[1]), (q[0], h1, q[1]), (p[0], h1, p[1]))
+    for z in zug:                                      # Zugänge und Umläufe
+        y = H[z]; d1 = (z + 1) * tiefe; d2 = d1 + MUNDLOCH[1] * tiefe
+        for a in mitten:
+            for i in range(MUNDLOCH[1]):
+                d = d1 + i * tiefe
+                for q in (hw, hw + MB): p, u = eckpunkt(a + q / R(d), d), eckpunkt(a + q / R(d + tiefe), d + tiefe); viereck(T("beton"), (p[0], y - .2, p[1]), (u[0], y - .2, u[1]), (u[0], H[z + 1 + i] + .95, u[1]), (p[0], H[z + 1 + i] + .95, p[1]))
+                ring(T("umlauf"), a + hw / R(d), a + (hw + MB) / R(d), d, y, d + tiefe, y)
+        for dy in (0, -.3): ring(T("umlauf"), 0, Q, d2, y + dy, HINTEN, y + dy)
+        ring(T("beton"), 0, Q, HINTEN, y - .55, HINTEN, y + .12); ring(T("gelaender"), 0, Q, HINTEN - .1, y + .12, HINTEN - .1, y + 1.1); ring(T("stahl"), 0, Q, HINTEN - .1, y + 1.08, HINTEN - .1, y + 1.14)
+    ok = H[-1]; ring(T("stufe"), 0, Q, n * tiefe, ok, HINTEN, ok); ring(T("beton"), 0, Q, HINTEN, ok - .6, HINTEN, ok + 1.15); ring(T("beton"), 0, Q, HINTEN - .2, ok, HINTEN - .2, ok + 1.15); ring(T("beton"), 0, Q, HINTEN - .2, ok + 1.15, HINTEN, ok + 1.15); ring(T("beton_dunkel"), 0, Q, 4.4, STRASSE, 4.4, H[5])
+    kopf = STRASSE + sum(STOCKWERKE) + MANSARDE - 1.4
+    for k in range(7):
+        w = Q * (k + .5) / 7; p, q = eckpunkt(w, 5 * tiefe), eckpunkt(w, n * tiefe); stab(T("beton"), (p[0], H[5] - .5, p[1]), (q[0], H[-1] - .2, q[1]), .5)
+        for d, y in ((9, H[11] - .4), (17.2, H[21] - .4), (24, H[29] - .4), (HINTEN - .6, kopf)): x, z = eckpunkt(w, d); stab(T("beton"), (x, STRASSE - .1, z), (x, y, z), .5)
+        DACHPUNKTE.append(eckpunkt(w, HINTEN - .6))
+
+
+def fassade(g, punkte, stein, zuf, portale=(), gauben=True):
+    """Beaux-Arts-Fassade entlang eines Linienzugs, je Abschnitt eine Fensterachse; außen liegt links in Laufrichtung."""
+    S = STRASSE; e, h = STOCKWERKE[0], sum(STOCKWERKE)
+    for i, ((x0, z0), (x1, z1)) in enumerate(zip(punkte, punkte[1:])):
+        l = math.dist((x0, z0), (x1, z1)); nx, nz = -(z1 - z0) / l, (x1 - x0) / l; nx, nz = -nx, -nz; w = math.atan2(nx, nz); mx, mz = (x0 + x1) / 2, (z0 + z1) / 2; M = lambda m, y, d=0.0, f=l / 3.0 * 1.012: setze(m, mx + nx * d, S + y, mz + nz * d, w, f); offen = i in portale
+        for d in (0, -.45): a, b = (x0 + nx * d, z0 + nz * d), (x1 + nx * d, z1 + nz * d); viereck(stein, (a[0], S + (e if offen else 0), a[1]), (b[0], S + (e if offen else 0), b[1]), (b[0], S + h, b[1]), (a[0], S + h, a[1]))
+        M("EG Tor" if offen else "EG Laden", 0); M("Gurt", e); y = e
+        for k in range(1, 5):
+            an = "an" if zuf.random() < .4 else "aus"; M(f"Fenster {k}", y); M(f"Scheibe {k} {an}", y); setze(f"Scheibe {k} {an}", mx - nx * .45, S + y, mz - nz * .45, w + math.pi, l / 3); (k == 1 or (k == 3 and i % 6 in (2, 3))) and M("Balkon", y); y += STOCKWERKE[k]
+        M("Gurt", e + STOCKWERKE[1] + STOCKWERKE[2]); M("Gesims", h); M("Balustrade", h); setze("Pilaster", x0, S + e, z0, w, 1)
+        if gauben: M("Gaube " + ("an" if zuf.random() < .35 else "aus"), h + .2, -.35)
+
+
+def rundbau():
+    """Runde Ecke der Häuserzeile: Die Fassade läuft im Bogen von der Straße in die Gasse und umschließt den Eckrang."""
+    g = "Häuser des Stadions"; zuf = random.Random(23); S = STRASSE; X = VX + HINTEN + .2; xs = -X + 2 * X / STADIONHAEUSER[0] * (STADIONHAEUSER[0] - STADIONHAEUSER[1]) / 2; a, b = X + xs, FRONT - LZ
+    F = lambda w: (xs - a * math.sin(w), LZ + b * math.cos(w)); fein = [F(math.pi / 2 * i / 400) for i in range(401)]; s = [0]
+    for p, q in zip(fein, fein[1:]): s.append(s[-1] + math.dist(p, q))
+    n = round(s[-1] / 3); P_ = [fein[min(range(401), key=lambda i: abs(s[i] - s[-1] * k / n))] for k in range(n + 1)]
+    fassade(g, P_, teil(g, "stein_b"), zuf, ECKPORTALE)
+    # Dach: gleicher Querschnitt wie bei den Nachbarn, zur Westkurve hin schmaler
+    h = S + sum(STOCKWERKE); y1 = h + MANSARDE - 1; N = []
+    for k in range(n + 1): (x0, z0), (x1, z1) = P_[max(0, k - 1)], P_[min(n, k + 1)]; l = math.dist((x0, z0), (x1, z1)); N.append((-(z1 - z0) / l * -1, (x1 - x0) / l * -1))
+    N[0], N[-1] = (0, 1), (-1, 0)
+    def linie(d, eng=True): return [(x + nx * d * (1 - (.45 * (k / n) ** 2 if eng and d < -3 else 0)), z + nz * d * (1 - (.45 * (k / n) ** 2 if eng and d < -3 else 0))) for k, ((x, z), (nx, nz)) in enumerate(zip(P_, N))]
+    def band(t, d0, h0, d1, h1):
+        A, B = linie(d0), linie(d1)
+        for p, q, u, v in zip(A, A[1:], B[1:], B): viereck(t, (p[0], h0, p[1]), (q[0], h0, q[1]), (u[0], h1, u[1]), (v[0], h1, v[1]))
+    dach = teil(g, "schiefer"); pr = [(.3, h + .2), (-1.9, y1), (-HAUS_TIEFE / 2, y1 + 1), (-HAUS_TIEFE - .6, y1)]
+    for (d0, h0), (d1, h1) in zip(pr, pr[1:]): band(dach, d0, h0, d1, h1)
+    w = teil(g, "weiss"); band(w, -.44, h, -2.2, y1 - .36); band(w, -1.9, y1 - .35, -HAUS_TIEFE - .6, y1 - .35); band(w, -HAUS_TIEFE - .6, y1 - .35, -HAUS_TIEFE - .6, y1); band(teil(g, "licht"), -2.0, h + 3.55, -2.2, h + 3.55)
+    e = [(linie(d)[-1], y) for d, y in pr] + [(linie(-HAUS_TIEFE - .6)[-1], y1 - .35), (linie(-2.2)[-1], y1 - .35), (linie(-.45)[-1], h - 2)]; t = teil(g, "stein_b"); o = len(t[0]); t[0].extend((p[0], y, p[1] - .02) for p, y in e); t[1].extend((o, o + i, o + i + 1) for i in range(1, len(e) - 1))
+    for k in (5, 11, 17): (x, z), (nx, nz) = P_[k], N[k]; kasten(teil(g, "kamin"), x - nx * 5 - .9, x - nx * 5 + .9, h + 3.4, h + MANSARDE + 1.3, z - nz * 5 - .9, z - nz * 5 + .9)
+    for k in range(1, n, 2): x, z = linie(-3.0, False)[k]; x2, z2 = P_[k]; k < n * .6 and stab(teil("Eingangshalle", "licht"), ((x + x2) / 2 - .5, 9.5, (z + z2) / 2), ((x + x2) / 2 + .5, 9.5, (z + z2) / 2), .22)
+    return P_
+
+
+ECKPORTALE = (2, 3, 4, 5, 14, 15, 16, 17)
+
+
+# ---------------------------------------------------------------- Park in der offenen Ecke
+LEINWAND = (54.0, 53.5, 11.0, 6.2, 2.6)      # x, Mitte z, Breite, Höhe, Unterkante über dem Boden
+
+
+def park():
+    """Kleiner Park neben der Straßentribüne: Eintritt durch die Häuser, Wiese mit Sitzstufen vor der Videoleinwand, Bar und Buden."""
+    g = "Park"; T = lambda f: teil(g, f); S = STRASSE; zuf = random.Random(31); lx, lz, b, h, u = LEINWAND; x0, x1, z0, z1 = 52.7, 90.6, 41.6, FRONT - HAUS_TIEFE
+    kasten(T("rasen_b"), x0, x1, S - .05, S + .03, z0, z1, "u")
+    def weg(pt, br):                                   # Kiesweg als Band mit runden Gelenken
+        for (a, c), (d, e) in zip(pt, pt[1:]):
+            l = math.dist((a, c), (d, e)); nx, nz = -(e - c) / l * br / 2, (d - a) / l * br / 2; viereck(T("stein_a"), (a + nx, S + .05, c + nz), (d + nx, S + .05, e + nz), (d - nx, S + .05, e - nz), (a - nx, S + .05, c - nz))
+        for a, c in pt: vieleck(T("stein_a"), [(a + br / 2 * math.cos(i * math.pi / 6), c + br / 2 * math.sin(i * math.pi / 6)) for i in range(12)], S + .052)
+    weg([(83.3, z1), (83.3, 61.5), (84.2, 53), (82.5, 45.8), (74, 43.6), (62, 43.6), (56.5, 45)], 2.4); weg([(65.1, z1), (65.1, 63.6), (74, 63.4), (83.3, 61.5)], 2.2); weg([(65.1, 63.6), (57, 62.5)], 2.0)
+    # Videoleinwand
+    kasten(T("schwarz"), lx - .5, lx, S + u - .25, S + u + h + .25, lz - b / 2 - .25, lz + b / 2 + .25)
+    for z in (lz - b / 2 + 1, lz + b / 2 - 1): kasten(T("profil"), lx - .75, lx - .4, S, S + u + h, z - .2, z + .2)
+    kasten(T("led"), lx - .02, lx + .04, S + u - .32, S + u - .25, lz - b / 2, lz + b / 2); kasten(T("moebel"), lx - .8, lx + 2.6, S, S + .55, lz - b / 2, lz + b / 2)     # kleine Bühne davor
+    # Sitzstufen aus Holz im Bogen, zur Leinwand gerichtet
+    for k, r in enumerate((13.5, 16.5, 19.5, 22.5)):
+        w = math.radians(24 - k * 1.5); m = 12; hh = .45 + k * .16
+        for i in range(m):
+            if i in (5, 6): continue                   # Mittelgang
+            p = [(lx + q * math.cos(v), lz + q * math.sin(v)) for v, q in ((-w + 2 * w * i / m, r), (-w + 2 * w * (i + 1) / m, r), (-w + 2 * w * (i + 1) / m, r + .75), (-w + 2 * w * i / m, r + .75))]
+            vieleck(T("moebel"), p, S + hh); wand(T("stein_c"), p + p[:1], S, S + hh - .06)
+            if zuf.random() < .62: v = -w + 2 * w * (i + zuf.random()) / m; PARKGAESTE.append((lx + (r + .3) * math.cos(v), S + hh - .42, lz + (r + .3) * math.sin(v), -math.pi / 2 - v))
+    # Bar: runder Pavillon mit begrüntem Dach
+    bx, bz = 87.0, 49.5; kreis = lambda r, m=20: [(bx + r * math.cos(2 * math.pi * i / m), bz + r * math.sin(2 * math.pi * i / m)) for i in range(m + 1)]
+    wand(T("moebel"), kreis(2.1), S, S + 1.08); wand(T("schirm"), kreis(2.3), S + 1.08, S + 1.14); vieleck(T("schirm"), kreis(2.3)[:-1], S + 1.14); wand(T("stein_b"), kreis(.7), S, S + 2.9); wand(T("laden"), kreis(.74), S + 1.4, S + 2.5)
+    wand(T("weiss"), kreis(3.3), S + 2.9, S + 3.15); vieleck(T("weiss"), kreis(3.3)[:-1], S + 2.9); vieleck(T("laub_b"), kreis(3.2)[:-1], lambda x, z: S + 3.45 - .035 * ((x - bx) ** 2 + (z - bz) ** 2)); wand(T("led"), kreis(3.33), S + 2.95, S + 3.03)
+    for i in range(6): a = i * math.pi / 3 + .3; stab(T("stahl"), (bx + 2.9 * math.cos(a), S, bz + 2.9 * math.sin(a)), (bx + 2.9 * math.cos(a), S + 2.9, bz + 2.9 * math.sin(a)), .1)
+    for i in range(9): a = 2 + i * .42; x, z = bx + 2.75 * math.cos(a), bz + 2.75 * math.sin(a); kasten(T("moebel"), x - .17, x + .17, S + .7, S + .76, z - .17, z + .17); kasten(T("stahl"), x - .03, x + .03, S, S + .7, z - .03, z + .03, "uo"); i % 2 and MENSCHEN.append((bx + 3.0 * math.cos(a), S, bz + 3.0 * math.sin(a), -math.pi / 2 - a))
+    SCHILDER.append(("Parkbar", bx - 3.36, S + 3.5, bz, 2.6, .55, math.pi / 2))
+    # Imbissbuden an der Ostseite
+    for z, name, f in ((55.6, "Grill", "ware"), (60.0, "Waffeln", "ware_b"), (64.0, "Pommes", "kiosk")):
+        x = 88.2; kasten(T(f), x - 1.2, x + 1.4, S, S + 1.05, z - 1.6, z + 1.6); kasten(T("weiss"), x + .9, x + 1.4, S + 1.05, S + 2.5, z - 1.6, z + 1.6); kasten(T("weiss"), x - 1.3, x + 1.5, S + 2.5, S + 2.66, z - 1.75, z + 1.75); kasten(T("laden"), x + .8, x + .9, S + 1.15, S + 2.3, z - 1.4, z + 1.4)
+        for q in range(8): c = z - 1.6 + q * .4; viereck(T("weiss" if q % 2 else f), (x - 1.3, S + 2.5, c), (x - 1.3, S + 2.5, c + .4), (x - 2.3, S + 2.15, c + .4), (x - 2.3, S + 2.15, c))
+        for c in (z - 1.5, z + 1.5): kasten(T(f), x - 1.2, x - 1.1, S + 1.05, S + 2.5, c - .05, c + .05, "uo")
+        MENSCHEN.append((x + .2, S, z, -math.pi / 2)); SCHILDER.append((name, x - 1.33, S + 2.95, z, 2.4, .5, math.pi / 2)); [MENSCHEN.append((x - 2.2 - q * .9, S, z + zuf.uniform(-.5, .5), math.pi / 2)) for q in range(2)]
+    # Tische, Bänke, Blumen, Bäume, Laternen
+    for x, z in ((80.4, 57.6), (80.9, 50.6), (77.6, 61.0), (73.6, 46.0)): setze("Tisch", x, S + .03, z); setze("Schirm", x, S + .03, z)
+    for x, z, w in ((60, 42.4, 0), (66, 42.4, 0), (72, 42.4, 0), (69.5, 64.7, math.pi), (76, 64.7, math.pi), (59.5, 63.9, math.pi)): setze("Parkbank", x, S + .03, z, w)
+    for x, z, r in ((61, 47.0, 1.0), (62, 60.8, 1.1), (77.4, 47.2, 1.3), (86, 44.6, 1.2), (72, 60.9, .9)):
+        vieleck(T("laub"), [(x + 1.6 * r * math.cos(i * .785), z + r * math.sin(i * .785)) for i in range(8)], lambda a, c: S + .5 - .3 * abs(a - x))
+        for i in range(9): a, q = zuf.uniform(0, 6.28), zuf.uniform(.1, .75); c, d = x + 1.4 * r * q * math.cos(a), z + .9 * r * q * math.sin(a); kasten(T(zuf.choice(("ware", "schirm", "platte_c", "fenster_an"))), c - .1, c + .1, S + .3, S + .72, d - .1, d + .1)
+    for x, z in ((56.5, 65.0), (61.6, 64.6), (73, 65.2), (79.5, 65.0), (57.5, 42.6), (69, 41.9), (79.5, 42.6), (88.8, 43.0), (89.8, 52.9), (78.5, 46.0)): setze("Baum", x, S, z, zuf.uniform(0, 1.5), 1)
+    masten = [(59.5, 45.6), (70.5, 45.6), (81, 47.6), (81.9, 60), (70.5, 61.8), (59.5, 61.0)]
+    for x, z in masten: stab(T("eisen"), (x, S, z), (x, S + 4.6, z), .09)
+    for (a, c), (d, e) in [(masten[i], masten[(i + 1) % 6]) for i in range(5)]:      # Lichterketten
+        for i in range(1, 12): q = i / 12; x, z, y = a + (d - a) * q, c + (e - c) * q, S + 4.6 - 1.1 * 4 * q * (1 - q); kasten(T("licht"), x - .05, x + .05, y - .12, y, z - .05, z + .05)
+        for i in range(6): p = [(a + (d - a) * q, S + 4.6 - 4.4 * q * (1 - q), c + (e - c) * q) for q in (i / 6, (i + 1) / 6)]; stab(T("eisen"), *p, .025)
+    # Hecke und Zaun ringsum; unten bleibt die Rettungszufahrt frei
+    for a, b_, c, d in ((x0, 90.7, 40.7, 41.4), (90.1, 90.8, 41.4, z1)): kasten(T("laub"), a, b_, S, S + 1.25, c, d)
+    for i in range(20): x = x0 + 38 * i / 19; kasten(T("eisen"), x - .04, x + .04, S, S + 1.9, 40.56, 40.64)
+    for i in range(13): z = 40.6 + (z1 - 40.6) * i / 12; kasten(T("eisen"), 90.86, 90.94, S, S + 1.9, z - .04, z + .04)
+    for y in (1.0, 1.85): kasten(T("eisen"), x0, 90.9, S + y, S + y + .05, 40.58, 40.62); kasten(T("eisen"), 90.88, 90.92, S + y, S + y + .05, 40.6, z1)
+    for i in range(24):                                # Tor der Rettungszufahrt zur Gasse
+        z = 34.7 + i * .25; kasten(T("eisen"), 90.86, 90.92, S, S + 2.2, z - .03, z + .03)
+    for y in (.3, 2.1): kasten(T("eisen"), 90.86, 90.92, S + y, S + y + .06, 34.6, 40.6)
+    # Eintritt: Drehkreuze und Kasse hinter dem Tor der Häuser
+    for x in (82.2, 83.3, 84.4): kasten(T("stahl"), x - .12, x + .12, S, S + 1.05, z1 - 1.9, z1 - .8); kasten(T("led"), x - .1, x + .1, S + 1.05, S + 1.09, z1 - 1.8, z1 - .9)
+    for x in (82.75, 83.85): kasten(T("gelaender"), x - .43, x + .43, S + .3, S + 1.0, z1 - 1.4, z1 - 1.35)
+    kasten(T("kiosk"), 85.2, 87.4, S, S + 2.6, z1 - 2.2, z1 - .2); kasten(T("laden"), 85.14, 85.2, S + 1.0, S + 2.1, z1 - 1.9, z1 - .6); SCHILDER.append(("Eintritt", 85.1, S + 2.35, z1 - 1.25, 1.5, .36, math.pi / 2))
+    SCHILDER.append(("Stadionpark", 83.35, S + 4.75, FRONT + .95, 3.0, .5, math.pi))
+    for _ in range(22): MENSCHEN.append((zuf.uniform(58, 86), S + .03, zuf.choice((43.6, 62.9)) + zuf.uniform(-.7, .7), zuf.uniform(-3, 3)))
+
+
+PARKGAESTE = []
 
 
 def gaestezaun():
@@ -738,6 +906,7 @@ def bauteile():
     t = mteil("Tisch", "moebel"); kasten(t, -.45, .45, .70, .76, -.45, .45); kasten(t, -.05, .05, 0, .7, -.05, .05, "uo")
     for x, z in ((-.8, 0), (.8, 0)): kasten(t, x - .2, x + .2, .40, .46, z - .2, z + .2); kasten(t, x * 1.22 - .03, x * 1.22 + .03, .46, .88, z - .2, z + .2)
     t = mteil("Schirm", "schirm"); [viereck(t, (0, 2.95, 0), (0, 2.95, 0), (a, 2.4, b), (c, 2.4, d)) for a, b, c, d in ((-1.5, -1.5, 1.5, -1.5), (1.5, -1.5, 1.5, 1.5), (1.5, 1.5, -1.5, 1.5), (-1.5, 1.5, -1.5, -1.5))]; kasten(mteil("Schirm", "stahl"), -.03, .03, 0, 2.9, -.03, .03, "uo")
+    t = mteil("Parkbank", "moebel"); [kasten(t, -.9, .9, .42, .47, z, z + .13) for z in (-.22, -.05, .12)]; [kasten(t, -.9, .9, y, y + .12, -.3, -.26) for y in (.58, .76)]; [kasten(mteil("Parkbank", "eisen"), x - .03, x + .03, 0, .88, -.28, .22) for x in (-.7, .7)]
     kasten(mteil("Baum", "stamm"), -.16, .16, 0, 3.4, -.16, .16, "uo")
     t = mteil("Laterne", "eisen"); kasten(t, -.16, .16, 0, .7, -.16, .16, "u"); kasten(t, -.05, .05, .7, 4.2, -.05, .05, "uo"); kasten(t, -.7, .7, 3.75, 3.83, -.04, .04)
     for x in (-.65, .65): kasten(mteil("Laterne", "licht"), x - .16, x + .16, 3.85, 4.25, -.16, .16); kasten(t, x - .2, x + .2, 4.25, 4.33, -.2, .2)
@@ -839,23 +1008,25 @@ def stadt():
     zuf = random.Random(19); S = STRASSE; X = VX + HINTEN + .2
     # Häuserzeile des Stadions: innen mit eingebauter Tribüne, außen mit Tor zum Eckhof
     n, innen, _ = STADIONHAEUSER; b = 2 * X / n
-    for i in range(n): drin = abs(i - (n - 1) / 2) < innen / 2; haus(-X + (i + .5) * b, FRONT, 0, b, zuf, "Häuser des Stadions", tor=not drin, hinten=not drin, stadion=drin)
+    rundbau()
+    for i in range((n - innen) // 2, n): drin = abs(i - (n - 1) / 2) < innen / 2; haus(-X + (i + .5) * b, FRONT, 0, b, zuf, "Häuser des Stadions", tor=not drin, hinten=not drin, stadion=drin)
     halle(b * innen / 2)
     for sx in (-1, 1):
-        for a, c in zeile(X, X + 90, zuf):         # Nachbarn schließen ohne Lücke an; das erste Haus hat ein Tor zur Gasse
+        for a, c in zeile(X if sx > 0 else X + GASSE + HAUS_TIEFE, X + 90, zuf):         # Nachbarn: rechts ohne Lücke mit Tor zur Gasse, links macht die runde Ecke die Gasse frei
             haus(sx * (a + c) / 2, FRONT, 0, c - a, zuf, tor=a == X)
-        for a, c in zeile(-60, FRONT - HAUS_TIEFE - .3, zuf): haus(sx * (X + GASSE), (a + c) / 2, -90 * sx, c - a, zuf, "Häuser seitlich", voll=False)
+        for a, c in zeile(-60, FRONT - (HAUS_TIEFE + .3 if sx > 0 else 0), zuf): haus(sx * (X + GASSE), (a + c) / 2, -90 * sx, c - a, zuf, "Häuser seitlich", voll=False)
         for a, c in zeile(X + GASSE + HAUS_TIEFE + 4, X + 90, zuf): haus(sx * (a + c) / 2, KAI + UFER_AUS, 180, c - a, zuf, "Häuser seitlich", voll=False)
     for a, c in zeile(-X - 90, X + 90, zuf): haus((a + c) / 2, FRONT + STRASSE_BREITE, 180, c - a, zuf, "Gegenüber", voll=abs(a + c) < 150)
+    e = X + GASSE; fassade("Häuser seitlich", [(-e - HAUS_TIEFE * i / 4, FRONT + .05) for i in range(5)], teil("Häuser seitlich", "stein_a"), zuf, gauben=False)      # Giebel an der offenen Gasse
     # Boden
     W = X + 190; h0, h1 = VX + 2.4, VZ + 2.4; rampe = (VX, VX + 16, 35.6, 39.8); boden(teil("Stadt", "pflaster"), -X - GASSE, X + GASSE, KAI, FRONT, S, [(-h0, h0, -h1, h1), rampe, (-TUNNEL[0], TUNNEL[0], h1, VZ + TUNNEL[3])])
     for sx in (-1, 1): boden(teil("Stadt", "pflaster"), *sorted((sx * VX, sx * h0)), -h1, -VZ, S, [])
     for a, c, d, e in ((LX, h0, VZ, h1), (VX, h0, LZ, VZ)):
-        for sx in (-1, 1):
+        for sx in (1,):
             for sz in (1,):
                 q = (*sorted((sx * a, sx * c)), *sorted((sz * d, sz * e))); boden(teil("Stadt", "pflaster"), *q, S, [rampe])
     t = teil("Stadt", "beton")
-    for sx in (-1, 1):
+    for sx in (1,):
         for sz in (1,):
             kasten(t, sx * LX, sx * VX, 0, S + 1.0, sz * VZ, sz * (VZ + .2))
             if (sx, sz) == (1, 1): kasten(t, VX, VX + .2, 0, S + 1, LZ, rampe[2]); kasten(t, VX, VX + .2, 0, S + 1, rampe[3], VZ)
@@ -872,11 +1043,7 @@ def stadt():
             if i % 3: setze("Baum", x, S + .1, z, zuf.uniform(0, 1.5), 1)
             else: setze("Laterne", x, S + .1, z)
         if zuf.random() < .7: setze("Auto " + zuf.choice("abc"), x + 5, S, zuf.choice((f0 + 1.2, f1 - 1.2)))
-    # Eckhöfe zur Straße: Bäume zwischen den geraden Tribünen
-    for sx in (-1, 1):
-        for x, z in ((58, 48), (76, 47), (84, 56), (60, 60)): setze("Baum", sx * x, S, z, zuf.uniform(0, 1.5))
-        for x, z in ((60, 54), (83, 62)): setze("Laterne", sx * x, S, z)
-        kasten(teil("Stadt", "kiosk"), sx * 80, sx * 86, S, S + 3, 42, 45); kasten(teil("Stadt", "licht"), sx * 80.3, sx * 85.7, S + 1.1, S + 2.3, 45, 45.06)
+    park()
     # Bogengang im Stil der Häuser an den Gassen
     for s in ("Ost", "West"):
         l, r = TRIB[s]; n = round((r - l) / 3); a = (r - l) / n; w = {"Ost": math.pi / 2, "West": -math.pi / 2}[s]
@@ -905,7 +1072,7 @@ def stadt():
     # Menschen auf Straße, Uferweg und in den Höfen
     for _ in range(170):
         r = zuf.random(); x = zuf.uniform(-88, 88); z = zuf.uniform(FRONT + .8, f0 - 2) if r < .5 else zuf.uniform(KAI + 1, KAI + 6)
-        if r > .85: x, z = zuf.choice((-1, 1)) * zuf.uniform(65, 88), zuf.uniform(46, 63)
+        if r > .85: x, z = -zuf.uniform(93, 101), zuf.uniform(-20, 74)
         MENSCHEN.append((x, S + (.12 if r < .5 else 0), z, zuf.uniform(-3, 3)))
     for s in TRIB:
         for y in UMLAEUFE[s][1:]:
@@ -941,12 +1108,12 @@ def pack(l):
 
 
 def daten():
-    return dict(breite=FLUSS, strasse=STRASSE, wasser=WASSER, kai=KAI, front=FRONT, umlauf=UMLAUF, stock=TURM_BODEN, sitze=[pack(v) for k, v in SITZE.items() if k[1] in (0, 1)], gast=pack(SITZE[("Ost", "gast")]), vip=pack(SITZE[("Wasser", "vip")]), presse=pack(PRESSEPLATZ), steher=[pack(v) for v in STEHER.values() if v], rolli=[pack(v) for v in ROLLIS.values() if v], menschen=pack(MENSCHEN), bild=dict(a=ecke(-TURM_BILD[2] / 2, TURM[1] - .8), b=ecke(TURM_BILD[2] / 2, TURM[1] - .8), y=BILD_Y), schilder=SCHILDER, blick=[ecke(.8, TURM[1] + 1.0), ecke(3, TURM[2] - 1.2)], steh=UMLAEUFE["West"])
+    return dict(breite=FLUSS, strasse=STRASSE, wasser=WASSER, kai=KAI, front=FRONT, umlauf=UMLAUF, stock=TURM_BODEN, sitze=[pack(v) for k, v in SITZE.items() if k[1] in (0, 1)], gast=pack(SITZE[("Ost", "gast")]), vip=pack(SITZE[("Wasser", "vip")]), presse=pack(PRESSEPLATZ), park=pack(PARKGAESTE), bande=[[round(v, 3) for v in p] for p in BANDENWEG], bandenhoehe=BANDE[2], leinwand=LEINWAND, steher=[pack(v) for v in STEHER.values() if v], rolli=[pack(v) for v in ROLLIS.values() if v], menschen=pack(MENSCHEN), bild=dict(a=ecke(-TURM_BILD[2] / 2, TURM[1] - .8), b=ecke(TURM_BILD[2] / 2, TURM[1] - .8), y=BILD_Y), schilder=SCHILDER, blick=[ecke(.8, TURM[1] + 1.0), ecke(3, TURM[2] - 1.2)], steh=UMLAEUFE["West"])
 
 
 def zahlen():
     n = lambda *k: len(SITZE.get(k, [])); z = dict(tribuenen={s: dict(sitz=[n(s, r) for r in range(len(RAENGE[s]))], steh=len(STEHER[(s, 0)]), rolli=len(ROLLIS[(s, 0)]), vip=n(s, "vip"), gast=n(s, "gast")) for s in TRIB}); v = z["tribuenen"].values()
-    z["sitz"] = sum(sum(q["sitz"]) + q["vip"] + q["gast"] for q in v); z["steh"] = sum(q["steh"] for q in v); z["rolli"] = sum(q["rolli"] for q in v); z["summe"] = z["sitz"] + z["steh"] + z["rolli"]; z["presse"] = len(PRESSEPLATZ)
+    z["ecke"] = len(SITZE[("Ecke", 0)]); z["sitz"] = z["ecke"] + sum(sum(q["sitz"]) + q["vip"] + q["gast"] for q in v); z["steh"] = sum(q["steh"] for q in v); z["rolli"] = sum(q["rolli"] for q in v); z["summe"] = z["sitz"] + z["steh"] + z["rolli"]; z["presse"] = len(PRESSEPLATZ)
     z["gastrolli"] = sum(1 for _, _, u, _ in ROLLIS[("Ost", 0)] if gast("Ost", u)); z["gaeste"] = len(STEHER[("Ost", 0)]) + n("Ost", "gast") + z["gastrolli"]
     return z
 
@@ -1000,7 +1167,9 @@ def pruefen():
     for s, v in z["tribuenen"].items():
         n = GAENGE[s]; u, o = v["sitz"][0] + v["steh"] + v["rolli"], sum(v["sitz"][1:]) + v["gast"] + v["vip"]; w = GANG_STEH if steht(s) else GANG
         print(f"{s}: unten {u}, oben {o}; je Treppe unten rund {u / n:.0f} (fasst {w / 1.2 * 600:.0f}), oben {o / n:.0f} (fasst {GANG / 1.2 * 600:.0f}); Treppenläufe nötig {(u + o) / 600 * 1.2:.1f} m, vorhanden {TREPPEN[0] * TREPPEN[1] * TREPPEN[2]:.1f} m")
-    a = z["summe"] / 600 * 1.2; n, innen, je = STADIONHAEUSER; b = 2 * (VX + HINTEN + .2) / n; w = 2.6 * b / round(b / 3) / 3; print(f"Ausgänge nötig {a:.1f} m, vorhanden {innen * je} Portale mit {innen * je * w:.1f} m, {n - innen + 2} Tore mit {(n - innen + 2) * w:.1f} m und {2 * UFER_AUS:.0f} m am Ufer")
+    n = ECKRANG[0]; c = [1000 * ((D := RAND[0] + i * REIHE + .3) * (ECKRANG[1] + (i + 1) * ECKRANG[2] + 1.2) / (D + REIHE) - ECKRANG[1] - i * ECKRANG[2] - 1.2) for i in range(n - 1)]
+    print(f"Eckrang: {z['ecke']} Sitze, je Treppe zu jedem Zugang rund {z['ecke'] / ECKRANG[5] / 2:.0f} (fasst 600), Treppenläufe nötig {z['ecke'] / 500:.1f} m; Reserve Straße und West {38.4 - sum((sum(q['sitz']) + q['steh'] + q['rolli']) / 500 for q in (z['tribuenen']['Straße'], z['tribuenen']['West'])):.1f} m; C {min(c):.0f} bis {max(c):.0f} mm; Bande {sum(math.dist(p, q) for p, q in zip(BANDENWEG, BANDENWEG[1:])):.0f} m")
+    a = z["summe"] / 600 * 1.2; n, innen, je = STADIONHAEUSER; b = 2 * (VX + HINTEN + .2) / n; w = 2.6 * b / round(b / 3) / 3; print(f"Ausgänge nötig {a:.1f} m, vorhanden {innen * je + len(ECKPORTALE)} Portale mit {(innen * je + len(ECKPORTALE)) * w:.1f} m und {2 * UFER_AUS:.0f} m am Ufer")
     m = sum(1 for a in gaenge("Ost") if gast("Ost", a)); print(f"Gäste: {z['gaeste']} Plätze = {100 * z['gaeste'] / z['summe']:.1f} %, davon {len(STEHER[('Ost', 0)])} Stehplätze = {100 * len(STEHER[('Ost', 0)]) / z['steh']:.1f} % aller Stehplätze; je Treppe unten {len(STEHER[('Ost', 0)]) / m:.0f} (fasst 1200), oben {len(SITZE[('Ost', 'gast')]) / m:.0f} (fasst 600); Treppenläufe nötig {z['gaeste'] / 500:.1f} m, vorhanden {2 * TREPPEN[1] * TREPPEN[2]:.1f} m. Heimteil Ost je Treppe unten {z['tribuenen']['Ost']['sitz'][0] / (GAENGE['Ost'] - m):.0f}")
     print(f"Presse {z['presse']} Plätze (Bundesliga: 125 fest, bis zu 58 zusätzlich), Logen {LOGEN[0]} mit {z['tribuenen']['Wasser']['vip']} Plätzen; Ersatzbänke {2 * BANK[0]:.1f} m auseinander, Sitze {VZ + 1.0 - LZ:.1f} m von der Seitenlinie; erste Reihe hinter der Bank sieht über das Dach (2,06 m) hinweg ab {(HU[BANK[4]] + 1.2 - 2.06) and RAND[0] + 2.7 - (HU[BANK[4]] + 1.2) * (2.7 - .4) / (HU[BANK[4]] + 1.2 - 2.06):.1f} m vor der Seitenlinie; Tunnelrampe {100 * STRASSE / (TUNNEL[3] - 4):.1f} %")
     m = WESTKURVE[4]; k = (m[0] + MUNDLOCH[1] + m[1]) // 2 - 1; print("Westkurve, Personen je Treppe zum unteren und oberen Zugang:", round(z["steh"] / GAENGE["West"] * k / len(HW)), round(z["steh"] / GAENGE["West"] * (1 - k / len(HW))), "(fasst 1200)")
@@ -1063,6 +1232,15 @@ def svg_grundriss():
             R(a, a + b, FRONT - HALLE, FRONT, "#f3e6c6", "#8a7850")
             for k in range((n - STADIONHAEUSER[2]) // 2, (n + STADIONHAEUSER[2]) // 2): m = a + (k + .5) * b / n; R(m - 1.3, m + 1.3, FRONT - .7, FRONT + .3, "#fff")
         R(a, a + b, FRONT + STRASSE_BREITE, z1, "#cbb98f", "#8a7850")
+    rund = rundbau(); xs = rund[0][0]      # runde Ecke
+    P2 = lambda q, f, s="none", w=.2: o.append(f'<polygon points="{" ".join(f"{x:.2f},{z:.2f}" for x, z in q)}" fill="{f}" stroke="{s}" stroke-width="{w}"/>')
+    P2([(x0, FRONT + 5), (xs, FRONT + 5), (xs, FRONT - HAUS_TIEFE - .2), (x0, FRONT - HAUS_TIEFE - .2)], "#e6e0d5"); R(-X - GASSE, x0, 60, FRONT, "#cbb98f", "#8a7850"); bogen = lambda d: [eckpunkt(math.pi / 2 * i / 24, d) for i in range(25)]
+    P2(rund + bogen(HINTEN)[::-1], "#dcc48c", "#8a7850"); P2(bogen(0) + bogen(ECKRANG[0] * ECKRANG[3])[::-1], "#b9696a"); P2(bogen(ECKRANG[0] * ECKRANG[3]) + bogen(HINTEN)[::-1], "#9a9a98")
+    for k in range(ECKRANG[5]): (a, b_), (c, d) = (eckpunkt(math.pi / 2 * (k + .5) / ECKRANG[5], q) for q in (0, ECKRANG[0] * ECKRANG[3])); o.append(f'<line x1="{a:.2f}" y1="{b_:.2f}" x2="{c:.2f}" y2="{d:.2f}" stroke="#f4ead2" stroke-width="1.2"/>')
+    T(-71, 52, "Eckrang", 3.2, "#fff", 45)
+    R(52.7, 90.6, 41.6, FRONT - HAUS_TIEFE, "#a9c58b", "#5c7d3c"); lx, lz, lb = LEINWAND[:3]; R(lx - .5, lx + .3, lz - lb / 2, lz + lb / 2, "#111"); o.append('<circle cx="87" cy="49.5" r="3.3" fill="#f3e6c6" stroke="#8a7850" stroke-width=".2"/>'); [R(87, 89.6, z - 1.6, z + 1.6, "#b8332a") for z in (55.6, 60, 64)]
+    for k in (13.5, 16.5, 19.5, 22.5): o.append(f'<path d="M{lx + k * math.cos(.4):.2f} {lz - k * math.sin(.4):.2f}A{k} {k} 0 0 1 {lx + k * math.cos(.4):.2f} {lz + k * math.sin(.4):.2f}" fill="none" stroke="#6b4c10" stroke-width=".7"/>')
+    T(72, 45.2, "Stadionpark", 2.8); T(59, 54.3, "Leinwand", 1.7, "#222", 90); T(87, 50.2, "Bar", 1.9); T(83.3, FRONT + 4, "Eingang Park", 2)
     T(0, FRONT - 2.4, "Eingangshalle in den Häusern", 2.6)
     zi = -VZ - HINTEN_WASSER; p = uferbogen(-1)[::-1] + uferbogen(1); b = TURM[0] / 2; q = [ecke(-b, TURM[1]), (VX, ecke(-b, TURM[1])[1]), (VX, zi)]; q += [(-x, z) for x, z in q[::-1]]
     o.append(f'<polygon points="{" ".join(f"{x:.2f},{z:.2f}" for x, z in p + q)}" fill="#a9d8e6" stroke="#17475a" stroke-width=".4"/>')
@@ -1079,8 +1257,9 @@ def svg_grundriss():
     a = VZ + OBEN[2]; [R(q * .6, q * 14.4, a + PRESSE[0] * REIHE, a + UNTEN[0] * REIHE, "#1c5f86") for q in (-1, 1)]; R(-TUNNEL[0], TUNNEL[0], VZ - 2.6, VZ + 6.4, "#a3271d", "#fff"); R(VX, VX + HINTEN, GAST_AB - .3, GAST_AB + .3, "#fff")
     for q in (-1, 1): R(q * BANK[0], q * bank_ende(), VZ, VZ + 2.4, "#fff", "#222")
     for sx in (-1, 1):
-        o.append(f'<polygon points="{" ".join("%.2f,%.2f" % ecke(w, n, sx) for w, n in turm_form())}" fill="#5fa3b8" stroke="#17475a" stroke-width=".5"/>'); (a, b), (c, d) = ecke(-TURM_BILD[2] / 2, TURM[1] - .5, sx), ecke(TURM_BILD[2] / 2, TURM[1] - .5, sx); o.append(f'<line x1="{a:.2f}" y1="{b:.2f}" x2="{c:.2f}" y2="{d:.2f}" stroke="#111" stroke-width="1.4"/>'); T(*ecke(0, 24, sx), "Turm", 3.4, "#fff"); T(sx * 74, 56, "Eckhof", 3)
+        o.append(f'<polygon points="{" ".join("%.2f,%.2f" % ecke(w, n, sx) for w, n in turm_form())}" fill="#5fa3b8" stroke="#17475a" stroke-width=".5"/>'); (a, b), (c, d) = ecke(-TURM_BILD[2] / 2, TURM[1] - .5, sx), ecke(TURM_BILD[2] / 2, TURM[1] - .5, sx); o.append(f'<line x1="{a:.2f}" y1="{b:.2f}" x2="{c:.2f}" y2="{d:.2f}" stroke="#111" stroke-width="1.4"/>'); T(*ecke(0, 24, sx), "Turm", 3.4, "#fff")
     R(-LX, LX, -LZ, LZ, "#4f9a3a", "#fff", .4); o.append('<path d="M0 -34V34M-52.5 -20.16h16.5v40.32h-16.5M52.5 -20.16h-16.5v40.32h16.5" fill="none" stroke="#fff" stroke-width=".4"/><circle r="9.15" fill="none" stroke="#fff" stroke-width=".4"/>')
+    o.append(f'<polyline points="{" ".join(f"{x:.2f},{z:.2f}" for x, z in BANDENWEG)}" fill="none" stroke="#1c5f86" stroke-width=".6"/>')
     m = VZ + 20.6; T(-33, m, "Straßentribüne", 3.2, "#fff"); T(7.5, m + 5.4, "Presse", 2.6, "#fff"); T(0, -VZ - 32, "Wassertribüne", 3.2, "#fff"); T(0, -VZ - 17.6, "VIP-Logen", 2.4); T(0, VZ - 4, "Bänke und Tunnel", 2); T(VX + 21, -19, "Osttribüne", 3.2, "#fff", 90); T(VX + 20, 19, "Gäste: Sitze", 2.8, "#fff", 90); T(VX + 6, 19, "Gäste: Stehplätze", 2.6, "#222", 90); T(-VX - 20, -4, "Westkurve, nur Stehplätze", 3.2, "#222", -90); T(0, KAI + 5.6, "Uferweg", 2.6); T(0, -VZ - HINTEN_WASSER - 2.4, "Glasfront: Buden, Bars, Shops, Restaurant", 2.6, "#17475a")
     o.append(f'<line x1="{x0 + 4}" y1="{z0 + 6}" x2="{x0 + 24}" y2="{z0 + 6}" stroke="#222" stroke-width=".5"/>'); T(x0 + 14, z0 + 4.8, "20 m", 2.6); return "\n".join(o + ["</svg>"])
 
@@ -1102,7 +1281,7 @@ def svg_kurve():
 
 if __name__ == "__main__":
     for s in TRIB: tribuene(s)
-    logen(); gaestezaun(); pressetribuene(); tunnel(); spielfeld(); verbindungen(1); verbindungen(-1); turm(1); turm(-1); bauteile(); stadt(); wasserfront()
+    eckrang(); logen(); gaestezaun(); pressetribuene(); tunnel(); spielfeld(); verbindungen(1); verbindungen(-1); turm(1); turm(-1); bauteile(); stadt(); wasserfront()
     if "--pruefen" in sys.argv: pruefen(); sys.exit()
     g = glb(); (HIER / "Fussballstadion.glb").write_bytes(g); (HIER / "Fussballstadion Schnitt.svg").write_text(svg_schnitt(), encoding="utf-8"); (HIER / "Fussballstadion Grundriss.svg").write_text(svg_grundriss(), encoding="utf-8"); (HIER / "Fussballstadion Westkurve.svg").write_text(svg_kurve(), encoding="utf-8")
     v = HIER / "ansicht_vorlage.html"
