@@ -67,7 +67,7 @@ tags: [welt, lundharde]
 | Personen | 1031 |
 | Sagen | 7 |
 | Straßen und Plätze | 166 |
-| Vereine | 48 |
+| Vereine | 41 |
 
 Tabellen: [[Personen Lundharde.base]] · [[Bauwerke Lundharde.base]] · [[Feste Lundharde.base]] · [[Vereine Lundharde.base]]
 <!-- Ende erzeugt -->
