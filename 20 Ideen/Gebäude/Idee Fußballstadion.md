@@ -24,6 +24,8 @@ tags: [idee]
 
 „Bauen wir erstmal alles sichtbare fertig. An die beiden noch offenen Ecken kommt vom Spielfeld aus gesehen in die rechte Ecke ein durchgehender Rang mit Sitzplätzen. Die Tribüne soll von außen rund sein, keine Ecken haben. In den linken Eckhof machen wir einen kleinen Park, mit Bäumen, Grün, Sitzgelegenheiten, kleiner Bar und Imbissbuden und einer Videoleinwand (mit Zugang, kostet Eintritt dort.) Dann können wir auch schon die werbebande ums Spielfeld legen“ (Simon, 31.12.2026)
 
+„Lass uns die Übergänge von den Türmen zur Tribüne nach unten abwinkeln, so dass sie parallel zur Tribüne liegen. Lege sie so an, dass sie im Zweifel einen seichten kurvigen Übergang haben und nicht aprupt abfallen.“ (Simon, 31.12.2026)
+
 ## Stand
 Fest ist, was oben in Simons Worten steht. Alles andere stammt von Claude und trägt *(Entwurf)*. Dach und Flutlicht fehlen noch.
 
@@ -110,7 +112,9 @@ Darüber ist auch die Rückseite der Wassertribüne verglast. LED-Leisten laufen
 ## Türme *(Entwurf)*
 Zwei schlanke Glastürme mit gerundeten Ecken, je 16 × 24 m, rund 36 bis 39,5 m über der Straße, jetzt mit sechs Obergeschossen. Vorher waren sie rund 36 × 45 m groß. An jeder Geschossdecke läuft eine LED-Leiste.
 
-**Verbindung.** Verglaste Zwischenbauten schließen jeden Turm auf beiden Seiten an die Tribünen an. Ihre Böden liegen auf Höhe der Umläufe, an der Westkurve mit einer kleinen Rampe von 21 cm. Zur Wassertribüne sind es drei Ebenen, zur Ost- und Westtribüne zwei.
+**Verbindung.** Verglaste Zwischenbauten schließen jeden Turm auf beiden Seiten an die Tribünen an. Ihre Böden liegen auf Höhe der Umläufe, an der Westkurve mit einer kleinen Rampe von 21 cm. Zur Wassertribüne sind es drei Ebenen, zur Ost- und Westtribüne zwei. Der oberste Boden endet jeweils dort, wo unter dem schrägen Dach noch 2,35 m Höhe bleiben.
+
+**Dächer der Übergänge.** Sie sind aus Glas mit weißen Rippen und fallen parallel zu den Sitzreihen ab, rund 1,3 m über den Stufen. Oben und unten sind sie ausgerundet, zum Turm hin steigen sie in einem flachen Bogen um höchstens 2,2 m an.
 
 **Videowand.** Je Turm eine, 14,5 × 8,1 m, auf halber Höhe in der Seite zum Spielfeld. Aus den vier Geschossen darunter und darüber sieht man das ganze Spielfeld (nachgerechnet an drei Standorten je Geschoss). Die zwei Geschosse dahinter sehen nur zum Wasser.
 

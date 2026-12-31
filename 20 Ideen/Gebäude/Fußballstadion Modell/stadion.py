@@ -642,7 +642,32 @@ def wand(t, p, y0, y1):
     for i in range(len(p) - 1): (a, b), (c, d) = p[i], p[i + 1]; viereck(t, (a, f(y0, i), b), (c, f(y0, i + 1), d), (c, f(y1, i + 1), d), (a, f(y1, i), b))
 
 
-VERBINDUNG = OBERKANTE + 1.15      # so hoch reichen die verglasten Verbindungen zwischen Türmen und Tribünen
+UEBERGANG = (1.3, 1.15, 1.3, 2.2)      # Dach der Übergänge: Höhe über der Linie der Stufen, über der obersten Reihe, Maß der Ausrundungen, Anstieg zum Turm hin
+
+
+def uebergang(s):
+    """Rand des Übergangs zwischen Tribüne s und Turm als (Tiefe d, Abstand vom Ende der Tribüne), von vorn nach hinten."""
+    b = TURM[0] / 2; E = lambda w, n: ecke(w, n); Q = 12
+    if s == "Wasser":
+        zi = HINTEN_WASSER; x, z = E(-b, TURM[2]); u, d = x - VX, -VZ - z; c = u - (zi - d)
+        return [(-VZ - z, x - VX) for x, z in (E(-b, TURM[1]), E(-b, TURM[2]))] + [((1 - q) ** 2 * d + 2 * q * (1 - q) * zi + q * q * zi, (1 - q) ** 2 * u + 2 * q * (1 - q) * c) for q in (i / Q for i in range(1, Q + 1))]
+    r = TURM_RADIUS[1]; a0 = [E(b - r + r * math.cos(math.radians(45) * i / 4), TURM[2] - r + r * math.sin(math.radians(45) * i / 4)) for i in range(5)]; p0, p3 = a0[-1], (VX + HINTEN, -VZ)
+    a = [((1 - q) ** 3 * p0[0] + 3 * q * (1 - q) ** 2 * p0[0] + 3 * q * q * (1 - q) * p3[0] + q ** 3 * p3[0], (1 - q) * p0[1] + q * p3[1]) for q in (i / Q for i in range(1, Q + 1))]
+    return [(x - VX, -VZ - z) for x, z in [E(b, TURM[1]), *a0, *a]]
+
+
+def uebergang_dach(s, d, u):
+    """Höhe des Daches: parallel zur Neigung der Tribüne, oben und unten ausgerundet, zum Turm hin sanft ansteigend."""
+    q = RAENGE[s][-1]; st = q["H"][1] - q["H"][0]; h = q["H"][0] + (d - q["d"]) * st / q["tief"] + UEBERGANG[0]; weich = lambda a, b, r: (a + b + math.sqrt((a - b) ** 2 + r * r)) / 2
+    h = weich(h, LOGEN_DECKE + .3 if s == "Wasser" else UMLAUF[1] + 3.4, UEBERGANG[2]); h = -weich(-h, -(q["H"][-1] + UEBERGANG[1] + .2), UEBERGANG[2])
+    b = zwischen(UEBERGANG_RAND[s], d); k = min(1, u / b) if b > 1e-6 else 0
+    return h + min(UEBERGANG[3], .2 * b) * k * k * (3 - 2 * k)
+
+
+def turm_anschluss(w, n, sx):
+    """Höhe, in der das Dach des Übergangs an die Seite des Turms stößt."""
+    s = "Wasser" if w < 0 else "Ost" if sx > 0 else "West"; k = math.sqrt(.5)
+    return uebergang_dach(s, (n + TURM[0] / 2) * k, 99)
 
 
 def turm(sx):
@@ -650,12 +675,14 @@ def turm(sx):
     g = "Turm " + ("rechts" if sx > 0 else "links"); zuf = random.Random(5); S = STRASSE; ring = lambda r=0.0: [ecke(w, n, sx) for w, n in turm_form(r) + turm_form(r)[:1]]; form = turm_form(); T = ring(); dach = [turm_dach(n) for _, n in form + form[:1]]
     gl, ws, pr, led = teil(g, "glas"), teil(g, "weiss"), teil(g, "profil"), teil(g, "led")
     for i in range(len(T) - 1):                         # an den Seiten schließen unten die Verbindungen zu den Tribünen an
-        seite = abs(form[i][0] - (form + form[:1])[i + 1][0]) < .01; wand(gl, T[i:i + 2], VERBINDUNG if seite else S, dach[i:i + 2])
+        seite = abs(form[i][0] - (form + form[:1])[i + 1][0]) < .01; m = 14 if seite else 1
+        for k in range(m):
+            (w0, n0), (w1, n1) = (tuple(a + (b - a) * q / m for a, b in zip(form[i], (form + form[:1])[i + 1])) for q in (k, k + 1)); wand(gl, [ecke(w0, n0, sx), ecke(w1, n1, sx)], [turm_anschluss(w, n, sx) - .1 for w, n in ((w0, n0), (w1, n1))] if seite else S, [turm_dach(n0), turm_dach(n1)])
     for i in range(len(T) - 1):                         # schlanke Profile, auf den langen Seiten zusätzlich alle 1,6 m
         l = math.dist(T[i], T[i + 1]); m = max(1, round(l / 1.6))
         for k in range(m):
             if l < 1.2 and i % 2: continue
-            x, z, y = (a + (b - a) * k / m for a, b in ((T[i][0], T[i + 1][0]), (T[i][1], T[i + 1][1]), (dach[i], dach[i + 1]))); stab(pr, (x, VERBINDUNG if l > 12 else S, z), (x, y, z), .11)
+            x, z, y = (a + (b - a) * k / m for a, b in ((T[i][0], T[i + 1][0]), (T[i][1], T[i + 1][1]), (dach[i], dach[i + 1]))); (w0, n0), (w1, n1) = form[i], (form + form[:1])[i + 1]; stab(pr, (x, turm_anschluss(w0, n0 + (n1 - n0) * k / m, sx) if l > 12 else S, z), (x, y, z), .11)
     A, B, C = ring(.32), ring(.34), ring(-.25)
     for y in TURM_BODEN:                                # Deckenkanten als weiße Bänder mit LED-Leiste
         wand(ws, A, y - .42, y + .05); wand(led, B, y - .24, y - .10); vieleck(ws, A[:-1], y - .42); vieleck(teil(g, "boden"), A[:-1], y + .05); wand(teil(g, "stahl"), C, y + 1.02, y + 1.07)
@@ -705,19 +732,22 @@ def eckdeck(t, sx, y, vorn, innen, x0, x1, loecher=()):
         for (p, q), (u, v) in ([((z0, z1), (loch[2],) * 2), ((loch[3],) * 2, (w0, w1))] if loch else [((z0, z1), (w0, w1))]): viereck(t, (sx * a, y, p), (sx * b, y, q), (sx * b, y, v), (sx * a, y, u))
 
 
+UEBERGANG_RAND = {s: uebergang(s) for s in ("Wasser", "Ost", "West")}
+
+
 def verbindungen(sx):
     """Verglaste Gebäudeteile, die jeden Turm links und rechts mit den Tribünen verbinden, mit Böden auf Höhe der Umläufe."""
-    g = "Turm " + ("rechts" if sx > 0 else "links"); T = lambda f: teil(g, f); S, y1, y2 = STRASSE, UMLAUF[1], UMLAUF[2]; y3 = UMLAEUFE["Wasser"][3]; o = VERBINDUNG; E = lambda w, n: ecke(w, n); zi = -(VZ + HINTEN_WASSER); b = TURM[0] / 2; r = TURM_RADIUS[1]; zuf = random.Random(12)
+    g = "Turm " + ("rechts" if sx > 0 else "links"); T = lambda f: teil(g, f); S, y1, y2 = STRASSE, UMLAUF[1], UMLAUF[2]; y3 = UMLAEUFE["Wasser"][3]; E = lambda w, n: ecke(w, n); zi = -(VZ + HINTEN_WASSER); b = TURM[0] / 2; r = TURM_RADIUS[1]; zuf = random.Random(12)
     # zum Wasser: hinter der Glasfront, die Rückwand läuft im Bogen in die Stirnseite des Turms
     ziel = E(-b, TURM[2]); c = (ziel[0] - (ziel[1] - zi), zi); rueck = [((1 - q) ** 2 * VX + 2 * q * (1 - q) * c[0] + q * q * ziel[0], (1 - q) ** 2 * zi + 2 * q * (1 - q) * c[1] + q * q * ziel[1]) for q in (i / 10 for i in range(11))]
     vorn = uferbogen(1); innen = [(XG, zi), (VX - 1e-4, zi), (VX, E(-b, TURM[1])[1]), E(-b, TURM[1]), ziel]; treppe = (VX + 1.5, VX + 13.0, zi + 1.6, zi + 4.0)
     for y in (y1, y2):
         eckdeck(T("boden"), sx, y, vorn, innen, XG, ziel[0], [treppe] if y == y1 else ()); eckdeck(T("weiss"), sx, y - .38, vorn, innen, XG, ziel[0], [treppe] if y == y1 else ())
-    for f, y in (("boden", y3), ("weiss", y3 - .38), ("zink", o)): eckdeck(T(f), sx, y, rueck, innen[2:], VX, ziel[0])
     m = lambda p: [(sx * x, z) for x, z in p]
-    wand(T("glas"), m(rueck), y2, o)
-    for x, z in m(rueck)[::2]: stab(T("profil"), (x, y2, z), (x, o, z), .12)
-    p = m([(VX, E(-b, TURM[1])[1] - .4), E(-b, TURM[1])]); wand(T("glas"), p, 0, o)
+    H = lambda s, p: uebergang_dach(s, -VZ - p[1] if s == "Wasser" else p[0] - VX, p[0] - VX if s == "Wasser" else -VZ - p[1])
+    oben = [H("Wasser", p) for p in rueck]; wand(T("glas"), m(rueck), y2, oben)
+    for (x, z), h in list(zip(m(rueck), oben))[::2]: stab(T("profil"), (x, y2, z), (x, h, z), .12)
+    p = [(VX, E(-b, TURM[1])[1]), E(-b, TURM[1])]; wand(T("glas"), m(p), 0, [H("Wasser", q) for q in p])
     q = 32                                             # Treppe vom Ufer ins Obergeschoss, ohne Karte offen
     for i in range(math.ceil((y1 - S) / .18)):
         n = math.ceil((y1 - S) / .18); h = S + (y1 - S) * (i + 1) / n; u0, u1 = (treppe[0] + (treppe[1] - treppe[0]) * v / n for v in (i, i + 1)); kasten(T("treppe"), sx * u0, sx * u1, h - .3, h, treppe[2], treppe[3])
@@ -725,13 +755,29 @@ def verbindungen(sx):
     # zur Ost- oder Westtribüne: Außenwand vom gerundeten Turm in die Rückseite der Tribüne
     f = math.radians(45); a0 = [E(b - r + r * math.cos(f * i / 4), TURM[2] - r + r * math.sin(f * i / 4)) for i in range(5)]; p0, p3 = a0[-1], (VX + HINTEN, -VZ); aussen = [((1 - q) ** 3 * p0[0] + 3 * q * (1 - q) ** 2 * p0[0] + 3 * q * q * (1 - q) * p3[0] + q ** 3 * p3[0], (1 - q) * p0[1] + q * p3[1]) for q in (i / 8 for i in range(9))]
     form = [E(b, TURM[1] + 1), *a0, *aussen[1:], (VX + 13.4, -VZ)]; ty = UMLAEUFE["Ost" if sx > 0 else "West"]
-    for yt, y in ((ty[1], y1), (ty[2], y2)):
-        for f_, d in (("boden", 0), ("weiss", -.38)): vieleck(T(f_), m(form), lambda x, z: (yt if z > -VZ - .01 else y) + d)
-    vieleck(T("zink"), m(form), o); wand(T("glas"), m(aussen), S + 3.2, o); wand(T("glas"), m([(VX + 13.4, -VZ), E(b, TURM[1] + 1)]), 0, o)
-    for x, z in m(aussen)[::2]: stab(T("profil"), (x, S, z), (x, o, z), .12)
+    seite = "Ost" if sx > 0 else "West"; oben2 = [H(seite, p) for p in aussen]
+    for f_, d in (("boden", 0), ("weiss", -.38)): vieleck(T(f_), m(form), lambda x, z: (ty[1] if z > -VZ - .01 else y1) + d)
+    wand(T("glas"), m(aussen), S + 3.2, oben2); p = [(VX + 13.4, -VZ), E(b, TURM[1])]; wand(T("glas"), m(p), 0, [H(seite, q) for q in p])
+    for (x, z), h in list(zip(m(aussen), oben2))[::2]: stab(T("profil"), (x, S, z), (x, h, z), .12)
+    # Dächer aus Glas, parallel zur Neigung der Tribünen; die Böden darunter enden, wo die Kopfhöhe nicht mehr reicht
+    for s in ("Wasser", seite):
+        rand = UEBERGANG_RAND[s]; d0, d1 = rand[0][0], rand[-1][0]; ds = [d0 + (d1 - d0) * i / 30 for i in range(30)] + [d1 - .25, d1 - .08, d1]; nu = 10; G = lambda d, k: (d, k * zwischen(rand, d))
+        def O(q, dy=0.0): d, u = q; x, z = (VX + u, -VZ - d) if s == "Wasser" else (VX + d, -VZ - u); return sx * x, uebergang_dach(s, d, u) + dy, z
+        for a, c in zip(ds, ds[1:]):
+            for i in range(nu): viereck(T("glas"), *[O(G(d, k)) for d, k in ((a, i / nu), (c, i / nu), (c, (i + 1) / nu), (a, (i + 1) / nu))])
+            for k in (0, 1): p, q = O(G(a, k)), O(G(c, k)); viereck(T("weiss"), (p[0], p[1] - .5, p[2]), (q[0], q[1] - .5, q[2]), (q[0], q[1] + .1, q[2]), (p[0], p[1] + .1, p[2])); stab(T("weiss"), (p[0], p[1] + .1, p[2]), (q[0], q[1] + .1, q[2]), .22); stab(T("led"), (p[0], p[1] + .24, p[2]), (q[0], q[1] + .24, q[2]), .09)
+            for k in (.25, .5, .75): stab(T("weiss"), O(G(a, k), -.06), O(G(c, k), -.06), .13)
+            p, q = O(G(a, 0), -.5), O(G(c, 0), -.5); viereck(T("glas"), p, q, (q[0], q[1] - 1.5, q[2]), (p[0], p[1] - 1.5, p[2]))      # Glas bis hinunter auf die Wange der Tribüne
+        for d in ds[0:30:3]:
+            for i in range(nu): stab(T("weiss"), O(G(d, i / nu), -.08), O(G(d, (i + 1) / nu), -.08), .16)
+        y = y3 if s == "Wasser" else y2; yt = y3 if s == "Wasser" else ty[2]; f0 = next(d0 + i * .1 for i in range(400) if uebergang_dach(s, d0 + i * .1, 0) >= y + 2.35); fs = [f0 + (d1 - f0) * i / 24 for i in range(25)]
+        def B_(d, k, h): x, _, z = O(G(d, k)); return x, h + (yt - y) * (1 - k), z
+        for a, c in zip(fs, fs[1:]):
+            for f_, dy in (("boden", 0), ("weiss", -.38)): viereck(T(f_), B_(a, 0, y + dy), B_(c, 0, y + dy), B_(c, 1, y + dy), B_(a, 1, y + dy))
+        viereck(T("gelaender"), B_(f0, 0, y), B_(f0, 1, y), B_(f0, 1, y + 1.1), B_(f0, 0, y + 1.1)); viereck(T("weiss"), B_(f0, 0, y - .38), B_(f0, 1, y - .38), B_(f0, 1, y), B_(f0, 0, y)); stab(T("stahl"), B_(f0, 0, y + 1.1), B_(f0, 1, y + 1.1), .06)
     B = [(x + .3, z) for x, z in aussen]; B2 = [(x + .33, z) for x, z in aussen]; R = [(x + .2, z - .25) for x, z in rueck]; R2 = [(x + .22, z - .28) for x, z in rueck]
-    for y in (y1, y2, y3, o): wand(T("weiss"), m(B), y - .42, y + .05); wand(T("led"), m(B2), y - .24, y - .10)
-    for y in (y3, o): wand(T("weiss"), m(R), y - .42, y + .05); wand(T("led"), m(R2), y - .24, y - .10)
+    for y in (y1, y2, y3): wand(T("weiss"), m(B), y - .42, y + .05); wand(T("led"), m(B2), y - .24, y - .10)
+    for y in (y3,): wand(T("weiss"), m(R), y - .42, y + .05); wand(T("led"), m(R2), y - .24, y - .10)
     for y in (y1, y2, y3):
         for _ in range(5): MENSCHEN.append((sx * zuf.uniform(VX + 5, VX + 13), y, zuf.uniform(zi + 5.5, zi + 9), zuf.uniform(-3, 3)))
         if y < y3:
