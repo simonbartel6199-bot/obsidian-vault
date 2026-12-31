@@ -7,7 +7,7 @@ aliases: ["LU-P-00892"]
 alter: 52
 viertel: []
 organisation: []
-rolle: "Vorsitzender des Rudervereins Reetum"
+rolle: "Ruderverein Reetum"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde", "Stadtbuch_Reetum"]
@@ -18,13 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Vorsitzender des Rudervereins Reetum
+52 Jahre · Ruderverein Reetum
 
 ## Stichworte
+- Training dienstags und donnerstags abends, sonntags vormittags
+- Vorsitz: Henning Steert (52)
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Ruderverein Reetum]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Ruderverein Reetum]]
+- [[Vereinsbuch_der_Lundharde#Sport]]
 - [[Stadtbuch_Reetum#Vereine]]

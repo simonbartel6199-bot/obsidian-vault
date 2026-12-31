@@ -29,4 +29,3 @@ Baujahr: über den um **1200** entdeckten Solequellen · Stil: kleiner Kurbau, a
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-19 · Brunnenhaus · B]]
 - [[Stadtbuch_Nesborg#Kurpark und Landzunge]]
-- [[Vereinsbuch_der_Lundharde#Soleclub Nesborg]]

@@ -11,12 +11,13 @@ tags: [lundharde, stichwort, naturraum, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Am offenen Meer liegen Sandstrand und Dünen
+Sandstrand, Dünen, offene See
 
 ## Stichworte
+- Der Westersund verbindet Lundsee und offene Küste — flach, mit starker Strömung, weil zweimal am Tag das Wasser eines 150-km²-Sees hindurchmuss
 
 ## Verbunden mit
-- 
+- [[Lundsee]]
 
 ## Fundstellen
 - [[Natur_und_Wetter_der_Lundharde#Küste und Westersund]]

@@ -11,7 +11,7 @@ tags: [lundharde, stichwort, tier, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Er ist da, aber es gibt nur Gerüchte
+Es gibt Gerüchte
 
 ## Stichworte
 

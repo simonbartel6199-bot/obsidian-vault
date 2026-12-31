@@ -11,12 +11,12 @@ tags: [lundharde, stichwort, naturraum, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Der See ist 150 km² groß und führt Salzwasser mit Ebbe und Flut
+Der Wasseraustausch läuft über den Sund und ist begrenzt: Der See ist brackiger als die offene See und salziger als seine Zuflüsse
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Marienkirche (Reetum)]] · [[Brand von Nesborg (1683)]] · [[Stadtrecht Reetum (1252)]] · [[Querfahrt (Nesborg)]] · [[Querfahrt (Reetum)]] · [[Regatta des Segelclubs]] · [[Die Glocke von Fischerwerder]] · [[Vogelwerder]] · [[Segelverein Frederikskoog]]
+- [[Marienkirche (Reetum)]] · [[Brand von Nesborg (1683)]] · [[Stadtrecht Reetum (1252)]] · [[Querfahrt (Nesborg)]] · [[Querfahrt (Reetum)]] · [[Regatta des Segelclubs]] · [[Küste und Westersund]] · [[Die Glocke von Fischerwerder]] · [[Vogelwerder]]
 
 ## Fundstellen
 - [[Natur_und_Wetter_der_Lundharde#Der Lundsee]]

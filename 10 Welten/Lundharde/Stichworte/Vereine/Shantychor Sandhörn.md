@@ -12,15 +12,14 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Mitglieder: rund 25 Sänger
+Gasthaus am Kai
 
 ## Stichworte
-- Sitz: Gasthaus am Kai
-- Probe: dienstags
-- Wolfgang Todsen (64), Vorsitzender des Shantychors Sandhörn
+- Rund 25 Sänger, überwiegend Männer
+- Vorsitz: Wolfgang Todsen (64)
 
 ## Verbunden mit
 - [[Sandhörn]] · [[Wolfgang Todsen]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Shantychor Sandhörn]]
+- [[Vereinsbuch_der_Lundharde#Musik]]

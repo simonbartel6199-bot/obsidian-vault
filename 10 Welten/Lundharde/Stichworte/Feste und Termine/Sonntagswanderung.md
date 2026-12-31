@@ -19,7 +19,7 @@ Sommer, jeden zweiten Sonntag · Winter, einmal im Monat
 - seltener, gleicher Verein
 
 ## Verbunden mit
-- [[Holtum]] · [[Wanderverein Holtum]]
+- [[Holtum]]
 
 ## Fundstellen
 - [[Kreisterminkalender_der_Lundharde#05 · Holtum]]

@@ -11,9 +11,11 @@ tags: [lundharde, stichwort, tier, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Im Frühjahr blühen Buschwindröschen und Waldmeister, bevor das Laub sich schließt
+Rotbuche in Reinbestand
 
 ## Stichworte
+- Das Wild: Rotwild — der Große Buchenwald ist geschlossen genug für ein Rudel —, Rehwild überall, Schwarzwild in den Buchenmastjahren stark
+- Als Vögel Schwarzspecht, Hohltaube, Waldkauz, Schwarzstorch an den stillen Waldbächen und der Uhu in den Felsen des Heiligenbergs
 
 ## Verbunden mit
 - [[Fackelwanderung durchs Bergland (Holtum)]] · [[Fackelwanderung durchs Bergland (Osterlund)]] · [[Der Schwarze Bock]]

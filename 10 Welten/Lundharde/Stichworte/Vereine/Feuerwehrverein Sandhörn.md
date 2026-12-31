@@ -12,14 +12,13 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Mitglieder: 55
+Wache an der Dorfstraße
 
 ## Stichworte
-- Sitz: Feuerwache an der Dorfstraße (K-24)
-- Georg Prien (61), Vorsitzender des Feuerwehrvereins Sandhörn — war dreißig Jahre aktiv, fährt nicht mehr mit und macht die Kasse und das Feuerwehrfest.
+- 55 Mitglieder
 
 ## Verbunden mit
 - [[Sandhörn]] · [[Georg Prien]] · [[Dorfstraße]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Feuerwehrverein Sandhörn]]
+- [[Vereinsbuch_der_Lundharde#Feuerwehrverein]]

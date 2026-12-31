@@ -11,9 +11,10 @@ tags: [lundharde, stichwort, naturraum, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Der Große Buchenwald bedeckt das Bergland geschlossen, Rotbuche auf ganzer Fläche, in den feuchten Senken Erle und Esche
+Geschlossen bewaldet vom Großen Buchenwald — Rotbuche auf ganzer Fläche, in den feuchten Senken Erle und Esche
 
 ## Stichworte
+- An den Nordhängen fällt Steigungsregen, in den Höhenlagen liegt im Winter Schnee
 
 ## Verbunden mit
 - [[Buchenwald]]

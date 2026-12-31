@@ -7,7 +7,7 @@ aliases: ["LU-P-00946"]
 alter: 58
 viertel: []
 organisation: []
-rolle: "Vorsitzender des Fischereivereins Reetum"
+rolle: "selbst Fischer"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde", "Stadtbuch_Reetum"]
@@ -18,14 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Vorsitzender des Fischereivereins Reetum
+58 Jahre · selbst Fischer
 
 ## Stichworte
-- ist selbst Fischer
+- Rund 30 Mitglieder
+- Vorsitz: Falk Bahr (58), selbst Fischer
 
 ## Verbunden mit
-- [[Reetum]] · [[Fischereiverein Reetum]]
+- [[Fischereiverein Reetum]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Fischereiverein Reetum]]
+- [[Vereinsbuch_der_Lundharde#Sport]]
 - [[Stadtbuch_Reetum#Vereine]]

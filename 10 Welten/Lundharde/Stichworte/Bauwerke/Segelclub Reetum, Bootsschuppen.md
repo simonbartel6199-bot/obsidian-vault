@@ -27,4 +27,3 @@ Baujahr: frühes 20. Jahrhundert · Stil: Holzbau auf Pfählen, hafenüblich ges
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-56 · Segelclub Reetum, Bootsschuppen · C]]
 - [[Stadtbuch_Reetum#Was dort steht]]
-- [[Vereinsbuch_der_Lundharde#Segelclub Reetum]]

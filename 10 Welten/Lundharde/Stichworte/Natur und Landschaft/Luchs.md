@@ -11,9 +11,10 @@ tags: [lundharde, stichwort, tier, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Jeder kennt ihn, niemand hat ihn gesehen
+Es gibt Spuren im Schnee, zwei gerissene Rehe, die gefunden wurden — und Aufnahmen von Wildkameras, auf denen man nicht erkennt, ob es ein Luchs ist oder etwas Größeres
 
 ## Stichworte
+- Im Kreis wird darüber gestritten, und niemand kann es entscheiden
 
 ## Verbunden mit
 - [[Der Schwarze Bock]]

@@ -11,12 +11,12 @@ tags: [lundharde, stichwort, gewässer, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Die Nordau ist im Nordosten die zweite Verbindung zwischen See und offener Küste
+Zweite Verbindung zwischen See und offener Küste im Nordosten
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Anglerverein Nordau, Bootsschuppen (Nesborg)]] · [[Anglerverein Nordau]]
+- [[Anglerverein Nordau, Bootsschuppen (Nesborg)]]
 
 ## Fundstellen
 - [[Natur_und_Wetter_der_Lundharde#Die Nordau]]

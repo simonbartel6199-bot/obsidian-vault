@@ -7,7 +7,7 @@ aliases: ["Reinhard Mauer", "LU-P-00842"]
 alter: 68
 viertel: []
 organisation: []
-rolle: "Vorsitzender des Denkmalschutzvereins Reetum"
+rolle: "Denkmalschutzverein; gehört nicht zur Verwaltung und ist an jedem Verfahren beteiligt"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde", "Politisches_Netz_der_Lundharde", "Stadtbuch_Reetum"]
@@ -18,15 +18,15 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-68 Jahre · Vorsitzender des Denkmalschutzvereins Reetum
+68 Jahre · Denkmalschutzverein; gehört nicht zur Verwaltung und ist an jedem Verfahren beteiligt
 
 ## Stichworte
-- Reinhard Mauer (68), Vorsitzender des Denkmalschutzvereins Reetum
+- Reinhard Mauer (68)
 
 ## Verbunden mit
-- [[Reetum]] · [[Denkmalschutzverein Reetum]]
+- [[Denkmalschutzverein Reetum]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Denkmalschutzverein Reetum]]
+- [[Vereinsbuch_der_Lundharde#Bewahren]]
 - [[Politisches_Netz_der_Lundharde#3.1 · Die Akteure]]
 - [[Stadtbuch_Reetum#Vereine]]

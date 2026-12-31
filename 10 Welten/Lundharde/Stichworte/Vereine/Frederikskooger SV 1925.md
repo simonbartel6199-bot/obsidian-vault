@@ -12,18 +12,14 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Die Jugend spielt gemeinsam mit Langby
+Sportplatz am Ortsrand
 
 ## Stichworte
-- Gegründet: 1925
-- Mitglieder: 140
-- Sitz: Sportplatz am Ortsrand
-- Training: dienstags und donnerstags abends
-- Liga: siebte Liga
-- Cornelis de Jong (51), Vorsitzender des Frederikskooger SV 1925
+- 140 Mitglieder
+- Keine Rivalität — einfach drei Mannschaften in derselben Liga
 
 ## Verbunden mit
-- [[Frederikskoog]] · [[Cornelis de Jong]] · [[Langby]]
+- [[Frederikskoog]] · [[Cornelis de Jong]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Frederikskooger SV 1925]]
+- [[Vereinsbuch_der_Lundharde#Sport]]

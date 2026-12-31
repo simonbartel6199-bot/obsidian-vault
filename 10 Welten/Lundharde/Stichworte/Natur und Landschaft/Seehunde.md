@@ -11,12 +11,12 @@ tags: [lundharde, stichwort, tier, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Seehunde liegen an den Stränden, an die keine Menschen kommen, im Westteil von Bakenoog und bei Ebbe auf der Bakenplate
+An den Stränden ohne Menschen — Bakenoogs Westteil, die Bakenplate bei Ebbe — liegen Seehunde, verlässlich und in Zahl
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Bakenoog]]
+- 
 
 ## Fundstellen
 - [[Natur_und_Wetter_der_Lundharde#Seehunde]]

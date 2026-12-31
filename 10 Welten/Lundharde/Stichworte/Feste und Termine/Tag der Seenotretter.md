@@ -18,7 +18,7 @@ Letzter Sonntag im Juli
 - Inselhafen, DGzRS-Station; bundesweiter Aktionstag, Vorführungen, Besichtigung des Kreuzers, Förderverein sammelt
 
 ## Verbunden mit
-- [[Bakendorp]] · [[Förderverein der Seenotretter Bakendorp]]
+- [[Bakendorp]]
 
 ## Fundstellen
 - [[Kreisterminkalender_der_Lundharde#04 · Bakendorp]]

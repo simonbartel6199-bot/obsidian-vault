@@ -30,4 +30,3 @@ Baujahr: 17. Jahrhundert, solange Frederikskoog Zollfreiheit hatte · Stil: Back
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-14 · Alte Waage · B]]
 - [[Dorfbuch_Frederikskoog#Bauten am Ort]]
-- [[Vereinsbuch_der_Lundharde#Hollandsche Kring Frederikskoog]]

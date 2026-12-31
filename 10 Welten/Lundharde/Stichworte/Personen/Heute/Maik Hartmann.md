@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Trainer der ersten Mannschaft
+49 Jahre
 
 ## Stichworte
+- Trainer: Maik Hartmann (49)
 
 ## Verbunden mit
-- 
+- [[Ben Hahn]] · [[David Heller]] · [[Emil Horn]] · [[Henri Jäger]] · [[Joel Klein]] · [[Jona Koch]] · [[Jonathan Lang]] · [[Julius Becker]] · [[Leo Ludwig]] · [[Lian Mayer]] · [[Linus Mohr]] · [[Lio Otto]] · [[Louis Pohl]] · [[Mats Richter]] · [[Matteo Sauer]] · [[Noah Fuchs]] · [[Oskar Schmid]] · [[Paul Schneider]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Nesborger FK 1911]]
+- [[Vereinsbuch_der_Lundharde#Sport]]

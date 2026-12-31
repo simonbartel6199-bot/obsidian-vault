@@ -11,12 +11,14 @@ tags: [lundharde, stichwort, naturraum, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Die Insel besteht aus Dünen und Salzwiesen
+Dünen und Salzwiesen
 
 ## Stichworte
+- Die Salzwiesen stehen regelmäßig unter Wasser; hier wächst, was Salz verträgt — Queller, Strandaster, Andel
+- Vorgelagert die Bakenplate, eine Sandbank, die bei jeder Flut untergeht
 
 ## Verbunden mit
-- [[Inselhafen Bakendorp]] · [[Ratsapotheke (Reetum)]] · [[Seehunde]] · [[Das Sturmlicht]]
+- [[Inselhafen Bakendorp]] · [[Ratsapotheke (Reetum)]] · [[Das Sturmlicht]]
 
 ## Fundstellen
 - [[Natur_und_Wetter_der_Lundharde#Bakenoog]]

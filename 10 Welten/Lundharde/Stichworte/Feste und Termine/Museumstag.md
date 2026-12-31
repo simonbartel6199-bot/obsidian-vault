@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 - Brand- und Feuerwehrmuseum am Sande; alle historischen Fahrzeuge stehen auf dem Platz, die Handdruckspritze wird vorgeführt
 
 ## Verbunden mit
-- [[Nesborg]] · [[Brand- und Feuerwehrmuseum (Nesborg)]] · [[Museumsverein Nesborg]]
+- [[Nesborg]] · [[Brand- und Feuerwehrmuseum (Nesborg)]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#Oktober]]

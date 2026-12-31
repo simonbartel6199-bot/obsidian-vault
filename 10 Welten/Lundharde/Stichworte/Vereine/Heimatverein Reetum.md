@@ -12,15 +12,14 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Er trägt mit der Stadt das Stadtmuseum und das Handelsmuseum, führt durch beide Häuser, macht Sonderausstellungen und gibt ein Jahrheft heraus
+Stadtmuseum
 
 ## Stichworte
-- Mitglieder: rund 60
-- Sitz: Stadtmuseum (R-15)
-- Dörte Krohn (63), Vorsitzende des Heimatvereins Reetum
+- Rund 60 Mitglieder
+- Träger von Stadtmuseum und Handelsmuseum gemeinsam mit der Stadt, organisiert Führungen und Sonderausstellungen, gibt ein Jahrheft heraus — nach demselben Muster wie der Nesborger Heimatverein, nur mit zwei Museen statt einem
 
 ## Verbunden mit
 - [[Reetum]] · [[Dörte Krohn]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Heimatverein Reetum]]
+- [[Vereinsbuch_der_Lundharde#Bewahren]]

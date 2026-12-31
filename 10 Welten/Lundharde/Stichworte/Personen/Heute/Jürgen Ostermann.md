@@ -7,7 +7,7 @@ aliases: ["LU-P-00894"]
 alter: 63
 viertel: []
 organisation: []
-rolle: "Vorsitzender des Eisenbahnvereins Reetum"
+rolle: "Eisenbahnverein Reetum"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde", "Stadtbuch_Reetum"]
@@ -18,14 +18,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-63 Jahre · Vorsitzender des Eisenbahnvereins Reetum
+63 Jahre · Eisenbahnverein Reetum
 
 ## Stichworte
-- ist pensionierter Lokführer
+- Vorsitz: Jürgen Ostermann (63)
 
 ## Verbunden mit
-- [[Reetum]] · [[Eisenbahnverein Reetum]]
+- [[Eisenbahnverein Reetum]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Eisenbahnverein Reetum]]
+- [[Vereinsbuch_der_Lundharde#Bewahren]]
 - [[Stadtbuch_Reetum#Vereine]]

@@ -30,4 +30,3 @@ Baujahr: Wiederaufbau nach der Sturmflut 1962 · Stil: Zweckbau, Hafenanlage · 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-03 · Inselhafen Bakendorp · B]]
 - [[Inselbuch_Bakenoog#Der Inselhafen]]
-- [[Vereinsbuch_der_Lundharde#Förderverein der Seenotretter Bakendorp]]

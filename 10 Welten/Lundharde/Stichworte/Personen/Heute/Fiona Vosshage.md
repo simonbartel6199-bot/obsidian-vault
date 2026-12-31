@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - **Kantorin Susanne Klang (44)** leitet weiterhin die Marienkantorei
 
 ## Verbunden mit
-- [[Reetum]] · [[Jasper Buhrmann]] · [[Finn Isernhagen]] · [[Susanne Klang]] · [[Marienkantorei]]
+- [[Reetum]] · [[Jasper Buhrmann]] · [[Finn Isernhagen]] · [[Susanne Klang]]
 
 ## Fundstellen
 - [[Gemeindebuch_der_Lundharde#05 · Marienkirche (Reetum) und die Außenstelle Nesborg]]

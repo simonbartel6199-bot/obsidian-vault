@@ -11,9 +11,10 @@ tags: [lundharde, stichwort, gewässer, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Grüppen sammeln das Wasser der Marsch, Sielzüge führen es zu den Sielen
+Grüppen sammeln das Wasser der Marsch, Sielzüge führen es zu den Sielen, die es bei Ebbe hinauslassen und bei Flut schließen
 
 ## Stichworte
+- Ohne dieses Netz wäre die halbe Marsch nass
 
 ## Verbunden mit
 - [[Marsch]]

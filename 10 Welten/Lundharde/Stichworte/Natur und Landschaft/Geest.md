@@ -11,10 +11,10 @@ tags: [lundharde, stichwort, naturraum, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Der Sandboden ist nährstoffarm und durchlässig, was hier wächst, wächst langsam
+Sandböden, nährstoffarm, durchlässig
 
 ## Stichworte
-- Heide bleibt nur Heide, wenn sie beweidet oder gepflegt wird
+- Die Heide ist keine Natur, sondern ein Zustand: Ohne Beweidung oder Pflege wird sie in wenigen Jahrzehnten wieder Wald
 
 ## Verbunden mit
 - [[Westerfeld]]
