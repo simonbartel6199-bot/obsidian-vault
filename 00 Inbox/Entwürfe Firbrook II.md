@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**32 Entwürfe, 55 offene Punkte in 13 Dateien.**
+**32 Entwürfe, 52 offene Punkte in 12 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -86,17 +86,6 @@ dokumentart: arbeit
 | III · Wesen | 143 | offen | *(offen)* |
 | V · Herkunft und Familie | 151 | offen | *(offen)* |
 
-## Bände/Hausbuch_Turoldgasse_9.md (6)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Hausbuch Turoldgasse 9 | 14 | offen | **Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht *(offen)* · 4 Räume im Detail *(offen)* · 5 Terrasse und Garten *(o |
-| Steckbrief *(Entwurf)* | 18 | Entwurf | ## Steckbrief *(Entwurf)* |
-| Steckbrief *(Entwurf)* | 23 | offen | / **Wohnfläche** / *(offen)* / |
-| Steckbrief *(Entwurf)* | 25 | offen | / **Zimmerzahl** / *(offen)* / |
-| 1 · Grundstück *(Entwurf)* | 34 | Entwurf | ## 1 · Grundstück *(Entwurf)* |
-| 2 · Architektur *(Entwurf)* | 54 | Entwurf | ## 2 · Architektur *(Entwurf)* |
-
 ## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (6)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -117,6 +106,15 @@ dokumentart: arbeit
 | Charlène Keogh | 26 | Entwurf | *(Entwurf)* |
 | I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
 | VII · Eigenheiten | 70 | offen | *(offen)* |
+
+## Bände/Hausbuch_Turoldgasse_9.md (4)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Hausbuch Turoldgasse 9 | 14 | offen | **Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail *(offen)* · 5 Terrasse und Garten *(offen)*. |
+| Steckbrief | 23 | Entwurf | / **Wohnfläche** / rund 136 m² *(Entwurf)* / |
+| Steckbrief | 25 | Entwurf | / **Zimmerzahl** / 4 Zimmer, dazu Küche, Bad, Gäste-WC und eine Kammer *(Entwurf)* / |
+| 3 · Grundriss und Flächenübersicht *(Entwurf)* | 78 | Entwurf | ## 3 · Grundriss und Flächenübersicht *(Entwurf)* |
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 
@@ -146,12 +144,6 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Adressen | 441 | offen | / Bestattungshaus Marechal / Haworthstraße, Hausnummer *(offen)* / |
-
-## Bände/Vollprofil_Fiora_Lozano.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| VI · Wohnen | 151 | offen | **Adresse.** Turoldgasse 9. **Grundriss** *(offen)* |
 
 ## Bände/Vollprofil_Simon_Bartel.md (1)
 
