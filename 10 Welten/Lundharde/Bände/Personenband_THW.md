@@ -100,7 +100,7 @@ Wie bei den Wehren gibt es drei Kreise, je nachdem, wie eng jemand mit dem Verba
 
 **Udo Quandt (49), Maschinist.** Hausmeister an der Gesamtschule Reetum. Mittelgroß, Halbglatze, ruhiges Auftreten. Fährt den MLW 4 und den LKW LBW gleich sicher.
 
-**Heidrun Tadsen (33), Helferin.** Physiotherapeutin in Sandhörn. Schlank, dunkler Pferdeschwanz, energischer Blick. War beim Hochwasser vor einigen Jahren als Anwohnerin betroffen und trat danach ein.
+**Heidrun Tadsen (33), Helferin.** Physiotherapeutin in Sandhörn. Schlank, dunkler Pferdeschwanz, energischer Blick. War beim Hochwasser vor einigen Jahren als Anwohnerin betroffen und trat danach ein. Ansprechpartnerin im Verband nach schweren Einsätzen.
 
 **Viktor Berndsen (27), Helfer.** Rohrleger, Geselle in einem Betrieb in Langby. Drahtig, blondes Haar kurz geschoren, unauffälliges Gesicht. Ist bei jeder Übung als Erster im Wasser.
 
@@ -124,7 +124,7 @@ Wie bei den Wehren gibt es drei Kreise, je nachdem, wie eng jemand mit dem Verba
 
 **Guido Krohn (45), Maschinist.** Motorenschlosser in Nesborg. Untersetzt, Glatze, kräftige Unterarme. Wartet die Außenborder des MzAB in seiner Freizeit, obwohl das niemand von ihm verlangt.
 
-**Edda Neumann (29), Helferin.** Studiert Wasserbau, pendelt zur Hochschule für Ozeanografie. Schlank, hellbraunes Haar zum Zopf, aufmerksamer Blick. War beim ersten Übungstag sofort Feuer und Flamme.
+**Edda Neumann (29), Helferin.** Studiert Wasserbau, pendelt zur Hochschule für Ozeanografie. Schlank, hellbraunes Haar zum Zopf, aufmerksamer Blick. War beim ersten Übungstag sofort Feuer und Flamme. Leitet die Jugendgruppe.
 
 **Peter Clausen (41), Helfer.** Fischer in Bakendorp. Kräftig, wettergegerbtes Gesicht, graue Bartstoppeln. Kennt jede Strömung um die Insel.
 
@@ -175,7 +175,7 @@ Wie bei den Wehren gibt es drei Kreise, je nachdem, wie eng jemand mit dem Verba
 
 **Gudrun Wiechmann (48), Helferin.** Bauunternehmerin, eigener Kleinbetrieb in Holtum. Drahtig, kurzes graumeliertes Haar, energischer Blick. Ist die Einzige der Gruppe, die den kleinen Radlader lieber fährt als den großen.
 
-**Ferdi Volquardsen (34), Helfer.** Zimmerer in Langby. Groß, dunkler Vollbart, ruhiges Auftreten. Stützt jede Wand, als wäre es sein eigenes Haus.
+**Ferdi Volquardsen (34), Helfer.** Zimmerer in Langby. Groß, dunkler Vollbart, ruhiges Auftreten. Stützt jede Wand, als wäre es sein eigenes Haus. Hilft in der Jugendgruppe.
 
 ### Erweiterter Kern
 

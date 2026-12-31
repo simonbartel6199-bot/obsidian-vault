@@ -24,6 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Studiert Wasserbau, pendelt zur Hochschule für Ozeanografie
 - Schlank, hellbraunes Haar zum Zopf, aufmerksamer Blick
 - War beim ersten Übungstag sofort Feuer und Flamme
+- Leitet die Jugendgruppe
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Hochschule für Ozeanografie (Reetum)]]

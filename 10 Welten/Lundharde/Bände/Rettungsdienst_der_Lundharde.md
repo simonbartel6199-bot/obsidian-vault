@@ -14,14 +14,14 @@ Karte und Gebäude: [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], Klinikum 
 | Feld | Angabe |
 |---|---|
 | **Träger** | Landkreis Lundharde |
-| **Durchführung** | DRK-Kreisverband Lundharde, mit eigenem Personal und eigenen Fahrzeugen |
+| **Durchführung** | DRK-Kreisverband Lundharde, mit eigenem Personal und eigenen Fahrzeugen · auf Bakenoog die Inselverwaltung |
 | **Finanzierung** | Der Kreis trägt die Kosten, für die Wasserrettung ebenso |
 | **Wer über Anschaffungen entscheidet** | der Kreis mit seiner Bedarfsplanung, das DRK stellt die Fahrzeuge |
 | **Zuständigkeitsgebiet** | der ganze Landkreis |
 | **Standorte** | Rettungswache Reetum, Rettungswache Nesborg, Fahrzeuge in Frederikskoog, Langby, Sandhörn und Bakendorp, sechs Standorte der Wasserrettung |
-| **Personalstärke** | rund 75 Beschäftigte in Reetum und rund 60 in Nesborg · Wasserrettung 6 Hauptamtliche, rund 40 Saisonkräfte, 8 Ehrenamtliche |
+| **Personalstärke** | rund 75 Beschäftigte in Reetum und rund 60 in Nesborg · 6 Beschäftigte der Inselverwaltung auf Bakenoog · Wasserrettung 6 Hauptamtliche, rund 40 Saisonkräfte, 8 Ehrenamtliche |
 | **Fahrzeuge** | 33 im Rettungsdienst, 13 bei der Wasserrettung |
-| **Gründung** | *(offen)* |
+| **Gründung** | 1975, Auftrag des Kreises an den DRK-Kreisverband |
 | **Rufname** | Rotkreuz, mit der 1 für Reetum und der 2 für Nesborg |
 
 **Leitung vor Ort:** Aike Bohnsack in Reetum, Nadine Köster in Nesborg.
@@ -29,6 +29,10 @@ Karte und Gebäude: [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], Klinikum 
 ---
 
 ## 2 · Geschichte
+
+**1962 · Nach der Sturmflut.** Bewohner von Bakenoog werden nach Reetum ausgeflogen. Helferinnen und Helfer des DRK nehmen sie dort auf und versorgen sie.
+
+**1975 · Der Auftrag des Kreises.** Der Kreis beauftragt den DRK-Kreisverband mit dem Rettungsdienst. Vorher fuhr das DRK nur Krankentransporte.
 
 **Die 1990er Jahre · Die Wache in Reetum.** Am Klinikum vor dem Nissentor entsteht die Rettungswache als Zweckbau, einer der wenigen modernen Bauten der Stadt.
 
@@ -40,8 +44,6 @@ Karte und Gebäude: [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], Klinikum 
 
 **Die Wasserrettung** hat das DRK hauptamtlich übernommen.
 
-*(offen)*: seit wann das DRK den Rettungsdienst fährt, und seit wann die Wasserrettung.
-
 ---
 
 ## 3 · Struktur
@@ -52,7 +54,7 @@ Karte und Gebäude: [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], Klinikum 
 |---|---|---|
 | **Rettungswache Reetum** | Aike Bohnsack | Notfälle und Krankentransport, besetzt auch Langby und Frederikskoog |
 | **Rettungswache Nesborg** | Nadine Köster | Notfälle und Krankentransport, besetzt auch Sandhörn |
-| **Bakendorp** | *(offen)* | KTW und NEF mit eigenem Personal auf der Insel, geführt bei der Inselverwaltung |
+| **Bakendorp** | Inselverwaltung Bakenoog | KTW und NEF mit eigenem Personal auf der Insel, fachlich und dienstlich bei der Inselverwaltung |
 | **Wasserrettung** | Andrea Schmidt für Reetum, Markus Fischer für Nesborg | Aufsicht an den Badestellen |
 
 ### Disposition
@@ -65,20 +67,38 @@ Beide Wachen arbeiten rund um die Uhr im Schichtbetrieb. Die Besatzung ist je Sc
 
 Die Notärztinnen und Notärzte fahren im **Rendezvous-System** mit dem NEF. In Reetum kommen sie aus dem Klinikum, in Nesborg aus Praxen und aus dem MVZ.
 
+**Auf Bakenoog** ist der KTW tagsüber besetzt, nachts haben die Beschäftigten Rufbereitschaft von zu Hause. Das NEF fährt die Inselärztin Dr. Christiane Momsen selbst. Sie ist fast immer auf der Insel. Fehlt sie doch einmal, schickt das Klinikum Reetum eine Vertretung, die für diese Zeit auf der Insel wohnt.
+
 ### Führungsdienste
 
 | Rolle | Wer | Vertretung |
 |---|---|---|
-| **Wachleitung Reetum** | Aike Bohnsack | *(offen)* |
-| **Wachleitung Nesborg** | Nadine Köster | *(offen)* |
+| **Wachleitung Reetum** | Aike Bohnsack | Jutta Rathmann |
+| **Wachleitung Nesborg** | Nadine Köster | Ralf Tietjen |
 | **Organisatorische Leitung (OrgL)** | Jutta Rathmann und Ralf Tietjen im Wechsel | sie vertreten einander |
 | **Leitender Notarzt (LNA)** | Dr. Christiane Ziemer und Dr. Bernhard Oltmann | sie vertreten einander |
+| **Standortleitung Wasserrettung** | Andrea Schmidt in Reetum, Markus Fischer in Nesborg | sie vertreten einander |
 
 OrgL und LNA bilden bei größeren Lagen zusammen die medizinisch-taktische Einsatzleitung. Der OrgL beurteilt die Lage aus Sicht des Rettungsdienstes, richtet Verletztenablage, Behandlungsplätze, Sammelstelle und Bereitstellungsräume ein, plant das Personal und organisiert den Abtransport.
 
 ### Woraus sich die Stärke ergibt
 
-*(offen)*: Mindestbesetzung je Fahrzeug und Schicht mit Ausfallreserve.
+Eine Kraft leistet nach Urlaub, Krankheit und Fortbildung rund 1.600 Stunden im Jahr. Ein Platz rund um die Uhr braucht damit 5,5 Kräfte, ein Platz mit zwölf Stunden am Tag 2,7 und ein Platz mit zehn Stunden an Werktagen 1,6. RTW, KTW und NKTW fahren zu zweit, NEF und First Responder brauchen je eine Kraft.
+
+| Was besetzt ist | Reetum | Kräfte | Nesborg | Kräfte |
+|---|---|---|---|---|
+| **RTW, rund um die Uhr** | 4, davon je einer in Langby und Frederikskoog | 44 | 3, davon einer in Sandhörn | 33 |
+| **RTW, 12 Stunden am Tag** | keiner | 0 | 1 | 5,4 |
+| **NEF, rund um die Uhr** | 1 | 5,5 | 1 | 5,5 |
+| **First Responder, 12 Stunden am Tag** | 2, Langby und Frederikskoog | 5,4 | keiner | 0 |
+| **NKTW, 12 Stunden am Tag** | 1 | 5,4 | 1 | 5,4 |
+| **KTW an Werktagen** | 3 | 9,4 | 2 | 6,2 |
+| **Transportzentrale an Werktagen** | 1 Platz | 1,6 | 1 Platz | 1,6 |
+| **Wachleitung** | | 1 | | 1 |
+| **Springer** | | 2,7 | | 2 |
+| **Zusammen** | | **rund 75** | | **rund 60** |
+
+Die übrigen Fahrzeuge sind Reserve oder werden bei Bedarf von Springern besetzt, auch ITW, KTW 4×4 und 4-Tragen-KTW. Nesborg hat tagsüber einen RTW mehr, weil jede Fahrt ins Klinikum über die B 1 hin und zurück mehr als eine Stunde kostet.
 
 ---
 
@@ -150,13 +170,13 @@ Die Container halten die Ausrüstung bereit, bei Bedarf fährt der Nesborger Pic
 
 | Ort | Fahrzeug | Typ |
 |---|---|---|
-| Frederikskoog | RTW | *(offen)* |
+| Frederikskoog | RTW | WAS 500 RTW Typ C, 5 t |
 | Frederikskoog | First Responder | BMW X3 xDrive20d |
 | Langby | RTW | TIGIS N20 mit Wechselkoffer-System |
 | Langby | First Responder | BMW X3 xDrive20d |
 | Sandhörn | RTW | WAS 500 RTW Typ C, 5 t |
 | Bakendorp | KTW | WAS 500 E-KTW VSAV auf Iveco eDaily, elektrisch |
-| Bakendorp | NEF | *(offen)* |
+| Bakendorp | NEF | RDF-tec auf Mercedes eVito, elektrisch |
 
 **Der E-KTW in Bakendorp** hat 140 kW, eine Batterie mit 74 kWh, davon 70 nutzbar, und fährt 120 km/h. Auf der Insel reicht die Reichweite, und kein Diesel muss mit der Fähre kommen. VSAV steht für den französischen Standard *Véhicule de Secours et d'Assistance aux Victimes*, nach dem das Fahrzeug gebaut ist. Der Koffer besteht aus Aluminium-Polyurethan-Sandwichpaneelen mit wasserabweisender Beschichtung und getönten Scheiben. Seitlich hat er eine Drehtür mit Trittstufe, hinten Doppelflügeltüren, die sich um 90 und 270 Grad öffnen, links ein beleuchtetes Außenstaufach. Vorn und hinten sitzt je ein Warnbalken, die Sirene hat ein Feuerwehr-Signalhorn. Boden und Möbel sind aus PVC, damit sie sich leicht desinfizieren lassen, dazu kommen seitliche Staufächer und ein Dachstaufach.
 
@@ -170,7 +190,7 @@ Die Container halten die Ausrüstung bereit, bei Bedarf fährt der Nesborger Pic
 
 ### Warum genau diese Ausstattung
 
-**GW San und 4-Tragen-KTW** stehen in Nesborg, weil die Stadt auch bei der Feuerwehr den Schwerpunkt Katastrophenschutz trägt. Der 4-Tragen-KTW holt Verletzte aus Hochwasser, Waldbrand und unwegsamem Gelände und übergibt sie außerhalb der Gefahrenzone. **Die Fahrzeuge in den Dörfern** verkürzen die Anfahrt. **Auf Bakenoog** fährt der KTW elektrisch, weil Diesel mit der Fähre kommen müsste. **Die Quads** der Wasserrettung kommen durch Strand und Dünen.
+**GW San und 4-Tragen-KTW** stehen in Nesborg, weil die Stadt auch bei der Feuerwehr den Schwerpunkt Katastrophenschutz trägt. Der 4-Tragen-KTW holt Verletzte aus Hochwasser, Waldbrand und unwegsamem Gelände und übergibt sie außerhalb der Gefahrenzone. **Die Fahrzeuge in den Dörfern** verkürzen die Anfahrt. **Auf Bakenoog** fahren KTW und NEF elektrisch, weil Diesel mit der Fähre kommen müsste. **Die Quads** der Wasserrettung kommen durch Strand und Dünen.
 
 ---
 
@@ -182,7 +202,7 @@ Die Container halten die Ausrüstung bereit, bei Bedarf fährt der Nesborger Pic
 |---|---|---|
 | **Rettungswache Reetum** | rund 75 | Notfallsanitäterinnen und Notfallsanitäter, Rettungssanitäter, Rettungshelfer im Krankentransport, Wachleitung, Transportzentrale |
 | **Rettungswache Nesborg** | rund 60 | wie in Reetum |
-| **Bakendorp** | *(offen)* | eigenes Personal für KTW und NEF |
+| **Bakendorp** | 6 | Beschäftigte der Inselverwaltung für den KTW; das NEF fährt die Inselärztin |
 | **Wasserrettung, ganzjährig** | 6 | zwei Standortleitungen, vier Kräfte für Material, Boote und Ausbildung |
 | **Wasserrettung, Mai bis September** | rund 40 | Rettungsschwimmerinnen und Rettungsschwimmer im Wechseldienst |
 | **Wasserrettung Bakendorp** | 8 | ehrenamtlich |
@@ -266,17 +286,19 @@ Auf den Wachen arbeiten Notfallsanitäterinnen und Notfallsanitäter, Rettungssa
 
 Einen Facharzt für Notfallmedizin gibt es nicht, die Notfallmedizin ist eine Zusatzbezeichnung neben dem Facharzt.
 
-*(offen)*: wo ausgebildet wird und wer die Praxisanleitung macht.
+**Notfallsanitäter werden.** Die Schule ist eine Berufsfachschule außerhalb des Kreises, die Auszubildenden besuchen sie blockweise. Die Praxis lernen sie auf beiden Rettungswachen und im Klinikum Reetum. Die Praxisanleitung haben Jonas Wieck in Reetum und Ralf Tietjen in Nesborg.
 
 ---
 
 ## 8 · Nachwuchs
 
+In Reetum und in Nesborg beginnen jedes Jahr je zwei Auszubildende und je zwei Freiwillige.
+
 Über ein **Freiwilliges Soziales Jahr** beim DRK kommen junge Leute auf die Wache Nesborg. Thea Kollmar ist dort Rettungssanitäterin geworden und danach über den Hof zur Feuerwehr gewechselt.
 
 Die Wasserrettung braucht jedes Jahr rund 40 Saisonkräfte für Mai bis September.
 
-*(offen)*: Jugendrotkreuz, Zahl der Auszubildenden, Quereinstieg.
+Im **Jugendrotkreuz** sind rund 40 Kinder und Jugendliche von 6 bis 18 Jahren, mit je einer Gruppe in Reetum und in Nesborg.
 
 ---
 
@@ -309,7 +331,11 @@ Die Wasserrettung überwacht vor allem die Badestellen und sorgt dafür, dass je
 
 ## 10 · Belastung und Nachsorge
 
-*(offen)*
+**Gleich danach.** Nach einem schweren Einsatz spricht die Besatzung auf der Wache darüber. Wer nicht weiterfahren kann, wird abgelöst.
+
+**In den Tagen danach.** Rieke Ohlrogge ist für beide Wachen die Ansprechpartnerin aus dem Kollegenkreis. Sie arbeitet in Reetum und fährt gelegentlich in Nesborg mit.
+
+**Notfallseelsorge.** Pastorin Annette Fahretoft in Reetum und Pfarrer Klemens Brockhaus in Nesborg kümmern sich um Angehörige und um die Einsatzkräfte im ganzen Kreis, auch um Feuerwehr, Polizei und THW.
 
 ---
 
@@ -320,8 +346,6 @@ Die Wasserrettung überwacht vor allem die Badestellen und sorgt dafür, dass je
 **Das Brett an der Wand.** In der Halle hängen die Koordinaten der Landeplätze und die Übergabepunkte. Beachtet werden sie nur in den Nächten, in denen der Hubschrauber gebraucht wird.
 
 **„Das Gefühl für die Lage“.** Aike Bohnsack fährt noch selbst Schichten, weil sie sonst „das Gefühl für die Lage verliert“. Inzwischen zitieren den Satz alle auf der Wache.
-
-*(offen)*: Feste, Ehrungen, Einstand und Abschied.
 
 ---
 
@@ -357,9 +381,10 @@ Rot trägt auch der Zugführer der Feuerwehr, dort aber als Koller auf der Einsa
 | **Kreisverwaltung** | Träger, Bedarfsplanung, Bestellung von OrgL und LNA; der Rettungsdienst sitzt im Katastrophenschutzstab | |
 | **Integrierte Leitstelle** | vergibt alle Notfälle | Krankentransporte vergibt das DRK selbst |
 | **Feuerwehr** | in Nesborg im selben Haus; das Löschboot bringt Patienten über den See; Behandlungsplatz mit dem Abrollbehälter ManV/BHP 50 | Rieke Ohlrogge und Ralf Tietjen gehören zugleich zur Wehr, Thore Cordes springt vom Reetumer Hauptamt auf der Rettungswache ein |
-| **Klinikum** | stellt die Reetumer Notärzte und beide Leitenden Notärzte | |
+| **Klinikum** | stellt die Reetumer Notärzte und beide Leitenden Notärzte, vertritt die Inselärztin, bildet mit aus | |
 | **MVZ und Praxen** | stellen die Nesborger Notärzte | |
-| **Inselverwaltung Bakenoog** | führt KTW und NEF der Insel | |
+| **Inselverwaltung Bakenoog** | stellt Personal und Leitung für KTW und NEF der Insel | |
+| **Kirchen** | Notfallseelsorge für Angehörige und Einsatzkräfte | |
 | **Nesborger Rathaus** | | Der Umzug an den Stadtrand ist vom Tisch, weil Nadine Köster ihn verhindert hat. Allem, was von oben kommt, misstraut sie. |
 | **Kreispolizei** | ihre Boote leisten der Wasserrettung Amtshilfe, auf der offenen See wie auf dem Lundsee | |
 | **Seenotretter** | der Kreuzer auf Bakenoog übernimmt Patienten, wenn der Hubschrauber nicht fliegt; an Bord versorgt sie Rettungssanitäter Martin S. Horn | |

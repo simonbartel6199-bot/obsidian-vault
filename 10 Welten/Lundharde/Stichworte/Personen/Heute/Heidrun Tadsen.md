@@ -24,6 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Physiotherapeutin in Sandhörn
 - Schlank, dunkler Pferdeschwanz, energischer Blick
 - War beim Hochwasser vor einigen Jahren als Anwohnerin betroffen und trat danach ein
+- Ansprechpartnerin im Verband nach schweren Einsätzen
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Sandhörn]]

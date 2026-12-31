@@ -24,6 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Zimmerer in Langby
 - Groß, dunkler Vollbart, ruhiges Auftreten
 - Stützt jede Wand, als wäre es sein eigenes Haus
+- Hilft in der Jugendgruppe
 
 ## Verbunden mit
 - [[THW-Kreisverband Lundharde]] · [[Langby]]

@@ -117,7 +117,7 @@ Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettu
 | 3/57-1 | GW-Boot | 2012 |
 | 3/53-1 | GW-L 1 | k. A. |
 | 3/65-1 | WLF 18/5900 | k. A. |
-| — | RTW, First Responder (BMW X3) | — |
+| — | RTW (WAS 500 Typ C), First Responder (BMW X3) | — |
 
 ### Langby — Kennung 4
 
@@ -149,7 +149,7 @@ Alle Einsatzfahrzeuge und Boote des Kreises an einer Stelle — Feuerwehr, Rettu
 | 6/47-1 | MLF | k. A. |
 | 6/19-1 | KLEF | 2017 |
 | 6/23-1 | TLF 16/25 | k. A. — ältestes Fahrzeug der Insel |
-| — | KTW (E-KTW VSAV), NEF — kein RTW, kein Krankenhaus | — |
+| — | KTW (E-KTW VSAV), NEF (RDF-tec auf Mercedes eVito) — kein RTW, kein Krankenhaus | — |
 
 ### Holtum — Kennung 7
 

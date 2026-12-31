@@ -14,12 +14,12 @@ Personen: [[Personenband_THW|Personenband THW]] · Fahrzeuge aller Organisatione
 | Feld | Angabe |
 |---|---|
 | **Träger** | der Bund, das THW ist eine Bundesanstalt |
-| **Finanzierung** | *(offen)* |
+| **Finanzierung** | Der Bund bezahlt Fahrzeuge, Gerät und Unterkunft · ein kleiner Förderverein sammelt Spenden, vor allem für die Jugendgruppe |
+| **Wer über Anschaffungen entscheidet** | der Bund, über kleinere Ausgaben der Ortsbeauftragte |
 | **Zuständigkeitsgebiet** | der ganze Landkreis, auf Anforderung |
 | **Standort** | Unterkunft südlich von Reetum |
 | **Personalstärke** | überschlägig 90 bis 110 Helferinnen und Helfer, alle ehrenamtlich |
 | **Fahrzeuge** | 20 Fahrzeuge, Boote und Anhänger |
-| **Gründung** | *(offen)* |
 
 **Frank Oldenburg (54), Ortsbeauftragter** — Elektromeister in Langby, führt den Kreisverband seit neun Jahren.
 
@@ -28,8 +28,6 @@ Personen: [[Personenband_THW|Personenband THW]] · Fahrzeuge aller Organisatione
 ## 2 · Geschichte
 
 Die Fachgruppen sind nicht alle gleich alt. Karl-Heinz Jessen führt die Bergungstaucher seit 2014 und tauchte schon, bevor es im THW eine eigene Fachgruppe dafür gab. Egon Freerks war schon dabei, als es die Örtliche Gefahrenabwehr noch nicht gab.
-
-*(offen)*: Gründung des Verbands, frühere Unterkünfte, der Einsatz, der ihn verändert hat, und das älteste erhaltene Gerät.
 
 ---
 
@@ -64,15 +62,23 @@ Alle tun ihren Dienst im Ehrenamt. Sie kommen aus dem ganzen Kreis, niemand muss
 
 ### Führungsdienste
 
-Christiane Redlich vertritt Frank Oldenburg.
-
-*(offen)*: wer in den Fachgruppen die Gruppenführung vertritt.
+Christiane Redlich vertritt Frank Oldenburg. Fehlt in einer Fachgruppe die Gruppenführung, übernimmt die Truppführung. In der Örtlichen Gefahrenabwehr vertritt Gönke Speckmann, weil Sievert Zöllner auf Bakenoog von der Fähre abhängt.
 
 ### Woraus sich die Stärke ergibt
 
 Sieben Fachgruppen in üblicher Gruppenstärke und der OV-Stab ergeben überschlägig 90 bis 110 Helferinnen und Helfer. 42 gehören zum harten Kern, 36 zum erweiterten, der Rest zum losen.
 
-*(offen)*: Mindestbesetzung je Fahrzeug und Ausfallreserve.
+Damit eine Einheit ausrücken kann, braucht sie mindestens:
+
+| Einheit | Mindestens |
+|---|---|
+| **Bergungsgruppe** | 9 |
+| **Örtliche Gefahrenabwehr** | 9 |
+| **Die übrigen fünf Fachgruppen** | je 6, zusammen 30 |
+| **OV-Stab** | 4 |
+| **Zusammen** | **52** |
+
+Im Ehrenamt kommt nie jeder. Deshalb ist jede Stelle doppelt besetzt, das ergibt rund 104 Leute.
 
 ---
 
@@ -88,7 +94,7 @@ Sieben Fachgruppen in üblicher Gruppenstärke und der OV-Stab ergeben überschl
 
 **Gelände.** Zum Üben gibt es ein Trümmerfeld, ein Wasserbecken für das Mehrzweckarbeitsboot und eine kleine Rampe.
 
-*(offen)*: Adresse, Baujahr und Platz auf der Karte.
+*(offen)*: Adresse und Platz auf der Karte.
 
 ---
 
@@ -254,7 +260,15 @@ Erweiterter Kern: Broder Freerks, Osterlund · Hanne Thies, Reetum · Jes Uken, 
 
 Erweiterter Kern: Nis Onnen, Frederikskoog · Gisa Peters, Langby · Jörgen Tychsen, Holtum · Bärbel Wessels, Nesborg · Egon Freerks, Osterlund · Traute Loose, Sandhörn.
 
-*(offen)*: wer tagsüber nicht verfügbar ist.
+### Tagsüber nicht verfügbar
+
+| Grund | Wer |
+|---|---|
+| **Wohnt auf Bakenoog, abhängig von der Fähre** | Peter Clausen, Gonne Nissen, Sievert Zöllner, Kai Everts, Jytte Grothmann, Jarne Prien, Gesa Lüders, Jes Uken |
+| **Arbeitet auf Bakenoog** | Vera Karstens |
+| **Unterwegs auf dem Lundsee** | Corinna Gronwald |
+
+Bei einem Einsatz auf Bakenoog sind die neun von der Insel dafür die Ersten vor Ort.
 
 ---
 
@@ -266,21 +280,21 @@ Christiane Redlich plant die Ausbildung aller sieben Fachgruppen, im OV-Stab ist
 
 Bei den Tauchern wartet Volkmar Wilkens den Kompressor des TKW selbst, ohne eigene Ausbildung dafür.
 
-*(offen)*: Grundausbildung, Lehrgänge und ihre Dauer.
+**Grundausbildung.** Wer neu kommt, macht zuerst eine Grundausbildung von rund 80 Stunden. Neben den Dienstabenden dauert sie etwa ein halbes Jahr und endet mit einer Prüfung. Bis dahin fahren Neue nicht mit in den Einsatz.
+
+**Danach** gehen sie in eine der sieben Fachgruppen und lernen dort das Gerät. Taucher, Bootsführer und Kranfahrer brauchen zusätzlich eigene Lehrgänge.
 
 ---
 
 ## 8 · Nachwuchs
 
-Der Verband hat eine **Jugendgruppe**. Das Schlauchboot darf auch sie fahren. Antje Claussen, Lehrerin an der Gesamtschule Reetum, bringt jedes Jahr eine neue Schulklasse zur Besichtigung mit.
+Der Verband hat eine **Jugendgruppe** mit rund 25 Kindern und Jugendlichen von 10 bis 17 Jahren. Edda Neumann leitet sie, Ferdi Volquardsen hilft ihr. Sie trifft sich alle zwei Wochen am Freitagnachmittag an der Unterkunft und darf auch das Schlauchboot fahren. Mit 18 wechselt etwa die Hälfte zu den Erwachsenen. Antje Claussen, Lehrerin an der Gesamtschule Reetum, bringt jedes Jahr eine neue Schulklasse zur Besichtigung mit.
 
 Drei kamen über ein eigenes Erlebnis dazu:
 
 - **Bodo Junker** sah beim Sturmflutgedenken zu, sprach danach mit einem Helfer und trat noch in derselben Woche ein.
 - **Vera Karstens** wusste bei einem Stromausfall auf Bakenoog selbst nicht weiter und meldete sich zwei Wochen später an.
 - **Heidrun Tadsen** war als Anwohnerin vom Hochwasser betroffen.
-
-*(offen)*: Größe, Alter und Leitung der Jugendgruppe.
 
 ---
 
@@ -301,13 +315,17 @@ Das THW kommt auf Anforderung. Abgestimmt wird über die Integrierte Leitstelle 
 | **Nachteinsatz** | Örtliche Gefahrenabwehr | Beleuchtungsfahrzeug |
 | **Kleine Hilfe an Straßen, Verkehrsunfall** | Örtliche Gefahrenabwehr | THV-Kombi |
 
-*(offen)*: Zeiten bis zum Ausrücken.
+**Ausrücken.** Der PKW OV mit der Führung fährt nach rund 20 Minuten los, die erste Fachgruppe nach 45 bis 60 Minuten, weil die Helfer erst zur Unterkunft fahren müssen.
 
 ---
 
 ## 10 · Belastung und Nachsorge
 
-*(offen)*
+**Am selben Abend.** Nach einem schweren Einsatz spricht die Gruppe an der Unterkunft darüber, bevor alle nach Hause fahren.
+
+**Im Verband** ist Heidrun Tadsen die Ansprechpartnerin. Sie war selbst vom Hochwasser betroffen und ist deshalb eingetreten.
+
+**Von außen.** Bei sehr schweren Einsätzen kommt ein Nachsorgeteam des THW-Landesverbands. Die Notfallseelsorge des Kreises, Pastorin Annette Fahretoft und Pfarrer Klemens Brockhaus, ist auch für das THW da.
 
 ---
 
@@ -317,15 +335,13 @@ Das THW kommt auf Anforderung. Abgestimmt wird über die Integrierte Leitstelle 
 
 | Dienst | Wann | Was |
 |---|---|---|
-| **Dienstabend** | mittwochs, alle zwei Wochen | nach Fachgruppen oder gemischt |
-| **Großübung** | einmal im Monat, samstags | mehrere Fachgruppen zusammen, oft mit realistischem Szenario |
+| **Dienstabend** | mittwochs in den ungeraden Kalenderwochen, ab 19:30 Uhr | nach Fachgruppen oder gemischt |
+| **Großübung** | 2. Samstag im Monat, ab 9 Uhr | mehrere Fachgruppen zusammen, oft mit realistischem Szenario |
 | **Übung mit der Feuerwehr** | 2. Wochenende im Mai | Feuerwehr und THW trainieren einmal im Jahr gemeinsam |
 
 ### Kleine Gewohnheiten
 
 Frank Oldenburg moderiert jede Versammlung selbst, auch die unbequemen. Anke Riedel bringt immer Kaffee mit. Nis Onnen hat für jedes Fahrzeug einen Spitznamen. Torben Wichmann schärft jedes Werkzeug seiner Gruppe, bevor es jemand vermisst, und Jörgen Tychsen ist als Letzter startklar, aber nie zu spät.
-
-*(offen)*: Feste, Ehrungen, Einstand und Abschied, Ehrenabteilung.
 
 ---
 
@@ -353,7 +369,9 @@ Die FGr Wassergefahren trägt dazu Rettungswesten, die FGr Bergungstaucher Trock
 | **Weiß** | Abschnittsleiter |
 | **Grün** | Fachberater |
 
-*(offen)*: Farbe und Beschriftung der Fahrzeuge.
+### Fahrzeuge
+
+Die Fahrzeuge sind ultramarinblau (RAL 5002) mit weißer Schrift.
 
 ---
 
@@ -366,3 +384,51 @@ Die FGr Wassergefahren trägt dazu Rettungswesten, die FGr Bergungstaucher Trock
 | **Deichverband** | die Taucher sichern den Deich von unten | |
 | **Hochschule für Ozeanografie** | Meeresbiologin Franka Reimers-Ohlsen verbindet Forschung und Fachgruppe | Wasserbaustudentin Edda Neumann pendelt dorthin |
 | **Wasserstraßen- und Schifffahrtsamt** | Britt-Marie Ockens fährt dort als Bootsführerin | sie kennt den Grund des Westersunds |
+
+---
+
+## 14 · Übungskalender
+
+**Zweck:** die Dienstabende und Großübungen des Kreisverbands vom 1. Januar bis 31. Dezember 2027. Dienstabend ist mittwochs in den ungeraden Kalenderwochen, Großübung am 2. Samstag im Monat. An Feiertagen ist kein Dienst.
+
+| Datum | Tag | Dienst | Zeit | Ort | Übung |
+|---|---|---|---|---|---|
+| 06.01.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Jahresunterweisung |
+| 09.01.2027 | Samstag | Großübung | ab 9:00 | Unterkunft | Stromausfall bei Frost: Netzersatzanlage und Beleuchtung |
+| 20.01.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Stiche und Bunde |
+| 03.02.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Abstützen |
+| 13.02.2027 | Samstag | Großübung | ab 9:00 | Trümmerfeld | Retten aus einem eingestürzten Haus |
+| 17.02.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Holz- und Steinbearbeitung |
+| 03.03.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Pumpenkunde |
+| 13.03.2027 | Samstag | Großübung | ab 9:00 | Bardau | Pumpen bei Hochwasser |
+| 17.03.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Sandsäcke und Verbau |
+| 31.03.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Funk |
+| 10.04.2027 | Samstag | Großübung | ab 9:00 | Lundsee | Boote ins Wasser, Arbeitsboot und Kran |
+| 14.04.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Bootsdienst |
+| 28.04.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Rettungswesten und Mann über Bord |
+| 08.05.2027 | Samstag | Übung mit der Feuerwehr | ab 9:00 | Übungsgelände der Feuerwehr | Gemeinsame Übung mit den Wehren, erster Tag |
+| 09.05.2027 | Sonntag | Übung mit der Feuerwehr | ab 9:00 | Übungsgelände der Feuerwehr | Gemeinsame Übung mit den Wehren, zweiter Tag |
+| 12.05.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Auswertung der Übung mit der Feuerwehr |
+| 26.05.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Erste Hilfe |
+| 09.06.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Motorsäge |
+| 12.06.2027 | Samstag | Großübung | ab 9:00 | Großer Buchenwald | Wege räumen nach Sturm |
+| 23.06.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Ziehen mit der Seilwinde |
+| 07.07.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Die Tauchgruppe zeigt ihr Gerät |
+| 10.07.2027 | Samstag | Großübung | ab 9:00 | Inselhafen Bakendorp | Übersetzen von Gerät und Versorgung der Insel |
+| 21.07.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Fachgruppen für sich |
+| 04.08.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Aufbau der Vorführung für den Tag der offenen Wache |
+| 14.08.2027 | Samstag | Großübung | ab 9:00 | Feuerwache Reetum | Vorführung am Tag der offenen Wache |
+| 18.08.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Verkehrsabsicherung |
+| 01.09.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Deichkunde |
+| 11.09.2027 | Samstag | Großübung | ab 9:00 | Deich bei Norderhavn | Deichsicherung mit den Tauchern |
+| 15.09.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Erkundung |
+| 29.09.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Radlader und Stapler |
+| 09.10.2027 | Samstag | Großübung | ab 18:00 | Unterkunft | Nachtübung mit dem Beleuchtungsfahrzeug |
+| 13.10.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Lichtmast im Dunkeln |
+| 27.10.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Netzersatzanlage |
+| 10.11.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Schneeketten und Winterbetrieb |
+| 13.11.2027 | Samstag | Großübung | ab 9:00 | Osterlund | Eingeschneites Dorf: Räumen und Strom |
+| 24.11.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Fachgruppen für sich |
+| 08.12.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Gerätepflege |
+| 11.12.2027 | Samstag | Großübung | ab 9:00 | Unterkunft | Prüfung der Fahrzeuge und Geräte |
+| 22.12.2027 | Mittwoch | Dienstabend | ab 19:30 | Unterkunft | Jahresausklang |
