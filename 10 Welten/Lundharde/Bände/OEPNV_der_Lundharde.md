@@ -215,157 +215,39 @@ Morgens kommen so die Kinder aus **Frederikskoog, Holtum und Osterlund nach Reet
 
 **Geschäftsführer: Manfred Jessen (54).** Rund 280 Beschäftigte an Bord der fünf Schiffe (Decks-, Maschinen- und Servicepersonal), rund 20 an Land in Verwaltung, Buchung und Terminaldienst. Eigenständig, keine Konzernanbindung — der einzige größere Reeder des Kreises neben der Hafengesellschaft selbst.
 
-#### Kattegat — Autofähre nach Dänemark
-
-| | |
+| Land | Schiffe |
 |---|---|
-| **Maße** | 160,33 × 27,10 m, Tiefgang 6,00 m |
-| **Antrieb** | Diesel-elektrischer Hybrid, 4× Rolls-Royce Bergen B33:45L (2×3.600 kW, 2×5.400 kW), 18.000 kW gesamt, 2 Verstellpropeller |
-| **Kapazität** | 2.000 Passagiere, 500 Pkw |
-
-#### Skagerrak — Autofähre nach Dänemark
-
-| | |
-|---|---|
-| **Maße** | 211,3 × 25,8 m, Tiefgang 6,7 m |
-| **Antrieb** | 4× Wärtsilä 9L46, je 9.600 kW, 38.400 kW gesamt, 2 Rolls-Royce-KaMeWa-Propeller, 27 kn |
-| **Kapazität** | 2.315 Passagiere, 750 Pkw |
-
-#### Öresund und Nordwind — Autofähren nach Schweden
-
-| | |
-|---|---|
-| **Maße** | 200,2 × 29,0 m, Tiefgang 6,2 m |
-| **Antrieb** | 4× MAN B&W 8L48/60, je 7.240 kW, 28.960 kW gesamt, 21 kn |
-| **Kapazität** | 600 Passagiere, 500 Pkw, 150 Kabinen |
-
-**Zwei baugleiche Schwesterschiffe**, im Wechsel auf derselben Linie.
-
-#### Fjordkönigin — Autofähre nach Norwegen
-
-| | |
-|---|---|
-| **Maße** | 240 × 29,9 m, Tiefgang 6,2 m |
-| **Antrieb** | 4× MAN B&W 9L40/54, je 6.480 kW, ~26.000 kW gesamt, 22 kn, 2 Propeller |
-| **Kapazität** | 1.300 Passagiere |
+| **Dänemark** | **Kattegat** und **Skagerrak** |
+| **Schweden** | **Öresund** und **Nordwind**, zwei baugleiche Schwesterschiffe, im Wechsel auf derselben Linie |
+| **Norwegen** | **Fjordkönigin** |
 
 ---
 
 ## V · Fahrzeuge
 
+Maße, Antrieb und Ausstattung stehen im [[Fuhrparkdokument_OEPNV|Fuhrparkdokument ÖPNV]].
+
 ### Die Schiffe
 
-#### Westersund — Autofähre Norderhavn – Sandhörn
+**18 Schiffe**, davon fünf Skandinavienfähren (Kapitel IV).
 
-**Voith-Schneider-Antrieb**, zwei Propeller in der Längsachse.
+| Schiff | Baujahr | Einsatz |
+|---|---|---|
+| **Westersund** | 2008 | Autofähre Norderhavn – Sandhörn, ein Schiff, drei Kilometer, nach der Tide |
+| **Bakenoog I** | 2011 | Personenfähre Norderhavn – Bakendorp, nur Personen, Gepäck und Post |
+| **Lehne** und **Bardau** | 2004 | Seelinie 1, Nesborg – Reetum, die größten |
+| **Nordau** und **Osterau** | 1998 | Seelinie 2, Nesborg – Frederikskoog |
+| **Erlenbek** und **Steenbek** | 2012 | Seelinie 3, Frederikskoog – Reetum, die wendigsten |
+| **Nixe** | 1905 | Raddampfer, Rundfahrten |
+| **MS Reetum** und **MS Nesborg** | 1962 und 1964 | das Rückgrat der Rundfahrten |
+| **MS Lundstern** | 2022 | Eventschiff für Hochzeiten, Firmenfeiern, Konzerte und Jubiläen |
+| **MS Fischerwerder** | 2019 | Charterschiff für kleinere Gesellschaften |
 
-| | |
-|---|---|
-| **Wendigkeit** | **wendet ohne Positionsänderung** |
-| **Stoppweg** | eineinhalb bis zwei Schiffslängen, **80 bis 120 m** |
-| **Tiefgang** | gering, aber **um Niedrigwasser liegt sie still** |
-| **Ladung** | Autos, Lastwagen, Zweiräder, Personen |
+**Alle drei Seelinien sind Autofähren.** Je zwei Schiffe fahren gegenläufig.
 
-**Ein Schiff, drei Kilometer, nach der Tide.**
+**Die Namen der Seelinienschiffe kommen von den Flüssen des Kreises.** Die **Krumme Au** ist bewusst freigeblieben, als Name für ein Ersatzschiff.
 
-#### Bakenoog I — Personenfähre Norderhavn – Bakendorp
-
-| | |
-|---|---|
-| **Maße** | **35,50 × 7,00 m**, Tiefgang **0,96 m** |
-| **Antrieb** | zwei Dieselmotoren, zusammen **662 kW**, zwei Propeller |
-| **Passagiere** | **183** |
-| **Besatzung** | **3** |
-
-**Nur Personen und Gepäck.** Die Gepäckstücke werden **in kleinen Containern mit einem Kran auf das Achterschiff geladen**. Einzige regelmäßige Fracht: **die Post**.
-
-**Die I im Namen** sagt, dass es Reserve gibt — für Werftzeiten und den Winter.
-
-#### Die sechs Seelinienschiffe
-
-**Alle drei Linien sind Autofähren.** Je zwei Schiffe gegenläufig.
-
-**Linie 1 · Nesborg – Reetum — die größten**
-
-**Lehne** und **Bardau**
-
-| | |
-|---|---|
-| **Maße** | **59,00 × 13,40 m**, Seitenhöhe 4,30 m, Tiefgang **2,90 m** |
-| **Durchfahrtshöhe** | für Lkw bis **4,70 m** |
-| **Antrieb** | zwei MTU-Dieselmotoren à **880 kW** bei 1.800 U/min |
-| **Passagiere** | **max. 300** einschließlich Personal |
-| **Besonderheit** | **Gefahrgut nach Voranmeldung** |
-
-**Linie 2 · Nesborg – Frederikskoog**
-
-**Nordau** und **Osterau**
-
-| | |
-|---|---|
-| **Maße** | **56,00 × 12,70 m**, Seitenhöhe 4,50 m, Tiefgang **3,00 m** |
-| **Durchfahrtshöhe** | für Lkw bis **4,70 m** |
-| **Antrieb** | zwei MTU-Dieselmotoren à **600 kW** |
-| **Passagiere** | **max. 300** |
-
-**Linie 3 · Frederikskoog – Reetum — die wendigsten**
-
-**Erlenbek** und **Steenbek**
-
-**Voith-Schneider-Antrieb** wie die Westersund: wenden ohne Positionsänderung, Stoppweg eineinhalb bis zwei Schiffslängen. **Rund 55 m lang.**
-
-**Die Namen kommen von den Flüssen des Kreises.** Die **Krumme Au** ist bewusst freigeblieben — als Name für ein Ersatzschiff.
-
-#### Die Rundfahrtschiffe — Weiße Flotte Lundharde
-
-**Ein eigener, privater Betreiber.** Die Fähren sind alle in öffentlicher Hand, die Rundfahrtschiffe nicht.
-
-**Sie halten in allen drei Städten** — man kann überall ein- und aussteigen oder die ganze Runde fahren.
-
-**Raddampfer Nixe**
-
-| | |
-|---|---|
-| **Baujahr** | **1905** |
-| **Maße** | **51,60 × 11,40 m**, Tiefgang 2,20 m |
-| **Geschwindigkeit** | **8,50 kn** |
-| **Leistung** | 400 kW Diesel, 15 kW Dampfmaschine |
-| **Fahrgäste** | **220** |
-
-**Die Dampfmaschine ist aus dem Salon durch verglaste Schaufenster während der Fahrt zu beobachten**, ebenso die **rotierenden Seitenräder**. Innen Jugendstil: schimmerndes Messing, tiefdunkles Holz.
-
-**MS Reetum** und **MS Nesborg**
-
-| | |
-|---|---|
-| **Bauart** | **Dreideckmotorschiffe**, Baujahr 1960er |
-| **Länge** | **57,50 m** |
-| **Fahrgäste** | je **1.000** |
-
-**Das Rückgrat der Rundfahrten.** Beide in den Zehnerjahren mit neuer Motorenanlage.
-
-**MS Lundstern — das Eventschiff**
-
-| | |
-|---|---|
-| **Baujahr** | **2022** |
-| **Maße** | **85 × 14 m** |
-| **Gäste** | **bis 1.000** |
-| **Auszeichnung** | **Green Award in Gold** |
-
-**Klare Linien, warmes helles Interieur mit Stimmungsbeleuchtung, vollständig barrierefrei.**
-
-**Auf dem Lundsee feiert man Feste** — Hochzeiten, Firmenfeiern, Konzerte, Jubiläen. Die Lundstern ist dafür gebaut.
-
-**MS Fischerwerder — das Charterschiff**
-
-| | |
-|---|---|
-| **Im Dienst seit** | **2019** |
-| **Gäste** | **80 bis 140** |
-| **Barrierefreiheit** | Hauptdeck ebenerdig, die anderen Decks **nur über Treppen** |
-
-**Für kleinere Gesellschaften**, die das große Schiff nicht füllen würden.
+**Die Rundfahrtschiffe gehören der Weißen Flotte Lundharde, einem eigenen, privaten Betreiber.** Sie halten in allen drei Städten. Man kann überall ein- und aussteigen oder die ganze Runde fahren.
 
 ### Die Züge
 
@@ -401,23 +283,31 @@ Morgens kommen so die Kinder aus **Frederikskoog, Holtum und Osterlund nach Reet
 
 **20 Busse**, alle elektrisch.
 
-**Volvo 7900 Electric** · **Volvo 8900 Electric** · **Volvo 7800 Electric**
+| Modell | Anzahl | Baujahr |
+|---|:--:|---|
+| **Volvo 7900 Electric** | 12 | 2022 |
+| **Volvo 7900 Electric Artic**, Gelenkbus | 4 | 2023 |
+| **Volvo 8900 Electric** | 4 | 2026 |
 
 #### Nesborg — Stadtwerke Nesborg
 
 **16 Busse**, alle elektrisch.
 
-**Solaris Urbino 18 electric** — Gelenkbus für die stark belasteten Linien · **Solaris Urbino 10,5 electric** — kurz, für die **engen Straßen der Domhalbinsel** · **MAN Lion's City E**
+| Modell | Anzahl | Baujahr | Wo |
+|---|:--:|---|---|
+| **Solaris Urbino 18 electric**, Gelenkbus | 4 | 2021 | die stark belasteten Linien |
+| **MAN Lion's City E** | 8 | 2022 | |
+| **Solaris Urbino 10,5 electric**, kurz | 4 | 2026 | Linie 1, die **engen Straßen der Domhalbinsel** |
 
 #### Regio — Nordbus Lundharde, privater Träger
 
-**19 Busse plus Reserve.**
+**27 Busse**, davon 19 im Umlauf und 8 in Reserve.
 
-| Fahrzeug | Wo |
-|---|---|
-| **Solaris U15 LE electric** | **nur im flachen Seeland** — Frederikskoog, Langby, Sandhörn, Bakendorp |
-| **Mercedes-Benz Citaro Ü** | Überlandlinien |
-| **Mercedes-Benz Intouro** | die langen Strecken ins Bergland — **Holtum und Osterlund** |
+| Modell | Anzahl | Baujahr | Wo |
+|---|:--:|---|---|
+| **Solaris Urbino 15 LE electric** | 11 | 2022 | **nur im flachen Seeland**: Frederikskoog, Langby, Sandhörn, Bakendorp |
+| **Mercedes-Benz Intouro** | 10 | 2022 | die langen Strecken ins Bergland, **Holtum und Osterlund**, zwei davon in Reserve |
+| **Mercedes-Benz Citaro Ü** | 6 | 2017 | Reserve auf allen Überlandlinien, auch für die zusätzlichen Schulfahrten |
 
 ---
 
