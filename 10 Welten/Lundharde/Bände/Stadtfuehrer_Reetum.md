@@ -53,4 +53,4 @@ Reetum liegt hinter einer noch weitgehend erhaltenen Stadtmauer, fünf Viertel i
 
 ## Zone 6 · Umland
 
-**Wasserschloss Schloßwerder.** Renaissanceschloss von 1553 auf einer eigenen Insel im Lundsee, acht Türme, vollständig vom Wasser umschlossen, von der Uferpromenade aus zu sehen. · Öffnungszeiten: Führungen alle zwei Stunden · Eintritt: 9 € · Besuchsdauer: 90 Min (Führung) · ÖPNV: Seerundfahrt der Weißen Flotte bis zum Besucheranleger
+**Wasserschloss Schloßwerder.** Renaissanceschloss von 1553 auf einer eigenen Insel im Lundsee, acht Türme, vollständig vom Wasser umschlossen, von der Uferpromenade aus zu sehen. · Öffnungszeiten: April–Oktober Di–So 10–18 Uhr, November–März Sa/So 11–17 Uhr, Führungen alle zwei Stunden · Eintritt: 9 € · Besuchsdauer: 90 Min (Führung) · ÖPNV: Seerundfahrt der Weißen Flotte bis zum Besucheranleger

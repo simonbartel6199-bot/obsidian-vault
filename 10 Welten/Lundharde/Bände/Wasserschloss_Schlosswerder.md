@@ -551,7 +551,7 @@ Skandinavischer „All-Season“-Charakter: durchgehende Walkaround-Decks auf ei
 
 **Führungen.** Alle zwei Stunden führt ein Rundgang von 90 Minuten in Gartensaal, Prunksaal und Schlosskapelle. Er kostet 9 €. Am Tag der offenen Tür sind dieselben Räume zu sehen. Alle anderen Räume des Schlosses bleiben Besuchern verschlossen.
 
-*(offen)*: wann Garten, Museum und Café geöffnet sind.
+**Öffnungszeiten.** Garten, Museum und Café sind von April bis Oktober dienstags bis sonntags von 10 bis 18 Uhr geöffnet, von November bis März samstags und sonntags von 11 bis 17 Uhr. Die Führungen beginnen im Sommer um 10, 12, 14 und 16 Uhr, im Winter um 11, 13 und 15 Uhr.
 
 **Anfahrt.** Besucher kommen mit den Seerundfahrten der Weißen Flotte ab Reetum, Nesborg und Frederikskoog.
 
