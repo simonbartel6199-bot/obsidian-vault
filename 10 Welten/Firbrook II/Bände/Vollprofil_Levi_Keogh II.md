@@ -141,7 +141,7 @@ dokumentart: kanon
 
 **Was es ihm bedeutet.** Abends sitzen die beiden auf der Bank vor dem Haus. Der eine erzählt, der andere will alles wissen, und keiner von beiden muss irgendwohin. Levi hat den Mietvertrag nur für den Übergang unterschrieben. Forrest behauptet, das habe er damals auch gesagt, zu einem Kaiser.
 
-**Adresse.** Netzgasse 31. **Grundriss** *(offen)*
+**Adresse.** Netzgasse 31. **Grundriss** ([[Hausbuch_Netzgasse_31 II#3 · Grundriss und Flächenübersicht|Hausbuch, Kap. 3]])**.** Unten hat jeder von beiden seine eigene Küche, und das Bad liegt hinter der von Levi. Oben gehören ihm die Kammer im östlichen Giebel und ein kleines WC.
 
 ---
 
