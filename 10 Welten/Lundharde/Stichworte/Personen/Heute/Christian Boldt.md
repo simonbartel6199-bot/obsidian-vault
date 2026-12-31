@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Bakendorp]]"]
 rolle: "Gruppenführer"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
-quelle: ["Inselbuch_Bakenoog", "Buch_der_Kreiswehren"]
+quelle: ["Inselbuch_Bakenoog", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Christian Boldt
@@ -29,5 +29,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Inselbuch_Bakenoog#Die Wehr]]
-- [[Buch_der_Kreiswehren#Führung]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Führung]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Bakendorp]]

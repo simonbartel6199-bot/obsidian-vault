@@ -25,4 +25,5 @@ Standort: im Ort, aber ohne zentrale Lage · Adresse: Sandweg 101
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-09 · Gerätehaus Holtum · C]]
+- [[Buch_der_Kreiswehren#Holtum]]
 - [[Dorfbuch_Holtum#Gerätehaus]]

@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Sandhörn]]"]
 rolle: "Deichvogt"
 ort: ["[[Sandhörn]]"]
 ort_art: "Viertel"
-quelle: ["Dorfbuch_Sandhoern", "Buch_der_Kreiswehren"]
+quelle: ["Dorfbuch_Sandhoern", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Sven-Jürgen Matzen
@@ -22,12 +22,12 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - kennt jede schwache Stelle im Deich
-- Sven-Jürgen Matzen (46), Deichvogt, kennt jede schwache Stelle
+- Sven-Jürgen Matzen (46) — Deichvogt, kennt jede schwache Stelle
 
 ## Verbunden mit
 - [[Sandhörn]] · [[Feuerwehr Sandhörn]]
 
 ## Fundstellen
 - [[Dorfbuch_Sandhoern#7 · Menschen]]
-- [[Buch_der_Kreiswehren#Erweiterter Kern]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Erweiterter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Sandhörn]]

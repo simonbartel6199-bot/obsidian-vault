@@ -12,7 +12,7 @@ ort: ["Hinterweg 23"]
 ort_art: "Wohnung"
 wohnort: ["Hinterweg 23"]
 eltern: ["[[Georg Seifert]]", "[[Rebecca Seifert]]"]
-quelle: ["Dorfbuch_Sandhoern", "Feuerwehrbuch_Nesborg", "Freundeskreis_um_Walls_of_Seven", "Buch_der_Kreiswehren"]
+quelle: ["Dorfbuch_Sandhoern", "Feuerwehrbuch_Nesborg", "Freundeskreis_um_Walls_of_Seven", "Buch_der_Kreiswehren", "Personenband_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Lennart Seifert
@@ -20,7 +20,7 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-27 Jahre · Feuerwehrmann in Nesborg · B-Dienst. Seit 2021 dabei, 5 Jahre, Dräger HPS SafeGuard · hauptamtlicher Feuerwehrmann in Nesborg, B-Dienst · hauptberuflich Feuerwehrmann in Nesborg · Feuerwehr Nesborg · Feuerwehr Sandhörn
+27 Jahre · Feuerwehrmann in Nesborg · B-Dienst. Seit 2021 dabei, 5 Jahre, Dräger HPS SafeGuard · hauptamtlicher Feuerwehrmann in Nesborg, B-Dienst · hauptamtlich Nesborg — weil Lennart im Hauptamt-Dienst nicht immer aus · Feuerwehr Nesborg · Feuerwehr Sandhörn
 
 ## Stichworte
 - wohnt mit Elodie Thoms am Hinterweg 23 (K-44) und ist der Einzige der Wehr mit hauptamtlicher Ausbildung
@@ -33,8 +33,8 @@ tags: [lundharde, stichwort, person, entwurf]
 - Schiebt alles auf, was ein Telefonat verlangt
 - Weiß zu jedem Thema eine Zahl
 - Christ, Metalhörer, Sänger von Walls of Seven, segelt den Gaffelkutter „Elodie“. Aufgewachsen in Bremen-Vegesack
-- Lennart Seifert (27), hauptberuflich Feuerwehrmann in Nesborg
 - Zweiter Zugführer: Lennart Seifert (27), hauptamtlich Nesborg — weil Lennart im Hauptamt-Dienst nicht immer ausrücken kann, braucht der Zug eine zweite Führungskraft; die beiden vertreten sich gegenseitig
+- Lennart Seifert (27), hauptberuflich Feuerwehrmann in Nesborg
 - Fachzug THL (zweiter Zugführer)
 
 ## Verbunden mit
@@ -44,7 +44,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Dorfbuch_Sandhoern#Die Wehr]]
 - [[Feuerwehrbuch_Nesborg#Abteilung 1]]
 - [[Freundeskreis_um_Walls_of_Seven#1 · Die sechs]]
-- [[Buch_der_Kreiswehren#Harter Kern]]
 - [[Buch_der_Kreiswehren#Fachzug Technische Hilfeleistung]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Harter Kern]]
 - [[Buch_der_Kreiswehren#Die feste Besetzung — 13 Mitglieder]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Sandhörn]]

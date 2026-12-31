@@ -27,5 +27,6 @@ Baujahr: passend zum Dorfteil, 19./20. Jahrhundert · Stil: Steinbau wie die üb
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-24 · Feuerwache Sandhörn · B]]
+- [[Buch_der_Kreiswehren#Sandhörn]]
 - [[Dorfbuch_Sandhoern#Der Dorfteil]]
 - [[Dorfbuch_Sandhoern#Gerätehaus]]

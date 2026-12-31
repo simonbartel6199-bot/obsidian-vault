@@ -178,7 +178,7 @@ dokumentart: leitfaden
 - Rahmen und Detailgrad aus der Vorgabe: was, wer, Ausgang. Einsätze ohne Hauptfigur: je ein Halbsatz; mit Hauptfigur: ausgespielt.
 - Erzählt aus Sicht der beteiligten Figur; was anderswo passiert, hört sie über Funk.
 - Eher gerafft als Echtzeit. Ein Einsatzkapitel gehört dem Einsatz; wer nicht vor Ort ist, höchstens mittelbar.
-- **Einsatzkleidung** nur erwähnen, wenn die Szene es braucht. Wird sie erwähnt, stimmt sie mit dem [[Buch_der_Kreiswehren#08 · Die persönliche Schutzausrüstung|Buch der Kreiswehren, Kapitel 08]] und [[Buch_der_Kreiswehren#09 · Kennzeichnung im Einsatz|09]] und den Feuerwehrbüchern von Reetum und Nesborg überein.
+- **Einsatzkleidung** nur erwähnen, wenn die Szene es braucht. Wird sie erwähnt, stimmt sie mit dem [[Buch_der_Kreiswehren#12 · Kennzeichnung und Erscheinungsbild|Buch der Kreiswehren, Kapitel 12]] und den Feuerwehrbüchern von Reetum und Nesborg überein.
 
 ### Sprechen im Einsatz
 

@@ -7,10 +7,10 @@ aliases: ["LU-P-00095"]
 alter: 46
 viertel: []
 organisation: ["[[Feuerwehr Holtum]]"]
-rolle: "kleiner Hof; Landwirtin — hält Weidevieh auf einer Lichtung im Süden"
+rolle: "Landwirtin — hält Weidevieh auf einer Lichtung im Süden; kleiner Hof"
 ort: ["[[Holtum]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Dorfbuch_Holtum"]
+quelle: ["Dorfbuch_Holtum", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Jutta Lohmann
@@ -18,16 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-46 Jahre · kleiner Hof · Landwirtin — hält Weidevieh auf einer Lichtung im Süden · Feuerwehr Holtum
+46 Jahre · Landwirtin — hält Weidevieh auf einer Lichtung im Süden · kleiner Hof · Feuerwehr Holtum
 
 ## Stichworte
-- Jutta Lohmann (46), kleiner Hof
 - Jutta Lohmann (46), Landwirtin — hält Weidevieh auf einer Lichtung im Süden
+- Jutta Lohmann (46), kleiner Hof
 
 ## Verbunden mit
 - [[Feuerwehr Holtum]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Harter Kern]]
 - [[Dorfbuch_Holtum#Landwirtschaft auf den Lichtungen]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Harter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Holtum]]

@@ -26,4 +26,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - 
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Osterlund]]

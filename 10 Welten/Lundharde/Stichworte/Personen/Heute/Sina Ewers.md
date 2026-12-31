@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Osterlund]]"]
 rolle: "Dorfschule"
 ort: ["[[Osterlund]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+quelle: ["Personenband_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Sina Ewers
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-41 Jahre · Dorfschule · Feuerwehr Osterlund
+41 Jahre · Feuerwehr Osterlund
 
 ## Stichworte
-- Sina Ewers (41), Dorfschule, unterrichtet die Kleinsten
+- Sina Ewers (41) — Dorfschule, unterrichtet die Kleinsten
 
 ## Verbunden mit
 - [[Feuerwehr Osterlund]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Erweiterter Kern]]
+- [[Personenband_Kreiswehren#Erweiterter Kern]]

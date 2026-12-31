@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Bakendorp]]"]
 rolle: "Zimmermann"
 ort: ["[[Bakendorp]]"]
 ort_art: "Viertel"
-quelle: ["Inselbuch_Bakenoog", "Buch_der_Kreiswehren"]
+quelle: ["Inselbuch_Bakenoog", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Karl-Peter Lorenzen-Carstensen
@@ -22,12 +22,12 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - hat die neue Bootsbrücke mitgebaut
-- Karl-Peter Lorenzen-Carstensen (52), Zimmermann, baute die neue Bootsbrücke mit
+- Karl-Peter Lorenzen-Carstensen (52) — Zimmermann, baute die neue Bootsbrücke mit
 
 ## Verbunden mit
 - [[Bakendorp]] · [[Feuerwehr Bakendorp]]
 
 ## Fundstellen
 - [[Inselbuch_Bakenoog#7 · Menschen]]
-- [[Buch_der_Kreiswehren#Erweiterter Kern]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Erweiterter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Bakendorp]]

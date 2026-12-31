@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Frederikskoog]]"]
 rolle: "Kaffeerösterin"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Dorfbuch_Frederikskoog"]
+quelle: ["Dorfbuch_Frederikskoog", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Aaltje de Haan
@@ -21,13 +21,13 @@ tags: [lundharde, stichwort, person, entwurf]
 38 Jahre · Kaffeerösterin · Feuerwehr Frederikskoog
 
 ## Stichworte
-- Aaltje de Haan (38), Kaffeerösterin
 - Aaltje de Haan (38) aus der Wehr arbeitet bei ihr
+- Aaltje de Haan (38), Kaffeerösterin
 
 ## Verbunden mit
 - [[Feuerwehr Frederikskoog]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Harter Kern]]
 - [[Dorfbuch_Frederikskoog#Das Kleinhandwerk]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Harter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Frederikskoog]]

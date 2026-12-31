@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Bakendorp]]"]
 rolle: "Apothekenfiliale"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
-quelle: ["Inselbuch_Bakenoog", "Buch_der_Kreiswehren"]
+quelle: ["Inselbuch_Bakenoog", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Verena Dallmann
@@ -31,6 +31,6 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Inselbuch_Bakenoog#Gesundheit]]
-- [[Buch_der_Kreiswehren#Harter Kern]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Harter Kern]]
 - [[Buch_der_Kreiswehren#Die Fachberater]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Bakendorp]]

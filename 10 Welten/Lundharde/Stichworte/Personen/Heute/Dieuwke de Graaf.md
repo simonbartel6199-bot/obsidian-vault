@@ -7,10 +7,10 @@ aliases: ["LU-P-00028"]
 alter: 52
 viertel: []
 organisation: ["[[Feuerwehr Frederikskoog]]"]
-rolle: "Näherin"
+rolle: "erw"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+quelle: ["Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Dieuwke de Graaf
@@ -18,14 +18,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Näherin · Feuerwehr Frederikskoog
+52 Jahre · erw. Kern · Feuerwehr Frederikskoog
 
 ## Stichworte
-- Dieuwke de Graaf (52), Näherin, flickt die Uniformen selbst
+- Dieuwke de Graaf (52) — Näherin, flickt die Uniformen selbst
 
 ## Verbunden mit
 - [[Feuerwehr Frederikskoog]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Erweiterter Kern]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Erweiterter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Frederikskoog]]

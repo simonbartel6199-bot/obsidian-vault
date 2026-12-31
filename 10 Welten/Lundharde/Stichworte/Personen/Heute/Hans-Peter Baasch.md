@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Sandhörn]]"]
 rolle: "Schlosser"
 ort: ["[[Sandhörn]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Dorfbuch_Sandhoern"]
+quelle: ["Personenband_Kreiswehren", "Dorfbuch_Sandhoern", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Hans-Peter Baasch
@@ -30,6 +30,6 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Sandhörn]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Harter Kern]]
+- [[Personenband_Kreiswehren#Harter Kern]]
 - [[Dorfbuch_Sandhoern#Werkstätten im Erdgeschoss]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Sandhörn]]

@@ -7,10 +7,10 @@ aliases: ["LU-P-00111"]
 alter: 49
 viertel: []
 organisation: ["[[Feuerwehr Osterlund]]"]
-rolle: "Hof im Ring; Landwirt — hält Milchvieh"
+rolle: "Landwirt — hält Milchvieh"
 ort: ["[[Osterlund]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Dorfbuch_Osterlund"]
+quelle: ["Dorfbuch_Osterlund", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Wendel Harms
@@ -18,16 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Hof im Ring · Landwirt — hält Milchvieh · Feuerwehr Osterlund
+49 Jahre · Landwirt — hält Milchvieh · Feuerwehr Osterlund
 
 ## Stichworte
-- Wendel Harms (49), Hof im Ring, hält Milchvieh
 - Wendel Harms (49), Landwirt — hält Milchvieh
+- Wendel Harms (49) — Hof im Ring, hält Milchvieh
 
 ## Verbunden mit
 - [[Feuerwehr Osterlund]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Erweiterter Kern]]
 - [[Dorfbuch_Osterlund#Landwirtschaft]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Erweiterter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Osterlund]]

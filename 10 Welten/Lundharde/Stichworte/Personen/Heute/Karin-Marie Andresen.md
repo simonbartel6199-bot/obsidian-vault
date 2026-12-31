@@ -7,10 +7,10 @@ aliases: ["LU-P-00058"]
 alter: 31
 viertel: []
 organisation: ["[[Feuerwehr Sandhörn]]"]
-rolle: "Erzieherin"
+rolle: "erw"
 ort: ["[[Sandhörn]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+quelle: ["Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Karin-Marie Andresen
@@ -18,14 +18,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-31 Jahre · Erzieherin · Feuerwehr Sandhörn
+31 Jahre · erw. Kern · Feuerwehr Sandhörn
 
 ## Stichworte
-- Karin-Marie Andresen (31), Erzieherin, bringt jedes Jahr eine Klasse zum Gerätehaus
+- Karin-Marie Andresen (31) — Erzieherin, bringt jedes Jahr eine Klasse zum Gerätehaus
 
 ## Verbunden mit
 - [[Feuerwehr Sandhörn]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Erweiterter Kern]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Erweiterter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Sandhörn]]

@@ -44,7 +44,7 @@ Davon täglich **zwei im Bootsdienst** am Yachthafen, die ihre Schicht auf dem F
 
 **75 Aktive in drei Zügen** zu je 25. **Nachts hat ein Zug Bereitschaft**, im Wechsel; jeder Zug ist also jede dritte Nacht dran. Tagsüber kommt, wer kommt.
 
-**Ausnahme Sonderzug-Alarmierung:** Wird einer der vier Sonderzüge des Kreises alarmiert, gilt das **rund um die Uhr** — auch außerhalb des Tagdienstes. Wer die passende Zusatzqualifikation trägt, wird alarmiert, unabhängig vom normalen Dienstplan. *Siehe* [[Buch_der_Kreiswehren|Buch der Kreiswehren]], *Kapitel 12.*
+**Ausnahme Sonderzug-Alarmierung:** Wird einer der vier Sonderzüge des Kreises alarmiert, gilt das **rund um die Uhr** — auch außerhalb des Tagdienstes. Wer die passende Zusatzqualifikation trägt, wird alarmiert, unabhängig vom normalen Dienstplan. *Siehe* [[Buch_der_Kreiswehren|Buch der Kreiswehren]], *Kapitel 9.*
 
 | Einheit | Stärke |
 |---|---|
@@ -566,4 +566,4 @@ Reetum setzt auf **Sichtbarkeit**, Nesborg auf **Wiedererkennung**. Die Stadtfar
 
 **Die Fahrzeuge beschafft und gestaltet die Stadt selbst, die PSA kommt über den Kreis.**
 
-*Vollständig mit allen Datenblättern im* **[[Buch_der_Kreiswehren|Buch der Kreiswehren]]**, *Kapitel 08.*
+*Vollständig mit allen Datenblättern im* **[[Buch_der_Kreiswehren|Buch der Kreiswehren]]**, *Kapitel 12.*

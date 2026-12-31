@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Bakendorp]]"]
 rolle: "Ruheständler"
 ort: ["[[Bakendorp]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+quelle: ["Personenband_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Bernd Struve
@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Ruheständler · Feuerwehr Bakendorp
+58 Jahre · Feuerwehr Bakendorp
 
 ## Stichworte
-- Bernd Struve (58), Ruheständler, war Deichgräf, kennt jede Flut
+- Bernd Struve (58) — Ruheständler, war Deichgräf, kennt jede Flut
 
 ## Verbunden mit
 - [[Feuerwehr Bakendorp]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Erweiterter Kern]]
+- [[Personenband_Kreiswehren#Erweiterter Kern]]

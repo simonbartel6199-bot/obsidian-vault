@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Osterlund]]"]
 rolle: "Ruheständler"
 ort: ["[[Osterlund]]"]
 ort_art: "Viertel"
-quelle: ["Dorfbuch_Osterlund", "Buch_der_Kreiswehren"]
+quelle: ["Dorfbuch_Osterlund", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Onno Deters
@@ -22,12 +22,12 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - war Melker und kennt jede Kuh im Ring beim Namen
-- Onno Deters (58), Ruheständler, war Melker, kennt jede Kuh im Ring beim Namen
+- Onno Deters (58) — Ruheständler, war Melker, kennt jede Kuh im Ring beim Namen
 
 ## Verbunden mit
 - [[Osterlund]] · [[Feuerwehr Osterlund]]
 
 ## Fundstellen
 - [[Dorfbuch_Osterlund#7 · Menschen]]
-- [[Buch_der_Kreiswehren#Erweiterter Kern]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Erweiterter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Osterlund]]

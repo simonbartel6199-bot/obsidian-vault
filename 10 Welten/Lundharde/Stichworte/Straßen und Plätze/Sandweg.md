@@ -17,7 +17,7 @@ Sandweg — Hauptweg von Nord nach Süd, am Südende das Gerätehaus
 ## Stichworte
 
 ## Verbunden mit
-- [[Holtum]] · [[Gerätehaus Holtum]] · [[Dirk Brodthagen]] · [[Koppelweg]] · [[Norderweg]]
+- [[Holtum]] · [[Gerätehaus Holtum]] · [[Koppelweg]] · [[Norderweg]]
 
 ## Fundstellen
 - [[Dorfbuch_Holtum#Die Straßen]]

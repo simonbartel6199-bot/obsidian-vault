@@ -35,9 +35,9 @@ def viertel(stadt, name):
 # Organisation: Notizname → (Band, Überschrift des führenden Abschnitts oder None für den ganzen Band)
 ORGANISATIONEN = {
     'Feuerwehr Reetum': ('Feuerwehrbuch_Reetum', None), 'Feuerwehr Nesborg': ('Feuerwehrbuch_Nesborg', None),
-    'Feuerwehr Frederikskoog': ('Buch_der_Kreiswehren', '01 · Frederikskoog'), 'Feuerwehr Langby': ('Buch_der_Kreiswehren', '02 · Langby'),
-    'Feuerwehr Sandhörn': ('Buch_der_Kreiswehren', '03 · Sandhörn'), 'Feuerwehr Bakendorp': ('Buch_der_Kreiswehren', '04 · Bakendorp'),
-    'Feuerwehr Holtum': ('Buch_der_Kreiswehren', '05 · Holtum'), 'Feuerwehr Osterlund': ('Buch_der_Kreiswehren', '06 · Osterlund'),
+    'Feuerwehr Frederikskoog': ('Buch_der_Kreiswehren', 'Frederikskoog'), 'Feuerwehr Langby': ('Buch_der_Kreiswehren', 'Langby'),
+    'Feuerwehr Sandhörn': ('Buch_der_Kreiswehren', 'Sandhörn'), 'Feuerwehr Bakendorp': ('Buch_der_Kreiswehren', 'Bakendorp'),
+    'Feuerwehr Holtum': ('Buch_der_Kreiswehren', 'Holtum'), 'Feuerwehr Osterlund': ('Buch_der_Kreiswehren', 'Osterlund'),
     'THW-Kreisverband Lundharde': ('Katastrophenschutzbuch_der_Lundharde', None),
     'Rettungswache Reetum': ('Rettungsdienst_der_Lundharde', 'Rettungswache Reetum'), 'Rettungswache Nesborg': ('Rettungsdienst_der_Lundharde', 'Rettungswache Nesborg'),
     'DRK-Wasserrettung Lundharde': ('Rettungsdienst_der_Lundharde', 'DRK-Wasserrettung'),
@@ -57,6 +57,8 @@ ORGANISATIONEN = {
 
 # Personenband einer Organisation (Leitfaden Personen, Teil P) → Organisation
 PERSONENBAENDE = {'Personenband_THW': 'THW-Kreisverband Lundharde'}
+# Personenband mehrerer Organisationen: Kapitel „1 · Frederikskoog“ → „Feuerwehr Frederikskoog“
+PERSONENKAPITEL = {'Personenband_Kreiswehren': 'Feuerwehr '}
 
 
 def organisation_von(band, kopf):
@@ -65,6 +67,7 @@ def organisation_von(band, kopf):
     for o, (b, k) in ORGANISATIONEN.items():
         if b == band and (k is None or any(h and sauber(h).startswith(k) for h in kopf)): out.append(o)
     if band in PERSONENBAENDE: out.append(PERSONENBAENDE[band])
+    if band in PERSONENKAPITEL: out += [o for o in ORGANISATIONEN for h in kopf if h and PERSONENKAPITEL[band] + re.sub(r'^\d+ · ', '', sauber(h)) == o]
     if band == 'Katastrophenschutzbuch_der_Lundharde' and any(h and h.startswith('5a ·') for h in kopf): out = []   # Zivilschutz: Leute der Dorfwehren
     if band in ('Feuerwehrbuch_Nesborg',) and any(h and h.startswith('08 ·') for h in kopf): out = ['Rettungswache Nesborg']
     return out

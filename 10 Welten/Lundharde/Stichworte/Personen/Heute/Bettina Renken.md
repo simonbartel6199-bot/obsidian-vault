@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Osterlund]]"]
 rolle: "Mitarbeiterin der Apotheke; Apotheke in Osterlund; Apotheke"
 ort: ["[[Osterlund]]"]
 ort_art: "Organisation"
-quelle: ["Dorfbuch_Osterlund", "Katastrophenschutzbuch_der_Lundharde", "Buch_der_Kreiswehren"]
+quelle: ["Dorfbuch_Osterlund", "Katastrophenschutzbuch_der_Lundharde", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Bettina Renken
@@ -31,5 +31,5 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Dorfbuch_Osterlund#Gesundheit]]
 - [[Katastrophenschutzbuch_der_Lundharde#5a · Zivilschutz]]
-- [[Buch_der_Kreiswehren#Harter Kern]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Harter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Osterlund]]

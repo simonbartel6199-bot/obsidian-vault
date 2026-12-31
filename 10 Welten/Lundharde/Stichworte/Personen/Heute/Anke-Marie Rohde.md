@@ -7,10 +7,10 @@ aliases: ["LU-P-00100"]
 alter: 52
 viertel: []
 organisation: ["[[Feuerwehr Holtum]]"]
-rolle: "Reitstall im Süden; Reitstallbetreiberin — kennt jeden Sandweg zu Pferd"
+rolle: "Reitstallbetreiberin — kennt jeden Sandweg zu Pferd"
 ort: ["[[Holtum]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren", "Dorfbuch_Holtum"]
+quelle: ["Dorfbuch_Holtum", "Personenband_Kreiswehren", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Anke-Marie Rohde
@@ -18,16 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Reitstall im Süden · Reitstallbetreiberin — kennt jeden Sandweg zu Pferd · Feuerwehr Holtum
+52 Jahre · Reitstallbetreiberin — kennt jeden Sandweg zu Pferd · Feuerwehr Holtum
 
 ## Stichworte
-- Anke-Marie Rohde (52), Reitstall im Süden, kennt jeden Sandweg zu Pferd
 - Anke-Marie Rohde (52), Reitstallbetreiberin — kennt jeden Sandweg zu Pferd
+- Anke-Marie Rohde (52) — Reitstall im Süden, kennt jeden Sandweg zu Pferd
 
 ## Verbunden mit
 - [[Feuerwehr Holtum]] · [[Sandweg]]
 
 ## Fundstellen
-- [[Buch_der_Kreiswehren#Erweiterter Kern]]
 - [[Dorfbuch_Holtum#Landwirtschaft auf den Lichtungen]]
-- [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
+- [[Personenband_Kreiswehren#Erweiterter Kern]]
+- [[Buch_der_Kreiswehren#Qualifikationen in Holtum]]

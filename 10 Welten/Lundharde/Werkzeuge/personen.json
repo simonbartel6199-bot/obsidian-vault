@@ -100,3566 +100,16 @@
  {
   "name": "Detlev Sierk",
   "alter": 57,
-  "rolle": "",
-  "text": "hauptamtlich beim Kreis, aus der Reetumer Wehr. Aufsicht über alle acht Ortswehren, Vertretung bei überörtlichen Lagen, **Beschaffungsplanung**.",
+  "rolle": "Kreisbrandmeister",
+  "text": "ist hauptamtlich beim Kreis und kommt aus der Reetumer Wehr. Er führt die Aufsicht über alle acht Ortswehren, vertritt den Kreis bei überörtlichen Lagen und plant die Beschaffung. Mehr über ihn und sein Faxgerät steht im [[Kreisbuch_der_Lundharde|Kreisbuch]].",
   "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Kreisbrandmeister",
+  "abschnitt": "1 · Überblick, Träger und Finanzierung",
   "kopf": [
    "Buch der Kreiswehren",
-   "00 · Die Kreisebene",
-   "Kreisbrandmeister"
+   "1 · Überblick, Träger und Finanzierung"
   ],
-  "zeile": 20,
+  "zeile": 25,
   "art": "prosa"
- },
- {
-  "name": "Sander Dijkstra",
-  "alter": 43,
-  "rolle": "Wehrführer",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Führung"
-  ],
-  "zeile": 84,
-  "art": "zelle"
- },
- {
-  "name": "Femke Mulder",
-  "alter": 35,
-  "rolle": "Stellvertreterin",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Führung"
-  ],
-  "zeile": 85,
-  "art": "zelle"
- },
- {
-  "name": "Klaas Hoekstra",
-  "alter": 58,
-  "rolle": "Gerätewart",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Führung"
-  ],
-  "zeile": 86,
-  "art": "zelle"
- },
- {
-  "name": "Karsten-Uwe Jansen",
-  "alter": 29,
-  "rolle": "Jugendwart",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Führung"
-  ],
-  "zeile": 87,
-  "art": "zelle"
- },
- {
-  "name": "Pieter de Vries",
-  "alter": 52,
-  "rolle": "Schuhmanufaktur",
-  "text": "Ein Meter neunzig, schmal, mit hängenden Schultern von der Arbeit über dem Leisten. Dünnes graues Haar, das er sich selbst schneidet. Verheiratet, zwei erwachsene Kinder. **Seit dreißig Jahren in der Wehr, ohne je eine Funktion angestrebt zu haben. Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.**",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Harter Kern"
-  ],
-  "zeile": 91,
-  "art": "prosa"
- },
- {
-  "name": "Fenna Bakker",
-  "alter": 34,
-  "rolle": "Kranführerin im Kleinen Hafen",
-  "text": "Fenna Bakker (34), Kranführerin im Kleinen Hafen.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Harter Kern"
-  ],
-  "zeile": 93,
-  "art": "text"
- },
- {
-  "name": "Teunis Blom",
-  "alter": 41,
-  "rolle": "Bäckergeselle bei Hattendorf",
-  "text": "Teunis Blom (41), Bäckergeselle bei Hattendorf.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Harter Kern"
-  ],
-  "zeile": 95,
-  "art": "text"
- },
- {
-  "name": "Maartje van Dam",
-  "alter": 29,
-  "rolle": "Seglerschneiderin",
-  "text": "Maartje van Dam (29), Seglerschneiderin.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Harter Kern"
-  ],
-  "zeile": 97,
-  "art": "text"
- },
- {
-  "name": "Gerrit Koster",
-  "alter": 47,
-  "rolle": "Silomeister am Schüttgutliegeplatz",
-  "text": "Gerrit Koster (47), Silomeister am Schüttgutliegeplatz.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Harter Kern"
-  ],
-  "zeile": 99,
-  "art": "text"
- },
- {
-  "name": "Aaltje de Haan",
-  "alter": 38,
-  "rolle": "Kaffeerösterin",
-  "text": "Aaltje de Haan (38), Kaffeerösterin.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Harter Kern"
-  ],
-  "zeile": 101,
-  "art": "text"
- },
- {
-  "name": "Evert Vink",
-  "alter": 55,
-  "rolle": "Marschbauer. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
-  "text": "Schwer, langsam, weißer Vollbart. Verwitwet. **Kennt jeden Feldweg im Koog und jede Zufahrt zum Wasser.**",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Harter Kern"
-  ],
-  "zeile": 103,
-  "art": "prosa"
- },
- {
-  "name": "Willemke Scholten",
-  "alter": 31,
-  "rolle": "Rangiererin am Ladegleis",
-  "text": "Willemke Scholten (31), Rangiererin am Ladegleis.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Harter Kern"
-  ],
-  "zeile": 105,
-  "art": "text"
- },
- {
-  "name": "Bernd-Christian de Jong",
-  "alter": 54,
-  "rolle": "Grachtenhaus am Markt",
-  "text": "Bernd-Christian de Jong (54), Grachtenhaus am Markt, repariert jedes Fahrrad im Ort",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Erweiterter Kern"
-  ],
-  "zeile": 111,
-  "art": "text"
- },
- {
-  "name": "Grietje van der Meer",
-  "alter": 48,
-  "rolle": "Bäckerei",
-  "text": "Grietje van der Meer (48), Bäckerei, kennt jeden Namen im Umkreis",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Erweiterter Kern"
-  ],
-  "zeile": 111,
-  "art": "text"
- },
- {
-  "name": "Willem de Groot",
-  "alter": 37,
-  "rolle": "Schiffszimmerer",
-  "text": "Willem de Groot (37), Schiffszimmerer, spricht selten, arbeitet schnell",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Erweiterter Kern"
-  ],
-  "zeile": 111,
-  "art": "text"
- },
- {
-  "name": "Lisa-Sara Jonker",
-  "alter": 29,
-  "rolle": "Kindergärtnerin",
-  "text": "Lisa-Sara Jonker (29), Kindergärtnerin, singt beim Löschen mit",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Erweiterter Kern"
-  ],
-  "zeile": 111,
-  "art": "text"
- },
- {
-  "name": "Cornelis Veenstra",
-  "alter": 61,
-  "rolle": "Rentner",
-  "text": "Cornelis Veenstra (61), Rentner, ehemals Deichvogt, erzählt gern vom alten Koog",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Erweiterter Kern"
-  ],
-  "zeile": 111,
-  "art": "text"
- },
- {
-  "name": "Marijke van Beek",
-  "alter": 33,
-  "rolle": "Käserei",
-  "text": "Marijke van Beek (33), Käserei, bringt immer Käse zur Übung mit",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Erweiterter Kern"
-  ],
-  "zeile": 111,
-  "art": "text"
- },
- {
-  "name": "Bastiaan Schipper",
-  "alter": 45,
-  "rolle": "Bootsverleih am Anleger",
-  "text": "Bastiaan Schipper (45), Bootsverleih am Anleger, kennt jede Gracht auswendig",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Erweiterter Kern"
-  ],
-  "zeile": 111,
-  "art": "text"
- },
- {
-  "name": "Dieuwke de Graaf",
-  "alter": 52,
-  "rolle": "Näherin",
-  "text": "Dieuwke de Graaf (52), Näherin, flickt die Uniformen selbst",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Erweiterter Kern"
-  ],
-  "zeile": 111,
-  "art": "text"
- },
- {
-  "name": "Sander Dijkstra",
-  "alter": 43,
-  "rolle": "Wehrführer",
-  "text": "Truppführer · ja · ja · Wehrführer · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 119,
-  "art": "zelle"
- },
- {
-  "name": "Femke Mulder",
-  "alter": 35,
-  "rolle": "Stellvertreterin",
-  "text": "Truppführer · ja · ja ·  · Wasserrettungszug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 120,
-  "art": "zelle"
- },
- {
-  "name": "Klaas Hoekstra",
-  "alter": 58,
-  "rolle": "Gerätewart",
-  "text": "Truppführer · ja · ja · Gerätewart ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 121,
-  "art": "zelle"
- },
- {
-  "name": "Karsten-Uwe Jansen",
-  "alter": 29,
-  "rolle": "Jugendwart",
-  "text": "Truppführer · ja · — · Jugendwart ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 122,
-  "art": "zelle"
- },
- {
-  "name": "Pieter de Vries",
-  "alter": 52,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 123,
-  "art": "zelle"
- },
- {
-  "name": "Fenna Bakker",
-  "alter": 34,
-  "rolle": "",
-  "text": "Truppführer · ja · ja ·  · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 124,
-  "art": "zelle"
- },
- {
-  "name": "Teunis Blom",
-  "alter": 41,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 125,
-  "art": "zelle"
- },
- {
-  "name": "Maartje van Dam",
-  "alter": 29,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 126,
-  "art": "zelle"
- },
- {
-  "name": "Gerrit Koster",
-  "alter": 47,
-  "rolle": "",
-  "text": "Truppführer · ja · ja ·  · Gefahrstoffzug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 127,
-  "art": "zelle"
- },
- {
-  "name": "Aaltje de Haan",
-  "alter": 38,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 128,
-  "art": "zelle"
- },
- {
-  "name": "Evert Vink",
-  "alter": 55,
-  "rolle": "",
-  "text": "Truppführer · ja · ja ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 129,
-  "art": "zelle"
- },
- {
-  "name": "Willemke Scholten",
-  "alter": 31,
-  "rolle": "",
-  "text": "Truppführer · ja · ja ·  · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 130,
-  "art": "zelle"
- },
- {
-  "name": "Bernd-Christian de Jong",
-  "alter": 54,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 131,
-  "art": "zelle"
- },
- {
-  "name": "Grietje van der Meer",
-  "alter": 48,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 132,
-  "art": "zelle"
- },
- {
-  "name": "Willem de Groot",
-  "alter": 37,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 133,
-  "art": "zelle"
- },
- {
-  "name": "Lisa-Sara Jonker",
-  "alter": 29,
-  "rolle": "erw. Kern",
-  "text": "Truppmann 2 · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 134,
-  "art": "zelle"
- },
- {
-  "name": "Cornelis Veenstra",
-  "alter": 61,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · — · — ·  · Gefahrstoffzug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 135,
-  "art": "zelle"
- },
- {
-  "name": "Marijke van Beek",
-  "alter": 33,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 136,
-  "art": "zelle"
- },
- {
-  "name": "Bastiaan Schipper",
-  "alter": 45,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · ja ·  · Wasserrettungszug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 137,
-  "art": "zelle"
- },
- {
-  "name": "Dieuwke de Graaf",
-  "alter": 52,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · — · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "01 · Frederikskoog — Kennung 3",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 138,
-  "art": "zelle"
- },
- {
-  "name": "Uwe-Heinz Rathje",
-  "alter": 44,
-  "rolle": "Wehrführer",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Führung"
-  ],
-  "zeile": 210,
-  "art": "zelle"
- },
- {
-  "name": "Sandra Delfs",
-  "alter": 36,
-  "rolle": "Stellvertreterin",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Führung"
-  ],
-  "zeile": 211,
-  "art": "zelle"
- },
- {
-  "name": "Harro Iwersen",
-  "alter": 55,
-  "rolle": "Gerätewart",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Führung"
-  ],
-  "zeile": 212,
-  "art": "zelle"
- },
- {
-  "name": "Rainer Voigt",
-  "alter": 44,
-  "rolle": "Landmaschinenmechaniker",
-  "text": "Rainer Voigt (44), Landmaschinenmechaniker.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Harter Kern"
-  ],
-  "zeile": 216,
-  "art": "text"
- },
- {
-  "name": "Marga Rine",
-  "alter": 36,
-  "rolle": "Bäckerin an der Langen Straße",
-  "text": "Marga Rine (36), Bäckerin an der Langen Straße.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Harter Kern"
-  ],
-  "zeile": 218,
-  "art": "text"
- },
- {
-  "name": "Habbo Eggers",
-  "alter": 58,
-  "rolle": "Fährmann im Ruhestand",
-  "text": "Habbo Eggers (58), Fährmann im Ruhestand.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Harter Kern"
-  ],
-  "zeile": 220,
-  "art": "text"
- },
- {
-  "name": "Tanja Lohse",
-  "alter": 27,
-  "rolle": "Gärtnerin",
-  "text": "Tanja Lohse (27), Gärtnerin.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Harter Kern"
-  ],
-  "zeile": 222,
-  "art": "text"
- },
- {
-  "name": "Wiard Bruhn",
-  "alter": 49,
-  "rolle": "Kfz-Meister. Seit 2009 dabei, 17 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
-  "text": "Gedrungen, kahl, Brille mit dickem Rahmen. Verheiratet, drei Kinder. Eigene Werkstatt am Ortsrand — **er repariert alles, was der V-LKW an Anbauten hat.**",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Harter Kern"
-  ],
-  "zeile": 224,
-  "art": "prosa"
- },
- {
-  "name": "Hilke Wriedt",
-  "alter": 41,
-  "rolle": "Postzustellerin",
-  "text": "Hilke Wriedt (41), Postzustellerin.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Harter Kern"
-  ],
-  "zeile": 226,
-  "art": "text"
- },
- {
-  "name": "Fabian Jarchow",
-  "alter": 33,
-  "rolle": "Kaufmann",
-  "text": "Fabian Jarchow (33), Kaufmann.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Harter Kern"
-  ],
-  "zeile": 228,
-  "art": "text"
- },
- {
-  "name": "Hans-Jürgen Petersen-Nommensen",
-  "alter": 56,
-  "rolle": "Tischlerei im Innendorf",
-  "text": "Hans-Jürgen Petersen-Nommensen (56), Tischlerei im Innendorf, baut jeden Sarg selbst",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Erweiterter Kern"
-  ],
-  "zeile": 232,
-  "art": "text"
- },
- {
-  "name": "Marie-Luise Cordes",
-  "alter": 44,
-  "rolle": "Kaufmannsladen an der Langen Straße",
-  "text": "Marie-Luise Cordes (44), Kaufmannsladen an der Langen Straße, kennt jeden Kredit im Kopf",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Erweiterter Kern"
-  ],
-  "zeile": 232,
-  "art": "text"
- },
- {
-  "name": "Jan-Ole Struck",
-  "alter": 28,
-  "rolle": "Elektriker",
-  "text": "Jan-Ole Struck (28), Elektriker, jüngster im erweiterten Kern",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Erweiterter Kern"
-  ],
-  "zeile": 232,
-  "art": "text"
- },
- {
-  "name": "Ann-Kathrin Voss-Paulsen",
-  "alter": 37,
-  "rolle": "Krankenpflegerin",
-  "text": "Ann-Kathrin Voss-Paulsen (37), Krankenpflegerin, pendelt nach Reetum",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Erweiterter Kern"
-  ],
-  "zeile": 232,
-  "art": "text"
- },
- {
-  "name": "Peter-Ove Dircks",
-  "alter": 49,
-  "rolle": "Landwirt im Außendorf",
-  "text": "Peter-Ove Dircks (49), Landwirt im Außendorf, bringt seinen Trecker mit",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Erweiterter Kern"
-  ],
-  "zeile": 232,
-  "art": "text"
- },
- {
-  "name": "Uwe-Heinz Rathje",
-  "alter": 44,
-  "rolle": "Wehrführer",
-  "text": "Truppführer · ja · ja · Wehrführer · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 238,
-  "art": "zelle"
- },
- {
-  "name": "Sandra Delfs",
-  "alter": 36,
-  "rolle": "Stellvertreterin",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 239,
-  "art": "zelle"
- },
- {
-  "name": "Harro Iwersen",
-  "alter": 55,
-  "rolle": "Gerätewart",
-  "text": "Truppführer · ja · ja · Gerätewart ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 240,
-  "art": "zelle"
- },
- {
-  "name": "Rainer Voigt",
-  "alter": 44,
-  "rolle": "",
-  "text": "Truppführer · ja · ja ·  · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 241,
-  "art": "zelle"
- },
- {
-  "name": "Marga Rine",
-  "alter": 36,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 242,
-  "art": "zelle"
- },
- {
-  "name": "Habbo Eggers",
-  "alter": 58,
-  "rolle": "",
-  "text": "Truppführer · — · ja ·  · Wasserrettungszug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 243,
-  "art": "zelle"
- },
- {
-  "name": "Tanja Lohse",
-  "alter": 27,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 244,
-  "art": "zelle"
- },
- {
-  "name": "Wiard Bruhn",
-  "alter": 49,
-  "rolle": "",
-  "text": "Truppführer · ja · ja ·  · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 245,
-  "art": "zelle"
- },
- {
-  "name": "Hilke Wriedt",
-  "alter": 41,
-  "rolle": "",
-  "text": "Truppführer · ja · ja ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 246,
-  "art": "zelle"
- },
- {
-  "name": "Fabian Jarchow",
-  "alter": 33,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 247,
-  "art": "zelle"
- },
- {
-  "name": "Hans-Jürgen Petersen-Nommensen",
-  "alter": 56,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 248,
-  "art": "zelle"
- },
- {
-  "name": "Marie-Luise Cordes",
-  "alter": 44,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 249,
-  "art": "zelle"
- },
- {
-  "name": "Jan-Ole Struck",
-  "alter": 28,
-  "rolle": "erw. Kern",
-  "text": "Truppmann 2 · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 250,
-  "art": "zelle"
- },
- {
-  "name": "Ann-Kathrin Voss-Paulsen",
-  "alter": 37,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 251,
-  "art": "zelle"
- },
- {
-  "name": "Peter-Ove Dircks",
-  "alter": 49,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · ja ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "02 · Langby — Kennung 4",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 252,
-  "art": "zelle"
- },
- {
-  "name": "Thöre Eggersen",
-  "alter": 46,
-  "rolle": "Wehrführer",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Führung"
-  ],
-  "zeile": 304,
-  "art": "zelle"
- },
- {
-  "name": "Marie-Sophie Hinrichsen",
-  "alter": 38,
-  "rolle": "Stellvertreterin",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Führung"
-  ],
-  "zeile": 305,
-  "art": "zelle"
- },
- {
-  "name": "Tomke Nielsen",
-  "alter": 52,
-  "rolle": "Gerätewart",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Führung"
-  ],
-  "zeile": 306,
-  "art": "zelle"
- },
- {
-  "name": "Ernst Fall",
-  "alter": 56,
-  "rolle": "Netzmacher. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
-  "text": "Klein und stämmig, weißes Haar, Hände von der Arbeit verformt. Verheiratet. Werkstatt im Erdgeschoss am Kai — **im Winter die meiste Arbeit**.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Harter Kern"
-  ],
-  "zeile": 310,
-  "art": "prosa"
- },
- {
-  "name": "Nina Prahl",
-  "alter": 32,
-  "rolle": "Räucherei",
-  "text": "Nina Prahl (32), Räucherei.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Harter Kern"
-  ],
-  "zeile": 312,
-  "art": "text"
- },
- {
-  "name": "Kai Mauer",
-  "alter": 45,
-  "rolle": "Hafenarbeiter in Norderhavn",
-  "text": "Kai Mauer (45), Hafenarbeiter in Norderhavn.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Harter Kern"
-  ],
-  "zeile": 314,
-  "art": "text"
- },
- {
-  "name": "Martina Brandt",
-  "alter": 39,
-  "rolle": "Segelmacherin",
-  "text": "Martina Brandt (39), Segelmacherin.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Harter Kern"
-  ],
-  "zeile": 316,
-  "art": "text"
- },
- {
-  "name": "Hans-Peter Baasch",
-  "alter": 61,
-  "rolle": "Schlosser. Seit 2002 dabei, 24 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
-  "text": "Untersetzt, kahl, Brille. Verwitwet. Macht Beschläge und Winden — und hält das HLF 10 in Schuss.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Harter Kern"
-  ],
-  "zeile": 318,
-  "art": "prosa"
- },
- {
-  "name": "Lena Timm",
-  "alter": 26,
-  "rolle": "Strandverwaltung. Seit 2023 dabei, 3 Jahre, Dräger HPS SafeGuard",
-  "text": "Hochgewachsen, rothaarig, Sommersprossen. Ledig. Jüngste in der Wehr, im Sommer den ganzen Tag draußen.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Harter Kern"
-  ],
-  "zeile": 320,
-  "art": "prosa"
- },
- {
-  "name": "Lennart Seifert",
-  "alter": 27,
-  "rolle": "hauptberuflich Feuerwehrmann in Nesborg",
-  "text": "Lennart Seifert (27), hauptberuflich Feuerwehrmann in Nesborg.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Harter Kern"
-  ],
-  "zeile": 322,
-  "art": "text"
- },
- {
-  "name": "Hanne-Marie Petersen-Cordes",
-  "alter": 39,
-  "rolle": "Fischverarbeitung im Hafenviertel",
-  "text": "Hanne-Marie Petersen-Cordes (39), Fischverarbeitung im Hafenviertel, spült Netze im Schlaf sauber",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Erweiterter Kern"
-  ],
-  "zeile": 326,
-  "art": "text"
- },
- {
-  "name": "Karsten-Otto Fock",
-  "alter": 52,
-  "rolle": "Bootsbauer",
-  "text": "Karsten-Otto Fock (52), Bootsbauer, flickt auch fremde Kähne",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Erweiterter Kern"
-  ],
-  "zeile": 326,
-  "art": "text"
- },
- {
-  "name": "Karin-Marie Andresen",
-  "alter": 31,
-  "rolle": "Erzieherin",
-  "text": "Karin-Marie Andresen (31), Erzieherin, bringt jedes Jahr eine Klasse zum Gerätehaus",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Erweiterter Kern"
-  ],
-  "zeile": 326,
-  "art": "text"
- },
- {
-  "name": "Sven-Jürgen Matzen",
-  "alter": 46,
-  "rolle": "Deichvogt",
-  "text": "Sven-Jürgen Matzen (46), Deichvogt, kennt jede schwache Stelle",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Erweiterter Kern"
-  ],
-  "zeile": 326,
-  "art": "text"
- },
- {
-  "name": "Renate Hoyer",
-  "alter": 58,
-  "rolle": "Rentnerin",
-  "text": "Renate Hoyer (58), Rentnerin, war Krankenschwester, macht Erste-Hilfe-Kurse",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Erweiterter Kern"
-  ],
-  "zeile": 326,
-  "art": "text"
- },
- {
-  "name": "Klaus Duncker",
-  "alter": 35,
-  "rolle": "Zimmermann",
-  "text": "Klaus Duncker (35), Zimmermann, baut jedes Jahr die Standbühne fürs Dorffest",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Erweiterter Kern"
-  ],
-  "zeile": 326,
-  "art": "text"
- },
- {
-  "name": "Thöre Eggersen",
-  "alter": 46,
-  "rolle": "Wehrführer",
-  "text": "Truppführer · ja · — · Wehrführer · Wasserrettungszug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 332,
-  "art": "zelle"
- },
- {
-  "name": "Marie-Sophie Hinrichsen",
-  "alter": 38,
-  "rolle": "Stellvertreterin",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 333,
-  "art": "zelle"
- },
- {
-  "name": "Tomke Nielsen",
-  "alter": 52,
-  "rolle": "Gerätewart",
-  "text": "Truppführer · ja · ja · Gerätewart ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 334,
-  "art": "zelle"
- },
- {
-  "name": "Ernst Fall",
-  "alter": 56,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 335,
-  "art": "zelle"
- },
- {
-  "name": "Nina Prahl",
-  "alter": 32,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 336,
-  "art": "zelle"
- },
- {
-  "name": "Kai Mauer",
-  "alter": 45,
-  "rolle": "",
-  "text": "Truppführer · ja · ja ·  · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 337,
-  "art": "zelle"
- },
- {
-  "name": "Martina Brandt",
-  "alter": 39,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  · Wasserrettungszug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 338,
-  "art": "zelle"
- },
- {
-  "name": "Hans-Peter Baasch",
-  "alter": 61,
-  "rolle": "",
-  "text": "Truppführer · — · ja ·  · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 339,
-  "art": "zelle"
- },
- {
-  "name": "Lena Timm",
-  "alter": 26,
-  "rolle": "",
-  "text": "Truppmann 2 · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 340,
-  "art": "zelle"
- },
- {
-  "name": "Lennart Seifert",
-  "alter": 27,
-  "rolle": "",
-  "text": "Gruppenführer/Zugführer · ja · ja · hauptamtlich in Nesborg · Fachzug THL (zweiter Zugführer)",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 341,
-  "art": "zelle"
- },
- {
-  "name": "Hanne-Marie Petersen-Cordes",
-  "alter": 39,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 342,
-  "art": "zelle"
- },
- {
-  "name": "Karsten-Otto Fock",
-  "alter": 52,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  · Wasserrettungszug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 343,
-  "art": "zelle"
- },
- {
-  "name": "Karin-Marie Andresen",
-  "alter": 31,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 344,
-  "art": "zelle"
- },
- {
-  "name": "Sven-Jürgen Matzen",
-  "alter": 46,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  · Gefahrstoffzug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 345,
-  "art": "zelle"
- },
- {
-  "name": "Renate Hoyer",
-  "alter": 58,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · — · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 346,
-  "art": "zelle"
- },
- {
-  "name": "Klaus Duncker",
-  "alter": 35,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "03 · Sandhörn — Kennung 5",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 347,
-  "art": "zelle"
- },
- {
-  "name": "Ede Sievertsen",
-  "alter": 52,
-  "rolle": "Wehrführer",
-  "text": "Ede Sievertsen (52), Wehrführer.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Führung"
-  ],
-  "zeile": 385,
-  "art": "text"
- },
- {
-  "name": "Christian Boldt",
-  "alter": 48,
-  "rolle": "Gruppenführer",
-  "text": "Christian Boldt (48), Gruppenführer.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Führung"
-  ],
-  "zeile": 387,
-  "art": "text"
- },
- {
-  "name": "Carina Rickert",
-  "alter": 37,
-  "rolle": "Stellvertreterin",
-  "text": "Carina Rickert (37), Stellvertreterin.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Führung"
-  ],
-  "zeile": 389,
-  "art": "text"
- },
- {
-  "name": "Georg Ipsen",
-  "alter": 54,
-  "rolle": "Gerätewart. Seit 2002 dabei, 24 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
-  "text": "Untersetzt, weißer Bart, langsam. Verwitwet. Betreut das TLF 16/25, seit er dreißig ist — **er sagt, es sei besser als sein Ruf.**",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Führung"
-  ],
-  "zeile": 391,
-  "art": "prosa"
- },
- {
-  "name": "Beate Lembke",
-  "alter": 43,
-  "rolle": "Küstenpflege",
-  "text": "Beate Lembke (43), Küstenpflege.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Harter Kern"
-  ],
-  "zeile": 395,
-  "art": "text"
- },
- {
-  "name": "Albert Tross",
-  "alter": 29,
-  "rolle": "Fischer",
-  "text": "Albert Tross (29), Fischer.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Harter Kern"
-  ],
-  "zeile": 397,
-  "art": "text"
- },
- {
-  "name": "Monika Fock",
-  "alter": 51,
-  "rolle": "Kaufmannsladen. Seit 2008 dabei, 18 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
-  "text": "Klein, rund, silberne Kurzhaarfrisur. Geschieden. **Ihr Laden liegt gegenüber dem Feuerwehrhaus.**",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Harter Kern"
-  ],
-  "zeile": 399,
-  "art": "prosa"
- },
- {
-  "name": "Sebastian Gronau",
-  "alter": 35,
-  "rolle": "Strandverwaltung",
-  "text": "Sebastian Gronau (35), Strandverwaltung.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Harter Kern"
-  ],
-  "zeile": 401,
-  "art": "text"
- },
- {
-  "name": "Verena Dallmann",
-  "alter": 40,
-  "rolle": "Apothekenfiliale",
-  "text": "Verena Dallmann (40), Apothekenfiliale.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Harter Kern"
-  ],
-  "zeile": 403,
-  "art": "text"
- },
- {
-  "name": "Hartmut Cordts",
-  "alter": 59,
-  "rolle": "Fährbetrieb. Seit 2005 dabei, 21 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
-  "text": "Breit, schwer, tiefe Stimme. Verheiratet. Macht die Leinen am Anleger fest — **und ist damit immer am Hafen.**",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Harter Kern"
-  ],
-  "zeile": 405,
-  "art": "prosa"
- },
- {
-  "name": "Kirsten-Christa Petersen-Ahlfsen",
-  "alter": 44,
-  "rolle": "arbeitet in der Pension",
-  "text": "Kirsten-Christa Petersen-Ahlfsen (44), arbeitet in der Pension, kennt jeden Gast beim Namen",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Erweiterter Kern"
-  ],
-  "zeile": 409,
-  "art": "text"
- },
- {
-  "name": "Jens-Ove Andersen",
-  "alter": 37,
-  "rolle": "Fischer",
-  "text": "Jens-Ove Andersen (37), Fischer, fährt seit der Jugend mit",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Erweiterter Kern"
-  ],
-  "zeile": 409,
-  "art": "text"
- },
- {
-  "name": "Eva-Kathrin Brandt-Sörensen",
-  "alter": 29,
-  "rolle": "Kellnerin im Fährcafé",
-  "text": "Eva-Kathrin Brandt-Sörensen (29), Kellnerin im Fährcafé, lacht viel",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Erweiterter Kern"
-  ],
-  "zeile": 409,
-  "art": "text"
- },
- {
-  "name": "Karl-Peter Lorenzen-Carstensen",
-  "alter": 52,
-  "rolle": "Zimmermann",
-  "text": "Karl-Peter Lorenzen-Carstensen (52), Zimmermann, baute die neue Bootsbrücke mit",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Erweiterter Kern"
-  ],
-  "zeile": 409,
-  "art": "text"
- },
- {
-  "name": "Marie-Ann Reimers-Clausen",
-  "alter": 33,
-  "rolle": "Krankenschwester",
-  "text": "Marie-Ann Reimers-Clausen (33), Krankenschwester, pendelt zum Festland",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Erweiterter Kern"
-  ],
-  "zeile": 409,
-  "art": "text"
- },
- {
-  "name": "Bernd Struve",
-  "alter": 58,
-  "rolle": "Ruheständler",
-  "text": "Bernd Struve (58), Ruheständler, war Deichgräf, kennt jede Flut",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Erweiterter Kern"
-  ],
-  "zeile": 409,
-  "art": "text"
- },
- {
-  "name": "Ede Sievertsen",
-  "alter": 52,
-  "rolle": "Wehrführer",
-  "text": "Truppführer · ja · ja · Wehrführer · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 415,
-  "art": "zelle"
- },
- {
-  "name": "Christian Boldt",
-  "alter": 48,
-  "rolle": "Gruppenführer",
-  "text": "Truppführer · ja · ja · Gruppenführer · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 416,
-  "art": "zelle"
- },
- {
-  "name": "Carina Rickert",
-  "alter": 37,
-  "rolle": "Stellvertreterin",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 417,
-  "art": "zelle"
- },
- {
-  "name": "Georg Ipsen",
-  "alter": 54,
-  "rolle": "Gerätewart",
-  "text": "Truppführer · ja · ja · Gerätewart ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 418,
-  "art": "zelle"
- },
- {
-  "name": "Beate Lembke",
-  "alter": 43,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 419,
-  "art": "zelle"
- },
- {
-  "name": "Albert Tross",
-  "alter": 29,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  · Wasserrettungszug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 420,
-  "art": "zelle"
- },
- {
-  "name": "Monika Fock",
-  "alter": 51,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 421,
-  "art": "zelle"
- },
- {
-  "name": "Sebastian Gronau",
-  "alter": 35,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 422,
-  "art": "zelle"
- },
- {
-  "name": "Verena Dallmann",
-  "alter": 40,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 423,
-  "art": "zelle"
- },
- {
-  "name": "Hartmut Cordts",
-  "alter": 59,
-  "rolle": "",
-  "text": "Truppführer · — · ja ·  · Wasserrettungszug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 424,
-  "art": "zelle"
- },
- {
-  "name": "Kirsten-Christa Petersen-Ahlfsen",
-  "alter": 44,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 425,
-  "art": "zelle"
- },
- {
-  "name": "Jens-Ove Andersen",
-  "alter": 37,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  · Wasserrettungszug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 426,
-  "art": "zelle"
- },
- {
-  "name": "Eva-Kathrin Brandt-Sörensen",
-  "alter": 29,
-  "rolle": "erw. Kern",
-  "text": "Truppmann 2 · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 427,
-  "art": "zelle"
- },
- {
-  "name": "Karl-Peter Lorenzen-Carstensen",
-  "alter": 52,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 428,
-  "art": "zelle"
- },
- {
-  "name": "Marie-Ann Reimers-Clausen",
-  "alter": 33,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 429,
-  "art": "zelle"
- },
- {
-  "name": "Rolf-Broder Struve-Jepsen",
-  "alter": 58,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · — · — ·  · Gefahrstoffzug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 430,
-  "art": "zelle"
- },
- {
-  "name": "Jes Wollesen",
-  "alter": 49,
-  "rolle": "Vormann",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Besatzung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Die DGzRS-Station Bakendorp",
-   "Die Besatzung"
-  ],
-  "zeile": 467,
-  "art": "zelle"
- },
- {
-  "name": "Markus Kelting",
-  "alter": 44,
-  "rolle": "Vormann",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Besatzung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Die DGzRS-Station Bakendorp",
-   "Die Besatzung"
-  ],
-  "zeile": 468,
-  "art": "zelle"
- },
- {
-  "name": "Dominik Rehder",
-  "alter": 38,
-  "rolle": "Maschinist",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Besatzung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Die DGzRS-Station Bakendorp",
-   "Die Besatzung"
-  ],
-  "zeile": 469,
-  "art": "zelle"
- },
- {
-  "name": "Bastian Siems",
-  "alter": 33,
-  "rolle": "Maschinist",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Besatzung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Die DGzRS-Station Bakendorp",
-   "Die Besatzung"
-  ],
-  "zeile": 470,
-  "art": "zelle"
- },
- {
-  "name": "Nick Olaus",
-  "alter": 52,
-  "rolle": "Rettungsmann",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Besatzung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Die DGzRS-Station Bakendorp",
-   "Die Besatzung"
-  ],
-  "zeile": 471,
-  "art": "zelle"
- },
- {
-  "name": "Martin S. Horn",
-  "alter": 41,
-  "rolle": "Rettungsmann",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Besatzung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Die DGzRS-Station Bakendorp",
-   "Die Besatzung"
-  ],
-  "zeile": 472,
-  "art": "zelle"
- },
- {
-  "name": "Tobias Jebsen",
-  "alter": 36,
-  "rolle": "Rettungsmann",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Besatzung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Die DGzRS-Station Bakendorp",
-   "Die Besatzung"
-  ],
-  "zeile": 473,
-  "art": "zelle"
- },
- {
-  "name": "Dennis Griem",
-  "alter": 29,
-  "rolle": "Rettungsmann",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Besatzung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Die DGzRS-Station Bakendorp",
-   "Die Besatzung"
-  ],
-  "zeile": 474,
-  "art": "zelle"
- },
- {
-  "name": "Mika Erdmann",
-  "alter": 47,
-  "rolle": "Rettungsmann",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Besatzung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "04 · Bakendorp — Kennung 6",
-   "Die DGzRS-Station Bakendorp",
-   "Die Besatzung"
-  ],
-  "zeile": 475,
-  "art": "zelle"
- },
- {
-  "name": "Ihno Fedders",
-  "alter": 51,
-  "rolle": "Wehrführer",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Führung"
-  ],
-  "zeile": 524,
-  "art": "zelle"
- },
- {
-  "name": "Rembert Ahsbahs",
-  "alter": 47,
-  "rolle": "Stellvertreter",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Führung"
-  ],
-  "zeile": 525,
-  "art": "zelle"
- },
- {
-  "name": "Wilke Emcke",
-  "alter": 58,
-  "rolle": "Hof in der Mitte",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Führung"
-  ],
-  "zeile": 526,
-  "art": "zelle"
- },
- {
-  "name": "Dirk Brodthagen",
-  "alter": 39,
-  "rolle": "Gerätewart",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Führung"
-  ],
-  "zeile": 527,
-  "art": "zelle"
- },
- {
-  "name": "Bernhard Warnke",
-  "alter": 57,
-  "rolle": "Forstwirt. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
-  "text": "Groß, schwer, wettergegerbtes Gesicht, grauer Dreitagebart. Verheiratet. Eigener Wald am Nordrand, arbeitet allein und ist über Funk kaum erreichbar — **aber die Sirene hört er überall.**",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Harter Kern"
-  ],
-  "zeile": 531,
-  "art": "prosa"
- },
- {
-  "name": "Maike Gerdes",
-  "alter": 34,
-  "rolle": "Sägewerk",
-  "text": "Maike Gerdes (34), Sägewerk.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Harter Kern"
-  ],
-  "zeile": 533,
-  "art": "text"
- },
- {
-  "name": "Sibbert Dethlefs",
-  "alter": 63,
-  "rolle": "Zusteller. Seit 2001 dabei, 25 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
-  "text": "Den halben Tag auf den Sandwegen unterwegs. **Der Einzige, der bei einer Suche im Wald sofort sagen kann, wer wo wohnt.**",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Harter Kern"
-  ],
-  "zeile": 535,
-  "art": "prosa"
- },
- {
-  "name": "Jutta Lohmann",
-  "alter": 46,
-  "rolle": "kleiner Hof",
-  "text": "Jutta Lohmann (46), kleiner Hof.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Harter Kern"
-  ],
-  "zeile": 537,
-  "art": "text"
- },
- {
-  "name": "Kevin Bendixen",
-  "alter": 28,
-  "rolle": "Homeoffice",
-  "text": "Kevin Bendixen (28), Homeoffice.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Harter Kern"
-  ],
-  "zeile": 539,
-  "art": "text"
- },
- {
-  "name": "Rudolf Steen",
-  "alter": 66,
-  "rolle": "Ruheständler. Seit 1998 dabei, 28 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
-  "text": "Klein, drahtig, kahl. Verwitwet. War Waldarbeiter, seit fünf Jahren zu Hause und im Sommer trotzdem täglich im Bestand unterwegs.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Harter Kern"
-  ],
-  "zeile": 541,
-  "art": "prosa"
- },
- {
-  "name": "Lisa-Elke Petersen-Asmussen",
-  "alter": 46,
-  "rolle": "Hof am Waldrand",
-  "text": "Lisa-Elke Petersen-Asmussen (46), Hof am Waldrand, hält Bienen nebenbei",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Erweiterter Kern"
-  ],
-  "zeile": 545,
-  "art": "text"
- },
- {
-  "name": "Karsten Ohl",
-  "alter": 39,
-  "rolle": "Selbstständiger Schreiner",
-  "text": "Karsten Ohl (39), Selbstständiger Schreiner, Werkstatt am Haus",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Erweiterter Kern"
-  ],
-  "zeile": 545,
-  "art": "text"
- },
- {
-  "name": "Anke-Marie Rohde",
-  "alter": 52,
-  "rolle": "Reitstall im Süden",
-  "text": "Anke-Marie Rohde (52), Reitstall im Süden, kennt jeden Sandweg zu Pferd",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Erweiterter Kern"
-  ],
-  "zeile": 545,
-  "art": "text"
- },
- {
-  "name": "Frerk Duncker",
-  "alter": 31,
-  "rolle": "Forstarbeiter bei Warnke",
-  "text": "Frerk Duncker (31), Forstarbeiter bei Warnke, jüngster im erweiterten Kern",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Erweiterter Kern"
-  ],
-  "zeile": 545,
-  "art": "text"
- },
- {
-  "name": "Beke Timmermann",
-  "alter": 58,
-  "rolle": "Ruheständlerin",
-  "text": "Beke Timmermann (58), Ruheständlerin, war Dorfhebamme für die ganze Streusiedlung",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Erweiterter Kern"
-  ],
-  "zeile": 545,
-  "art": "text"
- },
- {
-  "name": "Ihno Fedders",
-  "alter": 51,
-  "rolle": "Wehrführer",
-  "text": "Truppführer · ja · ja · Wehrführer · Waldbrandzug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 551,
-  "art": "zelle"
- },
- {
-  "name": "Rembert Ahsbahs",
-  "alter": 47,
-  "rolle": "Stellvertreter",
-  "text": "Truppführer · ja · ja ·  · Waldbrandzug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 552,
-  "art": "zelle"
- },
- {
-  "name": "Wilke Emcke",
-  "alter": 58,
-  "rolle": "Hof in der Mitte",
-  "text": "Truppführer · ja · ja ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 553,
-  "art": "zelle"
- },
- {
-  "name": "Dirk Brodthagen",
-  "alter": 39,
-  "rolle": "Gerätewart",
-  "text": "Truppführer · ja · ja · Gerätewart ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 554,
-  "art": "zelle"
- },
- {
-  "name": "Bernhard Warnke",
-  "alter": 57,
-  "rolle": "Zugführer Waldbrandzug",
-  "text": "Truppführer · ja · ja · Zugführer · Waldbrandzug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 555,
-  "art": "zelle"
- },
- {
-  "name": "Maike Gerdes",
-  "alter": 34,
-  "rolle": "",
-  "text": "Truppführer · ja · ja ·  · Waldbrandzug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 556,
-  "art": "zelle"
- },
- {
-  "name": "Sibbert Dethlefs",
-  "alter": 63,
-  "rolle": "",
-  "text": "Truppführer · — · ja ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 557,
-  "art": "zelle"
- },
- {
-  "name": "Jutta Lohmann",
-  "alter": 46,
-  "rolle": "",
-  "text": "Truppführer · ja · ja ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 558,
-  "art": "zelle"
- },
- {
-  "name": "Kevin Bendixen",
-  "alter": 28,
-  "rolle": "",
-  "text": "Truppmann 2 · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 559,
-  "art": "zelle"
- },
- {
-  "name": "Rudolf Steen",
-  "alter": 66,
-  "rolle": "",
-  "text": "Truppführer · — · ja ·  · Waldbrandzug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 560,
-  "art": "zelle"
- },
- {
-  "name": "Lisa-Elke Petersen-Asmussen",
-  "alter": 46,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 561,
-  "art": "zelle"
- },
- {
-  "name": "Karsten Ohl",
-  "alter": 39,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 562,
-  "art": "zelle"
- },
- {
-  "name": "Anke-Marie Rohde",
-  "alter": 52,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 563,
-  "art": "zelle"
- },
- {
-  "name": "Frerk Duncker",
-  "alter": 31,
-  "rolle": "erw. Kern",
-  "text": "Truppmann 2 · ja · — ·  · Waldbrandzug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 564,
-  "art": "zelle"
- },
- {
-  "name": "Beke Timmermann",
-  "alter": 58,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · — · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "05 · Holtum — Kennung 7",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 565,
-  "art": "zelle"
- },
- {
-  "name": "Ulfert Grotkopp",
-  "alter": 52,
-  "rolle": "Wehrführer",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Führung"
-  ],
-  "zeile": 610,
-  "art": "zelle"
- },
- {
-  "name": "Janina Schnoor",
-  "alter": 35,
-  "rolle": "Stellvertreterin",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Führung"
-  ],
-  "zeile": 611,
-  "art": "zelle"
- },
- {
-  "name": "Wiebke Tewes",
-  "alter": 34,
-  "rolle": "Gerätewartin",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Führung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Führung"
-  ],
-  "zeile": 612,
-  "art": "zelle"
- },
- {
-  "name": "Andreas Timmen",
-  "alter": 49,
-  "rolle": "Landwirt",
-  "text": "Andreas Timmen (49), Landwirt.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Harter Kern"
-  ],
-  "zeile": 616,
-  "art": "text"
- },
- {
-  "name": "Bettina Renken",
-  "alter": 38,
-  "rolle": "Apotheke",
-  "text": "Bettina Renken (38), Apotheke.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Harter Kern"
-  ],
-  "zeile": 618,
-  "art": "text"
- },
- {
-  "name": "Marc Ehlers",
-  "alter": 44,
-  "rolle": "Elektriker",
-  "text": "Marc Ehlers (44), Elektriker.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Harter Kern"
-  ],
-  "zeile": 620,
-  "art": "text"
- },
- {
-  "name": "Laura Kramp",
-  "alter": 31,
-  "rolle": "Hofnachfolgerin",
-  "text": "Laura Kramp (31), Hofnachfolgerin.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Harter Kern"
-  ],
-  "zeile": 622,
-  "art": "text"
- },
- {
-  "name": "Volker Meins",
-  "alter": 55,
-  "rolle": "Schmied. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
-  "text": "Untersetzt, kahl, Brandnarben an den Unterarmen. Verheiratet. Beschlägt Pferde und repariert Landmaschinen im Ring.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Harter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Harter Kern"
-  ],
-  "zeile": 624,
-  "art": "prosa"
- },
- {
-  "name": "Wendel Harms",
-  "alter": 49,
-  "rolle": "Hof im Ring",
-  "text": "Wendel Harms (49), Hof im Ring, hält Milchvieh",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Erweiterter Kern"
-  ],
-  "zeile": 628,
-  "art": "text"
- },
- {
-  "name": "Hanne-Kathrin Sievers",
-  "alter": 36,
-  "rolle": "Käserei",
-  "text": "Hanne-Kathrin Sievers (36), Käserei, verkauft ab Hof",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Erweiterter Kern"
-  ],
-  "zeile": 628,
-  "art": "text"
- },
- {
-  "name": "Jan-Hauke Timmen",
-  "alter": 24,
-  "rolle": "Neffe von Andreas Timmen",
-  "text": "Jan-Hauke Timmen (24), Neffe von Andreas Timmen, hilft auf dem Hof mit",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Erweiterter Kern"
-  ],
-  "zeile": 628,
-  "art": "text"
- },
- {
-  "name": "Sina Ewers",
-  "alter": 41,
-  "rolle": "Dorfschule",
-  "text": "Sina Ewers (41), Dorfschule, unterrichtet die Kleinsten",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Erweiterter Kern"
-  ],
-  "zeile": 628,
-  "art": "text"
- },
- {
-  "name": "Kord Meins",
-  "alter": 52,
-  "rolle": "Bruder von Volker Meins",
-  "text": "Kord Meins (52), Bruder von Volker Meins, arbeitet mit ihm in der Schmiede",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Erweiterter Kern"
-  ],
-  "zeile": 628,
-  "art": "text"
- },
- {
-  "name": "Britta-Lene Hachmann",
-  "alter": 33,
-  "rolle": "Hofnachfolgerin",
-  "text": "Britta-Lene Hachmann (33), Hofnachfolgerin, hält Bienenvölker",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Erweiterter Kern"
-  ],
-  "zeile": 628,
-  "art": "text"
- },
- {
-  "name": "Onno Deters",
-  "alter": 58,
-  "rolle": "Ruheständler",
-  "text": "Onno Deters (58), Ruheständler, war Melker, kennt jede Kuh im Ring beim Namen",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Erweiterter Kern",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Erweiterter Kern"
-  ],
-  "zeile": 628,
-  "art": "text"
- },
- {
-  "name": "Ulfert Grotkopp",
-  "alter": 52,
-  "rolle": "Wehrführer",
-  "text": "Truppführer · ja · ja · Wehrführer ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 634,
-  "art": "zelle"
- },
- {
-  "name": "Janina Schnoor",
-  "alter": 35,
-  "rolle": "Stellvertreterin",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 635,
-  "art": "zelle"
- },
- {
-  "name": "Wiebke Tewes",
-  "alter": 34,
-  "rolle": "Gerätewartin",
-  "text": "Truppführer · ja · ja · Gerätewart ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 636,
-  "art": "zelle"
- },
- {
-  "name": "Andreas Timmen",
-  "alter": 49,
-  "rolle": "",
-  "text": "Truppführer · ja · ja · CBRN-Erkunder · Gefahrstoffzug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 637,
-  "art": "zelle"
- },
- {
-  "name": "Bettina Renken",
-  "alter": 38,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 638,
-  "art": "zelle"
- },
- {
-  "name": "Marc Ehlers",
-  "alter": 44,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 639,
-  "art": "zelle"
- },
- {
-  "name": "Laura Kramp",
-  "alter": 31,
-  "rolle": "",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 640,
-  "art": "zelle"
- },
- {
-  "name": "Volker Meins",
-  "alter": 55,
-  "rolle": "",
-  "text": "Truppführer · ja · ja ·  · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 641,
-  "art": "zelle"
- },
- {
-  "name": "Wendel Harms",
-  "alter": 49,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · ja ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 642,
-  "art": "zelle"
- },
- {
-  "name": "Hanne-Kathrin Sievers",
-  "alter": 36,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 643,
-  "art": "zelle"
- },
- {
-  "name": "Jan-Hauke Timmen",
-  "alter": 24,
-  "rolle": "erw. Kern",
-  "text": "Truppmann 2 · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 644,
-  "art": "zelle"
- },
- {
-  "name": "Christa-Sophie Ewers",
-  "alter": 41,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 645,
-  "art": "zelle"
- },
- {
-  "name": "Kord Meins",
-  "alter": 52,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · ja ·  · TH-Zug",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 646,
-  "art": "zelle"
- },
- {
-  "name": "Britta-Lene Hachmann",
-  "alter": 33,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · ja · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 647,
-  "art": "zelle"
- },
- {
-  "name": "Onno Deters",
-  "alter": 58,
-  "rolle": "erw. Kern",
-  "text": "Truppführer · — · — ·  ·",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Qualifikationen nach FwDV 2",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "06 · Osterlund — Kennung 8",
-   "Qualifikationen nach FwDV 2"
-  ],
-  "zeile": 648,
-  "art": "zelle"
- },
- {
-  "name": "Detlev Sierk",
-  "alter": 57,
-  "rolle": "HiVis Gelb",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Weste",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "09 · Kennzeichnung im Einsatz",
-   "Die Weste"
-  ],
-  "zeile": 784,
-  "art": "zelle"
- },
- {
-  "name": "Detlev Sierk",
-  "alter": 57,
-  "rolle": "Stabsleitung",
-  "text": "",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Der Führungsstab des Kreises",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Der Führungsstab des Kreises"
-  ],
-  "zeile": 809,
-  "art": "zelle"
- },
- {
-  "name": "Carina Uhl",
-  "alter": 39,
-  "rolle": "S 1 · Personal und Innerer Dienst",
-  "text": "Leitstelle",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Der Führungsstab des Kreises",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Der Führungsstab des Kreises"
-  ],
-  "zeile": 810,
-  "art": "zelle"
- },
- {
-  "name": "Hartmut Meyn",
-  "alter": 48,
-  "rolle": "S 2 · Lage",
-  "text": "Einsatzstelle",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Der Führungsstab des Kreises",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Der Führungsstab des Kreises"
-  ],
-  "zeile": 811,
-  "art": "zelle"
- },
- {
-  "name": "Maike Frerichs",
-  "alter": 44,
-  "rolle": "S 3 · Einsatz",
-  "text": "Einsatzstelle",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Der Führungsstab des Kreises",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Der Führungsstab des Kreises"
-  ],
-  "zeile": 812,
-  "art": "zelle"
- },
- {
-  "name": "Dieter Hinz",
-  "alter": 55,
-  "rolle": "S 4 · Versorgung",
-  "text": "Leitstelle",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Der Führungsstab des Kreises",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Der Führungsstab des Kreises"
-  ],
-  "zeile": 813,
-  "art": "zelle"
- },
- {
-  "name": "Vanessa Gerken",
-  "alter": 35,
-  "rolle": "S 5 · Presse und Medien",
-  "text": "Einsatzstelle",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Der Führungsstab des Kreises",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Der Führungsstab des Kreises"
-  ],
-  "zeile": 814,
-  "art": "zelle"
- },
- {
-  "name": "Rolf Ewers",
-  "alter": 43,
-  "rolle": "S 6 · IuK",
-  "text": "Leitstelle",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Der Führungsstab des Kreises",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Der Führungsstab des Kreises"
-  ],
-  "zeile": 815,
-  "art": "zelle"
- },
- {
-  "name": "Jutta Rathmann",
-  "alter": 46,
-  "rolle": "",
-  "text": "Notfallsanitäterin auf der Rettungswache Reetum, seit vierzehn Jahren im Dienst, Führungsausbildung an der Landesfeuerwehrschule. Fährt normal Schicht und ist im Wechsel in Rufbereitschaft.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Organisatorische Leitung Rettungsdienst",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Organisatorische Leitung Rettungsdienst"
-  ],
-  "zeile": 829,
-  "art": "prosa"
- },
- {
-  "name": "Ralf Tietjen",
-  "alter": 52,
-  "rolle": "",
-  "text": "Notfallsanitäter in Nesborg und **seit dreißig Jahren in der dortigen Wehr** — bei ihm kommen Rettungsdienst und Feuerwehr in einer Person zusammen.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Organisatorische Leitung Rettungsdienst",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Organisatorische Leitung Rettungsdienst"
-  ],
-  "zeile": 831,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Christiane Ziemer",
-  "alter": 52,
-  "rolle": "",
-  "text": "Christiane Ziemer (52). Fachärztin für Anästhesiologie am Reetumer Klinikum, Zusatzbezeichnung Notfallmedizin, seit achtzehn Jahren im Notarztdienst.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Leitende Notärzte",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Leitende Notärzte"
-  ],
-  "zeile": 839,
-  "art": "text"
- },
- {
-  "name": "Dr. Bernhard Oltmann",
-  "alter": 47,
-  "rolle": "",
-  "text": "Bernhard Oltmann (47). Facharzt für Innere Medizin mit Zusatzbezeichnung Notfallmedizin, ebenfalls am Klinikum, fährt das NEF im Wechsel.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Leitende Notärzte",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Leitende Notärzte"
-  ],
-  "zeile": 841,
-  "art": "text"
- },
- {
-  "name": "Ihno Fedders",
-  "alter": 51,
-  "rolle": "Forst und Waldbrand",
-  "text": "Wehrführer Holtum",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Fachberater",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Die Fachberater"
-  ],
-  "zeile": 849,
-  "art": "zelle"
- },
- {
-  "name": "Femke Mulder",
-  "alter": 35,
-  "rolle": "Hafen und Wasserverkehr",
-  "text": "Stellvertreterin Frederikskoog, arbeitet im Kleinen Hafen",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Fachberater",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Die Fachberater"
-  ],
-  "zeile": 850,
-  "art": "zelle"
- },
- {
-  "name": "Willemke Scholten",
-  "alter": 31,
-  "rolle": "Bahn",
-  "text": "harter Kern Frederikskoog",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Fachberater",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Die Fachberater"
-  ],
-  "zeile": 851,
-  "art": "zelle"
- },
- {
-  "name": "Marc Ehlers",
-  "alter": 44,
-  "rolle": "Elektroversorgung",
-  "text": "harter Kern Osterlund",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Fachberater",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Die Fachberater"
-  ],
-  "zeile": 852,
-  "art": "zelle"
- },
- {
-  "name": "Sandra Delfs",
-  "alter": 36,
-  "rolle": "Krankenhaus und Betten",
-  "text": "Stellvertreterin Langby, arbeitet im Reetumer Klinikum",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Fachberater",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Die Fachberater"
-  ],
-  "zeile": 853,
-  "art": "zelle"
- },
- {
-  "name": "Verena Dallmann",
-  "alter": 40,
-  "rolle": "Arzneimittel und Gefahrstoffe",
-  "text": "harter Kern Bakendorp",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Fachberater",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Die Fachberater"
-  ],
-  "zeile": 854,
-  "art": "zelle"
- },
- {
-  "name": "Andreas Timmen",
-  "alter": 49,
-  "rolle": "Landwirtschaft und Tierrettung",
-  "text": "harter Kern Osterlund",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Fachberater",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Die Fachberater"
-  ],
-  "zeile": 855,
-  "art": "zelle"
- },
- {
-  "name": "Beate Lembke",
-  "alter": 43,
-  "rolle": "Küste und Naturschutz",
-  "text": "harter Kern Bakendorp",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Fachberater",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Die Fachberater"
-  ],
-  "zeile": 856,
-  "art": "zelle"
- },
- {
-  "name": "Siegfried Böttger",
-  "alter": 55,
-  "rolle": "Bau und Statik",
-  "text": "Gruppenführer FGr Räumen — als THW-Fachberater hinzugezogen, THW Kreisverband Lundharde",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Die Fachberater",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "10 · Führungsstab, OrgL und Fachberater",
-   "Die Fachberater"
-  ],
-  "zeile": 857,
-  "art": "zelle"
- },
- {
-  "name": "Jutta Rathmann",
-  "alter": 46,
-  "rolle": "0/10-1",
-  "text": "First Responder / KdoW · BMW X3 xDrive20d, Ausbau Compoint. 140 kW (190 PS), Allrad, 8-Gang-Automatik. Rauwers Allegiant Signalbalken, Hänsch TFA624, HT Kreuzungsblitz, Heckklappenblitzer, edsc Bedieneinheit, DEFA 230-V-Einspeisung und Heizlüfter, Marderabwehr, Tetra MRT und HRT, LARDIS ONE mini, Heckausbau mit Schwerlastauszügen und Lagerung für medizinische Beladung. RAL 3000",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Privat stationierte KdoW",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "11 · Führungsfahrzeuge des Kreises",
-   "Privat stationierte KdoW"
-  ],
-  "zeile": 885,
-  "art": "zelle"
- },
- {
-  "name": "Ralf Tietjen",
-  "alter": 52,
-  "rolle": "0/10-2",
-  "text": "First Responder / KdoW · wie 0/10-1",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Privat stationierte KdoW",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "11 · Führungsfahrzeuge des Kreises",
-   "Privat stationierte KdoW"
-  ],
-  "zeile": 886,
-  "art": "zelle"
- },
- {
-  "name": "Ihno Fedders",
-  "alter": 51,
-  "rolle": "0/10-3",
-  "text": "KdoW · Ford Ranger Tremor, Allrad, Ausbau Compoint. 151 kW (205 PS) Diesel, 10-Gang-Automatik. Hänsch DBS4000 LED-Signalbalken, Sputnik SL Frontblitzer, Sputnik Mini gelb/blau am Heck, verdeckt verbautes Martin-Presslufthorn, MRT und HRT mit Funkfreisprechanlage, CARLS Funknavigation, edsc CAN-Bus, DEFA-Einspeisung, Unfalldatenschreiber. Auch für das EU-Waldbrandmodul im Ausland vorgesehen",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Privat stationierte KdoW",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "11 · Führungsfahrzeuge des Kreises",
-   "Privat stationierte KdoW"
-  ],
-  "zeile": 887,
-  "art": "zelle"
- },
- {
-  "name": "Andreas Timmen",
-  "alter": 49,
-  "rolle": "0/10-4",
-  "text": "KdoW · Ford Ranger Wildtrak, Allrad, Automatik, Ausbau Compoint. Hänsch DBS5000 Signalbalken, Martin-Presslufthorn, Hänsch Außendurchsage, Digitalfunk, RettBox-Einspeisung, feste Lagerung der Beladung. RAL 3000",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Privat stationierte KdoW",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "11 · Führungsfahrzeuge des Kreises",
-   "Privat stationierte KdoW"
-  ],
-  "zeile": 888,
-  "art": "zelle"
- },
- {
-  "name": "Meike Dohrn",
-  "alter": 49,
-  "rolle": "Reetum",
-  "text": "Zugführerin: Meike Dohrn (49), Reetum, Apothekerin in der Filiale in Nordhörn — Zugführerin ihrer Wehr, Stoffkunde aus dem eigenen Beruf, führt nach Checkliste.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Gefahrstoffzug",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "12 · Sonderzüge des Kreises",
-   "Gefahrstoffzug"
-  ],
-  "zeile": 955,
-  "art": "text"
- },
- {
-  "name": "Gerrit Koster",
-  "alter": 47,
-  "rolle": "",
-  "text": "Gerrit Koster (47) aus Frederikskoog, Silomeister am Schüttgutliegeplatz, bleibt als Fachkraft im Zug — er hantiert beruflich mit genau den Stoffen, um die es hier geht.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Gefahrstoffzug",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "12 · Sonderzüge des Kreises",
-   "Gefahrstoffzug"
-  ],
-  "zeile": 955,
-  "art": "text"
- },
- {
-  "name": "Jörn Sanders-Volkertsen",
-  "alter": 46,
-  "rolle": "Reetum",
-  "text": "Zugführer: Jörn Sanders-Volkertsen (46), Reetum, Kranführer bei der Hafenverwaltung — Zugführer seiner Wehr, arbeitet täglich am Wasser, seine Söhne segeln im Segelclub.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Wasserrettungszug",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "12 · Sonderzüge des Kreises",
-   "Wasserrettungszug"
-  ],
-  "zeile": 974,
-  "art": "text"
- },
- {
-  "name": "Albert Tross",
-  "alter": 29,
-  "rolle": "",
-  "text": "Albert Tross (29) aus Bakendorp, Fischer, bleibt als Fachkraft im Zug — auf dem Wasser zu Hause, seit er geboren ist.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Wasserrettungszug",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "12 · Sonderzüge des Kreises",
-   "Wasserrettungszug"
-  ],
-  "zeile": 974,
-  "art": "text"
- },
- {
-  "name": "Piet Wandschneider",
-  "alter": 52,
-  "rolle": "Nesborg",
-  "text": "Zugführer: Piet Wandschneider (52), Nesborg, Schreinermeister — Zugführer seiner Wehr, führt seit sechs Jahren.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Fachzug Technische Hilfeleistung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "12 · Sonderzüge des Kreises",
-   "Fachzug Technische Hilfeleistung"
-  ],
-  "zeile": 991,
-  "art": "text"
- },
- {
-  "name": "Lennart Seifert",
-  "alter": 27,
-  "rolle": "hauptamtlich Nesborg — weil Lennart im Hauptamt-Dienst nicht immer aus",
-  "text": "Zweiter Zugführer: Lennart Seifert (27), hauptamtlich Nesborg — weil Lennart im Hauptamt-Dienst nicht immer ausrücken kann, braucht der Zug eine zweite Führungskraft; die beiden vertreten sich gegenseitig.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Fachzug Technische Hilfeleistung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "12 · Sonderzüge des Kreises",
-   "Fachzug Technische Hilfeleistung"
-  ],
-  "zeile": 991,
-  "art": "text"
- },
- {
-  "name": "Wiard Bruhn",
-  "alter": 49,
-  "rolle": "",
-  "text": "aus Langby, Kfz-Meister, bleibt als Fachkraft im Zug — technisches Verständnis für schweres Gerät aus dem eigenen Beruf.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Fachzug Technische Hilfeleistung",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "12 · Sonderzüge des Kreises",
-   "Fachzug Technische Hilfeleistung"
-  ],
-  "zeile": 993,
-  "art": "prosa"
- },
- {
-  "name": "Bernhard Warnke",
-  "alter": 57,
-  "rolle": "Holtum",
-  "text": "Zugführer: Bernhard Warnke (57), Holtum, Forstwirt mit Zugführer-Lehrgang — harter Kern seiner Ortswehr, arbeitet im selben Wald, den der Zug schützt.",
-  "band": "Buch_der_Kreiswehren",
-  "abschnitt": "Waldbrandzug",
-  "kopf": [
-   "Buch der Kreiswehren",
-   "12 · Sonderzüge des Kreises",
-   "Waldbrandzug"
-  ],
-  "zeile": 1013,
-  "art": "text"
  },
  {
   "name": "Detlev Sierk",
@@ -3670,10 +120,11 @@
   "abschnitt": "Die feste Besetzung — 13 Mitglieder",
   "kopf": [
    "Buch der Kreiswehren",
-   "13 · Die Führungsgruppe",
+   "3 · Struktur",
+   "Die Führungsgruppe",
    "Die feste Besetzung — 13 Mitglieder"
   ],
-  "zeile": 1025,
+  "zeile": 97,
   "art": "zelle"
  },
  {
@@ -3685,10 +136,11 @@
   "abschnitt": "Die feste Besetzung — 13 Mitglieder",
   "kopf": [
    "Buch der Kreiswehren",
-   "13 · Die Führungsgruppe",
+   "3 · Struktur",
+   "Die Führungsgruppe",
    "Die feste Besetzung — 13 Mitglieder"
   ],
-  "zeile": 1026,
+  "zeile": 98,
   "art": "zelle"
  },
  {
@@ -3700,10 +152,11 @@
   "abschnitt": "Die feste Besetzung — 13 Mitglieder",
   "kopf": [
    "Buch der Kreiswehren",
-   "13 · Die Führungsgruppe",
+   "3 · Struktur",
+   "Die Führungsgruppe",
    "Die feste Besetzung — 13 Mitglieder"
   ],
-  "zeile": 1026,
+  "zeile": 98,
   "art": "zelle"
  },
  {
@@ -3715,10 +168,11 @@
   "abschnitt": "Die feste Besetzung — 13 Mitglieder",
   "kopf": [
    "Buch der Kreiswehren",
-   "13 · Die Führungsgruppe",
+   "3 · Struktur",
+   "Die Führungsgruppe",
    "Die feste Besetzung — 13 Mitglieder"
   ],
-  "zeile": 1027,
+  "zeile": 99,
   "art": "zelle"
  },
  {
@@ -3730,10 +184,11 @@
   "abschnitt": "Die feste Besetzung — 13 Mitglieder",
   "kopf": [
    "Buch der Kreiswehren",
-   "13 · Die Führungsgruppe",
+   "3 · Struktur",
+   "Die Führungsgruppe",
    "Die feste Besetzung — 13 Mitglieder"
   ],
-  "zeile": 1027,
+  "zeile": 99,
   "art": "zelle"
  },
  {
@@ -3745,10 +200,11 @@
   "abschnitt": "Die feste Besetzung — 13 Mitglieder",
   "kopf": [
    "Buch der Kreiswehren",
-   "13 · Die Führungsgruppe",
+   "3 · Struktur",
+   "Die Führungsgruppe",
    "Die feste Besetzung — 13 Mitglieder"
   ],
-  "zeile": 1027,
+  "zeile": 99,
   "art": "zelle"
  },
  {
@@ -3760,10 +216,11 @@
   "abschnitt": "Die feste Besetzung — 13 Mitglieder",
   "kopf": [
    "Buch der Kreiswehren",
-   "13 · Die Führungsgruppe",
+   "3 · Struktur",
+   "Die Führungsgruppe",
    "Die feste Besetzung — 13 Mitglieder"
   ],
-  "zeile": 1027,
+  "zeile": 99,
   "art": "zelle"
  },
  {
@@ -3775,10 +232,2049 @@
   "abschnitt": "Die feste Besetzung — 13 Mitglieder",
   "kopf": [
    "Buch der Kreiswehren",
-   "13 · Die Führungsgruppe",
+   "3 · Struktur",
+   "Die Führungsgruppe",
    "Die feste Besetzung — 13 Mitglieder"
   ],
-  "zeile": 1027,
+  "zeile": 99,
+  "art": "zelle"
+ },
+ {
+  "name": "Detlev Sierk",
+  "alter": 57,
+  "rolle": "Stabsleitung",
+  "text": "",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Der Führungsstab des Kreises",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "3 · Struktur",
+   "Der Führungsstab des Kreises"
+  ],
+  "zeile": 116,
+  "art": "zelle"
+ },
+ {
+  "name": "Carina Uhl",
+  "alter": 39,
+  "rolle": "S 1 · Personal und Innerer Dienst",
+  "text": "Leitstelle",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Der Führungsstab des Kreises",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "3 · Struktur",
+   "Der Führungsstab des Kreises"
+  ],
+  "zeile": 117,
+  "art": "zelle"
+ },
+ {
+  "name": "Hartmut Meyn",
+  "alter": 48,
+  "rolle": "S 2 · Lage",
+  "text": "Einsatzstelle",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Der Führungsstab des Kreises",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "3 · Struktur",
+   "Der Führungsstab des Kreises"
+  ],
+  "zeile": 118,
+  "art": "zelle"
+ },
+ {
+  "name": "Maike Frerichs",
+  "alter": 44,
+  "rolle": "S 3 · Einsatz",
+  "text": "Einsatzstelle",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Der Führungsstab des Kreises",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "3 · Struktur",
+   "Der Führungsstab des Kreises"
+  ],
+  "zeile": 119,
+  "art": "zelle"
+ },
+ {
+  "name": "Dieter Hinz",
+  "alter": 55,
+  "rolle": "S 4 · Versorgung",
+  "text": "Leitstelle",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Der Führungsstab des Kreises",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "3 · Struktur",
+   "Der Führungsstab des Kreises"
+  ],
+  "zeile": 120,
+  "art": "zelle"
+ },
+ {
+  "name": "Vanessa Gerken",
+  "alter": 35,
+  "rolle": "S 5 · Presse und Medien",
+  "text": "Einsatzstelle",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Der Führungsstab des Kreises",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "3 · Struktur",
+   "Der Führungsstab des Kreises"
+  ],
+  "zeile": 121,
+  "art": "zelle"
+ },
+ {
+  "name": "Rolf Ewers",
+  "alter": 43,
+  "rolle": "S 6 · IuK",
+  "text": "Leitstelle",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Der Führungsstab des Kreises",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "3 · Struktur",
+   "Der Führungsstab des Kreises"
+  ],
+  "zeile": 122,
+  "art": "zelle"
+ },
+ {
+  "name": "Ihno Fedders",
+  "alter": 51,
+  "rolle": "Forst und Waldbrand",
+  "text": "Wehrführer Holtum",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Fachberater",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "3 · Struktur",
+   "Die Fachberater"
+  ],
+  "zeile": 134,
+  "art": "zelle"
+ },
+ {
+  "name": "Femke Mulder",
+  "alter": 35,
+  "rolle": "Hafen und Wasserverkehr",
+  "text": "Stellvertreterin Frederikskoog, arbeitet im Kleinen Hafen",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Fachberater",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "3 · Struktur",
+   "Die Fachberater"
+  ],
+  "zeile": 135,
+  "art": "zelle"
+ },
+ {
+  "name": "Willemke Scholten",
+  "alter": 31,
+  "rolle": "Bahn",
+  "text": "harter Kern Frederikskoog",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Fachberater",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "3 · Struktur",
+   "Die Fachberater"
+  ],
+  "zeile": 136,
+  "art": "zelle"
+ },
+ {
+  "name": "Marc Ehlers",
+  "alter": 44,
+  "rolle": "Elektroversorgung",
+  "text": "harter Kern Osterlund",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Fachberater",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "3 · Struktur",
+   "Die Fachberater"
+  ],
+  "zeile": 137,
+  "art": "zelle"
+ },
+ {
+  "name": "Sandra Delfs",
+  "alter": 36,
+  "rolle": "Krankenhaus und Betten",
+  "text": "Stellvertreterin Langby, arbeitet im Reetumer Klinikum",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Fachberater",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "3 · Struktur",
+   "Die Fachberater"
+  ],
+  "zeile": 138,
+  "art": "zelle"
+ },
+ {
+  "name": "Verena Dallmann",
+  "alter": 40,
+  "rolle": "Arzneimittel und Gefahrstoffe",
+  "text": "harter Kern Bakendorp",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Fachberater",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "3 · Struktur",
+   "Die Fachberater"
+  ],
+  "zeile": 139,
+  "art": "zelle"
+ },
+ {
+  "name": "Andreas Timmen",
+  "alter": 49,
+  "rolle": "Landwirtschaft und Tierrettung",
+  "text": "harter Kern Osterlund",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Fachberater",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "3 · Struktur",
+   "Die Fachberater"
+  ],
+  "zeile": 140,
+  "art": "zelle"
+ },
+ {
+  "name": "Beate Lembke",
+  "alter": 43,
+  "rolle": "Küste und Naturschutz",
+  "text": "harter Kern Bakendorp",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Fachberater",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "3 · Struktur",
+   "Die Fachberater"
+  ],
+  "zeile": 141,
+  "art": "zelle"
+ },
+ {
+  "name": "Siegfried Böttger",
+  "alter": 55,
+  "rolle": "Bau und Statik",
+  "text": "Gruppenführer FGr Räumen — als THW-Fachberater hinzugezogen, THW Kreisverband Lundharde",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Fachberater",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "3 · Struktur",
+   "Die Fachberater"
+  ],
+  "zeile": 142,
+  "art": "zelle"
+ },
+ {
+  "name": "Jes Wollesen",
+  "alter": 49,
+  "rolle": "Vormann",
+  "text": "",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Besatzung",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "4a · Die DGzRS-Station Bakendorp",
+   "Die Besatzung"
+  ],
+  "zeile": 253,
+  "art": "zelle"
+ },
+ {
+  "name": "Markus Kelting",
+  "alter": 44,
+  "rolle": "Vormann",
+  "text": "",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Besatzung",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "4a · Die DGzRS-Station Bakendorp",
+   "Die Besatzung"
+  ],
+  "zeile": 254,
+  "art": "zelle"
+ },
+ {
+  "name": "Dominik Rehder",
+  "alter": 38,
+  "rolle": "Maschinist",
+  "text": "",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Besatzung",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "4a · Die DGzRS-Station Bakendorp",
+   "Die Besatzung"
+  ],
+  "zeile": 255,
+  "art": "zelle"
+ },
+ {
+  "name": "Bastian Siems",
+  "alter": 33,
+  "rolle": "Maschinist",
+  "text": "",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Besatzung",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "4a · Die DGzRS-Station Bakendorp",
+   "Die Besatzung"
+  ],
+  "zeile": 256,
+  "art": "zelle"
+ },
+ {
+  "name": "Nick Olaus",
+  "alter": 52,
+  "rolle": "Rettungsmann",
+  "text": "",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Besatzung",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "4a · Die DGzRS-Station Bakendorp",
+   "Die Besatzung"
+  ],
+  "zeile": 257,
+  "art": "zelle"
+ },
+ {
+  "name": "Martin S. Horn",
+  "alter": 41,
+  "rolle": "Rettungsmann",
+  "text": "",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Besatzung",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "4a · Die DGzRS-Station Bakendorp",
+   "Die Besatzung"
+  ],
+  "zeile": 258,
+  "art": "zelle"
+ },
+ {
+  "name": "Tobias Jebsen",
+  "alter": 36,
+  "rolle": "Rettungsmann",
+  "text": "",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Besatzung",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "4a · Die DGzRS-Station Bakendorp",
+   "Die Besatzung"
+  ],
+  "zeile": 259,
+  "art": "zelle"
+ },
+ {
+  "name": "Dennis Griem",
+  "alter": 29,
+  "rolle": "Rettungsmann",
+  "text": "",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Besatzung",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "4a · Die DGzRS-Station Bakendorp",
+   "Die Besatzung"
+  ],
+  "zeile": 260,
+  "art": "zelle"
+ },
+ {
+  "name": "Mika Erdmann",
+  "alter": 47,
+  "rolle": "Rettungsmann",
+  "text": "",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Besatzung",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "4a · Die DGzRS-Station Bakendorp",
+   "Die Besatzung"
+  ],
+  "zeile": 261,
+  "art": "zelle"
+ },
+ {
+  "name": "Jutta Rathmann",
+  "alter": 46,
+  "rolle": "0/10-1",
+  "text": "First Responder / KdoW · BMW X3 xDrive20d, Ausbau Compoint. 140 kW (190 PS), Allrad, 8-Gang-Automatik. Rauwers Allegiant Signalbalken, Hänsch TFA624, HT Kreuzungsblitz, Heckklappenblitzer, edsc Bedieneinheit, DEFA 230-V-Einspeisung und Heizlüfter, Marderabwehr, Tetra MRT und HRT, LARDIS ONE mini, Heckausbau mit Schwerlastauszügen und Lagerung für medizinische Beladung. RAL 3000",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Privat stationierte KdoW",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "5 · Ausstattung",
+   "Führungsfahrzeuge des Kreises",
+   "Privat stationierte KdoW"
+  ],
+  "zeile": 390,
+  "art": "zelle"
+ },
+ {
+  "name": "Ralf Tietjen",
+  "alter": 52,
+  "rolle": "0/10-2",
+  "text": "First Responder / KdoW · wie 0/10-1",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Privat stationierte KdoW",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "5 · Ausstattung",
+   "Führungsfahrzeuge des Kreises",
+   "Privat stationierte KdoW"
+  ],
+  "zeile": 391,
+  "art": "zelle"
+ },
+ {
+  "name": "Ihno Fedders",
+  "alter": 51,
+  "rolle": "0/10-3",
+  "text": "KdoW · Ford Ranger Tremor, Allrad, Ausbau Compoint. 151 kW (205 PS) Diesel, 10-Gang-Automatik. Hänsch DBS4000 LED-Signalbalken, Sputnik SL Frontblitzer, Sputnik Mini gelb/blau am Heck, verdeckt verbautes Martin-Presslufthorn, MRT und HRT mit Funkfreisprechanlage, CARLS Funknavigation, edsc CAN-Bus, DEFA-Einspeisung, Unfalldatenschreiber. Auch für das EU-Waldbrandmodul im Ausland vorgesehen",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Privat stationierte KdoW",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "5 · Ausstattung",
+   "Führungsfahrzeuge des Kreises",
+   "Privat stationierte KdoW"
+  ],
+  "zeile": 392,
+  "art": "zelle"
+ },
+ {
+  "name": "Andreas Timmen",
+  "alter": 49,
+  "rolle": "0/10-4",
+  "text": "KdoW · Ford Ranger Wildtrak, Allrad, Automatik, Ausbau Compoint. Hänsch DBS5000 Signalbalken, Martin-Presslufthorn, Hänsch Außendurchsage, Digitalfunk, RettBox-Einspeisung, feste Lagerung der Beladung. RAL 3000",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Privat stationierte KdoW",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "5 · Ausstattung",
+   "Führungsfahrzeuge des Kreises",
+   "Privat stationierte KdoW"
+  ],
+  "zeile": 393,
+  "art": "zelle"
+ },
+ {
+  "name": "Sander Dijkstra",
+  "alter": 43,
+  "rolle": "Wehrführer",
+  "text": "Truppführer · ja · ja · Wehrführer · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 454,
+  "art": "zelle"
+ },
+ {
+  "name": "Femke Mulder",
+  "alter": 35,
+  "rolle": "Stellvertreterin",
+  "text": "Truppführer · ja · ja ·  · Wasserrettungszug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 455,
+  "art": "zelle"
+ },
+ {
+  "name": "Klaas Hoekstra",
+  "alter": 58,
+  "rolle": "Gerätewart",
+  "text": "Truppführer · ja · ja · Gerätewart ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 456,
+  "art": "zelle"
+ },
+ {
+  "name": "Karsten-Uwe Jansen",
+  "alter": 29,
+  "rolle": "Jugendwart",
+  "text": "Truppführer · ja · — · Jugendwart ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 457,
+  "art": "zelle"
+ },
+ {
+  "name": "Pieter de Vries",
+  "alter": 52,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 458,
+  "art": "zelle"
+ },
+ {
+  "name": "Fenna Bakker",
+  "alter": 34,
+  "rolle": "",
+  "text": "Truppführer · ja · ja ·  · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 459,
+  "art": "zelle"
+ },
+ {
+  "name": "Teunis Blom",
+  "alter": 41,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 460,
+  "art": "zelle"
+ },
+ {
+  "name": "Maartje van Dam",
+  "alter": 29,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 461,
+  "art": "zelle"
+ },
+ {
+  "name": "Gerrit Koster",
+  "alter": 47,
+  "rolle": "",
+  "text": "Truppführer · ja · ja ·  · Gefahrstoffzug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 462,
+  "art": "zelle"
+ },
+ {
+  "name": "Aaltje de Haan",
+  "alter": 38,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 463,
+  "art": "zelle"
+ },
+ {
+  "name": "Evert Vink",
+  "alter": 55,
+  "rolle": "",
+  "text": "Truppführer · ja · ja ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 464,
+  "art": "zelle"
+ },
+ {
+  "name": "Willemke Scholten",
+  "alter": 31,
+  "rolle": "",
+  "text": "Truppführer · ja · ja ·  · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 465,
+  "art": "zelle"
+ },
+ {
+  "name": "Bernd-Christian de Jong",
+  "alter": 54,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 466,
+  "art": "zelle"
+ },
+ {
+  "name": "Grietje van der Meer",
+  "alter": 48,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 467,
+  "art": "zelle"
+ },
+ {
+  "name": "Willem de Groot",
+  "alter": 37,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 468,
+  "art": "zelle"
+ },
+ {
+  "name": "Lisa-Sara Jonker",
+  "alter": 29,
+  "rolle": "erw. Kern",
+  "text": "Truppmann 2 · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 469,
+  "art": "zelle"
+ },
+ {
+  "name": "Cornelis Veenstra",
+  "alter": 61,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · — · — ·  · Gefahrstoffzug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 470,
+  "art": "zelle"
+ },
+ {
+  "name": "Marijke van Beek",
+  "alter": 33,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 471,
+  "art": "zelle"
+ },
+ {
+  "name": "Bastiaan Schipper",
+  "alter": 45,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · ja ·  · Wasserrettungszug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 472,
+  "art": "zelle"
+ },
+ {
+  "name": "Dieuwke de Graaf",
+  "alter": 52,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · — · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Frederikskoog",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Frederikskoog"
+  ],
+  "zeile": 473,
+  "art": "zelle"
+ },
+ {
+  "name": "Uwe-Heinz Rathje",
+  "alter": 44,
+  "rolle": "Wehrführer",
+  "text": "Truppführer · ja · ja · Wehrführer · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Langby",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Langby"
+  ],
+  "zeile": 479,
+  "art": "zelle"
+ },
+ {
+  "name": "Sandra Delfs",
+  "alter": 36,
+  "rolle": "Stellvertreterin",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Langby",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Langby"
+  ],
+  "zeile": 480,
+  "art": "zelle"
+ },
+ {
+  "name": "Harro Iwersen",
+  "alter": 55,
+  "rolle": "Gerätewart",
+  "text": "Truppführer · ja · ja · Gerätewart ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Langby",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Langby"
+  ],
+  "zeile": 481,
+  "art": "zelle"
+ },
+ {
+  "name": "Rainer Voigt",
+  "alter": 44,
+  "rolle": "",
+  "text": "Truppführer · ja · ja ·  · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Langby",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Langby"
+  ],
+  "zeile": 482,
+  "art": "zelle"
+ },
+ {
+  "name": "Marga Rine",
+  "alter": 36,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Langby",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Langby"
+  ],
+  "zeile": 483,
+  "art": "zelle"
+ },
+ {
+  "name": "Habbo Eggers",
+  "alter": 58,
+  "rolle": "",
+  "text": "Truppführer · — · ja ·  · Wasserrettungszug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Langby",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Langby"
+  ],
+  "zeile": 484,
+  "art": "zelle"
+ },
+ {
+  "name": "Tanja Lohse",
+  "alter": 27,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Langby",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Langby"
+  ],
+  "zeile": 485,
+  "art": "zelle"
+ },
+ {
+  "name": "Wiard Bruhn",
+  "alter": 49,
+  "rolle": "",
+  "text": "Truppführer · ja · ja ·  · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Langby",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Langby"
+  ],
+  "zeile": 486,
+  "art": "zelle"
+ },
+ {
+  "name": "Hilke Wriedt",
+  "alter": 41,
+  "rolle": "",
+  "text": "Truppführer · ja · ja ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Langby",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Langby"
+  ],
+  "zeile": 487,
+  "art": "zelle"
+ },
+ {
+  "name": "Fabian Jarchow",
+  "alter": 33,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Langby",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Langby"
+  ],
+  "zeile": 488,
+  "art": "zelle"
+ },
+ {
+  "name": "Hans-Jürgen Petersen-Nommensen",
+  "alter": 56,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Langby",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Langby"
+  ],
+  "zeile": 489,
+  "art": "zelle"
+ },
+ {
+  "name": "Marie-Luise Cordes",
+  "alter": 44,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Langby",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Langby"
+  ],
+  "zeile": 490,
+  "art": "zelle"
+ },
+ {
+  "name": "Jan-Ole Struck",
+  "alter": 28,
+  "rolle": "erw. Kern",
+  "text": "Truppmann 2 · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Langby",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Langby"
+  ],
+  "zeile": 491,
+  "art": "zelle"
+ },
+ {
+  "name": "Ann-Kathrin Voss-Paulsen",
+  "alter": 37,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Langby",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Langby"
+  ],
+  "zeile": 492,
+  "art": "zelle"
+ },
+ {
+  "name": "Peter-Ove Dircks",
+  "alter": 49,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · ja ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Langby",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Langby"
+  ],
+  "zeile": 493,
+  "art": "zelle"
+ },
+ {
+  "name": "Thöre Eggersen",
+  "alter": 46,
+  "rolle": "Wehrführer",
+  "text": "Truppführer · ja · — · Wehrführer · Wasserrettungszug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Sandhörn",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Sandhörn"
+  ],
+  "zeile": 499,
+  "art": "zelle"
+ },
+ {
+  "name": "Marie-Sophie Hinrichsen",
+  "alter": 38,
+  "rolle": "Stellvertreterin",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Sandhörn",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Sandhörn"
+  ],
+  "zeile": 500,
+  "art": "zelle"
+ },
+ {
+  "name": "Tomke Nielsen",
+  "alter": 52,
+  "rolle": "Gerätewart",
+  "text": "Truppführer · ja · ja · Gerätewart ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Sandhörn",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Sandhörn"
+  ],
+  "zeile": 501,
+  "art": "zelle"
+ },
+ {
+  "name": "Ernst Fall",
+  "alter": 56,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Sandhörn",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Sandhörn"
+  ],
+  "zeile": 502,
+  "art": "zelle"
+ },
+ {
+  "name": "Nina Prahl",
+  "alter": 32,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Sandhörn",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Sandhörn"
+  ],
+  "zeile": 503,
+  "art": "zelle"
+ },
+ {
+  "name": "Kai Mauer",
+  "alter": 45,
+  "rolle": "",
+  "text": "Truppführer · ja · ja ·  · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Sandhörn",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Sandhörn"
+  ],
+  "zeile": 504,
+  "art": "zelle"
+ },
+ {
+  "name": "Martina Brandt",
+  "alter": 39,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  · Wasserrettungszug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Sandhörn",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Sandhörn"
+  ],
+  "zeile": 505,
+  "art": "zelle"
+ },
+ {
+  "name": "Hans-Peter Baasch",
+  "alter": 61,
+  "rolle": "",
+  "text": "Truppführer · — · ja ·  · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Sandhörn",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Sandhörn"
+  ],
+  "zeile": 506,
+  "art": "zelle"
+ },
+ {
+  "name": "Lena Timm",
+  "alter": 26,
+  "rolle": "",
+  "text": "Truppmann 2 · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Sandhörn",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Sandhörn"
+  ],
+  "zeile": 507,
+  "art": "zelle"
+ },
+ {
+  "name": "Lennart Seifert",
+  "alter": 27,
+  "rolle": "",
+  "text": "Gruppenführer/Zugführer · ja · ja · hauptamtlich in Nesborg · Fachzug THL (zweiter Zugführer)",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Sandhörn",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Sandhörn"
+  ],
+  "zeile": 508,
+  "art": "zelle"
+ },
+ {
+  "name": "Hanne-Marie Petersen-Cordes",
+  "alter": 39,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Sandhörn",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Sandhörn"
+  ],
+  "zeile": 509,
+  "art": "zelle"
+ },
+ {
+  "name": "Karsten-Otto Fock",
+  "alter": 52,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  · Wasserrettungszug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Sandhörn",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Sandhörn"
+  ],
+  "zeile": 510,
+  "art": "zelle"
+ },
+ {
+  "name": "Karin-Marie Andresen",
+  "alter": 31,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Sandhörn",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Sandhörn"
+  ],
+  "zeile": 511,
+  "art": "zelle"
+ },
+ {
+  "name": "Sven-Jürgen Matzen",
+  "alter": 46,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  · Gefahrstoffzug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Sandhörn",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Sandhörn"
+  ],
+  "zeile": 512,
+  "art": "zelle"
+ },
+ {
+  "name": "Renate Hoyer",
+  "alter": 58,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · — · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Sandhörn",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Sandhörn"
+  ],
+  "zeile": 513,
+  "art": "zelle"
+ },
+ {
+  "name": "Klaus Duncker",
+  "alter": 35,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Sandhörn",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Sandhörn"
+  ],
+  "zeile": 514,
+  "art": "zelle"
+ },
+ {
+  "name": "Ede Sievertsen",
+  "alter": 52,
+  "rolle": "Wehrführer",
+  "text": "Truppführer · ja · ja · Wehrführer · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Bakendorp",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Bakendorp"
+  ],
+  "zeile": 520,
+  "art": "zelle"
+ },
+ {
+  "name": "Christian Boldt",
+  "alter": 48,
+  "rolle": "Gruppenführer",
+  "text": "Truppführer · ja · ja · Gruppenführer · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Bakendorp",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Bakendorp"
+  ],
+  "zeile": 521,
+  "art": "zelle"
+ },
+ {
+  "name": "Carina Rickert",
+  "alter": 37,
+  "rolle": "Stellvertreterin",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Bakendorp",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Bakendorp"
+  ],
+  "zeile": 522,
+  "art": "zelle"
+ },
+ {
+  "name": "Georg Ipsen",
+  "alter": 54,
+  "rolle": "Gerätewart",
+  "text": "Truppführer · ja · ja · Gerätewart ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Bakendorp",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Bakendorp"
+  ],
+  "zeile": 523,
+  "art": "zelle"
+ },
+ {
+  "name": "Beate Lembke",
+  "alter": 43,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Bakendorp",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Bakendorp"
+  ],
+  "zeile": 524,
+  "art": "zelle"
+ },
+ {
+  "name": "Albert Tross",
+  "alter": 29,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  · Wasserrettungszug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Bakendorp",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Bakendorp"
+  ],
+  "zeile": 525,
+  "art": "zelle"
+ },
+ {
+  "name": "Monika Fock",
+  "alter": 51,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Bakendorp",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Bakendorp"
+  ],
+  "zeile": 526,
+  "art": "zelle"
+ },
+ {
+  "name": "Sebastian Gronau",
+  "alter": 35,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Bakendorp",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Bakendorp"
+  ],
+  "zeile": 527,
+  "art": "zelle"
+ },
+ {
+  "name": "Verena Dallmann",
+  "alter": 40,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Bakendorp",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Bakendorp"
+  ],
+  "zeile": 528,
+  "art": "zelle"
+ },
+ {
+  "name": "Hartmut Cordts",
+  "alter": 59,
+  "rolle": "",
+  "text": "Truppführer · — · ja ·  · Wasserrettungszug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Bakendorp",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Bakendorp"
+  ],
+  "zeile": 529,
+  "art": "zelle"
+ },
+ {
+  "name": "Kirsten-Christa Petersen-Ahlfsen",
+  "alter": 44,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Bakendorp",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Bakendorp"
+  ],
+  "zeile": 530,
+  "art": "zelle"
+ },
+ {
+  "name": "Jens-Ove Andersen",
+  "alter": 37,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  · Wasserrettungszug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Bakendorp",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Bakendorp"
+  ],
+  "zeile": 531,
+  "art": "zelle"
+ },
+ {
+  "name": "Eva-Kathrin Brandt-Sörensen",
+  "alter": 29,
+  "rolle": "erw. Kern",
+  "text": "Truppmann 2 · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Bakendorp",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Bakendorp"
+  ],
+  "zeile": 532,
+  "art": "zelle"
+ },
+ {
+  "name": "Karl-Peter Lorenzen-Carstensen",
+  "alter": 52,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Bakendorp",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Bakendorp"
+  ],
+  "zeile": 533,
+  "art": "zelle"
+ },
+ {
+  "name": "Marie-Ann Reimers-Clausen",
+  "alter": 33,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Bakendorp",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Bakendorp"
+  ],
+  "zeile": 534,
+  "art": "zelle"
+ },
+ {
+  "name": "Rolf-Broder Struve-Jepsen",
+  "alter": 58,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · — · — ·  · Gefahrstoffzug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Bakendorp",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Bakendorp"
+  ],
+  "zeile": 535,
+  "art": "zelle"
+ },
+ {
+  "name": "Ihno Fedders",
+  "alter": 51,
+  "rolle": "Wehrführer",
+  "text": "Truppführer · ja · ja · Wehrführer · Waldbrandzug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Holtum",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Holtum"
+  ],
+  "zeile": 541,
+  "art": "zelle"
+ },
+ {
+  "name": "Rembert Ahsbahs",
+  "alter": 47,
+  "rolle": "Stellvertreter",
+  "text": "Truppführer · ja · ja ·  · Waldbrandzug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Holtum",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Holtum"
+  ],
+  "zeile": 542,
+  "art": "zelle"
+ },
+ {
+  "name": "Wilke Emcke",
+  "alter": 58,
+  "rolle": "Hof in der Mitte",
+  "text": "Truppführer · ja · ja ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Holtum",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Holtum"
+  ],
+  "zeile": 543,
+  "art": "zelle"
+ },
+ {
+  "name": "Dirk Brodthagen",
+  "alter": 39,
+  "rolle": "Gerätewart",
+  "text": "Truppführer · ja · ja · Gerätewart ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Holtum",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Holtum"
+  ],
+  "zeile": 544,
+  "art": "zelle"
+ },
+ {
+  "name": "Bernhard Warnke",
+  "alter": 57,
+  "rolle": "Zugführer Waldbrandzug",
+  "text": "Truppführer · ja · ja · Zugführer · Waldbrandzug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Holtum",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Holtum"
+  ],
+  "zeile": 545,
+  "art": "zelle"
+ },
+ {
+  "name": "Maike Gerdes",
+  "alter": 34,
+  "rolle": "",
+  "text": "Truppführer · ja · ja ·  · Waldbrandzug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Holtum",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Holtum"
+  ],
+  "zeile": 546,
+  "art": "zelle"
+ },
+ {
+  "name": "Sibbert Dethlefs",
+  "alter": 63,
+  "rolle": "",
+  "text": "Truppführer · — · ja ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Holtum",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Holtum"
+  ],
+  "zeile": 547,
+  "art": "zelle"
+ },
+ {
+  "name": "Jutta Lohmann",
+  "alter": 46,
+  "rolle": "",
+  "text": "Truppführer · ja · ja ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Holtum",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Holtum"
+  ],
+  "zeile": 548,
+  "art": "zelle"
+ },
+ {
+  "name": "Kevin Bendixen",
+  "alter": 28,
+  "rolle": "",
+  "text": "Truppmann 2 · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Holtum",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Holtum"
+  ],
+  "zeile": 549,
+  "art": "zelle"
+ },
+ {
+  "name": "Rudolf Steen",
+  "alter": 66,
+  "rolle": "",
+  "text": "Truppführer · — · ja ·  · Waldbrandzug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Holtum",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Holtum"
+  ],
+  "zeile": 550,
+  "art": "zelle"
+ },
+ {
+  "name": "Lisa-Elke Petersen-Asmussen",
+  "alter": 46,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Holtum",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Holtum"
+  ],
+  "zeile": 551,
+  "art": "zelle"
+ },
+ {
+  "name": "Karsten Ohl",
+  "alter": 39,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Holtum",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Holtum"
+  ],
+  "zeile": 552,
+  "art": "zelle"
+ },
+ {
+  "name": "Anke-Marie Rohde",
+  "alter": 52,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Holtum",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Holtum"
+  ],
+  "zeile": 553,
+  "art": "zelle"
+ },
+ {
+  "name": "Frerk Duncker",
+  "alter": 31,
+  "rolle": "erw. Kern",
+  "text": "Truppmann 2 · ja · — ·  · Waldbrandzug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Holtum",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Holtum"
+  ],
+  "zeile": 554,
+  "art": "zelle"
+ },
+ {
+  "name": "Beke Timmermann",
+  "alter": 58,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · — · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Holtum",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Holtum"
+  ],
+  "zeile": 555,
+  "art": "zelle"
+ },
+ {
+  "name": "Ulfert Grotkopp",
+  "alter": 52,
+  "rolle": "Wehrführer",
+  "text": "Truppführer · ja · ja · Wehrführer ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Osterlund",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Osterlund"
+  ],
+  "zeile": 561,
+  "art": "zelle"
+ },
+ {
+  "name": "Janina Schnoor",
+  "alter": 35,
+  "rolle": "Stellvertreterin",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Osterlund",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Osterlund"
+  ],
+  "zeile": 562,
+  "art": "zelle"
+ },
+ {
+  "name": "Wiebke Tewes",
+  "alter": 34,
+  "rolle": "Gerätewartin",
+  "text": "Truppführer · ja · ja · Gerätewart ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Osterlund",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Osterlund"
+  ],
+  "zeile": 563,
+  "art": "zelle"
+ },
+ {
+  "name": "Andreas Timmen",
+  "alter": 49,
+  "rolle": "",
+  "text": "Truppführer · ja · ja · CBRN-Erkunder · Gefahrstoffzug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Osterlund",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Osterlund"
+  ],
+  "zeile": 564,
+  "art": "zelle"
+ },
+ {
+  "name": "Bettina Renken",
+  "alter": 38,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Osterlund",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Osterlund"
+  ],
+  "zeile": 565,
+  "art": "zelle"
+ },
+ {
+  "name": "Marc Ehlers",
+  "alter": 44,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Osterlund",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Osterlund"
+  ],
+  "zeile": 566,
+  "art": "zelle"
+ },
+ {
+  "name": "Laura Kramp",
+  "alter": 31,
+  "rolle": "",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Osterlund",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Osterlund"
+  ],
+  "zeile": 567,
+  "art": "zelle"
+ },
+ {
+  "name": "Volker Meins",
+  "alter": 55,
+  "rolle": "",
+  "text": "Truppführer · ja · ja ·  · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Osterlund",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Osterlund"
+  ],
+  "zeile": 568,
+  "art": "zelle"
+ },
+ {
+  "name": "Wendel Harms",
+  "alter": 49,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · ja ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Osterlund",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Osterlund"
+  ],
+  "zeile": 569,
+  "art": "zelle"
+ },
+ {
+  "name": "Hanne-Kathrin Sievers",
+  "alter": 36,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Osterlund",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Osterlund"
+  ],
+  "zeile": 570,
+  "art": "zelle"
+ },
+ {
+  "name": "Jan-Hauke Timmen",
+  "alter": 24,
+  "rolle": "erw. Kern",
+  "text": "Truppmann 2 · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Osterlund",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Osterlund"
+  ],
+  "zeile": 571,
+  "art": "zelle"
+ },
+ {
+  "name": "Christa-Sophie Ewers",
+  "alter": 41,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Osterlund",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Osterlund"
+  ],
+  "zeile": 572,
+  "art": "zelle"
+ },
+ {
+  "name": "Kord Meins",
+  "alter": 52,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · ja ·  · TH-Zug",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Osterlund",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Osterlund"
+  ],
+  "zeile": 573,
+  "art": "zelle"
+ },
+ {
+  "name": "Britta-Lene Hachmann",
+  "alter": 33,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · ja · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Osterlund",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Osterlund"
+  ],
+  "zeile": 574,
+  "art": "zelle"
+ },
+ {
+  "name": "Onno Deters",
+  "alter": 58,
+  "rolle": "erw. Kern",
+  "text": "Truppführer · — · — ·  ·",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Qualifikationen in Osterlund",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "7 · Qualifikationen und Ausbildungswege",
+   "Qualifikationen in Osterlund"
+  ],
+  "zeile": 575,
+  "art": "zelle"
+ },
+ {
+  "name": "Meike Dohrn",
+  "alter": 49,
+  "rolle": "Reetum",
+  "text": "Zugführerin: Meike Dohrn (49), Reetum, Apothekerin in der Filiale in Nordhörn — Zugführerin ihrer Wehr, Stoffkunde aus dem eigenen Beruf, führt nach Checkliste.",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Gefahrstoffzug",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "9 · Abläufe",
+   "Die Sonderzüge",
+   "Gefahrstoffzug"
+  ],
+  "zeile": 662,
+  "art": "text"
+ },
+ {
+  "name": "Gerrit Koster",
+  "alter": 47,
+  "rolle": "",
+  "text": "Gerrit Koster (47) aus Frederikskoog, Silomeister am Schüttgutliegeplatz, bleibt als Fachkraft im Zug — er hantiert beruflich mit genau den Stoffen, um die es hier geht.",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Gefahrstoffzug",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "9 · Abläufe",
+   "Die Sonderzüge",
+   "Gefahrstoffzug"
+  ],
+  "zeile": 662,
+  "art": "text"
+ },
+ {
+  "name": "Jörn Sanders-Volkertsen",
+  "alter": 46,
+  "rolle": "Reetum",
+  "text": "Zugführer: Jörn Sanders-Volkertsen (46), Reetum, Kranführer bei der Hafenverwaltung — Zugführer seiner Wehr, arbeitet täglich am Wasser, seine Söhne segeln im Segelclub.",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Wasserrettungszug",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "9 · Abläufe",
+   "Die Sonderzüge",
+   "Wasserrettungszug"
+  ],
+  "zeile": 679,
+  "art": "text"
+ },
+ {
+  "name": "Albert Tross",
+  "alter": 29,
+  "rolle": "",
+  "text": "Albert Tross (29) aus Bakendorp, Fischer, bleibt als Fachkraft im Zug — auf dem Wasser zu Hause, seit er geboren ist.",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Wasserrettungszug",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "9 · Abläufe",
+   "Die Sonderzüge",
+   "Wasserrettungszug"
+  ],
+  "zeile": 679,
+  "art": "text"
+ },
+ {
+  "name": "Piet Wandschneider",
+  "alter": 52,
+  "rolle": "Nesborg",
+  "text": "Zugführer: Piet Wandschneider (52), Nesborg, Schreinermeister — Zugführer seiner Wehr, führt seit sechs Jahren.",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Fachzug Technische Hilfeleistung",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "9 · Abläufe",
+   "Die Sonderzüge",
+   "Fachzug Technische Hilfeleistung"
+  ],
+  "zeile": 694,
+  "art": "text"
+ },
+ {
+  "name": "Lennart Seifert",
+  "alter": 27,
+  "rolle": "hauptamtlich Nesborg — weil Lennart im Hauptamt-Dienst nicht immer aus",
+  "text": "Zweiter Zugführer: Lennart Seifert (27), hauptamtlich Nesborg — weil Lennart im Hauptamt-Dienst nicht immer ausrücken kann, braucht der Zug eine zweite Führungskraft; die beiden vertreten sich gegenseitig.",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Fachzug Technische Hilfeleistung",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "9 · Abläufe",
+   "Die Sonderzüge",
+   "Fachzug Technische Hilfeleistung"
+  ],
+  "zeile": 694,
+  "art": "text"
+ },
+ {
+  "name": "Wiard Bruhn",
+  "alter": 49,
+  "rolle": "",
+  "text": "aus Langby, Kfz-Meister, bleibt als Fachkraft im Zug — technisches Verständnis für schweres Gerät aus dem eigenen Beruf.",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Fachzug Technische Hilfeleistung",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "9 · Abläufe",
+   "Die Sonderzüge",
+   "Fachzug Technische Hilfeleistung"
+  ],
+  "zeile": 696,
+  "art": "prosa"
+ },
+ {
+  "name": "Bernhard Warnke",
+  "alter": 57,
+  "rolle": "Holtum",
+  "text": "Zugführer: Bernhard Warnke (57), Holtum, Forstwirt mit Zugführer-Lehrgang — harter Kern seiner Ortswehr, arbeitet im selben Wald, den der Zug schützt.",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Waldbrandzug",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "9 · Abläufe",
+   "Die Sonderzüge",
+   "Waldbrandzug"
+  ],
+  "zeile": 714,
+  "art": "text"
+ },
+ {
+  "name": "Detlev Sierk",
+  "alter": 57,
+  "rolle": "HiVis Gelb",
+  "text": "",
+  "band": "Buch_der_Kreiswehren",
+  "abschnitt": "Die Weste",
+  "kopf": [
+   "Buch der Kreiswehren",
+   "12 · Kennzeichnung und Erscheinungsbild",
+   "Kennzeichnung im Einsatz",
+   "Die Weste"
+  ],
+  "zeile": 871,
   "art": "zelle"
  },
  {
@@ -18918,6 +17414,1461 @@
    "Skandinavienfähren"
   ],
   "zeile": 216,
+  "art": "text"
+ },
+ {
+  "name": "Sander Dijkstra",
+  "alter": 43,
+  "rolle": "Wehrführer",
+  "text": "Sander Dijkstra (43), Wehrführer.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Führung"
+  ],
+  "zeile": 28,
+  "art": "text"
+ },
+ {
+  "name": "Femke Mulder",
+  "alter": 35,
+  "rolle": "Stellvertreterin",
+  "text": "Femke Mulder (35), Stellvertreterin.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Führung"
+  ],
+  "zeile": 30,
+  "art": "text"
+ },
+ {
+  "name": "Klaas Hoekstra",
+  "alter": 58,
+  "rolle": "Gerätewart. Seit 2004 dabei, 22 Jahre, Dräger HPS SafeGuard",
+  "text": "Kennt sieben Abrollbehälter und sechs Rollcontainer auswendig.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Führung"
+  ],
+  "zeile": 32,
+  "art": "prosa"
+ },
+ {
+  "name": "Karsten-Uwe Jansen",
+  "alter": 29,
+  "rolle": "Jugendwart",
+  "text": "Karsten-Uwe Jansen (29), Jugendwart.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Führung"
+  ],
+  "zeile": 34,
+  "art": "text"
+ },
+ {
+  "name": "Pieter de Vries",
+  "alter": 52,
+  "rolle": "Schuhmanufaktur",
+  "text": "Ein Meter neunzig, schmal, mit hängenden Schultern von der Arbeit über dem Leisten. Dünnes graues Haar, das er sich selbst schneidet. Verheiratet, zwei erwachsene Kinder. **Seit dreißig Jahren in der Wehr, ohne je eine Funktion angestrebt zu haben. Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.**",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Harter Kern"
+  ],
+  "zeile": 38,
+  "art": "prosa"
+ },
+ {
+  "name": "Fenna Bakker",
+  "alter": 34,
+  "rolle": "Kranführerin im Kleinen Hafen",
+  "text": "Fenna Bakker (34), Kranführerin im Kleinen Hafen.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Harter Kern"
+  ],
+  "zeile": 40,
+  "art": "text"
+ },
+ {
+  "name": "Teunis Blom",
+  "alter": 41,
+  "rolle": "Bäckergeselle bei Hattendorf",
+  "text": "Teunis Blom (41), Bäckergeselle bei Hattendorf.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Harter Kern"
+  ],
+  "zeile": 42,
+  "art": "text"
+ },
+ {
+  "name": "Maartje van Dam",
+  "alter": 29,
+  "rolle": "Seglerschneiderin",
+  "text": "Maartje van Dam (29), Seglerschneiderin.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Harter Kern"
+  ],
+  "zeile": 44,
+  "art": "text"
+ },
+ {
+  "name": "Gerrit Koster",
+  "alter": 47,
+  "rolle": "Silomeister am Schüttgutliegeplatz",
+  "text": "Gerrit Koster (47), Silomeister am Schüttgutliegeplatz.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Harter Kern"
+  ],
+  "zeile": 46,
+  "art": "text"
+ },
+ {
+  "name": "Aaltje de Haan",
+  "alter": 38,
+  "rolle": "Kaffeerösterin",
+  "text": "Aaltje de Haan (38), Kaffeerösterin.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Harter Kern"
+  ],
+  "zeile": 48,
+  "art": "text"
+ },
+ {
+  "name": "Evert Vink",
+  "alter": 55,
+  "rolle": "Marschbauer. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
+  "text": "Schwer, langsam, weißer Vollbart. Verwitwet. **Kennt jeden Feldweg im Koog und jede Zufahrt zum Wasser.**",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Harter Kern"
+  ],
+  "zeile": 50,
+  "art": "prosa"
+ },
+ {
+  "name": "Willemke Scholten",
+  "alter": 31,
+  "rolle": "Rangiererin am Ladegleis",
+  "text": "Willemke Scholten (31), Rangiererin am Ladegleis.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Harter Kern"
+  ],
+  "zeile": 52,
+  "art": "text"
+ },
+ {
+  "name": "Bernd-Christian de Jong",
+  "alter": 54,
+  "rolle": "",
+  "text": "Bernd-Christian de Jong (54) — Grachtenhaus am Markt, repariert jedes Fahrrad im Ort",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Erweiterter Kern"
+  ],
+  "zeile": 56,
+  "art": "text"
+ },
+ {
+  "name": "Grietje van der Meer",
+  "alter": 48,
+  "rolle": "",
+  "text": "Grietje van der Meer (48) — Bäckerei, kennt jeden Namen im Umkreis",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Erweiterter Kern"
+  ],
+  "zeile": 57,
+  "art": "text"
+ },
+ {
+  "name": "Willem de Groot",
+  "alter": 37,
+  "rolle": "",
+  "text": "Willem de Groot (37) — Schiffszimmerer, spricht selten, arbeitet schnell",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Erweiterter Kern"
+  ],
+  "zeile": 58,
+  "art": "text"
+ },
+ {
+  "name": "Lisa-Sara Jonker",
+  "alter": 29,
+  "rolle": "",
+  "text": "Lisa-Sara Jonker (29) — Kindergärtnerin, singt beim Löschen mit",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Erweiterter Kern"
+  ],
+  "zeile": 59,
+  "art": "text"
+ },
+ {
+  "name": "Cornelis Veenstra",
+  "alter": 61,
+  "rolle": "",
+  "text": "Cornelis Veenstra (61) — Rentner, ehemals Deichvogt, erzählt gern vom alten Koog",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Erweiterter Kern"
+  ],
+  "zeile": 60,
+  "art": "text"
+ },
+ {
+  "name": "Marijke van Beek",
+  "alter": 33,
+  "rolle": "",
+  "text": "Marijke van Beek (33) — Käserei, bringt immer Käse zur Übung mit",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Erweiterter Kern"
+  ],
+  "zeile": 61,
+  "art": "text"
+ },
+ {
+  "name": "Bastiaan Schipper",
+  "alter": 45,
+  "rolle": "",
+  "text": "Bastiaan Schipper (45) — Bootsverleih am Anleger, kennt jede Gracht auswendig",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Erweiterter Kern"
+  ],
+  "zeile": 62,
+  "art": "text"
+ },
+ {
+  "name": "Dieuwke de Graaf",
+  "alter": 52,
+  "rolle": "",
+  "text": "Dieuwke de Graaf (52) — Näherin, flickt die Uniformen selbst",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "1 · Frederikskoog",
+   "Erweiterter Kern"
+  ],
+  "zeile": 63,
+  "art": "text"
+ },
+ {
+  "name": "Uwe-Heinz Rathje",
+  "alter": 44,
+  "rolle": "Wehrführer",
+  "text": "Uwe-Heinz Rathje (44), Wehrführer.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "2 · Langby",
+   "Führung"
+  ],
+  "zeile": 71,
+  "art": "text"
+ },
+ {
+  "name": "Sandra Delfs",
+  "alter": 36,
+  "rolle": "Stellvertreterin",
+  "text": "Sandra Delfs (36), Stellvertreterin.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "2 · Langby",
+   "Führung"
+  ],
+  "zeile": 73,
+  "art": "text"
+ },
+ {
+  "name": "Harro Iwersen",
+  "alter": 55,
+  "rolle": "Gerätewart. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard",
+  "text": "Länger dabei als Wehrführer und Stellvertreterin.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "2 · Langby",
+   "Führung"
+  ],
+  "zeile": 75,
+  "art": "prosa"
+ },
+ {
+  "name": "Rainer Voigt",
+  "alter": 44,
+  "rolle": "Landmaschinenmechaniker",
+  "text": "Rainer Voigt (44), Landmaschinenmechaniker.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "2 · Langby",
+   "Harter Kern"
+  ],
+  "zeile": 79,
+  "art": "text"
+ },
+ {
+  "name": "Marga Rine",
+  "alter": 36,
+  "rolle": "Bäckerin an der Langen Straße",
+  "text": "Marga Rine (36), Bäckerin an der Langen Straße.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "2 · Langby",
+   "Harter Kern"
+  ],
+  "zeile": 81,
+  "art": "text"
+ },
+ {
+  "name": "Habbo Eggers",
+  "alter": 58,
+  "rolle": "Fährmann im Ruhestand",
+  "text": "Habbo Eggers (58), Fährmann im Ruhestand.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "2 · Langby",
+   "Harter Kern"
+  ],
+  "zeile": 83,
+  "art": "text"
+ },
+ {
+  "name": "Tanja Lohse",
+  "alter": 27,
+  "rolle": "Gärtnerin",
+  "text": "Tanja Lohse (27), Gärtnerin.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "2 · Langby",
+   "Harter Kern"
+  ],
+  "zeile": 85,
+  "art": "text"
+ },
+ {
+  "name": "Wiard Bruhn",
+  "alter": 49,
+  "rolle": "Kfz-Meister. Seit 2009 dabei, 17 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
+  "text": "Gedrungen, kahl, Brille mit dickem Rahmen. Verheiratet, drei Kinder. Eigene Werkstatt am Ortsrand — **er repariert alles, was der V-LKW an Anbauten hat.**",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "2 · Langby",
+   "Harter Kern"
+  ],
+  "zeile": 87,
+  "art": "prosa"
+ },
+ {
+  "name": "Hilke Wriedt",
+  "alter": 41,
+  "rolle": "Postzustellerin",
+  "text": "Hilke Wriedt (41), Postzustellerin.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "2 · Langby",
+   "Harter Kern"
+  ],
+  "zeile": 89,
+  "art": "text"
+ },
+ {
+  "name": "Fabian Jarchow",
+  "alter": 33,
+  "rolle": "Kaufmann",
+  "text": "Fabian Jarchow (33), Kaufmann.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "2 · Langby",
+   "Harter Kern"
+  ],
+  "zeile": 91,
+  "art": "text"
+ },
+ {
+  "name": "Hans-Jürgen Petersen-Nommensen",
+  "alter": 56,
+  "rolle": "",
+  "text": "Hans-Jürgen Petersen-Nommensen (56) — Tischlerei im Innendorf, baut jeden Sarg selbst",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "2 · Langby",
+   "Erweiterter Kern"
+  ],
+  "zeile": 95,
+  "art": "text"
+ },
+ {
+  "name": "Marie-Luise Cordes",
+  "alter": 44,
+  "rolle": "",
+  "text": "Marie-Luise Cordes (44) — Kaufmannsladen an der Langen Straße, kennt jeden Kredit im Kopf",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "2 · Langby",
+   "Erweiterter Kern"
+  ],
+  "zeile": 96,
+  "art": "text"
+ },
+ {
+  "name": "Jan-Ole Struck",
+  "alter": 28,
+  "rolle": "",
+  "text": "Jan-Ole Struck (28) — Elektriker, jüngster im erweiterten Kern",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "2 · Langby",
+   "Erweiterter Kern"
+  ],
+  "zeile": 97,
+  "art": "text"
+ },
+ {
+  "name": "Ann-Kathrin Voss-Paulsen",
+  "alter": 37,
+  "rolle": "",
+  "text": "Ann-Kathrin Voss-Paulsen (37) — Krankenpflegerin, pendelt nach Reetum",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "2 · Langby",
+   "Erweiterter Kern"
+  ],
+  "zeile": 98,
+  "art": "text"
+ },
+ {
+  "name": "Peter-Ove Dircks",
+  "alter": 49,
+  "rolle": "",
+  "text": "Peter-Ove Dircks (49) — Landwirt im Außendorf, bringt seinen Trecker mit",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "2 · Langby",
+   "Erweiterter Kern"
+  ],
+  "zeile": 99,
+  "art": "text"
+ },
+ {
+  "name": "Thöre Eggersen",
+  "alter": 46,
+  "rolle": "Wehrführer",
+  "text": "Thöre Eggersen (46), Wehrführer.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "3 · Sandhörn",
+   "Führung"
+  ],
+  "zeile": 107,
+  "art": "text"
+ },
+ {
+  "name": "Marie-Sophie Hinrichsen",
+  "alter": 38,
+  "rolle": "Stellvertreterin",
+  "text": "Marie-Sophie Hinrichsen (38), Stellvertreterin.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "3 · Sandhörn",
+   "Führung"
+  ],
+  "zeile": 109,
+  "art": "text"
+ },
+ {
+  "name": "Tomke Nielsen",
+  "alter": 52,
+  "rolle": "Gerätewart. Seit 2008 dabei, 18 Jahre, Dräger HPS SafeGuard",
+  "text": "",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "3 · Sandhörn",
+   "Führung"
+  ],
+  "zeile": 111,
+  "art": "prosa"
+ },
+ {
+  "name": "Ernst Fall",
+  "alter": 56,
+  "rolle": "Netzmacher. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
+  "text": "Klein und stämmig, weißes Haar, Hände von der Arbeit verformt. Verheiratet. Werkstatt im Erdgeschoss am Kai — **im Winter die meiste Arbeit**.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "3 · Sandhörn",
+   "Harter Kern"
+  ],
+  "zeile": 115,
+  "art": "prosa"
+ },
+ {
+  "name": "Nina Prahl",
+  "alter": 32,
+  "rolle": "Räucherei",
+  "text": "Nina Prahl (32), Räucherei.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "3 · Sandhörn",
+   "Harter Kern"
+  ],
+  "zeile": 117,
+  "art": "text"
+ },
+ {
+  "name": "Kai Mauer",
+  "alter": 45,
+  "rolle": "Hafenarbeiter in Norderhavn",
+  "text": "Kai Mauer (45), Hafenarbeiter in Norderhavn.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "3 · Sandhörn",
+   "Harter Kern"
+  ],
+  "zeile": 119,
+  "art": "text"
+ },
+ {
+  "name": "Martina Brandt",
+  "alter": 39,
+  "rolle": "Segelmacherin",
+  "text": "Martina Brandt (39), Segelmacherin.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "3 · Sandhörn",
+   "Harter Kern"
+  ],
+  "zeile": 121,
+  "art": "text"
+ },
+ {
+  "name": "Hans-Peter Baasch",
+  "alter": 61,
+  "rolle": "Schlosser. Seit 2002 dabei, 24 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
+  "text": "Untersetzt, kahl, Brille. Verwitwet. Macht Beschläge und Winden — und hält das HLF 10 in Schuss.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "3 · Sandhörn",
+   "Harter Kern"
+  ],
+  "zeile": 123,
+  "art": "prosa"
+ },
+ {
+  "name": "Lena Timm",
+  "alter": 26,
+  "rolle": "Strandverwaltung. Seit 2023 dabei, 3 Jahre, Dräger HPS SafeGuard",
+  "text": "Hochgewachsen, rothaarig, Sommersprossen. Ledig. Jüngste in der Wehr, im Sommer den ganzen Tag draußen.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "3 · Sandhörn",
+   "Harter Kern"
+  ],
+  "zeile": 125,
+  "art": "prosa"
+ },
+ {
+  "name": "Lennart Seifert",
+  "alter": 27,
+  "rolle": "hauptberuflich Feuerwehrmann in Nesborg",
+  "text": "Lennart Seifert (27), hauptberuflich Feuerwehrmann in Nesborg.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "3 · Sandhörn",
+   "Harter Kern"
+  ],
+  "zeile": 127,
+  "art": "text"
+ },
+ {
+  "name": "Hanne-Marie Petersen-Cordes",
+  "alter": 39,
+  "rolle": "",
+  "text": "Hanne-Marie Petersen-Cordes (39) — Fischverarbeitung im Hafenviertel, spült Netze im Schlaf sauber",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "3 · Sandhörn",
+   "Erweiterter Kern"
+  ],
+  "zeile": 131,
+  "art": "text"
+ },
+ {
+  "name": "Karsten-Otto Fock",
+  "alter": 52,
+  "rolle": "",
+  "text": "Karsten-Otto Fock (52) — Bootsbauer, flickt auch fremde Kähne",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "3 · Sandhörn",
+   "Erweiterter Kern"
+  ],
+  "zeile": 132,
+  "art": "text"
+ },
+ {
+  "name": "Karin-Marie Andresen",
+  "alter": 31,
+  "rolle": "",
+  "text": "Karin-Marie Andresen (31) — Erzieherin, bringt jedes Jahr eine Klasse zum Gerätehaus",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "3 · Sandhörn",
+   "Erweiterter Kern"
+  ],
+  "zeile": 133,
+  "art": "text"
+ },
+ {
+  "name": "Sven-Jürgen Matzen",
+  "alter": 46,
+  "rolle": "",
+  "text": "Sven-Jürgen Matzen (46) — Deichvogt, kennt jede schwache Stelle",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "3 · Sandhörn",
+   "Erweiterter Kern"
+  ],
+  "zeile": 134,
+  "art": "text"
+ },
+ {
+  "name": "Renate Hoyer",
+  "alter": 58,
+  "rolle": "",
+  "text": "Renate Hoyer (58) — Rentnerin, war Krankenschwester, macht Erste-Hilfe-Kurse",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "3 · Sandhörn",
+   "Erweiterter Kern"
+  ],
+  "zeile": 135,
+  "art": "text"
+ },
+ {
+  "name": "Klaus Duncker",
+  "alter": 35,
+  "rolle": "",
+  "text": "Klaus Duncker (35) — Zimmermann, baut jedes Jahr die Standbühne fürs Dorffest",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "3 · Sandhörn",
+   "Erweiterter Kern"
+  ],
+  "zeile": 136,
+  "art": "text"
+ },
+ {
+  "name": "Ede Sievertsen",
+  "alter": 52,
+  "rolle": "Wehrführer",
+  "text": "Ede Sievertsen (52), Wehrführer.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "4 · Bakendorp",
+   "Führung"
+  ],
+  "zeile": 144,
+  "art": "text"
+ },
+ {
+  "name": "Christian Boldt",
+  "alter": 48,
+  "rolle": "Gruppenführer",
+  "text": "Christian Boldt (48), Gruppenführer.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "4 · Bakendorp",
+   "Führung"
+  ],
+  "zeile": 146,
+  "art": "text"
+ },
+ {
+  "name": "Carina Rickert",
+  "alter": 37,
+  "rolle": "Stellvertreterin",
+  "text": "Carina Rickert (37), Stellvertreterin.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "4 · Bakendorp",
+   "Führung"
+  ],
+  "zeile": 148,
+  "art": "text"
+ },
+ {
+  "name": "Georg Ipsen",
+  "alter": 54,
+  "rolle": "Gerätewart. Seit 2002 dabei, 24 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
+  "text": "Untersetzt, weißer Bart, langsam. Verwitwet. Betreut das TLF 16/25, seit er dreißig ist — **er sagt, es sei besser als sein Ruf.**",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "4 · Bakendorp",
+   "Führung"
+  ],
+  "zeile": 150,
+  "art": "prosa"
+ },
+ {
+  "name": "Beate Lembke",
+  "alter": 43,
+  "rolle": "Küstenpflege",
+  "text": "Beate Lembke (43), Küstenpflege.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "4 · Bakendorp",
+   "Harter Kern"
+  ],
+  "zeile": 154,
+  "art": "text"
+ },
+ {
+  "name": "Albert Tross",
+  "alter": 29,
+  "rolle": "Fischer",
+  "text": "Albert Tross (29), Fischer.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "4 · Bakendorp",
+   "Harter Kern"
+  ],
+  "zeile": 156,
+  "art": "text"
+ },
+ {
+  "name": "Monika Fock",
+  "alter": 51,
+  "rolle": "Kaufmannsladen. Seit 2008 dabei, 18 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
+  "text": "Klein, rund, silberne Kurzhaarfrisur. Geschieden. **Ihr Laden liegt gegenüber dem Feuerwehrhaus.**",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "4 · Bakendorp",
+   "Harter Kern"
+  ],
+  "zeile": 158,
+  "art": "prosa"
+ },
+ {
+  "name": "Sebastian Gronau",
+  "alter": 35,
+  "rolle": "Strandverwaltung",
+  "text": "Sebastian Gronau (35), Strandverwaltung.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "4 · Bakendorp",
+   "Harter Kern"
+  ],
+  "zeile": 160,
+  "art": "text"
+ },
+ {
+  "name": "Verena Dallmann",
+  "alter": 40,
+  "rolle": "Apothekenfiliale",
+  "text": "Verena Dallmann (40), Apothekenfiliale.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "4 · Bakendorp",
+   "Harter Kern"
+  ],
+  "zeile": 162,
+  "art": "text"
+ },
+ {
+  "name": "Hartmut Cordts",
+  "alter": 59,
+  "rolle": "Fährbetrieb. Seit 2005 dabei, 21 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
+  "text": "Breit, schwer, tiefe Stimme. Verheiratet. Macht die Leinen am Anleger fest — **und ist damit immer am Hafen.**",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "4 · Bakendorp",
+   "Harter Kern"
+  ],
+  "zeile": 164,
+  "art": "prosa"
+ },
+ {
+  "name": "Kirsten-Christa Petersen-Ahlfsen",
+  "alter": 44,
+  "rolle": "",
+  "text": "Kirsten-Christa Petersen-Ahlfsen (44) — arbeitet in der Pension, kennt jeden Gast beim Namen",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "4 · Bakendorp",
+   "Erweiterter Kern"
+  ],
+  "zeile": 168,
+  "art": "text"
+ },
+ {
+  "name": "Jens-Ove Andersen",
+  "alter": 37,
+  "rolle": "",
+  "text": "Jens-Ove Andersen (37) — Fischer, fährt seit der Jugend mit",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "4 · Bakendorp",
+   "Erweiterter Kern"
+  ],
+  "zeile": 169,
+  "art": "text"
+ },
+ {
+  "name": "Eva-Kathrin Brandt-Sörensen",
+  "alter": 29,
+  "rolle": "",
+  "text": "Eva-Kathrin Brandt-Sörensen (29) — Kellnerin im Fährcafé, lacht viel",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "4 · Bakendorp",
+   "Erweiterter Kern"
+  ],
+  "zeile": 170,
+  "art": "text"
+ },
+ {
+  "name": "Karl-Peter Lorenzen-Carstensen",
+  "alter": 52,
+  "rolle": "",
+  "text": "Karl-Peter Lorenzen-Carstensen (52) — Zimmermann, baute die neue Bootsbrücke mit",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "4 · Bakendorp",
+   "Erweiterter Kern"
+  ],
+  "zeile": 171,
+  "art": "text"
+ },
+ {
+  "name": "Marie-Ann Reimers-Clausen",
+  "alter": 33,
+  "rolle": "",
+  "text": "Marie-Ann Reimers-Clausen (33) — Krankenschwester, pendelt zum Festland",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "4 · Bakendorp",
+   "Erweiterter Kern"
+  ],
+  "zeile": 172,
+  "art": "text"
+ },
+ {
+  "name": "Bernd Struve",
+  "alter": 58,
+  "rolle": "",
+  "text": "Bernd Struve (58) — Ruheständler, war Deichgräf, kennt jede Flut",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "4 · Bakendorp",
+   "Erweiterter Kern"
+  ],
+  "zeile": 173,
+  "art": "text"
+ },
+ {
+  "name": "Ihno Fedders",
+  "alter": 51,
+  "rolle": "Wehrführer. Seit 2009 dabei, 17 Jahre, Dräger HPS SafeGuard",
+  "text": "Forstwirt im eigenen Wald und fast immer erreichbar. Berät den Kreis bei Forst und Waldbrand, der KdoW 0/10-3 steht bei ihm am Sandweg 29.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "5 · Holtum",
+   "Führung"
+  ],
+  "zeile": 181,
+  "art": "prosa"
+ },
+ {
+  "name": "Rembert Ahsbahs",
+  "alter": 47,
+  "rolle": "Stellvertreter",
+  "text": "Rembert Ahsbahs (47), Stellvertreter.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "5 · Holtum",
+   "Führung"
+  ],
+  "zeile": 183,
+  "art": "text"
+ },
+ {
+  "name": "Wilke Emcke",
+  "alter": 58,
+  "rolle": "Landwirt. Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard",
+  "text": "Auf seinem Anwesen in der Mitte des Orts steht das LHF. Außer ihm sind Frau, Sohn und Schwiegertochter in der Wehr.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "5 · Holtum",
+   "Führung"
+  ],
+  "zeile": 185,
+  "art": "prosa"
+ },
+ {
+  "name": "Dirk Brodthagen",
+  "alter": 39,
+  "rolle": "Gerätewart",
+  "text": "Dirk Brodthagen (39), Gerätewart.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "5 · Holtum",
+   "Führung"
+  ],
+  "zeile": 187,
+  "art": "text"
+ },
+ {
+  "name": "Bernhard Warnke",
+  "alter": 57,
+  "rolle": "Forstwirt. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
+  "text": "Groß, schwer, wettergegerbtes Gesicht, grauer Dreitagebart. Verheiratet. Eigener Wald am Nordrand, arbeitet allein und ist über Funk kaum erreichbar — **aber die Sirene hört er überall.**",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "5 · Holtum",
+   "Harter Kern"
+  ],
+  "zeile": 191,
+  "art": "prosa"
+ },
+ {
+  "name": "Maike Gerdes",
+  "alter": 34,
+  "rolle": "Sägewerk",
+  "text": "Maike Gerdes (34), Sägewerk.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "5 · Holtum",
+   "Harter Kern"
+  ],
+  "zeile": 193,
+  "art": "text"
+ },
+ {
+  "name": "Sibbert Dethlefs",
+  "alter": 63,
+  "rolle": "Zusteller. Seit 2001 dabei, 25 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
+  "text": "Den halben Tag auf den Sandwegen unterwegs. **Der Einzige, der bei einer Suche im Wald sofort sagen kann, wer wo wohnt.**",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "5 · Holtum",
+   "Harter Kern"
+  ],
+  "zeile": 195,
+  "art": "prosa"
+ },
+ {
+  "name": "Jutta Lohmann",
+  "alter": 46,
+  "rolle": "kleiner Hof",
+  "text": "Jutta Lohmann (46), kleiner Hof.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "5 · Holtum",
+   "Harter Kern"
+  ],
+  "zeile": 197,
+  "art": "text"
+ },
+ {
+  "name": "Kevin Bendixen",
+  "alter": 28,
+  "rolle": "Homeoffice",
+  "text": "Kevin Bendixen (28), Homeoffice.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "5 · Holtum",
+   "Harter Kern"
+  ],
+  "zeile": 199,
+  "art": "text"
+ },
+ {
+  "name": "Rudolf Steen",
+  "alter": 66,
+  "rolle": "Ruheständler. Seit 1998 dabei, 28 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
+  "text": "Klein, drahtig, kahl. Verwitwet. War Waldarbeiter, seit fünf Jahren zu Hause und im Sommer trotzdem täglich im Bestand unterwegs.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "5 · Holtum",
+   "Harter Kern"
+  ],
+  "zeile": 201,
+  "art": "prosa"
+ },
+ {
+  "name": "Lisa-Elke Petersen-Asmussen",
+  "alter": 46,
+  "rolle": "",
+  "text": "Lisa-Elke Petersen-Asmussen (46) — Hof am Waldrand, hält Bienen nebenbei",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "5 · Holtum",
+   "Erweiterter Kern"
+  ],
+  "zeile": 205,
+  "art": "text"
+ },
+ {
+  "name": "Karsten Ohl",
+  "alter": 39,
+  "rolle": "",
+  "text": "Karsten Ohl (39) — Selbstständiger Schreiner, Werkstatt am Haus",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "5 · Holtum",
+   "Erweiterter Kern"
+  ],
+  "zeile": 206,
+  "art": "text"
+ },
+ {
+  "name": "Anke-Marie Rohde",
+  "alter": 52,
+  "rolle": "",
+  "text": "Anke-Marie Rohde (52) — Reitstall im Süden, kennt jeden Sandweg zu Pferd",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "5 · Holtum",
+   "Erweiterter Kern"
+  ],
+  "zeile": 207,
+  "art": "text"
+ },
+ {
+  "name": "Frerk Duncker",
+  "alter": 31,
+  "rolle": "",
+  "text": "Frerk Duncker (31) — Forstarbeiter bei Warnke, jüngster im erweiterten Kern",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "5 · Holtum",
+   "Erweiterter Kern"
+  ],
+  "zeile": 208,
+  "art": "text"
+ },
+ {
+  "name": "Beke Timmermann",
+  "alter": 58,
+  "rolle": "",
+  "text": "Beke Timmermann (58) — Ruheständlerin, war Dorfhebamme für die ganze Streusiedlung",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "5 · Holtum",
+   "Erweiterter Kern"
+  ],
+  "zeile": 209,
+  "art": "text"
+ },
+ {
+  "name": "Ulfert Grotkopp",
+  "alter": 52,
+  "rolle": "Wehrführer. Seit 2008 dabei, 18 Jahre, Dräger HPS SafeGuard",
+  "text": "Landwirt auf einem der vierzehn Höfe.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "6 · Osterlund",
+   "Führung"
+  ],
+  "zeile": 217,
+  "art": "prosa"
+ },
+ {
+  "name": "Janina Schnoor",
+  "alter": 35,
+  "rolle": "Stellvertreterin",
+  "text": "Janina Schnoor (35), Stellvertreterin.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "6 · Osterlund",
+   "Führung"
+  ],
+  "zeile": 219,
+  "art": "text"
+ },
+ {
+  "name": "Wiebke Tewes",
+  "alter": 34,
+  "rolle": "Gerätewartin",
+  "text": "Wiebke Tewes (34), Gerätewartin.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Führung",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "6 · Osterlund",
+   "Führung"
+  ],
+  "zeile": 221,
+  "art": "text"
+ },
+ {
+  "name": "Andreas Timmen",
+  "alter": 49,
+  "rolle": "Landwirt",
+  "text": "Andreas Timmen (49), Landwirt.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "6 · Osterlund",
+   "Harter Kern"
+  ],
+  "zeile": 225,
+  "art": "text"
+ },
+ {
+  "name": "Bettina Renken",
+  "alter": 38,
+  "rolle": "Apotheke",
+  "text": "Bettina Renken (38), Apotheke.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "6 · Osterlund",
+   "Harter Kern"
+  ],
+  "zeile": 227,
+  "art": "text"
+ },
+ {
+  "name": "Marc Ehlers",
+  "alter": 44,
+  "rolle": "Elektriker",
+  "text": "Marc Ehlers (44), Elektriker.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "6 · Osterlund",
+   "Harter Kern"
+  ],
+  "zeile": 229,
+  "art": "text"
+ },
+ {
+  "name": "Laura Kramp",
+  "alter": 31,
+  "rolle": "Hofnachfolgerin",
+  "text": "Laura Kramp (31), Hofnachfolgerin.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "6 · Osterlund",
+   "Harter Kern"
+  ],
+  "zeile": 231,
+  "art": "text"
+ },
+ {
+  "name": "Volker Meins",
+  "alter": 55,
+  "rolle": "Schmied. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman",
+  "text": "Untersetzt, kahl, Brandnarben an den Unterarmen. Verheiratet. Beschlägt Pferde und repariert Landmaschinen im Ring.",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Harter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "6 · Osterlund",
+   "Harter Kern"
+  ],
+  "zeile": 233,
+  "art": "prosa"
+ },
+ {
+  "name": "Wendel Harms",
+  "alter": 49,
+  "rolle": "",
+  "text": "Wendel Harms (49) — Hof im Ring, hält Milchvieh",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "6 · Osterlund",
+   "Erweiterter Kern"
+  ],
+  "zeile": 237,
+  "art": "text"
+ },
+ {
+  "name": "Hanne-Kathrin Sievers",
+  "alter": 36,
+  "rolle": "",
+  "text": "Hanne-Kathrin Sievers (36) — Käserei, verkauft ab Hof",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "6 · Osterlund",
+   "Erweiterter Kern"
+  ],
+  "zeile": 238,
+  "art": "text"
+ },
+ {
+  "name": "Jan-Hauke Timmen",
+  "alter": 24,
+  "rolle": "",
+  "text": "Jan-Hauke Timmen (24) — Neffe von Andreas Timmen, hilft auf dem Hof mit",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "6 · Osterlund",
+   "Erweiterter Kern"
+  ],
+  "zeile": 239,
+  "art": "text"
+ },
+ {
+  "name": "Sina Ewers",
+  "alter": 41,
+  "rolle": "",
+  "text": "Sina Ewers (41) — Dorfschule, unterrichtet die Kleinsten",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "6 · Osterlund",
+   "Erweiterter Kern"
+  ],
+  "zeile": 240,
+  "art": "text"
+ },
+ {
+  "name": "Kord Meins",
+  "alter": 52,
+  "rolle": "",
+  "text": "Kord Meins (52) — Bruder von Volker Meins, arbeitet mit ihm in der Schmiede",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "6 · Osterlund",
+   "Erweiterter Kern"
+  ],
+  "zeile": 241,
+  "art": "text"
+ },
+ {
+  "name": "Britta-Lene Hachmann",
+  "alter": 33,
+  "rolle": "",
+  "text": "Britta-Lene Hachmann (33) — Hofnachfolgerin, hält Bienenvölker",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "6 · Osterlund",
+   "Erweiterter Kern"
+  ],
+  "zeile": 242,
+  "art": "text"
+ },
+ {
+  "name": "Onno Deters",
+  "alter": 58,
+  "rolle": "",
+  "text": "Onno Deters (58) — Ruheständler, war Melker, kennt jede Kuh im Ring beim Namen",
+  "band": "Personenband_Kreiswehren",
+  "abschnitt": "Erweiterter Kern",
+  "kopf": [
+   "Personenband Kreiswehren",
+   "6 · Osterlund",
+   "Erweiterter Kern"
+  ],
+  "zeile": 243,
   "art": "text"
  },
  {
