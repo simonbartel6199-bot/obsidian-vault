@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Fußballstadion am Wasser in 3D</title>
-<meta name="claude:search" content="3D-Modell eines Fußballstadions zum Drehen und Begehen: vier gerade Tribünen, zur Straße eine Häuserzeile im Beaux-Arts-Stil, am Wasser zwei Ecktürme nach dem Fritz-Walter-Stadion mit Blick aufs Spielfeld und aufs Wasser. Tag und Abend, Publikum, Schnitt.">
+<meta name="claude:search" content="3D-Modell eines Fußballstadions zum Drehen und Begehen: vier gerade Tribünen, zur Straße eine Häuserzeile im Beaux-Arts-Stil, am Wasser eine Glasfront mit Buden, Bars, Shops und Restaurant, dazu zwei schlanke Glastürme mit Videowand und Blick aufs Spielfeld und aufs Wasser, im Westen eine steile Stehkurve. Tag und Abend, Publikum, Schnitt.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
 *{box-sizing:border-box}html,body{height:100%}
@@ -39,32 +39,37 @@ const HL=new THREE.HemisphereLight(0xffffff,0x888888,.6),SO=new THREE.Directiona
 const FL=new THREE.SpotLight(0xf4f7ff,0,0,1.15,.7,0);FL.position.set(0,75,0);S.add(FL,FL.target);
 const e=(x,y,z,zx,zy,zz,text,frei)=>({p:[x,y,z],z:[zx,zy,zz],text,frei}),s=F.strasse,[u1,u2,u3]=F.umlauf,g=F.stock,T=Z.tribuenen,K=F.kai,A=F.front;
 const BL={
- 'Vom Wasser':e(-52,30,K-128,3,8,-40,'Direkt am Ufer: die Wassertribüne zwischen den beiden Türmen, dahinter die Häuserzeile.',1),
+ 'Vom Wasser':e(-58,26,K-118,2,10,-50,'Die Glasfront am Ufer: unten Buden, Bars und Shops, darüber das Restaurant, obenauf die Terrasse.',1),
  'Aus der Luft':e(128,105,150,0,4,0,`Ein Häuserblock mit vier geraden Tribünen darin. Zusammen ${zahl(Z.summe)} Plätze, noch ohne Dach.`,1),
- 'Straße':e(-45.5,s+2.2,A+18.6,-12,s+9,A-1,'Die Straßenseite. Die zehn Häuser in der Mitte der Zeile sind das Stadion, die übrigen sind Nachbarn.'),
+ 'Straße':e(-45.5,s+2.2,A+18.6,-12,s+9,A-1,'Die Straßenseite. In den sechs mittleren Häusern steckt die Straßentribüne, die Rundbögen sind die Eingänge.'),
  'Häuserzeile':e(30,s+17,A+62,0,s+10,A,'Gleiche Höhe, gleiche Gesimse, gleiche Fenster: Das Stadion geht in der Häuserzeile auf.',1),
- 'Tor in der Fassade':e(9,s+1.7,A+7.5,8.2,s+3.4,A-6,'Jedes der zehn Häuser hat ein Tor. Dahinter geht es ins Stadion.'),
- 'Uferweg':e(-44,s+1.7,K+2.2,30,s+5,K+7,'Der Uferweg zwischen Tribüne und Wasser. Er läuft unter den Türmen hindurch.'),
- 'Eckhof':e(79,s+1.9,63.5,54,s+5,32,'Zur Straße hin bleiben die Ecken offen: Höfe mit Bäumen, dazu eine Rampe für Rettungswagen aufs Feld.'),
- 'Turm von innen gesehen':e(12,3.2,-6,63,14,-46,'Vom Spielfeld: gefaltete Glasfront über sechs Geschosse, darunter die Videowand, wie in Kaiserslautern.'),
- 'Turm von außen':e(150,16,-118,74,14,-54,'Die Außenseite mit roten und orangen Platten, kleinen quadratischen Fenstern und schräger Dachkante.',1),
- 'Turm: Blick ins Stadion':e(61.6,g[3]+1.65,-42.6,0,0,8,'Viertes Turmgeschoss, an der Glasfront zum Spielfeld.'),
- 'Turm: Blick aufs Wasser':e(75.6,g[3]+1.65,-73.4,52,0,K-120,'Dasselbe Geschoss, andere Seite: Blick übers Wasser.'),
- 'Turm: zwischen den Fronten':e(72.5,g[4]+1.7,-49,57,g[4]+.2,-38,'Mitten im Turm: vorn das Spielfeld, im Rücken das Wasser.'),
- 'Spielfeld':e(-8,1.8,6,26,8,-40,'Vom Anstoßkreis zur Wassertribüne und zum rechten Turm.'),
- 'Straßentribüne oben':e(-22.5,22.35,69.2,8,0,-26,`Oberrang der Straßentribüne. Über der Wassertribüne liegt das andere Ufer. Je Längsseite ${zahl(T.Wasser.sitz[0]+T.Wasser.sitz[1]+T.Wasser.rolli)} Plätze.`),
+ 'Eingang':e(-3.4,s+1.7,A+4.3,8,s+3,A-3,'Die Fassade ist der Zugang: Durch die Rundbögen der Häuser geht es direkt ins Stadion.'),
+ 'Eingangshalle':e(-44.4,u2+1.7,A-3.15,-22,u2-2.5,A-3.3,'Die Halle hinter der Fassade, vom Umlauf aus: links Tribüne und Treppen, rechts die Fenster und Portale zur Straße.'),
+ 'Eckhof':e(79,s+1.9,63.5,54,s+5,32,'Zur Straße hin sind die Ecken noch offen: Höfe mit Bäumen, dazu eine Rampe für Rettungswagen aufs Feld.'),
+ 'Uferweg':e(-53.6,s+1.7,K+2.6,12,s+4.5,K+10,'Der Uferweg vor der Glasfront. Alles hier ist auch ohne Spiel und ohne Karte offen.'),
+ 'Vor dem Restaurant':e(-9,s+1.7,K+2.4,3,s+4,K+13,'In der Mitte das Restaurant, daneben Buden, Café und Bar. Die Leisten an der Fassade sind LED.'),
+ 'Im Restaurant oben':e(12.8,u2+1.65,K+14.2,-14,u2+.6,K+3,'Das Restaurant im Obergeschoss, mit Blick aufs Wasser über die ganze Breite.'),
+ 'Terrasse':e(-52.5,u3+1.7,K+13.4,10,u3+1,K+4,'Die Terrasse auf der Glasfront, vor der verglasten Rückseite der Wassertribüne.'),
+ 'Turm von innen gesehen':e(16,3.2,-2,66,20,-46,'Vom Spielfeld: der schlanke Glasturm, die Videowand auf halber Höhe.'),
+ 'Turm von außen':e(146,24,-132,72,18,-54,'Der Turm von außen: Glas rundum, gerundete Ecken, LED-Leisten an jeder Decke.',1),
+ 'Turm: Blick ins Stadion':e(F.blick[0][0],g[5]+1.7,F.blick[0][1],0,0,4,'Sechstes Obergeschoss, über der Videowand, an der Glasfront zum Spielfeld.'),
+ 'Turm: Blick aufs Wasser':e(F.blick[1][0],g[5]+1.7,F.blick[1][1],96,0,K-60,'Dasselbe Geschoss, andere Seite: Blick übers Wasser.'),
+ 'Spielfeld':e(-8,1.8,6,26,10,-40,'Vom Anstoßkreis zur Wassertribüne. Sie reicht jetzt bis an die Türme.'),
+ 'Westkurve':e(-14,5,3,-76,10,-4,`Die Westkurve: ein einziger steiler Rang mit ${zahl(Z.steh)} Stehplätzen.`),
+ 'In der Westkurve':e(-78.4,15.6,-9,-30,2,4,'Oben in der Kurve, Blick aufs Tor und zu den Videowänden in beiden Türmen.'),
+ 'Straßentribüne vom Feld':e(-6,7,-22,4,13,60,'Die Straßentribüne steckt in den Häusern: Ihre obersten Reihen liegen schon unter dem Hausdach.'),
+ 'Straßentribüne oben':e(-22.5,22.35,69.2,8,2,-26,`Oberste Reihen der Straßentribüne, unter dem Hausdach. ${zahl(T.Straße.sitz[0]+T.Straße.sitz[1]+T.Straße.rolli)} Plätze hier, ${zahl(T.Wasser.sitz[0]+T.Wasser.sitz[1]+T.Wasser.rolli)} gegenüber am Wasser.`),
  'Wassertribüne unten':e(15,6.6,-52.4,-6,1,20,'Unterrang der Wassertribüne, Reihe 14. Hinter dem Oberrang gegenüber schauen die Dächer der Häuser hervor.'),
- 'Stehplätze':e(-52,6.5,-24,-72,5,6,`Der Unterrang der Westtribüne hat ${zahl(Z.steh)} Stehplätze mit Wellenbrechern.`),
- 'Umlauf 2':e(-36,u2+1.7,-66.4,20,u2+1.3,-68.5,'Umlauf 2 der Wassertribüne: Buden auf der einen, das Wasser auf der anderen Seite.'),
  'Rollstuhlplätze':e(4,u2+1.4,57.4,0,0,0,`Die oberste Reihe der Unterränge liegt stufenlos an Umlauf 2: ${Z.rolli} Rollstuhlplätze.`),
- 'Von oben':e(0,262,24,0,0,4,'Von oben: vier gerade Tribünen, die Türme am Wasser, die offenen Höfe zur Straße.',1),
- 'Schnitt':e(118,26,20,0,8,0,'Schnitt durch die Mitte: links die Häuser an der Straße, rechts das Wasser.',1)};
+ 'Von oben':e(0,262,24,0,0,4,'Von oben: vier gerade Tribünen, die schlanken Türme am Wasser, davor die Glasfront.',1),
+ 'Schnitt':e(118,26,20,0,8,0,'Schnitt durch die Mitte: links die Häuser an der Straße, rechts Glasfront und Wasser.',1),
+ 'Schnitt Westkurve':e(20,20,96,-72,9,-4,'Schnitt durch die Westkurve: ein Rang, steil wie eine Treppe, zwei Umläufe darunter.',1)};
 let wahl='Vom Wasser',zeit='Tag',volk=false,schnitt=false,modell,wasser,sitzNetze=[],volkNetze=[],leute,wand,uhr=0,letzt=0,mittel=20,seit=0;const mat={};
 const lies=b=>{const r=atob(b),a=new Uint8Array(r.length);for(let i=0;i<r.length;i++)a[i]=r.charCodeAt(i);return new Int16Array(a.buffer)};
 function form(teile){const p=[],c=[];for(const [x0,x1,y0,y1,z0,z1,f,ohne=''] of teile){const q=[[x0,y0,z0],[x1,y0,z0],[x1,y0,z1],[x0,y0,z1],[x0,y1,z0],[x1,y1,z0],[x1,y1,z1],[x0,y1,z1]],k=lin(f||'#fff');for(const [n,a,b,d,h] of [['h',0,4,5,1],['r',1,5,6,2],['v',2,6,7,3],['l',3,7,4,0],['o',4,7,6,5]]){if(ohne.includes(n))continue;for(const i of [a,b,d,a,d,h]){p.push(...q[i]);c.push(k.r,k.g,k.b)}}}const G=new THREE.BufferGeometry();G.setAttribute('position',new THREE.Float32BufferAttribute(p,3));G.setAttribute('color',new THREE.Float32BufferAttribute(c,3));G.computeVertexNormals();return G}
 const gSitz=form([[-.21,.21,.40,.45,-.08,.32,'#fff','h'],[-.21,.21,.45,.84,-.16,-.11,'#fff','rl']]),gSitzer=form([[-.21,.21,.45,1.05,-.1,.14,'#fff'],[-.17,.17,.42,.58,.14,.5,'#445','h'],[-.1,.1,1.06,1.32,-.08,.12,'#d9a583']]),gSteher=form([[-.17,.17,0,.84,-.1,.1,'#39414f'],[-.23,.23,.84,1.46,-.12,.12,'#fff'],[-.1,.1,1.48,1.75,-.1,.11,'#d9a583']]),gRolli=form([[-.3,.3,.1,.52,-.35,.3,'#2b3038'],[-.21,.21,.5,1.1,-.12,.12,'#fff'],[-.1,.1,1.11,1.36,-.1,.1,'#d9a583']]);
 const M=new THREE.Matrix4(),mSitz=new THREE.MeshLambertMaterial({color:0xffffff,side:THREE.DoubleSide}),mMensch=new THREE.MeshLambertMaterial({vertexColors:true});
-const FREI=Object.values(BL).map(b=>b.p);
+const farbe=new THREE.Color(),FREI=Object.values(BL).map(b=>b.p);
 function netz(geo,m,q,farbe,frei){const n=q.length/4,N=new THREE.InstancedMesh(geo,m,n),c=new THREE.Color();let k=0;const x=V(0,0,0),r=V(0,0,0);let lo=V(1e9,1e9,1e9),hi=V(-1e9,-1e9,-1e9);
  for(let i=0;i<q.length;i+=4){x.set(q[i]/250,q[i+1]/250,q[i+2]/250);if(frei&&FREI.some(p=>Math.hypot(p[0]-x.x,p[2]-x.z)<frei&&Math.abs(p[1]-x.y)<2.4))continue;if(frei&&zufall()>.94)continue;lo.min(x);hi.max(x);M.makeRotationY(q[i+3]/1000);M.setPosition(x);N.setMatrixAt(k,M);N.setColorAt(k++,farbe(c,x))}
  N.count=k;N.geometry=geo.clone();N.geometry.boundingSphere=new THREE.Sphere(lo.clone().add(hi).multiplyScalar(.5),lo.distanceTo(hi)/2+2);S.add(N);return N}
@@ -76,8 +81,8 @@ function fuellen(){if(volk&&!volkNetze.length)for(const [l,g] of [[F.sitze,gSitz
 function himmel(a,b,c){const k=document.createElement('canvas');k.width=4;k.height=256;const x=k.getContext('2d'),v=x.createLinearGradient(0,0,0,256);v.addColorStop(0,a);v.addColorStop(.62,b);v.addColorStop(1,c);x.fillStyle=v;x.fillRect(0,0,4,256);const t=new THREE.CanvasTexture(k);t.encoding=THREE.sRGBEncoding;return t}
 const HI={Tag:himmel('#5e93c4','#b9d3e2','#dfe8e8'),Abend:himmel('#0b1530','#27406b','#b0705a')};
 function licht(){const t=zeit==='Tag';S.background=HI[zeit];S.fog=new THREE.Fog(t?0xc6d8e2:0x27395c,300,1150);HL.color.set(t?0xdcebfa:0x6f86c0);HL.groundColor.set(t?0x9a8d78:0x3a3440);HL.intensity=t?.62:.72;SO.color.set(t?0xfff0d8:0xa9bdf0);SO.intensity=t?.86:.26;SO.position.set(t?-110:90,t?170:150,t?120:-120);FL.intensity=t?0:.62;
- for(const n in mat){const m=mat[n];if(!m.emissive)continue;const an={fenster_an:t?.18:1,laden:t?.25:1,licht:t?.6:1.15,boden:t?.12:.42,weiss:t?0:.12,moebel:t?0:.3,stein:t?0:.05}[n]||0;m.emissive.copy(m.color).multiplyScalar(an)}
- if(wasser){wasser.material.color.copy(lin(t?'#3f7d92':'#16304a'));wasser.material.specular.set(t?0x2c3a40:0x4a4238)}if(wand)wand.material.color.setScalar(t?.85:1);R.shadowMap.needsUpdate=true}
+ for(const n in mat){const m=mat[n];if(!m.emissive)continue;const an={fenster_an:t?.18:1,laden:t?.25:1,licht:t?.6:1.15,boden:t?.12:.42,weiss:t?0:.12,moebel:t?0:.3,stein:t?0:.05,led:t?.5:1.3,schirm:t?0:.12,ware:t?0:.25,ware_b:t?0:.25,umlauf:t?0:.1}[n]||0;m.emissive.copy(m.color).multiplyScalar(an)}
+ if(wasser){wasser.material.color.copy(lin(t?'#3f7d92':'#16304a'));wasser.material.specular.set(t?0x2c3a40:0x4a4238)}if(wand)wand.color.setScalar(t?.85:1);R.shadowMap.needsUpdate=true}
 function baue(gl){const G=new THREE.Group(),L=new Map();gl.updateMatrixWorld(true);
  gl.traverse(o=>{if(!o.isMesh)return;const n=o.material.name;if(!mat[n]){const a=o.material,d=a.transparent;mat[n]=new THREE.MeshPhongMaterial({color:a.color,opacity:a.opacity,transparent:d,depthWrite:!d,flatShading:true,side:THREE.DoubleSide,shininess:d||n==='fenster_aus'?70:6,specular:d||n==='fenster_aus'?0x99a5aa:0x0a0a0a});mat[n].name=n}
   const k=o.geometry.attributes.position.uuid||o.geometry.uuid,s=o.geometry.uuid+n;if(!L.has(s))L.set(s,{g:o.geometry,m:mat[n],w:[]});L.get(s).w.push(o.matrixWorld.clone())});
@@ -88,22 +93,24 @@ function baue(gl){const G=new THREE.Group(),L=new Map();gl.updateMatrixWorld(tru
 function wasserBauen(){const k=document.createElement('canvas');k.width=k.height=256;const x=k.getContext('2d'),b=x.createImageData(256,256);for(let j=0;j<256;j++)for(let i=0;i<256;i++){const a=i/256*Math.PI*2,d=j/256*Math.PI*2,h=Math.sin(3*a+2*d)+Math.sin(5*d-2*a+1)+.8*Math.sin(9*a+4*d+2)+.7*Math.sin(11*d+6*a)+.5*Math.sin(17*a-13*d)+.4*Math.sin(23*d+19*a),o=(j*256+i)*4;b.data[o]=b.data[o+1]=b.data[o+2]=128+h*26;b.data[o+3]=255}x.putImageData(b,0,0);const t=new THREE.CanvasTexture(k);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(127,12);t.anisotropy=4;
  wasser=new THREE.Mesh(new THREE.PlaneGeometry(3600,F.breite+2),new THREE.MeshPhongMaterial({shininess:25,bumpMap:t,bumpScale:.05}));wasser.rotation.x=-Math.PI/2;wasser.position.set(0,F.wasser,F.kai-F.breite/2-.6);wasser.receiveShadow=true;S.add(wasser);
  const land=new THREE.Mesh(new THREE.PlaneGeometry(3600,1400),new THREE.MeshPhongMaterial({color:lin('#8d8a7c')}));land.rotation.x=-Math.PI/2;land.position.set(0,s-.12,F.front+736);S.add(land);const fern=land.clone();fern.position.set(0,s-.3,F.kai-F.breite-690);S.add(fern);for(const q of [1,-1]){const m=new THREE.Mesh(new THREE.PlaneGeometry(1520,F.front+40-F.kai),land.material);m.rotation.x=-Math.PI/2;m.position.set(q*1038,s-.12,(F.front+40+F.kai)/2);S.add(m)}}
-function videowand(){const k=document.createElement('canvas');k.width=768;k.height=256;const t=new THREE.CanvasTexture(k);t.encoding=THREE.sRGBEncoding;const m=new THREE.MeshBasicMaterial({map:t,side:THREE.FrontSide});const zeichne=()=>{const x=k.getContext('2d');x.fillStyle='#0c1420';x.fillRect(0,0,768,256);x.fillStyle='#a3271d';x.fillRect(0,0,768,56);x.fillStyle='#fff';x.textAlign='center';x.font='700 38px Barlow,sans-serif';x.fillText('HEIM  –  GAST',384,41);x.font='700 150px Barlow,sans-serif';x.fillText('0 : 0',384,204);t.needsUpdate=true};zeichne();if(document.fonts)document.fonts.load('700 40px Barlow').then(zeichne).catch(()=>{});
- for(const q of [1,-1]){const [a,b]=F.bild,l=Math.hypot(b[0]-a[0],b[1]-a[1]);const p=new THREE.Mesh(new THREE.PlaneGeometry(l*.8,3.3),m);const nx=-(b[1]-a[1])/l,nz=(b[0]-a[0])/l;p.position.set(q*((a[0]+b[0])/2-Math.abs(nx)*.34),3.6,(a[1]+b[1])/2+Math.abs(nz)*.34);p.rotation.y=Math.atan2(-q*Math.abs(nx),Math.abs(nz));S.add(p);wand=p}}
+function tafel(w,h,malen){const k=document.createElement('canvas');k.width=w;k.height=h;const t=new THREE.CanvasTexture(k);t.encoding=THREE.sRGBEncoding;t.anisotropy=4;const z=()=>{malen(k.getContext('2d'));t.needsUpdate=true};z();if(document.fonts)document.fonts.load('700 40px Barlow').then(z).catch(()=>{});return new THREE.MeshBasicMaterial({map:t,side:THREE.FrontSide,transparent:true})}
+function videowand(){const m=tafel(1024,560,x=>{x.fillStyle='#0b1220';x.fillRect(0,0,1024,560);x.fillStyle='#c5301f';x.fillRect(0,0,1024,14);x.fillRect(0,546,1024,14);x.textAlign='center';x.fillStyle='#fff';x.font='700 74px Barlow,sans-serif';x.fillText('HEIM',235,130);x.fillText('GAST',789,130);x.font='700 300px Barlow,sans-serif';x.fillText('0 : 0',512,400);x.fillStyle='#ffb9a8';x.font='600 60px Barlow,sans-serif';x.fillText('1. Halbzeit',512,498)});m.transparent=false;const {a,b,y}=F.bild,l=Math.hypot(b[0]-a[0],b[1]-a[1]);
+ for(const q of [1,-1]){const p=new THREE.Mesh(new THREE.PlaneGeometry(l,y[1]-y[0]),m);p.position.set(q*(a[0]+b[0])/2,(y[0]+y[1])/2,(a[1]+b[1])/2);p.rotation.y=-q*Math.PI/4;S.add(p)}wand=m}
+function schilder(){for(const [t,x,y,z,w,h] of F.schilder){const m=tafel(Math.round(w/h*128),128,c=>{const W=c.canvas.width;c.clearRect(0,0,W,128);c.fillStyle='rgba(20,23,28,.92)';c.fillRect(0,0,W,128);c.fillStyle='#fff3dc';c.textAlign='center';let g=88;do{c.font=`700 ${g}px Barlow,sans-serif`;g-=4}while(c.measureText(t).width>W-24);c.fillText(t,W/2,64+g*.36)});const p=new THREE.Mesh(new THREE.PlaneGeometry(w,h),m);p.position.set(x,y,z);p.rotation.y=Math.PI;S.add(p)}}
 function groesse(){const w=el.clientWidth||innerWidth,h=el.clientHeight||innerHeight;R.setSize(w,h);C.aspect=w/h;C.updateProjectionMatrix()}
-function blick(n){wahl=n;const b=BL[n];schnitt=n==='Schnitt';R.clippingPlanes=schnitt?[new THREE.Plane(V(-1,0,0),1.5)]:n==='Häuserzeile'?[new THREE.Plane(V(0,0,-1),A+16)]:[];const p=V(...b.p),z=V(...b.z);
+function blick(n){wahl=n;const b=BL[n];schnitt=n==='Schnitt';R.clippingPlanes=schnitt?[new THREE.Plane(V(-1,0,0),1.5)]:n==='Schnitt Westkurve'?[new THREE.Plane(V(0,0,-1),-3)]:n==='Häuserzeile'?[new THREE.Plane(V(0,0,-1),A+16)]:[];const p=V(...b.p),z=V(...b.z);
  if(b.frei){const f=C.aspect<1?Math.min(n==='Vom Wasser'?1.85:2.2,1.05/C.aspect):1;p.sub(z).multiplyScalar(f).add(z);O.target.copy(z);O.minDistance=12;O.maxDistance=480;O.rotateSpeed=.6;O.maxPolarAngle=1.53;O.enablePan=O.enableZoom=true;C.near=1.5;C.fov=C.aspect<1?60:42}
  else{O.target.copy(p).add(z.sub(p).normalize().multiplyScalar(.5));O.minDistance=O.maxDistance=.5;O.maxPolarAngle=3;O.rotateSpeed=-.35;O.enablePan=O.enableZoom=false;C.near=.15;C.fov=C.aspect<1?78:64}
  C.position.copy(p);C.updateProjectionMatrix();O.update();txt.textContent=b.text;zeige()}
 function zeige(){$('bp').value=wahl;$('ze').value=zeit;$('pu').textContent=volk?'Publikum: an':'Publikum: aus';$('pu').setAttribute('aria-pressed',volk)}
 const wl=(id,name,gr,f)=>{const l=document.createElement('label'),t=document.createElement('span'),s=document.createElement('select');t.textContent=name;s.id=id;for(const [g,L] of gr){let z=s;if(g){z=document.createElement('optgroup');z.label=g;s.append(z)}for(const a of L)z.append(new Option(a,a))}s.onchange=()=>f(s.value);l.append(t,s);nav.append(l)};
 function schleife(t){const dt=Math.min(.1,Math.max(0,(t-letzt)/1000));mittel+=(Math.min(200,t-letzt)-mittel)*.03;letzt=t;uhr+=dt;if(uhr-seit>2&&mittel>40&&dichte>1){dichte=Math.max(1,dichte-.5);R.setPixelRatio(dichte);mittel=20;seit=uhr}
- O.update();if(!ruhig)wasser.material.bumpMap.offset.set(uhr*.012,uhr*.02);R.render(S,C)}
+ if(!ruhig&&mat.led){farbe.setHSL((uhr*.02)%1,1,.5);mat.led.color.setScalar(0);mat.led.emissive.copy(farbe)}O.update();if(!ruhig)wasser.material.bumpMap.offset.set(uhr*.012,uhr*.02);R.render(S,C)}
 const roh=Uint8Array.from(atob("@@GLB@@"),c=>c.charCodeAt(0));
 new THREE.GLTFLoader().parse(roh.buffer,'',o=>{
- wl('bp','Blickpunkt',[['Draußen',['Vom Wasser','Aus der Luft','Straße','Häuserzeile','Tor in der Fassade','Uferweg','Eckhof']],['Türme',['Turm von innen gesehen','Turm von außen','Turm: Blick ins Stadion','Turm: Blick aufs Wasser','Turm: zwischen den Fronten']],['Tribünen',['Spielfeld','Straßentribüne oben','Wassertribüne unten','Stehplätze','Rollstuhlplätze','Umlauf 2']],['Überblick',['Von oben','Schnitt']]],blick);
+ wl('bp','Blickpunkt',[['Am Wasser',['Vom Wasser','Uferweg','Vor dem Restaurant','Im Restaurant oben','Terrasse']],['Türme',['Turm von innen gesehen','Turm von außen','Turm: Blick ins Stadion','Turm: Blick aufs Wasser']],['Tribünen',['Spielfeld','Westkurve','In der Westkurve','Straßentribüne vom Feld','Straßentribüne oben','Wassertribüne unten','Rollstuhlplätze']],['Straße',['Straße','Häuserzeile','Eingang','Eingangshalle','Eckhof']],['Überblick',['Aus der Luft','Von oben','Schnitt','Schnitt Westkurve']]],blick);
  wl('ze','Tageszeit',[['',['Tag','Abend']]],n=>{zeit=n;licht();zeige()});const b=document.createElement('button');b.id='pu';b.onclick=()=>{volk=!volk;fuellen();zeige()};nav.append(b);
- modell=baue(o.scene);S.add(modell);wasserBauen();plaetze();videowand();licht();groesse();addEventListener('resize',groesse);blick(wahl);
+ modell=baue(o.scene);S.add(modell);wasserBauen();plaetze();videowand();schilder();licht();groesse();addEventListener('resize',groesse);blick(wahl);
  window.__a={blick,R,set:(k,v)=>{if(k==='zeit'){zeit=v;licht()}if(k==='volk'){volk=v;fuellen()}zeige()}};R.setAnimationLoop(schleife)},er=>{txt.textContent='Das Modell konnte nicht geladen werden: '+(er.message||er)});
 }
 </script></body></html>
