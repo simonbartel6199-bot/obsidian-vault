@@ -6,6 +6,36 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `4e236786` Geburtstage: 33 Personen der Kurzprofile als Entwurf, Henriks Aussehen bestätigt
+
+**Personen** (25)
+
+- Alvar Bartel: Geburtstag – → 1950-11-30
+- Annabelle Beauchamp: Geburtstag – → 1998-03-21
+- Azenor Gilchrist: Geburtstag – → 2001-10-13
+- Blair Lindsay: Geburtstag – → 1995-01-23
+- Bonnie Bartel: Geburtstag – → 1953-04-15
+- Charlène Keogh: Geburtstag – → 1995-05-12
+- Colette Guthrie: Geburtstag – → 1954-06-09
+- Fanny Bouquet: Geburtstag – → 1998-06-30
+- Forrest Gump: Geburtstag – → 1942-06-06
+- Françoise Beauchamp: Geburtstag – → 1962-01-02
+- Frédéric Bartel: Geburtstag – → 1978-10-09
+- Gordie Guthrie: Geburtstag – → 1952-06-10
+- Henrik Jacobsen: Geburtstag – → 1999-03-14
+- Mathys Beauchamp: Geburtstag – → 2007-05-05
+- Meurig Beauchamp: Geburtstag – → 1996-07-19
+- Myfanwy Keogh: Geburtstag – → 1949-11-04
+- Rangi Tamihana: Geburtstag – → 1997-01-17
+- Ricky Trickle: Geburtstag – → 1997-07-08
+- Sienna Moretti: Geburtstag – → 2001-02-14
+- Sioned Beauchamp: Geburtstag – → 1971-12-23
+- Steffan Marechal: Geburtstag – → 1999-11-02
+- Theodore Blackie: Geburtstag – → 2001-06-01
+- Thierry Beauchamp: Geburtstag – → 1968-09-12
+- Vanessa Bartel: Geburtstag – → 1980-08-21
+- Wallace Keogh: Geburtstag – → 1948-03-28
+
 ## 2026-12-31 · `4993f1f0` Kurzprofile: Fioras Umfeld und Forrests Marathon bestätigt, Éliannes Umfeld vollständig (Entwurf)
 
 **Personen** (3)

@@ -6623,6 +6623,7 @@
 "art": "person",
 "f": {
 "alter": "31",
+"geburtstag": "1995-01-23",
 "ort": [
 "Neustadt"
 ],
@@ -9919,6 +9920,7 @@
 "Motorkettensäge",
 "Vorbeugender Brandschutz"
 ],
+"geburtstag": "1999-03-14",
 "ort": [
 "Kirchacker"
 ],
@@ -14255,6 +14257,7 @@
 "Maschinist",
 "Motorkettensäge"
 ],
+"geburtstag": "1997-01-17",
 "ort": [
 "Kirchacker"
 ],
@@ -15131,6 +15134,7 @@
 "fw_kern": "erweiterter Kern",
 "fw_seit": "2022",
 "fw_wache": "Hauptwache",
+"geburtstag": "2001-02-14",
 "ort": [
 "Neustadt"
 ],
@@ -17322,6 +17326,7 @@
 "art": "person",
 "f": {
 "alter": "64",
+"geburtstag": "1962-01-02",
 "geschwister": [
 "Thierry Beauchamp"
 ],
@@ -24503,6 +24508,7 @@
 "arbeit": [
 "Kita am Feldrand"
 ],
+"geburtstag": "2001-06-01",
 "ort": [
 "Gartenfeld"
 ],
@@ -25160,6 +25166,7 @@
 "fuehrt": [
 "Lotsenstube"
 ],
+"geburtstag": "2001-10-13",
 "ort": [
 "Gartenfeld"
 ],
@@ -25391,6 +25398,7 @@
 "art": "person",
 "f": {
 "alter": "29",
+"geburtstag": "1997-07-08",
 "grosseltern": [
 "Winnifred Trickle"
 ],
@@ -25415,6 +25423,7 @@
 "Gordie Guthrie"
 ],
 "geburtsname": "Guthrie",
+"geburtstag": "1980-08-21",
 "kinder": [
 "Simon Bartel"
 ],
@@ -25437,6 +25446,7 @@
 "Bonnie Bartel",
 "Alvar Bartel"
 ],
+"geburtstag": "1978-10-09",
 "kinder": [
 "Simon Bartel"
 ],
@@ -25455,6 +25465,7 @@
 "art": "person",
 "f": {
 "alter": "28",
+"geburtstag": "1998-06-30",
 "ort": [
 "Neustadt"
 ],
@@ -25554,6 +25565,7 @@
 "art": "person",
 "f": {
 "alter": "84",
+"geburtstag": "1942-06-06",
 "ort": [
 "Netzgasse 31"
 ],
@@ -25575,6 +25587,7 @@
 "fuehrt": [
 "Bestattungshaus Marechal"
 ],
+"geburtstag": "1999-11-02",
 "ort": [
 "Klosterbrunn"
 ],
@@ -25587,6 +25600,7 @@
 "art": "person",
 "f": {
 "alter": "31",
+"geburtstag": "1995-05-12",
 "geschwister": [
 "Levi Keogh"
 ],
@@ -25663,6 +25677,7 @@
 "art": "person",
 "f": {
 "alter": "19",
+"geburtstag": "2007-05-05",
 "geschwister": [
 "Élianne Beauchamp"
 ],
@@ -25681,6 +25696,7 @@
 "art": "person",
 "f": {
 "alter": "58",
+"geburtstag": "1968-09-12",
 "geschwister": [
 "Françoise Beauchamp"
 ],
@@ -25700,6 +25716,7 @@
 "f": {
 "alter": "55",
 "geburtsname": "Gillespie",
+"geburtstag": "1971-12-23",
 "kinder": [
 "Élianne Beauchamp"
 ],
@@ -25715,6 +25732,7 @@
 "art": "person",
 "f": {
 "alter": "30",
+"geburtstag": "1996-07-19",
 "geschwister": [
 "Élianne Beauchamp"
 ],
@@ -25730,6 +25748,7 @@
 "art": "person",
 "f": {
 "alter": "28",
+"geburtstag": "1998-03-21",
 "geschwister": [
 "Élianne Beauchamp"
 ],
@@ -25745,6 +25764,7 @@
 "art": "person",
 "f": {
 "alter": "72",
+"geburtstag": "1954-06-09",
 "kinder": [
 "Vanessa Bartel"
 ],
@@ -25760,6 +25780,7 @@
 "art": "person",
 "f": {
 "alter": "74",
+"geburtstag": "1952-06-10",
 "kinder": [
 "Vanessa Bartel"
 ],
@@ -25790,6 +25811,7 @@
 "art": "person",
 "f": {
 "alter": "73",
+"geburtstag": "1953-04-15",
 "kinder": [
 "Frédéric Bartel"
 ],
@@ -25808,6 +25830,7 @@
 "art": "person",
 "f": {
 "alter": "76",
+"geburtstag": "1950-11-30",
 "kinder": [
 "Frédéric Bartel"
 ],
@@ -25830,6 +25853,7 @@
 "Levi Keogh",
 "Charlène Keogh"
 ],
+"geburtstag": "1948-03-28",
 "ort": [
 "Candlewick"
 ],
@@ -25848,6 +25872,7 @@
 "enkel": [
 "Charlène Keogh"
 ],
+"geburtstag": "1949-11-04",
 "ort": [
 "Candlewick"
 ],
