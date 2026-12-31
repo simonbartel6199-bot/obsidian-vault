@@ -19,6 +19,8 @@ Der See soll am nördlichen Ende direkt am Ufer von Bergen umgeben sein, die nac
 ## Karte
 ![[Karte Bergsee.svg]]
 
+3D-Ansicht: [Karte Bergsee in 3D](https://claude.ai/artifact/1BsjGgc3qt51ghUfyauzei) (privat, nur mit Simons Konto)
+
 | Was | Maß |
 |---|---|
 | Blatt | 36 × 60 km, Norden oben |
