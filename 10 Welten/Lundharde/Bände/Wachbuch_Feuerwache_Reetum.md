@@ -3,364 +3,360 @@ dokumentart: kanon
 ---
 # Wachbuch Feuerwache Reetum
 
-Das ehemalige Zeughaus am Wall, seit 1897 Feuerwache. Anders als beim Dom St. Petri liegt hier **die komplette Innenarchitektur in diesem Buch**, nicht aufgeteilt zwischen Gebäudeführer und Kompendium — dafür sind Architektur und Nutzung hier zu eng verzahnt. Der Gebäudeführer (R-20) behält die offizielle Außenarchitektur: Maße, Fassaden, Dach.
+**Zieht mit:** [[Feuerwehrbuch_Reetum|Feuerwehrbuch Reetum]], Kapitel 4 (Stellplätze) · [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]] · [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], R-20 · die drei Pläne unten
 
-**Grafiken:** [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Reetum_Lageplan.svg|Feuerwache Reetum Lageplan]] · [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Reetum_Grundrisse.svg|Feuerwache Reetum Grundrisse]] · [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Reetum_Halle2_Wetterhalle.svg|Feuerwache Reetum Halle2 Wetterhalle]]
+## Kopf
 
----
+### Zuschnitt
 
-## Wo das Personal parkt
+Dieses Buch führt die Feuerwache am Wall von innen: wie man ankommt, wie der Alarmweg läuft, jeden Raum und den Hof. Die Außenarchitektur mit Maßen, Fassaden und Dach steht im Gebäudeführer (R-20). Personal, Dienst und Fahrzeuge stehen im Feuerwehrbuch Reetum. Bei Widerspruch zwischen Text und Plan gilt der Plan.
 
-**Die Wache hat keinen eigenen Personalparkplatz.** Der Innenhof ist Übungshof und Waschplatz — dort steht kein Privatfahrzeug, auch nicht am Rand.
+**Außen in Kürze:** ein langgestreckter Backsteinbau mit siebzehn Achsen, Segmentbogenfenstern und flachem Walmdach, zum Hof fünf Tore in den alten Fensterachsen.
 
-**Wer zum Dienst kommt, parkt im Viertel** und geht das letzte Stück zu Fuß. Bei Schichtwechsel sind die Straßen ringsum entsprechend voll; wer später kommt, läuft weiter.
+### Steckbrief
 
-**Das gilt für Hauptamt und Ehrenamt gleichermaßen.** Im Alarmfall spielt es keine Rolle — die Ehrenamtlichen kommen ohnehin von zu Hause und stellen ab, wo Platz ist.
+| Feld | Angabe |
+|---|---|
+| **Lage** | Am Wall 3, Mühlenviertel |
+| **Baujahr** | Zeughaus aus dem 17. Jahrhundert, Feuerwache seit 1897, Halle 2 von 1974 |
+| **Gebäudeteile** | Hauptgebäude 68 × 19 m mit drei Geschossen · Schlauchturm · Halle 2 mit 20 × 12 m · Wetterhalle · Übungsturm |
+| **Wer hier Dienst tut** | 37 Hauptamtliche und 95 Freiwillige der [[Feuerwehrbuch_Reetum\|Feuerwehr Reetum]], die Integrierte Leitstelle, bei Kreislagen die Führungsgruppe |
+| **Stellplätze** | 18 Fahrzeuge: zehn in Halle 1, vier in Halle 2, vier in der Wetterhalle · 16 Abrollbehälter |
+| **Gebäudeführer** | R-20 |
 
+### Planliste
 
-## 2. Obergeschoss
+| Plan | Datei |
+|---|---|
+| Lageplan | [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Reetum_Lageplan.svg\|Feuerwache_Reetum_Lageplan.svg]] |
+| Grundrisse der drei Geschosse | [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Reetum_Grundrisse.svg\|Feuerwache_Reetum_Grundrisse.svg]] |
+| Halle 2 und Wetterhalle | [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Reetum_Halle2_Wetterhalle.svg\|Feuerwache_Reetum_Halle2_Wetterhalle.svg]] |
 
-### Schulungsräume (Achsen 1–6, 24 × 13 m)
-
-**Zweigeteilt:** ein großer Hauptschulungsraum (Achsen 1–4, 16 m) für Lehrgänge und reguläre Ausbildung, ein kleinerer zweiter Raum (Achsen 5–6, 8 m) für Gruppenarbeit, kleinere Besprechungen oder als Ausweichraum.
-
-**Böden:** PVC- oder Linoleumbelag in schlichtem Grauton, strapazierfähig — kein historischer Dielenboden mehr, der ist bei der Umnutzung im 20. Jahrhundert verschwunden.
-
-**Decken:** abgehängte Akustikdecke, weiß, mit Einbauleuchten — verdeckt die alten Dachbalken des Zeughauses, dämmt gegen den Dachraum darüber.
-
-**Stützen:** keine im Rauminneren — die tragenden Wände liegen an den Achsgrenzen, beide Räume sind stützenfrei.
-
-**Türen:** Hauptschulungsraum mit breiter zweiflügeliger Tür zum Flur (für Möbeltransport, Bestuhlung ändern), kleinerer Raum mit normaler Einzeltür.
-
-**Fenster:** die historischen Segmentbogenfenster der Fassade bleiben von außen erhalten, innen mit modernen Kunststofffenstern nachgerüstet — Verdunkelung durch Rollos für Beamer-Nutzung.
-
-**Ausstattung:** Hauptraum mit Stuhlreihen oder Tischgruppen für rund 30 Personen, **Smartboard** statt Beamer und Leinwand — interaktiv, integrierte Projektion, ersetzt beides in einem Gerät. Mobile Trennwand zur Option, den Raum bei Bedarf zu teilen. Kleinerer Raum mit einem großen Tisch für rund zehn Personen.
-
-**Wanddeko, Hauptschulungsraum:**
-- Eine **Fotoserie der Wache seit 1897**, chronologisch geordnet — vom Zeughaus zur Feuerwache
-- Eine **Ehrentafel** mit den Namen aller bisherigen Wehrführer und hauptamtlichen Wachleiter seit der Gründung
-- Eine große **Kreiskarte** mit allen Wehrstandorten markiert — Reetum, Nesborg, die sechs Dörfer
-- Ein Glaskasten mit einem **alten Lederhelm** aus den Anfangsjahren, daneben alle drei aktuellen Helmtypen nebeneinander — **Colsman AL·EX 015** (Standard), **Dräger HPS 3500** (Halbschale für TH und Katastrophenschutz), **Dräger HPS SafeGuard** (leichter Allrounder) — zeigt nicht nur „alt gegen neu", sondern auch, wie sich die Ausrüstung heute nach Einsatzart auffächert
-
-**Wanddeko, kleinerer Raum:**
-- **Gruppenfotos** der Lehrgangsjahrgänge der letzten zehn Jahre, dicht gehängt
-- Eine **Wanduhr im alten Stil**, passend zum Zeughaus-Charakter
-- Ein gerahmtes **Kreiswappen mit dem Kranich**, dieselbe Vorlage wie auf den Fahrzeugtüren
+Das Hauptgebäude hat 17 Achsen zu je 4 m, gezählt von der Zufahrt aus nach Osten. Die Räume liegen zur Straße und sind 13 m tief, der Flur liegt zum Hof und ist 6 m tief.
 
 ---
 
-### Verwaltung (Achsen 7–11, 20 × 13 m)
+## 1 · Wo das Personal parkt
 
-**Aufteilung:** ein Großraumbereich für die Sachbearbeitung, dazu ein kleineres, abgetrenntes Büro für die Wachleitung/Verwaltungsleitung mit eigener Tür.
+**Die Wache hat keinen Personalparkplatz.** Der Hof ist Übungshof und Waschplatz, dort steht kein Privatfahrzeug, auch nicht am Rand.
 
-**Böden:** derselbe PVC-/Linoleumbelag wie in den Schulungsräumen, hellerer Grauton — durchgängiges Material im ganzen Geschoss.
+Wer zum Dienst kommt, parkt im Viertel und geht das letzte Stück zu Fuß. Beim Schichtwechsel sind die Straßen ringsum voll, und wer später kommt, läuft weiter. Wer mit dem Rad kommt, stellt es in den Fahrradständer im Hof.
 
-**Decken:** dieselbe abgehängte Akustikdecke.
+**Bei Alarm** kommen die Freiwilligen von zu Hause und stellen ihr Auto ab, wo Platz ist.
 
-**Stützen:** keine, stützenfrei wie die Schulungsräume.
-
-**Türen:** Haupteingang vom Flur mit Glaseinsatz (Einblick, ohne den Raum offen wirken zu lassen), das Leitungsbüro mit eigener Massivholztür.
-
-**Fenster:** wie überall im Geschoss, historische Fassade außen, moderne Fenster innen.
-
-**Ausstattung:** Arbeitsplätze für Verwaltungskräfte, Aktenschränke, ein Besprechungstisch für kleinere Runden im Großraum.
-
-**Wanddeko:**
-- Jahresplaner und Organigramm der Wache
-- Eine **Pinnwand** für Aushänge, Dienstpläne, aktuelle Mitteilungen
-- Ein **Whiteboard** für Absprachen und schnelle Notizen
-- Gerahmte **Auszeichnungen und Urkunden** der Wache, gesammelt über die Jahre
-- Ein paar **Zimmerpflanzen**, die einzige wirklich weiche Note im Raum
-- Ein kleines **Gruppenfoto der aktuellen Hauptamtlichen**, am Empfangsbereich
+**Besucher** nehmen den Haupteingang Am Wall. Führungen gibt es nach Anmeldung am ersten Samstag im Monat, die Stadtlinie 1 hält vor dem Haus.
 
 ---
 
-### Vereinsräume (Achsen 12–15, 16 × 13 m)
+## 2 · Der Alarmweg
 
-Mit Bezug zum Feuerwehrverein Reetum (Gesa Löschke, 220 Mitglieder).
+**Tagdienst.** Aus dem Aufenthaltsraum im 1. Obergeschoss geht es über die Rutschstange direkt in Halle 1. Aus Wachbüro und Verwaltung führt der Weg über den Flur und das Treppenhaus im Osten. Umgezogen wird am Fahrzeug: Rechts neben jedem Stellplatz hängt die einsatzbereite Garnitur am Ständer.
 
-**Aufteilung:** ein Vereinsraum mit kleiner Theke für die Bewirtung bei Vereinsabenden, dazu ein Lager für Festausstattung (Bänke, Geschirr, Deko fürs Feuerwehrfest im August).
+**Freiwillige.** Sie gehen durch Halle 1 und den westlichen Flur in den Spindbereich der Umkleiden, ziehen sich am eigenen Doppelspind um und laufen denselben kurzen Weg zurück in die Halle.
 
-**Böden:** robusterer Belag als in Verwaltung/Schulung — hier wird auch mal etwas verschüttet. Fliesen oder strapazierfähiges PVC in dunklerem Ton.
+**In der Halle** zeigt der Monitor an der Wand die alarmierten Fahrzeuge. Strom und Abgasschlauch lösen sich beim Anfahren selbst.
 
-**Decken:** dieselbe abgehängte Akustikdecke wie im übrigen Geschoss.
+**Hinaus** geht es durch die fünf Tore in den Hof und über die Zufahrt an der Westseite auf Am Wall. Weil die Tore zum Hof liegen, braucht jedes Fahrzeug ein paar Sekunden länger als bei einer Wache mit Toren zur Straße. Die Zufahrt ist deshalb breit und möglichst direkt.
 
-**Stützen:** keine.
+**Zurück vom Einsatz.** Die Fahrzeuge werden auf dem Waschplatz grob gereinigt. Die Kräfte gehen von Halle 1 in den Schwarzraum, legen dort die verschmutzte Kleidung ab, duschen und kommen erst dann in den Spindbereich. Geräte gehen in die Atemschutzwerkstatt, Schläuche in die Schlauchpflege, beide liegen gleich neben der Halle.
 
-**Türen:** Vereinsraum mit normaler Tür vom Flur, das Lager mit breiterer Tür für den Transport von Bänken und Kisten.
-
-**Fenster:** wie überall im Geschoss.
-
-**Ausstattung:** Theke mit kleiner Kaffeemaschine und Kühlschrank, Stehtische, Stuhlstapel, im Lager Regale für Festmaterial.
-
-**Wanddeko:**
-- Fotos vom **Feuerwehrfest** verschiedener Jahre
-- Eine **Dartscheibe** für zwanglose Vereinsabende
-- Der **Vereinsbanner**, sichtbar aufgehängt
+*(offen)*: wie lange es bis zum Ausrücken dauert.
 
 ---
 
-### Treppenhaus (Achsen 16–17, 8 × 13 m, alle drei Geschosse verbindend)
+## 3 · Gebäudeteil für Gebäudeteil
 
-**Böden:** robuster Naturstein oder Betonwerkstein auf den Stufen, rutschhemmend.
+### Hauptgebäude, Erdgeschoss
 
-**Decken:** offener Luftraum über alle drei Geschosse, mit einem **Oberlicht im Dach** für Tageslicht bis ins Erdgeschoss hinunter.
+Halle 1 unterbricht den Flur. Links davon liegen die Umkleiden, rechts die Werkstätten, der Eingang und das Treppenhaus.
 
-**Stützen:** keine — die Treppe trägt sich über die Wangen an den Seitenwänden.
+#### Umkleiden (Achsen 1–4, 16 × 13 m)
 
-**Türen:** an jedem Geschoss eine **Brandschutztür** (T30, selbstschließend) zum Flur.
+Hauptamt und Freiwillige teilen sich den Bereich. Er ist dreigeteilt, und der Weg führt nur in eine Richtung: Schwarzraum an der Halle, Dusche, Spindbereich am Flur.
 
-**Fenster:** ein schmales, hohes Fenster pro Geschoss an der Außenwand, historische Fassade außen erhalten.
+**Böden.** Durchgehend Fliesen, rutschhemmend, im Duschbereich mit Gefälle zum Ablauf.
 
-**Wanddeko:**
-- **Fluchtwegpläne** auf jedem Treppenabsatz
-- Eine kleine **Gedenktafel** für im Dienst verstorbene Kameraden, auf dem Treppenabsatz zwischen EG und 1. OG
-- Sonst bewusst schlicht
+**Decken.** Abgehängt, in der Dusche mit Feuchtraumleuchten.
+
+**Türen.** Von Halle 1 in den Schwarzraum, von dort nur durch die Dusche in den Spindbereich, vom Spindbereich zum Flur.
+
+**Fenster.** Schmale Lüftungsfenster im Spindbereich. Schwarzraum und Dusche sind fensterlos und werden mechanisch entlüftet.
+
+**Ausstattung.**
+- **Schwarzraum:** Kisten für die verschmutzte Kleidung, bis sie zur Reinigung geht. Einzelspinde gibt es hier nicht.
+- **Dusche:** gemeinsam, mit abschließbaren Einzelkabinen.
+- **Spindbereich:** 132 Doppelspinde in Inselreihen, Rücken an Rücken, 95 für die Freiwilligen und 37 fürs Hauptamt, dazwischen Sitzbänke. Jeder Spind hat ein schwarzes Fach für die Schutzkleidung und ein weißes für die Privatkleidung.
+
+**Wanddeko.** Im Spindbereich ein Spiegel und ein Schild zum Hygienekonzept.
+
+#### Halle 1 (Achsen 5–9, 20 × 19 m)
+
+Die Halle war der Waffensaal des Zeughauses.
+
+**Böden.** Versiegelter Industrieestrich, zur Mitte geneigt, mit Linien für die fünf Stellplätze.
+
+**Decken.** Offen bis zu den sichtbaren Unterzügen, 6,2 m hoch.
+
+**Stützen.** Zwei Reihen gusseiserner Stützen, längs durch die Halle.
+
+**Türen.** Fünf Tore zum Hof, je 3,2 m breit, dazu auf beiden Seiten der Übergang zum Flur.
+
+**Fenster.** Keine, die Halle ist künstlich beleuchtet.
+
+**Ausstattung.** Rechts neben jedem Fahrzeug steht ein Kleiderständer mit der einsatzbereiten Schutzkleidung, auf den Plätzen 1 bis 3 mit beiden Garnituren je Person. Links kommen Stromkabel und Abgasschlauch von der Decke. Der Monitor an der Wand ist von allen Plätzen zu sehen. Im Alltag zeigt er eine Stadtkarte mit Umleitungen und gesperrten Straßen, im Einsatz die alarmierten Fahrzeuge.
+
+**Stellplätze.** Auf jedem Platz stehen zwei Fahrzeuge hintereinander.
+
+| Stellplatz | vorn | hinten |
+|---|---|---|
+| **1** | ELW 1 | GW-Taucher |
+| **2** | HLF 20 XL | GW-L 2 |
+| **3** | DLA(K) 23/12 | ELW 0/11-1 des Kreisbrandmeisters |
+| **4** | PTLF 4000 | WAS 300, KTW Typ B des Zivilschutzes |
+| **5** | RW | WAS 900, MTW Dekon des Zivilschutzes |
+
+#### Atemschutzwerkstatt (Achsen 10–11, 8 × 13 m)
+
+**Böden.** Versiegelter Industrieestrich.
+
+**Decken.** Abgehängt, mit verstärkter Lüftung, weil hier mit Pressluft und Desinfektionsmitteln gearbeitet wird.
+
+**Türen.** Eine breite zu Halle 1, eine normale zum Flur.
+
+**Fenster.** Ein schmales Lüftungsfenster.
+
+**Ausstattung.** Prüfstand für die Dräger PSS AirBoss, Füllstation für die NANO-NLL-Flaschen, Waschanlage und Desinfektion für die Masken FPS 7000, Trockenschrank und Regale mit einsatzbereiten Reservegeräten.
+
+**Wanddeko.** Ein Prüfplan mit den Fristen.
+
+#### Schlauchpflege (Achsen 12–13, 8 × 13 m)
+
+**Böden.** Fliesen mit Gefälle zum Ablauf, hier wird nass gearbeitet.
+
+**Decken.** Abgehängt, für Feuchträume.
+
+**Türen.** Eine breite zum Flur, von dort sind es nur ein paar Schritte zu Halle 1 und zum Schlauchturm.
+
+**Fenster.** Ein Lüftungsfenster.
+
+**Ausstattung.** Schlauchwaschmaschine, Prüfstand für Druck und Länge, Wickelstation.
+
+#### Eingang (Achsen 14–15, 8 × 13 m)
+
+**Böden.** Steinboden, hochwertiger als in den Werkstätten.
+
+**Decken.** Abgehängt, mit Licht auf die Ausstellungsstücke.
+
+**Türen.** Der Haupteingang von Am Wall, dazu die Übergänge zu Flur und Treppenhaus.
+
+**Fenster.** Die historischen Fassadenfenster, durch sie fällt Tageslicht auf die alten Stücke.
+
+**Ausstattung.**
+- **Eine motorisierte Kraftspritze** aus den 1920er- oder 30er-Jahren, restauriert, aber nicht einsatzfähig.
+- **Eine Handpumpe** aus der Zeit vor den Motoren, für zwei Mann an den Schwengeln.
+- **Ein Schrank** mit alten Helmen, Abzeichen, Fotografien und Fundstücken aus mehr als 125 Jahren Wache, ziemlich unsortiert.
+- **Blumen** am Empfang.
+
+**Wanddeko.** Ein Wandtext zur Geschichte des Zeughauses und zum Umbau 1897.
+
+### Hauptgebäude, 1. Obergeschoss
+
+Der Flur läuft hier auf ganzer Länge durch.
+
+#### Integrierte Leitstelle (Achsen 1–4, 16 × 13 m)
+
+Von hier werden Feuerwehr, Rettungsdienst und Katastrophenschutz im ganzen Kreis geführt.
+
+**Böden.** Doppelboden für die Kabel, darauf antistatisches PVC.
+
+**Decken.** Abgehängt und schallgedämmt, mit indirektem Licht gegen Spiegelungen auf den Bildschirmen.
+
+**Türen.** Zugang nur mit Chipkarte, dazu ein eigener Treppenaufgang von außen.
+
+**Fenster.** Mit Sichtschutzfolie.
+
+**Ausstattung.** Mehrere Plätze für die Disponenten mit je drei bis vier Monitoren, große Wandbildschirme mit Kreiskarte und Fahrzeugstatus, Funk- und Telefonanlage. Der Technikraum nebenan hat eine unterbrechungsfreie Stromversorgung.
+
+**Wanddeko.** Eine große gedruckte Kreiskarte und eine **Stadtkarte Reetums mit eingelassenen LEDs**, auf der bei einem Einsatz die Stelle aufleuchtet.
+
+#### Aufenthaltsraum und Küche (Achsen 5–9, 20 × 13 m)
+
+Der Raum liegt über Halle 1. Der Tagdienst arbeitet montags bis freitags von 8 bis 18 Uhr, deshalb gibt es keine Schlafräume. Ein **Fitnessraum** von rund 6 m Breite ist abgetrennt.
+
+**Böden.** Vinyl, im Fitnessraum Gummi.
+
+**Decken.** Abgehängt.
+
+**Türen.** Eine vom Flur und eine zum Fitnessraum. Aufenthaltsraum und Küche gehen offen ineinander über.
+
+**Fenster.** Historische Segmentbogenfenster.
+
+**Ausstattung.** Küche mit Herd, Kühlschrank und großem Esstisch, Sofa, Fernseher, Kicker und Billardtisch. Die beiden machen den meisten Lärm und stehen möglichst weit weg von der Küche. In der Mitte die **Rutschstange**. Im Fitnessraum Laufband, Kraftstation und Hantelbank.
+
+**Wanddeko.** Ein Kalender mit Dienstplänen, gerahmte Einsatzfotos, auf der Fensterbank der Küche eine Kräuterecke.
+
+#### Wachbüro und Lagezentrum (Achsen 10–13, 16 × 13 m)
+
+Im Wachbüro werden Dienstpläne, Post und Absprachen erledigt, A- und B-Dienst sitzen hier zwischen den Einsätzen. Im Lagezentrum trifft sich bei großen Einsätzen die 13-köpfige **Führungsgruppe** um Kreisbrandmeister Sierk.
+
+**Böden.** PVC im Wachbüro, Kurzflorteppich im Lagezentrum, weil er leiser ist.
+
+**Decken.** Abgehängt.
+
+**Türen.** Vom Flur eine normale ins Wachbüro und eine breite ins Lagezentrum.
+
+**Fenster.** Historische Segmentbogenfenster.
+
+**Ausstattung.** Im Wachbüro zwei bis drei Schreibtische und Aktenschränke. Im Lagezentrum ein Konferenztisch für 13 und mehr Personen, ein Kartentisch, Anschlüsse für mobile Funktechnik und mehrere Wandbildschirme, je einer für Lagekarte, Wetter, Kamera- oder Drohnenbild und Kräfteübersicht.
+
+**Wanddeko.** Im Lagezentrum eine Tafel mit allen 13 Rollen der Führungsgruppe und den aktuellen Namen.
+
+#### Sanitär (Achsen 14–15, 8 × 13 m)
+
+**Böden.** Hellgraue Fliesen.
+
+**Decken.** Abgehängt, mit Feuchtraumleuchten.
+
+**Türen.** Drei vom Flur, die zum barrierefreien WC breiter.
+
+**Fenster.** Je Raum ein schmales Lüftungsfenster.
+
+**Ausstattung.** Herren-WC, Damen-WC und ein barrierefreies WC mit Haltegriffen und Notrufzug.
+
+### Hauptgebäude, 2. Obergeschoss
+
+#### Schulungsräume (Achsen 1–6, 24 × 13 m)
+
+Der große Raum (Achsen 1–4) ist für Lehrgänge und die laufende Ausbildung, der kleine (Achsen 5–6) für Gruppenarbeit und Besprechungen.
+
+**Böden.** PVC oder Linoleum in Grau. Die alten Dielen sind seit dem 20. Jahrhundert verschwunden.
+
+**Decken.** Weiße Akustikdecke mit Einbauleuchten, darüber die alten Balken des Zeughauses.
+
+**Türen.** Der große Raum hat eine zweiflügelige Tür, der kleine eine einfache.
+
+**Fenster.** Außen die historischen Segmentbogenfenster, innen moderne Fenster mit Rollos zum Verdunkeln.
+
+**Ausstattung.** Im großen Raum Stühle oder Tischgruppen für rund 30 Personen, ein Smartboard und eine mobile Trennwand. Im kleinen ein Tisch für rund zehn.
+
+**Wanddeko, großer Raum.**
+- Eine **Fotoserie der Wache seit 1897**.
+- Eine **Ehrentafel** mit allen Wehrführern und Wachleitern.
+- Eine große **Kreiskarte** mit allen Standorten der Wehren.
+- Ein Glaskasten mit einem **alten Lederhelm** und den drei heutigen Helmen: Colsman AL·EX 015, Dräger HPS 3500 und Dräger HPS SafeGuard.
+
+**Wanddeko, kleiner Raum.** Dicht gehängte Gruppenfotos der Lehrgänge der letzten zehn Jahre, eine Wanduhr im alten Stil und das **Kreiswappen mit dem Kranich**, wie es auf den Fahrzeugtüren ist.
+
+#### Verwaltung (Achsen 7–11, 20 × 13 m)
+
+Ein Großraum für die Sachbearbeitung, dazu ein abgetrenntes Büro für die Leitung.
+
+**Böden.** Wie in den Schulungsräumen, in hellerem Grau.
+
+**Decken.** Akustikdecke.
+
+**Türen.** Vom Flur mit Glaseinsatz, zum Leitungsbüro aus Massivholz.
+
+**Fenster.** Wie in den Schulungsräumen.
+
+**Ausstattung.** Schreibtische, Aktenschränke und ein kleiner Besprechungstisch.
+
+**Wanddeko.** Jahresplaner und Organigramm, Pinnwand mit Aushängen und Dienstplänen, Whiteboard, gerahmte Urkunden der Wache, ein Gruppenfoto der Hauptamtlichen und ein paar Zimmerpflanzen.
+
+#### Vereinsräume (Achsen 12–15, 16 × 13 m)
+
+Hier trifft sich der Feuerwehrverein Reetum mit seinen 220 Mitgliedern. Neben dem Vereinsraum liegt ein Lager für Bänke, Geschirr und Deko des Feuerwehrfests im August.
+
+**Böden.** Fliesen oder PVC in dunklerem Ton, robuster als nebenan, weil hier auch mal etwas verschüttet wird.
+
+**Decken.** Akustikdecke.
+
+**Türen.** Eine normale zum Vereinsraum, eine breite zum Lager.
+
+**Fenster.** Wie in den Schulungsräumen.
+
+**Ausstattung.** Theke mit Kaffeemaschine und Kühlschrank, Stehtische und Stuhlstapel, im Lager Regale.
+
+**Wanddeko.** Fotos vom Feuerwehrfest, eine Dartscheibe und das Vereinsbanner.
+
+### Treppenhaus (Achsen 16–17, 8 × 19 m)
+
+Es verbindet alle drei Geschosse.
+
+**Böden.** Rutschhemmende Stufen aus Naturstein.
+
+**Decken.** Offen bis unters Dach, ein Oberlicht bringt Tageslicht bis ins Erdgeschoss.
+
+**Türen.** In jedem Geschoss eine selbstschließende Brandschutztür (T30) zum Flur.
+
+**Fenster.** Je Geschoss ein schmales, hohes Fenster.
+
+**Wanddeko.** Auf jedem Absatz ein Fluchtwegplan. Zwischen Erdgeschoss und 1. Obergeschoss hängt eine kleine **Gedenktafel** für die im Dienst verstorbenen Kameraden.
+
+### Schlauchturm (Südostecke, 6 × 6 m)
+
+Der alte Zeughausturm steht am östlichen Ende der Hofseite. Die Schläuche kommen aus der Schlauchpflege und hängen hier zum Trocknen.
+
+### Halle 2 (im Hof, 20 × 12 m)
+
+Der Bau von 1974 steht frei im Hof.
+
+**Böden.** Versiegelter Industrieestrich.
+
+**Decken.** Offene Hallenkonstruktion, hoch genug für den Kran des WLF-K.
+
+**Stützen.** Keine, die Halle ist freitragend.
+
+**Türen.** Vier Tore zur Hofmitte und eine Seitentür.
+
+**Fenster.** Wenige schmale Oberlichter.
+
+**Ausstattung.** An der Rückwand und den Seiten Regale mit Schaummittel, Säcken mit Bindemittel und Ersatzteilen.
+
+| Stellplatz | Fahrzeug |
+|---|---|
+| **1** | WLF-K |
+| **2** | WLF |
+| **3** | WLF, Reserve |
+| **4** | ELW 1, geländegängig, 1/11-2 |
+
+### Wetterhalle (im Hof)
+
+Unter dem offenen Dach stehen die sechzehn Abrollbehälter, der FwK und die drei Kommandowagen.
+
+**Böden.** Befestigt, mit leichtem Gefälle nach außen.
+
+**Decken.** Ein geneigtes Dach, von dem der Regen schnell abläuft.
+
+**Stützen.** Eine offene Stützenkonstruktion, drei Seiten sind ohne Wand.
+
+**Ausstattung.** Die Behälter stehen in zwei Reihen zu acht, Rücken an Rücken und mit der Ladeseite nach außen. So kann ein WLF von beiden Seiten aufnehmen, ohne die andere Reihe zu blockieren. Daneben stehen Regale mit weiterem Material.
+
+**Stellplätze.** Neben dem FwK bleibt Platz für seine Abstützung und den Drehkreis des Auslegers. Ihm gegenüber stehen 1/10-1, 1/10-2 und 1/10-3.
 
 ---
 
-## 1. Obergeschoss
+## 4 · Der Hof
 
-### Integrierte Leitstelle (Achsen 1–4, 16 × 13 m)
+Der Hof liegt südlich des Hauptgebäudes, 60 m breit und 46 m tief. Er ist durchgehend mit wasserdurchlässigem Pflaster belegt, die Einfahrt ist im Westen.
 
-Zuständig für Feuerwehr und Rettungsdienst des ganzen Kreises.
-
-**Böden:** Doppelboden (Hohlraumboden) für die Kabelführung — Standard in Leitstellen, damit die ganze Technik-Verkabelung unsichtbar bleibt. Antistatischer PVC-Belag obenauf.
-
-**Decken:** abgehängt, zusätzlich schallgedämmt (ständiger Funk- und Telefonverkehr), indirekte Beleuchtung gegen Bildschirmreflexionen.
-
-**Stützen:** keine.
-
-**Türen:** gesicherter Zugang über Chipkarte, dazu der eigene Treppenaufgang von außen — getrennt vom übrigen Flurbetrieb.
-
-**Fenster:** mit Sichtschutzfolie, gegen Reflexionen auf den Bildschirmen und aus Diskretion.
-
-**Ausstattung:** mehrere Disponentenarbeitsplätze mit je drei bis vier Monitoren, große Wandbildschirme mit Kreiskarte und Fahrzeugstatus, Funk- und Telefonanlage, direkt angeschlossener Technikraum nebenan mit USV für die Notstromversorgung.
-
-**Wanddeko:** eine große analoge Kreiskarte als Ergänzung zu den digitalen Anzeigen. Zusätzlich eine **Stadtkarte Reetums mit eingelassenen LEDs** — bei einem Einsatz leuchtet die Stelle direkt auf der Karte auf, auf einen Blick erkennbar, ohne erst einen Bildschirm heranzuziehen. Sonst nichts, was ablenkt.
+| Was | Wo und wozu |
+|---|---|
+| **Übungsfläche** | die freie Mitte, mit vier Flutlichtmasten an den Ecken für Nachtübungen |
+| **Übungsturm** | im Südosten, mehrgeschossig, mit Steckleiterfeld, Abseilstationen und Rauchhaus-Kammer |
+| **Waschplatz** | im Südwesten, leicht abgesenkt, mit Ablauf |
+| **Materialschuppen** | am Westrand: Hütchen, Absperrband, Übungspuppen, mobile Hindernisse |
+| **Tankstelle** | im Osten, eine Zapfsäule für Diesel |
+| **Fahrradständer** | neben dem Waschplatz |
+| **Sitzbereich** | am Südrand, Bänke unter einem Baum |
+| **Grillhütte** | neben dem Sitzbereich, offener Unterstand mit festem Grill und Tischen, fürs Feuerwehrfest und für Grillabende der Abteilung |
 
 ---
 
-### Aufenthaltsraum und Küche (Achsen 5–9, 20 × 13 m, über Halle 1)
+## 5 · Was hier anders ist als anderswo
 
-Reetums Hauptamt ist reiner Tagdienst, Montag bis Freitag, 8 bis 18 Uhr — niemand schläft hier. Entsprechend keine Schlafräume, nur ein Aufenthalts- und Pausenbereich für den Zehn-Stunden-Tagdienst.
+**Die Tore liegen zum Hof.** Das Zeughaus hatte nie eine Anlieferung von der Straße, und beim Umbau 1897 blieb es dabei.
 
-**Aufteilung:** Aufenthaltsraum mit Küche auf der Hauptfläche (rund 14 m), dazu ein abgetrennter kleiner **Fitnessraum** (rund 6 m) mit eigener Tür.
+**Ein Turm mit neuem Beruf.** Der Zeughausturm war nie als Schlauchturm gedacht. Er ist aber hoch genug, und abreißen hätte ihn niemand dürfen.
 
-**Böden:** robuster Vinylboden im Aufenthaltsbereich, Gummiboden im Fitnessraum.
-
-**Decken:** abgehängt wie im übrigen Geschoss.
-
-**Stützen:** keine.
-
-**Türen:** eine Tür vom Flur, offener Übergang zwischen Aufenthaltsraum und Küche, eigene Tür zum Fitnessraum.
-
-**Fenster:** wie überall im Geschoss.
-
-**Ausstattung, Aufenthaltsraum:** Küche mit großem Esstisch, Herd, Kühlschrank, Sofa und Fernseher, dazu **Kicker und Billardtisch** — beide sorgen erfahrungsgemäß für den meisten Lärm im Raum, stehen deshalb möglichst weit von der Küchenseite entfernt. Die **Rutschstange** in der Mitte, direkt über Halle 1.
-
-**Fitnessraum:** ein paar Grundgeräte — Laufband, Kraftstation, Hantelbank.
-
-**Wanddeko:** Wandkalender mit Dienstplänen, ein paar gerahmte Einsatzfotos, eine kleine Kräuterecke auf der Fensterbank in der Küche.
-
----
-
-### Wachbüro und Lagezentrum (Achsen 10–13, 16 × 13 m)
-
-**Aufteilung:** Wachbüro für die alltägliche Verwaltung des Tagdienstbetriebs (Dienstpläne, Post, laufende Absprachen), dazu ein größerer Besprechungsraum als **Lagezentrum der Führungsgruppe** — dort, wo sich die 13-köpfige Führungsgruppe um Kreisbrandmeister Sierk bei größeren, mehrere Organisationen umfassenden Einsätzen zur Koordination trifft.
-
-**Böden:** robuster Kurzflorteppich im Lagezentrum (leiser als Hartboden bei Besprechungen), PVC im Wachbüro.
-
-**Decken:** abgehängt wie im übrigen Geschoss.
-
-**Stützen:** keine.
-
-**Türen:** Wachbüro mit normaler Tür vom Flur, Lagezentrum mit größerer, auch für Möbeltransport geeigneter Tür.
-
-**Fenster:** wie überall im Geschoss.
-
-**Ausstattung:** Wachbüro mit zwei bis drei Schreibtischen, Aktenschränken. Lagezentrum mit großem Konferenztisch für 13+ Personen, **mehreren Wandbildschirmen** (Lagekarte, Wetter, Kamera-/Drohnenbild, Kräfteübersicht — je ein eigener Screen statt einem einzelnen geteilten), Kartentisch, Anschluss für mobile Funktechnik, falls das Lagezentrum selbst zur Einsatzzentrale werden muss.
-
-**Wanddeko:** im Wachbüro schlicht, im Lagezentrum eine große **Organigramm-Tafel der Führungsgruppe** mit allen 13 Rollen und aktuellen Namen.
-
----
-
-### Sanitär (Achsen 14–15, 8 × 13 m)
-
-**Aufteilung:** Herren-WC und Damen-WC getrennt, dazu ein barrierefreies WC — Standard für einen Arbeitsplatz dieser Größe.
-
-**Böden:** Fliesen, hellgrau.
-
-**Decken:** abgehängt, mit Feuchtraumleuchten.
-
-**Stützen:** keine.
-
-**Türen:** drei Einzeltüren vom Flur, die barrierefreie Kabine mit breiterer Tür und Außenklinke.
-
-**Fenster:** ein schmales Lüftungsfenster je Kabine, historische Fassade außen erhalten.
-
-**Ausstattung:** übliche Sanitärausstattung, im barrierefreien WC zusätzlich Haltegriffe und Notrufzug.
-
-**Wanddeko:** keine — reiner Funktionsraum.
-
----
-
-### Umkleiden (Achsen 1–4, 16 × 13 m, gemeinsamer Bereich für Hauptamt und FF)
-
-**121 Doppelspinde insgesamt** — 95 für die Freiwillige Wehr, 26 fürs Hauptamt. Jeder Doppelspind trennt PSA (schwarzes Fach) von Privatkleidung (weißes Fach) in einer Einheit — die reale Standardlösung, wenn kein Platz für vollständig getrennte Räume da ist. Das Hauptamt nutzt zusätzlich **Ständer neben dem jeweiligen Fahrzeug in Halle 1** für die einsatzbereite Garnitur während der Schicht, behält aber den eigenen Doppelspind für alles andere.
-
-**Zonenfolge, in eine Richtung:** Schwarzraum (Halle-1-seitig) → Dusche → Spindbereich (flurseitig). Kein Weg, der die Dusche umgeht.
-
-**Schwarzraum:** kein Einzelspind, sondern **Kisten zum Ablegen der kontaminierten Kleidung** nach dem Einsatz, bis sie zur Reinigung geht — skaliert auf gleichzeitig anwesende Kräfte, nicht auf die volle Kopfzahl.
-
-**Dusche:** gemeinsam, unisex, mit abschließbaren Einzelkabinen.
-
-**Spindbereich:** die 121 Doppelspinde in **Inselreihen** aufgestellt (Rücken an Rücken statt nur an der Wand) — braucht auf der verfügbaren Fläche nur einen Teil des Raums, der Rest bleibt Bewegungsfläche und Sitzbänke.
-
-**Böden:** Fliesen durchgehend, im Duschbereich mit Gefälle zum Ablauf, rutschhemmend.
-
-**Decken:** abgehängt, Feuchtraumleuchten im Duschbereich, normale Beleuchtung sonst.
-
-**Stützen:** keine.
-
-**Türen:** von Halle 1 in den Schwarzraum, vom Schwarzraum zwingend durch die Dusche, von der Dusche in den Spindbereich, vom Spindbereich zum Flur.
-
-**Fenster:** schmale Lüftungsfenster im Spindbereich, im Schwarzraum und in der Dusche fensterlos, mechanische Lüftung mit Abluft nach außen.
-
-**Wanddeko:** keine im Schwarzraum und in der Dusche, im Spindbereich ein Spiegel und ein Hinweisschild zum Hygienekonzept.
-
----
-
-### Halle 1 (Achsen 5–9, 20 × 19 m, fünf Stellplätze mit Zweitbelegung)
-
-**Ein anerkannter Nachteil des wiederverwendeten Gebäudes:** Die fünf Tore liegen zum Hof, nicht zur Straße — historisch bedingt, weil das Zeughaus seine Warenanlieferung schon vor dem Umbau 1897 nie direkt zur Straße hatte. Jedes ausrückende Fahrzeug braucht dadurch ein paar Sekunden länger als bei einer Wache mit Toren direkt zur Straße. Die Zufahrt vom Hof zu Am Wall wurde darum bewusst großzügig und möglichst direkt angelegt (siehe Lageplan), um den Umweg so kurz wie möglich zu halten.
-
-**Böden:** Industrieestrich, versiegelt, leicht zur Mitte hin geneigt für den Wasserablauf. Markierungslinien für die fünf Stellplätze.
-
-**Decken:** offen bis zu den sichtbaren Unterzügen, 6,2 m Hallenhöhe, keine abgehängte Decke.
-
-**Stützen:** zwei Reihen gusseiserner Stützen in der Mitte, längs durch die Halle.
-
-**Türen:** fünf Tore zum Hof, dazu offene Übergänge zum Flur beidseits (zur Umkleide hin und zur Atemschutzwerkstatt hin).
-
-**Fenster:** keine eigenen — Halle 1 ist fensterlos, künstlich beleuchtet.
-
-**Ausstattung, je Stellplatz:**
-- **Rechts neben jedem Fahrzeug:** ein Kleiderständer mit der einsatzbereiten PSA — für die Plätze 1–3 (Hauptamt-Erstausrücker) beide Garnituren pro Person, für die hinteren Plätze passend zur jeweiligen Nutzung
-- **Links an der Decke:** Stromkabel und Abgasschläuche, ausziehbar, koppeln sich beim Ausrücken automatisch vom Fahrzeug ab
-- Ein **Monitor an der Wand**, gut sichtbar von allen fünf Stellplätzen aus — zeigt im Normalbetrieb eine Stadtkarte mit aktuellen Umleitungen und gesperrten Straßen, im Einsatzfall automatisch umgeschaltet auf die alarmierten Fahrzeuge
-
-**Wanddeko:** keine — reine Funktionshalle.
-
----
-
-### Atemschutzwerkstatt (Achsen 10–11, 8 × 13 m)
-
-**Böden:** Industrieestrich wie in Halle 1, versiegelt.
-
-**Decken:** abgehängt, mit verstärkter Lüftungsanlage — hier wird mit Pressluft und Desinfektionsmitteln gearbeitet.
-
-**Stützen:** keine.
-
-**Türen:** eine breitere Tür zu Halle 1 (kurzer Weg für die Geräte nach dem Einsatz), eine normale Tür zum Flur.
-
-**Fenster:** ein schmales Lüftungsfenster, sonst mechanische Absaugung.
-
-**Ausstattung:** Atemschutzgeräteprüfstand für die Dräger PSS AirBoss, Flaschenfüllstation für die NANO-NLL-Druckluftflaschen, Maskenwaschanlage und -desinfektion für die FPS-7000-Vollmasken, Trockenschrank, Lagerregale für einsatzbereite Reservegeräte.
-
-**Wanddeko:** ein Prüfplan mit Fristen an der Wand, sonst rein funktional.
-
----
-
-### Schlauchpflege (Achsen 12–13, 8 × 13 m, direkt an den Schlauchturm
-angebunden)
-
-**Böden:** Fliesen mit Gefälle zum Ablauf — hier wird nass gearbeitet.
-
-**Decken:** abgehängt, feuchtraumtauglich.
-
-**Stützen:** keine.
-
-**Türen:** eine breite Tür zu Halle 1, eine direkt zum Schlauchturm (kurzer Weg zum Trocknen), eine zum Flur.
-
-**Fenster:** ein Lüftungsfenster.
-
-**Ausstattung:** Schlauchwaschmaschine, Schlauchprüfstand für Druck- und Längenprüfung, Aufroll- und Aufwickelstation, von dort direkt in den Schlauchturm zum Trocknen.
-
-**Wanddeko:** keine, reiner Funktionsraum.
-
----
-
-### Eingang (Achsen 14–15, 8 × 13 m)
-
-**Böden:** hochwertigerer Steinboden als in den Werkstätten — der Eingang ist auch Aushängeschild, nicht nur Durchgang.
-
-**Decken:** abgehängt, mit Akzentbeleuchtung auf die Ausstellungsstücke gerichtet.
-
-**Stützen:** keine.
-
-**Türen:** die Haupteingangstür von Am Wall, dazu die Übergänge zu Flur und Treppenhaus.
-
-**Fenster:** die historischen Fassadenfenster, hier besonders wirksam, weil Tageslicht auf die Ausstellungsstücke fällt.
-
-**Ausstattung und Deko:**
-- Ein **historisches Feuerwehrfahrzeug**, vermutlich eine frühe motorisierte Kraftspritze aus den 1920er- oder 30er-Jahren — restauriert, nicht einsatzfähig, reines Ausstellungsstück
-- Eine **Handpumpe**, noch älter, aus der Zeit vor der Motorisierung — von Hand bedient, zwei Mann an den Schwengeln
-- Ein **Schrank mit allerlei** — alte Helme, Abzeichen, Fotografien, kleine Fundstücke aus 125 Jahren Wachgeschichte, unsortiert genug, um wie eine echte Sammlung zu wirken statt wie ein Museum
-- Ein **Wandtext zur Geschichte** des Zeughauses und des Umbaus 1897
-- Frischblumen oder Grünpflanzen am Empfangsbereich
-
----
-
-### Halle 2 (Anbau 1974, 20 × 12 m, vier Stellplätze: WLF-K, WLF, Reserve-WLF,
-ELW 1/11-2)
-
-**Böden:** Industrieestrich wie in Halle 1, versiegelt.
-
-**Decken/Dach:** offene Hallenkonstruktion, ausreichend Höhe für den Kranbetrieb des WLF-K.
-
-**Stützen:** keine im Innenraum — freitragende Hallenkonstruktion.
-
-**Türen:** vier Tore zur Hofmitte, dazu eine normale Seitentür.
-
-**Fenster:** wenige, schmale Oberlichter für Tageslicht, keine durchgehende Fensterreihe.
-
-**Ausstattung:** an der Rückwand und an beiden Seitenwänden durchgehende **Regale mit Verbrauchsmaterial** — Behälter für Schaummittel, Säcke mit Bindemitteln (für Ölspuren und ähnliche Schadstoffe), Ersatzteile, alles an laufend benötigtem Verbrauchsmaterial für die drei WLF sowie den neu hinzugekommenen ELW 1/11-2 — der KatS-Ersatz-ELW zog auf den frei gewordenen vierten Platz, nachdem der FwK in die Wetterhalle umgesetzt wurde.
-
-**Wanddeko:** keine, reine Funktionshalle.
-
----
-
-### Wetterhalle (offene Halle für die sechzehn Abrollbehälter, den FwK und drei Kommandowagen)
-
-**Dach:** so geneigt, dass Regen zuverlässig und schnell abläuft — keine stehende Nässe, keine flachen Sammelstellen auf der Dachfläche.
-
-**Böden:** befestigte Fläche, leicht Gefälle nach außen.
-
-**Stützen:** offene Stützenkonstruktion, drei Seiten ohne Wand.
-
-**Anordnung der Abrollbehälter:** **Rücken an Rücken** in zwei Reihen — jede Reihe mit der Ladeseite nach außen, sodass ein WLF von beiden Seiten der Halle direkt anfahren und aufnehmen kann, ohne die andere Reihe zu blockieren. Innerhalb jeder Reihe stehen alle Behälter **nebeneinander**.
-
-**Zusätzlich:** neben den Behältern eigene **Regale mit weiterem Material** — Ergänzung zu dem, was direkt in den Behältern selbst liegt. Auf der verbleibenden Freifläche steht seit dem Fahrzeugtausch außerdem der **FwK** (Tadano AC 4.100L-1) — mit freier Fläche daneben für die asymmetrische Abstützung und den Auslegerdrehkreis, bevor er zum Einsatz ausrückt. Ihm gegenüber stehen die drei Kommandowagen: der geländegängige **1/10-1** sowie **1/10-2** und **1/10-3**.
-
----
-
-## Der Hof
-
-**Bodenbelag:** durchgehend Pflaster, wasserdurchlässig verlegt — bei einem Hof, der auch Waschplatz ist, muss das Wasser irgendwohin.
-
-**Waschplatz:** ein eigener, leicht abgesenkter Bereich mit Ablauf, direkt neben der Zufahrt — hier werden die Fahrzeuge nach dem Einsatz grob gereinigt, bevor sie wieder in Halle 1 stehen.
-
-**Beleuchtung:** vier Flutlichtmasten an den Ecken der Übungsfläche, für Nachtübungen.
-
-**Übungsturm:** ein mehrgeschossiger Übungsturm mit Steckleiterübungsfeld, Abseilstationen und einer Rauchhaus-Kammer.
-
-**Materialschuppen:** ein kleiner Schuppen am Rand für Hütchen, Absperrband, Übungspuppen, mobile Hindernisse — alles, was für Szenarien aufgebaut und wieder verräumt wird.
-
-**Fahrradständer** für die Hauptamtlichen, die mit dem Rad kommen.
-
-**Sitzbereich:** ein paar Bänke unter einem Baum.
-
-**Grillhütte:** ein kleiner, offener Unterstand mit festem Grill und ein paar Tischen, in der Nähe des Sitzbereichs — für das Feuerwehrfest im August und spontane Grillabende der Abteilung.
-
-**Tankstelle:** eine eigene Zapfsäule für Diesel, am Rand des Hofs, wo sie den Fahrzeugverkehr nicht stört.
+**Drei Kommandowagen unter dem Wetterdach.** In Halle 1 ist jeder Stellplatz schon doppelt belegt.

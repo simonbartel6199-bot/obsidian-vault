@@ -711,7 +711,7 @@ Studierende arbeiten mit **Peildaten des Westersunds**, Doktorarbeiten entstehen
 
 ### R-20 · Feuerwache am Wall · **A**
 
-*Baujahr: Zeughaus 17. Jahrhundert, Umbau zur Wache im 20. · Stil: barocker Zweckbau · Standort: am Wall, Mühlenviertel · Adresse: Am Wall 3*
+*Baujahr: Zeughaus 17. Jahrhundert, Umbau zur Wache 1897 · Stil: barocker Zweckbau · Standort: am Wall, Mühlenviertel · Adresse: Am Wall 3*
 
 **Das ehemalige Zeughaus**, langgestreckter Backsteinbau.
 

@@ -91,7 +91,7 @@ with p.gruppe(transform='translate(30,150)'):
     # Raumbeschriftung
     p.ebene('Raumbeschriftung')
     p.text(80, 55, 'Umkleiden', font_size=11, font_weight='bold', text_anchor='middle', fill=P["grau_dunkel"])
-    p.text(80, 70, '121 Doppelspinde', font_size=9, text_anchor='middle', fill=P["braun_dunkel"])
+    p.text(80, 70, '132 Doppelspinde', font_size=9, text_anchor='middle', fill=P["braun_dunkel"])
     p.text(80, 82, 'Schwarz → Dusche → Weiß', font_size=8.5, text_anchor='middle', fill=P["grau"])
     p.text(260, 16, 'Halle 1 — fünf Stellplätze', font_size=12, font_weight='bold', text_anchor='middle', fill=P["grau_dunkel"])
     for x, y, t in (
