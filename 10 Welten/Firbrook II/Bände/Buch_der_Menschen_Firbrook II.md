@@ -169,7 +169,7 @@ Winter arbeitet unter Bradshaws Praxis und bezieht ihr Steinöl bei Morrison. Sa
 
 **Cian Keane (41), Kneipe Zum Säumer** — am Litumaraplatz, klein und dunkel, Holztäfelung. Hört mehr, als er erzählt, und schließt erst, wenn der Letzte gegangen ist; die Stammgäste aus den Gassen sitzen schon um sechs auf denselben Plätzen. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
-**Sienna Moretti (25), Floristin** — Blumenladen in einer Gasse am Platz; bringt im Advent die Gestecke für die Wache (Personenband Feuerwehr). Bindet für jede Hochzeit im Rathaus den Strauß und weiß deshalb vor allen, wer heiratet, manchmal sogar vor dem Bräutigam. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
+**Sienna Moretti (25), Floristin** — Blumenladen in einer Gasse am Platz, darüber ihre Wohnung; bringt im Advent die Gestecke für die Wache (Personenband Feuerwehr). Bindet für jede Hochzeit im Rathaus den Strauß und weiß deshalb vor allen, wer heiratet, manchmal sogar vor dem Bräutigam. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
 **Julie Voss (25), Bibliothekarin** — hat vor zwei Jahren die Ausleihe der Bibliothek am kleinen Platz übernommen und den Lesekreis gleich mit, dessen Mitglieder im Schnitt dreimal so alt sind wie sie. Legt Davies jeden Herbst eine Liste hin, was die Leute im Winter lesen wollen, und liegt fast immer richtig, was die Lesekreis-Damen ihr bis heute nicht verzeihen.
 

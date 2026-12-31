@@ -59,6 +59,8 @@ HEUTIG={b:{v.split()[0] for v in LEBEND0 if ' ' in v and v in tx and re.search(r
 for b,tx in TEXT.items():
     if b.startswith(('Vollprofil_','Privates_Netz_')):
         HEUTIG[b]|=set(re.findall(r"(?<![\w-])([A-ZÄÖÜÉ][\w’'-]+) [A-ZÄÖÜ][\w’'-]+ \(\d{1,3}\)",tx.replace('**','')))
+    if b.startswith('Kurzprofile_'):   # dort steht jede Person als Überschrift „## Graham Hudson“
+        HEUTIG[b]|=set(re.findall(r"(?m)^## ([A-ZÄÖÜÉ][\w’'-]+) [A-ZÄÖÜ][\w’'-]+\s*$",tx))
 def jahr_am_namen(t,such):
     """Jahreszahl der Fundstelle, die dem Namen am nächsten steht; v. Chr. negativ."""
     pos=[m.start() for s in such for m in re.finditer(r'(?<![\w-])'+re.escape(s)+r'(?![\w-])',t)]

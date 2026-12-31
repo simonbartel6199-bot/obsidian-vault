@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""American-Football-Stadion: eine geschlossene, runde Schüssel ohne Dach.
+"""American-Football-Stadion: eine Schüssel ohne Dach, außen ein genauer Kreis, innen dicht am Feld.
 
 Dieses Skript ist die Quelle des Stadions. Es braucht nur Python 3, keine Pakete.
     python3 stadion.py            baut Footballstadion.glb, die zwei Pläne und Footballstadion_3D.html
@@ -7,7 +7,8 @@ Dieses Skript ist die Quelle des Stadions. Es braucht nur Python 3, keine Pakete
 
 Einheit Meter. x = längs zum Spielfeld, y = Höhe über dem Rasen, z = quer.
 Ein Ort auf der Tribüne ist (f, d): f = Blickrichtung als Winkel um die Schüssel, d = Abstand von der ersten Reihe nach außen.
-Der Grundriss besteht nur aus Kreisbögen mit gemeinsamen Tangenten, deshalb laufen alle Reihen exakt parallel. Geändert wird nur der Block MASSE.
+Die Reihen laufen parallel zur Innenkante, einem Zug aus Kreisbögen. Außen schneidet der Kreis sie ab: An den Längsseiten ist mehr Platz,
+dort liegen deshalb mehr Reihen übereinander und der Rand steigt höher als hinter den Endzonen. Geändert wird nur der Block MASSE.
 """
 import base64, json, math, struct, sys
 from pathlib import Path
@@ -21,19 +22,21 @@ ABSTAND = (10.7, 12.0)              # Feldrand bis Brüstung: hinter der Mitte d
 RADIEN = (260.0, 60.0, 12.0)        # Bogen an der Längsseite, hinter der Endzone, in der Ecke
 MINDEST = 15 * FUSS                 # weißer Rand 6 Fuß, Sperrlinie weitere 6 Fuß, dann 3 Fuß bis zur Wand
 BANK = 30 * FUSS                    # Mannschaftsbänke stehen mindestens 30 Fuß hinter der Seitenlinie
-REIHE, SITZ = 0.80, 0.50            # Tiefe einer Reihe, Breite eines Sitzes
+KREIS = 119.4                       # Radius des Außenrands
+REIHE, SITZ = 0.84, 0.50            # Tiefe einer Reihe (drei Auftritte zu 28 cm), Breite eines Sitzes
 ERSTE = 0.90                        # Höhe der ersten Reihe über dem Rasen
-STUFE_MAX = 0.57                    # drei Stufen zu 19 cm
-AUGE, C_MIN = 1.20, 0.06            # Augenhöhe im Sitzen; so weit sieht man mindestens über den Vordermann hinweg
-BAND = (20, 48, 79)                 # Reihen: Unterteil bis 20, Mittelteil bis 48, Oberteil bis 79
+STUFE_MAX = 0.685                   # drei Stufen zu 22,8 cm; so steil erlaubt es das US-Baurecht, wenn die Sicht es braucht
+AUGE, C_ZIEL, C_MIN = 1.20, 0.10, 0.08   # Augenhöhe im Sitzen; so weit sieht man über den Vordermann hinweg (Ziel, Untergrenze)
+BAND = (20, 46, 72, 99)             # Zugänge hinter Reihe 20, 46 und 72; die letzte Zahl ist die höchste mögliche Reihe
 GANG = 1.20                         # Breite der Treppen
-MUND = (2.40, 5)                    # Zugang: Breite, Reihen tief; liegt neben der Treppe
+MUND = (2.40, 4)                    # Zugang: Breite, Reihen tief; liegt neben der Treppe
 ROLLI = (0.95, 0.50)                # Rollstuhlplatz und Platz der Begleitung daneben
-BLOECKE = {"seite": (9, 9, 9), "ecke": (2, 4, 8), "ende": (4, 8, 8)}   # Blöcke je Bogen und Band
-ROLLI_OBEN = 3                      # auf der oberen Ebene haben zwei von drei Blöcken eine Rollstuhlreihe
-BINDER = 64                         # Betonrahmen rundherum
+BLOECKE = {"seite": 9, "ecke": (2, 4, 4, 4), "ende": 6}   # Blöcke je Bogen, in der Ecke je Band
+HALB = 14                           # Sitze höchstens, wenn eine Reihe nur an einer Seite eine Treppe hat
+ROLLI_BAND = (1, 2, 2)              # Rollstuhlreihe am Ende des Bandes: in jedem wievielten Block
+BINDER = 72                         # Betonrahmen rundherum
 BRUESTUNG = 1.10
-STUETZEN = (32, 43, 55, 67)         # Stützen stehen unter diesen Reihen
+STUETZEN = (32, 44, 56, 68, 80, 91)         # Stützen stehen unter diesen Reihen
 
 # ---------------------------------------------------------------- Grundriss
 FX, FZ = FELD[0] / 2, FELD[1] / 2
@@ -68,6 +71,27 @@ def radius(f, d): return teil_von(f)[2] + d
 def feldabstand(x, z): return math.hypot(max(0, abs(x) - FX), max(0, abs(z) - FZ))
 
 
+def tief(f, r=KREIS):
+    """Tiefe der Tribüne beim Winkel f: von der ersten Reihe bis zum Kreis mit Radius r."""
+    x, z, q = teil_von(f); m = x * math.cos(f) + z * math.sin(f); return -m + math.sqrt(r * r - x * x - z * z + m * m) - q
+
+
+def bereiche(a, b, d, n=16):
+    """Teile von a bis b, in denen die Tribüne mindestens d tief ist."""
+    w = [a + (b - a) * i / n for i in range(n + 1)]; o = []; an = None
+    def grenze(p, q):
+        for _ in range(24):
+            m = (p + q) / 2
+            if (tief(m) >= d) == (tief(p) >= d): p = m
+            else: q = m
+        return m
+    for i, f in enumerate(w):
+        ja = tief(f) >= d
+        if ja and an is None: an = f if i == 0 else grenze(w[i - 1], f)
+        if not ja and an is not None: o.append((an, grenze(w[i - 1], f))); an = None
+    return o + ([(an, b)] if an is not None else [])
+
+
 def teilen(a, b, d, laenge=3.0):
     """Zwischenpunkte auf dem Bogen von a bis b, eng genug, dass er rund aussieht."""
     n = max(1, math.ceil((b - a) / .085), min(6, math.ceil((b - a) * radius((a + b) / 2, d) / 14))); return [a + (b - a) * i / n for i in range(n + 1)]
@@ -77,16 +101,22 @@ ENGSTE = min(feldabstand(*P(2 * PI * i / 7200, 0)) for i in range(7200))
 
 
 def stufen():
-    """Höhe jeder Reihe: an der engsten Stelle rundherum bleibt die Sicht auf den Feldrand frei."""
+    """Höhe jeder Reihe: Die Stufe wächst so, dass an der engsten Stelle rundherum die Zielsicht auf den Feldrand frei bleibt."""
     h = [ERSTE]
-    for i in range(BAND[2] - 1):
-        e, d = h[-1] + AUGE, ENGSTE + .45 + i * REIHE; h.append(h[-1] + min(STUFE_MAX, math.ceil(((e + C_MIN) * (d + REIHE) / d - e) * 200) / 200))
+    for i in range(BAND[-1] - 1):
+        e, d = h[-1] + AUGE, ENGSTE + .47 + i * REIHE; h.append(h[-1] + min(STUFE_MAX, math.ceil(((e + C_ZIEL) * (d + REIHE) / d - e) * 200) / 200))
     return h
 
 
-H = stufen(); TIEFE = BAND[2] * REIHE
-EBENE = (H[BAND[0] - 1], H[BAND[1] - 1])   # die zwei Umläufe; der untere liegt auf Höhe des Geländes
+H = stufen()
+EBENE = tuple(H[b - 1] for b in BAND[:3])  # die drei Umläufe; der untere liegt auf Höhe des Geländes
 GELAENDE = EBENE[0]
+
+
+def lauf(d):
+    """Höhe der Trittkante in der Tiefe d, stufenlos."""
+    i = min(max(d / REIHE, 0), BAND[-1] - 1.001); k = int(i); return H[k] + (H[k + 1] - H[k]) * (i - k)
+
 
 # ---------------------------------------------------------------- Netze
 FARBEN = dict(tritt=(.72, .71, .68), stoss=(.58, .57, .55), treppe=(.86, .84, .78), beton=(.66, .65, .62), rahmen=(.76, .74, .70), wand=(.50, .49, .47), bruestung=(.82, .81, .78), handlauf=(.25, .27, .29), platz=(.63, .62, .58), rolli=(.42, .50, .58))
@@ -98,11 +128,13 @@ def viereck(farbe, *q):
 
 
 def streifen(farbe, w, unten, oben):
-    """Band entlang der Winkel w zwischen zwei Linien (d, y)."""
-    p, f = TEILE.setdefault(farbe, ([], [])); n = len(p)
+    """Band entlang der Winkel w zwischen zwei Linien (d, y); eine Linie darf auch eine Funktion des Winkels sein."""
+    p, f = TEILE.setdefault(farbe, ([], [])); n = len(p); leer = []
     for a in w:
-        for d, y in (unten, oben): x, z = P(a, d); p.append((x, y, z))
-    for i in range(len(w) - 1): k = n + 2 * i; f += [(k, k + 1, k + 3), (k, k + 3, k + 2)]
+        q = [l(a) if callable(l) else l for l in (unten, oben)]; leer.append(math.dist(*q) < .002)
+        for d, y in q: x, z = P(a, d); p.append((x, y, z))
+    for i in range(len(w) - 1):
+        if not (leer[i] and leer[i + 1]): k = n + 2 * i; f += [(k, k + 1, k + 3), (k, k + 3, k + 2)]
 
 
 def stab(farbe, a, b, w, h):
@@ -114,39 +146,39 @@ def stab(farbe, a, b, w, h):
     viereck(farbe, *e[0]); viereck(farbe, *e[1])
 
 
-def reihe_vorn(i): return i * REIHE
-
-
 # ---------------------------------------------------------------- Tribüne
-SITZE, ROLLIS, BLOCKLISTE, MUENDER = [], [], [], []     # Sitze je Block: (x, y, z, Blickwinkel)
+SITZE, ROLLIS, BLOCKLISTE, MUENDER, HALBE = [], [], [], [], []     # Sitze je Block: (x, y, z, Blickwinkel, Reihe)
 
 
 def blockgrenzen(band):
     g = []
     for name, a, b in SEGMENTE:
-        n = BLOECKE[name][band]; g += [a + (b - a) * k / n for k in range(n)]
+        n = BLOECKE[name]; n = n[band] if isinstance(n, tuple) else n; g += [a + (b - a) * k / n for k in range(n)]
     return g + [g[0] + 2 * PI]
 
 
 def tribuene():
-    for band in range(3):
+    for band in range(4):
         von, bis = (0, *BAND)[band], BAND[band]; g = blockgrenzen(band)
         for k, (a, b) in enumerate(zip(g, g[1:])):
-            sitze = []; m = (a + b) / 2; rolli = band == 0 or (band == 1 and k % ROLLI_OBEN)
+            sitze = []; m = (a + b) / 2; mund = band > 0 and tief(a) >= (von + MUND[1] + 3) * REIHE and tief(m) >= (von + MUND[1] + 3) * REIHE
+            rolli = band < 3 and k % ROLLI_BAND[band] == 0 and all(tief(f) >= (bis + MUND[1] + 3) * REIHE for f in (a, m, b))
             for i in range(von, bis):
-                r = radius(m, i * REIHE + .5); fa, fb = a + GANG / 2 / r, b - GANG / 2 / r; d, y = reihe_vorn(i), H[i]; vor = H[i - 1] if i else 0
-                loch = band > 0 and i < von + MUND[1]; fs = fa + MUND[0] / r if loch else fa
-                platz = rolli and i >= bis - 2
-                yy = H[bis - 1] if platz else y; w = teilen(fs, fb, d)
-                if not (platz and i == bis - 1): streifen("stoss", w, (d, vor), (d, yy))
-                streifen("rolli" if platz else "tritt", w, (d, yy), (d + REIHE, yy))
+                d, y = i * REIHE, H[i]; vor = H[i - 1] if i else 0; r = radius(m, d + .5); fa, fb = a + GANG / 2 / r, b - GANG / 2 / r
+                if max(tief(f) for f in (a, m, b)) < d + .05: break
+                hinten = lambda f: min(d + REIHE, max(d, tief(f)))
+                fs = fa + MUND[0] / r if mund and i < von + MUND[1] else fa
+                platz = rolli and i >= bis - 2; yy = H[bis - 1] if platz else y
+                for p, q in bereiche(fs, fb, d + .02):
+                    w = teilen(p, q, d)
+                    if not (platz and i == bis - 1): streifen("stoss", w, (d, vor), (d, yy))
+                    streifen("rolli" if platz else "tritt", w, (d, yy), lambda f: (hinten(f), yy))
                 # Treppe: die Stufe der Reihe und zwei Zwischenstufen
-                for n_, (q0, q1) in enumerate(((a, fa), (fb, b))):
-                    s = (y - vor) / 3; e = REIHE / 3
-                    if i == von and band: viereck("treppe", *[(P(f, d_)[0], y, P(f, d_)[1]) for f, d_ in ((q0, d), (q1, d), (q1, d + REIHE), (q0, d + REIHE))]); streifen("stoss", (q0, q1), (d, vor), (d, y)); continue
-                    streifen("treppe", (q0, q1), (d, y), (d + REIHE, y)); streifen("stoss", (q0, q1), (d, vor), (d, y))
+                for q0, q1 in ((a, fa), (fb, b)):
+                    if tief((q0 + q1) / 2) < d + .05: continue
+                    s = (y - vor) / 3; streifen("treppe", (q0, q1), (d, y), lambda f: (hinten(f), y)); streifen("stoss", (q0, q1), (d, vor), (d, y))
                     if i == 0: continue
-                    for t in (1, 2): streifen("treppe", (q0, q1), (d - t * .27, y - t * s), (d - (t - 1) * .27, y - t * s)); streifen("stoss", (q0, q1), (d - t * .27, y - (t + 1) * s), (d - t * .27, y - t * s))
+                    for t in (1, 2): streifen("treppe", (q0, q1), (d - t * .28, y - t * s), (d - (t - 1) * .28, y - t * s)); streifen("stoss", (q0, q1), (d - t * .28, y - (t + 1) * s), (d - t * .28, y - t * s))
                 if platz:
                     if i == bis - 1: continue
                     vorne = fa + (MUND[0] + .3) / r; breite = sum(ROLLI); n = int((fb - vorne) * r / breite)      # vor dem Zugang bleibt Platz
@@ -154,56 +186,79 @@ def tribuene():
                         f = vorne + (fb - vorne) / 2 + (q - (n - 1) / 2) * breite / r
                         x, z = P(f - ROLLI[1] / 2 / r, d + .75); ROLLIS.append((x, yy, z, f)); x, z = P(f + ROLLI[0] / 2 / r, d + .75); sitze.append((x, yy, z, f, i))
                     continue
-                n = int((fb - fs) * r / SITZ + 1e-6); mitte = (fs + fb) / 2
-                for q in range(n): f = mitte + (q - (n - 1) / 2) * SITZ / r; x, z = P(f, d + .5); sitze.append((x, y, z, f, i))
-            SITZE.append(sitze); BLOCKLISTE.append((band, k, m))
-            if band: zugang(a, von, m)
+                for p, q in bereiche(fs, fb, d + REIHE + .15):
+                    links, rechts = p <= fs + 1e-9, q >= fb - 1e-9; n = int((q - p) * r / SITZ + 1e-6)
+                    if links and rechts: n = min(n, 2 * HALB); start = (p + q) / 2 - (n - 1) / 2 * SITZ / r
+                    elif links: n = min(n, HALB); start = p + SITZ / 2 / r
+                    elif rechts: n = min(n, HALB); start = q - (n - .5) * SITZ / r
+                    else: continue                      # ohne Treppe kein Platz
+                    if n < 2: continue
+                    if not (links and rechts): HALBE.append(n)
+                    for t in range(n): f = start + t * SITZ / r; x, z = P(f, d + .5); sitze.append((x, y, z, f, i))
+            if sitze: SITZE.append(sitze); BLOCKLISTE.append((band, k, m))
+            if mund: zugang(a, von)
+            # Handlauf in der Mitte der Treppe, alle vier Reihen eine Lücke
+            for i in range(von + 1, bis - 3, 4):
+                if tief(a) < (i + 4) * REIHE: break
+                o = lambda t, h: (P(a, t * REIHE + .3)[0], lauf(t * REIHE + .3) + h, P(a, t * REIHE + .3)[1]); stab("handlauf", o(i, .95), o(i + 2.7, .95), .06, .06)
+                for t in (i, i + 2.7): stab("handlauf", o(t, -.3), o(t, .95), .05, .05)
 
 
-def zugang(a, von, m):
+def zugang(a, von):
     """Einschnitt neben der Treppe: stufenlos auf Höhe des Umlaufs, mit Wänden und Brüstung."""
-    d0, d1, y = von * REIHE, (von + MUND[1]) * REIHE, H[von - 1]; r = radius(m, d0 + 2); f0 = a + GANG / 2 / r; f1 = f0 + MUND[0] / r; MUENDER.append((f0, f1, y))
+    d0, d1, y = von * REIHE, (von + MUND[1]) * REIHE, H[von - 1]; r = radius(a + .001, d0 + 2); f0 = a + GANG / 2 / r; f1 = f0 + MUND[0] / r; MUENDER.append((f0, f1, y))
     streifen("platz", (f0, f1), (d0, y), (d1 + 5, y))
-    for f, s in ((f0, 1), (f1, -1)):
-        for k in range(MUND[1]):
-            i = von + k; q = [P(f, i * REIHE), P(f, (i + 1) * REIHE)]; o = H[i] + BRUESTUNG
+    for f in (f0, f1):
+        for i in range(von, von + MUND[1]):
+            q = [P(f, i * REIHE), P(f, (i + 1) * REIHE)]; o = H[i] + BRUESTUNG
             viereck("bruestung", (q[0][0], y, q[0][1]), (q[1][0], y, q[1][1]), (q[1][0], o, q[1][1]), (q[0][0], o, q[0][1]))
     i = von + MUND[1]; oben = H[i] + BRUESTUNG; unten = H[i] - .45; a_, b_ = P(f0, d1), P(f1, d1); viereck("bruestung", (a_[0], unten, a_[1]), (b_[0], unten, b_[1]), (b_[0], oben, b_[1]), (a_[0], oben, a_[1]))
 
 
-def rundum(n=144): return [2 * PI * i / n + F1 * 0 for i in range(n + 1)]
+def oben(f): return lauf(tief(f)) + 1.6          # Oberkante der Brüstung am Außenrand
 
 
 def schuessel():
-    w = sorted({round(f, 6) for s, a, b in SEGMENTE for f in teilen(a, b, 40)} | {round(SEGMENTE[-1][2], 6)})
+    w = []
+    for name, a, b in SEGMENTE: n = math.ceil((b - a) * radius((a + b) / 2, 50) / 4); w += [a + (b - a) * i / n for i in range(n)]
+    w.append(w[0] + 2 * PI)
     # Brüstung vorn, massiv, und Wand bis zum Rasen
     for d, u, o in ((-.12, 0, ERSTE + .75), (.02, ERSTE, ERSTE + .75)): streifen("bruestung", w, (d, u), (d, o))
     streifen("bruestung", w, (-.12, ERSTE + .75), (.02, ERSTE + .75))
-    # Krone
-    o = H[-1] + 1.5; streifen("bruestung", w, (TIEFE, H[-1]), (TIEFE, o)); streifen("bruestung", w, (TIEFE, o), (TIEFE + .3, o)); streifen("bruestung", w, (TIEFE + .3, H[-1] - 1.2), (TIEFE + .3, o))
-    # Unterseite der Ränge und Decken der Umläufe
-    e = [i for i in range(BAND[0] + MUND[1], BAND[2] + 1, 5)]
-    if e[-1] != BAND[2]: e.append(BAND[2])
-    hu = lambda i: H[min(i, BAND[2] - 1)] - .55
-    for i, j in zip(e, e[1:]): streifen("wand", w, (i * REIHE, hu(i)), (j * REIHE, hu(j)))
-    g2 = (BAND[1] + MUND[1]) * REIHE
-    streifen("platz", w, (g2, EBENE[1]), (TIEFE + 2.5, EBENE[1])); streifen("wand", w, (g2, EBENE[1] - .5), (TIEFE + 2.5, EBENE[1] - .5)); streifen("rahmen", w, (TIEFE + 2.5, EBENE[1] - .5), (TIEFE + 2.5, EBENE[1] + 1.1))
-    # Rückwände der Umläufe mit den Öffnungen der Zugänge
-    for band in (0, 1):
-        i = BAND[band] + MUND[1]; d = i * REIHE; y = EBENE[band]; auf = [(p, q) for p, q, h in MUENDER if abs(h - y) < .01]
-        for (p, q), (p2, _) in zip(auf, auf[1:] + [(auf[0][0] + 2 * PI, 0)]): streifen("wand", teilen(q, p2, d), (d, y), (d, hu(i)))
-    # Betonrahmen: Riegel unter den Rängen, Stützen, Köpfe an der Krone
-    laenge = [0]
-    for a, b in zip(w, w[1:]): laenge.append(laenge[-1] + math.dist(P(a, TIEFE), P(b, TIEFE)))
+    # Krone auf dem Kreis
+    aussen = lambda f: tief(f, KREIS + .4)
+    streifen("bruestung", w, lambda f: (tief(f), oben(f) - 2.4), lambda f: (tief(f), oben(f))); streifen("bruestung", w, lambda f: (tief(f), oben(f)), lambda f: (aussen(f), oben(f)))
+    streifen("bruestung", w, lambda f: (aussen(f), oben(f) - 3.2), lambda f: (aussen(f), oben(f))); streifen("handlauf", w, lambda f: (tief(f, KREIS + .2), oben(f) + .1), lambda f: (tief(f, KREIS + .2), oben(f) + .18))
+    # Unterseite der Ränge
+    hu = lambda d: lauf(d) - .65
+    for i in range(BAND[0] + MUND[1], BAND[-1], 5): u, o = ((lambda f, j=j: (min(j * REIHE, tief(f)), hu(min(j * REIHE, tief(f))))) for j in (i, i + 5)); streifen("wand", w, u, o)
+    # Umläufe: Decke, Unterseite, Kante; dazu die Rückwand mit den Öffnungen der Zugänge
+    for k, y in enumerate(EBENE):
+        i = BAND[k] + MUND[1]; g = i * REIHE
+        if k:
+            teile = [[]]
+            for f in w: teile[-1].append(f) if tief(f) >= g + 2 * REIHE else teile.append([])
+            aus = lambda f: tief(f, KREIS + 2.6)
+            for t in teile:
+                if len(t) > 1: streifen("platz", t, (g, y), lambda f: (aus(f), y)); streifen("wand", t, (g, y - .5), lambda f: (aus(f), y - .5)); streifen("rahmen", t, lambda f: (aus(f), y - .5), lambda f: (aus(f), y + 1.1))
+        auf = [(p, q) for p, q, h in MUENDER if abs(h - y) < .01]
+        for (p, q), (p2, _) in zip(auf, auf[1:] + [(auf[0][0] + 2 * PI, 0)]):
+            for u, o in bereiche(q, p2, g + 2 * REIHE, 40): streifen("wand", teilen(u, o, g), (g, y), (g, hu(g)))
+    # Betonrahmen: gleichmäßig auf dem Kreis verteilt
+    ort = [math.atan2(*P(f, tief(f))[::-1]) for f in w]
+    for i in range(1, len(ort)):
+        while ort[i] < ort[i - 1] - 1e-9: ort[i] += 2 * PI
     for k in range(BINDER):
-        s = laenge[-1] * (k + .5) / BINDER; j = max(i for i, l in enumerate(laenge) if l <= s); f = w[j] + (w[j + 1] - w[j]) * (s - laenge[j]) / (laenge[j + 1] - laenge[j])
+        s = ort[0] + 2 * PI * (k + .5) / BINDER; j = max(i for i, l in enumerate(ort) if l <= s); j = min(j, len(w) - 2); f = w[j] + (w[j + 1] - w[j]) * (s - ort[j]) / (ort[j + 1] - ort[j]); t = tief(f)
         o = lambda d, y: (P(f, d)[0], y, P(f, d)[1])
-        for i, j in zip(e, e[1:]): stab("rahmen", o(i * REIHE, hu(i) - .7), o(j * REIHE, hu(j) - .7), .7, 1.4)
-        for i in STUETZEN: stab("rahmen", o(i * REIHE, GELAENDE), o(i * REIHE, hu(i) - 1.2), .8, .8)
-        stab("rahmen", o(TIEFE + 1.6, GELAENDE), o(TIEFE + .1, H[-1] + .4), .9, 1.5)
-        stab("rahmen", o(g2 + .3, EBENE[1] - .9), o(TIEFE + 2.3, EBENE[1] - .9), .6, .8)
-    # Handläufe an der Krone und am oberen Umlauf
-    for d, y in ((TIEFE + .15, H[-1] + 1.62), (TIEFE + 2.5, EBENE[1] + 1.2)): streifen("handlauf", w, (d, y), (d, y + .07))
+        e = [i * REIHE for i in range(BAND[0] + MUND[1], BAND[-1], 10) if i * REIHE < t - 2] + [t]
+        for c, d in zip(e, e[1:]): stab("rahmen", o(c, hu(c) - .7), o(d, hu(d) - .7), .7, 1.4)
+        for i in STUETZEN:
+            if i * REIHE < t - 5: stab("rahmen", o(i * REIHE, GELAENDE), o(i * REIHE, hu(i * REIHE) - 1.2), .9, .9)
+        stab("rahmen", o(t + 2.0, GELAENDE), o(t + .3, oben(f) - 2.6), .9, 1.6)
+        for q, y in enumerate(EBENE):
+            g = (BAND[q] + MUND[1]) * REIHE
+            if q and t >= g + 2 * REIHE: stab("rahmen", o(g + .3, y - .9), o(t + 2.4, y - .9), .6, .8)
 
 
 # ---------------------------------------------------------------- Ausgabe
@@ -232,26 +287,33 @@ def rand(d, n=180):
     return [[round(v, 2) for v in P(2 * PI * i / n, d)] for i in range(n)]
 
 
+def platz_bei(f, i):
+    """Auge auf dem Sitz in Reihe i, der dem Winkel f am nächsten liegt; ohne i in der obersten Reihe dort."""
+    x, z = P(f, 20); w = lambda s: abs(math.remainder(s[3] - f, 2 * PI)); l = [s for q in SITZE for s in q if s[4] == i] if i is not None else [s for q in SITZE for s in q if w(s) < .06]
+    s = min(l, key=w) if i is not None else max(l, key=lambda s: s[1]); return [round(s[0], 2), round(s[1] + AUGE, 2), round(s[2], 2)]
+
+
+REIHEN = lambda f: max(s[4] for q in SITZE for s in q if abs(math.remainder(s[3] - f, 2 * PI)) < .15) + 1
+
+
 def daten():
-    m = MUENDER[8]; f = (m[0] + m[1]) / 2; o = lambda f, i, h=AUGE: [round(P(f, i * REIHE + .5)[0], 2), round(H[i] + h, 2), round(P(f, i * REIHE + .5)[1], 2)]
-    z = lambda f, d, y: [round(P(f, d)[0], 2), round(y, 2), round(P(f, d)[1], 2)]
-    return dict(sitze=[pack(s) for s in SITZE], rolli=pack(ROLLIS), feld=[FX, FZ], innen=rand(-.05), aussen=rand(TIEFE + 16), grube=rand(BAND[0] * REIHE + .1), gelaende=round(GELAENDE, 3), hoehen=[round(h, 3) for h in H], tiefe=TIEFE, reihe=REIHE, ebene=EBENE, b=[A, B], band=BAND, bank=BANK,
-        ort=dict(vorn=o(PI / 2 + .012, 0), endzone=o(.05, 0), ecke=o((F1 + F2) / 2, 58), mitte=o(PI / 2 + .012, 36), oben=o(PI / 2 + .012, BAND[2] - 1), endeoben=o(.05, 68), zugang=z(f, (BAND[0] + MUND[1]) * REIHE + 2.5, EBENE[0] + 1.7), zugangziel=z(f, 0, EBENE[0] - 1.5), rolli=o(PI / 2 + .02, BAND[0] - 1, 1.2)))
+    m = MUENDER[8]; f = (m[0] + m[1]) / 2; z = lambda f, d, y: [round(P(f, d)[0], 2), round(y, 2), round(P(f, d)[1], 2)]; q = PI / 2 + .012
+    return dict(sitze=[pack(s) for s in SITZE], rolli=pack(ROLLIS), feld=[FX, FZ], innen=rand(-.05), kreis=KREIS, grube=rand(BAND[0] * REIHE + .1), gelaende=round(GELAENDE, 3), hoehen=[round(h, 3) for h in H], tiefe=tief(PI / 2), reihe=REIHE, b=[A, B], band=BAND, bank=BANK,
+        ort=dict(vorn=platz_bei(q, 0), endzone=platz_bei(.05, 0), ecke=platz_bei((F1 + F2) / 2, 45), mitte=platz_bei(q, 36), oben=platz_bei(q, None), endeoben=platz_bei(.05, None), zugang=z(f, (BAND[0] + MUND[1]) * REIHE + 2.5, EBENE[0] + 1.7), zugangziel=z(f, 0, EBENE[0] - 1.5), rolli=[ROLLIS[(n := min(range(len(ROLLIS)), key=lambda k: (ROLLIS[k][1] > EBENE[0] + .1, abs(ROLLIS[k][3] - PI / 2 - .02))))][0], ROLLIS[n][1] + 1.2, ROLLIS[n][2]]))
 
 
 def zahlen():
-    s = [sum(len(q) for q, (b, *_) in zip(SITZE, BLOCKLISTE) if b == k) for k in range(3)]; g = 2 * PI
-    u = lambda d: sum((b - a) * radius((a + b) / 2, d) for _, a, b in SEGMENTE); n = 7200
+    s = [sum(len(q) for q, (b, *_) in zip(SITZE, BLOCKLISTE) if b == k) for k in range(4)]; g = 2 * PI; n = 7200
     ab = [feldabstand(*P(g * i / n, 0)) for i in range(n)]; gew = [radius(g * i / n, 0) for i in range(n)]
-    return dict(band=s, sitz=sum(s), rolli=len(ROLLIS), summe=sum(s) + len(ROLLIS), reihen=BAND[2], hoehe=H[-1], gelaende=GELAENDE, engste=min(ab), mittel=sum(a * b for a, b in zip(ab, gew)) / sum(gew), seite=ABSTAND[1], ende=ABSTAND[0], umfang=u(0), aussen=[2 * (A + TIEFE + .3), 2 * (B + TIEFE + .3)], bloecke=len(SITZE), zugaenge=len(MUENDER))
+    return dict(band=s, sitz=sum(s), rolli=len(ROLLIS), summe=sum(s) + len(ROLLIS), reihen=[REIHEN(PI / 2), REIHEN(0)], hoehe=[max(s[1] for q in SITZE for s in q), H[REIHEN(0) - 1]], rand=[oben(PI / 2), min(oben(g * i / n) for i in range(n))], gelaende=GELAENDE, engste=min(ab), mittel=sum(a * b for a, b in zip(ab, gew)) / sum(gew), seite=ABSTAND[1], ende=ABSTAND[0], durchmesser=2 * KREIS + .8, bloecke=len(SITZE), zugaenge=len(MUENDER))
 
 
 def sicht():
     """C-Wert jeder Reihe rundherum: Sicht auf den nächsten Punkt des Feldrands."""
     c = []
     for n in range(720):
-        f = 2 * PI * n / 720; d0 = feldabstand(*P(f, 0)) + .45
-        for i in range(1, BAND[2]): e, d = H[i] + AUGE, d0 + i * REIHE; v = H[i - 1] + AUGE; c.append((v and e - (e) / d * REIHE - v, i, f))
+        f = 2 * PI * n / 720; d0 = feldabstand(*P(f, 0)) + .47
+        for i in range(1, int(tief(f) / REIHE)): e, d = H[i] + AUGE, d0 + i * REIHE; c.append((e - e / d * REIHE - H[i - 1] - AUGE, i, f))
     return c
 
 
@@ -261,53 +323,60 @@ def pruefen():
     r.append(ok(69500 <= z["summe"] <= 70500, f"Plätze {z['summe']}: Bänder {z['band']}, Rollstuhl {z['rolli']}"))
     r.append(ok(z["engste"] >= MINDEST, f"engste Stelle {z['engste']:.2f} m, nötig {MINDEST:.2f} m; Mittel {z['mittel']:.2f} m; Mittellinie {z['seite']} m, Endzone {z['ende']} m"))
     r.append(ok(ABSTAND[1] - BANK >= 2.5, f"hinter der Bank {ABSTAND[1] - BANK:.2f} m bis zur Wand"))
-    r.append(ok(min(w) >= C_MIN - .001, f"C-Wert {min(w) * 1000:.0f} bis {max(w) * 1000:.0f} mm, Median {sorted(w)[len(w) // 2] * 1000:.0f} mm, ab 90 mm {sum(x >= .09 for x in w) / len(w):.0%}"))
-    s = [b - a for a, b in zip(H, H[1:])]; r.append(ok(max(s) <= STUFE_MAX + 1e-6, f"Stufen {min(s):.3f} bis {max(s):.3f} m, Neigung bis {math.degrees(math.atan(max(s) / REIHE)):.1f}°, im Mittel {math.degrees(math.atan((H[-1] - H[0]) / REIHE / (BAND[2] - 1))):.1f}°"))
-    r.append(ok(je <= 28, f"höchstens {je} Sitze zwischen zwei Treppen")); soll = 36 + math.ceil((z["summe"] - 5000) / 200); r.append(ok(z["rolli"] >= soll, f"Rollstuhlplätze {z['rolli']}, nach ADA nötig {soll}"))
+    r.append(ok(min(w) >= C_MIN - .001, f"C-Wert {min(w) * 1000:.0f} bis {max(w) * 1000:.0f} mm, Median {sorted(w)[len(w) // 2] * 1000:.0f} mm, ab 90 mm {sum(x >= .0899 for x in w) / len(w):.0%}"))
+    s = [b - a for a, b in zip(H, H[1:z["reihen"][0]])]; r.append(ok(max(s) <= STUFE_MAX + 1e-6, f"Stufen {min(s):.3f} bis {max(s):.3f} m, Neigung bis {math.degrees(math.atan(max(s) / REIHE)):.1f}°, im Mittel {", ".join(f"{math.degrees(math.atan((H[n - 1] - H[0]) / REIHE / (n - 1))):.1f}°" for n in z["reihen"])} an Längsseite und Endzone"))
+    r.append(ok(je <= 2 * HALB and max(HALBE) <= HALB, f"höchstens {je} Sitze zwischen zwei Treppen, {max(HALBE)} bei nur einer Treppe")); soll = 36 + math.ceil((z["summe"] - 5000) / 200); r.append(ok(z["rolli"] >= soll, f"Rollstuhlplätze {z['rolli']}, nach ADA nötig {soll}"))
     alle = [s for q in SITZE for s in q]; orte = {}; eng = 9
     for x, y, zz, *_ in alle: orte.setdefault((round(x), round(zz)), []).append((x, y, zz))
     for x, y, zz, *_ in alle[::7]: eng = min([eng] + [math.dist((x, y, zz), q) for i in (-1, 0, 1) for j in (-1, 0, 1) for q in orte.get((round(x) + i, round(zz) + j), []) if q != (x, y, zz)])
     r.append(ok(eng > .49, f"kleinster Sitzabstand {eng:.3f} m"))
     m = [math.hypot(x, y + AUGE, zz) for x, y, zz, *_ in alle]; print(f"       weitester Platz zur Feldmitte {max(m):.0f} m, im Mittel {sum(m) / len(m):.0f} m; zum Feldrand im Mittel {sum(feldabstand(s[0], s[2]) for s in alle) / len(alle):.0f} m"); print("      ", {k: v if not isinstance(v, float) else round(v, 2) for k, v in z.items()})
+    r.append(ok(all(math.hypot(x, zz) < KREIS for x, y, zz, *_ in alle), "alle Plätze innerhalb des Kreises")); r.append(ok(int(tief(PI / 2) / REIHE) < BAND[-1], f"Tribüne {tief(PI / 2) / REIHE:.1f} Reihen tief an der Längsseite, {min(tief(k / 500) for k in range(785)) / REIHE:.1f} an der schmalsten Stelle, {tief(0) / REIHE:.1f} hinter der Endzone"))
     kopf = H[BAND[0] + MUND[1]] - .45 - EBENE[0], H[BAND[1] + MUND[1]] - .45 - EBENE[1]; r.append(ok(min(kopf) >= 2.1, f"Durchgangshöhe der Zugänge {kopf[0]:.2f} und {kopf[1]:.2f} m"))
     return all(r)
 
 
 # ---------------------------------------------------------------- Pläne
 def svg_schnitt():
-    x1 = B + TIEFE + 18; o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-x1:.1f} -56 {2 * x1:.1f} 72" font-family="Helvetica,Arial,sans-serif"><title>Querschnitt an der Mittellinie, 1 Einheit = 1 m</title><rect x="{-x1:.1f}" y="-56" width="{2 * x1:.1f}" height="72" fill="#eef3f6"/>']
-    L = lambda p, f="none", c="#222", w=.15, x="": o.append(f'<polyline points="{" ".join(f"{a:.2f},{-b:.2f}" for a, b in p)}" fill="{f}" stroke="{c}" stroke-width="{w}" {x}/>')
-    T = lambda x, y, t, g=2.4, a="middle", c="#222": o.append(f'<text x="{x:.1f}" y="{-y:.1f}" font-size="{g}" text-anchor="{a}" fill="{c}">{t}</text>')
-    kom = lambda v, n=1: f"{v:.{n}f}".replace(".", ",")
-    k = B + BAND[0] * REIHE; L([(-x1, -15), (-x1, GELAENDE), (-k, GELAENDE), (-B, 0), (B, 0), (k, GELAENDE), (x1, GELAENDE), (x1, -15)], "#cdbd9f", "#7d6d50"); L([(-FZ, .1), (FZ, .1)], c="#3f8a2c", w=.9)
-    for s in (-1, 1):
-        p = [(s * B, 0)]
-        for i, y in enumerate(H): p += [(s * (B + i * REIHE), y), (s * (B + (i + 1) * REIHE), y)]
-        e = B + TIEFE; p += [(s * (e + .3), H[-1] + 1.5), (s * (e + .3), H[-1] - 1)] + [(s * (B + i * REIHE), H[i] - .9) for i in range(BAND[2] - 1, 0, -6)] + [(s * B, 0)]; L(p, "#8d9298", "#333")
-        o.extend(f'<circle cx="{s * (B + i * REIHE + .5):.2f}" cy="{-(y + 1.1):.2f}" r=".24" fill="#2f5d50"/>' for i, y in enumerate(H))
-        for i in STUETZEN: L([(s * (B + i * REIHE), GELAENDE), (s * (B + i * REIHE), H[i] - 1)], c="#777", w=.6)
-        L([(s * (e + 1.6), GELAENDE), (s * (e + .1), H[-1])], c="#777", w=.8); L([(s * (B + (BAND[1] + 1) * REIHE), EBENE[1] - .2), (s * (e + 2.5), EBENE[1] - .2), (s * (e + 2.5), EBENE[1] + 1.1)], c="#444", w=.4)
-        T(s * (e - 9), GELAENDE + 2, "Umlauf 1", 1.9); T(s * (e - 5.5), EBENE[1] + 2, "Umlauf 2", 1.9)
-    for i, c in ((0, "#b3261e"), (BAND[2] - 1, "#b3261e")): L([(B + i * REIHE + .5, H[i] + AUGE), (FZ, 0)], c=c, w=.14, x='stroke-dasharray=".9 .7"')
-    L([(-B, 3.2), (-FZ, 3.2)], c="#b3261e", w=.2); T(-(B + FZ) / 2, 4.2, f"{kom(ABSTAND[1])} m", 1.9, c="#b3261e"); T(0, 2, "Spielfeld", 2.4)
-    T(-B - 26, 40, f"{BAND[2]} Reihen in einem Zug,", 2.6); T(-B - 26, 36.6, f"oberste Reihe {kom(H[-1])} m über dem Rasen", 2.6); T(0, -9, f"Der Rasen liegt {kom(GELAENDE)} m unter dem Gelände", 2.4)
-    L([(-10, -12.6), (10, -12.6)], w=.3); T(0, -12, "20 m", 1.8); return "\n".join(o + ["</svg>"])
+    kom = lambda v, n=1: f"{v:.{n}f}".replace(".", ","); X = KREIS + 14; hoch = 86
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-X:.1f} -74 {2 * X:.1f} {2 * hoch}" font-family="Helvetica,Arial,sans-serif"><title>Querschnitt und Längsschnitt, 1 Einheit = 1 m</title><rect x="{-X:.1f}" y="-74" width="{2 * X:.1f}" height="{2 * hoch}" fill="#eef3f6"/>']
+    for nr, (f, start, feld, name, wo) in enumerate(((PI / 2, B, FZ, "Quer durchs Feld: die Längsseiten", ABSTAND[1]), (0, A, FX, "Längs durchs Feld: hinter den Endzonen", ABSTAND[0]))):
+        v = nr * hoch; t = tief(f); N = REIHEN(f)
+        L = lambda p, fl="none", c="#222", w=.15, x="": o.append(f'<polyline points="{" ".join(f"{a:.2f},{v - b:.2f}" for a, b in p)}" fill="{fl}" stroke="{c}" stroke-width="{w}" {x}/>')
+        T = lambda x, y, s, g=2.6, c="#222", an="middle": o.append(f'<text x="{x:.1f}" y="{v - y:.1f}" font-size="{g}" text-anchor="{an}" fill="{c}">{s}</text>')
+        k = start + BAND[0] * REIHE; L([(-X, -10), (-X, GELAENDE), (-k, GELAENDE), (-start, 0), (start, 0), (k, GELAENDE), (X, GELAENDE), (X, -10)], "#cdbd9f", "#7d6d50"); L([(-feld, .1), (feld, .1)], c="#3f8a2c", w=.9)
+        for s in (-1, 1):
+            p = [(s * start, 0)]
+            for i in range(N): p += [(s * (start + i * REIHE), H[i]), (s * (start + (i + 1) * REIHE), H[i])]
+            e = start + t; p += [(s * e, oben(f)), (s * (e + .4), oben(f)), (s * (e + .4), oben(f) - 3)] + [(s * (start + i * REIHE), H[i] - .9) for i in range(N - 1, 0, -6)] + [(s * start, 0)]; L(p, "#8d9298", "#333")
+            o.extend(f'<circle cx="{s * (start + i * REIHE + .5):.2f}" cy="{v - H[i] - 1.1:.2f}" r=".24" fill="#2f5d50"/>' for i in range(N))
+            for i in STUETZEN:
+                if i * REIHE < t - 5: L([(s * (start + i * REIHE), GELAENDE), (s * (start + i * REIHE), H[i] - 1)], c="#777", w=.6)
+            L([(s * (e + 2), GELAENDE), (s * (e + .3), oben(f) - 2)], c="#777", w=.9)
+            for q, y in enumerate(EBENE):
+                g = (BAND[q] + MUND[1]) * REIHE
+                if q and t > g + 2 * REIHE: L([(s * (start + g), y - .2), (s * (e + 2.6), y - .2), (s * (e + 2.6), y + 1.1)], c="#444", w=.4)
+        L([(start + (N - 1) * REIHE + .5, H[N - 1] + AUGE), (feld, 0)], c="#b3261e", w=.14, x='stroke-dasharray=".9 .7"')
+        L([(-start, 3.4), (-feld, 3.4)], c="#b3261e", w=.2); T(-(start + feld) / 2, 4.4, f"{kom(wo)} m", 2, "#b3261e"); T(0, 60, name, 3.6); T(0, 54.5, f"{N} Reihen, oberste {kom(H[N - 1], 0)} m über dem Rasen", 2.8); T(0, 2, "Spielfeld", 2.4)
+    L([(-10, -7), (10, -7)], w=.3); T(0, -6.2, "20 m", 2); return "\n".join(o + ["</svg>"])
 
 
 def svg_grundriss():
-    X, Z = A + TIEFE + 14, B + TIEFE + 14; o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-X:.1f} {-Z:.1f} {2 * X:.1f} {2 * Z:.1f}" font-family="Helvetica,Arial,sans-serif"><title>Grundriss, 1 Einheit = 1 m</title><rect x="{-X:.1f}" y="{-Z:.1f}" width="{2 * X:.1f}" height="{2 * Z:.1f}" fill="#e4e0d4"/>']
-    R = lambda d, f, c="none", w=.3: o.append(f'<polygon points="{" ".join(f"{x},{z}" for x, z in rand(d, 240))}" fill="{f}" stroke="{c}" stroke-width="{w}"/>')
-    T = lambda x, z, t, g=3.4, c="#fff": o.append(f'<text x="{x}" y="{z}" font-size="{g}" text-anchor="middle" fill="{c}">{t}</text>')
-    R(TIEFE + 2.5, "#c9c5ba", "#777"); farben = ("#5d8f80", "#457566", "#2f5d50")
-    for k in (2, 1, 0): R(BAND[k] * REIHE, farben[k], "#f1ede0", .5)
+    X = KREIS + 12; o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-X:.1f} {-X:.1f} {2 * X:.1f} {2 * X:.1f}" font-family="Helvetica,Arial,sans-serif"><title>Grundriss, 1 Einheit = 1 m</title><rect x="{-X:.1f}" y="{-X:.1f}" width="{2 * X:.1f}" height="{2 * X:.1f}" fill="#e4e0d4"/><circle r="{KREIS + 2.6}" fill="#c9c5ba" stroke="#777" stroke-width=".3"/>']
+    R = lambda d, f, c="none", w=.3: o.append('<polygon points="%s" fill="%s" stroke="%s" stroke-width="%s"/>' % (" ".join("%.2f,%.2f" % P(k * PI / 180, min(d, tief(k * PI / 180))) for k in range(360)), f, c, w))
+    T = lambda x, z, t, g=3.4, c="#fff": o.append(f'<text x="{x}" y="{z:.1f}" font-size="{g}" text-anchor="middle" fill="{c}">{t}</text>')
+    for k, c in zip((3, 2, 1, 0), ("#1f463c", "#2f5d50", "#457566", "#5d8f80")): R(BAND[k] * REIHE, c, "#f1ede0", .4)
     R(0, "#cfc8b4", "#333", .4)
-    for band in range(3):
-        for f in blockgrenzen(band)[:-1]: (a, b), (c, d) = P(f, (0, *BAND)[band] * REIHE), P(f, BAND[band] * REIHE); o.append(f'<line x1="{a:.2f}" y1="{b:.2f}" x2="{c:.2f}" y2="{d:.2f}" stroke="#f1ede0" stroke-width="1.2"/>')
-    for f0, f1, y in MUENDER: d = (BAND[0] if y == EBENE[0] else BAND[1]) * REIHE; o.append('<polygon points="%s" fill="#222"/>' % " ".join("%.2f,%.2f" % P(f, e) for f, e in ((f0, d), (f1, d), (f1, d + 4), (f0, d + 4))))
+    for band in range(4):
+        for f in blockgrenzen(band)[:-1]:
+            d0, d1 = (0, *BAND)[band] * REIHE, min(BAND[band] * REIHE, tief(f))
+            if d1 > d0: (a, b), (c, d) = P(f, d0), P(f, d1); o.append(f'<line x1="{a:.2f}" y1="{b:.2f}" x2="{c:.2f}" y2="{d:.2f}" stroke="#f1ede0" stroke-width="1.2"/>')
+    for f0, f1, y in MUENDER: d = BAND[min(range(3), key=lambda k: abs(EBENE[k] - y))] * REIHE; o.append('<polygon points="%s" fill="#222"/>' % " ".join("%.2f,%.2f" % P(f, e) for f, e in ((f0, d), (f1, d), (f1, d + 4), (f0, d + 4))))
     v = 6 * FUSS; o.append(f'<rect x="{-FX - v:.2f}" y="{-FZ - v:.2f}" width="{2 * (FX + v):.2f}" height="{2 * (FZ + v):.2f}" fill="#fff"/><rect x="{-FX:.2f}" y="{-FZ:.2f}" width="{2 * FX:.2f}" height="{2 * FZ:.2f}" fill="#4f9a3a"/>')
     yd = 3 * FUSS; o.extend(f'<line x1="{x * yd:.2f}" y1="{-FZ:.2f}" x2="{x * yd:.2f}" y2="{FZ:.2f}" stroke="#fff" stroke-width="{.5 if abs(x) == 50 else .25}"/>' for x in range(-50, 51, 10))
-    for d, t in ((8, "1 bis 20"), (30, "21 bis 48"), (55, "49 bis 79")): T(0, -(B + d + 1), "Reihe", 2.2); T(0, -(B + d - 2), t, 2.2)
-    o.append(f'<path d="M{-X + 6:.1f} {Z - 6:.1f}h20" stroke="#222" stroke-width=".6"/>'); T(round(-X + 16, 1), round(Z - 8, 1), "20 m", 3, "#222"); return "\n".join(o + ["</svg>"])
+    g = (0, *BAND[:3], REIHEN(PI / 2))
+    for u, e in zip(g, g[1:]): m = (u + e) / 2 * REIHE; T(0, -(B + m + .6), "Reihe", 2.2); T(0, -(B + m - 2.4), f"{u + 1} bis {e}", 2.2)
+    o.append(f'<path d="M{-X + 6:.1f} {X - 6:.1f}h20" stroke="#222" stroke-width=".6"/>'); T(round(-X + 16, 1), X - 8, "20 m", 3, "#222"); return "\n".join(o + ["</svg>"])
 
 
 tribuene(); schuessel()

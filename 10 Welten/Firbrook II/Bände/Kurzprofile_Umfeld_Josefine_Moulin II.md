@@ -141,8 +141,6 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 ## Frédérique MacRae
 
-*(Entwurf)*
-
 ### I · Steckbrief
 
 | Feld | |
@@ -218,8 +216,6 @@ Sie weiß, was auf der Haut der halben jungen Stadt steht und was darunter verbo
 
 ## Léa Fortin
 
-*(Entwurf)*
-
 ### I · Steckbrief
 
 | Feld | |
@@ -271,8 +267,6 @@ Man begegnet ihr hinter der Kasse in der Untertorstraße, im Schaufenster zwisch
 ---
 
 ## Sienna Moretti
-
-*(Entwurf)*
 
 ### I · Steckbrief
 
@@ -353,7 +347,11 @@ Theodore ist aufgeweckt, fröhlich und zuvorkommend. Sein Grundzug ist gute Laun
 
 Wird es eng, bleibt er gut gelaunt und packt an. Er macht einen Witz, kniet sich zu dem weinenden Kind hinunter oder holt im Gedränge vor der Bühne jemandem Wasser, bevor der merkt, dass er es braucht.
 
-Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer eigenen Naturgruppe, die jeden Tag draußen ist, und hat das Konzept schon zweimal geschrieben und nie abgegeben. Und es verletzt ihn, wenn Eltern ihn beim ersten Treffen ansehen, als hätten sie sich in der Tür geirrt.
+Er kümmert sich um alle und fragt jeden, wie es ihm geht. Wer ihn zum ersten Mal sieht, hält ihn für den Türsteher. Dabei kippt er beim Blutabnehmen um, zuverlässig und schon beim Anblick des Tupfers. Dass er sich beide Arme, beide Beine und den Bauch hat tätowieren lassen, sei etwas völlig anderes, sagt er, denn da werde ja nichts herausgeholt.
+
+Er hört die härteste Musik im Raum und schläft nur mit Hörspielkassetten ein, am liebsten mit Benjamin Blümchen. Einmal hat er es mit den drei ??? versucht. Das war ihm zu gruselig, und er ließ zwei Nächte das Licht im Flur an.
+
+Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer eigenen Naturgruppe, die jeden Tag draußen ist, und hat das Konzept schon zweimal geschrieben und nie abgegeben. Und es verletzt ihn, wenn Eltern ihn beim ersten Treffen ansehen, als hätten sie sich in der Tür geirrt.
 
 ### IV · Beruf und Alltag
 

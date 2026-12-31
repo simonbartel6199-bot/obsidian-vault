@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Footballstadion in 3D</title>
-<meta name="claude:search" content="3D-Modell eines American-Football-Stadions zum Drehen und Begehen: eine geschlossene, runde Betonschüssel ohne Dach mit rund 70.000 grünen Sitzen nah am Spielfeld. Per Tippen setzt man sich auf einen beliebigen Platz. Dazu Publikum, Schnitt und Blickpunkte vom Feld bis zur obersten Reihe.">
+<meta name="claude:search" content="3D-Modell eines American-Football-Stadions zum Drehen und Begehen: eine kreisrunde, steile Betonschüssel ohne Dach mit geschwungenem Rand und rund 70.000 grünen Sitzen bis dicht ans Spielfeld. Per Tippen setzt man sich auf einen beliebigen Platz. Dazu Publikum, Schnitt und Blickpunkte vom Feld bis zur obersten Reihe.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
 *{box-sizing:border-box}html,body{height:100%}
@@ -34,26 +34,26 @@ addEventListener('error',e=>{if(e.error)txt.textContent='Das hat nicht geklappt:
 const R=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});R.outputEncoding=THREE.sRGBEncoding;R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.shadowMap.autoUpdate=false;
 const VOLL=Math.min(2,devicePixelRatio);let dichte=VOLL;R.setPixelRatio(dichte);el.appendChild(R.domElement);R.domElement.addEventListener('webglcontextrestored',()=>location.reload());
 const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(50,1,.5,3200),K=new THREE.OrbitControls(C,R.domElement);K.enableDamping=false;
-const HL=new THREE.HemisphereLight(0xdcebfa,0x9a9484,.66),SO=new THREE.DirectionalLight(0xfff0d8,.84);SO.position.set(-120,190,110);SO.castShadow=true;SO.shadow.mapSize.set(2048,2048);Object.assign(SO.shadow.camera,{left:-160,right:160,top:135,bottom:-135,near:10,far:480});SO.shadow.bias=-.0008;SO.shadow.normalBias=.25;S.add(HL,SO,SO.target);S.fog=new THREE.Fog(0xc6d8e2,380,1300);
+const HL=new THREE.HemisphereLight(0xdcebfa,0x9a9484,.66),SO=new THREE.DirectionalLight(0xfff0d8,.84);SO.position.set(-150,235,135);SO.castShadow=true;SO.shadow.mapSize.set(2048,2048);Object.assign(SO.shadow.camera,{left:-175,right:175,top:165,bottom:-165,near:10,far:560});SO.shadow.bias=-.0008;SO.shadow.normalBias=.25;S.add(HL,SO,SO.target);S.fog=new THREE.Fog(0xc6d8e2,380,1300);
 {const k=document.createElement('canvas');k.width=4;k.height=256;const x=k.getContext('2d'),v=x.createLinearGradient(0,0,0,256);v.addColorStop(0,'#5e93c4');v.addColorStop(.62,'#b9d3e2');v.addColorStop(1,'#dfe8e8');x.fillStyle=v;x.fillRect(0,0,4,256);const t=new THREE.CanvasTexture(k);t.encoding=THREE.sRGBEncoding;S.background=t}
 // ---------- Blickpunkte
 const sitz=(p,z,text)=>({p,z,text}),frei=(p,z,text)=>({p,z,text,frei:1});
 const BL={
- 'Aus der Luft':frei([150,118,165],[0,4,0],`Eine einzige runde Schüssel ohne Lücke und ohne Dach: ${zahl(Z.summe)} Plätze in ${Z.reihen} Reihen. Tippe auf einen Platz, um dich dorthin zu setzen.`),
- 'Von oben':frei([0,330,1],[0,0,0],`Die Form folgt dem langen Feld. An den Ecken rückt sie bis auf ${zahl(Z.engste,1)} m heran, an der Mittellinie sind es ${zahl(Z.seite)} m, weil dort die Bänke stehen.`),
- 'Von außen':frei([210,G+34,150],[20,G+10,0],`Von außen ragt die Schüssel ${zahl(Z.hoehe-G)} m auf, weil der Rasen ${zahl(G,1)} m tief im Gelände liegt.`),
- 'Vor den Rängen':sitz([148,G+1.7,112],[80,G+13,40],'Außen sind die Betonrahmen noch offen. Eine Fassade gibt es bisher nicht.'),
+ 'Aus der Luft':frei([165,150,185],[0,10,0],`Außen ein genauer Kreis, innen Ränge bis dicht ans Feld: ${zahl(Z.summe)} Plätze ohne Dach. Tippe auf einen Platz, um dich dorthin zu setzen.`),
+ 'Von oben':frei([0,1300,3],[0,0,0],`Von oben ganz rund, ${zahl(Z.durchmesser)}\u00a0m im Durchmesser. Die inneren Reihen folgen dem Feld, außen schneidet der Kreis sie ab.`),
+ 'Von außen':frei([250,G+40,150],[0,G+18,0],`Der Rand schwingt: über den Längsseiten ${zahl(Z.rand[0]-G)}\u00a0m hoch, hinter den Endzonen ${zahl(Z.rand[1]-G)}\u00a0m.`),
+ 'Vor den Rängen':sitz([120,G+1.7,170],[35,G+26,60],'Außen sind die Betonrahmen noch offen. Eine Fassade gibt es bisher nicht.'),
  'Durch den Zugang':sitz(O.zugang,O.zugangziel,'So kommst du herein: ebenerdig vom unteren Umlauf, und das ganze Feld liegt vor dir.'),
- 'Anstoßpunkt':sitz([0,1.8,0],[-40,12,-22],'In der Feldmitte, rundherum nur Ränge.'),
- 'Endzone':sitz([-FX+3,1.8,0],[-FX-30,13,3],'In der Endzone, gleich hinter dem Tor beginnt die Kurve.'),
+ 'Anstoßpunkt':sitz([0,1.8,0],[-24,17,-40],'In der Feldmitte. An den Längsseiten steigen die Ränge am höchsten.'),
+ 'Endzone':sitz([-FX+3,1.8,0],[-FX-30,16,3],'In der Endzone, gleich hinter dem Tor beginnen die Ränge.'),
  'Erste Reihe Mitte':sitz(O.vorn,[-14,0,2],'Erste Reihe an der Mittellinie. Zwischen Brüstung und Seitenlinie liegt nur die Bankzone.'),
  'Erste Reihe Endzone':sitz(O.endzone,[20,0,-3],'Erste Reihe hinter der Endzone.'),
  'Mitte der Längsseite':sitz(O.mitte,[-8,0,-4],'Reihe 37 an der Mittellinie.'),
- 'Rollstuhlplatz':sitz(O.rolli,[-10,0,-4],`Rollstuhlplätze liegen stufenlos auf Höhe der beiden Umläufe, zusammen ${Z.rolli}, jeder mit Platz für eine Begleitung.`),
- 'Oben in der Ecke':sitz(O.ecke,[0,0,0],'Reihe 59 in der Ecke, mit Blick über das ganze Feld.'),
- 'Oben hinter der Endzone':sitz(O.endeoben,[0,0,0],'Reihe 69 hinter der Endzone.'),
- 'Oberste Reihe':sitz(O.oben,[-6,0,-4],`Reihe ${Z.reihen}, die oberste, ${zahl(Z.hoehe)} m über dem Rasen.`),
- 'Schnitt':frei([190,62,30],[0,12,0],'Schnitt an der Mittellinie: Alle Reihen steigen in einem Zug an, die unteren liegen in der Erde.')};
+ 'Rollstuhlplatz':sitz(O.rolli,[-10,0,-4],`Rollstuhlplätze liegen stufenlos auf Höhe der Umläufe, zusammen ${Z.rolli}, jeder mit Platz für eine Begleitung.`),
+ 'Oben in der Ecke':sitz(O.ecke,[0,0,0],'Reihe 46 in der Ecke, mit Blick über das ganze Feld.'),
+ 'Oben hinter der Endzone':sitz(O.endeoben,[0,0,0],`Oberste Reihe hinter der Endzone, die ${Z.reihen[1]}.`),
+ 'Oberste Reihe':sitz(O.oben,[-6,0,-4],`Ganz oben an der Längsseite, ${zahl(Z.hoehe[0])} m über dem Rasen.`),
+ 'Schnitt':frei([215,80,40],[0,18,0],'Schnitt an der Mittellinie: Alle Reihen steigen in einem Zug an und werden nach oben immer steiler.')};
 let wahl='Aus der Luft',volk=false,modell,schnittBild;const bloecke=[],M=new THREE.Matrix4();
 // ---------- Sitze und Publikum: je Block eine nahe und eine ferne Fassung, beide teilen sich die Standorte
 function form(teile){const p=[],c=[],n=[],a=V(0,0,0),b=V(0,0,0);for(const [f,...q] of teile){const k=lin(f);a.fromArray(q[1]).sub(b.fromArray(q[0]));const e=V(...q[2]).sub(b),m=a.clone().cross(e).normalize();const um=m.y<-.01||(Math.abs(m.y)<.01&&m.z>0);if(um)m.negate();for(const i of um?[0,2,1,0,3,2]:[0,1,2,0,2,3]){p.push(...q[i]);c.push(k.r,k.g,k.b);n.push(m.x,m.y,m.z)}}const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));g.setAttribute('normal',new THREE.Float32BufferAttribute(n,3));g.setAttribute('color',new THREE.Float32BufferAttribute(c,3));return g}
@@ -90,15 +90,15 @@ function rasen(){const W=2048,H=1024,mm=W/132,k=document.createElement('canvas')
  const m=new THREE.Mesh(new THREE.PlaneGeometry(132,66),new THREE.MeshLambertMaterial({map:t}));m.rotation.x=-Math.PI/2;m.position.y=.02;m.receiveShadow=true;S.add(m);flaeche(F.innen,0,'#4c8a3b');
  const gelb=new THREE.MeshLambertMaterial({color:lin('#f2c230')}),rohr=(l,x,y,z,qu,d=.05)=>{const p=new THREE.Mesh(new THREE.CylinderGeometry(d,d,l,8),gelb);p.position.set(x,y,z);if(qu==='z')p.rotation.x=Math.PI/2;if(qu==='x')p.rotation.z=Math.PI/2;p.castShadow=true;S.add(p)},b=18.5*ft,h=10*ft,o=35*ft;
  for(const s of [-1,1]){rohr(b,s*FX,h,0,'z',.08);for(const z of [-1,1])rohr(o,s*FX,h+o/2,z*b/2);rohr(2,s*(FX+1),h-.05,0,'x',.09);rohr(h,s*(FX+2),h/2,0,'',.11)}}
-function gelaende(){flaeche(Array.from({length:48},(_,i)=>[1700*Math.cos(i*Math.PI/24),1700*Math.sin(i*Math.PI/24)]),G-.06,'#93a878',F.grube);flaeche(F.aussen,G-.03,'#b9b4a6',F.grube)}
+function gelaende(){flaeche(Array.from({length:48},(_,i)=>[1700*Math.cos(i*Math.PI/24),1700*Math.sin(i*Math.PI/24)]),G-.06,'#93a878',F.grube);flaeche(Array.from({length:96},(_,i)=>[(F.kreis+15)*Math.cos(i*Math.PI/48),(F.kreis+15)*Math.sin(i*Math.PI/48)]),G-.03,'#b9b4a6',F.grube)}
 function schnitt(){const g=new THREE.Group(),x=1.44,bild=(p,f)=>{const m=new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(p.map(([z,y])=>new THREE.Vector2(-z,y)))),new THREE.MeshBasicMaterial({color:lin(f),side:THREE.DoubleSide}));m.rotation.y=Math.PI/2;m.position.x=x;g.add(m);return m};
  const e=B+F.band[0]*F.reihe;bild([[-230,-70],[-230,G-.1],[-e,G-.1],[-B,-.05],[B,-.05],[e,G-.1],[230,G-.1],[230,-70]],'#8a765a').position.x=x-.02;
- for(const s of [-1,1]){const p=[[s*B,-.1]];HO.forEach((h,i)=>p.push([s*(B+i*F.reihe),h],[s*(B+(i+1)*F.reihe),h]));for(let i=HO.length-1;i>0;i-=3)p.push([s*(B+(i+1)*F.reihe),HO[i]-.55]);bild(p,'#5b5e60')}
+ for(const s of [-1,1]){const p=[[s*B,-.1]];const N=Math.floor(F.tiefe/F.reihe);HO.slice(0,N).forEach((h,i)=>p.push([s*(B+i*F.reihe),h],[s*(B+(i+1)*F.reihe),h]));for(let i=N-1;i>0;i-=3)p.push([s*(B+(i+1)*F.reihe),HO[i]-.55]);bild(p,'#5b5e60')}
  g.visible=false;S.add(g);schnittBild=g}
 // ---------- Steuerung
 function groesse(){const w=el.clientWidth||innerWidth,h=el.clientHeight||innerHeight;R.setSize(w,h);C.aspect=w/h;C.updateProjectionMatrix();male()}
 function setze(b,ausrichten){const p=V(...b.p),z=V(...b.z);schnittBild.visible=wahl==='Schnitt';R.clippingPlanes=wahl==='Schnitt'?[new THREE.Plane(V(-1,0,0),1.5)]:[];
- if(b.frei){const f=C.aspect<1?Math.min(2,1.02/C.aspect):1;p.sub(z).multiplyScalar(f).add(z);K.target.copy(z);K.minDistance=30;K.maxDistance=620;K.rotateSpeed=.6;K.maxPolarAngle=1.5;K.enablePan=K.enableZoom=true;C.near=2;C.fov=C.aspect<1?56:42}
+ if(b.frei){const oben=wahl==='Von oben',f=C.aspect<1&&!oben?Math.min(2,1.02/C.aspect):1;S.fog.near=oben?5e3:450;S.fog.far=oben?9e3:1700;p.sub(z).multiplyScalar(f).add(z);K.target.copy(z);K.minDistance=oben?900:30;K.maxDistance=oben?1600:800;K.rotateSpeed=.6;K.maxPolarAngle=1.5;K.enablePan=K.enableZoom=true;C.near=oben?700:2;C.fov=oben?2*Math.atan(.108/Math.min(1,C.aspect))*180/Math.PI:C.aspect<1?56:42}
  else{K.target.copy(p).add(z.sub(p).normalize().multiplyScalar(.5));K.minDistance=K.maxDistance=.5;K.maxPolarAngle=3;K.rotateSpeed=-.35;K.enablePan=K.enableZoom=false;C.near=.12;C.fov=C.aspect<1?78:64}
  C.position.copy(p);C.updateProjectionMatrix();K.update();txt.textContent=b.text;$('bp').value=wahl;male()}
 function blick(n){wahl=n;setze(BL[n])}
@@ -116,7 +116,7 @@ function bild(t){offen=false;stufe();R.render(S,C);const d=t-letzt;letzt=t;if(d<
 K.addEventListener('change',()=>{if(dichte<VOLL&&R.getPixelRatio()!==dichte)R.setPixelRatio(dichte);male()});
 for(const n in BL)$('bp').append(new Option(n,n));{const o=new Option('Dein Platz','Dein Platz');o.id='dp';o.hidden=true;o.disabled=true;$('bp').append(o)}
 $('bp').onchange=e=>blick(e.target.value);$('pu').onclick=()=>{volk=!volk;publikum();$('pu').textContent='Publikum: '+(volk?'an':'aus');$('pu').setAttribute('aria-pressed',volk);male()};
-addEventListener('resize',groesse);
+addEventListener('resize',()=>{groesse();if(modell&&wahl==='Von oben')blick(wahl)});
 rasen();gelaende();schnitt();plaetze();groesse();
 const roh=atob("@@GLB@@"),a=new Uint8Array(roh.length);for(let i=0;i<roh.length;i++)a[i]=roh.charCodeAt(i);
 new THREE.GLTFLoader().parse(a.buffer,'',g=>{modell=g.scene;modell.traverse(o=>{if(!o.isMesh)return;const n=o.material.name;o.name=n;o.material=new THREE.MeshPhongMaterial({color:o.material.color,flatShading:true,side:THREE.DoubleSide,shininess:4,specular:0x080808});o.castShadow=n!=='treppe'&&n!=='stoss';o.receiveShadow=true});S.add(modell);R.shadowMap.needsUpdate=true;blick(wahl);window.fertig=true},e=>{txt.textContent='Das Modell konnte nicht geladen werden.'});
