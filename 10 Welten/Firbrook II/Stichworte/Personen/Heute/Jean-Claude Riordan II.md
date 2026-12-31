@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - saß bis zur Rente im Bürgerbüro hinter den Fundsachen und hielt es danach genau drei Wochen zu Hause aus
 - Seitdem verkauft er aus einem alten Pferdeanhänger das Brot, das in den Bäckereien liegen geblieben ist
-- Viel geändert habe sich nicht, sagt er, nur holten die Leute ihre Sachen jetzt schneller ab. *(Entwurf)*
+- Viel geändert habe sich nicht, sagt er, nur holten die Leute ihre Sachen jetzt schneller ab
 
 ## Verbunden mit
 - [[Kirchacker II|Kirchacker]] · [[Cédric Gagné II|Cédric Gagné]] · [[Falko Burkhardt II|Falko Burkhardt]] · [[Jonte Kühn II|Jonte Kühn]] · [[Simon Bartel II|Simon Bartel]] · [[Eannaplatz II|Eannaplatz]]

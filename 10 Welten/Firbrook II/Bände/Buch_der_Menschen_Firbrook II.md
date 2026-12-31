@@ -1379,7 +1379,7 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 *der Platz vor der Feldkirche mit Bäckerei, Metzgerei, Dorfladen, Wirtshaus, Friseur und Blumenladen, der Kirchhof mit den Pestgräbern*
 
-**Jean-Claude Riordan (66), Brot von gestern** — saß bis zur Rente im Bürgerbüro hinter den Fundsachen und hielt es danach genau drei Wochen zu Hause aus. Seitdem verkauft er aus einem alten Pferdeanhänger das Brot, das in den Bäckereien liegen geblieben ist. Viel geändert habe sich nicht, sagt er, nur holten die Leute ihre Sachen jetzt schneller ab. *(Entwurf)*
+**Jean-Claude Riordan (66), Brot von gestern** — saß bis zur Rente im Bürgerbüro hinter den Fundsachen und hielt es danach genau drei Wochen zu Hause aus. Seitdem verkauft er aus einem alten Pferdeanhänger das Brot, das in den Bäckereien liegen geblieben ist. Viel geändert habe sich nicht, sagt er, nur holten die Leute ihre Sachen jetzt schneller ab.
 
 **Éamonn Kearney (64), Küster der Feldkirche** — schließt morgens die Feldkirche auf, läutet die kleine Glocke im Rautenturm und hält den Kirchhof in Ordnung. Zeigt jedem, der fragt, in der Sakristei die Laterne des Laternenanzünders und lässt niemanden sie anfassen.
 
