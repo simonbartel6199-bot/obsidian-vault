@@ -126,7 +126,17 @@ Auf dem höchsten Gipfel liegt das Jahresmittel bei rund −15 °C; dort taut es
 
 ### 2.2 See mit Ufer und Inseln (Teilzone des Tals)
 
-**Der See**, rund 104 km² Wasser, 25,8 km lang und bis 7 km breit. Im Norden liegt er schmal zwischen Bergen, die direkt aus dem Wasser steigen, im Süden weit und flach. Er ist klar und nährstoffarm, wie es Bergseen an den Alpen von Natur aus sind.
+**Der See**, rund 104 km² Wasser, 25,8 km lang und bis 7 km breit. Im Norden liegt er schmal zwischen Bergen, die direkt aus dem Wasser steigen, im Süden weit und flach. Er ist tief, sehr sauber und klar: „Wir wollen einen sehr sauberen, klaren See haben“ (Simon, 31.12.2026).
+
+Die tiefste Stelle liegt mit 267 m in der Mitte, querab vom Dorf am Ostufer. Im Mittel ist der See 117 m tief. Am Nordufer und an den Inseln fällt der Grund rasch ab, vor der Stadt senkt er sich langsam. Dort liegt das flache, türkise Wasser.
+
+![[Karte Bergsee Tiefe.svg]]
+
+**Warum er so klar ist** (Entwurf):
+- **Wenig Nährstoffe.** Im klaren Wasser wachsen kaum Algen. Vorbild ist der Walensee mit unter 4 µg Phosphor je Liter. Mit gemessenen Seen verglichen, reicht die Sicht im Sommer im Mittel rund 8 m tief, an ruhigen Wintertagen deutlich tiefer. Der [Plansee](https://www.tirol.gv.at/fileadmin/themen/umwelt/wasser/Gewaesseroekologie/30_Jahre_Tiroler_Seenmonitoring_Enbericht_Teil1_Rev3.pdf) kommt von Mai bis September auf 8,4 m.
+- **Der Gletscherschliff bleibt im Norden.** Gletscherbäche bringen feines Gesteinsmehl mit, das Seen milchig macht, wie den [Brienzersee](https://typolive03.wsl.ch/fileadmin/user_upload/WSL/Mitarbeitende/rellstab/Brienzersee-Broschuere.pdf). Hier ist nur ein kleiner Teil des Einzugsgebiets vergletschert, rund 6,5 %. Das kalte, schwere Bachwasser taucht im Nordbecken ab. Dort ist der See bis 190 m tief, und eine Schwelle in rund 113 m Tiefe trennt das Becken vom Hauptteil. Nach der Schneeschmelze ist das Nordende trotzdem ein paar Wochen lang milchig türkis.
+- **Viel Wasser, viel Zeit.** Der See fasst 12,1 km³. Bis das Wasser einmal ausgetauscht ist, vergehen rund zehn Jahre. Was einmal hineingerät, bleibt also lange. Darum hängt alles an sauberen Zuflüssen.
+- **Sauber gehalten.** Kein Abwasser fließt in den See, auch kein gereinigtes; es wird unterhalb der Stadt in den Fluss geleitet. An den Ufern und Bächen bleibt ein Streifen ungedüngt. Auf dem Wasser fahren Segel-, Ruder- und Elektroboote.
 
 **Im Wasser.** Mehrere Arten von Felchen im Freiwasser, Seesaibling und Seeforelle in der Tiefe, am Ufer Egli, Hecht, Rotauge, Elritze und Groppe. Vorbild ist der Thunersee, in dem bei einer Untersuchung mindestens 21 Fischarten gefangen wurden ([Eawag](https://www.eawag.ch/fileadmin/Domain1/Abteilungen/fishec/projekte/Projet_Lac/Projet_Lacs_Thunersee_final.pdf)). Seeforellen ziehen im Herbst zum Laichen in die Bäche.
 
@@ -205,7 +215,7 @@ Der Rest des Blatts sind Gletscher und Firn (179,0 km²) und der See (103,6 km²
 
 **Störungen.** Drei große Überschiebungen ziehen quer über das Blatt, jede rund 33 bis 35 km lang: Kalk liegt auf Flysch, Flysch auf Nagelfluh, und die steil gestellte Nagelfluh ist auf die flach liegenden Schichten im Süden geschoben. Von Nord nach Süd läuft unter dem See eine Seitenverschiebung; an ihr ist die Westseite um 1,3 km nach Norden gerückt. Sie ist der Grund, warum der See gerade hier liegt: In der zerbrochenen Zone hatte das Eis leichtes Spiel. Auch das Becken des Thunersees folgt solchen Schwächezonen ([EGU 2016](https://meetingorganizer.copernicus.org/EGU2016/EGU2016-12763.pdf?pdf)).
 
-**Seebecken.** Der Gletscher hat das Becken tief in den Fels geschürft. Danach füllte es sich mit Moräne und feinem Seeton, im Schnitt bis rund 320 m mächtig, unter der Stadt noch rund 250 m. Die Stadt steht also auf Kies über weichem Seeton und nicht auf Fels. Am Thunersee und in den Nachbarbecken sind 250 bis über 300 m Lockergestein nachgewiesen ([Quartärforschung 1979](https://egqsj.copernicus.org/articles/29/101/1979/egqsj-29-101-1979.pdf)).
+**Seebecken.** Der Gletscher hat das Becken tief in den Fels geschürft. Danach füllte es sich mit Moräne und feinem Seeton, unter dem Seegrund meist rund 150 bis 180 m mächtig, vor und unter der Stadt rund 250 m. Die Stadt steht also auf Kies über weichem Seeton und nicht auf Fels. Am Thunersee und in den Nachbarbecken sind 250 bis über 300 m Lockergestein nachgewiesen ([Quartärforschung 1979](https://egqsj.copernicus.org/articles/29/101/1979/egqsj-29-101-1979.pdf)).
 
 ![[Karte Bergsee Schnitt.svg]]
 
@@ -285,7 +295,7 @@ Im Nationalpark bleibt die Natur sich selbst überlassen; seine Kern- und Pflege
 
 ### Messregeln
 
-- **Karte und Stand.** Gemessen wird am festgelegten Gelände (`grundlage.npz`) mit `untergrund.py`. Raster 100 m; ein Punkt zählt 0,01 km², am Blattrand die Hälfte, in den Ecken ein Viertel.
+- **Karte und Stand.** Gemessen wird am festgelegten Gelände (`grundlage.npz`) mit `untergrund.py`, der Seegrund mit `seegrund.py`. Raster 100 m; ein Punkt zählt 0,01 km², am Blattrand die Hälfte, in den Ecken ein Viertel.
 - **Jeder Punkt zählt in jedem Thema genau einmal.** Flecken unter 6 ha gehen in der Umgebung auf. Alle Tabellen ergeben 2.160 km²; kleine Abweichungen kommen vom Runden.
 - **Höhen** sind Meter über dem Meer. Der Hang ist das Gefälle in Prozent.
 - **Der See** misst im Raster 103,6 km², an der gezeichneten Uferlinie 103,7 km².
@@ -303,7 +313,23 @@ Im Nationalpark bleibt die Natur sich selbst überlassen; seine Kern- und Pflege
 | **Gebirge**, Fels und Eis | 403,6 km² | 2.110 / 3.056 / 5.000 m | 81 % | 97,0 % |
 | **Kartenblatt** | **2.160,0 km²** | 581 bis 5.000 m | | |
 
-Tiefster Punkt des Landes: 581 m, am Fluss am Südrand (x 17,7 / y 60,0 km). Höchster Punkt: 5.000 m (x 21,6 / y 8,3 km). Der See ist im Modell bis 227 m tief.
+Tiefster Punkt des Landes: 581 m, am Fluss am Südrand (x 17,7 / y 60,0 km). Höchster Punkt: 5.000 m (x 21,6 / y 8,3 km).
+
+**Der See in Zahlen** (Seespiegel 620 m, Raster 25 m, aus `seegrund.py`)
+
+| Was | Wert |
+|---|---|
+| Größte Tiefe | 267 m (x 19,2 / y 27,7 km) |
+| Mittlere Tiefe | 117 m |
+| Inhalt | 12,1 km³ |
+| Tiefer als 10 / 50 / 100 / 200 m | 92 / 78 / 59 / 12 % der Seefläche |
+| Flacher als 10 m | 8,7 km² |
+| Tiefe im Nordbecken / auf der Schwelle | 190 / 113 m |
+| Einzugsgebiet | rund 1.110 km² |
+| Abfluss (Regen minus geschätzte 450 mm Verdunstung) | rund 1,2 km³ im Jahr, 38 m³/s |
+| Verweilzeit | rund 10 Jahre |
+
+Zum Vergleich, größte und mittlere Tiefe: [Thunersee](https://en.wikipedia.org/wiki/Lake_Thun) 217 und 136 m, [Walensee](https://en.wikipedia.org/wiki/Walensee) 151 und 105 m, [Lago Maggiore](https://en.wikipedia.org/wiki/Lake_Maggiore) 372 und 177 m.
 
 ### 4.2 Gestein
 
@@ -398,7 +424,7 @@ Molasse ist der gemeinsame Name für Nagelfluh, Sandstein und Mergel.
 ## Noch offen
 
 - Lage auf der Erde, also Breitengrad, Tageslängen und Zeitzone.
-- Der Seegrund ist im Modell nur grob angelegt; eine Tiefenkarte fehlt.
+- Sichttiefe, Nährstoffe und die Regeln zum Sauberhalten des Sees sind Vorschläge.
 - Lawinen- und Hochwasserzonen, sobald Straßen und Häuser kommen.
 - Zonen des Nationalparks.
 - Namen, ganz zum Schluss.
