@@ -10,6 +10,7 @@ organisation: []
 rolle: "Wählergemeinschaft Hafen und Marsch"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
+fuehrt: ["Wählergemeinschaft Hafen und Marsch"]
 quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -21,11 +22,11 @@ tags: [lundharde, stichwort, person, entwurf]
 58 Jahre · Wählergemeinschaft Hafen und Marsch
 
 ## Stichworte
-- Reine Interessenvertretung zweier Berufsgruppen (Hafen, Landwirtschaft), inhaltlich oft gespalten, wenn beide Interessen auseinanderlaufen
+- Vertritt Hafen und Landwirtschaft; gespalten, wo die beiden Verschiedenes wollen
 
 ## Verbunden mit
 - [[Marsch]]
 
 ## Fundstellen
-- [[Politisches_Netz_der_Lundharde#Stadt Reetum · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#3.1 · Die Akteure]]
 - [[Stadtbuch_Reetum#Der Rat]]

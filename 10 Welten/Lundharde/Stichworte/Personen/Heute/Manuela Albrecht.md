@@ -7,7 +7,7 @@ aliases: ["LU-P-00861"]
 alter: 57
 viertel: []
 organisation: []
-rolle: "Kurverein; vertritt auch die auswärtigen Mitglieder"
+rolle: "Kurverein; spricht auch für die auswärtigen Mitglieder"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 quelle: ["Vereinsbuch_der_Lundharde", "Politisches_Netz_der_Lundharde", "Stadtbuch_Nesborg"]
@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-57 Jahre · Kurverein; vertritt auch die auswärtigen Mitglieder
+57 Jahre · Kurverein; spricht auch für die auswärtigen Mitglieder
 
 ## Stichworte
 - Vorsitz: Manuela Albrecht (57)
@@ -28,5 +28,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Kur und Sole]]
-- [[Politisches_Netz_der_Lundharde#Aktive Beteiligte außerhalb der Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]
 - [[Stadtbuch_Nesborg#Vereine]]

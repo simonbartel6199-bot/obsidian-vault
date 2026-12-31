@@ -1490,7 +1490,8 @@ def oeffentlich_lesen(ding, aliase, eig, bez, dinge, K):
     mit „- **Feld:** Text“) als Ding „achse“ (LU-AC) mit ihren Feldern, die Beteiligten als Beziehung beteiligt_an und die
     Pfeile der Zeile Beteiligte als Zeilen von achse_bezug; die Rolle der Akteure aus den Akteurstabellen.
     Die Pfeile gehen nicht in die Tabelle verbindung: eine öffentliche Achse heißt nicht, dass sich zwei duzen."""
-    datei = os.path.join(B, "Oeffentliches_Netz.md"); band = "Oeffentliches_Netz"
+    band = next((b for b in ("Oeffentliches_Netz", "Politisches_Netz_der_Lundharde") if os.path.exists(os.path.join(B, b + ".md"))), "Oeffentliches_Netz")
+    datei = os.path.join(B, band + ".md")
     text = _lies(datei)
     if not text: return []
     zeilen = text.split("\n")

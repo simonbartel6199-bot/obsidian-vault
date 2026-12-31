@@ -3,316 +3,598 @@ dokumentart: kanon
 ---
 # Politisches Netz der Lundharde
 
-Kreisweites Netz **ausschließlich politischer Beziehungen**: alle politischen Entscheidungsträger und alle Personen mit aktiver Beteiligung an politischen Verfahren — auch außerhalb der Verwaltung. Für wirtschaftliche Beziehungen nach demselben Aufbau siehe *Wirtschaft der Lundharde*, Abschnitt 4.
-
-> Wächst mit jedem Ort, der hinzukommt. Besetzt sind **Kreisebene**, **Reetum** und **Nesborg**.
-
-## Notation
-
-**A ↔ B** beidseitig etwa gleich stark · **A → B** einseitig gerichtet · *stärker als* / *schwächer als* für die relative Einordnung.
+**Zweck:** wer in der Lundharde entscheidet, wer besitzt, wer beliefert und wer Einfluss nimmt, vom Kreis bis zu den beiden Städten. Politik und Wirtschaft stehen in einem Netz, weil sie überall zusammenhängen. Die Behörden stehen im [[Kreisbuch_der_Lundharde|Kreisbuch]], Betriebe und Branchen in der [[Wirtschaft_der_Lundharde|Wirtschaft der Lundharde]], die Nachbarn und ihr Alltag in den Beziehungsnetzen [[Beziehungsnetz_Reetum|Reetum]] und [[Beziehungsnetz_Nesborg|Nesborg]]. Alle Angaben gelten für das Weltjahr 2026.
 
 ---
 
-# Kreisebene
+## 1 · Notation und Zuschnitt
 
-| Person | Rolle |
+| Zeichen | Bedeutung |
 |---|---|
-| **Kerstin Michels (52)** | Landrätin |
-| **Jan von Störte (46)** | stellvertretender Landrat |
+| **A ↔ B** | beidseitig etwa gleich stark |
+| **A → B** | einseitig gerichtet; A wendet sich B zu, nicht umgekehrt |
+| *stärker als* / *schwächer als* | relative Einordnung im selben Geflecht |
 
-| Institution | Rolle |
-|---|---|
-| **Deichverband** | stimmberechtigte Grundeigentümer hinter dem Deich; älteste Institution des Kreises, älter als der Kreis selbst — *ausführlich im* [[Kreisbuch_der_Lundharde\|Kreisbuch der Lundharde]] |
-| **Konstantin, Freiherr von Ehrenfeld (58)** | kein politisches Amt, aber als größter privater Landeigentümer rund um Schloßwerder stimmberechtigtes Mitglied im Deichverband — die einzige Institution, in der die Familie überhaupt formal mitspricht |
-| **Katastrophenschutzstab** | Landrätin, Kreisbrandmeister, Polizei, Rettungsdienst, Deichverband, THW — tritt nur bei Bedarf zusammen |
+**Arten der Akteure:** **Mandat** (Fraktionsvorsitz, gewähltes Amt), **Amt** (Verwaltung, Behörde), **Betrieb**, **Eigentum** (Grundbesitz) und **Verband** (Kammer, Verein, Interessenvertretung). Wer zwei Arten trägt, steht einmal da, mit der Marke **Doppelrolle**.
 
-**Kreistag:** 45 Sitze, gewählt alle fünf Jahre. Die Landrätin hat Stimmrecht bei Stichentscheidungen.
+Das Netz hat drei Ebenen: den Kreis, Reetum und Nesborg. Die übrigen Orte haben keine eigenen Gremien von Gewicht, ihre Anliegen laufen über den Kreis.
+
+---
+
+## 2 · Der Kreis
+
+### 2.1 · Die Akteure
+
+**Der Kreistag** hat 45 Sitze und wird alle fünf Jahre gewählt. Die Mehrheit sind 23 Sitze. Die Landrätin stimmt nur bei Stichentscheidungen mit.
 
 | Fraktion | Sitze | Vorsitz | Ausrichtung |
 |---|---|---|---|
-| **Naturschutzfraktion** | 6 | **Imke Kock (58)** | Stellt Naturschutz über alles andere. Ihr bekanntester — und krachend gescheiterter — Antrag forderte, Sturmfluten, Hochwasser und Waldbrände per Kreistagsbeschluss zu verbieten. Dazu der Klassiker: „artgerechterer" Küstenschutz bei Sturmfluten |
-| **Fortschrittsfraktion** | 15 | **Torben Riewe (52)** | Zwei Flügel unter einem Dach: **„Nachhaltiger Fortschritt"** (9 Sitze) verbindet Fortschritt und Umweltschutz für eine tragfähige Zukunft; **„Fortschritt zuerst"** (6 Sitze) will Fortschritt um jeden Preis, notfalls auf Kosten der Umwelt. Beide stimmen selten gleich ab, treten aber nie getrennt an |
-| **Heimatfraktion** | 8 | **Björn Wyker (53)** | Will möglichst wenig von außen hereinlassen, vor allem bei der Ernährung. Hält den Landkreis für den besten Deutschlands. Bekannter für Fischbrötchen-Fotos und Jever in der Hand als für Anträge — leugnet die Überfischung der Meere, um den eigenen Konsum nicht infrage stellen zu müssen. Postet im Jahr nachweislich mehr auf Social Media, als er Sitzungstage im Kreistag wahrnimmt |
-| **Fischereifraktion** | 4 | — | Verbündet mit Wyker beim Thema Fischerei. Kein einziges Mitglied fischt selbst — Reeder, Großhändler, ein Kühlhausbesitzer |
-| **Fischerfraktion** | 4 | **Torge Sass (48)** | Vertritt die tatsächlichen Fischer, setzt sich für Flottenmodernisierung und nachhaltige Fischerei ein. Fast identischer Name wie die Fischereifraktion, fast entgegengesetzte Politik |
-| **Fraktion der kleinen Leute** | 3 | **Rune Sandvik (34)** | Klingt nach einer Interessenvertretung des einfachen Volkes — ist es nicht. Vertritt ausschließlich Menschen unter 1,60 m Körpergröße: abgesenkte Rednerpulte, niedrigere Haltegriffe im ÖPNV, Kritik an „körpergrößenblinder" Stadtplanung. Jede Wahlperiode fragt mindestens ein Journalist nach „Anliegen der einfachen Bürger" — die Antwort geht höflich am Thema vorbei |
-| **Sozialfraktion** | 5 | **Kordula Ahrens (44)** | Setzt sich tatsächlich für die Belange des einfachen Volkes ein — bezahlbarer Wohnraum, faire Löhne, Gleichberechtigung. Wird von Journalisten regelmäßig mit der Fraktion der kleinen Leute verwechselt, was beide Seiten unterschiedlich amüsant finden |
+| **Fortschrittsfraktion** | 15 | **Torben Riewe (52)** | Zwei Flügel unter einem Dach: „Nachhaltiger Fortschritt“ (9 Sitze) verbindet Fortschritt und Umweltschutz, „Fortschritt zuerst“ (6 Sitze) will Fortschritt notfalls auf Kosten der Umwelt |
+| **Heimatfraktion** | 8 | **Björn Wyker (53)** | Will möglichst wenig von außen hereinlassen, vor allem bei der Ernährung, und hält den Landkreis für den besten Deutschlands |
+| **Naturschutzfraktion** | 6 | **Imke Kock (58)** | Stellt Naturschutz über alles andere. Ihr bekanntester Antrag wollte Sturmfluten, Hochwasser und Waldbrände per Kreistagsbeschluss verbieten und scheiterte krachend. Ein Klassiker ist auch ihr „artgerechterer“ Küstenschutz |
+| **Sozialfraktion** | 5 | **Kordula Ahrens (44)** | Bezahlbarer Wohnraum, faire Löhne, Gleichberechtigung |
+| **Fischereifraktion** | 4 | *(offen)* | Reeder, Großhändler und ein Kühlhausbesitzer. Kein einziges Mitglied fischt selbst |
+| **Fischerfraktion** | 4 | **Torge Sass (48)** | Vertritt die Fischer, die wirklich hinausfahren: modernere Flotte, nachhaltige Fischerei |
+| **Fraktion der kleinen Leute** | 3 | **Rune Sandvik (34)** | Vertritt ausschließlich Menschen unter 1,60 Metern: abgesenkte Rednerpulte, niedrigere Haltegriffe im Bus, Kritik an „körpergrößenblinder“ Stadtplanung |
+| **zusammen** | **45** | | |
 
-## Die Achsen des Kreistags
+**Verwaltung, Verbände und Betriebe:**
 
-**Kock ↔ Wyker** — Naturschutz gegen Heimat, die schärfste Fraktionsfeindschaft im Kreistag. Wyker leugnet die Überfischung, Kock zitiert bei jeder Gelegenheit die Zahlen dagegen. Keiner überzeugt den anderen, beide gewinnen dabei Applaus von den eigenen Leuten.
+| Name | Art | Rolle im Netz |
+|---|---|---|
+| **Kerstin Michels (52)** | Mandat und Amt | Landrätin; **Doppelrolle**, weil Kreistag und Verwaltung bei ihr zusammenlaufen |
+| **Jan von Störte (46)** | Amt | stellvertretender Landrat |
+| **Detlev Sierk (57)** | Amt | Kreisbrandmeister; Aufsicht über alle acht Ortswehren und ihre Beschaffung |
+| **Torben Riewe (52)** | Mandat und Amt | führt im Kreistag die Fortschrittsfraktion und in Nesborgs Verwaltung Häfen, Fähre und Verkehr; **Doppelrolle** |
+| **Roswitha Schlichting (55)** | Verband | Vorsitzende des Deichverbands |
+| **Deichverband** | Verband | die Grundeigentümer hinter dem Deich stimmen selbst ab; ältester Verband des Kreises, älter als der Kreis |
+| **Konstantin, Freiherr von Ehrenfeld (58)** | Eigentum | größter privater Landeigentümer rund um Schloßwerder; hat kein politisches Amt und stimmt nur im Deichverband mit |
+| **Handwerkskammer Lundharde**, Präsidentin **Wenke Rickers (39)** | Verband und Mandat | vertritt rund 1.100 Betriebe; Rickers sitzt zugleich für die Bürgerliste im Reetumer Rat, **Doppelrolle** |
+| **Hafengesellschaft Norderhavn** | Betrieb | rund 750 Beschäftigte; ein Viertel gehört der Stadt Reetum |
+| **Werft Norderhavn** | Betrieb | rund 650 Beschäftigte; repariert und wartet Schiffe aus dem ganzen nördlichen Ostseeraum |
+| **Kreissparkasse Lundharde**, Vorstand **Hartmut Pfennig (58)** | Betrieb | finanziert Werft, Handwerk und die zwanzig Höfe |
+| **Hochschule für Ozeanografie** | Betrieb | rund 180 Beschäftigte; liefert Daten zu den Fischbeständen |
 
-**Kock ↔ „Fortschritt zuerst"** (der Riewe-Flügel um die sechs Sitze) — *stärker als* die meisten anderen Kreistagsachsen. Jedes Bauvorhaben, jede Straße, jeder Hafenausbau wird zum Kräftemessen. Die „Nachhaltiger Fortschritt"-Seite steht meist dazwischen und entscheidet, wer gewinnt.
+Bei Sturmflut und Hochwasser tritt der Katastrophenschutzstab zusammen: Landrätin, Kreisbrandmeister, Polizei, Rettungsdienst, Deichverband und THW.
 
-**Riewe ↔ sich selbst** — die Fortschrittsfraktion ist ihre eigene Achse. „Nachhaltiger Fortschritt" (9) und „Fortschritt zuerst" (6) stimmen selten gleich ab, treten aber nie getrennt an — Riewe hält beide Flügel zusammen, indem er in Reden für alle etwas sagt und in Anträgen für keinen etwas festlegt.
+### 2.2 · Die politischen Achsen
 
-**Sass ↔ Fischereifraktion** — fast identischer Name, entgegengesetzte Politik. Sass vertritt Fischer, die selbst fischen, die Fischereifraktion vertritt Reeder und Großhändler, die davon leben, dass andere fischen. *Verbündet* mit Wyker in der Sache, *verfeindet* mit Sass in der Auslegung, was „für die Fischerei" eigentlich bedeutet.
+#### Die Gremienachsen
 
-**Sandvik ↔ Ahrens** — Fraktion der kleinen Leute und Sozialfraktion, ständig verwechselt, nie verfeindet. Beide finden die Verwechslung unterschiedlich amüsant, aber keiner hält sie für ein Problem — es bringt beiden mehr Aufmerksamkeit, als sie ohne die Verwechslung hätten.
+**Wie sich Mehrheiten bilden.** Keine Fraktion kommt allein auf 23. Stimmt die Fortschrittsfraktion geschlossen (15 Sitze), genügt ihr die Heimatfraktion (8 Sitze). Ohne die Fortschrittsfraktion bleiben 30 Sitze, dann müssen mindestens vier andere zusammenfinden.
 
-**Michels ↔ alle Fraktionen** — als Landrätin hat sie nur bei Stichentscheidungen eine Stimme, was sie zwingt, mit allen im Gespräch zu bleiben, statt sich früh festzulegen. *Schwächer als* jede einzelne Fraktionsachse, aber die einzige Verbindung, die zu allen sieben gleichzeitig besteht.
+**KG1 · Naturschutz gegen Heimat**
+- **Beteiligte:** Imke Kock ↔ Björn Wyker
+- **Woran sie hängt:** an der Überfischung der Meere. Wyker leugnet sie, um den eigenen Fischkonsum nicht infrage stellen zu müssen, Kock zitiert bei jeder Gelegenheit die Zahlen dagegen.
+- **Stabilität:** fest. Keiner überzeugt den anderen, und beide bekommen Applaus von den eigenen Leuten.
+- **Wirkung:** die schärfste Feindschaft im Kreistag.
 
-**Michels ↔ von Störte** — der Stellvertreter hält ihr den Rücken frei bei Terminen, die sie nicht selbst wahrnehmen will, meldet sich aber öffentlich nie zu Wort. Niemand im Kreistag könnte sagen, wofür er inhaltlich steht.
+**KG2 · Bauen oder bewahren**
+- **Beteiligte:** Imke Kock ↔ Fortschrittsfraktion
+- **Woran sie hängt:** an jedem Bauvorhaben, jeder Straße und jedem Hafenausbau. Kocks Gegner ist der Flügel „Fortschritt zuerst“.
+- **Stabilität:** *stärker als* die meisten anderen Achsen im Kreistag.
+- **Wirkung:** Der Flügel „Nachhaltiger Fortschritt“ steht meist dazwischen und entscheidet, wer gewinnt.
 
-## Der Wyker-Komplex
+**KG3 · Zwei Flügel, eine Fraktion**
+- **Beteiligte:** Torben Riewe → Fortschrittsfraktion
+- **Woran sie hängt:** Die beiden Flügel stimmen selten gleich ab und treten doch nie getrennt an.
+- **Stabilität:** hält, weil Riewe in Reden für alle etwas sagt und in Anträgen für keinen etwas festlegt.
+- **Wirkung:** Aus 15 Sitzen werden bei vielen Abstimmungen neun und sechs.
 
-**Seine drei Medienrollen im Detail** — eigene Kolumne, monatliches TV-Interview, Dauergast wider Willen im Klatschblatt: *Lokalmedien der Lundharde*.
+**KG4 · Fischer und Fischerei**
+- **Beteiligte:** Torge Sass ↔ Fischereifraktion; Fischereifraktion ↔ Björn Wyker
+- **Woran sie hängt:** Sass vertritt Leute, die selbst fischen, die Fischereifraktion Leute, die davon leben, dass andere fischen. Die Namen sind fast gleich, die Politik ist fast entgegengesetzt.
+- **Stabilität:** fest. Wyker steht in Fischereifragen zur Fischereifraktion.
+- **Wirkung:** Was „für die Fischerei“ gut ist, muss bei jedem Antrag neu geklärt werden.
 
-**Wyker ↔ die eigene Fraktion** — die Heimatfraktion trägt die eigentliche Sacharbeit zu großen Teilen ohne ihn: Wyker liefert das Gesicht und die Fischbrötchen-Fotos, andere Fraktionsmitglieder sitzen in den Ausschüssen, wo tatsächlich verhandelt wird. Niemand spricht das offen aus, aber alle wissen es.
+**KG5 · Die Verwechslung**
+- **Beteiligte:** Rune Sandvik ↔ Kordula Ahrens
+- **Woran sie hängt:** Beide Fraktionen werden ständig verwechselt. In jeder Wahlperiode fragt mindestens ein Journalist Sandvik nach den „Anliegen der einfachen Bürger“ und bekommt eine höfliche Antwort, die am Thema vorbeigeht.
+- **Stabilität:** nie verfeindet; die beiden finden es unterschiedlich amüsant.
+- **Wirkung:** Beide bekommen mehr Aufmerksamkeit, als sie ohne die Verwechslung hätten.
 
-**Wyker ↔ Pressekonferenzen zu fremden Themen** — hält regelmäßig Pressetermine zu Sachfragen ab, für die er keine Zuständigkeit, kein Mandat und oft nicht einmal Sachkenntnis hat — Hafenausbau, Schulpolitik, einmal sogar zur Trinkwasserqualität in einem Ort, den er nie besucht hat. Die Presse kommt trotzdem, weil er zuverlässig etwas Zitierfähiges liefert.
+**KG6 · Die Landrätin und die Fraktionen**
+- **Beteiligte:** Kerstin Michels ↔ Fortschrittsfraktion; Kerstin Michels ↔ Heimatfraktion; Kerstin Michels ↔ Naturschutzfraktion; Kerstin Michels ↔ Sozialfraktion; Kerstin Michels ↔ Fischereifraktion; Kerstin Michels ↔ Fischerfraktion; Kerstin Michels ↔ Fraktion der kleinen Leute
+- **Woran sie hängt:** Weil sie nur bei Stichentscheidungen eine Stimme hat, bleibt sie mit allen im Gespräch und legt sich nicht früh fest.
+- **Stabilität:** *schwächer als* jede Achse zwischen zwei Fraktionen, dafür die einzige, die zu allen sieben besteht.
+- **Wirkung:** ermöglicht Gespräche, die die Fraktionen untereinander nicht führen.
 
-**Wyker ↔ eigene Fraktion, Bredouille** — postet regelmäßig eigene Positionen auf Social Media, **bevor die Fraktion sich intern überhaupt abgestimmt hat** — und manchmal Positionen, die die Fraktion **so gar nicht vertritt**. Die anderen Heimatfraktions-Mitglieder erfahren ihre eigene angebliche Haltung dann zuerst aus seinem Post, nicht aus einer Fraktionssitzung. Muss regelmäßig stillschweigend zurückrudern, was er selbst nie öffentlich zugibt.
+#### Die Verwaltungsachsen
 
-**Die Heimatfraktion ↔ Standardsatz** — hat einen inzwischen eingeübten Satz für genau diesen Fall: „Das ist Herrn Wykers persönliche Meinung, nicht die Position der Fraktion." Wird im Schnitt öfter im Jahr verwendet als jeder andere Fraktionssatz überhaupt.
+**KV1 · Die Landrätin und ihr Stellvertreter**
+- **Beteiligte:** Kerstin Michels ↔ Jan von Störte
+- **Woran sie hängt:** Er übernimmt die Termine, die sie nicht selbst wahrnehmen will, und meldet sich öffentlich nie zu Wort.
+- **Stabilität:** eingespielt.
+- **Wirkung:** Er hält ihr den Rücken frei. Wofür er inhaltlich steht, könnte im Kreistag niemand sagen.
 
-**Wyker ↔ Gegen-Pressekonferenzen** — hat inzwischen mehrmals eine eigene Pressekonferenz einberufen, um auf eine **andere Pressekonferenz von sich selbst** zu reagieren, nachdem seine erste Aussage in der eigenen Fraktion für Ärger gesorgt hatte. Die Presse berichtet über beide, mit wachsendem Vergnügen.
+**KV2 · Der Deichverband und der Kreis**
+- **Beteiligte:** Roswitha Schlichting ↔ Kerstin Michels
+- **Woran sie hängt:** an Deichen, Sielen und der Aufsicht über die Fähren auf dem Lundsee. Schlichting hat ihr Marschland verpachtet und im Streit zwischen den Höfen kein eigenes Interesse.
+- **Stabilität:** fest; sie führt den Verband seit acht Jahren.
+- **Wirkung:** Sie bringt Grundeigentümer und Kreisverwaltung an einen Tisch, ohne dass eine Seite das Gefühl hat, verloren zu haben.
 
-**Wyker ↔ Selbstinszenierung** — richtet Pressetermine aus, deren einziger erkennbarer Zweck er selbst ist: Spatenstiche, an denen er nicht beteiligt war, Jubiläen, mit denen er nichts zu tun hat, ein jährliches „Zwischenfazit zur Halbzeit der Wahlperiode", das inhaltlich nichts enthält außer ihm selbst.
+### 2.3 · Björn Wyker
 
-**Wyker ↔ Follower-Zahl** — hat auf Social Media mehr Follower als die Heimatfraktion Mitglieder und Wähler zusammen. Zitiert das gern als Beleg für seine „Reichweite in die Bevölkerung" — die meisten Follower kommentieren nur, um sich über die Fischbrötchen-Fotos lustig zu machen.
+Die Heimatfraktion trägt die Sacharbeit zum großen Teil ohne ihren Vorsitzenden. Er liefert das Gesicht und die Fotos mit Fischbrötchen und Jever, die anderen sitzen in den Ausschüssen. Niemand spricht das offen aus, aber alle wissen es. Im Jahr schreibt Wyker mehr Beiträge auf Social Media, als er Sitzungstage im Kreistag wahrnimmt. Seine Auftritte in Zeitung, Fernsehen und Klatschblatt stehen in den [[Lokalmedien_der_Lundharde|Lokalmedien]].
 
-**Wyker ↔ Selbstzitat** — teilt eigene alte Aussagen auf Social Media erneut, wenn sie sich zufällig als richtig herausstellen, kommentarlos, ohne die deutlich zahlreicheren Fälle zu erwähnen, in denen er danebenlag.
+**KW1 · Wyker und seine Fraktion**
+- **Beteiligte:** Björn Wyker → Heimatfraktion
+- **Woran sie hängt:** Er veröffentlicht Positionen, bevor die Fraktion sich abgestimmt hat, und manchmal solche, die sie gar nicht vertritt. Die anderen erfahren ihre angebliche Haltung dann aus seinem Beitrag.
+- **Stabilität:** angespannt und eingespielt zugleich. Er rudert regelmäßig still zurück und gibt es nie zu.
+- **Wirkung:** Die Fraktion hat dafür einen festen Satz: „Das ist Herrn Wykers persönliche Meinung, nicht die Position der Fraktion.“ Keinen anderen sagt sie öfter.
 
-**Wyker ↔ Michels** — die Landrätin muss regelmäßig auf Positionen reagieren, die Wyker öffentlich auf Social Media vertreten hat, bevor sie je in einem Ausschuss oder im Kreistag selbst zur Sprache kamen. *Einseitig gerichtet*: Sie reagiert auf ihn, er reagiert nie auf sie.
+**KW2 · Wyker und die Landrätin**
+- **Beteiligte:** Kerstin Michels → Björn Wyker
+- **Woran sie hängt:** Sie muss auf Positionen antworten, die er öffentlich vertreten hat, bevor sie je in einem Ausschuss oder im Kreistag zur Sprache kamen.
+- **Stabilität:** einseitig; sie reagiert auf ihn, er nie auf sie.
+- **Wirkung:** Der Kreistag streitet über Wykers Themen, bevor sie auf einer Tagesordnung stehen.
 
-**Der Lundharder Bote ↔ Wykers Kolumne** — eine eigene, wöchentliche Kolumne, offiziell „Aus dem Kreistag", inoffiziell nur „die Wyker-Ecke" genannt. Er schreibt über alles, was ihm gerade einfällt — Sportergebnisse der Kreisliga, Handball-Kreismeisterschaften, das Wetter, gelegentlich tatsächlich Kreispolitik, meistens aber sich selbst. Zitiert sich darin regelmäßig selbst, aus früheren Kolumnen, aus eigenen Social-Media-Posts, aus eigenen Pressekonferenzen — ein geschlossenes System, das nur ihn selbst als Quelle braucht.
+**KW3 · Wyker und die Presse** *(Medien)*
+- **Beteiligte:** Björn Wyker ↔ Der Lundharder Bote
+- **Woran sie hängt:** Er liefert zuverlässig etwas Zitierfähiges. Seine wöchentliche Kolumne heißt offiziell „Aus dem Kreistag“, inoffiziell „die Wyker-Ecke“.
+- **Stabilität:** Die Redaktion überlegt regelmäßig, die Kolumne einzustellen, und lässt es, weil sie mehr Leser hat als jede andere Berichterstattung aus dem Kreistag.
+- **Wirkung:** Er bleibt bekannter als alle, die im Kreistag die Arbeit machen.
 
-**Warum sie trotzdem gelesen wird** — nicht wegen fachlicher Substanz, sportlicher Sachkenntnis oder auch nur zuverlässiger Fakten (Ergebnisse sind gelegentlich falsch, Vereinsnamen vertauscht), sondern wegen der puren Erheiterung, mit welcher Ernsthaftigkeit er über Kreisliga-Handball schreibt, als wäre es die Bundesliga. Die Redaktion überlegt regelmäßig, sie einzustellen, lässt es aber, weil die Leserzahlen der Kolumne die jeder anderen Kreistagsberichterstattung übersteigen.
+**Die Pressekonferenzen.** Er lädt zu Themen ein, für die er weder Zuständigkeit noch Mandat noch Sachkenntnis hat: Hafenausbau, Schulpolitik, einmal die Trinkwasserqualität in einem Ort, den er nie besucht hatte. Mehrmals hat er eine zweite Pressekonferenz einberufen, um auf seine eigene erste zu antworten. Dazu kommen Spatenstiche, an denen er nicht beteiligt war, fremde Jubiläen und jährlich ein „Zwischenfazit zur Halbzeit der Wahlperiode“.
 
-**Wyker ↔ Reetumer SV 1904** — glühender Anhänger, Dauerkarte, kein Heimspiel verpasst. Der Verein spielt Regionalliga, unteres Tabellendrittel — Wyker sieht ihn „eigentlich" zwei Ligen höher, verhindert nach seiner Lesart nur durch Trainerfehler und Schiedsrichterentscheidungen. Legt Regeln bei jeder strittigen Szene abenteuerlich aus — stets so, dass die Schuld an der Niederlage bei irgendjemand anderem als der eigenen Mannschaft landet.
+**Die Kolumne.** Er schreibt über Kreisliga, Handball, das Wetter, gelegentlich Kreispolitik und meistens über sich. Als Quelle nennt er frühere Kolumnen, eigene Beiträge und eigene Pressekonferenzen. Ergebnisse stimmen nicht immer, Vereinsnamen sind manchmal vertauscht. Gelesen wird er, weil er über Kreisliga-Handball so ernst schreibt wie andere über die Bundesliga.
 
-**Wyker ↔ Trainer** — kommentiert jede Aufstellung, jede Auswechslung, jede taktische Entscheidung öffentlich, meist ungefragt und meist falsch. Der Trainer hat aufgehört, ihm zuzuhören, was Wyker als Bestätigung liest, dass er unbequeme Wahrheiten ausspricht.
+**Die Follower.** Er hat mehr davon als die Heimatfraktion Mitglieder und Wähler zusammen und führt das als Beleg für seine „Reichweite in die Bevölkerung“ an. Die meisten machen sich über die Fischbrötchen lustig. Alte Aussagen teilt er erneut, wenn sie sich zufällig als richtig herausstellen, die anderen Fälle erwähnt er nicht.
 
-**Wyker ↔ Kabine** — besucht nach Siegen gelegentlich die Kabine, um „seiner Mannschaft" zu gratulieren, obwohl ihn niemand darum gebeten hat und niemand es sich wünscht. Posiert für Fotos neben den Spielern — auf den Bildern ist den Gesichtern deutlich anzusehen, wie unangenehm ihnen die Situation ist. Die Fotos landen trotzdem regelmäßig auf seinen Social-Media-Kanälen.
+**Der Reetumer SV 1904.** Er hat eine Dauerkarte und verpasst kein Heimspiel. Die Herren stehen im unteren Tabellendrittel der Regionalliga, nach seiner Lesart gehören sie zwei Ligen höher, und schuld sind Trainer und Schiedsrichter. Der Trainer hört ihm nicht mehr zu, was Wyker als Bestätigung nimmt. Nach Siegen kommt er ungebeten in die Kabine und lässt sich mit den Spielern fotografieren, denen man ansieht, wie unangenehm es ihnen ist. Dass die Frauen in der 3. Liga und damit höher spielen, empfindet er als persönlichen Affront. In der Fraktion und bei Vereinsfreunden deutet er an, was er vom Frauenfußball hält; in der Kolumne kommt die Mannschaft so gut wie nie vor.
 
-**Wyker ↔ Frauenmannschaft** — der Reetumer SV 1904 hat auch eine Frauenmannschaft, die in der **3. Liga** spielt, deutlich höherklassig als die Herren. Wyker empfindet das als **persönlichen Affront**, nicht als Erfolg des Vereins — seiner festen Überzeugung nach können „Frauen eigentlich gar kein richtiges Fußball spielen", eine Position, die er nie öffentlich in dieser Deutlichkeit ausspricht, aber in der Fraktion und gegenüber Vereinsfreunden regelmäßig andeutet. Erwähnt die Erfolge der Frauenmannschaft in seiner Kolumne so gut wie nie, obwohl sie die höherklassigere Mannschaft des Vereins ist.
+### 2.4 · Die wirtschaftlichen Achsen
+
+**Wie Politik hier auf die Wirtschaft wirkt.** Der Kreis baut und unterhält die Straßen zwischen den Orten, erteilt Baugenehmigungen und wacht über Wasser und Naturschutz. Weil fast die halbe Kreisfläche geschützt ist, spüren Höfe, Häfen und Campingplätze eine Auflage zuerst. Eine gesperrte Kreisstraße trifft Lieferungen und Pendler noch am selben Tag.
+
+**KB1 · Hafen und Werft** *(rein wirtschaftlich)*
+- **Beteiligte:** Hafengesellschaft Norderhavn ↔ Werft Norderhavn
+- **Woran sie hängt:** Sie liegen auf demselben Gelände und sind nur auf dem Papier zwei Unternehmen.
+- **Stabilität:** untrennbar.
+- **Wirkung:** Wächst die Werft, wächst der Hafenbetrieb mit.
+
+**KB2 · Werft und Handwerk** *(Versorgung und Ausbildung)*
+- **Beteiligte:** Werft Norderhavn ↔ Handwerkskammer Lundharde
+- **Woran sie hängt:** Viele Betriebe, die Schiffe ausbauen und ausrüsten, sind Handwerksbetriebe aus beiden Städten. Dieselbe Kammer ordnet die Ausbildung.
+- **Stabilität:** die engste Verbindung der Wirtschaft im Kreis.
+- **Wirkung:** Aufträge der Werft kommen im Handwerk beider Städte an.
+
+**KB3 · Häfen und Politik** *(politisch vermittelt)*
+- **Beteiligte:** Werft Norderhavn → Torben Riewe; Hafengesellschaft Norderhavn → Torben Riewe
+- **Woran sie hängt:** Riewe ist in Nesborg für Häfen, Fähre und Verkehr zuständig.
+- **Stabilität:** eingespielt.
+- **Wirkung:** Wächst die Werft, landet das zuerst auf seinem Tisch und nicht im Rathaus allgemein.
+
+**KB4 · Dieselben Fachkräfte** *(Konkurrenz)*
+- **Beteiligte:** Kurbetrieb Nesborg ↔ Handwerkskammer Lundharde
+- **Woran sie hängt:** Beide suchen Leute für Elektro- und Sanitärtechnik, und der Kurbetrieb zahlt oft besser.
+- **Stabilität:** die Spannung nimmt zu.
+- **Wirkung:** Kleinere Handwerksbetriebe verlieren Personal.
+
+**KB5 · Schule und Kammer** *(Ausbildung)*
+- **Beteiligte:** Berufsbildende Schule Lundharde ↔ Handwerkskammer Lundharde
+- **Woran sie hängt:** Die Kammer sitzt im Prüfungsausschuss und bildet überbetrieblich aus, wo ein Betrieb nicht jede Fachrichtung abdeckt.
+- **Stabilität:** fest.
+- **Wirkung:** Auch kleine Betriebe können ausbilden.
+
+**KB6 · Das Gewerbegebiet an der B 1** *(Versorgung)*
+- **Beteiligte:** Gewerbegebiet Norderhavn → Werft Norderhavn; Gewerbegebiet Norderhavn → Kurbetrieb Nesborg
+- **Woran sie hängt:** Spediteure und Werkstätten dort beliefern fast alle, auch die zwanzig Höfe.
+- **Stabilität:** fest, ganz ohne eigene Vertretung in der Politik.
+- **Wirkung:** ein unscheinbarer Standort, den jeder braucht.
+
+**KB7 · Gäste und Patienten** *(rein wirtschaftlich)*
+- **Beteiligte:** Klinikum Reetum ↔ Kurbetrieb Nesborg
+- **Woran sie hängt:** Immer mehr Kurgäste kommen mit echten medizinischen Anliegen.
+- **Stabilität:** lose, aber wachsend; eine feste Verbindung gibt es nicht.
+- **Wirkung:** Der Kurbetrieb rückt näher an eine Gesundheitseinrichtung, ohne eine zu sein.
+
+**KB8 · Höfe und Wochenmärkte** *(Versorgung)*
+- **Beteiligte:** die zwanzig Höfe ↔ Wochenmärkte in Reetum und Nesborg
+- **Woran sie hängt:** Die Höfe liefern direkt und auf kurzem Weg.
+- **Stabilität:** fest.
+- **Wirkung:** Die Marktware kommt zum großen Teil aus dem Kreis.
+
+**KB9 · Forschung und Fischerei** *(rein wirtschaftlich)*
+- **Beteiligte:** Hochschule für Ozeanografie ↔ die Fischer
+- **Woran sie hängt:** Die Hochschule liefert den Fischern Daten zu den Beständen, die Fischer liefern Beobachtungen für die Forschung.
+- **Stabilität:** fest.
+- **Wirkung:** nützt beiden Seiten.
+
+**KB10 · Fischerei und Gäste** *(Konkurrenz)*
+- **Beteiligte:** Fischerkai im Yachthafen ↔ Kreuzfahrtgäste
+- **Woran sie hängt:** Der Fischerkai ist Arbeitsplatz und Sehenswürdigkeit zugleich.
+- **Stabilität:** wechselhaft.
+- **Wirkung:** Es gibt Ärger, wenn Gäste dort fotografieren, wo gerade gearbeitet wird.
+
+**KB11 · Die Familie von Ehrenfeld** *(Eigentum)*
+- **Beteiligte:** Konstantin von Ehrenfeld → Deichverband
+- **Woran sie hängt:** Die Familie verpachtet Land an mehrere der zwanzig Höfe und fördert einzelne Einrichtungen großzügig, etwa die DGzRS.
+- **Stabilität:** fest; die Familie ist alteingesessen.
+- **Wirkung:** Sie wirkt still im Hintergrund mit und tritt politisch nicht auf.
 
 ---
 
-# Reetum
+## 3 · Reetum
 
-## Der Ursprungsanker: die Wallgärten 2019
+### 3.1 · Die Akteure
 
-**2019** beschloss der Rat eine Machbarkeitsstudie für sechzig Wohnungen auf einem Teil der Kleingartenanlage am Wall. Nach Widerspruch des Kleingartenvereins und der Denkmalpflege wurde sie **2021 eingestellt**, ohne dass je darüber abgestimmt wurde.
+**Der Rat der Stadt** hat 39 Mitglieder und den Bürgermeister. Die Mehrheit der Ratssitze sind 20.
 
-Seither spricht niemand mehr offen über den Wall — aber jeder rechnet damit. Alle Spannungslinien der Reetumer Kommunalpolitik laufen auf dieses eine Verfahren zurück, das nie zu Ende geführt wurde.
-
----
-
-## Akteure
-
-### Stadt Reetum · Verwaltung
-
-| Person | Amt |
-|---|---|
-| **Moritz Bernstein (43)** | Bürgermeister |
-| **Ulrike Grönwold (49)** | Erste Stadträtin, Umwelt und Stadtentwicklung |
-| **Dr. Elke Steenkamp (56)** | Bauen und Denkmalpflege |
-| **Nils Radke (35)** | Mobilität |
-| **Frauke Jungclaus (44)** | Jugend, Familie und Schule |
-| **Ole Priel (51)** | Häfen und Wasser |
-| **Hauke Kassen (57)** | Kämmerei |
-| **Sabine Ordemann (45)** | Ordnung und Bürgeramt |
-| **Bente Salm (39)** | Kultur und Museen |
-| **Jörn Kalfack (52)** | Hafenverwaltung |
-| **Meike Volkert (47)** | Stadtwerke |
-
-**Rat der Stadt:** 39 Mitglieder und der Bürgermeister.
-
-| Fraktion | Sitze | Kern | Ausrichtung |
+| Fraktion | Sitze | Vorsitz | Ausrichtung |
 |---|---|---|---|
-| **Bürgerliste Reetum** | 15 | **Berndt Delfs (54)**, Fraktionsvorsitz — Verwaltungsprofil, sucht Ausgewogenheit; **Wenke Rickers (39)**, spricht für die Handwerkskammer | Verwaltungsnahe Mitte, sucht in jeder Sachfrage den Kompromiss, der am wenigsten Widerstand erzeugt — nicht den besten |
-| **Wählergemeinschaft Hafen und Marsch** | 12 | **Timm Hollmann (58)**, Fraktionsvorsitz, selbst Reeder; **Rieka Peper (44)**, Landwirtin aus der Marsch | Reine Interessenvertretung zweier Berufsgruppen (Hafen, Landwirtschaft), inhaltlich oft gespalten, wenn beide Interessen auseinanderlaufen |
-| **Grüne Liste** | 8 | **Dr. Halina Meinert (47)**, Fraktionsvorsitz, Meeresbiologin an der Hochschule; **Jost Klaassen (29)**, jüngstes Ratsmitglied, Fahrradaktivist | Umwelt- und Klimaschutz zuerst, wissenschaftlich argumentiert, wenig kompromissbereit bei Bauvorhaben |
-| **Burgerliste** | 4 | **Kevin Riecken (33)**, Fraktionsvorsitz, betreibt selbst einen Burgerladen im Speicherviertel. **Wird ständig mit der Bürgerliste verwechselt** — setzt sich tatsächlich für mehr Burger-Restaurants in der Stadt ein | Eine einzige Sachfrage (mehr Burger-Restaurants), keine erkennbare Position zu allem anderen |
+| **Bürgerliste Reetum** | 15 | **Berndt Delfs (54)** | Verwaltungsnahe Mitte; sucht den Kompromiss, der am wenigsten Widerstand erzeugt, auch wenn es nicht der beste ist |
+| **Wählergemeinschaft Hafen und Marsch** | 12 | **Timm Hollmann (58)** | Vertritt Hafen und Landwirtschaft; gespalten, wo die beiden Verschiedenes wollen |
+| **Grüne Liste** | 8 | **Dr. Halina Meinert (47)** | Umwelt- und Klimaschutz zuerst, wissenschaftlich begründet, bei Bauvorhaben wenig kompromissbereit |
+| **Burgerliste** | 4 | **Kevin Riecken (33)** | Mehr Burger-Restaurants in der Stadt; zu allem anderen keine erkennbare Position |
+| **zusammen** | **39** | | |
 
-### Aktive Beteiligte außerhalb der Verwaltung
+**Im Rat:**
 
-| Person | Beteiligung |
-|---|---|
-| **Dr. Reinhard Mauer (68)** | Denkmalschutzverein; außerhalb der Verwaltung, innerhalb jedes Verfahrens |
-| **Bruno Sprott (72)** | Kleingartenverein Am Wall; sitzt auf der einzigen freien Fläche |
-| **Jörg Terhoven (52)** | Anwalt für Bau- und Erbrecht; vertritt Bauherren gegen die Denkmalpflege |
-| **Propst Bernward Lührs (66)** | Hospitalstiftung St. Jürgen, Trägerin des Klinikums |
-| **Kalle Torgau (55)** und **Karin Reck (58)** | Reetumer SV 1904 und Turnerschaft; Nutzungsfragen im Wallstadion |
-| **Broder Fehn (59)** | Hafenmeister; entscheidet faktisch über Liegeplatzgebühren |
+| Name | Art | Rolle im Netz |
+|---|---|---|
+| **Berndt Delfs (54)** | Mandat | kommt aus einem Verwaltungsberuf und sucht Ausgewogenheit |
+| **Wenke Rickers (39)** | Mandat und Verband | Bürgerliste; Präsidentin der Handwerkskammer, **Doppelrolle** |
+| **Timm Hollmann (58)** | Mandat und Betrieb | Reeder, **Doppelrolle** |
+| **Rieka Peper (44)** | Mandat und Betrieb | Wählergemeinschaft Hafen und Marsch; Landwirtin aus der Marsch, **Doppelrolle** |
+| **Dr. Halina Meinert (47)** | Mandat | Meeresbiologin an der Hochschule |
+| **Jost Klaassen (29)** | Mandat | Grüne Liste; jüngstes Ratsmitglied, Fahrradaktivist |
+| **Kevin Riecken (33)** | Mandat und Betrieb | betreibt einen Burgerladen im Speicherviertel, **Doppelrolle** |
+
+**In der Verwaltung:**
+
+| Name | Art | Rolle im Netz |
+|---|---|---|
+| **Moritz Bernstein (43)** | Mandat und Amt | Bürgermeister; **Doppelrolle**, weil Rat und Verwaltung bei ihm zusammenlaufen |
+| **Ulrike Grönwold (49)** | Amt | Erste Stadträtin, Umwelt und Stadtentwicklung |
+| **Dr. Elke Steenkamp (56)** | Amt | Bauen und Denkmalpflege |
+| **Nils Radke (35)** | Amt | Mobilität |
+| **Frauke Jungclaus (44)** | Amt | Jugend, Familie und Schule |
+| **Ole Priel (51)** | Amt | Häfen und Wasser |
+| **Hauke Kassen (57)** | Amt | Kämmerei |
+| **Sabine Ordemann (45)** | Amt | Ordnung und Bürgeramt |
+| **Bente Salm (39)** | Amt | Kultur und Museen |
+| **Jörn Kalfack (52)** | Amt | Hafenverwaltung |
+| **Broder Fehn (59)** | Amt | Hafenmeister; entscheidet faktisch über die Liegeplatzgebühren |
+| **Meike Volkert (47)** | Betrieb | Stadtwerke |
+
+**Außerhalb von Rat und Verwaltung:**
+
+| Name | Art | Rolle im Netz |
+|---|---|---|
+| **Dr. Reinhard Mauer (68)** | Verband | Denkmalschutzverein; gehört nicht zur Verwaltung und ist an jedem Verfahren beteiligt |
+| **Bruno Sprott (72)** | Verband | Kleingartenverein Am Wall; sitzt auf der einzigen freien Fläche |
+| **Jörg Terhoven (52)** | Betrieb | Anwalt für Bau- und Erbrecht; vertritt Bauherren gegen die Denkmalpflege |
+| **Propst Bernward Lührs (66)** | Verband | Hospitalstiftung St. Jürgen, Trägerin des Klinikums |
+| **Kalle Torgau (55)** | Verband | Reetumer SV 1904 |
+| **Karin Reck (58)** | Verband | Turnerschaft Reetum |
+| **Marion Callsen (51)** | Betrieb | Wohnungsbaugesellschaft Lundharde, getragen von beiden Städten, rund 1.100 Wohnungen |
+
+### 3.2 · Der Ursprungsanker: die Wallgärten
+
+- **Datum:** 2019 bis 2021.
+- **Was geschehen ist:** Der Rat beschloss 2019 eine Machbarkeitsstudie für sechzig Wohnungen auf einem Teil der Kleingärten am Wall. Nach dem Widerspruch von Kleingartenverein und Denkmalpflege wurde sie 2021 eingestellt, ohne dass über das Vorhaben je abgestimmt wurde.
+- **Wer beteiligt war:** Die Bürgerliste brachte die Studie mit knapper Mehrheit der eigenen Fraktion ein; Delfs war ein umstrittener Bau lieber als ein Grundstück, auf dem nichts geschieht. Die Grüne Liste stand von Anfang an dagegen, und Halina Meinert lieferte die Gutachten, mit denen Elke Steenkamp die Studie einstellte. Die Wählergemeinschaft war gespalten: der Hafen dafür, die Marsch dagegen, auch deshalb kam es nie zur Abstimmung. Die Burgerliste saß noch nicht im Rat.
+- **Was seither offen ist:** Niemand spricht mehr offen über den Wall, aber jeder rechnet damit. Fast alle Spannungen in der Reetumer Politik gehen auf dieses Verfahren zurück.
+
+### 3.3 · Die politischen Achsen
+
+#### Die Gremienachsen
+
+**Wie sich Mehrheiten bilden.** Mit der Bürgerliste (15 Sitze) genügt eine der beiden anderen großen Fraktionen, die Wählergemeinschaft (12 Sitze) oder die Grüne Liste (8 Sitze). Mit der Burgerliste allein fehlt ihr eine Stimme zu 20. Ohne die Bürgerliste kommen Wählergemeinschaft und Grüne Liste zusammen genau auf 20.
+
+**RG1 · Bürgerliste und Grüne Liste**
+- **Beteiligte:** Berndt Delfs ↔ Dr. Halina Meinert
+- **Woran sie hängt:** an den Wallgärten.
+- **Stabilität:** fest; der Streit setzt sich seither in fast jeder anderen Sachfrage fort.
+- **Wirkung:** die eigentliche Feindschaft im Rat.
+
+**RG2 · Hafen und Marsch**
+- **Beteiligte:** Timm Hollmann ↔ Rieka Peper
+- **Woran sie hängt:** Er ist Reeder, sie Landwirtin. Bei den Wallgärten wollte der Hafen Wohnungen in der Nähe, die Marsch sah keinen Nutzen für die Landwirtschaft.
+- **Stabilität:** hält, solange die Interessen nicht auseinanderlaufen.
+- **Wirkung:** Auf die zwölf Stimmen der Wählergemeinschaft kann niemand fest zählen.
+
+**RG3 · Bürgerliste und Burgerliste**
+- **Beteiligte:** Berndt Delfs ↔ Kevin Riecken
+- **Woran sie hängt:** an einem einzigen Buchstaben. Delfs korrigiert Journalisten inzwischen, bevor die Frage fertig gestellt ist, und sein Ernst macht die Sache nur komischer. Riecken findet es lustig und lässt ihn gewähren.
+- **Stabilität:** dauerhaft.
+- **Wirkung:** Zu den Wallgärten hat Riecken sich nie geäußert, was ihm die anderen Fraktionen als Feigheit auslegen.
+
+**RG4 · Die Bürgerliste und die Verwaltung**
+- **Beteiligte:** Berndt Delfs ↔ Moritz Bernstein; Berndt Delfs ↔ Ulrike Grönwold
+- **Woran sie hängt:** Delfs kommt selbst aus einem Verwaltungsberuf.
+- **Stabilität:** *stärker als* jede andere Achse zwischen Fraktion und Verwaltung.
+- **Wirkung:** Die Bürgerliste trägt die Verwaltung zuverlässig.
+
+**RG5 · Die Wählergemeinschaft und die Häfen**
+- **Beteiligte:** Timm Hollmann ↔ Ole Priel
+- **Woran sie hängt:** Priels Arbeit betrifft unmittelbar die Wähler der Wählergemeinschaft.
+- **Stabilität:** fest.
+- **Wirkung:** Sie ist im Rat seine verlässlichste Stimme.
+
+#### Die Verwaltungsachsen
+
+**RV1 · Der Bürgermeister und die Erste Stadträtin**
+- **Beteiligte:** Moritz Bernstein ↔ Ulrike Grönwold
+- **Woran sie hängt:** Er gibt drei Ziele vor, sie soll sie in Pläne übersetzen. Beide wissen, dass es nicht geht, und arbeiten trotzdem weiter.
+- **Stabilität:** *stärker als* jede andere Verbindung in der Verwaltung.
+- **Wirkung:** Aus dieser Achse kommen die Bebauungspläne der Stadt.
+
+**RV2 · Der Weg über die Denkmalpflege**
+- **Beteiligte:** Ulrike Grönwold → Dr. Elke Steenkamp; Moritz Bernstein → Dr. Elke Steenkamp
+- **Woran sie hängt:** Beide brauchen ihre Zustimmung, und sie gibt sie selten. Umgekehrt braucht sie niemanden.
+- **Stabilität:** einseitig und fest. Bernstein meidet den direkten Weg, seine Achse ist *schwächer als* die von Grönwold.
+- **Wirkung:** blockiert Umbauten und Neubauten in der Altstadt.
+
+**RV3 · Denkmalpflege und Denkmalschutzverein**
+- **Beteiligte:** Dr. Elke Steenkamp ↔ Dr. Reinhard Mauer
+- **Woran sie hängt:** Sie sind fachlich einig, ohne je verabredet zu sein.
+- **Stabilität:** fest.
+- **Wirkung:** Wenn das Amt ablehnt, hat der Verein meist schon geschrieben.
+
+**RV4 · Der Anwalt der Bauherren**
+- **Beteiligte:** Jörg Terhoven ↔ Dr. Elke Steenkamp; Jörg Terhoven → Moritz Bernstein
+- **Woran sie hängt:** Er vertritt Mandanten gegen die Stadt. Steenkamp kennt er seit dem Studium, er nennt sie beim Vornamen, sie ihn nicht.
+- **Stabilität:** respektvoll. Bernstein wählt er trotzdem.
+- **Wirkung:** Strittige Auflagen landen vor Gericht.
+
+**RV5 · Die Kleingärtner**
+- **Beteiligte:** Bruno Sprott → Moritz Bernstein; Bruno Sprott ↔ Dr. Reinhard Mauer
+- **Woran sie hängt:** an den Wallgärten. Das Zweckbündnis mit Mauer halten beide für beendet, und keiner hat es aufgekündigt.
+- **Stabilität:** seit 2019.
+- **Wirkung:** Sprott beobachtet das Rathaus genauer als jeder andere und meldet sich, wenn sich am Wall etwas rührt.
+
+**RV6 · Der Engpass in Nordhörn**
+- **Beteiligte:** Nils Radke → Frauke Jungclaus
+- **Woran sie hängt:** Beide arbeiten am selben Engpass, aus zwei Richtungen.
+- **Stabilität:** offen.
+- **Wirkung:** Sie trägt die Folgen, er hat die Werkzeuge.
+
+**RV7 · Der Haushalt**
+- **Beteiligte:** Hauke Kassen → Moritz Bernstein; Hauke Kassen → Ulrike Grönwold
+- **Woran sie hängt:** Die Kämmerei sagt allen Ämtern, was geht.
+- **Stabilität:** einseitig, aber wirksam.
+- **Wirkung:** begrenzt jedes Vorhaben.
+
+**RV8 · Das Wallstadion**
+- **Beteiligte:** Kalle Torgau ↔ Karin Reck
+- **Woran sie hängt:** Sie verhandeln jedes Jahr neu, wer die Anlagen wann nutzt.
+- **Stabilität:** jährlich.
+- **Wirkung:** Das gemeinsame Sportfest im Juli ist das Ergebnis.
+
+### 3.4 · Die wirtschaftlichen Achsen
+
+**Wie Politik hier auf die Wirtschaft wirkt.** In der ummauerten Altstadt gibt es keine Baulücken. Jede Auflage der Denkmalpflege entscheidet mit, ob ein Haus umgebaut wird und was das kostet, und das spüren Handwerker und Vermieter gleichermaßen. Liegeplatzgebühren treffen sofort alle, die am Kai arbeiten.
+
+**RW1 · Das Handwerk im Rat** *(politisch vermittelt)*
+- **Beteiligte:** Handwerkskammer Lundharde ↔ Wenke Rickers
+- **Woran sie hängt:** Die Präsidentin sitzt selbst im Rat und spricht dort ausdrücklich für die Kammer.
+- **Stabilität:** fest. Im Kreis gilt die Doppelrolle als Vorteil.
+- **Wirkung:** Anliegen des Handwerks erreichen die Politik ohne Umweg über Verbände oder Anhörungen.
+
+**RW2 · Die Liegeplätze der Fischer** *(politisch vermittelt)*
+- **Beteiligte:** Broder Fehn → Jörn Kalfack
+- **Woran sie hängt:** Fehn nimmt von den Fischerbooten weniger, als die Gebührenordnung vorsieht. Kalfack hat es nie geprüft.
+- **Stabilität:** hält nur, weil nie darüber gesprochen wird.
+- **Wirkung:** Die Fischer zahlen weniger, als sie müssten.
+
+**RW3 · Wohnungen am Wall** *(Eigentum)*
+- **Beteiligte:** Marion Callsen → Moritz Bernstein; Marion Callsen ↔ Bruno Sprott
+- **Woran sie hängt:** Bernstein will mehr bezahlbare Wohnungen. Die Wohnungsbaugesellschaft hat mehrfach Flächen am Wallgrünzug vorgeschlagen und trifft dort auf Denkmalschutz und Kleingärtner.
+- **Stabilität:** festgefahren.
+- **Wirkung:** Bisher sind alle Vorschläge gescheitert.
 
 ---
 
-## Die Achsen
+## 4 · Nesborg
 
-### Die Fraktionsachsen und die Wallgärten-Frage
+### 4.1 · Die Akteure
 
-**Delfs → Wallgärten, treibende Kraft** — Die Bürgerliste brachte die Machbarkeitsstudie 2019 ein, mit knapper Mehrheit der eigenen Fraktion. Delfs' „Ausgewogenheit" bedeutete hier: lieber ein umstrittenes Bauprojekt als ein leerstehendes Grundstück.
+**Der Rat der Stadt** hat 33 Mitglieder und die Bürgermeisterin. Die Mehrheit der Ratssitze sind 17.
 
-**Meinert ↔ Wallgärten, schärfste Gegnerin** — Die Grüne Liste stand von Anfang an dagegen, gemeinsam mit dem Kleingartenverein und der Denkmalpflege. Meinert lieferte die fachlichen Gutachten, die Steenkamp 2021 nutzte, um die Studie einzustellen.
-
-**Hollmann ↔ Wallgärten, uneinheitlich** — Die Wählergemeinschaft Hafen und Marsch stimmte gespalten: die Hafenseite dafür (mehr Wohnraum nah am Hafen), die Marsch-Seite dagegen (Peper sah keinen Nutzen für die Landwirtschaft). Genau diese Spaltung ist mit ein Grund, warum es nie zur Abstimmung kam.
-
-**Riecken ↔ Wallgärten, keine Position** — 2019 saß die Burgerliste noch nicht im Rat. Riecken hat sich seither nie öffentlich dazu geäußert, was ihm von den anderen Fraktionen als Feigheit ausgelegt wird.
-
-**Delfs ↔ Meinert** — die eigentliche Fraktionsfeindschaft im Rat, direkte Fortsetzung der Wallgärten-Frage in fast jeder anderen Sachfrage seither.
-
-**Meinert ↔ Kock** (Kreistags-Naturschutzfraktion) — keine formale Verbindung, aber dieselbe Grundhaltung. Meinert zitiert Kocks Gutachten, wenn es ihr nützt, ohne dass beide je zusammengearbeitet hätten.
-
-**Delfs ↔ Bernstein/Grönwold** — die Bürgerliste trägt die Verwaltung zuverlässig, weil Delfs selbst aus einem Verwaltungsberuf kommt. *Stärker als* jede andere Fraktion-Verwaltungs-Achse.
-
-**Hollmann ↔ Priel** (Häfen und Wasser) — die Wählergemeinschaft ist Priels verlässlichste Stimme im Rat, weil seine Dezernatsarbeit direkt ihre Wähler betrifft.
-
-**Delfs ↔ Riecken, die Verwechslung** — Bürgerliste und Burgerliste, ständig durcheinandergebracht, obwohl Delfs' Verwaltungsprofil und Riecken Burgerladen kaum unterschiedlicher sein könnten. Delfs nimmt das keineswegs amüsiert — er korrigiert Journalisten inzwischen automatisch, noch bevor die Frage fertig gestellt ist, mit einer Ernsthaftigkeit, die die Sache nur noch komischer macht. Riecken selbst findet es dagegen längst lustig und lässt Delfs gewähren.
-
-### Die Verwaltungsachsen
-
-**Bernstein ↔ Grönwold** — die engste Verbindung im Netz. Er gibt drei Ziele vor, sie soll sie in Pläne übersetzen. Beide wissen, dass es nicht geht, und arbeiten trotzdem weiter. *Stärker als* jede andere Verbindung in der Verwaltung.
-
-**Grönwold → Steenkamp** — Grönwold braucht Zustimmung, Steenkamp gibt sie selten. Einseitig gerichtet: Steenkamp braucht Grönwold nicht.
-
-**Bernstein → Steenkamp** — dieselbe Richtung, aber *schwächer als* die Achse über Grönwold, weil Bernstein den direkten Weg meidet.
-
-**Steenkamp ↔ Mauer** — fachlich einig, ohne je verabredet zu sein. Wenn die Denkmalpflege ablehnt, hat der Verein meist schon geschrieben.
-
-**Terhoven ↔ Steenkamp** — kennen sich seit dem Studium, stehen beruflich gegeneinander, respektieren einander. Er nennt sie beim Vornamen, sie ihn nicht.
-
-**Terhoven → Bernstein** — vertritt regelmäßig Mandanten gegen die Stadt und wählt sie trotzdem.
-
-**Sprott → Bernstein** — seit 2019 der wachsamste Beobachter im Netz. Er wendet sich an Bernstein, nicht umgekehrt.
-
-**Sprott ↔ Mauer** — Zweckbündnis aus dem Wallgärten-Verfahren, das beide für beendet halten und keiner aufgekündigt hat.
-
-**Radke → Jungclaus** — beide arbeiten am selben Nordhörner Engpass, aus zwei Richtungen. Sie trägt die Folgen, er hat die Werkzeuge.
-
-**Michels ↔ Bernstein** — Kreis und Stadt in einem Gebäudeabstand von hundert Metern. Höflich, sachlich, mit unterschiedlichen Kassen. *Schwächer als* das Verhältnis innerhalb der Stadtverwaltung.
-
-**Kassen → alle** — die Kämmerei sagt, was geht. Einseitig, aber wirksam.
-
-**Torgau ↔ Reck** — jährliche Verhandlung über die Anlagen im Wallstadion; das gemeinsame Sportfest im Juli ist das Ergebnis.
-
-**Fehn → Kalfack** — Fehn nimmt von den Fischerbooten weniger, als die Gebührenordnung vorsieht. Kalfack hat es nie geprüft. Eine politische Beziehung, die nur deshalb funktioniert, weil sie nie besprochen wurde.
-
----
-
-# Nesborg
-
-## Der Ursprungsanker: die Ferienwohnungsfrage
-
-Anders als in Reetum ist es kein abgebrochenes Verfahren, sondern eines, das **nie begonnen wurde**.
-
-Auf der **Domhalbinsel ist jede vierte Wohnung eine Ferienwohnung**, stadtweit rund 900 von 14.600. Wer dort ein Haus erbt und nicht selbst einzieht, verdient in acht Sommerwochen mehr als mit einem Jahr Dauermiete.
-
-Eine **Beschränkung der Ferienvermietung** wäre rechtlich möglich. Sie träfe genau die Eigentümer, die den Erhalt der denkmalgeschützten Häuser bezahlen — und genau die Gäste, von denen die Stadt lebt. Seit Jahren spricht der Rat darüber und beschließt nichts.
-
-**Die Stadt lebt vom Kurbetrieb und leidet unter ihm.** Das ist die Grundspannung, auf die in Nesborg alles zurücklaufen kann.
-
----
-
-## Akteure
-
-### Stadt Nesborg · Verwaltung
-
-| Person | Amt |
-|---|---|
-| **Hanne Wittrock (54)** | Bürgermeisterin |
-| **Bernd Kollmorgen (58)** | Erster Stadtrat, Kämmerei |
-| **Dr. Susanne Brandt-Lürssen (51)** | Bauen und Denkmalpflege |
-| **Ole Behrmann (46)** | Kur und Tourismus |
-| **Marit Hagedorn (39)** | Stadtentwicklung und Umwelt |
-| **Klaas Wiechert (49)** | Ordnung und Bürgeramt, zugleich **BvE** |
-| **Stefanie Sonnenberg (43)** | Jugend, Familie und Schule |
-| **Torben Riewe (52)** | Häfen, Fähre und Verkehr |
-| **Marlies Kamp (56)** | Stadtwerke |
-| **Jonas Ahrend (35)** | Kultur |
-
-**Rat der Stadt:** 33 Mitglieder und die Bürgermeisterin.
-
-| Fraktion | Sitze | Kern | Ausrichtung |
+| Fraktion | Sitze | Vorsitz | Ausrichtung |
 |---|---|---|---|
-| **Bürgerliste Nesborg** | 12 | **Hauke Martens (55)**, Fraktionsvorsitz; **Silja Lammers (42)** | Vertritt die Wohnbevölkerung gegen die Verdrängung durch Tourismus — bei fast jeder Sachfrage die Bewohnerperspektive zuerst |
-| **Wählergemeinschaft Kur und Stadt** | 10 | **Christel Wandschneider (60)**, Fraktionsvorsitz, aus dem Kurbetrieb; **Norwin Ohl (37)** | Vertritt den Kurbetrieb und seine wirtschaftliche Logik — Tourismus finanziert den Erhalt der Stadt, deshalb Vorrang vor Wohnbevölkerungsinteressen |
-| **Dänische Liste** | 7 | **Mette Lorentzen (49)**, Fraktionsvorsitz, vertritt die dänische Minderheit; **Jesper Holm (34)** | Vertritt die dänische Minderheit gezielt, sonst fallweise ohne feste Linie — Verhandlungsmacht statt Ideologie |
-| **Dominoliste** | 4 | **Rudi Tiedemann (44)**, Fraktionsvorsitz. **Wird ständig mit dem Dom verwechselt** — tatsächlich reine Interessenvertretung für Dominospieler: Skatrunden im Rathauskeller, ein jährlicher Dominotag im Kurpark, ein Antrag auf öffentliche Dominotische Am Sande | Eine einzige Sachfrage (Dominospiel-Infrastruktur), keine erkennbare Position zu allem anderen |
+| **Bürgerliste Nesborg** | 12 | **Hauke Martens (55)** | Vertritt die Bewohner gegen die Verdrängung durch den Tourismus |
+| **Wählergemeinschaft Kur und Stadt** | 10 | **Christel Wandschneider (60)** | Tourismus bezahlt den Erhalt der Stadt und geht deshalb vor |
+| **Dänische Liste** | 7 | **Mette Lorentzen (49)** | Vertritt die dänische Minderheit, sonst von Fall zu Fall ohne feste Linie |
+| **Dominoliste** | 4 | **Rudi Tiedemann (44)** | Vertritt die Dominospieler: ein jährlicher Dominotag im Kurpark, öffentliche Dominotische Am Sande; zu allem anderen keine erkennbare Position |
+| **zusammen** | **33** | | |
 
-### Bistum und Stift
+**Im Rat:**
 
-| Person | Rolle |
-|---|---|
-| **Bischof Konrad Steinkamp (63)** | Bistum Nesborg |
-| **Dompropst Ansgar Kirchhoff (57)** | Domkapitel |
+| Name | Art | Rolle im Netz |
+|---|---|---|
+| **Hauke Martens (55)** | Mandat | bringt die Ferienwohnungen in fast jeder Ratssitzung zur Sprache |
+| **Silja Lammers (42)** | Mandat | Bürgerliste Nesborg |
+| **Christel Wandschneider (60)** | Mandat und Betrieb | kommt aus dem Kurbetrieb, **Doppelrolle** |
+| **Norwin Ohl (37)** | Mandat | Wählergemeinschaft Kur und Stadt |
+| **Mette Lorentzen (49)** | Mandat | entscheidet bei knappen Abstimmungen oft mit |
+| **Jesper Holm (34)** | Mandat | Dänische Liste |
+| **Rudi Tiedemann (44)** | Mandat | veranstaltet Skatrunden im Rathauskeller |
 
-### Aktive Beteiligte außerhalb der Verwaltung
+**In der Verwaltung:**
 
-| Person | Beteiligung |
-|---|---|
-| **Kathrin Fiedler (46)** | Nesborger HV; die Arena ist gebaut, aber nicht abbezahlt |
-| **Manuela Albrecht (57)** | Kurverein; vertritt auch die auswärtigen Mitglieder |
-| **Nadine Köster (45)** | Leitung der Rettungswache |
-| **Kirsten Dircksen (47)** | Wehrführerin |
-| **Gunnar Eckert (66)** | Heimatverein; äußert sich zu jedem Bauvorhaben auf der Halbinsel |
+| Name | Art | Rolle im Netz |
+|---|---|---|
+| **Hanne Wittrock (54)** | Mandat und Amt | Bürgermeisterin; **Doppelrolle**, weil Rat und Verwaltung bei ihr zusammenlaufen |
+| **Bernd Kollmorgen (58)** | Amt | Erster Stadtrat, Kämmerei |
+| **Dr. Susanne Brandt-Lürssen (51)** | Amt | Bauen und Denkmalpflege |
+| **Ole Behrmann (46)** | Amt | Kur und Tourismus |
+| **Marit Hagedorn (39)** | Amt | Stadtentwicklung und Umwelt |
+| **Klaas Wiechert (49)** | Amt | Ordnung und Bürgeramt, zugleich **BvE** |
+| **Stefanie Sonnenberg (43)** | Amt | Jugend, Familie und Schule |
+| **Torben Riewe (52)** | Mandat und Amt | Häfen, Fähre und Verkehr; im Kreistag Vorsitz der Fortschrittsfraktion, **Doppelrolle** |
+| **Jonas Ahrend (35)** | Amt | Kultur |
+| **Marlies Kamp (56)** | Betrieb | Stadtwerke |
+
+**Außerhalb von Rat und Verwaltung:**
+
+| Name | Art | Rolle im Netz |
+|---|---|---|
+| **Bischof Konrad Steinkamp (63)** | Amt und Eigentum | Bistum Nesborg |
+| **Dompropst Ansgar Kirchhoff (57)** | Amt | Domkapitel |
+| **Kurbetrieb Nesborg** | Betrieb | rund 430 Beschäftigte |
+| **Kathrin Fiedler (46)** | Verband | Nesborger HV; die Arena ist gebaut, aber nicht abbezahlt |
+| **Manuela Albrecht (57)** | Verband | Kurverein; spricht auch für die auswärtigen Mitglieder |
+| **Nadine Köster (45)** | Amt | Leiterin der Rettungswache |
+| **Kirsten Dircksen (47)** | Amt | Wehrführerin |
+| **Gunnar Eckert (66)** | Verband | Heimatverein; äußert sich zu jedem Bauvorhaben auf der Halbinsel |
+
+### 4.2 · Der Ursprungsanker: die Ferienwohnungen
+
+- **Datum:** keines. Das Verfahren wurde nie begonnen.
+- **Was geschehen ist:** Auf der Domhalbinsel ist jede vierte Wohnung eine Ferienwohnung, in der ganzen Stadt sind es rund 900 von 14.600. Wer dort ein Haus erbt und nicht selbst einzieht, verdient in acht Sommerwochen mehr als mit einem Jahr Dauermiete. Eine Beschränkung wäre rechtlich möglich. Sie träfe die Eigentümer, die den Erhalt der denkmalgeschützten Häuser bezahlen, und die Gäste, von denen die Stadt lebt.
+- **Wer beteiligt ist:** Hauke Martens ist für die Beschränkung, Christel Wandschneider dagegen. Die Dänische Liste hat sich nie festgelegt, obwohl die dänische Minderheit überwiegend in den am stärksten betroffenen Vierteln lebt. Die Dominoliste hat auch hierzu keine Position.
+- **Was seither offen ist:** Seit Jahren spricht der Rat darüber und beschließt nichts.
+
+### 4.3 · Die politischen Achsen
+
+#### Die Gremienachsen
+
+**Wie sich Mehrheiten bilden.** Bürgerliste (12 Sitze) und Wählergemeinschaft (10 Sitze) hätten zusammen eine Mehrheit, stehen aber fast immer gegeneinander. Damit kommt es auf die Dänische Liste (7 Sitze) an: Mit der Bürgerliste sind es 19 Stimmen, mit der Wählergemeinschaft genau 17. Die vier Stimmen der Dominoliste reichen keiner der beiden.
+
+**NG1 · Bewohner gegen Kurbetrieb**
+- **Beteiligte:** Hauke Martens ↔ Christel Wandschneider
+- **Woran sie hängt:** an den Ferienwohnungen und an allem, was damit zusammenhängt: Verkehrsberuhigung, Parkgebühren, Ladenöffnungszeiten.
+- **Stabilität:** *stärker als* jede andere Achse im Rat.
+- **Wirkung:** Aus diesem Gegensatz entsteht fast jede Debatte.
+
+**NG2 · Die Dänische Liste**
+- **Beteiligte:** Mette Lorentzen ↔ Hauke Martens; Mette Lorentzen ↔ Christel Wandschneider
+- **Woran sie hängt:** Sie stimmt mit dem, dessen Antrag der dänischen Minderheit am wenigsten schadet.
+- **Stabilität:** wechselnd, ohne feste Koalition.
+- **Wirkung:** gibt ihr Gewicht bei knappen Abstimmungen.
+
+**NG3 · Domino und Dom**
+- **Beteiligte:** Rudi Tiedemann ↔ Dompropst Ansgar Kirchhoff
+- **Woran sie hängt:** Dominoliste und Domkapitel werden verwechselt, bei der Post, bei Presseterminen und einmal bei der Einladung zur Bischofsvisite.
+- **Stabilität:** herzlich. Anders als in Reetum nimmt es keiner von beiden ernst.
+- **Wirkung:** Bei Stadtempfängen machen sie daraus gemeinsame Witze, und das verwirrt alle, die an einen echten Fehler glauben.
+
+**NG4 · Die Nachsicht der Bürgermeisterin**
+- **Beteiligte:** Hanne Wittrock → Rudi Tiedemann
+- **Woran sie hängt:** Von der Dominoliste kommt nie echter Widerstand.
+- **Stabilität:** fest.
+- **Wirkung:** Die anderen drei Fraktionen haben es bemerkt und nehmen es leise übel.
+
+**NG5 · Kur und Stadt mit dem Tourismusamt**
+- **Beteiligte:** Christel Wandschneider ↔ Ole Behrmann
+- **Woran sie hängt:** Bei den Ferienwohnungen ziehen beide am selben Strang.
+- **Stabilität:** die verlässlichste Achse zwischen Fraktion und Verwaltung.
+- **Wirkung:** blockiert die Beschränkung.
+
+**NG6 · Argumente für Wohnraum**
+- **Beteiligte:** Hauke Martens ↔ Marit Hagedorn
+- **Woran sie hängt:** Sie braucht Argumente für Wohnraum, und er liefert sie.
+- **Stabilität:** zuverlässig, ohne dass die beiden sich je abgesprochen hätten.
+- **Wirkung:** Das Thema kommt in fast jeder Ratssitzung wieder auf.
+
+#### Die Verwaltungsachsen
+
+**NV1 · Die Bürgermeisterin und der Kämmerer**
+- **Beteiligte:** Hanne Wittrock ↔ Bernd Kollmorgen
+- **Woran sie hängt:** Sie will gestalten, er sagt, was geht. Wittrock kam vor neun Jahren aus der Kreisverwaltung und weiß, wie Haushalte funktionieren.
+- **Stabilität:** *stärker als* das Verhältnis von Bernstein und Kassen in Reetum.
+- **Wirkung:** Der Haushalt ist hier kein Streit zwischen zwei Lagern.
+
+**NV2 · Denkmal und Tourismus**
+- **Beteiligte:** Dr. Susanne Brandt-Lürssen ↔ Ole Behrmann
+- **Woran sie hängt:** Sie arbeiten an denselben Gebäuden aus zwei Richtungen und brauchen beide die Eigentümer, die den Erhalt bezahlen.
+- **Stabilität:** bei den Ferienwohnungen einig.
+- **Wirkung:** das Gegenteil von Reetum, wo Denkmalpflege und Stadtentwicklung gegeneinander stehen.
+
+**NV3 · Allein gegen zwei**
+- **Beteiligte:** Marit Hagedorn → Dr. Susanne Brandt-Lürssen; Marit Hagedorn → Ole Behrmann
+- **Woran sie hängt:** Die Stadtentwicklung braucht Wohnraum.
+- **Stabilität:** einseitig; die beiden anderen brauchen sie nicht.
+- **Wirkung:** Mit dem Wunsch nach mehr Wohnraum steht sie in der Verwaltung allein.
+
+**NV4 · Die autofreie Halbinsel**
+- **Beteiligte:** Klaas Wiechert → Domhalbinsel
+- **Woran sie hängt:** Er erteilt die Ausnahmegenehmigungen.
+- **Stabilität:** täglicher Ärger.
+- **Wirkung:** Jede einzelne Genehmigung wird beobachtet.
+
+**NV5 · Stadt und Bistum**
+- **Beteiligte:** Bischof Konrad Steinkamp ↔ Hanne Wittrock
+- **Woran sie hängt:** Seit 1937 sind sie getrennt: Der Domhof kam zum Kreis, die Sole ging an die Stadt, Bistum und Stift bestehen fort.
+- **Stabilität:** höflich und mit getrennten Kassen, *schwächer als* jede Verbindung innerhalb der Verwaltung.
+- **Wirkung:** Trotzdem bestimmt kein anderes Verhältnis das Stadtbild so sehr.
+
+**NV6 · Rettungswache und Rathaus**
+- **Beteiligte:** Nadine Köster → Hanne Wittrock
+- **Woran sie hängt:** Köster hat vor sechs Jahren durchgesetzt, dass die Rettungswache im Feuerwehrhaus bleibt und nicht an den Stadtrand zieht. Offiziell ging es um die Fahrzeit über die Herrenbrücke.
+- **Stabilität:** entschieden.
+- **Wirkung:** Wehr und Rettungsdienst sitzen weiter unter einem Dach.
+
+**NV7 · Der Heimatverein und das Bauamt**
+- **Beteiligte:** Gunnar Eckert → Dr. Susanne Brandt-Lürssen
+- **Woran sie hängt:** Er äußert sich zu jedem Bauvorhaben auf der Halbinsel, ob gefragt oder nicht.
+- **Stabilität:** fest.
+- **Wirkung:** Sie liest es, weil er meistens recht hat.
+
+**NV8 · Die Wehrführerin und ihre Vorgesetzten**
+- **Beteiligte:** Kirsten Dircksen → Klaas Wiechert; Detlev Sierk → Kirsten Dircksen
+- **Woran sie hängt:** Sie geht bei großen Einsätzen mit hinein, statt draußen zu stehen.
+- **Stabilität:** mit Wiechert dienstlich klar geregelt, persönlich spröde.
+- **Wirkung:** Kreisbrandmeister Sierk hat es ihr zweimal schriftlich untersagt. Angerufen hat er nie.
+
+### 4.4 · Die wirtschaftlichen Achsen
+
+**Wie Politik hier auf die Wirtschaft wirkt.** Parkgebühren, Ladenöffnungszeiten und Verkehrsberuhigung entscheiden mit, wie viele Gäste kommen und wie lange sie bleiben. Hotels, Läden und Gastronomie spüren das noch in derselben Saison. Eine Beschränkung der Ferienwohnungen träfe zusätzlich die Handwerker, die von der Pflege der alten Häuser leben.
+
+**NW1 · Der Kurbetrieb im Rat** *(politisch vermittelt)*
+- **Beteiligte:** Kurbetrieb Nesborg ↔ Christel Wandschneider
+- **Woran sie hängt:** Sie kommt selbst aus dem Kurbetrieb.
+- **Stabilität:** fest.
+- **Wirkung:** Ihre Fraktion vertritt dessen wirtschaftliche Sicht unmittelbar im Rat.
+
+**NW2 · Die Arena** *(politisch vermittelt)*
+- **Beteiligte:** Kathrin Fiedler → Bernd Kollmorgen
+- **Woran sie hängt:** an der Arena von 2016, die nicht abbezahlt ist.
+- **Stabilität:** einseitig; sie braucht ihn jedes Jahr wieder, er sie nicht.
+- **Wirkung:** Der Handballverein hängt am Haushalt der Stadt.
+
+**NW3 · Eine Stimme ohne Wähler** *(politisch vermittelt)*
+- **Beteiligte:** Manuela Albrecht → Ole Behrmann
+- **Woran sie hängt:** Die Hälfte der Mitglieder des Kurvereins lebt auswärts und darf hier nicht wählen.
+- **Stabilität:** fest.
+- **Wirkung:** Behrmann hört zu, weil sie zahlen.
+
+**NW4 · Fähre und Yachthafen** *(politisch vermittelt)*
+- **Beteiligte:** Torben Riewe ↔ Bernd Kollmorgen
+- **Woran sie hängt:** Beide kosten Geld und bringen welches.
+- **Stabilität:** Welche Seite überwiegt, wird jedes Jahr neu gerechnet.
+- **Wirkung:** entscheidet, was in Fähre und Hafen gesteckt wird.
 
 ---
 
-## Die Achsen
+## 5 · Zwischen den Ebenen
 
-### Die Fraktionsachsen und die Ferienwohnungsfrage
+**Z1 · Kerstin Michels ↔ Moritz Bernstein**
+- Kreis und Stadt Reetum arbeiten hundert Meter voneinander entfernt am selben Markt, höflich, sachlich und mit getrennten Kassen.
+- *Schwächer als* die Verbindungen innerhalb der Stadtverwaltung.
 
-**Martens → Ferienwohnungsfrage, für Beschränkung** — Die Bürgerliste vertritt die Bewohner, die aus ihren Vierteln verdrängt werden, wenn Nachbarhäuser zu Ferienwohnungen werden. Martens bringt das Thema fast jede Ratssitzung erneut ein.
+**Z2 · Kerstin Michels ↔ Hanne Wittrock**
+- Seit 1867 ist Reetum Kreisstadt, und in Nesborg ist das nie ganz vergessen worden.
+- Die Zusammenarbeit ist einwandfrei, der Ton eine Spur kühler als zwischen Michels und Bernstein.
 
-**Wandschneider ↔ Ferienwohnungsfrage, gegen Beschränkung** — Die Wählergemeinschaft Kur und Stadt kommt aus dem Kurbetrieb selbst und weiß genau, wessen Einnahmen dahängen: Die Vermietung bezahlt den Erhalt der denkmalgeschützten Häuser, die ohne sie verfielen. *Stärkste Gegenachse* zu Martens im ganzen Rat. Dieselbe Kurbetrieb-Perspektive prägt auch ihre Rolle im Wirtschaftsnetz, siehe *Wirtschaft der Lundharde*.
+**Z3 · Moritz Bernstein ↔ Hanne Wittrock**
+- Man sieht sich bei Kreisterminen und bei der Querfahrt.
+- Eine Feindschaft ist es nicht, eine Zusammenarbeit über das Nötige hinaus aber auch nicht.
 
-**Martens ↔ Wandschneider, über die Ferienwohnungsfrage hinaus** — Bürgerliste gegen Wählergemeinschaft ist die Grundachse fast jeder Nesborger Ratsdebatte, nicht nur bei Ferienwohnungen: Verkehrsberuhigung, Parkgebühren, Ladenöffnungszeiten — Wandschneiders Kurbetrieb-Perspektive steht praktisch immer gegen Martens' Bewohnerperspektive.
+**Z4 · Reetum ↔ Nesborg**
+- Beide Städte wachsen gleichzeitig und ziehen sich gegenseitig Fachkräfte ab, ohne dass eine Seite eindeutig verliert.
+- Gemeinsam tragen sie die Wohnungsbaugesellschaft Lundharde, deren Bestand vor allem in Reetum liegt.
 
-**Lorentzen ↔ Ferienwohnungsfrage, betroffen ohne Position** — die dänische Minderheit lebt überwiegend in denselben Vierteln, die am stärksten betroffen sind, aber die Dänische Liste hat sich institutionell nie festgelegt — Lorentzen sieht ihre Aufgabe woanders.
-
-**Lorentzen ↔ alle** — die Dänische Liste stimmt fallweise mit wechselnden Partnern, je nachdem, wessen Antrag der dänischen Minderheit am wenigsten schadet. Keine feste Koalition, dafür Verhandlungsmacht bei knappen Abstimmungen.
-
-**Tiedemann ↔ Ferienwohnungsfrage, unbeteiligt** — komischer Kontrast zum Ernst der anderen drei: die Dominoliste hat zu praktisch keinem Sachthema eine Position, auch zu diesem nicht.
-
-**Tiedemann ↔ Kirchhoff, die Verwechslung** — Dominoliste und Domkapitel, verwechselt bei Post, Presseterminen und einmal sogar bei einer Einladung zur Bischofsvisite. Anders als bei Delfs in Reetum nimmt hier **keiner** es ernst — Tiedemann und Kirchhoff nutzen die Verwechslung inzwischen für gemeinsame Insiderwitze bei Stadtempfängen, was wiederum alle anderen verwirrt, die die Verwechslung noch für einen echten Fehler halten.
-
-**Tiedemann ↔ Wittrock** — die Bürgermeisterin behandelt die Dominoliste mit spürbar mehr Nachsicht als die anderen Fraktionen, weil von dort nie echter Widerstand kommt — ein Vorteil, den die anderen drei Fraktionen genau bemerkt haben und leise übelnehmen.
-
-**Wandschneider ↔ Behrmann** (Kur und Tourismus) — die verlässlichste Fraktions-Verwaltungs-Achse im Rat, beide ziehen in der Ferienwohnungsfrage am selben Strang.
-
-**Martens ↔ Hagedorn** (Stadtentwicklung und Umwelt) — Hagedorn braucht Wohnraum-Argumente, Martens liefert sie zuverlässig, ohne dass beide je koordiniert hätten.
-
-### Die Verwaltungsachsen
-
-**Wittrock ↔ Kollmorgen** — sie will gestalten, er sagt, was geht. Wittrock kam vor neun Jahren aus der Kreisverwaltung und weiß, wie Haushalte funktionieren; das macht die Achse belastbarer als in Reetum das Verhältnis zur Kämmerei. *Stärker als* Bernstein ↔ Kassen.
-
-**Brandt-Lürssen ↔ Behrmann** — arbeiten an denselben Gebäuden aus zwei Richtungen und stehen in der Ferienwohnungsfrage **auf derselben Seite**: Beide brauchen die Eigentümer, die den Erhalt bezahlen. **Die Umkehrung von Reetum**, wo Denkmalpflege und Stadtentwicklung gegeneinander stehen.
-
-**Hagedorn → Brandt-Lürssen** und **Hagedorn → Behrmann** — die Stadtentwicklung braucht Wohnraum und steht damit allein gegen zwei. Einseitig gerichtet: Die beiden brauchen sie nicht.
-
-**Wiechert → Halbinsel** — die autofreie Halbinsel ist seine Zuständigkeit und der tägliche Ärger ihrer Bewohner. Ausnahmegenehmigungen erteilt er, und jede einzelne wird beobachtet.
-
-**Steinkamp ↔ Wittrock** — seit **1937** getrennt: Der Domhof kam zum Kreis, Bistum und Stift bestehen fort, die Sole ging an die Stadt. Man trifft sich bei Terminen, ist höflich und hat getrennte Kassen. *Schwächer als* jede Verbindung innerhalb der Verwaltung — und trotzdem die Achse, die das Stadtbild bestimmt.
-
-**Fiedler → Kollmorgen** — die Arena von 2016 ist gebaut, aber nicht abbezahlt. Sie braucht ihn jedes Jahr wieder, er sie nicht.
-
-**Albrecht → Behrmann** — der Kurverein hat zur Hälfte auswärtige Mitglieder und damit **eine Stimme, die keine Wähler hat**. Behrmann hört zu, weil sie zahlen.
-
-**Köster → Wittrock** — hat vor sechs Jahren durchgesetzt, dass die Rettungswache im Feuerwehrhaus bleibt statt an den Stadtrand zu ziehen. Offiziell ging es um die Fahrzeit über die Herrenbrücke.
-
-**Eckert → Brandt-Lürssen** — der Heimatverein äußert sich zu jedem Bauvorhaben auf der Halbinsel, ob gefragt oder nicht. Sie liest es, weil er meistens recht hat.
-
-**Dircksen → Wiechert** — Wehrführerin und BvE. Dienstlich klar geregelt, persönlich spöde: Er hat ihr zweimal schriftlich untersagt, bei Einsätzen mit hineinzugehen.
-
-**Riewe ↔ Kollmorgen** — Fähre und Yachthafen kosten Geld und bringen welches; welche Seite überwiegt, wird jedes Jahr neu gerechnet.
-
-**Riewe ↔ Werft Norderhavn** — wächst die Werft, landet das zuerst auf seinem Tisch, nicht im Rathaus allgemein. Näheres im Wirtschaftsnetz, *Wirtschaft der Lundharde*.
+**Z5 · Dr. Halina Meinert → Imke Kock**
+- Reetums Grüne Liste und die Naturschutzfraktion im Kreistag haben dieselbe Grundhaltung und keine formale Verbindung.
+- Meinert zitiert Kocks Gutachten, wenn es ihr nützt; zusammengearbeitet haben die beiden nie.
 
 ---
 
-## Zwischen den Städten
+## 6 · Bewusst offen gelassen
 
-**Michels ↔ Wittrock** — Kreis und Nesborg. Seit **1867** ist Reetum Kreisstadt, und das ist in Nesborg nie ganz vergessen worden. Sachlich einwandfrei, im Ton eine Spur kühler als Michels ↔ Bernstein.
-
-**Bernstein ↔ Wittrock** — zwei Bürgermeister, zwei Kalender, zwei Bevölkerungen. Man sieht sich bei Kreisterminen und bei der **Querfahrt**. Keine Feindschaft, aber auch keine Zusammenarbeit über das Nötige hinaus.
-
----
-
-## Bewusst offen gelassen
-
-**Die Ratsmitglieder werden nicht namentlich geführt.** Benannt sind die Fraktionsvorsitzenden und die Verwaltungsspitzen; alle rund achtzig Mandatsträger von Kreistag und zwei Stadträten einzeln aufzuführen würde den Rahmen sprengen, ohne der Welt etwas hinzuzufügen.
-
-**Die übrigen Orte** haben keine eigenen politischen Akteure in diesem Dokument — sie sind zu klein für eigene Konfliktachsen und laufen über die Kreisebene.
+- **Die übrigen Mandatsträger.** Benannt sind die Vorsitzenden und einzelne Mitglieder; die anderen der 117 Mandate in Kreistag und Stadträten bleiben gewollt ohne Namen.
+- **Wofür Jan von Störte steht.** Im Kreis weiß es niemand.

@@ -21,10 +21,9 @@ tags: [lundharde, stichwort, person, entwurf]
 37 Jahre · Wählergemeinschaft Kur und Stadt
 
 ## Stichworte
-- Vertritt den Kurbetrieb und seine wirtschaftliche Logik — Tourismus finanziert den Erhalt der Stadt, deshalb Vorrang vor Wohnbevölkerungsinteressen
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Politisches_Netz_der_Lundharde#Stadt Nesborg · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]

@@ -10,6 +10,7 @@ organisation: []
 rolle: "Grüne Liste"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
+fuehrt: ["Grüne Liste"]
 quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -21,11 +22,11 @@ tags: [lundharde, stichwort, person, entwurf]
 47 Jahre · Grüne Liste
 
 ## Stichworte
-- Umwelt- und Klimaschutz zuerst, wissenschaftlich argumentiert, wenig kompromissbereit bei Bauvorhaben
+- Umwelt- und Klimaschutz zuerst, wissenschaftlich begründet, bei Bauvorhaben wenig kompromissbereit
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Politisches_Netz_der_Lundharde#Stadt Reetum · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#3.1 · Die Akteure]]
 - [[Stadtbuch_Reetum#Der Rat]]

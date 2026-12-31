@@ -31,5 +31,5 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Stadtbuch_Nesborg#Die Wehr]]
 - [[Feuerwehrbuch_Nesborg#Führungsdienste]]
-- [[Politisches_Netz_der_Lundharde#Stadt Nesborg · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]
 - [[Stadtbuch_Nesborg#Stadtverwaltung]]

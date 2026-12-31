@@ -8,6 +8,7 @@ alter: 44
 viertel: []
 organisation: []
 rolle: "Sozialfraktion"
+fuehrt: ["Sozialfraktion"]
 quelle: ["Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -19,10 +20,10 @@ tags: [lundharde, stichwort, person, entwurf]
 44 Jahre · Sozialfraktion
 
 ## Stichworte
-- Setzt sich tatsächlich für die Belange des einfachen Volkes ein — bezahlbarer Wohnraum, faire Löhne, Gleichberechtigung. Wird von Journalisten regelmäßig mit der Fraktion der kleinen Leute verwechselt, was beide Seiten unterschiedlich amüsant finden
+- Bezahlbarer Wohnraum, faire Löhne, Gleichberechtigung
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Politisches_Netz_der_Lundharde#Kreisebene]]
+- [[Politisches_Netz_der_Lundharde#2.1 · Die Akteure]]

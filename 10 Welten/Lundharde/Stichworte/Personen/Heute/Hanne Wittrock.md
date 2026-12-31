@@ -30,4 +30,4 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Stadtbuch_Nesborg#Stadtverwaltung]]
 - [[Buch_der_Menschen_Nesborg#Ortsweit]]
-- [[Politisches_Netz_der_Lundharde#Stadt Nesborg · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]

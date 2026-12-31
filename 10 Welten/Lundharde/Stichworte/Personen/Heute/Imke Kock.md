@@ -8,6 +8,7 @@ alter: 58
 viertel: []
 organisation: []
 rolle: "Naturschutzfraktion"
+fuehrt: ["Naturschutzfraktion"]
 quelle: ["Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -19,10 +20,10 @@ tags: [lundharde, stichwort, person, entwurf]
 58 Jahre · Naturschutzfraktion
 
 ## Stichworte
-- Stellt Naturschutz über alles andere. Ihr bekanntester — und krachend gescheiterter — Antrag forderte, Sturmfluten, Hochwasser und Waldbrände per Kreistagsbeschluss zu verbieten. Dazu der Klassiker: „artgerechterer" Küstenschutz bei Sturmfluten
+- Stellt Naturschutz über alles andere. Ihr bekanntester Antrag wollte Sturmfluten, Hochwasser und Waldbrände per Kreistagsbeschluss verbieten und scheiterte krachend. Ein Klassiker ist auch ihr „artgerechterer“ Küstenschutz
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Politisches_Netz_der_Lundharde#Kreisebene]]
+- [[Politisches_Netz_der_Lundharde#2.1 · Die Akteure]]

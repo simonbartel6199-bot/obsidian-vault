@@ -31,4 +31,4 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Marktviertel]]
 - [[Stadtbuch_Reetum#15 · Menschen]]
-- [[Politisches_Netz_der_Lundharde#Aktive Beteiligte außerhalb der Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#3.1 · Die Akteure]]

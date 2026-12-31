@@ -10,6 +10,7 @@ organisation: []
 rolle: "Bürgerliste Nesborg"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
+fuehrt: ["Bürgerliste Nesborg"]
 quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -21,11 +22,11 @@ tags: [lundharde, stichwort, person, entwurf]
 55 Jahre · Bürgerliste Nesborg
 
 ## Stichworte
-- Vertritt die Wohnbevölkerung gegen die Verdrängung durch Tourismus — bei fast jeder Sachfrage die Bewohnerperspektive zuerst
+- Vertritt die Bewohner gegen die Verdrängung durch den Tourismus
 
 ## Verbunden mit
 - [[Nesborg]]
 
 ## Fundstellen
-- [[Politisches_Netz_der_Lundharde#Stadt Nesborg · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]
 - [[Stadtbuch_Nesborg#Der Rat]]

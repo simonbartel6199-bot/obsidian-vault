@@ -10,6 +10,7 @@ organisation: []
 rolle: "Dominoliste"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
+fuehrt: ["Dominoliste"]
 quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -21,11 +22,11 @@ tags: [lundharde, stichwort, person, entwurf]
 44 Jahre · Dominoliste
 
 ## Stichworte
-- Eine einzige Sachfrage (Dominospiel-Infrastruktur), keine erkennbare Position zu allem anderen
+- Vertritt die Dominospieler: ein jährlicher Dominotag im Kurpark, öffentliche Dominotische Am Sande; zu allem anderen keine erkennbare Position
 
 ## Verbunden mit
-- 
+- [[Am Sande]]
 
 ## Fundstellen
-- [[Politisches_Netz_der_Lundharde#Stadt Nesborg · Verwaltung]]
+- [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]
 - [[Stadtbuch_Nesborg#Der Rat]]
