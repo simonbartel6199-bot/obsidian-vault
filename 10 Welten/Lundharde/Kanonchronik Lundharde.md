@@ -6,6 +6,71 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `ac1bdc43` Merge pull request #46 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (51)
+
+> [!note]- Alle Änderungen
+> - Andrea Schmidt: Ämter Standortleiterin Reetum; Standortleiterin der Wasserrettung → Standortleiterin Reetum; Standortleiterin der Wasserrettung; Standortleiterin
+> - Anke Riedel: Ämter Nesborg → Nesborg — bringt immer Kaffee mit
+> - Bendix Onnen: Ämter Sandhörn → Sandhörn — prüft jedes Kabel doppelt
+> - Bettina Renken: Ämter Mitarbeiterin der Apotheke; Apotheke → Mitarbeiterin der Apotheke; Apotheke in Osterlund; Apotheke
+> - Broder Freerks: Ämter Osterlund → Osterlund — schätzt jedes Gewicht auf Anhieb richtig
+> - Bärbel Wessels: Ämter Nesborg → Nesborg — kennt jede Ersatzlampe im Regal
+> - Christel Willms: Ämter Sandhörn → Sandhörn — merkt sich jede Ersatzteilnummer
+> - Claas Wille: Ämter Frederikskoog → Frederikskoog — kennt jede Kellerüberschwemmung im Kreis seit Jahren
+> - Daniel Becker: Ämter Rettungsschwimmer Reetum → Rettungsschwimmer Reetum; Rettungsschwimmer
+> - Detlef Volkertsen: Ämter Nesborg → Nesborg — kennt die Geschichte jedes Fahrzeugs im Bestand
+> - Dr. Bernhard Oltmann: umbenannt von „Bernhard Oltmann“; Ämter Innere Medizin → Leitender Notarzt
+> - Dr. Christiane Ziemer: umbenannt von „Christiane Ziemer“; Ämter Anästhesie → Leitende Notärztin
+> - Egon Freerks: Ämter Osterlund → Osterlund — war schon dabei
+> - Gesa Lüders: Ämter Bakendorp → Bakendorp — packt die Ausrüstung so
+> - Gisa Peters: Ämter Langby → Langby — packt am Ende immer noch eine Kiste extra ein
+> - Hanne Thies: Ämter Reetum → Reetum — fährt den Gabelstapler fast blind
+> - Hinnerk Sanders: Ämter Holtum → Holtum — riecht eine undichte Leitung förmlich
+> - Holger Ockens: Ämter Reetum → Reetum — plant jede Übung bis ins Detail durch
+> - Ilka Hamkens: Ämter Frederikskoog → Frederikskoog — packt den Bootsanhänger schneller als jeder andere
+> - Insa Krause: Ämter Reetum → Reetum — hat für jeden Stecker den passenden Adapter dabei
+> - Jarne Prien: Ämter Bakendorp → Bakendorp — springt als Erster ins kalte Wasser
+> - Jes Uken: Ämter Bakendorp → Bakendorp — ist bei jeder Übung der Ruhigste
+> - Julia Weber: Ämter Rettungsschwimmerin Reetum → Rettungsschwimmerin Reetum; Rettungsschwimmerin
+> - Jutta Rathmann: Ort – → Reetum; Ort (Art) – → Organisation; Ämter 0/10-1 → Notfallsanitäterin und Organisatorische Leiterin; Notfallsanitäterin
+> - Jytte Grothmann: Ämter Bakendorp → Bakendorp — packt am schnellsten von allen die Schläuche
+> - Jörg Feddersen: Ämter Langby → Langby — hebt lieber selbst mit an
+> - Jörgen Tychsen: Ämter Holtum → Holtum — ist als Letzter startklar
+> - Jörn Ubben: Ämter Nesborg → Nesborg — prüft jede Flasche zweimal
+> - Kai Everts: Ämter Bakendorp → Bakendorp — ist bei jeder Nachtübung dabei
+> - Karl-Erik Habben: Ämter Langby → Langby — hat für jeden Knoten den richtigen Namen
+> - Kirstin Momsen: Ämter Frederikskoog → Frederikskoog — beantwortet jede Mail noch am selben Tag
+> - Markus Fischer: Ämter Standortleiter Nesborg → Standortleiter Nesborg; Standortleiter
+> - Marlene Focken: Ämter Osterlund → Osterlund — bleibt auch bei Ausfällen um Mitternacht ruhig
+> - Marlies Detlefsen: Ämter Holtum → Holtum — merkt sich jeden Namen beim ersten Mal
+> - Marten Kruse: Ämter Sandhörn → Sandhörn — taucht auch bei schlechter Sicht ohne zu zögern
+> - Nina Prahl: Ämter Räucherei; Räucherei — riecht immer ein wenig nach Buchenrauch → Räucherei in Sandhörn; Räucherei; Räucherei — riecht immer ein wenig nach Buchenrauch
+> - Nis Onnen: Ämter Frederikskoog → Frederikskoog — hat für jedes Fahrzeug einen Spitznamen
+> - Oliver Richter: Ämter Rettungsschwimmer Nesborg → Rettungsschwimmer Nesborg; Rettungsschwimmer
+> - Ove Schult: Ämter Sandhörn → Sandhörn — ist der Erste am Fahrzeug
+> - Rainer Voigt: Ämter Landmaschinenmechaniker; Landmaschinenmechaniker — zwanzig Meter vom Gerätehaus entfernt → Landmaschinenmechaniker in Langby; Landmaschinenmechaniker
+> - Ralf Tietjen: Ort – → Nesborg; Ort (Art) – → Organisation; Ämter im Wechsel → Notfallsanitäter und Organisatorischer Leiter; Notfallsanitäter
+> - Rico Boysen: Ämter Osterlund → Osterlund — redet wenig
+> - Rieke Eilts: Ämter Holtum → Holtum — fragt immer als Erste nach
+> - Sebastian Gronau: Ämter Strandverwaltung → Strandverwaltung; Strandverwaltung in Bakendorp
+> - Siegfried Böttger: Ämter Gruppenführer → Gruppenführer; Gruppenführer, Fachberater Bau und Statik
+> - Sina Ahrens: Ämter Sandhörn → Sandhörn — findet in jeder Übung eine Verbesserung
+> - Stefanie Koch: Ämter Rettungsschwimmerin Nesborg → Rettungsschwimmerin Nesborg; Rettungsschwimmerin
+> - Timo Meints: Ämter Nesborg → Nesborg — fährt den Kran auch bei Wellengang ruhig
+> - Torge Behrens: Ämter Langby → Langby — lernt jede neue Anlage in einem Tag
+> - Traute Loose: Ämter Sandhörn → Sandhörn — hält bei jedem Wetter durch
+> - Wibke Ricklefs: Ämter Sandhörn → Sandhörn — kennt jede Boje im Westersund
+
+**Orte und Bauwerke** (1)
+
+- **neu:** Kirchgasse 30 (adresse)
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- Übungsdienste des THW Kreisverbands: Regel mittwochs, alle zwei Wochen; einmal im Monat samstags die Großübung → mittwochs, alle zwei Wochen in den ungeraden Kalenderwochen ab 19:30 Uhr; 2. Samstag im Monat ab 9 Uhr die Großübung
+
 ## 2026-12-31 · `3d6d08c6` Merge pull request #35 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (59)
