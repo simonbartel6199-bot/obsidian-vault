@@ -48,6 +48,7 @@ BAUTEN = [
     ("Sanitärhaus Ost", 12, -84, 14, 7, 3.5),
     ("Sanitärhaus West", -212, -146, 7, 14, 3.5),
     ("Anzeigeturm", 172, -186, 3.2, 3.2, 32.0),
+    ("Fahrersaal", -50, -158, 30, 18, 5.0),   # Fahrerbesprechung
     ("Videowand", 0, -46, 61.0, 4.0, 9.0),   # Mitte auf der verlängerten Start-Ziel-Linie (x = 0); Höhe = Unterkante
 ]
 VIDEOWAND_BILD = 24.4         # Höhe der Bildfläche
@@ -459,7 +460,8 @@ def baue():
     for s in (0,):
         band("Ziellinie", (1, 1, 1), [quer(s - .6, innen(s), .06), quer(s + .6, innen(s), .06)],
              [quer(s - .6, aus(s), aussen_hoehe(s) + .06), quer(s + .6, aus(s), aussen_hoehe(s) + .06)])
-    UMFELD.versorgung.baue()        # zuletzt, damit alles Vorhandene als belegt gilt
+    UMFELD.versorgung.baue()        # spät, damit alles Vorhandene als belegt gilt
+    UMFELD.ergaenzung.baue()        # zuletzt, prüft auch gegen die Versorgung
 
 
 def box_start():
@@ -584,7 +586,7 @@ def boxenplan():
     voll = svg().split("\n")
     kopf = next(i for i, z in enumerate(voll) if z.startswith("<title>"))
     ende = next(i for i, z in enumerate(voll) if z.startswith("<text"))
-    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="-345 10 570 304" font-family="Helvetica,Arial,sans-serif">',
+    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="-345 10 570 316" font-family="Helvetica,Arial,sans-serif">',
          voll[kopf].replace("Lageplan Rennstrecke", "Boxenplan")] + voll[kopf + 1:ende]
     def text(x, y, t, g=7, farbe="#1d2126", mehr='text-anchor="middle"'):
         o.append(f'<text x="{x:.1f}" y="{-y:.1f}" font-size="{g}" fill="{farbe}" {mehr}>{t}</text>')
@@ -603,7 +605,7 @@ def boxenplan():
         o.append(f'<text transform="translate({a:.1f} {-b:.1f}) rotate({g:.1f})" font-size="7" fill="{farbe}" text-anchor="middle">{t}</text>')
     a = quer(0, -20); text(0, a[1], "Start/Ziel", 7)
     o.append(f'<path d="M0 {-quer(0, innen(0) + APRON)[1]:.1f}V46" stroke="#c8372d" stroke-width=".7" stroke-dasharray="4 3" fill="none"/>')
-    o.append(f'<rect x="-345" y="272" width="570" height="42" fill="#fff"/>')
+    o.append(f'<rect x="-345" y="272" width="570" height="54" fill="#fff"/>')
     for i, b in enumerate(BAUTEN):
         text(-337 + (i % 5) * 113, -(283 + i // 5 * 12), f"<tspan font-weight='700'>{i + 1}</tspan> {b[0]}", 7, mehr="")
     return "\n".join(o + ["</svg>\n"])
@@ -707,7 +709,7 @@ def pruefen():
         ("Betriebshof steht zu dicht", min(m["Betriebshof zum Apron (m)"], m["Betriebshof zum Infield-Kurs (m)"], m["Betriebshof zum Camping (m)"]) >= 5),
         ("Schikane liegt zu dicht am Apron", m["Grünstreifen Schikane zum Apron (m)"] >= 10),
         ("Infield-Kurs liegt zu dicht an der Boxengasse", m["Freiraum Infield zur Boxengasse (m)"] >= 10)) if not ok]
-    fehler += UMFELD.versorgung.fehler()
+    fehler += UMFELD.versorgung.fehler() + UMFELD.ergaenzung.fehler()
     print("FEHLER: " + "; ".join(fehler) if fehler else "Alle Prüfungen bestanden.")
     return not fehler
 
