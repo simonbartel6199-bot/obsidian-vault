@@ -21,7 +21,7 @@ dokumentart: kanon
 | **Knoten** | Reetum, Bahnhof / ZOB: Fernverkehr, RE 1, RB 1, sechs Regiobuslinien und zwei Stadtlinien |
 | **Karte** | [[10 Welten/Lundharde/Plaene/Gesamtkarte_Kreis_Linien.svg\|Gesamtkarte, Linien im Kreis]] |
 
-Kein Verkehrsmittel erschließt den Kreis allein. Die **Bahn** verbindet die Orte im Norden und Westen: Frederikskoog, Reetum, Langby, Norderhavn, Sandhörn und Nesborg. Der **Bus** fährt überall sonst hin, vor allem in den Süden. Holtum und Osterlund haben keine andere Anbindung. Das **Schiff** kürzt ab, wo der Landweg ein Umweg wäre. Nach Bakenoog kommt man nur so, und von Norderhavn nach Sandhörn sind es über den Sund drei Kilometer, über Land 62.
+Kein Verkehrsmittel erschließt den Kreis allein. Die **Bahn** verbindet die Orte im Norden und Westen: Frederikskoog, Reetum, Langby, Norderhavn, Sandhörn und Nesborg. Der **Bus** fährt überall sonst hin, vor allem in den Süden. Holtum und Osterlund haben keine andere Anbindung. Das **Schiff** kürzt ab, wo der Landweg ein Umweg wäre. Nach Bakenoog kommt man nur so, und von Norderhavn nach Sandhörn sind es von Ort zu Ort über den Sund drei Kilometer, über Land 62.
 
 Im Norden am Wasser gibt es also Bahn, Bus und Fähre nebeneinander, im Bergland nur den Bus.
 
