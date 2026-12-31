@@ -6,7 +6,7 @@ welt: "[[Lundharde]]"
 aliases: ["LU-P-00603"]
 alter: 61
 viertel: []
-organisation: []
+organisation: ["[[Bistum Nesborg]]"]
 rolle: "Vorsitzende des Pfarrgemeinderats St"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-61 Jahre · Vorsitzende des Pfarrgemeinderats St. Marien
+61 Jahre · Bistum Nesborg
 
 ## Stichworte
+- Pfarrgemeinderat-Vorsitz: Hedwig Trentmann (61)
 
 ## Verbunden mit
-- [[St. Marien (Nesborg)]]
+- [[Bistum Nesborg]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#St. Marien, Nesborg]]
+- [[Gemeindebuch_der_Lundharde#St. Marien]]

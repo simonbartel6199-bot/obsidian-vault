@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-64 Jahre · Küsterin an St. Jürgen
+64 Jahre
 
 ## Stichworte
+- Küsterin: Roswitha Winkelmann (64)
 
 ## Verbunden mit
-- [[St. Jürgen (Reetum)]]
+- [[Theodor Pauls]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#St. Jürgen, Reetum]]
+- [[Gemeindebuch_der_Lundharde#03 · St. Jürgen (Reetum)]]

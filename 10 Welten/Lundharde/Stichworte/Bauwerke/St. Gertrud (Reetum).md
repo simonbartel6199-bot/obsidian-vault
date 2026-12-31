@@ -28,10 +28,9 @@ Baujahr: 1898–1903 · Stil: Neugotik · Standort: am Nordertor, Nordhörn · A
 - Das Dach: Durchgehendes Satteldach über allen drei Schiffen, Schiefer — die Konsequenz der Hallenform
 
 ## Verbunden mit
-- [[Nordhörn]] · [[Torgasse]] · [[Osterfrühstück St. Gertrud]] · [[Aloys Terbeck]] · [[Hedwig Sandmann]] · [[Valentin Krey]] · [[Gertrudgasse]]
+- [[Nordhörn]] · [[Torgasse]] · [[Osterfrühstück St. Gertrud]] · [[Aloys Terbeck]] · [[Gertrudgasse]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-26 · St. Gertrud · A]]
-- [[Gemeindebuch_der_Lundharde#St. Gertrud, Reetum]]
 - [[Stadtbuch_Reetum#Die vier Kirchen]]
 - [[Stadtbuch_Reetum#Was dort steht]]

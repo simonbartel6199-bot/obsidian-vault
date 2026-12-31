@@ -10243,798 +10243,787 @@
  {
   "name": "Konrad Steinkamp",
   "alter": 63,
-  "rolle": "Bischof von Nesborg",
-  "text": "steht dem Bistum seit elf Jahren vor und führt die fünf katholischen Pfarreien des Kreises als gemeinsamen Pfarrverband.",
+  "rolle": "Bischof",
+  "text": "steht dem Bistum seit elf Jahren vor, Sitz im Domhof. Ihm unterstehen alle fünf katholischen Pfarrgemeinden des Kreises als gemeinsamer Pfarrverband.",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "2 · Bistum Nesborg und Dom",
+  "abschnitt": "02 · Bistum Nesborg",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "2 · Bistum Nesborg und Dom"
+   "02 · Bistum Nesborg"
   ],
-  "zeile": 41,
+  "zeile": 22,
   "art": "prosa"
  },
  {
   "name": "Ansgar Kirchhoff",
   "alter": 57,
   "rolle": "Dompropst",
-  "text": "führt das Domkapitel und verwaltet das Kirchengut.",
+  "text": "führt das Domkapitel, verwaltet das Kirchengut. **Domkapellmeisterin Christine Sengbusch (44)** — leitet den Domchor. **Domorganist: Fiete Havermann (29)** — jüngster Kirchenmusiker des Kreises, bringt zeitgenössische Orgelmusik in die Gottesdienste, ohne die traditionellen Choräle zu verdrängen.",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "2 · Bistum Nesborg und Dom",
+  "abschnitt": "Dom St. Petri (Bischofskirche)",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "2 · Bistum Nesborg und Dom"
+   "02 · Bistum Nesborg",
+   "Dom St. Petri (Bischofskirche)"
   ],
-  "zeile": 43,
+  "zeile": 26,
   "art": "prosa"
  },
  {
   "name": "Christine Sengbusch",
   "alter": 44,
   "rolle": "Domkapellmeisterin",
-  "text": "leitet Domchor und Domsingschule.",
+  "text": "Domkapellmeisterin Christine Sengbusch (44) — leitet den Domchor.",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "2 · Bistum Nesborg und Dom",
+  "abschnitt": "Dom St. Petri (Bischofskirche)",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "2 · Bistum Nesborg und Dom"
+   "02 · Bistum Nesborg",
+   "Dom St. Petri (Bischofskirche)"
   ],
-  "zeile": 45,
-  "art": "prosa"
+  "zeile": 26,
+  "art": "text"
  },
  {
   "name": "Fiete Havermann",
   "alter": 29,
-  "rolle": "Domorganist",
-  "text": "bringt zeitgenössische Orgelmusik in die Gottesdienste, ohne die alten Choräle zu verdrängen.",
+  "rolle": "",
+  "text": "Domorganist: Fiete Havermann (29) — jüngster Kirchenmusiker des Kreises, bringt zeitgenössische Orgelmusik in die Gottesdienste, ohne die traditionellen Choräle zu verdrängen.",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "2 · Bistum Nesborg und Dom",
+  "abschnitt": "Dom St. Petri (Bischofskirche)",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "2 · Bistum Nesborg und Dom"
+   "02 · Bistum Nesborg",
+   "Dom St. Petri (Bischofskirche)"
   ],
-  "zeile": 47,
-  "art": "prosa"
+  "zeile": 26,
+  "art": "text"
  },
  {
   "name": "Johannes Homann",
   "alter": 58,
-  "rolle": "Pfarrer an St. Marien",
-  "text": "predigt kurz, weil die halbe Kirche in zwei Wochen wieder abreist.",
+  "rolle": "Pfarrer",
+  "text": "Pfarrgemeinderat-Vorsitz: **Hedwig Trentmann (61)**. Küsterin: **Ottilie Diekmann (67)**.",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "St. Marien, Nesborg",
+  "abschnitt": "St. Marien",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "3 · Die katholischen Pfarreien",
-   "St. Marien, Nesborg"
+   "02 · Bistum Nesborg",
+   "St. Marien"
   ],
-  "zeile": 69,
+  "zeile": 36,
   "art": "prosa"
  },
  {
   "name": "Hedwig Trentmann",
   "alter": 61,
-  "rolle": "Vorsitzende des Pfarrgemeinderats St. Marien",
-  "text": "",
+  "rolle": "",
+  "text": "Pfarrgemeinderat-Vorsitz: Hedwig Trentmann (61).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "St. Marien, Nesborg",
+  "abschnitt": "St. Marien",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "3 · Die katholischen Pfarreien",
-   "St. Marien, Nesborg"
+   "02 · Bistum Nesborg",
+   "St. Marien"
   ],
-  "zeile": 73,
-  "art": "tabelle"
+  "zeile": 36,
+  "art": "text"
  },
  {
   "name": "Ottilie Diekmann",
   "alter": 67,
-  "rolle": "Küsterin an St. Marien",
-  "text": "",
+  "rolle": "",
+  "text": "Küsterin: Ottilie Diekmann (67).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "St. Marien, Nesborg",
+  "abschnitt": "St. Marien",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "3 · Die katholischen Pfarreien",
-   "St. Marien, Nesborg"
+   "02 · Bistum Nesborg",
+   "St. Marien"
   ],
-  "zeile": 74,
-  "art": "tabelle"
+  "zeile": 36,
+  "art": "text"
  },
  {
   "name": "Klemens Brockhaus",
   "alter": 52,
-  "rolle": "Pfarrer an St. Laurentius",
-  "text": "führt die größte der drei Nesborger Pfarreien und ist Notfallseelsorger.",
+  "rolle": "Pfarrer",
+  "text": "größte der drei Pfarrkirchen. Pfarrgemeinderat-Vorsitz: **Anselm Lindemann (59)**. Organist: **Bertram Ostendorf (44)**.",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "St. Laurentius, Nesborg",
+  "abschnitt": "St. Laurentius",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "3 · Die katholischen Pfarreien",
-   "St. Laurentius, Nesborg"
+   "02 · Bistum Nesborg",
+   "St. Laurentius"
   ],
-  "zeile": 88,
+  "zeile": 42,
   "art": "prosa"
  },
  {
   "name": "Anselm Lindemann",
   "alter": 59,
-  "rolle": "Vorsitzender des Pfarrgemeinderats St. Laurentius",
-  "text": "",
+  "rolle": "",
+  "text": "Pfarrgemeinderat-Vorsitz: Anselm Lindemann (59).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "St. Laurentius, Nesborg",
+  "abschnitt": "St. Laurentius",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "3 · Die katholischen Pfarreien",
-   "St. Laurentius, Nesborg"
+   "02 · Bistum Nesborg",
+   "St. Laurentius"
   ],
-  "zeile": 92,
-  "art": "tabelle"
+  "zeile": 42,
+  "art": "text"
  },
  {
   "name": "Bertram Ostendorf",
   "alter": 44,
-  "rolle": "Organist an St. Laurentius",
-  "text": "",
+  "rolle": "",
+  "text": "Organist: Bertram Ostendorf (44).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "St. Laurentius, Nesborg",
+  "abschnitt": "St. Laurentius",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "3 · Die katholischen Pfarreien",
-   "St. Laurentius, Nesborg"
+   "02 · Bistum Nesborg",
+   "St. Laurentius"
   ],
-  "zeile": 93,
-  "art": "tabelle"
+  "zeile": 42,
+  "art": "text"
  },
  {
   "name": "Ludger Kleefisch",
   "alter": 60,
-  "rolle": "Pfarrer an St. Katharinen",
-  "text": "kennt jeden Handwerksbetrieb im Viertel und tauft in dritter Generation.",
+  "rolle": "Pfarrer",
+  "text": "schlichteste der drei. Pfarrgemeinderat-Vorsitz: **Adelheid Wilming (65)**. Küster: **Winfried Kortmann (63)**.",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "St. Katharinen, Nesborg",
+  "abschnitt": "St. Katharinen",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "3 · Die katholischen Pfarreien",
-   "St. Katharinen, Nesborg"
+   "02 · Bistum Nesborg",
+   "St. Katharinen"
   ],
-  "zeile": 107,
+  "zeile": 48,
   "art": "prosa"
  },
  {
   "name": "Adelheid Wilming",
   "alter": 65,
-  "rolle": "Vorsitzende des Pfarrgemeinderats St. Katharinen",
-  "text": "",
+  "rolle": "",
+  "text": "Pfarrgemeinderat-Vorsitz: Adelheid Wilming (65).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "St. Katharinen, Nesborg",
+  "abschnitt": "St. Katharinen",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "3 · Die katholischen Pfarreien",
-   "St. Katharinen, Nesborg"
+   "02 · Bistum Nesborg",
+   "St. Katharinen"
   ],
-  "zeile": 111,
-  "art": "tabelle"
+  "zeile": 48,
+  "art": "text"
  },
  {
   "name": "Winfried Kortmann",
   "alter": 63,
-  "rolle": "Küster an St. Katharinen",
-  "text": "",
+  "rolle": "",
+  "text": "Küster: Winfried Kortmann (63).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "St. Katharinen, Nesborg",
+  "abschnitt": "St. Katharinen",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "3 · Die katholischen Pfarreien",
-   "St. Katharinen, Nesborg"
+   "02 · Bistum Nesborg",
+   "St. Katharinen"
   ],
-  "zeile": 112,
-  "art": "tabelle"
+  "zeile": 48,
+  "art": "text"
  },
  {
   "name": "Theodor Pauls",
   "alter": 55,
-  "rolle": "Pfarrer an St. Jürgen",
-  "text": "betreut eine Gemeinde, deren Mitglieder aus ganz Reetum kommen und nicht nur aus dem Mühlenviertel.",
+  "rolle": "Pfarrer",
+  "text": "Pfarrgemeinderat-Vorsitz: **Gerhild Rehberg (58)**. Küsterin: **Roswitha Winkelmann (64)**.",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "St. Jürgen, Reetum",
+  "abschnitt": "03 · St. Jürgen (Reetum)",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "3 · Die katholischen Pfarreien",
-   "St. Jürgen, Reetum"
+   "03 · St. Jürgen (Reetum)"
   ],
-  "zeile": 126,
+  "zeile": 58,
   "art": "prosa"
  },
  {
   "name": "Gerhild Rehberg",
   "alter": 58,
-  "rolle": "Vorsitzende des Pfarrgemeinderats St. Jürgen",
-  "text": "",
+  "rolle": "",
+  "text": "Pfarrgemeinderat-Vorsitz: Gerhild Rehberg (58).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "St. Jürgen, Reetum",
+  "abschnitt": "03 · St. Jürgen (Reetum)",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "3 · Die katholischen Pfarreien",
-   "St. Jürgen, Reetum"
+   "03 · St. Jürgen (Reetum)"
   ],
-  "zeile": 130,
-  "art": "tabelle"
+  "zeile": 58,
+  "art": "text"
  },
  {
   "name": "Roswitha Winkelmann",
   "alter": 64,
-  "rolle": "Küsterin an St. Jürgen",
-  "text": "",
+  "rolle": "",
+  "text": "Küsterin: Roswitha Winkelmann (64).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "St. Jürgen, Reetum",
+  "abschnitt": "03 · St. Jürgen (Reetum)",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "3 · Die katholischen Pfarreien",
-   "St. Jürgen, Reetum"
+   "03 · St. Jürgen (Reetum)"
   ],
-  "zeile": 131,
-  "art": "tabelle"
+  "zeile": 58,
+  "art": "text"
  },
  {
   "name": "Aloys Terbeck",
   "alter": 61,
-  "rolle": "Pfarrer an St. Gertrud",
-  "text": "ist seit elf Jahren im Amt und kam aus dem Bistum Münster, wo Doppelturmkirchen nichts Besonderes sind. Er vergibt auch die Räume des Gemeindehauses, des am stärksten genutzten Raums im Viertel.",
+  "rolle": "Pfarrer",
+  "text": "seit elf Jahren im Amt, kam aus dem Bistum Münster, wo Doppelturmkirchen keine Besonderheit sind. Er vergibt auch die Räume des Gemeindehauses, des am stärksten genutzten Raums im Viertel. Pfarrgemeinderat-Vorsitz: **Hedwig Sandmann (63)**. Küster und Organist in Personalunion: **Valentin Krey (39)**.",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "St. Gertrud, Reetum",
+  "abschnitt": "04 · St. Gertrud (Reetum)",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "3 · Die katholischen Pfarreien",
-   "St. Gertrud, Reetum"
+   "04 · St. Gertrud (Reetum)"
   ],
-  "zeile": 145,
+  "zeile": 70,
   "art": "prosa"
  },
  {
   "name": "Hedwig Sandmann",
   "alter": 63,
-  "rolle": "Vorsitzende des Pfarrgemeinderats St. Gertrud",
-  "text": "",
+  "rolle": "",
+  "text": "Pfarrgemeinderat-Vorsitz: Hedwig Sandmann (63).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "St. Gertrud, Reetum",
+  "abschnitt": "04 · St. Gertrud (Reetum)",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "3 · Die katholischen Pfarreien",
-   "St. Gertrud, Reetum"
+   "04 · St. Gertrud (Reetum)"
   ],
-  "zeile": 149,
-  "art": "tabelle"
+  "zeile": 70,
+  "art": "text"
  },
  {
   "name": "Valentin Krey",
   "alter": 39,
-  "rolle": "Küster und Organist an St. Gertrud",
-  "text": "",
+  "rolle": "",
+  "text": "Küster und Organist in Personalunion: Valentin Krey (39).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "St. Gertrud, Reetum",
+  "abschnitt": "04 · St. Gertrud (Reetum)",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "3 · Die katholischen Pfarreien",
-   "St. Gertrud, Reetum"
+   "04 · St. Gertrud (Reetum)"
   ],
-  "zeile": 150,
-  "art": "tabelle"
+  "zeile": 70,
+  "art": "text"
  },
  {
   "name": "Fiona Vosshage",
   "alter": 34,
-  "rolle": "Pastorin an der Marienkirche",
-  "text": "ist die jüngste leitende Geistliche im Kreis, seit drei Jahren im Amt und bekannt für kurze, alltagsnahe Predigten.",
+  "rolle": "Pastorin",
+  "text": "jüngste leitende Geistliche im Kreis, seit drei Jahren im Amt, bekannt für kurze, alltagsnahe Predigten statt langer Auslegungen. Kirchenvorstand-Vorsitz: **Jasper Buhrmann (38)**. Organist: **Finn Isernhagen (27)** — spielt sonntags auch mal ein modernes Arrangement statt nur Choräle. **Kantorin Susanne Klang (44)** leitet weiterhin die Marienkantorei.",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Marienkirche, Reetum",
+  "abschnitt": "05 · Marienkirche (Reetum) und die Außenstelle Nesborg",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "4 · Die evangelischen Gemeinden der Städte",
-   "Marienkirche, Reetum"
+   "05 · Marienkirche (Reetum) und die Außenstelle Nesborg"
   ],
-  "zeile": 170,
-  "art": "prosa"
- },
- {
-  "name": "Susanne Klang",
-  "alter": 44,
-  "rolle": "Kantorin an der Marienkirche",
-  "text": "leitet die Marienkantorei.",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Marienkirche, Reetum",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "4 · Die evangelischen Gemeinden der Städte",
-   "Marienkirche, Reetum"
-  ],
-  "zeile": 172,
-  "art": "prosa"
- },
- {
-  "name": "Finn Isernhagen",
-  "alter": 27,
-  "rolle": "Organist an der Marienkirche",
-  "text": "spielt sonntags auch mal ein modernes Arrangement statt nur Choräle.",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Marienkirche, Reetum",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "4 · Die evangelischen Gemeinden der Städte",
-   "Marienkirche, Reetum"
-  ],
-  "zeile": 174,
+  "zeile": 84,
   "art": "prosa"
  },
  {
   "name": "Jasper Buhrmann",
   "alter": 38,
-  "rolle": "Vorsitzender des Kirchenvorstands der Marienkirche",
-  "text": "",
+  "rolle": "",
+  "text": "Kirchenvorstand-Vorsitz: Jasper Buhrmann (38).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Marienkirche, Reetum",
+  "abschnitt": "05 · Marienkirche (Reetum) und die Außenstelle Nesborg",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "4 · Die evangelischen Gemeinden der Städte",
-   "Marienkirche, Reetum"
+   "05 · Marienkirche (Reetum) und die Außenstelle Nesborg"
   ],
-  "zeile": 178,
-  "art": "tabelle"
+  "zeile": 84,
+  "art": "text"
+ },
+ {
+  "name": "Finn Isernhagen",
+  "alter": 27,
+  "rolle": "",
+  "text": "Organist: Finn Isernhagen (27) — spielt sonntags auch mal ein modernes Arrangement statt nur Choräle.",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "05 · Marienkirche (Reetum) und die Außenstelle Nesborg",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "05 · Marienkirche (Reetum) und die Außenstelle Nesborg"
+  ],
+  "zeile": 84,
+  "art": "text"
+ },
+ {
+  "name": "Susanne Klang",
+  "alter": 44,
+  "rolle": "Kantorin",
+  "text": "Kantorin Susanne Klang (44) leitet weiterhin die Marienkantorei.",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "05 · Marienkirche (Reetum) und die Außenstelle Nesborg",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "05 · Marienkirche (Reetum) und die Außenstelle Nesborg"
+  ],
+  "zeile": 84,
+  "art": "text"
  },
  {
   "name": "Annette Fahretoft",
   "alter": 44,
-  "rolle": "Pastorin an der Nikolaikirche",
-  "text": "ist Notfallseelsorgerin für den Kreis.",
+  "rolle": "Pastorin",
+  "text": "Kirchenvorstand-Vorsitz: **Grete Kollmar (58)**. Älteste: **Helle Drage (52)**. Küsterin und Organistin in Personalunion: **Christin Elskop (33)**.",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Nikolaikirche, Reetum",
+  "abschnitt": "06 · Nikolaikirche (Reetum)",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "4 · Die evangelischen Gemeinden der Städte",
-   "Nikolaikirche, Reetum"
+   "06 · Nikolaikirche (Reetum)"
   ],
-  "zeile": 205,
+  "zeile": 108,
   "art": "prosa"
  },
  {
   "name": "Grete Kollmar",
   "alter": 58,
-  "rolle": "Vorsitzende des Kirchenvorstands der Nikolaikirche",
-  "text": "",
+  "rolle": "",
+  "text": "Kirchenvorstand-Vorsitz: Grete Kollmar (58).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Nikolaikirche, Reetum",
+  "abschnitt": "06 · Nikolaikirche (Reetum)",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "4 · Die evangelischen Gemeinden der Städte",
-   "Nikolaikirche, Reetum"
+   "06 · Nikolaikirche (Reetum)"
   ],
-  "zeile": 209,
-  "art": "tabelle"
+  "zeile": 108,
+  "art": "text"
  },
  {
   "name": "Helle Drage",
   "alter": 52,
-  "rolle": "Älteste der Nikolaikirche",
-  "text": "",
+  "rolle": "",
+  "text": "Älteste: Helle Drage (52).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Nikolaikirche, Reetum",
+  "abschnitt": "06 · Nikolaikirche (Reetum)",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "4 · Die evangelischen Gemeinden der Städte",
-   "Nikolaikirche, Reetum"
+   "06 · Nikolaikirche (Reetum)"
   ],
-  "zeile": 210,
-  "art": "tabelle"
+  "zeile": 108,
+  "art": "text"
  },
  {
   "name": "Christin Elskop",
   "alter": 33,
-  "rolle": "Küsterin und Organistin an der Nikolaikirche",
-  "text": "",
+  "rolle": "",
+  "text": "Küsterin und Organistin in Personalunion: Christin Elskop (33).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Nikolaikirche, Reetum",
+  "abschnitt": "06 · Nikolaikirche (Reetum)",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "4 · Die evangelischen Gemeinden der Städte",
-   "Nikolaikirche, Reetum"
+   "06 · Nikolaikirche (Reetum)"
   ],
-  "zeile": 211,
-  "art": "tabelle"
+  "zeile": 108,
+  "art": "text"
  },
  {
-  "name": "Marleen Woltering",
-  "alter": 49,
-  "rolle": "Pastorin in Frederikskoog",
-  "text": "führt die einzige Gemeinde der Landeskirche am Ort, neben den größeren Mennoniten.",
+  "name": "Bettina Vollbehr",
+  "alter": 57,
+  "rolle": "Pastorin",
+  "text": "Mitnutzung: *Den danske Menighed* hält hier jeden zweiten Sonntag ihren dänischen Gottesdienst unter Pastorin Bettina Vollbehr (57).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Frederikskoog",
+  "abschnitt": "06 · Nikolaikirche (Reetum)",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Frederikskoog"
+   "06 · Nikolaikirche (Reetum)"
   ],
-  "zeile": 231,
-  "art": "prosa"
- },
- {
-  "name": "Hidde Kamphuis",
-  "alter": 56,
-  "rolle": "Vorsitzender des Kirchenvorstands in Frederikskoog",
-  "text": "",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Frederikskoog",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Frederikskoog"
-  ],
-  "zeile": 235,
-  "art": "tabelle"
- },
- {
-  "name": "Tine Sietsma",
-  "alter": 63,
-  "rolle": "Älteste der Kirche Frederikskoog",
-  "text": "",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Frederikskoog",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Frederikskoog"
-  ],
-  "zeile": 236,
-  "art": "tabelle"
- },
- {
-  "name": "Gijs Everding",
-  "alter": 38,
-  "rolle": "Organist und Küster in Frederikskoog",
-  "text": "",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Frederikskoog",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Frederikskoog"
-  ],
-  "zeile": 237,
-  "art": "tabelle"
- },
- {
-  "name": "Metje Frahm",
-  "alter": 47,
-  "rolle": "Pastorin für Langby und Sandhörn",
-  "text": "betreut beide Gemeinden, weil keine groß genug für eine eigene Stelle ist, und fährt jeden zweiten Sonntag nach Sandhörn.",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Langby",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Langby"
-  ],
-  "zeile": 251,
-  "art": "prosa"
- },
- {
-  "name": "Silke-Maria Piening",
-  "alter": 52,
-  "rolle": "Vorsitzende des Kirchenvorstands in Langby",
-  "text": "",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Langby",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Langby"
-  ],
-  "zeile": 255,
-  "art": "tabelle"
- },
- {
-  "name": "Wibke Sohrmann",
-  "alter": 66,
-  "rolle": "Älteste der Schifferkirche Langby",
-  "text": "",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Langby",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Langby"
-  ],
-  "zeile": 256,
-  "art": "tabelle"
- },
- {
-  "name": "Tord Hemme",
-  "alter": 44,
-  "rolle": "Küster und Organist in Langby",
-  "text": "",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Langby",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Langby"
-  ],
-  "zeile": 257,
-  "art": "tabelle"
- },
- {
-  "name": "Folke Edzards",
-  "alter": 61,
-  "rolle": "Vorsitzender des Kirchenvorstands in Sandhörn",
-  "text": "",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Sandhörn",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Sandhörn"
-  ],
-  "zeile": 275,
-  "art": "tabelle"
- },
- {
-  "name": "Marret Gerkens",
-  "alter": 68,
-  "rolle": "Älteste der Kirche Sandhörn",
-  "text": "",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Sandhörn",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Sandhörn"
-  ],
-  "zeile": 276,
-  "art": "tabelle"
- },
- {
-  "name": "Siebke Cornelißen",
-  "alter": 50,
-  "rolle": "Küsterin in Sandhörn",
-  "text": "",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Sandhörn",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Sandhörn"
-  ],
-  "zeile": 277,
-  "art": "tabelle"
- },
- {
-  "name": "Talke Junge",
-  "alter": 52,
-  "rolle": "Pastorin in Bakendorp",
-  "text": "hat für die kleine Gemeinde viele Besucher, weil man sich auf der Insel ohnehin sieht.",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Bakendorp",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Bakendorp"
-  ],
-  "zeile": 293,
-  "art": "prosa"
- },
- {
-  "name": "Erk Detken",
-  "alter": 58,
-  "rolle": "Vorsitzender des Kirchenvorstands in Bakendorp",
-  "text": "",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Bakendorp",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Bakendorp"
-  ],
-  "zeile": 297,
-  "art": "tabelle"
- },
- {
-  "name": "Sietske Harbers",
-  "alter": 66,
-  "rolle": "Älteste der Kirche Bakendorp",
-  "text": "",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Bakendorp",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Bakendorp"
-  ],
-  "zeile": 298,
-  "art": "tabelle"
- },
- {
-  "name": "Wiete Ockens",
-  "alter": 44,
-  "rolle": "Küsterin in Bakendorp",
-  "text": "",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Bakendorp",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Bakendorp"
-  ],
-  "zeile": 299,
-  "art": "tabelle"
- },
- {
-  "name": "Bente Zeller",
-  "alter": 54,
-  "rolle": "Pastorin für Osterlund und Holtum",
-  "text": "hat ihren Hauptsitz außerhalb des Kreises und übernimmt für beide Orte auch Taufen, Beerdigungen und Konfirmation.",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Osterlund und Holtum",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Osterlund und Holtum"
-  ],
-  "zeile": 313,
-  "art": "prosa"
- },
- {
-  "name": "Grietje Vollertsen",
-  "alter": 79,
-  "rolle": "Vorsitzende des Kirchenvorstands für Osterlund und Holtum",
-  "text": "ist zugleich die Älteste des Orts.",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "Osterlund und Holtum",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "5 · Die evangelischen Gemeinden auf dem Land",
-   "Osterlund und Holtum"
-  ],
-  "zeile": 315,
-  "art": "prosa"
- },
- {
-  "name": "Trijntje de Boer",
-  "alter": 61,
-  "rolle": "Älteste der Mennonitengemeinde",
-  "text": "wurde aus der Mitte der Gemeinde gewählt und trägt keine Amtstracht und keinen anderen Titel.",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "6 · Die Mennonitengemeinde Frederikskoog",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "6 · Die Mennonitengemeinde Frederikskoog"
-  ],
-  "zeile": 333,
-  "art": "prosa"
- },
- {
-  "name": "Jorrit Andela",
-  "alter": 52,
-  "rolle": "Prediger der Mennonitengemeinde",
-  "text": "",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "6 · Die Mennonitengemeinde Frederikskoog",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "6 · Die Mennonitengemeinde Frederikskoog"
-  ],
-  "zeile": 337,
-  "art": "tabelle"
- },
- {
-  "name": "Pieter Dijkema",
-  "alter": 58,
-  "rolle": "Diakon der Mennonitengemeinde",
-  "text": "",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "6 · Die Mennonitengemeinde Frederikskoog",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "6 · Die Mennonitengemeinde Frederikskoog"
-  ],
-  "zeile": 338,
-  "art": "tabelle"
+  "zeile": 118,
+  "art": "text"
  },
  {
   "name": "Micha Roth",
   "alter": 39,
-  "rolle": "Pastor der Freikirche Nesborg",
-  "text": "kam aus Hessen, spielt Gitarre und predigt in Turnschuhen.",
+  "rolle": "Pastor",
+  "text": "kam aus Hessen, spielt Gitarre, predigt in Turnschuhen. Vorsitz des Ältestenrats: **Tobias Grothe (44)**. Älteste: **Larissa Kessler (41)**. Jugendarbeit unter anderem von **Ines Kramer (33)**, Erzieherin im städtischen Kindergarten, die aus Bremen wegen der günstigen Miete kam und wegen der Freikirche blieb. **Die Band: Yannik Wendland (26)**, Gitarre und Gesang, und **Svenja Achterberg (29)**, Keyboard — beide auch in der Jugendarbeit aktiv.",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "7 · Die Freikirche Nesborg",
+  "abschnitt": "07 · Freikirche Nesborg",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "7 · Die Freikirche Nesborg"
+   "07 · Freikirche Nesborg"
   ],
-  "zeile": 356,
-  "art": "prosa"
- },
- {
-  "name": "Ines Kramer",
-  "alter": 33,
-  "rolle": "Erzieherin im städtischen Kindergarten Nesborg",
-  "text": "kam wegen der günstigen Miete aus Bremen, blieb wegen der Freikirche und macht dort Jugendarbeit.",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "7 · Die Freikirche Nesborg",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "7 · Die Freikirche Nesborg"
-  ],
-  "zeile": 358,
-  "art": "prosa"
- },
- {
-  "name": "Yannik Wendland",
-  "alter": 26,
-  "rolle": "Gitarrist und Sänger der Freikirchenband",
-  "text": "ist auch in der Jugendarbeit aktiv.",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "7 · Die Freikirche Nesborg",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "7 · Die Freikirche Nesborg"
-  ],
-  "zeile": 360,
-  "art": "prosa"
- },
- {
-  "name": "Svenja Achterberg",
-  "alter": 29,
-  "rolle": "Keyboarderin der Freikirchenband",
-  "text": "ist ebenfalls in der Jugendarbeit aktiv.",
-  "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "7 · Die Freikirche Nesborg",
-  "kopf": [
-   "Gemeindebuch der Lundharde",
-   "7 · Die Freikirche Nesborg"
-  ],
-  "zeile": 362,
+  "zeile": 126,
   "art": "prosa"
  },
  {
   "name": "Tobias Grothe",
   "alter": 44,
-  "rolle": "Vorsitzender des Ältestenrats der Freikirche",
-  "text": "",
+  "rolle": "",
+  "text": "Vorsitz des Ältestenrats: Tobias Grothe (44).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "7 · Die Freikirche Nesborg",
+  "abschnitt": "07 · Freikirche Nesborg",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "7 · Die Freikirche Nesborg"
+   "07 · Freikirche Nesborg"
   ],
-  "zeile": 366,
-  "art": "tabelle"
+  "zeile": 126,
+  "art": "text"
  },
  {
   "name": "Larissa Kessler",
   "alter": 41,
-  "rolle": "Älteste der Freikirche",
-  "text": "",
+  "rolle": "",
+  "text": "Älteste: Larissa Kessler (41).",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "7 · Die Freikirche Nesborg",
+  "abschnitt": "07 · Freikirche Nesborg",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "7 · Die Freikirche Nesborg"
+   "07 · Freikirche Nesborg"
   ],
-  "zeile": 367,
-  "art": "tabelle"
+  "zeile": 126,
+  "art": "text"
  },
  {
-  "name": "Bettina Vollbehr",
-  "alter": 57,
-  "rolle": "Pastorin der Den danske Menighed",
-  "text": "wohnt in Nordhörn. Ihre Vorgänger kamen alle vierzehn Tage über den See.",
+  "name": "Ines Kramer",
+  "alter": 33,
+  "rolle": "Erzieherin im städtischen Kindergarten",
+  "text": "Jugendarbeit unter anderem von Ines Kramer (33), Erzieherin im städtischen Kindergarten, die aus Bremen wegen der günstigen Miete kam und wegen der Freikirche blieb.",
   "band": "Gemeindebuch_der_Lundharde",
-  "abschnitt": "8 · Den danske Menighed",
+  "abschnitt": "07 · Freikirche Nesborg",
   "kopf": [
    "Gemeindebuch der Lundharde",
-   "8 · Den danske Menighed"
+   "07 · Freikirche Nesborg"
   ],
-  "zeile": 383,
+  "zeile": 126,
+  "art": "text"
+ },
+ {
+  "name": "Yannik Wendland",
+  "alter": 26,
+  "rolle": "Gitarre und Gesang",
+  "text": "Die Band: Yannik Wendland (26), Gitarre und Gesang, und Svenja Achterberg (29), Keyboard — beide auch in der Jugendarbeit aktiv.",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "07 · Freikirche Nesborg",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "07 · Freikirche Nesborg"
+  ],
+  "zeile": 126,
+  "art": "text"
+ },
+ {
+  "name": "Svenja Achterberg",
+  "alter": 29,
+  "rolle": "Keyboard — beide auch in der Jugendarbeit aktiv",
+  "text": "Die Band: Yannik Wendland (26), Gitarre und Gesang, und Svenja Achterberg (29), Keyboard — beide auch in der Jugendarbeit aktiv.",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "07 · Freikirche Nesborg",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "07 · Freikirche Nesborg"
+  ],
+  "zeile": 126,
+  "art": "text"
+ },
+ {
+  "name": "Marleen Woltering",
+  "alter": 49,
+  "rolle": "Pastorin",
+  "text": "Kirchenvorstand-Vorsitz: **Hidde Kamphuis (56)**. Älteste: **Tine Sietsma (63)**. Organist und Küster in Personalunion: **Gijs Everding (38)**.",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "08 · Frederikskoog",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "08 · Frederikskoog"
+  ],
+  "zeile": 140,
   "art": "prosa"
+ },
+ {
+  "name": "Hidde Kamphuis",
+  "alter": 56,
+  "rolle": "",
+  "text": "Kirchenvorstand-Vorsitz: Hidde Kamphuis (56).",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "08 · Frederikskoog",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "08 · Frederikskoog"
+  ],
+  "zeile": 140,
+  "art": "text"
+ },
+ {
+  "name": "Tine Sietsma",
+  "alter": 63,
+  "rolle": "",
+  "text": "Älteste: Tine Sietsma (63).",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "08 · Frederikskoog",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "08 · Frederikskoog"
+  ],
+  "zeile": 140,
+  "art": "text"
+ },
+ {
+  "name": "Gijs Everding",
+  "alter": 38,
+  "rolle": "",
+  "text": "Organist und Küster in Personalunion: Gijs Everding (38).",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "08 · Frederikskoog",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "08 · Frederikskoog"
+  ],
+  "zeile": 140,
+  "art": "text"
+ },
+ {
+  "name": "Trijntje de Boer",
+  "alter": 61,
+  "rolle": "",
+  "text": "Älteste: Trijntje de Boer (61) — aus eigener Mitte gewählt, ohne Amtstracht und ohne Titel außer diesem.",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "Mennonitengemeinde Frederikskoog",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "08 · Frederikskoog",
+   "Mennonitengemeinde Frederikskoog"
+  ],
+  "zeile": 152,
+  "art": "text"
+ },
+ {
+  "name": "Jorrit Andela",
+  "alter": 52,
+  "rolle": "",
+  "text": "Prediger: Jorrit Andela (52).",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "Mennonitengemeinde Frederikskoog",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "08 · Frederikskoog",
+   "Mennonitengemeinde Frederikskoog"
+  ],
+  "zeile": 152,
+  "art": "text"
+ },
+ {
+  "name": "Pieter Dijkema",
+  "alter": 58,
+  "rolle": "",
+  "text": "Diakon: Pieter Dijkema (58).",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "Mennonitengemeinde Frederikskoog",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "08 · Frederikskoog",
+   "Mennonitengemeinde Frederikskoog"
+  ],
+  "zeile": 152,
+  "art": "text"
+ },
+ {
+  "name": "Metje Frahm",
+  "alter": 47,
+  "rolle": "Pastorin",
+  "text": "sie betreut Langby und Sandhörn gemeinsam, beide Gemeinden sind zu klein für eine eigene Stelle. Kirchenvorstand-Vorsitz: **Silke-Maria Piening (52)**. Älteste: **Wibke Sohrmann (66)**. Küster und Organist in Personalunion: **Tord Hemme (44)**.",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "09 · Langby",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "09 · Langby"
+  ],
+  "zeile": 166,
+  "art": "prosa"
+ },
+ {
+  "name": "Silke-Maria Piening",
+  "alter": 52,
+  "rolle": "",
+  "text": "Kirchenvorstand-Vorsitz: Silke-Maria Piening (52).",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "09 · Langby",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "09 · Langby"
+  ],
+  "zeile": 166,
+  "art": "text"
+ },
+ {
+  "name": "Wibke Sohrmann",
+  "alter": 66,
+  "rolle": "",
+  "text": "Älteste: Wibke Sohrmann (66).",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "09 · Langby",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "09 · Langby"
+  ],
+  "zeile": 166,
+  "art": "text"
+ },
+ {
+  "name": "Tord Hemme",
+  "alter": 44,
+  "rolle": "",
+  "text": "Küster und Organist in Personalunion: Tord Hemme (44).",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "09 · Langby",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "09 · Langby"
+  ],
+  "zeile": 166,
+  "art": "text"
+ },
+ {
+  "name": "Metje Frahm",
+  "alter": 47,
+  "rolle": "Pastorin",
+  "text": "dieselbe Stelle wie in Langby, sie fährt jeden zweiten Sonntag hierher. Kirchenvorstand-Vorsitz: **Folke Edzards (61)**. Älteste: **Marret Gerkens (68)**. Küsterin: **Siebke Cornelißen (50)**.",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "10 · Sandhörn",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "10 · Sandhörn"
+  ],
+  "zeile": 182,
+  "art": "prosa"
+ },
+ {
+  "name": "Folke Edzards",
+  "alter": 61,
+  "rolle": "",
+  "text": "Kirchenvorstand-Vorsitz: Folke Edzards (61).",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "10 · Sandhörn",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "10 · Sandhörn"
+  ],
+  "zeile": 182,
+  "art": "text"
+ },
+ {
+  "name": "Marret Gerkens",
+  "alter": 68,
+  "rolle": "",
+  "text": "Älteste: Marret Gerkens (68).",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "10 · Sandhörn",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "10 · Sandhörn"
+  ],
+  "zeile": 182,
+  "art": "text"
+ },
+ {
+  "name": "Siebke Cornelißen",
+  "alter": 50,
+  "rolle": "",
+  "text": "Küsterin: Siebke Cornelißen (50).",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "10 · Sandhörn",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "10 · Sandhörn"
+  ],
+  "zeile": 182,
+  "art": "text"
+ },
+ {
+  "name": "Talke Junge",
+  "alter": 52,
+  "rolle": "Pastorin",
+  "text": "Kirchenvorstand-Vorsitz: **Erk Detken (58)**. Älteste: **Sietske Harbers (66)**. Küsterin: **Wiete Ockens (44)**.",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "11 · Bakendorp",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "11 · Bakendorp"
+  ],
+  "zeile": 198,
+  "art": "prosa"
+ },
+ {
+  "name": "Erk Detken",
+  "alter": 58,
+  "rolle": "",
+  "text": "Kirchenvorstand-Vorsitz: Erk Detken (58).",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "11 · Bakendorp",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "11 · Bakendorp"
+  ],
+  "zeile": 198,
+  "art": "text"
+ },
+ {
+  "name": "Sietske Harbers",
+  "alter": 66,
+  "rolle": "",
+  "text": "Älteste: Sietske Harbers (66).",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "11 · Bakendorp",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "11 · Bakendorp"
+  ],
+  "zeile": 198,
+  "art": "text"
+ },
+ {
+  "name": "Wiete Ockens",
+  "alter": 44,
+  "rolle": "",
+  "text": "Küsterin: Wiete Ockens (44).",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "11 · Bakendorp",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "11 · Bakendorp"
+  ],
+  "zeile": 198,
+  "art": "text"
+ },
+ {
+  "name": "Bente Zeller",
+  "alter": 54,
+  "rolle": "Pastorin",
+  "text": "ihr eigentlicher Hauptsitz liegt außerhalb des Kreises; bei 180 Einwohnern trägt Osterlund allein keine eigene Pfarrstelle, Holtum mit 500 Einwohnern hat gar kein eigenes Kirchengebäude. Sie kommt jeden dritten Sonntag nach Osterlund und übernimmt alles, was sonst anfällt — Taufen, Beerdigungen, Konfirmation für beide Orte zusammen.",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "12 · Osterlund und Holtum, gemeinsame Landpfarrstelle",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "12 · Osterlund und Holtum, gemeinsame Landpfarrstelle"
+  ],
+  "zeile": 212,
+  "art": "prosa"
+ },
+ {
+  "name": "Grietje Vollertsen",
+  "alter": 79,
+  "rolle": "bereits als Älteste des Ortes etabliert — übernimmt hier zusätzlich de",
+  "text": "Kirchenvorstand-Vorsitz (gemeinsam für beide Orte): Grietje Vollertsen (79), bereits als Älteste des Ortes etabliert — übernimmt hier zusätzlich den Vorsitz.",
+  "band": "Gemeindebuch_der_Lundharde",
+  "abschnitt": "12 · Osterlund und Holtum, gemeinsame Landpfarrstelle",
+  "kopf": [
+   "Gemeindebuch der Lundharde",
+   "12 · Osterlund und Holtum, gemeinsame Landpfarrstelle"
+  ],
+  "zeile": 214,
+  "art": "text"
  },
  {
   "name": "Bettina Vollbehr",

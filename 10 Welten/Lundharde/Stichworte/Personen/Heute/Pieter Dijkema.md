@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Diakon der Mennonitengemeinde
+58 Jahre
 
 ## Stichworte
+- Diakon: Pieter Dijkema (58)
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#6 · Die Mennonitengemeinde Frederikskoog]]
+- [[Gemeindebuch_der_Lundharde#Mennonitengemeinde Frederikskoog]]

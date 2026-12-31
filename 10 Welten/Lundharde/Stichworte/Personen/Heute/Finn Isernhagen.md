@@ -18,13 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-27 Jahre · Organist an der Marienkirche
+27 Jahre
 
 ## Stichworte
-- spielt sonntags auch mal ein modernes Arrangement statt nur Choräle
+- Organist: Finn Isernhagen (27) — spielt sonntags auch mal ein modernes Arrangement statt nur Choräle
 
 ## Verbunden mit
-- 
+- [[Fiona Vosshage]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#Marienkirche, Reetum]]
+- [[Gemeindebuch_der_Lundharde#05 · Marienkirche (Reetum) und die Außenstelle Nesborg]]

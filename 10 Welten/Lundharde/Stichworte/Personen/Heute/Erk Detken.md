@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Vorsitzender des Kirchenvorstands in Bakendorp
+58 Jahre
 
 ## Stichworte
+- Kirchenvorstand-Vorsitz: Erk Detken (58)
 
 ## Verbunden mit
-- [[Bakendorp]]
+- 
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#Bakendorp]]
+- [[Gemeindebuch_der_Lundharde#11 · Bakendorp]]

@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-44 Jahre · Küster und Organist in Langby
+44 Jahre
 
 ## Stichworte
+- Küster und Organist in Personalunion: Tord Hemme (44)
 
 ## Verbunden mit
-- [[Langby]]
+- 
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#Langby]]
+- [[Gemeindebuch_der_Lundharde#09 · Langby]]

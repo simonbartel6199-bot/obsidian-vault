@@ -21,15 +21,17 @@ tags: [lundharde, stichwort, person, entwurf]
 57 Jahre · Dompropst · Nesborg · Bistum Nesborg
 
 ## Stichworte
-- führt das Domkapitel und verwaltet das Kirchengut
+- führt das Domkapitel, verwaltet das Kirchengut
+- **Domkapellmeisterin Christine Sengbusch (44)** — leitet den Domchor
+- **Domorganist: Fiete Havermann (29)** — jüngster Kirchenmusiker des Kreises, bringt zeitgenössische Orgelmusik in die Gottesdienste, ohne die traditionellen Choräle zu verdrängen
 - immer in Eile, der eigentliche Betriebsleiter des Doms
 - Wenn etwas kaputt ist, ruft man ihn und nicht den Bischof
 
 ## Verbunden mit
-- [[Nesborg]] · [[Bistum Nesborg]] · [[Domhof (Nesborg)]]
+- [[Nesborg]] · [[Bistum Nesborg]] · [[Christine Sengbusch]] · [[Fiete Havermann]] · [[Domhof (Nesborg)]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#2 · Bistum Nesborg und Dom]]
+- [[Gemeindebuch_der_Lundharde#Dom St. Petri (Bischofskirche)]]
 - [[Stadtbuch_Nesborg#Bistum und Stift]]
 - [[Buch_der_Menschen_Nesborg#Ortsweit]]
 - [[Dom_St_Petri#Der Domhof]]

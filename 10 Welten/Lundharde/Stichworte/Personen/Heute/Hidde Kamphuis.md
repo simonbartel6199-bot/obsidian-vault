@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-56 Jahre · Vorsitzender des Kirchenvorstands in Frederikskoog
+56 Jahre
 
 ## Stichworte
+- Kirchenvorstand-Vorsitz: Hidde Kamphuis (56)
 
 ## Verbunden mit
-- [[Frederikskoog]]
+- [[Marleen Woltering]]
 
 ## Fundstellen
-- [[Gemeindebuch_der_Lundharde#Frederikskoog]]
+- [[Gemeindebuch_der_Lundharde#08 · Frederikskoog]]

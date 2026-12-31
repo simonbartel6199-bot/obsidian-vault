@@ -26,7 +26,7 @@ Baujahr: spätes 19. Jahrhundert, im selben Zug wie Bahnbau und Ausbau Norderhav
 - Die Räume: Er ist unbemannt und automatisiert, Wartung durch das WSA Reetum mit dem Tonnenleger Heimdall
 
 ## Verbunden mit
-- [[Lundharde]] · [[Bakenoog]] · [[Reetum]]
+- [[Lundharde]] · [[Bakenoog]] · [[Reetum]] · [[Kirche Bakendorp]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-01 · Leuchtturm Bakenplate · A]]
