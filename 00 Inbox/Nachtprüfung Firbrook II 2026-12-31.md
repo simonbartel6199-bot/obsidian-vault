@@ -13,7 +13,7 @@ tags: [bericht, nachtpruefung]
 ## Inhaltlich (Claude)
 
 - [ ] **Rückfrage** · [[Wohnungsbuch_Speicherufer_6 II#4 · Räume im Detail]] (Z. 84) ↔ [[Themenband_Infrastruktur II#4 · Fernwärme]] (Z. 125), [[Viertelband_Neustadt II#7 · Infrastruktur und Versorgung]] (Z. 281): Die Dachwohnung am Speicherufer wird mit Fernwärme geheizt; angeschlossen sind in der Neustadt laut beiden Bänden nur die Häuser an den vier Hauptstraßen, und das Speicherufer gehört nicht dazu – Soll das Speicherufer in beiden Bänden als angeschlossen ergänzt werden, oder heizt das Haus anders?
-- [ ] **Widerspruch** · [[Hausbuch_Haselweg_12 II#1 · Grundstück]] (Z. 44) ↔ [[Hausbuch_Haselweg_12 II#Steckbrief]] (Z. 23), [[Hausbuch_Haselweg_12 II#3 · Grundriss und Flächenübersicht]] (Z. 113): Die alte Scheunenwohnung hat einmal „knapp 20 m²“, sonst „knapp 19 m²“ und 18,9 m² – es gelten die 18,9 m² aus der Flächenübersicht, Z. 44 also „knapp 19 m²“.
+- [x] **Widerspruch** · [[Hausbuch_Haselweg_12 II#1 · Grundstück]] (Z. 44) ↔ [[Hausbuch_Haselweg_12 II#Steckbrief]] (Z. 23), [[Hausbuch_Haselweg_12 II#3 · Grundriss und Flächenübersicht]] (Z. 113): Die alte Scheunenwohnung hat einmal „knapp 20 m²“, sonst „knapp 19 m²“ und 18,9 m² – es gelten die 18,9 m² aus der Flächenübersicht, Z. 44 also „knapp 19 m²“.
 
 Gelesen: die Änderungen seit der letzten Nacht, darunter die Hausbücher Mohnweg 18, Haselweg 12, Netzgasse 31 und Turoldgasse 9 (Entwurf) und das Wohnungsbuch Speicherufer 6 ganz, dazu die Gegenstellen in Viertel-, Orts- und Themenbänden, Gebäudeführer, Buch der Menschen und Terminkalender. Nicht gelesen: die erzeugten Lesefassungen Beziehungsnetz und Stadtkalender. Die Rechenprobe der Flächen, Maße und Alter ergab sonst keine Abweichung. Werkzeug: `hersteller.py` liest beim Opel Rocks (Fuhrparkdokument_Privatfahrzeuge, Z. 68) den Verbrauch 7,2 kWh/100 km als Akkugröße.
 
@@ -21,7 +21,7 @@ Gelesen: die Änderungen seit der letzten Nacht, darunter die Hausbücher Mohnwe
 
 ### Fehler (1)
 
-- [ ] Fuhrpark: Angabe weicht von der Herstellerangabe ab: dokument: Fuhrparkdokument_MacPherson_Hof · fahrzeug: Defender · zeile: 161 · modell: Land Rover Defender 110 Station Wagon 2.2 TD4, Baujahr 2015 · merkmal: hoehe_mm (mm) · angabe: 2060 · hersteller: 2021 · quelle: https://shorelinevehicles.com/articles/land-rover-defender-dimensions · abgerufen: 2026-12-31 %%fp:e4fee39b000d%%
+- [x] Fuhrpark: Angabe weicht von der Herstellerangabe ab: dokument: Fuhrparkdokument_MacPherson_Hof · fahrzeug: Defender · zeile: 161 · modell: Land Rover Defender 110 Station Wagon 2.2 TD4, Baujahr 2015 · merkmal: hoehe_mm (mm) · angabe: 2060 · hersteller: 2021 · quelle: https://shorelinevehicles.com/articles/land-rover-defender-dimensions · abgerufen: 2026-12-31 %%fp:e4fee39b000d%%
 
 ## Gesamtstand
 
