@@ -4,6 +4,8 @@ Alles, was sich oft wiederholt (Bäume, Laternen, Bänke, Tische, Hecken, Zaun),
 die 3D-Ansicht setzt es ein. Gebäude, Wege und Wasser liegen im Modell und tragen dort den Zusatz p_. Ein Ort ist (Grad, Radius) um die Feldmitte."""
 import base64, math, random, struct
 
+import bahnhof
+
 PI = math.pi
 # ---------------------------------------------------------------- MASSE
 PLATZ, INNEN, AUSSEN, ZAUN = 176.0, 190.0, 350.0, 408.0      # Vorplatz, innerer und äußerer Rundweg, Zaun: Radien
@@ -18,7 +20,7 @@ SPIEL = (67.5, 280.0, 29.0); WIESE = (157.5, 286.0, 40.0); ROSEN = (247.5, 275.0
 FARBEN = dict(weg=(.80, .74, .62), wegrand=(.62, .59, .52), platte=(.80, .77, .70), zebra=(.95, .95, .92), strasse=(.36, .37, .38), rasen2=(.42, .58, .30), teich=(.20, .42, .46), ufer=(.60, .56, .42), sand=(.88, .80, .60), rinde=(.52, .36, .24), kunst=(.62, .30, .24),
               putz1=(.95, .88, .70), putz2=(.80, .87, .80), putz3=(.93, .80, .72), kupfer=(.40, .62, .54), schiefer=(.30, .33, .38), scheibe=(.30, .42, .48), gewaechs=(.66, .84, .82), eisen=(.86, .90, .84), eisengruen=(.15, .30, .25), sprosse=(.94, .93, .88), erde=(.36, .27, .19), hecke=(.20, .38, .18),
               laub1=(.33, .52, .22), laub2=(.42, .60, .26), laub3=(.27, .45, .20), blut=(.44, .20, .20), birke=(.56, .69, .33), nadel=(.16, .34, .22), eibe=(.17, .33, .17), bluete=(.95, .72, .78), palme=(.30, .52, .24), stamm=(.36, .28, .21), weiss=(.93, .92, .88), schwarz=(.12, .13, .14),
-              rot=(.78, .20, .18), gelb=(.95, .76, .22), blau=(.24, .42, .66), lila=(.50, .34, .62), rosa=(.92, .52, .62), orange=(.93, .54, .18), terra=(.70, .40, .26), strahl=(.86, .94, .97), schirm1=(.95, .92, .82), schirm2=(.18, .37, .31))
+              rot=(.78, .20, .18), gelb=(.95, .76, .22), blau=(.24, .42, .66), lila=(.50, .34, .62), rosa=(.92, .52, .62), orange=(.93, .54, .18), **bahnhof.FARBEN, terra=(.70, .40, .26), strahl=(.86, .94, .97), schirm1=(.95, .92, .82), schirm2=(.18, .37, .31))
 MUSTER, ORTE = {}, {}; TEILE = {}; WEGE, BAUTEN, LAMPEN, KONFLIKTE = [], [], [], []
 N = 460; RASTER = bytearray((2 * N) ** 2)                    # ein Feld je Quadratmeter
 RASEN, WEG, BAU, WASSER, SPIELT, BEET, FREI, BAUM = range(8)
@@ -264,10 +266,10 @@ def bogenwand(farbe, o, u0, u1, y0, y1, mitten, hb, ys, tuer=(), sockel=.8, glas
     for i, m in enumerate(mitten):
         unten = y0 if i in tuer else y0 + sockel; seg = 8 if rund else 1; f = lambda x: ys + (math.sqrt(max(0, hb * hb - x * x)) if rund else 0); x = [-hb * math.cos(PI * j / seg) for j in range(seg + 1)]
         if unten > y0: q(farbe, m - hb, m + hb, y0, unten); viereck("stein", o(m - hb - .1, .12, unten), o(m + hb + .1, .12, unten), o(m + hb + .1, -tief, unten), o(m - hb - .1, -tief, unten)); q("stein", m - hb - .1, m + hb + .1, unten - .16, unten, .12)
-        for a, b in zip(x, x[1:]): viereck(farbe, o(m + a, 0, f(a)), o(m + b, 0, f(b)), o(m + b, 0, y1), o(m + a, 0, y1)); viereck("stein", o(m + a, 0, f(a)), o(m + b, 0, f(b)), o(m + b, -tief, f(b)), o(m + a, -tief, f(a))); viereck(glas, o(m + a, -tief, unten), o(m + b, -tief, unten), o(m + b, -tief, f(b)), o(m + a, -tief, f(a)))
+        for a, b in zip(x, x[1:]): viereck(farbe, o(m + a, 0, f(a)), o(m + b, 0, f(b)), o(m + b, 0, y1), o(m + a, 0, y1)); viereck("stein", o(m + a, 0, f(a)), o(m + b, 0, f(b)), o(m + b, -tief, f(b)), o(m + a, -tief, f(a))); glas and viereck(glas, o(m + a, -tief, unten), o(m + b, -tief, unten), o(m + b, -tief, f(b)), o(m + a, -tief, f(a)))
         for s in (-hb, hb): viereck("stein", o(m + s, 0, unten), o(m + s, -tief, unten), o(m + s, -tief, ys), o(m + s, 0, ys))
-        for j in range(1, sprossen + 1): x_ = -hb + 2 * hb * j / (sprossen + 1); q("sprosse", m + x_ - .04, m + x_ + .04, unten, f(x_), -tief + .04)
-        for y in (ys, (unten + ys) / 2): q("sprosse", m - hb, m + hb, y - .04, y + .04, -tief + .045)
+        for j in range(1, sprossen + 1 if glas else 0): x_ = -hb + 2 * hb * j / (sprossen + 1); q("sprosse", m + x_ - .04, m + x_ + .04, unten, f(x_), -tief + .04)
+        for y in (ys, (unten + ys) / 2) if glas else (): q("sprosse", m - hb, m + hb, y - .04, y + .04, -tief + .045)
         if rund: U.schmuck.bogen("stein", lambda u, n, y, m=m: o(m + u, n, y), ys, hb, hb + .22, 0, .08, 8); U.schmuck.kiste("stein", o, m - .16, m + .16, 0, .16, ys + hb - .05, ys + hb + .45)
 
 
@@ -567,9 +569,13 @@ def strahlen(grad, r, R, richtungen, bis):
 def rund(r, von, bis): n = max(8, round((bis - von) / 1.5)); return [pp(von + (bis - von) * i / n, r) for i in range(n + 1)]
 
 
+def globals_():
+    import sys; return sys.modules[__name__]
+
+
 def bauen(S_):
     global S, U, G, viereck
-    S, U, G = S_, S_.umlaeufe, S_.GELAENDE; viereck = S.viereck; U.stab_ = S.stab; alt = S.TEILE; alle_muster(); S.TEILE = TEILE; stadion_schilder = len(U.SCHILDER)
+    S, U, G = S_, S_.umlaeufe, S_.GELAENDE; viereck = S.viereck; U.stab_ = S.stab; alt = S.TEILE; alle_muster(); bahnhof.A, bahnhof.V, bahnhof.U = globals_(), viereck, U; bahnhof.muster(); S.TEILE = TEILE; stadion_schilder = len(U.SCHILDER)
     # 1. Flächen, auf denen nichts wachsen darf: Vorplatz, Rampe mit Straße, alles außerhalb des Zauns
     for i in range(-N, N):
         for j in range(-N, N):
@@ -690,13 +696,13 @@ def bauen(S_):
     for w in WEGE:
         for x, z, bl in entlang(w["p"], 9 if w["breite"] > 5 else 14, z_.uniform(2, 8), .01): d = z_.uniform(-.42, .42) * w["breite"]; t = math.radians(bl); x, z = x + d * math.cos(t), z + d * math.sin(t); (U_LEUTE.append((x, z, bl + 90 + 180 * (z_.random() < .5) + z_.uniform(-25, 25))) if bei(x, z) == WEG and sicht(x, z, 4) and math.hypot(x, z) < ZAUN + 2 else None)
     for _ in range(260): x, z = pp(z_.uniform(0, 360), z_.uniform(139, 174)); (U_LEUTE.append((x, z, z_.uniform(0, 360))) if bei(x, z) == WEG and sicht(x, z, 4) else None)
-    S.TEILE = alt; ZAHL.update(zaehlen(hoehe), schilder=len(U.SCHILDER) - stadion_schilder)
+    bahnhof.bauen(globals_()); S.TEILE = alt; ZAHL.update(zaehlen(hoehe), bahn=bahnhof.zahlen(), schilder=len(U.SCHILDER) - stadion_schilder)
     for k, v in TEILE.items(): alt["p_" + k] = v; S.FARBEN["p_" + k] = S.FARBEN[k]
 
 
 ZAHL = {}
 def zaehlen(hoehe):
-    b = {a: sum(len(ORTE.get(k, ())) for k in l) for a, l in dict(baeume=("linde", "eiche", "ahorn", "buche", "birke", "kirsche", "fichte", "weide"), kandelaber=("kandelaber",), laternen=("laterne",), baenke=("bank",), buesche=("busch",), tische=("tisch", "schirmtisch", "schirmtisch2", "biertisch")).items()}
+    b = {a: sum(math.hypot(*q[:2]) < ZAUN + 5 for k in l for q in ORTE.get(k, ())) for a, l in dict(baeume=("linde", "eiche", "ahorn", "buche", "birke", "kirsche", "fichte", "weide"), kandelaber=("kandelaber",), laternen=("laterne",), baenke=("bank",), buesche=("busch",), tische=("tisch", "schirmtisch", "schirmtisch2", "biertisch")).items()}
     a = [0] * 8
     for j in range(-N, N):
         for i in range(-N, N):
@@ -719,8 +725,8 @@ def daten():
     m = {}
     for n, f in MUSTER.items():
         m[n] = [[[k, [round(c, 3) for c in S.FARBEN[k]], base64.b64encode(struct.pack(f"<{9 * len(d)}h", *(round(v * 1000) for t in d for i in t for v in p[i]))).decode()] for k, (p, d) in teile.items()] for teile in f]
-    orte = {n: base64.b64encode(b"".join(struct.pack("<5h", round(x * 50), round(z * 50), round(y * 100), round(w % (2 * PI) * 5000), round(s * 1000)) for x, z, y, w, s in l)).decode() for n, l in ORTE.items()}
-    return dict(muster=m, orte=orte, leute=base64.b64encode(b"".join(struct.pack("<5h", round(q[0] * 50), round(q[1] * 50), -5, round(math.radians(q[2]) % (2 * PI) * 5000), round((q[3] if len(q) > 3 else 1) * 1000)) for q in U_LEUTE)).decode(), lampen=[[round(a, 1), round(b, 1), h] for a, b, h in LAMPEN], blick=blicke(), zaun=ZAUN)
+    orte = {n: base64.b64encode(b"".join(struct.pack("<5h", round(x * 40), round(z * 40), round(y * 100), round(w % (2 * PI) * 5000), round(s * 1000)) for x, z, y, w, s in l)).decode() for n, l in ORTE.items()}
+    return dict(muster=m, orte=orte, leute=base64.b64encode(b"".join(struct.pack("<5h", round(q[0] * 40), round(q[1] * 40), round((q[4] if len(q) > 4 else -.05) * 100), round(math.radians(q[2]) % (2 * PI) * 5000), round((q[3] if len(q) > 3 else 1) * 1000)) for q in U_LEUTE)).decode(), lampen=[[round(a, 1), round(b, 1), h] for a, b, h in LAMPEN], blick={**blicke(), **bahnhof.blicke()}, loecher=bahnhof.loecher(), zaun=ZAUN)
 
 
 def pruefen(ok, z):
@@ -737,13 +743,13 @@ def pruefen(ok, z):
             if PLATZ < math.hypot(x, zz) < ZAUN: d = min((math.dist((x, zz), a) for i in (-1, 0, 1) for j in (-1, 0, 1) for a in g.get((int(x // 30) + i, int(zz // 30) + j), ())), default=99); dunkel[0] += d > 22; dunkel[1] += 1
     r.append(ok(dunkel[0] / dunkel[1] < .02, f"Licht: {1 - dunkel[0] / dunkel[1]:.1%} der Wege liegen höchstens 22 m von einer Laterne"))
     frei_ = min(math.hypot(x, zz) for n, l in ORTE.items() if n not in ("kandelaber", "bank") for x, zz, *_ in l); bud = min(math.hypot(x, zz) for _, _, x, zz, *_ in BAUTEN) - 2; r.append(ok(min(frei_, bud, 160) - S.umlaeufe.FASSADE >= 20, f"vor der Fassade bleiben ringsum {160 - S.umlaeufe.FASSADE:.0f} m frei für Besucher und Feuerwehr"))
-    return all(r)
+    r.append(bahnhof.pruefen(ok)); return all(r)
 
 
 def svg():
     """Plan des Parks."""
-    X = 440; hexe = lambda c: "#%02x%02x%02x" % tuple(round(v * 255) for v in S.FARBEN[c]); o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-X} {-X} {2 * X} {2 * X}" font-family="Helvetica,Arial,sans-serif"><title>Parkanlage</title><rect x="{-X}" y="{-X}" width="{2 * X}" height="{2 * X}" fill="#e9ece0"/><circle r="{ZAUN + 11}" fill="none" stroke="#8b8d8e" stroke-width="9"/><circle r="{ZAUN}" fill="#bcd3a0" stroke="#26483c" stroke-width="1.6"/>']
-    pl = lambda p: " ".join(f"{a:.1f},{b:.1f}" for a, b in p)
+    X = 440; hexe = lambda c: "#%02x%02x%02x" % tuple(round(v * 255) for v in S.FARBEN[c]); o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-480 {-X} 1320 {2 * X}" font-family="Helvetica,Arial,sans-serif"><title>Parkanlage</title><rect x="-480" y="{-X}" width="1320" height="{2 * X}" fill="#e3e8d6"/><circle r="{ZAUN + 11}" fill="none" stroke="#8b8d8e" stroke-width="9"/><circle r="{ZAUN}" fill="#bcd3a0" stroke="#26483c" stroke-width="1.6"/>']
+    BO, BT = bahnhof.svg(None); o[-1] = o[-1].replace('<circle r="' + str(ZAUN + 11), "".join(BO) + '<circle r="' + str(ZAUN + 11), 1); pl = lambda p: " ".join(f"{a:.1f},{b:.1f}" for a, b in p)
     for g, r, R, f in ((*WIESE, "#cfe2ae"), (*SPIEL, hexe("sand")), (*WALD, hexe("rinde")), (*ROSEN, "#e8b9bd"), (*MARKT, hexe("platte")), (*STAUDEN, "#c9b4d6"), (*LABYRINTH, "#5f8a4e")): x, z = pp(g, r); o.append(f'<circle cx="{x:.1f}" cy="{z:.1f}" r="{R}" fill="{f}"/>')
     for w in WEGE: o.append(f'<polyline points="{pl(w["p"])}" fill="none" stroke="#f3ead3" stroke-width="{w["breite"]}"/>')
     q = ort(0, 0, SERVICE); a, b = q(0, 199, 0), q(0, ZAUN + 8, 0); o.append(f'<path d="M{a[0]:.1f} {a[2]:.1f}L{b[0]:.1f} {b[2]:.1f}" stroke="#77797b" stroke-width="7.5"/><circle r="{PLATZ}" fill="#e6dfce"/><circle cx="292" r="25" fill="#f3ead3"/><circle cx="292" r="8.6" fill="{hexe("teich")}"/>')
@@ -751,11 +757,11 @@ def svg():
     for n, f, rad in (("linde", "#4f8a3a", 3.6), ("ahorn", "#5f9a42", 3.8), ("eiche", "#3f7532", 4.6), ("buche", "#7a3b3a", 4.4), ("birke", "#8fb356", 2.6), ("fichte", "#2b5a3a", 2.6), ("kirsche", "#e9a9b8", 2.8), ("weide", "#9dbb5e", 4)): o.append(f'<path d="{"".join(f"M{x:.0f} {z:.0f}h0" for x, z, *_ in ORTE.get(n, ()))}" stroke="{f}" stroke-width="{2 * rad:.1f}" stroke-linecap="round" opacity=".8"/>')
     o.append(f'<path d="{"".join(f"M{x:.0f} {z:.0f}h0" for x, z, _ in LAMPEN)}" stroke="#e08a00" stroke-width="2.4" stroke-linecap="round"/>')
     for n, art, x, z, bl, b, t_ in BAUTEN:
-        if n == "Heckenlabyrinth": continue
+        if n == "Heckenlabyrinth" or art in ("Bahnhof", "Haltestelle"): continue
         q = ort(x, z, bl); f = {"Bude": "#c4552d", "Pavillon": "#7d5aa6", "Gewächshaus": "#2c7f8c", "Toiletten": "#666"}.get(art, "#a8432f"); o.append(f'<polygon points="{pl(q(u, v, 0)[::2] for u, v in ((-b / 2, -t_ / 2), (b / 2, -t_ / 2), (b / 2, t_ / 2), (-b / 2, t_ / 2)))}" fill="{f}" stroke="#fff" stroke-width=".8"/>')
     o.append(f'<circle r="{S.umlaeufe.FASSADE}" fill="#8d9793" stroke="#444" stroke-width="1.5"/><circle r="63" fill="#5d9a4b"/>'); T = lambda x, y, s, g=9: o.append(f'<text x="{x:.0f}" y="{y:.0f}" font-size="{g}" font-weight="700" text-anchor="middle" fill="#16201c" stroke="#fff" stroke-width="2.4" paint-order="stroke">{s}</text>')
     T(0, 96, "Stadion", 15); T(155, 3, "Portal"); T(-150, 3, "Videowand", 7)
     for n, art, x, z, *_ in BAUTEN:
-        if art not in ("Bude", "Toiletten"): T(x, z + (22 if art == "Gewächshaus" else 12), n)
+        if art not in ("Bude", "Toiletten", "Bahnhof", "Haltestelle"): T(x, z + (22 if art == "Gewächshaus" else 12), n)
     for g, r, s in ((*SPIEL[:2], "Großer Spielplatz"), (*WALD[:2], "Waldspielplatz"), (WIESE[0], WIESE[1] + 30, "Festwiese"), (ROSEN[0], ROSEN[1] + 20, "Rosengarten"), (*MARKT[:2], "Markt mit Buden"), (TEICH[0] + 6, TEICH[1], "Teich")): x, z = pp(g, r); T(x, z + 3, s)
-    x, z = pp(SERVICE, 300); T(x, z, "Zufahrt Rampe", 7); o.append(f'<path d="M{-X + 14} {X - 16}h100" stroke="#222" stroke-width="3"/>'); T(-X + 64, X - 22, "100 m"); o.append(f'<circle cx="{X - 130}" cy="{X - 20}" r="2.4" fill="#e08a00"/>'); T(X - 78, X - 17, "Laterne, Kandelaber", 8); return "\n".join(o + ["</svg>"])
+    [T(*q) for q in BT]; x, z = pp(SERVICE, 300); T(x, z, "Zufahrt Rampe", 7); o.append(f'<path d="M{-X + 14} {X - 16}h100" stroke="#222" stroke-width="3"/>'); T(-X + 64, X - 22, "100 m"); o.append(f'<circle cx="{X - 130}" cy="{X - 20}" r="2.4" fill="#e08a00"/>'); T(X - 78, X - 17, "Laterne, Kandelaber", 8); return "\n".join(o + ["</svg>"])
