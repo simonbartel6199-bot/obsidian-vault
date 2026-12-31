@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 11. November
 
 ## Stichworte
-- Domplatz; Laternenumzug der Kinder aus allen Kindergärten und Grundschulen, St. Martin zu Pferd, danach Feuer und Brezeln unter den Linden
+- Domplatz · fest · der älteste Kindertermin der Stadt, Laternenumzug der Kinder aus allen Kindergärten und Grundschulen, St. Martin zu Pferd, danach Feuer und Brezeln unter den Linden
 
 ## Verbunden mit
 - [[Nesborg]]

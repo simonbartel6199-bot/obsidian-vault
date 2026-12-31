@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 2. Samstag im November
 
 ## Stichworte
-- Hochschule für Ozeanografie und Wissenschaftshafen; Labore und Schiffe offen, Vorträge für alle, Mitmachstationen für Kinder
+- Hochschule für Ozeanografie und Wissenschaftshafen · Hochschule · formelbasiert · Labore und Schiffe offen, Vorträge für alle, Mitmachstationen für Kinder
 
 ## Verbunden mit
 - [[Reetum]] · [[Hochschule für Ozeanografie (Reetum)]]

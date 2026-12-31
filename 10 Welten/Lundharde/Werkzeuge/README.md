@@ -26,7 +26,7 @@ Notizen mit dem Tag `handgepflegt` bleiben, wie sie sind. Heißt in einer andere
 
 ## Nachschlagen
 
-- `python3 namen.py pruefen "<Name>"`, `vorschlag w 34`, `zaehler` – liest das [[Namensregister_der_Lundharde|Namensregister]], ändert es nicht
+- `python3 namen.py pruefen "<Name>"`, `vorschlag w 34`, `vorschlag w 34 koog`, `zaehler` – liest das [[Namensregister_der_Lundharde|Namensregister]]; `zaehler --schreiben` setzt dort die Zähler neu (macht `alle_notizen.sh`), der Vorrat wird von Hand ergänzt
 - **Eine Karte für alles:** `python3 plan.py finde "<Text>"`, `messen "<A>" "<B>"` (Luftlinie, zu Fuß, mit dem Auto, auch von Ort zu Ort), `umkreis "<A>" [Meter]`, `karte "<A>" [Meter] [Datei]` (kleiner Ausschnitt, auch fürs Handy), `pruefen`; liest `Plaene/Gesamtkarte_Lundharde.svg` und die beiden Register
 - Einzelne Pläne: `python3 plan.py liste`, `orte <Plan>`, `messen <Plan> "<A>" "<B>"`
 - `python3 termine.py tag JJJJ-MM-TT`, `tagesplan JJJJ-MM-TT`, `pruefen` – rechnet die Regeln der Jahrbücher und des Kreisterminkalenders

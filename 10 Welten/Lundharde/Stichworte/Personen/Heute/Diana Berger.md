@@ -23,7 +23,7 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 
 ## Verbunden mit
-- [[Nesborg]] · [[Yachtclub Nesborg]]
+- [[Nesborg]] · [[Ansegeln des Yachtclubs]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Yachtclub Nesborg]]

@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 2. Sonntag im September
 
 ## Stichworte
-- Heimatverein unter Gunnar Eckert führt über die Domhalbinsel, in Häuser, die sonst zu sind
+- Domhalbinsel · Heimatverein Nesborg · formelbasiert · Führungen durch Häuser, die sonst geschlossen sind
 
 ## Verbunden mit
-- [[Nesborg]] · [[Gunnar Eckert]] · [[Domhalbinsel]]
+- [[Nesborg]] · [[Domhalbinsel]] · [[Heimatverein Nesborg]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#September]]

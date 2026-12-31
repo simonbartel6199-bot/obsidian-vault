@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Beweglich, Nikolaus
 
 ## Stichworte
-- Bahnhof; die einzige Winterfahrt des Eisenbahnvereins, mit Nikolaus im Zug und Kinderpunsch
+- Bahnhof · Eisenbahnverein Reetum · fest · die einzige Winterfahrt, mit Nikolaus im Zug und Kinderpunsch
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Reetum]] · [[Eisenbahnverein Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Dezember]]

@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 3. Sonntag im September
 
 ## Stichworte
-- Marktplatz Reetum; kreisweites Event, siehe Jahrbuch Reetum
+- Marktplatz Reetum · Kunstverein Lundharde · formelbasiert · für den ganzen Kreis ([[Jahrbuch_Reetum|Jahrbuch Reetum]])
 
 ## Verbunden mit
-- [[Nesborg]] · [[Reetum]]
+- [[Nesborg]] · [[Reetum]] · [[Kunstverein Lundharde]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#September]]

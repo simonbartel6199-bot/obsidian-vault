@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. Wochenende im September
 
 ## Stichworte
-- Domplatz, Halbinsel und Am Sande; das größte Fest der Stadt, ausgerichtet von der Straußjugend
+- Domplatz, Halbinsel und Am Sande · Straußjugend Nesborg · formelbasiert · das größte Fest der Stadt, von Mittwoch bis Dienstag (Kapitel 3)
 
 ## Verbunden mit
-- [[Nesborg]] · [[Am Sande]]
+- [[Nesborg]] · [[Am Sande]] · [[Straußjugend Nesborg]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#September]]

@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letztes Augustwochenende
 
 ## Stichworte
-- Hafen, alle drei Vereine gemeinsam
+- Hafen · alle drei Vereine · formelbasiert
 
 ## Verbunden mit
 - [[Bakendorp]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#04 · Bakendorp]]
+- [[Kreisterminkalender_der_Lundharde#4 · Bakendorp]]

@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. Advent bis 26. Dezember
 
 ## Stichworte
-- Markt; Buden rings um den Reetbrunnen, täglich ab sechzehn Uhr
+- Markt, rings um den Reetbrunnen · beweglich · täglich ab 16 Uhr, auch über die Feiertage
 
 ## Verbunden mit
 - [[Reetum]]

@@ -10,7 +10,7 @@ organisation: ["[[Bistum Nesborg]]"]
 rolle: "Bischof von Nesborg; Bischof"
 ort: ["[[Nesborg]]"]
 ort_art: "Viertel"
-quelle: ["Gemeindebuch_der_Lundharde", "Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg", "Politisches_Netz_der_Lundharde"]
+quelle: ["Dom_St_Petri", "Gemeindebuch_der_Lundharde", "Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Konrad Steinkamp
@@ -21,6 +21,7 @@ tags: [lundharde, stichwort, person, entwurf]
 63 Jahre · Bischof von Nesborg · Bischof · Nesborg · Bistum Nesborg
 
 ## Stichworte
+- zelebriert an den hohen Festen selbst
 - steht dem Bistum seit elf Jahren vor und führt die fünf katholischen Pfarreien des Kreises als gemeinsamen Pfarrverband
 - groß, hager, spricht leise
 - Er kam aus dem Rheinland und brauchte zehn Jahre, bis man ihn nicht mehr als Zugereisten behandelte
@@ -29,6 +30,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Nesborg]] · [[Bistum Nesborg]] · [[Christmette]]
 
 ## Fundstellen
+- [[Dom_St_Petri#Wer hier arbeitet]]
 - [[Gemeindebuch_der_Lundharde#2 · Bistum Nesborg und Dom]]
 - [[Stadtbuch_Nesborg#Bistum und Stift]]
 - [[Buch_der_Menschen_Nesborg#Ortsweit]]

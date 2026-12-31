@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 2. Adventswochenende
 
 ## Stichworte
-- Lange Straße, mit den Kopflinden geschmückt — der Weihnachtsmarkt des Dorfes
+- Lange Straße · Dorfverein Langby · beweglich · der Weihnachtsmarkt des Dorfes, die Kopflinden sind geschmückt
 
 ## Verbunden mit
 - [[Langby]] · [[Lange Straße]] · [[Dorfverein Langby]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#02 · Langby]]
+- [[Kreisterminkalender_der_Lundharde#2 · Langby]]

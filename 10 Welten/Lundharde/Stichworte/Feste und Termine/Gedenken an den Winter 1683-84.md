@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letzter Sonntag im Januar
 
 ## Stichworte
-- Marienkirche; kurzer Gottesdienst für die Toten des Wiederaufbauwinters nach dem Nesborger Brand
+- Marienkirche · Kirchengemeinde St. Marien · formelbasiert · ein kurzer Gottesdienst für die Toten des Winters nach dem Nesborger Brand, es kommen zwölf Leute; die Liste der Namen hängt im Brand- und Feuerwehrmuseum in Nesborg
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Reetum]] · [[St. Marien (Nesborg)]] · [[Brand- und Feuerwehrmuseum (Nesborg)]] · [[Nesborg]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Januar]]

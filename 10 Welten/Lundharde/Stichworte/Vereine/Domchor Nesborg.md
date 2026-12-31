@@ -21,7 +21,7 @@ Träger ist das Domkapitel
 - Christine Sengbusch (44), Domkapellmeisterin — leitet den Domchor.
 
 ## Verbunden mit
-- [[Nesborg]] · [[Christine Sengbusch]] · [[Dom St. Petri (Nesborg)]]
+- [[Nesborg]] · [[Christine Sengbusch]] · [[Dom St. Petri (Nesborg)]] · [[Adventskonzert des Domchors]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Domchor Nesborg]]

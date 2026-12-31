@@ -22,7 +22,7 @@ Hof 2 · Weihnachtsbäume. Bis 1998 hieß der Hof Süderkoppel, danach hat ihn n
 - Windgenossenschaft: Genosse ohne Anlage
 
 ## Verbunden mit
-- [[Daniela Habben]] · [[Emil Habben]] · [[Hayo Habben]] · [[Reetum]] · [[Nesborg]] · [[Heidhus]] · [[Heidkate]]
+- [[Daniela Habben]] · [[Emil Habben]] · [[Hayo Habben]] · [[Reetum]] · [[Nesborg]] · [[Heidhus]] · [[Heidkate]] · [[Weihnachtsbaumverkauf der Tannenkoppel]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 2 · Tannenkoppel]]

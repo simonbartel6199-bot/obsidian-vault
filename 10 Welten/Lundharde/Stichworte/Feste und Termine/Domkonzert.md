@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Beweglich, Pfingstsonntag
 
 ## Stichworte
-- Dom St. Petri; Domchor und Domsingschule gemeinsam, das größte Konzert des Jahres
+- Dom St. Petri · Christine Sengbusch · beweglich · Domchor und Domsingschule gemeinsam, das größte Konzert des Jahres
 
 ## Verbunden mit
-- [[Nesborg]] · [[Dom St. Petri (Nesborg)]]
+- [[Nesborg]] · [[Dom St. Petri (Nesborg)]] · [[Christine Sengbusch]]
 
 ## Fundstellen
 - [[Jahrbuch_Nesborg#Mai]]

@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. Samstag im August
 
 ## Stichworte
-- vor der Werkstatthalle im Sülzviertel; Grillen, Livemusik von Yannik Wendland und Svenja Achterberg, offen für alle, nicht nur Mitglieder
+- vor der Werkstatthalle im Sülzviertel · Freikirche · formelbasiert · für alle, mit Grillen und Livemusik von Yannik Wendland und Svenja Achterberg
 
 ## Verbunden mit
 - [[Nesborg]] · [[Sülzviertel]] · [[Yannik Wendland]] · [[Svenja Achterberg]]

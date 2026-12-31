@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letzter Sonntag im Oktober
 
 ## Stichworte
-- Bahnhof; letzte Fahrt des Jahres, danach steht alles bis Ostern im Lokschuppen
+- Bahnhof · Eisenbahnverein Reetum · formelbasiert · letzte Fahrt bis Ostern
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Reetum]] · [[Eisenbahnverein Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Oktober]]

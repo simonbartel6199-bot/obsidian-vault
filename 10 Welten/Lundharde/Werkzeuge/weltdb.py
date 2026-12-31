@@ -2210,31 +2210,65 @@ def _zahl(t):
 
 
 def kennzahlen_lesen():
-    """Zahlenregister der Lundharde → [(nr, abschnitt, gegenstand, wert_text, wert, ungefähr, einheit, fundstelle, band, kern)].
-    Gelesen werden die Tabellen „| Gegenstand | Wert |“ (die Einheit steht im Kopf) und die Punkte „- Gegenstand: Wert, Wert“."""
-    ZR = "Zahlenregister_der_Lundharde"; out = []; ab = ""; kopf = None
-    def dazu(g, w, e):
-        g, w = (re.sub(r"[*]+", "", x).strip() for x in (g, w))
-        if not re.search(r"\d", w): return
-        kern = " ".join(x for x in re.findall(r"[A-Za-zÄÖÜäöüß][\wäöüß-]{3,}", re.sub(r"\([^)]*\)", "", g)) if x.lower() not in KZ_STOPP)
-        out.append((len(out) + 1, ab, g, w, _zahl(w), int(bool(re.search(r"(?i)\b(rund|ca\.|etwa|gut|knapp|über|fast)\b", w))), e, ab, ZR, kern))
-    for z in _lies(os.path.join(B, ZR + ".md")).split("\n"):
+    """Zahlenregister → [(nr, abschnitt, gegenstand, wert_text, wert, ungefähr, einheit, fundstelle, band, kern)]."""
+    t = _lies(os.path.join(B, "Zahlenregister_der_Lundharde.md")); out = []
+    kurz = {}
+    m = re.search(r"Abkürzungen der Fundstellen:\*\*(.+)", t)
+    if m:
+        for k, v in re.findall(r"([A-Za-zÄÖÜäöü]+(?: [A-Za-zÄÖÜäöü]+)?) = ([^·]+)", m[1]): kurz[k.strip()] = v.strip(" .")
+    baende = {os.path.basename(p)[:-3]: p for p in sorted(glob.glob(os.path.join(B, "*.md")))}
+    def band(f):
+        for k in sorted(kurz, key=len, reverse=True):
+            if f.startswith(k + " ") or f == k:
+                if k == "ZR": return "Zahlenregister_der_Lundharde"
+                name = re.sub(r"_+", "_", kurz[k].lower().replace(",", "").replace("-", "").replace(" ", "_").replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss"))
+                treffer = [b for b in baende if b.lower().replace("-", "") in (name, name + "_der_lundharde", name + "_lundharde")] or [b for b in baende if b.lower().startswith(name)]
+                return treffer[0] if len(treffer) == 1 else kurz[k]
+        w = f.split()[0] if f else ""
+        return next((b for b in baende if b.startswith(w)), "") if w else ""
+    abschnitt = ""; nr = 0
+    for z in t.split("\n"):
         mm = re.match(r"^#{2,3} (.+)$", z)
-        if mm: ab = mm[1].strip(); kopf = None; continue
-        if z.startswith("|"):
-            c_ = [x.strip() for x in _zellen(z)]
-            if set(z) <= set("|-: "): continue
-            if kopf is None: kopf = c_; continue
-            for k in range(1, min(len(c_), len(kopf))): dazu(f"{c_[0]}, {kopf[k]}" if len(kopf[k]) > 2 and kopf[k] not in ("Wert", "Zahl", "Ereignis") else c_[0], c_[k], "")
-            continue
-        kopf = None
-        m = re.match(r"^- (.+?): (.+)$", z)
-        if m: dazu(m[1], m[2], "")
+        if mm: abschnitt = mm[1].strip(); continue
+        if not z.startswith("| ") or re.match(r"^\| (Gegenstand|Angabe) \|", z): continue
+        c_ = [x.strip() for x in _zellen(z)]
+        if len(c_) < 4: continue
+        geg, wert, einh, fund = (re.sub(r"\*\*", "", x) for x in c_[:4])
+        teile_g = [x.strip() for x in re.split(r"\s*/\s*", geg.split(":", 1)[1])] if ":" in geg and " / " in geg else None
+        teile_w = [x.strip() for x in wert.split(" / ")]
+        teile_e = [x.strip() for x in einh.split(" / ")]
+        if teile_g and len(teile_g) == len(teile_w):
+            vorn = geg.split(":", 1)[0]
+            paare = [(f"{vorn}: {g}", w, teile_e[k] if len(teile_e) == len(teile_w) else einh) for k, (g, w) in enumerate(zip(teile_g, teile_w))]
+        else:
+            paare = [(geg, wert, einh)]
+        for g, w, e in paare:
+            nr += 1
+            kern = " ".join(x for x in re.findall(r"[A-Za-zÄÖÜäöüß][\wäöüß-]{3,}", re.sub(r"\([^)]*\)", "", g)) if x.lower() not in KZ_STOPP)
+            out.append((nr, abschnitt, g, w, _zahl(w), int(bool(re.search(r"(?i)\b(rund|ca\.|etwa|gut|knapp|über|fast)\b", w))), e, fund, band(fund), kern))
     return out
 
 
 def kennzahlen_pruefen():
-    return []   # das Zahlenregister der Lundharde führt keine Abkürzungen der Fundstellen
+    """Zahlenregister: Kürzel in den Fundstellen, die die Abkürzungsliste nicht führt; ausgeschriebene Bandnamen neben einem Kürzel."""
+    t = _lies(os.path.join(B, "Zahlenregister_der_Lundharde.md")); out = []
+    m = re.search(r"Abkürzungen der Fundstellen:\*\*(.+)", t)
+    kurz = {k.strip(): v.strip(" .") for k, v in re.findall(r"([A-Za-zÄÖÜäöü]+(?: [A-Za-zÄÖÜäöü]+)?) = ([^·]+)", m[1])} if m else {}
+    lang = {v.split()[-1].lower(): k for k, v in kurz.items()}
+    gesehen = set()
+    for f, g in verbindung().execute("select distinct fundstelle, gegenstand from kennzahl"):
+        for teil in re.split(r",\s*|;\s*", f):
+            mm = re.match(r"([A-Z][A-Za-zÄÖÜäöü]*(?: [A-Z][A-Za-zÄÖÜäöü]*)?)(?=\s|$)", teil.strip())
+            if not mm: continue
+            k = mm[1]
+            if k in kurz or k.split()[0] in ("R", "N", "K") or k in ("Gesellschaftsstruktur",) or k in gesehen: continue
+            if k.split()[0] in ("OB", "TB") and len(k.split()) == 2 and len(k.split()[1]) > 4:
+                gleich = next((kk for kk, v in kurz.items() if v.endswith(k.split()[1])), None)
+                if gleich: out.append(f"Zahlenregister: Fundstelle „{k}“ ausgeschrieben, die Abkürzungsliste führt dafür „{gleich}“ ({g[:50]})"); gesehen.add(k)
+                continue
+            if re.fullmatch(r"[A-Z]{1,3}(?: [A-Z][A-Za-z]{0,3})?", k):
+                out.append(f"Zahlenregister: Kürzel „{k}“ in der Fundstelle ({g[:50]}), fehlt in der Abkürzungsliste"); gesehen.add(k)
+    return out
 
 
 def kennzahl(wort):
@@ -2952,7 +2986,7 @@ def vornamen_geschlecht():
     for z in _lies(os.path.join(B, "Namensregister_der_Lundharde.md")).split("\n"):
         if z.startswith("## "): art = "w" if "Vornamen weiblich" in z else "m" if "Vornamen männlich" in z else None; continue
         if not art: continue
-        for n in re.findall(r"(?:^|[:,]\s*)([A-ZÄÖÜÉÈÁÍÓÚ][\wäöüßéèëêçñáíóúœ'’-]+)(?=\s*(?:\*\*\(\d+\)\*\*)?\s*(?:,|$))", re.sub(r"^\*[^*]+\*\s*", "", z)):
+        for n in re.findall(r"(?:^|[:,·]\s*)([A-ZÄÖÜÉÈÁÍÓÚ][\wäöüßéèëêçñáíóúœ'’-]+)(?=\s*(?:\*\*\(\d+\)\*\*)?\s*(?:,|·|$))", re.sub(r"^\*[^*]+\*\s*", "", z)):
             _VG.setdefault(n, art)
     return _VG
 

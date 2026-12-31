@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 2. Sonntag im September
 
 ## Stichworte
-- Denkmalschutzverein führt durch den Turm und die Stadtmauerreste, dazu durch die Kreissparkasse in der Krämerstraße, wo die Archivkisten für den Tag am Flaschenzug aus der Ladeluke heruntergelassen werden
+- Mauerturm, Stadtmauer und Kreissparkasse in der Krämerstraße · Denkmalschutzverein Reetum · formelbasiert · Führungen; in der Kreissparkasse kommen die Archivkisten am Flaschenzug aus der Ladeluke
 
 ## Verbunden mit
-- [[Reetum]] · [[Krämerstraße]]
+- [[Reetum]] · [[Krämerstraße]] · [[Denkmalschutzverein Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#September]]

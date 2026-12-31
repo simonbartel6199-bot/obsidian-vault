@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letzter Samstag im Februar
 
 ## Stichworte
-- Wallgrünzug; mehrere Vereine treten gegeneinander an, danach Grünkohl im Vereinsheim
+- Wallgrünzug · die Vereine · formelbasiert · danach Grünkohl im Vereinsheim
 
 ## Verbunden mit
 - [[Reetum]]

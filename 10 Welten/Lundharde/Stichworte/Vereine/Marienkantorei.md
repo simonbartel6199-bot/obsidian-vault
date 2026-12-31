@@ -22,7 +22,7 @@ Träger ist die evangelische Kirchengemeinde St
 - Marien
 
 ## Verbunden mit
-- [[Reetum]] · [[Susanne Klang]] · [[Lundharde Live (Reetum)]] · [[Britta Nissen]]
+- [[Reetum]] · [[Susanne Klang]] · [[Adventskonzert der Marienkantorei]] · [[Lundharde Live (Reetum)]] · [[Passionskonzert der Marienkantorei]] · [[Britta Nissen]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Marienkantorei]]

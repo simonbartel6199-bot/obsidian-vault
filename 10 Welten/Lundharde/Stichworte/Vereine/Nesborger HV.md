@@ -24,7 +24,7 @@ Er ist der größte Verein im Kreis und der einzige, der hauptamtlich geführt w
 - Heimspiele sind von September bis Mai samstags um 19 Uhr
 
 ## Verbunden mit
-- [[Nesborg]] · [[Daniela Arnold]] · [[Kathrin Fiedler]] · [[Peter Vogel]] · [[Nesborg-Arena]]
+- [[Nesborg]] · [[Daniela Arnold]] · [[Kathrin Fiedler]] · [[Peter Vogel]] · [[Nesborg-Arena]] · [[Hallensaison in der Arena]] · [[Lundharde Live (Nesborg)]] · [[Lundharde Live (Reetum)]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Nesborger HV]]

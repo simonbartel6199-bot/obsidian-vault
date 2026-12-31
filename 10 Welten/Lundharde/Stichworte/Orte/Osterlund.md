@@ -44,7 +44,7 @@ Einwohner: 180, rund dreizehn je Haus
 - Menschen: Grietje Vollertsen (79), Älteste des Orts — wohnt Dorfplatz 14 und führt den Kirchenvorstand für Osterlund und Holtum
 
 ## Verbunden mit
-- [[Feuerwehr Osterlund]] · [[Dorfplatz]] · [[Reetum]] · [[Nesborg]] · [[Holtum]] · [[Frederikskoog]] · [[Geest]] · [[Andreas Timmen]] · [[Volker Meins]] · [[Grietje Vollertsen]] · [[Dorflinde Osterlund]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Fackelwanderung durchs Bergland (Osterlund)]] · [[Alrun Harders]] · [[Bente Zeller]] · [[Broder Freerks]] · [[Egon Freerks]] · [[Frida Lindqvist]] · [[Rico Dabelstein]]
+- [[Feuerwehr Osterlund]] · [[Dorfplatz]] · [[Reetum]] · [[Nesborg]] · [[Holtum]] · [[Frederikskoog]] · [[Geest]] · [[Andreas Timmen]] · [[Volker Meins]] · [[Grietje Vollertsen]] · [[Dorflinde Osterlund]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Adventssingen an der Linde]] · [[Dorffest (Osterlund)]] · [[Erntefest (Osterlund)]] · [[Fackelwanderung durchs Bergland (Holtum)]] · [[Fackelwanderung durchs Bergland (Osterlund)]] · [[Alrun Harders]] · [[Bente Zeller]] · [[Broder Freerks]] · [[Egon Freerks]] · [[Frida Lindqvist]] · [[Rico Dabelstein]]
 
 ## Fundstellen
 - [[Dorfbuch_Osterlund]]

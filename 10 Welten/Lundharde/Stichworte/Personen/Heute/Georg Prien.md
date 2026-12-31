@@ -25,7 +25,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Georg Prien (61), Vorsitzender — war dreißig Jahre aktiv und macht heute die Kasse und das Feuerwehrfest
 
 ## Verbunden mit
-- [[Sandhörn]] · [[Feuerwehrverein Sandhörn]]
+- [[Sandhörn]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Feuerwehrverein Sandhörn]]

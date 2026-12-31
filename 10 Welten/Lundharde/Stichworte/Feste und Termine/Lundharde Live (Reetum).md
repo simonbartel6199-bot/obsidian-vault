@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 4. Samstag im Juli
 
 ## Stichworte
-- Nesborg-Arena; das einzige kreisweite Musikfest, Reetumer Bands (Leuchtfeuer) und die Marienkantorei sind regelmäßig dabei
+- Nesborg-Arena · Kathrin Fiedler und der Nesborger HV · formelbasiert · das Musikfest des ganzen Kreises, mit Leuchtfeuer und der Marienkantorei aus Reetum
 
 ## Verbunden mit
-- [[Reetum]] · [[Nesborg-Arena]] · [[Marienkantorei]]
+- [[Reetum]] · [[Nesborg-Arena]] · [[Kathrin Fiedler]] · [[Nesborger HV]] · [[Marienkantorei]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Juli]]

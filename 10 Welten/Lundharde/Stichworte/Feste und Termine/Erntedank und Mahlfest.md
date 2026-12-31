@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 Beweglich, Erntedanksonntag
 
 ## Stichworte
-- Marienkirche und Jürgensmühle; nach dem Gottesdienst zieht man zur Mühle, wo Hilke Domeyer das letzte Korn des Jahres mahlt
+- Marienkirche und Jürgensmühle · Kirchengemeinde St. Marien und Hilke Domeyer · beweglich · nach dem Gottesdienst zieht man zur Mühle, dort wird das letzte Korn des Jahres gemahlen
 
 ## Verbunden mit
-- [[Reetum]] · [[Hilke Domeyer]]
+- [[Reetum]] · [[St. Marien (Nesborg)]] · [[Hilke Domeyer]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Oktober]]

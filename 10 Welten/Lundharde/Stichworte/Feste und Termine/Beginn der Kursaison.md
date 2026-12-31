@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. April
 
 ## Stichworte
-- Kurhaus, Thermalbad und Brunnenhaus fahren hoch; die ersten Gäste kommen, die Personalwohnungen im Marktviertel füllen sich
+- Kurhaus, Thermalbad und Brunnenhaus · Kurbetrieb Nesborg · fest · die ersten Gäste kommen, die Personalwohnungen im Marktviertel füllen sich
 
 ## Verbunden mit
 - [[Nesborg]]

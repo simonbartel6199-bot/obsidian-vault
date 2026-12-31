@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - ist pensionierter Lokführer
 
 ## Verbunden mit
-- [[Reetum]] · [[Eisenbahnverein Reetum]]
+- [[Reetum]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Eisenbahnverein Reetum]]

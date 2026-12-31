@@ -21,7 +21,7 @@ Seit 1998 richtet der Club im Juli ein offenes Turnier aus
 - Arnold Frey (67), Vorsitzender des Schachclubs Nesborg
 
 ## Verbunden mit
-- [[Nesborg]] · [[Arnold Frey]] · [[Sülzviertel]] · [[Rosenstraße]]
+- [[Nesborg]] · [[Arnold Frey]] · [[Sülzviertel]] · [[Rosenstraße]] · [[Offenes Schachturnier]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Schachclub Nesborg]]

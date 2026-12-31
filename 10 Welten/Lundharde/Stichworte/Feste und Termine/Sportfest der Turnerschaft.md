@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 1. Wochenende im Juli
 
 ## Stichworte
-- Wallstadion und Turnhalle; Wettkämpfe für alle Altersklassen, abends Tanz in der Halle
+- Wallstadion und Turnhalle · Turnerschaft Reetum · formelbasiert · Wettkämpfe für alle Altersklassen, abends Tanz in der Halle
 
 ## Verbunden mit
-- [[Reetum]]
+- [[Reetum]] · [[Turnerschaft Reetum]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Juli]]

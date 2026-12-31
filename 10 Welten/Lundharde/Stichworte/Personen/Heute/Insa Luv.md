@@ -23,7 +23,7 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Stichworte
 
 ## Verbunden mit
-- [[Broder Fehn]] · [[Reetum]] · [[Segelclub Reetum]]
+- [[Broder Fehn]] · [[Reetum]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Segelclub Reetum]]

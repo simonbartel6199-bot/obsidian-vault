@@ -15,10 +15,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 5. Dezember
 
 ## Stichworte
-- kommt mit dem Boot die Westergracht herunter bis zum Markt, der halbe Ort steht an den Brücken
+- mit dem Boot die Westergracht herunter bis zum Markt · Hollandsche Kring · fest · der halbe Ort steht an den Brücken
 
 ## Verbunden mit
 - [[Frederikskoog]] · [[Hollandsche Kring Frederikskoog]]
 
 ## Fundstellen
-- [[Kreisterminkalender_der_Lundharde#01 · Frederikskoog]]
+- [[Kreisterminkalender_der_Lundharde#1 · Frederikskoog]]

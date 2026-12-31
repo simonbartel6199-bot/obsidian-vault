@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 2. Wochenende im Mai
 
 ## Stichworte
-- Feuerwache und Übungsgelände; einmal im Jahr trainieren Feuerwehr und THW-Kreisverband gemeinsam
+- Feuerwache und Übungsgelände · Feuerwehren und THW · formelbasiert · einmal im Jahr
 
 ## Verbunden mit
 - [[Nesborg]]

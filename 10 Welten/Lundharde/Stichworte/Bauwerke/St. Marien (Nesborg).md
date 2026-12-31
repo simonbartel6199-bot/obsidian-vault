@@ -28,7 +28,7 @@ Baujahr: Mittelalter, als Klosterkirche, **1:1 wiederaufgebaut nach 1683** · St
 - Der Wirtschaftshofrest: Einstöckiger Backsteinbau mit Segmentbogentoren, heute Gemeindehaus
 
 ## Verbunden mit
-- [[Marktviertel (Nesborg)]] · [[Marktgasse]] · [[Erstkommunion]] · [[Hedwig Trentmann]] · [[Johannes Homann]] · [[Ottilie Diekmann]]
+- [[Marktviertel (Nesborg)]] · [[Marktgasse]] · [[Erntedank und Mahlfest]] · [[Erstkommunion]] · [[Gedenken an den Winter 1683-84]] · [[Mariä Himmelfahrt]] · [[Reformationstag]] · [[Hedwig Trentmann]] · [[Johannes Homann]] · [[Ottilie Diekmann]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-08 · St. Marien · A]]

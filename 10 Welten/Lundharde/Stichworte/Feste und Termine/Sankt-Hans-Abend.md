@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 23. Juni
 
 ## Stichworte
-- Strand unterhalb der Promenade; die Dansk Forening Reetum zündet das Feuer, gesungen wird auf Dänisch
+- Strand unterhalb der Promenade · Dansk Forening Reetum und die dänische Gemeinde · fest · offen für alle, es kommen mehr Deutsche als Dänen; gesungen wird auf Dänisch
 
 ## Verbunden mit
 - [[Reetum]] · [[Promenade]] · [[Dansk Forening Reetum]]
