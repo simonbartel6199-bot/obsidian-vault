@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**19 Entwürfe, 57 offene Punkte in 26 Dateien.**
+**19 Entwürfe, 58 offene Punkte in 27 Dateien.**
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Lundharde.md (11)
 
@@ -158,6 +158,12 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Zivilschutz | 60 | offen | *(offen)*: Maße der Fahrzeughalle der Unterkunft, ihre Tore und Stellplätze · Länge, Breite und Höhe des GKW I, des LKW mit Ladekran, des Tauchkraftwagens, des  |
+
+## Bände/Fuhrparkdokument_OEPNV.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Züge, Deutsche Bahn | 88 | offen | *(offen)*: Maße des Volvo 8900 Electric, der Westersund und der MS Fischerwerder · Tiefgang der Erlenbek, der Steenbek und der Rundfahrtschiffe außer der Nixe · |
 
 ## Bände/Fuhrparkdokument_Polizei.md (1)
 

@@ -4165,6 +4165,276 @@
 },
 "name": "BP-Kontrollboot Typ 66 (Prignitz-Klasse)"
 },
+"LU-FZ-00159": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "Stadtbus",
+"funkrufname": "Volvo 7900 Electric",
+"stellplatz": "Reetum, Busdepot"
+},
+"name": "Volvo 7900 Electric Stadtbus"
+},
+"LU-FZ-00160": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2023",
+"fahrzeugtyp": "Gelenkbus",
+"funkrufname": "Volvo 7900 Electric Artic",
+"stellplatz": "Reetum, Busdepot"
+},
+"name": "Volvo 7900 Electric Artic Gelenkbus"
+},
+"LU-FZ-00161": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2026",
+"fahrzeugtyp": "Stadt- und Überlandbus",
+"funkrufname": "Volvo 8900 Electric",
+"stellplatz": "Reetum, Busdepot"
+},
+"name": "Volvo 8900 Electric Stadt- und Überlandbus"
+},
+"LU-FZ-00162": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2021",
+"fahrzeugtyp": "Gelenkbus",
+"funkrufname": "Solaris Urbino 18 electric",
+"stellplatz": "Nesborg, Busdepot"
+},
+"name": "Solaris Urbino 18 electric Gelenkbus"
+},
+"LU-FZ-00163": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "Stadtbus",
+"funkrufname": "MAN Lion's City E",
+"stellplatz": "Nesborg, Busdepot"
+},
+"name": "MAN Lion's City E Stadtbus"
+},
+"LU-FZ-00164": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2026",
+"fahrzeugtyp": "Kurzer Stadtbus",
+"funkrufname": "Solaris Urbino 10,5 electric",
+"stellplatz": "Nesborg, Busdepot"
+},
+"name": "Solaris Urbino 10,5 electric Kurzer Stadtbus"
+},
+"LU-FZ-00165": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "Regiobus für das flache Seeland",
+"funkrufname": "Solaris Urbino 15 LE electric",
+"stellplatz": "Nordbus Lundharde"
+},
+"name": "Solaris Urbino 15 LE electric Regiobus für das flache Seeland"
+},
+"LU-FZ-00166": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "Regiobus für das Bergland",
+"funkrufname": "Mercedes-Benz Intouro",
+"stellplatz": "Nordbus Lundharde"
+},
+"name": "Mercedes-Benz Intouro Regiobus für das Bergland"
+},
+"LU-FZ-00167": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2017",
+"fahrzeugtyp": "Überlandbus",
+"funkrufname": "Mercedes-Benz Citaro Ü",
+"stellplatz": "Nordbus Lundharde"
+},
+"name": "Mercedes-Benz Citaro Ü Überlandbus"
+},
+"LU-FZ-00168": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2008",
+"fahrzeugtyp": "Autofähre",
+"funkrufname": "Westersund",
+"stellplatz": "Norderhavn – Sandhörn"
+},
+"name": "Westersund Autofähre"
+},
+"LU-FZ-00169": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2011",
+"fahrzeugtyp": "Personenfähre",
+"funkrufname": "Bakenoog I",
+"stellplatz": "Norderhavn – Bakendorp"
+},
+"name": "Bakenoog I Personenfähre"
+},
+"LU-FZ-00170": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2004",
+"fahrzeugtyp": "Autofähre",
+"funkrufname": "Lehne",
+"stellplatz": "Seelinie 1, Nesborg – Reetum"
+},
+"name": "Lehne Autofähre"
+},
+"LU-FZ-00171": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2004",
+"fahrzeugtyp": "Autofähre",
+"funkrufname": "Bardau",
+"stellplatz": "Seelinie 1, Nesborg – Reetum"
+},
+"name": "Bardau Autofähre"
+},
+"LU-FZ-00172": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "1998",
+"fahrzeugtyp": "Autofähre",
+"funkrufname": "Nordau",
+"stellplatz": "Seelinie 2, Nesborg – Frederikskoog"
+},
+"name": "Nordau Autofähre"
+},
+"LU-FZ-00173": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "1998",
+"fahrzeugtyp": "Autofähre",
+"funkrufname": "Osterau",
+"stellplatz": "Seelinie 2, Nesborg – Frederikskoog"
+},
+"name": "Osterau Autofähre"
+},
+"LU-FZ-00174": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2012",
+"fahrzeugtyp": "Autofähre",
+"funkrufname": "Erlenbek",
+"stellplatz": "Seelinie 3, Frederikskoog – Reetum"
+},
+"name": "Erlenbek Autofähre"
+},
+"LU-FZ-00175": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2012",
+"fahrzeugtyp": "Autofähre",
+"funkrufname": "Steenbek",
+"stellplatz": "Seelinie 3, Frederikskoog – Reetum"
+},
+"name": "Steenbek Autofähre"
+},
+"LU-FZ-00176": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "1905",
+"fahrzeugtyp": "Raddampfer",
+"funkrufname": "Nixe",
+"stellplatz": "Lundsee"
+},
+"name": "Nixe Raddampfer"
+},
+"LU-FZ-00177": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "1962",
+"fahrzeugtyp": "Dreideckmotorschiff",
+"funkrufname": "MS Reetum",
+"stellplatz": "Lundsee"
+},
+"name": "MS Reetum Dreideckmotorschiff"
+},
+"LU-FZ-00178": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "1964",
+"fahrzeugtyp": "Dreideckmotorschiff",
+"funkrufname": "MS Nesborg",
+"stellplatz": "Lundsee"
+},
+"name": "MS Nesborg Dreideckmotorschiff"
+},
+"LU-FZ-00179": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2022",
+"fahrzeugtyp": "Eventschiff",
+"funkrufname": "MS Lundstern",
+"stellplatz": "Lundsee"
+},
+"name": "MS Lundstern Eventschiff"
+},
+"LU-FZ-00180": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2019",
+"fahrzeugtyp": "Charterschiff",
+"funkrufname": "MS Fischerwerder",
+"stellplatz": "Lundsee"
+},
+"name": "MS Fischerwerder Charterschiff"
+},
+"LU-FZ-00181": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2019",
+"fahrzeugtyp": "Autofähre",
+"funkrufname": "Kattegat",
+"stellplatz": "Norderhavn – Dänemark"
+},
+"name": "Kattegat Autofähre"
+},
+"LU-FZ-00182": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2007",
+"fahrzeugtyp": "Autofähre",
+"funkrufname": "Skagerrak",
+"stellplatz": "Norderhavn – Dänemark"
+},
+"name": "Skagerrak Autofähre"
+},
+"LU-FZ-00183": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "1998",
+"fahrzeugtyp": "Autofähre",
+"funkrufname": "Öresund",
+"stellplatz": "Norderhavn – Schweden"
+},
+"name": "Öresund Autofähre"
+},
+"LU-FZ-00184": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "1998",
+"fahrzeugtyp": "Autofähre",
+"funkrufname": "Nordwind",
+"stellplatz": "Norderhavn – Schweden"
+},
+"name": "Nordwind Autofähre"
+},
+"LU-FZ-00185": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2001",
+"fahrzeugtyp": "Autofähre",
+"funkrufname": "Fjordkönigin",
+"stellplatz": "Norderhavn – Norwegen"
+},
+"name": "Fjordkönigin Autofähre"
+},
 "LU-G-00001": {
 "art": "viertel",
 "f": {
