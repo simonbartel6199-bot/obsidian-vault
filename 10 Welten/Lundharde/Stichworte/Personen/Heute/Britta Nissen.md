@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Britta Nissen (43), seit 2014, 12 Jahre, Colsman, Atemschutz, singt bei der Marienkantorei
 
 ## Verbunden mit
-- [[Feuerwehr Reetum]] · [[Marienkantorei]]
+- [[Feuerwehr Reetum]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr_Reetum#Erweiterter Kern]]

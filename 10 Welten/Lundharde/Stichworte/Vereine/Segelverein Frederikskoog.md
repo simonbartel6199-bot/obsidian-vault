@@ -12,15 +12,14 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Der Verein segelt Regatten auf dem Lundsee und bringt Kindern im Optimisten das Segeln bei
+Yachthafen
 
 ## Stichworte
-- Mitglieder: 90
-- Sitz: Yachthafen (K-42)
-- Geertje van Beek (44), Vorsitzende des Segelvereins Frederikskoog
+- 90 Mitglieder
+- Vorsitz: Geertje van Beek (44)
 
 ## Verbunden mit
-- [[Frederikskoog]] · [[Geertje van Beek]] · [[Lundsee]]
+- [[Frederikskoog]] · [[Geertje van Beek]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Segelverein Frederikskoog]]
+- [[Vereinsbuch_der_Lundharde#Am Wasser]]

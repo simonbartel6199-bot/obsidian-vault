@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 - Lange Straße, mit den Kopflinden geschmückt — der Weihnachtsmarkt des Dorfes
 
 ## Verbunden mit
-- [[Langby]] · [[Lange Straße]] · [[Dorfverein Langby]]
+- [[Langby]] · [[Lange Straße]]
 
 ## Fundstellen
 - [[Kreisterminkalender_der_Lundharde#02 · Langby]]

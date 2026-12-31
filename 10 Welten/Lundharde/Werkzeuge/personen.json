@@ -26269,2536 +26269,2417 @@
  {
   "name": "Kalle Torgau",
   "alter": 55,
-  "rolle": "Vorsitzender des Reetumer SV 1904",
-  "text": "stand früher selbst im Tor.",
+  "rolle": "",
+  "text": "Training dienstags und donnerstags abends. Vorsitz: Kalle Torgau (55).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Reetumer SV 1904",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 101,
-  "art": "prosa"
+  "zeile": 48,
+  "art": "text"
  },
  {
   "name": "Andre Falk",
   "alter": 54,
-  "rolle": "Trainer der Herren",
-  "text": "",
+  "rolle": "",
+  "text": "Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Reetumer SV 1904",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 102,
-  "art": "prosa"
- },
- {
-  "name": "Nathalie Schröter",
-  "alter": 45,
-  "rolle": "Trainerin der Frauen",
-  "text": "",
-  "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Reetumer SV 1904",
-  "kopf": [
-   "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904"
-  ],
-  "zeile": 103,
-  "art": "prosa"
- },
- {
-  "name": "Priscilla Bode",
-  "alter": 41,
-  "rolle": "Co-Trainerin der Frauen",
-  "text": "",
-  "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Reetumer SV 1904",
-  "kopf": [
-   "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904"
-  ],
-  "zeile": 104,
-  "art": "prosa"
- },
- {
-  "name": "Annika Fromm",
-  "alter": 38,
-  "rolle": "Torwarttrainerin der Frauen",
-  "text": "",
-  "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Reetumer SV 1904",
-  "kopf": [
-   "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904"
-  ],
-  "zeile": 105,
-  "art": "prosa"
+  "zeile": 50,
+  "art": "text"
  },
  {
   "name": "Julian Gerber",
   "alter": 23,
   "rolle": "Torwart",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 113,
+  "zeile": 54,
   "art": "tabelle"
  },
  {
   "name": "Philipp Jakob",
   "alter": 20,
   "rolle": "Torwart",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 114,
+  "zeile": 55,
   "art": "tabelle"
  },
  {
   "name": "Dennis Wendt",
   "alter": 28,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 115,
+  "zeile": 56,
   "art": "tabelle"
  },
  {
   "name": "Daniel Lang",
   "alter": 26,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 116,
+  "zeile": 57,
   "art": "tabelle"
  },
  {
   "name": "Maximilian Held",
   "alter": 22,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 117,
+  "zeile": 58,
   "art": "tabelle"
  },
  {
   "name": "Manuel Dahl",
   "alter": 30,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 118,
+  "zeile": 59,
   "art": "tabelle"
  },
  {
   "name": "Pascal Junker",
   "alter": 24,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 119,
+  "zeile": 60,
   "art": "tabelle"
  },
  {
   "name": "Rico Kessler",
   "alter": 27,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 120,
+  "zeile": 61,
   "art": "tabelle"
  },
  {
   "name": "Tim Engel",
   "alter": 25,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 121,
+  "zeile": 62,
   "art": "tabelle"
  },
  {
   "name": "Leon Thiel",
   "alter": 21,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 122,
+  "zeile": 63,
   "art": "tabelle"
  },
  {
   "name": "Robin Wolter",
   "alter": 29,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 123,
+  "zeile": 64,
   "art": "tabelle"
  },
  {
   "name": "Aaron Ott",
   "alter": 19,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 124,
+  "zeile": 65,
   "art": "tabelle"
  },
  {
   "name": "Elias Marks",
   "alter": 23,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 125,
+  "zeile": 66,
   "art": "tabelle"
  },
  {
   "name": "Luca Cramer",
   "alter": 20,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 126,
+  "zeile": 67,
   "art": "tabelle"
  },
  {
   "name": "Adrian Buck",
   "alter": 26,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 127,
+  "zeile": 68,
   "art": "tabelle"
  },
  {
   "name": "Bastian Adam",
   "alter": 28,
   "rolle": "Sturm",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 128,
+  "zeile": 69,
   "art": "tabelle"
  },
  {
   "name": "Samuel Edler",
   "alter": 22,
   "rolle": "Sturm",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 129,
+  "zeile": 70,
   "art": "tabelle"
  },
  {
   "name": "Alexander Ives",
   "alter": 31,
   "rolle": "Sturm",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 130,
+  "zeile": 71,
   "art": "tabelle"
  },
  {
   "name": "Chris Zorn",
   "alter": 24,
   "rolle": "Sturm",
-  "text": "",
+  "text": "Kader Herren (Regionalliga). Trainer: Andre Falk (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Herren"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 131,
+  "zeile": 72,
   "art": "tabelle"
+ },
+ {
+  "name": "Nathalie Schröter",
+  "alter": 45,
+  "rolle": "Co-Trainerin: Priscilla Bode",
+  "text": "Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
+  "band": "Vereinsbuch_der_Lundharde",
+  "abschnitt": "Sport",
+  "kopf": [
+   "Vereinsbuch der Lundharde",
+   "01 · Reetum",
+   "Sport"
+  ],
+  "zeile": 74,
+  "art": "text"
+ },
+ {
+  "name": "Priscilla Bode",
+  "alter": 41,
+  "rolle": "Torwarttrainerin: Annika Fromm",
+  "text": "Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
+  "band": "Vereinsbuch_der_Lundharde",
+  "abschnitt": "Sport",
+  "kopf": [
+   "Vereinsbuch der Lundharde",
+   "01 · Reetum",
+   "Sport"
+  ],
+  "zeile": 74,
+  "art": "text"
+ },
+ {
+  "name": "Annika Fromm",
+  "alter": 38,
+  "rolle": "",
+  "text": "Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
+  "band": "Vereinsbuch_der_Lundharde",
+  "abschnitt": "Sport",
+  "kopf": [
+   "Vereinsbuch der Lundharde",
+   "01 · Reetum",
+   "Sport"
+  ],
+  "zeile": 74,
+  "art": "text"
  },
  {
   "name": "Sabrina Geiger",
   "alter": 24,
   "rolle": "Torwart",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 137,
+  "zeile": 78,
   "art": "tabelle"
  },
  {
   "name": "Jasmin Nitz",
   "alter": 21,
   "rolle": "Torwart",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 138,
+  "zeile": 79,
   "art": "tabelle"
  },
  {
   "name": "Jessica Quint",
   "alter": 27,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 139,
+  "zeile": 80,
   "art": "tabelle"
  },
  {
   "name": "Ramona Traut",
   "alter": 29,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 140,
+  "zeile": 81,
   "art": "tabelle"
  },
  {
   "name": "Cindy Ulmer",
   "alter": 23,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 141,
+  "zeile": 82,
   "art": "tabelle"
  },
  {
   "name": "Yvonne Vogler",
   "alter": 30,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 142,
+  "zeile": 83,
   "art": "tabelle"
  },
  {
   "name": "Denise Xander",
   "alter": 22,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 143,
+  "zeile": 84,
   "art": "tabelle"
  },
  {
   "name": "Chantal Zander",
   "alter": 26,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 144,
+  "zeile": 85,
   "art": "tabelle"
  },
  {
   "name": "Jacqueline Bruns",
   "alter": 25,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 145,
+  "zeile": 86,
   "art": "tabelle"
  },
  {
   "name": "Michelle Ehlert",
   "alter": 20,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 146,
+  "zeile": 87,
   "art": "tabelle"
  },
  {
   "name": "Celina Hauser",
   "alter": 28,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 147,
+  "zeile": 88,
   "art": "tabelle"
  },
  {
   "name": "Amelie Isele",
   "alter": 19,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 148,
+  "zeile": 89,
   "art": "tabelle"
  },
  {
   "name": "Larissa Klug",
   "alter": 24,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 149,
+  "zeile": 90,
   "art": "tabelle"
  },
  {
   "name": "Vivien Lenz",
   "alter": 21,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 150,
+  "zeile": 91,
   "art": "tabelle"
  },
  {
   "name": "Emily Merz",
   "alter": 26,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 151,
+  "zeile": 92,
   "art": "tabelle"
  },
  {
   "name": "Paula Noll",
   "alter": 23,
   "rolle": "Sturm",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 152,
+  "zeile": 93,
   "art": "tabelle"
  },
  {
   "name": "Jennifer Oswald",
   "alter": 27,
   "rolle": "Sturm",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 153,
+  "zeile": 94,
   "art": "tabelle"
  },
  {
   "name": "Kim Preuss",
   "alter": 20,
   "rolle": "Sturm",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 154,
+  "zeile": 95,
   "art": "tabelle"
  },
  {
   "name": "Rebecca Trapp",
   "alter": 25,
   "rolle": "Sturm",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Nathalie Schröter (45), Co-Trainerin: Priscilla Bode (41), Torwarttrainerin: Annika Fromm (38).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Reetumer SV 1904",
-   "Kader Frauen"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 155,
+  "zeile": 96,
   "art": "tabelle"
  },
  {
   "name": "Karin Reck",
   "alter": 58,
-  "rolle": "Vorsitzende der Turnerschaft Reetum",
-  "text": "war früher Leichtathletin.",
+  "rolle": "",
+  "text": "Training montags und mittwochs abends. Vorsitz: Karin Reck (58).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Turnerschaft Reetum",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Turnerschaft Reetum"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 166,
-  "art": "prosa"
+  "zeile": 98,
+  "art": "text"
  },
  {
   "name": "Insa Luv",
   "alter": 46,
-  "rolle": "Vorsitzende des Segelclubs Reetum",
-  "text": "",
+  "rolle": "",
+  "text": "Training mittwochabends, Jugend samstags vormittags. Vorsitz: Insa Luv (46).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Segelclub Reetum",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Segelclub Reetum"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 179,
-  "art": "prosa"
+  "zeile": 101,
+  "art": "text"
  },
  {
   "name": "Henning Steert",
   "alter": 52,
-  "rolle": "Vorsitzender des Rudervereins Reetum",
-  "text": "",
+  "rolle": "",
+  "text": "Training dienstags und donnerstags abends, sonntags vormittags. Vorsitz: Henning Steert (52).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Ruderverein Reetum",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Ruderverein Reetum"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 192,
-  "art": "prosa"
+  "zeile": 103,
+  "art": "text"
  },
  {
   "name": "Enrico Reuter",
   "alter": 46,
-  "rolle": "Steuermann des Reetumer Achters",
-  "text": "",
+  "rolle": "",
+  "text": "Steuermann: Enrico Reuter (46).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Ruderverein Reetum",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Ruderverein Reetum"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 193,
-  "art": "prosa"
+  "zeile": 105,
+  "art": "text"
  },
  {
   "name": "Marcus Meier",
   "alter": 28,
-  "rolle": "Ruderer",
-  "text": "",
+  "rolle": "",
+  "text": "Der Achter für die Querfahrt. Steuermann: Enrico Reuter (46).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Der Achter",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Ruderverein Reetum",
-   "Der Achter"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 201,
+  "zeile": 109,
   "art": "tabelle"
  },
  {
   "name": "Mario Naumann",
   "alter": 31,
-  "rolle": "Ruderer",
-  "text": "",
+  "rolle": "",
+  "text": "Der Achter für die Querfahrt. Steuermann: Enrico Reuter (46).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Der Achter",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Ruderverein Reetum",
-   "Der Achter"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 202,
+  "zeile": 110,
   "art": "tabelle"
  },
  {
   "name": "René Roth",
   "alter": 26,
-  "rolle": "Ruderer",
-  "text": "",
+  "rolle": "",
+  "text": "Der Achter für die Querfahrt. Steuermann: Enrico Reuter (46).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Der Achter",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Ruderverein Reetum",
-   "Der Achter"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 203,
+  "zeile": 111,
   "art": "tabelle"
  },
  {
   "name": "Robert Sander",
   "alter": 29,
-  "rolle": "Ruderer",
-  "text": "",
+  "rolle": "",
+  "text": "Der Achter für die Querfahrt. Steuermann: Enrico Reuter (46).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Der Achter",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Ruderverein Reetum",
-   "Der Achter"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 204,
+  "zeile": 112,
   "art": "tabelle"
  },
  {
   "name": "Ronny Vogt",
   "alter": 33,
-  "rolle": "Ruderer",
-  "text": "",
+  "rolle": "",
+  "text": "Der Achter für die Querfahrt. Steuermann: Enrico Reuter (46).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Der Achter",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Ruderverein Reetum",
-   "Der Achter"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 205,
+  "zeile": 113,
   "art": "tabelle"
  },
  {
   "name": "Sascha Voigt",
   "alter": 27,
-  "rolle": "Ruderer",
-  "text": "",
+  "rolle": "",
+  "text": "Der Achter für die Querfahrt. Steuermann: Enrico Reuter (46).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Der Achter",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Ruderverein Reetum",
-   "Der Achter"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 206,
+  "zeile": 114,
   "art": "tabelle"
  },
  {
   "name": "Oliver Witt",
   "alter": 30,
-  "rolle": "Ruderer",
-  "text": "",
+  "rolle": "",
+  "text": "Der Achter für die Querfahrt. Steuermann: Enrico Reuter (46).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Der Achter",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Ruderverein Reetum",
-   "Der Achter"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 207,
+  "zeile": 115,
   "art": "tabelle"
  },
  {
   "name": "Thorben Winkler",
   "alter": 25,
-  "rolle": "Ruderer",
-  "text": "",
+  "rolle": "",
+  "text": "Der Achter für die Querfahrt. Steuermann: Enrico Reuter (46).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Der Achter",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Ruderverein Reetum",
-   "Der Achter"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 208,
+  "zeile": 116,
   "art": "tabelle"
  },
  {
   "name": "Falk Bahr",
   "alter": 58,
-  "rolle": "Vorsitzender des Fischereivereins Reetum",
-  "text": "ist selbst Fischer.",
+  "rolle": "selbst Fischer",
+  "text": "Rund 30 Mitglieder. Vorsitz: Falk Bahr (58), selbst Fischer.",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Fischereiverein Reetum",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Fischereiverein Reetum"
+   "01 · Reetum",
+   "Sport"
   ],
-  "zeile": 217,
-  "art": "prosa"
+  "zeile": 118,
+  "art": "text"
  },
  {
   "name": "Dr. Reinhard Mauer",
   "alter": 68,
-  "rolle": "Vorsitzender des Denkmalschutzvereins Reetum",
-  "text": "",
+  "rolle": "",
+  "text": "Reinhard Mauer (68).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Denkmalschutzverein Reetum",
+  "abschnitt": "Bewahren",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Denkmalschutzverein Reetum"
+   "01 · Reetum",
+   "Bewahren"
   ],
-  "zeile": 228,
-  "art": "prosa"
- },
- {
-  "name": "Dr. Reinhard Mauer",
-  "alter": 68,
-  "rolle": "Vorsitzender des Denkmalschutzvereins Reetum",
-  "text": "Reinhard Mauer (68), Vorsitzender des Denkmalschutzvereins Reetum",
-  "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Denkmalschutzverein Reetum",
-  "kopf": [
-   "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Denkmalschutzverein Reetum"
-  ],
-  "zeile": 228,
+  "zeile": 122,
   "art": "text"
  },
  {
   "name": "Jürgen Ostermann",
   "alter": 63,
-  "rolle": "Vorsitzender des Eisenbahnvereins Reetum",
-  "text": "ist pensionierter Lokführer.",
+  "rolle": "",
+  "text": "Vorsitz: Jürgen Ostermann (63).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Eisenbahnverein Reetum",
+  "abschnitt": "Bewahren",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Eisenbahnverein Reetum"
+   "01 · Reetum",
+   "Bewahren"
   ],
-  "zeile": 239,
-  "art": "prosa"
+  "zeile": 124,
+  "art": "text"
  },
  {
   "name": "Dörte Krohn",
   "alter": 63,
-  "rolle": "Vorsitzende des Heimatvereins Reetum",
-  "text": "",
+  "rolle": "",
+  "text": "Rund 60 Mitglieder. Vorsitz: Dörte Krohn (63).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Heimatverein Reetum",
+  "abschnitt": "Bewahren",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Heimatverein Reetum"
+   "01 · Reetum",
+   "Bewahren"
   ],
-  "zeile": 250,
-  "art": "prosa"
+  "zeile": 126,
+  "art": "text"
  },
  {
   "name": "Susanne Klang",
   "alter": 44,
   "rolle": "Kantorin",
-  "text": "leitet die Marienkantorei.",
+  "text": "Probe donnerstagabends. Leitung: Kantorin Susanne Klang (44).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Marienkantorei",
+  "abschnitt": "Musik und Lesen",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Marienkantorei"
+   "01 · Reetum",
+   "Musik und Lesen"
   ],
-  "zeile": 262,
-  "art": "prosa"
+  "zeile": 130,
+  "art": "text"
  },
  {
   "name": "Marlene Blatt",
   "alter": 61,
-  "rolle": "Bibliothekarin",
-  "text": "hat den Buchclub gegründet und führt ihn, wenn man es so nennen will.",
+  "rolle": "",
+  "text": "Vorsitz — wenn man es so nennen will: Marlene Blatt (61).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Buchclub",
+  "abschnitt": "Musik und Lesen",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Buchclub"
+   "01 · Reetum",
+   "Musik und Lesen"
   ],
-  "zeile": 274,
-  "art": "prosa"
+  "zeile": 132,
+  "art": "text"
  },
  {
   "name": "Bruno Sprott",
   "alter": 72,
-  "rolle": "Vorsitzender des Kleingartenvereins Am Wall",
-  "text": "",
+  "rolle": "",
+  "text": "Vorsitz: Bruno Sprott (72).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kleingartenverein Am Wall",
+  "abschnitt": "Garten und Herkunft",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Kleingartenverein Am Wall"
+   "01 · Reetum",
+   "Garten und Herkunft"
   ],
-  "zeile": 284,
-  "art": "prosa"
+  "zeile": 136,
+  "art": "text"
  },
  {
   "name": "Mette Kjær",
   "alter": 51,
-  "rolle": "Vorsitzende von Dansk Forening Reetum",
-  "text": "",
+  "rolle": "",
+  "text": "Vorsitz: Mette Kjær (51).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Dansk Forening Reetum",
+  "abschnitt": "Garten und Herkunft",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Dansk Forening Reetum"
+   "01 · Reetum",
+   "Garten und Herkunft"
   ],
-  "zeile": 295,
-  "art": "prosa"
+  "zeile": 138,
+  "art": "text"
  },
  {
   "name": "Gesa Löschke",
   "alter": 39,
-  "rolle": "Vorsitzende des Feuerwehrvereins Reetum",
-  "text": "",
+  "rolle": "",
+  "text": "Vorsitz: Gesa Löschke (39).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Feuerwehrverein Reetum",
+  "abschnitt": "Feuerwehrverein",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "2 · Reetum",
-   "Feuerwehrverein Reetum"
+   "01 · Reetum",
+   "Feuerwehrverein"
   ],
-  "zeile": 306,
-  "art": "prosa"
+  "zeile": 142,
+  "art": "text"
  },
  {
   "name": "Kathrin Fiedler",
   "alter": 46,
-  "rolle": "Geschäftsführerin des Nesborger HV",
-  "text": "ist Sportökonomin und hat die Finanzierung der Arena aufgestellt.",
+  "rolle": "Sportökonomin",
+  "text": "Training dienstags und donnerstags abends. Geschäftsführerin: Kathrin Fiedler (46), Sportökonomin, hat die Arena-Finanzierung aufgestellt.",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Nesborger HV",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 329,
-  "art": "prosa"
+  "zeile": 158,
+  "art": "text"
  },
  {
   "name": "Peter Vogel",
   "alter": 56,
-  "rolle": "Trainer der Herren",
-  "text": "",
+  "rolle": "",
+  "text": "Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Nesborger HV",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 330,
-  "art": "prosa"
- },
- {
-  "name": "Daniela Arnold",
-  "alter": 43,
-  "rolle": "Trainerin der Frauen",
-  "text": "",
-  "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Nesborger HV",
-  "kopf": [
-   "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV"
-  ],
-  "zeile": 331,
-  "art": "prosa"
+  "zeile": 160,
+  "art": "text"
  },
  {
   "name": "Vincent Winter",
   "alter": 24,
   "rolle": "Torwart",
-  "text": "",
+  "text": "Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Herren"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 339,
+  "zeile": 164,
   "art": "tabelle"
  },
  {
   "name": "Tom Ziegler",
   "alter": 21,
   "rolle": "Torwart",
-  "text": "",
+  "text": "Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Herren"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 340,
+  "zeile": 165,
   "art": "tabelle"
  },
  {
   "name": "Simon Zimmermann",
   "alter": 26,
   "rolle": "Rückraum",
-  "text": "",
+  "text": "Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Herren"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 341,
+  "zeile": 166,
   "art": "tabelle"
  },
  {
   "name": "Nikolai Wolf",
   "alter": 23,
   "rolle": "Rückraum",
-  "text": "",
+  "text": "Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Herren"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 342,
+  "zeile": 167,
   "art": "tabelle"
  },
  {
   "name": "Ruben Wittmann",
   "alter": 20,
   "rolle": "Rückraum",
-  "text": "",
+  "text": "Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Herren"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 343,
+  "zeile": 168,
   "art": "tabelle"
  },
  {
   "name": "Michael Wille",
   "alter": 28,
   "rolle": "Rückraum",
-  "text": "",
+  "text": "Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Herren"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 344,
+  "zeile": 169,
   "art": "tabelle"
  },
  {
   "name": "Niklas Wild",
   "alter": 22,
   "rolle": "Rückraum",
-  "text": "",
+  "text": "Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Herren"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 345,
+  "zeile": 170,
   "art": "tabelle"
  },
  {
   "name": "Thore Werner",
   "alter": 19,
   "rolle": "Kreisläufer",
-  "text": "",
+  "text": "Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Herren"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 346,
+  "zeile": 171,
   "art": "tabelle"
  },
  {
   "name": "Jan-Ole Ullrich",
   "alter": 24,
   "rolle": "Kreisläufer",
-  "text": "",
+  "text": "Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Herren"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 347,
+  "zeile": 172,
   "art": "tabelle"
  },
  {
   "name": "Tarek Urban",
   "alter": 27,
   "rolle": "Kreisläufer",
-  "text": "",
+  "text": "Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Herren"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 348,
+  "zeile": 173,
   "art": "tabelle"
  },
  {
   "name": "Felix Stein",
   "alter": 23,
   "rolle": "Außen",
-  "text": "",
+  "text": "Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Herren"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 349,
+  "zeile": 174,
   "art": "tabelle"
  },
  {
   "name": "Florian Thiel",
   "alter": 26,
   "rolle": "Außen",
-  "text": "",
+  "text": "Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Herren"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 350,
+  "zeile": 175,
   "art": "tabelle"
  },
  {
   "name": "Johannes Stiller",
   "alter": 20,
   "rolle": "Außen",
-  "text": "",
+  "text": "Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Herren"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 351,
+  "zeile": 176,
   "art": "tabelle"
  },
  {
   "name": "Lennart Sommer",
   "alter": 24,
   "rolle": "Außen",
-  "text": "",
+  "text": "Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Herren"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 352,
+  "zeile": 177,
   "art": "tabelle"
  },
  {
   "name": "Mathis Scholz",
   "alter": 29,
   "rolle": "Außen",
-  "text": "",
+  "text": "Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Herren"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 353,
+  "zeile": 178,
   "art": "tabelle"
  },
  {
   "name": "Manuel Seidel",
   "alter": 21,
   "rolle": "Außen",
-  "text": "",
+  "text": "Kader Herren (2. Bundesliga). Trainer: Peter Vogel (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Herren",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Herren"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 354,
+  "zeile": 179,
   "art": "tabelle"
+ },
+ {
+  "name": "Daniela Arnold",
+  "alter": 43,
+  "rolle": "",
+  "text": "Trainerin: Daniela Arnold (43).",
+  "band": "Vereinsbuch_der_Lundharde",
+  "abschnitt": "Sport",
+  "kopf": [
+   "Vereinsbuch der Lundharde",
+   "02 · Nesborg",
+   "Sport"
+  ],
+  "zeile": 181,
+  "art": "text"
  },
  {
   "name": "Anna Blum",
   "alter": 23,
   "rolle": "Torwart",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Daniela Arnold (43).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Frauen"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 360,
+  "zeile": 185,
   "art": "tabelle"
  },
  {
   "name": "Hanna Dietrich",
   "alter": 20,
   "rolle": "Torwart",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Daniela Arnold (43).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Frauen"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 361,
+  "zeile": 186,
   "art": "tabelle"
  },
  {
   "name": "Johanna Ernst",
   "alter": 26,
   "rolle": "Rückraum",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Daniela Arnold (43).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Frauen"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 362,
+  "zeile": 187,
   "art": "tabelle"
  },
  {
   "name": "Lara Fried",
   "alter": 22,
   "rolle": "Rückraum",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Daniela Arnold (43).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Frauen"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 363,
+  "zeile": 188,
   "art": "tabelle"
  },
  {
   "name": "Luisa Gerlach",
   "alter": 24,
   "rolle": "Rückraum",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Daniela Arnold (43).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Frauen"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 364,
+  "zeile": 189,
   "art": "tabelle"
  },
  {
   "name": "Madeleine Haas",
   "alter": 28,
   "rolle": "Rückraum",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Daniela Arnold (43).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Frauen"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 365,
+  "zeile": 190,
   "art": "tabelle"
  },
  {
   "name": "Sanne Heinrich",
   "alter": 21,
   "rolle": "Rückraum",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Daniela Arnold (43).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Frauen"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 366,
+  "zeile": 191,
   "art": "tabelle"
  },
  {
   "name": "Sarah Hofmann",
   "alter": 25,
   "rolle": "Kreisläuferin",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Daniela Arnold (43).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Frauen"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 367,
+  "zeile": 192,
   "art": "tabelle"
  },
  {
   "name": "Sophie Huber",
   "alter": 19,
   "rolle": "Kreisläuferin",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Daniela Arnold (43).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Frauen"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 368,
+  "zeile": 193,
   "art": "tabelle"
  },
  {
   "name": "Viktoria Jung",
   "alter": 27,
   "rolle": "Kreisläuferin",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Daniela Arnold (43).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Frauen"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 369,
+  "zeile": 194,
   "art": "tabelle"
  },
  {
   "name": "Antonia Kern",
   "alter": 23,
   "rolle": "Außen",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Daniela Arnold (43).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Frauen"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 370,
+  "zeile": 195,
   "art": "tabelle"
  },
  {
   "name": "Charlotte Kling",
   "alter": 20,
   "rolle": "Außen",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Daniela Arnold (43).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Frauen"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 371,
+  "zeile": 196,
   "art": "tabelle"
  },
  {
   "name": "Clara Knoll",
   "alter": 26,
   "rolle": "Außen",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Daniela Arnold (43).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Frauen"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 372,
+  "zeile": 197,
   "art": "tabelle"
  },
  {
   "name": "Elisa Kraft",
   "alter": 22,
   "rolle": "Außen",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Daniela Arnold (43).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Frauen"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 373,
+  "zeile": 198,
   "art": "tabelle"
  },
  {
   "name": "Ella Lindner",
   "alter": 24,
   "rolle": "Außen",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Daniela Arnold (43).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Frauen"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 374,
+  "zeile": 199,
   "art": "tabelle"
  },
  {
   "name": "Emilia Maier",
   "alter": 18,
   "rolle": "Außen",
-  "text": "",
+  "text": "Kader Frauen (3. Liga). Trainerin: Daniela Arnold (43).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader Frauen",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger HV",
-   "Kader Frauen"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 375,
+  "zeile": 200,
   "art": "tabelle"
  },
  {
   "name": "Volker Bauer",
   "alter": 58,
-  "rolle": "Vorsitzender des Nesborger FK 1911",
-  "text": "",
+  "rolle": "",
+  "text": "Training montags und mittwochs abends. Vorsitz: Volker Bauer (58).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Nesborger FK 1911",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 387,
-  "art": "prosa"
+  "zeile": 202,
+  "art": "text"
  },
  {
   "name": "Maik Hartmann",
   "alter": 49,
-  "rolle": "Trainer der ersten Mannschaft",
-  "text": "",
+  "rolle": "",
+  "text": "Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Nesborger FK 1911",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 388,
-  "art": "prosa"
+  "zeile": 204,
+  "art": "text"
  },
  {
   "name": "Julius Becker",
   "alter": 22,
   "rolle": "Torwart",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 396,
+  "zeile": 208,
   "art": "tabelle"
  },
  {
   "name": "Noah Fuchs",
   "alter": 19,
   "rolle": "Torwart",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 397,
+  "zeile": 209,
   "art": "tabelle"
  },
  {
   "name": "Ben Hahn",
   "alter": 24,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 398,
+  "zeile": 210,
   "art": "tabelle"
  },
  {
   "name": "David Heller",
   "alter": 27,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 399,
+  "zeile": 211,
   "art": "tabelle"
  },
  {
   "name": "Emil Horn",
   "alter": 20,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 400,
+  "zeile": 212,
   "art": "tabelle"
  },
  {
   "name": "Henri Jäger",
   "alter": 23,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 401,
+  "zeile": 213,
   "art": "tabelle"
  },
  {
   "name": "Joel Klein",
   "alter": 21,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 402,
+  "zeile": 214,
   "art": "tabelle"
  },
  {
   "name": "Jona Koch",
   "alter": 26,
   "rolle": "Abwehr",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 403,
+  "zeile": 215,
   "art": "tabelle"
  },
  {
   "name": "Jonathan Lang",
   "alter": 25,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 404,
+  "zeile": 216,
   "art": "tabelle"
  },
  {
   "name": "Leo Ludwig",
   "alter": 19,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 405,
+  "zeile": 217,
   "art": "tabelle"
  },
  {
   "name": "Lian Mayer",
   "alter": 22,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 406,
+  "zeile": 218,
   "art": "tabelle"
  },
  {
   "name": "Linus Mohr",
   "alter": 24,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 407,
+  "zeile": 219,
   "art": "tabelle"
  },
  {
   "name": "Lio Otto",
   "alter": 20,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 408,
+  "zeile": 220,
   "art": "tabelle"
  },
  {
   "name": "Louis Pohl",
   "alter": 27,
   "rolle": "Mittelfeld",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 409,
+  "zeile": 221,
   "art": "tabelle"
  },
  {
   "name": "Mats Richter",
   "alter": 23,
   "rolle": "Sturm",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 410,
+  "zeile": 222,
   "art": "tabelle"
  },
  {
   "name": "Matteo Sauer",
   "alter": 21,
   "rolle": "Sturm",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 411,
+  "zeile": 223,
   "art": "tabelle"
  },
  {
   "name": "Oskar Schmid",
   "alter": 26,
   "rolle": "Sturm",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 412,
+  "zeile": 224,
   "art": "tabelle"
  },
  {
   "name": "Paul Schneider",
   "alter": 22,
   "rolle": "Sturm",
-  "text": "",
+  "text": "Kader (Landesliga). Trainer: Maik Hartmann (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kader",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Nesborger FK 1911",
-   "Kader"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 413,
+  "zeile": 225,
   "art": "tabelle"
  },
  {
   "name": "Eckhard Beck",
   "alter": 61,
-  "rolle": "Vorsitzender des Ruderclubs Nesborg",
-  "text": "",
+  "rolle": "",
+  "text": "Training dienstags und donnerstags abends. Vorsitz: Eckhard Beck (61).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Ruderclub Nesborg",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Ruderclub Nesborg"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 424,
-  "art": "prosa"
+  "zeile": 227,
+  "art": "text"
  },
  {
   "name": "Tino Westphal",
   "alter": 49,
-  "rolle": "Steuermann des Nesborger Achters",
-  "text": "",
+  "rolle": "",
+  "text": "Steuermann: Tino Westphal (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Ruderclub Nesborg",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Ruderclub Nesborg"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 425,
-  "art": "prosa"
+  "zeile": 229,
+  "art": "text"
  },
  {
   "name": "Björn Ackermann",
   "alter": 30,
-  "rolle": "Ruderer",
-  "text": "",
+  "rolle": "",
+  "text": "Der Achter für die Querfahrt. Steuermann: Tino Westphal (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Der Achter",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Ruderclub Nesborg",
-   "Der Achter"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 433,
+  "zeile": 233,
   "art": "tabelle"
  },
  {
   "name": "Eckhart Bach",
   "alter": 52,
-  "rolle": "Ruderer",
-  "text": "",
+  "rolle": "",
+  "text": "Der Achter für die Querfahrt. Steuermann: Tino Westphal (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Der Achter",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Ruderclub Nesborg",
-   "Der Achter"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 434,
+  "zeile": 234,
   "art": "tabelle"
  },
  {
   "name": "Reiner Brunner",
   "alter": 47,
-  "rolle": "Ruderer",
-  "text": "",
+  "rolle": "",
+  "text": "Der Achter für die Querfahrt. Steuermann: Tino Westphal (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Der Achter",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Ruderclub Nesborg",
-   "Der Achter"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 435,
+  "zeile": 235,
   "art": "tabelle"
  },
  {
   "name": "Stephan Busse",
   "alter": 44,
-  "rolle": "Ruderer",
-  "text": "",
+  "rolle": "",
+  "text": "Der Achter für die Querfahrt. Steuermann: Tino Westphal (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Der Achter",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Ruderclub Nesborg",
-   "Der Achter"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 436,
+  "zeile": 236,
   "art": "tabelle"
  },
  {
   "name": "Ulrich Böhm",
   "alter": 55,
-  "rolle": "Ruderer",
-  "text": "",
+  "rolle": "",
+  "text": "Der Achter für die Querfahrt. Steuermann: Tino Westphal (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Der Achter",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Ruderclub Nesborg",
-   "Der Achter"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 437,
+  "zeile": 237,
   "art": "tabelle"
  },
  {
   "name": "Wilfried Dietz",
   "alter": 58,
-  "rolle": "Ruderer",
-  "text": "",
+  "rolle": "",
+  "text": "Der Achter für die Querfahrt. Steuermann: Tino Westphal (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Der Achter",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Ruderclub Nesborg",
-   "Der Achter"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 438,
+  "zeile": 238,
   "art": "tabelle"
  },
  {
   "name": "Philipp Grabowski",
   "alter": 27,
-  "rolle": "Ruderer",
-  "text": "",
+  "rolle": "",
+  "text": "Der Achter für die Querfahrt. Steuermann: Tino Westphal (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Der Achter",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Ruderclub Nesborg",
-   "Der Achter"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 439,
+  "zeile": 239,
   "art": "tabelle"
  },
  {
   "name": "Andre Kaiser",
   "alter": 43,
-  "rolle": "Ruderer",
-  "text": "",
+  "rolle": "",
+  "text": "Der Achter für die Querfahrt. Steuermann: Tino Westphal (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Der Achter",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Ruderclub Nesborg",
-   "Der Achter"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 440,
+  "zeile": 240,
   "art": "tabelle"
  },
  {
   "name": "Diana Berger",
   "alter": 49,
-  "rolle": "Vorsitzende des Yachtclubs Nesborg",
-  "text": "",
+  "rolle": "",
+  "text": "Training mittwochabends. Vorsitz: Diana Berger (49).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Yachtclub Nesborg",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Yachtclub Nesborg"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 451,
-  "art": "prosa"
+  "zeile": 242,
+  "art": "text"
  },
  {
   "name": "Christoph Busch",
   "alter": 54,
-  "rolle": "Vorsitzender des Tennisclubs Nesborg",
-  "text": "",
+  "rolle": "",
+  "text": "210 Mitglieder. Vereinsabend mittwochs. Vorsitz: Christoph Busch (54).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Tennisclub Nesborg",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Tennisclub Nesborg"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 463,
-  "art": "prosa"
+  "zeile": 244,
+  "art": "text"
  },
  {
   "name": "Harald Engel",
   "alter": 63,
-  "rolle": "Vorsitzender des Anglervereins Nordau",
-  "text": "",
+  "rolle": "",
+  "text": "85 Mitglieder. Vorsitz: Harald Engel (63).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Anglerverein Nordau",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Anglerverein Nordau"
+   "02 · Nesborg",
+   "Sport"
   ],
-  "zeile": 472,
-  "art": "prosa"
+  "zeile": 246,
+  "art": "text"
  },
  {
   "name": "Ernst Binder",
   "alter": 59,
-  "rolle": "Vorsitzender des Museumsvereins Nesborg",
-  "text": "",
+  "rolle": "",
+  "text": "Vorsitz: Ernst Binder (59).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Museumsverein Nesborg",
+  "abschnitt": "Die Stadt bewahren",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Museumsverein Nesborg"
+   "02 · Nesborg",
+   "Die Stadt bewahren"
   ],
-  "zeile": 481,
-  "art": "prosa"
+  "zeile": 250,
+  "art": "text"
  },
  {
   "name": "Gunnar Eckert",
   "alter": 66,
-  "rolle": "Vorsitzender des Heimatvereins Nesborg",
-  "text": "",
+  "rolle": "",
+  "text": "Vorsitz: Gunnar Eckert (66).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Heimatverein Nesborg",
+  "abschnitt": "Die Stadt bewahren",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Heimatverein Nesborg"
+   "02 · Nesborg",
+   "Die Stadt bewahren"
   ],
-  "zeile": 493,
-  "art": "prosa"
+  "zeile": 252,
+  "art": "text"
  },
  {
   "name": "Manuela Albrecht",
   "alter": 57,
-  "rolle": "Vorsitzende des Kurvereins Nesborg",
-  "text": "",
+  "rolle": "",
+  "text": "Vorsitz: Manuela Albrecht (57).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kurverein Nesborg",
+  "abschnitt": "Kur und Sole",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Kurverein Nesborg"
+   "02 · Nesborg",
+   "Kur und Sole"
   ],
-  "zeile": 505,
-  "art": "prosa"
+  "zeile": 256,
+  "art": "text"
  },
  {
   "name": "Ilona Conrad",
   "alter": 52,
-  "rolle": "Vorsitzende des Soleclubs Nesborg",
-  "text": "",
+  "rolle": "",
+  "text": "Klein, aber ohne ihn wäre die Tradition weg. Vorsitz: Ilona Conrad (52).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Soleclub Nesborg",
+  "abschnitt": "Kur und Sole",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Soleclub Nesborg"
+   "02 · Nesborg",
+   "Kur und Sole"
   ],
-  "zeile": 516,
-  "art": "prosa"
+  "zeile": 258,
+  "art": "text"
  },
  {
   "name": "Christine Sengbusch",
   "alter": 44,
   "rolle": "Domkapellmeisterin",
-  "text": "leitet den Domchor.",
+  "text": "Träger ist das Domkapitel. Probe donnerstagabends. Leitung: Domkapellmeisterin Christine Sengbusch (44).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Domchor Nesborg",
+  "abschnitt": "Musik",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Domchor Nesborg"
+   "02 · Nesborg",
+   "Musik"
   ],
-  "zeile": 528,
-  "art": "prosa"
+  "zeile": 262,
+  "art": "text"
  },
  {
   "name": "Axel Braun",
   "alter": 55,
-  "rolle": "Leiter des Jazzensembles Nesborg",
-  "text": "pendelt aus Reetum zu den Proben.",
+  "rolle": "",
+  "text": "Probe montagabends. Leitung: Axel Braun (55) — er pendelt aus Reetum zu den Proben.",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Jazzensemble Nesborg",
+  "abschnitt": "Musik",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Jazzensemble Nesborg"
+   "02 · Nesborg",
+   "Musik"
   ],
-  "zeile": 540,
-  "art": "prosa"
+  "zeile": 264,
+  "art": "text"
  },
  {
   "name": "Arnold Frey",
   "alter": 67,
-  "rolle": "Vorsitzender des Schachclubs Nesborg",
-  "text": "",
+  "rolle": "",
+  "text": "Vereinsabend mittwochs. Vorsitz: Arnold Frey (67).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Schachclub Nesborg",
+  "abschnitt": "Denken und Feiern",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Schachclub Nesborg"
+   "02 · Nesborg",
+   "Denken und Feiern"
   ],
-  "zeile": 552,
-  "art": "prosa"
+  "zeile": 268,
+  "art": "text"
  },
  {
   "name": "Jasper Fink",
   "alter": 24,
-  "rolle": "Straußvater der Straußjugend Nesborg",
-  "text": "",
+  "rolle": "",
+  "text": "Straußvater: Jasper Fink (24).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Straußjugend Nesborg",
+  "abschnitt": "Denken und Feiern",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Straußjugend Nesborg"
+   "02 · Nesborg",
+   "Denken und Feiern"
   ],
-  "zeile": 564,
-  "art": "prosa"
+  "zeile": 270,
+  "art": "text"
  },
  {
   "name": "Christa Wehner",
   "alter": 56,
-  "rolle": "Koordinatorin der Hospizgruppe Nesborg",
-  "text": "",
+  "rolle": "",
+  "text": "Koordinatorin: Christa Wehner (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Hospizgruppe Nesborg",
+  "abschnitt": "Kirchliche Trägerschaft",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Hospizgruppe Nesborg"
+   "02 · Nesborg",
+   "Kirchliche Trägerschaft"
   ],
-  "zeile": 575,
-  "art": "prosa"
+  "zeile": 274,
+  "art": "text"
  },
  {
   "name": "Miriam Dietz",
   "alter": 44,
-  "rolle": "Vorsitzende des Feuerwehrvereins Nesborg",
-  "text": "",
+  "rolle": "",
+  "text": "Vorsitz: Miriam Dietz (44).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Feuerwehrverein Nesborg",
+  "abschnitt": "Feuerwehrverein",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "3 · Nesborg",
-   "Feuerwehrverein Nesborg"
+   "02 · Nesborg",
+   "Feuerwehrverein"
   ],
-  "zeile": 586,
-  "art": "prosa"
- },
- {
-  "name": "Dieuwke Huisman",
-  "alter": 49,
-  "rolle": "Vorsitzende des Hollandschen Krings",
-  "text": "",
-  "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Hollandsche Kring Frederikskoog",
-  "kopf": [
-   "Vereinsbuch der Lundharde",
-   "4 · Frederikskoog",
-   "Hollandsche Kring Frederikskoog"
-  ],
-  "zeile": 604,
-  "art": "prosa"
- },
- {
-  "name": "Cornelis de Jong",
-  "alter": 51,
-  "rolle": "Vorsitzender des Frederikskooger SV 1925",
-  "text": "",
-  "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Frederikskooger SV 1925",
-  "kopf": [
-   "Vereinsbuch der Lundharde",
-   "4 · Frederikskoog",
-   "Frederikskooger SV 1925"
-  ],
-  "zeile": 618,
-  "art": "prosa"
+  "zeile": 278,
+  "art": "text"
  },
  {
   "name": "Geertje van Beek",
   "alter": 44,
-  "rolle": "Vorsitzende des Segelvereins Frederikskoog",
-  "text": "",
+  "rolle": "",
+  "text": "Vorsitz: Geertje van Beek (44).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Segelverein Frederikskoog",
+  "abschnitt": "Am Wasser",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "4 · Frederikskoog",
-   "Segelverein Frederikskoog"
+   "03 · Frederikskoog",
+   "Am Wasser"
   ],
-  "zeile": 629,
-  "art": "prosa"
+  "zeile": 288,
+  "art": "text"
  },
  {
   "name": "Bastiaan de Wit",
   "alter": 58,
-  "rolle": "Vorsitzender des Yachtclubs Frederikskoog",
-  "text": "",
+  "rolle": "",
+  "text": "Vorsitz: Bastiaan de Wit (58).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Yachtclub Frederikskoog",
+  "abschnitt": "Am Wasser",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "4 · Frederikskoog",
-   "Yachtclub Frederikskoog"
+   "03 · Frederikskoog",
+   "Am Wasser"
   ],
-  "zeile": 640,
-  "art": "prosa"
+  "zeile": 290,
+  "art": "text"
+ },
+ {
+  "name": "Cornelis de Jong",
+  "alter": 51,
+  "rolle": "",
+  "text": "Keine Rivalität — einfach drei Mannschaften in derselben Liga. Training dienstags und donnerstags abends. Vorsitz: Cornelis de Jong (51).",
+  "band": "Vereinsbuch_der_Lundharde",
+  "abschnitt": "Sport",
+  "kopf": [
+   "Vereinsbuch der Lundharde",
+   "03 · Frederikskoog",
+   "Sport"
+  ],
+  "zeile": 294,
+  "art": "text"
+ },
+ {
+  "name": "Dieuwke Huisman",
+  "alter": 49,
+  "rolle": "",
+  "text": "Vorsitz: Dieuwke Huisman (49).",
+  "band": "Vereinsbuch_der_Lundharde",
+  "abschnitt": "Die Herkunft",
+  "kopf": [
+   "Vereinsbuch der Lundharde",
+   "03 · Frederikskoog",
+   "Die Herkunft"
+  ],
+  "zeile": 306,
+  "art": "text"
  },
  {
   "name": "Jantje de Graaf",
   "alter": 56,
-  "rolle": "Vorsitzende des Mennonitischen Gemeindevereins",
-  "text": "",
+  "rolle": "",
+  "text": "Vorsitz: Jantje de Graaf (56).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Mennonitischer Gemeindeverein",
+  "abschnitt": "Die Gemeinde",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "4 · Frederikskoog",
-   "Mennonitischer Gemeindeverein"
+   "03 · Frederikskoog",
+   "Die Gemeinde"
   ],
-  "zeile": 651,
-  "art": "prosa"
+  "zeile": 314,
+  "art": "text"
  },
  {
   "name": "Cornelis Jonker",
   "alter": 55,
-  "rolle": "Vorsitzender des Feuerwehrvereins Frederikskoog",
-  "text": "war früher Wehrführer, hat das Amt abgegeben und den Verein übernommen.",
+  "rolle": "",
+  "text": "95 Mitglieder. Vorsitz: Cornelis Jonker (55) — ehemaliger Wehrführer, hat das Amt abgegeben und den Verein übernommen.",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Feuerwehrverein Frederikskoog",
+  "abschnitt": "Feuerwehrverein",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "4 · Frederikskoog",
-   "Feuerwehrverein Frederikskoog"
+   "03 · Frederikskoog",
+   "Feuerwehrverein"
   ],
-  "zeile": 662,
-  "art": "prosa"
+  "zeile": 318,
+  "art": "text"
  },
  {
   "name": "Barbara Hollmann",
   "alter": 52,
-  "rolle": "Vorsitzende des Dorfvereins Langby",
-  "text": "",
+  "rolle": "",
+  "text": "310 Mitglieder. Vorsitz: Barbara Hollmann (52).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Dorfverein Langby",
+  "abschnitt": "Der Dorfverein",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "5 · Langby",
-   "Dorfverein Langby"
+   "04 · Langby",
+   "Der Dorfverein"
   ],
-  "zeile": 677,
-  "art": "prosa"
+  "zeile": 328,
+  "art": "text"
  },
  {
   "name": "Matthias Carstens",
   "alter": 47,
-  "rolle": "Vorsitzender des Langbyer SV 1932",
-  "text": "",
+  "rolle": "",
+  "text": "Vorsitz: Matthias Carstens (47).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Langbyer SV 1932",
+  "abschnitt": "Sport",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "5 · Langby",
-   "Langbyer SV 1932"
+   "04 · Langby",
+   "Sport"
   ],
-  "zeile": 693,
-  "art": "prosa"
+  "zeile": 338,
+  "art": "text"
  },
  {
   "name": "Katja Freese",
   "alter": 43,
-  "rolle": "Vorsitzende des Feuerwehrvereins Langby",
-  "text": "hat zwei Kinder in der Jugendfeuerwehr, kam über sie dazu und blieb.",
+  "rolle": "",
+  "text": "60 Mitglieder. Vorsitz: Katja Freese (43) — zwei Kinder in der Jugendfeuerwehr.",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Feuerwehrverein Langby",
+  "abschnitt": "Feuerwehrverein",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "5 · Langby",
-   "Feuerwehrverein Langby"
+   "04 · Langby",
+   "Feuerwehrverein"
   ],
-  "zeile": 704,
-  "art": "prosa"
+  "zeile": 342,
+  "art": "text"
  },
  {
   "name": "Christiane Rohde",
   "alter": 48,
-  "rolle": "Vorsitzende des Leuchtturmvereins Sandhörn",
-  "text": "",
+  "rolle": "",
+  "text": "40 Mitglieder. Vorsitz: Christiane Rohde (48).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Leuchtturmverein Sandhörn",
+  "abschnitt": "Der Leuchtturmverein",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "6 · Sandhörn",
-   "Leuchtturmverein Sandhörn"
+   "05 · Sandhörn",
+   "Der Leuchtturmverein"
   ],
-  "zeile": 719,
-  "art": "prosa"
+  "zeile": 352,
+  "art": "text"
  },
  {
   "name": "Wolfgang Todsen",
   "alter": 64,
-  "rolle": "Vorsitzender des Shantychors Sandhörn",
-  "text": "",
+  "rolle": "",
+  "text": "Vorsitz: Wolfgang Todsen (64).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Shantychor Sandhörn",
+  "abschnitt": "Musik",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "6 · Sandhörn",
-   "Shantychor Sandhörn"
+   "05 · Sandhörn",
+   "Musik"
   ],
-  "zeile": 731,
-  "art": "prosa"
+  "zeile": 360,
+  "art": "text"
  },
  {
   "name": "Heidi Lund",
   "alter": 41,
-  "rolle": "Vorsitzende des Ortsvereins Sandhörn",
-  "text": "",
+  "rolle": "",
+  "text": "Vorsitz: Heidi Lund (41).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Ortsverein Sandhörn",
+  "abschnitt": "Der Ortsverein",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "6 · Sandhörn",
-   "Ortsverein Sandhörn"
+   "05 · Sandhörn",
+   "Der Ortsverein"
   ],
-  "zeile": 742,
-  "art": "prosa"
+  "zeile": 364,
+  "art": "text"
  },
  {
   "name": "Georg Prien",
   "alter": 61,
-  "rolle": "Vorsitzender des Feuerwehrvereins Sandhörn",
-  "text": "war dreißig Jahre aktiv, fährt nicht mehr mit und macht die Kasse und das Feuerwehrfest.",
+  "rolle": "",
+  "text": "55 Mitglieder. Vorsitz: Georg Prien (61) — war dreißig Jahre aktiv, fährt nicht mehr mit, macht die Kasse und das Feuerwehrfest.",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Feuerwehrverein Sandhörn",
+  "abschnitt": "Feuerwehrverein",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "6 · Sandhörn",
-   "Feuerwehrverein Sandhörn"
+   "05 · Sandhörn",
+   "Feuerwehrverein"
   ],
-  "zeile": 753,
-  "art": "prosa"
+  "zeile": 368,
+  "art": "text"
+ },
+ {
+  "name": "Silke Medelby",
+  "alter": 44,
+  "rolle": "",
+  "text": "Die Dorfgenossenschaft unter Silke Medelby (44).",
+  "band": "Vereinsbuch_der_Lundharde",
+  "abschnitt": "Kein Verein, aber die wichtigste Organisation",
+  "kopf": [
+   "Vereinsbuch der Lundharde",
+   "05 · Sandhörn",
+   "Kein Verein, aber die wichtigste Organisation"
+  ],
+  "zeile": 372,
+  "art": "text"
  },
  {
   "name": "Gabriele Bruhns",
   "alter": 57,
-  "rolle": "Vorsitzende des Fördervereins der Seenotretter Bakendorp",
-  "text": "",
+  "rolle": "",
+  "text": "240 Mitglieder. Vorsitz: Gabriele Bruhns (57).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Förderverein der Seenotretter Bakendorp",
+  "abschnitt": "Der Förderverein",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "7 · Bakendorp",
-   "Förderverein der Seenotretter Bakendorp"
+   "06 · Bakendorp auf Bakenoog",
+   "Der Förderverein"
   ],
-  "zeile": 768,
-  "art": "prosa"
+  "zeile": 384,
+  "art": "text"
  },
  {
   "name": "Joachim Schacht",
   "alter": 52,
-  "rolle": "Vorsitzender der Naturfreunde Bakenoog",
-  "text": "",
+  "rolle": "",
+  "text": "Naturfreunde Bakenoog. 35 Mitglieder. Vorsitz: Joachim Schacht (52).",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Naturfreunde Bakenoog",
+  "abschnitt": "Die Naturfreunde",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "7 · Bakendorp",
-   "Naturfreunde Bakenoog"
+   "06 · Bakendorp auf Bakenoog",
+   "Die Naturfreunde"
   ],
-  "zeile": 778,
-  "art": "prosa"
+  "zeile": 392,
+  "art": "text"
  },
  {
   "name": "Nicole Duwe",
   "alter": 39,
-  "rolle": "Vorsitzende des Feuerwehrvereins Bakendorp",
-  "text": "ist Pensionswirtin und organisiert im Januar den Grünkohlabend, von dem der Verein lebt.",
+  "rolle": "Pensionswirtin — sie organisiert den Grünkohlabend im Januar",
+  "text": "90 Mitglieder. Vorsitz: Nicole Duwe (39), Pensionswirtin — sie organisiert den Grünkohlabend im Januar, von dem der Verein lebt.",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Feuerwehrverein Bakendorp",
+  "abschnitt": "Feuerwehrverein",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "7 · Bakendorp",
-   "Feuerwehrverein Bakendorp"
+   "06 · Bakendorp auf Bakenoog",
+   "Feuerwehrverein"
   ],
-  "zeile": 789,
-  "art": "prosa"
+  "zeile": 400,
+  "art": "text"
  },
  {
   "name": "Norbert Wehde",
   "alter": 59,
-  "rolle": "Vorsitzender des Wandervereins Holtum",
-  "text": "war Waldarbeiter und ist im Ruhestand.",
+  "rolle": "Waldarbeiter im Ruhestand",
+  "text": "Wanderverein Holtum. 45 Mitglieder. Vorsitz: Norbert Wehde (59), Waldarbeiter im Ruhestand.",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Wanderverein Holtum",
+  "abschnitt": "Holtum — ein Verein",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "8 · Holtum und Osterlund",
-   "Wanderverein Holtum"
+   "07 · Holtum und Osterlund",
+   "Holtum — ein Verein"
   ],
-  "zeile": 804,
-  "art": "prosa"
+  "zeile": 408,
+  "art": "text"
  },
  {
-  "name": "Gabriele Toft",
-  "alter": 58,
-  "rolle": "Vorsitzende des Kunstvereins Lundharde",
+  "name": "Axel Braun",
+  "alter": 55,
+  "rolle": "pendelt aus Reetum zu den Proben des Jazzensembles Nesborg",
   "text": "",
   "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Kunstverein Lundharde",
+  "abschnitt": "Wer über Ortsgrenzen wirkt",
   "kopf": [
    "Vereinsbuch der Lundharde",
-   "9 · Kreisweite Vereine",
-   "Kunstverein Lundharde"
+   "08 · Was quer liegt",
+   "Wer über Ortsgrenzen wirkt"
   ],
-  "zeile": 825,
-  "art": "prosa"
- },
- {
-  "name": "Heiko Fink",
-  "alter": 58,
-  "rolle": "Leiter der Blaskapelle Lundharde",
-  "text": "",
-  "band": "Vereinsbuch_der_Lundharde",
-  "abschnitt": "Blaskapelle Lundharde",
-  "kopf": [
-   "Vereinsbuch der Lundharde",
-   "9 · Kreisweite Vereine",
-   "Blaskapelle Lundharde"
-  ],
-  "zeile": 837,
-  "art": "prosa"
+  "zeile": 464,
+  "art": "zelle"
  },
  {
   "name": "Wenke Rickers",

@@ -21,9 +21,10 @@ tags: [lundharde, stichwort, person, entwurf]
 28 Jahre · Sturm
 
 ## Stichworte
+- Kader Herren (Regionalliga). Trainer: Andre Falk (54)
 
 ## Verbunden mit
-- 
+- [[Andre Falk]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Kader Herren]]
+- [[Vereinsbuch_der_Lundharde#Sport]]

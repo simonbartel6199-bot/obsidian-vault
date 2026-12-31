@@ -8,8 +8,6 @@ alter: 52
 viertel: []
 organisation: []
 rolle: "Leiterin der Beratungsstelle in Reetum"
-ort: ["[[Wallstadion (Reetum)]]"]
-ort_art: "Organisation"
 quelle: ["Gesundheits_und_Sozialwesen_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---

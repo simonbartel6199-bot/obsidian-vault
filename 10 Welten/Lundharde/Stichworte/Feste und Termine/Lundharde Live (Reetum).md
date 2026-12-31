@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 - Nesborg-Arena; das einzige kreisweite Musikfest, Reetumer Bands (Leuchtfeuer) und die Marienkantorei sind regelmäßig dabei
 
 ## Verbunden mit
-- [[Reetum]] · [[Nesborg-Arena]] · [[Marienkantorei]]
+- [[Reetum]] · [[Nesborg-Arena]]
 
 ## Fundstellen
 - [[Jahrbuch_Reetum#Juli]]

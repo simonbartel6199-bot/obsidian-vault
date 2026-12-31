@@ -33,4 +33,3 @@ Baujahr: 1911 · Stil: Wilhelminischer Backsteinbau, dem barocken Straßenraster
 - [[Feuerwehrbuch_Nesborg#Feuerwache an der Herrenstraße]]
 - [[Stadtbuch_Nesborg#Was dort steht]]
 - [[Stadtbuch_Nesborg#Die Wehr]]
-- [[Vereinsbuch_der_Lundharde#Feuerwehrverein Nesborg]]

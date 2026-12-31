@@ -18,12 +18,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-27 Jahre · Ruderer
+27 Jahre
 
 ## Stichworte
+- Der Achter für die Querfahrt
+- Steuermann: Tino Westphal (49)
 
 ## Verbunden mit
-- 
+- [[Tino Westphal]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Der Achter]]
+- [[Vereinsbuch_der_Lundharde#Sport]]

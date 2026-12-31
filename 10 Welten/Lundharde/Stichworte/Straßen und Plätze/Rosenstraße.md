@@ -17,7 +17,7 @@ Rosenstraße — Nebenstraße östlich der Sülzstraße, benannt nach einem alte
 ## Stichworte
 
 ## Verbunden mit
-- [[Sülzviertel]] · [[Nesborg]] · [[Sülzstraße]] · [[Gemeindesaal Sülzviertel (Nesborg)]] · [[Schachclub Nesborg]]
+- [[Sülzviertel]] · [[Nesborg]] · [[Sülzstraße]] · [[Gemeindesaal Sülzviertel (Nesborg)]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#9 · Sülzviertel]]

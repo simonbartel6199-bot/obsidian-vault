@@ -147,9 +147,9 @@ Alle Kennzahlen des Kreises an einer Stelle, mit Kurzverweis auf die Quelle. Rei
 | Was | Wert |
 |---|---|
 | Museen im Kreis gesamt | 6 — fünf in Reetum, eines in Nesborg |
-| Vereine im Kreis gesamt | 48, davon 46 in den Orten und 2 kreisweit |
-| — davon mit beziffertem Mitgliederbestand | 48 |
-| Summe der Mitgliedschaften (reine „X Mitglieder"-Angaben, 39 Vereine) | 5.605 |
+| Vereine im Kreis gesamt | 44 |
+| — davon mit beziffertem Mitgliederbestand | 44 (alle) |
+| Summe der Mitgliedschaften (reine „X Mitglieder"-Angaben, 32 Vereine) | 4.125 |
 | Größter Verein | Nesborger HV, 600 Mitglieder |
 | Kleinster Verein | Schachclub Nesborg, 22 Mitglieder |
 

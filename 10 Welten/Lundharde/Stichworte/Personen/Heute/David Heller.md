@@ -21,9 +21,10 @@ tags: [lundharde, stichwort, person, entwurf]
 27 Jahre · Abwehr
 
 ## Stichworte
+- Kader (Landesliga). Trainer: Maik Hartmann (49)
 
 ## Verbunden mit
-- 
+- [[Maik Hartmann]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Kader]]
+- [[Vereinsbuch_der_Lundharde#Sport]]

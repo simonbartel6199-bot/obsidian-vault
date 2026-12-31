@@ -18,12 +18,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-31 Jahre · Ruderer
+31 Jahre
 
 ## Stichworte
+- Der Achter für die Querfahrt
+- Steuermann: Enrico Reuter (46)
 
 ## Verbunden mit
-- 
+- [[Enrico Reuter]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Der Achter]]
+- [[Vereinsbuch_der_Lundharde#Sport]]

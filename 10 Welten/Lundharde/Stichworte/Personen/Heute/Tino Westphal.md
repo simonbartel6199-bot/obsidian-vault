@@ -18,12 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Steuermann des Nesborger Achters
+49 Jahre
 
 ## Stichworte
+- Steuermann: Tino Westphal (49)
 
 ## Verbunden mit
-- 
+- [[Andre Kaiser]] · [[Björn Ackermann]] · [[Eckhart Bach]] · [[Philipp Grabowski]] · [[Reiner Brunner]] · [[Stephan Busse]] · [[Ulrich Böhm]] · [[Wilfried Dietz]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Ruderclub Nesborg]]
+- [[Vereinsbuch_der_Lundharde#Sport]]

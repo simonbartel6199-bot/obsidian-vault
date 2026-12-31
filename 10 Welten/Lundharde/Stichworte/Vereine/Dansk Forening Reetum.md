@@ -12,15 +12,14 @@ tags: [lundharde, stichwort, verein, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Der Verein richtet im Juni den Sankt-Hans-Abend und im Dezember den Julefrokost aus
+Stadtbibliothek bei der dänischen Büchersammlung
 
 ## Stichworte
-- Mitglieder: rund 120
-- Sitz: Stadtbibliothek (R-14), bei der dänischen Büchersammlung
-- Mette Kjær (51), Vorsitzende von Dansk Forening Reetum
+- Rund 120 Mitglieder, dänischer Kulturverein — Sankt-Hans-Abend im Juni, Julefrokost im Dezember
+- Vorsitz: Mette Kjær (51)
 
 ## Verbunden mit
 - [[Reetum]] · [[Mette Kjær]] · [[Sankt-Hans-Abend]] · [[Julefrokost]]
 
 ## Fundstellen
-- [[Vereinsbuch_der_Lundharde#Dansk Forening Reetum]]
+- [[Vereinsbuch_der_Lundharde#Garten und Herkunft]]
