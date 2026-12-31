@@ -6,6 +6,13 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `969eb078` Merge pull request #105 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (2)
+
+- Detlev Sierk: Ämter Kreisbrandmeister; hauptamtlich beim Kreis → Kreisbrandmeister
+- Gundula Reich: Ämter Direktorin: Gundula Reich (54) → Direktorin des Amtsgerichts
+
 ## 2026-12-31 · `f8181782` Merge pull request #103 from simonbartel6199-bot/claude/project-thread-aybzyl
 
 **Fahrzeuge, Teams und Feste** (2)

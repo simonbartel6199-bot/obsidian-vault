@@ -12,7 +12,7 @@ dokumentart: arbeit
 - Zahl weicht ab: Bakendorp (LU-N-00001), baujahr: 2024 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]] · 2023 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]]
 - Zahl weicht ab: Frederikskoog (LU-N-00002), baujahr: 2026 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]] · 2020 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]]
 - Zahl weicht ab: Langby (LU-N-00004), baujahr: 2021 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]] · 2020 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]]
-- 35 Personen ohne Ort (weder Wohnung noch Viertel noch Organisation); einzeln: `python3 weltdb.py selbst`
+- 36 Personen ohne Ort (weder Wohnung noch Viertel noch Organisation); einzeln: `python3 weltdb.py selbst`
 
 ## Namensregister
 
