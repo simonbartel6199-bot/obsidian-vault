@@ -6,6 +6,38 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-31 · `ad29d5da` Merge pull request #34 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (27)
+
+- Aike Bohnsack: Ort (Art) Organisation → Viertel; Ämter Wachleiterin → Wachleiterin; Wachleiterin des Rettungsdienstes
+- Andre Behrens: Ort (Art) Organisation → Viertel; Ämter Schulleiter — hat Auszubildende aus allen Orten im Haus → Schulleiter der Berufsbildenden Schule; Schulleiter — hat Auszubildende aus allen Orten im Haus
+- Angela Jensen: Ort (Art) Organisation → Viertel; Ämter Schulleiterin — hat Kinder aus fast allen Orten des Kreises im Haus → Schulleiterin der Gesamtschule; Schulleiterin — hat Kinder aus fast allen Orten des Kreises im Haus
+- Annette Fahretoft: Ort (Art) Organisation → Viertel; Ämter Pastorin → Pastorin; Pastorin an der Nikolaikirche
+- Ansgar Kirchhoff: Ort (Art) Organisation → Viertel
+- Carsten Kaltenbach: Ort (Art) Organisation → Viertel
+- Christine Sengbusch: Ort (Art) Organisation → Viertel
+- Cornelia Johannsen: Ort (Art) Organisation → Viertel; Ämter Schulleiterin — nimmt an der Sandschule auch die Kinder von den Höfen → Schulleiterin der Sandschule; Schulleiterin — nimmt an der Sandschule auch die Kinder von den Höfen
+- Edith Lützen: Ort (Art) Organisation → Viertel; Ämter Schulleiterin — führt die kleinste Schule Nesborgs → Schulleiterin der Domschule; Schulleiterin — führt die kleinste Schule Nesborgs
+- Fiona Vosshage: Ort (Art) Organisation → Viertel; Ämter Pastorin → Pastorin; Pastorin an der Marienkirche
+- Gerhard Fahr: Ort (Art) Organisation → Viertel
+- Gesa Momsen: Ort Domhalbinsel → Stintmarkt (Nesborg); Ort (Art) Viertel → Wohnung; Ämter wohnt am Bogen; Angestellte der Kreisverwaltung → wohnt am Stintmarkt; Angestellte der Kreisverwaltung; Wohnort – → Stintmarkt (Nesborg)
+- Hanne Wittrock: Ort (Art) Organisation → Viertel
+- Johannes Homann: Ort (Art) Organisation → Viertel
+- Kai-Uwe Bock: Ort (Art) Organisation → Viertel
+- Kirsten Dircksen: Ort (Art) Organisation → Viertel
+- Klemens Brockhaus: Ort (Art) Organisation → Viertel
+- Konrad Steinkamp: Ort (Art) Organisation → Viertel
+- Ludger Kleefisch: Ort (Art) Organisation → Viertel
+- Marianne Madsen: Ort (Art) Organisation → Viertel; Ämter Schulleiterin — nimmt auch die Grundschulkinder aus Holtum auf → Schulleiterin der Gertrudenschule; Schulleiterin — nimmt auch die Grundschulkinder aus Holtum auf
+- Moritz Bernstein: Ort (Art) Organisation → Viertel
+- Nadine Köster: Ort (Art) Organisation → Viertel
+- Prof. Dr. Ingrid Halland: Ort (Art) Organisation → Viertel; Ämter Präsidentin; Präsidentin — hat ihr Büro im gläsernen Zwischenbau zwischen den beide → Präsidentin; Präsidentin der Hochschule; Präsidentin — hat ihr Büro im gläsernen Zwischenbau zwischen den beide
+- Reiko Ahlborn: Ort (Art) Organisation → Viertel
+- Sascha Clausen: Ort (Art) Organisation → Viertel; Ämter Schulleiter — hat anders als die Grundschulen kein inklusives Konzept → Schulleiter der Gemeinschaftsschule; Schulleiter — hat anders als die Grundschulen kein inklusives Konzept
+- Sven-Christian Brandt: Ort (Art) Organisation → Viertel
+- Theodor Pauls: Ort (Art) Organisation → Viertel; Ämter Pfarrer → Pfarrer; Pfarrer an St
+
 ## 2026-12-31 · `6fed704f` Merge pull request #32 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (44)

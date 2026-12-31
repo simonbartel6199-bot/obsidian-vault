@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Grundrisse Netzgasse 31, Altwiek, Fischerwiek: Erdgeschoss und Dachgeschoss; unmöbliert und möbliert.
+"""Grundrisse Netzgasse 31, Altwiek, Fischerwiek: Erdgeschoss, Dachgeschoss und Netzschuppen; unmöbliert und möbliert.
 
 Maßstab 1 : 50, 1 m = 30 px. Achsen wie im Lageplan: Nullpunkt = Hausmitte, x nach Osten entlang der Netzgasse,
 y nach Süden zur Gasse. Norden (Garten) ist oben, die Gasse liegt unten.
-Die Möbel sind Platzhalter, bis Kapitel 4 des Hausbuchs steht.
+Die Möbel folgen Kapitel 4 des Hausbuchs; der Baum in der Diele steht nur im Advent.
+Der Netzschuppen liegt wie im Lageplan gut 10 m nördlich des Hauses.
 Beide Geschosse haben denselben Nullpunkt; Treppe und Schornstein liegen übereinander.
 
 Aufruf:
@@ -23,7 +24,8 @@ KNIE = 3.3                             # Kniewand bei 1,07 m lichter Höhe
 ZWEI = (FIRST - 2) / NEIGUNG           # Abstand vom First, in dem 2 m lichte Höhe erreicht sind
 KAMIN = (-0.4, -0.5, 0.8, 0.8)         # Schornstein in der Hausmitte, durch beide Geschosse
 TREPPE = (1.1, 0.75, 0.8, 2.95)        # viertelgewendelt, 14 Steigungen zu 18 cm, Auftritt 22 cm; Antritt vorn von der Diele, Austritt hinten
-EG, DG = "Erdgeschoss", "Dachgeschoss"
+SCHUPPEN = (-0.3, -17.3, 5.5, 3.5)     # Netzschuppen außen wie im Lageplan, Bretterwand 0,1 m
+EG, DG, NS = "Erdgeschoss", "Dachgeschoss", "Schuppen"
 
 # Räume: Geschoss, Name, Rechtecke (x, y, b, h), Nebenfläche?, Abzug der Grundfläche (Schornstein) in m²
 RAEUME = [
@@ -37,6 +39,7 @@ RAEUME = [
     (DG, "Levis Kammer", [(2.0, -3.3, 4.1, 6.6)], False, 0),
     (DG, "WC", [(0.3, -3.3, 1.6, 1.8)], False, 0),
     (DG, "Speicher", [(-6.1, -3.3, 5.2, 6.6), (-0.9, -3.3, 1.1, 1.8)], True, 0),
+    (NS, "Netzschuppen", [(-0.2, -17.2, 5.3, 3.3)], True, 0),
 ]
 # Fenster: Geschoss, Rechteck in der Wand, Text, Brüstung
 FENSTER = [
@@ -64,43 +67,61 @@ TUEREN = [
     (EG, (2.2, 0.3), (1, 0), (0, 1), 0.75, IW, "Vorrat", "Levis Küche", False),
     (DG, (2.0, -0.2), (0, -1), (1, 0), 0.8, IW, "Levis Kammer", "Flur", False),
     (DG, (-0.9, -0.55), (0, -1), (-1, 0), 0.8, IW, "Speicher", "Flur", False),
+    (NS, (1.45, -13.8), (1, 0), (0, 1), 1.0, 0.1, "Netzschuppen", "Vordach, linker Torflügel", True),
+    (NS, (3.45, -13.8), (-1, 0), (0, 1), 1.0, 0.1, "Netzschuppen", "Vordach, rechter Torflügel", True),
     (DG, (0.65, -1.5), (1, 0), (0, -1), 0.7, IW, "WC", "Flur", False),
 ]
-# Möbel: Raum, Beschriftung, x, y, b, h, Höhe, Art ("kueche", sonst "platz"); Platzhalter bis Kapitel 4
+# Möbel: Raum, Beschriftung, x, y, b, h, Höhe, Art ("kueche", "baum", sonst "platz")
 MOEBEL = [
     ("Diele", "Garde- robe", -0.25, 3.25, 0.85, 0.4, 1.8, "platz"),
+    ("Diele", "Baum", -0.35, 0.35, 0.7, 0.7, 2.0, "baum"),
     ("Forrests Stube", "Feldbett", -6.1, -3.65, 1.9, 0.75, 0.45, "platz"),
     ("Forrests Stube", "Schrank", -6.1, -2.4, 0.55, 1.2, 1.9, "platz"),
+    ("Forrests Stube", "Bücher", -6.1, -1.05, 0.35, 2.1, 2.0, "platz"),
     ("Forrests Stube", "Sessel", -5.9, 2.6, 0.85, 0.85, 0.8, "platz"), ("Forrests Stube", "Sessel", -3.9, 2.6, 0.85, 0.85, 0.8, "platz"),
     ("Forrests Stube", "Tisch", -4.85, 2.7, 0.7, 0.7, 0.5, "platz"),
-    ("Forrests Stube", "Regal", -3.9, -0.4, 1.8, 0.35, 1.9, "platz"),
+    ("Forrests Stube", "Bücher", -3.9, -0.4, 1.8, 0.35, 2.0, "platz"),
+    ("Forrests Stube", "Kartentisch", -2.4, 1.95, 0.8, 1.4, 0.75, "platz"),
     ("Forrests Küche", "Herd", -0.6, -1.2, 0.55, 0.6, 0.9, "kueche"),
-    ("Forrests Küche", "Zeile", -3.4, -3.7, 2.75, 0.6, 0.9, "kueche"),
+    ("Forrests Küche", "Töpfe", -4.1, -3.65, 0.45, 1.2, 1.9, "platz"),
+    ("Forrests Küche", "Zeile mit Spüle", -3.4, -3.7, 2.75, 0.6, 0.9, "kueche"),
     ("Forrests Küche", "Kühl- schrank", -0.65, -3.7, 0.6, 0.6, 1.8, "kueche"),
     ("Forrests Küche", "Tisch", -3.3, -1.3, 1.1, 0.75, 0.75, "platz"),
-    ("Forrests Küche", "Stuhl", -2.95, -1.75, 0.42, 0.42, 0.9, "platz"),
+    ("Forrests Küche", "Stuhl", -3.25, -1.75, 0.42, 0.42, 0.9, "platz"), ("Forrests Küche", "Stuhl", -2.7, -1.75, 0.42, 0.42, 0.9, "platz"),
     ("Levis Küche", "Herd", 0.05, -1.2, 0.55, 0.6, 0.9, "kueche"),
-    ("Levis Küche", "Zeile", 2.5, -3.7, 3.0, 0.6, 0.9, "kueche"),
+    ("Levis Küche", "Küchenbuffet", 0.05, -3.4, 0.5, 1.5, 2.0, "platz"),
+    ("Levis Küche", "Zeile mit Spüle", 2.5, -3.7, 3.0, 0.6, 0.9, "kueche"),
     ("Levis Küche", "Kühl- schrank", 5.5, -3.7, 0.6, 0.6, 1.8, "kueche"),
-    ("Levis Küche", "Tisch", 4.7, -1.75, 0.8, 1.2, 0.75, "platz"),
-    ("Levis Küche", "Stuhl", 4.9, -2.2, 0.42, 0.42, 0.9, "platz"), ("Levis Küche", "Stuhl", 4.9, -0.5, 0.42, 0.42, 0.9, "platz"),
+    ("Levis Küche", "Bank", 5.6, -1.85, 0.45, 1.4, 0.45, "platz"),
+    ("Levis Küche", "Küchentisch", 4.75, -1.85, 0.8, 1.4, 0.75, "platz"),
+    ("Levis Küche", "Stuhl", 4.3, -1.65, 0.42, 0.42, 0.9, "platz"), ("Levis Küche", "Stuhl", 4.3, -1.05, 0.42, 0.42, 0.9, "platz"),
     ("Bad", "Badewanne", 5.35, 0.35, 0.75, 1.7, 0.6, "platz"),
     ("Bad", "Dusche", 3.4, 2.75, 0.9, 0.9, 2.0, "platz"),
     ("Bad", "Wasch- tisch", 4.55, 3.2, 0.7, 0.5, 0.85, "platz"),
     ("Bad", "WC", 5.55, 2.6, 0.55, 0.4, 0.8, "platz"),
     ("Vorrat", "Regal", 3.0, 1.65, 0.3, 1.5, 2.0, "platz"),
     ("Vorrat", "Wasch- masch.", 2.05, 3.1, 0.6, 0.6, 0.85, "kueche"),
-    ("Flur", "Truhe", -0.75, 2.6, 1.3, 0.45, 0.9, "platz"),
+    ("Flur", "Truhe", -0.75, 2.6, 1.3, 0.45, 0.6, "platz"),
     ("Levis Kammer", "Bett 1,4 m", 4.1, 1.65, 2.0, 1.4, 0.5, "platz"),
-    ("Levis Kammer", "Kleider", 2.05, 0.6, 0.55, 1.5, 1.7, "platz"),
-    ("Levis Kammer", "Kisten", 2.7, -3.2, 3.2, 0.5, 0.6, "platz"), ("Levis Kammer", "Kisten", 3.6, -1.95, 2.3, 0.5, 0.6, "platz"),
+    ("Levis Kammer", "Nacht- tisch", 5.65, 1.2, 0.42, 0.4, 0.5, "platz"),
+    ("Levis Kammer", "Kleiderstange", 2.05, 0.6, 0.55, 1.6, 1.7, "platz"),
+    ("Levis Kammer", "Glocken", 2.9, -3.2, 0.9, 0.5, 0.6, "platz"), ("Levis Kammer", "Morsen", 3.95, -3.2, 0.9, 0.5, 0.6, "platz"), ("Levis Kammer", "Knoten", 5.0, -3.2, 0.9, 0.5, 0.6, "platz"),
+    ("Levis Kammer", "Moos", 2.9, -1.9, 0.9, 0.5, 0.6, "platz"), ("Levis Kammer", "Sauerteig", 3.95, -1.9, 0.9, 0.5, 0.6, "platz"), ("Levis Kammer", "leer", 5.0, -1.9, 0.9, 0.5, 0.6, "platz"),
     ("WC", "WC", 1.3, -2.75, 0.55, 0.4, 0.8, "platz"),
     ("WC", "Wasch- becken", 0.3, -2.75, 0.45, 0.5, 0.85, "platz"),
-    ("Speicher", "Truhen", -5.6, -3.2, 2.6, 0.6, 0.6, "platz"), ("Speicher", "Regal", -3.6, 1.0, 2.2, 0.5, 1.8, "platz"),
+    ("Speicher", "Truhe", -5.6, -3.2, 1.2, 0.6, 0.6, "platz"), ("Speicher", "Truhe", -4.2, -3.2, 1.2, 0.6, 0.6, "platz"),
+    ("Speicher", "Regal", -3.6, 1.0, 2.2, 0.5, 1.8, "platz"),
     ("Speicher", "Kisten", -5.6, 2.3, 3.0, 0.8, 0.9, "platz"),
+    ("Netzschuppen", "Verstärker", -0.15, -16.6, 0.4, 0.8, 0.8, "platz"),
+    ("Netzschuppen", "Gitarre", -0.15, -15.6, 0.4, 0.5, 1.1, "platz"),
+    ("Netzschuppen", "Hocker", 0.75, -16.3, 0.4, 0.4, 0.5, "platz"),
+    ("Netzschuppen", "Koffer", 0.55, -15.35, 1.05, 0.4, 0.15, "platz"),
+    ("Netzschuppen", "Rüstung", 4.5, -17.15, 0.55, 0.55, 1.8, "platz"),
+    ("Netzschuppen", "Andenken", 4.65, -16.4, 0.4, 2.0, 1.8, "platz"),
+    ("Netzschuppen", "Truhe", 2.9, -17.15, 1.2, 0.5, 0.6, "platz"),
 ]
 ANTRITT = {"Diele": [(0.65, 2.9, "Treppe")], "Flur": [(1.45, 0.3, "Treppe")]}
-BETT = {"Levis Kammer": [(4.8, 1.2, "Bettseite")], "Forrests Stube": [(-5.0, -2.45, "Bettseite")]}
+BETT = {"Levis Kammer": [(4.8, 1.2, "Bettseite")], "Forrests Stube": [(-5.0, -2.45, "Bettseite")], "Netzschuppen": [(2.4, -16.3, "Mitte")]}
 
 # ------------------------------------------------------------------------------------------------ Flächen
 GESCHOSS = {n: g for g, n, *_ in RAEUME}
@@ -149,7 +170,7 @@ def pruefe():
                 if any(im_rechteck(px, py, q, -.01) for px, py in pts): f.append(f"{raum}: {n} im Aufschlag der Tür {t[6]} – {t[7]}")
     for i, a in enumerate(TUEREN):
         for b in TUEREN[i + 1:]:
-            if a[0] == b[0] and any(math.dist(p, q) < .04 for p in bogen(a) for q in bogen(b)): f.append(f"Aufschläge berühren sich: {a[6]} – {a[7]} / {b[6]} – {b[7]}")
+            if a[0] == b[0] and "Torflügel" not in a[7] and any(math.dist(p, q) < .04 for p in bogen(a) for q in bogen(b)): f.append(f"Aufschläge berühren sich: {a[6]} – {a[7]} / {b[6]} – {b[7]}")
     # freie Wege, 0,75 m breit
     gruppen = [[r] for r in RECHTE]
     R, S = 0.37, 0.025
@@ -220,7 +241,7 @@ def moebel(g):
 LAGE = {  # Raumname und Fläche: unmöbliert, möbliert (x, y, Größe)
     "Diele": ((-0.25, 1.7, .3), (-0.25, 1.7, .28)), "Forrests Stube": ((-3.9, 1.6, .36), (-3.7, 1.0, .3)), "Forrests Küche": ((-2.1, -2.3, .34), (-1.8, -2.35, .28)),
     "Levis Küche": ((3.8, -1.7, .36), (3.2, -1.6, .28)), "Bad": ((4.75, 2.1, .32), (4.55, 2.35, .26)), "Vorrat": ((2.65, 2.2, .27), (2.65, 1.35, .22)),
-    "Flur": ((0.1, 1.3, .3), (0.1, 1.3, .28)), "Levis Kammer": ((4.2, 0.1, .36), (4.4, 0.1, .3)), "WC": ((1.1, -2.9, .24), (0.98, -3.02, .2)), "Speicher": ((-3.6, 0.1, .36), (-3.6, 0.1, .32))}
+    "Flur": ((0.1, 1.3, .3), (0.1, 1.3, .28)), "Levis Kammer": ((4.2, 0.1, .36), (4.4, 0.1, .3)), "WC": ((1.1, -2.9, .24), (0.98, -3.02, .2)), "Speicher": ((-3.6, 0.1, .36), (-3.6, 0.1, .32)), "Netzschuppen": ((2.45, -15.6, .34), (2.95, -15.7, .28))}
 def namen(g, moebliert):
     o = []
     for r in RAEUME:
@@ -238,6 +259,12 @@ def treppe(g):
     return o
 def grundkoerper(g):
     o = []
+    if g == NS:
+        x, y, b, h = SCHUPPEN
+        o.append(re_((x, y + h, b, 1.6), P["weg"], "Vordach 1,6 m tief"))
+        for px in (x, x + b / 2 - .06, x + b - .12): o.append(re_((px, y + h + 1.45, .12, .12), P["wand"], "Holzpfosten"))
+        o += [re_(SCHUPPEN, P["wand"], "Netzschuppen 5,5 x 3,5 m, Holz", 0), txt(x + b - .2, y + h + 1.3, "Vordach", .24, P["schrift2"], anker="end")]
+        return o
     if g == EG:
         o.append(re_((-1.4, 4.1, 1.2, .35), P["weg"], "Stufe aus Granit vor der Haustür")); o.append(txt(-0.8, 4.75, "Haustür", .24, P["schrift2"]))
         o.append(re_((-3.9, 4.15, 1.8, .5), P["wand"], "Bank vor dem Haus")); o.append(txt(-3.0, 4.95, "Bank", .24, P["schrift2"]))
@@ -251,7 +278,7 @@ def geschoss(g, moebliert):
     for r in RAEUME:
         if r[0] != g: continue
         for q in r[2]: o.append(re_(q, P["neben"] if r[3] else P["raum"], f"{r[1]}, {de(grund(r))} m²", 0))
-    o += treppe(g)
+    if g != NS: o += treppe(g)
     if g == DG:
         for s in (-1, 1): o.append(f'<path d="M-6.1 {s * ZWEI:.2f} H6.1" stroke="{P["schrift2"]}" stroke-width="0.03" stroke-dasharray="0.18 0.12"/><!-- 2,0 m lichte Höhe -->')
     for g2, q, t, _ in FENSTER:
@@ -259,23 +286,25 @@ def geschoss(g, moebliert):
     for t in TUEREN:
         if t[0] == g: o += tuer(t)
     if moebliert: o += moebel(g)
-    o.append(re_(KAMIN, P["ziegel"], "Schornstein in der Hausmitte, in beiden Geschossen an derselben Stelle"))
+    if g != NS: o.append(re_(KAMIN, P["ziegel"], "Schornstein in der Hausmitte, in beiden Geschossen an derselben Stelle"))
     return o + namen(g, moebliert)
 def blatt(moebliert):
-    X, Y, B, H = -7.5, -6, 15, 26
+    X, Y, B, H = -7.5, -6, 15, 33
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{X} {Y} {B} {H}" width="{B * 30:.0f}" height="{H * 30:.0f}">',
          '<!-- Grundrisse Netzgasse 31, Maßstab 1 : 50, 1 m = 30 px -->', f'<rect x="{X}" y="{Y}" width="{B}" height="{H}" fill="{P["papier"]}"/>']
     for g, dy in ((EG, 0), (DG, 10.4)):
         o.append(f'<g transform="translate(0 {dy})"><!-- {g} -->'); o.append(txt(-6.5, -4.5, g, .45, fett=True, anker="start")); o += geschoss(g, moebliert); o.append('</g>')
+    x, y, *_ = SCHUPPEN
+    o.append(f'<g transform="translate({-6.5 - x} {16.5 - y})"><!-- Netzschuppen -->'); o.append(txt(x, y - .4, "Netzschuppen im Garten", .45, fett=True, anker="start")); o += geschoss(NS, moebliert); o.append('</g>')
     leg = [(P["wand"], "Wand"), (P["glas"], "Fenster"), (P["ziegel"], "Schornstein"), (P["weg"], "Außentür, Stufe"), (P["neben"], "Nebenfläche")]
-    if moebliert: leg += [(P["papier"], "Möbel (Platzhalter)"), (P["gruen2"], "Küche, Waschmaschine")]
+    if moebliert: leg += [(P["papier"], "Möbel"), (P["gruen"], "Christbaum im Advent"), (P["gruen2"], "Küche, Waschmaschine")]
     for i, (c, s) in enumerate(leg):
-        x, y = -6.5 + 4.4 * (i // 3), 15.4 + .6 * (i % 3)
+        x, y = -6.5 + 4.4 * (i // 3), 22.4 + .6 * (i % 3)
         o.append(f'<rect x="{x:.2f}" y="{y:.2f}" width="0.55" height="0.36" fill="{c}" stroke="{P["kontur"]}" stroke-width="0.03"/>'); o.append(txt(x + .75, y + .29, s, .27, anker="start"))
-    o.append(txt(-6.5, 17.6, "Gestrichelt: 2 m lichte Höhe unter der Dachschräge", .25, P["schrift2"], anker="start"))
-    o.append(f'<rect x="-6.5" y="18.4" width="5" height="0.12" fill="{P["kontur"]}"/><!-- Maßstabsleiste 5 m -->'); o.append(txt(-4.0, 18.25, "5 m", .27))
-    o.append(f'<g transform="translate(6.4 17.3)"><path d="M0 -.8 L.3 .4 L0 .2 L-.3 .4 Z" fill="{P["kontur"]}"/></g>' + txt(6.4, 16.35, "N", .4) + '<!-- Nordpfeil -->')
-    o.append(txt(0, 19.5, f'Netzgasse 31 · Grundrisse ({"möbliert" if moebliert else "unmöbliert"})', .5, fett=True)); o.append('</svg>')
+    o.append(txt(-6.5, 24.6, "Gestrichelt: 2 m lichte Höhe unter der Dachschräge", .25, P["schrift2"], anker="start"))
+    o.append(f'<rect x="-6.5" y="25.4" width="5" height="0.12" fill="{P["kontur"]}"/><!-- Maßstabsleiste 5 m -->'); o.append(txt(-4.0, 25.25, "5 m", .27))
+    o.append(f'<g transform="translate(5.6 20)"><path d="M0 -.8 L.3 .4 L0 .2 L-.3 .4 Z" fill="{P["kontur"]}"/></g>' + txt(5.6, 19.05, "N", .4) + '<!-- Nordpfeil -->')
+    o.append(txt(0, 26.5, f'Netzgasse 31 · Grundrisse ({"möbliert" if moebliert else "unmöbliert"})', .5, fett=True)); o.append('</svg>')
     return "\n".join(o)
 
 if __name__ == "__main__":
