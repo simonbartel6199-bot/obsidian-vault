@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Wasserschloss auf Schloßwerder (Schloss).
 
-Maßstab: 5,6 Zeichnungseinheiten = 1 m (aus der Maßstabsleiste: 50 m = 280 Einheiten), Blatt 1470 x 1010.
-Ufer, Linden, Museum, Bootshaus und Steg wie auf der Gesamtkarte (31.12.2026). Kein Zufall: jeder Lauf erzeugt dieselbe Zeichnung.
+Maßstab: 5,6 Zeichnungseinheiten = 1 m (aus der Maßstabsleiste: 50 m = 280 Einheiten), Blatt 1220 x 960.
+Aus der bisherigen SVG überführt (30.12.2026), Element für Element gleich. Kein Zufall: jeder Lauf erzeugt dieselbe Zeichnung.
 Nur Python 3; die Zeichenbefehle stehen in ../planlib.py.
 
 Aufruf:  python3 Schlosswerder_Inselplan.py      schreibt Schlosswerder_Inselplan.svg neben das Skript
@@ -63,9 +63,9 @@ P = {
     "gruen5": "#7a8a5e",
 }
 
-p = Plan(__file__, '-250 0 1470 1010', 1470, 1010, massstab=MASSSTAB)
+p = Plan(__file__, '0 0 1220 960', 1220, 960, massstab=MASSSTAB)
 
-p.zeichen('rect', x=-250, y=0, width=1470, height=1010, fill=P["blau_dunkel"])
+p.zeichen('rect', width=1220, height=940, fill=P["blau_dunkel"])
 
 # 34 Linien, gleich gezeichnet
 for punkte in (
@@ -340,7 +340,7 @@ for punkte in (
          (1100, 1014.4), (1120, 1014.9), (1140, 1014.9), (1160, 1014.4), (1180, 1013.4), (1200, 1012.0), (1220, 1010.4)],
 ):
     p.linienzug(punkte, fill='none', stroke=P["blau"], stroke_width=1.2, opacity=0.28)
-p.flaeche([(174.8, 464.8), (219.6, 319.2), (331.6, 218.4), (477.2, 168.0), (622.8, 179.2), (796.0, 266.0), (839.0, 345.0),
+p.flaeche([(174.8, 464.8), (219.6, 319.2), (331.6, 218.4), (477.2, 168.0), (622.8, 179.2), (746.0, 240.8), (824.4, 352.8),
             (858.0, 476.0), (813.2, 621.6), (701.2, 733.6), (555.6, 789.6), (398.8, 778.4), (264.4, 700.0), (191.6, 588.0)], fill=P["creme"], stroke=P["braun2"], stroke_width=2.5)
 
 # Schloss (West) — Wohnbereich der Familie
@@ -433,7 +433,7 @@ for punkte in (
         [(383.7, 473.2), (365.2, 473.2)],
         [(404.4, 330.4), (387.6, 397.6)],
         [(324.9, 574.0), (365.2, 543.2)],
-        [(678.8, 690.0), (698.0, 690.0)],
+        [(622.8, 719.6), (656.4, 719.6)],
         [(258.8, 470.4), (264.4, 464.8)],
 ):
     p.linienzug(punkte, stroke=P["sand"], stroke_width=5, fill='none', stroke_linecap='round')
@@ -492,7 +492,7 @@ for punkte in (
         [(258.8, 450.2), (292.4, 450.2), (292.4, 490.6), (258.8, 490.6)],
 ):
     p.flaeche(punkte, fill=P["blau"])
-p.flaeche([(510.8, 184.8), (622.8, 179.2), (796.0, 266.0), (839.0, 345.0), (858.0, 476.0), (813.2, 621.6), (701.2, 733.6),
+p.flaeche([(510.8, 184.8), (622.8, 179.2), (746.0, 240.8), (824.4, 352.8), (858.0, 476.0), (813.2, 621.6), (701.2, 733.6),
             (555.6, 789.6), (510.8, 767.2)], fill=P["gruen4"], stroke=P["gruen3"], stroke_width=1.6)
 p.flaeche([(544.4, 274.4), (656.4, 274.4), (656.4, 408.8), (544.4, 408.8)], fill=P["sand2"], stroke=P["gruen2"], stroke_width=2)
 p.flaeche([(645.2, 341.6), (644.6, 348.6), (643.0, 355.4), (640.3, 361.9), (636.6, 367.9), (632.1, 373.3), (626.7, 377.8),
@@ -577,22 +577,67 @@ for punkte in (
         [(790.8, 517.4), (830.0, 517.4)],
 ):
     p.linienzug(punkte, stroke=P["grau"], stroke_width=1.2)
-for x in (541, 574, 607, 640, 697, 728, 759):  # sieben Linden wie auf der Gesamtkarte
-    p.rechteck(x - 13, 613, 26, 25, fill=P["gruen"], stroke=P["gruen_dunkel"], stroke_width=1)
-p.flaeche([(528.0, 198.0), (644.0, 198.0), (644.0, 257.6), (528.0, 257.6)], fill=P["braun3"], stroke=P["braun_dunkel2"], stroke_width=2)
-p.flaeche([(528.0, 257.6), (644.0, 257.6), (644.0, 272.0), (528.0, 272.0)], fill=P["sand2"], stroke=P["braun2"], stroke_width=1.2)
-p.linienzug([(644.0, 238.0), (667.6, 238.0)], stroke=P["sand"], stroke_width=5, fill='none', stroke_linecap='round')
-p.flaeche([(716.6, 640.9), (745.6, 737.4), (713.4, 747.1), (684.4, 650.6)], fill=P["braun3"], stroke=P["braun_dunkel2"], stroke_width=2)
-p.flaeche([(656.4, 655.2), (678.8, 655.2), (678.8, 746.0), (656.4, 746.0)], fill=P["sand"])
-p.flaeche([(664.8, 740.0), (670.4, 740.0), (670.4, 836.0), (664.8, 836.0)], fill=P["braun11"], stroke=P["braun7"], stroke_width=2)
-p.flaeche([(674.0, 772.0), (691.0, 772.0), (691.0, 812.0), (682.5, 828.0), (674.0, 812.0)], fill=P["creme2"], stroke=P["braun8"], stroke_width=1.6)
-p.flaeche([(655.8, 780.0), (649.0, 806.0), (655.8, 830.0), (662.6, 806.0)], fill=P["braun11"], stroke=P["braun8"], stroke_width=1.6)
+for punkte in (
+        [(561.2, 677.6), (561.0, 680.2), (560.4, 682.8), (559.4, 685.2), (558.0, 687.5), (556.3, 689.5), (554.3, 691.2),
+         (552.0, 692.6), (549.6, 693.6), (547.0, 694.2), (544.4, 694.4), (541.8, 694.2), (539.2, 693.6), (536.8, 692.6),
+         (534.5, 691.2), (532.5, 689.5), (530.8, 687.5), (529.4, 685.2), (528.4, 682.8), (527.8, 680.2), (527.6, 677.6),
+         (527.8, 675.0), (528.4, 672.4), (529.4, 670.0), (530.8, 667.7), (532.5, 665.7), (534.5, 664.0), (536.8, 662.6),
+         (539.2, 661.6), (541.8, 661.0), (544.4, 660.8), (547.0, 661.0), (549.6, 661.6), (552.0, 662.6), (554.3, 664.0),
+         (556.3, 665.7), (558.0, 667.7), (559.4, 670.0), (560.4, 672.4), (561.0, 675.0)],
+        [(597.6, 677.6), (597.4, 680.2), (596.8, 682.8), (595.8, 685.2), (594.4, 687.5), (592.7, 689.5), (590.7, 691.2),
+         (588.4, 692.6), (586.0, 693.6), (583.4, 694.2), (580.8, 694.4), (578.2, 694.2), (575.6, 693.6), (573.2, 692.6),
+         (570.9, 691.2), (568.9, 689.5), (567.2, 687.5), (565.8, 685.2), (564.8, 682.8), (564.2, 680.2), (564.0, 677.6),
+         (564.2, 675.0), (564.8, 672.4), (565.8, 670.0), (567.2, 667.7), (568.9, 665.7), (570.9, 664.0), (573.2, 662.6),
+         (575.6, 661.6), (578.2, 661.0), (580.8, 660.8), (583.4, 661.0), (586.0, 661.6), (588.4, 662.6), (590.7, 664.0),
+         (592.7, 665.7), (594.4, 667.7), (595.8, 670.0), (596.8, 672.4), (597.4, 675.0)],
+        [(634.0, 677.6), (633.8, 680.2), (633.2, 682.8), (632.2, 685.2), (630.8, 687.5), (629.1, 689.5), (627.1, 691.2),
+         (624.8, 692.6), (622.4, 693.6), (619.8, 694.2), (617.2, 694.4), (614.6, 694.2), (612.0, 693.6), (609.6, 692.6),
+         (607.3, 691.2), (605.3, 689.5), (603.6, 687.5), (602.2, 685.2), (601.2, 682.8), (600.6, 680.2), (600.4, 677.6),
+         (600.6, 675.0), (601.2, 672.4), (602.2, 670.0), (603.6, 667.7), (605.3, 665.7), (607.3, 664.0), (609.6, 662.6),
+         (612.0, 661.6), (614.6, 661.0), (617.2, 660.8), (619.8, 661.0), (622.4, 661.6), (624.8, 662.6), (627.1, 664.0),
+         (629.1, 665.7), (630.8, 667.7), (632.2, 670.0), (633.2, 672.4), (633.8, 675.0)],
+        [(670.4, 677.6), (670.2, 680.2), (669.6, 682.8), (668.6, 685.2), (667.2, 687.5), (665.5, 689.5), (663.5, 691.2),
+         (661.2, 692.6), (658.8, 693.6), (656.2, 694.2), (653.6, 694.4), (651.0, 694.2), (648.4, 693.6), (646.0, 692.6),
+         (643.7, 691.2), (641.7, 689.5), (640.0, 687.5), (638.6, 685.2), (637.6, 682.8), (637.0, 680.2), (636.8, 677.6),
+         (637.0, 675.0), (637.6, 672.4), (638.6, 670.0), (640.0, 667.7), (641.7, 665.7), (643.7, 664.0), (646.0, 662.6),
+         (648.4, 661.6), (651.0, 661.0), (653.6, 660.8), (656.2, 661.0), (658.8, 661.6), (661.2, 662.6), (663.5, 664.0),
+         (665.5, 665.7), (667.2, 667.7), (668.6, 670.0), (669.6, 672.4), (670.2, 675.0)],
+        [(706.8, 677.6), (706.6, 680.2), (706.0, 682.8), (705.0, 685.2), (703.6, 687.5), (701.9, 689.5), (699.9, 691.2),
+         (697.6, 692.6), (695.2, 693.6), (692.6, 694.2), (690.0, 694.4), (687.4, 694.2), (684.8, 693.6), (682.4, 692.6),
+         (680.1, 691.2), (678.1, 689.5), (676.4, 687.5), (675.0, 685.2), (674.0, 682.8), (673.4, 680.2), (673.2, 677.6),
+         (673.4, 675.0), (674.0, 672.4), (675.0, 670.0), (676.4, 667.7), (678.1, 665.7), (680.1, 664.0), (682.4, 662.6),
+         (684.8, 661.6), (687.4, 661.0), (690.0, 660.8), (692.6, 661.0), (695.2, 661.6), (697.6, 662.6), (699.9, 664.0),
+         (701.9, 665.7), (703.6, 667.7), (705.0, 670.0), (706.0, 672.4), (706.6, 675.0)],
+        [(743.2, 677.6), (743.0, 680.2), (742.4, 682.8), (741.4, 685.2), (740.0, 687.5), (738.3, 689.5), (736.3, 691.2),
+         (734.0, 692.6), (731.6, 693.6), (729.0, 694.2), (726.4, 694.4), (723.8, 694.2), (721.2, 693.6), (718.8, 692.6),
+         (716.5, 691.2), (714.5, 689.5), (712.8, 687.5), (711.4, 685.2), (710.4, 682.8), (709.8, 680.2), (709.6, 677.6),
+         (709.8, 675.0), (710.4, 672.4), (711.4, 670.0), (712.8, 667.7), (714.5, 665.7), (716.5, 664.0), (718.8, 662.6),
+         (721.2, 661.6), (723.8, 661.0), (726.4, 660.8), (729.0, 661.0), (731.6, 661.6), (734.0, 662.6), (736.3, 664.0),
+         (738.3, 665.7), (740.0, 667.7), (741.4, 670.0), (742.4, 672.4), (743.0, 675.0)],
+        [(779.6, 677.6), (779.4, 680.2), (778.8, 682.8), (777.8, 685.2), (776.4, 687.5), (774.7, 689.5), (772.7, 691.2),
+         (770.4, 692.6), (768.0, 693.6), (765.4, 694.2), (762.8, 694.4), (760.2, 694.2), (757.6, 693.6), (755.2, 692.6),
+         (752.9, 691.2), (750.9, 689.5), (749.2, 687.5), (747.8, 685.2), (746.8, 682.8), (746.2, 680.2), (746.0, 677.6),
+         (746.2, 675.0), (746.8, 672.4), (747.8, 670.0), (749.2, 667.7), (750.9, 665.7), (752.9, 664.0), (755.2, 662.6),
+         (757.6, 661.6), (760.2, 661.0), (762.8, 660.8), (765.4, 661.0), (768.0, 661.6), (770.4, 662.6), (772.7, 664.0),
+         (774.7, 665.7), (776.4, 667.7), (777.8, 670.0), (778.8, 672.4), (779.4, 675.0)],
+):
+    p.flaeche(punkte, fill=P["gruen"], stroke=P["gruen_dunkel"], stroke_width=1)
+p.flaeche([(533.2, 218.4), (589.2, 218.4), (589.2, 257.6), (533.2, 257.6)], fill=P["braun3"], stroke=P["braun_dunkel2"], stroke_width=2)
+p.flaeche([(533.2, 257.6), (589.2, 257.6), (589.2, 274.4), (533.2, 274.4)], fill=P["sand2"], stroke=P["braun2"], stroke_width=1.2)
+p.linienzug([(589.2, 238.0), (667.6, 238.0)], stroke=P["sand"], stroke_width=5, fill='none', stroke_linecap='round')
+p.flaeche([(555.6, 700.0), (622.8, 700.0), (622.8, 739.2), (555.6, 739.2)], fill=P["braun3"], stroke=P["braun_dunkel2"], stroke_width=2)
+p.flaeche([(656.4, 655.2), (678.8, 655.2), (678.8, 767.2), (656.4, 767.2)], fill=P["sand"])
+p.flaeche([(606.0, 767.2), (729.2, 767.2), (729.2, 786.8), (606.0, 786.8)], fill=P["braun11"], stroke=P["braun7"], stroke_width=2)
+p.flaeche([(622.8, 800.8), (712.4, 800.8), (729.2, 812.0), (712.4, 823.2), (622.8, 823.2), (611.6, 812.0)], fill=P["creme2"], stroke=P["braun8"], stroke_width=1.6)
+p.linienzug([(667.6, 800.8), (667.6, 733.6)], stroke=P["braun8"], stroke_width=1.6)
 p.flaeche([(846.8, 425.6), (914.0, 425.6), (914.0, 492.8), (846.8, 492.8)], fill=P["braun12"], stroke=P["braun7"], stroke_width=2)
-p.flaeche([(790.8, 437.0), (852.4, 437.0), (852.4, 470.0), (790.8, 470.0)], fill=P["sand"])
+p.flaeche([(813.2, 442.4), (852.4, 442.4), (852.4, 476.0), (813.2, 476.0)], fill=P["sand"])
 p.linienzug([(510.8, 95.2), (510.8, 856.8)], stroke=P["grau_hell"], stroke_width=5, opacity=0.8, fill='none')
 p.linienzug([(510.8, 95.2), (510.8, 856.8)], stroke=P["rot"], stroke_width=2.4, stroke_dasharray='12 8', fill='none')
-p.text(-200, 52, 'Wasserschloss auf Schloßwerder', font_family='Helvetica,Arial,sans-serif', font_size=27, font_weight='bold', fill=P["grau_hell"])
-p.text(-200, 78, 'Grundriss · unregelmäßige Fünfflügelanlage 1553–1571, Umbau 1706 · Insel 122 × 111 m', font_family='Helvetica,Arial,sans-serif', font_size=14, fill=P["blau_hell"])
+p.text(60, 52, 'Wasserschloss auf Schloßwerder', font_family='Helvetica,Arial,sans-serif', font_size=27, font_weight='bold', fill=P["grau_hell"])
+p.text(60, 78, 'Grundriss · unregelmäßige Fünfflügelanlage 1553–1571, Umbau 1706 · Insel 122 × 111 m', font_family='Helvetica,Arial,sans-serif', font_size=14, fill=P["blau_hell"])
+p.linienzug([(-4.4, 470.4), (-8.4, 470.4)], stroke=P["grau_hell"], stroke_width=3.5, fill='none')
+p.linienzug([(-4.4, 470.4), (-8.4, 470.4)], stroke=P["braun_dunkel"], stroke_width=1.4, fill='none')
 p.text(-49.2, 474.4, 'Rundbogentor zur Stadt', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='end', fill='none', stroke=P["grau_hell"], stroke_width=4)
 p.text(-49.2, 474.4, 'Rundbogentor zur Stadt', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='end', fill=P["grau_dunkel"])
 p.text(-49.2, 490.4, 'Einfahrt mit dem Boot', font_family='Helvetica,Arial,sans-serif', font_size=11, font_weight='normal', text_anchor='end', fill='none', stroke=P["grau_hell"], stroke_width=4)
@@ -619,10 +664,10 @@ p.linienzug([(431.3, 473.2), (435.3, 373.2)], stroke=P["grau_hell"], stroke_widt
 p.linienzug([(431.3, 473.2), (435.3, 373.2)], stroke=P["braun_dunkel"], stroke_width=1.4, fill='none')
 p.text(435.3, 367.2, 'Prunksaal — Anbau am Ostflügel', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='middle', fill='none', stroke=P["grau_hell"], stroke_width=4)
 p.text(435.3, 367.2, 'Prunksaal — Anbau am Ostflügel', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='middle', fill=P["grau_dunkel"])
-p.linienzug([(600.0, 215.0), (640.0, 158.0)], stroke=P["grau_hell"], stroke_width=3.5, fill='none')
-p.linienzug([(600.0, 215.0), (640.0, 158.0)], stroke=P["braun_dunkel"], stroke_width=1.4, fill='none')
-p.text(646.0, 158.0, 'Museumsgebäude mit Café', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='start', fill='none', stroke=P["grau_hell"], stroke_width=4)
-p.text(646.0, 158.0, 'Museumsgebäude mit Café', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='start', fill=P["grau_dunkel"])
+p.linienzug([(561.2, 238.0), (591.2, 198.0)], stroke=P["grau_hell"], stroke_width=3.5, fill='none')
+p.linienzug([(561.2, 238.0), (591.2, 198.0)], stroke=P["braun_dunkel"], stroke_width=1.4, fill='none')
+p.text(597.2, 198.0, 'Museumsgebäude mit Café', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='start', fill='none', stroke=P["grau_hell"], stroke_width=4)
+p.text(597.2, 198.0, 'Museumsgebäude mit Café', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='start', fill=P["grau_dunkel"])
 p.linienzug([(600.4, 352.8), (640.4, 288.8)], stroke=P["grau_hell"], stroke_width=3.5, fill='none')
 p.linienzug([(600.4, 352.8), (640.4, 288.8)], stroke=P["braun_dunkel"], stroke_width=1.4, fill='none')
 p.text(646.4, 288.8, 'vier Parterres mit Buchsbaum-Broderie', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='start', fill='none', stroke=P["grau_hell"], stroke_width=4)
@@ -639,20 +684,20 @@ p.linienzug([(807.6, 532.0), (847.6, 588.0)], stroke=P["grau_hell"], stroke_widt
 p.linienzug([(807.6, 532.0), (847.6, 588.0)], stroke=P["braun_dunkel"], stroke_width=1.4, fill='none')
 p.text(853.6, 592.0, 'Orangerie', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='start', fill='none', stroke=P["grau_hell"], stroke_width=4)
 p.text(853.6, 592.0, 'Orangerie', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='start', fill=P["grau_dunkel"])
-p.linienzug([(715.0, 694.0), (790.0, 742.0)], stroke=P["grau_hell"], stroke_width=3.5, fill='none')
-p.linienzug([(715.0, 694.0), (790.0, 742.0)], stroke=P["braun_dunkel"], stroke_width=1.4, fill='none')
-p.text(796.0, 746.0, 'Bootshaus', font_family='Helvetica,Arial,sans-serif', font_size=12, font_weight='bold', text_anchor='start', fill='none', stroke=P["grau_hell"], stroke_width=4)
-p.text(796.0, 746.0, 'Bootshaus', font_family='Helvetica,Arial,sans-serif', font_size=12, font_weight='bold', text_anchor='start', fill=P["grau_dunkel"])
-p.linienzug([(667.6, 836.0), (667.6, 858.0)], stroke=P["grau_hell"], stroke_width=3.5, fill='none')
-p.linienzug([(667.6, 836.0), (667.6, 858.0)], stroke=P["braun_dunkel"], stroke_width=1.4, fill='none')
-p.text(667.6, 874.0, 'Bootsanleger der Familie — Platz für zwei Yachten', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='middle', fill='none', stroke=P["grau_hell"], stroke_width=4)
-p.text(667.6, 874.0, 'Bootsanleger der Familie — Platz für zwei Yachten', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='middle', fill=P["grau_dunkel"])
+p.linienzug([(589.2, 719.6), (559.2, 771.6)], stroke=P["grau_hell"], stroke_width=3.5, fill='none')
+p.linienzug([(589.2, 719.6), (559.2, 771.6)], stroke=P["braun_dunkel"], stroke_width=1.4, fill='none')
+p.text(553.2, 775.6, 'Bootshaus', font_family='Helvetica,Arial,sans-serif', font_size=12, font_weight='bold', text_anchor='end', fill='none', stroke=P["grau_hell"], stroke_width=4)
+p.text(553.2, 775.6, 'Bootshaus', font_family='Helvetica,Arial,sans-serif', font_size=12, font_weight='bold', text_anchor='end', fill=P["grau_dunkel"])
+p.linienzug([(667.6, 812.0), (667.6, 842.0)], stroke=P["grau_hell"], stroke_width=3.5, fill='none')
+p.linienzug([(667.6, 812.0), (667.6, 842.0)], stroke=P["braun_dunkel"], stroke_width=1.4, fill='none')
+p.text(667.6, 858.0, 'Bootsanleger der Familie — Platz für zwei Yachten', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='middle', fill='none', stroke=P["grau_hell"], stroke_width=4)
+p.text(667.6, 858.0, 'Bootsanleger der Familie — Platz für zwei Yachten', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='middle', fill=P["grau_dunkel"])
 p.linienzug([(510.8, 95.2), (550.8, 69.2)], stroke=P["grau_hell"], stroke_width=3.5, fill='none')
 p.linienzug([(510.8, 95.2), (550.8, 69.2)], stroke=P["braun_dunkel"], stroke_width=1.4, fill='none')
 p.text(556.8, 69.2, 'Trennlinie Wohnbereich / Garten', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='start', fill='none', stroke=P["grau_hell"], stroke_width=4)
 p.text(556.8, 69.2, 'Trennlinie Wohnbereich / Garten', font_family='Helvetica,Arial,sans-serif', font_size=13, font_weight='bold', text_anchor='start', fill=P["rot"])
-with p.gruppe(transform='translate(880,945)'):
-    p.rechteck(-20, -32, 334, 80, rx=6, fill=P["grau_hell"], fill_opacity=0.93, stroke=P["braun2"])
+with p.gruppe(transform='translate(930,880)'):
+    p.rechteck(-20, -32, 272, 80, rx=6, fill=P["grau_hell"], fill_opacity=0.93, stroke=P["braun2"])
     p.text(0, -14, 'MASSSTAB', font_family='Helvetica,Arial,sans-serif', font_size=12, font_weight='bold', fill=P["grau2"], letter_spacing=1.2)
     p.rechteck(0, 0, 140.0, 9, fill=P["grau_dunkel"])
     p.rechteck(140.0, 0, 140.0, 9, fill=P["grau_hell"], stroke=P["grau_dunkel"])
@@ -663,7 +708,7 @@ with p.gruppe(transform='translate(880,945)'):
 with p.gruppe(transform='translate(1140,160)'):
     p.flaeche([(0, -34), (11, 10), (0, 2), (-11, 10)], fill=P["grau_hell"], stroke=P["grau_dunkel"], stroke_width=1.5)
     p.text(0, 32, 'N', font_family='Helvetica,Arial,sans-serif', font_size=15, font_weight='bold', text_anchor='middle', fill=P["grau_hell"])
-with p.gruppe(transform='translate(-200,875)', font_family='Helvetica,Arial,sans-serif', font_size=12.5, fill=P["grau_dunkel"]):
+with p.gruppe(transform='translate(60,860)', font_family='Helvetica,Arial,sans-serif', font_size=12.5, fill=P["grau_dunkel"]):
     p.rechteck(-16, -32, 368, 156, rx=6, fill=P["grau_hell"], fill_opacity=0.93, stroke=P["braun2"])
     p.text(0, -14, 'NUTZUNG', font_size=12, font_weight='bold', fill=P["grau2"], letter_spacing=1.2)
 

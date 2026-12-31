@@ -1,382 +1,585 @@
 ---
 dokumentart: kanon
 ---
-# Bauwerksbuch · N-01 · Dom St. Petri
+# Häuserbuch · Dom St. Petri
 
-**Zieht mit:** [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]], N-01 bis N-04 · [[Gemeindebuch_der_Lundharde|Gemeindebuch]], Kapitel 2 · [[Stadtbuch_Nesborg|Stadtbuch Nesborg]] · die zehn Pläne unten
+**Bauwerk Nr. N-01** — Nesborg, Domhalbinsel
 
-## Kopf
+Grundriss: [[10 Welten/Lundharde/Plaene/Dom/Dom_St_Petri_Grundriss.svg|Dom St Petri Grundriss]] — **zwei Ebenen, Maßstab 1:160**
 
-### Zuschnitt
-
-Dieses Buch führt durch den Dom in Nesborg, von der Westfassade bis in den Kräutergarten. Maße, Baustoffe und die Oberflächen der Räume führt der Gebäudeführer (N-01), das Bistum und seine Gottesdienste das Gemeindebuch. Bei Widerspruch zwischen Text und Plan gilt der Plan.
-
-### Steckbrief
-
-| Feld | Angabe |
-|---|---|
-| **Bauwerksnummer** | N-01 |
-| **Lage** | Domplatz 1, Domhalbinsel, mit der Westfassade zum Domplatz |
-| **Baujahr** | ab 1170, Ausbau bis ins 16. Jahrhundert |
-| **Stil** | Gotik mit Renaissance-Überformung, Krypta romanisch |
-| **Baustoff** | Westfassade weißer Kalkstein, alles andere Backstein, Dächer Schiefer, Kuppel Kupfer |
-| **Eigentümer** | das Stift |
-| **Träger** | Bistum Nesborg, Domkapitel |
-| **Nutzung** | Bischofskirche, Kirchenmusik, Besichtigung |
-
-### Planliste
-
-Der Grundriss zeigt zwei Ebenen im Maßstab 1:160. Dazu kommt für jeden Bereich ein eigener Plan mit der ganzen Ausstattung.
+**Neun Detailgrundrisse**, jeder Raumbereich einzeln, mit der vollständigen Ausstattung aus Kapitel VII:
 
 | Plan | Datei |
 |---|---|
-| Grundriss, Erdgeschoss und Obergeschoss | [[10 Welten/Lundharde/Plaene/Dom/Dom_St_Petri_Grundriss.svg\|Dom_St_Petri_Grundriss.svg]] |
-| 1 · Westbau mit Vorhalle | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_1_Westbau.svg\|Dom_Detail_1_Westbau.svg]] |
-| 2 · Mittelschiff | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_2_Mittelschiff.svg\|Dom_Detail_2_Mittelschiff.svg]] |
-| 3 · Seitenschiffe und Kapellen | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_3_Seitenschiffe.svg\|Dom_Detail_3_Seitenschiffe.svg]] |
-| 4 · Querschiff und Vierung | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_4_Querschiff_Vierung.svg\|Dom_Detail_4_Querschiff_Vierung.svg]] |
-| 5 · Chor | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_5_Chor.svg\|Dom_Detail_5_Chor.svg]] |
-| 6 · Chorumgang mit Kapellenkranz | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_6_Chorumgang.svg\|Dom_Detail_6_Chorumgang.svg]] |
-| 7 · Krypta | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_7_Krypta.svg\|Dom_Detail_7_Krypta.svg]] |
-| 8 · Kreuzgang und Kräutergarten | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_8_Kreuzgang.svg\|Dom_Detail_8_Kreuzgang.svg]] |
-| 9 · Sakristei und Domschatz | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_9_Sakristei_Domschatz.svg\|Dom_Detail_9_Sakristei_Domschatz.svg]] |
+| 1 · Westbau mit Vorhalle | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_1_Westbau.svg\|Dom Detail 1 Westbau]] |
+| 2 · Mittelschiff | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_2_Mittelschiff.svg\|Dom Detail 2 Mittelschiff]] |
+| 3 · Seitenschiffe und Kapellen | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_3_Seitenschiffe.svg\|Dom Detail 3 Seitenschiffe]] |
+| 4 · Querschiff und Vierung | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_4_Querschiff_Vierung.svg\|Dom Detail 4 Querschiff Vierung]] |
+| 5 · Der Chor | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_5_Chor.svg\|Dom Detail 5 Chor]] |
+| 6 · Chorumgang mit Kapellenkranz | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_6_Chorumgang.svg\|Dom Detail 6 Chorumgang]] |
+| 7 · Die Krypta | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_7_Krypta.svg\|Dom Detail 7 Krypta]] |
+| 8 · Kreuzgang und Kräutergarten | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_8_Kreuzgang.svg\|Dom Detail 8 Kreuzgang]] |
+| 9 · Sakristei und Domschatz | [[10 Welten/Lundharde/Plaene/Dom/Dom_Detail_9_Sakristei_Domschatz.svg\|Dom Detail 9 Sakristei Domschatz]] |
 
-### Maßkette
+**Die Längsgliederung der Detailpläne:** Westbau 16 m · Langhaus 63 m (sieben Joche à 9 m) · Vierung 13 m · Chor 18 m (drei Joche à 6 m) · Chorumgang 8 m — zusammen die 118 m Gesamtlänge. Querrichtung: Seitenkapelle 3 m · Seitenschiff 7 m · Mittelschiff 14 m · Seitenschiff 7 m · Seitenkapelle 3 m — zusammen 34 m.
 
-| Länge, von West nach Ost | Maß |
-|---|---|
-| Westbau | 16 m |
-| Langhaus, sieben Joche zu 9 m | 63 m |
-| Vierung | 13 m |
-| Chor, drei Joche zu 6 m | 18 m |
-| Chorumgang | 8 m |
-| **Gesamtlänge** | **118 m** |
-
-| Breite, von Nord nach Süd | Maß |
-|---|---|
-| Seitenkapelle | 3 m |
-| Seitenschiff | 7 m |
-| Mittelschiff | 14 m |
-| Seitenschiff | 7 m |
-| Seitenkapelle | 3 m |
-| **Gesamtbreite** | **34 m**, am Querschiff 58 m |
+*Baujahr: ab 1170, Chorweihe und Ausbau bis ins 16. Jahrhundert, finanziert aus dem Salz ab 1200 · Stil: Gotik mit Renaissance-Überformung · Standort: Domblock auf der Domhalbinsel, an der Lundburggasse, mit der Westfassade zum Domplatz*
 
 ---
 
-## 1 · Gesamteindruck
+## Gesamteindruck
 
-**Man sieht ihn, bevor man die Stadt sieht.** Wer über den Lundsee kommt, hat zuerst drei Türme im Blick und darunter eine weiße Front, wo im ganzen Kreis sonst roter Backstein steht. Der mittlere Turm misst 142 Meter. Kein Bauwerk weit und breit kommt heran, auch Reetums Marienkirche nicht, die bei 108 Metern endet.
+**Man sieht ihn, bevor man die Stadt sieht.** Wer über den Lundsee kommt, hat zuerst die drei Türme im Blick und darunter eine weiße Front, wo im ganzen Kreis sonst roter Backstein steht. Der Mittelturm misst **142 Meter** — kein Bauwerk weit und breit kommt heran, auch Reetums Marienkirche nicht, die bei 108 endet.
 
-**Aus der Nähe kippt der Eindruck.** Vor der Fassade liegen achtzig Meter Platz. Je näher man kommt, desto mehr verschwinden die Türme nach oben, und man sieht nur noch Stein, der bearbeitet wurde, bis nichts Glattes übrig blieb: Figuren in Nischen, steinernes Blattwerk, Wasserspeier.
-
-**Von den Seiten und von hinten ist es ein anderer Bau.** Dort ist alles aus rotem Backstein, und schlichte Bögen stützen sichtbar die hohen Wände. Die Pracht steckt in der einen Seite, die man vom Wasser aus sieht.
-
-**Drinnen wird es erst dunkel und dann hell.** Die Vorhalle ist niedrig und hat kein Fenster. Danach hat man plötzlich 31 Meter über sich, und buntes, helles Licht fällt von oben herein.
+Aus der Nähe kippt der Eindruck. Vom Domplatz aus, achtzig Meter freie Fläche vor der Fassade, verliert man die Türme aus dem Blick und sieht nur noch **Stein, der bearbeitet wurde, bis nichts Glattes übrig blieb**: Portalgewände, Figurennischen, Maßwerk, Krabben, Wasserspeier. Von den Seiten und von hinten ist es ein anderer Bau — Backstein, Strebebögen, Werkform. **Die Pracht steckt in der einen Seite, die man vom Wasser aus sieht.**
 
 ---
 
-## 2 · Grundriss und Maße
+## I · Grundriss und Maße
 
-Der Dom ist eine **dreischiffige Basilika mit Querschiff**: ein hohes Mittelschiff, zwei niedrigere Seitenschiffe und ein Querbau vor dem Chor. Eigen sind ihm die vierzehn Seitenkapellen, der runde Chorumgang mit sieben Kapellennischen und der Westbau, bei dem der höchste Turm nicht neben dem Eingang steht, sondern darüber. Überbaut sind rund 4.000 m².
+### Der Grundriss
 
-Der Chor liegt im Osten, wie bei den meisten alten Kirchen. Die Westfassade schaut deshalb zum Domplatz und zum offenen See.
+**Dreischiffige Basilika mit Querschiff**, rundem Ostende und **Chorumgang**. An die Seitenschiffe schließen **Seitenkapellen** an, um den ganzen Bau laufen **Arkaden**.
 
-| Bauteil | Höhe innen | Höhe außen |
+| Bauteil | Maß |
+|---|---|
+| **Gesamtlänge außen** | **118 m** |
+| **Breite** | **34 m**, am Querschiff **58 m** |
+| **Grundfläche** | rund **4.000 m²** überbaut |
+
+### Die Joche
+
+**Sieben Joche** im Mittelschiff zwischen Westbau und Vierung, **drei** im Chor, dazu der **Umgang** mit sieben Kapellennischen.
+
+### Die Höhen
+
+| | Innen | Außen |
 |---|---|---|
-| **Mittelturm** | | 142 m |
-| **Flankentürme** | | je 116 m |
-| **Vierungskuppel** | 48 m | 72 m mit Laterne |
-| **Mittelschiff** | 31 m | 42 m am First |
-| **Seitenschiffe** | 14 m | 20 m |
-| **Seitenkapellen** | | rund 9 m |
+| **Mittelschiff** | **31 m** unter dem Gewölbe | Firsthöhe 42 m |
+| **Seitenschiffe** | **14 m** | 20 m |
+| **Vierungskuppel** | **48 m** | **72 m** mit Laterne |
+| **Mittelturm** | | **142 m** |
+| **Flankentürme** | | je **116 m** |
 
-**Unten** folgen von West nach Ost Westbau, Langhaus, Querschiff mit Vierung, Chor und Chorumgang. Die Krypta liegt unter dem Chor, der Kreuzgang im Süden am Langhaus.
+**Der Mittelturm ist das höchste Bauwerk des Kreises** — deutlich über Reetums Marienkirche mit 108 m.
 
-**Oben** läuft beiderseits des Mittelschiffs das Triforium, ein schmaler Gang über den Arkaden. Dazu kommen die Westempore mit der Orgel, die Galerien im Querschiff, die Wendeltreppe im Nordturm und der Treppengang zwischen den beiden Schalen der Kuppel.
+### Der Grundriss als Zeichnung
+
+**[[10 Welten/Lundharde/Plaene/Dom/Dom_St_Petri_Grundriss.svg|Dom St Petri Grundriss]]** zeigt beide Ebenen im selben Maßstab:
+
+**Erdgeschoss** — Westbau mit Mittelturm über dem Portal und den beiden Rundtürmen, dreischiffiges Langhaus mit Arkaden, Bündelpfeilern und Jochgurten, vierzehn Seitenkapellen, Querschiff, Vierung, Chor mit Gestühl, Hochaltar und Kathedra, Chorumgang mit dem Kapellenkranz, Krypta gestrichelt darunter, Orgel, Taufbecken, Kanzel — dazu Kreuzgang und Kräutergarten.
+
+**Obergeschoss** — Luftraum des Mittelschiffs, **Triforium** beidseits über den Arkaden, Pultdächer der Seitenschiffe, vierzehn Obergadenfenster, Westempore mit Orgel, **Wendeltreppe im Nordturm**, Querschiffgalerien mit den kleineren Rosen, der **Treppengang zwischen den Kuppelschalen** und der Chorobergaden.
+
+### Die Aufteilung des Westbaus
+
+**Drei Türme:** Zwei **runde** flankieren den **eckigen Mittelturm**, der zugleich das **Eingangsportal** bildet. Der Mittelturm steht also nicht neben dem Eingang, sondern über ihm — man geht durch den Turm in die Kirche.
 
 ---
 
-## 3 · Die Westfassade
+## II · Die Westfassade
 
-### Der Stein
+**Die einzige Seite aus weißem Kalkstein** — und die einzige, die man vom Lundsee aus sieht.
 
-Die Westfassade ist die einzige Seite aus weißem Kalkstein. Er kommt aus den Brüchen bei **Wittenburg**, weit oben an der Lehne, jenseits der Kreisgrenze. Im Kreis selbst gibt es nur Ton für Backstein.
+### Das Material und woher es kam
 
-Der Weg bestimmte das Bautempo. Der Oberlauf der Lehne ist schnell und steinig, und die Steinkähne kamen nur im Frühjahr durch, wenn die Schneeschmelze den Pegel hob. Das waren wenige Wochen im Jahr, über Jahrzehnte. Deshalb reichte der Kalkstein nur für diese eine Seite.
+**Kalkstein aus den Brüchen bei Wittenburg**, weit oben an der Lehne jenseits der Kreisgrenze. **Im Kreis selbst gibt es keinen Kalkstein**, nur Backsteinton.
+
+**Der Transport bestimmte das Bautempo.** Der Oberlauf der Lehne ist schnell und steinig, im Unterlauf breit und träge — **Steinkähne kamen nur bei Hochwasser durch**, also im Frühjahr, wenn die Schneeschmelze im Bergland den Pegel hebt.
+
+**Wenige Wochen im Jahr, über Jahrzehnte.** Das ist der Grund, warum nur diese eine Seite aus Kalkstein besteht und alles übrige aus Backstein.
+
+### Der Aufbau in drei Zonen
+
+**Portalzone — Rosenzone — Turmzone**, über **fünf Achsen**: Mittelschiff, Seitenschiffe und die beiden Turmschäfte.
+
+#### Die Portalzone
+
+**Drei Portale**, entsprechend den drei Schiffen.
+
+**Das mittlere liegt im Sockel des Mittelturms** und ist deutlich größer — man geht durch den Turm in die Kirche. Gewändefiguren in gestaffelten Nischen, darüber ein Tympanon.
+
+**Die beiden seitlichen** führen in die Seitenschiffe, schlichter, ohne Figuren.
+
+#### Die Rosenzone
+
+**Die Fensterrose misst 16 Meter im Durchmesser** — sie füllt die ganze Breite des Mittelschiffs.
+
+**Eigenes Maßwerkmuster**, das sich an keinem anderen Bau wiederholt. Von außen ist es Steinwerk, von innen Licht (siehe Kapitel VI).
+
+#### Die Turmzone
+
+**Aus ihr steigen die drei Türme auf:** der eckige **Mittelturm** über dem Hauptportal, flankiert von zwei **runden** Türmen.
+
+### Der Stein selbst
+
+**Bearbeitet, bis nichts Glattes übrig blieb:** Portalgewände, Figurennischen, Maßwerk, Krabben, Wasserspeier, Fialen, Blendarkaden.
 
 > **Kleindetail: Die Wittenburger Zeichen**
 >
-> In einigen Quadern der Sockelzone sind **Steinmetzzeichen** eingehauen, die im übrigen Bau nicht vorkommen. Sie gehören der Werkstatt am Bruch und nicht der Dombauhütte. Man findet sie dort, wo Steine geliefert und nicht nachbearbeitet wurden.
-
-### Der Aufbau
-
-Drei Zonen liegen übereinander, verteilt auf fünf Achsen.
-
-**Portalzone.** Es gibt drei Portale. Das mittlere sitzt im Sockel des Mittelturms und ist deutlich größer als die anderen. In gestaffelten Nischen stehen Figuren, darüber liegt ein Bogenfeld mit Reliefs. Die beiden seitlichen Portale sitzen in den runden Türmen, sind schlichter und haben keine Figuren. Das nördliche führt weiter ins Seitenschiff, hinter dem südlichen liegt die Schatzkammer.
-
-**Rosenzone.** Die Fensterrose hat 16 m Durchmesser und nimmt die ganze Front des Mittelturms ein. Ihr Maßwerk wiederholt sich an keinem anderen Bau: in der Mitte eine Rosette mit zwölf Blättern, darum ein Ring aus zwölf Vierpässen, außen ein Kranz aus 24 Dreipässen, geteilt von zwölf geraden Speichen.
-
-**Turmzone.** Darüber steigen die Türme auf, der eckige Mittelturm und zwei runde an seinen Seiten.
+> An mehreren Quadern der Sockelzone finden sich eingehauene **Steinmetzzeichen**, die im ganzen übrigen Bau nicht vorkommen — die Zeichen der Werkstatt am Bruch, nicht
+> der Dombauhütte. **Sie sitzen dort, wo die Steine geliefert und nicht nachbearbeitet wurden.**
 
 ---
 
-## 4 · Die übrigen Fassaden
+## III · Die übrigen Fassaden
 
-Nord-, Süd- und Ostseite sind aus Backstein wie die ganze Stadt. Vorne ist jede Fläche bearbeitet, hinten liegt die Konstruktion offen.
+**Backstein, überall.** Nord-, Süd- und Ostseite bestehen aus demselben Material wie die ganze Stadt.
 
-**Langhaus.** Von außen sieht man drei Stufen: die Seitenkapellen mit rund 9 m, die Seitenschiffe mit 20 m und darüber das Mittelschiff mit seinen hohen Fenstern. Sieben Paar **Strebebögen**, eines je Joch, spannen sich vom Mittelschiff über die Dächer der Seitenschiffe zu den Strebepfeilern. Sie sind nicht verkleidet.
+**Das ist kein Sparzwang, sondern Folge des Transports:** Was in wenigen Wochen im Jahr die Lehne herunterkam, reichte für eine Seite.
 
-**Querschiff.** Es springt nach Norden und Süden vor. Jede Stirnseite hat ein eigenes Portal und darüber eine Rose von rund 8 m, halb so groß wie die im Westen und mit Maßwerk aus Backstein.
+### Der Aufbau in der Höhe
 
-**Ostende.** Das runde Ende umgibt ein Kranz aus Strebepfeilern, zwischen denen die sieben Kapellennischen halbrund vortreten. Darüber stehen die hohen Fenster des Chors.
+**Drei Stufen, von außen ablesbar:**
+
+| Stufe | Höhe außen |
+|---|---|
+| **Seitenkapellen** | rund 9 m, Pultdächer |
+| **Seitenschiffe** | **20 m**, Pultdächer gegen das Mittelschiff |
+| **Obergaden** des Mittelschiffs | **42 m** Firsthöhe, mit den hohen Fenstern |
+
+### Die Strebebögen
+
+**Sie spannen vom Obergaden über die Seitenschiffdächer hinweg zu den Strebepfeilern** — sichtbar, konstruktiv, **nicht verkleidet**.
+
+**Sieben Paare** am Langhaus, entsprechend den sieben Jochen.
+
+### Das Querschiff
+
+**Springt nach Norden und Süden vor**, Gesamtbreite an dieser Stelle **58 m**.
+
+**Je ein eigenes Portal** und darüber eine **kleinere Rose** — rund 8 m, halb so groß wie die der Westfassade und aus Backsteinmaßwerk statt Kalkstein.
+
+### Das Ostende
+
+**Rund**, mit **Chorumgang** und **sieben Kapellennischen**.
+
+Von außen ein **Kranz aus Strebepfeilern**, zwischen denen die Nischen als halbrunde Ausbuchtungen vortreten. Über allem der Chorobergaden.
+
+### Der Kontrast
+
+**Wer um den Dom herumgeht, sieht dasselbe Gebäude in zwei Materialien und zwei Aufwandsstufen.**
+
+Vorne weißer Stein, an dem jede Fläche bearbeitet ist. Hinten Backstein, an dem die Konstruktion offen liegt — **Werkform statt Schauform**.
 
 ---
 
-## 5 · Dächer, Türme und Kuppel
+## IV · Dach und Vierungskuppel
 
-| Über | Dach | Deckung |
+### Die Dächer
+
+| Über | Dachform | Eindeckung |
 |---|---|---|
-| **Mittelschiff** | steiles Satteldach | Schiefer |
-| **Querschiff** | Satteldächer | Schiefer |
-| **Seitenschiffe und Kapellen** | Pultdächer | Schiefer |
-| **Chorumgang** | umlaufendes Kegeldach | Schiefer |
-| **Vierung** | Kuppel mit Laterne | Kupfer |
+| **Mittelschiff** | Satteldach, steil | **Schiefer** |
+| **Seitenschiffe** | Pultdächer gegen das Mittelschiff | Schiefer |
+| **Seitenkapellen** | Pultdächer | Schiefer |
+| **Chorumgang** | Kegeldach, umlaufend | Schiefer |
+| **Querschiffarme** | Satteldächer | Schiefer |
+| **Vierungskuppel** | Kuppel mit Laterne | **Kupfer** |
 
-**Der Dachstuhl** über dem Mittelschiff ist aus Eiche und begehbar. Man erreicht ihn über die Wendeltreppe im Nordturm.
+### Der Dachstuhl
 
-**Die Türme.** Der Mittelturm endet in einem steilen Helm, die beiden runden tragen Kegelhelme. In ihnen liegen die Glockenstuben, je rund 8 m hoch, mit paarigen Schallfenstern. In den Südturm führt eine eigene, engere Wendeltreppe.
+**Eichenkonstruktion über dem Mittelschiff**, begehbar, über eine **Wendeltreppe im Nordturm** erreichbar.
 
-**Die Vierungskuppel** ist das Renaissance-Stück im gotischen Bau. Sie hat zwei Schalen, und zwischen ihnen führt ein Treppengang bis in die **Laterne**. Von dort sieht man über den Lundsee und die Halbinsel, bei klarem Wetter bis ins Bergland.
+### Die Vierungskuppel
+
+**Das Renaissance-Element im gotischen Bau.**
+
+| | |
+|---|---|
+| **Höhe innen** | **48 m** über dem Vierungsboden |
+| **Höhe außen** | **72 m** mit Laterne |
+| **Bauweise** | **doppelschalig**, mit einem Treppengang zwischen den Schalen |
+
+**Der Treppengang ist begehbar** und führt bis in die **Laterne** — von dort sieht man über den ganzen Kreis: den Lundsee, die Halbinsel, bei klarem Wetter das Bergland.
+
+### Die Turmhelme
+
+**Mittelturm:** steiler Helm, Gesamthöhe **142 m**.
+
+**Die beiden Rundtürme:** Kegelhelme, je **116 m**.
 
 > **Kleindetail: Die Naht an der Vierung**
 >
-> Die Kuppel ist jünger als das Langhaus, und man sieht es. Wo das gotische Gewölbe auf den Unterbau der Kuppel trifft, laufen die Rippen der angrenzenden Joche ins Leere, statt sich zu treffen.
+> **Die Kuppel wurde später eingefügt als das Langhaus.** An der Vierung ist die Nahtstelle ablesbar — **gotisches Gewölbe trifft auf Renaissance-Tambour**, und die
+> Rippen der vier angrenzenden Joche laufen ins Leere, statt sich zu treffen.
 
 ---
 
-## 6 · Die Fenster
+## V · Der Innenraum als Rundgang
 
-Alle Fenster sind aus hellem Buntglas, das Farbe gibt und trotzdem Licht durchlässt. Der Dom ist deshalb innen hell.
+### Die Vorhalle
 
-### Die drei Rosen
+**Man betritt den Dom durch den Mittelturm.** Der Turmsockel bildet eine **niedrige, dunkle Vorhalle** — kaum sechs Meter hoch, Tonnengewölbe, kein Fenster außer dem Licht, das durch die inneren Türen fällt.
 
-**Die Westrose** zeigt keine Bilder, nur ein farbiges Muster aus Kreisen und Speichen. An klaren Nachmittagen fällt die Sonne hindurch, und das Muster wandert langsam über den Boden des Mittelschiffs nach Osten. Am weitesten kommt es kurz vor Sonnenuntergang.
+**Der Kontrast ist gebaut:** Wer aus der Vorhalle heraustritt, hat plötzlich 31 Meter über sich.
 
-**Die Nordrose** ist ein achtstrahliger Stern aus zwei übereinandergelegten Quadraten, **die Südrose** besteht aus sechs ineinandergreifenden Kreisen mit einem Rand wie Wellen. Beide haben kleinere Öffnungen und dickere Stege als die Westrose, und ihr Licht ist gedämpfter.
+### Das Mittelschiff
 
-### Die Bilder im Mittelschiff
+**Sieben Joche**, **31 m** bis zum Gewölbescheitel.
 
-Die hohen Fenster sitzen über den Dächern der Seitenschiffe und bringen das meiste Licht. Im Norden zeigen sie das Alte Testament, im Süden das Neue, gezählt von Westen.
+**Drei Zonen übereinander:**
 
-| Joch | Nordseite | Südseite |
-|---|---|---|
-| **1** | die Schöpfung | die Verkündigung |
-| **2** | Noah und die Arche | die Geburt |
-| **3** | Abraham und Isaak | die Taufe im Jordan |
-| **4** | die Jakobsleiter | die Berufung des Petrus |
-| **5** | der brennende Dornbusch | die Sturmstillung auf dem See |
-| **6** | der Durchzug durch das Meer | die Kreuzigung |
-| **7** | Salomos Tempelbau | die Auferstehung |
+— unten die **Arkaden** zu den Seitenschiffen, auf Bündelpfeilern — darüber das **Triforium**, ein schmaler Laufgang hinter Maßwerk — darüber der **Obergaden** mit den hohen Fenstern
 
-### Der Chor
-
-Im Chorhaupt stehen die höchsten Fenster des Baus. Sie gehören Petrus, dem der Dom geweiht ist: in der Mitte die Schlüsselübergabe, links Petrus auf dem Wasser, rechts die Befreiung aus dem Kerker.
-
-Petrus auf dem Wasser kommt zweimal vor, hier im Glas und noch einmal in der Kuppel. Das eine Mal ist es das Wunder, das andere Mal der Zweifel.
+**Kreuzrippengewölbe**, die Rippen bis auf die Dienste der Pfeiler herabgeführt.
 
 ### Die Seitenschiffe
 
-Hier sind die Fenster kleiner und liegen tiefer, das Licht nimmt nach außen hin ab.
+**Halbe Höhe, 14 m.** Gedämpfteres Licht — die Fenster liegen tiefer und sind kleiner.
 
-> **Kleindetail: Die Salzfenster**
->
-> Drei Fenster im südlichen Seitenschiff zeigen die Salzgewinnung mit Siedepfannen, Trägern und Fuhrwerken. Gestiftet haben sie die Sodemeister, aus deren Abgaben der Dom ab 1200 bezahlt wurde. Es sind die einzigen Fenster, in denen niemand betet.
+**Nach außen öffnen sie sich zu den Seitenkapellen**, je Joch eine.
 
----
+### Das Querschiff
 
-## 7 · Der Innenraum als Rundgang
+**Die Weitung nach Norden und Süden**, auf **58 m** Gesamtbreite.
 
-Der Dom blieb katholisch, während der Kreis evangelisch wurde. Deshalb hat hier niemand Altäre entfernt oder Bilder übertüncht. Was seit dem Mittelalter dazukam, steht noch da.
+**In beiden Stirnwänden je eine Rose** von rund 8 m — Backsteinmaßwerk statt Kalkstein, und deshalb ein anderes Licht als vorn.
 
-### Vorhalle
+### Die Vierung
 
-**Man betritt den Dom durch den Mittelturm.** Die Vorhalle in seinem Sockel ist kaum sechs Meter hoch, hat ein Tonnengewölbe und kein Fenster. Licht kommt nur durch die inneren Türen.
+**Hier geht der Blick nach oben.** Über dem Vierungsquadrat öffnet sich der Tambour, darüber die **Kuppel bis 48 m**.
 
-Neben diesen Türen stehen zwei Weihwasserbecken aus Wittenburger Kalkstein. An der Südwand steht ein eisenbeschlagener Opferstock und daneben der Ständer mit den Votivkerzen, an der Nordwand eine kleine Bank und ein Regal mit Gemeindebrief, Andachtstexten und einem Faltblatt zur Domgeschichte in mehreren Sprachen. Ein Schild verbietet Handys, ein Aushang im Holzrahmen nennt die Gottesdienste.
+**Der Übergang von Gotik zu Renaissance liegt hier** und ist nicht kaschiert (siehe Kleindetail in Kapitel IV).
 
-### Mittelschiff
+### Der Chor
 
-Sieben Joche führen zur Vierung, 31 m hoch bis zum Scheitel. Drei Zonen liegen übereinander: unten die Arkaden auf Bündelpfeilern, darüber das Triforium, ein schmaler Gang hinter Maßwerk, und oben die hohen Fenster. Die Rippen des Kreuzgewölbes laufen an den Pfeilern bis fast zum Boden.
+**Drei Joche, um fünf Stufen erhöht.**
 
-- **Die Bänke** sind aus dunkler Eiche und stehen in zwei Blöcken mit Mittelgang, rund 500 Plätze. Jede geschnitzte Wange hat ein eigenes Blattmotiv, passend zum Kapitell darüber.
-- **Das Taufbecken** gleich hinter der Vorhalle ist älter als die Kirche. Es ist aus Bronze, steht auf vier tragenden Figuren und kommt aus der Kapelle der Lundburg. Zuerst stand es in der Krypta.
-- **Die Kanzel** hängt am dritten Pfeiler der Nordseite, wo die Stimme beide Seiten erreicht.
-- **Zwei Kronleuchter** aus Schmiedeeisen hängen über dem Mittelgang.
-- **Der Osterleuchter**, ebenfalls geschmiedet, steht am Kopf des Mittelgangs.
-- **Das Triumphkreuz** hängt groß am Bogen zur Vierung.
+**Chorgestühl** an beiden Seiten, in der Mitte der **Hochaltar**, dahinter das Chorhaupt mit den höchsten Fenstern des Baus.
 
-### Seitenschiffe
+### Der Chorumgang
 
-Die Seitenschiffe sind mit 14 m nicht einmal halb so hoch wie das Mittelschiff. Vierzehn **Kreuzwegstationen**, kleine gerahmte Reliefs, verteilen sich auf beide Seiten.
+**Hinter dem Chor herum**, gedämpft, mit **sieben Kapellennischen** nach außen.
 
-**Im Norden** steht zwischen der vierten und fünften Kapelle ein geschnitzter Beichtstuhl aus dunkler Eiche. In einer flachen Nische steht eine Marienfigur mit eigenen Kerzen.
+**Von hier sieht man den Chor von hinten** — durch die Arkaden hindurch, gegen das Licht der Chorfenster.
 
-**Im Süden** steht ein schlichterer Beichtstuhl, näher am Chor. Auf einem hölzernen Pult liegen Kirchenführer in mehreren Sprachen, daneben steht ein Opferstock für die Schutzgebühr. Hier geht auch die Tür zum Kreuzgang ab. Sie ist nicht beschildert, man muss wissen, welche es ist.
+### Die Krypta
 
-### Seitenkapellen
+**Unter dem Chor**, über zwei seitliche Treppen im Umgang erreichbar.
 
-Je Joch öffnet sich auf beiden Seiten eine Kapelle, zusammen vierzehn. In jeder steht ein Altar, den eine Zunft oder eine Familie gestiftet hat. Ihre Wappen stehen auf den Altären, und man sieht, wer reich war.
-
-- **Salzsieder-Kapelle**, die dritte von Westen im Norden: die reichste, mit Zunftwappen, einer kleinen Reliquienvitrine, einem verzierten Messingleuchter und Wandmalerei bis in die Fensterlaibung.
-- **Die siebte im Süden:** die schlichteste, nur ein Altar und eine Holzbank.
-- **Zwei Kapellen mit Wandgrab** des Stifters, als liegende Figur.
-- **Eine Kapelle mit Votivtafeln**, die Seeleute und ihre Familien über Generationen gestiftet haben.
-
-> **Kleindetail: Die Sodemeister-Predellen**
->
-> In vier Kapellen zeigen die Sockelbilder der Altäre Salzsieder bei der Arbeit. Es sind dieselben Stifter, die auch die Salzfenster bezahlt haben. Sie haben sich zweimal verewigt, einmal im Licht und einmal im Holz.
-
-### Querschiff
-
-Im südlichen Arm steht das Kunstwerk des Querschiffs, der **Engelspfeiler**. Er ist 16 m hoch und hat drei Geschosse: unten Szenen der Passion, darüber die vier Evangelisten, ganz oben Petrus.
-
-Im nördlichen Arm steht eine Standuhr. In beiden Stirnwänden gibt es unter der Rose einen kleinen Seitenaltar für stille Andachten.
-
-### Vierung
-
-**Hier geht der Blick nach oben**, bis zu 48 m in die ausgemalte Kuppel. Im Scheitel geht Petrus auf dem Wasser, daneben wird der Sturm gestillt. Am Rand teilt Mose das Meer, und Noah steht auf dem Berg nach der Flut.
-
-Unter der Kuppel steht ein **Baldachin** auf vier gedrehten, vergoldeten Bronzesäulen. Darunter ist kein Altar. Eine **Messingrosette** im Marmorboden zeigt den Punkt genau unter der Kuppelspitze.
-
-### Chor
-
-Der Chor liegt fünf Stufen höher und hat drei Joche.
-
-- **Der Hochaltar** ist der aufwendigste Einzelgegenstand des Kreises: mehrere Geschosse aus Holz und Stein, vergoldet, mit gedrehten Säulen und Figuren, bis unter die Fenster.
-- **Das Chorgestühl** steht auf beiden Seiten. Unter den Klappsitzen sind kleine Stützen zum Anlehnen, geschnitzt mit Tieren, Fratzen und Handwerkern. Wer sie sehen will, muss die Sitze hochklappen.
-- **Die Kathedra**, der Sitz des Bischofs, steht an der Südseite. Sie macht den Dom zur Bischofskirche.
-- **Der Tabernakel** hat eine eigene vergoldete Nische im Norden, davor brennt das Ewige Licht.
-- **Ein Reliquienschrein** mit Reliquien früherer Bischöfe steht im Süden in einer Vitrine.
-- **Am Rand** stehen ein Kredenztisch und neben der Sakristeitür das Vortragekreuz.
-- **Bischofsgräber** liegen als Figuren im Boden und in Wandnischen.
-
-### Chorumgang
-
-Der Umgang führt hinter dem Chor herum. Durch die Arkaden sieht man den Chor von hinten, gegen das Licht seiner Fenster.
-
-Nach außen öffnen sich **sieben Nischen** mit je einem kleinen Altar für ihren Patron. Davor läuft ein Bord mit Kerzen um, so wird der Umgang zu einem kleinen Pilgerweg. Zwischen den Nischen liegen zwei stark abgetretene Grabplatten von Domherren.
-
-### Krypta
-
-Zwei Treppen im Umgang führen hinunter. Die Krypta ist der älteste Teil des Doms: niedrige Gewölbe auf gedrungenen Säulen, romanisch und ganz ohne Farbe. Sie steht an der Stelle der Lundburg und ist zum Teil aus deren Steinen gebaut.
-
-- **Drei Steinsarkophage** mit den ersten Bischöfen des Bistums, nur mit Namen und Amtszeit.
-- **Ein einfacher Steinaltar** an der Ostwand, älter als der Hochaltar. Er wird nur noch selten genutzt, etwa am Weihetag.
-- **Reste von Wandmalerei** aus der Kapelle der Lundburg, unauffällig in einer Nische. Sie sind zu klein für eine Ausstellung und zu wichtig zum Wegwerfen.
+**Der älteste Teil des Baus:** Sie steht auf den **Fundamenten der Lundburg**, die 1170 abgetragen wurde, und verwendet deren Steine wieder. Niedrige Kreuzgratgewölbe auf gedrungenen Säulen, romanisch, **zweihundert Jahre älter im Stil als alles darüber**.
 
 > **Kleindetail: Die Burgquader**
 >
-> Die Lundburg war aus Holz und Erde, nur wenig an ihr war aus Stein. Feldsteinquader mit alten Bearbeitungsspuren sitzen heute in der Nordwand der Krypta, etwa auf Hüfthöhe. Mehr ist von der Burg nicht übrig.
+> In den Krypten-Fundamenten sitzen **Feldsteinquader mit Bearbeitungsspuren, die nicht zum Dom gehören** — Reste der Holz-Erde-Burg, deren Name nur noch in der
+> **Lundburggasse** weiterlebt. Wer sie sucht, findet sie in der Nordwand, etwa auf Hüfthöhe.
 
 ---
 
-## 8 · Orgeln, Glocken und Domschatz
+## VI · Die Fenster
 
-**Die Hauptorgel** steht auf der Westempore über der Vorhalle und spielt durch das ganze Mittelschiff gegen den Chor. **Die Chororgel** im Chor ist kleiner und für Gottesdienste da, bei denen die große zu weit weg wäre.
+**Alle Fenster in hellem, lichtdurchlässigem Buntglas.**
 
-**Sechs Glocken** verteilen sich auf beide Flankentürme. Die älteste ist aus dem 14. Jahrhundert. Die jüngste wurde im Jahr nach dem Brand von 1683 gegossen, gestiftet von Bürgern, deren Häuser abgebrannt waren, während der Dom stehen blieb. Benannt sind sie nach Bischöfen und Stiftern. Sie läuten zu den Gottesdiensten und zur vollen Stunde.
+**Das ist die Entscheidung, die den Innenraum prägt:** Kein dunkles Tiefblau, das den Raum verschattet, sondern Glas, das **Farbe gibt und Licht durchlässt**. Der Dom ist innen hell.
 
-**Der Domschatz** liegt im Erdgeschoss des Südturms, in einem quadratischen Raum von rund 6 × 6 m mit massivem Gewölbe und ohne Fenster. Der Zugang ist von außen und getrennt vom Rundgang. In den Vitrinen stehen Kelche, Monstranzen, Messgewänder aus mehreren Jahrhunderten und ein Bischofsstab.
+### Die Westrose
 
-**Die Sakristei** ist ein eigener Anbau südlich am Chor, rund 10 × 6 m. Hier stehen die Schränke für die Messgewänder, ein Tresor für das liturgische Gerät, ein Spiegel und ein Waschbecken.
+**16 m Durchmesser**, über den drei Portalen, mit eigenem Maßwerkmuster.
+
+**Kein Bildprogramm, sondern ein geometrisches Mandalamuster** — Kreise, Speichen und Paßformen, farbig verglast, aber ohne Figuren.
+
+**Von außen ist sie Steinwerk. Von innen ist sie das Gegenteil.**
+
+**An klaren Nachmittagen fällt die Sonne durch das Maßwerk**, und **das Muster wandert langsam über den Boden des Mittelschiffs** — je tiefer sie steht, desto weiter reicht es nach Osten in Richtung Chor. Am weitesten kommt es kurz vor Sonnenuntergang.
+
+### Der Obergaden
+
+**Die höchsten Fenster des Langhauses**, je Joch eines auf jeder Seite.
+
+**Sie liefern das meiste Licht** — und weil sie über den Seitenschiffdächern sitzen, kommt es von oben, nicht von der Seite.
+
+### Die Seitenschiffe
+
+**Tiefer und kleiner**, dahinter die Kapellen. **Gedämpftes Licht**, das nach außen hin weiter abnimmt.
+
+### Die Querschiffrosen
+
+**Je 8 m** in Nord- und Südwand, **Backsteinmaßwerk**.
+
+**Ebenfalls geometrisch**, in eigenen Mustern.
+
+**Sie haben ein anderes Licht als die Westrose** — kleinere Öffnungen, dickere Stege, und der Stein ist rot statt weiß.
+
+### Der Chor
+
+**Die höchsten Fenster des ganzen Baus** im Chorhaupt.
+
+**Wer im Chorumgang steht, sieht den Chor gegen dieses Licht** — durch die Arkaden hindurch, als Silhouette.
+
+### Das Bildprogramm
+
+**Der Bau folgt der klassischen Seitenordnung:** **Norden das Alte Testament, Süden das Neue.**
+
+**Nordseite — Altes Testament**, sieben Joche im Obergaden:
+
+| Joch | Motiv |
+|---|---|
+| 1 | **Die Schöpfung** |
+| 2 | **Noah und die Arche** |
+| 3 | **Abraham und Isaak** |
+| 4 | **Die Jakobsleiter** |
+| 5 | **Der brennende Dornbusch** |
+| 6 | **Der Durchzug durch das Meer** |
+| 7 | **Salomos Tempelbau** |
+
+**Südseite — Neues Testament**, ebenfalls sieben:
+
+| Joch | Motiv |
+|---|---|
+| 1 | **Die Verkündigung** |
+| 2 | **Die Geburt** |
+| 3 | **Die Taufe im Jordan** |
+| 4 | **Die Berufung des Petrus** |
+| 5 | **Die Sturmstillung auf dem See** |
+| 6 | **Die Kreuzigung** |
+| 7 | **Die Auferstehung** |
+
+**Das Chorhaupt: der Petrus-Zyklus**, weil der Dom ihm geweiht ist.
+
+— in der Mitte die **Schlüsselübergabe**
+— links **Petrus auf dem Wasser**
+— rechts die **Befreiung aus dem Kerker**
+
+**Zwei Motive verbinden sich mit dem Ort:**
+
+**Die Sturmstillung auf dem See** steht im Südschiff einer Kirche, die selbst am Wasser liegt und deren Stadt vom Wasser lebt.
+
+**Petrus auf dem Wasser** kommt im Chor ein zweites Mal vor — **einmal als Wunder, einmal als Zweifel.**
+
+> **Kleindetail: Die Salzfenster**
+>
+> **Drei Fenster im südlichen Seitenschiff zeigen die Salzgewinnung** — Siedepfannen, Trager, Fuhrwerke. Sie wurden von den Sodemeistern gestiftet, aus
+> deren Abgaben der Weiterbau ab 1200 finanziert wurde. **Es sind die einzigen Fenster, in denen niemand betet.**
 
 ---
 
-## 9 · Kreuzgang, Kräutergarten und Domhof
+## VII · Die Ausstattung
+
+**Vollständig — und das ist der Punkt.**
+
+**Der Dom blieb katholisch, während der Kreis evangelisch wurde.** In evangelischen Kirchen wären bei der Reformation Altäre entfernt, Bilder übertüncht, Heiligenfiguren abgeräumt worden. **Hier nicht.** Was seit dem Mittelalter dazukam, steht noch da.
+
+**Der Dom ist auch für Touristen offen** — die Ausstattung berücksichtigt das, ohne den Charakter einer aktiven Kathedrale zu verlieren.
+
+### Vorhalle
+
+Bewusst zurückhaltend, als Kontrast zum folgenden Prunk.
+
+**Zwei Weihwasserbecken** aus Wittenburger Kalkstein, links und rechts der inneren Türen, auf niedrigem Sockel. **Ein Opferstock**, eisenbeschlagen, an der Südwand. **Ein Kerzenständer mit Votivkerzen** gegenüber. **Ein Flyer-Regal** an der Nordwand — Gemeindebrief, Andachtstexte, ein mehrsprachiges Faltblatt zur Domgeschichte. **Ein Schild mit Handyverbot**, gut sichtbar darüber. **Eine kleine Bank** an der Nordwand. **Ein Aushang mit den Gottesdienstzeiten**, im Holzrahmen.
+
+### Mittelschiff
+
+**Die Bestuhlung:** dunkle Eichenbänke in zwei Blöcken mit Mittelgang, geschnitzte Wangen mit je einem eigenen Blattmotiv, passend zu den Kapitellen darüber. Rund 500 Sitzplätze.
+
+**Das Taufbecken** — der älteste Gegenstand im Bau, älter als die Kirche selbst. Bronzeguss auf vier tragenden Figuren, aus der Zeit vor 1170 übernommen: Er stand schon in der Kapelle der Lundburg.
+
+**Die Kanzel**, am dritten Pfeiler der Nordseite, auf halber Höhe des Mittelschiffs — dort, wo die Stimme beide Seiten erreicht.
+
+**Ein Triumphkreuz**, groß, an der Chorbogenwand zur Vierung hin.
+
+**Ein Osterleuchter**, freistehend am Kopf des Mittelgangs, geschmiedet, mit der Osterkerze.
+
+**Zwei Kronleuchter**, über dem Mittelgang, schmiedeeisern mit Kerzenimitat-Beleuchtung.
+
+**Ein Opferstock** an einem der vorderen Pfeiler.
+
+### Seitenschiffe
+
+Unterschiedlich bestückt, Nord und Süd.
+
+**Nördliches Seitenschiff** (zum Alten Testament der Fenster darüber): ein **Beichtstuhl**, dunkles Eichenholz, geschnitzt, zwischen der vierten und fünften Kapelle. Eine **freistehende Marienfigur** in einer flachen Wandnische zwischen zwei Kapellen, mit eigenem kleinen Kerzenständer.
+
+**Südliches Seitenschiff** (zum Neuen Testament): ein zweiter, schlichterer **Beichtstuhl**, näher am Chor. Ein hölzernes **Schriftenpult** mit gedruckten Kirchenführern in mehreren Sprachen, daneben ein kleiner Opferstock für die Schutzgebühr.
+
+**Beide Seitenschiffe:** **vierzehn Kreuzwegstationen**, kleine gerahmte Reliefs, zu gleichen Teilen auf Nord- und Südseite verteilt, zwischen den Fenstern.
+
+### Seitenkapellen
+
+**In jeder Kapelle ein Seitenaltar**, gestiftet von Zünften und Familien — die Stifter stehen in den Predellen und auf den Wappenschilden. **Sie sind ungleich:** manche Kapellen hatten reiche Stifter, andere nicht.
+
+Darüber hinaus variiert die Ausstattung von Kapelle zu Kapelle, einige Beispiele:
+
+**Die Salzsieder-Kapelle** (dritte von Westen, Nordseite) — zusätzlich ein gerahmtes Zunftwappen, eine kleine Reliquienvitrine, ein reich verzierter Messingleuchter.
+
+**Eine schlichtere Kapelle** (siebte, Südseite) — nur Altar und eine einfache Holzbank.
+
+**Zwei Kapellen mit Wandgrabmal** des jeweiligen Stifters, kleiner als die Bischofsgräber im Chor, aber in derselben liegenden Figurentradition.
+
+**Eine Kapelle mit Votivtafeln**, von Seeleuten und ihren Familien über Generationen gestiftet — thematisch verwandt mit den Salzfenstern und der Sturmstillung.
+
+### Das Chorgestühl
+
+**Beidseits im Chor**, geschnitzt.
+
+**Unter den Klappsitzen sitzen Misericordien** — kleine Konsolen zum Anlehnen im Stehen, geschnitzt mit Tieren, Fratzen und Handwerksszenen. **Wer sie sehen will, muss die Sitze hochklappen.**
+
+### Querschiff
+
+**Der Engelspfeiler** im südlichen Querschiffarm, 16 m hoch, dreigeschossig — Passionsszenen im unteren Geschoss, die vier Evangelisten darüber, zuoberst Petrus. Das eigentliche Kunstwerk des Querschiffs.
+
+**Eine Standuhr** an der Nordwand gegenüber. **Zwei kleine Seitenaltäre**, je einer in den Stirnwänden unter den Rosen, schlichter als die Kapellenaltäre — Ausweichorte für kleine Andachten.
+
+### Vierung
+
+**Der Baldachin** über der Vierungsmitte — vier gedrehte, vergoldete Bronzesäulen mit geschwungenem Gebälk und Kranzabschluss. Kein Altar darunter, reiner Raumakzent.
+
+**Eine Messingrosette**, tief in den Boden eingelassen, genau unter der Kuppelspitze — markiert den geometrischen Mittelpunkt des Baus, ohne praktischen Zweck.
+
+### Der Hochaltar
+
+**Im Chor, hinter fünf Stufen** — der aufwendigste Einzelgegenstand des Kreises.
+
+Mehrgeschossiger Aufbau in Holz und Stein, vergoldet, mit gedrehten Säulen, Figurennischen und einem Gesprenge, das bis unter die Chorfenster reicht.
+
+### Der Chor, weitere Ausstattung
+
+**Der Tabernakel** — eigene kleine Nische an der Nordseite des Chors, separat vom Hochaltar, vergoldet, mit einem **Ewigen Licht** davor.
+
+**Ein Reliquienschrein** an der Südseite, in einer Glasvitrine — Reliquien früherer Bischöfe.
+
+**Ein Kredenztisch**, klein, seitlich am Hochaltar. **Ein Vortragekreuz**, an der Wand neben der Sakristeitür.
+
+### Die Orgeln
+
+| | |
+|---|---|
+| **Hauptorgel** | auf der **Westempore über der Vorhalle** — sie spielt gegen den Chor, durch das ganze Mittelschiff |
+| **Chororgel** | kleiner, im Chor selbst — für Gottesdienste, bei denen die große zu weit weg wäre |
+
+### Die Bischofskathedra
+
+**Im Chor, an der Südseite.** Der Dom ist Bischofskirche — der Sitz macht ihn dazu.
+
+### Die Grabmäler
+
+**Bischöfe im Chor**, als liegende Figuren in Bodenplatten und Wandnischen.
+
+**Stifter in den Kapellen**, kleiner, oft nur als Wappenstein.
+
+### Chorumgang
+
+**Sieben kleine Altäre** in den Kapellennischen, dem jeweiligen Patron gewidmet — schlichter als die vierzehn Seitenkapellenaltäre.
+
+**Ein umlaufendes Kerzenbord** vor den sieben Nischen — der Umgang als eigener kleiner Pilgerweg innerhalb des Doms.
+
+**Zwei Grabplatten im Boden**, zwischen den Nischen, für spätere Domherren — flach, nur Name und Jahreszahl, stark abgetreten.
+
+### Krypta
+
+**Die Gründerbischofsgräber** — die ersten drei Bischöfe des Bistums, in schlichten Steinsarkophagen ohne liegende Figuren, nur mit eingehauenem Namen und Amtszeit.
+
+**Ein einfacher Steinaltar** an der Ostwand, älter als der Hochaltar oben — vermutlich der ursprüngliche Altar aus der Frühzeit des Baus. Wird heute nur noch selten genutzt, etwa am Weihetag.
+
+**Reste der Lundburg-Kapelle**, unauffällig in einer Nische verwahrt: ein paar Fragmente von Wandmalerei, zu klein und beschädigt für eine Ausstellung, aber zu bedeutsam zum Wegwerfen.
+
+### Die Glocken
+
+**Sechs Glocken**, verteilt auf beide Flankentürme, in eigenen Glockenstuben unterhalb der Kegelhelme. Unterschiedlich alt — die älteste noch aus dem
+14. Jahrhundert, die jüngste im Jahr nach dem Stadtbrand von 1683 gegossen und von den Bürgern gestiftet, deren Häuser abgebrannt waren, während der Dom stehen blieb. Benannt nach Bischöfen und Stiftern, läuten sie zu Gottesdiensten und zur vollen Stunde.
+
+### Die Sakristei
+
+Südlich am Chor, direkter Zugang über die Sakristeitür. **Paramentenschränke** für die Messgewänder, ein **Tresor** für liturgisches Gerät, ein **Ankleidespiegel**, ein **Waschbecken**.
+
+### Der Domschatz
+
+Kleine Schatzkammer im Erdgeschoss des Südturms, eigener, vom Hauptrundgang getrennter Zugang, gegen Eintritt zu besichtigen. **Kelche, Monstranzen, liturgische Gewänder aus mehreren Jahrhunderten, ein Bischofsstab.**
+
+> **Kleindetail: Die Sodemeister-Predellen**
+>
+> **In vier Seitenkapellen zeigen die Predellen der Altäre Salzsieder bei der Arbeit** — dieselben Stifter, die auch die Salzfenster im Südschiff bezahlt haben. **Sie haben
+> sich zweimal verewigt: einmal im Licht, einmal im Holz.**
+
+---
+
+## VIII · Kreuzgang, Kräutergarten und Domhof
 
 ### Der Kreuzgang
 
-Südlich am Langhaus liegen vier Flügel um einen Hof (N-03). Die Gewölbe sind niedrig, und die Maßwerkfenster zum Hof haben kein Glas, Wind und Regen ziehen hindurch. Im Boden liegen abgetretene Grabplatten von Domherren.
+**Südlich am Langhaus**, vier Flügel um den Hof.
+
+| | |
+|---|---|
+| **Gewölbe** | Kreuzrippen, niedrig |
+| **Zum Hof** | **Maßwerkfenster ohne Glas** — offene Arkaden, durch die Wind und Regen ziehen |
+| **Boden** | abgetretene **Grabplatten von Domherren** |
+
+**Der Zugang liegt im südlichen Seitenschiff, hinter einer Tür, die nicht beschildert ist.** Man muss wissen, welche.
 
 ### Der Kräutergarten
 
-In der Mitte steht ein Brunnen, darum liegen vier Beete in Buchsbaum.
+**Vier Beete in Buchsbaumeinfassung, ein Brunnen in der Mitte.**
 
 | Beet | Was darin wächst |
 |---|---|
-| **Nordwest** | Heilkräuter |
-| **Nordost** | Küchenkräuter |
-| **Südost** | Duftpflanzen |
-| **Südwest** | nichts |
+| **Nordwest** | **Heilkräuter** |
+| **Nordost** | **Küchenkräuter** |
+| **Südost** | **Duftpflanzen** |
+| **Südwest** | **leer** |
 
-**Das vierte Beet bleibt leer, als Zeichen gegen das Artensterben.** Das hat das Domkapitel so entschieden, es ist keine alte Überlieferung. Gemeint ist nicht der Kreis, denn hier sind die Bestände stabil oder wachsen.
+**Das vierte Beet bleibt leer — als Zeichen gegen das Artensterben.** Eine Entscheidung des Domkapitels, keine alte Überlieferung.
+
+**Es meint nicht den Kreis**, in dem die Bestände stabil sind oder wachsen, sondern das Anderswo.
 
 ### Der Domhof
 
-Östlich schließt der Domhof an (N-04). Er gehört dem Stift und nicht der Stadt. Im Domhof 1 sitzt die Dompropstei, in der 2 die Domsingschule und in der 3 die Bistumsverwaltung.
+**Östlich anschließend, geistlicher Grund.**
+
+**Bis 1937 nicht Teil des Kreises** — und bis heute Eigentum des **Stifts**, nicht der Stadt.
+
+**Darauf stehen:**
+
+| Gebäude | |
+|---|---|
+| **Dompropstei** | Sitz von **Dompropst Ansgar Kirchhoff (57)** |
+| **Domsingschule** | aus ihr ging der **Domchor** hervor; Proben dienstags und freitags |
+| **Bistumsverwaltung** | rund **120 Beschäftigte** in Dom, Verwaltung und Singschule zusammen |
 
 ---
 
-## 10 · Nutzung heute
+## IX · Der Bau in Etappen
 
-**Der Dom ist Bischofskirche.** Das Hochamt ist sonntags um 10 Uhr, dazu gibt es Messen am Samstagabend und am Mittwochmorgen und einmal im Monat eine Jugendmesse mit Band. Alle Zeiten stehen im [[Gemeindebuch_der_Lundharde|Gemeindebuch]], Kapitel 2. Voll ist der Dom nur an einem Abend im Jahr, zur Christmette an Heiligabend um 22 Uhr. Dann ist die Fassade beleuchtet und von der ganzen Stadt aus zu sehen.
+### 1170 — Baubeginn
 
-**Er klingt auch ohne Gottesdienst.** Die Domsingschule probt dienstags und freitags, der Domchor donnerstagabends. Das größte Konzert ist das Domkonzert am Pfingstsonntag, am 2. Advent folgt das Adventskonzert.
+**Die Lundburg wird abgetragen**, an ihrer Stelle beginnt der Dombau. Ihr Name lebt in der **Lundburggasse** weiter.
 
-**Besucher sind willkommen.** Die Domführerin zeigt sechsmal in der Woche Dom und Kreuzgang, dreimal auf Deutsch, zweimal auf Dänisch und einmal auf Englisch. Der Domschatz kostet Eintritt. Glockenstuben, Dachstuhl und Sakristei sind nicht öffentlich.
+**Die Krypta entsteht zuerst** — auf den Burgfundamenten und aus deren Steinen. Das **Taufbecken** wird aus der Burgkapelle übernommen.
 
-*(offen)*: wann der Dom und der Domschatz geöffnet sind und ob Besucher in die Laterne der Kuppel dürfen.
+### Um 1200 — das Salz
 
-**Es wird immer gebaut.** Die Dombauhütte hält den Bau instand, vor allem Fugen, Dachrinnen und das Maßwerk der Westfassade, das jedes Jahr ein Stück weiter verwittert. An den Chorfenstern wird seit sechs Jahren gearbeitet, fünf weitere stehen noch bevor. Malerei, Tischlerei und Schlosserarbeiten kommen von Betrieben aus dem Sülzviertel.
+**Dreißig Jahre nach Baubeginn stößt man auf der Landzunge nördlich der Stadt auf Sole.**
 
-### Wer hier arbeitet
+**Die Quellen gehören dem Dom, nicht der Stadt.** Von da an ist die Finanzierung gesichert — und der Dom wird ein Bau dieser Größe.
 
-- **Konrad Steinkamp (63), Bischof von Nesborg** — zelebriert an den hohen Festen selbst.
-- **Ansgar Kirchhoff (57), Dompropst** — führt den Betrieb. Wenn etwas kaputt ist, ruft man ihn und nicht den Bischof.
-- **Christine Sengbusch (44), Domkapellmeisterin** — leitet Domchor und Domsingschule.
-- **Fiete Havermann (29), Domorganist** — spielt neben den alten Chorälen auch neue Orgelmusik.
-- **Schwester Agnes Rieckhoff (74), Küsterei am Dom** — schließt morgens auf und weiß, welche Tür klemmt.
-- **Silvia Kraaz (48), Domführerin** — erzählt jede Führung anders.
-- **Bernhard Ohlrich (61), Dombaumeister** — weiß bei jedem Stein, wann er zuletzt ersetzt wurde.
-- **Andris Kalnins (47), Steinmetz an der Dombauhütte** — arbeitet unter Bernhard Ohlrich.
-- **Kirsten-Elke Vollrath (36), Restauratorin** — arbeitet an den Chorfenstern.
+**Das Salz ist der Grund, warum Nesborg einen Dom dieser Art hat.**
 
----
+### 13. bis 15. Jahrhundert — der Hauptbau
 
-## 11 · Der Bau in Etappen
+**Chor, Langhaus, Querschiff.** Die **Fenster** kommen mit dem Baufortschritt, nicht auf einmal.
 
-### 1170 · Baubeginn
+**Der Kalkstein aus Wittenburg** kommt in den Frühjahrshochwassern die Lehne herunter — wenige Wochen im Jahr, über Jahrzehnte.
 
-Sieben Jahre nach der Gründung des Bistums wird die Lundburg abgetragen, und an ihrer Stelle beginnt der Dombau. Zuerst entsteht die Krypta. Das Taufbecken kommt aus der Burgkapelle.
+### 16. Jahrhundert — Westfassade und Kuppel
 
-**Was das bedeutet:** Die Krypta ist romanisch, alles darüber gotisch. An die Burg erinnern nur noch ein paar Steine, das Taufbecken und der Name der Lundburggasse.
+**Die Westfassade wird fertig**, die Türme bekommen ihre Höhe.
 
-### Um 1200 · Das Salz
+**Die Vierungskuppel kommt als Renaissance-Element dazu** — daher die Naht über der Vierung (Kapitel IV).
 
-Dreißig Jahre nach Baubeginn findet man auf der Landzunge nördlich der Stadt Sole. Die Quellen gehören dem Dom und nicht der Stadt.
+### 1683 — der Brand
 
-**Was das bedeutet:** Mit dem Salz ist der Bau bezahlt, und nur deshalb hat Nesborg einen Dom dieser Größe. Die Sodemeister sieht man bis heute in Fenstern und Altären.
+**Nesborg brennt.**
 
-### 13. bis 15. Jahrhundert · Der Hauptbau
+**Der Domplatz mit seinen achtzig Metern freier Fläche hält das Feuer auf** — vollständig gepflastert, ohne Baum und ohne Haus darauf.
 
-Chor, Langhaus und Querschiff entstehen, und mit jedem Abschnitt kommen seine Fenster. In den Frühjahren bringen Kähne den Kalkstein aus Wittenburg.
+**Alles ringsum brennt, der Dom nicht.**
 
-**Was das bedeutet:** Der größte Teil des heutigen Doms stammt aus dieser Zeit.
+### Nach 1683
 
-### 16. Jahrhundert · Westfassade und Kuppel
+**Wo Prunk war, kam Prunk neu dazu.** Die Ausstattung wächst weiter, während die Stadt barock wiederaufgebaut wird.
 
-Die Westfassade wird fertig, und die Türme bekommen ihre Höhe. Über der Vierung entsteht die Kuppel im Stil der Renaissance.
+### 1937 — der Domhof kommt zum Kreis
 
-**Was das bedeutet:** Seither steht der Dom außen so da wie heute. An der Vierung sieht man die Naht zwischen beiden Stilen.
+**Siebzig Jahre nach der Stadt** wird auch der Domhof eingegliedert.
 
-### 1683 · Der Brand
-
-Nesborg brennt, und alles ringsum geht verloren. Vor dem Dom liegen achtzig Meter Pflaster ohne Baum und ohne Haus, dort bleibt das Feuer stehen.
-
-**Was das bedeutet:** Der Dom überstand den Brand ohne Schaden. Während die Stadt barock wiederaufgebaut wurde, kam auch im Dom neue Ausstattung dazu.
-
-### 1937 · Der Domhof kommt zum Kreis
-
-Siebzig Jahre nach der Stadt wird auch der Domhof eingegliedert. Die Solequellen und der Kurbetrieb gehen an die Stadt.
-
-**Was das bedeutet:** Dom, Domhof und Kirchengut gehören bis heute dem Stift.
+**Der Besitz wird geteilt:** Dom, Domhof und Kirchengut bleiben beim **Stift** — die Solequellen und der Kurbetrieb gehen an die **Stadt**.
