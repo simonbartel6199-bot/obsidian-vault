@@ -1,0 +1,26 @@
+---
+typ: person
+id: F2-P-01275
+welt: "[[Firbrook]]"
+aliases: ["F2-P-01275"]
+alter: 67
+viertel: []
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Eoin Rivière
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+67 Jahre · Tankstelle auf dem Salzpass
+
+## Stichworte
+- nur von Mai bis Oktober offen; verkauft dort oben seit vierzig Sommern Schneeketten und kocht Kaffee
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]

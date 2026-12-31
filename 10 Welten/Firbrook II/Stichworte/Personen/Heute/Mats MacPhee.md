@@ -1,0 +1,27 @@
+---
+typ: person
+id: F2-P-01264
+welt: "[[Firbrook]]"
+aliases: ["F2-P-01264"]
+alter: 47
+viertel: ["[[Neustadt]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Mats MacPhee
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+47 Jahre · Schuhmacherei MacPhee · In den Gassen · Neustadt
+
+## Stichworte
+- in der Untertorstraße, besohlt Bergschuhe und näht Stiefel nach Maß für Wanderer und Säumer-Darsteller
+
+## Verbunden mit
+- [[Neustadt]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#In den Gassen]]
+- [[Viertelband_Neustadt#13 · Menschen]]

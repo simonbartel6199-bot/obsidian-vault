@@ -1,0 +1,27 @@
+---
+typ: person
+id: F2-P-00911
+welt: "[[Firbrook]]"
+aliases: ["F2-P-00911"]
+alter: 27
+viertel: []
+organisation: ["[[Firbrook HK]]"]
+quelle: ["Vereinsbuch_Handball"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Tobias Krüger
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+27 Jahre · Rückraum links · Firbrook HK
+
+## Stichworte
+- Deutscher
+- Sprungwurf aus neun Metern
+
+## Verbunden mit
+- [[Firbrook HK]]
+
+## Fundstellen
+- [[Vereinsbuch_Handball#Kader]]

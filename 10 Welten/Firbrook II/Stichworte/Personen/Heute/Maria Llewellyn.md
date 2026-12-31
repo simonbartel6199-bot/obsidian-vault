@@ -1,0 +1,27 @@
+---
+typ: person
+id: F2-P-01225
+welt: "[[Firbrook]]"
+aliases: ["F2-P-01225"]
+alter: 40
+viertel: []
+organisation: []
+quelle: ["Themenband_Gesundheitsversorgung"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Maria Llewellyn
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+40 Jahre · Kinder- und Jugendmedizin
+
+## Stichworte
+- Dr
+- Timothy Beaton (49)
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]

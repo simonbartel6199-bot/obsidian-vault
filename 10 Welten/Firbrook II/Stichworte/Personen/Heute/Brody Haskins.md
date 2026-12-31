@@ -1,0 +1,26 @@
+---
+typ: person
+id: F2-P-00269
+welt: "[[Firbrook]]"
+aliases: ["F2-P-00269"]
+alter: 26
+viertel: []
+organisation: ["[[Candlewick HC]]"]
+quelle: ["Vereinsbuch_Eishockey"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Brody Haskins
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+26 Jahre · USA · Candlewick HC
+
+## Stichworte
+- athletisch, spektakulär, manchmal zu weit vor dem Tor
+
+## Verbunden mit
+- [[Candlewick HC]]
+
+## Fundstellen
+- [[Vereinsbuch_Eishockey#Kapitel 8 · Kader]]

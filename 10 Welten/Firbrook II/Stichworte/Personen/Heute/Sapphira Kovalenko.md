@@ -1,0 +1,27 @@
+---
+typ: person
+id: F2-P-01455
+welt: "[[Firbrook]]"
+aliases: ["F2-P-01455"]
+alter: 38
+viertel: []
+organisation: []
+quelle: ["Starterfelder"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Sapphira Kovalenko
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+38 Jahre · 23
+
+## Stichworte
+- Lynk & Co 03 FL TCR
+- Altenhafen Motorsport, Altenhafen
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Starterfelder#Kapitel 3 · Tourenwagen]]

@@ -1,0 +1,27 @@
+---
+typ: person
+id: F2-P-00455
+welt: "[[Firbrook]]"
+aliases: ["F2-P-00455"]
+alter: 58
+viertel: ["[[Candlewick]]"]
+organisation: []
+quelle: ["Oeffentliches_Netz", "Ortsband_Candlewick"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Gethin Rowlands
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+58 Jahre · Mandat und Betrieb · Ortsbürgermeister · Candlewick
+
+## Stichworte
+- Ortsbürgermeister, fraktionslos; Doppelrolle: Schreiner an der Main Street, der die Galerien und Scheinfassaden repariert; unterbricht die Ratssitzung, solange draußen der Passbus hält
+
+## Verbunden mit
+- [[Candlewick]] · [[Callum Strachan]] · [[Tegan Hynes]]
+
+## Fundstellen
+- [[Oeffentliches_Netz#3.3 · Candlewick]]
+- [[Ortsband_Candlewick#Was das Dorf selbst hat]]

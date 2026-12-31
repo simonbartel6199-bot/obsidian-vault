@@ -1,0 +1,28 @@
+---
+typ: person
+id: F2-P-00903
+welt: "[[Firbrook]]"
+aliases: ["F2-P-00903"]
+alter: 8
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Tilda Bramwell
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+8 Jahre · Schülerin an der Grundschule Klosterbrunn · Krankenhaus und Mönchsufer · Klosterbrunn
+
+## Stichworte
+- die Tochter von Megan Bramwell, geht in die Klasse von Bethany Crowther und darf im Advent beim Singen auf den Stationen die Kerze tragen
+- Zählt jeden Hubschrauber, der landet, und hat eine Liste an der Kühlschranktür
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Bethany Crowther]] · [[Megan Bramwell]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
+- [[Viertelband_Klosterbrunn#13 · Menschen]]

@@ -1,0 +1,30 @@
+---
+typ: person
+id: F2-P-01487
+welt: "[[Firbrook]]"
+aliases: ["F2-P-01487"]
+alter: 26
+viertel: []
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer", "Starterfelder"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Caelan Mondschein
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+26 Jahre · 48
+
+## Stichworte
+- Cuprennen (Starterfelder)
+- BMW M4 GT4
+- GT4
+- Blandovika Motorsport, Glenhaven
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Motorsport]]
+- [[Starterfelder#Kapitel 4 · Cuprennen]]

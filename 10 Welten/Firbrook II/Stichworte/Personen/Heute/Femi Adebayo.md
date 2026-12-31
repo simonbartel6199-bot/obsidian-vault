@@ -1,0 +1,27 @@
+---
+typ: person
+id: F2-P-00403
+welt: "[[Firbrook]]"
+aliases: ["F2-P-00403"]
+alter: 24
+viertel: []
+organisation: ["[[Firbrook Athletic 1900]]"]
+quelle: ["Vereinsbuch_Fussball"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Femi Adebayo
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+24 Jahre · Linksverteidiger · Firbrook Athletic 1900
+
+## Stichworte
+- Nigerianer
+- kam über den Draft; offensiv stark, nach hinten noch wild
+
+## Verbunden mit
+- [[Firbrook Athletic 1900]]
+
+## Fundstellen
+- [[Vereinsbuch_Fussball#Kader der Saison]]

@@ -1,0 +1,25 @@
+---
+typ: person
+id: F2-P-01038
+welt: "[[Firbrook]]"
+aliases: ["F2-P-01038"]
+alter: 66
+viertel: []
+organisation: ["[[Firbrook HK]]"]
+quelle: ["Vereinsbuch_Handball"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Rosalie Bouchard
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+66 Jahre · Legende · Firbrook HK
+
+## Stichworte
+
+## Verbunden mit
+- [[Firbrook HK]]
+
+## Fundstellen
+- [[Vereinsbuch_Handball#Rekorde]]

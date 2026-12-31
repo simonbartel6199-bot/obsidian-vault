@@ -1,0 +1,27 @@
+---
+typ: person
+id: F2-P-01605
+welt: "[[Firbrook]]"
+aliases: ["F2-P-01605"]
+alter: 28
+viertel: []
+organisation: []
+quelle: ["Starterfelder"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Chloe MacLennan
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+28 Jahre · 40
+
+## Stichworte
+- Audi R8 LMS GT3 Evo II
+- Beynon Racing, Halbrook
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Starterfelder#Kapitel 8 · Firestone GT Series]]

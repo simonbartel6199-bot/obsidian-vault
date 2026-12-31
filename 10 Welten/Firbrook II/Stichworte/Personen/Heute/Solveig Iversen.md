@@ -1,0 +1,28 @@
+---
+typ: person
+id: F2-P-00856
+welt: "[[Firbrook]]"
+aliases: ["F2-P-00856"]
+alter: 69
+viertel: ["[[Neelville]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Solveig Iversen
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+69 Jahre · Witwe · Anger · Neelville
+
+## Stichworte
+- wohnt im Haus mit der Sonnenuhr am Anger und hat die meisten Geranien im Dorf, in jedem Kasten an jedem Balkon
+- Hält den Schlüssel zum Gedenkstein am Kirchhof und legt dort jeden Winter einen Tannenzweig ab
+
+## Verbunden mit
+- [[Neelville]] · [[Gregor Janisch]] · [[Ylva Rousseau]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Doerfer#Anger]]
+- [[Ortsband_Neelville#7 · Menschen]]

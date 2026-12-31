@@ -1,0 +1,26 @@
+---
+typ: person
+id: F2-P-01235
+welt: "[[Firbrook]]"
+aliases: ["F2-P-01235"]
+alter: 58
+viertel: []
+organisation: []
+quelle: ["Themenband_Gesundheitsversorgung"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Clemens Williams
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+58 Jahre · Geriatrie
+
+## Stichworte
+- Wade Giesbrecht (39)
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]
