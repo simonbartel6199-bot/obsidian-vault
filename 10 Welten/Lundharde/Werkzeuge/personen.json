@@ -4807,139 +4807,19 @@
   "art": "prosa"
  },
  {
-  "name": "Konrad Steinkamp",
-  "alter": 63,
-  "rolle": "Bischof von Nesborg",
-  "text": "zelebriert an den hohen Festen selbst.",
-  "band": "Dom_St_Petri",
-  "abschnitt": "Wer hier arbeitet",
-  "kopf": [
-   "Bauwerksbuch · N-01 · Dom St. Petri",
-   "10 · Nutzung heute",
-   "Wer hier arbeitet"
-  ],
-  "zeile": 334,
-  "art": "prosa"
- },
- {
   "name": "Ansgar Kirchhoff",
   "alter": 57,
-  "rolle": "Dompropst",
-  "text": "führt den Betrieb. Wenn etwas kaputt ist, ruft man ihn und nicht den Bischof.",
+  "rolle": "Dompropstei",
+  "text": "",
   "band": "Dom_St_Petri",
-  "abschnitt": "Wer hier arbeitet",
+  "abschnitt": "Der Domhof",
   "kopf": [
-   "Bauwerksbuch · N-01 · Dom St. Petri",
-   "10 · Nutzung heute",
-   "Wer hier arbeitet"
+   "Häuserbuch · Dom St. Petri",
+   "VIII · Kreuzgang, Kräutergarten und Domhof",
+   "Der Domhof"
   ],
-  "zeile": 335,
-  "art": "prosa"
- },
- {
-  "name": "Christine Sengbusch",
-  "alter": 44,
-  "rolle": "Domkapellmeisterin",
-  "text": "leitet Domchor und Domsingschule.",
-  "band": "Dom_St_Petri",
-  "abschnitt": "Wer hier arbeitet",
-  "kopf": [
-   "Bauwerksbuch · N-01 · Dom St. Petri",
-   "10 · Nutzung heute",
-   "Wer hier arbeitet"
-  ],
-  "zeile": 336,
-  "art": "prosa"
- },
- {
-  "name": "Fiete Havermann",
-  "alter": 29,
-  "rolle": "Domorganist",
-  "text": "spielt neben den alten Chorälen auch neue Orgelmusik.",
-  "band": "Dom_St_Petri",
-  "abschnitt": "Wer hier arbeitet",
-  "kopf": [
-   "Bauwerksbuch · N-01 · Dom St. Petri",
-   "10 · Nutzung heute",
-   "Wer hier arbeitet"
-  ],
-  "zeile": 337,
-  "art": "prosa"
- },
- {
-  "name": "Agnes Rieckhoff",
-  "alter": 74,
-  "rolle": "Küsterei am Dom",
-  "text": "schließt morgens auf und weiß, welche Tür klemmt.",
-  "band": "Dom_St_Petri",
-  "abschnitt": "Wer hier arbeitet",
-  "kopf": [
-   "Bauwerksbuch · N-01 · Dom St. Petri",
-   "10 · Nutzung heute",
-   "Wer hier arbeitet"
-  ],
-  "zeile": 338,
-  "art": "prosa"
- },
- {
-  "name": "Silvia Kraaz",
-  "alter": 48,
-  "rolle": "Domführerin",
-  "text": "erzählt jede Führung anders.",
-  "band": "Dom_St_Petri",
-  "abschnitt": "Wer hier arbeitet",
-  "kopf": [
-   "Bauwerksbuch · N-01 · Dom St. Petri",
-   "10 · Nutzung heute",
-   "Wer hier arbeitet"
-  ],
-  "zeile": 339,
-  "art": "prosa"
- },
- {
-  "name": "Bernhard Ohlrich",
-  "alter": 61,
-  "rolle": "Dombaumeister",
-  "text": "weiß bei jedem Stein, wann er zuletzt ersetzt wurde.",
-  "band": "Dom_St_Petri",
-  "abschnitt": "Wer hier arbeitet",
-  "kopf": [
-   "Bauwerksbuch · N-01 · Dom St. Petri",
-   "10 · Nutzung heute",
-   "Wer hier arbeitet"
-  ],
-  "zeile": 340,
-  "art": "prosa"
- },
- {
-  "name": "Andris Kalnins",
-  "alter": 47,
-  "rolle": "Steinmetz an der Dombauhütte",
-  "text": "arbeitet unter Bernhard Ohlrich.",
-  "band": "Dom_St_Petri",
-  "abschnitt": "Wer hier arbeitet",
-  "kopf": [
-   "Bauwerksbuch · N-01 · Dom St. Petri",
-   "10 · Nutzung heute",
-   "Wer hier arbeitet"
-  ],
-  "zeile": 341,
-  "art": "prosa"
- },
- {
-  "name": "Kirsten-Elke Vollrath",
-  "alter": 36,
-  "rolle": "Restauratorin",
-  "text": "arbeitet an den Chorfenstern.",
-  "band": "Dom_St_Petri",
-  "abschnitt": "Wer hier arbeitet",
-  "kopf": [
-   "Bauwerksbuch · N-01 · Dom St. Petri",
-   "10 · Nutzung heute",
-   "Wer hier arbeitet"
-  ],
-  "zeile": 342,
-  "art": "prosa"
+  "zeile": 535,
+  "art": "zelle"
  },
  {
   "name": "Bastiaan Schipper",
@@ -10167,7 +10047,7 @@
    "B 1 · Domhalbinsel",
    "N-04 · Domhof · **B**"
   ],
-  "zeile": 1695,
+  "zeile": 1660,
   "art": "zelle"
  },
  {
@@ -10182,7 +10062,7 @@
    "B 1 · Domhalbinsel",
    "N-33 · Domschule · **C**"
   ],
-  "zeile": 1752,
+  "zeile": 1717,
   "art": "text"
  },
  {
@@ -10197,7 +10077,7 @@
    "B 2 · Marktviertel",
    "N-35 · Seniorenresidenz Domblick · **C**"
   ],
-  "zeile": 1941,
+  "zeile": 1906,
   "art": "text"
  },
  {
@@ -10212,7 +10092,7 @@
    "B 2 · Marktviertel",
    "N-36 · Haus am Kurpark · **C**"
   ],
-  "zeile": 1949,
+  "zeile": 1914,
   "art": "text"
  },
  {
@@ -10227,7 +10107,7 @@
    "B 3 · Sandviertel",
    "N-32 · Sandschule · **C**"
   ],
-  "zeile": 2149,
+  "zeile": 2114,
   "art": "text"
  },
  {
@@ -10242,7 +10122,7 @@
    "B 4 · Sülzviertel",
    "N-40 · Freikirche Nesborg · **B**"
   ],
-  "zeile": 2252,
+  "zeile": 2217,
   "art": "text"
  },
  {
@@ -10257,7 +10137,7 @@
    "B 4 · Sülzviertel",
    "N-40 · Freikirche Nesborg · **B**"
   ],
-  "zeile": 2252,
+  "zeile": 2217,
   "art": "text"
  },
  {
@@ -10272,7 +10152,7 @@
    "B 7 · Außerhalb der Stadt",
    "N-39 · Polizeiwache Nesborg · **C**"
   ],
-  "zeile": 2591,
+  "zeile": 2556,
   "art": "text"
  },
  {
@@ -10287,7 +10167,7 @@
    "C 1 · Bakenoog",
    "K-28 · Grundschule Bakendorp · **C**"
   ],
-  "zeile": 2771,
+  "zeile": 2736,
   "art": "text"
  },
  {
@@ -10303,7 +10183,7 @@
    "K-02 · Leuchtturm Sandhörn · **A**",
    "Bewohnt"
   ],
-  "zeile": 2833,
+  "zeile": 2798,
   "art": "text"
  },
  {
@@ -10318,7 +10198,7 @@
    "C 3 · Norderhavn",
    "K-21 · Werft Norderhavn · **B**"
   ],
-  "zeile": 2988,
+  "zeile": 2953,
   "art": "text"
  },
  {
@@ -10333,7 +10213,7 @@
    "C 4 · Langby",
    "K-37 · Gerätehaus Langby · **B**"
   ],
-  "zeile": 3116,
+  "zeile": 3081,
   "art": "text"
  },
  {
@@ -10348,7 +10228,7 @@
    "C 4 · Langby",
    "K-37 · Gerätehaus Langby · **B**"
   ],
-  "zeile": 3116,
+  "zeile": 3081,
   "art": "text"
  },
  {
@@ -10363,7 +10243,7 @@
    "C 7 · Frederikskoog",
    "K-35 · Gemeinschaftsschule Frederikskoog · **B**"
   ],
-  "zeile": 3390,
+  "zeile": 3355,
   "art": "text"
  },
  {
