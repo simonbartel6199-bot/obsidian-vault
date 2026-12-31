@@ -133,7 +133,7 @@ Die Wehrführerin kommt dazu.
 
 **Bo Vestergaard (61). Seit 1991 dabei, 35 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Untersetzt, weißbärtig, gemütlich. Rentner, war Hafenarbeiter in Norderhavn, verwitwet. Ältester im harten Kern und der Einzige, der noch die alte Wache am Domplatz kennt.
 
-**Lene Bargum (26). Seit 2021 dabei, 5 Jahre, Colsman AL·EX 015.** Klein, drahtig, hellbraunes Haar. Schwester von Bernd-Dieter aus dem Hauptamt, Erzieherin, ledig. Kam über die Jugendfeuerwehr und bringt jetzt selbst welche mit.
+**Lene Bargum (26), Jugendwartin. Seit 2021 dabei, 5 Jahre, Colsman AL·EX 015.** Klein, drahtig, hellbraunes Haar. Schwester von Bernd-Dieter aus dem Hauptamt, Erzieherin, ledig. Kam über die Jugendfeuerwehr und bringt jetzt selbst welche mit.
 
 ### Erweiterter Kern
 

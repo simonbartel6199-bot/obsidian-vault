@@ -274,6 +274,7 @@ Heike Tammsaar aus Zug 1 steht um vier auf und ist deshalb tagsüber fast immer 
 |---|---|
 | **Gerätewarte** | Birgit Sahling (Atemschutz), Torben Ihlenfeld, Sören Petsch (Funktechnik), Eva-Charlotte Wichmann-Mommsen, Bendix Ahlers |
 | **Ausbildung in der Freiwilligen Wehr** | Antje Wilkens |
+| **Jugendwartin** | Lea Kalfack |
 | **Maschinistenausbildung** | Lasse Wiegand |
 | **Medizinische Fortbildung** | Thore Cordes |
 | **Kasse des Feuerwehrvereins** | Anneke Fehn |
@@ -465,9 +466,9 @@ Anders als im Hauptamt braucht niemand eine Zusatzqualifikation für einen der v
 
 ## 8 · Nachwuchs
 
-**Die Jugendfeuerwehr** hat 30 Mitglieder. Vom Hauptamt aus betreut sie Michael Nissen. Lea Kalfack nimmt sie auf jede Übung mit, die sich eignet, und auch Marlene Ohrt bringt Jugendliche mit.
+**Die Jugendfeuerwehr** hat 30 Mitglieder. Jugendwartin ist Lea Kalfack, sie nimmt die Jugendlichen auf jede Übung mit, die sich eignet. Marlene Ohrt hilft ihr, im Hauptamt ist Michael Nissen der Ansprechpartner.
 
-*(offen)*: Alter, Treffen und Jugendwart.
+Mitmachen kann, wer zwischen 10 und 17 Jahre alt ist. Mit 18 wechseln die Jugendlichen zu den Aktiven. Treffen ist mittwochs von 17:00 bis 18:30 Uhr auf der Wache, direkt vor dem Übungsdienst von Zug 3.
 
 **Der Weg ins Hauptamt** steht auch der Jugend offen: Gesa-Sara Kröger ist die Erste, die ihn von der Jugendfeuerwehr aus ganz gegangen ist. Linus Hoffmann und Henri Keller sind 2026 als Anwärter dazugekommen, je einer in jeder Abteilung.
 
@@ -512,6 +513,7 @@ Wer reden will, geht zu den Kollegen oder zur **Notfallseelsorge** des Kreises, 
 | Termin | Wann |
 |---|---|
 | **Übungsdienst**, jeweils 18:30 bis 22:00 Uhr | Zug 1 montags, Zug 2 dienstags, Zug 3 mittwochs, Zug 4 donnerstags |
+| **Treffen der Jugendfeuerwehr**, 17:00 bis 18:30 Uhr | mittwochs |
 | **Sonderzug-Übungen** | 1. und 2. Samstag im Monat |
 | **Hauptamt und Ehrenamt üben gemeinsam** | 2. Wochenende im Januar, April, Juli und Oktober |
 | **Jahreshauptversammlung** | 2. Samstag im März |

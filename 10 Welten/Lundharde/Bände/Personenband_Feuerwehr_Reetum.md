@@ -197,7 +197,7 @@ Thomas Ketelsen (52), immer beleidigt, wenn er nicht gefragt wird · Ida Berg (2
 
 **Bernd Diercks (61). Seit 1991 dabei, 35 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Schwer gebaut, weißbärtig, bedächtig in allem. Bruder des Fischers, pensionierter Hafenarbeiter, verwitwet. Ältester Aktiver der ganzen Wehr, geht nicht in die Ehrenabteilung, solange ihn niemand dazu zwingt.
 
-**Lea Kalfack (29). Seit 2019 dabei, 7 Jahre, Colsman AL·EX 015.** Sportlich, blondes Haar zum Zopf, laute Lache. Tochter des Hafenverwaltungsleiters, Lehrerin an der Gesamtschule, ledig. Nimmt die Jugendfeuerwehr auf jede Übung mit, die sich eignet.
+**Lea Kalfack (29), Jugendwartin. Seit 2019 dabei, 7 Jahre, Colsman AL·EX 015.** Sportlich, blondes Haar zum Zopf, laute Lache. Tochter des Hafenverwaltungsleiters, Lehrerin an der Gesamtschule, ledig. Nimmt die Jugendfeuerwehr auf jede Übung mit, die sich eignet.
 
 **Torsten Grewe (46). Seit 2010 dabei, 16 Jahre, Colsman AL·EX 015, nie ersetzt.** Schlank, randlose Brille, Hemd auch am Wochenende. Cousin der Apothekerfamilie, Versicherungsmakler, geschieden. Hat die Gefahrgutkennzeichnungen auswendig gelernt und wird deshalb ständig gefragt.
 

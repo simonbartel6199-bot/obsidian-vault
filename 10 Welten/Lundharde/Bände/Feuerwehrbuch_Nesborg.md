@@ -235,6 +235,7 @@ Eike Ozols arbeitet zu Hause und ist tagsüber verfügbar wie kaum jemand sonst.
 | Aufgabe | Wer |
 |---|---|
 | **Gerätewarte der Freiwilligen Wehr** | Ingo Tammen, Rolf Zimmermann, Werner Lütsen |
+| **Jugendwartin** | Lene Bargum |
 | **Schlauchpflege und Werkstatt** | Hans-Hauke Ozols-Madsen |
 | **Stromerzeuger, Licht und Akkus** | Elena Garding |
 | **Einweisung an der Hubrettungsbühne** | Svenja Ockholm, Lukas Dahmen |
@@ -402,9 +403,9 @@ Anders als im Hauptamt braucht niemand eine Zusatzqualifikation für einen der v
 
 ## 8 · Nachwuchs
 
-**Die Jugendfeuerwehr** hat 25 Mitglieder. Lene Bargum kam selbst über sie zur Wehr und bringt jetzt andere mit. Auch Wehrführerin Kirsten Dircksen und Signe Ahlmann aus dem Hauptamt haben dort angefangen.
+**Die Jugendfeuerwehr** hat 25 Mitglieder. Jugendwartin ist Lene Bargum, sie kam selbst über die Jugendfeuerwehr und bringt jetzt andere mit. Auch Wehrführerin Kirsten Dircksen und Signe Ahlmann aus dem Hauptamt haben dort angefangen.
 
-*(offen)*: Alter, Treffen und Jugendwart.
+Mitmachen kann, wer zwischen 10 und 17 Jahre alt ist. Mit 18 wechseln die Jugendlichen zu den Aktiven. Treffen ist montags von 17:00 bis 18:30 Uhr auf der Wache, direkt vor dem Übungsdienst von Zug 1.
 
 **Quereinstieg** ist möglich: Ines Mehrens kam mit dreißig aus dem Kurbetrieb ins Hauptamt. Thea Kollmar und Jakob Uphusen sind 2026 als Anwärter dazugekommen, je eine Kraft in jeder Abteilung.
 
@@ -451,6 +452,7 @@ Wer reden will, geht zu den Kollegen oder zur **Notfallseelsorge** des Kreises, 
 | Termin | Wann |
 |---|---|
 | **Übungsdienst**, jeweils 18:30 bis 22:00 Uhr | Zug 1 montags, Zug 2 mittwochs, Zug 3 freitags |
+| **Treffen der Jugendfeuerwehr**, 17:00 bis 18:30 Uhr | montags |
 | **Sonderzug-Übungen** in Reetum | 1. und 2. Samstag im Monat |
 | **Hauptamt und Ehrenamt üben gemeinsam** | 2. Wochenende im Januar, April, Juli und Oktober |
 | **Jahreshauptversammlung** | 2. Samstag im Februar |
