@@ -321,7 +321,7 @@ Das THW kommt auf Anforderung. Abgestimmt wird über die Integrierte Leitstelle 
 
 ## 10 · Belastung und Nachsorge
 
-**Am selben Abend.** Nach einem schweren Einsatz spricht die Gruppe an der Unterkunft darüber, bevor alle nach Hause fahren.
+**Am selben Abend.** Die meisten kommen auch mit schweren Einsätzen zurecht. Wer reden will, bleibt danach noch mit den anderen an der Unterkunft sitzen. Eine Pflicht ist das nicht.
 
 **Im Verband** ist Heidrun Tadsen die Ansprechpartnerin. Sie war selbst vom Hochwasser betroffen und ist deshalb eingetreten.
 

@@ -12,14 +12,12 @@ tags: [lundharde, stichwort, organisation, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Standort: kleines Gebäude im Ortskern, geteilt mit der Gemeindeverwaltung
+Der Posten hat ein paar Räume im Erdgeschoss des Rathauses am Marktplatz 20, mit eigenem Zugang neben dem Bürgerbüro
 
 ## Stichworte
-- Besetzung: Posten-Chefin Alrun Harders (41) und zwei weitere Beamte — dreiköpfig, tagsüber besetzt
-- Zuständig für Frederikskoog selbst; Langby, Holtum und Osterlund werden von hier und von Reetum aus mitbetreut, je nachdem, was näher liegt
 
 ## Verbunden mit
-- [[Frederikskoog]] · [[Alrun Harders]] · [[Langby]] · [[Holtum]] · [[Osterlund]] · [[Reetum]]
+- [[Frederikskoog]]
 
 ## Fundstellen
-- [[Polizeibuch_der_Lundharde#04 · Polizeiposten Frederikskoog]]
+- [[Polizeibuch_der_Lundharde#Polizeiposten Frederikskoog]]

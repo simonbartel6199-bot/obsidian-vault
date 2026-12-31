@@ -331,7 +331,7 @@ Die Wasserrettung überwacht vor allem die Badestellen und sorgt dafür, dass je
 
 ## 10 · Belastung und Nachsorge
 
-**Gleich danach.** Nach einem schweren Einsatz spricht die Besatzung auf der Wache darüber. Wer nicht weiterfahren kann, wird abgelöst.
+**Gleich danach.** Die meisten kommen auch mit schweren Einsätzen zurecht und fahren danach normal weiter. Wer reden will, tut es mit den anderen auf der Wache. Nur wer wirklich nicht weiterfahren kann, wird abgelöst.
 
 **In den Tagen danach.** Rieke Ohlrogge ist für beide Wachen die Ansprechpartnerin aus dem Kollegenkreis. Sie arbeitet in Reetum und fährt gelegentlich in Nesborg mit.
 

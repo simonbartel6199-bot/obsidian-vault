@@ -17,7 +17,7 @@ Containerstraße — zum Nordbecken
 ## Stichworte
 
 ## Verbunden mit
-- [[Norderhavn]]
+- [[Norderhavn]] · [[Bundespolizei Norderhavn und Reetum]]
 
 ## Fundstellen
 - [[Hafenbuch_Norderhavn#Die Straßen]]

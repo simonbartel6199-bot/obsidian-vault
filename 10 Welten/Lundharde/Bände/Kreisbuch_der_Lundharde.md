@@ -178,10 +178,10 @@ Datei: [[10 Welten/Lundharde/Plaene/Wappen/Kreiswappen_Lundharde.svg|Kreiswappen
 
 | | |
 |---|---|
-| **Hauptdienststelle** | Reetum |
-| **Revier** | Nesborg |
-| **Außenstelle** | Frederikskoog |
-| **Posten** | Bakenoog — **eine Person** |
+| **Direktion** | Reetum |
+| **Wache** | Nesborg |
+| **Posten** | Frederikskoog |
+| **Fußstreife** | Bakenoog, an festen Tagen aus Nesborg |
 
 ### Das THW
 
