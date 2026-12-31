@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**31 Entwürfe, 52 offene Punkte in 13 Dateien.**
+**32 Entwürfe, 51 offene Punkte in 14 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -122,13 +122,6 @@ dokumentart: arbeit
 | Hausbuch Turoldgasse 9 | 14 | offen | **Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss und Flächenübersicht · 4 Räume im Detail · 5 Terrasse und Garten *(offen)*. |
 | 4 · Räume im Detail *(Entwurf)* | 133 | Entwurf | ## 4 · Räume im Detail *(Entwurf)* |
 
-## Bände/Wohnungsbuch_Ghislainestraße_23.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 3 · Grundriss und Raumaufteilung | 56 | Entwurf | *(Entwurf)* |
-| 4 · Räume im Detail | 91 | offen | *(offen)* |
-
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -154,4 +147,16 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | XI · Essen und Ernährung | 216 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
+
+## Bände/Vollprofil_Élianne_Beauchamp.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| VI · Wohnen | 147 | Entwurf | **Das Wohnzimmer.** Das dritte Zimmer teilen sie sich. Darin stehen ein riesiges kirschrotes Samtsofa, auf dem fast immer jemand übernachtet, und eine Wand voll |
+
+## Bände/Wohnungsbuch_Ghislainestraße_23.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 4 · Räume im Detail | 89 | Entwurf | *(Entwurf)* |
 
