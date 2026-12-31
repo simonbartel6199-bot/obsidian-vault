@@ -109,7 +109,7 @@ Die Ladehöfe zwischen den Speichern sind der Ausgleich: Wer dort abends sitzt, 
 
 ### Marktviertel
 
-Die wenigsten Bewohner und die aufwendigsten Wohnungen. Viele arbeiten in demselben Haus, in dem sie wohnen — Kanzlei oder Praxis unten, Wohnung darüber. Abends leeren sich die Straßen, weil die Büros schließen und nur wenige Fenster zurückbleiben, hinter denen Licht brennt.
+Wenige Bewohner für die Größe und die aufwendigsten Wohnungen. Viele arbeiten in demselben Haus, in dem sie wohnen — Kanzlei oder Praxis unten, Wohnung darüber. Abends leeren sich die Straßen, weil die Büros schließen und nur wenige Fenster zurückbleiben, hinter denen Licht brennt.
 
 Das ist der Punkt, an dem der Denkmalschutz und der Wunsch nach mehr Wohnraum aufeinandertreffen: Jede Umnutzung eines Büros in Wohnung wäre ein Gewinn, aber die Häuser geben es baulich selten her.
 

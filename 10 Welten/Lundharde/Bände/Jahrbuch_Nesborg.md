@@ -111,7 +111,7 @@ Ganzjährig, ohne Datum.
 
 **3. Samstag im Oktober — Absegeln des Yachtclubs** · Yachthafen.
 
-**Letzter Sonntag im Oktober — Ende der Kursaison** · letztes Kurkonzert, danach schließt das Kurhaus bis April. Ein Teil der Läden im Marktviertel macht mit zu.
+**Letzter Sonntag im Oktober — Ende der Kursaison** · danach schließt das Kurhaus bis April. Ein Teil der Läden im Marktviertel macht mit zu.
 
 **2. Wochenende im Oktober — Hauptamt-Ehrenamt-Übung** · Feuerwache und wechselndes Gelände; die letzte der vier Übungen, bewusst kurz vor Beginn der Sturmflutsaison.
 
@@ -133,13 +133,13 @@ Ganzjährig, ohne Datum.
 
 **1. bis 24. Dezember — Lebendiger Adventskalender** · Domhalbinsel; jeden Abend schmückt ein anderes Fenster eines der Häuser entlang der sieben Straßen, mit kleiner Andacht oder Punsch davor. 24 Familien, eine pro Tag, organisiert über die Domgemeinde.
 
-**Heiligabend — Christmette** · Dom St. Petri, 22 Uhr; Bischof Konrad Steinkamp zelebriert, die Domsingschule singt. Der ganze Innenraum weihnachtlich geschmückt, die Fassade außen beleuchtet — der einzige Abend im Jahr, an dem der Dom voll ist, und von außen schon von der Stadt aus zu sehen.
+**Heiligabend — Christmette** · Dom St. Petri, 22 Uhr; Bischof Konrad Steinkamp zelebriert, die Domsingschule singt. Der ganze Innenraum weihnachtlich geschmückt, Fassade und Türme außen beleuchtet: der einzige Abend im Jahr, an dem der Dom voll ist, und die Türme sieht man schon von der Stadt aus.
 
 ---
 
 ## III · Die Kirchweih
 
-**Erstes Septemberwochenende**, Mittwoch bis Dienstag. Ausgerichtet von der **Straußjugend**, einer Jahrgangsgruppe von etwa sechzehn bis Mitte zwanzig, geleitet vom **Straußvater**. Gibt es nur in Nesborg und den katholischen Dörfern — im evangelischen Reetum nicht.
+**Erstes Septemberwochenende**, Mittwoch bis Dienstag. Ausgerichtet von der **Straußjugend**, einer Jahrgangsgruppe von etwa sechzehn bis Mitte zwanzig, geleitet vom **Straußvater**. Mit Strauß und Straußjugend gibt es sie nur in Nesborg. Reetum und Langby feiern ihre Kirchweih anders und zu einer anderen Zeit.
 
 ### Der Strauß
 

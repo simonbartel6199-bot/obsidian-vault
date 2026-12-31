@@ -169,7 +169,7 @@ Die Szene ist klein. Sie besteht aus drei Bands und einem Ort, dem **Bunker** in
 | **Nachmittags** | Blaskapelle, Marienkantorei, Domchor, Jazzensemble |
 | **Abends** | Leuchtfeuer und Sturmflut, zum Schluss Sturmwacht, Kellerkind und Walls of Seven |
 
-Es ist das einzige kreisweite Musikfest. Angefangen hat es, als auf dem Kreisfest wieder einmal jemand klagte, es gebe keinen Ort für „richtige“ Konzerte. **Kathrin Fiedler (46), Geschäftsführerin des Nesborger HV,** bot die Halle für einen Abend zur Probe an.
+Es ist das einzige kreisweite Musikfest. Angefangen hat es, als auf dem Hafenfest wieder einmal jemand klagte, es gebe keinen Ort für „richtige“ Konzerte. **Kathrin Fiedler (46), Geschäftsführerin des Nesborger HV,** bot die Halle für einen Abend zur Probe an.
 
 Wie gut es läuft, hängt vom Jahr ab. Manchmal bleiben die Älteren bis zum Abend, manchmal ist die Halle nach dem Nachmittag fast leer, bevor die erste Band anfängt. Der Shantychor war noch nie dabei. Vielen in Sandhörn ist der Weg zu weit für einen Tag, der schon am Nachmittag beginnt.
 

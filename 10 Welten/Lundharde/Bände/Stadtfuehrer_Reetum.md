@@ -9,9 +9,9 @@ Reetum liegt hinter einer noch weitgehend erhaltenen Stadtmauer, fünf Viertel i
 
 ## Zone 2 · Zentrum (Marktviertel)
 
-**Der Markt.** Reetums zentraler Platz, 120 × 90 m, seit dem 13. Jahrhundert gewachsen. · Öffnungszeiten: ganztägig · Eintritt: frei · Besuchsdauer: 15 Min · ÖPNV: Stadtlinie 1, 2, Haltestelle Markt
+**Der Markt.** Reetums zentraler Platz, 120 × 90 m, seit dem 13. Jahrhundert gewachsen. · Öffnungszeiten: ganztägig · Eintritt: frei · Besuchsdauer: 15 Min · ÖPNV: Stadtlinien 1 bis 5, Haltestelle Markt
 
-**Rathaus.** Vier Bauphasen von Gotik bis Barock, sichtbar aneinandergefügt statt vereinheitlicht. · Öffnungszeiten: Mo–Fr 9–16 Uhr (Verwaltung), Innenhof frei zugänglich · Eintritt: frei · Besuchsdauer: 10 Min · ÖPNV: Stadtlinie 1, 2, Haltestelle Markt
+**Rathaus.** Vier Bauphasen von Gotik bis Barock, sichtbar aneinandergefügt statt vereinheitlicht. · Öffnungszeiten: Mo–Fr 9–16 Uhr (Verwaltung), Innenhof frei zugänglich · Eintritt: frei · Besuchsdauer: 10 Min · ÖPNV: Stadtlinien 1 bis 5, Haltestelle Markt
 
 ## Zone 3 · Altstadt (Speicherviertel, Kaiviertel)
 
@@ -19,7 +19,7 @@ Reetum liegt hinter einer noch weitgehend erhaltenen Stadtmauer, fünf Viertel i
 
 **Handelsmuseum.** Schmalster und tiefster der drei Museumsspeicher, Windenwerk noch original erhalten. · Öffnungszeiten: Di–So 10–17 Uhr · Eintritt: 6 € (Kombiticket s. o.) · Besuchsdauer: 40 Min · ÖPNV: Stadtlinie 2, Haltestelle Speicherviertel
 
-**Museum 1683.** Niedrigster der drei Museumsspeicher, dem Wiederaufbaujahr nach dem großen Brand gewidmet. · Öffnungszeiten: Di–So 10–17 Uhr · Eintritt: 6 € (Kombiticket s. o.) · Besuchsdauer: 40 Min · ÖPNV: Stadtlinie 2, Haltestelle Speicherviertel
+**Museum 1683.** Niedrigster der drei Museumsspeicher, dem Jahr gewidmet, in dem Nesborg brannte und die Nesborger in Reetum überwinterten. · Öffnungszeiten: Di–So 10–17 Uhr · Eintritt: 6 € (Kombiticket s. o.) · Besuchsdauer: 40 Min · ÖPNV: Stadtlinie 2, Haltestelle Speicherviertel
 
 **Ozeanografisches Museum.** Neorenaissancebau von 1881 neben der Hochschule, am Wissenschaftshafen. · Öffnungszeiten: Di–So 10–18 Uhr · Eintritt: 8 € · Besuchsdauer: 60 Min · ÖPNV: Stadtlinie 3, Haltestelle Wissenschaftshafen
 
