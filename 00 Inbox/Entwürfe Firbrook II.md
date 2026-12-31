@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**29 Entwürfe, 50 offene Punkte in 11 Dateien.**
+**40 Entwürfe, 50 offene Punkte in 16 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -107,6 +107,23 @@ dokumentart: arbeit
 | I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
 | VII · Eigenheiten | 70 | offen | *(offen)* |
 
+## Bände/Hausbuch_Mohnweg_18.md (4)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Erdgeschoss | 129 | Entwurf | Links ist die Küche. Die Zeile läuft an der ganzen Südostwand entlang und ist erst wenige Jahre alt: **dunkelgrüne Fronten mit Rahmen und Messinggriffen**, eine |
+| Erdgeschoss | 131 | Entwurf | Den Raum teilt der gemauerte **Schornstein**. Auf der Küchenseite steht der schwarze **Holzofen**, der im Winter das ganze Haus wärmt. Auf der Wohnseite brennt  |
+| Erdgeschoss | 133 | Entwurf | Gegenüber vom Kamin steht an der Wand das **Ledersofa**, dunkelbraun, gebraucht gekauft und so durchgesessen, dass man nach einem langen Tag darauf einschläft,  |
+| Erdgeschoss | 141 | Entwurf | **Advent:** Ab dem ersten Advent gehört der Raum dem Weihnachtsfest, in Rot, Grün, Gold und Weiß. Zwischen Truhe und Terrassentür steht der **Baum vom Lindberg- |
+
+## Bände/Wohnungsbuch_Speicherufer_6.md (3)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Dachgeschoss | 88 | Entwurf | **Wohnraum, 42,5 m².** Die Ladeluke und zwei kleine Fenster nach Norden, je ein Dachfenster nach Westen und Osten, die Türen zur Treppe und zur Abseite. Gleich  |
+| Dachgeschoss | 94 | Entwurf | Vorn am Wasser steht rechts das **Sofa** aus hellem Leinen. Von welcher Farbe genau, ist schwer zu sagen, denn darauf liegen sechs Decken. Dahinter ruht unter d |
+| Dachgeschoss | 100 | Entwurf | **Schlafplatz, 10,7 m².** Ein Dachfenster nach Westen, offen zum Wohnraum und zur Ankleide. Die Grenze bildet das **Bücherregal**, zwei Meter hoch und zwei Mete |
+
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -114,6 +131,13 @@ dokumentart: arbeit
 | 6 · Spitznamen und Anreden | 137 | offen | / Simon Bartel / „die Zwillinge“, zusammen mit Levi / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 138 | offen | / Levi Keogh / „die Zwillinge“, zusammen mit Simon / Azenor Gilchrist, im Gespräch mit Élianne / *(offen)* / |
 | 6 · Spitznamen und Anreden | 140 | offen | Untereinander nennen sich die sechs beim Vornamen, und wer sich kennt, duzt sich. Levi redet Josefine ohne Namen an. Weitere Spitznamen untereinander: *(offen)* |
+
+## Bände/Hausbuch_Haselweg_12.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Erdgeschoss | 144 | Entwurf | Rechts öffnet sich der **Erker**. Seine Sitzbank hat ein Polster mit Streublümchen, und unter dem Sitz ist eine Klappe für Decken. Hier liest Josefine, die Füße |
+| Obergeschoss | 160 | Entwurf | **Josefines Zimmer, 18,2 m².** Je ein Fenster nach Westen, nach Süden über dem Rosengarten und nach Osten zum Hof, die Tür zum Flur. Es war das Schlafzimmer der |
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (2)
 
@@ -128,6 +152,18 @@ dokumentart: arbeit
 |---|---|---|---|
 | 1 · Startpunkt | 20 | offen | *(offen)* |
 | 4 · Wege | 52 | offen | *(offen)* |
+
+## Bände/Hausbuch_Netzgasse_31.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Erdgeschoss | 153 | Entwurf | Zwischen den Türen zu Vorrat und Bad tickt eine **Wanduhr**, die Wallace gebaut hat. Das große Zifferblatt zeigt die Uhrzeit, das kleine darunter den Reifegrad  |
+
+## Bände/Hausbuch_Turoldgasse_9.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Erdgeschoss | 139 | Entwurf | **Flur, 10,9 m².** Ein Fenster nach Südosten neben der Haustür. Links hinter der Tür steht die schmale **Garderobe**. An ihr hängen die schwarze **Kettentasche* |
 
 ## Bände/Viertelband_Klosterbrunn.md (1)
 
