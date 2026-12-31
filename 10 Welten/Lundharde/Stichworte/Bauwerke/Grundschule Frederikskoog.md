@@ -28,3 +28,4 @@ Baujahr: 19. Jahrhundert · Stil: Treppengiebel, holländische Moppen · Standor
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-34 · Grundschule Frederikskoog · C]]
 - [[Dorfbuch_Frederikskoog#Schule und Kindergarten]]
+- [[Schulsystem_der_Lundharde#2 · Grundschulen]]

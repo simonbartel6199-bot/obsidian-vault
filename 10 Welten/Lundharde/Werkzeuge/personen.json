@@ -21945,108 +21945,181 @@
   "art": "prosa"
  },
  {
-  "name": "Marianne Madsen",
-  "alter": 54,
-  "rolle": "Gertrudenschule",
-  "text": "Reetum, Nordhörn · Backstein 1908, vierzügig, ~400 Kinder · Inklusiv geführt",
+  "name": "Frauke Jungclaus",
+  "alter": 44,
+  "rolle": "Ämter",
+  "text": "",
   "band": "Schulsystem_der_Lundharde",
-  "abschnitt": "2 · Die acht Grundschulen",
+  "abschnitt": "1 · Überblick",
   "kopf": [
    "Schulsystem der Lundharde",
-   "2 · Die acht Grundschulen"
+   "1 · Überblick"
   ],
-  "zeile": 33,
+  "zeile": 25,
   "art": "zelle"
+ },
+ {
+  "name": "Stefanie Sonnenberg",
+  "alter": 43,
+  "rolle": "Ämter",
+  "text": "",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "1 · Überblick",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "1 · Überblick"
+  ],
+  "zeile": 25,
+  "art": "zelle"
+ },
+ {
+  "name": "Marianne Madsen",
+  "alter": 54,
+  "rolle": "Schulleiterin der Gertrudenschule",
+  "text": "nimmt auch die Grundschulkinder aus Holtum auf.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "2 · Grundschulen",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "2 · Grundschulen"
+  ],
+  "zeile": 53,
+  "art": "prosa"
  },
  {
   "name": "Cornelia Johannsen",
   "alter": 58,
-  "rolle": "Sandschule",
-  "text": "Nesborg, Sandviertel · Backstein 1889, Turnhalle im Hof · Größere der beiden Nesborger Grundschulen, inklusiv",
+  "rolle": "Schulleiterin der Sandschule",
+  "text": "nimmt auch die Kinder von den Höfen auf.",
   "band": "Schulsystem_der_Lundharde",
-  "abschnitt": "2 · Die acht Grundschulen",
+  "abschnitt": "2 · Grundschulen",
   "kopf": [
    "Schulsystem der Lundharde",
-   "2 · Die acht Grundschulen"
+   "2 · Grundschulen"
   ],
-  "zeile": 34,
-  "art": "zelle"
+  "zeile": 54,
+  "art": "prosa"
  },
  {
   "name": "Edith Lützen",
   "alter": 61,
-  "rolle": "Domschule",
-  "text": "Nesborg, Domhalbinsel · Ehemaliges Stiftsgebäude, einzügig · Kleinste Schule Nesborgs, inklusiv",
+  "rolle": "Schulleiterin der Domschule",
+  "text": "führt die kleinste Schule Nesborgs.",
   "band": "Schulsystem_der_Lundharde",
-  "abschnitt": "2 · Die acht Grundschulen",
+  "abschnitt": "2 · Grundschulen",
   "kopf": [
    "Schulsystem der Lundharde",
-   "2 · Die acht Grundschulen"
+   "2 · Grundschulen"
   ],
-  "zeile": 35,
-  "art": "zelle"
+  "zeile": 55,
+  "art": "prosa"
  },
  {
   "name": "Ursel Volkertsen",
   "alter": 49,
-  "rolle": "Schifferschule",
-  "text": "Langby · Benannt nach der Schifferkirche · Bis Klasse vier, danach Bahn nach Reetum",
+  "rolle": "Schulleiterin der Schifferschule",
+  "text": "winkt morgens vom Schulhof den vorbeifahrenden Vätern zu.",
   "band": "Schulsystem_der_Lundharde",
-  "abschnitt": "2 · Die acht Grundschulen",
+  "abschnitt": "2 · Grundschulen",
   "kopf": [
    "Schulsystem der Lundharde",
-   "2 · Die acht Grundschulen"
+   "2 · Grundschulen"
   ],
-  "zeile": 37,
-  "art": "zelle"
+  "zeile": 56,
+  "art": "prosa"
  },
  {
   "name": "Iris Alberts",
   "alter": 46,
-  "rolle": "Sundschule",
-  "text": "Sandhörn · Benannt nach der Sundmündung · Bis Klasse vier, danach Bahn nach Reetum",
+  "rolle": "Schulleiterin der Sundschule",
+  "text": "steht morgens an der Tür und zählt mit, ohne dass es wie Zählen aussieht.",
   "band": "Schulsystem_der_Lundharde",
-  "abschnitt": "2 · Die acht Grundschulen",
+  "abschnitt": "2 · Grundschulen",
   "kopf": [
    "Schulsystem der Lundharde",
-   "2 · Die acht Grundschulen"
+   "2 · Grundschulen"
   ],
-  "zeile": 38,
-  "art": "zelle"
+  "zeile": 57,
+  "art": "prosa"
  },
  {
   "name": "Rico Dabelstein",
   "alter": 43,
-  "rolle": "Grundschule Osterlund",
-  "text": "Osterlund · In einem der vierzehn Hallenhäuser · Eine Klasse, 22 Kinder",
+  "rolle": "Schulleiter der Grundschule Osterlund",
+  "text": "unterrichtet selbst, alle vier Jahrgänge in einem Raum.",
   "band": "Schulsystem_der_Lundharde",
-  "abschnitt": "2 · Die acht Grundschulen",
+  "abschnitt": "2 · Grundschulen",
   "kopf": [
    "Schulsystem der Lundharde",
-   "2 · Die acht Grundschulen"
+   "2 · Grundschulen"
   ],
-  "zeile": 39,
-  "art": "zelle"
+  "zeile": 58,
+  "art": "prosa"
  },
  {
   "name": "Tilda Mortensen",
   "alter": 41,
-  "rolle": "Grundschule Bakendorp",
-  "text": "Bakendorp · — · Zwei kombinierte Klassen (1+2, 3+4), 30 Kinder",
+  "rolle": "Schulleiterin der Grundschule Bakendorp",
+  "text": "hat zwei Lehrkräfte und unterrichtet selbst mit, weil es sonst nicht aufgeht.",
   "band": "Schulsystem_der_Lundharde",
-  "abschnitt": "2 · Die acht Grundschulen",
+  "abschnitt": "2 · Grundschulen",
   "kopf": [
    "Schulsystem der Lundharde",
-   "2 · Die acht Grundschulen"
+   "2 · Grundschulen"
   ],
-  "zeile": 40,
-  "art": "zelle"
+  "zeile": 59,
+  "art": "prosa"
+ },
+ {
+  "name": "Yasmin Redlef",
+  "alter": 33,
+  "rolle": "Lehrerin an der Gertrudenschule",
+  "text": "unterrichtet eine zweite Klasse, wohnt drei Straßen weiter und wird beim Einkaufen von Eltern angesprochen.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "Gertrudenschule",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "2 · Grundschulen",
+   "Gertrudenschule"
+  ],
+  "zeile": 66,
+  "art": "prosa"
+ },
+ {
+  "name": "Jana Hinrichs",
+  "alter": 36,
+  "rolle": "Erzieherin an der Sandschule",
+  "text": "betreut den Ganztag, wohnt zwei Straßen weiter und wird ständig von Eltern angesprochen. Sie findet das anstrengend und sagt es niemandem.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "Sandschule",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "2 · Grundschulen",
+   "Sandschule"
+  ],
+  "zeile": 72,
+  "art": "prosa"
+ },
+ {
+  "name": "Nadine Frederiksen",
+  "alter": 43,
+  "rolle": "Lehrerin an der Sandschule",
+  "text": "ist bei der Freiwilligen Feuerwehr und organisiert die Brandschutzerziehung in der Stadt mit.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "Sandschule",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "2 · Grundschulen",
+   "Sandschule"
+  ],
+  "zeile": 73,
+  "art": "prosa"
  },
  {
   "name": "Angela Jensen",
   "alter": 56,
-  "rolle": "",
-  "text": "Schulleiterin: Angela Jensen (56).",
+  "rolle": "Schulleiterin der Gesamtschule",
+  "text": "hat Kinder aus fast allen Orten des Kreises im Haus.",
   "band": "Schulsystem_der_Lundharde",
   "abschnitt": "Gesamtschule Reetum",
   "kopf": [
@@ -22054,14 +22127,74 @@
    "3 · Weiterführende Schulen",
    "Gesamtschule Reetum"
   ],
-  "zeile": 56,
-  "art": "text"
+  "zeile": 102,
+  "art": "prosa"
+ },
+ {
+  "name": "Dieter Kruse",
+  "alter": 59,
+  "rolle": "Hausmeister der Gesamtschule",
+  "text": "kennt neunhundert Schüler nicht mit Namen, aber jeden, der schon einmal etwas kaputt gemacht hat. Er schließt morgens um sechs auf und stellt die Fahrradständer gerade, bevor die Busse kommen.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "Gesamtschule Reetum",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "3 · Weiterführende Schulen",
+   "Gesamtschule Reetum"
+  ],
+  "zeile": 103,
+  "art": "prosa"
+ },
+ {
+  "name": "Udo Quandt",
+  "alter": 49,
+  "rolle": "Hausmeister an der Gesamtschule",
+  "text": "ist Maschinist beim THW.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "Gesamtschule Reetum",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "3 · Weiterführende Schulen",
+   "Gesamtschule Reetum"
+  ],
+  "zeile": 104,
+  "art": "prosa"
+ },
+ {
+  "name": "Bernd-Broder Meints",
+  "alter": 41,
+  "rolle": "Lehrer an der Gesamtschule",
+  "text": "wohnt in Nesborg und pendelt täglich.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "Gesamtschule Reetum",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "3 · Weiterführende Schulen",
+   "Gesamtschule Reetum"
+  ],
+  "zeile": 105,
+  "art": "prosa"
+ },
+ {
+  "name": "Antje Claussen",
+  "alter": 38,
+  "rolle": "Lehrerin an der Gesamtschule",
+  "text": "bringt jedes Jahr eine neue Klasse zur Besichtigung ins THW.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "Gesamtschule Reetum",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "3 · Weiterführende Schulen",
+   "Gesamtschule Reetum"
+  ],
+  "zeile": 106,
+  "art": "prosa"
  },
  {
   "name": "Sascha Clausen",
   "alter": 48,
-  "rolle": "",
-  "text": "Schulleiter: Sascha Clausen (48).",
+  "rolle": "Schulleiter der Gemeinschaftsschule",
+  "text": "hat anders als die Grundschulen kein inklusives Konzept.",
   "band": "Schulsystem_der_Lundharde",
   "abschnitt": "Gemeinschaftsschule Nesborg",
   "kopf": [
@@ -22069,14 +22202,29 @@
    "3 · Weiterführende Schulen",
    "Gemeinschaftsschule Nesborg"
   ],
-  "zeile": 62,
-  "art": "text"
+  "zeile": 118,
+  "art": "prosa"
+ },
+ {
+  "name": "Gesine Kramer",
+  "alter": 52,
+  "rolle": "Lehrerin an der Gemeinschaftsschule",
+  "text": "ist bei der Freiwilligen Feuerwehr und hat die Hälfte ihres Zuges als Schüler gehabt.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "Gemeinschaftsschule Nesborg",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "3 · Weiterführende Schulen",
+   "Gemeinschaftsschule Nesborg"
+  ],
+  "zeile": 119,
+  "art": "prosa"
  },
  {
   "name": "Brigitte Asmussen",
   "alter": 52,
-  "rolle": "",
-  "text": "Schulleiterin: Brigitte Asmussen (52).",
+  "rolle": "Schulleiterin der Gemeinschaftsschule",
+  "text": "hat die Kinder des Orts von der ersten bis zur zehnten Klasse.",
   "band": "Schulsystem_der_Lundharde",
   "abschnitt": "Gemeinschaftsschule Frederikskoog",
   "kopf": [
@@ -22084,36 +22232,206 @@
    "3 · Weiterführende Schulen",
    "Gemeinschaftsschule Frederikskoog"
   ],
-  "zeile": 68,
-  "art": "text"
+  "zeile": 128,
+  "art": "prosa"
  },
  {
   "name": "Andre Behrens",
   "alter": 51,
-  "rolle": "",
-  "text": "Schulleiter: Andre Behrens (51).",
+  "rolle": "Schulleiter der Berufsbildenden Schule",
+  "text": "hat Auszubildende aus allen Orten im Haus.",
   "band": "Schulsystem_der_Lundharde",
   "abschnitt": "4 · Berufsbildende Schule Lundharde",
   "kopf": [
    "Schulsystem der Lundharde",
    "4 · Berufsbildende Schule Lundharde"
   ],
-  "zeile": 90,
+  "zeile": 141,
+  "art": "prosa"
+ },
+ {
+  "name": "Prof. Dr. Ingrid Halland",
+  "alter": 58,
+  "rolle": "Präsidentin der Hochschule",
+  "text": "hat ihr Büro im gläsernen Zwischenbau zwischen den beiden Speichern.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "5 · Hochschule für Ozeanografie",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "5 · Hochschule für Ozeanografie"
+  ],
+  "zeile": 165,
+  "art": "prosa"
+ },
+ {
+  "name": "Prof. Dr. Ingrid Halland",
+  "alter": 58,
+  "rolle": "Präsidentin der Hochschule — hat ihr Büro im gläsernen Zwischenbau zwi",
+  "text": "Ingrid Halland (58), Präsidentin der Hochschule — hat ihr Büro im gläsernen Zwischenbau zwischen den beiden Speichern.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "5 · Hochschule für Ozeanografie",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "5 · Hochschule für Ozeanografie"
+  ],
+  "zeile": 165,
+  "art": "text"
+ },
+ {
+  "name": "Dr. Stefan Bracker",
+  "alter": 50,
+  "rolle": "Kanzler der Hochschule",
+  "text": "führt die Verwaltung.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "5 · Hochschule für Ozeanografie",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "5 · Hochschule für Ozeanografie"
+  ],
+  "zeile": 166,
+  "art": "prosa"
+ },
+ {
+  "name": "Dr. Stefan Bracker",
+  "alter": 50,
+  "rolle": "Kanzler der Hochschule — führt die Verwaltung",
+  "text": "Stefan Bracker (50), Kanzler der Hochschule — führt die Verwaltung.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "5 · Hochschule für Ozeanografie",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "5 · Hochschule für Ozeanografie"
+  ],
+  "zeile": 166,
   "art": "text"
  },
  {
   "name": "Stephan Schult",
   "alter": 55,
-  "rolle": "",
-  "text": "Leitung: Stephan Schult (55).",
+  "rolle": "Leiter der Musikschule",
+  "text": "",
   "band": "Schulsystem_der_Lundharde",
   "abschnitt": "Musikschule Reetum",
   "kopf": [
    "Schulsystem der Lundharde",
-   "6 · Musikschule, Volkshochschule, Domsingschule",
+   "6 · Musikschule, Domsingschule und Volkshochschule",
    "Musikschule Reetum"
   ],
-  "zeile": 120,
+  "zeile": 182,
+  "art": "prosa"
+ },
+ {
+  "name": "Alma Petersen",
+  "alter": 29,
+  "rolle": "Cellistin und Lehrerin an der Musikschule",
+  "text": "wohnt in Nesborg und kommt mit der Fähre, wenn das Wetter es zulässt.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "Musikschule Reetum",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "6 · Musikschule, Domsingschule und Volkshochschule",
+   "Musikschule Reetum"
+  ],
+  "zeile": 183,
+  "art": "prosa"
+ },
+ {
+  "name": "Christine Sengbusch",
+  "alter": 44,
+  "rolle": "Domkapellmeisterin",
+  "text": "leitet Domsingschule und Domchor.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "Domsingschule",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "6 · Musikschule, Domsingschule und Volkshochschule",
+   "Domsingschule"
+  ],
+  "zeile": 189,
+  "art": "prosa"
+ },
+ {
+  "name": "Kordula Ahrens",
+  "alter": 44,
+  "rolle": "",
+  "text": "Aktueller Streitpunkt: Kordula Ahrens (44) von der Sozialfraktion bringt das Thema seit Jahren in den Kreistag ein, zuletzt mit dem Vorschlag, den mobilen Dienst auf die Gesamtschule auszuweiten.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "7 · Sonderpädagogik und Inklusion",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "7 · Sonderpädagogik und Inklusion"
+  ],
+  "zeile": 207,
+  "art": "text"
+ },
+ {
+  "name": "Lisa-Maria Ahlgrimm",
+  "alter": 41,
+  "rolle": "Erzieherin im städtischen Kindergarten Reetum",
+  "text": "leitet die dänische Gruppe, ist selbst zweisprachig aufgewachsen und singt mit den Kindern Lieder, die deren Eltern nicht verstehen.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "8 · Kindergärten",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "8 · Kindergärten"
+  ],
+  "zeile": 221,
+  "art": "prosa"
+ },
+ {
+  "name": "Ines Kramer",
+  "alter": 33,
+  "rolle": "Erzieherin im städtischen Kindergarten Nesborg",
+  "text": "kam wegen der günstigen Miete aus Bremen und blieb wegen der Freikirche.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "8 · Kindergärten",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "8 · Kindergärten"
+  ],
+  "zeile": 222,
+  "art": "prosa"
+ },
+ {
+  "name": "Simone Wandschneider",
+  "alter": 48,
+  "rolle": "Tagesmutter in Nesborg",
+  "text": "betreut fünf Kinder in der eigenen Wohnung. Ihre Warteliste ist länger als die jedes Kindergartens der Stadt.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "8 · Kindergärten",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "8 · Kindergärten"
+  ],
+  "zeile": 223,
+  "art": "prosa"
+ },
+ {
+  "name": "Bogdan Ilves",
+  "alter": 48,
+  "rolle": "",
+  "text": "Bogdan Ilves (48) fährt die Schulfahrten durch Nordhörn.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "10 · Schulwege",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "10 · Schulwege"
+  ],
+  "zeile": 265,
+  "art": "text"
+ },
+ {
+  "name": "Hannes Pahl",
+  "alter": 28,
+  "rolle": "Zugbegleiter",
+  "text": "Mit der Bahn aus Nesborg. Zugbegleiter Hannes Pahl (28) kennt jeden, der morgens zur Oberstufe fährt, und lässt sie manchmal mit, wenn die Karte fehlt.",
+  "band": "Schulsystem_der_Lundharde",
+  "abschnitt": "10 · Schulwege",
+  "kopf": [
+   "Schulsystem der Lundharde",
+   "10 · Schulwege"
+  ],
+  "zeile": 267,
   "art": "text"
  },
  {

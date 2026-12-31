@@ -28,3 +28,4 @@ Baujahr: frühes 20. Jahrhundert · Stil: Treppengiebel, holländische Moppen, S
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-35 · Gemeinschaftsschule Frederikskoog · B]]
 - [[Dorfbuch_Frederikskoog#Schule und Kindergarten]]
+- [[Schulsystem_der_Lundharde#Gemeinschaftsschule Frederikskoog]]

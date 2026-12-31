@@ -17,7 +17,7 @@ Deichweg — Hauptweg von Südwest nach Nordost
 ## Stichworte
 
 ## Verbunden mit
-- [[Bakendorp]] · [[Feuerwehrhaus Bakendorp]] · [[Grundschule Bakendorp]]
+- [[Bakendorp]] · [[Feuerwehrhaus Bakendorp]]
 
 ## Fundstellen
 - [[Inselbuch_Bakenoog#Die Straßen]]

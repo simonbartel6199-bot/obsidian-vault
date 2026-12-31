@@ -1485,7 +1485,7 @@
    "geburtsjahr": 1997,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Cellistin"
+   "rolle": "Cellistin; Cellistin und Lehrerin an der Musikschule"
   },
   {
    "id": "LU-P-00149",
@@ -1645,7 +1645,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Lehrer an der Gesamtschule Reetum"
+   "rolle": "Lehrer an der Gesamtschule Reetum; Lehrer an der Gesamtschule"
   },
   {
    "id": "LU-P-00165",
@@ -1735,7 +1735,7 @@
    "geburtsjahr": 1978,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Tagesmutter"
+   "rolle": "Tagesmutter; Tagesmutter in Nesborg"
   },
   {
    "id": "LU-P-00174",
@@ -1815,7 +1815,7 @@
    "geburtsjahr": 1993,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Erzieherin und Zugezogene; Erzieherin im städtischen Kindergarten"
+   "rolle": "Erzieherin und Zugezogene; Erzieherin im städtischen Kindergarten Nesborg; Erzieherin im städtischen Kindergarten"
   },
   {
    "id": "LU-P-00182",
@@ -2535,7 +2535,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Erzieherin im städtischen Kindergarten"
+   "rolle": "Erzieherin im städtischen Kindergarten; Erzieherin im städtischen Kindergarten Reetum"
   },
   {
    "id": "LU-P-00254",
@@ -2911,7 +2911,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schulleiterin"
+   "rolle": "Schulleiterin; Schulleiterin der Gemeinschaftsschule"
   },
   {
    "id": "LU-P-00292",
@@ -3050,7 +3050,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schulleiterin"
+   "rolle": "Schulleiterin; Schulleiterin der Schifferschule"
   },
   {
    "id": "LU-P-00306",
@@ -3130,7 +3130,7 @@
    "geburtsjahr": 1983,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schulleiter"
+   "rolle": "Schulleiter; Schulleiter der Grundschule Osterlund"
   },
   {
    "id": "LU-P-00314",
@@ -3170,7 +3170,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schulleiterin"
+   "rolle": "Schulleiterin; Schulleiterin der Sundschule"
   },
   {
    "id": "LU-P-00318",
@@ -3639,7 +3639,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Seit 2008 dabei, 18 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman"
+   "rolle": "Seit 2008 dabei, 18 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman; Lehrerin an der Gemeinschaftssc"
   },
   {
    "id": "LU-P-00367",
@@ -3855,7 +3855,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Nadine Frederiksen.md",
    "geburtsjahr": 1983,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Lehrerin an der Sandschule"
   },
   {
    "id": "LU-P-00389",
@@ -5642,7 +5643,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Präsidentin; Präsidentin der Hochschule; Präsidentin — hat ihr Büro im gläsernen Zwischenbau zwischen den beide"
+   "rolle": "Präsidentin der Hochschule; Präsidentin; Präsidentin der Hochschule — hat ihr Büro im gläsernen Zwischenbau zwi; Präside"
   },
   {
    "id": "LU-P-00572",
@@ -5652,7 +5653,7 @@
    "geburtsjahr": 1976,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kanzler; Kanzler — führt die Verwaltung der Hochschule"
+   "rolle": "Kanzler der Hochschule; Kanzler; Kanzler der Hochschule — führt die Verwaltung; Kanzler — führt die Verwaltung der Hochs"
   },
   {
    "id": "LU-P-00573",
@@ -5888,7 +5889,7 @@
    "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Schulleiterin"
+   "rolle": "Schulleiterin; Schulleiterin der Grundschule Bakendorp"
   },
   {
    "id": "LU-P-00597",
@@ -7032,7 +7033,7 @@
    "geburtsjahr": 1988,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Ausbildung und Öffentlichkeitsarbeit"
+   "rolle": "Ausbildung und Öffentlichkeitsarbeit; Lehrerin an der Gesamtschule"
   },
   {
    "id": "LU-P-00719",
@@ -7162,7 +7163,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Maschinist"
+   "rolle": "Maschinist; Hausmeister an der Gesamtschule"
   },
   {
    "id": "LU-P-00732",
@@ -8670,7 +8671,8 @@
    "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Stephan Schult.md",
    "geburtsjahr": 1971,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Leiter der Musikschule"
   },
   {
    "id": "LU-P-00883",

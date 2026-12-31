@@ -28,3 +28,4 @@ Baujahr: um 1900 · Stil: Backstein mit Reetdach, wie die Wohnhäuser des Dorfs 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-28 · Grundschule Bakendorp · C]]
 - [[Inselbuch_Bakenoog#Das Dorf]]
+- [[Schulsystem_der_Lundharde#2 · Grundschulen]]

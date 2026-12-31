@@ -17,7 +17,7 @@ Bootsbauerstraße — Nebenstraße östlich der Malerstraße, benannt nach den B
 ## Stichworte
 
 ## Verbunden mit
-- [[Sülzviertel]] · [[Nesborg]] · [[Malerstraße]] · [[Gemeinschaftsschule Nesborg]]
+- [[Sülzviertel]] · [[Nesborg]] · [[Malerstraße]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#9 · Sülzviertel]]

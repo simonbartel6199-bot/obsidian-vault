@@ -10,7 +10,7 @@ organisation: []
 rolle: "Jugend, Familie und Schule"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Politisches_Netz_der_Lundharde", "Stadtbuch_Reetum"]
+quelle: ["Politisches_Netz_der_Lundharde", "Schulsystem_der_Lundharde", "Stadtbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Frauke Jungclaus
@@ -28,4 +28,5 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Politisches_Netz_der_Lundharde#3.1 · Die Akteure]]
+- [[Schulsystem_der_Lundharde#1 · Überblick]]
 - [[Stadtbuch_Reetum#Stadtverwaltung]]

@@ -30,5 +30,6 @@ Baujahr: Speicher 19. Jahrhundert, Umbau in den 1970er Jahren · Stil: Backstein
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-10 · Hochschule für Ozeanografie · B]]
+- [[Schulsystem_der_Lundharde#5 · Hochschule für Ozeanografie]]
 - [[Stadtbuch_Reetum#Was dort steht]]
 - [[Stadtbuch_Reetum#Hochschule für Ozeanografie]]
