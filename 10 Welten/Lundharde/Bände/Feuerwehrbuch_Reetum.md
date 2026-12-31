@@ -339,6 +339,15 @@ Auch Frederikskoog, Langby, Bakendorp und Holtum schicken ihre Leute zu den Lehr
 | Carolin Wagner | TH-Zug | Landmaschinenmechanikerin |
 | Henri Keller, Anwärter | — | noch in der Grundausbildung |
 
+### Taucher
+
+Alle haben Stufe 2. Wer frei hat, wird mitalarmiert, wie bei den Sonderzügen. Getaucht wird erst, wenn vier da sind: Taucheinsatzführer, Taucher, Sicherheitstaucher und Signalmann. Bis dahin sucht die Feuerwehr vom Boot und vom Ufer aus. Die Vorschriften dazu stehen im [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]], Kapitel 10.
+
+| | Taucheinsatzführung | Taucher |
+|---|---|---|
+| **Abteilung 1** | Ove Jessen | Jannis Ohm, Lasse Wiegand, Wenke Lienau |
+| **Abteilung 2** | Piet Ahlers | Marten Wittmaack, Ronja Kellner |
+
 ### Freiwillige Wehr
 
 Anders als im Hauptamt braucht niemand eine Zusatzqualifikation für einen der vier Sonderzüge. Wo der Beruf es hergibt, ist sie trotzdem vermerkt.

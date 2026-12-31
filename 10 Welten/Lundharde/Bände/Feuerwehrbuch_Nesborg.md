@@ -315,6 +315,16 @@ Auch Osterlund und Sandhörn schicken ihre Leute zu den Lehrgängen auf die Nesb
 | Rudi Tondern | Gefahrstoffzug | Messtechnik |
 | Jakob Uphusen, Anwärter | — | noch in der Grundausbildung |
 
+### Taucher
+
+Alle haben Stufe 2. Wer frei hat, wird mitalarmiert, wie bei den Sonderzügen. Getaucht wird erst, wenn vier da sind: Taucheinsatzführer, Taucher, Sicherheitstaucher und Signalmann. Bis dahin sucht die Feuerwehr vom Boot und vom Ufer aus. Die Vorschriften dazu stehen im [[Fachleitfaden_Feuerwehr_Lundharde|Fachleitfaden Feuerwehr]], Kapitel 10.
+
+| Aufgabe | Wer |
+|---|---|
+| **Taucheinsatzführung** | Kjell Solberg, Freiwillige Wehr |
+| **Taucher aus Abteilung 1** | Nina Böttger |
+| **Taucher aus Abteilung 2** | Janne Knudsen, Ole-Erik Ockholm, Signe Ahlmann |
+
 ### Freiwillige Wehr
 
 Anders als im Hauptamt braucht niemand eine Zusatzqualifikation für einen der vier Sonderzüge. Wo der Beruf es hergibt, ist sie trotzdem vermerkt.

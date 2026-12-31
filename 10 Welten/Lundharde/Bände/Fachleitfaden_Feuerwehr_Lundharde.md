@@ -1349,6 +1349,15 @@ sitzt am Ufer und zählt Züge.
 
 > [!info] In der Lundharde
 > - **Womit getaucht wird:** Reetum hat den GW-Taucher „Diver“ (1/59-1) mit Tauchgeräten, Spineboard und dem Material der Tauchergruppe. Nesborg hat den GW-Wasserrettung (2/59-1) mit einem Rollcontainer Tauchgeräte.
+> - **Wer taucht:** fast nur Hauptamtliche mit Bootsausbildung, alle mit Stufe 2.
+>
+> | | Taucheinsatzführung | Taucher |
+> |---|---|---|
+> | **Reetum, Abteilung 1** | Ove Jessen | Jannis Ohm, Lasse Wiegand, Wenke Lienau |
+> | **Reetum, Abteilung 2** | Piet Ahlers | Marten Wittmaack, Ronja Kellner |
+> | **Nesborg** | Kjell Solberg, Freiwillige Wehr | Nina Böttger, Janne Knudsen, Ole-Erik Ockholm, Signe Ahlmann |
+>
+> - **Wer frei hat, wird mitalarmiert,** wie bei den Sonderzügen. Getaucht wird erst, wenn vier da sind. Bis dahin sucht die Feuerwehr vom Boot und vom Ufer aus.
 > - **Boote:** in Reetum das HLB im Wissenschaftshafen, in Nesborg das FLB im Yachthafen, tagsüber mit je zwei Hauptamtlichen besetzt. Die Leitstelle alarmiert sie mit, sobald Wasser im Spiel ist.
 > - **Größere Lagen** übernimmt der **Wasserrettungszug** unter Jörn Sanders-Volkertsen, mit Leuten aus Sandhörn und Bakendorp ([[Buch_der_Kreiswehren|Buch der Kreiswehren]], Kapitel 9).
 > - **Wer sonst taucht:** Die Fachgruppe Bergungstaucher des THW unter Karl-Heinz Jessen arbeitet unter Wasser und sichert den Deich von unten ([[Katastrophenschutzbuch_der_Lundharde|Katastrophenschutzbuch]]). Die Wasserrettung des DRK überwacht die Badestellen; technische Wasserrettung und Tauchen übernimmt die Feuerwehr.
