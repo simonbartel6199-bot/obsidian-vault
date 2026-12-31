@@ -47,7 +47,7 @@ LOGEN_LIFT, LOGEN_TREPPE = (2, 70), (0, 4, 6, 66, 68)
 LOGE = (9.0, 3.65, 4)               # Tiefe des Logenbaus, Höhe eines Geschosses, Geschosse
 FLUR = 2.0                          # Flur an der Rückseite der Logen
 WAND = 1.8                          # Tiefe der Videowand mit Gerüst
-SCHIRM = 32.0                       # Breite des LED-Schirms in der Mitte des Logenbaus; er teilt die Logen in zwei Hälften
+SCHIRM = 2                          # LED-Schirm in der Mitte des Logenbaus: reicht auf jeder Seite bis zur zweiten Treppe neben der Mitte; er teilt die Logen in zwei Hälften
 KABINE = (4, 1 / 5, 9.4, 1.0)       # Kommentatoren an der Längsseite z < 0: statt der obersten 4 Reihen, Anteil an der Länge der obersten Reihe, Tiefe, Boden über Reihe 85
 TERRASSEN_LIFT = (18, 54)           # Glasaufzüge vom Gelände bis auf die Terrassen
 STUETZEN = (32, 44, 56, 68, 80, 91)         # Stützen stehen unter diesen Reihen
@@ -294,6 +294,11 @@ def sichelwinkel(mitte):
     n = 124; g = feld(BINDER) * 72 / 360; return [winkel(mitte + g * (2 * i / n - 1)) for i in range(n + 1)]
 
 
+def schirmkante():
+    """Halber Öffnungswinkel des Schirms vom Mittelpunkt aus: Seine Kante liegt genau in der Flucht der Treppe darunter."""
+    f = sorted(q for q in blockgrenzen(2) if 1e-6 < q < 1)[SCHIRM - 1]; x, z = P(f, tief(f, KREIS - LOGE[0])); return math.atan2(z, x)
+
+
 def logenbau():
     w = sichelwinkel(0); vorn = lambda f: tief(f, KREIS - sichel_tiefe(f, LOGE[0])); hinten = lambda f: tief(f, KREIS + .4)
     streifen("bruestung", w, lambda f: (vorn(f), TOP), lambda f: (hinten(f), TOP)); streifen("bruestung", w, lambda f: (vorn(f), oben(f)), lambda f: (tief(f), oben(f)))
@@ -317,7 +322,7 @@ def logenbau():
                 if art != "loge": tisch(o, breit, KREIS - LOGE[0] + .32, y + .74) if art == "presse" else None
                 if art != "presse": quader("loge", o, -breit / 2 + .5, breit / 2 - .5, KREIS - FLUR - 1.5, KREIS - FLUR - .9, y, y + 1.05)
     # LED-Schirm in der Mitte, über die volle Höhe, mit Rahmen; dahinter liegen Räume ohne Fenster
-    h = SCHIRM / 2 / (KREIS - LOGE[0]); ws = [winkel(h * (i / 10 - 1)) for i in range(21)]; v = lambda f: vorn(f) - .3
+    h = schirmkante(); ws = [winkel(h * (i / 10 - 1)) for i in range(21)]; v = lambda f: vorn(f) - .3
     streifen("led", ws, lambda f: (v(f) + .2, oben(f)), lambda f: (v(f) + .2, TOP)); streifen("bruestung", ws, lambda f: (v(f), TOP), lambda f: (vorn(f), TOP)); streifen("bruestung", ws, lambda f: (v(f), oben(f)), lambda f: (vorn(f), oben(f)))
     for t in (-h, h): stab("bruestung", polar(t, KREIS - LOGE[0] - .1, oben(winkel(t))), polar(t, KREIS - LOGE[0] - .1, TOP), .5, .5)
     for f in ws: x, z = P(f, v(f)); SCHIRMPUNKTE.append((x, z, oben(f)))
@@ -378,7 +383,7 @@ def belegung():
     for nr, y in enumerate(GESCHOSSE):
         a, b = 0, 1.2                               # so weit reicht das Geschoss: überall volle Tiefe und Rand unter dem Boden
         for _ in range(40): m = (a + b) / 2; f = winkel(m); a, b = (m, b) if oben(f) <= y - .1 and TOP - oben(f) >= 5 else (a, m)
-        halb = a; r = KREIS - 8; h = SCHIRM / 2 / (KREIS - LOGE[0]); raeume = [("neben", -h, h)]; kern = h
+        halb = a; r = KREIS - 8; h = schirmkante(); raeume = [("neben", -h, h)]; kern = h
         for art, breit in PLAN[nr]:
             for s in (-1, 1): raeume.append((art, *sorted((s * kern, s * (kern + breit / r)))))
             kern += breit / r
@@ -713,7 +718,7 @@ def svg_grundriss():
         o.append('<polygon points="%s" fill="%s" stroke="#fff" stroke-width=".2"/>' % (" ".join(f"{x:.2f},{b:.2f}" for x, _, b in q), {"treppe": "#c4552d", "lift": "#4b3f8f", "rolltreppe": "#111", "logenlift": "#4b3f8f", "terrassenlift": "#4b3f8f", "logentreppe": "#c4552d"}[art]))
     for t, tiefe, c in ((0, LOGE[0], "#e9c46a"), (PI, WAND + 1, "#1769c2")):
         w = [f for f in sichelwinkel(t) if TOP - oben(f) > .5]; o.append('<polygon points="%s" fill="%s" stroke="#333" stroke-width=".25"/>' % (" ".join("%.2f,%.2f" % P(f, d) for f, d in [(f, tief(f, KREIS - sichel_tiefe(f, tiefe))) for f in w] + [(f, tief(f, KREIS + .4)) for f in w[::-1]]), c))
-    vieleck = lambda l, c: o.append('<polygon points="%s" fill="%s" stroke="#333" stroke-width=".25"/>' % (" ".join("%.2f,%.2f" % P(f, d) for f, d in l), c)); h = [winkel(SCHIRM / 2 / (KREIS - LOGE[0]) * (i / 5 - 1)) for i in range(11)]
+    vieleck = lambda l, c: o.append('<polygon points="%s" fill="%s" stroke="#333" stroke-width=".25"/>' % (" ".join("%.2f,%.2f" % P(f, d) for f, d in l), c)); h = [winkel(schirmkante() * (i / 5 - 1)) for i in range(11)]
     vieleck([(f, tief(f, KREIS - LOGE[0] - .8)) for f in h] + [(f, tief(f, KREIS - LOGE[0] + 1.6)) for f in h[::-1]], "#1769c2"); vieleck([(K0, K_D), (K1, K_D), (K1, K_D + KABINE[2]), (K0, K_D + KABINE[2])], "#c98bb9")
     for i, (c, n) in enumerate((("#c98bb9", "Kommentatoren"), ("#c4552d", "Treppen"), ("#4b3f8f", "Aufzüge"), ("#111", "Rolltreppen"), ("#e9c46a", "Logenbau"), ("#1769c2", "LED-Wände"))): o.append(f'<rect x="{X - 38:.1f}" y="{X - 35 + i * 5:.1f}" width="3.4" height="3.4" fill="{c}"/><text x="{X - 33:.1f}" y="{X - 32 + i * 5:.1f}" font-size="3.4" fill="#222">{n}</text>')
     v = 6 * FUSS; o.append(f'<rect x="{-FX - v:.2f}" y="{-FZ - v:.2f}" width="{2 * (FX + v):.2f}" height="{2 * (FZ + v):.2f}" fill="#fff"/><rect x="{-FX:.2f}" y="{-FZ:.2f}" width="{2 * FX:.2f}" height="{2 * FZ:.2f}" fill="#4f9a3a"/>')

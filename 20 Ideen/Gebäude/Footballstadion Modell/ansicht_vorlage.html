@@ -117,7 +117,7 @@ function videowand(p,W,bilder){const H=512,k=document.createElement('canvas');k.
 const statistik=[['PASSYARDS  214 : 188','LAUFYARDS  96 : 71','BALLBESITZ  24:10'],['QUARTERBACK  18 / 25','LÄUFE  14 FÜR 63','FÄNGE  7 FÜR 102']];
 const gross=[s=>{s(-32,3.6,2.4,'HEIM','#a9d8c8');s(-32,13,10.5,'21');s(32,3.6,2.4,'GAST','#e9b9a4');s(32,13,10.5,'17');s(0,5.4,4.6,'12:47');s(0,8.4,2.2,'3. VIERTEL','#f2c230');s(0,12.2,2.8,'2. & 7');s(0,14.8,1.8,'AN DER 34','#a9d8c8');statistik.forEach((z,k)=>z.forEach((q,i)=>s(k?68:-68,3.8+i*3,2.1,q)));for(const x of [-104,104])s(x,3,1.9,'WILLKOMMEN')},
  s=>{s(0,11,10,'TOUCHDOWN','#f2c230');for(const x of [-62,62])s(x,8,6,'HEIM');for(const x of [-104,104])s(x,3,1.9,'WILLKOMMEN')}];
-const mitte=[s=>{s(-10,3.2,2.3,'HEIM','#a9d8c8');s(-10,9.8,7.6,'21');s(10,3.2,2.3,'GAST','#e9b9a4');s(10,9.8,7.6,'17');s(0,5.6,3.1,'12:47');s(0,8.6,1.5,'3. VIERTEL','#f2c230');s(0,12.6,2.3,'2. & 7 AN DER 34','#f2c230');s(0,14.8,1.5,statistik[0][0])},s=>{s(0,7.4,4.9,'TOUCHDOWN','#f2c230');s(0,12.6,3.6,'HEIM')}];
+const mitte=[s=>{s(-10,3.2,2.3,'HEIM','#a9d8c8');s(-10,9.8,7.6,'21');s(10,3.2,2.3,'GAST','#e9b9a4');s(10,9.8,7.6,'17');s(0,5.6,3.1,'12:47');s(0,8.6,1.5,'3. VIERTEL','#f2c230');s(0,12.6,2.3,'2. & 7 AN DER 34','#f2c230');s(0,14.8,1.4,'NOCH 2 AUSZEITEN');statistik.forEach((z,k)=>z.forEach((q,i)=>s(k?21.6:-21.6,4.6+i*3.4,1.1,q)))},s=>{s(0,7.4,4.9,'TOUCHDOWN','#f2c230');s(0,12.6,3.6,'HEIM');for(const x of [-22,22])s(x,9,4,'21 : 17')}];
 // ---------- Steuerung
 function groesse(){const w=el.clientWidth||innerWidth,h=el.clientHeight||innerHeight;R.setSize(w,h);C.aspect=w/h;C.updateProjectionMatrix();male()}
 function setze(b,ausrichten){const p=V(...b.p),z=V(...b.z);schnittBild.visible=wahl==='Schnitt';R.clippingPlanes=wahl==='Schnitt'?[new THREE.Plane(V(-1,0,0),1.5)]:[];
@@ -140,7 +140,7 @@ K.addEventListener('change',()=>{if(dichte<VOLL&&R.getPixelRatio()!==dichte)R.se
 for(const n in BL)$('bp').append(new Option(n,n));{const o=new Option('Dein Platz','Dein Platz');o.id='dp';o.hidden=true;o.disabled=true;$('bp').append(o)}
 $('bp').onchange=e=>blick(e.target.value);$('pu').onclick=()=>{volk=!volk;publikum();$('pu').textContent='Publikum: '+(volk?'an':'aus');$('pu').setAttribute('aria-pressed',volk);male()};
 addEventListener('resize',()=>{groesse();if(modell&&wahl==='Von oben')blick(wahl)});
-rasen();gelaende();schnitt();plaetze();videowand(F.wand,4096,gross);videowand(F.schirm,1024,mitte);groesse();
+rasen();gelaende();schnitt();plaetze();videowand(F.wand,4096,gross);videowand(F.schirm,2048,mitte);groesse();
 const roh=atob("@@GLB@@"),a=new Uint8Array(roh.length);for(let i=0;i<roh.length;i++)a[i]=roh.charCodeAt(i);
 new THREE.GLTFLoader().parse(a.buffer,'',g=>{modell=g.scene;modell.traverse(o=>{if(!o.isMesh)return;const n=o.material.name;o.name=n;o.material=new THREE.MeshPhongMaterial({color:o.material.color,flatShading:true,side:THREE.DoubleSide,shininess:4,specular:0x080808});if(n==='glas'){o.material.transparent=true;o.material.opacity=.28;o.material.depthWrite=false;o.material.shininess=60;o.material.specular.set(0x445055)}o.castShadow=!['treppe','stoss','glas'].includes(n);o.receiveShadow=true});S.add(modell);R.shadowMap.needsUpdate=true;blick(wahl);window.fertig=true},e=>{txt.textContent='Das Modell konnte nicht geladen werden.'});
 window.pruef={blick,R,C,bloecke};
