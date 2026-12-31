@@ -10,7 +10,7 @@ organisation: ["[[Rettungswache Reetum]]", "[[Feuerwehr Reetum]]"]
 rolle: "vom Hauptamt der Feuerwehr springt ein"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Rettungsdienst_der_Lundharde", "Feuerwehrbuch_Reetum"]
+quelle: ["Rettungsdienst_der_Lundharde", "Personenband_Feuerwehr_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Thore Cordes
@@ -29,4 +29,4 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Rettungsdienst_der_Lundharde#Rettungswache Reetum]]
-- [[Feuerwehrbuch_Reetum#Abteilung 1]]
+- [[Personenband_Feuerwehr_Reetum#2 · Hauptamt, Abteilung 1]]

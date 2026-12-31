@@ -7,10 +7,10 @@ aliases: ["LU-P-00512"]
 alter: 43
 viertel: []
 organisation: ["[[Feuerwehr Reetum]]"]
-rolle: "Truppführer · ja · — ·  ·"
+rolle: "Tanja Struve (43)"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum", "Feuerwehrbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Tanja Struve
@@ -27,4 +27,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]]
 
 ## Fundstellen
+- [[Personenband_Feuerwehr_Reetum#Harter Kern]]
 - [[Feuerwehrbuch_Reetum#Zug 3]]

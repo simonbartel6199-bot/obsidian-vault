@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Nesborg]]"]
 rolle: "Fährmann wie sein Bruder"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Nesborg"]
+quelle: ["Personenband_Feuerwehr_Nesborg", "Feuerwehrbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Karl-Jürgen Skov
@@ -27,4 +27,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Nesborg]]
 
 ## Fundstellen
+- [[Personenband_Feuerwehr_Nesborg#Loser Kern]]
 - [[Feuerwehrbuch_Nesborg#Zug 3]]

@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Nesborg]]"]
 rolle: "A-Dienst, Leiter des Tagdienstes; Leiter des Tagdienstes"
 ort: ["[[Nesborg]]"]
 ort_art: "Viertel"
-quelle: ["Feuerwehrbuch_Nesborg", "Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg", "Buch_der_Kreiswehren"]
+quelle: ["Personenband_Feuerwehr_Nesborg", "Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Carsten Kaltenbach
@@ -32,7 +32,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Nesborg]] · [[Feuerwehr Nesborg]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Nesborg#Führungsdienste]]
+- [[Personenband_Feuerwehr_Nesborg#1 · Führung]]
 - [[Stadtbuch_Nesborg#Die Wehr]]
 - [[Buch_der_Menschen_Nesborg#Ortsweit]]
 - [[Buch_der_Kreiswehren#Die feste Besetzung — 13 Mitglieder]]

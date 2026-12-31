@@ -7,10 +7,10 @@ aliases: ["LU-P-00511"]
 alter: 34
 viertel: []
 organisation: ["[[Feuerwehr Reetum]]"]
-rolle: "Truppführer · ja · — · Gerätewart Funktechnik ·"
+rolle: "Sören Petsch (34)"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum", "Feuerwehrbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Sören Petsch
@@ -27,4 +27,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]]
 
 ## Fundstellen
+- [[Personenband_Feuerwehr_Reetum#Harter Kern]]
 - [[Feuerwehrbuch_Reetum#Zug 3]]

@@ -7,11 +7,11 @@ aliases: ["LU-P-00386"]
 alter: 27
 viertel: []
 organisation: ["[[Feuerwehr Nesborg]]"]
-rolle: "Truppführer · ja · — ·  ·"
+rolle: "Melina Nowak (27)"
 ort: ["[[Sülzviertel]]"]
 ort_art: "Wohnung"
 wohnort: ["[[Sülzviertel]]"]
-quelle: ["Feuerwehrbuch_Nesborg"]
+quelle: ["Personenband_Feuerwehr_Nesborg", "Feuerwehrbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Melina Nowak
@@ -28,4 +28,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Nesborg]]
 
 ## Fundstellen
+- [[Personenband_Feuerwehr_Nesborg#Harter Kern]]
 - [[Feuerwehrbuch_Nesborg#Zug 2]]

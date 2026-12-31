@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Nesborg]]"]
 rolle: "Gruppenführerin mit Zugführerqualifikation"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Nesborg"]
+quelle: ["Personenband_Feuerwehr_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Anke Tychsen
@@ -30,4 +30,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Nesborg]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Nesborg#Abteilung 2]]
+- [[Personenband_Feuerwehr_Nesborg#3 · Hauptamt, Abteilung 2]]

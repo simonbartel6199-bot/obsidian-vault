@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Nesborg]]"]
 rolle: "Wehrführerin"
 ort: ["[[Nesborg]]"]
 ort_art: "Viertel"
-quelle: ["Feuerwehrbuch_Nesborg", "Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg", "Politisches_Netz_der_Lundharde"]
+quelle: ["Personenband_Feuerwehr_Nesborg", "Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Kirsten Dircksen
@@ -32,7 +32,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Nesborg]] · [[Feuerwehr Nesborg]] · [[Reetum]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Nesborg#Führungsdienste]]
+- [[Personenband_Feuerwehr_Nesborg#1 · Führung]]
 - [[Stadtbuch_Nesborg#Die Wehr]]
 - [[Buch_der_Menschen_Nesborg#Ortsweit]]
 - [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]

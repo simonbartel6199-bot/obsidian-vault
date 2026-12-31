@@ -7,10 +7,10 @@ aliases: ["LU-P-00474"]
 alter: 35
 viertel: []
 organisation: ["[[Feuerwehr Reetum]]"]
-rolle: "Truppführer · ja · ja ·  · TH-Zug"
+rolle: "Fabian Struve (35)"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum", "Feuerwehrbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Fabian Struve
@@ -27,4 +27,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]]
 
 ## Fundstellen
+- [[Personenband_Feuerwehr_Reetum#Harter Kern]]
 - [[Feuerwehrbuch_Reetum#Zug 1]]

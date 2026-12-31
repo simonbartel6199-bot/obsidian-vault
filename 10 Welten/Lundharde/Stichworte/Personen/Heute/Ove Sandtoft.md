@@ -7,10 +7,10 @@ aliases: ["LU-P-00410"]
 alter: 26
 viertel: []
 organisation: ["[[Feuerwehr Nesborg]]"]
-rolle: "Truppführer · ja · ja ·  · TH-Zug"
+rolle: "Ove Sandtoft (26)"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Nesborg"]
+quelle: ["Personenband_Feuerwehr_Nesborg", "Feuerwehrbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Ove Sandtoft
@@ -27,4 +27,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Nesborg]]
 
 ## Fundstellen
+- [[Personenband_Feuerwehr_Nesborg#Harter Kern]]
 - [[Feuerwehrbuch_Nesborg#Zug 3]]

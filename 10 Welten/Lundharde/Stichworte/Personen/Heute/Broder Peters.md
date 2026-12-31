@@ -11,7 +11,7 @@ rolle: "Seit 2000 dabei, 26 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren
 ort: ["[[Mühlenviertel]]"]
 ort_art: "Wohnung"
 wohnort: ["[[Mühlenviertel]]"]
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Broder Peters
@@ -31,4 +31,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]] · [[Mühlenviertel]] · [[Gudrun Peltz]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Reetum#Abteilung 2]]
+- [[Personenband_Feuerwehr_Reetum#3 · Hauptamt, Abteilung 2]]

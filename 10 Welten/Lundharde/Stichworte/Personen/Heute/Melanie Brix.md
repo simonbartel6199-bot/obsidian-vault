@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Reetum]]"]
 rolle: "Melanie Brix (36)"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Melanie Brix
@@ -27,4 +27,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Reetum#Abteilung 2]]
+- [[Personenband_Feuerwehr_Reetum#3 · Hauptamt, Abteilung 2]]

@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Reetum]]"]
 rolle: "Brandmeisteranwärter"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Linus Hoffmann
@@ -31,4 +31,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]] · [[Mühlenviertel]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Reetum#Abteilung 1]]
+- [[Personenband_Feuerwehr_Reetum#2 · Hauptamt, Abteilung 1]]

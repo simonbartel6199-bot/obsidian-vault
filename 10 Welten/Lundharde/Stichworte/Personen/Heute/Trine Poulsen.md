@@ -11,7 +11,7 @@ rolle: "Gruppenführerin"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
 partner: ["[[Jörn Ketelsen-Sievertsen]]"]
-quelle: ["Feuerwehrbuch_Nesborg"]
+quelle: ["Personenband_Feuerwehr_Nesborg", "Feuerwehrbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Trine Poulsen
@@ -28,4 +28,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Nesborg]]
 
 ## Fundstellen
+- [[Personenband_Feuerwehr_Nesborg#Harter Kern]]
 - [[Feuerwehrbuch_Nesborg#Zug 2]]

@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Reetum]]"]
 rolle: "Michael Nissen (52)"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Michael Nissen
@@ -27,4 +27,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Reetum#Abteilung 1]]
+- [[Personenband_Feuerwehr_Reetum#2 · Hauptamt, Abteilung 1]]

@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Reetum]]"]
 rolle: "Seit 2023 dabei, 3 Jahre, Dräger HPS SafeGuard"
 ort: ["[[Marktviertel (Reetum)]]"]
 ort_art: "Viertel"
-quelle: ["Feuerwehrbuch_Reetum", "Buch_der_Menschen_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum", "Buch_der_Menschen_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Gesa-Sara Kröger
@@ -30,5 +30,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Marktviertel (Reetum)]] · [[Feuerwehr Reetum]] · [[Reetum]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Reetum#Abteilung 1]]
+- [[Personenband_Feuerwehr_Reetum#2 · Hauptamt, Abteilung 1]]
 - [[Buch_der_Menschen_Reetum#Die Stände des Wochenmarkts]]

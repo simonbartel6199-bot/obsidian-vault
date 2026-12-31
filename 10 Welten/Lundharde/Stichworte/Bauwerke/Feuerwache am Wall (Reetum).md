@@ -31,5 +31,6 @@ Baujahr: Zeughaus 17. Jahrhundert, Umbau zur Wache im 20. · Stil: barocker Zwec
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-20 · Feuerwache am Wall · A]]
+- [[Feuerwehrbuch_Reetum#Feuerwache am Wall]]
 - [[Stadtbuch_Reetum#Was dort steht]]
 - [[Stadtbuch_Reetum#Die Wehr]]

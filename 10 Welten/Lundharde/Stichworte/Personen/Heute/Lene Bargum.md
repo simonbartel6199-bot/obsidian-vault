@@ -7,10 +7,10 @@ aliases: ["LU-P-00368"]
 alter: 26
 viertel: []
 organisation: ["[[Feuerwehr Nesborg]]"]
-rolle: "Truppführer · ja · — ·  ·"
+rolle: "Jugendwartin"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Nesborg"]
+quelle: ["Personenband_Feuerwehr_Nesborg", "Feuerwehrbuch_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Lene Bargum
@@ -18,13 +18,14 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-26 Jahre · Feuerwehr Nesborg
+26 Jahre · Jugendwartin · Feuerwehr Nesborg
 
 ## Stichworte
-- Lene Bargum (26)
+- Lene Bargum (26), Jugendwartin
 
 ## Verbunden mit
 - [[Feuerwehr Nesborg]]
 
 ## Fundstellen
+- [[Personenband_Feuerwehr_Nesborg#Harter Kern]]
 - [[Feuerwehrbuch_Nesborg#Zug 1]]

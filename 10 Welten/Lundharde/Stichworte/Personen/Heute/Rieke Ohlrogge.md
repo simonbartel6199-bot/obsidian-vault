@@ -10,7 +10,7 @@ organisation: ["[[Rettungswache Reetum]]", "[[Feuerwehr Reetum]]"]
 rolle: "Notfallsanitäterin; Gruppenführerin"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Rettungsdienst_der_Lundharde", "Feuerwehrbuch_Reetum"]
+quelle: ["Rettungsdienst_der_Lundharde", "Personenband_Feuerwehr_Reetum", "Feuerwehrbuch_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Rieke Ohlrogge
@@ -35,4 +35,5 @@ tags: [lundharde, stichwort, person, entwurf]
 ## Fundstellen
 - [[Rettungsdienst_der_Lundharde#Rettungswache Reetum]]
 - [[Rettungsdienst_der_Lundharde#Aufstellung]]
+- [[Personenband_Feuerwehr_Reetum#Harter Kern]]
 - [[Feuerwehrbuch_Reetum#Zug 3]]

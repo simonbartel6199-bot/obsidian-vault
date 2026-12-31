@@ -3,69 +3,158 @@ dokumentart: kanon
 ---
 # Feuerwehrbuch Nesborg
 
-**Die älteste Wehr des Kreises**, gegründet beim Wiederaufbau nach dem Brand von 1683.
-
-Die **Wachbau-Architektur** steht im [[Wachbuch_Feuerwache_Nesborg|Wachbuch Feuerwache Nesborg]], Befehls- und Handlungsketten im [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden der Lundharde]], Kapitel 4 und 5.
+Die Porträts aller Feuerwehrleute stehen im [[Personenband_Feuerwehr_Nesborg|Personenband Feuerwehr Nesborg]] · die Stadt im [[Stadtbuch_Nesborg|Stadtbuch Nesborg]] · Fahrzeuge aller Organisationen im [[Fuhrparkdokument_der_Lundharde|Fuhrparkdokument]]
 
 ---
 
-## 01 · Der Standort
+## 1 · Überblick, Träger und Finanzierung
 
-Die Wache liegt **an der Herrenstraße neben der Herrenbrücke**, auf der Wasserseite — an der einzigen Brücke, über die schwere Fahrzeuge auf die Domhalbinsel kommen.
+> **Zuschnitt.** Der Band führt die Feuerwehr Nesborg mit ihrem hauptamtlichen Tagdienst und den drei Zügen der Freiwilligen Wehr. Die **Räume der Wache** stehen im [[Wachbuch_Feuerwache_Nesborg|Wachbuch Feuerwache Nesborg]], **Kreisbrandmeister, Leitstelle, Führungsgruppe, Sonderzüge und Schutzausrüstung** im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], **Befehls- und Handlungsketten** im [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden]], Kapitel 4 und 5, die **Rettungswache** im linken Flügel im [[Rettungsdienst_der_Lundharde|Rettungsdienst]]. **Besonderheit:** Nesborg hat die älteste Wehr des Kreises, gegründet beim Wiederaufbau nach dem Brand von 1683.
 
-Ein **quadratischer Bau um einen großen Innenhof**, im Stil ins Barockraster eingefügt. Errichtet **1911** als Ersatz für das erste Spritzenhaus am Domplatz, seither dreimal erweitert.
-
-**Backsteinbau, dem Sandviertel angepasst:** Zur Herrenstraße hin **fünf schmale Giebel**, im Rhythmus der Nachbar-Giebelhäuser, die Fahrzeughalle dahinter von außen nicht zu erahnen. Die drei anderen Flügel schlichter, ohne Fassadenanspruch — der Gegenüberflügel sogar fensterlos, weil er an rückwärtige Grundstücke grenzt statt an eine Straße. Straßenflügel und linker Flügel zweigeschossig, die anderen beiden eingeschossig — an den Hofecken springt die Traufhöhe entsprechend.
-
-| Flügel | Erdgeschoss | 2. Obergeschoss |
-|---|---|---|
-| **Straßenflügel** | Tore zu Straße **und** Hof, je Spur einzeln: ELW 1, LF 20 KatS, DLA(K) 23/12, TLF 4000; **TMF 60 auf eigener Spur mit eigenem Tor** | Wachbüro, Aufenthalt mit Küche und Rutschstange, Lagezentrum, Sanitär, Umkleide Hauptamt (20 Doppelspinde) |
-| **Gegenüberflügel** | nur Hof-Zugang — die Außenseite grenzt ans Sandviertel, keine durchgehende Straße. **Zwölf Abrollbehälter in einer Reihe nebeneinander**, jeder einzeln anfahrbar, davor **WLF-K 2/65-1** und **WLF 2/65-2** am Tor | — |
-| **Linker Flügel** | ELW 2, GW-Wasserrettung, GW-Höhenrettung, GW-L in einem eigenen Block mit eigenem Tor; daneben, **getrennt mit eigenem Tor**, die **Rettungswache** in sieben Spuren, je maximal zwei Fahrzeuge hintereinander — Feuerwehr und Rettungsdienst können einander so nie blockieren | Schlafräume (rund 14 Plätze), eigener Aufenthalt mit Küche, Sanitär, Umkleide — komplett getrennt vom Feuerwehr-Bereich |
-| **Rechter Flügel** | Werkstätten, Schulungsräume, Büros und die frühere Wohnung des Hauptwarts, heute Umkleide der **75 Freiwilligen** | — |
-
-**Der Innenhof** ist Übungshof, Waschplatz und Schlauchpflege in einem — sechzig mal sechzig Meter, das größte umbaute Geviert der Stadt nach dem Domblock.
-
-**Das FLB** liegt im **Yachthafen**, drei Kilometer nördlich an der Landzunge.
-
----
-
-## 02 · Personalstruktur
-
-Bei 30.000 Einwohnern kleiner aufgestellt als Reetum.
-
-### Hauptamt
-
-**37 Hauptamtliche** — 36 in **zwei Abteilungen** (Abteilung 1: achtzehn, Abteilung 2: achtzehn), dazu der **A-Dienst außerhalb der Abteilungen**. Tagdienst **montags bis freitags, 8 bis 18 Uhr**.
-
-Davon täglich **zwei im Bootsdienst** am Yachthafen, die ihre Schicht auf dem FLB verbringen — dieselbe Regelung wie in Reetum.
-
-### Freiwillige Wehr
-
-**75 Aktive in drei Zügen** zu je 25. **Nachts hat ein Zug Bereitschaft**, im Wechsel; jeder Zug ist also jede dritte Nacht dran. Tagsüber kommt, wer kommt.
-
-**Ausnahme Sonderzug-Alarmierung:** Wird einer der vier Sonderzüge des Kreises alarmiert, gilt das **rund um die Uhr** — auch außerhalb des Tagdienstes. Wer die passende Zusatzqualifikation trägt, wird alarmiert, unabhängig vom normalen Dienstplan. *Siehe* [[Buch_der_Kreiswehren|Buch der Kreiswehren]], *Kapitel 9.*
-
-| Einheit | Stärke |
+| Feld | |
 |---|---|
-| Hauptamt | 37 |
-| Freiwillige Wehr | 75 |
-| Jugendfeuerwehr | 25 |
-| Ehrenabteilung | 35 |
+| **Träger** | die Stadt Nesborg |
+| **Finanzierung** | aus dem Haushalt der Stadt, Schutzausrüstung, Lehrgänge und ELW 2 vom Kreis |
+| **Zuständigkeitsgebiet** | die Stadt Nesborg, dazu überörtliche Hilfe und Sonderzüge im ganzen Kreis |
+| **Standorte** | Feuerwache Herrenstraße 2, Liegeplatz des Feuerlöschboots im Yachthafen |
+| **Personalstärke** | 37 Hauptamtliche, 75 Freiwillige, 25 in der Jugendfeuerwehr, 35 in der Ehrenabteilung |
+| **Fahrzeuge** | 12 Fahrzeuge und ein Boot, dazu 12 Abrollbehälter |
+| **Gründung** | beim Wiederaufbau nach dem Brand von 1683 |
+| **Leitung** | Wehrführerin Kirsten Dircksen, hauptamtliche Wache Carsten Kaltenbach |
+| **Funkkennung** | 2 |
+
+### Wer bezahlt
+
+**Die Stadt** bezahlt das Hauptamt, die Wache, ihre Fahrzeuge, das Löschboot und das Gerät aus dem eigenen Haushalt. Sie beschafft und gestaltet die Fahrzeuge selbst. Große Anschaffungen beschließt der Stadtrat, vorher muss Bernd Kollmorgen von der Kämmerei mitgehen. Über Kleineres entscheiden Kirsten Dircksen und Carsten Kaltenbach zusammen.
+
+**Der Kreis** bezahlt die Schutzausrüstung, die Lehrgänge und den ELW 2.
+
+**Der Feuerwehrverein** kauft, was die öffentliche Hand nicht bezahlt, richtet die Feste aus und betreut die Ehemaligen.
+
+---
+
+## 2 · Geschichte
+
+**Nach 1683 · Gründung.** Nach dem großen Brand entsteht beim Wiederaufbau die Wehr. Ihr erstes Spritzenhaus steht am Domplatz.
+
+**1911 · Neue Wache.** An der Herrenstraße ersetzt ein Backsteinbau um einen Innenhof das Spritzenhaus. Er ist seither dreimal erweitert worden.
+
+**Was das bedeutet:** Die Wache steht neben der einzigen Brücke, über die schwere Fahrzeuge auf die Domhalbinsel kommen.
+
+**1998 · Neue Halle.** Piet Hinrichs, heute der Dienstälteste seiner Abteilung, war beim Bau schon dabei.
+
+**Zuletzt · Fahrzeugtausch mit Reetum.** Das WLF des Landes geht nach Reetum, in Nesborg stehen seitdem zwei Wechsellader von MAN.
+
+Die alten Fahrzeuge und die erste Handdruckspritze stehen im Brand- und Feuerwehrmuseum. Es steht im [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]].
+
+---
+
+## 3 · Struktur
+
+### Gliederung
+
+| Teil | Stärke | Dienst |
+|---|---|---|
+| **Hauptamt** | 37: zwei Abteilungen zu je 18, dazu der A-Dienst | Montag bis Freitag, 8 bis 18 Uhr |
+| **Freiwillige Wehr** | 75 in drei Zügen zu je 25, je Zug ein Zugführer und zwei Gruppenführer | nachts ein Zug in Bereitschaft, tagsüber, wer kann |
+
+**Die beiden Abteilungen wechseln sich wochenweise ab.** Abteilung 1 hat Dienst in geraden Kalenderwochen, Abteilung 2 in ungeraden. Nachts und am Wochenende übernimmt die Freiwillige Wehr.
+
+**Nachts hat ein Zug Bereitschaft**, im Wechsel, jeder Zug ist also jede dritte Nacht dran.
+
+**Ausnahme Sonderzug:** Wird einer der vier Sonderzüge des Kreises alarmiert, gilt das rund um die Uhr. Alarmiert wird, wer die passende Zusatzqualifikation trägt, unabhängig vom Dienstplan. Die Züge stehen im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], Kapitel 9.
+
+### Führung und Vertretung
+
+| Rolle | Wer | Aufgabe | Vertretung |
+|---|---|---|---|
+| **Wehrführerin** | Kirsten Dircksen | führt die Freiwillige Wehr | Bernd Matthiesen, Zugführer von Zug 1 |
+| **A-Dienst** | Carsten Kaltenbach | leitet den Tagdienst, bei größeren Schadenslagen gestaffelt dabei | der B-Dienst der Abteilung, die gerade Dienst hat |
+| **B-Dienst, Abteilung 1** | Maren Sühlbeck und Lennart Seifert im Wechsel | Einsatzleiter im ELW, teilt jede Schicht die Besetzung ein | einander |
+| **B-Dienst, Abteilung 2** | Torsten Rademacher | wie Abteilung 1 | Anke Tychsen |
+
+Übernimmt ein B-Dienst für Carsten Kaltenbach, rückt seine eigene Vertretung auf den ELW nach.
+
+**Zwei B-Dienste in Abteilung 1.** Maren Sühlbeck und Lennart Seifert wechseln sich je Dienstwoche der Abteilung ab. Hat er B-Dienst, ist sie automatisch Gruppenführerin. Hat sie B-Dienst, nimmt er, was er kriegt: Gruppenführer, Maschinist, Trupp oder das WLF-K.
+
+**Klaas Wiechert (49)**, Amtsleiter Ordnung und Bürgeramt, ist bei der Stadt für den Katastrophenschutz zuständig. Als BvE kommt er bei größeren Lagen gestaffelt dazu.
+
+| Zug | Zugführung | Gruppenführung |
+|---|---|---|
+| **Zug 1** | Bernd Matthiesen | Katharina Reeder, Ole Skov |
+| **Zug 2** | Kirsten-Elke Vollrath | Marco Deichmann, Trine Poulsen |
+| **Zug 3** | Piet Wandschneider | Kirsten-Sara Vestergaard, Kjell Solberg |
 
 ### Grundsatz zur Besetzung
 
-Wie in Reetum: Die **Rollen werden jede Schicht neu** vom Wachabteilungsführer eingeteilt. Außerhalb der Führungsgruppe gibt es keine festen Fahrzeuge und keine festen Funktionen.
+Wie in Reetum teilt der Wachabteilungsführer die Rollen **jede Schicht neu** ein. Außerhalb der Führungsgruppe gibt es keine festen Fahrzeuge und keine festen Funktionen.
+
+**Das FLB** fahren zwei Hauptamtliche, die ihre Schicht am Yachthafen verbringen. Reicht das nicht, ergänzt die Freiwillige Wehr. Je Abteilung haben vier die Bootsausbildung, so muss nie derselbe zweimal hintereinander.
+
+**Der TMF 60** braucht eine eigene Ausbildung, je Abteilung haben sie zwei.
+
+**Eine Kranausbildung gibt es hier nicht.** Der Ladekran am WLF-K gehört zur Fahrzeugausstattung, den bedienen alle. Die Kranausbildung in Reetum gilt dem Feuerwehrkran.
+
+### Woraus sich die Stärke ergibt
+
+Gerechnet wird mit der **Mindestbesetzung**, nicht mit den Sitzplätzen.
+
+| Posten je Diensttag | Kräfte |
+|---|---|
+| ELW 1 | 2 |
+| LF 20 KatS | 6 |
+| TLF 4000 | 2 |
+| Drehleiter | 2 |
+| Bootsdienst auf dem FLB | 2 |
+| Springer für WLF-K, TMF 60 und die Gerätewagen | 2 |
+| **Zusammen** | **16** |
+| Ausfallreserve für Urlaub, Krankheit und Lehrgänge | 2 |
+| **Je Abteilung** | **18** |
+
+Der Löschzug fährt immer vollständig aus. Alles darüber hinaus trägt die Freiwillige Wehr, nachts der Bereitschaftszug.
 
 ---
 
-## 03 · Fuhrpark
+## 4 · Standorte
 
-Elf Fahrzeuge und ein Boot. Ortskennzahl **2**, Kennung nach dem Muster **2/Typzahl-Nummer**.
+### Feuerwache an der Herrenstraße
 
-**Schwerpunkt Katastrophenschutz:** mehr Löschwasser als Reetum, dazu das LF 20 KatS und der ELW 2. Reetum deckt schwere Unfälle, Industrie und Schiffsunglücke ab.
+Die Wache (N-13) steht Herrenstraße 2 im Sandviertel, auf der Wasserseite neben der Herrenbrücke. Vier Flügel umschließen einen Innenhof von sechzig mal sechzig Metern, das größte umbaute Geviert der Stadt nach dem Domblock. Raum für Raum beschreibt sie das [[Wachbuch_Feuerwache_Nesborg|Wachbuch Feuerwache Nesborg]], das Gebäude von außen der [[Gebaeudefuehrer_der_Lundharde|Gebäudeführer]].
 
-**Warum eine Hubrettungsbühne neben der Drehleiter?** Die DLA(K) leistet 23 m bei 12 m Ausladung. Der **Bronto** geht **senkrecht bis 60 m** und erreicht damit als einziges Fahrzeug des Kreises die Türme des Doms und die Obergeschosse, an die keine Leiter kommt. Dazu 10,5 m unter Flur — für Kanal, Hafenbecken und Böschungen.
+Zeichnungen: [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Nesborg_Lageplan.svg|Lageplan]] · [[10 Welten/Lundharde/Plaene/Feuerwehr/Feuerwache_Nesborg_Gruendrisse.svg|Grundrisse]]
+
+**Der Straßenflügel** hat fünf Spuren mit Toren zur Straße und zum Hof.
+
+| Stellplatz | Fahrzeug |
+|---|---|
+| **1** | ELW 1 |
+| **2** | LF 20 KatS |
+| **3** | DLA(K) 23/12 |
+| **4** | TLF 4000 |
+| **5** | TMF 60, eigene Spur |
+
+| Flügel | Erdgeschoss | Obergeschoss |
+|---|---|---|
+| **Straßenflügel** | die fünf Stellplätze, daneben die Durchfahrt zum Hof | Wachbüro, Aufenthaltsraum mit Küche und Rutschstange, Lagezentrum, Sanitär, Umkleide des Hauptamts |
+| **Gegenüberflügel** | zwölf Abrollbehälter nebeneinander, WLF-K und WLF, ganz außen der geländegängige ELW 1; Tore nur zum Hof | keines |
+| **Linker Flügel** | ELW 2, GW-Wasserrettung, GW-Höhenrettung und GW-L mit eigenem Tor; daneben die Rettungswache mit eigenem Tor | Räume des Rettungsdienstes |
+| **Rechter Flügel** | Werkstätten mit Schlauchpflege, Schulungsräume, Büros und in der früheren Wohnung des Hauptwarts die Umkleide der Freiwilligen | keines |
+
+**Im Innenhof** wird geübt, in der Mitte steht der Übungsturm. Gewaschen werden die Fahrzeuge an ihren Stellplätzen.
+
+**Was das bedeutet:** Feuerwehr und Rettungsdienst haben getrennte Tore und können einander nie blockieren.
+
+### Liegeplatz im Yachthafen
+
+Das FLB liegt drei Kilometer nördlich an der Landzunge.
+
+---
+
+## 5 · Ausstattung
+
+Die Kennungen beginnen mit der **2**. **Besatzung** ist die Zahl der Plätze auf dem Fahrzeug, nicht die Einsatzbesetzung.
+
+### Fahrzeuge
 
 | Kennung | Typ | Fahrgestell | Aufbau | Besatzung | Beladung und Technik |
 |---|---|---|---|---|---|
@@ -85,7 +174,7 @@ Elf Fahrzeuge und ein Boot. Ortskennzahl **2**, Kennung nach dem Muster **2/Typz
 
 ### Abrollbehälter
 
-Zwölf Stück. Kennung nach dem Muster **2/AB-**. Getragen vom **WLF-K 2/65-1**; der **AB-Wasser** fährt vorzugsweise auf dem **WLF 2/65-2**.
+Zwölf Stück. Kennung nach dem Muster **2/AB-**. Getragen vom **WLF-K 2/65-1**, der **AB-Wasser** fährt vorzugsweise auf dem **WLF 2/65-2**.
 
 | Kennung | Abrollbehälter | Inhalt in Stichworten |
 |---|---|---|
@@ -110,34 +199,77 @@ Zwölf Stück. Kennung nach dem Muster **2/AB-**. Getragen vom **WLF-K 2/65-1**;
 
 *Die vollständige Typenliste steht in [[Fahrzeugverteilung_der_Lundharde|Fahrzeugverteilung]].*
 
+### Warum genau diese Ausstattung
+
+Nesborgs Schwerpunkt ist der **Katastrophenschutz**: mehr Löschwasser als Reetum, dazu das LF 20 KatS und der ELW 2. Reetum deckt schwere Unfälle, Industrie und Schiffsunglücke ab.
+
+| Fahrzeug | Warum |
+|---|---|
+| **TMF 60** | Die Drehleiter leistet 23 m bei 12 m Ausladung. Die Bühne geht senkrecht bis 60 m, höher kommt kein Fahrzeug des Kreises. Am Dom reicht das für Dach und Fassade, nicht bis zu den Turmspitzen. Unter Flur kommt sie 10,5 m tief, für Kanal, Hafenbecken und Böschungen |
+| **AB Rüst** | ersetzt das Rüstfahrzeug, das Nesborg nicht hat |
+| **WLF** | trägt den AB-Wasser, damit der WLF-K für den AB Rüst frei bleibt |
+| **FLB** | Das Reetumer Boot, das LB 40 des Hafens in Norderhavn und die Seenotretter auf Bakenoog brauchen alle zu lange bis hierher. Was auf dem nördlichen See passiert, muss Nesborg selbst können |
+
 ---
 
-## 04 · Das Personal
+## 6 · Personal
 
-### Führungsdienste
+37 Hauptamtliche und 75 Freiwillige sind benannt, ihre Porträts stehen im [[Personenband_Feuerwehr_Nesborg|Personenband Feuerwehr Nesborg]].
 
-**Kirsten Dircksen (47), Wehrführerin.** Klein, kaum über eins sechzig, und in voller Montur von hinten nicht von den Jüngsten zu unterscheiden. Kam mit vierzehn über die Jugendfeuerwehr und ist seither nicht weg. Verheiratet mit einem Kollegen aus Reetum, den sie auf einem Lehrgang kennengelernt hat; die beiden sehen sich unter der Woche kaum. Ungeduldig, redet schnell, fällt Leuten ins Wort. Geht bei größeren Einsätzen mit hinein, statt draußen zu stehen — was der Kreisbrandmeister ihr zweimal schriftlich untersagt hat.
+**Die Züge sind bunt gemischt**, durch alle Schichten, Altersgruppen, Berufe und Viertel.
 
-**Carsten Kaltenbach (51), A-Dienst, Leiter des Tagdienstes.** Schwer, breit, ein Gesicht, das immer leicht gerötet ist. Kam aus Hamburg, wollte drei Jahre bleiben, ist im neunzehnten. Geschieden, eine erwachsene Tochter in Kiel, die er zu selten sieht und das auch sagt. Sarkastisch bis an die Grenze, weich darunter. Rechnet gern vor, dass die Nesborger Wehr älter sei als jede andere im Land, und liegt damit meistens daneben.
+| Zug | harter Kern | erweiterter Kern | loser Kern | gesamt |
+|---|---|---|---|---|
+| Zug 1 | 10 | 9 | 6 | 25 |
+| Zug 2 | 10 | 9 | 6 | 25 |
+| Zug 3 | 10 | 9 | 6 | 25 |
+| **Summe** | **30** | **27** | **18** | **75** |
 
-**BvE: Klaas Wiechert (49)**, Amtsleiter Ordnung und Bürgeramt und damit im Stadtrat. Zuständig für den Katastrophenschutz, bei größeren Lagen gestaffelt dabei.
+Der **harte Kern** ist immer da. Der **erweiterte Kern** kommt, wenn Zeit ist, und ist bei allen Übungen dabei. Der **lose Kern** ist mal da, mal nicht.
 
-**Die beiden Abteilungen wechseln sich wochenweise ab** — Abteilung 1 hat Dienst in geraden Kalenderwochen, Abteilung 2 in ungeraden.
+### Wer oft fehlt
 
-**Zwei B-Dienste in Abteilung 1.** Maren Sühlbeck und Lennart Seifert wechseln sich **pro Dienstwoche der Abteilung** ab — die eine gerade Kalenderwoche sie, die nächste er. Hat Lennart B-Dienst, ist Sühlbeck **automatisch Gruppenführerin**. Hat Sühlbeck B-Dienst, **nimmt Lennart, was er kriegt** — Gruppenführer, Maschinist, Trupp oder das WLF-K.
+| Wer | Zug | Grund |
+|---|---|---|
+| Jan Meints | Zug 1 | meldet sich nur bei Bränden |
+| Sina Lundgreen | Zug 1 | kommt außerhalb der Saison |
+| Dirk Böhm | Zug 1 | fehlt oft, entschuldigt sich immer |
+| Nils Tammen | Zug 2 | studiert in Reetum, am Wochenende immer da |
+| Sören Vestergaard | Zug 2 | kommt selten |
+| Frieda Knudsen | Zug 2 | Schichtdienst |
+| Ute Emmerlev | Zug 3 | kommt zu allen Übungen, selten zu Einsätzen |
+| Karl-Jürgen Skov | Zug 3 | Fährmann, kommt unregelmäßig |
 
-**Ein B-Dienst in Abteilung 2.** Fällt Torsten Rademacher aus, übernimmt **Anke Tychsen** mit ihrer Zugführerqualifikation den B-Dienst.
-Montag bis Freitag, 8 bis 18 Uhr; nachts und am Wochenende übernimmt die Freiwillige Wehr.
+Eike Ozols arbeitet zu Hause und ist tagsüber verfügbar wie kaum jemand sonst. Wiebke Ahlmann kommt nach der Mittagsschicht und ist nachmittags die Zuverlässigste ihres Zuges.
 
-### Grundsatz zur Besetzung
+### Besondere Aufgaben
 
-Wie in Reetum teilt der Wachabteilungsführer die Rollen **jede Schicht neu** ein. Außerhalb der Führungsgruppe gibt es keine festen Fahrzeuge.
+| Aufgabe | Wer |
+|---|---|
+| **Gerätewarte der Freiwilligen Wehr** | Ingo Tammen, Rolf Zimmermann, Werner Lütsen |
+| **Jugendwartin** | Lene Bargum |
+| **Schlauchpflege und Werkstatt** | Hans-Hauke Ozols-Madsen |
+| **Stromerzeuger, Licht und Akkus** | Elena Garding |
+| **Einweisung an der Hubrettungsbühne** | Svenja Ockholm, Lukas Dahmen |
+| **Erste-Hilfe-Ausbildung in Zug 1** | Katharina Reeder |
 
-**Das FLB wird von zwei Hauptamtlichen gefahren**, die ihre Schicht am Yachthafen verbringen. Reicht das nicht, ergänzt die Freiwillige Wehr. Weil Nesborg am See liegt, haben **vier je Abteilung** die Bootsausbildung — so muss nie derselbe zweimal hintereinander.
+---
 
-**Eine Kranausbildung gibt es hier nicht:** Der Ladekran am WLF-K gehört zur Fahrzeugausstattung, den fahren und bedienen alle. Die Kranausbildung in Reetum gilt dem Feuerwehrkran.
+## 7 · Qualifikationen und Ausbildungswege
 
-### Qualifikationen nach FwDV 2
+Die Lehrgänge und ihre Dauer nach FwDV 2 stehen im [[Feuerwehrleitfaden_der_Lundharde|Feuerwehrleitfaden]], Kapitel 1. **AGT** steht für Atemschutzgeräteträger.
+
+### Wo ausgebildet wird
+
+| Lehrgang | Ort |
+|---|---|
+| **Truppmann Teil 2** | im Übungsdienst der eigenen Wehr |
+| **Alles, was nicht an die Landesfeuerwehrschule muss** | auf der eigenen Wache |
+| **Alles, was dorthin muss** | Landesfeuerwehrschule, außerhalb des Kreises |
+
+Auch Osterlund und Sandhörn schicken ihre Leute zu den Lehrgängen auf die Nesborger Wache.
+
+### Hauptamt
 
 **Jede hauptamtliche Kraft hat nach abgeschlossener Ausbildung Truppführer, Atemschutzgeräteträger, Maschinist und Sprechfunker** — ausgenommen sind Anwärter in der Grundausbildung und Kräfte, die einen dieser Lehrgänge gerade machen. Dazu kommt für jede und jeden eine Zusatzqualifikation für einen der vier Sonderzüge des Kreises — nach Zivilberuf, oder wo bereits eine Zusatzqualifikation wie Bühne oder Boot vorhanden ist, daraus abgeleitet.
 
@@ -183,219 +315,13 @@ Wie in Reetum teilt der Wachabteilungsführer die Rollen **jede Schicht neu** ei
 | Rudi Tondern | Gefahrstoffzug | Messtechnik |
 | Jakob Uphusen, Anwärter | — | noch in der Grundausbildung |
 
-### Abteilung 1
+### Freiwillige Wehr
 
-**Maren Sühlbeck (40), B-Dienst. Seit 2012 dabei, 14 Jahre, Colsman AL·EX 015.** Sehr groß, schlaksig, trägt seit dem Bandscheibenvorfall eine auffällige Haltung. Alleinstehend, drei Katzen, kein Bedarf an mehr. Freundlich im Ton, unbeugsam in der Sache. Die Einteilung für die kommende Schicht hängt bei ihr schon am Abend vorher aus.
+Anders als im Hauptamt braucht niemand eine Zusatzqualifikation für einen der vier Sonderzüge. Wo der Beruf es hergibt, ist sie trotzdem vermerkt.
 
-**Jörn Ketelsen-Sievertsen (46), Gruppenführer mit Zugführerqualifikation. Seit 2009 dabei, 17 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Kräftig, kurzer Nacken, geht wie jemand, der Gewichte hebt. Verheiratet mit einer Zahnärztin, ein Sohn im Studium. Spricht wenig und dann sehr genau. Der, den Sühlbeck vorschickt, wenn es kompliziert wird.
+**Truppmann 1 und 2** sind die Grundausbildung, **Truppführer** kommt mit der Erfahrung dazu. Atemschutz tragen 42 der 75 Freiwilligen.
 
-**Svenja Ockholm (34), Gruppenführerin · Bühne. Seit 2016 dabei, 10 Jahre, Colsman AL·EX 015.** Mittelgroß, sportlich, kurzes dunkles Haar. Alleinerziehend, Tochter sieben, Betreuung über Simone Wandschneider im Sandviertel. Fährt den Bronto lieber als alles andere und hat die Einweisung der ganzen Abteilung übernommen.
-
-**Anders Erichsen (52) · Boot. Seit 2014 dabei, 12 Jahre, Colsman AL·EX 015.** Groß, schwer, langsam, weißblonder Bart. Verheiratet, drei erwachsene Kinder, wohnt im Sülzviertel. War fünfzehn Jahre auf Frachtern und ist der Einzige der Abteilung mit Schiffsführerpatent.
-
-**Nina Böttger (29) · Boot. Seit 2020 dabei, 6 Jahre, Colsman AL·EX 015.** Klein, sehnig, ständig in Bewegung. Ledig, wohnt auf der Halbinsel zur Untermiete. Schwimmt im Verein, taucht privat, hat sich für die Bootsausbildung beworben, bevor jemand sie fragte.
-
-**Ulrike Everts (45) · Boot. Seit 2013 dabei, 13 Jahre, Colsman AL·EX 015.** Zierlich, graue Strähne im dunklen Haar, sehr leise Stimme. Geschieden von Sönke Everts' jüngerem Bruder, Tochter fünfzehn. Zuständig für Atemschutzwerkstatt und Gerätepflege, kennt jedes Gerät an der Nummer — und ist auf dem Boot die Ruhigste.
-
-**Piet Hinrichs (55) · Boot. Seit 1998 dabei, 28 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Untersetzt, kahl, gelassen. Verwitwet, wohnt allein im Marktviertel. Dienstältester der Abteilung, war beim Bau der neuen Halle 1998 dabei. Fährt Bootsdienst am liebsten im Winter, wenn niemand sonst will.
-
-**Kai Grothmann (38). Seit 2015 dabei, 11 Jahre, Colsman AL·EX 015.** Mittelgroß, breite Hände, Bruder des Bäckers am Markt. Verheiratet, zwei Kinder. Fährt am liebsten den WLF und lädt die Behälter, als wäre es Backwerk — langsam, gleichmäßig, ohne Hektik. Kann jeder, macht keiner so gern wie er.
-
-**Tjark Boyens (26). Seit 2023 dabei, 3 Jahre, Dräger HPS SafeGuard.** Sehr groß, schmal, immer hungrig. Ledig, wohnt bei den Eltern in Frederikskoog und pendelt. War Jüngster der Abteilung, bis Thea Kollmar kam; macht gerade den Maschinistenlehrgang.
-
-**Ines Mehrens (41). Seit 2015 dabei, 11 Jahre, Quereinstieg mit 30, Colsman AL·EX 015.** Mittelgroß, kräftig, rotblond. Verheiratet mit einem Fischer, zwei Kinder. Kam mit dreißig als Quereinsteigerin, hat vorher im Kurbetrieb gearbeitet und kennt jedes Haus am Park von innen.
-
-**Hellen Schröter (44), Gruppenführerin. Seit 2012 dabei, 14 Jahre, Colsman AL·EX 015.** Mittelgroß, kräftig, graublonde Locken, die sie unter dem Helm nie ganz bändigt. Verheiratet, zwei Töchter im Grundschulalter. War vorher Chemielaborantin in einem Prüflabor und führt, wie sie früher Proben angesetzt hat: erst lesen, dann laut sagen, dann entscheiden. Muss beim Gefahrgut als Einzige der Abteilung nicht nachschlagen.
-
-**Steffen Holst (48). Seit 2008 dabei, 18 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Groß, hager, Hände, die nie ganz sauber werden. Geschieden, lebt mit seiner Partnerin im Sülzviertel. Gelernter Kfz-Mechatroniker — springt eine Pumpe nicht an, holt man ihn, bevor man die Werkstatt anruft. Redet über Motoren wie andere über Fußball.
-
-**Annette Schuster (51). Seit 2004 dabei, 22 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Klein, stämmig, kurzes graues Haar. Verheiratet, zwei erwachsene Söhne. Führt die Kleiderkammer und die PSA-Ausgabe und weiß von jeder Jacke, wer sie zuletzt nicht gewaschen hat. Nach Hinrichs die Dienstälteste; nimmt Neue beiseite, bevor Sühlbeck es tun muss.
-
-**Patrick Lehmann (36). Seit 2014 dabei, 12 Jahre, Colsman AL·EX 015.** Breit, kurz geschorenes Haar, eine Narbe am Kinn von einem Stechbeitel. In einer Beziehung, keine Kinder. Gelernter Zimmermann — beim Abstützen der, der misst, bevor er schneidet, und zweimal misst, wenn jemand drängt. Baut seit zwei Jahren an einem Regal für die Wachküche.
-
-**Lukas Dahmen (33) · Bühne. Seit 2017 dabei, 9 Jahre, Colsman AL·EX 015.** Mittelgroß, drahtig, ohne jede Höhenangst. Ledig, klettert in der Freizeit. Hat die Bühnenausbildung gemacht, weil Ockholm nicht allein am Bronto hängen wollte; die beiden teilen sich seither die Einweisungen.
-
-**Christin Garvers (31). Seit 2019 dabei, 7 Jahre, Colsman AL·EX 015.** Groß, kräftig, dunkelblonder Pferdeschwanz, lautes Lachen. Verlobt. Stammt aus Frederikskoog, kennt den Schüttgutliegeplatz aus Kindertagen und pendelt wie Boyens — die beiden teilen sich an manchen Tagen die Fahrt.
-
-**Thea Kollmar (18), Brandmeisteranwärterin. Seit August 2026 dabei, erst einen Monat, Dräger HPS SafeGuard.** Klein und zierlich, noch kleiner als die Wehrführerin, und wird deshalb ständig unterschätzt — wer ihr den schweren Schlauch nicht zutraut, merkt es spätestens beim zweiten. Wohnt bei den Eltern im Marktviertel. Kommt aus dem Rettungsdienst: FSJ beim DRK auf der Rettungswache im linken Flügel, dort Rettungssanitäterin geworden, dann über den Hof gewechselt. Brennt für Führungsaufgaben, fragt Sühlbeck nach jeder Einteilung, warum sie so ist, und schreibt die Antworten auf. Noch ohne Truppführer, Maschinist und Sonderzug.
-
-*Bühne: Ockholm, Dahmen · Boot: Erichsen, Böttger, Everts, Hinrichs · Anwärterin: Kollmar*
-
-**Lennart Seifert (27), B-Dienst. Seit 2021 dabei, 5 Jahre, Dräger HPS SafeGuard.** Kompakt, athletisch, Slick-Back-Haar, schwarze Browline-Brille, Tattoo-Sleeve am rechten Arm. Wohnt in Sandhörn, in Beziehung mit Elodie. Spezialisiert auf das WLF-K als Maschinist — übernimmt es zusätzlich zur eigenen Schicht, sobald ein Sonderzug-Einsatz es braucht. *Kurzprofil: [[Freundeskreis_um_Walls_of_Seven|Freundeskreis um Walls of Seven]].*
-
-### Abteilung 2
-
-**Torsten Rademacher (44), B-Dienst. Seit 2010 dabei, 16 Jahre, Colsman AL·EX 015.** Unauffällig in allem — mittlere Größe, mittlere Statur, ein Gesicht, das man sich schlecht merkt. Verheiratet, vier Kinder zwischen sechs und siebzehn, das Haus immer voll. Spricht langsam und entscheidet schnell; im Funk klingt das, als überlege er noch, wenn der Befehl längst gefallen ist.
-
-**Anke Tychsen (49), Gruppenführerin mit Zugführerqualifikation. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Groß, hager, silbergraues Haar sehr kurz. Verheiratet, zwei erwachsene Töchter, beide weggezogen. Hat die Einsatzplanung für Großlagen aufgebaut und arbeitet mit Wiechert an der Katastrophenschutzplanung des Kreises. Vertritt Rademacher im B-Dienst, wenn er ausfällt.
-
-**Lars Hamkens (36), Gruppenführer · Bühne. Seit 2015 dabei, 11 Jahre, Colsman AL·EX 015.** Kräftig, Vollbart, Unterarme voller Narben von früher als Dachdecker. Verheiratet, ein Kind. Kennt jedes Dach der Altstadt von oben und weiß beim Anfahren schon, wo der Bronto stehen muss.
-
-**Sönke Everts (57) · Boot. Seit 2001 dabei, 25 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Untersetzt, sonnengegerbt, Hände wie Leder. Verwitwet, wohnt am Stintmarkt. Ulrike Everts aus Abteilung 1 war mit seinem jüngeren Bruder verheiratet; seit der Scheidung grüßen sich die beiden über den Hof freundlich. Schiffsführerpatent, war früher bei der Fähre. Der Einzige, der das FLB auch bei Nebel hinausfährt.
-
-**Janne Knudsen (31) · Boot. Seit 2020 dabei, 6 Jahre, Colsman AL·EX 015.** Mittelgroß, athletisch, hellblond. Dänin, kam vor sechs Jahren, ledig. Segelt Regatta im Segelclub und hat die Bootsausbildung mitgebracht statt gemacht.
-
-**Ole-Erik Ockholm (43) · Boot. Seit 2010 dabei, 16 Jahre, Colsman AL·EX 015.** Groß, ruhig, dünnes Haar. Bruder von Svenja aus Abteilung 1, verheiratet, drei Kinder. Der Einzige in der Wehr, der beide Abteilungen von innen kennt, weil er vor fünf Jahren gewechselt hat.
-
-**Signe Ahlmann (28) · Boot. Seit 2020 dabei, 6 Jahre, Colsman AL·EX 015.** Klein, drahtig, sehr direkt. Ledig, wohnt im Sülzviertel. Kam über die Jugendfeuerwehr, ist die Jüngste mit Bootsausbildung und die Erste am Steg, wenn es losgeht.
-
-**Hans-Hauke Ozols-Madsen (50). Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Mittelgroß, kompakt, kurzer grauer Bart. Auf der Halbinsel aufgewachsen, verheiratet mit einer Lettin — den Doppelnamen tragen beide —, ein Sohn. Zuständig für Schlauchpflege und Werkstatt, hält den Innenhof in Ordnung wie einen Garten.
-
-**Britta Momsen (39). Seit 2014 dabei, 12 Jahre, Colsman AL·EX 015.** Groß, sportlich, dunkles Haar zum Zopf. Verheiratet mit einer Lehrerin, keine Kinder. Macht die Brandschutzerziehung an den Schulen und Kindergärten der Stadt.
-
-**Bernd-Dieter Bargum (24). Seit 2023 dabei, 3 Jahre, Dräger HPS SafeGuard.** Schmal, sehr fit, Sommersprossen. Ledig, wohnt bei den Eltern im Marktviertel. War Jüngster der Abteilung, bis Jakob Uphusen kam; bester Atemschutzträger, still bis zum Einsatzbefehl.
-
-**Judith Langenhorn (46), Gruppenführerin. Seit 2011 dabei, 15 Jahre, Colsman AL·EX 015.** Groß, breitschultrig, dunkles Haar mit grauem Ansatz, den sie nicht färbt. Verheiratet, ein Sohn in der Ausbildung. War vorher Fachkraft für Abwassertechnik und kennt Ölsperren, Siele und Pumpwerke von innen. Führt knapp und laut, entschuldigt sich hinterher nie dafür, erklärt aber jedes Mal, warum.
-
-**Julian Oland (30) · Bühne. Seit 2018 dabei, 8 Jahre, Colsman AL·EX 015.** Schlank, lange Arme, Mütze auch im Sommer. Ledig, wohnt im Sandviertel. War Gerüstbauer, bevor ihm der Rücken riet, lieber in einem Korb nach oben zu fahren. Teilt sich die Bühne mit Hamkens, der ihm jedes Dach der Altstadt einzeln erklärt hat.
-
-**Hasso Reepschläger (42). Seit 2012 dabei, 14 Jahre, Colsman AL·EX 015.** Untersetzt, Glatze, Brandnarben vom Schweißen an beiden Handgelenken. Verheiratet, zwei Kinder. Gelernter Metallbauer — schneidet und schweißt, wo andere spreizen, und hat für die Werkstatt von Ozols-Madsen die halbe Einrichtung selbst gebaut.
-
-**Elena Garding (35). Seit 2016 dabei, 10 Jahre, Colsman AL·EX 015.** Mittelgroß, schmal, kurze dunkle Haare, immer ein Multimeter in der Beintasche. In einer Beziehung, keine Kinder. Elektronikerin; zuständig für Stromerzeuger, Licht und alles, was einen Akku hat. Lädt nachts Geräte, die tagsüber niemand vermisst hätte.
-
-**Karla Ostenfeld (27). Seit 2021 dabei, 5 Jahre, Dräger HPS SafeGuard.** Klein, kräftig, rotbraunes Haar zum Zopf. Ledig, wohnt im Sülzviertel. Industriemechanikerin, die das hydraulische Rettungsgerät zerlegen kann, bevor der Hersteller zurückruft. Schneller am Spreizer als die meisten Männer der Wache, und sagt das auch.
-
-**Eva Rantrum (41). Seit 2013 dabei, 13 Jahre, Colsman AL·EX 015.** Mittelgroß, rundes Gesicht, Lachfalten. Verheiratet, drei Kinder. Hat vorher im Hafen Gefahrgut ein- und ausgelagert und liest Gefahrzettel schneller als Namensschilder. Führt die Messgeräteliste der Abteilung.
-
-**Rudi Tondern (53). Seit 2003 dabei, 23 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Groß, leicht gebeugt, dichter grauer Schnauzer. Verheiratet, zwei erwachsene Kinder. Nach Sönke Everts der Dienstälteste. Ruhig bis zur Behäbigkeit, macht die Messtechnik und hat noch nie einen Wert geschätzt, den man messen kann.
-
-**Jakob Uphusen (21), Brandmeisteranwärter. Seit Juli 2026 dabei, zwei Monate, Dräger HPS SafeGuard.** Groß, schlaksig, Zahnspange bis vor einem Jahr. Wohnt in einer WG im Marktviertel. Gelernter Anlagenmechaniker, kam nach der Ausbildung direkt zur Wache. Macht alles, was man ihm sagt, sofort und gründlich — und fragt erst danach, ob es so gemeint war. Noch ohne Truppführer, Maschinist und Sonderzug.
-
-*Bühne: Hamkens, Oland · Boot: Everts, Knudsen, Ockholm, Ahlmann · Anwärter: Uphusen*
-
-
----
-
-## 05 · Die Freiwillige Wehr
-
-75 Aktive in **drei Zügen** zu je 25, je Zug ein Zugführer und zwei Gruppenführer. **Nachts hat ein Zug Bereitschaft**, im Wechsel — jeder Zug also jede dritte Nacht. Tagsüber kommt, wer kommt.
-
-**Übungsdienst, 18:30–22:00 Uhr, wöchentlich:** Zug 1 montags, Zug 2 mittwochs, Zug 3 freitags — überschneidet sich bewusst mit den Bereitschaftsnächten der Züge, was die Einsatzbereitschaft an diesen Abenden zusätzlich erhöht statt sie zu stören.
-
-Die Züge sind **bunt gemischt** durch alle Schichten, Altersgruppen, Berufe und Viertel.
-
-| Kreis | Umfang | Verfügbarkeit |
-|---|---|---|
-| **harter Kern** | 10 | immer da |
-| **erweiterter Kern** | 9 | kommt, wenn Zeit ist; bei allen Übungen dabei |
-| **loser Kern** | 6 | mal da, mal nicht |
-
-### Zug 1
-
-**Harter Kern**
-
-**Bernd Matthiesen (48), Zugführer. Seit 2008 dabei, 18 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Groß, schwer, langsam im Gehen und schnell im Kopf. Dachdeckermeister mit eigenem Betrieb im Sülzviertel, verheiratet, drei Kinder. Führt seit elf Jahren und hat noch nie die Stimme gehoben.
-
-**Katharina Reeder (37), Gruppenführerin. Seit 2015 dabei, 11 Jahre, Colsman AL·EX 015.** Mittelgroß, sportlich, dunkler Zopf. Apothekerin am Markt, verheiratet, zwei Kinder. Macht die Erste-Hilfe-Ausbildung des Zuges und wird bei jedem medizinischen Zweifel gefragt.
-
-**Ole Skov (42), Gruppenführer. Seit 2012 dabei, 14 Jahre, Colsman AL·EX 015.** Kräftig, blond, wortkarg. Fährmann, Bruder von Jonte am Anleger, geschieden. Kennt den See bei jedem Wetter und weiß, wann man nicht rausfährt.
-
-**Marlies Drewes (56). Seit 2006 dabei, 20 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Zierlich, weißes kurzes Haar, sehr aufrecht. Sekretärin im Bistum, verwitwet. Führt die Anwesenheitslisten seit zwanzig Jahren und weiß, wer wann zuletzt bei der Übung war.
-
-**Eike Ozols (34). Seit 2017 dabei, 9 Jahre, Colsman AL·EX 015.** Groß, schmal, Brille. Sohn von Frank aus der Ehrenabteilung, Softwareentwickler im Homeoffice, ledig. Deshalb tagsüber verfügbar wie kaum jemand sonst.
-
-**Anja Bredstedt (45). Seit 2013 dabei, 13 Jahre, Colsman AL·EX 015.** Kompakt, kräftig, Sommersprossen. Pflegerin im ambulanten Dienst, verheiratet, ein Kind. Fährt ohnehin den ganzen Tag durch die Stadt und ist oft als Erste da.
-
-**Thies Nickelsen (29). Seit 2019 dabei, 7 Jahre, Colsman AL·EX 015.** Mittelgroß, muskulös, kurzer Bart. Schlosser bei Erik Nickelsen, seinem Onkel, ledig. Schneidet und trennt, was sich nicht öffnen lässt.
-
-**Gesine Kramer (52). Seit 2008 dabei, 18 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Groß, hager, graue Locken. Lehrerin an der Gemeinschaftsschule, verheiratet, zwei erwachsene Kinder. Hat die Hälfte des Zuges als Schüler gehabt und wird trotzdem geduzt.
-
-**Bo Vestergaard (61). Seit 1991 dabei, 35 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Untersetzt, weißbärtig, gemütlich. Rentner, war Hafenarbeiter in Norderhavn, verwitwet. Ältester im harten Kern und der Einzige, der noch die alte Wache am Domplatz kennt.
-
-**Lene Bargum (26). Seit 2021 dabei, 5 Jahre, Colsman AL·EX 015.** Klein, drahtig, hellbraunes Haar. Schwester von Nis aus dem Hauptamt, Erzieherin, ledig. Kam über die Jugendfeuerwehr und bringt jetzt selbst welche mit.
-
-**Erweiterter Kern**
-
-Merle Kaiser (43), seit 2014, 12 Jahre, Colsman, Maschinistin, fährt jeden Weg zweimal, bevor sie ihn im Einsatz fährt · Kolja Vaher (31), seit 2019, 7 Jahre, Colsman, Atemschutz, Neffe des Fliesenlegers · Susanne Möller (38), seit 2016, 10 Jahre, Colsman, Funk, spricht sehr schnell · Ingo Tammen (54), seit 2007, 19 Jahre, Dräger SafeGuard, Sicherheitsbeauftragter, misst nach · Astrid Lütsen (47), seit 2012, 14 Jahre, Colsman, Verpflegung, kocht nur zwei Gerichte und beide gut · Hendrik Sörensen (33, seit 2018/8J, Colsman), Atemschutz, Enkel der Ladenbesitzerin · Janina Kask (29, seit 2021/5J, Colsman), Maschinistin, Estin, fährt am liebsten das TLF · Tomas Nowak (41, seit 2015/11J, Colsman), Atemschutz, arbeitet auf dem Bau und kommt in Arbeitskleidung · Milan Erichsen (24), seit 2024, 2 Jahre, Dräger SafeGuard, Atemschutz, Sohn des Bootsführers.
-
-**Loser Kern**
-
-Petra Wilhelmsen (50), immer freundlich · Jan Meints (36), meldet sich nur bei Bränden · Alina Ozols (27), begeistert bei Technik · Uwe Hansen (58), pünktlich und wortkarg · Sina Lundgreen (23), Tochter des Hoteliers, kommt außerhalb der Saison · Dirk Böhm (44), fehlt oft, entschuldigt sich immer.
-
-### Zug 2
-
-**Harter Kern**
-
-**Kirsten-Elke Vollrath (36), Zugführerin. Seit 2016 dabei, 10 Jahre, Colsman AL·EX 015.** Groß, sehr aufrecht, ruhige Stimme. Restauratorin an den Chorfenstern des Doms, ledig, wohnt im Grünen Weg. Die jüngste Zugführerin der Wehr und die einzige, die auf der Halbinsel wohnt — sie ist bei Alarm über die Brücke schneller als mancher aus dem Marktviertel.
-
-**Marco Deichmann (44), Gruppenführer. Seit 2012 dabei, 14 Jahre, Colsman AL·EX 015.** Untersetzt, kahl, laut. Bruder des Taxifahrers, Kfz-Meister im Sülzviertel, verheiratet, zwei Kinder. Hält die Fahrzeuge zwischen den Werkstattterminen am Laufen.
-
-**Trine Poulsen (39), Gruppenführerin. Seit 2015 dabei, 11 Jahre, Colsman AL·EX 015.** Mittelgroß, athletisch, hellblond. Dänin, Zahnärztin am Markt, verheiratet mit Jörn Ketelsen-Sievertsen aus dem Hauptamt — der zweite Fall in Nesborg, in dem beide Seiten unter einem Dach schlafen.
-
-**Torsten Kask (51). Seit 2009 dabei, 17 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Kräftig, grauer Bürstenschnitt. Este in zweiter Generation, Busfahrer bei den Stadtwerken, verheiratet, drei Kinder. Fährt alles, was Räder hat, und beschwert sich nie über die Uhrzeit.
-
-**Wiebke Ahlmann (30). Seit 2019 dabei, 7 Jahre, Colsman AL·EX 015.** Schmal, dunkles Haar zum Knoten, sehr schnell. Cousine von Delphine aus dem Chez Colette, Köchin im Kurhaus, ledig. Kommt nach der Mittagsschicht und ist deshalb nachmittags der zuverlässigste Mensch im Zug.
-
-**Henning Sandtoft (58). Seit 2004 dabei, 22 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Groß, hager, weiße Haare. Landwirt östlich der Stadt, verheiratet, zwei erwachsene Kinder. Bringt bei Flächenlagen sein Fassfahrzeug als Wasserwagen mit.
-
-**Melina Nowak (27). Seit 2020 dabei, 6 Jahre, Colsman AL·EX 015.** Klein, kompakt, tätowierte Unterarme. Krankenpflegerin im MVZ, ledig, wohnt im Sülzviertel. Trainiert Kraftsport und trägt Lasten, für die andere zu zweit brauchen.
-
-**Uwe Holmer (46). Seit 2011 dabei, 15 Jahre, Colsman AL·EX 015.** Mittelgroß, breit, Vollbart. Postbote, verheiratet, ein Kind. Kennt jede Adresse und jede Klingel der Stadt.
-
-**Nadine Frederiksen (43). Seit 2013 dabei, 13 Jahre, Colsman AL·EX 015.** Groß, sportlich, kurzes rotbraunes Haar. Grundschullehrerin an der Sandschule, verheiratet, zwei Kinder. Organisiert die Brandschutzerziehung gemeinsam mit Britta Momsen aus dem Hauptamt.
-
-**Nils Tammen (24). Seit 2022 dabei, 4 Jahre, Colsman AL·EX 015.** Sehr groß, schlaksig, ständig Kopfhörer. Student der Meerestechnik in Reetum, pendelt, wohnt bei den Eltern. Am Wochenende immer da, unter der Woche fast nie.
-
-**Erweiterter Kern**
-
-Sabine Ketelsen (49), seit 2011, 15 Jahre, Colsman, Verpflegung, Schwägerin des Hauptamtlichen · Bjarne Holm (35), seit 2017, 9 Jahre, Colsman, Atemschutz, Däne, arbeitet am Fähranleger · Karin Wester (52), seit 2008, 18 Jahre, Dräger SafeGuard, Funk, hört mit, auch wenn sie nicht dran ist · Sven-Otto Bredstedt (28), seit 2020, 6 Jahre, Colsman, Maschinist, Sohn der Pflegerin aus Zug 1 · Elin Solberg (33), seit 2018, 8 Jahre, Colsman, Atemschutz, Norwegerin, kam über den Segelclub · Rolf Zimmermann (55, seit 2010/16J, Colsman), Sicherheitsbeauftragter, hat vierzig Jahre auf Baustellen hinter sich · Maja Lütsen (26), seit 2021, 5 Jahre, Colsman, Atemschutz, Tochter der Verpflegerin aus Zug 1 · Jan-Dieter Kating (60), seit 1996, 30 Jahre, Dräger SafeGuard, Maschinist, fährt seit dreißig Jahren dieselbe Route zur Wache · Jonas Hattstedt (31, seit 2019/7J, Colsman), Atemschutz, arbeitet im Thermalbad.
-
-**Loser Kern**
-
-Anja Ketelsen (41), zuverlässig bei Übungen · Sören Vestergaard (37), Sohn des Ältesten, kommt selten · Pia Grothmann (25), Nichte des Bäckers, begeistert und noch unsicher · Hans-Heinz Wyker (53), meldet sich bei Wasserlagen · Frieda Knudsen (29), Schwester der Bootsfahrerin, fehlt oft wegen Schichtdienst · Klaas Emmerlev (48), immer freundlich, nie in Eile.
-
-### Zug 3
-
-**Harter Kern**
-
-**Piet Wandschneider (52), Zugführer. Seit 2011 dabei, 15 Jahre, Colsman AL·EX 015.** Groß, kräftig, ruhig. Schreinermeister, verheiratet mit der Tagesmutter aus dem Sandviertel, zwei Kinder. Führt seit sechs Jahren und kennt jeden im Zug seit dessen Eintritt.
-
-**Kirsten-Sara Vestergaard (35), Gruppenführerin. Seit 2015 dabei, 11 Jahre, Colsman AL·EX 015.** Mittelgroß, sportlich, kurzes blondes Haar. Enkelin des Ältesten aus Zug 1, Physiotherapeutin, ledig. Dritte Generation in der Wehr.
-
-**Kjell Solberg (41), Gruppenführer. Seit 2013 dabei, 13 Jahre, Colsman AL·EX 015.** Kräftig, rotblond, Vollbart. Norweger, Bootsbauer bei Jan-Otto Andresen, verheiratet, ein Kind. Wohnt auf der Halbinsel und ist der Zweite, der bei Alarm über die Brücke kommt.
-
-**Doro Wilkens (48). Seit 2011 dabei, 15 Jahre, Colsman AL·EX 015.** Kompakt, dunkles Haar, laute Stimme. Verkäuferin in Fockens Metzgerei, verheiratet, drei Kinder. Kennt das halbe Sülzviertel von der Theke.
-
-**Erik Hansen (57). Seit 2005 dabei, 21 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Untersetzt, weiße Haare, gemächlich. Hausmeister der Gemeinschaftsschule, verheiratet. Hat den Schlüssel zu jedem städtischen Gebäude im Süden.
-
-**Jana Momsen (32). Seit 2018 dabei, 8 Jahre, Colsman AL·EX 015.** Groß, schmal, Brille. Nichte von Gesa von der Halbinsel, Verwaltungsangestellte im Rathaus, ledig. Macht die Papiere des Zuges.
-
-**Tomasz Kowalski (44). Seit 2010 dabei, 16 Jahre, Colsman AL·EX 015.** Kräftig, kurzer Bart. Kam vor achtzehn Jahren aus Polen, Maurer, verheiratet, zwei Kinder. Weiß bei jedem Riss, ob ein Haus noch steht.
-
-**Franziska Bötticher (29). Seit 2020 dabei, 6 Jahre, Colsman AL·EX 015.** Mittelgroß, athletisch, Zopf. Tochter der Bäckereiverkäuferin, Zugbegleiterin bei der Bahn, ledig. Wechselt Schichten, um Bereitschaft zu übernehmen.
-
-**Ove Sandtoft (26). Seit 2021 dabei, 5 Jahre, Colsman AL·EX 015.** Groß, breit, sonnengebräunt. Sohn des Landwirts, arbeitet im elterlichen Betrieb, ledig. Fährt alles, was schwer ist.
-
-**Ilse Kating (63). Seit 1988 dabei, 38 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman.** Zierlich, weiße kurze Haare. Rentnerin, war Krankenschwester, verwitwet. Älteste Aktive der Wehr, macht Betreuung und Verpflegung bei Langzeitlagen.
-
-**Erweiterter Kern**
-
-Christopher Reeder (37), seit 2016, 10 Jahre, Colsman, Maschinist, Bruder der Apothekerin · Signe Holm (30), seit 2020, 6 Jahre, Colsman, Atemschutz, Dänin, arbeitet im Kurhaus · Werner Lütsen (56), seit 2007, 19 Jahre, Dräger SafeGuard, Sicherheitsbeauftragter, war Elektriker bei den Stadtwerken · Anneke Kowalski (25, seit 2022/4J, Colsman), Funk, Tochter des Maurers · Malte Wester (43, seit 2015/11J, Colsman), Atemschutz, arbeitet auf der Werft in Norderhavn · Kirsten Bargum (50, seit 2011/15J, Colsman), Verpflegung, kocht für die Freikirche und für die Wehr · Lasse Frederiksen (28), seit 2021, 5 Jahre, Colsman, Maschinist, fährt Rettungsdienst in Reetum · Britt Kating (34), seit 2018, 8 Jahre, Colsman, Atemschutz, Tochter des Maschinisten aus Zug 2 · Nis Ozols (22), seit 2025, 1 Jahre, Dräger SafeGuard, Atemschutz, jüngster Aktiver der Wehr.
-
-**Loser Kern**
-
-Ute Emmerlev (45), kommt zu allen Übungen, selten zu Einsätzen · Karl-Jürgen Skov (39), Fährmann wie sein Bruder, unregelmäßig · Nadja Wyker (31), meldet sich bei Unwetter · Holger Drewes (58), Sohn der Listenführerin, pflichtbewusst · Mia Nowak (24), begeistert, oft verhindert · Frank Hattstedt (49), zuverlässig und still.
-
-### Zusammensetzung
-
-| Zug | harter Kern | erweiterter Kern | loser Kern | gesamt |
-|---|---|---|---|---|
-| Zug 1 | 10 | 9 | 6 | 25 |
-| Zug 2 | 10 | 9 | 6 | 25 |
-| Zug 3 | 10 | 9 | 6 | 25 |
-| **Summe** | **30** | **27** | **18** | **75** |
-
-
-
----
-
-## 05a · Qualifikationen nach FwDV 2 — Freiwillige Wehr
-
-**Nicht an Sonderzüge gebunden** — anders als beim Hauptamt braucht keine freiwillige Kraft eine Zusatzqualifikation für einen der vier Sonderzüge. **Wo der Beruf es hergibt, wird sie trotzdem vermerkt.**
-
-**Truppmann 1 und 2** sind die Grundausbildung. **Truppführer** kommt mit Erfahrung dazu — bei Mitgliedern des harten und erweiterten Kerns in der Regel vorhanden, im losen Kern nur, wo Alter und Zugehörigkeitsdauer es plausibel machen.
-
-### Zug 1
+#### Zug 1
 
 | Name | Rolle | Truppqualifikation | AGT | Maschinist | Sonstiges | Sonderzug |
 |---|---|---|---|---|---|---|
@@ -425,7 +351,7 @@ Ute Emmerlev (45), kommt zu allen Übungen, selten zu Einsätzen · Karl-Jürgen
 | Sina Lundgreen (23) | los. Kern | Truppmann 1 | — | — | | |
 | Dirk Böhm (44) | los. Kern | Truppführer | — | — | | |
 
-### Zug 2
+#### Zug 2
 
 | Name | Rolle | Truppqualifikation | AGT | Maschinist | Sonstiges | Sonderzug |
 |---|---|---|---|---|---|---|
@@ -455,7 +381,7 @@ Ute Emmerlev (45), kommt zu allen Übungen, selten zu Einsätzen · Karl-Jürgen
 | Frieda Knudsen (29) | los. Kern | Truppmann 2 | — | — | | |
 | Klaas Emmerlev (48) | los. Kern | Truppführer | — | — | | |
 
-### Zug 3
+#### Zug 3
 
 | Name | Rolle | Truppqualifikation | AGT | Maschinist | Sonstiges | Sonderzug |
 |---|---|---|---|---|---|---|
@@ -487,7 +413,19 @@ Ute Emmerlev (45), kommt zu allen Übungen, selten zu Einsätzen · Karl-Jürgen
 
 ---
 
-## 06 · Ausrückordnung
+## 8 · Nachwuchs
+
+**Die Jugendfeuerwehr** hat 25 Mitglieder. Jugendwartin ist Lene Bargum, sie kam selbst über die Jugendfeuerwehr und bringt jetzt andere mit. Auch Wehrführerin Kirsten Dircksen und Signe Ahlmann aus dem Hauptamt haben dort angefangen.
+
+Mitmachen kann, wer zwischen 10 und 17 Jahre alt ist. Mit 18 wechseln die Jugendlichen zu den Aktiven. Treffen ist montags von 17:00 bis 18:30 Uhr auf der Wache, direkt vor dem Übungsdienst von Zug 1.
+
+**Quereinstieg** ist möglich: Ines Mehrens kam mit dreißig aus dem Kurbetrieb ins Hauptamt. Thea Kollmar und Jakob Uphusen sind 2026 als Anwärter dazugekommen, je eine Kraft in jeder Abteilung.
+
+---
+
+## 9 · Abläufe
+
+### Ausrückordnung
 
 | Alarm | Fahrzeuge |
 |---|---|
@@ -511,11 +449,54 @@ Ute Emmerlev (45), kommt zu allen Übungen, selten zu Einsätzen · Karl-Jürgen
 
 ---
 
-## 07 · Fahrzeugdesign
+## 10 · Belastung und Nachsorge
 
-Nesborg fährt ein **eigenes Schema**; jede Wehr gestaltet ihre Fahrzeuge selbst.
+Die meisten kommen auch mit schweren Einsätzen zurecht und machen danach weiter Dienst. Wer nicht mehr kann, sagt es dem B-Dienst oder dem Zugführer und wird abgelöst.
 
-**Ausgenommen sind die Fahrzeuge des Kreises** — hier der **ELW 2** —, die ihr eigenes Design im *Buch der Kreiswehren* bekommen.
+Wer reden will, geht zu den Kollegen oder zur **Notfallseelsorge** des Kreises, in Nesborg ist das Pfarrer Klemens Brockhaus.
+
+---
+
+## 11 · Kultur und Traditionen
+
+### Termine
+
+| Termin | Wann |
+|---|---|
+| **Übungsdienst**, jeweils 18:30 bis 22:00 Uhr | Zug 1 montags, Zug 2 mittwochs, Zug 3 freitags |
+| **Treffen der Jugendfeuerwehr**, 17:00 bis 18:30 Uhr | montags |
+| **Sonderzug-Übungen** in Reetum | 1. und 2. Samstag im Monat |
+| **Hauptamt und Ehrenamt üben gemeinsam** | 2. Wochenende im Januar, April, Juli und Oktober |
+| **Jahreshauptversammlung** | 2. Samstag im Februar |
+| **Übung mit dem THW** | 2. Wochenende im Mai |
+| **Jahreshauptübung** beider Städte | 4. Wochenende im Juni |
+| **Museumstag** im Brand- und Feuerwehrmuseum | 1. Samstag im Oktober |
+
+Die Übungsdienste überschneiden sich mit den Bereitschaftsnächten. An diesen Abenden sind also mehr Leute auf der Wache als sonst. Alle Termine stehen im [[Jahrbuch_Nesborg|Jahrbuch Nesborg]].
+
+### Bräuche
+
+**Tradition:** Am Museumstag stehen alle historischen Fahrzeuge auf dem Platz, und die Wehr führt mit dem Museumsverein die Handdruckspritze vor.
+
+**Tradition:** Beim Karneval stellen die Freiwillige Wehr und der Feuerwehrverein je einen Wagen.
+
+### Auf der Wache
+
+Im Aufenthaltsraum hängt die Fotowand mit der Wehrgeschichte seit 1683. Daneben steht das Pokalregal von den Bootswettbewerben, die Anders Erichsen und Sönke Everts mehrfach gewonnen haben. Das Ranking an der Dartscheibe wird von Hand geführt und ewig aktualisiert.
+
+### Ehrenabteilung und Verein
+
+Die **Ehrenabteilung** hat 35 Mitglieder. Der **Feuerwehrverein Nesborg** hat Miriam Dietz (44) als Vorsitzende. Der Verein steht im [[Vereinsbuch_der_Lundharde|Vereinsbuch]].
+
+**Running Gag:** Carsten Kaltenbach rechnet gern vor, dass die Nesborger Wehr älter sei als jede andere im Land. Damit liegt er meistens daneben.
+
+**Running Gag:** An der Wand hängt ein handgeschriebenes Plakat mit den Sprüchen beider Abteilungen. Niemand traut sich, es abzuhängen.
+
+---
+
+## 12 · Kennzeichnung und Erscheinungsbild
+
+### Fahrzeuge
 
 **Grundlackierung: RAL 3028 Reinrot.** Kein Tagesleuchtrot wie in Reetum, sondern der klassische, satte Ton.
 
@@ -536,7 +517,9 @@ Nesborg fährt ein **eigenes Schema**; jede Wehr gestaltet ihre Fahrzeuge selbst
 
 *Die Zeichnung dazu: [[10 Welten/Lundharde/Plaene/Feuerwehr/Fahrzeugdesign_Nesborg.svg|Fahrzeugdesign Nesborg]]*
 
-### Der Unterschied zu Reetum
+Der **ELW 2** trägt das Design des Kreises, es steht im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], Kapitel 12.
+
+#### Der Unterschied zu Reetum
 
 | | Reetum | Nesborg |
 |---|---|---|
@@ -548,22 +531,27 @@ Nesborg fährt ein **eigenes Schema**; jede Wehr gestaltet ihre Fahrzeuge selbst
 
 Reetum setzt auf **Sichtbarkeit**, Nesborg auf **Wiedererkennung**. Die Stadtfarben Weiß und Gold laufen als Streifen über jedes Fahrzeug.
 
+### Schutzausrüstung und Kleidung
+
+Nesborg trägt dieselbe Schutzausrüstung wie alle acht Wehren des Kreises. Helme, Schutzkleidung, Atemschutz, Dienstkleidung und die Farben von **Koller** und **Weste** stehen mit allen Daten im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], Kapitel 12.
+
+| Woran man es erkennt | Funktion |
+|---|---|
+| Koller Blau | Gruppenführer |
+| Koller Rot | Zugführer |
+| Koller Orange | B-Dienst |
+| Koller Gelb | A-Dienst |
+
 ---
 
-## 08 · Die Rettungswache
+## 13 · Verhältnis zu anderen Organisationen
 
-*Ausführlich im* [[Rettungsdienst_der_Lundharde|Rettungsdienst]] — Träger, Standort, Disposition, Fuhrpark und Personal.
-
-**Kurz:** Der **DRK-Kreisverband Lundharde** betreibt die Rettungswache im selben Haus wie die Feuerwehr, linker Flügel neben dem GW-L. Dreizehn Fahrzeuge unter dem Rufnamen **Rotkreuz**, Kennung **2**, darunter der einzige **GW San** und der einzige **4-Tragen-KTW** des Kreises. Rund 60 Beschäftigte im Schichtbetrieb.
-
----
-
----
-
-## Persönliche Schutzausrüstung
-
-**Kreisweit einheitlich.** Nesborg trägt dieselbe PSA wie alle acht Wehren des Kreises — Helme, Schutzkleidung, Handschuhe, Stiefel, Atemschutz und Stationwear.
-
-**Die Fahrzeuge beschafft und gestaltet die Stadt selbst, die PSA kommt über den Kreis.**
-
-*Vollständig mit allen Datenblättern im* **[[Buch_der_Kreiswehren|Buch der Kreiswehren]]**, *Kapitel 12.*
+| Organisation | Zusammenarbeit | Besonderheit |
+|---|---|---|
+| **Feuerwehr Reetum** | gemeinsame Sonderzüge und Jahreshauptübung | Reetum bringt die Behälter, die Nesborg nicht hat, Nesborg den AB-Wasser |
+| **Dorfwehren** | überörtliche Hilfe und Lehrgänge | für Sandhörn ist Nesborg über Land die nächste Wehr |
+| **Kreis** | stellt den ELW 2 | der Kreisbrandmeister hat Kirsten Dircksen zweimal schriftlich untersagt, selbst mit hineinzugehen |
+| **Rettungsdienst** | arbeitet im selben Haus, mit eigenen Räumen und eigenem Tor | Ralf Tietjen gehört zu beiden |
+| **THW** | eine gemeinsame Übung im Jahr | |
+| **Polizei** | sperrt bei Gefahrstoffen in Abstimmung ab | |
+| **Museumsverein** | hält mit der Wehr die alten Fahrzeuge in Schuss | personell eng mit der Wehr verflochten |

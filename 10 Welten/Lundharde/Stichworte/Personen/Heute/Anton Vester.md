@@ -11,7 +11,7 @@ rolle: "Gruppenführer mit Zugführerqualifikation"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
 partner: ["[[Birte Ohlsen]]"]
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Anton Vester
@@ -28,4 +28,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Reetum]] · [[Birte Ohlsen]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Reetum#Abteilung 2]]
+- [[Personenband_Feuerwehr_Reetum#3 · Hauptamt, Abteilung 2]]

@@ -7,10 +7,10 @@ aliases: ["LU-P-00325"]
 alter: 49
 viertel: []
 organisation: ["[[Feuerwehr Nesborg]]"]
-rolle: "Amtsleiter Ordnung und Bürgeramt; Amtsleiter Ordnung und Bürgeramt und damit im Stadtrat"
+rolle: "Amtsleiter Ordnung und Bürgeramt"
 ort: ["[[Nesborg]]"]
 ort_art: "Organisation"
-quelle: ["Stadtbuch_Nesborg", "Feuerwehrbuch_Nesborg", "Politisches_Netz_der_Lundharde"]
+quelle: ["Feuerwehrbuch_Nesborg", "Stadtbuch_Nesborg", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Klaas Wiechert
@@ -18,18 +18,19 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Amtsleiter Ordnung und Bürgeramt · Amtsleiter Ordnung und Bürgeramt und damit im Stadtrat · Feuerwehr Nesborg
+49 Jahre · Amtsleiter Ordnung und Bürgeramt · Feuerwehr Nesborg
 
 ## Stichworte
+- Amtsleiter Ordnung und Bürgeramt, ist bei der Stadt für den Katastrophenschutz zuständig
+- Als BvE kommt er bei größeren Lagen gestaffelt dazu
 - ist für den Katastrophenschutz zuständig und bei größeren Lagen dabei
-- BvE: Klaas Wiechert (49), Amtsleiter Ordnung und Bürgeramt und damit im Stadtrat
 - erteilt die Ausnahmen für die autofreie Halbinsel, zuständig für den Katastrophenschutz
 
 ## Verbunden mit
 - [[Feuerwehr Nesborg]]
 
 ## Fundstellen
+- [[Feuerwehrbuch_Nesborg#Führung und Vertretung]]
 - [[Stadtbuch_Nesborg#Die Wehr]]
-- [[Feuerwehrbuch_Nesborg#Führungsdienste]]
 - [[Politisches_Netz_der_Lundharde#4.1 · Die Akteure]]
 - [[Stadtbuch_Nesborg#Stadtverwaltung]]

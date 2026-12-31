@@ -11,7 +11,7 @@ rolle: "Seit 2021 dabei, 5 Jahre, Dräger HPS SafeGuard"
 ort: ["[[Sülzviertel]]"]
 ort_art: "Wohnung"
 wohnort: ["[[Sülzviertel]]"]
-quelle: ["Feuerwehrbuch_Nesborg"]
+quelle: ["Personenband_Feuerwehr_Nesborg"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Karla Ostenfeld
@@ -31,4 +31,4 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Feuerwehr Nesborg]] · [[Sülzviertel]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Nesborg#Abteilung 2]]
+- [[Personenband_Feuerwehr_Nesborg#3 · Hauptamt, Abteilung 2]]

@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Reetum]]"]
 rolle: "Gruppenführer mit Zugführerqualifikation"
 ort: ["[[Reetum]]"]
 ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Reetum"]
+quelle: ["Personenband_Feuerwehr_Reetum"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Malte Sievers
@@ -24,7 +24,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Malte Sievers (44), Gruppenführer mit Zugführerqualifikation
 
 ## Verbunden mit
-- [[Feuerwehr Reetum]]
+- [[Feuerwehr Reetum]] · [[Marion Sievers]]
 
 ## Fundstellen
-- [[Feuerwehrbuch_Reetum#Abteilung 1]]
+- [[Personenband_Feuerwehr_Reetum#2 · Hauptamt, Abteilung 1]]
