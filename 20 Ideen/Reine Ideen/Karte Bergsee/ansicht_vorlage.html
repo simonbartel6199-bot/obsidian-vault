@@ -26,7 +26,7 @@ summary:focus-visible,button:focus-visible,select:focus-visible{outline:3px soli
 <div id="v"></div><div id="s" aria-hidden="true"></div>
 <header><h1>Karte Bergsee</h1><p id="t">Gelände wird geladen …</p></header>
 <details id="leg" hidden open><summary></summary><div></div></details>
-<nav><label><span>Karte</span><select id="thema"><option>Landschaft</option></select></label><label><span>Blick</span><select id="blick"></select></label><button id="grenzen" aria-pressed="true">Grenzen</button><button id="namen" aria-pressed="true">Namen</button><button id="linien" aria-pressed="false">Höhenlinien</button></nav>
+<nav><label><span>Karte</span><select id="thema"><option>Landschaft</option></select></label><label><span>Blick</span><select id="blick"></select></label><button id="grenzen" aria-pressed="true">Grenzen</button><button id="namen" aria-pressed="true">Namen</button><button id="linien" aria-pressed="false">Höhenlinien</button><button id="wasser" aria-pressed="true">Wasser</button></nav>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 <script>
@@ -58,14 +58,16 @@ const maske=new THREE.CanvasTexture(cv);maske.flipY=false;maske.anisotropy=8;
 const tex=(d,f,z)=>{const t=new THREE.DataTexture(d,nx,ny,f);t.magFilter=t.minFilter=z;t.unpackAlignment=1;t.needsUpdate=true;return t};
 const farben=F.themen.map((t,q)=>{const p=t.kl.map(k=>[1,3,5].map(i=>parseInt(k[1].slice(i,i+2),16))),d=new Uint8Array(nx*ny*4);KL[q].forEach((c,i)=>d.set([...p[c],255],i*4));return tex(d,THREE.RGBAFormat,THREE.NearestFilter)});
 const li=F.themen.findIndex(t=>t.name=='Lebensräume'),wo=F.themen[li].kl.map(k=>({'Nadelwald':0,'Bergmischwald':0,'Buchen- und Laubwald':0,'Auwald und Auwiesen':0,'Matten und Almen':1,'Fels und Geröll':2,'Gletscher und Firn':3})[k[0]]??-1),an=new Uint8Array(nx*ny*4);KL[li].forEach((c,i)=>{if(wo[c]>=0)an[i*4+wo[c]]=255});
-const U={thema:{value:farben[0]},anteil:{value:tex(an,THREE.RGBAFormat,THREE.LinearFilter)},themaAn:{value:0},gitter:{value:new THREE.Vector2(nx,ny)},maske:{value:maske},sonne:{value:sonne},grenzen:{value:1},linien:{value:0},see:{value:F.see},zeit:{value:0},groesse:{value:new THREE.Vector2(B,L)},dunst:{value:new THREE.Color(0xc3d8e6)}};
+// Wassertiefe, Wurzel aus Tiefe/320, damit flaches Wasser fein abgestuft bleibt
+const ti=new Uint8Array(nx*ny*4);for(let i=0;i<nx*ny;i++)ti[i*4]=Math.min(255,Math.sqrt(Math.max(0,F.see-H[i])/320)*255);
+const U={tiefe:{value:tex(ti,THREE.RGBAFormat,THREE.LinearFilter)},trocken:{value:0},thema:{value:farben[0]},anteil:{value:tex(an,THREE.RGBAFormat,THREE.LinearFilter)},themaAn:{value:0},gitter:{value:new THREE.Vector2(nx,ny)},maske:{value:maske},sonne:{value:sonne},grenzen:{value:1},linien:{value:0},see:{value:F.see},zeit:{value:0},groesse:{value:new THREE.Vector2(B,L)},dunst:{value:new THREE.Color(0xc3d8e6)}};
 const RAUSCH=`float w(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x*7.13);}
 float r(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(w(i),w(i+vec2(1,0)),f.x),mix(w(i+vec2(0,1)),w(i+1.),f.x),f.y);}
 float fb(vec2 p){return .5*r(p)+.27*r(p*2.1+7.)+.15*r(p*4.3+3.)+.08*r(p*8.7+11.);}
 vec3 fern(vec3 c,vec3 P){float d=length(P-cameraPosition);return mix(c,dunst,(1.-exp(-pow(d/95000.,1.35)))*mix(.8,.22,smoothstep(8000.,45000.,cameraPosition.y)));}`;
 const gelaende=new THREE.ShaderMaterial({uniforms:U,extensions:{derivatives:true},
 vertexShader:`attribute float licht;varying vec3 P,N;varying float A;void main(){P=position;N=normal;A=licht;gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}`,
-fragmentShader:`uniform sampler2D maske,thema,anteil;uniform vec2 gitter;uniform float themaAn;uniform vec3 sonne,dunst;uniform float grenzen,linien,see;uniform vec2 groesse;varying vec3 P,N;varying float A;${RAUSCH}
+fragmentShader:`uniform sampler2D maske,thema,anteil;uniform vec2 gitter;uniform float themaAn,trocken;uniform vec3 sonne,dunst;uniform float grenzen,linien,see;uniform vec2 groesse;varying vec3 P,N;varying float A;${RAUSCH}
 void main(){vec2 k=P.xz+groesse*.5;float d=length(P-cameraPosition),nah=smoothstep(30000.,3000.,d);vec3 n=normalize(N);float h=P.y,n1=fb(k/900.),n2=fb(k/170.),n3=r(k/22.);
 float eps=14.;n=normalize(n+nah*.5*vec3(fb((k+vec2(eps,0))/120.)-fb(k/120.),0.,fb((k+vec2(0,eps))/120.)-fb(k/120.))*2.);float steil=1.-n.y;
 vec3 wiese=mix(vec3(.45,.55,.24),vec3(.62,.64,.34),n1);wiese=mix(wiese,vec3(.52,.58,.30),n2*.6);
@@ -74,11 +76,11 @@ vec2 kk=k+vec2(fb(k/210.)-.5,fb(k/210.+40.)-.5)*230.;vec4 a4=texture2D(anteil,(k
 vec3 c=mix(wiese,mix(wald,vec3(.24,.36,.15)+(n2-.5)*.10,smoothstep(1250.,750.,h)*.75),a4.r);c=mix(c,alm,a4.g);c=mix(c,fels,a4.b);c=mix(c,firn,smoothstep(2900.,4100.,h-steil*1500.+(n1-.5)*500.)*.8*a4.b);c=mix(c,firn,a4.a);
 c=mix(c,fels,smoothstep(.36,.44,steil+(n2-.5)*.10)*smoothstep(1500.,2300.,h)*(1.-a4.a)*.7);
 if(themaAn>.5)c=pow(texture2D(thema,(floor(kk/groesse*(gitter-1.)+.5)+.5)/gitter).rgb,vec3(1.25))*.92;
-vec3 q=texture2D(maske,k/groesse).rgb;float imSee=smoothstep(.05,.2,q.b);if(themaAn<.5)c=mix(c,vec3(.66,.62,.48),imSee*(1.-smoothstep(1.,7.,h-see)));if(h<see&&imSee>.3)c=mix(vec3(.62,.62,.46),vec3(.16,.34,.42),clamp((see-h)/9.,0.,1.));
+vec3 q=texture2D(maske,k/groesse).rgb;float imSee=smoothstep(.05,.2,q.b);if(themaAn<.5)c=mix(c,vec3(.66,.62,.48),imSee*(1.-smoothstep(1.,7.,h-see)));if(h<see&&imSee>.3){float t=see-h;c=mix(vec3(.74,.70,.54),vec3(.45,.58,.55),smoothstep(0.,30.,t));c=mix(c,vec3(.20,.36,.47),smoothstep(30.,170.,t));c=mix(c,vec3(.10,.20,.34),smoothstep(170.,300.,t));}
 if(h>see-2.||imSee<.9)c=mix(c,vec3(.16,.36,.52),smoothstep(.5,.8,q.b));
 c=mix(c,vec3(.86,.55,.42),q.g*grenzen*.34*(1.-themaAn));
 float l=max(dot(n,sonne),0.)*mix(.12,1.,A);vec3 f=c*(vec3(1.18,1.10,.96)*l+vec3(.34,.41,.50)*(.6+.4*n.y));
-if(linien>.5&&h>see+2.){float b=fwidth(h),a1=abs(fract(h/100.-.5)-.5)*100./b,a5=abs(fract(h/500.-.5)-.5)*500./b;f=mix(f,vec3(.22,.13,.07),max((1.-smoothstep(.4,1.2,a1))*.5*smoothstep(75.,25.,b),(1.-smoothstep(.9,1.9,a5))*.85));}
+if(linien>.5&&(h>see+2.||trocken>.5&&imSee>.3)){float b=fwidth(h),a1=abs(fract(h/100.-.5)-.5)*100./b,a5=abs(fract(h/500.-.5)-.5)*500./b;f=mix(f,vec3(.22,.13,.07),max((1.-smoothstep(.4,1.2,a1))*.5*smoothstep(75.,25.,b),(1.-smoothstep(.9,1.9,a5))*.85));}
 f=mix(f,vec3(.78,.05,.07),smoothstep(.3,.7,q.r)*grenzen);
 gl_FragColor=vec4(pow(fern(f,P),vec3(.92)),1.);}`});
 {const G=new THREE.BufferGeometry(),p=new Float32Array(nx*ny*3),n=new Float32Array(nx*ny*3),e=new Uint32Array((nx-1)*(ny-1)*6);let t=0;
@@ -93,11 +95,12 @@ const K=new THREE.BufferGeometry();K.setAttribute('position',new THREE.Float32Bu
 const form=new THREE.Shape(paare(F.ufer).map(([x,y])=>new THREE.Vector2(x-B/2,y-L/2)));for(const i of F.inseln)form.holes.push(new THREE.Path(paare(i).map(([x,y])=>new THREE.Vector2(x-B/2,y-L/2))));
 const WG=new THREE.ShapeGeometry(form);WG.rotateX(Math.PI/2);WG.translate(0,F.see,0);
 const wasser=new THREE.ShaderMaterial({uniforms:U,side:THREE.DoubleSide,vertexShader:`varying vec3 P;void main(){P=position;gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}`,
-fragmentShader:`uniform vec3 sonne,dunst;uniform float zeit;varying vec3 P;${RAUSCH}
+fragmentShader:`uniform sampler2D tiefe;uniform vec2 groesse,gitter;uniform vec3 sonne,dunst;uniform float zeit;varying vec3 P;${RAUSCH}
 void main(){vec3 v=normalize(cameraPosition-P);float d=length(cameraPosition-P),s=.05*smoothstep(26000.,300.,d);vec2 k=P.xz/38.+zeit*vec2(.10,.06);vec3 n=normalize(vec3(s*(r(k)+r(k*2.7)-1.),1.,s*(r(k+31.)+r(k*2.3+9.)-1.)));
 float fr=.03+.72*pow(1.-max(dot(n,v),0.),5.);vec3 himmel=mix(vec3(.70,.80,.87),vec3(.33,.53,.75),clamp(reflect(-v,n).y*1.6,0.,1.));
-vec3 c=mix(mix(vec3(.05,.21,.34),vec3(.08,.28,.40),fb(P.xz/2600.)),himmel,fr);c+=vec3(1.,.93,.78)*pow(max(dot(reflect(-v,n),sonne),0.),220.)*.8;gl_FragColor=vec4(pow(fern(c,P),vec3(.92)),1.);}`});
-S.add(new THREE.Mesh(WG,wasser));
+vec2 kk=P.xz+groesse*.5+vec2(r(P.xz/70.)-.5,r(P.xz/70.+9.)-.5)*60.;float t=texture2D(tiefe,(kk/groesse*(gitter-1.)+.5)/gitter).r;t=t*t*320.;
+vec3 g=mix(vec3(.66,.74,.60),vec3(.26,.62,.62),smoothstep(0.,7.,t));g=mix(g,vec3(.07,.40,.52),smoothstep(6.,30.,t));g=mix(g,vec3(.03,.21,.38),smoothstep(30.,150.,t));g=mix(g,vec3(.02,.13,.28),smoothstep(150.,300.,t));g*=.94+.12*fb(P.xz/2600.);vec3 c=mix(g,himmel,fr);c+=vec3(1.,.93,.78)*pow(max(dot(reflect(-v,n),sonne),0.),220.)*.8;gl_FragColor=vec4(pow(fern(c,P),vec3(.92)),1.);}`});
+const WM=new THREE.Mesh(WG,wasser);S.add(WM);
 // Himmel
 const himmel=new THREE.Mesh(new THREE.SphereGeometry(150000,32,16),new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,vertexShader:`varying vec3 q;void main(){q=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,fragmentShader:`varying vec3 q;void main(){float y=q.y;gl_FragColor=vec4(mix(vec3(.80,.88,.92),vec3(.36,.56,.78),smoothstep(-.02,.55,y)),1.);}`}));himmel.frustumCulled=false;himmel.renderOrder=-1;S.add(himmel);
 // Grenzen als halbdurchsichtiges Band über dem Gelände
@@ -134,7 +137,7 @@ const th=$('thema'),leg=$('leg');for(const t of F.themen)th.add(new Option(t.nam
 const zeige=()=>{const i=F.themen.findIndex(t=>t.name==th.value),t=F.themen[i];U.themaAn.value=+!!t;leg.hidden=!t;if(!t)return;U.thema.value=farben[i];leg.querySelector('summary').textContent=t.name+' (Entwurf)';leg.querySelector('div').replaceChildren(...t.kl.map(([n,f,a])=>{const p=document.createElement('p'),s=document.createElement('i'),x=document.createElement('span'),b=document.createElement('b');s.style.background=f;x.textContent=n;b.textContent=a+' km²';p.append(s,x,b);return p}));leg.scrollTop=0};
 if(innerWidth<601)leg.open=false;th.onchange=zeige;
 wahl.onchange=()=>geh(wahl.value);R.domElement.addEventListener('pointerdown',()=>flug=null);R.domElement.addEventListener('wheel',()=>flug=null,{passive:true});
-const schalter=(id,f)=>$(id).onclick=()=>{const an=$(id).getAttribute('aria-pressed')!='true';$(id).setAttribute('aria-pressed',an);f(an)};schalter('grenzen',a=>{U.grenzen.value=+a;baender.visible=a});schalter('namen',()=>{});schalter('linien',a=>U.linien.value=+a);
+const schalter=(id,f)=>$(id).onclick=()=>{const an=$(id).getAttribute('aria-pressed')!='true';$(id).setAttribute('aria-pressed',an);f(an)};schalter('grenzen',a=>{U.grenzen.value=+a;baender.visible=a});schalter('namen',()=>{});schalter('linien',a=>U.linien.value=+a);schalter('wasser',a=>{WM.visible=a;U.trocken.value=+!a});
 const groesse=()=>{R.setSize(innerWidth,innerHeight);C.aspect=innerWidth/innerHeight;C.fov=C.aspect<1?56:45;C.updateProjectionMatrix()};addEventListener('resize',groesse);groesse();geh('Überblick',1);
 let vor=performance.now();const uhr=new THREE.Clock();
 function bild(t){const d=Math.min(.05,(t-vor)/1000);vor=t;if(flug){flug.t=Math.min(1,flug.t+d/2.2);const s=flug.t*flug.t*(3-2*flug.t);C.position.lerpVectors(flug.p0,flug.p,s);C.position.y+=Math.sin(Math.PI*s)*flug.p0.distanceTo(flug.p)*.12;O.target.lerpVectors(flug.z0,flug.z,s);if(flug.t>=1)flug=null}

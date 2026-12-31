@@ -4,7 +4,7 @@ Aufruf: python3 karte.py (braucht numpy, scipy, matplotlib). Das Gelände steht 
   Karte Bergsee.svg      1 Einheit = 1 m, Norden oben, Nullpunkt oben links; jedes Element trägt einen Kommentar
   Karte Bergsee.glb      1 Einheit = 1 m, y ist die Höhe über dem Meer
   Karte Bergsee 3D.html  Ansicht zum Drehen aus ansicht_vorlage.html
-  Gestein, Boden, Lebensräume, Schutzgebiete und Längsschnitt kommen aus untergrund.py und werden im selben Lauf gebaut
+  Gestein, Boden, Lebensräume, Schutzgebiete und Längsschnitt kommen aus untergrund.py, der Seegrund aus seegrund.py; sie werden im selben Lauf gebaut
 
 Vermessene Vorbilder. Uferentwicklung = Uferlänge geteilt durch den Umfang eines Kreises gleicher Fläche, Inseln nicht mitgezählt:
   Thunersee 1,8 · Loch Lomond 2,8 · Lago Maggiore 3,1 · Wakatipu 3,3 · Lago di Como 3,9 · Te Anau 4,5
@@ -262,16 +262,17 @@ def ansicht(h, see, inseln, orte, linien, fluss, spitzen, zahlen, k):
 
 
 if __name__ == "__main__":
-    g = grundlage(); h, wasser = g["h"], g["wasser"]; see, inseln = uferlinien()
+    import seegrund
+    g = grundlage(); h, wasser = g["h"], g["wasser"]; hs = seegrund.mit_grund(g)["h"]; see, inseln = uferlinien()
     orte = [(o[0], o[1], o[2], *grenze(o, h, g["A"], wasser, see, inseln)) for o in ORTE]; linien = baeche(g, see)
     f = g["fluss"]; f = f[(f[:, 1] <= H + 200) & (~innen(see, f[:, 0], f[:, 1]))]; xx = np.arange(0, W, 25); breit = max(innen(see, xx, np.full(xx.shape, y)).sum() * 25 for y in range(16000, 44000, 200)) / 1000
     A0 = flaeche(see); zahlen = dict(wasser=round((A0 - sum(map(flaeche, inseln))) / 1e6, 1), lang=round((see[:, 1].max() - see[:, 1].min()) / 1000, 1), breit=round(breit, 1), ufer=round(laenge(duenn(see, 100)) / 1000), inseln=len(inseln), gipfel=round(float(h.max())), see=SEE)
     alle = gipfel(h); nord = [q for q in alle if q[2] < 24000]; wahl = []
     for q in alle:      # auf die Karte kommen die höchsten, mit Abstand zueinander und zum Blattrand
         if 900 < q[1] < W - 900 and 700 < q[2] < H - 900 and all(np.hypot(q[1] - r[1], q[2] - r[2]) > (2300 if q[2] < 24000 else 4500) for r in wahl) and len(wahl) < 46: wahl.append(q)
-    (HIER / "Karte Bergsee.svg").write_text(svg(h, see, inseln, orte, linien, f, wahl, zahlen), encoding="utf-8"); (HIER / "Karte Bergsee.glb").write_bytes(glb(h, wasser, orte))
+    (HIER / "Karte Bergsee.svg").write_text(svg(h, see, inseln, orte, linien, f, wahl, zahlen), encoding="utf-8"); (HIER / "Karte Bergsee.glb").write_bytes(glb(hs, wasser, orte))
     import untergrund as U
-    k, _ = U.bauen(g, orte); (HIER / "Karte Bergsee 3D.html").write_text(ansicht(h, see, inseln, orte, linien, f, wahl, zahlen, k), encoding="utf-8")
+    k, _ = U.bauen(g, orte); (HIER / "Karte Bergsee 3D.html").write_text(ansicht(hs, see, inseln, orte, linien, f, wahl, zahlen, k), encoding="utf-8")
     print("Zahlen", zahlen, f"Uferentwicklung {laenge(duenn(see, 100)) / (2 * np.sqrt(np.pi * A0)):.2f}"); print("Inseln km²", [round(flaeche(r) / 1e6, 3) for r in inseln])
     for k, n, e, l, p in orte: print(n, e, f"{flaeche(p) / 1e6:.2f} km², Landgrenze {laenge(l) / 1000:.1f} km, {len(l)} Punkte")
     print(f"Gipfel im Norden: {len(nord)}, von {nord[-1][0]:.0f} bis {nord[0][0]:.0f} m")

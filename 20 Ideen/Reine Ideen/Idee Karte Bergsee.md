@@ -24,6 +24,8 @@ Der See soll am nördlichen Ende direkt am Ufer von Bergen umgeben sein, die nac
 
 „Lass uns dass, wenn du fertig bist, in einen Natur- und Klimaband festhalten. Den Leitfaden dafür findest du im vault.“ (Simon, 31.12.2026)
 
+„Ja. Der See soll in der Mitte relativ tief sein. Wir wollen einen sehr sauberen, klaren See haben“ (Simon, 31.12.2026, auf die Frage nach einer Tiefenkarte)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -33,6 +35,7 @@ Der See soll am nördlichen Ende direkt am Ufer von Bergen umgeben sein, die nac
 |---|---|
 | Blatt | 36 × 60 km, Norden oben |
 | See | 103,7 km² Wasser, 25,8 km lang, bis 7 km breit, 9 Inseln von 3 bis 300 ha |
+| Tiefe | in der Mitte 267 m, im Mittel 117 m, siehe [[Karte Bergsee Tiefe.svg]] |
 | Berge im Norden | Gipfel von rund 1.800 bis 5.000 m, der höchste gut 8 km vom Blattrand und knapp 9 km vom See |
 | Hügel im Süden | meist 850 bis 1.300 m, dazwischen das flache Tal |
 | Einzelne Hügel im Tal | 9 Stück, 75 bis 230 m über dem Talboden |
@@ -42,7 +45,7 @@ Der See soll am nördlichen Ende direkt am Ufer von Bergen umgeben sein, die nac
 | Inseldorf, ca. 2.500 Einwohner | 1,6 km², Süden der größten Insel (3,0 km²) |
 
 ## Gestein, Boden, Klima und Natur
-Steht im [[Natur- und Klimaband Karte Bergsee]] (Entwurf, von Claude vorgeschlagen). Dazu gehören fünf Karten auf demselben Blatt: [[Karte Bergsee Gestein.svg]], [[Karte Bergsee Boden.svg]], [[Karte Bergsee Lebensräume.svg]], [[Karte Bergsee Schutzgebiete.svg]] und [[Karte Bergsee Schnitt.svg]].
+Steht im [[Natur- und Klimaband Karte Bergsee]] (Entwurf, von Claude vorgeschlagen). Dazu gehören sechs Karten auf demselben Blatt: [[Karte Bergsee Gestein.svg]], [[Karte Bergsee Boden.svg]], [[Karte Bergsee Lebensräume.svg]], [[Karte Bergsee Schutzgebiete.svg]], [[Karte Bergsee Tiefe.svg]] und [[Karte Bergsee Schnitt.svg]].
 
 ## Annahmen von Claude
 Das hat Simon nicht gesagt und kann sich jederzeit ändern:
@@ -50,6 +53,7 @@ Das hat Simon nicht gesagt und kann sich jederzeit ändern:
 - Flächen und genauer Verlauf der vier Ortsgrenzen, Zahl und Lage der Inseln.
 - Zahl, Lage und Höhe der einzelnen Hügel im Tal.
 - Bäche und der Fluss, der aus dem See durch die Stadt nach Süden läuft. Sie folgen aus dem Gelände.
+- Genaue Tiefen des Sees, Sichttiefe und Regeln zum Sauberhalten.
 - Gestein, Boden, Klima, Lebensräume und Schutzgebiete.
 
 ## Vorbilder
@@ -86,11 +90,12 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `Karte Bergsee.svg` | die Karte, 1 Einheit = 1 m |
 | `Karte Bergsee.glb` | das 3D-Modell, 1 Einheit = 1 m |
 | `Karte Bergsee 3D.html` | die 3D-Ansicht für den Browser, braucht Internet |
-| `Karte Bergsee Gestein.svg`, `Boden.svg`, `Lebensräume.svg`, `Schutzgebiete.svg`, `Schnitt.svg` | Themenkarten und Längsschnitt, 1 Einheit = 1 m |
+| `Karte Bergsee Gestein.svg`, `Boden.svg`, `Lebensräume.svg`, `Schutzgebiete.svg`, `Tiefe.svg`, `Schnitt.svg` | Themenkarten und Längsschnitt, 1 Einheit = 1 m |
 | `Natur- und Klimaband Karte Bergsee.md` | der Band zu Klima, Natur, Gestein, Boden und Schutz |
 | `grundlage.npz` | das festgelegte Gelände, daraus entsteht alles andere |
 | `gelaende.py` | hat das Gelände erzeugt; wird nur gebraucht, wenn es sich ändern soll |
 | `untergrund.py` | Gestein, Boden, Lebensräume, Schutzgebiete und Längsschnitt; die Lagen stehen oben |
+| `seegrund.py` | Tiefe des Sees und Tiefenkarte; die Tiefen stehen oben in `SOHLE` |
 | `zahlen.json` | alle gemessenen Flächen und Höhen |
 | `karte.py` | Ortsgrenzen, Karte, Modell und Ansicht; die Orte stehen oben in `ORTE` |
 | `ansicht_vorlage.html` | Vorlage für die 3D-Ansicht |

@@ -3,6 +3,7 @@
 Aufruf: python3 untergrund.py (braucht numpy, scipy, matplotlib). Liest grundlage.npz und ändert Gelände, Höhenlinien, See und Grenzen nicht.
   Karte Bergsee Gestein.svg, Boden.svg, Lebensräume.svg, Schutzgebiete.svg   Themenkarten im Maßstab 1:1 auf demselben Blatt wie Karte Bergsee.svg
   Karte Bergsee Schnitt.svg   Längsschnitt von Nord nach Süd
+  Karte Bergsee Tiefe.svg     Tiefenkarte des Sees aus seegrund.py
   zahlen.json                 alle Flächen, Höhen und Längen für Kapitel 4 des Natur- und Klimabands
 karte.py ruft klassen() auf und legt dieselben Flächen auf die 3D-Ansicht.
 
@@ -14,7 +15,7 @@ import json
 from pathlib import Path
 import numpy as np
 from scipy import ndimage as nd
-import gelaende as G
+import gelaende as G, seegrund
 
 HIER = Path(__file__).parent; DX, SEE, W, H = G.DX, G.SEE, G.BREITE, G.HOEHE; START = 20261231
 # Schichtgrenze: Lage auf Seehöhe in m vom Nordrand, Verschiebung nach Süden je Höhenmeter (negativ = nach Norden)
@@ -193,17 +194,17 @@ def stoerungen(k, see):
 def schnittlinie(g, y):
     """Vom Nordrand über den höchsten Berg, durch die tiefsten Stellen des Sees, dann neben dem Fluss durch Stadt und Tal."""
     f = g["fluss"]; zy = [0, 9500, 14000]; zx = [21600, 21600, 17600]
-    for j in range(180, 412, 3): zx.append(float((g["d"][j] + .5 * np.abs(X[0] - zx[-1])).argmin() * DX)); zy.append(j * DX)
+    for j in range(180, 412, 3): zx.append(float((np.where(g["wasser"][j], g["h"][j], 1e4) + .03 * np.abs(X[0] - zx[-1])).argmin() * DX)); zy.append(j * DX)
     for b in range(43000, H + 1, 1000): zy.append(b); zx.append(float(np.interp(b, f[:, 1], f[:, 0])) + 250)
     return nd.gaussian_filter1d(np.interp(y, zy, zx), 5)
 
 
-FUELLUNG = ([16800, 19500, 24000, 33000, 40000, 44000, 52000, 60000], [0, 90, 200, 320, 300, 240, 170, 110])      # Mächtigkeit des Lockergesteins über dem Fels im See- und Talbecken
+FUELLUNG = ([16800, 19500, 24000, 30000, 36000, 40000, 44000, 52000, 60000], [0, 60, 160, 150, 180, 260, 240, 170, 110])      # Mächtigkeit des Lockergesteins unter Seegrund und Talboden
 
 
 def schnitt(g, k):
     from karte import pfad, duenn
-    y = np.arange(0, H + 1, 50.); x = schnittlinie(g, y); hol = lambda f, o=1: nd.map_coordinates(f, [y / DX, x / DX], order=o, mode="nearest"); hh = hol(g["h"], 1); nass = nd.binary_closing(hol(g["wasser"].astype(float)) > .5, iterations=5); tal = hol(np.isin(k["gestein"], [Q[q] for q in ("schotter", "aue", "seeton", "torf", "faecher", "see")]).astype(float)) > .5; hh = np.where(nass, np.minimum(nd.gaussian_filter1d(hh, 9), SEE), hh)      # Seegrund im Schnitt geglättet
+    y = np.arange(0, H + 1, 50.); x = schnittlinie(g, y); hol = lambda f, o=1: nd.map_coordinates(f, [y / DX, x / DX], order=o, mode="nearest"); hh = hol(g["h"], 1); nass = nd.binary_closing(hol(g["wasser"].astype(float)) > .5, iterations=5); tal = hol(np.isin(k["gestein"], [Q[q] for q in ("schotter", "aue", "seeton", "torf", "faecher", "see")]).astype(float)) > .5; hh = np.where(nass, np.minimum(nd.gaussian_filter1d(hh, 4), SEE), hh)
     vv = hol(k["feld"]["kalk"]) + SCHICHT["kalk"][0] + (hol(nd.gaussian_filter(np.where(g["wasser"], SEE, g["h"]), 1.5)) - SEE) * SCHICHT["kalk"][1]; vv = nd.gaussian_filter1d(vv, 12)
     def raster(z):
         yy, zz = np.meshgrid(y, z); v = np.broadcast_to(vv, yy.shape); fe = {q: v - (a + (zz - SEE) * b) for q, (a, b) in SCHICHT.items()}; c = np.where(np.abs(v - GRANIT[0]) < GRANIT[1] + (SEE - zz) * .35, Q["granit"], Q["gneis"])
@@ -222,7 +223,7 @@ def schnitt(g, k):
     t(ox, 13000, "Seebecken und Tal, Höhen sechsfach überhöht", "start", 700, 'font-weight="700"'); t(ox + 12500, 20500 - 6 * 700, "See"); t(ox + 27300, 20500 - 6 * 700, "Stadt"); t(ox + 37000, 20500 - 6 * 700, "Tal")
     da = [q for q in GESTEIN if q[0] in ("granit", "gneis", "kalk", "mergel", "flysch", "nagelfluh", "sandstein", "moraene", "schotter", "seeton", "see")]
     for i, (_, n, f) in enumerate(da): a, b = ox + (i % 4) * 14500, 21700 + (i // 4) * 900; w(f'<rect x="{a}" y="{b}" width="900" height="560" fill="{f}" stroke="#2a2622" stroke-width="24"/>'); t(a + 1100, b + 450, n, "start", 500)
-    w(f'<!-- Maßstabsleiste 10 km -->' + "".join(f'<rect x="{ox + i * 2000}" y="25000" width="2000" height="220" fill="{"#2a2622" if i % 2 == 0 else "#fff"}" stroke="#2a2622" stroke-width="30"/>' for i in range(5))); t(ox + 10300, 25230, "10 km. Zahlen am Rand: Höhe über dem Meer in Metern.", "start", 500); w("</svg>"); return "\n".join(o), float(SEE - g["h"][g["wasser"]].min())
+    w(f'<!-- Maßstabsleiste 10 km -->' + "".join(f'<rect x="{ox + i * 2000}" y="25000" width="2000" height="220" fill="{"#2a2622" if i % 2 == 0 else "#fff"}" stroke="#2a2622" stroke-width="30"/>' for i in range(5))); t(ox + 10300, 25230, "10 km. Zahlen am Rand: Höhe über dem Meer in Metern.", "start", 500); w("</svg>"); return "\n".join(o)
 
 
 # ---- Zahlen ----
@@ -230,23 +231,23 @@ STATIONEN = dict(hoehe=[577, 1321, 1980, 3580], jahr=[9.3, 6.0, 2.3, -6.7], janu
 REGEN = ([577, 1321, 1980, 3000], [1178, 1303, 1834, 2300])
 
 
-def messen(g, k, lang, tiefe):
+def messen(g, k, lang):
     h = g["h"]; z = {}; zo = k["zone"]; land = ~g["wasser"]; q = lambda m, p: [round(float(v)) for v in np.percentile(h[m], p)]
     z["zonen"] = {n: dict(km2=round(float(GEWICHT[zo == i].sum()), 1), hoehe=q((zo == i) & land, [0, 50, 100]), hang=round(float(np.median(k["hang"][(zo == i) & land])) * 100), steil=round(100 * float((k["hang"][(zo == i) & land] > .3).mean()), 1)) for i, (_, n) in enumerate(ZONEN)}
     for thema, liste in (("gestein", GESTEIN), ("boden", BODEN), ("leben", LEBEN), ("schutz", SCHUTZ)): z[thema] = {n: [round(float(v), 1) for v in (*[km2(k[thema], len(liste), zo == j)[i] for j in range(len(ZONEN))], km2(k[thema], len(liste))[i])] for i, (_, n, *_) in enumerate(liste)}
     z["fels_unter_eis"] = {GESTEIN[i][1]: round(float(v), 1) for i, v in enumerate(km2(k["fels"], len(GESTEIN), k["gestein"] == Q["eis"])) if v > .05}; z["hoehenlage"] = {n: q(k["leben"] == i, [5, 50, 95]) for i, (_, n, *_) in enumerate(LEBEN) if i != L["see"]}
     z["klima"] = {n: {a: round(float(np.interp(v["hoehe"][1], STATIONEN["hoehe"], STATIONEN[a])), 1) for a in ("jahr", "januar", "juli")} | dict(regen=round(float(np.interp(v["hoehe"][1], *REGEN)) / 50) * 50) for n, v in z["zonen"].items()}
-    f = g["fluss"]; f = f[(f[:, 1] <= H) & (f[:, 1] > 42000)]; z["quellen"] = k["quellen"]; z["stoerungen"] = {a: round(b, 1) for a, b in lang.items()}; z["seetiefe"] = round(tiefe); eis, n = nd.label(k["gestein"] == Q["eis"]); z["eisfelder"] = [round(float(v), 1) for v in sorted(np.bincount(eis.ravel(), GEWICHT.ravel())[1:])[::-1][:8]] + [n]; z["schutz_ort"] = round(float(GEWICHT[k["ort"] & land].sum()), 1); return z
+    f = g["fluss"]; f = f[(f[:, 1] <= H) & (f[:, 1] > 42000)]; z["quellen"] = k["quellen"]; z["stoerungen"] = {a: round(b, 1) for a, b in lang.items()}; z["see"] = seegrund.werte(); eis, n = nd.label(k["gestein"] == Q["eis"]); z["eisfelder"] = [round(float(v), 1) for v in sorted(np.bincount(eis.ravel(), GEWICHT.ravel())[1:])[::-1][:8]] + [n]; z["schutz_ort"] = round(float(GEWICHT[k["ort"] & land].sum()), 1); return z
 
 
 def bauen(g, orte):
     k = klassen(g, orte); teile = grundkarte(); st, lang = stoerungen(k, None); qu = "".join(f'<!-- Quelle auf {h:.0f} m -->\n<circle cx="{x}" cy="{y}" r="170" fill="#7fc4ee" stroke="#1d4668" stroke-width="60"/>' for x, y, h in k["quellen"])
     mu = [(f'<path {STRICH["ueber"]} d="M0,0h900"/><path fill="#4a1f5c" d="M300,0l150,-260l150,260z"/>', "Überschiebung"), (f'<path {STRICH["quer"].replace("520 260", "260 110")} d="M0,0h900"/>', "Seitenverschiebung"), ('<circle cx="450" cy="0" r="170" fill="#7fc4ee" stroke="#1d4668" stroke-width="60"/>', "Quelle")]
-    s, tiefe = schnitt(g, k); karten = {"Gestein": themenkarte("Gestein", "Karte Bergsee, Entwurf. Was unter dem Boden liegt: Festgestein und Lockergestein.", k["gestein"], GESTEIN, teile, st + f'<g id="quellen">{qu}</g>', mu),
+    s = schnitt(seegrund.mit_grund(g), k); karten = {"Tiefe": seegrund.karte(teile), "Gestein": themenkarte("Gestein", "Karte Bergsee, Entwurf. Was unter dem Boden liegt: Festgestein und Lockergestein.", k["gestein"], GESTEIN, teile, st + f'<g id="quellen">{qu}</g>', mu),
               "Boden": themenkarte("Boden", "Karte Bergsee, Entwurf. Böden, abgeleitet aus Gestein, Hang, Höhe und Nässe.", k["boden"], BODEN, teile), "Lebensräume": themenkarte("Lebensräume", "Karte Bergsee, Entwurf. Was wächst, noch ohne Straßen und Häuser.", k["leben"], LEBEN, teile),
               "Schutzgebiete": themenkarte("Schutzgebiete", "Karte Bergsee, Entwurf.", k["schutz"], SCHUTZ, teile), "Schnitt": s}
     for n, t in karten.items(): (HIER / f"Karte Bergsee {n}.svg").write_text(t, encoding="utf-8")
-    z = messen(g, k, lang, tiefe); (HIER / "zahlen.json").write_text(json.dumps(z, ensure_ascii=False, indent=1), encoding="utf-8"); return k, z
+    z = messen(g, k, lang); (HIER / "zahlen.json").write_text(json.dumps(z, ensure_ascii=False, indent=1), encoding="utf-8"); return k, z
 
 
 if __name__ == "__main__":
