@@ -16,7 +16,7 @@ Der Wasseraustausch läuft über den Sund und ist begrenzt: Der See ist brackige
 ## Stichworte
 
 ## Verbunden mit
-- [[Marienkirche (Reetum)]] · [[Brand von Nesborg (1683)]] · [[Stadtrecht Reetum (1252)]] · [[Querfahrt (Nesborg)]] · [[Querfahrt (Reetum)]] · [[Regatta des Segelclubs]] · [[Küste und Westersund]] · [[Jan-Otto Andresen]] · [[Renate Timmermann]] · [[Die Glocke von Fischerwerder]] · [[Vogelwerder]]
+- [[Marienkirche (Reetum)]] · [[Brand von Nesborg (1683)]] · [[Stadtrecht Reetum (1252)]] · [[Querfahrt (Nesborg)]] · [[Querfahrt (Reetum)]] · [[Regatta des Segelclubs]] · [[Küste und Westersund]] · [[Die Glocke von Fischerwerder]] · [[Vogelwerder]]
 
 ## Fundstellen
 - [[Natur_und_Wetter_der_Lundharde#Der Lundsee]]

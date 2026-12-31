@@ -5,12 +5,12 @@ id: LU-P-00324
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00324"]
 alter: 47
-viertel: []
+viertel: ["[[Nesborg]]"]
 organisation: ["[[Feuerwehr Nesborg]]"]
 rolle: "Wehrführerin"
 ort: ["[[Nesborg]]"]
-ort_art: "Organisation"
-quelle: ["Feuerwehrbuch_Nesborg", "Stadtbuch_Nesborg", "Politisches_Netz_der_Lundharde"]
+ort_art: "Viertel"
+quelle: ["Feuerwehrbuch_Nesborg", "Stadtbuch_Nesborg", "Buch_der_Menschen_Nesborg", "Politisches_Netz_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Kirsten Dircksen
@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Wehrführerin · Feuerwehr Nesborg
+47 Jahre · Wehrführerin · Nesborg · Feuerwehr Nesborg
 
 ## Stichworte
 - Klein, kaum über eins sechzig, und in voller Montur von hinten nicht von den Jüngsten zu unterscheiden
@@ -29,9 +29,10 @@ tags: [lundharde, stichwort, person, entwurf]
 - geht bei großen Einsätzen mit hinein, statt draußen zu stehen, was ihr schon zweimal schriftlich untersagt wurde
 
 ## Verbunden mit
-- [[Feuerwehr Nesborg]] · [[Reetum]]
+- [[Nesborg]] · [[Feuerwehr Nesborg]] · [[Reetum]]
 
 ## Fundstellen
 - [[Feuerwehrbuch_Nesborg#Führungsdienste]]
 - [[Stadtbuch_Nesborg#Die Wehr]]
+- [[Buch_der_Menschen_Nesborg#Ortsweit]]
 - [[Politisches_Netz_der_Lundharde#Aktive Beteiligte außerhalb der Verwaltung]]

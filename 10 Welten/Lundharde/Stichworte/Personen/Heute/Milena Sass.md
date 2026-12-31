@@ -25,7 +25,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Nordhörn
 
 ## Verbunden mit
-- [[Nordhörn]] · [[Kaiviertel]]
+- [[Nordhörn]] · [[Marlene Blatt]] · [[Reinhold Sass]] · [[Kaiviertel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Nordhörn]]

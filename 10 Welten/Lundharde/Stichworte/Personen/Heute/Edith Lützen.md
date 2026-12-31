@@ -5,12 +5,12 @@ id: LU-P-00591
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00591"]
 alter: 61
-viertel: []
+viertel: ["[[Nesborg]]"]
 organisation: []
-rolle: "Schulleiterin — führt die kleinste Schule Nesborgs"
+rolle: "Schulleiterin der Domschule; Schulleiterin — führt die kleinste Schule Nesborgs"
 ort: ["[[Nesborg]]"]
-ort_art: "Organisation"
-quelle: ["Gebaeudefuehrer_der_Lundharde", "Stadtbuch_Nesborg", "Schulsystem_der_Lundharde"]
+ort_art: "Viertel"
+quelle: ["Buch_der_Menschen_Nesborg", "Gebaeudefuehrer_der_Lundharde", "Stadtbuch_Nesborg", "Schulsystem_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Edith Lützen
@@ -18,7 +18,7 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-61 Jahre · Schulleiterin — führt die kleinste Schule Nesborgs
+61 Jahre · Schulleiterin der Domschule · Schulleiterin — führt die kleinste Schule Nesborgs · Nesborg
 
 ## Stichworte
 - Schulleiterin: Edith Lützen (61)
@@ -26,9 +26,10 @@ tags: [lundharde, stichwort, person, entwurf]
 - Kleinste Schule Nesborgs, inklusiv
 
 ## Verbunden mit
-- [[Domschule (Nesborg)]]
+- [[Nesborg]] · [[Domschule (Nesborg)]]
 
 ## Fundstellen
+- [[Buch_der_Menschen_Nesborg#Ortsweit]]
 - [[Gebaeudefuehrer_der_Lundharde#N-33 · Domschule · C]]
 - [[Stadtbuch_Nesborg#Schulen und Kindergärten]]
 - [[Schulsystem_der_Lundharde#2 · Die acht Grundschulen]]

@@ -22,7 +22,7 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - Mühlenviertel
-- Jens (44) und Hanne-Charlotte Ohrt (42), Familie mit drei Kindern — zurückgekommen aus Hamburg, als Brittas Elternhaus frei wurde
+- Jens (44) und Hanne-Charlotte Ohrt (42), Familie mit drei Kindern — zurückgekommen aus Hamburg, als ihr Elternhaus frei wurde
 
 ## Verbunden mit
 - [[Mühlenviertel]]

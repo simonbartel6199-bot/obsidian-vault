@@ -17,7 +17,7 @@ Promenade — Uferstraße an der Nordkante, am Kurpark, benannt nach dem Spazier
 ## Stichworte
 
 ## Verbunden mit
-- [[Marktviertel (Nesborg)]] · [[Nesborg]] · [[Uferstraße]] · [[Haus am Kurpark (Nesborg)]] · [[Hotels im Backsteinlook (Nesborg)]] · [[Ole Priel]] · [[Rolf-Erik Frederiksen]]
+- [[Marktviertel (Nesborg)]] · [[Nesborg]] · [[Uferstraße]] · [[Haus am Kurpark (Nesborg)]] · [[Hotels im Backsteinlook (Nesborg)]] · [[Ole Priel]]
 
 ## Fundstellen
 - [[Stadtbuch_Nesborg#7 · Marktviertel]]

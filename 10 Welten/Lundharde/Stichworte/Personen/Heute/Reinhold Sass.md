@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Nordhörn
 
 ## Verbunden mit
-- [[Nordhörn]] · [[Torge Sass]]
+- [[Nordhörn]] · [[Milena Sass]] · [[Zofia Lange]] · [[Torge Sass]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Nordhörn]]

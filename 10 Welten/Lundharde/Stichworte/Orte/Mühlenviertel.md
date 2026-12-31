@@ -18,7 +18,7 @@ Das niedrigste, grünste und ruhigste Viertel, und das einzige, in dem Kinder au
 - Was dort steht: Jürgensmühle (R-22) — Müllerstraße 12, ein hölzerner Galerieholländer
 
 ## Verbunden mit
-- [[Reetum]] · [[Müllerstraße]] · [[Bardautor (Reetum)]] · [[Bestattungsinstitut Friedhof (Reetum)]] · [[Hühnerhof (Reetum)]] · [[Jürgensmühle (Reetum)]] · [[Mühlenmuseum (Reetum)]] · [[Tierarztpraxis Conda (Reetum)]] · [[Almut Sieh]] · [[Enno Kahl]] · [[Hanne-Charlotte Ohrt]] · [[Jens Ohrt]] · [[Kurt Bahnsen]] · [[Marga Thies]] · [[Nele Bahnsen]] · [[Nina Wedel]] · [[Ruben Domeyer]] · [[Silke Ruhe]] · [[Fuhrmannstraße]] · [[Hühnergasse]] · [[Nissengasse]] · [[Obstgasse]] · [[Seilerstraße]] · [[Stallstraße]] · [[Weißdorngasse]] · [[Zeughausgasse]]
+- [[Reetum]] · [[Müllerstraße]] · [[Bardautor (Reetum)]] · [[Bestattungsinstitut Friedhof (Reetum)]] · [[Hühnerhof (Reetum)]] · [[Jürgensmühle (Reetum)]] · [[Mühlenmuseum (Reetum)]] · [[Tierarztpraxis Conda (Reetum)]] · [[Almut Sieh]] · [[Dr. Insa Brand]] · [[Hanne-Charlotte Ohrt]] · [[Jens Ohrt]] · [[Fuhrmannstraße]] · [[Hühnergasse]] · [[Nissengasse]] · [[Obstgasse]] · [[Seilerstraße]] · [[Stallstraße]] · [[Weißdorngasse]] · [[Zeughausgasse]]
 
 ## Fundstellen
 - [[Stadtbuch_Reetum#9 · Mühlenviertel]]

@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Sülzviertel
 
 ## Verbunden mit
-- [[Sülzviertel]] · [[Nesborg]]
+- [[Sülzviertel]] · [[Bjarne Focken]] · [[Delphine Ahlmann]] · [[Mareike Ubben]] · [[Nesborg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Sülzviertel]]

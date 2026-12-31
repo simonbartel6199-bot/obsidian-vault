@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Gesellschaftsstruktur Reetums
 
-Ausgelagertes Buch zum *Stadtbuch Reetum* nach Skalenentscheidung. Die Kapitel X und XI des Stadtbuchs fassen später zusammen, was hier entsteht.
+**Zweck:** die Zahlen zur Bevölkerung von Reetum, wer wo wohnt, wovon man lebt und wer kommt und geht. Alle Angaben gelten für das Weltjahr 2026. Die einzelnen Leute stehen im [[Buch_der_Menschen_Reetum|Buch der Menschen Reetum]], Betriebe und Branchen in der [[Wirtschaft_der_Lundharde|Wirtschaft der Lundharde]].
 
 ---
 
@@ -18,7 +18,7 @@ Ausgelagertes Buch zum *Stadtbuch Reetum* nach Skalenentscheidung. Die Kapitel X
 | **Marktviertel** | 1,46 km² | 6.600 | 4.500/km² | Kanzleien und Praxen unten, wenige teure Wohnungen oben |
 | **Mühlenviertel** | 1,79 km² | 5.200 | 2.900/km² | freistehende kleine Häuser mit großen Gärten |
 | **Speicherviertel** | 0,67 km² | 4.500 | 6.700/km² | Gastronomie unten, Wohnungen in den oberen Geschossen |
-| außerhalb der Mauer | — | 1.000 | — | Bahnhofsumfeld, Klinikumsnähe, Höfe in der Marsch |
+| vor der Mauer | — | 1.000 | — | Bahnhofsumfeld, Klinikumsnähe, Höfe in der Marsch |
 | **Summe** | | **40.000** | | |
 
 Die Flächen sind die Blockflächen aus dem Stadtplan; die Straßen sind darin nicht enthalten. Die Ortslage misst insgesamt 7,58 km².
@@ -33,6 +33,7 @@ Median **39 Jahre** — jünger als der Landesschnitt, weil Hochschule und Gesam
 | 18 bis 29 | 15 % | 6.000 |
 | 30 bis 64 | 47 % | 18.800 |
 | 65 und älter | 21 % | 8.400 |
+| **Summe** | **100 %** | **40.000** |
 
 Rund **900 Studierende** der Hochschule für Ozeanografie wohnen in der Stadt und heben die Gruppe der 18- bis 29-Jährigen über den Durchschnitt.
 
@@ -66,6 +67,17 @@ Rund **19.000 Erwerbstätige**.
 - **2.200 Auspendler**, vor allem nach Nesborg und Norderhavn
 
 Reetum ist damit deutlich **Einpendlerstadt**.
+
+### Zieht mit
+
+| Zahl | Steht auch in |
+|---|---|
+| Einwohner der Stadt | Zahlenregister, Stadtbuch Reetum 1, Kreisbuch, Landbuch |
+| Einwohner und Median je Viertel | Stadtbuch Reetum 3, Buch der Menschen Reetum (Median) |
+| Haushalte 19.000 | Stadtbuch Reetum 17 |
+| Arbeitsplätze 21.300, Pendler | Stadtbuch Reetum 14 |
+| Beschäftigte von Wehr und Rettungsdienst | Zahlenregister, Feuerwehrbuch Reetum, Rettungsdienst |
+| Durchschnittsmiete | Stadtbuch Reetum |
 
 ---
 
@@ -135,6 +147,7 @@ In Reetum gibt es rund **21.300 Arbeitsplätze** — mehr als die 19.000 Erwerbs
 | Wasserwerk und Klärwerk | 45 |
 | Strom- und Fernwärmenetz | 20 |
 | Verwaltung der Stadtwerke | 10 |
+| **Summe** | **210** |
 
 Die Busfahrerinnen und Busfahrer sind die größte einzelne Berufsgruppe der Stadtwerke — bei einem Netz über alle Hauptstraßen, den Hafen, die Promenade und je eine Nebenstraße pro Viertel.
 
@@ -151,6 +164,7 @@ Die Busfahrerinnen und Busfahrer sind die größte einzelne Berufsgruppe der Sta
 | Häfen und Wasser | 25 |
 | Bürgermeisteramt und zentrale Dienste | 25 |
 | Umwelt und Stadtentwicklung | 20 |
+| **Summe** | **380** |
 
 Der **Bauhof** ist der größte Bereich — was zur Stadt passt: Wallgrünzug, Friedhof, versteckte Höfe, Ladehöfe und Kleingärten sind viel Grünfläche für 40.000 Einwohner.
 
@@ -170,6 +184,7 @@ Die übrigen rund 18.600 Arbeitsplätze verteilen sich auf etwa **2.900 Betriebe
 | Landwirtschaft und Fischerei | 1 % |
 | übrige | 2 % |
 | **Industrie** | **0 %** |
+| **Summe** | **100 %** |
 
 ### Was daraus folgt
 
@@ -183,11 +198,11 @@ Die übrigen rund 18.600 Arbeitsplätze verteilen sich auf etwa **2.900 Betriebe
 
 **Keine Industrie.** Wer produzierend arbeitet, fährt nach **Norderhavn** ins Gewerbegebiet am Hafen. Das erklärt einen großen Teil der 2.200 Auspendler.
 
-**Reibung:** Die Stadt lebt von öffentlichen Arbeitgebern und vielen kleinen Betrieben. Das macht sie krisenfest gegen einzelne Schließungen — aber sie hängt an Entscheidungen, die Kreis und Land treffen, nicht sie selbst.
+**Konflikt:** Die Stadt lebt von öffentlichen Arbeitgebern und vielen kleinen Betrieben. Das macht sie krisenfest gegen einzelne Schließungen — aber sie hängt an Entscheidungen, die Kreis und Land treffen, nicht sie selbst.
 
 ---
 
-## 4 · Konfession und Herkunft
+## 4 · Herkunft und Zugehörigkeit
 
 ### Die Konfessionen
 
@@ -197,6 +212,7 @@ Die übrigen rund 18.600 Arbeitsplätze verteilen sich auf etwa **2.900 Betriebe
 | katholisch — St. Jürgen und St. Gertrud | 9.500 | 24 % |
 | keiner Gemeinde zugehörig | 14.000 | 35 % |
 | übrige | 1.000 | 2 % |
+| **Summe** | **40.000** | **100 %** |
 
 Der Anteil ohne Gemeinde ist für eine norddeutsche Stadt eher niedrig. Das liegt daran, dass die Gemeinden hier tief im Alltag stecken: Kindergärten, Chöre, das Klinikum über die Hospitalstiftung.
 
@@ -212,6 +228,7 @@ Rund **3.200 Einwohner** haben eine Zuwanderungsgeschichte — acht Prozent, deu
 | Baltikum — Litauen, Lettland, Estland | 700 |
 | Schweden und Norwegen | 450 |
 | übrige | 750 |
+| **Summe** | **3.200** |
 
 ### Die dänische Gemeinschaft
 
@@ -268,7 +285,7 @@ Innerhalb der Mauer gibt es keine Baulücken: Jede Fläche ist bebaut, und die H
 
 ### Der Zielkonflikt
 
-**Reibung:** Bürgermeister Bernstein kann Wohnraum schaffen, indem er den Denkmalschutz lockert, oder indem er den Wallgrünzug bebaut. Beides würde die Stadt beschädigen, die er erhalten will. **Dr. Elke Steenkamp** vom Bauamt sagt bei beidem Nein und hat fachlich recht. **Ulrike Grönwold** sucht seit Jahren nach einem dritten Weg.
+**Konflikt:** Bürgermeister Bernstein kann Wohnraum schaffen, indem er den Denkmalschutz lockert, oder indem er den Wallgrünzug bebaut. Beides würde die Stadt beschädigen, die er erhalten will. **Dr. Elke Steenkamp** vom Bauamt sagt bei beidem Nein und hat fachlich recht. **Ulrike Grönwold** sucht seit Jahren nach einem dritten Weg.
 
 ---
 

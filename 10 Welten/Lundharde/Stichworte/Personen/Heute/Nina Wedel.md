@@ -26,8 +26,8 @@ tags: [lundharde, stichwort, person, entwurf]
 - vor der Mauer
 
 ## Verbunden mit
-- [[Reetum]] · [[Mühlenviertel]]
+- [[Reetum]] · [[Rita Balzer]] · [[Mühlenviertel]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Reetum#Außerhalb der Mauer]]
+- [[Buch_der_Menschen_Reetum#Vor der Mauer]]
 - [[Stadtbuch_Reetum#15 · Menschen]]

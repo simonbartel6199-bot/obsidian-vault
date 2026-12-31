@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Kaiviertel
 
 ## Verbunden mit
-- [[Kaiviertel]] · [[Broder Fehn]] · [[Kalle Diercks]]
+- [[Kaiviertel]] · [[Kalle Diercks]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Kaiviertel]]

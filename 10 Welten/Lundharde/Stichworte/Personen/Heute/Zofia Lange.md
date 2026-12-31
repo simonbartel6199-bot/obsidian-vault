@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Speicherviertel
 
 ## Verbunden mit
-- [[Speicherviertel]] · [[Marlene Blatt]] · [[Museum 1683 (Reetum)]]
+- [[Speicherviertel]] · [[Marlene Blatt]] · [[Reinhold Sass]] · [[Museum 1683 (Reetum)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Speicherviertel]]

@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Marktviertel
 
 ## Verbunden mit
-- [[Marktviertel (Nesborg)]] · [[Nesborg]]
+- [[Marktviertel (Nesborg)]] · [[Jan-Otto Andresen]] · [[Nesborg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Marktviertel]]

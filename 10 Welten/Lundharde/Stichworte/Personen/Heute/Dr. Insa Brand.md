@@ -27,7 +27,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Insa Brand (49), Hausärztin am Markt — Praxis im Erdgeschoss, Wohnung darüber, wie es hier üblich ist
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Hauke Petersen]] · [[Reetum]] · [[Mühlenviertel]]
+- [[Marktviertel (Reetum)]] · [[Reetum]] · [[Mühlenviertel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Marktviertel]]

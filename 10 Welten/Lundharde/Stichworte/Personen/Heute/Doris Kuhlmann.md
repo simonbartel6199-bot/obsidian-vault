@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Speicherviertel
 
 ## Verbunden mit
-- [[Speicherviertel]] · [[Hinnerk Struve]]
+- [[Speicherviertel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Speicherviertel]]

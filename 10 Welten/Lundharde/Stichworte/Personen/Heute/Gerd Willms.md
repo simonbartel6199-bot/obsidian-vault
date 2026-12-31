@@ -29,5 +29,5 @@ tags: [lundharde, stichwort, person, entwurf]
 - [[Reetum]] · [[Ferdi Hoop]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Reetum#Außerhalb der Mauer]]
+- [[Buch_der_Menschen_Reetum#Vor der Mauer]]
 - [[Stadtbuch_Reetum#15 · Menschen]]

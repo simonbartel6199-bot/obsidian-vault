@@ -27,7 +27,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Kurpark und Landzunge
 
 ## Verbunden mit
-- [[Kurpark und Landzunge]] · [[Mads Dalgaard]]
+- [[Kurpark und Landzunge]] · [[Klaus-Jürgen Deichmann]] · [[Mads Dalgaard]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Kurpark und Landzunge]]

@@ -21,7 +21,7 @@ Standort: ehemalige Wagenremise am Bardautor, Mühlenviertel · Adresse: Große 
 - Langgestreckte Remise mit Toren zur Hofseite, Backstein, flaches Satteldach
 
 ## Verbunden mit
-- [[Mühlenviertel]] · [[Große Burgstraße]] · [[Kurt Bahnsen]]
+- [[Mühlenviertel]] · [[Große Burgstraße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#R-25 · Fahrradverleih der Stadt · C]]

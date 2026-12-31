@@ -17,7 +17,7 @@ Speicherstraße — Nebenstraße in der Südhälfte, an St. Jürgen, benannt nac
 ## Stichworte
 
 ## Verbunden mit
-- [[Mühlenviertel]] · [[Reetum]] · [[St. Jürgen (Reetum)]] · [[Enno Kahl]]
+- [[Mühlenviertel]] · [[Reetum]] · [[St. Jürgen (Reetum)]]
 
 ## Fundstellen
 - [[Stadtbuch_Reetum#9 · Mühlenviertel]]

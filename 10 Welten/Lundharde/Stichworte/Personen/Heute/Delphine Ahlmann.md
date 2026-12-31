@@ -28,7 +28,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Geführt von Delphine Ahlmann (33)
 
 ## Verbunden mit
-- [[Sandviertel]] · [[Am Sande]] · [[Nesborg]]
+- [[Sandviertel]] · [[Katrin Focken]] · [[Am Sande]] · [[Nesborg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Sandviertel]]

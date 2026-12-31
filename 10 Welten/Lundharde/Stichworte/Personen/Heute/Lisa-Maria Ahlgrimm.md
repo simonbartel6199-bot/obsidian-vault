@@ -25,7 +25,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Nordhörn
 
 ## Verbunden mit
-- [[Nordhörn]] · [[Bettina Vollbehr]]
+- [[Nordhörn]] · [[Bettina Vollbehr]] · [[Sanne Bendtsen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Nordhörn]]

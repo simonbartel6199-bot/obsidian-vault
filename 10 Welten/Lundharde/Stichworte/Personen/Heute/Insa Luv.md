@@ -25,7 +25,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Vorsitz: Insa Luv (46)
 
 ## Verbunden mit
-- [[Segelclub Reetum]]
+- [[Broder Fehn]] · [[Segelclub Reetum]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Sport]]

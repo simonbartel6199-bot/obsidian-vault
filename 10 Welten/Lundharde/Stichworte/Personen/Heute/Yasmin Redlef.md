@@ -25,7 +25,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Nordhörn
 
 ## Verbunden mit
-- [[Nordhörn]]
+- [[Nordhörn]] · [[Bogdan Ilves]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Nordhörn]]

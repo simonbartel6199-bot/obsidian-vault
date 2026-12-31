@@ -19,7 +19,7 @@ Stadtbibliothek
 - Vorsitz — wenn man es so nennen will: Marlene Blatt (61)
 
 ## Verbunden mit
-- [[Reetum]] · [[Marlene Blatt]] · [[Marlen Otten]]
+- [[Reetum]] · [[Marlene Blatt]]
 
 ## Fundstellen
 - [[Vereinsbuch_der_Lundharde#Musik und Lesen]]

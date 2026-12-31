@@ -25,7 +25,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Speicherviertel
 
 ## Verbunden mit
-- [[Speicherviertel]] · [[Fenja Kroll]] · [[Jonte Rickmers]]
+- [[Speicherviertel]] · [[Fenja Kroll]] · [[Vincent Kellermann]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Speicherviertel]]

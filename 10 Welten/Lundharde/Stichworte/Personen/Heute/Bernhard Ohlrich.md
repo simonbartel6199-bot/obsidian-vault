@@ -27,7 +27,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Domhalbinsel
 
 ## Verbunden mit
-- [[Domhalbinsel]] · [[Liis Kalnins]]
+- [[Domhalbinsel]] · [[Andris Kalnins]] · [[Ellen Schuback]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Nesborg#Domhalbinsel]]

@@ -27,7 +27,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Klaus Grewe (61), Ratsapotheke — vierte Generation im selben Haus, führt den Apothekergarten hinter der Offizin weiter, weil sein Vater es tat und dessen Vater auch
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Reetum]]
+- [[Marktviertel (Reetum)]] · [[Lisa Grewe]] · [[Renate Söth]] · [[Reetum]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Marktviertel]]

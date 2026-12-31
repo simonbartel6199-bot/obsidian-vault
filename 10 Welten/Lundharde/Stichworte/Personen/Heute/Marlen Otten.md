@@ -26,7 +26,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Marktviertel
 
 ## Verbunden mit
-- [[Marktviertel (Reetum)]] · [[Reetum]] · [[Buchclub]] · [[Marlene Blatt]]
+- [[Marktviertel (Reetum)]] · [[Marlene Blatt]] · [[Reetum]] · [[Buchclub]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Reetum#Marktviertel]]

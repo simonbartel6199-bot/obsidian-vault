@@ -3,13 +3,31 @@ dokumentart: kanon
 ---
 # Buch der Menschen Nesborgs
 
-Ausgelagertes Buch zum *Stadtbuch Nesborg*.
+**Zweck:** die Leute, die man in Nesborg aus dem Alltag kennt, nach Vierteln. Altersangaben zum Weltjahr 2026. Wer mit wem zu tun hat, steht im [[Beziehungsnetz_Nesborg|Beziehungsnetz Nesborg]], wer einem Verein vorsitzt, im [[Vereinsbuch_der_Lundharde|Vereinsbuch]].
 
-> **Abgrenzung:** Hier steht kein Institutionen-Personal — wer eine Amtsbezeichnung, ein Aktenzeichen oder einen
-> Vorstandstitel bräuchte, gehört ins Stadtbuch oder ins Vereinsbuch. Hier zählt nur der Alltag. Jede Person ist an einem bereits beschriebenen Ort verankert,
-> das Alter folgt dem Median des jeweiligen Viertels.
->
-> **Ausnahme:** Ämter dürfen hier stehen, wenn sie nicht zu weit oben sitzen, eine kleine Einrichtung führen oder es organisch Sinn ergibt.
+---
+
+## Ortsweit
+
+Diese Leute stehen für die ganze Stadt. Was sie ausmacht, steht im [[Stadtbuch_Nesborg|Stadtbuch Nesborg]].
+
+| Name | Alter | Rolle |
+|---|---|---|
+| Hanne Wittrock | 54 | Bürgermeisterin |
+| Konrad Steinkamp | 63 | Bischof |
+| Ansgar Kirchhoff | 57 | Dompropst |
+| Christine Sengbusch | 44 | Domkapellmeisterin |
+| Johannes Homann | 58 | Pfarrer an St. Marien |
+| Klemens Brockhaus | 52 | Pfarrer an St. Laurentius |
+| Ludger Kleefisch | 60 | Pfarrer an St. Katharinen |
+| Kirsten Dircksen | 47 | Wehrführerin |
+| Carsten Kaltenbach | 51 | Leiter des Tagdienstes |
+| Nadine Köster | 45 | Wachleiterin |
+| Reiko Ahlborn | 47 | Wachleiter |
+| Cornelia Johannsen | 58 | Schulleiterin der Sandschule |
+| Edith Lützen | 61 | Schulleiterin der Domschule |
+| Sascha Clausen | 48 | Schulleiter der Gemeinschaftsschule |
+| Andre Behrens | 51 | Schulleiter der Berufsbildenden Schule |
 
 ---
 
@@ -23,7 +41,7 @@ Ausgelagertes Buch zum *Stadtbuch Nesborg*.
 
 **Jan-Otto Andresen (58), Bootsbauer am Stintmarkt.** Werkstatt direkt am Wasser, Rutsche zum See. Repariert, was auf dem Lundsee schwimmt, und baut im Winter ein Boot im Jahr. Wohnt über der Werkstatt, seit vierzig Jahren dieselbe Aussicht.
 
-**Gesa Momsen (52), wohnt am Bogen.** Haus in der prunkvollsten Zeile, geerbt von der Großmutter, arbeitet in Reetum bei der Kreisverwaltung und pendelt täglich. Vermietet kein Zimmer an Gäste, obwohl sie könnte, und wird deshalb von den Nachbarn für etwas seltsam gehalten.
+**Gesa Momsen (52), wohnt am Stintmarkt.** Haus in der prunkvollsten Zeile, geerbt von der Großmutter, arbeitet in Reetum bei der Kreisverwaltung und pendelt täglich. Vermietet kein Zimmer an Gäste, obwohl sie könnte, und wird deshalb von den Nachbarn für etwas seltsam gehalten.
 
 **Jens Wiechmann (44), Brückenwart.** Zuständig für Lundburg- und Herrenbrücke: Geländer, Beleuchtung, Fugen, im Winter das Streuen. Steht öfter auf der Brücke als irgendwo sonst und kennt jeden, der regelmäßig hinübergeht.
 
@@ -41,9 +59,7 @@ Ausgelagertes Buch zum *Stadtbuch Nesborg*.
 
 **Andris (47) und Liis Kalnins (44), Familie mit zwei Kindern.** Er Steinmetz an der Dombauhütte unter Ohlrich, sie in der Verwaltung des Stifts. Kamen vor achtzehn Jahren aus Lettland für ein Restaurierungsprojekt und blieben.
 
-### Leise Verbindungen
-
-Ohlrich hat Kalnins geholt und weiß, dass er ihn nicht halten kann. Vollrath und Kalnins arbeiten am selben Bau, kommen sich aber nie in die Quere. Brar kauft bei Sörensen, was der Fischer nicht liefert. Wiechmann grüßt Dethlefsen jeden Morgen von der Brücke aus. Kraaz schickt Führungsgäste zu Brar und hat ihm das nie gesagt. Mehrens und Tychsen kaufen bei Sörensen, obwohl es teurer ist.
+*Verbindungen dieses Teilgebiets: [[Beziehungsnetz_Nesborg|Beziehungsnetz Nesborg]], Abschnitt „Domhalbinsel“.*
 
 ---
 
@@ -73,9 +89,7 @@ Ohlrich hat Kalnins geholt und weiß, dass er ihn nicht halten kann. Vollrath un
 
 **Nadja Winkler (42), Kellnerin und Saisonkraft.** Arbeitet von April bis Oktober in drei verschiedenen Häusern am Kurpark, im Winter in Reetum. Wohnt in einer Personalwohnung, die ihr nicht gehört, und hat sich daran gewöhnt.
 
-### Leise Verbindungen
-
-Grothmann bezieht sein Mehl aus Reetum. Timmermann verkauft an Brar auf der Halbinsel. Lundgreen schickt Gäste zu Yildiz, wenn sein Frühstück ausverkauft ist. Kaminski kauft jeden Tag bei Grothmann. Deichmann fährt Pahl nach Hause, wenn der letzte Zug zu spät kommt. Winkler hat bei Lundgreen angefangen und ist inzwischen bei dreien.
+*Verbindungen dieses Teilgebiets: [[Beziehungsnetz_Nesborg|Beziehungsnetz Nesborg]], Abschnitt „Marktviertel“.*
 
 ---
 
@@ -105,9 +119,7 @@ Grothmann bezieht sein Mehl aus Reetum. Timmermann verkauft an Brar auf der Halb
 
 **Simone Wandschneider (48), Tagesmutter.** Fünf Kinder in der eigenen Wohnung, Garten im Hinterhof, Mittagsschlaf ist heilig. Die Warteliste ist länger als bei jedem Kindergarten der Stadt.
 
-### Leise Verbindungen
-
-Meints und Wandschneider haben ihre Kinder wechselseitig betreut, bevor beide zur Schule kamen. Krögel bringt Vogt mit, was sie selbst nicht mehr schleppt. Hinrichs und Bötticher stehen morgens in derselben Schlange. Krause fährt bei Vogt zweimal die Woche vorbei. Ahlmann kauft ihr Fleisch bei Focken im Sülzviertel. Rasmussen und Zarins arbeiten für denselben Betrieb.
+*Verbindungen dieses Teilgebiets: [[Beziehungsnetz_Nesborg|Beziehungsnetz Nesborg]], Abschnitt „Sandviertel“.*
 
 ---
 
@@ -135,9 +147,7 @@ Meints und Wandschneider haben ihre Kinder wechselseitig betreut, bevor beide zu
 
 **Waltraud Meier (81), älteste Bewohnerin des Viertels.** Wohnt über einer Werkstatt und beschwert sich nie über den Lärm, weil ihr Mann vierzig Jahre lang selbst darin gearbeitet hat.
 
-### Leise Verbindungen
-
-Nickelsen arbeitet für Steenbock, Steenbock für die Denkmalpflege, Schuback für beide. Ubben kocht mittags mit Fleisch von Focken. Vaher und Kramer wohnen im selben Haus. Roth hat Kramer in die Gemeinde geholt. Meier kannte Steenbocks Großvater.
+*Verbindungen dieses Teilgebiets: [[Beziehungsnetz_Nesborg|Beziehungsnetz Nesborg]], Abschnitt „Sülzviertel“.*
 
 ---
 
@@ -157,7 +167,4 @@ Nickelsen arbeitet für Steenbock, Steenbock für die Denkmalpflege, Schuback f�
 
 **Rolf-Erik Frederiksen (37), Fahrradverleih an der Promenade.** Vermietet von April bis Oktober, repariert das ganze Jahr. Hat sich auf E-Bikes umgestellt, weil die Gäste älter werden.
 
-### Leise Verbindungen
-
-Dalgaard und Skov arbeiten zweihundert Meter auseinander und sehen sich täglich. Grabowski und Timmermann kennen sich seit vierzig Jahren. Hamkens räumt den Weg frei, bevor Kaminski morgens seine Runde geht. Hagen schickt Gäste zu Osman in die Physiotherapie.
-
+*Verbindungen dieses Teilgebiets: [[Beziehungsnetz_Nesborg|Beziehungsnetz Nesborg]], Abschnitt „Kurpark und Landzunge“.*
