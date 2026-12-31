@@ -108,6 +108,8 @@
 <polyline points="-90.20,-24.50 -90.20,-25.52" fill="none" stroke="#555" stroke-width="0.4" />
 <polyline points="-90.20,-24.50 -84.00,-25.77" fill="none" stroke="#555" stroke-width="0.4" />
 <polyline points="-60.60,-33.50 -61.86,-33.25 -63.12,-32.71 -64.38,-31.97 -65.63,-31.12 -66.89,-30.28 -68.15,-29.58 -69.41,-29.10 -70.67,-28.90 -71.92,-29.00 -73.18,-29.35 -74.44,-29.90 -75.70,-30.55 -76.96,-31.18 -78.22,-31.69 -79.47,-31.99 -80.73,-32.03 -81.99,-31.81 -83.25,-31.34 -84.51,-30.71 -85.77,-29.98 -87.03,-29.28 -88.28,-28.68 -89.54,-28.27 -90.80,-28.10" fill="none" stroke="#e0402c" stroke-width="0.45" />
+<polyline points="-62.80,-29.20 -62.00,-28.80" fill="none" stroke="#c98a00" stroke-width="0.5"/>
+<text x="-60.0" y="-27.4" font-size="1.3" text-anchor="start">Lampe</text>
 <text x="-58.0" y="-15.0" font-size="1.3" text-anchor="start">Westkurve: ein Rang,</text>
 <text x="-58.0" y="-13.2" font-size="1.3" text-anchor="start">72 Stehstufen, 36° steil</text>
 <text x="-46.5" y="-0.5" font-size="1.1" text-anchor="middle">Spielfeld</text>
