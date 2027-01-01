@@ -1,6 +1,6 @@
 {
  "zweck": "Recherchierte Herstellerangaben für die Fahrzeuge der Fuhrparkdokumente (hersteller.py). Werte in Normeinheit, jeder mit https-Quelle und Abrufdatum; Farben werden nicht geprüft. Einträge nur über „hersteller.py eintragen“.",
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "modelle": {
   "Ahorn Camp CV 560 auf Renault Master|2026": {
    "bezeichnung": "Ahorn Camp CV 560 auf Renault Master",
@@ -93,6 +93,143 @@
     },
     "leergewicht_kg": {
      "nicht_pruefbar": "BMW-Datenblatt nicht abrufbar; ADAC nennt 1.570 kg (EU, mit Fahrer), Wikipedia 1.535 kg (Schaltgetriebe) bzw. 1.570 kg (SMG); Bezugsnorm unklar, 1.550 kg nicht belegt"
+    }
+   }
+  },
+  "Citroën Typ H (HY)|1968": {
+   "bezeichnung": "Citroën Typ H (HY)",
+   "baujahr": "1968",
+   "werte": {
+    "leistung_ps": {
+     "wert": 45,
+     "quelle": "https://www.media.stellantis.com/br-pt/citroen/press/sinonimo-de-robustez-versatilidade-e-eficiencia-citroen-type-h-celebra-75-anos-do-inicio-de-producao",
+     "abgerufen": "2027-01-01",
+     "hinweis": "HY 72 (1.628 cm³): 45 cv bei 4.200/min laut Stellantis-Pressetext (Herstellerquelle, aber nicht zeitgenössisch). Gleicher Wert in L'Expert Automobile ('45 CV à 4.200 tr/mn'). Ob SAE- oder DIN-PS, ist nicht angegeben."
+    },
+    "zylinder": {
+     "wert": 4,
+     "quelle": "https://media.franzose.com/books/Citroen/Type%20H%20-%20HY/50%20Citroen%20H%201000-1600%20Essence%20Dies-V1.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Moteur Citroën type H 72: 4 Zylinder, 72 × 100 mm, 1.628 cm³. Quelle ist die Werkstattschrift 'L'Expert Automobile', kein Werksprospekt; ein Werksprospekt von 1968 wurde nicht gefunden. Stellantis nennt ebenfalls 4 Zylinder in Reihe."
+    },
+    "antrieb": {
+     "wert": [
+      "vorderrad",
+      "front",
+      "frontantrieb",
+      "vorderradantrieb",
+      "traction"
+     ],
+     "quelle": "https://www.media.stellantis.com/br-pt/citroen/press/sinonimo-de-robustez-versatilidade-e-eficiencia-citroen-type-h-celebra-75-anos-do-inicio-de-producao",
+     "abgerufen": "2027-01-01",
+     "hinweis": "'tração dianteira' (Stellantis-Pressetext)"
+    },
+    "laenge_mm": {
+     "wert": 4278,
+     "quelle": "https://media.franzose.com/books/Citroen/Type%20H%20-%20HY/50%20Citroen%20H%201000-1600%20Essence%20Dies-V1.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Longueur hors tout, HY Fourgon. Kein Werksprospekt gefunden; die Quelle ist die Werkstattschrift 'L'Expert Automobile'. Bestätigt durch Revue Technique Automobile (http://www.ckc.dk/pubs/Citroen-HY-rta%20manual.pdf: 4,278 m). Der Stellantis-Pressetext nennt 4,26 m, aber für den ursprünglichen Type H mit 1.911-cm³-Motor, also eine andere Ausführung."
+    },
+    "breite_mm": {
+     "wert": 1997,
+     "quelle": "https://media.franzose.com/books/Citroen/Type%20H%20-%20HY/50%20Citroen%20H%201000-1600%20Essence%20Dies-V1.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Largeur hors tout, Fourgon de série: 1,997 m (mit zweiter Seitentür 2,042 m). Kein Werksprospekt; bestätigt durch RTA (1,997 m). Stellantis nennt 1,99 m für den ursprünglichen Type H."
+    },
+    "hoehe_mm": {
+     "wert": 2291,
+     "quelle": "https://media.franzose.com/books/Citroen/Type%20H%20-%20HY/50%20Citroen%20H%201000-1600%20Essence%20Dies-V1.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Hauteur (à vide), Fourgon: 2,291 m. Kein Werksprospekt; bestätigt durch RTA (2,291 m)."
+    },
+    "leergewicht_kg": {
+     "wert": 1370,
+     "quelle": "https://media.franzose.com/books/Citroen/Type%20H%20-%20HY/50%20Citroen%20H%201000-1600%20Essence%20Dies-V1.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "'Poids total en ordre de marche', HY Fourgon: 1.370 kg. Kein Werksprospekt; bestätigt durch RTA (1.370 kg). Stellantis nennt 1.400 kg für den ursprünglichen Type H (andere Ausführung)."
+    }
+   }
+  },
+  "Cupra Born Endurance 170 kW 79 kWh|2026": {
+   "bezeichnung": "Cupra Born Endurance 170 kW 79 kWh",
+   "baujahr": "2026",
+   "werte": {
+    "leistung_kw": {
+     "wert": 170,
+     "quelle": "https://www.cupra.com/content/dam/countries/de/cupra-website/pdf/preisliste/Preisliste_CUPRA_Born_30-07-2026.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "leistung_ps": {
+     "wert": 231,
+     "quelle": "https://www.cupra.com/content/dam/countries/de/cupra-website/pdf/preisliste/Preisliste_CUPRA_Born_30-07-2026.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "leistung_kw_2": {
+     "wert": 11,
+     "quelle": "https://www.cupra.com/content/dam/countries/de/cupra-website/pdf/preisliste/Preisliste_CUPRA_Born_30-07-2026.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Maximale AC-Ladeleistung (Wechselstrom), keine Motorleistung"
+    },
+    "leistung_kw_3": {
+     "wert": 183,
+     "quelle": "https://www.cupra.com/content/dam/countries/de/cupra-website/pdf/preisliste/Preisliste_CUPRA_Born_30-07-2026.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Maximale DC-Ladeleistung (Gleichstrom), keine Motorleistung"
+    },
+    "drehmoment_nm": {
+     "wert": 350,
+     "quelle": "https://www.cupra.com/content/dam/countries/de/cupra-website/pdf/preisliste/Preisliste_CUPRA_Born_30-07-2026.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Laut Preisliste 07/2026 (Facelift 2026) 350 Nm. 310 Nm galt für das Vor-Facelift-Modell (cupraofficial.de, ev-database MY25). Bestätigt durch den Cupra-Katalog 06/2026 (350 Nm) und ADAC (350 Nm)."
+    },
+    "akku_kwh": {
+     "wert": 79,
+     "quelle": "https://www.cupra.com/content/dam/countries/de/cupra-website/pdf/preisliste/Preisliste_CUPRA_Born_30-07-2026.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "netto"
+    },
+    "akku_kwh_2": {
+     "wert": 84,
+     "quelle": "https://www.cupra.com/content/dam/countries/de/cupra-website/pdf/preisliste/Preisliste_CUPRA_Born_30-07-2026.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "brutto"
+    },
+    "vmax_kmh": {
+     "wert": 160,
+     "quelle": "https://www.cupra.com/content/dam/countries/de/cupra-website/pdf/preisliste/Preisliste_CUPRA_Born_30-07-2026.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "laenge_mm": {
+     "wert": 4336,
+     "quelle": "https://www.cupra.com/content/dam/countries/de/cupra-website/pdf/preisliste/Preisliste_CUPRA_Born_30-07-2026.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "breite_mm": {
+     "wert": 1809,
+     "quelle": "https://www.cupra.com/content/dam/countries/de/cupra-website/pdf/preisliste/Preisliste_CUPRA_Born_30-07-2026.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "hoehe_mm": {
+     "wert": 1543,
+     "quelle": "https://www.cupra.com/content/dam/countries/de/cupra-website/pdf/preisliste/Preisliste_CUPRA_Born_30-07-2026.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "breite_mm_2": {
+     "wert": 2070,
+     "quelle": "https://www.cupra.com/content/dam/countries/de/cupra-website/pdf/preisliste/Preisliste_CUPRA_Born_30-07-2026.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Breite inkl. Außenspiegel"
+    },
+    "radstand_mm": {
+     "wert": 2766,
+     "quelle": "https://www.cupra.com/content/dam/countries/de/cupra-website/pdf/preisliste/Preisliste_CUPRA_Born_30-07-2026.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "leergewicht_kg": {
+     "wert": 1964,
+     "quelle": "https://www.cupra.com/content/dam/countries/de/cupra-website/pdf/preisliste/Preisliste_CUPRA_Born_30-07-2026.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Leergewicht mit Fahrer (75 kg)"
     }
    }
   },
@@ -1818,6 +1955,71 @@
     }
    }
   },
+  "Peugeot 208 Hybrid 110 e-DSC6|2026": {
+   "bezeichnung": "Peugeot 208 Hybrid 110 e-DSC6",
+   "baujahr": "2026",
+   "werte": {
+    "leistung_kw": {
+     "wert": 81,
+     "quelle": "https://www.peugeot.de/content/dam/peugeot/germany/downloads/Preisliste_208.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Systemleistung; Verbrenner allein 74 kW (101 PS)"
+    },
+    "leistung_ps": {
+     "wert": 110,
+     "quelle": "https://www.peugeot.de/content/dam/peugeot/germany/downloads/Preisliste_208.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Systemleistung"
+    },
+    "hubraum_l": {
+     "wert": 1.199,
+     "quelle": "https://www.peugeot.de/content/dam/peugeot/germany/downloads/Preisliste_208.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "1.199 cm³ (Dokument: 1,2 l gerundet)"
+    },
+    "zylinder": {
+     "wert": 3,
+     "quelle": "https://www.peugeot.de/content/dam/peugeot/germany/downloads/Preisliste_208.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "gaenge": {
+     "wert": 6,
+     "quelle": "https://www.peugeot.de/content/dam/peugeot/germany/downloads/Preisliste_208.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "6-Gang-Doppelkupplungsgetriebe"
+    },
+    "antrieb": {
+     "wert": [
+      "vorderrad",
+      "front",
+      "frontantrieb",
+      "fwd",
+      "vorderradantrieb"
+     ],
+     "quelle": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/peugeot/208/2generation-facelift/353641",
+     "abgerufen": "2027-01-01",
+     "hinweis": "ADAC-Autokatalog (Herstellerangabe Antriebsart Vorderrad); in der geöffneten Peugeot-Preisliste keine ausdrückliche Antriebsangabe gefunden"
+    },
+    "laenge_mm": {
+     "wert": 4055,
+     "quelle": "https://www.carplanet.ch/fileadmin/user_upload/uploads/Broschuere_Peugeot_208_2026.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Peugeot-Broschüre 208 2026 (Schweiz), auf Händlerseite gehostet; Maße in der DE-Preisliste nicht auslesbar. ADAC-Herstellerangabe ebenfalls 4055"
+    },
+    "breite_mm": {
+     "wert": 1745,
+     "quelle": "https://www.carplanet.ch/fileadmin/user_upload/uploads/Broschuere_Peugeot_208_2026.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "ohne Spiegel; mit Spiegeln 1960, Spiegel eingeklappt 1760. Broschüre auf Händlerseite gehostet"
+    },
+    "hoehe_mm": {
+     "wert": 1430,
+     "quelle": "https://www.carplanet.ch/fileadmin/user_upload/uploads/Broschuere_Peugeot_208_2026.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Broschüre auf Händlerseite gehostet; ADAC-Herstellerangabe ebenfalls 1430"
+    }
+   }
+  },
   "Peugeot E-208 GTi|?": {
    "bezeichnung": "Peugeot E-208 GTi",
    "baujahr": "?",
@@ -1863,6 +2065,150 @@
     }
    }
   },
+  "Renault Master|2026": {
+   "bezeichnung": "Renault Master",
+   "baujahr": "2026",
+   "werte": {
+    "leistung_kw": {
+     "wert": 96,
+     "quelle": "https://geschaeftskunden.renault.de/master-modelluebersicht/renault-master/dieselmotor.html",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Blue dCi 130, 96 kW bei 3.500/min"
+    },
+    "leistung_ps": {
+     "wert": 130,
+     "quelle": "https://cdn.group.renault.com/ren/ch/renault-new-cars/pricelists/Renault_New_Master_Kastenwagen_d.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "96 (130) kW (PS), Preisliste Renault Schweiz, gültig ab November 2026"
+    },
+    "gaenge": {
+     "wert": 6,
+     "quelle": "https://geschaeftskunden.renault.de/master-modelluebersicht/renault-master/dieselmotor.html",
+     "abgerufen": "2027-01-01",
+     "hinweis": "BVM6 = manuelles 6-Gang-Getriebe; Blue dCi 130 nur als Schalter"
+    },
+    "antrieb": {
+     "wert": [
+      "vorderrad",
+      "front",
+      "frontantrieb",
+      "vorderradantrieb",
+      "fwd"
+     ],
+     "quelle": "https://cdn.group.renault.com/ren/ch/renault-new-cars/pricelists/Renault_New_Master_Kastenwagen_d.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "2.0 Blue dCi 130 ist im Abschnitt 'Master Kastenwagen – Frontantrieb' gelistet"
+    },
+    "laenge_mm": {
+     "von": 5681,
+     "bis": 6311,
+     "quelle": "https://cdn.group.renault.com/ren/ch/renault-new-cars/pricelists/Renault_New_Master_Kastenwagen_d.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Kastenwagen mit Frontantrieb: L2 = 5.681 mm, L3 = 6.311 mm (L4 mit 7.075 mm nur mit Heckantrieb). Die Ausführung des Dokuments (Camper) ist nicht genannt. Die Renault-Preisliste Österreich nennt für L2 5.780 mm und die britische Broschüre 5.680 mm."
+    },
+    "breite_mm": {
+     "wert": 2080,
+     "quelle": "https://cdn.group.renault.com/ren/ch/renault-new-cars/pricelists/Renault_New_Master_Kastenwagen_d.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Gesamtbreite ohne Spiegel; mit Außenspiegeln 2.466 mm"
+    },
+    "hoehe_mm": {
+     "von": 2500,
+     "bis": 2780,
+     "quelle": "https://cdn.group.renault.com/ren/ch/renault-new-cars/pricelists/Renault_New_Master_Kastenwagen_d.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Höhe bei Leergewicht: H2 2.500 mm, H3 2.780 mm. Keine Werksausführung hat 2.600 mm; ein Camper-Ausbau kann abweichen."
+    }
+   }
+  },
+  "Renault Rafale E-Tech 4x4 300|2025": {
+   "bezeichnung": "Renault Rafale E-Tech 4x4 300",
+   "baujahr": "2025",
+   "werte": {
+    "leistung_kw": {
+     "wert": 221,
+     "quelle": "https://cdn.group.renault.com/ren/at/renaultat/downloadcenter/rafale/preisliste-rafale.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Systemleistung 221 (300); ebenso Renault-Pressemappe DE/Presse-Service"
+    },
+    "leistung_ps": {
+     "wert": 300,
+     "quelle": "https://media.renault.com/download?n=PDF+-+Renault+Rafale+E-Tech+4x4+300+HP%3A+putting+the+high-performance+%22super-hybrid%22+to+the+test&picid=513656",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Systemleistung 300 PS"
+    },
+    "drehmoment_nm": {
+     "nicht_pruefbar": "Renault nennt kein Systemdrehmoment, nur Einzelwerte 230 Nm (Verbrenner) / 205 Nm (E-Motor vorn) / 195 Nm (E-Motor hinten), ausdrücklich 'nicht kumulierbar'"
+    },
+    "hubraum_l": {
+     "wert": 1.199,
+     "quelle": "https://media.renault.com/download?n=PDF+-+Renault+Rafale+E-Tech+4x4+300+HP%3A+putting+the+high-performance+%22super-hybrid%22+to+the+test&picid=513656",
+     "abgerufen": "2027-01-01",
+     "hinweis": "1.199 cm³ (Dokument: 1,2 l gerundet)"
+    },
+    "zylinder": {
+     "wert": 3,
+     "quelle": "https://media.renault.com/download?n=PDF+-+Renault+Rafale+E-Tech+4x4+300+HP%3A+putting+the+high-performance+%22super-hybrid%22+to+the+test&picid=513656",
+     "abgerufen": "2027-01-01"
+    },
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "4x4",
+      "awd",
+      "allradantrieb"
+     ],
+     "quelle": "https://cdn.group.renault.com/ren/at/renaultat/downloadcenter/rafale/preisliste-rafale.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Preisliste: Antrieb Allradantrieb; E-Motor an der Hinterachse"
+    },
+    "akku_kwh": {
+     "wert": 22,
+     "quelle": "https://media.renault.com/download?n=PDF+-+Renault+Rafale+E-Tech+4x4+300+HP%3A+putting+the+high-performance+%22super-hybrid%22+to+the+test&picid=513656",
+     "abgerufen": "2027-01-01"
+    },
+    "vmax_kmh": {
+     "wert": 180,
+     "quelle": "https://media.renault.com/download?n=PDF+-+Renault+Rafale+E-Tech+4x4+300+HP%3A+putting+the+high-performance+%22super-hybrid%22+to+the+test&picid=513656",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Abweichung vom Dokument (175). Bestätigt durch Renault-Preisliste AT (cdn.group.renault.com/.../preisliste-rafale.pdf): 180 km/h; ebenso DE-Preisliste 11/2025 (180, elektronisch abgeriegelt)"
+    },
+    "laenge_mm": {
+     "wert": 4710,
+     "quelle": "https://media.renault.com/download?n=PDF+-+Renault+Rafale+E-Tech+4x4+300+HP%3A+putting+the+high-performance+%22super-hybrid%22+to+the+test&picid=513656",
+     "abgerufen": "2027-01-01"
+    },
+    "breite_mm": {
+     "wert": 1866,
+     "quelle": "https://cdn.group.renault.com/ren/at/renaultat/downloadcenter/rafale/preisliste-rafale.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "'ohne Spiegel 1.866'; Pressemappe: 1.866 mit angeklappten Spiegeln. ADAC/Teile der DE-Preisliste nennen 1.886 (vermutlich Tippfehler)"
+    },
+    "hoehe_mm": {
+     "wert": 1613,
+     "quelle": "https://media.renault.com/download?n=PDF+-+Renault+Rafale+E-Tech+4x4+300+HP%3A+putting+the+high-performance+%22super-hybrid%22+to+the+test&picid=513656",
+     "abgerufen": "2027-01-01"
+    },
+    "breite_mm_2": {
+     "wert": 2085,
+     "quelle": "https://cdn.group.renault.com/ren/at/renaultat/downloadcenter/rafale/preisliste-rafale.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Gesamtbreite mit Außenspiegeln"
+    },
+    "radstand_mm": {
+     "wert": 2738,
+     "quelle": "https://media.renault.com/download?n=PDF+-+Renault+Rafale+E-Tech+4x4+300+HP%3A+putting+the+high-performance+%22super-hybrid%22+to+the+test&picid=513656",
+     "abgerufen": "2027-01-01"
+    },
+    "leergewicht_kg": {
+     "quelle": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/rafale/1generation/347718",
+     "abgerufen": "2027-01-01",
+     "hinweis": "ADAC-Autokatalog (Herstellerangabe Leergewicht EU inkl. Fahrer): 2009 kg Esprit Alpine (ab 11/25), 2025 kg Atelier Alpine (11/24–11/25). Renault selbst nennt abweichend definierte Werte: Pressemappe 10/2024 'Kerb weight min/max 1.934/1.980' (ohne Angabe zum Fahrer), AT-Preisliste 04/2025 'Leergewicht fahrbereit ohne Optionen 2.012'. Kein Renault-Datenblatt mit EU-Leergewicht inkl. Fahrer je Ausführung gefunden.",
+     "von": 2009,
+     "bis": 2025
+    }
+   }
+  },
   "Scania G 500 B6x24 NB|2025": {
    "bezeichnung": "Scania G 500 B6x24 NB",
    "baujahr": "2025",
@@ -1904,6 +2250,68 @@
     }
    },
    "hinweis": "Motordaten Scania Super 13-Liter 500 PS (368 kW), Hubraum laut Scania 12,74 l (Dokument 12.742 cm³ = gerundet identisch). Scania nennt Nenndrehzahl 1.800/min (Dokument: 1.900/min, kein geprüftes Merkmal)."
+  },
+  "Toyota Aygo X Teamplayer 1.5 Hybrid|2026": {
+   "bezeichnung": "Toyota Aygo X Teamplayer 1.5 Hybrid",
+   "baujahr": "2026",
+   "werte": {
+    "leistung_kw": {
+     "wert": 85,
+     "quelle": "https://scene7.toyota.eu/is/content/toyotaeurope/toyota/nmsc/germany/broschueren-preislisten/preislisten/preisliste_aygo-x.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Systemleistung"
+    },
+    "leistung_ps": {
+     "wert": 116,
+     "quelle": "https://scene7.toyota.eu/is/content/toyotaeurope/toyota/nmsc/germany/broschueren-preislisten/preislisten/preisliste_aygo-x.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Systemleistung"
+    },
+    "hubraum_l": {
+     "wert": 1.49,
+     "quelle": "https://scene7.toyota.eu/is/content/toyotaeurope/toyota/nmsc/germany/broschueren-preislisten/preislisten/preisliste_aygo-x.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "1.490 cm³"
+    },
+    "zylinder": {
+     "wert": 3,
+     "quelle": "https://scene7.toyota.eu/is/content/toyotaeurope/toyota/nmsc/germany/broschueren-preislisten/preislisten/preisliste_aygo-x.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "antrieb": {
+     "wert": [
+      "vorderrad",
+      "front",
+      "frontantrieb",
+      "vorderradantrieb",
+      "4x2"
+     ],
+     "quelle": "https://scene7.toyota.eu/is/content/toyotaeurope/toyota/nmsc/germany/broschueren-preislisten/preislisten/preisliste_aygo-x.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "laenge_mm": {
+     "wert": 3776,
+     "quelle": "https://scene7.toyota.eu/is/content/toyotaeurope/toyota/nmsc/germany/broschueren-preislisten/preislisten/preisliste_aygo-x.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "breite_mm": {
+     "wert": 1740,
+     "quelle": "https://scene7.toyota.eu/is/content/toyotaeurope/toyota/nmsc/germany/broschueren-preislisten/preislisten/preisliste_aygo-x.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "hoehe_mm": {
+     "wert": 1525,
+     "quelle": "https://scene7.toyota.eu/is/content/toyotaeurope/toyota/nmsc/germany/broschueren-preislisten/preislisten/preisliste_aygo-x.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "leergewicht_kg": {
+     "von": 1090,
+     "bis": 1140,
+     "quelle": "https://scene7.toyota.eu/is/content/toyotaeurope/toyota/nmsc/germany/broschueren-preislisten/preislisten/preisliste_aygo-x.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Je nach Ausstattung, inkl. 75 kg Fahrer; keine getrennte Angabe für Teamplayer. Zul. Gesamtgewicht 1.510 kg."
+    }
+   }
   },
   "Toyota Hilux 2.8 D-4D|2021": {
    "bezeichnung": "Toyota Hilux 2.8 D-4D",
@@ -2058,6 +2466,162 @@
     }
    }
   },
+  "Toyota Yaris Hybrid 130 GR Sport|2025": {
+   "bezeichnung": "Toyota Yaris Hybrid 130 GR Sport",
+   "baujahr": "2025",
+   "werte": {
+    "leistung_kw": {
+     "wert": 96,
+     "quelle": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/yaris/Toyota_Yaris_PL_02_25_e.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Systemleistung HSD, Preisliste Toyota Deutschland 02/2025"
+    },
+    "leistung_ps": {
+     "wert": 130,
+     "quelle": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/yaris/Toyota_Yaris_PL_02_25_e.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Systemleistung"
+    },
+    "leistung_ps_2": {
+     "wert": 92,
+     "quelle": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/yaris/Toyota_Yaris_PL_02_25_e.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "VVT-i-Benzinmotor 68 kW (92 PS)"
+    },
+    "leistung_ps_3": {
+     "wert": 84,
+     "quelle": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/yaris/Toyota_Yaris_PL_02_25_e.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Elektromotor des Hybrid 130: 62 kW (84 PS). 59 kW (80 PS) gilt für den Hybrid 116. Bestätigt durch Toyota-Broschüre Zypern 04/2025 (62 kW) und ADAC (62 kW/84 PS)."
+    },
+    "drehmoment_nm": {
+     "wert": 185,
+     "quelle": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/yaris/Toyota_Yaris_PL_02_25_e.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Toyota nennt 185 Nm als Drehmoment des Elektromotors (Benzinmotor 120 Nm); ein Systemdrehmoment gibt Toyota nicht an."
+    },
+    "hubraum_l": {
+     "wert": 1.49,
+     "quelle": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/yaris/Toyota_Yaris_PL_02_25_e.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "1.490 cm³"
+    },
+    "zylinder": {
+     "wert": 3,
+     "quelle": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/yaris/Toyota_Yaris_PL_02_25_e.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "antrieb": {
+     "wert": [
+      "vorderrad",
+      "front",
+      "frontantrieb",
+      "vorderradantrieb",
+      "fwd"
+     ],
+     "quelle": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/yaris/Toyota_Yaris_PL_02_25_e.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "vmax_kmh": {
+     "wert": 175,
+     "quelle": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/yaris/Toyota_Yaris_PL_02_25_e.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "laenge_mm": {
+     "wert": 3940,
+     "quelle": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/yaris/Toyota_Yaris_PL_02_25_e.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Die Preisliste 02/2025 nennt 3.940 mm ohne Unterscheidung nach Ausstattung. Andere Toyota-Quellen nennen abweichend 3.950 mm für GR SPORT (Broschüre Zypern 04/2025) bzw. 3.950–3.955 mm (undatiertes Datenblatt auf toyota-media.de)."
+    },
+    "breite_mm": {
+     "wert": 1745,
+     "quelle": "https://www.toyota-media.de/technische-daten?brand=toyota&topic=314",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Breite der Karosserie 1.745 mm; auch in der Preisliste 02/2025 (Abmessungszeichnung) und in der Toyota-Broschüre Zypern 04/2025. Die Zeichnung der Preisliste enthält zusätzlich ein nicht beschriftetes Maß 1.695 mm."
+    },
+    "hoehe_mm": {
+     "wert": 1500,
+     "quelle": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/yaris/Toyota_Yaris_PL_02_25_e.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "breite_mm_2": {
+     "nicht_pruefbar": "Toyota nennt keine Breite mit Außenspiegeln. Der ADAC-Autokatalog nennt 2.020 mm; das weicht vom Dokument ab, und es gibt keine zweite unabhängige Quelle (europe-mobile.de übernimmt nur den ADAC-Wert)."
+    },
+    "radstand_mm": {
+     "wert": 2560,
+     "quelle": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/yaris/Toyota_Yaris_PL_02_25_e.pdf",
+     "abgerufen": "2027-01-01"
+    }
+   }
+  },
+  "Triumph Bonneville T120|1968": {
+   "bezeichnung": "Triumph Bonneville T120",
+   "baujahr": "1968",
+   "werte": {
+    "hubraum_l": {
+     "wert": 0.649,
+     "quelle": "https://gabma.org/wp-content/uploads/2015/09/1968_Manual.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Triumph-Werksdokument 1968 (Replacement Parts Catalogue No. 6, Technical Data Bonneville 120 T120R: 649 c.c.), gehostet von einem Club (gabma.org)"
+    },
+    "zylinder": {
+     "wert": 2,
+     "quelle": "https://gabma.org/wp-content/uploads/2015/09/1968_Manual.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Werkskatalog 1968: '40 cu. ins. Twins' T120R Bonneville 120; Club-Hosting"
+    },
+    "gaenge": {
+     "wert": 4,
+     "quelle": "https://gabma.org/wp-content/uploads/2015/09/1968_Manual.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Werkskatalog 1968, Gearbox shafts and gears: low, second, third, high gear (4 Gänge); Club-Hosting. Zeitgenössische Triumph-Spezifikation 1968 (cybermotorcycle.com) nennt ebenfalls vier Übersetzungen"
+    }
+   }
+  },
+  "Triumph Bonneville T40|2027": {
+   "bezeichnung": "Triumph Bonneville T40",
+   "baujahr": "2027",
+   "werte": {
+    "leistung_kw": {
+     "wert": 22.8,
+     "quelle": "https://www.triumphmotorcycles.com/motorcycles/classic/bonneville/bonneville-t40",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Modell existiert (vorgestellt 06.10.2026, Modelljahr 2027). 32 PS / 22,8 kW bei 7.000/min"
+    },
+    "leistung_ps": {
+     "wert": 32,
+     "quelle": "https://www.triumphmotorcycles.com/motorcycles/classic/bonneville/bonneville-t40",
+     "abgerufen": "2027-01-01"
+    },
+    "drehmoment_nm": {
+     "wert": 36,
+     "quelle": "https://www.triumphmotorcycles.com/motorcycles/classic/bonneville/bonneville-t40",
+     "abgerufen": "2027-01-01",
+     "hinweis": "bei 5.000/min"
+    },
+    "hubraum_l": {
+     "wert": 0.398,
+     "quelle": "https://www.triumphmotorcycles.com/motorcycles/classic/bonneville/bonneville-t40",
+     "abgerufen": "2027-01-01"
+    },
+    "gaenge": {
+     "wert": 6,
+     "quelle": "https://www.triumphmotorcycles.com/motorcycles/classic/bonneville/bonneville-t40",
+     "abgerufen": "2027-01-01"
+    },
+    "radstand_mm": {
+     "wert": 1418,
+     "quelle": "https://www.triumphmotorcycles.com/motorcycles/classic/bonneville/bonneville-t40",
+     "abgerufen": "2027-01-01",
+     "hinweis": "55.83 in (1418 mm)"
+    },
+    "tank_l": {
+     "wert": 14.5,
+     "quelle": "https://www.triumphmotorcycles.com/motorcycles/classic/bonneville/bonneville-t40",
+     "abgerufen": "2027-01-01"
+    }
+   }
+  },
   "VW Crafter 4MOTION|2025": {
    "bezeichnung": "VW Crafter 4MOTION",
    "baujahr": "2025",
@@ -2104,6 +2668,61 @@
     },
     "hoehe_mm": {
      "nicht_pruefbar": "Reisemobil-Ausbau unbekannt; Höhe hängt von Dach/Aufbau ab."
+    }
+   }
+  },
+  "VW Crafter 4MOTION|2026": {
+   "bezeichnung": "VW Crafter 4MOTION",
+   "baujahr": "2026",
+   "werte": {
+    "leistung_kw": {
+     "wert": 120,
+     "quelle": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__ui/technische-daten/showroomNodeId/~~der-crafter~~kastenwagen/tenant/commercial.app",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Crafter 35 Kastenwagen 120 kW TDI EURO VI-e SCR, 4MOTION 8-Gang-Automatikgetriebe (Basisfahrzeug)"
+    },
+    "leistung_ps": {
+     "wert": 163,
+     "quelle": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__ui/technische-daten/showroomNodeId/~~der-crafter~~kastenwagen/tenant/commercial.app",
+     "abgerufen": "2027-01-01"
+    },
+    "hubraum_l": {
+     "wert": 1.968,
+     "quelle": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__ui/technische-daten/showroomNodeId/~~der-crafter~~kastenwagen/tenant/commercial.app",
+     "abgerufen": "2027-01-01",
+     "hinweis": "1.968 cm³ (Dokument: 2,0 l gerundet)"
+    },
+    "gaenge": {
+     "wert": 8,
+     "quelle": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__ui/technische-daten/showroomNodeId/~~der-crafter~~kastenwagen/tenant/commercial.app",
+     "abgerufen": "2027-01-01",
+     "hinweis": "4MOTION nur mit 8-Gang-Automatikgetriebe"
+    },
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "4x4",
+      "awd",
+      "4motion",
+      "allradantrieb"
+     ],
+     "quelle": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__ui/technische-daten/showroomNodeId/~~der-crafter~~kastenwagen/tenant/commercial.app",
+     "abgerufen": "2027-01-01"
+    },
+    "laenge_mm": {
+     "nicht_pruefbar": "Maß des Campervan-Ausbaus, vom Ausbau abhängig; kein Ausbauer genannt. (VW-Basis Kastenwagen mittlerer Radstand: 5.986 mm, langer Radstand 6.836 mm)"
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Maß des Campervan-Ausbaus, vom Ausbau abhängig; kein Ausbauer genannt. (VW-Basis Kastenwagen Crafter 35: 2.040 mm ohne Spiegel)"
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Höhe des Campervan-Ausbaus (Dach/Aufbauten) vom Ausbau abhängig; kein Ausbauer genannt. (VW-Basis Kastenwagen MR 2.355 mm, Hochdach 2.590 mm, Superhochdach 2.798 mm)"
+    },
+    "zul_gesamtmasse_kg": {
+     "wert": 3500,
+     "quelle": "https://www.volkswagen-nutzfahrzeuge.de/de/modelle/crafter.html/__ui/technische-daten/showroomNodeId/~~der-crafter~~kastenwagen/tenant/commercial.app",
+     "abgerufen": "2027-01-01",
+     "hinweis": "zGM des Basisfahrzeugs Crafter 35 (4MOTION gibt es nur als Crafter 35). Eine Auflastung durch den Campervan-Ausbauer ist nicht berücksichtigt."
     }
    }
   },
