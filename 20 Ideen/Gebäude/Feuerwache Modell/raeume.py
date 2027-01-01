@@ -147,3 +147,36 @@ HINTEN_VORN = ["WLF", "WLF", "WLF", "GW-L2", "GW-L2", "LF 20", "LF 20", "TLF 400
 HINTEN_REIHE2 = ["KdoW", "KdoW", "WLF", "GW-L2", "RW", "HLF 20", "LF 20", "LF 20", "DLK 23/12", "HLF 20"]
 # Die drei vordersten Tore liegen so nah am Haupthaus, dass der Wechsellader im Hof wenden muss; dort stehen die Behälter, die nie eilig sind.
 AB_ART = [("AB-Pritsche", "pritsche"), ("AB-Mulde", "mulde"), ("AB-Logistik", "koffer"), ("AB-Atemschutz", "koffer"), ("AB-Hygiene", "koffer"), ("AB-Gefahrgut", "koffer"), ("AB-Aufenthalt", "koffer"), ("AB-Wasser", "tank"), ("AB-Schaum", "tank"), ("AB-Schlauch", "koffer")]
+
+# ---------------------------------------------------------------- ALARMIERUNG
+DIENST = (8, 18, 20)                 # Uhr, Uhr, Hauptamtliche; nachts alarmiert die Leitstelle von außen
+BESETZUNG = [("ELW 1", 2, 3), ("HLF 1", 6, 9), ("DLK 1", 2, 3), ("HLF 2", 6, 9), ("TLF 1", 2, 3), ("ZENTRALE", 2, 2)]      # Vorschlag: besetzt, Sitze
+# Bildschirme: Geschoss, Inhalt, x, Höhe der Mitte über dem Boden, z, Blickrichtung (90 = nach rechts), Maßstab, beidseitig, Aufhängung bis Höhe
+SCHIRME = [(0, "einsatz", x, 4.94, -14.8, 90, 1.0, True, EG - 1.1) for x in (-15, 0, 15)] + [(0, "einsatz", x, 5.2, -79.75, 90, 1.0, True, HALLE_H - .25) for x in (-15, 15)] + [(0, "einsatz", -29.84, 2.2, -15.6, 90, 1.0, False, 0), (0, "besetzung", 29.84, 2.2, -10.5, -90, 1.0, False, 0), (0, "einsatz", 45.3, 3.05, -5.44, 0, .95, False, 0)]
+SCHIRME += [(0, "einsatz", -30.16, 1.9, -4.6, -90, .7, False, 0), (0, "besetzung", -30.16, 1.9, -6.2, -90, .7, False, 0)]
+SCHIRME += [(1, "einsatz", x, 2.48, z, 90, .6, True, 4.6) for x, z in ((-12, -12.65), (8.8, -12.65), (24, -12.65), (22, -6.55))] + [(1, "einsatz", -5.2, 1.95, K1 + .08, 0, 1.0, False, 0), (1, "besetzung", -2.9, 1.95, K1 + .08, 0, 1.0, False, 0), (1, "besetzung", 14.92, 1.9, -2.6, -90, .7, False, 0)]
+OHNE_GEBER = ("Aufzug", "Vorraum Aufzug", "Rutschstange", "Archiv", "Fahrzeughalle", "Fahrzeughalle hinten", "Schlauchturm")
+
+
+def _geber():
+    """In jedem Raum ein Lautsprecher mit Blitzleuchte über der Tür, in Räumen über 60 m² zwei, in den langen Fluren alle acht Meter."""
+    aus = []
+    for q in R:
+        if q["name"] in OHNE_GEBER: continue
+        mx, mz, d = (q["x0"] + q["x1"]) / 2, (q["z0"] + q["z1"]) / 2, .16 if q["g"] == 0 else .08; l = []
+        for g, x, z, w, _ in T:
+            if g != q["g"]: continue
+            if w == "x" and q["x0"] < x < q["x1"]: l += [(g, x, c + s * d, 0 if s > 0 else 180) for c, s in ((q["z0"], 1), (q["z1"], -1)) if abs(z - c) < .5]
+            if w == "z" and q["z0"] < z < q["z1"]: l += [(g, c + s * d, z, 90 if s > 0 else -90) for c, s in ((q["x0"], 1), (q["x1"], -1)) if abs(x - c) < .5]
+        lang = q["x1"] - q["x0"]
+        if q["name"].startswith("Flur ") and lang > 16: l = [(q["g"], q["x0"] + (i + .5) * lang / round(lang / 8), q["z1"] - d, 180) for i in range(round(lang / 8))]
+        elif not l: l = [(q["g"], mx, q["z0"] + d, 0)]
+        else: l = l[:1] + ([max(l, key=lambda p: abs(p[1] - l[0][1]) + abs(p[2] - l[0][2]))] if flaeche(q) > 60 and len(l) > 1 else [])
+        aus += l
+    return aus
+
+
+ALARMGEBER = _geber()
+HALLENGEBER = [(x, 4.9, -.47, 180) for x in (-20, -10, 0, 10, 20)] + [(x, 4.9, hz0 + .02, 0) for x in (-20, -5, 10, 25)] + [(x, 5.3, HINTEN[3] - I - .02, 180) for x in (-20, 0, 20)] + [(x, 5.3, HINTEN[2] + I + .02, 0) for x in (-20, 0, 20)]
+HOFLAUTSPRECHER = [(-20, 5.6, HAUPT[2] - .1, 180), (20, 5.6, HAUPT[2] - .1, 180), (-20, 5.9, HINTEN[3] + .1, 0), (20, 5.9, HINTEN[3] + .1, 0)]
+SIRENE = ((TURM[0] + TURM[1]) / 2, 25.5, (TURM[2] + TURM[3]) / 2)      # in der offenen Bogenhalle des Schlauchturms, wie eine Glocke
