@@ -3,7 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: []
-wann: "Einmal im Jahr"
+wann: "1. Samstag im Mai"
 quelle: ["Jahrbuch_Reetum"]
 tags: [lundharde, stichwort, fest, entwurf]
 ---
@@ -12,13 +12,13 @@ tags: [lundharde, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Einmal im Jahr
+1. Samstag im Mai
 
 ## Stichworte
-- Kaiviertel · Fischereiverein Reetum · lose · der Termin ist (offen)
+- Kaiviertel · Fischereiverein Reetum · formelbasiert
 
 ## Verbunden mit
 - [[Reetum]] · [[Kaiviertel]] · [[Fischereiverein Reetum]]
 
 ## Fundstellen
-- [[Jahrbuch_Reetum#Ohne festen Monat]]
+- [[Jahrbuch_Reetum#Mai]]
