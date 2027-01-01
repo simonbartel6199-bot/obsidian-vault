@@ -32,16 +32,16 @@ WEGE = [
 ]
 # Viertel: Name, Art (Farbe), Einwohner je Hektar, Punkte darin. Die Grenzen ergeben sich aus Boulevards, Fahrstraßen, Gleisen, Fluss und Ufer
 VIERTEL = [
-    ("Altstadt", "alt", 55.3, [(18170, 42755), (18000, 42120), (17745, 41740), (17600, 42500), (17860, 43000), (18700, 43400), (19150, 43100), (19150, 43400), (19100, 42840)], "älter als der Rest, enge Gassen, Kathedrale; der Wallring umschließt den ältesten Kern"),
-    ("Hafenviertel", "belle", 54.8, [(17370, 41900), (17100, 41220)], "Hotels, Kaufhäuser und Cafés am Fähranleger"),
-    ("Kurviertel", "villa", 14.3, [(16300, 41250), (16700, 40920)], "Kurhaus, Kurparks, römisches Bad, Wellnessbad, Villen und kleine Pensionen, am Westrand der Campingplatz"),
-    ("Bahnhofsviertel", "bahn", 70.2, [(16950, 42500)], "Belle Époque: Mietshäuser, Passagen, Hotels, an der Grenze zum Kurviertel das Kurhotel"),
-    ("Theaterviertel", "beaux", 67.1, [(17200, 43500)], "Beaux-Arts: Theater, Museen, römisches Amphitheater, große Mietshäuser"),
-    ("Barockviertel", "barock", 58.3, [(18000, 43600)], "barocke Stadterweiterung vor der Altstadt: Ämter, Bürgerhäuser, Stadtpark"),
-    ("Südviertel", "wohn", 86.5, [(18550, 43830)], "Wohnblöcke mit Höfen, Markthalle, Jugendstilbad, Art-déco-Hotel"),
-    ("Klosterviertel", "barock2", 17.5, [(19600, 43500), (19600, 42870), (19600, 43100)], "Klosterkirche, Klostergarten und Klosterpark mit römischer Tempelruine, wenige Häuser"),
-    ("Mühlenviertel", "werk", 12.2, [(19100, 44000), (20000, 44050)], "Einfamilienhäuser mit großen Gärten und Wohnhöfe, am Bach alte Mühlen und die Brauerei"),
-    ("Ostviertel", "neogotik", 18.8, [(21050, 42500), (20600, 42300), (21500, 42900)], "am See neugotische Villen und Reihenhäuser, außen Einfamilienhäuser mit großen Gärten und Wohnhöfe; Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring"),
+    ("Altstadt", "alt", 55.3, [(18170, 42755), (18000, 42120), (17745, 41740), (17600, 42500), (17860, 43000), (18700, 43400), (19150, 43100), (19150, 43400), (19100, 42840)], "älter als der Rest: Fachwerk in den engen Gassen, gotische Steinhäuser an Dom und Marktplatz, Renaissancegiebel an der Einkaufsstraße, hohe schmale Steinhäuser wie in Edinburgh am Klosterboulevard; Kathedrale, Rathaus, Kreisverwaltung, Landgericht"),
+    ("Hafenviertel", "belle", 53.1, [(17370, 41900), (17100, 41220)], "Belle Époque: helle Häuser mit Mansarddach und Balkonen, Kaufhäuser und Cafés am Fähranleger und am Stadion"),
+    ("Kurviertel", "villa", 15.4, [(16300, 41250), (16700, 40920)], "Villen und Häuser im antiken Historismus, Kurhaus, Kurparks, römisches Bad, Wellnessbad, am Westrand der Campingplatz"),
+    ("Bahnhofsviertel", "bahn", 67.0, [(16950, 42500)], "Gründerzeit: Stuckfassaden mit Läden im Erdgeschoss, Passagen, Büros, an der Grenze zum Kurviertel das Kurhotel"),
+    ("Theaterviertel", "beaux", 64.4, [(17200, 43500)], "Beaux-Arts: Theater, Museen, römisches Amphitheater, Häuser aus hellem Stein"),
+    ("Barockviertel", "barock", 54.7, [(18000, 43600)], "barocke Stadterweiterung vor der Altstadt: Ämter, Bürgerhäuser, Stadtpark"),
+    ("Südviertel", "wohn", 84.1, [(18550, 43830)], "Art déco: Häuser um Höfe, Art-déco-Hotel, Jugendstilbad, dazu die ältere Markthalle"),
+    ("Klosterviertel", "barock2", 14.7, [(19600, 43500), (19600, 42870), (19600, 43100)], "romanische Steinhäuser dicht am Kloster, weiter außen Rundbogenstil; Klosterkirche, Klostergarten und Klosterpark mit römischer Tempelruine"),
+    ("Mühlenviertel", "werk", 13.7, [(19100, 44000), (20000, 44050)], "Jugendstil-Landhäuser mit großen Gärten und Wohnhöfe, am Bach alte Mühlen und die Brauerei aus Backstein"),
+    ("Ostviertel", "neogotik", 18.8, [(21050, 42500), (20600, 42300), (21500, 42900)], "am See Neugotik in rotem Backstein, außen Gartenstadt um 1910 mit Einfamilienhäusern und Wohnhöfen; Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring"),
     ("Westviertel", "werk", 0, [(16350, 43000)], "hinter den Gleisen, reines Gewerbegebiet ohne Wohnungen: Industrie, Güterbahnhof, locker verteilte Märkte in heutiger Bauweise"),
     ("Westhang", "rand", 1.5, [(15500, 42500)], "lose bebaut, Landhäuser und Obstwiesen am Hang"),
     ("Südrand", "rand", 1.5, [(17500, 44600), (18800, 45000), (16700, 44600)], "lose bebaut, Felder und Höfe"),
@@ -271,7 +271,7 @@ def ansicht(k):
     flaechen = [["#7fae5e", z(c["park"])], ["#b4d184", z(c["garten"])]] + [["#eadcbb", z(p["p"])] for p in s["plaetze"]] + [["#6b665f", z(b["gelaende"])]] + [["#d9cfb8", z(p)] for p in b["steige"]] + [["#9fb9c2", z(b["halle"])], ["#a8483f", z(b["gebaeude"])], ["#a8483f", z(h["haus"])], ["#d8b690", z(c["hof"])], ["#b0705a", z(c["klausur"])], ["#b4d184", z(c["kreuzgang"])], ["#7a1f2b", z(c["kirche"])], ["#7a1f2b", z(d["kirche"])]]
     bd = BP.daten(s); gf = s["bau"]["gruen"]; flaechen = [[{"platz": "#eadcbb", "gruen": "#7fae5e"}.get(q["art"], "#cfc6b0"), z(q["grund"])] for q in s["bau"]["plaetze"]] + flaechen + [["#6fa0c4", z(p)] for p in gf["wasser"]] + [["#c9788f", z(p)] for p in gf["beete"]] + [["#e3d6ae", z(p)] for p in gf["stell"]]; park = [gl(p, "#e6d8b6", b_) for b_, p in gf["wege"]]; linien.append(gl(s["bau"]["einkauf"], "#e3c48c", BP.EINKAUF_BREITE)); orte = [["Bahnhof", *b["mitte"]], ["Platz der Kathedrale", *DOM], ["Kloster", *c["klausur"].mean(0)], ["Fähranleger", *h["kai"].mean(0)], ["Sternplatz", *STERN]]
     bl = BL.ansicht(s, _pf); flaechen = bl["flaechen"] + flaechen; park = bl["wege"] + park; maerkte = [["Marktplatz", *q["p"].mean(0)] for n_, e in s["gassen"].items() for q in e["plaetze"] if "Marktplatz" in q["name"]]
-    return dict(r=FENSTER, gassen=GA.ansicht(s, _pf), viertel=[dict(n=v["name"], f=v["farbe"], ew=v["ew"], t=v["text"], m=[round(x) for x in v["mitte"]], rand=v["art"] == "rand", d="".join(_pf(r, True, 2) for r in v["ringe"])) for v in s["viertel"]], linien=linien, flaechen=flaechen, baeume=baumpunkte(k).round().astype(int).ravel().tolist(), klotz=bd["klotz"] + BL.staende(s), haus=bl["haus"], park=park, orte=[[a, round(x), round(y), 3800] for a, x, y in orte] + [[a, round(x), round(y), 1500] for a, x, y in maerkte] + bd["orte"])
+    return dict(r=FENSTER, gassen=GA.ansicht(s, _pf), viertel=[dict(n=v["name"], f=v["farbe"], ew=v["ew"], t=v["text"], m=[round(x) for x in v["mitte"]], rand=v["art"] == "rand", d="".join(_pf(r, True, 2) for r in v["ringe"])) for v in s["viertel"]], linien=linien, flaechen=flaechen, baeume=baumpunkte(k).round().astype(int).ravel().tolist(), klotz=bd["klotz"] + BL.staende(s), haus=bl["haus"], stein=bl["stein"], park=park, orte=[[a, round(x), round(y), 3800] for a, x, y in orte] + [[a, round(x), round(y), 1500] for a, x, y in maerkte] + bd["orte"])
 
 
 def raster(k, wasser):

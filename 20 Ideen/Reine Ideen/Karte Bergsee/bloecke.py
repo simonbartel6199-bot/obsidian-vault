@@ -14,6 +14,7 @@ EINZEL = {"Mühlenviertel": 0, "Ostviertel": 1}      # Viertel und Zone mit Einf
 HOEFE = {"Mühlenviertel": 5, "Ostviertel": 5}      # Höfe ohne Landwirtschaft, nur zum Wohnen
 BREIT = 28      # übliche Breite eines Grundstücks an der Straße
 EW_HAUS, EW_HOF = 3, 8      # Bewohner je Einfamilienhaus und je Hof mit drei Wohnungen
+ZEILE = {"Altstadt": dict(nr="B 6", x=(19010, 19340), breite=(6.6, 8.8), tief=14, gasse=1.6, geschosse=5, hoehe=2.9)}      # Häuser wie in der Edinburgher Old Town (Simon, 22:58): schmale hohe Steinhäuser beidseits des Boulevards, alle paar Häuser ein Durchgang (Close)
 UFERZEILE = 30      # so tief ist die Häuserzeile an der Uferpromenade
 NAMEN = dict(park="Parkblock", platz="Kleiner Platz", garten="Gartenblock")
 FARBE = dict(park="#9fcb7c", garten="#bcd58d", platz="#f7ecd2", einzel="#cfdcae", hof="#c3d39b")
@@ -109,14 +110,36 @@ def _hof(p):
     return teile if all(_in(p, t["p"]).all() and _rand(p, t["p"]).min() > 5 for t in teile) else None
 
 
+def _zeile(z, e, W, rng):
+    """Häuserzeile an beiden Seiten eines Boulevards. Jedes Haus steht mit der Front an der Blockkante und ganz im Block."""
+    w = W[z["nr"]]; p = V.gleich(w["p"], .5); p = p[(p[:, 0] > z["x"][0]) & (p[:, 0] < z["x"][1])]; L = V.strecke(p); an = lambda t: np.array([np.interp(t, L, p[:, i]) for i in (0, 1)])
+    for seite in (-1, 1):
+        t, reihe, bis = 1., 0, int(rng.integers(2, 5))
+        while t < L[-1] - 7:
+            b = float(rng.uniform(*z["breite"])); m = an(t + b / 2); r = an(t + b) - an(t); r = r / np.hypot(*r); s = np.array([-r[1], r[0]]) * seite; haus = None
+            for q in e["bloecke"]:
+                if np.hypot(*(q["m"] - m)) > 160: continue
+                d = np.arange(w["breite"] / 2, w["breite"] / 2 + 22, .5); da = np.flatnonzero(_in(q["p"], m + s * d[:, None]))
+                if not len(da): continue
+                for vor in (.4, 1.4, 2.4, 3.4):
+                    c = m + s * (d[da[0]] + vor + z["tief"] / 2); k = _eck(_rahmen(c, r), 0, 0, b, z["tief"])
+                    if _in(q["p"], k).all(): haus = dict(m=c, p=k, block=q); break
+                if haus: break
+            if not haus: t += 2; reihe = 0; continue
+            g = int(rng.choice((4, 5, 5, 5, 6))); giebel = rng.random() < .4; haus["block"]["nutz"] = "zeile"; x = s if giebel else r
+            e["zeile"].append(dict(m=haus["m"], p=haus["p"], l=z["tief"] if giebel else b, b=b if giebel else z["tief"], w=float(np.arctan2(x[1], x[0])), h=round(g * z["hoehe"] + 1, 1), g=g, breit=b)); t += b; reihe += 1
+            if reihe == bis: t += z["gasse"]; reihe, bis = 0, int(rng.integers(2, 5))
+
+
 def nutzen(s, e):
     """Legt für jeden Block fest, was darin liegt, und zeichnet Grün, Grundstücke, Höfe und Uferzeile."""
     import gassen as GA
-    n = e["name"]; rng = np.random.default_rng(GA.PLAN[n]["start"] + 100); B = s["bau"]["plaetze"]; g = e["gruen"] = dict(wege=[], wasser=[], beete=[], baum=[]); e["grund"], e["hof"], e["ufer"] = [], [], []; W = {w["nr"]: w for w in s["wege"]}; ufer = cKDTree(V.gleich(W["B 11"]["p"], 3))
+    n = e["name"]; rng = np.random.default_rng(GA.PLAN[n]["start"] + 100); B = s["bau"]["plaetze"]; g = e["gruen"] = dict(wege=[], wasser=[], beete=[], baum=[]); e["grund"], e["hof"], e["ufer"], e["zeile"] = [], [], [], []; W = {w["nr"]: w for w in s["wege"]}; ufer = cKDTree(V.gleich(W["B 11"]["p"], 3))
     # ringsum Gasse: kein Nachbar-Bauplatz, kein Bach, Fluss oder Gleis am Blockrand
     fremd = cKDTree(np.vstack([V.gleich(_zu(q["grund"]), 2) for q in B if not q["frei"]])); weit = cKDTree(np.vstack([V.gleich(p, 3) for p in s["baeche"][:-1]] + [V.gleich(w["p"], 3) for w in s["gleise"]])); fluss = cKDTree(V.gleich(s["fluss"], 4))
     for b in e["bloecke"]:
         q = V.gleich(_zu(b["p"]), 3); b["nutz"] = "haus"; b["m"] = b["p"].mean(0); b["uferweg"] = float(ufer.query(q)[0].min()); b["umrahmt"] = fremd.query(q)[0].min() > 4 and weit.query(q)[0].min() > 24 and fluss.query(q)[0].min() > 36 and b["uferweg"] > 30
+    if n in ZEILE: _zeile(ZEILE[n], e, W, rng)
     gruen = [V.gleich(_zu(q["grund"]), 15) for q in B if q["art"] == "gruen"] + [V.gleich(_zu(np.asarray(s["kloster"]["park"])), 15)]; offen = [np.asarray(q["p"]).mean(0)[None] for q in s["plaetze"] + e["plaetze"]] + [q["mitte"][None] for q in B if q["art"] == "platz"]; garten = list(gruen)
     for zone, (np_, nq, ng) in ANZAHL[n].items():
         for art, zahl, da in (("park", np_, gruen), ("platz", nq, offen), ("garten", ng, garten)):
@@ -140,7 +163,7 @@ def nutzen(s, e):
     # Uferzeile: die ersten 30 m hinter der Uferpromenade
     for b in e["bloecke"]:
         b["uferrand"] = 0.
-        if b["uferweg"] > 34 or b["nutz"] not in ("haus", "einzel"): continue
+        if b["uferweg"] > 34 or b["nutz"] not in ("haus", "einzel", "zeile"): continue
         R = GA.Bild((*np.floor(b["p"].min(0)) - 2, *np.ceil(b["p"].max(0)) + 2), 1); m = R.flaeche(b["p"]); d = ufer.query(np.c_[R.X.ravel(), R.Y.ravel()])[0].reshape(m.shape); z = m & (d < max(b["uferweg"], 22) + UFERZEILE); from scipy import ndimage as nd
         if z.sum() < 200: continue
         tief = GA.PLAN[n]["zonen"][b["zone"]][6][1]; rand = m & (nd.distance_transform_edt(np.pad(m, 1))[1:-1, 1:-1] <= tief); b["uferrand"] = float(b["rand"] * (rand & z).sum() / max(1, rand.sum())); from karte import duenn; e["ufer"] += [duenn(q, .6)[:-1] for q in R.ringe(z, 1) if GA._fl(q) > 200]
@@ -167,7 +190,7 @@ def _f(p): import gassen as GA; return GA._fl(p)
 
 def zeichen(e):
     """Zeilen für die Zeichenerklärung des Viertelblatts: Farbe, Dicke, Text."""
-    n = {b["nutz"] for b in e["bloecke"]}; return [(f, 26, t) for a, f, t in (("park", FARBE["park"], "Parkblock"), ("garten", FARBE["garten"], "Gartenblock"), ("platz", FARBE["platz"], "Kleiner Platz"), ("einzel", FARBE["einzel"], "Einfamilienhäuser mit Garten"), ("hof", FARBE["hof"], "Hof nur zum Wohnen")) if a in n] + ([("#f0b46a", 26, "Uferzeile: Läden, Lokale, kleine Pensionen")] if e["ufer"] else [])
+    n = {b["nutz"] for b in e["bloecke"]}; return [(f, 26, t) for a, f, t in (("park", FARBE["park"], "Parkblock"), ("garten", FARBE["garten"], "Gartenblock"), ("platz", FARBE["platz"], "Kleiner Platz"), ("einzel", FARBE["einzel"], "Einfamilienhäuser mit Garten"), ("hof", FARBE["hof"], "Hof nur zum Wohnen")) if a in n] + ([("#8f8b84", 26, "Häuser wie in der Edinburgher Old Town")] if e["zeile"] else []) + ([("#f0b46a", 26, "Uferzeile: Läden, Lokale, kleine Pensionen")] if e["ufer"] else [])
 
 
 def wahr(s, _pf):
@@ -184,6 +207,7 @@ def wahr(s, _pf):
         for b, p in g["wege"]: w(f'<path fill="none" stroke="#f3ead2" stroke-width="{b}" d="{_pf(p)}"/>')
         if g["wasser"]: w(f'<path fill="#7fb2d6" d="{"".join(_pf(p, True) for p in g["wasser"])}"/>')
         h = [q["haus"] for q in e["grund"] if q["haus"]] + [t for q in e["hof"] for t in q["haus"]]
+        if e["zeile"]: w(f'<!-- {len(e["zeile"])} schmale Steinhäuser wie in der Edinburgher Old Town, 4 bis 6 Geschosse, {e["name"]} (Wunsch von Simon, Entwurf) --><path fill="#8f8b84" stroke="#2f2c29" stroke-width=".6" d="{"".join(_pf(t["p"], True, .05) for t in e["zeile"])}"/>')
         if h: w(f'<!-- Häuser --><path fill="#a8543c" stroke="#4a241a" stroke-width=".5" d="{"".join(_pf(t["p"], True, .05) for t in h)}"/>')
         if len(g["baum"]): w('<path fill="none" stroke="#4f7d3b" stroke-width="5" stroke-linecap="round" d="' + "".join(f"M{x:.0f},{y:.0f}h.1" for x, y in g["baum"]) + '"/>')
     w("</g>"); return "\n".join(o)
@@ -203,11 +227,13 @@ def staende(s):
 
 def ansicht(s, _pf):
     """Für die 3D-Ansicht: Flächen, Wege und Häuser mit Satteldach (x, y, Länge, Breite, Drehung, Traufhöhe)."""
-    fl, wege, haus = [], [], []; sam = {}
+    fl, wege, haus, stein = [], [], [], []; sam = {}
+    roh = lambda t: [round(float(t["m"][0]), 1), round(float(t["m"][1]), 1), round(float(t["l"]), 1), round(float(t["b"]), 1), round(float(t["w"]), 2), t["h"]]
     for e in s["gassen"].values():
         for b in e["bloecke"]:
-            if b["nutz"] != "haus": sam.setdefault({"park": "#7fae5e", "garten": "#98b866", "platz": "#eadcbb", "einzel": "#a6bd7c", "hof": "#98b070"}[b["nutz"]], []).append(_pf(b["p"], True, .5))
+            if b["nutz"] not in ("haus", "zeile"): sam.setdefault({"park": "#7fae5e", "garten": "#98b866", "platz": "#eadcbb", "einzel": "#a6bd7c", "hof": "#98b070"}[b["nutz"]], []).append(_pf(b["p"], True, .5))
         for c, l in (("#d9a25e", e["ufer"]), ("#6c8f43", e["gruen"]["beete"]), ("#6fa0c4", e["gruen"]["wasser"])): sam.setdefault(c, []).extend(_pf(p, True, .3) for p in l)
         for b, p in e["gruen"]["wege"]: wege.append(["#e6d8b6", b, _pf(p)])
-        for t in [q["haus"] for q in e["grund"] if q["haus"]] + [t for q in e["hof"] for t in q["haus"]]: haus += [round(float(t["m"][0]), 1), round(float(t["m"][1]), 1), round(float(t["l"]), 1), round(float(t["b"]), 1), round(float(t["w"]), 2), t["h"]]
-    return dict(flaechen=[[c, "".join(d)] for c, d in sam.items() if d], wege=wege, haus=haus)
+        for t in [q["haus"] for q in e["grund"] if q["haus"]] + [t for q in e["hof"] for t in q["haus"]]: haus += roh(t)
+        for t in e["zeile"]: stein += roh(t)
+    return dict(flaechen=[[c, "".join(d)] for c, d in sam.items() if d], wege=wege, haus=haus, stein=stein)

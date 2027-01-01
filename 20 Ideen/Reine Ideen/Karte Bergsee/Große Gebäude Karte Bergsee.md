@@ -7,7 +7,7 @@ tags: [idee]
 ---
 # Große Gebäude Karte Bergsee
 
-*(Entwurf)* Gehört zu [[Stadt Karte Bergsee]]. Was in die Stadt kommt, hat Simon festgelegt. Lage, Größe, Kinderzahlen und der Teil „Was noch in die Stadt muss“ sind Vorschläge von Claude, die Simon am 01.01.2027 mit zwei Änderungen bestätigt hat. Lage und Maße der Plätze 69 bis 91 und des SB-Warenhauses sind neue Vorschläge.
+*(Entwurf)* Gehört zu [[Stadt Karte Bergsee]]. Was in die Stadt kommt, hat Simon festgelegt. Lage, Größe, Kinderzahlen und der Teil „Was noch in die Stadt muss“ sind Vorschläge von Claude, die Simon am 01.01.2027 mit zwei Änderungen bestätigt hat. Lage und Maße der Plätze 69 bis 93 und des SB-Warenhauses sind neue Vorschläge.
 
 „Wir gehen bei den Gassen und Straßen viertel für viertel vor. Aber erstmal planen wir weitere große Gebäude und Plätze, damit wir die Straßen außenherum planen können. Was auf jeden Fall in die Stadt kommt ist die Arena zwischen den Häusern und das Fußballstadion am Wasser in diese Stadt. Wir brauchen einen Kurpark, eine Oper, einen Stadtpark im Ähnlichen Stil wie der Park um das Footballstadion (den Park nehmen wir nur als Inspiration. Unsrer wird rechteckig und ohne Stadion), ein Schulzentrum mit allen Schulformen, dann alle Schulen mit Hof für alle schulberechtigten Kinder (das musst du ausrechen, die Stadt später soll einen etwas jüngeren Altersdurschnitt haben) im Ost- und Westviertel einen Supermarkt, eine Shoppingmall, am Rand von Ost- und Westviertel ein Cluster mit verschiedenen Geschäften des alltäglichen Bedarfs (Baumärkte, Drogerien, Möbelhäuser, Tierhandel, und was es sonst noch alles gibt (das kommt eher nach West). Schwimmbad, Bowlinghalle, Kletterpark, Autohäuser, Industrie, C&C, und uns fallen bestimmt noch Sachen ein)). Dazu Hauptfriedhof, ein großes Museum, Kino, Rathaus, in jedem Viertel (außer Klosterviertel) 1-2 Kirchen, eine Einkaufsstaßen, Marktplatz. Fällt dir was ein, was unbedingt in eine Stadt muss?“ (Simon, 01.01.2027)
 
@@ -23,6 +23,9 @@ Was ich noch gerne hätte: im Kurviertel ein altes römisches Bad (Bath gibt hie
 „Und noch ein paar mittelalterliche Reste und 1-2 römische Ruinen.“ (Simon, 01.01.2027, 20:51)
 
 „Wir lockern die Altstadt und den Teil des Ostviertels der am See liegt auf und nehmen Straßen weg. Und wir fügen kleine Parks in bestehende Blöcke ein, also die den ganzen Block einnehmen und von der Gasse umrahmt werden. Kleine Plätze, kleine Gartenblocks dazu, jedes Viertel bekommt einen Marktplatz, Mühlenviertel und der äußere Teil (Weg vom See) bekommt Einfamilienhäuser und dementsprechend losere Bebauung mit freistehenden Grundstücken, Häusern mit großen Gärten und ein paar Höfen (ohne Landwirtschaftliche Nutzung, nur zum wohnen). Dazu kommt ins Bahnhofsviertel an die Grenze zum Kurviertel ein großes Kurhotel, ins Südviertel ein Art-Deco Hotel über einen Block und am Ufer Boulevard stehen höchstens Läden, Restaurants, Cafés, bars und kleine Pensionen.“ (Simon, 01.01.2027, 22:25)
+
+„Ja. Das passt so. An einen Boulevard in der Altstadt setzen wir noch Häuser wie in der Edinburgher Old Town. Am besten am Übergang Klosterviertel - Altstadt.
+Was wir auf jedenfall machen ist für jedes Gebäude, das kein Landhaus, Villa oder Einfamilienhaus ist 1-2 oder sogar 3 Geschosse weniger zu nehmen als üblich, sonst schießen unsere Einwohner wieder nach oben. Es ist also eine eher flache Stadt. Was in die Altstadt noch müsste wären Kreisverwaltung, Landgericht (sofern wir beides noch nicht haben)“ (Simon, 01.01.2027, 22:58)
 
 ![[Karte Bergsee Stadtplan.svg]]
 
@@ -62,13 +65,21 @@ Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschlä
 - **Stadtpark** nimmt Alleen, Orangerie, Palmenhaus, Teich und Festwiese aus dem Park von [[Idee Footballstadion]] auf. Er ist rechteckig und hat kein Stadion.
 - **Neubauten:** Im bewohnten und bebauten Gebiet ist die historische Bausubstanz vollständig erhalten. Mall, Arena und Stadion stehen dort hinter historischen Fassaden. Die Märkte im Westen sehen aus wie heute, locker verteilt mit Parkplätzen und Baumreihen.
 
+## Gericht und Verwaltung in der Altstadt
+Ein Gericht gab es schon, aber noch nicht als Landgericht. Das im Barockviertel (55) ist jetzt das Amtsgericht. Lage und Maße sind Vorschläge von Claude.
+
+| Nr. | Was | Viertel | Grundstück | Gedanke |
+|---|---|---|---|---|
+| 92 | **Kreisverwaltung** | Altstadt | 92 × 58 m, 0,5 ha | Landratsamt an der Langen Gasse, drei Geschosse um einen Innenhof, Renaissancegiebel und Treppenturm. |
+| 93 | **Landgericht** | Altstadt | 104 × 56 m, 0,6 ha | am Wallring B 2 zwischen Südplatz und Fluss, drei hohe Geschosse um zwei Höfe, dazwischen die Treppenhalle. |
+
 ## Hotels
 | Nr. | Was | Viertel | Grundstück | Gedanke |
 |---|---|---|---|---|
-| 90 | **Kurhotel** | Bahnhofsviertel | 190 × 130 m, 2,5 ha | großes Haus der Belle Époque an der Grenze zum Kurviertel, rund 250 Zimmer, drei Flügel um Vorfahrt und Garten. |
-| 91 | **Art-déco-Hotel** | Südviertel | 104 × 84 m, 0,9 ha | füllt einen ganzen Block, vier Flügel um einen Lichthof, rund 220 Zimmer. |
+| 90 | **Kurhotel** | Bahnhofsviertel | 190 × 130 m, 2,5 ha | großes Haus der Belle Époque an der Grenze zum Kurviertel, vier Geschosse, rund 250 Zimmer, drei Flügel um Vorfahrt und Garten. |
+| 91 | **Art-déco-Hotel** | Südviertel | 104 × 84 m, 0,9 ha | füllt einen ganzen Block, vier Flügel mit vier Geschossen um einen Lichthof, rund 220 Zimmer. |
 
-- **Art déco ist jünger als die übrige Stadt.** Der Stil kam in den 1920er-Jahren auf, das Hotel ist also die Ausnahme von Simons Regel „nichts wurde nach dem ersten Weltkrieg gebaut“.
+- **Art déco ist jünger als die übrige Stadt.** Der Stil kam in den 1920er-Jahren auf. Das Südviertel mit dem Hotel ist also die Ausnahme von Simons Regel „nichts wurde nach dem ersten Weltkrieg gebaut“.
 - **Am Uferboulevard B 11** stehen nur Läden, Restaurants, Cafés, Bars und kleine Pensionen.
 
 ## Bäder, Parks und Campingplatz
@@ -129,13 +140,13 @@ Simon wünscht sich die drei Bauten und nennt Bath als Vorbild. Lage und Maße s
 - **Tempelruine:** Die Größe kommt von der [Maison Carrée](https://multimedia.inrap.fr/atlas/Nimes/sites/3415/Parvis-de-la-Maison-Carree), deren Säulen rund 9 m hoch sind. Eine Allee führt vom Kloster dorthin.
 
 ## Schulen
-In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 50.000 Einwohnern sind das 575 Kinder je Jahrgang.
+In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 48.700 Einwohnern sind das 560 Kinder je Jahrgang.
 
 | Stufe | Kinder | Plätze |
 |---|---|---|
-| **Grundschule, 4 Jahrgänge** | 2.300 | 2.320 |
-| **Klasse 5 bis 10 und Oberstufe** (40 % in der Oberstufe) | 4.140 | 4.150 |
-| **Berufsschule** (60 % nach Klasse 10) | 1.035 | 1.050 |
+| **Grundschule, 4 Jahrgänge** | 2.240 | 2.320 |
+| **Klasse 5 bis 10 und Oberstufe** (40 % in der Oberstufe) | 4.032 | 4.150 |
+| **Berufsschule** (60 % nach Klasse 10) | 1.008 | 1.050 |
 
 **Schulzentrum:** Grundschule 200, Förderschule 140, Hauptschule 260, Realschule 480, Gesamtschule 920, Gymnasium 750, Berufsschule 1.050, zusammen 3.800 Plätze. Seine Grundschule ist für Mühlen- und Klosterviertel gedacht.
 
@@ -173,9 +184,9 @@ Im Westviertel wohnt niemand, deshalb gibt es dort keine Kirche und keine Grunds
 ## Was noch in die Stadt muss
 | Nr. | Was | Viertel | Grundstück | Gedanke |
 |---|---|---|---|---|
-| 52 | **Krankenhaus** | Ostviertel | 250 × 210 m, 5,2 ha | rund 300 Betten, mit Garten und Notaufnahme. |
+| 52 | **Krankenhaus** | Ostviertel | 250 × 210 m, 5,2 ha | rund 300 Betten in vier Geschossen, mit Garten und Notaufnahme. |
 | 54 | **Polizei** | Theaterviertel | 70 × 50 m, 0,3 ha |  |
-| 55 | **Gericht und Hauptpost** | Barockviertel | 110 × 65 m, 0,7 ha |  |
+| 55 | **Amtsgericht und Hauptpost** | Barockviertel | 110 × 65 m, 0,7 ha | das Landgericht steht in der Altstadt (93). |
 | 56 | **Stadtbibliothek und Volkshochschule** | Theaterviertel | 90 × 60 m, 0,5 ha |  |
 | 57 | **Schauspielhaus** | Theaterviertel | 80 × 55 m, 0,4 ha | für Theater, Konzerte und die Musikschule. |
 | 58 | **Markthalle** | Südviertel | 90 × 50 m, 0,5 ha | aus Eisen und Glas. |

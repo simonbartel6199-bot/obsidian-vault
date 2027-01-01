@@ -19,27 +19,34 @@ tags: [idee]
 
 „Wir lockern die Altstadt und den Teil des Ostviertels der am See liegt auf und nehmen Straßen weg. Und wir fügen kleine Parks in bestehende Blöcke ein, also die den ganzen Block einnehmen und von der Gasse umrahmt werden. Kleine Plätze, kleine Gartenblocks dazu, jedes Viertel bekommt einen Marktplatz, Mühlenviertel und der äußere Teil (Weg vom See) bekommt Einfamilienhäuser und dementsprechend losere Bebauung mit freistehenden Grundstücken, Häusern mit großen Gärten und ein paar Höfen (ohne Landwirtschaftliche Nutzung, nur zum wohnen). Dazu kommt ins Bahnhofsviertel an die Grenze zum Kurviertel ein großes Kurhotel, ins Südviertel ein Art-Deco Hotel über einen Block und am Ufer Boulevard stehen höchstens Läden, Restaurants, Cafés, bars und kleine Pensionen.“ (Simon, 01.01.2027, 22:25)
 
+„Passt. 55.000 sind auch okay. Einmal wollte ich 100.000 und kam bei 3 Millionen raus. Von daher ist das ne solide Leistung von uns. Lass uns als nächstes die Stile der Viertel festlegen (bei manchen steht es ja schon fest) ein Art-deco Viertel ist aber auch okay. Das kommt entsprechend ins Südviertel. Lass uns aber erstmal festlegen welche Baustile wir nehmen bevor wir was zeichnen. Barock ist klar, beim Stadion würde ich entsprechend dem Stadion die Belle Epoque nehmen. Im Kurviertel würde ich Villen und Häuser im antiken historimus setzen. Das Klosterviertel bekommt Häuser aus der Zeit der romanischen Kirche, die Altstadt wird malerisch schön mit Fachwerk, aber nicht nur. Das Bahnhofsviertel wird im Stile der Gründerzeit. Was schlägst du für den Rest vor? Das Westviertel lassen wir erstmal aus, da siedeln wir später noch kleine mittelständische Betriebe an.“ (Simon, 01.01.2027, 22:53)
+
+„Ja. Das passt so. An einen Boulevard in der Altstadt setzen wir noch Häuser wie in der Edinburgher Old Town. Am besten am Übergang Klosterviertel - Altstadt.
+Was wir auf jedenfall machen ist für jedes Gebäude, das kein Landhaus, Villa oder Einfamilienhaus ist 1-2 oder sogar 3 Geschosse weniger zu nehmen als üblich, sonst schießen unsere Einwohner wieder nach oben. Es ist also eine eher flache Stadt. Was in die Altstadt noch müsste wären Kreisverwaltung, Landgericht (sofern wir beides noch nicht haben)“ (Simon, 01.01.2027, 22:58)
+
 Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01.2027, 12:26).
 
 ## Wie viele Menschen passen in die Stadt?
 
-**Ergebnis:** In die gezeichneten Blöcke passen jetzt rund **54.900** statt 64.500 Menschen. Das liegt knapp unter Simons Marke von 55.000. Geplant sind **50.000**.
+**Ergebnis:** Mit den niedrigeren Häusern passen rund **48.700** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind jetzt dieselben, und die Stadt liegt unter Simons 50.000.
 
-| Viertel | geplant | Platz für | vorher | Wohnanteil |
+| Viertel | Einwohner | vorher Platz für | Geschosse im Mittel | Wohnanteil |
 |---|---|---|---|---|
-| **Altstadt** | 11.000 | 11.900 | 17.000 | 60 % |
-| **Hafenviertel** | 3.400 | 3.700 | 4.500 | 45 % |
-| **Bahnhofsviertel** | 8.700 | 9.600 | 10.600 | 45 % |
-| **Theaterviertel** | 5.300 | 5.800 | 6.500 | 50 % |
-| **Barockviertel** | 6.300 | 7.000 | 7.800 | 60 % |
-| **Südviertel** | 4.500 | 5.000 | 5.700 | 70 % |
-| **Klosterviertel** | 2.500 | 2.900 | 3.200 | 70 % |
-| **Mühlenviertel** | 1.700 | 1.900 | 2.500 | 3 je Haus, 8 je Hof |
-| **Kurviertel** | 1.300 | 1.400 | 1.500 | 60 % |
-| **Ostviertel** | 4.000 | 4.400 | 3.900 | 80 %, außen 3 je Haus |
-| **Westviertel** | 0 | 0 | 0 | keine Wohnungen |
-| **Westhang, Südrand, Ostrand** | 1.300 | 1.300 | 1.300 | noch nicht gezeichnet |
-| **zusammen** | **50.000** | **54.900** | **64.500** | |
+| **Altstadt** | 11.000 | 11.900 | 2,6 und 3, am Klosterboulevard 5 | 60 % |
+| **Hafenviertel** | 3.300 | 3.700 | 3,7 | 45 % |
+| **Bahnhofsviertel** | 8.300 | 9.600 | 3,8 | 45 % |
+| **Theaterviertel** | 5.100 | 5.800 | 3,7 | 50 % |
+| **Barockviertel** | 5.900 | 7.000 | 3 | 60 % |
+| **Südviertel** | 4.400 | 5.000 | 3,5 | 70 % |
+| **Klosterviertel** | 2.100 | 2.900 | 2,2 | 70 % |
+| **Mühlenviertel** | 1.900 | 1.900 | 2 | 3 je Haus, 8 je Hof |
+| **Kurviertel** | 1.400 | 1.400 | 3 | 60 % |
+| **Ostviertel** | 4.000 | 4.400 | 2,5 und 2 | 80 %, außen 3 je Haus |
+| **Westviertel** | 0 | 0 | 1,6 | keine Wohnungen |
+| **Westhang, Südrand, Ostrand** | 1.300 | 1.300 | | noch nicht gezeichnet |
+| **zusammen** | **48.700** | **54.900** | | |
+
+Welche Geschosszahl für welchen Baustil üblich wäre, steht in [[Baustile Karte Bergsee]].
 
 Die Rechnung nimmt 50 m² Wohnfläche je Person an. In Deutschland waren es Ende 2025 [49,5 m²](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_250_31231.html). Die Wohnanteile, also wie viel der Nutzfläche Wohnung ist, hat Claude angenommen. Der Rest sind Läden, Büros, Hotels und Werkstätten. Bei den Einfamilienhäusern sind es drei Menschen je Haus und acht je Wohnhof. Parks, Gärten und Uferzeile zählen nicht als Wohnfläche.
 
@@ -47,7 +54,7 @@ Die Rechnung nimmt 50 m² Wohnfläche je Person an. In Deutschland waren es Ende
 Was es gibt, hat Simon festgelegt. Anzahl, Lage und Größe sind Vorschläge von Claude.
 
 - **Parkblöcke:** 44 kleine Parks mit zusammen 38 ha. Jeder nimmt einen ganzen Baublock ein, ringsum laufen die Gassen. Elf davon liegen in der Altstadt.
-- **Gartenblöcke:** 47 Blöcke mit Beeten und Obstbäumen, zusammen 30 ha. Nur das Westviertel hat keinen.
+- **Gartenblöcke:** 47 Blöcke mit Beeten und Obstbäumen, zusammen 29 ha. Nur das Westviertel hat keinen.
 - **Kleine Plätze:** 19 kleine Blöcke sind jetzt baumbestandene Plätze. Dazu kommen die Plätze an den Kreuzungen.
 - **Marktplätze:** Jedes der elf Viertel hat einen. In der Altstadt ist es der große Marktplatz am Rathaus.
 - **Uferzeile:** Am Uferboulevard B 11 ist ein 30 m tiefer Streifen für Läden, Restaurants, Cafés, Bars und kleine Pensionen vorgesehen, zusammen 14 ha. Große Hotels stehen dort nicht. Stadion, Kurpark und Fähranleger bleiben, wo sie sind.
@@ -56,7 +63,7 @@ Was es gibt, hat Simon festgelegt. Anzahl, Lage und Größe sind Vorschläge von
 
 ![[Karte Bergsee Altstadt.svg]]
 
-Die Altstadt ist aufgelockert: Statt 410 hat sie noch 243 Gassen mit zusammen 34 km und statt 417 noch 248 Baublöcke. Dazwischen liegen elf Parkblöcke und 14 Gartenblöcke. Alle Hauptgassen sind geblieben.
+Die Altstadt ist aufgelockert: Statt 410 hat sie noch 242 Gassen mit zusammen 33 km und statt 417 noch 246 Baublöcke. Dazwischen liegen elf Parkblöcke und 14 Gartenblöcke. Alle Hauptgassen sind geblieben.
 
 - **Innerhalb des Wallrings** sind die Gassen eng und krumm, die Blöcke klein. Das ist der älteste Teil.
 - **Zwischen Wallring, B 3 und B 5 und östlich des Flusses** sind die Gassen breiter und gerader, die Blöcke größer. Dieser Teil ist jünger.
@@ -65,7 +72,7 @@ Die Altstadt ist aufgelockert: Statt 410 hat sie noch 243 Gassen mit zusammen 34
 | Art | Breite | Anzahl | zusammen |
 |---|---|---|---|
 | **Hauptgasse** | 5 bis 12 m | 16 | 12,1 km |
-| **Gasse** | 4 bis 6,5 m | 166 | 17,4 km |
+| **Gasse** | 4 bis 6,5 m | 165 | 16,8 km |
 | **Gässchen**, nur zu Fuß | 3 m | 61 | 4,5 km |
 
 ### Hauptgassen
@@ -85,15 +92,16 @@ Alle Namen sind Arbeitsnamen. Nummern und Längen stehen im [[Straßenregister K
 Dazu kommen zehn kleine Plätze an den Kreuzungen und Brücken.
 
 ### Häuser und Einwohner der Altstadt *(Entwurf)*
-Die Häuser sind noch nicht gezeichnet. Die Rechnung nimmt an, dass 70 % der Blockränder bebaut sind und drei Viertel der Geschossfläche nutzbar sind.
+Die 70 Häuser am Klosterboulevard sind gezeichnet, die übrigen noch nicht. Die Rechnung nimmt an, dass 70 % der Blockränder bebaut sind und drei Viertel der Geschossfläche nutzbar sind.
 
 | Teil | Häuser | Breite und Tiefe | Geschosse im Mittel | Nutzfläche |
 |---|---|---|---|---|
-| **Kern im Wallring** | rund 2.190 | 7,5 × 12 m | 2,8 | 42 ha |
-| **davor und östlich des Flusses** | rund 1.410 | 13 × 13 m | 3,2 | 57 ha |
-| **zusammen** | rund 3.600 | | | 99 ha |
+| **Kern im Wallring** | rund 2.190 | 7,5 × 12 m | 2,6 | 38 ha |
+| **davor und östlich des Flusses** | rund 1.340 | 13 × 13 m | 3 | 51 ha |
+| **Häuser wie in Edinburgh** | 70 | 6,6 bis 8,8 × 14 m | 5 | 3 ha |
+| **zusammen** | rund 3.600 | | | 92 ha |
 
-Geplant sind **11.000 Einwohner**. Mit rund 50 m² Wohnfläche je Person brauchen sie 55 ha. Dazu kommen etwa 15 ha Läden, vor allem in den Erdgeschossen an Boulevards und Einkaufsstraße, bis 15 ha Büros und 8 ha Hotels und Gaststätten. Der Rest bleibt Reserve.
+Die **11.000 Einwohner** brauchen mit rund 50 m² Wohnfläche je Person 55 ha. Die übrigen 37 ha sind für Läden, vor allem in den Erdgeschossen an Boulevards und Einkaufsstraße, für Büros, Hotels und Gaststätten.
 
 ## Hafenviertel
 
@@ -106,7 +114,7 @@ Geplant sind **11.000 Einwohner**. Mit rund 50 m² Wohnfläche je Person brauche
 - **Seehotelstraße (N 3), Kaufhausstraße (N 4):** für Hotels und Kaufhäuser gedacht.
 - **Kirchstraße (N 5), Schulstraße (N 6):** Querstraßen an Hafenkirche und Grundschule.
 
-Platz ist für rund 520 große Häuser mit im Mittel gut vier Geschossen und 42 ha Nutzfläche. Die 3.400 Einwohner brauchen davon 17 ha. Am Ufer bleiben Läden, Lokale und kleine Pensionen, die Hotels stehen in der zweiten Reihe.
+Platz ist für rund 520 große Häuser mit im Mittel 3,7 Geschossen und 37 ha Nutzfläche. Die 3.300 Einwohner brauchen davon 16 ha. Am Ufer bleiben Läden, Lokale und kleine Pensionen, die Hotels stehen in der zweiten Reihe.
 
 ## Bahnhofsviertel
 
@@ -121,7 +129,7 @@ Platz ist für rund 520 große Häuser mit im Mittel gut vier Geschossen und 42 
 
 An der Grenze zum Kurviertel steht das große Kurhotel (90).
 
-Platz ist für rund 1.220 große Häuser mit im Mittel gut vier Geschossen und 107 ha Nutzfläche. Die 8.700 Einwohner brauchen davon 44 ha. Deshalb ist hier der beste Ort für die **Büros**: in den oberen Geschossen an Arenastraße und Passagenstraße, mit Läden darunter und dem Bahnhof vor der Tür.
+Platz ist für rund 1.220 große Häuser mit im Mittel 3,8 Geschossen und 92 ha Nutzfläche. Die 8.300 Einwohner brauchen davon 42 ha. Deshalb ist hier der beste Ort für die **Büros**: in den oberen Geschossen an Arenastraße und Passagenstraße, mit Läden darunter und dem Bahnhof vor der Tür.
 
 ## Theaterviertel
 
@@ -134,7 +142,7 @@ Platz ist für rund 1.220 große Häuser mit im Mittel gut vier Geschossen und 1
 - **Arenaweg (N 223):** führt am römischen Amphitheater vorbei.
 - **Theaterkirchstraße (N 227):** zur Theaterkirche und weiter nach Süden.
 
-Rund 690 große Häuser mit 58 ha Nutzfläche. Neben dem Bahnhofsviertel ist hier der zweite gute Ort für Büros.
+Rund 690 große Häuser mit 51 ha Nutzfläche. Neben dem Bahnhofsviertel ist hier der zweite gute Ort für Büros.
 
 ## Barockviertel
 
@@ -146,7 +154,7 @@ Rund 690 große Häuser mit 58 ha Nutzfläche. Neben dem Bahnhofsviertel ist hie
 - **Mittlere Barockstraße (N 303), Gymnasiumstraße (N 300), Kanzleistraße (N 302):** gerade Straßen, wie sie zu einer geplanten barocken Stadterweiterung passen.
 - **Pfarrstraße (N 304), Ordensstraße (N 301):** ruhigere Wohnstraßen.
 
-Rund 1.040 Häuser mit 59 ha Nutzfläche. Der Stadtpark nimmt gut 21 ha ein.
+Rund 1.040 Häuser mit 49 ha Nutzfläche. Der Stadtpark nimmt gut 21 ha ein.
 
 ## Südviertel
 
@@ -159,7 +167,7 @@ Rund 1.040 Häuser mit 59 ha Nutzfläche. Der Stadtpark nimmt gut 21 ha ein.
 - **Flussstraße (N 409):** am Flussufer.
 - **Südkirchstraße (N 411), Untere Querstraße (N 412):** Querstraßen zur Südkirche und zum Pflegeheim.
 
-Rund 510 Häuser um Innenhöfe, 36 ha Nutzfläche. Das Art-déco-Hotel (91) füllt einen ganzen Block.
+Rund 510 Häuser um Innenhöfe, 31 ha Nutzfläche. Das Art-déco-Hotel (91) füllt einen ganzen Block.
 
 ## Klosterviertel
 
@@ -170,7 +178,7 @@ Rund 510 Häuser um Innenhöfe, 36 ha Nutzfläche. Das Art-déco-Hotel (91) fül
 - **Nördliche Klosterstraße (N 468), Südliche Klosterstraße (N 469):** umrunden den Klosterpark.
 - **Uferweg am Kloster (N 470), Gartenweg (N 471):** kleine Wege zum See und in die Gärten.
 
-Villen und Gärten, rund 390 Häuser. Ein Block ist im Schnitt fast 1 ha groß.
+Rund 390 Steinhäuser mit Gärten. Ein Block ist im Schnitt fast 1 ha groß.
 
 ## Mühlenviertel
 
@@ -227,8 +235,8 @@ Hauptstraßen sind 10 bis 18 m breit, Nebenstraßen 8 bis 13 m. Nur die kurzen Z
 
 ## Maße der Altstadt
 - **Gassenbreite:** In gewachsenen Altstädten wie Toledo sind die Straßen [2 bis 5 m breit](https://www.irbnet.de/daten/iconda/CIB17089.pdf), in geplanten Gründungsstädten wie Grenade [7 bis 8,5 m](https://journal.urbanform.org/index.php/jum/article/download/3871/3200).
-- **Baublöcke:** im Schnitt 0,51 ha, meist zwischen 0,28 und 0,76 ha. In Grenade messen sie 55 × 55 bis 55 × 110 m, also 0,3 bis 0,6 ha.
-- **Blöcke zusammen:** 127 ha mit Parks und Gärten. Bei 11.000 Einwohnern sind das rund 87 je Hektar.
+- **Baublöcke:** im Schnitt 0,51 ha, meist zwischen 0,28 und 0,79 ha. In Grenade messen sie 55 × 55 bis 55 × 110 m, also 0,3 bis 0,6 ha.
+- **Blöcke zusammen:** 126 ha mit Parks und Gärten. Bei 11.000 Einwohnern sind das rund 87 je Hektar.
 - **Löschfahrzeuge** brauchen zwischen Häusern [3,5 m](https://www.berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Merkblaetter/Merkblatt_Flaechen_fuer_die_Feuerwehr.pdf). Kein Baublock reicht weiter als 54 m von einer so breiten Gasse oder einem Platz weg. Ab 50 m kann die [Musterbauordnung](https://www.haufe.de/id/norm/musterbauordnung-5-zugaenge-und-zufahrten-auf-den-grundstuecken-HI2004483_p5.html) eine eigene Zufahrt verlangen, das betrifft die tiefsten Blöcke.
 
 ## Geprüft bei jedem Bau

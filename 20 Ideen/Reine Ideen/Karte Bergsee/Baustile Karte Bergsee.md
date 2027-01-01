@@ -1,0 +1,73 @@
+---
+typ: idee
+dokumentart: arbeit
+art: Landschaft
+status: entwurf
+tags: [idee]
+---
+# Baustile Karte Bergsee
+
+*(Entwurf)* Gehört zu [[Stadt Karte Bergsee]]. Die Baustile hat Simon festgelegt oder am 01.01.2027 bestätigt. Die Geschosszahlen sind Vorschläge von Claude nach Simons Regel.
+
+„Passt. 55.000 sind auch okay. Einmal wollte ich 100.000 und kam bei 3 Millionen raus. Von daher ist das ne solide Leistung von uns. Lass uns als nächstes die Stile der Viertel festlegen (bei manchen steht es ja schon fest) ein Art-deco Viertel ist aber auch okay. Das kommt entsprechend ins Südviertel. Lass uns aber erstmal festlegen welche Baustile wir nehmen bevor wir was zeichnen. Barock ist klar, beim Stadion würde ich entsprechend dem Stadion die Belle Epoque nehmen. Im Kurviertel würde ich Villen und Häuser im antiken historimus setzen. Das Klosterviertel bekommt Häuser aus der Zeit der romanischen Kirche, die Altstadt wird malerisch schön mit Fachwerk, aber nicht nur. Das Bahnhofsviertel wird im Stile der Gründerzeit. Was schlägst du für den Rest vor? Das Westviertel lassen wir erstmal aus, da siedeln wir später noch kleine mittelständische Betriebe an.“ (Simon, 01.01.2027, 22:53)
+
+„Ja. Das passt so. An einen Boulevard in der Altstadt setzen wir noch Häuser wie in der Edinburgher Old Town. Am besten am Übergang Klosterviertel - Altstadt.
+Was wir auf jedenfall machen ist für jedes Gebäude, das kein Landhaus, Villa oder Einfamilienhaus ist 1-2 oder sogar 3 Geschosse weniger zu nehmen als üblich, sonst schießen unsere Einwohner wieder nach oben. Es ist also eine eher flache Stadt. Was in die Altstadt noch müsste wären Kreisverwaltung, Landgericht (sofern wir beides noch nicht haben)“ (Simon, 01.01.2027, 22:58)
+
+## Baustil je Viertel
+
+| Viertel | Baustil | Vorbild |
+|---|---|---|
+| **Altstadt** | Fachwerk in den engen Gassen, gotische Steinhäuser an Dom und Marktplatz, Renaissancegiebel an der Einkaufsstraße, Häuser wie in Edinburgh am Klosterboulevard | [Old Town von Edinburgh](https://whc.unesco.org/en/urban-heritage-atlas/edinburgh) |
+| **Barockviertel** | Barock | |
+| **Hafenviertel** | Belle Époque: hell, Mansarddächer, Balkone | passend zum Stadion |
+| **Bahnhofsviertel** | Gründerzeit: schwerer, Stuck, Läden im Erdgeschoss. Das Kurhotel (90) bleibt Belle Époque | |
+| **Theaterviertel** | Beaux-Arts: heller Stein, Säulen, strenge Achsen | passend zu Oper und Museum |
+| **Südviertel** | Art déco im ganzen Viertel. Das Jugendstilbad passt dazu, die Markthalle aus Eisen und Glas bleibt als älterer Bau | |
+| **Kurviertel** | Villen und Häuser im antiken Historismus, weiß, mit Säulen und Innenhöfen | [Pompejanum](https://www.schloesser.bayern.de/deutsch/schloss/objekte/as_pom.htm) in Aschaffenburg |
+| **Klosterviertel** | dicht am Kloster echte romanische Steinhäuser, weiter außen Rundbogenstil des 19. Jahrhunderts | [Cluny](http://www.bourgogneromane.com/edifices/clunymaisons.htm) |
+| **Ostviertel am See** | Neugotik: Villen und Reihenhäuser aus rotem Backstein | [Hannoversche Schule](https://www.hannover.de/Kultur-Freizeit/Naherholung/Raus-in-die-Natur/Radfahren/Gr%C3%BCner-Ring/Grasdorf-Sehnde-Mittellandkanal/Hannoversche-Schule) |
+| **Ostviertel außen** | Gartenstadt um 1910: schlichte Landhäuser mit großen Dächern | [Hellerau](https://www.hellerau-entdecken.de/2-erste-jahre/gartenstadt-hellerau/die-ersten-haeuser-der-wohnhaussiedlung) |
+| **Mühlenviertel** | Jugendstil-Landhäuser, am Wasser alte Mühlen und eine Backsteinbrauerei | [Mathildenhöhe](https://www.darmstadt-stadtlexikon.de/m/mathildenhoehe.html) |
+| **Westhang, Südrand, Ostrand** | ländlich: alte Bauernhäuser, am Westhang ein paar Landhäuser | |
+| **Westviertel** | noch offen, hier siedeln später kleine mittelständische Betriebe | |
+
+Art déco ist jünger als Simons Regel, dass nichts nach dem Ersten Weltkrieg gebaut wurde. Das Südviertel ist die gewollte Ausnahme.
+
+## Eine eher flache Stadt
+Jedes Gebäude, das kein Landhaus, keine Villa und kein Einfamilienhaus ist, hat ein bis drei Geschosse weniger als üblich. Gemeint sind Mittelwerte, einzelne Häuser sind höher oder niedriger.
+
+| Viertel | üblich | hier im Mittel |
+|---|---|---|
+| **Altstadt im Wallring** | 4 | 2,6 |
+| **Altstadt davor** | 4 | 3 |
+| **Häuser wie in Edinburgh** | 6 bis 8 | 5 |
+| **Hafenviertel** | 5 | 3,7 |
+| **Bahnhofsviertel** | 5 | 3,8 |
+| **Theaterviertel** | 5 bis 6 | 3,7 |
+| **Barockviertel** | 4 | 3 |
+| **Südviertel** | 5 | 3,5 |
+| **Klosterviertel** | 3 | 2,2 |
+| **Ostviertel am See** | 3 | 2,5, weil die Villen bleiben, wie sie sind |
+| **Kurviertel, Mühlenviertel, Ostviertel außen** | 2 bis 3 | unverändert, das sind Villen, Landhäuser und Einfamilienhäuser |
+
+- **Was als üblich gilt,** ist für Berlin belegt: Dort waren nach der Bauordnung von 1887 [höchstens fünf Vollgeschosse](https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09030661) erlaubt. Die übrigen Werte sind Schätzungen von Claude.
+- **Große Gebäude:** Kurhotel, Art-déco-Hotel und Krankenhaus haben jetzt vier Geschosse, die Pflegeheime zwei. Kreisverwaltung und Landgericht haben drei.
+- **Ergebnis:** In die Stadt passen 48.700 statt 54.900 Menschen. Die Rechnung steht in [[Gassen Karte Bergsee]].
+
+## Häuser wie in der Edinburgher Old Town
+- **Wo:** beidseits des Klosterboulevards B 6, vom Fluss bis an die Grenze zum Klosterviertel. Auch in Edinburgh führt die Hauptstraße der Old Town auf eine Abtei zu, auf [Holyrood](https://www.britannica.com/place/Edinburgh-Scotland/The-Old-Town).
+- **Was:** 70 schmale Häuser aus Stein mit Schieferdach, 6,6 bis 8,8 m breit, 14 m tief, vier bis sechs Geschosse. Einige stehen mit dem Giebel zur Straße.
+- **Vorbild:** In Edinburgh sind [sechs Geschosse](https://whc.unesco.org/en/urban-heritage-atlas/edinburgh) typisch, nach 1600 wurden es [bis zu zwölf](https://www.britannica.com/place/Edinburgh-Scotland/The-Old-Town). Die Grundstücke waren im Mittel [7,7 m breit](https://oldedinburghclub.org.uk/wp-content/uploads/2025/02/BOEC_NS7_2008_Burgage_Plots_and_the_Foundation_of_the_Burgh_of_Edinburgh.pdf).
+- **Durchgänge:** Alle zwei bis vier Häuser führt ein 1,6 m breiter Gang nach hinten, wie die Closes in Edinburgh.
+
+Die Häuser stehen schon auf der Karte und in der 3D-Ansicht. Form und Fenster sind noch einfach gehalten.
+
+![[Karte Bergsee Altstadt.svg]]
+
+## Ändern
+Baustil und Geschosse stehen oben in `gassen.py` in `STIL` und `PLAN`, die Häuser am Klosterboulevard in `bloecke.py` in `ZEILE`. Danach `python3 karte.py` ausführen.
+
+## Offen
+- Häuser der übrigen dichten Blöcke zeichnen.
+- Westviertel: welche Betriebe kommen und wie sie aussehen.

@@ -67,6 +67,11 @@ Was ich noch gerne hätte: im Kurviertel ein altes römisches Bad (Bath gibt hie
 
 „Wir lockern die Altstadt und den Teil des Ostviertels der am See liegt auf und nehmen Straßen weg. Und wir fügen kleine Parks in bestehende Blöcke ein, also die den ganzen Block einnehmen und von der Gasse umrahmt werden. Kleine Plätze, kleine Gartenblocks dazu, jedes Viertel bekommt einen Marktplatz, Mühlenviertel und der äußere Teil (Weg vom See) bekommt Einfamilienhäuser und dementsprechend losere Bebauung mit freistehenden Grundstücken, Häusern mit großen Gärten und ein paar Höfen (ohne Landwirtschaftliche Nutzung, nur zum wohnen). Dazu kommt ins Bahnhofsviertel an die Grenze zum Kurviertel ein großes Kurhotel, ins Südviertel ein Art-Deco Hotel über einen Block und am Ufer Boulevard stehen höchstens Läden, Restaurants, Cafés, bars und kleine Pensionen.“ (Simon, 01.01.2027, 22:25)
 
+„Passt. 55.000 sind auch okay. Einmal wollte ich 100.000 und kam bei 3 Millionen raus. Von daher ist das ne solide Leistung von uns. Lass uns als nächstes die Stile der Viertel festlegen (bei manchen steht es ja schon fest) ein Art-deco Viertel ist aber auch okay. Das kommt entsprechend ins Südviertel. Lass uns aber erstmal festlegen welche Baustile wir nehmen bevor wir was zeichnen. Barock ist klar, beim Stadion würde ich entsprechend dem Stadion die Belle Epoque nehmen. Im Kurviertel würde ich Villen und Häuser im antiken historimus setzen. Das Klosterviertel bekommt Häuser aus der Zeit der romanischen Kirche, die Altstadt wird malerisch schön mit Fachwerk, aber nicht nur. Das Bahnhofsviertel wird im Stile der Gründerzeit. Was schlägst du für den Rest vor? Das Westviertel lassen wir erstmal aus, da siedeln wir später noch kleine mittelständische Betriebe an.“ (Simon, 01.01.2027, 22:53)
+
+„Ja. Das passt so. An einen Boulevard in der Altstadt setzen wir noch Häuser wie in der Edinburgher Old Town. Am besten am Übergang Klosterviertel - Altstadt.
+Was wir auf jedenfall machen ist für jedes Gebäude, das kein Landhaus, Villa oder Einfamilienhaus ist 1-2 oder sogar 3 Geschosse weniger zu nehmen als üblich, sonst schießen unsere Einwohner wieder nach oben. Es ist also eine eher flache Stadt. Was in die Altstadt noch müsste wären Kreisverwaltung, Landgericht (sofern wir beides noch nicht haben)“ (Simon, 01.01.2027, 22:58)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -85,7 +90,7 @@ Was ich noch gerne hätte: im Kurviertel ein altes römisches Bad (Bath gibt hie
 | Verkehr | Autobahn 14,9 km, Uferstraße 15,4 km, Bergstraße 28,7 km, vier Gleise 15,4 km, zwei Gleise 4,4 km im Tunnel, zwei Fähren, siehe [[Verkehr Karte Bergsee]] |
 | Landstraßen und Wege | 12 Landstraßen mit 227 km, 20 Hofzufahrten, 1.364 km Feldwege, siehe [[Straßenregister Karte Bergsee]] |
 | Höfe | 20 außerhalb der Orte, je 1.058 bis 1.895 ha, siehe [[Höfe Karte Bergsee]] |
-| Stadt, ca. 50.000 Einwohner | 23,0 km², 14 Viertel mit geplant 50.000 Einwohnern, 25,0 km Boulevards, siehe [[Stadt Karte Bergsee]] |
+| Stadt, ca. 50.000 Einwohner | 23,0 km², 14 Viertel mit geplant 48.700 Einwohnern, 25,0 km Boulevards, siehe [[Stadt Karte Bergsee]] |
 | Dorf Westufer, ca. 6.000 Einwohner | 9,0 km² |
 | Dorf Ostufer, knapp 500 Einwohner | 1,9 km² |
 | Inseldorf, ca. 2.500 Einwohner | 1,6 km², Süden der größten Insel (3,0 km²) |
@@ -98,7 +103,7 @@ Steht in [[Verkehr Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Ver
 
 ## Stadt
 Steht in [[Stadt Karte Bergsee]] (Entwurf), dazu der Plan [[Karte Bergsee Stadtplan.svg]].
-Arena, Stadion, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]], die Straßen und Gassen aller dichten Viertel in [[Gassen Karte Bergsee]], die Fahrzeiten der Feuerwehr in [[Feuerwehr Karte Bergsee]].
+Arena, Stadion, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]], die Straßen und Gassen aller dichten Viertel in [[Gassen Karte Bergsee]], die Fahrzeiten der Feuerwehr in [[Feuerwehr Karte Bergsee]], die Baustile in [[Baustile Karte Bergsee]].
 
 ## Höfe
 Stehen in [[Höfe Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Höfe.svg]] und die Pläne [[Karte Bergsee Hofpläne.svg]]. Jeder Hof auf einen Blick: [[Hofregister Karte Bergsee]].
@@ -165,16 +170,17 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `verkehr.py` | Straßen, Gleise und Fähren; die Eckpunkte stehen oben |
 | `strassen.py` | Landstraßen, Zufahrten, Feldwege und die Register; die Stationen stehen oben in `LAND`. `python3 strassen.py` sucht die Linien neu, das dauert einige Minuten |
 | `Große Gebäude Karte Bergsee.md` | Arena, Stadion, Schulen, Kirchen, Parks und Gewerbe |
+| `Baustile Karte Bergsee.md` | Baustil, Vorbild und Geschosse je Viertel |
 | `Feuerwehr Karte Bergsee.md` | Fahrzeiten von beiden Wachen in alle Viertel |
 | `Gassen Karte Bergsee.md` | Straßen und Gassen der elf dichten Viertel, Häuser und Einwohner |
-| `gassen.py` | zeichnet das Gassennetz und je Viertel ein Blatt |
-| `bloecke.py` | Parkblöcke, Gärten, kleine Plätze, Einfamilienhäuser, Wohnhöfe und Uferzeile; Anzahl je Viertel steht oben |
+| `gassen.py` | zeichnet das Gassennetz und je Viertel ein Blatt; Baustile und Geschosse stehen oben in `STIL` und `PLAN` |
+| `bloecke.py` | Parkblöcke, Gärten, kleine Plätze, Einfamilienhäuser, Wohnhöfe, Uferzeile und die Häuser wie in Edinburgh; Anzahl je Viertel steht oben |
 | `Karte Bergsee Altstadt.svg` | die Altstadt groß, mit den Nummern aller Gassen |
 | `Karte Bergsee Hafenviertel.svg` | das Hafenviertel groß, mit den Nummern aller Straßen |
 | `Karte Bergsee Bahnhofsviertel.svg` | das Bahnhofsviertel groß, mit den Nummern aller Straßen |
 | `Karte Bergsee Theaterviertel.svg`, `Barockviertel.svg`, `Südviertel.svg`, `Klosterviertel.svg`, `Mühlenviertel.svg`, `Kurviertel.svg`, `Ostviertel.svg`, `Westviertel.svg` | die übrigen dichten Viertel groß, mit den Nummern aller Straßen |
 | `feuerwehr.py` | die Rechnung dazu und das Blatt Feuerwehr |
-| `bauplaetze.py` | Lage und Maße der 89 Bauplätze, Schulrechnung, Parks |
+| `bauplaetze.py` | Lage und Maße der 91 Bauplätze, Schulrechnung, Parks |
 | `stadt.py` | das Gerüst der Stadt; Eckpunkte, Viertel und Dichten stehen oben in `WEGE` und `VIERTEL` |
 | `wegenetz.npz` | die festgelegten Linien der Landstraßen, Zufahrten und Feldwege |
 | `hoefe.py` | die 20 Höfe; Standorte und Platzbedarf stehen oben in `STANDORTE`, `LAGE` und `BEDARF` |
