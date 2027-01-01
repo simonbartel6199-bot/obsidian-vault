@@ -6,7 +6,7 @@ Jeder Körper ist geschlossen, damit er beim Aufschneiden in der 3D-Ansicht wie 
 import math
 
 NETZE, MODULE, KNOTEN = {}, {}, []      # feste Teile je (Gruppe, Farbe); wiederholte Bauteile; deren Standorte
-_z = dict(modul=None, gruppe="Bau", lage=(0.0, 0.0, 0.0, 1.0, 0.0, 0.0))
+_z = dict(modul=None, dx=0.0, gruppe="Bau", lage=(0.0, 0.0, 0.0, 1.0, 0.0, 0.0))
 
 
 class gruppe:
@@ -25,8 +25,15 @@ class lage:
 class modul:
     """Was im Block gebaut wird, ist ein wiederholbares Bauteil."""
     def __init__(self, name): self.name = name
-    def __enter__(self): self.alt = dict(_z); MODULE[self.name] = {}; _z.update(modul=self.name, lage=(0.0, 0.0, 0.0, 1.0, 0.0, 0.0))
+    def __enter__(self): self.alt = dict(_z); MODULE[self.name] = {}; _z.update(modul=self.name, dx=0.0, lage=(0.0, 0.0, 0.0, 1.0, 0.0, 0.0))
     def __exit__(self, *_): _z.update(self.alt)
+
+
+class verschoben:
+    """Verschiebt alles im Block um dx nach rechts."""
+    def __init__(self, dx): self.dx = dx
+    def __enter__(self): self.alt = _z["dx"]; _z["dx"] = self.alt + self.dx
+    def __exit__(self, *_): _z["dx"] = self.alt
 
 
 def seite(rechteck, s):
@@ -43,7 +50,7 @@ def _netz(f): return (MODULE[_z["modul"]].setdefault(f, ([], [])) if _z["modul"]
 
 
 def welt(u, y, d):
-    ox, oy, oz, c, s, _ = _z["lage"]; return (ox + u * c + d * s, oy + y, oz - u * s + d * c)
+    ox, oy, oz, c, s, _ = _z["lage"]; return (ox + u * c + d * s + _z["dx"], oy + y, oz - u * s + d * c)
 
 
 def koerper(f, punkte, flaechen):
@@ -136,8 +143,9 @@ def gewaende(f, o, breite=.22, d=.12, n=10, fuge=False, von=None):
         g = (.0 if j % 2 else .05) if fuge else 0; prisma(f, [i[j], i[j + 1], a[j + 1], a[j]], -.02, d + g)
 
 
-def schlussstein(f, u, y, h=.9, b=.5, d=.4):
-    prisma(f, [(u - b * .36, y), (u + b * .36, y), (u + b * .5, y + h), (u - b * .5, y + h)], -.02, d * .7); dreh(f, [(.12, y + h * .2), (.2, y + h * .32), (.12, y + h * .44)], u, d * .62, 8); dreh(f, [(.14, y + h * .66), (.24, y + h * .8), (.14, y + h * .94)], u, d * .62, 8)
+def schlussstein(f, u, y, h=.9, b=.5, d=.4, perlen=True):
+    prisma(f, [(u - b * .36, y), (u + b * .36, y), (u + b * .5, y + h), (u - b * .5, y + h)], -.02, d * .7)
+    if perlen: dreh(f, [(.12, y + h * .2), (.2, y + h * .32), (.12, y + h * .44)], u, d * .62, 8); dreh(f, [(.14, y + h * .66), (.24, y + h * .8), (.14, y + h * .94)], u, d * .62, 8)
 
 
 def quaderung(f, u0, u1, y0, y1, oeffnungen=(), hoch=.55, d=.07, rand=.5):
@@ -163,6 +171,8 @@ def pilaster(f, u, y0, y1, b=.62, d=.2):
     kasten(f, u - b / 2 - .05, u + b / 2 + .05, y1 - .72, y1 - .62, -.02, d + .05)
     for s in (-1, 1): prisma(f, [(u + s * b * .5 + .17 * math.cos(a), y1 - .36 + .17 * math.sin(a)) for a in (2 * math.pi * i / 10 for i in range(10))], -.02, d + .12)
     kasten(f, u - b / 2 - .1, u + b / 2 + .1, y1 - .2, y1, -.02, d + .14)
+    for i in range(4): q = u + (i - 1.5) * b * .29; prisma(f, [(q - b * .1, y1 - 1.06), (q + b * .1, y1 - 1.06), (q + b * .15, y1 - .84), (q, y1 - .7), (q - b * .15, y1 - .84)], d - .02, d + .1)      # Akanthusblätter
+    prisma("laub_stein", [(u - b * .16, y1 - .46), (u, y1 - .6), (u + b * .16, y1 - .46), (u, y1 - .24)], -.02, d + .17)
 
 
 def saeule(f, u, d, y0, y1, r=.26):
@@ -183,7 +193,7 @@ def kartusche(u, y, g=1.0, d=.1, stein="kalkstein", schild="rot"):
     dreh(stein, [(.2 * g, y + 1.1 * g), (.42 * g, y + 1.25 * g), (.3 * g, y + 1.45 * g), (.1 * g, y + 1.75 * g)], u, d + .12, 9, .5)
 
 
-def kranzgesims(r, y, stein="kalkstein", kupfer="kupfer", hoch=1.35, ohne="", fuss=True):
+def kranzgesims(r, y, stein="kalkstein", kupfer="kupfer", hoch=1.35, ohne="", fuss=True, frei=0):
     """Fries, Zahnschnitt, Konsolen und weit vorstehendes Kupfergesims rund um einen Baukörper. y ist die Unterkante, hoch die ganze Höhe."""
     ring(stein, r, y, y + .16, .16, .1, ohne); ring(stein, r, y + .16, y + hoch - .7, .08, .1, ohne); ring(stein, r, y + hoch - .7, y + hoch - .58, .2, .1, ohne)
     ring(kupfer, r, y + hoch - .26, y + hoch - .12, .92, .1, ohne); ring(kupfer, r, y + hoch - .12, y + hoch, 1.04, .1, ohne)
@@ -193,16 +203,17 @@ def kranzgesims(r, y, stein="kalkstein", kupfer="kupfer", hoch=1.35, ohne="", fu
         with seite(r, s):
             for i in range(n): u = a + (i + .5) * l / n; kasten(stein, u - .11, u + .11, y + hoch - .58, y + hoch - .42, .05, .32)
             for i in range(k + 1): u = a + .2 + i * (l - .4) / k; prisma(kupfer, [(u - .13, y + hoch - .46), (u + .13, y + hoch - .46), (u + .15, y + hoch - .26), (u - .15, y + hoch - .26)], .05, .82)
+            if fuss and hoch > 1: [schmuck.fries(p, q, y + .16, hoch - .86) for p, q in (((a + .1, -frei), (frei, b - .1)) if frei and s == "S" else ((a + .1, b - .1),))]
             for i in range(k + 1): u = a + .2 + i * (l - .4) / k; prisma(kupfer, [(u - .16, y + hoch), (u + .16, y + hoch), (u + .2, y + hoch + .2), (u, y + hoch + .42), (u - .2, y + hoch + .2)], .86, .98)
 
 
-def balustrade(r, y, ein=.2, ohne="", stein="kalkstein", feld=2.5):
+def balustrade(r, y, ein=.2, ohne="", stein="kalkstein", feld=2.5, vasen=2):
     for s in "SNOW":
         if s in ohne: continue
         a, b = spanne(r, s); a += ein; b -= ein; l = b - a; n = max(1, round(l / feld)); d = -ein
         with seite(r, s):
             kasten(stein, a, b, y, y + .16, d - .2, d + .2); kasten(stein, a, b, y + .84, y + .98, d - .2, d + .2)
-            for i in range(n + 1): u = a + i * l / n; kasten(stein, u - .22, u + .22, y, y + 1.08, d - .24, d + .24)
+            for i in range(n + 1): u = a + i * l / n; kasten(stein, u - .22, u + .22, y, y + 1.08, d - .24, d + .24); vasen and i % vasen == 0 and setze("Vase", u, y + 1.08, d)
             for i in range(n):
                 m = max(1, round((l / n - .5) / .36))
                 for k in range(m): setze("Baluster", a + i * l / n + .25 + (k + .5) * (l / n - .5) / m, y + .16, d)
@@ -212,6 +223,9 @@ def mansarde(r, y, h, ein, kappe=.9, flach=.25, farbe="schiefer"):
     """Steiles Schieferdach, oben ein flaches Walmdach aus Kupfer."""
     x0, x1, z0, z1 = r; i = (x0 + ein, x1 - ein, z0 + ein, z1 - ein); t = min(i[1] - i[0], i[3] - i[2]) / 2 * (1 - flach)
     stumpf(farbe, r, y, i, y + h); ring("kupfer", i, y + h - .02, y + h + .2, .14, .1); stumpf("kupfer_dach", i, y + h, (i[0] + t, i[1] - t, i[2] + t, i[3] - t), y + h + kappe)
+    for s in "SNOW":
+        a, b = spanne(i, s); n = max(2, round(b - a))
+        with seite(i, s): [setze("Firstkamm", a + (j + .5) * (b - a) / n, y + h + .2, .06, sx=min(1.0, (b - a) / n)) for j in range(n)]
     return i
 
 
@@ -250,9 +264,15 @@ def schrift(f, text, u, y, h, d, weit=.34, dick=.13):
         x += b + h * weit
 
 
+def ecksteine(u, s, y0, y1, f="kalkstein"):
+    """Eckquader, abwechselnd lang und kurz. s zeigt zur Wandmitte."""
+    n = round((y1 - y0) / .48); h = (y1 - y0) / n
+    for i in range(n): kasten(f, u, u + s * (.95 if i % 2 else .62), y0 + i * h, y0 + (i + 1) * h - .03, -.02, .09)
+
+
 def grundmodule():
     """Bauteile, die hundertfach vorkommen. Wandfläche liegt bei d = 0."""
-    K = "kalkstein"
+    K = "kalkstein"; schmuck.module()
     with modul("Baluster"): dreh(K, [(.09, 0), (.05, .08), (.1, .26), (.05, .5), (.08, .68)], n=7)
     with modul("Tor"):                        # Sektionaltor 4,0 × 4,5 m, rot, mit Fensterband
         for i in range(5): kasten("rot", -2, 2, i * .9 + .015, (i + 1) * .9 - .015, -.4, -.33)
@@ -271,7 +291,7 @@ def grundmodule():
     for name, b, k, st in (("Torbogen", 4.0, 4.5, .7), ("Torbogen schmal", 3.6, 4.0, .6)):      # Keilsteine, Schlussstein, Oberlicht
         o = (0, b, 0, k, st)
         with modul(name):
-            gewaende(K, o, .5, .1, 11, True, von=k); schlussstein(K, 0, k + st - .08, .95, .62, .42)
+            gewaende(K, o, .5, .1, 11, True, von=k); schlussstein(K, 0, k + st - .08, .95, .62, .42, False); schmuck.loewe(0, k + st + .42, .9, .3); [schmuck.blatt("laub_stein", q * .28, k + st + .6, .75, .24, 90 - q * (78 + 14 * j), -.02, .17) for q in (-1, 1) for j in (0, 1)]
             kasten("weiss", -b / 2, b / 2, k - .02, k + .1, -.42, -.3); scheibe("glas", (0, b, k + .1, k + .1, st - .1), -.37, -.35)
             for i in range(1, 6): u = -b / 2 + i * b / 6; R = ((b / 2) ** 2 + st * st) / (2 * st); kasten("weiss", u - .025, u + .025, k + .1, k + st - R + math.sqrt(R * R - u * u), -.4, -.32)
     with modul("Poller"): dreh("granit", [(.3, 0), (.3, .3), (.22, .4), (.22, .95), (.25, 1.0), (.14, 1.18), (.02, 1.22)], n=10)
@@ -285,14 +305,15 @@ def grundmodule():
             for s in (-1, 1):
                 o = (s * 1.25, 1.15, .75, 3.6, 0); gewaende(K, o, .2, .1); kasten(K, s * 1.25 - .85, s * 1.25 + .85, .6, .75, -.02, .24); fensterglas(o)
                 for q in (-1, 1): prisma(K, [(s * 1.25 + q * .62 - .1, .28), (s * 1.25 + q * .62 + .1, .28), (s * 1.25 + q * .62 + .12, .6), (s * 1.25 + q * .62 - .12, .6)], -.02, .2)
+                schmuck.girlande(s * 1.25, .5, .95, .2, .075, .05, n=6, zipfel=False); schlussstein(K, s * 1.25, 3.55, .5, .32, .22)
                 if giebel: gitter(s * 1.25 - .6, s * 1.25 + .6, .75, .2, .85)
             kasten(K, -2.1, 2.1, 3.8, 4.06, -.02, .18); kasten(K, -2.2, 2.2, 4.06, 4.2, -.02, .34)
-            if giebel == "dreieck": prisma(K, [(-2.1, 4.2), (2.1, 4.2), (0, 4.98)], -.02, .1); [stab(K, (s * 2.2, 4.22, .16), (0, 5.02, .16), .16, .36) for s in (-1, 1)]; prisma(K, [(.32 * math.cos(a), 4.52 + .26 * math.sin(a)) for a in (2 * math.pi * i / 12 for i in range(12))], .08, .2)
-            elif giebel: o = (0, 4.2, 4.2, 4.2, .72); scheibe(K, o, -.02, .1, 12); q = bogen(o, 12); [stab(K, (*a, .16), (*b, .16), .16, .36) for a, b in zip(q, q[1:])]; prisma(K, [(.34 * math.cos(a), 4.54 + .26 * math.sin(a)) for a in (2 * math.pi * i / 12 for i in range(12))], .08, .2)
+            if giebel == "dreieck": prisma(K, [(-2.1, 4.2), (2.1, 4.2), (0, 4.98)], -.02, .1); [stab(K, (s * 2.2, 4.22, .16), (0, 5.02, .16), .16, .36) for s in (-1, 1)]; prisma(K, [(.32 * math.cos(a), 4.52 + .26 * math.sin(a)) for a in (2 * math.pi * i / 12 for i in range(12))], .08, .2); schmuck.loewe(0, 4.52, .62, .1, False); [schmuck.ranke(q * .28, 4.24, .55, q, .09) for q in (-1, 1)]
+            elif giebel: o = (0, 4.2, 4.2, 4.2, .72); scheibe(K, o, -.02, .1, 12); q = bogen(o, 12); [stab(K, (*a, .16), (*b, .16), .16, .36) for a, b in zip(q, q[1:])]; prisma(K, [(.34 * math.cos(a), 4.54 + .26 * math.sin(a)) for a in (2 * math.pi * i / 12 for i in range(12))], .08, .2); schmuck.rosette(0, 4.54, .25, .17); [schmuck.ranke(q * .3, 4.22, .52, q, .09) for q in (-1, 1)]
     with modul("Fenster EG"):                 # 1,4 × 2,7 m mit Segmentbogen im Sockelgeschoss
-        o = (0, 1.4, 1.1, 3.7, .35); gewaende(K, o, .34, .12, 7, True); schlussstein(K, 0, 3.98, .7, .42, .3); kasten(K, -1.05, 1.05, .92, 1.1, -.02, .2); fensterglas(o, 2, 3)
+        o = (0, 1.4, 1.1, 3.7, .35); gewaende(K, o, .34, .12, 7, True); schlussstein(K, 0, 3.98, .7, .42, .3, False); kasten(K, -1.05, 1.05, .92, 1.1, -.02, .2); fensterglas(o, 2, 3); schmuck.loewe(0, 4.42, .7, .22, False); [schmuck.blatt("laub_stein", q * .25, 4.45, .7, .22, 90 - q * 82, -.02, .12) for q in (-1, 1)]
     with modul("Hallenfenster"):              # 2,2 × 3,6 m Rundbogen
-        o = (0, 2.2, 1.4, 3.9, 1.1); gewaende(K, o, .34, .12, 11, True); schlussstein(K, 0, 4.95, .7, .42, .3); kasten(K, -1.5, 1.5, 1.2, 1.4, -.02, .22); fensterglas(o, 4, 4)
+        o = (0, 2.2, 1.4, 3.9, 1.1); gewaende(K, o, .34, .12, 11, True); schlussstein(K, 0, 4.95, .7, .42, .3, False); kasten(K, -1.5, 1.5, 1.2, 1.4, -.02, .22); fensterglas(o, 4, 4); schmuck.girlande(0, 1.1, 2.1, .3, .12, .06, n=9); schmuck.loewe(0, 5.34, .6, .22, False)
     with modul("Gaube"):                      # Ochsenauge in Kupfer, sitzt im Mansarddach
         prisma("kupfer", [(-.95, 0), (.95, 0), (.95, 1.1), (-.95, 1.1)], -1.5, .05); prisma("kupfer", [(.95 * math.cos(a), 1.1 + .95 * math.sin(a)) for a in (math.pi * i / 12 for i in range(13))], -1.9, .05)
         for i in range(16): a, b = 2 * math.pi * i / 16, 2 * math.pi * (i + 1) / 16; prisma("kalkstein", [(.6 * math.cos(a), 1.0 + .68 * math.sin(a)), (.8 * math.cos(a), 1.0 + .9 * math.sin(a)), (.8 * math.cos(b), 1.0 + .9 * math.sin(b)), (.6 * math.cos(b), 1.0 + .68 * math.sin(b))], .04, .2)
@@ -309,3 +330,6 @@ def fensterglas(o, teile=2, hoehen=3, d=-.3, f="glas_warm"):
 
 
 def fenstergitter(o, teile, hoehen, d=-.3): fensterglas(o, teile, hoehen, d)
+
+
+import schmuck  # steht unten, weil schmuck.py die Grundkörper von oben braucht

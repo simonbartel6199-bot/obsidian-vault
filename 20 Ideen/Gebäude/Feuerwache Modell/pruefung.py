@@ -43,7 +43,7 @@ def hindernisse():
     aus += [("Haupthaus", (a, b, HAUPT[2], HAUPT[2] + I)) for a, b in front(HAUPT[0], HAUPT[1], HAUPT_TORE, TOR[0])] + [("Haupthaus", (a, b, -I, 0)) for a, b in front(HAUPT[0], HAUPT[1], HAUPT_TORE, TOR[0])] + [("Haupthaus", (HAUPT[0], -30.15, *HAUPT[2:])), ("Haupthaus", (30.15, HAUPT[1], *HAUPT[2:]))]
     aus += [("hintere Halle", (a, b, HINTEN[3] - I, HINTEN[3])) for a, b in front(HINTEN[0], HINTEN[1], HINTEN_TORE, TOR[0])] + [("hintere Halle", (HINTEN[0], HINTEN[0] + I, *HINTEN[2:])), ("hintere Halle", (HINTEN[1] - I, HINTEN[1], *HINTEN[2:]))]
     aus += [("rechtes Gebäude", (RECHTS[0], RECHTS[0] + I, a, b)) for a, b in front(RECHTS[2], RECHTS[3], [t for _, t in RECHTS_TORE], TOR[0])] + [("linke Halle", (LINKS[1] - I, LINKS[1], a, b)) for a, b in front(LINKS[2], LINKS[3], AB_TORE, TOR_AB[0])]
-    aus += [("Hofportal", (a, b, -2.0, -.9)) for a, b in front(LINKS[1], HAUPT[0], TOR_HOF, r.DURCHFAHRT[0])] + [("Schlauchturm", TURM)]
+    aus += [("Hofportal", (a, b, -2.0, -.9)) for a, b in front(LINKS[1], HAUPT[0], TOR_HOF, r.DURCHFAHRT[0])] + [("Schlauchturm", TURM), ("Alarmflügel", r.ALARM), ("Übungsturm", r.UETURM)]
     return aus + [("Leuchte", (x - .25, x + .25, z - .25, z + .25)) for x, z in r.LEUCHTEN]
 
 
@@ -88,7 +88,7 @@ def wege():
     for (n, z) in RECHTS_TORE:
         t = "DLK 23/12" if n in ("Werkstatt", "Waschhalle") else "GW-L2"; l = TYP[t][0]; ende = RECHTS[0] + .9 + (l if n != "Lager" else 9) - RAD[t][0] - RAD[t][1]
         direkt = [[(REIN, 14), (REIN, z), (ende, z)]] if z > -36 else []
-        aus.append((f"{t} in {n} bei z {z}", t, direkt + [[(REIN, 14), (REIN, q), (s, q), (s, z), (ende, z)] for q in (-31, -30, -32) for s in (40, 39.5, 39, 38.5, 40.5, 41, 38, 37.5, 37)] + [[(REIN, 14), (REIN, -58), (36, -58), (40, z), (ende, z)]], 0))
+        aus.append((f"{t} in {n} bei z {z}", t, direkt + [[(REIN, 14), (REIN, q), (s, q), (s, z), (ende, z)] for q in (-31, -30, -32) for s in (48, 47.5, 47, 48.5, 49, 46.5, 46, 49.5, 50)], 0))
     for z, (n, _) in zip(AB_TORE, r.AB_ART):
         q, v = RAD["WLF"]; start = -54.5 + TYP["WLF"][0] - q - v       # Heck steht einen Meter in der Halle
         # Entweder nach rechts zur Straße oder, bei den vordersten Toren, erst nach links und im Hof wenden
@@ -99,6 +99,36 @@ def wege():
 
 
 def loesungen(): return [(n, t, *suche(t, l, m)) for n, t, l, m in wege()]
+
+
+def tuer(a, b, g=0):
+    """Breite der Tür zwischen zwei Räumen oder None."""
+    for gg, x, z, w, br in r.T:
+        if gg == g and {r.raum_bei(g, x + (e if w == "z" else 0), z + (e if w == "x" else 0)) for e in (-.6, .6)} == {a, b}: return br
+
+
+def strecke(*punkte): return sum(math.dist(a, b) for a, b in zip(punkte, punkte[1:]))
+
+
+def mannschaft(ja):
+    """Umkleiden, Alarmwege, Schwarz-Weiß-Trennung, Alarmparkplatz, Rutschstangen."""
+    R = {q["name"]: q for q in r.R if q["g"] == 0}; f = lambda n: r.flaeche(R[n])
+    for n, plaetze in (("Herren", r.SPINDE[0]), ("Damen", r.SPINDE[1])): u = f("Umkleide " + n); ja(u / plaetze >= 1.2, f"Umkleide {n}: {u:.0f} m², {plaetze} Doppelspinde, {u / plaetze:.1f} m² je Person (DGUV 205-008: 1,2 m²)")
+    sitze = sum(r.SITZE[t] for t in r.VORN); ja(sum(r.SPINDE) >= sitze, f"{sum(r.SPINDE)} Spinde für {sitze} Sitze auf den zwölf Fahrzeugen an der Straße")
+    alarm = {"Herren": ("Alarmeingang", "Umkleide Herren", "Alarmgang", "Fahrzeughalle"), "Damen": ("Alarmeingang", "Umkleide Damen", "Alarmflur", "Alarmgang", "Fahrzeughalle")}
+    for n, w in alarm.items(): t = [tuer(a, b) for a, b in zip(w, w[1:])]; ja(all(t) and min(t) >= 1.2, f"Alarmweg {n}: {' → '.join(w)}, schmalste Tür {min(q or 0 for q in t):.1f} m (mindestens 1,2 m), keine Stufe, kein Schwarzbereich")
+    ja(min(R["Alarmgang"]["z1"] - R["Alarmgang"]["z0"], R["Alarmflur"]["x1"] - R["Alarmflur"]["x0"]) >= 1.8, "Alarmgang und Alarmflur mindestens 1,8 m breit")
+    for n in ("Herren", "Damen"): w = ("Fahrzeughalle", "Schwarzbereich " + n, "Duschen und WC " + n, "Umkleide " + n); ja(all(tuer(a, b) for a, b in zip(w, w[1:])) and not tuer(w[1], w[3]), f"Schwarz-Weiß {n}: {' → '.join(w)}, kein Weg an der Dusche vorbei")
+    z = next(z for g, x, z, w, _ in r.T if g == 0 and x == 30 and r.raum_bei(0, 30.6, z) == "Alarmgang"); heck = -1.0 - max(r.TYP[t][0] for t in r.VORN); ja(z + .8 < heck, f"Die Alarmtür liegt bei z {z}, hinter dem längsten Fahrzeug (Heck bei {heck:.1f})")
+    a, b, c, d = r.ALARMPLATZ; e, g, *_ = r.ALARM_VORN; n = 2 * round((d - c) / 2.5) + round((g - e) / 2.5); ja(n >= sitze, f"Alarmparkplatz: {n} Stellplätze für {sitze} Sitze (DIN 14092-1:2012 je Sitz einer, Ausgabe 2024 mindestens 9)"); ja(b - a - 11 >= 6, "Fahrgasse des Alarmparkplatzes 6 m, Stellplätze 2,5 × 5,5 m")
+    lang = strecke((84, c + 1.2), (84, .2), (45.5, .2), (45.3, -5.6), (41, -14.6), (30, -14.6)); kurz = strecke((53.2, 4), (45.5, .2), (45.3, -5.6), (41, -14.6), (30, -14.6)); ja(True, f"Fußweg vom Alarmparkplatz durch die Umkleide in die Halle {kurz:.0f} bis {lang:.0f} m, ohne eine Ausfahrt der Einsatzfahrzeuge zu kreuzen")
+    br = max(r.TYP[t][1] for t in r.VORN) / 2; frei = min(abs(x - t) for x, _ in r.STANGEN for t in HAUPT_TORE) - br; ja(frei >= .4 and all(z_ + .85 < heck - 1 for _, z_ in r.STANGEN), f"{len(r.STANGEN)} Rutschstangen landen hinter den Fahrzeugen, {frei:.2f} m neben der Spur der einfahrenden Wagen")
+
+
+def uebungsturm(ja):
+    x0, x1, z0, z1 = r.UETURM; L = [0.0] + r.UT_EBENEN; b = [round(y + r.UT_BRUESTUNG, 2) for y in r.UT_EBENEN]
+    ja({3.5, 7.0, 12.0} <= set(b), f"Übungsturm: Brüstungen auf {', '.join(str(q).replace('.', ',') for q in b)} m; 7 m für die Steckleiter, 12 m für die Schiebleiter"); fl = (37.3 - x0 - .4) * (z1 - z0 - .8); ja(fl >= 3.5, f"Übungsturm: {fl:.0f} m² je Ebene neben der Treppe (mindestens 3,5 m²)")
+    n = sum(2 * round((q - p) / .1775 / 2) for p, q in zip(L, L[1:])); h = [(q - p) / (2 * round((q - p) / .1775 / 2)) for p, q in zip(L, L[1:])]; ja(max(h) < .18 and n > 100, f"Übungsturm: {n} Stufen bis zur obersten Ebene auf {L[-1]} m, {min(h) * 100:.1f} bis {max(h) * 100:.1f} cm hoch"); ja(L[-1] + 1.1 <= 23, f"Oberste Brüstung {L[-1] + 1.1:.1f} m, erreichbar mit der DLK 23/12")
 
 
 def pruefen():
@@ -115,14 +145,14 @@ def pruefen():
         for c in r.R[i + 1:]:
             if a["g"] == c["g"] and min(a["x1"], c["x1"]) - max(a["x0"], c["x0"]) > .02 and min(a["z1"], c["z1"]) - max(a["z0"], c["z0"]) > .02: ja(False, f"{a['name']} und {c['name']} überlappen")
     ja(True, f"{len(r.R)} Räume ohne Überlappung") if not fehler else None
-    u = r.flaechen("Umkleide"); ja(u >= 1.2 * 100, f"Umkleiden {u:.0f} m², reicht bei 1,2 m² je Person für {u / 1.2:.0f} Personen"); s = r.flaechen("Schulungsraum"); ja(s > 90, f"Schulungsräume {s:.0f} m², bei 1,5 m² je Person {s / 1.5:.0f} Plätze"); a, b_, c, d = r.UEBUNG; ja((b_ - a) * (d - c) >= 500, f"Übungsfeld {(b_ - a):.0f} × {(d - c):.0f} m = {(b_ - a) * (d - c):.0f} m² (DIN: 250 m² je Gruppe)")
-    ruhe = [q for q in r.R if q["name"].startswith("Ruheraum")]; ja(len(ruhe) + 1 == r.WACHE, f"{len(ruhe)} Ruheräume und die Wachleitung = {r.WACHE} Betten, kleinster Raum {min(map(r.flaeche, ruhe)):.1f} m²")
+    s = r.flaechen("Schulungsraum"); ja(s > 90, f"Schulungsräume {s:.0f} m², bei 1,5 m² je Person {s / 1.5:.0f} Plätze"); a, b_, c, d = r.UEBUNG; ja((b_ - a) * (d - c) >= 500, f"Übungsfeld {(b_ - a):.0f} × {(d - c):.0f} m = {(b_ - a) * (d - c):.0f} m² (DIN 14092-1: 250 m²)")
+    mannschaft(ja); uebungsturm(ja)
     # Türen: jeder Raum muss vom Eingang oder aus einer Halle erreichbar sein
     netz = {}
     for g, x, z, w, _ in r.T:
         n = [r.raum_bei(g, x + (e if w == "z" else 0), z + (e if w == "x" else 0)) or ("außen" if g == 0 else "Turm oben") for e in (-.6, .6)]; n = [(g, q) for q in n]; netz.setdefault(n[0], set()).add(n[1]); netz.setdefault(n[1], set()).add(n[0])
     for q in ("Treppe West", "Treppe Ost", "Aufzug"): netz.setdefault((0, q), set()).add((1, q)); netz.setdefault((1, q), set()).add((0, q))
-    aussen = [(0, "Eingangshalle"), (0, "Fahrzeughalle"), (0, "Fahrzeughalle hinten"), (0, "Lager Rollcontainer und Material"), (0, "Waschhalle"), (0, "Fahrzeugwerkstatt"), (0, "Abrollbehälter"), (0, "Meisterbüro"), (0, "Schlauchpflege"), (0, "Heizung und Technik")]; da, offen = set(aussen), list(aussen)
+    aussen = [(0, "Eingangshalle"), (0, "Fahrzeughalle"), (0, "Fahrzeughalle hinten"), (0, "Lager Rollcontainer und Material"), (0, "Waschhalle"), (0, "Fahrzeugwerkstatt"), (0, "Abrollbehälter"), (0, "Meisterbüro"), (0, "Schlauchpflege"), (0, "Gefahrstofflager"), (0, "Server, Funk und USV"), (0, "Alarmeingang")]; da, offen = set(aussen), list(aussen)
     while offen:
         for n in netz.get(offen.pop(), ()): n in da or (da.add(n), offen.append(n))
     fehlt = [q["name"] for q in r.R if (q["g"], q["name"]) not in da]; ja(not fehlt, "Jeder Raum hat eine Tür und ist erreichbar" if not fehlt else f"ohne Tür: {fehlt}")

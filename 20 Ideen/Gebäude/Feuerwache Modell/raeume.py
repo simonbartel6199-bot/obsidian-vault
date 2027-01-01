@@ -11,8 +11,9 @@ TRAUFE = EG + OG                     # Unterkante des Gesimses am Haupthaus
 TORE = dict(haupt=12, hinten=10, ab=10)
 HAUPT = (-41.0, 41.0, -19.2, 0.0)    # x0, x1, z0, z1
 KOPF = 11.0                          # Breite der beiden Kopfbauten
-TURM = (41.0, 50.0, -9.6, -.6)
-RECHTS = (50.0, 65.0, -66.0, -1.2)
+ALARM = (41.0, 50.0, -18.6, -1.0)    # Alarmflügel der Freiwilligen Feuerwehr zwischen Haupthaus und Turm
+TURM = (50.0, 59.0, -9.6, -.6)
+RECHTS = (59.0, 74.0, -66.0, -1.2)
 LINKS = (-64.0, -53.0, -66.0, -1.2)
 HOF = 46.8                           # Haupthaus bis hintere Halle
 HINTEN = (-26.0, 26.0, -66.0 - 28.9, -66.0)
@@ -23,7 +24,13 @@ TOR_HOF = (-49.9, -44.1)             # Mitten der beiden Durchfahrten in den Hof
 DURCHFAHRT = (4.6, 4.5)
 UEBUNG = (-22.0, 32.0, -52.0, -38.0)     # lässt rundherum die Fahrwege frei, siehe pruefung.py
 LEUCHTEN = [(-21.4, -38.6), (-21.4, -51.4), (31.4, -38.6), (31.4, -51.4), (5, -38.6), (-30, -70), (30, -70)]   # Masten nur am Rand des Übungsfeldes
-WACHE = 23                           # Betten: 22 Ruheräume und der Raum der Wachleitung
+UETURM = (33.0, 40.4, -48.3, -41.7)  # Übungsturm am rechten Rand des Übungsfeldes
+UT_EBENEN = [2.5, 6.0, 8.5, 11.0, 14.5, 18.0, 21.5]      # Fußböden; die Brüstungen liegen einen Meter höher, also auf 3,5, 7 und 12 m
+UT_BRUESTUNG = 1.0
+GRUND = (-66.0, 93.5, HINTEN[2] - 3, 17.5)               # Grundstück
+ALARMPLATZ = (75.5, 92.5, -58.5, 9.0)                    # Alarmparkplatz: zwei Reihen, dazwischen 6 m Fahrgasse
+ALARM_VORN = (52.0, 74.5, 5.5, 11.0)                     # eine weitere Reihe auf dem Vorplatz rechts
+BARRIEREFREI = (-41.0, -37.5, 5.5, 10.5)
 
 HAUPT_TORE = [(-TORE["haupt"] / 2 + i + .5) * ACHSE for i in range(TORE["haupt"])]
 HINTEN_TORE = [(-TORE["hinten"] / 2 + i + .5) * ACHSE for i in range(TORE["hinten"])]
@@ -42,51 +49,62 @@ def raum(g, bau, name, x0, x1, z0, z1, boden="parkett"):
 
 
 raum(0, "Haupthaus", "Fahrzeughalle", -30, 30, hz0, hz1, "hallenboden")
-raum(0, "Haupthaus", "Eingangshalle", -38, -33, K1, V, "stein_boden"); raum(0, "Haupthaus", "Erste Hilfe", hx0, -38, K1, V, "fliesen"); raum(0, "Haupthaus", "Wachzentrale", -33, -30, K1, V)
+# Erdgeschoss links: Wachzentrale und Besucher
+raum(0, "Haupthaus", "Eingangshalle", -38, -33, K1, V, "stein_boden"); raum(0, "Haupthaus", "Sanitätsraum", hx0, -38, K1, -3.2, "fliesen"); raum(0, "Haupthaus", "WC barrierefrei", hx0, -38, -3.2, V, "fliesen"); raum(0, "Haupthaus", "Wachzentrale", -33, -30, K1, V)
 raum(0, "Haupthaus", "Treppe West", hx0, -34.5, H1, K1, "stein_boden"); raum(0, "Haupthaus", "Aufzug", -34.5, -32.3, -9.75, K1, "stein_boden"); raum(0, "Haupthaus", "Flur", -34.5, -30, H1, -9.75, "stein_boden")
 raum(0, "Haupthaus", "WC", hx0, -36.2, hz0, H1, "fliesen"); raum(0, "Haupthaus", "Besprechung", -36.2, -30, hz0, H1)
-raum(0, "Haupthaus", "Umkleide 1", 30, hx1, K1, V, "fliesen"); raum(0, "Haupthaus", "Umkleide 2", 30, hx1, hz0, H1, "fliesen"); raum(0, "Haupthaus", "Treppe Ost", 34.5, hx1, H1, K1, "stein_boden"); raum(0, "Haupthaus", "Stiefelwäsche", 30, 34.5, H1, K1, "fliesen")
+# Erdgeschoss rechts: zwei getrennte Schleusen, jeweils Halle → Schwarzbereich → Duschen → Umkleide; der Alarmweg läuft daran vorbei
+A1 = -15.6
+raum(0, "Haupthaus", "Schwarzbereich Herren", 30, 35, hz0, A1, "gummi"); raum(0, "Haupthaus", "Duschen und WC Herren", 35, hx1, hz0, A1, "fliesen"); raum(0, "Haupthaus", "Alarmgang", 30, hx1, A1, H1, "stein_boden")
+raum(0, "Haupthaus", "Schwarzbereich Damen", 30, 32.6, H1, -10.9, "gummi"); raum(0, "Haupthaus", "Duschen und WC Damen", 30, 32.6, -10.9, K1, "fliesen"); raum(0, "Haupthaus", "Alarmflur", 32.6, 34.5, H1, K1, "stein_boden"); raum(0, "Haupthaus", "Treppe Ost", 34.5, hx1, H1, K1, "stein_boden")
+raum(0, "Haupthaus", "Umkleide Damen", 30, hx1, K1, -3.4, "fliesen"); raum(0, "Haupthaus", "Kleiderkammer", 30, hx1, -3.4, V)
+ax0, ax1, az0, az1 = ALARM[0], ALARM[1] - I, ALARM[2] + I, ALARM[3] - I
+raum(0, "Alarmflügel", "Alarmeingang", ax0, ax1, -5.6, az1, "stein_boden"); raum(0, "Alarmflügel", "Umkleide Herren", ax0, ax1, az0, -5.6, "fliesen")
 
 raum(1, "Haupthaus", "Schulungsraum 1", hx0, -27.5, K1, V); raum(1, "Haupthaus", "Schulungsraum 2", -27.5, -15, K1, V)
 raum(1, "Haupthaus", "Küche", -15, -10, K1, V, "fliesen"); raum(1, "Haupthaus", "Aufenthalts- und Speiseraum", -10, 10, K1, V)
-raum(1, "Haupthaus", "Ruheraum 1", 10, 12.5, VF, V); raum(1, "Haupthaus", "Ruheraum 2", 12.5, 15, VF, V); raum(1, "Haupthaus", "Wachleitung", 15, 20, VF, V)
+raum(1, "Haupthaus", "Wachleitung", 10, 15, VF, V); raum(1, "Haupthaus", "Wehrführung der Freiwilligen", 15, 20, VF, V)
 raum(1, "Haupthaus", "Fitnessraum", 20, 30, VF, V, "gummi"); raum(1, "Haupthaus", "Atemschutz: prüfen und montieren", 30, hx1, VF, V, "fliesen")
 raum(1, "Haupthaus", "Flur vorn", 10, hx1, K1, VF, "stein_boden")
 raum(1, "Haupthaus", "Treppe West", hx0, -34.5, H1, K1, "stein_boden"); raum(1, "Haupthaus", "Aufzug", -34.5, -32.3, -9.75, K1, "stein_boden")
 raum(1, "Haupthaus", "Foyer Schulung", -32.3, -20, K2, K1, "stein_boden"); raum(1, "Haupthaus", "WC Schulung", -20, -15, K2, K1, "fliesen"); raum(1, "Haupthaus", "Vorräte", -15, -10, K2, K1, "fliesen")
-raum(1, "Haupthaus", "Durchgang", -10, -8, K2, K1, "stein_boden"); raum(1, "Haupthaus", "Duschen Herren", -8, -2, K2, K1, "fliesen"); raum(1, "Haupthaus", "Duschen Damen", -2, 4, K2, K1, "fliesen"); raum(1, "Haupthaus", "Spinde", 4, 10, K2, K1, "fliesen")
-raum(1, "Haupthaus", "Trockenraum", 10, 14, K2, K1, "fliesen"); raum(1, "Haupthaus", "Wäsche", 14, 18, K2, K1, "fliesen"); raum(1, "Haupthaus", "Kompressor", 18, 22.5, K2, K1, "fliesen"); raum(1, "Haupthaus", "Atemschutz: Lager", 22.5, 29, K2, K1, "fliesen")
+raum(1, "Haupthaus", "Durchgang", -10, -8, K2, K1, "stein_boden"); raum(1, "Haupthaus", "WC und Duschen Herren", -8, -2, K2, K1, "fliesen"); raum(1, "Haupthaus", "WC und Duschen Damen", -2, 4, K2, K1, "fliesen"); raum(1, "Haupthaus", "Spinde Tagdienst", 4, 10, K2, K1, "fliesen")
+raum(1, "Haupthaus", "Putzmittel", 10, 12, K2, K1, "fliesen"); raum(1, "Haupthaus", "Archiv", 12, 14, K2, K1); raum(1, "Haupthaus", "Wäsche und Trocknen", 14, 18, K2, K1, "fliesen"); raum(1, "Haupthaus", "Kompressor", 18, 22.5, K2, K1, "fliesen"); raum(1, "Haupthaus", "Atemschutz: Lager", 22.5, 29, K2, K1, "fliesen")
 raum(1, "Haupthaus", "Atemschutz: waschen und trocknen", 29, 34.5, K2, K1, "fliesen"); raum(1, "Haupthaus", "Treppe Ost", 34.5, hx1, H1, K1, "stein_boden")
 raum(1, "Haupthaus", "Flur hinten", -34.5, 34.5, H1, K2, "stein_boden"); raum(1, "Haupthaus", "Vorraum Aufzug", -34.5, -32.3, K2, -9.75, "stein_boden")
-raum(1, "Haupthaus", "Seminarraum", hx0, -30, hz0, H1); raum(1, "Haupthaus", "Lehrmittel", -30, -25, hz0, H1)
-_n = 3
-for _i in range(22):
-    _x = -25 + 2.5 * _i
-    if _i in (4, 16): raum(1, "Haupthaus", "Rutschstange", _x, _x + 2.5, hz0, H1, "gummi")
-    else: raum(1, "Haupthaus", f"Ruheraum {_n}", _x, _x + 2.5, hz0, H1); _n += 1
-raum(1, "Haupthaus", "Funk- und Elektrowerkstatt", 30, hx1, hz0, H1)
+# Zum Hof: Büros des Tagdienstes, Räume der Freiwilligen, vier Ruheräume für lange Lagen und vier Rutschstangen
+HINTERE_RAEUME = [("Stabsraum", hx0, -30), ("Lehrmittel", -30, -25), ("Rutschstange", -25, -22.5), ("Jugendfeuerwehr", -22.5, -15), ("Büro Einsatzplanung", -15, -10), ("Rutschstange", -10, -7.5), ("Büro Gerätewarte", -7.5, -2.5), ("Büro Brandschutz", -2.5, 2.5), ("Gesprächsraum", 2.5, 5), ("Rutschstange", 5, 7.5),
+                  ("Ruheraum 1", 7.5, 10), ("Ruheraum 2", 10, 12.5), ("Ruheraum 3", 12.5, 15), ("Ruheraum 4", 15, 17.5), ("Bereitschaftsraum", 17.5, 25), ("Rutschstange", 25, 27.5), ("Feldbetten", 27.5, 30), ("Atemschutz: Annahme schwarz", 30, 33.5), ("Funkwerkstatt", 33.5, hx1)]
+for _n, _a, _b in HINTERE_RAEUME: raum(1, "Haupthaus", _n, _a, _b, hz0, H1, "gummi" if _n in ("Rutschstange", "Atemschutz: Annahme schwarz") else "parkett")
+raum(1, "Alarmflügel", "Seminarraum", ax0, ax1, VF, az1); raum(1, "Alarmflügel", "Flur Alarmflügel", ax0, ax1, K1, VF, "stein_boden"); raum(1, "Alarmflügel", "Flur Ost", ax0, 42.85, az0, K1, "stein_boden")
+raum(1, "Alarmflügel", "Geräteprüfung", 42.85, ax1, -12.8, K1, "fliesen"); raum(1, "Alarmflügel", "Florianstube", 42.85, ax1, az0, -12.8)
 
 raum(0, "Schlauchturm", "Schlauchturm", TURM[0] + I, TURM[1] - I, TURM[2] + I, TURM[3] - I, "fliesen")
 rx0, rx1, rz0, rz1 = RECHTS[0] + I, RECHTS[1] - I, RECHTS[2] + I, RECHTS[3] - I
 raum(0, "Rechtes Gebäude", "Schlauchpflege", rx0, rx1, -9.6, rz1, "fliesen"); raum(0, "Rechtes Gebäude", "Lager Rollcontainer und Material", rx0, rx1, -31, -9.6, "hallenboden")
 raum(0, "Rechtes Gebäude", "Waschhalle", rx0, rx1, -39.4, -31, "fliesen"); raum(0, "Rechtes Gebäude", "Fahrzeugwerkstatt", rx0, rx1, -57, -39.4, "hallenboden")
-raum(0, "Rechtes Gebäude", "Ersatzteile und Reifen", 56.5, rx1, rz0, -57, "hallenboden"); raum(0, "Rechtes Gebäude", "Meisterbüro", rx0, 56.5, rz0, -57)
+raum(0, "Rechtes Gebäude", "Ersatzteile und Reifen", 65.5, rx1, rz0, -57, "hallenboden"); raum(0, "Rechtes Gebäude", "Meisterbüro", rx0, 65.5, -61.5, -57); raum(0, "Rechtes Gebäude", "Gefahrstofflager", rx0, 65.5, rz0, -61.5, "fliesen")
 lx0, lx1, lz0, lz1 = LINKS[0] + I, LINKS[1] - I, LINKS[2] + I, LINKS[3] - I
-raum(0, "Linke Halle", "Abrollbehälter", lx0, lx1, lz0, -20.3, "hallenboden"); raum(0, "Linke Halle", "Heizung und Technik", lx0, lx1, -11, lz1, "fliesen"); raum(0, "Linke Halle", "Notstrom", lx0, lx1, -20.3, -11, "hallenboden")
+raum(0, "Linke Halle", "Abrollbehälter", lx0, lx1, lz0, -20.3, "hallenboden"); raum(0, "Linke Halle", "Heizung und Hausanschluss", lx0, lx1, -11, -5, "fliesen"); raum(0, "Linke Halle", "Server, Funk und USV", lx0, lx1, -5, lz1, "fliesen"); raum(0, "Linke Halle", "Notstrom", lx0, lx1, -20.3, -11, "hallenboden")
 raum(0, "Hintere Halle", "Fahrzeughalle hinten", HINTEN[0] + I, HINTEN[1] - I, HINTEN[2] + I, HINTEN[3] - I, "hallenboden")
 
 # ---------------------------------------------------------------- TÜREN: Geschoss, x, z, Richtung der Wand ("x" = Wand läuft in x), Breite
-T = [(0, -30, -2.4, "z", 1.1), (0, -33, -3.2, "z", 1.1), (0, -38, -3.2, "z", 1.1), (0, -35.5, K1, "x", 1.3), (0, -34.5, -12.6, "z", 1.4), (0, -33.4, -9.75, "x", 1.1), (0, -30, -12.4, "z", 1.4), (0, -37.4, H1, "x", 1.0), (0, -31.4, H1, "x", 1.1),
-     (0, 30, -4, "z", 1.6), (0, 30, -16, "z", 1.6), (0, 30, -10.5, "z", 1.4), (0, 34.5, -12.6, "z", 1.4), (0, 33, K1, "x", 1.2), (0, 33, H1, "x", 1.2), (0, 41, -8.3, "z", 1.4), (0, 50, -5, "z", 1.6),
+T = [(0, -30, -2.4, "z", 1.1), (0, -33, -3.2, "z", 1.1), (0, -38, -5.2, "z", 1.1), (0, -38, -1.9, "z", 1.0), (0, -35.5, K1, "x", 1.3), (0, -34.5, -12.6, "z", 1.4), (0, -33.4, -9.75, "x", 1.1), (0, -30, -12.4, "z", 1.4), (0, -37.4, H1, "x", 1.0), (0, -31.4, H1, "x", 1.1),
+     # Alarmweg: Eingang, Umkleiden, Alarmgang, hinter den Fahrzeugen in die Halle
+     (0, 41, -4.5, "z", 1.4), (0, 45.3, -5.6, "x", 1.6), (0, 41, -14.6, "z", 1.4), (0, 33.55, K1, "x", 1.4), (0, 33.55, H1, "x", 1.4), (0, 30, -14.6, "z", 1.6),
+     # Rückweg: schwarz, Dusche, weiß
+     (0, 30, -16.35, "z", 1.2), (0, 35, -17.2, "z", 1.1), (0, 41, -17.2, "z", 1.1), (0, 30, -12.2, "z", 1.2), (0, 31.3, -10.9, "x", 1.0), (0, 31.3, K1, "x", 1.0),
+     (0, 34.5, -12.6, "z", 1.4), (0, 41, -2.2, "z", 1.2), (0, 30, -1.4, "z", 1.4), (0, 59, -5, "z", 1.6),
      (1, -34.5, -12.6, "z", 1.4), (1, -33.4, -9.75, "x", 1.1), (1, -33.4, K2, "x", 1.8), (1, -32.3, -10.7, "z", 1.5), (1, -30.6, K1, "x", 1.4), (1, -24, K1, "x", 1.4), (1, -17.5, K2, "x", 1.0), (1, -26, K2, "x", 3.0), (1, -12.5, K1, "x", 1.1), (1, -12.5, K2, "x", 1.1), (1, -10, -3.2, "z", 1.6),
-     (1, -9, K1, "x", 1.6), (1, -9, K2, "x", 1.8), (1, -5, K2, "x", 1.1), (1, 1, K2, "x", 1.1), (1, 7, K2, "x", 1.1), (1, 10, -6.55, "z", 1.4), (1, 11.25, VF, "x", .95), (1, 13.75, VF, "x", .95), (1, 17.5, VF, "x", 1.0), (1, 25, VF, "x", 1.4), (1, 33, VF, "x", 1.3),
-     (1, 12, K2, "x", 1.1), (1, 16, K2, "x", 1.1), (1, 20.2, K2, "x", 1.1), (1, 25.5, K2, "x", 1.2), (1, 25.5, K1, "x", 1.2), (1, 31.5, K2, "x", 1.2), (1, 31.5, K1, "x", 1.2), (1, 37, K1, "x", 1.4), (1, 34.5, -12.6, "z", 1.4), (1, 41, -8.3, "z", 1.4),
-     (1, -32, H1, "x", 1.4), (1, -27.5, H1, "x", 1.1), (1, 32, H1, "x", 1.3),
-     (0, 54, -9.6, "x", 3.0), (0, 62, -31, "x", 1.4), (0, 62, -39.4, "x", 1.4), (0, 60.5, -57, "x", 3.0), (0, 53, -57, "x", 1.1), (0, -58.5, -20.3, "x", 1.4), (0, -58.5, -11, "x", 1.4)]
-T += [(1, r["x0"] + 1.25, H1, "x", .95) for r in R if r["g"] == 1 and (r["name"].startswith("Ruheraum") or r["name"] == "Rutschstange") and r["z1"] == H1]
+     (1, -9, K1, "x", 1.6), (1, -9, K2, "x", 1.8), (1, -5, K2, "x", 1.1), (1, 1, K2, "x", 1.1), (1, 7, K2, "x", 1.1), (1, 10, -6.55, "z", 1.4), (1, 12.5, VF, "x", 1.0), (1, 17.5, VF, "x", 1.0), (1, 25, VF, "x", 1.4), (1, 33, VF, "x", 1.3),
+     (1, 11, K2, "x", 1.0), (1, 13, K2, "x", 1.0), (1, 16, K2, "x", 1.1), (1, 20.2, K2, "x", 1.1), (1, 25.5, K2, "x", 1.2), (1, 25.5, K1, "x", 1.2), (1, 31.5, K2, "x", 1.2), (1, 31.5, K1, "x", 1.2), (1, 37, K1, "x", 1.4), (1, 34.5, -12.6, "z", 1.4),
+     (1, 41, -6.55, "z", 1.4), (1, 50, -6.55, "z", 1.4), (1, 46, VF, "x", 1.2), (1, 41.95, K1, "x", 1.4), (1, 42.85, -10.2, "z", 1.2), (1, 42.85, -15.4, "z", 1.2),
+     (0, 63, -9.6, "x", 3.0), (0, 71, -31, "x", 1.4), (0, 71, -39.4, "x", 1.4), (0, 69.5, -57, "x", 3.0), (0, 62, -57, "x", 1.1), (0, -58.5, -20.3, "x", 1.4), (0, -58.5, -11, "x", 1.4), (0, -58.5, -5, "x", 1.2)]
+T += [(1, {"Stabsraum": -32, "Funkwerkstatt": 34.02}.get(_n, (_a + _b) / 2), H1, "x", .95 if _b - _a < 3 or _n == "Funkwerkstatt" else 1.2) for _n, _a, _b in HINTERE_RAEUME]
 STANGEN = [(r["x0"] + .75, -15.6) for r in R if r["name"] == "Rutschstange"]
-AUSSEN_X = {hx0, hx1, rx0, rx1, lx0, lx1, TURM[0] + I, TURM[1] - I, HINTEN[0] + I, HINTEN[1] - I}
-AUSSEN_Z = {hz0, hz1, rz0, rz1, lz0, lz1, TURM[2] + I, TURM[3] - I, HINTEN[2] + I, HINTEN[3] - I}
+AUFZUG = [("schwarz", 30.2, 31.9, -18.7, -17.1), ("weiß", 30.2, 31.9, -2.25, -.5)]      # zwei Lastenaufzüge: gebrauchtes Gerät hinten hinauf, geprüftes vorn hinunter
+AUSSEN_X = {hx0, hx1, ax0, ax1, rx0, rx1, lx0, lx1, TURM[0] + I, TURM[1] - I, HINTEN[0] + I, HINTEN[1] - I}
+AUSSEN_Z = {hz0, hz1, az0, az1, rz0, rz1, lz0, lz1, TURM[2] + I, TURM[3] - I, HINTEN[2] + I, HINTEN[3] - I}
 
 
 def innenwaende(g):
@@ -115,6 +133,10 @@ def flaeche(r): return (r["x1"] - r["x0"]) * (r["z1"] - r["z0"])
 
 
 def flaechen(*namen, g=None): return sum(flaeche(r) for r in R if any(r["name"].startswith(n) for n in namen) and g in (None, r["g"]))
+
+
+SPINDE = (65, 18)                    # Doppelspinde Herren, Damen; so stehen sie im Modell
+SITZE = {"ELW 1": 3, "KdoW": 2, "HLF 20": 9, "LF 20": 9, "DLK 23/12": 3, "TLF 4000": 3, "RW": 3, "GW-L2": 6, "ELW 2": 3, "WLF": 3}      # höchste Besatzung
 
 
 # ---------------------------------------------------------------- FAHRZEUGE: Länge, Breite, Höhe in m (Richtwerte DIN/FNFW, Höchstmaße)
