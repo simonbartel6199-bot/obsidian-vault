@@ -11,9 +11,9 @@ tags: [idee]
 
 **Zweck:** jede Straße und jeder Weg der Karte mit Nummer, Länge und Verlauf. Die Nummern stehen auf [[Karte Bergsee Straßen.svg]].
 
-**Aufnahme:** alles, worauf ein Fahrzeug fährt, außerhalb der Höfe. Gleise und Fähren stehen in [[Verkehr Karte Bergsee]]. Straßen in den Orten folgen, wenn es sie gibt.
+**Aufnahme:** alles, worauf ein Fahrzeug fährt, außerhalb der Höfe. Gleise und Fähren stehen in [[Verkehr Karte Bergsee]]. In der Stadt stehen die Hauptstraßen; Gassen und die Straßen der Dörfer folgen, wenn es sie gibt.
 
-**Nummern:** A = Autobahn, L = Landstraße, Z = Hofzufahrt (Nummer des Hofs), F = Feldweg (Nummer des Hofs, dann laufend). Die Namen sind Arbeitsnamen; richtige Namen kommen ganz zum Schluss.
+**Nummern:** A = Autobahn, L = Landstraße, S = Stadtstraße für Autos, B = Boulevard ohne Autos, Z = Hofzufahrt (Nummer des Hofs), F = Feldweg (Nummer des Hofs, dann laufend). Die Namen sind Arbeitsnamen; richtige Namen kommen ganz zum Schluss.
 
 Erzeugt von `strassen.py`, nicht von Hand ändern. Maßgeblich ist die Karte. Form nach [[Leitfaden Register und Chroniken]], Aufbau nach dem Straßenregister von Firbrook.
 
@@ -22,7 +22,7 @@ Erzeugt von `strassen.py`, nicht von Hand ändern. Maßgeblich ist die Karte. Fo
 | Nummer | Arbeitsname | Länge | Breite | Von | Nach | Höfe | Steigung bis | Höhe | Brücken | Tunnel |
 |---|---|---|---|---|---|---|---|---|---|---|
 | **A 1** | Autobahn | 14,9 km | 31 m | Südrand der Karte | Anschlussstelle Nord vor der Stadt | — | 2,8 % | 591 bis 625 m | 3 | — |
-| **L 1** | Uferstraße | 15,4 km | 21 m | Stadt, Ostseite | Dorf Westufer | — | 5,5 % | 623 bis 668 m | 14 | 1 |
+| **L 1** | Uferstraße | 15,4 km | 21 m | Stadt, Ostseite | Dorf Westufer | — | 6,2 % | 609 bis 668 m | 13 | 2 |
 | **L 2** | Bergstraße | 28,7 km | 9 m | Stadt, Ostseite (L 1) | Dorf Ostufer | — | 8,0 % | 627 bis 1.062 m | 27 | 3 |
 | **L 3** | Zubringer | 2,9 km | 21 m | Anschlussstelle Nord | L 1 in der Stadtmitte | — | 2,6 % | 621 bis 633 m | 1 | — |
 | **L 4** | Talstraße West | 15,6 km | 9 m | Stadtgrenze West | Hof 18 | 4, 7, 10 | 7,2 % | 601 bis 652 m | 4 | — |
@@ -39,6 +39,28 @@ Erzeugt von `strassen.py`, nicht von Hand ändern. Maßgeblich ist die Karte. Fo
 | **L 15** | Südoststraße | 31,2 km | 9 m | Hof 19 | Hof 14 | 13, 15, 20 | 9,0 % | 630 bis 844 m | 3 | — |
 
 Spalte Höfe: Höfe, deren Zufahrt an dieser Straße liegt. L 2 ist nur für Wirtschaft und Anlieger frei, dazu zählen die Höfe.
+
+## Straßen der Stadt
+
+Lage und Viertel stehen auf [[Karte Bergsee Stadtplan.svg]].
+
+| Nummer | Arbeitsname | Art | Länge | Breite | Steigung bis | Brücken | Unter den Gleisen |
+|---|---|---|---|---|---|---|---|
+| **B 1** | Bahnhofsboulevard | Boulevard ohne Autos | 1,0 km | 50 m | 2,4 % | — | — |
+| **B 2** | Wallring | Boulevard ohne Autos | 2,4 km | 60 m | 3,2 % | 1 | — |
+| **B 3** | Hafenallee | Boulevard ohne Autos | 1,3 km | 44 m | 3,1 % | — | — |
+| **B 4** | Seeallee | Boulevard ohne Autos | 2,0 km | 44 m | 3,2 % | — | — |
+| **B 5** | Querboulevard | Boulevard ohne Autos | 3,9 km | 50 m | 3,2 % | 1 | — |
+| **B 6** | Klosterboulevard | Boulevard ohne Autos | 0,8 km | 50 m | 3,3 % | 1 | — |
+| **B 7** | Ostboulevard | Boulevard ohne Autos | 1,4 km | 44 m | 3,2 % | — | — |
+| **B 8** | Südboulevard | Boulevard ohne Autos | 1,2 km | 44 m | 2,9 % | 1 | — |
+| **B 9** | Südallee | Boulevard ohne Autos | 1,5 km | 44 m | 3,4 % | 1 | — |
+| **B 10** | Ostallee | Boulevard ohne Autos | 1,8 km | 44 m | 2,8 % | 1 | — |
+| **B 11** | Uferpromenade | Uferpromenade | 7,8 km | 18 m | 3,2 % | 3 | — |
+| **S 1** | Stadtring West | Stadtstraße für Autos | 3,3 km | 16 m | 6,0 % | 2 | 1 |
+| **S 2** | Stadtring Ost | Stadtstraße für Autos | 3,8 km | 16 m | 3,7 % | 1 | — |
+| **S 3** | Weststraße in der Stadt | Stadtstraße für Autos | 3,5 km | 12 m | 6,0 % | 1 | 1 |
+| **S 4** | Oststraße in der Stadt | Stadtstraße für Autos | 1,8 km | 12 m | 3,2 % | 1 | — |
 
 ## Anschlussstellen
 

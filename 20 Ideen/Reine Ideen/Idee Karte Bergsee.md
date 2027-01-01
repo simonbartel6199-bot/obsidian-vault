@@ -43,6 +43,11 @@ Auf die linke Seite des Flusses kommen Gleise (4 nebeneinander). Wir legen die e
 
 „Jap. Machen wir das. Und Landstraßen, die die Höfe mit der Stadt, den Dörfern und der Autobahn verbinden. Leg direkt ein Hofregister und ein Straßenregister für die Karte an. Wenn es in den Leitfäden keine Regeln dafür gibt, gibt’s in Firbrook Register für Straßen und so weiter“ (Simon, 01.01.2027, auf den Vorschlag, Feldwege und Hofzufahrten anzulegen)
 
+„Fangen wir mit 1 bis 3 an. Es wird eine eher historische Stadt. In der Altstadt später enge Gassen, die Hauptstraßen eher als Boulevards (aber nicht für Autos), nichts wurde nach dem ersten Weltkrieg gebaut. Sie soll aber auch nicht mittelalterlich sein. Eher Richtung Barock, neogotik, Beaux Art, Belle Epoque. Die Altstadt hingegen bisschen älter.
+Wir brauchen auf jeden Fall Platz für eine große gotische Kathedrale und eine große Romanische Klosterkirche mit Klosterbauten, Garten und Park. Die Altstadt soll am See liegen.
+Der Bahnhof soll ein Durchgangsbahnhof sein.
+Zeichne mit den Infos erstmal die Hauptstraßen und zeichne vielleicht schon deine Idee für Viertel ein. Am äußeren Rand der Stadt wird später lose bebaut und es kommen noch Felder und Höfe dazu. Es sollen am Ende nicht mehr als 50.000 Einwohner sein.“ (Simon, 01.01.2027, auf den Vorschlag, mit Hauptstraßen, Bahnhof und Gleisen sowie Fähranleger und Seeufer anzufangen)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -61,7 +66,7 @@ Auf die linke Seite des Flusses kommen Gleise (4 nebeneinander). Wir legen die e
 | Verkehr | Autobahn 14,9 km, Uferstraße 15,4 km, Bergstraße 28,7 km, vier Gleise 15,4 km, zwei Gleise 4,4 km im Tunnel, zwei Fähren, siehe [[Verkehr Karte Bergsee]] |
 | Landstraßen und Wege | 12 Landstraßen mit 227 km, 20 Hofzufahrten, 1.364 km Feldwege, siehe [[Straßenregister Karte Bergsee]] |
 | Höfe | 20 außerhalb der Orte, je 1.058 bis 1.895 ha, siehe [[Höfe Karte Bergsee]] |
-| Stadt, ca. 50.000 Einwohner | 23,0 km² |
+| Stadt, ca. 50.000 Einwohner | 23,0 km², 14 Viertel mit geplant 48.600 Einwohnern, 25,0 km Boulevards, siehe [[Stadt Karte Bergsee]] |
 | Dorf Westufer, ca. 6.000 Einwohner | 9,0 km² |
 | Dorf Ostufer, knapp 500 Einwohner | 1,9 km² |
 | Inseldorf, ca. 2.500 Einwohner | 1,6 km², Süden der größten Insel (3,0 km²) |
@@ -71,6 +76,9 @@ Steht im [[Natur- und Klimaband Karte Bergsee]] (Entwurf, von Claude vorgeschlag
 
 ## Verkehr
 Steht in [[Verkehr Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Verkehr.svg]] und der Schnitt [[Karte Bergsee Bahntunnel.svg]]. Alle Straßen und Wege mit Nummern stehen auf [[Karte Bergsee Straßen.svg]] und im [[Straßenregister Karte Bergsee]].
+
+## Stadt
+Steht in [[Stadt Karte Bergsee]] (Entwurf), dazu der Plan [[Karte Bergsee Stadtplan.svg]].
 
 ## Höfe
 Stehen in [[Höfe Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Höfe.svg]] und die Pläne [[Karte Bergsee Hofpläne.svg]]. Jeder Hof auf einen Blick: [[Hofregister Karte Bergsee]].
@@ -85,6 +93,7 @@ Das hat Simon nicht gesagt und kann sich jederzeit ändern:
 - Welche Pflanzen und Tiere auf welchem Feld stehen, Lage der rechteckigen Zone.
 - Lage, Größe, Tiere und Gebäude der 20 Höfe.
 - Gestein, Boden, Klima, Lebensräume und Schutzgebiete.
+- Lage von Boulevards, Bahnhof, Vierteln, Kathedrale und Kloster, der Altstadttunnel und die Einwohner je Viertel.
 - Genauer Verlauf von Straßen, Wegen, Gleisen und Fähren; „rechts“ und „links“ des Flusses gelesen als Osten und Westen.
 
 ## Vorbilder
@@ -121,9 +130,10 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `Karte Bergsee.svg` | die Karte, 1 Einheit = 1 m |
 | `Karte Bergsee.glb` | das 3D-Modell, 1 Einheit = 1 m |
 | `Karte Bergsee 3D.html` | die 3D-Ansicht für den Browser, braucht Internet |
-| `Karte Bergsee Gestein.svg`, `Boden.svg`, `Lebensräume.svg`, `Schutzgebiete.svg`, `Landnutzung.svg`, `Verkehr.svg`, `Straßen.svg`, `Bahntunnel.svg`, `Höfe.svg`, `Hofpläne.svg`, `Tiefe.svg`, `Schnitt.svg` | Themenkarten und Längsschnitt, 1 Einheit = 1 m |
+| `Karte Bergsee Gestein.svg`, `Boden.svg`, `Lebensräume.svg`, `Schutzgebiete.svg`, `Landnutzung.svg`, `Verkehr.svg`, `Straßen.svg`, `Stadtplan.svg`, `Bahntunnel.svg`, `Höfe.svg`, `Hofpläne.svg`, `Tiefe.svg`, `Schnitt.svg` | Themenkarten und Längsschnitt, 1 Einheit = 1 m |
 | `Natur- und Klimaband Karte Bergsee.md` | der Band zu Klima, Natur, Gestein, Boden und Schutz |
 | `Verkehr Karte Bergsee.md` | Straßen, Gleise und Fähren mit Maßen |
+| `Stadt Karte Bergsee.md` | Boulevards, Bahnhof, Seeufer und Viertel der Stadt |
 | `Höfe Karte Bergsee.md` | die 20 Höfe mit Flächen, Tieren und Gebäuden |
 | `Straßenregister Karte Bergsee.md`, `Strassenregister.json` | jede Straße und jeder Weg mit Nummer, Länge und Verlauf |
 | `Hofregister Karte Bergsee.md`, `Hofregister.json` | jeder Hof und jedes Feld mit Nummer |
@@ -134,6 +144,7 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `landnutzung.py` | Felder, Weiden und Wälder; die rechteckige Zone steht oben in `RECHTECK` |
 | `verkehr.py` | Straßen, Gleise und Fähren; die Eckpunkte stehen oben |
 | `strassen.py` | Landstraßen, Zufahrten, Feldwege und die Register; die Stationen stehen oben in `LAND`. `python3 strassen.py` sucht die Linien neu, das dauert einige Minuten |
+| `stadt.py` | das Gerüst der Stadt; Eckpunkte, Viertel und Dichten stehen oben in `WEGE` und `VIERTEL` |
 | `wegenetz.npz` | die festgelegten Linien der Landstraßen, Zufahrten und Feldwege |
 | `hoefe.py` | die 20 Höfe; Standorte und Platzbedarf stehen oben in `STANDORTE`, `LAGE` und `BEDARF` |
 | `seegrund.py` | Tiefe des Sees und Tiefenkarte; die Tiefen stehen oben in `SOHLE` |
@@ -141,7 +152,7 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `karte.py` | Ortsgrenzen, Karte, Modell und Ansicht; die Orte stehen oben in `ORTE` |
 | `ansicht_vorlage.html` | Vorlage für die 3D-Ansicht |
 
-**Ändern.** Zahl oben in `untergrund.py` oder `karte.py` ändern, dann `python3 karte.py` ausführen. Das dauert rund eineinhalb Minuten und baut alle Karten, Modell und Ansicht aus denselben Daten neu. Das Gelände bleibt dabei, wie es ist.
+**Ändern.** Zahl oben in `untergrund.py` oder `karte.py` ändern, dann `python3 karte.py` ausführen. Das dauert rund zwei Minuten und baut alle Karten, Modell und Ansicht aus denselben Daten neu. Das Gelände bleibt dabei, wie es ist.
 
 ## Offene Fragen
 - Namen für See, Stadt, Dörfer, Berge und Fluss kommen ganz zum Schluss.

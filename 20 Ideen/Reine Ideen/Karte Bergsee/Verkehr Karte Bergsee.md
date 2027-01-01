@@ -32,7 +32,7 @@ Auf die linke Seite des Flusses kommen Gleise (4 nebeneinander). Wir legen die e
 |---|---|---|---|---|---|---|---|
 | **Autobahn** | 14,9 km | 31 m | 2,78 % | 1.142 m | 590 bis 624 m | 3, zusammen 0,4 km | keiner |
 | **Zubringer** | 2,9 km | 21 m | 2,57 % | 890 m | 621 bis 632 m | 1, zusammen 0,1 km | keiner |
-| **Uferstraße** | 15,4 km | 21 m | 5,5 % | 335 m | 623 bis 667 m | 14, zusammen 1,8 km | 1, zusammen 135 m |
+| **Uferstraße** | 15,4 km | 21 m | 6,2 % | 335 m | 608 bis 667 m | 13, zusammen 1,7 km | 2, zusammen 2,5 km |
 | **Bergstraße** | 28,7 km | 9 m | 8,0 % | 122 m | 626 bis 1.061 m | 27, zusammen 5,0 km | 3, zusammen 495 m |
 | **Bahn, 4 Gleise** | 15,4 km | 24 m | 1,25 % | 3.850 m | 591 bis 639 m | 7, zusammen 2,2 km | 1, zusammen 255 m |
 | **Bahn, 2 Gleise** | 4,4 km | 13 m | 0,2 % | 587 m | 630 bis 639 m | keine | ganze Strecke |
@@ -41,9 +41,9 @@ Brücken sind auch die Stücke, die am Hang oder über einem Bach auf Stützen s
 
 - **Autobahn.** Sie kommt vom Südrand und folgt östlich des Flusses dem Rand des Auwalds. So teilt sie nur noch 8 Felder in größere Stücke, die erste Linie quer durchs Tal teilte 29. Gut 500 m vor der Stadtgrenze endet sie an einer Anschlussstelle. Der Preis: Auf rund 6 km liegt sie im Naturschutzgebiet am Fluss.
 - **Zubringer.** Er verbindet das Ende der Autobahn mit der Uferstraße in der Stadtmitte. Simon hat ihn nicht genannt; ohne ihn hinge die Autobahn in der Luft.
-- **Uferstraße.** In der Stadt und im Dorf bleibt sie 170 bis 200 m vom Wasser weg. Dazwischen ist das Ufer steil, dort läuft sie auf knapp 5 km direkt am Wasser.
+- **Uferstraße.** In der Stadt und im Dorf bleibt sie 170 bis 200 m vom Wasser weg. Unter Hafen, Altstadt und Fluss läuft sie im Tunnel, siehe [[Stadt Karte Bergsee]]. Zwischen Stadt und Dorf ist das Ufer steil, dort läuft sie auf knapp 5 km direkt am Wasser.
 - **Bergstraße.** Sie geht von der Stadt erst am flachen Ostufer entlang, dann mit Kehren durch die Berge bis auf 1.062 m und hinunter ins kleine Dorf. Durchgangsverkehr ist verboten, frei sind Wirtschaft und Anlieger.
-- **Vier Gleise.** Sie laufen westlich des Flusses fast gerade nach Norden und enden an der Stadtgrenze.
+- **Vier Gleise.** Sie laufen westlich des Flusses fast gerade nach Norden bis zur Stadtgrenze und von dort weiter in den Bahnhof, siehe [[Stadt Karte Bergsee]].
 - **Zwei Gleise.** Sie liegen hinter der Uferstraße auf ganzer Länge im Tunnel, siehe unten.
 
 ## Landstraßen, Zufahrten und Feldwege
@@ -80,13 +80,13 @@ Jede Straße steht mit Nummer, Länge und Verlauf im [[Straßenregister Karte Be
 
 - **Zwei Röhren.** Brennt es in der einen, gehen die Leute durch einen Querschlag in die andere.
 - **Gefälle in eine Richtung.** Wasser läuft von selbst hinaus, und der Tunnel hat keinen tiefsten Punkt in der Mitte.
-- **Über die Grenzen hinaus.** An beiden Ortsgrenzen ist der Hang noch zu hoch für ein Portal. Die Röhren reichen deshalb bis ins Freie in Stadt und Dorf, die Gleise enden vorerst an den Grenzen.
+- **Über die Grenzen hinaus.** An beiden Ortsgrenzen ist der Hang noch zu hoch für ein Portal. Die Röhren reichen deshalb bis ins Freie in Stadt und Dorf, im Dorf enden die Gleise vorerst an der Grenze.
 
 ## Später verbinden
-Beide Bahnstrecken liegen auf einer einzigen durchgehenden Linie. In der Stadt fehlen 4,6 km, im Dorf bis zu einem Bahnhof im Flachen 2,0 km; beide Stücke sind auf der Karte gepunktet und sollen frei bleiben. Werden sie gebaut, passt alles ohne Knick und ohne Umbau zusammen.
+Beide Bahnstrecken liegen auf einer einzigen durchgehenden Linie. In der Stadt sind sie seit dem Durchgangsbahnhof verbunden. Im Dorf fehlen bis zu einem Bahnhof im Flachen 2,0 km; das Stück ist auf der Karte gepunktet und soll frei bleiben. Wird es gebaut, passt alles ohne Knick und ohne Umbau zusammen.
 
 ## Platz am Ufer
-Zwischen Uferstraße und Wasser sind 124,6 ha für Häuser, Hotels und Restaurants frei, in der Stadt und im Dorf. Am Westrand der Stadt liegt ein Campingplatz mit 9,6 ha.
+Zwischen Uferstraße und Wasser sind außerhalb von Hafen und Altstadt 95,5 ha für Häuser, Hotels und Restaurants frei, in der Stadt und im Dorf. Am Westrand der Stadt liegt ein Campingplatz mit 9,6 ha.
 
 ## Fähren
 
@@ -111,7 +111,7 @@ Beide Linien teilen sich einen Anleger an der Südspitze der Insel. Sie fahren e
 - Der Zubringer, die Elektrofähren und alle Maße des Bahntunnels.
 
 ## Offene Fragen
-- Bahnhöfe in Stadt und Dorf.
-- Straßen innerhalb der Orte. Die Landstraßen enden bis dahin an den Ortsgrenzen.
+- Bahnhof im großen Dorf.
+- Straßen in den Dörfern und die Nebenstraßen der Stadt.
 - Wege zu den Almen im Norden.
 - Parkplatz oder Schranke an der Bergstraße.
