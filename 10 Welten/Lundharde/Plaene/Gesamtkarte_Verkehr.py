@@ -7,7 +7,7 @@ Straßen und Bahn sind auf den Kreisblättern als Zeichen breiter als in Wirklic
 Zufall kommt nicht vor, jeder Lauf zeichnet dasselbe. Nur numpy.
 
 Aufruf:  python3 Gesamtkarte_Verkehr.py [Zielordner]      NUR_VERKEHR=1 nur für Probeläufe
-schreibt Gesamtkarte_Kreis_Strassen.svg, Gesamtkarte_Kreis_Linien.svg, Gesamtkarte_Knoten_*.svg, ergänzt Strassenregister.json und Haltestellen.json.
+schreibt Gesamtkarte_Kreis_Strassen.svg, Gesamtkarte_Kreis_Linien.svg, Gesamtkarte_Knoten_*.svg, Gesamtkarte_THW_Unterkunft.svg, ergänzt Strassenregister.json und Haltestellen.json.
 """
 import contextlib, heapq, io, json, os, re
 import numpy as np
@@ -294,6 +294,7 @@ for n, s in STR.items():
     if s["art"] == "Landstraße (K)": schild(s["p"], n, "#fffdf4", "#8d7f5f", KON, 255)
 for h in K.reg["oeffentlich"]:
     if h.get("ort") == "Höfe" and h["name"].endswith("Wohnhaus"): schrift((h["x"], h["y"]), h["name"].split(",")[0].replace("Hof ", ""), 330, farbe=P["fachwerk"], kursiv=True)
+w('<!-- THW-Unterkunft --><rect x="15560" y="27990" width="240" height="240" fill="#1f4f8f"/>'); belegt((15680, 28110), 260, 260); txt((15700, 28560), "THW", 330, farbe="#1f4f8f", kursiv=True); belegt((15700, 28450), 700, 330)
 def prob(k): return lambda x, y: (zug(A((x, y), (x+1400, y)), LFB[k][0], LFB[k][2]), zug(A((x, y), (x+1400, y)), LFB[k][1], LFB[k][2]*.62))
 leiste([(prob("Autobahn"), "Autobahn"), (prob("Bundesstraße"), "Bundesstraße"), (prob("Landstraße (L)"), "Landstraße, durchgehend (L)"), (prob("Landstraße (K)"), "Landstraße, örtlich (K)"), (lambda x, y: zug(A((x, y), (x+1400, y)), "#8a6a45", 60, "", ' stroke-dasharray="180 120"'), "Forstweg, für Verkehr gesperrt"),
         (lambda x, y: (zug(A((x, y), (x+1400, y)), P["schwarz"], 150), zug(A((x, y), (x+1400, y)), P["papier"], 75, "", ' stroke-dasharray="320 320"')), "Bahn"), (lambda x, y: w(f'<rect x="{x+490}" y="{y-210}" width="420" height="420" fill="{P["papier"]}" stroke="{P["schwarz"]}" stroke-width="110"/>'), "Bahnhof"),
@@ -420,9 +421,29 @@ for z, na in ((HS_, "Hauptstrecke Süd"), (FZ_, "Abzweig Frederikskoog")):
 txt((20330, 33390), "nach Reetum", 26, 24, kursiv=True); txt((21330, 34110), "Hauptstrecke Süd", 26, 22, fett=True); txt((21420, 33700), "nach Frederikskoog", 26, -9, kursiv=True); txt((21390, 33080), "B 1", 34, 24, fett=True); txt((20890, 34120), "K 104", 28, fett=True, anker="start"); txt((20620, 33850), "Bahnübergänge", 26, farbe=P["rot"], anker="end")
 fuss(vb, 170, [(BB[1], "Bundesstraße"), ("#fff6d2", "Landstraße K 104"), ("#b5ada0", "Bahndamm mit Gleis"), ("#cfc7b2", "Bahnübergang"), ("#e6dcae", "Felder"), ("#dce5bd", "Grünland")], 100, "400 m", 380); ablegen("Gesamtkarte_Knoten_Abzweig_Frederikskoog.svg")
 
+# ---- THW-Unterkunft an der L 1, freigegeben am 1.1.2027. Lage und Nutzung nach dem Katastrophenschutzbuch, Kapitel 4; die Maße gelten nur für die Karte
+TW = A(15660, 28056); L1_ = STR["L 1"]["p"]; TO, TU = bei(L1_, lage(L1_, TW)); TU = TU if TU[0] > 0 else -TU; TN = quer(TU); tp = lambda x, y: TO+TU*x+TN*y; tk = lambda x0, y0, x1, y1: np.array([tp(x0, y0), tp(x1, y0), tp(x1, y1), tp(x0, y1)])
+vb = (*np.round(tp(0, 62)-A(260, 195)), 520, 390); knopf(vb, 62, "THW-Unterkunft"); feldflur(vb, np.arctan2(TU[1], TU[0]), 110, 60, [L1_, tp(0, 0)+np.outer([0, 75, 150], TN)], 24)
+fl(tk(-84, 14, 84, 156), "#d3dcb0", "Gelände der THW-Unterkunft", "#8a9a60", 1); fl(tk(-62, 30, 74, 62), "#c9c5bb", "Hof, befestigt", "#8a857a", .5); fl(tk(62, 62, 74, 124), "#c9c5bb", "Weg zum Übungsgelände"); fl(tk(-70, 112, 74, 118), "#c9c5bb", "Weg zum Übungsgelände")
+T_EIN = np.array([tp(-8, 3.6), tp(-8, 34)]); fahrbahn(L1_, 6.5, ("#7d6a45", "#ffe07a"), "L 1, hier Holtumer Straße, 6,5 m"); zug(T_EIN, "#7d766a", 8.6, "", ' stroke-linecap="butt"'); zug(T_EIN, "#c9c5bb", 7.4, "Zufahrt THW-Unterkunft")
+for (x0, y0, x1, y1), f, k in (((-20, 62, 44, 84), "#a9b0b2", "große Halle für Fahrzeuge und Anhänger"), ((44, 62, 60, 84), "#b7b2a6", "Werkstatt"), ((-20, 84, 60, 98), "#b7b2a6", "Lager der Fachgruppen"), ((-62, 62, -20, 78), "#bf9a7c", "Schulungsräume und Stabsraum")): fl(tk(x0, y0, x1, y1), f, "THW-Unterkunft, "+k, KON, .6)
+[fl(tk(x, 61.4, x+4.4, 62.6), P["papier"], "Hallentor", KON, .3) for x in np.arange(-17, 41, 6)]
+fl(tk(-70, 121, -18, 145), "#c9bda6", "Trümmerfeld", "#7a6f5c", .8); tz = np.random.default_rng(1950)
+for _ in range(46): fl(re_(tp(float(tz.uniform(-66, -22)), float(tz.uniform(124, 142))), A(np.cos(a_ := tz.uniform(0, 3.1)), np.sin(a_)), float(tz.uniform(2, 6)), float(tz.uniform(1, 2.6))), ("#a79d8c", "#b88a70", "#8f887b")[int(tz.integers(3))], "", KON, .2)
+fl(tk(8, 124, 44, 146), F_["wasser"], "Wasserbecken für das Mehrzweckarbeitsboot", "#5f8fb0", 1.2); fl(tk(44, 130, 60, 139), "#aaa598", "Rampe", KON, .4); [zug(np.array([tp(x, 130), tp(x, 139)]), "#8a857a", .5) for x in (47, 50, 53, 56)]
+for x, y in [(x, y) for x in np.arange(-80, 84, 13) for y in (152,) ]+[(s_*80, y) for s_ in (-1, 1) for y in np.arange(22, 150, 13)]: kreis(tp(x, y), 4.2, "#6f9450", "", ' stroke="#4d7038" stroke-width=".4"')
+for (x, y), t, a_ in (((12, 75), "Große Halle", "middle"), ((52, 75), "Werkstatt", "middle"), ((20, 93), "Lager", "middle"), ((-44, 83), "Schulung und Stab", "middle"), ((6, 50), "Hof", "middle"), ((-44, 138), "Trümmerfeld", "middle"), ((26, 137), "Wasserbecken", "middle"), ((62, 136.5), "Rampe", "start")): txt(tp(x, y), t, 6.4, anker=a_)
+T1 = tp(-54, 69); kreis(T1, 4, P["papier"], "Hausnummer", f' stroke="{KON}" stroke-width=".5"'); txt(T1+A(0, 2.2), "1", 6, fett=True, halo=False)
+ta = float(np.degrees(np.arctan2(TU[1], TU[0]))); txt(tp(95, -7), "Holtumer Straße (L 1)", 9, ta, kursiv=True); txt(tp(-170, -7), "nach Holtum", 9, ta, kursiv=True); txt(tp(190, -7), "zur B 1 und nach Reetum", 9, ta, kursiv=True)
+txt((vb[0]+16, vb[1]+30), "THW-Unterkunft", 22, fett=True, anker="start"); txt((vb[0]+17, vb[1]+44), "Holtumer Straße 1", 9.5, anker="start")
+fuss(vb, 62, [("#ffe07a", "Landstraße"), ("#a9b0b2", "Fahrzeughalle"), ("#bf9a7c", "Schulung und Stab"), ("#c9c5bb", "befestigter Hof"), ("#e6dcae", "Felder")], 25, "100 m", 115); ablegen("Gesamtkarte_THW_Unterkunft.svg")
+
 # ============================================================ Register ============================================================
 OL = "Landkreis"; ru_ = lambda p: [[round(float(a)), round(float(b))] for a, b in p]
 for n, s in STR.items(): K.reg["strassen"][n] = dict(ort=OL, quelle="skript", art=s["art"], breite=s["breite"], zweck=s["zweck"], verlauf=[ru_(s["p"])])
+t_a, t_b = lage(L1_, schnitte(B1, L1_)[0][0]), lage(L1_, TO); t_s = [bei(L1_, x)[0] for x in np.linspace(t_a, t_b, 12)]   # Holtumer Straße: L 1 von der B 1 bis zur Unterkunft
+K.reg["strassen"]["Holtumer Straße"] = dict(ort="Reetum", quelle="skript", art="Landstraße, Stück der L 1", breite=6.5, verlauf=[ru_(t_s), ru_([TO, tp(-8, 0), tp(-8, 56)])])
+K.reg["hausnummern"].append([*ru_([T1])[0], "1", "Holtumer Straße"]); K.reg["oeffentlich"].append(dict(name="THW-Unterkunft", nummer="", adresse="Holtumer Straße 1", x=ru_([T1])[0][0], y=ru_([T1])[0][1], ort="Reetum")); K.reg["beschriftungen"].append([*ru_([tp(12, 75)])[0], "THW-Unterkunft"])
 K.reg["wege"] = [z for z in K.reg.get("wege", [])]+[ru_(z) for z in ZUF]
 def an_strasse(m, eig=None): return min((abst(m, s["p"]), n) for n, s in STR.items() if n != eig)[1]
 FL = {"A 32": ["Bardau"], "A 34": ["Nordau"], "L 1": ["Steenbek"], "L 3": ["Steenbek"], "L 5": ["Erlenbek"], "L 6": ["Nordau", "Osterau"], "B 1": ["Bardau", "Krumme Au", "Lehne", "Erlenbek", "Osterau"], "Hauptstrecke Süd": ["Lehne", "Krumme Au"], "Hauptstrecke Nordost": ["Bardau", "Westersund", "Nordau", "Nordau"], "Abzweig Langby": ["Bardau"]}

@@ -20,7 +20,7 @@ tags: [lundharde, stichwort, organisation, entwurf]
 - Dienstform: Alle tun ihren Dienst im Ehrenamt
 - Führungsdienste: Christiane Redlich vertritt Frank Oldenburg
 - Woraus sich die Stärke ergibt: Sieben Fachgruppen in üblicher Gruppenstärke und der OV-Stab ergeben überschlägig 90 bis 110 Helferinnen und Helfer. 42 gehören zum harten Kern, 36 zum erweiterten, der Rest zum losen
-- Unterkunft südlich von Reetum: Lage
+- Unterkunft südlich von Reetum: Adresse
 - Ausstattung: Alle 20 Fahrzeuge, Boote und Anhänger stehen an der Unterkunft
 - Zivilschutz: Zwei Fahrzeuge des Zivilschutzes stehen bei der Feuerwache Reetum, wo ohnehin die zentrale Infrastruktur des Kreises sitzt
 - Personal: 78 Helferinnen und Helfer sind mit Namen bekannt, 42 im harten und 36 im erweiterten Kern

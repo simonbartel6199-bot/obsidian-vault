@@ -17,7 +17,7 @@ Personen: [[Personenband_THW|Personenband THW]] · Fahrzeuge: [[Fuhrparkdokument
 | **Finanzierung** | Der Bund bezahlt Fahrzeuge, Gerät und Unterkunft · ein kleiner Förderverein sammelt Spenden, vor allem für die Jugendgruppe |
 | **Wer über Anschaffungen entscheidet** | der Bund, über kleinere Ausgaben der Ortsbeauftragte |
 | **Zuständigkeitsgebiet** | der ganze Landkreis, auf Anforderung |
-| **Standort** | Unterkunft südlich von Reetum |
+| **Standort** | Unterkunft südlich von Reetum, Holtumer Straße 1 |
 | **Personalstärke** | überschlägig 90 bis 110 Helferinnen und Helfer, alle ehrenamtlich |
 | **Fahrzeuge** | 20 Fahrzeuge, Boote und Anhänger |
 
@@ -86,6 +86,8 @@ Im Ehrenamt kommt nie jeder. Deshalb ist jede Stelle doppelt besetzt, das ergibt
 
 ### Unterkunft südlich von Reetum
 
+**Adresse.** Holtumer Straße 1, an der L 1 nach Holtum, knapp einen Kilometer hinter der B 1. Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_THW_Unterkunft.svg|Gesamtkarte, THW-Unterkunft]].
+
 **Lage.** Die Unterkunft steht an der Straße zum Bergland, auf einer der letzten Erhebungen vor der Ebene. Der Boden ist Geest, keine Marsch. Zur Küste führt die B 1, ins Bergland die Landstraße entlang der Lehne.
 
 **Was das bedeutet:** Feuerwache, Landratsamt und Klinikum liegen alle stadtnah und nah am Wasser. Das THW hat den trockenen, erhöhten Platz gewählt, weil es bei Hochwasser und Sturm selbst einsatzfähig bleiben muss.
@@ -93,8 +95,6 @@ Im Ehrenamt kommt nie jeder. Deshalb ist jede Stelle doppelt besetzt, das ergibt
 **Gebäude.** Ein bewusst moderner Zweckbau mit großer Halle für die Fahrzeuge und Anhänger, Werkstatt, Lager für die Ausstattung der Fachgruppen, Schulungsräumen und Stabsraum.
 
 **Gelände.** Zum Üben gibt es ein Trümmerfeld, ein Wasserbecken für das Mehrzweckarbeitsboot und eine kleine Rampe.
-
-*(offen)*: Adresse und Platz auf der Karte.
 
 ---
 

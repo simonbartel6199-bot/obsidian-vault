@@ -703,6 +703,8 @@
 <text x="45898.2" y="27567.5" font-size="330" text-anchor="middle" fill="#5a3521" stroke="#f4f1ea" stroke-width="72.60" paint-order="stroke" stroke-linejoin="round" font-style="italic">Aukoppel</text>
 <text x="47435.8" y="28709.5" font-size="330" text-anchor="middle" fill="#5a3521" stroke="#f4f1ea" stroke-width="72.60" paint-order="stroke" stroke-linejoin="round" font-style="italic">Rohrkamp</text>
 <text x="40707" y="19890.5" font-size="330" text-anchor="middle" fill="#5a3521" stroke="#f4f1ea" stroke-width="72.60" paint-order="stroke" stroke-linejoin="round" font-style="italic">Sietwisch</text>
+<!-- THW-Unterkunft --><rect x="15560" y="27990" width="240" height="240" fill="#1f4f8f"/>
+<text x="15700" y="28560" font-size="330" text-anchor="middle" fill="#1f4f8f" stroke="#f4f1ea" stroke-width="72.60" paint-order="stroke" stroke-linejoin="round" font-style="italic">THW</text>
 </g>
 <!-- Zeichenerklärung --><rect x="1889" y="53141" width="47237" height="5400" fill="#f4f1ea" stroke="#2a2622" stroke-width="60"/>
 <path d="M2589,53991 L3989,53991" fill="none" stroke="#1f4f8f" stroke-width="330" stroke-linejoin="round"/>
