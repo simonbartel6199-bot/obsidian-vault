@@ -87,7 +87,7 @@ Am Fähranleger sind zwei Stege von 110 m, ein Kai, ein Platz und Raum für ein 
 Die Grundrisse zeigen nur, dass der Platz reicht. Entworfen ist noch nichts.
 
 ## Große Gebäude und Plätze
-Arena, Stadion, Oper, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]].
+Arena, Stadion, Oper, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]]. Die Fahrzeiten der Feuerwehr stehen in [[Feuerwehr Karte Bergsee]].
 
 ## Viertel
 
@@ -95,15 +95,15 @@ Arena, Stadion, Oper, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Geb
 |---|---|---|---|
 | **Altstadt** | 199 ha | 12.300 | älter als der Rest, enge Gassen, Kathedrale; der Wallring umschließt den ältesten Kern |
 | **Hafenviertel** | 62 ha | 3.800 | Hotels, Kaufhäuser und Cafés am Fähranleger |
-| **Kurviertel** | 91 ha | 1.800 | Kurhaus, Villen und Seehotels, am Westrand der Campingplatz |
+| **Kurviertel** | 91 ha | 1.800 | Kurhaus, römisches Bad, Villen und Seehotels, am Westrand der Campingplatz |
 | **Bahnhofsviertel** | 124 ha | 7.400 | Belle Époque: Mietshäuser, Passagen, Hotels |
-| **Theaterviertel** | 79 ha | 4.400 | Beaux-Arts: Theater, Museen, große Mietshäuser |
+| **Theaterviertel** | 79 ha | 4.400 | Beaux-Arts: Theater, Museen, römisches Amphitheater, große Mietshäuser |
 | **Barockviertel** | 108 ha | 5.900 | barocke Stadterweiterung vor der Altstadt: Ämter, Bürgerhäuser, Stadtpark |
 | **Südviertel** | 52 ha | 3.100 | Wohnblöcke mit Höfen, Markthalle, Schulen |
-| **Klosterviertel** | 143 ha | 2.000 | Klosterkirche, Klostergarten und Klosterpark, wenige Häuser |
+| **Klosterviertel** | 143 ha | 2.000 | Klosterkirche, Klostergarten und Klosterpark mit römischer Tempelruine, wenige Häuser |
 | **Mühlenviertel** | 139 ha | 1.700 | Mühlen, Brauerei und Werkstätten am Bach, Gärten |
 | **Ostviertel** | 213 ha | 3.400 | neugotische Villen und Reihenhäuser, Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring |
-| **Westviertel** | 147 ha | 1.900 | hinter den Gleisen: Industrie, Güterbahnhof, große Märkte, Autohäuser, Arbeiterhäuser |
+| **Westviertel** | 147 ha | 1.900 | hinter den Gleisen: Industrie, Güterbahnhof, locker verteilte Märkte in heutiger Bauweise, Arbeiterhäuser |
 | **Westhang** | 282 ha | 400 | lose bebaut, Landhäuser und Obstwiesen am Hang |
 | **Südrand** | 166 ha | 200 | lose bebaut, Felder und Höfe |
 | **Ostrand** | 492 ha | 700 | lose bebaut, Felder und Höfe, Hauptfriedhof, Badestrand |

@@ -13,6 +13,9 @@ tags: [idee]
 
 „Die feuerwehr setzen wir an die Ecke B5 L3. Schwimmbad, Bowling und klettern kommt in den Osten. Sonst passt alles.“ (Simon, 01.01.2027, zum Plan der großen Gebäude)
 
+„Die Märkte im Westen verteilen wir lockerer. Dann löst sich das Problem mit dem leeren Platz. Diese Märkte dürfen aussehen wie sie heutzutage aussehen. Nur im bewohnten und bebauten Gebiet ist die historische Bausubstanz noch vollständig vorhanden.
+Was ich noch gerne hätte: im Kurviertel ein altes römisches Bad (Bath gibt hier ein gutes Vorbild), im Theaterviertel ein Amphitheater aus dem alten Rom und im Klosterviertel am Ende des Parks eine alte römische Tempelruine. Und berechne mal, ob man von der Feuerwache stand jetzt überall in 10 Minuten hinkommt.“ (Simon, 01.01.2027)
+
 ![[Karte Bergsee Stadtplan.svg]]
 
 Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschläge weiße. Die Farbflächen sind Grundstücke, die kräftigen Formen mögliche Baukörper.
@@ -34,14 +37,14 @@ Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschlä
 | 12 | **Supermarkt Ost** | Ostviertel | 100 × 70 m, 0,7 ha | mit Stellplätzen nahe dem Ostplatz. |
 | 13 | **Schulzentrum** | Mühlenviertel | 380 × 230 m, 8,7 ha | alle Schulformen: Grund-, Förder-, Haupt- und Realschule, Gesamtschule, Gymnasium und Berufsschule, dazu Mensa und Dreifachhalle. |
 | 25 | **Hauptfriedhof** | Ostrand | 440 × 390 m, 17,2 ha | mit Kapelle und alten Alleen, außerhalb des Stadtrings. |
-| 26 | **Baumarkt mit Gartencenter** | Westviertel | 130 × 110 m, 1,4 ha |  |
-| 27 | **Cash & Carry** | Westviertel | 130 × 110 m, 1,4 ha |  |
-| 28 | **Möbelhaus** | Westviertel | 140 × 110 m, 1,5 ha |  |
-| 29 | **Fachmärkte** | Westviertel | 130 × 130 m, 1,7 ha | Drogerie, Tierhandel, Elektro, Schuhe, Sport, Getränke, Bau- und Hobbybedarf. |
+| 26 | **Baumarkt mit Gartencenter** | Westviertel | 180 × 140 m, 2,5 ha | Parkplatz davor, heutige Bauweise. |
+| 27 | **Cash & Carry** | Westviertel | 150 × 120 m, 1,8 ha | Großmarkt neben der Industrie, heutige Bauweise. |
+| 28 | **Möbelhaus** | Westviertel | 170 × 140 m, 2,4 ha | mit Parkplatz, heutige Bauweise. |
+| 29 | **Fachmärkte** | Westviertel | 160 × 140 m, 2,2 ha | Drogerie, Tierhandel, Elektro, Schuhe, Sport, Getränke, Bau- und Hobbybedarf; heutige Bauweise. |
 | 30 | **Schwimmbad** | Ostviertel | 150 × 125 m, 1,9 ha | Hallenbad mit Freibad. |
 | 31 | **Kletterpark** | Ostviertel | 110 × 125 m, 1,4 ha | Kletterhalle und Seilgarten. |
 | 32 | **Bowlinghalle** | Ostviertel | 90 × 70 m, 0,6 ha | neben Schwimmbad und Kletterpark am Stadtring. |
-| 33 | **Autohäuser** | Westviertel | 250 × 80 m, 2,0 ha | drei Häuser mit Werkstatt. |
+| 33 | **Autohäuser** | Westviertel | 290 × 90 m, 2,6 ha | drei Häuser mit Werkstatt, heutige Bauweise. |
 | 34 | **Industriegebiet mit Güterbahnhof** | Westviertel | 400 × 230 m, 9,2 ha | am Gleis, mit Bahnwerkstatt. |
 | 35 | **Läden und Gewerbe Ost** | Ostviertel | 200 × 130 m, 2,6 ha | kleiner Baumarkt, Drogerie, Gartencenter, Tankstelle und Ladepark. |
 | 53 | **Feuerwache** | Mühlenviertel | 110 × 70 m, 0,8 ha | an der Ecke B 5 und L 3, Ausfahrt auf den Zubringer L 3. |
@@ -49,7 +52,21 @@ Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschlä
 - **Arena und Stadion** haben die Maße aus [[Idee Sportarena]] und [[Idee Fußballstadion]]. Die Arena steht beim Bahnhof, das Stadion am Seeufer zwischen Seeallee und Fähranleger. Die Uferpromenade läuft dort über die Uferterrasse des Stadions.
 - **Einkaufsstraße:** 1,3 km ohne Autos vom Fähranleger am Dom vorbei zum Marktplatz.
 - **Stadtpark** nimmt Alleen, Orangerie, Palmenhaus, Teich und Festwiese aus dem Park von [[Idee Footballstadion]] auf. Er ist rechteckig und hat kein Stadion.
-- **Neubauten:** Mall, Arena und Stadion stehen in der Mitte hinter historischen Fassaden. Neu gebaut wird nur hinter den Gleisen im Westen und am Rand des Ostviertels. Das ist die Ausnahme von „nichts wurde nach dem ersten Weltkrieg gebaut“.
+- **Neubauten:** Im bewohnten und bebauten Gebiet ist die historische Bausubstanz vollständig erhalten. Mall, Arena und Stadion stehen dort hinter historischen Fassaden. Die Märkte im Westen sehen aus wie heute, locker verteilt mit Parkplätzen und Baumreihen.
+
+## Römische Bauten
+Simon wünscht sich die drei Bauten und nennt Bath als Vorbild. Lage und Maße sind Vorschläge von Claude.
+
+| Nr. | Was | Viertel | Grundstück | Gedanke |
+|---|---|---|---|---|
+| 65 | **Römisches Bad** | Kurviertel | 120 × 90 m, 1,1 ha | Vorbild Bath: offenes Großes Bad, heilige Quelle, kleiner Tempel, Ost- und Westbad; davor eine Trinkhalle aus dem 18. Jahrhundert. |
+| 66 | **Römisches Amphitheater** | Theaterviertel | 150 × 118 m, 1,8 ha | in der Größe von Nîmes: 133 × 101 m, 21 m hoch, Arena 69 × 38 m, rund 20.000 Plätze. |
+| 67 | **Römische Tempelruine** | Klosterviertel | 70 × 50 m, 0,3 ha | am östlichen Ende des Klosterparks, Blickachse zur Klosterkirche; Podium 27 × 15 m, neun Meter hohe Säulen. |
+
+- **Bad:** In Bath kommt das Wasser mit [46 °C](https://www.romanbaths.co.uk/walkthrough) aus der heiligen Quelle. Das Große Becken misst dort [19 × 9 m in einer Halle von 34 × 21 m](https://smarthistory.org/aquae-sulis-bath-england), der Tempel daneben 9 × 14 m. Hier ist das Becken offen und mit 24 × 12 m etwas größer.
+- **Woher das warme Wasser kommt:** Die Seitenverschiebung im Seetal zieht unter der Stadt hindurch, rund 2 km östlich des Bades. An ihr könnte warmes Wasser aus der Tiefe aufsteigen. Im [[Natur- und Klimaband Karte Bergsee]] steht diese Quelle noch nicht.
+- **Amphitheater:** Vorbild für die Größe ist [Nîmes](https://fr.wikipedia.org/wiki/Ar%C3%A8nes_de_N%C3%AEmes) mit 133 × 101 m, 21 m Höhe und rund 20.000 Plätzen in der Antike.
+- **Tempelruine:** Die Größe kommt von der [Maison Carrée](https://multimedia.inrap.fr/atlas/Nimes/sites/3415/Parvis-de-la-Maison-Carree), deren Säulen rund 9 m hoch sind. Eine Allee führt vom Kloster dorthin.
 
 ## Schulen
 In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 49.000 Einwohnern sind das 564 Kinder je Jahrgang.
@@ -115,9 +132,14 @@ Dazu kommt in der Altstadt die Kathedrale. Das Klosterviertel hat die Klosterkir
 - **Hauptfriedhof:** Kommunen halten im Schnitt [4,7 m² je Einwohner](https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/bbsr-online/2026/bbsr-online-03-2026-dl.pdf?__blob=publicationFile&v=2) vor, der dort genannte Richtwert liegt bei 2,5 m². Die 17 ha liegen mit 3,5 m² dazwischen.
 - **Kommt mit den Straßen der Viertel:** rund 25 Kitas (grob geschätzt), Arztpraxen, Apotheken, Pflegeheime, Hotels, Spielplätze und Haltestellen.
 
+## Feuerwehr
+Ob die Wache überall in 10 Minuten ist, steht in [[Feuerwehr Karte Bergsee]].
+
 ## Ändern
 Jeder Bauplatz ist eine Zeile in `bauplaetze.py`: Mitte, Länge, Breite und Drehung. Danach `python3 karte.py` ausführen. Der Bau bricht ab, wenn ein Platz auf einer Straße, den Gleisen, einem Bach oder einem Nachbarn liegt oder über eine Viertelgrenze ragt.
 
 ## Offene Fragen
+- Gab es hier eine ganze römische Stadt? Bad, Amphitheater und Tempel legen das nahe, der älteste Kern der Altstadt könnte darauf stehen.
+- Die warme Quelle in den Natur- und Klimaband aufnehmen.
 - Straßenbahnlinien und Zufahrten der großen Gebäude.
 - Name und Verein für Arena und Stadion.
