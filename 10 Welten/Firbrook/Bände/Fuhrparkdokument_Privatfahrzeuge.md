@@ -26,7 +26,7 @@ dokumentart: kanon
 | Charger | Simon Bartel | Sportlimousine, geleast | 2023 | Dodge Charger SRT Hellcat | 5,11 × 1,99 × 1,46 m | Leergewicht rund 2.083 kg | Mönchsufer 54, Kiesplatz |
 | M3 | Simon Bartel | Sportcoupé, gebraucht gekauft | 2004 | BMW M3 E46 Coupé | 4,49 × 1,78 × 1,37 m | Leergewicht rund 1.550 kg | Werkstatt Griffin, Candlewick |
 | Reisemobil | Simon Bartel | Teilintegriertes Reisemobil, Jahreswagen | 2025 | Dethleffs Globebus Performance 4x4 T 46 auf VW Crafter 4MOTION | 6,85 × 2,20 × 2,88 m | fahrbereit 3.261 kg, zul. Gesamtmasse 3.880 kg | Mönchsufer 54, Kiesplatz |
-| Yaris | Esme Bartel | Hybrid-Kleinwagen, Jahreswagen geleast | 2025 | Toyota Yaris Hybrid 130 GR Sport | 3,94 × 1,70 × 1,50 m | Leergewicht rund 1.180 kg, zul. Gesamtmasse 1.615 kg | Mönchsufer 54, Kiesplatz |
+| Yaris | Esme Bartel | Hybrid-Kleinwagen, Jahreswagen geleast | 2025 | Toyota Yaris Hybrid 130 GR Sport | 3,94 × 1,75 × 1,50 m | Leergewicht rund 1.180 kg, zul. Gesamtmasse 1.615 kg | Mönchsufer 54, Kiesplatz |
 | Aygo | Justine Charbonneau | Kleinwagen, Vollhybrid, geleast | 2026 | Toyota Aygo X Teamplayer 1.5 Hybrid | 3,78 × 1,74 × 1,53 m | Leergewicht rund 1.090 kg, zul. Gesamtmasse 1.510 kg | Blandovikastraße 4, Einfahrt; tagsüber vor dem Nordtor |
 | Camper | Justine Charbonneau | Kastenwagen, Vorführwagen | 2026 | Ahorn Camp CV 560 auf Renault Master | 5,68 × 2,08 × 2,60 m | fahrbereit rund 2.820 kg, zul. Gesamtmasse 3.500 kg (auf Wunsch 4.000 kg) | Blandovikastraße 4, Straßenrand |
 | Kaffeewagen | Justine Charbonneau | Kastenwagen, umgebaut zum Kaffeemobil | 1968 | Citroën Typ H (HY) | 4,26 × 2,00 × 2,30 m | Leergewicht rund 1.400 kg | Blandovikastraße 4, Carport; an Rennwochenenden im Fahrerlager |
@@ -75,7 +75,7 @@ dokumentart: kanon
 #### Yaris · Toyota Yaris Hybrid 130 GR Sport · 2025 · Mönchsufer 54, Kiesplatz
 
 - **Antrieb:** 1,5-l-Dreizylinder mit 92 PS und Elektromotor mit 84 PS, Systemleistung 96 kW (130 PS), 185 Nm; stufenlose Automatik, Frontantrieb; 0–100 km/h in 9,2 s, Höchstgeschwindigkeit 175 km/h.
-- **Maße und Massen:** 3.940 × 1.695 × 1.500 mm (mit Spiegeln 1.745 mm breit; Breite abweichend von der Herstellerangabe — bewusst so), Radstand 2.560 mm, Wendekreis 10,4 m; Leergewicht 1.175–1.180 kg, zul. Gesamtmasse 1.615 kg.
+- **Maße und Massen:** 3.940 × 1.745 × 1.500 mm, Radstand 2.560 mm, Wendekreis 10,4 m; Leergewicht 1.175–1.180 kg, zul. Gesamtmasse 1.615 kg.
 - **Ausführung:** Juniper Blue Metallic, Dach Mysticschwarz; als Jahreswagen geleast.
 - **Stellplatz:** 2,8 × 5,0 m auf dem Kiesplatz, westlich neben dem Charger.
 - **Besonderheiten:** Wie er dort steht, zeigt das Einparkfoto im Familienchat.
