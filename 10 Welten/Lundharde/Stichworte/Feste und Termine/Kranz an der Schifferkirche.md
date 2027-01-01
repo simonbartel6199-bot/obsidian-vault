@@ -3,7 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: []
-wann: "Beweglich, am Tag des Sturmflutgedenkens"
+wann: "17. Februar"
 quelle: ["Kreisterminkalender_der_Lundharde"]
 tags: [lundharde, stichwort, fest, entwurf]
 ---
@@ -12,13 +12,13 @@ tags: [lundharde, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Beweglich, am Tag des Sturmflutgedenkens
+17. Februar
 
 ## Stichworte
-- Schifferkirche · Dorfverein Langby · fest · eine eigene kleine Feier neben der Reetumer; das Datum ist (offen)
+- Schifferkirche · Dorfverein Langby · fest · zum Sturmflutgedenken, eine eigene kleine Feier neben der Reetumer
 
 ## Verbunden mit
-- [[Langby]] · [[Dorfverein Langby]]
+- [[Langby]] · [[Dorfverein Langby]] · [[Sturmflutgedenken]]
 
 ## Fundstellen
 - [[Kreisterminkalender_der_Lundharde#2 · Langby]]
