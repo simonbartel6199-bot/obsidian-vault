@@ -74,8 +74,8 @@ dokumentart: kanon
 
 #### Yaris · Toyota Yaris Hybrid 130 GR Sport · 2025 · Mönchsufer 54, Kiesplatz
 
-- **Antrieb:** 1,5-l-Dreizylinder mit 92 PS und Elektromotor mit 80 PS, Systemleistung 96 kW (130 PS), 185 Nm; stufenlose Automatik, Frontantrieb; 0–100 km/h in 9,2 s, Höchstgeschwindigkeit 175 km/h.
-- **Maße und Massen:** 3.940 × 1.695 × 1.500 mm (mit Spiegeln 1.745 mm breit), Radstand 2.560 mm, Wendekreis 10,4 m; Leergewicht 1.175–1.180 kg, zul. Gesamtmasse 1.615 kg.
+- **Antrieb:** 1,5-l-Dreizylinder mit 92 PS und Elektromotor mit 84 PS, Systemleistung 96 kW (130 PS), 185 Nm; stufenlose Automatik, Frontantrieb; 0–100 km/h in 9,2 s, Höchstgeschwindigkeit 175 km/h.
+- **Maße und Massen:** 3.940 × 1.695 × 1.500 mm (mit Spiegeln 1.745 mm breit; Breite abweichend von der Herstellerangabe — bewusst so), Radstand 2.560 mm, Wendekreis 10,4 m; Leergewicht 1.175–1.180 kg, zul. Gesamtmasse 1.615 kg.
 - **Ausführung:** Juniper Blue Metallic, Dach Mysticschwarz; als Jahreswagen geleast.
 - **Stellplatz:** 2,8 × 5,0 m auf dem Kiesplatz, westlich neben dem Charger.
 - **Besonderheiten:** Wie er dort steht, zeigt das Einparkfoto im Familienchat.
@@ -110,7 +110,7 @@ dokumentart: kanon
 
 #### Born · Cupra Born Endurance 170 kW 79 kWh · 2026 · Groppenstraße 14, Stellplatz
 
-- **Antrieb:** Elektromotor an der Hinterachse, 170 kW (231 PS), 310 Nm; Batterie 79 kWh netto (84 kWh brutto), Laden mit Wechselstrom 11 kW, mit Gleichstrom bis 183 kW; 0–100 km/h in 7,0 s, Höchstgeschwindigkeit 160 km/h.
+- **Antrieb:** Elektromotor an der Hinterachse, 170 kW (231 PS), 310 Nm (Stand vor dem Facelift, abweichend von der Herstellerangabe 2026 — bewusst so); Batterie 79 kWh netto (84 kWh brutto), Laden mit Wechselstrom 11 kW, mit Gleichstrom bis 183 kW; 0–100 km/h in 7,0 s, Höchstgeschwindigkeit 160 km/h.
 - **Maße und Massen:** 4.336 × 1.809 × 1.543 mm (mit Spiegeln 2.070 mm breit), Radstand 2.766 mm; Leergewicht 1.964 kg mit Fahrer, zul. Gesamtmasse 2.420 kg.
 - **Ausführung:** Midnight Black, kupferfarbene Akzente an Rädern, Frontschürze und Schwellern; 2026 neu gekauft, finanziert, die Rate läuft.
 - **Stellplatz:** gepflasterter Stellplatz von rund 3 × 6 m am Ostgiebel, Wallbox vorn am Giebel.
@@ -119,7 +119,7 @@ dokumentart: kanon
 
 #### Rafale · Renault Rafale E-Tech 4x4 300 · 2025 · Blandovikastraße 3, Unterstand
 
-- **Antrieb:** 1,2-l-Dreizylinder-Turbo mit zwei Elektromotoren, Systemleistung 221 kW (300 PS), 400 Nm; Allrad, Allradlenkung 4Control, Automatik; Batterie 22 kWh, bis 105 km elektrisch; 0–100 km/h in 6,4 s, Höchstgeschwindigkeit 175 km/h.
+- **Antrieb:** 1,2-l-Dreizylinder-Turbo mit zwei Elektromotoren, Systemleistung 221 kW (300 PS), 400 Nm; Allrad, Allradlenkung 4Control, Automatik; Batterie 22 kWh, bis 105 km elektrisch; 0–100 km/h in 6,4 s, Höchstgeschwindigkeit 180 km/h.
 - **Maße und Massen:** 4.710 × 1.866 × 1.613 mm (mit Spiegeln 2.085 mm breit), Radstand 2.738 mm, Wendekreis 10,4 m; Leergewicht 2.009 kg mit Fahrer, zul. Gesamtmasse 2.440 kg.
 - **Stellplatz:** vorn unter dem Unterstand (rund 4 × 12 m) an der Wallbox.
 
