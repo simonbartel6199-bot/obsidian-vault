@@ -16,6 +16,8 @@ tags: [idee]
 „Die Märkte im Westen verteilen wir lockerer. Dann löst sich das Problem mit dem leeren Platz. Diese Märkte dürfen aussehen wie sie heutzutage aussehen. Nur im bewohnten und bebauten Gebiet ist die historische Bausubstanz noch vollständig vorhanden.
 Was ich noch gerne hätte: im Kurviertel ein altes römisches Bad (Bath gibt hier ein gutes Vorbild), im Theaterviertel ein Amphitheater aus dem alten Rom und im Klosterviertel am Ende des Parks eine alte römische Tempelruine. Und berechne mal, ob man von der Feuerwache stand jetzt überall in 10 Minuten hinkommt.“ (Simon, 01.01.2027)
 
+„Setzen wir eine kleine Wache dorthin. In den Ostrand würde ich später Felder und Höfe setzen, dann ist das im Grunde außerhalb und damit vertretbar. Damit können wir die Straßen und Gassen einzeichnen“ (Simon, 01.01.2027, 19:45)
+
 ![[Karte Bergsee Stadtplan.svg]]
 
 Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschläge weiße. Die Farbflächen sind Grundstücke, die kräftigen Formen mögliche Baukörper.
@@ -62,6 +64,7 @@ Simon wünscht sich die drei Bauten und nennt Bath als Vorbild. Lage und Maße s
 | 65 | **Römisches Bad** | Kurviertel | 120 × 90 m, 1,1 ha | Vorbild Bath: offenes Großes Bad, heilige Quelle, kleiner Tempel, Ost- und Westbad; davor eine Trinkhalle aus dem 18. Jahrhundert. |
 | 66 | **Römisches Amphitheater** | Theaterviertel | 150 × 118 m, 1,8 ha | in der Größe von Nîmes: 133 × 101 m, 21 m hoch, Arena 69 × 38 m, rund 20.000 Plätze. |
 | 67 | **Römische Tempelruine** | Klosterviertel | 70 × 50 m, 0,3 ha | am östlichen Ende des Klosterparks, Blickachse zur Klosterkirche; Podium 27 × 15 m, neun Meter hohe Säulen. |
+| 68 | **Feuerwache West** | Westviertel | 60 × 46 m, 0,3 ha | kleine zweite Wache mit drei Toren, Ausfahrt auf die Weststraße S 3. |
 
 - **Bad:** In Bath kommt das Wasser mit [46 °C](https://www.romanbaths.co.uk/walkthrough) aus der heiligen Quelle. Das Große Becken misst dort [19 × 9 m in einer Halle von 34 × 21 m](https://smarthistory.org/aquae-sulis-bath-england), der Tempel daneben 9 × 14 m. Hier ist das Becken offen und mit 24 × 12 m etwas größer.
 - **Woher das warme Wasser kommt:** Die Seitenverschiebung im Seetal zieht unter der Stadt hindurch, rund 2 km östlich des Bades. An ihr könnte warmes Wasser aus der Tiefe aufsteigen. Im [[Natur- und Klimaband Karte Bergsee]] steht diese Quelle noch nicht.
@@ -133,7 +136,7 @@ Dazu kommt in der Altstadt die Kathedrale. Das Klosterviertel hat die Klosterkir
 - **Kommt mit den Straßen der Viertel:** rund 25 Kitas (grob geschätzt), Arztpraxen, Apotheken, Pflegeheime, Hotels, Spielplätze und Haltestellen.
 
 ## Feuerwehr
-Ob die Wache überall in 10 Minuten ist, steht in [[Feuerwehr Karte Bergsee]].
+Wie schnell die beiden Wachen überall sind, steht in [[Feuerwehr Karte Bergsee]].
 
 ## Ändern
 Jeder Bauplatz ist eine Zeile in `bauplaetze.py`: Mitte, Länge, Breite und Drehung. Danach `python3 karte.py` ausführen. Der Bau bricht ab, wenn ein Platz auf einer Straße, den Gleisen, einem Bach oder einem Nachbarn liegt oder über eine Viertelgrenze ragt.

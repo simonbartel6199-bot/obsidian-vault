@@ -7,52 +7,57 @@ tags: [idee]
 ---
 # Feuerwehr Karte Bergsee
 
-*(Entwurf)* Gehört zu [[Stadt Karte Bergsee]]. Die Lage der Wache an der Ecke B 5 und L 3 hat Simon festgelegt. Die Rechnung und ihre Annahmen sind von Claude.
+*(Entwurf)* Gehört zu [[Stadt Karte Bergsee]]. Die Lage der Hauptwache an der Ecke B 5 und L 3 und die kleine Wache im Westen hat Simon festgelegt. Die Rechnung und ihre Annahmen sind von Claude.
 
-„Und berechne mal, ob man von der Feuerwache stand jetzt überall in 10 Minuten hinkommt.“ (Simon, 01.01.2027)
+„Und berechne mal, ob man von der Feuerwache stand jetzt überall in 10 Minuten hinkommt.“ (Simon, 01.01.2027, 19:28)
 
-**Ergebnis:** Fast. In 10 Minuten ab Alarm erreicht die Wache 90 % der Stadtfläche, dort wohnen 99 % der Einwohner. Alle Bauplätze liegen innerhalb von 10 Minuten. Zu spät wird es am äußeren Westhang, am äußeren Ostrand und in einem kleinen Stück direkt westlich der Gleise. Die längste Fahrt dauert 12,8 Minuten.
+„Setzen wir eine kleine Wache dorthin. In den Ostrand würde ich später Felder und Höfe setzen, dann ist das im Grunde außerhalb und damit vertretbar. Damit können wir die Straßen und Gassen einzeichnen“ (Simon, 01.01.2027, 19:45)
+
+**Ergebnis:** Ja, überall dort, wo die Stadt dicht ist. Mit beiden Wachen sind in 10 Minuten ab Alarm 99,8 % der Einwohner und 97 % der Fläche erreicht. Darüber liegt nur noch der äußere Ostrand mit bis zu 12,1 Minuten. Dort kommen später Felder und Höfe hin, für Simon ist das vertretbar.
 
 ![[Karte Bergsee Feuerwehr.svg]]
+
+## Die Wachen
+- **Feuerwache (53)** an der Ecke B 5 und L 3, im Mühlenviertel, 110 × 70 m.
+- **Feuerwache West (68)** an der Weststraße S 3 zwischen Supermarkt und Baumarkt, 60 × 46 m, drei Tore. Platz und Maße sind von Claude.
 
 ## Viertel
 
 | Viertel | im Mittel | längstens | Fläche in 10 min |
 |---|---|---|---|
-| **Westhang** | 10,0 min | 12,8 min | 49,4 % |
 | **Ostrand** | 7,4 min | 12,1 min | 86,2 % |
-| **Westviertel** | 8,4 min | 10,7 min | 93,8 % |
-| **Bahnhofsviertel** | 8,0 min | 10,6 min | 99,9 % |
-| **Kurviertel** | 7,9 min | 10,4 min | 99,9 % |
-| **Theaterviertel** | 6,8 min | 9,9 min | 100 % |
-| **Altstadt** | 5,8 min | 9,5 min | 100 % |
-| **Hafenviertel** | 8,0 min | 9,4 min | 100 % |
+| **Altstadt** | 5,5 min | 9,2 min | 100 % |
+| **Hafenviertel** | 7,2 min | 8,6 min | 100 % |
+| **Westhang** | 4,9 min | 8,5 min | 100 % |
+| **Theaterviertel** | 6,4 min | 8,4 min | 100 % |
 | **Ostviertel** | 6,3 min | 8,3 min | 100 % |
-| **Südrand** | 5,0 min | 7,4 min | 100 % |
-| **Barockviertel** | 5,5 min | 6,9 min | 100 % |
+| **Bahnhofsviertel** | 6,3 min | 8,2 min | 100 % |
+| **Westviertel** | 3,4 min | 8,1 min | 100 % |
+| **Kurviertel** | 5,8 min | 7,2 min | 100 % |
+| **Barockviertel** | 5,4 min | 6,8 min | 100 % |
+| **Südrand** | 4,5 min | 6,7 min | 100 % |
 | **Klosterviertel** | 4,4 min | 6,3 min | 100 % |
 | **Mühlenviertel** | 3,6 min | 6,0 min | 100 % |
 | **Südviertel** | 4,1 min | 5,1 min | 100 % |
 
-Am längsten dauert es unter den Bauplätzen zu Cash & Carry (9,8 min), Busbahnhof (9,7 min) und Industriegebiet (9,4 min). Zum Krankenhaus sind es 7,7, zum Schulzentrum 3,4 Minuten.
+Am längsten dauert es unter den Bauplätzen zu Arena zwischen den Häusern, Grundschule Hafenviertel und Stadtbibliothek und Volkshochschule (7,8 min). Zum Krankenhaus sind es 7,7, zum Schulzentrum 3,4 Minuten.
 
 ## Wie gerechnet wurde
-- **Zeit ab Alarm:** 1,5 Minuten Ausrücken, das passt zu einer Wache, die Tag und Nacht besetzt ist. Dazu kommt die Fahrt.
-- **Tempo im Schnitt (Annahmen):** Uferstraße, Zubringer und Landstraßen 50 km/h, Stadtstraßen 45, Boulevards 30, Nebenstraßen 20, Gassen der Altstadt 12.
+- **Zeit ab Alarm:** 1,5 Minuten Ausrücken, das passt zu Wachen, die Tag und Nacht besetzt sind. Dazu kommt die Fahrt von der näheren Wache.
+- **Tempo im Schnitt (Annahmen):** Uferstraße, Zubringer und Landstraßen 50 km/h, Stadtstraßen 45, Boulevards 30, Hauptgassen 20, Gassen 15.
 - **Boulevards sind für die Feuerwehr frei**, auch wenn dort sonst keine Autos fahren.
-- **Gassen und Nebenstraßen gibt es noch nicht.** Für sie gilt die gerade Strecke mit 30 % Umweg. See, Fluss und Gleise sperren, außer wo eine Straße sie quert.
-- Nach jedem neuen Viertel lässt sich die Rechnung wiederholen, sie läuft bei jedem Bau mit.
+- **Altstadt:** gerechnet mit den gezeichneten [[Gassen Karte Bergsee|Gassen]]. Gässchen unter 3,5 m sind zu eng, dort geht es zu Fuß weiter.
+- **Andere Viertel:** Nebenstraßen gibt es dort noch nicht. Für sie gilt Tempo 20 auf der geraden Strecke mit 30 % Umweg. See, Fluss und Gleise sperren, außer wo eine Straße sie quert.
+- Die Rechnung läuft bei jedem Bau mit.
 
 ## Wie sicher ist das?
 
 | Fall | Einwohner in 10 min |
 |---|---|
-| **Stand jetzt** | 99 % |
-| **Altstadttunnel gesperrt** | 92 % |
-| **Uhr läuft schon ab dem Notruf**, mit 1,5 Minuten Gespräch | 88 % |
-| **Alle fahren 20 % langsamer** | 86 % |
+| **Stand jetzt** | 99,8 % |
+| **Altstadttunnel gesperrt** | 99,5 % |
+| **Uhr läuft schon ab dem Notruf**, mit 1,5 Minuten Gespräch | 99,2 % |
+| **Alle fahren 20 % langsamer** | 99,1 % |
+| **Nur die Hauptwache**, zum Vergleich | 99,1 %, ab dem Notruf 89,5 % |
 
 Was 10 Minuten heißt, ist nicht überall gleich. In Hessen zählen sie [ab der Alarmierung](https://www.feuerwehrleben.de/hilfsfristen-der-feuerwehren-in-deutschland), in Bayern [ab dem Notruf](https://www.gesetze-bayern.de/Content/Document/BayVV_2153_I_11482-0). Die Berufsfeuerwehren empfehlen für Städte [8 Minuten ab Alarm](https://www.agbf.de/downloads-ak-grundsatzfragen/43-ak-grundsatzfragen-oeffentlich-grundsatzpapier?download=148%3A2015-11-empfehlung-der-qualitaetskriterien-fuer-die-bedarfsplanung-in-staedten).
-
-## Vorschlag von Claude
-Eine kleine zweite Wache im Westviertel an der Weststraße S 3. Dann wären auch ab Notruf 98 % der Einwohner in 10 Minuten erreicht. Nur der äußere Ostrand bliebe darüber. Sie ist noch nicht eingezeichnet.

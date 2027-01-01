@@ -11,9 +11,9 @@ tags: [idee]
 
 **Zweck:** jede Straße und jeder Weg der Karte mit Nummer, Länge und Verlauf. Die Nummern stehen auf [[Karte Bergsee Straßen.svg]].
 
-**Aufnahme:** alles, worauf ein Fahrzeug fährt, außerhalb der Höfe. Gleise und Fähren stehen in [[Verkehr Karte Bergsee]]. In der Stadt stehen die Hauptstraßen; Gassen und die Straßen der Dörfer folgen, wenn es sie gibt.
+**Aufnahme:** alles, worauf ein Fahrzeug fährt, außerhalb der Höfe. Gleise und Fähren stehen in [[Verkehr Karte Bergsee]]. In der Stadt stehen die Hauptstraßen; dazu die Gassen der fertigen Viertel. Die Straßen der Dörfer folgen, wenn es sie gibt.
 
-**Nummern:** A = Autobahn, L = Landstraße, S = Stadtstraße für Autos, B = Boulevard ohne Autos, Z = Hofzufahrt (Nummer des Hofs), F = Feldweg (Nummer des Hofs, dann laufend). Die Namen sind Arbeitsnamen; richtige Namen kommen ganz zum Schluss.
+**Nummern:** A = Autobahn, L = Landstraße, S = Stadtstraße für Autos, B = Boulevard ohne Autos, G = Gasse, Z = Hofzufahrt (Nummer des Hofs), F = Feldweg (Nummer des Hofs, dann laufend). Die Namen sind Arbeitsnamen; richtige Namen kommen ganz zum Schluss.
 
 Erzeugt von `strassen.py`, nicht von Hand ändern. Maßgeblich ist die Karte. Form nach [[Leitfaden Register und Chroniken]], Aufbau nach dem Straßenregister von Firbrook.
 
@@ -61,6 +61,35 @@ Lage und Viertel stehen auf [[Karte Bergsee Stadtplan.svg]].
 | **S 2** | Stadtring Ost | Stadtstraße für Autos | 3,8 km | 16 m | 3,7 % | 1 | — |
 | **S 3** | Weststraße in der Stadt | Stadtstraße für Autos | 3,5 km | 12 m | 6,0 % | 1 | 1 |
 | **S 4** | Oststraße in der Stadt | Stadtstraße für Autos | 1,8 km | 12 m | 3,2 % | 1 | — |
+
+## Gassen: Altstadt
+
+Alle Nummern stehen auf [[Karte Bergsee Altstadt.svg]], jeder Verlauf in `Strassenregister.json`. Hier stehen die Hauptgassen.
+
+| Nummer | Arbeitsname | Länge | Breite | Brücke |
+|---|---|---|---|---|
+| **G 1** | Domgasse | 142 m | 10 m | — |
+| **G 2** | Brückengasse | 1.017 m | 8 m | ja |
+| **G 3** | Seegasse | 951 m | 7 m | — |
+| **G 4** | Kaigasse | 371 m | 6 m | — |
+| **G 5** | Chorgasse | 346 m | 6 m | — |
+| **G 6** | Rathausgasse | 214 m | 7 m | — |
+| **G 7** | Kirchgasse | 136 m | 6 m | — |
+| **G 8** | Lange Gasse | 1.821 m | 9 m | ja |
+| **G 9** | Hafengasse | 578 m | 8 m | — |
+| **G 10** | Schulgasse | 548 m | 8 m | — |
+| **G 11** | Ostgasse | 506 m | 7 m | — |
+| **G 12** | Mühlgasse | 460 m | 7 m | — |
+| **G 13** | Straße über dem Tunnel | 911 m | 12 m | — |
+| **G 14** | Mauergasse | 2.072 m | 5 m | — |
+| **G 15** | Flussgasse West | 1.028 m | 8 m | — |
+| **G 16** | Flussgasse Ost | 1.041 m | 8 m | — |
+
+| Art | Nummern | zusammen |
+|---|---|---|
+| Hauptgasse | 16 | 12,1 km |
+| Gasse | 283 | 26,2 km |
+| Gässchen, nur zu Fuß | 111 | 6,3 km |
 
 ## Anschlussstellen
 
