@@ -91,6 +91,8 @@ STR["K 319"]["p"] = np.vstack([A((32500, 22290), (32470, 22500), (32342, 22999),
 ZUF = [A((15560, 23334), (16712, 23402)), A((15290, 26120), (16399, 26014)), A((25130, 34105), (25100, 33650))]                   # Reetum: Zufahrten von der B 1 zur Mühlenstraße und zum Hospital, Frederikskoog: Stich zur Ringstraße
 for k, n in enumerate(("Wolfsberg", "Steinberg", "Heiligenberg", "Buchenberg")): STR[f"Wirtschaftsweg {n}"] = dict(art="Wirtschaftsweg", breite=3.5, p=WIRT[k], zweck=f"Forstweg um den {n}, für den Verkehr gesperrt")
 
+STR["Wirtschaftsweg Steinberg"]["p"] = np.vstack([STR["Wirtschaftsweg Steinberg"]["p"], STR["K 104"]["p"][-1:]])   # schließt an die K 104 an, 21 m
+
 # ============================================================ Bahn ============================================================
 BAHN = {
  "Hauptstrecke Süd": np.vstack([lk((510, 1125), (508, 1080), (510, 1040), (502, 1015), (508, 990), (514, 960), (516, 920), (518, 880), (520, 840), (522, 800), (524, 760), (518, 740), (495, 732), (460, 724), (430, 710), (402, 694), (380, 682), (362, 664), (350, 646), (345, 620)), A((16202, 27964), (15800, 27650), (15560, 27300), (15501, 27000), (15501, 26653))]),
@@ -158,6 +160,7 @@ for n, s in STR.items():                                         # örtliche Str
         i = [l[0] for l in LINIE].index(n); k = set(KM[i].values()); an = [m for j, (m, _) in enumerate(LINIE) if j != i and m in STR and not m.startswith("Wirt") and k & set(KM[j].values())]
         ho = [h["name"].split(",")[0] for h in K.reg["oeffentlich"] if h.get("ort") == "Höfe" and h["name"].endswith("Wohnhaus") and abst(A(h["x"], h["y"]), s["p"]) < 420]
         s["zweck"] = "; ".join((["an "+", ".join(sorted(an, key=lambda x: (x[0] != "B", x[0] == "K", int(x[2:]))))] if an else ["nur über Forstwege erreichbar"])+([", ".join(ho)] if ho else []))
+for n in ("K 105", "K 111"): STR[n]["zweck"] += "; Zubringer für die Forstwirtschaft zum Forstweg um den Steinberg"   # Simon, 1.1.2027: so gewollt
 H_ = {(h["ort"], h["name"]): A(h["x"], h["y"]) for h in K.hal["haltestellen"]}
 
 def fluesse(p):                                                  # Stücke einer Linie über Wasser: (Mitte, Länge)
@@ -210,7 +213,7 @@ SCHIFF = {  # Fährlinien: Verlauf an den Anlegern nach den Ortskarten, dazwisch
  "Personenfähre Norderhavn–Bakendorp": (np.vstack([A((21320, 17540)), lk((452, 352), (448, 336), (435, 322), (420, 312)), A((19286, 14499))]), "3 x täglich nach der Tide", ("Norderhavn, Fähranleger", "Bakendorp, Fähranleger")),
  "Seelinie 1": (np.vstack([A((17900, 23340), (18300, 22985)), lk((420, 482), (480, 472), (540, 452)), A((28100, 20300), (29500, 19640), (30150, 19560))]), "", ("Nesborg, Fähranleger", "Reetum, Nordertor")),
  "Seelinie 2": (np.vstack([A((25650, 32230), (25830, 32150), (25980, 31500), (26060, 30700)), lk((568, 605), (600, 562), (618, 511.7)), A((29000, 22200), (28800, 21600), (28840, 20900), (29080, 20480), (29700, 20150), (30150, 19590))]), "", ("Nesborg, Fähranleger", "Frederikskoog, Fähranleger")),
- "Seelinie 3": (np.vstack([A((25650, 32286), (25900, 32200), (26060, 31500), (26000, 30700)), lk((553, 612), (541, 585), (514, 560), (475, 553), (440, 545)), A((19560, 24120), (18700, 23330), (17900, 23340))]), "", ("Frederikskoog, Fähranleger", "Reetum, Nordertor"))}
+ "Seelinie 3": (np.vstack([A((25650, 32286), (25900, 32200), (26060, 31500), (26000, 30700)), A((25886, 29523), (25480, 28980), (25060, 28560), (24500, 28470), (24010, 28130), (23720, 27620), (23380, 27330), (22750, 27230), (21900, 26760), (20784, 25743), (19560, 24120), (18700, 23330), (17900, 23340))]), "", ("Frederikskoog, Fähranleger", "Reetum, Nordertor"))}
 # ============================================================ Kreisblätter ============================================================
 VB, LEI = (1889, 1889, 47237, 51252), 5400
 F_ = dict(land="#f4eedb", berg="#d6e0bf", marsch="#e6ebcf", wasser="#8fb4cf", strand="#ecd9a0", insel="#dfe6c8", ort="#d9a08a")
@@ -401,7 +404,7 @@ fuss(vb, 150, [(AB[1], "Autobahn und Rampen"), (LB[1], "Landstraße"), ("#a9bd86
 
 # ---- Knoten 2: Osteraubrücke der B 1 südlich von Nesborg
 vb = (31400, 23200, 3300, 3300); B1r = rund(B1, 170); knopf(vb, 330, "B 1 über die Osterau"); feldflur(vb, -.2, 330, 170, [B1]+[np.vstack([f, f[:1]]) for f in WASSER], 60)
-sam(WASSER, f'fill="{F_["wasser"]}" fill-rule="evenodd" stroke="#8a7c5c" stroke-width="14"', "Osterau und Nordau mit Uferböschung"); m, l = next((m, l) for n, m, l in BRUE if n == "B 1" and m[0] > 32500 and m[1] < 25500); s = lage(B1r, m)
+sam(WASSER, f'fill="{F_["wasser"]}" fill-rule="evenodd" stroke="#8a7c5c" stroke-width="14"', "Osterau und Nordau mit Uferböschung"); fahrbahn(STR["K 319"]["p"], 5.5, ("#7d766a", "#fff6d2"), "K 319, 5,5 m", False); m, l = next((m, l) for n, m, l in BRUE if n == "B 1" and m[0] > 32500 and m[1] < 25500); s = lage(B1r, m)
 q = np.vstack([[bei(B1r, x)[0] for x in np.arange(s-l/2-40, s+l/2+41, 20)]]); fahrbahn(B1r, 8, BB, "B 1, 8 m")
 zug(q, "#4d6f8a", 15, "Schatten der Brücke", ' transform="translate(9 12)" stroke-opacity=".55"'); zug(q, KON, 13, f"Osteraubrücke der B 1, {l:.0f} m über Wasser, Stahlfachwerk auf Steinpfeilern"); zug(q, BB[1], 8, "Fahrbahn der B 1")
 [zug(np.array([bei(B1r, x)[0]-quer(bei(B1r, x)[1])*9, bei(B1r, x)[0]+quer(bei(B1r, x)[1])*9]), "#7a766a", 5, "Pfeiler") for x in np.arange(s-l/2+30, s+l/2-10, 60)]

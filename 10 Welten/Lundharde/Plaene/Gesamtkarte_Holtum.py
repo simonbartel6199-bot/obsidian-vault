@@ -210,7 +210,9 @@ sam([h for h, _ in WEIDE], 'fill="#bcd394" stroke="#8d6b4a" stroke-width="1" str
 SAND, ASP = "#e4d3a0", "#b9b4a8"; RANG = sorted(S.items(), key=lambda kv: kv[1]["hb"]); farbe = lambda v: ASP if "asphalt" in v["art"] or "befestigt" in v["art"] else SAND
 for p in ALTW: zug(p, "#cdbb88", 2.2, "alter Waldweg, 2,2 m, ohne Namen", ' stroke-dasharray="14 5"')
 for z in ZUF: zug(weich(z, 1), "#d9c795", 2.6, "")
-for p in LST: zug(p, KON, 7.4, "", ' stroke-linecap="round"'); zug(p, "#e8dcae", 6, "Landstraße, Verlauf nach der Landschaftskarte", ' stroke-linecap="round"')
+WEITER = [A((10949, 37548), (11115, 38470))]                         # K 118 weiter nach Norden, wie auf der Kreiskarte
+for p in LST+WEITER: zug(p, KON, 7.4, "", ' stroke-linecap="round"'); zug(p, "#e8dcae", 6, "Landstraße, Verlauf nach der Landschaftskarte", ' stroke-linecap="round"')
+for c_, b_, t_ in ((KON, 4.7, ""), ("#e0d3a8", 3.5, "Wirtschaftsweg Buchenberg, 3,5 m")): zug(A((12300, 45716), (13222, 44993)), c_, b_, t_, ' stroke-linecap="round"')
 for n, v in RANG:
     for p in v["ast"]: zug(p, KON, 2*v["hb"]+.7, "", ' stroke-linecap="round"')
 for n, v in RANG:
