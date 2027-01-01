@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Feuerwache in 3D</title>
-<meta name="claude:search" content="3D-Modell einer Feuerwache im Beaux-Arts-Stil nach New Yorker Vorbildern zum Drehen und Aufschneiden: Haupthaus mit 12 Toren, Schlauchturm, Übungshof, Halle mit 20 Stellplätzen, Halle für Abrollbehälter, Werkstatt und Waschhalle. Obergeschoss und Erdgeschoss mit allen Räumen.">
+<meta name="claude:search" content="3D-Modell einer Feuerwache im Beaux-Arts-Stil nach New Yorker Vorbildern zum Drehen und Aufschneiden: Haupthaus mit 12 Toren, Umkleiden mit Schwarz-Weiß-Trennung, Rutschstangen, Schlauchturm, Übungshof mit Übungsturm, Halle mit 20 Stellplätzen, Halle für Abrollbehälter, Werkstatt und Waschhalle. Obergeschoss und Erdgeschoss mit allen Räumen.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
 *{box-sizing:border-box}html,body{height:100%}
@@ -43,31 +43,37 @@ const HI={tag:himmel('#5e93c4','#b9d3e2','#e4e6dc'),nacht:himmel('#0a1226','#1d2
 // ---------- Blickpunkte: Standort, Ziel, Text, Schnitt
 const b=(p,z,text,s='ganz')=>({p,z,text,s});
 const BL={
-'Von der Straße':b([-46,9,58],[1,9.5,-6],'Das Haupthaus mit zwölf Toren. Rechts verbindet der Schlauchturm das Haupthaus mit dem Werkstattgebäude.'),
-'Aus der Luft':b([-92,92,92],[2,0,-42],'Vier Gebäude um einen Übungshof: vorn das Haupthaus, hinten die Halle mit 20 Stellplätzen, links die Abrollbehälter, rechts Werkstatt, Waschhalle und Lager.'),
-'Auf dem Gehweg':b([-17,1.75,16.5],[0,8.6,0],'Der Mittelbau mit dem großen Bogen. Vorbild ist die Wache von Engine Company 33 in New York von 1898.'),
-'Großer Bogen':b([-7,12,19],[0,11.5,0],'Hinter dem Bogen liegt der Aufenthalts- und Speiseraum der Wachabteilung.'),
-'Portal links':b([-44,2,11],[-35.5,5.2,0],'Der Eingang für Besucher im linken Kopfbau. Von hier geht es in die Wache und hinauf zu den Schulungsräumen.'),
-'Schlauchturm':b([69,15,40],[45.5,18,-5],'Der Schlauchturm: unten Kalkstein, in der Mitte Backstein mit Lüftungsschlitzen, oben eine offene Bogenhalle mit Kupferkuppel.'),
-'Im Schlauchturm':b([66,18,26],[45.5,13,-5],'Der Turm aufgeschnitten: Die 20-Meter-Schläuche hängen in voller Länge, links davon führt die Treppe nach oben.','turm'),
-'Fahrzeughalle':b([-28.6,1.75,-17.3],[2,1.5,-6],'Die Halle im Haupthaus. Tore vorn und hinten: Wer vom Einsatz kommt, fährt vom Hof hinein und steht gleich richtig.'),
-'Übungshof':b([-30,13,-26],[14,1,-50],'Der Übungshof mit Löschwasserbecken, Übungsautos und Platz für Leitern am Turm.'),
-'Turm vom Hof':b([43,6,-50],[45.5,15,-10],'Zum Hof hat der Turm zwei Balkone. Am unteren wird mit der Steckleiter geübt, am oberen mit Schiebleiter und Drehleiter.'),
-'Hintere Halle':b([-24,9,-29],[2,5,-66],'Die zweite Halle gegenüber: zehn Tore, dahinter je zwei Fahrzeuge hintereinander.'),
-'In der hinteren Halle':b([-24.5,6.2,-67.6],[6,0,-86],'Blick von innen auf die zwei Reihen mit je zehn Stellplätzen.'),
-'Abrollbehälter':b([-32,6,-34],[-54,3,-45],'Die linke Halle mit zehn Abrollbehältern. Der Haken zeigt zum Tor, das Wechselladerfahrzeug setzt rückwärts davor.'),
-'Hofausfahrt':b([-46,2,-27],[-47.5,5,-1],'Zwei Durchfahrten zwischen Haupthaus und linker Halle führen aus dem Hof auf die Straße, eine hinaus und eine hinein.'),
-'Werkstatt und Waschhalle':b([32,7,-34],[52,3.5,-43],'Das rechte Gebäude: Lager mit zwei Toren, Waschhalle und drei Werkstattplätze.'),
-'In der Werkstatt':b([51.2,4.4,-40.4],[60,1,-52],'Drei Plätze: einer frei, einer mit Arbeitsgrube und einer mit Hebebühne.'),
-'Obergeschoss':b([0,52,26],[0,6,-9.5],'Links die Schulung, in der Mitte die Wachabteilung mit 23 Betten, rechts die Werkstätten.','og'),
-'Schulungsräume':b([-31,23,12],[-28,7,-8],'Zwei Schulungsräume nebeneinander, dazu Seminarraum, Lehrmittel und Foyer.','og'),
-'Wachabteilung':b([3,27,13],[3,7,-9],'Aufenthaltsraum und Küche zur Straße, Ruheräume zum Hof. An den beiden Stangen rutscht man direkt in die Halle.','og'),
-'Werkstätten oben':b([35,23,12],[31,7,-9],'Atemschutz mit getrennten Räumen für Waschen, Prüfen und Lagern, dazu Funk- und Elektrowerkstatt. Eine Tür führt in den Turm.','og'),
-'Erdgeschoss':b([0,105,38],[0,0,-46],'Alle vier Gebäude ohne Dach und Obergeschoss.','eg'),
-'Umkleiden':b([36,18,9],[35.5,0,-9],'Die Umkleiden für die Einsatzkleidung liegen direkt neben der Halle, dazwischen die Stiefelwäsche.','eg'),
-'Lager und Schlauchpflege':b([40,19,-14],[57,0,-18],'Vorn die Schlauchwäsche neben dem Turm, dahinter das Lager mit Regalen und Rollcontainern.','eg'),
-'Von oben':b([0,190,-38],[0,0,-40],'Der Lageplan von oben.')};
-const SN={ganz:'Nichts',dach:'Ohne Dach',og:'Obergeschoss',eg:'Erdgeschoss',turm:'Turm'};
+'Von der Straße':b([-46, 9, 58],[3, 9.5, -6],'Das Haupthaus mit zwölf Toren. Rechts schließen Alarmflügel, Schlauchturm und Werkstattgebäude an.'),
+'Aus der Luft':b([-92, 92, 92],[8, 0, -42],'Vier Gebäude um einen Übungshof. Neu sind der Alarmflügel, der Übungsturm im Hof und der Alarmparkplatz ganz rechts.'),
+'Auf dem Gehweg':b([-17, 1.75, 16.5],[0, 8.6, 0],'Der Mittelbau mit dem großen Bogen. Vorbild ist die Wache von Engine Company 33 in New York von 1898.'),
+'Bauschmuck':b([2, 17.5, 15],[4, 17, 0],'Über dem großen Bogen: Adler, Figuren, Trophäen aus Helm und Äxten, Girlanden und ein Fries mit Löwenköpfen.'),
+'Großer Bogen':b([-7, 12, 19],[0, 11.5, 0],'Hinter dem Bogen liegt der Aufenthalts- und Speiseraum.'),
+'Portal links':b([-44, 2, 11],[-35.5, 5.2, 0],'Der Eingang für Besucher im linken Kopfbau. Von hier geht es zur Wachzentrale und hinauf zu den Schulungsräumen.'),
+'Alarmeingang':b([51, 3, 24],[45.5, 6.5, -1],'Hier kommt die Freiwillige Feuerwehr nachts an: vom Parkplatz ebenerdig in die Umkleiden und hinter den Fahrzeugen in die Halle.'),
+'Alarmparkplatz':b([118, 42, 34],[62, 2, -24],'63 Stellplätze, so viele wie Sitze auf den zwölf Fahrzeugen vorn. Wer hier parkt, kreuzt zu Fuß keine Ausfahrt.'),
+'Schlauchturm':b([78, 15, 40],[54.5, 18, -5],'Der Schlauchturm: unten Kalkstein, in der Mitte Backstein mit Lüftungsschlitzen, oben Uhren und eine offene Bogenhalle mit Kupferkuppel.'),
+'Im Schlauchturm':b([75, 18, 26],[54.5, 13, -5],'Der Turm aufgeschnitten: Die 20-Meter-Schläuche hängen in voller Länge, links davon führt die Treppe nach oben.','turm'),
+'Fahrzeughalle':b([-28.6, 1.75, -17.3],[2, 1.5, -6],'Die Halle im Haupthaus. Tore vorn und hinten: Wer vom Einsatz kommt, fährt vom Hof hinein und steht gleich richtig.'),
+'Rutschstangen':b([-28, 2.2, -17.6],[-6, 2.5, -14],'Vier Stangen führen vom Obergeschoss hinter die Fahrzeuge. Unten liegt eine weiche Matte, oben schließt eine Tür den Schacht.'),
+'Übungshof':b([-30, 13, -26],[18, 3, -48],'Der Übungshof mit Löschwasserbecken, Übungsautos und dem neuen Übungsturm.'),
+'Übungsturm':b([4, 13, -38],[36, 11.5, -45],'Der Treppenturm zum Hochlaufen: 122 Stufen. Steckleiter an der Brüstung auf 7 m, Schiebleiter auf 12 m, unten weicher Boden.'),
+'Turm und Hof':b([57, 7, -38],[52, 13, -8],'Schlauchturm und Alarmflügel von der Hofseite.'),
+'Hintere Halle':b([-24, 9, -29],[2, 5, -66],'Die zweite Halle gegenüber: zehn Tore, dahinter je zwei Fahrzeuge hintereinander.'),
+'In der hinteren Halle':b([-24.5, 6.2, -67.6],[6, 0, -86],'Blick von innen auf die zwei Reihen mit je zehn Stellplätzen.'),
+'Abrollbehälter':b([-32, 6, -34],[-54, 3, -45],'Die linke Halle mit zehn Abrollbehältern. Der Haken zeigt zum Tor, das Wechselladerfahrzeug setzt rückwärts davor.'),
+'Hofausfahrt':b([-46, 2, -27],[-47.5, 5, -1],'Zwei Durchfahrten zwischen Haupthaus und linker Halle führen aus dem Hof auf die Straße, eine hinaus und eine hinein.'),
+'Werkstatt und Waschhalle':b([42, 7, -33],[61, 3.5, -43],'Das rechte Gebäude: Lager mit zwei Toren, Waschhalle und drei Werkstattplätze.'),
+'In der Werkstatt':b([60.2, 4.4, -40.4],[69, 1, -52],'Drei Plätze: einer frei, einer mit Arbeitsgrube und einer mit Hebebühne.'),
+'Obergeschoss':b([4, 54, 28],[4, 6, -9.5],'Links die Schulung, in der Mitte Aufenthalt, Büros und Ruheräume, rechts Atemschutz- und Funkwerkstatt.','og'),
+'Schulungsräume':b([-31, 23, 12],[-28, 7, -8],'Zwei Schulungsräume nebeneinander, dahinter Foyer, Lehrmittel und der Stabsraum für große Lagen.','og'),
+'Aufenthalt und Büros':b([3, 27, 13],[3, 7, -9],'Aufenthaltsraum und Küche zur Straße, Büros, Jugendfeuerwehr und vier Ruheräume zum Hof. Dazwischen die Schächte der Rutschstangen.','og'),
+'Werkstätten oben':b([35, 23, 12],[31, 7, -9],'Atemschutz mit Annahme auf der schwarzen und Ausgabe auf der weißen Seite, dazu Funkwerkstatt und Fitnessraum.','og'),
+'Erdgeschoss':b([10, 108, 42],[10, 0, -46],'Alle Gebäude ohne Dach und Obergeschoss.','eg'),
+'Umkleiden':b([47, 17, 7],[41, 0, -9],'Rechts die Umkleide der Herren mit 65 Doppelspinden, links die der Damen mit 18. Dahinter führt der Alarmgang in die Halle.','eg'),
+'Schwarz und Weiß':b([35, 21, -22],[35.3, 0, -12.5],'Nach dem Brand: aus der Halle in den Schwarzbereich mit Stiefelwäsche und Wäscheabwurf, durch die Dusche, sauber in die Umkleide.','eg'),
+'Lager und Schlauchpflege':b([49, 19, -16],[66, 0, -18],'Vorn die Schlauchwäsche neben dem Turm, dahinter das Lager mit Regalen und Rollcontainern.','eg'),
+'Von oben':b([12, 200, -38],[12, 0, -40],'Der Lageplan von oben.')};
+const SN={ganz:'Nichts',dach:'Ohne Dach',og:'Obergeschoss',eg:'Erdgeschoss',turm:'Schlauchturm'};
 Object.keys(BL).forEach(k=>$('bl').append(new Option(k,k)));Object.entries(SN).forEach(([k,n])=>$('sn').append(new Option(n,k)));
 let wahl='Von der Straße',schnitt='ganz',nacht=false,offen=true,namen=true,fertig=false;const gr={},mat={};
 const EBENE={og:new THREE.Plane(V(0,-1,0),9.0),eg:new THREE.Plane(V(0,-1,0),3.15),turm:new THREE.Plane(V(0,0,-1),-5.1)},innenU={value:0};
@@ -97,10 +103,10 @@ function baue(gl){gl.updateMatrixWorld(true);const L=new Map();
    N.castShadow=!m.transparent;N.receiveShadow=!m.transparent;gr[g].add(N)}}}
 // ---------- Licht
 const lampen=[];function lampe(x,y,z,f,i,d){const l=new THREE.PointLight(f,0,d,1.6);l.position.set(x,y,z);l.userData=i;S.add(l);lampen.push(l)}
-lampe(0,11,4.5,0xffd9a0,1.3,26);lampe(-22,4,6,0xffd0a0,.9,26);lampe(22,4,6,0xffd0a0,.9,26);lampe(45.5,14,7,0xffd9a0,1.2,34);lampe(0,5,-9,0xfff0d8,1.3,46);lampe(0,7,-44,0xfff0d8,1.0,60);lampe(0,6,-80,0xfff0d8,1.1,45);
+lampe(0,11,4.5,0xffd9a0,1.3,26);lampe(-22,4,6,0xffd0a0,.9,26);lampe(22,4,6,0xffd0a0,.9,26);lampe(54.5,14,7,0xffd9a0,1.2,34);lampe(0,5,-9,0xfff0d8,1.3,46);lampe(0,7,-44,0xfff0d8,1.0,60);lampe(0,6,-80,0xfff0d8,1.1,45);
 const LEUCHT={glas_warm:['#ffc983',.95],licht:['#ffedc2',1.3],licht_rot:['#ff4030',1.3],glas:['#ffd08a',.35],scheibenlicht:['#ffffff',.1],blaulicht:['#2a55ff',.5],gold:['#c89a40',.18]};
 function licht(){S.background=nacht?HI.nacht:HI.tag;S.fog.color.set(nacht?0x243454:0xc6d8e2);HL.color.set(nacht?0x7088c0:0xdcebfa);HL.groundColor.set(nacht?0x2c2830:0x9a8d78);const auf=schnitt==='og'||schnitt==='eg';HL.intensity=nacht?.5:auf?.78:.6;SO.color.set(nacht?0xa9bdf0:0xfff0d8);SO.intensity=nacht?.22:auf?.7:.95;
- SO.position.set(-95,120,90);SO.target.position.set(0,0,-38);Object.assign(SO.shadow.camera,{left:-88,right:88,top:78,bottom:-78,near:20,far:330});SO.shadow.camera.updateProjectionMatrix();
+ SO.position.set(-83,120,90);SO.target.position.set(12,0,-38);Object.assign(SO.shadow.camera,{left:-108,right:108,top:84,bottom:-84,near:20,far:360});SO.shadow.camera.updateProjectionMatrix();
  for(const l of lampen)l.intensity=nacht?l.userData:0;for(const [n,[f,i]] of Object.entries(LEUCHT))if(mat[n])mat[n].emissive=new THREE.Color(f).convertSRGBToLinear().multiplyScalar(nacht?i:n.startsWith('licht')?.35:0);R.shadowMap.needsUpdate=true}
 function zeigen(){const s=schnitt,zu=s==='ganz';if(gr.Dach)gr.Dach.visible=zu||s==='turm';if(gr.Tore)gr.Tore.visible=!offen;if(gr['Bäume'])gr['Bäume'].visible=s!=='eg';R.clippingPlanes=EBENE[s]?[EBENE[s]]:[];innenU.value=EBENE[s]?1:0;
  // Fahrzeuge sind höher als der Schnitt im Erdgeschoss; sie bleiben ganz

@@ -17,10 +17,15 @@ Auf der linken Seite braucht es eine Halle im selben Stil für ungefähr 10 Abro
 
 „Maße für Fahrzeuge sind deutsche Maße“ (Simon, 01.01.2027)
 
+„Sie kommt am Ende zum Bergsee. Wir bauen sie erstmal hier. Das ist schon richtig gut. Die Fassaden brauchen mehr Verzierungen, es wird eine Wache mit Hauptamtlichen am Tag ohne Schichten. Nachts wird die FF übernehmen.
+Baulich brauchen wir Stangen in die Fahrzeughalle, Umkleide für die FF, Schwarz-Weiß Trennung in den Kabinen, im Hof einen treppenturm zum hochlaufen und anleitern. Recherchiere mal was deutsche Wachen noch alles brauchen baulich an Räumen, wegen, was für gesetzliche Vorgaben es alles gibt etc.“ (Simon, 01.01.2027)
+
 ## Stand
+Zweite Runde vom 01.01.2027: Alarmflügel, Übungsturm, vier Rutschstangen, reichere Fassaden. Am Ende kommt die Wache in die Stadt am Bergsee, siehe [[Große Gebäude Karte Bergsee]]; gebaut wird sie vorerst hier.
+
 Fest ist, was oben in Simons Worten steht. Alles darunter ist ein Entwurf von Claude, den Simon noch nicht bestätigt hat. „Links“ und „rechts“ sind von der Straße aus gelesen.
 
-3D-Ansicht: [Feuerwache in 3D](https://claude.ai/artifact/4poVwFFXkqqf8LmGxDa9BE) (privat, nur mit Simons Konto). Dort wählt man 24 Blickpunkte, schneidet Obergeschoss, Erdgeschoss und Turm auf und schaltet Tore, Nacht und Raumnamen um.
+3D-Ansicht: [Feuerwache in 3D](https://claude.ai/artifact/4poVwFFXkqqf8LmGxDa9BE) (privat, nur mit Simons Konto). Dort wählt man 30 Blickpunkte, schneidet Obergeschoss, Erdgeschoss und Turm auf und schaltet Tore, Nacht und Raumnamen um.
 
 ![[Feuerwache Lageplan.svg]]
 
@@ -33,30 +38,41 @@ Fest ist, was oben in Simons Worten steht. Alles darunter ist ein Entwurf von Cl
 ## Gebäude *(Entwurf)*
 | Gebäude | Maß | Inhalt |
 |---|---|---|
-| Haupthaus an der Straße | 82 × 19,2 m, 12,4 m bis zum Gesims | 12 Stellplätze mit eigenem Tor zur Straße und einem zweiten zum Hof; Umkleiden, Wachzentrale, Eingangshalle |
-| Obergeschoss | 82 × 19,2 m | links Schulung, in der Mitte die Wachabteilung, rechts die Werkstätten |
-| Schlauchturm | 9 × 9 m, rund 42 m bis zur Spitze | Schläuche von 20 m hängen in voller Länge; zum Hof zwei Balkone für Leiterübungen |
+| Haupthaus an der Straße | 82 × 19,2 m, 12,4 m bis zum Gesims | 12 Stellplätze mit eigenem Tor zur Straße und einem zweiten zum Hof; links Eingang, Wachzentrale, Sanitätsraum; rechts Schwarzbereiche, Duschen, Umkleide Damen, Kleiderkammer |
+| Alarmflügel | 9 × 17,6 m, zwei Geschosse | unten Alarmeingang und Umkleide Herren, oben Seminarraum, Geräteprüfung, Florianstube |
+| Schlauchturm | 9 × 9 m, rund 42 m bis zur Spitze | Schläuche von 20 m hängen in voller Länge |
+| Übungsturm im Hof | 7,4 × 6,6 m, oberste Brüstung 22,6 m | 122 Stufen, sieben Ebenen, Anleitern auf 7 und 12 m |
 | Hintere Halle | 52 × 28,9 m | 10 Tore, dahinter je zwei Fahrzeuge, zusammen 20 Stellplätze |
-| Linke Halle | 11 × 64,8 m | 10 Abrollbehälter, jeder hinter einem eigenen Tor; vorn Heizung und Notstrom |
-| Rechtes Gebäude | 15 × 64,8 m | Schlauchpflege, Lager, Waschhalle, Werkstatt mit drei Plätzen, Ersatzteile, Meisterbüro |
+| Linke Halle | 11 × 64,8 m | 10 Abrollbehälter, jeder hinter einem eigenen Tor; vorn Notstrom, Heizung, Server und Funk |
+| Rechtes Gebäude | 15 × 64,8 m | Schlauchpflege, Lager, Waschhalle, Werkstatt mit drei Plätzen, Ersatzteile, Gefahrstofflager, Meisterbüro |
 | Übungshof | 46,8 m tief | Übungsfeld 54 × 14 m mit Wasserbecken, Übungsfeuer und Übungsautos |
+| Alarmparkplatz | rechts neben dem rechten Gebäude | 54 Stellplätze, dazu 9 vor dem Alarmeingang |
 
-Das ganze Grundstück ist 129 m breit und von der Straßenfassade bis zur Rückwand 95 m tief, dazu 14 m Vorplatz.
+Die Gebäude sind zusammen 138 m breit und 95 m tief. Das Grundstück misst mit Alarmparkplatz, Vorplatz und Mauer 159,5 × 115,4 m.
+
+## Betrieb *(Entwurf)*
+- **Tags:** Die Hauptamtlichen arbeiten ohne Schichten. Es gibt deshalb Büros, Werkstätten und Spinde, aber keine 23 Betten mehr. Geblieben sind vier Ruheräume, ein Bereitschaftsraum und ein Lager für Feldbetten, für Unwetterlagen und lange Einsätze.
+- **Nachts:** Die Freiwilligen parken rechts, gehen ebenerdig durch den Alarmeingang in die Umkleide und kommen hinter den Fahrzeugen in die Halle. Der Weg kreuzt keine Ausfahrt und keinen Schwarzbereich. Je nach Parkplatz sind es 35 bis 123 m.
+- **Umkleiden:** 65 Doppelspinde für Herren, 18 für Damen. Auf den zwölf vorderen Fahrzeugen sind 63 Sitze. Die Tagbesatzung nutzt dieselben Umkleiden, das ist eine Annahme von Claude.
+- **Schwarz-Weiß-Trennung:** Halle, Schwarzbereich mit Hand- und Stiefelwäsche und Wäscheabwurf, Dusche, Umkleide, für Herren und Damen getrennt. An der Dusche führt kein Weg vorbei. Auch der Atemschutz hat eine schwarze Annahme und eine weiße Ausgabe mit je eigenem Aufzug.
+- **Rutschstangen:** vier Stück, jede in einem eigenen Schacht mit Tür und weicher Matte, gelandet wird hinter den Fahrzeugen.
 
 ## Stil *(Entwurf)*
-- **Sockel:** heller Kalkstein mit tiefen Fugen, die Tore als Rundbogenreihe mit Schlusssteinen.
-- **Darüber:** roter Backstein mit Pilastern, Fenster mit wechselnden Dreieck- und Bogengiebeln.
-- **Mitte:** ein riesiger Bogen mit Balkon vor dem Aufenthaltsraum, darüber die Kartusche. Vorbild ist die Wache von Engine Company 33.
-- **Dach:** Mansarden aus Schiefer, Gesims und First aus grünem Kupfer.
-- **Turm:** unten Kalkstein, in der Mitte Backstein mit Lüftungsschlitzen, oben eine offene Bogenhalle mit Kupferkuppel.
-- **Hallen:** dieselben Steine, Bögen und Gesimse, nur eingeschossig.
+- **Sockel:** heller Kalkstein mit tiefen Fugen, die Tore als Rundbogenreihe mit Löwenköpfen als Schlusssteinen.
+- **Darüber:** roter Backstein mit Pilastern und Blattkapitellen, Fenster mit wechselnden Dreieck- und Bogengiebeln, dazwischen Gehänge aus Helm, Äxten und Schlauch.
+- **Gesims:** umlaufender Fries mit Girlanden und Rosetten, darüber Balustraden mit Vasen.
+- **Mitte:** ein riesiger Bogen mit Balkon vor dem Aufenthaltsraum, darüber Kartusche, zwei Figuren und ein Adler. Vorbild ist die Wache von Engine Company 33.
+- **Dach:** Mansarden aus Schiefer, Gesims und Firstkamm aus grünem Kupfer.
+- **Schlauchturm:** unten Kalkstein, in der Mitte Backstein mit Lüftungsschlitzen und vier Uhren, oben eine offene Bogenhalle mit Kupferkuppel.
+- **Hallen und Übungsturm:** dieselben Steine, Bögen und Gesimse.
 
 ## Obergeschoss *(Entwurf)*
 | Bereich | Räume |
 |---|---|
-| Wachabteilung | 22 Ruheräume und der Raum der Wachleitung, zusammen 23 Betten; Aufenthalts- und Speiseraum 140 m², Küche, Fitnessraum, Duschen, Spinde, zwei Rutschstangen in die Halle |
-| Schulung | zwei Schulungsräume (91 und 88 m²), Seminarraum, Lehrmittel, Foyer mit eigener Treppe und Aufzug vom Eingang |
-| Werkstätten | Atemschutz mit getrennten Räumen zum Waschen, Prüfen und Lagern, Kompressor; Funk- und Elektrowerkstatt; Tür in den Turm |
+| Schulung (links) | zwei Schulungsräume (91 und 88 m²), Foyer, Lehrmittel, Stabsraum 55 m² |
+| Mitte | Aufenthalts- und Speiseraum 140 m², Küche, Wachleitung, Wehrführung der Freiwilligen, drei Büros, Gesprächsraum, Jugendfeuerwehr, vier Ruheräume, Bereitschaftsraum, Duschen, Spinde, Wäsche, Archiv, Fitnessraum |
+| Werkstätten (rechts) | Atemschutz: schwarze Annahme, Waschen, Prüfen, Lagern, Kompressor; Funkwerkstatt |
+| Alarmflügel | Seminarraum, Geräteprüfung, Florianstube; Tür in den Schlauchturm |
 
 ## Fahrzeuge *(Entwurf)*
 Die Längen, Breiten und Höhen sind Richtwerte nach den deutschen Normen, beim Wechsellader die Maße eines hessischen Fahrzeugs. Welche Fahrzeuge wo stehen, ist ein Vorschlag.
@@ -79,17 +95,61 @@ Jeder Stellplatz misst 4,5 × 12,5 m, die Tore 4,0 × 4,5 m. Das ist Größe 3 n
 ## Nachgerechnet
 `python3 feuerwache.py --pruefen` prüft Stellplätze, Tore, Räume, Türen und den Turm und fährt jede Fahrt über den Hof Stück für Stück ab. Ergebnis am 01.01.2027: 0 Fehler.
 
+- Umkleiden: 1,7 m² je Spind bei den Herren, 2,4 m² bei den Damen; empfohlen sind 1,2 m².
+- Alarmweg: ohne Stufe, schmalste Tür 1,4 m, Flure über 1,8 m breit.
+- Alarmparkplatz: 63 Stellplätze für 63 Sitze.
+- Übungsturm: 23 m² je Ebene neben der Treppe, nötig sind 3,5 m². Auch die oberste Brüstung liegt noch in Reichweite der DLK 23/12.
 - Alle 20 Fahrzeuge der hinteren Halle kommen ohne Rangieren zur Straße, auch die Drehleiter.
 - Alle 12 Fahrzeuge des Haupthauses können von hinten einfahren und stehen dann gleich richtig.
 - Waschhalle und Werkstatt sind auch mit der 11 m langen Drehleiter zu erreichen.
 - Alle 10 Behälter lassen sich abholen. An den drei vordersten Toren muss der Wechsellader dafür im Hof wenden und übers freie Pflaster eine Schleife fahren. Dort stehen deshalb Pritsche, Mulde und Logistik.
+
+## Was deutsche Wachen brauchen
+Recherche vom 01.01.2027. Ein eigenes Gesetz nur für Feuerwehrhäuser ist dabei nicht aufgetaucht; die Regeln kommen aus mehreren Richtungen.
+
+| Verbindlichkeit | Regelwerk | Was es für die Wache heißt |
+|---|---|---|
+| Pflicht | Bauordnung des Landes | Baugenehmigung, Brandschutz, Rettungswege, Barrierefreiheit |
+| Pflicht | Unfallverhütungsvorschrift „Feuerwehren“ (DGUV Vorschrift 49) | sichere Wege und Räume für die Freiwilligen |
+| Pflicht | Arbeitsstättenverordnung | gilt für die Hauptamtlichen: Pausenraum, Sanitärräume, Lüftung, Licht. Die Technischen Regeln dazu (ASR) sagen, wie man sie erfüllt |
+| Pflicht | Betriebssicherheits- und Gefahrstoffverordnung | Kompressor, Hebebühne, Gefahrstofflager; Dieselabgase an der Quelle absaugen (TRGS 554) |
+| Pflicht | Lärmschutz (TA Lärm) | Übungen, Parkplatz und Technik müssen die Grenzwerte einhalten; für Einsätze mit Martinshorn gelten sie nicht |
+| Norm | DIN 14092-1, -3 und -7 | Stellplätze, Tore, Raumprogramm, Türme, Werkstätten. Die Norm selbst ist kein Gesetz, wird aber bei Planung und Förderung meist zugrunde gelegt |
+| Empfehlung | DGUV Information 205-008, Musterfeuerwehrhäuser der Länder | Alarmwege, Schwarz-Weiß-Trennung, Parkplätze, Maße für Umkleiden |
+
+**Räume**
+- **Umkleiden:** getrennt für Frauen und Männer, 1,2 m² je Person, ebenerdig neben der Halle.
+- **Hygiene:** Schwarzbereich mit Stiefelwäsche, Wäscheabwurf, Duschen zwischen Schwarz und Weiß.
+- **Werkstätten:** Atemschutz mit schwarzer und weißer Seite, Geräteprüfung, Schlauchpflege, Kleiderkammer.
+- **Dienst:** Wachzentrale, Stabsraum, Büros für Leitung und Gerätewarte, Schulung mit Lehrmittellager, Jugendfeuerwehr, Bereitschaftsraum, Küche.
+- **Technik:** Notstrom, unterbrechungsfreie Versorgung für Funk und Server, Heizung, Putzmittel, Gefahrstoffe.
+- **Besucher:** barrierefreies WC und barrierefreier Stellplatz.
+
+Alle diese Räume sind im Entwurf enthalten.
+
+**Wege und Flächen**
+- Wer alarmiert ankommt, darf nicht vor ausrückenden Fahrzeugen laufen und keine Treppe steigen müssen. Türen im Alarmweg mindestens 1,2 m, Flure 1,8 m.
+- Parkplätze: die neue Norm von 2024 nennt mindestens 9, früher galt ein Platz je Sitz. Der Entwurf hält die strengere Zahl ein.
+- Übungsfläche mindestens 250 m² mit Hydrant und Licht.
+- Bei Stromausfall soll die Wache weiterlaufen und Anlaufstelle für die Bevölkerung sein. Empfohlen werden dafür auch Zaun, abschließbare Tore und einbruchhemmende Türen.
+
+**Übungsturm**
+- Je Ebene mindestens 3,5 m², Brüstung 1 m, ab 12 m Höhe 1,1 m.
+- Anleitern mit der Steckleiter bis 7 m, mit der Schiebleiter bis 12 m; zwei Anschlagpunkte je Ebene, weicher Boden, runde Kanten.
+
+**Rutschstangen**
+- Eine deutsche Regel nur für Rutschstangen fand sich nicht. Hersteller nennen 50 cm Abstand zur Schachtkante, Rückenschutz ab 3 m Fallhöhe, Brandschutztüren am Schacht und eine federnde Matte. Eine Einweisung ist Pflicht.
+
+**Zeiten**
+- Freiwillige brauchen vom Alarm bis zur Ausfahrt länger als eine Wachbesatzung. Hessen rechnet mit 5 Minuten. Eine Messung in 15 Gemeinden (2021) ergab im Mittel 6 Minuten, in der Arbeitszeit 7.
 
 ## Grenzen
 - In der hinteren Halle versperrt die vordere Reihe der hinteren den Weg. Hinten gehören Reservefahrzeuge hin.
 - Aus dem Hof führt nur das Tor links zur Straße. Ist es blockiert, geht es zur Not durch die Haupthalle.
 - Gerechnet ist mit einem äußeren Kurvenradius von 10,5 m (DIN 14090), bei Wagen bis 6,5 m Länge mit 7,5 m. Radstände und Überhänge sind übliche Werte, keine Herstellerangaben. Für die Drehleiter fand sich kein belegter Wendekreis.
 - Tragwerk, Brandschutz, Schallschutz und Kosten sind nicht gerechnet.
-- Parkplätze, Notstrom und Heizung stehen nicht in Simons Worten; Claude hat sie ergänzt, weil eine Wache sie braucht.
+- Die DIN-Normen sind kostenpflichtig und wurden nicht selbst gelesen. Ihre Werte stammen aus den verlinkten Schriften von Unfallversicherung, Ländern und Herstellern.
+- Vom hintersten Parkplatz sind es 123 m bis zu den Fahrzeugen. Wer spät kommt, läuft weit.
 
 ## Reale Vorbilder
 - **Engine Company 33, 44 Great Jones Street (1898, Flagg & Chambers):** französischer Beaux-Arts, Sockel mit tiefen Fugen, großer Bogen über mehrere Geschosse, Kartusche, kräftiges Metallgesims. [Denkmalbericht](https://s-media.nyc.gov/agencies/lpc/lp/0468.pdf)
@@ -97,6 +157,15 @@ Jeder Stellplatz misst 4,5 × 12,5 m, die Tore 4,0 × 4,5 m. Das ist Größe 3 n
 - **Engine Company 23 (1905 bis 1906, Alexander H. Stevens):** Kalkstein und roter Backstein. [Denkmalbericht](https://s-media.nyc.gov/agencies/lpc/lp/1563.pdf)
 - **Engine Company 39 und Ladder Company 16:** hatte früher einen Turm von rund 150 Fuß (46 m). [Denkmalbericht](https://s-media.nyc.gov/agencies/lpc/lp/1988.pdf)
 - **Engine Company 305:** Wache mit Schlauchturm. [Denkmalbericht](https://s-media.nyc.gov/agencies/lpc/lp/2522.pdf)
+
+### Quellen für Räume und Vorschriften
+- Regelwerke, Alarmwege, Umkleiden, Turm: [DGUV Information 205-008](https://publikationen.dguv.de/widgets/pdf/download/article/1262)
+- Raumprogramm, neue Norm von 2024: [Musterfeuerwehrhaus Hessen](https://innen.hessen.de/sites/innen.hessen.de/files/2026-01/handlungsempfehlung_musterfeuerwehrhaus_hessen_112025.pdf), [Fachempfehlung Brandenburg](https://mik.brandenburg.de/sixcms/media.php/9/07_10_Fachempfehlung_MFwH_web.pdf)
+- Übungsturm: [Sichere Feuerwehr](https://www.sichere-feuerwehr.de/feuerwehr/feuerwehrhaus/feuerwehrtuerme-schlauchtuerme-uebungstuerme), [Beispiel nach DIN 14092-3:2024](https://www.koechlingtreppen.de/leistungen/feuerwehr-uebungsturm)
+- Schwarz-Weiß-Trennung: [Infoblatt Hygiene](https://www.hfuknord.de/hfuk-wAssets/docs/Infoblatt-Hygiene_final.pdf); Abgase: [DGUV FBFHB-027](https://publikationen.dguv.de/widgets/pdf/download/article/3937)
+- Rutschstangen: [Wikipedia](https://de.wikipedia.org/wiki/Rutschstange), [Hersteller](https://www.sprungschacht-anlagen.de/unsere-produkte/)
+- Ausrückzeit: [Hinweise zur Bedarfsplanung Hessen, S. 8](https://www.feuerwehr-hessen.de/medias/pdf-downloads/bedarfsplanung-2015-06-11.pdf), [Messung in 15 Gemeinden](https://reposit.haw-hamburg.de/bitstream/20.500.12738/16623/1/BA_Untersuchung_Einflussfaktoren_Ausr%C3%BCckzeiten_Freiwilligen_Feuerwehren.pdf)
+- Lärm: [Gutachten Feuerwache Bargteheide](https://www.bargteheide.de/media/custom/2971_972_1.PDF)
 
 ### Quellen für die Maße
 - Stellplätze, Tore, Vorplatz, Umkleiden, Übungshof: [DGUV zu DIN 14092-1](https://publikationen.dguv.de/widgets/pdf/download/article/1262), [Musterfeuerwehrhaus Hessen](https://innen.hessen.de/sites/innen.hessen.de/files/2026-01/handlungsempfehlung_musterfeuerwehrhaus_hessen_112025.pdf)
@@ -111,7 +180,9 @@ Alles liegt in `20 Ideen/Gebäude/Feuerwache Modell/` und braucht nur Python 3, 
 |---|---|
 | `feuerwache.py` | baut alles neu: Modell, Pläne und 3D-Ansicht |
 | `raeume.py` | alle Maße, Räume, Türen und die Belegung; hier ändert man den Entwurf |
-| `bauteile.py`, `einrichtung.py` | Bauschmuck und Dächer; Fahrzeuge, Behälter und Möbel |
+| `bauteile.py`, `schmuck.py` | Wände, Bögen und Dächer; Girlanden, Löwen, Figuren |
+| `anbau.py` | Alarmflügel, Übungsturm, Rutschstangen, Alarmparkplatz |
+| `einrichtung.py` | Fahrzeuge, Behälter und Möbel |
 | `plaene.py` | Lageplan, Grundrisse und Schnitte, aus dem 3D-Modell geschnitten |
 | `pruefung.py` | rechnet Stellplätze, Räume und Fahrwege nach |
 | `Feuerwache.glb` | das 3D-Modell für andere Programme |
@@ -119,5 +190,6 @@ Alles liegt in `20 Ideen/Gebäude/Feuerwache Modell/` und braucht nur Python 3, 
 Die fertige Ansicht `Feuerwache_3D.html` entsteht beim Lauf und wird nicht mit abgelegt.
 
 ## Offene Fragen
-- Wo steht die Wache: für sich allein, oder in einer Stadt wie der auf der Karte mit Bergsee?
+- Ist die Wachzentrale nachts besetzt, oder alarmiert eine Leitstelle von außen?
+- Wie viele Hauptamtliche sind tags da, und wie viele Freiwillige hat die Wehr? Gerechnet ist mit 83 Spinden.
 - Wie heißt sie, und welche Nummer oder welches Wappen kommt in die Kartusche? Im Entwurf steht nur „Feuerwache“ mit gekreuzten Äxten.

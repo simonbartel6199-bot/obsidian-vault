@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Feuerwache im Beaux-Arts-Stil nach New Yorker Vorbildern, mit Übungshof und vier Gebäuden.
+"""Feuerwache im Beaux-Arts-Stil nach New Yorker Vorbildern, mit Übungshof, Übungsturm und vier Gebäuden.
 
 Dieses Skript ist die Quelle der Wache. Es braucht nur Python 3, keine Pakete.
     python3 feuerwache.py            baut Feuerwache.glb, die Pläne und Feuerwache_3D.html
-    python3 feuerwache.py --pruefen  rechnet Stellplätze, Räume, Türen, Fahrwege und Schlauchturm nach
+    python3 feuerwache.py --pruefen  rechnet Stellplätze, Räume, Türen, Alarmwege, Fahrwege und Türme nach
 
-raeume.py: Maße, Räume, Türen, Fahrzeuge. bauteile.py: Wände, Bögen, Bauschmuck. einrichtung.py: Fahrzeuge und Möbel. plaene.py: Lageplan, Grundrisse, Schnitt. pruefung.py: Nachrechnen.
+raeume.py: Maße, Räume, Türen, Fahrzeuge. bauteile.py: Wände, Bögen, Dächer. schmuck.py: Girlanden, Löwen, Figuren. anbau.py: Alarmflügel, Übungsturm, Rutschstangen, Alarmparkplatz. einrichtung.py: Fahrzeuge und Möbel. plaene.py: Lageplan, Grundrisse, Schnitt. pruefung.py: Nachrechnen.
 """
 import base64, gzip, json, math, random, struct, sys
 from pathlib import Path
 
-import einrichtung, raeume as r
+import anbau, einrichtung, raeume as r, schmuck
 from bauteile import *
 from raeume import EG, TRAUFE, WAND, HAUPT, TURM, RECHTS, LINKS, HINTEN, HALLE_H, KOPF, HAUPT_TORE, HINTEN_TORE, AB_TORE, RECHTS_TORE, TOR, TOR_AB
 
@@ -23,7 +23,7 @@ FARBEN = dict(
     weiss=(.94, .93, .90), glas=(.55, .70, .76, .30), glas_warm=(.33, .42, .48), glas_dunkel=(.12, .17, .21), glas_hell=(.75, .88, .92, .25), licht=(1.0, .93, .76), licht_rot=(.95, .22, .14), putz=(.90, .87, .80), innenwand=(.93, .91, .86), decke=(.88, .87, .83), stahl=(.74, .77, .79), stahl_grau=(.42, .45, .48),
     hallenboden=(.63, .65, .66), stein_boden=(.72, .68, .60), parkett=(.66, .48, .31), fliesen=(.80, .84, .85), gummi=(.24, .28, .31), linie=(.95, .95, .92), linie_gelb=(.93, .74, .15), pflaster=(.58, .55, .50), hof=(.52, .52, .50), asphalt=(.25, .26, .28), gehweg=(.69, .67, .62), uebung=(.45, .47, .47), rasen=(.36, .49, .26), wasser=(.25, .45, .55),
     fahrzeug_rot=(.78, .06, .05), fahrzeug_weiss=(.93, .93, .92), fahrzeug_gelb=(.95, .79, .12), scheibe=(.10, .14, .18), scheibenlicht=(.95, .96, .92), blaulicht=(.10, .30, .95), alu=(.76, .78, .80), alu_dunkel=(.55, .57, .60), schwarz=(.09, .10, .11), reifen=(.07, .07, .08), felge=(.72, .73, .75),
-    holz=(.62, .44, .27), holz_dunkel=(.30, .19, .12), stoff_weiss=(.93, .93, .91), stoff_blau=(.17, .30, .47), stoff_rot=(.60, .14, .12), leder=(.35, .17, .11), karton=(.72, .57, .38), keramik=(.95, .95, .94), spiegel=(.72, .82, .86), schlauch=(.90, .87, .76), grube=(.10, .10, .11), wrack=(.45, .50, .48),
+    holz=(.62, .44, .27), holz_dunkel=(.30, .19, .12), stoff_weiss=(.93, .93, .91), stoff_blau=(.17, .30, .47), stoff_rot=(.60, .14, .12), leder=(.35, .17, .11), karton=(.72, .57, .38), keramik=(.95, .95, .94), spiegel=(.72, .82, .86), schlauch=(.90, .87, .76), grube=(.10, .10, .11), wrack=(.45, .50, .48), fallschutz=(.62, .27, .20),
     einsatz=(.12, .14, .20), helm=(.90, .88, .62), hemd=(.16, .24, .40), hose=(.13, .15, .20), haut=(.80, .60, .46), stamm=(.33, .25, .18), laub=(.27, .42, .20), laub_hell=(.35, .50, .25), auto_a=(.18, .23, .32), auto_b=(.62, .64, .65), auto_c=(.35, .12, .12))
 
 
@@ -48,8 +48,10 @@ def fluegel(seite_, x0, x1, tore, nr0=None, vorn=True):
         for p, q in zip(grenzen[::2], grenzen[1::2]): kasten("granit", p, q, 0, .5, -.01, .12)
         for i, u in enumerate(m): tor(u, nr=(nr0 + i if nr0 else None)); [poller(u + s * 2.28, .5) for s in (-1, 1)]
         if vorn: [setze("Wandlaterne", u + 2.5, 3.0, .08) for u in m[:-1]]
-        kasten(K, a, b, EG - .5, EG - .2, -.01, .2); kasten(K, a, b, EG - .2, EG, -.01, .34)
+        kasten(K, a, b, EG - .5, EG - .2, -.01, .2); kasten(K, a, b, EG - .2, EG, -.01, .34); schmuck.maeander(a, b, EG - .5, .2)
+        for u in [u + 2.5 for u in m[:-1]]: setze("Zwickel", u, 5.35, .06)
         oe = [(u + s * 1.25, 1.15, EG + .75, EG + 3.6, 0) for u in m for s in (-1, 1)]; wand(Z, a, b, EG, TRAUFE, oe)
+        for u in m: setze("Trophäe", u, EG + 2.25)
         for i, u in enumerate(m): setze("Fensterpaar" if i % 2 == 0 and vorn else "Fensterpaar rund" if vorn else "Fensterpaar schlicht", u, EG)
         for u in [a + .36] + [u + 2.5 for u in m[:-1]] + [b - .36]: pilaster(K, u, EG, TRAUFE)
         for u in [u + 2.5 for u in m[:-1]]: kasten(K, u - .5, u + .5, .5, .8, -.01, .12)
@@ -77,6 +79,13 @@ def risalit():
             kasten("weiss", u - 1.45, u + 1.45, 9.1, 9.2, -.93, -.72); prisma("gold", [(u + .28 * math.cos(q), 10.48 + .22 * math.sin(q)) for q in (2 * math.pi * k / 12 for k in range(12))], -.72, -.66)
         prisma(K, [(-3.5, 10.85), (3.5, 10.85), (0, 12.1)], -.9, -.6); [stab(K, (s * 3.6, 10.88, -.55), (0, 12.18, -.55), .2, .4) for s in (-1, 1)]; kartusche(0, 11.35, .32, -.55)
         for h in (11.6, 12.9, 14.1): w = math.sqrt(max(0, ((6.65 ** 2 + 4.6 ** 2) / 9.2) ** 2 - (h - (10.3 + 4.6 - (6.65 ** 2 + 4.6 ** 2) / 9.2)) ** 2)); kasten("weiss", -w, w, h - .04, h + .04, -.93, -.75)
+        # Schmuck am großen Bogen: Perlstab außen, Rosetten in der Kehle, Trophäen in den Zwickeln, Zwickelschilder zwischen den Toren
+        q = bogen((0, 14.0, EG + .3, 10.3, 4.9), 44, .87); [schmuck.scheibe_("laub_stein", u, y, .13, .0, .16, 7) for u, y in q]; q = bogen((0, 13.66, 0, 10.3, 4.75), 18); [setze("Rosette", u, y, -.3, sx=.85) for u, y in q[1:-1]]
+        for s in (-1, 1):
+            setze("Trophäe", s * 8.32, 12.2, .0, sx=1.05); setze("Trophäe", s * 8.3, 8.9, .0, sx=.9); ranke = schmuck.ranke; ranke(s * 6.9, 15.75, 1.0, s, .0); setze("Löwe", s * 9.3, EG - 1.0, .07, sx=.9)
+            for h in (7.4, 8.4, 9.4): setze("Rosette", s * 6.83, h, -.3, sx=.7)
+        for u in (-5, 0, 5): setze("Zwickel", u, 5.35, .06)
+        schmuck.maeander(x0, x1, EG - .5, .2)
         # Balkon auf Konsolen
         kasten(K, -7.6, 7.6, EG, EG + .22, 0, 1.15); gitter(-7.5, 7.5, EG + .22, 1.05, 1.0)
         for s in (-1, 1): kasten("eisen", s * 7.5 - .03, s * 7.5 + .03, EG + 1.17, EG + 1.22, .1, 1.08); [kasten("eisen", s * 7.5 - .012, s * 7.5 + .012, EG + .22, EG + 1.2, d, d + .024) for d in (.2, .4, .6, .8)]
@@ -84,7 +93,7 @@ def risalit():
         kartusche(0, 15.9, 1.02, .42); schlussstein(K, 0, 15.1, .5, 1.1, .6)
         for s in (-1, 1): kartusche(s * 8.35, 15.15, .48, .1, schild=K); pilaster(K, s * 9.3, EG, H, 1.05, .26)
         kasten(K, -9.9, 9.9, H + 1.5, H + 3.0, -.7, -.3)
-        wand(K, -9.9, 9.9, H + .2, H + 1.05, (), -.3, .1); schrift("bronze", "FEUERWACHE", 0, H + .34, .58, .13)
+        wand(K, -9.9, 9.9, H + .2, H + 1.05, (), -.3, .1); schrift("bronze", "FEUERWACHE", 0, H + .22, .54, .13)
     R2 = (x0, x1, HAUPT[2], HAUPT[3] + v)
     for s in "WO":                           # Seiten über den Flügeldächern
         a, b = spanne(R2, s)
@@ -97,11 +106,15 @@ def risalit():
         oe = [(u + s * 1.25, 1.15, EG + .75, EG + 3.6, 0) for u in m for s in (-1, 1)]; wand(Z, x0, x1, EG, TRAUFE + 1.2, oe); wand(Z, x0, x1, TRAUFE + 1.2, H, [(u, 1.6, 13.9, 14.7, .8) for u in m])
         for u in m: setze("Fensterpaar schlicht", u, EG); o = (u, 1.6, 13.9, 14.7, .8); gewaende(K, o, .3, .14, 11, True); fensterglas(o, 2, 1); kasten(K, u - 1.15, u + 1.15, 13.7, 13.9, -.02, .2)
         for u in (-9.4, -5, 0, 5, 9.4): pilaster(K, u, EG, H)
+        for u in m: setze("Trophäe", u, EG + 2.25); setze("Girlande", u, 13.3, 0, sx=1.1)
+        for u in (-5, 0, 5): setze("Zwickel", u, 5.35, .06)
+        schmuck.maeander(x0, x1, EG - .5, .2)
         kasten(K, x0, x1, TRAUFE + .75, TRAUFE + 1.0, -.01, .2)
-    kranzgesims(R2, H, hoch=1.5)
+    kranzgesims(R2, H, hoch=1.5, frei=5.4)
     with gruppe("Dach"):
         kasten("decke", x0 + .1, x1 - .1, H - .3, H, HAUPT[2] + .1, HAUPT[3] + .4); balustrade(R2, H + 1.5, .5, ohne="N")
-        with seite(R2, "S"): wand(K, -4.6, 4.6, H + 1.5, H + 2.9, (), -.9, -.15); prisma(K, [(-4.9, H + 2.9), (4.9, H + 2.9), (0, H + 4.5)], -.9, -.1); [stab(K, (s * 5.0, H + 2.95, -.4), (0, H + 4.6, -.4), .26, 1.1) for s in (-1, 1)]; kartusche(0, H + 2.65, .85, -.1)
+        with seite(R2, "S"): wand(K, -4.6, 4.6, H + 1.5, H + 2.9, (), -.9, -.15); prisma(K, [(-4.9, H + 2.9), (4.9, H + 2.9), (0, H + 4.5)], -.9, -.1); [stab(K, (s * 5.0, H + 2.95, -.4), (0, H + 4.6, -.4), .26, 1.1) for s in (-1, 1)]; kartusche(0, H + 2.65, .85, -.1); [schmuck.ranke(s * u, H + 1.62, g_, s, -.15) for u, g_ in ((1.05, 1.2), (2.7, .95)) for s in (-1, 1)]; setze("Adler", 0, H + 4.55, -.5)
+        for s in (-1, 1): kasten(K, s * 7.9 - .55, s * 7.9 + .55, H + 1.5, H + 2.9, -1.0, .0); kasten(K, s * 7.9 - .65, s * 7.9 + .65, H + 2.78, H + 2.95, -1.1, .1); setze("Löwe", s * 7.9, H + 2.2, 0, sx=.9); setze("Figur", s * 7.9, H + 2.95, -.5, s * 8)
         for s in (-1, 1):
             with lage(s * 4.9, HAUPT[3] + .4, 0, H + 2.9): dreh("kupfer", [(.3, 0), (.14, .2), (.42, .7), (.38, .95), (.12, 1.15), (.2, 1.3), (.03, 1.9)], n=10)
         i = mansarde((x0 + .4, x1 - .4, HAUPT[2] + .3, HAUPT[3] - .4), H + 1.45, 3.9, 1.7, 1.2)
@@ -126,18 +139,18 @@ def kopfbau(x0, x1, s):
         B = (m, 4.4, EG + .75, EG + 2.9, 2.2); wand(Z, x0, x1, EG, H, [B], -WAND - v, 0, 18); gewaende(K, B, .5, .16, 17, True); fensterglas(B, 4, 2, -.35); schlussstein(K, m, EG + 5.0, .85, .6, .42)
         for q in (-.55, .55): kasten(K, m + q * 2 - .11, m + q * 2 + .11, EG + .75, EG + 2.9, -.5, -.15)
         kasten(K, m - 2.3, m + 2.3, EG + 2.8, EG + 3.0, -.45, -.1); kasten(K, m - 3.0, m + 3.0, EG, EG + .2, 0, .95); gitter(m - 2.9, m + 2.9, EG + .2, .85, .95); [laengs(K, [(EG - .8, 0), (EG - .5, .3), (EG, .8), (EG, 0)], m + q - .15, m + q + .15) for q in (-2.6, -.9, .9, 2.6)]
-        kartusche(m, EG + 6.1, .42, .2, schild=K)
+        kartusche(m, EG + 6.1, .42, .2, schild=K); [(setze("Trophäe", m + q * 3.13, EG + 1.95, 0, sx=.88), schmuck.ranke(m + q * 2.0, EG + 5.2, 1.0, q, 0), setze("Löwe", m + q * 5.0, EG - 1.0, .07, sx=.8)) for q in (-1, 1)]; schmuck.maeander(x0, x1, EG - .5, .2)
         for q in (-1, 1): ecksteine(m + q * (x1 - x0) / 2, -q, EG, H); pilaster(K, m + q * 3.9, EG, H, .7)
     with seite(R_, "N"):
         M = u_von("N", m); o = [(M + q * 3.4, 1.4, 1.1, 3.7, .35) for q in (-1, 0, 1)]; wand(K, -x1, -x0, 0, EG, o, -WAND - .3, 0); quaderung(K, -x1, -x0, .5, EG - .55, o, rand=.28); kasten("granit", -x1, -x0, 0, .5, -.01, .12); [setze("Fenster EG", M + q * 3.4) for q in (-1, 0, 1)]
-        kasten(K, -x1, -x0, EG - .5, EG - .2, -.01, .2); kasten(K, -x1, -x0, EG - .2, EG, -.01, .34); oe = [(M + q * 2.5 + p * 1.25, 1.15, EG + .75, EG + 3.6, 0) for q in (-1, 1) for p in (-1, 1)]; wand(Z, -x1, -x0, EG, H, oe, -WAND - .3, 0); [setze("Fensterpaar schlicht", M + q * 2.5, EG) for q in (-1, 1)]; [ecksteine(M + q * (x1 - x0) / 2, -q, EG, H) for q in (-1, 1)]; pilaster(K, M, EG, H)
+        kasten(K, -x1, -x0, EG - .5, EG - .2, -.01, .2); kasten(K, -x1, -x0, EG - .2, EG, -.01, .34); oe = [(M + q * 2.5 + p * 1.25, 1.15, EG + .75, EG + 3.6, 0) for q in (-1, 1) for p in (-1, 1)]; wand(Z, -x1, -x0, EG, H, oe, -WAND - .3, 0); [setze("Fensterpaar schlicht", M + q * 2.5, EG) for q in (-1, 1)]; [ecksteine(M + q * (x1 - x0) / 2, -q, EG, H) for q in (-1, 1)]; pilaster(K, M, EG, H); [setze("Trophäe", M + p * 2.5, EG + 2.25) for p in (-1, 1)]; schmuck.maeander(-x1, -x0, EG - .5, .2)
     q = "W" if s < 0 else "O"; a, b = spanne(R_, q); a += WAND + (.3 if s > 0 else .3); b -= WAND + v
     with seite(R_, q):
         if s < 0:
             o = [(u, 1.4, 1.1, 3.7, .35) for u in (-15.8, -4)]; wand(K, a, b, 0, EG, o); quaderung(K, a, b, .5, EG - .55, o, rand=.28); kasten("granit", a, b, 0, .5, -.01, .12); [setze("Fenster EG", u) for u in (-15.8, -4)]; oe = [(u + p * 1.25, 1.15, EG + .75, EG + 3.6, 0) for u in (-15.9, -10, -4.1) for p in (-1, 1)]; wand(Z, a, b, EG, H, oe); [setze("Fensterpaar", u, EG) for u in (-15.9, -10, -4.1)]; [pilaster(K, u, EG, H) for u in (-13, -7)]
-        else:                                 # an den Turm gebaut: Durchgänge auf beiden Geschossen
-            o = [(8.3, 1.4, 0, 2.3, 0), (15.8, 1.4, 1.1, 3.7, .35)]; wand(K, a, b, 0, EG, o); quaderung(K, 9.7, b, .5, EG - .55, o, rand=.28); setze("Fenster EG", 15.8); oe = [(8.3, 1.4, EG, EG + 2.3, 0)] + [(15.9 + p * 1.25, 1.15, EG + .75, EG + 3.6, 0) for p in (-1, 1)]; wand(Z, a, b, EG, H, oe); setze("Fensterpaar", 15.9, EG); pilaster(K, 13, EG, H)
-        kasten(K, a if s < 0 else 9.7, b, EG - .5, EG - .2, -.01, .2); kasten(K, a if s < 0 else 9.7, b, EG - .2, EG, -.01, .34); [ecksteine(e, p, EG, H) for e, p in ((a - WAND - .3, 1), (b + WAND + v, -1))]
+            kasten(K, a, b, EG - .5, EG - .2, -.01, .2); kasten(K, a, b, EG - .2, EG, -.01, .34); schmuck.maeander(a, b, EG - .5, .2); [ecksteine(e, p, EG, H) for e, p in ((a - WAND - .3, 1), (b + WAND + v, -1))]; [setze("Trophäe", u, EG + 2.25) for u in (-15.9, -10, -4.1)]
+        else:                                 # hier schließt der Alarmflügel an: nur Türen
+            wand(Z, a, b, 0, EG, [(-z, br, 0, 2.3, 0) for g, x, z, w, br in r.T if g == 0 and x == 41]); wand(Z, a, b, EG, H, [(-z, br, EG, EG + 2.3, 0) for g, x, z, w, br in r.T if g == 1 and x == 41]); ecksteine(a - WAND - .3, 1, EG, H); ecksteine(b + WAND + v, -1, EG, H)
     p = "O" if s < 0 else "W"; a, b = spanne(R_, p)
     with seite(R_, p): wand(Z, a + WAND + .3, b - WAND - .3, EG + 4.4, H, (), -WAND, 0)       # über dem Flügel
     kranzgesims(R_, H, hoch=1.35)
@@ -148,12 +161,6 @@ def kopfbau(x0, x1, s):
         for x in (i[0] + .2, i[1] - .2):
             for z in (i[2] + .2, i[3] - .2):
                 with lage(x, z, 0, H + 6.4): dreh("kupfer", [(.2, 0), (.1, .15), (.26, .45), (.1, .8), (.02, 1.4)], n=8)
-
-
-def ecksteine(u, s, y0, y1, f=K):
-    """Eckquader, abwechselnd lang und kurz. s zeigt zur Wandmitte."""
-    n = round((y1 - y0) / .48); h = (y1 - y0) / n
-    for i in range(n): kasten(f, u, u + s * (.95 if i % 2 else .62), y0 + i * h, y0 + (i + 1) * h - .03, -.02, .09)
 
 
 def haupthaus():
@@ -175,7 +182,7 @@ def turm():
     for s in "SNOW":
         a, b = spanne(TURM, s); m = (a + b) / 2; l, e = (a, b) if s in "SN" else (a + WAND, b - WAND)
         with seite(TURM, s):
-            tuer = {"S": [(m, 1.9, 0, 3.0, .95)], "N": [(m, 2.4, 0, 3.0, .5)], "W": [(u_von(s, -8.3), 1.4, 0, 2.3, 0)], "O": [(u_von(s, -5), 1.6, 0, 2.3, 0)]}[s]; ob = [(u_von(s, -8.3), 1.4, EG, EG + 2.3, 0)] if s == "W" else [(m, 1.6, EG + 1.2, EG + 3.4, .8)] if s in "SN" else []
+            tuer = {"S": [(m, 1.9, 0, 3.0, .95)], "N": [(m, 2.4, 0, 3.0, .5)], "W": [], "O": [(u_von(s, -5), 1.6, 0, 2.3, 0)]}[s]; ob = [(u_von(s, -6.55), 1.4, EG, EG + 2.3, 0)] if s == "W" else [(m, 1.6, EG + 1.2, EG + 3.4, .8)] if s in "SN" else []
             wand(K, l, e, 0, EG, tuer); wand(K, l, e, EG, H1, ob)
             if s in "SN":
                 o = tuer[0]; quaderung(K, a, b, .5, EG - .5, tuer, rand=.3); [kasten("granit", *q, 0, .5, -.01, .12) for q in ((a, m - o[1] / 2), (m + o[1] / 2, b))]; gewaende(K, o, .34, .16, 11, True); schlussstein(K, m, o[3] + o[4] - .03, .65, .42, .3); kasten("holz_dunkel", m - o[1] / 2, m + o[1] / 2, 0, 2.6, -.4, -.33); fensterglas((m, o[1], 2.6, 3.0, o[4]), 4, 1, -.33)
@@ -183,13 +190,14 @@ def turm():
                 kartusche(m, 5.15, .5, .12) if s == "S" else None
             else: quaderung(K, a, b, EG + .3, H1 - .4, (), rand=.34)
             # Schaft: Backstein in Ecklisenen aus Kalkstein, hohe Schlitzfenster im Blendbogen
-            sch = [(m + q * 1.75, .8, 14.2, 21.2, .4) for q in (-1, 0, 1)]; wand(Z, l, e, H1, H2, sch)
-            for q in sch: gewaende(K, q, .2, .12, 9); kasten("eisen", q[0] - .4, q[0] + .4, 14.2, 21.3, -.36, -.33); [kasten("weiss", q[0] - .4, q[0] + .4, 14.3 + i * .35, 14.36 + i * .35, -.33, -.2) for i in range(20)]; kasten(K, q[0] - .65, q[0] + .65, 14.0, 14.2, -.02, .22)
+            sch = [(m + q * 1.75, .8, 14.2, 19.2, .4) for q in (-1, 0, 1)]; wand(Z, l, e, H1, H2, sch)
+            for q in sch: gewaende(K, q, .2, .12, 9); kasten("eisen", q[0] - .4, q[0] + .4, 14.2, 19.3, -.36, -.33); [kasten("weiss", q[0] - .4, q[0] + .4, 14.3 + i * .35, 14.36 + i * .35, -.33, -.2) for i in range(14)]; kasten(K, q[0] - .65, q[0] + .65, 14.0, 14.2, -.02, .22)
             ecksteine(a, 1, H1 + .5, H2 - .6); ecksteine(b, -1, H1 + .5, H2 - .6)
             for q in (-1, 1): pilaster(K, m + q * 3.05, H1 + .5, H2 - .5, .62, .22)
             B = (m, 5.0, H1 + 1.2, 21.1, 2.4); i, g = bogen(B, 16), bogen(B, 16, .3)
             for j in range(16): prisma(K, [i[j], i[j + 1], g[j + 1], g[j]], -.02, .15)
-            schlussstein(K, m, 23.25, .8, .5, .35)
+            schlussstein(K, m, 23.25, .8, .5, .35); setze("Uhr", m, 21.55, 0); [(setze("Girlande", m + q * 2.2, H1 - .75, .07, sx=1.15), setze("Löwe", m + q * 3.75, H1 - 1.0, .07, sx=.95), setze("Girlande", m + q * 3.05, 23.1, .0, sx=.6) if 0 else None, setze("Rosette", m + q * 2.35, 13.1, 0, sx=1.4)) for q in (-1, 1)]; setze("Girlande", m, H1 - .75, .07, sx=1.15); setze("Girlande", m, 13.45, 0, sx=1.2)
+            if s in "SN": [setze("Trophäe", m + q * 2.75, EG + 2.5, .07, sx=1.25) for q in (-1, 1)]; schmuck.maeander(a, b, EG - .5, .2)
             # Obergeschoss des Turms: offene Bogenhalle mit Säulen
             ob3 = [(m + q * 2.0, 1.4, 26.6, 28.8, .7) for q in (-1, 0, 1)]; wand(K, l + .3, e - .3, 25.5, 30.6, ob3, -WAND - .3, -.3)
         with seite((x0 + .3, x1 - .3, z0 + .3, z1 - .3), s):
@@ -213,14 +221,14 @@ def turm():
             dreh("kupfer", [(1.3, 6.6), (1.3, 6.8), (1.0, 7.2), (.5, 7.7), (.14, 8.1), (.06, 8.3)], n=8, winkel=math.pi / 8); dreh("gold", [(.05, 8.2), (.24, 8.45), (.24, 8.65), (.05, 8.9), (.04, 10.6)], n=10); stab("gold", (-.7, 9.7, 0), (.7, 9.7, 0), .06); prisma("gold", [(.55, 9.5), (1.1, 9.7), (.55, 9.9)], -.02, .02)
     # Innen: Podeste mit Treppe an der linken Seite, Schacht mit hängenden Schläuchen
     with gruppe("Innen"):
-        for y in (EG, 12.4, 18.2): kasten("stahl_grau", x0 + WAND, 45.0, y - .12, y, z0 + WAND, z1 - WAND); [stab("stahl_grau", (45.0, y + h, -8.9), (45.0, y + h, -1.3), .05) for h in (.55, 1.1)]; [stab("stahl_grau", (45.0, y, z), (45.0, y + 1.1, z), .05) for z in (-8.9, -7, -5, -3, -1.3)]
+        for y in (EG, 12.4, 18.2): kasten("stahl_grau", x0 + WAND, x0 + 4.0, y - .12, y, z0 + WAND, z1 - WAND); [stab("stahl_grau", (x0 + 4.0, y + h, -8.9), (x0 + 4.0, y + h, -1.3), .05) for h in (.55, 1.1)]; [stab("stahl_grau", (x0 + 4.0, y, z), (x0 + 4.0, y + 1.1, z), .05) for z in (-8.9, -7, -5, -3, -1.3)]
         for y, h in ((0, EG), (EG, 5.8), (12.4, 5.8)):
             n = 18
-            for i in range(n): kasten("stahl_grau", 43.6, 44.7, y + (i + 1) * h / n - .05, y + (i + 1) * h / n, -2.3 - i * .29, -2.3 - i * .29 - .3)
-        for z in (-7.9, -6.4, -4.9, -3.4, -1.9): stab("stahl", (45.3, r.TURM_ROLLE, z), (49.4, r.TURM_ROLLE, z), .14)
+            for i in range(n): kasten("stahl_grau", x0 + 2.6, x0 + 3.7, y + (i + 1) * h / n - .05, y + (i + 1) * h / n, -2.3 - i * .29, -2.3 - i * .29 - .3)
+        for z in (-7.9, -6.4, -4.9, -3.4, -1.9): stab("stahl", (x0 + 4.3, r.TURM_ROLLE, z), (x0 + 8.4, r.TURM_ROLLE, z), .14)
         for i in range(8):
             for z in (-7.9, -6.4, -4.9, -3.4, -1.9):
-                x = 45.9 + i * .45
+                x = x0 + 4.9 + i * .45
                 if (i * 3 + int(-z)) % 7 == 0: continue
                 dreh("stahl", [(.08, r.TURM_ROLLE - .1), (.08, r.TURM_ROLLE + .12)], x, z, 6); kasten("schlauch", x - .055, x + .055, r.TURM_ROLLE - .3 - r.SCHLAUCH, r.TURM_ROLLE - .1, z - .02, z + .02); kasten("kupfer", x - .07, x + .07, r.TURM_ROLLE - .45 - r.SCHLAUCH, r.TURM_ROLLE - .3 - r.SCHLAUCH, z - .05, z + .05)
     # Zum Hof: Balkone für die Ausbildung auf Höhe der Steck- und der Schiebleiter
@@ -244,7 +252,8 @@ def hallenseite(R_, s, tore=(), fenster=(), tueren=(), schmal=False, H=HALLE_H, 
         for u in F: setze("Hallenfenster", u)
         for u in D: gewaende(K, (u, 1.3, 0, 2.5, .5), .25, .13, 9, True); kasten("holz_dunkel", u - .65, u + .65, 0, 2.3, -.35, -.28); fensterglas((u, 1.3, 2.3, 2.5, .5), 2, 1, -.28)
         kasten(K, a, b, H - 1.15, H - .95, -.01, .16); ecksteine(a, 1, 2.8 if not tore else ho + .15, H); ecksteine(b, -1, 2.8 if not tore else ho + .15, H)
-        m = sorted(T + F + D)
+        m = sorted(T + F + D); schmuck.maeander(a, b, H - 1.15, .16) if H - 1.15 > 6 else None
+        for p, q in zip(T, T[1:]): q - p < 7 and setze("Zwickel", (p + q) / 2, ho + .75, .02, sx=.95)
         for p, q in zip(m, m[1:]):
             if q - p > 3.9: pilaster(K, (p + q) / 2, (ho + .15) if tore else 2.8, H - 1.15, .6, .16) if H - 1.15 - ((ho + .15) if tore else 2.8) > 1.6 else kasten(K, (p + q) / 2 - .35, (p + q) / 2 + .35, ho + .1, H - 1.15, -.01, .14)
 
@@ -264,7 +273,7 @@ def giebelfront(R_, s, text, mitte=None, H=HALLE_H, breit=9.0):
     """Aufsatz mit Bogengiebel und Schriftband über dem Gesims."""
     a, b = spanne(R_, s); m = (a + b) / 2 if mitte is None else u_von(s, mitte); w = breit / 2
     with gruppe("Dach"), seite(R_, s):
-        wand(K, m - w, m + w, H + 1.15, H + 2.5, (), -.8, .05); schrift("bronze", text, m, H + 1.55, .6, .09); o = (m, breit - .8, 0, H + 2.5, 1.5); q = bogen(o, 14); prisma(K, q[::-1], -.8, 0); [stab(K, (*c, -.3), (*d, -.3), .26, 1.1) for c, d in zip(q, q[1:])]; kartusche(m, H + 3.15, .55, .02)
+        wand(K, m - w, m + w, H + 1.15, H + 2.5, (), -.8, .05); [schmuck.ranke(m + q_ * .75, H + 2.68, .85 if breit > 8.5 else .6, q_, .0) for q_ in (-1, 1)]; schrift("bronze", text, m, H + 1.55, .6, .09); o = (m, breit - .8, 0, H + 2.5, 1.5); q = bogen(o, 14); prisma(K, q[::-1], -.8, 0); [stab(K, (*c, -.3), (*d, -.3), .26, 1.1) for c, d in zip(q, q[1:])]; kartusche(m, H + 3.15, .55, .02)
         kasten(K, m - w - .15, m + w + .15, H + 2.4, H + 2.6, -.9, .22); [dreh(K, [(.32, H + 2.6), (.14, H + 2.8), (.4, H + 3.2), (.34, H + 3.45), (.08, H + 3.7), (.02, H + 4.2)], m + q_ * (w - .2), -.35, 9) for q_ in (-1, 1)]
 
 
@@ -273,7 +282,7 @@ def hintere_halle():
 
 
 def rechtes_gebaeude():
-    R_ = RECHTS; hallenseite(R_, "S", (), (54, 61), (57.5,)); hallenseite(R_, "W", [t for _, t in RECHTS_TORE], (-12.2, -17.2, -62.5), (-58.8,)); hallenseite(R_, "O", (), [-5 - 5.6 * i for i in range(11)]); hallenseite(R_, "N", (), (54, 61)); hallendach(R_); giebelfront(R_, "W", "WERKSTATT", -48.2, breit=11); giebelfront(R_, "S", "GERÄTE", breit=8)
+    R_ = RECHTS; hallenseite(R_, "S", (), (63, 70), (66.5,)); hallenseite(R_, "W", [t for _, t in RECHTS_TORE], (-12.2, -17.2), (-58.8, -63.6)); hallenseite(R_, "O", (), [-5 - 5.6 * i for i in range(11)]); hallenseite(R_, "N", (), (63, 70)); hallendach(R_); giebelfront(R_, "W", "WERKSTATT", -48.2, breit=11); giebelfront(R_, "S", "GERÄTE", breit=8)
 
 
 def linke_halle():
@@ -287,7 +296,7 @@ def hofportal():
         with seite(R_, s):
             m = sorted(u_von(s, x) for x in r.TOR_HOF); a, e = spanne(R_, s); o = [(u, b, 0, h, 1.1) for u in m]
             if s == "S": wand(K, a, e, 0, H, o, -1.1, 0, 14)
-            quaderung(K, a, e, .5, H - 1.3, o); [(gewaende(K, q, .5, .1, 14, True), schlussstein(K, q[0], h + 1.02, .95, .62, .42)) for q in o]; kasten(K, a, e, H - 1.15, H - .95, -.01, .16); mm = sum(m) / 2; kartusche(mm, 4.6, .5, .1)
+            quaderung(K, a, e, .5, H - 1.3, o); [(gewaende(K, q, .5, .1, 14, True), schlussstein(K, q[0], h + 1.02, .95, .62, .42, False)) for q in o]; kasten(K, a, e, H - 1.15, H - .95, -.01, .16); mm = sum(m) / 2; kartusche(mm, 4.6, .5, .1); schmuck.maeander(a, e, H - 1.15, .16); [setze("Löwe", u, h + 1.5, .5, sx=.95) for u in m]
             g = [a] + [q for u in m for q in (u - b / 2, u + b / 2)] + [e]; [kasten("granit", p, q, 0, .5, -.01, .12) for p, q in zip(g[::2], g[1::2])]; [poller(u + q * (b / 2 + .25), .5) for u in m for q in (-1, 1)]
     kranzgesims(R_, H, hoch=1.15, ohne="WO"); balustrade((x0, x1, z - 1.1, z), H + 1.15, .3, ohne="WO")
 
@@ -311,9 +320,10 @@ def innen():
                 if q["g"] == g and not (g and q["name"] in ("Treppe West", "Treppe Ost", "Aufzug")):
                     st = [(x - .55, x + .55, z - .55, z + .55) for x, z in r.STANGEN if g and q["x0"] < x < q["x1"] and q["z0"] < z < q["z1"]]; platte(q["boden"], (q["x0"], q["x1"], q["z0"], q["z1"]), y - (.3 if g else .1), y + .02, st)
             for w, c, a, b, t in r.innenwaende(g):
-                brand = g == 0 and abs(c) in (30,); d = .15 if brand or g == 0 else .07; h = {0: EG - .35 if c >= -40 and c <= 40 and w == "z" or (w == "x" and a > -41 and b < 41) else HALLE_H - .3, 1: 4.6}[g]
+                brand = g == 0 and abs(c) in (30,); d = .15 if brand or g == 0 else .07; h = {0: EG - .35 if c >= -40 and c <= 49 and w == "z" or (w == "x" and a > -41 and b < 50) else HALLE_H - .3, 1: 4.6}[g]
                 with (lage(0, c, 0) if w == "x" else lage(c, 0, -90)): wand("innenwand", a, b, y, y + h, [(u, br, y, y + 2.3, 0) for u, br in t], -d, d)
         # Decke über dem Erdgeschoss, mit Löchern für die Rutschstangen nur im Modell angedeutet
+        platte("decke", (r.ax0, r.ax1, r.az0, r.az1), EG - .55, EG - .3)
         platte("decke", (r.hx0, r.hx1, r.hz0, r.hz1), EG - .55, EG - .3, [(q["x0"], q["x1"], q["z0"], q["z1"]) for q in r.R if q["g"] == 1 and q["name"] in ("Treppe West", "Treppe Ost", "Aufzug")] + [(x - .55, x + .55, z - .55, z + .55) for x, z in r.STANGEN])
         for x in [-30 + 5 * i for i in range(13)]: kasten("putz", x - .2, x + .2, EG - 1.1, EG - .55, r.hz0, r.hz1)
         moeblieren(); hallen_innen()
@@ -338,18 +348,32 @@ def moeblieren():
     S = setze; y = EG + .02
     for x0, z0 in ((-40.5, -13.4), (36.0, -13.4)): treppe(x0 if x0 < 0 else 37.6, z0, .02, EG)
     for x in (-33.4,): kasten("stahl", x - 1.0, x + 1.0, .02, 2.5, -9.5, -7.7)
-    # Erdgeschoss
-    S("Schreibtisch", -31.4, .02, -1.4, 0); S("Schreibtisch", -31.4, .02, -3.9, 90); S("Stuhl", -31.4, .02, -2.3, 180); S("Regal", -31.5, .02, -6.9); S("Bett", -39.3, .02, -1.9); S("Waschbecken", -38.5, .02, -7.1); S("Schrank", -40.1, .02, -6.5, 90)
+    # Erdgeschoss links
+    S("Schreibtisch", -31.4, .02, -1.4, 0); S("Schreibtisch", -31.4, .02, -3.9, 90); S("Stuhl", -31.4, .02, -2.3, 180); S("Regal", -31.5, .02, -6.9); S("Bett", -39.9, .02, -5.0); S("Waschbecken", -38.5, .02, -7.1); S("Schrank", -38.8, .02, -3.6, 180)
+    S("WC", -40.0, .02, -.9, 180); S("Waschbecken", -40.3, .02, -2.4, 90)
     [S("Sofa", -37.3, .02, z, 90) for z in (-2.4, -5.2)]; reihe("WC", -40.3, -36.6, -18.2, 4); reihe("Waschbecken", -40.3, -37.8, -14.0, 3, 180)
     S("Tisch lang", -33.2, .02, -16.6, 90); [S("Stuhl", -33.2 + s * .8, .02, z, 90 * s) for s in (-1, 1) for z in (-17.2, -16.0)]
-    for z in (-1.0, -2.9, -3.4, -5.4): reihe("Alarmspind", 32.2, 40.2, z, 12, 0 if z in (-2.9, -5.4) else 180, .02)
-    for z in (-14.1, -16.1, -16.6, -18.3): reihe("Alarmspind", 32.2 if z > -15 else 31.8, 40.2, z, 12, 180 if z in (-14.1, -16.6) else 0, .02)
-    kasten("stahl", 30.4, 30.9, .02, .9, -13.0, -11.5); reihe("Waschbecken", 31.2, 34.0, -7.9, 3, 180)
+    # Umkleide Herren: Doppelspinde in sechs Reihen, Eingang vorn, Ausgang hinten links zur Halle
+    def spinde(x, z0, z1, w):
+        n = int((z1 - z0) / .8 + .01); [S("Doppelspind", x, .02, z1 - .4 - .8 * i, w) for i in range(n)]
+    for x, w in ((41.3, 90), (43.75, -90), (44.27, 90), (46.55, -90), (47.07, 90), (49.27, -90)): spinde(x, -13.4, -6.2, w)
+    spinde(49.27, -16.2, -13.6, -90); reihe("Doppelspind", 42.6, 49.0, -17.85, 8, 0, .02); [S("Bank", x, .02, z, 90) for x in (45.4, 48.2, 42.6) for z in (-8.5, -11.4)]
+    # Umkleide Damen
+    reihe("Doppelspind", 30.4, 39.9, -3.72, 11, 180, .02); reihe("Doppelspind", 34.5, 40.1, -7.15, 7, 0, .02); [S("Bank", x, .02, -5.45, 0) for x in (33, 37)]
+    # Schwarzbereiche: Stiefelwäsche, Handwaschrinne, Abwurf für belastete Kleidung, gelbe Linie an der Grenze
+    S("Stiefelwäsche", 33.5, .02, -18.25); S("Waschrinne", 33.5, .02, -15.95, 180); [S("Wäschewagen", 32.4 + .9 * i, .02, -17.15) for i in range(2)]; S("Waschrinne", 31.4, .02, -13.2, 0) if 0 else S("Stiefelwäsche", 31.7, .02, -13.2); S("Wäschewagen", 32.15, .02, -11.4)
+    for q in ((34.85, 34.99, -18.7, -15.7), (30.1, 32.5, -11.05, -10.95)): kasten("linie_gelb", q[0], q[1], .02, .03, q[2], q[3])
+    reihe("Dusche", 35.3, 38.9, -18.25, 4, 0, .02); reihe("WC", 39.0, 40.5, -18.35, 2, 0, .02); reihe("Waschbecken", 35.5, 38.7, -15.9, 4, 180, .02)
+    reihe("Dusche", 30.2, 32.0, -8.0 - 2.35, 2, 0, .02); S("WC", 32.2, .02, -8.9, -90); S("Waschbecken", 30.35, .02, -8.4, 90)
+    # Kleiderkammer und Alarmeingang
+    reihe("Regal", 32.6, 40.1, -.95, 3, 180, .02); S("Schreibtisch", 34, .02, -2.7, 180); kasten("schwarz", 44.4, 46.6, 2.6, 3.5, -5.47, -5.42); [S("Bank", x, .02, -4.9, 0) for x in (43.0, 48.3)]; S("Schrank", 49.2, .02, -3.0, -90)
+    for n, x0, x1, z0, z1 in r.AUFZUG:          # Lastenaufzüge vom Erdgeschoss zum Atemschutz im Obergeschoss
+        for g in (.02, y): kasten("schwarz" if n == "schwarz" else "stahl", x0, x1, g, g + 2.5, z0, z1); kasten("linie_gelb" if n == "schwarz" else "fahrzeug_weiss", x1, x1 + .04, g + .05, g + 2.2, z0 + .2, z1 - .2)
     # Obergeschoss: Schulung
     for x0, x1, n in ((-39.6, -29.6, 7), (-27, -17, 7)):
         for z in (-5.6, -4.2, -2.8): reihe("Schultisch", x0, x1, z, 6, 0, y); reihe("Stuhl", x0, x1, z + .55, 12, 0, y)
         kasten("spiegel", (x0 + x1) / 2 - 2, (x0 + x1) / 2 + 2, y + .9, y + 2.4, -7.35, -7.3)
-    [S("Tisch lang", -36.5 + 2.2 * i, y, -16.1) for i in range(3)]; reihe("Stuhl", -37.4, -31.2, -15.4, 7, 0, y); reihe("Stuhl", -37.4, -31.2, -16.8, 7, 180, y); reihe("Regal", -29.9, -25.1, -18.2, 2, 0, y); S("Regal", -25.5, y, -15.8, 90); S("Mensch einsatz", -29.2, y, -16)
+    [S("Tisch lang", -36.5 + 2.2 * i, y, -16.1) for i in range(3)]; kasten("schwarz", -40.5, -40.45, y + 1.0, y + 2.3, -17.6, -14.6); S("Schreibtisch", -39.4, y, -18.2); reihe("Stuhl", -37.4, -31.2, -15.4, 7, 0, y); reihe("Stuhl", -37.4, -31.2, -16.8, 7, 180, y); reihe("Regal", -29.9, -25.1, -18.2, 2, 0, y); S("Regal", -25.5, y, -15.8, 90); S("Mensch einsatz", -29.2, y, -16)
     [S("Sofa", x, y, -8.1, 180) for x in (-28.2, -22)]; S("Tisch lang", -25, y, -8.2); reihe("WC", -19.8, -16, -8.0, 4, 180, y); reihe("Waschbecken", -16.6, -15.1, -11.4, 2, 0, y)
     # Wachabteilung
     S("Kochinsel", -12.5, y, -4.6); S("Küchenzeile", -12.6, y, -1.0, 180); S("Küchenzeile", -14.6, y, -4, 90); reihe("Regal", -14.9, -10.1, -7.9, 1, 180, y); S("Regal", -11.3, y, -11.2)
@@ -359,50 +383,55 @@ def moeblieren():
     for a in (-8, -2): reihe("Dusche", a + .15, a + 4.0, -11.2, 4, 0, y); reihe("Waschbecken", a + .3, a + 3.3, -7.8, 4, 180, y); reihe("WC", a + 4.2, a + 5.9, -7.95, 2, 180, y)
     for z in (-7.8, -9.4, -9.9): reihe("Spind", 4.3, 9.8, z, 13, 180 if z in (-7.8, -9.9) else 0, y)
     for q in r.R:
-        if q["name"].startswith("Ruheraum"):
-            a = q["x0"]; h = q["z1"] == r.H1; S("Bett", a + 1.8, y, -17.4 if h else -1.75, 0 if h else 180); S("Schrank", a + .55, y, -18.4 if h else -.85, 0 if h else 180); S("Stuhl", a + .5, y, -16.2 if h else -2.8, 180)
-        if q["name"] == "Rutschstange":
-            x, z = q["x0"] + .75, -15.6; dreh("gold", [(.04, .02), (.04, EG + 3.4)], x, z, 9); dreh("gummi", [(.75, .03), (.75, .12), (.6, .14)], x, z, 16)
-            for k in range(14): w0, w1 = 2 * math.pi * k / 14, 2 * math.pi * (k + 1) / 14; (k not in (0, 1, 13)) and [stab("gold", (x + .62 * math.cos(w0), y + h_, z + .62 * math.sin(w0)), (x + .62 * math.cos(w1), y + h_, z + .62 * math.sin(w1)), .035) for h_ in (.5, 1.0)]
-    S("Schreibtisch", 17.5, y, -3.9, 180); S("Stuhl", 17.5, y, -4.8, 180); S("Bett", 19.3, y, -1.75, 180); S("Regal", 16.3, y, -.9, 180)
+        if q["name"].startswith("Ruheraum"): a = q["x0"]; S("Bett", a + 1.8, y, -17.4, 0); S("Schrank", a + .55, y, -18.4, 0); S("Stuhl", a + .5, y, -16.2, 180)
+        if q["name"].startswith("Büro"): m = (q["x0"] + q["x1"]) / 2; [(S("Schreibtisch", m + p * 1.3, y, -17.4, 0), S("Stuhl", m + p * 1.3, y, -16.6, 0)) for p in (-1, 1)]; S("Schrank", q["x0"] + .45, y, -15.4, 90); S("Regal", q["x1"] - 1.4, y, -14.0, 180) if 0 else None
+    for m in (12.5, 17.5): S("Schreibtisch", m, y, -3.6, 180); S("Stuhl", m, y, -4.5, 180); S("Regal", m - .9, y, -.9, 180); S("Tisch lang", m + 1.1, y, -1.7)
+    # Jugendfeuerwehr, Gespräche, Bereitschaft, Feldbetten
+    [S("Tisch lang", x, y, -16.4) for x in (-20.6, -18.2)]; reihe("Stuhl", -21.6, -17.2, -15.6, 6, 0, y); reihe("Stuhl", -21.6, -17.2, -17.2, 6, 180, y); S("Schrank", -15.5, y, -17.5, -90); reihe("Spind", -22.3, -20.3, -18.4, 5, 0, y)
+    S("Sofa", 3.75, y, -18.1, 180); S("Sofa", 3.75, y, -15.5, 0) if 0 else S("Stuhl", 3.4, y, -16.2, 0); [S("Sofa", x, y, -18.0, 180) for x in (19, 21.6)]; S("Tisch lang", 22.3, y, -15.3); reihe("Stuhl", 21.2, 23.4, -16.1, 3, 180, y); S("Küchenzeile", 24.5, y, -16.4, -90); [S("Regal", 28.75, y, z) for z in (-18.2, -16.6)]
+    anbau.rutschstangen()
     for x in (21.3, 22.8, 24.3): S("Laufband", x, y, -1.8, 0)
     S("Hantelbank", 27.5, y, -2, 0); [S("Rudergerät", x, y, -4.3, 90) for x in (22.2, 26)]
     # Werkstätten
-    S("Waschmaschine", 11, y, -7.95, 180); S("Waschmaschine", 11.9, y, -7.95, 180); S("Waschmaschine", 12.8, y, -7.95, 180); reihe("Regal", 14.2, 17.8, -7.95, 1, 180, y); S("Regal", 16.9, y, -9.6); S("Kompressor", 19.6, y, -8.2, 0)
+    [S("Waschmaschine", 14.6 + .85 * i, y, -7.95, 180) for i in range(4)]; S("Schrank", 11, y, -7.9, 180); S("Schrank", 13, y, -7.9, 180); S("Kompressor", 19.6, y, -8.2, 0)
     reihe("Flaschenregal", 23.1, 24.9 + 3.9, -9.6, 2, 0, y); S("Flaschenregal", 28, y, -7.95, 180); S("Flaschenregal", 23.6, y, -7.95, 180)
     S("Waschmaschine", 29.6, y, -7.95, 180); S("Waschmaschine", 30.4, y, -7.95, 180); [S("Waschbecken", 33 + .6 * i, y, -7.8, 180) for i in range(2)]; S("Schrank", 34.0, y, -9.6, -90)
-    [S("Werkbank", 31.6 + 2.15 * i, y, -.95, 180) for i in range(4)]; [S("Werkbank", 36 + 2.1 * i, y, -3.6, 0) for i in range(2)]; S("Flaschenregal", 39.9, y, -3.2, -90)
-    [S("Werkbank", 31.4 + 2.15 * i, y, -18.2, 0) for i in range(4)]; S("Werkbank", 36.5, y, -15.8, 180); S("Regal", 40, y, -16, -90)
-    for x, z, f in ((-5.5, -3.3, "hemd"), (-2.4, -4.3, "hemd"), (5.0, -3.2, "hemd"), (-12.2, -3.4, "hemd"), (33, -2.0, "hemd"), (35.8, -17.2, "hemd"), (22.8, -3.2, "hemd"), (-34.6, -6.9, "hemd"), (-9, -12.6, "hemd"), (12, -6.5, "hemd")): S("Mensch " + f, x, y, z, zufall.choice((0, 90, 180, -90)))
+    [S("Werkbank", 33.4 + 2.1 * i, y, -.95, 180) for i in range(4)]; [S("Werkbank", 36 + 2.1 * i, y, -3.6, 0) for i in range(2)]; S("Flaschenregal", 39.9, y, -3.2, -90)
+    S("Waschrinne", 32.8, y, -18.1); [S("Wäschewagen", 30.6 + .9 * i, y, -14.3) for i in range(2)]; [S("Werkbank", 35 + 2.1 * i, y, -18.2, 0) for i in range(3)]; S("Werkbank", 37.5, y, -15.8, 180); S("Regal", 40, y, -16, -90)
+    # Alarmflügel oben
+    for x in (43.3, 45.5, 47.7): S("Tisch lang", x, y, -3.0); reihe("Stuhl", x - 1, x + 1, -2.2, 3, 0, y); reihe("Stuhl", x - 1, x + 1, -3.8, 3, 180, y)
+    [S("Werkbank", 44.3 + 2.1 * i, y, -8.0, 180) for i in range(3)]; S("Werkbank", 46.4, y, -10.3); S("Regal", 49, y, -11, -90); [S("Tisch lang", 45.2 + 2.6 * i, y, -15.6) for i in range(2)]; [reihe("Stuhl", 44.2, 48.9, z, 6, w, y) for z, w in ((-14.8, 0), (-16.4, 180))]; S("Küchenzeile", 46, y, -17.75); S("Schrank", 43.4, y, -13.3, 180)
+    for x, z, f in ((-5.5, -3.3, "hemd"), (-2.4, -4.3, "hemd"), (5.0, -3.2, "hemd"), (-12.2, -3.4, "hemd"), (34, -2.0, "hemd"), (36.8, -17.2, "hemd"), (22.8, -3.2, "hemd"), (-34.6, -6.9, "hemd"), (-9, -12.6, "hemd"), (12, -6.5, "hemd"), (-5, -16.1, "hemd"), (18, -15.2, "einsatz"), (31.9, -15.6, "einsatz")): S("Mensch " + f, x, y, z, zufall.choice((0, 90, 180, -90)))
 
 
 def hallen_innen():
-    S = setze; b = r.STELLPLATZ[1]
+    anbau.absaugung(); S = setze; b = r.STELLPLATZ[1]
     def platz(x, z0, z1, nr=None):            # Linien links und rechts eines Stellplatzes
         for s in (-1, 1): kasten("linie", x + s * 2.25 - .05, x + s * 2.25 + .05, .02, .03, z0, z1)
     for x in HAUPT_TORE: platz(x, -1.0 - b, -1.0)
     for x in HINTEN_TORE: platz(x, -67.0 - b, -67.0); platz(x, -67.5 - 2 * b, -67.5 - b)
     for z in AB_TORE: [kasten("stahl_grau", -62.6, -54.2, .02, .07, z + q - .09, z + q + .09) for q in (-.5, .5)]; [kasten("linie", -63.4, -54, .02, .03, z + q - .04, z + q + .04) for q in (-2.25, 2.25)]
-    # Schlauchpflege
-    S("Schlauchwäsche", 58.6, .02, -3.0); reihe("Schlauchregal", 51.5, 64, -8.9, 5); S("Werkbank", 62.8, .02, -5.8, 90); [S("Schlauchrolle", 51.6 + .6 * i, .02, -6.4, 90 * (i % 2)) for i in range(4)]
-    # Lager: Regale außen, Rollcontainer in Reihen vor den Toren
-    for i in range(7): S("Regal", 64.1, .02, -11.2 - 2.75 * i, -90)
-    for z in (-10.2,): reihe("Regal", 56.5, 63.2, z, 2, 180)
-    for i in range(6):
-        for j in range(3): S("Rollcontainer", 57.9 + 1.45 * j, .02, -12.9 - 1.15 * i)
-    for i in range(3): S("Rollcontainer", 58.0 + 1.45 * i, .02, -29.6)
-    S("Regal", 51.1, .02, -14.7, 90)
-    # Waschhalle und Werkstatt
-    S("Waschportal", 58.5, .02, -35.2, 90); kasten("grube", 52, 63, .02, .026, -35.35, -35.05)
-    z1, z2, z3 = (t for n, t in RECHTS_TORE if n == "Werkstatt")
-    with lage(57.6, z2, 90, .02): S("Arbeitsgrube")
-    with lage(57.6, z3, 90, .02): S("Hebebühne")
-    for i in range(5): S("Werkbank", 64.0, .02, -41 - 3.3 * i, -90)
-    for i in range(3): S("Regal", 64.1, .02, -58.8 - 2.5 * i, -90)
-    for i in range(6): [laengs("reifen", [(.5 + .48 * math.cos(w), -64.6 + .48 * math.sin(w)) for w in (2 * math.pi * k / 12 for k in range(12))], 57.2 + .5 * i, 57.5 + .5 * i)]
-    S("Schreibtisch", 53.2, .02, -62.5); S("Stuhl", 53.2, .02, -61.7); S("Schreibtisch", 51.3, .02, -59.8, 90); S("Schrank", 55.9, .02, -64.5, -90)
-    S("Generator", -58.5, .02, -16, 0); S("Generator", -58.5, .02, -13.2, 0); [S("Kessel", x, .02, -4.5) for x in (-61.5, -59.3)]; S("Werkbank", -56, .02, -9.6, 0); S("Regal", -63, .02, -8, 90)
-    for x, z, f in ((-2.2, -16, "einsatz"), (7.6, -16.3, "einsatz"), (59.8, -45.2, "hemd"), (55, -50.8, "hemd"), (56.3, -7.0, "hemd"), (56.2, -20.5, "hemd"), (54.5, -38, "hemd"), (-32.5, -2.4, "hemd")): S("Mensch " + f, x, .02, z, zufall.choice((0, 90, 180, -90)))
+    with verschoben(9):
+        # Schlauchpflege
+        S("Schlauchwäsche", 58.6, .02, -3.0); reihe("Schlauchregal", 51.5, 64, -8.9, 5); S("Werkbank", 62.8, .02, -5.8, 90); [S("Schlauchrolle", 51.6 + .6 * i, .02, -6.4, 90 * (i % 2)) for i in range(4)]
+        # Lager: Regale außen, Rollcontainer in Reihen vor den Toren
+        for i in range(7): S("Regal", 64.1, .02, -11.2 - 2.75 * i, -90)
+        for z in (-10.2,): reihe("Regal", 56.5, 63.2, z, 2, 180)
+        for i in range(6):
+            for j in range(3): S("Rollcontainer", 57.9 + 1.45 * j, .02, -12.9 - 1.15 * i)
+        for i in range(3): S("Rollcontainer", 58.0 + 1.45 * i, .02, -29.6)
+        S("Regal", 51.1, .02, -14.7, 90)
+        # Waschhalle und Werkstatt
+        S("Waschportal", 58.5, .02, -35.2, 90); kasten("grube", 52, 63, .02, .026, -35.35, -35.05)
+        z1, z2, z3 = (t for n, t in RECHTS_TORE if n == "Werkstatt")
+        with lage(57.6, z2, 90, .02): S("Arbeitsgrube")
+        with lage(57.6, z3, 90, .02): S("Hebebühne")
+        for i in range(5): S("Werkbank", 64.0, .02, -41 - 3.3 * i, -90)
+        for i in range(3): S("Regal", 64.1, .02, -58.8 - 2.5 * i, -90)
+        for i in range(6): [laengs("reifen", [(.5 + .48 * math.cos(w), -64.6 + .48 * math.sin(w)) for w in (2 * math.pi * k / 12 for k in range(12))], 57.2 + .5 * i, 57.5 + .5 * i)]
+        S("Schreibtisch", 54.6, .02, -60.6); S("Stuhl", 54.6, .02, -59.8); [S("Gefahrstoffschrank", 52.0 + 1.25 * i, .02, -65.2) for i in range(4)]; S("Schreibtisch", 51.3, .02, -59.8, 90); S("Schrank", 55.9, .02, -58.5, -90)
+    S("Generator", -58.5, .02, -16, 0); S("Generator", -58.5, .02, -13.2, 0); [S("Kessel", x, .02, -6.4) for x in (-61.5, -59.3)]; S("Werkbank", -56, .02, -9.6, 0); S("Regal", -63, .02, -8, 90); reihe("Serverschrank", -62.6, -59.6, -2.6, 4, 0, .02); S("Schreibtisch", -55.2, .02, -2.6, 0); S("Serverschrank", -63.0, .02, -4.3, 90)
+    for x, z, f in ((-2.2, -16, "einsatz"), (8.6, -16.3, "einsatz"), (68.8, -45.2, "hemd"), (64, -50.8, "hemd"), (65.3, -7.0, "hemd"), (65.2, -20.5, "hemd"), (63.5, -38, "hemd"), (-32.5, -2.4, "hemd")): S("Mensch " + f, x, .02, z, zufall.choice((0, 90, 180, -90)))
 
 
 def fuhrpark():
@@ -410,13 +439,13 @@ def fuhrpark():
     for i, x in enumerate(HINTEN_TORE):
         a, b = r.HINTEN_VORN[i], r.HINTEN_REIHE2[i]; setze(a, x, .02, -67.0 - r.TYP[a][0] / 2); setze(b, x, .02, -67.5 - r.STELLPLATZ[1] - r.TYP[b][0] / 2)
     for z, (n, art) in zip(AB_TORE, r.AB_ART): setze("AB " + art, -54.9 - r.AB[0] / 2, .02, z, 90)
-    with gruppe("Werkstattwagen"): setze("LF 20", 57.4, .02, [t for n, t in RECHTS_TORE][4], 90); setze("TLF 4000", 57.4, 1.0, [t for n, t in RECHTS_TORE][5], 90); setze("HLF 20", 57.4, .02, -35.2, 90)
+    with gruppe("Werkstattwagen"): setze("LF 20", 66.4, .02, [t for n, t in RECHTS_TORE][4], 90); setze("TLF 4000", 66.4, 1.0, [t for n, t in RECHTS_TORE][5], 90); setze("HLF 20", 66.4, .02, -35.2, 90)
 
 
 # ---------------------------------------------------------------- Gelände
 def gelaende():
     with gruppe("Umgebung"):
-        x0, x1, z0 = LINKS[0] - 3, RECHTS[1] + 3, HINTEN[2] - 3
+        x0, x1, z0 = r.GRUND[:3]
         kasten("hof", x0, x1, -.12, 0, z0, 0); kasten("pflaster", x0, x1, -.12, .005, 0, 14.0); kasten("gehweg", x0, x1, -.12, .01, 14.0, 17.5); kasten("asphalt", x0 - 40, x1 + 40, -.25, -.1, 17.5, 29.5); kasten("gehweg", x0 - 40, x1 + 40, -.12, .01, 29.5, 34); kasten("rasen", x0 - 40, x1 + 40, -.3, -.02, 34, 60)
         for a, b in ((x0 - 40, x0), (x1, x1 + 40)): kasten("rasen", a, b, -.3, -.02, z0 - 12, 14); kasten("gehweg", a, b, -.12, .01, 14, 17.5)
         kasten("rasen", x0, x1, -.3, -.02, z0 - 12, z0)
@@ -443,23 +472,22 @@ def gelaende():
                 for i in range(n + 1): kasten("linie", a + i * 2.5 - .05, a + i * 2.5 + .05, 0, .01, z0_, z1_)
                 for i in range(n): zufall.random() < .62 and setze("PKW " + zufall.choice("abc"), a + (i + .5) * 2.5, 0, (z0_ + z1_) / 2, w)
         # Einfriedung: Mauer mit Gitter
-        for a, b, z, w in ((x0, -26, z0 + .2, "x"), (26, x1, z0 + .2, "x"), (z0 + .2, -66, x0 + .2, "z"), (z0 + .2, -66, x1 - .2, "z")):
+        for a, b, z, w in ((x0, -26, z0 + .2, "x"), (26, x1, z0 + .2, "x"), (z0 + .2, -66, x0 + .2, "z"), (z0 + .2, 13.5, x1 - .2, "z")):
             with (lage(0, z, 0) if w == "x" else lage(z, 0, -90)):
                 kasten(Z, a, b, 0, 1.0, -.15, .15); kasten(K, a, b, 1.0, 1.15, -.22, .22); n = round((b - a) / 5); [kasten(K, a + i * (b - a) / n - .28, a + i * (b - a) / n + .28, 0, 2.3, -.28, .28) for i in range(n + 1)]; m = round((b - a) / .25); [kasten("eisen", a + i * .25 - .015, a + i * .25 + .015, 1.15, 2.1, -.015, .015) for i in range(1, m)]; kasten("eisen", a, b, 1.95, 2.0, -.025, .025)
-        for x in (-63, -41.5, -30.5, 30.5, 41.5, 52, 64): setze("Kandelaber", x, 0, 13.2)
+        kasten("rasen", 66, x1 - .5, 0, .02, z0 + .5, -66.5); kasten("rasen", 75.3, x1 - .5, 0, .02, -66.5, -60.2); anbau.alarmplatz(zufall)
+        for x in (-63, -41.5, -30.5, 30.5, 41.5, 51, 75.2): setze("Kandelaber", x, 0, 13.2)
         for x, z in r.LEUCHTEN: setze("Kandelaber", x, 0, z)
-        for i, x in enumerate((-95, -79, -18, 6, 37, 88)): setze("PKW " + "abcabc"[i], x, -.1, 20.3 if i % 2 else 26.7, 90 if i % 2 else -90)
+        for i, x in enumerate((-95, -79, -18, 6, 37, 110)): setze("PKW " + "abcabc"[i], x, -.1, 20.3 if i % 2 else 26.7, 90 if i % 2 else -90)
     with gruppe("Bäume"):
-        for x in range(-97, 98, 11):
-            if abs(x) > 66: setze("Baum", x, 0, 15.5, x * 7); setze("Baum", x, 0, 31.5, x * 5)
-        for x in (-34, 34): [setze("Baum", x + (6 if x > 0 else -6) * i, 0, z0 - 4, i * 40) for i in range(6)]
-        for z in (-74, -84.5): [setze("Baum", x, 0, z, x) for x in (-64.8, 64.8)]
+        for x in range(-97, 130, 11):
+            if x < -68 or x > 95: setze("Baum", x, 0, 15.5, x * 7); setze("Baum", x, 0, 31.5, x * 5)
+        for x in (-34, 34): [setze("Baum", x + (6 if x > 0 else -6) * i, 0, z0 - 4, i * 40) for i in range(10 if x > 0 else 6)]
+        for x, z in ((70, -72), (78, -70), (86, -73), (72, -81), (81, -82), (89, -84), (71, -91), (79, -92), (88, -93), (84, -64)): setze("Baum", x, 0, z, x * 3)
+        for z in (-74, -84.5): setze("Baum", -64.3, 0, z, 9)
     with gruppe("Leute"):
-        for x, z, w in ((2.2, -45, 250), (3.4, -44.4, 250), (4.2, -48, 270), (5.4, -47.6, 270), (11.4, -41.4, 90), (-12.3, -44, 200), (-15.3, -43.6, 120), (-9.8, -42.6, 30), (44.6, -17.4, 0), (46.6, -17.6, 0), (43, -24, 20), (-5, 4, 0), (20, 3.5, 90), (30, -37, 0), (-27, -22, 0)): setze("Mensch einsatz", x, .02, z, w)
+        for x, z, w in ((2.2, -45, 250), (3.4, -44.4, 250), (4.2, -48, 270), (5.4, -47.6, 270), (11.4, -41.4, 90), (-12.3, -44, 200), (-15.3, -43.6, 120), (-9.8, -42.6, 30), (43.8, 3.2, 180), (47.2, 4.8, 180), (54, .4, -90), (62, .5, -90), (-5, 4, 0), (20, 3.5, 90), (30, -37, 0), (-27, -22, 0)): setze("Mensch einsatz", x, .02, z, w)
         for x, z, w in ((-35, 4, 180), (-34, 4.2, 180), (-20, 15.8, 90), (15, 16, -90), (39, 15.6, 90), (-48, 15.9, 90), (0, 31, 90), (-41, -86, 0)): setze("Mensch hemd", x, .02, z, w)
-        # Steckleiter am Balkon des Turms
-        for s in (-1, 1): stab("alu", (45.5 + s * .22, .05, -13.4), (45.5 + s * .22, 8.0, -11.15), .07)
-        for i in range(24): t = (i + .5) / 24; stab("alu", (45.28, .05 + 7.95 * t, -13.4 + 2.25 * t), (45.72, .05 + 7.95 * t, -13.4 + 2.25 * t), .04)
 
 
 def bauen():
@@ -467,7 +495,7 @@ def bauen():
     with modul("Fahne"):
         for i in range(8): a, b = i * .42, (i + 1) * .42; d = lambda t: .22 * math.sin(t * 2.2); [prisma(f, [(a + .05, y0), (b + .05, y0), (b + .05, y1), (a + .05, y1)], d((a + b) / 2) - .02, d((a + b) / 2) + .02) for f, y0, y1 in (("rot", 0, 1.8),)]
         prisma("gold", [(1.5 + .32 * math.cos(w), .9 + .42 * math.sin(w)) for w in (2 * math.pi * k / 12 for k in range(12))], -.2, .2)
-    haupthaus(); turm(); hintere_halle(); rechtes_gebaeude(); linke_halle(); hofportal(); innen(); gelaende()
+    haupthaus(); anbau.alarmfluegel(); turm(); anbau.uebungsturm(); hintere_halle(); rechtes_gebaeude(); linke_halle(); hofportal(); innen(); gelaende()
 
 
 laengs = einrichtung.laengs
@@ -494,6 +522,7 @@ def glb():
     for n in dict.fromkeys(k[1] for k in KNOTEN): nummer[n] = len(meshes); meshes.append(dict(name=n, primitives=[prim(f, p, d) for f, (p, d) in MODULE[n].items() if d]))
     for g, n, x, y, z, w, s in KNOTEN:
         q = dict(name=f"{g}|{n}", mesh=nummer[n], translation=[round(x, 3), round(y, 3), round(z, 3)]); w = math.radians(w)
+        if abs(s - 1) > 1e-6: q["scale"] = [round(s, 3)] * 3
         if abs(math.sin(w / 2)) > 1e-6: q["rotation"] = [0, round(math.sin(w / 2), 5), 0, round(math.cos(w / 2), 5)]
         nodes.append(q)
     j = json.dumps(dict(asset=dict(version="2.0", generator="feuerwache.py"), scene=0, scenes=[dict(nodes=list(range(len(nodes))))], nodes=nodes, meshes=meshes, materials=mats, accessors=accs, bufferViews=views, buffers=[dict(byteLength=len(bin_))]), separators=(",", ":"), ensure_ascii=False).encode(); j += b" " * (-len(j) % 4)
@@ -506,7 +535,7 @@ def main():
     bauen(); g = glb(); (HIER / "Feuerwache.glb").write_bytes(g)
     dreiecke = sum(len(d) for _, d in NETZE.values()) + sum(sum(len(d) for _, d in MODULE[k[1]].values()) for k in KNOTEN); print(f"Feuerwache.glb: {len(g) / 1e6:.1f} MB, {dreiecke:,} Dreiecke")
     plaene.schreiben(HIER)
-    schilder = [dict(g=q["g"], n=q["name"], x=round((q["x0"] + q["x1"]) / 2, 2), z=round((q["z0"] + q["z1"]) / 2, 2), f=round(r.flaeche(q), 1)) for q in r.R] + [dict(g=0, n=n, x=-58.4, z=round(z, 2), f=20) for z, (n, _) in zip(AB_TORE, r.AB_ART)] + [dict(g=0, n="Übungshof", x=12, z=-45, f=900)]
+    schilder = [dict(g=q["g"], n=q["name"], x=round((q["x0"] + q["x1"]) / 2, 2), z=round((q["z0"] + q["z1"]) / 2, 2), f=round(r.flaeche(q), 1)) for q in r.R] + [dict(g=0, n=n, x=-58.4, z=round(z, 2), f=20) for z, (n, _) in zip(AB_TORE, r.AB_ART)] + [dict(g=0, n="Übungshof", x=5, z=-45, f=900), dict(g=0, n="Übungsturm", x=36.7, z=-45, f=300), dict(g=0, n="Alarmparkplatz", x=84, z=-25, f=900)]
     html = (HIER / "ansicht_vorlage.html").read_text(encoding="utf-8").replace("@@SCHILDER@@", json.dumps(schilder, ensure_ascii=False, separators=(",", ":"))).replace("@@GLB@@", base64.b64encode(gzip.compress(g, 9, mtime=0)).decode())
     (HIER / "Feuerwache_3D.html").write_text(html, encoding="utf-8"); print(f"Feuerwache_3D.html: {len(html) / 1e6:.1f} MB")
 
