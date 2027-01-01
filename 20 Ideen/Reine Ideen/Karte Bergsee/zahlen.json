@@ -1134,16 +1134,16 @@
    "name": "Landstraße am See, 2 × 2 Fahrstreifen",
    "km": 15.4,
    "breite": 21,
-   "steigung_prozent": 5.5,
+   "steigung_prozent": 6.16,
    "engste_kurve": 335,
    "hoehe": [
-    623,
+    608,
     667
    ],
-   "tunnel_m": 135,
-   "tunnel": 1,
-   "bruecken_m": 1785,
-   "bruecken": 14
+   "tunnel_m": 2460,
+   "tunnel": 2,
+   "bruecken_m": 1665,
+   "bruecken": 13
   },
   "bergstrasse": {
    "name": "Landstraße durch die Berge, 2 × 1 Fahrstreifen, nur Wirtschaft und Anlieger",
@@ -1239,7 +1239,7 @@
    },
    {
     "name": "Platz für Häuser, Hotels und Restaurants",
-    "ha": 48.6
+    "ha": 19.5
    },
    {
     "name": "Platz für Häuser, Hotels und Restaurants",
@@ -2147,9 +2147,9 @@
    "L 1": {
     "name": "Uferstraße",
     "km": 15.4,
-    "steigung_prozent": 5.5,
-    "bruecken": 14,
-    "tunnel": 1
+    "steigung_prozent": 6.2,
+    "bruecken": 13,
+    "tunnel": 2
    },
    "L 2": {
     "name": "Bergstraße",
@@ -2278,15 +2278,15 @@
   "entfernungen": {
    "1": {
     "stadt": 26.2,
-    "west": 39.2,
-    "ost": 56.5,
-    "autobahn": 32.2
+    "west": 40.2,
+    "ost": 56.8,
+    "autobahn": 31.4
    },
    "2": {
     "stadt": 0.4,
-    "west": 13.4,
-    "ost": 30.7,
-    "autobahn": 6.4
+    "west": 14.4,
+    "ost": 31.1,
+    "autobahn": 5.7
    },
    "3": {
     "stadt": 29.3,
@@ -2296,32 +2296,32 @@
    },
    "4": {
     "stadt": 1.1,
-    "west": 10.4,
-    "ost": 36.6,
-    "autobahn": 5.7
+    "west": 10.5,
+    "ost": 36.9,
+    "autobahn": 5.8
    },
    "5": {
     "stadt": 6.0,
     "west": 17.5,
-    "ost": 36.8,
+    "ost": 37.2,
     "autobahn": 5.6
    },
    "6": {
     "stadt": 16.7,
-    "west": 26.1,
+    "west": 26.2,
     "ost": 50.3,
     "autobahn": 16.0
    },
    "7": {
     "stadt": 4.4,
-    "west": 13.7,
+    "west": 13.8,
     "ost": 39.0,
     "autobahn": 5.3
    },
    "8": {
     "stadt": 12.5,
     "west": 24.0,
-    "ost": 43.3,
+    "ost": 43.7,
     "autobahn": 12.2
    },
    "9": {
@@ -2332,7 +2332,7 @@
    },
    "10": {
     "stadt": 9.7,
-    "west": 19.0,
+    "west": 19.1,
     "ost": 43.3,
     "autobahn": 3.9
    },
@@ -2351,36 +2351,36 @@
    "13": {
     "stadt": 29.5,
     "west": 41.0,
-    "ost": 60.3,
+    "ost": 60.7,
     "autobahn": 22.0
    },
    "14": {
     "stadt": 20.7,
     "west": 32.2,
-    "ost": 51.5,
+    "ost": 51.9,
     "autobahn": 20.4
    },
    "15": {
     "stadt": 18.8,
     "west": 30.4,
-    "ost": 49.7,
+    "ost": 50.0,
     "autobahn": 18.5
    },
    "16": {
     "stadt": 36.7,
-    "west": 46.0,
+    "west": 46.1,
     "ost": 70.3,
     "autobahn": 30.2
    },
    "17": {
     "stadt": 21.3,
-    "west": 30.7,
+    "west": 30.8,
     "ost": 54.9,
     "autobahn": 14.9
    },
    "18": {
     "stadt": 15.7,
-    "west": 25.0,
+    "west": 25.1,
     "ost": 49.3,
     "autobahn": 9.2
    },
@@ -2397,5 +2397,228 @@
     "autobahn": 12.0
    }
   }
+ },
+ "stadt": {
+  "einwohner": 48600,
+  "viertel": {
+   "Altstadt": {
+    "ha": 92.0,
+    "einwohner": 7400
+   },
+   "Hafenviertel": {
+    "ha": 93.0,
+    "einwohner": 5700
+   },
+   "Kurviertel": {
+    "ha": 91.0,
+    "einwohner": 1800
+   },
+   "Bahnhofsviertel": {
+    "ha": 124.0,
+    "einwohner": 7400
+   },
+   "Theaterviertel": {
+    "ha": 79.0,
+    "einwohner": 4400
+   },
+   "Barockviertel": {
+    "ha": 143.0,
+    "einwohner": 7900
+   },
+   "Südviertel": {
+    "ha": 52.0,
+    "einwohner": 3100
+   },
+   "Klosterviertel": {
+    "ha": 184.0,
+    "einwohner": 2600
+   },
+   "Mühlenviertel": {
+    "ha": 139.0,
+    "einwohner": 1700
+   },
+   "Ostviertel": {
+    "ha": 213.0,
+    "einwohner": 3400
+   },
+   "Westviertel": {
+    "ha": 147.0,
+    "einwohner": 1900
+   },
+   "Westhang": {
+    "ha": 282.0,
+    "einwohner": 400
+   },
+   "Südrand": {
+    "ha": 166.0,
+    "einwohner": 200
+   },
+   "Ostrand": {
+    "ha": 492.0,
+    "einwohner": 700
+   }
+  },
+  "wege": {
+   "B 11": {
+    "name": "Uferpromenade",
+    "km": 7.75,
+    "breite": 18,
+    "steigung_prozent": 3.2,
+    "bruecken": 3,
+    "unterfuehrungen": 0
+   },
+   "S 1": {
+    "name": "Stadtring West",
+    "km": 3.27,
+    "breite": 16,
+    "steigung_prozent": 6.0,
+    "bruecken": 2,
+    "unterfuehrungen": 1
+   },
+   "S 2": {
+    "name": "Stadtring Ost",
+    "km": 3.8,
+    "breite": 16,
+    "steigung_prozent": 3.7,
+    "bruecken": 1,
+    "unterfuehrungen": 0
+   },
+   "S 3": {
+    "name": "Weststraße in der Stadt",
+    "km": 3.54,
+    "breite": 12,
+    "steigung_prozent": 6.0,
+    "bruecken": 1,
+    "unterfuehrungen": 1
+   },
+   "S 4": {
+    "name": "Oststraße in der Stadt",
+    "km": 1.81,
+    "breite": 12,
+    "steigung_prozent": 3.2,
+    "bruecken": 1,
+    "unterfuehrungen": 0
+   },
+   "B 2": {
+    "name": "Wallring",
+    "km": 2.36,
+    "breite": 60,
+    "steigung_prozent": 3.2,
+    "bruecken": 1,
+    "unterfuehrungen": 0
+   },
+   "B 1": {
+    "name": "Bahnhofsboulevard",
+    "km": 1.01,
+    "breite": 50,
+    "steigung_prozent": 2.4,
+    "bruecken": 0,
+    "unterfuehrungen": 0
+   },
+   "B 3": {
+    "name": "Hafenallee",
+    "km": 1.26,
+    "breite": 44,
+    "steigung_prozent": 3.1,
+    "bruecken": 0,
+    "unterfuehrungen": 0
+   },
+   "B 4": {
+    "name": "Seeallee",
+    "km": 1.98,
+    "breite": 44,
+    "steigung_prozent": 3.2,
+    "bruecken": 0,
+    "unterfuehrungen": 0
+   },
+   "B 5": {
+    "name": "Querboulevard",
+    "km": 3.91,
+    "breite": 50,
+    "steigung_prozent": 3.2,
+    "bruecken": 1,
+    "unterfuehrungen": 0
+   },
+   "B 6": {
+    "name": "Klosterboulevard",
+    "km": 0.76,
+    "breite": 50,
+    "steigung_prozent": 3.3,
+    "bruecken": 1,
+    "unterfuehrungen": 0
+   },
+   "B 7": {
+    "name": "Ostboulevard",
+    "km": 1.44,
+    "breite": 44,
+    "steigung_prozent": 3.2,
+    "bruecken": 0,
+    "unterfuehrungen": 0
+   },
+   "B 8": {
+    "name": "Südboulevard",
+    "km": 1.25,
+    "breite": 44,
+    "steigung_prozent": 2.9,
+    "bruecken": 1,
+    "unterfuehrungen": 0
+   },
+   "B 9": {
+    "name": "Südallee",
+    "km": 1.51,
+    "breite": 44,
+    "steigung_prozent": 3.4,
+    "bruecken": 1,
+    "unterfuehrungen": 0
+   },
+   "B 10": {
+    "name": "Ostallee",
+    "km": 1.79,
+    "breite": 44,
+    "steigung_prozent": 2.8,
+    "bruecken": 1,
+    "unterfuehrungen": 0
+   }
+  },
+  "altstadttunnel": {
+   "m": 2311,
+   "tiefste": 608.9
+  },
+  "gleise": {
+   "bahnstadt4": {
+    "km": 1.59,
+    "viadukt_m": 675
+   },
+   "bahnstadt2": {
+    "km": 2.16,
+    "viadukt_m": 0
+   }
+  },
+  "bahnhof": {
+   "x": 16691,
+   "y": 43018,
+   "hoehe": 639.6
+  },
+  "ufer": {
+   "Uferpark und Campingplatz": 1304,
+   "Promenade": 825,
+   "Hafen mit Fähranleger": 435,
+   "Altstadtkai": 1439,
+   "Promenade am Kloster und Ostufer": 2954,
+   "Badestrand und Naturufer": 810
+  },
+  "plaetze_ha": {
+   "Bahnhofsplatz": 2.2,
+   "Sternplatz": 2.83,
+   "Ostplatz": 1.76,
+   "Domplatz": 3.57,
+   "Klosterplatz": 1.65,
+   "Südplatz": 1.13,
+   "Mühlenplatz": 1.13,
+   "Hafenplatz": 1.8
+  },
+  "klosterpark_ha": 43.6,
+  "klostergarten_ha": 2.9,
+  "baeume": 6215
  }
 }
