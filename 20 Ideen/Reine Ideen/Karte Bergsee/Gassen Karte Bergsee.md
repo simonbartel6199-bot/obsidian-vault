@@ -31,7 +31,7 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 
 ## Wie viele Menschen passen in die Stadt?
 
-**Ergebnis:** Mit den niedrigeren Häusern passen rund **49.600** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben, und die Stadt liegt unter Simons 50.000. In Altstadt und Klosterviertel sind die gezeichneten Häuser gezählt, sonst ist geschätzt.
+**Ergebnis:** Mit den niedrigeren Häusern passen rund **49.700** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben, und die Stadt liegt unter Simons 50.000. In Altstadt, Klosterviertel und Barockviertel sind die gezeichneten Häuser gezählt, sonst ist geschätzt.
 
 | Viertel | Einwohner | vorher Platz für | Geschosse im Mittel | Wohnanteil |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 | **Hafenviertel** | 3.300 | 3.700 | 3,7 | 45 % |
 | **Bahnhofsviertel** | 8.300 | 9.600 | 3,8 | 45 % |
 | **Theaterviertel** | 5.100 | 5.800 | 3,7 | 50 % |
-| **Barockviertel** | 5.900 | 7.000 | 3 | 60 % |
+| **Barockviertel** | 6.000 | 7.000 | 3 | 60 % |
 | **Südviertel** | 4.400 | 5.000 | 3,5 | 70 % |
 | **Klosterviertel** | 2.500 | 2.900 | 2,2 | 70 % |
 | **Mühlenviertel** | 1.900 | 1.900 | 2 | 3 je Haus, 8 je Hof |
@@ -47,7 +47,7 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 | **Ostviertel** | 4.000 | 4.400 | 2,5 und 2 | 80 %, außen 3 je Haus |
 | **Westviertel** | 0 | 0 | 1,6 | keine Wohnungen |
 | **Westhang, Südrand, Ostrand** | 1.300 | 1.300 | | noch nicht gezeichnet |
-| **zusammen** | **49.600** | **54.900** | | |
+| **zusammen** | **49.700** | **54.900** | | |
 
 Welche Geschosszahl für welchen Baustil üblich wäre, steht in [[Baustile Karte Bergsee]].
 
@@ -167,7 +167,15 @@ Rund 690 große Häuser mit 51 ha Nutzfläche. Neben dem Bahnhofsviertel ist hie
 - **Mittlere Barockstraße (N 303), Gymnasiumstraße (N 300), Kanzleistraße (N 302):** gerade Straßen, wie sie zu einer geplanten barocken Stadterweiterung passen.
 - **Pfarrstraße (N 304), Ordensstraße (N 301):** ruhigere Wohnstraßen.
 
-Rund 1.040 Häuser mit 49 ha Nutzfläche. Der Stadtpark nimmt gut 21 ha ein.
+„Mach das“ (Simon, 02.01.2027, 00:16) zu Claudes Vorschlag, als Nächstes das Barockviertel zu zeichnen.
+
+### Häuser im Barockviertel *(Entwurf)*
+| Stil | Häuser | Wo |
+|---|---|---|
+| **Barocke Bürgerhäuser** | 1.500 | in geraden Reihen an allen Straßen, 9,5 bis 14,5 m breit |
+| **Barockpalais** | 60 | an Hauptstraßen und Boulevards, 20 bis 27 m breit |
+
+Im Mittel haben sie 3 Geschosse, zusammen sind es 50 ha Nutzfläche. Zum Stadtpark und zum Bach hin liegen Gärten. Der Stadtpark nimmt gut 21 ha ein. Maße und Mischung sind Vorschläge von Claude.
 
 ## Südviertel
 

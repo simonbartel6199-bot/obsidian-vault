@@ -2399,7 +2399,7 @@
   }
  },
  "stadt": {
-  "einwohner": 49600,
+  "einwohner": 49700,
   "viertel": {
    "Altstadt": {
     "ha": 199.0,
@@ -2423,7 +2423,7 @@
    },
    "Barockviertel": {
     "ha": 108.0,
-    "einwohner": 5900
+    "einwohner": 6000
    },
    "Südviertel": {
     "ha": 52.0,
@@ -2621,7 +2621,7 @@
   },
   "klosterpark_ha": 43.6,
   "klostergarten_ha": 2.9,
-  "baeume": 14105,
+  "baeume": 14405,
   "gassen": {
    "Altstadt": {
     "einwohner": 11500,
@@ -2842,13 +2842,13 @@
     "tiefster_block_m": 44
    },
    "Barockviertel": {
-    "einwohner": 5900,
+    "einwohner": 6000,
     "haeuser": {
      "Barock": {
-      "haeuser": 1040,
-      "geschosse": 3,
-      "nutzflaeche_ha": 48.9,
-      "platz_ew": 5900
+      "haeuser": 1559,
+      "geschosse": 3.0,
+      "nutzflaeche_ha": 50.0,
+      "platz_ew": 6000
      }
     },
     "gassen": 109,
@@ -2866,7 +2866,7 @@
     ],
     "bauland_ha": 52.7,
     "gassen_ha": 16.8,
-    "ew_je_ha_block": 112,
+    "ew_je_ha_block": 114,
     "bruecken": 0,
     "bachbruecken": 1,
     "treppen": 0,
@@ -2887,7 +2887,15 @@
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 0.0,
-    "gezeichnet": {},
+    "gezeichnet": {
+     "haeuser": 1559,
+     "stile": {
+      "Barockes Bürgerhaus": 1499,
+      "Barockpalais": 60
+     },
+     "geschosse": 2.97,
+     "grundflaeche_ha": 22.5
+    },
     "tiefster_block_m": 47
    },
    "Südviertel": {
@@ -3201,11 +3209,11 @@
   },
   "bau": {
    "bedarf": {
-    "jahrgang": 570,
-    "grund": 2282,
-    "mittel": 3422,
-    "oben": 684,
-    "beruf": 1027
+    "jahrgang": 572,
+    "grund": 2286,
+    "mittel": 3429,
+    "oben": 686,
+    "beruf": 1029
    },
    "schulzentrum": {
     "Grundschule": 200,
@@ -4138,7 +4146,7 @@
     "laengste": 8.3,
     "anteil": 100.0,
     "streng": 100.0,
-    "ew": 5900
+    "ew": 6000
    },
    "Südviertel": {
     "mittel": 4.1,
