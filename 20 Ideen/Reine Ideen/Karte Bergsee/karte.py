@@ -261,6 +261,7 @@ def ansicht(h, see, inseln, orte, linien, fluss, spitzen, zahlen, k):
     daten = dict(nx=h.shape[1], ny=h.shape[0], dx=DX, see=SEE, h=packen(u[:, 0].tobytes() + u[:, 1].tobytes()), ufer=ganz(see), inseln=[ganz(r) for r in inseln], baeche=[[round(a), ganz(p)] for a, p in linien], fluss=ganz(fluss),
                  orte=[dict(id=k, name=n, ew=e, km2=round(flaeche(p) / 1e6, 1), land=ganz(l), poly=ganz(p)) for k, n, e, l, p in orte], gipfel=[[round(a), b, c] for a, b, c in spitzen], zahlen=zahlen,
                  themen=[dict(name=n, k=packen(k[q].astype("u1").tobytes()), kl=[[b, f, U.ko(a)] for (_, b, f, *_), a in zip(l, U.km2(k[q], len(l)))]) for n, q, l in (("Gestein", "gestein", U.GESTEIN), ("Boden", "boden", U.BODEN), ("Lebensräume", "leben", U.LEBEN), ("Schutzgebiete", "schutz", U.SCHUTZ))] + [dict(name="Landnutzung", k=packen(a["grob"].astype("u1").tobytes()), kl=[[b, f, U.ko(v)] for (_, b, f, _), v in zip(N.LAND, N.flaechen_km2(a))])],
+                 tunnel=V.portale(k["verkehr"]),
                  verkehr=packen(json.dumps(V.daten(k["verkehr"]), separators=(",", ":"), ensure_ascii=False).encode()),
                  felder=packen(json.dumps(dict(y0=20000, farben=[q[3] for q in N.LAND], wald=N.waldpfad(a), hecken="".join(pfad(z) for z in a["hecken"]), felder=[[i, t, d] for (i, t), d in N.gruppen(a).items()])).encode()))
     return (HIER / "ansicht_vorlage.html").read_text(encoding="utf-8").replace("@@DATEN@@", json.dumps(daten, separators=(",", ":"), ensure_ascii=False))

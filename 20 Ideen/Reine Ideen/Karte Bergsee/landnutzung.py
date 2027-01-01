@@ -190,6 +190,11 @@ def anlegen(g, k, orte, baeche, zonen, trassen=None):
             for e, zahl in enumerate(stark, 1):
                 if zahl < 15: teil[t == e] = 0
                 elif e != stark.argmax() + 1: teil[t == e] = neu; neu += 1; art = np.r_[art, art[f]]; F = {a: np.r_[b, b[f]] for a, b in F.items()}
+        # schmale Reste (unter 1,6 ha) an der Trasse gehen im Nachbarfeld auf derselben Seite auf
+        nah_dran = np.unique(nr[nd.binary_dilation(korr, iterations=3)]); za = np.bincount(nr.ravel(), minlength=neu)
+        for f in nah_dran[(nah_dran > 0) & (za[nah_dran] < 40)]:
+            m = nr == f; i, j = np.nonzero(m); q = (slice(max(0, i.min() - 2), i.max() + 3), slice(max(0, j.min() - 2), j.max() + 3)); um = nr[q][nd.binary_dilation(m[q]) & ~m[q]]; um = um[um > 0]
+            if len(um): nr[m] = np.bincount(um).argmax()
         za = np.bincount(nr.ravel(), minlength=neu); ringe, _ = linien(nr); wf = np.where(korr & ~wasser, np.minimum(wf, .25), wf); wald &= ~korr
     # --- Zeichnen ---
     felder = [dict(art=int(art[f]), ringe=r, km2=float(za[f] * M * M / 1e6), hoehe=float(F["h"][f]), hang=float(F["s"][f]), form="frei", alm=bool(F["alm"][f]), xy=(float(F["x"][f]), float(F["y"][f]))) for f, r in sorted(ringe.items())]

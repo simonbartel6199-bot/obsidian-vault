@@ -118,7 +118,7 @@ const himmel=new THREE.Mesh(new THREE.SphereGeometry(150000,32,16),new THREE.Sha
 const baender=new THREE.Group();for(const o of F.orte){const p=paare(o.poly);p.push(p[0]);const v=[],a=[],hb=o.id=='stadt'?170:o.id=='west'?120:75;
 const an=(x,y)=>{const h=oben(x,y);v.push(x-B/2,h-4,y-L/2,x-B/2,h+hb,y-L/2);a.push(.62,0)};for(let i=0;i<p.length-1;i++){const [x,y]=p[i],[u,w]=p[i+1],n=Math.max(1,Math.ceil(Math.hypot(u-x,w-y)/50));for(let k=0;k<n;k++)an(x+(u-x)*k/n,y+(w-y)*k/n)}an(...p[0]);
 const e=[];for(let i=0;i<v.length/3-2;i+=2)e.push(i,i+1,i+2,i+2,i+1,i+3);const G=new THREE.BufferGeometry();G.setAttribute('position',new THREE.Float32BufferAttribute(v,3));G.setAttribute('a',new THREE.Float32BufferAttribute(a,1));G.setIndex(e);
-baender.add(new THREE.Mesh(G,new THREE.ShaderMaterial({transparent:true,depthWrite:false,side:THREE.DoubleSide,vertexShader:`attribute float a;varying float q;void main(){q=a;gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}`,fragmentShader:`varying float q;void main(){gl_FragColor=vec4(.85,.10,.10,q);}`})))}
+baender.add(new THREE.Mesh(G,new THREE.ShaderMaterial({transparent:true,depthWrite:false,side:THREE.DoubleSide,vertexShader:`attribute float a;varying float q;void main(){q=a*smoothstep(200.,1800.,length(position-cameraPosition));gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}`,fragmentShader:`varying float q;void main(){gl_FragColor=vec4(.85,.10,.10,q);}`})))}
 S.add(baender);
 // Straßen, Gleise und Fähren: nah in wahrer Breite mit Streifen und Schienen, fern als farbige Linie mit Mindestbreite
 const verkehr=new THREE.Group(),VU={bild:{value:1000},dunst:U.dunst};{const P=[],D=[],Q=[],E=[],FA=[],SP=[],SC=[],SE=[],pf=[];
@@ -143,6 +143,13 @@ if(I.z>.02){al*=step(fract(s/130.),.55)*.85;c=mix(F,vec3(1.),I.y>2.5?.0:.0);}
 float d=length(P-cameraPosition);c=mix(c,dunst,(1.-exp(-pow(d/95000.,1.35)))*.25);gl_FragColor=vec4(pow(c,vec3(.92)),al);}`}));M1.frustumCulled=false;M1.renderOrder=2;verkehr.add(M1);
 const G2=new THREE.BufferGeometry();G2.setAttribute('position',new THREE.Float32BufferAttribute(SP,3));G2.setAttribute('color',new THREE.Float32BufferAttribute(SC,3));G2.setIndex(SE);verkehr.add(new THREE.Mesh(G2,new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide})));
 const I3=new THREE.InstancedMesh(new THREE.BoxGeometry(1,1,1),new THREE.MeshBasicMaterial({color:0x918c83}),pf.length),m4=new THREE.Matrix4(),q4=new THREE.Quaternion(),hoch3=new THREE.Vector3(0,1,0);pf.forEach(([x,h,z,t,w,b],i)=>I3.setMatrixAt(i,m4.compose(new THREE.Vector3(x,h-t/2-1.5,z),q4.setFromAxisAngle(hoch3,w),new THREE.Vector3(b,t,2.5))));I3.frustumCulled=false;verkehr.add(I3)}
+// Bahntunnel: Portale mit zwei Röhren, Rettungsplatz und Zufahrt
+const mat=(c,o={})=>new THREE.MeshBasicMaterial({color:c,side:THREE.DoubleSide,...o}),fl=(p,c)=>{const G=new THREE.BufferGeometry(),n=p.length/2,v=[];for(const [x,y,h] of p)v.push(x-B/2,h,y-L/2);const e=[];for(let i=0;i<n-1;i++)e.push(2*i,2*i+1,2*i+2,2*i+2,2*i+1,2*i+3);G.setAttribute('position',new THREE.Float32BufferAttribute(v,3));G.setIndex(e);const M=new THREE.Mesh(G,mat(c,{polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-8}));verkehr.add(M)};
+for(const p of F.tunnel.portale){const g=new THREE.Group(),[x,y]=p.xy,w=Math.atan2(p.r[0],p.r[1]),kasten=(b,h,t,c,px,py,pz)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(b,h,t),mat(c));m.position.set(px,py,pz);g.add(m)};
+kasten(40,13,16,0xaaa69d,0,4.5,-8);kasten(42,1.2,18,0xc9c5bb,0,11.4,-8);kasten(36,1.5,46,0x7b756c,0,-.9,23);kasten(1.2,6,26,0xb4b0a7,-20,1,12);kasten(1.2,6,26,0xb4b0a7,20,1,12);
+for(const s of [-1,1]){const k=s*F.tunnel.abstand/2,ring=new THREE.Mesh(new THREE.CircleGeometry(5,40),mat(0xdedad0)),loch=new THREE.Mesh(new THREE.CircleGeometry(4.25,40),mat(0x0b0d0f));ring.position.set(k,3.6,.06);loch.position.set(k,3.6,.14);g.add(ring,loch);for(const e of [-.72,.72])kasten(.14,.2,46,0xc8c8cc,k+e,.02,23)}
+let bh=p.h;for(let i=0;i<=46;i+=6)for(const s of [-18,0,18])bh=Math.max(bh,oben(x+p.r[0]*i-p.r[1]*s,y+p.r[1]*i+p.r[0]*s)+.35);g.position.set(x-B/2,bh,y-L/2);g.rotation.y=w;verkehr.add(g);
+const q=paare(p.platz),hp=Math.max(p.h,...q.map(a=>oben(...a)))+.6;fl([[...q[0],hp],[...q[1],hp],[...q[3],hp],[...q[2],hp]],0x8b8e91);const z=paare(p.zufahrt),b=[];z.forEach(([u,v],i)=>{const [c,d]=z[Math.max(0,i-1)],[e,f]=z[Math.min(z.length-1,i+1)],l=Math.hypot(e-c,f-d)||1,nx=-(f-d)/l*3,ny=(e-c)/l*3,h=Math.max(oben(u+nx,v+ny),oben(u-nx,v-ny))+.8;b.push([u+nx,v+ny,i?h:hp],[u-nx,v-ny,i?h:hp])});fl(b,0x55585c)}
 S.add(verkehr);
 // Beschriftung
 const schilder=[],mitte=p=>{let a=0,x=0,y=0;p.forEach(([u,v],i)=>{const [s,t]=p[(i+1)%p.length],k=u*t-s*v;a+=k;x+=(u+s)*k;y+=(v+t)*k});return[x/3/a,y/3/a]};
@@ -167,7 +174,8 @@ const BL={'Überblick':[23500,81000,29000,18000,33000,0,`${B/1000} × ${L/1000} 
 'Felder':[21800,51200,1000,19700,46500,0,'Die Felder südlich der Stadt: eine Zone mit geraden Reihen, ringsum frei geformte Felder.'],
 'Uferstraße':[15750,37900,420,14500,38750,0,'Die vierstreifige Landstraße zwischen Stadt und großem Dorf läuft am Steilufer direkt am Wasser. Dahinter liegt die Bahn im Tunnel (gestrichelt).'],
 'Bergstraße':[18300,36000,2100,21300,33300,0,'Die schmale Straße zum kleinen Dorf, nur für Wirtschaft und Anlieger, schlängelt sich mit vielen Kehren durch die Berge.'],
-'Autobahn und Gleise':[18900,56500,2600,19200,47500,0,'Rechts des Flusses die Autobahn bis kurz vor die Stadt, links davon die vier Gleise bis zur Stadtgrenze.'],
+'Autobahn und Gleise':[17900,55500,2300,18300,46800,0,'Rechts des Flusses die Autobahn am Rand des Auwalds bis kurz vor die Stadt, links davon die vier Gleise bis zur Stadtgrenze.'],
+...Object.fromEntries(F.tunnel.portale.map(p=>{const [x,y]=p.xy,[a,b]=p.r,s=p.name=='Stadt'?1:-1;return['Tunnelportal '+p.name.split(' ')[0],[x+a*150-b*55*s,y+b*150+a*55*s,38,x,y,6,`Das Portal des Bahntunnels auf der Seite ${p.name=='Stadt'?'der Stadt':'des großen Dorfs'}: zwei Röhren mit je einem Gleis, daneben der Rettungsplatz.`]]})),
 'Weiden im Hügelland':[29300,55600,1100,27200,50600,0,'Weiden und Mähwiesen zwischen den Wäldern im südöstlichen Hügelland.'],
 'Tal im Süden':[18900,61500,1900,18100,52000,0,'Das Tal südlich der Stadt mit dem Abfluss des Sees und einzelnen Hügeln im flachen Boden.']};
 const wahl=$('blick');for(const n in BL)wahl.add(new Option(n));let flug=null;
