@@ -1239,7 +1239,7 @@
    },
    {
     "name": "Platz für Häuser, Hotels und Restaurants",
-    "ha": 21.9
+    "ha": 3.1
    },
    {
     "name": "Platz für Häuser, Hotels und Restaurants",
@@ -2621,6 +2621,649 @@
   },
   "klosterpark_ha": 43.6,
   "klostergarten_ha": 2.9,
-  "baeume": 6250
+  "baeume": 7374,
+  "bau": {
+   "bedarf": {
+    "jahrgang": 564,
+    "grund": 2254,
+    "mittel": 3381,
+    "oben": 676,
+    "beruf": 1014
+   },
+   "schulzentrum": {
+    "Grundschule": 170,
+    "Förderschule": 140,
+    "Hauptschule": 260,
+    "Realschule": 480,
+    "Gesamtschule": 850,
+    "Gymnasium": 750,
+    "Berufsschule": 1050
+   },
+   "schulen": {
+    "Grundschule Altstadt West": {
+     "kinder": 290,
+     "hof_m2": 3028
+    },
+    "Grundschule Altstadt Ost": {
+     "kinder": 290,
+     "hof_m2": 3028
+    },
+    "Grundschule Bahnhofsviertel": {
+     "kinder": 340,
+     "hof_m2": 3528
+    },
+    "Grundschule Hafenviertel": {
+     "kinder": 260,
+     "hof_m2": 2568
+    },
+    "Grundschule Barockviertel": {
+     "kinder": 270,
+     "hof_m2": 2568
+    },
+    "Grundschule Südviertel": {
+     "kinder": 220,
+     "hof_m2": 2148
+    },
+    "Grundschule Theaterviertel": {
+     "kinder": 200,
+     "hof_m2": 2148
+    },
+    "Grundschule Ostviertel": {
+     "kinder": 200,
+     "hof_m2": 2148
+    },
+    "Grundschule Westviertel": {
+     "kinder": 120,
+     "hof_m2": 2148
+    },
+    "Gymnasium am Barockviertel": {
+     "kinder": 800,
+     "hof_m2": 5568
+    },
+    "Gesamtschule Ost": {
+     "kinder": 850,
+     "hof_m2": 5568
+    }
+   },
+   "plaetze": [
+    {
+     "nr": 1,
+     "name": "Fußballstadion am Wasser",
+     "viertel": "Hafenviertel",
+     "ha": 4.0,
+     "l": 234,
+     "b": 171,
+     "wunsch": true
+    },
+    {
+     "nr": 2,
+     "name": "Arena zwischen den Häusern",
+     "viertel": "Bahnhofsviertel",
+     "ha": 2.21,
+     "l": 170,
+     "b": 130,
+     "wunsch": true
+    },
+    {
+     "nr": 3,
+     "name": "Kurpark mit Kurhaus",
+     "viertel": "Kurviertel",
+     "ha": 4.32,
+     "l": 360,
+     "b": 120,
+     "wunsch": true
+    },
+    {
+     "nr": 4,
+     "name": "Stadtpark",
+     "viertel": "Barockviertel",
+     "ha": 21.46,
+     "l": 580,
+     "b": 370,
+     "wunsch": true
+    },
+    {
+     "nr": 5,
+     "name": "Oper",
+     "viertel": "Theaterviertel",
+     "ha": 1.0,
+     "l": 125,
+     "b": 80,
+     "wunsch": true
+    },
+    {
+     "nr": 6,
+     "name": "Großes Museum",
+     "viertel": "Theaterviertel",
+     "ha": 1.78,
+     "l": 170,
+     "b": 105,
+     "wunsch": true
+    },
+    {
+     "nr": 7,
+     "name": "Kino",
+     "viertel": "Bahnhofsviertel",
+     "ha": 0.32,
+     "l": 70,
+     "b": 45,
+     "wunsch": true
+    },
+    {
+     "nr": 8,
+     "name": "Rathaus",
+     "viertel": "Altstadt",
+     "ha": 0.47,
+     "l": 95,
+     "b": 50,
+     "wunsch": true
+    },
+    {
+     "nr": 9,
+     "name": "Marktplatz",
+     "viertel": "Altstadt",
+     "ha": 1.08,
+     "l": 120,
+     "b": 90,
+     "wunsch": true
+    },
+    {
+     "nr": 10,
+     "name": "Shoppingmall",
+     "viertel": "Bahnhofsviertel",
+     "ha": 1.65,
+     "l": 165,
+     "b": 100,
+     "wunsch": true
+    },
+    {
+     "nr": 11,
+     "name": "Supermarkt West",
+     "viertel": "Westviertel",
+     "ha": 0.7,
+     "l": 100,
+     "b": 70,
+     "wunsch": true
+    },
+    {
+     "nr": 12,
+     "name": "Supermarkt Ost",
+     "viertel": "Ostviertel",
+     "ha": 0.7,
+     "l": 100,
+     "b": 70,
+     "wunsch": true
+    },
+    {
+     "nr": 13,
+     "name": "Schulzentrum",
+     "viertel": "Mühlenviertel",
+     "ha": 8.74,
+     "l": 380,
+     "b": 230,
+     "wunsch": true
+    },
+    {
+     "nr": 14,
+     "name": "Grundschule Altstadt West",
+     "viertel": "Altstadt",
+     "ha": 0.56,
+     "l": 80,
+     "b": 70,
+     "wunsch": true
+    },
+    {
+     "nr": 15,
+     "name": "Grundschule Altstadt Ost",
+     "viertel": "Altstadt",
+     "ha": 0.56,
+     "l": 80,
+     "b": 70,
+     "wunsch": true
+    },
+    {
+     "nr": 16,
+     "name": "Grundschule Bahnhofsviertel",
+     "viertel": "Bahnhofsviertel",
+     "ha": 0.64,
+     "l": 85,
+     "b": 75,
+     "wunsch": true
+    },
+    {
+     "nr": 17,
+     "name": "Grundschule Hafenviertel",
+     "viertel": "Hafenviertel",
+     "ha": 0.49,
+     "l": 75,
+     "b": 65,
+     "wunsch": true
+    },
+    {
+     "nr": 18,
+     "name": "Grundschule Barockviertel",
+     "viertel": "Barockviertel",
+     "ha": 0.49,
+     "l": 75,
+     "b": 65,
+     "wunsch": true
+    },
+    {
+     "nr": 19,
+     "name": "Grundschule Südviertel",
+     "viertel": "Südviertel",
+     "ha": 0.42,
+     "l": 70,
+     "b": 60,
+     "wunsch": true
+    },
+    {
+     "nr": 20,
+     "name": "Grundschule Theaterviertel",
+     "viertel": "Theaterviertel",
+     "ha": 0.42,
+     "l": 70,
+     "b": 60,
+     "wunsch": true
+    },
+    {
+     "nr": 21,
+     "name": "Grundschule Ostviertel",
+     "viertel": "Ostviertel",
+     "ha": 0.42,
+     "l": 70,
+     "b": 60,
+     "wunsch": true
+    },
+    {
+     "nr": 22,
+     "name": "Grundschule Westviertel",
+     "viertel": "Westviertel",
+     "ha": 0.42,
+     "l": 70,
+     "b": 60,
+     "wunsch": true
+    },
+    {
+     "nr": 23,
+     "name": "Gymnasium am Barockviertel",
+     "viertel": "Barockviertel",
+     "ha": 0.94,
+     "l": 105,
+     "b": 90,
+     "wunsch": true
+    },
+    {
+     "nr": 24,
+     "name": "Gesamtschule Ost",
+     "viertel": "Ostviertel",
+     "ha": 0.94,
+     "l": 105,
+     "b": 90,
+     "wunsch": true
+    },
+    {
+     "nr": 25,
+     "name": "Hauptfriedhof",
+     "viertel": "Ostrand",
+     "ha": 17.16,
+     "l": 440,
+     "b": 390,
+     "wunsch": true
+    },
+    {
+     "nr": 26,
+     "name": "Baumarkt mit Gartencenter",
+     "viertel": "Westviertel",
+     "ha": 1.43,
+     "l": 130,
+     "b": 110,
+     "wunsch": true
+    },
+    {
+     "nr": 27,
+     "name": "Cash & Carry",
+     "viertel": "Westviertel",
+     "ha": 1.43,
+     "l": 130,
+     "b": 110,
+     "wunsch": true
+    },
+    {
+     "nr": 28,
+     "name": "Möbelhaus",
+     "viertel": "Westviertel",
+     "ha": 1.54,
+     "l": 140,
+     "b": 110,
+     "wunsch": true
+    },
+    {
+     "nr": 29,
+     "name": "Fachmärkte",
+     "viertel": "Westviertel",
+     "ha": 1.69,
+     "l": 130,
+     "b": 130,
+     "wunsch": true
+    },
+    {
+     "nr": 30,
+     "name": "Schwimmbad",
+     "viertel": "Westviertel",
+     "ha": 1.88,
+     "l": 150,
+     "b": 125,
+     "wunsch": true
+    },
+    {
+     "nr": 31,
+     "name": "Kletterpark",
+     "viertel": "Westviertel",
+     "ha": 1.38,
+     "l": 110,
+     "b": 125,
+     "wunsch": true
+    },
+    {
+     "nr": 32,
+     "name": "Bowlinghalle",
+     "viertel": "Westviertel",
+     "ha": 0.63,
+     "l": 90,
+     "b": 70,
+     "wunsch": true
+    },
+    {
+     "nr": 33,
+     "name": "Autohäuser",
+     "viertel": "Westviertel",
+     "ha": 2.0,
+     "l": 250,
+     "b": 80,
+     "wunsch": true
+    },
+    {
+     "nr": 34,
+     "name": "Industriegebiet mit Güterbahnhof",
+     "viertel": "Westviertel",
+     "ha": 9.2,
+     "l": 400,
+     "b": 230,
+     "wunsch": true
+    },
+    {
+     "nr": 35,
+     "name": "Läden und Gewerbe Ost",
+     "viertel": "Ostviertel",
+     "ha": 2.6,
+     "l": 200,
+     "b": 130,
+     "wunsch": true
+    },
+    {
+     "nr": 36,
+     "name": "Stadtkirche",
+     "viertel": "Altstadt",
+     "ha": 0.38,
+     "l": 82,
+     "b": 46,
+     "wunsch": true
+    },
+    {
+     "nr": 37,
+     "name": "Hafenkirche",
+     "viertel": "Hafenviertel",
+     "ha": 0.33,
+     "l": 72,
+     "b": 46,
+     "wunsch": true
+    },
+    {
+     "nr": 38,
+     "name": "Kurkapelle",
+     "viertel": "Kurviertel",
+     "ha": 0.29,
+     "l": 62,
+     "b": 46,
+     "wunsch": true
+    },
+    {
+     "nr": 39,
+     "name": "Kirche am Bahnhof",
+     "viertel": "Bahnhofsviertel",
+     "ha": 0.35,
+     "l": 77,
+     "b": 46,
+     "wunsch": true
+    },
+    {
+     "nr": 40,
+     "name": "Nordkirche",
+     "viertel": "Bahnhofsviertel",
+     "ha": 0.32,
+     "l": 70,
+     "b": 46,
+     "wunsch": true
+    },
+    {
+     "nr": 41,
+     "name": "Theaterkirche",
+     "viertel": "Theaterviertel",
+     "ha": 0.33,
+     "l": 72,
+     "b": 46,
+     "wunsch": true
+    },
+    {
+     "nr": 42,
+     "name": "Hofkirche",
+     "viertel": "Barockviertel",
+     "ha": 0.37,
+     "l": 80,
+     "b": 46,
+     "wunsch": true
+    },
+    {
+     "nr": 43,
+     "name": "Pfarrkirche am Park",
+     "viertel": "Barockviertel",
+     "ha": 0.32,
+     "l": 70,
+     "b": 46,
+     "wunsch": true
+    },
+    {
+     "nr": 44,
+     "name": "Südkirche",
+     "viertel": "Südviertel",
+     "ha": 0.33,
+     "l": 72,
+     "b": 46,
+     "wunsch": true
+    },
+    {
+     "nr": 45,
+     "name": "Mühlenkirche",
+     "viertel": "Mühlenviertel",
+     "ha": 0.32,
+     "l": 70,
+     "b": 46,
+     "wunsch": true
+    },
+    {
+     "nr": 46,
+     "name": "Ostkirche",
+     "viertel": "Ostviertel",
+     "ha": 0.35,
+     "l": 77,
+     "b": 46,
+     "wunsch": true
+    },
+    {
+     "nr": 47,
+     "name": "Kirche an der Ostallee",
+     "viertel": "Ostviertel",
+     "ha": 0.31,
+     "l": 67,
+     "b": 46,
+     "wunsch": true
+    },
+    {
+     "nr": 48,
+     "name": "Westkirche",
+     "viertel": "Westviertel",
+     "ha": 0.33,
+     "l": 72,
+     "b": 46,
+     "wunsch": true
+    },
+    {
+     "nr": 49,
+     "name": "Hangkapelle",
+     "viertel": "Westhang",
+     "ha": 0.24,
+     "l": 52,
+     "b": 46,
+     "wunsch": true
+    },
+    {
+     "nr": 50,
+     "name": "Feldkapelle",
+     "viertel": "Südrand",
+     "ha": 0.24,
+     "l": 52,
+     "b": 46,
+     "wunsch": true
+    },
+    {
+     "nr": 51,
+     "name": "Seekapelle",
+     "viertel": "Ostrand",
+     "ha": 0.24,
+     "l": 52,
+     "b": 46,
+     "wunsch": true
+    },
+    {
+     "nr": 52,
+     "name": "Krankenhaus",
+     "viertel": "Ostviertel",
+     "ha": 5.25,
+     "l": 250,
+     "b": 210,
+     "wunsch": false
+    },
+    {
+     "nr": 53,
+     "name": "Feuerwache",
+     "viertel": "Mühlenviertel",
+     "ha": 0.77,
+     "l": 110,
+     "b": 70,
+     "wunsch": false
+    },
+    {
+     "nr": 54,
+     "name": "Polizei",
+     "viertel": "Theaterviertel",
+     "ha": 0.35,
+     "l": 70,
+     "b": 50,
+     "wunsch": false
+    },
+    {
+     "nr": 55,
+     "name": "Gericht und Hauptpost",
+     "viertel": "Barockviertel",
+     "ha": 0.71,
+     "l": 110,
+     "b": 65,
+     "wunsch": false
+    },
+    {
+     "nr": 56,
+     "name": "Stadtbibliothek und Volkshochschule",
+     "viertel": "Theaterviertel",
+     "ha": 0.54,
+     "l": 90,
+     "b": 60,
+     "wunsch": false
+    },
+    {
+     "nr": 57,
+     "name": "Schauspielhaus",
+     "viertel": "Theaterviertel",
+     "ha": 0.44,
+     "l": 80,
+     "b": 55,
+     "wunsch": false
+    },
+    {
+     "nr": 58,
+     "name": "Markthalle",
+     "viertel": "Südviertel",
+     "ha": 0.45,
+     "l": 90,
+     "b": 50,
+     "wunsch": false
+    },
+    {
+     "nr": 59,
+     "name": "Busbahnhof",
+     "viertel": "Westviertel",
+     "ha": 0.52,
+     "l": 130,
+     "b": 40,
+     "wunsch": false
+    },
+    {
+     "nr": 60,
+     "name": "Straßenbahnhof",
+     "viertel": "Westviertel",
+     "ha": 1.61,
+     "l": 170,
+     "b": 95,
+     "wunsch": false
+    },
+    {
+     "nr": 61,
+     "name": "Sportplätze",
+     "viertel": "Mühlenviertel",
+     "ha": 4.08,
+     "l": 240,
+     "b": 170,
+     "wunsch": false
+    },
+    {
+     "nr": 62,
+     "name": "Bauhof und Wertstoffhof",
+     "viertel": "Westviertel",
+     "ha": 1.65,
+     "l": 150,
+     "b": 110,
+     "wunsch": false
+    },
+    {
+     "nr": 63,
+     "name": "Stadtwerke und Umspannwerk",
+     "viertel": "Westviertel",
+     "ha": 1.43,
+     "l": 130,
+     "b": 110,
+     "wunsch": false
+    },
+    {
+     "nr": 64,
+     "name": "Klärwerk",
+     "viertel": "Südrand",
+     "ha": 3.3,
+     "l": 220,
+     "b": 150,
+     "wunsch": false
+    }
+   ],
+   "einkaufsstrasse_m": 1305
+  }
  }
 }

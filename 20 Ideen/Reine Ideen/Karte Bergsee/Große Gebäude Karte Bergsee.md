@@ -1,0 +1,121 @@
+---
+typ: idee
+dokumentart: arbeit
+art: Landschaft
+status: entwurf
+tags: [idee]
+---
+# Große Gebäude Karte Bergsee
+
+*(Entwurf)* Gehört zu [[Stadt Karte Bergsee]]. Was in die Stadt kommt, hat Simon festgelegt; Lage, Größe und Kinderzahlen sind Vorschläge von Claude. Der eigene Teil „Was noch in die Stadt muss“ antwortet auf Simons Frage und ist noch nicht bestätigt.
+
+„Wir gehen bei den Gassen und Straßen viertel für viertel vor. Aber erstmal planen wir weitere große Gebäude und Plätze, damit wir die Straßen außenherum planen können. Was auf jeden Fall in die Stadt kommt ist die Arena zwischen den Häusern und das Fußballstadion am Wasser in diese Stadt. Wir brauchen einen Kurpark, eine Oper, einen Stadtpark im Ähnlichen Stil wie der Park um das Footballstadion (den Park nehmen wir nur als Inspiration. Unsrer wird rechteckig und ohne Stadion), ein Schulzentrum mit allen Schulformen, dann alle Schulen mit Hof für alle schulberechtigten Kinder (das musst du ausrechen, die Stadt später soll einen etwas jüngeren Altersdurschnitt haben) im Ost- und Westviertel einen Supermarkt, eine Shoppingmall, am Rand von Ost- und Westviertel ein Cluster mit verschiedenen Geschäften des alltäglichen Bedarfs (Baumärkte, Drogerien, Möbelhäuser, Tierhandel, und was es sonst noch alles gibt (das kommt eher nach West). Schwimmbad, Bowlinghalle, Kletterpark, Autohäuser, Industrie, C&C, und uns fallen bestimmt noch Sachen ein)). Dazu Hauptfriedhof, ein großes Museum, Kino, Rathaus, in jedem Viertel (außer Klosterviertel) 1-2 Kirchen, eine Einkaufsstaßen, Marktplatz. Fällt dir was ein, was unbedingt in eine Stadt muss?“ (Simon, 01.01.2027)
+
+![[Karte Bergsee Stadtplan.svg]]
+
+Auf dem Plan haben Simons Wünsche gefüllte Nummern, die Vorschläge weiße. Die Farbflächen sind Grundstücke, die kräftigen Formen mögliche Baukörper.
+
+## Wünsche von Simon
+| Nr. | Was | Viertel | Grundstück | Gedanke |
+|---|---|---|---|---|
+| 1 | **Fußballstadion am Wasser** | Hafenviertel | 234 × 171 m, 4,0 ha | 31.073 Plätze. Tribüne zur Straße in der Häuserzeile, Glasfront direkt am See. |
+| 2 | **Arena zwischen den Häusern** | Bahnhofsviertel | 170 × 130 m, 2,2 ha | rund 11.000 Plätze, Glasfront nach Süden zur Straße, links und rechts Häuser. |
+| 3 | **Kurpark mit Kurhaus** | Kurviertel | 360 × 120 m, 4,3 ha | Kurhaus, Trinkhalle und Musikpavillon, direkt am See. |
+| 4 | **Stadtpark** | Barockviertel | 580 × 370 m, 21,5 ha | rechteckig, mit Orangerie, Palmenhaus, Teich, Alleen, Spielplätzen und Cafés nach dem Vorbild des Parks am Footballstadion, ohne Stadion. |
+| 5 | **Oper** | Theaterviertel | 125 × 80 m, 1,0 ha | mit Opernplatz zur Südallee. |
+| 6 | **Großes Museum** | Theaterviertel | 170 × 105 m, 1,8 ha | vier Flügel um zwei Höfe. |
+| 7 | **Kino** | Bahnhofsviertel | 70 × 45 m, 0,3 ha | Lichtspielhaus der Belle Époque an der Seeallee. |
+| 8 | **Rathaus** | Altstadt | 95 × 50 m, 0,5 ha | mit Turm am Marktplatz. |
+| 9 | **Marktplatz** | Altstadt | 120 × 90 m, 1,1 ha | Wochenmarkt zwischen Dom und Rathaus. |
+| 10 | **Shoppingmall** | Bahnhofsviertel | 165 × 100 m, 1,6 ha | als Galerie mit Glasdach hinter einer historischen Fassade, zwischen Bahnhof und Sternplatz. |
+| 11 | **Supermarkt West** | Westviertel | 100 × 70 m, 0,7 ha | mit Stellplätzen an der Weststraße. |
+| 12 | **Supermarkt Ost** | Ostviertel | 100 × 70 m, 0,7 ha | mit Stellplätzen nahe dem Ostplatz. |
+| 13 | **Schulzentrum** | Mühlenviertel | 380 × 230 m, 8,7 ha | alle Schulformen: Grund-, Förder-, Haupt- und Realschule, Gesamtschule, Gymnasium und Berufsschule, dazu Mensa und Dreifachhalle. |
+| 25 | **Hauptfriedhof** | Ostrand | 440 × 390 m, 17,2 ha | mit Kapelle und alten Alleen, außerhalb des Stadtrings. |
+| 26 | **Baumarkt mit Gartencenter** | Westviertel | 130 × 110 m, 1,4 ha |  |
+| 27 | **Cash & Carry** | Westviertel | 130 × 110 m, 1,4 ha |  |
+| 28 | **Möbelhaus** | Westviertel | 140 × 110 m, 1,5 ha |  |
+| 29 | **Fachmärkte** | Westviertel | 130 × 130 m, 1,7 ha | Drogerie, Tierhandel, Elektro, Schuhe, Sport, Getränke, Bau- und Hobbybedarf. |
+| 30 | **Schwimmbad** | Westviertel | 150 × 125 m, 1,9 ha | Hallenbad mit Freibad. |
+| 31 | **Kletterpark** | Westviertel | 110 × 125 m, 1,4 ha | Kletterhalle und Seilgarten. |
+| 32 | **Bowlinghalle** | Westviertel | 90 × 70 m, 0,6 ha |  |
+| 33 | **Autohäuser** | Westviertel | 250 × 80 m, 2,0 ha | drei Häuser mit Werkstatt. |
+| 34 | **Industriegebiet mit Güterbahnhof** | Westviertel | 400 × 230 m, 9,2 ha | am Gleis, mit Bahnwerkstatt. |
+| 35 | **Läden und Gewerbe Ost** | Ostviertel | 200 × 130 m, 2,6 ha | kleiner Baumarkt, Drogerie, Gartencenter, Tankstelle und Ladepark. |
+
+- **Arena und Stadion** haben die Maße aus [[Idee Sportarena]] und [[Idee Fußballstadion]]. Die Arena steht beim Bahnhof, das Stadion am Seeufer zwischen Seeallee und Fähranleger. Die Uferpromenade läuft dort über die Uferterrasse des Stadions.
+- **Einkaufsstraße:** 1,3 km ohne Autos vom Fähranleger am Dom vorbei zum Marktplatz.
+- **Stadtpark** nimmt Alleen, Orangerie, Palmenhaus, Teich und Festwiese aus dem Park von [[Idee Footballstadion]] auf. Er ist rechteckig und hat kein Stadion.
+
+## Schulen
+In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 49.000 Einwohnern sind das 564 Kinder je Jahrgang.
+
+| Stufe | Kinder | Plätze |
+|---|---|---|
+| **Grundschule, 4 Jahrgänge** | 2.254 | 2.410 |
+| **Klasse 5 bis 10 und Oberstufe** (40 % in der Oberstufe) | 4.057 | 4.080 |
+| **Berufsschule** (60 % nach Klasse 10) | 1.014 | 1.050 |
+
+**Schulzentrum:** Grundschule 170, Förderschule 140, Hauptschule 260, Realschule 480, Gesamtschule 850, Gymnasium 750, Berufsschule 1.050, zusammen 3.700 Plätze. Seine Grundschule ist für Mühlen- und Klosterviertel gedacht.
+
+| Nr. | Weitere Schule | Kinder | Schulhof |
+|---|---|---|---|
+| 14 | **Grundschule Altstadt West** | 290 | 3.000 m² |
+| 15 | **Grundschule Altstadt Ost** | 290 | 3.000 m² |
+| 16 | **Grundschule Bahnhofsviertel** | 340 | 3.500 m² |
+| 17 | **Grundschule Hafenviertel** | 260 | 2.600 m² |
+| 18 | **Grundschule Barockviertel** | 270 | 2.600 m² |
+| 19 | **Grundschule Südviertel** | 220 | 2.100 m² |
+| 20 | **Grundschule Theaterviertel** | 200 | 2.100 m² |
+| 21 | **Grundschule Ostviertel** | 200 | 2.100 m² |
+| 22 | **Grundschule Westviertel** | 120 | 2.100 m² |
+| 23 | **Gymnasium am Barockviertel** | 800 | 5.600 m² |
+| 24 | **Gesamtschule Ost** | 850 | 5.600 m² |
+
+Der Hof ist mit mindestens 8 m² je Grundschulkind und 5 m² je älterem Kind bemessen, das entspricht der [Empfehlung in Berlin](https://www.dkhw.de/filestorage/1_Informieren/1.1_Unsere_Themen/Kinderrechte/Kinderrechte-Index/2025/Indikatoren_Datengrundlage/Ruhe_Freizeit_Spiel/Landesvorgaben_zur_Mindestgroesse_von_Schulhoefen.pdf). Der Anteil der Oberstufe und die Verteilung auf die Schulformen sind Annahmen.
+
+## Kirchen
+- **Altstadt:** Stadtkirche (36)
+- **Hafenviertel:** Hafenkirche (37)
+- **Kurviertel:** Kurkapelle (38)
+- **Bahnhofsviertel:** Kirche am Bahnhof (39), Nordkirche (40)
+- **Theaterviertel:** Theaterkirche (41)
+- **Barockviertel:** Hofkirche (42), Pfarrkirche am Park (43)
+- **Südviertel:** Südkirche (44)
+- **Mühlenviertel:** Mühlenkirche (45)
+- **Ostviertel:** Ostkirche (46), Kirche an der Ostallee (47)
+- **Westviertel:** Westkirche (48)
+- **Westhang:** Hangkapelle (49)
+- **Südrand:** Feldkapelle (50)
+- **Ostrand:** Seekapelle (51)
+
+Dazu kommt in der Altstadt die Kathedrale. Das Klosterviertel hat die Klosterkirche.
+
+## Was noch in die Stadt muss
+| Nr. | Was | Viertel | Grundstück | Gedanke |
+|---|---|---|---|---|
+| 52 | **Krankenhaus** | Ostviertel | 250 × 210 m, 5,2 ha | rund 300 Betten, mit Garten und Notaufnahme. |
+| 53 | **Feuerwache** | Mühlenviertel | 110 × 70 m, 0,8 ha | am Stadtring und am Zubringer. |
+| 54 | **Polizei** | Theaterviertel | 70 × 50 m, 0,3 ha |  |
+| 55 | **Gericht und Hauptpost** | Barockviertel | 110 × 65 m, 0,7 ha |  |
+| 56 | **Stadtbibliothek und Volkshochschule** | Theaterviertel | 90 × 60 m, 0,5 ha |  |
+| 57 | **Schauspielhaus** | Theaterviertel | 80 × 55 m, 0,4 ha | für Theater, Konzerte und die Musikschule. |
+| 58 | **Markthalle** | Südviertel | 90 × 50 m, 0,5 ha | aus Eisen und Glas. |
+| 59 | **Busbahnhof** | Westviertel | 130 × 40 m, 0,5 ha | auf der Westseite des Bahnhofs, dort dürfen Autos fahren. |
+| 60 | **Straßenbahnhof** | Westviertel | 170 × 95 m, 1,6 ha | Halle und Werkstatt für Straßenbahnen und Busse. |
+| 61 | **Sportplätze** | Mühlenviertel | 240 × 170 m, 4,1 ha | Laufbahn, zwei Spielfelder und Vereinsheim, auch für das Schulzentrum. |
+| 62 | **Bauhof und Wertstoffhof** | Westviertel | 150 × 110 m, 1,6 ha |  |
+| 63 | **Stadtwerke und Umspannwerk** | Westviertel | 130 × 110 m, 1,4 ha |  |
+| 64 | **Klärwerk** | Südrand | 220 × 150 m, 3,3 ha | unterhalb der Stadt, das gereinigte Wasser geht in den Fluss und nie in den See. |
+
+- **Krankenhaus:** 2017 gab es in Deutschland rund [500.000 Betten](https://www.destatis.de/DE/Presse/Pressemitteilungen/2020/03/PD20_N011_231.html), etwa 6 je 1.000 Einwohner. Für die Stadt sind das rund 300.
+- **Hauptfriedhof:** Kommunen halten im Schnitt [4,7 m² je Einwohner](https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/bbsr-online/2026/bbsr-online-03-2026-dl.pdf?__blob=publicationFile&v=2) vor, der dort genannte Richtwert liegt bei 2,5 m². Die 17 ha liegen mit 3,5 m² dazwischen.
+- **Kommt mit den Straßen der Viertel:** rund 25 Kitas (grob geschätzt), Arztpraxen, Apotheken, Pflegeheime, Hotels, Spielplätze und Haltestellen.
+
+## Ändern
+Jeder Bauplatz ist eine Zeile in `bauplaetze.py`: Mitte, Länge, Breite und Drehung. Danach `python3 karte.py` ausführen. Der Bau bricht ab, wenn ein Platz auf einer Straße, den Gleisen, einem Bach oder einem Nachbarn liegt oder über eine Viertelgrenze ragt.
+
+## Offene Fragen
+- Mall, Märkte, Arena und Stadion passen nicht zu „nichts wurde nach dem ersten Weltkrieg gebaut“. Vorschlag: In der Mitte stehen sie hinter historischen Fassaden, neu gebaut wird nur hinter den Gleisen im Westen und am Ostrand.
+- Straßenbahnlinien und Zufahrten der großen Gebäude.
+- Name und Verein für Arena und Stadion.
