@@ -739,13 +739,13 @@
  "landnutzung": {
   "zonen": {
    "Raine, Hecken und Uferstreifen": [
-    3.6,
+    3.5,
     0.7,
-    6.7,
+    6.6,
     3.5,
     0.0,
     0.0,
-    14.5
+    14.4
    ],
    "Orte, Nutzung folgt": [
     15.7,
@@ -766,7 +766,7 @@
     24.2
    ],
    "Gerste, Hafer und Roggen": [
-    9.0,
+    9.1,
     0.0,
     6.2,
     0.0,
@@ -811,13 +811,13 @@
     1.8
    ],
    "Kleegras": [
-    14.8,
+    15.0,
     0.0,
     12.1,
     0.0,
     0.0,
     0.0,
-    26.9
+    27.1
    ],
    "Obstwiesen": [
     2.0,
@@ -874,13 +874,13 @@
     8.3
    ],
    "Wald": [
-    28.3,
+    28.0,
     4.5,
     706.1,
     342.6,
     2.8,
     0.0,
-    1084.3
+    1084.0
    ],
    "Moor, Schilf und Naturwiesen": [
     5.8,
@@ -930,30 +930,30 @@
   },
   "felder": {
    "Weizen und Dinkel": {
-    "anzahl": 423,
-    "median_ha": 4.4,
+    "anzahl": 408,
+    "median_ha": 4.7,
     "hoehe": [
      590,
-     628,
+     629,
      968
     ],
     "hang_max": 17,
     "hang": 3
    },
    "Gerste, Hafer und Roggen": {
-    "anzahl": 278,
-    "median_ha": 4.6,
+    "anzahl": 269,
+    "median_ha": 4.8,
     "hoehe": [
      596,
      633,
      975
     ],
     "hang_max": 17,
-    "hang": 6
+    "hang": 7
    },
    "Kartoffeln": {
-    "anzahl": 126,
-    "median_ha": 4.8,
+    "anzahl": 120,
+    "median_ha": 5.3,
     "hoehe": [
      593,
      622,
@@ -963,22 +963,22 @@
     "hang": 3
    },
    "Raps": {
-    "anzahl": 93,
-    "median_ha": 4.4,
+    "anzahl": 88,
+    "median_ha": 4.7,
     "hoehe": [
      593,
-     620,
+     621,
      652
     ],
     "hang_max": 6,
     "hang": 3
    },
    "Mais": {
-    "anzahl": 100,
-    "median_ha": 4.2,
+    "anzahl": 94,
+    "median_ha": 4.4,
     "hoehe": [
      597,
-     616,
+     617,
      655
     ],
     "hang_max": 6,
@@ -996,8 +996,8 @@
     "hang": 3
    },
    "Kleegras": {
-    "anzahl": 473,
-    "median_ha": 4.7,
+    "anzahl": 462,
+    "median_ha": 4.8,
     "hoehe": [
      589,
      634,
@@ -1007,11 +1007,11 @@
     "hang": 6
    },
    "Obstwiesen": {
-    "anzahl": 75,
-    "median_ha": 4.8,
+    "anzahl": 71,
+    "median_ha": 4.9,
     "hoehe": [
      621,
-     654,
+     655,
      767
     ],
     "hang_max": 36,
@@ -1029,7 +1029,7 @@
     "hang": 17
    },
    "Mähwiesen": {
-    "anzahl": 1104,
+    "anzahl": 1098,
     "median_ha": 5.6,
     "hoehe": [
      584,
@@ -1040,7 +1040,7 @@
     "hang": 20
    },
    "Kuhweiden": {
-    "anzahl": 1334,
+    "anzahl": 1332,
     "median_ha": 6.0,
     "hoehe": [
      595,
@@ -1063,7 +1063,7 @@
    },
    "Ziegenweiden": {
     "anzahl": 126,
-    "median_ha": 5.8,
+    "median_ha": 5.9,
     "hoehe": [
      639,
      1131,
@@ -1082,43 +1082,43 @@
    "Schafweiden": 9.2,
    "Ziegenweiden": 4.1
   },
-  "anzahl": 4754,
+  "anzahl": 4690,
   "groesse_ha": [
    1.3,
-   5.4,
-   14.2
+   5.5,
+   14.3
   ],
   "hecken_km": 604
  },
  "verkehr": {
   "autobahn": {
    "name": "Autobahn, 2 × 2 Fahrstreifen",
-   "km": 16.8,
+   "km": 14.9,
    "breite": 31,
-   "steigung_prozent": 4.0,
-   "engste_kurve": 1188,
+   "steigung_prozent": 2.78,
+   "engste_kurve": 1142,
    "hoehe": [
-    593,
-    681
+    590,
+    624
    ],
    "tunnel_m": 0,
    "tunnel": 0,
-   "bruecken_m": 630,
-   "bruecken": 5
+   "bruecken_m": 405,
+   "bruecken": 3
   },
   "zubringer": {
    "name": "Zubringer von der Autobahn zum See, 2 × 2 Fahrstreifen",
-   "km": 3.2,
+   "km": 2.9,
    "breite": 21,
-   "steigung_prozent": 2.53,
-   "engste_kurve": 357,
+   "steigung_prozent": 2.57,
+   "engste_kurve": 890,
    "hoehe": [
-    628,
-    648
+    621,
+    632
    ],
    "tunnel_m": 0,
    "tunnel": 0,
-   "bruecken_m": 165,
+   "bruecken_m": 105,
    "bruecken": 1
   },
   "uferstrasse": {
@@ -1156,7 +1156,7 @@
    "km": 15.4,
    "breite": 24,
    "steigung_prozent": 1.25,
-   "engste_kurve": 3884,
+   "engste_kurve": 3850,
    "hoehe": [
     591,
     639
@@ -1168,16 +1168,16 @@
   },
   "bahn2": {
    "name": "Bahn, 2 Gleise",
-   "km": 4.5,
+   "km": 4.4,
    "breite": 13,
-   "steigung_prozent": 0.0,
-   "engste_kurve": 585,
+   "steigung_prozent": 0.2,
+   "engste_kurve": 587,
    "hoehe": [
-    644,
-    644
+    630,
+    639
    ],
-   "tunnel_m": 4230,
-   "tunnel": 2,
+   "tunnel_m": 4455,
+   "tunnel": 1,
    "bruecken_m": 0,
    "bruecken": 0
   },
@@ -1192,6 +1192,32 @@
     "km": 2.8,
     "minuten": 15
    }
+  },
+  "bahntunnel": {
+   "km": 5.83,
+   "roehren": 2,
+   "abstand": 30,
+   "gefaelle_promille": 2.0,
+   "querschlaege": 12,
+   "querschlag_abstand": 449,
+   "portale": {
+    "Stadt": {
+     "hoehe": 640.0,
+     "x": 15896,
+     "y": 40786,
+     "zufahrt_m": 202
+    },
+    "Dorf Westufer": {
+     "hoehe": 628.3,
+     "x": 13253,
+     "y": 35701,
+     "zufahrt_m": 33
+    }
+   },
+   "ueberdeckung": [
+    22.0,
+    130.2
+   ]
   },
   "plaetze": [
    {
@@ -1212,7 +1238,7 @@
    }
   ],
   "bahnachse_km": [
-   4.5,
+   4.6,
    2.0
   ]
  }

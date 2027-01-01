@@ -5,6 +5,7 @@ Aufruf: python3 untergrund.py (braucht numpy, scipy, matplotlib). Liest grundlag
   Karte Bergsee Schnitt.svg   Längsschnitt von Nord nach Süd
   Karte Bergsee Tiefe.svg     Tiefenkarte des Sees aus seegrund.py
   Karte Bergsee Landnutzung.svg   Felder, Weiden und Wälder aus landnutzung.py
+  Karte Bergsee Bahntunnel.svg    Längsschnitt und Querschnitt des Bahntunnels aus verkehr.py
   Karte Bergsee Verkehr.svg       Straßen, Gleise und Fähren aus verkehr.py
   zahlen.json                 alle Flächen, Höhen und Längen für Kapitel 4 des Natur- und Klimabands
 karte.py ruft klassen() auf und legt dieselben Flächen auf die 3D-Ansicht.
@@ -250,7 +251,7 @@ def bauen(g, orte, baeche=None):
     s = schnitt(seegrund.mit_grund(g), k); karten = {"Tiefe": seegrund.karte(teile), "Gestein": themenkarte("Gestein", "Karte Bergsee, Entwurf. Was unter dem Boden liegt: Festgestein und Lockergestein.", k["gestein"], GESTEIN, teile, st + f'<g id="quellen">{qu}</g>', mu),
               "Boden": themenkarte("Boden", "Karte Bergsee, Entwurf. Böden, abgeleitet aus Gestein, Hang, Höhe und Nässe.", k["boden"], BODEN, teile), "Lebensräume": themenkarte("Lebensräume", "Karte Bergsee, Entwurf. Was wächst, noch ohne Straßen und Häuser.", k["leben"], LEBEN, teile),
               "Schutzgebiete": themenkarte("Schutzgebiete", "Karte Bergsee, Entwurf.", k["schutz"], SCHUTZ, teile), "Schnitt": s,
-              "Landnutzung": themenkarte("Landnutzung", "Karte Bergsee, Entwurf. Felder, Weiden und Wälder; Bäume noch ohne Arten.", a["grob"], [q[:3] for q in N.LAND], teile, schummer=.5, detail=N.zeichnung(a) + "\n" + V.massstab(v), fl=N.flaechen_km2(a)), "Verkehr": V.karte(k, v, teile)}
+              "Landnutzung": themenkarte("Landnutzung", "Karte Bergsee, Entwurf. Felder, Weiden und Wälder; Bäume noch ohne Arten.", a["grob"], [q[:3] for q in N.LAND], teile, schummer=.5, detail=N.zeichnung(a) + "\n" + V.massstab(v), fl=N.flaechen_km2(a)), "Verkehr": V.karte(k, v, teile), "Bahntunnel": V.laengsschnitt(v)}
     for n, t in karten.items(): (HIER / f"Karte Bergsee {n}.svg").write_text(t, encoding="utf-8")
     z = messen(g, k, lang); z["landnutzung"] = N.messen(a, len(ZONEN)); z["verkehr"] = V.werte(v); (HIER / "zahlen.json").write_text(json.dumps(z, ensure_ascii=False, indent=1), encoding="utf-8"); return k, z
 

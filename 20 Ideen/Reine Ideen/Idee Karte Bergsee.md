@@ -35,6 +35,10 @@ Zum kleinen Dorf soll eine je einspurige Landstraße führen, die nur für Wirts
 Die Insel soll von der Stadt und dem großen Dorf per Fähre erreichbar sein.
 Auf die linke Seite des Flusses kommen Gleise (4 nebeneinander). Wir legen die erstmal nur bis zur Stadtgrenze. Zwei Gleise führen zum großen Dorf. Sie beginnen erstmal an der Stadtgrenze und enden an der Dorfgrenze. Plane sie aber so ein, dass sie später mit den Gleisen von außerhalb effizient verbunden werden können.“ (Simon, 01.01.2027)
 
+„Die Bahnstrecke zum großen Dorf können wir direkt mit Tunneln ausstatten. Sonst sieht das sehr gut aus“ (Simon, 01.01.2027)
+
+„Nur die Autobahn zerschneidet etwas zu sehr die Felder.“ (Simon, 01.01.2027)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -48,9 +52,9 @@ Auf die linke Seite des Flusses kommen Gleise (4 nebeneinander). Wir legen die e
 | Berge im Norden | Gipfel von rund 1.800 bis 5.000 m, der höchste gut 8 km vom Blattrand und knapp 9 km vom See |
 | Hügel im Süden | meist 850 bis 1.300 m, dazwischen das flache Tal |
 | Einzelne Hügel im Tal | 9 Stück, 75 bis 230 m über dem Talboden |
-| Felder und Weiden | 85 km² Acker, 143 km² Weide für Kühe, Schafe und Ziegen, 70 km² Mähwiesen, siehe [[Karte Bergsee Landnutzung.svg]] |
+| Felder und Weiden | 86 km² Acker, 143 km² Weide für Kühe, Schafe und Ziegen, 70 km² Mähwiesen, siehe [[Karte Bergsee Landnutzung.svg]] |
 | Wald | 1.084 km², noch ohne Baumarten |
-| Verkehr | Autobahn 16,8 km, Uferstraße 15,4 km, Bergstraße 28,7 km, vier Gleise 15,4 km, zwei Gleise 4,5 km, zwei Fähren, siehe [[Verkehr Karte Bergsee]] |
+| Verkehr | Autobahn 14,9 km, Uferstraße 15,4 km, Bergstraße 28,7 km, vier Gleise 15,4 km, zwei Gleise 4,4 km im Tunnel, zwei Fähren, siehe [[Verkehr Karte Bergsee]] |
 | Stadt, ca. 50.000 Einwohner | 23,0 km² |
 | Dorf Westufer, ca. 6.000 Einwohner | 9,0 km² |
 | Dorf Ostufer, knapp 500 Einwohner | 1,9 km² |
@@ -60,7 +64,7 @@ Auf die linke Seite des Flusses kommen Gleise (4 nebeneinander). Wir legen die e
 Steht im [[Natur- und Klimaband Karte Bergsee]] (Entwurf, von Claude vorgeschlagen). Dazu gehören sieben Karten auf demselben Blatt: [[Karte Bergsee Gestein.svg]], [[Karte Bergsee Boden.svg]], [[Karte Bergsee Lebensräume.svg]], [[Karte Bergsee Schutzgebiete.svg]], [[Karte Bergsee Landnutzung.svg]], [[Karte Bergsee Tiefe.svg]] und [[Karte Bergsee Schnitt.svg]].
 
 ## Verkehr
-Steht in [[Verkehr Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Verkehr.svg]].
+Steht in [[Verkehr Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Verkehr.svg]] und der Schnitt [[Karte Bergsee Bahntunnel.svg]].
 
 ## Annahmen von Claude
 Das hat Simon nicht gesagt und kann sich jederzeit ändern:
@@ -107,7 +111,7 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `Karte Bergsee.svg` | die Karte, 1 Einheit = 1 m |
 | `Karte Bergsee.glb` | das 3D-Modell, 1 Einheit = 1 m |
 | `Karte Bergsee 3D.html` | die 3D-Ansicht für den Browser, braucht Internet |
-| `Karte Bergsee Gestein.svg`, `Boden.svg`, `Lebensräume.svg`, `Schutzgebiete.svg`, `Landnutzung.svg`, `Verkehr.svg`, `Tiefe.svg`, `Schnitt.svg` | Themenkarten und Längsschnitt, 1 Einheit = 1 m |
+| `Karte Bergsee Gestein.svg`, `Boden.svg`, `Lebensräume.svg`, `Schutzgebiete.svg`, `Landnutzung.svg`, `Verkehr.svg`, `Bahntunnel.svg`, `Tiefe.svg`, `Schnitt.svg` | Themenkarten und Längsschnitt, 1 Einheit = 1 m |
 | `Natur- und Klimaband Karte Bergsee.md` | der Band zu Klima, Natur, Gestein, Boden und Schutz |
 | `Verkehr Karte Bergsee.md` | Straßen, Gleise und Fähren mit Maßen |
 | `grundlage.npz` | das festgelegte Gelände, daraus entsteht alles andere |
