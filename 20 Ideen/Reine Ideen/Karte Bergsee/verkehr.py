@@ -107,7 +107,7 @@ def netz(g, see, inseln, orte, baeche, leben=None):
     for f in faehren: f["laenge"] = float(strecke(f["p"])[-1]) / 1000; f["min"] = np.ceil(f["laenge"] / 15 * 60 + 3)      # 15 km/h, dazu 3 Minuten für An- und Ablegen
     # Bauplätze zwischen Uferstraße und See
     plaetze = []; t = strecke(ufer); us = gleich(see, 20); baum = cKDTree(us)
-    for name, farbe, wo in [("Campingplatz", "#b8dc7a", lambda x, y: 15950 < x < 16420 and y < 41000), ("Platz für Häuser, Hotels und Restaurants", "#f0b6a0", lambda x, y: x >= 16420 and not 17400 < x < 18960), ("Platz für Häuser, Hotels und Restaurants", "#f0b6a0", lambda x, y: y < 35800)]:
+    for name, farbe, wo in [("Campingplatz", "#b8dc7a", lambda x, y: 15950 < x < 16420 and y < 41000), ("Platz für Häuser, Hotels und Restaurants", "#f0b6a0", lambda x, y: x >= 16420 and not 17520 < x < 19340), ("Platz für Häuser, Hotels und Restaurants", "#f0b6a0", lambda x, y: y < 35800)]:
         m = np.array([wo(*q) for q in ufer]); i = np.flatnonzero(m); v = np.gradient(ufer, axis=0); n = np.c_[-v[:, 1], v[:, 0]] / np.hypot(*v.T)[:, None]; d, w = baum.query(ufer); zum = us[w] - ufer; n *= np.sign((n * zum).sum(1))[:, None]; innenr = ufer + n * 16; auss = ufer + n * np.maximum(d - 28, 17)[:, None]; auss = nd.gaussian_filter1d(auss, 2, axis=0, mode="nearest"); fluss = np.hypot(*(ufer - g["fluss"][np.hypot(*(ufer[:, None] - g["fluss"][None, :40]).transpose(2, 0, 1)).argmin(1)]).T) < 140
         q, c = nd.label(m & ~fluss)
         for e in range(1, c + 1):
