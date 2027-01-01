@@ -131,6 +131,19 @@ def uebungsturm(ja):
     n = sum(2 * round((q - p) / .1775 / 2) for p, q in zip(L, L[1:])); h = [(q - p) / (2 * round((q - p) / .1775 / 2)) for p, q in zip(L, L[1:])]; ja(max(h) < .18 and n > 100, f"Übungsturm: {n} Stufen bis zur obersten Ebene auf {L[-1]} m, {min(h) * 100:.1f} bis {max(h) * 100:.1f} cm hoch"); ja(L[-1] + 1.1 <= 23, f"Oberste Brüstung {L[-1] + 1.1:.1f} m, erreichbar mit der DLK 23/12")
 
 
+def alarmierung(ja):
+    """Bildschirme, Lautsprecher, Lampen, Sirene, Besetzung am Tag."""
+    n = sum(b for _, b, _ in r.BESETZUNG); sitze = sum(r.SITZE[t] for t in r.VORN); ja(n == r.DIENST[2], f"Fahrzeugbesetzung am Tag: {n} Leute auf fünf Fahrzeugen und in der Zentrale, {r.DIENST[0]} bis {r.DIENST[1]} Uhr"); ja(sum(r.SPINDE) >= sitze + n, f"{sum(r.SPINDE)} Doppelspinde reichen für {n} Hauptamtliche und {sum(r.SPINDE) - n} Freiwillige")
+    wo = {(g, r.raum_bei(g, x, z)) for g, x, z, _ in r.ALARMGEBER}; fehlt = [q["name"] for q in r.R if q["name"] not in r.OHNE_GEBER and (q["g"], q["name"]) not in wo]; ja(not fehlt, f"{len(r.ALARMGEBER)} Lautsprecher mit Blitzleuchte, in jedem Arbeits- und Aufenthaltsraum mindestens einer" if not fehlt else f"ohne Lautsprecher: {fehlt}")
+    for name, x0, x1, z0, z1 in (("Haupthalle", -30, 30, -18.75, -.45), ("Hintere Halle", -25.5, 25.5, -94.4, -66.45)):
+        l = [(x, z) for x, _, z, _ in r.HALLENGEBER if z0 - .1 < z < z1 + .1]; w = max(min(math.dist((x0 + (x1 - x0) * i / 40, z0 + (z1 - z0) * j / 20), p) for p in l) for i in range(41) for j in range(21)); ja(w <= 18, f"{name}: {len(l)} Hornlautsprecher mit Lampe, höchstens {w:.0f} m entfernt")
+    for g, a, x, y, z, w, s, doppelt, oben in r.SCHIRME:
+        u = y - 1.07 / 2 * s
+        if oben: ja(u >= 2.1 and (g or min(abs(x - t) for t in HAUPT_TORE) >= 2.4), f"Bildschirm {'im Flur oben' if g else 'in der Halle'} bei x {x}: Unterkante {u:.2f} m" + ("" if g else ", zwischen den Fahrspuren"))
+    raeume = {r.raum_bei(g, x + .3 * math.sin(math.radians(w)), z + .3 * math.cos(math.radians(w))) for g, a, x, y, z, w, *_ in r.SCHIRME}; ja({"Fahrzeughalle", "Flur hinten", "Flur vorn", "Aufenthalts- und Speiseraum", "Alarmeingang", "Wachzentrale"} <= raeume and not raeume & {"Eingangshalle", "Foyer Schulung"}, "Bildschirme in: " + ", ".join(sorted(raeume)))
+    x, y, z = r.SIRENE; ja(y + 1.5 >= 26.6 and y + 3.0 <= 29.5 and x == (TURM[0] + TURM[1]) / 2, f"Sirene: Hörner auf {y + 1.5:.1f} bis {y + 3.0:.1f} m, hinter den offenen Bögen (26,6 bis 29,5 m)")
+
+
 def pruefen():
     fehler = []; ja = lambda ok, text: (print(("ok     " if ok else "FEHLER ") + text), ok or fehler.append(text))
     ja(len(r.VORN) == 12 == len(HAUPT_TORE), "12 Stellplätze an der Straße, jeder mit eigenem Tor"); ja(len(r.HINTEN_VORN) + len(r.HINTEN_REIHE2) == 20, "20 Stellplätze in der hinteren Halle, je zwei hintereinander"); ja(len(AB_TORE) == 10 == len(r.AB_ART), "10 Plätze für Abrollbehälter")
@@ -146,7 +159,7 @@ def pruefen():
             if a["g"] == c["g"] and min(a["x1"], c["x1"]) - max(a["x0"], c["x0"]) > .02 and min(a["z1"], c["z1"]) - max(a["z0"], c["z0"]) > .02: ja(False, f"{a['name']} und {c['name']} überlappen")
     ja(True, f"{len(r.R)} Räume ohne Überlappung") if not fehler else None
     s = r.flaechen("Schulungsraum"); ja(s > 90, f"Schulungsräume {s:.0f} m², bei 1,5 m² je Person {s / 1.5:.0f} Plätze"); a, b_, c, d = r.UEBUNG; ja((b_ - a) * (d - c) >= 500, f"Übungsfeld {(b_ - a):.0f} × {(d - c):.0f} m = {(b_ - a) * (d - c):.0f} m² (DIN 14092-1: 250 m²)")
-    mannschaft(ja); uebungsturm(ja)
+    mannschaft(ja); uebungsturm(ja); alarmierung(ja)
     # Türen: jeder Raum muss vom Eingang oder aus einer Halle erreichbar sein
     netz = {}
     for g, x, z, w, _ in r.T:

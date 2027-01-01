@@ -148,6 +148,12 @@ def grundriss(g, titel, feld):
         for z, (t, _) in zip(r.AB_TORE, r.AB_ART): aus.append(text(-58.35, z + .3, t, .85, fett=True, hof=True))
         aus += [mass(r.LINKS[0], 29.6, r.RECHTS[1], 29.6, f"{r.RECHTS[1] - r.LINKS[0]:.0f} m", 1.5), mass(r.HAUPT[0], 26.6, r.HAUPT[1], 26.6, "Haupthaus 82 m", 1.3), mass(97, r.HAUPT[2], 97, 0, "19,2 m", 1.3), mass(97, r.HINTEN[3], 97, r.HAUPT[2], "Hof 46,8 m", 1.3), mass(97, r.HINTEN[2], 97, r.HINTEN[3], "28,9 m", 1.3), mass(r.ALARM[0], 26.6, r.ALARM[1], 26.6, "9 m", 1.1), text(-47, 3, "Ausfahrt", .9) .replace('x="-47"', 'x="-49.9"'), text(-44.1, 3, "Einfahrt", .9)]
     else: aus += [mass(r.HAUPT[0], 2.6, r.HAUPT[1], 2.6, "82 m", 1.2), mass(-42.4, r.HAUPT[2], -42.4, 0, "19,2 m", 1.2), text(0, 4.6, "Straßenseite", 1.1, "#5d554c"), text(0, -20.6, "Hofseite", 1.1, "#5d554c"), text(54.5, -5, "Schlauchturm", 1, fett=True), mass(r.ALARM[0], 2.6, r.ALARM[1], 2.6, "9 m", 1)] + [text(31.05, z, n_, .5, "#fff" if n_ == "schwarz" else DUNKEL, fett=True) for n_, _, _, za, zb in r.AUFZUG for z in ((za + zb) / 2 + .2,)]
+    for gg, x, z, _ in r.ALARMGEBER: gg == g and aus.append(f'<circle cx="{n(x)}" cy="{n(z)}" r=".17" fill="{ROT}"/>')
+    for x, y_, z, _ in r.HALLENGEBER: g or aus.append(f'<circle cx="{n(x)}" cy="{n(z)}" r=".3" fill="{ROT}"/>')
+    for gg, art, x, _, z, w, s, *_ in r.SCHIRME:
+        if gg == g: l = .95 * s; aus.append(linie([(x - l, z), (x + l, z)] if w == 0 else [(x, z - l), (x, z + l)], "#1f7a3d" if art == "besetzung" else "#1d5fa8", ".26"))
+    lx, ly, ls = (-64, 3.6, 1.0) if not g else (-41, 5.4, .8)
+    for i, (fa, t_) in enumerate((("#1d5fa8", "Bildschirm Einsatz"), ("#1f7a3d", "Tafel Fahrzeugbesetzung"), (ROT, "Lautsprecher mit Alarmlampe"))): xl, yl = (lx, ly + 2.4 + i * 1.9) if not g else (lx + i * 12 + (i == 2) * 2, ly); aus.append((linie([(xl, yl - .3), (xl + 1.4, yl - .3)], fa, ".3") if i < 2 else f'<circle cx="{n(xl + .7)}" cy="{n(yl - .3)}" r=".3" fill="{fa}"/>') + text(xl + 2, yl, t_, ls, anker="start"))
     aus.append(text(x0 + 1.5, y0 + (4 if not g else 2.6), titel, 3 if not g else 1.9, anker="start", fett=True))
     return blatt(*feld, f"Feuerwache, {titel}", aus)
 

@@ -20,12 +20,15 @@ Auf der linken Seite braucht es eine Halle im selben Stil für ungefähr 10 Abro
 „Sie kommt am Ende zum Bergsee. Wir bauen sie erstmal hier. Das ist schon richtig gut. Die Fassaden brauchen mehr Verzierungen, es wird eine Wache mit Hauptamtlichen am Tag ohne Schichten. Nachts wird die FF übernehmen.
 Baulich brauchen wir Stangen in die Fahrzeughalle, Umkleide für die FF, Schwarz-Weiß Trennung in den Kabinen, im Hof einen treppenturm zum hochlaufen und anleitern. Recherchiere mal was deutsche Wachen noch alles brauchen baulich an Räumen, wegen, was für gesetzliche Vorgaben es alles gibt etc.“ (Simon, 01.01.2027)
 
+„Nachts wird von außerhalb alarmiert. Besetzt ist die Wache von 8-18:00 mit 20 Hauptamtlichen.
+Was jetzt noch fehlt sind in der Fahrzeughalle und im Obergeschoss im Flur und im Aufenthaltsraum Bildschirme für Einsatzstichworte und im Hauptamt die Fahrzeugbesetzung. Außerdem braucht es noch Lautsprecher und Lampen für Durchsagen und Alarmierungen und eine Sirene auf dem Dach wo sie nicht zu sehr das Gesamtbild stört“ (Simon, 01.01.2027)
+
 ## Stand
-Zweite Runde vom 01.01.2027: Alarmflügel, Übungsturm, vier Rutschstangen, reichere Fassaden. Am Ende kommt die Wache in die Stadt am Bergsee, siehe [[Große Gebäude Karte Bergsee]]; gebaut wird sie vorerst hier.
+Zweite Runde vom 01.01.2027: Alarmflügel, Übungsturm, vier Rutschstangen, reichere Fassaden. Dritte Runde vom selben Tag: Bildschirme, Lautsprecher, Alarmlampen und Sirene. Am Ende kommt die Wache in die Stadt am Bergsee, siehe [[Große Gebäude Karte Bergsee]]; gebaut wird sie vorerst hier.
 
 Fest ist, was oben in Simons Worten steht. Alles darunter ist ein Entwurf von Claude, den Simon noch nicht bestätigt hat. „Links“ und „rechts“ sind von der Straße aus gelesen.
 
-3D-Ansicht: [Feuerwache in 3D](https://claude.ai/artifact/4poVwFFXkqqf8LmGxDa9BE) (privat, nur mit Simons Konto). Dort wählt man 30 Blickpunkte, schneidet Obergeschoss, Erdgeschoss und Turm auf und schaltet Tore, Nacht und Raumnamen um.
+3D-Ansicht: [Feuerwache in 3D](https://claude.ai/artifact/4poVwFFXkqqf8LmGxDa9BE) (privat, nur mit Simons Konto). Dort wählt man 34 Blickpunkte, schneidet Obergeschoss, Erdgeschoss und Turm auf und schaltet Tore, Nacht, Alarm und Raumnamen um.
 
 ![[Feuerwache Lageplan.svg]]
 
@@ -51,11 +54,29 @@ Fest ist, was oben in Simons Worten steht. Alles darunter ist ein Entwurf von Cl
 Die Gebäude sind zusammen 138 m breit und 95 m tief. Das Grundstück misst mit Alarmparkplatz, Vorplatz und Mauer 159,5 × 115,4 m.
 
 ## Betrieb *(Entwurf)*
-- **Tags:** Die Hauptamtlichen arbeiten ohne Schichten. Es gibt deshalb Büros, Werkstätten und Spinde, aber keine 23 Betten mehr. Geblieben sind vier Ruheräume, ein Bereitschaftsraum und ein Lager für Feldbetten, für Unwetterlagen und lange Einsätze.
-- **Nachts:** Die Freiwilligen parken rechts, gehen ebenerdig durch den Alarmeingang in die Umkleide und kommen hinter den Fahrzeugen in die Halle. Der Weg kreuzt keine Ausfahrt und keinen Schwarzbereich. Je nach Parkplatz sind es 35 bis 123 m.
-- **Umkleiden:** 65 Doppelspinde für Herren, 18 für Damen. Auf den zwölf vorderen Fahrzeugen sind 63 Sitze. Die Tagbesatzung nutzt dieselben Umkleiden, das ist eine Annahme von Claude.
+- **Tags:** Von 8 bis 18 Uhr sind 20 Hauptamtliche da, ohne Schichten. Es gibt deshalb Büros, Werkstätten und Spinde, aber keine 23 Betten mehr. Geblieben sind vier Ruheräume, ein Bereitschaftsraum und ein Lager für Feldbetten, für Unwetterlagen und lange Einsätze.
+- **Nachts:** Alarmiert wird von außerhalb, die Wachzentrale ist dann nicht besetzt. Die Freiwilligen parken rechts, gehen ebenerdig durch den Alarmeingang in die Umkleide und kommen hinter den Fahrzeugen in die Halle. Der Weg kreuzt keine Ausfahrt und keinen Schwarzbereich. Je nach Parkplatz sind es 35 bis 123 m.
+- **Umkleiden:** 65 Doppelspinde für Herren, 18 für Damen. Auf den zwölf vorderen Fahrzeugen sind 63 Sitze. Zieht man die 20 Hauptamtlichen ab, bleiben 63 Spinde für Freiwillige, also einer je Sitz. Dass die Tagbesatzung dieselben Umkleiden nutzt, ist eine Annahme von Claude.
 - **Schwarz-Weiß-Trennung:** Halle, Schwarzbereich mit Hand- und Stiefelwäsche und Wäscheabwurf, Dusche, Umkleide, für Herren und Damen getrennt. An der Dusche führt kein Weg vorbei. Auch der Atemschutz hat eine schwarze Annahme und eine weiße Ausgabe mit je eigenem Aufzug.
 - **Rutschstangen:** vier Stück, jede in einem eigenen Schacht mit Tür und weicher Matte, gelandet wird hinter den Fahrzeugen.
+
+## Alarmierung *(Entwurf)*
+- **Bildschirme für den Einsatz:** Sie zeigen Stichwort, Ort, alarmierte Fahrzeuge und eine kleine Karte, im Ruhezustand die Uhr. In der Fahrzeughalle hängen drei beidseitige über dem Gang hinter den Fahrzeugen, zwischen den Fahrspuren, dazu einer an der Wand. In den Fluren oben hängen vier quer zum Weg, im Aufenthaltsraum einer. Weitere gibt es in der hinteren Halle, der Wachzentrale und im Alarmeingang der Freiwilligen.
+- **Tafel mit der Fahrzeugbesetzung:** im Aufenthaltsraum, in der Wachleitung, in der Wachzentrale und in der Fahrzeughalle. „Hauptamt“ ist dabei als Tagdienst der Hauptamtlichen gelesen.
+- **Lautsprecher und Lampen:** In jedem Arbeits- und Aufenthaltsraum sitzt über der Tür ein Lautsprecher mit roter Blitzleuchte. In den Hallen sind es Hornlautsprecher mit größeren Lampen, am Hof vier Hornlautsprecher.
+- **Sirene:** Sie steht wie eine Glocke in der offenen Bogenhalle des Schlauchturms, mit acht Hörnern auf 27 bis 28,5 m Höhe. Von der Straße sieht man nur die Bögen. Ob die Säulen den Schall stören, müsste vor Ort gemessen werden.
+- **Besucher:** In Eingangshalle und Schulungsfoyer hängt kein Bildschirm, weil Einsatzort und Stichwort vertraulich sind.
+
+Vorschlag für die Besetzung am Tag, zusammen 20:
+
+| Platz | Leute |
+|---|---|
+| ELW 1 | 2 |
+| erstes HLF 20 | 6 |
+| DLK 23/12 | 2 |
+| zweites HLF 20 | 6 |
+| TLF 4000 | 2 |
+| Wachzentrale | 2 |
 
 ## Stil *(Entwurf)*
 - **Sockel:** heller Kalkstein mit tiefen Fugen, die Tore als Rundbogenreihe mit Löwenköpfen als Schlusssteinen.
@@ -98,6 +119,8 @@ Jeder Stellplatz misst 4,5 × 12,5 m, die Tore 4,0 × 4,5 m. Das ist Größe 3 n
 - Umkleiden: 1,7 m² je Spind bei den Herren, 2,4 m² bei den Damen; empfohlen sind 1,2 m².
 - Alarmweg: ohne Stufe, schmalste Tür 1,4 m, Flure über 1,8 m breit.
 - Alarmparkplatz: 63 Stellplätze für 63 Sitze.
+- Alarmierung: 93 Lautsprecher mit Blitzleuchte in den Räumen, 15 Hornlautsprecher in den Hallen. In der Haupthalle ist der nächste höchstens 14 m entfernt.
+- Bildschirme: Unterkante in den Fluren 2,16 m, in der Halle 4,41 m und neben den Fahrspuren.
 - Übungsturm: 23 m² je Ebene neben der Treppe, nötig sind 3,5 m². Auch die oberste Brüstung liegt noch in Reichweite der DLK 23/12.
 - Alle 20 Fahrzeuge der hinteren Halle kommen ohne Rangieren zur Straße, auch die Drehleiter.
 - Alle 12 Fahrzeuge des Haupthauses können von hinten einfahren und stehen dann gleich richtig.
@@ -140,6 +163,11 @@ Alle diese Räume sind im Entwurf enthalten.
 **Rutschstangen**
 - Eine deutsche Regel nur für Rutschstangen fand sich nicht. Hersteller nennen 50 cm Abstand zur Schachtkante, Rückenschutz ab 3 m Fallhöhe, Brandschutztüren am Schacht und eine federnde Matte. Eine Einweisung ist Pflicht.
 
+**Alarmierung**
+- Auf besetzten Wachen ist ein Gong mit Durchsage üblich, dazu wird das Licht in Fluren und Dienstzimmern eingeschaltet oder verstärkt.
+- Alarmmonitore zeigen Stichwort, Adresse, Zeit und Einheiten. Wo Besucher hinkommen, gehören keine Einsatzdaten auf den Bildschirm.
+- Eine Sirene mit acht Hörnern ist rund 1,7 m hoch und in 30 m Entfernung 115 dB(A) laut. Im bebauten Gebiet trägt sie nach Herstellerangabe rund 650 m. Sie erreicht also nur die Nachbarschaft; die Freiwilligen in der übrigen Stadt brauchen Melder.
+
 **Zeiten**
 - Freiwillige brauchen vom Alarm bis zur Ausfahrt länger als eine Wachbesatzung. Hessen rechnet mit 5 Minuten. Eine Messung in 15 Gemeinden (2021) ergab im Mittel 6 Minuten, in der Arbeitszeit 7.
 
@@ -167,6 +195,9 @@ Alle diese Räume sind im Entwurf enthalten.
 - Ausrückzeit: [Hinweise zur Bedarfsplanung Hessen, S. 8](https://www.feuerwehr-hessen.de/medias/pdf-downloads/bedarfsplanung-2015-06-11.pdf), [Messung in 15 Gemeinden](https://reposit.haw-hamburg.de/bitstream/20.500.12738/16623/1/BA_Untersuchung_Einflussfaktoren_Ausr%C3%BCckzeiten_Freiwilligen_Feuerwehren.pdf)
 - Lärm: [Gutachten Feuerwache Bargteheide](https://www.bargteheide.de/media/custom/2971_972_1.PDF)
 
+- Alarmierung: [Wachalarm in Wolfsburg](https://feuerwehr-wolfsburg.de/%C3%BCber-uns/informationen/alarmierung), [Alarmmonitore und Datenschutz](https://draeger-cloud.com/wissensdatenbank/alarmmonitor-client-mini-computer), [Datenschutz bei der Alarmierung, Brandenburg](http://mik.brandenburg.de/sixcms/media.php/9/Hinweise%20zum%20Datenschutz%20beim%20Betrieb%20von%20Alarmierungssystemen%20im%20Land%20Brandenburg.pdf)
+- Sirene: [Datenblatt ECN 1200-D](https://www.hoermann-ws.de/sites/warnsysteme/files/media/downloads/Hoermann_ECN_1200-D_Datenblatt_D_WEB_19.05.2026_0.pdf), [Reichweiten](https://www.hoermann-ws.de/de/produkte-services/service/faq)
+
 ### Quellen für die Maße
 - Stellplätze, Tore, Vorplatz, Umkleiden, Übungshof: [DGUV zu DIN 14092-1](https://publikationen.dguv.de/widgets/pdf/download/article/1262), [Musterfeuerwehrhaus Hessen](https://innen.hessen.de/sites/innen.hessen.de/files/2026-01/handlungsempfehlung_musterfeuerwehrhaus_hessen_112025.pdf)
 - Fahrzeuge: [Landesfeuerwehrschule Hessen](https://hlfs.hessen.de/sites/hlfs.hessen.de/files/2023-11/bgm-sem_lernu_feuerwehrfahrzeugkonzeption_des_din-fnfw_01.00.00_0.pdf)
@@ -182,6 +213,7 @@ Alles liegt in `20 Ideen/Gebäude/Feuerwache Modell/` und braucht nur Python 3, 
 | `raeume.py` | alle Maße, Räume, Türen und die Belegung; hier ändert man den Entwurf |
 | `bauteile.py`, `schmuck.py` | Wände, Bögen und Dächer; Girlanden, Löwen, Figuren |
 | `anbau.py` | Alarmflügel, Übungsturm, Rutschstangen, Alarmparkplatz |
+| `alarm.py` | Bildschirme, Lautsprecher, Alarmlampen, Sirene |
 | `einrichtung.py` | Fahrzeuge, Behälter und Möbel |
 | `plaene.py` | Lageplan, Grundrisse und Schnitte, aus dem 3D-Modell geschnitten |
 | `pruefung.py` | rechnet Stellplätze, Räume und Fahrwege nach |
@@ -190,6 +222,5 @@ Alles liegt in `20 Ideen/Gebäude/Feuerwache Modell/` und braucht nur Python 3, 
 Die fertige Ansicht `Feuerwache_3D.html` entsteht beim Lauf und wird nicht mit abgelegt.
 
 ## Offene Fragen
-- Ist die Wachzentrale nachts besetzt, oder alarmiert eine Leitstelle von außen?
-- Wie viele Hauptamtliche sind tags da, und wie viele Freiwillige hat die Wehr? Gerechnet ist mit 83 Spinden.
+- Wie viele Freiwillige hat die Wehr? Gerechnet ist mit 63 Spinden für sie.
 - Wie heißt sie, und welche Nummer oder welches Wappen kommt in die Kartusche? Im Entwurf steht nur „Feuerwache“ mit gekreuzten Äxten.

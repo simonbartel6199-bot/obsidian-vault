@@ -5,12 +5,12 @@ Dieses Skript ist die Quelle der Wache. Es braucht nur Python 3, keine Pakete.
     python3 feuerwache.py            baut Feuerwache.glb, die Pläne und Feuerwache_3D.html
     python3 feuerwache.py --pruefen  rechnet Stellplätze, Räume, Türen, Alarmwege, Fahrwege und Türme nach
 
-raeume.py: Maße, Räume, Türen, Fahrzeuge. bauteile.py: Wände, Bögen, Dächer. schmuck.py: Girlanden, Löwen, Figuren. anbau.py: Alarmflügel, Übungsturm, Rutschstangen, Alarmparkplatz. einrichtung.py: Fahrzeuge und Möbel. plaene.py: Lageplan, Grundrisse, Schnitt. pruefung.py: Nachrechnen.
+raeume.py: Maße, Räume, Türen, Fahrzeuge. bauteile.py: Wände, Bögen, Dächer. schmuck.py: Girlanden, Löwen, Figuren. anbau.py: Alarmflügel, Übungsturm, Rutschstangen, Alarmparkplatz. alarm.py: Bildschirme, Lautsprecher, Alarmlampen, Sirene. einrichtung.py: Fahrzeuge und Möbel. plaene.py: Lageplan, Grundrisse, Schnitt. pruefung.py: Nachrechnen.
 """
 import base64, gzip, json, math, random, struct, sys
 from pathlib import Path
 
-import anbau, einrichtung, raeume as r, schmuck
+import alarm, anbau, einrichtung, raeume as r, schmuck
 from bauteile import *
 from raeume import EG, TRAUFE, WAND, HAUPT, TURM, RECHTS, LINKS, HINTEN, HALLE_H, KOPF, HAUPT_TORE, HINTEN_TORE, AB_TORE, RECHTS_TORE, TOR, TOR_AB
 
@@ -23,7 +23,7 @@ FARBEN = dict(
     weiss=(.94, .93, .90), glas=(.55, .70, .76, .30), glas_warm=(.33, .42, .48), glas_dunkel=(.12, .17, .21), glas_hell=(.75, .88, .92, .25), licht=(1.0, .93, .76), licht_rot=(.95, .22, .14), putz=(.90, .87, .80), innenwand=(.93, .91, .86), decke=(.88, .87, .83), stahl=(.74, .77, .79), stahl_grau=(.42, .45, .48),
     hallenboden=(.63, .65, .66), stein_boden=(.72, .68, .60), parkett=(.66, .48, .31), fliesen=(.80, .84, .85), gummi=(.24, .28, .31), linie=(.95, .95, .92), linie_gelb=(.93, .74, .15), pflaster=(.58, .55, .50), hof=(.52, .52, .50), asphalt=(.25, .26, .28), gehweg=(.69, .67, .62), uebung=(.45, .47, .47), rasen=(.36, .49, .26), wasser=(.25, .45, .55),
     fahrzeug_rot=(.78, .06, .05), fahrzeug_weiss=(.93, .93, .92), fahrzeug_gelb=(.95, .79, .12), scheibe=(.10, .14, .18), scheibenlicht=(.95, .96, .92), blaulicht=(.10, .30, .95), alu=(.76, .78, .80), alu_dunkel=(.55, .57, .60), schwarz=(.09, .10, .11), reifen=(.07, .07, .08), felge=(.72, .73, .75),
-    holz=(.62, .44, .27), holz_dunkel=(.30, .19, .12), stoff_weiss=(.93, .93, .91), stoff_blau=(.17, .30, .47), stoff_rot=(.60, .14, .12), leder=(.35, .17, .11), karton=(.72, .57, .38), keramik=(.95, .95, .94), spiegel=(.72, .82, .86), schlauch=(.90, .87, .76), grube=(.10, .10, .11), wrack=(.45, .50, .48), fallschutz=(.62, .27, .20),
+    holz=(.62, .44, .27), holz_dunkel=(.30, .19, .12), stoff_weiss=(.93, .93, .91), stoff_blau=(.17, .30, .47), stoff_rot=(.60, .14, .12), leder=(.35, .17, .11), karton=(.72, .57, .38), keramik=(.95, .95, .94), spiegel=(.72, .82, .86), schlauch=(.90, .87, .76), grube=(.10, .10, .11), schirm=(.05, .08, .13), licht_weiss=(.95, .97, 1.0), licht_gelb=(1.0, .82, .25), licht_gruen=(.25, .82, .40), licht_blau=(.18, .42, .80), alarm_rot=(.80, .10, .08), wrack=(.45, .50, .48), fallschutz=(.62, .27, .20),
     einsatz=(.12, .14, .20), helm=(.90, .88, .62), hemd=(.16, .24, .40), hose=(.13, .15, .20), haut=(.80, .60, .46), stamm=(.33, .25, .18), laub=(.27, .42, .20), laub_hell=(.35, .50, .25), auto_a=(.18, .23, .32), auto_b=(.62, .64, .65), auto_c=(.35, .12, .12))
 
 
@@ -326,7 +326,7 @@ def innen():
         platte("decke", (r.ax0, r.ax1, r.az0, r.az1), EG - .55, EG - .3)
         platte("decke", (r.hx0, r.hx1, r.hz0, r.hz1), EG - .55, EG - .3, [(q["x0"], q["x1"], q["z0"], q["z1"]) for q in r.R if q["g"] == 1 and q["name"] in ("Treppe West", "Treppe Ost", "Aufzug")] + [(x - .55, x + .55, z - .55, z + .55) for x, z in r.STANGEN])
         for x in [-30 + 5 * i for i in range(13)]: kasten("putz", x - .2, x + .2, EG - 1.1, EG - .55, r.hz0, r.hz1)
-        moeblieren(); hallen_innen()
+        moeblieren(); hallen_innen(); alarm.innen()
     with gruppe("Fahrzeuge"): fuhrpark()
 
 
@@ -366,7 +366,7 @@ def moeblieren():
     reihe("Dusche", 35.3, 38.9, -18.25, 4, 0, .02); reihe("WC", 39.0, 40.5, -18.35, 2, 0, .02); reihe("Waschbecken", 35.5, 38.7, -15.9, 4, 180, .02)
     reihe("Dusche", 30.2, 32.0, -8.0 - 2.35, 2, 0, .02); S("WC", 32.2, .02, -8.9, -90); S("Waschbecken", 30.35, .02, -8.4, 90)
     # Kleiderkammer und Alarmeingang
-    reihe("Regal", 32.6, 40.1, -.95, 3, 180, .02); S("Schreibtisch", 34, .02, -2.7, 180); kasten("schwarz", 44.4, 46.6, 2.6, 3.5, -5.47, -5.42); [S("Bank", x, .02, -4.9, 0) for x in (43.0, 48.3)]; S("Schrank", 49.2, .02, -3.0, -90)
+    reihe("Regal", 32.6, 40.1, -.95, 3, 180, .02); S("Schreibtisch", 34, .02, -2.7, 180); [S("Bank", x, .02, -4.9, 0) for x in (43.0, 48.3)]; S("Schrank", 49.2, .02, -3.0, -90)
     for n, x0, x1, z0, z1 in r.AUFZUG:          # Lastenaufzüge vom Erdgeschoss zum Atemschutz im Obergeschoss
         for g in (.02, y): kasten("schwarz" if n == "schwarz" else "stahl", x0, x1, g, g + 2.5, z0, z1); kasten("linie_gelb" if n == "schwarz" else "fahrzeug_weiss", x1, x1 + .04, g + .05, g + 2.2, z0 + .2, z1 - .2)
     # Obergeschoss: Schulung
@@ -491,11 +491,11 @@ def gelaende():
 
 
 def bauen():
-    grundmodule(); einrichtung.fahrzeuge(); einrichtung.moebel()
+    grundmodule(); einrichtung.fahrzeuge(); einrichtung.moebel(); alarm.module()
     with modul("Fahne"):
         for i in range(8): a, b = i * .42, (i + 1) * .42; d = lambda t: .22 * math.sin(t * 2.2); [prisma(f, [(a + .05, y0), (b + .05, y0), (b + .05, y1), (a + .05, y1)], d((a + b) / 2) - .02, d((a + b) / 2) + .02) for f, y0, y1 in (("rot", 0, 1.8),)]
         prisma("gold", [(1.5 + .32 * math.cos(w), .9 + .42 * math.sin(w)) for w in (2 * math.pi * k / 12 for k in range(12))], -.2, .2)
-    haupthaus(); anbau.alarmfluegel(); turm(); anbau.uebungsturm(); hintere_halle(); rechtes_gebaeude(); linke_halle(); hofportal(); innen(); gelaende()
+    haupthaus(); anbau.alarmfluegel(); turm(); anbau.uebungsturm(); hintere_halle(); rechtes_gebaeude(); linke_halle(); hofportal(); innen(); gelaende(); alarm.aussen()
 
 
 laengs = einrichtung.laengs

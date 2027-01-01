@@ -359,6 +359,8 @@
 <polygon points="-60.33,-3.05 -59.62,-3.05 -59.62,-2.14 -60.33,-2.14" fill="#fffdf8" stroke="#8d8171" stroke-width=".05"/>
 <polygon points="-56,-3 -54.4,-3 -54.4,-2.2 -56,-2.2" fill="#fffdf8" stroke="#8d8171" stroke-width=".05"/>
 <polygon points="-63.45,-3.95 -63.45,-4.65 -62.54,-4.65 -62.54,-3.95" fill="#fffdf8" stroke="#8d8171" stroke-width=".05"/>
+<polygon points="-30.16,-5.26 -30.16,-3.93 -30.2,-3.93 -30.2,-5.26" fill="#fffdf8" stroke="#8d8171" stroke-width=".05"/>
+<polygon points="-30.16,-6.87 -30.16,-5.54 -30.2,-5.54 -30.2,-6.87" fill="#fffdf8" stroke="#8d8171" stroke-width=".05"/>
 <polygon points="-28.55,-7 -26.45,-7 -26.45,-1 -28.55,-1" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09"/><polygon points="-28.4,-1.8 -26.6,-1.8 -26.7,-1.2 -28.3,-1.2" fill="#50606b"/>
 <polygon points="-23.75,-9.6 -21.25,-9.6 -21.25,-1 -23.75,-1" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09"/><polygon points="-23.6,-1.8 -21.4,-1.8 -21.5,-1.2 -23.5,-1.2" fill="#50606b"/>
 <polygon points="-18.75,-9.6 -16.25,-9.6 -16.25,-1 -18.75,-1" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09"/><polygon points="-18.6,-1.8 -16.4,-1.8 -16.5,-1.2 -18.5,-1.2" fill="#50606b"/>
@@ -531,5 +533,70 @@
 <polyline points="41,26.6 50,26.6" fill="none" stroke="#5d554c" stroke-width="0.08"/><polyline points="40.73,27.15 41.27,26.05" fill="none" stroke="#5d554c" stroke-width="0.1"/><polyline points="49.73,27.15 50.27,26.05" fill="none" stroke="#5d554c" stroke-width="0.1"/><text x="45.5" y="26.16" font-size="1.1" text-anchor="middle" fill="#5d554c">9 m</text>
 <text x="-49.9" y="3" font-size="0.9" text-anchor="middle" fill="#2b2724">Ausfahrt</text>
 <text x="-44.1" y="3" font-size="0.9" text-anchor="middle" fill="#2b2724">Einfahrt</text>
+<circle cx="-33.16" cy="-3.2" r=".17" fill="#b3261e"/>
+<circle cx="-38.16" cy="-5.2" r=".17" fill="#b3261e"/>
+<circle cx="-38.16" cy="-1.9" r=".17" fill="#b3261e"/>
+<circle cx="-30.16" cy="-2.4" r=".17" fill="#b3261e"/>
+<circle cx="-35.5" cy="-7.61" r=".17" fill="#b3261e"/>
+<circle cx="-34.34" cy="-12.6" r=".17" fill="#b3261e"/>
+<circle cx="-37.4" cy="-13.71" r=".17" fill="#b3261e"/>
+<circle cx="-31.4" cy="-13.71" r=".17" fill="#b3261e"/>
+<circle cx="30.16" cy="-16.35" r=".17" fill="#b3261e"/>
+<circle cx="35.16" cy="-17.2" r=".17" fill="#b3261e"/>
+<circle cx="40.39" cy="-14.6" r=".17" fill="#b3261e"/>
+<circle cx="30.16" cy="-12.2" r=".17" fill="#b3261e"/>
+<circle cx="31.3" cy="-10.74" r=".17" fill="#b3261e"/>
+<circle cx="33.55" cy="-7.61" r=".17" fill="#b3261e"/>
+<circle cx="34.66" cy="-12.6" r=".17" fill="#b3261e"/>
+<circle cx="40.39" cy="-4.5" r=".17" fill="#b3261e"/>
+<circle cx="40.39" cy="-2.2" r=".17" fill="#b3261e"/>
+<circle cx="41.16" cy="-4.5" r=".17" fill="#b3261e"/>
+<circle cx="45.3" cy="-5.76" r=".17" fill="#b3261e"/>
+<circle cx="41.16" cy="-17.2" r=".17" fill="#b3261e"/>
+<circle cx="59.61" cy="-5" r=".17" fill="#b3261e"/>
+<circle cx="63" cy="-9.44" r=".17" fill="#b3261e"/>
+<circle cx="63" cy="-9.76" r=".17" fill="#b3261e"/>
+<circle cx="71" cy="-30.84" r=".17" fill="#b3261e"/>
+<circle cx="71" cy="-31.16" r=".17" fill="#b3261e"/>
+<circle cx="71" cy="-39.24" r=".17" fill="#b3261e"/>
+<circle cx="71" cy="-39.56" r=".17" fill="#b3261e"/>
+<circle cx="62" cy="-56.84" r=".17" fill="#b3261e"/>
+<circle cx="69.5" cy="-57.16" r=".17" fill="#b3261e"/>
+<circle cx="62" cy="-57.16" r=".17" fill="#b3261e"/>
+<circle cx="62.48" cy="-65.39" r=".17" fill="#b3261e"/>
+<circle cx="-58.5" cy="-20.46" r=".17" fill="#b3261e"/>
+<circle cx="-58.5" cy="-10.84" r=".17" fill="#b3261e"/>
+<circle cx="-58.5" cy="-5.16" r=".17" fill="#b3261e"/>
+<circle cx="-58.5" cy="-4.84" r=".17" fill="#b3261e"/>
+<circle cx="-58.5" cy="-20.14" r=".17" fill="#b3261e"/>
+<circle cx="-58.5" cy="-11.16" r=".17" fill="#b3261e"/>
+<circle cx="-20" cy="-0.47" r=".3" fill="#b3261e"/>
+<circle cx="-10" cy="-0.47" r=".3" fill="#b3261e"/>
+<circle cx="0" cy="-0.47" r=".3" fill="#b3261e"/>
+<circle cx="10" cy="-0.47" r=".3" fill="#b3261e"/>
+<circle cx="20" cy="-0.47" r=".3" fill="#b3261e"/>
+<circle cx="-20" cy="-18.73" r=".3" fill="#b3261e"/>
+<circle cx="-5" cy="-18.73" r=".3" fill="#b3261e"/>
+<circle cx="10" cy="-18.73" r=".3" fill="#b3261e"/>
+<circle cx="25" cy="-18.73" r=".3" fill="#b3261e"/>
+<circle cx="-20" cy="-66.47" r=".3" fill="#b3261e"/>
+<circle cx="0" cy="-66.47" r=".3" fill="#b3261e"/>
+<circle cx="20" cy="-66.47" r=".3" fill="#b3261e"/>
+<circle cx="-20" cy="-94.43" r=".3" fill="#b3261e"/>
+<circle cx="0" cy="-94.43" r=".3" fill="#b3261e"/>
+<circle cx="20" cy="-94.43" r=".3" fill="#b3261e"/>
+<polyline points="-15,-15.75 -15,-13.85" fill="none" stroke="#1d5fa8" stroke-width=".26"/>
+<polyline points="0,-15.75 0,-13.85" fill="none" stroke="#1d5fa8" stroke-width=".26"/>
+<polyline points="15,-15.75 15,-13.85" fill="none" stroke="#1d5fa8" stroke-width=".26"/>
+<polyline points="-15,-80.7 -15,-78.8" fill="none" stroke="#1d5fa8" stroke-width=".26"/>
+<polyline points="15,-80.7 15,-78.8" fill="none" stroke="#1d5fa8" stroke-width=".26"/>
+<polyline points="-29.84,-16.55 -29.84,-14.65" fill="none" stroke="#1d5fa8" stroke-width=".26"/>
+<polyline points="29.84,-11.45 29.84,-9.55" fill="none" stroke="#1f7a3d" stroke-width=".26"/>
+<polyline points="44.4,-5.44 46.2,-5.44" fill="none" stroke="#1d5fa8" stroke-width=".26"/>
+<polyline points="-30.16,-5.26 -30.16,-3.93" fill="none" stroke="#1d5fa8" stroke-width=".26"/>
+<polyline points="-30.16,-6.87 -30.16,-5.54" fill="none" stroke="#1f7a3d" stroke-width=".26"/>
+<polyline points="-64,5.7 -62.6,5.7" fill="none" stroke="#1d5fa8" stroke-width=".3"/><text x="-62" y="6" font-size="1" text-anchor="start" fill="#2b2724">Bildschirm Einsatz</text>
+<polyline points="-64,7.6 -62.6,7.6" fill="none" stroke="#1f7a3d" stroke-width=".3"/><text x="-62" y="7.9" font-size="1" text-anchor="start" fill="#2b2724">Tafel Fahrzeugbesetzung</text>
+<circle cx="-63.3" cy="9.5" r=".3" fill="#b3261e"/><text x="-62" y="9.8" font-size="1" text-anchor="start" fill="#2b2724">Lautsprecher mit Alarmlampe</text>
 <text x="-66.5" y="-97" font-size="3" text-anchor="start" fill="#2b2724" font-weight="700">Erdgeschoss</text>
 </svg>
