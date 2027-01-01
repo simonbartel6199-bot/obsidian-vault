@@ -3,7 +3,7 @@ dokumentart: arbeit
 ---
 # Datenbank Lundharde
 
-*Stand 2026-12-31. Erzeugt von `Werkzeuge/pflege.py`. Arbeitsliste, kein Kanon.*
+*Stand 2027-01-01. Erzeugt von `Werkzeuge/pflege.py`. Arbeitsliste, kein Kanon.*
 
 ## Bitte ansehen
 
@@ -12,6 +12,7 @@ dokumentart: arbeit
 - Zahl weicht ab: Bakendorp (LU-N-00001), baujahr: 2024 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]] · 2023 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]]
 - Zahl weicht ab: Frederikskoog (LU-N-00002), baujahr: 2026 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]] · 2020 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]]
 - Zahl weicht ab: Langby (LU-N-00004), baujahr: 2021 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]] · 2020 in [[Rettungsdienst_der_Lundharde#Fahrzeuge in den Dörfern]]
+- Ausnahmenregister 3 · Bauwerke und Geschichte: „Die K 105 und die K 111 sind nur über den gesperrten Forstwe“ ohne lesbares Datum („1.1.2027“)
 - 36 Personen ohne Ort (weder Wohnung noch Viertel noch Organisation); einzeln: `python3 weltdb.py selbst`
 
 ## Namensregister
