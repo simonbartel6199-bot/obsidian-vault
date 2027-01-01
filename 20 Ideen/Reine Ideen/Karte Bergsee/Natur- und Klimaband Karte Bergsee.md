@@ -29,7 +29,7 @@ dokumentart: entwurf
 
 **Zweck:** der Themenband über Klima, Lebensräume, Pflanzen und Tiere, Gestein, Boden und Schutzgebiete. Gliederung nach Sachbereich (Leitfaden Themenband; Leitfaden Dokumenttypen 8.1) mit denselben vier Kapiteln wie die Natur- und Klimabände von Firbrook und Firbrook II.
 
-**Er regelt nicht:** Straßen, Gleise und Fähren; sie stehen in [[Verkehr Karte Bergsee]]. Auch nicht Häuser, Höfe und Betriebe, die es noch nicht gibt, und Namen. Die kommen ganz zum Schluss.
+**Er regelt nicht:** Straßen, Gleise und Fähren; sie stehen in [[Verkehr Karte Bergsee]]. Die 20 Höfe stehen in [[Höfe Karte Bergsee]]. Auch nicht die Häuser in den Orten, die es noch nicht gibt, und Namen. Die kommen ganz zum Schluss.
 
 **Grundlage:** Karte, Höhenlinien, See, Inseln und Ortsgrenzen stehen fest (Simon, 31.12.2026). Alles hier ist daraus abgeleitet und ändert nichts daran. Bei Widerspruch gilt die Karte.
 
@@ -298,11 +298,11 @@ Im Nationalpark bleibt die Natur sich selbst überlassen, nur auf rund 31 km² A
 
 | Tier | Fläche | Wo |
 |---|---|---|
-| **Kühe** | 91,7 km², davon 17,4 km² Alm | sanfte Hänge bis 40 %, auf den Almen Jungvieh bis 60 % |
-| **Schafe** | 42,8 km², davon 9,2 km² Alm | einzelne Gegenden im Hügelland, auf den Almen die steileren Hänge |
+| **Kühe** | 91,3 km², davon 17,4 km² Alm | sanfte Hänge bis 40 %, auf den Almen Jungvieh bis 60 % |
+| **Schafe** | 42,6 km², davon 9,2 km² Alm | einzelne Gegenden im Hügelland, auf den Almen die steileren Hänge |
 | **Ziegen** | 8,3 km², davon 4,1 km² Alm | die steilsten Stücke und verbuschte Waldränder |
 
-Die Hanggrenzen folgen der Faustregel für Schweizer Almen: Kühe bis 40 %, Rinder bis 60 %, Schafe und Ziegen bis 80 % ([AGRIDEA](https://www.sz.ch/public/upload/assets/75073/Bodenerosion_im_Soemmerungsgebiet_Erkennen_vermeiden_beheben.pdf?fp=3)). Ziegen halten steile Hänge frei von Gebüsch ([BAFU](https://www.bafu.admin.ch/dam/bafu/de/dokumente/biodiversitaet/uv-umwelt-vollzug/trockenwiesen_und-weidenweidepflegemitziegen.pdf.download.pdf/trockenwiesen_und-weidenweidepflegemitziegen.pdf)). Die Mähwiesen, 69,7 km², liefern das Heu für den Winter.
+Die Hanggrenzen folgen der Faustregel für Schweizer Almen: Kühe bis 40 %, Rinder bis 60 %, Schafe und Ziegen bis 80 % ([AGRIDEA](https://www.sz.ch/public/upload/assets/75073/Bodenerosion_im_Soemmerungsgebiet_Erkennen_vermeiden_beheben.pdf?fp=3)). Ziegen halten steile Hänge frei von Gebüsch ([BAFU](https://www.bafu.admin.ch/dam/bafu/de/dokumente/biodiversitaet/uv-umwelt-vollzug/trockenwiesen_und-weidenweidepflegemitziegen.pdf.download.pdf/trockenwiesen_und-weidenweidepflegemitziegen.pdf)). Die Mähwiesen, 69,5 km², liefern das Heu für den Winter.
 
 **Der Wald**, 1.084 km², die Hälfte des Blatts. Er steht, wo es für Felder zu steil ist, dazu als Auwald am Fluss, auf den Talhügeln und in kleinen Gehölzen zwischen den Feldern. Baumarten werden später festgelegt; was in 2.1 bis 2.4 dazu steht, ist nur ein Vorschlag.
 
@@ -315,7 +315,7 @@ Die Hanggrenzen folgen der Faustregel für Schweizer Almen: Kühe bis 40 %, Rind
 **Gestein, Boden und Pflanzen passen zusammen.** Wo das Gestein wechselt, wechselt auch das Bild: rötlicher Granit mit Ranker und Alpenrosen, grauer Kalk mit Rendzina und Edelweiß, feuchter Flysch mit Orchideenwiesen, Nagelfluhrippen mit Buchenwald, Schotter mit Feldern.
 
 **Was in andere Sachgebiete gehört.**
-- **Landwirtschaft:** 86 km² Acker, 75 km² Mähwiesen, Obst und Wein, 143 km² Weide; Höfe und Betriebe fehlen noch.
+- **Landwirtschaft:** 85 km² Acker, 75 km² Mähwiesen, Obst und Wein, 142 km² Weide; verteilt auf 20 Höfe, siehe [[Höfe Karte Bergsee]].
 - **Forst:** rund 1.080 km² Wald, dazu Schutzwald an den Steilhängen über dem See.
 - **Wasserversorgung:** Grundwasser im Schotter, Quellen im Kalk.
 - **Verkehr:** Am Nordende des Sees ist zwischen Wand und Wasser kein flaches Ufer. Eine Straße rund um den See bräuchte dort Tunnel und Galerien, ein Schiff kommt immer durch. Straßen und Gleise führen deshalb nur bis zu den Dörfern, siehe [[Verkehr Karte Bergsee]].
@@ -465,20 +465,21 @@ Flächen in km², Raster 20 m aus `landnutzung.py`. Der feinere Raster verschieb
 
 | Nutzung | Tal | See, Ufer, Inseln | Hügelland | Waldstufe | Almen | Fels und Eis | zusammen |
 |---|---|---|---|---|---|---|---|
+| Hofflächen | 0,7 | — | 1,0 | — | — | — | **1,7** |
 | Raine, Hecken und Uferstreifen | 3,5 | 0,7 | 6,6 | 3,5 | — | — | **14,4** |
 | Orte, Nutzung folgt | 15,7 | 2,7 | 3,8 | 1,2 | — | — | **23,4** |
-| Weizen und Dinkel | 17,6 | — | 6,6 | — | — | — | **24,2** |
-| Gerste, Hafer und Roggen | 9,1 | — | 6,2 | — | — | — | **15,2** |
+| Weizen und Dinkel | 17,4 | — | 6,4 | — | — | — | **23,8** |
+| Gerste, Hafer und Roggen | 9,0 | — | 6,1 | — | — | — | **15,1** |
 | Kartoffeln | 7,1 | — | 0,3 | — | — | — | **7,4** |
-| Raps | 4,9 | — | 0,1 | — | — | — | **5,0** |
+| Raps | 4,9 | — | 0,1 | — | — | — | **4,9** |
 | Mais | 4,9 | — | — | — | — | — | **4,9** |
 | Gemüse | 1,8 | — | — | — | — | — | **1,8** |
-| Kleegras | 15,0 | — | 12,1 | — | — | — | **27,1** |
+| Kleegras | 14,8 | — | 11,9 | — | — | — | **26,8** |
 | Obstwiesen | 2,0 | 0,1 | 2,2 | — | — | — | **4,4** |
 | Wein | — | 0,1 | 0,5 | — | — | — | **0,6** |
-| Mähwiesen | 6,1 | 0,6 | 63,0 | — | — | — | **69,7** |
-| Kuhweiden | 7,2 | 0,2 | 67,6 | 0,1 | 16,6 | — | **91,7** |
-| Schafweiden | 0,4 | 0,1 | 33,1 | — | 9,2 | — | **42,8** |
+| Mähwiesen | 6,1 | 0,6 | 62,8 | — | — | — | **69,5** |
+| Kuhweiden | 7,0 | 0,2 | 67,4 | 0,1 | 16,6 | — | **91,3** |
+| Schafweiden | 0,4 | 0,1 | 32,9 | — | 9,2 | — | **42,6** |
 | Ziegenweiden | 0,1 | — | 4,1 | — | 4,1 | — | **8,3** |
 | Wald | 28,0 | 4,5 | 706,1 | 342,6 | 2,8 | — | **1.084,0** |
 | Moor, Schilf und Naturwiesen | 5,8 | 1,6 | — | 0,5 | — | — | **7,9** |
@@ -503,7 +504,7 @@ Flächen in km², Raster 20 m aus `landnutzung.py`. Der feinere Raster verschieb
 | Schafweiden | 584 | 6,8 ha | 633 / 877 / 2.440 m | 62 % |
 | Ziegenweiden | 126 | 5,9 ha | 639 / 1.131 / 2.443 m | 64 % |
 
-90 % aller Felder sind zwischen 1,3 und 14,5 ha groß. Hang und Höhe sind Mittelwerte je Feld.
+90 % aller Felder sind zwischen 1,3 und 14,2 ha groß. Hang und Höhe sind Mittelwerte je Feld.
 
 ## Noch offen
 

@@ -21,7 +21,7 @@ ACKER, KUH, JUNG = .18, .40, .60
 LAND = [("rain", "Raine, Hecken und Uferstreifen", "#c9d69a", None), ("ort", "Orte, Nutzung folgt", "#e6dfd3", None), ("weizen", "Weizen und Dinkel", "#ecc84a", "#d2b45e"), ("gerste", "Gerste, Hafer und Roggen", "#f4e08e", "#dccb85"), ("kartoffel", "Kartoffeln", "#b07a4a", "#5f7a3c"),
         ("raps", "Raps", "#f7e63c", "#d8c93a"), ("mais", "Mais", "#e08a2c", "#4c7434"), ("gemuese", "Gemüse", "#d3518d", "#6f8a48"), ("klee", "Kleegras", "#7fc97a", "#6d9b41"), ("obst", "Obstwiesen", "#e58f8a", "#78984a"), ("wein", "Wein", "#8c3f78", "#7f8b45"),
         ("heu", "Mähwiesen", "#cfe59b", "#9db255"), ("kuh", "Kuhweiden", "#9fcf6d", "#86a548"), ("schaf", "Schafweiden", "#8fb8a0", "#9aa35c"), ("ziege", "Ziegenweiden", "#b3a5cf", "#8d9358"), ("wald", "Wald", "#4f7d4c", "#26401f"),
-        ("moor", "Moor, Schilf und Naturwiesen", "#9a7f9f", None), ("matten", "Matten ohne Vieh", "#dcd9a8", None), ("fels", "Fels und Geröll", "#b9b4ac", None), ("eis", "Gletscher und Firn", "#ffffff", None), ("see", "See", "#2f6b9e", None)]
+        ("moor", "Moor, Schilf und Naturwiesen", "#9a7f9f", None), ("matten", "Matten ohne Vieh", "#dcd9a8", None), ("fels", "Fels und Geröll", "#b9b4ac", None), ("eis", "Gletscher und Firn", "#ffffff", None), ("see", "See", "#2f6b9e", None), ("hof", "Hofflächen", "#b9543c", None)]
 N = {k: i for i, (k, *_) in enumerate(LAND)}; FELD = [N[k] for k in ("weizen", "gerste", "kartoffel", "raps", "mais", "gemuese", "klee", "obst", "wein", "heu", "kuh", "schaf", "ziege")]
 
 
@@ -219,10 +219,10 @@ def waldpfad(a):
 
 
 def gruppen(a):
-    """Felder je Art in drei Helligkeiten, damit Nachbarn mit derselben Frucht unterscheidbar bleiben."""
+    """Felder je Art und Hof in drei Helligkeiten, damit Nachbarn mit derselben Frucht unterscheidbar bleiben."""
     from karte import pfad
     aus = {}
-    for i, f in enumerate(a["felder"]): aus.setdefault((f["art"], i * 7 % 3), []).append("".join(pfad(r, True) for r in f["ringe"]))
+    for i, f in enumerate(a["felder"]): aus.setdefault((f["art"], i * 7 % 3, f.get("hof", -1)), []).append("".join(pfad(r, True) for r in f["ringe"]))
     return {k: "".join(v) for k, v in sorted(aus.items())}
 
 
