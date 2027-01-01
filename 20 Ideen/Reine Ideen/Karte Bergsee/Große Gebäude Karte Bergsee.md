@@ -148,7 +148,7 @@ Simon wünscht sich die drei Bauten und nennt Bath als Vorbild. Lage und Maße s
 - **Tempelruine:** Die Größe kommt von der [Maison Carrée](https://multimedia.inrap.fr/atlas/Nimes/sites/3415/Parvis-de-la-Maison-Carree), deren Säulen rund 9 m hoch sind. Eine Allee führt vom Kloster dorthin.
 
 ## Schulen
-In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 49.600 Einwohnern sind das 570 Kinder je Jahrgang.
+In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 49.700 Einwohnern sind das 572 Kinder je Jahrgang.
 
 | Stufe | Kinder | Plätze |
 |---|---|---|
