@@ -2134,5 +2134,268 @@
     "Hofweg": 9
    }
   }
- ]
+ ],
+ "strassen": {
+  "landstrassen": {
+   "A 1": {
+    "name": "Autobahn",
+    "km": 14.9,
+    "steigung_prozent": 2.8,
+    "bruecken": 3,
+    "tunnel": 0
+   },
+   "L 1": {
+    "name": "Uferstraße",
+    "km": 15.4,
+    "steigung_prozent": 5.5,
+    "bruecken": 14,
+    "tunnel": 1
+   },
+   "L 2": {
+    "name": "Bergstraße",
+    "km": 28.7,
+    "steigung_prozent": 8.0,
+    "bruecken": 27,
+    "tunnel": 3
+   },
+   "L 3": {
+    "name": "Zubringer",
+    "km": 2.9,
+    "steigung_prozent": 2.6,
+    "bruecken": 1,
+    "tunnel": 0
+   },
+   "L 4": {
+    "name": "Talstraße West",
+    "km": 15.6,
+    "steigung_prozent": 7.2,
+    "bruecken": 4,
+    "tunnel": 0
+   },
+   "L 5": {
+    "name": "Talstraße Ost",
+    "km": 14.1,
+    "steigung_prozent": 3.5,
+    "bruecken": 2,
+    "tunnel": 0
+   },
+   "L 6": {
+    "name": "Querstraße Nord",
+    "km": 4.6,
+    "steigung_prozent": 5.0,
+    "bruecken": 2,
+    "tunnel": 0
+   },
+   "L 7": {
+    "name": "Querstraße Süd",
+    "km": 4.9,
+    "steigung_prozent": 5.0,
+    "bruecken": 3,
+    "tunnel": 0
+   },
+   "L 8": {
+    "name": "Weststraße",
+    "km": 21.9,
+    "steigung_prozent": 8.9,
+    "bruecken": 8,
+    "tunnel": 0
+   },
+   "L 9": {
+    "name": "Dorfstraße West",
+    "km": 27.3,
+    "steigung_prozent": 9.0,
+    "bruecken": 15,
+    "tunnel": 0
+   },
+   "L 10": {
+    "name": "Hügelstraße West",
+    "km": 22.2,
+    "steigung_prozent": 9.0,
+    "bruecken": 0,
+    "tunnel": 0
+   },
+   "L 11": {
+    "name": "Südweststraße",
+    "km": 18.9,
+    "steigung_prozent": 8.5,
+    "bruecken": 8,
+    "tunnel": 0
+   },
+   "L 12": {
+    "name": "Stadtstraße Ost",
+    "km": 8.9,
+    "steigung_prozent": 5.0,
+    "bruecken": 2,
+    "tunnel": 0
+   },
+   "L 13": {
+    "name": "Oststraße",
+    "km": 14.9,
+    "steigung_prozent": 7.7,
+    "bruecken": 6,
+    "tunnel": 0
+   },
+   "L 14": {
+    "name": "Hügelstraße Ost",
+    "km": 42.3,
+    "steigung_prozent": 9.0,
+    "bruecken": 13,
+    "tunnel": 0
+   },
+   "L 15": {
+    "name": "Südoststraße",
+    "km": 31.2,
+    "steigung_prozent": 9.0,
+    "bruecken": 3,
+    "tunnel": 0
+   }
+  },
+  "landstrassen_neu_km": 226.7,
+  "zufahrten_m": [
+   445,
+   208,
+   404,
+   88,
+   55,
+   67,
+   83,
+   266,
+   73,
+   149,
+   139,
+   156,
+   627,
+   118,
+   78,
+   244,
+   174,
+   77,
+   141,
+   232
+  ],
+  "feldwege": 1258,
+  "feldwege_km": 1364,
+  "entfernungen": {
+   "1": {
+    "stadt": 26.2,
+    "west": 39.2,
+    "ost": 56.5,
+    "autobahn": 32.2
+   },
+   "2": {
+    "stadt": 0.4,
+    "west": 13.4,
+    "ost": 30.7,
+    "autobahn": 6.4
+   },
+   "3": {
+    "stadt": 29.3,
+    "west": 27.1,
+    "ost": 62.9,
+    "autobahn": 28.6
+   },
+   "4": {
+    "stadt": 1.1,
+    "west": 10.4,
+    "ost": 36.6,
+    "autobahn": 5.7
+   },
+   "5": {
+    "stadt": 6.0,
+    "west": 17.5,
+    "ost": 36.8,
+    "autobahn": 5.6
+   },
+   "6": {
+    "stadt": 16.7,
+    "west": 26.1,
+    "ost": 50.3,
+    "autobahn": 16.0
+   },
+   "7": {
+    "stadt": 4.4,
+    "west": 13.7,
+    "ost": 39.0,
+    "autobahn": 5.3
+   },
+   "8": {
+    "stadt": 12.5,
+    "west": 24.0,
+    "ost": 43.3,
+    "autobahn": 12.2
+   },
+   "9": {
+    "stadt": 36.3,
+    "west": 44.6,
+    "ost": 69.9,
+    "autobahn": 35.6
+   },
+   "10": {
+    "stadt": 9.7,
+    "west": 19.0,
+    "ost": 43.3,
+    "autobahn": 3.9
+   },
+   "11": {
+    "stadt": 10.6,
+    "west": 22.1,
+    "ost": 44.1,
+    "autobahn": 1.8
+   },
+   "12": {
+    "stadt": 6.4,
+    "west": 17.9,
+    "ost": 39.9,
+    "autobahn": 5.5
+   },
+   "13": {
+    "stadt": 29.5,
+    "west": 41.0,
+    "ost": 60.3,
+    "autobahn": 22.0
+   },
+   "14": {
+    "stadt": 20.7,
+    "west": 32.2,
+    "ost": 51.5,
+    "autobahn": 20.4
+   },
+   "15": {
+    "stadt": 18.8,
+    "west": 30.4,
+    "ost": 49.7,
+    "autobahn": 18.5
+   },
+   "16": {
+    "stadt": 36.7,
+    "west": 46.0,
+    "ost": 70.3,
+    "autobahn": 30.2
+   },
+   "17": {
+    "stadt": 21.3,
+    "west": 30.7,
+    "ost": 54.9,
+    "autobahn": 14.9
+   },
+   "18": {
+    "stadt": 15.7,
+    "west": 25.0,
+    "ost": 49.3,
+    "autobahn": 9.2
+   },
+   "19": {
+    "stadt": 14.6,
+    "west": 26.2,
+    "ost": 48.1,
+    "autobahn": 5.8
+   },
+   "20": {
+    "stadt": 20.8,
+    "west": 32.3,
+    "ost": 54.3,
+    "autobahn": 12.0
+   }
+  }
+ }
 }

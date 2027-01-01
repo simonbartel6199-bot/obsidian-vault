@@ -22,6 +22,8 @@ Auf die linke Seite des Flusses kommen Gleise (4 nebeneinander). Wir legen die e
 
 „Einen Tod müssen wir bei der Autobahn sterben. So liegt sie aber direkt an den Feldern. Und nicht ganz direkt am Fluss. So ists okay.“ (Simon, 01.01.2027)
 
+„Jap. Machen wir das. Und Landstraßen, die die Höfe mit der Stadt, den Dörfern und der Autobahn verbinden. Leg direkt ein Hofregister und ein Straßenregister für die Karte an. Wenn es in den Leitfäden keine Regeln dafür gibt, gibt’s in Firbrook Register für Straßen und so weiter“ (Simon, 01.01.2027, auf den Vorschlag, Feldwege und Hofzufahrten anzulegen)
+
 ![[Karte Bergsee Verkehr.svg]]
 
 ## Straßen und Gleise
@@ -43,6 +45,24 @@ Brücken sind auch die Stücke, die am Hang oder über einem Bach auf Stützen s
 - **Bergstraße.** Sie geht von der Stadt erst am flachen Ostufer entlang, dann mit Kehren durch die Berge bis auf 1.062 m und hinunter ins kleine Dorf. Durchgangsverkehr ist verboten, frei sind Wirtschaft und Anlieger.
 - **Vier Gleise.** Sie laufen westlich des Flusses fast gerade nach Norden und enden an der Stadtgrenze.
 - **Zwei Gleise.** Sie liegen hinter der Uferstraße auf ganzer Länge im Tunnel, siehe unten.
+
+## Landstraßen, Zufahrten und Feldwege
+![[Karte Bergsee Straßen.svg]]
+
+Jede Straße steht mit Nummer, Länge und Verlauf im [[Straßenregister Karte Bergsee]].
+
+| Was | Menge | Breite |
+|---|---|---|
+| **Landstraßen L 4 bis L 15** | 12, zusammen 227 km | 9 m, ein Fahrstreifen je Richtung |
+| **Hofzufahrten Z 1 bis Z 20** | 20, je 55 bis 627 m | 6,25 m |
+| **Feldwege** | 1.258, zusammen 1.364 km | 4 m |
+
+- **Alle Höfe hängen am Netz.** Bis zur Stadt sind es 0,4 bis 36,7 km, bis zur Autobahn 1,8 bis 35,6 km. Die Wege in alle Orte stehen im [[Hofregister Karte Bergsee]].
+- **Zweite Auffahrt.** Wo die L 7 die Autobahn kreuzt, liegt die Anschlussstelle Süd mit vier Auffahrten. So müssen die Höfe im Süden nicht erst bis vor die Stadt.
+- **Dörfer.** Ins große Dorf führt die L 9 durch die westlichen Hügel, sonst geht es über Stadt und Uferstraße. Ins kleine Dorf geht es weiter nur über die Bergstraße; Höfe sind Wirtschaft und dürfen sie nutzen.
+- **In den Hügeln Kehren statt Tunnel.** Die Landstraßen steigen höchstens 9 %, kein einziger Tunnel ist nötig. Über Bäche, Fluss, Gleise und Autobahn führen 66 Brücken.
+- **Rücksicht auf die Felder.** Wo es geht, laufen sie auf den Grenzen zwischen zwei Feldern. Trotzdem teilen sie 240 der 4.690 Felder in zwei Stücke. Die Feldgrößen sind dafür noch nicht gekürzt, unter den Straßen liegen rund 85 ha.
+- **Feldwege.** Jedes Feld unterhalb der Almen liegt an einem Feldweg oder an einer Straße. Kein Feldweg kreuzt Fluss, Gleise oder Autobahn.
 
 ## Bahntunnel zum großen Dorf
 ![[Karte Bergsee Bahntunnel.svg]]
@@ -79,6 +99,7 @@ Beide Linien teilen sich einen Anleger an der Südspitze der Insel. Sie fahren e
 
 ## Worauf die Maße beruhen
 - **Landstraßen:** deutsche Richtlinien für Landstraßen (RAL): je nach Klasse 4,5 bis 8 % Steigung ([KIT](https://www.ise.kit.edu/Bemessungsgrundlagen_SE_2013_KIT.pdf)). Die Kehren der Bergstraße sind mit 122 m enger als die dort genannten 200 m, die Uferstraße ist es an einzelnen Stellen mit 335 m gegenüber 400 m auch. Dort gilt ein niedrigeres Tempo.
+- **Zufahrten und Feldwege:** Verbindungswege mit zwei Streifen sind 6,25 m breit, Wirtschaftswege 4 m ([Leitfaden ländliche Wegenetzkonzepte NRW](https://www.brms.nrw.de/system/files/media/document/file/33_leitfaden_laendliche_wegenetzkonzepte_2025_01.pdf)). Einige Zufahrten am Hang sind mit bis zu 14 % steil.
 - **Bahn:** Eisenbahn-Bau- und Betriebsordnung: auf Hauptbahnen höchstens 12,5 ‰ Steigung und mindestens 300 m Radius, Gleise auf freier Strecke mindestens 4 m auseinander ([EBO](https://www.gesetze-im-internet.de/ebo/BJNR215630967.html)). Hier sind es 4,5 m.
 - **Bahntunnel:** Richtlinie des Eisenbahn-Bundesamts: über 1.000 m zwei getrennte Röhren, wenn Reise- und Güterzüge fahren, Gefälle in eine Richtung, ein sicherer Bereich nach höchstens 500 m, Rettungsplätze ab 1.500 m² ([EBA](https://www.eba.bund.de/SharedDocs/Downloads/DE/Infrastruktur/Tunnelbau/21_ril_tunnel.pdf?__blob=publicationFile&v=4)). Der Fluchtweg von 1,2 m folgt einer [Unterlage der Deutschen Bahn](https://www.lfs-bw.de/fileadmin/LFS-BW/themen/einsatzlehre/sonderlagen/tunnel/dokumente/DB_Einsaetze_in_Eisenbahntunnteln.pdf). Weite und Abstand der Röhren sind geschätzt.
 - **Autobahn:** 31 m Breite, 4 % Steigung und mindestens 900 m Radius nach Claudes Kenntnis der deutschen Regeln, nicht an einer Quelle geprüft.
@@ -86,9 +107,11 @@ Beide Linien teilen sich einen Anleger an der Südspitze der Insel. Sie fahren e
 ## Annahmen von Claude
 - „Rechts“ und „links“ des Flusses heißt Osten und Westen, wie man auf die Karte schaut.
 - Genauer Verlauf der übrigen Strecken (die Autobahn hat Simon so bestätigt), Lage der Anleger, des Campingplatzes und der Bauflächen.
+- Verlauf und Nummern der Landstraßen L 4 bis L 15, die Anschlussstelle Süd, Zufahrten und Feldwege.
 - Der Zubringer, die Elektrofähren und alle Maße des Bahntunnels.
 
 ## Offene Fragen
 - Bahnhöfe in Stadt und Dorf.
-- Straßen innerhalb der Orte, Feldwege und Zufahrten zu den 20 Höfen.
+- Straßen innerhalb der Orte. Die Landstraßen enden bis dahin an den Ortsgrenzen.
+- Wege zu den Almen im Norden.
 - Parkplatz oder Schranke an der Bergstraße.

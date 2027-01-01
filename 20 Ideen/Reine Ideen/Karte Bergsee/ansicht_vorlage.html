@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Karte Bergsee in 3D</title>
-<meta name="claude:search" content="3D-Landkarte eines erfundenen Bergsees zum Drehen: im Norden Hochgebirge bis 5000 Meter direkt am Ufer, nach Süden ein sanftes Tal, im See kleine und große Inseln. Eine Stadt und drei Dörfer sind als rote Ortsgrenzen eingezeichnet. Umschaltbar auf Gestein, Boden, Lebensräume, Schutzgebiete, Landnutzung mit Feldern und Weiden und die Flächen von 20 Höfen, mit Legende. Die Höfe stehen mit Häusern, Ställen, Hallen und Silos im Gelände. Autobahn, Landstraßen, Gleise und Fähren lassen sich ein- und ausschalten. Man springt zwischen Blickpunkten und schaltet Grenzen, Namen und Höhenlinien ein und aus.">
+<meta name="claude:search" content="3D-Landkarte eines erfundenen Bergsees zum Drehen: im Norden Hochgebirge bis 5000 Meter direkt am Ufer, nach Süden ein sanftes Tal, im See kleine und große Inseln. Eine Stadt und drei Dörfer sind als rote Ortsgrenzen eingezeichnet. Umschaltbar auf Gestein, Boden, Lebensräume, Schutzgebiete, Landnutzung mit Feldern und Weiden und die Flächen von 20 Höfen, mit Legende. Die Höfe stehen mit Häusern, Ställen, Hallen und Silos im Gelände. Autobahn, nummerierte Landstraßen, Hofzufahrten, Feldwege, Gleise und Fähren sind eingezeichnet und lassen sich ein- und ausschalten. Man springt zwischen Blickpunkten und schaltet Grenzen, Namen und Höhenlinien ein und aus.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
 *{box-sizing:border-box}html,body{height:100%}
@@ -19,7 +19,7 @@ nav button[aria-pressed=true]{background:#8a1216;color:#fff}
 summary:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #f0a500;outline-offset:2px}
 #s{position:fixed;inset:0;pointer-events:none;overflow:hidden}
 #s div{position:absolute;left:0;top:0;white-space:nowrap;text-align:center;font-weight:600;font-size:14px;line-height:1.15;color:#fff;text-shadow:0 0 3px #10202a,0 0 3px #10202a,0 1px 5px #10202a;will-change:transform}
-#s .ort{font-size:17px;font-weight:700}#s small[hidden]{display:none!important}#s small{display:block;font-size:13px;font-weight:600}
+#s .strn{font-size:13px;background:#c9652b;border:1.5px solid #fff;border-radius:4px;padding:1px 6px;text-shadow:none}#s .strn small{font-size:11px;font-weight:500}#s .ort{font-size:17px;font-weight:700}#s small[hidden]{display:none!important}#s small{display:block;font-size:13px;font-weight:600}
 @media(max-width:600px){#leg{top:auto;bottom:calc(72px + env(safe-area-inset-bottom));left:var(--l);width:auto;max-height:38%}#t{font-size:15px}nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;pointer-events:auto}nav::-webkit-scrollbar{display:none}}
 @media(max-height:520px){h1{font-size:18px}#t{font-size:14px}}
 </style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap"></head><body>
@@ -60,10 +60,10 @@ const farben=F.themen.map((t,q)=>{const p=t.kl.map(k=>[1,3,5].map(i=>parseInt(k[
 const li=F.themen.findIndex(t=>t.name=='Lebensräume'),wo=F.themen[li].kl.map(k=>({'Nadelwald':0,'Bergmischwald':0,'Buchen- und Laubwald':0,'Auwald und Auwiesen':0,'Matten und Almen':1,'Fels und Geröll':2,'Gletscher und Firn':3})[k[0]]??-1),an=new Uint8Array(nx*ny*4);KL[li].forEach((c,i)=>{if(wo[c]>=0)an[i*4+wo[c]]=255});
 // Felder: einmal in den Farben der Landschaft, einmal in den Farben der Karte Landnutzung; die zweite Leinwand hält Wald (rot) und Felder (grün)
 const fb=innerWidth<601?1800:2600,fm=fb/B,leinwand=()=>{const c=document.createElement('canvas');c.width=fb;c.height=Math.round((L-FE.y0)*fm);const x=c.getContext('2d');x.lineJoin='round';return[c,x]},[fc,fg]=leinwand(),[dc,dg]=leinwand();
-const LN=F.themen.find(t=>t.name=='Landnutzung').kl,HF=F.themen.find(t=>t.name=='Höfe').kl.slice(4).map(k=>k[1]),hell=f=>'#'+[1,3,5].map(i=>Math.round(parseInt(f.slice(i,i+2),16)*.58+107).toString(16).padStart(2,'0')).join(''),wege=FE.felder.map(([a,t,o,d])=>[a,t,new Path2D(d),o]),waldweg=new Path2D(FE.wald),heckenweg=new Path2D(FE.hecken);
+const LN=F.themen.find(t=>t.name=='Landnutzung').kl,HF=F.themen.find(t=>t.name=='Höfe').kl.slice(4).map(k=>k[1]),hell=f=>'#'+[1,3,5].map(i=>Math.round(parseInt(f.slice(i,i+2),16)*.58+107).toString(16).padStart(2,'0')).join(''),wege=FE.felder.map(([a,t,o,d])=>[a,t,new Path2D(d),o]),waldweg=new Path2D(FE.wald),heckenweg=new Path2D(FE.hecken),feldweg=new Path2D(FE.wege);
 const malen=karte=>{fg.setTransform(1,0,0,1,0,0);fg.fillStyle=karte?LN[0][1]:'#8fa04e';fg.fillRect(0,0,fc.width,fc.height);fg.setTransform(fm,0,0,fm,0,-FE.y0*fm);
 for(const [a,t,p,o] of wege){fg.fillStyle=karte==2?(a>10&&a<15?hell(HF[o]):HF[o]):karte?LN[a][1]:FE.farben[a];fg.fill(p,'evenodd');if(!karte&&t){fg.fillStyle=t>1?'rgba(255,240,190,.13)':'rgba(20,40,0,.12)';fg.fill(p,'evenodd')}fg.strokeStyle=karte?'#f3f0d8':'#93a35a';fg.lineWidth=12;fg.stroke(p)}
-fg.strokeStyle=karte?'#3f6b3c':'#33502a';fg.lineWidth=17;fg.stroke(heckenweg)};
+fg.strokeStyle=karte?'#3f6b3c':'#33502a';fg.lineWidth=17;fg.stroke(heckenweg);fg.strokeStyle=karte?'#9a8350':'#d6c291';fg.lineWidth=karte?14:18;fg.stroke(feldweg)};
 dg.fillStyle='#000';dg.fillRect(0,0,dc.width,dc.height);dg.setTransform(fm,0,0,fm,0,-FE.y0*fm);dg.fillStyle=dg.strokeStyle='#0f0';dg.lineWidth=20;for(const [,,p] of wege){dg.fill(p,'evenodd');dg.stroke(p)}dg.fillStyle='#f00';dg.fill(waldweg,'evenodd');
 malen(0);const feldtex=[fc,dc].map(c=>{const t=new THREE.CanvasTexture(c);t.flipY=false;t.anisotropy=8;return t});
 // Wassertiefe, Wurzel aus Tiefe/320, damit flaches Wasser fein abgestuft bleibt
@@ -171,8 +171,9 @@ const schilder=[],mitte=p=>{let a=0,x=0,y=0;p.forEach(([u,v],i)=>{const [s,t]=p[
 const schild=(x,y,h,kl,a,b,weit=1e9)=>{const d=document.createElement('div');d.className=kl;d.textContent=a;if(b){const s=document.createElement('small');s.textContent=b;d.append(s)}$('s').append(d);schilder.push({d,v:new THREE.Vector3(x-B/2,h,y-L/2),kl,weit})};
 const M={};for(const o of F.orte){M[o.id]=mitte(paare(o.poly));schild(...M[o.id],oben(...M[o.id])+320,'ort',o.name,o.ew)}
 for(const q of HO.hoefe)schild(...q.m,oben(...q.m)+45,'hofn','Hof '+q.nr,q.art,9000);
+for(const [nr,name,x,y] of F.strassen)schild(x,y,oben(x,y)+40,'strn',nr,name,7000);
 const gipfel=[];for(const q of F.gipfel)if(gipfel.length<9&&gipfel.every(r=>Math.hypot(r[1]-q[1],r[2]-q[2])>4200)){gipfel.push(q);schild(q[1],q[2],q[0]+90,'berg','▲ '+zahl(q[0])+' m')}
-let hofkarte=false;const vv=new THREE.Vector3();function beschriften(){const b=innerWidth,h=innerHeight,an=$('namen').getAttribute('aria-pressed')=='true',kopf=document.querySelector('header').getBoundingClientRect(),belegt=[];for(const s of schilder){vv.copy(s.v).project(C);if(s.weit<1e8)s.d.lastChild.hidden=s.v.distanceTo(C.position)>s.weit*2;let da=an&&(s.weit>1e8||hofkarte||s.v.distanceTo(C.position)<s.weit)&&vv.z<1&&Math.abs(vv.x)<1.05&&Math.abs(vv.y)<1.05;const X=(vv.x+1)/2*b,Y=(1-vv.y)/2*h;
+let hofkarte=false;const vv=new THREE.Vector3();function beschriften(){const b=innerWidth,h=innerHeight,an=$('namen').getAttribute('aria-pressed')=='true',kopf=document.querySelector('header').getBoundingClientRect(),belegt=[];for(const s of schilder){vv.copy(s.v).project(C);if(s.weit<1e8)s.d.lastChild.hidden=s.v.distanceTo(C.position)>s.weit*2;let da=an&&(s.weit>1e8||hofkarte&&s.kl=='hofn'||s.v.distanceTo(C.position)<s.weit)&&vv.z<1&&Math.abs(vv.x)<1.05&&Math.abs(vv.y)<1.05;const X=(vv.x+1)/2*b,Y=(1-vv.y)/2*h;
 if(da&&X<kopf.right+50&&Y<kopf.bottom+34)da=false;if(da){const o=C.position;for(let i=1;i<48;i++){const t=i/48,x=o.x+(s.v.x-o.x)*t+B/2,y=o.z+(s.v.z-o.z)*t+L/2;if(x>0&&y>0&&x<B&&y<L&&hoch(x,y)>o.y+(s.v.y-o.y)*t){da=false;break}}}
 if(da){const w=s.kl=='ort'?75:42,hh=s.kl=='ort'?40:20;if(belegt.some(r=>Math.abs(r[0]-X)<r[2]+w&&Math.abs(r[1]-Y)<Math.max(r[3],hh)))da=false;else belegt.push([X,Y,w,hh])}
 s.d.style.visibility=da?'visible':'hidden';if(da)s.d.style.transform=`translate(${X.toFixed(1)}px,${Y.toFixed(1)}px) translate(-50%,-100%)`}}
@@ -191,6 +192,8 @@ const BL={'Überblick':[23500,81000,29000,18000,33000,0,`${B/1000} × ${L/1000} 
 'Uferstraße':[15750,37900,420,14500,38750,0,'Die vierstreifige Landstraße zwischen Stadt und großem Dorf läuft am Steilufer direkt am Wasser. Dahinter liegt die Bahn im Tunnel (gestrichelt).'],
 'Bergstraße':[18300,36000,2100,21300,33300,0,'Die schmale Straße zum kleinen Dorf, nur für Wirtschaft und Anlieger, schlängelt sich mit vielen Kehren durch die Berge.'],
 'Autobahn und Gleise':[17900,55500,2300,18300,46800,0,'Rechts des Flusses die Autobahn am Rand des Auwalds bis kurz vor die Stadt, links davon die vier Gleise bis zur Stadtgrenze.'],
+'Anschlussstelle Süd':[18950,55650,420,18480,54700,0,'Hier kreuzt die Landstraße L 7 die Autobahn. Vier Auffahrten verbinden beide.'],
+'Kehren der L 9':[7600,41800,1700,4200,40600,0,'Die Dorfstraße West windet sich durch die Hügel zum Dorf Westufer.'],
 ...Object.fromEntries(F.tunnel.portale.map(p=>{const [x,y]=p.xy,[a,b]=p.r,s=p.name=='Stadt'?1:-1;return['Tunnelportal '+p.name.split(' ')[0],[x+a*150-b*55*s,y+b*150+a*55*s,38,x,y,6,`Das Portal des Bahntunnels auf der Seite ${p.name=='Stadt'?'der Stadt':'des großen Dorfs'}: zwei Röhren mit je einem Gleis, daneben der Rettungsplatz.`]]})),
 'Weiden im Hügelland':[29300,55600,1100,27200,50600,0,'Weiden und Mähwiesen zwischen den Wäldern im südöstlichen Hügelland.'],
 'Tal im Süden':[18900,61500,1900,18100,52000,0,'Das Tal südlich der Stadt mit dem Abfluss des Sees und einzelnen Hügeln im flachen Boden.']};

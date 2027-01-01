@@ -29,7 +29,7 @@ dokumentart: entwurf
 
 **Zweck:** der Themenband über Klima, Lebensräume, Pflanzen und Tiere, Gestein, Boden und Schutzgebiete. Gliederung nach Sachbereich (Leitfaden Themenband; Leitfaden Dokumenttypen 8.1) mit denselben vier Kapiteln wie die Natur- und Klimabände von Firbrook und Firbrook II.
 
-**Er regelt nicht:** Straßen, Gleise und Fähren; sie stehen in [[Verkehr Karte Bergsee]]. Die 20 Höfe stehen in [[Höfe Karte Bergsee]]. Auch nicht die Häuser in den Orten, die es noch nicht gibt, und Namen. Die kommen ganz zum Schluss.
+**Er regelt nicht:** Straßen, Gleise und Fähren; sie stehen in [[Verkehr Karte Bergsee]] und im [[Straßenregister Karte Bergsee]]. Die 20 Höfe stehen in [[Höfe Karte Bergsee]]. Auch nicht die Häuser in den Orten, die es noch nicht gibt, und Namen. Die kommen ganz zum Schluss.
 
 **Grundlage:** Karte, Höhenlinien, See, Inseln und Ortsgrenzen stehen fest (Simon, 31.12.2026). Alles hier ist daraus abgeleitet und ändert nichts daran. Bei Widerspruch gilt die Karte.
 
