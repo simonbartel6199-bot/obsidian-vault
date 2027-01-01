@@ -4,7 +4,7 @@ Aufruf: python3 karte.py (braucht numpy, scipy, matplotlib). Das Gelände steht 
   Karte Bergsee.svg      1 Einheit = 1 m, Norden oben, Nullpunkt oben links; jedes Element trägt einen Kommentar
   Karte Bergsee.glb      1 Einheit = 1 m, y ist die Höhe über dem Meer
   Karte Bergsee 3D.html  Ansicht zum Drehen aus ansicht_vorlage.html
-  Gestein, Boden, Lebensräume, Schutzgebiete, Landnutzung und Längsschnitt kommen aus untergrund.py, der Seegrund aus seegrund.py; sie werden im selben Lauf gebaut
+  Gestein, Boden, Lebensräume, Schutzgebiete, Landnutzung, Verkehr und Längsschnitt kommen aus untergrund.py, der Seegrund aus seegrund.py; sie werden im selben Lauf gebaut
 
 Vermessene Vorbilder. Uferentwicklung = Uferlänge geteilt durch den Umfang eines Kreises gleicher Fläche, Inseln nicht mitgezählt:
   Thunersee 1,8 · Loch Lomond 2,8 · Lago Maggiore 3,1 · Wakatipu 3,3 · Lago di Como 3,9 · Te Anau 4,5
@@ -222,7 +222,7 @@ def farbe(h, wasser):
     return np.clip(nd.gaussian_filter(f, (.6, .6, 0)), 0, 255)
 
 
-def glb(h, wasser, orte):
+def glb(h, wasser, orte, wege=()):
     ny, nx = h.shape; x, y = np.meshgrid(np.arange(nx) * DX - W / 2, np.arange(ny) * DX - H / 2); nr = np.arange(h.size).reshape(h.shape); a, b, c, d = nr[:-1, :-1].ravel(), nr[:-1, 1:].ravel(), nr[1:, :-1].ravel(), nr[1:, 1:].ravel()
     p = np.c_[x.ravel(), h.ravel(), y.ravel()].astype("<f4"); dr = np.c_[a, c, b, b, c, d].ravel().astype("<u4"); col = np.c_[farbe(h, wasser).reshape(-1, 3), np.full(h.size, 255)].astype("u1")
     lin = ((col / 255.) ** 2.2 * 255).round().astype("u1"); lin[:, 3] = 255; gy, gx = np.gradient(h, DX); n = np.stack([-gx, np.ones_like(h), -gy], -1); n = (n / np.linalg.norm(n, axis=-1, keepdims=True)).reshape(-1, 3).astype("<f4")
@@ -238,9 +238,12 @@ def glb(h, wasser, orte):
     for k, name, _, land, poly in orte:
         q = auf_gelaende(np.vstack([poly, poly[:1]]), h); q = np.c_[q[:, 0] - W / 2, q[:, 2] + 8, q[:, 1] - H / 2].astype("<f4"); band = np.empty((2 * len(q), 3), "<f4"); band[::2] = q; band[1::2] = q + np.array([0, 90, 0], "f4"); i = np.arange(0, 2 * len(q) - 2, 2); dz = np.c_[i, i + 1, i + 2, i + 2, i + 1, i + 3].ravel().astype("<u4")
         netze.append(dict(name=f"Grenze {name}", primitives=[dict(attributes=dict(POSITION=dazu(band, "VEC3", 5126, 34962, True)), indices=dazu(dz, "SCALAR", 5125, 34963), material=2)]))
+    for w in wege:      # Straßen und Gleise als Bänder in wahrer Breite, Tunnel bleiben offen
+        v = np.gradient(w["p"], axis=0); v = np.c_[-v[:, 1], v[:, 0]] / np.hypot(*v.T)[:, None] * w["breite"] / 2; l, r = w["p"] - v, w["p"] + v; grund = np.maximum.reduce([nd.map_coordinates(np.maximum(h, SEE), [q[:, 1] / DX, q[:, 0] / DX], order=1, mode="nearest") for q in (l, r, w["p"])]); z = np.maximum(w["z"], grund + 1.5); band = np.empty((2 * len(z), 3), "<f4"); band[::2] = np.c_[l[:, 0] - W / 2, z, l[:, 1] - H / 2]; band[1::2] = np.c_[r[:, 0] - W / 2, z, r[:, 1] - H / 2]; i = np.flatnonzero(~(w["tunnel"][:-1] | w["tunnel"][1:])) * 2; dz = np.c_[i, i + 1, i + 2, i + 2, i + 1, i + 3].ravel().astype("<u4")
+        netze.append(dict(name=w["name"], primitives=[dict(attributes=dict(POSITION=dazu(band, "VEC3", 5126, 34962, True)), indices=dazu(dz, "SCALAR", 5125, 34963), material=4 if "gleis" in w["art"] else 3)]))
     mat = lambda n, f, r, **k: dict(name=n, pbrMetallicRoughness=dict(baseColorFactor=f, metallicFactor=0, roughnessFactor=r), **k)
     kopf = json.dumps(dict(asset=dict(version="2.0", generator="karte.py"), scene=0, scenes=[dict(nodes=list(range(len(netze))))], nodes=[dict(mesh=i, name=m["name"]) for i, m in enumerate(netze)], meshes=netze, accessors=zugriffe, bufferViews=ansichten, buffers=[dict(byteLength=len(bin_))],
-                           materials=[mat("Gelände", [1, 1, 1, 1], .95), mat("Wasser", [.028, .147, .342, 1], .15), mat("Grenze", [.5, .01, .01, 1], .8, doubleSided=True)]), ensure_ascii=False).encode()
+                           materials=[mat("Gelände", [1, 1, 1, 1], .95), mat("Wasser", [.028, .147, .342, 1], .15), mat("Grenze", [.5, .01, .01, 1], .8, doubleSided=True), mat("Straße", [.08, .085, .09, 1], .9, doubleSided=True), mat("Gleise", [.16, .13, .11, 1], .95, doubleSided=True)]), ensure_ascii=False).encode()
     kopf += b" " * (-len(kopf) % 4); return struct.pack("<4sII", b"glTF", 2, 28 + len(kopf) + len(bin_)) + struct.pack("<I4s", len(kopf), b"JSON") + kopf + struct.pack("<I4s", len(bin_), b"BIN\0") + bin_
 
 
@@ -253,11 +256,12 @@ def packen(roh): return base64.b64encode(gzip.compress(roh, 9, mtime=0)).decode(
 
 
 def ansicht(h, see, inseln, orte, linien, fluss, spitzen, zahlen, k):
-    import untergrund as U, landnutzung as N
+    import untergrund as U, landnutzung as N, verkehr as V
     a = k["nutzung"]; q = np.round(h * 10).astype(int); d = np.diff(q, axis=1, prepend=0); d[:, 0] = np.diff(q[:, 0], prepend=0); u = (d.astype("<i2")).view("u1").reshape(-1, 2); ganz = lambda p: np.round(p).astype(int).ravel().tolist()
     daten = dict(nx=h.shape[1], ny=h.shape[0], dx=DX, see=SEE, h=packen(u[:, 0].tobytes() + u[:, 1].tobytes()), ufer=ganz(see), inseln=[ganz(r) for r in inseln], baeche=[[round(a), ganz(p)] for a, p in linien], fluss=ganz(fluss),
                  orte=[dict(id=k, name=n, ew=e, km2=round(flaeche(p) / 1e6, 1), land=ganz(l), poly=ganz(p)) for k, n, e, l, p in orte], gipfel=[[round(a), b, c] for a, b, c in spitzen], zahlen=zahlen,
                  themen=[dict(name=n, k=packen(k[q].astype("u1").tobytes()), kl=[[b, f, U.ko(a)] for (_, b, f, *_), a in zip(l, U.km2(k[q], len(l)))]) for n, q, l in (("Gestein", "gestein", U.GESTEIN), ("Boden", "boden", U.BODEN), ("Lebensräume", "leben", U.LEBEN), ("Schutzgebiete", "schutz", U.SCHUTZ))] + [dict(name="Landnutzung", k=packen(a["grob"].astype("u1").tobytes()), kl=[[b, f, U.ko(v)] for (_, b, f, _), v in zip(N.LAND, N.flaechen_km2(a))])],
+                 verkehr=packen(json.dumps(V.daten(k["verkehr"]), separators=(",", ":"), ensure_ascii=False).encode()),
                  felder=packen(json.dumps(dict(y0=20000, farben=[q[3] for q in N.LAND], wald=N.waldpfad(a), hecken="".join(pfad(z) for z in a["hecken"]), felder=[[i, t, d] for (i, t), d in N.gruppen(a).items()])).encode()))
     return (HIER / "ansicht_vorlage.html").read_text(encoding="utf-8").replace("@@DATEN@@", json.dumps(daten, separators=(",", ":"), ensure_ascii=False))
 
@@ -271,9 +275,9 @@ if __name__ == "__main__":
     alle = gipfel(h); nord = [q for q in alle if q[2] < 24000]; wahl = []
     for q in alle:      # auf die Karte kommen die höchsten, mit Abstand zueinander und zum Blattrand
         if 900 < q[1] < W - 900 and 700 < q[2] < H - 900 and all(np.hypot(q[1] - r[1], q[2] - r[2]) > (2300 if q[2] < 24000 else 4500) for r in wahl) and len(wahl) < 46: wahl.append(q)
-    (HIER / "Karte Bergsee.svg").write_text(svg(h, see, inseln, orte, linien, f, wahl, zahlen), encoding="utf-8"); (HIER / "Karte Bergsee.glb").write_bytes(glb(hs, wasser, orte))
+    (HIER / "Karte Bergsee.svg").write_text(svg(h, see, inseln, orte, linien, f, wahl, zahlen), encoding="utf-8")
     import untergrund as U
-    k, _ = U.bauen(g, orte, linien); (HIER / "Karte Bergsee 3D.html").write_text(ansicht(hs, see, inseln, orte, linien, f, wahl, zahlen, k), encoding="utf-8")
+    k, _ = U.bauen(g, orte, linien); (HIER / "Karte Bergsee.glb").write_bytes(glb(hs, wasser, orte, k["verkehr"]["wege"])); (HIER / "Karte Bergsee 3D.html").write_text(ansicht(hs, see, inseln, orte, linien, f, wahl, zahlen, k), encoding="utf-8")
     print("Zahlen", zahlen, f"Uferentwicklung {laenge(duenn(see, 100)) / (2 * np.sqrt(np.pi * A0)):.2f}"); print("Inseln km²", [round(flaeche(r) / 1e6, 3) for r in inseln])
     for k, n, e, l, p in orte: print(n, e, f"{flaeche(p) / 1e6:.2f} km², Landgrenze {laenge(l) / 1000:.1f} km, {len(l)} Punkte")
     print(f"Gipfel im Norden: {len(nord)}, von {nord[-1][0]:.0f} bis {nord[0][0]:.0f} m")

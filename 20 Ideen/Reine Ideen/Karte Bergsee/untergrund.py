@@ -5,6 +5,7 @@ Aufruf: python3 untergrund.py (braucht numpy, scipy, matplotlib). Liest grundlag
   Karte Bergsee Schnitt.svg   Längsschnitt von Nord nach Süd
   Karte Bergsee Tiefe.svg     Tiefenkarte des Sees aus seegrund.py
   Karte Bergsee Landnutzung.svg   Felder, Weiden und Wälder aus landnutzung.py
+  Karte Bergsee Verkehr.svg       Straßen, Gleise und Fähren aus verkehr.py
   zahlen.json                 alle Flächen, Höhen und Längen für Kapitel 4 des Natur- und Klimabands
 karte.py ruft klassen() auf und legt dieselben Flächen auf die 3D-Ansicht.
 
@@ -151,7 +152,7 @@ def grundkarte():
     t["schrift"] = s[s.index('<g id="schrift"'):s.index("<!-- Blattrahmen")].rstrip().removesuffix("</g>"); return t
 
 
-def themenkarte(titel, unter, k, namen, teile, linien="", muster=(), schummer=.75, detail="", fl=None):
+def themenkarte(titel, unter, k, namen, teile, linien="", muster=(), schummer=.75, detail="", fl=None, oben=""):
     import re
     fl = km2(k, len(namen)) if fl is None else fl; reihen = -(-(len(namen) + len(muster)) // 3); fuss = 4300 + 900 * reihen; o = []; w = o.append; x, y = X[0], Y[:, 0]
     w(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H + fuss}" viewBox="0 0 {W} {H + fuss}" font-family="Helvetica,Arial,sans-serif">')
@@ -160,7 +161,7 @@ Maßstab 1 : 1 — 1 Einheit = 1 m. Blatt {W // 1000} x {H // 1000} km, darunter
 Themenkarte auf Karte Bergsee.svg; Höhenlinien, See, Bäche und Ortsgrenzen sind von dort übernommen. Raster 100 m, Flecken unter 6 ha gehen in der Umgebung auf.
 Erzeugt von untergrund.py. -->""")
     w(f'<rect width="{W}" height="{H + fuss}" fill="#f4f1ea"/>\n<clipPath id="blatt"><rect width="{W}" height="{H}"/></clipPath>\n<g clip-path="url(#blatt)">\n<g id="{titel.split()[0].lower()}">')
-    w(schichtflaechen(k, x, y, namen, lambda i: f", {ko(fl[i])} km²") + ("\n" + detail if detail else "")); w(f'</g>\n<g opacity="{schummer}">{teile["schummerung"]}</g>\n{teile["hoehenlinien"].replace("""stroke-opacity=".45""", """stroke-opacity=".3""")}\n{linien}\n{teile["gewaesser"]}\n' + re.sub(r'fill-opacity="\.13"', 'fill-opacity="0"', teile["ortsgrenzen"]) + teile["schrift"])
+    w(schichtflaechen(k, x, y, namen, lambda i: f", {ko(fl[i])} km²") + ("\n" + detail if detail else "")); w(f'</g>\n<g opacity="{schummer}">{teile["schummerung"]}</g>\n{teile["hoehenlinien"].replace("""stroke-opacity=".45""", """stroke-opacity=".3""")}\n{linien}\n{teile["gewaesser"]}\n' + re.sub(r'fill-opacity="\.13"', 'fill-opacity="0"', teile["ortsgrenzen"]) + oben + teile["schrift"])
     w(f'</g>\n<!-- Blattrahmen -->\n<rect x="30" y="30" width="{W - 60}" height="{H - 60}" fill="none" stroke="#2a2622" stroke-width="60"/>\n<g id="zeichenerklaerung" fill="#1a1a1a">')
     y0 = H + 1500; w(f'<text x="1000" y="{y0}" font-size="1150" font-weight="700">{titel}</text><text x="1000" y="{y0 + 850}" font-size="520">{unter}</text>')
     for i, (_, name, f, *_) in enumerate(namen):
@@ -242,16 +243,16 @@ def messen(g, k, lang):
 
 
 def bauen(g, orte, baeche=None):
-    import karte as K, landnutzung as N
+    import karte as K, landnutzung as N, verkehr as V
     if baeche is None: baeche = K.baeche(g, K.uferlinien()[0])
-    k = klassen(g, orte); a = k["nutzung"] = N.anlegen(g, k, orte, [p for _, p in baeche] + [g["fluss"]], k["zone"]); teile = grundkarte(); st, lang = stoerungen(k, None); qu = "".join(f'<!-- Quelle auf {h:.0f} m -->\n<circle cx="{x}" cy="{y}" r="170" fill="#7fc4ee" stroke="#1d4668" stroke-width="60"/>' for x, y, h in k["quellen"])
+    k = klassen(g, orte); v = k["verkehr"] = V.netz(g, *K.uferlinien(), orte, [p for _, p in baeche] + [g["fluss"]]); a = k["nutzung"] = N.anlegen(g, k, orte, [p for _, p in baeche] + [g["fluss"]], k["zone"], v["wege"]); teile = grundkarte(); st, lang = stoerungen(k, None); qu = "".join(f'<!-- Quelle auf {h:.0f} m -->\n<circle cx="{x}" cy="{y}" r="170" fill="#7fc4ee" stroke="#1d4668" stroke-width="60"/>' for x, y, h in k["quellen"])
     mu = [(f'<path {STRICH["ueber"]} d="M0,0h900"/><path fill="#4a1f5c" d="M300,0l150,-260l150,260z"/>', "Überschiebung"), (f'<path {STRICH["quer"].replace("520 260", "260 110")} d="M0,0h900"/>', "Seitenverschiebung"), ('<circle cx="450" cy="0" r="170" fill="#7fc4ee" stroke="#1d4668" stroke-width="60"/>', "Quelle")]
     s = schnitt(seegrund.mit_grund(g), k); karten = {"Tiefe": seegrund.karte(teile), "Gestein": themenkarte("Gestein", "Karte Bergsee, Entwurf. Was unter dem Boden liegt: Festgestein und Lockergestein.", k["gestein"], GESTEIN, teile, st + f'<g id="quellen">{qu}</g>', mu),
               "Boden": themenkarte("Boden", "Karte Bergsee, Entwurf. Böden, abgeleitet aus Gestein, Hang, Höhe und Nässe.", k["boden"], BODEN, teile), "Lebensräume": themenkarte("Lebensräume", "Karte Bergsee, Entwurf. Was wächst, noch ohne Straßen und Häuser.", k["leben"], LEBEN, teile),
               "Schutzgebiete": themenkarte("Schutzgebiete", "Karte Bergsee, Entwurf.", k["schutz"], SCHUTZ, teile), "Schnitt": s,
-              "Landnutzung": themenkarte("Landnutzung", "Karte Bergsee, Entwurf. Felder, Weiden und Wälder; Bäume noch ohne Arten.", a["grob"], [q[:3] for q in N.LAND], teile, schummer=.5, detail=N.zeichnung(a), fl=N.flaechen_km2(a))}
+              "Landnutzung": themenkarte("Landnutzung", "Karte Bergsee, Entwurf. Felder, Weiden und Wälder; Bäume noch ohne Arten.", a["grob"], [q[:3] for q in N.LAND], teile, schummer=.5, detail=N.zeichnung(a) + "\n" + V.massstab(v), fl=N.flaechen_km2(a)), "Verkehr": V.karte(k, v, teile)}
     for n, t in karten.items(): (HIER / f"Karte Bergsee {n}.svg").write_text(t, encoding="utf-8")
-    z = messen(g, k, lang); z["landnutzung"] = N.messen(a, len(ZONEN)); (HIER / "zahlen.json").write_text(json.dumps(z, ensure_ascii=False, indent=1), encoding="utf-8"); return k, z
+    z = messen(g, k, lang); z["landnutzung"] = N.messen(a, len(ZONEN)); z["verkehr"] = V.werte(v); (HIER / "zahlen.json").write_text(json.dumps(z, ensure_ascii=False, indent=1), encoding="utf-8"); return k, z
 
 
 if __name__ == "__main__":

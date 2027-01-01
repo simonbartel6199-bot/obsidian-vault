@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Karte Bergsee in 3D</title>
-<meta name="claude:search" content="3D-Landkarte eines erfundenen Bergsees zum Drehen: im Norden Hochgebirge bis 5000 Meter direkt am Ufer, nach Süden ein sanftes Tal, im See kleine und große Inseln. Eine Stadt und drei Dörfer sind als rote Ortsgrenzen eingezeichnet. Umschaltbar auf Gestein, Boden, Lebensräume, Schutzgebiete und Landnutzung mit Feldern und Weiden mit Legende. Man springt zwischen Blickpunkten und schaltet Grenzen, Namen und Höhenlinien ein und aus.">
+<meta name="claude:search" content="3D-Landkarte eines erfundenen Bergsees zum Drehen: im Norden Hochgebirge bis 5000 Meter direkt am Ufer, nach Süden ein sanftes Tal, im See kleine und große Inseln. Eine Stadt und drei Dörfer sind als rote Ortsgrenzen eingezeichnet. Umschaltbar auf Gestein, Boden, Lebensräume, Schutzgebiete und Landnutzung mit Feldern und Weiden mit Legende. Autobahn, Landstraßen, Gleise und Fähren lassen sich ein- und ausschalten. Man springt zwischen Blickpunkten und schaltet Grenzen, Namen und Höhenlinien ein und aus.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
 *{box-sizing:border-box}html,body{height:100%}
@@ -26,7 +26,7 @@ summary:focus-visible,button:focus-visible,select:focus-visible{outline:3px soli
 <div id="v"></div><div id="s" aria-hidden="true"></div>
 <header><h1>Karte Bergsee</h1><p id="t">Gelände wird geladen …</p></header>
 <details id="leg" hidden open><summary></summary><div></div></details>
-<nav><label><span>Karte</span><select id="thema"><option>Landschaft</option></select></label><label><span>Blick</span><select id="blick"></select></label><button id="grenzen" aria-pressed="true">Grenzen</button><button id="namen" aria-pressed="true">Namen</button><button id="linien" aria-pressed="false">Höhenlinien</button><button id="wasser" aria-pressed="true">Wasser</button></nav>
+<nav><label><span>Karte</span><select id="thema"><option>Landschaft</option></select></label><label><span>Blick</span><select id="blick"></select></label><button id="verkehr" aria-pressed="true">Verkehr</button><button id="grenzen" aria-pressed="true">Grenzen</button><button id="namen" aria-pressed="true">Namen</button><button id="linien" aria-pressed="false">Höhenlinien</button><button id="wasser" aria-pressed="true">Wasser</button></nav>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 <script>
@@ -40,7 +40,7 @@ async function hoehen(){
  const roh=Uint8Array.from(atob(F.h),c=>c.charCodeAt(0)),u=new Uint8Array(await new Response(new Blob([roh]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()),n=nx*ny,h=new Float32Array(n);
  let zeile=0;for(let j=0;j<ny;j++){let v=0;for(let i=0;i<nx;i++){const k=j*nx+i,d=(u[k]|u[n+k]<<8)<<16>>16;if(!i){zeile+=d;v=zeile}else v+=d;h[k]=v/10}}return h}
 const entpackt=async t=>new Uint8Array(await new Response(new Blob([Uint8Array.from(atob(t),c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
-Promise.all([hoehen(),entpackt(F.felder).then(u=>JSON.parse(new TextDecoder().decode(u))),...F.themen.map(t=>entpackt(t.k))]).then(([H,FE,...KL])=>{
+Promise.all([hoehen(),entpackt(F.felder).then(u=>JSON.parse(new TextDecoder().decode(u))),entpackt(F.verkehr).then(u=>JSON.parse(new TextDecoder().decode(u))),...F.themen.map(t=>entpackt(t.k))]).then(([H,FE,VE,...KL])=>{
 const hoch=(x,y)=>{x=Math.min(nx-1.001,Math.max(0,x/dx));y=Math.min(ny-1.001,Math.max(0,y/dx));const i=x|0,j=y|0,a=x-i,b=y-j,k=j*nx+i;return a+b<1?H[k]+a*(H[k+1]-H[k])+b*(H[k+nx]-H[k]):H[k+nx+1]+(1-a)*(H[k+nx]-H[k+nx+1])+(1-b)*(H[k+1]-H[k+nx+1])},oben=(x,y)=>Math.max(F.see,hoch(x,y));
 const R=new THREE.WebGLRenderer({antialias:true,logarithmicDepthBuffer:false,powerPreference:'high-performance'});R.setPixelRatio(Math.min(2,devicePixelRatio));$('v').appendChild(R.domElement);R.domElement.addEventListener('webglcontextrestored',()=>location.reload());
 const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(45,1,20,260000),O=new THREE.OrbitControls(C,R.domElement);O.enableDamping=!ruhig;O.dampingFactor=.1;O.maxDistance=110000;O.minDistance=60;O.maxPolarAngle=1.62;O.screenSpacePanning=false;
@@ -120,6 +120,30 @@ const an=(x,y)=>{const h=oben(x,y);v.push(x-B/2,h-4,y-L/2,x-B/2,h+hb,y-L/2);a.pu
 const e=[];for(let i=0;i<v.length/3-2;i+=2)e.push(i,i+1,i+2,i+2,i+1,i+3);const G=new THREE.BufferGeometry();G.setAttribute('position',new THREE.Float32BufferAttribute(v,3));G.setAttribute('a',new THREE.Float32BufferAttribute(a,1));G.setIndex(e);
 baender.add(new THREE.Mesh(G,new THREE.ShaderMaterial({transparent:true,depthWrite:false,side:THREE.DoubleSide,vertexShader:`attribute float a;varying float q;void main(){q=a;gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}`,fragmentShader:`varying float q;void main(){gl_FragColor=vec4(.85,.10,.10,q);}`})))}
 S.add(baender);
+// Straßen, Gleise und Fähren: nah in wahrer Breite mit Streifen und Schienen, fern als farbige Linie mit Mindestbreite
+const verkehr=new THREE.Group(),VU={bild:{value:1000},dunst:U.dunst};{const P=[],D=[],Q=[],E=[],FA=[],SP=[],SC=[],SE=[],pf=[];
+const mauer=(a,b,t,f)=>{const n=SP.length/3;for(const q of [a,b])SP.push(q[0],q[1],q[2],q[0],q[1]-t,q[2]);for(let i=0;i<4;i++)SC.push(...f);SE.push(n,n+1,n+2,n+2,n+1,n+3)};
+for(const w of VE){const n=w.p.length/4,art={autobahn:0,ufer:1,berg:2,gleis4:3,gleis2:4,faehre:5}[w.art],f=[1,3,5].map(i=>parseInt(w.f.slice(i,i+2),16)/255),A=[];for(let i=0;i<n;i++)A.push([w.p[4*i]/10,w.p[4*i+1]/10,w.p[4*i+2]/10,w.p[4*i+3]]);
+let s=0,vl=null,vr=null;const hb=w.b/2;for(let i=0;i<n;i++){const [x,y,z,q]=A[i],a=A[Math.max(0,i-1)],b=A[Math.min(n-1,i+1)],l=Math.hypot(b[0]-a[0],b[1]-a[1])||1,rx=-(b[1]-a[1])/l,ry=(b[0]-a[0])/l;if(i)s+=Math.hypot(x-A[i-1][0],y-A[i-1][1]);
+const boden=Math.max(oben(x,y),oben(x+rx*hb,y+ry*hb),oben(x-rx*hb,y-ry*hb)),h=q==2?boden+3:Math.max(z,boden+.7),t=q==2?1:0,k=P.length/3;for(const e of [-1,1]){P.push(x-B/2,h,y-L/2);D.push(rx,ry,e,hb);Q.push(s,art,t);FA.push(...f)}if(i)E.push(k-2,k,k-1,k-1,k,k+1);
+if(art<5&&q!=2){const L1=[x-B/2+rx*hb,h-.1,y-L/2+ry*hb],R1=[x-B/2-rx*hb,h-.1,y-L/2-ry*hb];if(vl){const br=q==1,fb=br?[.62,.60,.56]:[.40,.42,.27];mauer(vl,L1,br?2.2:14,fb);mauer(vr,R1,br?2.2:14,fb)}vl=L1;vr=R1;const u=oben(x,y);if(q==1&&i%3==0&&h-u>5)pf.push([x-B/2,h,y-L/2,h-u+6,Math.atan2(-ry,rx),w.b*.55])}else vl=vr=null}}
+const G=new THREE.BufferGeometry();G.setAttribute('position',new THREE.Float32BufferAttribute(P,3));G.setAttribute('quer',new THREE.Float32BufferAttribute(D,4));G.setAttribute('lage',new THREE.Float32BufferAttribute(Q,3));G.setAttribute('farbe',new THREE.Float32BufferAttribute(FA,3));G.setIndex(E);
+const M1=new THREE.Mesh(G,new THREE.ShaderMaterial({uniforms:VU,transparent:true,depthWrite:false,side:THREE.DoubleSide,extensions:{derivatives:true},
+vertexShader:`attribute vec4 quer;attribute vec3 lage,farbe;uniform float bild;varying vec3 F,P,I;varying vec2 U2;varying float fern1;void main(){vec3 p=position;float d=length(p-cameraPosition),mn=d/bild*(lage.y>1.5&&lage.y<2.5?1.9:lage.y>4.5?1.3:2.5)*mix(1.,.72,smoothstep(20000.,70000.,d)),w=quer.w;
+fern1=smoothstep(.65,1.25,mn/w);vec3 r=vec3(quer.x,0.,quer.y),v=normalize(cameraPosition-p);vec3 a=normalize(cross(v,vec3(-quer.y,0.,quer.x)));if(dot(a,r)<0.)a=-a;vec3 o=mix(r,a,fern1);float b=max(w,mn);p+=o*quer.z*b;p+=v*(min(d*.012,10.+mn*1.6)*step(.01,fern1)*fern1+.25);F=farbe;P=p;I=lage;U2=vec2(quer.z,w);gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`,
+fragmentShader:`uniform vec3 dunst;varying vec3 F,P,I;varying vec2 U2;varying float fern1;
+float st(float x,float m,float b){float a=fwidth(x);return (1.-smoothstep(b,b+a,abs(x-m)))*min(1.,2.*b/max(a,.001)+.25);}
+void main(){float x=U2.x*U2.y,ax=abs(x),s=I.x,al=1.;vec3 c=vec3(.27,.28,.30);
+if(I.y<1.5){float m=I.y<.5?2.:1.,f=I.y<.5?3.75:3.25;c=mix(c,vec3(.36,.48,.22),step(ax,m));c=mix(c,vec3(.95),max(st(ax,m+.75+2.*f,.15),max(st(ax,m+.5,.13),st(ax,m+.75+f,.13)*step(fract(s/18.),.34))));c=mix(c,vec3(.42,.46,.26),step(m+(I.y<.5?4.2:2.)+2.*f,ax));}
+else if(I.y<2.5){c=vec3(.34,.34,.34);c=mix(c,vec3(.9),st(x,0.,.1)*step(fract(s/12.),.35));c=mix(c,vec3(.45,.48,.28),step(3.4,ax));}
+else if(I.y<4.5){c=vec3(.43,.40,.37);float g=I.y<3.5?4.:2.,q=x/4.5+g*.5,e=(fract(q)-.5)*4.5;if(q>0.&&q<g){float a=fwidth(s);c=mix(c,vec3(.30,.26,.22),step(abs(e),1.3)*step(fract(s/.65),.4)*(1.-smoothstep(.1,.5,a))+.35*step(abs(e),1.3)*smoothstep(.1,.5,a));c=mix(c,vec3(.80,.80,.82),st(abs(e),.75,.06));}}
+else{al=step(fract(s/(fern1>.5?420.:60.)),.6)*.9;c=F;}
+vec3 k=F;if(I.y>2.5&&I.y<4.5)k=mix(vec3(.07),vec3(.97),step(abs(U2.x),.5)*step(.5,fract(s/520.)));else if(I.y<2.5)k=mix(F,vec3(1.,.98,.93),step(.78,abs(U2.x)));c=mix(c,k,I.y>4.5?0.:fern1);
+if(I.z>.02){al*=step(fract(s/130.),.55)*.85;c=mix(F,vec3(1.),I.y>2.5?.0:.0);}
+float d=length(P-cameraPosition);c=mix(c,dunst,(1.-exp(-pow(d/95000.,1.35)))*.25);gl_FragColor=vec4(pow(c,vec3(.92)),al);}`}));M1.frustumCulled=false;M1.renderOrder=2;verkehr.add(M1);
+const G2=new THREE.BufferGeometry();G2.setAttribute('position',new THREE.Float32BufferAttribute(SP,3));G2.setAttribute('color',new THREE.Float32BufferAttribute(SC,3));G2.setIndex(SE);verkehr.add(new THREE.Mesh(G2,new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide})));
+const I3=new THREE.InstancedMesh(new THREE.BoxGeometry(1,1,1),new THREE.MeshBasicMaterial({color:0x918c83}),pf.length),m4=new THREE.Matrix4(),q4=new THREE.Quaternion(),hoch3=new THREE.Vector3(0,1,0);pf.forEach(([x,h,z,t,w,b],i)=>I3.setMatrixAt(i,m4.compose(new THREE.Vector3(x,h-t/2-1.5,z),q4.setFromAxisAngle(hoch3,w),new THREE.Vector3(b,t,2.5))));I3.frustumCulled=false;verkehr.add(I3)}
+S.add(verkehr);
 // Beschriftung
 const schilder=[],mitte=p=>{let a=0,x=0,y=0;p.forEach(([u,v],i)=>{const [s,t]=p[(i+1)%p.length],k=u*t-s*v;a+=k;x+=(u+s)*k;y+=(v+t)*k});return[x/3/a,y/3/a]};
 const schild=(x,y,h,kl,a,b)=>{const d=document.createElement('div');d.className=kl;d.textContent=a;if(b){const s=document.createElement('small');s.textContent=b;d.append(s)}$('s').append(d);schilder.push({d,v:new THREE.Vector3(x-B/2,h,y-L/2),kl})};
@@ -141,6 +165,9 @@ const BL={'Überblick':[23500,81000,29000,18000,33000,0,`${B/1000} × ${L/1000} 
 'Dorf Ostufer':[ox-4300,oy+2100,1500,ox+300,oy,0,`Das kleine Dorf am Ostufer. Grenze: ${k2(o.ost)}, ${o.ost.ew}.`],
 'Höchster Berg':[G1[1]-5500,G1[2]+13500,4600,G1[1],G1[2],-900,`Der höchste Berg misst ${zahl(G1[0])} m.`],
 'Felder':[21800,51200,1000,19700,46500,0,'Die Felder südlich der Stadt: eine Zone mit geraden Reihen, ringsum frei geformte Felder.'],
+'Uferstraße':[15750,37900,420,14500,38750,0,'Die vierstreifige Landstraße zwischen Stadt und großem Dorf läuft am Steilufer direkt am Wasser. Dahinter liegt die Bahn im Tunnel (gestrichelt).'],
+'Bergstraße':[18300,36000,2100,21300,33300,0,'Die schmale Straße zum kleinen Dorf, nur für Wirtschaft und Anlieger, schlängelt sich mit vielen Kehren durch die Berge.'],
+'Autobahn und Gleise':[18900,56500,2600,19200,47500,0,'Rechts des Flusses die Autobahn bis kurz vor die Stadt, links davon die vier Gleise bis zur Stadtgrenze.'],
 'Weiden im Hügelland':[29300,55600,1100,27200,50600,0,'Weiden und Mähwiesen zwischen den Wäldern im südöstlichen Hügelland.'],
 'Tal im Süden':[18900,61500,1900,18100,52000,0,'Das Tal südlich der Stadt mit dem Abfluss des Sees und einzelnen Hügeln im flachen Boden.']};
 const wahl=$('blick');for(const n in BL)wahl.add(new Option(n));let flug=null;
@@ -150,8 +177,8 @@ const th=$('thema'),leg=$('leg');for(const t of F.themen)th.add(new Option(t.nam
 const zeige=()=>{const i=F.themen.findIndex(t=>t.name==th.value),t=F.themen[i];U.themaAn.value=+!!t;const fk=!!t&&t.name=='Landnutzung';U.feldAn.value=+fk;if(fk!=zeige.fk){zeige.fk=fk;malen(fk);feldtex[0].needsUpdate=true}leg.hidden=!t;if(!t)return;U.thema.value=farben[i];leg.querySelector('summary').textContent=t.name+' (Entwurf)';leg.querySelector('div').replaceChildren(...t.kl.map(([n,f,a])=>{const p=document.createElement('p'),s=document.createElement('i'),x=document.createElement('span'),b=document.createElement('b');s.style.background=f;x.textContent=n;b.textContent=a+' km²';p.append(s,x,b);return p}));leg.scrollTop=0};
 if(innerWidth<601)leg.open=false;th.onchange=zeige;
 wahl.onchange=()=>geh(wahl.value);R.domElement.addEventListener('pointerdown',()=>flug=null);R.domElement.addEventListener('wheel',()=>flug=null,{passive:true});
-const schalter=(id,f)=>$(id).onclick=()=>{const an=$(id).getAttribute('aria-pressed')!='true';$(id).setAttribute('aria-pressed',an);f(an)};schalter('grenzen',a=>{U.grenzen.value=+a;baender.visible=a});schalter('namen',()=>{});schalter('linien',a=>U.linien.value=+a);schalter('wasser',a=>{WM.visible=a;U.trocken.value=+!a});
-const groesse=()=>{R.setSize(innerWidth,innerHeight);C.aspect=innerWidth/innerHeight;C.fov=C.aspect<1?56:45;C.updateProjectionMatrix()};addEventListener('resize',groesse);groesse();geh('Überblick',1);
+const schalter=(id,f)=>$(id).onclick=()=>{const an=$(id).getAttribute('aria-pressed')!='true';$(id).setAttribute('aria-pressed',an);f(an)};schalter('grenzen',a=>{U.grenzen.value=+a;baender.visible=a});schalter('verkehr',a=>verkehr.visible=a);schalter('namen',()=>{});schalter('linien',a=>U.linien.value=+a);schalter('wasser',a=>{WM.visible=a;U.trocken.value=+!a});
+const groesse=()=>{R.setSize(innerWidth,innerHeight);C.aspect=innerWidth/innerHeight;C.fov=C.aspect<1?56:45;C.updateProjectionMatrix();VU.bild.value=innerHeight/2/Math.tan(C.fov*Math.PI/360)};addEventListener('resize',groesse);groesse();geh('Überblick',1);
 let vor=performance.now();const uhr=new THREE.Clock();
 function bild(t){const d=Math.min(.05,(t-vor)/1000);vor=t;if(flug){flug.t=Math.min(1,flug.t+d/2.2);const s=flug.t*flug.t*(3-2*flug.t);C.position.lerpVectors(flug.p0,flug.p,s);C.position.y+=Math.sin(Math.PI*s)*flug.p0.distanceTo(flug.p)*.12;O.target.lerpVectors(flug.z0,flug.z,s);if(flug.t>=1)flug=null}
 O.update();const x=C.position.x+B/2,y=C.position.z+L/2;if(x>0&&y>0&&x<B&&y<L)C.position.y=Math.max(C.position.y,oben(x,y)+25);C.near=Math.max(5,Math.min(400,C.position.distanceTo(O.target)*.01));C.updateProjectionMatrix();C.lookAt(O.target);C.updateMatrixWorld();himmel.position.copy(C.position);
