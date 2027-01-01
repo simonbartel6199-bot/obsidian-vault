@@ -48,7 +48,7 @@ P = [
     ("Oper", "kultur", "S", 17225, 43135, 125, 80, 0, [(0, 0, 118, 62, 30), (18, 0, 40, 74, 24)], "mit Opernplatz zur Südallee."),
     ("Großes Museum", "kultur", "S", 17225, 43330, 170, 105, 0, [(0, -40, 160, 18, 20), (0, 40, 160, 18, 20), (-71, 0, 18, 62, 20), (71, 0, 18, 62, 20), (0, 0, 30, 62, 26)], "vier Flügel um zwei Höfe."),
     ("Kino", "kultur", "S", 17225, 42700, 70, 45, 75, [(0, 0, 64, 38, 17)], "Lichtspielhaus der Belle Époque an der Seeallee."),
-    ("Rathaus", "amt", "S", 18275, 43060, 95, 50, 0, [(0, 0, 90, 44, 20), (0, -12, 12, 12, 62)], "mit Turm am Marktplatz."),
+    ("Rathaus", "amt", "S", 18275, 43054, 95, 50, 0, [(0, 0, 90, 44, 20), (0, -12, 12, 12, 62)], "mit Turm am Marktplatz."),
     ("Marktplatz", "platz", "S", 18275, 42975, 120, 90, 0, [], "Wochenmarkt zwischen Dom und Rathaus."),
     ("Shoppingmall", "handel", "S", 17055, 42838, 165, 100, -9.2, [(0, 0, 158, 92, 22)], "als Galerie mit Glasdach hinter einer historischen Fassade, zwischen Bahnhof und Sternplatz."),
     ("Supermarkt West", "handel", "S", 16235, 43090, 100, 70, 72, [(0, -12, 90, 40, 8)], "mit Stellplätzen an der Weststraße."),
@@ -79,6 +79,7 @@ P += [
     ("Römisches Bad", "antik", "S", 16590, 41125, 120, 90, 28, [(0, -6, 36, 4, 9), (0, 20, 36, 4, 9), (-16, 7, 4, 22, 9), (16, 7, 4, 22, 9), (38, 7, 36, 30, 11), (-38, 7, 36, 30, 11), (0, -30, 62, 18, 15), (42, -28, 9, 14, 12)], "Vorbild Bath: offenes Großes Bad, heilige Quelle, kleiner Tempel, Ost- und Westbad; davor eine Trinkhalle aus dem 18. Jahrhundert."),
     ("Römisches Amphitheater", "antik", "S", 17100, 43492, 150, 118, 0, amphitheater(), "in der Größe von Nîmes: 133 × 101 m, 21 m hoch, Arena 69 × 38 m, rund 20.000 Plätze."),
     ("Römische Tempelruine", "antik", "S", 20475, 43195, 70, 50, 170, tempelruine(), "am östlichen Ende des Klosterparks, Blickachse zur Klosterkirche; Podium 27 × 15 m, neun Meter hohe Säulen."),
+    ("Feuerwache West", "amt", "S", 16243, 43268, 60, 46, 72, [(-4, -8, 46, 20, 9), (22, 12, 9, 9, 18)], "kleine zweite Wache mit drei Toren, Ausfahrt auf die Weststraße S 3."),
 ]
 MAERKTE = ("Baumarkt mit Gartencenter", "Cash & Carry", "Möbelhaus", "Fachmärkte", "Autohäuser")      # heutige Bauweise mit Parkplätzen und Baumreihen (Simon)
 STADION = ((17167, 41100), (-.585, .811))      # Punkt am Ufer, Richtung vom Wasser zur Straße

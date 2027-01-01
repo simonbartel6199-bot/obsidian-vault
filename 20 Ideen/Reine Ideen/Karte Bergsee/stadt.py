@@ -8,7 +8,7 @@ import numpy as np
 from contourpy import contour_generator
 from scipy import ndimage as nd
 from scipy.spatial import cKDTree
-import gelaende as G, verkehr as V, bauplaetze as BP
+import gelaende as G, verkehr as V, bauplaetze as BP, gassen as GA
 
 ART = dict(boulevard=("Boulevard ohne Autos", 50, .05, "#b5475f", 60), fahr=("Stadtstraße für Autos", 16, .06, "#c9652b", 55), ufer=("Uferpromenade", 18, .05, "#b5475f", 30))      # Name, Breite in m, größte Steigung, Farbe, Strich auf der Übersicht
 FENSTER = (14550, 39450, 8650, 6250)      # Ausschnitt des Stadtplans: x, y, Breite, Höhe in m
@@ -124,7 +124,7 @@ def anlegen(g, k, orte, baeche, see):
     e = kl / np.hypot(*kl); n = np.array([-e[1], e[0]]); Q = lambda a, b: np.array((19770, 43294)) + e * a + n * b
     kloster = dict(kirche=kirche(Q(75, 0), e, 118, 30, 52, 22), klausur=rechteck(Q(62, 62), 84, 84, e), kreuzgang=rechteck(Q(62, 62), 42, 42, e), hof=rechteck(Q(70, 170), 170, 110, e), garten=rechteck(Q(235, 95), 150, 190, e), park=V.gleich(np.array([Q(-20, -40), (19780, 43010), (20110, 42960), (20330, 42960), (20560, 43060), (20610, 43220), (20430, 43450), (20160, 43620), Q(150, 260), Q(-20, 240), Q(-20, -40)]), 15)); pk = kloster["park"]; kloster["park"] = np.c_[nd.gaussian_filter1d(pk[:-1, 0], 4, mode="wrap"), nd.gaussian_filter1d(pk[:-1, 1], 4, mode="wrap")]
     kathedrale = dict(grund=rechteck(DOM + achs / np.hypot(*achs) * 25, 190, 110, achs), kirche=kirche(DOM + achs / np.hypot(*achs) * 25, achs, 138, 44, 78, 18))
-    aus = dict(wege=wege, gleise=gleise, bahnhof=bahnhof, tunnel=tunnel, ufer=ufer, hafen=hafen, plaetze=plaetze, kloster=kloster, kathedrale=kathedrale, ring=ring, fluss=fluss, see=see, baeche=baeche); aus["viertel"] = viertel(aus, alt); aus["hoehe"] = hole; aus["bau"] = BP.anlegen(aus); aus["bau"]["gruen"] = BP.gruenanlagen(aus); fehler = BP.pruefen(aus, k); assert not fehler, ("Bauplätze im Weg", fehler); return aus
+    aus = dict(wege=wege, gleise=gleise, bahnhof=bahnhof, tunnel=tunnel, ufer=ufer, hafen=hafen, plaetze=plaetze, kloster=kloster, kathedrale=kathedrale, ring=ring, fluss=fluss, see=see, baeche=baeche); aus["viertel"] = viertel(aus, alt); aus["hoehe"] = hole; aus["bau"] = BP.anlegen(aus); aus["bau"]["gruen"] = BP.gruenanlagen(aus); fehler = BP.pruefen(aus, k); assert not fehler, ("Bauplätze im Weg", fehler); aus["gassen"] = GA.anlegen(aus, k); fehler = [f for e in aus["gassen"].values() for f in GA.pruefen(aus, k, e)]; assert not fehler, ("Gassen", fehler); return aus
 
 
 def viertel(s, alt, m=5):
@@ -160,21 +160,21 @@ def _baeume(w, s):
 def baumpunkte(k, schritt=12):
     """Alle Alleebäume als Punkte."""
     from karte import innen
-    s = k["stadt"]; alt = {w["id"]: w for w in k["verkehr"]["wege"]}; aus = []; achsen = [(w["nr"], w["breite"], w["p"]) for w in s["wege"]] + [(q, alt[q]["breite"], z) for q in ("uferstrasse", "zubringer", "bergstrasse") for z in V._zuege(alt[q], ~alt[q]["tunnel"])] + [("gleise", 90, w["p"]) for w in s["gleise"]]; baum = [(n, b, cKDTree(V.gleich(p, 6))) for n, b, p in achsen]
+    s = k["stadt"]; alt = {w["id"]: w for w in k["verkehr"]["wege"]}; aus = []; achsen = [(w["nr"], w["breite"], w["p"]) for w in s["wege"]] + [(q, alt[q]["breite"], z) for q in ("uferstrasse", "zubringer", "bergstrasse") for z in V._zuege(alt[q], ~alt[q]["tunnel"])] + [("gleise", 90, w["p"]) for w in s["gleise"]]; baum = [(n, b, cKDTree(V.gleich(p, 6))) for n, b, p in achsen] + [(e["name"], 2 * max(w["b"] for w in l), cKDTree(np.vstack([V.gleich(w["netz"], 3) for w in l]))) for e in s["gassen"].values() for l in ([w for w in e["wege"] if w["art"] == "haupt"], [w for w in e["wege"] if w["art"] != "haupt"])]
     for w in s["wege"]:
         if w["art"] == "fahr": continue
         q = V.gleich(w["p"], schritt); frei = np.interp(V.strecke(q), V.strecke(w["p"]), w["bruecke"].astype(float)) < .05
         for o in _baeume(w, s):
             p = V._neben(q, o); m = frei & np.r_[False, np.hypot(*np.diff(p, axis=0).T) > 5]
             for n, b, t in baum:
-                if n != w["nr"]: m &= t.query(p)[0] > b / 2 + 5
+                if n != w["nr"]: m &= t.query(p)[0] > (b / 4 + 2 if n in s["gassen"] else b / 2 + 5)
             for c in s["plaetze"]: m &= ~innen(np.vstack([c["p"], c["p"][:1]]), p[:, 0], p[:, 1])
             for c in s["bau"]["plaetze"]: m &= ~innen(np.vstack([c["grund"], c["grund"][:1]]), p[:, 0], p[:, 1])
             aus.append(p[m])
     return np.vstack(aus + [s["bau"]["gruen"]["baum"]])
 
 
-def wahr(k, viertel=True):
+def wahr(k, viertel=True, feld=None):
     """Die Stadt in wahrer Größe: Viertel, Plätze, Straßen, Gleise, Bahnhof, Ufer, Kathedrale und Kloster."""
     s = k["stadt"]; o = ['<g id="stadt" stroke-linejoin="round">']; w = o.append
     if viertel:
@@ -189,7 +189,7 @@ def wahr(k, viertel=True):
     w("</g>"); c = s["kloster"]; w(f'<!-- Klosterpark, {ko(flaeche(c["park"]) / 1e4)} ha --><path id="klosterpark" fill="#8dbb6b" d="{_pf(c["park"], True)}"/><!-- Klostergarten, {ko(flaeche(c["garten"]) / 1e4)} ha --><path fill="#b9d58a" stroke="#6b5a44" stroke-width="3" d="{_pf(c["garten"], True)}"/>')
     n = lambda p, i, j, l=c["garten"]: l[0] + (l[1] - l[0]) * i + (l[3] - l[0]) * j
     w(f'<path stroke="#f3ead2" stroke-width="5" d="' + "".join(_pf(np.array([n(0, a, 0), n(0, a, 1)])) for a in (.25, .5, .75)) + "".join(_pf(np.array([n(0, 0, a), n(0, 1, a)])) for a in (.25, .5, .75)) + '"/>')
-    w('<g id="boulevards" fill="none">')
+    w(GA.wahr(s, _pf)); w('<g id="boulevards" fill="none">')
     for q in sorted(s["wege"], key=lambda q: ["ufer", "fahr", "boulevard"].index(q["art"])):
         d = _pf(q["p"]); b = q["breite"]; kopf = f'<!-- {q["nr"]} {q["name"]}, {b} m breit, {ko(q["laenge"])} km, Steigung bis {ko(q["steigung"] * 100)} % (Entwurf) -->'; br = "".join(_pf(z) for z in V._zuege(q, q["bruecke"])); rand = f'<path d="{br}" stroke="#3a3a3a" stroke-width="{b + 5}"/>' if br else ""
         if q["art"] == "fahr": w(f'{kopf}{rand}<path d="{d}" stroke="#b9b2a6" stroke-width="{b}"/><path d="{d}" stroke="#55585c" stroke-width="7"/><path d="{d}" stroke="#fff" stroke-width=".3" stroke-dasharray="4 8"/>')
@@ -205,7 +205,7 @@ def wahr(k, viertel=True):
     h = s["hafen"]; w(f'<!-- Fähranleger: Kai, zwei Stege von 110 m, Platz für das Abfertigungshaus -->\n<g id="faehranleger"><path fill="#b9b2a6" d="{_pf(h["kai"], True)}"/>' + "".join(f'<path fill="#8a6b47" d="{_pf(q, True)}"/>' for q in h["stege"]) + f'<path fill="#a8483f" stroke="#3a2a22" stroke-width="3" d="{_pf(h["haus"], True)}"/></g>')
     d = s["kathedrale"]; w(f'<!-- Gotische Kathedrale: Bauplatz 190 x 110 m, möglicher Grundriss 138 x 78 m --><path id="bauplatz-kathedrale" fill="none" stroke="#7a1f2b" stroke-width="3" stroke-dasharray="14 8" d="{_pf(d["grund"], True)}"/><path fill="#7a1f2b" d="{_pf(d["kirche"], True, .05)}"/>')
     w(f'<!-- Romanische Klosterkirche, möglicher Grundriss 118 x 52 m --><path fill="#7a1f2b" d="{_pf(c["kirche"], True, .05)}"/><!-- Klausur mit Kreuzgang --><path fill="#b0705a" fill-rule="evenodd" stroke="#3a2a22" stroke-width="2" d="{_pf(c["klausur"], True)}{_pf(c["kreuzgang"], True)}"/><!-- Wirtschaftshof des Klosters --><path fill="#d8b690" stroke="#3a2a22" stroke-width="2" d="{_pf(c["hof"], True)}"/>')
-    b = baumpunkte(k).round().astype(int); w(f'<!-- {ko(len(b), 0)} Bäume an Alleen und in Parks --><path id="alleebaeume" fill="none" stroke="#4f7a3a" stroke-width="7" stroke-linecap="round" d="{"".join(f"M{x},{y}h.1" for x, y in b)}"/>'); w("</g>"); return "\n".join(o)
+    b = baumpunkte(k).round().astype(int); b = b if feld is None else b[(b > feld[:2]).all(1) & (b < feld[2:]).all(1)]; w(f'<!-- {ko(len(b), 0)} Bäume an Alleen und in Parks --><path id="alleebaeume" fill="none" stroke="#4f7a3a" stroke-width="7" stroke-linecap="round" d="{"".join(f"M{x},{y}h.1" for x, y in b)}"/>'); w("</g>"); return "\n".join(o)
 
 
 def zeichen(k):
@@ -246,8 +246,8 @@ def plan(g, k, orte):
     w(BP.nummern(s)); T(19350, 41000, "See", 260, 'font-style="italic" fill="#fff" style="stroke:none"'); w("</g></g>"); w(f'<rect x="{x0 + 8}" y="{y0 + 8}" width="{b - 16}" height="{h - 16}" fill="none" stroke="#2a2622" stroke-width="16"/>')
     y = y0 + h + 260; X = x0 + 200; ew = sum(v["ew"] for v in s["viertel"]); w(f'<g id="zeichenerklaerung"><text x="{X}" y="{y}" font-size="230" font-weight="700">Stadtplan</text><text x="{X}" y="{y + 140}" font-size="96">Karte Bergsee, Entwurf. Geplant sind rund {ko(ew, 0)} Einwohner. Namen sind Arbeitsnamen.</text>')
     w("".join(f'<rect x="{b + x0 - 1750 + i * 250}" y="{y - 60}" width="250" height="40" fill="{"#2a2622" if i % 2 == 0 else "#fff"}" stroke="#2a2622" stroke-width="5"/>' for i in range(4)) + "".join(f'<text x="{b + x0 - 1750 + i * 500}" y="{y + 70}" font-size="86" text-anchor="middle">{i * 500 if i else 0}{" m" if i == 2 else ""}</text>' for i in range(3)) + f'<path d="M{x0 + b - 330},{y + 60}l-80,50l80,-290l80,290z" fill="#2a2622"/><text x="{x0 + b - 330}" y="{y - 195}" font-size="110" font-weight="700" text-anchor="middle">N</text>')
-    li = lambda *a: "".join(f'<path d="M0,0h260" stroke="{f}" stroke-width="{d}"{m}/>' for f, d, m in a); mu = [(li(("#e9dcc0", 50, ""), ("#a9c487", 43, ""), ("#f3e6c8", 36, "")) + "".join(f'<circle cx="{i}" cy="{j}" r="4" fill="#4f7a3a"/>' for i in range(10, 260, 24) for j in (-20, 20)), "Boulevard ohne Autos (B)"), (li(("#b9b2a6", 24, ""), ("#55585c", 12, "")), "Stadtstraße für Autos (S)"), (li(("#55585c", 24, ""), ("#e8a11c", 5, "")), "Landstraße, Zubringer (L)"), (li(("#3b4a63", 24, ' stroke-dasharray="40 26"')), "Altstadttunnel"), (li(("#6b665f", 26, ""), ("#f0ece4", 3, "")), "Bahn, schwarzer Rand: Viadukt"), (li(("#8dbb6b", 60, "")), "Park"), (li(("#f3e6c8", 60, "")), "Platz"), (li(("#7a1f2b", 60, "")), "Kathedrale, Klosterkirche"), (li(("#a8483f", 60, "")), "Bahnhof, Fährhaus")] + [(li((u["farbe"], 44, "")), u["name"]) for u in s["ufer"]]
-    for i, (m, t) in enumerate(mu): a, c = X + i // 5 * 2850, y + 360 + i % 5 * 190; w(f'<g transform="translate({a} {c})">{m}</g><text x="{a + 330}" y="{c + 32}" font-size="98">{t}</text>')
+    li = lambda *a: "".join(f'<path d="M0,0h260" stroke="{f}" stroke-width="{d}"{m}/>' for f, d, m in a); mu = [(li(("#e9dcc0", 50, ""), ("#a9c487", 43, ""), ("#f3e6c8", 36, "")) + "".join(f'<circle cx="{i}" cy="{j}" r="4" fill="#4f7a3a"/>' for i in range(10, 260, 24) for j in (-20, 20)), "Boulevard ohne Autos (B)"), (li(("#b9b2a6", 24, ""), ("#55585c", 12, "")), "Stadtstraße für Autos (S)"), (li(("#55585c", 24, ""), ("#e8a11c", 5, "")), "Landstraße, Zubringer (L)"), (li(("#3b4a63", 24, ' stroke-dasharray="40 26"')), "Altstadttunnel"), (li(("#6b665f", 26, ""), ("#f0ece4", 3, "")), "Bahn, schwarzer Rand: Viadukt"), (li((GA.BLOCK, 60, ""), (GA.STRASSE, 16, "")), "Gasse, Baublöcke"), (li(("#8dbb6b", 60, "")), "Park"), (li(("#f3e6c8", 60, "")), "Platz"), (li(("#7a1f2b", 60, "")), "Kathedrale, Klosterkirche"), (li(("#a8483f", 60, "")), "Bahnhof, Fährhaus")] + [(li((u["farbe"], 44, "")), u["name"]) for u in s["ufer"]]
+    for i, (m, t) in enumerate(mu): a, c = X + i // 6 * 2850, y + 340 + i % 6 * 180; w(f'<g transform="translate({a} {c})">{m}</g><text x="{a + 330}" y="{c + 32}" font-size="98">{t}</text>')
     w(BP.liste(s, X, y + 1450)[0]); w("</g>\n</svg>"); return "\n".join(o)
 
 
@@ -261,7 +261,7 @@ def daten(k):
         da = np.zeros(len(w["p"]), bool)
         for c in s["plaetze"]: da |= innen(np.vstack([c["p"], c["p"][:1]]), w["p"][:, 0], w["p"][:, 1])
         l, n = nd.label(~da); return [{**w, **{q: w[q][max(0, i[0] - 1):i[-1] + 2] for q in ("p", "z", "bruecke")}} for i in (np.flatnonzero(l == e) for e in range(1, n + 1)) if len(i) > 1]
-    return [f(w, "boulevard" if w["art"] != "fahr" else "berg", 9 if w["art"] == "fahr" else w["breite"], ART[w["art"]][3]) for g in sorted(s["wege"], key=lambda w: w["art"] == "boulevard") for w in stuecke(g)] + [f(w, w["art"], w["breite"], V.ART[w["art"]][3]) for w in s["gleise"]]
+    return [f(w, "boulevard" if w["art"] != "fahr" else "berg", 9 if w["art"] == "fahr" else w["breite"], ART[w["art"]][3]) for g in sorted(s["wege"], key=lambda w: w["art"] == "boulevard") for w in stuecke(g)] + [f(w, "boulevard", w["breite"], "#b5475f") for w in GA.bruecken(s)] + [f(w, w["art"], w["breite"], V.ART[w["art"]][3]) for w in s["gleise"]]
 
 
 def ansicht(k):
@@ -270,7 +270,7 @@ def ansicht(k):
     linien = [gl(p, "#46799c", 14) for p in s["baeche"][:-1] if ((p[:, 0] > 14800) & (p[:, 0] < 23000) & (p[:, 1] > 40300) & (p[:, 1] < 45500)).any()] + [gl(s["fluss"][s["fluss"][:, 1] < 45800], "#3f7399", 60)] + u + [gl(q["p"], "#b9b2a6", q["breite"]) for q in s["wege"] if q["art"] == "fahr"] + [gl(q["p"], "#e9dcc0", q["breite"] + 4) for q in s["wege"] if q["art"] == "boulevard"]
     flaechen = [["#7fae5e", z(c["park"])], ["#b4d184", z(c["garten"])]] + [["#eadcbb", z(p["p"])] for p in s["plaetze"]] + [["#6b665f", z(b["gelaende"])]] + [["#d9cfb8", z(p)] for p in b["steige"]] + [["#9fb9c2", z(b["halle"])], ["#a8483f", z(b["gebaeude"])], ["#a8483f", z(h["haus"])], ["#d8b690", z(c["hof"])], ["#b0705a", z(c["klausur"])], ["#b4d184", z(c["kreuzgang"])], ["#7a1f2b", z(c["kirche"])], ["#7a1f2b", z(d["kirche"])]]
     bd = BP.daten(s); gf = s["bau"]["gruen"]; flaechen = [[{"platz": "#eadcbb", "gruen": "#7fae5e"}.get(q["art"], "#cfc6b0"), z(q["grund"])] for q in s["bau"]["plaetze"]] + flaechen + [["#6fa0c4", z(p)] for p in gf["wasser"]] + [["#c9788f", z(p)] for p in gf["beete"]]; park = [gl(p, "#e6d8b6", b_) for b_, p in gf["wege"]]; linien.append(gl(s["bau"]["einkauf"], "#e3c48c", BP.EINKAUF_BREITE)); orte = [["Bahnhof", *b["mitte"]], ["Platz der Kathedrale", *DOM], ["Kloster", *c["klausur"].mean(0)], ["Fähranleger", *h["kai"].mean(0)], ["Sternplatz", *STERN]]
-    return dict(r=FENSTER, viertel=[dict(n=v["name"], f=v["farbe"], ew=v["ew"], t=v["text"], m=[round(x) for x in v["mitte"]], rand=v["art"] == "rand", d="".join(_pf(r, True, 2) for r in v["ringe"])) for v in s["viertel"]], linien=linien, flaechen=flaechen, baeume=baumpunkte(k).round().astype(int).ravel().tolist(), klotz=bd["klotz"], park=park, orte=[[a, round(x), round(y), 3800] for a, x, y in orte] + bd["orte"])
+    return dict(r=FENSTER, gassen=GA.ansicht(s, _pf), viertel=[dict(n=v["name"], f=v["farbe"], ew=v["ew"], t=v["text"], m=[round(x) for x in v["mitte"]], rand=v["art"] == "rand", d="".join(_pf(r, True, 2) for r in v["ringe"])) for v in s["viertel"]], linien=linien, flaechen=flaechen, baeume=baumpunkte(k).round().astype(int).ravel().tolist(), klotz=bd["klotz"], park=park, orte=[[a, round(x), round(y), 3800] for a, x, y in orte] + bd["orte"])
 
 
 def raster(k, wasser):
@@ -284,8 +284,8 @@ def raster(k, wasser):
     return a
 
 
-def nummern(k): return [[w["nr"], w["name"], *np.round(w["p"][len(w["p"]) * i // 8]).astype(int).tolist()] for w in k["stadt"]["wege"] for i in ((4,) if w["laenge"] < 3 else (2, 6))]
+def nummern(k): return [[w["nr"], w["name"], *np.round(w["p"][len(w["p"]) * i // 8]).astype(int).tolist()] for w in k["stadt"]["wege"] for i in ((4,) if w["laenge"] < 3 else (2, 6))] + GA.nummern(k)
 
 
 def werte(k):
-    s = k["stadt"]; r = lambda x, n=1: round(float(x), n); return dict(einwohner=sum(v["ew"] for v in s["viertel"]), viertel={v["name"]: dict(ha=r(v["ha"], 0), einwohner=v["ew"]) for v in s["viertel"]}, wege={w["nr"]: dict(name=w["name"], km=r(w["laenge"], 2), breite=w["breite"], steigung_prozent=r(w["steigung"] * 100), bruecken=int(nd.label(w["bruecke"])[1]), unterfuehrungen=len(w["unter"])) for w in s["wege"]}, altstadttunnel=dict(m=round(s["tunnel"]["laenge"]), ast_l3_m=round(s["tunnel"]["ast_laenge"]), knoten_hoehe=r(s["tunnel"]["knoten_z"]), tiefste=r(s["tunnel"]["tiefste"])), gleise={w["id"]: dict(km=r(w["laenge"], 2), viadukt_m=int(w["bruecke"].sum() * V.S)) for w in s["gleise"]}, bahnhof=dict(x=int(s["bahnhof"]["mitte"][0]), y=int(s["bahnhof"]["mitte"][1]), hoehe=r(s["bahnhof"]["hoehe"])), ufer={u["name"]: round(V.strecke(u["p"])[-1]) for u in s["ufer"]}, plaetze_ha={p["name"]: r(flaeche(p["p"]) / 1e4, 2) for p in s["plaetze"]}, klosterpark_ha=r(flaeche(s["kloster"]["park"]) / 1e4), klostergarten_ha=r(flaeche(s["kloster"]["garten"]) / 1e4), baeume=len(baumpunkte(k)), bau=BP.werte(s, sum(v["ew"] for v in s["viertel"])))
+    s = k["stadt"]; r = lambda x, n=1: round(float(x), n); return dict(einwohner=sum(v["ew"] for v in s["viertel"]), viertel={v["name"]: dict(ha=r(v["ha"], 0), einwohner=v["ew"]) for v in s["viertel"]}, wege={w["nr"]: dict(name=w["name"], km=r(w["laenge"], 2), breite=w["breite"], steigung_prozent=r(w["steigung"] * 100), bruecken=int(nd.label(w["bruecke"])[1]), unterfuehrungen=len(w["unter"])) for w in s["wege"]}, altstadttunnel=dict(m=round(s["tunnel"]["laenge"]), ast_l3_m=round(s["tunnel"]["ast_laenge"]), knoten_hoehe=r(s["tunnel"]["knoten_z"]), tiefste=r(s["tunnel"]["tiefste"])), gleise={w["id"]: dict(km=r(w["laenge"], 2), viadukt_m=int(w["bruecke"].sum() * V.S)) for w in s["gleise"]}, bahnhof=dict(x=int(s["bahnhof"]["mitte"][0]), y=int(s["bahnhof"]["mitte"][1]), hoehe=r(s["bahnhof"]["hoehe"])), ufer={u["name"]: round(V.strecke(u["p"])[-1]) for u in s["ufer"]}, plaetze_ha={p["name"]: r(flaeche(p["p"]) / 1e4, 2) for p in s["plaetze"]}, klosterpark_ha=r(flaeche(s["kloster"]["park"]) / 1e4), klostergarten_ha=r(flaeche(s["kloster"]["garten"]) / 1e4), baeume=len(baumpunkte(k)), gassen={n: GA.werte(s, e) for n, e in s["gassen"].items()}, bau=BP.werte(s, sum(v["ew"] for v in s["viertel"])))

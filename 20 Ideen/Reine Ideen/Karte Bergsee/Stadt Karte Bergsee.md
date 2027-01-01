@@ -87,7 +87,7 @@ Am Fähranleger sind zwei Stege von 110 m, ein Kai, ein Platz und Raum für ein 
 Die Grundrisse zeigen nur, dass der Platz reicht. Entworfen ist noch nichts.
 
 ## Große Gebäude und Plätze
-Arena, Stadion, Oper, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]]. Die Fahrzeiten der Feuerwehr stehen in [[Feuerwehr Karte Bergsee]].
+Arena, Stadion, Oper, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]]. Die Straßen und Gassen der Altstadt stehen in [[Gassen Karte Bergsee]], die Fahrzeiten der Feuerwehr in [[Feuerwehr Karte Bergsee]].
 
 ## Viertel
 
@@ -119,4 +119,5 @@ Eckpunkte, Viertel und Dichten stehen oben in `stadt.py`. Danach `python3 karte.
 - Kreuzung des Querboulevards B 5 mit dem Zubringer L 3.
 - Was über dem Zubringer-Tunnel zwischen Klosterboulevard und See liegt, etwa eine Allee als Rand der Altstadt.
 - Ob Autos auf die Fähre dürfen.
-- Gassen und Nebenstraßen, Viertel für Viertel, dazu Felder und Höfe am Stadtrand.
+- Gassen und Nebenstraßen der übrigen Viertel, die Altstadt ist gezeichnet.
+- Felder und Höfe am Stadtrand, im Ostrand von Simon schon festgelegt (01.01.2027).
