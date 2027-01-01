@@ -43,6 +43,7 @@ dokumentart: register
 | Die Weiße Frau steht in der Sage auf der Zugbrücke von Schloßwerder, das Schloss hat keine Zugbrücke | [[Sagen_und_Geschichten_der_Lundharde\|Sagen und Geschichten]], [[Running_Gags_Lundharde\|Running Gags]], [[Wasserschloss_Schlosswerder\|Wasserschloss]] | Lage und Bauwerke stimmen in allen Bänden überein | so gewollt, die Sage bleibt, wie man sie erzählt | 31.12.2026 |
 | Fischerwerder ist zum Teil dauerhaft bewohnt und hat keine Fährlinie, man kommt nur mit dem eigenen Boot hin | [[Gebaeudefuehrer_der_Lundharde\|Gebäudeführer]], [[OEPNV_der_Lundharde\|ÖPNV]] | bewohnte Orte haben eine Verbindung | seit jeher so gewollt | 31.12.2026 |
 | Die K 105 und die K 111 sind nur über den gesperrten Forstweg um den Steinberg mit dem übrigen Straßennetz verbunden | [[10 Welten/Lundharde/Plaene/Gesamtkarte_Lundharde.svg\|Gesamtkarte]] | Kreisstraßen verbinden Orte | Zubringer für die Forstwirtschaft zum Forstweg | 1.1.2027 |
+| Der Bunker in Norderhavn (K-30) hat innen einen nackten Betonboden | [[Gebaeudefuehrer_der_Lundharde\|Gebäudeführer]] | kein Sichtbeton, weder außen noch innen | alter Hallenboden, so gewollt | 1.1.2027 |
 
 ---
 
