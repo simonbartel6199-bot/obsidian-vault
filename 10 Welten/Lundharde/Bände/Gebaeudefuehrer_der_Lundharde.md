@@ -905,7 +905,7 @@ Kleiner ehemaliger Speicher mit glasierten Formsteinen im Giebel und Rundbogenfr
 | Geschoss | Nutzung |
 |---|---|
 | **Erdgeschoss** | Fahrzeughalle, Umkleiden, **Atemschutzwerkstatt**, Schlauchpflege |
-| **1. Obergeschoss** | die **Integrierte Leitstelle des Landkreises** — abgetrennt, eigener Zugang, Technikraum daneben. Dazu Wachbüro, das **Lagezentrum der Führungsgruppe**, Ruheräume und Küche der Tagdienstabteilung |
+| **1. Obergeschoss** | die **Integrierte Leitstelle des Landkreises** — abgetrennt, eigener Zugang, Technikraum daneben. Dazu Wachbüro, das **Lagezentrum der Führungsgruppe** und die Küche der Tagdienstabteilung |
 | **2. Obergeschoss** | Schulungsräume, Verwaltung, Räume des **Feuerwehrvereins** |
 | **Im Hof** | **Schlauchturm**, Übungsfläche, Stellplätze |
 

@@ -34,7 +34,7 @@ Die Porträts aller Feuerwehrleute stehen im [[Personenband_Feuerwehr_Reetum|Per
 
 ## 2 · Geschichte
 
-**1897 · Einzug ins Zeughaus.** Die Wehr bezieht das ehemalige Waffen- und Gerätelager der Stadt am Wall. Die hohen Tore und die große Halle machen den Umbau möglich.
+**1897 · Einzug ins Zeughaus.** Die Wehr bezieht das ehemalige Waffen- und Gerätelager der Stadt am Wall. Die große Halle macht den Umbau möglich, die fünf Tore zum Hof werden in die alten Fensterachsen gebrochen.
 
 **Was das bedeutet:** Die Tore liegen bis heute zum Hof, weil das Zeughaus nie eine Anlieferung von der Straße hatte. Jedes Fahrzeug braucht beim Ausrücken ein paar Sekunden länger.
 

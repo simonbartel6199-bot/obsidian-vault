@@ -139,7 +139,7 @@ tags: [entwurf]
 
 **Formel.** Auf der dritten Bank von Norden sitzt jeden Morgen der pensionierte Fährkapitän Ole-Heinz Lassen, ein Däne, und liest Zeitung. Wer den Witz kennt, nennt sie „die dänische Bank“.
 
-**Wo.** Promenade in Reetum; [[Buch_vom_Leben_in_Reetum#Kaiviertel|Buch vom Leben in Reetum, Kaiviertel]].
+**Wo.** Promenade in Reetum; [[Buch_vom_Leben_in_Reetum#1 · Kaiviertel|Buch vom Leben in Reetum, Kaiviertel]].
 
 ## 19 · Das letzte Lied
 

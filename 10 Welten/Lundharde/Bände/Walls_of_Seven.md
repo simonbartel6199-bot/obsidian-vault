@@ -54,9 +54,10 @@ Vor einem Jahr kam Eliana. Sie hatte in ihrer Jugend Schlagzeug gelernt, für Or
 | Leadgitarre | Daniel Rickmers |
 | Bass | Tabea Lindqvist |
 | Drums | Eliana von Ehrenfeld |
-| Rhythmusgitarre (live immer dabei, Studio gelegentlich) | Jesper Lindberg |
+| Rhythmusgitarre live, im Studio gelegentlich | Jesper Lindberg |
+| Rhythmusgitarre bei Proben und im Studio | Juli Seifert |
 
-Juli Seifert spielt die Rhythmusgitarre, wenn sie in der Lundharde ist, sonst springt Jesper Lindberg ein, vor allem live. Daniel mischt außerdem die Aufnahmen und kümmert sich bei Auftritten um Technik und Licht.
+Jesper Lindberg und Juli Seifert teilen sich die Rhythmusgitarre: Live spielt Jesper, bei Proben und im Studio Juli, wenn sie in der Lundharde ist. Daniel mischt außerdem die Aufnahmen und kümmert sich bei Auftritten um Technik und Licht.
 
 ### Instrumente
 
