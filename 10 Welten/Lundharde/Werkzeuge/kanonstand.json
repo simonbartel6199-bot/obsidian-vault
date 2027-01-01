@@ -2732,7 +2732,7 @@
 "LU-F-00111": {
 "art": "fest",
 "f": {
-"wann": "Einmal im Jahr"
+"wann": "3. Samstag im August"
 },
 "name": "Feuerwehrfest (Lundharde)"
 },
@@ -20490,7 +20490,7 @@
 "art": "termin",
 "f": {
 "ort": "Gerätehaus",
-"regel": "Einmal im Jahr"
+"regel": "3. Samstag im August"
 },
 "name": "Feuerwehrfest"
 },

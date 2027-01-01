@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2027-01-01 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**17 Entwürfe, 57 offene Punkte in 26 Dateien.**
+**17 Entwürfe, 56 offene Punkte in 26 Dateien.**
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Lundharde.md (11)
 
@@ -105,13 +105,6 @@ dokumentart: arbeit
 | Wasserrettung | 100 | offen | *(offen)*: Länge, Breite und Höhe der RTW WAS 500, der KTW, der NKTW, des ITW und der GW-W · Beladung des ITW, des elektrischen KTW und der beiden First Respond |
 | Prüfung gegen die Stellplätze | 108 | offen | *(offen)*: Maße der Fahrzeughalle in Reetum, Torhöhe in Nesborg, Stellplätze der Fahrzeuge in Frederikskoog, Langby und Sandhörn. |
 
-## Bände/Kreisterminkalender_der_Lundharde.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 3 · Sandhörn | 76 | offen | **Einmal im Jahr — Feuerwehrfest** · Gerätehaus · Feuerwehrverein Sandhörn · *lose* · der Termin ist *(offen)* |
-| 6 · Osterlund | 118 | offen | **Einmal im Jahr — Dorffest** · Dorfplatz, an der Linde · *lose* · der Termin ist *(offen)* |
-
 ## Erzählgrundlagen/Tagesblatt_Lundharde.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -156,6 +149,12 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Bundespolizei, Wasser | 81 | offen | *(offen)*: Modell und Baujahr der beiden Reservewagen für Sonderfahrzeuge · Maße des Tiguan, des Octavia, der Transporter und des Discovery · Tiefgang und Gesch |
+
+## Bände/Kreisterminkalender_der_Lundharde.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 6 · Osterlund | 118 | offen | **Einmal im Jahr — Dorffest** · Dorfplatz, an der Linde · *lose* · der Termin ist *(offen)* |
 
 ## Bände/Politisches_Netz_der_Lundharde.md (1)
 

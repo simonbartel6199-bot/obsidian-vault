@@ -6,6 +6,13 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2027-01-01 · `27afbc08` Merge pull request #136 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Fahrzeuge, Teams und Feste** (2)
+
+- Feuerwehrfest: Regel Einmal im Jahr → 3. Samstag im August
+- Feuerwehrfest (Lundharde): wann Einmal im Jahr → 3. Samstag im August
+
 ## 2027-01-01 · `a702008d` Merge pull request #135 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Fahrzeuge, Teams und Feste** (2)
