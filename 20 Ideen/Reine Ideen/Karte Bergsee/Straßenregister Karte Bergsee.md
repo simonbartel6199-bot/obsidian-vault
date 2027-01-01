@@ -13,7 +13,7 @@ tags: [idee]
 
 **Aufnahme:** alles, worauf ein Fahrzeug fährt, außerhalb der Höfe. Gleise und Fähren stehen in [[Verkehr Karte Bergsee]]. In der Stadt stehen die Hauptstraßen; dazu die Gassen der fertigen Viertel. Die Straßen der Dörfer folgen, wenn es sie gibt.
 
-**Nummern:** A = Autobahn, L = Landstraße, S = Stadtstraße für Autos, B = Boulevard ohne Autos, G = Gasse, Z = Hofzufahrt (Nummer des Hofs), F = Feldweg (Nummer des Hofs, dann laufend). Die Namen sind Arbeitsnamen; richtige Namen kommen ganz zum Schluss.
+**Nummern:** A = Autobahn, L = Landstraße, S = Stadtstraße für Autos, B = Boulevard ohne Autos, G = Gasse der Altstadt, N = Straße in den anderen Vierteln, Z = Hofzufahrt (Nummer des Hofs), F = Feldweg (Nummer des Hofs, dann laufend). Die Namen sind Arbeitsnamen; richtige Namen kommen ganz zum Schluss.
 
 Erzeugt von `strassen.py`, nicht von Hand ändern. Maßgeblich ist die Karte. Form nach [[Leitfaden Register und Chroniken]], Aufbau nach dem Straßenregister von Firbrook.
 
@@ -64,7 +64,7 @@ Lage und Viertel stehen auf [[Karte Bergsee Stadtplan.svg]].
 
 ## Gassen: Altstadt
 
-Alle Nummern stehen auf [[Karte Bergsee Altstadt.svg]], jeder Verlauf in `Strassenregister.json`. Hier stehen die Hauptgassen.
+Alle Nummern stehen auf [[Karte Bergsee Altstadt.svg]], jeder Verlauf in `Strassenregister.json`. Hier stehen die wichtigsten.
 
 | Nummer | Arbeitsname | Länge | Breite | Brücke |
 |---|---|---|---|---|
@@ -90,6 +90,45 @@ Alle Nummern stehen auf [[Karte Bergsee Altstadt.svg]], jeder Verlauf in `Strass
 | Hauptgasse | 16 | 12,1 km |
 | Gasse | 283 | 26,2 km |
 | Gässchen, nur zu Fuß | 111 | 6,3 km |
+
+## Straßen: Hafenviertel
+
+Alle Nummern stehen auf [[Karte Bergsee Hafenviertel.svg]], jeder Verlauf in `Strassenregister.json`. Hier stehen die wichtigsten.
+
+| Nummer | Arbeitsname | Länge | Breite | Brücke |
+|---|---|---|---|---|
+| **N 1** | Hafenstraße | 1.308 m | 18 m | — |
+| **N 2** | Stadionstraße | 805 m | 16 m | — |
+| **N 3** | Seehotelstraße | 627 m | 14 m | — |
+| **N 4** | Kaufhausstraße | 512 m | 16 m | — |
+| **N 5** | Kirchstraße am Hafen | 406 m | 14 m | — |
+| **N 6** | Schulstraße am Hafen | 296 m | 14 m | — |
+
+| Art | Nummern | zusammen |
+|---|---|---|
+| Hauptstraße im Viertel | 6 | 4,0 km |
+| Nebenstraße | 55 | 5,1 km |
+
+## Straßen: Bahnhofsviertel
+
+Alle Nummern stehen auf [[Karte Bergsee Bahnhofsviertel.svg]], jeder Verlauf in `Strassenregister.json`. Hier stehen die wichtigsten.
+
+| Nummer | Arbeitsname | Länge | Breite | Brücke |
+|---|---|---|---|---|
+| **N 62** | Arenastraße | 1.632 m | 18 m | — |
+| **N 63** | Gleisstraße | 1.217 m | 16 m | — |
+| **N 64** | Passagenstraße | 693 m | 18 m | — |
+| **N 65** | Hotelstraße | 733 m | 16 m | — |
+| **N 66** | Kirchstraße am Bahnhof | 740 m | 14 m | — |
+| **N 67** | Lange Querstraße | 751 m | 16 m | — |
+| **N 68** | Mittlere Querstraße | 758 m | 14 m | — |
+| **N 69** | Nordkirchstraße | 511 m | 14 m | — |
+| **N 70** | Nordstraße | 355 m | 14 m | — |
+
+| Art | Nummern | zusammen |
+|---|---|---|
+| Hauptstraße im Viertel | 9 | 7,4 km |
+| Nebenstraße | 136 | 14,9 km |
 
 ## Anschlussstellen
 

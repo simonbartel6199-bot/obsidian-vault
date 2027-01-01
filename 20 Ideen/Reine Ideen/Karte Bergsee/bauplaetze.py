@@ -85,7 +85,7 @@ MAERKTE = ("Baumarkt mit Gartencenter", "Cash & Carry", "Möbelhaus", "Fachmärk
 STADION = ((17167, 41100), (-.585, .811))      # Punkt am Ufer, Richtung vom Wasser zur Straße
 EINKAUF = [(17885, 41795, 0), (17945, 42080, 300), (17985, 42420, 300), (17985, 42870, 120), (18205, 42965, 0)]      # Haupteinkaufsstraße: Fähranleger, Dom, Marktplatz
 EINKAUF_BREITE = 16
-SCHULFORMEN = [("Grundschule", 170), ("Förderschule", 140), ("Hauptschule", 260), ("Realschule", 480), ("Gesamtschule", 850), ("Gymnasium", 750), ("Berufsschule", 1050)]
+SCHULFORMEN = [("Grundschule", 170), ("Förderschule", 140), ("Hauptschule", 260), ("Realschule", 480), ("Gesamtschule", 900), ("Gymnasium", 750), ("Berufsschule", 1050)]
 
 
 def _dreh(m, w): w = np.radians(w); r = np.array([np.cos(w), np.sin(w)]); s = np.array([-r[1], r[0]]); return lambda u, v: np.asarray(m, float) + r * u + s * v

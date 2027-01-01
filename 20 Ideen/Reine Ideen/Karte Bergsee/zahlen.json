@@ -2399,11 +2399,11 @@
   }
  },
  "stadt": {
-  "einwohner": 49000,
+  "einwohner": 49800,
   "viertel": {
    "Altstadt": {
     "ha": 199.0,
-    "einwohner": 12300
+    "einwohner": 15000
    },
    "Hafenviertel": {
     "ha": 62.0,
@@ -2443,7 +2443,7 @@
    },
    "Westviertel": {
     "ha": 147.0,
-    "einwohner": 1900
+    "einwohner": 0
    },
    "Westhang": {
     "ha": 282.0,
@@ -2621,9 +2621,22 @@
   },
   "klosterpark_ha": 43.6,
   "klostergarten_ha": 2.9,
-  "baeume": 7443,
+  "baeume": 7222,
   "gassen": {
    "Altstadt": {
+    "einwohner": 15000,
+    "haeuser": {
+     "Kern": {
+      "haeuser": 3120,
+      "geschosse": 2.8,
+      "nutzflaeche_ha": 59.0
+     },
+     "Erweiterung": {
+      "haeuser": 2030,
+      "geschosse": 3.2,
+      "nutzflaeche_ha": 82.4
+     }
+    },
     "gassen": 410,
     "km": {
      "haupt": 12.1,
@@ -2639,27 +2652,87 @@
     ],
     "bauland_ha": 122.0,
     "gassen_ha": 22.1,
-    "ew_je_ha_block": 101,
+    "ew_je_ha_block": 123,
     "bruecken": 2,
     "treppen": 0,
     "plaetze": 10,
     "tiefster_block_m": 41
+   },
+   "Hafenviertel": {
+    "einwohner": 3800,
+    "haeuser": {
+     "Belle Époque": {
+      "haeuser": 630,
+      "geschosse": 4.2,
+      "nutzflaeche_ha": 49.6
+     }
+    },
+    "gassen": 61,
+    "km": {
+     "haupt": 4.0,
+     "gasse": 5.1,
+     "gang": 0.0
+    },
+    "bloecke": 65,
+    "block_ha_mittel": 0.54,
+    "block_ha": [
+     0.26,
+     0.52,
+     0.79
+    ],
+    "bauland_ha": 34.8,
+    "gassen_ha": 11.1,
+    "ew_je_ha_block": 109,
+    "bruecken": 0,
+    "treppen": 0,
+    "plaetze": 2,
+    "tiefster_block_m": 47
+   },
+   "Bahnhofsviertel": {
+    "einwohner": 7400,
+    "haeuser": {
+     "Belle Époque": {
+      "haeuser": 1350,
+      "geschosse": 4.4,
+      "nutzflaeche_ha": 118.3
+     }
+    },
+    "gassen": 145,
+    "km": {
+     "haupt": 7.4,
+     "gasse": 14.9,
+     "gang": 0.0
+    },
+    "bloecke": 147,
+    "block_ha_mittel": 0.53,
+    "block_ha": [
+     0.32,
+     0.5,
+     0.77
+    ],
+    "bauland_ha": 78.5,
+    "gassen_ha": 27.0,
+    "ew_je_ha_block": 94,
+    "bruecken": 0,
+    "treppen": 0,
+    "plaetze": 3,
+    "tiefster_block_m": 47
    }
   },
   "bau": {
    "bedarf": {
-    "jahrgang": 564,
-    "grund": 2254,
-    "mittel": 3381,
-    "oben": 676,
-    "beruf": 1014
+    "jahrgang": 573,
+    "grund": 2291,
+    "mittel": 3436,
+    "oben": 687,
+    "beruf": 1031
    },
    "schulzentrum": {
     "Grundschule": 170,
     "Förderschule": 140,
     "Hauptschule": 260,
     "Realschule": 480,
-    "Gesamtschule": 850,
+    "Gesamtschule": 900,
     "Gymnasium": 750,
     "Berufsschule": 1050
    },
@@ -3328,23 +3401,23 @@
  },
  "feuerwehr": {
   "flaeche": 97.0,
-  "flaeche_streng": 93.3,
+  "flaeche_streng": 93.4,
   "einwohner": 99.8,
-  "einwohner_streng": 99.2,
+  "einwohner_streng": 99.5,
   "laengste": 12.1,
   "viertel": {
    "Altstadt": {
-    "mittel": 5.5,
-    "laengste": 9.2,
-    "anteil": 100.0,
-    "streng": 98.8,
-    "ew": 12300
-   },
-   "Hafenviertel": {
-    "mittel": 7.2,
+    "mittel": 5.4,
     "laengste": 8.6,
     "anteil": 100.0,
-    "streng": 99.8,
+    "streng": 99.9,
+    "ew": 15000
+   },
+   "Hafenviertel": {
+    "mittel": 6.2,
+    "laengste": 7.3,
+    "anteil": 100.0,
+    "streng": 100.0,
     "ew": 3800
    },
    "Kurviertel": {
@@ -3355,15 +3428,15 @@
     "ew": 1800
    },
    "Bahnhofsviertel": {
-    "mittel": 6.3,
-    "laengste": 8.2,
+    "mittel": 5.5,
+    "laengste": 7.4,
     "anteil": 100.0,
     "streng": 100.0,
     "ew": 7400
    },
    "Theaterviertel": {
     "mittel": 6.4,
-    "laengste": 8.4,
+    "laengste": 8.2,
     "anteil": 100.0,
     "streng": 100.0,
     "ew": 4400
@@ -3405,10 +3478,10 @@
    },
    "Westviertel": {
     "mittel": 3.4,
-    "laengste": 8.1,
+    "laengste": 7.7,
     "anteil": 100.0,
     "streng": 100.0,
-    "ew": 1900
+    "ew": 0
    },
    "Westhang": {
     "mittel": 4.9,
@@ -3433,8 +3506,8 @@
    }
   },
   "bauten": {
-   "Fußballstadion am Wasser": 6.2,
-   "Arena zwischen den Häusern": 7.8,
+   "Fußballstadion am Wasser": 7.3,
+   "Arena zwischen den Häusern": 6.8,
    "Kurpark mit Kurhaus": 5.4,
    "Stadtpark": 5.2,
    "Oper": 7.1,
@@ -3442,14 +3515,14 @@
    "Kino": 6.8,
    "Rathaus": 5.3,
    "Marktplatz": 5.8,
-   "Shoppingmall": 6.9,
+   "Shoppingmall": 7.3,
    "Supermarkt West": 2.2,
    "Supermarkt Ost": 6.5,
    "Schulzentrum": 3.4,
-   "Grundschule Altstadt West": 7.7,
+   "Grundschule Altstadt West": 7.4,
    "Grundschule Altstadt Ost": 3.7,
-   "Grundschule Bahnhofsviertel": 6.1,
-   "Grundschule Hafenviertel": 7.8,
+   "Grundschule Bahnhofsviertel": 5.8,
+   "Grundschule Hafenviertel": 6.6,
    "Grundschule Barockviertel": 6.4,
    "Grundschule Südviertel": 4.3,
    "Grundschule Theaterviertel": 6.8,
@@ -3469,10 +3542,10 @@
    "Industriegebiet mit Güterbahnhof": 3.8,
    "Läden und Gewerbe Ost": 7.5,
    "Stadtkirche": 4.7,
-   "Hafenkirche": 7.6,
+   "Hafenkirche": 6.3,
    "Kurkapelle": 5.3,
-   "Kirche am Bahnhof": 7.0,
-   "Nordkirche": 5.3,
+   "Kirche am Bahnhof": 6.1,
+   "Nordkirche": 5.2,
    "Theaterkirche": 6.4,
    "Hofkirche": 5.8,
    "Pfarrkirche am Park": 4.8,

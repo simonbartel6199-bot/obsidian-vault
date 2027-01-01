@@ -187,8 +187,8 @@ const schilder=[],mitte=p=>{let a=0,x=0,y=0;p.forEach(([u,v],i)=>{const [s,t]=p[
 const schild=(x,y,h,kl,a,b,weit=1e9)=>{const d=document.createElement('div');d.className=kl;d.textContent=a;if(b){const s=document.createElement('small');s.textContent=b;d.append(s)}$('s').append(d);schilder.push({d,v:new THREE.Vector3(x-B/2,h,y-L/2),kl,weit})};
 const M={};for(const o of F.orte){M[o.id]=mitte(paare(o.poly));schild(...M[o.id],oben(...M[o.id])+320,'ort',o.name,o.ew)}
 for(const q of HO.hoefe)schild(...q.m,oben(...q.m)+45,'hofn','Hof '+q.nr,q.art,9000);
-for(const [nr,name,x,y] of F.strassen)schild(x,y,oben(x,y)+40,nr[0]=='B'?'strn b':'strn',nr,name,nr[0]=='G'?1100:nr[0]=='B'||nr[0]=='S'?3200:7000);
-for(const v of ST.viertel)schild(...v.m,oben(...v.m)+60,"viertel",v.n,zahl(v.ew)+" Einw.",6500);for(const [n,x,y,w] of ST.orte)schild(x,y,oben(x,y)+35,"platz",n,"",w);
+for(const [nr,name,x,y] of F.strassen)schild(x,y,oben(x,y)+40,nr[0]=='B'?'strn b':'strn',nr,name,nr[0]=='G'||nr[0]=='N'?1100:nr[0]=='B'||nr[0]=='S'?3200:7000);
+for(const v of ST.viertel)schild(...v.m,oben(...v.m)+60,"viertel",v.n,v.ew?zahl(v.ew)+" Einw.":"Gewerbe",6500);for(const [n,x,y,w] of ST.orte)schild(x,y,oben(x,y)+35,"platz",n,"",w);
 const gipfel=[];for(const q of F.gipfel)if(gipfel.length<9&&gipfel.every(r=>Math.hypot(r[1]-q[1],r[2]-q[2])>4200)){gipfel.push(q);schild(q[1],q[2],q[0]+90,'berg','▲ '+zahl(q[0])+' m')}
 let hofkarte=false,viertelkarte=false;const vv=new THREE.Vector3();function beschriften(){const b=innerWidth,h=innerHeight,an=$('namen').getAttribute('aria-pressed')=='true',kopf=document.querySelector('header').getBoundingClientRect(),belegt=[];for(const s of schilder){vv.copy(s.v).project(C);if(s.weit<1e8&&s.d.children.length)s.d.lastChild.hidden=s.v.distanceTo(C.position)>s.weit*2;let da=an&&(s.weit>1e8||hofkarte&&s.kl=='hofn'||viertelkarte&&s.kl=='viertel'||s.v.distanceTo(C.position)<s.weit)&&vv.z<1&&Math.abs(vv.x)<1.05&&Math.abs(vv.y)<1.05;const X=(vv.x+1)/2*b,Y=(1-vv.y)/2*h;
 if(da&&X<kopf.right+50&&Y<kopf.bottom+34)da=false;if(da){const o=C.position;for(let i=1;i<48;i++){const t=i/48,x=o.x+(s.v.x-o.x)*t+B/2,y=o.z+(s.v.z-o.z)*t+L/2;if(x>0&&y>0&&x<B&&y<L&&hoch(x,y)>o.y+(s.v.y-o.y)*t){da=false;break}}}
@@ -218,6 +218,8 @@ const BL={'Überblick':[23500,81000,29000,18000,33000,0,`${B/1000} × ${L/1000} 
 'Gassen der Altstadt':[18330,43330,420,18180,42560,0,'Die Altstadt von Süden: enge, krumme Gassen innerhalb des Wallrings, breitere und geradere davor. Häuser kommen später.'],
 'Gassen am Dom':[18420,42990,230,18180,42720,0,'Die Gassen zwischen Kathedrale, Marktplatz und See.'],
 'Gassen am Fluss':[19090,43190,230,18890,42880,0,'Die Brückengasse überquert den Fluss, an beiden Ufern läuft die Flussgasse.'],
+'Hafenviertel':[17390,42830,400,17370,41900,0,'Das Hafenviertel vom Sternplatz zum See: gerade Straßen, große Blöcke mit Innenhöfen. Gedacht für Hotels, Kaufhäuser und Cafés.'],
+'Bahnhofsviertel':[16860,43130,480,16860,42200,0,'Das Bahnhofsviertel von Süden, links die Gleise: gerade Straßen um Arena und Shoppingmall. Gedacht für Mietshäuser, Büros und Hotels.'],
 'Feuerwache West':[16330,43400,130,16243,43268,0,'Die kleine zweite Feuerwache an der Weststraße S 3.'],
 'Feuerwache':[19560,44120,170,19400,43790,0,'Die Feuerwache an der Ecke von Querboulevard und Zubringer.'],
 'Kloster':[19330,43900,420,19950,43260,0,'Platz für die romanische Klosterkirche mit Klausur, Wirtschaftshof, Garten und Park.'],

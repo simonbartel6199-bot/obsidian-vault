@@ -87,13 +87,15 @@ Am Fähranleger sind zwei Stege von 110 m, ein Kai, ein Platz und Raum für ein 
 Die Grundrisse zeigen nur, dass der Platz reicht. Entworfen ist noch nichts.
 
 ## Große Gebäude und Plätze
-Arena, Stadion, Oper, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]]. Die Straßen und Gassen der Altstadt stehen in [[Gassen Karte Bergsee]], die Fahrzeiten der Feuerwehr in [[Feuerwehr Karte Bergsee]].
+Arena, Stadion, Oper, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]]. Die Straßen und Gassen der fertigen Viertel und die Rechnung zu Häusern, Läden und Büros stehen in [[Gassen Karte Bergsee]], die Fahrzeiten der Feuerwehr in [[Feuerwehr Karte Bergsee]].
 
 ## Viertel
 
+„Wie viele Häuser und wie viele Einwohner hätten wir in der Altstadt? Wir sollten nicht aus den Augen verlieren, dass wir um die 50.000 Einwohner wollen. Zugute kommt natürlich, dass das Westviertel reines Gewerbegebiet ist und das Ostviertel auch nur in der inneren Hälfte bewohnt wird. Auch werden wir an den Boulevards in den Erdgeschossen vor allem Läden haben und irgendwo Büros unterbringen müssen. Aber an sich sieht es gut aus“ (Simon, 01.01.2027, 20:21)
+
 | Viertel | Fläche | Einwohner | Gedanke |
 |---|---|---|---|
-| **Altstadt** | 199 ha | 12.300 | älter als der Rest, enge Gassen, Kathedrale; der Wallring umschließt den ältesten Kern |
+| **Altstadt** | 199 ha | 15.000 | älter als der Rest, enge Gassen, Kathedrale; der Wallring umschließt den ältesten Kern |
 | **Hafenviertel** | 62 ha | 3.800 | Hotels, Kaufhäuser und Cafés am Fähranleger |
 | **Kurviertel** | 91 ha | 1.800 | Kurhaus, römisches Bad, Villen und Seehotels, am Westrand der Campingplatz |
 | **Bahnhofsviertel** | 124 ha | 7.400 | Belle Époque: Mietshäuser, Passagen, Hotels |
@@ -102,12 +104,12 @@ Arena, Stadion, Oper, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Geb
 | **Südviertel** | 52 ha | 3.100 | Wohnblöcke mit Höfen, Markthalle, Schulen |
 | **Klosterviertel** | 143 ha | 2.000 | Klosterkirche, Klostergarten und Klosterpark mit römischer Tempelruine, wenige Häuser |
 | **Mühlenviertel** | 139 ha | 1.700 | Mühlen, Brauerei und Werkstätten am Bach, Gärten |
-| **Ostviertel** | 213 ha | 3.400 | neugotische Villen und Reihenhäuser, Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring |
-| **Westviertel** | 147 ha | 1.900 | hinter den Gleisen: Industrie, Güterbahnhof, locker verteilte Märkte in heutiger Bauweise, Arbeiterhäuser |
+| **Ostviertel** | 213 ha | 3.400 | nur in der inneren Hälfte bewohnt: neugotische Villen und Reihenhäuser; Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring |
+| **Westviertel** | 147 ha | 0 | hinter den Gleisen, reines Gewerbegebiet ohne Wohnungen: Industrie, Güterbahnhof, locker verteilte Märkte in heutiger Bauweise |
 | **Westhang** | 282 ha | 400 | lose bebaut, Landhäuser und Obstwiesen am Hang |
 | **Südrand** | 166 ha | 200 | lose bebaut, Felder und Höfe |
 | **Ostrand** | 492 ha | 700 | lose bebaut, Felder und Höfe, Hauptfriedhof, Badestrand |
-| **zusammen** | 2.297 ha | **49.000** | |
+| **zusammen** | 2.297 ha | **49.800** | |
 
 Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe bleibt unter Simons Grenze von 50.000. Alle Namen sind Arbeitsnamen.
 
@@ -119,5 +121,6 @@ Eckpunkte, Viertel und Dichten stehen oben in `stadt.py`. Danach `python3 karte.
 - Kreuzung des Querboulevards B 5 mit dem Zubringer L 3.
 - Was über dem Zubringer-Tunnel zwischen Klosterboulevard und See liegt, etwa eine Allee als Rand der Altstadt.
 - Ob Autos auf die Fähre dürfen.
-- Gassen und Nebenstraßen der übrigen Viertel, die Altstadt ist gezeichnet.
+- Gassen und Nebenstraßen der übrigen Viertel. Altstadt, Hafenviertel und Bahnhofsviertel sind gezeichnet.
+- Ob Grundschule (22), Kirche (48) und Supermarkt (11) im Westviertel bleiben, obwohl dort niemand wohnt.
 - Felder und Höfe am Stadtrand, im Ostrand von Simon schon festgelegt (01.01.2027).
