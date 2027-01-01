@@ -1,6 +1,7 @@
-"""Karte Bergsee: Häuser in den dichten Blöcken, Viertel für Viertel. Gezeichnet ist die Altstadt.
+"""Karte Bergsee: Häuser in den dichten Blöcken, Viertel für Viertel. Gezeichnet sind die Altstadt und das Klosterviertel.
 
 Vorgabe (Simon, 01.01.2027, 22:53, 22:58 und 23:27): Die Altstadt wird „malerisch schön mit Fachwerk, aber nicht nur“, dazu Steinhäuser an Dom und Marktplatz und Renaissancegiebel an der Einkaufsstraße. Die Stadt bleibt flach: ein bis drei Geschosse weniger als üblich.
+Im Klosterviertel stehen dicht am Kloster romanische Steinhäuser, weiter außen Häuser im Rundbogenstil des 19. Jahrhunderts (Simon, 01.01.2027, 22:53 und 22:58).
 So entsteht ein Block: Die Häuser stehen mit der Front an der Gasse, Haus an Haus, ab und zu mit einer Hofeinfahrt. Hinten bleiben Höfe und Gärten. Gleiche Gassen, gleiches Ergebnis. Maße sind Vorschläge von Claude (Entwurf). 1 Einheit = 1 m.
 """
 import numpy as np
@@ -8,10 +9,12 @@ from scipy.spatial import cKDTree
 import verkehr as V, bloecke as BL
 
 # je Viertel und Zone: Breite von bis, Tiefe von bis, Geschosse zur Auswahl, Anteil mit Hofeinfahrt daneben
-MASSE = {"Altstadt": {0: ((6.2, 8.8), (10, 12.5), (2, 2, 2, 3, 3), .22), 1: ((9.5, 14.5), (11, 13), (2, 2, 3, 3, 3, 4), .26)}}
+MASSE = {"Altstadt": {0: ((6.2, 8.8), (10, 12.5), (2, 2, 2, 3, 3), .22), 1: ((9.5, 14.5), (11, 13), (2, 2, 3, 3, 3, 4), .26)},
+         "Klosterviertel": {"romanisch": ((7, 10.5), (9.5, 12), (2, 2, 2, 3), .25), "rundbogen": ((12, 17), (11, 13.5), (2, 2, 2, 2, 3), 1)}}
+ABSTAND = (24, 48)      # Gartenabstand neben den freistehenden Häusern im Rundbogenstil
 # Stil: Name, Dachfarbe auf der Karte, Anteil mit Giebel zur Straße
-STIL = [("Fachwerk", "#a84e36", .5), ("Gotisches Steinhaus", "#77736e", .7), ("Renaissancehaus", "#cf8a3f", .85), ("Verputztes Bürgerhaus", "#c4725a", .25)]
-HOF, NAH_PLATZ, NAH_EINKAUF, ETAGE = "#d5d3a6", 22, 20, 2.9      # Farbe der Höfe; so nah an Dom und Markt stehen Steinhäuser, so nah an der Einkaufsstraße Renaissancehäuser
+STIL = [("Fachwerk", "#a84e36", .5), ("Gotisches Steinhaus", "#77736e", .7), ("Renaissancehaus", "#cf8a3f", .85), ("Verputztes Bürgerhaus", "#c4725a", .25), ("Romanisches Steinhaus", "#8a6a4a", .6), ("Haus im Rundbogenstil", "#d98a5c", .35)]
+HOF, NAH_PLATZ, NAH_EINKAUF, NAH_KLOSTER, ETAGE = "#d5d3a6", 22, 20, 115, 2.9      # Farbe der Höfe; so nah an Dom und Markt stehen Steinhäuser, so nah an der Einkaufsstraße Renaissancehäuser, so nah am Kloster romanische Häuser
 
 
 def _frei(a, b):
@@ -39,8 +42,8 @@ def _seiten(p):
     return sorted(aus, key=len, reverse=True)
 
 
-def _haus(q, t, b, tief, dreh, im, da):
-    """Ein Haus mit der Front von t bis t + b auf der Seite q, oder None, wenn es dort nicht hinpasst."""
+def _haus(q, t, b, tief, dreh, im, da, luft=0):
+    """Ein Haus mit der Front von t bis t + b auf der Seite q, oder None, wenn es dort nicht hinpasst. luft ist der Mindestabstand zum nächsten Haus."""
     i, j = int(round(t * 2)), int(round((t + b) * 2))
     if j >= len(q): return None
     r = q[j] - q[i]; l = np.hypot(*r)
@@ -48,9 +51,14 @@ def _haus(q, t, b, tief, dreh, im, da):
     r = r / l; s = np.array([-r[1], r[0]]) * dreh; vor = max(0, float(((q[i:j + 1] - q[i]) @ s).max())) + .15
     if vor > 2.2: return None
     for f in (1, .85, .72):
-        m = (q[i] + q[j]) / 2 + s * (vor + tief * f / 2); p = BL._eck(BL._rahmen(m, r), 0, 0, l - .04, tief * f); innen = p + (m - p) * .02
-        if im(innen) and all(_frei(p, o) for o, x, y, a, c in da if abs(x - m[0]) < a and abs(y - m[1]) < c): return dict(m=m, p=p, r=r, s=s, front=(q[i] + q[j]) / 2, breit=l - .04, tief=tief * f)
+        m = (q[i] + q[j]) / 2 + s * (vor + tief * f / 2); p = BL._eck(BL._rahmen(m, r), 0, 0, l - .04, tief * f); innen = p + (m - p) * .02; um = BL._eck(BL._rahmen(m, r), 0, 0, l + 2 * luft, tief * f + 2 * luft) if luft else p
+        if im(innen) and all(_frei(um, o) for o, x, y, a, c in da if abs(x - m[0]) < a and abs(y - m[1]) < c): return dict(m=m, p=p, r=r, s=s, front=(q[i] + q[j]) / 2, breit=l - .04, tief=tief * f)
     return None
+
+
+def KLOSTER(s):
+    """Klosterplatz, Kirche, Klausur und Wirtschaftshof: Was nah daran liegt, ist romanisch."""
+    return [s["kloster"][k] for k in ("kirche", "klausur", "hof")] + [q["p"] for q in s["plaetze"] if q["name"] == "Klosterplatz"]
 
 
 def anlegen(s, e, start):
@@ -59,9 +67,10 @@ def anlegen(s, e, start):
     n = e["name"]; rng = np.random.default_rng(start); e["bauten"] = []
     if n not in MASSE: return
     B = [q for q in s["bau"]["plaetze"] if not q["frei"]]; dom = [np.asarray(q["p"]) for q in s["plaetze"] if q["name"] == "Domplatz"] + [q["grund"] for q in B if q["name"] in ("Marktplatz", "Domgarten")]; stein = cKDTree(np.vstack([V.gleich(BL._zu(p), 2) for p in dom])); kauf = cKDTree(V.gleich(s["bau"]["einkauf"], 2)); ufer = cKDTree(V.gleich(next(w for w in s["wege"] if w["nr"] == "B 11")["p"], 3)); boul = cKDTree(np.vstack([V.gleich(w["p"], 3) for w in s["wege"] if w["art"] == "boulevard"]))
+    alt = n == "Altstadt"; K = s["kloster"]; kloster = cKDTree(np.vstack([V.gleich(BL._zu(np.asarray(p)), 3) for p in KLOSTER(s)])); park = cKDTree(V.gleich(BL._zu(np.asarray(K["park"])), 2))
     for b in e["bloecke"]:
         if b["nutz"] not in ("haus", "zeile"): continue
-        (b0, b1), (t0, t1), ge, hof = MASSE[n][b["zone"]]; p = b["p"]; dreh = 1 if (p[:, 0] * np.roll(p[:, 1], -1) - p[:, 1] * np.roll(p[:, 0], -1)).sum() > 0 else -1; schmal = GA._kasten(p)[3]; im = lambda x: BL._in(p, x).all()
+        rom = not alt and np.min(kloster.query(b["p"])[0]) < NAH_KLOSTER; (b0, b1), (t0, t1), ge, hof = MASSE[n][b["zone"] if alt else "romanisch" if rom else "rundbogen"]; p = b["p"]; luft = 0 if alt or rom else 7; dreh = 1 if (p[:, 0] * np.roll(p[:, 1], -1) - p[:, 1] * np.roll(p[:, 0], -1)).sum() > 0 else -1; schmal = GA._kasten(p)[3]; im = lambda x: BL._in(p, x).all()
         da = [_merk(o) for o in [q["p"] for q in e["zeile"] if np.hypot(*(q["m"] - b["m"])) < 160] + [q["grund"] for q in B if np.hypot(*(q["mitte"] - b["m"])) < 320]]; neu = []
         tief = min(t1, max(6.5, schmal * (.42 if schmal > 24 else .8)))
         for q in _seiten(p):
@@ -69,18 +78,19 @@ def anlegen(s, e, start):
             while t < L - b0 * .7:
                 br = float(rng.uniform(b0, b1)); rest = L - t
                 if rest < br + b0 * .8: br = rest - .5 if rest < b1 * 1.25 else rest / 2
-                h = _haus(q, t, br, min(tief, float(rng.uniform(t0, t1))), dreh, im, da)
-                if h is None and br > b0: h = _haus(q, t, b0, min(tief, t0), dreh, im, da); br = b0
+                if not alt and park.query(q[min(len(q) - 1, int((t + br / 2) * 2))])[0] < 7: t += 2; continue      # zum Klosterpark hin liegen die Gärten
+                h = _haus(q, t, br, min(tief, float(rng.uniform(t0, t1))), dreh, im, da, luft)
+                if h is None and br > b0: h = _haus(q, t, b0, min(tief, t0), dreh, im, da, luft); br = b0
                 if h is None: t += 1; continue
                 t += round(br * 2) / 2; da.append(_merk(h["p"])); neu.append(h)
-                if rng.random() < hof: t += 3.5
+                if rng.random() < hof: t += 3.5 if alt or rom else float(rng.uniform(*ABSTAND))
         for h in neu:
-            f = h["front"] + h["s"] * -4; d = stein.query(f)[0]; st = 1 if d < NAH_PLATZ else 2 if kauf.query(f)[0] < NAH_EINKAUF else 3 if rng.random() < (.12 if b["zone"] == 0 else .62 if boul.query(f)[0] < 45 else .38) else 0
-            g = int(rng.choice((3, 3, 3, 4) if st in (1, 2) else ge)); giebel = h["breit"] < 12.5 and rng.random() < STIL[st][2]; x = h["s"] if giebel else h["r"] * dreh; l, br = (h["tief"], h["breit"]) if giebel else (h["breit"], h["tief"])
+            f = h["front"] + h["s"] * -4; d = stein.query(f)[0]; st = (4 if rom else 5) if not alt else 1 if d < NAH_PLATZ else 2 if kauf.query(f)[0] < NAH_EINKAUF else 3 if rng.random() < (.12 if b["zone"] == 0 else .62 if boul.query(f)[0] < 45 else .38) else 0
+            g = int(rng.choice((3, 3, 3, 4) if st in (1, 2) else ge)); giebel = h["breit"] < (12.5 if alt else 14) and rng.random() < STIL[st][2]; x = h["s"] if giebel else h["r"] * dreh; l, br = (h["tief"], h["breit"]) if giebel else (h["breit"], h["tief"])
             e["bauten"].append(dict(m=h["m"], p=h["p"], l=l, b=br, w=float(np.arctan2(x[1], x[0])), h=round(g * ETAGE + .6, 1), g=g, stil=st, giebel=bool(giebel), zone=b["zone"], ufer=bool(ufer.query(h["m"])[0] < BL.UFERZEILE + 22), breit=h["breit"], tief=h["tief"], vorn=h["s"], block=b))
         # Bäume in den Höfen
         if neu:
-            nah = [h["p"] for h in neu]; kreis = cKDTree(np.vstack([V.gleich(BL._zu(x), 1.5) for x, *_ in da])); x = [v for v in BL._baeume(p, rng, int(b["ha"] * 60), lambda v: kreis.query(v)[0] > 4.5 and not any(BL._in(a, v)[0] for a in nah), 5, 9)][:5]
+            nah = [h["p"] for h in neu]; kreis = cKDTree(np.vstack([V.gleich(BL._zu(x), 1.5) for x, *_ in da])); x = [v for v in BL._baeume(p, rng, int(b["ha"] * 60), lambda v: kreis.query(v)[0] > 4.5 and not any(BL._in(a, v)[0] for a in nah), 5, 9)][:5 if alt else 16]
             if x: e["gruen"]["baum"] = np.vstack([e["gruen"]["baum"], x]) if len(e["gruen"]["baum"]) else np.array(x)
 
 
@@ -129,4 +139,4 @@ def ansicht(s):
 
 
 def werte(e):
-    H = e["bauten"]; return dict(haeuser=len(H), stile={n: sum(h["stil"] == i for h in H) for i, (n, *_) in enumerate(STIL)}, geschosse=round(float(np.mean([h["g"] for h in H])), 2), grundflaeche_ha=round(sum(h["l"] * h["b"] for h in H) / 1e4, 1)) if H else {}
+    H = e["bauten"]; return dict(haeuser=len(H), stile={n: sum(h["stil"] == i for h in H) for i, (n, *_) in enumerate(STIL) if any(h["stil"] == i for h in H)}, geschosse=round(float(np.mean([h["g"] for h in H])), 2), grundflaeche_ha=round(sum(h["l"] * h["b"] for h in H) / 1e4, 1)) if H else {}
