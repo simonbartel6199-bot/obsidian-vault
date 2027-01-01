@@ -8,6 +8,8 @@ alter: 54
 viertel: []
 organisation: []
 rolle: "Direktorin des Amtsgerichts"
+ort: ["[[Amtsgericht (Reetum)]]"]
+ort_art: "Organisation"
 quelle: ["Kreisbuch_der_Lundharde", "Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---

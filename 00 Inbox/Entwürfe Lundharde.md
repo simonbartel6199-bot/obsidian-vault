@@ -3,7 +3,7 @@ dokumentart: arbeit
 ---
 # Entwürfe Lundharde
 
-*Erzeugt am 2026-12-31 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
+*Erzeugt am 2027-01-01 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
 **17 Entwürfe, 62 offene Punkte in 28 Dateien.**
 
@@ -111,7 +111,7 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Freundeskreis um Walls of Seven *(Entwurf)* | 5 | Entwurf | # Freundeskreis um Walls of Seven *(Entwurf)* |
-| 2 · Familien und Umfeld | 39 | offen | / **Jesper Lindberg** / *(offen)* / *(offen)* / Rhythmusgitarre der Band / steht auch dann im Proberaum, wenn er nicht spielt / |
+| 2 · Familien und Umfeld | 39 | offen | / **Jesper Lindberg** / *(offen)* / *(offen)* / Rhythmusgitarre der Band, live / steht auch dann im Proberaum, wenn er nicht spielt / |
 
 ## Bände/Fuhrparkdokument_Rettungsdienst.md (2)
 

@@ -11926,6 +11926,10 @@
 "art": "person",
 "f": {
 "alter": "54",
+"ort": [
+"Amtsgericht (Reetum)"
+],
+"ort_art": "Organisation",
 "rolle": "Direktorin des Amtsgerichts"
 },
 "name": "Gundula Reich"
