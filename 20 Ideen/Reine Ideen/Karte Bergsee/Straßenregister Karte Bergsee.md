@@ -24,7 +24,7 @@ Erzeugt von `strassen.py`, nicht von Hand ändern. Maßgeblich ist die Karte. Fo
 | **A 1** | Autobahn | 14,9 km | 31 m | Südrand der Karte | Anschlussstelle Nord vor der Stadt | — | 2,8 % | 591 bis 625 m | 3 | — |
 | **L 1** | Uferstraße | 15,4 km | 21 m | Stadt, Ostseite | Dorf Westufer | — | 6,2 % | 609 bis 668 m | 13 | 2 |
 | **L 2** | Bergstraße | 28,7 km | 9 m | Stadt, Ostseite (L 1) | Dorf Ostufer | — | 8,0 % | 627 bis 1.062 m | 27 | 3 |
-| **L 3** | Zubringer | 2,9 km | 21 m | Anschlussstelle Nord | L 1 in der Stadtmitte | — | 2,6 % | 621 bis 633 m | 1 | — |
+| **L 3** | Zubringer | 2,9 km | 21 m | Anschlussstelle Nord | L 1 in der Stadtmitte | — | 6,2 % | 616 bis 633 m | 1 | 1 |
 | **L 4** | Talstraße West | 15,6 km | 9 m | Stadtgrenze West | Hof 18 | 4, 7, 10 | 7,2 % | 601 bis 652 m | 4 | — |
 | **L 5** | Talstraße Ost | 14,1 km | 9 m | Anschlussstelle Nord | Hof 19 | 11, 12, 19 | 3,5 % | 605 bis 636 m | 2 | — |
 | **L 6** | Querstraße Nord | 4,6 km | 9 m | Anschlussstelle Nord | Hof 7 | — | 5,0 % | 613 bis 633 m | 2 | — |

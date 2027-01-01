@@ -31,8 +31,8 @@ Auf die linke Seite des Flusses kommen Gleise (4 nebeneinander). Wir legen die e
 | Strecke | Länge | Breite | größte Steigung | engste Kurve | Höhe | Brücken | Tunnel |
 |---|---|---|---|---|---|---|---|
 | **Autobahn** | 14,9 km | 31 m | 2,78 % | 1.142 m | 590 bis 624 m | 3, zusammen 0,4 km | keiner |
-| **Zubringer** | 2,9 km | 21 m | 2,57 % | 890 m | 621 bis 632 m | 1, zusammen 0,1 km | keiner |
-| **Uferstraße** | 15,4 km | 21 m | 6,2 % | 335 m | 608 bis 667 m | 13, zusammen 1,7 km | 2, zusammen 2,5 km |
+| **Zubringer** | 2,9 km | 21 m | 6,2 % | 890 m | 616 bis 632 m | 1, zusammen 0,1 km | 1, zusammen 0,4 km |
+| **Uferstraße** | 15,4 km | 21 m | 6,2 % | 335 m | 608 bis 667 m | 13, zusammen 1,7 km | 2, zusammen 4,6 km |
 | **Bergstraße** | 28,7 km | 9 m | 8,0 % | 122 m | 626 bis 1.061 m | 27, zusammen 5,0 km | 3, zusammen 495 m |
 | **Bahn, 4 Gleise** | 15,4 km | 24 m | 1,25 % | 3.850 m | 591 bis 639 m | 7, zusammen 2,2 km | 1, zusammen 255 m |
 | **Bahn, 2 Gleise** | 4,4 km | 13 m | 0,2 % | 587 m | 630 bis 639 m | keine | ganze Strecke |
@@ -40,8 +40,8 @@ Auf die linke Seite des Flusses kommen Gleise (4 nebeneinander). Wir legen die e
 Brücken sind auch die Stücke, die am Hang oder über einem Bach auf Stützen stehen.
 
 - **Autobahn.** Sie kommt vom Südrand und folgt östlich des Flusses dem Rand des Auwalds. So teilt sie nur noch 8 Felder in größere Stücke, die erste Linie quer durchs Tal teilte 29. Gut 500 m vor der Stadtgrenze endet sie an einer Anschlussstelle. Der Preis: Auf rund 6 km liegt sie im Naturschutzgebiet am Fluss.
-- **Zubringer.** Er verbindet das Ende der Autobahn mit der Uferstraße in der Stadtmitte. Simon hat ihn nicht genannt; ohne ihn hinge die Autobahn in der Luft.
-- **Uferstraße.** In der Stadt und im Dorf bleibt sie 170 bis 200 m vom Wasser weg. Unter Hafen, Altstadt und Fluss läuft sie im Tunnel, siehe [[Stadt Karte Bergsee]]. Zwischen Stadt und Dorf ist das Ufer steil, dort läuft sie auf knapp 5 km direkt am Wasser.
+- **Zubringer.** Er verbindet das Ende der Autobahn mit der Uferstraße in der Stadtmitte. Die letzten 360 m und der Anschluss liegen unter der Erde. Simon hat ihn nicht genannt; ohne ihn hinge die Autobahn in der Luft.
+- **Uferstraße.** In der Stadt und im Dorf bleibt sie 170 bis 200 m vom Wasser weg. Von der Seeallee B 4 bis hinter den Ostboulevard B 7 läuft sie im Tunnel, siehe [[Stadt Karte Bergsee]]. Zwischen Stadt und Dorf ist das Ufer steil, dort läuft sie auf knapp 5 km direkt am Wasser.
 - **Bergstraße.** Sie geht von der Stadt erst am flachen Ostufer entlang, dann mit Kehren durch die Berge bis auf 1.062 m und hinunter ins kleine Dorf. Durchgangsverkehr ist verboten, frei sind Wirtschaft und Anlieger.
 - **Vier Gleise.** Sie laufen westlich des Flusses fast gerade nach Norden bis zur Stadtgrenze und von dort weiter in den Bahnhof, siehe [[Stadt Karte Bergsee]].
 - **Zwei Gleise.** Sie liegen hinter der Uferstraße auf ganzer Länge im Tunnel, siehe unten.
@@ -86,7 +86,7 @@ Jede Straße steht mit Nummer, Länge und Verlauf im [[Straßenregister Karte Be
 Beide Bahnstrecken liegen auf einer einzigen durchgehenden Linie. In der Stadt sind sie seit dem Durchgangsbahnhof verbunden. Im Dorf fehlen bis zu einem Bahnhof im Flachen 2,0 km; das Stück ist auf der Karte gepunktet und soll frei bleiben. Wird es gebaut, passt alles ohne Knick und ohne Umbau zusammen.
 
 ## Platz am Ufer
-Zwischen Uferstraße und Wasser sind außerhalb von Hafen und Altstadt 95,5 ha für Häuser, Hotels und Restaurants frei, in der Stadt und im Dorf. Am Westrand der Stadt liegt ein Campingplatz mit 9,6 ha.
+Zwischen Uferstraße und Wasser sind außerhalb von Hafen und Altstadt 94,2 ha für Häuser, Hotels und Restaurants frei, in der Stadt und im Dorf. Am Westrand der Stadt liegt ein Campingplatz mit 9,6 ha.
 
 ## Fähren
 

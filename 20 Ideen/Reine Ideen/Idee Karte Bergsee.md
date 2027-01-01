@@ -48,6 +48,8 @@ Wir brauchen auf jeden Fall Platz für eine große gotische Kathedrale und eine 
 Der Bahnhof soll ein Durchgangsbahnhof sein.
 Zeichne mit den Infos erstmal die Hauptstraßen und zeichne vielleicht schon deine Idee für Viertel ein. Am äußeren Rand der Stadt wird später lose bebaut und es kommen noch Felder und Höfe dazu. Es sollen am Ende nicht mehr als 50.000 Einwohner sein.“ (Simon, 01.01.2027, auf den Vorschlag, mit Hauptstraßen, Bahnhof und Gleisen sowie Fähranleger und Seeufer anzufangen)
 
+„Wir erweitern die Altstadt bis zur B3 im Hafenviertel, der B5 im Barockviertel und zum im Klosterviertel liegenden Teil der L3. Die Uferstraße kommt erst am Boulevard der Bahnhofsviertel vom Hafenviertel trennt aus der Erde. Im Klosterviertel kommt sie erst kurz nach dem Boulevard B7 aus der Erde. . Sonst passt das ganz gut.“ (Simon, 01.01.2027, zum ersten Stadtplan)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -66,7 +68,7 @@ Zeichne mit den Infos erstmal die Hauptstraßen und zeichne vielleicht schon dei
 | Verkehr | Autobahn 14,9 km, Uferstraße 15,4 km, Bergstraße 28,7 km, vier Gleise 15,4 km, zwei Gleise 4,4 km im Tunnel, zwei Fähren, siehe [[Verkehr Karte Bergsee]] |
 | Landstraßen und Wege | 12 Landstraßen mit 227 km, 20 Hofzufahrten, 1.364 km Feldwege, siehe [[Straßenregister Karte Bergsee]] |
 | Höfe | 20 außerhalb der Orte, je 1.058 bis 1.895 ha, siehe [[Höfe Karte Bergsee]] |
-| Stadt, ca. 50.000 Einwohner | 23,0 km², 14 Viertel mit geplant 48.600 Einwohnern, 25,0 km Boulevards, siehe [[Stadt Karte Bergsee]] |
+| Stadt, ca. 50.000 Einwohner | 23,0 km², 14 Viertel mit geplant 49.000 Einwohnern, 25,0 km Boulevards, siehe [[Stadt Karte Bergsee]] |
 | Dorf Westufer, ca. 6.000 Einwohner | 9,0 km² |
 | Dorf Ostufer, knapp 500 Einwohner | 1,9 km² |
 | Inseldorf, ca. 2.500 Einwohner | 1,6 km², Süden der größten Insel (3,0 km²) |
@@ -93,7 +95,7 @@ Das hat Simon nicht gesagt und kann sich jederzeit ändern:
 - Welche Pflanzen und Tiere auf welchem Feld stehen, Lage der rechteckigen Zone.
 - Lage, Größe, Tiere und Gebäude der 20 Höfe.
 - Gestein, Boden, Klima, Lebensräume und Schutzgebiete.
-- Lage von Boulevards, Bahnhof, Vierteln, Kathedrale und Kloster, der Altstadttunnel und die Einwohner je Viertel.
+- Lage von Boulevards, Bahnhof, Vierteln, Kathedrale und Kloster, der unterirdische Anschluss des Zubringers und die Einwohner je Viertel.
 - Genauer Verlauf von Straßen, Wegen, Gleisen und Fähren; „rechts“ und „links“ des Flusses gelesen als Osten und Westen.
 
 ## Vorbilder

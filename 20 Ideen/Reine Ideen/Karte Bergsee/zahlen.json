@@ -1119,14 +1119,14 @@
    "name": "Zubringer von der Autobahn zum See, 2 × 2 Fahrstreifen",
    "km": 2.9,
    "breite": 21,
-   "steigung_prozent": 2.57,
+   "steigung_prozent": 6.17,
    "engste_kurve": 890,
    "hoehe": [
-    621,
+    616,
     632
    ],
-   "tunnel_m": 0,
-   "tunnel": 0,
+   "tunnel_m": 375,
+   "tunnel": 1,
    "bruecken_m": 105,
    "bruecken": 1
   },
@@ -1134,13 +1134,13 @@
    "name": "Landstraße am See, 2 × 2 Fahrstreifen",
    "km": 15.4,
    "breite": 21,
-   "steigung_prozent": 6.16,
+   "steigung_prozent": 6.17,
    "engste_kurve": 335,
    "hoehe": [
     608,
     667
    ],
-   "tunnel_m": 2460,
+   "tunnel_m": 4590,
    "tunnel": 2,
    "bruecken_m": 1665,
    "bruecken": 13
@@ -1235,11 +1235,11 @@
    },
    {
     "name": "Platz für Häuser, Hotels und Restaurants",
-    "ha": 43.2
+    "ha": 39.5
    },
    {
     "name": "Platz für Häuser, Hotels und Restaurants",
-    "ha": 19.5
+    "ha": 21.9
    },
    {
     "name": "Platz für Häuser, Hotels und Restaurants",
@@ -2161,9 +2161,9 @@
    "L 3": {
     "name": "Zubringer",
     "km": 2.9,
-    "steigung_prozent": 2.6,
+    "steigung_prozent": 6.2,
     "bruecken": 1,
-    "tunnel": 0
+    "tunnel": 1
    },
    "L 4": {
     "name": "Talstraße West",
@@ -2399,15 +2399,15 @@
   }
  },
  "stadt": {
-  "einwohner": 48600,
+  "einwohner": 49000,
   "viertel": {
    "Altstadt": {
-    "ha": 92.0,
-    "einwohner": 7400
+    "ha": 199.0,
+    "einwohner": 12300
    },
    "Hafenviertel": {
-    "ha": 93.0,
-    "einwohner": 5700
+    "ha": 62.0,
+    "einwohner": 3800
    },
    "Kurviertel": {
     "ha": 91.0,
@@ -2422,16 +2422,16 @@
     "einwohner": 4400
    },
    "Barockviertel": {
-    "ha": 143.0,
-    "einwohner": 7900
+    "ha": 108.0,
+    "einwohner": 5900
    },
    "Südviertel": {
     "ha": 52.0,
     "einwohner": 3100
    },
    "Klosterviertel": {
-    "ha": 184.0,
-    "einwohner": 2600
+    "ha": 143.0,
+    "einwohner": 2000
    },
    "Mühlenviertel": {
     "ha": 139.0,
@@ -2581,7 +2581,9 @@
    }
   },
   "altstadttunnel": {
-   "m": 2311,
+   "m": 4442,
+   "ast_l3_m": 360,
+   "knoten_hoehe": 616.2,
    "tiefste": 608.9
   },
   "gleise": {
@@ -2603,8 +2605,8 @@
    "Uferpark und Campingplatz": 1304,
    "Promenade": 825,
    "Hafen mit Fähranleger": 435,
-   "Altstadtkai": 1439,
-   "Promenade am Kloster und Ostufer": 2954,
+   "Altstadtkai": 1994,
+   "Promenade am Kloster und Ostufer": 2399,
    "Badestrand und Naturufer": 810
   },
   "plaetze_ha": {
@@ -2619,6 +2621,6 @@
   },
   "klosterpark_ha": 43.6,
   "klostergarten_ha": 2.9,
-  "baeume": 6215
+  "baeume": 6250
  }
 }
