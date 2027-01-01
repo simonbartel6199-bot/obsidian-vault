@@ -1,6 +1,6 @@
 {
  "kuerzel": "LU",
- "naechste": 1054,
+ "naechste": 1055,
  "weltjahr": 2026,
  "personen": [
   {
@@ -10474,6 +10474,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Schülerin"
+  },
+  {
+   "id": "LU-P-01054",
+   "seit": "2027-01-01",
+   "name": "Jesper Lindberg",
+   "notiz": "10 Welten/Lundharde/Stichworte/Personen/Heute/Jesper Lindberg.md",
+   "geburtsjahr": 2000,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Langby"
   }
  ],
  "stand": "2027-01-01"

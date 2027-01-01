@@ -66,7 +66,7 @@ Aloys **(1)** · Andreas **(2)** · Anselm **(1)** · Ansgar **(2)** · Arne **(
 
 ### Geboren 1970–1985 (heute 41–56)
 
-Achim **(1)** · Alexander **(1)** · Anders **(1)** · Andre **(3)** · Anton **(1)** · Arne **(3)** · Bendix **(3)** · Berndt **(1)** · Bertram **(1)** · Björn **(3)** · Bjørn **(1)** · Bogdan **(1)** · Boris **(1)** · Carsten **(1)** · Christian **(1)** · Claas **(3)** · Daniel **(3)** · David **(1)** · Dietmar **(1)** · Dirk **(3)** · Dominik **(1)** · Eilert **(1)** · Enno **(2)** · Enrico **(1)** · Fabian **(2)** · Ferdinand **(2)** · Florian **(1)** · Focko **(1)** · Gerold **(1)** · Gerrit **(1)** · Guido **(1)** · Harro **(1)** · Hasso **(2)** · Hayo **(1)** · Henning **(3)** · Ihno **(1)** · Ingo **(3)** · Jaan **(1)** · Jan **(2)** · Jens **(4)** · Jesper **(1)** · Jorik **(1)** · Jörn **(4)** · Jorrit **(1)** · Jost **(2)** · Kai **(5)** · Karsten **(2)** · Klemens **(1)** · Kord **(1)** · Lars **(2)** · Mads **(1)** · Maik **(2)** · Malik **(2)** · Malte **(4)** · Marc **(1)** · Marco **(2)** · Marcus **(1)** · Mario **(1)** · Markus **(2)** · Marten **(3)** · Martin **(1)** · Matthias **(3)** · Mika **(1)** · Mirko **(1)** · Nico **(1)** · Nils **(3)** · Norwin **(1)** · Ole **(3)** · Oliver **(2)** · Patrick **(1)** · Philipp **(2)** · Piet **(3)** · Rasmus **(1)** · Reemt **(1)** · Reiko **(1)** · Rembert **(1)** · René **(1)** · Robert **(2)** · Ronny **(1)** · Rudi **(2)** · Sascha **(2)** · Sebastian **(1)** · Stefan **(1)** · Steffen **(1)** · Sven **(2)** · Tamme **(1)** · Theodor **(1)** · Thies **(3)** · Thorben **(1)** · Thöre **(1)** · Timo **(4)** · Tino **(1)** · Tobias **(2)** · Tomasz **(2)** · Torben **(4)** · Tord **(1)** · Torge **(3)** · Torsten **(3)** · Ubbo **(2)** · Udo **(1)** · Volkmar **(2)** · Wendel **(1)** · Wiard **(1)**
+Achim **(1)** · Alexander **(1)** · Anders **(1)** · Andre **(3)** · Anton **(1)** · Arne **(3)** · Bendix **(3)** · Berndt **(1)** · Bertram **(1)** · Björn **(3)** · Bjørn **(1)** · Bogdan **(1)** · Boris **(1)** · Carsten **(1)** · Christian **(1)** · Claas **(3)** · Daniel **(3)** · David **(1)** · Dietmar **(1)** · Dirk **(3)** · Dominik **(1)** · Eilert **(1)** · Enno **(2)** · Enrico **(1)** · Fabian **(2)** · Ferdinand **(2)** · Florian **(1)** · Focko **(1)** · Gerold **(1)** · Gerrit **(1)** · Guido **(1)** · Harro **(1)** · Hasso **(2)** · Hayo **(1)** · Henning **(3)** · Ihno **(1)** · Ingo **(3)** · Jaan **(1)** · Jan **(2)** · Jens **(4)** · Jesper **(2)** · Jorik **(1)** · Jörn **(4)** · Jorrit **(1)** · Jost **(2)** · Kai **(5)** · Karsten **(2)** · Klemens **(1)** · Kord **(1)** · Lars **(2)** · Mads **(1)** · Maik **(2)** · Malik **(2)** · Malte **(4)** · Marc **(1)** · Marco **(2)** · Marcus **(1)** · Mario **(1)** · Markus **(2)** · Marten **(3)** · Martin **(1)** · Matthias **(3)** · Mika **(1)** · Mirko **(1)** · Nico **(1)** · Nils **(3)** · Norwin **(1)** · Ole **(3)** · Oliver **(2)** · Patrick **(1)** · Philipp **(2)** · Piet **(3)** · Rasmus **(1)** · Reemt **(1)** · Reiko **(1)** · Rembert **(1)** · René **(1)** · Robert **(2)** · Ronny **(1)** · Rudi **(2)** · Sascha **(2)** · Sebastian **(1)** · Stefan **(1)** · Steffen **(1)** · Sven **(2)** · Tamme **(1)** · Theodor **(1)** · Thies **(3)** · Thorben **(1)** · Thöre **(1)** · Timo **(4)** · Tino **(1)** · Tobias **(2)** · Tomasz **(2)** · Torben **(4)** · Tord **(1)** · Torge **(3)** · Torsten **(3)** · Ubbo **(2)** · Udo **(1)** · Volkmar **(2)** · Wendel **(1)** · Wiard **(1)**
 
 ### Geboren 1985–2000 (heute 26–41)
 
@@ -156,7 +156,7 @@ Bendtsen **(2)** · Bruun **(1)** · Dalgaard **(1)** · Holm **(3)** · Jensen 
 
 ### Dänisch, Vornamen
 
-Anders **(1)** · Birgitte · Bo **(3)** · Esben · Frederik · Helle **(1)** · Jesper **(1)** · Jytte **(1)** · Kirstine · Lone **(1)** · Mads **(1)** · Mette **(2)** · Niels · Rikke · Signe **(2)** · Søren · Trine **(1)**
+Anders **(1)** · Birgitte · Bo **(3)** · Esben · Frederik · Helle **(1)** · Jesper **(2)** · Jytte **(1)** · Kirstine · Lone **(1)** · Mads **(1)** · Mette **(2)** · Niels · Rikke · Signe **(2)** · Søren · Trine **(1)**
 
 ### Baltisch, Nachnamen
 
@@ -220,4 +220,4 @@ Femke **(3)** · Fenna **(2)** · Lieke **(1)** · Marijke **(2)** · Sanne **(2
 | Vornamen männlich | 364 | 338 |
 | Nachnamen | 787 | 677 |
 
-**Personen im Kanon:** 1.034
+**Personen im Kanon:** 1.035
