@@ -20,6 +20,8 @@ Auf die linke Seite des Flusses kommen Gleise (4 nebeneinander). Wir legen die e
 
 „Nur die Autobahn zerschneidet etwas zu sehr die Felder.“ (Simon, 01.01.2027)
 
+„Einen Tod müssen wir bei der Autobahn sterben. So liegt sie aber direkt an den Feldern. Und nicht ganz direkt am Fluss. So ists okay.“ (Simon, 01.01.2027)
+
 ![[Karte Bergsee Verkehr.svg]]
 
 ## Straßen und Gleise
@@ -83,10 +85,10 @@ Beide Linien teilen sich einen Anleger an der Südspitze der Insel. Sie fahren e
 
 ## Annahmen von Claude
 - „Rechts“ und „links“ des Flusses heißt Osten und Westen, wie man auf die Karte schaut.
-- Genauer Verlauf aller Strecken, Lage der Anleger, des Campingplatzes und der Bauflächen.
+- Genauer Verlauf der übrigen Strecken (die Autobahn hat Simon so bestätigt), Lage der Anleger, des Campingplatzes und der Bauflächen.
 - Der Zubringer, die Elektrofähren und alle Maße des Bahntunnels.
 
 ## Offene Fragen
 - Bahnhöfe in Stadt und Dorf.
-- Straßen innerhalb der Orte und Feldwege.
+- Straßen innerhalb der Orte, Feldwege und Zufahrten zu den 20 Höfen.
 - Parkplatz oder Schranke an der Bergstraße.

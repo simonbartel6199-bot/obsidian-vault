@@ -39,6 +39,8 @@ Auf die linke Seite des Flusses kommen Gleise (4 nebeneinander). Wir legen die e
 
 „Nur die Autobahn zerschneidet etwas zu sehr die Felder.“ (Simon, 01.01.2027)
 
+„Einen Tod müssen wir bei der Autobahn sterben. So liegt sie aber direkt an den Feldern. Und nicht ganz direkt am Fluss. So ists okay. Als Nächstes würde ich um die 20 Höfe platzieren. So dass alle Felder und Weiden einem Hof zugeordnet werden können. Alle außerhalb der Stadtgrenzen. Bei der Fläche für die Höfe kannst du direkt berücksichtigen, welche Pflanzen sie wahrscheinlich anbauen und/oder welche Tiere sie halten und dementsprechend Hallen, Häuser, Stelle und Lagerstetten bei der Hoffläche.“ (Simon, 01.01.2027)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -52,9 +54,10 @@ Auf die linke Seite des Flusses kommen Gleise (4 nebeneinander). Wir legen die e
 | Berge im Norden | Gipfel von rund 1.800 bis 5.000 m, der höchste gut 8 km vom Blattrand und knapp 9 km vom See |
 | Hügel im Süden | meist 850 bis 1.300 m, dazwischen das flache Tal |
 | Einzelne Hügel im Tal | 9 Stück, 75 bis 230 m über dem Talboden |
-| Felder und Weiden | 86 km² Acker, 143 km² Weide für Kühe, Schafe und Ziegen, 70 km² Mähwiesen, siehe [[Karte Bergsee Landnutzung.svg]] |
+| Felder und Weiden | 85 km² Acker, 142 km² Weide für Kühe, Schafe und Ziegen, 70 km² Mähwiesen, siehe [[Karte Bergsee Landnutzung.svg]] |
 | Wald | 1.084 km², noch ohne Baumarten |
 | Verkehr | Autobahn 14,9 km, Uferstraße 15,4 km, Bergstraße 28,7 km, vier Gleise 15,4 km, zwei Gleise 4,4 km im Tunnel, zwei Fähren, siehe [[Verkehr Karte Bergsee]] |
+| Höfe | 20 außerhalb der Orte, je 1.058 bis 1.895 ha, siehe [[Höfe Karte Bergsee]] |
 | Stadt, ca. 50.000 Einwohner | 23,0 km² |
 | Dorf Westufer, ca. 6.000 Einwohner | 9,0 km² |
 | Dorf Ostufer, knapp 500 Einwohner | 1,9 km² |
@@ -66,6 +69,9 @@ Steht im [[Natur- und Klimaband Karte Bergsee]] (Entwurf, von Claude vorgeschlag
 ## Verkehr
 Steht in [[Verkehr Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Verkehr.svg]] und der Schnitt [[Karte Bergsee Bahntunnel.svg]].
 
+## Höfe
+Stehen in [[Höfe Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Höfe.svg]] und die Pläne [[Karte Bergsee Hofpläne.svg]].
+
 ## Annahmen von Claude
 Das hat Simon nicht gesagt und kann sich jederzeit ändern:
 - Größe des Blatts und des Sees, Seespiegel auf 620 m. Die Berghöhen sind Höhen über dem Meer.
@@ -74,6 +80,7 @@ Das hat Simon nicht gesagt und kann sich jederzeit ändern:
 - Bäche und der Fluss, der aus dem See durch die Stadt nach Süden läuft. Sie folgen aus dem Gelände.
 - Genaue Tiefen des Sees, Sichttiefe und Regeln zum Sauberhalten.
 - Welche Pflanzen und Tiere auf welchem Feld stehen, Lage der rechteckigen Zone.
+- Lage, Größe, Tiere und Gebäude der 20 Höfe.
 - Gestein, Boden, Klima, Lebensräume und Schutzgebiete.
 - Genauer Verlauf von Straßen, Gleisen und Fähren; „rechts“ und „links“ des Flusses gelesen als Osten und Westen.
 
@@ -111,14 +118,16 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `Karte Bergsee.svg` | die Karte, 1 Einheit = 1 m |
 | `Karte Bergsee.glb` | das 3D-Modell, 1 Einheit = 1 m |
 | `Karte Bergsee 3D.html` | die 3D-Ansicht für den Browser, braucht Internet |
-| `Karte Bergsee Gestein.svg`, `Boden.svg`, `Lebensräume.svg`, `Schutzgebiete.svg`, `Landnutzung.svg`, `Verkehr.svg`, `Bahntunnel.svg`, `Tiefe.svg`, `Schnitt.svg` | Themenkarten und Längsschnitt, 1 Einheit = 1 m |
+| `Karte Bergsee Gestein.svg`, `Boden.svg`, `Lebensräume.svg`, `Schutzgebiete.svg`, `Landnutzung.svg`, `Verkehr.svg`, `Bahntunnel.svg`, `Höfe.svg`, `Hofpläne.svg`, `Tiefe.svg`, `Schnitt.svg` | Themenkarten und Längsschnitt, 1 Einheit = 1 m |
 | `Natur- und Klimaband Karte Bergsee.md` | der Band zu Klima, Natur, Gestein, Boden und Schutz |
 | `Verkehr Karte Bergsee.md` | Straßen, Gleise und Fähren mit Maßen |
+| `Höfe Karte Bergsee.md` | die 20 Höfe mit Flächen, Tieren und Gebäuden |
 | `grundlage.npz` | das festgelegte Gelände, daraus entsteht alles andere |
 | `gelaende.py` | hat das Gelände erzeugt; wird nur gebraucht, wenn es sich ändern soll |
 | `untergrund.py` | Gestein, Boden, Lebensräume, Schutzgebiete und Längsschnitt; die Lagen stehen oben |
 | `landnutzung.py` | Felder, Weiden und Wälder; die rechteckige Zone steht oben in `RECHTECK` |
 | `verkehr.py` | Straßen, Gleise und Fähren; die Eckpunkte stehen oben |
+| `hoefe.py` | die 20 Höfe; Standorte und Platzbedarf stehen oben in `STANDORTE`, `LAGE` und `BEDARF` |
 | `seegrund.py` | Tiefe des Sees und Tiefenkarte; die Tiefen stehen oben in `SOHLE` |
 | `zahlen.json` | alle gemessenen Flächen und Höhen |
 | `karte.py` | Ortsgrenzen, Karte, Modell und Ansicht; die Orte stehen oben in `ORTE` |

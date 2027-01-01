@@ -757,22 +757,22 @@
     23.4
    ],
    "Weizen und Dinkel": [
-    17.6,
+    17.4,
     0.0,
-    6.6,
+    6.4,
     0.0,
     0.0,
     0.0,
-    24.2
+    23.8
    ],
    "Gerste, Hafer und Roggen": [
-    9.1,
+    9.0,
     0.0,
-    6.2,
+    6.1,
     0.0,
     0.0,
     0.0,
-    15.2
+    15.1
    ],
    "Kartoffeln": [
     7.1,
@@ -790,7 +790,7 @@
     0.0,
     0.0,
     0.0,
-    5.0
+    4.9
    ],
    "Mais": [
     4.9,
@@ -811,13 +811,13 @@
     1.8
    ],
    "Kleegras": [
-    15.0,
+    14.8,
     0.0,
-    12.1,
+    11.9,
     0.0,
     0.0,
     0.0,
-    27.1
+    26.8
    ],
    "Obstwiesen": [
     2.0,
@@ -840,29 +840,29 @@
    "Mähwiesen": [
     6.1,
     0.6,
-    63.0,
+    62.8,
     0.0,
     0.0,
     0.0,
-    69.7
+    69.5
    ],
    "Kuhweiden": [
-    7.2,
+    7.0,
     0.2,
-    67.6,
+    67.4,
     0.1,
     16.6,
     0.0,
-    91.7
+    91.3
    ],
    "Schafweiden": [
     0.4,
     0.1,
-    33.1,
+    32.9,
     0.0,
     9.2,
     0.0,
-    42.8
+    42.6
    ],
    "Ziegenweiden": [
     0.1,
@@ -926,6 +926,15 @@
     0.0,
     0.0,
     104.0
+   ],
+   "Hofflächen": [
+    0.7,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.7
    ]
   },
   "felder": {
@@ -1086,9 +1095,9 @@
   "groesse_ha": [
    1.3,
    5.5,
-   14.3
+   14.2
   ],
-  "hecken_km": 604
+  "hecken_km": 599
  },
  "verkehr": {
   "autobahn": {
@@ -1241,5 +1250,889 @@
    4.6,
    2.0
   ]
- }
+ },
+ "hoefe": [
+  {
+   "nr": 1,
+   "art": "Milchvieh und Schafe",
+   "x": 34770,
+   "y": 40430,
+   "hoehe": 957,
+   "relief": 10,
+   "hofflaeche_ha": 8.4,
+   "felder": 251,
+   "ha": {
+    "acker": 24,
+    "gruen": 1210,
+    "obst": 0,
+    "wein": 0,
+    "alm": 300
+   },
+   "tiere": {
+    "Milchkühe": 340,
+    "Jungrinder": 270,
+    "Mutterschafe": 1180,
+    "Ziegen": 570
+   },
+   "arbeitskraefte": 21,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 2,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 2,
+    "Jungviehstall": 1,
+    "Melkhaus": 1,
+    "Schafstall": 3,
+    "Ziegenstall": 2,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 1,
+    "Fahrsilo": 3,
+    "Güllebehälter mit Zeltdach": 2,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 8,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 12
+   }
+  },
+  {
+   "nr": 2,
+   "art": "Obst und Milchvieh",
+   "x": 22790,
+   "y": 42910,
+   "hoehe": 644,
+   "relief": 5,
+   "hofflaeche_ha": 9.4,
+   "felder": 236,
+   "ha": {
+    "acker": 227,
+    "gruen": 842,
+    "obst": 149,
+    "wein": 42,
+    "alm": 300
+   },
+   "tiere": {
+    "Milchkühe": 370,
+    "Jungrinder": 300,
+    "Mutterschafe": 510,
+    "Ziegen": 250
+   },
+   "arbeitskraefte": 38,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 2,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 2,
+    "Jungviehstall": 1,
+    "Melkhaus": 1,
+    "Schafstall": 1,
+    "Ziegenstall": 1,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 1,
+    "Kartoffellager": 1,
+    "Kühl- und Packhalle": 1,
+    "Obstlager": 2,
+    "Kelterhaus": 1,
+    "Fahrsilo": 4,
+    "Güllebehälter mit Zeltdach": 2,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 5,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 14
+   }
+  },
+  {
+   "nr": 3,
+   "art": "Milchvieh und Schafe",
+   "x": 2510,
+   "y": 45310,
+   "hoehe": 976,
+   "relief": 41,
+   "hofflaeche_ha": 10.5,
+   "felder": 276,
+   "ha": {
+    "acker": 27,
+    "gruen": 1422,
+    "obst": 0,
+    "wein": 0,
+    "alm": 300
+   },
+   "tiere": {
+    "Milchkühe": 530,
+    "Jungrinder": 420,
+    "Mutterschafe": 810,
+    "Ziegen": 530
+   },
+   "arbeitskraefte": 25,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 2,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 2,
+    "Jungviehstall": 2,
+    "Melkhaus": 1,
+    "Schafstall": 2,
+    "Ziegenstall": 2,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 1,
+    "Fahrsilo": 5,
+    "Güllebehälter mit Zeltdach": 2,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 8,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 13
+   }
+  },
+  {
+   "nr": 4,
+   "art": "Obst und Milchvieh",
+   "x": 15490,
+   "y": 45090,
+   "hoehe": 652,
+   "relief": 2,
+   "hofflaeche_ha": 9.4,
+   "felder": 262,
+   "ha": {
+    "acker": 345,
+    "gruen": 854,
+    "obst": 243,
+    "wein": 20,
+    "alm": 300
+   },
+   "tiere": {
+    "Milchkühe": 350,
+    "Jungrinder": 280,
+    "Mutterschafe": 640,
+    "Ziegen": 300
+   },
+   "arbeitskraefte": 48,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 3,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 2,
+    "Jungviehstall": 1,
+    "Melkhaus": 1,
+    "Schafstall": 2,
+    "Ziegenstall": 1,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 2,
+    "Getreidetrocknung": 1,
+    "Kühl- und Packhalle": 1,
+    "Obstlager": 2,
+    "Kelterhaus": 1,
+    "Fahrsilo": 4,
+    "Güllebehälter mit Zeltdach": 2,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 6,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 8
+   }
+  },
+  {
+   "nr": 5,
+   "art": "Ackerbau",
+   "x": 22150,
+   "y": 47450,
+   "hoehe": 647,
+   "relief": 6,
+   "hofflaeche_ha": 8.1,
+   "felder": 309,
+   "ha": {
+    "acker": 974,
+    "gruen": 538,
+    "obst": 47,
+    "wein": 0,
+    "alm": 300
+   },
+   "tiere": {
+    "Mutterkühe": 420,
+    "Jungrinder": 420,
+    "Mutterschafe": 160
+   },
+   "arbeitskraefte": 35,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 2,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 2,
+    "Jungviehstall": 2,
+    "Schafstall": 1,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 4,
+    "Getreidetrocknung": 1,
+    "Kartoffellager": 1,
+    "Kühl- und Packhalle": 2,
+    "Obstlager": 1,
+    "Fahrsilo": 3,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 5,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 8
+   }
+  },
+  {
+   "nr": 6,
+   "art": "Milchvieh und Schafe",
+   "x": 8470,
+   "y": 49790,
+   "hoehe": 789,
+   "relief": 9,
+   "hofflaeche_ha": 9.5,
+   "felder": 248,
+   "ha": {
+    "acker": 131,
+    "gruen": 1352,
+    "obst": 0,
+    "wein": 0,
+    "alm": 239
+   },
+   "tiere": {
+    "Milchkühe": 600,
+    "Jungrinder": 480,
+    "Mutterschafe": 920
+   },
+   "arbeitskraefte": 25,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 2,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 2,
+    "Jungviehstall": 2,
+    "Melkhaus": 1,
+    "Schafstall": 2,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 1,
+    "Fahrsilo": 6,
+    "Güllebehälter mit Zeltdach": 3,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 6,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 9
+   }
+  },
+  {
+   "nr": 7,
+   "art": "Ackerbau",
+   "x": 15890,
+   "y": 47730,
+   "hoehe": 620,
+   "relief": 4,
+   "hofflaeche_ha": 7.8,
+   "felder": 286,
+   "ha": {
+    "acker": 1191,
+    "gruen": 402,
+    "obst": 2,
+    "wein": 0,
+    "alm": 300
+   },
+   "tiere": {
+    "Mutterkühe": 330,
+    "Jungrinder": 330,
+    "Mutterschafe": 40
+   },
+   "arbeitskraefte": 32,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 2,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 2,
+    "Jungviehstall": 1,
+    "Schafstall": 1,
+    "Maschinenhalle": 2,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 6,
+    "Getreidetrocknung": 1,
+    "Kartoffellager": 2,
+    "Kühl- und Packhalle": 2,
+    "Fahrsilo": 3,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 4,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 6
+   }
+  },
+  {
+   "nr": 8,
+   "art": "Milchvieh und Schafe",
+   "x": 27110,
+   "y": 50750,
+   "hoehe": 739,
+   "relief": 16,
+   "hofflaeche_ha": 8.3,
+   "felder": 223,
+   "ha": {
+    "acker": 104,
+    "gruen": 1064,
+    "obst": 0,
+    "wein": 0,
+    "alm": 299
+   },
+   "tiere": {
+    "Milchkühe": 410,
+    "Jungrinder": 330,
+    "Mutterschafe": 1050
+   },
+   "arbeitskraefte": 20,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 1,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 2,
+    "Jungviehstall": 1,
+    "Melkhaus": 1,
+    "Schafstall": 3,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 1,
+    "Fahrsilo": 4,
+    "Güllebehälter mit Zeltdach": 2,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 6,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 10
+   }
+  },
+  {
+   "nr": 9,
+   "art": "Milchvieh",
+   "x": 530,
+   "y": 52490,
+   "hoehe": 904,
+   "relief": 17,
+   "hofflaeche_ha": 9.6,
+   "felder": 228,
+   "ha": {
+    "acker": 80,
+    "gruen": 1316,
+    "obst": 0,
+    "wein": 0,
+    "alm": 0
+   },
+   "tiere": {
+    "Milchkühe": 600,
+    "Jungrinder": 480,
+    "Mutterschafe": 680
+   },
+   "arbeitskraefte": 24,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 2,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 2,
+    "Jungviehstall": 2,
+    "Melkhaus": 1,
+    "Schafstall": 2,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 1,
+    "Fahrsilo": 6,
+    "Güllebehälter mit Zeltdach": 3,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 6,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 14
+   }
+  },
+  {
+   "nr": 10,
+   "art": "Ackerbau und Milchvieh",
+   "x": 16030,
+   "y": 52870,
+   "hoehe": 614,
+   "relief": 5,
+   "hofflaeche_ha": 8.9,
+   "felder": 304,
+   "ha": {
+    "acker": 808,
+    "gruen": 749,
+    "obst": 0,
+    "wein": 0,
+    "alm": 300
+   },
+   "tiere": {
+    "Milchkühe": 530,
+    "Jungrinder": 420,
+    "Mutterschafe": 380
+   },
+   "arbeitskraefte": 26,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 2,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 2,
+    "Jungviehstall": 2,
+    "Melkhaus": 1,
+    "Schafstall": 1,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 4,
+    "Getreidetrocknung": 1,
+    "Kartoffellager": 1,
+    "Fahrsilo": 5,
+    "Güllebehälter mit Zeltdach": 2,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 5,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 7
+   }
+  },
+  {
+   "nr": 11,
+   "art": "Ackerbau",
+   "x": 19830,
+   "y": 54230,
+   "hoehe": 606,
+   "relief": 3,
+   "hofflaeche_ha": 5.8,
+   "felder": 213,
+   "ha": {
+    "acker": 858,
+    "gruen": 295,
+    "obst": 0,
+    "wein": 0,
+    "alm": 138
+   },
+   "tiere": {
+    "Mutterkühe": 300,
+    "Jungrinder": 300
+   },
+   "arbeitskraefte": 20,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 1,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 1,
+    "Jungviehstall": 1,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 4,
+    "Getreidetrocknung": 1,
+    "Kartoffellager": 1,
+    "Fahrsilo": 2,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 2,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 9
+   }
+  },
+  {
+   "nr": 12,
+   "art": "Ackerbau",
+   "x": 20390,
+   "y": 50910,
+   "hoehe": 633,
+   "relief": 1,
+   "hofflaeche_ha": 6.6,
+   "felder": 268,
+   "ha": {
+    "acker": 962,
+    "gruen": 253,
+    "obst": 0,
+    "wein": 0,
+    "alm": 300
+   },
+   "tiere": {
+    "Mutterkühe": 250,
+    "Jungrinder": 250,
+    "Mutterschafe": 280
+   },
+   "arbeitskraefte": 22,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 2,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 1,
+    "Jungviehstall": 1,
+    "Schafstall": 1,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 4,
+    "Getreidetrocknung": 1,
+    "Kartoffellager": 1,
+    "Kühl- und Packhalle": 1,
+    "Fahrsilo": 2,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 3,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 6
+   }
+  },
+  {
+   "nr": 13,
+   "art": "Schafe und Milchvieh",
+   "x": 25370,
+   "y": 54650,
+   "hoehe": 734,
+   "relief": 15,
+   "hofflaeche_ha": 8.9,
+   "felder": 213,
+   "ha": {
+    "acker": 255,
+    "gruen": 1187,
+    "obst": 0,
+    "wein": 0,
+    "alm": 0
+   },
+   "tiere": {
+    "Milchkühe": 330,
+    "Jungrinder": 260,
+    "Mutterschafe": 1970
+   },
+   "arbeitskraefte": 25,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 2,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 2,
+    "Jungviehstall": 1,
+    "Melkhaus": 1,
+    "Schafstall": 4,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 2,
+    "Getreidetrocknung": 1,
+    "Fahrsilo": 3,
+    "Güllebehälter mit Zeltdach": 2,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 7,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 8
+   }
+  },
+  {
+   "nr": 14,
+   "art": "Milchvieh",
+   "x": 34290,
+   "y": 49790,
+   "hoehe": 846,
+   "relief": 14,
+   "hofflaeche_ha": 11.4,
+   "felder": 253,
+   "ha": {
+    "acker": 146,
+    "gruen": 1485,
+    "obst": 0,
+    "wein": 0,
+    "alm": 0
+   },
+   "tiere": {
+    "Milchkühe": 730,
+    "Jungrinder": 580,
+    "Mutterschafe": 620
+   },
+   "arbeitskraefte": 28,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 2,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 3,
+    "Jungviehstall": 2,
+    "Melkhaus": 1,
+    "Schafstall": 2,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 1,
+    "Fahrsilo": 7,
+    "Güllebehälter mit Zeltdach": 3,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 7,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 14
+   }
+  },
+  {
+   "nr": 15,
+   "art": "Milchvieh und Schafe",
+   "x": 30650,
+   "y": 53330,
+   "hoehe": 853,
+   "relief": 11,
+   "hofflaeche_ha": 9.3,
+   "felder": 199,
+   "ha": {
+    "acker": 29,
+    "gruen": 1298,
+    "obst": 0,
+    "wein": 0,
+    "alm": 0
+   },
+   "tiere": {
+    "Milchkühe": 470,
+    "Jungrinder": 380,
+    "Mutterschafe": 1260
+   },
+   "arbeitskraefte": 23,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 2,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 2,
+    "Jungviehstall": 2,
+    "Melkhaus": 1,
+    "Schafstall": 3,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 1,
+    "Fahrsilo": 5,
+    "Güllebehälter mit Zeltdach": 2,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 7,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 13
+   }
+  },
+  {
+   "nr": 16,
+   "art": "Milchvieh",
+   "x": 2090,
+   "y": 58910,
+   "hoehe": 875,
+   "relief": 14,
+   "hofflaeche_ha": 8.9,
+   "felder": 212,
+   "ha": {
+    "acker": 115,
+    "gruen": 1273,
+    "obst": 0,
+    "wein": 0,
+    "alm": 0
+   },
+   "tiere": {
+    "Milchkühe": 600,
+    "Jungrinder": 480,
+    "Mutterschafe": 670
+   },
+   "arbeitskraefte": 24,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 2,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 2,
+    "Jungviehstall": 2,
+    "Melkhaus": 1,
+    "Schafstall": 2,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 1,
+    "Fahrsilo": 6,
+    "Güllebehälter mit Zeltdach": 3,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 6,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 9
+   }
+  },
+  {
+   "nr": 17,
+   "art": "Milchvieh und Schafe",
+   "x": 11370,
+   "y": 59230,
+   "hoehe": 631,
+   "relief": 7,
+   "hofflaeche_ha": 8.3,
+   "felder": 178,
+   "ha": {
+    "acker": 138,
+    "gruen": 1007,
+    "obst": 0,
+    "wein": 0,
+    "alm": 0
+   },
+   "tiere": {
+    "Milchkühe": 460,
+    "Jungrinder": 370,
+    "Mutterschafe": 750
+   },
+   "arbeitskraefte": 19,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 1,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 2,
+    "Jungviehstall": 2,
+    "Melkhaus": 1,
+    "Schafstall": 2,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 1,
+    "Fahrsilo": 5,
+    "Güllebehälter mit Zeltdach": 2,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 6,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 12
+   }
+  },
+  {
+   "nr": 18,
+   "art": "Ackerbau",
+   "x": 15510,
+   "y": 57990,
+   "hoehe": 612,
+   "relief": 3,
+   "hofflaeche_ha": 8.0,
+   "felder": 206,
+   "ha": {
+    "acker": 914,
+    "gruen": 451,
+    "obst": 0,
+    "wein": 0,
+    "alm": 0
+   },
+   "tiere": {
+    "Mutterkühe": 340,
+    "Jungrinder": 340,
+    "Mutterschafe": 540
+   },
+   "arbeitskraefte": 23,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 2,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 2,
+    "Jungviehstall": 1,
+    "Schafstall": 2,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 4,
+    "Getreidetrocknung": 1,
+    "Kartoffellager": 1,
+    "Fahrsilo": 3,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 5,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 8
+   }
+  },
+  {
+   "nr": 19,
+   "art": "Ackerbau",
+   "x": 20150,
+   "y": 57670,
+   "hoehe": 634,
+   "relief": 6,
+   "hofflaeche_ha": 6.7,
+   "felder": 177,
+   "ha": {
+    "acker": 841,
+    "gruen": 381,
+    "obst": 0,
+    "wein": 0,
+    "alm": 0
+   },
+   "tiere": {
+    "Mutterkühe": 280,
+    "Jungrinder": 280,
+    "Mutterschafe": 350
+   },
+   "arbeitskraefte": 21,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 2,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 1,
+    "Jungviehstall": 1,
+    "Schafstall": 1,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 4,
+    "Getreidetrocknung": 1,
+    "Kartoffellager": 1,
+    "Fahrsilo": 2,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 3,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 6
+   }
+  },
+  {
+   "nr": 20,
+   "art": "Milchvieh und Schafe",
+   "x": 23890,
+   "y": 58690,
+   "hoehe": 671,
+   "relief": 6,
+   "hofflaeche_ha": 7.4,
+   "felder": 148,
+   "ha": {
+    "acker": 259,
+    "gruen": 799,
+    "obst": 0,
+    "wein": 0,
+    "alm": 0
+   },
+   "tiere": {
+    "Milchkühe": 390,
+    "Jungrinder": 310,
+    "Mutterschafe": 640
+   },
+   "arbeitskraefte": 18,
+   "gebaeude": {
+    "Wohnhaus": 2,
+    "Haus für Mitarbeitende": 1,
+    "Hofladen und Büro": 1,
+    "Kuhstall": 2,
+    "Jungviehstall": 1,
+    "Melkhaus": 1,
+    "Schafstall": 2,
+    "Maschinenhalle": 1,
+    "Werkstatt": 1,
+    "Heu- und Strohhalle": 1,
+    "Getreidesilo": 2,
+    "Getreidetrocknung": 1,
+    "Fahrsilo": 4,
+    "Güllebehälter mit Zeltdach": 2,
+    "Mistplatte": 1,
+    "Laufhof und Auslauf": 5,
+    "Lösch- und Regenteich": 1,
+    "Garten": 1,
+    "Hofweg": 9
+   }
+  }
+ ]
 }
