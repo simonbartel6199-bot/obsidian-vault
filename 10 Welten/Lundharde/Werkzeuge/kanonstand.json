@@ -2340,7 +2340,7 @@
 "LU-F-00055": {
 "art": "fest",
 "f": {
-"wann": "Beweglich, am Tag des Sturmflutgedenkens"
+"wann": "17. Februar"
 },
 "name": "Kranz an der Schifferkirche"
 },
@@ -2578,7 +2578,7 @@
 "LU-F-00089": {
 "art": "fest",
 "f": {
-"wann": "Beweglich, am Jahrestag der letzten schweren Flut"
+"wann": "17. Februar"
 },
 "name": "Sturmflutgedenken"
 },
@@ -19429,7 +19429,7 @@
 "art": "termin",
 "f": {
 "ort": "Schifferkirche",
-"regel": "Beweglich, am Tag des Sturmflutgedenkens"
+"regel": "17. Februar"
 },
 "name": "Kranz an der Schifferkirche"
 },
@@ -19637,7 +19637,7 @@
 "art": "termin",
 "f": {
 "ort": "Am Deich vor dem Bardautor",
-"regel": "Beweglich, am Jahrestag der letzten schweren Flut"
+"regel": "17. Februar"
 },
 "name": "Sturmflutgedenken"
 },

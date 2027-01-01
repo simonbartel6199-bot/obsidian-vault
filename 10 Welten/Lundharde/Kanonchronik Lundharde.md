@@ -6,6 +6,15 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2027-01-01 · `1b44f2a1` Merge pull request #134 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Fahrzeuge, Teams und Feste** (4)
+
+- Kranz an der Schifferkirche: wann Beweglich, am Tag des Sturmflutgedenkens → 17. Februar
+- Kranz an der Schifferkirche: Regel Beweglich, am Tag des Sturmflutgedenkens → 17. Februar
+- Sturmflutgedenken: wann Beweglich, am Jahrestag der letzten schweren Flut → 17. Februar
+- Sturmflutgedenken: Regel Beweglich, am Jahrestag der letzten schweren Flut → 17. Februar
+
 ## 2027-01-01 · `61bbaab1` Merge pull request #132 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (1)

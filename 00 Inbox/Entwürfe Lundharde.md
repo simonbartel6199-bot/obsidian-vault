@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2027-01-01 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**17 Entwürfe, 60 offene Punkte in 27 Dateien.**
+**17 Entwürfe, 58 offene Punkte in 27 Dateien.**
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Lundharde.md (11)
 
@@ -82,14 +82,6 @@ dokumentart: arbeit
 | Prüfung gegen die Tore | 134 | offen | *(offen)*: Torhöhen beider Wachen, Tore und Stellplätze der Gerätehäuser in den Dörfern. |
 | 4 · Abrollbehälter | 946 | offen | *(offen)*: Beladung der vier Behälter Rüst, Schlauch, Boot und Waldbrand in Frederikskoog. |
 
-## Bände/Kreisterminkalender_der_Lundharde.md (3)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 2 · Langby | 42 | offen | **Beweglich, am Tag des Sturmflutgedenkens — Kranz an der Schifferkirche** · Schifferkirche · Dorfverein Langby · *fest* · eine eigene kleine Feier neben der Re |
-| 3 · Sandhörn | 76 | offen | **Einmal im Jahr — Feuerwehrfest** · Gerätehaus · Feuerwehrverein Sandhörn · *lose* · der Termin ist *(offen)* |
-| 6 · Osterlund | 118 | offen | **Einmal im Jahr — Dorffest** · Dorfplatz, an der Linde · *lose* · der Termin ist *(offen)* |
-
 ## Erzählgrundlagen/Persoenliche_Terminkalender_Lundharde.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -113,12 +105,12 @@ dokumentart: arbeit
 | Wasserrettung | 100 | offen | *(offen)*: Länge, Breite und Höhe der RTW WAS 500, der KTW, der NKTW, des ITW und der GW-W · Beladung des ITW, des elektrischen KTW und der beiden First Respond |
 | Prüfung gegen die Stellplätze | 108 | offen | *(offen)*: Maße der Fahrzeughalle in Reetum, Torhöhe in Nesborg, Stellplätze der Fahrzeuge in Frederikskoog, Langby und Sandhörn. |
 
-## Bände/Jahrbuch_Reetum.md (2)
+## Bände/Kreisterminkalender_der_Lundharde.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| Februar | 72 | offen | **Beweglich, am Jahrestag der letzten schweren Flut — Sturmflutgedenken** · Am Deich vor dem Bardautor · *fest* · Kranzniederlegung mit einer Abordnung der Wehr |
-| Ohne festen Monat | 210 | offen | **Einmal im Jahr — Fischerfest mit Umzug** · Kaiviertel · Fischereiverein Reetum · *lose* · der Termin ist *(offen)* |
+| 3 · Sandhörn | 76 | offen | **Einmal im Jahr — Feuerwehrfest** · Gerätehaus · Feuerwehrverein Sandhörn · *lose* · der Termin ist *(offen)* |
+| 6 · Osterlund | 118 | offen | **Einmal im Jahr — Dorffest** · Dorfplatz, an der Linde · *lose* · der Termin ist *(offen)* |
 
 ## Erzählgrundlagen/Tagesblatt_Lundharde.md (2)
 
@@ -164,6 +156,12 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Bundespolizei, Wasser | 81 | offen | *(offen)*: Modell und Baujahr der beiden Reservewagen für Sonderfahrzeuge · Maße des Tiguan, des Octavia, der Transporter und des Discovery · Tiefgang und Gesch |
+
+## Bände/Jahrbuch_Reetum.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Ohne festen Monat | 210 | offen | **Einmal im Jahr — Fischerfest mit Umzug** · Kaiviertel · Fischereiverein Reetum · *lose* · der Termin ist *(offen)* |
 
 ## Bände/Politisches_Netz_der_Lundharde.md (1)
 
