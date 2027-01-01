@@ -1,7 +1,7 @@
 """Karte Bergsee: Wie schnell ist die Feuerwehr von ihren beiden Wachen an jeder Stelle der Stadt?
 
 Frage (Simon, 01.01.2027): Kommt man von der Feuerwache, Stand jetzt, überall in 10 Minuten hin? Gerechnet wird ab Alarm: Ausrücken plus Fahrt auf dem kürzesten Weg.
-Die Altstadt rechnet mit ihren gezeichneten Gassen, Gässchen unter 3,5 m nur zu Fuß. In den anderen Vierteln steht dafür noch ein langsames Ersatznetz mit Umweg. See, Fluss und Gleise sperren, außer wo eine Straße sie quert. Alle Tempi sind Annahmen von Claude.
+Gezeichnete Viertel rechnen mit ihren Straßen und Gassen, Gässchen unter 3,5 m nur zu Fuß. In den anderen steht dafür noch ein langsames Ersatznetz mit Umweg. See, Fluss und Gleise sperren, außer wo eine Straße sie quert. Alle Tempi sind Annahmen von Claude.
 """
 import numpy as np
 from scipy import sparse as sp
@@ -27,8 +27,7 @@ def rechnen(s, k, wachen=("Feuerwache", "Feuerwache West"), dazu=()):
     netz = [(w["p"], w["z"], TEMPO[w["art"]]) for w in s["wege"]] + [(alt[i]["p"], alt[i]["z"], TEMPO["land"]) for i in ("uferstrasse", "zubringer", "bergstrasse")]
     for w in k["strassen"]["strassen"]:
         if np.hypot(*(w["p"] - (18700, 42800)).T).min() < 5000 and w["breite"] > 5: netz.append((w["p"], None, TEMPO["land"]))
-    import gassen as GA
-    fest = len(netz); netz += [(V.gleich(w["netz"], 5), None, GA.ART[w["art"]][1]) for e in s["gassen"].values() for w in e["wege"] if GA.ART[w["art"]][1]]; netz += [(V.gleich(s["bau"]["einkauf"], 5), None, 20)]
+    fest = len(netz); netz += [(V.gleich(w["netz"], 5), None, w["tempo"]) for e in s["gassen"].values() for w in e["wege"] if w["tempo"]]; netz += [(V.gleich(s["bau"]["einkauf"], 5), None, 20)]
     A, B, T = [], [], []; n = nx * ny; pu, hz, off = [], [], n; kmh = lambda v: 60 / 1000 / v      # Minuten je Meter
     for p, z, v in netz:
         gr = s["hoehe"](p); z = gr if z is None else z; i = np.arange(len(p)) + off; A.append(i[:-1]); B.append(i[1:]); T.append(np.hypot(*np.diff(p, axis=0).T) * kmh(v)); pu.append(p); hz.append(np.c_[z, z - gr]); off += len(p)
@@ -74,7 +73,7 @@ def karte(k, e):
     ort = {"Hafenviertel": (17300, 41640), "Theaterviertel": (17130, 43740), "Barockviertel": (17860, 43560), "Südviertel": (18560, 44060), "Südrand": (18100, 44700), "Altstadt": (18400, 42950), "Mühlenviertel": (19900, 44110), "Westviertel": (16450, 43600)}
     for v in s["viertel"]: a, c = ort.get(v["name"], v["mitte"]); q = e["viertel"][v["name"]]; w(f'<text x="{a:.0f}" y="{c:.0f}" font-size="96" stroke-width="20" font-weight="700">{v["name"]}</text><text x="{a:.0f}" y="{c + 80:.0f}" font-size="66" stroke-width="14">{ko(q["mittel"])} min, längstens {ko(q["laengste"])}</text>')
     w("</g>" + "".join(f'<!-- Feuerwache --><circle cx="{a:.0f}" cy="{c:.0f}" r="75" fill="#b3121b" stroke="#fff" stroke-width="14"/><text x="{a:.0f}" y="{c + 36:.0f}" font-size="100" font-weight="700" fill="#fff" text-anchor="middle">F</text>' for a, c in e["wachen"]) + f'</g><rect x="{x0 + 8}" y="{y0 + 8}" width="{b - 16}" height="{h - 16}" fill="none" stroke="#2a2622" stroke-width="16"/>')
-    w(f'<g id="zeichenerklaerung"><text x="{X}" y="{y}" font-size="230" font-weight="700">Feuerwehr</text><text x="{X}" y="{y + 140}" font-size="96">Karte Bergsee, Entwurf. Minuten ab Alarm von der näheren der beiden Wachen F, mit {ko(AUSRUECKEN)} Minuten Ausrücken. Außerhalb der Altstadt sind die Nebenstraßen geschätzt.</text>')
+    w(f'<g id="zeichenerklaerung"><text x="{X}" y="{y}" font-size="230" font-weight="700">Feuerwehr</text><text x="{X}" y="{y + 140}" font-size="96">Karte Bergsee, Entwurf. Minuten ab Alarm von der näheren Wache F, mit {ko(AUSRUECKEN)} Minuten Ausrücken. Wo Straßen fehlen, sind sie geschätzt.</text>')
     for i, (a, c, f) in enumerate(STUFEN): w(f'<rect x="{X + i * 1650}" y="{y + 280}" width="260" height="130" fill="{f}" stroke="#2a2622" stroke-width="5"/><text x="{X + 300 + i * 1650}" y="{y + 380}" font-size="98">{f"{a} bis {c} min" if c < 99 else f"über {a} min"}</text>')
     w(f'<text x="{X}" y="{y + 620}" font-size="98">In 10 Minuten erreichbar: {ko(e["flaeche"], 0)} % der Stadtfläche, dort wohnen {ko(e["einwohner"])} % der Einwohner.</text>'); w("".join(f'<rect x="{b + x0 - 1750 + i * 250}" y="{y - 60}" width="250" height="40" fill="{"#2a2622" if i % 2 == 0 else "#fff"}" stroke="#2a2622" stroke-width="5"/>' for i in range(4)) + "".join(f'<text x="{b + x0 - 1750 + i * 500}" y="{y + 70}" font-size="86" text-anchor="middle">{i * 500 if i else 0}{" m" if i == 2 else ""}</text>' for i in range(3)) + "</g>\n</svg>"); return "\n".join(o)
 
