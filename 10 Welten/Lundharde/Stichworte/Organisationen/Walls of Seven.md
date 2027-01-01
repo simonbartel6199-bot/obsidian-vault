@@ -19,7 +19,7 @@ Zweck: der Band über Walls of Seven, eine Old-School-Deathcore-Band aus der Lun
 - Die Anfänge: Lennart und Daniel kennen sich seit der Kindheit
 - Die Band wächst: Vor zwei Jahren stieß Tabea dazu
 - Dieses Jahr: 2026 komponierte die ganze Besetzung ihr erstes richtiges Album
-- Besetzung: Jesper Lindberg und Juli Seifert teilen sich die Rhythmusgitarre: Live spielt Jesper, bei Proben und im Studio Juli, wenn sie in der Lundharde ist
+- Besetzung: Jesper Lindberg und Juli Seifert teilen sich die Rhythmusgitarre: Live spielt Jesper, gelegentlich auch im Studio
 - Proberaum: Geprobt und aufgenommen wird in Daniels Garage in Langby
 - Sound und Einflüsse: Gesang:
 - Visuelle Identität: Logo: Zerkratztes Stencil-Lettering — bewusst noch lesbar statt verschlungen, mit Rausch-/Sprüh-Kantenverwitterung, alte-Schule-Fanzine-Charakter

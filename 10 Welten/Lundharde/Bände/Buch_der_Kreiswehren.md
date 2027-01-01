@@ -52,7 +52,7 @@ Die sechs Dorfwehren beschaffen über den Kreis, Reetum und Nesborg selbst. Schu
 
 **Frühes 20. Jahrhundert · Gerätehäuser.** In Langby und Bakendorp entstehen die Gerätehäuser, die bis heute genutzt werden.
 
-**1984 · Baujahr des LF 20 in Osterlund.** Es ist das älteste Löschfahrzeug des Kreises und fährt immer noch.
+**1984 · Baujahr des LF 16 in Osterlund.** Es ist das älteste Löschfahrzeug des Kreises und fährt immer noch.
 
 ---
 
@@ -226,7 +226,7 @@ Die Leitstelle sitzt in der Feuerwache am Wall in Reetum, dem ehemaligen Zeughau
 | | |
 |---|---|
 | **Gerätehaus** | Dorfplatz 1, eines der vierzehn Hallenhäuser, mit dem großen Dielentor zum Dorfplatz |
-| **Fahrzeuge** | LF 20, CBRN-Erkundungswagen des Kreises |
+| **Fahrzeuge** | LF 16, CBRN-Erkundungswagen des Kreises |
 | **Rettungsdienst am Ort** | keiner |
 
 **Was das bedeutet:** Bei 180 Einwohnern sind 20 Aktive ein sehr hoher Anteil. Alle wohnen am selben Platz, und wer alarmiert wird, ist in zwei Minuten da.
@@ -364,7 +364,7 @@ Sieben Stück, sechs davon beladen und **parallel verlastet** — die Wasservers
 
 | Kennung | Typ | Baujahr | Fahrgestell · Aufbau | Besatzung | Schwerpunkt | Typische Beladung |
 |---|---|---|---|---|---|---|
-| **8/44-1** | LF 20 | 1984 | Mercedes-Benz SK 1625 · Metz | 1/8 | Erstangriff der Dorfwehr | Beladung für eine Gruppe |
+| **8/44-1** | LF 16 | 1984 | Mercedes-Benz NG 1625 · Metz | 1/8 | Erstangriff der Dorfwehr | Beladung für eine Gruppe |
 | **8/95-1** | CBRN-Erkundungswagen | 2023 | Mercedes-Benz Sprinter 519 CDI, Allrad · WAS | 1/1 bis 1/3 | Messen und Erkunden bei Gefahrstoffen im ganzen Kreis, Fahrzeug des Kreises | mobile Messstation, Pressluftatmer in den Sitzen, Markierungsmaterial, Hygienemodul |
 
 ### Warum genau diese Ausstattung

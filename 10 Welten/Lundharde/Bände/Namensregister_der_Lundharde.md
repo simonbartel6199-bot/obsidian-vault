@@ -168,7 +168,7 @@ Alina **(1)** · Andris **(1)** · Anete · Eero · Jaan **(1)** · Janis · Kad
 
 ### Schwedisch und norwegisch, Nachnamen
 
-Aasen · Bakken · Berg **(2)** · Dahl **(1)** · Eriksson · Hagen **(1)** · Haugen · Lind · Lindqvist **(3)** · Norheim · Sandvik **(3)** · Solberg **(2)** · Strand · Sundberg
+Aasen · Bakken · Berg **(2)** · Dahl **(1)** · Eriksson · Hagen **(1)** · Haugen · Lind · Lindberg **(1)** · Lindqvist **(3)** · Norheim · Sandvik **(3)** · Solberg **(2)** · Strand · Sundberg
 
 ### Schwedisch und norwegisch, Vornamen
 
@@ -218,6 +218,6 @@ Femke **(3)** · Fenna **(2)** · Lieke **(1)** · Marijke **(2)** · Sanne **(2
 |---|---|---|
 | Vornamen weiblich | 390 | 317 |
 | Vornamen männlich | 364 | 338 |
-| Nachnamen | 787 | 677 |
+| Nachnamen | 788 | 678 |
 
 **Personen im Kanon:** 1.035

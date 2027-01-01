@@ -97,8 +97,6 @@ Diese Leute stehen für die ganze Stadt. Was sie ausmacht, steht im [[Stadtbuch_
 
 *Median 40 Jahre · Familien, ruhig, fast reines Wohnen*
 
-**Kerstin Bötticher (45), Bäckereiverkäuferin.** Steht in der Filiale an der Papenstraße, kennt die Schulkinder mit Namen und weiß, wer sein Brot anschreiben lassen muss.
-
 **Bernd-Broder Meints (41), Lehrer an der Gesamtschule Reetum.** Pendelt täglich, zwei Kinder in der Sandschule, Frau im Schichtdienst am Reetumer Klinikum. Organisiert die Nachbarschaft, wenn auf Am Sande etwas repariert gehört.
 
 **Sigrid Krögel (69), Nachbarin.** Wohnt seit 1981 in derselben Wohnung, sitzt bei gutem Wetter mit dem Klappstuhl vor der Tür. Kennt jeden im Block und jeden Umzug der letzten vierzig Jahre.
@@ -126,6 +124,8 @@ Diese Leute stehen für die ganze Stadt. Was sie ausmacht, steht im [[Stadtbuch_
 ## Sülzviertel
 
 *Median 37 Jahre · Handwerk, günstigste Wohnungen, meiste Zugezogene*
+
+**Kerstin Bötticher (45), Bäckereiverkäuferin.** Steht in der Filiale an der Papenstraße, kennt die Schulkinder mit Namen und weiß, wer sein Brot anschreiben lassen muss.
 
 **Rolf-Werner Steenbock (54), Tischlerei.** Werkstatt im Hof, Wohnung im Vorderhaus, dritte Generation. Baut Fenster und Türen für die denkmalgeschützten Häuser der Stadt und ist auf ein Jahr ausgebucht.
 

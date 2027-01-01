@@ -139,7 +139,7 @@ Freiwillige Feuerwehr mit 20 Aktiven, ohne Züge, dazu eine Jugendfeuerwehr mit 
 
 **Janina Schnoor (35), Stellvertreterin** — arbeitet in der Apotheke und ist meist die Erste im Gerätehaus.
 
-**Wiebke Tewes (34), Gerätewartin** — Kfz-Mechatronikerin, acht Jahre jünger als ihr LF 20. Ersatzteile besorgt sie über Foren und Kontakte, und über den SK 1625 weiß sie mehr als über ihr eigenes Auto.
+**Wiebke Tewes (34), Gerätewartin** — Kfz-Mechatronikerin, acht Jahre jünger als ihr LF 16. Ersatzteile besorgt sie über Foren und Kontakte, und über den NG 1625 weiß sie mehr als über ihr eigenes Auto.
 
 **Was das bedeutet:** Alle wohnen am selben Platz. Wer alarmiert wird, ist in zwei Minuten da.
 
@@ -151,12 +151,12 @@ Dorfplatz 1, eines der vierzehn Hallenhäuser. Die Fahrzeuge fahren durch das al
 
 | Kennung | Fahrzeug | Fahrgestell und Aufbau |
 |---|---|---|
-| 8/44-1 | LF 20 | Mercedes-Benz SK 1625, Metz, Baujahr 1984, das älteste Löschfahrzeug des Kreises |
+| 8/44-1 | LF 16 | Mercedes-Benz NG 1625, Metz, Baujahr 1984, das älteste Löschfahrzeug des Kreises |
 | 8/95-1 | CBRN-Erkundungswagen | WAS 900, mobile Mess-Station, Kreisfahrzeug |
 
 Der KdoW 0/10-4 des Fachberaters Landwirtschaft steht bei Andreas Timmen auf Dorfplatz 9.
 
-**Warum genau diese Ausstattung.** Das LF 20 ist das Löschfahrzeug des Orts. Der Erkundungswagen gehört dem Kreis und muss ihn ganz erreichen; Osterlund liegt dafür günstiger als Holtum. Im Alltag bleibt er stehen, bei Bedarf besetzen ihn zwei Aktive mit CBRN-Ausbildung. Das LF kann gleichzeitig ausrücken.
+**Warum genau diese Ausstattung.** Das LF 16 ist das Löschfahrzeug des Orts. Der Erkundungswagen gehört dem Kreis und muss ihn ganz erreichen; Osterlund liegt dafür günstiger als Holtum. Im Alltag bleibt er stehen, bei Bedarf besetzen ihn zwei Aktive mit CBRN-Ausbildung. Das LF kann gleichzeitig ausrücken.
 
 ### Hilfe von außen
 

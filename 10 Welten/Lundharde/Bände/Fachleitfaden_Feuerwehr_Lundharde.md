@@ -367,7 +367,7 @@ Fahrzeuge kommen und wer führt — noch bevor sie im Fahrzeug sitzt.
 
 > [!info] In der Lundharde
 > - **Reetum:** ELW 1, HLF 20 XL, Drehleiter DLA(K) 23/12, RW, PTLF 4000. **Nesborg:** ELW 1, LF 20 KatS, TLF 4000, Drehleiter DLA(K) 23/12; einen Rüstwagen gibt es dort nicht, das Gerät bringt der WLF-K im AB Rüst.
-> - **Dörfer:** Frederikskoog HLF 20 und TLF 3000, Langby HLF 20 und MLF, Sandhörn HLF 10 und MLF, Bakendorp MLF und TLF 16/25, Holtum LHF 16/16, TLF-W und ELW 1, Osterlund LF 20. Alle 52 Fahrzeuge: [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]].
+> - **Dörfer:** Frederikskoog HLF 20 und TLF 3000, Langby HLF 20 und MLF, Sandhörn HLF 10 und MLF, Bakendorp MLF und TLF 16/25, Holtum LHF 16/16, TLF-W und ELW 1, Osterlund LF 16. Alle 52 Fahrzeuge: [[Fuhrparkdokument_Feuerwehr|Fuhrparkdokument Feuerwehr]].
 > - **Ergänzungsfähigkeiten** stehen über den Kreis verteilt und werden herangefahren: 35 Abrollbehälter auf sechs Wechselladern in Reetum, Nesborg und Frederikskoog, dazu Feuerwehrkran, Höhenrettung, Hubrettungsbühne, zwei Löschboote und der CBRN-Erkundungswagen.
 > - **Welche Fahrzeuge zusammen ausrücken:**
 >

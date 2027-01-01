@@ -78,8 +78,6 @@ dokumentart: kanon
 
 **Der Schulhof der Sandschule** — nachmittags gehört er dem Viertel. Fußball auf dem Asphalt, die Bänke am Rand für die Größeren.
 
-**Die Bäckereifiliale an der Papenstraße** — morgens der Durchlauf, nachmittags die Kinder mit Schulbroten. Kerstin Bötticher kennt jeden beim Namen.
-
 **Das Brand- und Feuerwehrmuseum** — für Auswärtige ein Museum, für das Viertel der Nachbar mit den großen Toren. An Museumstagen stehen die Fahrzeuge auf dem Platz, und halb Nesborg kommt gucken.
 
 **Die Bänke an Am Sande nach Feierabend** — tagsüber gehören sie den Kindern und Älteren, ab sechs den Heimkehrern. Man setzt sich mit dem, was man mitgebracht hat, und bleibt, bis es dunkel wird. Im Sommer sitzt dort bis Mitternacht jemand.
@@ -97,6 +95,8 @@ Geführt von **Delphine Ahlmann (33)**. Man geht hin, wenn etwas zu feiern ist. 
 **Mareike Ubbens Kneipe an der Wallstraße** — öffnet um elf, weil die Handwerker mittags essen. Zwei Zapfhähne, ein Kicker, Tagesgericht. Der wichtigste Raum des Viertels und der einzige, in dem sich Betriebe begegnen, die sonst nur telefonieren.
 
 **Katrin Fockens Metzgerei** — vierte Generation, ab sieben geöffnet. Man steht an, und das Anstehen ist Teil der Sache.
+
+**Die Bäckereifiliale an der Papenstraße** — morgens der Durchlauf, nachmittags die Kinder mit Schulbroten. Kerstin Bötticher kennt jeden beim Namen.
 
 **Die Freikirche in der alten Werkstatthalle** — der Ort im Wandel. Sonntags voll, unter der Woche Jugendarbeit und Hauskreise. Für die einen ist es die lebendigste Gemeinde der Stadt, für die anderen die, über die man nicht viel weiß.
 
