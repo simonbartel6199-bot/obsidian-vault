@@ -40,7 +40,7 @@ Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Reetum.svg|Gesamtkarte, Ausschni
 | Nesborg | 35,1 km, 35 Minuten | Arbeit, größere Einkäufe, Kurgäste |
 | Osterlund | 37,4 km, 35 Minuten | Rollende Praxis |
 
-Nach Bakendorp geht es nur mit der Fähre ab Norderhavn. Mit dem Schiff sind es 13,0 km nach Nesborg und 14,3 km nach Frederikskoog.
+Nach Bakendorp geht es nur mit der Fähre ab Norderhavn. Mit dem Schiff sind es 13,0 km nach Nesborg und 13,6 km nach Frederikskoog.
 
 ### Wappen
 

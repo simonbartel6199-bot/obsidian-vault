@@ -13,7 +13,7 @@ dokumentart: arbeit
 
 ## 1 · Reihenfolge der Arbeit
 
-1. Lücken der Gesamtkarte besprechen
+1. Platz und Adresse der THW-Unterkunft festlegen
 
 ---
 

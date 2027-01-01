@@ -123,6 +123,7 @@ class Hof:
         if garten: fl(s.gart, HOFG, "Hofgrundstück", "#7f9f5c", 1)
         for c, br in (("#8a7f62", 9), ("#efe3b8", 7)):
             for p in W: zug(p, c, br, "Landstraße, 7 m" if br == 7 else "", ' stroke-linecap="round"')
+            if s.name == "Heidhof": zug(A((43930, 19839), (43930, 19650)), c, br, "L 6 weiter nach Norden, wie auf der Kreiskarte" if br == 7 else "", ' stroke-linecap="round"')
             zug(s.zuf, c, br-2.6, f"Hofzufahrt {s.name}" if br == 7 else "", ' stroke-linecap="round"')
         for p in W: zug(p, "#efe3b8", 7, "", ' stroke-linecap="round"')
         # Alleebäume an der Zufahrt (Ausstattung)

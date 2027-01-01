@@ -265,7 +265,7 @@ sam(GAERTEN, 'fill="#b5cb90" stroke="#7f9a62" stroke-width=".4"', "Hausgärten")
 zug(B1, KON, 10); zug(B1, "#ffc36a", 8, "B 1, südlich am Ort vorbei"); zug(STICH, KON, 8.5); zug(STICH, "#ffe9a8", 6.5, "Landstraße von der B 1 zur Ringstraße")
 nb = [x for x in np.arange(3500, lang(B1), 5.) if not innen(bei(B1, x)[0], LAND)]; qb = stueck(B1, min(nb)-20, lang(B1)-.1); zug(qb, KON, 16, "B 1, Brücke über die Lehne"); zug(qb, "#cfc7b4", 14); zug(qb, "#ffc36a", 8)
 GLA = np.array([gl(330+a, 0) for a in (1500, 0)]+[gl(a, 0) for a in (300, 180, 0)]); BAHN = [np.array([gl(1600, 0), gl(190, 0), gl(150, -5), gl(0, -5)]), np.array([gl(190, 0), gl(150, 5), gl(0, 5)]), np.array([gl(240, 0), gl(190, 4), gl(155, 17), gl(8, 17)])]
-zug(BAHN[0], "#b5ada0", 9, "Bahndamm, Abzweig von der Südstrecke"); fl(re_(gl(66, 6), TU, 140, 36), "#b5ada0", "K-16 Gleisfeld")
+zug(A((21729, 34199), (23382, 34577)), "#b5ada0", 9, "Bahndamm, Hauptstrecke Süd"); zug(A((21729, 34199), (23382, 34577)), P["schwarz"], 1.435, "Hauptstrecke Süd"); zug(BAHN[0], "#b5ada0", 9, "Bahndamm, Abzweig von der Südstrecke"); fl(re_(gl(66, 6), TU, 140, 36), "#b5ada0", "K-16 Gleisfeld")
 # --- Kleiner Hafen, Grund ---
 fl(HAFEN, "#bdb8a8", "K-43 Kleiner Hafen, 450 x 720 m, Betonplatte und Asphalt", KON, 1.5)
 # --- Ringstraße und Straßen: Grund, Wasser, Fahrbahnen ---

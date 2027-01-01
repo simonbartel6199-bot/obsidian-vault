@@ -9,9 +9,11 @@
 <!-- Hofgrundstück --><path d="M43988.7,19894.8 L44134.5,19902.5 L44128.8,20010.3 L43983.0,20002.7 Z" fill="#c3d69e" stroke="#7f9f5c" stroke-width="1"/>
 <path d="M40623.0,19934.0 L43930.0,19650.0 L47236.0,19461.0" fill="none" stroke="#8a7f62" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M44166.0,22201.0 L43930.0,19839.0" fill="none" stroke="#8a7f62" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M43930.0,19839.0 L43930.0,19650.0" fill="none" stroke="#8a7f62" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M43998.5,19937.4 L43997.2,19937.3 L43994.7,19937.2 L43991.0,19937.0 L43986.0,19936.7 L43981.4,19936.6 L43977.1,19936.6 L43973.2,19936.8 L43969.7,19937.1 L43965.5,19937.5 L43960.7,19938.0 L43955.3,19938.5 L43949.2,19939.1 L43944.7,19939.6 L43941.6,19939.9 L43940.1,19940.0" fill="none" stroke="#8a7f62" stroke-width="6.4" stroke-linejoin="round" stroke-linecap="round"/>
 <!-- Landstraße, 7 m --><path d="M40623.0,19934.0 L43930.0,19650.0 L47236.0,19461.0" fill="none" stroke="#efe3b8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
 <!-- Landstraße, 7 m --><path d="M44166.0,22201.0 L43930.0,19839.0" fill="none" stroke="#efe3b8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- L 6 weiter nach Norden, wie auf der Kreiskarte --><path d="M43930.0,19839.0 L43930.0,19650.0" fill="none" stroke="#efe3b8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
 <!-- Hofzufahrt Heidhof --><path d="M43998.5,19937.4 L43997.2,19937.3 L43994.7,19937.2 L43991.0,19937.0 L43986.0,19936.7 L43981.4,19936.6 L43977.1,19936.6 L43973.2,19936.8 L43969.7,19937.1 L43965.5,19937.5 L43960.7,19938.0 L43955.3,19938.5 L43949.2,19939.1 L43944.7,19939.6 L43941.6,19939.9 L43940.1,19940.0" fill="none" stroke="#efe3b8" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M40623.0,19934.0 L43930.0,19650.0 L47236.0,19461.0" fill="none" stroke="#efe3b8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M44166.0,22201.0 L43930.0,19839.0" fill="none" stroke="#efe3b8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>

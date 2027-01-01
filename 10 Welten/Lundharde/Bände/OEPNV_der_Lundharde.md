@@ -204,7 +204,7 @@ Bei Sturm fährt keine der beiden.
 |---|---|---|---|
 | **1** | Nesborg – Reetum | 13,0 km | Lehne und Bardau, die größten |
 | **2** | Nesborg – Frederikskoog | 14,2 km | Nordau und Osterau |
-| **3** | Frederikskoog – Reetum | 14,3 km | Erlenbek und Steenbek, die wendigsten |
+| **3** | Frederikskoog – Reetum | 13,6 km | Erlenbek und Steenbek, die wendigsten |
 
 | Wann | Takt |
 |---|---|

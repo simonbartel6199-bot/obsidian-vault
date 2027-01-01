@@ -147,7 +147,8 @@ sam(KEILE, 'fill="#e3dcc0" stroke="#b6ac8a" stroke-width=".8"', "Hofparzellen, k
 sam(BEETE, 'fill="#aecb84" stroke="#5f8a4a" stroke-width=".5"', "Bauerngärten"); sam(HOFR, 'fill="#d3c6a2" stroke="#a89a78" stroke-width=".4"', "Hofplätze")
 # --- Wege ---
 SAND, ASP, PFL = "#e4d3a0", "#b9b4a8", "#c2b8a6"
-for p in LST: zug(p, KON, 7.4, "", ' stroke-linecap="round"'); zug(p, "#e8dcae", 6, "Landstraße, Verlauf nach der Landschaftskarte", ' stroke-linecap="round"')
+WEITER = [A((43368, 41941), (43118, 40907))]                         # K 417 weiter nach Norden, wie auf der Kreiskarte
+for p in LST+WEITER: zug(p, KON, 7.4, "", ' stroke-linecap="round"'); zug(p, "#e8dcae", 6, "Landstraße, Verlauf nach der Landschaftskarte", ' stroke-linecap="round"')
 for n, p in FELD: zug(p, KON, 3.8, ""); zug(p, SAND, 3.2, f"Feldweg {n} zur Landstraße, 3,2 m, ohne Namen")
 zug(ZUF_, KON, 5.6, "", ' stroke-linecap="round"'); zug(ZUF_, ASP, 5, "Zufahrt, 5 m, asphaltiert, Regiobus", ' stroke-linecap="round"')
 # --- Dorfplatz ---

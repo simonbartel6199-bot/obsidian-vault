@@ -962,13 +962,13 @@ Straßen zwischen den Orten, ohne Hausnummern. L-Straßen gehen durch, K-Straße
 | K 102 | Landstraße (K) | 8,4 km | an L 2, K 107, K 120, K 121; Hof Heidhus |
 | K 103 | Landstraße (K) | 6,5 km | an K 123 |
 | K 104 | Landstraße (K) | 6,9 km | an B 1, K 135 |
-| K 105 | Landstraße (K) | 5,1 km | an K 111 |
+| K 105 | Landstraße (K) | 5,1 km | an K 111; Zubringer für die Forstwirtschaft zum Forstweg um den Steinberg |
 | K 106 | Landstraße (K) | 4,3 km | an L 2, K 128 |
 | K 107 | Landstraße (K) | 4,2 km | an K 102 |
 | K 108 | Landstraße (K) | 4,2 km | an K 101, K 115 |
 | K 109 | Landstraße (K) | 4,0 km | an K 116, K 131, K 134 |
 | K 110 | Landstraße (K) | 4,0 km | an L 1, K 117 |
-| K 111 | Landstraße (K) | 4,0 km | an K 105 |
+| K 111 | Landstraße (K) | 4,0 km | an K 105; Zubringer für die Forstwirtschaft zum Forstweg um den Steinberg |
 | K 112 | Landstraße (K) | 3,9 km | an K 115 |
 | K 113 | Landstraße (K) | 3,7 km | an L 1, L 2 |
 | K 114 | Landstraße (K) | 3,4 km | an L 2, K 122 |
@@ -1172,4 +1172,4 @@ Straßen zwischen den Orten, ohne Hausnummern. L-Straßen gehen durch, K-Straße
 | Personenfähre Norderhavn–Bakendorp | Schiff | 3 x täglich nach der Tide | 4,0 km | Norderhavn, Fähranleger – Bakendorp, Fähranleger | – |
 | Seelinie 1 | Schiff | – | 13,0 km | Nesborg, Fähranleger – Reetum, Nordertor | – |
 | Seelinie 2 | Schiff | – | 14,2 km | Nesborg, Fähranleger – Frederikskoog, Fähranleger | – |
-| Seelinie 3 | Schiff | – | 14,3 km | Frederikskoog, Fähranleger – Reetum, Nordertor | – |
+| Seelinie 3 | Schiff | – | 13,6 km | Frederikskoog, Fähranleger – Reetum, Nordertor | – |
