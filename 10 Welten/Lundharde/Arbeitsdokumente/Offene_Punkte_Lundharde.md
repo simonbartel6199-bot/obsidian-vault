@@ -21,7 +21,7 @@ dokumentart: arbeit
 
 | Gegenstand | Was offen ist | Wo |
 |---|---|---|
-| Feuerwehrfest Sandhörn, Dorffest Osterlund | die Termine | [[Kreisterminkalender_der_Lundharde\|Kreisterminkalender]] |
+| Dorffest Osterlund | der Termin | [[Kreisterminkalender_der_Lundharde\|Kreisterminkalender]] |
 
 ---
 

@@ -3,7 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
 aliases: []
-wann: "Einmal im Jahr"
+wann: "3. Samstag im August"
 quelle: ["Kreisterminkalender_der_Lundharde"]
 tags: [lundharde, stichwort, fest, entwurf]
 ---
@@ -12,10 +12,10 @@ tags: [lundharde, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Einmal im Jahr
+3. Samstag im August
 
 ## Stichworte
-- Gerätehaus · Feuerwehrverein Sandhörn · lose · der Termin ist (offen)
+- Gerätehaus · Feuerwehrverein Sandhörn · formelbasiert
 
 ## Verbunden mit
 - [[Sandhörn]] · [[Feuerwehrverein Sandhörn]]
