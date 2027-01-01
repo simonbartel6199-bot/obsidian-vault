@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2027-01-01 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**17 Entwürfe, 56 offene Punkte in 26 Dateien.**
+**17 Entwürfe, 55 offene Punkte in 25 Dateien.**
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Lundharde.md (11)
 
@@ -149,12 +149,6 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Bundespolizei, Wasser | 81 | offen | *(offen)*: Modell und Baujahr der beiden Reservewagen für Sonderfahrzeuge · Maße des Tiguan, des Octavia, der Transporter und des Discovery · Tiefgang und Gesch |
-
-## Bände/Kreisterminkalender_der_Lundharde.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 6 · Osterlund | 118 | offen | **Einmal im Jahr — Dorffest** · Dorfplatz, an der Linde · *lose* · der Termin ist *(offen)* |
 
 ## Bände/Politisches_Netz_der_Lundharde.md (1)
 

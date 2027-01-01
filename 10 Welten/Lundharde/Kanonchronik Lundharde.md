@@ -6,6 +6,13 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2027-01-01 · `3f8fdd25` Merge pull request #138 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Fahrzeuge, Teams und Feste** (2)
+
+- Dorffest: Regel Einmal im Jahr → 3. Samstag im Juni
+- Dorffest (Osterlund): wann Einmal im Jahr → 3. Samstag im Juni
+
 ## 2027-01-01 · `27afbc08` Merge pull request #136 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Fahrzeuge, Teams und Feste** (2)

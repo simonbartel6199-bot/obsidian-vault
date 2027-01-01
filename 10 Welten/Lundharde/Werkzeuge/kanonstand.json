@@ -2704,7 +2704,7 @@
 "LU-F-00107": {
 "art": "fest",
 "f": {
-"wann": "Einmal im Jahr"
+"wann": "3. Samstag im Juni"
 },
 "name": "Dorffest (Osterlund)"
 },
@@ -20514,7 +20514,7 @@
 "art": "termin",
 "f": {
 "ort": "Dorfplatz, an der Linde",
-"regel": "Einmal im Jahr"
+"regel": "3. Samstag im Juni"
 },
 "name": "Dorffest"
 },
