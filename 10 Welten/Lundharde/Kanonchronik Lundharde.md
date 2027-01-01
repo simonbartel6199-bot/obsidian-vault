@@ -6,6 +6,16 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2027-01-01 · `7e3d1f36` Merge pull request #140 from simonbartel6199-bot/claude/project-thread-aybzyl
+
+**Personen** (1)
+
+- Kerstin Bötticher: Ort Sandviertel → Sülzviertel
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- 8/44-1 LF 16: umbenannt von „8/44-1 LF 20“; Typ LF 20 → LF 16
+
 ## 2027-01-01 · `3f8fdd25` Merge pull request #138 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Fahrzeuge, Teams und Feste** (2)

@@ -3351,11 +3351,11 @@
 "art": "fahrzeug",
 "f": {
 "baujahr": "1984",
-"fahrzeugtyp": "LF 20",
+"fahrzeugtyp": "LF 16",
 "funkrufname": "8/44-1",
 "stellplatz": "Gerätehaus Osterlund"
 },
-"name": "8/44-1 LF 20"
+"name": "8/44-1 LF 16"
 },
 "LU-FZ-00047": {
 "art": "fahrzeug",
@@ -6978,7 +6978,7 @@
 "f": {
 "alter": "45",
 "ort": [
-"Sandviertel"
+"Sülzviertel"
 ],
 "ort_art": "Viertel",
 "rolle": "Bäckereiverkäuferin"
