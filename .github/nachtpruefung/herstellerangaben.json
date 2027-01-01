@@ -1418,6 +1418,54 @@
    },
    "hinweis": "MAN-Feuerwehrprospekt (Ausgabe 2026): TGM 13.250–320 4x4 BL, Radstände 3.650/3.950/4.250 mm, techn. zul. Gesamtgewicht 16.000 kg, Fußnote 2: 'Auch in Lastvarianten von 10 000-16 000 kg erhältlich'. Ausgabe 2017 nannte 13.000 kg."
   },
+  "MAN TGM 15.290 BL 4×2|2020": {
+   "bezeichnung": "MAN TGM 15.290 BL 4×2",
+   "baujahr": "2020",
+   "werte": {
+    "leistung_kw": {
+     "wert": 213,
+     "quelle": "https://www.man.eu/content/dam/man/countries/doc/bw-master/truck/broschueren/industry/man-lkw-branchen-feuerwehrfahrzeuge-en.pdf/_jcr_content/renditions/original./man-lkw-branchen-feuerwehrfahrzeuge-en.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "D0836, 6,9 l, Euro VI"
+    },
+    "leistung_ps": {
+     "wert": 290,
+     "quelle": "https://www.man.eu/content/dam/man/countries/doc/bw-master/truck/broschueren/industry/man-lkw-branchen-feuerwehrfahrzeuge-en.pdf/_jcr_content/renditions/original./man-lkw-branchen-feuerwehrfahrzeuge-en.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "antrieb": {
+     "wert": [
+      "4x2"
+     ],
+     "quelle": "https://www.man.eu/content/dam/man/countries/doc/bw-master/truck/broschueren/industry/man-lkw-branchen-feuerwehrfahrzeuge-en.pdf/_jcr_content/renditions/original./man-lkw-branchen-feuerwehrfahrzeuge-en.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "radstand_mm": {
+     "wert": 4775,
+     "quelle": "https://www.man.eu/content/dam/man/countries/doc/bw-master/truck/broschueren/industry/man-lkw-branchen-feuerwehrfahrzeuge-en.pdf/_jcr_content/renditions/original./man-lkw-branchen-feuerwehrfahrzeuge-en.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "MAN bietet für Drehleitern 4x2 BL 4.425, 4.775 und 5.125 mm an"
+    },
+    "zul_gesamtmasse_kg": {
+     "wert": 16000,
+     "quelle": "https://www.man.eu/content/dam/man/countries/doc/bw-master/truck/broschueren/industry/man-lkw-branchen-feuerwehrfahrzeuge-en.pdf/_jcr_content/renditions/original./man-lkw-branchen-feuerwehrfahrzeuge-en.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Drehleiterfahrgestell TGM 15.250 bis 15.320 4x2 BL, Ausgabe 2026"
+    },
+    "leergewicht_kg": {
+     "nicht_pruefbar": "vom Drehleiteraufbau und der Beladung abhängig"
+    },
+    "laenge_mm": {
+     "nicht_pruefbar": "Maß des Drehleiteraufbaus, kein Datenblatt von Magirus für genau dieses Fahrzeug gefunden"
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Maß des Drehleiteraufbaus, kein Datenblatt von Magirus für genau dieses Fahrzeug gefunden"
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Maß des Drehleiteraufbaus, kein Datenblatt von Magirus für genau dieses Fahrzeug gefunden"
+    }
+   }
+  },
   "MAN TGM 18.320 4×4 BL|2026": {
    "bezeichnung": "MAN TGM 18.320 4×4 BL",
    "baujahr": "2026",
@@ -2251,6 +2299,44 @@
    },
    "hinweis": "Motordaten Scania Super 13-Liter 500 PS (368 kW), Hubraum laut Scania 12,74 l (Dokument 12.742 cm³ = gerundet identisch). Scania nennt Nenndrehzahl 1.800/min (Dokument: 1.900/min, kein geprüftes Merkmal)."
   },
+  "Scania P 360 B 4×2|2021": {
+   "bezeichnung": "Scania P 360 B 4×2",
+   "baujahr": "2021",
+   "werte": {
+    "leistung_kw": {
+     "wert": 265,
+     "quelle": "https://www.wiss-feuerwehrfahrzeuge.de/fahrzeuge/loeschfahrzeuge-din/tankloeschfahrzeuge/tlf-4000",
+     "abgerufen": "2027-01-01",
+     "hinweis": "WISS zum PTLF 4000 auf Scania P360 B4x2 Euro 6; Scania nennt für DC09 ebenso 360 PS (265 kW)"
+    },
+    "leistung_ps": {
+     "wert": 360,
+     "quelle": "https://www.wiss-feuerwehrfahrzeuge.de/fahrzeuge/loeschfahrzeuge-din/tankloeschfahrzeuge/tlf-4000",
+     "abgerufen": "2027-01-01"
+    },
+    "antrieb": {
+     "wert": [
+      "4x2"
+     ],
+     "quelle": "https://www.wiss-feuerwehrfahrzeuge.de/fahrzeuge/loeschfahrzeuge-din/tankloeschfahrzeuge/tlf-4000",
+     "abgerufen": "2027-01-01"
+    },
+    "zul_gesamtmasse_kg": {
+     "wert": 18000,
+     "quelle": "https://www.wiss-feuerwehrfahrzeuge.de/fahrzeuge/loeschfahrzeuge-din/tankloeschfahrzeuge/tlf-4000",
+     "abgerufen": "2027-01-01"
+    },
+    "laenge_mm": {
+     "nicht_pruefbar": "Maß des Feuerwehraufbaus, WISS nennt für das PTLF 4000 keine Maße"
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Maß des Feuerwehraufbaus, WISS nennt für das PTLF 4000 keine Maße"
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Maß des Feuerwehraufbaus, WISS nennt für das PTLF 4000 keine Maße"
+    }
+   }
+  },
   "Toyota Aygo X Teamplayer 1.5 Hybrid|2026": {
    "bezeichnung": "Toyota Aygo X Teamplayer 1.5 Hybrid",
    "baujahr": "2026",
@@ -2803,6 +2889,43 @@
     }
    },
    "hinweis": "Motordaten aus VW-Österreich 'Technische Daten Crafter' (Stand 09/2019, MY2019; Baureihe SY bis 2023 unverändert, Variante L4H3 2,0 TDI 130 kW 4MOTION 8-Gang-Automatik dort gelistet). Maße aus VW-Nutzfahrzeuge-Österreich-Seite für 'Crafter 35 Kastenwagen L4H3 TDI 4MOTION Automatik 8 Gang' und VW-Aufbaurichtlinie 11/2023."
+  },
+  "Volkswagen Crafter 4Motion|2022": {
+   "bezeichnung": "Volkswagen Crafter 4Motion",
+   "baujahr": "2022",
+   "werte": {
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "4x4",
+      "4motion",
+      "allradantrieb"
+     ],
+     "quelle": "https://www.volkswagen-nutzfahrzeuge.de/idhub/content/dam/onehub_nfz/importers/de/download/technische-zeichnungen/crafter/Crafter-Kastenwagen-Trendlline-Superhochdach.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "VW-Zeichnung nennt die Werte für Allradantrieb 4MOTION"
+    },
+    "laenge_mm": {
+     "wert": 6836,
+     "quelle": "https://www.volkswagen-nutzfahrzeuge.de/idhub/content/dam/onehub_nfz/importers/de/download/technische-zeichnungen/crafter/Crafter-Kastenwagen-Trendlline-Superhochdach.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "Kastenwagen, Radstand lang, Zeichnung Stand 2021; Dokument gerundet"
+    },
+    "breite_mm": {
+     "wert": 2040,
+     "quelle": "https://www.volkswagen-nutzfahrzeuge.de/idhub/content/dam/onehub_nfz/importers/de/download/technische-zeichnungen/crafter/Crafter-Kastenwagen-Trendlline-Superhochdach.pdf",
+     "abgerufen": "2027-01-01",
+     "hinweis": "ohne Außenspiegel"
+    },
+    "radstand_mm": {
+     "wert": 4490,
+     "quelle": "https://www.volkswagen-nutzfahrzeuge.de/idhub/content/dam/onehub_nfz/importers/de/download/technische-zeichnungen/crafter/Crafter-Kastenwagen-Trendlline-Superhochdach.pdf",
+     "abgerufen": "2027-01-01"
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Serie 2.590 mm (Hochdach) oder 2.798 mm (Superhochdach); hier Schlechtwegefahrwerk und Sondersignal, also vom Ausbau abhängig"
+    }
+   }
   },
   "Volkswagen ID.5 Pro|?": {
    "bezeichnung": "Volkswagen ID.5 Pro",
