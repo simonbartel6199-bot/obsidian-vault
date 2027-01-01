@@ -8,7 +8,7 @@ from scipy import ndimage as nd
 from scipy.spatial import cKDTree
 import gelaende as G, verkehr as V
 
-ART = dict(kultur=("Kultur und Freizeit", "#c2557a"), sport=("Sport, Bäder und Arena", "#dd8a2c"), schule=("Schulen", "#4a74b8"), amt=("Stadt und Hilfe", "#8b6a3a"), handel=("Handel", "#9a5fae"), kirche=("Kirchen", "#7a1f2b"), gewerbe=("Gewerbe und Technik", "#6f7a86"), gruen=("Parks, Friedhof und Camping", "#5d9a48"), antik=("Römische Bauten", "#2f8a80"), mittel=("Mittelalterliche Reste", "#7b6248"))
+ART = dict(kultur=("Kultur und Freizeit", "#c2557a"), sport=("Sport, Bäder und Arena", "#dd8a2c"), schule=("Schulen", "#4a74b8"), amt=("Stadt und Hilfe", "#8b6a3a"), handel=("Handel", "#9a5fae"), kirche=("Kirchen", "#7a1f2b"), gewerbe=("Gewerbe und Technik", "#6f7a86"), gruen=("Parks, Friedhof und Camping", "#5d9a48"), antik=("Römische Bauten", "#2f8a80"), mittel=("Mittelalterliche Reste", "#7b6248"), hotel=("Hotels", "#b0533c"))
 JAHRGANG = .0115      # Anteil eines Geburtsjahrgangs an allen Einwohnern; Deutschland 2025: 18,6 % unter 20 Jahren, also 0,93 % je Jahrgang, hier etwas mehr, weil die Stadt jünger sein soll
 HOF_GRUND, HOF_WEITER = 8, 5      # m² Schulhof je Kind
 
@@ -64,7 +64,7 @@ PFLEGE = (80, 60), [(0, -20, 74, 14, 12), (-30, 8, 14, 42, 12), (30, 8, 14, 42, 
 TANKE = (60, 40), [(-4, 6, 26, 14, 5.6), (14, -12, 22, 9, 4.6)]
 
 
-G1, G2, G3, G4, G5, G6, G7, G8 = (schule(n) for n in (290, 290, 340, 260, 270, 220, 200, 200)); GYM, GES = schule(800, False), schule(850, False)
+G1, G2, G3, G4, G5, G6, G7, G8 = (schule(n) for n in (260, 260, 400, 230, 300, 220, 250, 200)); GYM, GES = schule(800, False), schule(850, False)
 P = [
     ("Fußballstadion am Wasser", "sport", "S", None, None, 234, 171, None, [(0, 72, 208, 12, 18), (0, -62, 124, 33, 27), (84, -2, 36, 130, 27), (-84, -2, 36, 130, 27), (0, 50, 130, 32, 27), (82, -72, 24, 16, 38), (-82, -72, 24, 16, 38)], "31.073 Plätze. Tribüne zur Straße in der Häuserzeile, Glasfront direkt am See."),
     ("Arena zwischen den Häusern", "sport", "S", 16985, 42600, 170, 130, 0, [(0, 2, 118, 104, 22), (-72, 40, 18, 16, 20), (72, 40, 18, 16, 20)], "rund 11.000 Plätze, Glasfront nach Süden zur Straße, links und rechts Häuser."),
@@ -122,12 +122,14 @@ P += [
     ("Altes Südtor", "mittel", "S", 18440, 43192, 30, 14, 0, stadttor(), "steht frei mitten auf dem Südplatz, der letzte Torbau der alten Stadtmauer.", "frei"), ("Rest der Stadtmauer", "mittel", "S", 17734, 42440, 92, 10, 82, stadtmauer(), "90 m Mauer mit einem Turm im Grünstreifen des Wallrings.", "frei"),
     ("Burgruine", "mittel", "S", 15398, 41702, 90, 70, 0, burgruine(), "auf der höchsten Kuppe des Westhangs, rund 95 m über dem See."), ("Ruine der Siechenkapelle", "mittel", "S", 16998, 44702, 60, 40, 10, kapelle(), "vor der Stadt, wo im Mittelalter die Kranken untergebracht waren."),
     ("Römischer Aquädukt", "antik", "S", 21300, 41650, 170, 24, 40, aquaedukt(), "Rest der Wasserleitung vom Osthang in die Stadt, 15 m hoch."), ("Römischer Gutshof", "antik", "S", 20300, 44300, 80, 60, 10, gutshof(), "Grundmauern vor der Stadt, Haupthaus 46 × 24 m."),
+    ("Kurhotel", "hotel", "S", 16752, 41450, 190, 130, 0, [(0, -36, 150, 20, 24), (-65, 2, 20, 56, 20), (65, 2, 20, 56, 20), (0, -36, 34, 28, 31), (0, 2, 44, 20, 9)], "großes Haus der Belle Époque an der Grenze zum Kurviertel, rund 250 Zimmer, mit Speisesaal, Wintergarten und eigenem Garten."),
+    ("Art-déco-Hotel", "hotel", "S", 18606, 44040, 104, 84, 14, [(0, -32, 104, 20, 24), (0, 32, 104, 20, 24), (-42, 0, 20, 44, 24), (42, 0, 20, 44, 24), (-42, -32, 20, 20, 36), (0, 0, 40, 26, 7)], "nimmt einen ganzen Block ein: vier Flügel um einen Lichthof mit Glasdach, Eckturm, rund 220 Zimmer. Aus den 1920er Jahren und damit bewusst jünger als die übrige Stadt."),
 ]
 MAERKTE = ("SB-Warenhaus West", "Baumarkt mit Gartencenter", "Cash & Carry", "Möbelhaus", "Fachmärkte", "Autohäuser")      # heutige Bauweise mit Parkplätzen und Baumreihen (Simon)
 STADION = ((17167, 41100), (-.585, .811))      # Punkt am Ufer, Richtung vom Wasser zur Straße
 EINKAUF = [(17885, 41795, 0), (17945, 42080, 300), (17985, 42420, 300), (17985, 42870, 120), (18205, 42965, 0)]      # Haupteinkaufsstraße: Fähranleger, Dom, Marktplatz
 EINKAUF_BREITE = 16
-SCHULFORMEN = [("Grundschule", 200), ("Förderschule", 140), ("Hauptschule", 260), ("Realschule", 480), ("Gesamtschule", 900), ("Gymnasium", 750), ("Berufsschule", 1050)]
+SCHULFORMEN = [("Grundschule", 200), ("Förderschule", 140), ("Hauptschule", 260), ("Realschule", 480), ("Gesamtschule", 920), ("Gymnasium", 750), ("Berufsschule", 1050)]
 
 
 def _dreh(m, w): w = np.radians(w); r = np.array([np.cos(w), np.sin(w)]); s = np.array([-r[1], r[0]]); return lambda u, v: np.asarray(m, float) + r * u + s * v
@@ -212,6 +214,7 @@ def gruenanlagen(s):
     # SB-Warenhaus: Fahrgassen des Parkplatzes
     q = B["SB-Warenhaus West"]; f = _dreh(q["mitte"], q["w"]); wege += [(6.5, np.array([f(-200, v), f(u, v)])) for v, u in [(v, 200 if v < 125 else 100) for v in range(0, 165, 16)]] + [(8, np.array([f(u, 0), f(u, 160)])) for u in (-200, -20, 100)]
     for v in range(8, 150, 32): baum += _reihe(f, (-190, v), (190 if v < 120 else 90, v), 18)
+    q = B["Kurhotel"]; f = _dreh(q["mitte"], q["w"]); wege += [(6, np.array([f(0, 14), f(0, 65)])), (4, _ell(f, 0, 40, 34, 14))]; beete += [_ell(f, i * 17, 40, 7, 5) for i in (-1, 1)]; streuen(q, 200, lambda u, v: v > 0 and abs(u) > 6 and ((u / 42) ** 2 + ((v - 40) / 21) ** 2 > 1))
     # Hauptfriedhof: Achsenkreuz, Querwege, Alleen
     q = B["Hauptfriedhof"]; f = _dreh(q["mitte"], q["w"]); L, H = q["l"] / 2, q["b"] / 2; wege += [(9, np.array([f(-L + 10, 0), f(L - 10, 0)])), (9, np.array([f(0, -H + 42), f(0, H - 8)]))] + [(4, np.array([f(-L + 12, v), f(L - 12, v)])) for v in (-120, -60, 60, 120)] + [(4, np.array([f(u, -H + 12), f(u, H - 12)])) for u in (-140, -70, 70, 140)]
     for i in (-1, 1): baum += _reihe(f, (-L + 12, 8 * i), (L - 12, 8 * i), 12) + _reihe(f, (8 * i, -H + 48), (8 * i, H - 10), 12) + _reihe(f, (-L + 5, i * (H - 5)), (L - 5, i * (H - 5)), 12) + _reihe(f, (i * (L - 5), -H + 12), (i * (L - 5), H - 12), 12)
@@ -251,7 +254,7 @@ def liste(s, X, y, spalten=5, breite=1690):
 
 def daten(s):
     """Für die 3D-Ansicht: Baukörper als Kästen und Namen."""
-    gross = ("Fußballstadion am Wasser", "Arena zwischen den Häusern", "Stadtpark", "Kurpark mit Kurhaus", "SB-Warenhaus West", "Wellnessbad mit Freibad", "Jugendstilbad", "Flussfreibad", "Campingplatz", "Burgruine", "Altes Südtor", "Römischer Aquädukt", "Oper", "Großes Museum", "Shoppingmall", "Schulzentrum", "Hauptfriedhof", "Krankenhaus", "Rathaus", "Industriegebiet mit Güterbahnhof", "Schwimmbad", "Römisches Bad", "Römisches Amphitheater", "Römische Tempelruine")
+    gross = ("Fußballstadion am Wasser", "Arena zwischen den Häusern", "Stadtpark", "Kurpark mit Kurhaus", "SB-Warenhaus West", "Wellnessbad mit Freibad", "Jugendstilbad", "Flussfreibad", "Campingplatz", "Kurhotel", "Art-déco-Hotel", "Burgruine", "Altes Südtor", "Römischer Aquädukt", "Oper", "Großes Museum", "Shoppingmall", "Schulzentrum", "Hauptfriedhof", "Krankenhaus", "Rathaus", "Industriegebiet mit Güterbahnhof", "Schwimmbad", "Römisches Bad", "Römisches Amphitheater", "Römische Tempelruine")
     return dict(klotz=[[round(float(b["m"][0]), 1), round(float(b["m"][1]), 1), b["l"], b["b"], round(float(np.radians(b["w"])), 3), b["h"], ART[q["art"]][1] if q["art"] not in ("antik", "mittel") else "#d9c8a2" if q["art"] == "antik" else "#a8957c"] + [b["ab"]] * bool(b["ab"]) for q in s["bau"]["plaetze"] for b in q["bau"]], orte=[[q["name"], *map(round, map(float, q["mitte"])), 3600 if q["name"] in gross else 1500] for q in s["bau"]["plaetze"]])
 
 
