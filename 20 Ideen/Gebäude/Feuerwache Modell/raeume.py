@@ -1,4 +1,5 @@
 """Maße und Räume der Feuerwache. Alle Zahlen in Metern; x nach rechts und z zur Straße hin, von der Straße aus gesehen. z = 0 ist die Straßenfassade."""
+import math
 
 # ---------------------------------------------------------------- MASSE
 ACHSE = 5.0                          # Abstand der Tore; DIN 14092-1 verlangt 4,5 m je Stellplatz
@@ -27,6 +28,24 @@ LEUCHTEN = [(-21.4, -38.6), (-21.4, -51.4), (31.4, -38.6), (31.4, -51.4), (5, -3
 UETURM = (33.0, 40.4, -48.3, -41.7)  # Übungsturm am rechten Rand des Übungsfeldes
 UT_EBENEN = [2.5, 6.0, 8.5, 11.0, 14.5, 18.0, 21.5]      # Fußböden; die Brüstungen liegen einen Meter höher, also auf 3,5, 7 und 12 m
 UT_BRUESTUNG = 1.0
+# Hof und Technik
+TOR_SEITE = (-71.0, 8.0)             # zweite Ausfahrt links hinten: Mitte, Breite
+SEITENSTRASSE = (-78.0, -69.0)
+TOR_PARK = (84.0, 6.0)               # Tor des Alarmparkplatzes in der Fahrgasse
+TORFLUEGEL = [(1.15, 4.3), (1.5, 2.2), (2.0, 2.4)]       # Breite, Höhe; vier Flügel je Falttor
+AMPELN = [(-57.9, 30.1, -90), (62.9, 16.9, 90), (-68.4, -61.0, 0), (-78.6, -81.0, 180)]
+TANKDACH = (32.0, 48.0, -68.6, -57.4)
+TANKINSEL = (34.0, 46.0, -63.8, -62.2)
+TANKSPUR = (-59.9, -66.1)            # Mitten der beiden Spuren
+TANKLAGER = (54.6, -73.4)
+DECKEL = [(51.5, -72.2), (53.0, -72.2), (54.5, -72.2)]   # Domschächte der beiden Erdtanks und des Abscheiders
+ABSCHEIDER = [(56.6, -37.2), (56.6, -38.5), (56.6, -39.8)]
+BRAND = (8.2, 20.4, -51.6, -49.16)   # 40-Fuß-Container, darauf einer mit 20 Fuß
+MUELL = (60.2, 73.8, -73.4, -66.9)
+LADESAEULEN = [(-62 + 2.5 * (2 * i + 1), -76.1) for i in range(6)]
+UEBHAUS = (66.5, 91.5, -90.5, -76.5) # Atemschutz-Übungshaus
+UH_TUER = -83.15
+STRECKE, STRECKE_EBENEN = (84, 88, -89, -82), 2
 GRUND = (-66.0, 93.5, HINTEN[2] - 3, 17.5)               # Grundstück
 ALARMPLATZ = (75.5, 92.5, -58.5, 9.0)                    # Alarmparkplatz: zwei Reihen, dazwischen 6 m Fahrgasse
 ALARM_VORN = (52.0, 74.5, 5.5, 11.0)                     # eine weitere Reihe auf dem Vorplatz rechts
@@ -87,6 +106,11 @@ raum(0, "Rechtes Gebäude", "Ersatzteile und Reifen", 65.5, rx1, rz0, -57, "hall
 lx0, lx1, lz0, lz1 = LINKS[0] + I, LINKS[1] - I, LINKS[2] + I, LINKS[3] - I
 raum(0, "Linke Halle", "Abrollbehälter", lx0, lx1, lz0, -20.3, "hallenboden"); raum(0, "Linke Halle", "Heizung und Hausanschluss", lx0, lx1, -11, -5, "fliesen"); raum(0, "Linke Halle", "Server, Funk und USV", lx0, lx1, -5, lz1, "fliesen"); raum(0, "Linke Halle", "Notstrom", lx0, lx1, -20.3, -11, "hallenboden")
 raum(0, "Hintere Halle", "Fahrzeughalle hinten", HINTEN[0] + I, HINTEN[1] - I, HINTEN[2] + I, HINTEN[3] - I, "hallenboden")
+# Atemschutz-Übungshaus: Umkleide → Vorbereitung → Konditionsraum → Schleuse → Übungsraum → Schleuse → Zielraum → zurück zur Nachbereitung
+ux0, ux1, uz0, uz1 = UEBHAUS[0] + I, UEBHAUS[1] - I, UEBHAUS[2] + I, UEBHAUS[3] - I; _u = lambda *a: raum(0, "Übungshaus", *a)
+_u("Eingang Übungshaus", ux0, 77.5, -84.4, -81.9, "stein_boden"); _u("Umkleide Übung Herren", ux0, 71.2, -81.9, uz1, "fliesen"); _u("Umkleide Übung Damen", ux0, 71.2, uz0, -84.4, "fliesen"); _u("Dusche Übung Herren", 71.2, 73.4, -81.9, uz1, "fliesen"); _u("Dusche Übung Damen", 71.2, 73.4, uz0, -84.4, "fliesen")
+_u("Technik Übungshaus", 73.4, 75.5, -81.9, uz1, "hallenboden"); _u("Erste Hilfe", 73.4, 75.5, uz0, -84.4, "fliesen"); _u("Vorbereitung und Nachbereitung", 75.5, 82, -81.9, uz1, "fliesen"); _u("Konditionsraum", 75.5, 80, uz0, -84.4, "gummi"); _u("Leitstand", 77.5, 82, -84.4, -81.9)
+_u("Schleuse 1", 80, 82, uz0, -84.4, "gummi"); _u("Übungsraum", 82, ux1, uz0, -81, "gummi"); _u("Zielraum", 82, 89, -81, uz1, "gummi"); _u("Schleuse 2", 89, ux1, -81, uz1, "gummi")
 
 # ---------------------------------------------------------------- TÜREN: Geschoss, x, z, Richtung der Wand ("x" = Wand läuft in x), Breite
 T = [(0, -30, -2.4, "z", 1.1), (0, -33, -3.2, "z", 1.1), (0, -38, -5.2, "z", 1.1), (0, -38, -1.9, "z", 1.0), (0, -35.5, K1, "x", 1.3), (0, -34.5, -12.6, "z", 1.4), (0, -33.4, -9.75, "x", 1.1), (0, -30, -12.4, "z", 1.4), (0, -37.4, H1, "x", 1.0), (0, -31.4, H1, "x", 1.1),
@@ -101,10 +125,12 @@ T = [(0, -30, -2.4, "z", 1.1), (0, -33, -3.2, "z", 1.1), (0, -38, -5.2, "z", 1.1
      (1, 41, -6.55, "z", 1.4), (1, 50, -6.55, "z", 1.4), (1, 46, VF, "x", 1.2), (1, 41.95, K1, "x", 1.4), (1, 42.85, -10.2, "z", 1.2), (1, 42.85, -15.4, "z", 1.2),
      (0, 63, -9.6, "x", 3.0), (0, 71, -31, "x", 1.4), (0, 71, -39.4, "x", 1.4), (0, 69.5, -57, "x", 3.0), (0, 62, -57, "x", 1.1), (0, -58.5, -20.3, "x", 1.4), (0, -58.5, -11, "x", 1.4), (0, -58.5, -5, "x", 1.2)]
 T += [(1, {"Stabsraum": -32, "Funkwerkstatt": 34.02}.get(_n, (_a + _b) / 2), H1, "x", .95 if _b - _a < 3 or _n == "Funkwerkstatt" else 1.2) for _n, _a, _b in HINTERE_RAEUME]
+T += [(0, 69, -81.9, "x", 1.0), (0, 69, -84.4, "x", 1.0), (0, 71.2, -79, "z", .9), (0, 71.2, -87.5, "z", .9), (0, 74.45, -81.9, "x", 1.0), (0, 74.45, -84.4, "x", 1.2), (0, 76.5, -81.9, "x", 1.3), (0, 76.5, -84.4, "x", 1.3), (0, 77.5, -83.15, "z", 1.0),
+      (0, 80, -87, "z", 1.2), (0, 82, -87, "z", 1.2), (0, 90, -81, "x", 1.2), (0, 89, -79, "z", 1.2), (0, 82, -79, "z", 1.2)]
 STANGEN = [(r["x0"] + .75, -15.6) for r in R if r["name"] == "Rutschstange"]
 AUFZUG = [("schwarz", 30.2, 31.9, -18.7, -17.1), ("weiß", 30.2, 31.9, -2.25, -.5)]      # zwei Lastenaufzüge: gebrauchtes Gerät hinten hinauf, geprüftes vorn hinunter
-AUSSEN_X = {hx0, hx1, ax0, ax1, rx0, rx1, lx0, lx1, TURM[0] + I, TURM[1] - I, HINTEN[0] + I, HINTEN[1] - I}
-AUSSEN_Z = {hz0, hz1, az0, az1, rz0, rz1, lz0, lz1, TURM[2] + I, TURM[3] - I, HINTEN[2] + I, HINTEN[3] - I}
+AUSSEN_X = {hx0, hx1, ax0, ax1, rx0, rx1, lx0, lx1, TURM[0] + I, TURM[1] - I, HINTEN[0] + I, HINTEN[1] - I, ux0, ux1}
+AUSSEN_Z = {hz0, hz1, az0, az1, rz0, rz1, lz0, lz1, TURM[2] + I, TURM[3] - I, HINTEN[2] + I, HINTEN[3] - I, uz0, uz1}
 
 
 def innenwaende(g):
@@ -150,7 +176,7 @@ AB_ART = [("AB-Pritsche", "pritsche"), ("AB-Mulde", "mulde"), ("AB-Logistik", "k
 
 # ---------------------------------------------------------------- ALARMIERUNG
 DIENST = (8, 18, 20)                 # Uhr, Uhr, Hauptamtliche; nachts alarmiert die Leitstelle von außen
-BESETZUNG = [("ELW 1", 2, 3), ("HLF 1", 6, 9), ("DLK 1", 2, 3), ("HLF 2", 6, 9), ("TLF 1", 2, 3), ("ZENTRALE", 2, 2)]      # Vorschlag: besetzt, Sitze
+BESETZUNG = [("ELW 1", 2, 3), ("HLF 1", 6, 9), ("DLK 1", 2, 3), ("HLF 2", 6, 9), ("TLF 1", 2, 3), ("ZENTRALE", 2, 2)]      # besetzt, Sitze; von Simon bestätigt am 01.01.2027
 # Bildschirme: Geschoss, Inhalt, x, Höhe der Mitte über dem Boden, z, Blickrichtung (90 = nach rechts), Maßstab, beidseitig, Aufhängung bis Höhe
 SCHIRME = [(0, "einsatz", x, 4.94, -14.8, 90, 1.0, True, EG - 1.1) for x in (-15, 0, 15)] + [(0, "einsatz", x, 5.2, -79.75, 90, 1.0, True, HALLE_H - .25) for x in (-15, 15)] + [(0, "einsatz", -29.84, 2.2, -15.6, 90, 1.0, False, 0), (0, "besetzung", 29.84, 2.2, -10.5, -90, 1.0, False, 0), (0, "einsatz", 45.3, 3.05, -5.44, 0, .95, False, 0)]
 SCHIRME += [(0, "einsatz", -30.16, 1.9, -4.6, -90, .7, False, 0), (0, "besetzung", -30.16, 1.9, -6.2, -90, .7, False, 0)]
@@ -180,3 +206,21 @@ ALARMGEBER = _geber()
 HALLENGEBER = [(x, 4.9, -.47, 180) for x in (-20, -10, 0, 10, 20)] + [(x, 4.9, hz0 + .02, 0) for x in (-20, -5, 10, 25)] + [(x, 5.3, HINTEN[3] - I - .02, 180) for x in (-20, 0, 20)] + [(x, 5.3, HINTEN[2] + I + .02, 0) for x in (-20, 0, 20)]
 HOFLAUTSPRECHER = [(-20, 5.6, HAUPT[2] - .1, 180), (20, 5.6, HAUPT[2] - .1, 180), (-20, 5.9, HINTEN[3] + .1, 0), (20, 5.9, HINTEN[3] + .1, 0)]
 SIRENE = ((TURM[0] + TURM[1]) / 2, 25.5, (TURM[2] + TURM[3]) / 2)      # in der offenen Bogenhalle des Schlauchturms, wie eine Glocke
+
+
+# ---------------------------------------------------------------- SOLAR
+def _solar():
+    """Gebäude, Dachseite, Höhe der Mansarde, Reihen, Module je Reihe, von u, bis u, waagerechte Tiefe der Schräge, Himmelsseite im Modell."""
+    aus = []
+    for R_, h, seiten in ((HINTEN, 2.9, "SNOW"), (RECHTS, 2.4, "OW"), (UEBHAUS, 2.4, "SN")):
+        t = (min(R_[1] - R_[0], R_[3] - R_[2]) - 3.5) / 2 * .45
+        for s in seiten:
+            a, b = (R_[0], R_[1]) if s in "SN" else (R_[2], R_[3]); a, b = a + 1.75, b - 1.75
+            if s in "NO": a, b = -b, -a
+            n_r = int((math.hypot(t, 1) - .25) / 1.16); rand = (.25 + n_r * 1.16) * t / math.hypot(t, 1); n = int((b - a - 2 * rand - .2) / 1.78); aus.append((R_, s, h, n_r, n, a, b, t, None))
+    return aus
+
+
+SOLARFELDER = _solar()
+MODULE_ZAHL = sum(q[3] * q[4] for q in SOLARFELDER)
+SOLAR_KWP = MODULE_ZAHL * .44        # Modul 1,76 × 1,13 m mit 440 W

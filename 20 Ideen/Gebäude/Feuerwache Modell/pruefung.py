@@ -1,5 +1,5 @@
 """Rechnet die Feuerwache nach: Stellplätze, Tore, Räume, Türen, Turm und die Fahrwege über den Hof. Aufruf: python3 feuerwache.py --pruefen"""
-import math
+import math, multiprocessing
 
 import raeume as r
 from raeume import AB_TORE, HAUPT, HINTEN, HINTEN_TORE, HAUPT_TORE, LINKS, RECHTS, RECHTS_TORE, TOR, TOR_AB, TOR_HOF, TURM, TYP
@@ -44,6 +44,10 @@ def hindernisse():
     aus += [("hintere Halle", (a, b, HINTEN[3] - I, HINTEN[3])) for a, b in front(HINTEN[0], HINTEN[1], HINTEN_TORE, TOR[0])] + [("hintere Halle", (HINTEN[0], HINTEN[0] + I, *HINTEN[2:])), ("hintere Halle", (HINTEN[1] - I, HINTEN[1], *HINTEN[2:]))]
     aus += [("rechtes Gebäude", (RECHTS[0], RECHTS[0] + I, a, b)) for a, b in front(RECHTS[2], RECHTS[3], [t for _, t in RECHTS_TORE], TOR[0])] + [("linke Halle", (LINKS[1] - I, LINKS[1], a, b)) for a, b in front(LINKS[2], LINKS[3], AB_TORE, TOR_AB[0])]
     aus += [("Hofportal", (a, b, -2.0, -.9)) for a, b in front(LINKS[1], HAUPT[0], TOR_HOF, r.DURCHFAHRT[0])] + [("Schlauchturm", TURM), ("Alarmflügel", r.ALARM), ("Übungsturm", r.UETURM)]
+    u, m, t = r.UEBHAUS, r.MUELL, r.TANKINSEL; z, b = r.TOR_SEITE; g0, zg = r.GRUND[0], r.GRUND[2]
+    aus += [("Tankinsel", t), ("Übungshaus", u), ("Parkplätze links", (-62, -32, zg + 3, -76.5)), ("Parkplätze rechts", (32, 62, zg + 3, -76.5)), ("Müllplatz", (m[0] - .2, m[1], m[2] - .2, m[2] + .2)), ("Müllplatz", (m[0] - .2, m[1], m[3] - .2, m[3] + .2)), ("Müllplatz", (m[1] - 1.7, m[1], m[2], m[3]))]
+    aus += [("Mauer links", (g0 - .3, g0 + .7, zg, z - b / 2)), ("Mauer links", (g0 - .3, LINKS[0], z + b / 2, LINKS[2]))] + [("Ladesäule", (x - .2, x + .2, z_ - .15, z_ + .15)) for x, z_ in r.LADESAEULEN]
+    aus += [("Falttor", (x + s * (r.DURCHFAHRT[0] / 2 + .14) - .1, x + s * (r.DURCHFAHRT[0] / 2 + .14) + .1, -3.4, -2.1)) for x in TOR_HOF for s in (-1, 1)]
     return aus + [("Leuchte", (x - .25, x + .25, z - .25, z + .25)) for x, z in r.LEUCHTEN]
 
 
@@ -98,7 +102,25 @@ def wege():
     return aus
 
 
-def loesungen(): return [(n, t, *suche(t, l, m)) for n, t, l, m in wege()]
+def wege_neu():
+    """Zweite Ausfahrt, Tankstelle, Müllplatz."""
+    aus = []; zs = r.TOR_SEITE[0]
+    for reihe, z in ((r.HINTEN_VORN, -67.0), (r.HINTEN_REIHE2, -79.5)):
+        for x, t in zip(HINTEN_TORE, reihe):
+            start = z - RAD[t][1] - RAD[t][0]; aus.append((f"{t} aus Tor {21 + HINTEN_TORE.index(x)} durch die zweite Ausfahrt", t, [[(x, start), (x, q), (s, q), (s - k, e), (-75, e)] for q in (-57, -57.5, -56.5, -58, -56, -59, -55, -54) for s in (-38, -36, -40, -34, -42, -32) for k in (4, 6, 8, 10, 2) for e in (zs, zs + .5, zs - .5, zs + 1)], 0))
+    for t in ("DLK 23/12", "ELW 2", "WLF", "HLF 20", "TLF 4000"):
+        q_, v = RAD[t]
+        nord, sued = r.TANKSPUR[1], r.TANKSPUR[0]; ende = -1 - q_ - v
+        aus.append((f"{t} tanken (hintere Spur) und zurück ins Haupthaus", t, [[(REIN, 14), (REIN, q), (s, q), (s, nord), (a, nord), (a - 8, zz), (w, zz), (w, -32), (-7.5, -32), (-7.5, ende)] for q in (-31, -30, -32) for s in (53, 52, 54, 51, 50) for a, zz in ((31, -58.5), (32, -58.5), (30, -58.5), (33, -58), (31, -57.5)) for w in (-29, -28.5, -30, -28)], 0))
+        aus.append((f"{t} tanken (vordere Spur) und zurück ins Haupthaus", t, [[(REIN, 14), (REIN, sued), (s, sued), (s, q), (-7.5, q), (-7.5, ende)] for s in (52, 51, 53, 50, 54, 49) for q in (-32, -31, -30, -29)], 0))
+    aus.append(("Müllwagen (10 m, wie ELW 2) zum Müllplatz", "ELW 2", [[(REIN, 14), (REIN, q), (s, q), (s, z), (62.5, z)] for q in (-31, -30) for s in (53, 52, 51, 50) for z in (-70.15, -70.4, -69.9)], 0))
+    return aus
+
+
+def _loese(w): return (w[0], w[1], *suche(w[1], w[2], w[3]))
+def loesungen(alle=None):
+    """Sucht für jede Fahrt eine freie Linie, auf allen Rechenkernen zugleich."""
+    with multiprocessing.Pool() as p: return p.map(_loese, wege() if alle is None else alle, 1)
 
 
 def tuer(a, b, g=0):
@@ -144,6 +166,15 @@ def alarmierung(ja):
     x, y, z = r.SIRENE; ja(y + 1.5 >= 26.6 and y + 3.0 <= 29.5 and x == (TURM[0] + TURM[1]) / 2, f"Sirene: Hörner auf {y + 1.5:.1f} bis {y + 3.0:.1f} m, hinter den offenen Bögen (26,6 bis 29,5 m)")
 
 
+def technik(ja):
+    """Übungshaus, Brandcontainer, Tankstelle, Solar, Ladepunkte."""
+    f = lambda n: next(r.flaeche(q) for q in r.R if q["name"] == n); ja(f("Übungsraum") >= 70 and f("Zielraum") >= 20, f"Übungshaus: Übungsraum {f('Übungsraum'):.0f} m² (mindestens 70), Zielraum {f('Zielraum'):.0f} m² (mindestens 20)")
+    a, b, c, d = r.STRECKE; l = (b - a) * (d - c) * r.STRECKE_EBENEN; ja(35 <= l <= 80, f"Orientierungsstrecke {l} m auf {r.STRECKE_EBENEN} Ebenen (üblich 35 bis 80 m)"); w = ("Konditionsraum", "Schleuse 1", "Übungsraum", "Schleuse 2", "Zielraum", "Vorbereitung und Nachbereitung", "Eingang Übungshaus"); ja(all(tuer(p, q) for p, q in zip(w, w[1:])), "Übungsablauf: " + " → ".join(w)); q = {n["name"]: n for n in r.R}["Übungsraum"]; ja(min(a - q["x0"], q["x1"] - b, c - q["z0"], q["z1"] - d) >= .99, "Rund um die Strecke mindestens 1 m Gang")
+    x0, x1, z0, z1 = r.BRAND; u = r.UEBUNG; ja(u[0] < x0 and x1 < u[1] and u[2] < z0 and z1 + 1 < u[3], f"Brandcontainer im Übungsfeld, {u[2] - HINTEN[3]:.0f} m Fahrweg bis zur hinteren Halle"); frei = (u[1] - u[0]) * (u[3] - u[2]) - (x1 - x0) * (z1 - z0 + 1) - 8 * 5 - 3 * 2.5; ja(frei >= 250, f"Übungsfeld ohne Container, Becken und Übungsfeuer: {frei:.0f} m² (mindestens 250)")
+    t, i = r.TANKDACH, r.TANKINSEL; ja(all(min(abs(z - i[2]), abs(z - i[3])) - 1.28 > .8 for z in r.TANKSPUR) and t[2] < r.TANKSPUR[1] - 1.5 and t[3] > r.TANKSPUR[0] + 1.5, f"Tankstelle: zwei Spuren unter Dach, lichte Höhe 4,9 m; zwischen Wagen und Insel {min(abs(r.TANKSPUR[0] - i[3]), abs(r.TANKSPUR[1] - i[2])) - 1.275:.1f} m")
+    ja(r.MODULE_ZAHL > 0, f"Solar: {r.MODULE_ZAHL} Module, {r.SOLAR_KWP:.0f} kWp, bei 850 kWh je kWp rund {r.SOLAR_KWP * .85:.0f} MWh im Jahr"); p = 2 * round((r.ALARMPLATZ[3] - r.ALARMPLATZ[2]) / 2.5) + round((r.ALARM_VORN[1] - r.ALARM_VORN[0]) / 2.5) + 48 + 1; ja(len(r.LADESAEULEN) >= 1, f"{2 * len(r.LADESAEULEN)} Ladepunkte; bei {p} Pkw-Stellplätzen braucht jeder dritte Leerrohre, also {math.ceil(p / 3)} (GEIG § 7)")
+
+
 def pruefen():
     fehler = []; ja = lambda ok, text: (print(("ok     " if ok else "FEHLER ") + text), ok or fehler.append(text))
     ja(len(r.VORN) == 12 == len(HAUPT_TORE), "12 Stellplätze an der Straße, jeder mit eigenem Tor"); ja(len(r.HINTEN_VORN) + len(r.HINTEN_REIHE2) == 20, "20 Stellplätze in der hinteren Halle, je zwei hintereinander"); ja(len(AB_TORE) == 10 == len(r.AB_ART), "10 Plätze für Abrollbehälter")
@@ -159,15 +190,15 @@ def pruefen():
             if a["g"] == c["g"] and min(a["x1"], c["x1"]) - max(a["x0"], c["x0"]) > .02 and min(a["z1"], c["z1"]) - max(a["z0"], c["z0"]) > .02: ja(False, f"{a['name']} und {c['name']} überlappen")
     ja(True, f"{len(r.R)} Räume ohne Überlappung") if not fehler else None
     s = r.flaechen("Schulungsraum"); ja(s > 90, f"Schulungsräume {s:.0f} m², bei 1,5 m² je Person {s / 1.5:.0f} Plätze"); a, b_, c, d = r.UEBUNG; ja((b_ - a) * (d - c) >= 500, f"Übungsfeld {(b_ - a):.0f} × {(d - c):.0f} m = {(b_ - a) * (d - c):.0f} m² (DIN 14092-1: 250 m²)")
-    mannschaft(ja); uebungsturm(ja); alarmierung(ja)
+    mannschaft(ja); uebungsturm(ja); alarmierung(ja); technik(ja)
     # Türen: jeder Raum muss vom Eingang oder aus einer Halle erreichbar sein
     netz = {}
     for g, x, z, w, _ in r.T:
         n = [r.raum_bei(g, x + (e if w == "z" else 0), z + (e if w == "x" else 0)) or ("außen" if g == 0 else "Turm oben") for e in (-.6, .6)]; n = [(g, q) for q in n]; netz.setdefault(n[0], set()).add(n[1]); netz.setdefault(n[1], set()).add(n[0])
     for q in ("Treppe West", "Treppe Ost", "Aufzug"): netz.setdefault((0, q), set()).add((1, q)); netz.setdefault((1, q), set()).add((0, q))
-    aussen = [(0, "Eingangshalle"), (0, "Fahrzeughalle"), (0, "Fahrzeughalle hinten"), (0, "Lager Rollcontainer und Material"), (0, "Waschhalle"), (0, "Fahrzeugwerkstatt"), (0, "Abrollbehälter"), (0, "Meisterbüro"), (0, "Schlauchpflege"), (0, "Gefahrstofflager"), (0, "Server, Funk und USV"), (0, "Alarmeingang")]; da, offen = set(aussen), list(aussen)
+    aussen = [(0, "Eingangshalle"), (0, "Fahrzeughalle"), (0, "Fahrzeughalle hinten"), (0, "Lager Rollcontainer und Material"), (0, "Waschhalle"), (0, "Fahrzeugwerkstatt"), (0, "Abrollbehälter"), (0, "Meisterbüro"), (0, "Schlauchpflege"), (0, "Gefahrstofflager"), (0, "Server, Funk und USV"), (0, "Alarmeingang"), (0, "Eingang Übungshaus")]; da, offen = set(aussen), list(aussen)
     while offen:
         for n in netz.get(offen.pop(), ()): n in da or (da.add(n), offen.append(n))
     fehlt = [q["name"] for q in r.R if (q["g"], q["name"]) not in da]; ja(not fehlt, "Jeder Raum hat eine Tür und ist erreichbar" if not fehlt else f"ohne Tür: {fehlt}")
-    for n, t, l, f, g in loesungen(): ja(l is not None and f <= .02, f"{n}: frei" if l is not None and f <= .02 else f"{n}: {g or f'{f:.1f} m im Übungsfeld'}")
+    for n, t, l, f, g in loesungen(wege() + wege_neu()): ja(l is not None and f <= .02, f"{n}: frei" if l is not None and f <= .02 else f"{n}: {g or f'{f:.1f} m im Übungsfeld'}")
     print(f"\n{len(fehler)} Fehler"); return 1 if fehler else 0
