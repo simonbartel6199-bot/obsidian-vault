@@ -396,7 +396,7 @@ FERN = [(A((15000, 23410), (15560, 23334)), 21, "#7fa3cc", "Autobahn A 32, Ende 
         (A((15560, 23334), (15600, 22980), (15700, 22500), (15850, 22000)), 8, "#ffc36a", "B 1 nach Norderhavn"), (A((15560, 23334), (15400, 24200), (15290, 25300), (15290, 26500), (15400, 27120), (15850, 27420), (16400, 27490), (16620, 27900)), 8, "#ffc36a", "Bundesstraße nach Süden, Lage an den Stadtplan angepasst"),
         (A((16891, 26787), (16429, 27443), (16400, 27490), (16202, 27640), (15900, 27800)), 6.5, "#ffe9a8", "Landstraße, mündet in die Speicherstraße"), (S["Am Hospital"]["p"], 6, "#f3ecd8", "Am Hospital 6 m"),
         (np.vstack([S["Bahnhofsvorplatz"]["p"][:2], [(16420, 26520)]]), 6.5, "#f3ecd8", "Bahnhofszufahrt, mündet in die Müllerstraße"), (A((16430, 26530), (16480, 26640), (16680, 26880), (16800, 26915)), 6.5, "#f3ecd8", "Verbindung Bahnhofsvorplatz – Landstraße"),
-        (A((15600, 22960), (15400, 22935)), 6, "#f3ecd8", "Zufahrt Versorgungsbetrieb"), (A((17590, 23322), (17500, 23232), (17385, 23140), (17310, 23000), (17256, 22928)), 5, "#f3ecd8", "Weg vom Nordertor zum Friedhof"),
+        (A((17590, 23322), (17500, 23232), (17385, 23140), (17310, 23000), (17256, 22928)), 5, "#f3ecd8", "Weg vom Nordertor zum Friedhof"),
         (A((16556, 25421), (16400, 25230), (16080, 24560), (15800, 23900), (15560, 23334)), 5.5, "#ffe9a8", "K 215 vom Bardautor zur B 1, Straße nach Langby")]
 def bogen(p0, p1, p2, p3, n=24): t = np.linspace(0, 1, n)[:, None]; return (1-t)**3*p0+3*(1-t)**2*t*p1+3*(1-t)*t*t*p2+t**3*p3
 TR = np.vstack([A((17099, 21445), (16532, 22390), (16249, 22484), (15980, 23000), (15800, 23700), (15640, 24400), (15520, 25500), (15501, 26653), (15501, 27000), (15560, 27300), (15800, 27650), (16202, 27964))])
@@ -430,11 +430,7 @@ for k in range(5): fl(re_(BHF+bh*(24+k*11)+bn*18, bn, 34, 3.2), P["papier"], "R-
 for k in range(8): kreis(BHF+bh*(14+k*10.5)-bn*42, 4, P["gruen"], "R-30 Linde", ' fill-opacity=".85"')
 fl(re_(BHF+bh*30-bn*22, bh, 6, 5), "#a65f3e", "R-30 Kiosk Petsch", P["kontur"], .4)
 HOT = [re_(BHF+bh*(24+k*27)-bn*59, bh, 24, 17) for k in range(3)]
-# --- Umland-Anlagen ---
-q = A(15277, 22934); fl(re_(q, O_, 250, 170), "#cfc9b8", "R-37 und R-60 Versorgungsbetrieb und Busdepot", P["grau2"], 1.2)
-for x, y, b_, t_, k in ((-80, -45, 60, 28, "Wasserwerk, Filterhalle"), (70, 45, 70, 30, "R-60 Busdepot"), (75, -50, 40, 24, "Fernwärme")): fl(re_(q+A(x, y), O_, b_, t_), "#8d8271", f"R-37 {k}", P["kontur"], .6)
-for x in (-90, -50): kreis(q+A(x, 35), 16, "#6f9fc0", "R-37 Klärwerk, Rundbecken", f' stroke="{P["kontur"]}" stroke-width="1"')
-fl(re_(q+A(0, 40), O_, 34, 40), "#b9b3a2", "R-37 Umspannwerk", P["kontur"], .6)
+# --- Umland-Anlagen (R-37 und R-60 stehen auf dem Blatt Norderhavn) ---
 FR = A((17185, 22520), (17275, 22500), (17303, 22740), (17345, 22935), (17200, 22935), (17060, 22915), (17165, 22760)); fl(FR, "#a9c48a", "R-36 Friedhof, Parkfriedhof von 1834", P["gruen"], 1.5)
 zug(A((17230, 22520), (17255, 22925)), "#eadfbf", 4, "R-36 Lindenallee"); zug(A((17170, 22765), (17300, 22745)), "#eadfbf", 4, "R-36 Lindenallee")
 for y in np.arange(22535, 22920, 17.):
@@ -618,7 +614,7 @@ for e in HAEUSER:
     kurz = e["name"].split(",")[0].replace(" mit Leitstelle", ""); eng = e["art"] in ("kaufmann", "speicher", "kai", "garten", "zeile")
     if eng and "n" in e: b_ = abs((e["haus"]-e["mitte"])@e["n"]).max(); a_ = wi(e["n"]); r_ = A(np.cos(np.radians(a_)), np.sin(np.radians(a_))); txt(e["mitte"]+A(-r_[1], r_[0])*1.2, kurz, min(5.2, 2*b_/len(kurz)*1.75), a_, fett=True)
     else: txt(e["mitte"]+A(0, 12 if e["art"] not in ("turm", "muehle") else 20), kurz, 9 if e["art"] in ("wehr", "schule", "amt", "gross", "hafen", "bahnhof", "hospital", "tor") else 8, fett=True)
-for q, s, g in ((MM+A(24, -20), "Markt", 13), (A(18079, 25903), "Marienkirche", 10), (tkc+tn*21, "St. Gertrud", 10), (nk+A(0, 26), "Nikolaikirche", 9), (sj+A(6, 24), "St. Jürgen", 10), (A(19010, 25890), "Yachthafen", 30), (A(19120, 24120), "Wissenschaftshafen", 22), (A(16268, 26312), "Kleingärten Am Wall", 12), (stc+A(-6, 125), "Wallstadion", 18), (A(17240, 22965), "Friedhof", 14), (q-A(0, 0), "", 1), (A(15277, 23040), "Versorgungsbetrieb und Busdepot", 15),
+for q, s, g in ((MM+A(24, -20), "Markt", 13), (A(18079, 25903), "Marienkirche", 10), (tkc+tn*21, "St. Gertrud", 10), (nk+A(0, 26), "Nikolaikirche", 9), (sj+A(6, 24), "St. Jürgen", 10), (A(19010, 25890), "Yachthafen", 30), (A(19120, 24120), "Wissenschaftshafen", 22), (A(16268, 26312), "Kleingärten Am Wall", 12), (stc+A(-6, 125), "Wallstadion", 18), (A(17240, 22965), "Friedhof", 14),
                 (A(15735, 25985), "Klinikum Reetum", 15), (FM.mean(0)+A(46, 6), "Fischmarkt", 9), (ds+A(-30, -56), "Lokschuppen", 11), (GSP.mean(0)+A(8, 24), "Güterschuppen", 10), (A(16399, 25972), "Nissentor", 11), (A(17405, 26950), "Boysentor", 11), (A(17600, 23312), "Nordertor", 11), (A(19075, 25172), "Kaipforte (abgegangen)", 8), (HHF.mean(0), "Hühnerhof", 8), (GMS.mean(0), "Sportplatz", 8), (A(17925, 23410), "Fähranleger", 11), (A(18915, 24290), "Hochschule für Ozeanografie", 9)):
     if s: txt(q, s, g, fett=True)
 for q, s in ((A(17330, 23900), "NORDHÖRN"), (A(16960, 25830), "MÜHLENVIERTEL"), (A(17830, 26180), "MARKTVIERTEL"), (A(17790, 24640), "SPEICHERVIERTEL"), (A(18640, 24880), "KAIVIERTEL")): w(f'<text x="{q[0]}" y="{q[1]}" font-size="78" letter-spacing="10" text-anchor="middle" fill="{P["fachwerk"]}" fill-opacity=".34" font-weight="bold">{s}</text>')

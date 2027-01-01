@@ -576,7 +576,6 @@
 <path d="M16399.0,26014.0 L16079.0,26062.0 L15640.0,26090.0 L15290.0,26120.0" fill="none" stroke="#2a2622" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M16636.0,26552.0 L16470.0,26552.0 L16420.0,26520.0" fill="none" stroke="#2a2622" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M16430.0,26530.0 L16480.0,26640.0 L16680.0,26880.0 L16800.0,26915.0" fill="none" stroke="#2a2622" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M15600.0,22960.0 L15400.0,22935.0" fill="none" stroke="#2a2622" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M17590.0,23322.0 L17500.0,23232.0 L17385.0,23140.0 L17310.0,23000.0 L17256.0,22928.0" fill="none" stroke="#2a2622" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M16556.0,25421.0 L16400.0,25230.0 L16080.0,24560.0 L15800.0,23900.0 L15560.0,23334.0" fill="none" stroke="#2a2622" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round"/>
 <!-- Autobahn A 32, Ende bei Reetum --><path d="M15000.0,23410.0 L15560.0,23334.0" fill="none" stroke="#7fa3cc" stroke-width="21" stroke-linejoin="round" stroke-linecap="round"/>
@@ -587,7 +586,6 @@
 <!-- Am Hospital 6 m --><path d="M16399.0,26014.0 L16079.0,26062.0 L15640.0,26090.0 L15290.0,26120.0" fill="none" stroke="#f3ecd8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <!-- Bahnhofszufahrt, mündet in die Müllerstraße --><path d="M16636.0,26552.0 L16470.0,26552.0 L16420.0,26520.0" fill="none" stroke="#f3ecd8" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round"/>
 <!-- Verbindung Bahnhofsvorplatz – Landstraße --><path d="M16430.0,26530.0 L16480.0,26640.0 L16680.0,26880.0 L16800.0,26915.0" fill="none" stroke="#f3ecd8" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round"/>
-<!-- Zufahrt Versorgungsbetrieb --><path d="M15600.0,22960.0 L15400.0,22935.0" fill="none" stroke="#f3ecd8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <!-- Weg vom Nordertor zum Friedhof --><path d="M17590.0,23322.0 L17500.0,23232.0 L17385.0,23140.0 L17310.0,23000.0 L17256.0,22928.0" fill="none" stroke="#f3ecd8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <!-- K 215 vom Bardautor zur B 1, Straße nach Langby --><path d="M16556.0,25421.0 L16400.0,25230.0 L16080.0,24560.0 L15800.0,23900.0 L15560.0,23334.0" fill="none" stroke="#ffe9a8" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
 <!-- Mittelstreifen A 32 --><path d="M15000.0,23410.0 L15560.0,23334.0" fill="none" stroke="#f4f1ea" stroke-width="1.5" stroke-linejoin="round"/>
@@ -654,13 +652,6 @@
 <!-- R-30 Linde --><circle cx="16353.9" cy="26456.0" r="4.0" fill="#5f8a4a" fill-opacity=".85"/>
 <!-- R-30 Linde --><circle cx="16362.2" cy="26449.6" r="4.0" fill="#5f8a4a" fill-opacity=".85"/>
 <!-- R-30 Kiosk Petsch --><path d="M16332.5,26500.5 L16327.7,26504.1 L16324.7,26500.2 L16329.4,26496.5 Z" fill="#a65f3e" stroke="#2a2622" stroke-width="0.4"/>
-<!-- R-37 und R-60 Versorgungsbetrieb und Busdepot --><path d="M15402.0,23019.0 L15152.0,23019.0 L15152.0,22849.0 L15402.0,22849.0 Z" fill="#cfc9b8" stroke="#7a766a" stroke-width="1.2"/>
-<!-- R-37 Wasserwerk, Filterhalle --><path d="M15227.0,22903.0 L15167.0,22903.0 L15167.0,22875.0 L15227.0,22875.0 Z" fill="#8d8271" stroke="#2a2622" stroke-width="0.6"/>
-<!-- R-37 R-60 Busdepot --><path d="M15382.0,22994.0 L15312.0,22994.0 L15312.0,22964.0 L15382.0,22964.0 Z" fill="#8d8271" stroke="#2a2622" stroke-width="0.6"/>
-<!-- R-37 Fernwärme --><path d="M15372.0,22896.0 L15332.0,22896.0 L15332.0,22872.0 L15372.0,22872.0 Z" fill="#8d8271" stroke="#2a2622" stroke-width="0.6"/>
-<!-- R-37 Klärwerk, Rundbecken --><circle cx="15187.0" cy="22969.0" r="16.0" fill="#6f9fc0" stroke="#2a2622" stroke-width="1"/>
-<!-- R-37 Klärwerk, Rundbecken --><circle cx="15227.0" cy="22969.0" r="16.0" fill="#6f9fc0" stroke="#2a2622" stroke-width="1"/>
-<!-- R-37 Umspannwerk --><path d="M15294.0,22994.0 L15260.0,22994.0 L15260.0,22954.0 L15294.0,22954.0 Z" fill="#b9b3a2" stroke="#2a2622" stroke-width="0.6"/>
 <!-- R-36 Friedhof, Parkfriedhof von 1834 --><path d="M17185.0,22520.0 L17275.0,22500.0 L17303.0,22740.0 L17345.0,22935.0 L17200.0,22935.0 L17060.0,22915.0 L17165.0,22760.0 Z" fill="#a9c48a" stroke="#5f8a4a" stroke-width="1.5"/>
 <!-- R-36 Lindenallee --><path d="M17230.0,22520.0 L17255.0,22925.0" fill="none" stroke="#eadfbf" stroke-width="4" stroke-linejoin="round"/>
 <!-- R-36 Lindenallee --><path d="M17170.0,22765.0 L17300.0,22745.0" fill="none" stroke="#eadfbf" stroke-width="4" stroke-linejoin="round"/>
@@ -22377,7 +22368,6 @@
 <text x="16268.0" y="26312.0" font-size="12" text-anchor="middle" fill="#2a2622" stroke="#f4f1ea" stroke-width="2.64" paint-order="stroke" stroke-linejoin="round" font-weight="bold">Kleingärten Am Wall</text>
 <text x="17079.0" y="27195.0" font-size="18" text-anchor="middle" fill="#2a2622" stroke="#f4f1ea" stroke-width="3.96" paint-order="stroke" stroke-linejoin="round" font-weight="bold">Wallstadion</text>
 <text x="17240.0" y="22965.0" font-size="14" text-anchor="middle" fill="#2a2622" stroke="#f4f1ea" stroke-width="3.08" paint-order="stroke" stroke-linejoin="round" font-weight="bold">Friedhof</text>
-<text x="15277.0" y="23040.0" font-size="15" text-anchor="middle" fill="#2a2622" stroke="#f4f1ea" stroke-width="3.30" paint-order="stroke" stroke-linejoin="round" font-weight="bold">Versorgungsbetrieb und Busdepot</text>
 <text x="15735.0" y="25985.0" font-size="15" text-anchor="middle" fill="#2a2622" stroke="#f4f1ea" stroke-width="3.30" paint-order="stroke" stroke-linejoin="round" font-weight="bold">Klinikum Reetum</text>
 <text x="18946.0" y="25391.0" font-size="9" text-anchor="middle" fill="#2a2622" stroke="#f4f1ea" stroke-width="1.98" paint-order="stroke" stroke-linejoin="round" font-weight="bold">Fischmarkt</text>
 <text x="16002.0" y="26599.4" font-size="11" text-anchor="middle" fill="#2a2622" stroke="#f4f1ea" stroke-width="2.42" paint-order="stroke" stroke-linejoin="round" font-weight="bold">Lokschuppen</text>
