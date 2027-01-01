@@ -71,32 +71,6 @@
 <polyline points="25.25,1 25.25,12.6" fill="none" stroke="#fff" stroke-width=".14"/>
 <polyline points="29.75,1 29.75,12.6" fill="none" stroke="#fff" stroke-width=".14"/>
 <polyline points="-30,12.8 30,12.8" fill="none" stroke="#d9a514" stroke-width=".3"/>
-<polyline points="-62,-94.5 -62,-89" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-59.5,-94.5 -59.5,-89" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-57,-94.5 -57,-89" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-54.5,-94.5 -54.5,-89" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-52,-94.5 -52,-89" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-49.5,-94.5 -49.5,-89" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-47,-94.5 -47,-89" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-44.5,-94.5 -44.5,-89" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-42,-94.5 -42,-89" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-39.5,-94.5 -39.5,-89" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-37,-94.5 -37,-89" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-34.5,-94.5 -34.5,-89" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-32,-94.5 -32,-89" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-62,-82 -62,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-59.5,-82 -59.5,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-57,-82 -57,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-54.5,-82 -54.5,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-52,-82 -52,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-49.5,-82 -49.5,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-47,-82 -47,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-44.5,-82 -44.5,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-42,-82 -42,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-39.5,-82 -39.5,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-37,-82 -37,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-34.5,-82 -34.5,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
-<polyline points="-32,-82 -32,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
 <polyline points="32,-94.5 32,-89" fill="none" stroke="#fff" stroke-width=".12"/>
 <polyline points="34.5,-94.5 34.5,-89" fill="none" stroke="#fff" stroke-width=".12"/>
 <polyline points="37,-94.5 37,-89" fill="none" stroke="#fff" stroke-width=".12"/>
@@ -123,6 +97,23 @@
 <polyline points="57,-82 57,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
 <polyline points="59.5,-82 59.5,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
 <polyline points="62,-82 62,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-62,-82 -62,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-59.5,-82 -59.5,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-57,-82 -57,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-54.5,-82 -54.5,-76.5" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-62,-96.6 -62,-91.1" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-59.5,-96.6 -59.5,-91.1" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-57,-96.6 -57,-91.1" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-54.5,-96.6 -54.5,-91.1" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-52,-96.6 -52,-91.1" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-49.5,-96.6 -49.5,-91.1" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-47,-96.6 -47,-91.1" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-44.5,-96.6 -44.5,-91.1" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-42,-96.6 -42,-91.1" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-39.5,-96.6 -39.5,-91.1" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-37,-96.6 -37,-91.1" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-34.5,-96.6 -34.5,-91.1" fill="none" stroke="#fff" stroke-width=".12"/>
+<polyline points="-32,-96.6 -32,-91.1" fill="none" stroke="#fff" stroke-width=".12"/>
 <polyline points="-65.8,-75 -65.8,-97.7 -26,-97.7" fill="none" stroke="#7a4a3a" stroke-width=".45"/>
 <polyline points="81,13.6 75.3,13.6 75.3,1.6" fill="none" stroke="#7a4a3a" stroke-width=".45"/>
 <polyline points="87,13.6 93.3,13.6" fill="none" stroke="#7a4a3a" stroke-width=".45"/>
@@ -211,12 +202,12 @@
 <circle cx="56.6" cy="-37.2" r=".45" fill="#555"/>
 <circle cx="56.6" cy="-38.5" r=".45" fill="#555"/>
 <circle cx="56.6" cy="-39.8" r=".45" fill="#555"/>
+<rect x="-51.35" y="-84.55" width="0.6" height="0.6" fill="#2f72b8"/>
+<rect x="-45.45" y="-84.55" width="0.6" height="0.6" fill="#2f72b8"/>
+<rect x="-39.55" y="-84.55" width="0.6" height="0.6" fill="#2f72b8"/>
+<rect x="-33.65" y="-84.55" width="0.6" height="0.6" fill="#2f72b8"/>
 <rect x="-59.8" y="-76.4" width="0.6" height="0.6" fill="#2f72b8"/>
-<rect x="-54.8" y="-76.4" width="0.6" height="0.6" fill="#2f72b8"/>
-<rect x="-49.8" y="-76.4" width="0.6" height="0.6" fill="#2f72b8"/>
-<rect x="-44.8" y="-76.4" width="0.6" height="0.6" fill="#2f72b8"/>
-<rect x="-39.8" y="-76.4" width="0.6" height="0.6" fill="#2f72b8"/>
-<rect x="-34.8" y="-76.4" width="0.6" height="0.6" fill="#2f72b8"/>
+<rect x="-59.8" y="-97.25" width="0.6" height="0.6" fill="#2f72b8"/>
 <circle cx="-57.9" cy="30.1" r=".8" fill="#222"/><circle cx="-57.9" cy="30.1" r=".42" fill="#e0281c"/>
 <circle cx="62.9" cy="16.9" r=".8" fill="#222"/><circle cx="62.9" cy="16.9" r=".42" fill="#e0281c"/>
 <circle cx="-68.4" cy="-61" r=".8" fill="#222"/><circle cx="-68.4" cy="-61" r=".42" fill="#e0281c"/>
@@ -224,6 +215,7 @@
 <rect x="-64.7" y="-66.7" width="12.4" height="66.2" fill="#6fa48d" stroke="#3d6a57" stroke-width=".12"/><rect x="-63.9" y="-65.9" width="10.8" height="64.6" fill="#56606e"/><polyline points="-64,-66 -62,-64" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="-53,-66 -55,-64" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="-64,-1.2 -62,-3.2" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="-53,-1.2 -55,-3.2" fill="none" stroke="#39414c" stroke-width=".14"/><rect x="-62" y="-64" width="7" height="60.8" fill="#6fa48d" stroke="#3d6a57" stroke-width=".12"/><rect x="-59.69" y="-61.69" width="2.38" height="56.18" fill="#c5dde6" stroke="#3d6a57" stroke-width=".12"/>
 <rect x="58.3" y="-66.7" width="16.4" height="66.2" fill="#6fa48d" stroke="#3d6a57" stroke-width=".12"/><rect x="59.1" y="-65.9" width="14.8" height="64.6" fill="#56606e"/><polyline points="59,-66 61,-64" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="74,-66 72,-64" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="59,-1.2 61,-3.2" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="74,-1.2 72,-3.2" fill="none" stroke="#39414c" stroke-width=".14"/><rect x="61" y="-64" width="11" height="60.8" fill="#6fa48d" stroke="#3d6a57" stroke-width=".12"/><rect x="64.63" y="-60.37" width="3.74" height="53.54" fill="#c5dde6" stroke="#3d6a57" stroke-width=".12"/>
 <rect x="-26.7" y="-95.6" width="53.4" height="30.3" fill="#6fa48d" stroke="#3d6a57" stroke-width=".12"/><rect x="-25.9" y="-94.8" width="51.8" height="28.7" fill="#56606e"/><polyline points="-26,-94.9 -24,-92.9" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="26,-94.9 24,-92.9" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="-26,-66 -24,-68" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="26,-66 24,-68" fill="none" stroke="#39414c" stroke-width=".14"/><rect x="-24" y="-92.9" width="48" height="24.9" fill="#6fa48d" stroke="#3d6a57" stroke-width=".12"/><rect x="-15.78" y="-84.68" width="31.57" height="8.47" fill="#c5dde6" stroke="#3d6a57" stroke-width=".12"/>
+<rect x="-55.1" y="-85.6" width="25.8" height="11.1" fill="#6fa48d" stroke="#3d6a57" stroke-width=".12"/><rect x="-54.3" y="-84.8" width="24.2" height="9.5" fill="#56606e"/><polyline points="-54.4,-84.9 -52.9,-83.4" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="-30,-84.9 -31.5,-83.4" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="-54.4,-75.2 -52.9,-76.7" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="-30,-75.2 -31.5,-76.7" fill="none" stroke="#39414c" stroke-width=".14"/><rect x="-52.9" y="-83.4" width="21.4" height="6.7" fill="#6fa48d" stroke="#3d6a57" stroke-width=".12"/>
 <rect x="65.8" y="-91.2" width="26.4" height="15.4" fill="#6fa48d" stroke="#3d6a57" stroke-width=".12"/><rect x="66.6" y="-90.4" width="24.8" height="13.8" fill="#56606e"/><polyline points="66.5,-90.5 68.2,-88.8" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="91.5,-90.5 89.8,-88.8" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="66.5,-76.5 68.2,-78.2" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="91.5,-76.5 89.8,-78.2" fill="none" stroke="#39414c" stroke-width=".14"/><rect x="68.2" y="-88.8" width="21.6" height="10.6" fill="#6fa48d" stroke="#3d6a57" stroke-width=".12"/>
 <rect x="-53" y="-2" width="12" height="1.1" fill="#e6d8ba" stroke="#8c7d5c" stroke-width=".12"/>
 <rect x="-30.7" y="-19.9" width="61.4" height="20.6" fill="#6fa48d" stroke="#3d6a57" stroke-width=".12"/><rect x="-29.9" y="-19.1" width="59.8" height="19" fill="#56606e"/><polyline points="-30,-19.2 -27.8,-17" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="30,-19.2 27.8,-17" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="-30,0 -27.8,-2.2" fill="none" stroke="#39414c" stroke-width=".14"/><polyline points="30,0 27.8,-2.2" fill="none" stroke="#39414c" stroke-width=".14"/><rect x="-27.8" y="-17" width="55.6" height="14.8" fill="#6fa48d" stroke="#3d6a57" stroke-width=".12"/>
@@ -276,47 +268,43 @@
 <circle cx="5" cy="-38.6" r=".35" fill="#333"/>
 <circle cx="-30" cy="-70" r=".35" fill="#333"/>
 <circle cx="30" cy="-70" r=".35" fill="#333"/>
-<polygon points="-59.12,-93.85 -57.38,-93.85 -57.38,-89.6 -59.12,-89.6" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="-56.62,-93.85 -54.88,-93.85 -54.88,-89.6 -56.62,-89.6" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="-54.12,-93.85 -52.38,-93.85 -52.38,-89.6 -54.12,-89.6" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="-36.62,-93.85 -34.88,-93.85 -34.88,-89.6 -36.62,-89.6" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="-34.12,-93.85 -32.38,-93.85 -32.38,-89.6 -34.12,-89.6" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="-59.88,-77.15 -61.62,-77.15 -61.62,-81.4 -59.88,-81.4" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="-57.38,-77.15 -59.12,-77.15 -59.12,-81.4 -57.38,-81.4" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="-52.38,-77.15 -54.12,-77.15 -54.12,-81.4 -52.38,-81.4" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="34.88,-93.85 36.62,-93.85 36.62,-89.6 34.88,-89.6" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
 <polygon points="37.38,-93.85 39.12,-93.85 39.12,-89.6 37.38,-89.6" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
 <polygon points="39.88,-93.85 41.62,-93.85 41.62,-89.6 39.88,-89.6" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="44.88,-93.85 46.62,-93.85 46.62,-89.6 44.88,-89.6" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="47.38,-93.85 49.12,-93.85 49.12,-89.6 47.38,-89.6" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="49.88,-93.85 51.62,-93.85 51.62,-89.6 49.88,-89.6" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="52.38,-93.85 54.12,-93.85 54.12,-89.6 52.38,-89.6" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="39.12,-77.15 37.38,-77.15 37.38,-81.4 39.12,-81.4" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="57.38,-93.85 59.12,-93.85 59.12,-89.6 57.38,-89.6" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="59.88,-93.85 61.62,-93.85 61.62,-89.6 59.88,-89.6" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="34.12,-77.15 32.38,-77.15 32.38,-81.4 34.12,-81.4" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="36.62,-77.15 34.88,-77.15 34.88,-81.4 36.62,-81.4" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
 <polygon points="41.62,-77.15 39.88,-77.15 39.88,-81.4 41.62,-81.4" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
 <polygon points="44.12,-77.15 42.38,-77.15 42.38,-81.4 44.12,-81.4" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="46.62,-77.15 44.88,-77.15 44.88,-81.4 46.62,-81.4" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="51.62,-77.15 49.88,-77.15 49.88,-81.4 51.62,-81.4" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="56.62,-77.15 54.88,-77.15 54.88,-81.4 56.62,-81.4" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="80.35,-55.62 80.35,-53.88 76.1,-53.88 76.1,-55.62" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="61.62,-77.15 59.88,-77.15 59.88,-81.4 61.62,-81.4" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="-57.38,-77.15 -59.12,-77.15 -59.12,-81.4 -57.38,-81.4" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="-54.88,-77.15 -56.62,-77.15 -56.62,-81.4 -54.88,-81.4" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="-59.12,-95.95 -57.38,-95.95 -57.38,-91.7 -59.12,-91.7" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="-56.62,-95.95 -54.88,-95.95 -54.88,-91.7 -56.62,-91.7" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="-54.12,-95.95 -52.38,-95.95 -52.38,-91.7 -54.12,-91.7" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="-51.62,-95.95 -49.88,-95.95 -49.88,-91.7 -51.62,-91.7" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="-36.62,-95.95 -34.88,-95.95 -34.88,-91.7 -36.62,-91.7" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="-34.12,-95.95 -32.38,-95.95 -32.38,-91.7 -34.12,-91.7" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="80.35,-58.12 80.35,-56.38 76.1,-56.38 76.1,-58.12" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
 <polygon points="80.35,-45.62 80.35,-43.88 76.1,-43.88 76.1,-45.62" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
 <polygon points="80.35,-40.62 80.35,-38.88 76.1,-38.88 76.1,-40.62" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="80.35,-33.12 80.35,-31.38 76.1,-31.38 76.1,-33.12" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="80.35,-35.62 80.35,-33.88 76.1,-33.88 76.1,-35.62" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="80.35,-25.62 80.35,-23.88 76.1,-23.88 76.1,-25.62" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="80.35,-20.62 80.35,-18.88 76.1,-18.88 76.1,-20.62" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
 <polygon points="80.35,-13.12 80.35,-11.38 76.1,-11.38 76.1,-13.12" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="87.65,-56.38 87.65,-58.12 91.9,-58.12 91.9,-56.38" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="87.65,-51.38 87.65,-53.12 91.9,-53.12 91.9,-51.38" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="87.65,-43.88 87.65,-45.62 91.9,-45.62 91.9,-43.88" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="87.65,-33.88 87.65,-35.62 91.9,-35.62 91.9,-33.88" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="87.65,-26.38 87.65,-28.12 91.9,-28.12 91.9,-26.38" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="87.65,-8.88 87.65,-10.62 91.9,-10.62 91.9,-8.88" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="80.35,6.88 80.35,8.62 76.1,8.62 76.1,6.88" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="87.65,-36.38 87.65,-38.12 91.9,-38.12 91.9,-36.38" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="87.65,-31.38 87.65,-33.12 91.9,-33.12 91.9,-31.38" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="87.65,-23.88 87.65,-25.62 91.9,-25.62 91.9,-23.88" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="87.65,-13.88 87.65,-15.62 91.9,-15.62 91.9,-13.88" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
 <polygon points="87.65,-6.38 87.65,-8.12 91.9,-8.12 91.9,-6.38" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="87.65,-3.88 87.65,-5.62 91.9,-5.62 91.9,-3.88" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="87.65,-1.38 87.65,-3.12 91.9,-3.12 91.9,-1.37" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="87.65,1.12 87.65,-0.63 91.9,-0.62 91.9,1.13" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="87.65,6.12 87.65,4.38 91.9,4.38 91.9,6.12" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="54.12,10.35 52.38,10.35 52.38,6.1 54.12,6.1" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="56.62,10.35 54.88,10.35 54.88,6.1 56.62,6.1" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
 <polygon points="59.12,10.35 57.38,10.35 57.38,6.1 59.12,6.1" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="61.62,10.35 59.88,10.35 59.88,6.1 61.62,6.1" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
 <polygon points="64.12,10.35 62.38,10.35 62.38,6.1 64.12,6.1" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="66.62,10.35 64.88,10.35 64.88,6.1 66.62,6.1" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="71.62,10.35 69.88,10.35 69.88,6.1 71.62,6.1" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
-<polygon points="74.12,10.35 72.38,10.35 72.38,6.1 74.12,6.1" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
+<polygon points="69.12,10.35 67.38,10.35 67.38,6.1 69.12,6.1" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
 <polygon points="64.4,21.18 64.4,19.43 68.65,19.43 68.65,21.18" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
 <polygon points="-58.9,25.82 -58.9,27.57 -63.15,27.57 -63.15,25.82" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
 <polygon points="70.4,21.18 70.4,19.43 74.65,19.43 74.65,21.18" fill="#aab4bd" stroke="#5f6a73" stroke-width=".05"/>
@@ -381,14 +369,14 @@
 <polygon points="-60.8,-52.85 -60.8,-55.35 -54.9,-55.35 -54.9,-52.85" fill="#d9c48f" stroke="#7c6420" stroke-width=".09" stroke-dasharray=".5 .3"/>
 <polygon points="-61.8,-57.35 -61.8,-59.85 -54.9,-59.85 -54.9,-57.35" fill="#d9c48f" stroke="#7c6420" stroke-width=".09" stroke-dasharray=".5 .3"/>
 <polygon points="-61.8,-61.85 -61.8,-64.35 -54.9,-64.35 -54.9,-61.85" fill="#d9c48f" stroke="#7c6420" stroke-width=".09" stroke-dasharray=".5 .3"/>
-<polygon points="-32.31,-76.75 -34.19,-76.75 -34.19,-81.22 -32.31,-81.22" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09"/><polygon points="-32.52,-80.42 -33.98,-80.42 -33.98,-80.97 -32.52,-80.97" fill="#50606b"/>
-<polygon points="-34.84,-76.75 -36.66,-76.75 -36.66,-81.01 -34.84,-81.01" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09"/><polygon points="-35.05,-80.21 -36.45,-80.21 -36.45,-80.76 -35.05,-80.76" fill="#50606b"/>
-<polygon points="-37.29,-76.75 -39.21,-76.75 -39.21,-82.12 -37.29,-82.12" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09"/><polygon points="-37.49,-81.32 -39.01,-81.32 -39.01,-81.87 -37.49,-81.87" fill="#50606b"/>
-<polygon points="-39.78,-76.75 -41.72,-76.75 -41.72,-81.65 -39.78,-81.65" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09"/><polygon points="-39.98,-80.85 -41.52,-80.85 -41.52,-81.4 -39.98,-81.4" fill="#50606b"/>
-<polygon points="-42.23,-76.75 -44.27,-76.75 -44.27,-82.74 -42.23,-82.74" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09"/><polygon points="-42.43,-81.94 -44.07,-81.94 -44.07,-82.49 -42.43,-82.49" fill="#50606b"/>
-<polygon points="-44.73,-76.75 -46.77,-76.75 -46.77,-82.74 -44.73,-82.74" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09"/><polygon points="-44.93,-81.94 -46.57,-81.94 -46.57,-82.49 -44.93,-82.49" fill="#50606b"/>
-<polygon points="-47.24,-76.75 -49.26,-76.75 -49.26,-84.12 -47.24,-84.12" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09"/><polygon points="-47.44,-83.32 -49.06,-83.32 -49.06,-83.87 -47.44,-83.87" fill="#50606b"/>
-<polygon points="-49.8,-76.75 -51.7,-76.75 -51.7,-81.15 -49.8,-81.15" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09"/>
+<polygon points="-33.03,-80.87 -31.16,-80.87 -31.16,-76.4 -33.03,-76.4" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09" stroke-dasharray=".5 .3"/><polygon points="-32.83,-77.2 -31.36,-77.2 -31.36,-76.65 -32.83,-76.65" fill="#50606b"/>
+<polygon points="-35.5,-80.66 -33.69,-80.66 -33.69,-76.4 -35.5,-76.4" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09" stroke-dasharray=".5 .3"/><polygon points="-35.3,-77.2 -33.89,-77.2 -33.89,-76.65 -35.3,-76.65" fill="#50606b"/>
+<polygon points="-38.96,-81.77 -37.04,-81.77 -37.04,-76.4 -38.96,-76.4" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09" stroke-dasharray=".5 .3"/><polygon points="-38.76,-77.2 -37.24,-77.2 -37.24,-76.65 -38.76,-76.65" fill="#50606b"/>
+<polygon points="-41.47,-81.3 -39.53,-81.3 -39.53,-76.4 -41.47,-76.4" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09" stroke-dasharray=".5 .3"/><polygon points="-41.27,-77.2 -39.73,-77.2 -39.73,-76.65 -41.27,-76.65" fill="#50606b"/>
+<polygon points="-44.92,-82.39 -42.88,-82.39 -42.88,-76.4 -44.92,-76.4" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09" stroke-dasharray=".5 .3"/><polygon points="-44.72,-77.2 -43.08,-77.2 -43.08,-76.65 -44.72,-76.65" fill="#50606b"/>
+<polygon points="-47.42,-82.39 -45.38,-82.39 -45.38,-76.4 -47.42,-76.4" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09" stroke-dasharray=".5 .3"/><polygon points="-47.22,-77.2 -45.58,-77.2 -45.58,-76.65 -47.22,-76.65" fill="#50606b"/>
+<polygon points="-50.81,-83.77 -48.79,-83.77 -48.79,-76.4 -50.81,-76.4" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09" stroke-dasharray=".5 .3"/><polygon points="-50.61,-77.2 -48.99,-77.2 -48.99,-76.65 -50.61,-76.65" fill="#50606b"/>
+<polygon points="-53.25,-80.8 -51.35,-80.8 -51.35,-76.4 -53.25,-76.4" fill="#e8b9b2" stroke="#b3261e" stroke-width=".09" stroke-dasharray=".5 .3"/>
 </g>
 <text x="-27.15" y="-5.5" font-size="1" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.28" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -27.15 -5.5)">LF 20 KatS</text>
 <text x="-22.15" y="-5.6" font-size="1" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.28" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -22.15 -5.6)">RW-L</text>
@@ -422,14 +410,14 @@
 <text x="17.85" y="-84.21" font-size="0.89" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.25" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 17.85 -84.21)">GW-Höhenrettung</text>
 <text x="22.85" y="-71.4" font-size="1" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.28" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 22.85 -71.4)">GW-L2 Ziegler</text>
 <text x="22.85" y="-84.4" font-size="1" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.28" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 22.85 -84.4)">GW-HFS</text>
-<text x="-32.95" y="-78.98" font-size="0.57" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.16" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -32.95 -78.98)">KdoW Explorer</text>
-<text x="-35.45" y="-78.88" font-size="0.79" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.22" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -35.45 -78.88)">KdoW ID.3</text>
-<text x="-37.95" y="-79.44" font-size="0.8" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.22" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -37.95 -79.44)">KdoW Ranger</text>
-<text x="-40.45" y="-79.2" font-size="0.58" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.16" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -40.45 -79.2)">KdoW Grenadier</text>
-<text x="-42.95" y="-79.75" font-size="0.8" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.22" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -42.95 -79.75)">MZF</text>
-<text x="-45.45" y="-79.75" font-size="0.77" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.21" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -45.45 -79.75)">ELW 1 Gelände</text>
-<text x="-47.95" y="-80.44" font-size="0.8" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.22" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -47.95 -80.44)">ELW UG-ÖEL</text>
-<text x="-50.45" y="-78.95" font-size="0.61" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.17" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -50.45 -78.95)">FwA-Notstrom</text>
+<text x="-31.8" y="-78.64" font-size="0.57" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.16" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -31.8 -78.64)">KdoW Explorer</text>
+<text x="-34.3" y="-78.53" font-size="0.79" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.22" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -34.3 -78.53)">KdoW ID.3</text>
+<text x="-37.7" y="-79.09" font-size="0.8" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.22" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -37.7 -79.09)">KdoW Ranger</text>
+<text x="-40.2" y="-78.85" font-size="0.58" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.16" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -40.2 -78.85)">KdoW Grenadier</text>
+<text x="-43.6" y="-79.4" font-size="0.8" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.22" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -43.6 -79.4)">MZF</text>
+<text x="-46.1" y="-79.4" font-size="0.77" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.21" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -46.1 -79.4)">ELW 1 Gelände</text>
+<text x="-49.5" y="-80.09" font-size="0.8" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.22" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -49.5 -80.09)">ELW UG-ÖEL</text>
+<text x="-52" y="-78.6" font-size="0.61" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.17" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -52 -78.6)">FwA-Notstrom</text>
 <text x="-58.35" y="-22.3" font-size="0.85" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.24" stroke-linejoin="round" paint-order="stroke">AB-Mulde</text>
 <text x="-58.35" y="-26.8" font-size="0.85" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.24" stroke-linejoin="round" paint-order="stroke">AB-Hochwasser</text>
 <text x="-58.35" y="-31.3" font-size="0.85" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.24" stroke-linejoin="round" paint-order="stroke">AB-Dekon</text>
@@ -458,8 +446,8 @@
 <text x="67" y="-69.7" font-size="1.3" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.36" stroke-linejoin="round" paint-order="stroke">Müllplatz</text>
 <text x="-57" y="-70.6" font-size="1.5" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.42" stroke-linejoin="round" paint-order="stroke">Zweite Ausfahrt</text>
 <text x="-73.5" y="-34" font-size="1.8" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.5" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 -73.5 -34)">Seitenstraße</text>
-<text x="-47" y="-74.3" font-size="1.2" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.34" stroke-linejoin="round" paint-order="stroke">Kommandowagen und Fahrzeuge draußen</text>
-<text x="-47" y="-91.4" font-size="1.6" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.45" stroke-linejoin="round" paint-order="stroke">Parkplätze</text>
+<text x="-42.2" y="-73.2" font-size="1.5" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.42" stroke-linejoin="round" paint-order="stroke">Unterstand</text>
+<text x="-47" y="-93.4" font-size="1.6" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.45" stroke-linejoin="round" paint-order="stroke">Parkplätze</text>
 <text x="47" y="-79" font-size="1.6" text-anchor="middle" fill="#2b2724" font-weight="700" stroke="#fff" stroke-width="0.45" stroke-linejoin="round" paint-order="stroke">Parkplätze</text>
 <polyline points="-64,-103.5 74,-103.5" fill="none" stroke="#5d554c" stroke-width="0.13"/><polyline points="-64.45,-102.6 -63.55,-104.4" fill="none" stroke="#5d554c" stroke-width="0.16"/><polyline points="73.55,-102.6 74.45,-104.4" fill="none" stroke="#5d554c" stroke-width="0.16"/><text x="5" y="-104.22" font-size="1.8" text-anchor="middle" fill="#5d554c">138 m</text>
 <polyline points="-66,-107.5 93.5,-107.5" fill="none" stroke="#5d554c" stroke-width="0.13"/><polyline points="-66.45,-106.6 -65.55,-108.4" fill="none" stroke="#5d554c" stroke-width="0.16"/><polyline points="93.05,-106.6 93.95,-108.4" fill="none" stroke="#5d554c" stroke-width="0.16"/><text x="13.75" y="-108.22" font-size="1.8" text-anchor="middle" fill="#5d554c">Grundstück 159,5 m</text>

@@ -202,7 +202,7 @@ def technik():
     with gruppe("Umgebung"):
         [setze("Schachtdeckel", x, 0, z) for x, z in r.ABSCHEIDER]; x = RECHTS[0] - .35
         for _, z in r.RECHTS_TORE[2:]: kasten("stahl_grau", x - .12, x + .12, 0, .012, z - 2.2, z + 2.2)
-        for x, z in r.LADESAEULEN: setze("Ladesäule", x, 0, z); [kasten("licht_gruen", x + s * 1.25 - .35, x + s * 1.25 + .35, 0, .012, z - 1.6, z - 1.45) for s in (-1, 1)]
+        for x, z in r.LADESAEULEN: setze("Ladesäule", x, 0, z); [kasten("licht_gruen", x + s * 1.25 - .35, x + s * 1.25 + .35, 0, .012, z + v - .07, z + v + .07) for s in (-1, 1) for v in (-1.5 if z == -76.1 else 1.5 if z < -90 else .3,)]
         kasten("gehweg", 74.5, r.GRUND[1] - .5, 0, .035, -60.4, -58.9); kasten("gehweg", 83.2, 84.8, 0, .035, -75.9, -60.4); kasten("gehweg", 64.6, 84.8, 0, .035, -76.1, -74.3); kasten("gehweg", 64.6, UEBHAUS[0] - .1, 0, .035, r.UH_TUER - 1.5, -74.3)      # Weg zum Übungshaus
 
 
