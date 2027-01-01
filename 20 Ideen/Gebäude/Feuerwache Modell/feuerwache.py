@@ -289,6 +289,27 @@ def linke_halle():
     R_ = LINKS; hallenseite(R_, "O", AB_TORE, (-5.5, -15.5), (-10.0,), True); hallenseite(R_, "W", (), [-5 - 5.6 * i for i in range(11)]); hallenseite(R_, "S", (), (-58.5 - 2.6, -58.5 + 2.6)); hallenseite(R_, "N", (), (-58.5 - 2.6, -58.5 + 2.6)); hallendach(R_); giebelfront(R_, "O", "ABROLLBEHÄLTER", -42.85, breit=14); giebelfront(R_, "S", "TECHNIK", breit=7)
 
 
+def unterstand():
+    """Offene Halle für die Fahrzeuge, die nicht in die hintere Halle passen: vier Bögen zum Hof, niedriger als die anderen Hallen."""
+    R_ = r.UNTERSTAND; H = r.US_H; b, k, st = r.US_BOGEN; x0, x1, z0, z1 = R_
+    for s in "SNWO":
+        with seite(R_, s):
+            a, e = spanne(R_, s); l, m = (a, e) if s in "SN" else (a + WAND, e - WAND); o = [(u, b, 0, k, st) for u in r.US_JOCHE] if s == "S" else [(u, 1.7, 1.5, 3.0, .5) for u in ([-x for x in r.US_JOCHE][::-1] if s == "N" else [a + (e - a) * q for q in (.3, .7)])]
+            wand(Z, l, m, 0, H, o, -WAND, 0, 14); quaderung(K, a, e, .5, (k + .1) if s == "S" else 1.5, o if s == "S" else [], rand=.4); kasten(K, a, e, H - .3, H, -.01, .12)
+            if s == "S":
+                [(gewaende(K, q, .3, .12, 14, True), schlussstein(K, q[0], k + st - .05, .62, .5, .34, False)) for q in o]; g = [a] + [v for q in o for v in (q[0] - b / 2, q[0] + b / 2)] + [e]; [kasten("granit", p, q, 0, .5, -.01, .14) for p, q in zip(g[::2], g[1::2])]
+                [schmuck.rosette((p[0] + q[0]) / 2, k + .62, .24, .05) for p, q in zip(o, o[1:])]; [poller(q[0] + v * (b / 2 + .15), .45) for q in o for v in (-1, 1)]
+            else:
+                kasten("granit", a, e, 0, .5, -.01, .12); kasten(K, a, e, 1.5, 1.66, -.01, .1)
+                for q in o: gewaende(K, q, .2, .1, 9); fensterglas(q, 2, 3)
+                ecksteine(a, 1, 1.7, H - .3); ecksteine(e, -1, 1.7, H - .3)
+    with gruppe("Umgebung"):
+        for p, q in zip(r.US_JOCHE, r.US_JOCHE[1:]): kasten("linie", (p + q) / 2 - .05, (p + q) / 2 + .05, 0, .01, z0 + WAND + .2, z1 - WAND)
+        for p in r.US_JOCHE: kasten("linie", p - .05, p + .05, 0, .01, z0 + 1.2, z1 - WAND)
+    with gruppe("Innen"): [kasten("licht", p - .9, p + .9, H - .32, H - .27, z - .1, z + .1) for p in r.US_JOCHE for z in (z0 + 2.6, z1 - 2.4)]
+    hallendach(R_, H, False, 1.1); giebelfront(R_, "S", "EINSATZLEITUNG", H=H, breit=10)
+
+
 def hofportal():
     """Torbau zwischen Haupthaus und linker Halle: zwei Durchfahrten für die Fahrzeuge aus dem Hof."""
     x0, x1 = LINKS[1], HAUPT[0]; z = -.9; R_ = (x0, x1, z - 1.1, z); b, h = r.DURCHFAHRT; H = HALLE_H
@@ -439,7 +460,7 @@ def fuhrpark():
     for i, x in enumerate(HINTEN_TORE):
         a, b = r.HINTEN_VORN[i], r.HINTEN_REIHE2[i]; setze(a, x, .02, -67.0 - r.TYP[a][0] / 2); setze(b, x, .02, -67.5 - r.STELLPLATZ[1] - r.TYP[b][0] / 2)
     for z, n in zip(AB_TORE, r.ABROLL): setze(n, -54.9 - r.ABROLL[n][0] / 2, .02, z, 90)
-    for n, x, z in r.draussen(): setze(n, x, 0, z, 180)
+    for n, x, z in r.draussen(): setze(n, x, 0, z)
 
 
 # ---------------------------------------------------------------- Gelände
@@ -466,11 +487,9 @@ def gelaende():
             for z in (-12, -27): kasten("linie", x - .1, x + .1, 0, .01, z - 1.6, z + 1.2); saeulig("linie", [(x - .5, z + s * .9), (x + .5, z + s * .9), (x, z + s * 2.2)], 0, .01)
         kasten("linie", -47.08, -46.92, 0, .01, -58, -4)
         # Parkplätze der Mannschaft links und rechts der hinteren Halle
-        for a, b in ((-62, -32), (32, 62)):
-            n = round((b - a) / 2.5)
-            for z0_, z1_, w in ((-94.5, -89, 0), (-82, -76.5, 180)):
-                for i in range(n + 1): kasten("linie", a + i * 2.5 - .05, a + i * 2.5 + .05, 0, .01, z0_, z1_)
-                for i in range(n): zufall.random() < .62 and not (w and a < 0 and i in r.DRAUSSEN) and setze("PKW " + zufall.choice("abc"), a + (i + .5) * 2.5, 0, (z0_ + z1_) / 2, w)
+        for a, n, z0_, w in ((32, 12, -94.5, 0), (32, 12, -82, 180), *r.PKW_LINKS):
+            for i in range(n + 1): kasten("linie", a + i * 2.5 - .05, a + i * 2.5 + .05, 0, .01, z0_, z0_ + 5.5)
+            for i in range(n): zufall.random() < .62 and setze("PKW " + zufall.choice("abc"), a + (i + .5) * 2.5, 0, z0_ + 2.75, w)
         # Einfriedung: Mauer mit Gitter
         for a, b, z, w in ((x0, -26, z0 + .2, "x"), (26, x1, z0 + .2, "x"), (z0 + .2, 13.5, x1 - .2, "z")): hof.mauer(a, b, z, w)
         kasten("rasen", 66, x1 - .5, 0, .02, z0 + .5, -91.6); kasten("rasen", 74.5, x1 - .5, 0, .02, -75.6, -60.2); anbau.alarmplatz(zufall)
@@ -485,7 +504,7 @@ def gelaende():
         for z in (-89,): setze("Baum", -64.3, 0, z, 9)
     with gruppe("Leute"):
         for x, z, w in ((2.2, -45, 250), (3.4, -44.4, 250), (4.2, -48, 270), (5.4, -47.6, 270), (11.4, -41.4, 90), (-12.3, -44, 200), (-15.3, -43.6, 120), (-9.8, -42.6, 30), (43.8, 3.2, 180), (47.2, 4.8, 180), (54, .4, -90), (62, .5, -90), (-5, 4, 0), (20, 3.5, 90), (30, -37, 0), (-27, -22, 0)): setze("Mensch einsatz", x, .02, z, w)
-        for x, z, w in ((-35, 4, 180), (-34, 4.2, 180), (-20, 15.8, 90), (15, 16, -90), (39, 15.6, 90), (-48, 15.9, 90), (0, 31, 90), (-41, -86, 0)): setze("Mensch hemd", x, .02, z, w)
+        for x, z, w in ((-35, 4, 180), (-34, 4.2, 180), (-20, 15.8, 90), (15, 16, -90), (39, 15.6, 90), (-48, 15.9, 90), (0, 31, 90), (-37, -73.6, 20)): setze("Mensch hemd", x, .02, z, w)
 
 
 def bauen():
@@ -493,7 +512,7 @@ def bauen():
     with modul("Fahne"):
         for i in range(8): a, b = i * .42, (i + 1) * .42; d = lambda t: .22 * math.sin(t * 2.2); [prisma(f, [(a + .05, y0), (b + .05, y0), (b + .05, y1), (a + .05, y1)], d((a + b) / 2) - .02, d((a + b) / 2) + .02) for f, y0, y1 in (("rot", 0, 1.8),)]
         prisma("gold", [(1.5 + .32 * math.cos(w), .9 + .42 * math.sin(w)) for w in (2 * math.pi * k / 12 for k in range(12))], -.2, .2)
-    haupthaus(); anbau.alarmfluegel(); turm(); anbau.uebungsturm(); hintere_halle(); rechtes_gebaeude(); linke_halle(); hofportal(); innen(); hof.uebungshaus(); gelaende(); hof.tore(); hof.tankstelle(); hof.solar(); alarm.aussen()
+    haupthaus(); anbau.alarmfluegel(); turm(); anbau.uebungsturm(); hintere_halle(); rechtes_gebaeude(); linke_halle(); unterstand(); hofportal(); innen(); hof.uebungshaus(); gelaende(); hof.tore(); hof.tankstelle(); hof.solar(); alarm.aussen()
 
 
 laengs = einrichtung.laengs
@@ -533,7 +552,7 @@ def main():
     bauen(); g = glb(); (HIER / "Feuerwache.glb").write_bytes(g)
     dreiecke = sum(len(d) for _, d in NETZE.values()) + sum(sum(len(d) for _, d in MODULE[k[1]].values()) for k in KNOTEN); print(f"Feuerwache.glb: {len(g) / 1e6:.1f} MB, {dreiecke:,} Dreiecke")
     plaene.schreiben(HIER)
-    schilder = [dict(g=q["g"], n=q["name"], x=round((q["x0"] + q["x1"]) / 2, 2), z={"Fahrzeughalle": -17, "Fahrzeughalle hinten": -93.5}.get(q["name"], round((q["z0"] + q["z1"]) / 2, 2)), f=round(r.flaeche(q), 1)) for q in r.R] + [dict(g=0, n=n, x=round(x, 2), y=3.9, z=round(z, 2), f=90 if z > -66 else 60) for g, n, x, _, z, *_ in KNOTEN if g == "Fahrzeuge"] + [dict(g=0, n="Tankstelle", x=40, z=-63, f=400), dict(g=0, n="Müllplatz", x=67, z=-70, f=80), dict(g=0, n="Brandcontainer", x=14, z=-50.4, f=90), dict(g=0, n="Zweite Ausfahrt", x=-60, z=-71, f=300), dict(g=0, n="Übungshof", x=5, z=-45, f=900), dict(g=0, n="Übungsturm", x=36.7, z=-45, f=300), dict(g=0, n="Alarmparkplatz", x=84, z=-25, f=900)]
+    schilder = [dict(g=q["g"], n=q["name"], x=round((q["x0"] + q["x1"]) / 2, 2), z={"Fahrzeughalle": -17, "Fahrzeughalle hinten": -93.5}.get(q["name"], round((q["z0"] + q["z1"]) / 2, 2)), f=round(r.flaeche(q), 1)) for q in r.R] + [dict(g=0, n=n, x=round(x, 2), y=3.9, z=round(z, 2), f=90 if z > -66 else 60) for g, n, x, _, z, *_ in KNOTEN if g == "Fahrzeuge"] + [dict(g=0, n="Unterstand", x=-42.2, z=-83.6, f=237), dict(g=0, n="Tankstelle", x=40, z=-63, f=400), dict(g=0, n="Müllplatz", x=67, z=-70, f=80), dict(g=0, n="Brandcontainer", x=14, z=-50.4, f=90), dict(g=0, n="Zweite Ausfahrt", x=-60, z=-71, f=300), dict(g=0, n="Übungshof", x=5, z=-45, f=900), dict(g=0, n="Übungsturm", x=36.7, z=-45, f=300), dict(g=0, n="Alarmparkplatz", x=84, z=-25, f=900)]
     html = (HIER / "ansicht_vorlage.html").read_text(encoding="utf-8").replace("@@SCHILDER@@", json.dumps(schilder, ensure_ascii=False, separators=(",", ":"))).replace("@@GLB@@", base64.b64encode(gzip.compress(g, 9, mtime=0)).decode())
     (HIER / "Feuerwache_3D.html").write_text(html, encoding="utf-8"); print(f"Feuerwache_3D.html: {len(html) / 1e6:.1f} MB")
 

@@ -42,7 +42,12 @@ DECKEL = [(51.5, -72.2), (53.0, -72.2), (54.5, -72.2)]   # Domschächte der beid
 ABSCHEIDER = [(56.6, -37.2), (56.6, -38.5), (56.6, -39.8)]
 BRAND = (8.2, 20.4, -51.6, -49.16)   # 40-Fuß-Container, darauf einer mit 20 Fuß
 MUELL = (60.2, 73.8, -73.4, -66.9)
-LADESAEULEN = [(-62 + 2.5 * (2 * i + 1), -76.1) for i in range(6)]
+UNTERSTAND = (-54.4, -30.0, -84.9, -75.2)                 # offene Halle für die acht Fahrzeuge draußen: vier Bögen zum Hof, Rückwand zur Fahrgasse
+US_BOGEN = (5.3, 3.3, .85)           # Breite, Kämpferhöhe, Stich; das höchste Fahrzeug darunter misst 2,98 m
+US_H = 4.7                           # Unterkante des Gesimses
+US_JOCHE = [-54 + 5.9 * (i + .5) for i in range(4)]       # Bogenmitten, je Bogen zwei Plätze
+PKW_LINKS = [(-62, 3, -82.0, 180), (-62, 12, -96.6, 0)]   # Parkplätze links der hinteren Halle: x links, Anzahl, hintere Kante, Blickrichtung
+LADESAEULEN = [(x, -84.25) for x in US_JOCHE] + [(-59.5, -76.1), (-59.5, -96.95)]
 UEBHAUS = (66.5, 91.5, -90.5, -76.5) # Atemschutz-Übungshaus
 UH_TUER = -83.15
 STRECKE, STRECKE_EBENEN = (84, 88, -89, -82), 2
@@ -181,18 +186,18 @@ TYP = {n: q[:3] for n, q in FLOTTE.items()}; ACHSEN = {n: q[3:5] for n, q in FLO
 # Simon zählt von rechts nach links (von der Straße gesehen): Platz 1 ist Tor 12 im Haupthaus und Tor 30 in der hinteren Halle. Die Listen laufen von links nach rechts, deshalb umgedreht.
 VORN = ["ELW 1 Schäfer", "HLF 20 WISS", "PTLF 4000", "DLK 23/12 Scania", "ELW 1 WAS", "HLF 20 VARUS", "DLK 23/12 Atego", "RW-K", "TLF 20/40", "LF 10 Ziegler", "RW-L", "LF 20 KatS"][::-1]
 HINTEN_VORN = ["GW-L2 Ziegler", "GW-Taucher", "ELW 2", "WLF-K", "WLF Bad Orb", "GW-G", "GW-Hygiene", "MLF Ziegler", "KLEF", "TLF 4000 Schmitz"][::-1]
-# Zweite Reihe: Vorschlag von Claude; hinter jedem Fahrzeug steht eins mit verwandter Aufgabe
+# Zweite Reihe: von Simon bestätigt am 01.01.2027; hinter jedem Fahrzeug steht eins mit verwandter Aufgabe
 HINTEN_REIHE2 = ["GW-HFS", "GW-Höhenrettung", "GW-IuK", "GW-L Unimog", "WLF Arocs", "GW-Mess", "CBRN-Erkunder", "GW-Drohne", "GW-T Unimog", "TLF 3000 Unimog"][::-1]
-# Parkplätze links der hinteren Halle, vordere Reihe: Nummer des Platzes von links, 2,5 m breit; die Elektroautos stehen an den Ladesäulen
-DRAUSSEN = {11: "KdoW Explorer", 10: "KdoW ID.3", 9: "KdoW Ranger", 8: "KdoW Grenadier", 7: "MZF", 6: "ELW 1 Gelände", 5: "ELW UG-ÖEL", 4: "FwA-Notstrom"}
+# Im Unterstand links der hinteren Halle: Nummer des Platzes von rechts; die Elektroautos teilen sich eine Ladesäule
+DRAUSSEN = {1: "KdoW Explorer", 2: "KdoW ID.3", 3: "KdoW Ranger", 4: "KdoW Grenadier", 5: "MZF", 6: "ELW 1 Gelände", 7: "ELW UG-ÖEL", 8: "FwA-Notstrom"}
 
 
 def draussen():
-    """Standorte (Name, x, z); alle schauen nach hinten in die Fahrgasse."""
-    return [(n, -62 + (i + .5) * 2.5, -76.75 - TYP[n][0] / 2) for i, n in DRAUSSEN.items()]
+    """Standorte (Name, x, z); alle schauen durch die Bögen in den Hof."""
+    return [(n, US_JOCHE[(8 - i) // 2] + (1.25 if i % 2 else -1.25), -76.4 - TYP[n][0] / 2) for i, n in DRAUSSEN.items()]
 
 
-# Abrollbehälter: Vorschlag von Claude. Länge, Breite, Höhe, Bauart; Kofferhöhen nach dem Prospekt, Mulde, Tank und Kran/Rüst angenommen.
+# Abrollbehälter: Auswahl von Simon bestätigt am 01.01.2027. Länge, Breite, Höhe, Bauart; Kofferhöhen nach dem Prospekt, Mulde, Tank und Kran/Rüst angenommen.
 ABROLL = {"AB-Mulde": (6.9, 2.5, 1.75, "mulde"), "AB-Hochwasser": (6.9, 2.5, 2.5, "koffer3"), "AB-Dekon": (6.9, 2.5, 2.63, "dekon"), "AB-Atemschutz": (6.9, 2.5, 2.63, "koffer4"), "AB-MANV": (6.9, 2.5, 2.63, "zelt"),
           "AB-Kran/Rüst": (6.9, 2.5, 2.3, "pritsche"), "AB-Lüfter": (6.9, 2.5, 2.6, "luefter"), "AB-Waldbrand": (5.9, 2.5, 2.4, "koffer3"), "AB-Schaum": (6.9, 2.5, 2.56, "koffer4"), "AB-Wasser": (6.9, 2.5, 2.4, "tank")}
 AB = (6.9, 2.5, 2.63)                # größter Abrollbehälter

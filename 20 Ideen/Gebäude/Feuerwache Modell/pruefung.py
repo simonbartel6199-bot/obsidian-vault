@@ -36,8 +36,8 @@ def umriss(typ, x, z, w, mehr=0.0):
     return [(x + c * u - s * d, z + s * u + c * d) for u, d in ((q + v, -b / 2), (q + v, b / 2), (q + v - l - mehr, b / 2), (q + v - l - mehr, -b / 2))]
 
 
-def hindernisse():
-    """Wände am Hof als Rechtecke (x0, x1, z0, z1), in den Toren offen."""
+def hindernisse(typ=None):
+    """Wände am Hof als Rechtecke (x0, x1, z0, z1), in den Toren offen. Für ein Fahrzeug aus dem Unterstand zählen dort Säulen, Wand und die Nachbarn einzeln."""
     def front(a, b, tore, breite): g = [a] + [v for t in sorted(tore) for v in (t - breite / 2, t + breite / 2)] + [b]; return list(zip(g[::2], g[1::2]))
     I, aus = r.WAND, []
     aus += [("Haupthaus", (a, b, HAUPT[2], HAUPT[2] + I)) for a, b in front(HAUPT[0], HAUPT[1], HAUPT_TORE, TOR[0])] + [("Haupthaus", (a, b, -I, 0)) for a, b in front(HAUPT[0], HAUPT[1], HAUPT_TORE, TOR[0])] + [("Haupthaus", (HAUPT[0], -30.15, *HAUPT[2:])), ("Haupthaus", (30.15, HAUPT[1], *HAUPT[2:]))]
@@ -45,8 +45,11 @@ def hindernisse():
     aus += [("rechtes Gebäude", (RECHTS[0], RECHTS[0] + I, a, b)) for a, b in front(RECHTS[2], RECHTS[3], [t for _, t in RECHTS_TORE], TOR[0])] + [("linke Halle", (LINKS[1] - I, LINKS[1], a, b)) for a, b in front(LINKS[2], LINKS[3], AB_TORE, TOR_AB[0])]
     aus += [("Hofportal", (a, b, -2.0, -.9)) for a, b in front(LINKS[1], HAUPT[0], TOR_HOF, r.DURCHFAHRT[0])] + [("Schlauchturm", TURM), ("Alarmflügel", r.ALARM), ("Übungsturm", r.UETURM)]
     u, m, t = r.UEBHAUS, r.MUELL, r.TANKINSEL; z, b = r.TOR_SEITE; g0, zg = r.GRUND[0], r.GRUND[2]
-    aus += [("Tankinsel", t), ("Übungshaus", u), ("Parkplätze links", (-62, -32, zg + 3, -76.5)), ("Parkplätze rechts", (32, 62, zg + 3, -76.5)), ("Müllplatz", (m[0] - .2, m[1], m[2] - .2, m[2] + .2)), ("Müllplatz", (m[0] - .2, m[1], m[3] - .2, m[3] + .2)), ("Müllplatz", (m[1] - 1.7, m[1], m[2], m[3]))]
+    aus += [("Tankinsel", t), ("Übungshaus", u), ("Parkplätze rechts", (32, 62, zg + 3, -76.5)), ("Müllplatz", (m[0] - .2, m[1], m[2] - .2, m[2] + .2)), ("Müllplatz", (m[0] - .2, m[1], m[3] - .2, m[3] + .2)), ("Müllplatz", (m[1] - 1.7, m[1], m[2], m[3]))]
     aus += [("Mauer links", (g0 - .3, g0 + .7, zg, z - b / 2)), ("Mauer links", (g0 - .3, LINKS[0], z + b / 2, LINKS[2]))] + [("Ladesäule", (x - .2, x + .2, z_ - .15, z_ + .15)) for x, z_ in r.LADESAEULEN]
+    U, (ub, *_) = r.UNTERSTAND, r.US_BOGEN; aus += [("Parkplätze links", (x, x + 2.5 * k, z_, z_ + 5.5)) for x, k, z_, _ in r.PKW_LINKS]
+    if typ not in r.DRAUSSEN.values(): aus.append(("Unterstand", U))
+    else: aus += [("Pfeiler des Unterstands", (a, b, U[3] - .45, U[3] + .05)) for a, b in front(U[0], U[1], r.US_JOCHE, ub)] + [(f"Nachbar {t}", (x - TYP[t][1] / 2, x + TYP[t][1] / 2, z - TYP[t][0] / 2, z + TYP[t][0] / 2)) for t, x, z in r.draussen() if t != typ]
     aus += [("Falttor", (x + s * (r.DURCHFAHRT[0] / 2 + .14) - .1, x + s * (r.DURCHFAHRT[0] / 2 + .14) + .1, -3.4, -2.1)) for x in TOR_HOF for s in (-1, 1)]
     return aus + [("Leuchte", (x - .25, x + .25, z - .25, z + .25)) for x, z in r.LEUCHTEN]
 
@@ -57,7 +60,7 @@ def ueberlappt(p, h): q = [(h[0], h[2]), (h[1], h[2]), (h[1], h[3]), (h[0], h[3]
 
 def fahre(typ, punkte, mehr=0.0):
     """Fährt die Linie ab. Ergebnis: (Name des getroffenen Hindernisses oder None, Weite im Übungsfeld)."""
-    feld, H = 0.0, hindernisse(); a, b, c, d = r.UEBUNG
+    feld, H = 0.0, hindernisse(typ); a, b, c, d = r.UEBUNG
     for x, z, w in weg(punkte, radius(typ)):
         p = umriss(typ, x, z, w, mehr)
         for n, h in H:
@@ -113,6 +116,10 @@ def wege_neu():
         x_ = HAUPT_TORE[r.VORN.index(t)]; nord, sued = r.TANKSPUR[1], r.TANKSPUR[0]; ende = -1 - q_ - v
         aus.append((f"{t} tanken (hintere Spur) und zurück in Tor {1 + r.VORN.index(t)}", t, [[(REIN, 14), (REIN, q), (s, q), (s, nord), (a, nord), (a - 8, zz), (w, zz), (w, -32), (x_, -32), (x_, ende)] for q in (-31, -30, -32) for s in (53, 52, 54, 51, 50) for a, zz in ((31, -58.5), (32, -58.5), (30, -58.5), (33, -58), (31, -57.5)) for w in ((-29, -28.5, -30, -28) if x_ > -10 else (x_ - 18, x_ - 16.5, x_ - 20, -46.5))], 0))
         aus.append((f"{t} tanken (vordere Spur) und zurück in Tor {1 + r.VORN.index(t)}", t, [[(REIN, 14), (REIN, sued), (s, sued), (s, q), (x_, q), (x_, ende)] for s in (52, 51, 53, 50, 54, 49) for q in (-32, -31, -30, -29)], 0))
+    for t, x, z in r.draussen():
+        if not r.SITZE[t]: continue                 # der Anhänger wird gezogen
+        start = -76.4 - RAD[t][1] - RAD[t][0]
+        aus.append((f"{t} aus dem Unterstand zur Straße", t, [[(x, start), (x, q), (s, p_), (s, -24), (RAUS, -14), (RAUS, 14)] for q in (-68, -66, -70, -64) for p_ in (-52, -48, -56) for s in (-46.9, -46.4, -47.4)] + [[(x, start), (x, q), (s, q), (s, -24), (RAUS, -14), (RAUS, 14)] for q in (-57, -60, -62, -55) for s in (-46.9, -46.4, -47.4)], 0))
     aus.append(("Müllwagen (10 m) zum Müllplatz", "Müllwagen", [[(REIN, 14), (REIN, q), (s, q), (s, z), (62.5, z)] for q in (-31, -30) for s in (53, 52, 51, 50) for z in (-70.15, -70.4, -69.9)], 0))
     return aus
 
@@ -169,13 +176,18 @@ def alarmierung(ja):
 def flotte(ja):
     """Jedes Fahrzeug steht genau einmal, das Modell hat die angegebenen Maße, draußen passt es auf die Plätze."""
     import fahrzeuge; from bauteile import MODULE
-    steht = r.VORN + r.HINTEN_VORN + r.HINTEN_REIHE2 + list(r.DRAUSSEN.values()); ja(sorted(steht) == sorted(r.FLOTTE), f"{len(steht)} Fahrzeuge und Anhänger, jedes genau einmal: 12 vorn, 20 hinten, {len(r.DRAUSSEN)} auf dem Parkplatz links der hinteren Halle"); ja(set(fahrzeuge.BAU) == set(r.FLOTTE), "Jedes Fahrzeug hat ein eigenes Modell")
+    steht = r.VORN + r.HINTEN_VORN + r.HINTEN_REIHE2 + list(r.DRAUSSEN.values()); ja(sorted(steht) == sorted(r.FLOTTE), f"{len(steht)} Fahrzeuge und Anhänger, jedes genau einmal: 12 vorn, 20 hinten, {len(r.DRAUSSEN)} im Unterstand links der hinteren Halle"); ja(set(fahrzeuge.BAU) == set(r.FLOTTE), "Jedes Fahrzeug hat ein eigenes Modell")
     fahrzeuge.module(); ab = []
     for n, (l, b, h, *_) in (r.FLOTTE | r.ABROLL).items():
         p = [q for t, _ in MODULE[n].values() for q in t]; lo, hi = ([f(q[i] for q in p) for i in range(3)] for f in (min, max))
         if abs(hi[2] - lo[2] - l) > .15 or not -.25 < hi[1] - h < .07 or max(hi[0], -lo[0]) > b / 2 + .24: ab.append(n)
     ja(not ab, "Alle Modelle stimmen in Länge und Breite mit der Tabelle überein (Spiegel ausgenommen), in der Höhe auf 25 cm" if not ab else f"Maße weichen ab: {ab}")
-    br = max(TYP[n][1] for n in r.DRAUSSEN.values()); ende = min(z - TYP[n][0] / 2 for n, _, z in r.draussen()); ja(br <= 2.1 and ende - (r.GRUND[2] + 8.5) >= 4.5, f"Draußen: Plätze 2,5 m breit, hinter dem längsten Wagen bleiben {ende - (r.GRUND[2] + 8.5):.1f} m Fahrgasse")
+    U, (b, k, st) = r.UNTERSTAND, r.US_BOGEN; d = r.draussen(); rand = [v for m in r.US_JOCHE for v in (m - b / 2, m + b / 2)]; seitlich = min(min(abs(x - v) for v in rand) - TYP[n][1] / 2 for n, x, _ in d); hoch = max(TYP[n][2] for n in r.DRAUSSEN.values()); R_ = (b * b / 4 + st * st) / (2 * st); an = k + st - R_ + math.sqrt(R_ ** 2 - (b / 2 - seitlich) ** 2)
+    hinten = min(z - TYP[n][0] / 2 for n, _, z in d) - U[2] - r.WAND; gasse = U[2] - max(z + 5.5 for _, _, z, w in r.PKW_LINKS if not w); ja(seitlich >= .3 and an - hoch >= .3 and hinten >= .5 and gasse >= 6, f"Unterstand {U[1] - U[0]:.1f} × {U[3] - U[2]:.1f} m: neben den Fahrzeugen in den Bögen {seitlich:.2f} m, darüber {an - hoch:.2f} m, hinter dem längsten {hinten:.1f} m; Fahrgasse der Parkplätze dahinter {gasse:.1f} m")
+    return tagdienst(ja)
+
+
+def tagdienst(ja):
     ja(all(n in r.VORN and b <= r.SITZE[n] for (k, b, _), n in zip(r.BESETZUNG, r.TAGDIENST.values())) and all(s == r.SITZE[r.TAGDIENST[k]] for k, _, s in r.BESETZUNG[:5]), "Tagdienst: jedes Fahrzeug hat genug Sitze (" + ", ".join(f"{k} = {n}" for k, n in r.TAGDIENST.items()) + ")")
 
 
@@ -185,7 +197,7 @@ def technik(ja):
     a, b, c, d = r.STRECKE; l = (b - a) * (d - c) * r.STRECKE_EBENEN; ja(35 <= l <= 80, f"Orientierungsstrecke {l} m auf {r.STRECKE_EBENEN} Ebenen (üblich 35 bis 80 m)"); w = ("Konditionsraum", "Schleuse 1", "Übungsraum", "Schleuse 2", "Zielraum", "Vorbereitung und Nachbereitung", "Eingang Übungshaus"); ja(all(tuer(p, q) for p, q in zip(w, w[1:])), "Übungsablauf: " + " → ".join(w)); q = {n["name"]: n for n in r.R}["Übungsraum"]; ja(min(a - q["x0"], q["x1"] - b, c - q["z0"], q["z1"] - d) >= .99, "Rund um die Strecke mindestens 1 m Gang")
     x0, x1, z0, z1 = r.BRAND; u = r.UEBUNG; ja(u[0] < x0 and x1 < u[1] and u[2] < z0 and z1 + 1 < u[3], f"Brandcontainer im Übungsfeld, {u[2] - HINTEN[3]:.0f} m Fahrweg bis zur hinteren Halle"); frei = (u[1] - u[0]) * (u[3] - u[2]) - (x1 - x0) * (z1 - z0 + 1) - 8 * 5 - 3 * 2.5; ja(frei >= 250, f"Übungsfeld ohne Container, Becken und Übungsfeuer: {frei:.0f} m² (mindestens 250)")
     t, i = r.TANKDACH, r.TANKINSEL; ja(all(min(abs(z - i[2]), abs(z - i[3])) - 1.28 > .8 for z in r.TANKSPUR) and t[2] < r.TANKSPUR[1] - 1.5 and t[3] > r.TANKSPUR[0] + 1.5, f"Tankstelle: zwei Spuren unter Dach, lichte Höhe 4,9 m; zwischen Wagen und Insel {min(abs(r.TANKSPUR[0] - i[3]), abs(r.TANKSPUR[1] - i[2])) - 1.275:.1f} m")
-    ja(r.MODULE_ZAHL > 0, f"Solar: {r.MODULE_ZAHL} Module, {r.SOLAR_KWP:.0f} kWp, bei 850 kWh je kWp rund {r.SOLAR_KWP * .85:.0f} MWh im Jahr"); p = 2 * round((r.ALARMPLATZ[3] - r.ALARMPLATZ[2]) / 2.5) + round((r.ALARM_VORN[1] - r.ALARM_VORN[0]) / 2.5) + 48 + 1; ja(len(r.LADESAEULEN) >= 1, f"{2 * len(r.LADESAEULEN)} Ladepunkte; bei {p} Pkw-Stellplätzen braucht jeder dritte Leerrohre, also {math.ceil(p / 3)} (GEIG § 7)")
+    ja(r.MODULE_ZAHL > 0, f"Solar: {r.MODULE_ZAHL} Module, {r.SOLAR_KWP:.0f} kWp, bei 850 kWh je kWp rund {r.SOLAR_KWP * .85:.0f} MWh im Jahr"); p = 2 * round((r.ALARMPLATZ[3] - r.ALARMPLATZ[2]) / 2.5) + round((r.ALARM_VORN[1] - r.ALARM_VORN[0]) / 2.5) + 24 + sum(k for _, k, _, _ in r.PKW_LINKS) + len(r.DRAUSSEN) + 1; ja(len(r.LADESAEULEN) >= 1, f"{2 * len(r.LADESAEULEN)} Ladepunkte; bei {p} Pkw-Stellplätzen braucht jeder dritte Leerrohre, also {math.ceil(p / 3)} (GEIG § 7)")
 
 
 def pruefen():
