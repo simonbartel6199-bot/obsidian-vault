@@ -6,6 +6,13 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2027-01-01 · `a702008d` Merge pull request #135 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Fahrzeuge, Teams und Feste** (2)
+
+- Fischerfest mit Umzug: wann Einmal im Jahr → 1. Samstag im Mai
+- Fischerfest mit Umzug: Regel Einmal im Jahr → 1. Samstag im Mai
+
 ## 2027-01-01 · `1b44f2a1` Merge pull request #134 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Fahrzeuge, Teams und Feste** (4)

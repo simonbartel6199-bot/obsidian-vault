@@ -2739,7 +2739,7 @@
 "LU-F-00112": {
 "art": "fest",
 "f": {
-"wann": "Einmal im Jahr"
+"wann": "1. Samstag im Mai"
 },
 "name": "Fischerfest mit Umzug"
 },
@@ -20077,7 +20077,7 @@
 "art": "termin",
 "f": {
 "ort": "Kaiviertel",
-"regel": "Einmal im Jahr"
+"regel": "1. Samstag im Mai"
 },
 "name": "Fischerfest mit Umzug"
 },
