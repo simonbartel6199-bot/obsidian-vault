@@ -1214,7 +1214,7 @@
      "hoehe": 640.0,
      "x": 15896,
      "y": 40786,
-     "zufahrt_m": 202
+     "zufahrt_m": 213
     },
     "Dorf Westufer": {
      "hoehe": 628.3,
@@ -1230,7 +1230,7 @@
   },
   "plaetze": [
    {
-    "name": "Campingplatz",
+    "name": "Uferpark",
     "ha": 9.6
    },
    {
@@ -2602,7 +2602,7 @@
    "hoehe": 639.6
   },
   "ufer": {
-   "Uferpark und Campingplatz": 1304,
+   "Uferpark": 1304,
    "Promenade": 825,
    "Hafen mit Fähranleger": 435,
    "Altstadtkai": 1994,
@@ -2621,7 +2621,7 @@
   },
   "klosterpark_ha": 43.6,
   "klostergarten_ha": 2.9,
-  "baeume": 7222,
+  "baeume": 7374,
   "gassen": {
    "Altstadt": {
     "einwohner": 15000,
@@ -2629,12 +2629,14 @@
      "Kern": {
       "haeuser": 3120,
       "geschosse": 2.8,
-      "nutzflaeche_ha": 59.0
+      "nutzflaeche_ha": 59.0,
+      "platz_ew": 7100
      },
      "Erweiterung": {
       "haeuser": 2030,
       "geschosse": 3.2,
-      "nutzflaeche_ha": 82.4
+      "nutzflaeche_ha": 82.4,
+      "platz_ew": 9900
      }
     },
     "gassen": 410,
@@ -2654,6 +2656,7 @@
     "gassen_ha": 22.1,
     "ew_je_ha_block": 123,
     "bruecken": 2,
+    "bachbruecken": 0,
     "treppen": 0,
     "plaetze": 10,
     "tiefster_block_m": 41
@@ -2664,7 +2667,8 @@
      "Belle Époque": {
       "haeuser": 630,
       "geschosse": 4.2,
-      "nutzflaeche_ha": 49.6
+      "nutzflaeche_ha": 49.6,
+      "platz_ew": 4500
      }
     },
     "gassen": 61,
@@ -2684,6 +2688,7 @@
     "gassen_ha": 11.1,
     "ew_je_ha_block": 109,
     "bruecken": 0,
+    "bachbruecken": 0,
     "treppen": 0,
     "plaetze": 2,
     "tiefster_block_m": 47
@@ -2694,7 +2699,8 @@
      "Belle Époque": {
       "haeuser": 1350,
       "geschosse": 4.4,
-      "nutzflaeche_ha": 118.3
+      "nutzflaeche_ha": 118.3,
+      "platz_ew": 10600
      }
     },
     "gassen": 145,
@@ -2714,9 +2720,272 @@
     "gassen_ha": 27.0,
     "ew_je_ha_block": 94,
     "bruecken": 0,
+    "bachbruecken": 0,
     "treppen": 0,
     "plaetze": 3,
     "tiefster_block_m": 47
+   },
+   "Theaterviertel": {
+    "einwohner": 4400,
+    "haeuser": {
+     "Beaux-Arts": {
+      "haeuser": 770,
+      "geschosse": 4.2,
+      "nutzflaeche_ha": 64.9,
+      "platz_ew": 6500
+     }
+    },
+    "gassen": 80,
+    "km": {
+     "haupt": 5.5,
+     "gasse": 6.2,
+     "gang": 0.0
+    },
+    "bloecke": 80,
+    "block_ha_mittel": 0.55,
+    "block_ha": [
+     0.32,
+     0.53,
+     0.77
+    ],
+    "bauland_ha": 44.2,
+    "gassen_ha": 15.0,
+    "ew_je_ha_block": 100,
+    "bruecken": 0,
+    "bachbruecken": 2,
+    "treppen": 0,
+    "plaetze": 2,
+    "tiefster_block_m": 44
+   },
+   "Barockviertel": {
+    "einwohner": 5900,
+    "haeuser": {
+     "Barock": {
+      "haeuser": 1160,
+      "geschosse": 3.6,
+      "nutzflaeche_ha": 65.2,
+      "platz_ew": 7800
+     }
+    },
+    "gassen": 107,
+    "km": {
+     "haupt": 5.6,
+     "gasse": 8.2,
+     "gang": 0.0
+    },
+    "bloecke": 110,
+    "block_ha_mittel": 0.48,
+    "block_ha": [
+     0.27,
+     0.44,
+     0.7
+    ],
+    "bauland_ha": 52.9,
+    "gassen_ha": 16.6,
+    "ew_je_ha_block": 112,
+    "bruecken": 0,
+    "bachbruecken": 1,
+    "treppen": 0,
+    "plaetze": 3,
+    "tiefster_block_m": 47
+   },
+   "Südviertel": {
+    "einwohner": 3100,
+    "haeuser": {
+     "Wohnblöcke": {
+      "haeuser": 580,
+      "geschosse": 4,
+      "nutzflaeche_ha": 41.0,
+      "platz_ew": 5700
+     }
+    },
+    "gassen": 59,
+    "km": {
+     "haupt": 3.0,
+     "gasse": 5.1,
+     "gang": 0.0
+    },
+    "bloecke": 59,
+    "block_ha_mittel": 0.53,
+    "block_ha": [
+     0.35,
+     0.53,
+     0.79
+    ],
+    "bauland_ha": 31.3,
+    "gassen_ha": 9.9,
+    "ew_je_ha_block": 99,
+    "bruecken": 0,
+    "bachbruecken": 2,
+    "treppen": 0,
+    "plaetze": 1,
+    "tiefster_block_m": 46
+   },
+   "Klosterviertel": {
+    "einwohner": 2000,
+    "haeuser": {
+     "Villen und Gärten": {
+      "haeuser": 430,
+      "geschosse": 3,
+      "nutzflaeche_ha": 22.9,
+      "platz_ew": 3200
+     }
+    },
+    "gassen": 74,
+    "km": {
+     "haupt": 3.2,
+     "gasse": 8.8,
+     "gang": 0.0
+    },
+    "bloecke": 74,
+    "block_ha_mittel": 0.96,
+    "block_ha": [
+     0.59,
+     1.01,
+     1.27
+    ],
+    "bauland_ha": 70.8,
+    "gassen_ha": 12.6,
+    "ew_je_ha_block": 28,
+    "bruecken": 0,
+    "bachbruecken": 0,
+    "treppen": 0,
+    "plaetze": 0,
+    "tiefster_block_m": 73
+   },
+   "Mühlenviertel": {
+    "einwohner": 1700,
+    "haeuser": {
+     "Werkstätten und Gärten": {
+      "haeuser": 510,
+      "geschosse": 3,
+      "nutzflaeche_ha": 25.4,
+      "platz_ew": 2500
+     }
+    },
+    "gassen": 108,
+    "km": {
+     "haupt": 4.1,
+     "gasse": 12.1,
+     "gang": 0.0
+    },
+    "bloecke": 107,
+    "block_ha_mittel": 0.79,
+    "block_ha": [
+     0.53,
+     0.69,
+     1.16
+    ],
+    "bauland_ha": 84.3,
+    "gassen_ha": 16.4,
+    "ew_je_ha_block": 20,
+    "bruecken": 0,
+    "bachbruecken": 2,
+    "treppen": 0,
+    "plaetze": 0,
+    "tiefster_block_m": 55
+   },
+   "Kurviertel": {
+    "einwohner": 1800,
+    "haeuser": {
+     "Villen": {
+      "haeuser": 240,
+      "geschosse": 3,
+      "nutzflaeche_ha": 12.8,
+      "platz_ew": 1500
+     }
+    },
+    "gassen": 40,
+    "km": {
+     "haupt": 2.2,
+     "gasse": 3.0,
+     "gang": 0.0
+    },
+    "bloecke": 37,
+    "block_ha_mittel": 0.81,
+    "block_ha": [
+     0.43,
+     0.72,
+     1.09
+    ],
+    "bauland_ha": 29.8,
+    "gassen_ha": 5.1,
+    "ew_je_ha_block": 60,
+    "bruecken": 0,
+    "bachbruecken": 0,
+    "treppen": 0,
+    "plaetze": 0,
+    "tiefster_block_m": 47
+   },
+   "Ostviertel": {
+    "einwohner": 3400,
+    "haeuser": {
+     "Villen und Reihenhäuser": {
+      "haeuser": 650,
+      "geschosse": 3,
+      "nutzflaeche_ha": 24.6,
+      "platz_ew": 3900
+     },
+     "Gewerbe im Grünen, ohne Wohnungen": {
+      "haeuser": 350,
+      "geschosse": 2,
+      "nutzflaeche_ha": 28.6,
+      "platz_ew": 0
+     }
+    },
+    "gassen": 134,
+    "km": {
+     "haupt": 8.7,
+     "gasse": 13.7,
+     "gang": 0.0
+    },
+    "bloecke": 130,
+    "block_ha_mittel": 1.12,
+    "block_ha": [
+     0.53,
+     0.8,
+     2.18
+    ],
+    "bauland_ha": 146.2,
+    "gassen_ha": 25.0,
+    "ew_je_ha_block": 23,
+    "bruecken": 0,
+    "bachbruecken": 1,
+    "treppen": 0,
+    "plaetze": 0,
+    "tiefster_block_m": 84
+   },
+   "Westviertel": {
+    "einwohner": 0,
+    "haeuser": {
+     "Gewerbe": {
+      "haeuser": 290,
+      "geschosse": 1.6,
+      "nutzflaeche_ha": 35.2,
+      "platz_ew": 0
+     }
+    },
+    "gassen": 51,
+    "km": {
+     "haupt": 5.1,
+     "gasse": 3.2,
+     "gang": 0.0
+    },
+    "bloecke": 38,
+    "block_ha_mittel": 2.19,
+    "block_ha": [
+     1.19,
+     2.16,
+     3.47
+    ],
+    "bauland_ha": 83.2,
+    "gassen_ha": 9.9,
+    "ew_je_ha_block": 0,
+    "bruecken": 0,
+    "bachbruecken": 1,
+    "treppen": 0,
+    "plaetze": 0,
+    "tiefster_block_m": 83
    }
   },
   "bau": {
@@ -2728,7 +2997,7 @@
     "beruf": 1031
    },
    "schulzentrum": {
-    "Grundschule": 170,
+    "Grundschule": 200,
     "Förderschule": 140,
     "Hauptschule": 260,
     "Realschule": 480,
@@ -2769,10 +3038,6 @@
      "kinder": 200,
      "hof_m2": 2148
     },
-    "Grundschule Westviertel": {
-     "kinder": 120,
-     "hof_m2": 2148
-    },
     "Gymnasium am Barockviertel": {
      "kinder": 800,
      "hof_m2": 5568
@@ -2805,8 +3070,8 @@
      "nr": 3,
      "name": "Kurpark mit Kurhaus",
      "viertel": "Kurviertel",
-     "ha": 4.32,
-     "l": 360,
+     "ha": 7.44,
+     "l": 620,
      "b": 120,
      "wunsch": true
     },
@@ -2875,11 +3140,11 @@
     },
     {
      "nr": 11,
-     "name": "Supermarkt West",
+     "name": "SB-Warenhaus West",
      "viertel": "Westviertel",
-     "ha": 0.7,
-     "l": 100,
-     "b": 70,
+     "ha": 14.28,
+     "l": 420,
+     "b": 340,
      "wunsch": true
     },
     {
@@ -2967,15 +3232,6 @@
      "nr": 21,
      "name": "Grundschule Ostviertel",
      "viertel": "Ostviertel",
-     "ha": 0.42,
-     "l": 70,
-     "b": 60,
-     "wunsch": true
-    },
-    {
-     "nr": 22,
-     "name": "Grundschule Westviertel",
-     "viertel": "Westviertel",
      "ha": 0.42,
      "l": 70,
      "b": 60,
@@ -3207,15 +3463,6 @@
      "wunsch": true
     },
     {
-     "nr": 48,
-     "name": "Westkirche",
-     "viertel": "Westviertel",
-     "ha": 0.33,
-     "l": 72,
-     "b": 46,
-     "wunsch": true
-    },
-    {
      "nr": 49,
      "name": "Hangkapelle",
      "viertel": "Westhang",
@@ -3255,9 +3502,9 @@
      "nr": 53,
      "name": "Feuerwache",
      "viertel": "Mühlenviertel",
-     "ha": 0.77,
-     "l": 110,
-     "b": 70,
+     "ha": 1.92,
+     "l": 160,
+     "b": 120,
      "wunsch": true
     },
     {
@@ -3394,6 +3641,195 @@
      "l": 60,
      "b": 46,
      "wunsch": true
+    },
+    {
+     "nr": 69,
+     "name": "Wellnessbad mit Freibad",
+     "viertel": "Kurviertel",
+     "ha": 2.85,
+     "l": 190,
+     "b": 150,
+     "wunsch": true
+    },
+    {
+     "nr": 70,
+     "name": "Kurpark am Hang",
+     "viertel": "Kurviertel",
+     "ha": 6.0,
+     "l": 300,
+     "b": 200,
+     "wunsch": true
+    },
+    {
+     "nr": 71,
+     "name": "Jugendstilbad",
+     "viertel": "Südviertel",
+     "ha": 0.51,
+     "l": 85,
+     "b": 60,
+     "wunsch": true
+    },
+    {
+     "nr": 72,
+     "name": "Flussfreibad",
+     "viertel": "Mühlenviertel",
+     "ha": 3.75,
+     "l": 250,
+     "b": 150,
+     "wunsch": true
+    },
+    {
+     "nr": 73,
+     "name": "Campingplatz",
+     "viertel": "Kurviertel",
+     "ha": 3.3,
+     "l": 300,
+     "b": 110,
+     "wunsch": true
+    },
+    {
+     "nr": 74,
+     "name": "Pflegeheim am Kurpark",
+     "viertel": "Kurviertel",
+     "ha": 0.48,
+     "l": 80,
+     "b": 60,
+     "wunsch": true
+    },
+    {
+     "nr": 75,
+     "name": "Pflegeheim am Stadtpark",
+     "viertel": "Barockviertel",
+     "ha": 0.48,
+     "l": 80,
+     "b": 60,
+     "wunsch": true
+    },
+    {
+     "nr": 76,
+     "name": "Pflegeheim im Südviertel",
+     "viertel": "Südviertel",
+     "ha": 0.48,
+     "l": 80,
+     "b": 60,
+     "wunsch": true
+    },
+    {
+     "nr": 77,
+     "name": "Pflegeheim am Klosterpark",
+     "viertel": "Klosterviertel",
+     "ha": 0.48,
+     "l": 80,
+     "b": 60,
+     "wunsch": true
+    },
+    {
+     "nr": 78,
+     "name": "Pflegeheim an der Ostallee",
+     "viertel": "Ostviertel",
+     "ha": 0.48,
+     "l": 80,
+     "b": 60,
+     "wunsch": true
+    },
+    {
+     "nr": 79,
+     "name": "Wertstoffhof Süd",
+     "viertel": "Mühlenviertel",
+     "ha": 0.7,
+     "l": 100,
+     "b": 70,
+     "wunsch": true
+    },
+    {
+     "nr": 80,
+     "name": "Wertstoffhof Ost",
+     "viertel": "Ostrand",
+     "ha": 0.7,
+     "l": 100,
+     "b": 70,
+     "wunsch": true
+    },
+    {
+     "nr": 81,
+     "name": "Tankstelle Süd",
+     "viertel": "Ostrand",
+     "ha": 0.24,
+     "l": 60,
+     "b": 40,
+     "wunsch": true
+    },
+    {
+     "nr": 82,
+     "name": "Tankstelle West",
+     "viertel": "Südrand",
+     "ha": 0.24,
+     "l": 60,
+     "b": 40,
+     "wunsch": true
+    },
+    {
+     "nr": 83,
+     "name": "Tankstelle Nordost",
+     "viertel": "Ostrand",
+     "ha": 0.24,
+     "l": 60,
+     "b": 40,
+     "wunsch": true
+    },
+    {
+     "nr": 84,
+     "name": "Altes Südtor",
+     "viertel": "Altstadt",
+     "ha": 0.04,
+     "l": 30,
+     "b": 14,
+     "wunsch": true
+    },
+    {
+     "nr": 85,
+     "name": "Rest der Stadtmauer",
+     "viertel": "Altstadt",
+     "ha": 0.09,
+     "l": 92,
+     "b": 10,
+     "wunsch": true
+    },
+    {
+     "nr": 86,
+     "name": "Burgruine",
+     "viertel": "Westhang",
+     "ha": 0.63,
+     "l": 90,
+     "b": 70,
+     "wunsch": true
+    },
+    {
+     "nr": 87,
+     "name": "Ruine der Siechenkapelle",
+     "viertel": "Südrand",
+     "ha": 0.24,
+     "l": 60,
+     "b": 40,
+     "wunsch": true
+    },
+    {
+     "nr": 88,
+     "name": "Römischer Aquädukt",
+     "viertel": "Ostviertel",
+     "ha": 0.41,
+     "l": 170,
+     "b": 24,
+     "wunsch": true
+    },
+    {
+     "nr": 89,
+     "name": "Römischer Gutshof",
+     "viertel": "Ostrand",
+     "ha": 0.48,
+     "l": 80,
+     "b": 60,
+     "wunsch": true
     }
    ],
    "einkaufsstrasse_m": 1305
@@ -3401,14 +3837,14 @@
  },
  "feuerwehr": {
   "flaeche": 97.0,
-  "flaeche_streng": 93.4,
+  "flaeche_streng": 92.9,
   "einwohner": 99.8,
-  "einwohner_streng": 99.5,
+  "einwohner_streng": 99.3,
   "laengste": 12.1,
   "viertel": {
    "Altstadt": {
-    "mittel": 5.4,
-    "laengste": 8.6,
+    "mittel": 5.5,
+    "laengste": 8.7,
     "anteil": 100.0,
     "streng": 99.9,
     "ew": 15000
@@ -3421,78 +3857,78 @@
     "ew": 3800
    },
    "Kurviertel": {
-    "mittel": 5.8,
-    "laengste": 7.2,
-    "anteil": 100.0,
-    "streng": 100.0,
+    "mittel": 6.2,
+    "laengste": 10.1,
+    "anteil": 99.9,
+    "streng": 95.1,
     "ew": 1800
    },
    "Bahnhofsviertel": {
     "mittel": 5.5,
-    "laengste": 7.4,
+    "laengste": 7.5,
     "anteil": 100.0,
     "streng": 100.0,
     "ew": 7400
    },
    "Theaterviertel": {
-    "mittel": 6.4,
-    "laengste": 8.2,
+    "mittel": 5.8,
+    "laengste": 7.8,
     "anteil": 100.0,
     "streng": 100.0,
     "ew": 4400
    },
    "Barockviertel": {
     "mittel": 5.4,
-    "laengste": 6.8,
+    "laengste": 8.4,
     "anteil": 100.0,
     "streng": 100.0,
     "ew": 5900
    },
    "Südviertel": {
-    "mittel": 4.1,
-    "laengste": 5.1,
+    "mittel": 4.0,
+    "laengste": 5.3,
     "anteil": 100.0,
     "streng": 100.0,
     "ew": 3100
    },
    "Klosterviertel": {
-    "mittel": 4.4,
-    "laengste": 6.3,
+    "mittel": 4.7,
+    "laengste": 9.3,
     "anteil": 100.0,
-    "streng": 100.0,
+    "streng": 98.3,
     "ew": 2000
    },
    "Mühlenviertel": {
-    "mittel": 3.6,
-    "laengste": 6.0,
+    "mittel": 3.7,
+    "laengste": 6.1,
     "anteil": 100.0,
     "streng": 100.0,
     "ew": 1700
    },
    "Ostviertel": {
-    "mittel": 6.3,
+    "mittel": 6.2,
     "laengste": 8.3,
     "anteil": 100.0,
     "streng": 100.0,
     "ew": 3400
    },
    "Westviertel": {
-    "mittel": 3.4,
-    "laengste": 7.7,
+    "mittel": 3.7,
+    "laengste": 6.5,
     "anteil": 100.0,
     "streng": 100.0,
     "ew": 0
    },
    "Westhang": {
     "mittel": 4.9,
-    "laengste": 8.5,
+    "laengste": 9.5,
     "anteil": 100.0,
-    "streng": 100.0,
+    "streng": 98.0,
     "ew": 400
    },
    "Südrand": {
     "mittel": 4.5,
-    "laengste": 6.7,
+    "laengste": 6.6,
     "anteil": 100.0,
     "streng": 100.0,
     "ew": 200
@@ -3500,80 +3936,99 @@
    "Ostrand": {
     "mittel": 7.4,
     "laengste": 12.1,
-    "anteil": 86.2,
-    "streng": 69.1,
+    "anteil": 86.1,
+    "streng": 69.7,
     "ew": 700
    }
   },
   "bauten": {
    "Fußballstadion am Wasser": 7.3,
    "Arena zwischen den Häusern": 6.8,
-   "Kurpark mit Kurhaus": 5.4,
-   "Stadtpark": 5.2,
-   "Oper": 7.1,
-   "Großes Museum": 7.2,
-   "Kino": 6.8,
+   "Kurpark mit Kurhaus": 6.6,
+   "Stadtpark": 7.3,
+   "Oper": 7.2,
+   "Großes Museum": 6.6,
+   "Kino": 6.9,
    "Rathaus": 5.3,
    "Marktplatz": 5.8,
-   "Shoppingmall": 7.3,
-   "Supermarkt West": 2.2,
-   "Supermarkt Ost": 6.5,
-   "Schulzentrum": 3.4,
+   "Shoppingmall": 7.4,
+   "SB-Warenhaus West": 4.7,
+   "Supermarkt Ost": 6.4,
+   "Schulzentrum": 4.7,
    "Grundschule Altstadt West": 7.4,
-   "Grundschule Altstadt Ost": 3.7,
+   "Grundschule Altstadt Ost": 4.0,
    "Grundschule Bahnhofsviertel": 5.8,
    "Grundschule Hafenviertel": 6.6,
-   "Grundschule Barockviertel": 6.4,
-   "Grundschule Südviertel": 4.3,
-   "Grundschule Theaterviertel": 6.8,
-   "Grundschule Ostviertel": 5.6,
-   "Grundschule Westviertel": 2.7,
-   "Gymnasium am Barockviertel": 5.7,
-   "Gesamtschule Ost": 5.3,
-   "Hauptfriedhof": 6.7,
-   "Baumarkt mit Gartencenter": 2.4,
-   "Cash & Carry": 3.6,
-   "Möbelhaus": 3.8,
-   "Fachmärkte": 4.3,
-   "Schwimmbad": 5.9,
-   "Kletterpark": 6.2,
-   "Bowlinghalle": 6.2,
-   "Autohäuser": 3.0,
-   "Industriegebiet mit Güterbahnhof": 3.8,
-   "Läden und Gewerbe Ost": 7.5,
-   "Stadtkirche": 4.7,
+   "Grundschule Barockviertel": 5.9,
+   "Grundschule Südviertel": 4.4,
+   "Grundschule Theaterviertel": 5.8,
+   "Grundschule Ostviertel": 5.9,
+   "Gymnasium am Barockviertel": 5.4,
+   "Gesamtschule Ost": 5.8,
+   "Hauptfriedhof": 6.6,
+   "Baumarkt mit Gartencenter": 3.3,
+   "Cash & Carry": 4.6,
+   "Möbelhaus": 4.2,
+   "Fachmärkte": 4.0,
+   "Schwimmbad": 6.5,
+   "Kletterpark": 6.7,
+   "Bowlinghalle": 6.6,
+   "Autohäuser": 3.7,
+   "Industriegebiet mit Güterbahnhof": 5.3,
+   "Läden und Gewerbe Ost": 8.1,
+   "Stadtkirche": 4.9,
    "Hafenkirche": 6.3,
-   "Kurkapelle": 5.3,
+   "Kurkapelle": 5.4,
    "Kirche am Bahnhof": 6.1,
    "Nordkirche": 5.2,
-   "Theaterkirche": 6.4,
-   "Hofkirche": 5.8,
-   "Pfarrkirche am Park": 4.8,
-   "Südkirche": 3.9,
-   "Mühlenkirche": 2.3,
-   "Ostkirche": 7.2,
-   "Kirche an der Ostallee": 7.0,
-   "Westkirche": 3.1,
+   "Theaterkirche": 6.1,
+   "Hofkirche": 6.1,
+   "Pfarrkirche am Park": 4.6,
+   "Südkirche": 4.5,
+   "Mühlenkirche": 2.2,
+   "Ostkirche": 6.9,
+   "Kirche an der Ostallee": 6.8,
    "Hangkapelle": 3.4,
    "Feldkapelle": 5.1,
-   "Seekapelle": 6.4,
-   "Krankenhaus": 7.7,
-   "Feuerwache": 1.9,
-   "Polizei": 4.5,
-   "Gericht und Hauptpost": 5.3,
-   "Stadtbibliothek und Volkshochschule": 7.8,
-   "Schauspielhaus": 7.4,
-   "Markthalle": 3.6,
-   "Busbahnhof": 3.7,
-   "Straßenbahnhof": 2.5,
-   "Sportplätze": 4.9,
-   "Bauhof und Wertstoffhof": 3.9,
-   "Stadtwerke und Umspannwerk": 4.3,
-   "Klärwerk": 4.5,
-   "Römisches Bad": 5.2,
-   "Römisches Amphitheater": 7.3,
-   "Römische Tempelruine": 5.4,
-   "Feuerwache West": 1.9
+   "Seekapelle": 6.5,
+   "Krankenhaus": 8.0,
+   "Feuerwache": 2.5,
+   "Polizei": 5.0,
+   "Gericht und Hauptpost": 5.5,
+   "Stadtbibliothek und Volkshochschule": 6.8,
+   "Schauspielhaus": 7.1,
+   "Markthalle": 3.9,
+   "Busbahnhof": 3.3,
+   "Straßenbahnhof": 2.8,
+   "Sportplätze": 5.8,
+   "Bauhof und Wertstoffhof": 4.9,
+   "Stadtwerke und Umspannwerk": 4.7,
+   "Klärwerk": 4.4,
+   "Römisches Bad": 5.9,
+   "Römisches Amphitheater": 6.9,
+   "Römische Tempelruine": 6.8,
+   "Feuerwache West": 2.1,
+   "Wellnessbad mit Freibad": 6.4,
+   "Kurpark am Hang": 6.8,
+   "Jugendstilbad": 3.8,
+   "Flussfreibad": 3.7,
+   "Campingplatz": 6.8,
+   "Pflegeheim am Kurpark": 4.9,
+   "Pflegeheim am Stadtpark": 6.1,
+   "Pflegeheim im Südviertel": 4.7,
+   "Pflegeheim am Klosterpark": 2.7,
+   "Pflegeheim an der Ostallee": 6.2,
+   "Wertstoffhof Süd": 2.8,
+   "Wertstoffhof Ost": 7.3,
+   "Tankstelle Süd": 2.7,
+   "Tankstelle West": 3.2,
+   "Tankstelle Nordost": 6.1,
+   "Altes Südtor": 4.2,
+   "Rest der Stadtmauer": 6.4,
+   "Burgruine": 6.2,
+   "Ruine der Siechenkapelle": 5.3,
+   "Römischer Aquädukt": 6.6,
+   "Römischer Gutshof": 4.2
   }
  }
 }
