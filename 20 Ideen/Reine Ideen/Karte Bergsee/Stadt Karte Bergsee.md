@@ -97,25 +97,32 @@ Arena, Stadion, Oper, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Geb
 
 „Wir lockern die Altstadt und den Teil des Ostviertels der am See liegt auf und nehmen Straßen weg. Und wir fügen kleine Parks in bestehende Blöcke ein, also die den ganzen Block einnehmen und von der Gasse umrahmt werden. Kleine Plätze, kleine Gartenblocks dazu, jedes Viertel bekommt einen Marktplatz, Mühlenviertel und der äußere Teil (Weg vom See) bekommt Einfamilienhäuser und dementsprechend losere Bebauung mit freistehenden Grundstücken, Häusern mit großen Gärten und ein paar Höfen (ohne Landwirtschaftliche Nutzung, nur zum wohnen). Dazu kommt ins Bahnhofsviertel an die Grenze zum Kurviertel ein großes Kurhotel, ins Südviertel ein Art-Deco Hotel über einen Block und am Ufer Boulevard stehen höchstens Läden, Restaurants, Cafés, bars und kleine Pensionen.“ (Simon, 01.01.2027, 22:25)
 
+„Passt. 55.000 sind auch okay. Einmal wollte ich 100.000 und kam bei 3 Millionen raus. Von daher ist das ne solide Leistung von uns. Lass uns als nächstes die Stile der Viertel festlegen (bei manchen steht es ja schon fest) ein Art-deco Viertel ist aber auch okay. Das kommt entsprechend ins Südviertel. Lass uns aber erstmal festlegen welche Baustile wir nehmen bevor wir was zeichnen. Barock ist klar, beim Stadion würde ich entsprechend dem Stadion die Belle Epoque nehmen. Im Kurviertel würde ich Villen und Häuser im antiken historimus setzen. Das Klosterviertel bekommt Häuser aus der Zeit der romanischen Kirche, die Altstadt wird malerisch schön mit Fachwerk, aber nicht nur. Das Bahnhofsviertel wird im Stile der Gründerzeit. Was schlägst du für den Rest vor? Das Westviertel lassen wir erstmal aus, da siedeln wir später noch kleine mittelständische Betriebe an.“ (Simon, 01.01.2027, 22:53)
+
+„Ja. Das passt so. An einen Boulevard in der Altstadt setzen wir noch Häuser wie in der Edinburgher Old Town. Am besten am Übergang Klosterviertel - Altstadt.
+Was wir auf jedenfall machen ist für jedes Gebäude, das kein Landhaus, Villa oder Einfamilienhaus ist 1-2 oder sogar 3 Geschosse weniger zu nehmen als üblich, sonst schießen unsere Einwohner wieder nach oben. Es ist also eine eher flache Stadt. Was in die Altstadt noch müsste wären Kreisverwaltung, Landgericht (sofern wir beides noch nicht haben)“ (Simon, 01.01.2027, 22:58)
+
+Welches Viertel welchen Baustil und wie viele Geschosse hat, steht in [[Baustile Karte Bergsee]].
+
 | Viertel | Fläche | Einwohner | Gedanke |
 |---|---|---|---|
-| **Altstadt** | 199 ha | 11.000 | älter als der Rest, enge Gassen, Kathedrale; der Wallring umschließt den ältesten Kern |
-| **Hafenviertel** | 62 ha | 3.400 | Hotels, Kaufhäuser und Cafés am Fähranleger |
-| **Kurviertel** | 91 ha | 1.300 | Kurhaus, Kurparks, römisches Bad, Wellnessbad, Villen und kleine Pensionen, am Westrand der Campingplatz |
-| **Bahnhofsviertel** | 124 ha | 8.700 | Belle Époque: Mietshäuser, Passagen, Hotels, an der Grenze zum Kurviertel das Kurhotel |
-| **Theaterviertel** | 79 ha | 5.300 | Beaux-Arts: Theater, Museen, römisches Amphitheater, große Mietshäuser |
-| **Barockviertel** | 108 ha | 6.300 | barocke Stadterweiterung vor der Altstadt: Ämter, Bürgerhäuser, Stadtpark |
-| **Südviertel** | 52 ha | 4.500 | Wohnblöcke mit Höfen, Markthalle, Jugendstilbad, Art-déco-Hotel |
-| **Klosterviertel** | 143 ha | 2.500 | Klosterkirche, Klostergarten und Klosterpark mit römischer Tempelruine, wenige Häuser |
-| **Mühlenviertel** | 139 ha | 1.700 | Einfamilienhäuser mit großen Gärten und Wohnhöfe, am Bach alte Mühlen und die Brauerei |
-| **Ostviertel** | 213 ha | 4.000 | am See neugotische Villen und Reihenhäuser, außen Einfamilienhäuser mit großen Gärten und Wohnhöfe; Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring |
+| **Altstadt** | 199 ha | 11.000 | älter als der Rest: Fachwerk in den engen Gassen, gotische Steinhäuser an Dom und Marktplatz, Renaissancegiebel an der Einkaufsstraße, hohe schmale Steinhäuser wie in Edinburgh am Klosterboulevard; Kathedrale, Rathaus, Kreisverwaltung, Landgericht |
+| **Hafenviertel** | 62 ha | 3.300 | Belle Époque: helle Häuser mit Mansarddach und Balkonen, Kaufhäuser und Cafés am Fähranleger und am Stadion |
+| **Kurviertel** | 91 ha | 1.400 | Villen und Häuser im antiken Historismus, Kurhaus, Kurparks, römisches Bad, Wellnessbad, am Westrand der Campingplatz |
+| **Bahnhofsviertel** | 124 ha | 8.300 | Gründerzeit: Stuckfassaden mit Läden im Erdgeschoss, Passagen, Büros, an der Grenze zum Kurviertel das Kurhotel |
+| **Theaterviertel** | 79 ha | 5.100 | Beaux-Arts: Theater, Museen, römisches Amphitheater, Häuser aus hellem Stein |
+| **Barockviertel** | 108 ha | 5.900 | barocke Stadterweiterung vor der Altstadt: Ämter, Bürgerhäuser, Stadtpark |
+| **Südviertel** | 52 ha | 4.400 | Art déco: Häuser um Höfe, Art-déco-Hotel, Jugendstilbad, dazu die ältere Markthalle |
+| **Klosterviertel** | 143 ha | 2.100 | romanische Steinhäuser dicht am Kloster, weiter außen Rundbogenstil; Klosterkirche, Klostergarten und Klosterpark mit römischer Tempelruine |
+| **Mühlenviertel** | 139 ha | 1.900 | Jugendstil-Landhäuser mit großen Gärten und Wohnhöfe, am Bach alte Mühlen und die Brauerei aus Backstein |
+| **Ostviertel** | 213 ha | 4.000 | am See Neugotik in rotem Backstein, außen Gartenstadt um 1910 mit Einfamilienhäusern und Wohnhöfen; Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring |
 | **Westviertel** | 147 ha | 0 | hinter den Gleisen, reines Gewerbegebiet ohne Wohnungen: Industrie, Güterbahnhof, locker verteilte Märkte in heutiger Bauweise |
 | **Westhang** | 282 ha | 400 | lose bebaut, Landhäuser und Obstwiesen am Hang |
 | **Südrand** | 166 ha | 200 | lose bebaut, Felder und Höfe |
 | **Ostrand** | 492 ha | 700 | lose bebaut, Felder und Höfe, Hauptfriedhof, Badestrand |
-| **zusammen** | 2.297 ha | **50.000** | |
+| **zusammen** | 2.297 ha | **48.700** | |
 
-Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe liegt genau an Simons Grenze von 50.000. In die gezeichneten Blöcke passen nach dem Auflockern rund 54.900 statt 64.500 Menschen, siehe [[Gassen Karte Bergsee]]. Alle Namen sind Arbeitsnamen.
+Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe liegt unter Simons Grenze von 50.000. Genau so viele Menschen passen mit den niedrigeren Häusern auch in die gezeichneten Blöcke, siehe [[Gassen Karte Bergsee]]. Alle Namen sind Arbeitsnamen.
 
 ## Ändern
 Eckpunkte, Viertel und Dichten stehen oben in `stadt.py`. Danach `python3 karte.py` ausführen.

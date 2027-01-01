@@ -2399,7 +2399,7 @@
   }
  },
  "stadt": {
-  "einwohner": 50000,
+  "einwohner": 48700,
   "viertel": {
    "Altstadt": {
     "ha": 199.0,
@@ -2407,35 +2407,35 @@
    },
    "Hafenviertel": {
     "ha": 62.0,
-    "einwohner": 3400
+    "einwohner": 3300
    },
    "Kurviertel": {
     "ha": 91.0,
-    "einwohner": 1300
+    "einwohner": 1400
    },
    "Bahnhofsviertel": {
     "ha": 124.0,
-    "einwohner": 8700
+    "einwohner": 8300
    },
    "Theaterviertel": {
     "ha": 79.0,
-    "einwohner": 5300
+    "einwohner": 5100
    },
    "Barockviertel": {
     "ha": 108.0,
-    "einwohner": 6300
+    "einwohner": 5900
    },
    "Südviertel": {
     "ha": 52.0,
-    "einwohner": 4500
+    "einwohner": 4400
    },
    "Klosterviertel": {
     "ha": 143.0,
-    "einwohner": 2500
+    "einwohner": 2100
    },
    "Mühlenviertel": {
     "ha": 139.0,
-    "einwohner": 1700
+    "einwohner": 1900
    },
    "Ostviertel": {
     "ha": 213.0,
@@ -2621,39 +2621,45 @@
   },
   "klosterpark_ha": 43.6,
   "klostergarten_ha": 2.9,
-  "baeume": 12586,
+  "baeume": 12609,
   "gassen": {
    "Altstadt": {
     "einwohner": 11000,
     "haeuser": {
      "Kern": {
       "haeuser": 2190,
-      "geschosse": 2.8,
-      "nutzflaeche_ha": 41.5,
-      "platz_ew": 5000
+      "geschosse": 2.6,
+      "nutzflaeche_ha": 38.5,
+      "platz_ew": 4600
      },
      "Erweiterung": {
-      "haeuser": 1410,
-      "geschosse": 3.2,
-      "nutzflaeche_ha": 57.2,
-      "platz_ew": 6900
+      "haeuser": 1340,
+      "geschosse": 3,
+      "nutzflaeche_ha": 51.0,
+      "platz_ew": 6100
+     },
+     "Edinburgher Häuser": {
+      "haeuser": 70,
+      "geschosse": 5.0,
+      "nutzflaeche_ha": 2.8,
+      "platz_ew": 300
      }
     },
-    "gassen": 243,
+    "gassen": 242,
     "km": {
      "haupt": 12.1,
-     "gasse": 17.4,
+     "gasse": 16.8,
      "gang": 4.5
     },
-    "bloecke": 248,
+    "bloecke": 246,
     "block_ha_mittel": 0.51,
     "block_ha": [
      0.28,
-     0.5,
-     0.76
+     0.49,
+     0.79
     ],
-    "bauland_ha": 126.8,
-    "gassen_ha": 17.4,
+    "bauland_ha": 125.7,
+    "gassen_ha": 17.1,
     "ew_je_ha_block": 87,
     "bruecken": 2,
     "bachbruecken": 0,
@@ -2661,11 +2667,11 @@
     "plaetze": 10,
     "park": {
      "anzahl": 11,
-     "ha": 9.2
+     "ha": 9.4
     },
     "garten": {
      "anzahl": 14,
-     "ha": 8.1
+     "ha": 7.9
     },
     "platz": {
      "anzahl": 7,
@@ -2678,13 +2684,13 @@
     "tiefster_block_m": 54
    },
    "Hafenviertel": {
-    "einwohner": 3400,
+    "einwohner": 3300,
     "haeuser": {
      "Belle Époque": {
       "haeuser": 520,
-      "geschosse": 4.2,
-      "nutzflaeche_ha": 41.6,
-      "platz_ew": 3700
+      "geschosse": 3.7,
+      "nutzflaeche_ha": 36.6,
+      "platz_ew": 3300
      }
     },
     "gassen": 63,
@@ -2702,7 +2708,7 @@
     ],
     "bauland_ha": 34.7,
     "gassen_ha": 11.3,
-    "ew_je_ha_block": 98,
+    "ew_je_ha_block": 95,
     "bruecken": 0,
     "bachbruecken": 0,
     "treppen": 0,
@@ -2726,13 +2732,13 @@
     "tiefster_block_m": 41
    },
    "Bahnhofsviertel": {
-    "einwohner": 8700,
+    "einwohner": 8300,
     "haeuser": {
-     "Belle Époque": {
+     "Gründerzeit": {
       "haeuser": 1220,
-      "geschosse": 4.4,
-      "nutzflaeche_ha": 106.7,
-      "platz_ew": 9600
+      "geschosse": 3.8,
+      "nutzflaeche_ha": 92.2,
+      "platz_ew": 8300
      }
     },
     "gassen": 155,
@@ -2750,7 +2756,7 @@
     ],
     "bauland_ha": 75.6,
     "gassen_ha": 26.9,
-    "ew_je_ha_block": 115,
+    "ew_je_ha_block": 110,
     "bruecken": 0,
     "bachbruecken": 0,
     "treppen": 0,
@@ -2774,13 +2780,13 @@
     "tiefster_block_m": 45
    },
    "Theaterviertel": {
-    "einwohner": 5300,
+    "einwohner": 5100,
     "haeuser": {
      "Beaux-Arts": {
       "haeuser": 690,
-      "geschosse": 4.2,
-      "nutzflaeche_ha": 57.8,
-      "platz_ew": 5800
+      "geschosse": 3.7,
+      "nutzflaeche_ha": 50.9,
+      "platz_ew": 5100
      }
     },
     "gassen": 80,
@@ -2798,7 +2804,7 @@
     ],
     "bauland_ha": 43.9,
     "gassen_ha": 14.8,
-    "ew_je_ha_block": 121,
+    "ew_je_ha_block": 116,
     "bruecken": 0,
     "bachbruecken": 2,
     "treppen": 0,
@@ -2822,13 +2828,13 @@
     "tiefster_block_m": 44
    },
    "Barockviertel": {
-    "einwohner": 6300,
+    "einwohner": 5900,
     "haeuser": {
      "Barock": {
       "haeuser": 1040,
-      "geschosse": 3.6,
-      "nutzflaeche_ha": 58.7,
-      "platz_ew": 7000
+      "geschosse": 3,
+      "nutzflaeche_ha": 48.9,
+      "platz_ew": 5900
      }
     },
     "gassen": 109,
@@ -2846,7 +2852,7 @@
     ],
     "bauland_ha": 52.7,
     "gassen_ha": 16.8,
-    "ew_je_ha_block": 120,
+    "ew_je_ha_block": 112,
     "bruecken": 0,
     "bachbruecken": 1,
     "treppen": 0,
@@ -2870,13 +2876,13 @@
     "tiefster_block_m": 47
    },
    "Südviertel": {
-    "einwohner": 4500,
+    "einwohner": 4400,
     "haeuser": {
-     "Wohnblöcke": {
+     "Art déco": {
       "haeuser": 510,
-      "geschosse": 4,
-      "nutzflaeche_ha": 35.9,
-      "platz_ew": 5000
+      "geschosse": 3.5,
+      "nutzflaeche_ha": 31.4,
+      "platz_ew": 4400
      }
     },
     "gassen": 60,
@@ -2894,7 +2900,7 @@
     ],
     "bauland_ha": 30.5,
     "gassen_ha": 9.4,
-    "ew_je_ha_block": 147,
+    "ew_je_ha_block": 144,
     "bruecken": 0,
     "bachbruecken": 2,
     "treppen": 0,
@@ -2918,13 +2924,13 @@
     "tiefster_block_m": 46
    },
    "Klosterviertel": {
-    "einwohner": 2500,
+    "einwohner": 2100,
     "haeuser": {
-     "Villen und Gärten": {
+     "Romanik und Rundbogenstil": {
       "haeuser": 390,
-      "geschosse": 3,
-      "nutzflaeche_ha": 20.6,
-      "platz_ew": 2900
+      "geschosse": 2.2,
+      "nutzflaeche_ha": 15.1,
+      "platz_ew": 2100
      }
     },
     "gassen": 79,
@@ -2942,7 +2948,7 @@
     ],
     "bauland_ha": 70.0,
     "gassen_ha": 12.9,
-    "ew_je_ha_block": 36,
+    "ew_je_ha_block": 30,
     "bruecken": 0,
     "bachbruecken": 0,
     "treppen": 0,
@@ -2966,7 +2972,7 @@
     "tiefster_block_m": 73
    },
    "Mühlenviertel": {
-    "einwohner": 1700,
+    "einwohner": 1900,
     "haeuser": {
      "Einfamilienhäuser mit Gärten": {
       "haeuser": 639,
@@ -2990,7 +2996,7 @@
     ],
     "bauland_ha": 87.0,
     "gassen_ha": 13.2,
-    "ew_je_ha_block": 20,
+    "ew_je_ha_block": 22,
     "bruecken": 0,
     "bachbruecken": 2,
     "treppen": 0,
@@ -3014,7 +3020,7 @@
     "tiefster_block_m": 58
    },
    "Kurviertel": {
-    "einwohner": 1300,
+    "einwohner": 1400,
     "haeuser": {
      "Villen": {
       "haeuser": 210,
@@ -3038,7 +3044,7 @@
     ],
     "bauland_ha": 29.6,
     "gassen_ha": 4.9,
-    "ew_je_ha_block": 44,
+    "ew_je_ha_block": 47,
     "bruecken": 0,
     "bachbruecken": 0,
     "treppen": 0,
@@ -3066,9 +3072,9 @@
     "haeuser": {
      "Villen und Reihenhäuser": {
       "haeuser": 410,
-      "geschosse": 3,
-      "nutzflaeche_ha": 15.6,
-      "platz_ew": 2500
+      "geschosse": 2.5,
+      "nutzflaeche_ha": 13.0,
+      "platz_ew": 2100
      },
      "Einfamilienhäuser mit Gärten": {
       "haeuser": 629,
@@ -3166,11 +3172,11 @@
   },
   "bau": {
    "bedarf": {
-    "jahrgang": 575,
-    "grund": 2300,
-    "mittel": 3450,
-    "oben": 690,
-    "beruf": 1035
+    "jahrgang": 560,
+    "grund": 2240,
+    "mittel": 3360,
+    "oben": 672,
+    "beruf": 1008
    },
    "schulzentrum": {
     "Grundschule": 200,
@@ -3694,7 +3700,7 @@
     },
     {
      "nr": 55,
-     "name": "Gericht und Hauptpost",
+     "name": "Amtsgericht und Hauptpost",
      "viertel": "Barockviertel",
      "ha": 0.71,
      "l": 110,
@@ -4024,6 +4030,24 @@
      "l": 104,
      "b": 84,
      "wunsch": true
+    },
+    {
+     "nr": 92,
+     "name": "Kreisverwaltung",
+     "viertel": "Altstadt",
+     "ha": 0.53,
+     "l": 92,
+     "b": 58,
+     "wunsch": true
+    },
+    {
+     "nr": 93,
+     "name": "Landgericht",
+     "viertel": "Altstadt",
+     "ha": 0.58,
+     "l": 104,
+     "b": 56,
+     "wunsch": true
     }
    ],
    "einkaufsstrasse_m": 1305
@@ -4033,7 +4057,7 @@
   "flaeche": 97.0,
   "flaeche_streng": 92.9,
   "einwohner": 99.8,
-  "einwohner_streng": 99.3,
+  "einwohner_streng": 99.2,
   "laengste": 12.1,
   "viertel": {
    "Altstadt": {
@@ -4048,56 +4072,56 @@
     "laengste": 7.3,
     "anteil": 100.0,
     "streng": 100.0,
-    "ew": 3400
+    "ew": 3300
    },
    "Kurviertel": {
     "mittel": 6.2,
     "laengste": 10.1,
     "anteil": 99.9,
     "streng": 95.1,
-    "ew": 1300
+    "ew": 1400
    },
    "Bahnhofsviertel": {
     "mittel": 5.5,
     "laengste": 7.5,
     "anteil": 100.0,
     "streng": 100.0,
-    "ew": 8700
+    "ew": 8300
    },
    "Theaterviertel": {
     "mittel": 5.8,
     "laengste": 7.8,
     "anteil": 100.0,
     "streng": 100.0,
-    "ew": 5300
+    "ew": 5100
    },
    "Barockviertel": {
     "mittel": 5.4,
     "laengste": 8.3,
     "anteil": 100.0,
     "streng": 100.0,
-    "ew": 6300
+    "ew": 5900
    },
    "Südviertel": {
     "mittel": 4.1,
     "laengste": 5.3,
     "anteil": 100.0,
     "streng": 100.0,
-    "ew": 4500
+    "ew": 4400
    },
    "Klosterviertel": {
     "mittel": 4.7,
     "laengste": 9.2,
     "anteil": 100.0,
     "streng": 98.4,
-    "ew": 2500
+    "ew": 2100
    },
    "Mühlenviertel": {
     "mittel": 3.7,
     "laengste": 6.3,
     "anteil": 100.0,
     "streng": 100.0,
-    "ew": 1700
+    "ew": 1900
    },
    "Ostviertel": {
     "mittel": 6.2,
@@ -4188,7 +4212,7 @@
    "Krankenhaus": 8.0,
    "Feuerwache": 2.5,
    "Polizei": 5.0,
-   "Gericht und Hauptpost": 5.5,
+   "Amtsgericht und Hauptpost": 5.5,
    "Stadtbibliothek und Volkshochschule": 6.8,
    "Schauspielhaus": 7.1,
    "Markthalle": 3.9,
@@ -4224,7 +4248,9 @@
    "Römischer Aquädukt": 6.6,
    "Römischer Gutshof": 4.2,
    "Kurhotel": 6.1,
-   "Art-déco-Hotel": 4.9
+   "Art-déco-Hotel": 4.9,
+   "Kreisverwaltung": 4.1,
+   "Landgericht": 4.8
   }
  }
 }

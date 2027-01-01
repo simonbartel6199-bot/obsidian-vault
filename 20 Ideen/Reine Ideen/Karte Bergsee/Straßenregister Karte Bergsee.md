@@ -88,7 +88,7 @@ Alle Nummern stehen auf [[Karte Bergsee Altstadt.svg]], jeder Verlauf in `Strass
 | Art | Nummern | zusammen |
 |---|---|---|
 | Hauptgasse | 16 | 12,1 km |
-| Gasse | 166 | 17,4 km |
+| Gasse | 165 | 16,8 km |
 | Gässchen, nur zu Fuß | 61 | 4,5 km |
 
 ## Straßen: Hafenviertel

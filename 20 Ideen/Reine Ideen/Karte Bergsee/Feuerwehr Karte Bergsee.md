@@ -56,11 +56,11 @@ Von den Bauplätzen liegen Läden und Gewerbe Ost (8,0 min), Krankenhaus (8,0) u
 |---|---|
 | **Stand jetzt** | 99,8 % |
 | **Altstadttunnel gesperrt** | 99,6 % |
-| **Uhr läuft schon ab dem Notruf**, mit 1,5 Minuten Gespräch | 99,3 % |
-| **Alle fahren 20 % langsamer** | 99,3 % |
-| **Nur die Hauptwache**, zum Vergleich | 99,2 %, ab dem Notruf 92,6 % |
-| **Nachts mit Freiwilligen**, 4 Minuten bis zum Ausrücken | 96,0 % |
-| **Nachts mit Freiwilligen**, 5 Minuten | 79,5 % |
+| **Uhr läuft schon ab dem Notruf**, mit 1,5 Minuten Gespräch | 99,2 % |
+| **Alle fahren 20 % langsamer** | 99,2 % |
+| **Nur die Hauptwache**, zum Vergleich | 99,1 %, ab dem Notruf 92,5 % |
+| **Nachts mit Freiwilligen**, 4 Minuten bis zum Ausrücken | 95,9 % |
+| **Nachts mit Freiwilligen**, 5 Minuten | 79,3 % |
 | **Nachts mit Freiwilligen**, 6 Minuten | 49,8 % |
 
 **Nachts** rücken nach dem Entwurf in [[Idee Feuerwache]] Freiwillige aus, die erst zur Wache kommen müssen. Hessen rechnet dafür mit [5 Minuten](https://www.feuerwehr-hessen.de/medias/pdf-downloads/bedarfsplanung-2015-06-11.pdf). Dann reichen 10 Minuten nur noch für knapp vier Fünftel der Einwohner.

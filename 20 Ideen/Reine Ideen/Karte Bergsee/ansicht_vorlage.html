@@ -178,11 +178,12 @@ baum.forEach(([x,y,r],i)=>{const h=oben(x,y),z=(i*37%17)/17;I.setMatrixAt(i,m4.c
 {const P=[],C=[],rgb=f=>[1,3,5].map(i=>parseInt(f.slice(i,i+2),16)/255);for(const [x,y,l,b,w,h,f,ab] of ST.klotz){const c=Math.cos(w),s=Math.sin(w),e=[[-1,-1],[1,-1],[1,1],[-1,1]].map(([i,j])=>[x+i*l/2*c-j*b/2*s,y+i*l/2*s+j*b/2*c]),hs=e.map(q=>oben(...q)),u=Math.min(...hs)-1+(ab?ab+1:0),o=(Math.min(...hs)+Math.max(...hs))/2+h,D=rgb(f),p=(q,z)=>[q[0]-B/2,z,q[1]-L/2],tri=(a,b,c,F)=>{P.push(...a,...b,...c);for(let i=0;i<3;i++)C.push(...F)};
 e.forEach((a,i)=>{const q=e[(i+1)%4],n=[(a[0]+q[0])/2-x,(a[1]+q[1])/2-y],k=Math.hypot(...n),t=.62+.38*Math.max(0,(n[0]*sonne.x+n[1]*sonne.z)/k),F=[.90*t,.84*t,.73*t];tri(p(a,u),p(q,u),p(q,o),F);tri(p(a,u),p(q,o),p(a,o),F)});const F=D.map(v=>v*.55+.32);tri(p(e[0],o),p(e[1],o),p(e[2],o),F);tri(p(e[0],o),p(e[2],o),p(e[3],o),F)}
 const G=new THREE.BufferGeometry();G.setAttribute('position',new THREE.Float32BufferAttribute(P,3));G.setAttribute('color',new THREE.Float32BufferAttribute(C,3));const M=new THREE.Mesh(G,new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide}));M.frustumCulled=false;S.add(M)}
-// Einfamilienhäuser und Wohnhöfe mit Satteldach
-{const P=[],C=[],H=ST.haus,DF=[[.62,.33,.24],[.55,.29,.22],[.45,.41,.40],[.68,.40,.27]],WF=[[.93,.89,.80],[.90,.82,.68],[.86,.86,.82],[.91,.78,.66]];for(let k=0;k<H.length;k+=6){const [x,y,l,b,w,h]=H.slice(k,k+6),c=Math.cos(w),s=Math.sin(w),g=oben(x,y),i=k/6,D=DF[i*7%4],W=WF[(i*5+2)%4],o=g+h,fi=o+b*.45,p=(u,v,z)=>[x+u*c-v*s-B/2,z,y+u*s+v*c-L/2];
+// Häuser mit Satteldach: Einfamilienhäuser und Wohnhöfe, dann die Steinhäuser mit Schieferdach wie in Edinburgh
+for(const [H,DF,WF,F] of [[ST.haus,[[.62,.33,.24],[.55,.29,.22],[.45,.41,.40],[.68,.40,.27]],[[.93,.89,.80],[.90,.82,.68],[.86,.86,.82],[.91,.78,.66]],0],[ST.stein,[[.30,.32,.36],[.34,.35,.38],[.27,.29,.33],[.33,.33,.35]],[[.70,.64,.54],[.62,.58,.52],[.76,.69,.57],[.66,.58,.47]],1]]){const P=[],C=[];for(let k=0;k<H.length;k+=6){const [x,y,l,b,w,h]=H.slice(k,k+6),c=Math.cos(w),s=Math.sin(w),g=oben(x,y),i=k/6,D=DF[i*7%4],W=WF[(i*5+2)%4],o=g+h,fi=o+b*.45,p=(u,v,z)=>[x+u*c-v*s-B/2,z,y+u*s+v*c-L/2];
 const tri=(F,u,v,z,...q)=>{const e=Math.hypot(u,v,z)||1,a=(u*c-v*s)/e,r=(u*s+v*c)/e,t=.6+.42*Math.max(0,a*sonne.x+r*sonne.z+z/e*sonne.y);for(const n of q){P.push(...n);C.push(F[0]*t,F[1]*t,F[2]*t)}},a=l/2,d=b/2,ue=.5,u=g-1.5;
 for(const j of [-1,1]){const A=p(-a,j*d,u),E=p(a,j*d,u),G=p(a,j*d,o),K=p(-a,j*d,o);tri(W,0,j,0,A,E,G,A,G,K);const M=p(j*a,-d,u),N=p(j*a,d,u),Q=p(j*a,d,o),R=p(j*a,-d,o);tri(W,j,0,0,M,N,Q,M,Q,R,R,Q,p(j*a,0,fi));
-const T=p(-a-ue,j*(d+ue),o-.45*ue*2),U=p(a+ue,j*(d+ue),o-.45*ue*2),V=p(a+ue,0,fi+.1),X=p(-a-ue,0,fi+.1);tri(D,0,j*.9,1,T,U,V,T,V,X)}}
+const T=p(-a-ue,j*(d+ue),o-.45*ue*2),U=p(a+ue,j*(d+ue),o-.45*ue*2),V=p(a+ue,0,fi+.1),X=p(-a-ue,0,fi+.1);tri(D,0,j*.9,1,T,U,V,T,V,X)}
+if(F)for(const j of [-1,1])for(let e=1.3;e<h-1.6;e+=2.9){const f=[.24,.25,.28],z=g+e;for(const [n,q,r] of [[a,(t,z)=>p(t,j*(d+.05),z),1],[d,(t,z)=>p(j*(a+.05),t,z),0]])for(let t=-n+1;t<n-1.4;t+=2.3)tri(f,r?0:j,r?j:0,0,q(t,z),q(t+1,z),q(t+1,z+1.5),q(t,z),q(t+1,z+1.5),q(t,z+1.5))}}
 const G=new THREE.BufferGeometry();G.setAttribute('position',new THREE.Float32BufferAttribute(P,3));G.setAttribute('color',new THREE.Float32BufferAttribute(C,3));const M=new THREE.Mesh(G,new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide}));M.frustumCulled=false;S.add(M)}
 // Alleebäume an den Boulevards und an der Uferpromenade
 {const b=ST.baeume,n=b.length/2,K=new THREE.IcosahedronGeometry(1,1),kp=K.attributes.position,kf=[];for(let i=0;i<kp.count;i++){const q=.62+.38*(kp.getX(i)*sonne.x+kp.getY(i)*sonne.y+kp.getZ(i)*sonne.z);kf.push(q,q,q)}K.setAttribute('color',new THREE.Float32BufferAttribute(kf,3));
@@ -222,6 +223,8 @@ const BL={'Überblick':[23500,81000,29000,18000,33000,0,`${B/1000} × ${L/1000} 
 'Tempelruine':[20395,43262,45,20480,43190,0,'Die römische Tempelruine am östlichen Ende des Klosterparks. Eine Allee führt vom Kloster hierher.'],
 'Freizeit im Ostviertel':[21990,43560,300,21500,43170,0,'Schwimmbad, Kletterpark und Bowlinghalle liegen nebeneinander am Stadtring.'],
 'Gassen der Altstadt':[18330,43330,420,18180,42560,0,'Die Altstadt von Süden: enge, krumme Gassen innerhalb des Wallrings, breitere und geradere davor. Häuser kommen später.'],
+'Edinburgher Häuser':[19345,43262,42,19100,43222,0,'Am Klosterboulevard stehen schmale, hohe Steinhäuser wie in der Old Town von Edinburgh, vier bis sechs Geschosse mit Schieferdach. Alle paar Häuser führt ein schmaler Durchgang nach hinten.'],
+'Landgericht und Kreisverwaltung':[18590,43090,170,18705,43350,0,'Am Wallring steht das Landgericht, dahinter an der Langen Gasse die Kreisverwaltung.'],
 'Gassen am Dom':[18420,42990,230,18180,42720,0,'Die Gassen zwischen Kathedrale, Marktplatz und See.'],
 'Gassen am Fluss':[19090,43190,230,18890,42880,0,'Die Brückengasse überquert den Fluss, an beiden Ufern läuft die Flussgasse.'],
 'Hafenviertel':[17390,42830,400,17370,41900,0,'Das Hafenviertel vom Sternplatz zum See: gerade Straßen, große Blöcke mit Innenhöfen. Gedacht für Hotels, Kaufhäuser und Cafés.'],
@@ -245,7 +248,7 @@ const BL={'Überblick':[23500,81000,29000,18000,33000,0,`${B/1000} × ${L/1000} 
 'Römischer Gutshof':[20330,44380,60,20300,44300,0,'Grundmauern eines römischen Gutshofs vor der Stadt.'],
 'Feuerwache West':[16330,43400,130,16243,43268,0,'Die kleine zweite Feuerwache an der Weststraße S 3.'],
 'Feuerwache':[19560,44120,170,19400,43790,0,'Die Feuerwache an der Ecke von Querboulevard und Zubringer.'],
-'Kurhotel':[16790,41730,150,16752,41455,0,'Das große Kurhotel im Bahnhofsviertel, gleich an der Grenze zum Kurviertel: drei Flügel um eine Vorfahrt mit Garten.'],
+'Kurhotel':[16790,41730,150,16752,41455,0,'Das große Kurhotel im Bahnhofsviertel, gleich an der Grenze zum Kurviertel: drei Flügel mit vier Geschossen um eine Vorfahrt mit Garten.'],
 'Art-déco-Hotel':[18800,44190,130,18606,44040,0,'Das Art-déco-Hotel füllt einen ganzen Block im Südviertel, vier Flügel um einen Lichthof.'],
 'Parkblock in der Altstadt':[18390,43130,110,18317,42940,0,'Kleine Parks nehmen in der Altstadt ganze Blöcke ein. Die Gassen laufen außen herum.'],
 'Marktplatz im Hafenviertel':[17425,41880,95,17425,41715,0,'Jedes Viertel hat jetzt einen Marktplatz, hier der im Hafenviertel mit Marktständen.'],
