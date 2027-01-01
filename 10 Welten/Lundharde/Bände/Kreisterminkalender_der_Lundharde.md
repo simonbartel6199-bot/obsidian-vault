@@ -69,11 +69,11 @@ dokumentart: register
 
 **Letztes Juliwochenende — Dorffest** · Anger · Ortsverein Sandhörn · *formelbasiert* · mit Shantychor und Feuerwehr
 
+**3. Samstag im August — Feuerwehrfest** · Gerätehaus · Feuerwehrverein Sandhörn · *formelbasiert*
+
 **Ganzer Advent — Beleuchtete Häuser im Dorfteil** · Dorfteil · die Bewohner · *beweglich* · fast alle Häuser sind geschmückt
 
 **Vor Weihnachten — Adventsfeuer am Kai** · Kai · Ortsverein Sandhörn · *lose* · statt eines Weihnachtsmarkts
-
-**Einmal im Jahr — Feuerwehrfest** · Gerätehaus · Feuerwehrverein Sandhörn · *lose* · der Termin ist *(offen)*
 
 ---
 
