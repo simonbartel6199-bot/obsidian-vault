@@ -65,6 +65,8 @@ Was ich noch gerne hätte: im Kurviertel ein altes römisches Bad (Bath gibt hie
 
 „Und noch ein paar mittelalterliche Reste und 1-2 römische Ruinen.“ (Simon, 01.01.2027, 20:51)
 
+„Wir lockern die Altstadt und den Teil des Ostviertels der am See liegt auf und nehmen Straßen weg. Und wir fügen kleine Parks in bestehende Blöcke ein, also die den ganzen Block einnehmen und von der Gasse umrahmt werden. Kleine Plätze, kleine Gartenblocks dazu, jedes Viertel bekommt einen Marktplatz, Mühlenviertel und der äußere Teil (Weg vom See) bekommt Einfamilienhäuser und dementsprechend losere Bebauung mit freistehenden Grundstücken, Häusern mit großen Gärten und ein paar Höfen (ohne Landwirtschaftliche Nutzung, nur zum wohnen). Dazu kommt ins Bahnhofsviertel an die Grenze zum Kurviertel ein großes Kurhotel, ins Südviertel ein Art-Deco Hotel über einen Block und am Ufer Boulevard stehen höchstens Läden, Restaurants, Cafés, bars und kleine Pensionen.“ (Simon, 01.01.2027, 22:25)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -83,7 +85,7 @@ Was ich noch gerne hätte: im Kurviertel ein altes römisches Bad (Bath gibt hie
 | Verkehr | Autobahn 14,9 km, Uferstraße 15,4 km, Bergstraße 28,7 km, vier Gleise 15,4 km, zwei Gleise 4,4 km im Tunnel, zwei Fähren, siehe [[Verkehr Karte Bergsee]] |
 | Landstraßen und Wege | 12 Landstraßen mit 227 km, 20 Hofzufahrten, 1.364 km Feldwege, siehe [[Straßenregister Karte Bergsee]] |
 | Höfe | 20 außerhalb der Orte, je 1.058 bis 1.895 ha, siehe [[Höfe Karte Bergsee]] |
-| Stadt, ca. 50.000 Einwohner | 23,0 km², 14 Viertel mit geplant 49.800 Einwohnern, 25,0 km Boulevards, siehe [[Stadt Karte Bergsee]] |
+| Stadt, ca. 50.000 Einwohner | 23,0 km², 14 Viertel mit geplant 50.000 Einwohnern, 25,0 km Boulevards, siehe [[Stadt Karte Bergsee]] |
 | Dorf Westufer, ca. 6.000 Einwohner | 9,0 km² |
 | Dorf Ostufer, knapp 500 Einwohner | 1,9 km² |
 | Inseldorf, ca. 2.500 Einwohner | 1,6 km², Süden der größten Insel (3,0 km²) |
@@ -166,12 +168,13 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `Feuerwehr Karte Bergsee.md` | Fahrzeiten von beiden Wachen in alle Viertel |
 | `Gassen Karte Bergsee.md` | Straßen und Gassen der elf dichten Viertel, Häuser und Einwohner |
 | `gassen.py` | zeichnet das Gassennetz und je Viertel ein Blatt |
+| `bloecke.py` | Parkblöcke, Gärten, kleine Plätze, Einfamilienhäuser, Wohnhöfe und Uferzeile; Anzahl je Viertel steht oben |
 | `Karte Bergsee Altstadt.svg` | die Altstadt groß, mit den Nummern aller Gassen |
 | `Karte Bergsee Hafenviertel.svg` | das Hafenviertel groß, mit den Nummern aller Straßen |
 | `Karte Bergsee Bahnhofsviertel.svg` | das Bahnhofsviertel groß, mit den Nummern aller Straßen |
 | `Karte Bergsee Theaterviertel.svg`, `Barockviertel.svg`, `Südviertel.svg`, `Klosterviertel.svg`, `Mühlenviertel.svg`, `Kurviertel.svg`, `Ostviertel.svg`, `Westviertel.svg` | die übrigen dichten Viertel groß, mit den Nummern aller Straßen |
 | `feuerwehr.py` | die Rechnung dazu und das Blatt Feuerwehr |
-| `bauplaetze.py` | Lage und Maße der 87 Bauplätze, Schulrechnung, Parks |
+| `bauplaetze.py` | Lage und Maße der 89 Bauplätze, Schulrechnung, Parks |
 | `stadt.py` | das Gerüst der Stadt; Eckpunkte, Viertel und Dichten stehen oben in `WEGE` und `VIERTEL` |
 | `wegenetz.npz` | die festgelegten Linien der Landstraßen, Zufahrten und Feldwege |
 | `hoefe.py` | die 20 Höfe; Standorte und Platzbedarf stehen oben in `STANDORTE`, `LAGE` und `BEDARF` |

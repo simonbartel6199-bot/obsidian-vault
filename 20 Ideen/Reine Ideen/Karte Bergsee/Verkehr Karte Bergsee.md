@@ -86,7 +86,7 @@ Jede Straße steht mit Nummer, Länge und Verlauf im [[Straßenregister Karte Be
 Beide Bahnstrecken liegen auf einer einzigen durchgehenden Linie. In der Stadt sind sie seit dem Durchgangsbahnhof verbunden. Im Dorf fehlen bis zu einem Bahnhof im Flachen 2,0 km; das Stück ist auf der Karte gepunktet und soll frei bleiben. Wird es gebaut, passt alles ohne Knick und ohne Umbau zusammen.
 
 ## Platz am Ufer
-Zwischen Uferstraße und Wasser sind außerhalb von Kurpark, Stadion, Hafen und Altstadt 75,4 ha für Häuser, Hotels und Restaurants frei, in der Stadt und im Dorf. Am Westrand der Stadt liegt dort der Uferpark mit 9,6 ha. Der Campingplatz ist wegen des steilen Ufers auf die Landseite der Uferstraße gerückt, siehe [[Große Gebäude Karte Bergsee]].
+Zwischen Uferstraße und Wasser sind außerhalb von Kurpark, Stadion, Hafen und Altstadt 75,4 ha für Häuser, Hotels und Restaurants frei, in der Stadt und im Dorf. Am Westrand der Stadt liegt dort der Uferpark mit 9,6 ha. Der Campingplatz ist wegen des steilen Ufers auf die Landseite der Uferstraße gerückt, siehe [[Große Gebäude Karte Bergsee]]. In der Stadt stehen am Uferboulevard nur Läden, Restaurants, Cafés, Bars und kleine Pensionen (Simon, 01.01.2027, 22:25).
 
 ## Fähren
 

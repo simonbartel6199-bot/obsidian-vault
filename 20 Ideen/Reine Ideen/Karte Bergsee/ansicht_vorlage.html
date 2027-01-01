@@ -94,9 +94,9 @@ vec3 c=mix(wiese,mix(wald,vec3(.24,.36,.15)+(n2-.5)*.10,smoothstep(1250.,750.,h)
 c=mix(c,fels,smoothstep(.36,.44,steil+(n2-.5)*.10)*smoothstep(1500.,2300.,h)*(1.-a4.a)*.7);
 if(themaAn<.5){vec3 fl=pow(fd,vec3(1.45));fl=mix(vec3(dot(fl,vec3(.3,.55,.15))),fl,.82)*(1.12+.35*(n2-.5)+.25*(n3-.5)*nah);c=mix(c,fl,smoothstep(.35,.65,fw.g)*(1.-smoothstep(.3,.7,fw.r)));}
 if(themaAn>.5)c=pow(texture2D(thema,(floor(kk/groesse*(gitter-1.)+.5)+.5)/gitter).rgb,vec3(1.25))*.92;if(themaAn>.5&&feldAn>.5&&fr>0.){c=mix(c,pow(fd,vec3(1.25))*.92,smoothstep(.35,.65,fw.g));c=mix(c,vec3(.23,.41,.22)*.92,smoothstep(.35,.65,fw.r));}
-vec3 q=texture2D(maske,k/groesse).rgb;float imSee=smoothstep(.05,.2,q.b);if(themaAn<.5)c=mix(c,vec3(.66,.62,.48),imSee*(1.-smoothstep(1.,7.,h-see)));if(h<see&&imSee>.3){float t=see-h;c=mix(vec3(.74,.70,.54),vec3(.45,.58,.55),smoothstep(0.,30.,t));c=mix(c,vec3(.20,.36,.47),smoothstep(30.,170.,t));c=mix(c,vec3(.10,.20,.34),smoothstep(170.,300.,t));}
+vec3 q=texture2D(maske,k/groesse).rgb;float tal=step(42800.,k.y),imSee=smoothstep(.05,.2,q.b)*(1.-tal);if(themaAn<.5)c=mix(c,vec3(.66,.62,.48),imSee*(1.-smoothstep(1.,7.,h-see)));if(h<see&&imSee>.3){float t=see-h;c=mix(vec3(.74,.70,.54),vec3(.45,.58,.55),smoothstep(0.,30.,t));c=mix(c,vec3(.20,.36,.47),smoothstep(30.,170.,t));c=mix(c,vec3(.10,.20,.34),smoothstep(170.,300.,t));}
 if(h>see-2.||imSee<.9)c=mix(c,vec3(.16,.36,.52),smoothstep(.5,.8,q.b));
-c=mix(c,vec3(.86,.55,.42),q.g*grenzen*.2*(1.-themaAn));vec2 su=(k-stadtR.xy)/stadtR.zw;vec4 sf=texture2D(stadt,clamp(su,0.,1.));vec2 gu=(k-feinR.xy)/feinR.zw;vec4 gf=texture2D(fein,clamp(gu,0.,1.));if(gu.x>0.&&gu.y>0.&&gu.x<1.&&gu.y<1.)sf=gf;if(stadtAn>.5&&su.x>0.&&su.y>0.&&su.x<1.&&su.y<1.&&h>see-2.)c=mix(c,pow(sf.rgb,vec3(1.35))*.95,sf.a);
+c=mix(c,vec3(.86,.55,.42),q.g*grenzen*.2*(1.-themaAn));vec2 su=(k-stadtR.xy)/stadtR.zw;vec4 sf=texture2D(stadt,clamp(su,0.,1.));vec2 gu=(k-feinR.xy)/feinR.zw;vec4 gf=texture2D(fein,clamp(gu,0.,1.));if(gu.x>0.&&gu.y>0.&&gu.x<1.&&gu.y<1.)sf=gf;if(stadtAn>.5&&su.x>0.&&su.y>0.&&su.x<1.&&su.y<1.&&(h>see-2.||tal>.5))c=mix(c,pow(sf.rgb,vec3(1.35))*.95,sf.a);
 float l=max(dot(n,sonne),0.)*mix(.12,1.,A);vec3 f=c*(vec3(1.18,1.10,.96)*l+vec3(.34,.41,.50)*(.6+.4*n.y));
 if(linien>.5&&(h>see+2.||trocken>.5&&imSee>.3)){float b=fwidth(h),a1=abs(fract(h/100.-.5)-.5)*100./b,a5=abs(fract(h/500.-.5)-.5)*500./b;f=mix(f,vec3(.22,.13,.07),max((1.-smoothstep(.4,1.2,a1))*.5*smoothstep(75.,25.,b),(1.-smoothstep(.9,1.9,a5))*.85));}
 f=mix(f,vec3(.78,.05,.07),smoothstep(.3,.7,q.r)*grenzen);
@@ -178,6 +178,12 @@ baum.forEach(([x,y,r],i)=>{const h=oben(x,y),z=(i*37%17)/17;I.setMatrixAt(i,m4.c
 {const P=[],C=[],rgb=f=>[1,3,5].map(i=>parseInt(f.slice(i,i+2),16)/255);for(const [x,y,l,b,w,h,f,ab] of ST.klotz){const c=Math.cos(w),s=Math.sin(w),e=[[-1,-1],[1,-1],[1,1],[-1,1]].map(([i,j])=>[x+i*l/2*c-j*b/2*s,y+i*l/2*s+j*b/2*c]),hs=e.map(q=>oben(...q)),u=Math.min(...hs)-1+(ab?ab+1:0),o=(Math.min(...hs)+Math.max(...hs))/2+h,D=rgb(f),p=(q,z)=>[q[0]-B/2,z,q[1]-L/2],tri=(a,b,c,F)=>{P.push(...a,...b,...c);for(let i=0;i<3;i++)C.push(...F)};
 e.forEach((a,i)=>{const q=e[(i+1)%4],n=[(a[0]+q[0])/2-x,(a[1]+q[1])/2-y],k=Math.hypot(...n),t=.62+.38*Math.max(0,(n[0]*sonne.x+n[1]*sonne.z)/k),F=[.90*t,.84*t,.73*t];tri(p(a,u),p(q,u),p(q,o),F);tri(p(a,u),p(q,o),p(a,o),F)});const F=D.map(v=>v*.55+.32);tri(p(e[0],o),p(e[1],o),p(e[2],o),F);tri(p(e[0],o),p(e[2],o),p(e[3],o),F)}
 const G=new THREE.BufferGeometry();G.setAttribute('position',new THREE.Float32BufferAttribute(P,3));G.setAttribute('color',new THREE.Float32BufferAttribute(C,3));const M=new THREE.Mesh(G,new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide}));M.frustumCulled=false;S.add(M)}
+// Einfamilienhäuser und Wohnhöfe mit Satteldach
+{const P=[],C=[],H=ST.haus,DF=[[.62,.33,.24],[.55,.29,.22],[.45,.41,.40],[.68,.40,.27]],WF=[[.93,.89,.80],[.90,.82,.68],[.86,.86,.82],[.91,.78,.66]];for(let k=0;k<H.length;k+=6){const [x,y,l,b,w,h]=H.slice(k,k+6),c=Math.cos(w),s=Math.sin(w),g=oben(x,y),i=k/6,D=DF[i*7%4],W=WF[(i*5+2)%4],o=g+h,fi=o+b*.45,p=(u,v,z)=>[x+u*c-v*s-B/2,z,y+u*s+v*c-L/2];
+const tri=(F,u,v,z,...q)=>{const e=Math.hypot(u,v,z)||1,a=(u*c-v*s)/e,r=(u*s+v*c)/e,t=.6+.42*Math.max(0,a*sonne.x+r*sonne.z+z/e*sonne.y);for(const n of q){P.push(...n);C.push(F[0]*t,F[1]*t,F[2]*t)}},a=l/2,d=b/2,ue=.5,u=g-1.5;
+for(const j of [-1,1]){const A=p(-a,j*d,u),E=p(a,j*d,u),G=p(a,j*d,o),K=p(-a,j*d,o);tri(W,0,j,0,A,E,G,A,G,K);const M=p(j*a,-d,u),N=p(j*a,d,u),Q=p(j*a,d,o),R=p(j*a,-d,o);tri(W,j,0,0,M,N,Q,M,Q,R,R,Q,p(j*a,0,fi));
+const T=p(-a-ue,j*(d+ue),o-.45*ue*2),U=p(a+ue,j*(d+ue),o-.45*ue*2),V=p(a+ue,0,fi+.1),X=p(-a-ue,0,fi+.1);tri(D,0,j*.9,1,T,U,V,T,V,X)}}
+const G=new THREE.BufferGeometry();G.setAttribute('position',new THREE.Float32BufferAttribute(P,3));G.setAttribute('color',new THREE.Float32BufferAttribute(C,3));const M=new THREE.Mesh(G,new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide}));M.frustumCulled=false;S.add(M)}
 // Alleebäume an den Boulevards und an der Uferpromenade
 {const b=ST.baeume,n=b.length/2,K=new THREE.IcosahedronGeometry(1,1),kp=K.attributes.position,kf=[];for(let i=0;i<kp.count;i++){const q=.62+.38*(kp.getX(i)*sonne.x+kp.getY(i)*sonne.y+kp.getZ(i)*sonne.z);kf.push(q,q,q)}K.setAttribute('color',new THREE.Float32BufferAttribute(kf,3));
 const I=new THREE.InstancedMesh(K,new THREE.MeshBasicMaterial({vertexColors:true}),n),J=new THREE.InstancedMesh(new THREE.CylinderGeometry(.25,.3,5,4),new THREE.MeshBasicMaterial({color:0x5a4634}),n),m=new THREE.Matrix4(),q=new THREE.Quaternion(),f=new THREE.Color();
@@ -226,10 +232,10 @@ const BL={'Überblick':[23500,81000,29000,18000,33000,0,`${B/1000} × ${L/1000} 
 'Jugendstilbad':[18790,43850,110,18700,43690,0,'Das Jugendstilbad mit zwei Schwimmhallen und Uhrturm nahe der Markthalle.'],
 'Flussfreibad':[18980,44270,150,18990,44000,0,'Das Freibad am Fluss: ein Becken von 150 × 45 m mit langem Kabinenhaus wie an der Waschmühle, daneben das Thermalbecken wie in Heidelberg.'],
 'Klosterviertel':[19950,44250,520,19950,43150,0,'Das Klosterviertel rund um den Klosterpark, locker bebaut.'],
-'Mühlenviertel':[19700,44950,480,19600,43950,0,'Das Mühlenviertel mit Freibad, Feuerwache und Schulzentrum.'],
+'Mühlenviertel':[19700,44950,480,19600,43950,0,'Das Mühlenviertel mit Einfamilienhäusern und Wohnhöfen, dazu Freibad und Schulzentrum.'],
 'Kurviertel':[16900,41750,420,16380,41080,0,'Das Kurviertel: Kurpark am See, Wellnessbad, Römisches Bad und Kurpark am Hang.'],
 'Campingplatz':[16350,40620,170,16120,40850,0,'Der Campingplatz an der Uferstraße, oberhalb des Uferparks.'],
-'Ostviertel':[20300,43100,520,21050,42450,0,'Das Ostviertel: bis zur Ostallee bewohnt, dahinter Krankenhaus, Schwimmbad und Gewerbe.'],
+'Ostviertel':[20300,43100,520,21050,42450,0,'Das Ostviertel: am See locker bebaut, weiter außen Einfamilienhäuser mit Gärten, dazu Krankenhaus und Schwimmbad.'],
 'Westviertel':[15500,43700,520,16350,43100,0,'Das Westviertel, ein reines Gewerbegebiet hinter den Gleisen.'],
 'SB-Warenhaus West':[15880,43180,190,16260,42990,0,'Der Supermarkt für die westliche Stadthälfte mit rund 2.000 Stellplätzen.'],
 'Burgruine':[15490,41860,60,15398,41702,0,'Die Burgruine auf der Kuppe des Westhangs, dahinter die Stadt.'],
@@ -239,6 +245,12 @@ const BL={'Überblick':[23500,81000,29000,18000,33000,0,`${B/1000} × ${L/1000} 
 'Römischer Gutshof':[20330,44380,60,20300,44300,0,'Grundmauern eines römischen Gutshofs vor der Stadt.'],
 'Feuerwache West':[16330,43400,130,16243,43268,0,'Die kleine zweite Feuerwache an der Weststraße S 3.'],
 'Feuerwache':[19560,44120,170,19400,43790,0,'Die Feuerwache an der Ecke von Querboulevard und Zubringer.'],
+'Kurhotel':[16790,41730,150,16752,41455,0,'Das große Kurhotel im Bahnhofsviertel, gleich an der Grenze zum Kurviertel: drei Flügel um eine Vorfahrt mit Garten.'],
+'Art-déco-Hotel':[18800,44190,130,18606,44040,0,'Das Art-déco-Hotel füllt einen ganzen Block im Südviertel, vier Flügel um einen Lichthof.'],
+'Parkblock in der Altstadt':[18390,43130,110,18317,42940,0,'Kleine Parks nehmen in der Altstadt ganze Blöcke ein. Die Gassen laufen außen herum.'],
+'Marktplatz im Hafenviertel':[17425,41880,95,17425,41715,0,'Jedes Viertel hat jetzt einen Marktplatz, hier der im Hafenviertel mit Marktständen.'],
+'Einfamilienhäuser im Mühlenviertel':[20180,44480,170,20077,44150,0,'Freistehende Häuser mit großen Gärten, dazwischen ein Hof, der nur zum Wohnen dient.'],
+'Einfamilienhäuser im Ostviertel':[22000,42950,210,21800,42520,0,'Das äußere Ostviertel, vom See weg: Einfamilienhäuser mit Gärten, ein Wohnhof und ein kleiner Park.'],
 'Kloster':[19330,43900,420,19950,43260,0,'Platz für die romanische Klosterkirche mit Klausur, Wirtschaftshof, Garten und Park.'],
 'Südufer nach Norden':[mx+300,my-250,60,17500,30000,500,'Blick vom Südufer über den See ins Hochgebirge.'],
 'Inseldorf':[ix-2600,iy+5200,1900,ix+300,iy-900,0,`Das Dorf nimmt den Süden der größten Insel ein. Grenze: ${k2(o.insel)}, ${o.insel.ew}.`],

@@ -28,19 +28,19 @@ tags: [idee]
 | **Ostrand** | 7,4 min | 12,1 min | 86,1 % |
 | **Kurviertel** | 6,2 min | 10,1 min | 99,9 % |
 | **Westhang** | 4,9 min | 9,5 min | 100 % |
-| **Klosterviertel** | 4,7 min | 9,3 min | 100 % |
-| **Altstadt** | 5,5 min | 8,7 min | 100 % |
-| **Barockviertel** | 5,4 min | 8,4 min | 100 % |
+| **Klosterviertel** | 4,7 min | 9,2 min | 100 % |
+| **Altstadt** | 5,6 min | 8,9 min | 100 % |
+| **Barockviertel** | 5,4 min | 8,3 min | 100 % |
 | **Ostviertel** | 6,2 min | 8,3 min | 100 % |
 | **Theaterviertel** | 5,8 min | 7,8 min | 100 % |
 | **Bahnhofsviertel** | 5,5 min | 7,5 min | 100 % |
 | **Hafenviertel** | 6,2 min | 7,3 min | 100 % |
 | **Südrand** | 4,5 min | 6,6 min | 100 % |
 | **Westviertel** | 3,7 min | 6,5 min | 100 % |
-| **Mühlenviertel** | 3,7 min | 6,1 min | 100 % |
-| **Südviertel** | 4,0 min | 5,3 min | 100 % |
+| **Mühlenviertel** | 3,7 min | 6,3 min | 100 % |
+| **Südviertel** | 4,1 min | 5,3 min | 100 % |
 
-Von den Bauplätzen liegen Läden und Gewerbe Ost (8,1 min), Krankenhaus (8,0) und Shoppingmall (7,4) am weitesten weg. Zum Schulzentrum und zum SB-Warenhaus sind es je 4,7 Minuten.
+Von den Bauplätzen liegen Läden und Gewerbe Ost (8,0 min), Krankenhaus (8,0) und Shoppingmall (7,4) am weitesten weg. Zum Schulzentrum und zum SB-Warenhaus sind es je 4,7 Minuten.
 
 ## Wie gerechnet wurde
 - **Zeit ab Alarm:** 1,5 Minuten Ausrücken, das passt zu Wachen, die Tag und Nacht besetzt sind. Dazu kommt die Fahrt von der näheren Wache.
@@ -57,12 +57,12 @@ Von den Bauplätzen liegen Läden und Gewerbe Ost (8,1 min), Krankenhaus (8,0) u
 | **Stand jetzt** | 99,8 % |
 | **Altstadttunnel gesperrt** | 99,6 % |
 | **Uhr läuft schon ab dem Notruf**, mit 1,5 Minuten Gespräch | 99,3 % |
-| **Alle fahren 20 % langsamer** | 99,2 % |
-| **Nur die Hauptwache**, zum Vergleich | 99,1 %, ab dem Notruf 92,4 % |
-| **Nachts mit Freiwilligen**, 4 Minuten bis zum Ausrücken | 95,6 % |
-| **Nachts mit Freiwilligen**, 5 Minuten | 77,5 % |
-| **Nachts mit Freiwilligen**, 6 Minuten | 48,6 % |
+| **Alle fahren 20 % langsamer** | 99,3 % |
+| **Nur die Hauptwache**, zum Vergleich | 99,2 %, ab dem Notruf 92,6 % |
+| **Nachts mit Freiwilligen**, 4 Minuten bis zum Ausrücken | 96,0 % |
+| **Nachts mit Freiwilligen**, 5 Minuten | 79,5 % |
+| **Nachts mit Freiwilligen**, 6 Minuten | 49,8 % |
 
-**Nachts** rücken nach dem Entwurf in [[Idee Feuerwache]] Freiwillige aus, die erst zur Wache kommen müssen. Hessen rechnet dafür mit [5 Minuten](https://www.feuerwehr-hessen.de/medias/pdf-downloads/bedarfsplanung-2015-06-11.pdf). Dann reichen 10 Minuten nur noch für gut drei Viertel der Einwohner.
+**Nachts** rücken nach dem Entwurf in [[Idee Feuerwache]] Freiwillige aus, die erst zur Wache kommen müssen. Hessen rechnet dafür mit [5 Minuten](https://www.feuerwehr-hessen.de/medias/pdf-downloads/bedarfsplanung-2015-06-11.pdf). Dann reichen 10 Minuten nur noch für knapp vier Fünftel der Einwohner.
 
 Was 10 Minuten heißt, ist nicht überall gleich. In Hessen zählen sie [ab der Alarmierung](https://www.feuerwehrleben.de/hilfsfristen-der-feuerwehren-in-deutschland), in Bayern [ab dem Notruf](https://www.gesetze-bayern.de/Content/Document/BayVV_2153_I_11482-0). Die Berufsfeuerwehren empfehlen für Städte [8 Minuten ab Alarm](https://www.agbf.de/downloads-ak-grundsatzfragen/43-ak-grundsatzfragen-oeffentlich-grundsatzpapier?download=148%3A2015-11-empfehlung-der-qualitaetskriterien-fuer-die-bedarfsplanung-in-staedten).

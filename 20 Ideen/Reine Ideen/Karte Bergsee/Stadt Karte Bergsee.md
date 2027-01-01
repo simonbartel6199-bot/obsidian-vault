@@ -95,25 +95,27 @@ Arena, Stadion, Oper, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Geb
 
 „Wir zeichnen erstmal alle Viertel. Wenn wir bei über 55.000 rauskommen lassen wir uns was einfallen.“ (Simon, 01.01.2027, 20:50)
 
+„Wir lockern die Altstadt und den Teil des Ostviertels der am See liegt auf und nehmen Straßen weg. Und wir fügen kleine Parks in bestehende Blöcke ein, also die den ganzen Block einnehmen und von der Gasse umrahmt werden. Kleine Plätze, kleine Gartenblocks dazu, jedes Viertel bekommt einen Marktplatz, Mühlenviertel und der äußere Teil (Weg vom See) bekommt Einfamilienhäuser und dementsprechend losere Bebauung mit freistehenden Grundstücken, Häusern mit großen Gärten und ein paar Höfen (ohne Landwirtschaftliche Nutzung, nur zum wohnen). Dazu kommt ins Bahnhofsviertel an die Grenze zum Kurviertel ein großes Kurhotel, ins Südviertel ein Art-Deco Hotel über einen Block und am Ufer Boulevard stehen höchstens Läden, Restaurants, Cafés, bars und kleine Pensionen.“ (Simon, 01.01.2027, 22:25)
+
 | Viertel | Fläche | Einwohner | Gedanke |
 |---|---|---|---|
-| **Altstadt** | 199 ha | 15.000 | älter als der Rest, enge Gassen, Kathedrale; der Wallring umschließt den ältesten Kern |
-| **Hafenviertel** | 62 ha | 3.800 | Hotels, Kaufhäuser und Cafés am Fähranleger |
-| **Kurviertel** | 91 ha | 1.800 | Kurhaus, Kurparks, römisches Bad, Wellnessbad, Villen und Seehotels, am Westrand der Campingplatz |
-| **Bahnhofsviertel** | 124 ha | 7.400 | Belle Époque: Mietshäuser, Passagen, Hotels |
-| **Theaterviertel** | 79 ha | 4.400 | Beaux-Arts: Theater, Museen, römisches Amphitheater, große Mietshäuser |
-| **Barockviertel** | 108 ha | 5.900 | barocke Stadterweiterung vor der Altstadt: Ämter, Bürgerhäuser, Stadtpark |
-| **Südviertel** | 52 ha | 3.100 | Wohnblöcke mit Höfen, Markthalle, Schulen |
-| **Klosterviertel** | 143 ha | 2.000 | Klosterkirche, Klostergarten und Klosterpark mit römischer Tempelruine, wenige Häuser |
-| **Mühlenviertel** | 139 ha | 1.700 | Mühlen, Brauerei und Werkstätten am Bach, Gärten |
-| **Ostviertel** | 213 ha | 3.400 | nur in der inneren Hälfte bewohnt: neugotische Villen und Reihenhäuser; Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring |
+| **Altstadt** | 199 ha | 11.000 | älter als der Rest, enge Gassen, Kathedrale; der Wallring umschließt den ältesten Kern |
+| **Hafenviertel** | 62 ha | 3.400 | Hotels, Kaufhäuser und Cafés am Fähranleger |
+| **Kurviertel** | 91 ha | 1.300 | Kurhaus, Kurparks, römisches Bad, Wellnessbad, Villen und kleine Pensionen, am Westrand der Campingplatz |
+| **Bahnhofsviertel** | 124 ha | 8.700 | Belle Époque: Mietshäuser, Passagen, Hotels, an der Grenze zum Kurviertel das Kurhotel |
+| **Theaterviertel** | 79 ha | 5.300 | Beaux-Arts: Theater, Museen, römisches Amphitheater, große Mietshäuser |
+| **Barockviertel** | 108 ha | 6.300 | barocke Stadterweiterung vor der Altstadt: Ämter, Bürgerhäuser, Stadtpark |
+| **Südviertel** | 52 ha | 4.500 | Wohnblöcke mit Höfen, Markthalle, Jugendstilbad, Art-déco-Hotel |
+| **Klosterviertel** | 143 ha | 2.500 | Klosterkirche, Klostergarten und Klosterpark mit römischer Tempelruine, wenige Häuser |
+| **Mühlenviertel** | 139 ha | 1.700 | Einfamilienhäuser mit großen Gärten und Wohnhöfe, am Bach alte Mühlen und die Brauerei |
+| **Ostviertel** | 213 ha | 4.000 | am See neugotische Villen und Reihenhäuser, außen Einfamilienhäuser mit großen Gärten und Wohnhöfe; Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring |
 | **Westviertel** | 147 ha | 0 | hinter den Gleisen, reines Gewerbegebiet ohne Wohnungen: Industrie, Güterbahnhof, locker verteilte Märkte in heutiger Bauweise |
 | **Westhang** | 282 ha | 400 | lose bebaut, Landhäuser und Obstwiesen am Hang |
 | **Südrand** | 166 ha | 200 | lose bebaut, Felder und Höfe |
 | **Ostrand** | 492 ha | 700 | lose bebaut, Felder und Höfe, Hauptfriedhof, Badestrand |
-| **zusammen** | 2.297 ha | **49.800** | |
+| **zusammen** | 2.297 ha | **50.000** | |
 
-Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe bleibt unter Simons Grenze von 50.000. Die gezeichneten Blöcke böten Platz für rund 64.500, siehe [[Gassen Karte Bergsee]]. Alle Namen sind Arbeitsnamen.
+Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe liegt genau an Simons Grenze von 50.000. In die gezeichneten Blöcke passen nach dem Auflockern rund 54.900 statt 64.500 Menschen, siehe [[Gassen Karte Bergsee]]. Alle Namen sind Arbeitsnamen.
 
 ## Ändern
 Eckpunkte, Viertel und Dichten stehen oben in `stadt.py`. Danach `python3 karte.py` ausführen.
@@ -123,5 +125,4 @@ Eckpunkte, Viertel und Dichten stehen oben in `stadt.py`. Danach `python3 karte.
 - Kreuzung des Querboulevards B 5 mit dem Zubringer L 3.
 - Was über dem Zubringer-Tunnel zwischen Klosterboulevard und See liegt, etwa eine Allee als Rand der Altstadt.
 - Ob Autos auf die Fähre dürfen.
-- Was mit dem Platz für mehr als 55.000 Einwohner geschieht. Simon hat dazu schon Ideen.
 - Felder und Höfe am Stadtrand, im Ostrand von Simon schon festgelegt (01.01.2027).
