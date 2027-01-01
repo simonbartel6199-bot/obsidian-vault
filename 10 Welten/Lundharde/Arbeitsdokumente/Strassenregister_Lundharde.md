@@ -128,6 +128,7 @@ Gezählt wird vom Markt weg. Wo eine Straße am Markt vorbeiführt, beginnt sie 
 | Am Hospital | Straße, 6 m | 1115 m | 1–4 | 3 |
 | Bahnhofsvorplatz | Platz und Zufahrt | 322 m | 1–4 | 4 |
 | Am Markt | Platz | 420 m | 1–12 | 12 |
+| Holtumer Straße | Landstraße, Stück der L 1 | 987 m | 1–1 | 1 |
 
 ### Öffentliche Gebäude, Läden, Betriebe in Reetum
 
@@ -193,6 +194,7 @@ Gezählt wird vom Markt weg. Wo eine Straße am Markt vorbeiführt, beginnt sie 
 | Hotel, Name offen | – | Bahnhofsvorplatz 2 | 16301 / 26475 |
 | Hotel, Name offen | – | Bahnhofsvorplatz 3 | 16323 / 26458 |
 | Hotel, Name offen | – | Bahnhofsvorplatz 4 | 16344 / 26442 |
+| THW-Unterkunft | – | Holtumer Straße 1 | 15593 / 28046 |
 
 ### Haltestellen in Reetum
 

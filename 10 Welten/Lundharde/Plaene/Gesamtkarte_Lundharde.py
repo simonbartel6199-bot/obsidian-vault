@@ -173,7 +173,7 @@ def zusammen():
     def frei(x, y, b_, h_): return not any(abs(x-(r[0]+r[2]/2)) < (b_+r[2])/2 and abs(y-(r[1]+r[3]/2)) < (h_+r[3])/2 for _, _, r, _ in teile) and not any(abs(x-u) < (b_+p)/2 and abs(y-v) < (h_+q)/2 for u, v, p, q in belegt)
     for t, titel, r, _ in sorted(teile, key=lambda x: -x[2][2]):
         if t in KNOTEN: continue
-        gr = 900 if t in ("Reetum", "Nesborg") else 230 if t.startswith("Hof_") else 300 if t in ("Schlosswerder", "Fischerwerder") or t.startswith("Camping") else 600
+        gr = 900 if t in ("Reetum", "Nesborg") else 230 if t.startswith(("Hof_", "THW")) else 300 if t in ("Schlosswerder", "Fischerwerder") or t.startswith("Camping") else 600
         n_ = titel.split(", ")[-1]; b_, mx, my = len(n_)*gr*.55, r[0]+r[2]/2, r[1]+r[3]/2   # erste freie Stelle: oben, unten, rechts, links, dann weiter weg
         orte = [q for k in (0, 1, 2, 3) for v in (0, -.5, .5) for q in ((mx+v*r[2], r[1]-gr*(.7+k)), (mx+v*r[2], r[1]+r[3]+gr*(.7+k)), (r[0]+r[2]+b_/2+gr*(.4+k), my+v*r[3]), (r[0]-b_/2-gr*(.4+k), my+v*r[3]))]
         x, y = next((q for q in orte if frei(*q, b_, gr*1.1)), orte[0]); belegt.append((x, y, b_, gr*1.1))
