@@ -51,7 +51,6 @@ dokumentart: kanon
 |---|---|
 | Bernd-Broder Meints ↔ Simone Wandschneider | haben ihre Kinder wechselseitig betreut, bevor beide zur Schule kamen |
 | Sigrid Krögel → Anneliese Vogt | bringt ihr mit, was sie selbst nicht mehr schleppt |
-| Jana Hinrichs ↔ Kerstin Bötticher | stehen morgens in derselben Schlange |
 | Fynn Krause → Anneliese Vogt | fährt zweimal die Woche bei ihr vorbei |
 | Til Rasmussen ↔ Marcel Zarins | arbeiten für denselben Betrieb im Sülzviertel |
 
@@ -86,6 +85,7 @@ dokumentart: kanon
 |---|---|
 | Britt Andresen ↔ Jan-Otto Andresen | Tochter und Vater, Buchhandlung im Marktviertel und Bootsbau auf der Halbinsel |
 | Renate Timmermann → Ferdinand Brar | liefert ihm den Fisch über die Brücke |
+| Jana Hinrichs ↔ Kerstin Bötticher | stehen morgens in derselben Schlange |
 | Delphine Ahlmann → Katrin Focken | bezieht ihr Fleisch aus dem Sülzviertel |
 | Ellen Schuback → Bernhard Ohlrich | ihr Betrieb arbeitet für das Stift, also für ihn |
 | Dr. Susanne Brandt-Lürssen → Rolf-Werner Steenbock | die Denkmalpflege beauftragt seine Tischlerei; er ist auf ein Jahr ausgebucht |

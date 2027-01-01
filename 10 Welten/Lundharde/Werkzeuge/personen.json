@@ -2760,20 +2760,6 @@
   "art": "prosa"
  },
  {
-  "name": "Kerstin Bötticher",
-  "alter": 45,
-  "rolle": "Bäckereiverkäuferin",
-  "text": "Steht in der Filiale an der Papenstraße, kennt die Schulkinder mit Namen und weiß, wer sein Brot anschreiben lassen muss.",
-  "band": "Buch_der_Menschen_Nesborg",
-  "abschnitt": "Sandviertel",
-  "kopf": [
-   "Buch der Menschen Nesborgs",
-   "Sandviertel"
-  ],
-  "zeile": 100,
-  "art": "prosa"
- },
- {
   "name": "Bernd-Broder Meints",
   "alter": 41,
   "rolle": "Lehrer an der Gesamtschule Reetum",
@@ -2784,7 +2770,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 102,
+  "zeile": 100,
   "art": "prosa"
  },
  {
@@ -2798,7 +2784,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 104,
+  "zeile": 102,
   "art": "prosa"
  },
  {
@@ -2812,7 +2798,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 106,
+  "zeile": 104,
   "art": "prosa"
  },
  {
@@ -2826,7 +2812,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 108,
+  "zeile": 106,
   "art": "prosa"
  },
  {
@@ -2840,7 +2826,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 110,
+  "zeile": 108,
   "art": "prosa"
  },
  {
@@ -2854,7 +2840,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 112,
+  "zeile": 110,
   "art": "prosa"
  },
  {
@@ -2868,7 +2854,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 114,
+  "zeile": 112,
   "art": "prosa"
  },
  {
@@ -2882,7 +2868,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 116,
+  "zeile": 114,
   "art": "prosa"
  },
  {
@@ -2896,7 +2882,7 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 118,
+  "zeile": 116,
   "art": "prosa"
  },
  {
@@ -2910,7 +2896,21 @@
    "Buch der Menschen Nesborgs",
    "Sandviertel"
   ],
-  "zeile": 120,
+  "zeile": 118,
+  "art": "prosa"
+ },
+ {
+  "name": "Kerstin Bötticher",
+  "alter": 45,
+  "rolle": "Bäckereiverkäuferin",
+  "text": "Steht in der Filiale an der Papenstraße, kennt die Schulkinder mit Namen und weiß, wer sein Brot anschreiben lassen muss.",
+  "band": "Buch_der_Menschen_Nesborg",
+  "abschnitt": "Sülzviertel",
+  "kopf": [
+   "Buch der Menschen Nesborgs",
+   "Sülzviertel"
+  ],
+  "zeile": 128,
   "art": "prosa"
  },
  {
@@ -4728,7 +4728,7 @@
    "Buch vom Leben in Nesborg",
    "3 · Sandviertel"
   ],
-  "zeile": 89,
+  "zeile": 87,
   "art": "text"
  },
  {
@@ -6194,7 +6194,7 @@
   "name": "Wiebke Tewes",
   "alter": 34,
   "rolle": "Gerätewartin",
-  "text": "Kfz-Mechatronikerin, acht Jahre jünger als ihr LF 20. Ersatzteile besorgt sie über Foren und Kontakte, und über den SK 1625 weiß sie mehr als über ihr eigenes Auto.",
+  "text": "Kfz-Mechatronikerin, acht Jahre jünger als ihr LF 16. Ersatzteile besorgt sie über Foren und Kontakte, und über den NG 1625 weiß sie mehr als über ihr eigenes Auto.",
   "band": "Dorfbuch_Osterlund",
   "abschnitt": "Die Wehr",
   "kopf": [
@@ -24192,20 +24192,6 @@
   "art": "tabelle"
  },
  {
-  "name": "Kerstin Bötticher",
-  "alter": 45,
-  "rolle": "Bäckereiverkäuferin",
-  "text": "Sandviertel",
-  "band": "Stadtbuch_Nesborg",
-  "abschnitt": "14 · Menschen",
-  "kopf": [
-   "Stadtbuch Nesborg",
-   "14 · Menschen"
-  ],
-  "zeile": 611,
-  "art": "tabelle"
- },
- {
   "name": "Bernd-Broder Meints",
   "alter": 41,
   "rolle": "Lehrer an der Gesamtschule Reetum",
@@ -24216,7 +24202,7 @@
    "Stadtbuch Nesborg",
    "14 · Menschen"
   ],
-  "zeile": 612,
+  "zeile": 611,
   "art": "tabelle"
  },
  {
@@ -24230,7 +24216,7 @@
    "Stadtbuch Nesborg",
    "14 · Menschen"
   ],
-  "zeile": 613,
+  "zeile": 612,
   "art": "tabelle"
  },
  {
@@ -24244,7 +24230,7 @@
    "Stadtbuch Nesborg",
    "14 · Menschen"
   ],
-  "zeile": 614,
+  "zeile": 613,
   "art": "tabelle"
  },
  {
@@ -24258,7 +24244,7 @@
    "Stadtbuch Nesborg",
    "14 · Menschen"
   ],
-  "zeile": 615,
+  "zeile": 614,
   "art": "tabelle"
  },
  {
@@ -24272,7 +24258,7 @@
    "Stadtbuch Nesborg",
    "14 · Menschen"
   ],
-  "zeile": 616,
+  "zeile": 615,
   "art": "tabelle"
  },
  {
@@ -24286,7 +24272,7 @@
    "Stadtbuch Nesborg",
    "14 · Menschen"
   ],
-  "zeile": 617,
+  "zeile": 616,
   "art": "tabelle"
  },
  {
@@ -24300,7 +24286,7 @@
    "Stadtbuch Nesborg",
    "14 · Menschen"
   ],
-  "zeile": 618,
+  "zeile": 617,
   "art": "tabelle"
  },
  {
@@ -24314,7 +24300,7 @@
    "Stadtbuch Nesborg",
    "14 · Menschen"
   ],
-  "zeile": 619,
+  "zeile": 618,
   "art": "tabelle"
  },
  {
@@ -24328,7 +24314,7 @@
    "Stadtbuch Nesborg",
    "14 · Menschen"
   ],
-  "zeile": 620,
+  "zeile": 619,
   "art": "tabelle"
  },
  {
@@ -24336,6 +24322,20 @@
   "alter": 48,
   "rolle": "Tagesmutter",
   "text": "Sandviertel",
+  "band": "Stadtbuch_Nesborg",
+  "abschnitt": "14 · Menschen",
+  "kopf": [
+   "Stadtbuch Nesborg",
+   "14 · Menschen"
+  ],
+  "zeile": 620,
+  "art": "tabelle"
+ },
+ {
+  "name": "Kerstin Bötticher",
+  "alter": 45,
+  "rolle": "Bäckereiverkäuferin",
+  "text": "Sülzviertel",
   "band": "Stadtbuch_Nesborg",
   "abschnitt": "14 · Menschen",
   "kopf": [

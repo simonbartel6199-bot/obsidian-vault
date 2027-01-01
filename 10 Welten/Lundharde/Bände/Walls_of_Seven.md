@@ -57,7 +57,7 @@ Vor einem Jahr kam Eliana. Sie hatte in ihrer Jugend Schlagzeug gelernt, für Or
 | Rhythmusgitarre live, im Studio gelegentlich | Jesper Lindberg |
 | Rhythmusgitarre bei Proben und im Studio | Juli Seifert |
 
-Jesper Lindberg und Juli Seifert teilen sich die Rhythmusgitarre: Live spielt Jesper, bei Proben und im Studio Juli, wenn sie in der Lundharde ist. Daniel mischt außerdem die Aufnahmen und kümmert sich bei Auftritten um Technik und Licht.
+Jesper Lindberg und Juli Seifert teilen sich die Rhythmusgitarre: Live spielt Jesper, gelegentlich auch im Studio. Bei Proben und sonst im Studio spielt Juli, wenn sie in der Lundharde ist. Daniel mischt außerdem die Aufnahmen und kümmert sich bei Auftritten um Technik und Licht.
 
 ### Instrumente
 

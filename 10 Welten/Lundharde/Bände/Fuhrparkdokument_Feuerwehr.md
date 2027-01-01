@@ -103,7 +103,7 @@ Das Dokument führt die Technik aller Fahrzeuge und Boote der acht Wehren und di
 
 | Funkrufname | Typ | Baujahr | Fahrgestell | Aufbau | L × B × H | zul. Gesamtmasse | Stellplatz |
 |---|---|---|---|---|---|---|---|
-| 8/44-1 | LF 20 | 1984 | Mercedes-Benz SK 1625 | Metz | – | – | Gerätehaus Osterlund |
+| 8/44-1 | LF 16 | 1984 | Mercedes-Benz NG 1625 | Metz | – | – | Gerätehaus Osterlund |
 | 8/95-1 | CBRN-Erkundungswagen | 2023 | Mercedes-Benz Sprinter 519 CDI, Allrad | WAS | – | 5.380 kg | Gerätehaus Osterlund |
 
 ### Führungsfahrzeuge des Kreises
@@ -809,9 +809,9 @@ Das Dokument führt die Technik aller Fahrzeuge und Boote der acht Wehren und di
 
 **Besonderheiten.** Der einzige ELW 1 einer Dorfwehr.
 
-### 8/44-1 · LF 20 · 1984 · Gerätehaus Osterlund
+### 8/44-1 · LF 16 · 1984 · Gerätehaus Osterlund
 
-**Fahrgestell und Motor.** Mercedes-Benz SK 1625.
+**Fahrgestell und Motor.** Mercedes-Benz NG 1625.
 
 **Kabine.** Gruppenkabine, Besatzung **1/8**.
 

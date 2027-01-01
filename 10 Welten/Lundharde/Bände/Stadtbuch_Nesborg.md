@@ -608,7 +608,6 @@ Die Amtsträger stehen in den Kapiteln 4, 11 und 12, die Vereinsvorsitzenden im 
 | Merve Osman | 31 | Physiotherapeutin | Marktviertel |
 | Klaus-Jürgen Deichmann | 56 | Taxifahrer | Marktviertel |
 | Nadja Winkler | 42 | Kellnerin und Saisonkraft | Marktviertel |
-| Kerstin Bötticher | 45 | Bäckereiverkäuferin | Sandviertel |
 | Bernd-Broder Meints | 41 | Lehrer an der Gesamtschule Reetum | Sandviertel |
 | Sigrid Krögel | 69 | Nachbarin | Sandviertel |
 | Jana Hinrichs | 36 | Erzieherin an der Sandschule | Sandviertel |
@@ -619,6 +618,7 @@ Die Amtsträger stehen in den Kapiteln 4, 11 und 12, die Vereinsvorsitzenden im 
 | Anneliese Vogt | 77 | Bewohnerin | Sandviertel |
 | Fynn Krause | 19 | Bundesfreiwilliger beim Pflegedienst | Sandviertel |
 | Simone Wandschneider | 48 | Tagesmutter | Sandviertel |
+| Kerstin Bötticher | 45 | Bäckereiverkäuferin | Sülzviertel |
 | Rolf-Werner Steenbock | 54 | Tischlerei | Sülzviertel |
 | Ellen Schuback | 43 | Malerbetrieb | Sülzviertel |
 | Pastor Micha Roth | 39 | Freikirche | Sülzviertel |

@@ -21,8 +21,8 @@ tags: [lundharde, stichwort, person, entwurf]
 34 Jahre · Gerätewartin · Feuerwehr Osterlund
 
 ## Stichworte
-- Kfz-Mechatronikerin, acht Jahre jünger als ihr LF 20
-- Ersatzteile besorgt sie über Foren und Kontakte, und über den SK 1625 weiß sie mehr als über ihr eigenes Auto
+- Kfz-Mechatronikerin, acht Jahre jünger als ihr LF 16
+- Ersatzteile besorgt sie über Foren und Kontakte, und über den NG 1625 weiß sie mehr als über ihr eigenes Auto
 - Wiebke Tewes (34), Gerätewartin
 
 ## Verbunden mit
