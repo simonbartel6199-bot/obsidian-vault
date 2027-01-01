@@ -6,6 +6,12 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2027-01-01 · `61bbaab1` Merge pull request #132 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (1)
+
+- **neu:** Jesper Lindberg (person) – Alter 26; Ämter Langby
+
 ## 2027-01-01 · `d66fe20d` Merge pull request #127 from simonbartel6199-bot/claude/project-thread-aybzyl
 
 **Personen** (1)
