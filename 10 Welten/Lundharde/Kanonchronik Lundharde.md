@@ -6,6 +6,12 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2027-01-01 · `f4819f68` Merge pull request #141 from simonbartel6199-bot/claude/project-thread-aybzyl
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- Karnevalsball im Kurhaus: Ort Kurhaus → Kursaal im Kurhaus
+
 ## 2027-01-01 · `7e3d1f36` Merge pull request #140 from simonbartel6199-bot/claude/project-thread-aybzyl
 
 **Personen** (1)
