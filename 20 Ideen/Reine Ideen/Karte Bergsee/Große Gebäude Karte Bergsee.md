@@ -7,7 +7,7 @@ tags: [idee]
 ---
 # Große Gebäude Karte Bergsee
 
-*(Entwurf)* Gehört zu [[Stadt Karte Bergsee]]. Was in die Stadt kommt, hat Simon festgelegt. Lage, Größe, Kinderzahlen und der Teil „Was noch in die Stadt muss“ sind Vorschläge von Claude, die Simon am 01.01.2027 mit zwei Änderungen bestätigt hat. Lage und Maße der Plätze 69 bis 93 und des SB-Warenhauses sind neue Vorschläge.
+*(Entwurf)* Gehört zu [[Stadt Karte Bergsee]]. Was in die Stadt kommt, hat Simon festgelegt. Lage, Größe, Kinderzahlen und der Teil „Was noch in die Stadt muss“ sind Vorschläge von Claude, die Simon am 01.01.2027 mit zwei Änderungen bestätigt hat. Lage und Maße der Plätze 69 bis 94 und des SB-Warenhauses sind neue Vorschläge.
 
 „Wir gehen bei den Gassen und Straßen viertel für viertel vor. Aber erstmal planen wir weitere große Gebäude und Plätze, damit wir die Straßen außenherum planen können. Was auf jeden Fall in die Stadt kommt ist die Arena zwischen den Häusern und das Fußballstadion am Wasser in diese Stadt. Wir brauchen einen Kurpark, eine Oper, einen Stadtpark im Ähnlichen Stil wie der Park um das Footballstadion (den Park nehmen wir nur als Inspiration. Unsrer wird rechteckig und ohne Stadion), ein Schulzentrum mit allen Schulformen, dann alle Schulen mit Hof für alle schulberechtigten Kinder (das musst du ausrechen, die Stadt später soll einen etwas jüngeren Altersdurschnitt haben) im Ost- und Westviertel einen Supermarkt, eine Shoppingmall, am Rand von Ost- und Westviertel ein Cluster mit verschiedenen Geschäften des alltäglichen Bedarfs (Baumärkte, Drogerien, Möbelhäuser, Tierhandel, und was es sonst noch alles gibt (das kommt eher nach West). Schwimmbad, Bowlinghalle, Kletterpark, Autohäuser, Industrie, C&C, und uns fallen bestimmt noch Sachen ein)). Dazu Hauptfriedhof, ein großes Museum, Kino, Rathaus, in jedem Viertel (außer Klosterviertel) 1-2 Kirchen, eine Einkaufsstaßen, Marktplatz. Fällt dir was ein, was unbedingt in eine Stadt muss?“ (Simon, 01.01.2027)
 
@@ -26,6 +26,9 @@ Was ich noch gerne hätte: im Kurviertel ein altes römisches Bad (Bath gibt hie
 
 „Ja. Das passt so. An einen Boulevard in der Altstadt setzen wir noch Häuser wie in der Edinburgher Old Town. Am besten am Übergang Klosterviertel - Altstadt.
 Was wir auf jedenfall machen ist für jedes Gebäude, das kein Landhaus, Villa oder Einfamilienhaus ist 1-2 oder sogar 3 Geschosse weniger zu nehmen als üblich, sonst schießen unsere Einwohner wieder nach oben. Es ist also eine eher flache Stadt. Was in die Altstadt noch müsste wären Kreisverwaltung, Landgericht (sofern wir beides noch nicht haben)“ (Simon, 01.01.2027, 22:58)
+
+„Für den Dom planen wir ein bisschen mehr Platz ein und einen Domgarten.
+Das kannst du mit den Häusern einzeichnen“ (Simon, 01.01.2027, 23:27)
 
 ![[Karte Bergsee Stadtplan.svg]]
 
@@ -64,6 +67,11 @@ Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschlä
 - **Einkaufsstraße:** 1,3 km ohne Autos vom Fähranleger am Dom vorbei zum Marktplatz.
 - **Stadtpark** nimmt Alleen, Orangerie, Palmenhaus, Teich und Festwiese aus dem Park von [[Idee Footballstadion]] auf. Er ist rechteckig und hat kein Stadion.
 - **Neubauten:** Im bewohnten und bebauten Gebiet ist die historische Bausubstanz vollständig erhalten. Mall, Arena und Stadion stehen dort hinter historischen Fassaden. Die Märkte im Westen sehen aus wie heute, locker verteilt mit Parkplätzen und Baumreihen.
+
+## Domgarten
+| Nr. | Was | Viertel | Grundstück | Gedanke |
+|---|---|---|---|---|
+| 94 | **Domgarten** | Altstadt | 160 × 105 m, 1,7 ha | hinter dem Chor der Kathedrale: Wegekreuz mit Brunnen, Rosen- und Kräuterbeete, Linden ringsum und ein kleines Gartenhaus. Lage und Maße von Claude. |
 
 ## Gericht und Verwaltung in der Altstadt
 Ein Gericht gab es schon, aber noch nicht als Landgericht. Das im Barockviertel (55) ist jetzt das Amtsgericht. Lage und Maße sind Vorschläge von Claude.
@@ -140,7 +148,7 @@ Simon wünscht sich die drei Bauten und nennt Bath als Vorbild. Lage und Maße s
 - **Tempelruine:** Die Größe kommt von der [Maison Carrée](https://multimedia.inrap.fr/atlas/Nimes/sites/3415/Parvis-de-la-Maison-Carree), deren Säulen rund 9 m hoch sind. Eine Allee führt vom Kloster dorthin.
 
 ## Schulen
-In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 48.700 Einwohnern sind das 560 Kinder je Jahrgang.
+In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 49.200 Einwohnern sind das 566 Kinder je Jahrgang.
 
 | Stufe | Kinder | Plätze |
 |---|---|---|

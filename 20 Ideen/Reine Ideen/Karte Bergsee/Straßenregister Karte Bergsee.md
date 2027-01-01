@@ -72,7 +72,7 @@ Alle Nummern stehen auf [[Karte Bergsee Altstadt.svg]], jeder Verlauf in `Strass
 | **G 2** | Brückengasse | 1.017 m | 8 m | ja |
 | **G 3** | Seegasse | 951 m | 7 m | — |
 | **G 4** | Kaigasse | 371 m | 6 m | — |
-| **G 5** | Chorgasse | 346 m | 6 m | — |
+| **G 5** | Chorgasse | 231 m | 6 m | — |
 | **G 6** | Rathausgasse | 214 m | 7 m | — |
 | **G 7** | Kirchgasse | 136 m | 6 m | — |
 | **G 8** | Lange Gasse | 1.821 m | 9 m | ja |
@@ -87,9 +87,9 @@ Alle Nummern stehen auf [[Karte Bergsee Altstadt.svg]], jeder Verlauf in `Strass
 
 | Art | Nummern | zusammen |
 |---|---|---|
-| Hauptgasse | 16 | 12,1 km |
-| Gasse | 165 | 16,8 km |
-| Gässchen, nur zu Fuß | 61 | 4,5 km |
+| Hauptgasse | 16 | 12,0 km |
+| Gasse | 160 | 16,3 km |
+| Gässchen, nur zu Fuß | 56 | 4,1 km |
 
 ## Straßen: Hafenviertel
 

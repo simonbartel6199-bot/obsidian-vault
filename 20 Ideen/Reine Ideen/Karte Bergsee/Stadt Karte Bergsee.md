@@ -78,11 +78,18 @@ Am Fähranleger sind zwei Stege von 110 m, ein Kai, ein Platz und Raum für ein 
 
 | Was | Platz |
 |---|---|
-| **Gotische Kathedrale** | Bauplatz 190 × 110 m am Domplatz, möglicher Grundriss 138 × 78 m |
+| **Gotische Kathedrale** | Bauplatz 190 × 130 m auf dem Domplatz, möglicher Grundriss 138 × 78 m |
+| **Domplatz** | 240 × 170 m |
+| **Domgarten (94)** | 160 × 105 m hinter dem Chor: Wegekreuz mit Brunnen, Rosen- und Kräuterbeete, Linden ringsum, kleines Gartenhaus |
 | **Romanische Klosterkirche** | möglicher Grundriss 118 × 52 m |
 | **Klosterbauten** | Klausur mit Kreuzgang 84 × 84 m, Wirtschaftshof 170 × 110 m |
 | **Klostergarten** | 2,9 ha |
 | **Klosterpark** | 43,6 ha mit Kloster und Garten |
+
+„Für den Dom planen wir ein bisschen mehr Platz ein und einen Domgarten.
+Das kannst du mit den Häusern einzeichnen“ (Simon, 01.01.2027, 23:27)
+
+Der Domplatz war vorher 255 × 140 m groß und der Bauplatz 110 m breit. Der Chor steht jetzt rund 30 m vor dem Domgarten, und die Chorgasse endet am Garten. Maße und Lage sind Vorschläge von Claude.
 
 Die Grundrisse zeigen nur, dass der Platz reicht. Entworfen ist noch nichts.
 
@@ -106,7 +113,7 @@ Welches Viertel welchen Baustil und wie viele Geschosse hat, steht in [[Baustile
 
 | Viertel | Fläche | Einwohner | Gedanke |
 |---|---|---|---|
-| **Altstadt** | 199 ha | 11.000 | älter als der Rest: Fachwerk in den engen Gassen, gotische Steinhäuser an Dom und Marktplatz, Renaissancegiebel an der Einkaufsstraße, hohe schmale Steinhäuser wie in Edinburgh am Klosterboulevard; Kathedrale, Rathaus, Kreisverwaltung, Landgericht |
+| **Altstadt** | 199 ha | 11.500 | älter als der Rest: Fachwerk in den engen Gassen, gotische Steinhäuser an Dom und Marktplatz, Renaissancegiebel an der Einkaufsstraße, hohe schmale Steinhäuser wie in Edinburgh am Klosterboulevard; Kathedrale, Rathaus, Kreisverwaltung, Landgericht |
 | **Hafenviertel** | 62 ha | 3.300 | Belle Époque: helle Häuser mit Mansarddach und Balkonen, Kaufhäuser und Cafés am Fähranleger und am Stadion |
 | **Kurviertel** | 91 ha | 1.400 | Villen und Häuser im antiken Historismus, Kurhaus, Kurparks, römisches Bad, Wellnessbad, am Westrand der Campingplatz |
 | **Bahnhofsviertel** | 124 ha | 8.300 | Gründerzeit: Stuckfassaden mit Läden im Erdgeschoss, Passagen, Büros, an der Grenze zum Kurviertel das Kurhotel |
@@ -120,9 +127,9 @@ Welches Viertel welchen Baustil und wie viele Geschosse hat, steht in [[Baustile
 | **Westhang** | 282 ha | 400 | lose bebaut, Landhäuser und Obstwiesen am Hang |
 | **Südrand** | 166 ha | 200 | lose bebaut, Felder und Höfe |
 | **Ostrand** | 492 ha | 700 | lose bebaut, Felder und Höfe, Hauptfriedhof, Badestrand |
-| **zusammen** | 2.297 ha | **48.700** | |
+| **zusammen** | 2.297 ha | **49.200** | |
 
-Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe liegt unter Simons Grenze von 50.000. Genau so viele Menschen passen mit den niedrigeren Häusern auch in die gezeichneten Blöcke, siehe [[Gassen Karte Bergsee]]. Alle Namen sind Arbeitsnamen.
+Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe liegt unter Simons Grenze von 50.000. Etwa so viele Menschen passen mit den niedrigeren Häusern auch in die gezeichneten Blöcke, siehe [[Gassen Karte Bergsee]]. Alle Namen sind Arbeitsnamen.
 
 ## Ändern
 Eckpunkte, Viertel und Dichten stehen oben in `stadt.py`. Danach `python3 karte.py` ausführen.

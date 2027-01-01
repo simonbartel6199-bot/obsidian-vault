@@ -2399,11 +2399,11 @@
   }
  },
  "stadt": {
-  "einwohner": 48700,
+  "einwohner": 49200,
   "viertel": {
    "Altstadt": {
     "ha": 199.0,
-    "einwohner": 11000
+    "einwohner": 11500
    },
    "Hafenviertel": {
     "ha": 62.0,
@@ -2613,7 +2613,7 @@
    "Bahnhofsplatz": 2.2,
    "Sternplatz": 2.83,
    "Ostplatz": 1.76,
-   "Domplatz": 3.57,
+   "Domplatz": 4.08,
    "Klosterplatz": 1.65,
    "Südplatz": 1.13,
    "Mühlenplatz": 1.13,
@@ -2621,67 +2621,78 @@
   },
   "klosterpark_ha": 43.6,
   "klostergarten_ha": 2.9,
-  "baeume": 12609,
+  "baeume": 13153,
   "gassen": {
    "Altstadt": {
-    "einwohner": 11000,
+    "einwohner": 11500,
     "haeuser": {
      "Kern": {
-      "haeuser": 2190,
-      "geschosse": 2.6,
-      "nutzflaeche_ha": 38.5,
+      "haeuser": 2822,
+      "geschosse": 2.5,
+      "nutzflaeche_ha": 38.0,
       "platz_ew": 4600
      },
      "Erweiterung": {
-      "haeuser": 1340,
-      "geschosse": 3,
-      "nutzflaeche_ha": 51.0,
-      "platz_ew": 6100
+      "haeuser": 1968,
+      "geschosse": 2.8,
+      "nutzflaeche_ha": 55.2,
+      "platz_ew": 6600
      },
      "Edinburgher Häuser": {
-      "haeuser": 70,
-      "geschosse": 5.0,
-      "nutzflaeche_ha": 2.8,
+      "haeuser": 71,
+      "geschosse": 5.1,
+      "nutzflaeche_ha": 2.9,
       "platz_ew": 300
      }
     },
-    "gassen": 242,
+    "gassen": 232,
     "km": {
-     "haupt": 12.1,
-     "gasse": 16.8,
-     "gang": 4.5
+     "haupt": 12.0,
+     "gasse": 16.3,
+     "gang": 4.1
     },
-    "bloecke": 246,
-    "block_ha_mittel": 0.51,
+    "bloecke": 236,
+    "block_ha_mittel": 0.52,
     "block_ha": [
      0.28,
-     0.49,
-     0.79
+     0.51,
+     0.83
     ],
-    "bauland_ha": 125.7,
-    "gassen_ha": 17.1,
-    "ew_je_ha_block": 87,
+    "bauland_ha": 123.8,
+    "gassen_ha": 16.6,
+    "ew_je_ha_block": 93,
     "bruecken": 2,
     "bachbruecken": 0,
     "treppen": 0,
     "plaetze": 10,
     "park": {
      "anzahl": 11,
-     "ha": 9.4
+     "ha": 7.3
     },
     "garten": {
      "anzahl": 14,
-     "ha": 7.9
+     "ha": 7.8
     },
     "platz": {
      "anzahl": 7,
-     "ha": 1.8
+     "ha": 1.9
     },
     "einzelhaeuser": 0,
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 5.2,
-    "tiefster_block_m": 54
+    "gezeichnet": {
+     "haeuser": 4790,
+     "stile": {
+      "Fachwerk": 3298,
+      "Gotisches Steinhaus": 186,
+      "Renaissancehaus": 218,
+      "Verputztes Bürgerhaus": 1088
+     },
+     "geschosse": 2.65,
+     "grundflaeche_ha": 48.7
+    },
+    "tiefster_block_m": 52
    },
    "Hafenviertel": {
     "einwohner": 3300,
@@ -2729,6 +2740,7 @@
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 1.7,
+    "gezeichnet": {},
     "tiefster_block_m": 41
    },
    "Bahnhofsviertel": {
@@ -2777,6 +2789,7 @@
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 0.0,
+    "gezeichnet": {},
     "tiefster_block_m": 45
    },
    "Theaterviertel": {
@@ -2825,6 +2838,7 @@
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 0.0,
+    "gezeichnet": {},
     "tiefster_block_m": 44
    },
    "Barockviertel": {
@@ -2873,6 +2887,7 @@
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 0.0,
+    "gezeichnet": {},
     "tiefster_block_m": 47
    },
    "Südviertel": {
@@ -2921,6 +2936,7 @@
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 0.0,
+    "gezeichnet": {},
     "tiefster_block_m": 46
    },
    "Klosterviertel": {
@@ -2969,6 +2985,7 @@
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 3.0,
+    "gezeichnet": {},
     "tiefster_block_m": 73
    },
    "Mühlenviertel": {
@@ -3017,6 +3034,7 @@
     "grundstueck_m2": 1020,
     "hoefe": 5,
     "uferzeile_ha": 0.0,
+    "gezeichnet": {},
     "tiefster_block_m": 58
    },
    "Kurviertel": {
@@ -3065,6 +3083,7 @@
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 0.9,
+    "gezeichnet": {},
     "tiefster_block_m": 47
    },
    "Ostviertel": {
@@ -3119,6 +3138,7 @@
     "grundstueck_m2": 1160,
     "hoefe": 5,
     "uferzeile_ha": 2.8,
+    "gezeichnet": {},
     "tiefster_block_m": 70
    },
    "Westviertel": {
@@ -3167,16 +3187,17 @@
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 0.0,
+    "gezeichnet": {},
     "tiefster_block_m": 83
    }
   },
   "bau": {
    "bedarf": {
-    "jahrgang": 560,
-    "grund": 2240,
-    "mittel": 3360,
-    "oben": 672,
-    "beruf": 1008
+    "jahrgang": 566,
+    "grund": 2263,
+    "mittel": 3395,
+    "oben": 679,
+    "beruf": 1018
    },
    "schulzentrum": {
     "Grundschule": 200,
@@ -4048,6 +4069,15 @@
      "l": 104,
      "b": 56,
      "wunsch": true
+    },
+    {
+     "nr": 94,
+     "name": "Domgarten",
+     "viertel": "Altstadt",
+     "ha": 1.68,
+     "l": 105,
+     "b": 160,
+     "wunsch": true
     }
    ],
    "einkaufsstrasse_m": 1305
@@ -4057,15 +4087,15 @@
   "flaeche": 97.0,
   "flaeche_streng": 92.9,
   "einwohner": 99.8,
-  "einwohner_streng": 99.2,
+  "einwohner_streng": 99.3,
   "laengste": 12.1,
   "viertel": {
    "Altstadt": {
     "mittel": 5.6,
-    "laengste": 8.9,
+    "laengste": 8.8,
     "anteil": 100.0,
     "streng": 99.6,
-    "ew": 11000
+    "ew": 11500
    },
    "Hafenviertel": {
     "mittel": 6.2,
@@ -4250,7 +4280,8 @@
    "Kurhotel": 6.1,
    "Art-déco-Hotel": 4.9,
    "Kreisverwaltung": 4.1,
-   "Landgericht": 4.8
+   "Landgericht": 4.8,
+   "Domgarten": 7.2
   }
  }
 }
