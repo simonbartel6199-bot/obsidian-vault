@@ -57,6 +57,8 @@ Zeichne mit den Infos erstmal die Hauptstraßen und zeichne vielleicht schon dei
 „Die Märkte im Westen verteilen wir lockerer. Dann löst sich das Problem mit dem leeren Platz. Diese Märkte dürfen aussehen wie sie heutzutage aussehen. Nur im bewohnten und bebauten Gebiet ist die historische Bausubstanz noch vollständig vorhanden.
 Was ich noch gerne hätte: im Kurviertel ein altes römisches Bad (Bath gibt hier ein gutes Vorbild), im Theaterviertel ein Amphitheater aus dem alten Rom und im Klosterviertel am Ende des Parks eine alte römische Tempelruine. Und berechne mal, ob man von der Feuerwache stand jetzt überall in 10 Minuten hinkommt.“ (Simon, 01.01.2027)
 
+„Setzen wir eine kleine Wache dorthin. In den Ostrand würde ich später Felder und Höfe setzen, dann ist das im Grunde außerhalb und damit vertretbar. Damit können wir die Straßen und Gassen einzeichnen“ (Simon, 01.01.2027, 19:45)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -88,7 +90,7 @@ Steht in [[Verkehr Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Ver
 
 ## Stadt
 Steht in [[Stadt Karte Bergsee]] (Entwurf), dazu der Plan [[Karte Bergsee Stadtplan.svg]].
-Arena, Stadion, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]], die Fahrzeiten der Feuerwehr in [[Feuerwehr Karte Bergsee]].
+Arena, Stadion, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]], die Gassen der Altstadt in [[Gassen Karte Bergsee]], die Fahrzeiten der Feuerwehr in [[Feuerwehr Karte Bergsee]].
 
 ## Höfe
 Stehen in [[Höfe Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Höfe.svg]] und die Pläne [[Karte Bergsee Hofpläne.svg]]. Jeder Hof auf einen Blick: [[Hofregister Karte Bergsee]].
@@ -155,9 +157,12 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `verkehr.py` | Straßen, Gleise und Fähren; die Eckpunkte stehen oben |
 | `strassen.py` | Landstraßen, Zufahrten, Feldwege und die Register; die Stationen stehen oben in `LAND`. `python3 strassen.py` sucht die Linien neu, das dauert einige Minuten |
 | `Große Gebäude Karte Bergsee.md` | Arena, Stadion, Schulen, Kirchen, Parks und Gewerbe |
-| `Feuerwehr Karte Bergsee.md` | Fahrzeiten von der Wache in alle Viertel |
+| `Feuerwehr Karte Bergsee.md` | Fahrzeiten von beiden Wachen in alle Viertel |
+| `Gassen Karte Bergsee.md` | Straßen und Gassen der Altstadt |
+| `gassen.py` | zeichnet das Gassennetz und das Blatt Altstadt |
+| `Karte Bergsee Altstadt.svg` | die Altstadt groß, mit den Nummern aller Gassen |
 | `feuerwehr.py` | die Rechnung dazu und das Blatt Feuerwehr |
-| `bauplaetze.py` | Lage und Maße der 67 Bauplätze, Schulrechnung, Parks |
+| `bauplaetze.py` | Lage und Maße der 68 Bauplätze, Schulrechnung, Parks |
 | `stadt.py` | das Gerüst der Stadt; Eckpunkte, Viertel und Dichten stehen oben in `WEGE` und `VIERTEL` |
 | `wegenetz.npz` | die festgelegten Linien der Landstraßen, Zufahrten und Feldwege |
 | `hoefe.py` | die 20 Höfe; Standorte und Platzbedarf stehen oben in `STANDORTE`, `LAGE` und `BEDARF` |
