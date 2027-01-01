@@ -2950,7 +2950,7 @@
     {
      "nr": 30,
      "name": "Schwimmbad",
-     "viertel": "Westviertel",
+     "viertel": "Ostviertel",
      "ha": 1.88,
      "l": 150,
      "b": 125,
@@ -2959,7 +2959,7 @@
     {
      "nr": 31,
      "name": "Kletterpark",
-     "viertel": "Westviertel",
+     "viertel": "Ostviertel",
      "ha": 1.38,
      "l": 110,
      "b": 125,
@@ -2968,7 +2968,7 @@
     {
      "nr": 32,
      "name": "Bowlinghalle",
-     "viertel": "Westviertel",
+     "viertel": "Ostviertel",
      "ha": 0.63,
      "l": 90,
      "b": 70,
@@ -3161,7 +3161,7 @@
      "ha": 0.77,
      "l": 110,
      "b": 70,
-     "wunsch": false
+     "wunsch": true
     },
     {
      "nr": 54,

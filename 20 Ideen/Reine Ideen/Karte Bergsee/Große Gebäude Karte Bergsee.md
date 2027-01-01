@@ -7,13 +7,15 @@ tags: [idee]
 ---
 # Große Gebäude Karte Bergsee
 
-*(Entwurf)* Gehört zu [[Stadt Karte Bergsee]]. Was in die Stadt kommt, hat Simon festgelegt; Lage, Größe und Kinderzahlen sind Vorschläge von Claude. Der eigene Teil „Was noch in die Stadt muss“ antwortet auf Simons Frage und ist noch nicht bestätigt.
+*(Entwurf)* Gehört zu [[Stadt Karte Bergsee]]. Was in die Stadt kommt, hat Simon festgelegt. Lage, Größe, Kinderzahlen und der Teil „Was noch in die Stadt muss“ sind Vorschläge von Claude, die Simon am 01.01.2027 mit zwei Änderungen bestätigt hat.
 
 „Wir gehen bei den Gassen und Straßen viertel für viertel vor. Aber erstmal planen wir weitere große Gebäude und Plätze, damit wir die Straßen außenherum planen können. Was auf jeden Fall in die Stadt kommt ist die Arena zwischen den Häusern und das Fußballstadion am Wasser in diese Stadt. Wir brauchen einen Kurpark, eine Oper, einen Stadtpark im Ähnlichen Stil wie der Park um das Footballstadion (den Park nehmen wir nur als Inspiration. Unsrer wird rechteckig und ohne Stadion), ein Schulzentrum mit allen Schulformen, dann alle Schulen mit Hof für alle schulberechtigten Kinder (das musst du ausrechen, die Stadt später soll einen etwas jüngeren Altersdurschnitt haben) im Ost- und Westviertel einen Supermarkt, eine Shoppingmall, am Rand von Ost- und Westviertel ein Cluster mit verschiedenen Geschäften des alltäglichen Bedarfs (Baumärkte, Drogerien, Möbelhäuser, Tierhandel, und was es sonst noch alles gibt (das kommt eher nach West). Schwimmbad, Bowlinghalle, Kletterpark, Autohäuser, Industrie, C&C, und uns fallen bestimmt noch Sachen ein)). Dazu Hauptfriedhof, ein großes Museum, Kino, Rathaus, in jedem Viertel (außer Klosterviertel) 1-2 Kirchen, eine Einkaufsstaßen, Marktplatz. Fällt dir was ein, was unbedingt in eine Stadt muss?“ (Simon, 01.01.2027)
 
+„Die feuerwehr setzen wir an die Ecke B5 L3. Schwimmbad, Bowling und klettern kommt in den Osten. Sonst passt alles.“ (Simon, 01.01.2027, zum Plan der großen Gebäude)
+
 ![[Karte Bergsee Stadtplan.svg]]
 
-Auf dem Plan haben Simons Wünsche gefüllte Nummern, die Vorschläge weiße. Die Farbflächen sind Grundstücke, die kräftigen Formen mögliche Baukörper.
+Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschläge weiße. Die Farbflächen sind Grundstücke, die kräftigen Formen mögliche Baukörper.
 
 ## Wünsche von Simon
 | Nr. | Was | Viertel | Grundstück | Gedanke |
@@ -36,16 +38,18 @@ Auf dem Plan haben Simons Wünsche gefüllte Nummern, die Vorschläge weiße. Di
 | 27 | **Cash & Carry** | Westviertel | 130 × 110 m, 1,4 ha |  |
 | 28 | **Möbelhaus** | Westviertel | 140 × 110 m, 1,5 ha |  |
 | 29 | **Fachmärkte** | Westviertel | 130 × 130 m, 1,7 ha | Drogerie, Tierhandel, Elektro, Schuhe, Sport, Getränke, Bau- und Hobbybedarf. |
-| 30 | **Schwimmbad** | Westviertel | 150 × 125 m, 1,9 ha | Hallenbad mit Freibad. |
-| 31 | **Kletterpark** | Westviertel | 110 × 125 m, 1,4 ha | Kletterhalle und Seilgarten. |
-| 32 | **Bowlinghalle** | Westviertel | 90 × 70 m, 0,6 ha |  |
+| 30 | **Schwimmbad** | Ostviertel | 150 × 125 m, 1,9 ha | Hallenbad mit Freibad. |
+| 31 | **Kletterpark** | Ostviertel | 110 × 125 m, 1,4 ha | Kletterhalle und Seilgarten. |
+| 32 | **Bowlinghalle** | Ostviertel | 90 × 70 m, 0,6 ha | neben Schwimmbad und Kletterpark am Stadtring. |
 | 33 | **Autohäuser** | Westviertel | 250 × 80 m, 2,0 ha | drei Häuser mit Werkstatt. |
 | 34 | **Industriegebiet mit Güterbahnhof** | Westviertel | 400 × 230 m, 9,2 ha | am Gleis, mit Bahnwerkstatt. |
 | 35 | **Läden und Gewerbe Ost** | Ostviertel | 200 × 130 m, 2,6 ha | kleiner Baumarkt, Drogerie, Gartencenter, Tankstelle und Ladepark. |
+| 53 | **Feuerwache** | Mühlenviertel | 110 × 70 m, 0,8 ha | an der Ecke B 5 und L 3, Ausfahrt auf den Zubringer L 3. |
 
 - **Arena und Stadion** haben die Maße aus [[Idee Sportarena]] und [[Idee Fußballstadion]]. Die Arena steht beim Bahnhof, das Stadion am Seeufer zwischen Seeallee und Fähranleger. Die Uferpromenade läuft dort über die Uferterrasse des Stadions.
 - **Einkaufsstraße:** 1,3 km ohne Autos vom Fähranleger am Dom vorbei zum Marktplatz.
 - **Stadtpark** nimmt Alleen, Orangerie, Palmenhaus, Teich und Festwiese aus dem Park von [[Idee Footballstadion]] auf. Er ist rechteckig und hat kein Stadion.
+- **Neubauten:** Mall, Arena und Stadion stehen in der Mitte hinter historischen Fassaden. Neu gebaut wird nur hinter den Gleisen im Westen und am Rand des Ostviertels. Das ist die Ausnahme von „nichts wurde nach dem ersten Weltkrieg gebaut“.
 
 ## Schulen
 In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 49.000 Einwohnern sind das 564 Kinder je Jahrgang.
@@ -95,7 +99,6 @@ Dazu kommt in der Altstadt die Kathedrale. Das Klosterviertel hat die Klosterkir
 | Nr. | Was | Viertel | Grundstück | Gedanke |
 |---|---|---|---|---|
 | 52 | **Krankenhaus** | Ostviertel | 250 × 210 m, 5,2 ha | rund 300 Betten, mit Garten und Notaufnahme. |
-| 53 | **Feuerwache** | Mühlenviertel | 110 × 70 m, 0,8 ha | am Stadtring und am Zubringer. |
 | 54 | **Polizei** | Theaterviertel | 70 × 50 m, 0,3 ha |  |
 | 55 | **Gericht und Hauptpost** | Barockviertel | 110 × 65 m, 0,7 ha |  |
 | 56 | **Stadtbibliothek und Volkshochschule** | Theaterviertel | 90 × 60 m, 0,5 ha |  |
@@ -116,6 +119,5 @@ Dazu kommt in der Altstadt die Kathedrale. Das Klosterviertel hat die Klosterkir
 Jeder Bauplatz ist eine Zeile in `bauplaetze.py`: Mitte, Länge, Breite und Drehung. Danach `python3 karte.py` ausführen. Der Bau bricht ab, wenn ein Platz auf einer Straße, den Gleisen, einem Bach oder einem Nachbarn liegt oder über eine Viertelgrenze ragt.
 
 ## Offene Fragen
-- Mall, Märkte, Arena und Stadion passen nicht zu „nichts wurde nach dem ersten Weltkrieg gebaut“. Vorschlag: In der Mitte stehen sie hinter historischen Fassaden, neu gebaut wird nur hinter den Gleisen im Westen und am Ostrand.
 - Straßenbahnlinien und Zufahrten der großen Gebäude.
 - Name und Verein für Arena und Stadion.
