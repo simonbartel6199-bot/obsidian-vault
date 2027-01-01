@@ -20,6 +20,8 @@ tags: [idee]
 - **Kein Hof muss über den Fluss.** Felder im Tal und Hof liegen immer auf derselben Seite.
 - **Im Tal Ackerbau, im Hügelland Vieh.** Am Flussbogen und nahe der Stadt liegen die Ackerhöfe, auf den Hängen Milchvieh, Schafe und Ziegen, an den warmen Seehängen Obst und Wein.
 
+Kurzfassung je Hof mit Anbau, Tieren und Wegen: [[Hofregister Karte Bergsee]]. Zufahrten und Feldwege: [[Straßenregister Karte Bergsee]].
+
 ## Die 20 Höfe
 
 Flächen in ha.
@@ -103,7 +105,6 @@ Jeder Hof ist gleich geordnet: vorn die Häuser mit Garten und Hofladen, dann Ha
 - Zahl der Tiere, Ernten, Größe und Anordnung aller Gebäude.
 
 ## Offene Fragen
-- Zufahrten von den Höfen zu den Landstraßen und Feldwege.
-- Almhütten und Ställe auf den Almen.
+- Wege, Hütten und Ställe für die Almen.
 - Ob es neben den 20 großen auch kleine Höfe geben soll.
 - Namen, ganz zum Schluss. Bis dahin tragen die Höfe Nummern.
