@@ -66,7 +66,7 @@ Von Osten sieht man ein anderes Bauwerk. Dort steht eine lange, gerade Front, un
 
 ## 2 · Grundriss und Maße
 
-**Der Bautyp.** Das Schloss ist ein Wasserschloss der Renaissance mit fünf Flügeln um einen Hof. Es wurde nicht zur Verteidigung gebaut, sondern um von der Stadt aus gesehen zu werden. Deshalb stehen alle Türme im Westen.
+**Der Bautyp.** Das Schloss ist ein Wasserschloss der Renaissance mit fünf Flügeln um einen Hof. Es wurde nicht zur Verteidigung gebaut, sondern um von der Stadt aus gesehen zu werden. Deshalb steht es auf der Westhälfte der Insel.
 
 **Die Form.** Die Insel ist rundlich und misst **122 × 111 m**. Die Mauern folgen ihrem Rand. Kein Flügel steht rechtwinklig zum anderen, und alle fünf sind verschieden lang. Von außen wirkt die Anlage wie ein Ring, innen ist sie ein unregelmäßiges Vieleck.
 

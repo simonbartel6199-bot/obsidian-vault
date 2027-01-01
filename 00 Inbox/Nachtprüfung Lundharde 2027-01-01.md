@@ -17,13 +17,13 @@ tags: [bericht, nachtpruefung]
 
 ## Inhaltlich (Claude)
 
-- [ ] **Widerspruch** · [[Wasserschloss_Schlosswerder#2 · Grundriss und Maße]] ↔ [[Wasserschloss_Schlosswerder#3 · Die acht Türme]] (Z. 69 und 108 bis 119): „Deshalb stehen alle Türme im Westen“, die sechs Rundtürme stehen aber auch am Nord-, Ost- und Südwestflügel. Gemeint ist vermutlich die Westhälfte der Insel – Kapitel 3 gilt, der Satz in Kapitel 2 wäre anzupassen
-- [ ] **Widerspruch** · [[Gebaeudefuehrer_der_Lundharde#R-20 · Feuerwache am Wall · **G**]] ↔ [[Wachbuch_Feuerwache_Reetum#Hauptgebäude, 1. Obergeschoss]] (Z. 908 und 184): Der Gebäudeführer nennt Ruheräume der Tagdienstabteilung, laut Wachbuch gibt es wegen der Dienstzeit von 8 bis 18 Uhr keine Schlafräume – das Wachbuch gilt
-- [ ] **Widerspruch** · [[Feuerwehrbuch_Reetum#2 · Geschichte]] ↔ [[Gebaeudefuehrer_der_Lundharde#R-20 · Feuerwache am Wall · **G**]] (Z. 37 und 893): Beim Einzug 1897 machen „die hohen Tore“ des Zeughauses den Umbau möglich, laut Gebäudeführer wurden die fünf Tore zum Hof erst in die alten Fensterachsen gebrochen – der Gebäudeführer gilt für den Bau
-- [ ] **Widerspruch** · [[Kurzprofile_Familie_von_Ehrenfeld]] ↔ [[Wasserschloss_Schlosswerder#11 · Anleger, Bootshaus und Boote]] (Z. 22 und 467 bis 524): „Die drei Boote der Familie“, im Band stehen vier, es fehlt die Segelyacht „Elisabeth“ – das Wasserschloss gilt
-- [ ] **Rückfrage** · [[Walls_of_Seven#Besetzung]] ↔ [[Freundeskreis_um_Walls_of_Seven#1 · Die sechs]] (Z. 57, 59 und 21): Jesper Lindberg ist „live immer dabei“ und springt zugleich nur ein, wenn Juli Seifert nicht da ist. Im Freundeskreis ist es Juli, die einspringt – wer spielt die Rhythmusgitarre fest, wer ist Ersatz?
-- [ ] **Rückfrage** · [[Kurzprofile_Familie_von_Ehrenfeld#Antonia, Freiin von Ehrenfeld]] (Steckbrief und Z. 181): Wohnort ist das Schloss, unter „Herkunft und Familie“ blieb Antonia in Reetum, „nah genug am Elternhaus, um trotzdem eigenständig zu leben“ – wohnt sie im Schloss oder in der Stadt?
-- [ ] **Rückfrage** · [[Wasserschloss_Schlosswerder#„Elodie“]] ↔ [[Freundeskreis_um_Walls_of_Seven#1 · Die sechs]] (Z. 524 und 13): Zwei Schiffe heißen „Elodie“, die Motoryacht der Familie von Ehrenfeld und der Gaffelkutter von Lennart Seifert – Absicht oder soll eines anders heißen?
+- [x] **Widerspruch** · [[Wasserschloss_Schlosswerder#2 · Grundriss und Maße]] ↔ [[Wasserschloss_Schlosswerder#3 · Die acht Türme]] (Z. 69 und 108 bis 119): „Deshalb stehen alle Türme im Westen“, die sechs Rundtürme stehen aber auch am Nord-, Ost- und Südwestflügel. Gemeint ist vermutlich die Westhälfte der Insel – Kapitel 3 gilt, der Satz in Kapitel 2 wäre anzupassen
+- [x] **Widerspruch** · [[Gebaeudefuehrer_der_Lundharde#R-20 · Feuerwache am Wall · **G**]] ↔ [[Wachbuch_Feuerwache_Reetum#Hauptgebäude, 1. Obergeschoss]] (Z. 908 und 184): Der Gebäudeführer nennt Ruheräume der Tagdienstabteilung, laut Wachbuch gibt es wegen der Dienstzeit von 8 bis 18 Uhr keine Schlafräume – das Wachbuch gilt
+- [x] **Widerspruch** · [[Feuerwehrbuch_Reetum#2 · Geschichte]] ↔ [[Gebaeudefuehrer_der_Lundharde#R-20 · Feuerwache am Wall · **G**]] (Z. 37 und 893): Beim Einzug 1897 machen „die hohen Tore“ des Zeughauses den Umbau möglich, laut Gebäudeführer wurden die fünf Tore zum Hof erst in die alten Fensterachsen gebrochen – der Gebäudeführer gilt für den Bau
+- [x] **Widerspruch** · [[Kurzprofile_Familie_von_Ehrenfeld]] ↔ [[Wasserschloss_Schlosswerder#11 · Anleger, Bootshaus und Boote]] (Z. 22 und 467 bis 524): „Die drei Boote der Familie“, im Band stehen vier, es fehlt die Segelyacht „Elisabeth“ – das Wasserschloss gilt
+- [x] **Rückfrage** · [[Walls_of_Seven#Besetzung]] ↔ [[Freundeskreis_um_Walls_of_Seven#1 · Die sechs]] (Z. 57, 59 und 21): Jesper Lindberg ist „live immer dabei“ und springt zugleich nur ein, wenn Juli Seifert nicht da ist. Im Freundeskreis ist es Juli, die einspringt – wer spielt die Rhythmusgitarre fest, wer ist Ersatz?
+- [x] **Rückfrage** · [[Kurzprofile_Familie_von_Ehrenfeld#Antonia, Freiin von Ehrenfeld]] (Steckbrief und Z. 181): Wohnort ist das Schloss, unter „Herkunft und Familie“ blieb Antonia in Reetum, „nah genug am Elternhaus, um trotzdem eigenständig zu leben“ – wohnt sie im Schloss oder in der Stadt?
+- [x] **Rückfrage** · [[Wasserschloss_Schlosswerder#„Elodie“]] ↔ [[Freundeskreis_um_Walls_of_Seven#1 · Die sechs]] (Z. 524 und 13): Zwei Schiffe heißen „Elodie“, die Motoryacht der Familie von Ehrenfeld und der Gaffelkutter von Lennart Seifert – Absicht oder soll eines anders heißen?
 
 Gelesen: alle seit der letzten Nacht geänderten Dokumente der Lundharde (rund 30), die neuen Sätze vollständig, und ihre Fakten in den übrigen Bänden gegengeprüft.
 
@@ -31,17 +31,17 @@ Gelesen: alle seit der letzten Nacht geänderten Dokumente der Lundharde (rund 3
 
 ### Fehler (1)
 
-- [ ] Link auf fehlenden Abschnitt: quelle: Erzählgrundlagen/Running_Gags_Lundharde · link: Buch_vom_Leben_in_Reetum#Kaiviertel %%fp:1d06da561373%%
+- [x] Link auf fehlenden Abschnitt: quelle: Erzählgrundlagen/Running_Gags_Lundharde · link: Buch_vom_Leben_in_Reetum#Kaiviertel %%fp:1d06da561373%%
 
 ### Dopplung (3)
 
-- [ ] derselbe Satz in mehreren Bänden: satz: Er führt die Aufsicht über alle acht Ortswehren, vertritt den Kreis bei überörtlichen Lagen und plant die Beschaffung.… · baende: Buch_der_Kreiswehren, Kreisbuch_der_Lundharde %%fp:e9f4ffea64dd%%
-- [ ] derselbe Satz in mehreren Bänden: satz: Reetum lebte vom Umschlag: Salz aus den Solequellen bei Nesborg, Getreide aus der Marsch, Holz und Holzkohle aus dem Lehner Bergland, Fisch … · baende: Landbuch_der_Lundharde, Stadtbuch_Reetum %%fp:74fcdc462811%%
-- [ ] derselbe Satz in mehreren Bänden: satz: Nachts und am Wochenende kommen die Freiwilligen von zu Hause, dann rückt das erste Fahrzeug nach 3, allerspätestens nach 5 Minuten aus.… · baende: Wachbuch_Feuerwache_Nesborg, Wachbuch_Feuerwache_Reetum %%fp:f41b7946023c%%
+- [x] derselbe Satz in mehreren Bänden: satz: Er führt die Aufsicht über alle acht Ortswehren, vertritt den Kreis bei überörtlichen Lagen und plant die Beschaffung.… · baende: Buch_der_Kreiswehren, Kreisbuch_der_Lundharde %%fp:e9f4ffea64dd%%
+- [x] derselbe Satz in mehreren Bänden: satz: Reetum lebte vom Umschlag: Salz aus den Solequellen bei Nesborg, Getreide aus der Marsch, Holz und Holzkohle aus dem Lehner Bergland, Fisch … · baende: Landbuch_der_Lundharde, Stadtbuch_Reetum %%fp:74fcdc462811%%
+- [x] derselbe Satz in mehreren Bänden: satz: Nachts und am Wochenende kommen die Freiwilligen von zu Hause, dann rückt das erste Fahrzeug nach 3, allerspätestens nach 5 Minuten aus.… · baende: Wachbuch_Feuerwache_Nesborg, Wachbuch_Feuerwache_Reetum %%fp:f41b7946023c%%
 
 ### Hinweis (1)
 
-- [ ] Datenbankprüfung: unvollständiger Eintrag: 4 Vollständigkeit · Person Gundula Reich: kein Ort (weder Wohnung noch Viertel noch Ort der Organisation) %%fp:5e5a4f71508c%%
+- [x] Datenbankprüfung: unvollständiger Eintrag: 4 Vollständigkeit · Person Gundula Reich: kein Ort (weder Wohnung noch Viertel noch Ort der Organisation) %%fp:5e5a4f71508c%%
 
 ## Gesamtstand
 

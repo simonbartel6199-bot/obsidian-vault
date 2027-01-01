@@ -19,7 +19,7 @@ Sieben der acht Bewohner von Wasserschloss Schloßwerder; **Eliana, Freiin von E
 
 Alle acht leben gemeinsam auf Schloßwerder, drei Generationen unter einem Dach.
 
-*Die drei Boote der Familie — „Ferdinand", „Antonia" und die Sargo-Yacht „Elodie" — mit vollständigen technischen Daten: [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]].*
+*Die drei Boote der Familie — „Ferdinand", „Antonia" und die Sargo-Yacht „Elodie" — mit vollständigen technischen Daten: [[Wasserschloss_Schlosswerder|Wasserschloss Schlosswerder]]. Die Segelyacht „Elisabeth" gehört Eliana.*
 
 ---
 
@@ -178,7 +178,7 @@ Studiert an der Hochschule für Ozeanografie in Reetum, mit dem Ziel, die Entwic
 
 ### V · Herkunft und Familie
 
-Als älteste der vier Geschwister wuchs sie zunächst mit dem stillschweigenden Erwartungsdruck auf, eines Tages Schloßwerder zu übernehmen — ein Gedanke, den sie schon als Teenager für sich verworfen hat, ohne es je in einem großen Gespräch klarzustellen. Ging fürs Studium bewusst nicht weit weg, sondern blieb in Reetum, nah genug am Elternhaus, um trotzdem eigenständig zu leben.
+Als älteste der vier Geschwister wuchs sie zunächst mit dem stillschweigenden Erwartungsdruck auf, eines Tages Schloßwerder zu übernehmen — ein Gedanke, den sie schon als Teenager für sich verworfen hat, ohne es je in einem großen Gespräch klarzustellen. Ging fürs Studium bewusst nicht weit weg, sondern nach Reetum, und blieb auf Schloßwerder wohnen.
 
 ### VI · Rolle im Gefüge
 

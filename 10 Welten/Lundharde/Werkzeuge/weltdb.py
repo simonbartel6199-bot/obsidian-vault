@@ -2040,7 +2040,7 @@ def verorten(dinge, aliase, eig, bez, startplatz=()):
         if ziel: bez.append((i, "verortet_bei", ziel, quelle))
 
 
-VERORT_ROLLE = []   # Rolle → Ort
+VERORT_ROLLE = [(r"\bAmtsgerichts?\b", "Amtsgericht (Reetum)")]   # Rolle → Ort
 _VA = None
 
 

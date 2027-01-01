@@ -18,7 +18,7 @@ tags: [entwurf]
 
 **Tabea Lindqvist (25), Buchhändlerin mit Marktwagen.** Wohnt zur Miete in Frederikskoog. Verkauft gebrauchte und antiquarische Bücher aus einem umgebauten Bäckereiwagen in Vert Jade, mit dem Wochenmarkt Frederikskoog als Basis. Romantisch und unabhängig zugleich, langweilt sich bei Routine. Fährt Motorrad, fotografiert analog, backt. Bass. Geboren in Holtum.
 
-**Juli Seifert (24), Pflegefachperson auf der Intensivstation in Bremen-Nord.** Lennarts Schwester, 75 Prozent und meist Nachtdienst, dazu Freiwillige Feuerwehr Bremen. Ihre freien Tage verbringt sie in der Lundharde: bei Lennart, auf Schloßwerder oder auf dem Campingplatz. Trägt Spitze und redet ungerührt über alles Körperliche. Bringt immer etwas mit, das keinen Sinn ergibt. Springt an der Rhythmusgitarre ein.
+**Juli Seifert (24), Pflegefachperson auf der Intensivstation in Bremen-Nord.** Lennarts Schwester, 75 Prozent und meist Nachtdienst, dazu Freiwillige Feuerwehr Bremen. Ihre freien Tage verbringt sie in der Lundharde: bei Lennart, auf Schloßwerder oder auf dem Campingplatz. Trägt Spitze und redet ungerührt über alles Körperliche. Bringt immer etwas mit, das keinen Sinn ergibt. Teilt sich die Rhythmusgitarre mit Jesper Lindberg: Sie spielt bei Proben und im Studio, er live.
 
 **Eliana, Freiin von Ehrenfeld (25), Fernstudentin der Landschaftsarchitektur.** Lebt auf Schloßwerder, gibt unregelmäßig Schlossführungen und ist meist in der Orangerie. Höflich und gefasst, macht eher sich selbst zum Witz als andere. Am Schlagzeug fällt die Fassung; gelernt hat sie Orchester und Jazz. Segelt die Forban 5 „Elisabeth“.
 
@@ -36,7 +36,7 @@ tags: [entwurf]
 | **Bjørn Lindqvist** | 54 | Holtum | Tabeas Vater | sammelt Landmaschinen-Kataloge, ohne je eine der Maschinen gebraucht zu haben |
 | **Frida Lindqvist** | 44 | Osterlund | Tabeas Mutter | Imkerin; trägt das ganze Jahr Gummistiefel, auch zu feinen Anlässen |
 | **Meike Sundermann** | 24 | Bremen-Vegesack | Julis beste Freundin | Straßenbahnfahrerin; nennt zu jeder Linie aus dem Stand die Fahrzeit |
-| **Jesper Lindberg** | *(offen)* | *(offen)* | Rhythmusgitarre der Band | steht auch dann im Proberaum, wenn er nicht spielt |
+| **Jesper Lindberg** | *(offen)* | *(offen)* | Rhythmusgitarre der Band, live | steht auch dann im Proberaum, wenn er nicht spielt |
 
 ---
 

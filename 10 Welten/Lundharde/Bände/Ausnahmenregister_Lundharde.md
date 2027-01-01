@@ -9,7 +9,7 @@ dokumentart: register
 
 **Je Eintrag:** Element · Dokument · verletzte Regel · Grund · Datum der Entscheidung. Bei den Einträgen vom 30.12.2026 ist es der Tag, an dem sie eingetragen wurden.
 
-**Gliederung:** 1 Namen · 2 Figuren und Gags · 3 Bauwerke und Geschichte · 4 Zahlen · 5 Bewusst Offenes
+**Gliederung:** 1 Namen · 2 Figuren und Gags · 3 Bauwerke und Geschichte · 4 Zahlen · 5 Bewusst Offenes · 6 Gleiche Sätze
 
 *Eintragsregeln: [[Leitfaden Register und Chroniken]], Abschnitt 2 und 6a.*
 
@@ -21,6 +21,7 @@ dokumentart: register
 |---|---|---|---|---|
 | Scherznamen: Gerhard Fahr, Peter G. Sund, Marie N. Käfer, Sven-Christian Brandt, Albert Tross, Martin S. Horn, Marga Rine, Nick Olaus, Ernst Fall, Kai Mauer | verschiedene Bände, Liste in [[Running_Gags_Lundharde\|Running Gags]], Kapitel 23 | Namen wie im wirklichen Leben | Leserscherze | 30.12.2026 |
 | Scherznamen: Anna Conda, Frank Reich, Heinrich Friedhof | [[Gesundheits_und_Sozialwesen_der_Lundharde\|Gesundheits- und Sozialwesen]], [[Stadtbuch_Nesborg\|Stadtbuch Nesborg]], Liste in [[Running_Gags_Lundharde\|Running Gags]], Kapitel 23 | Namen wie im wirklichen Leben | Leserscherze | 31.12.2026 |
+| Zwei Schiffe heißen „Elodie“, die Motoryacht der Familie von Ehrenfeld und der Gaffelkutter von Lennart Seifert | [[Wasserschloss_Schlosswerder\|Wasserschloss]], [[Freundeskreis_um_Walls_of_Seven\|Freundeskreis um Walls of Seven]] | ein Name steht für eine Sache | so gewollt | 01.01.2027 |
 
 ---
 
@@ -59,3 +60,13 @@ dokumentart: register
 |---|---|---|---|---|
 | Bauherr des Wasserschlosses 1553 und Umbau 1706 | [[Wasserschloss_Schlosswerder\|Wasserschloss]] | Lücken werden geschlossen | in der Welt gerahmt, braucht keine Auflösung | 30.12.2026 |
 | Bundesland und Namen der Nachbarkreise | [[Kreisbuch_der_Lundharde\|Kreisbuch]], [[Rahmenfestlegung_Lundharde\|Rahmenfestlegung]] | Lücken werden geschlossen | in der Welt gerahmt, braucht keine Auflösung | 30.12.2026 |
+
+---
+
+## 6 · Gleiche Sätze in mehreren Bänden
+
+| Element | Dokument | verletzte Regel | Grund | Datum |
+|---|---|---|---|---|
+| „Er führt die Aufsicht über alle acht Ortswehren“ steht wortgleich in zwei Bänden | `Buch_der_Kreiswehren`, `Kreisbuch_der_Lundharde` | jeder Satz steht nur einmal | so gewollt, jeder Band soll für sich lesbar sein | 01.01.2027 |
+| „Reetum lebte vom Umschlag: Salz aus den Solequellen“ steht wortgleich in zwei Bänden | `Landbuch_der_Lundharde`, `Stadtbuch_Reetum` | jeder Satz steht nur einmal | so gewollt, jeder Band soll für sich lesbar sein | 01.01.2027 |
+| „Nachts und am Wochenende kommen die Freiwilligen von zu Hause“ steht wortgleich in zwei Bänden | `Wachbuch_Feuerwache_Nesborg`, `Wachbuch_Feuerwache_Reetum` | jeder Satz steht nur einmal | so gewollt, jeder Band soll für sich lesbar sein | 01.01.2027 |
