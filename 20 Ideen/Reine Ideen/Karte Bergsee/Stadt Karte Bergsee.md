@@ -45,7 +45,7 @@ Zeichne mit den Infos erstmal die Hauptstraßen und zeichne vielleicht schon dei
 | **S 3** | Weststraße in der Stadt | Stadtring bis Uferstraße im Westen | 3,5 km | 12 m |
 | **S 4** | Oststraße in der Stadt | Stadtring bis Uferstraße im Osten | 1,8 km | 12 m |
 
-B = Boulevard ohne Autos, zusammen 25,0 km mit 6.250 Alleebäumen. S = Stadtstraße für Autos, zusammen 12,4 km. Zum Vergleich: Die [Wiener Ringstraße](https://www.geschichtewiki.wien.gv.at/Ringstra%C3%9Fe) ist 57 m breit und läuft ebenfalls entlang der alten Befestigung, der [Boulevard Haussmann](https://de.wikipedia.org/wiki/Boulevard_Haussmann) in Paris ist 30 bis 34 m breit.
+B = Boulevard ohne Autos, zusammen 25,0 km. S = Stadtstraße für Autos, zusammen 12,4 km. Zum Vergleich: Die [Wiener Ringstraße](https://www.geschichtewiki.wien.gv.at/Ringstra%C3%9Fe) ist 57 m breit und läuft ebenfalls entlang der alten Befestigung, der [Boulevard Haussmann](https://de.wikipedia.org/wiki/Boulevard_Haussmann) in Paris ist 30 bis 34 m breit.
 
 - **Aufbau eines Boulevards:** breiter Weg in der Mitte, auf jeder Seite ein Grünstreifen mit zwei Baumreihen, außen ein schmaler Gehweg vor den Häusern.
 - **Kreuzungen mit Autos.** Die Uferstraße und der Zubringer sind unter B 2, B 3, B 4, B 6 und B 7 im Tunnel. Offen ist noch die Kreuzung des Querboulevards B 5 mit dem Zubringer L 3.
@@ -86,6 +86,9 @@ Am Fähranleger sind zwei Stege von 110 m, ein Kai, ein Platz und Raum für ein 
 
 Die Grundrisse zeigen nur, dass der Platz reicht. Entworfen ist noch nichts.
 
+## Große Gebäude und Plätze
+Arena, Stadion, Oper, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]] (Entwurf).
+
 ## Viertel
 
 | Viertel | Fläche | Einwohner | Gedanke |
@@ -95,15 +98,15 @@ Die Grundrisse zeigen nur, dass der Platz reicht. Entworfen ist noch nichts.
 | **Kurviertel** | 91 ha | 1.800 | Kurhaus, Villen und Seehotels, am Westrand der Campingplatz |
 | **Bahnhofsviertel** | 124 ha | 7.400 | Belle Époque: Mietshäuser, Passagen, Hotels |
 | **Theaterviertel** | 79 ha | 4.400 | Beaux-Arts: Theater, Museen, große Mietshäuser |
-| **Barockviertel** | 108 ha | 5.900 | barocke Stadterweiterung vor der Altstadt: Rathaus, Ämter, Bürgerhäuser |
+| **Barockviertel** | 108 ha | 5.900 | barocke Stadterweiterung vor der Altstadt: Ämter, Bürgerhäuser, Stadtpark |
 | **Südviertel** | 52 ha | 3.100 | Wohnblöcke mit Höfen, Markthalle, Schulen |
 | **Klosterviertel** | 143 ha | 2.000 | Klosterkirche, Klostergarten und Klosterpark, wenige Häuser |
 | **Mühlenviertel** | 139 ha | 1.700 | Mühlen, Brauerei und Werkstätten am Bach, Gärten |
-| **Ostviertel** | 213 ha | 3.400 | neugotische Villen und Reihenhäuser, Krankenhaus, Friedhof, Gärten |
-| **Westviertel** | 147 ha | 1.900 | hinter den Gleisen: Güterbahnhof, Bahnwerkstatt, Arbeiterhäuser |
+| **Ostviertel** | 213 ha | 3.400 | neugotische Villen und Reihenhäuser, Krankenhaus, Schulen, Gärten |
+| **Westviertel** | 147 ha | 1.900 | hinter den Gleisen: Industrie, Güterbahnhof, große Märkte, Schwimmbad, Arbeiterhäuser |
 | **Westhang** | 282 ha | 400 | lose bebaut, Landhäuser und Obstwiesen am Hang |
 | **Südrand** | 166 ha | 200 | lose bebaut, Felder und Höfe |
-| **Ostrand** | 492 ha | 700 | lose bebaut, Felder und Höfe, Badestrand |
+| **Ostrand** | 492 ha | 700 | lose bebaut, Felder und Höfe, Hauptfriedhof, Badestrand |
 | **zusammen** | 2.297 ha | **49.000** | |
 
 Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe bleibt unter Simons Grenze von 50.000. Alle Namen sind Arbeitsnamen.
@@ -116,4 +119,4 @@ Eckpunkte, Viertel und Dichten stehen oben in `stadt.py`. Danach `python3 karte.
 - Kreuzung des Querboulevards B 5 mit dem Zubringer L 3.
 - Was über dem Zubringer-Tunnel zwischen Klosterboulevard und See liegt, etwa eine Allee als Rand der Altstadt.
 - Ob Autos auf die Fähre dürfen.
-- Gassen der Altstadt, Nebenstraßen, Gebäude sowie Felder und Höfe am Stadtrand.
+- Gassen und Nebenstraßen, Viertel für Viertel, dazu Felder und Höfe am Stadtrand.
