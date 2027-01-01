@@ -1,7 +1,6 @@
-"""Fahrzeuge, Abrollbehälter, Möbel, Menschen und Bäume. Fahrzeuge schauen nach +d, der Ursprung liegt in ihrer Mitte am Boden. Maße aus raeume.TYP."""
+"""Möbel, Menschen, Bäume und die Autos der Mannschaft. Die Einsatzfahrzeuge stehen in fahrzeuge.py."""
 import math
 from bauteile import kasten, prisma, dreh, stab, stumpf, modul, saeulig, setze, lage
-from raeume import TYP, AB
 
 
 def rad(u, d, r=.5, b=.3):
@@ -19,92 +18,9 @@ def laengs(f, form, u0, u1):
     n = len(form); koerper(f, [(u0, y, d) for y, d in form] + [(u1, y, d) for y, d in form], [list(range(n - 1, -1, -1)), list(range(n, 2 * n))] + [(i, (i + 1) % n, n + (i + 1) % n, n + i) for i in range(n)])
 
 
-def fahrerhaus(v, b, h, tief, lack="fahrzeug_rot", boden=.45):
-    """Frontlenker: v = vorderste Stelle, tief = Länge der Kabine."""
-    k = b / 2 - .03; laengs(lack, [(boden, v), (1.45, v), (h - .25, v - .22), (h - .1, v - .45), (h - .1, v - tief), (boden, v - tief)], -k, k)
-    laengs("scheibe", [(1.5, v + .012), (1.5, v - .03), (h - .42, v - .22), (h - .42, v - .165)], -k + .12, k - .12); kasten("fahrzeug_weiss", -k + .05, k - .05, .55, .8, v - .02, v + .04); kasten("schwarz", -.55, .55, .95, 1.3, v - .02, v + .02)
-    for s in (-1, 1):
-        kasten("scheibenlicht", s * (k - .38), s * (k - .1), .85, 1.05, v - .02, v + .03); kasten("schwarz", s * (k + .02), s * (k + .2), 1.55, 2.15, v - .25, v - .15)
-        t = .95; n = max(1, int((tief - .25) / t))
-        for i in range(n): z = v - .3 - i * t; kasten("scheibe", s * (k - .01), s * (k + .012), 1.6, h - .48, z - t + .14, z); kasten("schwarz", s * (k - .01), s * (k + .01), .6, 1.55, z - t + .05, z - t + .065)
-    kasten("schwarz", -k + .2, k - .2, h - .1, h - .04, v - .95, v - .55)
-    for s in (-1, 1): kasten("blaulicht", s * .55, s * (k - .1), h - .1, h + .06, v - .9, v - .62)
-
-
-def fahrgestell(v, h_, b, achsen, r=.5):
-    kasten("schwarz", -.45, .45, .45, .8, h_ + .1, v - .3)
-    for d in achsen:
-        for s in (-1, 1): rad(s * (b / 2 - .04), d, r)
-
-
-def aufbau(v, h_, b, h, lack="fahrzeug_rot", rollos=4, boden=.85, streifen=True):
-    k = b / 2; kasten(lack, -k, k, boden, h, h_, v); kasten("alu", -k + .06, k - .06, h, h + .05, h_ + .06, v - .06)
-    l = v - h_; t = l / rollos
-    for s in (-1, 1):
-        for i in range(rollos):
-            a = h_ + i * t + .07; kasten("alu", s * (k - .01), s * (k + .012), boden + .1, h - .32, a, a + t - .14)
-            for j in range(1, 6): y = boden + .1 + j * (h - .42 - boden) / 6; kasten("alu_dunkel", s * k, s * (k + .016), y - .012, y + .012, a, a + t - .14)
-        if streifen: kasten("fahrzeug_gelb", s * (k - .01), s * (k + .014), h - .24, h - .1, h_ + .05, v - .05)
-    kasten("alu", -.6, .6, boden + .1, h - .3, h_ - .015, h_ + .02)
-    for s in (-1, 1): kasten("fahrzeug_gelb", s * .72, s * (k - .05), boden + .15, boden + .5, h_ - .02, h_ + .02); kasten("blaulicht", s * (k - .3), s * (k - .08), h - .02, h + .12, h_ + .08, h_ + .24)
-
-
 def leiter(f, a, b, breite, n):
     for s in (-1, 1): stab(f, (s * breite / 2, a[0], a[1]), (s * breite / 2, b[0], b[1]), .07, .12)
     for i in range(n): t = (i + .5) / n; y, d = a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t; kasten(f, -breite / 2, breite / 2, y - .02, y + .02, d - .02, d + .02)
-
-
-def loeschfahrzeug(name, rollos=4, tank=False, dach="leiter"):
-    l, b, h = TYP[name]
-    with modul(name):
-        v, e = l / 2, -l / 2; kab = 1.9 if tank else 3.1; h = h - (.5 if name == "TLF 4000" else .3); fahrerhaus(v, b, h - .15, kab); fahrgestell(v, e, b, (v - 1.45, e + 2.2) if not tank else (v - 1.45, e + 2.1))
-        aufbau(v - kab - .06, e, b, h, rollos=rollos)
-        if dach == "leiter": [leiter("alu", (h + .16 + .1 * i, e + .3), (h + .16 + .1 * i, v - kab - .5), .42, 12) for i in range(1)]; kasten("alu", .5, 1.0, h + .05, h + .28, e + 1, v - kab - .6)
-        if name == "TLF 4000": kasten("schwarz", -.25, .25, h + .05, h + .3, 0, .5); stab("fahrzeug_rot", (0, h + .25, .3), (0, h + .42, 1.6), .14)
-
-
-def fahrzeuge():
-    loeschfahrzeug("HLF 20"); loeschfahrzeug("LF 20", 3); loeschfahrzeug("TLF 4000", 4, True, ""); loeschfahrzeug("RW", 5, True, "leiter"); loeschfahrzeug("GW-L2", 1, True, "")
-    l, b, h = TYP["DLK 23/12"]
-    with modul("DLK 23/12"):
-        v, e = l / 2, -l / 2; v2 = v - 1.1; fahrerhaus(v2, b, 2.75, 2.0); fahrgestell(v2, e + .9, b, (v2 - 1.4, e + 3.4)); kasten("fahrzeug_rot", -b / 2, b / 2, .7, 1.25, e + .9, v2 - 2.1); kasten("alu", -b / 2 + .02, b / 2 - .02, 1.25, 1.3, e + .9, v2 - 2.1)
-        for s in (-1, 1): kasten("alu", s * (b / 2 - .01), s * (b / 2 + .012), .78, 1.18, e + 4.4, v2 - 2.3); kasten("fahrzeug_gelb", s * (b / 2 - .01), s * (b / 2 + .014), .9, 1.05, e + 1.0, e + 2.6)
-        dreh("fahrzeug_rot", [(.95, 1.3), (.95, 1.6), (.6, 1.75), (.6, 2.3)], 0, e + 2.2, 14)
-        for i in range(4): w = .95 - .12 * i; [leiter("alu", (2.35 + .13 * i, e + .2 + .1 * i), (2.85 + .13 * i, v - .9), w, 22)]; [stab("alu", (s * w / 2, 2.6 + .13 * i, e + .3), (s * w / 2, 3.02 + .05 * i, v - 1.0), .05) for s in (-1, 1)]
-        kasten("alu", -1.0, 1.0, 2.0, 2.06, v - .95, v); [kasten("fahrzeug_rot", -1.0, 1.0, y, y + .05, z, z + .05) for y in (2.5, 3.0) for z in (v - .95, v - .05)]; [kasten("fahrzeug_rot", s * .95, s * 1.0, y, y + .05, v - .95, v) for y in (2.5, 3.0) for s in (-1, 1)]; [kasten("fahrzeug_rot", s * .95, s * 1.0, 2.0, 3.05, z, z + .05) for z in (v - .95, v - .05) for s in (-1, 1)]
-    for name, hoch in (("ELW 1", 2.75), ("KdoW", 1.75)):
-        l, b, h = TYP[name]
-        with modul(name):
-            v, e = l / 2, -l / 2; k = b / 2 - .04
-            laengs("fahrzeug_rot", [(.35, v), (.95, v), (1.15, v - .9), (hoch - .05, v - 1.9), (hoch, v - 2.2), (hoch, e + .15), (hoch - .25, e), (.35, e)], -k, k); laengs("scheibe", [(1.2, v - .86), (1.2, v - .95), (hoch - .15, v - 1.84), (hoch - .15, v - 1.76)], -k + .1, k - .1)
-            for s in (-1, 1): kasten("scheibe", s * (k - .01), s * (k + .012), 1.2, hoch - .25, e + .35, v - 1.95); kasten("fahrzeug_gelb", s * (k - .01), s * (k + .014), .8, .95, e + .1, v - .2); rad(s * k, v - .95, .36, .24); rad(s * k, e + 1.0, .36, .24); kasten("scheibenlicht", s * (k - .4), s * (k - .08), .7, .88, v - .03, v + .02)
-            kasten("blaulicht", -k + .25, k - .25, hoch, hoch + .14, v - 2.6, v - 2.3)
-    l, b, h = TYP["ELW 2"]
-    with modul("ELW 2"):
-        v, e = l / 2, -l / 2; fahrerhaus(v, b, 2.9, 1.9); fahrgestell(v, e, b, (v - 1.4, e + 2.6)); kasten("fahrzeug_rot", -b / 2, b / 2, .75, h - .15, e, v - 1.96); kasten("alu", -b / 2 + .05, b / 2 - .05, h - .15, h - .1, e + .05, v - 2.0)
-        for s in (-1, 1): kasten("fahrzeug_gelb", s * (b / 2 - .01), s * (b / 2 + .014), 1.1, 1.3, e + .05, v - 2.0); [kasten("scheibe", s * (b / 2 - .01), s * (b / 2 + .012), 1.9, 2.6, e + 1 + 1.9 * i, e + 2.2 + 1.9 * i) for i in range(3)]
-        dreh("alu", [(.05, h - .1), (.05, h)], .6, e + 1, 6); kasten("blaulicht", -.9, .9, h - .1, h + .02, e + .1, e + .3)
-    l, b, h = TYP["WLF"]
-    with modul("WLF"):
-        v, e = l / 2, -l / 2; fahrerhaus(v, b, 3.1, 2.1); fahrgestell(v, e, b, (v - 1.4, e + 2.55, e + 1.2))
-        for s in (-1, 1): kasten("fahrzeug_rot", s * .35, s * .55, .95, 1.2, e, v - 2.3); kasten("schwarz", s * .8, s * 1.15, .55, 1.0, e + 3.3, e + 4.6)
-        stab("fahrzeug_gelb", (0, 1.3, e + 2.0), (0, 1.35, v - 2.75), .3); stab("fahrzeug_gelb", (0, 1.3, v - 2.75), (0, 2.75, v - 2.65), .26); stab("fahrzeug_gelb", (0, 2.7, v - 2.65), (0, 2.78, v - 3.0), .2)
-    # Abrollbehälter, der Haken sitzt vorn
-    L, B, H = AB; k = B / 2; v, e = L / 2, -L / 2
-    def rahmen():
-        for s in (-1, 1): kasten("schwarz", s * .42, s * .56, .12, .38, e, v); kasten("alu_dunkel", s * .35, s * .65, 0, .3, e + .05, e + .35)
-        stab("fahrzeug_gelb", (0, .4, v + .02), (0, 1.57, v + .02), .12); stab("fahrzeug_gelb", (-.2, 1.57, v + .05), (.2, 1.57, v + .05), .08)
-    with modul("AB koffer"):
-        rahmen(); aufbau(v - .15, e, B, H, rollos=4, boden=.38)
-    with modul("AB tank"):
-        rahmen(); kasten("fahrzeug_rot", -k, k, .38, .55, e, v - .12); laengs("fahrzeug_rot", [(.6, e + .3), (2.3, e + .3), (2.3, v - 1.6), (.6, v - 1.6)], -k + .25, k - .25); kasten("alu", -k, k, .55, 2.1, v - 1.5, v - .2)
-        for i in range(4): kasten("alu", -k + .2, k - .2, .6, 2.34, e + .6 + i * 1.2, e + .68 + i * 1.2)
-    with modul("AB mulde"):
-        rahmen(); kasten("fahrzeug_rot", -k, k, .38, .46, e, v - .1); [kasten("fahrzeug_rot", s * (k - .07), s * k, .46, 1.7, e, v - .1) for s in (-1, 1)]; kasten("fahrzeug_rot", -k + .07, k - .07, .46, 1.7, e, e + .07); kasten("fahrzeug_rot", -k + .07, k - .07, .46, 1.7, v - .17, v - .1)
-        for i in range(6): [kasten("fahrzeug_rot", s * k, s * (k + .04), .46, 1.7, e + .3 + i * 1.2, e + .42 + i * 1.2) for s in (-1, 1)]
-    with modul("AB pritsche"):
-        rahmen(); kasten("holz", -k, k, .38, .46, e, v - .1); [kasten("alu", s * (k - .04), s * k, .46, .95, e, v - .1) for s in (-1, 1)]; kasten("alu", -k, k, .46, 1.5, v - .16, v - .1)
-        for i in range(3): kasten("fahrzeug_gelb", -.9, .9, .46, 1.25, e + .5 + i * 1.9, e + 1.9 + i * 1.9)
 
 
 def moebel():

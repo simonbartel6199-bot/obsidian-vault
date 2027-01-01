@@ -162,21 +162,47 @@ def flaechen(*namen, g=None): return sum(flaeche(r) for r in R if any(r["name"].
 
 
 SPINDE = (65, 18)                    # Doppelspinde Herren, Damen; so stehen sie im Modell
-SITZE = {"ELW 1": 3, "KdoW": 2, "HLF 20": 9, "LF 20": 9, "DLK 23/12": 3, "TLF 4000": 3, "RW": 3, "GW-L2": 6, "ELW 2": 3, "WLF": 3}      # höchste Besatzung
 
 
-# ---------------------------------------------------------------- FAHRZEUGE: Länge, Breite, Höhe in m (Richtwerte DIN/FNFW, Höchstmaße)
-TYP = {"ELW 1": (6.0, 2.1, 3.1), "KdoW": (5.25, 2.0, 2.2), "HLF 20": (8.6, 2.5, 3.3), "LF 20": (8.6, 2.5, 3.3), "DLK 23/12": (11.0, 2.5, 3.3), "TLF 4000": (8.0, 2.5, 3.3), "RW": (8.6, 2.55, 3.3), "GW-L2": (8.3, 2.55, 3.3), "ELW 2": (10.0, 2.55, 3.5), "WLF": (8.75, 2.55, 3.62)}
-AB = (6.9, 2.55, 2.5)                # Abrollbehälter; Länge nach DIN 14505, Höhe angenommen
-VORN = ["ELW 1", "HLF 20", "HLF 20", "DLK 23/12", "TLF 4000", "RW", "ELW 1", "HLF 20", "LF 20", "DLK 23/12", "GW-L2", "WLF"]
-HINTEN_VORN = ["WLF", "WLF", "WLF", "GW-L2", "GW-L2", "LF 20", "LF 20", "TLF 4000", "TLF 4000", "ELW 2"]
-HINTEN_REIHE2 = ["KdoW", "KdoW", "WLF", "GW-L2", "RW", "HLF 20", "LF 20", "LF 20", "DLK 23/12", "HLF 20"]
-# Die drei vordersten Tore liegen so nah am Haupthaus, dass der Wechsellader im Hof wenden muss; dort stehen die Behälter, die nie eilig sind.
-AB_ART = [("AB-Pritsche", "pritsche"), ("AB-Mulde", "mulde"), ("AB-Logistik", "koffer"), ("AB-Atemschutz", "koffer"), ("AB-Hygiene", "koffer"), ("AB-Gefahrgut", "koffer"), ("AB-Aufenthalt", "koffer"), ("AB-Wasser", "tank"), ("AB-Schaum", "tank"), ("AB-Schlauch", "koffer")]
+# ---------------------------------------------------------------- FAHRZEUGE
+# Länge, Breite, Höhe, Radstand, Überhang vorn, Sitze, Quelle der Maße: D = Datenblatt, V = vergleichbares Fahrzeug oder Fahrgestell, A = angenommen.
+# Radstand und Überhang vorn sind bei V und A ebenfalls nur vergleichbare Werte. Bei Drehleitern zählt der Korb zum Überhang.
+FLOTTE = {
+    "ELW 1 Schäfer": (5.99, 2.04, 2.8, 3.64, 1.0, 4, "V"), "HLF 20 WISS": (9.23, 2.5, 3.3, 4.9, 1.43, 6, "D"), "PTLF 4000": (8.0, 2.55, 3.5, 4.35, 1.45, 2, "V"), "DLK 23/12 Scania": (10.3, 2.5, 3.2, 4.55, 2.6, 2, "D"),
+    "ELW 1 WAS": (7.62, 2.24, 3.08, 4.325, 1.0, 4, "V"), "HLF 20 VARUS": (8.6, 2.35, 3.3, 4.16, 1.3, 8, "D"), "DLK 23/12 Atego": (10.05, 2.5, 3.3, 4.76, 2.35, 3, "D"), "RW-K": (7.9, 2.55, 3.3, 4.5, 1.4, 3, "A"),
+    "TLF 20/40": (8.0, 2.5, 3.3, 4.1, 1.4, 3, "V"), "LF 10 Ziegler": (7.3, 2.5, 3.3, 3.95, 1.4, 9, "V"), "RW-L": (8.8, 2.55, 3.4, 4.5, 1.45, 6, "D"), "LF 20 KatS": (8.6, 2.5, 3.3, 3.95, 1.4, 9, "D"),
+    "GW-L2 Ziegler": (8.4, 2.55, 3.3, 4.25, 1.4, 6, "V"), "GW-Taucher": (8.5, 2.55, 3.5, 4.55, 1.45, 6, "A"), "ELW 2": (9.0, 2.55, 3.5, 4.85, 1.3, 3, "A"), "WLF-K": (9.7, 2.55, 3.9, 5.15, 1.5, 3, "D"), "WLF Bad Orb": (9.21, 2.5, 3.37, 4.9, 1.45, 3, "V"),
+    "GW-G": (8.6, 2.5, 3.3, 4.76, 1.3, 3, "D"), "GW-Hygiene": (7.3, 2.3, 3.1, 4.35, 1.05, 4, "D"), "MLF Ziegler": (6.5, 2.35, 2.9, 3.75, 1.05, 6, "D"), "KLEF": (6.32, 2.17, 2.95, 3.64, 1.0, 2, "D"), "TLF 4000 Schmitz": (8.0, 2.5, 3.3, 4.25, 1.45, 3, "D"),
+    "GW-HFS": (8.4, 2.55, 3.3, 4.5, 1.4, 3, "V"), "GW-Höhenrettung": (8.02, 2.4, 3.3, 4.16, 1.3, 6, "D"), "GW-IuK": (10.59, 2.55, 3.8, 5.425, 1.45, 3, "D"), "GW-L Unimog": (7.0, 2.5, 3.3, 3.85, 1.15, 3, "V"), "WLF Arocs": (9.2, 2.55, 3.5, 4.6, 1.5, 2, "V"),
+    "GW-Mess": (7.82, 2.55, 3.3, 4.16, 1.3, 2, "D"), "CBRN-Erkunder": (5.93, 2.02, 2.75, 3.665, 1.0, 4, "V"), "GW-Drohne": (6.9, 2.24, 2.95, 3.665, 1.0, 4, "V"), "GW-T Unimog": (7.0, 2.5, 3.3, 3.85, 1.15, 3, "V"), "TLF 3000 Unimog": (7.15, 2.55, 3.2, 3.85, 1.15, 2, "V"),
+    "MZF": (5.99, 2.04, 2.8, 3.64, 1.0, 6, "V"), "ELW 1 Gelände": (5.99, 2.04, 2.6, 3.64, 1.0, 4, "V"), "ELW UG-ÖEL": (7.37, 2.02, 2.98, 4.325, 1.0, 4, "V"), "FwA-Notstrom": (4.4, 1.9, 2.4, .75, 2.5, 0, "A"),
+    "KdoW Ranger": (5.37, 1.92, 2.05, 3.27, .95, 5, "V"), "KdoW Grenadier": (4.9, 1.93, 2.15, 2.92, .9, 5, "D"), "KdoW Explorer": (4.47, 1.87, 1.75, 2.77, .85, 5, "V"), "KdoW ID.3": (4.26, 1.81, 1.7, 2.77, .85, 5, "V")}
+TYP = {n: q[:3] for n, q in FLOTTE.items()}; ACHSEN = {n: q[3:5] for n, q in FLOTTE.items()}; SITZE = {n: q[5] for n, q in FLOTTE.items()}
+# Simon zählt von rechts nach links (von der Straße gesehen): Platz 1 ist Tor 12 im Haupthaus und Tor 30 in der hinteren Halle. Die Listen laufen von links nach rechts, deshalb umgedreht.
+VORN = ["ELW 1 Schäfer", "HLF 20 WISS", "PTLF 4000", "DLK 23/12 Scania", "ELW 1 WAS", "HLF 20 VARUS", "DLK 23/12 Atego", "RW-K", "TLF 20/40", "LF 10 Ziegler", "RW-L", "LF 20 KatS"][::-1]
+HINTEN_VORN = ["GW-L2 Ziegler", "GW-Taucher", "ELW 2", "WLF-K", "WLF Bad Orb", "GW-G", "GW-Hygiene", "MLF Ziegler", "KLEF", "TLF 4000 Schmitz"][::-1]
+# Zweite Reihe: Vorschlag von Claude; hinter jedem Fahrzeug steht eins mit verwandter Aufgabe
+HINTEN_REIHE2 = ["GW-HFS", "GW-Höhenrettung", "GW-IuK", "GW-L Unimog", "WLF Arocs", "GW-Mess", "CBRN-Erkunder", "GW-Drohne", "GW-T Unimog", "TLF 3000 Unimog"][::-1]
+# Parkplätze links der hinteren Halle, vordere Reihe: Nummer des Platzes von links, 2,5 m breit; die Elektroautos stehen an den Ladesäulen
+DRAUSSEN = {11: "KdoW Explorer", 10: "KdoW ID.3", 9: "KdoW Ranger", 8: "KdoW Grenadier", 7: "MZF", 6: "ELW 1 Gelände", 5: "ELW UG-ÖEL", 4: "FwA-Notstrom"}
+
+
+def draussen():
+    """Standorte (Name, x, z); alle schauen nach hinten in die Fahrgasse."""
+    return [(n, -62 + (i + .5) * 2.5, -76.75 - TYP[n][0] / 2) for i, n in DRAUSSEN.items()]
+
+
+# Abrollbehälter: Vorschlag von Claude. Länge, Breite, Höhe, Bauart; Kofferhöhen nach dem Prospekt, Mulde, Tank und Kran/Rüst angenommen.
+ABROLL = {"AB-Mulde": (6.9, 2.5, 1.75, "mulde"), "AB-Hochwasser": (6.9, 2.5, 2.5, "koffer3"), "AB-Dekon": (6.9, 2.5, 2.63, "dekon"), "AB-Atemschutz": (6.9, 2.5, 2.63, "koffer4"), "AB-MANV": (6.9, 2.5, 2.63, "zelt"),
+          "AB-Kran/Rüst": (6.9, 2.5, 2.3, "pritsche"), "AB-Lüfter": (6.9, 2.5, 2.6, "luefter"), "AB-Waldbrand": (5.9, 2.5, 2.4, "koffer3"), "AB-Schaum": (6.9, 2.5, 2.56, "koffer4"), "AB-Wasser": (6.9, 2.5, 2.4, "tank")}
+AB = (6.9, 2.5, 2.63)                # größter Abrollbehälter
+# Die drei vordersten Tore liegen so nah am Haupthaus, dass der Wechsellader im Hof wenden muss; dort stehen die Behälter, die am wenigsten eilig sind.
+AB_ART = [(n, q[3]) for n, q in ABROLL.items()]
 
 # ---------------------------------------------------------------- ALARMIERUNG
 DIENST = (8, 18, 20)                 # Uhr, Uhr, Hauptamtliche; nachts alarmiert die Leitstelle von außen
-BESETZUNG = [("ELW 1", 2, 3), ("HLF 1", 6, 9), ("DLK 1", 2, 3), ("HLF 2", 6, 9), ("TLF 1", 2, 3), ("ZENTRALE", 2, 2)]      # besetzt, Sitze; von Simon bestätigt am 01.01.2027
+BESETZUNG = [("ELW 1", 2, 4), ("HLF 1", 6, 6), ("DLK 1", 2, 2), ("HLF 2", 6, 8), ("TLF 1", 2, 2), ("ZENTRALE", 2, 2)]      # besetzt, Sitze; Verteilung von Simon bestätigt am 01.01.2027
+TAGDIENST = {"ELW 1": "ELW 1 Schäfer", "HLF 1": "HLF 20 WISS", "DLK 1": "DLK 23/12 Scania", "HLF 2": "HLF 20 VARUS", "TLF 1": "PTLF 4000"}      # Vorschlag: die Fahrzeuge an den Toren 12, 11, 9, 7 und 10
 # Bildschirme: Geschoss, Inhalt, x, Höhe der Mitte über dem Boden, z, Blickrichtung (90 = nach rechts), Maßstab, beidseitig, Aufhängung bis Höhe
 SCHIRME = [(0, "einsatz", x, 4.94, -14.8, 90, 1.0, True, EG - 1.1) for x in (-15, 0, 15)] + [(0, "einsatz", x, 5.2, -79.75, 90, 1.0, True, HALLE_H - .25) for x in (-15, 15)] + [(0, "einsatz", -29.84, 2.2, -15.6, 90, 1.0, False, 0), (0, "besetzung", 29.84, 2.2, -10.5, -90, 1.0, False, 0), (0, "einsatz", 45.3, 3.05, -5.44, 0, .95, False, 0)]
 SCHIRME += [(0, "einsatz", -30.16, 1.9, -4.6, -90, .7, False, 0), (0, "besetzung", -30.16, 1.9, -6.2, -90, .7, False, 0)]
