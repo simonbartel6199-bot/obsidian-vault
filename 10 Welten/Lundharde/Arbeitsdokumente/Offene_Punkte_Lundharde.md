@@ -13,7 +13,7 @@ dokumentart: arbeit
 
 ## 1 · Reihenfolge der Arbeit
 
-1. Offene Punkte aus Kapitel 2 klären
+Zurzeit steht nichts an.
 
 ---
 
@@ -21,7 +21,7 @@ dokumentart: arbeit
 
 | Gegenstand | Was offen ist | Wo |
 |---|---|---|
-| Dorffest Osterlund | der Termin | [[Kreisterminkalender_der_Lundharde\|Kreisterminkalender]] |
+| – | zurzeit nichts | – |
 
 ---
 

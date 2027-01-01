@@ -115,7 +115,7 @@ dokumentart: register
 
 **4. Samstag im April — Jahreshauptversammlung der Feuerwehr** · Gerätehaus im Hallenhaus · Freiwillige Feuerwehr · *formelbasiert*
 
-**Einmal im Jahr — Dorffest** · Dorfplatz, an der Linde · *lose* · der Termin ist *(offen)*
+**3. Samstag im Juni — Dorffest** · Dorfplatz, an der Linde · *formelbasiert*
 
 **Spätsommer — Erntefest** · Dorfplatz · *lose*
 
