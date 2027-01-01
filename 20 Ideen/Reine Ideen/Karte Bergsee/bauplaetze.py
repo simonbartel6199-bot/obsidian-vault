@@ -44,7 +44,7 @@ P = [
     ("Hauptfriedhof", "gruen", "S", 21640, 43560, 440, 390, -48.5, [(0, -170, 40, 20, 12)], "mit Kapelle und alten Alleen, außerhalb des Stadtrings."),
     ("Baumarkt mit Gartencenter", "handel", "S", 16345, 43565, 130, 110, 0, [(0, -18, 120, 65, 10)], ""), ("Cash & Carry", "handel", "S", 16490, 43565, 130, 110, 0, [(0, -18, 110, 62, 10)], ""), ("Möbelhaus", "handel", "S", 16640, 43565, 140, 110, 0, [(0, -16, 110, 66, 16)], ""),
     ("Fachmärkte", "handel", "S", 16795, 43760, 130, 130, 0, [(0, -46, 120, 32, 8), (-46, 20, 32, 84, 8)], "Drogerie, Tierhandel, Elektro, Schuhe, Sport, Getränke, Bau- und Hobbybedarf."),
-    ("Schwimmbad", "sport", "S", 16345, 43745, 150, 125, 0, [(-25, -32, 90, 48, 13)], "Hallenbad mit Freibad."), ("Kletterpark", "sport", "S", 16500, 43745, 110, 125, 0, [(0, -38, 50, 36, 17)], "Kletterhalle und Seilgarten."), ("Bowlinghalle", "sport", "S", 16635, 43745, 90, 70, 0, [(0, -8, 62, 40, 9)], ""),
+    ("Schwimmbad", "sport", "S", 21418, 43290, 150, 125, -49, [(-25, 32, 90, 48, 13)], "Hallenbad mit Freibad."), ("Kletterpark", "sport", "S", 21513, 43181, 110, 125, -49, [(0, 38, 50, 36, 17)], "Kletterhalle und Seilgarten."), ("Bowlinghalle", "sport", "S", 21608, 43112, 90, 70, -49, [(0, 8, 62, 40, 9)], "neben Schwimmbad und Kletterpark am Stadtring."),
     ("Autohäuser", "handel", "S", 16400, 43885, 250, 80, 0, [(-85, -10, 55, 34, 8), (0, -10, 55, 34, 8), (85, -10, 55, 34, 8)], "drei Häuser mit Werkstatt."),
     ("Industriegebiet mit Güterbahnhof", "gewerbe", "S", 16225, 42300, 400, 230, 72, [(-120, -55, 120, 70, 14), (20, -55, 120, 70, 14), (140, -55, 80, 70, 14), (-60, 70, 240, 30, 10), (130, 60, 70, 50, 16)], "am Gleis, mit Bahnwerkstatt."),
     ("Läden und Gewerbe Ost", "handel", "S", 21800, 42650, 200, 130, 62, [(-50, -35, 80, 45, 8), (50, -35, 80, 45, 8), (-60, 45, 50, 26, 8)], "kleiner Baumarkt, Drogerie, Gartencenter, Tankstelle und Ladepark."),
@@ -53,7 +53,7 @@ _K = kirche
 for n, a, x, y, w, l in (("Stadtkirche", "Altstadt", 18640, 43030, -8, 60), ("Hafenkirche", "Hafenviertel", 17335, 41840, -15, 50), ("Kurkapelle", "Kurviertel", 16480, 41240, -30, 40), ("Kirche am Bahnhof", "Bahnhofsviertel", 17010, 42240, -12, 55), ("Nordkirche", "Bahnhofsviertel", 16800, 41700, -12, 48), ("Theaterkirche", "Theaterviertel", 17270, 43640, 0, 50), ("Hofkirche", "Barockviertel", 17640, 43190, 0, 58), ("Pfarrkirche am Park", "Barockviertel", 18165, 43700, 0, 48), ("Südkirche", "Südviertel", 18640, 43850, 0, 50), ("Mühlenkirche", "Mühlenviertel", 19150, 43860, 0, 48), ("Ostkirche", "Ostviertel", 21340, 42900, 0, 55), ("Kirche an der Ostallee", "Ostviertel", 21400, 41760, 0, 45), ("Westkirche", "Westviertel", 16420, 42960, 0, 50), ("Hangkapelle", "Westhang", 15720, 42600, 0, 30), ("Feldkapelle", "Südrand", 17700, 44560, 0, 30), ("Seekapelle", "Ostrand", 21240, 41050, 0, 30)): P.append((n, "kirche", "S", x, y, *_K(l)[:2], w, _K(l)[2], a))
 P += [
     ("Krankenhaus", "amt", "C", 21450, 42590, 250, 210, 0, [(0, -70, 200, 24, 20), (-70, 15, 24, 120, 20), (0, 15, 24, 120, 20), (70, 15, 24, 120, 20)], "rund 300 Betten, mit Garten und Notaufnahme."),
-    ("Feuerwache", "amt", "C", 19140, 44340, 110, 70, -3, [(0, -12, 90, 24, 12), (-38, 18, 12, 12, 24)], "am Stadtring und am Zubringer."), ("Polizei", "amt", "C", 17240, 44330, 70, 50, 0, [(0, 0, 60, 34, 16)], ""),
+    ("Feuerwache", "amt", "S", 19418, 43810, 110, 70, 7, [(0, -12, 90, 24, 12), (-38, 18, 12, 12, 24)], "an der Ecke B 5 und L 3, Ausfahrt auf den Zubringer L 3."), ("Polizei", "amt", "C", 17240, 44330, 70, 50, 0, [(0, 0, 60, 34, 16)], ""),
     ("Gericht und Hauptpost", "amt", "C", 17850, 43300, 110, 65, 28, [(0, 0, 100, 52, 20)], ""), ("Stadtbibliothek und Volkshochschule", "kultur", "C", 17050, 43330, 90, 60, 0, [(0, 0, 80, 46, 19)], ""), ("Schauspielhaus", "kultur", "C", 17060, 43140, 80, 55, 0, [(0, 0, 72, 42, 22)], "für Theater, Konzerte und die Musikschule."),
     ("Markthalle", "handel", "C", 18530, 43610, 90, 50, 28, [(0, 0, 82, 42, 15)], "aus Eisen und Glas."), ("Busbahnhof", "gewerbe", "C", 16630, 43115, 130, 40, 70, [(0, 0, 110, 8, 5)], "auf der Westseite des Bahnhofs, dort dürfen Autos fahren."),
     ("Straßenbahnhof", "gewerbe", "C", 16420, 43310, 170, 95, 0, [(0, -8, 140, 62, 10)], "Halle und Werkstatt für Straßenbahnen und Busse."), ("Sportplätze", "sport", "C", 20600, 43760, 240, 170, -44, [(0, 72, 60, 14, 6)], "Laufbahn, zwei Spielfelder und Vereinsheim, auch für das Schulzentrum."),
@@ -140,7 +140,7 @@ def wahr(s, _pf):
     """Alle Bauplätze in wahrer Größe. Helle Fläche = Grundstück, kräftig = möglicher Baukörper."""
     o = ['<g id="bauplaetze" stroke-linejoin="round">']; w = o.append; g = s["bau"]["gruen"]; e = s["bau"]["einkauf"]; w(f'<!-- Haupteinkaufsstraße, {V.strecke(e)[-1]:.0f} m, ohne Autos (Entwurf) --><path fill="none" stroke="#b98a4c" stroke-width="{EINKAUF_BREITE + 4}" d="{_pf(e)}"/><path fill="none" stroke="#f6dfb0" stroke-width="{EINKAUF_BREITE}" d="{_pf(e)}"/>')
     for q in s["bau"]["plaetze"]:
-        f = "#f3e6c8" if q["art"] == "platz" else "#a5cf86" if q["art"] == "gruen" else ART[q["art"]][1]; kopf = f'<!-- {q["nr"]} {q["name"]}, {q["l"]:.0f} x {q["b"]:.0f} m' + (f', {q["kinder"]} Kinder, Hof {q["hof"]:.0f} m²' if q["kinder"] else "") + (" (Wunsch von Simon, Lage Entwurf)" if q["von"] == "S" else " (Vorschlag von Claude)") + " -->"
+        f = "#f3e6c8" if q["art"] == "platz" else "#a5cf86" if q["art"] == "gruen" else ART[q["art"]][1]; kopf = f'<!-- {q["nr"]} {q["name"]}, {q["l"]:.0f} x {q["b"]:.0f} m' + (f', {q["kinder"]} Kinder, Hof {q["hof"]:.0f} m²' if q["kinder"] else "") + (" (Wunsch von Simon)" if q["von"] == "S" else " (Vorschlag von Claude, bestätigt)") + " -->"
         w(f'{kopf}<path fill="{f}" fill-opacity="{1 if q["art"] in ("platz", "gruen") else .34}" stroke="{"#a08a62" if q["art"] == "platz" else f if q["art"] != "gruen" else "#4d7f39"}" stroke-width="3"{"" if q["von"] == "S" else " stroke-dasharray=" + chr(34) + "14 8" + chr(34)} d="{_pf(q["grund"], True)}"/>')
     w('<g id="parkwege" fill="none" stroke="#f3ead2">' + "".join(f'<path stroke-width="{b}" d="{_pf(p)}"/>' for b, p in g["wege"]) + "</g>" + "".join(f'<path fill="#7fb2d6" d="{_pf(p, True)}"/>' for p in g["wasser"]) + "".join(f'<path fill="#d98aa0" d="{_pf(p, True)}"/>' for p in g["beete"]))
     for q in s["bau"]["plaetze"]: w("".join(f'<path fill="{ART[q["art"]][1] if q["art"] != "gruen" else "#a8785a"}" stroke="#2a2622" stroke-width="1.5" d="{_pf(b["p"], True, .05)}"/>' for b in q["bau"]))
@@ -148,7 +148,7 @@ def wahr(s, _pf):
 
 
 def nummern(s):
-    """Nummern für den Stadtplan: gefüllt = Simons Wunsch, weiß = Vorschlag von Claude."""
+    """Nummern für den Stadtplan: gefüllt = Simons Wunsch, weiß = Vorschlag von Claude, von Simon bestätigt."""
     o = []
     for q in s["bau"]["plaetze"]:
         f = "#8a6a30" if q["art"] == "platz" else ART[q["art"]][1]; x, y = q["mitte"] if q["ha"] > 1.3 or q["name"] in ("Marktplatz", "Rathaus") else q["grund"][q["grund"][:, 1].argmin()] + (0, -6); S = q["von"] == "S"; o.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="36" fill="{f if S else "#fff"}" stroke="{"#fff" if S else f}" stroke-width="6"/><text x="{x:.0f}" y="{y + 16:.0f}" font-size="44" font-weight="700" stroke="none" fill="{"#fff" if S else f}">{q["nr"]}</text>')
@@ -156,7 +156,7 @@ def nummern(s):
 
 
 def liste(s, X, y, spalten=5, breite=1690):
-    B = s["bau"]["plaetze"]; n = -(-len(B) // spalten); o = [f'<text x="{X}" y="{y}" font-size="120" font-weight="700">Große Gebäude und Plätze</text><text x="{X}" y="{y + 90}" font-size="70">Gefüllte Nummer: Wunsch von Simon. Weiße Nummer: Vorschlag von Claude. Lage und Größe sind Entwurf.</text>']
+    B = s["bau"]["plaetze"]; n = -(-len(B) // spalten); o = [f'<text x="{X}" y="{y}" font-size="120" font-weight="700">Große Gebäude und Plätze</text><text x="{X}" y="{y + 90}" font-size="70">Gefüllte Nummer: Wunsch von Simon. Weiße Nummer: Vorschlag von Claude, von Simon bestätigt.</text>']
     for i, q in enumerate(B): a, c = X + 40 + i // n * breite, y + 230 + i % n * 104; f = "#8a6a30" if q["art"] == "platz" else ART[q["art"]][1]; S = q["von"] == "S"; o.append(f'<circle cx="{a}" cy="{c - 20}" r="38" fill="{f if S else "#fff"}" stroke="{f}" stroke-width="6"/><text x="{a}" y="{c - 4}" font-size="44" font-weight="700" text-anchor="middle" fill="{"#fff" if S else f}">{q["nr"]}</text><text x="{a + 62}" y="{c + 2}" font-size="66">{q["name"].replace("&", "&amp;")}</text>')
     return "".join(o), 230 + n * 104
 
