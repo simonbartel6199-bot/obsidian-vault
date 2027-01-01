@@ -7,7 +7,7 @@ tags: [idee]
 ---
 # Gassen Karte Bergsee
 
-*(Entwurf)* Gehört zu [[Stadt Karte Bergsee]]. Die Straßen und Gassen aller elf dichten Viertel sind gezeichnet, zusammen 163 km. Westhang, Südrand und Ostrand folgen später mit Feldern und Höfen. Verlauf, Breiten und Blockgrößen sind Vorschläge von Claude.
+*(Entwurf)* Gehört zu [[Stadt Karte Bergsee]]. Die Straßen und Gassen aller elf dichten Viertel sind gezeichnet, zusammen 162 km. Westhang, Südrand und Ostrand folgen später mit Feldern und Höfen. Verlauf, Breiten und Blockgrößen sind Vorschläge von Claude.
 
 „Wir gehen bei den Gassen und Straßen viertel für viertel vor.“ (Simon, 01.01.2027, 18:22)
 
@@ -24,15 +24,18 @@ tags: [idee]
 „Ja. Das passt so. An einen Boulevard in der Altstadt setzen wir noch Häuser wie in der Edinburgher Old Town. Am besten am Übergang Klosterviertel - Altstadt.
 Was wir auf jedenfall machen ist für jedes Gebäude, das kein Landhaus, Villa oder Einfamilienhaus ist 1-2 oder sogar 3 Geschosse weniger zu nehmen als üblich, sonst schießen unsere Einwohner wieder nach oben. Es ist also eine eher flache Stadt. Was in die Altstadt noch müsste wären Kreisverwaltung, Landgericht (sofern wir beides noch nicht haben)“ (Simon, 01.01.2027, 22:58)
 
+„Für den Dom planen wir ein bisschen mehr Platz ein und einen Domgarten.
+Das kannst du mit den Häusern einzeichnen“ (Simon, 01.01.2027, 23:27)
+
 Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01.2027, 12:26).
 
 ## Wie viele Menschen passen in die Stadt?
 
-**Ergebnis:** Mit den niedrigeren Häusern passen rund **48.700** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind jetzt dieselben, und die Stadt liegt unter Simons 50.000.
+**Ergebnis:** Mit den niedrigeren Häusern passen rund **49.200** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben, und die Stadt liegt unter Simons 50.000. In der Altstadt sind die gezeichneten Häuser gezählt, sonst ist geschätzt.
 
 | Viertel | Einwohner | vorher Platz für | Geschosse im Mittel | Wohnanteil |
 |---|---|---|---|---|
-| **Altstadt** | 11.000 | 11.900 | 2,6 und 3, am Klosterboulevard 5 | 60 % |
+| **Altstadt** | 11.500 | 11.900 | 2,5 und 2,8, am Klosterboulevard 5 | 60 % |
 | **Hafenviertel** | 3.300 | 3.700 | 3,7 | 45 % |
 | **Bahnhofsviertel** | 8.300 | 9.600 | 3,8 | 45 % |
 | **Theaterviertel** | 5.100 | 5.800 | 3,7 | 50 % |
@@ -44,7 +47,7 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 | **Ostviertel** | 4.000 | 4.400 | 2,5 und 2 | 80 %, außen 3 je Haus |
 | **Westviertel** | 0 | 0 | 1,6 | keine Wohnungen |
 | **Westhang, Südrand, Ostrand** | 1.300 | 1.300 | | noch nicht gezeichnet |
-| **zusammen** | **48.700** | **54.900** | | |
+| **zusammen** | **49.200** | **54.900** | | |
 
 Welche Geschosszahl für welchen Baustil üblich wäre, steht in [[Baustile Karte Bergsee]].
 
@@ -53,7 +56,7 @@ Die Rechnung nimmt 50 m² Wohnfläche je Person an. In Deutschland waren es Ende
 ## Parks, Gärten, Plätze und Ufer
 Was es gibt, hat Simon festgelegt. Anzahl, Lage und Größe sind Vorschläge von Claude.
 
-- **Parkblöcke:** 44 kleine Parks mit zusammen 38 ha. Jeder nimmt einen ganzen Baublock ein, ringsum laufen die Gassen. Elf davon liegen in der Altstadt.
+- **Parkblöcke:** 44 kleine Parks mit zusammen 36 ha. Jeder nimmt einen ganzen Baublock ein, ringsum laufen die Gassen. Elf davon liegen in der Altstadt.
 - **Gartenblöcke:** 47 Blöcke mit Beeten und Obstbäumen, zusammen 29 ha. Nur das Westviertel hat keinen.
 - **Kleine Plätze:** 19 kleine Blöcke sind jetzt baumbestandene Plätze. Dazu kommen die Plätze an den Kreuzungen.
 - **Marktplätze:** Jedes der elf Viertel hat einen. In der Altstadt ist es der große Marktplatz am Rathaus.
@@ -63,7 +66,7 @@ Was es gibt, hat Simon festgelegt. Anzahl, Lage und Größe sind Vorschläge von
 
 ![[Karte Bergsee Altstadt.svg]]
 
-Die Altstadt ist aufgelockert: Statt 410 hat sie noch 242 Gassen mit zusammen 33 km und statt 417 noch 246 Baublöcke. Dazwischen liegen elf Parkblöcke und 14 Gartenblöcke. Alle Hauptgassen sind geblieben.
+Die Altstadt ist aufgelockert: Statt 410 hat sie noch 232 Gassen mit zusammen 32 km und statt 417 noch 236 Baublöcke. Dazwischen liegen elf Parkblöcke und 14 Gartenblöcke. Alle Hauptgassen sind geblieben.
 
 - **Innerhalb des Wallrings** sind die Gassen eng und krumm, die Blöcke klein. Das ist der älteste Teil.
 - **Zwischen Wallring, B 3 und B 5 und östlich des Flusses** sind die Gassen breiter und gerader, die Blöcke größer. Dieser Teil ist jünger.
@@ -71,9 +74,9 @@ Die Altstadt ist aufgelockert: Statt 410 hat sie noch 242 Gassen mit zusammen 33
 
 | Art | Breite | Anzahl | zusammen |
 |---|---|---|---|
-| **Hauptgasse** | 5 bis 12 m | 16 | 12,1 km |
-| **Gasse** | 4 bis 6,5 m | 165 | 16,8 km |
-| **Gässchen**, nur zu Fuß | 3 m | 61 | 4,5 km |
+| **Hauptgasse** | 5 bis 12 m | 16 | 12,0 km |
+| **Gasse** | 4 bis 6,5 m | 160 | 16,3 km |
+| **Gässchen**, nur zu Fuß | 3 m | 56 | 4,1 km |
 
 ### Hauptgassen
 Alle Namen sind Arbeitsnamen. Nummern und Längen stehen im [[Straßenregister Karte Bergsee]].
@@ -92,16 +95,26 @@ Alle Namen sind Arbeitsnamen. Nummern und Längen stehen im [[Straßenregister K
 Dazu kommen zehn kleine Plätze an den Kreuzungen und Brücken.
 
 ### Häuser und Einwohner der Altstadt *(Entwurf)*
-Die 70 Häuser am Klosterboulevard sind gezeichnet, die übrigen noch nicht. Die Rechnung nimmt an, dass 70 % der Blockränder bebaut sind und drei Viertel der Geschossfläche nutzbar sind.
+Alle Häuser der Altstadt sind gezeichnet. Sie stehen Haus an Haus an der Gasse, ab und zu mit einer Hofeinfahrt. Dahinter liegen Höfe und Gärten mit Bäumen.
+
+| Stil | Häuser | Wo |
+|---|---|---|
+| **Fachwerk** | 3.300 | in allen Gassen, am dichtesten innerhalb des Wallrings |
+| **Verputzte Bürgerhäuser** | 1.090 | verstreut, vor allem an den Boulevards und im jüngeren Teil |
+| **Renaissancehäuser** | 220 | an der Einkaufsstraße, mit Stufengiebeln |
+| **Gotische Steinhäuser** | 190 | rund um Domplatz, Domgarten und Marktplatz |
+| **Häuser wie in Edinburgh** | 71 | am Klosterboulevard B 6 |
 
 | Teil | Häuser | Breite und Tiefe | Geschosse im Mittel | Nutzfläche |
 |---|---|---|---|---|
-| **Kern im Wallring** | rund 2.190 | 7,5 × 12 m | 2,6 | 38 ha |
-| **davor und östlich des Flusses** | rund 1.340 | 13 × 13 m | 3 | 51 ha |
-| **Häuser wie in Edinburgh** | 70 | 6,6 bis 8,8 × 14 m | 5 | 3 ha |
-| **zusammen** | rund 3.600 | | | 92 ha |
+| **Kern im Wallring** | 2.820 | 6 bis 9 × 10 bis 12,5 m | 2,5 | 38 ha |
+| **davor und östlich des Flusses** | 1.970 | 9,5 bis 14,5 × 11 bis 13 m | 2,8 | 55 ha |
+| **Häuser wie in Edinburgh** | 71 | 6,6 bis 8,8 × 14 m | 5,1 | 3 ha |
+| **zusammen** | 4.860 | | | 96 ha |
 
-Die **11.000 Einwohner** brauchen mit rund 50 m² Wohnfläche je Person 55 ha. Die übrigen 37 ha sind für Läden, vor allem in den Erdgeschossen an Boulevards und Einkaufsstraße, für Büros, Hotels und Gaststätten.
+Die Nutzfläche ist drei Viertel der Geschossfläche, ohne die Häuser in der Uferzeile. Die **11.500 Einwohner** brauchen mit rund 50 m² Wohnfläche je Person 58 ha. Die übrigen 39 ha sind für Läden, vor allem in den Erdgeschossen an Boulevards und Einkaufsstraße, für Büros, Hotels und Gaststätten.
+
+Gezählt sind es mehr Häuser als die zuvor geschätzten 3.600, weil mehr Blockränder bebaut sind als angenommen. Maße, Mischung und Geschosse sind Vorschläge von Claude.
 
 ## Hafenviertel
 
@@ -235,14 +248,14 @@ Hauptstraßen sind 10 bis 18 m breit, Nebenstraßen 8 bis 13 m. Nur die kurzen Z
 
 ## Maße der Altstadt
 - **Gassenbreite:** In gewachsenen Altstädten wie Toledo sind die Straßen [2 bis 5 m breit](https://www.irbnet.de/daten/iconda/CIB17089.pdf), in geplanten Gründungsstädten wie Grenade [7 bis 8,5 m](https://journal.urbanform.org/index.php/jum/article/download/3871/3200).
-- **Baublöcke:** im Schnitt 0,51 ha, meist zwischen 0,28 und 0,79 ha. In Grenade messen sie 55 × 55 bis 55 × 110 m, also 0,3 bis 0,6 ha.
-- **Blöcke zusammen:** 126 ha mit Parks und Gärten. Bei 11.000 Einwohnern sind das rund 87 je Hektar.
-- **Löschfahrzeuge** brauchen zwischen Häusern [3,5 m](https://www.berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Merkblaetter/Merkblatt_Flaechen_fuer_die_Feuerwehr.pdf). Kein Baublock reicht weiter als 54 m von einer so breiten Gasse oder einem Platz weg. Ab 50 m kann die [Musterbauordnung](https://www.haufe.de/id/norm/musterbauordnung-5-zugaenge-und-zufahrten-auf-den-grundstuecken-HI2004483_p5.html) eine eigene Zufahrt verlangen, das betrifft die tiefsten Blöcke.
+- **Baublöcke:** im Schnitt 0,52 ha, meist zwischen 0,28 und 0,83 ha. In Grenade messen sie 55 × 55 bis 55 × 110 m, also 0,3 bis 0,6 ha.
+- **Blöcke zusammen:** 124 ha mit Parks und Gärten. Bei 11.500 Einwohnern sind das rund 93 je Hektar.
+- **Löschfahrzeuge** brauchen zwischen Häusern [3,5 m](https://www.berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Merkblaetter/Merkblatt_Flaechen_fuer_die_Feuerwehr.pdf). Kein Baublock reicht weiter als 52 m von einer so breiten Gasse oder einem Platz weg. Ab 50 m kann die [Musterbauordnung](https://www.haufe.de/id/norm/musterbauordnung-5-zugaenge-und-zufahrten-auf-den-grundstuecken-HI2004483_p5.html) eine eigene Zufahrt verlangen, das betrifft die tiefsten Blöcke.
 
 ## Geprüft bei jedem Bau
-Jede Gasse hängt am Netz, keine führt über einen Bauplatz oder ins Wasser, der Fluss wird nur auf Brücken gequert, kein Block ist zu groß oder zu weit von einer befahrbaren Gasse weg. Jedes Viertel hat einen Marktplatz und mindestens einen Parkblock, und jeder Park, Garten und kleine Platz ist rundum von Straßen umgeben.
+Jede Gasse hängt am Netz, keine führt über einen Bauplatz oder ins Wasser, der Fluss wird nur auf Brücken gequert, kein Block ist zu groß oder zu weit von einer befahrbaren Gasse weg. Kein Haus steht auf einem anderen, auf einem Bauplatz oder ragt aus seinem Block. Jedes Viertel hat einen Marktplatz und mindestens einen Parkblock, und jeder Park, Garten und kleine Platz ist rundum von Straßen umgeben.
 
 ## Offen
 - Wer in die Gassen fahren darf. Vorschlag: nur Anlieger, Lieferungen am Morgen, Müllabfuhr und Rettung.
-- Häuser und Höfe in den dichten Blöcken, Brunnen auf den Plätzen.
+- Häuser und Höfe in den übrigen dichten Vierteln, Brunnen auf den Plätzen.
 - Westhang, Südrand und Ostrand mit Feldern und Höfen.

@@ -14,6 +14,9 @@ tags: [idee]
 „Ja. Das passt so. An einen Boulevard in der Altstadt setzen wir noch Häuser wie in der Edinburgher Old Town. Am besten am Übergang Klosterviertel - Altstadt.
 Was wir auf jedenfall machen ist für jedes Gebäude, das kein Landhaus, Villa oder Einfamilienhaus ist 1-2 oder sogar 3 Geschosse weniger zu nehmen als üblich, sonst schießen unsere Einwohner wieder nach oben. Es ist also eine eher flache Stadt. Was in die Altstadt noch müsste wären Kreisverwaltung, Landgericht (sofern wir beides noch nicht haben)“ (Simon, 01.01.2027, 22:58)
 
+„Für den Dom planen wir ein bisschen mehr Platz ein und einen Domgarten.
+Das kannst du mit den Häusern einzeichnen“ (Simon, 01.01.2027, 23:27)
+
 ## Baustil je Viertel
 
 | Viertel | Baustil | Vorbild |
@@ -53,7 +56,17 @@ Jedes Gebäude, das kein Landhaus, keine Villa und kein Einfamilienhaus ist, hat
 
 - **Was als üblich gilt,** ist für Berlin belegt: Dort waren nach der Bauordnung von 1887 [höchstens fünf Vollgeschosse](https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09030661) erlaubt. Die übrigen Werte sind Schätzungen von Claude.
 - **Große Gebäude:** Kurhotel, Art-déco-Hotel und Krankenhaus haben jetzt vier Geschosse, die Pflegeheime zwei. Kreisverwaltung und Landgericht haben drei.
-- **Ergebnis:** In die Stadt passen 48.700 statt 54.900 Menschen. Die Rechnung steht in [[Gassen Karte Bergsee]].
+- **Ergebnis:** In die Stadt passen 49.200 statt 54.900 Menschen. Die Rechnung steht in [[Gassen Karte Bergsee]].
+
+## Häuser der Altstadt
+Gezeichnet sind rund 4.790 Häuser, dazu die am Klosterboulevard. Mischung und Maße sind Vorschläge von Claude.
+
+- **Fachwerk:** dunkle Balken auf hellem Putz, rotes Ziegeldach, etwa jedes zweite Haus mit dem Giebel zur Gasse.
+- **Gotische Steinhäuser:** graues Dach, Fenster mit Spitzbogen, meist drei Geschosse. Sie stehen höchstens 22 m von Domplatz, Domgarten oder Marktplatz entfernt.
+- **Renaissancehäuser:** farbiger Putz und Stufengiebel, an der Einkaufsstraße.
+- **Verputzte Bürgerhäuser:** schlichter, zwischen dem Fachwerk und an den Boulevards.
+
+Anzahl und Lage stehen in [[Gassen Karte Bergsee]].
 
 ## Häuser wie in der Edinburgher Old Town
 - **Wo:** beidseits des Klosterboulevards B 6, vom Fluss bis an die Grenze zum Klosterviertel. Auch in Edinburgh führt die Hauptstraße der Old Town auf eine Abtei zu, auf [Holyrood](https://www.britannica.com/place/Edinburgh-Scotland/The-Old-Town).

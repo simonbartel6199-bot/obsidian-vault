@@ -147,7 +147,7 @@ else if(I.y<4.5){c=vec3(.43,.40,.37);float g=I.y<3.5?4.:2.,q=x/4.5+g*.5,e=(fract
 else if(I.y>5.5){float a=fwidth(x),r=U2.y;c=vec3(.90,.84,.72);float g=r>15.?smoothstep(r-16.-a,r-16.+a,ax)*(1.-smoothstep(r-2.-a,r-2.+a,ax)):0.;c=mix(c,vec3(.55,.66,.36),g*.85);c*=.97+.03*step(.5,fract(s/8.));}
 else{al=step(fract(s/(fern1>.5?420.:60.)),.6)*.9;c=F;}
 vec3 k=F;if(I.y>2.5&&I.y<4.5)k=mix(vec3(.07),vec3(.97),step(abs(U2.x),.5)*step(.5,fract(s/520.)));else if(I.y<2.5||I.y>5.5)k=mix(F,vec3(1.,.98,.93),step(.78,abs(U2.x)));c=mix(c,k,I.y>4.5&&I.y<5.5?0.:fern1);
-if(I.z>.02){al*=step(fract(s/130.),.55)*.85;c=mix(F,vec3(1.),I.y>2.5?.0:.0);}
+if(I.z>.02){al*=step(fract(s/130.),.55)*.85*smoothstep(500.,1100.,length(P-cameraPosition));c=mix(F,vec3(1.),I.y>2.5?.0:.0);}
 float d=length(P-cameraPosition);c=mix(c,dunst,(1.-exp(-pow(d/95000.,1.35)))*.25);gl_FragColor=vec4(pow(c,vec3(.92)),al);}`}));M1.frustumCulled=false;M1.renderOrder=2;verkehr.add(M1);
 const G2=new THREE.BufferGeometry();G2.setAttribute('position',new THREE.Float32BufferAttribute(SP,3));G2.setAttribute('color',new THREE.Float32BufferAttribute(SC,3));G2.setIndex(SE);verkehr.add(new THREE.Mesh(G2,new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide})));
 const I3=new THREE.InstancedMesh(new THREE.BoxGeometry(1,1,1),new THREE.MeshBasicMaterial({color:0x918c83}),pf.length),m4=new THREE.Matrix4(),q4=new THREE.Quaternion(),hoch3=new THREE.Vector3(0,1,0);pf.forEach(([x,h,z,t,w,b],i)=>I3.setMatrixAt(i,m4.compose(new THREE.Vector3(x,h-t/2-1.5,z),q4.setFromAxisAngle(hoch3,w),new THREE.Vector3(b,t,2.5))));I3.frustumCulled=false;verkehr.add(I3)}
@@ -185,6 +185,22 @@ for(const j of [-1,1]){const A=p(-a,j*d,u),E=p(a,j*d,u),G=p(a,j*d,o),K=p(-a,j*d,
 const T=p(-a-ue,j*(d+ue),o-.45*ue*2),U=p(a+ue,j*(d+ue),o-.45*ue*2),V=p(a+ue,0,fi+.1),X=p(-a-ue,0,fi+.1);tri(D,0,j*.9,1,T,U,V,T,V,X)}
 if(F)for(const j of [-1,1])for(let e=1.3;e<h-1.6;e+=2.9){const f=[.24,.25,.28],z=g+e;for(const [n,q,r] of [[a,(t,z)=>p(t,j*(d+.05),z),1],[d,(t,z)=>p(j*(a+.05),t,z),0]])for(let t=-n+1;t<n-1.4;t+=2.3)tri(f,r?0:j,r?j:0,0,q(t,z),q(t+1,z),q(t+1,z+1.5),q(t,z),q(t+1,z+1.5),q(t,z+1.5))}}
 const G=new THREE.BufferGeometry();G.setAttribute('position',new THREE.Float32BufferAttribute(P,3));G.setAttribute('color',new THREE.Float32BufferAttribute(C,3));const M=new THREE.Mesh(G,new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide}));M.frustumCulled=false;S.add(M)}
+// Häuser der Altstadt: Fachwerk, gotische Steinhäuser, Renaissancehäuser mit Stufengiebel, verputzte Bürgerhäuser. Fachwerk nur an der Straße und an freien Seiten, hinten einfache Fenster
+{const P=[],C=[],DF=[[[.62,.32,.23],[.55,.28,.21],[.66,.38,.26],[.50,.27,.21]],[[.33,.34,.38],[.37,.37,.40],[.30,.32,.36],[.40,.37,.36]],[[.64,.34,.23],[.58,.30,.22],[.68,.40,.27],[.60,.33,.25]],[[.60,.33,.25],[.54,.31,.25],[.65,.38,.28],[.45,.38,.36]]],WF=[[[.95,.91,.82],[.93,.86,.72],[.90,.80,.66],[.94,.93,.89]],[[.70,.67,.61],[.76,.72,.64],[.65,.63,.59],[.72,.66,.56]],[[.90,.74,.50],[.86,.64,.48],[.93,.83,.64],[.80,.55,.42]],[[.93,.87,.72],[.84,.86,.80],[.92,.79,.70],[.86,.85,.90]]],BK=[.30,.20,.14],FE=[.20,.22,.26],H=ST.bauten||[];
+for(let k=0;k<H.length;k+=8){const [x,y,l,b,w,h,ge,sg]=H.slice(k,k+8),st=sg%10,gi=(sg/10|0)%2,fr=sg/20|0,i=k/8,c=Math.cos(w),s=Math.sin(w),g=oben(x,y),D=DF[st][i*7%4],W=WF[st][(i*5+2)%4],o=g+h,re=b*(st==1?.68:.58),fi=o+re,a=l/2,d=b/2,u=g-1.5,p=(u,v,z)=>[x+u*c-v*s-B/2,z,y+u*s+v*c-L/2];
+const tri=(F,u,v,z,...q)=>{const e=Math.hypot(u,v,z)||1,m=(u*c-v*s)/e,r=(u*s+v*c)/e,t=.62+.4*Math.max(0,m*sonne.x+r*sonne.z+z/e*sonne.y);for(const n of q){P.push(...n);C.push(F[0]*t,F[1]*t,F[2]*t)}};
+for(const j of [-1,1]){const A=p(-a,j*d,u),E=p(a,j*d,u),G=p(a,j*d,o),K=p(-a,j*d,o);tri(W,0,j,0,A,E,G,A,G,K);const M=p(j*a,-d,u),N=p(j*a,d,u),Q=p(j*a,d,o),R=p(j*a,-d,o);tri(W,j,0,0,M,N,Q,M,Q,R,R,Q,p(j*a,0,fi));
+const ue=.35,T=p(-a-ue,j*(d+.25),o-.3),U=p(a+ue,j*(d+.25),o-.3),V=p(a+ue,0,fi+.1),X=p(-a-ue,0,fi+.1);tri(D,0,j*re,d,T,U,V,T,V,X)}
+// Wandseite: an der Giebelwand oder Traufwand j, n halbe Breite, q(t,z,ab) Punkt auf der Wand; vorn mit Tür, hinten nur Fenster
+const seite=(gw,j,vorn,hinten)=>{const n=gw?d:a,q=gw?(t,z,ab)=>p(j*(a+ab),t,g+z):(t,z,ab)=>p(t,j*(d+ab),g+z),N=gw?[j,0]:[0,j],fl=(F,t0,z0,t1,z1,t2,z2,t3,z3,ab)=>{const A=q(t0,z0,ab),E=q(t1,z1,ab),G=q(t2,z2,ab),K=q(t3,z3,ab);tri(F,...N,0,A,E,G,A,G,K)},re4=(F,t0,t1,z0,z1,ab)=>fl(F,t0,z0,t1,z0,t1,z1,t0,z1,ab),EH=h/ge,za=Math.max(2,Math.round(2*n/2.5)),ab=2*n/za;
+if(hinten){for(let e=0;e<ge;e++)for(let t=0;t<za;t+=2){const m=-n+ab*(t+.5);re4(FE,m-.45,m+.45,e*EH+1,e*EH+2.25,.1)}return}
+if(gw&&vorn&&st==2)for(let e=0;e<4;e++)re4(W,-n*(1-e/4),n*(1-e/4),h+re*e/4-.1,h+re*(e+1)/4+.55,.42);
+for(let e=0;e<ge;e++)for(let t=0;t<za;t++){const m=-n+ab*(t+.5),z=e*EH;if(vorn&&!e&&t==i%za){re4(BK,m-.55,m+.55,0,2.2,.12);continue}re4(FE,m-.45,m+.45,z+1,z+2.25,.1);if(st==1)tri(FE,...N,0,q(m-.45,z+2.25,.1),q(m+.45,z+2.25,.1),q(m,z+2.75,.1))}
+if(gw)re4(FE,-.45,.45,h+re*.22,h+re*.22+1.2,vorn&&st==2?.5:.1);
+if(st==0){for(let e=1;e<=ge;e++)re4(BK,-n,n,e*EH-.16,e*EH+.1,.14);for(let t=0;t<=za;t++){const m=Math.max(-n+.1,Math.min(n-.1,-n+ab*t));re4(BK,m-.1,m+.1,EH,h,.14)}for(let e=1;e<ge;e++)for(const j of [-1,1])fl(BK,j*(n-.1),e*EH+.1,j*(n-.35),e*EH+.1,j*(n-ab+.05),(e+1)*EH-.2,j*(n-ab+.3),(e+1)*EH-.2,.13);
+if(gw){for(const j of [-1,1])fl(BK,j*n,h,j*(n-.3),h,0,h+re-.35,0,h+re,.14);re4(BK,-n*.5,n*.5,h+re*.5-.1,h+re*.5+.1,.14)}}};
+seite(gi,-1,1,0);seite(gi,1,0,1);if(fr&1)seite(!gi,-1,0,0);if(fr&2)seite(!gi,1,0,0)}
+const G=new THREE.BufferGeometry();G.setAttribute('position',new THREE.Float32BufferAttribute(P,3));G.setAttribute('color',new THREE.Float32BufferAttribute(C,3));const M=new THREE.Mesh(G,new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide}));M.frustumCulled=false;S.add(M)}
 // Alleebäume an den Boulevards und an der Uferpromenade
 {const b=ST.baeume,n=b.length/2,K=new THREE.IcosahedronGeometry(1,1),kp=K.attributes.position,kf=[];for(let i=0;i<kp.count;i++){const q=.62+.38*(kp.getX(i)*sonne.x+kp.getY(i)*sonne.y+kp.getZ(i)*sonne.z);kf.push(q,q,q)}K.setAttribute('color',new THREE.Float32BufferAttribute(kf,3));
 const I=new THREE.InstancedMesh(K,new THREE.MeshBasicMaterial({vertexColors:true}),n),J=new THREE.InstancedMesh(new THREE.CylinderGeometry(.25,.3,5,4),new THREE.MeshBasicMaterial({color:0x5a4634}),n),m=new THREE.Matrix4(),q=new THREE.Quaternion(),f=new THREE.Color();
@@ -215,14 +231,17 @@ const BL={'Überblick':[23500,81000,29000,18000,33000,0,`${B/1000} × ${L/1000} 
 'Arena und Shoppingmall':[17230,43220,330,16990,42640,0,'Zwischen Bahnhof und Seeallee liegen die Shoppingmall und dahinter die Arena zwischen den Häusern.'],
 'Oper und Museum':[17620,43560,260,17200,43220,0,'Im Theaterviertel stehen Oper, großes Museum, Schauspielhaus und Stadtbibliothek nebeneinander.'],
 'Stadtpark':[17760,44790,360,17760,44100,0,'Der rechteckige Stadtpark mit Alleen, Teich, Orangerie und Palmenhaus.'],
-'Rathaus und Dom':[18480,43330,230,18190,42880,0,'Marktplatz mit Rathaus, daneben der Platz für die Kathedrale.'],
+'Rathaus und Dom':[18480,43330,230,18190,42880,0,'Marktplatz mit Rathaus, daneben der Platz für die Kathedrale, ringsum gotische Steinhäuser.'],
+'Domgarten':[18490,42850,95,18325,42740,0,'Hinter dem Chor liegt der Domgarten: Wegekreuz mit Brunnen, Rosen- und Kräuterbeete und Linden ringsum.'],
+'Einkaufsstraße':[17984,42700,14,17978,42590,4,'An der Einkaufsstraße stehen Renaissancehäuser mit Stufengiebeln.'],
+'Fachwerkhäuser':[17925,42226,26,17845,42222,2,'An den kleinen Gärten und in den Gassen steht Fachwerk, zwei bis drei Geschosse hoch, mit Höfen dahinter.'],
 'Schulzentrum':[19700,44640,330,19760,43990,0,'Das Schulzentrum mit allen Schulformen, rechts dahinter die Sportplätze.'],
 'Gewerbe im Westviertel':[16130,44500,420,16560,43620,0,'Baumarkt, Möbelhaus, Fachmärkte und Autohäuser liegen locker verteilt hinter den Gleisen, weiter nördlich Großmarkt und Industrie.'],
 'Römisches Bad':[16690,41330,110,16590,41120,0,'Das römische Bad nach dem Vorbild von Bath: offenes Großes Bad, heilige Quelle und kleiner Tempel.'],
 'Amphitheater':[17230,43720,170,17100,43485,0,'Das römische Amphitheater in der Größe von Nîmes, gleich hinter Museum und Bibliothek.'],
 'Tempelruine':[20395,43262,45,20480,43190,0,'Die römische Tempelruine am östlichen Ende des Klosterparks. Eine Allee führt vom Kloster hierher.'],
 'Freizeit im Ostviertel':[21990,43560,300,21500,43170,0,'Schwimmbad, Kletterpark und Bowlinghalle liegen nebeneinander am Stadtring.'],
-'Gassen der Altstadt':[18330,43330,420,18180,42560,0,'Die Altstadt von Süden: enge, krumme Gassen innerhalb des Wallrings, breitere und geradere davor. Häuser kommen später.'],
+'Gassen der Altstadt':[18330,43330,420,18180,42560,0,'Die Altstadt von Süden: enge, krumme Gassen innerhalb des Wallrings, breitere und geradere davor. Hinter den Häusern liegen Höfe und Gärten.'],
 'Edinburgher Häuser':[19345,43262,42,19100,43222,0,'Am Klosterboulevard stehen schmale, hohe Steinhäuser wie in der Old Town von Edinburgh, vier bis sechs Geschosse mit Schieferdach. Alle paar Häuser führt ein schmaler Durchgang nach hinten.'],
 'Landgericht und Kreisverwaltung':[18590,43090,170,18705,43350,0,'Am Wallring steht das Landgericht, dahinter an der Langen Gasse die Kreisverwaltung.'],
 'Gassen am Dom':[18420,42990,230,18180,42720,0,'Die Gassen zwischen Kathedrale, Marktplatz und See.'],

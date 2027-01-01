@@ -194,6 +194,7 @@ def zeichen(e):
 
 
 def wahr(s, _pf):
+    import haeuser as HA
     o = ['<g id="blocknutzung" stroke-linejoin="round">']; w = o.append
     for e in s["gassen"].values():
         g = e["gruen"]
@@ -208,6 +209,7 @@ def wahr(s, _pf):
         if g["wasser"]: w(f'<path fill="#7fb2d6" d="{"".join(_pf(p, True) for p in g["wasser"])}"/>')
         h = [q["haus"] for q in e["grund"] if q["haus"]] + [t for q in e["hof"] for t in q["haus"]]
         if e["zeile"]: w(f'<!-- {len(e["zeile"])} schmale Steinhäuser wie in der Edinburgher Old Town, 4 bis 6 Geschosse, {e["name"]} (Wunsch von Simon, Entwurf) --><path fill="#8f8b84" stroke="#2f2c29" stroke-width=".6" d="{"".join(_pf(t["p"], True, .05) for t in e["zeile"])}"/>')
+        w(HA.wahr(e, _pf))
         if h: w(f'<!-- Häuser --><path fill="#a8543c" stroke="#4a241a" stroke-width=".5" d="{"".join(_pf(t["p"], True, .05) for t in h)}"/>')
         if len(g["baum"]): w('<path fill="none" stroke="#4f7d3b" stroke-width="5" stroke-linecap="round" d="' + "".join(f"M{x:.0f},{y:.0f}h.1" for x, y in g["baum"]) + '"/>')
     w("</g>"); return "\n".join(o)
@@ -230,6 +232,7 @@ def ansicht(s, _pf):
     fl, wege, haus, stein = [], [], [], []; sam = {}
     roh = lambda t: [round(float(t["m"][0]), 1), round(float(t["m"][1]), 1), round(float(t["l"]), 1), round(float(t["b"]), 1), round(float(t["w"]), 2), t["h"]]
     for e in s["gassen"].values():
+        if e["bauten"]: sam.setdefault("#b9b585", []).extend(_pf(b["p"], True, .5) for b in e["bloecke"] if b["nutz"] in ("haus", "zeile"))
         for b in e["bloecke"]:
             if b["nutz"] not in ("haus", "zeile"): sam.setdefault({"park": "#7fae5e", "garten": "#98b866", "platz": "#eadcbb", "einzel": "#a6bd7c", "hof": "#98b070"}[b["nutz"]], []).append(_pf(b["p"], True, .5))
         for c, l in (("#d9a25e", e["ufer"]), ("#6c8f43", e["gruen"]["beete"]), ("#6fa0c4", e["gruen"]["wasser"])): sam.setdefault(c, []).extend(_pf(p, True, .3) for p in l)
