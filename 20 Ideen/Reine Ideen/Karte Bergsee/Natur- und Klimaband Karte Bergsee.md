@@ -29,7 +29,7 @@ dokumentart: entwurf
 
 **Zweck:** der Themenband über Klima, Lebensräume, Pflanzen und Tiere, Gestein, Boden und Schutzgebiete. Gliederung nach Sachbereich (Leitfaden Themenband; Leitfaden Dokumenttypen 8.1) mit denselben vier Kapiteln wie die Natur- und Klimabände von Firbrook und Firbrook II.
 
-**Er regelt nicht:** Straßen, Häuser, Höfe und Betriebe, die es noch nicht gibt, und Namen. Die kommen ganz zum Schluss.
+**Er regelt nicht:** Straßen, Gleise und Fähren; sie stehen in [[Verkehr Karte Bergsee]]. Auch nicht Häuser, Höfe und Betriebe, die es noch nicht gibt, und Namen. Die kommen ganz zum Schluss.
 
 **Grundlage:** Karte, Höhenlinien, See, Inseln und Ortsgrenzen stehen fest (Simon, 31.12.2026). Alles hier ist daraus abgeleitet und ändert nichts daran. Bei Widerspruch gilt die Karte.
 
@@ -95,7 +95,7 @@ Auf dem höchsten Gipfel liegt das Jahresmittel bei rund −15 °C; dort taut es
 
 **Hochwasser.** Die Bäche schwellen bei Gewitter und Schneeschmelze schnell an. Der See fängt das Wasser auf und gibt es langsam weiter. Darum steigt der Fluss in der Stadt gemächlich, und die Auen im Süden stehen im Mai und Juni oft einige Tage unter Wasser.
 
-**Lawinen.** Rund 430 km² offene Hänge über 1.500 m sind zwischen 30 und 45 Grad steil; dort können Lawinen anreißen. Wo genau sie laufen, muss vor den ersten Straßen gerechnet werden *(offen)*.
+**Lawinen.** Rund 430 km² offene Hänge über 1.500 m sind zwischen 30 und 45 Grad steil; dort können Lawinen anreißen. Wo genau sie laufen, ist noch nicht gerechnet *(offen)*. Die Bergstraße zum Dorf Ostufer bleibt mit höchstens 1.062 m weit unter diesen Hängen.
 
 **Eis auf dem See.** Der See ist zu groß und zu tief, um ganz zuzufrieren. In kalten Wintern liegt Eis in flachen Buchten am Südufer.
 
@@ -277,7 +277,7 @@ Im Nationalpark bleibt die Natur sich selbst überlassen, nur auf rund 31 km² A
 
 „Die Felder sollen dabei nicht rein geometrisch und rechteckig sein. Es soll eine Zone in der Form geben, sonst sollen die Felder aber frei geformt werden.“ (Simon, 01.01.2027)
 
-**Die Form.** Rund 4.700 Felder, Wiesen und Weiden, meist um 6 ha groß. Sie schmiegen sich an Hang, Waldrand und Bach, und Nachbarn teilen sich dieselbe Grenze. Auf rund 620 km dieser Grenzen stehen Hecken. Nur südöstlich der Stadt liegt auf dem flachsten Boden die eine geometrische Zone: 160 rechteckige Felder in geraden Reihen, zusammen 7,3 km².
+**Die Form.** Rund 4.800 Felder, Wiesen und Weiden, meist 5 bis 6 ha groß. Sie schmiegen sich an Hang, Waldrand und Bach, und Nachbarn teilen sich dieselbe Grenze. Auf rund 600 km dieser Grenzen stehen Hecken. Nur südöstlich der Stadt liegt auf dem flachsten Boden die eine geometrische Zone: 160 rechteckige Felder in geraden Reihen, zusammen 7,3 km².
 
 **Was wo am besten wächst**
 
@@ -298,13 +298,13 @@ Im Nationalpark bleibt die Natur sich selbst überlassen, nur auf rund 31 km² A
 
 | Tier | Fläche | Wo |
 |---|---|---|
-| **Kühe** | 91,8 km², davon 17,4 km² Alm | sanfte Hänge bis 40 %, auf den Almen Jungvieh bis 60 % |
+| **Kühe** | 91,7 km², davon 17,4 km² Alm | sanfte Hänge bis 40 %, auf den Almen Jungvieh bis 60 % |
 | **Schafe** | 42,8 km², davon 9,2 km² Alm | einzelne Gegenden im Hügelland, auf den Almen die steileren Hänge |
 | **Ziegen** | 8,3 km², davon 4,1 km² Alm | die steilsten Stücke und verbuschte Waldränder |
 
 Die Hanggrenzen folgen der Faustregel für Schweizer Almen: Kühe bis 40 %, Rinder bis 60 %, Schafe und Ziegen bis 80 % ([AGRIDEA](https://www.sz.ch/public/upload/assets/75073/Bodenerosion_im_Soemmerungsgebiet_Erkennen_vermeiden_beheben.pdf?fp=3)). Ziegen halten steile Hänge frei von Gebüsch ([BAFU](https://www.bafu.admin.ch/dam/bafu/de/dokumente/biodiversitaet/uv-umwelt-vollzug/trockenwiesen_und-weidenweidepflegemitziegen.pdf.download.pdf/trockenwiesen_und-weidenweidepflegemitziegen.pdf)). Die Mähwiesen, 69,8 km², liefern das Heu für den Winter.
 
-**Der Wald**, 1.085 km², die Hälfte des Blatts. Er steht, wo es für Felder zu steil ist, dazu als Auwald am Fluss, auf den Talhügeln und in kleinen Gehölzen zwischen den Feldern. Baumarten werden später festgelegt; was in 2.1 bis 2.4 dazu steht, ist nur ein Vorschlag.
+**Der Wald**, 1.084 km², die Hälfte des Blatts. Er steht, wo es für Felder zu steil ist, dazu als Auwald am Fluss, auf den Talhügeln und in kleinen Gehölzen zwischen den Feldern. Baumarten werden später festgelegt; was in 2.1 bis 2.4 dazu steht, ist nur ein Vorschlag.
 
 **In den Orten** gibt es noch keine Felder. Dort wird die Fläche verteilt, wenn Straßen und Häuser kommen *(offen)*.
 
@@ -315,10 +315,10 @@ Die Hanggrenzen folgen der Faustregel für Schweizer Almen: Kühe bis 40 %, Rind
 **Gestein, Boden und Pflanzen passen zusammen.** Wo das Gestein wechselt, wechselt auch das Bild: rötlicher Granit mit Ranker und Alpenrosen, grauer Kalk mit Rendzina und Edelweiß, feuchter Flysch mit Orchideenwiesen, Nagelfluhrippen mit Buchenwald, Schotter mit Feldern.
 
 **Was in andere Sachgebiete gehört.**
-- **Landwirtschaft:** 86 km² Acker, 75 km² Mähwiesen, Obst und Wein, 143 km² Weide; Höfe und Betriebe fehlen noch.
+- **Landwirtschaft:** 85 km² Acker, 75 km² Mähwiesen, Obst und Wein, 143 km² Weide; Höfe und Betriebe fehlen noch.
 - **Forst:** rund 1.080 km² Wald, dazu Schutzwald an den Steilhängen über dem See.
 - **Wasserversorgung:** Grundwasser im Schotter, Quellen im Kalk.
-- **Verkehr:** Am Nordende des Sees ist zwischen Wand und Wasser kein flaches Ufer. Eine Straße rund um den See bräuchte dort Tunnel und Galerien, ein Schiff kommt immer durch.
+- **Verkehr:** Am Nordende des Sees ist zwischen Wand und Wasser kein flaches Ufer. Eine Straße rund um den See bräuchte dort Tunnel und Galerien, ein Schiff kommt immer durch. Straßen und Gleise führen deshalb nur bis zu den Dörfern, siehe [[Verkehr Karte Bergsee]].
 - **Energie:** viel Gefälle und Gletscherwasser im Norden, aber im Nationalpark.
 
 **Wo es reibt.**
@@ -465,22 +465,22 @@ Flächen in km², Raster 20 m aus `landnutzung.py`. Der feinere Raster verschieb
 
 | Nutzung | Tal | See, Ufer, Inseln | Hügelland | Waldstufe | Almen | Fels und Eis | zusammen |
 |---|---|---|---|---|---|---|---|
-| Raine, Hecken und Uferstreifen | 2,3 | 0,6 | 5,9 | 3,5 | — | — | **12,2** |
-| Orte, Nutzung folgt | 15,7 | 2,6 | 3,8 | 1,2 | — | — | **23,3** |
-| Weizen und Dinkel | 17,9 | — | 6,6 | — | — | — | **24,5** |
-| Gerste, Hafer und Roggen | 9,2 | — | 6,2 | — | — | — | **15,3** |
-| Kartoffeln | 7,2 | — | 0,3 | — | — | — | **7,5** |
+| Raine, Hecken und Uferstreifen | 3,6 | 0,7 | 6,7 | 3,5 | — | — | **14,5** |
+| Orte, Nutzung folgt | 15,7 | 2,7 | 3,8 | 1,2 | — | — | **23,4** |
+| Weizen und Dinkel | 17,6 | — | 6,6 | — | — | — | **24,2** |
+| Gerste, Hafer und Roggen | 9,0 | — | 6,2 | — | — | — | **15,2** |
+| Kartoffeln | 7,1 | — | 0,3 | — | — | — | **7,4** |
 | Raps | 4,9 | — | 0,1 | — | — | — | **5,0** |
-| Mais | 5,0 | — | — | — | — | — | **5,0** |
+| Mais | 4,9 | — | — | — | — | — | **4,9** |
 | Gemüse | 1,8 | — | — | — | — | — | **1,8** |
-| Kleegras | 15,1 | — | 12,1 | — | — | — | **27,2** |
-| Obstwiesen | 2,1 | 0,1 | 2,2 | — | — | — | **4,4** |
+| Kleegras | 14,8 | — | 12,1 | — | — | — | **26,9** |
+| Obstwiesen | 2,0 | 0,1 | 2,2 | — | — | — | **4,4** |
 | Wein | — | 0,1 | 0,5 | — | — | — | **0,6** |
-| Mähwiesen | 6,2 | 0,7 | 63,0 | — | — | — | **69,8** |
-| Kuhweiden | 7,3 | 0,2 | 67,7 | 0,1 | 16,6 | — | **91,8** |
+| Mähwiesen | 6,1 | 0,6 | 63,0 | — | — | — | **69,7** |
+| Kuhweiden | 7,2 | 0,2 | 67,6 | 0,1 | 16,6 | — | **91,7** |
 | Schafweiden | 0,4 | 0,1 | 33,1 | — | 9,2 | — | **42,8** |
 | Ziegenweiden | 0,1 | — | 4,1 | — | 4,1 | — | **8,3** |
-| Wald | 28,4 | 4,6 | 706,8 | 342,6 | 2,8 | — | **1.085,2** |
+| Wald | 28,3 | 4,5 | 706,1 | 342,6 | 2,8 | — | **1.084,3** |
 | Moor, Schilf und Naturwiesen | 5,8 | 1,6 | — | 0,5 | — | — | **7,9** |
 | Matten ohne Vieh | — | — | 0,5 | 0,2 | 186,8 | 1,2 | **188,7** |
 | Fels und Geröll | — | — | — | 7,7 | 23,7 | 224,4 | **255,8** |
@@ -489,19 +489,19 @@ Flächen in km², Raster 20 m aus `landnutzung.py`. Der feinere Raster verschieb
 
 | Feldart | Anzahl | Größe (Median) | Höhe (tiefstes, mittleres, höchstes Feld) | steilstes Feld |
 |---|---|---|---|---|
-| Weizen und Dinkel | 404 | 4,8 ha | 590 / 629 / 968 m | 17 % |
-| Gerste, Hafer und Roggen | 267 | 5,0 ha | 596 / 634 / 975 m | 17 % |
-| Kartoffeln | 120 | 5,1 ha | 593 / 622 / 660 m | 9 % |
-| Raps | 90 | 4,7 ha | 593 / 621 / 652 m | 6 % |
-| Mais | 91 | 4,8 ha | 597 / 617 / 655 m | 6 % |
+| Weizen und Dinkel | 423 | 4,4 ha | 590 / 628 / 968 m | 17 % |
+| Gerste. Hafer und Roggen | 278 | 4,6 ha | 596 / 633 / 975 m | 17 % |
+| Kartoffeln | 126 | 4,8 ha | 593 / 622 / 660 m | 9 % |
+| Raps | 93 | 4,4 ha | 593 / 620 / 652 m | 6 % |
+| Mais | 100 | 4,2 ha | 597 / 616 / 655 m | 6 % |
 | Gemüse | 29 | 4,7 ha | 617 / 633 / 658 m | 7 % |
-| Kleegras | 459 | 4,8 ha | 589 / 635 / 988 m | 17 % |
-| Obstwiesen | 69 | 5,0 ha | 621 / 655 / 767 m | 36 % |
+| Kleegras | 473 | 4,7 ha | 589 / 634 / 988 m | 17 % |
+| Obstwiesen | 75 | 4,8 ha | 621 / 654 / 767 m | 36 % |
 | Wein | 9 | 4,7 ha | 636 / 670 / 714 m | 35 % |
-| Mähwiesen | 1.097 | 5,7 ha | 584 / 828 / 1.456 m | 37 % |
-| Kuhweiden | 1.329 | 6,0 ha | 595 / 871 / 2.470 m | 60 % |
+| Mähwiesen | 1.104 | 5,6 ha | 584 / 828 / 1.456 m | 37 % |
+| Kuhweiden | 1.334 | 6,0 ha | 595 / 870 / 2.470 m | 60 % |
 | Schafweiden | 584 | 6,8 ha | 633 / 877 / 2.440 m | 62 % |
-| Ziegenweiden | 126 | 5,8 ha | 639 / 1131 / 2.443 m | 64 % |
+| Ziegenweiden | 126 | 5,8 ha | 639 / 1.131 / 2.443 m | 64 % |
 
 90 % aller Felder sind zwischen 1,3 und 14,5 ha groß. Hang und Höhe sind Mittelwerte je Feld.
 

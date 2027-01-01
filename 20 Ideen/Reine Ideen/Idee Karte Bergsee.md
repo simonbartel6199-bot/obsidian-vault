@@ -28,6 +28,13 @@ Der See soll am nördlichen Ende direkt am Ufer von Bergen umgeben sein, die nac
 
 „Super. Als Nächstes legen wir Felder für die landwirtschaft, Wälder (noch ohne Baumarten) an. Die Felder sollen dabei nicht rein geometrisch und rechteckig sein. Es soll eine Zone in der Form geben, sonst sollen die Felder aber frei geformt werden. Wir wollen Weiden für Kühe und Ziegen und Schafe, für Pflanzen musst du mir sagen was bei dem Boden am besten wächst.“ (Simon, 01.01.2027)
 
+„Als Nächstes widmen wir uns dem Verkehrsnetz.
+Von außen soll eine Autobahn bis kurz vor der Stadt sein. Die Autobahn soll rechts des Flusses sein.
+Die Stadt und das große Dorf sollen durch eine in beide Richtungen zweispurige Landstraße direkt am Seeufer (etwas abstand für Häuser, Hotels, Restaurants und einen Campingplatz einplanen) verlaufen. Wo nichts hinkommt, läuft sie direkt am Ufer.
+Zum kleinen Dorf soll eine je einspurige Landstraße führen, die nur für Wirtschaft und Anlieger gedacht ist führen. Sie soll sich durch die Berge schlängeln.
+Die Insel soll von der Stadt und dem großen Dorf per Fähre erreichbar sein.
+Auf die linke Seite des Flusses kommen Gleise (4 nebeneinander). Wir legen die erstmal nur bis zur Stadtgrenze. Zwei Gleise führen zum großen Dorf. Sie beginnen erstmal an der Stadtgrenze und enden an der Dorfgrenze. Plane sie aber so ein, dass sie später mit den Gleisen von außerhalb effizient verbunden werden können.“ (Simon, 01.01.2027)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -41,8 +48,9 @@ Der See soll am nördlichen Ende direkt am Ufer von Bergen umgeben sein, die nac
 | Berge im Norden | Gipfel von rund 1.800 bis 5.000 m, der höchste gut 8 km vom Blattrand und knapp 9 km vom See |
 | Hügel im Süden | meist 850 bis 1.300 m, dazwischen das flache Tal |
 | Einzelne Hügel im Tal | 9 Stück, 75 bis 230 m über dem Talboden |
-| Felder und Weiden | 86 km² Acker, 143 km² Weide für Kühe, Schafe und Ziegen, 70 km² Mähwiesen, siehe [[Karte Bergsee Landnutzung.svg]] |
-| Wald | 1.085 km², noch ohne Baumarten |
+| Felder und Weiden | 85 km² Acker, 143 km² Weide für Kühe, Schafe und Ziegen, 70 km² Mähwiesen, siehe [[Karte Bergsee Landnutzung.svg]] |
+| Wald | 1.084 km², noch ohne Baumarten |
+| Verkehr | Autobahn 16,8 km, Uferstraße 15,4 km, Bergstraße 28,7 km, vier Gleise 15,4 km, zwei Gleise 4,5 km, zwei Fähren, siehe [[Verkehr Karte Bergsee]] |
 | Stadt, ca. 50.000 Einwohner | 23,0 km² |
 | Dorf Westufer, ca. 6.000 Einwohner | 9,0 km² |
 | Dorf Ostufer, knapp 500 Einwohner | 1,9 km² |
@@ -50,6 +58,9 @@ Der See soll am nördlichen Ende direkt am Ufer von Bergen umgeben sein, die nac
 
 ## Gestein, Boden, Klima und Natur
 Steht im [[Natur- und Klimaband Karte Bergsee]] (Entwurf, von Claude vorgeschlagen). Dazu gehören sieben Karten auf demselben Blatt: [[Karte Bergsee Gestein.svg]], [[Karte Bergsee Boden.svg]], [[Karte Bergsee Lebensräume.svg]], [[Karte Bergsee Schutzgebiete.svg]], [[Karte Bergsee Landnutzung.svg]], [[Karte Bergsee Tiefe.svg]] und [[Karte Bergsee Schnitt.svg]].
+
+## Verkehr
+Steht in [[Verkehr Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Verkehr.svg]].
 
 ## Annahmen von Claude
 Das hat Simon nicht gesagt und kann sich jederzeit ändern:
@@ -60,6 +71,7 @@ Das hat Simon nicht gesagt und kann sich jederzeit ändern:
 - Genaue Tiefen des Sees, Sichttiefe und Regeln zum Sauberhalten.
 - Welche Pflanzen und Tiere auf welchem Feld stehen, Lage der rechteckigen Zone.
 - Gestein, Boden, Klima, Lebensräume und Schutzgebiete.
+- Genauer Verlauf von Straßen, Gleisen und Fähren; „rechts“ und „links“ des Flusses gelesen als Osten und Westen.
 
 ## Vorbilder
 Der See: Uferlinien aus freien Höhendaten vermessen (Mapzen/AWS Terrain Tiles). Die Uferentwicklung ist die Uferlänge geteilt durch den Umfang eines Kreises mit gleicher Fläche; 1 wäre kreisrund.
@@ -95,18 +107,20 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `Karte Bergsee.svg` | die Karte, 1 Einheit = 1 m |
 | `Karte Bergsee.glb` | das 3D-Modell, 1 Einheit = 1 m |
 | `Karte Bergsee 3D.html` | die 3D-Ansicht für den Browser, braucht Internet |
-| `Karte Bergsee Gestein.svg`, `Boden.svg`, `Lebensräume.svg`, `Schutzgebiete.svg`, `Landnutzung.svg`, `Tiefe.svg`, `Schnitt.svg` | Themenkarten und Längsschnitt, 1 Einheit = 1 m |
+| `Karte Bergsee Gestein.svg`, `Boden.svg`, `Lebensräume.svg`, `Schutzgebiete.svg`, `Landnutzung.svg`, `Verkehr.svg`, `Tiefe.svg`, `Schnitt.svg` | Themenkarten und Längsschnitt, 1 Einheit = 1 m |
 | `Natur- und Klimaband Karte Bergsee.md` | der Band zu Klima, Natur, Gestein, Boden und Schutz |
+| `Verkehr Karte Bergsee.md` | Straßen, Gleise und Fähren mit Maßen |
 | `grundlage.npz` | das festgelegte Gelände, daraus entsteht alles andere |
 | `gelaende.py` | hat das Gelände erzeugt; wird nur gebraucht, wenn es sich ändern soll |
 | `untergrund.py` | Gestein, Boden, Lebensräume, Schutzgebiete und Längsschnitt; die Lagen stehen oben |
 | `landnutzung.py` | Felder, Weiden und Wälder; die rechteckige Zone steht oben in `RECHTECK` |
+| `verkehr.py` | Straßen, Gleise und Fähren; die Eckpunkte stehen oben |
 | `seegrund.py` | Tiefe des Sees und Tiefenkarte; die Tiefen stehen oben in `SOHLE` |
 | `zahlen.json` | alle gemessenen Flächen und Höhen |
 | `karte.py` | Ortsgrenzen, Karte, Modell und Ansicht; die Orte stehen oben in `ORTE` |
 | `ansicht_vorlage.html` | Vorlage für die 3D-Ansicht |
 
-**Ändern.** Zahl oben in `untergrund.py` oder `karte.py` ändern, dann `python3 karte.py` ausführen. Das dauert rund eine Minute und baut alle Karten, Modell und Ansicht aus denselben Daten neu. Das Gelände bleibt dabei, wie es ist.
+**Ändern.** Zahl oben in `untergrund.py` oder `karte.py` ändern, dann `python3 karte.py` ausführen. Das dauert rund eineinhalb Minuten und baut alle Karten, Modell und Ansicht aus denselben Daten neu. Das Gelände bleibt dabei, wie es ist.
 
 ## Offene Fragen
 - Namen für See, Stadt, Dörfer, Berge und Fluss kommen ganz zum Schluss.

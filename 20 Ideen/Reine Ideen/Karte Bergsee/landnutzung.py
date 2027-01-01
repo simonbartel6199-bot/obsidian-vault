@@ -125,7 +125,17 @@ def linien(nr):
     return ringe, [(l, r, z) for _, _, l, r, z in boegen]
 
 
-def anlegen(g, k, orte, baeche, zonen):
+def schneiden(e, p, v, rand):
+    """Rechteck e auf der eigenen Seite der Trasse (Punkt p, Richtung v) lassen, rand Meter vor der Achse enden."""
+    n = np.array([-v[1], v[0]]) / np.hypot(*v); n = n if (e.mean(0) - p) @ n > 0 else -n; d = (e - p) @ n - rand; o = []
+    for i in range(len(e)):
+        j = (i + 1) % len(e)
+        if d[i] >= 0: o.append(e[i])
+        if d[i] * d[j] < 0: o.append(e[i] + (e[j] - e[i]) * d[i] / (d[i] - d[j]))
+    return np.array(o)
+
+
+def anlegen(g, k, orte, baeche, zonen, trassen=None):
     import untergrund as U
     zz = np.random.default_rng(START); ny, nx = G.HOEHE // M, G.BREITE // M; yy, xx = (np.arange(ny) + .5) * M / G.DX, (np.arange(nx) + .5) * M / G.DX; ij = np.meshgrid(yy, xx, indexing="ij"); fein = lambda f, o=1: nd.map_coordinates(np.asarray(f, float), ij, order=o, mode="nearest"); nah = lambda f: np.asarray(f)[np.ix_(np.round(yy).astype(int), np.round(xx).astype(int))]
     ra = lambda w: G.rauschen(zz, w, form=g["h"].shape); L, B = U.L, U.B; le = k["leben"]; h = fein(g["h"]); s = fein(nd.gaussian_filter(k["hang"], .7)); wasser = fein(nd.gaussian_filter(g["wasser"].astype(float), .4)) > .5; ort = nah(k["ort"]) & ~wasser
@@ -170,12 +180,29 @@ def anlegen(g, k, orte, baeche, zonen):
     for f in np.argsort(-punkt):
         if punkt[f] < -.3 or fl > .55: break
         art[f] = N["wein"]; fl += za[f] * M * M / 1e6
+    # --- Straßen und Gleise freischneiden; was ein Feld war, behält auf beiden Seiten seine Frucht ---
+    ringe, boegen = linien(nr)
+    if trassen is not None:
+        tp = np.vstack([w["p"][~w["tunnel"]] for w in trassen]); tr = np.concatenate([np.full((~w["tunnel"]).sum(), max(w["breite"] / 2 + 8, 14)) for w in trassen]); tv = np.vstack([np.gradient(w["p"], axis=0)[~w["tunnel"]] for w in trassen]); baum = cKDTree(tp); mx, my = np.meshgrid((np.arange(nx) + .5) * M, (np.arange(ny) + .5) * M); d, w = baum.query(np.c_[mx.ravel(), my.ravel()], distance_upper_bound=60); w[w == len(tp)] = 0; korr = (d < tr[w]).reshape(h.shape)
+        alt = nr; nr = np.where(korr, 0, alt); neu = n
+        for f in np.unique(alt[korr & (alt > 0)]):
+            i, j = np.nonzero(alt == f); q = (slice(i.min(), i.max() + 1), slice(j.min(), j.max() + 1)); t, c = nd.label(nr[q] == f); teil = nr[q]; stark = np.bincount(t.ravel(), minlength=c + 1)[1:]
+            for e, zahl in enumerate(stark, 1):
+                if zahl < 15: teil[t == e] = 0
+                elif e != stark.argmax() + 1: teil[t == e] = neu; neu += 1; art = np.r_[art, art[f]]; F = {a: np.r_[b, b[f]] for a, b in F.items()}
+        za = np.bincount(nr.ravel(), minlength=neu); ringe, _ = linien(nr); wf = np.where(korr & ~wasser, np.minimum(wf, .25), wf); wald &= ~korr
     # --- Zeichnen ---
-    ringe, boegen = linien(nr); felder = [dict(art=int(art[f]), ringe=r, km2=float(za[f] * M * M / 1e6), hoehe=float(F["h"][f]), hang=float(F["s"][f]), form="frei", alm=bool(F["alm"][f]), xy=(float(F["x"][f]), float(F["y"][f]))) for f, r in sorted(ringe.items())]
+    felder = [dict(art=int(art[f]), ringe=r, km2=float(za[f] * M * M / 1e6), hoehe=float(F["h"][f]), hang=float(F["s"][f]), form="frei", alm=bool(F["alm"][f]), xy=(float(F["x"][f]), float(F["y"][f]))) for f, r in sorted(ringe.items())]
     land[nr > 0] = art[nr[nr > 0]]
     for e, (i, j) in eck:
-        a = ziehen(zz.random(), [("weizen", .25), ("kartoffel", .15), ("raps", .10), ("mais", .10), ("gerste", .13), ("gemuese", .05), ("klee", .22)]); land[i, j] = a; felder.append(dict(art=a, ringe=[e], km2=float(abs(np.dot(e[:, 0], np.roll(e[:, 1], -1)) - np.dot(e[:, 1], np.roll(e[:, 0], -1))) / 2e6), hoehe=float(h[i, j].mean()), hang=float(s[i, j].mean()), form="rechteckig", alm=False, xy=tuple(e.mean(0))))
+        a = ziehen(zz.random(), [("weizen", .25), ("kartoffel", .15), ("raps", .10), ("mais", .10), ("gerste", .13), ("gemuese", .05), ("klee", .22)]); ok = np.ones(len(i), bool) if i.ndim == 1 else np.ones(i.shape, bool)
+        if trassen is not None and (korr[i, j].any() or baum.query(e)[0].min() < 40):
+            q = baum.query(e.mean(0))[1]; e = schneiden(e, tp[q], tv[q], tr[q] + 4); ok = ~korr[i, j]
+        gr = float(abs(np.dot(e[:, 0], np.roll(e[:, 1], -1)) - np.dot(e[:, 1], np.roll(e[:, 0], -1))) / 2e6) if len(e) > 2 else 0
+        if gr < .006: continue
+        land[i[ok], j[ok]] = a; felder.append(dict(art=a, ringe=[e], km2=gr, hoehe=float(h[i, j].mean()), hang=float(s[i, j].mean()), form="rechteckig", alm=False, xy=tuple(e.mean(0))))
     hecken = [z for l, r, z in boegen if zz.random() < .24 and 120 < float(np.hypot(*np.diff(z, axis=0).T).sum()) < 900 and (h[int(np.clip(z[0, 1] // M, 0, ny - 1)), int(np.clip(z[0, 0] // M, 0, nx - 1))] < 1400)]
+    if trassen is not None: hecken = [z for z in hecken if baum.query(z)[0].min() > 45]
     land[wald] = N["wald"]; land[ort & ~wald & (land != N["moor"])] = N["ort"]; land[wasser] = N["see"]
     return dict(raster=land, felder=felder, hecken=hecken, wald=np.where(wasser & (wf < .5), 0, wf), zone=nah(zonen), grob=land[np.ix_(np.clip((np.arange(G.HOEHE // G.DX + 1) * G.DX) // M, 0, ny - 1), np.clip((np.arange(G.BREITE // G.DX + 1) * G.DX) // M, 0, nx - 1))])
 
