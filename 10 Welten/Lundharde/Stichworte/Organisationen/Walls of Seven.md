@@ -30,7 +30,7 @@ Zweck: der Band über Walls of Seven, eine Old-School-Deathcore-Band aus der Lun
 - Lundharde Live, Nesborg-Arena: Einmal im Jahr, am 4. Samstag im Juli, steht Walls of Seven zum Abschluss des Festivals mit Sturmwacht und Kellerkind auf derselben Bühne
 
 ## Verbunden mit
-- [[Lundharde]] · [[Langby]] · [[Der Bunker (Norderhavn)]] · [[Norderhavn]] · [[Nesborg-Arena]] · [[Haus Rickmers (Langby)]]
+- [[Lundharde]] · [[Jesper Lindberg]] · [[Langby]] · [[Der Bunker (Norderhavn)]] · [[Norderhavn]] · [[Nesborg-Arena]] · [[Haus Rickmers (Langby)]]
 
 ## Fundstellen
 - [[Walls_of_Seven]]

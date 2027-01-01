@@ -36,7 +36,7 @@ tags: [entwurf]
 | **Bjørn Lindqvist** | 54 | Holtum | Tabeas Vater | sammelt Landmaschinen-Kataloge, ohne je eine der Maschinen gebraucht zu haben |
 | **Frida Lindqvist** | 44 | Osterlund | Tabeas Mutter | Imkerin; trägt das ganze Jahr Gummistiefel, auch zu feinen Anlässen |
 | **Meike Sundermann** | 24 | Bremen-Vegesack | Julis beste Freundin | Straßenbahnfahrerin; nennt zu jeder Linie aus dem Stand die Fahrzeit |
-| **Jesper Lindberg** | *(offen)* | *(offen)* | Rhythmusgitarre der Band, live | steht auch dann im Proberaum, wenn er nicht spielt |
+| **Jesper Lindberg** | 26 | Langby | Rhythmusgitarre der Band, live | steht auch dann im Proberaum, wenn er nicht spielt |
 
 ---
 
