@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Feuerwache in 3D</title>
+<meta name="claude:search" content="3D-Modell einer Feuerwache im Beaux-Arts-Stil nach New Yorker Vorbildern zum Drehen und Aufschneiden: Haupthaus mit 12 Toren, Schlauchturm, Übungshof, Halle mit 20 Stellplätzen, Halle für Abrollbehälter, Werkstatt und Waschhalle. Obergeschoss und Erdgeschoss mit allen Räumen.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+*{box-sizing:border-box}html,body{height:100%}
+:root{--l:calc(14px + env(safe-area-inset-left));--r:calc(14px + env(safe-area-inset-right));--o:calc(12px + env(safe-area-inset-top));--u:calc(12px + env(safe-area-inset-bottom))}
+body{margin:0;background:#b9d3e2;color:#221c17;color-scheme:light;font:16px/1.4 "Barlow",system-ui,sans-serif;overflow:hidden;-webkit-text-size-adjust:100%}
+#v{position:fixed;inset:0;touch-action:none}#v canvas{display:block}
+header{position:fixed;left:var(--l);top:var(--o);right:var(--r);pointer-events:none;z-index:2}
+header div{width:fit-content;max-width:min(33em,100%);background:rgba(251,248,241,.94);padding:9px 13px 10px;border-radius:8px}
+h1{font-size:20px;line-height:1.15;margin:0 0 3px;font-weight:700}#t{margin:0}
+nav{position:fixed;left:0;right:0;bottom:0;padding:12px var(--r) var(--u) var(--l);display:flex;flex-wrap:wrap;gap:8px;touch-action:manipulation;z-index:2}
+nav button,nav label{box-shadow:0 1px 5px rgba(30,25,20,.4);font:600 16px/1 "Barlow",system-ui,sans-serif;min-height:48px;border:0;border-radius:6px;background:#fffdf8;color:#221c17;cursor:pointer}
+nav button{padding:0 16px}nav label{position:relative;display:block;width:230px}
+nav label span{position:absolute;left:13px;top:7px;font-size:13px;color:#5f564b;pointer-events:none}
+nav select{font:inherit;width:100%;height:48px;padding:19px 30px 4px 12px;border:0;border-radius:6px;color:inherit;cursor:pointer;-webkit-appearance:none;appearance:none;text-overflow:ellipsis;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23221c17' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 11px center}
+nav button[aria-pressed=true]{background:#8f1712;color:#fff}
+button:focus-visible,select:focus-visible{outline:3px solid #1c5f86;outline-offset:2px}
+#s{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#s i{position:absolute;left:0;top:0;font:600 13px/1.15 "Barlow",system-ui,sans-serif;background:rgba(255,253,248,.92);padding:3px 6px;border-radius:4px;text-align:center;max-width:120px;will-change:transform}
+@media(max-width:640px){nav label{width:auto;flex:1 1 44%}nav button{flex:1 1 28%}#t{font-size:15px}h1{font-size:18px}}
+@media(max-height:520px){h1{display:none}#t{font-size:14px}nav label{width:190px;flex:none}nav button{flex:none}}
+</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap"></head><body>
+<div id="v"></div><div id="s" aria-hidden="true"></div>
+<header><div><h1>Feuerwache</h1><p id="t" aria-live="polite">Modell wird geladen …</p></div></header>
+<nav><label><span>Blick</span><select id="bl"></select></label><label><span>Aufgeschnitten</span><select id="sn"></select></label><button id="to" aria-pressed="true">Tore offen</button><button id="na" aria-pressed="false">Nacht</button><button id="sc" aria-pressed="true">Namen</button></nav>
+<script type="text/plain" id="glb">@@GLB@@</script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script>
+{
+const SCHILDER=@@SCHILDER@@,$=i=>document.getElementById(i),el=$('v'),txt=$('t'),V=(x,y,z)=>new THREE.Vector3(x,y,z);
+addEventListener('error',e=>{if(e.error)txt.textContent='Das hat nicht geklappt: '+e.message});
+const R=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});R.outputEncoding=THREE.sRGBEncoding;R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.shadowMap.autoUpdate=false;R.localClippingEnabled=false;
+let dichte=Math.min(2,devicePixelRatio);R.setPixelRatio(dichte);el.appendChild(R.domElement);R.domElement.addEventListener('webglcontextrestored',()=>location.reload());
+const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(45,1,.4,1400),O=new THREE.OrbitControls(C,R.domElement);O.enableDamping=false;O.maxPolarAngle=1.56;O.minDistance=1;O.maxDistance=330;
+const HL=new THREE.HemisphereLight(0xdcebfa,0x9a8d78,.6),SO=new THREE.DirectionalLight(0xfff0d8,.95);SO.castShadow=true;SO.shadow.mapSize.set(4096,4096);SO.shadow.bias=-.0005;SO.shadow.normalBias=.09;S.add(HL,SO,SO.target);S.fog=new THREE.Fog(0xc6d8e2,260,900);
+const boden=new THREE.Mesh(new THREE.PlaneGeometry(2400,2400),new THREE.MeshLambertMaterial({color:new THREE.Color(.36,.49,.26).convertSRGBToLinear()}));boden.rotation.x=-Math.PI/2;boden.position.y=-.35;S.add(boden);
+function himmel(a,b,c){const k=document.createElement('canvas');k.width=4;k.height=256;const x=k.getContext('2d'),v=x.createLinearGradient(0,0,0,256);v.addColorStop(0,a);v.addColorStop(.62,b);v.addColorStop(1,c);x.fillStyle=v;x.fillRect(0,0,4,256);const t=new THREE.CanvasTexture(k);t.encoding=THREE.sRGBEncoding;return t}
+const HI={tag:himmel('#5e93c4','#b9d3e2','#e4e6dc'),nacht:himmel('#0a1226','#1d2f52','#8a5d55')};
+// ---------- Blickpunkte: Standort, Ziel, Text, Schnitt
+const b=(p,z,text,s='ganz')=>({p,z,text,s});
+const BL={
+'Von der Straße':b([-46,9,58],[1,9.5,-6],'Das Haupthaus mit zwölf Toren. Rechts verbindet der Schlauchturm das Haupthaus mit dem Werkstattgebäude.'),
+'Aus der Luft':b([-92,92,92],[2,0,-42],'Vier Gebäude um einen Übungshof: vorn das Haupthaus, hinten die Halle mit 20 Stellplätzen, links die Abrollbehälter, rechts Werkstatt, Waschhalle und Lager.'),
+'Auf dem Gehweg':b([-17,1.75,16.5],[0,8.6,0],'Der Mittelbau mit dem großen Bogen. Vorbild ist die Wache von Engine Company 33 in New York von 1898.'),
+'Großer Bogen':b([-7,12,19],[0,11.5,0],'Hinter dem Bogen liegt der Aufenthalts- und Speiseraum der Wachabteilung.'),
+'Portal links':b([-44,2,11],[-35.5,5.2,0],'Der Eingang für Besucher im linken Kopfbau. Von hier geht es in die Wache und hinauf zu den Schulungsräumen.'),
+'Schlauchturm':b([69,15,40],[45.5,18,-5],'Der Schlauchturm: unten Kalkstein, in der Mitte Backstein mit Lüftungsschlitzen, oben eine offene Bogenhalle mit Kupferkuppel.'),
+'Im Schlauchturm':b([66,18,26],[45.5,13,-5],'Der Turm aufgeschnitten: Die 20-Meter-Schläuche hängen in voller Länge, links davon führt die Treppe nach oben.','turm'),
+'Fahrzeughalle':b([-28.6,1.75,-17.3],[2,1.5,-6],'Die Halle im Haupthaus. Tore vorn und hinten: Wer vom Einsatz kommt, fährt vom Hof hinein und steht gleich richtig.'),
+'Übungshof':b([-30,13,-26],[14,1,-50],'Der Übungshof mit Löschwasserbecken, Übungsautos und Platz für Leitern am Turm.'),
+'Turm vom Hof':b([43,6,-50],[45.5,15,-10],'Zum Hof hat der Turm zwei Balkone. Am unteren wird mit der Steckleiter geübt, am oberen mit Schiebleiter und Drehleiter.'),
+'Hintere Halle':b([-24,9,-29],[2,5,-66],'Die zweite Halle gegenüber: zehn Tore, dahinter je zwei Fahrzeuge hintereinander.'),
+'In der hinteren Halle':b([-24.5,6.2,-67.6],[6,0,-86],'Blick von innen auf die zwei Reihen mit je zehn Stellplätzen.'),
+'Abrollbehälter':b([-32,6,-34],[-54,3,-45],'Die linke Halle mit zehn Abrollbehältern. Der Haken zeigt zum Tor, das Wechselladerfahrzeug setzt rückwärts davor.'),
+'Hofausfahrt':b([-46,2,-27],[-47.5,5,-1],'Zwei Durchfahrten zwischen Haupthaus und linker Halle führen aus dem Hof auf die Straße, eine hinaus und eine hinein.'),
+'Werkstatt und Waschhalle':b([32,7,-34],[52,3.5,-43],'Das rechte Gebäude: Lager mit zwei Toren, Waschhalle und drei Werkstattplätze.'),
+'In der Werkstatt':b([51.2,4.4,-40.4],[60,1,-52],'Drei Plätze: einer frei, einer mit Arbeitsgrube und einer mit Hebebühne.'),
+'Obergeschoss':b([0,52,26],[0,6,-9.5],'Links die Schulung, in der Mitte die Wachabteilung mit 23 Betten, rechts die Werkstätten.','og'),
+'Schulungsräume':b([-31,23,12],[-28,7,-8],'Zwei Schulungsräume nebeneinander, dazu Seminarraum, Lehrmittel und Foyer.','og'),
+'Wachabteilung':b([3,27,13],[3,7,-9],'Aufenthaltsraum und Küche zur Straße, Ruheräume zum Hof. An den beiden Stangen rutscht man direkt in die Halle.','og'),
+'Werkstätten oben':b([35,23,12],[31,7,-9],'Atemschutz mit getrennten Räumen für Waschen, Prüfen und Lagern, dazu Funk- und Elektrowerkstatt. Eine Tür führt in den Turm.','og'),
+'Erdgeschoss':b([0,105,38],[0,0,-46],'Alle vier Gebäude ohne Dach und Obergeschoss.','eg'),
+'Umkleiden':b([36,18,9],[35.5,0,-9],'Die Umkleiden für die Einsatzkleidung liegen direkt neben der Halle, dazwischen die Stiefelwäsche.','eg'),
+'Lager und Schlauchpflege':b([40,19,-14],[57,0,-18],'Vorn die Schlauchwäsche neben dem Turm, dahinter das Lager mit Regalen und Rollcontainern.','eg'),
+'Von oben':b([0,190,-38],[0,0,-40],'Der Lageplan von oben.')};
+const SN={ganz:'Nichts',dach:'Ohne Dach',og:'Obergeschoss',eg:'Erdgeschoss',turm:'Turm'};
+Object.keys(BL).forEach(k=>$('bl').append(new Option(k,k)));Object.entries(SN).forEach(([k,n])=>$('sn').append(new Option(n,k)));
+let wahl='Von der Straße',schnitt='ganz',nacht=false,offen=true,namen=true,fertig=false;const gr={},mat={};
+const EBENE={og:new THREE.Plane(V(0,-1,0),9.0),eg:new THREE.Plane(V(0,-1,0),3.15),turm:new THREE.Plane(V(0,0,-1),-5.1)},innenU={value:0};
+// ---------- Material mit Mauerwerk, Schiefer und Pflaster aus dem Shader
+const MUSTER={backstein:1,schiefer:2,pflaster:3,hof:4,fliesen:5,parkett:6,kupfer_dach:7};
+function material(a){const n=a.name,d=a.transparent,glanz=/glas|scheibe|fahrzeug|alu|gold|stahl$/.test(n),m=new THREE.MeshPhongMaterial({color:a.color,opacity:a.opacity,transparent:d,depthWrite:!d,flatShading:true,side:THREE.DoubleSide,shininess:glanz?60:5,specular:glanz?0x555555:0x080808});m.name=n;const t=MUSTER[n]||0;
+ m.onBeforeCompile=s=>{s.uniforms.schnittAn=innenU;s.vertexShader='varying vec3 vO;\n'+s.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
+  vec4 oo=vec4(position,1.);
+  #ifdef USE_INSTANCING
+  oo=instanceMatrix*oo;
+  #endif
+  vO=(modelMatrix*oo).xyz;`);
+  s.fragmentShader='varying vec3 vO;uniform float schnittAn;\n'+s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
+  {vec3 N=normalize(cross(dFdx(vO),dFdy(vO)));vec3 A=abs(N);vec2 p=A.y>.75?vO.xz:(A.x>A.z?vO.zy:vO.xy);${t===7?'if(A.y>.3)p=vec2(A.x>A.z?vO.z:vO.x,.5);':''}vec2 g=vec2(1.);float fu=.0,t=0.;
+  ${t===1?'g=vec2(.25,.0833);fu=.012;':t===2?'g=vec2(.32,.2);fu=.014;':t===3?'g=vec2(.6,.4);fu=.02;':t===4?'g=vec2(4.,4.);fu=.03;':t===5?'g=vec2(.4,.4);fu=.012;':t===6?'g=vec2(1.4,.14);fu=.008;':t===7?'g=vec2(.6,400.);fu=.03;':''}
+  ${t?`float w=max(fwidth(p.x)/g.x,fwidth(p.y)/g.y);float r=floor(p.y/g.y);vec2 q=vec2(p.x/g.x+(${t===4||t===5||t===7?'0.':'.5*mod(r,2.)'}),p.y/g.y);vec2 c=floor(q),f=fract(q);float h=fract(sin(dot(c,vec2(12.9,78.2)))*43758.5);
+  vec2 e=min(f,1.-f)*g;float j=1.-smoothstep(fu*.4,fu*.9,min(e.x,e.y));float k=1.-smoothstep(.25,.8,w);
+  diffuseColor.rgb*=mix(1.,.82+.34*h,k*${t===1?'1.':t===4?'.25':'.6'});diffuseColor.rgb=mix(diffuseColor.rgb,${t===1?'vec3(.52,.45,.38)':'diffuseColor.rgb*.45'},j*k*${t===1?'.75':'.8'});`:''}}`)
+  .replace('#include <dithering_fragment>',`#include <dithering_fragment>
+  if(schnittAn>.5&&!gl_FrontFacing&&opacity>.9)gl_FragColor=vec4(.17,.15,.14,1.);`)};
+ m.customProgramCacheKey=()=>'m'+t;m.extensions={derivatives:true};return m}
+function baue(gl){gl.updateMatrixWorld(true);const L=new Map();
+ gl.traverse(o=>{if(!o.isMesh)return;let q=o,g='Bau';while(q){if(q.name.includes('|')){g=q.name.split('|')[0];break}q=q.parent}
+  const n=o.material.name;if(!mat[n])mat[n]=material(o.material);const k=g+'|'+o.geometry.uuid;if(!L.has(k))L.set(k,{g,geo:o.geometry,m:mat[n],w:[]});L.get(k).w.push(o.matrixWorld.clone())});
+ for(const {g,geo,m,w} of L.values()){if(!gr[g]){gr[g]=new THREE.Group();S.add(gr[g])}let teile=[w];if(w.length>24){const f={};for(const x of w){const e=x.elements,q=Math.floor((e[12]+200)/45)+'|'+Math.floor((e[14]+200)/45);(f[q]=f[q]||[]).push(x)}teile=Object.values(f)}
+  for(const q of teile){let N;if(q.length===1){N=new THREE.Mesh(geo,m);N.matrixAutoUpdate=false;N.matrix.copy(q[0])}else{const h=new THREE.BufferGeometry();h.setIndex(geo.index);h.setAttribute('position',geo.attributes.position);const lo=V(1e9,1e9,1e9),hi=V(-1e9,-1e9,-1e9),v=V(0,0,0);N=new THREE.InstancedMesh(h,m,q.length);q.forEach((x,i)=>{N.setMatrixAt(i,x);v.setFromMatrixPosition(x);lo.min(v);hi.max(v)});h.boundingSphere=new THREE.Sphere(lo.clone().add(hi).multiplyScalar(.5),lo.distanceTo(hi)/2+8)}
+   N.castShadow=!m.transparent;N.receiveShadow=!m.transparent;gr[g].add(N)}}}
+// ---------- Licht
+const lampen=[];function lampe(x,y,z,f,i,d){const l=new THREE.PointLight(f,0,d,1.6);l.position.set(x,y,z);l.userData=i;S.add(l);lampen.push(l)}
+lampe(0,11,4.5,0xffd9a0,1.3,26);lampe(-22,4,6,0xffd0a0,.9,26);lampe(22,4,6,0xffd0a0,.9,26);lampe(45.5,14,7,0xffd9a0,1.2,34);lampe(0,5,-9,0xfff0d8,1.3,46);lampe(0,7,-44,0xfff0d8,1.0,60);lampe(0,6,-80,0xfff0d8,1.1,45);
+const LEUCHT={glas_warm:['#ffc983',.95],licht:['#ffedc2',1.3],licht_rot:['#ff4030',1.3],glas:['#ffd08a',.35],scheibenlicht:['#ffffff',.1],blaulicht:['#2a55ff',.5],gold:['#c89a40',.18]};
+function licht(){S.background=nacht?HI.nacht:HI.tag;S.fog.color.set(nacht?0x243454:0xc6d8e2);HL.color.set(nacht?0x7088c0:0xdcebfa);HL.groundColor.set(nacht?0x2c2830:0x9a8d78);const auf=schnitt==='og'||schnitt==='eg';HL.intensity=nacht?.5:auf?.78:.6;SO.color.set(nacht?0xa9bdf0:0xfff0d8);SO.intensity=nacht?.22:auf?.7:.95;
+ SO.position.set(-95,120,90);SO.target.position.set(0,0,-38);Object.assign(SO.shadow.camera,{left:-88,right:88,top:78,bottom:-78,near:20,far:330});SO.shadow.camera.updateProjectionMatrix();
+ for(const l of lampen)l.intensity=nacht?l.userData:0;for(const [n,[f,i]] of Object.entries(LEUCHT))if(mat[n])mat[n].emissive=new THREE.Color(f).convertSRGBToLinear().multiplyScalar(nacht?i:n.startsWith('licht')?.35:0);R.shadowMap.needsUpdate=true}
+function zeigen(){const s=schnitt,zu=s==='ganz';if(gr.Dach)gr.Dach.visible=zu||s==='turm';if(gr.Tore)gr.Tore.visible=!offen;if(gr['Bäume'])gr['Bäume'].visible=s!=='eg';R.clippingPlanes=EBENE[s]?[EBENE[s]]:[];innenU.value=EBENE[s]?1:0;
+ // Fahrzeuge sind höher als der Schnitt im Erdgeschoss; sie bleiben ganz
+ for(const n in mat)mat[n].clipShadows=true;$('sn').value=s;licht();malen()}
+const schi=SCHILDER.map(q=>{const i=document.createElement('i');i.textContent=q.n;$('s').append(i);return {...q,i,v:V(q.x,q.g?8.2:1.2,q.z)}}).sort((a,b)=>b.f-a.f);
+function schilder(){const an=namen&&(schnitt==='og'||schnitt==='eg')&&fertig,g=schnitt==='og'?1:0,w=innerWidth,h=innerHeight,belegt=[];const k=$('t').parentElement.getBoundingClientRect(),n=document.querySelector('nav').getBoundingClientRect();
+ for(const q of schi){let z=an&&q.g===g;if(z){const p=q.v.clone().project(C);z=p.z<1&&Math.abs(p.x)<1&&Math.abs(p.y)<1;if(z){const x=(p.x+1)/2*w,y=(1-p.y)/2*h,B=q.b||(q.i.style.display='block',q.b=[q.i.offsetWidth,q.i.offsetHeight]),r=[x-B[0]/2-2,y-B[1]/2-2,x+B[0]/2+2,y+B[1]/2+2];z=r[0]>0&&r[2]<w&&r[3]<n.top&&!(r[1]<k.bottom&&r[0]<k.right)&&!belegt.some(c=>r[0]<c[2]&&r[2]>c[0]&&r[1]<c[3]&&r[3]>c[1]);if(z){belegt.push(r);q.i.style.transform=`translate(${x-B[0]/2}px,${y-B[1]/2}px)`}}}q.i.style.display=z?'block':'none'}}
+let ruf=0;function malen(){if(!ruf)ruf=requestAnimationFrame(()=>{ruf=0;C.updateMatrixWorld();schilder();R.render(S,C)})}
+function groesse(){const w=innerWidth,h=innerHeight;R.setSize(w,h);C.aspect=w/h;C.updateProjectionMatrix();malen()}
+// Hochkant rückt die Kamera weiter weg, damit dasselbe im Bild ist
+function stelle(name){wahl=name;const q=BL[name];$('bl').value=name;schnitt=q.s;const a=V(...q.p),z=V(...q.z),d=a.clone().sub(z),f=C.aspect<1.25&&d.length()>24?Math.min(2.1,1.25/C.aspect):1;C.fov=C.aspect<1&&d.length()<=24?62:45;C.updateProjectionMatrix();C.position.copy(z).add(d.multiplyScalar(f));if(C.position.y<1.2)C.position.y=1.2;O.target.copy(z);O.update();txt.textContent=q.text;zeigen()}
+O.addEventListener('change',malen);$('bl').onchange=e=>stelle(e.target.value);$('sn').onchange=e=>{schnitt=e.target.value;zeigen()};
+const schalter=(i,f)=>$(i).onclick=()=>{$(i).setAttribute('aria-pressed',f());zeigen()};schalter('to',()=>offen=!offen);schalter('na',()=>nacht=!nacht);schalter('sc',()=>namen=!namen);
+addEventListener('resize',groesse);groesse();
+(async()=>{try{const a=Uint8Array.from(atob($('glb').textContent),c=>c.charCodeAt(0)),roh=await new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+ const g=await new Promise((j,n)=>new THREE.GLTFLoader().parse(roh,'',j,n));
+ baue(g.scene);fertig=true;if(document.fonts)document.fonts.ready.then(()=>{schi.forEach(q=>q.b=null);malen()});stelle(wahl)}catch(e){txt.textContent=typeof DecompressionStream==='undefined'?'Dafür ist der Browser zu alt. Auf dem iPhone braucht es iOS 16.4 oder neuer.':'Das Modell konnte nicht geladen werden: '+e.message}})();
+window.WACHE={stelle,BL,schalte:(s)=>{schnitt=s;zeigen()},C,O,R,S,malen};
+}
+</script>
+</body></html>
