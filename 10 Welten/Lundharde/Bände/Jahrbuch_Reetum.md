@@ -69,7 +69,7 @@ dokumentart: register
 
 ### Februar
 
-**Beweglich, am Jahrestag der letzten schweren Flut — Sturmflutgedenken** · Am Deich vor dem Bardautor · *fest* · Kranzniederlegung mit einer Abordnung der Wehr, danach Erbsensuppe im Gerätehaus; das Datum ist *(offen)*
+**17. Februar — Sturmflutgedenken** · Am Deich vor dem Bardautor · *fest* · am Jahrestag der Flut von 1962; Kranzniederlegung mit einer Abordnung der Wehr, danach Erbsensuppe im Gerätehaus
 
 **Letzter Samstag im Februar — Boßelturnier der Vereine** · Wallgrünzug · die Vereine · *formelbasiert* · danach Grünkohl im Vereinsheim
 

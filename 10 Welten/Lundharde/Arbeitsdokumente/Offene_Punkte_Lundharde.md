@@ -21,7 +21,6 @@ dokumentart: arbeit
 
 | Gegenstand | Was offen ist | Wo |
 |---|---|---|
-| Sturmflutgedenken | das Datum | [[Jahrbuch_Reetum\|Jahrbuch Reetum]], [[Kreisterminkalender_der_Lundharde\|Kreisterminkalender]] |
 | Fischerfest | der Termin | [[Jahrbuch_Reetum\|Jahrbuch Reetum]] |
 | Feuerwehrfest Sandhörn, Dorffest Osterlund | die Termine | [[Kreisterminkalender_der_Lundharde\|Kreisterminkalender]] |
 

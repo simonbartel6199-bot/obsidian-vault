@@ -37,9 +37,9 @@ dokumentart: register
 
 ## 2 · Langby
 
-**Letzter Samstag im Februar — Kinderfasching** · Gemeindehaus · *formelbasiert* · ein kleiner Umzug für das Innendorf
+**17. Februar — Kranz an der Schifferkirche** · Schifferkirche · Dorfverein Langby · *fest* · zum Sturmflutgedenken, eine eigene kleine Feier neben der Reetumer
 
-**Beweglich, am Tag des Sturmflutgedenkens — Kranz an der Schifferkirche** · Schifferkirche · Dorfverein Langby · *fest* · eine eigene kleine Feier neben der Reetumer; das Datum ist *(offen)*
+**Letzter Samstag im Februar — Kinderfasching** · Gemeindehaus · *formelbasiert* · ein kleiner Umzug für das Innendorf
 
 **2. Samstag im April — Jahreshauptversammlung der Feuerwehr** · Gerätehaus · Freiwillige Feuerwehr · *formelbasiert*
 

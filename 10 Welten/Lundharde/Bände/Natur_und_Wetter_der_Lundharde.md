@@ -260,7 +260,7 @@ Bei anhaltendem Nordwest drückt der Wind das Wasser durch den Westersund in den
 
 Mehrmals im Jahr erreicht das Wasser Warnstufen, bei denen Deichtore geschlossen und Keller geräumt werden. Im Kreis gilt das als Routine. In Sandhörns Hafenviertel steht dafür in jedem Haus ein Satz Bohlen bereit.
 
-**1962** brach der Deich. Norderhavn und Bakenoog traf es hart, und in Bakendorp rechnet man bis heute nach diesem Jahr. Die Deiche von Frederikskoog hielten, 275 Jahre nachdem die Gründer sie so gebaut hatten. An die Fluten erinnert das Sturmflutgedenken im Februar, und Reetum hält Übungen zum Sturmflutschutz ab.
+**1962**, in der Nacht auf den 17. Februar, brach der Deich. Norderhavn und Bakenoog traf es hart, und in Bakendorp rechnet man bis heute nach diesem Jahr. Die Deiche von Frederikskoog hielten, 275 Jahre nachdem die Gründer sie so gebaut hatten. An die Fluten erinnert das Sturmflutgedenken am 17. Februar, und Reetum hält Übungen zum Sturmflutschutz ab.
 
 ### Stürme ohne Flut
 
