@@ -5,8 +5,8 @@ import raeume as r
 from raeume import AB_TORE, HAUPT, HINTEN, HINTEN_TORE, HAUPT_TORE, LINKS, RECHTS, RECHTS_TORE, TOR, TOR_AB, TOR_HOF, TURM, TYP
 
 WENDE = 10.5                          # äußerer Kurvenradius der Fahrzeugecke, kleinster Wert der DIN 14090
-# Radstand und Überhang vorn; Annahmen nach üblichen Fahrgestellen, die Längen stehen in raeume.TYP
-RAD = {"ELW 1": (3.7, 1.0), "KdoW": (2.9, .95), "HLF 20": (4.2, 1.45), "LF 20": (4.2, 1.45), "DLK 23/12": (4.8, 3.0), "TLF 4000": (3.9, 1.45), "RW": (4.2, 1.45), "GW-L2": (4.2, 1.45), "ELW 2": (5.0, 1.6), "WLF": (4.9, 1.45)}
+RAD = dict(r.ACHSEN)                  # Radstand und Überhang vorn
+TYP = TYP | {"Müllwagen": (10.0, 2.55, 3.5)}; RAD["Müllwagen"] = (5.0, 1.6)      # angenommen
 
 
 def radius(typ):
@@ -90,15 +90,15 @@ def wege():
     for x, t in zip(HAUPT_TORE, r.VORN):
         ende = -1.0 - RAD[t][0] - RAD[t][1]; aus.append((f"{t} vom Hof in Tor {1 + HAUPT_TORE.index(x)}", t, [[(REIN, 14), (REIN, q), (x, q), (x, ende)] for q in (-32, -31.5, -32.5, -31, -33, -30.5, -33.5, -34, -30)], 0))
     for (n, z) in RECHTS_TORE:
-        t = "DLK 23/12" if n in ("Werkstatt", "Waschhalle") else "GW-L2"; l = TYP[t][0]; ende = RECHTS[0] + .9 + (l if n != "Lager" else 9) - RAD[t][0] - RAD[t][1]
+        t = "DLK 23/12 Scania" if n in ("Werkstatt", "Waschhalle") else "GW-L2 Ziegler"; l = TYP[t][0]; ende = RECHTS[0] + .9 + (l if n != "Lager" else 9) - RAD[t][0] - RAD[t][1]
         direkt = [[(REIN, 14), (REIN, z), (ende, z)]] if z > -36 else []
-        aus.append((f"{t} in {n} bei z {z}", t, direkt + [[(REIN, 14), (REIN, q), (s, q), (s, z), (ende, z)] for q in (-31, -30, -32) for s in (48, 47.5, 47, 48.5, 49, 46.5, 46, 49.5, 50)], 0))
+        aus.append((f"{t} in {n} bei z {z}", t, direkt + [[(REIN, 14), (REIN, q), (s, q), (s, z), (ende, z)] for q in (-31, -30, -32, -29, -28, -27) for s in (48, 47.5, 47, 48.5, 49, 46.5, 46, 49.5, 50)], 0))
     for z, (n, _) in zip(AB_TORE, r.AB_ART):
-        q, v = RAD["WLF"]; start = -54.5 + TYP["WLF"][0] - q - v       # Heck steht einen Meter in der Halle
+        t_ = "WLF-K" if n == "AB-Kran/Rüst" else "WLF Bad Orb"; q, v = RAD[t_]; start = -54.5 + TYP[t_][0] - q - v       # Heck steht einen Meter in der Halle
         # Entweder nach rechts zur Straße oder, bei den vordersten Toren, erst nach links und im Hof wenden
         sued = [[(start, z), (s, z), (s, q), (RAUS + e, q + d), (RAUS + e, 14)] for s in (-43, -42.5, -42, -41.5, -41, -43.5) for q in (-28, -30, -26) for d in (12, 14, 10) for e in (0, .5)]
         runde = [[(start, z), (s, z), (s, q), (s + 14.5, q), (s + 14.5, t), (RAUS + e, t), (RAUS + e, 14)] for s in (-43, -42.5, -42, -41.5) for q in (-48, -52, -56) for t in (-30, -29, -31, -28) for e in (.6, .8, .5)]
-        aus.append((f"WLF mit {n} zur Straße", "WLF", sued + runde, .4))
+        aus.append((f"{t_} mit {n} zur Straße", t_, sued + runde, .4))
     return aus
 
 
@@ -108,12 +108,12 @@ def wege_neu():
     for reihe, z in ((r.HINTEN_VORN, -67.0), (r.HINTEN_REIHE2, -79.5)):
         for x, t in zip(HINTEN_TORE, reihe):
             start = z - RAD[t][1] - RAD[t][0]; aus.append((f"{t} aus Tor {21 + HINTEN_TORE.index(x)} durch die zweite Ausfahrt", t, [[(x, start), (x, q), (s, q), (s - k, e), (-75, e)] for q in (-57, -57.5, -56.5, -58, -56, -59, -55, -54) for s in (-38, -36, -40, -34, -42, -32) for k in (4, 6, 8, 10, 2) for e in (zs, zs + .5, zs - .5, zs + 1)], 0))
-    for t in ("DLK 23/12", "ELW 2", "WLF", "HLF 20", "TLF 4000"):
+    for t in r.VORN:
         q_, v = RAD[t]
-        nord, sued = r.TANKSPUR[1], r.TANKSPUR[0]; ende = -1 - q_ - v
-        aus.append((f"{t} tanken (hintere Spur) und zurück ins Haupthaus", t, [[(REIN, 14), (REIN, q), (s, q), (s, nord), (a, nord), (a - 8, zz), (w, zz), (w, -32), (-7.5, -32), (-7.5, ende)] for q in (-31, -30, -32) for s in (53, 52, 54, 51, 50) for a, zz in ((31, -58.5), (32, -58.5), (30, -58.5), (33, -58), (31, -57.5)) for w in (-29, -28.5, -30, -28)], 0))
-        aus.append((f"{t} tanken (vordere Spur) und zurück ins Haupthaus", t, [[(REIN, 14), (REIN, sued), (s, sued), (s, q), (-7.5, q), (-7.5, ende)] for s in (52, 51, 53, 50, 54, 49) for q in (-32, -31, -30, -29)], 0))
-    aus.append(("Müllwagen (10 m, wie ELW 2) zum Müllplatz", "ELW 2", [[(REIN, 14), (REIN, q), (s, q), (s, z), (62.5, z)] for q in (-31, -30) for s in (53, 52, 51, 50) for z in (-70.15, -70.4, -69.9)], 0))
+        x_ = HAUPT_TORE[r.VORN.index(t)]; nord, sued = r.TANKSPUR[1], r.TANKSPUR[0]; ende = -1 - q_ - v
+        aus.append((f"{t} tanken (hintere Spur) und zurück in Tor {1 + r.VORN.index(t)}", t, [[(REIN, 14), (REIN, q), (s, q), (s, nord), (a, nord), (a - 8, zz), (w, zz), (w, -32), (x_, -32), (x_, ende)] for q in (-31, -30, -32) for s in (53, 52, 54, 51, 50) for a, zz in ((31, -58.5), (32, -58.5), (30, -58.5), (33, -58), (31, -57.5)) for w in ((-29, -28.5, -30, -28) if x_ > -10 else (x_ - 18, x_ - 16.5, x_ - 20, -46.5))], 0))
+        aus.append((f"{t} tanken (vordere Spur) und zurück in Tor {1 + r.VORN.index(t)}", t, [[(REIN, 14), (REIN, sued), (s, sued), (s, q), (x_, q), (x_, ende)] for s in (52, 51, 53, 50, 54, 49) for q in (-32, -31, -30, -29)], 0))
+    aus.append(("Müllwagen (10 m) zum Müllplatz", "Müllwagen", [[(REIN, 14), (REIN, q), (s, q), (s, z), (62.5, z)] for q in (-31, -30) for s in (53, 52, 51, 50) for z in (-70.15, -70.4, -69.9)], 0))
     return aus
 
 
@@ -166,6 +166,19 @@ def alarmierung(ja):
     x, y, z = r.SIRENE; ja(y + 1.5 >= 26.6 and y + 3.0 <= 29.5 and x == (TURM[0] + TURM[1]) / 2, f"Sirene: Hörner auf {y + 1.5:.1f} bis {y + 3.0:.1f} m, hinter den offenen Bögen (26,6 bis 29,5 m)")
 
 
+def flotte(ja):
+    """Jedes Fahrzeug steht genau einmal, das Modell hat die angegebenen Maße, draußen passt es auf die Plätze."""
+    import fahrzeuge; from bauteile import MODULE
+    steht = r.VORN + r.HINTEN_VORN + r.HINTEN_REIHE2 + list(r.DRAUSSEN.values()); ja(sorted(steht) == sorted(r.FLOTTE), f"{len(steht)} Fahrzeuge und Anhänger, jedes genau einmal: 12 vorn, 20 hinten, {len(r.DRAUSSEN)} auf dem Parkplatz links der hinteren Halle"); ja(set(fahrzeuge.BAU) == set(r.FLOTTE), "Jedes Fahrzeug hat ein eigenes Modell")
+    fahrzeuge.module(); ab = []
+    for n, (l, b, h, *_) in (r.FLOTTE | r.ABROLL).items():
+        p = [q for t, _ in MODULE[n].values() for q in t]; lo, hi = ([f(q[i] for q in p) for i in range(3)] for f in (min, max))
+        if abs(hi[2] - lo[2] - l) > .15 or not -.25 < hi[1] - h < .07 or max(hi[0], -lo[0]) > b / 2 + .24: ab.append(n)
+    ja(not ab, "Alle Modelle stimmen in Länge und Breite mit der Tabelle überein (Spiegel ausgenommen), in der Höhe auf 25 cm" if not ab else f"Maße weichen ab: {ab}")
+    br = max(TYP[n][1] for n in r.DRAUSSEN.values()); ende = min(z - TYP[n][0] / 2 for n, _, z in r.draussen()); ja(br <= 2.1 and ende - (r.GRUND[2] + 8.5) >= 4.5, f"Draußen: Plätze 2,5 m breit, hinter dem längsten Wagen bleiben {ende - (r.GRUND[2] + 8.5):.1f} m Fahrgasse")
+    ja(all(n in r.VORN and b <= r.SITZE[n] for (k, b, _), n in zip(r.BESETZUNG, r.TAGDIENST.values())) and all(s == r.SITZE[r.TAGDIENST[k]] for k, _, s in r.BESETZUNG[:5]), "Tagdienst: jedes Fahrzeug hat genug Sitze (" + ", ".join(f"{k} = {n}" for k, n in r.TAGDIENST.items()) + ")")
+
+
 def technik(ja):
     """Übungshaus, Brandcontainer, Tankstelle, Solar, Ladepunkte."""
     f = lambda n: next(r.flaeche(q) for q in r.R if q["name"] == n); ja(f("Übungsraum") >= 70 and f("Zielraum") >= 20, f"Übungshaus: Übungsraum {f('Übungsraum'):.0f} m² (mindestens 70), Zielraum {f('Zielraum'):.0f} m² (mindestens 20)")
@@ -177,12 +190,12 @@ def technik(ja):
 
 def pruefen():
     fehler = []; ja = lambda ok, text: (print(("ok     " if ok else "FEHLER ") + text), ok or fehler.append(text))
-    ja(len(r.VORN) == 12 == len(HAUPT_TORE), "12 Stellplätze an der Straße, jeder mit eigenem Tor"); ja(len(r.HINTEN_VORN) + len(r.HINTEN_REIHE2) == 20, "20 Stellplätze in der hinteren Halle, je zwei hintereinander"); ja(len(AB_TORE) == 10 == len(r.AB_ART), "10 Plätze für Abrollbehälter")
+    ja(len(r.VORN) == 12 == len(HAUPT_TORE), "12 Stellplätze an der Straße, jeder mit eigenem Tor"); ja(len(r.HINTEN_VORN) + len(r.HINTEN_REIHE2) == 20, "20 Stellplätze in der hinteren Halle, je zwei hintereinander"); flotte(ja); ja(len(AB_TORE) == 10 == len(r.AB_ART), "10 Plätze für Abrollbehälter")
     b, l = r.STELLPLATZ; tief = -r.hz0 - r.WAND; ja(r.ACHSE >= b + .5 and tief >= l + 1.2, f"Haupthaus: Stellplatz 4,5 × 12,5 m, Achse {r.ACHSE} m, Halle innen {tief:.1f} m tief")
     innen = HINTEN[3] - HINTEN[2] - 2 * r.WAND; ja(innen >= 2 * l + 1, f"Hintere Halle innen {innen:.1f} m tief, zwei Stellplätze brauchen {2 * l:.0f} m")
     lg = max(TYP[t][0] for t in r.VORN); ja(tief - 1 - lg >= 1.2, f"Hinter dem längsten Fahrzeug im Haupthaus ({lg} m) bleiben {tief - .55 - lg:.1f} m Gang")
     lg = max(67.0 + TYP[a][0] for a in r.HINTEN_VORN); ja(67.5 + l - lg >= .5, f"Zwischen erster und zweiter Reihe bleiben mindestens {67.5 + l - lg:.1f} m")
-    alle = r.VORN + r.HINTEN_VORN + r.HINTEN_REIHE2; br, ho = max(TYP[t][1] for t in alle), max(TYP[t][2] for t in alle); ja(TOR[0] >= 3.6 and TOR[1] >= 4.5, f"Tore {TOR[0]} × {TOR[1]} m (DIN 14092-1: 3,6 × 4,5 m); größtes Fahrzeug {br} × {ho} m"); ja(r.DURCHFAHRT[1] >= 4.0 + .2, f"Hofdurchfahrt {r.DURCHFAHRT[0]} × {r.DURCHFAHRT[1]} m; Wechsellader höchstens 4,0 m hoch")
+    alle = r.VORN + r.HINTEN_VORN + r.HINTEN_REIHE2; br, ho = max(TYP[t][1] for t in alle), max(TYP[t][2] for t in alle); ja(TOR[0] >= 3.6 and TOR[1] >= 4.5, f"Tore {TOR[0]} × {TOR[1]} m (DIN 14092-1: 3,6 × 4,5 m); größtes Fahrzeug {br} × {ho} m"); ja(r.DURCHFAHRT[1] >= 4.0 + .2, f"Hofdurchfahrt {r.DURCHFAHRT[0]} × {r.DURCHFAHRT[1]} m; höchstes Fahrzeug {ho} m, mit Behälter höchstens 4,0 m")
     ja(LINKS[1] - LINKS[0] - 2 * r.WAND - r.AB[0] >= 2, f"Hinter den Behältern bleiben {LINKS[1] - LINKS[0] - 2 * r.WAND - r.AB[0] - 1.45:.1f} m"); ja(14 >= 12.5, "Vorplatz 14 m tief, mindestens so tief wie ein Stellplatz (12,5 m)")
     ja(r.TURM_ROLLE - r.SCHLAUCH >= 1.5, f"Turm: Rollen auf {r.TURM_ROLLE} m, ein {r.SCHLAUCH:.0f}-m-Schlauch hängt frei, Ende {r.TURM_ROLLE - r.SCHLAUCH:.1f} m über dem Boden")
     for i, a in enumerate(r.R):

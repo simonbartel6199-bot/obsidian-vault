@@ -85,11 +85,24 @@ def stellung(k, f, rand, mehr=""):
     return f'<polygon points="{" ".join(f"{n(x)},{n(y)}" for x, y in e)}" fill="{f}" stroke="{rand}" stroke-width=".05"{mehr}/>'
 
 
-def fahrzeug(k):
-    l, b, _ = r.TYP.get(k[1], (r.AB[0], r.AB[1], 0)); w = math.radians(k[5]); c, s = math.cos(w), math.sin(w); o = lambda u, d: (k[2] + u * c + d * s, k[4] - u * s + d * c); e = lambda *q: " ".join(f"{n(x)},{n(y)}" for x, y in (o(*p) for p in q))
-    aus = f'<polygon points="{e((-b / 2, -l / 2), (b / 2, -l / 2), (b / 2, l / 2), (-b / 2, l / 2))}" fill="{"#e8b9b2" if k[1] in r.TYP else "#d9c48f"}" stroke="{ROT if k[1] in r.TYP else "#7c6420"}" stroke-width=".09"/>'
-    if k[1] in r.TYP: aus += f'<polygon points="{e((-b / 2 + .15, l / 2 - .8), (b / 2 - .15, l / 2 - .8), (b / 2 - .25, l / 2 - .2), (-b / 2 + .25, l / 2 - .2))}" fill="#50606b"/>'
+def fahrzeug(k, dicht=""):
+    """Fahrzeug oder Behälter in seinen Maßen; Drehleitern mit Leiter, Wechsellader mit offenem Rahmen."""
+    l, b = (r.TYP.get(k[1]) or r.ABROLL[k[1]])[:2]; w = math.radians(k[5]); c, s = math.cos(w), math.sin(w); o = lambda u, d: (k[2] + u * c + d * s, k[4] - u * s + d * c); e = lambda *q: " ".join(f"{n(x)},{n(y)}" for x, y in (o(*p) for p in q)); auto = k[1] in r.TYP
+    viereck = lambda u, v, d0, d1, f, m="": f'<polygon points="{e((-u, d0), (v, d0), (v, d1), (-u, d1))}" fill="{f}"{m}/>'
+    aus = viereck(b / 2, b / 2, -l / 2, l / 2, "#e8b9b2" if auto else "#d9c48f", f' stroke="{ROT if auto else "#7c6420"}" stroke-width=".09"{dicht}')
+    if k[1].startswith("WLF"): aus += viereck(b / 2 - .2, b / 2 - .2, -l / 2 + .2, l / 2 - 3.6, "#f6efe6") + viereck(.5, .5, -l / 2 + .2, l / 2 - 3.6, "#b9a9a0")
+    if k[1].startswith("DLK"): aus += "".join(linie([o(u, -l / 2 + .3), o(u, l / 2 - 1.1)], "#8d5a52", ".07") for u in (-.95, .95)) + "".join(linie([o(-.95, d), o(.95, d)], "#8d5a52", ".05") for d in (-l / 2 + .5 + .6 * i for i in range(int((l - 1.7) / .6) + 1)))
+    if auto and k[1] != "FwA-Notstrom": aus += viereck(b / 2 - .2, b / 2 - .2, l / 2 - .8, l / 2 - .25, "#50606b")
     return aus
+
+
+def fahrzeugnamen(g=.95, draussen=True):
+    """Namen auf den Fahrzeugen und Behältern, quer zur Halle."""
+    q = lambda t, l: min(g, l * .93 / (len(t) * .56)); aus = []
+    for x, t in zip(r.HAUPT_TORE, r.VORN): aus.append(text(x + .35, -1.2 - r.TYP[t][0] / 2, t, q(t, r.TYP[t][0]), dreh=-90, fett=True, hof=True))
+    for i, x in enumerate(r.HINTEN_TORE): aus += [text(x + .35, z - r.TYP[t][0] / 2, t, q(t, r.TYP[t][0]), dreh=-90, fett=True, hof=True) for t, z in ((r.HINTEN_VORN[i], -67.2), (r.HINTEN_REIHE2[i], -80.2))]
+    aus += [text(x + .3, z, t, min(.8, q(t, r.TYP[t][0])), dreh=-90, fett=True, hof=True) for t, x, z in r.draussen()]
+    return aus + [text(-58.35, z + .3, t, .85, fett=True, hof=True) for z, t in zip(r.AB_TORE, r.ABROLL)]
 
 
 # ---------------------------------------------------------------- Grundrisse
@@ -127,7 +140,7 @@ def grundriss(g, titel, feld):
     boden = lambda k: (k[3] >= 5) == bool(g) and k[3] < 11
     innen = lambda x, z: any(q["g"] == g and q["x0"] <= x <= q["x1"] and q["z0"] <= z <= q["z1"] for q in r.R)
     aus += [stellung(k, "#fffdf8", "#8d8171") for k in knoten(("Innen",)) if boden(k) and innen(k[2], k[4]) and not k[1].startswith("Mensch") and kiste(k[1])[1][0] + k[3] < y and kiste(k[1])[0][1] - kiste(k[1])[0][0] < 14]
-    if not g: aus += [fahrzeug(k) for k in knoten(("Fahrzeuge", "Werkstattwagen")) if k[1] in r.TYP or k[1].startswith("AB ")]
+    if not g: aus += [fahrzeug(k) for k in knoten(("Fahrzeuge",))]
     bild = schnittbild(("Bau", "Innen"), lambda p: p[1] - y, lambda p: (p[0], p[2]), lambda g_, f: "#7fa6b8" if f.startswith("glas") or f == "scheibe" else "#6b4a34" if f.startswith("holz") else DUNKEL, lambda k: k[0] == "Bau" and k[3] < y + 1, lambda g_, f: g_ == "Innen" and f not in ("innenwand", "putz"))
     def drin(w): z = [tuple(map(float, q.split())) for q in w[1:-1].split("L")]; return (not r.UETURM[0] - 1.3 < min(x for x, _ in z) < r.UETURM[1] + .3 or max(y for _, y in z) > -38 or min(y for _, y in z) < -52) if not g else ((min(x for x, _ in z) < 58 or max(y for _, y in z) - min(y for _, y in z) > 1) and min(x for x, _ in z) < 59.1 and max(x for x, _ in z) > -42 and max(y for _, y in z) > -20.5)
     aus += [pfad([w for w in bild.get(f, []) if drin(w)], f) for f in ("#7fa6b8", "#6b4a34", DUNKEL)]
@@ -142,11 +155,8 @@ def grundriss(g, titel, feld):
         elif q["name"] == "Abrollbehälter": aus.append(text(-52.2, -66.9, f"Abrollbehälter, {r.flaeche(q):.0f} m²", 1.15, fett=True, hof=True, anker="end"))
         else: aus.append(beschriftung(q))
     if not g:
-        for x, t in zip(r.HAUPT_TORE, r.VORN): aus.append(text(x + .35, -1.4 - r.TYP[t][0] / 2, t, .95, dreh=-90, fett=True, hof=True) + text(x, 1.6, str(r.HAUPT_TORE.index(x) + 1), 1.2, fett=True))
-        for i, x in enumerate(r.HINTEN_TORE):
-            for t, z in ((r.HINTEN_VORN[i], -67.4), (r.HINTEN_REIHE2[i], -80.4)): aus.append(text(x + .35, z - r.TYP[t][0] / 2, t, .95, dreh=-90, fett=True, hof=True))
-            aus.append(text(x, -64.2, str(21 + i), 1.2, fett=True))
-        for z, (t, _) in zip(r.AB_TORE, r.AB_ART): aus.append(text(-58.35, z + .3, t, .85, fett=True, hof=True))
+        aus += fahrzeugnamen() + [text(x, 1.6, str(1 + i), 1.2, fett=True) for i, x in enumerate(r.HAUPT_TORE)] + [text(x, -64.2, str(21 + i), 1.2, fett=True) for i, x in enumerate(r.HINTEN_TORE)]
+        aus += [linie([(-62 + i * 2.5, -82), (-62 + i * 2.5, -76.5)], "#8f9499", ".1") for i in range(4, 13)] + [text(-42, -75.6, "Kommandowagen und Fahrzeuge draußen", .9, fett=True, hof=True)]
         aus += [mass(r.LINKS[0], 29.6, r.RECHTS[1], 29.6, f"{r.RECHTS[1] - r.LINKS[0]:.0f} m", 1.5), mass(r.HAUPT[0], 26.6, r.HAUPT[1], 26.6, "Haupthaus 82 m", 1.3), mass(97, r.HAUPT[2], 97, 0, "19,2 m", 1.3), mass(97, r.HINTEN[3], 97, r.HAUPT[2], "Hof 46,8 m", 1.3), mass(97, r.HINTEN[2], 97, r.HINTEN[3], "28,9 m", 1.3), mass(r.ALARM[0], 26.6, r.ALARM[1], 26.6, "9 m", 1.1), text(-47, 3, "Ausfahrt", .9) .replace('x="-47"', 'x="-49.9"'), text(-44.1, 3, "Einfahrt", .9)]
     else: aus += [mass(r.HAUPT[0], 2.6, r.HAUPT[1], 2.6, "82 m", 1.2), mass(-42.4, r.HAUPT[2], -42.4, 0, "19,2 m", 1.2), text(0, 4.6, "Straßenseite", 1.1, "#5d554c"), text(0, -20.6, "Hofseite", 1.1, "#5d554c"), text(54.5, -5, "Schlauchturm", 1, fett=True), mass(r.ALARM[0], 2.6, r.ALARM[1], 2.6, "9 m", 1)] + [text(31.05, z, n_, .5, "#fff" if n_ == "schwarz" else DUNKEL, fett=True) for n_, _, _, za, zb in r.AUFZUG for z in ((za + zb) / 2 + .2,)]
     for gg, x, z, _ in r.ALARMGEBER: gg == g and aus.append(f'<circle cx="{n(x)}" cy="{n(z)}" r=".17" fill="{ROT}"/>')
@@ -189,12 +199,13 @@ def lageplan():
     aus += [f'<circle cx="{n(k[2])}" cy="{n(k[4])}" r="2.1" fill="#7ba05b" stroke="#577a3c" stroke-width=".15"/>' for k in knoten(("Bäume",)) if x0 + 2 < k[2] < x0 + b - 2] + [f'<circle cx="{n(x)}" cy="{n(z)}" r=".35" fill="#333"/>' for x, z in r.LEUCHTEN]
     aus += [stellung(k, "#aab4bd", "#5f6a73") for k in knoten(("Umgebung",)) if k[1].startswith("PKW") and x0 + 3 < k[2] < x0 + b - 3]
     # Fahrwege: geprüfte Linien aus pruefung.py
-    farben = (("DLK 23/12 aus Tor 29 zur Straße", "#b3261e"), ("DLK 23/12 vom Hof in Tor 10", "#1f5fa8"), ("DLK 23/12 in Werkstatt bei z -48.2", "#7a3f9d"), ("WLF mit AB-Wasser zur Straße", "#c56a00"), ("HLF 20 aus Tor 26 durch die zweite Ausfahrt", "#1b7f4b"), ("DLK 23/12 tanken (vordere Spur) und zurück ins Haupthaus", "#0f8f9a")); W = {w[0]: w for w in pruefung.loesungen([w for w in pruefung.wege() + pruefung.wege_neu() if w[0] in dict(farben)])}; leg = ("Ausrücken aus der hinteren Halle", "Einrücken ins Haupthaus von hinten", "In die Werkstatt", "Abrollbehälter abholen", "Zweite Ausfahrt", "Tanken")
+    farben = (("WLF-K aus Tor 27 zur Straße", "#b3261e"), ("DLK 23/12 Scania vom Hof in Tor 9", "#1f5fa8"), ("DLK 23/12 Scania in Werkstatt bei z -48.2", "#7a3f9d"), ("WLF Bad Orb mit AB-Wasser zur Straße", "#c56a00"), ("WLF Bad Orb aus Tor 26 durch die zweite Ausfahrt", "#1b7f4b"), ("HLF 20 VARUS tanken (vordere Spur) und zurück in Tor 7", "#0f8f9a")); W = {w[0]: w for w in pruefung.loesungen([w for w in pruefung.wege() + pruefung.wege_neu() if w[0] in dict(farben)])}; leg = ("Ausrücken aus der hinteren Halle", "Einrücken ins Haupthaus von hinten", "In die Werkstatt", "Abrollbehälter abholen", "Zweite Ausfahrt", "Tanken")
     for name, f in farben:
         l = [(x, z) for x, z, _ in pruefung.weg(W[name][2], pruefung.radius(W[name][1]))]; aus.append(linie(l, "#fff", "1.1", ' stroke-opacity=".7"') + linie(l, f, ".5", ' stroke-dasharray="1.8 .9"'))
         for j in (len(l) * 2 // 5, len(l) - 2): (ax, az), (bx, bz) = l[j], l[j + 1]; w = math.degrees(math.atan2(bz - az, bx - ax)); aus.append(f'<polygon points="1.3,0 -.9,-1 -.9,1" fill="{f}" transform="translate({n(ax)} {n(az)}) rotate({n(w)})"/>')
+    aus += [f'<g opacity=".86">'] + [fahrzeug(k, ' stroke-dasharray=".5 .3"' if k[4] > -66 or abs(k[2]) < 27 else "") for k in knoten(("Fahrzeuge",))] + ["</g>"] + fahrzeugnamen(1.0)
     T = lambda x, z, t, u="", dreh=0, g=2.3: aus.append(text(x, z, t, g, fett=True, hof=True, dreh=dreh) + (text(x if not dreh else x + g * .95, z + g * .95 if not dreh else z, u, g * .7, hof=True, dreh=dreh) if u else ""))
-    T(0, -9.5, "Haupthaus", "12 Fahrzeuge, oben Büros, Schulung und Werkstätten"); T(0, -80, "Hintere Halle", "20 Stellplätze, je zwei hintereinander"); T(-59, -34, "Halle für 10 Abrollbehälter", "vorn Heizung und Notstrom", -90, 2.0); T(66, -34, "Werkstatt, Waschhalle, Lager", "vorn die Schlauchpflege", -90, 2.0); T(5, -44.5, "Übungshof"); T(56.6, 3.4, "Schlauchturm", "42 m hoch", g=1.5); T(44.6, 3.4, "Alarmflügel", "Freiwillige", g=1.5); T(36.7, -39.3, "Übungsturm", g=1.5); T(84, -24, "Alarmparkplatz", "63 Stellplätze mit der Reihe vorn", -90, 2.0); T(-47, 3.2, "Hofeinfahrt", "links hinaus, rechts hinein", g=1.5); T(0, 8, "Vorplatz", "14 m tief", g=1.8); T(0, 27.5, "Straße", g=1.8); T(40, -62.6, "Tankstelle", g=1.6); T(79, -83, "Übungshaus", "Atemschutz", g=1.8); T(14.3, -53.4, "Brandcontainer", g=1.3); T(67, -69.7, "Müllplatz", g=1.3); T(-57, -70.6, "Zweite Ausfahrt", g=1.5); T(-73.5, -34, "Seitenstraße", "", -90, 1.8); T(-47, -79, "Parkplätze", g=1.6); T(47, -79, "Parkplätze", g=1.6)
+    T(0, -15.6, "Haupthaus", "12 Fahrzeuge, oben Büros, Schulung und Werkstätten", g=2.0); T(0, -97.6, "Hintere Halle", "20 Fahrzeuge, je zwei hintereinander", g=1.9); T(-66.3, -34, "Halle für 10 Abrollbehälter", "vorn Heizung und Notstrom", -90, 1.7); T(66, -34, "Werkstatt, Waschhalle, Lager", "vorn die Schlauchpflege", -90, 2.0); T(5, -44.5, "Übungshof"); T(56.6, 3.4, "Schlauchturm", "42 m hoch", g=1.5); T(44.6, 3.4, "Alarmflügel", "Freiwillige", g=1.5); T(36.7, -39.3, "Übungsturm", g=1.5); T(84, -24, "Alarmparkplatz", "63 Stellplätze mit der Reihe vorn", -90, 2.0); T(-47, 3.2, "Hofeinfahrt", "links hinaus, rechts hinein", g=1.5); T(0, 8, "Vorplatz", "14 m tief", g=1.8); T(0, 27.5, "Straße", g=1.8); T(40, -62.6, "Tankstelle", g=1.6); T(79, -83, "Übungshaus", "Atemschutz", g=1.8); T(14.3, -53.4, "Brandcontainer", g=1.3); T(67, -69.7, "Müllplatz", g=1.3); T(-57, -70.6, "Zweite Ausfahrt", g=1.5); T(-73.5, -34, "Seitenstraße", "", -90, 1.8); T(-47, -74.3, "Kommandowagen und Fahrzeuge draußen", g=1.2); T(-47, -91.4, "Parkplätze", g=1.6); T(47, -79, "Parkplätze", g=1.6)
     aus += [mass(r.LINKS[0], -103.5, r.RECHTS[1], -103.5, "138 m", 1.8), mass(r.GRUND[0], -107.5, r.GRUND[1], -107.5, "Grundstück 159,5 m", 1.8), mass(99, 0, 99, r.HAUPT[2], "19,2 m", 1.6), mass(99, r.HAUPT[2], 99, r.HINTEN[3], "46,8 m", 1.6), mass(99, r.HINTEN[3], 99, r.HINTEN[2], "28,9 m", 1.6)]
     aus.append(text(-64, y0 + 4, "Feuerwache, Lageplan", 3.4, anker="start", fett=True))
     for i, ((_, f), t) in enumerate(zip(farben, leg)): y = 36 - 0; x = x0 + 2 + i % 6 * 31.5; aus.append(linie([(x, y - .55), (x + 5, y - .55)], f, ".6", ' stroke-dasharray="1.8 .9"') + text(x + 6, y, t, 1.45, anker="start"))
@@ -204,7 +215,7 @@ def lageplan():
 
 # ---------------------------------------------------------------- Schnitte
 def schnitt():
-    farbe = lambda g, f: ROT if g in ("Fahrzeuge", "Werkstattwagen") else "#7fa6b8" if f.startswith("glas") else "#5f9c84" if f.startswith("kupfer") else "#56606e" if f == "schiefer" else "#c9a878" if f.startswith("holz") or f in ("parkett", "sofa") else "#d8cfa8" if f == "schlauch" else "#a0553f" if f.startswith("backstein") else DUNKEL
+    farbe = lambda g, f: ROT if g == "Fahrzeuge" else "#7fa6b8" if f.startswith("glas") else "#5f9c84" if f.startswith("kupfer") else "#56606e" if f == "schiefer" else "#c9a878" if f.startswith("holz") or f in ("parkett", "sofa") else "#d8cfa8" if f == "schlauch" else "#a0553f" if f.startswith("backstein") else DUNKEL
     def eins(x, dx, von, bis, gr, nur=None):
         b = schnittbild(gr, lambda p: p[0] - x, lambda p: (p[2] + dx, -p[1]), farbe, lambda k: abs(k[2] - x) < 14 and von - 8 < k[4] < bis + 8, lambda g, f: f == "licht" or (nur and f != nur)); return [pfad(w, f).replace("/>", ' stroke="#a8934e" stroke-width=".09"/>' if f == "#d8cfa8" else "/>") for f, w in sorted(b.items(), key=lambda q: q[0] == DUNKEL)]
     G = ("Bau", "Dach", "Innen", "Fahrzeuge"); dx = 58; x0, y0, b, h = -103, -49, 205, 60

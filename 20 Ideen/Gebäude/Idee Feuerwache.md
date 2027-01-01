@@ -27,12 +27,14 @@ Was jetzt noch fehlt sind in der Fahrzeughalle und im Obergeschoss im Flur und i
 
 „Wir nehmen Punkt 1-4, die eigene Tankstelle auch (da wird immer getankt) die ATG Strecke und Solar auch. Den Container auch.“ (Simon, 01.01.2027. Punkt 1 bis 4 waren: Ampel an der Straße, Tore in der Hofeinfahrt und am Alarmparkplatz, zweite Ausfahrt aus dem Hof, Müllplatz mit Ölabscheider und Ladesäulen.)
 
+„Lass uns direkt die Fahrzeuge einplanen in Lageplan und Grundriss und dem Modell. Es dürfte jeder Platz belegt sein. Bei den Abrollbehältern müssen wir entscheiden welche 10 wir nehmen. In die Haupthalle kommen von rechts nach links: 1. ELW1 Schäfer 2. HLF20 WISS 3. PTLF4000 4. DLK23/12 (Scania Fahrgestell) 5. ELW1 (WAS) 6. HLF20 VARUS 7. DLK (Atego) 8. RW-K 9. TLF20/40 10. LF10 Ziegler 11. RW-L 12. LF10 KatS. In der ersten Reihe der zweiten Halle stehen: 1. GW-L2 Ziegler 2. GW-Taucher 3. ELW2 4. WLF-K 5. WLF (Bad Orb) 6. GW-G 7. GW-Hygiene 8. MLF Ziegler 9. KLEF 10. TLF4000 Schmitz. Die KdoW stehen draußen auf den Parkplätzen bzw. ein paar nachher auch wo anders.“ (Simon, 01.01.2027, mit einem Archiv von Datenblättern)
+
 ## Stand
-Zweite Runde vom 01.01.2027: Alarmflügel, Übungsturm, vier Rutschstangen, reichere Fassaden. Dritte Runde vom selben Tag: Bildschirme, Lautsprecher, Alarmlampen und Sirene. Vierte Runde: Ampeln, Falttore, zweite Ausfahrt, Tankstelle, Atemschutz-Übungshaus, Brandübungscontainer, Solarmodule, Müllplatz, Abscheider und Ladesäulen. Am Ende kommt die Wache in die Stadt am Bergsee, siehe [[Große Gebäude Karte Bergsee]]; gebaut wird sie vorerst hier.
+Zweite Runde vom 01.01.2027: Alarmflügel, Übungsturm, vier Rutschstangen, reichere Fassaden. Dritte Runde vom selben Tag: Bildschirme, Lautsprecher, Alarmlampen und Sirene. Vierte Runde: Ampeln, Falttore, zweite Ausfahrt, Tankstelle, Atemschutz-Übungshaus, Brandübungscontainer, Solarmodule, Müllplatz, Abscheider und Ladesäulen. Fünfte Runde: Simons Fuhrpark nach seinen Datenblättern, jedes Fahrzeug einzeln gebaut, dazu ein Vorschlag für die zehn Abrollbehälter. Am Ende kommt die Wache in die Stadt am Bergsee, siehe [[Große Gebäude Karte Bergsee]]; gebaut wird sie vorerst hier.
 
 Fest ist, was oben in Simons Worten steht. Alles darunter ist ein Entwurf von Claude, den Simon noch nicht bestätigt hat. „Links“ und „rechts“ sind von der Straße aus gelesen.
 
-3D-Ansicht: [Feuerwache in 3D](https://claude.ai/artifact/4poVwFFXkqqf8LmGxDa9BE) (privat, nur mit Simons Konto). Dort wählt man 41 Blickpunkte, schneidet Obergeschoss, Erdgeschoss und Turm auf und schaltet Tore, Nacht, Alarm und Raumnamen um.
+3D-Ansicht: [Feuerwache in 3D](https://claude.ai/artifact/4poVwFFXkqqf8LmGxDa9BE) (privat, nur mit Simons Konto). Dort wählt man 46 Blickpunkte, schneidet Obergeschoss, Erdgeschoss und Turm auf und schaltet Tore, Nacht, Alarm sowie die Namen von Räumen und Fahrzeugen um.
 
 ![[Feuerwache Lageplan.svg]]
 
@@ -64,7 +66,7 @@ Die Gebäude sind zusammen 138 m breit und 95 m tief. Das Grundstück misst mit 
 ## Betrieb *(Entwurf)*
 - **Tags:** Von 8 bis 18 Uhr sind 20 Hauptamtliche da, ohne Schichten. Es gibt deshalb Büros, Werkstätten und Spinde, aber keine 23 Betten mehr. Geblieben sind vier Ruheräume, ein Bereitschaftsraum und ein Lager für Feldbetten, für Unwetterlagen und lange Einsätze.
 - **Nachts:** Alarmiert wird von außerhalb, die Wachzentrale ist dann nicht besetzt. Die Freiwilligen parken rechts, gehen ebenerdig durch den Alarmeingang in die Umkleide und kommen hinter den Fahrzeugen in die Halle. Der Weg kreuzt keine Ausfahrt und keinen Schwarzbereich. Je nach Parkplatz sind es 35 bis 123 m.
-- **Umkleiden:** 65 Doppelspinde für Herren, 18 für Damen. Auf den zwölf vorderen Fahrzeugen sind 63 Sitze. Zieht man die 20 Hauptamtlichen ab, bleiben 63 Spinde für Freiwillige, also einer je Sitz. Dass die Tagbesatzung dieselben Umkleiden nutzt, ist eine Annahme von Claude.
+- **Umkleiden:** 65 Doppelspinde für Herren, 18 für Damen. Auf den zwölf vorderen Fahrzeugen sind 59 Sitze. Zieht man die 20 Hauptamtlichen ab, bleiben 63 Spinde für Freiwillige, also mindestens einer je Sitz. Dass die Tagbesatzung dieselben Umkleiden nutzt, ist eine Annahme von Claude.
 - **Schwarz-Weiß-Trennung:** Halle, Schwarzbereich mit Hand- und Stiefelwäsche und Wäscheabwurf, Dusche, Umkleide, für Herren und Damen getrennt. An der Dusche führt kein Weg vorbei. Auch der Atemschutz hat eine schwarze Annahme und eine weiße Ausgabe mit je eigenem Aufzug.
 - **Rutschstangen:** vier Stück, jede in einem eigenen Schacht mit Tür und weicher Matte, gelandet wird hinter den Fahrzeugen.
 
@@ -89,12 +91,14 @@ Besetzung am Tag, zusammen 20, von Simon am 01.01.2027 bestätigt:
 
 | Platz | Leute |
 |---|---|
-| ELW 1 | 2 |
-| erstes HLF 20 | 6 |
-| DLK 23/12 | 2 |
-| zweites HLF 20 | 6 |
-| TLF 4000 | 2 |
+| ELW 1 (Schäfer) | 2 |
+| erstes HLF 20 (WISS) | 6 |
+| DLK 23/12 (Scania) | 2 |
+| zweites HLF 20 (VARUS) | 6 |
+| PTLF 4000 | 2 |
 | Wachzentrale | 2 |
+
+Die Zahlen sind von Simon bestätigt, die Zuordnung zu den einzelnen Fahrzeugen ist ein Vorschlag. Sie passt zu den Sitzen: Das HLF 20 von WISS hat genau sechs, die DLK auf Scania und das PTLF 4000 haben je zwei.
 
 ## Stil *(Entwurf)*
 - **Sockel:** heller Kalkstein mit tiefen Fugen, die Tore als Rundbogenreihe mit Löwenköpfen als Schlusssteinen.
@@ -113,42 +117,114 @@ Besetzung am Tag, zusammen 20, von Simon am 01.01.2027 bestätigt:
 | Werkstätten (rechts) | Atemschutz: schwarze Annahme, Waschen, Prüfen, Lagern, Kompressor; Funkwerkstatt |
 | Alarmflügel | Seminarraum, Geräteprüfung, Florianstube; Tür in den Schlauchturm |
 
-## Fahrzeuge *(Entwurf)*
-Die Längen, Breiten und Höhen sind Richtwerte nach den deutschen Normen, beim Wechsellader die Maße eines hessischen Fahrzeugs. Welche Fahrzeuge wo stehen, ist ein Vorschlag.
+## Fahrzeuge
+Die Plätze im Haupthaus und in der ersten Reihe der hinteren Halle hat Simon festgelegt. Gezählt ist von rechts nach links, von der Straße gesehen; für die hintere Halle ist diese Richtung angenommen. Aussehen und Ausstattung folgen den Fotos und Datenblättern aus seinem Archiv.
 
-| Fahrzeug | Maß (L × B × H) | Haupthaus | Hintere Halle |
-|---|---|---|---|
-| HLF 20 | 8,6 × 2,5 × 3,3 m | 3 | 2 |
-| LF 20 | 8,6 × 2,5 × 3,3 m | 1 | 4 |
-| DLK 23/12 | 11,0 × 2,5 × 3,3 m | 2 | 1 |
-| TLF 4000 | 8,0 × 2,5 × 3,3 m | 1 | 2 |
-| RW | 8,6 × 2,55 × 3,3 m | 1 | 1 |
-| GW-L2 | 8,3 × 2,55 × 3,3 m | 1 | 3 |
-| ELW 1 | 6,0 × 2,1 × 3,1 m | 2 | 0 |
-| ELW 2 | 10,0 × 2,55 × 3,5 m | 0 | 1 |
-| WLF (Wechsellader) | 8,75 × 2,55 × 3,62 m | 1 | 4 |
-| KdoW | 5,25 × 2,0 × 2,2 m | 0 | 2 |
+„Datenblatt“ heißt: Länge, Breite und Höhe stehen dort. „Vergleich“ heißt: Das Datenblatt nennt kein vollständiges Maß, der Wert stammt von einem gleichen Fahrgestell oder einem sehr ähnlichen Fahrzeug. „Angenommen“ heißt: geschätzt, zum Teil aus dem Foto gemessen.
 
-Jeder Stellplatz misst 4,5 × 12,5 m, die Tore 4,0 × 4,5 m. Das ist Größe 3 nach DIN 14092-1 mit etwas breiteren Toren. Ein Abrollbehälter ist mit 6,9 × 2,55 × 2,5 m gerechnet.
+**Haupthaus**
+
+| Tor | Fahrzeug | L × B × H | Sitze | Maße aus |
+|---|---|---|---|---|
+| 12 | ELW 1 Schäfer | 5,99 × 2,04 × 2,8 m | 4 | Vergleich |
+| 11 | HLF 20 WISS | 9,23 × 2,5 × 3,3 m | 6 | Datenblatt |
+| 10 | PTLF 4000 | 8 × 2,55 × 3,5 m | 2 | Vergleich |
+| 9 | DLK 23/12 Scania | 10,3 × 2,5 × 3,2 m | 2 | Datenblatt |
+| 8 | ELW 1 WAS | 7,62 × 2,24 × 3,08 m | 4 | Vergleich |
+| 7 | HLF 20 VARUS | 8,6 × 2,35 × 3,3 m | 8 | Datenblatt |
+| 6 | DLK 23/12 Atego | 10,05 × 2,5 × 3,3 m | 3 | Datenblatt |
+| 5 | RW-K | 7,9 × 2,55 × 3,3 m | 3 | angenommen |
+| 4 | TLF 20/40 | 8 × 2,5 × 3,3 m | 3 | Vergleich |
+| 3 | LF 10 Ziegler | 7,3 × 2,5 × 3,3 m | 9 | Vergleich |
+| 2 | RW-L | 8,8 × 2,55 × 3,4 m | 6 | Datenblatt |
+| 1 | LF 20 KatS | 8,6 × 2,5 × 3,3 m | 9 | Datenblatt |
+
+**Hintere Halle, erste Reihe**
+
+| Tor | Fahrzeug | L × B × H | Sitze | Maße aus |
+|---|---|---|---|---|
+| 30 | GW-L2 Ziegler | 8,4 × 2,55 × 3,3 m | 6 | Vergleich |
+| 29 | GW-Taucher | 8,5 × 2,55 × 3,5 m | 6 | angenommen |
+| 28 | ELW 2 | 9 × 2,55 × 3,5 m | 3 | angenommen |
+| 27 | WLF-K | 9,7 × 2,55 × 3,9 m | 3 | Datenblatt |
+| 26 | WLF Bad Orb | 9,21 × 2,5 × 3,37 m | 3 | Vergleich |
+| 25 | GW-G | 8,6 × 2,5 × 3,3 m | 3 | Datenblatt |
+| 24 | GW-Hygiene | 7,3 × 2,3 × 3,1 m | 4 | Datenblatt |
+| 23 | MLF Ziegler | 6,5 × 2,35 × 2,9 m | 6 | Datenblatt |
+| 22 | KLEF | 6,32 × 2,17 × 2,95 m | 2 | Datenblatt |
+| 21 | TLF 4000 Schmitz | 8 × 2,5 × 3,3 m | 3 | Datenblatt |
+
+**Hintere Halle, zweite Reihe** *(Vorschlag)*: Hinter jedem Fahrzeug steht eins mit verwandter Aufgabe.
+
+| Tor | Fahrzeug | L × B × H | Sitze | Maße aus |
+|---|---|---|---|---|
+| 30 | GW-HFS | 8,4 × 2,55 × 3,3 m | 3 | Vergleich |
+| 29 | GW-Höhenrettung | 8,02 × 2,4 × 3,3 m | 6 | Datenblatt |
+| 28 | GW-IuK | 10,59 × 2,55 × 3,8 m | 3 | Datenblatt |
+| 27 | GW-L Unimog | 7 × 2,5 × 3,3 m | 3 | Vergleich |
+| 26 | WLF Arocs | 9,2 × 2,55 × 3,5 m | 2 | Vergleich |
+| 25 | GW-Mess | 7,82 × 2,55 × 3,3 m | 2 | Datenblatt |
+| 24 | CBRN-Erkunder | 5,93 × 2,02 × 2,75 m | 4 | Vergleich |
+| 23 | GW-Drohne | 6,9 × 2,24 × 2,95 m | 4 | Vergleich |
+| 22 | GW-T Unimog | 7 × 2,5 × 3,3 m | 3 | Vergleich |
+| 21 | TLF 3000 Unimog | 7,15 × 2,55 × 3,2 m | 2 | Vergleich |
+
+**Draußen, auf dem Parkplatz links der hinteren Halle** *(Vorschlag)*: Im Archiv sind drei Transporter und ein Anhänger mehr, als die Halle fasst. Sie stehen neben den Kommandowagen; die beiden elektrischen KdoW haben eine Ladesäule.
+
+| Platz | Fahrzeug | L × B × H | Sitze | Maße aus |
+|---|---|---|---|---|
+| 1 | KdoW Explorer | 4,47 × 1,87 × 1,75 m | 5 | Vergleich |
+| 2 | KdoW ID.3 | 4,26 × 1,81 × 1,7 m | 5 | Vergleich |
+| 3 | KdoW Ranger | 5,37 × 1,92 × 2,05 m | 5 | Vergleich |
+| 4 | KdoW Grenadier | 4,9 × 1,93 × 2,15 m | 5 | Datenblatt |
+| 5 | MZF | 5,99 × 2,04 × 2,8 m | 6 | Vergleich |
+| 6 | ELW 1 Gelände | 5,99 × 2,04 × 2,6 m | 4 | Vergleich |
+| 7 | ELW UG-ÖEL | 7,37 × 2,02 × 2,98 m | 4 | Vergleich |
+| 8 | FwA-Notstrom | 4,4 × 1,9 × 2,4 m | – | angenommen |
+
+- **LF 10 KatS:** In der Liste steht „LF10 KatS“, im Archiv liegt nur ein Datenblatt für ein LF 20 KatS von Ziegler. Gebaut ist das LF 20 KatS. Seine Tabelle nennt 7,3 m Länge, die Zeichnung mit Schlauchhaspel rund 8,6 m; gerechnet ist mit 8,6 m.
+- **GW-Taucher:** Das ist das Datenblatt „GW-Wasserrettung“ von Feig.
+- **KdoW Grenadier:** Die Breite ist ohne Spiegel gerechnet, das Datenblatt nennt 2,146 m.
+- **Nicht eingeplant:** die beiden Boote HLB 1600 und FLB aus dem Archiv. Sie gehören eher an einen Steg am Bergsee.
+- Jeder Stellplatz misst 4,5 × 12,5 m, die Tore 4,0 × 4,5 m. Das ist Größe 3 nach DIN 14092-1 mit etwas breiteren Toren.
+
+## Abrollbehälter *(Vorschlag)*
+Die zehn sind so gewählt, dass sie nichts doppeln, was schon als Fahrzeug da ist: Gefahrgut (GW-G), Hygiene (GW-Hygiene), Schlauch und Hochleistungspumpe (GW-HFS) und Einsatzleitung (ELW 2, GW-IuK) brauchen keinen eigenen Behälter. Reihenfolge von vorn nach hinten in der linken Halle:
+
+| Behälter | Wofür | Warum hier |
+|---|---|---|
+| AB-Mulde | Sand, Schutt, belastetes Material | steht im Datenblatt des WLF Bad Orb |
+| AB-Hochwasser | Dämme, Pumpen, Sandsackfüller | See und Fluss |
+| AB-Dekon | Dekontamination von Einsatzkräften | ergänzt GW-G, GW-Mess und CBRN-Erkunder |
+| AB-Atemschutz | Geräte und Flaschen für lange Einsätze | Werkstatt dafür ist im Haus |
+| AB-MANV | Behandlungsplatz für 50 Verletzte | Bahnhof, Stadien, Seeschiffe |
+| AB-Kran/Rüst | Arbeitskorb, Greifer, Traversen | gehört zum WLF-K |
+| AB-Lüfter | Großlüfter und Löschroboter | Tunnel unter der Uferstraße, Tiefgaragen |
+| AB-Waldbrand | Faltbehälter, Tragkraftspritze, Löschsäcke für Hubschrauber | Berghänge ohne Hydranten |
+| AB-Schaum | Schaummittel, CO₂, Pulver, Metallbrandlöscher | Gewerbe im Westen |
+| AB-Wasser | 10.000 l | steht im Datenblatt des WLF Bad Orb |
+
+Gut tauschen ließe sich gegen AB-Boot, AB-Strom, AB-Betreuung, AB-Bau/Unwetter oder AB-Pritsche. Für die zehn Behälter gibt es drei Wechsellader.
 
 ## Nachgerechnet
 `python3 feuerwache.py --pruefen` prüft Stellplätze, Tore, Räume, Türen und den Turm und fährt jede Fahrt über den Hof Stück für Stück ab. Ergebnis am 01.01.2027: 0 Fehler.
 
 - Umkleiden: 1,7 m² je Spind bei den Herren, 2,4 m² bei den Damen; empfohlen sind 1,2 m².
 - Alarmweg: ohne Stufe, schmalste Tür 1,4 m, Flure über 1,8 m breit.
-- Alarmparkplatz: 63 Stellplätze für 63 Sitze.
+- Alarmparkplatz: 63 Stellplätze für 59 Sitze.
 - Zweite Ausfahrt: Alle 20 Fahrzeuge der hinteren Halle kommen auch dort ohne Rangieren hinaus.
-- Tanken: DLK, ELW 2, WLF, HLF und TLF kommen auf beiden Spuren an die Zapfsäule und ohne Rangieren zurück ins Haupthaus.
+- Tanken: Alle 12 Fahrzeuge des Haupthauses kommen auf beiden Spuren an die Zapfsäule und ohne Rangieren zurück in ihr eigenes Tor.
 - Übungshaus: Übungsraum 82 m² (nötig 70), Zielraum 28 m² (nötig 20), Strecke 56 m (üblich 35 bis 80 m).
 - Solar: 165 kWp, bei 850 kWh je kWp rund 140 MWh im Jahr. Die Module sind mit je 440 W angenommen.
 - Ladepunkte: 12. Bei 112 Pkw-Stellplätzen brauchen 38 Leerrohre.
 - Alarmierung: 108 Lautsprecher mit Blitzleuchte in den Räumen, 15 Hornlautsprecher in den Hallen. In der Haupthalle ist der nächste höchstens 14 m entfernt.
 - Bildschirme: Unterkante in den Fluren 2,16 m, in der Halle 4,41 m und neben den Fahrspuren.
 - Übungsturm: 23 m² je Ebene neben der Treppe, nötig sind 3,5 m². Auch die oberste Brüstung liegt noch in Reichweite der DLK 23/12.
-- Alle 20 Fahrzeuge der hinteren Halle kommen ohne Rangieren zur Straße, auch die Drehleiter.
+- Alle 20 Fahrzeuge der hinteren Halle kommen ohne Rangieren zur Straße, auch der 10,59 m lange GW-IuK.
+- Jedes der 40 Fahrzeuge steht genau einmal, und die Modelle stimmen in Länge und Breite mit der Tabelle überein.
 - Alle 12 Fahrzeuge des Haupthauses können von hinten einfahren und stehen dann gleich richtig.
-- Waschhalle und Werkstatt sind auch mit der 11 m langen Drehleiter zu erreichen.
-- Alle 10 Behälter lassen sich abholen. An den drei vordersten Toren muss der Wechsellader dafür im Hof wenden und übers freie Pflaster eine Schleife fahren. Dort stehen deshalb Pritsche, Mulde und Logistik.
+- Waschhalle und Werkstatt sind auch mit der 10,3 m langen Drehleiter zu erreichen.
+- Alle 10 Behälter lassen sich abholen. An den drei vordersten Toren muss der Wechsellader dafür im Hof wenden und übers freie Pflaster eine Schleife fahren. Dort stehen deshalb Mulde, Hochwasser und Dekon.
 
 ## Was deutsche Wachen brauchen
 Recherche vom 01.01.2027. Ein eigenes Gesetz nur für Feuerwehrhäuser ist dabei nicht aufgetaucht; die Regeln kommen aus mehreren Richtungen.
@@ -202,11 +278,11 @@ Alle diese Räume sind im Entwurf enthalten.
 - Freiwillige brauchen vom Alarm bis zur Ausfahrt länger als eine Wachbesatzung. Hessen rechnet mit 5 Minuten. Eine Messung in 15 Gemeinden (2021) ergab im Mittel 6 Minuten, in der Arbeitszeit 7.
 
 ## Grenzen
-- In der hinteren Halle versperrt die vordere Reihe der hinteren den Weg. Hinten gehören Reservefahrzeuge hin.
+- In der hinteren Halle versperrt die vordere Reihe der hinteren den Weg. Hinten gehören Fahrzeuge hin, die selten als erste gebraucht werden; der TLF 3000 und der CBRN-Erkunder könnten eilig sein.
 - Die zweite Ausfahrt braucht eine Straße auf der linken Seite. In der Stadt ist das die B 5, ein Boulevard ohne Autos; die Feuerwehr müsste dort fahren dürfen.
 - Zwischen Brandcontainer und Tankstellendach liegen rund 13 m. Ob das reicht, müssten Brandschutz und Behörde klären.
 - Die Tanks, die Lüftung des Übungshauses und die Entwässerung sind nur angedeutet, nicht bemessen.
-- Gerechnet ist mit einem äußeren Kurvenradius von 10,5 m (DIN 14090), bei Wagen bis 6,5 m Länge mit 7,5 m. Radstände und Überhänge sind übliche Werte, keine Herstellerangaben. Für die Drehleiter fand sich kein belegter Wendekreis.
+- Gerechnet ist mit einem äußeren Kurvenradius von 10,5 m (DIN 14090), bei Wagen bis 6,5 m Länge mit 7,5 m. Radstände stehen für etwa die Hälfte der Fahrzeuge im Datenblatt, der Rest und fast alle Überhänge sind vergleichbare Werte. Für die Drehleiter fand sich kein belegter Wendekreis.
 - Tragwerk, Brandschutz, Schallschutz und Kosten sind nicht gerechnet.
 - Die DIN-Normen sind kostenpflichtig und wurden nicht selbst gelesen. Ihre Werte stammen aus den verlinkten Schriften von Unfallversicherung, Ländern und Herstellern.
 - Vom hintersten Parkplatz sind es 123 m bis zu den Fahrzeugen. Wer spät kommt, läuft weit.
@@ -240,6 +316,7 @@ Alle diese Räume sind im Entwurf enthalten.
 - Stellplätze, Tore, Vorplatz, Umkleiden, Übungshof: [DGUV zu DIN 14092-1](https://publikationen.dguv.de/widgets/pdf/download/article/1262), [Musterfeuerwehrhaus Hessen](https://innen.hessen.de/sites/innen.hessen.de/files/2026-01/handlungsempfehlung_musterfeuerwehrhaus_hessen_112025.pdf)
 - Fahrzeuge: [Landesfeuerwehrschule Hessen](https://hlfs.hessen.de/sites/hlfs.hessen.de/files/2023-11/bgm-sem_lernu_feuerwehrfahrzeugkonzeption_des_din-fnfw_01.00.00_0.pdf)
 - Wechsellader: [Begleitheft WLF 26/6900](https://hmdis.hessen.de/sites/innen.hessen.de/files/2022-12/begleitheft_wlf_26.6900_land_2022.pdf); Abrollbehälter: [Ziegler](https://www.ziegler.de/mediadatabase/products/containers-brochures/ziegler-abrollbehalter-deutsch.pdf/download) (Höhe angenommen)
+- Fuhrpark: Datenblätter aus Simons Archiv (nicht im Vault). Vergleichsmaße: [VW Crafter](https://www.vw-nutzfahrzeuge.at), [ELW-1-Koffer GSF](https://www.gsf-twist.de/elw-1-koffer), [WLF-K Hattersheim](https://www.feuerwehr-hattersheim.de), [GW-L2 Ziegler](https://www.ziegler.de), [LF 10 Himbergen](https://www.feuerwehr-himbergen.de), [PTLF Lentner](https://www.lentner-gmbh.de), [GW-T Neckarsulm](https://www.feuerwehr-neckarsulm.de)
 - Kurven: [Flächen für die Feuerwehr nach DIN 14090](https://haiming.de/fileadmin/user_upload/Flaechen_fuer_die_Feuerwehr_auf_Grundstuecken.pdf)
 
 ## Modell und Skript
@@ -248,12 +325,13 @@ Alles liegt in `20 Ideen/Gebäude/Feuerwache Modell/` und braucht nur Python 3, 
 | Datei | Zweck |
 |---|---|
 | `feuerwache.py` | baut alles neu: Modell, Pläne und 3D-Ansicht |
-| `raeume.py` | alle Maße, Räume, Türen und die Belegung; hier ändert man den Entwurf |
+| `raeume.py` | alle Maße, Räume, Türen, die Fahrzeugtabelle und die Belegung; hier ändert man den Entwurf |
 | `bauteile.py`, `schmuck.py` | Wände, Bögen und Dächer; Girlanden, Löwen, Figuren |
 | `anbau.py` | Alarmflügel, Übungsturm, Rutschstangen, Alarmparkplatz |
 | `hof.py` | Falttore, Ampeln, Tankstelle, Übungshaus, Brandcontainer, Solar, Müllplatz |
 | `alarm.py` | Bildschirme, Lautsprecher, Alarmlampen, Sirene |
-| `einrichtung.py` | Fahrzeuge, Behälter und Möbel |
+| `fahrzeuge.py` | die 40 Fahrzeuge und zehn Abrollbehälter, jedes einzeln |
+| `einrichtung.py` | Möbel, Menschen, Bäume, Autos der Mannschaft |
 | `plaene.py` | Lageplan, Grundrisse und Schnitte, aus dem 3D-Modell geschnitten |
 | `pruefung.py` | rechnet Stellplätze, Räume und Fahrwege nach |
 | `Feuerwache.glb` | das 3D-Modell für andere Programme |
@@ -261,5 +339,7 @@ Alles liegt in `20 Ideen/Gebäude/Feuerwache Modell/` und braucht nur Python 3, 
 Die fertige Ansicht `Feuerwache_3D.html` entsteht beim Lauf und wird nicht mit abgelegt.
 
 ## Offene Fragen
+- Passen die zehn Abrollbehälter und die zweite Reihe der hinteren Halle?
+- LF 10 KatS oder LF 20 KatS?
 - Wie viele Freiwillige hat die Wehr? Gerechnet ist mit 63 Spinden für sie.
 - Wie heißt sie, und welche Nummer oder welches Wappen kommt in die Kartusche? Im Entwurf steht nur „Feuerwache“ mit gekreuzten Äxten.

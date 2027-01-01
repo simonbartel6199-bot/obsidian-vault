@@ -5,12 +5,12 @@ Dieses Skript ist die Quelle der Wache. Es braucht nur Python 3, keine Pakete.
     python3 feuerwache.py            baut Feuerwache.glb, die Pläne und Feuerwache_3D.html
     python3 feuerwache.py --pruefen  rechnet Stellplätze, Räume, Türen, Alarmwege, Fahrwege und Türme nach
 
-raeume.py: Maße, Räume, Türen, Fahrzeuge. bauteile.py: Wände, Bögen, Dächer. schmuck.py: Girlanden, Löwen, Figuren. anbau.py: Alarmflügel, Übungsturm, Rutschstangen, Alarmparkplatz. hof.py: Falttore, Ampeln, Tankstelle, Übungshaus, Brandcontainer, Solar, Müllplatz. alarm.py: Bildschirme, Lautsprecher, Alarmlampen, Sirene. einrichtung.py: Fahrzeuge und Möbel. plaene.py: Lageplan, Grundrisse, Schnitt. pruefung.py: Nachrechnen.
+raeume.py: Maße, Räume, Türen, Fahrzeuge. bauteile.py: Wände, Bögen, Dächer. schmuck.py: Girlanden, Löwen, Figuren. anbau.py: Alarmflügel, Übungsturm, Rutschstangen, Alarmparkplatz. hof.py: Falttore, Ampeln, Tankstelle, Übungshaus, Brandcontainer, Solar, Müllplatz. alarm.py: Bildschirme, Lautsprecher, Alarmlampen, Sirene. fahrzeuge.py: alle Einsatzfahrzeuge und Abrollbehälter. einrichtung.py: Möbel, Menschen, Bäume. plaene.py: Lageplan, Grundrisse, Schnitt. pruefung.py: Nachrechnen.
 """
 import base64, gzip, json, math, random, struct, sys
 from pathlib import Path
 
-import alarm, anbau, einrichtung, hof, raeume as r, schmuck
+import alarm, anbau, einrichtung, fahrzeuge, hof, raeume as r, schmuck
 from bauteile import *
 from raeume import EG, TRAUFE, WAND, HAUPT, TURM, RECHTS, LINKS, HINTEN, HALLE_H, KOPF, HAUPT_TORE, HINTEN_TORE, AB_TORE, RECHTS_TORE, TOR, TOR_AB
 
@@ -22,7 +22,7 @@ FARBEN = dict(
     kalkstein=(.86, .81, .71), granit=(.55, .54, .53), backstein=(.60, .27, .20), schiefer=(.29, .32, .37), kupfer=(.40, .62, .55), kupfer_dach=(.43, .64, .57), laub_stein=(.80, .74, .62), eisen=(.08, .09, .10), gold=(.80, .62, .25), bronze=(.36, .25, .12), rot=(.62, .08, .07), rot_dunkel=(.47, .05, .05),
     weiss=(.94, .93, .90), glas=(.55, .70, .76, .30), glas_warm=(.33, .42, .48), glas_dunkel=(.12, .17, .21), glas_hell=(.75, .88, .92, .25), licht=(1.0, .93, .76), licht_rot=(.95, .22, .14), putz=(.90, .87, .80), innenwand=(.93, .91, .86), decke=(.88, .87, .83), stahl=(.74, .77, .79), stahl_grau=(.42, .45, .48),
     hallenboden=(.63, .65, .66), stein_boden=(.72, .68, .60), parkett=(.66, .48, .31), fliesen=(.80, .84, .85), gummi=(.24, .28, .31), linie=(.95, .95, .92), linie_gelb=(.93, .74, .15), pflaster=(.58, .55, .50), hof=(.52, .52, .50), asphalt=(.25, .26, .28), gehweg=(.69, .67, .62), uebung=(.45, .47, .47), rasen=(.36, .49, .26), wasser=(.25, .45, .55),
-    fahrzeug_rot=(.78, .06, .05), fahrzeug_weiss=(.93, .93, .92), fahrzeug_gelb=(.95, .79, .12), scheibe=(.10, .14, .18), scheibenlicht=(.95, .96, .92), blaulicht=(.10, .30, .95), alu=(.76, .78, .80), alu_dunkel=(.55, .57, .60), schwarz=(.09, .10, .11), reifen=(.07, .07, .08), felge=(.72, .73, .75),
+    fahrzeug_rot=(.78, .06, .05), fahrzeug_weiss=(.93, .93, .92), fahrzeug_gelb=(.95, .79, .12), fahrzeug_orange=(.90, .20, .08), warngelb=(.84, .90, .16), scheibe=(.10, .14, .18), scheibenlicht=(.95, .96, .92), blaulicht=(.10, .30, .95), alu=(.76, .78, .80), alu_dunkel=(.55, .57, .60), schwarz=(.09, .10, .11), reifen=(.07, .07, .08), felge=(.72, .73, .75),
     holz=(.62, .44, .27), holz_dunkel=(.30, .19, .12), stoff_weiss=(.93, .93, .91), stoff_blau=(.17, .30, .47), stoff_rot=(.60, .14, .12), leder=(.35, .17, .11), karton=(.72, .57, .38), keramik=(.95, .95, .94), spiegel=(.72, .82, .86), schlauch=(.90, .87, .76), grube=(.10, .10, .11), schirm=(.05, .08, .13), licht_weiss=(.95, .97, 1.0), licht_gelb=(1.0, .82, .25), licht_gruen=(.25, .82, .40), licht_blau=(.18, .42, .80), alarm_rot=(.80, .10, .08), container=(.52, .20, .13), solar=(.07, .11, .22), flamme=(1.0, .42, .08), wrack=(.45, .50, .48), fallschutz=(.62, .27, .20),
     einsatz=(.12, .14, .20), helm=(.90, .88, .62), hemd=(.16, .24, .40), hose=(.13, .15, .20), haut=(.80, .60, .46), stamm=(.33, .25, .18), laub=(.27, .42, .20), laub_hell=(.35, .50, .25), auto_a=(.18, .23, .32), auto_b=(.62, .64, .65), auto_c=(.35, .12, .12))
 
@@ -438,8 +438,8 @@ def fuhrpark():
     for x, n in zip(HAUPT_TORE, r.VORN): setze(n, x, .02, -1.0 - r.TYP[n][0] / 2)
     for i, x in enumerate(HINTEN_TORE):
         a, b = r.HINTEN_VORN[i], r.HINTEN_REIHE2[i]; setze(a, x, .02, -67.0 - r.TYP[a][0] / 2); setze(b, x, .02, -67.5 - r.STELLPLATZ[1] - r.TYP[b][0] / 2)
-    for z, (n, art) in zip(AB_TORE, r.AB_ART): setze("AB " + art, -54.9 - r.AB[0] / 2, .02, z, 90)
-    with gruppe("Werkstattwagen"): setze("LF 20", 66.4, .02, [t for n, t in RECHTS_TORE][4], 90); setze("TLF 4000", 66.4, 1.0, [t for n, t in RECHTS_TORE][5], 90); setze("HLF 20", 66.4, .02, -35.2, 90)
+    for z, n in zip(AB_TORE, r.ABROLL): setze(n, -54.9 - r.ABROLL[n][0] / 2, .02, z, 90)
+    for n, x, z in r.draussen(): setze(n, x, 0, z, 180)
 
 
 # ---------------------------------------------------------------- Gelände
@@ -470,7 +470,7 @@ def gelaende():
             n = round((b - a) / 2.5)
             for z0_, z1_, w in ((-94.5, -89, 0), (-82, -76.5, 180)):
                 for i in range(n + 1): kasten("linie", a + i * 2.5 - .05, a + i * 2.5 + .05, 0, .01, z0_, z1_)
-                for i in range(n): zufall.random() < .62 and setze("PKW " + zufall.choice("abc"), a + (i + .5) * 2.5, 0, (z0_ + z1_) / 2, w)
+                for i in range(n): zufall.random() < .62 and not (w and a < 0 and i in r.DRAUSSEN) and setze("PKW " + zufall.choice("abc"), a + (i + .5) * 2.5, 0, (z0_ + z1_) / 2, w)
         # Einfriedung: Mauer mit Gitter
         for a, b, z, w in ((x0, -26, z0 + .2, "x"), (26, x1, z0 + .2, "x"), (z0 + .2, 13.5, x1 - .2, "z")): hof.mauer(a, b, z, w)
         kasten("rasen", 66, x1 - .5, 0, .02, z0 + .5, -91.6); kasten("rasen", 74.5, x1 - .5, 0, .02, -75.6, -60.2); anbau.alarmplatz(zufall)
@@ -489,7 +489,7 @@ def gelaende():
 
 
 def bauen():
-    grundmodule(); einrichtung.fahrzeuge(); einrichtung.moebel(); alarm.module(); hof.module()
+    grundmodule(); fahrzeuge.module(); einrichtung.moebel(); alarm.module(); hof.module()
     with modul("Fahne"):
         for i in range(8): a, b = i * .42, (i + 1) * .42; d = lambda t: .22 * math.sin(t * 2.2); [prisma(f, [(a + .05, y0), (b + .05, y0), (b + .05, y1), (a + .05, y1)], d((a + b) / 2) - .02, d((a + b) / 2) + .02) for f, y0, y1 in (("rot", 0, 1.8),)]
         prisma("gold", [(1.5 + .32 * math.cos(w), .9 + .42 * math.sin(w)) for w in (2 * math.pi * k / 12 for k in range(12))], -.2, .2)
@@ -533,7 +533,7 @@ def main():
     bauen(); g = glb(); (HIER / "Feuerwache.glb").write_bytes(g)
     dreiecke = sum(len(d) for _, d in NETZE.values()) + sum(sum(len(d) for _, d in MODULE[k[1]].values()) for k in KNOTEN); print(f"Feuerwache.glb: {len(g) / 1e6:.1f} MB, {dreiecke:,} Dreiecke")
     plaene.schreiben(HIER)
-    schilder = [dict(g=q["g"], n=q["name"], x=round((q["x0"] + q["x1"]) / 2, 2), z=round((q["z0"] + q["z1"]) / 2, 2), f=round(r.flaeche(q), 1)) for q in r.R] + [dict(g=0, n=n, x=-58.4, z=round(z, 2), f=20) for z, (n, _) in zip(AB_TORE, r.AB_ART)] + [dict(g=0, n="Tankstelle", x=40, z=-63, f=400), dict(g=0, n="Müllplatz", x=67, z=-70, f=80), dict(g=0, n="Brandcontainer", x=14, z=-50.4, f=90), dict(g=0, n="Zweite Ausfahrt", x=-60, z=-71, f=300), dict(g=0, n="Übungshof", x=5, z=-45, f=900), dict(g=0, n="Übungsturm", x=36.7, z=-45, f=300), dict(g=0, n="Alarmparkplatz", x=84, z=-25, f=900)]
+    schilder = [dict(g=q["g"], n=q["name"], x=round((q["x0"] + q["x1"]) / 2, 2), z={"Fahrzeughalle": -17, "Fahrzeughalle hinten": -93.5}.get(q["name"], round((q["z0"] + q["z1"]) / 2, 2)), f=round(r.flaeche(q), 1)) for q in r.R] + [dict(g=0, n=n, x=round(x, 2), y=3.9, z=round(z, 2), f=90 if z > -66 else 60) for g, n, x, _, z, *_ in KNOTEN if g == "Fahrzeuge"] + [dict(g=0, n="Tankstelle", x=40, z=-63, f=400), dict(g=0, n="Müllplatz", x=67, z=-70, f=80), dict(g=0, n="Brandcontainer", x=14, z=-50.4, f=90), dict(g=0, n="Zweite Ausfahrt", x=-60, z=-71, f=300), dict(g=0, n="Übungshof", x=5, z=-45, f=900), dict(g=0, n="Übungsturm", x=36.7, z=-45, f=300), dict(g=0, n="Alarmparkplatz", x=84, z=-25, f=900)]
     html = (HIER / "ansicht_vorlage.html").read_text(encoding="utf-8").replace("@@SCHILDER@@", json.dumps(schilder, ensure_ascii=False, separators=(",", ":"))).replace("@@GLB@@", base64.b64encode(gzip.compress(g, 9, mtime=0)).decode())
     (HIER / "Feuerwache_3D.html").write_text(html, encoding="utf-8"); print(f"Feuerwache_3D.html: {len(html) / 1e6:.1f} MB")
 

@@ -50,10 +50,12 @@ const BL={
 'Großer Bogen':b([-7, 12, 19],[0, 11.5, 0],'Hinter dem Bogen liegt der Aufenthalts- und Speiseraum.'),
 'Portal links':b([-44, 2, 11],[-35.5, 5.2, 0],'Der Eingang für Besucher im linken Kopfbau. Von hier geht es zur Wachzentrale und hinauf zu den Schulungsräumen.'),
 'Alarmeingang':b([51, 3, 24],[45.5, 6.5, -1],'Hier kommt die Freiwillige Feuerwehr nachts an: vom Parkplatz ebenerdig in die Umkleiden und hinter den Fahrzeugen in die Halle.'),
-'Alarmparkplatz':b([118, 42, 34],[62, 2, -24],'63 Stellplätze, so viele wie Sitze auf den zwölf Fahrzeugen vorn. Wer hier parkt, kreuzt zu Fuß keine Ausfahrt.'),
+'Alarmparkplatz':b([118, 42, 34],[62, 2, -24],'63 Stellplätze für die 59 Sitze auf den zwölf Fahrzeugen vorn. Wer hier parkt, kreuzt zu Fuß keine Ausfahrt.'),
 'Schlauchturm':b([78, 15, 40],[54.5, 18, -5],'Der Schlauchturm: unten Kalkstein, in der Mitte Backstein mit Lüftungsschlitzen, oben Uhren und eine offene Bogenhalle mit Kupferkuppel.'),
 'Im Schlauchturm':b([75, 18, 26],[54.5, 13, -5],'Der Turm aufgeschnitten: Die 20-Meter-Schläuche hängen in voller Länge, links davon führt die Treppe nach oben.','turm'),
 'Fahrzeughalle':b([-28.6, 1.75, -17.3],[2, 1.5, -6],'Die Halle im Haupthaus. Tore vorn und hinten: Wer vom Einsatz kommt, fährt vom Hof hinein und steht gleich richtig.'),
+'Fahrzeuge vorn':b([0, 25, 33],[0, 0, -6],'Von rechts: ELW 1, HLF 20, PTLF 4000, DLK, ELW 1, HLF 20, DLK, RW-K, TLF 20/40, LF 10, RW-L, LF 20 KatS.','eg'),
+'Vor den Toren':b([7.5, 2.1, 12.5],[18, 2.1, -6],'Alle Tore offen: die Drehleiter auf Scania, das PTLF 4000, das HLF 20 und ganz rechts der ELW 1.'),
 'Rutschstangen':b([-28, 2.2, -17.6],[-6, 2.5, -14],'Vier Stangen führen vom Obergeschoss hinter die Fahrzeuge. Unten liegt eine weiche Matte, oben schließt eine Tür den Schacht.'),
 'Alarm in der Halle':b([22.6, 2.4, -15.0],[3, 4.9, -13.6],'Gong, Durchsage und rote Lampen. Die Bildschirme über dem Gang zeigen Stichwort, Ort und Fahrzeuge.','ganz',1),
 'Alarm im Flur':b([13.6, 8.35, -12.45],[6, 8.75, -12.7],'Im Flur hängen die Bildschirme quer, damit man sie im Laufen von beiden Seiten lesen kann.','ganz',1),
@@ -65,8 +67,11 @@ const BL={
 'Übungsturm':b([4, 13, -38],[36, 11.5, -45],'Der Treppenturm zum Hochlaufen: 122 Stufen. Steckleiter an der Brüstung auf 7 m, Schiebleiter auf 12 m, unten weicher Boden.'),
 'Turm und Hof':b([57, 7, -38],[52, 13, -8],'Schlauchturm und Alarmflügel von der Hofseite.'),
 'Hintere Halle':b([-24, 9, -29],[2, 5, -66],'Die zweite Halle gegenüber: zehn Tore, dahinter je zwei Fahrzeuge hintereinander.'),
+'Fahrzeuge hinten':b([0, 27, -37],[0, 0, -80],'Vorn von rechts: GW-L2, GW-Taucher, ELW 2, WLF-K, WLF, GW-G, GW-Hygiene, MLF, KLEF, TLF 4000. Die zweite Reihe ist ein Vorschlag.','eg'),
+'Wechsellader':b([12.5, 3.4, -52.5],[1.5, 1.9, -69],'Der Wechsellader mit Kran hinter dem Fahrerhaus, daneben der aus Bad Orb mit drei Achsen. Ein dritter steht dahinter.'),
+'Kommandowagen':b([-29.5, 3.6, -91],[-42, .8, -79],'Draußen links der hinteren Halle: vier Kommandowagen, die elektrischen an den Ladesäulen. Daneben MZF, zwei Einsatzleitwagen und das Notstromaggregat.'),
 'In der hinteren Halle':b([-24.5, 6.2, -67.6],[6, 0, -86],'Blick von innen auf die zwei Reihen mit je zehn Stellplätzen.'),
-'Abrollbehälter':b([-32, 6, -34],[-54, 3, -45],'Die linke Halle mit zehn Abrollbehältern. Der Haken zeigt zum Tor, das Wechselladerfahrzeug setzt rückwärts davor.'),
+'Abrollbehälter':b([-32, 6, -34],[-54, 3, -45],'Zehn Behälter als Vorschlag: Wasser, Schaum, Waldbrand, Lüfter, Kran und Rüst, MANV, Atemschutz, Dekon, Hochwasser, Mulde. Der Haken zeigt zum Tor, das Wechselladerfahrzeug setzt rückwärts davor.'),
 'Zweite Ausfahrt':b([-88, 9, -52],[-60, 1.5, -72],'Links hinten führt ein eigenes Tor zur Seitenstraße. Alle 20 Fahrzeuge der hinteren Halle kommen auch hier hinaus.'),
 'Ampel bei Alarm':b([-72.5, 3.2, 26.5],[-52, 4.2, 21],'Die Ampel ist dunkel, bis Alarm kommt. Dann hält sie den Verkehr auf der Straße an.','ganz',1),
 'Hofausfahrt':b([-46, 2, -27],[-47.5, 5, -1],'Zwei Durchfahrten zwischen Haupthaus und linker Halle führen aus dem Hof auf die Straße, eine hinaus und eine hinein.'),
@@ -86,12 +91,12 @@ const BL={
 'Von oben':b([12, 200, -38],[12, 0, -40],'Der Lageplan von oben.')};
 const SN={ganz:'Nichts',dach:'Ohne Dach',og:'Obergeschoss',eg:'Erdgeschoss',turm:'Schlauchturm'};
 Object.keys(BL).forEach(k=>$('bl').append(new Option(k,k)));Object.entries(SN).forEach(([k,n])=>$('sn').append(new Option(n,k)));
-let wahl='Von der Straße',schnitt='ganz',nacht=false,alarm=false,hand=false,hell=true,offen=true,namen=true,fertig=false;const gr={},mat={};
-const EBENE={og:new THREE.Plane(V(0,-1,0),9.45),eg:new THREE.Plane(V(0,-1,0),3.15),turm:new THREE.Plane(V(0,0,-1),-5.1)},innenU={value:0};
+let wahl='Von der Straße',schnitt='ganz',nacht=false,alarm=false,hand=false,hell=true,offen=true,namen=true,fertig=false;const gr={},mat={},fzmat={};
+const EBENE={og:new THREE.Plane(V(0,-1,0),9.45),eg:new THREE.Plane(V(0,-1,0),3.15),turm:new THREE.Plane(V(0,0,-1),-5.1)},innenU={value:0},nieU={value:0};
 // ---------- Material mit Mauerwerk, Schiefer und Pflaster aus dem Shader
 const MUSTER={backstein:1,schiefer:2,pflaster:3,hof:4,fliesen:5,parkett:6,kupfer_dach:7};
-function material(a){const n=a.name,d=a.transparent,glanz=/glas|scheibe|fahrzeug|alu|gold|stahl$/.test(n),m=new THREE.MeshPhongMaterial({color:a.color,opacity:a.opacity,transparent:d,depthWrite:!d,flatShading:true,side:THREE.DoubleSide,shininess:glanz?60:5,specular:glanz?0x555555:0x080808});m.name=n;const t=MUSTER[n]||0;
- m.onBeforeCompile=s=>{s.uniforms.schnittAn=innenU;s.vertexShader='varying vec3 vO;\n'+s.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
+function material(a,schnittU=innenU){const n=a.name,d=a.transparent,glanz=/glas|scheibe|fahrzeug|alu|gold|stahl$/.test(n),m=new THREE.MeshPhongMaterial({color:a.color,opacity:a.opacity,transparent:d,depthWrite:!d,flatShading:true,side:THREE.DoubleSide,shininess:glanz?60:5,specular:glanz?0x555555:0x080808});m.name=n;const t=MUSTER[n]||0;
+ m.onBeforeCompile=s=>{s.uniforms.schnittAn=schnittU;s.vertexShader='varying vec3 vO;\n'+s.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
   vec4 oo=vec4(position,1.);
   #ifdef USE_INSTANCING
   oo=instanceMatrix*oo;
@@ -108,7 +113,7 @@ function material(a){const n=a.name,d=a.transparent,glanz=/glas|scheibe|fahrzeug
  m.customProgramCacheKey=()=>'m'+t;m.extensions={derivatives:true};return m}
 function baue(gl){gl.updateMatrixWorld(true);const L=new Map();
  gl.traverse(o=>{if(!o.isMesh)return;let q=o,g='Bau';while(q){if(q.name.includes('|')){g=q.name.split('|')[0];break}q=q.parent}
-  const n=o.material.name;if(!mat[n])mat[n]=material(o.material);const k=g+'|'+o.geometry.uuid;if(!L.has(k))L.set(k,{g,geo:o.geometry,m:mat[n],w:[]});L.get(k).w.push(o.matrixWorld.clone())});
+  const n=o.material.name,F=g==='Fahrzeuge',M=F?fzmat:mat;if(!M[n])M[n]=material(o.material,F?nieU:innenU);const k=g+'|'+o.geometry.uuid;if(!L.has(k))L.set(k,{g,geo:o.geometry,m:M[n],w:[]});L.get(k).w.push(o.matrixWorld.clone())});
  for(const {g,geo,m,w} of L.values()){if(!gr[g]){gr[g]=new THREE.Group();S.add(gr[g])}let teile=[w];if(w.length>24){const f={};for(const x of w){const e=x.elements,q=Math.floor((e[12]+200)/45)+'|'+Math.floor((e[14]+200)/45);(f[q]=f[q]||[]).push(x)}teile=Object.values(f)}
   for(const q of teile){let N;if(q.length===1){N=new THREE.Mesh(geo,m);N.matrixAutoUpdate=false;N.matrix.copy(q[0])}else{const h=new THREE.BufferGeometry();h.setIndex(geo.index);h.setAttribute('position',geo.attributes.position);const lo=V(1e9,1e9,1e9),hi=V(-1e9,-1e9,-1e9),v=V(0,0,0);N=new THREE.InstancedMesh(h,m,q.length);q.forEach((x,i)=>{N.setMatrixAt(i,x);v.setFromMatrixPosition(x);lo.min(v);hi.max(v)});h.boundingSphere=new THREE.Sphere(lo.clone().add(hi).multiplyScalar(.5),lo.distanceTo(hi)/2+8)}
    N.castShadow=!m.transparent;N.receiveShadow=!m.transparent;gr[g].add(N)}}}
@@ -118,14 +123,14 @@ lampe(0,11,4.5,0xffd9a0,1.3,26);lampe(-22,4,6,0xffd0a0,.9,26);lampe(22,4,6,0xffd
 const LEUCHT={glas_warm:['#ffc983',.95],licht:['#ffedc2',1.3],licht_rot:['#ff4030',1.3],licht_weiss:['#ffffff',1.1],licht_gelb:['#ffd24a',1.1],licht_gruen:['#45e070',1.0],licht_blau:['#2f72e0',.9],glas:['#ffd08a',.35],scheibenlicht:['#ffffff',.1],blaulicht:['#2a55ff',.5],gold:['#c89a40',.18],flamme:['#ff6a14',1.3]};
 function licht(){S.background=nacht?HI.nacht:HI.tag;S.fog.color.set(nacht?0x243454:0xc6d8e2);HL.color.set(nacht?0x7088c0:0xdcebfa);HL.groundColor.set(nacht?0x2c2830:0x9a8d78);const auf=schnitt==='og'||schnitt==='eg';HL.intensity=nacht?.5:auf?.78:.6;SO.color.set(nacht?0xa9bdf0:0xfff0d8);SO.intensity=nacht?.22:auf?.7:.95;
  SO.position.set(-83,120,90);SO.target.position.set(12,0,-38);Object.assign(SO.shadow.camera,{left:-108,right:108,top:84,bottom:-84,near:20,far:360});SO.shadow.camera.updateProjectionMatrix();
- for(const l of lampen)l.intensity=nacht?l.userData:0;for(const [n,[f,i]] of Object.entries(LEUCHT))if(mat[n])mat[n].emissive=new THREE.Color(f).convertSRGBToLinear().multiplyScalar(nacht?i:n.startsWith('licht')?.35:0);blitz();R.shadowMap.needsUpdate=true}
+ for(const l of lampen)l.intensity=nacht?l.userData:0;for(const [n,[f,i]] of Object.entries(LEUCHT))for(const M of [mat,fzmat])if(M[n])M[n].emissive=new THREE.Color(f).convertSRGBToLinear().multiplyScalar(nacht?i:n.startsWith('licht')?.35:0);blitz();R.shadowMap.needsUpdate=true}
 // Alarmlampen blinken einmal je Sekunde; wer Bewegung abgeschaltet hat, sieht sie dauernd leuchten
 const ruhig=matchMedia('(prefers-reduced-motion:reduce)').matches;function blitz(){const m=mat.alarm_rot;if(m)m.emissive=new THREE.Color('#ff2a1a').multiplyScalar(alarm&&(hell||ruhig)?1.4:0)}
 setInterval(()=>{if(alarm&&!ruhig&&fertig&&!document.hidden){hell=!hell;blitz();malen()}},500);
-function zeigen(){const s=schnitt,zu=s==='ganz';if(gr.Dach)gr.Dach.visible=zu||s==='turm';if(gr.Tore)gr.Tore.visible=!offen;if(gr['Tore offen'])gr['Tore offen'].visible=offen;if(gr.Einsatz)gr.Einsatz.visible=alarm;$('al').setAttribute('aria-pressed',alarm);if(gr['Bäume'])gr['Bäume'].visible=s!=='eg';R.clippingPlanes=EBENE[s]?[EBENE[s]]:[];innenU.value=EBENE[s]?1:0;
+function zeigen(){const s=schnitt,zu=s==='ganz';if(gr.Dach)gr.Dach.visible=zu||s==='turm';if(gr.Tore)gr.Tore.visible=!offen;if(gr['Tore offen'])gr['Tore offen'].visible=offen;if(gr.Einsatz)gr.Einsatz.visible=alarm;$('al').setAttribute('aria-pressed',alarm);if(gr['Bäume'])gr['Bäume'].visible=s!=='eg';R.localClippingEnabled=true;for(const n in mat)mat[n].clippingPlanes=EBENE[s]?[EBENE[s]]:[];innenU.value=EBENE[s]?1:0;
  // Fahrzeuge sind höher als der Schnitt im Erdgeschoss; sie bleiben ganz
  for(const n in mat)mat[n].clipShadows=true;$('sn').value=s;licht();malen()}
-const schi=SCHILDER.map(q=>{const i=document.createElement('i');i.textContent=q.n;$('s').append(i);return {...q,i,v:V(q.x,q.g?8.2:1.2,q.z)}}).sort((a,b)=>b.f-a.f);
+const schi=SCHILDER.map(q=>{const i=document.createElement('i');i.textContent=q.n;$('s').append(i);return {...q,i,v:V(q.x,q.y||(q.g?8.2:1.2),q.z)}}).sort((a,b)=>b.f-a.f);
 function schilder(){const an=namen&&(schnitt==='og'||schnitt==='eg')&&fertig,g=schnitt==='og'?1:0,w=innerWidth,h=innerHeight,belegt=[];const k=$('t').parentElement.getBoundingClientRect(),n=document.querySelector('nav').getBoundingClientRect();
  for(const q of schi){let z=an&&q.g===g;if(z){const p=q.v.clone().project(C);z=p.z<1&&Math.abs(p.x)<1&&Math.abs(p.y)<1;if(z){const x=(p.x+1)/2*w,y=(1-p.y)/2*h,B=q.b||(q.i.style.display='block',q.b=[q.i.offsetWidth,q.i.offsetHeight]),r=[x-B[0]/2-2,y-B[1]/2-2,x+B[0]/2+2,y+B[1]/2+2];z=r[0]>0&&r[2]<w&&r[3]<n.top&&!(r[1]<k.bottom&&r[0]<k.right)&&!belegt.some(c=>r[0]<c[2]&&r[2]>c[0]&&r[1]<c[3]&&r[3]>c[1]);if(z){belegt.push(r);q.i.style.transform=`translate(${x-B[0]/2}px,${y-B[1]/2}px)`}}}q.i.style.display=z?'block':'none'}}
 let ruf=0;function malen(){if(!ruf)ruf=requestAnimationFrame(()=>{ruf=0;C.updateMatrixWorld();schilder();R.render(S,C)})}
