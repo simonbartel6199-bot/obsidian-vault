@@ -5,12 +5,12 @@ Dieses Skript ist die Quelle der Wache. Es braucht nur Python 3, keine Pakete.
     python3 feuerwache.py            baut Feuerwache.glb, die Pläne und Feuerwache_3D.html
     python3 feuerwache.py --pruefen  rechnet Stellplätze, Räume, Türen, Alarmwege, Fahrwege und Türme nach
 
-raeume.py: Maße, Räume, Türen, Fahrzeuge. bauteile.py: Wände, Bögen, Dächer. schmuck.py: Girlanden, Löwen, Figuren. anbau.py: Alarmflügel, Übungsturm, Rutschstangen, Alarmparkplatz. alarm.py: Bildschirme, Lautsprecher, Alarmlampen, Sirene. einrichtung.py: Fahrzeuge und Möbel. plaene.py: Lageplan, Grundrisse, Schnitt. pruefung.py: Nachrechnen.
+raeume.py: Maße, Räume, Türen, Fahrzeuge. bauteile.py: Wände, Bögen, Dächer. schmuck.py: Girlanden, Löwen, Figuren. anbau.py: Alarmflügel, Übungsturm, Rutschstangen, Alarmparkplatz. hof.py: Falttore, Ampeln, Tankstelle, Übungshaus, Brandcontainer, Solar, Müllplatz. alarm.py: Bildschirme, Lautsprecher, Alarmlampen, Sirene. einrichtung.py: Fahrzeuge und Möbel. plaene.py: Lageplan, Grundrisse, Schnitt. pruefung.py: Nachrechnen.
 """
 import base64, gzip, json, math, random, struct, sys
 from pathlib import Path
 
-import alarm, anbau, einrichtung, raeume as r, schmuck
+import alarm, anbau, einrichtung, hof, raeume as r, schmuck
 from bauteile import *
 from raeume import EG, TRAUFE, WAND, HAUPT, TURM, RECHTS, LINKS, HINTEN, HALLE_H, KOPF, HAUPT_TORE, HINTEN_TORE, AB_TORE, RECHTS_TORE, TOR, TOR_AB
 
@@ -23,7 +23,7 @@ FARBEN = dict(
     weiss=(.94, .93, .90), glas=(.55, .70, .76, .30), glas_warm=(.33, .42, .48), glas_dunkel=(.12, .17, .21), glas_hell=(.75, .88, .92, .25), licht=(1.0, .93, .76), licht_rot=(.95, .22, .14), putz=(.90, .87, .80), innenwand=(.93, .91, .86), decke=(.88, .87, .83), stahl=(.74, .77, .79), stahl_grau=(.42, .45, .48),
     hallenboden=(.63, .65, .66), stein_boden=(.72, .68, .60), parkett=(.66, .48, .31), fliesen=(.80, .84, .85), gummi=(.24, .28, .31), linie=(.95, .95, .92), linie_gelb=(.93, .74, .15), pflaster=(.58, .55, .50), hof=(.52, .52, .50), asphalt=(.25, .26, .28), gehweg=(.69, .67, .62), uebung=(.45, .47, .47), rasen=(.36, .49, .26), wasser=(.25, .45, .55),
     fahrzeug_rot=(.78, .06, .05), fahrzeug_weiss=(.93, .93, .92), fahrzeug_gelb=(.95, .79, .12), scheibe=(.10, .14, .18), scheibenlicht=(.95, .96, .92), blaulicht=(.10, .30, .95), alu=(.76, .78, .80), alu_dunkel=(.55, .57, .60), schwarz=(.09, .10, .11), reifen=(.07, .07, .08), felge=(.72, .73, .75),
-    holz=(.62, .44, .27), holz_dunkel=(.30, .19, .12), stoff_weiss=(.93, .93, .91), stoff_blau=(.17, .30, .47), stoff_rot=(.60, .14, .12), leder=(.35, .17, .11), karton=(.72, .57, .38), keramik=(.95, .95, .94), spiegel=(.72, .82, .86), schlauch=(.90, .87, .76), grube=(.10, .10, .11), schirm=(.05, .08, .13), licht_weiss=(.95, .97, 1.0), licht_gelb=(1.0, .82, .25), licht_gruen=(.25, .82, .40), licht_blau=(.18, .42, .80), alarm_rot=(.80, .10, .08), wrack=(.45, .50, .48), fallschutz=(.62, .27, .20),
+    holz=(.62, .44, .27), holz_dunkel=(.30, .19, .12), stoff_weiss=(.93, .93, .91), stoff_blau=(.17, .30, .47), stoff_rot=(.60, .14, .12), leder=(.35, .17, .11), karton=(.72, .57, .38), keramik=(.95, .95, .94), spiegel=(.72, .82, .86), schlauch=(.90, .87, .76), grube=(.10, .10, .11), schirm=(.05, .08, .13), licht_weiss=(.95, .97, 1.0), licht_gelb=(1.0, .82, .25), licht_gruen=(.25, .82, .40), licht_blau=(.18, .42, .80), alarm_rot=(.80, .10, .08), container=(.52, .20, .13), solar=(.07, .11, .22), flamme=(1.0, .42, .08), wrack=(.45, .50, .48), fallschutz=(.62, .27, .20),
     einsatz=(.12, .14, .20), helm=(.90, .88, .62), hemd=(.16, .24, .40), hose=(.13, .15, .20), haut=(.80, .60, .46), stamm=(.33, .25, .18), laub=(.27, .42, .20), laub_hell=(.35, .50, .25), auto_a=(.18, .23, .32), auto_b=(.62, .64, .65), auto_c=(.35, .12, .12))
 
 
@@ -326,7 +326,7 @@ def innen():
         platte("decke", (r.ax0, r.ax1, r.az0, r.az1), EG - .55, EG - .3)
         platte("decke", (r.hx0, r.hx1, r.hz0, r.hz1), EG - .55, EG - .3, [(q["x0"], q["x1"], q["z0"], q["z1"]) for q in r.R if q["g"] == 1 and q["name"] in ("Treppe West", "Treppe Ost", "Aufzug")] + [(x - .55, x + .55, z - .55, z + .55) for x, z in r.STANGEN])
         for x in [-30 + 5 * i for i in range(13)]: kasten("putz", x - .2, x + .2, EG - 1.1, EG - .55, r.hz0, r.hz1)
-        moeblieren(); hallen_innen(); alarm.innen()
+        moeblieren(); hallen_innen(); hof.uebungshaus_innen(); alarm.innen()
     with gruppe("Fahrzeuge"): fuhrpark()
 
 
@@ -447,7 +447,7 @@ def gelaende():
     with gruppe("Umgebung"):
         x0, x1, z0 = r.GRUND[:3]
         kasten("hof", x0, x1, -.12, 0, z0, 0); kasten("pflaster", x0, x1, -.12, .005, 0, 14.0); kasten("gehweg", x0, x1, -.12, .01, 14.0, 17.5); kasten("asphalt", x0 - 40, x1 + 40, -.25, -.1, 17.5, 29.5); kasten("gehweg", x0 - 40, x1 + 40, -.12, .01, 29.5, 34); kasten("rasen", x0 - 40, x1 + 40, -.3, -.02, 34, 60)
-        for a, b in ((x0 - 40, x0), (x1, x1 + 40)): kasten("rasen", a, b, -.3, -.02, z0 - 12, 14); kasten("gehweg", a, b, -.12, .01, 14, 17.5)
+        kasten("rasen", x1, x1 + 40, -.3, -.02, z0 - 12, 14); kasten("gehweg", x1, x1 + 40, -.12, .01, 14, 17.5); hof.seitenstrasse(); hof.ampeln(); hof.technik(); hof.brandcontainer()
         kasten("rasen", x0, x1, -.3, -.02, z0 - 12, z0)
         for i in range(36): kasten("linie", x0 - 38 + i * 6, x0 - 35 + i * 6, -.1, -.09, 23.42, 23.58)
         for x in HAUPT_TORE: [kasten("linie", x + s * 2.25 - .05, x + s * 2.25 + .05, .005, .012, .8, 12.5) for s in (-1, 1)]
@@ -472,30 +472,28 @@ def gelaende():
                 for i in range(n + 1): kasten("linie", a + i * 2.5 - .05, a + i * 2.5 + .05, 0, .01, z0_, z1_)
                 for i in range(n): zufall.random() < .62 and setze("PKW " + zufall.choice("abc"), a + (i + .5) * 2.5, 0, (z0_ + z1_) / 2, w)
         # Einfriedung: Mauer mit Gitter
-        for a, b, z, w in ((x0, -26, z0 + .2, "x"), (26, x1, z0 + .2, "x"), (z0 + .2, -66, x0 + .2, "z"), (z0 + .2, 13.5, x1 - .2, "z")):
-            with (lage(0, z, 0) if w == "x" else lage(z, 0, -90)):
-                kasten(Z, a, b, 0, 1.0, -.15, .15); kasten(K, a, b, 1.0, 1.15, -.22, .22); n = round((b - a) / 5); [kasten(K, a + i * (b - a) / n - .28, a + i * (b - a) / n + .28, 0, 2.3, -.28, .28) for i in range(n + 1)]; m = round((b - a) / .25); [kasten("eisen", a + i * .25 - .015, a + i * .25 + .015, 1.15, 2.1, -.015, .015) for i in range(1, m)]; kasten("eisen", a, b, 1.95, 2.0, -.025, .025)
-        kasten("rasen", 66, x1 - .5, 0, .02, z0 + .5, -66.5); kasten("rasen", 75.3, x1 - .5, 0, .02, -66.5, -60.2); anbau.alarmplatz(zufall)
-        for x in (-63, -41.5, -30.5, 30.5, 41.5, 51, 75.2): setze("Kandelaber", x, 0, 13.2)
+        for a, b, z, w in ((x0, -26, z0 + .2, "x"), (26, x1, z0 + .2, "x"), (z0 + .2, 13.5, x1 - .2, "z")): hof.mauer(a, b, z, w)
+        kasten("rasen", 66, x1 - .5, 0, .02, z0 + .5, -91.6); kasten("rasen", 74.5, x1 - .5, 0, .02, -75.6, -60.2); anbau.alarmplatz(zufall)
+        for x in (-63, -41.5, -30.5, 30.5, 41.5, 51, 74.2): setze("Kandelaber", x, 0, 13.2)
         for x, z in r.LEUCHTEN: setze("Kandelaber", x, 0, z)
-        for i, x in enumerate((-95, -79, -18, 6, 37, 110)): setze("PKW " + "abcabc"[i], x, -.1, 20.3 if i % 2 else 26.7, 90 if i % 2 else -90)
+        for i, x in enumerate((-95, 66.5, -61, 72.5, -84, 110)): setze("PKW " + "abcabc"[i], x, -.1, 20.3 if i % 2 else 26.7, 90 if i % 2 else -90)
     with gruppe("Bäume"):
         for x in range(-97, 130, 11):
-            if x < -68 or x > 95: setze("Baum", x, 0, 15.5, x * 7); setze("Baum", x, 0, 31.5, x * 5)
+            (x < -82 or x > 95) and setze("Baum", x, 0, 15.5, x * 7); (x < -68 or x > 95) and setze("Baum", x, 0, 31.5, x * 5)
         for x in (-34, 34): [setze("Baum", x + (6 if x > 0 else -6) * i, 0, z0 - 4, i * 40) for i in range(10 if x > 0 else 6)]
-        for x, z in ((70, -72), (78, -70), (86, -73), (72, -81), (81, -82), (89, -84), (71, -91), (79, -92), (88, -93), (84, -64)): setze("Baum", x, 0, z, x * 3)
-        for z in (-74, -84.5): setze("Baum", -64.3, 0, z, 9)
+        for x, z in ((70, -94.6), (78, -94.8), (86, -94.6), (77.5, -70.5), (78.5, -64), (88.5, -64.5), (89.5, -72)): setze("Baum", x, 0, z, x * 3)
+        for z in (-89,): setze("Baum", -64.3, 0, z, 9)
     with gruppe("Leute"):
         for x, z, w in ((2.2, -45, 250), (3.4, -44.4, 250), (4.2, -48, 270), (5.4, -47.6, 270), (11.4, -41.4, 90), (-12.3, -44, 200), (-15.3, -43.6, 120), (-9.8, -42.6, 30), (43.8, 3.2, 180), (47.2, 4.8, 180), (54, .4, -90), (62, .5, -90), (-5, 4, 0), (20, 3.5, 90), (30, -37, 0), (-27, -22, 0)): setze("Mensch einsatz", x, .02, z, w)
         for x, z, w in ((-35, 4, 180), (-34, 4.2, 180), (-20, 15.8, 90), (15, 16, -90), (39, 15.6, 90), (-48, 15.9, 90), (0, 31, 90), (-41, -86, 0)): setze("Mensch hemd", x, .02, z, w)
 
 
 def bauen():
-    grundmodule(); einrichtung.fahrzeuge(); einrichtung.moebel(); alarm.module()
+    grundmodule(); einrichtung.fahrzeuge(); einrichtung.moebel(); alarm.module(); hof.module()
     with modul("Fahne"):
         for i in range(8): a, b = i * .42, (i + 1) * .42; d = lambda t: .22 * math.sin(t * 2.2); [prisma(f, [(a + .05, y0), (b + .05, y0), (b + .05, y1), (a + .05, y1)], d((a + b) / 2) - .02, d((a + b) / 2) + .02) for f, y0, y1 in (("rot", 0, 1.8),)]
         prisma("gold", [(1.5 + .32 * math.cos(w), .9 + .42 * math.sin(w)) for w in (2 * math.pi * k / 12 for k in range(12))], -.2, .2)
-    haupthaus(); anbau.alarmfluegel(); turm(); anbau.uebungsturm(); hintere_halle(); rechtes_gebaeude(); linke_halle(); hofportal(); innen(); gelaende(); alarm.aussen()
+    haupthaus(); anbau.alarmfluegel(); turm(); anbau.uebungsturm(); hintere_halle(); rechtes_gebaeude(); linke_halle(); hofportal(); innen(); hof.uebungshaus(); gelaende(); hof.tore(); hof.tankstelle(); hof.solar(); alarm.aussen()
 
 
 laengs = einrichtung.laengs
@@ -535,7 +533,7 @@ def main():
     bauen(); g = glb(); (HIER / "Feuerwache.glb").write_bytes(g)
     dreiecke = sum(len(d) for _, d in NETZE.values()) + sum(sum(len(d) for _, d in MODULE[k[1]].values()) for k in KNOTEN); print(f"Feuerwache.glb: {len(g) / 1e6:.1f} MB, {dreiecke:,} Dreiecke")
     plaene.schreiben(HIER)
-    schilder = [dict(g=q["g"], n=q["name"], x=round((q["x0"] + q["x1"]) / 2, 2), z=round((q["z0"] + q["z1"]) / 2, 2), f=round(r.flaeche(q), 1)) for q in r.R] + [dict(g=0, n=n, x=-58.4, z=round(z, 2), f=20) for z, (n, _) in zip(AB_TORE, r.AB_ART)] + [dict(g=0, n="Übungshof", x=5, z=-45, f=900), dict(g=0, n="Übungsturm", x=36.7, z=-45, f=300), dict(g=0, n="Alarmparkplatz", x=84, z=-25, f=900)]
+    schilder = [dict(g=q["g"], n=q["name"], x=round((q["x0"] + q["x1"]) / 2, 2), z=round((q["z0"] + q["z1"]) / 2, 2), f=round(r.flaeche(q), 1)) for q in r.R] + [dict(g=0, n=n, x=-58.4, z=round(z, 2), f=20) for z, (n, _) in zip(AB_TORE, r.AB_ART)] + [dict(g=0, n="Tankstelle", x=40, z=-63, f=400), dict(g=0, n="Müllplatz", x=67, z=-70, f=80), dict(g=0, n="Brandcontainer", x=14, z=-50.4, f=90), dict(g=0, n="Zweite Ausfahrt", x=-60, z=-71, f=300), dict(g=0, n="Übungshof", x=5, z=-45, f=900), dict(g=0, n="Übungsturm", x=36.7, z=-45, f=300), dict(g=0, n="Alarmparkplatz", x=84, z=-25, f=900)]
     html = (HIER / "ansicht_vorlage.html").read_text(encoding="utf-8").replace("@@SCHILDER@@", json.dumps(schilder, ensure_ascii=False, separators=(",", ":"))).replace("@@GLB@@", base64.b64encode(gzip.compress(g, 9, mtime=0)).decode())
     (HIER / "Feuerwache_3D.html").write_text(html, encoding="utf-8"); print(f"Feuerwache_3D.html: {len(html) / 1e6:.1f} MB")
 

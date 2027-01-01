@@ -23,12 +23,16 @@ Baulich brauchen wir Stangen in die Fahrzeughalle, Umkleide für die FF, Schwarz
 „Nachts wird von außerhalb alarmiert. Besetzt ist die Wache von 8-18:00 mit 20 Hauptamtlichen.
 Was jetzt noch fehlt sind in der Fahrzeughalle und im Obergeschoss im Flur und im Aufenthaltsraum Bildschirme für Einsatzstichworte und im Hauptamt die Fahrzeugbesetzung. Außerdem braucht es noch Lautsprecher und Lampen für Durchsagen und Alarmierungen und eine Sirene auf dem Dach wo sie nicht zu sehr das Gesamtbild stört“ (Simon, 01.01.2027)
 
+„Ja. Das passt so. Fehlt uns jetzt noch was baulich?“ (Simon, 01.01.2027, zur Besetzung am Tag)
+
+„Wir nehmen Punkt 1-4, die eigene Tankstelle auch (da wird immer getankt) die ATG Strecke und Solar auch. Den Container auch.“ (Simon, 01.01.2027. Punkt 1 bis 4 waren: Ampel an der Straße, Tore in der Hofeinfahrt und am Alarmparkplatz, zweite Ausfahrt aus dem Hof, Müllplatz mit Ölabscheider und Ladesäulen.)
+
 ## Stand
-Zweite Runde vom 01.01.2027: Alarmflügel, Übungsturm, vier Rutschstangen, reichere Fassaden. Dritte Runde vom selben Tag: Bildschirme, Lautsprecher, Alarmlampen und Sirene. Am Ende kommt die Wache in die Stadt am Bergsee, siehe [[Große Gebäude Karte Bergsee]]; gebaut wird sie vorerst hier.
+Zweite Runde vom 01.01.2027: Alarmflügel, Übungsturm, vier Rutschstangen, reichere Fassaden. Dritte Runde vom selben Tag: Bildschirme, Lautsprecher, Alarmlampen und Sirene. Vierte Runde: Ampeln, Falttore, zweite Ausfahrt, Tankstelle, Atemschutz-Übungshaus, Brandübungscontainer, Solarmodule, Müllplatz, Abscheider und Ladesäulen. Am Ende kommt die Wache in die Stadt am Bergsee, siehe [[Große Gebäude Karte Bergsee]]; gebaut wird sie vorerst hier.
 
 Fest ist, was oben in Simons Worten steht. Alles darunter ist ein Entwurf von Claude, den Simon noch nicht bestätigt hat. „Links“ und „rechts“ sind von der Straße aus gelesen.
 
-3D-Ansicht: [Feuerwache in 3D](https://claude.ai/artifact/4poVwFFXkqqf8LmGxDa9BE) (privat, nur mit Simons Konto). Dort wählt man 34 Blickpunkte, schneidet Obergeschoss, Erdgeschoss und Turm auf und schaltet Tore, Nacht, Alarm und Raumnamen um.
+3D-Ansicht: [Feuerwache in 3D](https://claude.ai/artifact/4poVwFFXkqqf8LmGxDa9BE) (privat, nur mit Simons Konto). Dort wählt man 41 Blickpunkte, schneidet Obergeschoss, Erdgeschoss und Turm auf und schaltet Tore, Nacht, Alarm und Raumnamen um.
 
 ![[Feuerwache Lageplan.svg]]
 
@@ -48,7 +52,11 @@ Fest ist, was oben in Simons Worten steht. Alles darunter ist ein Entwurf von Cl
 | Hintere Halle | 52 × 28,9 m | 10 Tore, dahinter je zwei Fahrzeuge, zusammen 20 Stellplätze |
 | Linke Halle | 11 × 64,8 m | 10 Abrollbehälter, jeder hinter einem eigenen Tor; vorn Notstrom, Heizung, Server und Funk |
 | Rechtes Gebäude | 15 × 64,8 m | Schlauchpflege, Lager, Waschhalle, Werkstatt mit drei Plätzen, Ersatzteile, Gefahrstofflager, Meisterbüro |
-| Übungshof | 46,8 m tief | Übungsfeld 54 × 14 m mit Wasserbecken, Übungsfeuer und Übungsautos |
+| Atemschutz-Übungshaus | 25 × 14 m, rechts hinten | Umkleiden, Vorbereitung, Konditionsraum, Übungsraum mit Strecke, Zielraum, Leitstand, Erste Hilfe |
+| Tankstelle im Hof | Dach 16 × 11,2 m | zwei Spuren, zwei Zapfsäulen für Diesel, AdBlue, Erdtanks |
+| Brandübungscontainer | 12,2 × 2,4 m, zwei Ebenen | drei Brandstellen mit Gas, Außentreppe |
+| Müllplatz | 13,6 × 6,5 m | hinter dem rechten Gebäude, ummauert, mit Mulde und dichten Behältern für belastetes Material |
+| Übungshof | 46,8 m tief | Übungsfeld 54 × 14 m mit Wasserbecken, Brandcontainer, Übungsfeuer und Übungsautos |
 | Alarmparkplatz | rechts neben dem rechten Gebäude | 54 Stellplätze, dazu 9 vor dem Alarmeingang |
 
 Die Gebäude sind zusammen 138 m breit und 95 m tief. Das Grundstück misst mit Alarmparkplatz, Vorplatz und Mauer 159,5 × 115,4 m.
@@ -60,6 +68,16 @@ Die Gebäude sind zusammen 138 m breit und 95 m tief. Das Grundstück misst mit 
 - **Schwarz-Weiß-Trennung:** Halle, Schwarzbereich mit Hand- und Stiefelwäsche und Wäscheabwurf, Dusche, Umkleide, für Herren und Damen getrennt. An der Dusche führt kein Weg vorbei. Auch der Atemschutz hat eine schwarze Annahme und eine weiße Ausgabe mit je eigenem Aufzug.
 - **Rutschstangen:** vier Stück, jede in einem eigenen Schacht mit Tür und weicher Matte, gelandet wird hinter den Fahrzeugen.
 
+## Hof und Technik *(Entwurf)*
+- **Ampel:** je zwei Masten an der Straße und an der Seitenstraße. Sie sind dunkel, bis Alarm kommt, und zeigen dann Gelb und Rot.
+- **Tore:** eiserne Falttore in beiden Hofdurchfahrten, am Alarmparkplatz und an der zweiten Ausfahrt, dazu eine Pforte zum Alarmeingang. Bei Alarm müssen alle von selbst aufgehen, auch nachts, wenn niemand da ist.
+- **Zweite Ausfahrt:** links hinten, 8 m breit, zu einer Seitenstraße. Die Seite passt zum Bauplatz in der Stadt: Dort liegt links die B 5.
+- **Tankstelle:** Hier tankt jedes Fahrzeug nach der Fahrt, dann geht es im Bogen zurück in die Halle. Die Pumpen hängen am Notstrom.
+- **Atemschutz-Übungshaus:** Rundgang aus Vorbereitung, Konditionsraum, Schleuse, dunklem Übungsraum, Schleuse, Zielraum und Nachbereitung. Die Strecke ist 56 m lang und liegt auf zwei Ebenen.
+- **Brandübungscontainer:** mit Gas statt Holz, weil die Wache in der Stadt steht. Das Feuer geht auf Knopfdruck aus, und es entsteht kaum Rauch.
+- **Solar:** 376 Module auf hinterer Halle, rechtem Gebäude und Übungshaus, auf den flachen Dachteilen hinter dem Schiefer.
+- **Abscheider und Ladesäulen:** Ölabscheider vor Waschhalle und Werkstatt und an der Tankstelle; sechs Ladesäulen mit zwölf Ladepunkten am Parkplatz links hinten.
+
 ## Alarmierung *(Entwurf)*
 - **Bildschirme für den Einsatz:** Sie zeigen Stichwort, Ort, alarmierte Fahrzeuge und eine kleine Karte, im Ruhezustand die Uhr. In der Fahrzeughalle hängen drei beidseitige über dem Gang hinter den Fahrzeugen, zwischen den Fahrspuren, dazu einer an der Wand. In den Fluren oben hängen vier quer zum Weg, im Aufenthaltsraum einer. Weitere gibt es in der hinteren Halle, der Wachzentrale und im Alarmeingang der Freiwilligen.
 - **Tafel mit der Fahrzeugbesetzung:** im Aufenthaltsraum, in der Wachleitung, in der Wachzentrale und in der Fahrzeughalle. „Hauptamt“ ist dabei als Tagdienst der Hauptamtlichen gelesen.
@@ -67,7 +85,7 @@ Die Gebäude sind zusammen 138 m breit und 95 m tief. Das Grundstück misst mit 
 - **Sirene:** Sie steht wie eine Glocke in der offenen Bogenhalle des Schlauchturms, mit acht Hörnern auf 27 bis 28,5 m Höhe. Von der Straße sieht man nur die Bögen. Ob die Säulen den Schall stören, müsste vor Ort gemessen werden.
 - **Besucher:** In Eingangshalle und Schulungsfoyer hängt kein Bildschirm, weil Einsatzort und Stichwort vertraulich sind.
 
-Vorschlag für die Besetzung am Tag, zusammen 20:
+Besetzung am Tag, zusammen 20, von Simon am 01.01.2027 bestätigt:
 
 | Platz | Leute |
 |---|---|
@@ -119,7 +137,12 @@ Jeder Stellplatz misst 4,5 × 12,5 m, die Tore 4,0 × 4,5 m. Das ist Größe 3 n
 - Umkleiden: 1,7 m² je Spind bei den Herren, 2,4 m² bei den Damen; empfohlen sind 1,2 m².
 - Alarmweg: ohne Stufe, schmalste Tür 1,4 m, Flure über 1,8 m breit.
 - Alarmparkplatz: 63 Stellplätze für 63 Sitze.
-- Alarmierung: 93 Lautsprecher mit Blitzleuchte in den Räumen, 15 Hornlautsprecher in den Hallen. In der Haupthalle ist der nächste höchstens 14 m entfernt.
+- Zweite Ausfahrt: Alle 20 Fahrzeuge der hinteren Halle kommen auch dort ohne Rangieren hinaus.
+- Tanken: DLK, ELW 2, WLF, HLF und TLF kommen auf beiden Spuren an die Zapfsäule und ohne Rangieren zurück ins Haupthaus.
+- Übungshaus: Übungsraum 82 m² (nötig 70), Zielraum 28 m² (nötig 20), Strecke 56 m (üblich 35 bis 80 m).
+- Solar: 165 kWp, bei 850 kWh je kWp rund 140 MWh im Jahr. Die Module sind mit je 440 W angenommen.
+- Ladepunkte: 12. Bei 112 Pkw-Stellplätzen brauchen 38 Leerrohre.
+- Alarmierung: 108 Lautsprecher mit Blitzleuchte in den Räumen, 15 Hornlautsprecher in den Hallen. In der Haupthalle ist der nächste höchstens 14 m entfernt.
 - Bildschirme: Unterkante in den Fluren 2,16 m, in der Halle 4,41 m und neben den Fahrspuren.
 - Übungsturm: 23 m² je Ebene neben der Treppe, nötig sind 3,5 m². Auch die oberste Brüstung liegt noch in Reichweite der DLK 23/12.
 - Alle 20 Fahrzeuge der hinteren Halle kommen ohne Rangieren zur Straße, auch die Drehleiter.
@@ -168,12 +191,21 @@ Alle diese Räume sind im Entwurf enthalten.
 - Alarmmonitore zeigen Stichwort, Adresse, Zeit und Einheiten. Wo Besucher hinkommen, gehören keine Einsatzdaten auf den Bildschirm.
 - Eine Sirene mit acht Hörnern ist rund 1,7 m hoch und in 30 m Entfernung 115 dB(A) laut. Im bebauten Gebiet trägt sie nach Herstellerangabe rund 650 m. Sie erreicht also nur die Nachbarschaft; die Freiwilligen in der übrigen Stadt brauchen Melder.
 
+**Hof und Technik**
+- **Ampel:** Bedarfsampeln mit Gelb und Rot sind an Feuerwachen üblich und ohne Anforderung dunkel. Ob sie kommt, ordnet die Straßenverkehrsbehörde an.
+- **Tankstelle:** Die Fläche muss dicht sein und in einen Abscheider entwässern. Als vereinfachte „Eigenverbrauchstankstelle“ gilt sie nur bis 100 m³ im Jahr. Ob die Wache darunter bleibt, ist nicht gerechnet.
+- **Atemschutz:** Die Übungsanlage folgt DIN 14093, zuletzt neu gefasst im März 2026. Dazu gehören getrennte Umkleiden, Erste Hilfe, Leitstand, Entlüftung und Notstrom.
+- **Brandcontainer:** DIN 14097, für Gas Teil 2. Nötig sind Gaswarner und eine Entrauchung in höchstens zwei Minuten.
+- **Ladepunkte:** Neubauten mit mehr als sechs Stellplätzen brauchen Leerrohre an jedem dritten und mindestens einen Ladepunkt (GEIG § 7).
+
 **Zeiten**
 - Freiwillige brauchen vom Alarm bis zur Ausfahrt länger als eine Wachbesatzung. Hessen rechnet mit 5 Minuten. Eine Messung in 15 Gemeinden (2021) ergab im Mittel 6 Minuten, in der Arbeitszeit 7.
 
 ## Grenzen
 - In der hinteren Halle versperrt die vordere Reihe der hinteren den Weg. Hinten gehören Reservefahrzeuge hin.
-- Aus dem Hof führt nur das Tor links zur Straße. Ist es blockiert, geht es zur Not durch die Haupthalle.
+- Die zweite Ausfahrt braucht eine Straße auf der linken Seite. In der Stadt ist das die B 5, ein Boulevard ohne Autos; die Feuerwehr müsste dort fahren dürfen.
+- Zwischen Brandcontainer und Tankstellendach liegen rund 13 m. Ob das reicht, müssten Brandschutz und Behörde klären.
+- Die Tanks, die Lüftung des Übungshauses und die Entwässerung sind nur angedeutet, nicht bemessen.
 - Gerechnet ist mit einem äußeren Kurvenradius von 10,5 m (DIN 14090), bei Wagen bis 6,5 m Länge mit 7,5 m. Radstände und Überhänge sind übliche Werte, keine Herstellerangaben. Für die Drehleiter fand sich kein belegter Wendekreis.
 - Tragwerk, Brandschutz, Schallschutz und Kosten sind nicht gerechnet.
 - Die DIN-Normen sind kostenpflichtig und wurden nicht selbst gelesen. Ihre Werte stammen aus den verlinkten Schriften von Unfallversicherung, Ländern und Herstellern.
@@ -198,6 +230,12 @@ Alle diese Räume sind im Entwurf enthalten.
 - Alarmierung: [Wachalarm in Wolfsburg](https://feuerwehr-wolfsburg.de/%C3%BCber-uns/informationen/alarmierung), [Alarmmonitore und Datenschutz](https://draeger-cloud.com/wissensdatenbank/alarmmonitor-client-mini-computer), [Datenschutz bei der Alarmierung, Brandenburg](http://mik.brandenburg.de/sixcms/media.php/9/Hinweise%20zum%20Datenschutz%20beim%20Betrieb%20von%20Alarmierungssystemen%20im%20Land%20Brandenburg.pdf)
 - Sirene: [Datenblatt ECN 1200-D](https://www.hoermann-ws.de/sites/warnsysteme/files/media/downloads/Hoermann_ECN_1200-D_Datenblatt_D_WEB_19.05.2026_0.pdf), [Reichweiten](https://www.hoermann-ws.de/de/produkte-services/service/faq)
 
+- Ampel: [Alarmausfahrt Eschweiler](https://service.eschweiler.de/detail/-/vr-bis-detail/dokument/1887491/download), [Oer-Erkenschwick](https://igh-vt-essen.de/referenz/alarmfahrten-feuerwehr-oer-erkenschwick), [Zuständigkeit](https://www.stvo2go.de/lichtsignalanlage-einrichten)
+- Tankstelle: [AwSV § 2](https://www.gesetze-im-internet.de/awsv/BJNR090500017.html), [LfU Bayern](https://www.lfu.bayern.de/wasser/umgang_mit_wgs/tankstellen/eigenverbrauchstankstellen/index.htm), [Treibstoff bei Stromausfall, BBK](https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/PiB/PiB-18-treibstoffversorgung-stromausfall.pdf?__blob=publicationFile&v=14)
+- Atemschutz-Übungsanlage: [DIN 14093:2026-03](https://www.dinmedia.de/de/norm/din-14093/398542074), [Raumgrößen und Streckenlängen, IdF NRW](https://lernkompass.idf.nrw/ilias.php?baseClass=ilrepositorygui&cmd=sendfile&cmdClass=ilObjFileGUI&cmdNode=wu:mm&ref_id=46632)
+- Brandübungscontainer: [FUK Mitte](https://www.fuk-mitte.de/sites/default/files/media_files/broschuere_branduebungsanlagen_mitte.pdf), [HFUK Nord](http://www.hfuknord.de/hfuk-wAssets/docs/service-und-downloads/download-praevention/Medienpakete/Die-sichere-Heissausbildung/Begleitheft-Die-sichere-Heissausbildung.pdf), [Gas oder Holz](http://www.wochenblatt.net/rielasingen-worblingen/c-panorama/hier-ueben-feuerwehrleute-die-grundlagen-fuer-den-brandeinsatz_a160495)
+- Solarertrag: [Ost-West mit 10 Grad](https://solar.red/flachdach); Ladepunkte: [GEIG](https://www.gesetze-im-internet.de/geig/BJNR035400021.html)
+
 ### Quellen für die Maße
 - Stellplätze, Tore, Vorplatz, Umkleiden, Übungshof: [DGUV zu DIN 14092-1](https://publikationen.dguv.de/widgets/pdf/download/article/1262), [Musterfeuerwehrhaus Hessen](https://innen.hessen.de/sites/innen.hessen.de/files/2026-01/handlungsempfehlung_musterfeuerwehrhaus_hessen_112025.pdf)
 - Fahrzeuge: [Landesfeuerwehrschule Hessen](https://hlfs.hessen.de/sites/hlfs.hessen.de/files/2023-11/bgm-sem_lernu_feuerwehrfahrzeugkonzeption_des_din-fnfw_01.00.00_0.pdf)
@@ -213,6 +251,7 @@ Alles liegt in `20 Ideen/Gebäude/Feuerwache Modell/` und braucht nur Python 3, 
 | `raeume.py` | alle Maße, Räume, Türen und die Belegung; hier ändert man den Entwurf |
 | `bauteile.py`, `schmuck.py` | Wände, Bögen und Dächer; Girlanden, Löwen, Figuren |
 | `anbau.py` | Alarmflügel, Übungsturm, Rutschstangen, Alarmparkplatz |
+| `hof.py` | Falttore, Ampeln, Tankstelle, Übungshaus, Brandcontainer, Solar, Müllplatz |
 | `alarm.py` | Bildschirme, Lautsprecher, Alarmlampen, Sirene |
 | `einrichtung.py` | Fahrzeuge, Behälter und Möbel |
 | `plaene.py` | Lageplan, Grundrisse und Schnitte, aus dem 3D-Modell geschnitten |
