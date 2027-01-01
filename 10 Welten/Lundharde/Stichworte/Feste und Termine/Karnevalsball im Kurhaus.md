@@ -15,7 +15,7 @@ tags: [lundharde, stichwort, fest, entwurf]
 Letzter Samstag im Februar
 
 ## Stichworte
-- Kurhaus · formelbasiert · maskiert, mit Livemusik
+- Kursaal im Kurhaus · formelbasiert · maskiert, mit Livemusik
 
 ## Verbunden mit
 - [[Nesborg]]
