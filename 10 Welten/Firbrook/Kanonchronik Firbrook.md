@@ -6,6 +6,13 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2027-01-01 · `64a867a0` Merge pull request #123 from simonbartel6199-bot/claude/nachtpruefung-firbrook-2027-01-01
+
+**Fahrzeuge, Teams und Feste** (2)
+
+- Born (Cupra Born Endurance 170 kW 79 kWh): antrieb Elektromotor an der Hinterachse, 170 kW (231 PS), 310 Nm; Batterie 79 kWh netto (84 kWh brutto), Laden mit Wechselstrom 11 kW, mit Gleichstrom bis 183 kW; 0–100 → Elektromotor an der Hinterachse, 170 kW (231 PS), 310 Nm (Stand vor dem Facelift, abweichend von der Herstellerangabe 2026 — bewusst so); Batterie 79 kWh netto
+- Yaris (Toyota Yaris Hybrid 130 GR Sport): antrieb 1,5-l-Dreizylinder mit 92 PS und Elektromotor mit 80 PS, Systemleistung 96 kW (130 PS), 185 Nm; stufenlose Automatik, Frontantrieb; 0–100 km/h in 9,2 s, Höchstg → 1,5-l-Dreizylinder mit 92 PS und Elektromotor mit 84 PS, Systemleistung 96 kW (130 PS), 185 Nm; stufenlose Automatik, Frontantrieb; 0–100 km/h in 9,2 s, Höchstg
+
 ## 2026-12-31 · `b14655b3` Firbrook: Nachtprüfung 2026-12-31 abgearbeitet (Simon, 31.12.2026)
 
 **Fahrzeuge, Teams und Feste** (1)
