@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2027-01-01 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**17 Entwürfe, 62 offene Punkte in 28 Dateien.**
+**17 Entwürfe, 61 offene Punkte in 27 Dateien.**
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Lundharde.md (11)
 
@@ -165,12 +165,6 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Bundespolizei, Wasser | 81 | offen | *(offen)*: Modell und Baujahr der beiden Reservewagen für Sonderfahrzeuge · Maße des Tiguan, des Octavia, der Transporter und des Discovery · Tiefgang und Gesch |
-
-## Bände/Katastrophenschutzbuch_der_Lundharde.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Unterkunft südlich von Reetum | 97 | offen | *(offen)*: Adresse und Platz auf der Karte. |
 
 ## Bände/Politisches_Netz_der_Lundharde.md (1)
 
