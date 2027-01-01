@@ -61,7 +61,7 @@ Der Domchor ist der einzige Chor im Kreis, der auch auswärts singt, auf Einladu
 | Feld | Angabe |
 |---|---|
 | **Größe** | elf Leute |
-| **Probe** | montagabends in der Wandelhalle des Kurhauses (N-21) |
+| **Probe** | montagabends in der Wandelhalle des Kurhauses (N-21), von November bis März im Kursaal |
 
 - **Axel Braun (55), Leiter des Jazzensembles Nesborg** — wohnt in Reetum und pendelt zu den Proben.
 
@@ -191,6 +191,6 @@ Wie gut es läuft, hängt vom Jahr ab. Manchmal bleiben die Älteren bis zum Abe
 
 ## 9 · Eine Woche Musik
 
-**Montagabends** probt der Jazz in der Wandelhalle, **dienstags** singt das Gasthaus am Kai in Sandhörn. **Mittwochs** hat die Blaskapelle Probe, in der einen Woche in Reetum, in der nächsten in Nesborg, damit keine Seite immer den weiteren Weg hat. **Donnerstags** wird in der Marienkirche und in Nesborg zur gleichen Zeit geprobt.
+**Montagabends** probt der Jazz im Kurhaus, **dienstags** singt das Gasthaus am Kai in Sandhörn. **Mittwochs** hat die Blaskapelle Probe, in der einen Woche in Reetum, in der nächsten in Nesborg, damit keine Seite immer den weiteren Weg hat. **Donnerstags** wird in der Marienkirche und in Nesborg zur gleichen Zeit geprobt.
 
 **Sonntagnachmittags** liegen im Sommer die Picknickdecken vor dem Musikpavillon.

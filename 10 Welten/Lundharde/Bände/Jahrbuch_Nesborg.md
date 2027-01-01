@@ -65,7 +65,7 @@ dokumentart: register
 
 **2. Samstag im Februar — Jahreshauptversammlung der Freiwilligen Feuerwehr** · Schulungsraum der Wache · Wehrführerin Kirsten Dircksen · *formelbasiert* · Bericht, Beförderungen und Ehrungen
 
-**Letzter Samstag im Februar — Karnevalsball im Kurhaus** · Kurhaus · *formelbasiert* · maskiert, mit Livemusik
+**Letzter Samstag im Februar — Karnevalsball im Kurhaus** · Kursaal im Kurhaus · *formelbasiert* · maskiert, mit Livemusik
 
 ### März
 
@@ -141,7 +141,7 @@ dokumentart: register
 
 **3. Samstag im Oktober — Absegeln des Yachtclubs** · Yachthafen · Yachtclub Nesborg · *formelbasiert*
 
-**Letzter Sonntag im Oktober — Ende der Kursaison** · Kurhaus · Kurbetrieb Nesborg · *formelbasiert* · danach schließt das Kurhaus bis April; ein Teil der Läden im Marktviertel macht mit zu
+**Letzter Sonntag im Oktober — Ende der Kursaison** · Kurhaus · Kurbetrieb Nesborg · *formelbasiert* · danach ruht der Kurbetrieb im Kurhaus bis April, der Kursaal öffnet nur für Veranstaltungen und Proben; ein Teil der Läden im Marktviertel macht mit zu
 
 ### November
 
