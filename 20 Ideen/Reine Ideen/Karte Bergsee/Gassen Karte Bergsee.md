@@ -31,7 +31,7 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 
 ## Wie viele Menschen passen in die Stadt?
 
-**Ergebnis:** Mit den niedrigeren Häusern passen rund **49.200** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben, und die Stadt liegt unter Simons 50.000. In der Altstadt sind die gezeichneten Häuser gezählt, sonst ist geschätzt.
+**Ergebnis:** Mit den niedrigeren Häusern passen rund **49.600** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben, und die Stadt liegt unter Simons 50.000. In Altstadt und Klosterviertel sind die gezeichneten Häuser gezählt, sonst ist geschätzt.
 
 | Viertel | Einwohner | vorher Platz für | Geschosse im Mittel | Wohnanteil |
 |---|---|---|---|---|
@@ -41,13 +41,13 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 | **Theaterviertel** | 5.100 | 5.800 | 3,7 | 50 % |
 | **Barockviertel** | 5.900 | 7.000 | 3 | 60 % |
 | **Südviertel** | 4.400 | 5.000 | 3,5 | 70 % |
-| **Klosterviertel** | 2.100 | 2.900 | 2,2 | 70 % |
+| **Klosterviertel** | 2.500 | 2.900 | 2,2 | 70 % |
 | **Mühlenviertel** | 1.900 | 1.900 | 2 | 3 je Haus, 8 je Hof |
 | **Kurviertel** | 1.400 | 1.400 | 3 | 60 % |
 | **Ostviertel** | 4.000 | 4.400 | 2,5 und 2 | 80 %, außen 3 je Haus |
 | **Westviertel** | 0 | 0 | 1,6 | keine Wohnungen |
 | **Westhang, Südrand, Ostrand** | 1.300 | 1.300 | | noch nicht gezeichnet |
-| **zusammen** | **49.200** | **54.900** | | |
+| **zusammen** | **49.600** | **54.900** | | |
 
 Welche Geschosszahl für welchen Baustil üblich wäre, steht in [[Baustile Karte Bergsee]].
 
@@ -191,7 +191,15 @@ Rund 510 Häuser um Innenhöfe, 31 ha Nutzfläche. Das Art-déco-Hotel (91) fül
 - **Nördliche Klosterstraße (N 468), Südliche Klosterstraße (N 469):** umrunden den Klosterpark.
 - **Uferweg am Kloster (N 470), Gartenweg (N 471):** kleine Wege zum See und in die Gärten.
 
-Rund 390 Steinhäuser mit Gärten. Ein Block ist im Schnitt fast 1 ha groß.
+„Mach das“ (Simon, 01.01.2027, 23:49) zu Claudes Vorschlag, als Nächstes das Klosterviertel mit seinen romanischen Steinhäusern zu zeichnen.
+
+### Häuser im Klosterviertel *(Entwurf)*
+| Stil | Häuser | Wo |
+|---|---|---|
+| **Romanische Steinhäuser** | 420 | in den Blöcken bis 115 m um Klosterplatz, Kirche, Klausur und Wirtschaftshof, Haus an Haus |
+| **Häuser im Rundbogenstil** | 440 | weiter außen und am See, freistehend mit Gärten dazwischen |
+
+Im Mittel haben sie 2,2 Geschosse, zusammen sind es 18 ha Nutzfläche ohne die Uferzeile. Zum Klosterpark hin stehen keine Häuser, dort liegen die Gärten. Ein Block ist im Schnitt fast 1 ha groß. Maße und Abstände sind Vorschläge von Claude.
 
 ## Mühlenviertel
 

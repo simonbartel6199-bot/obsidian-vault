@@ -2399,7 +2399,7 @@
   }
  },
  "stadt": {
-  "einwohner": 49200,
+  "einwohner": 49600,
   "viertel": {
    "Altstadt": {
     "ha": 199.0,
@@ -2431,7 +2431,7 @@
    },
    "Klosterviertel": {
     "ha": 143.0,
-    "einwohner": 2100
+    "einwohner": 2500
    },
    "Mühlenviertel": {
     "ha": 139.0,
@@ -2621,7 +2621,7 @@
   },
   "klosterpark_ha": 43.6,
   "klostergarten_ha": 2.9,
-  "baeume": 13153,
+  "baeume": 14105,
   "gassen": {
    "Altstadt": {
     "einwohner": 11500,
@@ -2940,13 +2940,13 @@
     "tiefster_block_m": 46
    },
    "Klosterviertel": {
-    "einwohner": 2100,
+    "einwohner": 2500,
     "haeuser": {
      "Romanik und Rundbogenstil": {
-      "haeuser": 390,
+      "haeuser": 860,
       "geschosse": 2.2,
-      "nutzflaeche_ha": 15.1,
-      "platz_ew": 2100
+      "nutzflaeche_ha": 17.8,
+      "platz_ew": 2500
      }
     },
     "gassen": 79,
@@ -2964,7 +2964,7 @@
     ],
     "bauland_ha": 70.0,
     "gassen_ha": 12.9,
-    "ew_je_ha_block": 30,
+    "ew_je_ha_block": 36,
     "bruecken": 0,
     "bachbruecken": 0,
     "treppen": 0,
@@ -2985,7 +2985,15 @@
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 3.0,
-    "gezeichnet": {},
+    "gezeichnet": {
+     "haeuser": 860,
+     "stile": {
+      "Romanisches Steinhaus": 415,
+      "Haus im Rundbogenstil": 445
+     },
+     "geschosse": 2.23,
+     "grundflaeche_ha": 11.2
+    },
     "tiefster_block_m": 73
    },
    "Mühlenviertel": {
@@ -3193,11 +3201,11 @@
   },
   "bau": {
    "bedarf": {
-    "jahrgang": 566,
-    "grund": 2263,
-    "mittel": 3395,
-    "oben": 679,
-    "beruf": 1018
+    "jahrgang": 570,
+    "grund": 2282,
+    "mittel": 3422,
+    "oben": 684,
+    "beruf": 1027
    },
    "schulzentrum": {
     "Grundschule": 200,
@@ -4087,7 +4095,7 @@
   "flaeche": 97.0,
   "flaeche_streng": 92.9,
   "einwohner": 99.8,
-  "einwohner_streng": 99.3,
+  "einwohner_streng": 99.2,
   "laengste": 12.1,
   "viertel": {
    "Altstadt": {
@@ -4144,7 +4152,7 @@
     "laengste": 9.2,
     "anteil": 100.0,
     "streng": 98.4,
-    "ew": 2100
+    "ew": 2500
    },
    "Mühlenviertel": {
     "mittel": 3.7,

@@ -39,7 +39,7 @@ VIERTEL = [
     ("Theaterviertel", "beaux", 64.4, [(17200, 43500)], "Beaux-Arts: Theater, Museen, römisches Amphitheater, Häuser aus hellem Stein"),
     ("Barockviertel", "barock", 54.7, [(18000, 43600)], "barocke Stadterweiterung vor der Altstadt: Ämter, Bürgerhäuser, Stadtpark"),
     ("Südviertel", "wohn", 84.1, [(18550, 43830)], "Art déco: Häuser um Höfe, Art-déco-Hotel, Jugendstilbad, dazu die ältere Markthalle"),
-    ("Klosterviertel", "barock2", 14.7, [(19600, 43500), (19600, 42870), (19600, 43100)], "romanische Steinhäuser dicht am Kloster, weiter außen Rundbogenstil; Klosterkirche, Klostergarten und Klosterpark mit römischer Tempelruine"),
+    ("Klosterviertel", "barock2", 17.5, [(19600, 43500), (19600, 42870), (19600, 43100)], "romanische Steinhäuser dicht am Kloster, weiter außen Rundbogenstil; Klosterkirche, Klostergarten und Klosterpark mit römischer Tempelruine"),
     ("Mühlenviertel", "werk", 13.7, [(19100, 44000), (20000, 44050)], "Jugendstil-Landhäuser mit großen Gärten und Wohnhöfe, am Bach alte Mühlen und die Brauerei aus Backstein"),
     ("Ostviertel", "neogotik", 18.8, [(21050, 42500), (20600, 42300), (21500, 42900)], "am See Neugotik in rotem Backstein, außen Gartenstadt um 1910 mit Einfamilienhäusern und Wohnhöfen; Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring"),
     ("Westviertel", "werk", 0, [(16350, 43000)], "hinter den Gleisen, reines Gewerbegebiet ohne Wohnungen: Industrie, Güterbahnhof, locker verteilte Märkte in heutiger Bauweise"),
