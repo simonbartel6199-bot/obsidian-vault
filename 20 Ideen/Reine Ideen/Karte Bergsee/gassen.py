@@ -1,4 +1,4 @@
-"""Karte Bergsee: Straßen und Gassen, Viertel für Viertel. Fertig sind Altstadt, Hafenviertel und Bahnhofsviertel.
+"""Karte Bergsee: Straßen und Gassen, Viertel für Viertel. Gezeichnet sind alle elf Viertel innerhalb des Stadtrings; am losen Stadtrand folgen später Felder und Höfe.
 
 Vorgabe (Simon, 01.01.2027): In der Altstadt enge Gassen; bei den Gassen und Straßen Viertel für Viertel vorgehen; die großen Gebäude und Plätze stehen schon, die Straßen laufen außen herum. Die Stadt soll um die 50.000 Einwohner haben, in den Erdgeschossen an den Boulevards liegen vor allem Läden.
 So entsteht ein Viertel: Hauptgassen, Brücken und kleine Plätze stehen unten von Hand. Was dazwischen liegt, teilt das Skript mit leicht krummen Gassen, bis die Baublöcke klein genug sind. Gleicher Startwert, gleiches Ergebnis.
@@ -13,6 +13,10 @@ import verkehr as V
 ART = dict(haupt=("Hauptgasse", 20), gasse=("Gasse", 15), gang=("Gässchen, nur zu Fuß", 0))      # Name, Tempo der Feuerwehr in km/h (0 = zu eng)
 ART_N = dict(haupt=("Hauptstraße im Viertel", 35), gasse=("Nebenstraße", 30), gang=("Durchgang, nur zu Fuß", 0))      # außerhalb der Altstadt
 BEBAUT, NUTZ = .7, .75      # Anteil der Blockränder mit Häusern; Nutzfläche je m² Geschossfläche
+LOCKER = {"Klosterviertel": .3, "Mühlenviertel": .25, "Kurviertel": .3, "Ostviertel": .4, "Westviertel": .5}      # hier stehen die Häuser weiter auseinander
+WOHNEN = {"Altstadt": .6, "Hafenviertel": .45, "Bahnhofsviertel": .45, "Theaterviertel": .5, "Barockviertel": .6, "Südviertel": .7, "Klosterviertel": .7, "Mühlenviertel": .5, "Kurviertel": .6, "Ostviertel": .8, "Westviertel": 0}      # Annahme: so viel der Nutzfläche ist Wohnung, der Rest Läden, Büros, Hotels und Werkstätten
+QM_KOPF = 50      # m² Wohnfläche je Einwohner
+ERSTE = ("Altstadt", "Hafenviertel", "Bahnhofsviertel")      # zuerst gezeichnet; ihr Verlauf bleibt, wie er ist
 FEUERWEHR = 3.5      # so breit muss eine Gasse zwischen Häusern für ein Löschfahrzeug mindestens sein
 TREPPE = .10      # steilere Gässchen bekommen Stufen
 # Hauptgassen: Arbeitsname, Breite, Eckpunkte (x, y, Radius)
@@ -65,6 +69,120 @@ PLAN = {"Altstadt": dict(
     ],
     plaetze=[("Platz vor der Arena", 16985, 42691, 168, 50, 0), ("Platz an der Langen Querstraße", 16882, 42065, 80, 66, 0), ("Platz an der Nordkirche", 16864, 41700, 42, 66, 0)],
     zonen=[("Belle Époque", 8600, 126, 46, 0, (13, 12, 11), (19, 14, 4.4))],
+), "Theaterviertel": dict(
+    start=3, kz="N", farbe="#cfa653", wort="Straßen", art=ART_N, gross=1.9,
+    haupt=[
+        ("Theaterstraße", 18, [(17120, 42952, 0), (17120, 43408, 0)]),
+        ("Gleisstraße Süd", 16, [(16888, 43062, 0), (16846, 43290, 200), (16902, 43500, 300), (16948, 43700, 300), (16969, 43900, 300), (16969, 44384, 0)]),
+        ("Opernstraße", 16, [(16858, 43230, 0), (17386, 43230, 0)]),
+        ("Museumsstraße", 16, [(16876, 43408, 0), (17382, 43408, 0)]),
+        ("Arenaweg", 14, [(16922, 43580, 0), (17378, 43580, 0)]),
+        ("Schulstraße am Theater", 14, [(16957, 43760, 0), (17375, 43760, 0)]),
+        ("Südliche Querstraße", 16, [(16969, 44060, 0), (17369, 44060, 0)]),
+        ("Wachstraße", 14, [(16969, 44222, 0), (17366, 44222, 0)]),
+        ("Theaterkirchstraße", 16, [(17186, 43408, 0), (17186, 44384, 0)]),
+    ],
+    plaetze=[("Opernplatz", 17338, 43135, 84, 84, 0), ("Platz am Amphitheater", 17228, 43492, 84, 96, 0)],
+    zonen=[("Beaux-Arts", 8200, 126, 44, 0, (13, 12, 11), (19, 14, 4.2))],
+), "Barockviertel": dict(
+    start=4, kz="N", farbe="#d0ab3f", wort="Straßen", art=ART_N, gross=1.9,
+    haupt=[
+        ("Hofstraße", 18, [(17760, 43092, 0), (17760, 43840, 0)]),
+        ("Gymnasiumstraße", 16, [(18062, 43252, 0), (18062, 43840, 0)]),
+        ("Ordensstraße", 14, [(17540, 42975, 0), (17540, 43840, 0)]),
+        ("Kanzleistraße", 16, [(17441, 43250, 0), (17760, 43250, 0)]),
+        ("Mittlere Barockstraße", 16, [(17436, 43486, 0), (18325, 43486, 0)]),
+        ("Pfarrstraße", 14, [(17433, 43640, 0), (18280, 43640, 0)]),
+        ("Parkstraße", 18, [(17428, 43840, 0), (18221, 43840, 0)]),
+        ("Östlicher Parkweg", 12, [(18064, 43840, 0), (18064, 44372, 0)]),
+    ],
+    plaetze=[("Platz an der Hofkirche", 17715, 43190, 66, 76, 0), ("Platz an der Hofstraße", 17760, 43640, 80, 66, 0), ("Platz an der Gymnasiumstraße", 18062, 43486, 76, 70, 0)],
+    zonen=[("Barock", 7600, 122, 42, 0, (13, 12, 11), (16, 13, 3.6))],
+), "Südviertel": dict(
+    start=6, kz="N", farbe="#b98f6e", wort="Straßen", art=ART_N, gross=1.9,
+    haupt=[
+        ("Markthallenstraße", 18, [(18612, 43542, 0), (18580, 43700, 200), (18562, 43850, 200), (18520, 43970, 200), (18417, 44450, 0)]),
+        ("Flussstraße", 14, [(18832, 43660, 0), (18776, 43880, 300), (18690, 44090, 200), (18565, 44460, 0)]),
+        ("Badstraße am Markt", 14, [(18320, 43688, 0), (18583, 43688, 0)]),
+        ("Südkirchstraße", 16, [(18258, 43905, 0), (18766, 43905, 0)]),
+        ("Untere Querstraße", 14, [(18156, 44250, 0), (18636, 44250, 0)]),
+    ],
+    plaetze=[("Platz vor der Markthalle", 18400, 43588, 92, 60, 0)],
+    zonen=[("Wohnblöcke", 8400, 126, 46, 0, (13, 12, 11), (18, 13, 4))],
+), "Klosterviertel": dict(
+    start=2, kz="N", farbe="#a9b070", wort="Straßen", art=ART_N, gross=2.8, tief=75,      # am Westrand liegt der Löschweg schon in der Altstadt (Straße über dem Tunnel)
+    haupt=[
+        ("Nördliche Klosterstraße", 14, [(19342, 42960, 0), (19750, 42890, 400), (20200, 42845, 400), (20632, 42850, 0)]),
+        ("Südliche Klosterstraße", 14, [(19562, 43470, 0), (19690, 43492, 150), (19860, 43640, 200), (20130, 43684, 200), (20332, 43612, 0)]),
+        ("Uferweg am Kloster", 12, [(19535, 42786, 0), (19541, 43238, 0)]),
+        ("Gartenweg", 12, [(20200, 42642, 0), (20200, 42845, 0)]),
+        ("Pflegeheimstraße", 12, [(19562, 43300, 0), (19566, 43716, 0)]),
+    ],
+    plaetze=[],
+    zonen=[("Villen und Gärten", 13000, 170, 50, 0, (11, 10, 9), (18, 13, 3))],
+), "Mühlenviertel": dict(
+    start=7, kz="N", farbe="#a292a8", wort="Straßen", art=ART_N, gross=2.8, tief=65,
+    haupt=[
+        ("Mühlenstraße", 14, [(18868, 43903, 0), (19316, 43903, 0)]),
+        ("Brauereistraße", 12, [(18946, 43684, 0), (18926, 43903, 0)]),
+        ("Mühlenkirchstraße", 14, [(19216, 43724, 0), (19216, 43903, 100), (19186, 44100, 200), (19196, 44270, 0)]),
+        ("Untere Mühlenstraße", 14, [(18732, 44268, 0), (19262, 44268, 0)]),
+        ("Gärtnerweg", 12, [(18905, 44268, 0), (18905, 44434, 0)]),
+        ("Schulzentrumstraße West", 14, [(19506, 43736, 0), (19511, 43960, 300), (19552, 44195, 200), (19592, 44314, 0)]),
+        ("Schulzentrumstraße Süd", 14, [(19550, 44186, 0), (19980, 44126, 0)]),
+        ("Schulzentrumstraße Ost", 14, [(19958, 43830, 0), (19968, 44020, 300), (19998, 44218, 0)]),
+        ("Werkstattstraße", 12, [(19968, 44010, 0), (20240, 43990, 300), (20398, 44078, 0)]),
+        ("Sportplatzweg", 12, [(20284, 43742, 0), (20325, 43880, 200), (20330, 44035, 0)]),
+    ],
+    plaetze=[],
+    zonen=[("Werkstätten und Gärten", 12500, 165, 50, 0, (11, 10, 9), (17, 13, 3))],
+    ohne=[(18690, 43925), (18868, 43925), (18868, 44100), (18690, 44100)],      # Uferwiese zwischen Fluss und Freibad
+), "Kurviertel": dict(
+    start=9, kz="N", farbe="#b5bf72", wort="Straßen", art=ART_N, gross=2.8, tief=70,
+    haupt=[
+        ("Kurparkstraße", 14, [(16330, 40900, 0), (16283, 40985, 60), (16290, 41080, 100), (16398, 41285, 150), (16436, 41420, 200), (16440, 41560, 300), (16452, 41722, 0)]),
+        ("Badstraße", 14, [(16562, 40988, 0), (16521, 41098, 200), (16478, 41186, 100), (16420, 41240, 60), (16398, 41285, 0)]),
+        ("Villenstraße", 14, [(16418, 41345, 0), (16612, 41345, 0)]),
+        ("Gleisweg", 10, [(16440, 41610, 0), (16305, 41600, 60), (16240, 41440, 0)]),
+        ("Campingstraße", 10, [(16283, 40990, 0), (16215, 40988, 60), (16060, 40902, 100), (15992, 40868, 0)]),
+        ("Seehotelweg", 10, [(16098, 40640, 0), (16240, 40583, 0)]),
+    ],
+    plaetze=[], ohne=[(15500, 39900), (16300, 39900), (16300, 40490), (16050, 40560), (16100, 40680), (15990, 40790), (15880, 40830), (15500, 40830)],      # steiler Hangwald und Uferpark, bleibt unbebaut
+    zonen=[("Villen", 13500, 165, 50, 0, (10, 9, 8), (17, 14, 3))],
+), "Ostviertel": dict(
+    start=12, kz="N", farbe="#b399bd", wort="Straßen", art=ART_N, gross=6, tief=95,
+    haupt=[
+        ("Ostkirchallee", 14, [(20905, 41950, 0), (21146, 41950, 0)]),
+        ("Schulstraße Ost", 14, [(20764, 42200, 0), (21268, 42200, 0)]),
+        ("Gesamtschulstraße", 14, [(20664, 42380, 0), (21242, 42380, 0)]),
+        ("Lindenstraße", 14, [(20533, 42600, 0), (21122, 42600, 0)]),
+        ("Gartenstraße", 12, [(20620, 42740, 0), (21045, 42740, 0)]),
+        ("Ostplatzstraße", 12, [(20720, 42900, 0), (20958, 42900, 0)]),
+        ("Neugotische Straße", 14, [(20935, 42200, 0), (20935, 42900, 0)]),
+        ("Kurze Oststraße", 12, [(20722, 42380, 0), (20722, 42740, 0)]),
+        ("Krankenhausstraße", 14, [(21258, 42455, 0), (21892, 42455, 0)]),
+        ("Ostkirchstraße", 14, [(21266, 42455, 0), (21266, 43320, 300), (21305, 43524, 0)]),
+        ("Lange Oststraße", 14, [(20940, 43015, 0), (21802, 43015, 0)]),
+        ("Supermarktstraße", 12, [(20996, 43340, 0), (21270, 43340, 0)]),
+        ("Gärtnereistraße", 14, [(21640, 42455, 0), (21640, 43015, 0)]),
+        ("Hinter dem Krankenhaus", 12, [(21266, 42790, 0), (21640, 42790, 0)]),
+        ("Bachstraße Ost", 12, [(21296, 42150, 0), (21766, 42150, 0)]),
+        ("Aquäduktstraße", 12, [(21008, 41548, 0), (21190, 41548, 30), (21196, 41700, 60), (21262, 41802, 60), (21480, 41818, 200), (21614, 41818, 0)]),
+    ],
+    plaetze=[], teilung=[(20430, 42480), (20850, 43150), (21330, 42270), (20984, 41560), (20700, 41560), (20300, 42480)],      # darin Zone 0, außerhalb Zone 1
+    zonen=[("Villen und Reihenhäuser", 10500, 150, 46, 0, (12, 11, 10), (14, 12, 3)), ("Gewerbe im Grünen, ohne Wohnungen", 30000, 280, 70, 0, (12, 12, 12), (30, 18, 2))],
+), "Westviertel": dict(
+    start=13, kz="N", farbe="#9a8f9f", wort="Straßen", art=ART_N, gross=9, tief=120,
+    haupt=[
+        ("Industriestraße", 14, [(16070, 42008, 0), (16230, 42012, 60), (16318, 42070, 60), (16446, 42470, 200), (16462, 42700, 200), (16535, 42950, 200), (16570, 43300, 300), (16570, 43930, 200), (16672, 44110, 80), (16654, 44352, 0)]),
+        ("Großmarktstraße", 14, [(15968, 42612, 0), (16215, 42558, 200), (16448, 42484, 0)]),
+        ("Baumarktstraße", 14, [(16226, 43408, 0), (16785, 43408, 0)]),
+        ("Möbelstraße", 14, [(16230, 43665, 0), (16860, 43665, 0)]),
+        ("Autohausstraße", 14, [(16214, 43930, 0), (16570, 43930, 300), (16880, 43900, 0)]),
+        ("Betriebshofweg", 12, [(16420, 44165, 0), (16415, 44312, 0)]),
+    ],
+    plaetze=[],
+    zonen=[("Gewerbe", 40000, 300, 80, 0, (12, 12, 12), (40, 25, 1.6))],
 )}
 
 
@@ -134,17 +252,18 @@ def teilen(ring, zone, rng, enden):
 def _zone(s, P, m):
     """Nummer der Zone am Punkt m: In der Altstadt liegt der Kern innerhalb des Wallrings und westlich des Flusses."""
     if len(P["zonen"]) == 1: return 0
+    if "teilung" in P: from karte import innen; return int(not innen(_zu(np.array(P["teilung"], float)), np.array([m[0]]), np.array([m[1]])).any())
     W = {w["nr"]: w for w in s["wege"]}; wall = np.vstack([W["B 2"]["p"], W["B 6"]["p"]]); fl = s["fluss"]; q = wall[np.hypot(*(wall - m).T).argmin()]; return 0 if m[0] < fl[np.abs(fl[:, 1] - m[1]).argmin(), 0] and m[0] > q[0] and m[1] < 43200 and (m[1] < q[1] or m[0] > q[0] + 20) else 1
 
 
 def viertel(s, k, name, ab=1):
     """Gassennetz und Baublöcke eines Viertels."""
     from stadt import linie
-    from karte import duenn
+    from karte import duenn, innen
     P = PLAN[name]; v = next(q for q in s["viertel"] if q["name"] == name); a = np.vstack(v["ringe"]); B = Bild((*np.floor(a.min(0)) - 20, *np.ceil(a.max(0)) + 20), 2); alt = {w["id"]: w for w in k["verkehr"]["wege"]}; W = {w["nr"]: w for w in s["wege"]}; rng = np.random.default_rng(P["start"])
     im = np.zeros(B.X.shape, bool)
     for r in v["ringe"]: im ^= B.flaeche(r)
-    zub = [z for i in ("zubringer", "uferstrasse", "bergstrasse") for z in V._zuege(alt[i], ~alt[i]["tunnel"])]; bau = [q for q in s["bau"]["plaetze"] if B.drin(im, q["mitte"])]; platz = [q for q in s["plaetze"]] + [dict(name=n, p=_rechteck(*q)) for n, *q in P["plaetze"]]
+    zub = [z for i in ("zubringer", "uferstrasse", "bergstrasse") for z in V._zuege(alt[i], ~alt[i]["tunnel"])]; bau = [q for q in s["bau"]["plaetze"] if B.drin(im, q["mitte"]) and not q["frei"]]; platz = [q for q in s["plaetze"]] + [dict(name=n, p=_rechteck(*q)) for n, *q in P["plaetze"]]
     # Hauptgassen
     haupt = [dict(name=n, b=b, p=linie(e)) for n, b, e in P["haupt"]]; tree = lambda p: cKDTree(V.gleich(p, 4)); fl = s["fluss"]
     if P.get("mauer"):
@@ -159,7 +278,12 @@ def viertel(s, k, name, ab=1):
     for z in s["tunnel"]["rampen"]: B.linie(fest, z, 16)
     B.linie(fest, s["see"], 40); fest |= B.flaeche(s["see"]); B.linie(fest, fl, 32); B.linie(fest, s["bau"]["einkauf"], 8)
     for w in s["gleise"]: B.linie(fest, w["p"], w["breite"] / 2 + 10)
+    bach = []
+    for p in s["baeche"][:-1]:
+        if len(c := p[(p[:, 0] > B.r[0] - 900) & (p[:, 0] < B.r[2] + 900) & (p[:, 1] > B.r[1] - 900) & (p[:, 1] < B.r[3] + 900)]) > 1: bach.append(c); B.linie(fest, c, 11)      # beidseits des Bachs bleibt ein Grünstreifen
+    if name not in ERSTE: fest |= B.flaeche(s["kloster"]["park"]) | B.flaeche(s["kloster"]["hof"])
     fest |= B.flaeche(s["bahnhof"]["gelaende"]) | B.flaeche(s["bahnhof"]["gebaeude"])
+    if "ohne" in P: fest |= B.flaeche(np.array(P["ohne"], float))
     for q in platz: fest |= B.flaeche(q["p"])
     for q in bau: e = np.zeros(B.X.shape, bool); e |= B.flaeche(q["grund"]); fest |= nd.binary_dilation(e, iterations=2) if q["art"] != "platz" else e
     frei = im & ~fest
@@ -182,7 +306,7 @@ def viertel(s, k, name, ab=1):
         r = B.ringe(t); aussen = max(r, key=_fl); assert sum(_fl(x) > 300 for x in r) == 1, ("Insel im Block", name, [x.mean(0).round() for x in r]); ring = duenn(aussen, 1.5)[:-1]; zone = P["zonen"][_zone(s, P, ring.mean(0))]
         for g, st in teilen(ring, zone, rng, enden): neben.append(dict(name="", b=zone[5][min(st, 2)], p=g, stufe=st))
     # Enden bis zur Mitte des Nachbarn verlängern
-    achsen = [(w["p"], w["breite"] / 2 + (16 if w["art"] == "ufer" else 8)) for w in s["wege"]] + [(s["bau"]["einkauf"], 18)] + [(w["p"], w["b"] / 2 + 6) for w in haupt]; baum = [(tree(p), V.gleich(p, 4), d) for p, d in achsen]; mitte = [np.asarray(q["p"]).mean(0) for q in platz]
+    achsen = [(w["p"], w["breite"] / 2 + (16 if w["art"] == "ufer" else 8)) for w in s["wege"]] + [(s["bau"]["einkauf"], 18)] + [(w["p"], w["b"] / 2 + 6) for w in haupt] + [(z, 26) for z in zub if name not in ERSTE]; baum = [(tree(p), V.gleich(p, 4), d) for p, d in achsen]; mitte = [np.asarray(q["p"]).mean(0) for q in platz]
     wege = [dict(w, art="haupt") for w in haupt] + [dict(w, art="gasse" if w["b"] >= FEUERWEHR else "gang") for w in neben]
     for w in wege:
         p = w["p"]; kopf = []
@@ -196,12 +320,14 @@ def viertel(s, k, name, ab=1):
         if gr[i] < 260: continue
         o = obj[i - 1]; t = l[o] == i
         if nd.distance_transform_edt(np.pad(t, 1)).max() < 6: continue      # schmale Reste sind kein Bauland
-        B2 = Bild((B1.x[o[1].start] - .5, B1.y[o[0].start] - .5, B1.x[o[1].stop - 1] + .5, B1.y[o[0].stop - 1] + .5), 1); r = max(B2.ringe(t, 1), key=_fl); bloecke.append(dict(p=duenn(r, .6)[:-1], zone=(zo := _zone(s, P, r.mean(0))), rand=float((nd.distance_transform_edt(np.pad(t, 1))[1:-1, 1:-1][t] <= P["zonen"][zo][6][1]).sum()), ha=gr[i] / 1e4, tief=float(weg[o][t].max())))
+        B2 = Bild((B1.x[o[1].start] - .5, B1.y[o[0].start] - .5, B1.x[o[1].stop - 1] + .5, B1.y[o[0].stop - 1] + .5), 1); rr = sorted(B2.ringe(t, 1), key=_fl); r = rr[-1]; zo = _zone(s, P, r.mean(0)); rand = float((nd.distance_transform_edt(np.pad(t, 1))[1:-1, 1:-1][t] <= P["zonen"][zo][6][1]).sum())
+        teile = [x for x in rr if _fl(x) > 260 and (x is r or not innen(_zu(r), *x.mean(0)[:, None]).any())]; summe = sum(map(_fl, teile))      # Blöcke, die nur an einer Ecke zusammenhängen, zählen einzeln
+        for x in teile: bloecke.append(dict(p=duenn(x, .6)[:-1], zone=zo, rand=rand * _fl(x) / summe, ha=gr[i] / 1e4 * _fl(x) / summe, tief=float(weg[o][t].max())))
     # Nummern von Nord nach Süd, Hauptgassen zuerst; Höhen und Steigung
     hoch = s["hoehe"]; rest = sorted((w for w in wege if w["art"] != "haupt"), key=lambda w: (w["p"][len(w["p"]) // 2][1] // 90, w["p"][len(w["p"]) // 2][0]))
     wege = [w for w in wege if w["art"] == "haupt"] + rest
     for i, w in enumerate(wege):
-        p = V.gleich(w["p"], 6); z = hoch(p); t = V.strecke(p); w.update(nr=f"{P['kz']} {i + ab}", artname=P.get("art", ART)[w["art"]][0], tempo=P.get("art", ART)[w["art"]][1], laenge=float(t[-1]), bruecke=bool((ueber := cKDTree(V.gleich(fl, 5)).query(V.gleich(w["p"], 2))[0] < 33).any() and w["name"][:5] != "Fluss")); w["steg"] = V.gleich(w["p"], 2)[ueber]; z = nd.gaussian_filter1d(z, 2, mode="nearest"); w["steigung"] = 0. if w["bruecke"] or t[-1] < 12 else float(np.abs(np.diff(z) / np.diff(t)).max()); w["treppe"] = w["steigung"] > TREPPE and w["art"] == "gang"; w["hoehe"] = (float(z.min()), float(z.max()))
+        p = V.gleich(w["p"], 6); z = hoch(p); t = V.strecke(p); w.update(nr=f"{P['kz']} {i + ab}", artname=P.get("art", ART)[w["art"]][0], tempo=P.get("art", ART)[w["art"]][1], laenge=float(t[-1]), bruecke=bool((ueber := (ab_fl := cKDTree(V.gleich(fl, 5)).query(V.gleich(w["p"], 2))[0]) < 33).any() and ab_fl.min() < 8)); w["steg"] = V.gleich(w["p"], 2)[ueber]; w["bach"] = [q for c in bach for q in [V.gleich(w["p"], 2)[cKDTree(V.gleich(c, 3)).query(V.gleich(w["p"], 2))[0] < 9]] if len(q) > 3]; z = nd.gaussian_filter1d(z, 2, mode="nearest"); w["steigung"] = 0. if w["bruecke"] or t[-1] < 12 else float(np.abs(np.diff(z) / np.diff(t)).max()); w["treppe"] = w["steigung"] > TREPPE and w["art"] == "gang"; w["hoehe"] = (float(z.min()), float(z.max()))
     return dict(name=name, wege=wege, bloecke=bloecke, plaetze=platz[len(s["plaetze"]):], r=B.r, bild=dict(im=im, frei=int((im & ~fest).sum() * 4)))
 
 
@@ -216,18 +342,18 @@ def pruefen(s, k, e):
     from scipy.sparse import coo_matrix
     from scipy.sparse.csgraph import connected_components
     from karte import innen
-    fehler = []; n = len(e["wege"]); P = [V.gleich(w["netz"], 2) for w in e["wege"]]; fest = [V.gleich(w["p"], 3) for w in s["wege"]] + [V.gleich(s["bau"]["einkauf"], 3)]; fl = [np.vstack([V.gleich(_zu(np.asarray(q["p"])), 2), np.asarray(q["p"]).mean(0)[None]]) for q in s["plaetze"] + e["plaetze"]] + [V.gleich(_zu(q["grund"]), 2) for q in s["bau"]["plaetze"]]
+    fehler = []; n = len(e["wege"]); P = [V.gleich(w["netz"], 2) for w in e["wege"]]; alt = {w["id"]: w for w in k["verkehr"]["wege"]}; fest = [V.gleich(w["p"], 3) for w in s["wege"]] + [V.gleich(z, 3) for i in ("zubringer", "uferstrasse", "bergstrasse") for z in V._zuege(alt[i], ~alt[i]["tunnel"])] + [V.gleich(s["bau"]["einkauf"], 3)]; fl = [np.vstack([V.gleich(_zu(np.asarray(q["p"])), 2), np.asarray(q["p"]).mean(0)[None]]) for q in s["plaetze"] + e["plaetze"]] + [V.gleich(_zu(q["grund"]), 2) for q in s["bau"]["plaetze"]]
     alle = P + fest + fl; wer = np.repeat(np.arange(len(alle)), [len(p) for p in alle]); t = cKDTree(np.vstack(alle)); q = t.query_pairs(7, output_type="ndarray"); a, b = wer[q[:, 0]], wer[q[:, 1]]; m = (a != b); _, c = connected_components(coo_matrix((np.ones(m.sum()), (a[m], b[m])), shape=(len(alle),) * 2), directed=False); lose = [e["wege"][i]["nr"] for i in range(n) if c[i] != c[n + 1]]
     if lose: fehler.append(("nicht angeschlossen", lose))
     for w in e["wege"]:
         p = V.gleich(w["p"], 2)[1:-1]
         for o in s["bau"]["plaetze"]:
-            if o["art"] != "platz" and len(p) and innen(_zu(o["grund"]), p[:, 0], p[:, 1]).any(): fehler.append((w["nr"], w["name"], "auf", o["name"]))
+            if o["art"] != "platz" and not o["frei"] and len(p) and innen(_zu(o["grund"]), p[:, 0], p[:, 1]).any(): fehler.append((w["nr"], w["name"], "auf", o["name"]))
         d = cKDTree(V.gleich(s["fluss"], 5)).query(p)[0] if len(p) else np.array([99]); w["art"] != "haupt" and d.min() < 30 and fehler.append((w["nr"], "im Fluss"))
         if innen(s["see"], p[:, 0], p[:, 1]).any(): fehler.append((w["nr"], "im See"))
         if w["steigung"] > .16: fehler.append((w["nr"], "zu steil", round(w["steigung"], 2)))
     for b_ in e["bloecke"]:
-        if b_["tief"] > 50: fehler.append(("Block zu weit vom Löschweg", b_["p"].mean(0).round().tolist(), round(b_["tief"])))
+        if b_["tief"] > PLAN[e["name"]].get("tief", 50): fehler.append(("Block zu weit vom Löschweg", b_["p"].mean(0).round().tolist(), round(b_["tief"])))
         if b_["ha"] > PLAN[e["name"]].get("gross", 1.1): fehler.append(("Block zu groß", b_["p"].mean(0).round().tolist(), round(b_["ha"], 2)))
     return fehler
 
@@ -235,13 +361,13 @@ def pruefen(s, k, e):
 def haeuser(s, e):
     """Wie viele Häuser und wie viel Nutzfläche passen an die Blockränder? Je Zone."""
     aus = {}
-    for i, (n, *_, (b, t, g)) in enumerate(PLAN[e["name"]]["zonen"]): a = sum(q["rand"] for q in e["bloecke"] if q["zone"] == i) * BEBAUT; aus[n] = dict(haeuser=int(round(a / b / t, -1)), geschosse=g, nutzflaeche_ha=round(a * g * NUTZ / 1e4, 1))
+    for i, (n, *_, (b, t, g)) in enumerate(PLAN[e["name"]]["zonen"]): a = sum(q["rand"] for q in e["bloecke"] if q["zone"] == i) * LOCKER.get(e["name"], BEBAUT); aus[n] = dict(haeuser=int(round(a / b / t, -1)), geschosse=g, nutzflaeche_ha=round(float(a) * g * NUTZ / 1e4, 1), platz_ew=int(round(float(a) * g * NUTZ * WOHNEN[e["name"]] * (i == 0 or e["name"] == "Altstadt") / QM_KOPF, -2)))
     return aus
 
 
 def werte(s, e):
     v = next(q for q in s["viertel"] if q["name"] == e["name"]); h = np.array([b["ha"] for b in e["bloecke"]]); km = lambda a: round(sum(w["laenge"] for w in e["wege"] if w["art"] == a) / 1000, 1); q = [w["p"] for w in e["wege"]]
-    return dict(einwohner=v["ew"], haeuser=haeuser(s, e), gassen=len(e["wege"]), km=dict(haupt=km("haupt"), gasse=km("gasse"), gang=km("gang")), bloecke=len(h), block_ha_mittel=round(float(h.mean()), 2), block_ha=[round(float(x), 2) for x in np.percentile(h, (10, 50, 90))], bauland_ha=round(float(h.sum()), 1), gassen_ha=round(e["bild"]["frei"] / 1e4 - float(h.sum()), 1), ew_je_ha_block=round(v["ew"] / h.sum()), bruecken=sum(w["bruecke"] for w in e["wege"]), treppen=sum(w["treppe"] for w in e["wege"]), plaetze=len(e["plaetze"]), tiefster_block_m=round(max(b["tief"] for b in e["bloecke"])))
+    return dict(einwohner=v["ew"], haeuser=haeuser(s, e), gassen=len(e["wege"]), km=dict(haupt=km("haupt"), gasse=km("gasse"), gang=km("gang")), bloecke=len(h), block_ha_mittel=round(float(h.mean()), 2), block_ha=[round(float(x), 2) for x in np.percentile(h, (10, 50, 90))], bauland_ha=round(float(h.sum()), 1), gassen_ha=round(e["bild"]["frei"] / 1e4 - float(h.sum()), 1), ew_je_ha_block=round(v["ew"] / h.sum()), bruecken=sum(w["bruecke"] for w in e["wege"]), bachbruecken=sum(len(w["bach"]) > 0 for w in e["wege"]), treppen=sum(w["treppe"] for w in e["wege"]), plaetze=len(e["plaetze"]), tiefster_block_m=round(max(b["tief"] for b in e["bloecke"])))
 
 
 # ---- Zeichnen ----
@@ -252,7 +378,7 @@ def wahr(s, _pf):
     for e in s["gassen"].values():
         o.append(f'<g id="gassen-{e["name"].lower()}" stroke-linejoin="round" stroke-linecap="round"><!-- {len(e["bloecke"])} Baublöcke (Entwurf) --><path fill="{PLAN[e["name"]]["farbe"]}" stroke="#7a4a3a" stroke-width=".8" d="{"".join(_pf(b["p"], True) for b in e["bloecke"])}"/><g fill="none" stroke="{STRASSE}">')
         for w in sorted(e["wege"], key=lambda w: w["b"]):
-            d = _pf(w["netz"], tol=.15); o.append(f'<!-- {w["nr"]}{" " + w["name"] if w["name"] else ""}, {w["artname"]}, {w["b"]:g} m breit, {w["laenge"]:.0f} m (Entwurf) -->' + (f'<path d="{_pf(w["steg"])}" stroke="#3a3a3a" stroke-width="{w["b"] + 3:g}" stroke-linecap="butt"/>' if w["bruecke"] else "") + f'<path d="{d}" stroke-width="{w["b"]:g}"/>')
+            d = _pf(w["netz"], tol=.15); o.append(f'<!-- {w["nr"]}{" " + w["name"] if w["name"] else ""}, {w["artname"]}, {w["b"]:g} m breit, {w["laenge"]:.0f} m (Entwurf) -->' + (f'<path d="{_pf(w["steg"])}" stroke="#3a3a3a" stroke-width="{w["b"] + 3:g}" stroke-linecap="butt"/>' if w["bruecke"] else "") + "".join(f'<path d="{_pf(q)}" stroke="#3a3a3a" stroke-width="{w["b"] + 3:g}" stroke-linecap="butt"/>' for q in w["bach"]) + f'<path d="{d}" stroke-width="{w["b"]:g}"/>')
         o.append(f'</g><g fill="{STRASSE}">' + "".join(f'<!-- {q["name"]} --><path d="{_pf(q["p"], True)}"/>' for q in e["plaetze"]) + "</g></g>")
     return "\n".join(o)
 
@@ -268,14 +394,16 @@ def blatt(k, name):
     t = s["tunnel"]; w(f'<!-- Altstadttunnel --><path fill="none" stroke="#3b4a63" stroke-width="5" stroke-opacity=".55" stroke-dasharray="22 14" d="{_pf(t["p"])}{_pf(t["ast"])}"/>'); w('<g id="schrift" text-anchor="middle" paint-order="stroke" stroke="#fffdf6" stroke-linejoin="round">')
     for q in e["wege"]:
         p = q["p"]; L = V.strecke(p); haupt = q["art"] == "haupt"
-        for f in {"Chorgasse": (.75,), "Rathausgasse": (.45,), "Mauergasse": (.2, .72), "Kirchgasse": (.4,), "Seegasse": (.2, .6), "Hafenstraße": (.2, .61), "Seehotelstraße": (.3,), "Kaufhausstraße": (.43,), "Arenastraße": (.22, .46, .62), "Passagenstraße": (.6,)}.get(q["name"], (.5,) if not haupt or L[-1] < 420 else (.22, .72)):
+        for f in {"Chorgasse": (.75,), "Rathausgasse": (.45,), "Mauergasse": (.2, .72), "Kirchgasse": (.4,), "Seegasse": (.2, .6), "Hafenstraße": (.2, .61), "Seehotelstraße": (.3,), "Kaufhausstraße": (.43,), "Arenastraße": (.22, .46, .62), "Passagenstraße": (.6,), "Theaterstraße": (.2,), "Theaterkirchstraße": (.27, .52), "Südliche Querstraße": (.25,), "Hofstraße": (.4,), "Ordensstraße": (.2, .62), "Gymnasiumstraße": (.25, .88), "Östlicher Parkweg": (.6,), "Untere Querstraße": (.25,), "Uferweg am Kloster": (.75,), "Nördliche Klosterstraße": (.35, .75), "Neugotische Straße": (.42,), "Kurze Oststraße": (.3,), "Ostkirchstraße": (.17, .68), "Gärtnereistraße": (.3,)}.get(q["name"], (.5,) if not haupt or L[-1] < 420 else (.22, .72)):
             m = [float(np.interp(L[-1] * f, L, p[:, i])) for i in (0, 1)]; a, c = ([float(np.interp(L[-1] * f + d, L, p[:, i])) for i in (0, 1)] for d in (-12, 12)); g = np.degrees(np.arctan2(c[1] - a[1], c[0] - a[0])); g = (g + 90) % 180 - 90
             w(f'<text transform="translate({m[0]:.1f} {m[1]:.1f}) rotate({g:.0f})" y="{5 if haupt else 2.5}" font-size="{15 if haupt else 7.5}" stroke-width="{4 if haupt else 1.8}"{" font-weight=" + chr(34) + "700" + chr(34) if haupt else ""}>{q["nr"]}{" " + q["name"] if haupt else ""}</text>')
     for q in s["wege"] + [dict(nr=nr, p=z) for nr, z in land]:
         p = V.gleich(q["p"], 10) if q["nr"][0] == "L" else q["p"]; d = (p[:, 0] > x0 + 60) & (p[:, 0] < x1 - 60) & (p[:, 1] > y0 + 60) & (p[:, 1] < y1 - 60)
         if d.sum() > 12: x, y = p[np.flatnonzero(d)[int(d.sum() * .42)]]; w(f'<text x="{x:.0f}" y="{y + 10:.0f}" font-size="30" stroke-width="7" font-weight="700" fill="#8f2f45">{q["nr"]}</text>')
     for q in s["bau"]["plaetze"]:
-        if x0 < q["mitte"][0] < x1 and y0 < q["mitte"][1] < y1: w(f'<text x="{q["mitte"][0]:.0f}" y="{q["mitte"][1] + 6:.0f}" font-size="17" stroke-width="4" font-weight="700" fill="#3a2a22">{q["name"].replace("&", "&amp;")}</text>')
+        if x0 < q["mitte"][0] < x1 and y0 < q["mitte"][1] < y1: 
+            teile = q["name"].replace("&", "&amp;").replace(" und ", " und|").split("|") if len(q["name"]) > 20 and " und " in q["name"] else [q["name"].replace("&", "&amp;")]; n = len(teile)
+            for i, z_ in enumerate(teile): w(f'<text x="{q["mitte"][0]:.0f}" y="{q["mitte"][1] + 6 + (i - (n - 1) / 2) * 19:.0f}" font-size="17" stroke-width="4" font-weight="700" fill="#3a2a22">{z_}</text>')
     for x, y, n in ((18130, 42842, "Domplatz"), (18205, 42780, "Kathedrale"), (17990, 42540, "Einkaufsstraße"), (18440, 43200, "Südplatz")) if name == "Altstadt" else (): w(f'<text x="{x}" y="{y}" font-size="17" stroke-width="4" font-weight="700" fill="#5a1620">{n}</text>')
     X, y = x0 + 50, y0 + h; w(f'</g></g><rect x="{x0 + 3}" y="{y0 + 3}" width="{b - 6}" height="{h - 6}" fill="none" stroke="#2a2622" stroke-width="6"/><g id="zeichenerklaerung"><text x="{X}" y="{y + 75}" font-size="62" font-weight="700">{name}, {titel}</text><text x="{X}" y="{y + 120}" font-size="28">Karte Bergsee, Entwurf. {z["gassen"]} {wort} mit {ko(sum(z["km"].values()))} km, {z["bloecke"]} Baublöcke. Alle Namen sind Arbeitsnamen.</text>')
     for i, (f, d, t_) in enumerate([(STRASSE, min(18, max(3, np.mean(l))), f"{A[a][0]}, {ko(min(l), 1 if min(l) % 1 else 0)}{f' bis {ko(max(l), 1 if max(l) % 1 else 0)}' if max(l) > min(l) else ''} m") for a in A if (l := [w_["b"] for w_ in e["wege"] if w_["art"] == a])] + [(P["farbe"], 26, "Baublock")]): w(f'<g transform="translate({X + i % 2 * 620} {y + 180 + i // 2 * 60})"><path d="M0,0h90" stroke="{P["farbe"]}" stroke-width="30"/><path d="M0,0h90" stroke="{f}" stroke-width="{d}"/><text x="110" y="10" font-size="28">{t_}</text></g>')

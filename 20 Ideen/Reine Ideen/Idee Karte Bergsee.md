@@ -61,6 +61,10 @@ Was ich noch gerne hätte: im Kurviertel ein altes römisches Bad (Bath gibt hie
 
 „Wie viele Häuser und wie viele Einwohner hätten wir in der Altstadt? Wir sollten nicht aus den Augen verlieren, dass wir um die 50.000 Einwohner wollen. Zugute kommt natürlich, dass das Westviertel reines Gewerbegebiet ist und das Ostviertel auch nur in der inneren Hälfte bewohnt wird. Auch werden wir an den Boulevards in den Erdgeschossen vor allem Läden haben und irgendwo Büros unterbringen müssen. Aber an sich sieht es gut aus“ (Simon, 01.01.2027, 20:21)
 
+„Das mit dem Westviertel passt. Dann machen wir da einen der Kategorie Globus hin, gigantisch groß und viel Parkplatz. Der ist dann für die ganze westliche Hälfte der Stadt der Supermarkt. Wir zeichnen erstmal alle Viertel. Wenn wir bei über 55.000 rauskommen lassen wir uns was einfallen. Ich hab schon ein paar Ideen. Und einige Viertel haben nicht so viel bebaubare Fläche. Und es kommen natürlich noch Pflegeheime, ein paar Wertstoffhöfe, Tankstellen am Stadtrand, den Kurpark können wir größer machen und um ein Wellnesbad mit Freibad ergänzen. Ins Südviertel kommt noch ein Jugendstilbad und zwischen Südviertel und Mühlenviertel ein Freibad im Stil der Waschmühle Kaiserslautern und Thermalfreibad Heidelberg. Der Campingplatz braucht auch noch eine eingezeichnete Fläche“ (Simon, 01.01.2027, 20:50)
+
+„Und noch ein paar mittelalterliche Reste und 1-2 römische Ruinen.“ (Simon, 01.01.2027, 20:51)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -92,7 +96,7 @@ Steht in [[Verkehr Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Ver
 
 ## Stadt
 Steht in [[Stadt Karte Bergsee]] (Entwurf), dazu der Plan [[Karte Bergsee Stadtplan.svg]].
-Arena, Stadion, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]], die Straßen und Gassen der fertigen Viertel in [[Gassen Karte Bergsee]], die Fahrzeiten der Feuerwehr in [[Feuerwehr Karte Bergsee]].
+Arena, Stadion, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]], die Straßen und Gassen aller dichten Viertel in [[Gassen Karte Bergsee]], die Fahrzeiten der Feuerwehr in [[Feuerwehr Karte Bergsee]].
 
 ## Höfe
 Stehen in [[Höfe Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Höfe.svg]] und die Pläne [[Karte Bergsee Hofpläne.svg]]. Jeder Hof auf einen Blick: [[Hofregister Karte Bergsee]].
@@ -160,13 +164,14 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `strassen.py` | Landstraßen, Zufahrten, Feldwege und die Register; die Stationen stehen oben in `LAND`. `python3 strassen.py` sucht die Linien neu, das dauert einige Minuten |
 | `Große Gebäude Karte Bergsee.md` | Arena, Stadion, Schulen, Kirchen, Parks und Gewerbe |
 | `Feuerwehr Karte Bergsee.md` | Fahrzeiten von beiden Wachen in alle Viertel |
-| `Gassen Karte Bergsee.md` | Straßen und Gassen von Altstadt, Hafenviertel und Bahnhofsviertel, Häuser und Einwohner |
+| `Gassen Karte Bergsee.md` | Straßen und Gassen der elf dichten Viertel, Häuser und Einwohner |
 | `gassen.py` | zeichnet das Gassennetz und je Viertel ein Blatt |
 | `Karte Bergsee Altstadt.svg` | die Altstadt groß, mit den Nummern aller Gassen |
 | `Karte Bergsee Hafenviertel.svg` | das Hafenviertel groß, mit den Nummern aller Straßen |
 | `Karte Bergsee Bahnhofsviertel.svg` | das Bahnhofsviertel groß, mit den Nummern aller Straßen |
+| `Karte Bergsee Theaterviertel.svg`, `Barockviertel.svg`, `Südviertel.svg`, `Klosterviertel.svg`, `Mühlenviertel.svg`, `Kurviertel.svg`, `Ostviertel.svg`, `Westviertel.svg` | die übrigen dichten Viertel groß, mit den Nummern aller Straßen |
 | `feuerwehr.py` | die Rechnung dazu und das Blatt Feuerwehr |
-| `bauplaetze.py` | Lage und Maße der 68 Bauplätze, Schulrechnung, Parks |
+| `bauplaetze.py` | Lage und Maße der 87 Bauplätze, Schulrechnung, Parks |
 | `stadt.py` | das Gerüst der Stadt; Eckpunkte, Viertel und Dichten stehen oben in `WEGE` und `VIERTEL` |
 | `wegenetz.npz` | die festgelegten Linien der Landstraßen, Zufahrten und Feldwege |
 | `hoefe.py` | die 20 Höfe; Standorte und Platzbedarf stehen oben in `STANDORTE`, `LAGE` und `BEDARF` |

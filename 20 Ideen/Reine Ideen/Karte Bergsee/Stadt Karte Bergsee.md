@@ -65,7 +65,7 @@ B = Boulevard ohne Autos, zusammen 25,0 km. S = Stadtstraße für Autos, zusamme
 
 | Abschnitt | Länge |
 |---|---|
-| Uferpark und Campingplatz | 1,3 km |
+| Uferpark | 1,3 km |
 | Promenade | 0,8 km |
 | Hafen mit Fähranleger | 0,4 km |
 | Altstadtkai | 2,0 km |
@@ -87,17 +87,19 @@ Am Fähranleger sind zwei Stege von 110 m, ein Kai, ein Platz und Raum für ein 
 Die Grundrisse zeigen nur, dass der Platz reicht. Entworfen ist noch nichts.
 
 ## Große Gebäude und Plätze
-Arena, Stadion, Oper, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]]. Die Straßen und Gassen der fertigen Viertel und die Rechnung zu Häusern, Läden und Büros stehen in [[Gassen Karte Bergsee]], die Fahrzeiten der Feuerwehr in [[Feuerwehr Karte Bergsee]].
+Arena, Stadion, Oper, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]]. Die Straßen und Gassen aller dichten Viertel und die Rechnung zu Häusern, Läden und Büros stehen in [[Gassen Karte Bergsee]], die Fahrzeiten der Feuerwehr in [[Feuerwehr Karte Bergsee]].
 
 ## Viertel
 
 „Wie viele Häuser und wie viele Einwohner hätten wir in der Altstadt? Wir sollten nicht aus den Augen verlieren, dass wir um die 50.000 Einwohner wollen. Zugute kommt natürlich, dass das Westviertel reines Gewerbegebiet ist und das Ostviertel auch nur in der inneren Hälfte bewohnt wird. Auch werden wir an den Boulevards in den Erdgeschossen vor allem Läden haben und irgendwo Büros unterbringen müssen. Aber an sich sieht es gut aus“ (Simon, 01.01.2027, 20:21)
 
+„Wir zeichnen erstmal alle Viertel. Wenn wir bei über 55.000 rauskommen lassen wir uns was einfallen.“ (Simon, 01.01.2027, 20:50)
+
 | Viertel | Fläche | Einwohner | Gedanke |
 |---|---|---|---|
 | **Altstadt** | 199 ha | 15.000 | älter als der Rest, enge Gassen, Kathedrale; der Wallring umschließt den ältesten Kern |
 | **Hafenviertel** | 62 ha | 3.800 | Hotels, Kaufhäuser und Cafés am Fähranleger |
-| **Kurviertel** | 91 ha | 1.800 | Kurhaus, römisches Bad, Villen und Seehotels, am Westrand der Campingplatz |
+| **Kurviertel** | 91 ha | 1.800 | Kurhaus, Kurparks, römisches Bad, Wellnessbad, Villen und Seehotels, am Westrand der Campingplatz |
 | **Bahnhofsviertel** | 124 ha | 7.400 | Belle Époque: Mietshäuser, Passagen, Hotels |
 | **Theaterviertel** | 79 ha | 4.400 | Beaux-Arts: Theater, Museen, römisches Amphitheater, große Mietshäuser |
 | **Barockviertel** | 108 ha | 5.900 | barocke Stadterweiterung vor der Altstadt: Ämter, Bürgerhäuser, Stadtpark |
@@ -111,7 +113,7 @@ Arena, Stadion, Oper, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Geb
 | **Ostrand** | 492 ha | 700 | lose bebaut, Felder und Höfe, Hauptfriedhof, Badestrand |
 | **zusammen** | 2.297 ha | **49.800** | |
 
-Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe bleibt unter Simons Grenze von 50.000. Alle Namen sind Arbeitsnamen.
+Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe bleibt unter Simons Grenze von 50.000. Die gezeichneten Blöcke böten Platz für rund 64.500, siehe [[Gassen Karte Bergsee]]. Alle Namen sind Arbeitsnamen.
 
 ## Ändern
 Eckpunkte, Viertel und Dichten stehen oben in `stadt.py`. Danach `python3 karte.py` ausführen.
@@ -121,6 +123,5 @@ Eckpunkte, Viertel und Dichten stehen oben in `stadt.py`. Danach `python3 karte.
 - Kreuzung des Querboulevards B 5 mit dem Zubringer L 3.
 - Was über dem Zubringer-Tunnel zwischen Klosterboulevard und See liegt, etwa eine Allee als Rand der Altstadt.
 - Ob Autos auf die Fähre dürfen.
-- Gassen und Nebenstraßen der übrigen Viertel. Altstadt, Hafenviertel und Bahnhofsviertel sind gezeichnet.
-- Ob Grundschule (22), Kirche (48) und Supermarkt (11) im Westviertel bleiben, obwohl dort niemand wohnt.
+- Was mit dem Platz für mehr als 55.000 Einwohner geschieht. Simon hat dazu schon Ideen.
 - Felder und Höfe am Stadtrand, im Ostrand von Simon schon festgelegt (01.01.2027).

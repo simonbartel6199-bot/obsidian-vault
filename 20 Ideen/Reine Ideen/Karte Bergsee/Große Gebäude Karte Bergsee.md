@@ -7,7 +7,7 @@ tags: [idee]
 ---
 # Große Gebäude Karte Bergsee
 
-*(Entwurf)* Gehört zu [[Stadt Karte Bergsee]]. Was in die Stadt kommt, hat Simon festgelegt. Lage, Größe, Kinderzahlen und der Teil „Was noch in die Stadt muss“ sind Vorschläge von Claude, die Simon am 01.01.2027 mit zwei Änderungen bestätigt hat.
+*(Entwurf)* Gehört zu [[Stadt Karte Bergsee]]. Was in die Stadt kommt, hat Simon festgelegt. Lage, Größe, Kinderzahlen und der Teil „Was noch in die Stadt muss“ sind Vorschläge von Claude, die Simon am 01.01.2027 mit zwei Änderungen bestätigt hat. Lage und Maße der Plätze 69 bis 89 und des SB-Warenhauses sind neue Vorschläge.
 
 „Wir gehen bei den Gassen und Straßen viertel für viertel vor. Aber erstmal planen wir weitere große Gebäude und Plätze, damit wir die Straßen außenherum planen können. Was auf jeden Fall in die Stadt kommt ist die Arena zwischen den Häusern und das Fußballstadion am Wasser in diese Stadt. Wir brauchen einen Kurpark, eine Oper, einen Stadtpark im Ähnlichen Stil wie der Park um das Footballstadion (den Park nehmen wir nur als Inspiration. Unsrer wird rechteckig und ohne Stadion), ein Schulzentrum mit allen Schulformen, dann alle Schulen mit Hof für alle schulberechtigten Kinder (das musst du ausrechen, die Stadt später soll einen etwas jüngeren Altersdurschnitt haben) im Ost- und Westviertel einen Supermarkt, eine Shoppingmall, am Rand von Ost- und Westviertel ein Cluster mit verschiedenen Geschäften des alltäglichen Bedarfs (Baumärkte, Drogerien, Möbelhäuser, Tierhandel, und was es sonst noch alles gibt (das kommt eher nach West). Schwimmbad, Bowlinghalle, Kletterpark, Autohäuser, Industrie, C&C, und uns fallen bestimmt noch Sachen ein)). Dazu Hauptfriedhof, ein großes Museum, Kino, Rathaus, in jedem Viertel (außer Klosterviertel) 1-2 Kirchen, eine Einkaufsstaßen, Marktplatz. Fällt dir was ein, was unbedingt in eine Stadt muss?“ (Simon, 01.01.2027)
 
@@ -18,6 +18,10 @@ Was ich noch gerne hätte: im Kurviertel ein altes römisches Bad (Bath gibt hie
 
 „Setzen wir eine kleine Wache dorthin. In den Ostrand würde ich später Felder und Höfe setzen, dann ist das im Grunde außerhalb und damit vertretbar. Damit können wir die Straßen und Gassen einzeichnen“ (Simon, 01.01.2027, 19:45)
 
+„Das mit dem Westviertel passt. Dann machen wir da einen der Kategorie Globus hin, gigantisch groß und viel Parkplatz. Der ist dann für die ganze westliche Hälfte der Stadt der Supermarkt. Wir zeichnen erstmal alle Viertel. Wenn wir bei über 55.000 rauskommen lassen wir uns was einfallen. Ich hab schon ein paar Ideen. Und einige Viertel haben nicht so viel bebaubare Fläche. Und es kommen natürlich noch Pflegeheime, ein paar Wertstoffhöfe, Tankstellen am Stadtrand, den Kurpark können wir größer machen und um ein Wellnesbad mit Freibad ergänzen. Ins Südviertel kommt noch ein Jugendstilbad und zwischen Südviertel und Mühlenviertel ein Freibad im Stil der Waschmühle Kaiserslautern und Thermalfreibad Heidelberg. Der Campingplatz braucht auch noch eine eingezeichnete Fläche“ (Simon, 01.01.2027, 20:50)
+
+„Und noch ein paar mittelalterliche Reste und 1-2 römische Ruinen.“ (Simon, 01.01.2027, 20:51)
+
 ![[Karte Bergsee Stadtplan.svg]]
 
 Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschläge weiße. Die Farbflächen sind Grundstücke, die kräftigen Formen mögliche Baukörper.
@@ -27,7 +31,7 @@ Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschlä
 |---|---|---|---|---|
 | 1 | **Fußballstadion am Wasser** | Hafenviertel | 234 × 171 m, 4,0 ha | 31.073 Plätze. Tribüne zur Straße in der Häuserzeile, Glasfront direkt am See. |
 | 2 | **Arena zwischen den Häusern** | Bahnhofsviertel | 170 × 130 m, 2,2 ha | rund 11.000 Plätze, Glasfront nach Süden zur Straße, links und rechts Häuser. |
-| 3 | **Kurpark mit Kurhaus** | Kurviertel | 360 × 120 m, 4,3 ha | Kurhaus, Trinkhalle und Musikpavillon, direkt am See. |
+| 3 | **Kurpark mit Kurhaus** | Kurviertel | 620 × 120 m, 7,4 ha | Kurhaus, Trinkhalle und Musikpavillon, direkt am See. Auf Simons Wunsch vergrößert, dazu kommt der Kurpark am Hang (70). |
 | 4 | **Stadtpark** | Barockviertel | 580 × 370 m, 21,5 ha | rechteckig, mit Orangerie, Palmenhaus, Teich, Alleen, Spielplätzen und Cafés nach dem Vorbild des Parks am Footballstadion, ohne Stadion. |
 | 5 | **Oper** | Theaterviertel | 125 × 80 m, 1,0 ha | mit Opernplatz zur Südallee. |
 | 6 | **Großes Museum** | Theaterviertel | 170 × 105 m, 1,8 ha | vier Flügel um zwei Höfe. |
@@ -35,7 +39,7 @@ Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschlä
 | 8 | **Rathaus** | Altstadt | 95 × 50 m, 0,5 ha | mit Turm am Marktplatz. |
 | 9 | **Marktplatz** | Altstadt | 120 × 90 m, 1,1 ha | Wochenmarkt zwischen Dom und Rathaus. |
 | 10 | **Shoppingmall** | Bahnhofsviertel | 165 × 100 m, 1,6 ha | als Galerie mit Glasdach hinter einer historischen Fassade, zwischen Bahnhof und Sternplatz. |
-| 11 | **Supermarkt West** | Westviertel | 100 × 70 m, 0,7 ha | mit Stellplätzen an der Weststraße. |
+| 11 | **SB-Warenhaus West** | Westviertel | 420 × 340 m, 14,3 ha | der Supermarkt für die ganze westliche Stadthälfte: Gebäude 240 × 136 m, rund 2.000 Stellplätze, Tankstelle und Waschstraße, heutige Bauweise. |
 | 12 | **Supermarkt Ost** | Ostviertel | 100 × 70 m, 0,7 ha | mit Stellplätzen nahe dem Ostplatz. |
 | 13 | **Schulzentrum** | Mühlenviertel | 380 × 230 m, 8,7 ha | alle Schulformen: Grund-, Förder-, Haupt- und Realschule, Gesamtschule, Gymnasium und Berufsschule, dazu Mensa und Dreifachhalle. |
 | 25 | **Hauptfriedhof** | Ostrand | 440 × 390 m, 17,2 ha | mit Kapelle und alten Alleen, außerhalb des Stadtrings. |
@@ -49,12 +53,54 @@ Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschlä
 | 33 | **Autohäuser** | Westviertel | 290 × 90 m, 2,6 ha | drei Häuser mit Werkstatt, heutige Bauweise. |
 | 34 | **Industriegebiet mit Güterbahnhof** | Westviertel | 400 × 230 m, 9,2 ha | am Gleis, mit Bahnwerkstatt. |
 | 35 | **Läden und Gewerbe Ost** | Ostviertel | 200 × 130 m, 2,6 ha | kleiner Baumarkt, Drogerie, Gartencenter, Tankstelle und Ladepark. |
-| 53 | **Feuerwache** | Mühlenviertel | 110 × 70 m, 0,8 ha | an der Ecke B 5 und L 3, Ausfahrt auf den Zubringer L 3. |
+| 53 | **Feuerwache** | Mühlenviertel | 160 × 120 m, 1,9 ha | an der Ecke B 5 und L 3, Ausfahrt auf den Zubringer L 3. Groß genug für den Entwurf aus [[Idee Feuerwache]]. |
 
 - **Arena und Stadion** haben die Maße aus [[Idee Sportarena]] und [[Idee Fußballstadion]]. Die Arena steht beim Bahnhof, das Stadion am Seeufer zwischen Seeallee und Fähranleger. Die Uferpromenade läuft dort über die Uferterrasse des Stadions.
 - **Einkaufsstraße:** 1,3 km ohne Autos vom Fähranleger am Dom vorbei zum Marktplatz.
 - **Stadtpark** nimmt Alleen, Orangerie, Palmenhaus, Teich und Festwiese aus dem Park von [[Idee Footballstadion]] auf. Er ist rechteckig und hat kein Stadion.
 - **Neubauten:** Im bewohnten und bebauten Gebiet ist die historische Bausubstanz vollständig erhalten. Mall, Arena und Stadion stehen dort hinter historischen Fassaden. Die Märkte im Westen sehen aus wie heute, locker verteilt mit Parkplätzen und Baumreihen.
+
+## Bäder, Parks und Campingplatz
+| Nr. | Was | Viertel | Grundstück | Gedanke |
+|---|---|---|---|---|
+| 69 | **Wellnessbad mit Freibad** | Kurviertel | 190 × 150 m, 2,9 ha | Thermen und Saunagarten neben dem römischen Bad, draußen ein warmes Becken, ein Schwimmbecken und eine Liegewiese. |
+| 70 | **Kurpark am Hang** | Kurviertel | 300 × 200 m, 6,0 ha | zweiter Teil des Kurparks mit Teich, Kräutergarten, Kneippbecken und Aussichtspavillon. Am See reicht der Platz nicht für mehr. |
+| 71 | **Jugendstilbad** | Südviertel | 85 × 60 m, 0,5 ha | zwei Schwimmhallen unter Tonnengewölben, Wannen- und Dampfbad, Uhrturm; nahe der Markthalle. |
+| 72 | **Flussfreibad** | Mühlenviertel | 250 × 150 m, 3,8 ha | am Fluss gegenüber dem Südviertel: Becken 150 × 45 m, Zehnmeterturm, langes Kabinenhaus, dazu ein warmes Becken von 50 × 25 m. |
+| 73 | **Campingplatz** | Kurviertel | 300 × 110 m, 3,3 ha | rund 150 Stellplätze, mit Laden, Waschhäusern und Spielplatz. |
+
+- **Flussfreibad:** Die [Waschmühle](https://de.wikipedia.org/wiki/Waschm%C3%BChle) in Kaiserslautern ist von 1908, ihr Becken misst 165 m in der Länge und hat einen Zehnmeterturm. Das [Thermalbad Heidelberg](https://regionalia.blb-karlsruhe.de/files/24572/BLB_Scialpi_Heidelberger_Thermalbad.pdf) ist von 1939, mit einem Becken von 30 × 50 m und Trinkpavillon.
+- **Campingplatz:** Er liegt auf der Landseite der Uferstraße, rund 280 m vom See. Direkt am Ufer ist das Gelände dort zu steil. Zwischen Straße und Wasser bleibt der Uferpark.
+
+## Pflegeheime, Wertstoffhöfe und Tankstellen
+| Nr. | Was | Viertel | Grundstück | Gedanke |
+|---|---|---|---|---|
+| 74 | **Pflegeheim am Kurpark** | Kurviertel | 80 × 60 m, 0,5 ha | rund 100 Plätze. |
+| 75 | **Pflegeheim am Stadtpark** | Barockviertel | 80 × 60 m, 0,5 ha | rund 100 Plätze. |
+| 76 | **Pflegeheim im Südviertel** | Südviertel | 80 × 60 m, 0,5 ha | rund 100 Plätze. |
+| 77 | **Pflegeheim am Klosterpark** | Klosterviertel | 80 × 60 m, 0,5 ha | rund 100 Plätze. |
+| 78 | **Pflegeheim an der Ostallee** | Ostviertel | 80 × 60 m, 0,5 ha | rund 100 Plätze. |
+| 79 | **Wertstoffhof Süd** | Mühlenviertel | 100 × 70 m, 0,7 ha | am Stadtring. |
+| 80 | **Wertstoffhof Ost** | Ostrand | 100 × 70 m, 0,7 ha | an der Oststraße S 4. Der dritte liegt beim Bauhof (62). |
+| 81 | **Tankstelle Süd** | Ostrand | 60 × 40 m, 0,2 ha | am Zubringer L 3. |
+| 82 | **Tankstelle West** | Südrand | 60 × 40 m, 0,2 ha | am Stadtring. |
+| 83 | **Tankstelle Nordost** | Ostrand | 60 × 40 m, 0,2 ha | an der Uferstraße im Osten. |
+
+- **Pflegeheime:** 2023 gab es in Deutschland [rund 16.500](https://www.kbv.de/infothek/zahlen-und-fakten/gesundheitsdaten/pflegeheime-und-personal), also etwa eines je 5.000 Einwohner. Für diese etwas jüngere Stadt sind fünf größere Heime angesetzt.
+- **Tankstellen:** 2025 waren es [14.018](https://www.berliner-kurier.de/article/tankstellensterben-deutschland-360-standorte-gruende-10721236), etwa eine je 6.000 Einwohner. Mit denen am SB-Warenhaus und bei den Läden im Osten sind es hier fünf, weil in der Mitte kaum Autos fahren.
+- **SB-Warenhaus:** Der Globus in Halle hat [9 ha, 19.150 m² Gebäude und 935 Parkplätze](https://gp.ag/leistung/bau-und-projekte/verkehrswegebau/errichtung-globus-sb-warenhaus). Dieses hier ist deutlich größer.
+
+## Mittelalterliche Reste und römische Ruinen
+Simon wünscht sich „ein paar mittelalterliche Reste und 1-2 römische Ruinen“. Welche und wo, ist ein Vorschlag von Claude.
+
+| Nr. | Was | Viertel | Grundstück | Gedanke |
+|---|---|---|---|---|
+| 84 | **Altes Südtor** | Altstadt | 30 × 14 m | der letzte Torbau der alten Stadtmauer, steht frei auf dem Südplatz. |
+| 85 | **Rest der Stadtmauer** | Altstadt | 92 × 10 m | Mauerstück mit Turm im Grünstreifen des Wallrings. |
+| 86 | **Burgruine** | Westhang | 90 × 70 m, 0,6 ha | rund 95 m über dem See, mit Blick über die Stadt. |
+| 87 | **Ruine der Siechenkapelle** | Südrand | 60 × 40 m, 0,2 ha | Kapelle eines Siechenhauses, einst weit vor den Toren. |
+| 88 | **Römischer Aquädukt** | Ostviertel | 170 × 24 m, 0,4 ha | Bögen einer Wasserleitung, die vom Berg zur Stadt führte. |
+| 89 | **Römischer Gutshof** | Ostrand | 80 × 60 m, 0,5 ha | Grundmauern einer Villa rustica, Haupthaus 46 × 24 m. |
 
 ## Römische Bauten
 Simon wünscht sich die drei Bauten und nennt Bath als Vorbild. Lage und Maße sind Vorschläge von Claude.
@@ -76,11 +122,11 @@ In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE
 
 | Stufe | Kinder | Plätze |
 |---|---|---|
-| **Grundschule, 4 Jahrgänge** | 2.291 | 2.410, ohne die Schule im Westviertel 2.290 |
+| **Grundschule, 4 Jahrgänge** | 2.291 | 2.320 |
 | **Klasse 5 bis 10 und Oberstufe** (40 % in der Oberstufe) | 4.123 | 4.130 |
 | **Berufsschule** (60 % nach Klasse 10) | 1.031 | 1.050 |
 
-**Schulzentrum:** Grundschule 170, Förderschule 140, Hauptschule 260, Realschule 480, Gesamtschule 900, Gymnasium 750, Berufsschule 1.050, zusammen 3.750 Plätze. Seine Grundschule ist für Mühlen- und Klosterviertel gedacht.
+**Schulzentrum:** Grundschule 200, Förderschule 140, Hauptschule 260, Realschule 480, Gesamtschule 900, Gymnasium 750, Berufsschule 1.050, zusammen 3.780 Plätze. Seine Grundschule ist für Mühlen- und Klosterviertel gedacht.
 
 | Nr. | Weitere Schule | Kinder | Schulhof |
 |---|---|---|---|
@@ -92,7 +138,6 @@ In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE
 | 19 | **Grundschule Südviertel** | 220 | 2.100 m² |
 | 20 | **Grundschule Theaterviertel** | 200 | 2.100 m² |
 | 21 | **Grundschule Ostviertel** | 200 | 2.100 m² |
-| 22 | **Grundschule Westviertel** | 120 | 2.100 m² |
 | 23 | **Gymnasium am Barockviertel** | 800 | 5.600 m² |
 | 24 | **Gesamtschule Ost** | 850 | 5.600 m² |
 
@@ -108,12 +153,11 @@ Der Hof ist mit mindestens 8 m² je Grundschulkind und 5 m² je älterem Kind be
 - **Südviertel:** Südkirche (44)
 - **Mühlenviertel:** Mühlenkirche (45)
 - **Ostviertel:** Ostkirche (46), Kirche an der Ostallee (47)
-- **Westviertel:** Westkirche (48)
 - **Westhang:** Hangkapelle (49)
 - **Südrand:** Feldkapelle (50)
 - **Ostrand:** Seekapelle (51)
 
-Dazu kommt in der Altstadt die Kathedrale. Das Klosterviertel hat die Klosterkirche.
+Im Westviertel wohnt niemand, deshalb gibt es dort keine Kirche und keine Grundschule. Die Nummern 22 und 48 sind frei. Dazu kommt in der Altstadt die Kathedrale. Das Klosterviertel hat die Klosterkirche.
 
 ## Was noch in die Stadt muss
 | Nr. | Was | Viertel | Grundstück | Gedanke |
@@ -133,7 +177,7 @@ Dazu kommt in der Altstadt die Kathedrale. Das Klosterviertel hat die Klosterkir
 
 - **Krankenhaus:** 2017 gab es in Deutschland rund [500.000 Betten](https://www.destatis.de/DE/Presse/Pressemitteilungen/2020/03/PD20_N011_231.html), etwa 6 je 1.000 Einwohner. Für die Stadt sind das rund 300.
 - **Hauptfriedhof:** Kommunen halten im Schnitt [4,7 m² je Einwohner](https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/bbsr-online/2026/bbsr-online-03-2026-dl.pdf?__blob=publicationFile&v=2) vor, der dort genannte Richtwert liegt bei 2,5 m². Die 17 ha liegen mit 3,5 m² dazwischen.
-- **Kommt mit den Straßen der Viertel:** rund 25 Kitas (grob geschätzt), Arztpraxen, Apotheken, Pflegeheime, Hotels, Spielplätze und Haltestellen.
+- **Kommt mit den Straßen der Viertel:** rund 25 Kitas (grob geschätzt), Arztpraxen, Apotheken, Hotels, Spielplätze und Haltestellen.
 
 ## Feuerwehr
 Wie schnell die beiden Wachen überall sind, steht in [[Feuerwehr Karte Bergsee]].
