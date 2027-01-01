@@ -103,6 +103,8 @@ dokumentart: register
 
 ### Mai
 
+**1. Samstag im Mai — Fischerfest mit Umzug** · Kaiviertel · Fischereiverein Reetum · *formelbasiert*
+
 **2. Wochenende im Mai — Übung mit den Fachgruppen des THW** · Feuerwache und Übungsgelände · Feuerwehren und THW · *formelbasiert* · einmal im Jahr
 
 **3. Sonntag im Mai — Frühjahrskonzert auf Schloßwerder** · Barockgarten · Familie von Ehrenfeld · *formelbasiert* · offen für alle, mit Karte
@@ -206,5 +208,3 @@ dokumentart: register
 **Einmal im Jahr — Schülerausstellung des Kunstvereins** · Foyer des Rathauses · Kunstverein Lundharde · *lose*
 
 **Einmal im Jahr — Konzert von Leuchtfeuer** · Bürgerhaus am Markt · Leuchtfeuer · *lose*
-
-**Einmal im Jahr — Fischerfest mit Umzug** · Kaiviertel · Fischereiverein Reetum · *lose* · der Termin ist *(offen)*
