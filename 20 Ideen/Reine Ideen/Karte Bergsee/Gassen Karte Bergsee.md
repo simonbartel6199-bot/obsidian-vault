@@ -31,13 +31,13 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 
 ## Wie viele Menschen passen in die Stadt?
 
-**Ergebnis:** Mit den niedrigeren Häusern passen rund **50.200** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben. Ziel sind rund 50.000, auch 55.000 sind für Simon okay. In Altstadt, Klosterviertel, Barockviertel, Südviertel und Theaterviertel sind die gezeichneten Häuser gezählt, sonst ist geschätzt.
+**Ergebnis:** Mit den niedrigeren Häusern passen rund **50.700** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben. Ziel sind rund 50.000, auch 55.000 sind für Simon okay. In Altstadt, Klosterviertel, Barockviertel, Südviertel, Theaterviertel und Bahnhofsviertel sind die gezeichneten Häuser gezählt, sonst ist geschätzt.
 
 | Viertel | Einwohner | vorher Platz für | Geschosse im Mittel | Wohnanteil |
 |---|---|---|---|---|
 | **Altstadt** | 11.500 | 11.900 | 2,5 und 2,8, am Klosterboulevard 5 | 60 % |
 | **Hafenviertel** | 3.300 | 3.700 | 3,7 | 45 % |
-| **Bahnhofsviertel** | 8.300 | 9.600 | 3,8 | 45 % |
+| **Bahnhofsviertel** | 8.800 | 9.600 | 3,5 | 45 % |
 | **Theaterviertel** | 5.400 | 5.800 | 3,5 | 50 % |
 | **Barockviertel** | 6.000 | 7.000 | 3 | 60 % |
 | **Südviertel** | 4.600 | 5.000 | 3,3 | 70 % |
@@ -47,7 +47,7 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 | **Ostviertel** | 4.000 | 4.400 | 2,5 und 2 | 80 %, außen 3 je Haus |
 | **Westviertel** | 0 | 0 | 1,6 | keine Wohnungen |
 | **Westhang, Südrand, Ostrand** | 1.300 | 1.300 | | noch nicht gezeichnet |
-| **zusammen** | **50.200** | **54.900** | | |
+| **zusammen** | **50.700** | **54.900** | | |
 
 Welche Geschosszahl für welchen Baustil üblich wäre, steht in [[Baustile Karte Bergsee]].
 
@@ -142,7 +142,16 @@ Platz ist für rund 520 große Häuser mit im Mittel 3,7 Geschossen und 37 ha Nu
 
 An der Grenze zum Kurviertel steht das große Kurhotel (90).
 
-Platz ist für rund 1.220 große Häuser mit im Mittel 3,8 Geschossen und 92 ha Nutzfläche. Die 8.300 Einwohner brauchen davon 42 ha. Deshalb ist hier der beste Ort für die **Büros**: in den oberen Geschossen an Arenastraße und Passagenstraße, mit Läden darunter und dem Bahnhof vor der Tür.
+„Das Bahnhofsviertel wird im Stile der Gründerzeit.“ (Simon, 01.01.2027, 22:53)
+
+### Häuser im Bahnhofsviertel *(Entwurf)*
+| Stil | Häuser | Wo |
+|---|---|---|
+| **Mietshäuser der Gründerzeit** | 1.380 | an allen übrigen Straßen, 16 bis 22 m breit |
+| **Geschäftshäuser mit Läden** | 170 | an Seeallee, Bahnhofsboulevard, Arenastraße und Passagenstraße |
+| **Eckhäuser mit Türmchen** | 58 | an Ecken breiter Straßen |
+
+Im Mittel haben sie 3,5 Geschosse, zusammen sind es 98 ha Nutzfläche. Maße und Mischung sind Vorschläge von Claude. Die 8.800 Einwohner brauchen davon 44 ha. Deshalb ist hier der beste Ort für die **Büros**: in den oberen Geschossen an Arenastraße und Passagenstraße, mit Läden darunter und dem Bahnhof vor der Tür.
 
 ## Theaterviertel
 
