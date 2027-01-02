@@ -87,6 +87,17 @@ LISTE = [
  (1203, "Rand der Stadt", "Bahnviadukt über das Bachtal", "", "B", "Südrand, rund 675 m lang"),
  (1204, "Rand der Stadt", "Hauptfriedhof mit Kapelle", "25", "B", "Ostrand, alte Alleen"),
  (1205, "Rand der Stadt", "Römischer Gutshof", "89", "C", "Ostrand, Grundmauern einer Villa rustica"),
+ (1301, "Inseldorf", "Dorfkirche mit Kirchhof", "", "C", "16 m über dem See", "2027-01-02"),
+ (1302, "Inseldorf", "Weinbergkapelle", "", "C", "82 m über dem See in den Reben", "2027-01-02"),
+ (1303, "Inseldorf", "Rathaus der Insel", "", "C", "mit Auskunft und Bücherei", "2027-01-02"),
+ (1304, "Inseldorf", "Grandhotel", "", "A", "am Westufer, Belle Époque", "2027-01-02"),
+ (1305, "Inseldorf", "Kursaal", "", "B", "an der Promenade im Seebad", "2027-01-02"),
+ (1306, "Inseldorf", "Badehaus auf Pfählen", "", "B", "steht im See, mit Steg zum Strand", "2027-01-02"),
+ (1307, "Inseldorf", "Kelter mit Ausschank", "", "C", "das Haus der Winzer, 29 m über dem See", "2027-01-02"),
+ (1308, "Inseldorf", "Fährhaus am Hafenplatz", "", "C", "vor den beiden Fährstegen", "2027-01-02"),
+ (1309, "Inseldorf", "Fischerei mit Netzhaus und Räucherei", "", "C", "am Bootshafen", "2027-01-02"),
+ (1310, "Inseldorf", "Bunte Häuser am Hafen und im Ostdorf", "", "E", "rund 510 Putzhäuser mit flachen Ziegeldächern", "2027-01-02"),
+ (1311, "Inseldorf", "Villen und Pensionen im Seebad", "", "E", "rund 220 Häuser der Belle Époque, auch auf der Höhe", "2027-01-02"),
 ]
 # Nicht vorgeschlagen: Kennung, Grund, Name, Platz, Ort
 RAUS = [
@@ -114,6 +125,15 @@ RAUS = [
  (2307, "Reine Nutzbauten", "Straßenbahnhof", "60", "Westviertel"), (2308, "Reine Nutzbauten", "Sportplätze", "61", "Mühlenviertel"),
  (2309, "Reine Nutzbauten", "Bauhof und Wertstoffhöfe", "62, 79, 80", "Westviertel"),
  (2311, "Reine Nutzbauten", "Klärwerk", "64", "Rand der Stadt"),
+ (2401, "Schulen", "Grundschule und Kita der Insel", "", "Inseldorf"),
+ (2402, "Gewerbe", "Dorfladen und Post der Insel", "", "Inseldorf"),
+ (2403, "Gewerbe", "Die vier Höfe der Insel", "", "Inseldorf"),
+ (2404, "Reine Nutzbauten", "Arzt und Apotheke der Insel", "", "Inseldorf"),
+ (2405, "Reine Nutzbauten", "Feuerwehr und Bauhof der Insel", "", "Inseldorf"),
+ (2406, "Reine Nutzbauten", "Mehrzweckhalle und Sportplatz der Insel", "", "Inseldorf"),
+ (2407, "Reine Nutzbauten", "Friedhof der Insel", "", "Inseldorf"),
+ (2408, "Reine Nutzbauten", "Wasserwerk der Insel", "", "Inseldorf"),
+ (2409, "Reine Nutzbauten", "Pumpwerk der Insel", "", "Inseldorf"),
 ]
 STUFEN = dict(A="volle Beschreibung", B="knappere Beschreibung", C="Stichpunkte", E="Ensemble, also viele ähnliche Häuser als ein Eintrag", G="bekommt ein eigenes Buch")
 SEITE = "https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg"
@@ -156,7 +176,7 @@ Zum Streichen: [Auswahlseite]({SEITE}) (privat, nur mit Simons Konto)
 
 **Stand:** {len(ja)} drin, {len(nein)} von Simon gestrichen.
 
-- **Platz** ist die Nummer auf dem Stadtplan. Alle Namen sind Arbeitsnamen.
+- **Platz** ist die Nummer auf dem Stadtplan. Die Gebäude im Inseldorf haben keine Nummern, sie stehen in [[Inseldorf Karte Bergsee]]. Dass es sie gibt, ist ein Vorschlag von Claude, den Simon noch nicht bestätigt hat. Alle Namen sind Arbeitsnamen.
 - **Stufe:** {", ".join(f"{k} = {v}" for k, v in STUFEN.items())}.
 - **Kennung** gehört nur zu dieser Liste. Die dauerhafte Nummer im Gebäudeführer braucht ein Ortskürzel und kommt erst mit den Namen.
 
