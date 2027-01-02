@@ -66,7 +66,7 @@ Jedes Gebäude, das kein Landhaus, keine Villa und kein Einfamilienhaus ist, hat
 | **Altstadt davor** | 4 | 3 |
 | **Häuser wie in Edinburgh** | 6 bis 8 | 5 |
 | **Hafenviertel** | 5 | 3,7 |
-| **Bahnhofsviertel** | 5 | 3,8 |
+| **Bahnhofsviertel** | 5 | 3,5 |
 | **Theaterviertel** | 5 bis 6 | 3,5 |
 | **Barockviertel** | 4 | 3 |
 | **Südviertel** | 5 | 3,3 |
@@ -76,7 +76,7 @@ Jedes Gebäude, das kein Landhaus, keine Villa und kein Einfamilienhaus ist, hat
 
 - **Was als üblich gilt,** ist für Berlin belegt: Dort waren nach der Bauordnung von 1887 [höchstens fünf Vollgeschosse](https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09030661) erlaubt. Die übrigen Werte sind Schätzungen von Claude.
 - **Große Gebäude:** Kurhotel, Art-déco-Hotel und Krankenhaus haben jetzt vier Geschosse, die Pflegeheime zwei. Kreisverwaltung und Landgericht haben drei.
-- **Ergebnis:** In die Stadt passen 50.200 statt 54.900 Menschen. Die Rechnung steht in [[Gassen Karte Bergsee]].
+- **Ergebnis:** In die Stadt passen 50.700 statt 54.900 Menschen. Die Rechnung steht in [[Gassen Karte Bergsee]].
 
 ## Häuser der Altstadt
 Gezeichnet sind rund 4.790 Häuser, dazu die am Klosterboulevard. Mischung und Maße sind Vorschläge von Claude.
@@ -112,6 +112,13 @@ Gezeichnet sind rund 840 Häuser, drei bis vier Geschosse hoch.
 - **Beaux-Arts-Häuser:** heller Stein, unten ein Sockelgeschoss mit Bögen, darüber hohe Fenster mit Balkonen, kräftiges Gesims und ein Mansarddach aus Zink.
 - **Beaux-Arts-Palais:** drei Geschosse, vorn Säulen über zwei Geschosse mit Dreiecksgiebel, grünes Kupferdach.
 - **Eckhäuser mit Kuppel:** vier Geschosse, über der Ecke eine Kuppel aus grünem Kupfer mit Laterne.
+
+## Häuser im Bahnhofsviertel
+Gezeichnet sind rund 1.610 Häuser, drei bis vier Geschosse hoch.
+
+- **Mietshäuser:** Putz in Ocker, Graugrün und Sandfarben oder roter Backstein, dunkler Sockel, viele mit Erker, über den Fenstern im ersten Stock kleine Dreiecksgiebel.
+- **Geschäftshäuser:** unten Schaufenster mit Markisen, darüber Büros und Wohnungen.
+- **Eckhäuser:** vier Geschosse und an der Ecke ein rundes Türmchen mit spitzer Kupferhaube.
 
 ## Häuser wie in der Edinburgher Old Town
 - **Wo:** beidseits des Klosterboulevards B 6, vom Fluss bis an die Grenze zum Klosterviertel. Auch in Edinburgh führt die Hauptstraße der Old Town auf eine Abtei zu, auf [Holyrood](https://www.britannica.com/place/Edinburgh-Scotland/The-Old-Town).

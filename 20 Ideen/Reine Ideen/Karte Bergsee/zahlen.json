@@ -2399,7 +2399,7 @@
   }
  },
  "stadt": {
-  "einwohner": 50200,
+  "einwohner": 50700,
   "viertel": {
    "Altstadt": {
     "ha": 199.0,
@@ -2415,7 +2415,7 @@
    },
    "Bahnhofsviertel": {
     "ha": 124.0,
-    "einwohner": 8300
+    "einwohner": 8800
    },
    "Theaterviertel": {
     "ha": 79.0,
@@ -2621,7 +2621,7 @@
   },
   "klosterpark_ha": 43.6,
   "klostergarten_ha": 2.9,
-  "baeume": 14794,
+  "baeume": 15195,
   "gassen": {
    "Altstadt": {
     "einwohner": 11500,
@@ -2744,13 +2744,13 @@
     "tiefster_block_m": 41
    },
    "Bahnhofsviertel": {
-    "einwohner": 8300,
+    "einwohner": 8800,
     "haeuser": {
      "Gründerzeit": {
-      "haeuser": 1220,
-      "geschosse": 3.8,
-      "nutzflaeche_ha": 92.2,
-      "platz_ew": 8300
+      "haeuser": 1608,
+      "geschosse": 3.5,
+      "nutzflaeche_ha": 97.8,
+      "platz_ew": 8800
      }
     },
     "gassen": 155,
@@ -2768,7 +2768,7 @@
     ],
     "bauland_ha": 75.6,
     "gassen_ha": 26.9,
-    "ew_je_ha_block": 110,
+    "ew_je_ha_block": 116,
     "bruecken": 0,
     "bachbruecken": 0,
     "treppen": 0,
@@ -2789,7 +2789,16 @@
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 0.0,
-    "gezeichnet": {},
+    "gezeichnet": {
+     "haeuser": 1608,
+     "stile": {
+      "Mietshaus der Gründerzeit": 1383,
+      "Geschäftshaus der Gründerzeit mit Läden": 167,
+      "Gründerzeit-Eckhaus mit Türmchen": 58
+     },
+     "geschosse": 3.5,
+     "grundflaeche_ha": 37.2
+    },
     "tiefster_block_m": 45
    },
    "Theaterviertel": {
@@ -3226,11 +3235,11 @@
   },
   "bau": {
    "bedarf": {
-    "jahrgang": 577,
-    "grund": 2309,
-    "mittel": 3464,
-    "oben": 693,
-    "beruf": 1039
+    "jahrgang": 583,
+    "grund": 2332,
+    "mittel": 3498,
+    "oben": 700,
+    "beruf": 1049
    },
    "schulzentrum": {
     "Grundschule": 200,
@@ -4149,7 +4158,7 @@
     "laengste": 7.5,
     "anteil": 100.0,
     "streng": 100.0,
-    "ew": 8300
+    "ew": 8800
    },
    "Theaterviertel": {
     "mittel": 5.8,
