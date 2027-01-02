@@ -31,7 +31,7 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 
 ## Wie viele Menschen passen in die Stadt?
 
-**Ergebnis:** Mit den niedrigeren Häusern passen rund **52.000** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben. Ziel sind rund 50.000, auch 55.000 sind für Simon okay. Gezählt sind die gezeichneten Häuser. Nur an Westhang, Südrand und Ostrand ist noch geschätzt.
+**Ergebnis:** Mit den niedrigeren Häusern passen rund **51.900** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben. Ziel sind rund 50.000, auch 55.000 sind für Simon okay. Gezählt sind die gezeichneten Häuser. Nur an Westhang, Südrand und Ostrand ist noch geschätzt.
 
 | Viertel | Einwohner | vorher Platz für | Geschosse im Mittel | Wohnanteil |
 |---|---|---|---|---|
@@ -42,12 +42,12 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 | **Barockviertel** | 6.000 | 7.000 | 3 | 60 % |
 | **Südviertel** | 4.600 | 5.000 | 3,3 | 70 % |
 | **Klosterviertel** | 2.500 | 2.900 | 2,2 | 70 % |
-| **Mühlenviertel** | 1.900 | 1.900 | 2 | 3 je Haus, 8 je Hof |
+| **Mühlenviertel** | 1.800 | 1.900 | 2 | 3 je Haus, 8 je Hof |
 | **Kurviertel** | 1.500 | 1.400 | 2,3 | 60 % |
 | **Ostviertel** | 4.800 | 4.400 | 2,3 und 2 | 80 %, außen 3 je Haus |
 | **Westviertel** | 0 | 0 | 1,6 | keine Wohnungen |
 | **Westhang, Südrand, Ostrand** | 1.300 | 1.300 | | noch nicht gezeichnet |
-| **zusammen** | **52.000** | **54.900** | | |
+| **zusammen** | **51.900** | **54.900** | | |
 
 Welche Geschosszahl für welchen Baustil üblich wäre, steht in [[Baustile Karte Bergsee]].
 
@@ -246,13 +246,14 @@ Im Mittel haben sie 2,2 Geschosse, zusammen sind es 18 ha Nutzfläche ohne die U
 
 ![[Karte Bergsee Mühlenviertel.svg]]
 
-96 Straßen mit 15 km und 95 Baublöcke beiderseits des Zubringers L 3, im Süden der Stadt.
+90 Straßen mit 14 km und 90 Baublöcke beiderseits des Zubringers L 3, im Süden der Stadt.
 
-- **Mühlenstraße (N 547), Brauereistraße (N 548), Werkstattstraße (N 555):** die alten Gewerbestraßen.
-- **Schulzentrumstraße West (N 552), Schulzentrumstraße Süd (N 553), Schulzentrumstraße Ost (N 554):** Ring um das Schulzentrum.
+- **Mühlenstraße (N 547), Brauereistraße (N 548), Werkstattstraße (N 556):** die alten Gewerbestraßen.
+- **Schulzentrumstraße West (N 553), Schulzentrumstraße Süd (N 554), Schulzentrumstraße Ost (N 555):** Ring um das Schulzentrum.
 - **Mühlenkirchstraße (N 549), Untere Mühlenstraße (N 550):** zur Kirche und zum neuen Flussfreibad.
+- **Kraftwerkstraße (N 551):** neu, auf der Stadtseite des E-Werks bis zum Stadtring S 1. Die Untere Mühlenstraße endet jetzt dort. Brauerei (95) und E-Werk (63) haben einige Häuser und Nebenstraßen ersetzt.
 
-Hier stehen 634 freistehende Einfamilienhäuser mit großen Gärten, im Mittel auf gut 1.000 m² Grund, dazu 5 Höfe nur zum Wohnen. Häuser und Grundstücke sind schon gezeichnet.
+Hier stehen 597 freistehende Einfamilienhäuser mit großen Gärten, im Mittel auf rund 1.000 m² Grund, dazu 5 Höfe nur zum Wohnen. Häuser und Grundstücke sind schon gezeichnet.
 
 ## Kurviertel
 
@@ -260,10 +261,10 @@ Hier stehen 634 freistehende Einfamilienhäuser mit großen Gärten, im Mittel a
 
 40 Straßen mit 5 km und 38 Baublöcke zwischen Bahn, See und Weststraße S 3.
 
-- **Kurparkstraße (N 643):** Hauptstraße vom Kurpark am See am Kurpark am Hang entlang nach Süden.
-- **Badstraße (N 644):** zwischen Wellnessbad und römischem Bad.
-- **Campingstraße (N 647):** hinter dem Campingplatz.
-- **Villenstraße (N 645), Gleisweg (N 646), Pensionsweg (N 648):** für Villen und kleine Pensionen.
+- **Kurparkstraße (N 637):** Hauptstraße vom Kurpark am See am Kurpark am Hang entlang nach Süden.
+- **Badstraße (N 638):** zwischen Wellnessbad und römischem Bad.
+- **Campingstraße (N 641):** hinter dem Campingplatz.
+- **Villenstraße (N 639), Gleisweg (N 640), Pensionsweg (N 642):** für Villen und kleine Pensionen.
 
 ### Häuser im Kurviertel *(Entwurf)*
 | Stil | Häuser | Wo |
@@ -280,10 +281,10 @@ Im Mittel haben sie 2,3 Geschosse. Maße und Mischung sind Vorschläge von Claud
 
 134 Straßen mit 23 km und 130 Baublöcke zwischen See, Ostplatz und Stadtring. Der Teil am See ist aufgelockert: Statt 75 Straßen sind es dort noch rund 35, die Blöcke sind größer.
 
-- **Neugotische Straße (N 689), Lindenstraße (N 686), Ostkirchallee (N 683):** Wohnstraßen mit Villen und Reihenhäusern.
-- **Lange Oststraße (N 693), Ostkirchstraße (N 692):** lange Verbindungen durch das Viertel.
-- **Krankenhausstraße (N 691), Gesamtschulstraße (N 685), Supermarktstraße (N 694):** zu den großen Gebäuden.
-- **Aquäduktstraße (N 698):** am Rest der römischen Wasserleitung.
+- **Neugotische Straße (N 683), Lindenstraße (N 680), Ostkirchallee (N 677):** Wohnstraßen mit Villen und Reihenhäusern.
+- **Lange Oststraße (N 687), Ostkirchstraße (N 686):** lange Verbindungen durch das Viertel.
+- **Krankenhausstraße (N 685), Gesamtschulstraße (N 679), Supermarktstraße (N 688):** zu den großen Gebäuden.
+- **Aquäduktstraße (N 692):** am Rest der römischen Wasserleitung.
 
 ### Häuser am See *(Entwurf)*
 | Stil | Häuser | Wo |
@@ -301,11 +302,11 @@ Den „äußeren Teil (Weg vom See)“ liest Claude als die äußere Hälfte die
 
 ![[Karte Bergsee Westviertel.svg]]
 
-51 Straßen mit 8 km und 38 Baublöcke westlich der Gleise, reines Gewerbegebiet.
+50 Straßen mit 8 km und 38 Baublöcke westlich der Gleise, reines Gewerbegebiet.
 
-- **Industriestraße (N 817):** Hauptachse von Norden nach Süden.
-- **Großmarktstraße (N 818):** zum SB-Warenhaus.
-- **Baumarktstraße (N 819), Möbelstraße (N 820), Autohausstraße (N 821):** zu den Märkten und Autohäusern.
+- **Industriestraße (N 811):** Hauptachse von Norden nach Süden.
+- **Großmarktstraße (N 812):** zum SB-Warenhaus.
+- **Baumarktstraße (N 813), Möbelstraße (N 814), Autohausstraße (N 815):** zu den Märkten und Autohäusern.
 
 Große Grundstücke, breite Zufahrten und keine Wohnungen.
 

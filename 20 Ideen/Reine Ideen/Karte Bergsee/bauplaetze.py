@@ -6,7 +6,7 @@ Arena und Fußballstadion haben die Maße ihrer eigenen Modelle (20 Ideen/Gebäu
 import numpy as np
 from scipy import ndimage as nd
 from scipy.spatial import cKDTree
-import gelaende as G, verkehr as V
+import gelaende as G, grossbauten as GB, verkehr as V
 
 ART = dict(kultur=("Kultur und Freizeit", "#c2557a"), sport=("Sport, Bäder und Arena", "#dd8a2c"), schule=("Schulen", "#4a74b8"), amt=("Stadt und Hilfe", "#8b6a3a"), handel=("Handel", "#9a5fae"), kirche=("Kirchen", "#7a1f2b"), gewerbe=("Gewerbe und Technik", "#6f7a86"), gruen=("Parks, Friedhof und Camping", "#5d9a48"), antik=("Römische Bauten", "#2f8a80"), mittel=("Mittelalterliche Reste", "#7b6248"), hotel=("Hotels", "#b0533c"))
 JAHRGANG = .0115      # Anteil eines Geburtsjahrgangs an allen Einwohnern; Deutschland 2025: 18,6 % unter 20 Jahren, also 0,93 % je Jahrgang, hier etwas mehr, weil die Stadt jünger sein soll
@@ -68,7 +68,7 @@ G1, G2, G3, G4, G5, G6, G7, G8 = (schule(n) for n in (260, 260, 400, 230, 300, 2
 G1, G2, G3, G4, G5, G6, G7, G8, GYM, GES = ((*g[:3], n) for g, n in zip((G1, G2, G3, G4, G5, G6, G7, G8, GYM, GES), (280, 280, 430, 240, 300, 230, 260, 250, 880, 930)))      # mehr Kinder auf denselben Grundstücken, weil mit den gezeichneten Häusern mehr Menschen in der Stadt Platz haben; der Hof reicht weiter
 P = [
     ("Fußballstadion am Wasser", "sport", "S", None, None, 234, 171, None, [(0, 72, 208, 12, 18), (0, -62, 124, 33, 27), (84, -2, 36, 130, 27), (-84, -2, 36, 130, 27), (0, 50, 130, 32, 27), (82, -72, 24, 16, 38), (-82, -72, 24, 16, 38)], "31.073 Plätze. Tribüne zur Straße in der Häuserzeile, Glasfront direkt am See."),
-    ("Arena zwischen den Häusern", "sport", "S", 16985, 42600, 170, 130, 0, [(0, 2, 118, 104, 22), (-72, 40, 18, 16, 20), (72, 40, 18, 16, 20)], "rund 11.000 Plätze, Glasfront nach Süden zur Straße, links und rechts Häuser."),
+    ("Arena zwischen den Häusern", "sport", "S", 16985, 42600, 170, 130, 0, [(0, 2, 120, 104, 23), (-72.5, 41, 24, 16, 20), (72.5, 41, 24, 16, 20)], "rund 11.000 Plätze, Glasfront nach Süden zur Straße, links und rechts Häuser."),
     ("Kurpark mit Kurhaus", "gruen", "S", 16552, 40870, 620, 120, 25, [(110, 42, 90, 26, 16), (-30, 42, 40, 22, 12), (110, -30, 16, 16, 9), (-240, 38, 30, 16, 8)], "Kurhaus, Trinkhalle, Musikpavillon und Café, direkt am See. Der zweite Teil ist der Kurpark am Hang (70)."),
     ("Stadtpark", "gruen", "S", 17760, 44140, 580, 370, 0, [(-170, -110, 96, 14, 9), (170, -110, 84, 28, 25), (0, 60, 18, 18, 10)], "rechteckig, mit Orangerie, Palmenhaus, Teich, Alleen, Spielplätzen und Cafés nach dem Vorbild des Parks am Footballstadion, ohne Stadion."),
     ("Oper", "kultur", "S", 17225, 43135, 125, 80, 0, [(0, 0, 118, 62, 30), (18, 0, 40, 74, 24)], "mit Opernplatz zur Südallee."),
@@ -100,7 +100,7 @@ P += [
     ("Amtsgericht und Hauptpost", "amt", "C", 17850, 43300, 110, 65, 28, [(0, 0, 100, 52, 15)], "das Landgericht steht in der Altstadt (93)."), ("Stadtbibliothek und Volkshochschule", "kultur", "C", 17050, 43330, 90, 60, 0, [(0, 0, 80, 46, 19)], ""), ("Schauspielhaus", "kultur", "C", 17060, 43140, 80, 55, 0, [(0, 0, 72, 42, 22)], "für Theater, Konzerte und die Musikschule."),
     ("Markthalle", "handel", "C", 18530, 43610, 90, 50, 28, [(0, 0, 82, 42, 15)], "aus Eisen und Glas."), ("Busbahnhof", "gewerbe", "C", 16630, 43115, 130, 40, 70, [(0, 0, 110, 8, 5)], "auf der Westseite des Bahnhofs, dort dürfen Autos fahren."),
     ("Straßenbahnhof", "gewerbe", "C", 16420, 43310, 170, 95, 0, [(0, -8, 140, 62, 10)], "Halle und Werkstatt für Straßenbahnen und Busse."), ("Sportplätze", "sport", "C", 20600, 43760, 240, 170, -44, [(0, 72, 60, 14, 6)], "Laufbahn, zwei Spielfelder und Vereinsheim, auch für das Schulzentrum."),
-    ("Bauhof und Wertstoffhof", "gewerbe", "C", 16560, 44195, 150, 110, 5, [(-30, -30, 70, 28, 8), (45, 20, 30, 50, 8)], ""), ("Stadtwerke und Umspannwerk", "gewerbe", "C", 16760, 44190, 130, 110, 5, [(-20, -28, 60, 30, 12)], ""),
+    ("Bauhof und Wertstoffhof", "gewerbe", "C", 16560, 44195, 150, 110, 5, [(-30, -30, 70, 28, 8), (45, 20, 30, 50, 8)], ""), ("Stadtwerke und E-Werk", "gewerbe", "S", 18762, 44311.5, 200, 120, -68.6, [(-37, 2, 92, 104, 34), (57, -20, 50, 48, 22), (62, 30, 46, 17, 8), (62, 50, 52, 12, 8), (-79, -53, 10, 8, 14)], "am Flussufer, der lange Bau liegt parallel zum Fluss: Kesselhaus mit vier Ecktürmen und vier Schornsteinen nach der Battersea Power Station, Schauseite am Fluss nach dem Kraftwerk Charlottenburg, die Büros im Anbau nach dem alten Elektrizitätswerk in Cottbus; dahinter das Umspannwerk."),
     ("Klärwerk", "gewerbe", "C", 18720, 44960, 220, 150, 100, [(-70, -40, 50, 30, 9)], "unterhalb der Stadt, das gereinigte Wasser geht in den Fluss und nie in den See."),
     ("Römisches Bad", "antik", "S", 16590, 41125, 120, 90, 28, [(0, -6, 36, 4, 9), (0, 20, 36, 4, 9), (-16, 7, 4, 22, 9), (16, 7, 4, 22, 9), (38, 7, 36, 30, 11), (-38, 7, 36, 30, 11), (0, -30, 62, 18, 15), (42, -28, 9, 14, 12)], "Vorbild Bath: offenes Großes Bad, heilige Quelle, kleiner Tempel, Ost- und Westbad; davor eine Trinkhalle aus dem 18. Jahrhundert."),
     ("Römisches Amphitheater", "antik", "S", 17100, 43492, 150, 118, 0, amphitheater(), "in der Größe von Nîmes: 133 × 101 m, 21 m hoch, Arena 69 × 38 m, rund 20.000 Plätze."),
@@ -128,6 +128,7 @@ P += [
     ("Kreisverwaltung", "amt", "S", 18743, 43453, 92, 58, 10, [(0, -22, 88, 13, 11), (0, 22, 88, 13, 11), (-37.5, 0, 13, 31, 11), (37.5, 0, 13, 31, 11), (0, -22, 15, 15, 15), (-36, -30, 7, 7, 24)], "Landratsamt: drei Geschosse um einen Innenhof, Renaissancegiebel und Treppenturm."),
     ("Landgericht", "amt", "S", 18671, 43273, 104, 56, 0, [(0, -19, 100, 14, 15), (0, 19, 100, 14, 15), (-43, 0, 14, 24, 15), (43, 0, 14, 24, 15), (0, 0, 16, 24, 18), (0, -20, 24, 16, 19)], "drei hohe Geschosse um zwei Höfe, dazwischen die Treppenhalle, Front nach Norden zum Wallring B 2."),
     ("Domgarten", "gruen", "S", 18332.6, 42741, 105, 160, -10.25, [(-38, -66, 14, 12, 5)], "hinter dem Chor der Kathedrale: Wegekreuz mit Brunnen, Rosen- und Kräuterbeete, Linden ringsum und ein kleines Gartenhaus."),
+    ("Brauerei", "gewerbe", "S", 19023, 43784, 160, 166, 7, [(-63, -52, 17, 34, 20), (-66, -70, 10, 10, 30), (16, -68, 109, 14, 14), (-46, -67.5, 15, 5, 8), (-12, -20, 32, 20, 17), (11, -20, 6, 6, 54), (-10, 3, 40, 15, 13), (62, -14, 21, 82, 16), (-65, 8, 14, 72, 13), (21, 52, 76, 44, 10), (-46, 66, 40, 15, 16)], "aus Backstein und Sandstein um vier Höfe: Sudhaus mit Zinnenturm und Lagerhaus nach der Kulturbrauerei in Berlin, langer Vorderbau, Kesselhaus mit Schornstein und Sheddachhallen nach der Kammgarn in Kaiserslautern, im Vorderbau der Ausschank."),
 ]
 MAERKTE = ("SB-Warenhaus West", "Baumarkt mit Gartencenter", "Cash & Carry", "Möbelhaus", "Fachmärkte", "Autohäuser")      # heutige Bauweise mit Parkplätzen und Baumreihen (Simon)
 STADION = ((17167, 41100), (-.585, .811))      # Punkt am Ufer, Richtung vom Wasser zur Straße
@@ -148,10 +149,11 @@ def anlegen(s):
         if zeile is None: continue      # freie Nummer
         name, art, von, x, y, l, b, w, bau, text, *frei = zeile
         if x is None:      # Stadion: die Wasserseite (v = -93) liegt genau auf der Uferlinie
-            u = see[np.hypot(*(see - STADION[0]).T).argmin()]; n = np.array(STADION[1]) / np.hypot(*STADION[1]); m = u + n * 93.4; x, y = m; w = np.degrees(np.arctan2(-n[0], n[1])); f = _dreh(m, w); grund = _eck(f, 0, -7.8, l, b)
-        else: f = _dreh((x, y), w); grund = _eck(f, 0, 0, l, b)
+            u = see[np.hypot(*(see - STADION[0]).T).argmin()]; n = np.array(STADION[1]) / np.hypot(*STADION[1]); m = u + n * 93.4; x, y = m; w = np.degrees(np.arctan2(-n[0], n[1])); f = _dreh(m, w); v0 = -7.8
+        else: f = _dreh((x, y), w); v0 = 0
+        grund = _eck(f, 0, v0, l, b)
         kinder = text if isinstance(text, int) else None
-        aus.append(dict(frei=bool(frei), roh=bau, nr=nr, name=name, art=art, von=von, mitte=grund.mean(0), w=w, l=l, b=b, grund=grund, bau=[dict(p=_eck(_dreh(f(*q[:2]), w + (q[5] if len(q) > 5 else 0)), 0, 0, *q[2:4]), m=f(*q[:2]), l=q[2], b=q[3], h=q[4], ab=q[6] if len(q) > 6 else 0, w=w + (q[5] if len(q) > 5 else 0)) for q in bau], kinder=kinder, text="" if kinder else text, ha=l * b / 1e4))
+        aus.append(dict(frei=bool(frei), roh=bau, nr=nr, name=name, art=art, von=von, mitte=grund.mean(0), mitte0=f(0, 0), v0=v0, w=w, l=l, b=b, grund=grund, bau=[dict(p=_eck(_dreh(f(*q[:2]), w + (q[5] if len(q) > 5 else 0)), 0, 0, *q[2:4]), m=f(*q[:2]), l=q[2], b=q[3], h=q[4], ab=q[6] if len(q) > 6 else 0, w=w + (q[5] if len(q) > 5 else 0)) for q in bau], kinder=kinder, text="" if kinder else text, ha=l * b / 1e4))
         if kinder: aus[-1]["hof"] = (l * b - sum(q[2] * q[3] for q in bau)) * .8
     return dict(plaetze=aus, einkauf=V.ausrunden(EINKAUF))
 
@@ -167,6 +169,7 @@ def pruefen(s, k, m=4):
             q["viertel"] = "Altstadt"; q["gefaelle"] = float(np.ptp(s["hoehe"](q["grund"]))); nah = [o["name"] for o in B if o is not q and np.hypot(*(o["grund"] - q["mitte"]).T).min() < 60]; fehler += [(q["name"], nah)] * bool(nah); continue
         f = _dreh(q["mitte"], q["w"]); u, v = np.meshgrid(np.arange(-q["l"] / 2, q["l"] / 2 + .1, m), np.arange(-q["b"] / 2, q["b"] / 2 + .1, m)); p = np.array([f(a, c) for a, c in zip(u.ravel(), v.ravel())]); stadion = q["name"].startswith("Fußball")
         for n, t, d in baum:
+            if n == "Fluss" and q["name"] == "Stadtwerke und E-Werk": d = 31      # der Kai liegt direkt am Wasser
             if (t.query(p)[0] < d).any() and not (stadion and n == "B 11"): fehler.append((q["name"], n, round(float(d - t.query(p)[0].min()))))
         for n, r in sperr:
             if not (n == "Klosterpark" and q["name"] == "Römische Tempelruine") and innen(zu(np.asarray(r)), p[:, 0], p[:, 1]).any(): fehler.append((q["name"], n))
@@ -231,6 +234,10 @@ def gruenanlagen(s):
     for m in MAERKTE:
         q_ = B[m]; f = _dreh(q_["mitte"], q_["w"]); l, b = q_["l"] / 2 - 5, q_["b"] / 2 - 5
         for i in (-1, 1): baum += _reihe(f, (-l, b * i), (l, b * i), 14) + _reihe(f, (l * i, -b + 14), (l * i, b - 14), 14)
+    # E-Werk: öffentlicher Uferweg auf dem Kai, Hof mit Parkplätzen, Linden. Brauerei: Wege durch die Höfe, Kastanien im Biergarten
+    q = B["Stadtwerke und E-Werk"]; f = _dreh(q["mitte"], q["w"]); wege += [(7, np.array([f(-98, -55.5), f(98, -55.5)])), (7, np.array([f(-93, -52), f(-93, 57), f(98, 57)])), (5, np.array([f(29, 57), f(29, -2)])), (6, np.array([f(29, 15), f(92, 15), f(92, 57)]))]; stell += [_eck(f, 35 + 2.7 * i, 10.5, 2.4, 5) for i in range(20)]
+    baum += _reihe(f, (-60, -50), (-97, -50), 9)[3:] + _reihe(f, (-14, -50), (96, -50), 10) + _reihe(f, (97, -38), (97, 52), 10) + _reihe(f, (-98, -40), (-98, 52), 10)
+    q = B["Brauerei"]; f = _dreh(q["mitte"], q["w"]); wege += [(5, np.array([f(-46, -78), f(-44, -40), f(-42, 40), f(-30, 52)])), (5, np.array([f(16, -78), f(16, -40), f(-44, -40)])), (5, np.array([f(16, -40), f(32, -40), f(32, 22), f(-42, 22)]))]; stell += [_eck(f, -20 + 2.7 * i, 16.5, 2.4, 5) for i in range(12)]; baum += [f(u, v) for u in range(-36, 5, 9) for v in (-53, -46)] + [f(u, v) for u in range(28, 49, 9) for v in (-52, -32, -20, -8, 4)] + [f(-51, v) for v in range(-30, 46, 9)]
     q = B["Hauptfriedhof"]; f = _dreh(q["mitte"], q["w"]); streuen(q, 420, lambda u, v: min(abs(v - a) for a in (-120, -60, 0, 60, 120)) > 6 and min(abs(u - a) for a in (-140, -70, 0, 70, 140)) > 6); return dict(wege=wege, wasser=wasser, beete=beete, stell=stell, baum=np.array(baum))
 
 
@@ -241,7 +248,9 @@ def wahr(s, _pf):
         f = "#f3e6c8" if q["art"] == "platz" else "#a5cf86" if q["art"] == "gruen" else ART[q["art"]][1]; kopf = f'<!-- {q["nr"]} {q["name"]}, {q["l"]:.0f} x {q["b"]:.0f} m' + (f', {q["kinder"]} Kinder, Hof {q["hof"]:.0f} m²' if q["kinder"] else "") + (" (Wunsch von Simon)" if q["von"] == "S" else " (Vorschlag von Claude, bestätigt)") + " -->"
         w(f'{kopf}<path fill="{f}" fill-opacity="{1 if q["art"] in ("platz", "gruen") else .34}" stroke="{"#a08a62" if q["art"] == "platz" else f if q["art"] != "gruen" else "#4d7f39"}" stroke-width="3"{"" if q["von"] == "S" else " stroke-dasharray=" + chr(34) + "14 8" + chr(34)} d="{_pf(q["grund"], True)}"/>')
     w('<g id="parkwege" fill="none" stroke="#f3ead2">' + "".join(f'<path stroke-width="{b}" d="{_pf(p)}"/>' for b, p in g["wege"]) + "</g>" + "".join(f'<path fill="#e9ddb4" d="{_pf(p, True)}"/>' for p in g["stell"]) + "".join(f'<path fill="#7fb2d6" d="{_pf(p, True)}"/>' for p in g["wasser"]) + "".join(f'<path fill="#d98aa0" d="{_pf(p, True)}"/>' for p in g["beete"]))
-    for q in s["bau"]["plaetze"]: w("".join(f'<path fill="{ART[q["art"]][1] if q["art"] != "gruen" else "#a8785a"}" stroke="#2a2622" stroke-width="1.5" d="{_pf(b["p"], True, .05)}"/>' for b in q["bau"]))
+    w(GB.plan(s, _pf))
+    for q in s["bau"]["plaetze"]:
+        if q["name"] not in GB.NAMEN: w("".join(f'<path fill="{ART[q["art"]][1] if q["art"] != "gruen" else "#a8785a"}" stroke="#2a2622" stroke-width="1.5" d="{_pf(b["p"], True, .05)}"/>' for b in q["bau"]))
     w("</g>"); return "\n".join(o)
 
 
@@ -261,8 +270,8 @@ def liste(s, X, y, spalten=5, breite=1690):
 
 def daten(s):
     """Für die 3D-Ansicht: Baukörper als Kästen und Namen."""
-    gross = ("Domgarten", "Fußballstadion am Wasser", "Arena zwischen den Häusern", "Stadtpark", "Kurpark mit Kurhaus", "SB-Warenhaus West", "Wellnessbad mit Freibad", "Jugendstilbad", "Flussfreibad", "Campingplatz", "Kurhotel", "Art-déco-Hotel", "Burgruine", "Altes Südtor", "Römischer Aquädukt", "Oper", "Großes Museum", "Shoppingmall", "Schulzentrum", "Hauptfriedhof", "Krankenhaus", "Rathaus", "Industriegebiet mit Güterbahnhof", "Schwimmbad", "Römisches Bad", "Römisches Amphitheater", "Römische Tempelruine")
-    return dict(klotz=[[round(float(b["m"][0]), 1), round(float(b["m"][1]), 1), b["l"], b["b"], round(float(np.radians(b["w"])), 3), b["h"], ART[q["art"]][1] if q["art"] not in ("antik", "mittel") else "#d9c8a2" if q["art"] == "antik" else "#a8957c"] + [b["ab"]] * bool(b["ab"]) for q in s["bau"]["plaetze"] for b in q["bau"]], orte=[[q["name"], *map(round, map(float, q["mitte"])), 3600 if q["name"] in gross else 1500] for q in s["bau"]["plaetze"]])
+    gross = ("Domgarten", "Stadtwerke und E-Werk", "Brauerei", "Fußballstadion am Wasser", "Arena zwischen den Häusern", "Stadtpark", "Kurpark mit Kurhaus", "SB-Warenhaus West", "Wellnessbad mit Freibad", "Jugendstilbad", "Flussfreibad", "Campingplatz", "Kurhotel", "Art-déco-Hotel", "Burgruine", "Altes Südtor", "Römischer Aquädukt", "Oper", "Großes Museum", "Shoppingmall", "Schulzentrum", "Hauptfriedhof", "Krankenhaus", "Rathaus", "Industriegebiet mit Güterbahnhof", "Schwimmbad", "Römisches Bad", "Römisches Amphitheater", "Römische Tempelruine")
+    return dict(klotz=[[round(float(b["m"][0]), 1), round(float(b["m"][1]), 1), b["l"], b["b"], round(float(np.radians(b["w"])), 3), b["h"], ART[q["art"]][1] if q["art"] not in ("antik", "mittel") else "#d9c8a2" if q["art"] == "antik" else "#a8957c"] + [b["ab"]] * bool(b["ab"]) for q in s["bau"]["plaetze"] if q["name"] not in GB.NAMEN for b in q["bau"]], eigen=GB.ansicht(s), orte=[[q["name"], *map(round, map(float, q["mitte"])), 3600 if q["name"] in gross else 1500] for q in s["bau"]["plaetze"]])
 
 
 def werte(s, ew):

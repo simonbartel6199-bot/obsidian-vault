@@ -2399,7 +2399,7 @@
   }
  },
  "stadt": {
-  "einwohner": 52000,
+  "einwohner": 51900,
   "viertel": {
    "Altstadt": {
     "ha": 199.0,
@@ -2435,7 +2435,7 @@
    },
    "Mühlenviertel": {
     "ha": 139.0,
-    "einwohner": 1900
+    "einwohner": 1800
    },
    "Ostviertel": {
     "ha": 213.0,
@@ -2621,7 +2621,7 @@
   },
   "klosterpark_ha": 43.6,
   "klostergarten_ha": 2.9,
-  "baeume": 15810,
+  "baeume": 15824,
   "gassen": {
    "Altstadt": {
     "einwohner": 11500,
@@ -3040,30 +3040,30 @@
     "tiefster_block_m": 73
    },
    "Mühlenviertel": {
-    "einwohner": 1900,
+    "einwohner": 1800,
     "haeuser": {
      "Einfamilienhäuser mit Gärten": {
-      "haeuser": 639,
+      "haeuser": 602,
       "geschosse": 2,
-      "nutzflaeche_ha": 9.7,
-      "platz_ew": 1900
+      "nutzflaeche_ha": 9.2,
+      "platz_ew": 1800
      }
     },
-    "gassen": 96,
+    "gassen": 90,
     "km": {
-     "haupt": 4.1,
-     "gasse": 11.0,
+     "haupt": 4.2,
+     "gasse": 9.9,
      "gang": 0.0
     },
-    "bloecke": 95,
-    "block_ha_mittel": 0.92,
+    "bloecke": 90,
+    "block_ha_mittel": 0.91,
     "block_ha": [
-     0.61,
-     0.83,
-     1.35
+     0.58,
+     0.77,
+     1.36
     ],
-    "bauland_ha": 87.0,
-    "gassen_ha": 13.2,
+    "bauland_ha": 82.3,
+    "gassen_ha": 12.5,
     "ew_je_ha_block": 22,
     "bruecken": 0,
     "bachbruecken": 2,
@@ -3071,18 +3071,18 @@
     "plaetze": 2,
     "park": {
      "anzahl": 3,
-     "ha": 2.9
+     "ha": 2.7
     },
     "garten": {
      "anzahl": 3,
-     "ha": 2.4
+     "ha": 2.3
     },
     "platz": {
      "anzahl": 0,
      "ha": 0.0
     },
-    "einzelhaeuser": 634,
-    "grundstueck_m2": 1020,
+    "einzelhaeuser": 597,
+    "grundstueck_m2": 990,
     "hoefe": 5,
     "uferzeile_ha": 0.0,
     "gezeichnet": {},
@@ -3216,25 +3216,25 @@
      "Gewerbe": {
       "haeuser": 290,
       "geschosse": 1.6,
-      "nutzflaeche_ha": 34.5,
+      "nutzflaeche_ha": 34.4,
       "platz_ew": 0
      }
     },
-    "gassen": 51,
+    "gassen": 50,
     "km": {
      "haupt": 5.1,
-     "gasse": 3.2,
+     "gasse": 3.3,
      "gang": 0.0
     },
     "bloecke": 38,
-    "block_ha_mittel": 2.18,
+    "block_ha_mittel": 2.22,
     "block_ha": [
      1.19,
-     2.16,
-     3.47
+     2.22,
+     3.53
     ],
-    "bauland_ha": 83.0,
-    "gassen_ha": 9.8,
+    "bauland_ha": 84.4,
+    "gassen_ha": 10.1,
     "ew_je_ha_block": 0,
     "bruecken": 0,
     "bachbruecken": 1,
@@ -3257,16 +3257,16 @@
     "hoefe": 0,
     "uferzeile_ha": 0.0,
     "gezeichnet": {},
-    "tiefster_block_m": 83
+    "tiefster_block_m": 97
    }
   },
   "bau": {
    "bedarf": {
-    "jahrgang": 598,
-    "grund": 2392,
-    "mittel": 3588,
-    "oben": 718,
-    "beruf": 1076
+    "jahrgang": 597,
+    "grund": 2387,
+    "mittel": 3581,
+    "oben": 716,
+    "beruf": 1074
    },
    "schulzentrum": {
     "Grundschule": 200,
@@ -3862,12 +3862,12 @@
     },
     {
      "nr": 63,
-     "name": "Stadtwerke und Umspannwerk",
-     "viertel": "Westviertel",
-     "ha": 1.43,
-     "l": 130,
-     "b": 110,
-     "wunsch": false
+     "name": "Stadtwerke und E-Werk",
+     "viertel": "Mühlenviertel",
+     "ha": 2.4,
+     "l": 200,
+     "b": 120,
+     "wunsch": true
     },
     {
      "nr": 64,
@@ -4147,6 +4147,15 @@
      "l": 105,
      "b": 160,
      "wunsch": true
+    },
+    {
+     "nr": 95,
+     "name": "Brauerei",
+     "viertel": "Mühlenviertel",
+     "ha": 2.66,
+     "l": 160,
+     "b": 166,
+     "wunsch": true
     }
    ],
    "einkaufsstrasse_m": 1305
@@ -4220,7 +4229,7 @@
     "laengste": 6.3,
     "anteil": 100.0,
     "streng": 100.0,
-    "ew": 1900
+    "ew": 1800
    },
    "Ostviertel": {
     "mittel": 6.2,
@@ -4319,7 +4328,7 @@
    "Straßenbahnhof": 2.8,
    "Sportplätze": 5.7,
    "Bauhof und Wertstoffhof": 4.9,
-   "Stadtwerke und Umspannwerk": 4.7,
+   "Stadtwerke und E-Werk": 3.8,
    "Klärwerk": 4.4,
    "Römisches Bad": 5.9,
    "Römisches Amphitheater": 6.9,
@@ -4350,7 +4359,8 @@
    "Art-déco-Hotel": 4.9,
    "Kreisverwaltung": 4.1,
    "Landgericht": 4.8,
-   "Domgarten": 7.2
+   "Domgarten": 7.2,
+   "Brauerei": 3.7
   }
  }
 }
