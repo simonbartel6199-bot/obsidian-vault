@@ -72,7 +72,8 @@ LISTE = [
  (904, "Mühlenviertel", "Alte Mühlen am Bach", "", "B", "im Baustil festgelegt, noch nicht eingezeichnet"),
  (905, "Mühlenviertel", "Jugendstil-Landhäuser", "", "E", "rund 630 Häuser mit großen Gärten"),
  (906, "Mühlenviertel", "Wohnhöfe", "", "E", "zehn Höfe nur zum Wohnen, fünf davon im Ostviertel"),
- (2213, "Mühlenviertel", "Backsteinbrauerei am Bach", "", "B", "im Baustil festgelegt, noch nicht eingezeichnet"),
+ (2213, "Mühlenviertel", "Brauerei", "95", "B", "roter Backstein, Sudhaus mit Eckturm, mehrere Höfe"),
+ (2310, "Mühlenviertel", "Stadtwerke und E-Werk", "63", "B", "historisches Kraftwerk am Flussufer"),
  (1001, "Ostviertel", "Krankenhaus", "52", "A", "rund 300 Betten, vier Geschosse, mit Garten"),
  (1002, "Ostviertel", "Römischer Aquädukt", "88", "B", "170 m Bögen, 15 m hoch"),
  (1003, "Ostviertel", "Schwimmbad", "30", "C", "Hallenbad mit Freibad"),
@@ -80,7 +81,6 @@ LISTE = [
  (1005, "Ostviertel", "Gartenstadt", "", "E", "rund 620 Landhäuser um 1910 mit großen Dächern"),
  (1101, "Westviertel", "Feuerwache West", "68", "C", "kleine zweite Wache mit drei Toren"),
  (2201, "Westviertel", "SB-Warenhaus", "11", "G", "240 × 136 m mit rund 2.000 Stellplätzen"),
- (2310, "Westviertel", "Stadtwerke mit Umspannwerk", "63", "B", "in einem historischen Gebäude"),
  (2210, "Westviertel", "Industriegebiet mit Güterbahnhof", "34", "C", "am Gleis, mit Bahnwerkstatt"),
  (1201, "Rand der Stadt", "Burgruine", "86", "B", "Westhang, 95 m über dem See, Bergfried 22 m"),
  (1202, "Rand der Stadt", "Ruine der Siechenkapelle", "87", "C", "Südrand, einst weit vor den Toren"),
@@ -123,7 +123,7 @@ if __name__ == "__main__":
     daten = [dict(id=str(z[0]), ort=z[1], name=z[2], platz=z[3], stufe=z[4], text=z[5], neu=z[6] if len(z) > 6 else "", vor=True) for z in LISTE]
     daten += [dict(id=str(z[0]), grund=z[1], name=z[2], platz=z[3], ort=z[4], vor=False) for z in RAUS]
     assert len({d["id"] for d in daten}) == len(daten) and set(wahl) <= {d["id"] for d in daten} and {d["ort"] for d in daten} <= set(ORTE)
-    plaetze = [int(p) for d in daten for p in d["platz"].split(", ") if p]; fehlt = set(range(1, 95)) - {22, 48} - set(plaetze); assert not fehlt, fehlt
+    plaetze = [int(p) for d in daten for p in d["platz"].split(", ") if p]; fehlt = set(range(1, 96)) - {22, 48} - set(plaetze); assert not fehlt, fehlt
     drin = lambda d: wahl.get(d["id"], d["vor"])
     html = (hier / "auswahl_vorlage.html").read_text().replace("/*DATEN*/", json.dumps(dict(orte=ORTE, doerfer=DOERFER, stufen=STUFEN, liste=daten), ensure_ascii=False).replace("<", "\\u003c"))
     (hier / "auswahl.html").write_text(html)

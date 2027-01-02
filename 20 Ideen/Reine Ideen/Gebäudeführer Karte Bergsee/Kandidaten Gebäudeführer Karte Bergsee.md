@@ -119,7 +119,8 @@ Zum Streichen: [Auswahlseite](https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg)
 | 904 | **Alte Mühlen am Bach** | – | B | im Baustil festgelegt, noch nicht eingezeichnet |
 | 905 | **Jugendstil-Landhäuser** | – | E | rund 630 Häuser mit großen Gärten |
 | 906 | **Wohnhöfe** | – | E | zehn Höfe nur zum Wohnen, fünf davon im Ostviertel |
-| 2213 | **Backsteinbrauerei am Bach** | – | B | im Baustil festgelegt, noch nicht eingezeichnet |
+| 2213 | **Brauerei** | 95 | B | roter Backstein, Sudhaus mit Eckturm, mehrere Höfe |
+| 2310 | **Stadtwerke und E-Werk** | 63 | B | historisches Kraftwerk am Flussufer |
 
 ### Ostviertel
 | Kennung | Kandidat | Platz | Stufe | Stichwort |
@@ -135,7 +136,6 @@ Zum Streichen: [Auswahlseite](https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg)
 |---|---|---|---|---|
 | 1101 | **Feuerwache West** | 68 | C | kleine zweite Wache mit drei Toren |
 | 2201 | **SB-Warenhaus** | 11 | G | 240 × 136 m mit rund 2.000 Stellplätzen |
-| 2310 | **Stadtwerke mit Umspannwerk** | 63 | B | in einem historischen Gebäude |
 | 2210 | **Industriegebiet mit Güterbahnhof** | 34 | C | am Gleis, mit Bahnwerkstatt |
 
 ### Rand der Stadt
