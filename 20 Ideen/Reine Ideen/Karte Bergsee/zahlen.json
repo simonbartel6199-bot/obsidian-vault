@@ -2621,7 +2621,7 @@
   },
   "klosterpark_ha": 43.6,
   "klostergarten_ha": 2.9,
-  "baeume": 15824,
+  "baeume": 15888,
   "gassen": {
    "Altstadt": {
     "einwohner": 11500,
@@ -2698,27 +2698,27 @@
     "einwohner": 3700,
     "haeuser": {
      "Belle Époque": {
-      "haeuser": 712,
-      "geschosse": 3.5,
-      "nutzflaeche_ha": 41.7,
+      "haeuser": 728,
+      "geschosse": 3.4,
+      "nutzflaeche_ha": 40.9,
       "platz_ew": 3700
      }
     },
-    "gassen": 63,
+    "gassen": 66,
     "km": {
      "haupt": 4.0,
-     "gasse": 5.3,
+     "gasse": 5.5,
      "gang": 0.0
     },
-    "bloecke": 67,
-    "block_ha_mittel": 0.52,
+    "bloecke": 70,
+    "block_ha_mittel": 0.49,
     "block_ha": [
-     0.26,
-     0.52,
-     0.73
+     0.28,
+     0.48,
+     0.7
     ],
-    "bauland_ha": 34.7,
-    "gassen_ha": 11.3,
+    "bauland_ha": 34.4,
+    "gassen_ha": 11.6,
     "ew_je_ha_block": 107,
     "bruecken": 0,
     "bachbruecken": 0,
@@ -2726,11 +2726,11 @@
     "plaetze": 2,
     "park": {
      "anzahl": 3,
-     "ha": 1.9
+     "ha": 2.2
     },
     "garten": {
      "anzahl": 3,
-     "ha": 1.8
+     "ha": 1.4
     },
     "platz": {
      "anzahl": 2,
@@ -2741,74 +2741,74 @@
     "hoefe": 0,
     "uferzeile_ha": 1.7,
     "gezeichnet": {
-     "haeuser": 712,
+     "haeuser": 728,
      "stile": {
-      "Haus der Belle Époque": 622,
-      "Hotel oder Kaufhaus der Belle Époque": 46,
+      "Haus der Belle Époque": 653,
+      "Hotel oder Kaufhaus der Belle Époque": 31,
       "Laden, Lokal oder Pension am Ufer": 44
      },
-     "geschosse": 3.46,
-     "grundflaeche_ha": 16.5
+     "geschosse": 3.44,
+     "grundflaeche_ha": 16.4
     },
-    "tiefster_block_m": 41
+    "tiefster_block_m": 39
    },
    "Bahnhofsviertel": {
     "einwohner": 8800,
     "haeuser": {
      "Gründerzeit": {
-      "haeuser": 1608,
+      "haeuser": 1615,
       "geschosse": 3.5,
-      "nutzflaeche_ha": 97.8,
-      "platz_ew": 8800
+      "nutzflaeche_ha": 98.7,
+      "platz_ew": 8900
      }
     },
-    "gassen": 155,
+    "gassen": 154,
     "km": {
      "haupt": 7.4,
-     "gasse": 14.9,
+     "gasse": 15.0,
      "gang": 0.0
     },
     "bloecke": 156,
-    "block_ha_mittel": 0.48,
+    "block_ha_mittel": 0.49,
     "block_ha": [
      0.31,
-     0.46,
-     0.67
+     0.48,
+     0.65
     ],
-    "bauland_ha": 75.6,
-    "gassen_ha": 26.9,
-    "ew_je_ha_block": 116,
+    "bauland_ha": 76.5,
+    "gassen_ha": 27.2,
+    "ew_je_ha_block": 115,
     "bruecken": 0,
     "bachbruecken": 0,
     "treppen": 0,
-    "plaetze": 3,
+    "plaetze": 2,
     "park": {
      "anzahl": 6,
-     "ha": 4.0
+     "ha": 4.2
     },
     "garten": {
      "anzahl": 6,
-     "ha": 2.8
+     "ha": 2.9
     },
     "platz": {
      "anzahl": 4,
-     "ha": 0.9
+     "ha": 1.0
     },
     "einzelhaeuser": 0,
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 0.0,
     "gezeichnet": {
-     "haeuser": 1608,
+     "haeuser": 1615,
      "stile": {
-      "Mietshaus der Gründerzeit": 1383,
-      "Geschäftshaus der Gründerzeit mit Läden": 167,
-      "Gründerzeit-Eckhaus mit Türmchen": 58
+      "Mietshaus der Gründerzeit": 1405,
+      "Geschäftshaus der Gründerzeit mit Läden": 158,
+      "Gründerzeit-Eckhaus mit Türmchen": 52
      },
      "geschosse": 3.5,
-     "grundflaeche_ha": 37.2
+     "grundflaeche_ha": 37.6
     },
-    "tiefster_block_m": 45
+    "tiefster_block_m": 44
    },
    "Theaterviertel": {
     "einwohner": 5400,
@@ -3043,27 +3043,27 @@
     "einwohner": 1800,
     "haeuser": {
      "Einfamilienhäuser mit Gärten": {
-      "haeuser": 602,
+      "haeuser": 594,
       "geschosse": 2,
-      "nutzflaeche_ha": 9.2,
+      "nutzflaeche_ha": 9.0,
       "platz_ew": 1800
      }
     },
-    "gassen": 90,
+    "gassen": 92,
     "km": {
      "haupt": 4.2,
-     "gasse": 9.9,
+     "gasse": 10.2,
      "gang": 0.0
     },
-    "bloecke": 90,
-    "block_ha_mittel": 0.91,
+    "bloecke": 92,
+    "block_ha_mittel": 0.89,
     "block_ha": [
-     0.58,
-     0.77,
-     1.36
+     0.57,
+     0.78,
+     1.35
     ],
-    "bauland_ha": 82.3,
-    "gassen_ha": 12.5,
+    "bauland_ha": 82.1,
+    "gassen_ha": 12.7,
     "ew_je_ha_block": 22,
     "bruecken": 0,
     "bachbruecken": 2,
@@ -3075,14 +3075,14 @@
     },
     "garten": {
      "anzahl": 3,
-     "ha": 2.3
+     "ha": 2.5
     },
     "platz": {
      "anzahl": 0,
      "ha": 0.0
     },
-    "einzelhaeuser": 597,
-    "grundstueck_m2": 990,
+    "einzelhaeuser": 589,
+    "grundstueck_m2": 1020,
     "hoefe": 5,
     "uferzeile_ha": 0.0,
     "gezeichnet": {},
@@ -3333,9 +3333,9 @@
      "nr": 2,
      "name": "Arena zwischen den Häusern",
      "viertel": "Bahnhofsviertel",
-     "ha": 2.21,
+     "ha": 1.9,
      "l": 170,
-     "b": 130,
+     "b": 112,
      "wunsch": true
     },
     {
@@ -4177,7 +4177,7 @@
    },
    "Hafenviertel": {
     "mittel": 6.2,
-    "laengste": 7.3,
+    "laengste": 7.2,
     "anteil": 100.0,
     "streng": 100.0,
     "ew": 3700
@@ -4268,8 +4268,8 @@
    }
   },
   "bauten": {
-   "Fußballstadion am Wasser": 7.3,
-   "Arena zwischen den Häusern": 6.8,
+   "Fußballstadion am Wasser": 7.1,
+   "Arena zwischen den Häusern": 7.1,
    "Kurpark mit Kurhaus": 6.6,
    "Stadtpark": 7.3,
    "Oper": 7.2,
@@ -4280,7 +4280,7 @@
    "Shoppingmall": 7.4,
    "SB-Warenhaus West": 4.7,
    "Supermarkt Ost": 6.4,
-   "Schulzentrum": 4.7,
+   "Schulzentrum": 4.6,
    "Grundschule Altstadt West": 7.1,
    "Grundschule Altstadt Ost": 4.1,
    "Grundschule Bahnhofsviertel": 5.8,
@@ -4318,7 +4318,7 @@
    "Feldkapelle": 5.1,
    "Seekapelle": 6.5,
    "Krankenhaus": 8.0,
-   "Feuerwache": 2.5,
+   "Feuerwache": 2.8,
    "Polizei": 5.0,
    "Amtsgericht und Hauptpost": 5.5,
    "Stadtbibliothek und Volkshochschule": 6.8,

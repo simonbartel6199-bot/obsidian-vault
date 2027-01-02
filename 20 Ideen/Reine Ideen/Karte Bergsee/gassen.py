@@ -48,7 +48,7 @@ PLAN = {"Altstadt": dict(
     start=5, kz="N", farbe="#cf8a80", wort="Straßen", art=ART_N, gross=1.8,
     haupt=[
         ("Hafenstraße", 18, [(17412, 42640, 0), (17412, 41800, 300), (17440, 41530, 300), (17462, 41335, 0)]),
-        ("Stadionstraße", 16, [(16951, 41182, 0), (17290, 41423, 300), (17440, 41530, 300), (17602, 41655, 0)]),
+        ("Stadionstraße", 16, [(16958, 41171.5, 0), (17290, 41411, 300), (17440, 41530, 300), (17602, 41655, 0)]),
         ("Seehotelstraße", 14, [(17172, 41340, 0), (17242, 41720, 300), (17256, 41960, 0)]),
         ("Kaufhausstraße", 16, [(17100, 41720, 0), (17612, 41720, 0)]),
         ("Kirchstraße am Hafen", 14, [(17166, 41960, 0), (17572, 41960, 0)]),
@@ -61,7 +61,7 @@ PLAN = {"Altstadt": dict(
     haupt=[
         ("Arenastraße", 18, [(16950, 42958, 0), (16882, 42690, 200), (16882, 41560, 300), (16866, 41335, 0)]),
         ("Gleisstraße", 16, [(16352, 41778, 0), (16522, 42310, 300), (16688, 42830, 200), (16750, 42925, 0)]),
-        ("Passagenstraße", 18, [(16775, 42885, 0), (16892, 42727, 120), (17130, 42727, 300), (17230, 42762, 300), (17392, 42782, 0)]),
+        ("Passagenstraße", 18, [(16775, 42885, 0), (16892, 42727, 60), (17130, 42727, 300), (17230, 42762, 300), (17392, 42782, 0)]),
         ("Hotelstraße", 16, [(16577, 42482, 0), (17310, 42482, 0)]),
         ("Kirchstraße am Bahnhof", 14, [(16527, 42325, 0), (17267, 42325, 0)]),
         ("Lange Querstraße", 16, [(16444, 42065, 0), (17195, 42065, 0)]),
@@ -69,7 +69,7 @@ PLAN = {"Altstadt": dict(
         ("Nordkirchstraße", 14, [(16546, 41565, 0), (17057, 41565, 0)]),
         ("Nordstraße", 14, [(16638, 41335, 0), (16993, 41335, 0)]),
     ],
-    plaetze=[("Platz vor der Arena", 16985, 42691, 168, 50, 0), ("Marktplatz im Bahnhofsviertel", 16882, 42065, 80, 66, 0), ("Platz an der Nordkirche", 16864, 41700, 42, 66, 0)],
+    plaetze=[("Marktplatz im Bahnhofsviertel", 16882, 42065, 80, 66, 0), ("Platz an der Nordkirche", 16864, 41700, 42, 66, 0)],
     zonen=[("Gründerzeit", 8600, 126, 46, 0, (13, 12, 11), (19, 14, 3.8))],
 ), "Theaterviertel": dict(
     start=3, kz="N", farbe="#cfa653", wort="Straßen", art=ART_N, gross=1.9,
@@ -137,6 +137,7 @@ PLAN = {"Altstadt": dict(
         ("Werkstattstraße", 12, [(19968, 44010, 0), (20240, 43990, 300), (20398, 44078, 0)]),
         ("Sportplatzweg", 12, [(20284, 43742, 0), (20325, 43880, 200), (20330, 44035, 0)]),
     ],
+    dazu=[(8, [(19448.8, 43777), (19448.1, 43757)])],      # zweite Ausfahrt der Feuerwache auf die B 5
     plaetze=[("Marktplatz im Mühlenviertel", 19222, 43905, 58, 48, 0), ("Kleiner Platz an der Werkstattstraße", 19968, 44012, 44, 36, 0)],
     zonen=[("Einfamilienhäuser mit Gärten", 13500, 175, 50, 0, (9, 8, 7), (13, 10, 2))],
     ohne=[(18690, 43925), (18868, 43925), (18868, 44100), (18690, 44100)],      # Uferwiese zwischen Fluss und Freibad
@@ -292,8 +293,9 @@ def viertel(s, k, name, ab=1):
     frei = im & ~fest
     for w in haupt: e = np.zeros(B.X.shape, bool); B.linie(e, w["p"], w["b"] / 2); frei &= ~e
     frei &= ~nd.binary_dilation(~im, iterations=1)
+    neben = [dict(name="", b=b, p=np.array(p, float), stufe=0) for b, p in P.get("dazu", [])]
+    for w in neben: e = np.zeros(B.X.shape, bool); B.linie(e, w["p"], w["b"] / 2); frei &= ~e
     # Bauplätze, die mitten in einem Block liegen, bekommen an zwei Seiten eine Gasse
-    neben = []
     for q in bau:
         l, n = nd.label(frei); g = B.flaeche(q["grund"]); rand = l[nd.binary_dilation(g, iterations=5) & ~g]; nah = np.unique(rand[rand > 0])
         if len(nah) != 1: continue

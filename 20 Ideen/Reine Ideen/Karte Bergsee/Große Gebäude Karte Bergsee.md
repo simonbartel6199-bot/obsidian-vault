@@ -37,8 +37,8 @@ Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschlä
 ## Wünsche von Simon
 | Nr. | Was | Viertel | Grundstück | Gedanke |
 |---|---|---|---|---|
-| 1 | **Fußballstadion am Wasser** | Hafenviertel | 234 × 171 m, 4,0 ha | 31.073 Plätze. Tribüne zur Straße in der Häuserzeile, Glasfront direkt am See. |
-| 2 | **Arena zwischen den Häusern** | Bahnhofsviertel | 170 × 130 m, 2,2 ha | rund 11.000 Plätze, Glasfront nach Süden zur Straße, links und rechts Häuser. |
+| 1 | **Fußballstadion am Wasser** | Hafenviertel | 234 × 171 m, 4,0 ha | 31.073 Plätze. Häuserfassade direkt an der Stadionstraße, Glasfront direkt am See. |
+| 2 | **Arena zwischen den Häusern** | Bahnhofsviertel | 170 × 112 m, 1,9 ha | rund 11.000 Plätze, Glasfront nach Süden direkt an der Passagenstraße, links und rechts Häuser. |
 | 3 | **Kurpark mit Kurhaus** | Kurviertel | 620 × 120 m, 7,4 ha | Kurhaus, Trinkhalle und Musikpavillon, direkt am See. Auf Simons Wunsch vergrößert, dazu kommt der Kurpark am Hang (70). |
 | 4 | **Stadtpark** | Barockviertel | 580 × 370 m, 21,5 ha | rechteckig, mit Orangerie, Palmenhaus, Teich, Alleen, Spielplätzen und Cafés nach dem Vorbild des Parks am Footballstadion, ohne Stadion. |
 | 5 | **Oper** | Theaterviertel | 125 × 80 m, 1,0 ha | mit Opernplatz zur Südallee. |
@@ -61,9 +61,9 @@ Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschlä
 | 33 | **Autohäuser** | Westviertel | 290 × 90 m, 2,6 ha | drei Häuser mit Werkstatt, heutige Bauweise. |
 | 34 | **Industriegebiet mit Güterbahnhof** | Westviertel | 400 × 230 m, 9,2 ha | am Gleis, mit Bahnwerkstatt. |
 | 35 | **Läden und Gewerbe Ost** | Ostviertel | 200 × 130 m, 2,6 ha | kleiner Baumarkt, Drogerie, Gartencenter, Tankstelle und Ladepark. |
-| 53 | **Feuerwache** | Mühlenviertel | 160 × 120 m, 1,9 ha | an der Ecke B 5 und L 3, Ausfahrt auf den Zubringer L 3. Groß genug für den Entwurf aus [[Idee Feuerwache]]. |
+| 53 | **Feuerwache** | Mühlenviertel | 160 × 120 m, 1,9 ha | an der Ecke B 5 und L 3, nach dem Entwurf aus [[Idee Feuerwache]]: zwölf Tore zum Zubringer L 3, Schlauchturm, Übungshof, hintere Halle; zweite Ausfahrt nach Norden auf die B 5. |
 
-- **Arena und Stadion** stammen aus den fertigen Modellen von [[Idee Sportarena]] und [[Idee Fußballstadion]] und stehen so auf Karte und 3D-Ansicht. Die Arena steht beim Bahnhof, das Stadion am Seeufer zwischen Seeallee und Fähranleger. Die Uferpromenade läuft dort über die Uferterrasse des Stadions.
+- **Arena und Stadion** stammen aus den fertigen Modellen von [[Idee Sportarena]] und [[Idee Fußballstadion]] und stehen so auf Karte und 3D-Ansicht. Die Arena steht beim Bahnhof, das Stadion am Seeufer zwischen Seeallee und Fähranleger. Die Uferpromenade läuft dort über die Uferterrasse des Stadions. Beide liegen direkt an der Straße, ohne Häuser oder Platz davor: „die Häuserfassade des Stadions soll direkt an der Straße liegen, keine weiteren Häuser davor (netter Nebeneffekt: weniger Einwohner weil weniger Häuser) und die Arena soll auch direkt an einer Straße liegen, sodass man im Alltag einfach dran vorbeiläuft.“ (Simon, 02.01.2027, 10:06) Dafür liegt die Stadionstraße jetzt 11 m näher am Stadion. Die Arena ist 60 m nach Süden an die Passagenstraße gerückt, der Platz vor der Arena ist weg.
 - **Einkaufsstraße:** 1,3 km ohne Autos vom Fähranleger am Dom vorbei zum Marktplatz.
 - **Stadtpark** nimmt Alleen, Orangerie, Palmenhaus, Teich und Festwiese aus dem Park von [[Idee Footballstadion]] auf. Er ist rechteckig und hat kein Stadion.
 - **Neubauten:** Im bewohnten und bebauten Gebiet ist die historische Bausubstanz vollständig erhalten. Mall, Arena und Stadion stehen dort hinter historischen Fassaden. Die Märkte im Westen sehen aus wie heute, locker verteilt mit Parkplätzen und Baumreihen.
@@ -78,10 +78,10 @@ Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschlä
 
 | Nr. | Was | Viertel | Grundstück | Gedanke |
 |---|---|---|---|---|
-| 63 | **Stadtwerke und E-Werk** | Mühlenviertel | 200 × 120 m, 2,4 ha | am Ostufer des Flusses, südlich der Bachmündung und parallel zum Wasser, mit Umspannwerk. Vorher im Westviertel. |
+| 63 | **Stadtwerke und E-Werk** | Mühlenviertel | 200 × 120 m, 2,4 ha | am Ostufer des Flusses, südlich der Bachmündung und parallel zum Wasser, mit Umspannwerk. Vorher im Westviertel. Simon hat die Lage am 02.01.2027 bestätigt. |
 | 95 | **Brauerei** | Mühlenviertel | 160 × 166 m, 2,7 ha | am Klosterboulevard, Ecke Brauereistraße, mit Ausschank und Biergarten. |
 
-Wie beide aussehen, steht in [[Baustile Karte Bergsee]]. Der alte Platz der Stadtwerke im Westviertel ist frei für Betriebe.
+Wie das E-Werk aussieht, steht in [[Idee Kraftwerk]], die Brauerei in [[Baustile Karte Bergsee]]. Der alte Platz der Stadtwerke im Westviertel ist frei für Betriebe.
 
 ## Gericht und Verwaltung in der Altstadt
 Ein Gericht gab es schon, aber noch nicht als Landgericht. Das im Barockviertel (55) ist jetzt das Amtsgericht. Lage und Maße sind Vorschläge von Claude.
@@ -118,7 +118,7 @@ Ein Gericht gab es schon, aber noch nicht als Landgericht. Das im Barockviertel 
 | 74 | **Pflegeheim am Kurpark** | Kurviertel | 80 × 60 m, 0,5 ha | rund 100 Plätze. |
 | 75 | **Pflegeheim am Stadtpark** | Barockviertel | 80 × 60 m, 0,5 ha | rund 100 Plätze. |
 | 76 | **Pflegeheim im Südviertel** | Südviertel | 80 × 60 m, 0,5 ha | rund 100 Plätze. |
-| 77 | **Pflegeheim am Klosterpark** | Klosterviertel | 80 × 60 m, 0,5 ha | rund 100 Plätze. |
+| 77 | **Pflegeheim am Klosterpark** | Klosterviertel | 80 × 60 m, 0,5 ha | rund 100 Plätze, romanisch, Flügel um einen Kreuzgang. Einzelheiten in [[Baustile Karte Bergsee]]. |
 | 78 | **Pflegeheim an der Ostallee** | Ostviertel | 80 × 60 m, 0,5 ha | rund 100 Plätze. |
 | 79 | **Wertstoffhof Süd** | Mühlenviertel | 100 × 70 m, 0,7 ha | am Stadtring. |
 | 80 | **Wertstoffhof Ost** | Ostrand | 100 × 70 m, 0,7 ha | an der Oststraße S 4. Der dritte liegt beim Bauhof (62). |

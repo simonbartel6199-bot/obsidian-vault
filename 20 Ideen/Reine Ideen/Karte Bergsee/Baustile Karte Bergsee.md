@@ -147,12 +147,12 @@ Gezeichnet sind rund 320 Häuser, zwei bis drei Geschosse hoch, alle frei in Gä
 - **Stadtwerke und E-Werk (63):** Battersea und Charlottenburg, die Büros nach dem alten Elektrizitätswerk in Cottbus.
 - **Brauerei (95):** Kammgarn in Kaiserslautern und Kulturbrauerei in Berlin.
 
-Das Pflegeheim ist auf der Karte noch ein einfacher Baukörper. E-Werk, Brauerei, Arena und Stadion sind ausgearbeitet.
+Pflegeheim, E-Werk, Brauerei, Feuerwache, Arena und Stadion sind auf der Karte ausgearbeitet.
 
 „Das Brauhaus kannst du einzeichnen. Die Stadtwerke auch, sie bekommen ein Vorbild nach der Battersea Power Station, altes Elektrizitätswerk von Cottbus und dem ursprünglichen Kraftwerk von Berlin Charlottenburg. Stilistisch, nicht ganz so groß wie die Vorbilder. Das E-Werk der Stadt wird eine Mischung aus Battersea und Charlottenburg, das alte aus Cottbus dient als Anbau in dem die Büros sitzen. Den Gebäudekomplex rücken wir ans Flussufer, damit er parallel zum Fluss dort liegt. Die Brauerei hat als Vorbild die Kammgarn in Kaiserslautern (war keine Brauerei aber der Baustil und Gebäudestruktur) und die heutige Kulturbrauerei in Berlin. Das kannst du räumlich schon mal einzeichnen. Einzeichnen kannst du du auch schon die Arena und das Stadion.“ (Simon, 02.01.2027, 09:25)
 
-### E-Werk der Stadtwerke *(Entwurf)*
-Simon hat die Vorbilder, die Aufteilung und die Lage am Fluss festgelegt. Alle Maße und Einzelheiten sind Vorschläge von Claude.
+### E-Werk der Stadtwerke
+Simon hat die Vorbilder, die Aufteilung und die Lage am Fluss festgelegt und den gezeichneten Bau bestätigt: „Das Kraftwerk darf bleiben. […] Das sieht richtig gut aus.“ (02.01.2027, 10:06) Die genaue Beschreibung mit Plänen und Modell steht in [[Idee Kraftwerk]].
 
 | Teil | Vorbild | Gezeichnet | Zum Vergleich |
 |---|---|---|---|
@@ -179,6 +179,24 @@ Simon hat die beiden Vorbilder festgelegt. Lage, Maße und Aufteilung sind Vorsc
 | **Pferdeställe, Böttcherei, Verwaltung** | beide | an der Brauereistraße und im Süden, die Verwaltung mit Türmchen und einer Brücke zur Abfüllung |
 
 Die Gebäude stehen um mehrere Höfe wie in der [Kulturbrauerei](https://kulturbrauerei.de/gelaende/geschichte), die auf 25.000 m² sechs Höfe hat; hier sind es 2,7 ha. An der [Kammgarn](https://www.kuladig.de/Objektansicht/Drucken/KLD-281282) ist die Fassade ebenfalls 109 m lang, der Schornstein dort 62 m hoch. Im ersten Hof stehen Kastanien für einen Biergarten.
+
+### Pflegeheim am Klosterpark *(Entwurf)*
+Simon hat den romanischen Stil festgelegt. Vorbilder, Maße und Aufteilung sind Vorschläge von Claude.
+
+| Teil | Vorbild | Gezeichnet |
+|---|---|---|
+| **Nordflügel** | Klosterbauten der Romanik | 76 × 13 m, zwei Geschosse und Dach, Zwillingsfenster unter Rundbögen, Rundbogenfries; in der Mitte der Eingangsturm mit Stufenportal, 16 m hoch bis zum Dach |
+| **Westflügel** | Palas der Kaiserpfalz Gelnhausen | 37 × 13 m, Arkadenreihen mit Säulchen, an der Ecke ein runder Treppenturm |
+| **Ostflügel** | Infirmarie im Kloster Eberbach | Saalbau 38 × 16 m mit acht Jochen und zwei Fensterreihen, im Südgiebel ein Radfenster; unten Speise- und Festsaal |
+| **Kapelle** | romanische Kapellen | 17 × 9 m, Apsis nach Osten, Dachreiter |
+| **Hof** | Kreuzgang | 47 × 34 m, überdachter Gang ringsum mit Arkaden in Dreiergruppen, innen Garten mit Wegekreuz und Brunnen |
+
+Die Infirmarie war das Krankenhaus der Mönche und passt deshalb gut zu einem Pflegeheim. In [Eberbach](http://de.dehio.org/ausstattungsobjekt/hattenheim-klostergebaeude-ostfluegel-der-klausur-moenchsdormitorium-beschlag) ist sie ebenfalls 16 × 38 m groß, um 1220 gebaut, mit acht Jochen und Fenstern in zwei Reihen. Der Palas in [Gelnhausen](http://archiv.ub.uni-heidelberg.de/artdok/1378/1/Biller_Kaiserpfalz_Gelnhausen_2000.pdf) maß 29 × 15,70 m.
+
+Die Flügel haben zusammen rund 4.900 m² Geschossfläche mit ausgebautem Dach, also knapp 50 m² je Platz bei rund 100 Plätzen. Der Kreuzgang ist ein ebener Rundweg unter Dach und im Erdgeschoss von allen Flügeln aus zu erreichen.
+
+### Feuerwache
+Sie stammt aus dem fertigen Modell von [[Idee Feuerwache]]: Beaux-Arts nach New Yorker Wachen, roter Backstein mit Kalkstein und grünem Kupfer. Die Front mit den zwölf Toren liegt an der L 3, der Vorplatz reicht bis an die Fahrbahn. Die Karte zeigt die Gebäude von oben, die 3D-Ansicht das Äußere; feiner Schmuck, Fahrzeuge und Innenräume sind weggelassen. Die zweite Ausfahrt führt auf die B 5. Das ist ein Boulevard ohne Autos, die Feuerwehr muss dort fahren dürfen.
 
 ### Arena und Stadion
 Beide stammen aus ihren fertigen Modellen, siehe [[Idee Sportarena]] und [[Idee Fußballstadion]]. Die Karte zeigt die Draufsicht, die 3D-Ansicht das Äußere. Innenräume und einzelne Sitze sind weggelassen. Neben der Arena schließt auf jeder Seite ein Haus der Gründerzeit die Lücke zu den Nachbarn.

@@ -1,6 +1,6 @@
-"""Karte Bergsee: ausgearbeitete große Gebäude. E-Werk der Stadtwerke und Brauerei entstehen hier, Arena und Fußballstadion kommen aus ihren fertigen Modellen.
+"""Karte Bergsee: ausgearbeitete große Gebäude. E-Werk der Stadtwerke, Brauerei und Pflegeheim am Klosterpark entstehen hier, Arena und Fußballstadion kommen aus ihren fertigen Modellen.
 
-Vorgabe (Simon, 02.01.2027, 09:25): „Das E-Werk der Stadt wird eine Mischung aus Battersea und Charlottenburg, das alte aus Cottbus dient als Anbau in dem die Büros sitzen. Den Gebäudekomplex rücken wir ans Flussufer, damit er parallel zum Fluss dort liegt. Die Brauerei hat als Vorbild die Kammgarn in Kaiserslautern (war keine Brauerei aber der Baustil und Gebäudestruktur) und die heutige Kulturbrauerei in Berlin.“ Dazu Arena und Stadion.
+Vorgabe (Simon, 02.01.2027, 09:25): „Das E-Werk der Stadt wird eine Mischung aus Battersea und Charlottenburg, das alte aus Cottbus dient als Anbau in dem die Büros sitzen. Den Gebäudekomplex rücken wir ans Flussufer, damit er parallel zum Fluss dort liegt. Die Brauerei hat als Vorbild die Kammgarn in Kaiserslautern (war keine Brauerei aber der Baustil und Gebäudestruktur) und die heutige Kulturbrauerei in Berlin.“ Dazu Arena und Stadion. Und (09:16): „das Pflegeheim wird romanisch“.
 Alle Maße sind Entwurf. Jeder Bau liegt in den Koordinaten seines Bauplatzes: u längs, v quer, z Höhe über dem Gelände, alles in Metern.
 """
 import base64, json, struct
@@ -168,26 +168,83 @@ def brauerei():
     B.quader((-21.5, 64), 10, 3.4, 5, 8.2, STAHL, SCHIEFER); [B.fenster((-21.5, 64), 10, 3.4, w, 4, 1.5, 5.8, 7.6, "recht", HELL) for w in (0, 2)]; return B
 
 
-def _glb(datei, teile, dz):
-    """Liest ausgewählte Teile eines fertigen Modells und rundet ihre Ecken auf ein Raster. teile: (Anfang des Namens, Raster waagrecht, Raster senkrecht, Farbe oder None)."""
+def pflegeheim():
+    """Romanisches Pflegeheim am Klosterpark. v < 0 ist Norden mit dem Eingang, v > 0 Süden mit dem Garten. Vier Flügel stehen wie in einem Kloster um einen Kreuzgang."""
+    B = Bau(); W, H, D, R = "#cbb48c", "#e2d3b0", "#8d5543", "#a8614a"; DUNKEL, RASEN, KIES = "#3b342e", "#7fa85a", "#d9cba8"
+    def paar(o, l, b, s, n, z0, z1, a=None, e=None, k=2):
+        """Gekuppelte Rundbogenfenster: k schmale Bögen mit Säulchen unter einem gemeinsamen Blendbogen."""
+        L = (b if s % 2 else l) / 2; a, e = -L if a is None else a, L if e is None else e; br = 1.05 * k + .3; B.fenster(o, l, b, s, n, br, z0, z1 + .75, "rund" if k == 2 else "segment", R, a, e, glas=H, rb=.3)
+        for i in range(n):
+            m = a + (e - a) * (i + .5) / n; B.fenster(o, l + .2, b + .2, s, k, .78, z0 + .05, z1, "rund", None, m - .525 * k, m + .525 * k)
+            for j in range(1, k): B.feld(o, l + .24, b + .24, s, m - .525 * k + 1.05 * j - .1, m - .525 * k + 1.05 * j + .1, z0, z1 - .4, H, .15)
+    def fries(o, l, b, z, waende=(0, 1, 2, 3)):
+        """Gesims mit Rundbogenfries darunter."""
+        B.band(o, l, b, z - .35, z, H, .28)
+        for s in waende: B.fenster(o, l, b, s, round((b if s % 2 else l) / 1.15), .75, z - 1.15, z - .4, "rund", None, glas="#a8926c")
+    def gaube(o, x, j, b, z, h): y = j * b * .31; q = B.im(o, x, y); k = z + h * (1 - .62); B.quader(q, 1.7, 3, k - .8, k + 1.5, H, None); B.sattel(B.im(o, x, y, 90), 3, 1.7, k + 1.5, .8, D, H, .15); B.fenster(q, 1.7, 3, 2 if j > 0 else 0, 1, .9, k - .1, k + 1.3, "rund", None)
+    # Gartenflächen: Kreuzgarten mit Wegekreuz und Brunnen, davor der Garten nach Süden
+    platz = lambda u0, u1, v0, v1, z, f: B.fl([(u0, v0, z), (u1, v0, z), (u1, v1, z), (u0, v1, z)], f, (0, 0, 1))
+    platz(-39.5, 39.5, -29.5, 29.5, .08, KIES); platz(-21, 18, -11, 15, .12, RASEN); platz(-2.5, -.5, -11, 15, .15, KIES); platz(-21, 18, 1, 3, .15, KIES); B.rund((-1.5, 2), 3.6, 3.6, 0, .2, KIES, 16, KIES); B.rund((-1.5, 2), 2, 2, 0, .8, H, 16, "#7fb0cc"); B.rund((-1.5, 2), .35, .3, .8, 2, H, 8); B.rund((-1.5, 2), .9, .9, 2, 2.2, H, 12, "#7fb0cc"); platz(1, 20, 21, 28.5, .12, RASEN); platz(-37.5, -24.5, 22.5, 28.5, .12, RASEN)
+    # Nordflügel: Wohnflügel in zwei Geschossen, in der Mitte der Eingangsturm mit Stufenportal
+    n = (0, -21.5); B.quader(n, 76, 13, 0, 7.6, W, None); B.sattel(n, 76, 13, 7.6, 6, D, W); B.band(n, 76, 13, 0, .7, H, .15); B.band(n, 76, 13, 3.85, 4.1, H, .12); fries(n, 76, 13, 7.6); B.lisenen(n, 76, 13, 0, 12, .7, 0, 6.6, H, .2)
+    for z in (1.2, 4.7): paar(n, 76, 13, 0, 5, z, z + 1.55, -37.6, -6.3); paar(n, 76, 13, 0, 5, z, z + 1.55, 6.3, 37.6); [paar(n, 76, 13, s, 3, z, z + 1.55) for s in (1, 3)]
+    paar(n, 76, 13, 2, 11, 5.1, 6.1, -24, 21); [B.fenster(n, 76.1, 13.1, s, 1, 1.7, 9.4, 11.4, "rund", R) for s in (1, 3)]; [gaube(n, x, j, 13, 7.6, 6) for x in (-31, -23, -15, 15, 23, 31) for j in (-1, 1)]
+    t = (0, -25); B.quader(t, 8.4, 8, 0, 16, W); B.zelt(t, 8.4, 8, 16, 7.5, D, ue=.5); B.rund(t, .12, .03, 23.3, 25.5, KUPFER, 6); fries(t, 8.4, 8, 16); B.band(t, 8.4, 8, 10.2, 10.6, H, .2); B.lisenen(t, 8.4, 8, 0, 1, .9, 0, 15, H, .25); [paar(t, 8.4, 8, s, 1, 11.6, 13.4, k=3) for s in range(4)]; paar(t, 8.4, 8, 0, 1, 6.6, 8.4)
+    for br, zo, f, d in ((5, 5.4, H, 0), (4.1, 4.9, R, .2), (3.3, 4.4, H, .4), (2.5, 3.9, "#5a4030", .6)): B.fenster(t, 8.4 + d, 8 + d, 0, 1, br, 0, zo, "rund", None, glas=f)
+    # Westflügel nach dem Palas der Kaiserpfalz Gelnhausen: Arkadenreihen mit Säulchen, an der Südwestecke ein runder Treppenturm
+    p = (-31.5, 3.5, 90); B.quader(p, 37, 13, 0, 8.4, W, None); B.sattel(p, 37, 13, 8.4, 6, D, W); B.band(p, 37, 13, 0, 1, H, .15); B.band(p, 37, 13, 4.2, 4.5, H, .12); fries(p, 37, 13, 8.4)
+    for z in (1.5, 5.1): paar(p, 37, 13, 2, 5, z, z + 1.7, -18, 18, 5); paar(p, 37, 13, 1, 2, z, z + 1.7, -5.5, 4, 3)
+    paar(p, 37, 13, 0, 5, 5.5, 6.9, -18, 15, 4); B.fenster(p, 37.1, 13, 1, 1, 1.9, 10, 12.2, "rund", R); [gaube(p, x, j, 13, 8.4, 6) for x in (-9, 0, 9) for j in (-1, 1)]
+    r = (-37, 22); B.rund(r, 2.4, 2.4, 0, 12.5, W, 16); B.rund(r, 2.65, 2.65, 11.9, 12.5, H, 16); B.rund(r, 2.55, 2.55, 6, 6.3, H, 16); B.rund(r, 2.9, .03, 12.5, 18, D, 16); [B.fenster((r[0], r[1], w), 4.75, 4.75, 1, 1, .6, z, z + 1.5, "rund", H, rb=.2) for w, z in ((60, 2), (100, 5), (140, 8), (60, 9.5), (170, 9.5))]
+    # Ostflügel nach der Infirmarie im Kloster Eberbach: 38 × 16 m, acht Joche, Fenster in zwei Reihen; unten Speise- und Festsaal
+    h = (30, 4, 90); B.quader(h, 38, 16, 0, 9.4, W, None); B.sattel(h, 38, 16, 9.4, 7.4, D, W); B.band(h, 38, 16, 0, .8, H, .15); fries(h, 38, 16, 9.4); [B.lisenen(h, 38, 16, s, 8, .9, 0, 8.2, H, .45) for s in (0, 2)]
+    B.fenster(h, 38, 16, 0, 8, 1.5, 1.5, 4.3, "rund", R); [B.fenster(h, 38, 16, s, 8, 1.3, 5.6, 7.9, "rund", R) for s in (0, 2)]; B.fenster(h, 38, 16, 1, 3, 1.7, 1.2, 4.3, "rund", R, a=-6.8, e=6.8); B.fenster(h, 38, 16, 1, 3, 1.5, 5.6, 7.9, "rund", R, a=-6.8, e=6.8); B.lisenen(h, 38, 16, 1, 3, .9, 0, 8.2, H, .3)
+    q = lambda x, k, r0, f, d: B.fl([B.t(h, 19 + d, r0 * np.cos(a), k + r0 * np.sin(a)) for a in np.linspace(0, 2 * np.pi, 17)[:-1]], f, B.r(h, 1, 0)); q(0, 12.4, 1.7, R, .1); q(0, 12.4, 1.35, H, .16); [B.fl([B.t(h, 19.24, .75 * np.cos(w) + .42 * np.cos(a), 12.4 + .75 * np.sin(w) + .42 * np.sin(a)) for a in np.linspace(0, 2 * np.pi, 9)[:-1]], GLAS, B.r(h, 1, 0)) for w in np.arange(6) * np.pi / 3]      # Radfenster im Südgiebel
+    # Kreuzgang: niedrige Gänge mit Pultdach, zum Garten offene Arkaden in Dreiergruppen
+    i, a = (-21, 18, -11, 15), (-25, 22, -15, 19); E = lambda q, z: [(q[0], q[2], z), (q[1], q[2], z), (q[1], q[3], z), (q[0], q[3], z)]; I, A = E(i, 3.7), E(a, 5); m = ((i[0] + i[1]) / 2, (i[2] + i[3]) / 2); l, b = i[1] - i[0], i[3] - i[2]
+    for k in range(4): B.fl([I[k], I[(k + 1) % 4], A[(k + 1) % 4], A[k]], D, (0, 0, 1))
+    for s, k in ((0, 8), (2, 8), (1, 5), (3, 5)):
+        x, y = ((0, -b / 2 - .2) if s == 0 else (0, b / 2 + .2) if s == 2 else (l / 2 + .2, 0) if s == 1 else (-l / 2 - .2, 0)); g = (m[0] + x, m[1] + y); gl, gb = (l, .4) if s % 2 == 0 else (.4, b); B.quader(g, gl, gb, 0, 3.7, H, None); S = (s + 2) % 4; L = (b if s % 2 else l) / 2
+        for j in range(k): c = -L + 2 * L * (j + .5) / k; B.fenster(g, gl, gb, S, 3, .95, .8, 2.9, "rund", None, c - 1.75, c + 1.75, glas=DUNKEL)
+    u = (-1.5, 18.9); B.quader(u, 47, .5, 0, 5, W, H); [B.fenster(u, 47, .5, 2, 7, 1.9, .2, 3.5, "rund", R, a=2, e=23, glas=DUNKEL)]
+    # Kapelle mit Apsis nach Osten und Dachreiter
+    c = (-13.5, 23.8); B.quader(c, 17, 8.6, 0, 7, W, None); B.sattel(c, 17, 8.6, 7, 5, D, W); fries(c, 17, 8.6, 7, (1, 2, 3)); B.lisenen(c, 17, 8.6, 2, 4, .6, 0, 6, H, .2); B.fenster(c, 17, 8.6, 2, 4, 1.1, 2.4, 5.2, "rund", R); B.fenster(c, 17, 8.6, 3, 1, 2, 0, 3.2, "rund", R, glas="#5a4030"); paar(c, 17, 8.6, 3, 1, 4.6, 6.1)
+    x = (-5, 23.8); B.rund(x, 3.2, 3.2, 0, 5.4, W, 20); B.rund(x, 3.45, 3.45, 4.9, 5.4, H, 20); B.rund(x, 3.7, .03, 5.4, 8.8, D, 20); [B.fenster((*x, w), 6.3, 6.3, 1, 1, .9, 1.8, 4, "rund", R, rb=.2) for w in (-54, 0, 54)]
+    d = (-19, 23.8); B.quader(d, 2, 2, 10.5, 14.4, H); B.zelt(d, 2, 2, 14.4, 3.6, D, ue=.25); [B.fenster(d, 2, 2, s, 1, .9, 12.4, 14, "rund", None, glas=DUNKEL) for s in range(4)]; return B
+
+
+def _lage(e):
+    """Drehung mit Maßstab und Verschiebung eines Teils im Modell."""
+    x, y, z, w = e.get("rotation", (0, 0, 0, 1)); M = np.array([[1 - 2 * (y * y + z * z), 2 * (x * y - z * w), 2 * (x * z + y * w)], [2 * (x * y + z * w), 1 - 2 * (x * x + z * z), 2 * (y * z - x * w)], [2 * (x * z - y * w), 2 * (y * z + x * w), 1 - 2 * (x * x + y * y)]]); return M * np.array(e.get("scale", (1, 1, 1))), np.array(e.get("translation", (0, 0, 0)), float)
+
+
+def _glb(datei, teile, dz, mitte=(0, 0), nur=None):
+    """Liest ausgewählte Teile eines fertigen Modells und rundet ihre Ecken auf ein Raster. teile: (Anfang des Namens, Raster waagrecht, Raster senkrecht, Farbe oder None, auf Wunsch nur diese Farben des Modells). mitte verschiebt das Modell, nur = (u0, u1, v0, v1) lässt alles außerhalb weg."""
     d = (MODELLE / datei).read_bytes(); n = struct.unpack("<I", d[12:16])[0]; j = json.loads(d[20:20 + n]); bin_ = d[28 + n:]; typ = {5126: "<f4", 5125: "<u4", 5123: "<u2", 5121: "u1"}; zahl = {"SCALAR": 1, "VEC3": 3}; aus = {}
     def lesen(i): a = j["accessors"][i]; v = j["bufferViews"][a["bufferView"]]; k = zahl[a["type"]]; return np.frombuffer(bin_, np.dtype(typ[a["componentType"]]), a["count"] * k, v.get("byteOffset", 0) + a.get("byteOffset", 0)).reshape(-1, k)
     for e in j["nodes"]:
-        name = e.get("name", ""); t = next((t for t in teile if name.startswith(t[0])), None)
+        name = e.get("name") or (j["meshes"][e["mesh"]].get("name", "") if "mesh" in e else ""); t = next((t for t in teile if name.startswith(t[0])), None)
         if t is None or "mesh" not in e: continue
         for p in j["meshes"][e["mesh"]]["primitives"]:
-            P = lesen(p["attributes"]["POSITION"]).astype(float); I = lesen(p["indices"]).ravel() if "indices" in p else np.arange(len(P)); g = np.array((t[1], t[2], t[1])); T = (np.round(P[I] / g) * g).reshape(-1, 3, 3); T = T[np.abs(np.cross(T[:, 1] - T[:, 0], T[:, 2] - T[:, 0])).sum(1) > 1e-6]
+            F = "#" + "".join(f"{round(255 * min(1, c) ** (1 / 2.2)):02x}" for c in j["materials"][p["material"]]["pbrMetallicRoughness"]["baseColorFactor"][:3])
+            if len(t) > 4 and F not in t[4]: continue
+            M, v = _lage(e); P = lesen(p["attributes"]["POSITION"]).astype(float) @ M.T + v; I = lesen(p["indices"]).ravel() if "indices" in p else np.arange(len(P)); g = np.array((t[1], t[2], t[1])); T = (np.round(P[I] / g) * g).reshape(-1, 3, 3); T = T[np.abs(np.cross(T[:, 1] - T[:, 0], T[:, 2] - T[:, 0])).sum(1) > 1e-6]
+            if nur: T = T[(T[:, :, 0] > nur[0] - .01).all(1) & (T[:, :, 0] < nur[1] + .01).all(1) & (T[:, :, 2] > nur[2] - .01).all(1) & (T[:, :, 2] < nur[3] + .01).all(1)]
             if not len(T): continue
             s = np.round(T * 100).astype(int); s = np.take_along_axis(s, np.lexsort((s[:, :, 2], s[:, :, 1], s[:, :, 0]), axis=1)[:, :, None], 1).reshape(len(s), 9); _, u = np.unique(s, axis=0, return_index=True); T = T[np.sort(u)]
-            f = t[3] or "#" + "".join(f"{round(255 * min(1, c) ** (1 / 2.2)):02x}" for c in j["materials"][p["material"]]["pbrMetallicRoughness"]["baseColorFactor"][:3]); aus.setdefault(f, []).append(np.stack([T[:, :, 0], T[:, :, 2], T[:, :, 1] + dz], -1))
-    return {f: np.concatenate(t) for f, t in aus.items()}
+            f = t[3] or F; aus.setdefault(f, []).append(np.stack([T[:, :, 0] + mitte[0], T[:, :, 2] + mitte[1], T[:, :, 1] + dz], -1))
+    for f, t in aus.items(): T = np.concatenate(t); aus[f] = T[np.sort(np.unique(np.sort(np.round(T * 100).astype(int) @ np.array([1, 10 ** 6, 10 ** 12], dtype=np.int64), axis=1), axis=0, return_index=True)[1])] if nur else T      # doppelte Dreiecke nur einmal
+    return aus
 
 
 def stadion():
     """Fußballstadion am Wasser aus seinem fertigen Modell: Tribünen, Türme, Häuser zur Straße, Wasserfront, Wellendach. Innenräume, Sitze und Treppen bleiben weg."""
     T = [(f"Tribüne {n}|stufe", .5, .5, "#3f6b94") for n in ("Straße", "Wasser", "Ost")] + [("Tribüne West|stufe", 1, .5, "#b0392c"), ("Eckrang|stufe", 1.5, .5, "#3f6b94")] + [(f"Tribüne {n}|beton", 1, 1, "#b9b6ae") for n in ("Straße", "Wasser", "Ost", "West")] + [("Eckrang|beton", 1, 1, "#b9b6ae"), ("Logen|weiss", 1, .5, None), ("Logen|glas", 1, .5, "#4f6c7d")]
     T += [(f"Turm {n}|{m}", .5, .25, f) for n in ("links", "rechts") for m, f in (("boden", None), ("weiss", "#f2efe8"), ("glas", "#7fa3b5"), ("zink", "#8d979c"))] + [(f"Häuser des Stadions|{m}", .5, .5, None) for m in ("stein", "schiefer", "weiss", "kamin", "kupfer", "zink")] + [(f"Feld|{m}", .01, .01, None) for m in ("rasen", "rand", "linie")] + [("Feld|pflaster", .5, .01, "#cfc6b4"), ("Park|rasen", .5, .1, "#6f9a4c")]
-    return _glb("Fußballstadion Modell/Fussballstadion.glb", T + [("Wasserfront|", .5, .25, None), ("Dach|membran", 1, .1, "#f4f1e8"), ("Dach|dachled", .5, .5, None), ("Dachwand", .5, .5, None), ("Verkleidung Ost|schleier", .5, .5, "#dcc79f"), ("Verkleidung West|schleier", .5, .5, "#dcc79f"), ("Verkleidung Ost|weiss", 1, 1, "#f2efe8"), ("Verkleidung West|weiss", 1, 1, "#f2efe8")], .4)
+    d = _glb("Fußballstadion Modell/Fussballstadion.glb", T + [("Wasserfront|", .5, .25, None), ("Dach|membran", 1, .1, "#f4f1e8"), ("Dach|dachled", .5, .5, None), ("Dachwand", .5, .5, None), ("Verkleidung Ost|schleier", .5, .5, "#dcc79f"), ("Verkleidung West|schleier", .5, .5, "#dcc79f"), ("Verkleidung Ost|weiss", 1, 1, "#f2efe8"), ("Verkleidung West|weiss", 1, 1, "#f2efe8")], .4)
+    # Häuserfassade an der Stadionstraße mit runder Ecke: Läden, Tore, Fenster, Gesimse und Gauben, damit man von der Straße nicht vor einer leeren Wand steht
+    F = _glb("Fußballstadion Modell/Fussballstadion.glb", [("EG Laden", .1, .1, None), ("EG Tor", .1, .25, None), ("Scheibe", .1, .1, None, {"#2b3845", "#ffd48c"})] + [(f"Fenster {i}", .1, .25, None) for i in (1, 2, 3, 4)] + [("Gaube", .1, .1, None), ("Balkon", .25, .25, None), ("Gesims", .25, .25, None), ("Pilaster", .1, .25, None), ("Balustrade", .25, .25, None)], .4, (0, 0), (-92.5, 92, 33, 80))
+    return {f: np.concatenate([x[f] for x in (d, F) if f in x]) for f in d | F}
 
 
 def arena():
@@ -200,7 +257,16 @@ def arena():
     return d
 
 
-NAMEN = {"Stadtwerke und E-Werk": ("ewerk", 0), "Brauerei": ("brauerei", 0), "Arena zwischen den Häusern": ("arena", 2), "Fußballstadion am Wasser": ("stadion", 0)}; _speicher = {}
+def feuerwache():
+    """Feuerwache aus ihrem fertigen Modell, Front mit zwölf Toren zum Zubringer L 3 (v > 0, Westen), zweite Ausfahrt links hinten nach Norden (u < 0). Innenräume, Verzierungen, Fahrzeuge und Leute bleiben weg."""
+    KALK, GLAS_, WEISS, KU, ROT_ = "#dbcfb5", "#546b7a", "#f0ede5", "#669e8c", "#9e1412"
+    T = [("Bau|kalkstein", .4, .2, None), ("Bau|backstein", .5, .25, None), ("Bau|granit", .25, .5, None), ("Bau|glas", .25, .25, None), ("Bau|decke", .25, .25, None), ("Bau|kupfer_dach", .5, .25, None), ("Bau|kupfer", 1, .5, None), ("Bau|holz", .25, .25, None), ("Dach|decke", .25, .1, KU), ("Dach|schiefer", .25, .1, None), ("Dach|kupfer_dach", .25, .1, None), ("Dach|backstein", .25, .25, None), ("Dach|glas_warm", .25, .1, None), ("Dach|solar", 1, .1, None), ("Dach|kalkstein", .5, .5, None), ("Dach|Gaube", .5, .5, None, {KALK, GLAS_, WEISS, "#4a525e"}), ("Tore|Tor", .1, .1, None, {ROT_, WEISS, "#1f2b36"}), ("Bau|Fensterpaar", .5, .25, None, {KALK, GLAS_}), ("Bau|Hallenfenster", .25, .25, None, {KALK, GLAS_}), ("Bau|Fenster EG", .25, .25, None, {GLAS_})]
+    T += [("Umgebung|hof", .5, 1, "#aaa69b"), ("Umgebung|pflaster", .5, 1, "#c2b69c"), ("Umgebung|asphalt", .5, 1, "#6c6e70"), ("Umgebung|uebung", .5, .05, None), ("Umgebung|rasen", .5, 1, "#7fa85a"), ("Umgebung|backstein", .25, .25, None), ("Umgebung|container", 1, 1, None), ("Umgebung|wasser", .5, .1, None)]
+    d = _glb("Feuerwache Modell/Feuerwache.glb", T, .1, (-13.75, 44), (-69.5, 94, -98.5, 14.5)); r = [[-74, 58, .1], [47, 58, .1], [47, 76, .1], [-74, 76, .1]]
+    d["#c2b69c"] = np.concatenate([d["#c2b69c"], np.array([[r[0], r[1], r[2]], [r[0], r[2], r[3]]])]); return d      # Vorplatz bis an den Fahrbahnrand der L 3, damit alle Tore und die Hofeinfahrt frei ausfahren
+
+
+NAMEN = {"Feuerwache": ("feuerwache", 0), "Pflegeheim am Klosterpark": ("pflegeheim", 0), "Stadtwerke und E-Werk": ("ewerk", 0), "Brauerei": ("brauerei", 0), "Arena zwischen den Häusern": ("arena", 0), "Fußballstadion am Wasser": ("stadion", 0)}; _speicher = {}
 
 
 def dreiecke(name):
@@ -249,7 +315,7 @@ def _aufsicht(d, m=.3):
 
 
 def plan(s, _pf):
-    """Draufsicht der vier Bauten für die Karten."""
+    """Draufsicht der Bauten für die Karten."""
     o = []; w = o.append
     for q in s["bau"]["plaetze"]:
         if q["name"] not in NAMEN: continue
@@ -266,13 +332,13 @@ def plan(s, _pf):
             for f, r in _aufsicht(_toene(d)): w(f'<path fill="{f}" stroke="none" d="{"".join(_pf(auf(p), True, .2) for p in r)}"/>')
             g = lambda *p: _pf(auf(np.array(p, float))); kreis = lambda u, r, a, b: g(*[(u + r * np.cos(t), r * np.sin(t)) for t in np.linspace(a, b, 25)])
             if n == "stadion": w('<path fill="none" stroke="#fff" stroke-width=".35" d="' + g((-52.5, -34), (52.5, -34), (52.5, 34), (-52.5, 34), (-52.5, -34)) + g((0, -34), (0, 34)) + kreis(0, 9.15, 0, 2 * np.pi) + "".join(g((j * 52.5, -a), (j * (52.5 - b), -a), (j * (52.5 - b), a), (j * 52.5, a)) for j in (-1, 1) for a, b in ((20.16, 16.5), (9.16, 5.5))) + "".join(kreis(j * 41.5, 9.15, (np.pi if j > 0 else 0) - .925, (np.pi if j > 0 else 0) + .925) for j in (-1, 1)) + '"/>')
-            else: w('<path fill="none" stroke="#6b7076" stroke-width=".7" d="' + "".join(g(*(((u, -b), (u, b)))) for u in range(-48, 49, 8) for b in [39 if abs(u) <= 24 else 9 + (30 ** 2 - (abs(u) - 24) ** 2) ** .5]) + "".join(g((-a, v), (a, v)) for v in range(-32, 33, 8) for a in [54 if abs(v) <= 9 else 24 + (30 ** 2 - (abs(v) - 9) ** 2) ** .5]) + '"/>')
+            if n == "arena": w('<path fill="none" stroke="#6b7076" stroke-width=".7" d="' + "".join(g(*(((u, -b), (u, b)))) for u in range(-48, 49, 8) for b in [39 if abs(u) <= 24 else 9 + (30 ** 2 - (abs(u) - 24) ** 2) ** .5]) + "".join(g((-a, v), (a, v)) for v in range(-32, 33, 8) for a in [54 if abs(v) <= 9 else 24 + (30 ** 2 - (abs(v) - 9) ** 2) ** .5]) + '"/>')
         w("</g>")
     return "".join(o)
 
 
 def ansicht(s):
-    """Die vier Bauten für die 3D-Ansicht: je Farbe Ecken in cm (Int16) und Dreiecke (Uint16), beides Base64."""
+    """Die Bauten für die 3D-Ansicht: je Farbe Ecken in cm (Int16) und Dreiecke (Uint16), beides Base64."""
     aus = []
     for q in s["bau"]["plaetze"]:
         if q["name"] not in NAMEN: continue
@@ -280,6 +346,6 @@ def ansicht(s):
         for f, t in d.items():
             for a in range(0, len(t), 20000): p = np.round(t[a:a + 20000].reshape(-1, 3) * 100).astype(int); p[:, 1] += dv * 100; e, i = np.unique(p, axis=0, return_inverse=True); teile.append([f, base64.b64encode(e.astype("<i2").tobytes()).decode(), base64.b64encode(i.ravel().astype("<u2").tobytes()).decode()])
         X, Y = (a.ravel() for a in np.meshgrid(np.linspace(-q["l"] / 2, q["l"] / 2, 9), np.linspace(-q["b"] / 2, q["b"] / 2, 9) + q["v0"])); c, e = np.cos(np.radians(q["w"])), np.sin(np.radians(q["w"])); h = s["hoehe"](np.c_[q["mitte0"][0] + X * c - Y * e, q["mitte0"][1] + X * e + Y * c])
-        eben = np.linalg.lstsq(np.c_[X, Y, X * 0 + 1], h, rcond=None)[0] if n == "brauerei" else (0, 0, np.percentile(h, dict(ewerk=75, arena=60, stadion=70)[n]))      # die Brauerei folgt dem Hang, die drei anderen stehen auf einer ebenen Terrasse
+        eben = np.linalg.lstsq(np.c_[X, Y, X * 0 + 1], h, rcond=None)[0] if n in ("brauerei", "feuerwache") else (0, 0, np.percentile(h, dict(ewerk=75, arena=60, stadion=70, pflegeheim=75)[n]))      # Brauerei und Feuerwache folgen dem Hang, die anderen stehen auf einer ebenen Terrasse
         aus.append(dict(n=n, m=[round(float(x), 2) for x in q["mitte0"]], w=round(float(np.radians(q["w"])), 5), h=[round(float(x), 5) for x in eben], l=q["l"], b=q["b"], v0=q["v0"], t=teile))
     return aus
