@@ -119,7 +119,7 @@ Welches Viertel welchen Baustil und wie viele Geschosse hat, steht in [[Baustile
 | **Bahnhofsviertel** | 124 ha | 8.300 | Gründerzeit: Stuckfassaden mit Läden im Erdgeschoss, Passagen, Büros, an der Grenze zum Kurviertel das Kurhotel |
 | **Theaterviertel** | 79 ha | 5.100 | Beaux-Arts: Theater, Museen, römisches Amphitheater, Häuser aus hellem Stein |
 | **Barockviertel** | 108 ha | 6.000 | barocke Stadterweiterung vor der Altstadt: Ämter, Bürgerhäuser, Stadtpark |
-| **Südviertel** | 52 ha | 4.400 | Art déco: Häuser um Höfe, Art-déco-Hotel, Jugendstilbad, dazu die ältere Markthalle |
+| **Südviertel** | 52 ha | 4.600 | Art déco: Häuser um Höfe, Art-déco-Hotel, Jugendstilbad, dazu die ältere Markthalle |
 | **Klosterviertel** | 143 ha | 2.500 | romanische Steinhäuser dicht am Kloster, weiter außen Rundbogenstil; Klosterkirche, Klostergarten und Klosterpark mit römischer Tempelruine |
 | **Mühlenviertel** | 139 ha | 1.900 | Jugendstil-Landhäuser mit großen Gärten und Wohnhöfe, am Bach alte Mühlen und die Brauerei aus Backstein |
 | **Ostviertel** | 213 ha | 4.000 | am See Neugotik in rotem Backstein, außen Gartenstadt um 1910 mit Einfamilienhäusern und Wohnhöfen; Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring |
@@ -127,7 +127,7 @@ Welches Viertel welchen Baustil und wie viele Geschosse hat, steht in [[Baustile
 | **Westhang** | 282 ha | 400 | lose bebaut, Landhäuser und Obstwiesen am Hang |
 | **Südrand** | 166 ha | 200 | lose bebaut, Felder und Höfe |
 | **Ostrand** | 492 ha | 700 | lose bebaut, Felder und Höfe, Hauptfriedhof, Badestrand |
-| **zusammen** | 2.297 ha | **49.700** | |
+| **zusammen** | 2.297 ha | **49.900** | |
 
 Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe liegt unter Simons Grenze von 50.000. Etwa so viele Menschen passen mit den niedrigeren Häusern auch in die gezeichneten Blöcke, siehe [[Gassen Karte Bergsee]]. Alle Namen sind Arbeitsnamen.
 

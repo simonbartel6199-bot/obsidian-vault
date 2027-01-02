@@ -75,6 +75,8 @@ Was wir auf jedenfall machen ist für jedes Gebäude, das kein Landhaus, Villa o
 „Für den Dom planen wir ein bisschen mehr Platz ein und einen Domgarten.
 Das kannst du mit den Häusern einzeichnen“ (Simon, 01.01.2027, 23:27)
 
+„Machen wir. Und halten wir im Barockviertel fest das die Häuser dem Stil entsprechend reich verziert sind. (Gilt für alle Viertel und du musst es nicht extra einzeichnen, nur schriftlich festhalten)“ (Simon, 02.01.2027, 08:20, zum Südviertel in Art déco, siehe [[Baustile Karte Bergsee]])
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -93,7 +95,7 @@ Das kannst du mit den Häusern einzeichnen“ (Simon, 01.01.2027, 23:27)
 | Verkehr | Autobahn 14,9 km, Uferstraße 15,4 km, Bergstraße 28,7 km, vier Gleise 15,4 km, zwei Gleise 4,4 km im Tunnel, zwei Fähren, siehe [[Verkehr Karte Bergsee]] |
 | Landstraßen und Wege | 12 Landstraßen mit 227 km, 20 Hofzufahrten, 1.364 km Feldwege, siehe [[Straßenregister Karte Bergsee]] |
 | Höfe | 20 außerhalb der Orte, je 1.058 bis 1.895 ha, siehe [[Höfe Karte Bergsee]] |
-| Stadt, ca. 50.000 Einwohner | 23,0 km², 14 Viertel mit geplant 49.700 Einwohnern, 25,0 km Boulevards, siehe [[Stadt Karte Bergsee]] |
+| Stadt, ca. 50.000 Einwohner | 23,0 km², 14 Viertel mit geplant 49.900 Einwohnern, 25,0 km Boulevards, siehe [[Stadt Karte Bergsee]] |
 | Dorf Westufer, ca. 6.000 Einwohner | 9,0 km² |
 | Dorf Ostufer, knapp 500 Einwohner | 1,9 km² |
 | Inseldorf, ca. 2.500 Einwohner | 1,6 km², Süden der größten Insel (3,0 km²) |
