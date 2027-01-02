@@ -757,13 +757,13 @@
     16.4
    ],
    "Weizen und Dinkel": [
-    17.9,
+    17.8,
     0.0,
     6.4,
     0.0,
     0.0,
     0.0,
-    24.3
+    24.2
    ],
    "Gerste, Hafer und Roggen": [
     9.3,
@@ -775,13 +775,13 @@
     15.4
    ],
    "Kartoffeln": [
-    7.5,
+    7.4,
     0.0,
     0.3,
     0.0,
     0.0,
     0.0,
-    7.8
+    7.7
    ],
    "Raps": [
     4.9,
@@ -802,31 +802,31 @@
     4.9
    ],
    "Gemüse": [
-    2.0,
-    0.0,
-    0.1,
+    1.9,
     0.0,
     0.0,
     0.0,
-    2.0
+    0.0,
+    0.0,
+    1.9
    ],
    "Kleegras": [
-    15.3,
+    15.1,
     0.0,
-    12.0,
+    11.9,
     0.0,
     0.0,
     0.0,
-    27.3
+    27.1
    ],
    "Obstwiesen": [
-    2.8,
+    2.7,
     0.1,
-    2.4,
+    2.3,
     0.0,
     0.0,
     0.0,
-    5.4
+    5.2
    ],
    "Wein": [
     0.0,
@@ -840,20 +840,20 @@
    "Mähwiesen": [
     6.7,
     0.7,
-    63.1,
+    63.0,
     0.0,
     0.0,
     0.0,
-    70.5
+    70.4
    ],
    "Kuhweiden": [
-    7.8,
+    7.6,
     0.2,
     67.6,
     0.1,
     16.6,
     0.0,
-    92.3
+    92.1
    ],
    "Schafweiden": [
     0.5,
@@ -874,13 +874,13 @@
     8.3
    ],
    "Wald": [
-    28.4,
-    4.5,
-    706.8,
+    29.2,
+    4.6,
+    707.2,
     342.6,
     2.8,
     0.0,
-    1085.2
+    1086.3
    ],
    "Moor, Schilf und Naturwiesen": [
     5.8,
@@ -3263,23 +3263,22 @@
   "rand": {
    "flaechen_ha": {
     "Ostrand": {
-     "Gemüse": 20.1,
-     "Gerste, Hafer und Roggen": 25.1,
-     "Kartoffeln": 41.3,
-     "Kleegras": 45.9,
-     "Kuhweiden": 54.7,
-     "Mähwiesen": 34.8,
-     "Obstwiesen": 34.8,
-     "Wald": 137.0,
-     "Weizen und Dinkel": 40.6
+     "Gemüse": 11.6,
+     "Gerste, Hafer und Roggen": 21.7,
+     "Kartoffeln": 28.1,
+     "Kleegras": 24.1,
+     "Kuhweiden": 38.0,
+     "Mähwiesen": 30.3,
+     "Obstwiesen": 29.2,
+     "Wald": 228.5,
+     "Weizen und Dinkel": 22.8
     },
     "Westhang": {
-     "Kuhweiden": 52.4,
-     "Mähwiesen": 61.6,
-     "Obstwiesen": 78.0,
-     "Schafweiden": 27.1,
-     "Wald": 50.9,
-     "Wein": 0.4
+     "Kuhweiden": 45.2,
+     "Mähwiesen": 53.9,
+     "Obstwiesen": 64.8,
+     "Schafweiden": 24.2,
+     "Wald": 82.2
     },
     "Südrand": {
      "Gemüse": 4.8,
@@ -3293,7 +3292,7 @@
      "Weizen und Dinkel": 36.7
     }
    },
-   "felder": 313,
+   "felder": 250,
    "feld_ha": [
     0.5,
     1.9,
@@ -3302,24 +3301,24 @@
    "hoefe": {
     "R 1": {
      "viertel": "Westhang",
-     "ha": 68,
+     "ha": 39,
      "x": 16150,
      "y": 41704,
-     "felder": 34
+     "felder": 19
     },
     "R 2": {
      "viertel": "Westhang",
-     "ha": 92,
+     "ha": 90,
      "x": 15674,
      "y": 42374,
-     "felder": 39
+     "felder": 38
     },
     "R 3": {
      "viertel": "Westhang",
-     "ha": 49,
+     "ha": 48,
      "x": 15910,
      "y": 43450,
-     "felder": 32
+     "felder": 31
     },
     "R 4": {
      "viertel": "Westhang",
@@ -3351,24 +3350,24 @@
     },
     "R 8": {
      "viertel": "Ostrand",
-     "ha": 69,
-     "x": 21414,
-     "y": 41200,
-     "felder": 34
+     "ha": 19,
+     "x": 21394,
+     "y": 41394,
+     "felder": 10
     },
     "R 9": {
      "viertel": "Ostrand",
-     "ha": 55,
-     "x": 21930,
-     "y": 41594,
-     "felder": 27
+     "ha": 16,
+     "x": 21854,
+     "y": 41720,
+     "felder": 7
     },
     "R 10": {
      "viertel": "Ostrand",
-     "ha": 49,
+     "ha": 46,
      "x": 22140,
      "y": 42210,
-     "felder": 29
+     "felder": 27
     },
     "R 11": {
      "viertel": "Ostrand",
@@ -3402,10 +3401,10 @@
    "haeuser": {
     "Westhang": 16,
     "Südrand": 9,
-    "Ostrand": 24
+    "Ostrand": 21
    },
-   "zufahrten_km": 2.8,
-   "feldwege_km": 30.1,
+   "zufahrten_km": 2.7,
+   "feldwege_km": 29.0,
    "bruecken": 2,
    "umkreis": {
     "Burgruine": {
@@ -3414,14 +3413,14 @@
      "acker": 0
     },
     "Hangkapelle": {
-     "wald": 78,
-     "wiese": 22,
+     "wald": 79,
+     "wiese": 21,
      "acker": 0
     },
     "Seekapelle": {
-     "wald": 81,
+     "wald": 91,
      "wiese": 9,
-     "acker": 10
+     "acker": 0
     },
     "Ruine der Siechenkapelle": {
      "wald": 94,
@@ -3447,10 +3446,10 @@
    "einwohner": {
     "Westhang": 96,
     "Südrand": 60,
-    "Ostrand": 152
+    "Ostrand": 140
    },
-   "waldbaeume": 9269,
-   "obstbaeume": 6407
+   "waldbaeume": 14836,
+   "obstbaeume": 5294
   },
   "bau": {
    "bedarf": {
@@ -4355,7 +4354,7 @@
  },
  "feuerwehr": {
   "flaeche": 98.1,
-  "flaeche_streng": 94.2,
+  "flaeche_streng": 94.1,
   "einwohner": 100.0,
   "einwohner_streng": 99.6,
   "laengste": 11.6,
@@ -4452,10 +4451,10 @@
     "ew": 100
    },
    "Ostrand": {
-    "mittel": 7.1,
+    "mittel": 7.2,
     "laengste": 11.6,
     "anteil": 91.1,
-    "streng": 74.1,
+    "streng": 73.8,
     "ew": 200
    }
   },

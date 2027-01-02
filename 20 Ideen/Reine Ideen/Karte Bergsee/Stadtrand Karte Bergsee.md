@@ -11,19 +11,22 @@ tags: [idee]
 
 „Als Nächstes würde ich in den Randvierteln Wälder und Felder sowie Höfe setzen. Vor allem um die historischen Gebäude in den Randviertel sollen Wälder. Um die Burgruine zur Hälfte Wald, zur Hälfte Wiese. Um das Klärwerk Flur, und um die Kirchen und Ruinen Wiesen oder Wald, das darfst du entscheiden wo du was wie machst.“ (Simon, 02.01.2027, 10:43)
 
+„Am Ostrand machen wir den Wald bis zum Fluss und die Höfe auf die andere Seite. Im Westrand machen wir noch bisschen mehr Wald.  Der Rest passt“ (Simon, 02.01.2027, 11:15)
+
 ![[Karte Bergsee Stadtplan.svg]]
 
 ## Die drei Viertel
 
 | Viertel | Wald | Wiesen, Weiden, Obst und Wein | Acker | Höfe | Einzelne Häuser |
 |---|---|---|---|---|---|
-| **Westhang** | 51 ha | 220 ha, davon 78 ha Obst | keiner, zu steil | 4 | 16 Landhäuser |
+| **Westhang** | 82 ha | 188 ha, davon 65 ha Obst | keiner, zu steil | 4 | 16 Landhäuser |
 | **Südrand** | 16 ha | 11 ha | 116 ha | 3 | 9 alte Bauernhäuser |
-| **Ostrand** | 137 ha | 124 ha, davon 35 ha Obst | 173 ha | 7 | 24 alte Bauernhäuser |
+| **Ostrand** | 228 ha | 98 ha, davon 29 ha Obst | 108 ha | 7 | 21 alte Bauernhäuser |
 
-- **Felder:** 313 Felder, Wiesen und Weiden, im Mittel 1,9 ha groß. Draußen im Tal sind es meist 5 bis 6 ha.
-- **Wege:** 30 km Feldwege, 3 m breit, und 2,8 km Zufahrten. Sie laufen auf den Feldgrenzen, und jedes Feld hat einen.
-- **Wald am Hang:** Die größten Wälder stehen dort, wo es für Felder zu steil ist, vor allem oben im Ostrand.
+- **Felder:** 250 Felder, Wiesen und Weiden, im Mittel 1,9 ha groß. Draußen im Tal sind es meist 5 bis 6 ha.
+- **Wege:** 29 km Feld- und Waldwege, 3 m breit, und 2,7 km Zufahrten. Sie laufen auf den Feldgrenzen, und jedes Feld hat einen.
+- **Ostrand:** Der Wald reicht vom Hang bis an das Gewässer, das dort zum See fließt. Auf der Karte ist es ein Bach. Hinter dem Badestrand bleibt ein Streifen Wiese frei. Alle Höfe und Häuser liegen am anderen Ufer, zwei Höfe sind dafür umgezogen.
+- **Westhang:** Der Wald ist von 51 auf 82 ha gewachsen, vor allem an den steileren Stellen und rund um die schon vorhandenen Wälder.
 - **Auwald:** Am Fluss zieht sich im Südrand ein schmaler Streifen entlang.
 
 ## Um die historischen Orte
@@ -44,16 +47,16 @@ Jeder Hof hat ein Bauernhaus, ein Altenteil, Stall, Scheune, Remise und ein klei
 
 | Hof | Viertel | Felder und Weiden |
 |---|---|---|
-| **R 1** | Westhang | 68 ha |
-| **R 2** | Westhang | 92 ha |
-| **R 3** | Westhang | 49 ha |
+| **R 1** | Westhang | 39 ha |
+| **R 2** | Westhang | 90 ha |
+| **R 3** | Westhang | 48 ha |
 | **R 4** | Westhang | 16 ha |
 | **R 5** | Südrand | 46 ha |
 | **R 6** | Südrand | 38 ha |
 | **R 7** | Südrand | 63 ha |
-| **R 8** | Ostrand | 69 ha |
-| **R 9** | Ostrand | 55 ha |
-| **R 10** | Ostrand | 49 ha |
+| **R 8** | Ostrand | 19 ha |
+| **R 9** | Ostrand | 16 ha |
+| **R 10** | Ostrand | 46 ha |
 | **R 11** | Ostrand | 28 ha |
 | **R 12** | Ostrand | 28 ha |
 | **R 13** | Ostrand | 17 ha |

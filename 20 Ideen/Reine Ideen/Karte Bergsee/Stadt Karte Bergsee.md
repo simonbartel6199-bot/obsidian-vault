@@ -126,7 +126,7 @@ Welches Viertel welchen Baustil und wie viele Geschosse hat, steht in [[Baustile
 | **Westviertel** | 147 ha | 0 | hinter den Gleisen, reines Gewerbegebiet ohne Wohnungen: Industrie, Güterbahnhof, locker verteilte Märkte in heutiger Bauweise |
 | **Westhang** | 282 ha | 100 | Wald, Wiesen und Obst am Hang, vier Höfe, einzelne Landhäuser, Burgruine und Hangkapelle |
 | **Südrand** | 166 ha | 100 | Felder, drei Höfe und alte Bauernhäuser, Auwald am Fluss, Klärwerk in der Flur |
-| **Ostrand** | 492 ha | 200 | Felder, Weiden und Wald, sieben Höfe und alte Bauernhäuser, Hauptfriedhof, römischer Gutshof, Badestrand |
+| **Ostrand** | 492 ha | 200 | Wald vom Hang bis ans Wasser, am anderen Ufer Felder, Weiden, sieben Höfe und alte Bauernhäuser; Hauptfriedhof, römischer Gutshof, Badestrand |
 | **zusammen** | 2.297 ha | **51.000** | |
 
 Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe liegt nah an den rund 50.000, die Simon als Ziel genannt hat. Später schrieb er: „55.000 sind auch okay.“ Etwa so viele Menschen passen mit den niedrigeren Häusern auch in die gezeichneten Blöcke, siehe [[Gassen Karte Bergsee]]. Alle Namen sind Arbeitsnamen.
