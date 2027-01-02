@@ -69,6 +69,7 @@ PLAN = {"Altstadt": dict(
         ("Nordkirchstraße", 14, [(16546, 41565, 0), (17057, 41565, 0)]),
         ("Nordstraße", 14, [(16638, 41335, 0), (16993, 41335, 0)]),
     ],
+    dazu=[(8, [(16892, 42585.5), (17079.5, 42585.5)]), (8, [(17079.5, 42585.5), (17079.5, 42718)])],      # Gassen hinter und neben der Arena, damit ihre Häuser dort eine Front haben
     plaetze=[("Marktplatz im Bahnhofsviertel", 16882, 42065, 80, 66, 0), ("Platz an der Nordkirche", 16864, 41700, 42, 66, 0)],
     zonen=[("Gründerzeit", 8600, 126, 46, 0, (13, 12, 11), (19, 14, 3.8))],
 ), "Theaterviertel": dict(

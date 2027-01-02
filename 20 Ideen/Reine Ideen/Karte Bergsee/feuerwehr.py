@@ -1,7 +1,7 @@
 """Karte Bergsee: Wie schnell ist die Feuerwehr von ihren beiden Wachen an jeder Stelle der Stadt?
 
 Frage (Simon, 01.01.2027): Kommt man von der Feuerwache, Stand jetzt, überall in 10 Minuten hin? Gerechnet wird ab Alarm: Ausrücken plus Fahrt auf dem kürzesten Weg.
-Gezeichnete Viertel rechnen mit ihren Straßen und Gassen, Gässchen unter 3,5 m nur zu Fuß. In den anderen steht dafür noch ein langsames Ersatznetz mit Umweg. See, Fluss und Gleise sperren, außer wo eine Straße sie quert. Alle Tempi sind Annahmen von Claude.
+Gezeichnete Viertel rechnen mit ihren Straßen und Gassen, Gässchen unter 3,5 m nur zu Fuß. In den Randvierteln kommen die Feldwege und Hofzufahrten dazu. In den anderen steht dafür noch ein langsames Ersatznetz mit Umweg. See, Fluss und Gleise sperren, außer wo eine Straße sie quert. Alle Tempi sind Annahmen von Claude.
 """
 import numpy as np
 from scipy import sparse as sp
@@ -10,7 +10,7 @@ from scipy.spatial import cKDTree
 import verkehr as V
 
 AUSRUECKEN, ZIEL = 1.5, 10.0      # Minuten ab Alarm
-TEMPO = dict(land=50, fahr=45, boulevard=30, ufer=15, neben=20, fuss=5)      # km/h bei einer Einsatzfahrt im Schnitt, mit Kreuzungen; Boulevards sind für die Feuerwehr frei
+TEMPO = dict(land=50, fahr=45, boulevard=30, ufer=15, neben=20, feldweg=25, fuss=5)      # km/h bei einer Einsatzfahrt im Schnitt, mit Kreuzungen; Boulevards sind für die Feuerwehr frei
 UMWEG, M = 1.3, 20      # künftige Nebenstraßen sind um so viel länger als die gerade Linie; Raster in m
 STUFEN = [(0, 4, "#2f8f5b"), (4, 6, "#8cc27a"), (6, 8, "#e9d978"), (8, 10, "#eda65a"), (10, 99, "#c8432f")]
 
@@ -27,7 +27,7 @@ def rechnen(s, k, wachen=("Feuerwache", "Feuerwache West"), dazu=()):
     netz = [(w["p"], w["z"], TEMPO[w["art"]]) for w in s["wege"]] + [(alt[i]["p"], alt[i]["z"], TEMPO["land"]) for i in ("uferstrasse", "zubringer", "bergstrasse")]
     for w in k["strassen"]["strassen"]:
         if np.hypot(*(w["p"] - (18700, 42800)).T).min() < 5000 and w["breite"] > 5: netz.append((w["p"], None, TEMPO["land"]))
-    fest = len(netz); netz += [(V.gleich(w["netz"], 5), None, w["tempo"]) for e in s["gassen"].values() for w in e["wege"] if w["tempo"]]; netz += [(V.gleich(s["bau"]["einkauf"], 5), None, 20)]
+    fest = len(netz); netz += [(V.gleich(w["netz"], 5), None, w["tempo"]) for e in s["gassen"].values() for w in e["wege"] if w["tempo"]]; netz += [(V.gleich(s["bau"]["einkauf"], 5), None, 20)]; netz += [(w["p"], None, TEMPO["feldweg"]) for w in s["rand"]["wege"]]
     A, B, T = [], [], []; n = nx * ny; pu, hz, off = [], [], n; kmh = lambda v: 60 / 1000 / v      # Minuten je Meter
     for p, z, v in netz:
         gr = s["hoehe"](p); z = gr if z is None else z; i = np.arange(len(p)) + off; A.append(i[:-1]); B.append(i[1:]); T.append(np.hypot(*np.diff(p, axis=0).T) * kmh(v)); pu.append(p); hz.append(np.c_[z, z - gr]); off += len(p)
