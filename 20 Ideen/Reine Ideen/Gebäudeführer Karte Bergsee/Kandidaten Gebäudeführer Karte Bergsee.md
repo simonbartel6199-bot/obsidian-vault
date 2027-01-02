@@ -15,7 +15,7 @@ tags: [idee]
 
 Zum Streichen: [Auswahlseite](https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg) (privat, nur mit Simons Konto)
 
-**Stand:** 88 drin, 0 von Simon gestrichen.
+**Stand:** 91 drin, 0 von Simon gestrichen.
 
 - **Platz** ist die Nummer auf dem Stadtplan. Die Gebäude im Inseldorf haben keine Nummern, sie stehen in [[Inseldorf Karte Bergsee]]. Dass es sie gibt, ist ein Vorschlag von Claude, den Simon noch nicht bestätigt hat. Alle Namen sind Arbeitsnamen.
 - **Stufe:** A = volle Beschreibung, B = knappere Beschreibung, C = Stichpunkte, E = Ensemble, also viele ähnliche Häuser als ein Eintrag, G = bekommt ein eigenes Buch.
@@ -161,6 +161,9 @@ Zum Streichen: [Auswahlseite](https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg)
 | 1309 | **Fischerei mit Netzhaus und Räucherei** | – | C | am Bootshafen |
 | 1310 | **Bunte Häuser am Hafen und im Ostdorf** | – | E | rund 510 Putzhäuser mit flachen Ziegeldächern |
 | 1311 | **Villen und Pensionen im Seebad** | – | E | rund 220 Häuser der Belle Époque, auch auf der Höhe |
+| 2405 | **Feuerwehr und Bauhof der Insel** | – | C | eigene Freiwillige Feuerwehr, 25 m über dem See |
+| 2408 | **Wasserwerk der Insel** | – | C | 41 m über dem See |
+| 2409 | **Pumpwerk der Insel** | – | C | 2 m über dem See |
 
 ### Großes Dorf am Westufer
 Noch keine Gebäude auf der Karte.
@@ -183,7 +186,7 @@ Auf der Karte, aber nach Simons Regeln nicht in der Vorauswahl. Auf der Auswahls
 - **Kirchen und Kapellen:** Hafenkirche (37), Kurkapelle (38), Kirche am Bahnhof (39), Nordkirche (40), Theaterkirche (41), Pfarrkirche am Park (43), Mühlenkirche (45), Ostkirche (46), Kirche an der Ostallee (47), Hangkapelle (49), Feldkapelle (50), Seekapelle (51)
 - **Schulen:** Grundschule Altstadt West (14), Grundschule Altstadt Ost (15), Grundschule Bahnhofsviertel (16), Grundschule Hafenviertel (17), Grundschule Barockviertel (18), Grundschule Südviertel (19), Grundschule Theaterviertel (20), Grundschule Ostviertel (21), Gesamtschule Ost (24), Grundschule und Kita der Insel
 - **Gewerbe:** Supermarkt Ost (12), Baumarkt mit Gartencenter (26), Cash & Carry (27), Möbelhaus (28), Fachmärkte (29), Kletterpark (31), Bowlinghalle (32), Autohäuser (33), Läden und Gewerbe Ost (35), Tankstellen (81, 82, 83), Die 20 großen Höfe, Dorfladen und Post der Insel, Die vier Höfe der Insel
-- **Reine Nutzbauten:** Pflegeheim am Kurpark (74), Pflegeheim am Stadtpark (75), Pflegeheim im Südviertel (76), Pflegeheim an der Ostallee (78), Busbahnhof (59), Straßenbahnhof (60), Sportplätze (61), Bauhof und Wertstoffhöfe (62, 79, 80), Klärwerk (64), Arzt und Apotheke der Insel, Feuerwehr und Bauhof der Insel, Mehrzweckhalle und Sportplatz der Insel, Friedhof der Insel, Wasserwerk der Insel, Pumpwerk der Insel
+- **Reine Nutzbauten:** Pflegeheim am Kurpark (74), Pflegeheim am Stadtpark (75), Pflegeheim im Südviertel (76), Pflegeheim an der Ostallee (78), Busbahnhof (59), Straßenbahnhof (60), Sportplätze (61), Bauhof und Wertstoffhöfe (62, 79, 80), Klärwerk (64), Arzt und Apotheke der Insel, Mehrzweckhalle und Sportplatz der Insel, Friedhof der Insel
 
 Einzelne Wohnhäuser, kleine Plätze und Parkblöcke, die übrigen Brücken und die Tunnel stehen nicht einzeln in der Liste. Landhäuser am Westhang und Höfe am Stadtrand kommen dazu, sobald sie gezeichnet sind.
 
