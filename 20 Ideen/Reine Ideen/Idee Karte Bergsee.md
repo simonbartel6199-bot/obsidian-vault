@@ -79,6 +79,11 @@ Das kannst du mit den Häusern einzeichnen“ (Simon, 01.01.2027, 23:27)
 
 „Das Brauhaus kannst du einzeichnen. Die Stadtwerke auch, sie bekommen ein Vorbild nach der Battersea Power Station, altes Elektrizitätswerk von Cottbus und dem ursprünglichen Kraftwerk von Berlin Charlottenburg. Stilistisch, nicht ganz so groß wie die Vorbilder. Das E-Werk der Stadt wird eine Mischung aus Battersea und Charlottenburg, das alte aus Cottbus dient als Anbau in dem die Büros sitzen. Den Gebäudekomplex rücken wir ans Flussufer, damit er parallel zum Fluss dort liegt. Die Brauerei hat als Vorbild die Kammgarn in Kaiserslautern (war keine Brauerei aber der Baustil und Gebäudestruktur) und die heutige Kulturbrauerei in Berlin. Das kannst du räumlich schon mal einzeichnen. Einzeichnen kannst du du auch schon die Arena und das Stadion.“ (Simon, 02.01.2027, 09:25)
 
+„Beim Kraftwerk meinte ich zwar eigentlich das wir es an den kleinen Fluss ranrücken wo es vorher nur ein bisschen entfernt war. Da wo sie jetzt ist passt sie zum Fluss, aber fraglich ins Stadtbild. Das muss ich mir aber in der Karte erst anschauen bevor wir was ändern. Die Karte lässt sich aktuell nicht öffnen. Das Laden schlägt fehl. Während du das reparierst, kannst du auch direkt die Feuerwache an der L3 einzeichnen.“ (Simon, 02.01.2027, 09:54)
+
+„Das Kraftwerk darf bleiben. Bitte notiere genau wie du es eingezeichnet hast. Also die Architektur und baulichen Details. Als markdown „Idee Kraftwerk“. Das sieht richtig gut aus.
+Zwei kleine Änderungen: die Häuserfassade des Stadions soll direkt an der Straße liegen, keine weiteren Häuser davor (netter Nebeneffekt: weniger Einwohner weil weniger Häuser) und die Arena soll auch direkt an einer Straße liegen, sodass man im Alltag einfach dran vorbeiläuft.“ (Simon, 02.01.2027, 10:06)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -188,7 +193,7 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `Karte Bergsee Theaterviertel.svg`, `Barockviertel.svg`, `Südviertel.svg`, `Klosterviertel.svg`, `Mühlenviertel.svg`, `Kurviertel.svg`, `Ostviertel.svg`, `Westviertel.svg` | die übrigen dichten Viertel groß, mit den Nummern aller Straßen |
 | `feuerwehr.py` | die Rechnung dazu und das Blatt Feuerwehr |
 | `bauplaetze.py` | Lage und Maße der 93 Bauplätze, Schulrechnung, Parks |
-| `grossbauten.py` | E-Werk und Brauerei mit allen Maßen, dazu Arena und Stadion aus ihren Modellen |
+| `grossbauten.py` | E-Werk, Brauerei und romanisches Pflegeheim mit allen Maßen, dazu Feuerwache, Arena und Stadion aus ihren Modellen |
 | `stadt.py` | das Gerüst der Stadt; Eckpunkte, Viertel und Dichten stehen oben in `WEGE` und `VIERTEL` |
 | `wegenetz.npz` | die festgelegten Linien der Landstraßen, Zufahrten und Feldwege |
 | `hoefe.py` | die 20 Höfe; Standorte und Platzbedarf stehen oben in `STANDORTE`, `LAGE` und `BEDARF` |

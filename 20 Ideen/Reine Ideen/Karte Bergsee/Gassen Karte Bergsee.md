@@ -123,18 +123,18 @@ Gezählt sind es mehr Häuser als die zuvor geschätzten 3.600, weil mehr Blockr
 63 Straßen mit 9 km und 67 Baublöcke zwischen Seeallee B 4, Hafenallee B 3 und Uferpromenade. Die Straßen sind gerade und breiter als in der Altstadt, die Blöcke groß genug für Innenhöfe.
 
 - **Hafenstraße (N 1):** Mittelachse vom See nach Süden, 18 m breit.
-- **Stadionstraße (N 2):** vom Fußballstadion zum Hafenplatz, mit einem kleinen Platz vor dem Stadion.
+- **Stadionstraße (N 2):** direkt an der Häuserfassade des Fußballstadions entlang zum Hafenplatz. Ein kleiner Platz liegt ein Stück weiter östlich.
 - **Seehotelstraße (N 3), Kaufhausstraße (N 4):** für Hotels und Kaufhäuser gedacht.
 - **Kirchstraße (N 5), Schulstraße (N 6):** Querstraßen an Hafenkirche und Grundschule.
 
 ### Häuser im Hafenviertel *(Entwurf)*
 | Stil | Häuser | Wo |
 |---|---|---|
-| **Häuser der Belle Époque** | 620 | an allen Straßen, 15 bis 21 m breit |
-| **Hotels und Kaufhäuser** | 46 | an Hafenstraße, Stadionstraße, Seehotelstraße und Kaufhausstraße, 26 bis 34 m breit |
+| **Häuser der Belle Époque** | 650 | an allen Straßen, 15 bis 21 m breit |
+| **Hotels und Kaufhäuser** | 31 | an Hafenstraße, Stadionstraße, Seehotelstraße und Kaufhausstraße, 26 bis 34 m breit |
 | **Läden, Lokale und Pensionen** | 44 | an der Uferpromenade, zwei bis drei Geschosse |
 
-Im Mittel haben sie 3,5 Geschosse, zusammen sind es 42 ha Nutzfläche ohne die Uferzeile. Maße und Mischung sind Vorschläge von Claude. Die 3.700 Einwohner brauchen davon 19 ha. Am Ufer bleiben Läden, Lokale und kleine Pensionen, die Hotels stehen in der zweiten Reihe.
+Im Mittel haben sie 3,4 Geschosse, zusammen sind es 41 ha Nutzfläche ohne die Uferzeile. Maße und Mischung sind Vorschläge von Claude. Die 3.700 Einwohner brauchen davon 19 ha. Am Ufer bleiben Läden, Lokale und kleine Pensionen, die Hotels stehen in der zweiten Reihe.
 
 ## Bahnhofsviertel
 
@@ -142,9 +142,9 @@ Im Mittel haben sie 3,5 Geschosse, zusammen sind es 42 ha Nutzfläche ohne die U
 
 155 Straßen mit 22 km und 156 Baublöcke zwischen Gleisen, Uferstraße, Seeallee B 4 und Bahnhofsboulevard B 1.
 
-- **Arenastraße (N 64):** Mittelachse von Norden nach Süden, 18 m breit, vorbei an der Arena.
-- **Gleisstraße (N 65):** läuft neben den Gleisen zum Bahnhof.
-- **Passagenstraße (N 66):** vom Bahnhofsplatz am Platz vor der Arena vorbei bis nahe an den Sternplatz.
+- **Arenastraße (N 67):** Mittelachse von Norden nach Süden, 18 m breit, vorbei an der Arena.
+- **Gleisstraße (N 68):** läuft neben den Gleisen zum Bahnhof.
+- **Passagenstraße (N 69):** vom Bahnhofsplatz direkt an der Glasfront der Arena entlang bis nahe an den Sternplatz.
 - **Hotelstraße, Kirchstraße, Lange und Mittlere Querstraße, Nordkirchstraße, Nordstraße (N 67 bis N 72):** die Querstraßen von Süden nach Norden.
 
 An der Grenze zum Kurviertel steht das große Kurhotel (90).
@@ -154,11 +154,11 @@ An der Grenze zum Kurviertel steht das große Kurhotel (90).
 ### Häuser im Bahnhofsviertel *(Entwurf)*
 | Stil | Häuser | Wo |
 |---|---|---|
-| **Mietshäuser der Gründerzeit** | 1.380 | an allen übrigen Straßen, 16 bis 22 m breit |
-| **Geschäftshäuser mit Läden** | 170 | an Seeallee, Bahnhofsboulevard, Arenastraße und Passagenstraße |
-| **Eckhäuser mit Türmchen** | 58 | an Ecken breiter Straßen |
+| **Mietshäuser der Gründerzeit** | 1.400 | an allen übrigen Straßen, 16 bis 22 m breit |
+| **Geschäftshäuser mit Läden** | 160 | an Seeallee, Bahnhofsboulevard, Arenastraße und Passagenstraße |
+| **Eckhäuser mit Türmchen** | 52 | an Ecken breiter Straßen |
 
-Im Mittel haben sie 3,5 Geschosse, zusammen sind es 98 ha Nutzfläche. Maße und Mischung sind Vorschläge von Claude. Die 8.800 Einwohner brauchen davon 44 ha. Deshalb ist hier der beste Ort für die **Büros**: in den oberen Geschossen an Arenastraße und Passagenstraße, mit Läden darunter und dem Bahnhof vor der Tür.
+Im Mittel haben sie 3,5 Geschosse, zusammen sind es 99 ha Nutzfläche. Maße und Mischung sind Vorschläge von Claude. Die 8.800 Einwohner brauchen davon 44 ha. Deshalb ist hier der beste Ort für die **Büros**: in den oberen Geschossen an Arenastraße und Passagenstraße, mit Läden darunter und dem Bahnhof vor der Tür.
 
 ## Theaterviertel
 
@@ -166,10 +166,10 @@ Im Mittel haben sie 3,5 Geschosse, zusammen sind es 98 ha Nutzfläche. Maße und
 
 80 Straßen mit 12 km und 80 Baublöcke zwischen Gleisen, Bahnhofsboulevard B 1, Südallee B 9 und Stadtring.
 
-- **Gleisstraße Süd (N 220):** Mittelachse vom Bahnhofsboulevard nach Süden.
-- **Theaterstraße (N 219), Opernstraße (N 221), Museumsstraße (N 222):** verbinden Schauspielhaus, Oper und Museum mit der Südallee.
-- **Arenaweg (N 223):** führt am römischen Amphitheater vorbei.
-- **Theaterkirchstraße (N 227):** zur Theaterkirche und weiter nach Süden.
+- **Gleisstraße Süd (N 222):** Mittelachse vom Bahnhofsboulevard nach Süden.
+- **Theaterstraße (N 221), Opernstraße (N 223), Museumsstraße (N 224):** verbinden Schauspielhaus, Oper und Museum mit der Südallee.
+- **Arenaweg (N 225):** führt am römischen Amphitheater vorbei.
+- **Theaterkirchstraße (N 229):** zur Theaterkirche und weiter nach Süden.
 
 „Ja“ (Simon, 02.01.2027, 08:32) zu Claudes Vorschlag, als Nächstes das Theaterviertel in Beaux-Arts zu zeichnen.
 
@@ -188,9 +188,9 @@ Im Mittel haben sie 3,5 Geschosse, zusammen sind es 54 ha Nutzfläche. Zum Bach 
 
 109 Straßen mit 14 km und 112 Baublöcke zwischen Südallee B 9, Querboulevard B 5, Südboulevard B 8 und Stadtring.
 
-- **Hofstraße (N 299) und Parkstraße (N 305):** breite Achsen mit 18 m, die Parkstraße läuft am Stadtpark entlang.
-- **Mittlere Barockstraße (N 303), Gymnasiumstraße (N 300), Kanzleistraße (N 302):** gerade Straßen, wie sie zu einer geplanten barocken Stadterweiterung passen.
-- **Pfarrstraße (N 304), Ordensstraße (N 301):** ruhigere Wohnstraßen.
+- **Hofstraße (N 301) und Parkstraße (N 307):** breite Achsen mit 18 m, die Parkstraße läuft am Stadtpark entlang.
+- **Mittlere Barockstraße (N 305), Gymnasiumstraße (N 302), Kanzleistraße (N 304):** gerade Straßen, wie sie zu einer geplanten barocken Stadterweiterung passen.
+- **Pfarrstraße (N 306), Ordensstraße (N 303):** ruhigere Wohnstraßen.
 
 „Mach das“ (Simon, 02.01.2027, 00:16) zu Claudes Vorschlag, als Nächstes das Barockviertel zu zeichnen.
 
@@ -208,10 +208,10 @@ Im Mittel haben sie 3 Geschosse, zusammen sind es 50 ha Nutzfläche. Zum Stadtpa
 
 60 Straßen mit 8 km und 59 Baublöcke zwischen Südboulevard B 8, Fluss und Stadtring.
 
-- **Markthallenstraße (N 408):** Hauptstraße an der Markthalle, 18 m breit.
-- **Badstraße am Markt (N 410):** zum neuen Jugendstilbad.
-- **Flussstraße (N 409):** am Flussufer.
-- **Südkirchstraße (N 411), Untere Querstraße (N 412):** Querstraßen zur Südkirche und zum Pflegeheim.
+- **Markthallenstraße (N 410):** Hauptstraße an der Markthalle, 18 m breit.
+- **Badstraße am Markt (N 412):** zum neuen Jugendstilbad.
+- **Flussstraße (N 411):** am Flussufer.
+- **Südkirchstraße (N 413), Untere Querstraße (N 414):** Querstraßen zur Südkirche und zum Pflegeheim.
 
 „Machen wir.“ (Simon, 02.01.2027, 08:20) zu Claudes Vorschlag, als Nächstes das Südviertel in Art déco zu zeichnen.
 
@@ -229,8 +229,8 @@ Im Mittel haben sie 3,3 Geschosse, zusammen sind es 33 ha Nutzfläche. Zum Bach 
 
 79 Straßen mit 13 km und 79 Baublöcke rund um den Klosterpark. Der Park selbst bleibt frei.
 
-- **Nördliche Klosterstraße (N 468), Südliche Klosterstraße (N 469):** umrunden den Klosterpark.
-- **Uferweg am Kloster (N 470), Gartenweg (N 471):** kleine Wege zum See und in die Gärten.
+- **Nördliche Klosterstraße (N 470), Südliche Klosterstraße (N 471):** umrunden den Klosterpark.
+- **Uferweg am Kloster (N 472), Gartenweg (N 473):** kleine Wege zum See und in die Gärten.
 
 „Mach das“ (Simon, 01.01.2027, 23:49) zu Claudes Vorschlag, als Nächstes das Klosterviertel mit seinen romanischen Steinhäusern zu zeichnen.
 
@@ -248,12 +248,12 @@ Im Mittel haben sie 2,2 Geschosse, zusammen sind es 18 ha Nutzfläche ohne die U
 
 90 Straßen mit 14 km und 90 Baublöcke beiderseits des Zubringers L 3, im Süden der Stadt.
 
-- **Mühlenstraße (N 547), Brauereistraße (N 548), Werkstattstraße (N 556):** die alten Gewerbestraßen.
-- **Schulzentrumstraße West (N 553), Schulzentrumstraße Süd (N 554), Schulzentrumstraße Ost (N 555):** Ring um das Schulzentrum.
-- **Mühlenkirchstraße (N 549), Untere Mühlenstraße (N 550):** zur Kirche und zum neuen Flussfreibad.
-- **Kraftwerkstraße (N 551):** neu, auf der Stadtseite des E-Werks bis zum Stadtring S 1. Die Untere Mühlenstraße endet jetzt dort. Brauerei (95) und E-Werk (63) haben einige Häuser und Nebenstraßen ersetzt.
+- **Mühlenstraße (N 549), Brauereistraße (N 550), Werkstattstraße (N 558):** die alten Gewerbestraßen.
+- **Schulzentrumstraße West (N 555), Schulzentrumstraße Süd (N 556), Schulzentrumstraße Ost (N 557):** Ring um das Schulzentrum.
+- **Mühlenkirchstraße (N 551), Untere Mühlenstraße (N 552):** zur Kirche und zum neuen Flussfreibad.
+- **Kraftwerkstraße (N 553):** neu, auf der Stadtseite des E-Werks bis zum Stadtring S 1. Die Untere Mühlenstraße endet jetzt dort. Brauerei (95) und E-Werk (63) haben einige Häuser und Nebenstraßen ersetzt.
 
-Hier stehen 597 freistehende Einfamilienhäuser mit großen Gärten, im Mittel auf rund 1.000 m² Grund, dazu 5 Höfe nur zum Wohnen. Häuser und Grundstücke sind schon gezeichnet.
+Hier stehen 589 freistehende Einfamilienhäuser mit großen Gärten, im Mittel auf rund 1.000 m² Grund, dazu 5 Höfe nur zum Wohnen. Häuser und Grundstücke sind schon gezeichnet.
 
 ## Kurviertel
 
@@ -261,10 +261,10 @@ Hier stehen 597 freistehende Einfamilienhäuser mit großen Gärten, im Mittel a
 
 40 Straßen mit 5 km und 38 Baublöcke zwischen Bahn, See und Weststraße S 3.
 
-- **Kurparkstraße (N 637):** Hauptstraße vom Kurpark am See am Kurpark am Hang entlang nach Süden.
-- **Badstraße (N 638):** zwischen Wellnessbad und römischem Bad.
-- **Campingstraße (N 641):** hinter dem Campingplatz.
-- **Villenstraße (N 639), Gleisweg (N 640), Pensionsweg (N 642):** für Villen und kleine Pensionen.
+- **Kurparkstraße (N 641):** Hauptstraße vom Kurpark am See am Kurpark am Hang entlang nach Süden.
+- **Badstraße (N 642):** zwischen Wellnessbad und römischem Bad.
+- **Campingstraße (N 645):** hinter dem Campingplatz.
+- **Villenstraße (N 643), Gleisweg (N 644), Pensionsweg (N 646):** für Villen und kleine Pensionen.
 
 ### Häuser im Kurviertel *(Entwurf)*
 | Stil | Häuser | Wo |
@@ -281,10 +281,10 @@ Im Mittel haben sie 2,3 Geschosse. Maße und Mischung sind Vorschläge von Claud
 
 134 Straßen mit 23 km und 130 Baublöcke zwischen See, Ostplatz und Stadtring. Der Teil am See ist aufgelockert: Statt 75 Straßen sind es dort noch rund 35, die Blöcke sind größer.
 
-- **Neugotische Straße (N 683), Lindenstraße (N 680), Ostkirchallee (N 677):** Wohnstraßen mit Villen und Reihenhäusern.
-- **Lange Oststraße (N 687), Ostkirchstraße (N 686):** lange Verbindungen durch das Viertel.
-- **Krankenhausstraße (N 685), Gesamtschulstraße (N 679), Supermarktstraße (N 688):** zu den großen Gebäuden.
-- **Aquäduktstraße (N 692):** am Rest der römischen Wasserleitung.
+- **Neugotische Straße (N 687), Lindenstraße (N 684), Ostkirchallee (N 681):** Wohnstraßen mit Villen und Reihenhäusern.
+- **Lange Oststraße (N 691), Ostkirchstraße (N 690):** lange Verbindungen durch das Viertel.
+- **Krankenhausstraße (N 689), Gesamtschulstraße (N 683), Supermarktstraße (N 692):** zu den großen Gebäuden.
+- **Aquäduktstraße (N 696):** am Rest der römischen Wasserleitung.
 
 ### Häuser am See *(Entwurf)*
 | Stil | Häuser | Wo |
@@ -304,9 +304,9 @@ Den „äußeren Teil (Weg vom See)“ liest Claude als die äußere Hälfte die
 
 50 Straßen mit 8 km und 38 Baublöcke westlich der Gleise, reines Gewerbegebiet.
 
-- **Industriestraße (N 811):** Hauptachse von Norden nach Süden.
-- **Großmarktstraße (N 812):** zum SB-Warenhaus.
-- **Baumarktstraße (N 813), Möbelstraße (N 814), Autohausstraße (N 815):** zu den Märkten und Autohäusern.
+- **Industriestraße (N 815):** Hauptachse von Norden nach Süden.
+- **Großmarktstraße (N 816):** zum SB-Warenhaus.
+- **Baumarktstraße (N 817), Möbelstraße (N 818), Autohausstraße (N 819):** zu den Märkten und Autohäusern.
 
 Große Grundstücke, breite Zufahrten und keine Wohnungen.
 
