@@ -31,7 +31,7 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 
 ## Wie viele Menschen passen in die Stadt?
 
-**Ergebnis:** Mit den niedrigeren Häusern passen rund **49.700** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben, und die Stadt liegt unter Simons 50.000. In Altstadt, Klosterviertel und Barockviertel sind die gezeichneten Häuser gezählt, sonst ist geschätzt.
+**Ergebnis:** Mit den niedrigeren Häusern passen rund **49.900** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben, und die Stadt liegt unter Simons 50.000. In Altstadt, Klosterviertel, Barockviertel und Südviertel sind die gezeichneten Häuser gezählt, sonst ist geschätzt.
 
 | Viertel | Einwohner | vorher Platz für | Geschosse im Mittel | Wohnanteil |
 |---|---|---|---|---|
@@ -40,14 +40,14 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 | **Bahnhofsviertel** | 8.300 | 9.600 | 3,8 | 45 % |
 | **Theaterviertel** | 5.100 | 5.800 | 3,7 | 50 % |
 | **Barockviertel** | 6.000 | 7.000 | 3 | 60 % |
-| **Südviertel** | 4.400 | 5.000 | 3,5 | 70 % |
+| **Südviertel** | 4.600 | 5.000 | 3,3 | 70 % |
 | **Klosterviertel** | 2.500 | 2.900 | 2,2 | 70 % |
 | **Mühlenviertel** | 1.900 | 1.900 | 2 | 3 je Haus, 8 je Hof |
 | **Kurviertel** | 1.400 | 1.400 | 3 | 60 % |
 | **Ostviertel** | 4.000 | 4.400 | 2,5 und 2 | 80 %, außen 3 je Haus |
 | **Westviertel** | 0 | 0 | 1,6 | keine Wohnungen |
 | **Westhang, Südrand, Ostrand** | 1.300 | 1.300 | | noch nicht gezeichnet |
-| **zusammen** | **49.700** | **54.900** | | |
+| **zusammen** | **49.900** | **54.900** | | |
 
 Welche Geschosszahl für welchen Baustil üblich wäre, steht in [[Baustile Karte Bergsee]].
 
@@ -188,7 +188,15 @@ Im Mittel haben sie 3 Geschosse, zusammen sind es 50 ha Nutzfläche. Zum Stadtpa
 - **Flussstraße (N 409):** am Flussufer.
 - **Südkirchstraße (N 411), Untere Querstraße (N 412):** Querstraßen zur Südkirche und zum Pflegeheim.
 
-Rund 510 Häuser um Innenhöfe, 31 ha Nutzfläche. Das Art-déco-Hotel (91) füllt einen ganzen Block.
+„Machen wir.“ (Simon, 02.01.2027, 08:20) zu Claudes Vorschlag, als Nächstes das Südviertel in Art déco zu zeichnen.
+
+### Häuser im Südviertel *(Entwurf)*
+| Stil | Häuser | Wo |
+|---|---|---|
+| **Art-déco-Häuser** | 600 | geschlossen um Innenhöfe, 15 bis 21 m breit |
+| **Art-déco-Eckhäuser mit Stufenturm** | 33 | am Anfang mancher langen Blockseiten, über das ganze Viertel verteilt |
+
+Im Mittel haben sie 3,3 Geschosse, zusammen sind es 33 ha Nutzfläche. Zum Bach hin liegen Gärten. Das Art-déco-Hotel (91) füllt einen ganzen Block. Maße und Mischung sind Vorschläge von Claude.
 
 ## Klosterviertel
 

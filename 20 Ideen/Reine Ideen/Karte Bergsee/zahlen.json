@@ -2399,7 +2399,7 @@
   }
  },
  "stadt": {
-  "einwohner": 49700,
+  "einwohner": 49900,
   "viertel": {
    "Altstadt": {
     "ha": 199.0,
@@ -2427,7 +2427,7 @@
    },
    "Südviertel": {
     "ha": 52.0,
-    "einwohner": 4400
+    "einwohner": 4600
    },
    "Klosterviertel": {
     "ha": 143.0,
@@ -2621,7 +2621,7 @@
   },
   "klosterpark_ha": 43.6,
   "klostergarten_ha": 2.9,
-  "baeume": 14405,
+  "baeume": 14572,
   "gassen": {
    "Altstadt": {
     "einwohner": 11500,
@@ -2899,13 +2899,13 @@
     "tiefster_block_m": 47
    },
    "Südviertel": {
-    "einwohner": 4400,
+    "einwohner": 4600,
     "haeuser": {
      "Art déco": {
-      "haeuser": 510,
-      "geschosse": 3.5,
-      "nutzflaeche_ha": 31.4,
-      "platz_ew": 4400
+      "haeuser": 634,
+      "geschosse": 3.3,
+      "nutzflaeche_ha": 32.7,
+      "platz_ew": 4600
      }
     },
     "gassen": 60,
@@ -2923,7 +2923,7 @@
     ],
     "bauland_ha": 30.5,
     "gassen_ha": 9.4,
-    "ew_je_ha_block": 144,
+    "ew_je_ha_block": 151,
     "bruecken": 0,
     "bachbruecken": 2,
     "treppen": 0,
@@ -2944,7 +2944,15 @@
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 0.0,
-    "gezeichnet": {},
+    "gezeichnet": {
+     "haeuser": 634,
+     "stile": {
+      "Art-déco-Haus": 601,
+      "Art-déco-Eckhaus mit Stufenturm": 33
+     },
+     "geschosse": 3.29,
+     "grundflaeche_ha": 13.2
+    },
     "tiefster_block_m": 46
    },
    "Klosterviertel": {
@@ -3209,11 +3217,11 @@
   },
   "bau": {
    "bedarf": {
-    "jahrgang": 572,
-    "grund": 2286,
-    "mittel": 3429,
-    "oben": 686,
-    "beruf": 1029
+    "jahrgang": 574,
+    "grund": 2295,
+    "mittel": 3443,
+    "oben": 689,
+    "beruf": 1033
    },
    "schulzentrum": {
     "Grundschule": 200,
@@ -4153,7 +4161,7 @@
     "laengste": 5.3,
     "anteil": 100.0,
     "streng": 100.0,
-    "ew": 4400
+    "ew": 4600
    },
    "Klosterviertel": {
     "mittel": 4.7,

@@ -37,6 +37,26 @@ Das kannst du mit den Häusern einzeichnen“ (Simon, 01.01.2027, 23:27)
 
 Art déco ist jünger als Simons Regel, dass nichts nach dem Ersten Weltkrieg gebaut wurde. Das Südviertel ist die gewollte Ausnahme.
 
+## Reich verzierte Häuser
+„Machen wir. Und halten wir im Barockviertel fest das die Häuser dem Stil entsprechend reich verziert sind. (Gilt für alle Viertel und du musst es nicht extra einzeichnen, nur schriftlich festhalten)“ (Simon, 02.01.2027, 08:20)
+
+In allen Vierteln sind die Häuser also reich verziert, passend zum jeweiligen Baustil. Das wird nur hier festgehalten, Karten und 3D-Ansicht zeigen es nicht. Was zu welchem Stil passt, ist ein Vorschlag von Claude:
+
+| Baustil | Mögliche Verzierungen |
+|---|---|
+| **Fachwerk** | geschnitzte Balken, Inschriften, bemalte Felder |
+| **Gotik und Neugotik** | Maßwerk, Spitzbögen, Fialen, glasierte Ziegel |
+| **Renaissance** | Giebel mit Voluten, Erker, Portale mit Säulen |
+| **Häuser wie in Edinburgh** | Wappen und Sprüche über den Türen, Ecktürmchen |
+| **Romanik und Rundbogenstil** | Kapitelle, Bogenfriese, gemusterte Ziegel |
+| **Barock** | Stuck, Figuren, Kartuschen, geschwungene Fensterverdachungen, Portale |
+| **Gründerzeit und Belle Époque** | Stuck, Karyatiden, gusseiserne Balkone |
+| **Beaux-Arts** | Säulen, Girlanden, Figurengruppen |
+| **Art déco** | Zickzack und Sonnenstrahlen, Reliefs, Messing, farbige Keramik |
+| **Antiker Historismus** | Friese, Säulen, Mosaike, Wandmalerei |
+| **Jugendstil** | Blütenranken, farbige Fliesen, geschwungenes Eisen |
+| **Gartenstadt und Bauernhäuser** | geschnitzte Läden und Türen, Spaliere, Lüftlmalerei |
+
 ## Eine eher flache Stadt
 Jedes Gebäude, das kein Landhaus, keine Villa und kein Einfamilienhaus ist, hat ein bis drei Geschosse weniger als üblich. Gemeint sind Mittelwerte, einzelne Häuser sind höher oder niedriger.
 
@@ -49,14 +69,14 @@ Jedes Gebäude, das kein Landhaus, keine Villa und kein Einfamilienhaus ist, hat
 | **Bahnhofsviertel** | 5 | 3,8 |
 | **Theaterviertel** | 5 bis 6 | 3,7 |
 | **Barockviertel** | 4 | 3 |
-| **Südviertel** | 5 | 3,5 |
+| **Südviertel** | 5 | 3,3 |
 | **Klosterviertel** | 3 | 2,2 |
 | **Ostviertel am See** | 3 | 2,5, weil die Villen bleiben, wie sie sind |
 | **Kurviertel, Mühlenviertel, Ostviertel außen** | 2 bis 3 | unverändert, das sind Villen, Landhäuser und Einfamilienhäuser |
 
 - **Was als üblich gilt,** ist für Berlin belegt: Dort waren nach der Bauordnung von 1887 [höchstens fünf Vollgeschosse](https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09030661) erlaubt. Die übrigen Werte sind Schätzungen von Claude.
 - **Große Gebäude:** Kurhotel, Art-déco-Hotel und Krankenhaus haben jetzt vier Geschosse, die Pflegeheime zwei. Kreisverwaltung und Landgericht haben drei.
-- **Ergebnis:** In die Stadt passen 49.700 statt 54.900 Menschen. Die Rechnung steht in [[Gassen Karte Bergsee]].
+- **Ergebnis:** In die Stadt passen 49.900 statt 54.900 Menschen. Die Rechnung steht in [[Gassen Karte Bergsee]].
 
 ## Häuser der Altstadt
 Gezeichnet sind rund 4.790 Häuser, dazu die am Klosterboulevard. Mischung und Maße sind Vorschläge von Claude.
@@ -79,6 +99,12 @@ Gezeichnet sind rund 1.560 Häuser. „Mach das“ (Simon, 02.01.2027, 00:16) zu
 
 - **Barocke Bürgerhäuser:** Haus an Haus, Putz in Ocker, Rosa, Hellgrün und Creme, Mansarddach aus roten Ziegeln oder Schiefer mit Gauben, zwei bis vier Geschosse.
 - **Barockpalais:** breiter und freier gegliedert, drei Geschosse, in der Mitte ein Vorsprung mit Dreiecksgiebel, blaugraues Mansarddach.
+
+## Häuser im Südviertel
+Gezeichnet sind rund 630 Häuser, drei bis vier Geschosse hoch.
+
+- **Art-déco-Häuser:** geschlossen um Höfe, heller Putz in Creme, Hellgrün und Lachs, flaches Dach hinter einer Brüstung, senkrechte Wandpfeiler mit Fensterbändern, goldene Linien, in der Mitte ein gestufter Aufsatz.
+- **Eckhäuser mit Stufenturm:** vier Geschosse und darüber ein Turm in drei Stufen mit goldener Spitze.
 
 ## Häuser wie in der Edinburgher Old Town
 - **Wo:** beidseits des Klosterboulevards B 6, vom Fluss bis an die Grenze zum Klosterviertel. Auch in Edinburgh führt die Hauptstraße der Old Town auf eine Abtei zu, auf [Holyrood](https://www.britannica.com/place/Edinburgh-Scotland/The-Old-Town).
