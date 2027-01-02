@@ -1623,6 +1623,65 @@
    },
    "hinweis": "Wie MAN TGM 13.290: MAN-Feuerwehrprospekt 2026, TGM 13.250–320 4x4 BL, Lastvarianten 10.000–16.000 kg (Fußnote 2)."
   },
+  "MAN TGM 13.290 BL 4×4|2024": {
+   "bezeichnung": "MAN TGM 13.290 BL 4×4",
+   "baujahr": "2024",
+   "werte": {
+    "leistung_kw": {
+     "wert": 213,
+     "quelle": "https://www.man.eu/de/de/lkw/alle-modelle/der-man-tgm-und-man-tgl/spezifikation/spezifikationen-tgm_l.html",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Motor D0836"
+    },
+    "leistung_ps": {
+     "wert": 290,
+     "quelle": "https://www.man.eu/de/de/lkw/alle-modelle/der-man-tgm-und-man-tgl/spezifikation/spezifikationen-tgm_l.html",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Motor D0836"
+    },
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "4x4",
+      "allradantrieb4x4"
+     ],
+     "quelle": "https://www.schmitz-feuerwehr.de/fahrzeuge/geraete-und-ruestwagen/ruestwagen",
+     "abgerufen": "2027-01-02"
+    },
+    "laenge_mm": {
+     "von": 8300,
+     "bis": 8600,
+     "quelle": "https://www.schmitz-feuerwehr.de/fahrzeuge/geraete-und-ruestwagen/ruestwagen",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Schmitz: RW 8.600 mm, GW-L 2 8.300 mm (https://www.schmitz-feuerwehr.de/fahrzeuge/geraete-und-ruestwagen/gw-l-2)"
+    },
+    "breite_mm": {
+     "wert": 2550,
+     "quelle": "https://www.schmitz-feuerwehr.de/fahrzeuge/geraete-und-ruestwagen/ruestwagen",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Schmitz RW und GW-L 2"
+    },
+    "hoehe_mm": {
+     "wert": 3300,
+     "quelle": "https://www.schmitz-feuerwehr.de/fahrzeuge/geraete-und-ruestwagen/ruestwagen",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Schmitz RW und GW-L 2"
+    },
+    "radstand_mm": {
+     "wert": 4250,
+     "quelle": "https://www.schmitz-feuerwehr.de/fahrzeuge/geraete-und-ruestwagen/ruestwagen",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Schmitz RW und GW-L 2"
+    },
+    "zul_gesamtmasse_kg": {
+     "von": 16000,
+     "bis": 18000,
+     "quelle": "https://www.schmitz-feuerwehr.de/fahrzeuge/geraete-und-ruestwagen/gw-l-2",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Schmitz: RW 16.000 kg, GW-L 2 16.000 bis 18.000 kg"
+    }
+   }
+  },
   "MAN TGM 13.290|2024": {
    "bezeichnung": "MAN TGM 13.290",
    "baujahr": "2024",
@@ -1668,6 +1727,63 @@
     }
    },
    "hinweis": "MAN-Feuerwehrprospekt (Ausgabe 2026): TGM 13.250–320 4x4 BL, Radstände 3.650/3.950/4.250 mm, techn. zul. Gesamtgewicht 16.000 kg, Fußnote 2: 'Auch in Lastvarianten von 10 000-16 000 kg erhältlich'. Ausgabe 2017 nannte 13.000 kg."
+  },
+  "MAN TGM 13.320 4×4|2025": {
+   "bezeichnung": "MAN TGM 13.320 4×4",
+   "baujahr": "2025",
+   "werte": {
+    "leistung_kw": {
+     "wert": 235,
+     "quelle": "https://www.ziegler.de/media/filer_public/56/6f/566fb633-b2f2-4527-9ce2-937cf98b647c/ziegler-datenblatt-hlf20-xl-deu-web.pdf",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Ziegler-Datenblatt HLF 20 XL auf MAN TGM 13.320 4x4, Z-Cab XL, 1+7"
+    },
+    "leistung_ps": {
+     "wert": 320,
+     "quelle": "https://www.ziegler.de/media/filer_public/56/6f/566fb633-b2f2-4527-9ce2-937cf98b647c/ziegler-datenblatt-hlf20-xl-deu-web.pdf",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Ziegler-Datenblatt HLF 20 XL auf MAN TGM 13.320 4x4, Z-Cab XL, 1+7"
+    },
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "4x4",
+      "allradantrieb4x4"
+     ],
+     "quelle": "https://www.ziegler.de/media/filer_public/56/6f/566fb633-b2f2-4527-9ce2-937cf98b647c/ziegler-datenblatt-hlf20-xl-deu-web.pdf",
+     "abgerufen": "2027-01-02"
+    },
+    "laenge_mm": {
+     "wert": 8600,
+     "quelle": "https://www.ziegler.de/media/filer_public/56/6f/566fb633-b2f2-4527-9ce2-937cf98b647c/ziegler-datenblatt-hlf20-xl-deu-web.pdf",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Ziegler-Datenblatt HLF 20 XL auf MAN TGM 13.320 4x4, Z-Cab XL, 1+7"
+    },
+    "breite_mm": {
+     "wert": 2500,
+     "quelle": "https://www.ziegler.de/media/filer_public/56/6f/566fb633-b2f2-4527-9ce2-937cf98b647c/ziegler-datenblatt-hlf20-xl-deu-web.pdf",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Ziegler-Datenblatt HLF 20 XL auf MAN TGM 13.320 4x4, Z-Cab XL, 1+7"
+    },
+    "hoehe_mm": {
+     "wert": 3300,
+     "quelle": "https://www.ziegler.de/media/filer_public/56/6f/566fb633-b2f2-4527-9ce2-937cf98b647c/ziegler-datenblatt-hlf20-xl-deu-web.pdf",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Ziegler-Datenblatt HLF 20 XL auf MAN TGM 13.320 4x4, Z-Cab XL, 1+7"
+    },
+    "radstand_mm": {
+     "wert": 4250,
+     "quelle": "https://www.ziegler.de/media/filer_public/56/6f/566fb633-b2f2-4527-9ce2-937cf98b647c/ziegler-datenblatt-hlf20-xl-deu-web.pdf",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Ziegler-Datenblatt HLF 20 XL auf MAN TGM 13.320 4x4, Z-Cab XL, 1+7"
+    },
+    "zul_gesamtmasse_kg": {
+     "wert": 16000,
+     "quelle": "https://www.ziegler.de/media/filer_public/56/6f/566fb633-b2f2-4527-9ce2-937cf98b647c/ziegler-datenblatt-hlf20-xl-deu-web.pdf",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Ziegler-Datenblatt HLF 20 XL auf MAN TGM 13.320 4x4, Z-Cab XL, 1+7"
+    }
+   }
   },
   "MAN TGM 15.290 BL 4×2|2020": {
    "bezeichnung": "MAN TGM 15.290 BL 4×2",
@@ -2240,6 +2356,47 @@
      "quelle": "https://www.was-vehicles.com/fileadmin/user_upload/WAS/Seiten/WAS_500_Kofferambulanzen/RTW-Sprinter-neue-Vorf%C3%BChrer/Datenbl%C3%A4tter/Datenblatt_zum_WAS_500_Rettungswagen_Mercedes-Sprinter.pdf",
      "abgerufen": "2027-01-02",
      "hinweis": "Innenmaße Kofferaufbau Rettungswagen Typ C"
+    }
+   }
+  },
+  "Mercedes-Benz Sprinter L3H2|2022": {
+   "bezeichnung": "Mercedes-Benz Sprinter L3H2",
+   "baujahr": "2022",
+   "werte": {
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "4x4",
+      "allradantrieb4x4"
+     ],
+     "quelle": "https://binz-automotive.com/wp-content/uploads/2025/05/BINZ_Datenblatt_Taucher_Diver_250430.pdf",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Binz-Datenblatt GW-Taucher Diver"
+    },
+    "radstand_mm": {
+     "wert": 4325,
+     "quelle": "https://binz-automotive.com/wp-content/uploads/2025/05/BINZ_Datenblatt_Taucher_Diver_250430.pdf",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Binz-Datenblatt GW-Taucher Diver"
+    },
+    "zul_gesamtmasse_kg": {
+     "von": 5000,
+     "bis": 5500,
+     "quelle": "https://binz-automotive.com/wp-content/uploads/2025/05/BINZ_Datenblatt_Taucher_Diver_250430.pdf",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Binz nennt 5,0 oder 5,5 t"
+    },
+    "laenge_mm": {
+     "wert": 6967,
+     "quelle": "https://www.mercedes-benz.de/vans/models/sprinter.html",
+     "abgerufen": "2027-01-02",
+     "hinweis": "Mercedes-Benz nennt 6.967 mm für die lange Ausführung"
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Quellen uneinheitlich: 2.020 mm ohne Spiegel (vanplot.com), ADAC nennt 1.993 mm; keine Herstellerangabe für die Ausführung gefunden"
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Keine Herstellerangabe für die Allradausführung mit 5,5 t gefunden; 2.616 mm gilt für Hinterradantrieb, vanplot.com nennt für Allrad 5 t 2,62 m, für Allrad 3,5 t 2,78 m"
     }
    }
   },
