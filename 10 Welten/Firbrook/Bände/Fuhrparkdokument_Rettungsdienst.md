@@ -152,7 +152,7 @@ Dieses Dokument führt die Technik aller Fahrzeuge des Rettungsdienstes der Stad
 
 ### MIC · 1 Fahrzeug · 1/82-4 · 2024 · Rettungswache
 
-**Fahrgestell und Motor.** **Volvo V90 Cross Country** in Polizeiausführung, **173 kW (235 PS)**, Automatikgetriebe, Allradantrieb, adaptive Luftfederung.
+**Fahrgestell und Motor.** **Volvo V90 Cross Country** in Polizeiausführung, **173 kW (235 PS)** (abweichend von der Herstellerangabe für das Modelljahr 2024 — bewusst so), Automatikgetriebe, Allradantrieb, adaptive Luftfederung.
 
 **Maße und Massen.** **4,94 × 1,88 × 1,54 m** ohne Signalanlage, Radstand **2.941 mm**.
 

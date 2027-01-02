@@ -78,6 +78,7 @@ dokumentart: register
 | Echte Marken als Namensgeber, Ausrüster und Sponsoren der Clubserien (Firestone, Valvoline, Sunoco, Visa, Loctite) und echte Fahrzeugmodelle der Clubserien | `Vereinsbuch_Motorsport.md`, Kapitel 6; `Starterfelder.md`, Kapitel 8; `Rennkalender.md` | reale Namen nur im Vorbildband | Serie und Teams tragen die Marken wie im echten Motorsport (Auftraggeber) | 25.12.2026 |
 | Ford Racing mit dem Ford GT41 (#66, #67) und McLaren United AS mit dem McLaren MCL-HY (#95) in der GTP-Klasse der IMSA 2027 | `Starterfelder.md`, Kapitel 6 | Realismus: beide Hypercars fahren 2027 nur in der WEC | mehr GTP-Wagen beim Lauf am Ring (Auftraggeber) | 10.12.2026 |
 | Born: Drehmoment 310 Nm statt 350 Nm laut Cupra-Preisliste 2026 | `Fuhrparkdokument_Privatfahrzeuge.md` | Fuhrpark: Angabe weicht von der Herstellerangabe ab | der Wagen wurde vor dem Facelift gekauft (Auftraggeber); **kein Befund** | 01.01.2027 |
+| MIC (1/82-4): Volvo V90 Cross Country, Baujahr 2024, mit 173 kW (235 PS) | `Fuhrparkdokument_Rettungsdienst.md` | Fuhrpark: Angabe weicht von der Herstellerangabe ab (Modelljahr 2024 laut Volvo nur B5-Benziner mit 184 kW oder B4-Diesel mit 145 kW) | gewollt (Auftraggeber); **kein Befund** | 02.01.2027 |
 | Jahreshauptübung 2027 am 2. Oktober statt am 4. Samstag im September (25.09.2027) | `Organisationsband_Feuerwehr.md`, Kapitel 14, Übungskalender | Formel in Kapitel 11: 4. Samstag im September | am 25. und 26.09.2027 ist das Saisonfinale der Tourenwagen am Ring, Simon Bartel fährt (Auftraggeber) | 22.12.2026 |
 
 ## 6 · Bände
