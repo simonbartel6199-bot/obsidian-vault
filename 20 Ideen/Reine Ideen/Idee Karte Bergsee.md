@@ -88,6 +88,8 @@ Zwei kleine Änderungen: die Häuserfassade des Stadions soll direkt an der Stra
 
 „Am Ostrand machen wir den Wald bis zum Fluss und die Höfe auf die andere Seite. Im Westrand machen wir noch bisschen mehr Wald.  Der Rest passt“ (Simon, 02.01.2027, 11:15)
 
+„Das alte Fischer und Winzerdorf wird das 6000 Einwohnerdorf am Ufer. Auf der Insel mischen wir das Seebad und das südliche inseldorf. Am Ufer und bis zu einem Drittel in das Dorf rein inseldorf, der Rest Seebad. Das Seebad bekommt die Seite zum anderen Dorf am Ufer“ (Simon, 02.01.2027, 11:32)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -107,9 +109,9 @@ Zwei kleine Änderungen: die Häuserfassade des Stadions soll direkt an der Stra
 | Landstraßen und Wege | 12 Landstraßen mit 227 km, 20 Hofzufahrten, 1.364 km Feldwege, siehe [[Straßenregister Karte Bergsee]] |
 | Höfe | 20 außerhalb der Orte, je 1.058 bis 1.895 ha, siehe [[Höfe Karte Bergsee]] |
 | Stadt, ca. 50.000 Einwohner | 23,0 km², 14 Viertel mit geplant 51.000 Einwohnern, 25,0 km Boulevards, siehe [[Stadt Karte Bergsee]] |
-| Dorf Westufer, ca. 6.000 Einwohner | 9,0 km² |
+| Dorf Westufer, ca. 6.000 Einwohner | 9,0 km², wird ein altes Fischer- und Winzerdorf, siehe [[Dorf Westufer Karte Bergsee]] |
 | Dorf Ostufer, knapp 500 Einwohner | 1,9 km² |
-| Inseldorf, ca. 2.500 Einwohner | 1,6 km², Süden der größten Insel (3,0 km²) |
+| Inseldorf, ca. 2.500 Einwohner | 1,6 km², Süden der größten Insel (3,0 km²), 726 Häuser, siehe [[Inseldorf Karte Bergsee]] |
 
 ## Gestein, Boden, Klima und Natur
 Steht im [[Natur- und Klimaband Karte Bergsee]] (Entwurf, von Claude vorgeschlagen). Dazu gehören sieben Karten auf demselben Blatt: [[Karte Bergsee Gestein.svg]], [[Karte Bergsee Boden.svg]], [[Karte Bergsee Lebensräume.svg]], [[Karte Bergsee Schutzgebiete.svg]], [[Karte Bergsee Landnutzung.svg]], [[Karte Bergsee Tiefe.svg]] und [[Karte Bergsee Schnitt.svg]].
@@ -120,6 +122,9 @@ Steht in [[Verkehr Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Ver
 ## Stadt
 Steht in [[Stadt Karte Bergsee]] (Entwurf), dazu der Plan [[Karte Bergsee Stadtplan.svg]].
 Arena, Stadion, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]], die Straßen und Gassen aller dichten Viertel in [[Gassen Karte Bergsee]], die Fahrzeiten der Feuerwehr in [[Feuerwehr Karte Bergsee]], die Baustile in [[Baustile Karte Bergsee]], Wälder, Felder und Höfe am Rand in [[Stadtrand Karte Bergsee]].
+
+## Dörfer
+Das Inseldorf steht in [[Inseldorf Karte Bergsee]] (Entwurf), dazu der Plan [[Karte Bergsee Inseldorf.svg]]. Für das Dorf am Westufer steht der Charakter fest ([[Dorf Westufer Karte Bergsee]]), das Dorf am Ostufer ist noch offen.
 
 ## Höfe
 Stehen in [[Höfe Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Höfe.svg]] und die Pläne [[Karte Bergsee Hofpläne.svg]]. Jeder Hof auf einen Blick: [[Hofregister Karte Bergsee]].
@@ -135,6 +140,7 @@ Das hat Simon nicht gesagt und kann sich jederzeit ändern:
 - Lage, Größe, Tiere und Gebäude der 20 Höfe, dazu die 14 Höfe am Stadtrand.
 - Gestein, Boden, Klima, Lebensräume und Schutzgebiete.
 - Lage von Boulevards, Bahnhof, Vierteln, Kathedrale und Kloster, der unterirdische Anschluss des Zubringers und die Einwohner je Viertel.
+- Straßen, Häuser, Gebäude, Höfe und Reben im Inseldorf, soweit Simon sie nicht genannt hat.
 - Genauer Verlauf von Straßen, Wegen, Gleisen und Fähren; „rechts“ und „links“ des Flusses gelesen als Osten und Westen.
 
 ## Vorbilder
@@ -197,6 +203,9 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `Karte Bergsee Theaterviertel.svg`, `Barockviertel.svg`, `Südviertel.svg`, `Klosterviertel.svg`, `Mühlenviertel.svg`, `Kurviertel.svg`, `Ostviertel.svg`, `Westviertel.svg` | die übrigen dichten Viertel groß, mit den Nummern aller Straßen |
 | `Stadtrand Karte Bergsee.md` | Wälder, Felder und Höfe in den Randvierteln |
 | `rand.py` | zeichnet dazu alles; Wälder, Höfe, Häuser und Früchte stehen oben |
+| `Inseldorf Karte Bergsee.md`, `Karte Bergsee Inseldorf.svg` | das Dorf auf der Insel, Beschreibung und Plan |
+| `Dorf Westufer Karte Bergsee.md` | was für das große Dorf am Westufer feststeht |
+| `inseldorf.py` | zeichnet das Inseldorf; Gassen, Bauplätze, Ortsteile und Hausmaße stehen oben |
 | `feuerwehr.py` | die Rechnung dazu und das Blatt Feuerwehr |
 | `bauplaetze.py` | Lage und Maße der 93 Bauplätze, Schulrechnung, Parks |
 | `grossbauten.py` | E-Werk, Brauerei und romanisches Pflegeheim mit allen Maßen, dazu Feuerwache, Arena und Stadion aus ihren Modellen |

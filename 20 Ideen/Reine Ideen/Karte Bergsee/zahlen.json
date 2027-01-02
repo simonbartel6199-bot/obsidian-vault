@@ -4553,5 +4553,82 @@
    "Domgarten": 7.2,
    "Brauerei": 3.7
   }
+ },
+ "inseldorf": {
+  "einwohner": 2530,
+  "haeuser": 726,
+  "ortsteile": {
+   "Inseldorf am Hafen": {
+    "haeuser": 374,
+    "einwohner": 1070,
+    "ha": 6.5
+   },
+   "Seebad": {
+    "haeuser": 165,
+    "einwohner": 760,
+    "ha": 12.4
+   },
+   "Villen auf der Höhe": {
+    "haeuser": 52,
+    "einwohner": 260,
+    "ha": 6.3
+   },
+   "Ostdorf": {
+    "haeuser": 135,
+    "einwohner": 400,
+    "ha": 4.4
+   },
+   "Höfe": {
+    "haeuser": 0,
+    "einwohner": 40,
+    "ha": 1.3
+   }
+  },
+  "stile": {
+   "Buntes Putzhaus mit flachem Ziegeldach": 509,
+   "Villa oder Haus der Belle Époque": 197,
+   "Pension oder Hotel der Belle Époque": 20
+  },
+  "flaechen_ha": {
+   "Obstwiesen": 25.8,
+   "Wald": 23.4,
+   "Mähwiesen": 18.2,
+   "Wein": 14.3,
+   "Gemüse": 12.2,
+   "Schafweiden": 7.6,
+   "Kuhweiden": 7.0,
+   "Hausgärten": 1.7
+  },
+  "wege_km": {
+   "Dorfstraße und Inselstraße": 3.0,
+   "Gassen und Wohnstraßen": 5.1,
+   "Wirtschaftswege zu Reben, Gärten und Höfen": 2.1,
+   "Uferweg und Fußwege": 3.6
+  },
+  "steigung_prozent": {
+   "Dorfstraße": 10.6,
+   "Inselstraße": 9.8,
+   "Oststraße": 9.8
+  },
+  "hoehe": {
+   "Fährhaus": 2,
+   "Marktplatz": 3,
+   "Rathaus": 3,
+   "Dorfladen und Post": 4,
+   "Arzt und Apotheke": 4,
+   "Dorfkirche": 16,
+   "Friedhof": 30,
+   "Grundschule und Kita": 13,
+   "Kelter": 29,
+   "Feuerwehr und Bauhof": 25,
+   "Grandhotel": 3,
+   "Kursaal": 3,
+   "Mehrzweckhalle": 56,
+   "Sportplatz": 56,
+   "Wasserwerk": 41,
+   "Pumpwerk": 2,
+   "Fischerei": 2,
+   "Weinbergkapelle": 82
+  }
  }
 }
