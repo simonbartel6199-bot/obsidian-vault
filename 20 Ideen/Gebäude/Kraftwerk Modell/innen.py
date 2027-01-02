@@ -6,6 +6,7 @@ Alles ist Entwurf. Zahlen zur Technik stehen in zahlen(); gepruefen() rechnet si
 import numpy as np
 from shapely import Polygon, box, unary_union
 from shapely.affinity import translate
+import schmuck
 from bauteile import *
 
 M = -37.
@@ -502,7 +503,7 @@ def baue():
     for s in (-1, 1): waermepumpe(s)
     dampfmaschine(); kesselhaus(); halle_stadt(); nebenraeume(); bueros(); umspannwerk(); untergeschoss(); umgebung(); namen()
     for v in (-32.1, -10.2): [kasten("stahl_gruen", M + a, M + e, v - .2, v + .2, 12.7, 13.4) for a, e in ((-33.2, 33.2),)]
-    kran(M + 26, -32.3, -10, 13.7); return rest
+    kran(M + 26, -32.3, -10, 13.7); schmuck.baue(); return rest
 
 
 if __name__ == "__main__":

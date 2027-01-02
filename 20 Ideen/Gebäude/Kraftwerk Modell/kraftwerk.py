@@ -1,4 +1,4 @@
-"""Idee Kraftwerk: Lageplan, zwei Ansichten und 3D-Modell aus den Maßen in grossbauten.py (Karte Bergsee).
+"""Idee Kraftwerk: Lageplan, zwei Ansichten und 3D-Modell aus den Maßen in grossbauten.py (Karte Bergsee), mit dem Bauschmuck aus schmuck.py.
 
 Die Maße stehen nur einmal, in der Funktion ewerk(). Aufruf: python3 kraftwerk.py
 1 Einheit = 1 m. Im Lageplan liegt der Fluss oben, links ist Süden, der Blick geht von oben auf die Stadtseite unten. Alles ist Entwurf.
@@ -8,7 +8,10 @@ from pathlib import Path
 import numpy as np
 
 HIER = Path(__file__).resolve().parent; sys.path.insert(0, str(HIER.parent.parent / "Reine Ideen" / "Karte Bergsee")); sys.dont_write_bytecode = True
+import shapely
 import grossbauten as G
+import innen, modell as modell_3d
+from bauteile import KOERPER
 
 L, B = 200, 120      # Grundstück
 SCHRIFT = 'font-family="Helvetica,Arial,sans-serif" fill="#22262b"'
@@ -27,6 +30,13 @@ def flaechen(bau, blick):
         n = np.cross(p[1] - p[0], p[2] - p[0]); n = n / (np.linalg.norm(n) + 1e-12)
         if n @ blick > .02: aus.append(((p @ blick).mean(), p, G._farbe(f, .86 + .16 * float(n @ blick))))
     return sorted(aus, key=lambda a: a[0])
+def schmuckflaechen(blick, achse):
+    """Der Bauschmuck für eine Ansicht: je Körper und Richtung eine Fläche, dazu ihre Tiefe."""
+    aus = []
+    for k in SCHMUCK:
+        t = k["P"][k["T"]]; n = np.cross(t[:, 1] - t[:, 0], t[:, 2] - t[:, 0]); n = n / (np.linalg.norm(n, axis=1)[:, None] + 1e-12); h = (n @ blick).round(1)
+        for s in set(h[h > .15]): s_ = shapely.unary_union([shapely.Polygon(np.c_[achse * q[:, 0], -q[:, 2]]).buffer(.004, join_style=2) for q in t[h == s]]).simplify(.01); aus.append(((k["P"] @ blick).max() + .3, s_, G._farbe(modell_3d.F.get(k["f"], k["f"]), .86 + .16 * float(s))))
+    return aus
 def pfad(p): return "M" + "L".join(f"{round(float(x), 2)},{round(float(y), 2)}" for x, y in p) + "Z"
 
 
@@ -40,7 +50,8 @@ def lageplan(bau):
 def ansicht(bau, name, titel, j, marken, fluss):
     """j = -1: vom Fluss gesehen (Norden links), 1: von der Stadt (Norden rechts)."""
     o = ['<!-- Himmel und Boden --><path d="M-115,-74H115V2H-115Z" fill="#e6eef3"/>' + f'<path d="M-115,0H115V9H-115Z" fill="{"#8db9d6" if fluss else "#cfc8b6"}"/>' + (f'<path d="M-100,0H100V2.2H-100Z" fill="#a9a292"/>' if fluss else ""), '<!-- Bauten --><g stroke="#2a2622" stroke-width=".07" stroke-linejoin="round">']
-    o += [f'<path fill="{f}" d="{pfad(np.c_[j * p[:, 0], -p[:, 2]])}"/>' for _, p, f in flaechen(bau, np.array((0., j, 0)))] + ["</g>", text(-112, -68, titel, 4.5, "start")] + marken
+    blick = np.array((0., j, 0)); alle = [(t, pfad(np.c_[j * p[:, 0], -p[:, 2]]), f, 0) for t, p, f in flaechen(bau, blick)] + [(t, "".join(pfad(r.coords[:-1]) for q in getattr(p, "geoms", [p]) for r in (q.exterior, *q.interiors)), f, 1) for t, p, f in schmuckflaechen(blick, j)]
+    o += [f'<path fill="{f}" d="{d}"' + (' stroke-width=".03"' if s else "") + "/>" for _, d, f, s in sorted(alle, key=lambda a: a[0])] + ["</g>", text(-112, -68, titel, 4.5, "start")] + marken
     svg(name, -115, -74, 230, 83, o)
 
 
@@ -48,14 +59,17 @@ def modell(d):
     """glTF mit einem Material je Farbe, y nach oben."""
     j = dict(asset=dict(version="2.0", generator="kraftwerk.py"), scene=0, scenes=[dict(nodes=[])], nodes=[], meshes=[], materials=[], accessors=[], bufferViews=[], buffers=[]); roh = b""
     for i, (f, t) in enumerate(d.items()):
-        n = np.cross(t[:, 1] - t[:, 0], t[:, 2] - t[:, 0]); n = n / (np.linalg.norm(n, axis=1)[:, None] + 1e-12); dreh = lambda a: np.stack([a[..., 0], a[..., 2], a[..., 1]], -1); P = dreh(t[:, ::-1]).reshape(-1, 3).astype("<f4"); N = dreh(np.repeat(n, 3, axis=0)).astype("<f4")
-        for a in (P, N): j["bufferViews"].append(dict(buffer=0, byteOffset=len(roh), byteLength=a.nbytes, target=34962)); j["accessors"].append(dict(bufferView=len(j["bufferViews"]) - 1, componentType=5126, count=len(a), type="VEC3", min=a.min(0).tolist(), max=a.max(0).tolist())); roh += a.tobytes()
-        j["materials"].append(dict(name=f, doubleSided=True, pbrMetallicRoughness=dict(baseColorFactor=[round((int(f[k:k + 2], 16) / 255) ** 2.2, 4) for k in (1, 3, 5)] + [1], metallicFactor=0, roughnessFactor=.85))); j["meshes"].append(dict(name=f"Flächen {f}", primitives=[dict(attributes=dict(POSITION=2 * i, NORMAL=2 * i + 1), material=i)])); j["nodes"].append(dict(name=f"Flächen {f}", mesh=i)); j["scenes"][0]["nodes"].append(i)
+        P, T = np.unique(t[:, ::-1][..., (0, 2, 1)].reshape(-1, 3).round(3).astype("<f4"), axis=0, return_inverse=True); T = T.reshape(-1).astype("<u4")      # ohne Normalen zeigt glTF die Flächen kantig
+        for a, ziel in ((P, 34962), (T, 34963)): j["bufferViews"].append(dict(buffer=0, byteOffset=len(roh), byteLength=a.nbytes, target=ziel)); roh += a.tobytes()
+        j["accessors"] += [dict(bufferView=2 * i, componentType=5126, count=len(P), type="VEC3", min=P.min(0).tolist(), max=P.max(0).tolist()), dict(bufferView=2 * i + 1, componentType=5125, count=len(T), type="SCALAR")]
+        j["materials"].append(dict(name=f, doubleSided=True, pbrMetallicRoughness=dict(baseColorFactor=[round((int(f[k:k + 2], 16) / 255) ** 2.2, 4) for k in (1, 3, 5)] + [1], metallicFactor=0, roughnessFactor=.85))); j["meshes"].append(dict(name=f"Flächen {f}", primitives=[dict(attributes=dict(POSITION=2 * i), indices=2 * i + 1, material=i)])); j["nodes"].append(dict(name=f"Flächen {f}", mesh=i)); j["scenes"][0]["nodes"].append(i)
     j["buffers"] = [dict(byteLength=len(roh))]; k = json.dumps(j, ensure_ascii=False, separators=(",", ":")).encode(); k += b" " * (-len(k) % 4); (HIER / "Kraftwerk.glb").write_bytes(struct.pack("<4sII", b"glTF", 2, 28 + len(k) + len(roh)) + struct.pack("<I4s", len(k), b"JSON") + k + struct.pack("<I4s", len(roh), b"BIN\0") + roh)
 
 
 if __name__ == "__main__":
-    bau, d = G.dreiecke("ewerk"); lageplan(bau)
+    bau, d = G.dreiecke("ewerk"); lageplan(bau); innen.baue(); SCHMUCK = [k for k in KOERPER if k["g"].startswith("Schmuck")]; d = dict(d)
+    for k in SCHMUCK: f = modell_3d.F.get(k["f"], k["f"]); d.setdefault(f, []); d[f] = [*d[f], *k["P"][k["T"]]]
+    d = {f: np.asarray(t, float) for f, t in d.items()}
     ansicht(bau, "Kraftwerk Ansicht Fluss", "Kraftwerk, Ansicht vom Fluss (Entwurf)", -1, [hoehe(84, 61, "Schornsteine 61 m"), hoehe(86, 34, "Kesselhaus 34 m"), hoehe(86, 22.4, "Halle 22,4 m"), hoehe(-82, 22.5, "First 22,5 m", -1), text(37, 6, "Schauseite nach Charlottenburg", 3), text(-57, 6, "Büros nach Cottbus", 3)], True)
     ansicht(bau, "Kraftwerk Ansicht Stadt", "Kraftwerk, Ansicht von der Stadt (Entwurf)", 1, [hoehe(-84, 61, "Schornsteine 61 m", -1), hoehe(-86, 19.6, "Halle 19,6 m", -1), hoehe(-86, 10, "Nebenräume 10 m", -1), text(-37, 6, "Turbinenhalle und Nebenräume", 3), text(62, 6, "Umspannwerk", 3)], False)
     modell(d); a = np.concatenate([t.reshape(-1, 3) for t in d.values()]); print(len(a) // 3, "Dreiecke, Ausdehnung", a.min(0).round(1), a.max(0).round(1))

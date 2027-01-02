@@ -20,7 +20,9 @@ tags: [idee]
 
 Auf die Frage, womit das Kraftwerk heute laufen soll, hat Simon „Flusswärme und etwas Holz“ gewählt (02.01.2027, 11:02).
 
-Simon hat Vorbilder, Aufteilung, Lage und die Art der Technik festgelegt und den gezeichneten Bau bestätigt. Die Maße und Einzelheiten hat Claude entworfen, ebenso alle Innenräume.
+„Passt. Nur außen verzieren wir es mehr. Dann ist fertig.“ (Simon, 02.01.2027, 11:10)
+
+Simon hat Vorbilder, Aufteilung, Lage und die Art der Technik festgelegt, den gezeichneten Bau und das Innere bestätigt und mehr Schmuck außen gewünscht. Die Maße und Einzelheiten hat Claude entworfen, ebenso alle Innenräume und jede einzelne Verzierung.
 
 ## Auf einen Blick
 ![[Kraftwerk Ansicht Fluss.svg]]
@@ -110,7 +112,38 @@ Die Büros der Stadtwerke bestehen aus drei Baukörpern nebeneinander, die Schma
 | Dächer der Büros | rote Ziegel | `#a34a34` |
 | Bänder und Helme der Büros | grün | `#5f8f6c` |
 
-Auch das Kraftwerk ist dem Stil entsprechend reich verziert, so wie alle Häuser der Stadt. Der Schmuck ist nicht eingezeichnet, siehe [[Baustile Karte Bergsee]].
+Dazu kommen beim Schmuck vergoldete Zeichen (`#d9a73a`) und Bronze (`#7a5a38`).
+
+## Schmuck außen
+Der Schmuck sitzt auf den fertigen Wänden, Form und Maße des Baus sind unverändert. Jeder Teil folgt seinem Vorbild. Vier Zeichen kehren überall wieder: **Blitz** für den Strom, **Zahnrad** für die Maschinen, **Welle** für den Fluss und **Flamme** für die Wärme. Sie sitzen vergoldet auf grün glasierten runden Schilden.
+
+### Hauptbau nach Battersea
+Battersea lebt von [Rillen und Stufen aus Backstein](https://historicengland.org.uk/listing/the-list/list-entry/1357620), mit wenig Schmuck unten und viel oben.
+- **Schornsteine:** 16 senkrechte Stege mit Rillen dazwischen wie bei einer dorischen Säule, oben zusätzliche Ringe.
+- **Ecktürme:** auf jedem Mauerstreifen drei Rippen, die mittlere am höchsten. Die Stufen unter dem Schornstein sind gerillt, in der Mitte jeder Seite sitzt ein Schild mit Blitz oder Zahnrad, auf den Ecken stehen gestufte Pfeiler.
+- **Kesselhaus:** Rippen, gestufte Köpfe aus Sandstein und Vergoldung an allen Mauerstreifen, eine gerillte Brüstung.
+- **Sockel:** ein Band aus drei Betonrippen rings um fast alle Bauten.
+
+### Schauseite und Hallen nach Charlottenburg
+Die Schauseite in Charlottenburg war ursprünglich [reich mit gotischem Schmuck, Ecktürmchen und einer Giebelbekrönung](https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09020662) versehen, dazu ein Giebel mit Rosettenfenster.
+- **Portal:** vier Säulen aus Marmor, Gebälk aus Sandstein und bronzene Türen mit Blitz und Zahnrad. Darauf stehen zwei Bronzefiguren, die Energie mit dem Blitz und die Kraft mit dem Zahnrad. Solche Figuren zeigen auch die Bronzetüren von Battersea.
+- **Fassade:** schlanke Säulen über alle vier Geschosse mit großen Kapitellen, zwischen den Geschossen gelbe Klinkerbänder mit vierblättrigen Kacheln.
+- **Giebel:** Schriftzug „ELEKTRIZITÄTSWERK“ in Gold auf grünen Kacheln, zwei Rosetten, Steinblätter auf dem Bogen und obenauf ein geflügeltes Zahnrad mit Blitz.
+- **Türme:** Eckquader, Bogenfriese, Balkone vor den oberen Fenstern, vier Ecktürmchen und Kupferblätter auf den Dachgraten. Auf den Spitzen dreht sich je ein goldener Blitz als Wetterfahne.
+- **Hallen:** steinernes Maßwerk in den hohen Fenstern, Bogensteine, Schilde zwischen den Bögen, in jedem Giebel eine große Rosette. Auf den Oberlichtern läuft ein Kamm aus Kupfer.
+- **Nebenräume und Umspannwerk:** Bogenfries, Schlusssteine, Eckquader, am Umspannwerk Schilde mit Blitz und Zahnrad und Steindächlein auf den Zinnen.
+
+### Büros nach Cottbus
+Das Vorbild hat [grün glasierte Ziegel, Spitzbogenblenden und Ecktürmchen](https://de.wikipedia.org/wiki/Altes_Elektrizit%C3%A4tswerk_(Cottbus)), sein Schornstein steht auf einem Sockel mit Putzblenden.
+- **Staffelgiebel:** auf jeder Stufe ein Türmchen mit grüner Spitze, neben dem Fenster je drei helle Spitzbogennischen, oben ein Schild mit Zahnrad.
+- **Fenster:** steinernes Maßwerk in den Spitzbogenfenstern, im Bogen abwechselnd rote und grüne Ziegel.
+- **Wände und Dächer:** grüne Vierpässe, grüne Eckquader, grüne Dächlein auf den Zinnen und Kupferkämme auf den Firsten.
+- **Kleiner Schornstein:** helle Nischen am Sockel, vier grüne und helle Ringpaare am Schaft.
+
+### Am Ufer
+Zwei Kandelaber mit je drei Kugeln stehen vor dem Portal, entlang des Uferwegs stehen gusseiserne Laternen.
+
+Die Karte zeigt das Kraftwerk weiter ohne diesen Schmuck. So hat Simon es für alle Häuser der Stadt festgelegt, siehe [[Baustile Karte Bergsee]].
 
 ## Die Vorbilder im Vergleich
 | Vorbild | Was übernommen ist | Was anders ist |
@@ -187,10 +220,9 @@ Das Flusswasser kommt unter dem Uferweg herein, läuft durch Feinrechen und Sieb
 ![[Kraftwerk Schnitt Maschinenhalle.svg]]
 
 ## Noch offen
-- **Innenräume:** Aufteilung und Größen sind ein Entwurf von Claude, Simons Urteil steht aus.
 - **Nicht geprüft:** Statik, Brandschutz und Fluchtwege. Nachgerechnet ist, dass man jeden Raum zu Fuß erreicht und die Technik zusammenpasst.
 - **Fluss:** Wassermenge und Tiefe am Kai sind angenommen.
-- **Name:** kommt zum Schluss, zusammen mit den anderen Namen der Karte.
+- **Name:** kommt zum Schluss, zusammen mit den anderen Namen der Karte. Der Schriftzug am Giebel ist bis dahin nur die Bezeichnung des Hauses.
 
 ## Dateien
 Alles liegt im Ordner `Kraftwerk Modell`.
@@ -198,13 +230,14 @@ Alles liegt im Ordner `Kraftwerk Modell`.
 | Datei | Inhalt |
 |---|---|
 | `Kraftwerk Lageplan.svg` | Blick von oben, 1 Einheit = 1 m |
-| `Kraftwerk Ansicht Fluss.svg`, `Kraftwerk Ansicht Stadt.svg` | die beiden langen Seiten, 1 Einheit = 1 m |
+| `Kraftwerk Ansicht Fluss.svg`, `Kraftwerk Ansicht Stadt.svg` | die beiden langen Seiten mit Schmuck, 1 Einheit = 1 m |
 | `Kraftwerk Grundriss ….svg`, `Kraftwerk Schnitt ….svg` | fünf Grundrisse und drei Schnitte, aus dem Modell geschnitten |
-| `Kraftwerk.glb` | 3D-Modell des Äußeren in Metern |
+| `Kraftwerk.glb` | 3D-Modell des Äußeren mit Schmuck, in Metern |
 | `Kraftwerk innen.glb` | 3D-Modell mit Innenräumen, Technik und Untergeschoss |
 | `kraftwerk.py` | erzeugt Lageplan, Ansichten und das äußere Modell |
 | `modell.py` | erzeugt das innere Modell, Grundrisse, Schnitte und die 3D-Ansicht; `--pruefen` rechnet nach |
 | `innen.py` | alle Räume, Maschinen und Kennzahlen |
+| `schmuck.py` | aller Schmuck außen |
 | `bauteile.py`, `plaene.py`, `pruefung.py`, `ansicht_vorlage.html` | Werkzeug dazu |
 
 Am 02.01.2027 sind Lageplan und äußeres Modell berichtigt: Sie waren spiegelverkehrt. Die Ansichten und die Karte waren richtig.

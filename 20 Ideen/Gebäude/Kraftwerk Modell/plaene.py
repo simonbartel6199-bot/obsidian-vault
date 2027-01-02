@@ -87,7 +87,7 @@ def namen(ebene, g=1.5, feld=None): return [text(u, v + (i - (len(z) - 1) / 2) *
 
 def schreiben():
     import modell
-    farben = lambda f: modell.DURCH[f] if f in modell.DURCH else (modell.F.get(f, f), 1); weg = {"Baeume", "Erde", "Ausgefahren"}
+    farben = lambda f: modell.DURCH[f] if f in modell.DURCH else (modell.F.get(f, f), 1); weg = {"Baeume", "Erde", "Ausgefahren", "Schmuck", "Schmuckdach"}
     def grundriss(name, titel, ebene, z, weite, feld, g=1.5, mehr=(), ohne=()):
         x, y = feld[0] + 2, feld[1] + 4; nord = f'<path d="M{feld[2] - 14} {y - .8}h9l-2 -1.1m2 1.1l-2 1.1" stroke="{DUNKEL}" stroke-width=".3" fill="none"/>' + text(feld[2] - 9.5, y + 1.8, "Norden", 1.5) + f'<path d="M{feld[2] - 15} {feld[3] - 2}h10m-10 -.7v1.4m10 -1.4v1.4" stroke="{DUNKEL}" stroke-width=".25"/>' + text(feld[2] - 10, feld[3] - 2.8, "10 m", 1.5)
         blatt(name, feld, bild(farben, ((0, 1), (1, 1)), 2, z, 1, weite, weg | set(ohne), feld) + namen(ebene, g, feld) + [text(x, y, titel, 2.6 if feld[2] - feld[0] > 90 else 1.3, "start", True), nord, *mehr], 9 if feld[2] - feld[0] > 90 else 18)

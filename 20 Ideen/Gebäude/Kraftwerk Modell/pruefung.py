@@ -15,7 +15,7 @@ def pruefen():
     for e, z, start in (("eg", 0, (-37, -50)), ("og", OG, (-56.2, -42)), ("warte", WARTE, (-56.2, -42)), ("saal", SAAL, (-56.2, -42))):
         boden, zu = [], []
         for k in KOERPER:
-            if k["g"] in ("Baeume", "Erde", "Ausgefahren", "UG"): continue
+            if k["g"] in ("Baeume", "Erde", "Ausgefahren", "UG", "Schmuck", "Schmuckdach"): continue
             P = k["P"]
             if P[:, 2].min() > z + 1.9 or P[:, 2].max() < z - .1: continue
             if abs(P[:, 2].max() - z) < .06 and np.ptp(P[:, 2]) < .7: boden.append(unary_union([shapely.Polygon(P[t][:, :2]).buffer(.01) for t in k["T"] if np.ptp(P[t][:, 2]) < .01])); continue
