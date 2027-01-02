@@ -25,7 +25,7 @@ tags: [idee]
 
 | Viertel | im Mittel | längstens | Fläche in 10 min |
 |---|---|---|---|
-| **Ostrand** | 7,1 min | 11,6 min | 91,1 % |
+| **Ostrand** | 7,2 min | 11,6 min | 91,1 % |
 | **Kurviertel** | 6,2 min | 9,6 min | 100 % |
 | **Klosterviertel** | 4,7 min | 9,2 min | 100 % |
 | **Altstadt** | 5,6 min | 8,8 min | 100 % |

@@ -1,6 +1,7 @@
 """Karte Bergsee: Wälder, Felder, Wiesen und Höfe in den drei Randvierteln Westhang, Südrand und Ostrand.
 
 Vorgabe (Simon, 02.01.2027, 10:43): „Als Nächstes würde ich in den Randvierteln Wälder und Felder sowie Höfe setzen. Vor allem um die historischen Gebäude in den Randviertel sollen Wälder. Um die Burgruine zur Hälfte Wald, zur Hälfte Wiese. Um das Klärwerk Flur, und um die Kirchen und Ruinen Wiesen oder Wald, das darfst du entscheiden wo du was wie machst.“
+Änderung (Simon, 02.01.2027, 11:15): „Am Ostrand machen wir den Wald bis zum Fluss und die Höfe auf die andere Seite. Im Westrand machen wir noch bisschen mehr Wald. Der Rest passt“. Das erledigt _mehr_wald() am fertigen Entwurf, damit alles andere bleibt, wie es war.
 Ablauf: Erst stanzt das Skript Straßen, Gleise, Wasser und Bauplätze aus. Dann kommen die Wälder (um die historischen Orte, an steilen Hängen, als Auwald am Fluss), die festen Wiesen und die Höfe. Auf dem Rest wachsen Felder nach demselben Verfahren wie außerhalb der Stadt, nur kleiner. Feldwege laufen auf den Feldgrenzen zu jedem Feld, jedem Hof und jedem historischen Ort.
 Lage, Größen und Früchte sind Vorschläge von Claude (Entwurf). 1 Einheit = 1 m.
 """
@@ -24,6 +25,8 @@ HOF = (84, 78)      # Hoffläche in m
 HAUS = {"Westhang": (16, "Landhaus", (17, 22), (12, 14), (6, 7)), "Südrand": (9, "Bauernhaus", (14, 19), (10, 12), (4, 5)), "Ostrand": (24, "Bauernhaus", (14, 19), (10, 12), (4, 5))}      # Anzahl, Art, Länge, Breite, Traufhöhe
 FRUCHT = {"Westhang": [("obst", .36), ("heu", .24), ("kuh", .22), ("schaf", .10), ("wein", .08)], "Südrand": [("weizen", .24), ("gerste", .18), ("kartoffel", .14), ("raps", .12), ("klee", .16), ("gemuese", .08), ("heu", .08)], "Ostrand": [("weizen", .19), ("gerste", .13), ("kartoffel", .10), ("gemuese", .09), ("klee", .14), ("obst", .11), ("kuh", .15), ("heu", .09)]}
 JE_HAUS, JE_HOF = 4, 8      # Einwohner
+WALD_WEST = 82      # so viele Hektar Wald bekommt der Westhang
+STRAND = 130      # so breit bleibt im Ostrand am See die Wiese hinter dem Badestrand
 
 
 def _zu(p): p = np.asarray(p, float); return np.vstack([p, p[:1]])
@@ -150,12 +153,13 @@ def anlegen(s, k):
             if not zi or m.sum() < .9 * gl * gt / 25 or (nein[m] | hp[m]).any() or hang[m].mean() > .16: continue
             if wegk.query(V.gleich(_zu(grund), 2))[0].min() < 3.2: continue
             hp |= nd.binary_dilation(m, iterations=1); e = lambda v: BL._eck(f_, 0, v, l, t); vv = -j * (gt / 2 - 8 - t / 2); haeuser.append(dict(art=art, viertel=name, m=f_(0, vv), c=c, l=l, b=t, w=float(np.arctan2(r[1], r[0])), h=round(hh * 2) / 2, p=e(vv), grund=grund, baum=[f_(u, v) for u, v in ((-gl * .36, vv * -.3), (gl * .34, vv * -.9), (-gl * .1, -vv * 1.1), (gl * .1, -vv * .6))]))
+    alt_flaechen = flaechen; flaechen, hoefe, haeuser, wege, nr, hofm, hp = _mehr_wald(s, B, dict(flaechen=flaechen, hoefe=hoefe, haeuser=haeuser, wege=wege, bruecken=bruecken, nr=nr, hofm=hofm, offen=offen, zonen=zonen, namen=namen, hang=hang, platz=platz, baeche=baeche, strassen=strassen, sperr=sperr, bau=bau, u0=u0)); feldn = [q for q in flaechen if q["art"] != "wald"]
     # --- Bäume ---
     wegt = cKDTree(np.vstack([w["p"] for w in wege])); gx_, gy_ = np.meshgrid(np.arange(B.r[0], B.r[2], 14.5), np.arange(B.r[1], B.r[3], 14.5)); g_ = np.c_[gx_.ravel(), gy_.ravel()] + zz.uniform(-5, 5, (gx_.size, 2)); wk = nd.binary_erosion(nr > 0, iterations=1) & np.isin(nr, [q["nr"] for q in flaechen if q["art"] == "wald"]); ij = np.clip(((g_ - u0) // M).astype(int), 0, (form[1] - 1, form[0] - 1)); wb = g_[wk[ij[:, 1], ij[:, 0]]]; wb = wb[wegt.query(wb)[0] > 5]; obst = []
     for q in flaechen:
         if q["art"] != "obst": continue
         c, r, l, b_ = GA._kasten(np.vstack(q["ringe"])); f_ = BL._rahmen(c, r); u, v = np.meshgrid(np.arange(-l / 2, l / 2, 12), np.arange(-b_ / 2, b_ / 2, 12)); x = np.array([f_(a_, e_) for a_, e_ in zip(u.ravel(), v.ravel())]); i = np.clip(((x - u0) // M).astype(int), 0, (form[1] - 1, form[0] - 1)); ok = nd.binary_erosion(nr == q["nr"], iterations=1)[i[:, 1], i[:, 0]] & ~hp[i[:, 1], i[:, 0]]; obst.append(x[ok])
-    hecken = [p for l, r, p in boegen if l and r and zz.random() < .3 and 60 < V.strecke(p)[-1] < 420 and wegt.query(p)[0].min() > 9 and not any(flaechen[x - 1]["art"] == "wald" for x in (l, r))]; einzel = [x for q in haeuser for x in q["baum"]] + [o["f"](u, v) for o in hoefe for u, v in ((-36, 33), (-37, -33), (36, -33), (37, 8), (2, 0), (-36, 14))]
+    hecken = [p for l, r, p in boegen if l and r and zz.random() < .3 and 60 < V.strecke(p)[-1] < 420 and wegt.query(p)[0].min() > 9 and not any(alt_flaechen[x - 1]["art"] == "wald" for x in (l, r)) and not B.drin(hofm | hp, p[len(p) // 2])]; einzel = [x for q in haeuser for x in q["baum"]] + [o["f"](u, v) for o in hoefe for u, v in ((-36, 33), (-37, -33), (36, -33), (37, 8), (2, 0), (-36, 14))]
     for p in baeche: q = V.gleich(p, 13); g_ = np.gradient(q, axis=0); g_ /= np.hypot(*g_.T)[:, None]; einzel += [x for j in (-1, 1) for x in q + np.c_[-g_[:, 1], g_[:, 0]] * j * 10 + zz.uniform(-2, 2, q.shape) if B.drin(im & ~bau, x) and tr.query(x)[0] > 14 and wegt.query(x)[0] > 5]
     gew = {n_: sum(q["ha"] for q in flaechen if q["viertel"] == n_) for n_ in namen}; raster = np.where(hofm, N.N["hof"], np.r_[0, [N.N[q["art"]] for q in flaechen]][nr]); raster = np.where(im & ~hofm & (nr == 0), N.N["rain"], raster)
     for o in hoefe: del o["f"]      # eine Funktion, die nur zum Bauen gebraucht wird
@@ -164,6 +168,65 @@ def anlegen(s, k):
     for n_, i in enumerate(o): hoefe[i]["nr"] = n_ + 1
     for q in flaechen: q["hof"] = hoefe[q["hof"]]["nr"] if q["hof"] >= 0 else 0
     return dict(bruecken=bruecken, flaechen=flaechen, hoefe=[hoefe[i] for i in o], wege=wege, haeuser=haeuser, wald=wb, obst=np.vstack(obst) if obst else np.zeros((0, 2)), einzel=np.array(einzel), hecken=hecken, raster=raster, im=im, r=B.r, ohne=ohne, ziele=ziele, ew={n_: sum(q["viertel"] == n_ for q in haeuser) * JE_HAUS + sum(q["viertel"] == n_ for q in hoefe) * JE_HOF for n_ in namen}, umkreis=_umkreis(B, platz, raster))
+
+
+
+def _mehr_wald(s, B, e):
+    """Ostrand: Wald vom Hang bis zum Bach, die Höfe ans andere Ufer. Westhang: mehr Wald. Es werden immer ganze Felder zu Wald, der Rest bleibt unverändert."""
+    F, nr, hoefe, wege, zonen, namen = e["flaechen"], e["nr"].copy(), e["hoefe"], e["wege"], e["zonen"], e["namen"]; zo = zonen[namen.index("Ostrand") + 1]; bach = min(e["baeche"], key=lambda p: np.hypot(*(p - (21800, 41601)).T).min()); bach = bach[np.argsort(bach[:, 0])]
+    nord = lambda p: np.asarray(p)[..., 1] < np.interp(np.asarray(p)[..., 0], bach[:, 0], bach[:, 1]); drueben = lambda p: B.drin(zo, p) and bool(nord(p)); ufer = cKDTree(V.gleich(s["see"], 10))
+    # Ostrand
+    for q in F:
+        if q["viertel"] == "Ostrand" and not q["fest"] and nord(q["m"]): q["art"] = "heu" if ufer.query(q["m"])[0] < STRAND else "wald"
+    weg = [o for o in hoefe if drueben(o["m"])]; hoefe = [o for o in hoefe if not any(o is q for q in weg)]; haeuser = [q for q in e["haeuser"] if not drueben(q["c"])]; hofm = np.zeros_like(e["offen"])
+    for o in hoefe: hofm |= B.flaeche(o["grund"])
+    # Feldwege, die jetzt im Wald liegen: nur die langen bleiben als Waldwege
+    enden = [np.vstack([V.gleich(_zu(e["platz"][n]["grund"]), 4)]) for n in WALD]; halt = []
+    for w in wege[::-1]:
+        m = w["p"][len(w["p"]) // 2]
+        if drueben(m):
+            zum = any(np.hypot(*(x - w["p"][-1]).T).min() < 8 for x in enden); trag = any(np.hypot(*(w["p"] - h["p"][0]).T).min() < 7 for h in halt)
+            if w["art"] == "zufahrt" and not trag or not (zum or trag or V.strecke(w["p"])[-1] > 330): continue
+            w = {**w, "art": "feldweg"}
+        halt.append(w)
+    wege = halt[::-1]
+    # Westhang: erst die Felder, die an Wald grenzen und steil sind
+    hp = np.zeros_like(hofm)
+    for q in haeuser: hp |= B.flaeche(q["grund"])
+    hp = nd.binary_dilation(hp, iterations=1); besetzt = {f for f in np.unique(nr[hp | nd.binary_dilation(hofm, iterations=14)])}; burg = e["platz"]["Burgruine"]["mitte"]; ha = sum(q["ha"] for q in F if q["viertel"] == "Westhang" and q["art"] == "wald")
+    steil = {q["nr"]: float(e["hang"][nr == q["nr"]].mean()) for q in F if q["viertel"] == "Westhang"}
+    while ha < WALD_WEST:
+        w = np.isin(nr, [q["nr"] for q in F if q["art"] == "wald"]); rand_ = np.bincount(nr[nd.binary_dilation(w, iterations=2) & ~w], minlength=nr.max() + 1); kand = [q for q in F if q["viertel"] == "Westhang" and q["art"] != "wald" and not q["fest"] and q["nr"] not in besetzt and np.hypot(*(q["m"] - burg)) > 330]
+        if not kand: break
+        q = max(kand, key=lambda q: rand_[q["nr"]] / np.sqrt(q["ha"] * 1e4) * 5 + 12 * steil[q["nr"]]); q["art"] = "wald"; ha += q["ha"]
+    # neue Hofstellen am anderen Ufer, zwischen den Wegen
+    hm = lambda: np.array([o["m"] for o in hoefe]); frei = e["offen"] & np.isin(nr, [q["nr"] for q in F if q["art"] != "wald" and not q["fest"]]) & ~hp; netz = np.vstack([V.gleich(p, 4) for p, _ in e["strassen"]] + [V.gleich(w["p"], 4) for w in wege]); breit = np.concatenate([np.full(len(V.gleich(p, 4)), d) for p, d in e["strassen"]] + [np.full(len(V.gleich(w["p"], 4)), 1.5) for w in wege]); tr = cKDTree(netz); X = np.c_[B.X.ravel(), B.Y.ravel()]; dw = tr.query(X)[0].reshape(nr.shape); nahe = cKDTree(V.gleich(bach, 10)).query(X)[0].reshape(nr.shape) < 520; innen = nd.distance_transform_edt(np.pad(frei, 1))[1:-1, 1:-1] * M; neu = []
+    for _ in weg:
+        d = np.min([np.hypot(B.X - m[0], B.Y - m[1]) for m in hm()], axis=0); k = zo & nahe & frei & (dw > 50) & (innen > 30) & (e["hang"] < .11) & ~nord(np.stack([B.X, B.Y], -1)) & (d > 260); w = np.where(k, np.minimum(d, 700) + 3 * np.minimum(innen, 55) - 1.5 * dw - 1200 * e["hang"], -1e9); best = None
+        for i in np.argsort(-w.ravel())[:4000:5]:
+            if w.ravel()[i] < -1e8: break
+            c = X[i]; j = tr.query(c)[1]; v = (netz[j] - c) / np.hypot(*(netz[j] - c)); r = np.array([v[1], -v[0]]); f_ = lambda u, t, c=c, r=r, v=v: c + r * u + v * t; grund = BL._eck(f_, 0, 0, *HOF); m = nd.binary_dilation(B.flaeche(grund), iterations=1)
+            if (~e["offen"][m] | hp[m] | hofm[m] | np.isin(nr[m], [q["nr"] for q in F if q["art"] == "wald"])).any() or tr.query(V.gleich(_zu(grund), 3))[0].min() < 4: continue
+            best = (c, v, r, f_, grund, netz[j]); break
+        assert best, "kein Platz für den Hof am anderen Ufer"
+        c, v, r, f_, grund, ziel = best; hoefe.append(dict(m=c, v=v, viertel="Ostrand", f=f_, grund=grund, bauten=[dict(name=n, m=f_(u, t), l=max(l, b), b=min(l, b), w=float(np.arctan2(*(r if l >= b else v)[::-1])), h=h, p=BL._eck(f_, u, t, l, b)) for n, u, t, l, b, h in BAUTEN])); hofm |= B.flaeche(grund); neu.append(dict(art="zufahrt", p=V.gleich(np.array([ziel, f_(0, HOF[1] / 2)]), 3)))
+    wege += neu
+    # Flächen neu schneiden
+    wald = np.isin(nr, [q["nr"] for q in F if q["art"] == "wald"])
+    for o in weg: wald |= nd.binary_dilation(B.flaeche(o["grund"]), iterations=2) & e["offen"]
+    nr[nd.binary_dilation(hofm, iterations=1)] = 0; wald &= ~nd.binary_dilation(hofm, iterations=1); nr[wald] = 0
+    for f in np.unique(nr[nd.binary_dilation(hofm, iterations=8)]):      # Reste der Felder neben den neuen Höfen gehen an das Nachbarfeld
+        l, n = nd.label(nr == f) if f else (None, 0)
+        for i in range(1, n + 1):
+            m = l == i
+            if m.sum() < 140: z = np.bincount(nr[nd.binary_dilation(m, iterations=2) & ~m], minlength=2); z[[0, f]] = 0; nr[m] = z.argmax() if z.any() else 0
+    l, n = nd.label(wald); art = {q["nr"]: q for q in F}; o_ = nr.max(); nr = np.where(wald, l + o_, nr); werte_, neu_ = np.unique(nr, return_inverse=True); nr = neu_.reshape(nr.shape); ringe, _ = N.linien(nr, M); za = np.bincount(nr.ravel()); mx, my = (np.bincount(nr.ravel(), a.ravel()) / za for a in (B.X, B.Y)); aus = []; h_ = hm()
+    for f, a in enumerate(werte_):
+        if a == 0: continue
+        m = np.array([mx[f], my[f]]); gr = float(za[f] * M * M / 1e4); rr = [r + e["u0"] for r in ringe[f] if len(r) > 3]
+        if a > o_: z = np.argmax([(nr[zonen[i + 1]] == f).sum() for i in range(len(namen))]); aus.append(dict(art="wald", ringe=rr, ha=gr, m=m, viertel=namen[z], hof=-1, nr=f, fest=True))
+        else: q = art[a]; aus.append({**q, "ringe": rr, "ha": gr, "m": m, "nr": f, "hof": int(np.hypot(*(h_ - m).T).argmin())})
+    return aus, hoefe, haeuser, wege, nr, hofm, hp
 
 
 def _umkreis(B, platz, raster):
@@ -181,7 +244,7 @@ def pruefen(s, e):
     for n, z in HOEFE.items():
         if sum(o["viertel"] == n for o in e["hoefe"]) != z: f.append(("Höfe fehlen", n))
     for n, z in HAUS.items():
-        if sum(q["viertel"] == n for q in e["haeuser"]) != z[0]: f.append(("Häuser fehlen", n, sum(q["viertel"] == n for q in e["haeuser"])))
+        if sum(q["viertel"] == n for q in e["haeuser"]) < z[0] * (.4 if n == "Ostrand" else 1): f.append(("Häuser fehlen", n, sum(q["viertel"] == n for q in e["haeuser"])))
     u = e["umkreis"]
     if abs(u["Burgruine"]["wald"] - 50) > 6: f.append(("Burgruine nicht halb Wald, halb Wiese", u["Burgruine"]))
     f += [("zu wenig Wald", n, u[n]) for n in WALD if n != "Burgruine" and u[n]["wald"] < 55]

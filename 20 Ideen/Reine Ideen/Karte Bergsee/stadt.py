@@ -45,7 +45,7 @@ VIERTEL = [
     ("Westviertel", "werk", 0, [(16350, 43000)], "hinter den Gleisen, reines Gewerbegebiet ohne Wohnungen: Industrie, Güterbahnhof, locker verteilte Märkte in heutiger Bauweise"),
     ("Westhang", "rand", .35, [(15500, 42500)], "Wald, Wiesen und Obst am Hang, vier Höfe, einzelne Landhäuser, Burgruine und Hangkapelle"),
     ("Südrand", "rand", .4, [(17500, 44600), (18800, 45000), (16700, 44600)], "Felder, drei Höfe und alte Bauernhäuser, Auwald am Fluss, Klärwerk in der Flur"),
-    ("Ostrand", "rand", .31, [(21700, 43400), (22300, 42000), (21100, 40800)], "Felder, Weiden und Wald, sieben Höfe und alte Bauernhäuser, Hauptfriedhof, römischer Gutshof, Badestrand"),
+    ("Ostrand", "rand", .31, [(21700, 43400), (22300, 42000), (21100, 40800)], "Wald vom Hang bis ans Wasser, am anderen Ufer Felder, Weiden, sieben Höfe und alte Bauernhäuser; Hauptfriedhof, römischer Gutshof, Badestrand"),
 ]
 FARBE = dict(alt="#d9986a", belle="#e9b7ae", bahn="#dfa9b8", villa="#d5dca8", beaux="#e6cf9a", barock="#ecd98c", wohn="#dcc4b0", barock2="#cfd9a0", werk="#c3bcc6", neogotik="#cdb7d3", rand="#e3e6c8")
 GRENZE_EW = 55000      # Ziel sind rund 50.000, auch 55.000 sind in Ordnung (Simon, 01.01.2027, 22:53: „55.000 sind auch okay“)

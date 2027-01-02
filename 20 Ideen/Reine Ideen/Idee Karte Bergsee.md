@@ -86,6 +86,8 @@ Zwei kleine Änderungen: die Häuserfassade des Stadions soll direkt an der Stra
 
 „Passt. Die Arena sollen an den anderen 3 Seiten auch Häuser umgeben. Von der Straße soll nur die Eingangshalle mit der LED Fassade sichtbar sein. Der Rest soll von Häusern „versteckt“ sein. Sonst passt alles. Als Nächstes würde ich in den Randvierteln Wälder und Felder sowie Höfe setzen. Vor allem um die historischen Gebäude in den Randviertel sollen Wälder. Um die Burgruine zur Hälfte Wald, zur Hälfte Wiese. Um das Klärwerk Flur, und um die Kirchen und Ruinen Wiesen oder Wald, das darfst du entscheiden wo du was wie machst. Das Kraftwerk bauen wir in einem weiteren Thread aus“ (Simon, 02.01.2027, 10:43)
 
+„Am Ostrand machen wir den Wald bis zum Fluss und die Höfe auf die andere Seite. Im Westrand machen wir noch bisschen mehr Wald.  Der Rest passt“ (Simon, 02.01.2027, 11:15)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -99,8 +101,8 @@ Zwei kleine Änderungen: die Häuserfassade des Stadions soll direkt an der Stra
 | Berge im Norden | Gipfel von rund 1.800 bis 5.000 m, der höchste gut 8 km vom Blattrand und knapp 9 km vom See |
 | Hügel im Süden | meist 850 bis 1.300 m, dazwischen das flache Tal |
 | Einzelne Hügel im Tal | 9 Stück, 75 bis 230 m über dem Talboden |
-| Felder und Weiden | 87 km² Acker, 143 km² Weide für Kühe, Schafe und Ziegen, 71 km² Mähwiesen, siehe [[Karte Bergsee Landnutzung.svg]] |
-| Wald | 1.085 km², noch ohne Baumarten |
+| Felder und Weiden | 86 km² Acker, 143 km² Weide für Kühe, Schafe und Ziegen, 70 km² Mähwiesen, siehe [[Karte Bergsee Landnutzung.svg]] |
+| Wald | 1.086 km², noch ohne Baumarten |
 | Verkehr | Autobahn 14,9 km, Uferstraße 15,4 km, Bergstraße 28,7 km, vier Gleise 15,4 km, zwei Gleise 4,4 km im Tunnel, zwei Fähren, siehe [[Verkehr Karte Bergsee]] |
 | Landstraßen und Wege | 12 Landstraßen mit 227 km, 20 Hofzufahrten, 1.364 km Feldwege, siehe [[Straßenregister Karte Bergsee]] |
 | Höfe | 20 außerhalb der Orte, je 1.058 bis 1.895 ha, siehe [[Höfe Karte Bergsee]] |
