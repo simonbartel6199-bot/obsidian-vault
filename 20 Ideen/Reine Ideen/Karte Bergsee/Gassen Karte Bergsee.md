@@ -31,14 +31,14 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 
 ## Wie viele Menschen passen in die Stadt?
 
-**Ergebnis:** Mit den niedrigeren Häusern passen rund **49.900** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben, und die Stadt liegt unter Simons 50.000. In Altstadt, Klosterviertel, Barockviertel und Südviertel sind die gezeichneten Häuser gezählt, sonst ist geschätzt.
+**Ergebnis:** Mit den niedrigeren Häusern passen rund **50.200** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben. Ziel sind rund 50.000, auch 55.000 sind für Simon okay. In Altstadt, Klosterviertel, Barockviertel, Südviertel und Theaterviertel sind die gezeichneten Häuser gezählt, sonst ist geschätzt.
 
 | Viertel | Einwohner | vorher Platz für | Geschosse im Mittel | Wohnanteil |
 |---|---|---|---|---|
 | **Altstadt** | 11.500 | 11.900 | 2,5 und 2,8, am Klosterboulevard 5 | 60 % |
 | **Hafenviertel** | 3.300 | 3.700 | 3,7 | 45 % |
 | **Bahnhofsviertel** | 8.300 | 9.600 | 3,8 | 45 % |
-| **Theaterviertel** | 5.100 | 5.800 | 3,7 | 50 % |
+| **Theaterviertel** | 5.400 | 5.800 | 3,5 | 50 % |
 | **Barockviertel** | 6.000 | 7.000 | 3 | 60 % |
 | **Südviertel** | 4.600 | 5.000 | 3,3 | 70 % |
 | **Klosterviertel** | 2.500 | 2.900 | 2,2 | 70 % |
@@ -47,7 +47,7 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 | **Ostviertel** | 4.000 | 4.400 | 2,5 und 2 | 80 %, außen 3 je Haus |
 | **Westviertel** | 0 | 0 | 1,6 | keine Wohnungen |
 | **Westhang, Südrand, Ostrand** | 1.300 | 1.300 | | noch nicht gezeichnet |
-| **zusammen** | **49.900** | **54.900** | | |
+| **zusammen** | **50.200** | **54.900** | | |
 
 Welche Geschosszahl für welchen Baustil üblich wäre, steht in [[Baustile Karte Bergsee]].
 
@@ -155,7 +155,16 @@ Platz ist für rund 1.220 große Häuser mit im Mittel 3,8 Geschossen und 92 ha 
 - **Arenaweg (N 223):** führt am römischen Amphitheater vorbei.
 - **Theaterkirchstraße (N 227):** zur Theaterkirche und weiter nach Süden.
 
-Rund 690 große Häuser mit 51 ha Nutzfläche. Neben dem Bahnhofsviertel ist hier der zweite gute Ort für Büros.
+„Ja“ (Simon, 02.01.2027, 08:32) zu Claudes Vorschlag, als Nächstes das Theaterviertel in Beaux-Arts zu zeichnen.
+
+### Häuser im Theaterviertel *(Entwurf)*
+| Stil | Häuser | Wo |
+|---|---|---|
+| **Beaux-Arts-Häuser** | 730 | in geraden Reihen an allen Straßen, 16 bis 22 m breit |
+| **Beaux-Arts-Palais mit Säulen** | 65 | vor allem nahe Oper, Museum, Schauspielhaus, Bibliothek und Amphitheater, einzelne an breiten Straßen, 25 bis 33 m breit |
+| **Beaux-Arts-Eckhäuser mit Kuppel** | 42 | an Ecken breiter Straßen |
+
+Im Mittel haben sie 3,5 Geschosse, zusammen sind es 54 ha Nutzfläche. Zum Bach hin liegen Gärten. Maße und Mischung sind Vorschläge von Claude. Neben dem Bahnhofsviertel ist hier der zweite gute Ort für Büros.
 
 ## Barockviertel
 

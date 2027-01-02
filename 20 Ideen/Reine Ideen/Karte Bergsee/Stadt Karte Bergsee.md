@@ -117,7 +117,7 @@ Welches Viertel welchen Baustil und wie viele Geschosse hat, steht in [[Baustile
 | **Hafenviertel** | 62 ha | 3.300 | Belle Époque: helle Häuser mit Mansarddach und Balkonen, Kaufhäuser und Cafés am Fähranleger und am Stadion |
 | **Kurviertel** | 91 ha | 1.400 | Villen und Häuser im antiken Historismus, Kurhaus, Kurparks, römisches Bad, Wellnessbad, am Westrand der Campingplatz |
 | **Bahnhofsviertel** | 124 ha | 8.300 | Gründerzeit: Stuckfassaden mit Läden im Erdgeschoss, Passagen, Büros, an der Grenze zum Kurviertel das Kurhotel |
-| **Theaterviertel** | 79 ha | 5.100 | Beaux-Arts: Theater, Museen, römisches Amphitheater, Häuser aus hellem Stein |
+| **Theaterviertel** | 79 ha | 5.400 | Beaux-Arts: Theater, Museen, römisches Amphitheater, Häuser aus hellem Stein |
 | **Barockviertel** | 108 ha | 6.000 | barocke Stadterweiterung vor der Altstadt: Ämter, Bürgerhäuser, Stadtpark |
 | **Südviertel** | 52 ha | 4.600 | Art déco: Häuser um Höfe, Art-déco-Hotel, Jugendstilbad, dazu die ältere Markthalle |
 | **Klosterviertel** | 143 ha | 2.500 | romanische Steinhäuser dicht am Kloster, weiter außen Rundbogenstil; Klosterkirche, Klostergarten und Klosterpark mit römischer Tempelruine |
@@ -127,9 +127,9 @@ Welches Viertel welchen Baustil und wie viele Geschosse hat, steht in [[Baustile
 | **Westhang** | 282 ha | 400 | lose bebaut, Landhäuser und Obstwiesen am Hang |
 | **Südrand** | 166 ha | 200 | lose bebaut, Felder und Höfe |
 | **Ostrand** | 492 ha | 700 | lose bebaut, Felder und Höfe, Hauptfriedhof, Badestrand |
-| **zusammen** | 2.297 ha | **49.900** | |
+| **zusammen** | 2.297 ha | **50.200** | |
 
-Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe liegt unter Simons Grenze von 50.000. Etwa so viele Menschen passen mit den niedrigeren Häusern auch in die gezeichneten Blöcke, siehe [[Gassen Karte Bergsee]]. Alle Namen sind Arbeitsnamen.
+Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe liegt nah an den rund 50.000, die Simon als Ziel genannt hat. Später schrieb er: „55.000 sind auch okay.“ Etwa so viele Menschen passen mit den niedrigeren Häusern auch in die gezeichneten Blöcke, siehe [[Gassen Karte Bergsee]]. Alle Namen sind Arbeitsnamen.
 
 ## Ändern
 Eckpunkte, Viertel und Dichten stehen oben in `stadt.py`. Danach `python3 karte.py` ausführen.

@@ -2399,7 +2399,7 @@
   }
  },
  "stadt": {
-  "einwohner": 49900,
+  "einwohner": 50200,
   "viertel": {
    "Altstadt": {
     "ha": 199.0,
@@ -2419,7 +2419,7 @@
    },
    "Theaterviertel": {
     "ha": 79.0,
-    "einwohner": 5100
+    "einwohner": 5400
    },
    "Barockviertel": {
     "ha": 108.0,
@@ -2621,7 +2621,7 @@
   },
   "klosterpark_ha": 43.6,
   "klostergarten_ha": 2.9,
-  "baeume": 14572,
+  "baeume": 14794,
   "gassen": {
    "Altstadt": {
     "einwohner": 11500,
@@ -2793,13 +2793,13 @@
     "tiefster_block_m": 45
    },
    "Theaterviertel": {
-    "einwohner": 5100,
+    "einwohner": 5400,
     "haeuser": {
      "Beaux-Arts": {
-      "haeuser": 690,
-      "geschosse": 3.7,
-      "nutzflaeche_ha": 50.9,
-      "platz_ew": 5100
+      "haeuser": 838,
+      "geschosse": 3.5,
+      "nutzflaeche_ha": 53.8,
+      "platz_ew": 5400
      }
     },
     "gassen": 80,
@@ -2817,7 +2817,7 @@
     ],
     "bauland_ha": 43.9,
     "gassen_ha": 14.8,
-    "ew_je_ha_block": 116,
+    "ew_je_ha_block": 123,
     "bruecken": 0,
     "bachbruecken": 2,
     "treppen": 0,
@@ -2838,7 +2838,16 @@
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 0.0,
-    "gezeichnet": {},
+    "gezeichnet": {
+     "haeuser": 838,
+     "stile": {
+      "Beaux-Arts-Haus": 731,
+      "Beaux-Arts-Palais mit Säulen": 65,
+      "Beaux-Arts-Eckhaus mit Kuppel": 42
+     },
+     "geschosse": 3.49,
+     "grundflaeche_ha": 20.7
+    },
     "tiefster_block_m": 44
    },
    "Barockviertel": {
@@ -3217,11 +3226,11 @@
   },
   "bau": {
    "bedarf": {
-    "jahrgang": 574,
-    "grund": 2295,
-    "mittel": 3443,
-    "oben": 689,
-    "beruf": 1033
+    "jahrgang": 577,
+    "grund": 2309,
+    "mittel": 3464,
+    "oben": 693,
+    "beruf": 1039
    },
    "schulzentrum": {
     "Grundschule": 200,
@@ -4111,7 +4120,7 @@
   "flaeche": 97.0,
   "flaeche_streng": 92.9,
   "einwohner": 99.8,
-  "einwohner_streng": 99.2,
+  "einwohner_streng": 99.3,
   "laengste": 12.1,
   "viertel": {
    "Altstadt": {
@@ -4147,7 +4156,7 @@
     "laengste": 7.8,
     "anteil": 100.0,
     "streng": 100.0,
-    "ew": 5100
+    "ew": 5400
    },
    "Barockviertel": {
     "mittel": 5.4,
