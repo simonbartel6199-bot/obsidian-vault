@@ -16,7 +16,11 @@ tags: [idee]
 
 „Das Kraftwerk darf bleiben. Bitte notiere genau wie du es eingezeichnet hast. Also die Architektur und baulichen Details. Als markdown „Idee Kraftwerk“. Das sieht richtig gut aus.“ (Simon, 02.01.2027, 10:06)
 
-Simon hat Vorbilder, Aufteilung und Lage festgelegt und den gezeichneten Bau bestätigt. Die Maße und Einzelheiten hat Claude entworfen.
+„Das Kraftwerk bauen wir in einem weiteren Thread aus“ (Simon, 02.01.2027, 10:43)
+
+Auf die Frage, womit das Kraftwerk heute laufen soll, hat Simon „Flusswärme und etwas Holz“ gewählt (02.01.2027, 11:02).
+
+Simon hat Vorbilder, Aufteilung, Lage und die Art der Technik festgelegt und den gezeichneten Bau bestätigt. Die Maße und Einzelheiten hat Claude entworfen, ebenso alle Innenräume.
 
 ## Auf einen Blick
 ![[Kraftwerk Ansicht Fluss.svg]]
@@ -34,7 +38,7 @@ Das Kraftwerk gehört den Stadtwerken und steht auf der Karte Bergsee im Mühlen
 ## Lageplan
 ![[Kraftwerk Lageplan.svg]]
 
-Im Lageplan liegt der Fluss unten. Vom Wasser aus gesehen steht der Hauptbau rechts und die Büros stehen links. Alle Gebäude stehen auf einer ebenen Terrasse, die das leichte Gefälle des Geländes ausgleicht.
+Im Lageplan liegt der Fluss oben, Norden ist rechts. Vom Wasser aus gesehen steht der Hauptbau rechts und die Büros stehen links. Alle Gebäude stehen auf einer ebenen Terrasse, die das leichte Gefälle des Geländes ausgleicht.
 
 ## Hauptbau nach Battersea
 ### Kesselhaus
@@ -117,9 +121,75 @@ Auch das Kraftwerk ist dem Stil entsprechend reich verziert, so wie alle Häuser
 
 Battersea wurde erst ab 1929 gebaut und ist damit jünger als die meisten Viertel. Wie das Südviertel in Art déco ist das eine Ausnahme.
 
+## So läuft es heute
+Das Kraftwerk macht vor allem Wärme für die Stadt. Zwei große Wärmepumpen holen sie aus dem Fluss. An kalten Tagen hilft ein kleiner Kessel, der Holz aus den Wäldern der Umgebung verbrennt und nebenbei Strom erzeugt. Zwei hohe Wasserspeicher gleichen den Tag aus. Strom kommt zum größten Teil aus dem Netz. In den Fluss geht nur Flusswasser zurück, kein Abwasser.
+
+| Teil | Entwurf |
+|---|---|
+| Fernwärme im Jahr | rund 190 GWh, gut ein Drittel des Wärmebedarfs der Stadt |
+| Höchster Bedarf | rund 80 MW |
+| Flusswärmepumpen | 2 × 25 MW, zusammen rund 145 GWh im Jahr mit knapp 50 GWh Strom |
+| Holzkessel | 12 MW Feuerung: 8 MW Wärme und knapp 3 MW Strom |
+| Holz | rund 19.000 t im Jahr, etwa 900 Fahrten, im Winter rund 5 am Tag; der Bunker reicht gut drei Tage |
+| Elektrokessel | 2 × 12 MW, nur für die kältesten Tage und als Reserve |
+| Wärmespeicher | 2 Behälter, 15 m Durchmesser und 25 m hoch, zusammen rund 7.800 m³ |
+| Flusswasser | 3,2 m³ je Sekunde, wird um 2,5 Grad abgekühlt |
+| Wirkung auf den Fluss | im Januar rund 0,4 Grad kühler, bei Niedrigwasser 0,8 Grad |
+| Schutz der Fische | Feinrechen, das Wasser strömt dort mit weniger als 0,1 m je Sekunde |
+
+**Woran sich die Zahlen orientieren:**
+- **Wärmepumpen:** Die Anlage in [Esbjerg](https://dbdh.org/seawater-heat-pump-first-operational-experience-from-a-megaproject-in-esbjerg-dk) hat zwei Maschinen dieser Bauart mit CO₂ als Kältemittel, jede gut doppelt so stark.
+- **Wärmebedarf:** je Kopf wie in [Rosenheim](https://www.zfk.de/energie/waermewende/kleiner-bach-grosse-waermemengen). Dass gut ein Drittel der Stadt an der Fernwärme hängt, ist angenommen.
+- **Fluss:** Die Karte nennt keine Wassermenge. Angenommen sind 38 m³ je Sekunde im Mittel, im Jahresgang wie die [Aare bei Thun](https://www.hydrodaten.admin.ch/de/seen-und-fluesse/stationen-und-daten/2030), die auch aus einem See kommt. In der Schweiz darf man einen Forellenfluss um höchstens 1,5 Grad verändern (Faktenblatt der Eawag zur Wärmenutzung, 2022).
+- **Holz:** Menge je Gigawattstunde und Ladung je Lastwagen wie im Kraftwerk [Aubrugg](https://www.hhkw-aubrugg.ch/pages/auslegungsdaten) bei Zürich.
+
+### Die vier Schornsteine
+| Schornstein | Heute |
+|---|---|
+| Südwest, am Fluss | Aussichtsaufzug mit Glaskabine, wie in [Battersea](https://batterseapowerstation.co.uk). Ausgefahren steht sie gut 4 m über dem Rand, sonst ist sie unsichtbar |
+| Nordwest, am Fluss | Abluft und Notlüftung für das CO₂ der Wärmepumpen |
+| Nordost, zur Stadt | Holzkessel, der einzige, der noch raucht |
+| Südost, zur Stadt | Notstrom, außerdem ein Nistkasten für Falken |
+
+## Innenräume
+In der 3D-Ansicht kann man jedes Geschoss einzeln öffnen: [Kraftwerk in 3D](https://claude.ai/artifact/VKTY6L1bLPe4zsp2rvTtSB) (privat, nur mit Simons Konto).
+
+### Erdgeschoss
+![[Kraftwerk Grundriss Erdgeschoss.svg]]
+
+- **Maschinenhalle am Fluss:** in den beiden Flügeln je eine Wärmepumpe. In der Mitte stehen als Denkmäler eine Dampfmaschine aus der Zeit um 1900 mit einem Schwungrad von 6,8 m und eine Turbine von 1931. Darüber fährt ein Laufkran.
+- **Foyer:** Haupteingang am Uferweg, mit Empfang und Modell des Kraftwerks. Eine Glaswand trennt es von der Halle.
+- **Kesselhaus:** zwei Wärmespeicher, ein erhaltener alter Kessel, der Holzkessel mit Filter und der Holzbunker mit Greifer. Die Lastwagen kippen durch zwei Tore in der Nordwand ab.
+- **Halle zur Stadt:** Notstrom, Werkstatt und Lager, die fünf Pumpen der Fernwärme, Dampfturbine und Elektrokessel.
+- **Nebenräume:** Umkleiden, Erste Hilfe, Eingang für die Belegschaft, Schaltraum, Niederspannung und Batterien.
+- **Büros:** Kundenhalle mit offenem Dachstuhl, Beratung, Kantine mit Küche und Büros an einem Mittelgang.
+- **Umspannwerk:** Schaltanlage für 110 kV, 20 kV, Schutz und Steuerung.
+
+### Erster Stock, 4,90 m
+![[Kraftwerk Grundriss Erster Stock.svg]]
+
+Ausstellung, Galerie der Maschinenhalle, Glasgang und Büros liegen auf einer Höhe. Man kommt also von der Ausstellung trockenen Fußes bis in die Büros. Ein Steg führt durch das Kesselhaus zum Aussichtsaufzug. Über den Nebenräumen liegen Pausenraum, Schulung, Meisterbüro, Wasserlabor, Planung und Ruheraum.
+
+### Zweiter und dritter Stock
+![[Kraftwerk Grundriss Leitwarte.svg]]
+![[Kraftwerk Grundriss Saal.svg]]
+
+Im zweiten Stock liegt die Leitwarte mit Blick in die Maschinenhalle, daneben Krisenraum und Besprechung. Im dritten Stock liegt unter dem Bogendach ein Saal mit 112 Plätzen und Bühne. Treppen liegen in beiden Türmen der Schauseite, der Aufzug im nördlichen.
+
+### Untergeschoss, 5,50 m tief
+![[Kraftwerk Grundriss Untergeschoss.svg]]
+
+Das Flusswasser kommt unter dem Uferweg herein, läuft durch Feinrechen und Siebbänder zu den Pumpen und weiter zu acht Wärmetauschern. Dahinter liegt ein eigener geschlossener Kreis. So berührt das Flusswasser die Wärmepumpen nie. Weiter flussabwärts fließt es zurück.
+
+## Schnitte
+![[Kraftwerk Schnitt quer.svg]]
+![[Kraftwerk Schnitt Kesselhaus.svg]]
+![[Kraftwerk Schnitt Maschinenhalle.svg]]
+
 ## Noch offen
-- **Innenräume:** Bisher steht nur das Äußere. Wo Kessel, Turbinen und Leitstand stehen, ist nicht geplant.
-- **Technik:** Womit das Kraftwerk heute heizt, ist nicht festgelegt. Mit Gas oder Wärmepumpen am Fluss bräuchte es die vier Schornsteine nicht mehr alle.
+- **Innenräume:** Aufteilung und Größen sind ein Entwurf von Claude, Simons Urteil steht aus.
+- **Nicht geprüft:** Statik, Brandschutz und Fluchtwege. Nachgerechnet ist, dass man jeden Raum zu Fuß erreicht und die Technik zusammenpasst.
+- **Fluss:** Wassermenge und Tiefe am Kai sind angenommen.
 - **Name:** kommt zum Schluss, zusammen mit den anderen Namen der Karte.
 
 ## Dateien
@@ -129,7 +199,14 @@ Alles liegt im Ordner `Kraftwerk Modell`.
 |---|---|
 | `Kraftwerk Lageplan.svg` | Blick von oben, 1 Einheit = 1 m |
 | `Kraftwerk Ansicht Fluss.svg`, `Kraftwerk Ansicht Stadt.svg` | die beiden langen Seiten, 1 Einheit = 1 m |
+| `Kraftwerk Grundriss ….svg`, `Kraftwerk Schnitt ….svg` | fünf Grundrisse und drei Schnitte, aus dem Modell geschnitten |
 | `Kraftwerk.glb` | 3D-Modell des Äußeren in Metern |
-| `kraftwerk.py` | erzeugt Pläne und Modell |
+| `Kraftwerk innen.glb` | 3D-Modell mit Innenräumen, Technik und Untergeschoss |
+| `kraftwerk.py` | erzeugt Lageplan, Ansichten und das äußere Modell |
+| `modell.py` | erzeugt das innere Modell, Grundrisse, Schnitte und die 3D-Ansicht; `--pruefen` rechnet nach |
+| `innen.py` | alle Räume, Maschinen und Kennzahlen |
+| `bauteile.py`, `plaene.py`, `pruefung.py`, `ansicht_vorlage.html` | Werkzeug dazu |
 
-Die Maße selbst stehen nur an einer Stelle, in der Funktion `ewerk()` in `grossbauten.py` im Ordner `Karte Bergsee`. Karte, 3D-Ansicht und die Pläne hier nutzen dieselben Zahlen. In der [3D-Ansicht der Karte](https://claude.ai/artifact/1BsjGgc3qt51ghUfyauzei) zeigt der Blick „E-Werk am Fluss“ das Kraftwerk an seinem Platz (privat, nur mit Simons Konto).
+Am 02.01.2027 sind Lageplan und äußeres Modell berichtigt: Sie waren spiegelverkehrt. Die Ansichten und die Karte waren richtig.
+
+Die Außenmaße stehen nur an einer Stelle, in der Funktion `ewerk()` in `grossbauten.py` im Ordner `Karte Bergsee`. Karte, 3D-Ansicht und die Pläne hier nutzen dieselben Zahlen. In der [3D-Ansicht der Karte](https://claude.ai/artifact/1BsjGgc3qt51ghUfyauzei) zeigt der Blick „E-Werk am Fluss“ das Kraftwerk an seinem Platz (privat, nur mit Simons Konto).

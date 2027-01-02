@@ -1,7 +1,7 @@
 """Idee Kraftwerk: Lageplan, zwei Ansichten und 3D-Modell aus den Maßen in grossbauten.py (Karte Bergsee).
 
 Die Maße stehen nur einmal, in der Funktion ewerk(). Aufruf: python3 kraftwerk.py
-1 Einheit = 1 m. Im Lageplan liegt der Fluss unten, links ist Süden. Alles ist Entwurf.
+1 Einheit = 1 m. Im Lageplan liegt der Fluss oben, links ist Süden, der Blick geht von oben auf die Stadtseite unten. Alles ist Entwurf.
 """
 import json, struct, sys
 from pathlib import Path
@@ -31,10 +31,10 @@ def pfad(p): return "M" + "L".join(f"{round(float(x), 2)},{round(float(y), 2)}" 
 
 
 def lageplan(bau):
-    o = ['<!-- Grund und Fluss --><path d="M-112,-72H112V86H-112Z" fill="#eef0e6"/><path d="M-112,62H112V86H-112Z" fill="#8db9d6"/>', f'<!-- Grundstück 200 x 120 m --><path d="M{-L / 2},{-B / 2}h{L}v{B}h{-L}Z" fill="#d9d4c6" stroke="#7a6a4c" stroke-width=".5"/>', '<!-- Uferweg auf dem Kai, 7 m breit --><path d="M-98,55.5H98" stroke="#f1e6c8" stroke-width="7"/>', '<!-- 20 Stellplätze --><path fill="#fff" stroke="#8a8f94" stroke-width=".15" d="' + "".join(f"M{35 + 2.7 * i - 1.2:.1f},-13h2.4v5h-2.4Z" for i in range(20)) + '"/>', '<!-- Bauten von oben --><g stroke="#2a2622" stroke-width=".12" stroke-linejoin="round">']
-    o += [f'<path fill="{f}" d="{pfad(np.c_[p[:, 0], -p[:, 1]])}"/>' for _, p, f in flaechen(bau, np.array((0, 0, 1.)))] + ["</g>"]
-    o += [text(-37, -6, "Kesselhaus", 4), text(-71, 22, "Turbinenhalle am Fluss", 3), text(-37, -34, "Turbinenhalle zur Stadt", 3), text(-37, -50, "Nebenräume", 2.6), text(-37, 41, "Schauseite", 3), text(57, 27, "Halle der Büros", 2.8, d=-90), text(41, 20, "Zinnenbau", 2.8, d=-90), text(73, 20, "Walmdachbau", 2.8, d=-90), text(22, 8, "Glasgang", 2.6), text(62, -29, "Umspannwerk", 3), text(62, -42.5, "Umspanner", 2.6), text(-79, 60.5, "Kran", 2.6), text(40, 56.5, "Uferweg auf dem Kai", 3), text(0, 78, "Fluss", 5), text(-96, -64, "Kraftwerk, Lageplan (Entwurf)", 4.5, "start"), mass(-83, 9, -56.5, "92 m"), mass(33.5, 80.5, 50, "47 m"), '<!-- Norden --><path d="M92,-65h12l-3,-1.8m3,1.8l-3,1.8" stroke="#22262b" stroke-width=".5" fill="none"/>' + text(98, -67.5, "etwa Norden", 2.6), '<!-- Maßstab --><path d="M80,82h20M80,81v2M100,81v2" stroke="#22262b" stroke-width=".4"/>' + text(90, 80.5, "20 m", 2.8)]
-    svg("Kraftwerk Lageplan", -112, -72, 224, 158, o)
+    o = ['<!-- Grund und Fluss --><path d="M-112,-86H112V72H-112Z" fill="#eef0e6"/><path d="M-112,-86H112V-62H-112Z" fill="#8db9d6"/>', f'<!-- Grundstück 200 x 120 m --><path d="M{-L / 2},{-B / 2}h{L}v{B}h{-L}Z" fill="#d9d4c6" stroke="#7a6a4c" stroke-width=".5"/>', '<!-- Uferweg auf dem Kai, 7 m breit --><path d="M-98,-55.5H98" stroke="#f1e6c8" stroke-width="7"/>', '<!-- 20 Stellplätze --><path fill="#fff" stroke="#8a8f94" stroke-width=".15" d="' + "".join(f"M{35 + 2.7 * i - 1.2:.1f},8h2.4v5h-2.4Z" for i in range(20)) + '"/>', '<!-- Bauten von oben --><g stroke="#2a2622" stroke-width=".12" stroke-linejoin="round">']
+    o += [f'<path fill="{f}" d="{pfad(np.c_[p[:, 0], p[:, 1]])}"/>' for _, p, f in flaechen(bau, np.array((0, 0, 1.)))] + ["</g>"]
+    o += [text(-37, 7.2, "Kesselhaus", 4), text(-71, -20.8, "Turbinenhalle am Fluss", 3), text(-37, 35.2, "Turbinenhalle zur Stadt", 3), text(-37, 51.2, "Nebenräume", 2.6), text(-37, -39.8, "Schauseite", 3), text(57, -25.8, "Halle der Büros", 2.8, d=-90), text(41, -18.8, "Zinnenbau", 2.8, d=-90), text(73, -18.8, "Walmdachbau", 2.8, d=-90), text(22, -6.8, "Glasgang", 2.6), text(62, 30.2, "Umspannwerk", 3), text(62, 43.7, "Umspanner", 2.6), text(-79, -59.3, "Kran", 2.6), text(40, -55.3, "Uferweg auf dem Kai", 3), text(0, -76.8, "Fluss", 5), text(-96, 65.2, "Kraftwerk, Lageplan (Entwurf)", 4.5, "start"), mass(-83, 9, 56.5, "92 m"), mass(33.5, 80.5, -50, "47 m"), '<!-- Norden --><path d="M92,65h12l-3,-1.8m3,1.8l-3,1.8" stroke="#22262b" stroke-width=".5" fill="none"/>' + text(98, 68.7, "etwa Norden", 2.6), '<!-- Maßstab --><path d="M80,-79h20M80,-80v2M100,-80v2" stroke="#22262b" stroke-width=".4"/>' + text(90, -79.3, "20 m", 2.8)]
+    svg("Kraftwerk Lageplan", -112, -86, 224, 158, o)
 
 
 def ansicht(bau, name, titel, j, marken, fluss):
@@ -48,7 +48,7 @@ def modell(d):
     """glTF mit einem Material je Farbe, y nach oben."""
     j = dict(asset=dict(version="2.0", generator="kraftwerk.py"), scene=0, scenes=[dict(nodes=[])], nodes=[], meshes=[], materials=[], accessors=[], bufferViews=[], buffers=[]); roh = b""
     for i, (f, t) in enumerate(d.items()):
-        n = np.cross(t[:, 1] - t[:, 0], t[:, 2] - t[:, 0]); n = n / (np.linalg.norm(n, axis=1)[:, None] + 1e-12); dreh = lambda a: np.stack([-a[..., 0], a[..., 2], a[..., 1]], -1); P = dreh(t).reshape(-1, 3).astype("<f4"); N = dreh(np.repeat(n, 3, axis=0)).astype("<f4")
+        n = np.cross(t[:, 1] - t[:, 0], t[:, 2] - t[:, 0]); n = n / (np.linalg.norm(n, axis=1)[:, None] + 1e-12); dreh = lambda a: np.stack([a[..., 0], a[..., 2], a[..., 1]], -1); P = dreh(t[:, ::-1]).reshape(-1, 3).astype("<f4"); N = dreh(np.repeat(n, 3, axis=0)).astype("<f4")
         for a in (P, N): j["bufferViews"].append(dict(buffer=0, byteOffset=len(roh), byteLength=a.nbytes, target=34962)); j["accessors"].append(dict(bufferView=len(j["bufferViews"]) - 1, componentType=5126, count=len(a), type="VEC3", min=a.min(0).tolist(), max=a.max(0).tolist())); roh += a.tobytes()
         j["materials"].append(dict(name=f, doubleSided=True, pbrMetallicRoughness=dict(baseColorFactor=[round((int(f[k:k + 2], 16) / 255) ** 2.2, 4) for k in (1, 3, 5)] + [1], metallicFactor=0, roughnessFactor=.85))); j["meshes"].append(dict(name=f"Flächen {f}", primitives=[dict(attributes=dict(POSITION=2 * i, NORMAL=2 * i + 1), material=i)])); j["nodes"].append(dict(name=f"Flächen {f}", mesh=i)); j["scenes"][0]["nodes"].append(i)
     j["buffers"] = [dict(byteLength=len(roh))]; k = json.dumps(j, ensure_ascii=False, separators=(",", ":")).encode(); k += b" " * (-len(k) % 4); (HIER / "Kraftwerk.glb").write_bytes(struct.pack("<4sII", b"glTF", 2, 28 + len(k) + len(roh)) + struct.pack("<I4s", len(k), b"JSON") + k + struct.pack("<I4s", len(roh), b"BIN\0") + roh)
