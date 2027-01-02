@@ -98,6 +98,9 @@ LISTE = [
  (1309, "Inseldorf", "Fischerei mit Netzhaus und Räucherei", "", "C", "am Bootshafen", "2027-01-02"),
  (1310, "Inseldorf", "Bunte Häuser am Hafen und im Ostdorf", "", "E", "rund 510 Putzhäuser mit flachen Ziegeldächern", "2027-01-02"),
  (1311, "Inseldorf", "Villen und Pensionen im Seebad", "", "E", "rund 220 Häuser der Belle Époque, auch auf der Höhe", "2027-01-02"),
+ (2405, "Inseldorf", "Feuerwehr und Bauhof der Insel", "", "C", "eigene Freiwillige Feuerwehr, 25 m über dem See"),
+ (2408, "Inseldorf", "Wasserwerk der Insel", "", "C", "41 m über dem See"),
+ (2409, "Inseldorf", "Pumpwerk der Insel", "", "C", "2 m über dem See"),
 ]
 # Nicht vorgeschlagen: Kennung, Grund, Name, Platz, Ort
 RAUS = [
@@ -129,11 +132,8 @@ RAUS = [
  (2402, "Gewerbe", "Dorfladen und Post der Insel", "", "Inseldorf"),
  (2403, "Gewerbe", "Die vier Höfe der Insel", "", "Inseldorf"),
  (2404, "Reine Nutzbauten", "Arzt und Apotheke der Insel", "", "Inseldorf"),
- (2405, "Reine Nutzbauten", "Feuerwehr und Bauhof der Insel", "", "Inseldorf"),
  (2406, "Reine Nutzbauten", "Mehrzweckhalle und Sportplatz der Insel", "", "Inseldorf"),
  (2407, "Reine Nutzbauten", "Friedhof der Insel", "", "Inseldorf"),
- (2408, "Reine Nutzbauten", "Wasserwerk der Insel", "", "Inseldorf"),
- (2409, "Reine Nutzbauten", "Pumpwerk der Insel", "", "Inseldorf"),
 ]
 STUFEN = dict(A="volle Beschreibung", B="knappere Beschreibung", C="Stichpunkte", E="Ensemble, also viele ähnliche Häuser als ein Eintrag", G="bekommt ein eigenes Buch")
 SEITE = "https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg"
