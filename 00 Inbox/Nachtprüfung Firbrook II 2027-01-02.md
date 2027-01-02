@@ -4,28 +4,35 @@ dokumentart: arbeit
 abarbeiten: true
 tags: [bericht, nachtpruefung]
 ---
-# Nachtprüfung Firbrook II 2027-01-01
+# Nachtprüfung Firbrook II 2027-01-02
 
-*Ganzer Kanon der Welt Firbrook II, automatisch in der Nacht geprüft. 2 Befunde offen, **2 neu**, 5 seit der letzten Nacht erledigt; 56 weitere sind durch das Ausnahmenregister gedeckt. Geändert wird nichts – Korrekturen nur nach deinem OK.*
+*Ganzer Kanon der Welt Firbrook II, automatisch in der Nacht geprüft. 2 Befunde offen, **0 neu**, 0 seit der letzten Nacht erledigt; 56 weitere sind durch das Ausnahmenregister gedeckt. Geändert wird nichts – Korrekturen nur nach deinem OK.*
 
 *Erledigte Punkte abhaken. Sind alle abgehakt, verschwindet der Bericht von selbst; bleibt etwas offen, kommt es in den nächsten Bericht.*
 
 ## Inhaltlich (Claude)
 
-Keine inhaltlichen Widersprüche in den gelesenen Dokumenten.
+- [ ] **Widerspruch** · [[Bauwerksbuch_Kathedrale II#Nutzung heute]] (Z. 515, 571) ↔ [[Buch_der_Menschen_Firbrook II]] (Z. 32), [[Stadtbuch II]] (Z. 361): Das Bauwerksbuch hält den Dom „immer offen, Tag und Nacht“, ebenso [[Themenband_Sehenswuerdigkeiten_und_Tourismus II]] (Z. 83, 88) und [[Themenband_Weihnachten_und_Advent II]] (Z. 408); im Buch der Menschen und im Stadtbuch schließt der Küster Gerald Ashworth um sechs auf und um acht ab – nach der Kanon-Reihenfolge gilt das Bauwerksbuch, dann brauchen die beiden Sätze über den Küster eine andere Fassung (auch [[Oertliches_Netz_Neustadt II]], Z. 108).
+- [ ] **Widerspruch** · [[Bauwerksbuch_Kathedrale II#Dächer und Türme]] (Z. 324) ↔ dieselbe Glockentabelle (Z. 330–341): „16 Glocken“, in den Westtürmen „je vier“; die Tabelle führt 8 im Mittelturm, 4 im Nordturm und 5 im Südturm (Huwglocke, Totenglocke, zwei Messglocken, Iantumaraglocke), zusammen 17. Dieselben fünf nennt [[Gebaeudefuehrer II]] (Z. 425) – entweder 17 Glocken (dann auch Themenbände Weihnachten und Kirchen, Terminregister, Terminkalender) oder eine Glocke im Südturm weniger.
+- [ ] **Widerspruch** · [[Bauwerksbuch_Kathedrale II#Außenanlagen]] (Z. 493) ↔ [[Bauwerksbuch_Kathedrale II#Nutzung heute]] (Z. 515, 571): Der Garten ist einmal „tagsüber offen“, einmal Tag und Nacht; davon hängt auch die Gartenpforte ab – [[Themenband_Sehenswuerdigkeiten_und_Tourismus II]] (Z. 83) sagt ebenfalls Tag und Nacht.
+- [ ] **Rückfrage** · [[Bauwerksbuch_Kathedrale II#Innenraum als Rundgang]] (Z. 415, 391) ↔ [[Gebaeudefuehrer II]] (Z. 501, 469): Die Gloria sitzt im Osten und färbt den Chor „am Nachmittag“ golden; das verborgene Fenster über der Hauptrose sitzt im Westen und lässt den Stern „morgens“ aufleuchten. Die Sonne steht morgens im Osten und nachmittags im Westen – Tageszeiten tauschen?
+- [ ] **Rückfrage** · [[Bauwerksbuch_Kathedrale II#Dächer und Türme]] (Läuteordnung) ↔ [[Themenband_Kirchen_und_Glaube II]] (Z. 291): Das Angelus läutet laut Bauwerksbuch und Terminregister (Z. 25) werktags um 7, 12 und 18 Uhr, im Themenband auch am Sonntag um sieben – täglich oder nur werktags?
+- [ ] **Rückfrage** · [[Bauwerksbuch_Kathedrale II#Innenraum als Rundgang]] (Z. 404) ↔ [[Bauwerksbuch_Kathedrale II#Grundriss mit Koordinaten]]: „Über den Eingängen der Seitenkapellen“ liegen Maßwerkgalerien, der Grundriss kennt am Langhaus keine Seitenkapellen, nur Flügelaltäre an den Außenwänden – gibt es sie?
+- [ ] **Rückfrage** · [[Bauwerksbuch_Kathedrale II#Ausstattung]] (Z. 464 ↔ 465): Die Liegefigur zeigt Rhiannon „mit 67 Jahren“, die Inschrift lässt sie „in ihrem 67. Lebensjahr“ sterben, also mit 66. [[Geschichtsbuch II]] (Z. 541: 1420 siebzehn Jahre alt) lässt beides zu – 66 oder 67?
+- [ ] **Rückfrage** · [[Bauwerksbuch_Kathedrale II#Krypta und Sakristei]] (Z. 274) ↔ Grablege (Z. 423): Die Koordinaten nennen acht Stellen für Wandnischen (vier je Seite), der Text 33 Nischen – liegen je Stelle mehrere übereinander?
+- [ ] **Fehler** · [[Bauwerksbuch_Kathedrale II#Innenraum als Rundgang]] (Z. 411): „Es von Céleste zeigt die Aufnahme des Nikolaus“ – gemeint ist wohl „Das Fresko von Céleste zeigt …“.
 
-Gelesen: alle Änderungen seit dem 31.12.2026 (Ausnahmenregister, Fuhrparkdokument Privatfahrzeuge, Kurzprofile Umfeld Levi Keogh und Élianne Beauchamp, Viertelband Fischerwiek, Vollprofil Élianne Beauchamp, Running Gags 29) mit ihren Gegenstellen in Buch der Menschen, Hausbuch Netzgasse 31, Wohnungsbuch Ghislainestraße 23 und Vollprofil Levi Keogh. Herstellerangaben: kein Modell offen.
-
-Zu den beiden Skriptbefunden unten: Am Namensregister weicht nur die Datumsangabe ab („Stand 31.12.2026“ gegen „Stand 01.01.2027“), alle Zahlen stimmen. Die Abweichung im Werkzeugtest folgt daraus; mit neu geschriebenem Register ist er gleich. Es ist ein Befund für `namen.py stand`, nicht für den Kanon.
+Gelesen: seit der letzten Nacht keine Änderungen an der Welt, daher der Band der Rotation ganz: Bauwerksbuch Kathedrale, gegengeprüft mit Gebäudeführer ST-07, Geschichtsbuch, Stadtbuch, Buch der Menschen, Terminregister und den Themenbänden Kirchen, Weihnachten und Sehenswürdigkeiten.
 
 ## Neu seit der letzten Nacht
 
-### Fehler (1)
+Nichts Neues aus den Prüfskripten.
+
+## Noch offen aus früheren Berichten
+
+### Aus dem Bericht vom 2027-01-01
 
 - [ ] Namensregister nicht auf dem Stand der Namensdatenbank: Namensregister nicht auf dem Stand der Namensdatenbank (2 Zeilen abweichend; von Hand geändert oder `alle_notizen.sh` nicht gelaufen; `python3 namen.py schreiben` schreibt es neu) %%fp:e4279d202c37%%
-
-### Hinweis (1)
-
 - [ ] Werkzeugtests: Ergebnis weicht vom erwarteten ab: testfall_datenbank: ABWEICHUNG (python3 tests/tests.py testfall_datenbank zeigt die Zeilen) %%fp:00ce982a0f94%%
 
 ## Gesamtstand
@@ -120,16 +127,6 @@ So viele Stellen wurden angesehen. Steht dort 0, wurde nichts geprüft; das hei�
 | Firbrook II | Quelle der Stichwortnotiz gibt es nicht | 3920 |
 | Firbrook II | Zahl der Stichwortnotiz steht in keiner Quelle | 703 |
 | Firbrook II | Wohnort und Hausbuch passen nicht zusammen | 6 |
-| Firbrook II | Fuhrpark: Angabe weicht von der Herstellerangabe ab | 288 |
-| Firbrook II | Fuhrpark: Angabe noch ohne recherchierte Herstellerangabe | 246 |
+| Firbrook II | Fuhrpark: Angabe weicht von der Herstellerangabe ab | 345 |
+| Firbrook II | Fuhrpark: Angabe noch ohne recherchierte Herstellerangabe | 182 |
 
-## Seit der letzten Nacht geändert
-
-- 10 Welten/Firbrook II/Bände/Ausnahmenregister II.md (+2 / −0)
-- 10 Welten/Firbrook II/Bände/Fuhrparkdokument_Privatfahrzeuge II.md (+2 / −2)
-- 10 Welten/Firbrook II/Bände/Kurzprofile_Umfeld_Levi_Keogh II.md (+2 / −2)
-- 10 Welten/Firbrook II/Bände/Kurzprofile_Umfeld_Élianne_Beauchamp II.md (+1 / −0)
-- 10 Welten/Firbrook II/Bände/Viertelband_Fischerwiek II.md (+1 / −1)
-- 10 Welten/Firbrook II/Bände/Vollprofil_Élianne_Beauchamp II.md (+1 / −1)
-- 10 Welten/Firbrook II/Erzählgrundlagen/Running_Gags_Firbrook II.md (+6 / −0)
-- 10 Welten/Firbrook II/Kanonchronik Firbrook II.md (+6 / −0)
