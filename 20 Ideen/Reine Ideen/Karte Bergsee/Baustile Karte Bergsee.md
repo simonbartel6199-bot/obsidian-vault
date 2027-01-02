@@ -140,6 +140,14 @@ Gezeichnet sind rund 320 Häuser, zwei bis drei Geschosse hoch, alle frei in Gä
 - **Antike Villen mit Innenhof:** um einen offenen Hof mit Säulen und Wasserbecken gebaut, wie das Pompejanum.
 - **Am Ufer:** kleinere Häuser, unten mit offenen Bögen für Läden, Lokale und Pensionen.
 
+## Einzelne Gebäude
+„Die Stadtwerke hab ich auch drin, weil sie in einem historischen Gebäude sitzen, das Pflegeheim wird romanisch“ (Simon, 02.01.2027)
+
+- **Pflegeheim am Klosterpark (77):** romanisch. Dieses Heim hat Simon für den Gebäudeführer ausgewählt, es steht im Klosterviertel.
+- **Stadtwerke (63):** sitzen in einem historischen Gebäude. Der Stil ist noch offen.
+
+Auf der Karte sind beide noch einfache Baukörper.
+
 ## Häuser wie in der Edinburgher Old Town
 - **Wo:** beidseits des Klosterboulevards B 6, vom Fluss bis an die Grenze zum Klosterviertel. Auch in Edinburgh führt die Hauptstraße der Old Town auf eine Abtei zu, auf [Holyrood](https://www.britannica.com/place/Edinburgh-Scotland/The-Old-Town).
 - **Was:** 70 schmale Häuser aus Stein mit Schieferdach, 6,6 bis 8,8 m breit, 14 m tief, vier bis sechs Geschosse. Einige stehen mit dem Giebel zur Straße.
