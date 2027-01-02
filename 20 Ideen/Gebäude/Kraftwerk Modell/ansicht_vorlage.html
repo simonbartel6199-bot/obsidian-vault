@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Kraftwerk in 3D</title>
-<meta name="claude:search" content="3D-Modell eines Kraftwerks nach Battersea, Charlottenburg und Cottbus zum Drehen und Aufschneiden: Maschinenhalle mit zwei Flusswasser-Wärmepumpen und alter Dampfmaschine, Kesselhaus mit Wärmespeichern und Holzkessel, Leitwarte, Saal, Büros, Umspannwerk, Untergeschoss mit Flusswassereinlauf.">
+<meta name="claude:search" content="3D-Modell eines reich verzierten Kraftwerks nach Battersea, Charlottenburg und Cottbus zum Drehen und Aufschneiden: Maschinenhalle mit zwei Flusswasser-Wärmepumpen und alter Dampfmaschine, Kesselhaus mit Wärmespeichern und Holzkessel, Leitwarte, Saal, Büros, Umspannwerk, Untergeschoss mit Flusswassereinlauf.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
 *{box-sizing:border-box}html,body{height:100%}
@@ -43,9 +43,13 @@ const HI={tag:himmel('#5e93c4','#b9d3e2','#e4e6dc'),nacht:himmel('#0a1226','#1d2
 // ---------- Blickpunkte: Standort, Ziel, Text, Schnitt
 const b=(p,z,text,s='ganz',h=1.2)=>({p,z,text,s,h}); // h: wie viel weiter weg die Kamera im Hochformat rückt, 0 = gar nicht
 const BL={
-'Vom Fluss':b([-95,14,-120],[-22,14,0],'Außen ist alles so geblieben, wie es auf der Karte steht. Rechts das große Werk, links der Anbau mit den Büros.','ganz',1.4),
+'Vom Fluss':b([-95,14,-120],[-22,14,0],'Rechts das große Werk, links der Anbau mit den Büros. Die Form ist wie auf der Karte, neu ist der reiche Schmuck.','ganz',1.4),
 'Aus der Luft':b([-130,95,-120],[-5,5,0],'Maschinenhalle am Fluss, dahinter das Kesselhaus mit den vier Schornsteinen und die Halle zur Stadt.'),
 'Haupteingang':b([-52,3,-62],[-36,10,-44],'Der Eingang am Uferweg. Dahinter liegen vier Geschosse: Foyer, Ausstellung, Leitwarte und Saal.'),
+'Portal':b([-43.5,3.2,-56.5],[-37,4.6,-44],'Säulenpaare, bronzene Türen mit Blitz und Zahnrad, oben zwei Figuren: links die Energie, rechts die Kraft.'),
+'Giebel am Fluss':b([-47,24,-68],[-37,23.5,-44],'Nach Charlottenburg: Schriftzug, Rosetten und obenauf ein geflügeltes Zahnrad mit Blitz. Daneben die Türme mit Balkon und Ecktürmchen.'),
+'Türme und Schornsteine':b([-112,44,-46],[-72,35,-4],'Nach Battersea: gerillte Schornsteine, gestufte Turmköpfe und senkrechte Rippen aus Backstein.'),
+'Giebel der Büros':b([43,13,-76],[57,10.5,-42],'Nach Cottbus: Spitzbogenfenster mit Maßwerk, helle Blendnischen und grün glasierte Ziegel.'),
 'Foyer':b([-29,1.7,-42],[-44,1.8,-28],'Empfang und ein Modell des Kraftwerks. Durch die Glaswand sieht man in die Maschinenhalle.'),
 'Maschinenhalle':b([7.6,11,-18],[-50,1,-23],'92 Meter lang. Vorn die nördliche Wärmepumpe, in der Mitte die alte Dampfmaschine, hinten die südliche Wärmepumpe.','ganz',0),
 'Alte Dampfmaschine':b([-27,6.6,-12.5],[-39,1.5,-22],'Eine Dampfmaschine aus der Zeit um 1900 mit Schwungrad bleibt als Denkmal stehen, daneben eine Turbine von 1931.'),
@@ -107,7 +111,7 @@ const LEUCHT={glas:['#ffc880',.6],glas_dach:['#ffd9a0',.5],glas_hell:['#ffe2b0',
 function licht(){S.background=nacht?HI.nacht:HI.tag;S.fog.color.set(nacht?0x243454:0xc6d8e2);HL.color.set(nacht?0x7088c0:0xdcebfa);HL.groundColor.set(nacht?0x2c2830:0x9a8d78);const auf=EBENE[schnitt]&&!['quer','kessel','halle'].includes(schnitt);HL.intensity=nacht?.5:auf?.78:.6;SO.color.set(nacht?0xa9bdf0:0xfff0d8);SO.intensity=nacht?.22:auf?.7:.95;
  SO.position.set(-95,125,-105);SO.target.position.set(0,5,0);Object.assign(SO.shadow.camera,{left:-112,right:112,top:92,bottom:-80,near:20,far:380});SO.shadow.camera.updateProjectionMatrix();
  for(const l of lampen)l.intensity=l.userData*(nacht?1:.38);for(const [n,[f,i]] of Object.entries(LEUCHT))if(mat[n])mat[n].emissive=new THREE.Color(f).convertSRGBToLinear().multiplyScalar(nacht?i:/leuchte|glut|schirm_gross/.test(n)?.35:0);R.shadowMap.needsUpdate=true}
-function zeigen(){const s=schnitt;if(gr.Dach)gr.Dach.visible=!['dach','eg','og','warte','ug'].includes(s);if(gr.Baeume)gr.Baeume.visible=s!=='ug';
+function zeigen(){const s=schnitt;if(gr.Dach)gr.Dach.visible=!['dach','eg','og','warte','ug'].includes(s);if(gr.Schmuckdach)gr.Schmuckdach.visible=gr.Dach.visible;if(gr.Baeume)gr.Baeume.visible=s!=='ug';
  const quer=['quer','kessel','halle'].includes(s);boden.position.y=s==='ug'?-5.96:-7.3;boden.material.color.set(s==='ug'||quer?0x5a432c:0x4a6b2c).convertSRGBToLinear();if(gr.Erde)gr.Erde.visible=quer;if(gr.Kanaldecke)gr.Kanaldecke.visible=s!=='ug';if(gr.Ausgefahren)gr.Ausgefahren.visible=wahl==='Aussichtsaufzug';R.localClippingEnabled=true;for(const n in mat){mat[n].clippingPlanes=EBENE[s]?[EBENE[s]]:[];mat[n].clipShadows=true}innenU.value=EBENE[s]?1:0;$('sn').value=s;licht();malen()}
 const schi=SCHILDER.map(q=>{const i=document.createElement('i');i.textContent=q.n;$('s').append(i);return {...q,i,v:V(q.x,q.y,q.z)}});
 function schilder(){const an=namen&&fertig,g=schnitt,w=innerWidth,h=innerHeight,belegt=[];const k=$('t').parentElement.getBoundingClientRect(),n=document.querySelector('nav').getBoundingClientRect();

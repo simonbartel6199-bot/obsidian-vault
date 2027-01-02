@@ -14,6 +14,7 @@ sys.path.insert(0, str(HIER.parent.parent / "Reine Ideen" / "Karte Bergsee"))
 import grossbauten as G
 
 KOERPER = []; _g = ["Bau"]      # alle Körper: Gruppe, Farbe, Ecken, Dreiecke
+OEFFNUNGEN = []      # Türen und Tore in den Außenwänden, damit der Bauschmuck sie frei lässt
 
 
 class gruppe:
@@ -114,9 +115,11 @@ def wand(H, achse, ort, sg, form, d, f, innen="putz", oeff=(), schicht=.1, spros
     nach = (lambda a, z, e: (ort - sg * e, a, z)) if achse == "u" else (lambda a, z, e: (a, ort - sg * e, z)); fen = []
     for w in H.fen:
         if w["achse"] == achse and w["sg"] == sg and abs(w["ort"] - ort) < toleranz and not w.get("weg") and form.contains(w["form"].centroid): w["weg"] = True; fen.append(w)
+    OEFFNUNGEN.extend(dict(achse=achse, ort=ort, sg=sg, form=o) for o in oeff)
     auf = unary_union([w["form"] for w in fen] + list(oeff)) if fen or oeff else Polygon(); rein = form.difference(auf)
     zieh(f, rein, nach, 0, d - schicht if innen else d)
-    if innen: zieh(innen, rein, nach, d - schicht, d)
+    if innen:      # an den Wandenden geht das Mauerwerk durch, sonst sähe man den Putz außen als Streifen
+        x0, y0, x1, y1 = form.bounds; k = box(x0 + .12, y0 - 1, x1 - .12, y1 + 1); zieh(innen, rein.intersection(k), nach, d - schicht, d); zieh(f, rein.difference(k), nach, d - schicht, d)
     for w in fen:
         F = w["form"].difference(unary_union(list(oeff))) if oeff else w["form"]
         if w["rand"] is not None: zieh(w["rahmen"], w["rand"].difference(unary_union([w["form"], *oeff])), nach, -.07, None)
