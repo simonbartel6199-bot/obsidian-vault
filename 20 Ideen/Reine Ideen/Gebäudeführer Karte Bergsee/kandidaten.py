@@ -26,26 +26,27 @@ LISTE = [
  (114, "Altstadt", "Brücken über den Fluss", "", "C", "die Brücken der Altstadt als ein Eintrag"),
  (201, "Hafenviertel", "Fußballstadion am Wasser", "1", "G", "31.073 Plätze, Glasfront direkt am See"),
  (202, "Hafenviertel", "Fährhaus mit Fähranleger", "", "B", "zwei Stege, Kai und Platz am See"),
- (203, "Hafenviertel", "Häuser der Belle Époque", "", "E", "helle Häuser, Mansarddächer, Balkone"),
+ (203, "Hafenviertel", "Häuser der Belle Époque", "", "E", "rund 710 Häuser mit Mansarddächern und Balkonen"),
  (204, "Hafenviertel", "Häuserzeile am Uferboulevard", "", "E", "Cafés, Läden und kleine Pensionen, läuft durch mehrere Viertel"),
  (301, "Kurviertel", "Kurhaus mit Trinkhalle und Musikpavillon", "3", "A", "direkt am See"),
  (302, "Kurviertel", "Kurpark am See und am Hang", "3, 70", "B", "mit Teich, Kneippbecken und Aussichtspavillon"),
  (303, "Kurviertel", "Römisches Bad", "65", "A", "nach dem Vorbild Bath, mit Trinkhalle aus dem 18. Jahrhundert"),
  (304, "Kurviertel", "Wellnessbad mit Freibad", "69", "B", "Thermen und Saunagarten neben dem römischen Bad"),
- (305, "Kurviertel", "Villen im antiken Historismus", "", "E", "rund 210 weiße Villen mit Säulen und Innenhöfen"),
+ (305, "Kurviertel", "Villen im antiken Historismus", "", "E", "rund 320 Häuser mit Säulen und Innenhöfen"),
+ (2312, "Kurviertel", "Campingplatz", "73", "G", "rund 150 Stellplätze; Wege und Gebäude sollen begehbar sein"),
  (401, "Bahnhofsviertel", "Bahnhof", "", "A", "Halle 190 × 66 m, Empfangsgebäude 150 m lang"),
  (402, "Bahnhofsviertel", "Arena zwischen den Häusern", "2", "G", "rund 11.000 Plätze, Glasfront zur Straße"),
  (403, "Bahnhofsviertel", "Kurhotel", "90", "A", "Belle Époque, drei Flügel, rund 250 Zimmer"),
  (404, "Bahnhofsviertel", "Kino", "7", "A", "Lichtspielhaus der Belle Époque an der Seeallee"),
  (405, "Bahnhofsviertel", "Shoppingmall", "10", "B", "Grenzfall: Handel, aber als Galerie mit Glasdach hinter historischer Fassade"),
- (406, "Bahnhofsviertel", "Gründerzeithäuser", "", "E", "Stuckfassaden mit Läden im Erdgeschoss"),
+ (406, "Bahnhofsviertel", "Gründerzeithäuser", "", "E", "rund 1.610 Häuser, viele mit Erker und Läden"),
  (501, "Theaterviertel", "Oper mit Opernplatz", "5", "A", "an der Südallee"),
  (502, "Theaterviertel", "Großes Museum", "6", "A", "vier Flügel um zwei Höfe"),
  (503, "Theaterviertel", "Römisches Amphitheater", "66", "A", "133 × 101 m, 21 m hoch"),
  (504, "Theaterviertel", "Schauspielhaus", "57", "B", "für Theater, Konzerte und die Musikschule"),
  (505, "Theaterviertel", "Stadtbibliothek und Volkshochschule", "56", "A", "ein gemeinsames Haus"),
  (506, "Theaterviertel", "Polizei", "54", "C", "am Südrand des Viertels"),
- (507, "Theaterviertel", "Häuser im Beaux-Arts-Stil", "", "E", "heller Stein, Säulen, strenge Achsen"),
+ (507, "Theaterviertel", "Häuser im Beaux-Arts-Stil", "", "E", "rund 840 Häuser aus hellem Stein, manche mit Kuppel"),
  (601, "Barockviertel", "Stadtpark", "4", "B", "21,5 ha, rechteckig, mit Alleen und Teich"),
  (602, "Barockviertel", "Orangerie und Palmenhaus", "4", "A", "die beiden großen Bauten im Stadtpark"),
  (603, "Barockviertel", "Amtsgericht und Hauptpost", "55", "B", "gemeinsames Grundstück von 110 × 65 m"),
@@ -64,18 +65,23 @@ LISTE = [
  (803, "Klosterviertel", "Römische Tempelruine", "67", "B", "neun Meter hohe Säulen am Ende des Parks"),
  (804, "Klosterviertel", "Romanische Steinhäuser", "", "E", "rund 420 Häuser dicht am Kloster"),
  (805, "Klosterviertel", "Häuser im Rundbogenstil", "", "E", "rund 440 freistehende Häuser mit Gärten"),
+ (2304, "Klosterviertel", "Pflegeheim am Klosterpark", "77", "B", "romanischer Bau, rund 100 Plätze"),
  (901, "Mühlenviertel", "Feuerwache", "53", "G", "im Beaux-Arts-Stil, eigener Entwurf"),
  (902, "Mühlenviertel", "Flussfreibad", "72", "B", "Becken 150 × 45 m, Zehnmeterturm, langes Kabinenhaus"),
  (903, "Mühlenviertel", "Schulzentrum", "13", "B", "alle Schulformen, mit Mensa und Dreifachhalle"),
  (904, "Mühlenviertel", "Alte Mühlen am Bach", "", "B", "im Baustil festgelegt, noch nicht eingezeichnet"),
  (905, "Mühlenviertel", "Jugendstil-Landhäuser", "", "E", "rund 630 Häuser mit großen Gärten"),
  (906, "Mühlenviertel", "Wohnhöfe", "", "E", "zehn Höfe nur zum Wohnen, fünf davon im Ostviertel"),
+ (2213, "Mühlenviertel", "Backsteinbrauerei am Bach", "", "B", "im Baustil festgelegt, noch nicht eingezeichnet"),
  (1001, "Ostviertel", "Krankenhaus", "52", "A", "rund 300 Betten, vier Geschosse, mit Garten"),
  (1002, "Ostviertel", "Römischer Aquädukt", "88", "B", "170 m Bögen, 15 m hoch"),
  (1003, "Ostviertel", "Schwimmbad", "30", "C", "Hallenbad mit Freibad"),
- (1004, "Ostviertel", "Neugotische Villen und Reihenhäuser", "", "E", "roter Backstein, am See"),
+ (1004, "Ostviertel", "Neugotische Villen und Reihenhäuser", "", "E", "rund 1.020 Häuser aus rotem Backstein, am See"),
  (1005, "Ostviertel", "Gartenstadt", "", "E", "rund 620 Landhäuser um 1910 mit großen Dächern"),
  (1101, "Westviertel", "Feuerwache West", "68", "C", "kleine zweite Wache mit drei Toren"),
+ (2201, "Westviertel", "SB-Warenhaus", "11", "G", "240 × 136 m mit rund 2.000 Stellplätzen"),
+ (2310, "Westviertel", "Stadtwerke mit Umspannwerk", "63", "B", "in einem historischen Gebäude"),
+ (2210, "Westviertel", "Industriegebiet mit Güterbahnhof", "34", "C", "am Gleis, mit Bahnwerkstatt"),
  (1201, "Rand der Stadt", "Burgruine", "86", "B", "Westhang, 95 m über dem See, Bergfried 22 m"),
  (1202, "Rand der Stadt", "Ruine der Siechenkapelle", "87", "C", "Südrand, einst weit vor den Toren"),
  (1203, "Rand der Stadt", "Bahnviadukt über das Bachtal", "", "B", "Südrand, rund 675 m lang"),
@@ -95,19 +101,19 @@ RAUS = [
  (2105, "Schulen", "Grundschule Barockviertel", "18", "Barockviertel"), (2106, "Schulen", "Grundschule Südviertel", "19", "Südviertel"),
  (2107, "Schulen", "Grundschule Theaterviertel", "20", "Theaterviertel"), (2108, "Schulen", "Grundschule Ostviertel", "21", "Ostviertel"),
  (2109, "Schulen", "Gesamtschule Ost", "24", "Ostviertel"),
- (2201, "Gewerbe", "SB-Warenhaus West", "11", "Westviertel"), (2202, "Gewerbe", "Supermarkt Ost", "12", "Ostviertel"),
+ (2202, "Gewerbe", "Supermarkt Ost", "12", "Ostviertel"),
  (2203, "Gewerbe", "Baumarkt mit Gartencenter", "26", "Westviertel"), (2204, "Gewerbe", "Cash & Carry", "27", "Westviertel"),
  (2205, "Gewerbe", "Möbelhaus", "28", "Westviertel"), (2206, "Gewerbe", "Fachmärkte", "29", "Westviertel"),
  (2207, "Gewerbe", "Kletterpark", "31", "Ostviertel"), (2208, "Gewerbe", "Bowlinghalle", "32", "Ostviertel"),
- (2209, "Gewerbe", "Autohäuser", "33", "Westviertel"), (2210, "Gewerbe", "Industriegebiet mit Güterbahnhof", "34", "Westviertel"),
+ (2209, "Gewerbe", "Autohäuser", "33", "Westviertel"),
  (2211, "Gewerbe", "Läden und Gewerbe Ost", "35", "Ostviertel"), (2212, "Gewerbe", "Tankstellen", "81, 82, 83", "Rand der Stadt"),
- (2213, "Gewerbe", "Backsteinbrauerei am Bach, noch nicht eingezeichnet", "", "Mühlenviertel"), (2214, "Gewerbe", "Die 20 großen Höfe", "", "Umland"),
+ (2214, "Gewerbe", "Die 20 großen Höfe", "", "Umland"),
  (2301, "Reine Nutzbauten", "Pflegeheim am Kurpark", "74", "Kurviertel"), (2302, "Reine Nutzbauten", "Pflegeheim am Stadtpark", "75", "Barockviertel"),
- (2303, "Reine Nutzbauten", "Pflegeheim im Südviertel", "76", "Südviertel"), (2304, "Reine Nutzbauten", "Pflegeheim am Klosterpark", "77", "Klosterviertel"),
+ (2303, "Reine Nutzbauten", "Pflegeheim im Südviertel", "76", "Südviertel"),
  (2305, "Reine Nutzbauten", "Pflegeheim an der Ostallee", "78", "Ostviertel"), (2306, "Reine Nutzbauten", "Busbahnhof", "59", "Westviertel"),
  (2307, "Reine Nutzbauten", "Straßenbahnhof", "60", "Westviertel"), (2308, "Reine Nutzbauten", "Sportplätze", "61", "Mühlenviertel"),
- (2309, "Reine Nutzbauten", "Bauhof und Wertstoffhöfe", "62, 79, 80", "Westviertel"), (2310, "Reine Nutzbauten", "Stadtwerke und Umspannwerk", "63", "Westviertel"),
- (2311, "Reine Nutzbauten", "Klärwerk", "64", "Rand der Stadt"), (2312, "Reine Nutzbauten", "Campingplatz", "73", "Kurviertel"),
+ (2309, "Reine Nutzbauten", "Bauhof und Wertstoffhöfe", "62, 79, 80", "Westviertel"),
+ (2311, "Reine Nutzbauten", "Klärwerk", "64", "Rand der Stadt"),
 ]
 STUFEN = dict(A="volle Beschreibung", B="knappere Beschreibung", C="Stichpunkte", E="Ensemble, also viele ähnliche Häuser als ein Eintrag", G="bekommt ein eigenes Buch")
 SEITE = "https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg"
@@ -144,6 +150,8 @@ tags: [idee]
 
 „Mache eine Liste von Gebäuden für einen Gebäudeführer für die Karte des Bergsees. Les dafür die Regeln des Gebäudeführers durch. Schreibe die Liste mit, wenn in den Dörfern auf der Karte neue Kandidaten dazukommen. Nicht jede Kirche und jede Schule, kein Gewerbebetrieb und nicht jedes auf der Karte benannte Gebäude kommt rein. Aus der Stadt die meisten aber schon.“ (Simon, 02.01.2027)
 
+„Die Brauerei, das Pflegeheim und den SB-Supermarkt hab ich mit reingenommen. Dem Campingplatz würde ich auch ein Bauwerksbuch geben, damit die Wege und Gebäude konsistent begehbar sind. Dafür findest du in der Lundharde ein Beispiel (das kannst du verlinken, damit man später es schneller findet wenn man es anlegt). Die Stadtwerke hab ich auch drin, weil sie in einem historischen Gebäude sitzen, das Pflegeheim wird romanisch, den Supermarkt würde ich als Bauwerksbuch anlegen weil ich ein paar lustige Ideen dafür habe. Gestrichen hab ich nichts.“ (Simon, 02.01.2027, 09:16)
+
 Zum Streichen: [Auswahlseite]({SEITE}) (privat, nur mit Simons Konto)
 
 **Stand:** {len(ja)} drin, {len(nein)} von Simon gestrichen.
@@ -154,6 +162,12 @@ Zum Streichen: [Auswahlseite]({SEITE}) (privat, nur mit Simons Konto)
 
 ## Kandidaten
 {chr(10).join(x + chr(10) for x in t)}
+## Eigene Bücher
+Diese Kandidaten haben Stufe G: {", ".join(d["name"] for d in ja if d.get("stufe") == "G")}. Campingplatz und SB-Warenhaus hat Simon festgelegt (02.01.2027), die übrigen sind Vorschläge von Claude. Regeln: [[Leitfaden Bauwerksbuch]], für die Feuerwache [[Leitfaden Dienstgebaeudebuch]].
+
+- **Campingplatz, Beispiel in der Lundharde:** [[Campingbuch_der_Lundharde|Campingbuch der Lundharde]]. Am besten passt Kapitel 4, der Platz am See mit 149 Stellplätzen; hier sind es rund 150. Dazu gehören der [[10 Welten/Lundharde/Plaene/Orte/Camping_See_Plan.svg|Platzplan See]] mit seinem Skript `Camping_See_Plan.py` im selben Ordner und der [[10 Welten/Lundharde/Plaene/Orte/Camping_Kueste_Plan.svg|Platzplan Küste]]. Ziel laut Simon: Wege und Gebäude sind „konsistent begehbar“.
+- **SB-Warenhaus:** Simon hat dafür „ein paar lustige Ideen“, sie stehen noch aus.
+
 ## Von Simon gestrichen
 {weg}
 

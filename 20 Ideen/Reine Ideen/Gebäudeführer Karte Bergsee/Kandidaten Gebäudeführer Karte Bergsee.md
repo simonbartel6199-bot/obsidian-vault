@@ -11,9 +11,11 @@ tags: [idee]
 
 „Mache eine Liste von Gebäuden für einen Gebäudeführer für die Karte des Bergsees. Les dafür die Regeln des Gebäudeführers durch. Schreibe die Liste mit, wenn in den Dörfern auf der Karte neue Kandidaten dazukommen. Nicht jede Kirche und jede Schule, kein Gewerbebetrieb und nicht jedes auf der Karte benannte Gebäude kommt rein. Aus der Stadt die meisten aber schon.“ (Simon, 02.01.2027)
 
+„Die Brauerei, das Pflegeheim und den SB-Supermarkt hab ich mit reingenommen. Dem Campingplatz würde ich auch ein Bauwerksbuch geben, damit die Wege und Gebäude konsistent begehbar sind. Dafür findest du in der Lundharde ein Beispiel (das kannst du verlinken, damit man später es schneller findet wenn man es anlegt). Die Stadtwerke hab ich auch drin, weil sie in einem historischen Gebäude sitzen, das Pflegeheim wird romanisch, den Supermarkt würde ich als Bauwerksbuch anlegen weil ich ein paar lustige Ideen dafür habe. Gestrichen hab ich nichts.“ (Simon, 02.01.2027, 09:16)
+
 Zum Streichen: [Auswahlseite](https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg) (privat, nur mit Simons Konto)
 
-**Stand:** 71 drin, 0 von Simon gestrichen.
+**Stand:** 77 drin, 0 von Simon gestrichen.
 
 - **Platz** ist die Nummer auf dem Stadtplan. Alle Namen sind Arbeitsnamen.
 - **Stufe:** A = volle Beschreibung, B = knappere Beschreibung, C = Stichpunkte, E = Ensemble, also viele ähnliche Häuser als ein Eintrag, G = bekommt ein eigenes Buch.
@@ -43,7 +45,7 @@ Zum Streichen: [Auswahlseite](https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg)
 |---|---|---|---|---|
 | 201 | **Fußballstadion am Wasser** | 1 | G | 31.073 Plätze, Glasfront direkt am See |
 | 202 | **Fährhaus mit Fähranleger** | – | B | zwei Stege, Kai und Platz am See |
-| 203 | **Häuser der Belle Époque** | – | E | helle Häuser, Mansarddächer, Balkone |
+| 203 | **Häuser der Belle Époque** | – | E | rund 710 Häuser mit Mansarddächern und Balkonen |
 | 204 | **Häuserzeile am Uferboulevard** | – | E | Cafés, Läden und kleine Pensionen, läuft durch mehrere Viertel |
 
 ### Kurviertel
@@ -53,7 +55,8 @@ Zum Streichen: [Auswahlseite](https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg)
 | 302 | **Kurpark am See und am Hang** | 3, 70 | B | mit Teich, Kneippbecken und Aussichtspavillon |
 | 303 | **Römisches Bad** | 65 | A | nach dem Vorbild Bath, mit Trinkhalle aus dem 18. Jahrhundert |
 | 304 | **Wellnessbad mit Freibad** | 69 | B | Thermen und Saunagarten neben dem römischen Bad |
-| 305 | **Villen im antiken Historismus** | – | E | rund 210 weiße Villen mit Säulen und Innenhöfen |
+| 305 | **Villen im antiken Historismus** | – | E | rund 320 Häuser mit Säulen und Innenhöfen |
+| 2312 | **Campingplatz** | 73 | G | rund 150 Stellplätze; Wege und Gebäude sollen begehbar sein |
 
 ### Bahnhofsviertel
 | Kennung | Kandidat | Platz | Stufe | Stichwort |
@@ -63,7 +66,7 @@ Zum Streichen: [Auswahlseite](https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg)
 | 403 | **Kurhotel** | 90 | A | Belle Époque, drei Flügel, rund 250 Zimmer |
 | 404 | **Kino** | 7 | A | Lichtspielhaus der Belle Époque an der Seeallee |
 | 405 | **Shoppingmall** | 10 | B | Grenzfall: Handel, aber als Galerie mit Glasdach hinter historischer Fassade |
-| 406 | **Gründerzeithäuser** | – | E | Stuckfassaden mit Läden im Erdgeschoss |
+| 406 | **Gründerzeithäuser** | – | E | rund 1.610 Häuser, viele mit Erker und Läden |
 
 ### Theaterviertel
 | Kennung | Kandidat | Platz | Stufe | Stichwort |
@@ -74,7 +77,7 @@ Zum Streichen: [Auswahlseite](https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg)
 | 504 | **Schauspielhaus** | 57 | B | für Theater, Konzerte und die Musikschule |
 | 505 | **Stadtbibliothek und Volkshochschule** | 56 | A | ein gemeinsames Haus |
 | 506 | **Polizei** | 54 | C | am Südrand des Viertels |
-| 507 | **Häuser im Beaux-Arts-Stil** | – | E | heller Stein, Säulen, strenge Achsen |
+| 507 | **Häuser im Beaux-Arts-Stil** | – | E | rund 840 Häuser aus hellem Stein, manche mit Kuppel |
 
 ### Barockviertel
 | Kennung | Kandidat | Platz | Stufe | Stichwort |
@@ -105,6 +108,7 @@ Zum Streichen: [Auswahlseite](https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg)
 | 803 | **Römische Tempelruine** | 67 | B | neun Meter hohe Säulen am Ende des Parks |
 | 804 | **Romanische Steinhäuser** | – | E | rund 420 Häuser dicht am Kloster |
 | 805 | **Häuser im Rundbogenstil** | – | E | rund 440 freistehende Häuser mit Gärten |
+| 2304 | **Pflegeheim am Klosterpark** | 77 | B | romanischer Bau, rund 100 Plätze |
 
 ### Mühlenviertel
 | Kennung | Kandidat | Platz | Stufe | Stichwort |
@@ -115,6 +119,7 @@ Zum Streichen: [Auswahlseite](https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg)
 | 904 | **Alte Mühlen am Bach** | – | B | im Baustil festgelegt, noch nicht eingezeichnet |
 | 905 | **Jugendstil-Landhäuser** | – | E | rund 630 Häuser mit großen Gärten |
 | 906 | **Wohnhöfe** | – | E | zehn Höfe nur zum Wohnen, fünf davon im Ostviertel |
+| 2213 | **Backsteinbrauerei am Bach** | – | B | im Baustil festgelegt, noch nicht eingezeichnet |
 
 ### Ostviertel
 | Kennung | Kandidat | Platz | Stufe | Stichwort |
@@ -122,13 +127,16 @@ Zum Streichen: [Auswahlseite](https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg)
 | 1001 | **Krankenhaus** | 52 | A | rund 300 Betten, vier Geschosse, mit Garten |
 | 1002 | **Römischer Aquädukt** | 88 | B | 170 m Bögen, 15 m hoch |
 | 1003 | **Schwimmbad** | 30 | C | Hallenbad mit Freibad |
-| 1004 | **Neugotische Villen und Reihenhäuser** | – | E | roter Backstein, am See |
+| 1004 | **Neugotische Villen und Reihenhäuser** | – | E | rund 1.020 Häuser aus rotem Backstein, am See |
 | 1005 | **Gartenstadt** | – | E | rund 620 Landhäuser um 1910 mit großen Dächern |
 
 ### Westviertel
 | Kennung | Kandidat | Platz | Stufe | Stichwort |
 |---|---|---|---|---|
 | 1101 | **Feuerwache West** | 68 | C | kleine zweite Wache mit drei Toren |
+| 2201 | **SB-Warenhaus** | 11 | G | 240 × 136 m mit rund 2.000 Stellplätzen |
+| 2310 | **Stadtwerke mit Umspannwerk** | 63 | B | in einem historischen Gebäude |
+| 2210 | **Industriegebiet mit Güterbahnhof** | 34 | C | am Gleis, mit Bahnwerkstatt |
 
 ### Rand der Stadt
 | Kennung | Kandidat | Platz | Stufe | Stichwort |
@@ -148,6 +156,12 @@ Noch keine Gebäude auf der Karte.
 ### Kleines Dorf am Ostufer
 Noch keine Gebäude auf der Karte.
 
+## Eigene Bücher
+Diese Kandidaten haben Stufe G: Kathedrale mit Domplatz, Fußballstadion am Wasser, Campingplatz, Arena zwischen den Häusern, Kloster mit romanischer Klosterkirche, Feuerwache, SB-Warenhaus. Campingplatz und SB-Warenhaus hat Simon festgelegt (02.01.2027), die übrigen sind Vorschläge von Claude. Regeln: [[Leitfaden Bauwerksbuch]], für die Feuerwache [[Leitfaden Dienstgebaeudebuch]].
+
+- **Campingplatz, Beispiel in der Lundharde:** [[Campingbuch_der_Lundharde|Campingbuch der Lundharde]]. Am besten passt Kapitel 4, der Platz am See mit 149 Stellplätzen; hier sind es rund 150. Dazu gehören der [[10 Welten/Lundharde/Plaene/Orte/Camping_See_Plan.svg|Platzplan See]] mit seinem Skript `Camping_See_Plan.py` im selben Ordner und der [[10 Welten/Lundharde/Plaene/Orte/Camping_Kueste_Plan.svg|Platzplan Küste]]. Ziel laut Simon: Wege und Gebäude sind „konsistent begehbar“.
+- **SB-Warenhaus:** Simon hat dafür „ein paar lustige Ideen“, sie stehen noch aus.
+
 ## Von Simon gestrichen
 Noch nichts gestrichen.
 
@@ -156,8 +170,8 @@ Auf der Karte, aber nach Simons Regeln nicht in der Vorauswahl. Auf der Auswahls
 
 - **Kirchen und Kapellen:** Hafenkirche (37), Kurkapelle (38), Kirche am Bahnhof (39), Nordkirche (40), Theaterkirche (41), Pfarrkirche am Park (43), Mühlenkirche (45), Ostkirche (46), Kirche an der Ostallee (47), Hangkapelle (49), Feldkapelle (50), Seekapelle (51)
 - **Schulen:** Grundschule Altstadt West (14), Grundschule Altstadt Ost (15), Grundschule Bahnhofsviertel (16), Grundschule Hafenviertel (17), Grundschule Barockviertel (18), Grundschule Südviertel (19), Grundschule Theaterviertel (20), Grundschule Ostviertel (21), Gesamtschule Ost (24)
-- **Gewerbe:** SB-Warenhaus West (11), Supermarkt Ost (12), Baumarkt mit Gartencenter (26), Cash & Carry (27), Möbelhaus (28), Fachmärkte (29), Kletterpark (31), Bowlinghalle (32), Autohäuser (33), Industriegebiet mit Güterbahnhof (34), Läden und Gewerbe Ost (35), Tankstellen (81, 82, 83), Backsteinbrauerei am Bach, noch nicht eingezeichnet, Die 20 großen Höfe
-- **Reine Nutzbauten:** Pflegeheim am Kurpark (74), Pflegeheim am Stadtpark (75), Pflegeheim im Südviertel (76), Pflegeheim am Klosterpark (77), Pflegeheim an der Ostallee (78), Busbahnhof (59), Straßenbahnhof (60), Sportplätze (61), Bauhof und Wertstoffhöfe (62, 79, 80), Stadtwerke und Umspannwerk (63), Klärwerk (64), Campingplatz (73)
+- **Gewerbe:** Supermarkt Ost (12), Baumarkt mit Gartencenter (26), Cash & Carry (27), Möbelhaus (28), Fachmärkte (29), Kletterpark (31), Bowlinghalle (32), Autohäuser (33), Läden und Gewerbe Ost (35), Tankstellen (81, 82, 83), Die 20 großen Höfe
+- **Reine Nutzbauten:** Pflegeheim am Kurpark (74), Pflegeheim am Stadtpark (75), Pflegeheim im Südviertel (76), Pflegeheim an der Ostallee (78), Busbahnhof (59), Straßenbahnhof (60), Sportplätze (61), Bauhof und Wertstoffhöfe (62, 79, 80), Klärwerk (64)
 
 Einzelne Wohnhäuser, kleine Plätze und Parkblöcke, die übrigen Brücken und die Tunnel stehen nicht einzeln in der Liste. Landhäuser am Westhang und Höfe am Stadtrand kommen dazu, sobald sie gezeichnet sind.
 
