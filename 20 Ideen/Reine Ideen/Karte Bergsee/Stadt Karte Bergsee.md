@@ -121,13 +121,13 @@ Welches Viertel welchen Baustil und wie viele Geschosse hat, steht in [[Baustile
 | **Barockviertel** | 108 ha | 6.000 | barocke Stadterweiterung vor der Altstadt: Ämter, Bürgerhäuser, Stadtpark |
 | **Südviertel** | 52 ha | 4.600 | Art déco: Häuser um Höfe, Art-déco-Hotel, Jugendstilbad, dazu die ältere Markthalle |
 | **Klosterviertel** | 143 ha | 2.500 | romanische Steinhäuser dicht am Kloster, weiter außen Rundbogenstil; Klosterkirche, Klostergarten und Klosterpark mit römischer Tempelruine |
-| **Mühlenviertel** | 139 ha | 1.900 | Jugendstil-Landhäuser mit großen Gärten und Wohnhöfe, am Bach alte Mühlen und die Brauerei aus Backstein |
+| **Mühlenviertel** | 139 ha | 1.800 | Jugendstil-Landhäuser mit großen Gärten und Wohnhöfe, am Bach alte Mühlen, am Klosterboulevard die Brauerei aus Backstein, am Fluss das E-Werk |
 | **Ostviertel** | 213 ha | 4.800 | am See Neugotik in rotem Backstein, außen Gartenstadt um 1910 mit Einfamilienhäusern und Wohnhöfen; Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring |
 | **Westviertel** | 147 ha | 0 | hinter den Gleisen, reines Gewerbegebiet ohne Wohnungen: Industrie, Güterbahnhof, locker verteilte Märkte in heutiger Bauweise |
 | **Westhang** | 282 ha | 400 | lose bebaut, Landhäuser und Obstwiesen am Hang |
 | **Südrand** | 166 ha | 200 | lose bebaut, Felder und Höfe |
 | **Ostrand** | 492 ha | 700 | lose bebaut, Felder und Höfe, Hauptfriedhof, Badestrand |
-| **zusammen** | 2.297 ha | **52.000** | |
+| **zusammen** | 2.297 ha | **51.900** | |
 
 Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe liegt nah an den rund 50.000, die Simon als Ziel genannt hat. Später schrieb er: „55.000 sind auch okay.“ Etwa so viele Menschen passen mit den niedrigeren Häusern auch in die gezeichneten Blöcke, siehe [[Gassen Karte Bergsee]]. Alle Namen sind Arbeitsnamen.
 

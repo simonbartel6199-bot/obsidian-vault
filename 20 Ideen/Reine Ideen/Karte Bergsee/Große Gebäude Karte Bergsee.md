@@ -7,7 +7,7 @@ tags: [idee]
 ---
 # Große Gebäude Karte Bergsee
 
-*(Entwurf)* Gehört zu [[Stadt Karte Bergsee]]. Was in die Stadt kommt, hat Simon festgelegt. Lage, Größe, Kinderzahlen und der Teil „Was noch in die Stadt muss“ sind Vorschläge von Claude, die Simon am 01.01.2027 mit zwei Änderungen bestätigt hat. Lage und Maße der Plätze 69 bis 94 und des SB-Warenhauses sind neue Vorschläge.
+*(Entwurf)* Gehört zu [[Stadt Karte Bergsee]]. Was in die Stadt kommt, hat Simon festgelegt. Lage, Größe, Kinderzahlen und der Teil „Was noch in die Stadt muss“ sind Vorschläge von Claude, die Simon am 01.01.2027 mit zwei Änderungen bestätigt hat. Lage und Maße der Plätze 69 bis 95, des E-Werks (63) und des SB-Warenhauses sind neue Vorschläge.
 
 „Wir gehen bei den Gassen und Straßen viertel für viertel vor. Aber erstmal planen wir weitere große Gebäude und Plätze, damit wir die Straßen außenherum planen können. Was auf jeden Fall in die Stadt kommt ist die Arena zwischen den Häusern und das Fußballstadion am Wasser in diese Stadt. Wir brauchen einen Kurpark, eine Oper, einen Stadtpark im Ähnlichen Stil wie der Park um das Footballstadion (den Park nehmen wir nur als Inspiration. Unsrer wird rechteckig und ohne Stadion), ein Schulzentrum mit allen Schulformen, dann alle Schulen mit Hof für alle schulberechtigten Kinder (das musst du ausrechen, die Stadt später soll einen etwas jüngeren Altersdurschnitt haben) im Ost- und Westviertel einen Supermarkt, eine Shoppingmall, am Rand von Ost- und Westviertel ein Cluster mit verschiedenen Geschäften des alltäglichen Bedarfs (Baumärkte, Drogerien, Möbelhäuser, Tierhandel, und was es sonst noch alles gibt (das kommt eher nach West). Schwimmbad, Bowlinghalle, Kletterpark, Autohäuser, Industrie, C&C, und uns fallen bestimmt noch Sachen ein)). Dazu Hauptfriedhof, ein großes Museum, Kino, Rathaus, in jedem Viertel (außer Klosterviertel) 1-2 Kirchen, eine Einkaufsstaßen, Marktplatz. Fällt dir was ein, was unbedingt in eine Stadt muss?“ (Simon, 01.01.2027)
 
@@ -63,7 +63,7 @@ Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschlä
 | 35 | **Läden und Gewerbe Ost** | Ostviertel | 200 × 130 m, 2,6 ha | kleiner Baumarkt, Drogerie, Gartencenter, Tankstelle und Ladepark. |
 | 53 | **Feuerwache** | Mühlenviertel | 160 × 120 m, 1,9 ha | an der Ecke B 5 und L 3, Ausfahrt auf den Zubringer L 3. Groß genug für den Entwurf aus [[Idee Feuerwache]]. |
 
-- **Arena und Stadion** haben die Maße aus [[Idee Sportarena]] und [[Idee Fußballstadion]]. Die Arena steht beim Bahnhof, das Stadion am Seeufer zwischen Seeallee und Fähranleger. Die Uferpromenade läuft dort über die Uferterrasse des Stadions.
+- **Arena und Stadion** stammen aus den fertigen Modellen von [[Idee Sportarena]] und [[Idee Fußballstadion]] und stehen so auf Karte und 3D-Ansicht. Die Arena steht beim Bahnhof, das Stadion am Seeufer zwischen Seeallee und Fähranleger. Die Uferpromenade läuft dort über die Uferterrasse des Stadions.
 - **Einkaufsstraße:** 1,3 km ohne Autos vom Fähranleger am Dom vorbei zum Marktplatz.
 - **Stadtpark** nimmt Alleen, Orangerie, Palmenhaus, Teich und Festwiese aus dem Park von [[Idee Footballstadion]] auf. Er ist rechteckig und hat kein Stadion.
 - **Neubauten:** Im bewohnten und bebauten Gebiet ist die historische Bausubstanz vollständig erhalten. Mall, Arena und Stadion stehen dort hinter historischen Fassaden. Die Märkte im Westen sehen aus wie heute, locker verteilt mit Parkplätzen und Baumreihen.
@@ -72,6 +72,16 @@ Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschlä
 | Nr. | Was | Viertel | Grundstück | Gedanke |
 |---|---|---|---|---|
 | 94 | **Domgarten** | Altstadt | 160 × 105 m, 1,7 ha | hinter dem Chor der Kathedrale: Wegekreuz mit Brunnen, Rosen- und Kräuterbeete, Linden ringsum und ein kleines Gartenhaus. Lage und Maße von Claude. |
+
+## E-Werk und Brauerei
+„Das Brauhaus kannst du einzeichnen. Die Stadtwerke auch, sie bekommen ein Vorbild nach der Battersea Power Station, altes Elektrizitätswerk von Cottbus und dem ursprünglichen Kraftwerk von Berlin Charlottenburg. Stilistisch, nicht ganz so groß wie die Vorbilder. Das E-Werk der Stadt wird eine Mischung aus Battersea und Charlottenburg, das alte aus Cottbus dient als Anbau in dem die Büros sitzen. Den Gebäudekomplex rücken wir ans Flussufer, damit er parallel zum Fluss dort liegt. Die Brauerei hat als Vorbild die Kammgarn in Kaiserslautern (war keine Brauerei aber der Baustil und Gebäudestruktur) und die heutige Kulturbrauerei in Berlin. Das kannst du räumlich schon mal einzeichnen. Einzeichnen kannst du du auch schon die Arena und das Stadion.“ (Simon, 02.01.2027, 09:25)
+
+| Nr. | Was | Viertel | Grundstück | Gedanke |
+|---|---|---|---|---|
+| 63 | **Stadtwerke und E-Werk** | Mühlenviertel | 200 × 120 m, 2,4 ha | am Ostufer des Flusses, südlich der Bachmündung und parallel zum Wasser, mit Umspannwerk. Vorher im Westviertel. |
+| 95 | **Brauerei** | Mühlenviertel | 160 × 166 m, 2,7 ha | am Klosterboulevard, Ecke Brauereistraße, mit Ausschank und Biergarten. |
+
+Wie beide aussehen, steht in [[Baustile Karte Bergsee]]. Der alte Platz der Stadtwerke im Westviertel ist frei für Betriebe.
 
 ## Gericht und Verwaltung in der Altstadt
 Ein Gericht gab es schon, aber noch nicht als Landgericht. Das im Barockviertel (55) ist jetzt das Amtsgericht. Lage und Maße sind Vorschläge von Claude.
@@ -148,13 +158,13 @@ Simon wünscht sich die drei Bauten und nennt Bath als Vorbild. Lage und Maße s
 - **Tempelruine:** Die Größe kommt von der [Maison Carrée](https://multimedia.inrap.fr/atlas/Nimes/sites/3415/Parvis-de-la-Maison-Carree), deren Säulen rund 9 m hoch sind. Eine Allee führt vom Kloster dorthin.
 
 ## Schulen
-In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 52.000 Einwohnern sind das 598 Kinder je Jahrgang.
+In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 51.900 Einwohnern sind das 597 Kinder je Jahrgang.
 
 | Stufe | Kinder | Plätze |
 |---|---|---|
-| **Grundschule, 4 Jahrgänge** | 2.392 | 2.470 |
-| **Klasse 5 bis 10 und Oberstufe** (40 % in der Oberstufe) | 4.306 | 4.360 |
-| **Berufsschule** (60 % nach Klasse 10) | 1.076 | 1.100 |
+| **Grundschule, 4 Jahrgänge** | 2.387 | 2.470 |
+| **Klasse 5 bis 10 und Oberstufe** (40 % in der Oberstufe) | 4.297 | 4.360 |
+| **Berufsschule** (60 % nach Klasse 10) | 1.074 | 1.100 |
 
 **Schulzentrum:** Grundschule 200, Förderschule 140, Hauptschule 260, Realschule 480, Gesamtschule 920, Gymnasium 750, Berufsschule 1.100, zusammen 3.850 Plätze. Seine Grundschule ist für Mühlen- und Klosterviertel gedacht.
 
@@ -202,7 +212,6 @@ Im Westviertel wohnt niemand, deshalb gibt es dort keine Kirche und keine Grunds
 | 60 | **Straßenbahnhof** | Westviertel | 170 × 95 m, 1,6 ha | Halle und Werkstatt für Straßenbahnen und Busse. |
 | 61 | **Sportplätze** | Mühlenviertel | 240 × 170 m, 4,1 ha | Laufbahn, zwei Spielfelder und Vereinsheim, auch für das Schulzentrum. |
 | 62 | **Bauhof und Wertstoffhof** | Westviertel | 150 × 110 m, 1,6 ha |  |
-| 63 | **Stadtwerke und Umspannwerk** | Westviertel | 130 × 110 m, 1,4 ha |  |
 | 64 | **Klärwerk** | Südrand | 220 × 150 m, 3,3 ha | unterhalb der Stadt, das gereinigte Wasser geht in den Fluss und nie in den See. |
 
 - **Krankenhaus:** 2017 gab es in Deutschland rund [500.000 Betten](https://www.destatis.de/DE/Presse/Pressemitteilungen/2020/03/PD20_N011_231.html), etwa 6 je 1.000 Einwohner. Für die Stadt sind das rund 300.

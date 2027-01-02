@@ -76,7 +76,7 @@ Jedes Gebäude, das kein Landhaus, keine Villa und kein Einfamilienhaus ist, hat
 
 - **Was als üblich gilt,** ist für Berlin belegt: Dort waren nach der Bauordnung von 1887 [höchstens fünf Vollgeschosse](https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09030661) erlaubt. Die übrigen Werte sind Schätzungen von Claude.
 - **Große Gebäude:** Kurhotel, Art-déco-Hotel und Krankenhaus haben jetzt vier Geschosse, die Pflegeheime zwei. Kreisverwaltung und Landgericht haben drei.
-- **Ergebnis:** In die Stadt passen 52.000 statt 54.900 Menschen. Die Rechnung steht in [[Gassen Karte Bergsee]].
+- **Ergebnis:** In die Stadt passen 51.900 statt 54.900 Menschen. Die Rechnung steht in [[Gassen Karte Bergsee]].
 
 ## Häuser der Altstadt
 Gezeichnet sind rund 4.790 Häuser, dazu die am Klosterboulevard. Mischung und Maße sind Vorschläge von Claude.
@@ -144,9 +144,44 @@ Gezeichnet sind rund 320 Häuser, zwei bis drei Geschosse hoch, alle frei in Gä
 „Die Stadtwerke hab ich auch drin, weil sie in einem historischen Gebäude sitzen, das Pflegeheim wird romanisch“ (Simon, 02.01.2027)
 
 - **Pflegeheim am Klosterpark (77):** romanisch. Dieses Heim hat Simon für den Gebäudeführer ausgewählt, es steht im Klosterviertel.
-- **Stadtwerke (63):** sitzen in einem historischen Gebäude. Der Stil ist noch offen.
+- **Stadtwerke und E-Werk (63):** Battersea und Charlottenburg, die Büros nach dem alten Elektrizitätswerk in Cottbus.
+- **Brauerei (95):** Kammgarn in Kaiserslautern und Kulturbrauerei in Berlin.
 
-Auf der Karte sind beide noch einfache Baukörper.
+Das Pflegeheim ist auf der Karte noch ein einfacher Baukörper. E-Werk, Brauerei, Arena und Stadion sind ausgearbeitet.
+
+„Das Brauhaus kannst du einzeichnen. Die Stadtwerke auch, sie bekommen ein Vorbild nach der Battersea Power Station, altes Elektrizitätswerk von Cottbus und dem ursprünglichen Kraftwerk von Berlin Charlottenburg. Stilistisch, nicht ganz so groß wie die Vorbilder. Das E-Werk der Stadt wird eine Mischung aus Battersea und Charlottenburg, das alte aus Cottbus dient als Anbau in dem die Büros sitzen. Den Gebäudekomplex rücken wir ans Flussufer, damit er parallel zum Fluss dort liegt. Die Brauerei hat als Vorbild die Kammgarn in Kaiserslautern (war keine Brauerei aber der Baustil und Gebäudestruktur) und die heutige Kulturbrauerei in Berlin. Das kannst du räumlich schon mal einzeichnen. Einzeichnen kannst du du auch schon die Arena und das Stadion.“ (Simon, 02.01.2027, 09:25)
+
+### E-Werk der Stadtwerke *(Entwurf)*
+Simon hat die Vorbilder, die Aufteilung und die Lage am Fluss festgelegt. Alle Maße und Einzelheiten sind Vorschläge von Claude.
+
+| Teil | Vorbild | Gezeichnet | Zum Vergleich |
+|---|---|---|---|
+| **Kesselhaus** | Battersea | 78 × 34 m, 34 m hoch, an den Ecken vier Türme | über 50 m hoch, das ganze Kraftwerk [rund 160 × 170 m](https://britishheritage.org/battersea-power-station) |
+| **Schornsteine** | Battersea | vier helle Schornsteine, 61 m hoch | [rund 101 m](https://britishheritage.org/battersea-power-station) |
+| **Turbinenhallen** | Battersea | zwei Hallen von 92 m Länge, niedriger als das Kesselhaus, mit Tonnendach | ebenfalls [an den Langseiten](https://historicengland.org.uk/listing/the-list/list-entry/1357620) |
+| **Schauseite am Fluss** | Charlottenburg | fünf Achsen, vier Geschosse, Segmentbogengiebel zwischen zwei Türmen mit Kupferdach, roter Ziegel mit hellen Putzfeldern | [Bau von 1899/1900](https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09020662), ebenfalls mit der Schauseite zur Spree |
+| **Büros** | Cottbus | drei Baukörper nebeneinander: in der Mitte die Halle mit Staffelgiebel und Spitzbogenfenstern, rechts ein flacher Bau mit Zinnen, links zwei Geschosse mit Walmdach und Ecktürmchen | [Bau von 1901 bis 1903](https://de.wikipedia.org/wiki/Altes_Elektrizit%C3%A4tswerk_(Cottbus)) mit derselben Dreiteilung |
+
+Der lange Bau liegt parallel zum Fluss. Davor läuft ein Uferweg über den Kai, auf dem noch ein alter Kran der Kohlekähne steht. Ein verglaster Gang verbindet Büros und Hauptbau, auf der Stadtseite liegt das Umspannwerk. Zusammen ist der Hauptbau rund 92 × 100 m groß und damit gut halb so lang und breit wie Battersea.
+
+Battersea wurde erst ab 1929 gebaut und ist damit jünger als die meisten Viertel. Wie das Südviertel und das Art-déco-Hotel gleich gegenüber ist das eine gewollte Ausnahme.
+
+### Brauerei *(Entwurf)*
+Simon hat die beiden Vorbilder festgelegt. Lage, Maße und Aufteilung sind Vorschläge von Claude.
+
+| Teil | Vorbild | Gezeichnet |
+|---|---|---|
+| **Sudhaus** | Kulturbrauerei | 34 × 17 m, 20 m hoch, roter Backstein mit gelben Bändern und Zinnen, am Klosterboulevard ein 30 m hoher Eckturm mit vier Türmchen |
+| **Gär- und Lagerhaus** | Kulturbrauerei | 82 m lang, kleine Fenster, Blendbögen, Zinnen, zwei Treppentürme |
+| **Vorderbau** | Kammgarn | 109 m Sandstein mit Rundbogenfenstern, in der Mitte die Durchfahrt mit Staffelgiebel; unten ist der Ausschank gedacht |
+| **Kesselhaus** | Kammgarn | ein hohes Geschoss mit Staffelgiebeln und großen Rundbogenfenstern, daneben der Schornstein mit 54 m |
+| **Abfüllung** | Kammgarn | Hallen mit Sheddach, 76 × 44 m |
+| **Pferdeställe, Böttcherei, Verwaltung** | beide | an der Brauereistraße und im Süden, die Verwaltung mit Türmchen und einer Brücke zur Abfüllung |
+
+Die Gebäude stehen um mehrere Höfe wie in der [Kulturbrauerei](https://kulturbrauerei.de/gelaende/geschichte), die auf 25.000 m² sechs Höfe hat; hier sind es 2,7 ha. An der [Kammgarn](https://www.kuladig.de/Objektansicht/Drucken/KLD-281282) ist die Fassade ebenfalls 109 m lang, der Schornstein dort 62 m hoch. Im ersten Hof stehen Kastanien für einen Biergarten.
+
+### Arena und Stadion
+Beide stammen aus ihren fertigen Modellen, siehe [[Idee Sportarena]] und [[Idee Fußballstadion]]. Die Karte zeigt die Draufsicht, die 3D-Ansicht das Äußere. Innenräume und einzelne Sitze sind weggelassen. Neben der Arena schließt auf jeder Seite ein Haus der Gründerzeit die Lücke zu den Nachbarn.
 
 ## Häuser wie in der Edinburgher Old Town
 - **Wo:** beidseits des Klosterboulevards B 6, vom Fluss bis an die Grenze zum Klosterviertel. Auch in Edinburgh führt die Hauptstraße der Old Town auf eine Abtei zu, auf [Holyrood](https://www.britannica.com/place/Edinburgh-Scotland/The-Old-Town).
