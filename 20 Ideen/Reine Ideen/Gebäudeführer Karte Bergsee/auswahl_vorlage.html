@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gebäudeführer Bergsee Auswahl</title>
+<meta name="claude:search" content="Auswahlliste der Gebäude für den Gebäudeführer der Karte Bergsee. Ein Tipp streicht einen Kandidaten oder holt ihn zurück, die Auswahl wird gespeichert. Oben der Stadtplan, darunter die Kandidaten nach Vierteln, am Ende die nicht vorgeschlagenen Gebäude. Kandidatenliste, Streichliste, Checkliste.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14202a);--ink:light-dark(#1b2630,#eef2f4);--leise:light-dark(#51606c,#a9b8c3);--see:light-dark(#2f6f9f,#1d4c70);--linie:light-dark(#d5dde2,#2e3f4c);--rot:light-dark(#a3271f,#ff9a8c);--ja:light-dark(#2f6f9f,#8cc4ea)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Alegreya,Georgia,serif;line-height:1.05;margin:0}
+header{background:var(--see);color:#fff}
+header div,main{max-width:1100px;margin:auto;padding:24px 16px}
+h1{font-size:clamp(32px,6vw,48px)}header p{margin:10px 0 0;max-width:62ch}
+header .scroll{max-width:none;padding:0;overflow-x:auto}header img{display:block;width:100%;height:auto;min-width:640px;max-width:1600px;margin:auto}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--linie)}
+nav>div{max-width:1100px;margin:auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;justify-content:space-between}
+nav b{font-size:20px}#stand{font-size:15px;color:var(--leise)}#stand.fehler{color:var(--rot);font-weight:700}
+fieldset{border:0;margin:0;padding:0;display:flex;gap:6px}fieldset button{min-height:44px;padding:0 14px;border:1px solid var(--linie);border-radius:22px;background:none;color:inherit;font:inherit;cursor:pointer}
+fieldset button[aria-pressed=true]{background:var(--see);border-color:var(--see);color:#fff}
+h2{font-size:28px;margin:34px 0 8px;scroll-margin-top:130px}h2 small{font:400 16px "Alegreya Sans",sans-serif;color:var(--leise)}
+.hin{color:var(--leise);margin:0 0 8px;max-width:65ch}
+ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--linie)}
+li>button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:center;width:100%;min-height:60px;padding:10px 4px;border:0;border-bottom:1px solid var(--linie);background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;touch-action:manipulation}
+li strong{font-size:18px;font-weight:700}li span{color:var(--leise);font-size:15px;grid-column:1}
+li i{font-style:normal;font-weight:700;font-size:15px;grid-column:2;grid-row:1/span 2;color:var(--ja)}
+li .raus strong{text-decoration:line-through;text-decoration-thickness:2px;color:var(--leise)}li .raus i{color:var(--rot)}
+li button:disabled{cursor:default}button:focus-visible{outline:3px solid var(--ja);outline-offset:-3px}
+em{font-style:normal;font-size:13px;font-weight:700;background:var(--rot);color:var(--bg);border-radius:4px;padding:1px 6px;margin-left:6px}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;margin:0}dt{font-weight:700}dd{margin:0}
+summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}summary::before{content:"+ "; white-space:pre}details[open] summary::before{content:"– "}
+</style></head><body>
+<header><div><h1>Was kommt in den Gebäudeführer?</h1><p>Tipp an, was nicht hinein soll. Noch ein Tipp holt es zurück. Alles wird sofort gespeichert, du kannst jederzeit aufhören und später weitermachen.</p></div>
+<div class="scroll"><img src="stadtplan.jpg" alt="Stadtplan mit nummerierten Bauplätzen" width="1600" height="1152"></div></header>
+<nav><div><span><b id="zahl"></b><br><span id="stand" role="status">Auswahl wird geladen …</span></span>
+<fieldset aria-label="Anzeigen"><button id="f-alle" aria-pressed="true">Alle</button><button id="f-drin" aria-pressed="false">Drin</button><button id="f-raus" aria-pressed="false">Raus</button></fieldset></div></nav>
+<main><details><summary>Was die Buchstaben bedeuten</summary><dl id="stufen"></dl></details><div id="liste"></div></main>
+<script type="application/json" id="daten">/*DATEN*/</script>
+<script>{
+const D=JSON.parse(document.getElementById('daten').textContent),$=i=>document.getElementById(i),wahl=new Map(),zeilen=new Map();
+let wahlDa=false,filter='alle',sammlung=null,laufend=0;
+const el=(t,txt,k)=>{const e=document.createElement(t);if(txt)e.textContent=txt;if(k)e.className=k;return e};
+const drin=d=>wahl.has(d.id)?wahl.get(d.id):d.vor;
+const melde=(t,f)=>{$('stand').textContent=t;$('stand').classList.toggle('fehler',!!f)};
+for(const[k,v]of Object.entries(D.stufen))$('stufen').append(el('dt',k),el('dd',v));
+const gruppe=(titel,ds,hinweis)=>{const s=el('section'),h=el('h2',titel+' ');h.append(el('small'));s.append(h);if(hinweis)s.append(el('p',hinweis,'hin'));
+  const u=el('ul');for(const d of ds){const li=el('li'),b=el('button'),n=el('strong',d.name);b.id='k'+d.id;b.disabled=true;if(d.neu)n.append(el('em','neu'));
+    b.append(n,el('span',[d.platz&&'Platz '+d.platz,d.stufe&&'Stufe '+d.stufe,d.vor?d.text:d.ort].filter(Boolean).join(' · ')),el('i'));b.onclick=()=>tippe(d,b);li.append(b);u.append(li);zeilen.set(d.id,{d,b,li})}
+  if(ds.length)s.append(u);s.ds=ds;$('liste').append(s);return s};
+const teile=[];for(const o of D.orte){const ds=D.liste.filter(d=>d.vor&&d.ort===o),dorf=D.doerfer.includes(o);if(ds.length||dorf)teile.push(gruppe(o,ds,ds.length?'':'Hier steht noch nichts auf der Karte. Neue Kandidaten kommen dazu, sobald das Dorf gezeichnet ist.'))}
+for(const g of new Set(D.liste.filter(d=>!d.vor).map(d=>d.grund)))teile.push(gruppe('Nicht vorgeschlagen: '+g,D.liste.filter(d=>d.grund===g),'Diese sind schon draußen. Tipp an, was doch hinein soll.'));
+function zeichne(){let n=0;for(const{d,b,li}of zeilen.values()){const j=drin(d);n+=j;b.classList.toggle('raus',!j);b.setAttribute('aria-pressed',j);b.lastChild.textContent=j?'drin':d.vor?'gestrichen':'draußen';li.hidden=filter!=='alle'&&(filter==='drin')!==j}
+  for(const s of teile){const j=s.ds.filter(drin).length;s.querySelector('small').textContent=s.ds.length?j+' von '+s.ds.length+' drin':'';s.hidden=filter!=='alle'&&!s.ds.some(d=>(filter==='drin')===drin(d))}
+  $('zahl').textContent=wahlDa?n+' drin, '+(D.liste.length-n)+' draußen':''}
+async function tippe(d,b){if(!sammlung||!wahlDa||b.disabled)return;const war=drin(d);b.disabled=true;wahl.set(d.id,!war);laufend++;zeichne();melde('Speichert …');
+  try{await sammlung.doc(d.id).set({drin:!war,am:new Date().toISOString()});laufend--;if(!laufend)melde('Gespeichert')}
+  catch(e){laufend--;wahl.set(d.id,war);melde('„'+d.name+'“ wurde nicht gespeichert. Bitte noch einmal antippen.',1)}
+  b.disabled=false;zeichne()}
+for(const f of['alle','drin','raus'])$('f-'+f).onclick=()=>{filter=f;for(const g of['alle','drin','raus'])$('f-'+g).setAttribute('aria-pressed',g===f);zeichne()};
+zeichne();
+(async()=>{const uhr=setTimeout(()=>melde('Die Auswahl lädt gerade nicht. Streichen geht erst, wenn sie da ist.',1),12000);
+  const tot=()=>{clearTimeout(uhr);wahlDa=false;for(const{b}of zeilen.values())b.disabled=true;zeichne();melde('Speichern geht hier nicht. Öffne die Seite in der Claude-App, angemeldet mit deinem Konto.',1)};
+  const db=window.claude?await claude.use('db').catch(()=>null):null;if(!db)return tot();sammlung=db.collection('wahl');
+  sammlung.onSnapshot(s=>{if(s.metadata.fromCache)return;clearTimeout(uhr);const erst=!wahlDa;wahlDa=true;
+    if(!laufend){wahl.clear();for(const x of s.docs){const v=x.data()?.drin;if(typeof v==='boolean')wahl.set(x.id,v)}}
+    if(erst){for(const{b}of zeilen.values())b.disabled=false;melde('Bereit, jeder Tipp wird gespeichert')}zeichne()},tot)})();
+}</script></body></html>
