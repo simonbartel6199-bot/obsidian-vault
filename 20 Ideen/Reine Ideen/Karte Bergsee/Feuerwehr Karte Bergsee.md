@@ -61,7 +61,7 @@ Von den Bauplätzen liegen Läden und Gewerbe Ost (8,0 min), Krankenhaus (8,0) u
 | **Nur die Hauptwache**, zum Vergleich | 99,2 %, ab dem Notruf 92,5 % |
 | **Nachts mit Freiwilligen**, 4 Minuten bis zum Ausrücken | 95,8 % |
 | **Nachts mit Freiwilligen**, 5 Minuten | 78,9 % |
-| **Nachts mit Freiwilligen**, 6 Minuten | 49,2 % |
+| **Nachts mit Freiwilligen**, 6 Minuten | 49,1 % |
 
 **Nachts** rücken nach dem Entwurf in [[Idee Feuerwache]] Freiwillige aus, die erst zur Wache kommen müssen. Hessen rechnet dafür mit [5 Minuten](https://www.feuerwehr-hessen.de/medias/pdf-downloads/bedarfsplanung-2015-06-11.pdf). Dann reichen 10 Minuten nur noch für knapp vier Fünftel der Einwohner.
 

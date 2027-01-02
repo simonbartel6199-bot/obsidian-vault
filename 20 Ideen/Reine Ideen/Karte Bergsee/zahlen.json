@@ -2399,7 +2399,7 @@
   }
  },
  "stadt": {
-  "einwohner": 51900,
+  "einwohner": 52000,
   "viertel": {
    "Altstadt": {
     "ha": 199.0,
@@ -2411,7 +2411,7 @@
    },
    "Kurviertel": {
     "ha": 91.0,
-    "einwohner": 1400
+    "einwohner": 1500
    },
    "Bahnhofsviertel": {
     "ha": 124.0,
@@ -2621,7 +2621,7 @@
   },
   "klosterpark_ha": 43.6,
   "klostergarten_ha": 2.9,
-  "baeume": 15690,
+  "baeume": 15810,
   "gassen": {
    "Altstadt": {
     "einwohner": 11500,
@@ -3089,13 +3089,13 @@
     "tiefster_block_m": 58
    },
    "Kurviertel": {
-    "einwohner": 1400,
+    "einwohner": 1500,
     "haeuser": {
      "Villen": {
-      "haeuser": 210,
-      "geschosse": 3,
-      "nutzflaeche_ha": 11.3,
-      "platz_ew": 1400
+      "haeuser": 321,
+      "geschosse": 2.3,
+      "nutzflaeche_ha": 12.7,
+      "platz_ew": 1500
      }
     },
     "gassen": 40,
@@ -3113,7 +3113,7 @@
     ],
     "bauland_ha": 29.6,
     "gassen_ha": 4.9,
-    "ew_je_ha_block": 47,
+    "ew_je_ha_block": 51,
     "bruecken": 0,
     "bachbruecken": 0,
     "treppen": 0,
@@ -3134,7 +3134,16 @@
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 0.9,
-    "gezeichnet": {},
+    "gezeichnet": {
+     "haeuser": 321,
+     "stile": {
+      "Antike Villa mit Säulenvorbau": 279,
+      "Antike Villa mit Innenhof": 32,
+      "Antikes Haus am Ufer": 10
+     },
+     "geschosse": 2.26,
+     "grundflaeche_ha": 7.8
+    },
     "tiefster_block_m": 47
    },
    "Ostviertel": {
@@ -3253,11 +3262,11 @@
   },
   "bau": {
    "bedarf": {
-    "jahrgang": 597,
-    "grund": 2387,
-    "mittel": 3581,
-    "oben": 716,
-    "beruf": 1074
+    "jahrgang": 598,
+    "grund": 2392,
+    "mittel": 3588,
+    "oben": 718,
+    "beruf": 1076
    },
    "schulzentrum": {
     "Grundschule": 200,
@@ -4169,7 +4178,7 @@
     "laengste": 10.1,
     "anteil": 99.9,
     "streng": 95.1,
-    "ew": 1400
+    "ew": 1500
    },
    "Bahnhofsviertel": {
     "mittel": 5.5,

@@ -148,13 +148,13 @@ Simon wünscht sich die drei Bauten und nennt Bath als Vorbild. Lage und Maße s
 - **Tempelruine:** Die Größe kommt von der [Maison Carrée](https://multimedia.inrap.fr/atlas/Nimes/sites/3415/Parvis-de-la-Maison-Carree), deren Säulen rund 9 m hoch sind. Eine Allee führt vom Kloster dorthin.
 
 ## Schulen
-In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 51.900 Einwohnern sind das 597 Kinder je Jahrgang.
+In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 52.000 Einwohnern sind das 598 Kinder je Jahrgang.
 
 | Stufe | Kinder | Plätze |
 |---|---|---|
-| **Grundschule, 4 Jahrgänge** | 2.387 | 2.470 |
-| **Klasse 5 bis 10 und Oberstufe** (40 % in der Oberstufe) | 4.297 | 4.360 |
-| **Berufsschule** (60 % nach Klasse 10) | 1.074 | 1.100 |
+| **Grundschule, 4 Jahrgänge** | 2.392 | 2.470 |
+| **Klasse 5 bis 10 und Oberstufe** (40 % in der Oberstufe) | 4.306 | 4.360 |
+| **Berufsschule** (60 % nach Klasse 10) | 1.076 | 1.100 |
 
 **Schulzentrum:** Grundschule 200, Förderschule 140, Hauptschule 260, Realschule 480, Gesamtschule 920, Gymnasium 750, Berufsschule 1.100, zusammen 3.850 Plätze. Seine Grundschule ist für Mühlen- und Klosterviertel gedacht.
 

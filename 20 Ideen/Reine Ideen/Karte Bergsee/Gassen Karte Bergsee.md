@@ -31,7 +31,7 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 
 ## Wie viele Menschen passen in die Stadt?
 
-**Ergebnis:** Mit den niedrigeren Häusern passen rund **51.900** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben. Ziel sind rund 50.000, auch 55.000 sind für Simon okay. Gezählt sind die gezeichneten Häuser. Nur im Kurviertel sowie an Westhang, Südrand und Ostrand ist noch geschätzt.
+**Ergebnis:** Mit den niedrigeren Häusern passen rund **52.000** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben. Ziel sind rund 50.000, auch 55.000 sind für Simon okay. Gezählt sind die gezeichneten Häuser. Nur an Westhang, Südrand und Ostrand ist noch geschätzt.
 
 | Viertel | Einwohner | vorher Platz für | Geschosse im Mittel | Wohnanteil |
 |---|---|---|---|---|
@@ -43,11 +43,11 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 | **Südviertel** | 4.600 | 5.000 | 3,3 | 70 % |
 | **Klosterviertel** | 2.500 | 2.900 | 2,2 | 70 % |
 | **Mühlenviertel** | 1.900 | 1.900 | 2 | 3 je Haus, 8 je Hof |
-| **Kurviertel** | 1.400 | 1.400 | 3 | 60 % |
+| **Kurviertel** | 1.500 | 1.400 | 2,3 | 60 % |
 | **Ostviertel** | 4.800 | 4.400 | 2,3 und 2 | 80 %, außen 3 je Haus |
 | **Westviertel** | 0 | 0 | 1,6 | keine Wohnungen |
 | **Westhang, Südrand, Ostrand** | 1.300 | 1.300 | | noch nicht gezeichnet |
-| **zusammen** | **51.900** | **54.900** | | |
+| **zusammen** | **52.000** | **54.900** | | |
 
 Welche Geschosszahl für welchen Baustil üblich wäre, steht in [[Baustile Karte Bergsee]].
 
@@ -265,7 +265,14 @@ Hier stehen 634 freistehende Einfamilienhäuser mit großen Gärten, im Mittel a
 - **Campingstraße (N 647):** hinter dem Campingplatz.
 - **Villenstraße (N 645), Gleisweg (N 646), Pensionsweg (N 648):** für Villen und kleine Pensionen.
 
-Rund 210 Villen. Parks, Bäder und Campingplatz brauchen hier viel Platz, der Hang im Nordwesten ist bis 28 % steil und bleibt frei. Deshalb passen nur rund 1.400 Einwohner hinein.
+### Häuser im Kurviertel *(Entwurf)*
+| Stil | Häuser | Wo |
+|---|---|---|
+| **Antike Villen mit Säulenvorbau** | 280 | an allen Straßen, frei in Gärten, 15 bis 20 m breit, mit 5 m tiefem Vorgarten |
+| **Antike Villen mit Innenhof** | 32 | in den tieferen Blöcken, 21 bis 26 m breit, zwei Geschosse |
+| **Häuser am Ufer** | 10 | an der Uferpromenade, mit Läden, Lokalen und kleinen Pensionen |
+
+Im Mittel haben sie 2,3 Geschosse. Maße und Mischung sind Vorschläge von Claude. Parks, Bäder und Campingplatz brauchen hier viel Platz, der Hang im Nordwesten ist bis 28 % steil und bleibt frei. Deshalb passen nur rund 1.500 Einwohner hinein.
 
 ## Ostviertel
 
@@ -316,5 +323,5 @@ Jede Gasse hängt am Netz, keine führt über einen Bauplatz oder ins Wasser, de
 
 ## Offen
 - Wer in die Gassen fahren darf. Vorschlag: nur Anlieger, Lieferungen am Morgen, Müllabfuhr und Rettung.
-- Häuser im Kurviertel, Brunnen auf den Plätzen.
+- Brunnen auf den Plätzen.
 - Westhang, Südrand und Ostrand mit Feldern und Höfen.
