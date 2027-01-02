@@ -56,7 +56,7 @@ Von den Bauplätzen liegen Läden und Gewerbe Ost (8,0 min), Krankenhaus (8,0) u
 |---|---|
 | **Stand jetzt** | 99,8 % |
 | **Altstadttunnel gesperrt** | 99,6 % |
-| **Uhr läuft schon ab dem Notruf**, mit 1,5 Minuten Gespräch | 99,2 % |
+| **Uhr läuft schon ab dem Notruf**, mit 1,5 Minuten Gespräch | 99,3 % |
 | **Alle fahren 20 % langsamer** | 99,2 % |
 | **Nur die Hauptwache**, zum Vergleich | 99,1 %, ab dem Notruf 92,6 % |
 | **Nachts mit Freiwilligen**, 4 Minuten bis zum Ausrücken | 95,7 % |

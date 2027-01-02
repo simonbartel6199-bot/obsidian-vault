@@ -36,7 +36,7 @@ VIERTEL = [
     ("Hafenviertel", "belle", 53.1, [(17370, 41900), (17100, 41220)], "Belle Époque: helle Häuser mit Mansarddach und Balkonen, Kaufhäuser und Cafés am Fähranleger und am Stadion"),
     ("Kurviertel", "villa", 15.4, [(16300, 41250), (16700, 40920)], "Villen und Häuser im antiken Historismus, Kurhaus, Kurparks, römisches Bad, Wellnessbad, am Westrand der Campingplatz"),
     ("Bahnhofsviertel", "bahn", 67.0, [(16950, 42500)], "Gründerzeit: Stuckfassaden mit Läden im Erdgeschoss, Passagen, Büros, an der Grenze zum Kurviertel das Kurhotel"),
-    ("Theaterviertel", "beaux", 64.4, [(17200, 43500)], "Beaux-Arts: Theater, Museen, römisches Amphitheater, Häuser aus hellem Stein"),
+    ("Theaterviertel", "beaux", 68.2, [(17200, 43500)], "Beaux-Arts: Theater, Museen, römisches Amphitheater, Häuser aus hellem Stein"),
     ("Barockviertel", "barock", 55.6, [(18000, 43600)], "barocke Stadterweiterung vor der Altstadt: Ämter, Bürgerhäuser, Stadtpark"),
     ("Südviertel", "wohn", 87.9, [(18550, 43830)], "Art déco: Häuser um Höfe, Art-déco-Hotel, Jugendstilbad, dazu die ältere Markthalle"),
     ("Klosterviertel", "barock2", 17.5, [(19600, 43500), (19600, 42870), (19600, 43100)], "romanische Steinhäuser dicht am Kloster, weiter außen Rundbogenstil; Klosterkirche, Klostergarten und Klosterpark mit römischer Tempelruine"),
@@ -48,7 +48,7 @@ VIERTEL = [
     ("Ostrand", "rand", 1.5, [(21700, 43400), (22300, 42000), (21100, 40800)], "lose bebaut, Felder und Höfe, Hauptfriedhof, Badestrand"),
 ]
 FARBE = dict(alt="#d9986a", belle="#e9b7ae", bahn="#dfa9b8", villa="#d5dca8", beaux="#e6cf9a", barock="#ecd98c", wohn="#dcc4b0", barock2="#cfd9a0", werk="#c3bcc6", neogotik="#cdb7d3", rand="#e3e6c8")
-GRENZE_EW = 50000
+GRENZE_EW = 55000      # Ziel sind rund 50.000, auch 55.000 sind in Ordnung (Simon, 01.01.2027, 22:53: „55.000 sind auch okay“)
 TUNNEL_L1 = ((20600, 42445), (16808, 41106))      # hier liegt die Uferstraße wieder auf der alten Höhe, dazwischen Rampe, Tunnel, Rampe
 TUNNEL_L3 = (19336, 43465)      # hier beginnt die Rampe des Zubringers
 SEEUFER = [("Uferpark", "#9cc46a", 0, 16900), ("Promenade", "#e2cfa4", 16900, 17540), ("Hafen mit Fähranleger", "#c98f5a", 17540, 17860), ("Altstadtkai", "#cfc6b8", 17860, 19333), ("Promenade am Kloster und Ostufer", "#e2cfa4", 19333, 20975)]      # Abschnitte nach x; danach folgt der Badestrand

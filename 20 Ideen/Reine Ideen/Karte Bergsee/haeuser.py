@@ -1,9 +1,10 @@
-"""Karte Bergsee: Häuser in den dichten Blöcken, Viertel für Viertel. Gezeichnet sind Altstadt, Klosterviertel, Barockviertel und Südviertel.
+"""Karte Bergsee: Häuser in den dichten Blöcken, Viertel für Viertel. Gezeichnet sind Altstadt, Klosterviertel, Barockviertel, Südviertel und Theaterviertel.
 
 Vorgabe (Simon, 01.01.2027, 22:53, 22:58 und 23:27): Die Altstadt wird „malerisch schön mit Fachwerk, aber nicht nur“, dazu Steinhäuser an Dom und Marktplatz und Renaissancegiebel an der Einkaufsstraße. Die Stadt bleibt flach: ein bis drei Geschosse weniger als üblich.
 Im Klosterviertel stehen dicht am Kloster romanische Steinhäuser, weiter außen Häuser im Rundbogenstil des 19. Jahrhunderts (Simon, 01.01.2027, 22:53 und 22:58).
 Im Barockviertel stehen barocke Bürgerhäuser mit Mansarddach in geraden Reihen, an den breiten Straßen dazwischen Palais („Barock ist klar“, Simon, 01.01.2027, 22:53).
 Im Südviertel stehen Art-déco-Häuser mit flachen Dächern geschlossen um Höfe, an manchen Ecken mit Stufenturm (Simon, 01.01.2027, 22:53).
+Im Theaterviertel stehen Beaux-Arts-Häuser aus hellem Stein in strengen Achsen, an Oper, Museum und breiten Straßen Palais mit Säulen, an manchen Ecken Häuser mit Kuppel (Simon, 01.01.2027, 22:58: „Ja. Das passt so.“).
 Alle Häuser sind dem Stil entsprechend reich verziert. Das steht in den Notizen und wird nicht gezeichnet (Simon, 02.01.2027, 08:20).
 So entsteht ein Block: Die Häuser stehen mit der Front an der Gasse, Haus an Haus, ab und zu mit einer Hofeinfahrt. Hinten bleiben Höfe und Gärten. Gleiche Gassen, gleiches Ergebnis. Maße sind Vorschläge von Claude (Entwurf). 1 Einheit = 1 m.
 """
@@ -15,12 +16,15 @@ import verkehr as V, bloecke as BL
 MASSE = {"Altstadt": {0: ((6.2, 8.8), (10, 12.5), (2, 2, 2, 3, 3), .22), 1: ((9.5, 14.5), (11, 13), (2, 2, 3, 3, 3, 4), .26)},
          "Klosterviertel": {"romanisch": ((7, 10.5), (9.5, 12), (2, 2, 2, 3), .25), "rundbogen": ((12, 17), (11, 13.5), (2, 2, 2, 2, 3), 1)},
          "Barockviertel": {0: ((9.5, 14.5), (11, 13), (2, 3, 3, 3, 4), .2)},
-         "Südviertel": {0: ((15, 21), (11.5, 13.5), (3, 3, 3, 4), .22)}}
+         "Südviertel": {0: ((15, 21), (11.5, 13.5), (3, 3, 3, 4), .22)},
+         "Theaterviertel": {0: ((16, 22), (12, 14), (3, 3, 4, 4), .2)}}
+SAEULEN = ((25, 33), (14.5, 17), .12, .6)      # Breite, Tiefe, Anteil der Beaux-Arts-Palais an breiten Straßen und nahe Oper, Museum, Schauspielhaus, Bibliothek und Amphitheater
+KUPPEL = .45      # Anteil der langen Blockseiten im Theaterviertel, an deren Anfang ein Eckhaus mit Kuppel steht
 PALAIS = ((20, 27), (13.5, 15.5), .16)      # Breite, Tiefe und Anteil der Palais an Hauptstraßen und Boulevards im Barockviertel
 ECKTURM = .4      # Anteil der langen Blockseiten im Südviertel, an deren Anfang ein Haus mit Stufenturm steht
 ABSTAND = (24, 48)      # Gartenabstand neben den freistehenden Häusern im Rundbogenstil
 # Stil: Name, Dachfarbe auf der Karte, Anteil mit Giebel zur Straße
-STIL = [("Fachwerk", "#a84e36", .5), ("Gotisches Steinhaus", "#77736e", .7), ("Renaissancehaus", "#cf8a3f", .85), ("Verputztes Bürgerhaus", "#c4725a", .25), ("Romanisches Steinhaus", "#8a6a4a", .6), ("Haus im Rundbogenstil", "#d98a5c", .35), ("Barockes Bürgerhaus", "#b8604a", 0), ("Barockpalais", "#5d6e88", 0), ("Art-déco-Haus", "#5f9f98", 0), ("Art-déco-Eckhaus mit Stufenturm", "#d6a53c", 0)]
+STIL = [("Fachwerk", "#a84e36", .5), ("Gotisches Steinhaus", "#77736e", .7), ("Renaissancehaus", "#cf8a3f", .85), ("Verputztes Bürgerhaus", "#c4725a", .25), ("Romanisches Steinhaus", "#8a6a4a", .6), ("Haus im Rundbogenstil", "#d98a5c", .35), ("Barockes Bürgerhaus", "#b8604a", 0), ("Barockpalais", "#5d6e88", 0), ("Art-déco-Haus", "#5f9f98", 0), ("Art-déco-Eckhaus mit Stufenturm", "#d6a53c", 0), ("Beaux-Arts-Haus", "#a8906a", 0), ("Beaux-Arts-Palais mit Säulen", "#8c5a7c", 0), ("Beaux-Arts-Eckhaus mit Kuppel", "#3f8f86", 0)]
 HOF, NAH_PLATZ, NAH_EINKAUF, NAH_KLOSTER, ETAGE = "#d5d3a6", 22, 20, 115, 2.9      # Farbe der Höfe; so nah an Dom und Markt stehen Steinhäuser, so nah an der Einkaufsstraße Renaissancehäuser, so nah am Kloster romanische Häuser
 
 
@@ -77,11 +81,12 @@ def anlegen(s, e, start):
     n = e["name"]; rng = np.random.default_rng(start); e["bauten"] = []
     if n not in MASSE: return
     B = [q for q in s["bau"]["plaetze"] if not q["frei"]]; dom = [np.asarray(q["p"]) for q in s["plaetze"] if q["name"] == "Domplatz"] + [q["grund"] for q in B if q["name"] in ("Marktplatz", "Domgarten")]; stein = cKDTree(np.vstack([V.gleich(BL._zu(p), 2) for p in dom])); kauf = cKDTree(V.gleich(s["bau"]["einkauf"], 2)); ufer = cKDTree(V.gleich(next(w for w in s["wege"] if w["nr"] == "B 11")["p"], 3)); boul = cKDTree(np.vstack([V.gleich(w["p"], 3) for w in s["wege"] if w["art"] == "boulevard"]))
-    alt = n == "Altstadt"; K = s["kloster"]; kloster = cKDTree(np.vstack([V.gleich(BL._zu(np.asarray(p)), 3) for p in KLOSTER(s)])); barock, deco = n == "Barockviertel", n == "Südviertel"; reihe = alt or barock or deco
-    park = cKDTree(np.vstack([V.gleich(BL._zu(next(q["grund"] for q in B if q["name"] == "Stadtpark")), 2)] + [V.gleich(np.asarray(p), 2) for p in BACH(s)]) if barock else np.vstack([V.gleich(np.asarray(p), 2) for p in BACH(s)]) if deco else V.gleich(BL._zu(np.asarray(K["park"])), 2)); breit = cKDTree(np.vstack([V.gleich(np.asarray(w["p"])[:, :2], 3) for w in s["wege"] if w["art"] == "boulevard"] + [V.gleich(np.asarray(w["p"])[:, :2], 3) for w in e["wege"] if w["art"] == "haupt"]))
+    alt = n == "Altstadt"; K = s["kloster"]; kloster = cKDTree(np.vstack([V.gleich(BL._zu(np.asarray(p)), 3) for p in KLOSTER(s)])); barock, deco = n == "Barockviertel", n == "Südviertel"; beaux = n == "Theaterviertel"; reihe = alt or barock or deco or beaux
+    kultur = cKDTree(np.vstack([V.gleich(BL._zu(q["grund"]), 3) for q in B if q["name"] in ("Oper", "Großes Museum", "Schauspielhaus", "Stadtbibliothek und Volkshochschule", "Römisches Amphitheater")]))
+    park = cKDTree(np.vstack([V.gleich(BL._zu(next(q["grund"] for q in B if q["name"] == "Stadtpark")), 2)] + [V.gleich(np.asarray(p), 2) for p in BACH(s)]) if barock else np.vstack([V.gleich(np.asarray(p), 2) for p in BACH(s)]) if deco or beaux else V.gleich(BL._zu(np.asarray(K["park"])), 2)); breit = cKDTree(np.vstack([V.gleich(np.asarray(w["p"])[:, :2], 3) for w in s["wege"] if w["art"] == "boulevard"] + [V.gleich(np.asarray(w["p"])[:, :2], 3) for w in e["wege"] if w["art"] == "haupt"]))
     for b in e["bloecke"]:
         if b["nutz"] not in ("haus", "zeile"): continue
-        rom = not reihe and np.min(kloster.query(b["p"])[0]) < NAH_KLOSTER; (b0, b1), (t0, t1), ge, hof = MASSE[n][b["zone"] if reihe else "romanisch" if rom else "rundbogen"]; p = b["p"]; luft = 7 if not (reihe or rom) else 0; dreh = 1 if (p[:, 0] * np.roll(p[:, 1], -1) - p[:, 1] * np.roll(p[:, 0], -1)).sum() > 0 else -1; schmal = GA._kasten(p)[3]; im = lambda x: BL._in(p, x).all()
+        rom = not reihe and np.min(kloster.query(b["p"])[0]) < NAH_KLOSTER; (b0, b1), (t0, t1), ge, hof = MASSE[n][b["zone"] if reihe else "romanisch" if rom else "rundbogen"]; p = b["p"]; luft = 7 if not (reihe or rom) else 0; dreh = 1 if (p[:, 0] * np.roll(p[:, 1], -1) - p[:, 1] * np.roll(p[:, 0], -1)).sum() > 0 else -1; schmal = GA._kasten(p)[3]; im = (lambda x: BL._in(p, x).all() and BL._in(p, x + (x.mean(0) - x) * .04).all()) if beaux else lambda x: BL._in(p, x).all()
         da = [_merk(o) for o in [q["p"] for q in e["zeile"] if np.hypot(*(q["m"] - b["m"])) < 160] + [q["grund"] for q in B if np.hypot(*(q["mitte"] - b["m"])) < 320]]; neu = []
         tief = min(t1, max(6.5, schmal * (.42 if schmal > 24 else .8)))
         for q in _seiten(p):
@@ -89,20 +94,24 @@ def anlegen(s, e, start):
             while t < L - b0 * .7:
                 br = float(rng.uniform(b0, b1)); rest = L - t
                 if rest < br + b0 * .8: br = rest - .5 if rest < b1 * 1.25 else rest / 2
-                if not alt and park.query(q[min(len(q) - 1, int((t + br / 2) * 2))])[0] < (16 if barock or deco else 7): t += 2; continue      # zu Klosterpark, Stadtpark und Bach hin liegen die Gärten
+                if not alt and park.query(q[min(len(q) - 1, int((t + br / 2) * 2))])[0] < (16 if barock or deco or beaux else 7): t += 2; continue      # zu Klosterpark, Stadtpark und Bach hin liegen die Gärten
                 if barock and rest > 34 and rng.random() < PALAIS[2] and breit.query(q[int((t + 12) * 2)])[0] < 27:
                     pb = float(rng.uniform(*PALAIS[0])); h = _haus(q, t, pb, min(schmal * .42, float(rng.uniform(*PALAIS[1]))), dreh, im, da)
+                    if h: h["palais"] = True; t += round(pb * 2) / 2; da.append(_merk(h["p"])); neu.append(h); continue
+                kuppel = beaux and t < 1 and L > 45 and breit.query(q[0])[0] < 27 and rng.random() < KUPPEL
+                if beaux and not kuppel and rest > 42 and rng.random() < SAEULEN[3 if kultur.query(q[int((t + 14) * 2)])[0] < 40 else 2] and (breit.query(q[int((t + 14) * 2)])[0] < 27 or kultur.query(q[int((t + 14) * 2)])[0] < 40):
+                    pb = float(rng.uniform(*SAEULEN[0])); h = _haus(q, t, pb, min(schmal * .42, float(rng.uniform(*SAEULEN[1]))), dreh, im, da)
                     if h: h["palais"] = True; t += round(pb * 2) / 2; da.append(_merk(h["p"])); neu.append(h); continue
                 turm = deco and t < 1 and L > 45 and rng.random() < ECKTURM
                 h = _haus(q, t, br, min(tief, float(rng.uniform(t0, t1))), dreh, im, da, luft)
                 if h is None and br > b0: h = _haus(q, t, b0, min(tief, t0), dreh, im, da, luft); br = b0
                 if h is None: t += 1; continue
-                h["turm"] = turm
+                h["turm"] = turm or kuppel
                 t += round(br * 2) / 2; da.append(_merk(h["p"])); neu.append(h)
                 if rng.random() < hof: t += 3.5 if not luft else float(rng.uniform(*ABSTAND))
         for h in neu:
-            f = h["front"] + h["s"] * -4; d = stein.query(f)[0]; st = (7 if h.get("palais") else 6) if barock else (9 if h["turm"] else 8) if deco else (4 if rom else 5) if not alt else 1 if d < NAH_PLATZ else 2 if kauf.query(f)[0] < NAH_EINKAUF else 3 if rng.random() < (.12 if b["zone"] == 0 else .62 if boul.query(f)[0] < 45 else .38) else 0
-            g = int(rng.choice((3, 3, 3, 4) if st in (1, 2) else (3,) if st == 7 else (4,) if st == 9 else ge)); giebel = h["breit"] < (12.5 if alt else 14) and rng.random() < STIL[st][2]; x = h["s"] if giebel else h["r"] * dreh; l, br = (h["tief"], h["breit"]) if giebel else (h["breit"], h["tief"])
+            f = h["front"] + h["s"] * -4; d = stein.query(f)[0]; st = (7 if h.get("palais") else 6) if barock else (11 if h.get("palais") else 12 if h["turm"] else 10) if beaux else (9 if h["turm"] else 8) if deco else (4 if rom else 5) if not alt else 1 if d < NAH_PLATZ else 2 if kauf.query(f)[0] < NAH_EINKAUF else 3 if rng.random() < (.12 if b["zone"] == 0 else .62 if boul.query(f)[0] < 45 else .38) else 0
+            g = int(rng.choice((3, 3, 3, 4) if st in (1, 2) else (3,) if st == 7 else (4,) if st in (9, 12) else (3,) if st == 11 else ge)); giebel = h["breit"] < (12.5 if alt else 14) and rng.random() < STIL[st][2]; x = h["s"] if giebel else h["r"] * dreh; l, br = (h["tief"], h["breit"]) if giebel else (h["breit"], h["tief"])
             e["bauten"].append(dict(m=h["m"], p=h["p"], l=l, b=br, w=float(np.arctan2(x[1], x[0])), h=round(g * ETAGE + .6, 1), g=g, stil=st, giebel=bool(giebel), zone=b["zone"], ufer=bool(ufer.query(h["m"])[0] < BL.UFERZEILE + 22), breit=h["breit"], tief=h["tief"], vorn=h["s"], block=b))
         # Bäume in den Höfen
         if neu:
@@ -143,14 +152,14 @@ def zeichen(e): return [(f, 26, n) for i, (n, f, _) in enumerate(STIL) if any(h[
 
 
 def ansicht(s):
-    """Für die 3D-Ansicht: x, y, Länge am First, Breite, Drehung, Traufhöhe, Geschosse, Stil (+10 = Giebel zur Straße, +20 und +40 = Seite am Anfang oder Ende steht frei). Die Straße liegt am Anfang der Länge, wenn der Giebel vorn ist, sonst am Anfang der Breite."""
+    """Für die 3D-Ansicht: x, y, Länge am First, Breite, Drehung, Traufhöhe, Geschosse, Stil (+100 = Giebel zur Straße, +200 und +400 = Seite am Anfang oder Ende steht frei). Die Straße liegt am Anfang der Länge, wenn der Giebel vorn ist, sonst am Anfang der Breite."""
     aus = []
     for e in s["gassen"].values():
         if not e["bauten"]: continue
         nah = cKDTree([h["m"] for h in e["bauten"]])
         for h in e["bauten"]:
             r = np.array([np.cos(h["w"]), np.sin(h["w"])]); q, l = (np.array([-r[1], r[0]]), h["b"]) if h["giebel"] else (r, h["l"])
-            frei = [not any(BL._in(e["bauten"][j]["p"], h["m"] + k * q * (l / 2 + 4))[0] for j in nah.query_ball_point(h["m"] + k * q * (l / 2 + 4), 11)) for k in (-1, 1)]; aus += [round(float(h["m"][0]), 1), round(float(h["m"][1]), 1), round(h["l"], 1), round(h["b"], 1), round(h["w"], 2), h["h"], h["g"], h["stil"] + 10 * h["giebel"] + 20 * frei[0] + 40 * frei[1]]
+            frei = [not any(BL._in(e["bauten"][j]["p"], h["m"] + k * q * (l / 2 + 4))[0] for j in nah.query_ball_point(h["m"] + k * q * (l / 2 + 4), 11)) for k in (-1, 1)]; aus += [round(float(h["m"][0]), 1), round(float(h["m"][1]), 1), round(h["l"], 1), round(h["b"], 1), round(h["w"], 2), h["h"], h["g"], h["stil"] + 100 * h["giebel"] + 200 * frei[0] + 400 * frei[1]]
     return aus
 
 
