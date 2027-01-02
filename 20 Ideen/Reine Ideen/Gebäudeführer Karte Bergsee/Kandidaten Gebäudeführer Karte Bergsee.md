@@ -13,9 +13,11 @@ tags: [idee]
 
 „Die Brauerei, das Pflegeheim und den SB-Supermarkt hab ich mit reingenommen. Dem Campingplatz würde ich auch ein Bauwerksbuch geben, damit die Wege und Gebäude konsistent begehbar sind. Dafür findest du in der Lundharde ein Beispiel (das kannst du verlinken, damit man später es schneller findet wenn man es anlegt). Die Stadtwerke hab ich auch drin, weil sie in einem historischen Gebäude sitzen, das Pflegeheim wird romanisch, den Supermarkt würde ich als Bauwerksbuch anlegen weil ich ein paar lustige Ideen dafür habe. Gestrichen hab ich nichts.“ (Simon, 02.01.2027, 09:16)
 
+„Die Feuerwehr wird ausführlicher und bekommt ein Dienstgebäudebuch. Der Bauhof bleibt C“ (Simon, 02.01.2027, zur Insel)
+
 Zum Streichen: [Auswahlseite](https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg) (privat, nur mit Simons Konto)
 
-**Stand:** 91 drin, 0 von Simon gestrichen.
+**Stand:** 92 drin, 0 von Simon gestrichen.
 
 - **Platz** ist die Nummer auf dem Stadtplan. Die Gebäude im Inseldorf haben keine Nummern, sie stehen in [[Inseldorf Karte Bergsee]]. Dass es sie gibt, ist ein Vorschlag von Claude, den Simon noch nicht bestätigt hat. Alle Namen sind Arbeitsnamen.
 - **Stufe:** A = volle Beschreibung, B = knappere Beschreibung, C = Stichpunkte, E = Ensemble, also viele ähnliche Häuser als ein Eintrag, G = bekommt ein eigenes Buch.
@@ -161,7 +163,8 @@ Zum Streichen: [Auswahlseite](https://claude.ai/artifact/64EjYiGSP3qLrucM5VPkPg)
 | 1309 | **Fischerei mit Netzhaus und Räucherei** | – | C | am Bootshafen |
 | 1310 | **Bunte Häuser am Hafen und im Ostdorf** | – | E | rund 510 Putzhäuser mit flachen Ziegeldächern |
 | 1311 | **Villen und Pensionen im Seebad** | – | E | rund 220 Häuser der Belle Époque, auch auf der Höhe |
-| 2405 | **Feuerwehr und Bauhof der Insel** | – | C | eigene Freiwillige Feuerwehr, 25 m über dem See |
+| 2405 | **Feuerwehr der Insel** | – | G | eigene Freiwillige Feuerwehr, 25 m über dem See |
+| 1312 | **Bauhof der Insel** | – | C | auf demselben Grundstück wie die Feuerwehr |
 | 2408 | **Wasserwerk der Insel** | – | C | 41 m über dem See |
 | 2409 | **Pumpwerk der Insel** | – | C | 2 m über dem See |
 
@@ -172,7 +175,7 @@ Noch keine Gebäude auf der Karte.
 Noch keine Gebäude auf der Karte.
 
 ## Eigene Bücher
-Diese Kandidaten haben Stufe G: Kathedrale mit Domplatz, Fußballstadion am Wasser, Campingplatz, Arena zwischen den Häusern, Kloster mit romanischer Klosterkirche, Feuerwache, SB-Warenhaus. Campingplatz und SB-Warenhaus hat Simon festgelegt (02.01.2027), die übrigen sind Vorschläge von Claude. Regeln: [[Leitfaden Bauwerksbuch]], für die Feuerwache [[Leitfaden Dienstgebaeudebuch]].
+Diese Kandidaten haben Stufe G: Kathedrale mit Domplatz, Fußballstadion am Wasser, Campingplatz, Arena zwischen den Häusern, Kloster mit romanischer Klosterkirche, Feuerwache, SB-Warenhaus, Feuerwehr der Insel. Campingplatz, SB-Warenhaus und die Feuerwehr der Insel hat Simon festgelegt (02.01.2027), die übrigen sind Vorschläge von Claude. Regeln: [[Leitfaden Bauwerksbuch]], für die Feuerwachen [[Leitfaden Dienstgebaeudebuch]].
 
 - **Campingplatz, Beispiel in der Lundharde:** [[Campingbuch_der_Lundharde|Campingbuch der Lundharde]]. Am besten passt Kapitel 4, der Platz am See mit 149 Stellplätzen; hier sind es rund 150. Dazu gehören der [[10 Welten/Lundharde/Plaene/Orte/Camping_See_Plan.svg|Platzplan See]] mit seinem Skript `Camping_See_Plan.py` im selben Ordner und der [[10 Welten/Lundharde/Plaene/Orte/Camping_Kueste_Plan.svg|Platzplan Küste]]. Ziel laut Simon: Wege und Gebäude sind „konsistent begehbar“.
 - **SB-Warenhaus:** Simon hat dafür „ein paar lustige Ideen“, sie stehen noch aus.

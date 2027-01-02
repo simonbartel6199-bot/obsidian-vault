@@ -98,7 +98,8 @@ LISTE = [
  (1309, "Inseldorf", "Fischerei mit Netzhaus und Räucherei", "", "C", "am Bootshafen", "2027-01-02"),
  (1310, "Inseldorf", "Bunte Häuser am Hafen und im Ostdorf", "", "E", "rund 510 Putzhäuser mit flachen Ziegeldächern", "2027-01-02"),
  (1311, "Inseldorf", "Villen und Pensionen im Seebad", "", "E", "rund 220 Häuser der Belle Époque, auch auf der Höhe", "2027-01-02"),
- (2405, "Inseldorf", "Feuerwehr und Bauhof der Insel", "", "C", "eigene Freiwillige Feuerwehr, 25 m über dem See"),
+ (2405, "Inseldorf", "Feuerwehr der Insel", "", "G", "eigene Freiwillige Feuerwehr, 25 m über dem See"),
+ (1312, "Inseldorf", "Bauhof der Insel", "", "C", "auf demselben Grundstück wie die Feuerwehr"),
  (2408, "Inseldorf", "Wasserwerk der Insel", "", "C", "41 m über dem See"),
  (2409, "Inseldorf", "Pumpwerk der Insel", "", "C", "2 m über dem See"),
 ]
@@ -172,6 +173,8 @@ tags: [idee]
 
 „Die Brauerei, das Pflegeheim und den SB-Supermarkt hab ich mit reingenommen. Dem Campingplatz würde ich auch ein Bauwerksbuch geben, damit die Wege und Gebäude konsistent begehbar sind. Dafür findest du in der Lundharde ein Beispiel (das kannst du verlinken, damit man später es schneller findet wenn man es anlegt). Die Stadtwerke hab ich auch drin, weil sie in einem historischen Gebäude sitzen, das Pflegeheim wird romanisch, den Supermarkt würde ich als Bauwerksbuch anlegen weil ich ein paar lustige Ideen dafür habe. Gestrichen hab ich nichts.“ (Simon, 02.01.2027, 09:16)
 
+„Die Feuerwehr wird ausführlicher und bekommt ein Dienstgebäudebuch. Der Bauhof bleibt C“ (Simon, 02.01.2027, zur Insel)
+
 Zum Streichen: [Auswahlseite]({SEITE}) (privat, nur mit Simons Konto)
 
 **Stand:** {len(ja)} drin, {len(nein)} von Simon gestrichen.
@@ -183,7 +186,7 @@ Zum Streichen: [Auswahlseite]({SEITE}) (privat, nur mit Simons Konto)
 ## Kandidaten
 {chr(10).join(x + chr(10) for x in t)}
 ## Eigene Bücher
-Diese Kandidaten haben Stufe G: {", ".join(d["name"] for d in ja if d.get("stufe") == "G")}. Campingplatz und SB-Warenhaus hat Simon festgelegt (02.01.2027), die übrigen sind Vorschläge von Claude. Regeln: [[Leitfaden Bauwerksbuch]], für die Feuerwache [[Leitfaden Dienstgebaeudebuch]].
+Diese Kandidaten haben Stufe G: {", ".join(d["name"] for d in ja if d.get("stufe") == "G")}. Campingplatz, SB-Warenhaus und die Feuerwehr der Insel hat Simon festgelegt (02.01.2027), die übrigen sind Vorschläge von Claude. Regeln: [[Leitfaden Bauwerksbuch]], für die Feuerwachen [[Leitfaden Dienstgebaeudebuch]].
 
 - **Campingplatz, Beispiel in der Lundharde:** [[Campingbuch_der_Lundharde|Campingbuch der Lundharde]]. Am besten passt Kapitel 4, der Platz am See mit 149 Stellplätzen; hier sind es rund 150. Dazu gehören der [[10 Welten/Lundharde/Plaene/Orte/Camping_See_Plan.svg|Platzplan See]] mit seinem Skript `Camping_See_Plan.py` im selben Ordner und der [[10 Welten/Lundharde/Plaene/Orte/Camping_Kueste_Plan.svg|Platzplan Küste]]. Ziel laut Simon: Wege und Gebäude sind „konsistent begehbar“.
 - **SB-Warenhaus:** Simon hat dafür „ein paar lustige Ideen“, sie stehen noch aus.
