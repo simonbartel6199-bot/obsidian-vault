@@ -114,7 +114,7 @@ Welches Viertel welchen Baustil und wie viele Geschosse hat, steht in [[Baustile
 | Viertel | Fläche | Einwohner | Gedanke |
 |---|---|---|---|
 | **Altstadt** | 199 ha | 11.500 | älter als der Rest: Fachwerk in den engen Gassen, gotische Steinhäuser an Dom und Marktplatz, Renaissancegiebel an der Einkaufsstraße, hohe schmale Steinhäuser wie in Edinburgh am Klosterboulevard; Kathedrale, Rathaus, Kreisverwaltung, Landgericht |
-| **Hafenviertel** | 62 ha | 3.300 | Belle Époque: helle Häuser mit Mansarddach und Balkonen, Kaufhäuser und Cafés am Fähranleger und am Stadion |
+| **Hafenviertel** | 62 ha | 3.700 | Belle Époque: helle Häuser mit Mansarddach und Balkonen, Kaufhäuser und Cafés am Fähranleger und am Stadion |
 | **Kurviertel** | 91 ha | 1.400 | Villen und Häuser im antiken Historismus, Kurhaus, Kurparks, römisches Bad, Wellnessbad, am Westrand der Campingplatz |
 | **Bahnhofsviertel** | 124 ha | 8.800 | Gründerzeit: Stuckfassaden mit Läden im Erdgeschoss, Passagen, Büros, an der Grenze zum Kurviertel das Kurhotel |
 | **Theaterviertel** | 79 ha | 5.400 | Beaux-Arts: Theater, Museen, römisches Amphitheater, Häuser aus hellem Stein |
@@ -122,12 +122,12 @@ Welches Viertel welchen Baustil und wie viele Geschosse hat, steht in [[Baustile
 | **Südviertel** | 52 ha | 4.600 | Art déco: Häuser um Höfe, Art-déco-Hotel, Jugendstilbad, dazu die ältere Markthalle |
 | **Klosterviertel** | 143 ha | 2.500 | romanische Steinhäuser dicht am Kloster, weiter außen Rundbogenstil; Klosterkirche, Klostergarten und Klosterpark mit römischer Tempelruine |
 | **Mühlenviertel** | 139 ha | 1.900 | Jugendstil-Landhäuser mit großen Gärten und Wohnhöfe, am Bach alte Mühlen und die Brauerei aus Backstein |
-| **Ostviertel** | 213 ha | 4.000 | am See Neugotik in rotem Backstein, außen Gartenstadt um 1910 mit Einfamilienhäusern und Wohnhöfen; Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring |
+| **Ostviertel** | 213 ha | 4.800 | am See Neugotik in rotem Backstein, außen Gartenstadt um 1910 mit Einfamilienhäusern und Wohnhöfen; Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring |
 | **Westviertel** | 147 ha | 0 | hinter den Gleisen, reines Gewerbegebiet ohne Wohnungen: Industrie, Güterbahnhof, locker verteilte Märkte in heutiger Bauweise |
 | **Westhang** | 282 ha | 400 | lose bebaut, Landhäuser und Obstwiesen am Hang |
 | **Südrand** | 166 ha | 200 | lose bebaut, Felder und Höfe |
 | **Ostrand** | 492 ha | 700 | lose bebaut, Felder und Höfe, Hauptfriedhof, Badestrand |
-| **zusammen** | 2.297 ha | **50.700** | |
+| **zusammen** | 2.297 ha | **51.900** | |
 
 Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe liegt nah an den rund 50.000, die Simon als Ziel genannt hat. Später schrieb er: „55.000 sind auch okay.“ Etwa so viele Menschen passen mit den niedrigeren Häusern auch in die gezeichneten Blöcke, siehe [[Gassen Karte Bergsee]]. Alle Namen sind Arbeitsnamen.
 

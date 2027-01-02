@@ -148,28 +148,28 @@ Simon wünscht sich die drei Bauten und nennt Bath als Vorbild. Lage und Maße s
 - **Tempelruine:** Die Größe kommt von der [Maison Carrée](https://multimedia.inrap.fr/atlas/Nimes/sites/3415/Parvis-de-la-Maison-Carree), deren Säulen rund 9 m hoch sind. Eine Allee führt vom Kloster dorthin.
 
 ## Schulen
-In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 50.700 Einwohnern sind das 583 Kinder je Jahrgang.
+In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 51.900 Einwohnern sind das 597 Kinder je Jahrgang.
 
 | Stufe | Kinder | Plätze |
 |---|---|---|
-| **Grundschule, 4 Jahrgänge** | 2.240 | 2.320 |
-| **Klasse 5 bis 10 und Oberstufe** (40 % in der Oberstufe) | 4.032 | 4.150 |
-| **Berufsschule** (60 % nach Klasse 10) | 1.008 | 1.050 |
+| **Grundschule, 4 Jahrgänge** | 2.387 | 2.470 |
+| **Klasse 5 bis 10 und Oberstufe** (40 % in der Oberstufe) | 4.297 | 4.360 |
+| **Berufsschule** (60 % nach Klasse 10) | 1.074 | 1.100 |
 
-**Schulzentrum:** Grundschule 200, Förderschule 140, Hauptschule 260, Realschule 480, Gesamtschule 920, Gymnasium 750, Berufsschule 1.050, zusammen 3.800 Plätze. Seine Grundschule ist für Mühlen- und Klosterviertel gedacht.
+**Schulzentrum:** Grundschule 200, Förderschule 140, Hauptschule 260, Realschule 480, Gesamtschule 920, Gymnasium 750, Berufsschule 1.100, zusammen 3.850 Plätze. Seine Grundschule ist für Mühlen- und Klosterviertel gedacht.
 
 | Nr. | Weitere Schule | Kinder | Schulhof |
 |---|---|---|---|
-| 14 | **Grundschule Altstadt West** | 260 | 2.600 m² |
-| 15 | **Grundschule Altstadt Ost** | 260 | 2.600 m² |
-| 16 | **Grundschule Bahnhofsviertel** | 400 | 4.600 m² |
-| 17 | **Grundschule Hafenviertel** | 230 | 2.100 m² |
+| 14 | **Grundschule Altstadt West** | 280 | 2.600 m² |
+| 15 | **Grundschule Altstadt Ost** | 280 | 2.600 m² |
+| 16 | **Grundschule Bahnhofsviertel** | 430 | 4.600 m² |
+| 17 | **Grundschule Hafenviertel** | 240 | 2.100 m² |
 | 18 | **Grundschule Barockviertel** | 300 | 3.000 m² |
-| 19 | **Grundschule Südviertel** | 220 | 2.100 m² |
-| 20 | **Grundschule Theaterviertel** | 250 | 2.600 m² |
-| 21 | **Grundschule Ostviertel** | 200 | 2.100 m² |
-| 23 | **Gymnasium am Barockviertel** | 800 | 5.600 m² |
-| 24 | **Gesamtschule Ost** | 850 | 5.600 m² |
+| 19 | **Grundschule Südviertel** | 230 | 2.100 m² |
+| 20 | **Grundschule Theaterviertel** | 260 | 2.600 m² |
+| 21 | **Grundschule Ostviertel** | 250 | 2.100 m² |
+| 23 | **Gymnasium am Barockviertel** | 880 | 5.600 m² |
+| 24 | **Gesamtschule Ost** | 930 | 5.600 m² |
 
 Der Hof ist mit mindestens 8 m² je Grundschulkind und 5 m² je älterem Kind bemessen, das entspricht der [Empfehlung in Berlin](https://www.dkhw.de/filestorage/1_Informieren/1.1_Unsere_Themen/Kinderrechte/Kinderrechte-Index/2025/Indikatoren_Datengrundlage/Ruhe_Freizeit_Spiel/Landesvorgaben_zur_Mindestgroesse_von_Schulhoefen.pdf). Der Anteil der Oberstufe und die Verteilung auf die Schulformen sind Annahmen.
 

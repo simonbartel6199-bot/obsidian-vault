@@ -31,12 +31,12 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 
 ## Wie viele Menschen passen in die Stadt?
 
-**Ergebnis:** Mit den niedrigeren Häusern passen rund **50.700** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben. Ziel sind rund 50.000, auch 55.000 sind für Simon okay. In Altstadt, Klosterviertel, Barockviertel, Südviertel, Theaterviertel und Bahnhofsviertel sind die gezeichneten Häuser gezählt, sonst ist geschätzt.
+**Ergebnis:** Mit den niedrigeren Häusern passen rund **51.900** Menschen in die Stadt, vorher waren es 54.900. Die Planzahlen sind dieselben. Ziel sind rund 50.000, auch 55.000 sind für Simon okay. Gezählt sind die gezeichneten Häuser. Nur im Kurviertel sowie an Westhang, Südrand und Ostrand ist noch geschätzt.
 
 | Viertel | Einwohner | vorher Platz für | Geschosse im Mittel | Wohnanteil |
 |---|---|---|---|---|
 | **Altstadt** | 11.500 | 11.900 | 2,5 und 2,8, am Klosterboulevard 5 | 60 % |
-| **Hafenviertel** | 3.300 | 3.700 | 3,7 | 45 % |
+| **Hafenviertel** | 3.700 | 3.700 | 3,5 | 45 % |
 | **Bahnhofsviertel** | 8.800 | 9.600 | 3,5 | 45 % |
 | **Theaterviertel** | 5.400 | 5.800 | 3,5 | 50 % |
 | **Barockviertel** | 6.000 | 7.000 | 3 | 60 % |
@@ -44,10 +44,10 @@ Schon vorher festgelegt: „In der Altstadt später enge Gassen“ (Simon, 01.01
 | **Klosterviertel** | 2.500 | 2.900 | 2,2 | 70 % |
 | **Mühlenviertel** | 1.900 | 1.900 | 2 | 3 je Haus, 8 je Hof |
 | **Kurviertel** | 1.400 | 1.400 | 3 | 60 % |
-| **Ostviertel** | 4.000 | 4.400 | 2,5 und 2 | 80 %, außen 3 je Haus |
+| **Ostviertel** | 4.800 | 4.400 | 2,3 und 2 | 80 %, außen 3 je Haus |
 | **Westviertel** | 0 | 0 | 1,6 | keine Wohnungen |
 | **Westhang, Südrand, Ostrand** | 1.300 | 1.300 | | noch nicht gezeichnet |
-| **zusammen** | **50.700** | **54.900** | | |
+| **zusammen** | **51.900** | **54.900** | | |
 
 Welche Geschosszahl für welchen Baustil üblich wäre, steht in [[Baustile Karte Bergsee]].
 
@@ -127,7 +127,14 @@ Gezählt sind es mehr Häuser als die zuvor geschätzten 3.600, weil mehr Blockr
 - **Seehotelstraße (N 3), Kaufhausstraße (N 4):** für Hotels und Kaufhäuser gedacht.
 - **Kirchstraße (N 5), Schulstraße (N 6):** Querstraßen an Hafenkirche und Grundschule.
 
-Platz ist für rund 520 große Häuser mit im Mittel 3,7 Geschossen und 37 ha Nutzfläche. Die 3.300 Einwohner brauchen davon 16 ha. Am Ufer bleiben Läden, Lokale und kleine Pensionen, die Hotels stehen in der zweiten Reihe.
+### Häuser im Hafenviertel *(Entwurf)*
+| Stil | Häuser | Wo |
+|---|---|---|
+| **Häuser der Belle Époque** | 620 | an allen Straßen, 15 bis 21 m breit |
+| **Hotels und Kaufhäuser** | 46 | an Hafenstraße, Stadionstraße, Seehotelstraße und Kaufhausstraße, 26 bis 34 m breit |
+| **Läden, Lokale und Pensionen** | 44 | an der Uferpromenade, zwei bis drei Geschosse |
+
+Im Mittel haben sie 3,5 Geschosse, zusammen sind es 42 ha Nutzfläche ohne die Uferzeile. Maße und Mischung sind Vorschläge von Claude. Die 3.700 Einwohner brauchen davon 19 ha. Am Ufer bleiben Läden, Lokale und kleine Pensionen, die Hotels stehen in der zweiten Reihe.
 
 ## Bahnhofsviertel
 
@@ -271,7 +278,17 @@ Rund 210 Villen. Parks, Bäder und Campingplatz brauchen hier viel Platz, der Ha
 - **Krankenhausstraße (N 691), Gesamtschulstraße (N 685), Supermarktstraße (N 694):** zu den großen Gebäuden.
 - **Aquäduktstraße (N 698):** am Rest der römischen Wasserleitung.
 
-Am See ist Platz für rund 410 Villen und Reihenhäuser. Den „äußeren Teil (Weg vom See)“ liest Claude als die äußere Hälfte dieses Viertels jenseits der Ostallee. Dort stehen 624 Einfamilienhäuser mit Gärten, im Mittel auf rund 1.200 m², und 5 Wohnhöfe. Bisher war dort nur Gewerbe vorgesehen.
+### Häuser am See *(Entwurf)*
+| Stil | Häuser | Wo |
+|---|---|---|
+| **Neugotische Villen** | 150 | zwischen Uferpromenade und Uferstraße und an den Boulevards, frei in Gärten |
+| **Neugotische Reihenhäuser** | 820 | an den übrigen Straßen in kurzen Reihen mit Gärten dazwischen, 7,5 bis 10 m breit |
+| **Läden, Lokale und Pensionen** | 42 | an der Uferpromenade, zwei bis drei Geschosse |
+
+Im Mittel haben sie 2,3 Geschosse. Am See wohnen damit rund 2.900 Menschen. Maße und Mischung sind Vorschläge von Claude.
+
+### Der äußere Teil
+Den „äußeren Teil (Weg vom See)“ liest Claude als die äußere Hälfte dieses Viertels jenseits der Ostallee. Dort stehen 624 Einfamilienhäuser mit Gärten, im Mittel auf rund 1.200 m², und 5 Wohnhöfe. Bisher war dort nur Gewerbe vorgesehen.
 
 ## Westviertel
 
@@ -299,5 +316,5 @@ Jede Gasse hängt am Netz, keine führt über einen Bauplatz oder ins Wasser, de
 
 ## Offen
 - Wer in die Gassen fahren darf. Vorschlag: nur Anlieger, Lieferungen am Morgen, Müllabfuhr und Rettung.
-- Häuser und Höfe in den übrigen dichten Vierteln, Brunnen auf den Plätzen.
+- Häuser im Kurviertel, Brunnen auf den Plätzen.
 - Westhang, Südrand und Ostrand mit Feldern und Höfen.
