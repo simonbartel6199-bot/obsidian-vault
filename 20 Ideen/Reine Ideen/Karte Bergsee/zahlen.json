@@ -2399,7 +2399,7 @@
   }
  },
  "stadt": {
-  "einwohner": 50700,
+  "einwohner": 51900,
   "viertel": {
    "Altstadt": {
     "ha": 199.0,
@@ -2407,7 +2407,7 @@
    },
    "Hafenviertel": {
     "ha": 62.0,
-    "einwohner": 3300
+    "einwohner": 3700
    },
    "Kurviertel": {
     "ha": 91.0,
@@ -2439,7 +2439,7 @@
    },
    "Ostviertel": {
     "ha": 213.0,
-    "einwohner": 4000
+    "einwohner": 4800
    },
    "Westviertel": {
     "ha": 147.0,
@@ -2621,7 +2621,7 @@
   },
   "klosterpark_ha": 43.6,
   "klostergarten_ha": 2.9,
-  "baeume": 15195,
+  "baeume": 15690,
   "gassen": {
    "Altstadt": {
     "einwohner": 11500,
@@ -2695,13 +2695,13 @@
     "tiefster_block_m": 52
    },
    "Hafenviertel": {
-    "einwohner": 3300,
+    "einwohner": 3700,
     "haeuser": {
      "Belle Époque": {
-      "haeuser": 520,
-      "geschosse": 3.7,
-      "nutzflaeche_ha": 36.6,
-      "platz_ew": 3300
+      "haeuser": 712,
+      "geschosse": 3.5,
+      "nutzflaeche_ha": 41.7,
+      "platz_ew": 3700
      }
     },
     "gassen": 63,
@@ -2719,7 +2719,7 @@
     ],
     "bauland_ha": 34.7,
     "gassen_ha": 11.3,
-    "ew_je_ha_block": 95,
+    "ew_je_ha_block": 107,
     "bruecken": 0,
     "bachbruecken": 0,
     "treppen": 0,
@@ -2740,7 +2740,16 @@
     "grundstueck_m2": 0,
     "hoefe": 0,
     "uferzeile_ha": 1.7,
-    "gezeichnet": {},
+    "gezeichnet": {
+     "haeuser": 712,
+     "stile": {
+      "Haus der Belle Époque": 622,
+      "Hotel oder Kaufhaus der Belle Époque": 46,
+      "Laden, Lokal oder Pension am Ufer": 44
+     },
+     "geschosse": 3.46,
+     "grundflaeche_ha": 16.5
+    },
     "tiefster_block_m": 41
    },
    "Bahnhofsviertel": {
@@ -3129,13 +3138,13 @@
     "tiefster_block_m": 47
    },
    "Ostviertel": {
-    "einwohner": 4000,
+    "einwohner": 4800,
     "haeuser": {
      "Villen und Reihenhäuser": {
-      "haeuser": 410,
-      "geschosse": 2.5,
-      "nutzflaeche_ha": 13.0,
-      "platz_ew": 2100
+      "haeuser": 1019,
+      "geschosse": 2.3,
+      "nutzflaeche_ha": 18.1,
+      "platz_ew": 2900
      },
      "Einfamilienhäuser mit Gärten": {
       "haeuser": 629,
@@ -3159,7 +3168,7 @@
     ],
     "bauland_ha": 147.9,
     "gassen_ha": 22.2,
-    "ew_je_ha_block": 27,
+    "ew_je_ha_block": 32,
     "bruecken": 0,
     "bachbruecken": 1,
     "treppen": 0,
@@ -3180,7 +3189,16 @@
     "grundstueck_m2": 1160,
     "hoefe": 5,
     "uferzeile_ha": 2.8,
-    "gezeichnet": {},
+    "gezeichnet": {
+     "haeuser": 1019,
+     "stile": {
+      "Neugotische Villa": 154,
+      "Neugotisches Reihenhaus": 823,
+      "Neugotisches Haus am Ufer": 42
+     },
+     "geschosse": 2.27,
+     "grundflaeche_ha": 11.4
+    },
     "tiefster_block_m": 70
    },
    "Westviertel": {
@@ -3235,11 +3253,11 @@
   },
   "bau": {
    "bedarf": {
-    "jahrgang": 583,
-    "grund": 2332,
-    "mittel": 3498,
-    "oben": 700,
-    "beruf": 1049
+    "jahrgang": 597,
+    "grund": 2387,
+    "mittel": 3581,
+    "oben": 716,
+    "beruf": 1074
    },
    "schulzentrum": {
     "Grundschule": 200,
@@ -3248,23 +3266,23 @@
     "Realschule": 480,
     "Gesamtschule": 920,
     "Gymnasium": 750,
-    "Berufsschule": 1050
+    "Berufsschule": 1100
    },
    "schulen": {
     "Grundschule Altstadt West": {
-     "kinder": 260,
+     "kinder": 280,
      "hof_m2": 2568
     },
     "Grundschule Altstadt Ost": {
-     "kinder": 260,
+     "kinder": 280,
      "hof_m2": 2568
     },
     "Grundschule Bahnhofsviertel": {
-     "kinder": 400,
+     "kinder": 430,
      "hof_m2": 4648
     },
     "Grundschule Hafenviertel": {
-     "kinder": 230,
+     "kinder": 240,
      "hof_m2": 2148
     },
     "Grundschule Barockviertel": {
@@ -3272,23 +3290,23 @@
      "hof_m2": 3028
     },
     "Grundschule Südviertel": {
-     "kinder": 220,
+     "kinder": 230,
      "hof_m2": 2148
     },
     "Grundschule Theaterviertel": {
-     "kinder": 250,
+     "kinder": 260,
      "hof_m2": 2568
     },
     "Grundschule Ostviertel": {
-     "kinder": 200,
+     "kinder": 250,
      "hof_m2": 2148
     },
     "Gymnasium am Barockviertel": {
-     "kinder": 800,
+     "kinder": 880,
      "hof_m2": 5568
     },
     "Gesamtschule Ost": {
-     "kinder": 850,
+     "kinder": 930,
      "hof_m2": 5568
     }
    },
@@ -4144,7 +4162,7 @@
     "laengste": 7.3,
     "anteil": 100.0,
     "streng": 100.0,
-    "ew": 3300
+    "ew": 3700
    },
    "Kurviertel": {
     "mittel": 6.2,
@@ -4200,7 +4218,7 @@
     "laengste": 8.3,
     "anteil": 100.0,
     "streng": 100.0,
-    "ew": 4000
+    "ew": 4800
    },
    "Westviertel": {
     "mittel": 3.7,

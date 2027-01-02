@@ -65,6 +65,7 @@ TANKE = (60, 40), [(-4, 6, 26, 14, 5.6), (14, -12, 22, 9, 4.6)]
 
 
 G1, G2, G3, G4, G5, G6, G7, G8 = (schule(n) for n in (260, 260, 400, 230, 300, 220, 250, 200)); GYM, GES = schule(800, False), schule(850, False)
+G1, G2, G3, G4, G5, G6, G7, G8, GYM, GES = ((*g[:3], n) for g, n in zip((G1, G2, G3, G4, G5, G6, G7, G8, GYM, GES), (280, 280, 430, 240, 300, 230, 260, 250, 880, 930)))      # mehr Kinder auf denselben Grundstücken, weil mit den gezeichneten Häusern mehr Menschen in der Stadt Platz haben; der Hof reicht weiter
 P = [
     ("Fußballstadion am Wasser", "sport", "S", None, None, 234, 171, None, [(0, 72, 208, 12, 18), (0, -62, 124, 33, 27), (84, -2, 36, 130, 27), (-84, -2, 36, 130, 27), (0, 50, 130, 32, 27), (82, -72, 24, 16, 38), (-82, -72, 24, 16, 38)], "31.073 Plätze. Tribüne zur Straße in der Häuserzeile, Glasfront direkt am See."),
     ("Arena zwischen den Häusern", "sport", "S", 16985, 42600, 170, 130, 0, [(0, 2, 118, 104, 22), (-72, 40, 18, 16, 20), (72, 40, 18, 16, 20)], "rund 11.000 Plätze, Glasfront nach Süden zur Straße, links und rechts Häuser."),
@@ -132,7 +133,7 @@ MAERKTE = ("SB-Warenhaus West", "Baumarkt mit Gartencenter", "Cash & Carry", "M�
 STADION = ((17167, 41100), (-.585, .811))      # Punkt am Ufer, Richtung vom Wasser zur Straße
 EINKAUF = [(17885, 41795, 0), (17945, 42080, 300), (17985, 42420, 300), (17985, 42870, 120), (18205, 42965, 0)]      # Haupteinkaufsstraße: Fähranleger, Dom, Marktplatz
 EINKAUF_BREITE = 16
-SCHULFORMEN = [("Grundschule", 200), ("Förderschule", 140), ("Hauptschule", 260), ("Realschule", 480), ("Gesamtschule", 920), ("Gymnasium", 750), ("Berufsschule", 1050)]
+SCHULFORMEN = [("Grundschule", 200), ("Förderschule", 140), ("Hauptschule", 260), ("Realschule", 480), ("Gesamtschule", 920), ("Gymnasium", 750), ("Berufsschule", 1100)]
 
 
 def _dreh(m, w): w = np.radians(w); r = np.array([np.cos(w), np.sin(w)]); s = np.array([-r[1], r[0]]); return lambda u, v: np.asarray(m, float) + r * u + s * v

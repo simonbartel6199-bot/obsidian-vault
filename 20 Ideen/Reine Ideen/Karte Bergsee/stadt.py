@@ -33,7 +33,7 @@ WEGE = [
 # Viertel: Name, Art (Farbe), Einwohner je Hektar, Punkte darin. Die Grenzen ergeben sich aus Boulevards, Fahrstraßen, Gleisen, Fluss und Ufer
 VIERTEL = [
     ("Altstadt", "alt", 57.8, [(18170, 42755), (18000, 42120), (17745, 41740), (17600, 42500), (17860, 43000), (18700, 43400), (19150, 43100), (19150, 43400), (19100, 42840)], "älter als der Rest: Fachwerk in den engen Gassen, gotische Steinhäuser an Dom und Marktplatz, Renaissancegiebel an der Einkaufsstraße, hohe schmale Steinhäuser wie in Edinburgh am Klosterboulevard; Kathedrale, Rathaus, Kreisverwaltung, Landgericht"),
-    ("Hafenviertel", "belle", 53.1, [(17370, 41900), (17100, 41220)], "Belle Époque: helle Häuser mit Mansarddach und Balkonen, Kaufhäuser und Cafés am Fähranleger und am Stadion"),
+    ("Hafenviertel", "belle", 59.5, [(17370, 41900), (17100, 41220)], "Belle Époque: helle Häuser mit Mansarddach und Balkonen, Kaufhäuser und Cafés am Fähranleger und am Stadion"),
     ("Kurviertel", "villa", 15.4, [(16300, 41250), (16700, 40920)], "Villen und Häuser im antiken Historismus, Kurhaus, Kurparks, römisches Bad, Wellnessbad, am Westrand der Campingplatz"),
     ("Bahnhofsviertel", "bahn", 71.0, [(16950, 42500)], "Gründerzeit: Stuckfassaden mit Läden im Erdgeschoss, Passagen, Büros, an der Grenze zum Kurviertel das Kurhotel"),
     ("Theaterviertel", "beaux", 68.2, [(17200, 43500)], "Beaux-Arts: Theater, Museen, römisches Amphitheater, Häuser aus hellem Stein"),
@@ -41,7 +41,7 @@ VIERTEL = [
     ("Südviertel", "wohn", 87.9, [(18550, 43830)], "Art déco: Häuser um Höfe, Art-déco-Hotel, Jugendstilbad, dazu die ältere Markthalle"),
     ("Klosterviertel", "barock2", 17.5, [(19600, 43500), (19600, 42870), (19600, 43100)], "romanische Steinhäuser dicht am Kloster, weiter außen Rundbogenstil; Klosterkirche, Klostergarten und Klosterpark mit römischer Tempelruine"),
     ("Mühlenviertel", "werk", 13.7, [(19100, 44000), (20000, 44050)], "Jugendstil-Landhäuser mit großen Gärten und Wohnhöfe, am Bach alte Mühlen und die Brauerei aus Backstein"),
-    ("Ostviertel", "neogotik", 18.8, [(21050, 42500), (20600, 42300), (21500, 42900)], "am See Neugotik in rotem Backstein, außen Gartenstadt um 1910 mit Einfamilienhäusern und Wohnhöfen; Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring"),
+    ("Ostviertel", "neogotik", 22.6, [(21050, 42500), (20600, 42300), (21500, 42900)], "am See Neugotik in rotem Backstein, außen Gartenstadt um 1910 mit Einfamilienhäusern und Wohnhöfen; Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring"),
     ("Westviertel", "werk", 0, [(16350, 43000)], "hinter den Gleisen, reines Gewerbegebiet ohne Wohnungen: Industrie, Güterbahnhof, locker verteilte Märkte in heutiger Bauweise"),
     ("Westhang", "rand", 1.5, [(15500, 42500)], "lose bebaut, Landhäuser und Obstwiesen am Hang"),
     ("Südrand", "rand", 1.5, [(17500, 44600), (18800, 45000), (16700, 44600)], "lose bebaut, Felder und Höfe"),

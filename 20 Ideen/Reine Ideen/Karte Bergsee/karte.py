@@ -53,6 +53,9 @@ def duenn(p, tol):
 
 def innen(p, x, y):
     p = np.asarray(p); r = np.zeros(np.shape(x), bool); a, b = p[:, 0], p[:, 1]; j = len(p) - 1
+    if np.size(x) < 9:      # wenige Punkte: alle Kanten auf einmal, gleiche Rechnung
+        u, v, c, d = a, b, np.roll(a, 1), np.roll(b, 1); k = v != d; u, v, c, d = u[k], v[k], c[k], d[k]; X, Y = np.asarray(x)[..., None], np.asarray(y)[..., None]
+        return np.logical_xor.reduce(((v > Y) != (d > Y)) & (X < (c - u) * (Y - v) / (d - v) + u), axis=-1)
     for i in range(len(p)):
         if b[i] != b[j]: r ^= ((b[i] > y) != (b[j] > y)) & (x < (a[j] - a[i]) * (y - b[i]) / (b[j] - b[i]) + a[i])
         j = i
