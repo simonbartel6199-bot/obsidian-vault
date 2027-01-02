@@ -38,7 +38,7 @@ Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschlä
 | Nr. | Was | Viertel | Grundstück | Gedanke |
 |---|---|---|---|---|
 | 1 | **Fußballstadion am Wasser** | Hafenviertel | 234 × 171 m, 4,0 ha | 31.073 Plätze. Häuserfassade direkt an der Stadionstraße, Glasfront direkt am See. |
-| 2 | **Arena zwischen den Häusern** | Bahnhofsviertel | 170 × 112 m, 1,9 ha | rund 11.000 Plätze, Glasfront nach Süden direkt an der Passagenstraße, links und rechts Häuser. |
+| 2 | **Arena zwischen den Häusern** | Bahnhofsviertel | 180 × 126 m, 2,3 ha | rund 11.000 Plätze, nur die Eingangshalle mit der LED-Front zeigt zur Passagenstraße, an den drei anderen Seiten stehen Häuser. |
 | 3 | **Kurpark mit Kurhaus** | Kurviertel | 620 × 120 m, 7,4 ha | Kurhaus, Trinkhalle und Musikpavillon, direkt am See. Auf Simons Wunsch vergrößert, dazu kommt der Kurpark am Hang (70). |
 | 4 | **Stadtpark** | Barockviertel | 580 × 370 m, 21,5 ha | rechteckig, mit Orangerie, Palmenhaus, Teich, Alleen, Spielplätzen und Cafés nach dem Vorbild des Parks am Footballstadion, ohne Stadion. |
 | 5 | **Oper** | Theaterviertel | 125 × 80 m, 1,0 ha | mit Opernplatz zur Südallee. |
@@ -64,6 +64,7 @@ Auf dem Plan haben Simons Wünsche gefüllte Nummern, die bestätigten Vorschlä
 | 53 | **Feuerwache** | Mühlenviertel | 160 × 120 m, 1,9 ha | an der Ecke B 5 und L 3, nach dem Entwurf aus [[Idee Feuerwache]]: zwölf Tore zum Zubringer L 3, Schlauchturm, Übungshof, hintere Halle; zweite Ausfahrt nach Norden auf die B 5. |
 
 - **Arena und Stadion** stammen aus den fertigen Modellen von [[Idee Sportarena]] und [[Idee Fußballstadion]] und stehen so auf Karte und 3D-Ansicht. Die Arena steht beim Bahnhof, das Stadion am Seeufer zwischen Seeallee und Fähranleger. Die Uferpromenade läuft dort über die Uferterrasse des Stadions. Beide liegen direkt an der Straße, ohne Häuser oder Platz davor: „die Häuserfassade des Stadions soll direkt an der Straße liegen, keine weiteren Häuser davor (netter Nebeneffekt: weniger Einwohner weil weniger Häuser) und die Arena soll auch direkt an einer Straße liegen, sodass man im Alltag einfach dran vorbeiläuft.“ (Simon, 02.01.2027, 10:06) Dafür liegt die Stadionstraße jetzt 11 m näher am Stadion. Die Arena ist 60 m nach Süden an die Passagenstraße gerückt, der Platz vor der Arena ist weg.
+- **Häuser um die Arena:** „Passt. Die Arena sollen an den anderen 3 Seiten auch Häuser umgeben. Von der Straße soll nur die Eingangshalle mit der LED Fassade sichtbar sein. Der Rest soll von Häusern „versteckt“ sein. Sonst passt alles.“ (Simon, 02.01.2027, 10:43) Im Norden stehen neun, im Westen und Osten je fünf Häuser der Gründerzeit mit vier Geschossen, dazu zwei Kopfhäuser neben der Eingangshalle. Zwei Tordurchfahrten im Norden und Osten führen zu Anlieferung und Notausgängen (Vorschlag).
 - **Einkaufsstraße:** 1,3 km ohne Autos vom Fähranleger am Dom vorbei zum Marktplatz.
 - **Stadtpark** nimmt Alleen, Orangerie, Palmenhaus, Teich und Festwiese aus dem Park von [[Idee Footballstadion]] auf. Er ist rechteckig und hat kein Stadion.
 - **Neubauten:** Im bewohnten und bebauten Gebiet ist die historische Bausubstanz vollständig erhalten. Mall, Arena und Stadion stehen dort hinter historischen Fassaden. Die Märkte im Westen sehen aus wie heute, locker verteilt mit Parkplätzen und Baumreihen.
@@ -131,13 +132,15 @@ Ein Gericht gab es schon, aber noch nicht als Landgericht. Das im Barockviertel 
 - **SB-Warenhaus:** Der Globus in Halle hat [9 ha, 19.150 m² Gebäude und 935 Parkplätze](https://gp.ag/leistung/bau-und-projekte/verkehrswegebau/errichtung-globus-sb-warenhaus). Dieses hier ist deutlich größer.
 
 ## Mittelalterliche Reste und römische Ruinen
+Was um Burgruine, Kapellen und Gutshof wächst, steht in [[Stadtrand Karte Bergsee]].
+
 Simon wünscht sich „ein paar mittelalterliche Reste und 1-2 römische Ruinen“. Welche und wo, ist ein Vorschlag von Claude.
 
 | Nr. | Was | Viertel | Grundstück | Gedanke |
 |---|---|---|---|---|
 | 84 | **Altes Südtor** | Altstadt | 30 × 14 m | der letzte Torbau der alten Stadtmauer, steht frei auf dem Südplatz. |
 | 85 | **Rest der Stadtmauer** | Altstadt | 92 × 10 m | Mauerstück mit Turm im Grünstreifen des Wallrings. |
-| 86 | **Burgruine** | Westhang | 90 × 70 m, 0,6 ha | rund 95 m über dem See, mit Blick über die Stadt. |
+| 86 | **Burgruine** | Westhang | 90 × 70 m, 0,6 ha | rund 95 m über dem See, zur Bergseite Wald, zur Stadt hin Wiese mit freiem Blick. |
 | 87 | **Ruine der Siechenkapelle** | Südrand | 60 × 40 m, 0,2 ha | Kapelle eines Siechenhauses, einst weit vor den Toren. |
 | 88 | **Römischer Aquädukt** | Ostviertel | 170 × 24 m, 0,4 ha | Bögen einer Wasserleitung, die vom Berg zur Stadt führte. |
 | 89 | **Römischer Gutshof** | Ostrand | 80 × 60 m, 0,5 ha | Grundmauern einer Villa rustica, Haupthaus 46 × 24 m. |
@@ -158,13 +161,13 @@ Simon wünscht sich die drei Bauten und nennt Bath als Vorbild. Lage und Maße s
 - **Tempelruine:** Die Größe kommt von der [Maison Carrée](https://multimedia.inrap.fr/atlas/Nimes/sites/3415/Parvis-de-la-Maison-Carree), deren Säulen rund 9 m hoch sind. Eine Allee führt vom Kloster dorthin.
 
 ## Schulen
-In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 51.900 Einwohnern sind das 597 Kinder je Jahrgang.
+In Deutschland waren 2025 [18,6 % unter 20 Jahre alt](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/bevoelkerung-altersgruppen-deutschland-basis-2022.html), also 0,93 % je Jahrgang. Für eine etwas jüngere Stadt rechnet der Entwurf mit 1,15 %. Bei 51.000 Einwohnern sind das 586 Kinder je Jahrgang.
 
 | Stufe | Kinder | Plätze |
 |---|---|---|
-| **Grundschule, 4 Jahrgänge** | 2.387 | 2.470 |
-| **Klasse 5 bis 10 und Oberstufe** (40 % in der Oberstufe) | 4.297 | 4.360 |
-| **Berufsschule** (60 % nach Klasse 10) | 1.074 | 1.100 |
+| **Grundschule, 4 Jahrgänge** | 2.346 | 2.470 |
+| **Klasse 5 bis 10 und Oberstufe** (40 % in der Oberstufe) | 4.223 | 4.360 |
+| **Berufsschule** (60 % nach Klasse 10) | 1.056 | 1.100 |
 
 **Schulzentrum:** Grundschule 200, Förderschule 140, Hauptschule 260, Realschule 480, Gesamtschule 920, Gymnasium 750, Berufsschule 1.100, zusammen 3.850 Plätze. Seine Grundschule ist für Mühlen- und Klosterviertel gedacht.
 

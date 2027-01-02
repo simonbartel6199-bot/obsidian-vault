@@ -84,6 +84,8 @@ Das kannst du mit den Häusern einzeichnen“ (Simon, 01.01.2027, 23:27)
 „Das Kraftwerk darf bleiben. Bitte notiere genau wie du es eingezeichnet hast. Also die Architektur und baulichen Details. Als markdown „Idee Kraftwerk“. Das sieht richtig gut aus.
 Zwei kleine Änderungen: die Häuserfassade des Stadions soll direkt an der Straße liegen, keine weiteren Häuser davor (netter Nebeneffekt: weniger Einwohner weil weniger Häuser) und die Arena soll auch direkt an einer Straße liegen, sodass man im Alltag einfach dran vorbeiläuft.“ (Simon, 02.01.2027, 10:06)
 
+„Passt. Die Arena sollen an den anderen 3 Seiten auch Häuser umgeben. Von der Straße soll nur die Eingangshalle mit der LED Fassade sichtbar sein. Der Rest soll von Häusern „versteckt“ sein. Sonst passt alles. Als Nächstes würde ich in den Randvierteln Wälder und Felder sowie Höfe setzen. Vor allem um die historischen Gebäude in den Randviertel sollen Wälder. Um die Burgruine zur Hälfte Wald, zur Hälfte Wiese. Um das Klärwerk Flur, und um die Kirchen und Ruinen Wiesen oder Wald, das darfst du entscheiden wo du was wie machst. Das Kraftwerk bauen wir in einem weiteren Thread aus“ (Simon, 02.01.2027, 10:43)
+
 ## Karte
 ![[Karte Bergsee.svg]]
 
@@ -97,12 +99,12 @@ Zwei kleine Änderungen: die Häuserfassade des Stadions soll direkt an der Stra
 | Berge im Norden | Gipfel von rund 1.800 bis 5.000 m, der höchste gut 8 km vom Blattrand und knapp 9 km vom See |
 | Hügel im Süden | meist 850 bis 1.300 m, dazwischen das flache Tal |
 | Einzelne Hügel im Tal | 9 Stück, 75 bis 230 m über dem Talboden |
-| Felder und Weiden | 85 km² Acker, 142 km² Weide für Kühe, Schafe und Ziegen, 70 km² Mähwiesen, siehe [[Karte Bergsee Landnutzung.svg]] |
-| Wald | 1.084 km², noch ohne Baumarten |
+| Felder und Weiden | 87 km² Acker, 143 km² Weide für Kühe, Schafe und Ziegen, 71 km² Mähwiesen, siehe [[Karte Bergsee Landnutzung.svg]] |
+| Wald | 1.085 km², noch ohne Baumarten |
 | Verkehr | Autobahn 14,9 km, Uferstraße 15,4 km, Bergstraße 28,7 km, vier Gleise 15,4 km, zwei Gleise 4,4 km im Tunnel, zwei Fähren, siehe [[Verkehr Karte Bergsee]] |
 | Landstraßen und Wege | 12 Landstraßen mit 227 km, 20 Hofzufahrten, 1.364 km Feldwege, siehe [[Straßenregister Karte Bergsee]] |
 | Höfe | 20 außerhalb der Orte, je 1.058 bis 1.895 ha, siehe [[Höfe Karte Bergsee]] |
-| Stadt, ca. 50.000 Einwohner | 23,0 km², 14 Viertel mit geplant 51.900 Einwohnern, 25,0 km Boulevards, siehe [[Stadt Karte Bergsee]] |
+| Stadt, ca. 50.000 Einwohner | 23,0 km², 14 Viertel mit geplant 51.000 Einwohnern, 25,0 km Boulevards, siehe [[Stadt Karte Bergsee]] |
 | Dorf Westufer, ca. 6.000 Einwohner | 9,0 km² |
 | Dorf Ostufer, knapp 500 Einwohner | 1,9 km² |
 | Inseldorf, ca. 2.500 Einwohner | 1,6 km², Süden der größten Insel (3,0 km²) |
@@ -115,7 +117,7 @@ Steht in [[Verkehr Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Ver
 
 ## Stadt
 Steht in [[Stadt Karte Bergsee]] (Entwurf), dazu der Plan [[Karte Bergsee Stadtplan.svg]].
-Arena, Stadion, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]], die Straßen und Gassen aller dichten Viertel in [[Gassen Karte Bergsee]], die Fahrzeiten der Feuerwehr in [[Feuerwehr Karte Bergsee]], die Baustile in [[Baustile Karte Bergsee]].
+Arena, Stadion, Schulen, Kirchen, Parks und Gewerbe stehen in [[Große Gebäude Karte Bergsee]], die Straßen und Gassen aller dichten Viertel in [[Gassen Karte Bergsee]], die Fahrzeiten der Feuerwehr in [[Feuerwehr Karte Bergsee]], die Baustile in [[Baustile Karte Bergsee]], Wälder, Felder und Höfe am Rand in [[Stadtrand Karte Bergsee]].
 
 ## Höfe
 Stehen in [[Höfe Karte Bergsee]] (Entwurf), dazu die Karte [[Karte Bergsee Höfe.svg]] und die Pläne [[Karte Bergsee Hofpläne.svg]]. Jeder Hof auf einen Blick: [[Hofregister Karte Bergsee]].
@@ -128,7 +130,7 @@ Das hat Simon nicht gesagt und kann sich jederzeit ändern:
 - Bäche und der Fluss, der aus dem See durch die Stadt nach Süden läuft. Sie folgen aus dem Gelände.
 - Genaue Tiefen des Sees, Sichttiefe und Regeln zum Sauberhalten.
 - Welche Pflanzen und Tiere auf welchem Feld stehen, Lage der rechteckigen Zone.
-- Lage, Größe, Tiere und Gebäude der 20 Höfe.
+- Lage, Größe, Tiere und Gebäude der 20 Höfe, dazu die 14 Höfe am Stadtrand.
 - Gestein, Boden, Klima, Lebensräume und Schutzgebiete.
 - Lage von Boulevards, Bahnhof, Vierteln, Kathedrale und Kloster, der unterirdische Anschluss des Zubringers und die Einwohner je Viertel.
 - Genauer Verlauf von Straßen, Wegen, Gleisen und Fähren; „rechts“ und „links“ des Flusses gelesen als Osten und Westen.
@@ -191,6 +193,8 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `Karte Bergsee Hafenviertel.svg` | das Hafenviertel groß, mit den Nummern aller Straßen |
 | `Karte Bergsee Bahnhofsviertel.svg` | das Bahnhofsviertel groß, mit den Nummern aller Straßen |
 | `Karte Bergsee Theaterviertel.svg`, `Barockviertel.svg`, `Südviertel.svg`, `Klosterviertel.svg`, `Mühlenviertel.svg`, `Kurviertel.svg`, `Ostviertel.svg`, `Westviertel.svg` | die übrigen dichten Viertel groß, mit den Nummern aller Straßen |
+| `Stadtrand Karte Bergsee.md` | Wälder, Felder und Höfe in den Randvierteln |
+| `rand.py` | zeichnet dazu alles; Wälder, Höfe, Häuser und Früchte stehen oben |
 | `feuerwehr.py` | die Rechnung dazu und das Blatt Feuerwehr |
 | `bauplaetze.py` | Lage und Maße der 93 Bauplätze, Schulrechnung, Parks |
 | `grossbauten.py` | E-Werk, Brauerei und romanisches Pflegeheim mit allen Maßen, dazu Feuerwache, Arena und Stadion aus ihren Modellen |
@@ -202,7 +206,7 @@ Alles liegt im Ordner `Karte Bergsee` neben dieser Notiz.
 | `karte.py` | Ortsgrenzen, Karte, Modell und Ansicht; die Orte stehen oben in `ORTE` |
 | `ansicht_vorlage.html` | Vorlage für die 3D-Ansicht |
 
-**Ändern.** Zahl oben in `untergrund.py` oder `karte.py` ändern, dann `python3 karte.py` ausführen. Das dauert rund zwei Minuten und baut alle Karten, Modell und Ansicht aus denselben Daten neu. Das Gelände bleibt dabei, wie es ist.
+**Ändern.** Zahl oben in `untergrund.py` oder `karte.py` ändern, dann `python3 karte.py` ausführen. Das dauert rund sechs Minuten und baut alle Karten, Modell und Ansicht aus denselben Daten neu. Das Gelände bleibt dabei, wie es ist.
 
 ## Offene Fragen
 - Namen für See, Stadt, Dörfer, Berge und Fluss kommen ganz zum Schluss.

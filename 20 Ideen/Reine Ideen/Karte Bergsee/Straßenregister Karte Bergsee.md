@@ -128,7 +128,7 @@ Alle Nummern stehen auf [[Karte Bergsee Bahnhofsviertel.svg]], jeder Verlauf in 
 | Art | Nummern | zusammen |
 |---|---|---|
 | Hauptstraße im Viertel | 9 | 7,4 km |
-| Nebenstraße | 145 | 15,0 km |
+| Nebenstraße | 147 | 15,3 km |
 
 ## Straßen: Theaterviertel
 
@@ -136,15 +136,15 @@ Alle Nummern stehen auf [[Karte Bergsee Theaterviertel.svg]], jeder Verlauf in `
 
 | Nummer | Arbeitsname | Länge | Breite | Brücke |
 |---|---|---|---|---|
-| **N 221** | Theaterstraße | 456 m | 18 m | — |
-| **N 222** | Gleisstraße Süd | 1.338 m | 16 m | — |
-| **N 223** | Opernstraße | 528 m | 16 m | — |
-| **N 224** | Museumsstraße | 506 m | 16 m | — |
-| **N 225** | Arenaweg | 456 m | 14 m | — |
-| **N 226** | Schulstraße am Theater | 418 m | 14 m | — |
-| **N 227** | Südliche Querstraße | 400 m | 16 m | — |
-| **N 228** | Wachstraße | 397 m | 14 m | — |
-| **N 229** | Theaterkirchstraße | 976 m | 16 m | — |
+| **N 223** | Theaterstraße | 456 m | 18 m | — |
+| **N 224** | Gleisstraße Süd | 1.338 m | 16 m | — |
+| **N 225** | Opernstraße | 528 m | 16 m | — |
+| **N 226** | Museumsstraße | 506 m | 16 m | — |
+| **N 227** | Arenaweg | 456 m | 14 m | — |
+| **N 228** | Schulstraße am Theater | 418 m | 14 m | — |
+| **N 229** | Südliche Querstraße | 400 m | 16 m | — |
+| **N 230** | Wachstraße | 397 m | 14 m | — |
+| **N 231** | Theaterkirchstraße | 976 m | 16 m | — |
 
 | Art | Nummern | zusammen |
 |---|---|---|
@@ -157,14 +157,14 @@ Alle Nummern stehen auf [[Karte Bergsee Barockviertel.svg]], jeder Verlauf in `S
 
 | Nummer | Arbeitsname | Länge | Breite | Brücke |
 |---|---|---|---|---|
-| **N 301** | Hofstraße | 748 m | 18 m | — |
-| **N 302** | Gymnasiumstraße | 588 m | 16 m | — |
-| **N 303** | Ordensstraße | 865 m | 14 m | — |
-| **N 304** | Kanzleistraße | 319 m | 16 m | — |
-| **N 305** | Mittlere Barockstraße | 889 m | 16 m | — |
-| **N 306** | Pfarrstraße | 847 m | 14 m | — |
-| **N 307** | Parkstraße | 793 m | 18 m | — |
-| **N 308** | Östlicher Parkweg | 532 m | 12 m | — |
+| **N 303** | Hofstraße | 748 m | 18 m | — |
+| **N 304** | Gymnasiumstraße | 588 m | 16 m | — |
+| **N 305** | Ordensstraße | 865 m | 14 m | — |
+| **N 306** | Kanzleistraße | 319 m | 16 m | — |
+| **N 307** | Mittlere Barockstraße | 889 m | 16 m | — |
+| **N 308** | Pfarrstraße | 847 m | 14 m | — |
+| **N 309** | Parkstraße | 793 m | 18 m | — |
+| **N 310** | Östlicher Parkweg | 532 m | 12 m | — |
 
 | Art | Nummern | zusammen |
 |---|---|---|
@@ -177,11 +177,11 @@ Alle Nummern stehen auf [[Karte Bergsee Südviertel.svg]], jeder Verlauf in `Str
 
 | Nummer | Arbeitsname | Länge | Breite | Brücke |
 |---|---|---|---|---|
-| **N 410** | Markthallenstraße | 930 m | 18 m | — |
-| **N 411** | Flussstraße | 844 m | 14 m | — |
-| **N 412** | Badstraße am Markt | 263 m | 14 m | — |
-| **N 413** | Südkirchstraße | 508 m | 16 m | — |
-| **N 414** | Untere Querstraße | 480 m | 14 m | — |
+| **N 412** | Markthallenstraße | 930 m | 18 m | — |
+| **N 413** | Flussstraße | 844 m | 14 m | — |
+| **N 414** | Badstraße am Markt | 263 m | 14 m | — |
+| **N 415** | Südkirchstraße | 508 m | 16 m | — |
+| **N 416** | Untere Querstraße | 480 m | 14 m | — |
 
 | Art | Nummern | zusammen |
 |---|---|---|
@@ -194,11 +194,11 @@ Alle Nummern stehen auf [[Karte Bergsee Klosterviertel.svg]], jeder Verlauf in `
 
 | Nummer | Arbeitsname | Länge | Breite | Brücke |
 |---|---|---|---|---|
-| **N 470** | Nördliche Klosterstraße | 1.298 m | 14 m | — |
-| **N 471** | Südliche Klosterstraße | 836 m | 14 m | — |
-| **N 472** | Uferweg am Kloster | 452 m | 12 m | — |
-| **N 473** | Gartenweg | 203 m | 12 m | — |
-| **N 474** | Pflegeheimstraße | 416 m | 12 m | — |
+| **N 472** | Nördliche Klosterstraße | 1.298 m | 14 m | — |
+| **N 473** | Südliche Klosterstraße | 836 m | 14 m | — |
+| **N 474** | Uferweg am Kloster | 452 m | 12 m | — |
+| **N 475** | Gartenweg | 203 m | 12 m | — |
+| **N 476** | Pflegeheimstraße | 416 m | 12 m | — |
 
 | Art | Nummern | zusammen |
 |---|---|---|
@@ -211,17 +211,17 @@ Alle Nummern stehen auf [[Karte Bergsee Mühlenviertel.svg]], jeder Verlauf in `
 
 | Nummer | Arbeitsname | Länge | Breite | Brücke |
 |---|---|---|---|---|
-| **N 549** | Mühlenstraße | 448 m | 14 m | — |
-| **N 550** | Brauereistraße | 220 m | 12 m | — |
-| **N 551** | Mühlenkirchstraße | 548 m | 14 m | — |
-| **N 552** | Untere Mühlenstraße | 410 m | 14 m | — |
-| **N 553** | Kraftwerkstraße | 273 m | 12 m | — |
-| **N 554** | Gärtnerweg | 166 m | 12 m | — |
-| **N 555** | Schulzentrumstraße West | 588 m | 14 m | — |
-| **N 556** | Schulzentrumstraße Süd | 434 m | 14 m | — |
-| **N 557** | Schulzentrumstraße Ost | 390 m | 14 m | — |
-| **N 558** | Werkstattstraße | 448 m | 12 m | — |
-| **N 559** | Sportplatzweg | 299 m | 12 m | — |
+| **N 551** | Mühlenstraße | 448 m | 14 m | — |
+| **N 552** | Brauereistraße | 220 m | 12 m | — |
+| **N 553** | Mühlenkirchstraße | 548 m | 14 m | — |
+| **N 554** | Untere Mühlenstraße | 410 m | 14 m | — |
+| **N 555** | Kraftwerkstraße | 273 m | 12 m | — |
+| **N 556** | Gärtnerweg | 166 m | 12 m | — |
+| **N 557** | Schulzentrumstraße West | 588 m | 14 m | — |
+| **N 558** | Schulzentrumstraße Süd | 434 m | 14 m | — |
+| **N 559** | Schulzentrumstraße Ost | 390 m | 14 m | — |
+| **N 560** | Werkstattstraße | 448 m | 12 m | — |
+| **N 561** | Sportplatzweg | 299 m | 12 m | — |
 
 | Art | Nummern | zusammen |
 |---|---|---|
@@ -234,12 +234,12 @@ Alle Nummern stehen auf [[Karte Bergsee Kurviertel.svg]], jeder Verlauf in `Stra
 
 | Nummer | Arbeitsname | Länge | Breite | Brücke |
 |---|---|---|---|---|
-| **N 641** | Kurparkstraße | 864 m | 14 m | — |
-| **N 642** | Badstraße | 344 m | 14 m | — |
-| **N 643** | Villenstraße | 194 m | 14 m | — |
-| **N 644** | Gleisweg | 299 m | 10 m | — |
-| **N 645** | Campingstraße | 320 m | 10 m | — |
-| **N 646** | Pensionsweg | 153 m | 10 m | — |
+| **N 643** | Kurparkstraße | 864 m | 14 m | — |
+| **N 644** | Badstraße | 344 m | 14 m | — |
+| **N 645** | Villenstraße | 194 m | 14 m | — |
+| **N 646** | Gleisweg | 299 m | 10 m | — |
+| **N 647** | Campingstraße | 320 m | 10 m | — |
+| **N 648** | Pensionsweg | 153 m | 10 m | — |
 
 | Art | Nummern | zusammen |
 |---|---|---|
@@ -252,22 +252,22 @@ Alle Nummern stehen auf [[Karte Bergsee Ostviertel.svg]], jeder Verlauf in `Stra
 
 | Nummer | Arbeitsname | Länge | Breite | Brücke |
 |---|---|---|---|---|
-| **N 681** | Ostkirchallee | 241 m | 14 m | — |
-| **N 682** | Schulstraße Ost | 504 m | 14 m | — |
-| **N 683** | Gesamtschulstraße | 578 m | 14 m | — |
-| **N 684** | Lindenstraße | 589 m | 14 m | — |
-| **N 685** | Gartenstraße | 425 m | 12 m | — |
-| **N 686** | Ostplatzstraße | 238 m | 12 m | — |
-| **N 687** | Neugotische Straße | 700 m | 14 m | — |
-| **N 688** | Kurze Oststraße | 360 m | 12 m | — |
-| **N 689** | Krankenhausstraße | 634 m | 14 m | — |
-| **N 690** | Ostkirchstraße | 1.072 m | 14 m | — |
-| **N 691** | Lange Oststraße | 862 m | 14 m | — |
-| **N 692** | Supermarktstraße | 274 m | 12 m | — |
-| **N 693** | Gärtnereistraße | 560 m | 14 m | — |
-| **N 694** | Hinter dem Krankenhaus | 374 m | 12 m | — |
-| **N 695** | Bachstraße Ost | 470 m | 12 m | — |
-| **N 696** | Aquäduktstraße | 787 m | 12 m | — |
+| **N 683** | Ostkirchallee | 241 m | 14 m | — |
+| **N 684** | Schulstraße Ost | 504 m | 14 m | — |
+| **N 685** | Gesamtschulstraße | 578 m | 14 m | — |
+| **N 686** | Lindenstraße | 589 m | 14 m | — |
+| **N 687** | Gartenstraße | 425 m | 12 m | — |
+| **N 688** | Ostplatzstraße | 238 m | 12 m | — |
+| **N 689** | Neugotische Straße | 700 m | 14 m | — |
+| **N 690** | Kurze Oststraße | 360 m | 12 m | — |
+| **N 691** | Krankenhausstraße | 634 m | 14 m | — |
+| **N 692** | Ostkirchstraße | 1.072 m | 14 m | — |
+| **N 693** | Lange Oststraße | 862 m | 14 m | — |
+| **N 694** | Supermarktstraße | 274 m | 12 m | — |
+| **N 695** | Gärtnereistraße | 560 m | 14 m | — |
+| **N 696** | Hinter dem Krankenhaus | 374 m | 12 m | — |
+| **N 697** | Bachstraße Ost | 470 m | 12 m | — |
+| **N 698** | Aquäduktstraße | 787 m | 12 m | — |
 
 | Art | Nummern | zusammen |
 |---|---|---|
@@ -280,12 +280,12 @@ Alle Nummern stehen auf [[Karte Bergsee Westviertel.svg]], jeder Verlauf in `Str
 
 | Nummer | Arbeitsname | Länge | Breite | Brücke |
 |---|---|---|---|---|
-| **N 815** | Industriestraße | 2.599 m | 14 m | — |
-| **N 816** | Großmarktstraße | 497 m | 14 m | — |
-| **N 817** | Baumarktstraße | 559 m | 14 m | — |
-| **N 818** | Möbelstraße | 630 m | 14 m | — |
-| **N 819** | Autohausstraße | 667 m | 14 m | — |
-| **N 820** | Betriebshofweg | 147 m | 12 m | — |
+| **N 817** | Industriestraße | 2.599 m | 14 m | — |
+| **N 818** | Großmarktstraße | 497 m | 14 m | — |
+| **N 819** | Baumarktstraße | 559 m | 14 m | — |
+| **N 820** | Möbelstraße | 630 m | 14 m | — |
+| **N 821** | Autohausstraße | 667 m | 14 m | — |
+| **N 822** | Betriebshofweg | 147 m | 12 m | — |
 
 | Art | Nummern | zusammen |
 |---|---|---|

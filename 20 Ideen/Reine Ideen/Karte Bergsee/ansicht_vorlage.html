@@ -71,7 +71,10 @@ malen(0);const feldtex=[fc,dc].map(c=>{const t=new THREE.CanvasTexture(c);t.flip
 // Stadt: Viertel, Plätze, Parks und Gehflächen als eigenes feines Bild
 const [sx0,sy0,sb,sh]=ST.r,sc=document.createElement('canvas');sc.width=innerWidth<601?2048:4096;sc.height=Math.round(sc.width*sh/sb);const sg=sc.getContext('2d'),sm=sc.width/sb;sg.lineJoin='round';ST.viertel.forEach(v=>v.p=new Path2D(v.d));
 const GS=ST.gassen,[gx0,gy0,gb,gh]=GS.r,gc=document.createElement('canvas'),gmax=innerWidth<601?2048:4096;{const q=gmax/Math.max(gb,gh);gc.width=Math.round(gb*q);gc.height=Math.round(gh*q)}const gg=gc.getContext('2d');gg.lineJoin='round';const gp={b:new Path2D(GS.bloecke),p:new Path2D(GS.plaetze),l:GS.linien.map(([f,b,d])=>[f,b,new Path2D(d)])};
+const RD={f:ST.rand.flaechen.map(([f,d])=>[f,new Path2D(d)]),r:new Path2D(ST.rand.raine),h:new Path2D(ST.rand.hecken),w:ST.rand.wege.map(([f,b,d])=>[f,b,new Path2D(d)])};
 const stadtmalen=karte=>{male(sg,sm,sx0,sy0,karte);male(gg,gc.width/gb,gx0,gy0,karte)},male=(sg,sm,sx0,sy0,karte)=>{sg.setTransform(1,0,0,1,0,0);sg.clearRect(0,0,sg.canvas.width,sg.canvas.height);sg.setTransform(sm,0,0,sm,-sx0*sm,-sy0*sm);for(const v of ST.viertel){if(!karte&&v.rand)continue;sg.globalAlpha=karte?1:.5;sg.fillStyle=karte?v.f:'#cbbfa3';sg.fill(v.p,'evenodd');sg.globalAlpha=1;if(karte){sg.strokeStyle='#fffdf6';sg.lineWidth=10;sg.stroke(v.p)}}
+// Wälder, Felder, Wiesen und Wege im Stadtrand
+if(!karte){for(const [f,p] of RD.f){sg.fillStyle=f;sg.fill(p,'evenodd')}sg.strokeStyle='#8fa04e';sg.lineWidth=2;sg.stroke(RD.r);sg.strokeStyle='#4d6b34';sg.lineWidth=5;sg.stroke(RD.h)}for(const [f,b,p] of RD.w){sg.strokeStyle=f;sg.lineWidth=b;sg.stroke(p)}
 sg.fillStyle=karte?'#c07a4e':'#a98667';sg.fill(gp.b);for(const [f,b,d] of gp.l){sg.strokeStyle=f;sg.lineWidth=b;sg.stroke(d)}sg.fillStyle='#e6d8b8';sg.fill(gp.p);
 for(const [f,b,d] of ST.linien){sg.strokeStyle=f;sg.lineWidth=b;sg.stroke(new Path2D(d))}for(const [f,d] of ST.flaechen){sg.fillStyle=f;sg.fill(new Path2D(d))}for(const [f,b,d] of ST.park){sg.strokeStyle=f;sg.lineWidth=b;sg.stroke(new Path2D(d))}};stadtmalen(0);
 const stadttex=new THREE.CanvasTexture(sc),feintex=new THREE.CanvasTexture(gc);for(const t of [stadttex,feintex]){t.flipY=false;t.anisotropy=8}
@@ -296,8 +299,12 @@ const baumfelder=[];{const b=ST.baeume,m=new THREE.Matrix4(),q=new THREE.Quatern
 K=[krone(0),krone(1)],ST0=new THREE.CylinderGeometry(.25,.3,5,4,1,true),m1=new THREE.MeshBasicMaterial({vertexColors:true}),m2=new THREE.MeshBasicMaterial({color:0x5a4634}),T=new Map();
 for(let i=0;i<b.length/2;i++){const n=Math.floor(b[2*i]/400)+' '+Math.floor(b[2*i+1]/400);if(!T.has(n))T.set(n,[]);T.get(n).push(i)}
 for(const l of T.values()){const I=new THREE.InstancedMesh(K[0],m1,l.length),J=new THREE.InstancedMesh(ST0,m2,l.length),X=b[2*l[0]],Y=b[2*l[0]+1],M=new THREE.Vector3((Math.floor(X/400)+.5)*400-B/2,oben(X,Y),(Math.floor(Y/400)+.5)*400-L/2);
-l.forEach((i,j)=>{const x=b[2*i],y=b[2*i+1],h=oben(x,y),z=(i*37%17)/17,r=3.2+z*.8;I.setMatrixAt(j,m.compose(new THREE.Vector3(x-B/2,h+5+r,y-L/2),q,new THREE.Vector3(r,r*1.2,r)));I.setColorAt(j,f.setRGB(.27+.08*z,.43+.07*z,.19+.05*z));J.setMatrixAt(j,m.makeTranslation(x-B/2,h+3,y-L/2))});I.frustumCulled=J.frustumCulled=false;verkehr.add(I,J);baumfelder.push({I,J,K,s:new THREE.Sphere(M,310)})}}
-const sicht=new THREE.Frustum(),sm4=new THREE.Matrix4();function baumstufe(){sicht.setFromProjectionMatrix(sm4.multiplyMatrices(C.projectionMatrix,C.matrixWorldInverse));for(const b of baumfelder){const d=b.s.center.distanceTo(C.position),da=sicht.intersectsSphere(b.s);b.I.visible=da;b.J.visible=da&&d<1500;b.I.geometry=b.K[+(d<700)]}}
+l.forEach((i,j)=>{const x=b[2*i],y=b[2*i+1],h=oben(x,y),z=(i*37%17)/17,r=3.2+z*.8;I.setMatrixAt(j,m.compose(new THREE.Vector3(x-B/2,h+5+r,y-L/2),q,new THREE.Vector3(r,r*1.2,r)));I.setColorAt(j,f.setRGB(.27+.08*z,.43+.07*z,.19+.05*z));J.setMatrixAt(j,m.makeTranslation(x-B/2,h+3,y-L/2))});I.frustumCulled=J.frustumCulled=false;verkehr.add(I,J);baumfelder.push({I,J,K,s:new THREE.Sphere(M,310)})}
+// Wald und Obstwiesen im Stadtrand, ohne Stämme; aus der Ferne reicht die gemalte Fläche
+for(const [b,g,v,h0,fa] of [[ST.rand.wald,5.6,2.2,2,[.15,.27,.12]],[ST.rand.obst,2.5,.8,1.2,[.33,.47,.22]]]){const T=new Map();for(let i=0;i<b.length/2;i++){const n=Math.floor(b[2*i]/400)+' '+Math.floor(b[2*i+1]/400);if(!T.has(n))T.set(n,[]);T.get(n).push(i)}
+for(const l of T.values()){const I=new THREE.InstancedMesh(K[0],m1,l.length),X=b[2*l[0]],Y=b[2*l[0]+1],M=new THREE.Vector3((Math.floor(X/400)+.5)*400-B/2,oben(X,Y),(Math.floor(Y/400)+.5)*400-L/2);
+l.forEach((i,j)=>{const x=b[2*i],y=b[2*i+1],z=(i*37%17)/17,z2=(i*53%23)/23,r=g+v*z;q.setFromAxisAngle(new THREE.Vector3(0,1,0),z2*6);I.setMatrixAt(j,m.compose(new THREE.Vector3(x-B/2,oben(x,y)+h0+r*1.2,y-L/2),q,new THREE.Vector3(r,r*(1.3+.5*z2),r)));I.setColorAt(j,f.setRGB(fa[0]+.07*z,fa[1]+.09*z,fa[2]+.04*z2))});I.frustumCulled=false;S.add(I);baumfelder.push({I,K,s:new THREE.Sphere(M,310),weit:g>4?9000:3500})}}}
+const sicht=new THREE.Frustum(),sm4=new THREE.Matrix4();function baumstufe(){sicht.setFromProjectionMatrix(sm4.multiplyMatrices(C.projectionMatrix,C.matrixWorldInverse));for(const b of baumfelder){const d=b.s.center.distanceTo(C.position),da=sicht.intersectsSphere(b.s);b.I.visible=da&&!(d>b.weit);if(b.J)b.J.visible=da&&d<1500;b.I.geometry=b.K[+(d<700)]}}
 // Beschriftung
 const schilder=[],mitte=p=>{let a=0,x=0,y=0;p.forEach(([u,v],i)=>{const [s,t]=p[(i+1)%p.length],k=u*t-s*v;a+=k;x+=(u+s)*k;y+=(v+t)*k});return[x/3/a,y/3/a]};
 const schild=(x,y,h,kl,a,b,weit=1e9)=>{const d=document.createElement('div');d.className=kl;d.textContent=a;if(b){const s=document.createElement('small');s.textContent=b;d.append(s)}$('s').append(d);schilder.push({d,v:new THREE.Vector3(x-B/2,h,y-L/2),kl,weit})};
@@ -321,6 +328,7 @@ const BL={'Überblick':[23500,81000,29000,18000,33000,0,`${B/1000} × ${L/1000} 
 'Sternplatz':[17130,43560,330,17520,42700,0,'Am Sternplatz treffen sich die Boulevards vom Bahnhof, vom Hafen, vom See, aus dem Süden und aus der Altstadt.'],
 'Bahnhof':[17080,43420,260,16690,43000,0,'Der Durchgangsbahnhof: von Süden kommen vier Gleise, nach Norden gehen zwei in den Tunnel zum großen Dorf.'],
 'Fußballstadion am Wasser':[16780,40560,300,17150,41130,0,'Bauplatz für das Fußballstadion: vorn direkt am See, hinten in der Häuserzeile. Einfache Baukörper in den Maßen des eigenen Modells.'],
+'Arena von oben':[17110,42850,120,16985,42650,6,'Nur die Eingangshalle mit der LED-Front zeigt zur Passagenstraße. An den anderen drei Seiten stehen Häuser um die Arena.'],'Arena von hinten':[16872,42556,7,16930,42612,14,'Von der Arenastraße und der Gasse dahinter sieht man nur Häuser der Gründerzeit, die Arena liegt versteckt dahinter.'],
 'Arena und Shoppingmall':[17230,43220,330,16990,42640,0,'Zwischen Bahnhof und Seeallee liegen die Shoppingmall und dahinter die Arena zwischen den Häusern.'],
 'Oper und Museum':[17620,43560,260,17200,43220,0,'Im Theaterviertel stehen Oper, großes Museum, Schauspielhaus und Stadtbibliothek nebeneinander.'],
 'Stadtpark':[17760,44790,360,17760,44100,0,'Der rechteckige Stadtpark mit Alleen, Teich, Orangerie und Palmenhaus.'],
@@ -353,7 +361,7 @@ const BL={'Überblick':[23500,81000,29000,18000,33000,0,`${B/1000} × ${L/1000} 
 'Villen mit Innenhof':[16640,41160,48,16700,41092,2,'Manche Villen sind um einen offenen Innenhof mit Säulen und Wasserbecken gebaut, wie ein Haus in Pompeji.'],
 'Neugotische Reihenhäuser':[20935,42345,26,20930,42255,5,'An der Neugotischen Straße stehen Reihenhäuser mit Staffelgiebeln, dazwischen Gärten.'],
 'Arenastraße':[16887,42548,26,16870,42493,8,'An der Arenastraße stehen Geschäftshäuser der Gründerzeit mit Läden und Markisen, am Eckhaus ein Türmchen.'],
-'Passagenstraße':[17066,42724,26,17160,42747,5,'Die Passagenstraße führt am Platz vor der Arena vorbei, mit Läden in den Erdgeschossen.'],
+'Passagenstraße':[17066,42724,26,17160,42747,5,'Die Passagenstraße führt an der Arena vorbei, mit Läden in den Erdgeschossen.'],
 'Mietshäuser der Gründerzeit':[16750,42065,26,16660,42065,5,'An der Langen Querstraße stehen Mietshäuser der Gründerzeit mit Erkern.'],
 'Museumsstraße':[17262,43408,27,17130,43409,5,'An der Museumsstraße stehen Beaux-Arts-Häuser aus hellem Stein, links das Amphitheater, rechts das Große Museum.'],
 'Palais an der Südallee':[17428,43890,26,17378,43856,7,'An der Südallee steht ein Beaux-Arts-Palais mit Säulen und Dreiecksgiebel, rechts daneben ein Eckhaus mit Kuppel.'],
@@ -369,11 +377,14 @@ const BL={'Überblick':[23500,81000,29000,18000,33000,0,`${B/1000} × ${L/1000} 
 'Ostviertel':[20300,43100,520,21050,42450,0,'Das Ostviertel: am See Villen und Reihenhäuser der Neugotik, weiter außen Einfamilienhäuser mit Gärten, dazu Krankenhaus und Schwimmbad.'],
 'Westviertel':[15500,43700,520,16350,43100,0,'Das Westviertel, ein reines Gewerbegebiet hinter den Gleisen.'],
 'SB-Warenhaus West':[15880,43180,190,16260,42990,0,'Der Supermarkt für die westliche Stadthälfte mit rund 2.000 Stellplätzen.'],
-'Burgruine':[15490,41860,60,15398,41702,0,'Die Burgruine auf der Kuppe des Westhangs, dahinter die Stadt.'],
+'Burgruine':[15590,41935,75,15398,41702,0,'Die Burgruine auf der Kuppe des Westhangs: zur Bergseite steht Wald, zur Stadt hin liegt eine Wiese, damit der Blick frei bleibt.'],'Blick von der Burgruine':[15462,41722,8,17900,42560,10,'Von der Wiese vor der Burgruine geht der Blick über die Stadt zum See.'],
+// Stadtrand
+'Westhang':[16420,42760,330,15560,42250,0,'Am Westhang wechseln Wald, Weiden und Obstwiesen. Dazwischen liegen vier Höfe und einzelne Landhäuser.'],'Hof am Westhang':[15822,42336,62,15674,42374,3,'Hof R 2 am Westhang: Bauernhaus, Altenteil, Stall, Scheune und Remise um einen Hof.'],'Klärwerk in der Flur':[19010,45290,190,18700,44930,0,'Das Klärwerk liegt mitten in Äckern, am Fluss zieht sich ein schmaler Auwald entlang.'],'Römischer Gutshof':[20330,44175,110,20300,44300,0,'Die Grundmauern des römischen Gutshofs liegen auf einer Lichtung im Wald.'],'Ostrand':[21250,42750,420,22000,41500,0,'Im Ostrand liegen Felder, Weiden und sieben Höfe, am Hang darüber der größte Wald der Stadt.'],'Südrand':[17700,45250,260,17700,44600,0,'Der Südrand mit Äckern, Feldkapelle und Siechenkapelle, dahinter die Stadt.'],
+
 'Altes Südtor':[18470,43290,45,18440,43192,0,'Das letzte Tor der alten Stadtmauer steht frei auf dem Südplatz.'],
 'Stadtmauer':[17775,42510,35,17734,42440,0,'Ein Rest der Stadtmauer im Grünstreifen des Wallrings.'],
 'Aquädukt':[21330,41790,55,21300,41650,0,'Rest der römischen Wasserleitung am Ostrand der Stadt.'],
-'Römischer Gutshof':[20330,44380,60,20300,44300,0,'Grundmauern eines römischen Gutshofs vor der Stadt.'],
+
 'Feuerwache West':[16330,43400,130,16243,43268,0,'Die kleine zweite Feuerwache an der Weststraße S 3.'],
 'Feuerwache':[19560,44120,170,19400,43790,0,'Die Feuerwache an der Ecke von Querboulevard und Zubringer.'],
 'Kurhotel':[16790,41730,150,16752,41455,0,'Das große Kurhotel im Bahnhofsviertel, gleich an der Grenze zum Kurviertel: drei Flügel mit vier Geschossen um eine Vorfahrt mit Garten.'],

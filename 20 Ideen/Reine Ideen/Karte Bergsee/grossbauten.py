@@ -248,11 +248,22 @@ def stadion():
 
 
 def arena():
-    """Arena zwischen den Häusern aus ihrem fertigen Modell: Außenwände, Glasfront mit LED-Streben, Kopfbauten, Druckring und Foliendach. Das Spielfeld liegt 6 m unter der Straße und ist von außen nicht zu sehen."""
+    """Arena zwischen den Häusern aus ihrem fertigen Modell: Außenwände, Glasfront mit LED-Streben, Kopfbauten, Druckring und Foliendach. Das Spielfeld liegt 6 m unter der Straße und ist von außen nicht zu sehen. An drei Seiten stehen Häuser davor, von der Straße sieht man nur die Eingangshalle mit der LED-Front (Simon, 02.01.2027, 10:43)."""
     d = _glb("Sportarena Modell/Sportarena.glb", [("Dachrand", .5, .5, "#3a3c40"), ("Dach|Folienkissen", 1, .25, "#e3edf2"), ("Dach|Foyerdach", 1, .5, "#cfdde4"), ("Dach|Klemmleisten", .5, .25, "#6b7076"), ("Fassade|Glasfront", .1, .1, "#5f8296"), ("Fassade|Streben", .1, .1, None), ("Fassade|Fensterbänder", .1, .1, "#e9b866"), ("Fassade|Außenwand", .1, .1, "#77716a"), ("Fassade|", .05, .05, None)], -6); B = Bau()
-    for j in (-1, 1):      # je ein Mietshaus der Gründerzeit schließt die Lücke zu den Nachbarn
-        o = (72.5 * j, 39); B.quader(o, 24, 16, 0, 17, ("#d8c19a", "#b5705a")[j > 0], None); B.band(o, 24, 16, 16.4, 17, HELL, .3); B.band(o, 24, 16, 4.4, 4.8, HELL, .2); B.zelt(o, 24, 16, 17, 4.5, SCHIEFER, first=16, ue=.3)
-        for s in (0, 2): [B.fenster(o, 24, 16, s, 8, 1.2, z, z + 2.2, "recht") for z in (5.8, 9.4, 13)]; B.fenster(o, 24, 16, s, 5, 3, .5, 3.6, "recht")
+    WAND = ("#d8c19a", "#b5705a", "#e3d3b4", "#c9a98c", "#cfc3a4", "#bd8566", "#dccaa6"); n = 0
+    def haus(o, l, b, tor=False):
+        """Mietshaus der Gründerzeit mit vier Geschossen und hohem Dach, Front bei +y. Die hintere Wand zum Hof der Arena ist schlicht."""
+        nonlocal n
+        B.quader(o, l, b, 0, 17, WAND[n * 3 % 7], None); n += 1; B.band(o, l, b, 16.4, 17, HELL, .25); B.feld(o, l, b, 2, -l / 2, l / 2, 4.4, 4.8, HELL, .12); B.sattel(o, l, b, 17, 5, SCHIEFER, WAND[(n - 1) * 3 % 7], ue=.02); k = max(4, round(l / 3.1))
+        for z in (5.8, 9.4, 13): B.fenster(o, l, b, 2, k, 1.2, z, z + 2.2, "recht"); B.fenster(o, l, b, 0, 3, 1.2, z, z + 2, "recht", None)
+        if tor: B.fenster(o, l, b, 2, 1, 5, 0, 4.2, "segment", a=-2.6, e=2.6, glas="#2e2a28"); [B.fenster(o, l, b, 2, 2, 2.6, .5, 3.6, "recht", a=j * 2.9 if j > 0 else -l / 2, e=l / 2 if j > 0 else -2.9) for j in (-1, 1)]
+        else: B.fenster(o, l, b, 2, max(3, round(l / 4.6)), 2.8, .5, 3.6, "recht")
+    def reihe(u0, v0, u1, v1, w, breiten, tore=()):
+        """Häuser Wand an Wand von (u0, v0) nach (u1, v1), 12 m tief; w dreht die Front nach außen."""
+        L = abs(u1 - u0) + abs(v1 - v0); q = np.array(breiten, float) * L / sum(breiten); t = 0
+        for i, br in enumerate(q): m = (t + br / 2) / L; haus((u0 + (u1 - u0) * m, v0 + (v1 - v0) * m, w), br, 12, i in tore); t += br
+    for j in (-1, 1): haus((74.75 * j, 39, 0), 29.5, 16)      # Kopfhäuser links und rechts der Glasfront
+    reihe(-89.5, -63.5, 89.5, -63.5, 180, (18, 20, 17, 19, 21, 18, 20, 17, 19), (4,)); reihe(-83.5, -57.5, -83.5, 31, 90, (18, 16, 19, 17, 18)); reihe(83.5, -57.5, 83.5, 31, -90, (17, 19, 16, 18, 18), (2,))      # Norden, Westen, Osten: von den Straßen ringsum ist die Halle nicht zu sehen
     for p, f in B.f: d[f] = np.concatenate(([d[f]] if f in d else []) + [np.array([[p[0], p[i], p[i + 1]] for i in range(1, len(p) - 1)])])
     return d
 
@@ -266,7 +277,7 @@ def feuerwache():
     d["#c2b69c"] = np.concatenate([d["#c2b69c"], np.array([[r[0], r[1], r[2]], [r[0], r[2], r[3]]])]); return d      # Vorplatz bis an den Fahrbahnrand der L 3, damit alle Tore und die Hofeinfahrt frei ausfahren
 
 
-NAMEN = {"Feuerwache": ("feuerwache", 0), "Pflegeheim am Klosterpark": ("pflegeheim", 0), "Stadtwerke und E-Werk": ("ewerk", 0), "Brauerei": ("brauerei", 0), "Arena zwischen den Häusern": ("arena", 0), "Fußballstadion am Wasser": ("stadion", 0)}; _speicher = {}
+NAMEN = {"Feuerwache": ("feuerwache", 0), "Pflegeheim am Klosterpark": ("pflegeheim", 0), "Stadtwerke und E-Werk": ("ewerk", 0), "Brauerei": ("brauerei", 0), "Arena zwischen den Häusern": ("arena", 7), "Fußballstadion am Wasser": ("stadion", 0)}; _speicher = {}
 
 
 def dreiecke(name):

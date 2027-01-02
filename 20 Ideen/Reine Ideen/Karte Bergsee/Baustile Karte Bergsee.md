@@ -32,7 +32,7 @@ Das kannst du mit den Häusern einzeichnen“ (Simon, 01.01.2027, 23:27)
 | **Ostviertel am See** | Neugotik: Villen und Reihenhäuser aus rotem Backstein | [Hannoversche Schule](https://www.hannover.de/Kultur-Freizeit/Naherholung/Raus-in-die-Natur/Radfahren/Gr%C3%BCner-Ring/Grasdorf-Sehnde-Mittellandkanal/Hannoversche-Schule) |
 | **Ostviertel außen** | Gartenstadt um 1910: schlichte Landhäuser mit großen Dächern | [Hellerau](https://www.hellerau-entdecken.de/2-erste-jahre/gartenstadt-hellerau/die-ersten-haeuser-der-wohnhaussiedlung) |
 | **Mühlenviertel** | Jugendstil-Landhäuser, am Wasser alte Mühlen und eine Backsteinbrauerei | [Mathildenhöhe](https://www.darmstadt-stadtlexikon.de/m/mathildenhoehe.html) |
-| **Westhang, Südrand, Ostrand** | ländlich: alte Bauernhäuser, am Westhang ein paar Landhäuser | |
+| **Westhang, Südrand, Ostrand** | ländlich: alte Bauernhäuser, am Westhang ein paar Landhäuser, gezeichnet in [[Stadtrand Karte Bergsee]] | 1 bis 2 |
 | **Westviertel** | noch offen, hier siedeln später kleine mittelständische Betriebe | |
 
 Art déco ist jünger als Simons Regel, dass nichts nach dem Ersten Weltkrieg gebaut wurde. Das Südviertel ist die gewollte Ausnahme.
@@ -199,7 +199,7 @@ Die Flügel haben zusammen rund 4.900 m² Geschossfläche mit ausgebautem Dach, 
 Sie stammt aus dem fertigen Modell von [[Idee Feuerwache]]: Beaux-Arts nach New Yorker Wachen, roter Backstein mit Kalkstein und grünem Kupfer. Die Front mit den zwölf Toren liegt an der L 3, der Vorplatz reicht bis an die Fahrbahn. Die Karte zeigt die Gebäude von oben, die 3D-Ansicht das Äußere; feiner Schmuck, Fahrzeuge und Innenräume sind weggelassen. Die zweite Ausfahrt führt auf die B 5. Das ist ein Boulevard ohne Autos, die Feuerwehr muss dort fahren dürfen.
 
 ### Arena und Stadion
-Beide stammen aus ihren fertigen Modellen, siehe [[Idee Sportarena]] und [[Idee Fußballstadion]]. Die Karte zeigt die Draufsicht, die 3D-Ansicht das Äußere. Innenräume und einzelne Sitze sind weggelassen. Neben der Arena schließt auf jeder Seite ein Haus der Gründerzeit die Lücke zu den Nachbarn.
+Beide stammen aus ihren fertigen Modellen, siehe [[Idee Sportarena]] und [[Idee Fußballstadion]]. Die Karte zeigt die Draufsicht, die 3D-Ansicht das Äußere. Innenräume und einzelne Sitze sind weggelassen. Die Arena ist an drei Seiten von Gründerzeithäusern umgeben, zur Straße zeigt nur die Eingangshalle mit der LED-Front.
 
 ## Häuser wie in der Edinburgher Old Town
 - **Wo:** beidseits des Klosterboulevards B 6, vom Fluss bis an die Grenze zum Klosterviertel. Auch in Edinburgh führt die Hauptstraße der Old Town auf eine Abtei zu, auf [Holyrood](https://www.britannica.com/place/Edinburgh-Scotland/The-Old-Town).

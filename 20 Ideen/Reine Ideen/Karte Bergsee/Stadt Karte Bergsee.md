@@ -23,7 +23,7 @@ Zeichne mit den Infos erstmal die Hauptstraßen und zeichne vielleicht schon dei
 - **Ein Blick vom Bahnhof zur Kathedrale.** Bahnhof, Sternplatz und Kathedrale liegen auf einer geraden Linie.
 - **Kloster gegenüber.** Es liegt östlich des Flusses. Der Klosterboulevard führt vom Wallring über den Fluss dorthin.
 - **Autos bleiben außen.** Sie fahren auf dem Stadtring und auf Uferstraße und Zubringer. Von der Seeallee B 4 bis hinter den Ostboulevard B 7 liegt die Uferstraße in einem Tunnel.
-- **Dicht in der Mitte, lose am Rand.** Westhang, Südrand und Ostrand haben zusammen 940 ha. Dort ist Platz für lose Häuser, Felder und Höfe.
+- **Dicht in der Mitte, lose am Rand.** Westhang, Südrand und Ostrand haben zusammen 940 ha. Dort liegen Wälder, Felder, 14 Höfe und einzelne Häuser, siehe [[Stadtrand Karte Bergsee]].
 
 ## Straßen und Boulevards
 
@@ -124,10 +124,10 @@ Welches Viertel welchen Baustil und wie viele Geschosse hat, steht in [[Baustile
 | **Mühlenviertel** | 139 ha | 1.800 | Jugendstil-Landhäuser mit großen Gärten und Wohnhöfe, am Bach alte Mühlen, am Klosterboulevard die Brauerei aus Backstein, am Fluss das E-Werk |
 | **Ostviertel** | 213 ha | 4.800 | am See Neugotik in rotem Backstein, außen Gartenstadt um 1910 mit Einfamilienhäusern und Wohnhöfen; Krankenhaus, Schulen, Schwimmbad, Bowling und Klettern am Stadtring |
 | **Westviertel** | 147 ha | 0 | hinter den Gleisen, reines Gewerbegebiet ohne Wohnungen: Industrie, Güterbahnhof, locker verteilte Märkte in heutiger Bauweise |
-| **Westhang** | 282 ha | 400 | lose bebaut, Landhäuser und Obstwiesen am Hang |
-| **Südrand** | 166 ha | 200 | lose bebaut, Felder und Höfe |
-| **Ostrand** | 492 ha | 700 | lose bebaut, Felder und Höfe, Hauptfriedhof, Badestrand |
-| **zusammen** | 2.297 ha | **51.900** | |
+| **Westhang** | 282 ha | 100 | Wald, Wiesen und Obst am Hang, vier Höfe, einzelne Landhäuser, Burgruine und Hangkapelle |
+| **Südrand** | 166 ha | 100 | Felder, drei Höfe und alte Bauernhäuser, Auwald am Fluss, Klärwerk in der Flur |
+| **Ostrand** | 492 ha | 200 | Felder, Weiden und Wald, sieben Höfe und alte Bauernhäuser, Hauptfriedhof, römischer Gutshof, Badestrand |
+| **zusammen** | 2.297 ha | **51.000** | |
 
 Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe liegt nah an den rund 50.000, die Simon als Ziel genannt hat. Später schrieb er: „55.000 sind auch okay.“ Etwa so viele Menschen passen mit den niedrigeren Häusern auch in die gezeichneten Blöcke, siehe [[Gassen Karte Bergsee]]. Alle Namen sind Arbeitsnamen.
 
@@ -139,4 +139,4 @@ Eckpunkte, Viertel und Dichten stehen oben in `stadt.py`. Danach `python3 karte.
 - Kreuzung des Querboulevards B 5 mit dem Zubringer L 3.
 - Was über dem Zubringer-Tunnel zwischen Klosterboulevard und See liegt, etwa eine Allee als Rand der Altstadt.
 - Ob Autos auf die Fähre dürfen.
-- Felder und Höfe am Stadtrand, im Ostrand von Simon schon festgelegt (01.01.2027).
+- Tiere, Leute und Namen der Höfe am [[Stadtrand Karte Bergsee|Stadtrand]].

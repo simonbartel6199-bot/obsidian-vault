@@ -25,7 +25,7 @@ LAND = [("rain", "Raine, Hecken und Uferstreifen", "#c9d69a", None), ("ort", "Or
 N = {k: i for i, (k, *_) in enumerate(LAND)}; FELD = [N[k] for k in ("weizen", "gerste", "kartoffel", "raps", "mais", "gemuese", "klee", "obst", "wein", "heu", "kuh", "schaf", "ziege")]
 
 
-def punkte(maske, abstand, zz):
+def punkte(maske, abstand, zz, M=M):
     """Zufällige Punkte in der Maske, mindestens abstand (Feld in m) auseinander."""
     i, j = np.nonzero(maske); w = zz.permutation(len(i))[:160000]; zelle = {}; aus = []; g = 120
     for a, b in zip(i[w].tolist(), j[w].tolist()):
@@ -53,9 +53,9 @@ def klein_weg(nr, klein):
     return stuecke(nr)
 
 
-def wachsen(maske, s, hoch, abstand, zz, welle):
+def wachsen(maske, s, hoch, abstand, zz, welle, M=M):
     """Freie Felder: jede Zelle gehört zum nächsten Punkt, gemessen in dessen eigener Streckung und Richtung."""
-    p = punkte(maske, abstand, zz); i, j = np.nonzero(maske); q = np.c_[i * M, j * M] + np.c_[welle[0][i, j], welle[1][i, j]]; a, b = np.round(p / M).astype(int).T; gy, gx = np.gradient(nd.gaussian_filter(hoch, 6)); steil = s[a, b]
+    p = punkte(maske, abstand, zz, M); i, j = np.nonzero(maske); q = np.c_[i * M, j * M] + np.c_[welle[0][i, j], welle[1][i, j]]; a, b = np.round(p / M).astype(int).T; gy, gx = np.gradient(nd.gaussian_filter(hoch, 6)); steil = s[a, b]
     ri = np.where(steil > .06, np.arctan2(gx[a, b], -gy[a, b]) + zz.normal(0, .25, len(p)), 1.6 * welle[2][a, b] + zz.normal(0, .22, len(p)) + np.pi / 2 * (zz.random(len(p)) < .3)); st = zz.uniform(1.1, 3.3, len(p)); gr = zz.lognormal(0, .24, len(p)) * abstand[a, b]
     _, n = cKDTree(p).query(q, k=16, workers=-1); d = q[:, None] - p[n]; c, e = np.cos(ri)[n], np.sin(ri)[n]; lang, quer = d[..., 0] * e + d[..., 1] * c, d[..., 0] * c - d[..., 1] * e
     w = np.hypot(lang / np.sqrt(st[n]), quer * np.sqrt(st[n])) / gr[n]; nr = np.zeros(maske.shape, int); nr[i, j] = n[np.arange(len(n)), w.argmin(1)] + 1; return nr
@@ -84,7 +84,7 @@ def rechtecke(frei, zz):
     return aus, maske
 
 
-def linien(nr):
+def linien(nr, M=M):
     """Grenzlinien zwischen Nummern als Bögen von Knoten zu Knoten, geglättet; daraus je Feld geschlossene Ringe. Nachbarn haben so genau dieselbe Linie."""
     from karte import duenn
     p = np.pad(nr, 1); ny, nx = p.shape; B = nx + 1; nach = {}
@@ -102,7 +102,7 @@ def linien(nr):
             z = np.vstack([c, c[:1]])
         else:
             for _ in range(8): z[1:-1] = (z[:-2] + 2 * z[1:-1] + z[2:]) / 4
-        boegen.append((weg[0], weg[-1], l, r, duenn(z, 4)))
+        boegen.append((weg[0], weg[-1], l, r, duenn(z, M / 5)))
     for u in knoten:
         for e in nach[u]:
             if not fertig[e[3]]: lauf(u, e)
