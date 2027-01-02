@@ -34,7 +34,7 @@ WEGE = [
 VIERTEL = [
     ("Altstadt", "alt", 57.8, [(18170, 42755), (18000, 42120), (17745, 41740), (17600, 42500), (17860, 43000), (18700, 43400), (19150, 43100), (19150, 43400), (19100, 42840)], "älter als der Rest: Fachwerk in den engen Gassen, gotische Steinhäuser an Dom und Marktplatz, Renaissancegiebel an der Einkaufsstraße, hohe schmale Steinhäuser wie in Edinburgh am Klosterboulevard; Kathedrale, Rathaus, Kreisverwaltung, Landgericht"),
     ("Hafenviertel", "belle", 59.5, [(17370, 41900), (17100, 41220)], "Belle Époque: helle Häuser mit Mansarddach und Balkonen, Kaufhäuser und Cafés am Fähranleger und am Stadion"),
-    ("Kurviertel", "villa", 15.4, [(16300, 41250), (16700, 40920)], "Villen und Häuser im antiken Historismus, Kurhaus, Kurparks, römisches Bad, Wellnessbad, am Westrand der Campingplatz"),
+    ("Kurviertel", "villa", 16.5, [(16300, 41250), (16700, 40920)], "Villen und Häuser im antiken Historismus, Kurhaus, Kurparks, römisches Bad, Wellnessbad, am Westrand der Campingplatz"),
     ("Bahnhofsviertel", "bahn", 71.0, [(16950, 42500)], "Gründerzeit: Stuckfassaden mit Läden im Erdgeschoss, Passagen, Büros, an der Grenze zum Kurviertel das Kurhotel"),
     ("Theaterviertel", "beaux", 68.2, [(17200, 43500)], "Beaux-Arts: Theater, Museen, römisches Amphitheater, Häuser aus hellem Stein"),
     ("Barockviertel", "barock", 55.6, [(18000, 43600)], "barocke Stadterweiterung vor der Altstadt: Ämter, Bürgerhäuser, Stadtpark"),

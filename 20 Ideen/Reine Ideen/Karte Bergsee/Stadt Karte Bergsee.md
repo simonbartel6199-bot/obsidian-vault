@@ -115,7 +115,7 @@ Welches Viertel welchen Baustil und wie viele Geschosse hat, steht in [[Baustile
 |---|---|---|---|
 | **Altstadt** | 199 ha | 11.500 | älter als der Rest: Fachwerk in den engen Gassen, gotische Steinhäuser an Dom und Marktplatz, Renaissancegiebel an der Einkaufsstraße, hohe schmale Steinhäuser wie in Edinburgh am Klosterboulevard; Kathedrale, Rathaus, Kreisverwaltung, Landgericht |
 | **Hafenviertel** | 62 ha | 3.700 | Belle Époque: helle Häuser mit Mansarddach und Balkonen, Kaufhäuser und Cafés am Fähranleger und am Stadion |
-| **Kurviertel** | 91 ha | 1.400 | Villen und Häuser im antiken Historismus, Kurhaus, Kurparks, römisches Bad, Wellnessbad, am Westrand der Campingplatz |
+| **Kurviertel** | 91 ha | 1.500 | Villen und Häuser im antiken Historismus, Kurhaus, Kurparks, römisches Bad, Wellnessbad, am Westrand der Campingplatz |
 | **Bahnhofsviertel** | 124 ha | 8.800 | Gründerzeit: Stuckfassaden mit Läden im Erdgeschoss, Passagen, Büros, an der Grenze zum Kurviertel das Kurhotel |
 | **Theaterviertel** | 79 ha | 5.400 | Beaux-Arts: Theater, Museen, römisches Amphitheater, Häuser aus hellem Stein |
 | **Barockviertel** | 108 ha | 6.000 | barocke Stadterweiterung vor der Altstadt: Ämter, Bürgerhäuser, Stadtpark |
@@ -127,7 +127,7 @@ Welches Viertel welchen Baustil und wie viele Geschosse hat, steht in [[Baustile
 | **Westhang** | 282 ha | 400 | lose bebaut, Landhäuser und Obstwiesen am Hang |
 | **Südrand** | 166 ha | 200 | lose bebaut, Felder und Höfe |
 | **Ostrand** | 492 ha | 700 | lose bebaut, Felder und Höfe, Hauptfriedhof, Badestrand |
-| **zusammen** | 2.297 ha | **51.900** | |
+| **zusammen** | 2.297 ha | **52.000** | |
 
 Die Einwohner sind Planzahlen: Fläche mal angenommene Dichte. Die Summe liegt nah an den rund 50.000, die Simon als Ziel genannt hat. Später schrieb er: „55.000 sind auch okay.“ Etwa so viele Menschen passen mit den niedrigeren Häusern auch in die gezeichneten Blöcke, siehe [[Gassen Karte Bergsee]]. Alle Namen sind Arbeitsnamen.
 

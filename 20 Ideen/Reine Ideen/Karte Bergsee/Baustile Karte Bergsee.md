@@ -76,7 +76,7 @@ Jedes Gebäude, das kein Landhaus, keine Villa und kein Einfamilienhaus ist, hat
 
 - **Was als üblich gilt,** ist für Berlin belegt: Dort waren nach der Bauordnung von 1887 [höchstens fünf Vollgeschosse](https://denkmaldatenbank.berlin.de/daobj.php?obj_dok_nr=09030661) erlaubt. Die übrigen Werte sind Schätzungen von Claude.
 - **Große Gebäude:** Kurhotel, Art-déco-Hotel und Krankenhaus haben jetzt vier Geschosse, die Pflegeheime zwei. Kreisverwaltung und Landgericht haben drei.
-- **Ergebnis:** In die Stadt passen 51.900 statt 54.900 Menschen. Die Rechnung steht in [[Gassen Karte Bergsee]].
+- **Ergebnis:** In die Stadt passen 52.000 statt 54.900 Menschen. Die Rechnung steht in [[Gassen Karte Bergsee]].
 
 ## Häuser der Altstadt
 Gezeichnet sind rund 4.790 Häuser, dazu die am Klosterboulevard. Mischung und Maße sind Vorschläge von Claude.
@@ -133,6 +133,13 @@ Gezeichnet sind rund 1.020 Häuser, zwei bis drei Geschosse hoch.
 - **Neugotische Villen:** roter Backstein, steiles Dach, Spitzbogenfenster mit hellem Rahmen, manche mit Eckturm.
 - **Neugotische Reihenhäuser:** schmal, mit hellen Bändern, viele mit Staffelgiebel zur Straße.
 
+## Häuser im Kurviertel
+Gezeichnet sind rund 320 Häuser, zwei bis drei Geschosse hoch, alle frei in Gärten.
+
+- **Antike Villen mit Säulenvorbau:** helle Wände auf dunkelrotem Sockel, flaches Ziegeldach, vorn vier Säulen mit Dreiecksgiebel.
+- **Antike Villen mit Innenhof:** um einen offenen Hof mit Säulen und Wasserbecken gebaut, wie das Pompejanum.
+- **Am Ufer:** kleinere Häuser, unten mit offenen Bögen für Läden, Lokale und Pensionen.
+
 ## Häuser wie in der Edinburgher Old Town
 - **Wo:** beidseits des Klosterboulevards B 6, vom Fluss bis an die Grenze zum Klosterviertel. Auch in Edinburgh führt die Hauptstraße der Old Town auf eine Abtei zu, auf [Holyrood](https://www.britannica.com/place/Edinburgh-Scotland/The-Old-Town).
 - **Was:** 70 schmale Häuser aus Stein mit Schieferdach, 6,6 bis 8,8 m breit, 14 m tief, vier bis sechs Geschosse. Einige stehen mit dem Giebel zur Straße.
@@ -147,5 +154,4 @@ Die Häuser stehen schon auf der Karte und in der 3D-Ansicht. Form und Fenster s
 Baustil und Geschosse stehen oben in `gassen.py` in `STIL` und `PLAN`, die Häuser am Klosterboulevard in `bloecke.py` in `ZEILE`. Danach `python3 karte.py` ausführen.
 
 ## Offen
-- Häuser im Kurviertel zeichnen.
 - Westviertel: welche Betriebe kommen und wie sie aussehen.
